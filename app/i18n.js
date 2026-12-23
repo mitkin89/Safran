@@ -1688,6 +1688,7 @@
     'Targum Onkelos (Sperber), Wort für Wort maschinell zugeordnet': 'Targum Onkelos (Sperber), aligned word by word by machine',
     'Targum Pseudo-Jonathan; Zusätze bleiben ohne Zuordnung': 'Targum Pseudo-Jonathan; additions stay unaligned',
     'Targum Neofiti 1; Zusätze bleiben ohne Zuordnung': 'Targum Neofiti 1; additions stay unaligned',
+    'Targum Jonathan zu den Propheten (Mikraot Gedolot), Wort für Wort durchgesehen; Zusätze bleiben ohne Zuordnung': 'Targum Jonathan on the Prophets (Mikraot Gedolot), reviewed word by word; additions stay unaligned',
     'Septuaginta': 'Septuagint',
     'Interlinear': 'Interlinear',
     'Klick: dieses Werk ausblenden': 'Click: hide this work',

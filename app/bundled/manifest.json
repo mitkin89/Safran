@@ -14740,6 +14740,279 @@
    ],
    "kind": "en",
    "hash": "402558e55200a7eb197b9c0d3090dc1397363ae6"
+  },
+  {
+   "rel": "own/Joshua/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Joshua",
+   "heTitle": "יהושע",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "ddc2ebb15dc2ad92b878aac071eeb4d0578ac352"
+  },
+  {
+   "rel": "own/Judges/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Judges",
+   "heTitle": "שופטים",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5952ee262a77fc3b8bde179ecb515500fbef322d"
+  },
+  {
+   "rel": "own/I Samuel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "I Samuel",
+   "heTitle": "שמואל א",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "fcacd823e26b3956f03d4bd9dd15ccc3bbacb863"
+  },
+  {
+   "rel": "own/II Samuel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "II Samuel",
+   "heTitle": "שמואל ב",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "452895946c7c862afff934cbf639c959dd58f0e7"
+  },
+  {
+   "rel": "own/I Kings/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "I Kings",
+   "heTitle": "מלכים א",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "c6b227b34fbbf94253821336c8b762d38d2f9a26"
+  },
+  {
+   "rel": "own/II Kings/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "II Kings",
+   "heTitle": "מלכים ב",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "23492bd6082cb128a899e8bbb2aacdf7aa80d1e5"
+  },
+  {
+   "rel": "own/Isaiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Isaiah",
+   "heTitle": "ישעיהו",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0bfeac9a9db0d70c3226def5c2706f46ee1c4949"
+  },
+  {
+   "rel": "own/Jeremiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Jeremiah",
+   "heTitle": "ירמיהו",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "b637191d755f3ea9b502bbf7548e78ddff917411"
+  },
+  {
+   "rel": "own/Ezekiel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Ezekiel",
+   "heTitle": "יחזקאל",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "d65dbea418b8e153a6f87d5dad37463054db2e91"
+  },
+  {
+   "rel": "own/Hosea/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Hosea",
+   "heTitle": "הושע",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "22d699ce587d5c79f01173e4144ecedad8f0ba83"
+  },
+  {
+   "rel": "own/Joel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Joel",
+   "heTitle": "יואל",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5ad568ba74169fce1b891b35d2af38767979f9d6"
+  },
+  {
+   "rel": "own/Amos/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Amos",
+   "heTitle": "עמוס",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "f13146969b9982fe3ca24bcf207aa79e5faca2ea"
+  },
+  {
+   "rel": "own/Obadiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Obadiah",
+   "heTitle": "עובדיה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0db95e50ee8916628bb2d1d7c537e057755c122d"
+  },
+  {
+   "rel": "own/Jonah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Jonah",
+   "heTitle": "יונה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "60d1ae1f7592cdc5fed8f5eb1c06367f7b75bb08"
+  },
+  {
+   "rel": "own/Micah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Micah",
+   "heTitle": "מיכה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "cd03d128f070517daff64899f85f31a30b40e029"
+  },
+  {
+   "rel": "own/Nahum/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Nahum",
+   "heTitle": "נחום",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "3dd75ff1ddb9d64a3155d71e209f3d61257f29c9"
+  },
+  {
+   "rel": "own/Habakkuk/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Habakkuk",
+   "heTitle": "חבקוק",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "06db3f5b5187de5b4ed0ab1cea3dc0533166e727"
+  },
+  {
+   "rel": "own/Zephaniah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Zephaniah",
+   "heTitle": "צפניה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "f7da7a0cb294b23a6051aca00dcf9ad4fe876e66"
+  },
+  {
+   "rel": "own/Haggai/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Haggai",
+   "heTitle": "חגי",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "14095c4372a47884068af05301919db859b118d0"
+  },
+  {
+   "rel": "own/Zechariah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Zechariah",
+   "heTitle": "זכריה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5a7219b424e07ff694c2b9f54eac0c0d036fceb2"
+  },
+  {
+   "rel": "own/Malachi/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Malachi",
+   "heTitle": "מלאכי",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0847f3295b01a8c53798e225b49c40aa44459459"
   }
  ]
 }

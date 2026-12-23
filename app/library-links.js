@@ -455,9 +455,9 @@ window.LibraryLinks = (() => {
       const set = new Set(ix);
       // Septuaginta (CATSS): griechische Wortgruppe, deren hebräisches Gegenstück (data-h) das markierte Wort ist
       parts.forEach(p => p.querySelectorAll('.wg[data-h]').forEach(g => { if (hc.has(host.consOf(g.dataset.h))) g.classList.add('pvhl'); }));
-      // Targumim: aramäische Wörter mit maschineller Zuordnung (targum-il.js)
+      // Targumim: aramäische Wörter mit Zuordnung (targum-il.js, targum-jonathan/)
       const tgParts = parts.filter(p => Object.keys(host.IL_TG).some(n => String(p.dataset.vt || '').startsWith(host.IL_TG[n])));
-      if (tgParts.length) host.loadTgIL().then(TG => {
+      if (tgParts.length) host.loadTgIL(m[1]).then(TG => {
         if (!TG || !box.isConnected || hovRef !== ref) return;
         tgParts.forEach(p => {
           if(pick?.targetForm&&new RegExp(pick.vt).test(p.dataset.vt||''))return;

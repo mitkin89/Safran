@@ -33,7 +33,7 @@
 - ✍️ **Unterricht vorbereiten.** Stellen in Notizbüchern und Quellenblättern sammeln und als PDF oder Word ausgeben.
 - 🔒 **Alles bleibt auf deinem Rechner.** Kein Konto; einmal installiert, funktioniert Safran ohne Internet.
 
-**Für die Forschung:** alte Übersetzungen Wort für Wort (Septuaginta, Qumranrollen, Samaritanischer Pentateuch, Peschitta, Onkelos, Aleppo-Kodex), ein textkritischer Apparat, Masora-Notizen sowie Verweise auf altorientalische Parallelen und auf Inschriften und Papyri. [Zu den Forschungswerkzeugen](#für-die-forschung)
+**Für die Forschung:** alte Übersetzungen Wort für Wort (Septuaginta, Qumranrollen, Samaritanischer Pentateuch, Peschitta, Onkelos, Targum Jonathan, Aleppo-Kodex), ein textkritischer Apparat, Masora-Notizen sowie Verweise auf altorientalische Parallelen und auf Inschriften und Papyri. [Zu den Forschungswerkzeugen](#für-die-forschung)
 
 <table>
 <tr>

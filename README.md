@@ -33,7 +33,7 @@
 - ✍️ **Prepare a lesson.** Collect passages in notebooks and source sheets and export them as PDF or Word.
 - 🔒 **Everything stays on your computer.** No account; once installed, Safran works without internet.
 
-**For research:** ancient versions word by word (Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Onkelos, Aleppo Codex), a textual apparatus, Masorah notes, and references to ancient Near Eastern parallels and to inscriptions and papyri. [Jump to the research tools](#for-research)
+**For research:** ancient versions word by word (Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Onkelos, Targum Jonathan, Aleppo Codex), a textual apparatus, Masorah notes, and references to ancient Near Eastern parallels and to inscriptions and papyri. [Jump to the research tools](#for-research)
 
 <table>
 <tr>

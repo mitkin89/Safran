@@ -1,0 +1,220 @@
+# Targum Jonathan (Mikraot Gedolot bei Sefaria): auffällige Textstellen
+
+Bei der Durchsicht notiert, aus dem Zusammenhang erschlossen und nicht an einer Ausgabe geprüft. Der Text in Safran ist unverändert.
+
+- Joshua 15:23: aram. Wort 1 וקרש wohl Druckfehler für וקדש (hebr. וקדש)
+- Joshua 16:9: aram. Wort 5 בנו wohl Druckfehler für בגו (hebr. בתוך)
+- Joshua 8:16: aram. Wörter 5-6 בקרתא בעי geben Ketiv (בעיר) und Qere (בעי) nebeneinander wieder (Doppelung)
+- Joshua 19:13: aram. Wörter 11-13 דמתואר ומתמן מסתחר geben המתאר doppelt wieder (als Name und als Verb)
+- Joshua 21:36: Targum hat zusätzlich "ית קרית שזבות קטולא" und "במדברא"; "ואת מגרשה" nach בצר fehlt im Aramäischen (andere hebr. Vorlage).
+- Judges 3:10: Targum "דארם די על פרת", als stünde ארם נהרים; im Hebräischen nur ארם.
+- Judges 5:4: "משעיר בהון אתגליתא בהופעות יקרך" wohl verderbt/Dublette ("באתגליותך"); בהון אתגליתא ohne Zuordnung.
+- Judges 15:5: ועד קמה ohne Wiedergabe, statt dessen zweites ועד vor זיתא (ועד כרמיא ועד זיתא); ein Glied wohl ausgefallen
+- Judges 16:17: וידעי wohl Buchstabentausch für ויעדי (וסר)
+- Judges 18:5: כעל wohl Druckfehler für כען (נא)
+- Judges 19:9: הכא לחוד für הנה חנות; הכא vielleicht für הא
+- I Samuel 1:21: ולשלמא ית נדריה: ergänzter Infinitiv, ohne hebr. Gegenstück
+- I Samuel 2:9: עבדוהי צדיקיא beide auf Qere חסידיו (3) gelegt
+- I Samuel 2:29: קדמיתא verderbt, wohl קדמי (o. ä.) für ממני; auf 11 gelegt
+- I Samuel 2:32: מעון doppelt gedeutet (אנש ביתך / בית מקדשי); nach 2:29 auf בית מקדשי gelegt
+- I Samuel 4:1: מדעא unklar, ohne Gegenstück
+- I Samuel 9:7: זודין עדן עטרו – עדן (Zeit) vermutlich verderbt für ענן/עדו (אזל = עדו); Text unsicher
+- I Samuel 14:1: וְנֶעְבַד wohl Druckfehler für ונעבר (hebr. ונעברה, vgl. 14:6)
+- I Samuel 15:12: ועבד wohl Druckfehler für ועבר (hebr. ויעבר)
+- I Samuel 30:1: Wiedergabe von ויכו את צקלג (ומחו ית צקלג) fehlt im aramäischen Text; Sprung von צקלג zu צקלג.
+- II Samuel 1:20: zweimal בְּגַת (Wort 10 und 14), wohl Druckfehler für בְּנָת (hebr. בנות); als בנות zugeordnet.
+- II Samuel 1:21: דמשיח für בלי משיח, die Verneinung fehlt im aramäischen Text (oder abweichende Lesung).
+- II Samuel 7:18: לֵיהּ אֲנָא כמסת, wohl Druckfehler für לֵית אֲנָא (hebr. מי אנכי); ליה als מי zugeordnet.
+- II Samuel 8:4: וַעֲקַד für ויעקר, wohl Druckfehler für ועקר.
+- II Samuel 9:1: הֲאִית בָּא עוֹד: בא ohne Gegenstück, vermutlich verderbt.
+- II Samuel 11:18: עִסְקֵי קְרָא für דברי המלחמה, wohl Druckfehler für קרבא (vgl. 11:19).
+- II Samuel 12:20: ומשח für וירחץ (daneben ושף für ויסך) – vermutlich verderbt aus ואסחי/וסחא „wusch sich“.
+- II Samuel 19:27: „שקר כי ארי אמר“ – כי (vokalisiert כִּי) ist wohl Druckfehler für בי („belog mich“, רמני).
+- II Samuel 21:10: „על דנחתת מטרא“ für עד נתך – על wohl Druckfehler für עד.
+- II Samuel 23:17: „הדס גבריא“ für הדם האנשים – הדס vermutlich Druckfehler für הדם.
+- II Samuel 24:7: für מבצר צר nur „לקירוין כריכן“ – die Wiedergabe von צר (Tyrus) fehlt offenbar.
+- I Kings 4:6: עברא (Wort 7) offenbar Druckfehler für עבדא
+- I Kings 5:13: Vers ganz umgedeutet (Haus Davids statt Bäume), Wortfolge 5-12 daher ohne Zuordnung
+- I Kings 6:5: Targum hat סחור סחור nur einmal vor להיכלא; hebr. "את קירות הבית סביב" fehlt
+- I Kings 7:25: Targum nennt Süden vor Westen (hebr. ימה vor נגבה); Zuordnung nach Sinn, nicht nach Reihenfolge
+- I Kings 8:52: בעולת (Wort 5) offenbar Druckfehler für בעות
+- I Kings 13:25: דנביא שקרא סבא: שקרא ist Zusatz (ebenso 13:11, 13:29), ohne Zuordnung
+- I Kings 14:17: ודביא Druckfehler für ורביא
+- I Kings 15:21: בתרעיתא für בתרצה, sonst בתרצה; wohl verderbt
+- I Kings 18:23: אעביר Druckfehler für אעביד (אעשה)
+- II Kings 1:7: דגרבא Druckfehler für דגברא
+- II Kings 10:7: Wort 1 והוא wohl Druckfehler für והוה (H ויהי)
+- II Kings 10:13: Wort 4 אמי wohl Druckfehler für אחי (H אחי)
+- II Kings 13:5: Wort 7 ית wohl Druckfehler für יד (H יד)
+- II Kings 15:18: Wort 13 על steht für H את; zu erwarten ית (so an den Parallelstellen)
+- II Kings 17:21: Wort 7 יהודה steht für H דוד; zu erwarten דבית דוד (Lesart oder Fehler)
+- II Kings 17:27: Wort 16 די wohl Druckfehler für דין (H משפט)
+- II Kings 18:12: Wort 7 ועבדו wohl Druckfehler für ועברו (H ויעברו)
+- II Kings 19:25: stark erweitert; Zuordnung der Wörter 38-40 (להשות גלים נצים) unsicher
+- II Kings 19:16: Umschreibung; Zuordnung der Wörter 1-10 nur nach dem Aufbau des Verses
+- Isaiah 1:20: סָגְאָה (Wort 7) wohl Druckfehler für סָנְאָה („Schwert des Feindes“)
+- Isaiah 2:10: לְמֶעְרַק בִּמְעָרַק – zweites Wort wohl verderbt (vgl. בִּמְעָרַת 2:19)
+- Isaiah 3:12: בזזהוי wohl Buchstabendreher für בזזוהי
+- II Kings 25:9: Wort 16 אוקיר wohl Druckfehler für אוקיד
+- Isaiah 2:19: באתגליותי, in 2:21 באתגליותיה; wohl Endbuchstabe ausgefallen
+- Isaiah 7:25: ארבעה (Wort 16) wohl für מרבעה (לבית מרבעה „Lagerplatz“)
+- Isaiah 8:4: ישבי (Wort 9) für ישא; Lesart prüfen
+- Isaiah 13:21: תמון (Wort 3) wohl für תמוון
+- Isaiah 24:16: Targum im zweiten Teil offenbar lückenhaft (רב אגר לצדיקיא לרשיעיא אתגלי לי statt etwa רז אגר לצדיקיא אתחזי לי רז פורענות לרשיעיא אתגלי לי); רב wohl Druckfehler für רז
+- Isaiah 23:3: zweites נהרא unklar, vermutlich verderbt (für ותהי etwa והות); ohne Zuordnung gelassen
+- Isaiah 28:17: דאטמרתון nach דנא תקין steht zu viel (Vorwegnahme von Wort 15), vermutlich Abschreibfehler
+- Isaiah 30:15: תנוחון לאוריתא תנוחון doppelt (Dittographie von לאוריתא תנוחון)
+- Isaiah 34:12: ולא צבן לקבלא (אנחנא) doppelt, Dittographie
+- Isaiah 37:16: אלהא vor צבאות überzählig (nochmals nach צבאות)
+- Isaiah 34:15: בטורא entspricht hebr. בצלה, vermutlich verderbt aus בטולא
+- Isaiah 42:7: נלותהון wohl Druckfehler für גלותהון
+- Isaiah 49:17: בניכי חרבתיך wohl für יבנון חרבתיך; zugeordnet nach dem hebr. בניך
+- Isaiah 49:25: Übersetzung steht doppelt (erst wörtlich, dann mit Zusätzen Esau/Ismael); zugeordnet ist die erste, wörtliche Fassung
+- Isaiah 54:11: חשיבתא wohl Druckfehler für חשיכתא
+- Isaiah 55:13: nach רשיעיא scheint יתקימון צדיקיא ausgefallen (Gegenstück zu יעלה ברוש)
+- Isaiah 63:3: וכן חכימיהון wohl für וכל חכימיהון (hebr. וכל)
+- Jeremiah 1:3: Wörter 10–16 (עד דשלימא חדא עשרי שבטא דבית יהודה) wohl Dittographie aus dem Folgenden, ohne Gegenstück gelassen
+- Jeremiah 3:6: אען wohl Druckfehler für תמן (= שם)
+- Jeremiah 3:24: im Aramäischen fehlt die Wiedergabe von ואת בקרם את בניהם
+- Jeremiah 4:10: וכעזהא wohl Druckfehler für וכען הא
+- Jeremiah 6:11: וית נבואת דיי בתקוף מן קדם יי – דיי wohl Dublette zu מן קדם יי
+- Jeremiah 8:13: nach וכנבלא fehlt wohl תאנין (= תאנים)
+- Jeremiah 8:14: ואבהתנא wohl für ואבהיתנא (= הדמנו), nicht „unsere Väter“
+- Jeremiah 8:20: קבא (= קיץ) wohl Druckfehler für קיטא
+- Jeremiah 13:13: דשקאא wohl Druckfehler für דשקרא
+- Jeremiah 15:10: דשינא wohl Druckfehler für רשינא
+- Jeremiah 16:16: מעל כל כל טור – כל doppelt (Dittographie), das erste ohne Gegenstück gelassen
+- Jeremiah 18:2: פחדא steht für פחרא (Töpfer)
+- Jeremiah 18:16: ויגיד wohl Druckfehler für ויניד (hebr. ויניד)
+- Jeremiah 20:10: הוו wohl für חוו (hebr. הגידו)
+- Jeremiah 20:11: על כל wohl für על כן
+- Jeremiah 20:12: בהר wohl für בחר (vgl. 17:10)
+- Jeremiah 22:22: יתכדרון wohl für יתבדרון (hebr. תרעה רוח)
+- Jeremiah 23:28: נבואה wohl für נביא (hebr. הנביא)
+- Jeremiah 23:29: כל wohl für כן/כדין (hebr. כה); ohne Zuordnung gelassen
+- Jeremiah 24:2: בישין לחדא doppelt (Dittographie nach 24:3); nur das erste Paar zugeordnet
+- Jeremiah 25:15: ותשרי wohl für ותשקי (hebr. והשקיתה)
+- Jeremiah 26:19: וכל יהודה (hebr. 6-7) fehlt im Targum
+- Jeremiah 28:4: יכניה בר יהויקים מלך fehlt im Targum nach וית
+- Jeremiah 30:6: דבר Druckfehler für דכר (hebr. זכר)
+- Jeremiah 31:27: ישראל ודבית fehlt nach דבית (Homoioteleuton)
+- Jeremiah 32:32: כהניהון (hebr. כהניהם) fehlt
+- Jeremiah 35:4: Auslassung im Targum: für „לשכת השרים אשר ממעל ל(לשכת)“ steht nichts da (Zeilensprung von לשכת zu לשכת); לשכת auf Nr. 19 belassen
+- Jeremiah 36:32: דירמיה steht hinter ספרא statt hinter מפומא (hebr. מפי ירמיהו), wohl Textversetzung
+- Jeremiah 40:8: Name יוחנן (hebr. „ויוחנן ויונתן“) fehlt im Targum
+- Jeremiah 41:17: בנרות (hebr. בגרות) – vermutlich Druckfehler für בגרות
+- Jeremiah 44:25: נסכיכון für das zweite נדריכם – abweichender Text oder Schreibfehler für נדריכון
+- Jeremiah 45:4: „תאמר אליו כה“ fehlt im Targum (Zeilensprung); „כדנן אמר“ auf כה אמר (4, 5) bezogen
+- Jeremiah 46:21: סעודן – wohl Druckfehler für סעורן (פקדתם); ebenso 49:8 סעודת für סעורות
+- Jeremiah 47:3: פרעת (hebr. פרסות) – wohl Druckfehler für פרסת
+- Jeremiah 47:7: פריד (hebr. צוה) – wohl Druckfehler für פקיד
+- Jeremiah 48:9: בתרא (hebr. ציץ) – wohl Druckfehler für כתרא (Krone)
+- Jeremiah 48:19: שאילו doppelt geschrieben
+- Jeremiah 49:19: והוה hinter ירדנא ohne Gegenstück, Text wohl gestört (vgl. 50:44)
+- Jeremiah 49:27: הדר für hebr. הדד – wohl Druckfehler
+- Jeremiah 50:37: נגזהא – wohl Druckfehler für גנזהא
+- Jeremiah 50:44: והוי hinter ירדנא ohne Gegenstück (wie 49:19), Text wohl gestört
+- Jeremiah 51:13: ננזהא – wohl Druckfehler für גנזהא; עדם – wohl für עדן
+- Jeremiah 51:21: ואבדד – wohl Druckfehler für ואבדר
+- Jeremiah 51:47: יתמרון – wohl Umstellung für יתרמון
+- Jeremiah 51:58: דבבל hinter עממיא ohne Gegenstück im Hebräischen
+- Jeremiah 52:10: ברבלתה (Wort 7) steht doppelt, ohne Gegenstück im Hebräischen.
+- Jeremiah 52:9: לדבלת statt לרבלת (Druckfehler ד/ר).
+- Ezekiel 1:14: רצוא frei umschrieben; Abgrenzung der Zusätze (למעבד רעות … למחזי) unsicher.
+- Ezekiel 1:12: אזלל (Wort 10) statt אזלן (Druckfehler).
+- Ezekiel 2:3: הדים (Wort 24) statt הדין (Druckfehler).
+- Ezekiel 2:6: דמן (Wort 17) vermutlich דמין.
+- Ezekiel 4:2: Lücke im Targumtext, die Wiedergabe von דיק ושפכת עליה (…כרכום ותצבור עלה) fehlt; מליתא gehört zu סללה.
+- Ezekiel 4:9: Lücke, die Wiedergabe von בכלי אחד ועשית אותם fehlt (Augensprung von יתהון zu יתהון).
+- Ezekiel 5:1: ותעבד (Wort 12) statt ותעבר (Druckfehler).
+- Ezekiel 5:13: Wiedergabe von בקנאתי fehlt; ואקיים (Wort 13) überzählig.
+- Ezekiel 7:7: תבירת (Wort 8) ohne klares Gegenstück; ולא הד הרים frei umschrieben.
+- Ezekiel 7:9: תחוס/ארחים statt יחוס/ארחם (wohl Druckfehler, vgl. 7:4).
+- Ezekiel 9:3, 10:4: בכרובא für מעל הכרוב (erwartet מעל כרובא); מעיל davor/danach auffällig, vgl. 10:18.
+- Ezekiel 9:9: תקיפו בה לחדא verdächtig (wohl תקיפו כחדא/לחדא לחדא für גדול במאד מאד).
+- Ezekiel 11:16: zweites לכן אמר: Targum hat nur כדנן אמר, אמר (hebr. 2) ohne Wiedergabe.
+- Ezekiel 12:4: מנך (Wort 2) statt מניך; 12:20: דהואה statt דהואן.
+- Ezekiel 13:2: נביי שקרא; die Wiedergabe von ישראל fehlt (erwartet נביי ישראל).
+- Ezekiel 13:4: שקרך (Wort 4) statt שקרא.
+- Ezekiel 13:8 und 13:18: אמר nach כדנן fehlt.
+- Ezekiel 13:18: hebräisches הנפשות (Wort 24) im aramäischen Text, Targumwort fehlt (הנפשות … עמי statt הנפשתא דעמי).
+- Ezekiel 14:15: אעביד statt אעבר/אעדי (ד/ר).
+- Ezekiel 14:16: אינון בלחודיהון (המה לבדם) fehlt, vgl. 14:18.
+- Ezekiel 15:5: וחד (Wort 12) statt וחר.
+- Ezekiel 16:7: רבבת, וסגיתון … frei; 16:6–16:14 durchgehend Umdeutung, Zuordnung der tragenden Wörter teils Ermessenssache.
+- Ezekiel 16:23: נביא אמר יה (Wörter 7–9) statt נביא אמר לה.
+- Ezekiel 16:30: אילן (Wort 12) statt אילין.
+- Ezekiel 16:45: דאיתרבו (Wort 9) wohl statt דאיתרכו/דאיתריכו (געלת).
+- Ezekiel 16:53: hebr. שביתהן: עמהן להן, Text wohl gestört.
+- Ezekiel 17:8: למעבר (Wort 8) statt למעבד.
+- Ezekiel 17:9: אמר nach כדנן fehlt.
+- Ezekiel 18:6: אתא (Wort 18) statt אתתא; ביה (Wort 10) statt בית.
+- Ezekiel 18:17: לא (Wort 2) gegen den hebr. Text (מעני השיב ידו) eingefügt.
+- Ezekiel 20:28: נכסיהון wohl Druckfehler für נסכיהון (hebr. נסכיהם)
+- Ezekiel 21:3: Wiedergabe von עץ לח וכל fehlt (כל אילן יביש; vermutlich Auslassung von רטיב וכל אילן)
+- Ezekiel 23:9: אתוון Druckfehler für אתור (hebr. אשור)
+- Ezekiel 23:46: Anfang ארי (hebr. כי) fehlt
+- Ezekiel 24:6: יתעביר wohl Druckfehler für יתעביד; אתפק ungewöhnlich (hebr. הוציאה, erwartet אתאפק/אפיק)
+- Ezekiel 24:23: ומסגיכון Druckfehler für ומסניכון (hebr. ונעליכם)
+- Ezekiel 27:12: ואבד Druckfehler für ואבר (hebr. ועופרת)
+- Ezekiel 27:24: stark erweiterte Aufzählung, Zuordnung zu ורקמה/ברמים unsicher (offen gelassen)
+- Ezekiel 28:2: Wortfolge gestört: יי אלהים חלף דראים (= אדני יהוה יען גבה) steht erst nach דחלא אנא statt nach כדנן אמר
+- Ezekiel 28:22: בנייך wohl Druckfehler für בגויך (hebr. בתוכך)
+- Ezekiel 29:18: Wiedergabe von צר nach על fehlt
+- Ezekiel 30:13: Wiedergabe von לא יהיה עוד ונתתי fehlt vor דחלא
+- Ezekiel 33:30: Lücke: Wiedergabe von נא ושמעו מה הדבר fehlt zwischen אתו und דנפק
+- Ezekiel 34:23: Lücke: Wiedergabe von את עבדי דויד הוא ירעה אתם fehlt nach ויפרניס יתהון
+- Ezekiel 35:6: Lücke: Wiedergabe von שנאת ודם fehlt nach אם לא דמא
+- Ezekiel 35:10: Zahlwort (תרתין für שתי) fehlt vor מדינן
+- Ezekiel 37:22: דישראל doppelt geschrieben (בטור קודשא דישראל דישראל)
+- Ezekiel 37:23: במעותהון vermutlich Druckfehler für בטעותהון (hebr. בגלוליהם)
+- Ezekiel 39:3: ימינה vermutlich für ימינך (hebr. ימינך)
+- Ezekiel 39:19: nach דמא fehlt offenbar die Wiedergabe von לשכרון (etwa לרויו)
+- Ezekiel 40:2: nach מן קדם fehlt der Gottesname (יי), hebr. אלהים
+- Ezekiel 40:18: אודכא vermutlich Druckfehler für אורכא
+- Ezekiel 40:33: האילן vermutlich Druckfehler für האלין (vgl. 40:32)
+- Ezekiel 43:17: אסרי wohl für עסרי; danach fehlt Text (hebr. ארך בארבע עשרה), offenbar Augensprung
+- Ezekiel 44:13: für אל קדשי הקדשים steht nur קודשיא (wohl ein קודשי ausgefallen)
+- Ezekiel 44:19: מדרתא דקודשא לדרתא בריתא weicht vom Hebräischen ab (dort zweimal אל החצר החיצונה)
+- Ezekiel 45:9: דטפא vermutlich Druckfehler für חטופא (hebr. חמס)
+- Ezekiel 45:25: כאלין שבעא יומין offenbar doppelt geschrieben
+- Ezekiel 46:21: die Wiederholung חצר במקצע החצר hat im Aramäischen nur ein Gegenstück
+- Ezekiel 48:13: עסרין אלפין für hebr. עשרת אלפים (beim zweiten Mal), wohl für עסרא
+- Ezekiel 48:18: עסרין אלפין für hebr. עשרת אלפים, wohl für עסרא
+- Ezekiel 48:29: vor אלהים fehlt יי (hebr. אדני יהוה)
+- Hosea 1:9: בסעד יכון falsch getrennt, gehört zusammen (בסעדיכון)
+- Hosea 3:1: בחבריה vermutlich Druckfehler für בחמריה (hebr. ענבים, „in seinem Wein“)
+- Hosea 5:1: טור ים vermutlich Druckfehler für טור רם (hebr. תבור)
+- Hosea 6:3: ברכל vermutlich verderbt (etwa ברכן)
+- Hosea 6:4: Text lückenhaft, der erste Halbsatz (לדבית אפרים מא אעביד) fehlt durch Augensprung; nur ein מא אעביד לכון
+- Hosea 6:10: קימא דגזיר עמהון doppelt geschrieben
+- Hosea 7:8: Wiedergabe von אפרים בעמים הוא יתבולל fehlt
+- Hosea 8:6: נבי vermutlich Druckfehler (hebr. חרש, etwa נגר)
+- Hosea 8:7: nach לא יעבד fehlt die Wiedergabe von קמח
+- Hosea 9:8: לגבייהון wohl Druckfehler für לנבייהון (= נביא), so zugeordnet
+- Hosea 9:16: דקלא („Palme“) wohl Druckfehler für דלקו (= הוכה, „geschlagen“), so zugeordnet
+- Hosea 11:7: לאוריחי wohl Druckfehler für לאוריתי
+- Joel 2:25: פלחי כוכביא steht wohl (Zensur) für עממיא
+- Joel 4:2: פלחי מזריא סחור סחור דארעא ישראל steht wohl (Zensur) für עממיא
+- Amos 1:11: לאפרש wohl Druckfehler (Hebr. נצח, erwartet לאפרס/לאפרוס o. ä.); auch וקטיל קטל auffällig
+- Amos 2:6: עד statt על („wegen“)
+- Amos 3:11: תקיפא לארעא („starke Bedrängnis“) statt וסביב הארץ; vermutlich verderbt aus einer Form von נקף
+- Amos 4:5: ומיתן ליה בזמר unklar/verderbt (Hebr. וקראו נדבות השמיעו)
+- Amos 4:13: כנהור טוריא wohl Druckfehler (erwartet צפרא = שחר)
+- Amos 5:15: סגו Schreibfehler für סנו (Hebr. שנאו)
+- Amos 5:21: סגיתי Schreibfehler für סניתי (Hebr. שנאתי)
+- Amos 5:11: ומנסכון חשיכיא lückenhaft gegenüber ומשאת בר תקחו ממנו
+- Amos 9:12: בכן אנא wohl verderbt statt אמר (Hebr. נאם)
+- Jonah 1:12: הדיל Druckfehler für הדין
+- Micah 1:12: zweites ומסברא (Wort 9) wohl Druckfehler für ומסרבא („sich weigern“ = מרות), so zugeordnet
+- Micah 2:9: דברין גלא יקרהון wohl verderbt; גלא ohne Zuordnung
+- Micah 6:15: תבדר wohl Druckfehler für תעצר/תדרך (Hebr. תדרך)
+- Habakkuk 3:17: "ולא ינבון קסומא" wohl Druckfehler für יגבון; "גברי עובדי כוכבים ומזלות" ist Zensurfassung (urspr. wohl גברי יון)
+- Zechariah 4:5: "ואמרית לי רבוני" (Wort 13), hebr. לא; vermutlich Druckfehler für לא (vgl. 4:13)
+- Zechariah 7:6: hinter "אתון" fehlt wohl "אכלין ואתון" (hebr. האכלים ואתם)
+- Zechariah 8:16: "ורינא" Druckfehler für ודינא
+- Zechariah 12:11: "וכמספר" (Wort 16) Druckfehler für וכמספד
+- Zechariah 14:3: "אנחותיה" (Wort 8) wohl Druckfehler für אגחותיה
+- Malachi 1:4: am Ende fehlt דיי nach לוט (hebr. זעם יהוה ohne Gegenstück)
+- Malachi 2:5: lückenhaft; nach "אוריתי שלים" fehlt wohl ודחיל מן קדמי ומן קדם (hebr. וייראני ומפני ohne Gegenstück)
+- Malachi 2:13: "בכן" (Wort 12) wohl Druckfehler für בכין (hebr. בכי)
