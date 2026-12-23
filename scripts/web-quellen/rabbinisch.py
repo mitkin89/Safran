@@ -3,41 +3,17 @@
 Bavli (vokalisiert, Goldschmidt, William Davidson), kleine Traktate, Jeruschalmi und Midraschim. Aufruf: rabbinisch.py <Ordner mit catalog.tsv und zip/>
 Ergebnis: rabbinisch/<Nr>.json.gz und rabbinisch/index.json. Nur Fassungen mit freier Lizenz; ohne Lizenzangabe allein der Abdruck gemeinfreier Vorlagen (OHNE).
 Kommentare zum Midrasch, moderne Werke und Doppelausgaben bleiben weg. Fußnoten und Anmerkungen mit Bezug zum Neuen Testament werden entfernt."""
-import csv,json,re,os,sys,zipfile,gzip,urllib.request,urllib.parse,hashlib,collections
-D=sys.argv[1]; H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'rabbinisch'); RAW='https://raw.githubusercontent.com/mitkin89/sefaria-mirror/main/'
-FREE={'Public Domain','PD','CC0','CC-BY','CC-BY-SA','CC-BY-NC'}
+import csv,json,re,os,sys,gzip,hashlib,collections
+from sefaria import FREE,FREMD,NT,z,clean,raus
+D=sys.argv[1]; H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'rabbinisch')
 OHNE={('Sifra','Venice 1545'),('Midrash Mishlei','מדרש משלי - שלמה באבער')} # Venedig 1545; Buber, Wilna 1893
 WEG=re.compile(r'^(Beur|Par Echad|Notes and|Buber footnotes|Footnotes on|Meir Ayin|Vilna Gaon|Yaakov Emden|Chafetz Chaim|Ra.avad|Chid|Etz Yosef|Matnot|Maharzu|Mishnat DeRabbi Eliezer on|Perush|Rashi on|Yedei|Yefeh|Learning to|Sifrei Zuta; |Ruth Rabbah \(Lerner|Ein Yaakov$|Midrash Yelamdenu)')
 NOT_EN={'Pirke de Rabbi Eliezer, trans. and annotated'} # Anmerkungen verweisen auf das NT; die Ausgabe ohne Anmerkungen gibt es auch
-FREMD=re.compile(r'\[(?!de\])[a-z]{2}\]\s*$'); NT=re.compile(r'\b(New Testament|N\. ?T\.|Neue[ns]? Testaments?|Jesus|Jesu\b|Christ(?!ian[a-z]* era)|Christian|christlich|Christen(?:tum|heit)?|Gospels?|Evangeli|Matth(?:ew|\.|äus)\s*\d|Luke\s+\d|Romans\s+\d|Corinthians|Galatians|Revelation\s+\d)')
 A=[r for r in csv.DictReader(open(D+'/catalog.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE) if re.match(r'json/(Midrash/(Aggadah|Halakhah)/|Talmud/Bavli/(Seder|Minor)|Talmud/Yerushalmi/Seder)',r['path']) and not r['path'].endswith('/merged.json') and not WEG.match(r['title'])]
 own=collections.defaultdict(set)
 for x in json.load(open(H+'/../../../app/bundled/manifest.json'))['items']: own[x['title']].add((x['kind'],x['versionTitle']))
 by=collections.defaultdict(list)
 for r in A: by[r['title']].append(r)
-Z={}
-def z(r):
-    p=D+'/zip/'+os.path.basename(r['archive'])
-    if not os.path.exists(p): print('lade',r['archive'],flush=True); open(p+'.t','wb').write(urllib.request.urlopen(RAW+urllib.parse.quote(r['archive']),timeout=300).read()); os.rename(p+'.t',p)
-    if p not in Z: Z[p]=zipfile.ZipFile(p)
-    n=Z[p].namelist(); m=[x for x in n if x==r['path']] or [x for x in n if x.endswith('/'.join(r['path'].split('/')[-3:]))]
-    return json.loads(Z[p].read(m[0]))
-raus=collections.Counter()
-def clean(t,k):
-    if isinstance(t,dict): return {a:clean(b,k) for a,b in t.items()}
-    if isinstance(t,list): return [clean(x,k) for x in t]
-    if not isinstance(t,str) or '<i class="footnote"' not in t or not NT.search(t): return t
-    # Fußnote = <sup class="footnote-marker">n</sup><i class="footnote">…</i>, innen dürfen weitere <i> stehen
-    out='';i=0
-    for m in re.finditer(r'(<sup class="footnote-marker">[^<]*</sup>)?\s*<i class="footnote">',t):
-        if m.start()<i: continue
-        d=1;j=m.end()
-        for n in re.finditer(r'<(/?)i\b[^>]*>',t[j:]):
-            d+=-1 if n[1] else 1
-            if d==0: e=j+n.end(); break
-        else: break
-        if NT.search(t[m.start():e]): out+=t[i:m.start()]; i=e; raus[k]+=1
-    return out+t[i:]
 leer=lambda t: sum(leer(x) for x in (t.values() if isinstance(t,dict) else t)) if isinstance(t,(list,dict)) else len(str(t or ''))
 os.makedirs(H,exist_ok=True); [os.remove(H+'/'+f) for f in os.listdir(H)]; idx=[]; tot=0; rest=collections.Counter()
 for t in sorted(by):

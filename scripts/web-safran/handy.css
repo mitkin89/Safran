@@ -76,6 +76,8 @@
 .handy #recent > * { min-height: 44px; display: flex; align-items: center; } .handy :is(#masoraPanel, #textcritPanel) .bar button, .handy .newtab button { min-width: 40px; min-height: 40px; }
 .handy.quer #hGriff { height: 34px !important; } .handy.quer #hGriff b { padding-top: 0; } .handy.quer body #dockTabs:not([hidden]) { top: calc(var(--hOben) + 34px) !important; height: 40px !important; } .handy.quer body aside.docked.docked:not([hidden]) { top: calc(var(--hOben) + 74px) !important; }
 
+/* Erklärungen beim Überfahren („Klick …, Rechtsklick …“) gibt es ohne Maus nicht; nach dem Antippen verdeckten sie den Text */
+.handy #tip { display: none !important; }
 /* ---------- Wort antippen ---------- */
 .handy :is(#wpop, #mishnahMorphPopup, #mishnahNotesPopup) { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: var(--hUnten) !important; width: auto !important; max-width: none !important; max-height: 46dvh !important; overflow-y: auto; box-sizing: border-box; border-radius: 16px 16px 0 0; border-width: 1px 0 0; box-shadow: 0 -4px 18px #0003; padding: 14px 16px; z-index: 65; font-size: 16px; display: flex; flex-direction: column; }
 /* zuerst Bedeutung und Wortkarte, danach Satzbau und Bezüge */

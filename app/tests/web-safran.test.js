@@ -63,3 +63,11 @@ test('Rabbinische Texte: ganzer Bavli mit Originaltext und Goldschmidt, Jeruscha
   assert.equal(new Set(E.filter(e => /^Jerusalem Talmud /.test(e.title) && e.kind === 'he').map(e => e.title)).size, 39); for (const t of ['Sifra', 'Sifrei Bamidbar', 'Sifrei Devarim', 'Midrash Tanchuma', 'Bereshit Rabbah', 'Mekhilta DeRabbi Yishmael']) assert.ok(have(t, 'he'), t);
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/rabbinisch/index.json'), 'utf8')); for (const x of idx) assert.match(x.license, /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title);
 });
+
+test('Weitere Texte: hebräische Fassung neben dem Deutschen, Mischna-Kommentare, Tosafot, Schulchan Aruch; nur freie Lizenzen', () => {
+  const E = Object.values(JSON.parse(TAB.lib['library.json']).entries), he = new Set(E.filter(e => e.kind === 'he').map(e => e.title)), de = new Set(E.filter(e => e.kind === 'de').map(e => e.title));
+  for (const t of de) if (/^(Mishneh Torah, |Kitzur Shulchan Arukh$|Guide for the Perplexed$|Sefer Kuzari$)/.test(t)) assert.ok(he.has(t), t);
+  for (const t of ['Tosafot on Shabbat', 'Bartenura on Mishnah Berakhot', 'Rambam on Mishnah Berakhot', 'Tosafot Yom Tov on Pirkei Avot', 'Shulchan Arukh, Choshen Mishpat', 'Tur', 'Sefer HaChinukh', 'Mishneh Torah, Vows']) assert.ok(he.has(t), t);
+  assert.ok(!E.some(e => e.title === 'Kuzari')); assert.ok(TAB.lib['links/by_book/Sefer Kuzari.tsv'] && TAB.lib['links/by_book/Tosafot on Shabbat.tsv']);
+  for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/weitere/index.json'), 'utf8'))) assert.match(x.license, /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title);
+});
