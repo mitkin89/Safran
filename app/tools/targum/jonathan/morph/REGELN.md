@@ -50,7 +50,7 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 
 ## Auftrag für Leser ab Josua
 1. REGELN.md ganz lesen, dann als Muster etwa 150 Zeilen aus `lesung/Haggai.1-2.txt`.
-2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj3/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den Zwölf Propheten, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
+2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj4/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den Zwölf Propheten, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
 3. Eine Datei je zugeteiltem Abschnitt: `lesung/<Buch>.<von>-<bis>.txt`; kapitelweise schreiben, damit bei Abbruch nichts verloren geht.
 4. Vor einem neuen Lexem `lex.py` (auch andere Schreibung, Wurzel, `en:`) und `python3 abgleich.py neu | grep …`: schon angesetzte neue Lexeme genau gleich übernehmen (Lexem/Wurzel/Bedeutung).
 5. Eigennamen: steht der Name im Lexikon, die Nummer nehmen und bei Bedarf `% DE Nummer=Name`; sonst `=Name//Deutsche Form` mit `nmpr`. Mehrteilige Ortsnamen (בית חורון, קרית יערים): jedes Wort mit demselben Namenslexem `=בית_חורון//Bet_Choron`; steht der Name im Lexikon (קרית ארבע 52f), die Nummer. Übersetzt der Targum den Namen (מישר, רמתא als „Ebene, Höhe“), dann das gewöhnliche Wort. Stammesbezeichnung ראובן, גד usw. `nmpr`; „Kanaaniter, Chittiter“ mit Artikel-Endung `subs`.
@@ -66,7 +66,7 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - Völkernamen mit Endung ‑אה/‑אי `subs`, ohne Endung `nmpr`.
 - Grenzbeschreibungen: נָפֵק, סָלֵק, נָחִית Partizip; נְפַק, סְלֵיק, נְחַת Perfekt, je nach Vokalen.
 - Zweite Lesung als Probe ohne Kenntnis der ersten: Josua 2 und 7, Richter 5 (Deboralied) und 14, zusammen 2.162 Wörter; Lexem 99,1 %, Form 97,5 %, alles zusammen 97,1 % gleich. Die meisten der 63 Abweichungen sind Ansatzfragen (Itpeel oder Itpaal, Genus); sechs Stellen wurden berichtigt oder mit einer Anmerkung versehen.
-- דיל + Suffix „mein, dein“ 2b1 `prep~…`; ירדנא 3ae `nmpr`; דלמא 13d `conj`. Samuel: Dateien `lesung/I_Samuel.<von>-<bis>.txt` und `lesung/II_Samuel.<von>-<bis>.txt`; Aufruf `python3 zeigen.py "I Samuel" 1`.
+- דיל + Suffix „mein, dein“ 2b1 `prep~…`; ירדנא 3ae `nmpr`; דלמא 13d `conj`. Zweiteilige Bücher: Dateien `lesung/I_Kings.<von>-<bis>.txt`, Aufruf `python3 zeigen.py "I Kings" 1`.
 
 ## Festlegungen aus Samuel
 - `skelett.py <Buch> …` stellt neue Lexeme neben ähnlich geschriebene; nach jedem Buch durchsehen und Doppeltes in `vereinheitlichen.py` eintragen.
@@ -74,3 +74,9 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - Mehrteilige Personennamen (עובד אדום) wie Ortsnamen: jedes Wort mit demselben Lexem.
 - גמירא vor בישתא ist Partizip „beschlossen“ (36f), sonst Nomen „Vernichtung“ (494).
 - Zweite Lesung als Probe ohne Kenntnis der ersten: I Samuel 2 und 25, II Samuel 11 und 23, zusammen 2.665 Wörter; Lexem 98,8 %, Form 98,3 %, alles zusammen 97,6 % gleich. Von den 64 Abweichungen führten drei zu einer Berichtigung (dazu I 23:8 und II 20:15), der Rest sind Ansatzfragen.
+
+## Festlegungen aus Könige
+- קְרֵיב „nahte sich“ Peal, קָרֵיב „brachte dar“ Pael. „Die Könige von“ (מלכי דבית), פתגמי, אידרי vor ד `c`, sonst bleibt es bei `e`.
+- Chilkija, Zidkija (auch צדקיהו), Achasja und Achasjahu getrennt, ebenso Joram/Jehoram, Joasch/Jehoasch. Ramot Gilead 14ff + 664; Ben-Hadad 85 + 6fd.
+- סְפַר „Buch der …“ 225, סְפַר „Ufer“ 5b6.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: I Könige 7 und 19, II Könige 4 und 19, zusammen 2.605 Wörter; Lexem 98,0 %, Form 97,8 %, alles zusammen 96,6 % gleich. Von den 89 Abweichungen betreffen 15 nur die Nennform eines neuen Wortes (קרונתא „Kapitell“); acht Wörter wurden berichtigt.
