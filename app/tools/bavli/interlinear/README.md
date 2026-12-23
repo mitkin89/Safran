@@ -1,10 +1,10 @@
 # Berachot: Goldschmidt und Pinner – Wortzuordnung im Test
 
-Gesicherter Zwischenstand auf ausdrücklichen Wunsch des Nutzers (17.11.2026). Die weitere Erfassung ist angehalten. Beide deutschen Lesetexte für **2a–10b** sind vollständig erhalten; **eine vollständige philologische Wortprüfung aller 18 Blattseiten wird nicht behauptet**.
+Gesicherter Zwischenstand auf ausdrücklichen Wunsch des Nutzers (17.11.2026). Für Goldschmidt geht die Erfassung seit 23.12.2026 in [../goldschmidt](../goldschmidt/README.md) weiter (4a–6b gelesen, Vorschläge erneuert); Pinner ist angehalten. Beide deutschen Lesetexte für **2a–10b** sind vollständig erhalten; **eine vollständige philologische Wortprüfung aller 18 Blattseiten wird nicht behauptet**.
 
-**2a–3b** sind in beiden Fassungen von Hand in kleine Wort-/Sinngruppen zugeordnet. Weitere gezielt geprüfte Stellen stehen unter anderem in 5a:3/10/16, der Huna-Erzählung 5b:17–20, 7a:30, 8a, 9a:13 und 10a:2–3/26/31. Die Daten enthalten den Prüfstatus je Gruppe. Von insgesamt **38.212 deutschen Wörtern** haben 9.313 eine geprüfte Zuordnung, 17.384 einen maschinellen Vorschlag und 11.515 eine offene Zuordnung. Das sind deutsche Wörter beider Fassungen zusammen, keine Zahl hebräischer Quellwörter.
+**2a–3b** sind in beiden Fassungen von Hand in kleine Wort-/Sinngruppen zugeordnet. Weitere gezielt geprüfte Stellen stehen unter anderem in 5a:3/10/16, der Huna-Erzählung 5b:17–20, 7a:30, 8a, 9a:13 und 10a:2–3/26/31. Die Daten enthalten den Prüfstatus je Gruppe. Von insgesamt **38.212 deutschen Wörtern** haben 14.852 eine geprüfte Zuordnung, 16.933 einen maschinellen Vorschlag und 6.427 eine offene Zuordnung. Das sind deutsche Wörter beider Fassungen zusammen, keine Zahl hebräischer Quellwörter.
 
-In Safran bei Berachot 2a–10b: **Wortzuordnung · Test**. Alternativ [preview.html](preview.html) lokal öffnen. Standardmäßig werden nur geprüfte Entsprechungen unterlegt; Vorschläge müssen ausdrücklich eingeblendet werden. Die vollständigen deutschen Lesetexte bleiben daneben sichtbar. Ein Klick verbindet die Wörter auch über abweichende Segmentgrenzen hinweg.
+In Safran stehen beide Übersetzungen im Lesefenster unter dem hebräischen Text (Knopf für das Interlinear, wie in der Mischna); gepunktet sind maschinelle Vorschläge, `?` offene Stellen, `+` geprüfte Übersetzerzusätze.
 
 ## Quellen und Methode
 
@@ -23,20 +23,20 @@ In Safran bei Berachot 2a–10b: **Wortzuordnung · Test**. Alternativ [preview.
 | 2b | 1541 | 0 | 0 |
 | 3a | 1488 | 0 | 0 |
 | 3b | 1770 | 0 | 0 |
-| 4a | 0 | 368 | 1110 |
-| 4b | 0 | 501 | 1439 |
-| 5a | 377 | 1533 | 811 |
-| 5b | 376 | 1070 | 633 |
-| 6a | 0 | 1238 | 823 |
-| 6b | 0 | 1455 | 956 |
-| 7a | 92 | 1899 | 1173 |
-| 7b | 18 | 1479 | 1015 |
-| 8a | 1706 | 447 | 178 |
-| 8b | 123 | 1135 | 476 |
-| 9a | 174 | 1216 | 539 |
-| 9b | 176 | 1511 | 523 |
-| 10a | 434 | 1577 | 908 |
-| 10b | 106 | 1955 | 931 |
+| 4a | 694 | 197 | 587 |
+| 4b | 913 | 266 | 761 |
+| 5a | 1428 | 853 | 440 |
+| 5b | 1172 | 566 | 341 |
+| 6a | 953 | 670 | 438 |
+| 6b | 1132 | 777 | 502 |
+| 7a | 92 | 2397 | 675 |
+| 7b | 18 | 1916 | 578 |
+| 8a | 1706 | 522 | 103 |
+| 8b | 123 | 1343 | 268 |
+| 9a | 174 | 1408 | 347 |
+| 9b | 176 | 1724 | 310 |
+| 10a | 434 | 1951 | 534 |
+| 10b | 106 | 2343 | 543 |
 
 Die Rekonstruktion prüft den vollständigen deutschen Wortlaut beider Fassungen auf jeder Blattseite. Alle Anker müssen innerhalb derselben Blattseite existieren. Auslassungen oder noch nicht zugeordnete hebräische Wörter werden nicht durch erzwungene Paarungen verdeckt.
 

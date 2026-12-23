@@ -2,7 +2,7 @@
 'use strict';
 const assert = require('assert'), fs = require('fs'), vm = require('vm');
 const B = require('../../bavli-core'), D = require('../../bavli-morph'), M = require('../../morph');
-const IL = require('../../bavli-il-data'), source = require('../../tools/bavli/berakhot/source.json');
+const source = require('../../tools/bavli/berakhot/source.json');
 class Element {
   constructor(tag = 'div', text = '') { this.tagName = tag; this._text = text; this.children = []; this.dataset = {}; this.style = {}; this.handlers = {}; this.className = ''; this.open = false; this.classList = { contains: x => this.className.split(' ').includes(x), add: x => { if (!this.classList.contains(x)) this.className += ' ' + x; }, remove: x => { this.className = this.className.split(' ').filter(c => c !== x).join(' '); }, toggle: (x, on) => { const yes = on == null ? !this.classList.contains(x) : on; this.classList[yes ? 'add' : 'remove'](x); return yes; } }; }
   get textContent() { return this._text + this.children.map(n => n.textContent).join(''); }
@@ -48,7 +48,6 @@ ctx.reader = { get view() { return ctx.view; } };
 const lib = fs.readFileSync('library-word-popup.js', 'utf8');
 const part = (from, to) => { const start = lib.indexOf(from), end = lib.indexOf(to, start); assert(start >= 0 && end > start); return lib.slice(start, end); };
 vm.runInContext(part('  let bavliP =', '  function showBavliForms('), ctx);
-vm.runInContext(fs.readFileSync('bavli-il-view.js', 'utf8'), ctx);
 const tick = () => new Promise(resolve => setImmediate(resolve));
 (async () => {
   // Jede vollständige Quellzeile ist zuordenbar, auch mit ausgeblendeter Punktierung.
@@ -74,20 +73,5 @@ const tick = () => new Promise(resolve => setImmediate(resolve));
   assert(popup.innerHTML.includes('Präfixkonjugation (Imperfekt)'));
   assert(popup.innerHTML.includes('Belegte Formen'));
   ctx.closeWpop();
-  // Derselbe Klick im echten Viewer ruft die Karte auf; sie muss IN der Top-Layer-Dialogbox liegen.
-  let pending;
-  ctx.window.BavliInterlinear.open(IL, '2a', { onWord: (w, anchor) => { pending = ctx.openBavliAnchor(w, anchor); } });
-  const dialog = document.getElementById('bavliInterlinear'), button = dialog.querySelectorAll('[data-anchor]').find(n => n.dataset.anchor === '2a:7/7');
-  assert(button);
-  const viewerBody = dialog.querySelector('.bil-body'); viewerBody.handlers.click({ target: button }); await pending;
-  popup = vm.runInContext('wpop', ctx); assert(popup && popup.parentElement === dialog, 'Morphologiekarte hinter dem modalen Fenster');
-  assert(popup.innerHTML.includes('Präfixkonjugation (Imperfekt)'));
-  assert(popup.innerHTML.includes('Belegte Formen'));
-  popup.onclick({ target: { closest: s => s === '.bvforms' ? { dataset: { i: '0' } } : null } });
-  assert(formCall && formCall[1] === 'תני');
-  viewerBody.handlers.click({ target: button }); await pending;
-  popup = vm.runInContext('wpop', ctx);
-  popup.onclick({ target: { closest: s => s === '.wdict' ? { dataset: { q: 'תני' } } : null } });
-  assert.strictEqual(dictQuery, 'תני'); assert.strictEqual(dialog.open, false);
-  console.log('Bavli-Klickwege: normale Ausgabe, modaler Viewer, sichtbare Morphologie, Formen und Wörterbuch geprüft.');
+  console.log('Bavli-Klickwege: normale Ausgabe, sichtbare Morphologie und Formen geprüft.');
 })().catch(err => { console.error(err); process.exitCode = 1; });

@@ -656,7 +656,7 @@ window.LibraryWordPopup = (() => {
 
   // Die Wortinfo bleibt beim Scrollen offen und schließt erst mit einem Klick außerhalb der Karte (oder ✕ / Esc, siehe unten).
   // Ein Klick auf ein anderes Wort öffnet dessen Karte (das übernimmt der Klick-Handler des Lesers).
-  const WORDS='.w[data-m],.wa[data-m],.wt[data-m],.wq[data-m],.wg,.syw[data-si],.smr-word,.cell[data-gt],.bil-heword';
+  const WORDS='.w[data-m],.wa[data-m],.wt[data-m],.wq[data-m],.wg,.syw[data-si],.smr-word,.cell[data-gt]';
   document.addEventListener('pointerdown',e=>{if(wpop&&e.target.isConnected&&!e.target.closest('#wpop')&&!(e.target.closest('#rOut')&&e.target.closest(WORDS)))closeWpop();},true);
   // Escape belongs to the topmost word popup; do not let the same key reach pane handlers.
   window.addEventListener('keydown', e => {

@@ -2,10 +2,34 @@
 (function (g) {
   'use strict';
   const versions = ['goldschmidt', 'pinner'];
+  // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
+  const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga' };
+  const file = title => title.replace(/[^A-Za-z]/g, '_');
+  // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
+  function expand(raw, title, base) {
+    const read = new Set(raw.read), pages = {};
+    Object.entries(raw.pages).forEach(([page, rows]) => {
+      const ready = base && base.pages[page]; if (ready) { pages[page] = ready; return; }
+      let built;
+      Object.defineProperty(pages, page, { enumerable: true, get() {
+        if (built) return built;
+        const he = [], goldschmidt = [];
+        rows.forEach(([hebrew, german], ri) => {
+          he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
+          if (german) german.split('|').forEach(g => {
+            const at = g.indexOf(':'), key = g.slice(0, at);
+            goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
+          });
+        });
+        return built = { he, goldschmidt };
+      } });
+    });
+    return { title, pages, versions: base ? base.versions : { goldschmidt: { label: 'Goldschmidt' } } };
+  }
   function indexPage(page) {
     const order = new Map(page.he.flat().map(([a], i) => [a, i]));
     const byWord = new Map(), groups = [];
-    versions.forEach(version => page[version].forEach((entry, i) => {
+    versions.forEach(version => (page[version] || []).forEach((entry, i) => {
       const anchors = [...entry.he].sort((a, b) => order.get(a) - order.get(b));
       const group = { ...entry, version, key: version + ':' + i, anchors, first: anchors[0] };
       groups.push(group);
@@ -15,76 +39,158 @@
   }
   const visible = (group, proposals) => group.status === 'reviewed' || proposals;
   const statusLabel = group => group.status === 'reviewed' ? (group.he.length ? 'Im Kontext geprüft' : 'Geprüfter Übersetzerzusatz') : group.status === 'machine' ? 'Maschineller Vorschlag · noch nicht im Kontext geprüft' : 'Zuordnung offen';
-  function open(data, initialPage, options = {}) {
-    const old = document.getElementById('bavliInterlinear'); if (old) old.remove();
-    const dialog = document.createElement('dialog'); dialog.id = 'bavliInterlinear'; dialog.className = 'bil-dialog';
-    const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-    const header = make('header', 'bil-header'), heading = make('h2', '', 'Berachot · Wortzuordnung · Test');
-    const select = make('select'); select.setAttribute('aria-label', 'Daf');
-    Object.keys(data.pages).forEach(page => { const opt = make('option', '', page); opt.value = page; select.append(opt); });
-    select.value = data.pages[initialPage] ? initialPage : Object.keys(data.pages)[0];
-    const label = make('label'), check = make('input'); check.type = 'checkbox'; label.append(check, document.createTextNode(' Maschinelle Vorschläge zeigen'));
-    const close = make('button', '', 'Schließen'); close.type = 'button'; close.onclick = () => dialog.close();
-    header.append(heading, select, label, close);
-    const notice = make('p', 'bil-notice', 'Nur im Kontext geprüfte Zuordnungen werden standardmäßig unterlegt. Punktiert: ungeprüfter Vorschlag. Gestrichelt: offen. Ein Klick verbindet die Wörter auch über Segmentgrenzen hinweg.');
-    const stats = make('p', 'muted'), body = make('div', 'bil-body'); dialog.append(header, notice, stats, body);
-    let current;
-    function paint() {
-      body.replaceChildren(); current = indexPage(data.pages[select.value]);
-      const page = data.pages[select.value], proposals = check.checked;
-      const count = status => current.groups.filter(x => x.status === status).reduce((n, x) => n + x.de.split(/\s+/).filter(Boolean).length, 0);
-      stats.textContent = `${select.value}: ${count('reviewed')} deutsche Wörter mit geprüfter Zuordnung · ${count('machine')} mit maschinellem Vorschlag · ${count('uncertain')} offen (beide Fassungen zusammen).`;
-      const hebrew = make('section', 'bil-he'); hebrew.lang = 'he'; hebrew.dir = 'rtl';
-      page.he.forEach((row, ri) => {
-        const line = make('div', 'bil-row'), num = make('span', 'bil-num', String(ri + 1)); line.append(num);
-        row.forEach(([anchor, word]) => {
-          const block = make('span', 'bil-word'), button = make('button', 'bil-heword', word); button.type = 'button'; button.dataset.anchor = anchor; button.title = anchor;
-          block.append(button);
-          versions.forEach(version => {
-            const beneath = make('span', 'bil-under bil-' + version); beneath.lang = 'de'; beneath.dir = 'ltr';
-            const matches = (current.byWord.get(anchor) || []).filter(x => x.version === version && visible(x, proposals));
-            matches.filter(x => x.first === anchor).forEach((group, i) => {
-              if (i) beneath.append(document.createTextNode(' … '));
-              const span = make('button', 'bil-piece bil-' + group.status, group.de); span.type = 'button'; span.dataset.group = group.key; span.title = data.versions[version].label + ' · ' + statusLabel(group) + ' · ' + group.anchors.join(', '); beneath.append(span);
-            });
-            if (!beneath.firstChild && matches.length) { const dot = make('button', 'bil-piece bil-cont', '↖'); dot.type = 'button'; dot.dataset.group = matches[0].key; dot.title = 'Teil derselben Wortgruppe · ' + statusLabel(matches[0]); beneath.append(dot); }
-            block.append(beneath);
-          });
-          line.append(block);
-        });
-        hebrew.append(line);
+  const consonants = s => String(s).normalize('NFD').replace(/[^א-ת]/g, '');
+  // Eine Blattseite nach Zeilen: jede deutsche Wortgruppe steht bei der Zeile, in der ihr erstes hebräisches Wort steht
+  // (Goldschmidt zieht manche Abschnitte in das Nachbarsegment); Gruppen ohne Gegenstück bleiben bei der vorigen.
+  function rowsOf(page, picks) {
+    const rows = page.he.map(() => []), at = a => { const m = /:(\d+)\/(\d+)$/.exec(a); return [m[1] - 1, m[2] - 1]; };
+    versions.filter(v => page[v] && picks.includes(v)).forEach(version => {
+      const groups = page[version]; let last = null;
+      const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : last);
+      let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i]) place[i] = next; }
+      groups.forEach((g, i) => {
+        const p = place[i]; if (!p) return;
+        const row = g.he.length ? p[0][0] : p[p.length - 1][0], words = g.he.length ? p.filter(x => x[0] === row).map(x => x[1]) : [];
+        rows[row].push({ version, order: i, de: g.de, status: g.status, note: g.note, words, after: g.he.length ? null : p[p.length - 1][1] });
       });
-      body.append(hebrew);
-      const translations = make('div', 'bil-translations');
-      versions.forEach(version => {
-        const section = make('section'), title = make('h3', 'bil-' + version, data.versions[version].label), text = make('p', 'bil-german'); text.lang = 'de'; text.dir = 'ltr';
-        current.groups.filter(x => x.version === version && x.de).forEach((group, i) => {
-          if (i) text.append(document.createTextNode(' '));
-          const span = make('span', 'bil-piece bil-' + group.status, group.de); span.dataset.group = group.key; span.title = statusLabel(group) + (group.anchors.length ? ' · ' + group.anchors.join(', ') : ' · kein Wortanker');
-          if (visible(group, proposals)) { span.tabIndex = 0; span.setAttribute('role', 'button'); } else span.classList.add('bil-inactive');
-          text.append(span);
-        });
-        section.append(title, text); translations.append(section);
-      });
-      body.append(translations);
-    }
-    function highlight(target) {
-      if (!target || target.classList.contains('bil-inactive')) return;
-      const keys = target.dataset.group ? new Set([target.dataset.group]) : new Set((current.byWord.get(target.dataset.anchor) || []).filter(x => visible(x, check.checked)).map(x => x.key));
-      const anchors = new Set(current.groups.filter(x => keys.has(x.key)).flatMap(x => x.anchors));
-      body.querySelectorAll('[data-anchor]').forEach(n => n.classList.toggle('bil-hit', anchors.has(n.dataset.anchor)));
-      body.querySelectorAll('[data-group]').forEach(n => n.classList.toggle('bil-hit', keys.has(n.dataset.group)));
-    }
-    body.addEventListener('click', e => {
-      const target = e.target.closest('[data-anchor], [data-group]');
-      highlight(target);
-      if (target && target.dataset.anchor && options.onWord) options.onWord(target, target.dataset.anchor);
     });
-    body.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset.group) { e.preventDefault(); highlight(e.target); } });
-    select.onchange = paint; check.onchange = paint;
-    dialog.addEventListener('close', () => dialog.remove(), { once: true });
-    document.body.append(dialog); paint(); dialog.showModal();
+    return rows;
   }
-  const api = { indexPage, visible, statusLabel, open };
+  // Zusammengehörige Wörter einer Zeile: [[erstes, letztes Wort, {Fassung: [Gruppen]}]]
+  function blocks(count, groups) {
+    const end = Array.from({ length: count }, (_, i) => i);
+    const runs = groups.map(g => { if (!g.words.length) return null; let e = g.words[0]; while (g.words.includes(e + 1)) e++; end[g.words[0]] = Math.max(end[g.words[0]], e); return e; });
+    const out = [];
+    for (let a = 0; a < count;) { let b = end[a]; for (let i = a; i <= b; i++) b = Math.max(b, end[i]); out.push([a, b, {}]); a = b + 1; }
+    const blockAt = i => out.find(([a, b]) => i >= a && i <= b);
+    groups.forEach((g, k) => {
+      const b = blockAt(g.words.length ? g.words[0] : g.after); if (!b) return;
+      (b[2][g.version] ||= []).push(g);
+      if (runs[k] != null) g.words.filter(i => i > runs[k]).forEach(i => { const c = blockAt(i); if (c && c !== b) ((c[2][g.version + ':weiter'] ||= []).push(g)); });
+    });
+    return out;
+  }
+  // Den angezeigten Text in Wörter (Leerraum-Grenzen) zerlegen; klickbare Wörter (.mhw, .w) und Fußnoten wandern unverändert mit.
+  function split(txt) {
+    const tokens = []; let current = null;
+    const put = (node, chain) => {
+      if (!current) { current = document.createElement('span'); current.className = 'gil-word'; tokens.push(current); }
+      let parent = current;
+      chain.forEach(el => { const last = parent.lastChild; if (last && last.gilFrom === el) parent = last; else { const copy = el.cloneNode(false); copy.gilFrom = el; parent.append(copy); parent = copy; } });
+      parent.append(node);
+    };
+    const walk = (node, chain) => {
+      for (const child of [...node.childNodes]) {
+        if (child.nodeType === 3) {
+          for (const part of child.data.split(/(\s+)/)) { if (!part) continue; if (/^\s/.test(part)) current = null; else put(document.createTextNode(part), chain); }
+        } else if (child.nodeType !== 1) continue;
+        else if (child.matches('.note, sup, br')) { if (!current) current = tokens[tokens.length - 1] || null; put(child, []); }
+        else if (child.matches('.mhw, .w')) put(child, chain);
+        else walk(child, [...chain, child]);
+      }
+    };
+    walk(txt, []);
+    return tokens;
+  }
+  function create(host) {
+    const { $, esc, getView, chapterOf } = host, tr = s => (g.I18N ? g.I18N.t(s) : s);
+    let picks = ['goldschmidt'], generation = 0;
+    try { const p = JSON.parse(localStorage.getItem('bavliInterlinear') || 'null'); if (Array.isArray(p)) picks = versions.filter(v => p.includes(v)); } catch { /* egal */ }
+    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner' };
+    const title = () => getView()?.group?.title;
+    const pageOf = view => { const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
+    const active = () => !!tractates[title()] && !!pageOf(getView());
+    const withPinner = (t, page) => t === 'Berakhot' && /^(?:[2-9]|10)[ab]$/.test(page);
+    const available = () => versions.filter(v => v === 'goldschmidt' || withPinner(title(), pageOf(getView())));
+    async function load(t, page) {
+      const name = file(t);
+      const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
+        withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null]);
+      return expand(raw, t, base).pages[page];
+    }
+    function render(txt, words, groups, row) {
+      const frag = document.createDocumentFragment(), shown = versions.filter(v => groups.some(x => x.version === v));
+      blocks(words.length, groups).forEach(([a, b, by]) => {
+        const block = document.createElement('span'), he = document.createElement('span'); block.className = 'gil-block'; he.className = 'gil-he';
+        for (let i = a; i <= b; i++) { words[i].dataset.gil = row + '/' + i; if (i > a) he.append(' '); he.append(words[i]); }
+        block.append(he);
+        shown.forEach(version => {
+          const line = document.createElement('span'); line.className = 'gil-de gil-' + version; line.lang = 'de'; line.dir = 'ltr';
+          let prev = null;
+          // Aufeinanderfolgende Wörter ohne Gegenstück stehen als eine Gruppe
+          const pieces = (by[version] || []).sort((x, y) => x.order - y.order).reduce((all, x) => {
+            const last = all[all.length - 1];
+            if (last && !last.words.length && !x.words.length && last.status === x.status && x.order === last.end + 1) { last.de += ' ' + x.de; last.end = x.order; } else all.push({ ...x, end: x.order });
+            return all;
+          }, []);
+          pieces.forEach(x => {
+            if (prev != null) line.append(x.order === prev + 1 ? ' ' : ' … '); prev = x.end;
+            const piece = document.createElement('span'); piece.className = 'gil-piece gil-' + x.status + (x.words.length ? '' : ' gil-free'); piece.textContent = x.de;
+            piece.dataset.words = x.words.join(','); piece.dataset.row = row; piece.title = LABEL[version] + ' · ' + tr(statusLabel({ status: x.status, he: x.words })); line.append(piece);
+          });
+          if (prev == null && by[version + ':weiter']) { const more = document.createElement('span'); more.className = 'gil-piece gil-more'; more.textContent = '…'; more.dataset.words = by[version + ':weiter'][0].words.join(','); more.dataset.row = row; line.append(more); }
+          block.append(line);
+        });
+        frag.append(block, ' ');
+      });
+      txt.replaceChildren(frag); txt.classList.add('gil');
+    }
+    async function refresh() {
+      const token = ++generation; if (!active()) return;
+      const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picks.includes(v)), root = $('#rOut');
+      $('#ilBtn').hidden = false; $('#ilBtn').classList.toggle('on', use.length > 0);
+      root.querySelectorAll('.gil-notice, .illeg').forEach(n => n.remove());
+      if (!use.length) return;
+      const data = await load(t, page);
+      if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
+      const rows = rowsOf(data, use); let done = 0, failed = 0;
+      for (const cell of root.querySelectorAll('.cell[data-k="he"][data-rel]')) {
+        const label = cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
+        if (!txt || !data.he[r]) continue;
+        if (txt.classList.contains('gil')) { done++; continue; }
+        const expected = data.he[r].map(([, w]) => consonants(w));
+        const shown = (() => { const c = txt.cloneNode(true); c.querySelectorAll('.note, sup').forEach(n => n.remove()); return c.textContent.trim().split(/\s+/).map(consonants); })();
+        if (!expected.some(Boolean) || shown.length !== expected.length || shown.some((w, i) => w !== expected[i])) { failed++; continue; } // andere Textfassung: nichts zuordnen
+        const words = split(txt); if (words.length !== expected.length) { failed++; continue; }
+        render(txt, words, rows[r], r); done++;
+      }
+      if (!done && !failed) return;
+      const states = new Set(use.flatMap(v => (data[v] || []).map(x => x.status))), notice = document.createElement('p'); notice.className = 'gil-notice muted';
+      notice.textContent = tr(!done ? 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.' : !states.has('machine') && !states.has('uncertain') ? 'Deutsch: Seite Wort für Wort gelesen.' : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
+      const head = root.querySelector('.row.head'); if (head) head.after(notice); else root.prepend(notice);
+      if (done && use.length > 1) legend(use, notice);
+    }
+    function legend(use, notice) {
+      const leg = document.createElement('div'); leg.className = 'illeg';
+      use.forEach(v => {
+        const b = document.createElement('button'), pic = host.portraitOf?.(PIC[v]); b.type = 'button'; b.className = 'illc'; b.dataset.i = v === 'goldschmidt' ? '2' : '7'; b.title = tr('Klick: dieses Werk ausblenden');
+        b.innerHTML = (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<i></i>') + esc(LABEL[v]); b.onclick = () => choose(v, false); leg.append(b);
+      });
+      notice.before(leg);
+    }
+    function menu() {
+      return '<div class="ilpH"><b>' + esc(tr('Interlinear')) + '</b></div>' + available().map(v => { const pic = host.portraitOf?.(PIC[v]);
+        return '<label class="ilpR" data-i="' + (v === 'goldschmidt' ? 2 : 7) + '"><input type="checkbox" value="' + v + '"' + (picks.includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(LABEL[v]) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
+        '<p class="muted ilpN">' + esc(tr('Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
+    }
+    async function choose(value, on) {
+      const view = getView();
+      picks = value === 'all' ? [...versions] : value === 'none' ? [] : versions.filter(v => v === value ? on : picks.includes(v));
+      try { localStorage.setItem('bavliInterlinear', JSON.stringify(picks)); } catch { /* egal */ }
+      await host.reload(view);
+      if (getView() === view && !$('#ilPop').hidden) $('#ilPop').innerHTML = menu();
+    }
+    $('#rOut').addEventListener('click', e => {
+      const root = $('#rOut'), piece = e.target.closest('.gil-piece'), word = e.target.closest('.gil-word');
+      const was = (piece || word)?.classList.contains('gil-hit');
+      root.querySelectorAll('.gil-hit').forEach(n => n.classList.remove('gil-hit'));
+      if (!piece && !word || was) return;
+      const txt = e.target.closest('.gil'), hit = new Set(piece ? piece.dataset.words.split(',').filter(Boolean) : [word.dataset.gil.split('/')[1]]);
+      txt.querySelectorAll('.gil-piece').forEach(p => { const ws = p.dataset.words.split(','); if (p === piece || ws.some(w => w && hit.has(w))) { p.classList.add('gil-hit'); if (!piece) ws.forEach(w => hit.add(w)); } });
+      txt.querySelectorAll('.gil-word').forEach(w => { if (hit.has(w.dataset.gil.split('/')[1])) w.classList.add('gil-hit'); });
+    });
+    return { active, refresh, menu, choose, invalidate: () => { generation++; } };
+  }
+  const api = { tractates, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);

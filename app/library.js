@@ -1064,8 +1064,12 @@
     refreshMorph:()=>mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh()),
     remember:()=>rememberKinds(),reload:async expected=>{if(view===expected)await loadView();},
   });
+  const bavliInterlinearUI = window.BavliInterlinear.create({
+    $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),
+    reload:async expected=>{if(view===expected)await loadView();},
+  });
   const interlinearUI = window.LibraryInterlinear.create({
-    $, $$, esc, cache, getView: () => view, portraitOf, mishnah: mishnahReaderUI,
+    $, $$, esc, cache, getView: () => view, portraitOf, mishnah: mishnahReaderUI, bavli: bavliInterlinearUI,
     afterRefresh:()=>{displayUI.taamLayout();updateVersionInterlinear();},
     openSamaritan: w => wordPopupUI.openSamaritanWord(w),
     openGreek: async (w,source) => {await wordPopupUI.loadGM();return wordPopupUI.openGreekApparatus(w,{...source,start:window.GMorph.words(source.prefix).length});},
@@ -1077,14 +1081,6 @@
   });
   function ilRefresh() { return interlinearUI.refresh(); }
   function ilTagCell(cell, segments) { return interlinearUI.tagCell(cell, segments); }
-  $('#bavliIlBtn').onclick = async () => {
-    const current = view && view.sections && view.sections[view.idx];
-    const page = current && apChap(current);
-    try {
-      const data = await wordCardsUI.lazyScript('bavli-il-data.js', () => window.BAVLI_IL);
-      window.BavliInterlinear.open(data, page, { onWord: openBavliAnchor });
-    } catch (err) { alert(I18N.t('Wortzuordnung nicht geladen: {}', err.message)); }
-  };
   // Die Kapitel-Auswahl ist nur so breit wie der gewählte Eintrag
   let fitSpan = null;
   function fitSection() {
