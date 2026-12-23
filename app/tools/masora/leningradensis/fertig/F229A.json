@@ -1,0 +1,897 @@
+{
+ "mp": [
+  {
+   "stelle": "24:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:12",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:13",
+   "woerter": [
+    10
+   ],
+   "note": "ב כת כן",
+   "de": "Zweimal so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist nicht eindeutig: Genau diese Schreibung mit כ steht nur hier. Vermutlich ist die Schreibung עוללת mit Jes 17,6 gemeint; auch Mi 7,1 (כעללת) kommt in Frage."
+  },
+  {
+   "stelle": "24:15",
+   "woerter": [
+    3
+   ],
+   "note": "ב חד חס",
+   "de": "Zweimal, davon einmal defektiv.",
+   "belege": [
+    "1Sam 28:6",
+    "Isa 24:15"
+   ]
+  },
+  {
+   "stelle": "24:16",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Sam 23:1",
+    "Isa 24:16",
+    "Ps 119:54",
+    "Job 35:10"
+   ]
+  },
+  {
+   "stelle": "24:16",
+   "woerter": [
+    14
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Isa 24:16",
+    "Hab 1:13",
+    "Prov 2:22",
+    "Prov 11:3",
+    "Prov 23:28"
+   ],
+   "bemerkung": "Der Kringel steht über dem ersten, defektiv geschriebenen Wort; gezählt sind die Stellen mit voller Schreibung, darunter das zweite בוגדים dieses Verses. Ps 25,3 (mit Artikel) zählt nicht mit."
+  },
+  {
+   "stelle": "24:18",
+   "woerter": [
+    8
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: העולה steht plene 15-mal, außerhalb der Chronik siebenmal. Das Zahlzeichen könnte auch ה sein."
+  },
+  {
+   "stelle": "24:18",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 7:11",
+    "Isa 24:18",
+    "Nah 2:7"
+   ]
+  },
+  {
+   "stelle": "24:18",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:19",
+   "woerter": [
+    1
+   ],
+   "note": "ל מלעל",
+   "de": "Einmalig, mit Betonung auf der vorletzten Silbe.",
+   "belege": []
+  },
+  {
+   "stelle": "24:19",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:19",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:19",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:20",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:20",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 24:20",
+    "Ezek 36:12",
+    "Job 20:9",
+    "Job 38:11"
+   ]
+  },
+  {
+   "stelle": "24:20",
+   "woerter": [
+    12
+   ],
+   "note": "ב כת כן",
+   "de": "Zweimal so geschrieben.",
+   "belege": [
+    "Isa 24:20",
+    "Job 38:11"
+   ]
+  },
+  {
+   "stelle": "24:22",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:22",
+    "Hos 10:10"
+   ]
+  },
+  {
+   "stelle": "24:22",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:22",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:22",
+    "Eccl 12:4"
+   ]
+  },
+  {
+   "stelle": "24:22",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:22",
+    "Lam 1:3"
+   ]
+  },
+  {
+   "stelle": "24:22",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:22",
+    "Jer 23:4"
+   ]
+  },
+  {
+   "stelle": "24:23",
+   "woerter": [
+    1
+   ],
+   "note": "ס ט",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (Nr. 9).",
+   "belege": [],
+   "bemerkung": "Unter dem ס steht ein großes ט, wohl die Nummer des Leseabschnitts."
+  },
+  {
+   "stelle": "24:23",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 25:1",
+    "Ps 30:2",
+    "Ps 145:1"
+   ]
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    11
+   ],
+   "note": "ו חס וכל אורית דכות",
+   "de": "Sechsmal defektiv, und in der ganzen Tora ebenso.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Außerhalb der Tora finden sich vier defektive Stellen (1 Sam 26,13; Jes 57,9; Jer 23,23; Ps 38,12). Hier selbst steht das Wort plene."
+  },
+  {
+   "stelle": "25:2",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 23:13",
+    "Isa 25:2"
+   ]
+  },
+  {
+   "stelle": "25:5",
+   "woerter": [
+    2
+   ],
+   "note": "ב כפלגי מים",
+   "de": "Zweimal; die andere Stelle: „wie Wasserbäche“ (Jes 32,2).",
+   "belege": [
+    "Isa 25:5",
+    "Isa 32:2"
+   ]
+  },
+  {
+   "stelle": "25:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב להם",
+   "de": "Zweimal; die andere Stelle: „an ihnen“ (Dtn 31,4).",
+   "belege": [
+    "Deut 31:4",
+    "Isa 25:6"
+   ]
+  },
+  {
+   "stelle": "25:6",
+   "woerter": [
+    13
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "25:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל רא פס",
+   "de": "Einmalig am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die zweite Abkürzung ist undeutlich; ein Leser las דג statt רא."
+  },
+  {
+   "stelle": "25:7",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ב וכל מגלה דכות",
+   "de": "Zweimal, und in der ganzen Megilla (Ester) ebenso.",
+   "belege": [
+    "Isa 25:7",
+    "Ps 99:2"
+   ],
+   "bemerkung": "In Ester steht die Wendung 1,16 (mit ו) und 9,2."
+  },
+  {
+   "stelle": "25:7",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Deut 26:19",
+    "Isa 14:26",
+    "Isa 25:7",
+    "Isa 34:2",
+    "Jer 25:9",
+    "Jer 25:13",
+    "Jer 36:2",
+    "Obad 1:15",
+    "Zech 7:14",
+    "1Chr 14:17"
+   ],
+   "bemerkung": "Die Zahl geht auf, wenn ועל כל הגוים (Jer 25,9; 36,2) mitzählt."
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 4:3",
+    "1Sam 7:8",
+    "Isa 25:9"
+   ]
+  },
+  {
+   "stelle": "25:9",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 25:9",
+    "Ps 90:14",
+    "Ps 118:24",
+    "Song 1:4"
+   ]
+  },
+  {
+   "stelle": "25:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:10",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "25:10",
+   "woerter": [
+    12
+   ],
+   "note": "במו ק",
+   "de": "Zu lesen (Qere): „במו“.",
+   "belege": []
+  },
+  {
+   "stelle": "25:10",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:31",
+    "Isa 25:10"
+   ]
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Patach.",
+   "belege": [],
+   "bemerkung": "Das Vokalzeichen steht unter dem Zahlzeichen."
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Patach.",
+   "belege": [],
+   "bemerkung": "Das Vokalzeichen steht unter dem Zahlzeichen."
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Chr 5:13",
+    "2Chr 23:13",
+    "Isa 26:1",
+    "Isa 30:29",
+    "Eccl 12:4"
+   ]
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: עז mit Qamets steht im Bibeltext achtmal, unter anderem Jes 25,3. Das Vokalzeichen steht unter dem Zahlzeichen."
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    13
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "2Chr 8:5",
+    "Isa 26:1",
+    "Ps 51:20"
+   ]
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    14
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [
+    "2Sam 20:15",
+    "1Kgs 21:23",
+    "Isa 26:1",
+    "Obad 1:20",
+    "Lam 2:8"
+   ]
+  },
+  {
+   "stelle": "26:2",
+   "woerter": [
+    7
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht zwar sechsmal (auch Ps 12,2; 31,24; Spr 13,17; 14,5; 20,6), defektiv aber nur hier."
+  },
+  {
+   "stelle": "26:3",
+   "woerter": [
+    2
+   ],
+   "note": "ב לבו",
+   "de": "Zweimal; die andere Stelle: „sein Herz“ (Ps 112,8).",
+   "belege": [
+    "Isa 26:3",
+    "Ps 112:8"
+   ]
+  },
+  {
+   "stelle": "26:3",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 26:3",
+    "Ps 112:7"
+   ]
+  },
+  {
+   "stelle": "26:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב שמו",
+   "de": "Zweimal; die andere Stelle: „sein Name“ (Ps 68,5).",
+   "belege": [
+    "Isa 26:4",
+    "Ps 68:5"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "24:15",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "באורים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "גם בחלמות גם באורים",
+     [
+      "1Sam 28:6"
+     ]
+    ],
+    [
+     "על כן באורים",
+     [
+      "Isa 24:15"
+     ]
+    ],
+    [
+     "קדמי מל",
+     [],
+     "Das erste plene."
+    ]
+   ]
+  },
+  {
+   "stelle": "24:16",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "זמרות ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ונעים זמרות ישראל",
+     [
+      "2Sam 23:1"
+     ]
+    ],
+    [
+     "מכנף הארץ",
+     [
+      "Isa 24:16"
+     ]
+    ],
+    [
+     "זמרות היו לי חקיך",
+     [
+      "Ps 119:54"
+     ]
+    ],
+    [
+     "נתן זמרות בלילה",
+     [
+      "Job 35:10"
+     ]
+    ],
+    [
+     "וחד בזמרות נריע לו",
+     [
+      "Ps 95:2"
+     ],
+     "Und einmal mit ב."
+    ],
+    [
+     "מכנף הארץ זמרת כת",
+     [
+      "Isa 24:16"
+     ],
+     "Hier זמרת geschrieben."
+    ],
+    [
+     "ושארא זמרות",
+     [],
+     "Die übrigen זמרות."
+    ]
+   ],
+   "bemerkung": "Die Zahl liegt unter einem Fleck; die Randnote zum selben Wort nennt ebenfalls vier."
+  },
+  {
+   "stelle": "24:20",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "ולא תסיף ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "נוע תנוע",
+     [
+      "Isa 24:20"
+     ]
+    ],
+    [
+     "עין שזפתו",
+     [
+      "Job 20:9"
+     ]
+    ],
+    [
+     "לשכלם",
+     [
+      "Ezek 36:12"
+     ]
+    ],
+    [
+     "עד פה תבוא ולא תוסיף",
+     [
+      "Job 38:11"
+     ]
+    ]
+   ],
+   "bemerkung": "In Ez 36,12 hat der gedruckte Text ולא תוסף."
+  },
+  {
+   "stelle": "25:1",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "ארוממך ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אודה שמך כי עשית פלא עצ",
+     [
+      "Isa 25:1"
+     ]
+    ],
+    [
+     "כי דליתני ולא שמחת",
+     [
+      "Ps 30:2"
+     ]
+    ],
+    [
+     "תהלה לדוד ארוממך",
+     [
+      "Ps 145:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "25:12",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "חומתיך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "עד רדת חמתיך",
+     [
+      "Deut 28:52"
+     ]
+    ],
+    [
+     "ומבצר",
+     [
+      "Isa 25:12"
+     ]
+    ],
+    [
+     "קדמ חס ו",
+     [],
+     "Das erste defektiv, ohne ו."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:1",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "חומות ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "ישועה",
+     [
+      "Isa 26:1"
+     ]
+    ],
+    [
+     "ערי מצור חומות",
+     [
+      "2Chr 8:5"
+     ]
+    ],
+    [
+     "היטיבה ברצונך",
+     [
+      "Ps 51:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "26:2",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "ויבא יא רפ",
+     [],
+     "Elfmal mit einfachem „und“ (ohne Dagesch)."
+    ],
+    [
+     "ויבא העם",
+     [
+      "1Sam 4:3"
+     ]
+    ],
+    [
+     "גוי צדיק",
+     [
+      "Isa 26:2"
+     ]
+    ],
+    [
+     "ויאת",
+     [
+      "Isa 41:25"
+     ]
+    ],
+    [
+     "ויבא שדד",
+     [
+      "Jer 48:8"
+     ]
+    ],
+    [
+     "כגשם",
+     [
+      "Hos 6:3"
+     ]
+    ],
+    [
+     "מלך הכבוד",
+     [
+      "Ps 24:7"
+     ]
+    ],
+    [
+     "וחביר",
+     [
+      "Ps 24:9"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "כמוה נר רשעים",
+     [
+      "Job 21:17"
+     ]
+    ],
+    [
+     "מנצר ב ב",
+     [
+      "Dan 11:7"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "מלך הצפון",
+     [
+      "Dan 11:15"
+     ]
+    ],
+    [
+     "כגשם מלך הכבוד מל ו",
+     [
+      "Hos 6:3",
+      "Ps 24:7"
+     ],
+     "Plene mit ו."
+    ]
+   ],
+   "bemerkung": "Die Deutung von כמוה („ebenso“) ist nicht sicher; ein Leser las כמה."
+  },
+  {
+   "stelle": "26:3",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "בטוח ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי בך בטוח",
+     [
+      "Isa 26:3"
+     ]
+    ],
+    [
+     "נכון לבו בטוח",
+     [
+      "Ps 112:7"
+     ]
+    ],
+    [
+     "קדמי מל",
+     [],
+     "Das erste plene."
+    ]
+   ]
+  }
+ ]
+}

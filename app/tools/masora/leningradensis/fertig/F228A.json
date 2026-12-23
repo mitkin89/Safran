@@ -1,0 +1,810 @@
+{
+ "mp": [
+  {
+   "stelle": "21:14",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich nur Jes 21,14 und Jer 12,9."
+  },
+  {
+   "stelle": "21:14",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 22:11",
+    "Isa 21:14",
+    "Jer 11:19"
+   ]
+  },
+  {
+   "stelle": "21:14",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 23:5",
+    "Isa 21:14",
+    "Ps 68:26",
+    "Ps 119:148",
+    "Neh 13:2"
+   ]
+  },
+  {
+   "stelle": "21:15",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "21:15",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:1",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 22:1",
+    "Isa 57:7",
+    "Prov 31:29"
+   ]
+  },
+  {
+   "stelle": "22:1",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 22:1",
+    "Mic 2:12",
+    "Song 4:7"
+   ]
+  },
+  {
+   "stelle": "22:2",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 22:2",
+    "Zech 4:7",
+    "Job 36:29",
+    "Job 39:7"
+   ]
+  },
+  {
+   "stelle": "22:2",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 22:2",
+    "Prov 7:11",
+    "Prov 9:13"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen ist offenbar aus ל (einmalig) in ג verbessert. Die Zahl drei passt."
+  },
+  {
+   "stelle": "22:3",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:3",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:4",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht zu sehen; in derselben Zeile ist auch תאיצו einmalig."
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht auch Jes 18,2 und 18,7. Vermutlich ist die Verbindung מהומה ומבוסה gemeint."
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    12
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "22:5",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:5",
+    "Ezek 23:23"
+   ]
+  },
+  {
+   "stelle": "22:6",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:6",
+    "Job 39:23"
+   ]
+  },
+  {
+   "stelle": "22:6",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:6",
+    "Zeph 2:14"
+   ]
+  },
+  {
+   "stelle": "22:7",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:9",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 22:9",
+    "Ps 4:8",
+    "Ps 25:19"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "22:11",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:11",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht am Zeilenende nach אדני. Welche Wortgruppe zweimal vorkommen soll, ist offen."
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:12",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:9",
+    "Isa 22:14"
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 35:33",
+    "Isa 22:14",
+    "Isa 27:9",
+    "Prov 16:6"
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 3:3",
+    "Gen 3:4",
+    "Isa 22:14",
+    "Ps 82:7"
+   ]
+  },
+  {
+   "stelle": "22:15",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 23:6",
+    "Isa 22:16",
+    "Isa 53:9"
+   ]
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 5:15",
+    "Isa 10:1",
+    "Isa 22:16"
+   ],
+   "bemerkung": "Gezählt sind drei verschieden punktierte Formen."
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht zu sehen; die Note könnte auch zu חצבי in der Zeile darüber gehören."
+  },
+  {
+   "stelle": "22:17",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:18",
+    "Isa 29:3"
+   ]
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    11
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Gen 49:31",
+    "Deut 32:52",
+    "Deut 34:4",
+    "Judg 16:27",
+    "Isa 22:18",
+    "Isa 55:10",
+    "Jer 18:2",
+    "Jer 27:22"
+   ]
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 15:4",
+    "2Kgs 23:11",
+    "Isa 22:18",
+    "Song 6:12"
+   ],
+   "bemerkung": "Ex 15,4 ist defektiv geschrieben."
+  },
+  {
+   "stelle": "22:18",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:19",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:19",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:21",
+    "Ps 145:13"
+   ]
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    12
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Num 4:34",
+    "Num 4:38",
+    "Num 4:46",
+    "2Sam 9:2",
+    "1Kgs 10:12",
+    "2Chr 9:11",
+    "Isa 22:21",
+    "Isa 58:1",
+    "Jer 21:11",
+    "Jer 35:18"
+   ]
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    1
+   ],
+   "note": "ס ח",
+   "de": "Seder 8: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Das ח unter dem Seder-Zeichen ist wohl die Zahl des Seders."
+  },
+  {
+   "stelle": "22:23",
+   "woerter": [
+    6
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 22:23",
+    "Jer 52:32",
+    "Ps 9:5",
+    "Ps 132:11",
+    "Ps 132:12",
+    "Neh 3:7"
+   ]
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 30:19",
+    "Isa 22:24"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "22:2",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "תשאות ד וכת כן וסימנהון",
+     [],
+     "Viermal, und so geschrieben; die Merkworte dazu:"
+    ],
+    [
+     "הראשה",
+     [
+      "Zech 4:7"
+     ]
+    ],
+    [
+     "מלאה",
+     [
+      "Isa 22:2"
+     ]
+    ],
+    [
+     "נוגש",
+     [
+      "Job 39:7"
+     ]
+    ],
+    [
+     "סכותו",
+     [
+      "Job 36:29"
+     ]
+    ]
+   ],
+   "bemerkung": "Das letzte Stichwort ist eng geschrieben; gemeint ist סכתו (Hi 36,29)."
+  },
+  {
+   "stelle": "22:13",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "הרג ג וסימנהון",
+     [],
+     "Dreimal; die Merkworte dazu:"
+    ],
+    [
+     "הרגני נא הרג אם מצאתי",
+     [
+      "Num 11:15"
+     ]
+    ],
+    [
+     "תהרגנו ידך תהיה בו בראשנה",
+     [
+      "Deut 13:10"
+     ]
+    ],
+    [
+     "בקר ושחוט",
+     [
+      "Isa 22:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "יכפר ד וחס",
+     [],
+     "Viermal, und defektiv geschrieben."
+    ],
+    [
+     "ולארץ לא יכפר לדם אשר",
+     [
+      "Num 35:33"
+     ]
+    ],
+    [
+     "לכן בזאת יכפר עון יעקב",
+     [
+      "Isa 27:9"
+     ]
+    ],
+    [
+     "בחסד",
+     [
+      "Prov 16:6"
+     ]
+    ],
+    [
+     "יכפר העון הזה",
+     [
+      "Isa 22:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:14",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "תמותון ד ג חסירין וחד מל",
+     [],
+     "Viermal: dreimal defektiv und einmal plene."
+    ],
+    [
+     "ומפרי העץ אשר",
+     [
+      "Gen 3:3"
+     ]
+    ],
+    [
+     "ויאמר הנחש אל האשה",
+     [
+      "Gen 3:4"
+     ]
+    ],
+    [
+     "אם יכפר",
+     [
+      "Isa 22:14"
+     ]
+    ],
+    [
+     "אכן כאדם",
+     [
+      "Ps 82:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Plene steht das Wort in Ps 82,7."
+  },
+  {
+   "stelle": "22:16",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "קברו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "איש ממנו את קברו",
+     [
+      "Gen 23:6"
+     ]
+    ],
+    [
+     "חצבי מרום קברו",
+     [
+      "Isa 22:16"
+     ]
+    ],
+    [
+     "ויתן את רשעים קברו",
+     [
+      "Isa 53:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:21",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "וממשלתך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והלבשתיו כתנתך ואבנטך",
+     [
+      "Isa 22:21"
+     ]
+    ],
+    [
+     "וממשלתך בכל דור ודור",
+     [
+      "Ps 145:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "22:24",
+   "woerter": [
+    14,
+    15
+   ],
+   "teile": [
+    [
+     "ועד כל ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ולא נעדר להם",
+     [
+      "1Sam 30:19"
+     ]
+    ],
+    [
+     "ותלו עליו כל כלי בית אביו",
+     [
+      "Isa 22:24"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Bibeltext lautet das zweite Stichwort „כל כבוד בית אביו“."
+  }
+ ]
+}

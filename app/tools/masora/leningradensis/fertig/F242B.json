@@ -1,0 +1,863 @@
+{
+ "mp": [
+  {
+   "stelle": "57:20",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 57:20",
+    "Jer 6:23",
+    "Jer 50:42",
+    "Lam 2:13"
+   ]
+  },
+  {
+   "stelle": "57:20",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:20",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:21",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:1",
+   "woerter": [
+    11
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht im Bibeltext 17-mal, in genau dieser Form zehnmal."
+  },
+  {
+   "stelle": "58:1",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Num 16:26",
+    "Isa 58:1",
+    "Mic 7:19"
+   ],
+   "bemerkung": "Weitere Stellen nennt die große Masora am oberen Rand als eigene Gruppen; sie sind in der Zahl nicht enthalten."
+  },
+  {
+   "stelle": "58:2",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:2"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "58:2",
+   "woerter": [
+    15
+   ],
+   "note": "ל זק קמ",
+   "de": "Einmalig mit Zakef und Qamets.",
+   "belege": [],
+   "bemerkung": "Die Noten zu diesem und dem nächsten Wort stehen am Rand in umgekehrter Reihenfolge."
+  },
+  {
+   "stelle": "58:2",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:2",
+    "Ps 35:11"
+   ]
+  },
+  {
+   "stelle": "58:3",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:3",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:4",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 58:4",
+    "Prov 13:10",
+    "Prov 17:19"
+   ],
+   "bemerkung": "Gezählt ist das Wort im Sinn von „Streit“."
+  },
+  {
+   "stelle": "58:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 21:18",
+    "Isa 58:4"
+   ]
+  },
+  {
+   "stelle": "58:5",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:5",
+    "Isa 58:6"
+   ]
+  },
+  {
+   "stelle": "58:5",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 32:18",
+    "Isa 58:5"
+   ]
+  },
+  {
+   "stelle": "58:5",
+   "woerter": [
+    10
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv geschrieben findet sich das Wort nur in Jes 58,5 und Hi 41,12."
+  },
+  {
+   "stelle": "58:6",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:6",
+    "Ps 73:4"
+   ]
+  },
+  {
+   "stelle": "58:6",
+   "woerter": [
+    7
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "58:6",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 58:6",
+    "Isa 58:9"
+   ],
+   "bemerkung": "In Jes 58,6 steht das Wort zweimal."
+  },
+  {
+   "stelle": "58:7",
+   "woerter": [
+    11
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "1Sam 19:24",
+    "Isa 58:7",
+    "Job 1:21"
+   ],
+   "bemerkung": "In Hi 1,21 steht das Wort zweimal."
+  },
+  {
+   "stelle": "58:7",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:7",
+    "Ps 55:2"
+   ]
+  },
+  {
+   "stelle": "58:8",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:9",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 58:6",
+    "Isa 58:9"
+   ],
+   "bemerkung": "In Jes 58,6 steht das Wort zweimal."
+  },
+  {
+   "stelle": "58:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:12",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:13",
+   "woerter": [
+    2
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 24:6",
+    "Deut 24:13",
+    "Judg 5:29",
+    "2Kgs 18:24",
+    "Isa 36:9",
+    "Isa 58:13",
+    "Ps 74:11",
+    "Ps 89:44",
+    "Job 15:13",
+    "Lam 3:64"
+   ]
+  },
+  {
+   "stelle": "58:13",
+   "woerter": [
+    4
+   ],
+   "note": "ח חס",
+   "de": "Achtmal defektiv.",
+   "belege": [
+    "Deut 28:65",
+    "Deut 29:4",
+    "Josh 5:15",
+    "Isa 58:13",
+    "Jer 38:22",
+    "Ps 91:12",
+    "Ps 121:3",
+    "Prov 4:26"
+   ]
+  },
+  {
+   "stelle": "58:13",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 58:13",
+    "Prov 3:15"
+   ]
+  },
+  {
+   "stelle": "58:13",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "58:13",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort kommt nur hier vor. Vermutlich ist „חפצך“ gemeint, das in 1 Kön 5,22 und Jes 58,13 steht."
+  },
+  {
+   "stelle": "58:14",
+   "woerter": [
+    1
+   ],
+   "note": "ס כג",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (der 23.).",
+   "belege": [],
+   "bemerkung": "Unter dem ס steht die Zahl; nach dem כ ist ein Buchstabe getilgt und darunter durch ג ersetzt."
+  },
+  {
+   "stelle": "58:14",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Deut 32:13",
+    "Isa 58:14",
+    "Mic 1:3"
+   ]
+  },
+  {
+   "stelle": "58:14",
+   "woerter": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 1:20",
+    "Isa 40:5",
+    "Isa 58:14"
+   ]
+  },
+  {
+   "stelle": "59:1",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:2",
+    "Isa 59:1"
+   ]
+  },
+  {
+   "stelle": "59:2",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "59:2",
+   "woerter": [
+    9
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Josh 24:19",
+    "Isa 59:2",
+    "Jer 5:25",
+    "Ezek 21:29"
+   ]
+  },
+  {
+   "stelle": "59:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "59:4",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 59:4",
+    "Isa 66:16",
+    "Jer 2:35",
+    "Jer 25:31",
+    "Prov 29:9"
+   ]
+  },
+  {
+   "stelle": "59:4",
+   "woerter": [
+    14
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "59:5",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "59:5",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "59:5",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 30:6",
+    "Isa 42:14",
+    "Isa 59:5",
+    "Job 20:16"
+   ]
+  },
+  {
+   "stelle": "59:6",
+   "woerter": [
+    9
+   ],
+   "note": "יא כת י",
+   "de": "Elfmal mit Jod geschrieben.",
+   "belege": [
+    "Isa 59:6",
+    "Ps 8:4",
+    "Ps 45:2",
+    "Ps 107:24",
+    "Ps 111:2",
+    "Ps 111:7",
+    "Ps 118:17",
+    "Ps 138:8",
+    "Eccl 2:4",
+    "Eccl 2:11",
+    "2Chr 34:25"
+   ]
+  },
+  {
+   "stelle": "59:7",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 27:33",
+    "Isa 5:20",
+    "Isa 59:7",
+    "Prov 1:16"
+   ]
+  },
+  {
+   "stelle": "59:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "57:20",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "כים ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "והרשעים כים נגרש",
+     [
+      "Isa 57:20"
+     ]
+    ],
+    [
+     "כים יהמה",
+     [
+      "Jer 6:23"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Jer 50:42"
+     ]
+    ],
+    [
+     "כי גדול כים שברך",
+     [
+      "Lam 2:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "58:1",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "חטאתם ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "פן תספו בכל",
+     [
+      "Num 16:26"
+     ]
+    ],
+    [
+     "קרא בגרון",
+     [
+      "Isa 58:1"
+     ]
+    ],
+    [
+     "ותשליך במצולות ים",
+     [
+      "Mic 7:19"
+     ]
+    ],
+    [
+     "וכל יזכר ופקד",
+     [
+      "Jer 14:10",
+      "Hos 8:13",
+      "Hos 9:9"
+     ],
+     "Und alle Stellen mit „gedenken“ und „ahnden“."
+    ],
+    [
+     "ומן אחרי מות עד והיתה זאת לכם",
+     [
+      "Lev 16:16",
+      "Lev 16:21",
+      "Lev 16:34"
+     ],
+     "Und von „nach dem Tod“ (Lev 16,1) bis „und dies sei euch“ (Lev 16,34):"
+    ],
+    [
+     "דכותהון",
+     [],
+     "ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "58:5",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ענות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "קול ענות אנכי",
+     [
+      "Exod 32:18"
+     ]
+    ],
+    [
+     "יום ענות אדם נפשו",
+     [
+      "Isa 58:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "58:6",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "חרצבות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "פתח חרצבות רשע התר",
+     [
+      "Isa 58:6"
+     ]
+    ],
+    [
+     "כי אין חרצבות למותם",
+     [
+      "Ps 73:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "58:7",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Die Stichworte „ויצו“ und „מרודים“ sind undeutlich geschrieben.",
+   "teile": [
+    [
+     "תביא יג",
+     [],
+     "13-mal."
+    ],
+    [
+     "החי",
+     [
+      "Gen 6:19"
+     ]
+    ],
+    [
+     "בכורי",
+     [
+      "Exod 23:19"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Exod 34:26"
+     ]
+    ],
+    [
+     "ובמלאת",
+     [
+      "Lev 12:6"
+     ]
+    ],
+    [
+     "אתנן",
+     [
+      "Deut 23:19"
+     ]
+    ],
+    [
+     "תועבה",
+     [
+      "Deut 7:26"
+     ]
+    ],
+    [
+     "מראשית",
+     [
+      "Deut 26:2"
+     ]
+    ],
+    [
+     "ויצו",
+     [
+      "Deut 31:23"
+     ]
+    ],
+    [
+     "עשרת",
+     [
+      "1Sam 17:18"
+     ]
+    ],
+    [
+     "זעקה",
+     [
+      "Jer 18:22"
+     ]
+    ],
+    [
+     "מרודים",
+     [
+      "Isa 58:7"
+     ]
+    ],
+    [
+     "במשפט",
+     [
+      "Job 14:3"
+     ]
+    ],
+    [
+     "ממרחק",
+     [
+      "Prov 31:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "58:9",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "„Ohne Dagesch“ meint hier das ו mit Schwa („und er wird sagen“) gegenüber „und er sagte“. Das Ende von „הצילני“ ist undeutlich.",
+   "teile": [
+    [
+     "ויאמר ו רפ וסימנהון",
+     [],
+     "Sechsmal ohne Dagesch, und ihre Merkwörter sind:"
+    ],
+    [
+     "הצילני",
+     [
+      "Isa 44:17"
+     ]
+    ],
+    [
+     "השלום",
+     [
+      "2Kgs 9:17"
+     ]
+    ],
+    [
+     "המרבה",
+     [
+      "Hab 2:6"
+     ]
+    ],
+    [
+     "תשוע",
+     [
+      "Isa 58:9"
+     ]
+    ],
+    [
+     "יחום",
+     [
+      "Isa 44:16"
+     ]
+    ],
+    [
+     "אדם",
+     [
+      "Ps 58:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "58:10",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Der Eigenname Serach ist nicht mitgezählt.",
+   "teile": [
+    [
+     "וזרח ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "משעיר",
+     [
+      "Deut 33:2"
+     ]
+    ],
+    [
+     "בחשך",
+     [
+      "Isa 58:10"
+     ]
+    ],
+    [
+     "השמש",
+     [
+      "Eccl 1:5"
+     ]
+    ]
+   ]
+  }
+ ]
+}

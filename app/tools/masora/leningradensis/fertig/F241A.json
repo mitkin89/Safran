@@ -1,0 +1,852 @@
+{
+ "mp": [
+  {
+   "stelle": "52:13",
+   "woerter": [
+    5
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Exod 25:28",
+    "2Kgs 20:17",
+    "Isa 2:2",
+    "Isa 6:1",
+    "Isa 39:6",
+    "Isa 52:13",
+    "Isa 57:7",
+    "Isa 57:15",
+    "Jer 51:9",
+    "Amos 4:2",
+    "Mic 4:1",
+    "Dan 11:12"
+   ]
+  },
+  {
+   "stelle": "52:14",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:15",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 16:14",
+    "Isa 52:15"
+   ]
+  },
+  {
+   "stelle": "52:15",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 9:21",
+    "Exod 21:13",
+    "Deut 11:2",
+    "Isa 52:15",
+    "Ezek 18:18",
+    "Mic 3:5",
+    "Zeph 1:6",
+    "Neh 10:31"
+   ]
+  },
+  {
+   "stelle": "53:1",
+   "woerter": [
+    3
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht so nur hier. Gezählt sind vielleicht defektive Formen von שמועה mit Endung."
+  },
+  {
+   "stelle": "53:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:2",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:2",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:3",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 53:3",
+    "Ps 141:4",
+    "Prov 8:4"
+   ]
+  },
+  {
+   "stelle": "53:3",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:3",
+   "woerter": [
+    13
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Isa 53:3",
+    "Isa 53:4"
+   ]
+  },
+  {
+   "stelle": "53:4",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 53:3",
+    "Isa 53:4"
+   ]
+  },
+  {
+   "stelle": "53:4",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist Jer 18,21, dort mit Jod geschrieben (מכי); siehe die Masora magna am oberen Rand."
+  },
+  {
+   "stelle": "53:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל חס",
+   "de": "Einmalig defektiv.",
+   "belege": []
+  },
+  {
+   "stelle": "53:6",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:7",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 13:6",
+    "1Sam 14:24",
+    "Isa 3:5",
+    "Isa 53:7"
+   ]
+  },
+  {
+   "stelle": "53:7",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 53:7",
+    "Ezek 14:7"
+   ]
+  },
+  {
+   "stelle": "53:7",
+   "woerter": [
+    9
+   ],
+   "note": "ב זקף",
+   "de": "Zweimal mit dem Akzent Zaqef.",
+   "belege": []
+  },
+  {
+   "stelle": "53:8",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 3:23",
+    "Judg 17:2",
+    "2Kgs 2:10",
+    "Isa 52:5",
+    "Isa 53:8"
+   ]
+  },
+  {
+   "stelle": "53:8",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 53:8",
+    "Esth 2:1",
+    "2Chr 26:21"
+   ]
+  },
+  {
+   "stelle": "53:9",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 23:6",
+    "Isa 22:16",
+    "Isa 53:9"
+   ]
+  },
+  {
+   "stelle": "53:9",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 53:9",
+    "Ps 119:136",
+    "Job 16:17"
+   ]
+  },
+  {
+   "stelle": "53:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:10",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "53:11",
+   "woerter": [
+    4
+   ],
+   "note": "ב זקף קמצ",
+   "de": "Zweimal mit dem Akzent Zaqef und mit Qamets.",
+   "belege": [
+    "Isa 53:11",
+    "Hab 2:5"
+   ]
+  },
+  {
+   "stelle": "53:11",
+   "woerter": [
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 53:11",
+    "Esth 4:3",
+    "Dan 9:27",
+    "Dan 11:33"
+   ],
+   "bemerkung": "Ein Leser las ו (sechs); die Buchstabenform und die Zahl der so punktierten Stellen sprechen für ד."
+  },
+  {
+   "stelle": "53:12",
+   "woerter": [
+    1
+   ],
+   "note": "ג בט",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": []
+  },
+  {
+   "stelle": "53:12",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 20:18",
+    "Lev 20:19",
+    "Isa 53:12"
+   ]
+  },
+  {
+   "stelle": "54:1",
+   "woerter": [
+    9
+   ],
+   "note": "ג בט",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": [],
+   "bemerkung": "Gezählt ist vermutlich die Betonung auf der ersten Silbe; die beiden anderen Stellen sind nicht sicher bestimmt."
+  },
+  {
+   "stelle": "54:1",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 13:20",
+    "Isa 54:1",
+    "Lam 1:13"
+   ],
+   "bemerkung": "Plene geschrieben ist das Wort nur hier."
+  },
+  {
+   "stelle": "54:2",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:2",
+    "Mic 1:16"
+   ],
+   "bemerkung": "In Mi 1,16 ist das Wort defektiv geschrieben."
+  },
+  {
+   "stelle": "54:2",
+   "woerter": [
+    4
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Mit Endungen und Vorsilben finden sich nur sechs plene geschriebene Stellen, dazu der Eigenname in 1 Chr 2,18. Der Buchstabe kann auch ה (fünf) sein."
+  },
+  {
+   "stelle": "54:3",
+   "woerter": [
+    7
+   ],
+   "note": "ל זקף קמצ",
+   "de": "Einmalig mit dem Akzent Zaqef und mit Qamets.",
+   "belege": []
+  },
+  {
+   "stelle": "54:4",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht dreimal plene (Jes 54,4; Jer 2,36; Zef 3,11). Vermutlich ist die Verbindung לא תבושי gezählt, die nur in Jes 54,4 und Zef 3,11 steht."
+  },
+  {
+   "stelle": "54:5",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:5",
+   "woerter": [
+    13
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der erste Buchstabe ist mit dem Alef verbunden und nicht ganz sicher; im Bibeltext finden sich 20 Stellen."
+  },
+  {
+   "stelle": "54:6",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 14:2",
+    "Isa 54:6"
+   ]
+  },
+  {
+   "stelle": "54:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:7",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:7",
+    "Hos 2:21"
+   ]
+  },
+  {
+   "stelle": "54:7",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:8",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:8",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:8",
+    "Isa 60:10"
+   ]
+  },
+  {
+   "stelle": "54:9",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:9"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "54:9",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Isa 36:10",
+    "Isa 54:9"
+   ]
+  },
+  {
+   "stelle": "54:10",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 54:10",
+    "Isa 59:21",
+    "Jer 31:36"
+   ]
+  },
+  {
+   "stelle": "54:10",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "54:10",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 1:8",
+    "Isa 54:10"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "52:10",
+   "woerter": [
+    14
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "ישועת ה וסימנהון",
+     [],
+     "Fünfmal, und dies sind ihre Merkworte."
+    ],
+    [
+     "התיצבו וראו את ישועת יהוה",
+     [
+      "Exod 14:13"
+     ]
+    ],
+    [
+     "חשף יהוה",
+     [
+      "Isa 52:10"
+     ]
+    ],
+    [
+     "מי יתן מציון ישועת ישראל",
+     [
+      "Ps 14:7"
+     ]
+    ],
+    [
+     "זכר",
+     [
+      "Ps 98:3"
+     ]
+    ],
+    [
+     "בזאת",
+     [
+      "2Chr 20:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "53:4",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "נגוע ב ומל",
+     [],
+     "Zweimal, und plene geschrieben."
+    ],
+    [
+     "חשבנוהו",
+     [
+      "Isa 53:4"
+     ]
+    ],
+    [
+     "ואהי נגוע כל היום",
+     [
+      "Ps 73:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "53:4",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "מכה ב חד כת ה וח כת כי",
+     [],
+     "Zweimal: einmal mit He geschrieben (מכה) und einmal mit Jod (מכי)."
+    ],
+    [
+     "אלהים",
+     [
+      "Isa 53:4"
+     ]
+    ],
+    [
+     "חרב",
+     [
+      "Jer 18:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "53:5",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "מוסר יב",
+     [],
+     "Zwölfmal."
+    ],
+    [
+     "ובחברתו",
+     [
+      "Isa 53:5"
+     ]
+    ],
+    [
+     "ובאחת",
+     [
+      "Jer 10:8"
+     ]
+    ],
+    [
+     "מאהביך",
+     [
+      "Jer 30:14"
+     ]
+    ],
+    [
+     "במתניהם",
+     [
+      "Job 12:18"
+     ]
+    ],
+    [
+     "כלמתי",
+     [
+      "Job 20:3"
+     ]
+    ],
+    [
+     "השכל",
+     [
+      "Prov 1:3"
+     ]
+    ],
+    [
+     "שמע",
+     [
+      "Prov 1:8"
+     ]
+    ],
+    [
+     "הקשיבו",
+     [
+      "Prov 4:1"
+     ]
+    ],
+    [
+     "וכעכס",
+     [
+      "Prov 7:22"
+     ]
+    ],
+    [
+     "ולץ",
+     [
+      "Prov 13:1"
+     ]
+    ],
+    [
+     "ינאץ",
+     [
+      "Prov 15:5"
+     ]
+    ],
+    [
+     "ענוה",
+     [
+      "Prov 15:33"
+     ]
+    ],
+    [
+     "וכל דסמיך לאדכר כות",
+     [],
+     "Und ebenso überall, wo das Wort neben dem Gottesnamen steht."
+    ]
+   ]
+  },
+  {
+   "stelle": "53:7",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "נגש ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ואיש ישראל נגש",
+     [
+      "1Sam 14:24"
+     ]
+    ],
+    [
+     "איש ישראל",
+     [
+      "1Sam 13:6"
+     ]
+    ],
+    [
+     "ורהבו הנער",
+     [
+      "Isa 3:5"
+     ]
+    ],
+    [
+     "נענה",
+     [
+      "Isa 53:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "53:8",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "נגזר ג וסימנהון",
+     [],
+     "Dreimal, und dies sind ihre Merkworte."
+    ],
+    [
+     "מבית יהוה",
+     [
+      "2Chr 26:21"
+     ]
+    ],
+    [
+     "מארץ חיים",
+     [
+      "Isa 53:8"
+     ]
+    ],
+    [
+     "זכר את ושתי את אשר עשתה",
+     [
+      "Esth 2:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "53:12",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Das erste Wort des letzten Stichworts sieht wie וסות aus; gemeint ist wohl תחת wie im Bibeltext.",
+   "teile": [
+    [
+     "הערה ג וסימנהון",
+     [],
+     "Dreimal, und dies sind ihre Merkworte."
+    ],
+    [
+     "כי את שארו",
+     [
+      "Lev 20:19"
+     ]
+    ],
+    [
+     "מקורה הערה",
+     [
+      "Lev 20:18"
+     ]
+    ],
+    [
+     "וסות אשר הערה למות",
+     [
+      "Isa 53:12"
+     ]
+    ]
+   ]
+  }
+ ]
+}

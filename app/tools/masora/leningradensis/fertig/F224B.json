@@ -1,0 +1,734 @@
+{
+ "mp": [
+  {
+   "stelle": "10:18",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 19:23",
+    "Isa 10:18",
+    "Isa 37:24"
+   ],
+   "bemerkung": "Gezählt ist כרמלו; mit ו am Anfang steht es nur hier."
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    1
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "10:20",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 21:15",
+    "Isa 10:20"
+   ]
+  },
+  {
+   "stelle": "10:21",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל רא פסוק",
+   "de": "Einmalig am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht zwischen שאר und יעקב, also nicht am Versanfang. Vermutlich ist das erste Wort des Verses gemeint: Nur hier beginnt ein Vers mit שאר."
+  },
+  {
+   "stelle": "10:22",
+   "woerter": [
+    13
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht שוטף neunmal plene und einmal defektiv."
+  },
+  {
+   "stelle": "10:23",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 10:23",
+    "Isa 28:22",
+    "Dan 9:27"
+   ]
+  },
+  {
+   "stelle": "10:23",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:24",
+   "woerter": [
+    10
+   ],
+   "note": "ה חס בסיפ",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 6:1",
+    "Isa 10:24",
+    "Isa 20:6",
+    "Isa 26:21",
+    "Isa 37:16"
+   ]
+  },
+  {
+   "stelle": "10:26",
+   "woerter": [
+    9
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Plene steht der Name im Bibeltext nur dreimal (Ri 7,25 zweimal; Jes 10,26)."
+  },
+  {
+   "stelle": "10:26",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 10:24",
+    "Isa 10:26",
+    "Amos 4:10"
+   ]
+  },
+  {
+   "stelle": "10:28",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 14:2",
+    "Isa 10:28"
+   ]
+  },
+  {
+   "stelle": "10:29",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:30",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:30",
+    "Isa 12:6"
+   ],
+   "unsicher": true,
+   "bemerkung": "Ohne Kringel. Die Zahl passt zu צהלי, aber auch zu ועגל (Jes 11,6) auf gleicher Höhe in der nächsten Spalte (Lev 9,3; Jes 11,6)."
+  },
+  {
+   "stelle": "10:30",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:30",
+    "Mic 1:2"
+   ]
+  },
+  {
+   "stelle": "10:32",
+   "woerter": [
+    8
+   ],
+   "note": "בת ק",
+   "de": "Zu lesen (Qere): „בת“.",
+   "belege": []
+  },
+  {
+   "stelle": "10:33",
+   "woerter": [
+    2,
+    3,
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 1:24",
+    "Isa 3:1",
+    "Isa 10:16",
+    "Isa 10:33",
+    "Isa 19:4"
+   ]
+  },
+  {
+   "stelle": "10:33",
+   "woerter": [
+    6
+   ],
+   "note": "ל כת א",
+   "de": "Einmalig mit א geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:33",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:34",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "11:1",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 11:1",
+    "Prov 14:3"
+   ]
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 11:2",
+    "Prov 1:29"
+   ]
+  },
+  {
+   "stelle": "11:3",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב צרי",
+   "de": "Zweimal mit Tsere.",
+   "belege": [
+    "Isa 11:3",
+    "Ezek 23:16"
+   ],
+   "bemerkung": "Unter der Zahl steht nur das Vokalzeichen."
+  },
+  {
+   "stelle": "11:3",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 11:3",
+    "Job 21:22",
+    "Job 22:13"
+   ]
+  },
+  {
+   "stelle": "11:4",
+   "woerter": [
+    5
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: במישור steht viermal plene, מישור mit allen Vorsilben elfmal."
+  },
+  {
+   "stelle": "11:4",
+   "woerter": [
+    14
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 35:19",
+    "Num 35:21",
+    "1Sam 5:11",
+    "1Kgs 1:51",
+    "1Kgs 19:17",
+    "Isa 11:4",
+    "Job 9:23"
+   ],
+   "bemerkung": "In 1 Kön 19,17 steht das Wort zweimal."
+  },
+  {
+   "stelle": "11:5",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:7",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 11:7",
+    "Isa 65:25",
+    "Job 40:15"
+   ]
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    4
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "11:8",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:10",
+   "woerter": [
+    14
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Isa 11:10",
+    "Zech 9:1"
+   ]
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    1
+   ],
+   "note": "ח בטע בסיפ",
+   "de": "Achtmal mit diesem Akzent in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 11:11",
+    "Hos 11:1"
+   ]
+  },
+  {
+   "stelle": "11:11",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "11:12",
+   "woerter": [
+    1
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl ist klein geschrieben; andere Lesungen waren יח und ח. Zu יז stimmt der Bibeltext: hebräisches וְנָשָׂא mit ש steht dort 17-mal."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "10:20",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "ונשען ב פתח",
+     [],
+     "Zweimal mit Patach."
+    ],
+    [
+     "לגבול מואב",
+     [
+      "Num 21:15"
+     ]
+    ],
+    [
+     "ונשען על יהוה",
+     [
+      "Isa 10:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:24",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "יככה ג וסימנהון",
+     [],
+     "Dreimal, und das sind die Stichworte."
+    ],
+    [
+     "בשבט יככה",
+     [
+      "Isa 10:24"
+     ]
+    ],
+    [
+     "נפש",
+     [
+      "Jer 40:15"
+     ]
+    ],
+    [
+     "יומם השמש לא יככה",
+     [
+      "Ps 121:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:28",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "במגרון ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "תחת הרמון",
+     [
+      "1Sam 14:2"
+     ]
+    ],
+    [
+     "עבר",
+     [
+      "Isa 10:28"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:30",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "הקשיבי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לישה",
+     [
+      "Isa 10:30"
+     ]
+    ],
+    [
+     "ארץ ומלואה",
+     [
+      "Mic 1:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:34",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "והלבנון ה וסימנהון",
+     [],
+     "Fünfmal, und das sind die Stichworte."
+    ],
+    [
+     "ארץ הכנעני",
+     [
+      "Deut 1:7"
+     ]
+    ],
+    [
+     "אעברה",
+     [
+      "Deut 3:25"
+     ]
+    ],
+    [
+     "כל המקום",
+     [
+      "Deut 11:24"
+     ]
+    ],
+    [
+     "מהמדבר",
+     [
+      "Josh 1:4"
+     ]
+    ],
+    [
+     "באדיר",
+     [
+      "Isa 10:34"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:2",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "ויראת יהוה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "רוח דעת ויראת יהוה",
+     [
+      "Isa 11:2"
+     ]
+    ],
+    [
+     "תחת כי שנאו דעת",
+     [
+      "Prov 1:29"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "11:4",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "ימית ח וסימנהון",
+     [],
+     "Achtmal, und das sind die Stichworte."
+    ],
+    [
+     "הרצח",
+     [
+      "Num 35:19"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Num 35:21"
+     ],
+     "Und die verwandte Stelle."
+    ],
+    [
+     "ישבע לי",
+     [
+      "1Kgs 1:51"
+     ]
+    ],
+    [
+     "והנמלט ב בו",
+     [
+      "1Kgs 19:17"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "שוט",
+     [
+      "Job 9:23"
+     ]
+    ],
+    [
+     "שפתיו",
+     [
+      "Isa 11:4"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "הרצח ist undeutlich geschrieben. Die Stichworte ergeben nur sieben Stellen; es fehlt 1 Sam 5,11."
+  },
+  {
+   "stelle": "11:7",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "תרעינה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ופרה ודב תרעינה",
+     [
+      "Isa 11:7"
+     ]
+    ],
+    [
+     "מרמס",
+     [
+      "Ezek 34:19"
+     ]
+    ],
+    [
+     "ומרעה שמן",
+     [
+      "Ezek 34:14"
+     ]
+    ]
+   ],
+   "bemerkung": "מרמס ist undeutlich geschrieben."
+  },
+  {
+   "stelle": "11:10",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "מנחתו ד חס בליש",
+     [],
+     "Viermal defektiv in dieser Wortbedeutung."
+    ],
+    [
+     "וירא מנוחה כי טוב",
+     [
+      "Gen 49:15"
+     ]
+    ],
+    [
+     "דבר אדני המלך",
+     [
+      "2Sam 14:17"
+     ]
+    ],
+    [
+     "והיתה",
+     [
+      "Isa 11:10"
+     ]
+    ],
+    [
+     "ודמשק",
+     [
+      "Zech 9:1"
+     ]
+    ]
+   ],
+   "bemerkung": "והיתה ist undeutlich geschrieben. Das Stichwort מנוחה steht in der Note plene, obwohl es um die defektive Schreibung geht."
+  }
+ ]
+}

@@ -1,0 +1,872 @@
+{
+ "mp": [
+  {
+   "stelle": "28:24",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:24",
+   "woerter": [
+    5
+   ],
+   "note": "ג חס בנב",
+   "de": "Dreimal defektiv [ bei den Propheten ].",
+   "belege": [],
+   "unsicher": true,
+   "status": "partial",
+   "bemerkung": "Die Abkürzung בנב ist nicht sicher aufzulösen, und die drei Stellen lassen sich nicht bestimmen."
+  },
+  {
+   "stelle": "28:25",
+   "woerter": [
+    15
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "28:27",
+   "woerter": [
+    10
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "28:28",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:28",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:28",
+   "woerter": [
+    8
+   ],
+   "note": "ב חד פת",
+   "de": "Zweimal, davon einmal mit Patach.",
+   "belege": [
+    "Deut 7:23",
+    "Isa 28:28"
+   ]
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 26:5",
+    "Isa 29:1"
+   ]
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 29:1",
+    "Jer 7:21"
+   ]
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:2",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 29:2",
+    "Ezra 8:16"
+   ]
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 22:18",
+    "Isa 29:3"
+   ]
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 23:22",
+    "Isa 29:3"
+   ]
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    7
+   ],
+   "note": "ו כת כן",
+   "de": "Sechsmal so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So geschrieben finden sich vier Stellen (Lev 26,9; 1 Sam 2,35; 2 Sam 7,12; Jes 29,3)."
+  },
+  {
+   "stelle": "29:4",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:4",
+    "Job 8:19"
+   ],
+   "bemerkung": "In Jes 29,4 steht das Wort zweimal."
+  },
+  {
+   "stelle": "29:4",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:5",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In Jes 5,24 steht dasselbe Wort mit anderen Vokalen."
+  },
+  {
+   "stelle": "29:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext finden sich zwölf Stellen; neun sind es ohne die drei mit folgendem צבאות (Jes 8,18; 28,29; 29,6), zu denen dieser Vers aber selbst gehört."
+  },
+  {
+   "stelle": "29:6",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 29:6",
+    "Ezek 38:8"
+   ]
+  },
+  {
+   "stelle": "29:6",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:6",
+    "Isa 30:30",
+    "Isa 33:14"
+   ]
+  },
+  {
+   "stelle": "29:7",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:7",
+    "Ps 73:20",
+    "Job 20:8"
+   ]
+  },
+  {
+   "stelle": "29:8",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 29:8",
+    "Ps 107:9"
+   ]
+  },
+  {
+   "stelle": "29:8",
+   "woerter": [
+    25
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Num 31:42",
+    "Isa 29:7",
+    "Isa 29:8"
+   ]
+  },
+  {
+   "stelle": "29:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:9",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:10",
+   "woerter": [
+    13
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Lev 10:6",
+    "Deut 29:9",
+    "Isa 29:10",
+    "Ezek 24:23",
+    "Ps 24:7",
+    "Ps 24:9"
+   ]
+  },
+  {
+   "stelle": "29:11",
+   "woerter": [
+    13
+   ],
+   "note": "ספר ק",
+   "de": "Zu lesen (Qere): „ספר“.",
+   "belege": []
+  },
+  {
+   "stelle": "29:12",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: על אשר steht im Bibeltext 33-mal. Der Kringel steht zwischen beiden Wörtern."
+  },
+  {
+   "stelle": "29:13",
+   "woerter": [
+    5
+   ],
+   "note": "ל בס",
+   "de": "Einmalig [ in diesem Buch ].",
+   "belege": [],
+   "unsicher": true,
+   "status": "partial",
+   "bemerkung": "Ein Leser las בש. In dieser Form (Nifal, mit Schin) steht das Wort in Jesaja nur hier."
+  },
+  {
+   "stelle": "29:13",
+   "woerter": [
+    19
+   ],
+   "note": "ב עגלה",
+   "de": "Zweimal; die andere Stelle: „Jungkuh“ (Hos 10,11).",
+   "belege": [
+    "Isa 29:13",
+    "Hos 10:11"
+   ],
+   "bemerkung": "Ein Kringel ist nicht zu sehen, und die Note steht eine Zeile höher; das Stichwort עגלה sichert den Bezug."
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    3
+   ],
+   "note": "ח חס",
+   "de": "Achtmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Genau so geschrieben finden sich fünf Stellen (1 Sam 14,44; 2 Kön 6,31; Jes 29,14; 38,5; Spr 10,22)."
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Nach der Masora magna sind Jes 29,14 und Ps 17,7 (dort הפלה geschrieben) gemeint; 2 Chr 2,8 hat והפלא."
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:14",
+    "Jer 40:15",
+    "Ezek 37:11"
+   ]
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 29:14",
+    "Esth 6:13"
+   ]
+  },
+  {
+   "stelle": "29:15",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:15",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    8
+   ],
+   "note": "י",
+   "de": "Zehnmal mit Segol.",
+   "belege": [
+    "Num 31:51",
+    "2Chr 16:14",
+    "2Chr 31:21",
+    "Isa 3:24",
+    "Isa 19:15",
+    "Isa 29:16",
+    "Job 33:17",
+    "Eccl 8:9",
+    "Eccl 9:10",
+    "Eccl 12:14"
+   ],
+   "bemerkung": "Das Segol steht als Zeichen unter dem Zahlzeichen."
+  },
+  {
+   "stelle": "29:16",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 29:16",
+    "Job 28:23",
+    "Dan 1:17"
+   ]
+  },
+  {
+   "stelle": "29:18",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "דברי ספר steht noch dreimal, dort aber stets mit folgender näherer Bestimmung (2 Kön 22,11; 23,2; 2 Chr 34,30)."
+  },
+  {
+   "stelle": "29:18",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "29:18",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "28:24",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "וישדד ג בלישנ וסימנהון",
+     [],
+     "Dreimal in dieser Wortfamilie, und das sind die Stichworte."
+    ],
+    [
+     "הכל יומא",
+     [
+      "Isa 28:24"
+     ]
+    ],
+    [
+     "עגלותה",
+     [
+      "Hos 10:11"
+     ]
+    ],
+    [
+     "קטורה",
+     [
+      "Job 39:10"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Stichworte sind aramäisch. Das zweite ist undeutlich; ein Leser las עגלוטה."
+  },
+  {
+   "stelle": "28:26",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "למשפט הי וסימנהון",
+     [],
+     "15-mal, und das sind die Stichworte."
+    ],
+    [
+     "עמדו",
+     [
+      "Num 35:12"
+     ]
+    ],
+    [
+     "יפלא",
+     [
+      "Deut 17:8"
+     ]
+    ],
+    [
+     "וישב",
+     [
+      "Josh 20:6"
+     ]
+    ],
+    [
+     "השיבת",
+     [
+      "Judg 4:5"
+     ]
+    ],
+    [
+     "והשכים",
+     [
+      "2Sam 15:2"
+     ]
+    ],
+    [
+     "ויעש",
+     [
+      "2Sam 15:6"
+     ]
+    ],
+    [
+     "נהמה כדבים",
+     [
+      "Isa 59:11"
+     ]
+    ],
+    [
+     "ויסרו למשפט",
+     [
+      "Isa 28:26"
+     ]
+    ],
+    [
+     "איים",
+     [
+      "Isa 41:1"
+     ]
+    ],
+    [
+     "ויסרתיך",
+     [
+      "Jer 30:11"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Jer 46:28"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "וקרבתי",
+     [
+      "Mal 3:5"
+     ]
+    ],
+    [
+     "לעולם",
+     [
+      "Ps 9:8"
+     ]
+    ],
+    [
+     "בקום למשפט אלהים",
+     [
+      "Ps 76:10"
+     ]
+    ]
+   ],
+   "bemerkung": "Aufgeführt sind nur 14 der 15 Stellen; es fehlt Jes 54,17. Das Stichwort zu Ri 4,5 (יושבת) sieht wie השיבת aus."
+  },
+  {
+   "stelle": "29:1",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "ספו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "שנה על שנה",
+     [
+      "Isa 29:1"
+     ]
+    ],
+    [
+     "ספו על זבחיכם",
+     [
+      "Jer 7:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "וחניתי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כדור",
+     [
+      "Isa 29:3"
+     ]
+    ],
+    [
+     "לביתי מצבא",
+     [
+      "Zech 9:8"
+     ]
+    ]
+   ],
+   "bemerkung": "In Sach 9,8 hat der Bibeltext מצבה mit ה."
+  },
+  {
+   "stelle": "29:3",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "מצב ג וחס",
+     [],
+     "Dreimal, und defektiv."
+    ],
+    [
+     "סלמה",
+     [
+      "Gen 28:12"
+     ]
+    ],
+    [
+     "דשכם",
+     [
+      "Judg 9:6"
+     ]
+    ],
+    [
+     "קום",
+     [
+      "Isa 29:3"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort קום weist wohl auf das folgende והקימתי."
+  },
+  {
+   "stelle": "29:4",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "ומעפר ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ושפלת ב בו",
+     [
+      "Isa 29:4"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "אחר יצמחו",
+     [
+      "Job 8:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:7",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "כחלום ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "חזיון לילה",
+     [
+      "Isa 29:7"
+     ]
+    ],
+    [
+     "מהקיץ",
+     [
+      "Ps 73:20"
+     ]
+    ],
+    [
+     "יעוף",
+     [
+      "Job 20:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "29:8",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "עיף ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "ויזד יעקב נזיד",
+     [
+      "Gen 25:29"
+     ]
+    ],
+    [
+     "הלעיטני נא",
+     [
+      "Gen 25:30"
+     ]
+    ],
+    [
+     "אשר קרך",
+     [
+      "Deut 25:18"
+     ]
+    ],
+    [
+     "אין עיף ואין כושל",
+     [
+      "Isa 5:27"
+     ]
+    ],
+    [
+     "והקיץ והנה עיף",
+     [
+      "Isa 29:8"
+     ]
+    ],
+    [
+     "לא מים",
+     [
+      "Job 22:7"
+     ]
+    ],
+    [
+     "ותריין ועיף",
+     [],
+     "Und zweimal ועיף."
+    ],
+    [
+     "כי אמרו העם",
+     [
+      "2Sam 17:29"
+     ]
+    ],
+    [
+     "בארץ ציה ועיף",
+     [
+      "Ps 63:2"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Zahl sieht wie ז (sieben) aus; aufgeführt sind sechs Stellen mit עיף und zwei mit ועיף."
+  },
+  {
+   "stelle": "29:14",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "הפלא ב וחד והפלא",
+     [],
+     "Zweimal, und einmal והפלא."
+    ],
+    [
+     "ב כת א וחד כת ה",
+     [],
+     "Zwei mit א geschrieben und eines mit ה."
+    ],
+    [
+     "הפלא ופלא",
+     [
+      "Isa 29:14"
+     ]
+    ],
+    [
+     "הפלה חסדיך",
+     [
+      "Ps 17:7"
+     ]
+    ],
+    [
+     "גדול והפלא",
+     [
+      "2Chr 2:8"
+     ]
+    ]
+   ]
+  }
+ ]
+}

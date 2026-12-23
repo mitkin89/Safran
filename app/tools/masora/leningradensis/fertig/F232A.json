@@ -1,0 +1,988 @@
+{
+ "mp": [
+  {
+   "stelle": "31:8",
+   "woerter": [
+    3
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 17:45",
+    "1Sam 17:47",
+    "2Sam 12:9",
+    "Isa 31:8",
+    "Jer 20:4",
+    "Ezek 28:23",
+    "Dan 11:33",
+    "Hag 2:22"
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    3
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "Isa 31:9",
+    "Isa 40:27",
+    "Isa 41:3",
+    "Ps 148:6",
+    "Job 14:5",
+    "Esth 1:19",
+    "Esth 9:27"
+   ]
+  },
+  {
+   "stelle": "31:9",
+   "woerter": [
+    10
+   ],
+   "note": "ל ריש",
+   "de": "Einmalig [ … ].",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das zweite Wort ist undeutlich, ein Leser las דגש; der Sinn ist offen. In dieser Form steht das Wort viermal im Bibeltext."
+  },
+  {
+   "stelle": "32:1",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:1",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 32:1",
+    "Prov 8:16"
+   ]
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 25:5",
+    "Isa 32:2"
+   ]
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 32:2",
+    "Ps 102:12",
+    "Ps 109:23",
+    "Ps 144:4"
+   ]
+  },
+  {
+   "stelle": "32:3",
+   "woerter": [
+    1
+   ],
+   "note": "ו ראש פסוק בסיפ",
+   "de": "Sechsmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Isa 17:8",
+    "Isa 19:15",
+    "Isa 32:3",
+    "Isa 43:22",
+    "Isa 44:19",
+    "Isa 48:21"
+   ]
+  },
+  {
+   "stelle": "32:3",
+   "woerter": [
+    3
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich ohne Vorsilbe 24 Stellen."
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Josh 7:21",
+    "Isa 32:4",
+    "Prov 10:31",
+    "Prov 12:18",
+    "Dan 1:4"
+   ]
+  },
+  {
+   "stelle": "32:4",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:5",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 25:34",
+    "Isa 32:5",
+    "Prov 17:7"
+   ]
+  },
+  {
+   "stelle": "32:6",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 32:6",
+    "Neh 4:2"
+   ]
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 13:5",
+    "Isa 32:7",
+    "Isa 54:16"
+   ],
+   "bemerkung": "Ein Kringel ist nicht zu sehen; Zahl und Masora magna passen zu לחבל."
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    8
+   ],
+   "note": "עניים ק",
+   "de": "Zu lesen (Qere): „עניים“.",
+   "belege": []
+  },
+  {
+   "stelle": "32:8",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Form steht das Wort nur hier."
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 32:9",
+    "Isa 32:11",
+    "Isa 32:18"
+   ]
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:10",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 32:10",
+    "Isa 33:4"
+   ]
+  },
+  {
+   "stelle": "32:11",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 32:9",
+    "Isa 32:11",
+    "Isa 32:18"
+   ]
+  },
+  {
+   "stelle": "32:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:11",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 32:9",
+    "Isa 32:10",
+    "Isa 32:11"
+   ]
+  },
+  {
+   "stelle": "32:11",
+   "woerter": [
+    7
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 3:24",
+    "Isa 32:11"
+   ]
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    5
+   ],
+   "note": "ו כת יו",
+   "de": "Sechsmal mit Jod geschrieben.",
+   "belege": [
+    "Isa 32:12",
+    "2Sam 1:21",
+    "Ps 132:6",
+    "Prov 23:10",
+    "Neh 12:44",
+    "2Chr 31:19"
+   ],
+   "bemerkung": "Das Buch Rut ist nicht mitgezählt, wie die Masora magna oben sagt."
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:14",
+   "woerter": [
+    16
+   ],
+   "note": "ל צרי",
+   "de": "Einmalig mit Tsere.",
+   "belege": [],
+   "bemerkung": "Das Tsere steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:15",
+   "woerter": [
+    9
+   ],
+   "note": "והכרמל ק",
+   "de": "Zu lesen (Qere): „והכרמל“.",
+   "belege": []
+  },
+  {
+   "stelle": "32:17",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:18",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 32:9",
+    "Isa 32:11",
+    "Isa 32:18"
+   ]
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    1
+   ],
+   "note": "ל פת",
+   "de": "Einmalig mit Patach.",
+   "belege": [],
+   "bemerkung": "Das Patach steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "32:19",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:1",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:2",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 33:2",
+    "Ps 123:3"
+   ],
+   "bemerkung": "In Ps 123,3 steht das Wort zweimal."
+  },
+  {
+   "stelle": "33:2",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 33:2",
+    "Ps 73:14",
+    "Ps 101:8",
+    "Lam 3:23"
+   ],
+   "bemerkung": "Der Kringel steht über זרעם; Zahl und Masora magna passen zu לבקרים."
+  },
+  {
+   "stelle": "33:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:4",
+    "Zech 14:14"
+   ]
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 32:10",
+    "Isa 33:4"
+   ]
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:4",
+    "Prov 28:15"
+   ]
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    1
+   ],
+   "note": "ד קמצ",
+   "de": "Viermal mit Qamets.",
+   "belege": [
+    "Isa 12:4",
+    "Isa 33:5",
+    "Ps 148:13",
+    "Prov 18:10"
+   ],
+   "bemerkung": "Das Qamets steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Form steht das Wort nur hier."
+  },
+  {
+   "stelle": "33:6",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 33:6",
+    "Ps 119:66",
+    "Prov 22:20",
+    "Eccl 1:16"
+   ],
+   "bemerkung": "Gezählt ist ודעת mit Qamets unter dem Waw."
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:7",
+    "Ps 34:18"
+   ]
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "33:7",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:7",
+    "Job 31:38"
+   ]
+  },
+  {
+   "stelle": "33:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 24:7",
+    "Isa 33:9",
+    "Hos 10:5"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "32:2",
+   "woerter": [
+    10
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Geschrieben ist ה (fünf), genannt sind vier Stellen; die Randnote neben dem Text hat ד (viermal).",
+   "teile": [
+    [
+     "כצל ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "כצל סלע כבד",
+     [
+      "Isa 32:2"
+     ]
+    ],
+    [
+     "כנטותו נהלכתי ננערתי",
+     [
+      "Ps 109:23"
+     ]
+    ],
+    [
+     "נטוי",
+     [
+      "Ps 102:12"
+     ]
+    ],
+    [
+     "עבר",
+     [
+      "Ps 144:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:6",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "תועה ב ומל",
+     [],
+     "Zweimal, und plene geschrieben."
+    ],
+    [
+     "כי נבל נבלה ידבר",
+     [
+      "Isa 32:6"
+     ]
+    ],
+    [
+     "ויקשרו כלם",
+     [
+      "Neh 4:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:7",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "לחבל ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "זעמו",
+     [
+      "Isa 13:5"
+     ]
+    ],
+    [
+     "לחבל עניים באמרי",
+     [
+      "Isa 32:7"
+     ]
+    ],
+    [
+     "לחבל משחית",
+     [
+      "Isa 54:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:9",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "האזנה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "נשי למך",
+     [
+      "Gen 4:23"
+     ]
+    ],
+    [
+     "האזנה בטחות",
+     [
+      "Isa 32:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ב ראש פסוק אית בהון על על על וסימנהון",
+     [],
+     "Zwei Verse, die mit על beginnen und in denen dreimal על steht."
+    ],
+    [
+     "על שדים ספדים",
+     [
+      "Isa 32:12"
+     ]
+    ],
+    [
+     "על משמרתי אעמדה",
+     [
+      "Hab 2:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:12",
+   "woerter": [
+    5
+   ],
+   "bemerkung": "Das erste Stichwort ist verschrieben für הרי בגלבע.",
+   "teile": [
+    [
+     "שדי ו כתב יוד",
+     [],
+     "Sechsmal mit Jod geschrieben."
+    ],
+    [
+     "הרי בגבלבע",
+     [
+      "2Sam 1:21"
+     ]
+    ],
+    [
+     "על שדי חמד",
+     [
+      "Isa 32:12"
+     ]
+    ],
+    [
+     "אהרן הכהנים",
+     [
+      "2Chr 31:19"
+     ]
+    ],
+    [
+     "מצאנוה",
+     [
+      "Ps 132:6"
+     ]
+    ],
+    [
+     "ובשדי יתומים אל תבוא",
+     [
+      "Prov 23:10"
+     ]
+    ],
+    [
+     "לכנוס בהם",
+     [
+      "Neh 12:44"
+     ]
+    ],
+    [
+     "וכל רות דכותהון",
+     [],
+     "Und ebenso im ganzen Buch Rut,"
+    ],
+    [
+     "ב מ ב",
+     [],
+     "außer zweimal:"
+    ],
+    [
+     "שמעה",
+     [
+      "Ruth 1:6"
+     ]
+    ],
+    [
+     "מכרה",
+     [
+      "Ruth 4:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:13",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "קוץ ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "קוץ ודרדר",
+     [
+      "Hos 10:8"
+     ]
+    ],
+    [
+     "קוץ שמיר",
+     [
+      "Isa 32:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:2",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "לבקרים ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "זרעם לבקרים אף",
+     [
+      "Isa 33:2"
+     ]
+    ],
+    [
+     "ותוכחתי",
+     [
+      "Ps 73:14"
+     ]
+    ],
+    [
+     "אצמית",
+     [
+      "Ps 101:8"
+     ]
+    ],
+    [
+     "חדשים לבקרים",
+     [
+      "Lam 3:23"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:4",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ואסף ב וחס",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "ואסף שללכם",
+     [
+      "Isa 33:4"
+     ]
+    ],
+    [
+     "חיל כל הגוים",
+     [
+      "Zech 14:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:5",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "נשגב ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "הזכירו",
+     [
+      "Isa 12:4"
+     ]
+    ],
+    [
+     "שוכן מרום",
+     [
+      "Isa 33:5"
+     ]
+    ],
+    [
+     "יהללו",
+     [
+      "Ps 148:13"
+     ]
+    ],
+    [
+     "מגדל עז",
+     [
+      "Prov 18:10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

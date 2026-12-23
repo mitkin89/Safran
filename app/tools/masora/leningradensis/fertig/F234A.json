@@ -1,0 +1,804 @@
+{
+ "mp": [
+  {
+   "stelle": "37:9",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    2
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 32:5",
+    "1Sam 11:9",
+    "2Kgs 18:22",
+    "2Kgs 19:6",
+    "2Kgs 19:10",
+    "Isa 8:12",
+    "Isa 37:6",
+    "Isa 37:10",
+    "Jer 21:3"
+   ],
+   "bemerkung": "In Jer 21,3 defektiv geschrieben; das aramäische תאמרון in Jer 10,11 ist nicht mitgezählt."
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:10",
+    "Isa 37:10"
+   ]
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    13
+   ],
+   "note": "ב מל בנביא וכל כתיב דכו ב מ ה",
+   "de": "Zweimal plene in den Propheten, und in allen Schriften (Ketuvim) ebenso, außer fünf.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Masora magna nennt Jes 37,10 und Jer 12,5; im Bibeltext steht das Wort aber auch in Jer 5,17 plene."
+  },
+  {
+   "stelle": "37:12",
+   "woerter": [
+    7
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "1Kgs 21:4",
+    "2Kgs 19:12",
+    "Isa 37:12",
+    "Ps 39:13",
+    "2Chr 32:13",
+    "2Chr 32:14",
+    "2Chr 32:15"
+   ],
+   "bemerkung": "Mitgezählt ist ואבותי in 2 Chr 32,13."
+  },
+  {
+   "stelle": "37:12",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 19:12",
+    "Isa 37:12",
+    "Ezek 27:23",
+    "Amos 1:5"
+   ],
+   "bemerkung": "Mitgezählt ist ועדן in Ez 27,23."
+  },
+  {
+   "stelle": "37:12",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist 2 Kön 19,12, dort mit א geschrieben (בתלאשר)."
+  },
+  {
+   "stelle": "37:13",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Als Ortsname steht das Wort dreimal (2 Kön 18,34; 19,13; Jes 37,13)."
+  },
+  {
+   "stelle": "37:14",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:14",
+    "Isa 37:14"
+   ]
+  },
+  {
+   "stelle": "37:16",
+   "woerter": [
+    5
+   ],
+   "note": "ה חס בס",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 6:1",
+    "Isa 10:24",
+    "Isa 20:6",
+    "Isa 26:21",
+    "Isa 37:16"
+   ]
+  },
+  {
+   "stelle": "37:16",
+   "woerter": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Gen 1:1",
+    "Exod 20:11",
+    "Exod 31:17",
+    "Deut 4:26",
+    "Deut 30:19",
+    "Deut 31:28",
+    "2Kgs 19:15",
+    "Isa 37:16",
+    "Jer 23:24",
+    "Jer 32:17",
+    "Hag 2:6",
+    "Hag 2:21",
+    "2Chr 2:11"
+   ]
+  },
+  {
+   "stelle": "37:17",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Kgs 6:17",
+    "2Kgs 6:20",
+    "2Kgs 19:16",
+    "Isa 37:17",
+    "Prov 20:13"
+   ],
+   "bemerkung": "Der Kringel steht zwischen ושמע und פקח. Auch ושמע mit Qamets kommt fünfmal vor."
+  },
+  {
+   "stelle": "37:17",
+   "woerter": [
+    7
+   ],
+   "note": "ו חס",
+   "de": "Sechsmal defektiv.",
+   "belege": [
+    "Deut 15:18",
+    "Deut 19:21",
+    "Deut 25:12",
+    "1Kgs 8:29",
+    "Isa 37:17",
+    "Job 14:3"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Segol, einschließlich בעינך in Dtn 15,18."
+  },
+  {
+   "stelle": "37:18",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 10:42",
+    "2Kgs 19:17",
+    "Isa 37:18"
+   ]
+  },
+  {
+   "stelle": "37:19",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 41:43",
+    "Isa 37:19",
+    "Jer 37:21",
+    "Ezek 23:46",
+    "Eccl 8:9",
+    "Esth 2:3",
+    "Esth 6:9"
+   ],
+   "bemerkung": "Gezählt sind plene und defektiv geschriebene Stellen."
+  },
+  {
+   "stelle": "37:19",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:18",
+    "Isa 37:19"
+   ]
+  },
+  {
+   "stelle": "37:20",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Unter dem Zeichen stehen zwei blasse Zahlen: ein durchgestrichenes יג (13) und יד (14)."
+  },
+  {
+   "stelle": "37:20",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ועתה יהוה אלהינו steht nur zweimal (2 Kön 19,19 und Jes 37,20). Vermutlich ist die Verbindung von יהוה אלהינו und הושיענו gezählt, mit Ps 106,47 dreimal."
+  },
+  {
+   "stelle": "37:20",
+   "woerter": [
+    6
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "1Sam 17:46",
+    "1Sam 17:47",
+    "1Kgs 18:37",
+    "2Kgs 19:19",
+    "Isa 19:12",
+    "Isa 37:20",
+    "Isa 41:20",
+    "Ps 59:14",
+    "Ps 83:19",
+    "Ps 109:27",
+    "2Chr 12:8"
+   ]
+  },
+  {
+   "stelle": "37:21",
+   "woerter": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "note": "כד",
+   "de": "24-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: כה אמר יהוה אלהי ישראל steht 32-mal, אלהי ישראל allein noch viel öfter."
+  },
+  {
+   "stelle": "37:22",
+   "woerter": [
+    7
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Num 15:31",
+    "2Kgs 19:21",
+    "Isa 37:22",
+    "Ezek 17:16",
+    "Ezek 17:19",
+    "Ps 22:25",
+    "Ps 69:34",
+    "Ps 102:18"
+   ]
+  },
+  {
+   "stelle": "37:22",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:21",
+    "Isa 37:22"
+   ]
+  },
+  {
+   "stelle": "37:23",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 17:28",
+    "2Kgs 19:22",
+    "Isa 37:23",
+    "Job 25:3"
+   ]
+  },
+  {
+   "stelle": "37:23",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In 2 Kön 19,22 steht dafür הרימות. Diese Form findet sich auch in Ps 89,43, zusammen also dreimal."
+  },
+  {
+   "stelle": "37:24",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 17:2",
+    "Isa 37:24"
+   ]
+  },
+  {
+   "stelle": "37:24",
+   "woerter": [
+    21
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 37:24",
+    "Dan 9:26",
+    "Dan 11:45"
+   ],
+   "bemerkung": "Mitgezählt ist וקצו in Dan 9,26."
+  },
+  {
+   "stelle": "37:24",
+   "woerter": [
+    23
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:23",
+    "Isa 37:24"
+   ]
+  },
+  {
+   "stelle": "37:25",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:24",
+    "Isa 37:25"
+   ]
+  },
+  {
+   "stelle": "37:26",
+   "woerter": [
+    3
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "2Sam 7:19",
+    "2Kgs 19:25",
+    "Isa 37:26",
+    "Job 36:3",
+    "Job 39:29",
+    "Ezra 3:13",
+    "1Chr 17:17",
+    "2Chr 26:15"
+   ]
+  },
+  {
+   "stelle": "37:26",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:25",
+    "Isa 37:26"
+   ],
+   "bemerkung": "In 2 Kön 19,25 הביאתיה geschrieben."
+  },
+  {
+   "stelle": "37:26",
+   "woerter": [
+    11
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Gen 24:51",
+    "Lev 15:24",
+    "Num 23:10",
+    "1Sam 18:17",
+    "1Sam 18:21",
+    "1Kgs 1:2",
+    "2Kgs 19:25",
+    "Isa 30:8",
+    "Isa 37:26",
+    "Job 6:10",
+    "Job 13:5",
+    "Job 21:2",
+    "Ruth 2:12"
+   ],
+   "bemerkung": "In 1 Sam 18,21 steht das Wort zweimal."
+  },
+  {
+   "stelle": "37:26",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:28",
+   "woerter": [
+    3
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: ובואך steht zweimal (Jes 37,28; Ps 121,8), mit allen verwandten Formen elfmal."
+  },
+  {
+   "stelle": "37:29",
+   "woerter": [
+    6
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Num 14:28",
+    "Judg 17:2",
+    "1Sam 15:14",
+    "2Kgs 19:28",
+    "Isa 5:9",
+    "Isa 22:14",
+    "Isa 37:29",
+    "Ezek 8:18",
+    "Ezek 9:1",
+    "Ezek 9:5",
+    "Ezek 10:13",
+    "Job 33:8"
+   ]
+  },
+  {
+   "stelle": "37:30",
+   "woerter": [
+    4
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext finden sich neun Stellen. Vermutlich ist das geschriebene ואכול (Ketiv) im selben Vers mitgezählt."
+  },
+  {
+   "stelle": "37:30",
+   "woerter": [
+    11
+   ],
+   "note": "ט מל",
+   "de": "Neunmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich mit allen Vorsilben acht Stellen."
+  },
+  {
+   "stelle": "37:30",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ואכלו קר",
+   "de": "Zu lesen (Qere): „ואכלו“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "37:2",
+   "woerter": [
+    10,
+    11
+   ],
+   "bemerkung": "Die Wörter stehen auf der vorigen Seite. Drei Stellen, aber nur zwei Merkworte: Die dritte ist Jes 37,2 selbst. Geschrieben ist צדקיהו; in 2 Sam 17,15 heißt es צדוק.",
+   "teile": [
+    [
+     "ואת זקני ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ויאמר חושי אל צדקיהו",
+     [
+      "2Sam 17:15"
+     ]
+    ],
+    [
+     "את אליקים דמלכים",
+     [
+      "2Kgs 19:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:10",
+   "woerter": [
+    13
+   ],
+   "bemerkung": "Im Bibeltext steht das Wort auch in Jer 5,17 plene.",
+   "teile": [
+    [
+     "בוטח ב מל בנביא",
+     [],
+     "Zweimal plene in den Propheten."
+    ],
+    [
+     "אל ישאך אלהיך אשר דישעיה",
+     [
+      "Isa 37:10"
+     ]
+    ],
+    [
+     "ובארץ שלום",
+     [
+      "Jer 12:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:22",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "בזה ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "ואת מצותו הפר",
+     [
+      "Num 15:31"
+     ]
+    ],
+    [
+     "זה הדבר אשר וחב",
+     [
+      "2Kgs 19:21",
+      "Isa 37:22"
+     ]
+    ],
+    [
+     "אם לא אלתי",
+     [
+      "Ezek 17:19"
+     ]
+    ],
+    [
+     "את אלתו",
+     [
+      "Ezek 17:16"
+     ]
+    ],
+    [
+     "ולא שקץ ענות עני",
+     [
+      "Ps 22:25"
+     ]
+    ],
+    [
+     "ואת אסיריו לא",
+     [
+      "Ps 69:34"
+     ]
+    ],
+    [
+     "פנה אל תפלת הערער",
+     [
+      "Ps 102:18"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "und einmal:"
+    ],
+    [
+     "ובזה אלה להפר ברית",
+     [
+      "Ezek 17:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:23",
+   "woerter": [
+    5,
+    6
+   ],
+   "bemerkung": "Im ersten Merkwort steht אלו; gemeint ist אליאב (1 Sam 17,28).",
+   "teile": [
+    [
+     "ועל מי ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "וישמע אלו את אחיו",
+     [
+      "1Sam 17:28"
+     ]
+    ],
+    [
+     "את מי חרפת וגדפת וחבירו",
+     [
+      "2Kgs 19:22",
+      "Isa 37:23"
+     ]
+    ],
+    [
+     "ועל מי לא יקום אורהו",
+     [
+      "Job 25:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:25",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ואחרב ב וחסירין",
+     [],
+     "Zweimal, und defektiv."
+    ],
+    [
+     "ואחרב בכף פעמי כל יארי מצור וחבירו",
+     [
+      "2Kgs 19:24",
+      "Isa 37:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:26",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Die Zeile ist an mehreren Stellen verwischt. Statt פלשתים las ein Leser כל ענינה; die Zahl 14 spricht für 1 Sam 18,17.",
+   "teile": [
+    [
+     "ותהי יד וסימנהון",
+     [],
+     "14-mal."
+    ],
+    [
+     "אשה",
+     [
+      "Gen 24:51"
+     ]
+    ],
+    [
+     "נדתה",
+     [
+      "Lev 15:24"
+     ]
+    ],
+    [
+     "אחריתי",
+     [
+      "Num 23:10"
+     ]
+    ],
+    [
+     "למוקש ב בו",
+     [
+      "1Sam 18:21"
+     ],
+     "zweimal in diesem Vers"
+    ],
+    [
+     "פלשתים",
+     [
+      "1Sam 18:17"
+     ]
+    ],
+    [
+     "סכנת",
+     [
+      "1Kgs 1:2"
+     ]
+    ],
+    [
+     "להשות",
+     [
+      "2Kgs 19:25"
+     ]
+    ],
+    [
+     "ליום אחרון",
+     [
+      "Isa 30:8"
+     ]
+    ],
+    [
+     "להשאות",
+     [
+      "Isa 37:26"
+     ]
+    ],
+    [
+     "משכרתך",
+     [
+      "Ruth 2:12"
+     ]
+    ],
+    [
+     "נחמתי",
+     [
+      "Job 6:10"
+     ]
+    ],
+    [
+     "תחרישון",
+     [
+      "Job 13:5"
+     ]
+    ],
+    [
+     "תנחומותיכם",
+     [
+      "Job 21:2"
+     ]
+    ]
+   ]
+  }
+ ]
+}

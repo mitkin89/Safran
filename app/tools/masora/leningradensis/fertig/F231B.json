@@ -1,0 +1,786 @@
+{
+ "mp": [
+  {
+   "stelle": "30:19",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:19",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 43:29",
+    "Isa 30:19"
+   ]
+  },
+  {
+   "stelle": "30:19",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:19",
+    "Jer 23:37"
+   ]
+  },
+  {
+   "stelle": "30:20",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:20"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "30:21",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 30:21",
+    "Ezek 23:25",
+    "2Chr 6:40"
+   ]
+  },
+  {
+   "stelle": "30:21",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:22",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 38:17",
+    "Exod 38:19",
+    "Num 17:3",
+    "Num 17:4",
+    "Isa 30:22"
+   ]
+  },
+  {
+   "stelle": "30:22",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 20:18",
+    "Isa 30:22",
+    "Lam 1:13"
+   ]
+  },
+  {
+   "stelle": "30:22",
+   "woerter": [
+    13
+   ],
+   "note": "ל לשון טנוף",
+   "de": "Einmalig in der Bedeutung „Unrat“.",
+   "belege": []
+  },
+  {
+   "stelle": "30:23",
+   "woerter": [
+    15
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "30:24",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:24",
+    "Ruth 3:2"
+   ]
+  },
+  {
+   "stelle": "30:25",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:25",
+    "Ezek 26:15"
+   ]
+  },
+  {
+   "stelle": "30:26",
+   "woerter": [
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 4:15",
+    "Gen 4:24",
+    "Isa 30:26",
+    "Ps 12:7",
+    "Ps 79:12",
+    "Prov 6:31"
+   ]
+  },
+  {
+   "stelle": "30:26",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sechs Stellen."
+  },
+  {
+   "stelle": "30:26",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 30:26",
+    "Ezek 24:17",
+    "Job 40:13"
+   ]
+  },
+  {
+   "stelle": "30:26",
+   "woerter": [
+    21
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 20:8",
+    "Isa 30:26",
+    "Lam 2:13"
+   ]
+  },
+  {
+   "stelle": "30:27",
+   "woerter": [
+    15
+   ],
+   "note": "ל קמצ",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Das Qamets steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "30:28",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 30:28",
+    "Isa 34:16",
+    "Isa 48:16"
+   ]
+  },
+  {
+   "stelle": "30:28",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 30:28",
+    "Job 30:11"
+   ]
+  },
+  {
+   "stelle": "30:29",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 26:1",
+    "Isa 30:29",
+    "Eccl 12:4",
+    "2Chr 5:13",
+    "2Chr 23:13"
+   ]
+  },
+  {
+   "stelle": "30:29",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 22:14",
+    "Isa 30:29",
+    "Ps 24:3"
+   ]
+  },
+  {
+   "stelle": "30:30",
+   "woerter": [
+    7
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 30:30",
+    "Zech 11:17"
+   ]
+  },
+  {
+   "stelle": "30:30",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "30:32",
+   "woerter": [
+    3
+   ],
+   "note": "ג בטע",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": [
+    "Gen 32:23",
+    "1Sam 13:23",
+    "Isa 30:32"
+   ]
+  },
+  {
+   "stelle": "30:32",
+   "woerter": [
+    15
+   ],
+   "note": "בם ק",
+   "de": "Zu lesen (Qere): „בם“.",
+   "belege": []
+  },
+  {
+   "stelle": "30:33",
+   "woerter": [
+    6
+   ],
+   "note": "היא ק",
+   "de": "Zu lesen (Qere): „היא“.",
+   "belege": []
+  },
+  {
+   "stelle": "30:33",
+   "woerter": [
+    11
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Isa 30:33",
+    "Ps 81:11"
+   ]
+  },
+  {
+   "stelle": "31:1",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Gezählt wird „hinabziehen“ mit מצרים ohne Endung He: Gen 43,15; Jos 24,4; Jes 30,2; Jes 31,1."
+  },
+  {
+   "stelle": "31:1",
+   "woerter": [
+    20,
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:22",
+    "Isa 31:1"
+   ]
+  },
+  {
+   "stelle": "31:1",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 9:12",
+    "Isa 31:1",
+    "Jer 10:21",
+    "Jer 50:4",
+    "Hos 5:4",
+    "Jonah 1:9"
+   ]
+  },
+  {
+   "stelle": "31:2",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 48:19",
+    "Num 24:24",
+    "2Sam 21:20",
+    "1Kgs 1:6",
+    "Isa 31:2",
+    "1Chr 20:6",
+    "2Chr 26:20"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    13
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Isa 31:3",
+    "Ps 10:14",
+    "Ps 22:12",
+    "Lam 1:7",
+    "Dan 11:45"
+   ]
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    15
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "31:3",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 26:24",
+    "Exod 36:29",
+    "Isa 31:3"
+   ]
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jes 8,11; Jes 18,4; Jes 31,4)."
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    13
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich in dieser Form 20 Stellen."
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "31:4",
+   "woerter": [
+    27
+   ],
+   "note": "ל דגש",
+   "de": "Einmalig mit Dagesch.",
+   "belege": []
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 20:6",
+    "Isa 31:5",
+    "Mic 5:5"
+   ]
+  },
+  {
+   "stelle": "31:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "30:15",
+   "woerter": [
+    15,
+    16
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Die zweite Stelle ist Jes 30,15 selbst.",
+   "teile": [
+    [
+     "ולא אביתם ב וסימנהון",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ולא אביתם לעלות",
+     [
+      "Deut 1:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:19",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "יחנך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אלהים יחנך",
+     [
+      "Gen 43:29"
+     ]
+    ],
+    [
+     "חנון יחנך לקול זעקך",
+     [
+      "Isa 30:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:22",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "In Ex 38,17 und Ex 38,19 steht das Wort mit Waw davor.",
+   "teile": [
+    [
+     "צפוי ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ראשיהם",
+     [
+      "Exod 38:17"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Exod 38:19"
+     ]
+    ],
+    [
+     "את מחתות",
+     [
+      "Num 17:3"
+     ]
+    ],
+    [
+     "וירקעום",
+     [
+      "Num 17:4"
+     ]
+    ],
+    [
+     "וטמאתם את צפוי",
+     [
+      "Isa 30:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:22",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "דוה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "כל היום דוה",
+     [
+      "Lam 1:13"
+     ]
+    ],
+    [
+     "תזרם כמו דוה",
+     [
+      "Isa 30:22"
+     ]
+    ],
+    [
+     "ישכב",
+     [
+      "Lev 20:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:23",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "מטר ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ונתן מטר",
+     [
+      "Isa 30:23"
+     ]
+    ],
+    [
+     "יתן יהוה את מטר ארצך",
+     [
+      "Deut 28:24"
+     ]
+    ],
+    [
+     "ונתתי מטר ארצכם",
+     [
+      "Deut 11:14"
+     ]
+    ],
+    [
+     "יפתח יהוה לך",
+     [
+      "Deut 28:12"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "Und einmal:"
+    ],
+    [
+     "ומטר גשם",
+     [
+      "Zech 10:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "30:28",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "ורסן ב וסימנהון",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מתעה על לחיי",
+     [
+      "Isa 30:28"
+     ]
+    ],
+    [
+     "מפני שלחו",
+     [
+      "Job 30:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "31:1",
+   "woerter": [
+    23,
+    24
+   ],
+   "bemerkung": "Die Schrift ist stark abgerieben; einzelne Buchstaben sind nach den Bibelstellen gelesen.",
+   "teile": [
+    [
+     "ואת יהוה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "הוי הירדים",
+     [
+      "Isa 31:1"
+     ]
+    ],
+    [
+     "כי נבערו הרעים",
+     [
+      "Jer 10:21"
+     ]
+    ],
+    [
+     "לא יתנו מעלליהם",
+     [
+      "Hos 5:4"
+     ]
+    ],
+    [
+     "עברי אנכי",
+     [
+      "Jonah 1:9"
+     ]
+    ],
+    [
+     "בימים ההמה ובעת ההיא",
+     [
+      "Jer 50:4"
+     ]
+    ],
+    [
+     "והעם לא שב עד",
+     [
+      "Isa 9:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "32:2",
+   "woerter": [
+    10
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Die Mitte ist stark abgerieben; Ps 102,12 ist aus der Zahl erschlossen.",
+   "teile": [
+    [
+     "כצל ד וסימנהון",
+     [],
+     "Viermal."
+    ],
+    [
+     "כצל סלע כבד",
+     [
+      "Isa 32:2"
+     ]
+    ],
+    [
+     "[…] כצל",
+     [
+      "Ps 102:12"
+     ],
+     "[ … ] …",
+     "partial"
+    ],
+    [
+     "כנטותו נהלכתי",
+     [
+      "Ps 109:23"
+     ]
+    ],
+    [
+     "[…] כצל עובר",
+     [
+      "Ps 144:4"
+     ],
+     "[ … ] …",
+     "partial"
+    ]
+   ]
+  }
+ ]
+}

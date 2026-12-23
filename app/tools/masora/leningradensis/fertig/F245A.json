@@ -1,0 +1,796 @@
+{
+ "mp": [
+  {
+   "stelle": "65:13",
+   "woerter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Mit לכן steht die Wendung in Jesaja dreimal, davon einmal mit folgendem צבאות (Jes 10,24). Andere Möglichkeit: כה אמר אדני יהוה הנה, das nur in Jes 49,22 und hier steht."
+  },
+  {
+   "stelle": "65:14",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:14",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt werden verwandte Formen: Jes 30,14, hier und Am 6,6 (siehe die Masora magna)."
+  },
+  {
+   "stelle": "65:14",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:15",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 4:3",
+    "Isa 65:15"
+   ]
+  },
+  {
+   "stelle": "65:15",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 8:15",
+    "Isa 65:15"
+   ]
+  },
+  {
+   "stelle": "65:16",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:16"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "65:16",
+   "woerter": [
+    15
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 41:20",
+    "Isa 41:22",
+    "Isa 42:9",
+    "Isa 48:3",
+    "Isa 65:16",
+    "Isa 65:17"
+   ]
+  },
+  {
+   "stelle": "65:16",
+   "woerter": [
+    18
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 31:40",
+    "Isa 65:16",
+    "Hos 13:14",
+    "Job 3:10"
+   ]
+  },
+  {
+   "stelle": "65:17",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 26:19",
+    "Isa 65:17",
+    "Prov 25:3"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Form steht 14-mal. Vermutlich sind nur die Stellen gezählt, an denen nicht unmittelbar שמים vorausgeht."
+  },
+  {
+   "stelle": "65:17",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:17"
+   ],
+   "bemerkung": "Die zweite Stelle ist Ez 3,20, dort תזכרן geschrieben."
+  },
+  {
+   "stelle": "65:17",
+   "woerter": [
+    10
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 41:20",
+    "Isa 41:22",
+    "Isa 42:9",
+    "Isa 48:3",
+    "Isa 65:16",
+    "Isa 65:17"
+   ]
+  },
+  {
+   "stelle": "65:17",
+   "woerter": [
+    12
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "65:18",
+   "woerter": [
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 32:13",
+    "Isa 65:18",
+    "Isa 66:10",
+    "Lam 2:15"
+   ],
+   "bemerkung": "Gezählt wird die Form מָשׂוֹשׂ."
+  },
+  {
+   "stelle": "65:19",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:19",
+    "Jer 32:41"
+   ]
+  },
+  {
+   "stelle": "65:19",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:19",
+    "Nah 2:14"
+   ],
+   "bemerkung": "Gezählt wird die Form יִשָּׁמַע."
+  },
+  {
+   "stelle": "65:20",
+   "woerter": [
+    10
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Lev 8:33",
+    "Lev 16:32",
+    "1Kgs 13:33",
+    "Isa 65:20",
+    "Ps 20:5",
+    "Ps 20:6"
+   ],
+   "bemerkung": "Die siebte Stelle ist Ijob 8,21, dort mit ה am Ende geschrieben."
+  },
+  {
+   "stelle": "65:20",
+   "woerter": [
+    19
+   ],
+   "note": "ל וכת כן וכל קהל דכות ב מ א",
+   "de": "Einmalig, und so geschrieben; und ganz Kohelet ebenso, außer einer Stelle.",
+   "belege": [],
+   "bemerkung": "Die Note betrifft den Vokal Segol; קהל ist Abkürzung für Kohelet."
+  },
+  {
+   "stelle": "65:22",
+   "woerter": [
+    8
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Lev 21:22",
+    "Num 6:3",
+    "Num 6:4",
+    "Deut 28:55",
+    "Isa 7:15",
+    "Isa 7:22",
+    "Isa 44:16",
+    "Isa 65:22",
+    "Job 5:5",
+    "Job 31:8",
+    "Job 40:15",
+    "Eccl 5:11",
+    "Eccl 5:16"
+   ],
+   "bemerkung": "Gezählt wird die Form יֹאכֵל."
+  },
+  {
+   "stelle": "65:22",
+   "woerter": [
+    14
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "1Kgs 7:33",
+    "Isa 5:12",
+    "Isa 19:25",
+    "Isa 64:7",
+    "Isa 65:22",
+    "Ps 19:2",
+    "Ps 90:17",
+    "Ps 102:26",
+    "1Chr 23:28"
+   ],
+   "bemerkung": "Ps 90,17 zählt doppelt. Die Masora magna dazu steht auf der vorigen Seite."
+  },
+  {
+   "stelle": "65:23",
+   "woerter": [
+    13
+   ],
+   "note": "לז",
+   "de": "37-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt wird die Form אִתָּם."
+  },
+  {
+   "stelle": "65:25",
+   "woerter": [
+    4
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "2Chr 5:13",
+    "Isa 65:25",
+    "Eccl 11:6",
+    "Ezra 2:64",
+    "Ezra 3:9",
+    "Ezra 6:20",
+    "Neh 7:66"
+   ],
+   "bemerkung": "Gezählt wird die Form כְּאֶחָד."
+  },
+  {
+   "stelle": "65:25",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 11:7",
+    "Isa 65:25",
+    "Job 40:15"
+   ]
+  },
+  {
+   "stelle": "66:1",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 66:1",
+    "Job 28:12",
+    "Job 28:20",
+    "Esth 7:5"
+   ]
+  },
+  {
+   "stelle": "66:2",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 27:17",
+    "2Sam 13:10",
+    "Isa 66:2",
+    "Esth 2:1",
+    "Esth 5:12"
+   ],
+   "unsicher": true,
+   "bemerkung": "Kein Kringel zu sehen. Die Zahl geht für die Form עָשָׂתָה auf; ein Leser bezog die Note auf ויהיו כל."
+  },
+  {
+   "stelle": "66:2",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:2",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 66:2",
+    "Jer 1:12"
+   ],
+   "bemerkung": "Gezählt wird die Punktierung עַל דְּבָרִי."
+  },
+  {
+   "stelle": "66:3",
+   "woerter": [
+    1
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": [],
+   "bemerkung": "In Jer 9,7 steht שוחט nur als geschriebene, nicht als gelesene Form (Ketib)."
+  },
+  {
+   "stelle": "66:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "66:3",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht nur hier, מזכיר und לבנה (Weihrauch) stehen je sechsmal."
+  },
+  {
+   "stelle": "66:3",
+   "woerter": [
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 66:3",
+    "Ezek 37:23"
+   ]
+  },
+  {
+   "stelle": "66:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ו ריש פסו",
+   "de": "Sechsmal am Versanfang.",
+   "belege": [
+    "Judg 2:21",
+    "Isa 66:4",
+    "Ezek 20:23",
+    "Ps 71:22",
+    "Prov 1:26",
+    "Job 7:11"
+   ]
+  },
+  {
+   "stelle": "66:4",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 50:2",
+    "Isa 66:4",
+    "Job 32:12"
+   ]
+  },
+  {
+   "stelle": "66:4",
+   "woerter": [
+    18
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 65:12",
+    "Isa 66:4",
+    "Job 39:30",
+    "Ruth 1:16"
+   ],
+   "bemerkung": "Die Masora magna dazu steht auf der vorigen Seite."
+  },
+  {
+   "stelle": "66:4",
+   "woerter": [
+    21
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 6:2",
+    "Isa 66:4",
+    "Prov 1:29"
+   ]
+  },
+  {
+   "stelle": "66:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:5",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:7",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In der Form חֵבֶל."
+  },
+  {
+   "stelle": "66:7",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:8",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:8",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 54:1",
+    "Isa 66:8",
+    "Mic 1:12"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Form steht zwölfmal. Vermutlich ist nur die Bedeutung „kreißen, beben“ gezählt."
+  },
+  {
+   "stelle": "66:8",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל בטע",
+   "de": "Einmalig mit diesem Akzent.",
+   "belege": []
+  },
+  {
+   "stelle": "66:9",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:9",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht auch in Jes 54,6."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "65:14",
+   "woerter": [
+    10
+   ],
+   "bemerkung": "In Jes 30,14 heißt es im Bibeltext ושברה.",
+   "teile": [
+    [
+     "ומשבר ג בליש",
+     [],
+     "Dreimal in dieser Form (mit verwandten Formen)."
+    ],
+    [
+     "ושברת כשבר נבל",
+     [
+      "Isa 30:14"
+     ]
+    ],
+    [
+     "ומשבר רוח תילילו",
+     [
+      "Isa 65:14"
+     ]
+    ],
+    [
+     "ולא נחלו על שבר יוסף",
+     [
+      "Amos 6:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "65:16",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "מעיני ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ותדד שנתי מעיני",
+     [
+      "Gen 31:40"
+     ]
+    ],
+    [
+     "וכי נסתרו מעיני",
+     [
+      "Isa 65:16"
+     ]
+    ],
+    [
+     "נחם יסתר מעיני",
+     [
+      "Hos 13:14"
+     ]
+    ],
+    [
+     "ויסתר עמל מעיני",
+     [
+      "Job 3:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "65:17",
+   "woerter": [
+    8,
+    9
+   ],
+   "bemerkung": "In Ez 3,20 steht im Bibeltext תזכרן.",
+   "teile": [
+    [
+     "ולא תזכרנה ב וסימנהון",
+     [],
+     "Zweimal; ihre Stichworte:"
+    ],
+    [
+     "בשוב צדיק מצדקתו",
+     [
+      "Ezek 3:20"
+     ]
+    ],
+    [
+     "כי הנני בורא שמים",
+     [
+      "Isa 65:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "65:18",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "In Jes 66,10 heißt es im Bibeltext שישו אתה משוש.",
+   "teile": [
+    [
+     "משוש ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ועמה משוש",
+     [
+      "Isa 65:18"
+     ]
+    ],
+    [
+     "שישו את המשוש",
+     [
+      "Isa 66:10"
+     ]
+    ],
+    [
+     "כי על כל בתי משוש",
+     [
+      "Isa 32:13"
+     ]
+    ],
+    [
+     "משוש לכל הארץ",
+     [
+      "Lam 2:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "66:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "bemerkung": "Als sechste Stelle fehlt unter den Stichworten dieser Vers selbst, Jes 66,4.",
+   "teile": [
+    [
+     "גם אני ו ראש פסוק",
+     [],
+     "Sechsmal am Versanfang."
+    ],
+    [
+     "גם אני לא אוסיף",
+     [
+      "Judg 2:21"
+     ]
+    ],
+    [
+     "גם אני לא אחשך",
+     [
+      "Job 7:11"
+     ]
+    ],
+    [
+     "נשאתי את ידי",
+     [
+      "Ezek 20:23"
+     ]
+    ],
+    [
+     "וסמנ",
+     [],
+     "[ … ] Wohl eine Abkürzung für „und ihr Zeichen“; Sinn hier unklar.",
+     "partial"
+    ],
+    [
+     "אודך בכלי נבל",
+     [
+      "Ps 71:22"
+     ]
+    ],
+    [
+     "באידכם אשחק",
+     [
+      "Prov 1:26"
+     ]
+    ],
+    [
+     "וכל ממצעית דכותהון ב מ ה",
+     [],
+     "Und in der Versmitte überall ebenso, außer fünf (dort וגם אני):"
+    ],
+    [
+     "וגם אני אגרע שנים בפסוק",
+     [
+      "Ezek 5:11"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "וגם אני הוא",
+     [
+      "Ezek 16:43"
+     ]
+    ],
+    [
+     "וגם אני אליך",
+     [
+      "Hos 3:3"
+     ]
+    ],
+    [
+     "וגם אני שמעתי",
+     [
+      "2Chr 34:27"
+     ]
+    ]
+   ]
+  }
+ ]
+}

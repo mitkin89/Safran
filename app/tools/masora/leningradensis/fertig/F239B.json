@@ -1,0 +1,662 @@
+{
+ "mp": [
+  {
+   "stelle": "49:6",
+   "woerter": [
+    15
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Isa 5:20",
+    "Isa 42:6",
+    "Isa 49:6",
+    "Isa 51:4",
+    "Isa 60:19",
+    "Isa 60:20",
+    "Jer 13:16",
+    "Jer 31:35",
+    "Hab 3:11",
+    "Job 3:9",
+    "Job 30:26"
+   ]
+  },
+  {
+   "stelle": "49:7",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:17",
+    "Isa 49:7"
+   ]
+  },
+  {
+   "stelle": "49:7",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:7",
+   "woerter": [
+    22
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Isa 49:7",
+    "Ps 46:5",
+    "Ps 65:5"
+   ]
+  },
+  {
+   "stelle": "49:8",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 42:6",
+    "Isa 49:8",
+    "Jer 1:5"
+   ]
+  },
+  {
+   "stelle": "49:8",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 49:8",
+    "Prov 8:21"
+   ]
+  },
+  {
+   "stelle": "49:9",
+   "woerter": [
+    1
+   ],
+   "note": "ט ראש פסוק",
+   "de": "Neunmal am Versanfang.",
+   "belege": [
+    "Isa 49:9",
+    "Jer 3:1",
+    "Jer 25:5",
+    "Jer 42:14",
+    "Amos 8:5",
+    "Zech 7:3",
+    "Ps 71:11",
+    "Ps 105:11",
+    "1Chr 16:18"
+   ]
+  },
+  {
+   "stelle": "49:9",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich vier plene geschriebene Stellen (Jes 41,18; 49,9; Jer 3,21; 4,11)."
+  },
+  {
+   "stelle": "49:10",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:11",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:12",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:12",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel zwischen den beiden Wörtern ist schwach. Die Zahl passt nicht: Die Verbindung steht auch in Ps 107,3."
+  },
+  {
+   "stelle": "49:13",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:23",
+    "Isa 49:13",
+    "Jer 31:7"
+   ]
+  },
+  {
+   "stelle": "49:13",
+   "woerter": [
+    5
+   ],
+   "note": "ופצחו ק",
+   "de": "Zu lesen (Qere): „ופצחו“.",
+   "belege": []
+  },
+  {
+   "stelle": "49:14",
+   "woerter": [
+    5
+   ],
+   "note": "ג כת א",
+   "de": "Dreimal mit Alef (als Gottesname „Adonai“) geschrieben.",
+   "belege": [
+    "2Kgs 7:6",
+    "Isa 49:14",
+    "Ps 35:23"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung אדני an Stellen, an denen kein weiterer Gottesname folgt."
+  },
+  {
+   "stelle": "49:15",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 49:15",
+    "Ps 137:5"
+   ]
+  },
+  {
+   "stelle": "49:17",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 17:6",
+    "Gen 35:11",
+    "Isa 49:17",
+    "Ezek 46:10"
+   ]
+  },
+  {
+   "stelle": "49:18",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:18",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:19",
+   "woerter": [
+    5
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "49:20",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:20",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:21",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 4:20",
+    "1Kgs 1:13",
+    "Isa 49:21"
+   ]
+  },
+  {
+   "stelle": "49:21",
+   "woerter": [
+    11
+   ],
+   "note": "ד וחס",
+   "de": "Viermal, und defektiv geschrieben.",
+   "belege": [
+    "1Sam 22:8",
+    "2Sam 15:19",
+    "Isa 49:21"
+   ],
+   "bemerkung": "In 1 Sam 22,8 steht das Wort zweimal."
+  },
+  {
+   "stelle": "49:21",
+   "woerter": [
+    22
+   ],
+   "note": "יב סופ פסוק",
+   "de": "Zwölfmal am Versende.",
+   "belege": [
+    "Gen 40:12",
+    "Gen 40:18",
+    "Exod 18:26",
+    "Exod 29:33",
+    "Lev 11:42",
+    "Num 1:16",
+    "Judg 8:24",
+    "1Kgs 20:3",
+    "Isa 49:21",
+    "Ezek 12:2",
+    "Ezra 2:59",
+    "Neh 7:61"
+   ]
+  },
+  {
+   "stelle": "49:22",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 49:22",
+    "Ezek 2:3"
+   ]
+  },
+  {
+   "stelle": "49:22",
+   "woerter": [
+    17
+   ],
+   "note": "ל חס בנב",
+   "de": "Einmalig defektiv in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Form steht das Wort auch in Jes 60,4 defektiv."
+  },
+  {
+   "stelle": "49:23",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Verbindung steht auch in 1 Kön 1,31."
+  },
+  {
+   "stelle": "49:23",
+   "woerter": [
+    13
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Isa 49:23",
+    "Isa 60:16",
+    "Ezek 16:62",
+    "Ezek 22:16",
+    "Hos 2:22",
+    "Zech 2:15",
+    "Ruth 3:4"
+   ]
+  },
+  {
+   "stelle": "49:24",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 49:24",
+    "Ezek 15:3"
+   ]
+  },
+  {
+   "stelle": "49:24",
+   "woerter": [
+    7
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "1Kgs 18:40",
+    "2Kgs 10:24",
+    "Isa 49:24",
+    "Isa 49:25",
+    "Jer 32:4",
+    "Jer 46:6",
+    "Ezek 17:18",
+    "Joel 3:5",
+    "Amos 9:1",
+    "Prov 19:5",
+    "Prov 28:26",
+    "Eccl 7:26",
+    "Dan 12:1"
+   ]
+  },
+  {
+   "stelle": "49:26",
+   "woerter": [
+    1
+   ],
+   "note": "ס כ",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (Nr. 20).",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Zwischen dem ס und der Zahl כ stehen verblasste, wohl getilgte Buchstaben (vielleicht יט, 19). Der Bezug auf diesen Vers ergibt sich aus der Höhe am Rand."
+  },
+  {
+   "stelle": "49:26",
+   "woerter": [
+    17,
+    18
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Isa 49:26",
+    "Isa 60:16"
+   ]
+  },
+  {
+   "stelle": "50:1",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:1",
+    "Jer 3:8"
+   ]
+  },
+  {
+   "stelle": "50:1",
+   "woerter": [
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "49:9",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "צאו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לאמר לאסורים צאו",
+     [
+      "Isa 49:9"
+     ]
+    ],
+    [
+     "טמאו את הבית",
+     [
+      "Ezek 9:7"
+     ]
+    ],
+    [
+     "ומארץ כשדים",
+     [
+      "Jer 50:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "49:14",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "ואדני ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ואדני השמיע את מחנה ארם",
+     [
+      "2Kgs 7:6"
+     ]
+    ],
+    [
+     "ואדני שכחני",
+     [
+      "Isa 49:14"
+     ]
+    ],
+    [
+     "אלהי ואדני לריבי",
+     [
+      "Ps 35:23"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "49:16",
+   "woerter": [
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "על כפים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הן על כפים חקתיך",
+     [
+      "Isa 49:16"
+     ]
+    ],
+    [
+     "על כפים ישאונך",
+     [
+      "Ps 91:12"
+     ]
+    ],
+    [
+     "על כפים כסה אור",
+     [
+      "Job 36:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "49:17",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "יצאו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "והפריתי אתך",
+     [
+      "Gen 17:6"
+     ]
+    ],
+    [
+     "פרה ורבה גוי וקהל גוים",
+     [
+      "Gen 35:11"
+     ]
+    ],
+    [
+     "מהרסיך",
+     [
+      "Isa 49:17"
+     ]
+    ],
+    [
+     "והנשיא בתוכם בבואם",
+     [
+      "Ezek 46:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "49:23",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "וידעת ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "והיו מלכים אמניך",
+     [
+      "Isa 49:23"
+     ]
+    ],
+    [
+     "וינקת חלב גוים",
+     [
+      "Isa 60:16"
+     ]
+    ],
+    [
+     "והקימותי אני את בריתי",
+     [
+      "Ezek 16:62"
+     ]
+    ],
+    [
+     "ונחלת בך לעיני",
+     [
+      "Ezek 22:16"
+     ]
+    ],
+    [
+     "וארשתיך לי באמונה",
+     [
+      "Hos 2:22"
+     ]
+    ],
+    [
+     "ונלוו גוים רבים",
+     [
+      "Zech 2:15"
+     ]
+    ],
+    [
+     "ויהי בשכבו וידעת את המקום",
+     [
+      "Ruth 3:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "49:25",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "יקח ג ב קמצ וחד פתח",
+     [],
+     "Dreimal: zweimal mit Qamets, einmal mit Patach."
+    ],
+    [
+     "גם שבי גבור יקח ואת יריבך",
+     [
+      "Isa 49:25"
+     ]
+    ],
+    [
+     "ברזל מעפר יקח",
+     [
+      "Job 28:2"
+     ]
+    ],
+    [
+     "יקח נא",
+     [
+      "Gen 18:4"
+     ]
+    ]
+   ]
+  }
+ ]
+}

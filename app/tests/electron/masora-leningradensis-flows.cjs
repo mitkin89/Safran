@@ -20,5 +20,7 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("document.querySelectorAll('#rOut .tc-mt-selected').length===1",'nur ein Wort markiert');
  await js("document.querySelector('[data-masora-context^=\"leningradensis-\"] .masora-page-source').open=true");await shot('3');
  assert.match(await js("document.querySelector('[data-masora-context^=\"leningradensis-\"] .masora-page-source').textContent"),/KI-gestützt/);
+ await go(53,5);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('53:5')&&document.querySelector('[data-masora-context^=\"leningradensis-\"]')",'Jes 53,5');await shot('53');
+ await go(3,1);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('3:1')",'zurück');
  await js("document.querySelector('#masoraWhole').click()");await waitFor("[...document.querySelectorAll('.masora-page-source p')].some(p=>p.textContent.startsWith('Vat.Urb.ebr.1'))&&document.querySelector('[data-masora-context^=\"leningradensis-\"]')",'neben den Heidelberger Handschriften');
 };

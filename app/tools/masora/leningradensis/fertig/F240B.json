@@ -1,0 +1,736 @@
+{
+ "mp": [
+  {
+   "stelle": "51:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:12",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 8:25",
+    "Isa 51:12"
+   ]
+  },
+  {
+   "stelle": "51:13",
+   "woerter": [
+    4
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Isa 40:22",
+    "Isa 51:13",
+    "Ezek 25:16",
+    "Ps 104:2"
+   ]
+  },
+  {
+   "stelle": "51:14",
+   "woerter": [
+    1
+   ],
+   "note": "ג פסו",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Gen 19:22",
+    "Isa 51:14",
+    "Ps 143:7"
+   ],
+   "bemerkung": "Das zweite Wort ist abgekürzt (פסו); am Versanfang steht das Wort genau dreimal."
+  },
+  {
+   "stelle": "51:16",
+   "woerter": [
+    1
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Zahlbuchstabe kann auch ח (acht) sein. „Defektiv“ passt nicht: Das Wort steht hier plene, und plene findet es sich genau fünfmal, defektiv viermal."
+  },
+  {
+   "stelle": "51:16",
+   "woerter": [
+    9
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:17",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:17"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "51:17",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:17",
+    "Isa 51:22"
+   ]
+  },
+  {
+   "stelle": "51:17",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    1
+   ],
+   "note": "ב רש פסוק",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Isa 51:19",
+    "Prov 30:7"
+   ]
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht am Zeilenanfang vor והרעב und verbindet es mit dem vorangehenden Wort; והרעב allein kommt öfter vor."
+  },
+  {
+   "stelle": "51:19",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:21",
+   "woerter": [
+    6
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:22",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:22",
+    "Ps 45:12"
+   ]
+  },
+  {
+   "stelle": "51:22",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:17",
+    "Isa 51:22"
+   ]
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:23",
+    "Isa 61:11"
+   ]
+  },
+  {
+   "stelle": "51:23",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:1",
+   "woerter": [
+    15
+   ],
+   "note": "ל חס בסיפ",
+   "de": "Einmalig defektiv in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "52:2",
+   "woerter": [
+    6
+   ],
+   "note": "התפתחי ק",
+   "de": "Zu lesen (Qere): „התפתחי“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:3",
+   "woerter": [
+    8
+   ],
+   "note": "יה",
+   "de": "15-mal.",
+   "belege": [
+    "Gen 23:9",
+    "Josh 22:8",
+    "2Sam 24:24",
+    "1Kgs 21:6",
+    "1Kgs 21:15",
+    "Isa 48:10",
+    "Isa 52:3",
+    "Jer 10:4",
+    "Ezek 27:12",
+    "Mic 3:11",
+    "Ps 105:37",
+    "Lam 5:4",
+    "Ezra 1:4",
+    "1Chr 21:22",
+    "1Chr 21:24"
+   ]
+  },
+  {
+   "stelle": "52:5",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "מה לי ק",
+   "de": "Zu lesen (Qere): „מה לי“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:5",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 3:23",
+    "Judg 17:2",
+    "2Kgs 2:10",
+    "Isa 52:5",
+    "Isa 53:8"
+   ]
+  },
+  {
+   "stelle": "52:5",
+   "woerter": [
+    13
+   ],
+   "note": "משליו ק",
+   "de": "Zu lesen (Qere): „משליו“.",
+   "belege": []
+  },
+  {
+   "stelle": "52:5",
+   "woerter": [
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:6",
+   "woerter": [
+    2
+   ],
+   "note": "יט",
+   "de": "19-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Punktierung finden sich 13 Stellen."
+  },
+  {
+   "stelle": "52:6",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 45:12",
+    "2Sam 14:10",
+    "Isa 52:6",
+    "Dan 8:13"
+   ]
+  },
+  {
+   "stelle": "52:7",
+   "woerter": [
+    1
+   ],
+   "note": "ס כא",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (Nr. 21).",
+   "belege": [],
+   "bemerkung": "Der Bezug auf diesen Vers ergibt sich aus der Höhe am Rand."
+  },
+  {
+   "stelle": "52:8",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:8",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Num 14:14",
+    "Deut 19:21",
+    "Isa 52:8"
+   ]
+  },
+  {
+   "stelle": "52:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 52:10",
+    "2Chr 32:23"
+   ]
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 14:13",
+    "Isa 52:10",
+    "Ps 14:7",
+    "Ps 98:3",
+    "2Chr 20:17"
+   ]
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 52:10",
+    "Ps 98:3"
+   ]
+  },
+  {
+   "stelle": "52:11",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "52:12",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 12:11",
+    "Deut 16:3",
+    "Isa 52:12"
+   ]
+  },
+  {
+   "stelle": "52:12",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 3:21",
+    "Isa 52:12"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "51:15",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "bemerkung": "In Ps 81,11 steht אנכי ohne Waw.",
+   "teile": [
+    [
+     "ואנכי יי אלהיך ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "רגע הים",
+     [
+      "Isa 51:15"
+     ]
+    ],
+    [
+     "אושיבך",
+     [
+      "Hos 12:10"
+     ]
+    ],
+    [
+     "זולתי",
+     [
+      "Hos 13:4"
+     ]
+    ],
+    [
+     "המעלך",
+     [
+      "Ps 81:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:16",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "ובצל ג וסימנהון",
+     [],
+     "Dreimal, und dies sind ihre Merkworte."
+    ],
+    [
+     "ידי",
+     [
+      "Isa 51:16"
+     ]
+    ],
+    [
+     "ארנן",
+     [
+      "Ps 63:8"
+     ]
+    ],
+    [
+     "אחסה",
+     [
+      "Ps 57:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:22",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "אדניך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כה אמר אדניך יהוה",
+     [
+      "Isa 51:22"
+     ]
+    ],
+    [
+     "כי הוא",
+     [
+      "Ps 45:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "52:3",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "Das Stichwort וקסימו steht für יקסמו (Mi 3,11).",
+   "teile": [
+    [
+     "בכסף יה רפ",
+     [],
+     "15-mal ohne Dagesch (ohne Artikel)."
+    ],
+    [
+     "מלא",
+     [
+      "Gen 23:9"
+     ]
+    ],
+    [
+     "בנכסים",
+     [
+      "Josh 22:8"
+     ]
+    ],
+    [
+     "קנה וחבירו",
+     [
+      "2Sam 24:24",
+      "1Chr 21:24"
+     ],
+     "„קנה“ und die zugehörige Parallelstelle."
+    ],
+    [
+     "ואבנה בו",
+     [
+      "1Chr 21:22"
+     ]
+    ],
+    [
+     "כרמך",
+     [
+      "1Kgs 21:6"
+     ]
+    ],
+    [
+     "אשר מאן",
+     [
+      "1Kgs 21:15"
+     ]
+    ],
+    [
+     "צרפתיך",
+     [
+      "Isa 48:10"
+     ]
+    ],
+    [
+     "תגאלו",
+     [
+      "Isa 52:3"
+     ]
+    ],
+    [
+     "ייפיהו",
+     [
+      "Jer 10:4"
+     ]
+    ],
+    [
+     "ברזל",
+     [
+      "Ezek 27:12"
+     ]
+    ],
+    [
+     "וקסימו",
+     [
+      "Mic 3:11"
+     ]
+    ],
+    [
+     "ויוציאם",
+     [
+      "Ps 105:37"
+     ]
+    ],
+    [
+     "מימינו",
+     [
+      "Lam 5:4"
+     ]
+    ],
+    [
+     "ינשאוהו",
+     [
+      "Ezra 1:4"
+     ]
+    ],
+    [
+     "וא ובכסף ובאבן",
+     [
+      "Dan 11:38"
+     ],
+     "Und einmal „ובכסף“."
+    ]
+   ]
+  },
+  {
+   "stelle": "52:5",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "לקח ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "לעבד את האדמה אשר",
+     [
+      "Gen 3:23"
+     ]
+    ],
+    [
+     "ויאמר לאמו אלף ומאה",
+     [
+      "Judg 17:2"
+     ]
+    ],
+    [
+     "ועתה מה לי פה נאם יהוה",
+     [
+      "Isa 52:5"
+     ]
+    ],
+    [
+     "אם תראה אתי לקח מאתך",
+     [
+      "2Kgs 2:10"
+     ]
+    ],
+    [
+     "מעצר וממשפט לקח ואת דורו",
+     [
+      "Isa 53:8"
+     ]
+    ],
+    [
+     "וחד ולקח מהם קללה",
+     [
+      "Jer 29:22"
+     ],
+     "Und einmal „ולקח“."
+    ],
+    [
+     "ל וחס",
+     [],
+     "Einmalig, und defektiv geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "52:10",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "לעיני כל הגוים ב וסימנהון",
+     [],
+     "Zweimal, und dies sind ihre Merkworte."
+    ],
+    [
+     "חשף יהוה את זרוע קדשו",
+     [
+      "Isa 52:10"
+     ]
+    ],
+    [
+     "וינשא לעיני כל הגוים",
+     [
+      "2Chr 32:23"
+     ]
+    ]
+   ]
+  }
+ ]
+}

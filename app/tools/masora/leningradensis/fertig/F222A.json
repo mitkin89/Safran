@@ -1,0 +1,809 @@
+{
+ "mp": [
+  {
+   "stelle": "4:5",
+   "woerter": [
+    21
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "4:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:1",
+   "woerter": [
+    1
+   ],
+   "note": "ב בנב",
+   "de": "Zweimal in den Prophetenbüchern.",
+   "belege": [
+    "Judg 5:3",
+    "Isa 5:1"
+   ]
+  },
+  {
+   "stelle": "5:1",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 5:1",
+    "Jer 11:15"
+   ],
+   "bemerkung": "In Jes 5,1 steht das Wort zweimal; so sind es drei."
+  },
+  {
+   "stelle": "5:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:2",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:2",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:2",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:2",
+    "Isa 5:7"
+   ]
+  },
+  {
+   "stelle": "5:2",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:2",
+    "Isa 5:4"
+   ]
+  },
+  {
+   "stelle": "5:3",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 5:3",
+    "Zech 12:8",
+    "Zech 12:10"
+   ],
+   "unsicher": true,
+   "bemerkung": "Vom Zeichen sind nur Reste erhalten, auch ז oder ו wäre möglich; ג passt zur Zahl der Stellen."
+  },
+  {
+   "stelle": "5:3",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "1Sam 11:8",
+    "2Sam 20:2",
+    "2Sam 24:9",
+    "Isa 5:3",
+    "Isa 5:7",
+    "Jer 32:32"
+   ]
+  },
+  {
+   "stelle": "5:4",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:4",
+    "Ezek 20:17"
+   ],
+   "unsicher": true,
+   "bemerkung": "Fast ganz abgerieben; die Zahl ist durch die Masora magna am unteren Rand gesichert."
+  },
+  {
+   "stelle": "5:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:5",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:6",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    10
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 5:7",
+    "Prov 8:30"
+   ]
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    17
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen kann auch ה sein. Keine der beiden Zahlen passt: צְעָקָה steht siebenmal."
+  },
+  {
+   "stelle": "5:9",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:9",
+    "Isa 22:14"
+   ],
+   "bemerkung": "Gezählt ist באזני mit Qamets vor dem Gottesnamen."
+  },
+  {
+   "stelle": "5:9",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 2:32",
+    "Isa 5:9",
+    "Prov 15:3"
+   ],
+   "bemerkung": "1 Kön 2,32 steht das Wort defektiv."
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:11",
+    "Ps 127:2"
+   ]
+  },
+  {
+   "stelle": "5:11",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:11",
+    "Ps 127:2"
+   ]
+  },
+  {
+   "stelle": "5:12",
+   "woerter": [
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: משתיהם steht dreimal. Vermutlich sind verwandte Formen (Dan 1,5; 1,8; 1,10) mitgezählt; auch so sind es nur sechs."
+  },
+  {
+   "stelle": "5:12",
+   "woerter": [
+    13
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "1Kgs 7:33",
+    "1Chr 23:28",
+    "Isa 5:12",
+    "Isa 19:25",
+    "Isa 64:7",
+    "Isa 65:22",
+    "Ps 19:2",
+    "Ps 90:17",
+    "Ps 102:26"
+   ],
+   "bemerkung": "In Ps 90,17 steht das Wort zweimal; so sind es zehn."
+  },
+  {
+   "stelle": "5:13",
+   "woerter": [
+    9
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Judg 4:7",
+    "Isa 5:13",
+    "Ezek 31:2"
+   ],
+   "bemerkung": "Gezählt ist המונו mit und ohne „und“; Ez 32,31 ist המונה geschrieben und zählt nicht mit."
+  },
+  {
+   "stelle": "5:14",
+   "woerter": [
+    11
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: והמונה steht nur hier, המונה öfter als dreimal. Dieselbe Note steht bei והמונו (Jes 5,13), wo sie passt."
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:17",
+    "Ps 66:15"
+   ]
+  },
+  {
+   "stelle": "5:18",
+   "woerter": [
+    6
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "וכעבות steht nur hier; welche verwandten Formen gezählt sind, bleibt offen."
+  },
+  {
+   "stelle": "5:19",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 5:19",
+    "Jer 5:12",
+    "Jer 42:14",
+    "Ps 36:10",
+    "Song 7:13"
+   ]
+  },
+  {
+   "stelle": "5:19",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:19",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:19",
+    "Isa 41:26"
+   ]
+  },
+  {
+   "stelle": "5:20",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 27:33",
+    "Isa 5:20",
+    "Isa 59:7",
+    "Prov 1:16"
+   ]
+  },
+  {
+   "stelle": "5:20",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:20",
+    "Joel 3:4"
+   ]
+  },
+  {
+   "stelle": "5:20",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:20",
+    "Eccl 11:7"
+   ]
+  },
+  {
+   "stelle": "5:21",
+   "woerter": [
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "1Sam 12:3",
+    "1Sam 15:30",
+    "2Sam 12:12",
+    "Isa 5:21",
+    "Isa 24:23",
+    "Ezek 42:3",
+    "Neh 3:10",
+    "Ruth 4:4"
+   ]
+  },
+  {
+   "stelle": "5:23",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:23",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:23",
+    "Ezek 23:25"
+   ],
+   "bemerkung": "Über dem Wort ist kein Kringel zu sehen; die Zahl passt nur hierher."
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:24",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "5:25",
+   "woerter": [
+    3
+   ],
+   "note": "אית בפסוק אלף בית",
+   "de": "In diesem Vers steht das ganze Alphabet.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht über חרה; gemeint ist der ganze Vers."
+  },
+  {
+   "stelle": "5:25",
+   "woerter": [
+    23
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "5:3",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "ואיש יהודה ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "ויפקדם בבזק",
+     [
+      "1Sam 11:8"
+     ]
+    ],
+    [
+     "דבקו במלכם",
+     [
+      "2Sam 20:2"
+     ]
+    ],
+    [
+     "ויתן יואב את מספר",
+     [
+      "2Sam 24:9"
+     ]
+    ],
+    [
+     "ועתה יושב ירושלם",
+     [
+      "Isa 5:3"
+     ]
+    ],
+    [
+     "כי כרם יהוה צבאות",
+     [
+      "Isa 5:7"
+     ]
+    ],
+    [
+     "על כל רעת בני ישראל",
+     [
+      "Jer 32:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:4",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ולא עשיתי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מה לעשות עוד",
+     [
+      "Isa 5:4"
+     ]
+    ],
+    [
+     "ותחס",
+     [
+      "Ezek 20:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "5:5",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "אודיעה ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "ועתה",
+     [
+      "Isa 5:5"
+     ]
+    ],
+    [
+     "דברו",
+     [
+      "Prov 1:23"
+     ]
+    ]
+   ],
+   "bemerkung": "Das letzte Wort ist wie דברו geschrieben; gemeint ist דברי, Spr 1,23."
+  },
+  {
+   "stelle": "5:7",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ב מל בלישני",
+     [],
+     "Zweimal plene in dieser Wortbedeutung."
+    ],
+    [
+     "נטע שעשועיו",
+     [
+      "Isa 5:7"
+     ]
+    ],
+    [
+     "ואהיה שעשועים יום יום",
+     [
+      "Prov 8:30"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Bezugswort ist nicht vorangestellt; gezählt ist das Wort in verschiedenen Formen."
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "במשפט ח דגש",
+     [],
+     "Achtmal mit Dagesch."
+    ],
+    [
+     "לא תעשו",
+     [
+      "Lev 19:15"
+     ]
+    ],
+    [
+     "לא תעשו",
+     [
+      "Lev 19:35"
+     ]
+    ],
+    [
+     "לא תכירו פנים",
+     [
+      "Deut 1:17"
+     ]
+    ],
+    [
+     "ויגבה יהוה",
+     [
+      "Isa 5:16"
+     ]
+    ],
+    [
+     "על כן לא יקמו",
+     [
+      "Ps 1:5"
+     ]
+    ],
+    [
+     "ידרך ענוים",
+     [
+      "Ps 25:9"
+     ]
+    ],
+    [
+     "שאת פני רשע לא טוב",
+     [
+      "Prov 18:5"
+     ]
+    ],
+    [
+     "שמח בחור",
+     [
+      "Eccl 11:9"
+     ]
+    ],
+    [
+     "וכל איוב דכותיהון",
+     [
+      "Job 9:32",
+      "Job 22:4",
+      "Job 34:23"
+     ],
+     "Und das ganze Buch Hiob ebenso,"
+    ],
+    [
+     "בר מן חד",
+     [],
+     "außer einer Stelle:"
+    ],
+    [
+     "ואתי במשפט עמך",
+     [
+      "Job 14:3"
+     ]
+    ]
+   ],
+   "bemerkung": "„Dagesch“ meint die Form mit Artikel; Hi 14,3 steht sie ohne Artikel."
+  },
+  {
+   "stelle": "5:16",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "הקדוש ג מל וסימנהון",
+     [],
+     "Dreimal plene, und ihre Merkworte:"
+    ],
+    [
+     "וידבר אל קרח ואל",
+     [
+      "Num 16:5"
+     ]
+    ],
+    [
+     "ותנו בהן אש",
+     [
+      "Num 16:7"
+     ]
+    ],
+    [
+     "ויאמרו אנשי בית שמש",
+     [
+      "1Sam 6:20"
+     ]
+    ],
+    [
+     "ויגבה יי צבאות",
+     [
+      "Isa 5:16"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl sieht wie ג aus, aufgezählt sind aber vier Stellen, und so oft steht das Wort auch."
+  },
+  {
+   "stelle": "5:17",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "מחים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וחרבות מחים",
+     [
+      "Isa 5:17"
+     ]
+    ],
+    [
+     "עלות מחים אעלה לך",
+     [
+      "Ps 66:15"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,753 @@
+{
+ "mp": [
+  {
+   "stelle": "1:24",
+   "woerter": [
+    12
+   ],
+   "note": "יא מל",
+   "de": "Elfmal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist „meine Feinde“ in allen Formen: 1 Sam 2,1; 1 Chr 14,11; Jes 1,24; Ps 9,4; 18,38; 25,19; 31,16; 41,6; 56,10; 71,10; 102,9."
+  },
+  {
+   "stelle": "1:25",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Sam 17:3",
+    "Isa 1:25",
+    "Isa 1:26",
+    "Prov 27:11"
+   ]
+  },
+  {
+   "stelle": "1:25",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: סיגיך steht nur hier. Vermutlich ist סיגים (Jes 1,22; Spr 25,4; 26,23) gemeint."
+  },
+  {
+   "stelle": "1:26",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Judg 20:32",
+    "1Kgs 13:6",
+    "Isa 1:26",
+    "Jer 33:7",
+    "Jer 33:11"
+   ]
+  },
+  {
+   "stelle": "1:26",
+   "woerter": [
+    8
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht so zwanzigmal, in Jesaja zehnmal."
+  },
+  {
+   "stelle": "1:28",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 13:13",
+    "Isa 1:28",
+    "Ps 1:5",
+    "Ps 51:15"
+   ]
+  },
+  {
+   "stelle": "1:30",
+   "woerter": [
+    5
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "1:31",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:31",
+    "Jer 22:13"
+   ]
+  },
+  {
+   "stelle": "2:2",
+   "woerter": [
+    1
+   ],
+   "note": "ב בטע בסיפ",
+   "de": "Zweimal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Die zweite Stelle ist nicht bestimmt."
+  },
+  {
+   "stelle": "2:2",
+   "woerter": [
+    11
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Exod 25:28",
+    "2Kgs 20:17",
+    "Isa 2:2",
+    "Isa 6:1",
+    "Isa 39:6",
+    "Isa 52:13",
+    "Isa 57:7",
+    "Isa 57:15",
+    "Jer 51:9",
+    "Amos 4:2",
+    "Mic 4:1",
+    "Dan 11:12"
+   ]
+  },
+  {
+   "stelle": "2:3",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "יו",
+   "de": "16-mal.",
+   "belege": [
+    "Exod 3:1",
+    "Exod 19:23",
+    "Exod 24:13",
+    "Exod 34:2",
+    "Exod 34:4",
+    "Num 27:12",
+    "Deut 32:49",
+    "Deut 34:1",
+    "Josh 15:10",
+    "Isa 2:3",
+    "Isa 16:1",
+    "Isa 56:7",
+    "Ezek 40:2",
+    "Mic 4:2",
+    "Ps 43:3",
+    "Song 4:6"
+   ],
+   "bemerkung": "Dazu kommen die Stellen mit „Berg Karmel“; siehe die Masora magna am oberen Rand."
+  },
+  {
+   "stelle": "2:3",
+   "woerter": [
+    22,
+    23
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "1Sam 3:1",
+    "2Sam 24:11",
+    "1Kgs 17:24",
+    "1Kgs 18:1",
+    "2Kgs 20:4",
+    "Isa 2:3",
+    "Mic 4:2"
+   ]
+  },
+  {
+   "stelle": "2:4",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 2:4",
+    "Mic 4:3"
+   ]
+  },
+  {
+   "stelle": "2:4",
+   "woerter": [
+    10
+   ],
+   "note": "ב חד מל",
+   "de": "Zweimal, davon einmal plene.",
+   "belege": [
+    "Isa 2:4",
+    "Mic 4:3"
+   ],
+   "bemerkung": "Mi 4,3 steht das Wort defektiv."
+  },
+  {
+   "stelle": "2:6",
+   "woerter": [
+    2
+   ],
+   "note": "ב חד מל",
+   "de": "Zweimal, davon einmal plene.",
+   "belege": [],
+   "bemerkung": "„Plene“ meint das He am Wortende; 1 Sam 17,28 steht נטשת."
+  },
+  {
+   "stelle": "2:7",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 2:7",
+    "Nah 2:10",
+    "Nah 3:3",
+    "Nah 3:9"
+   ],
+   "bemerkung": "In Jes 2,7 steht die Wendung zweimal; so sind es fünf."
+  },
+  {
+   "stelle": "2:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:8",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:10",
+   "woerter": [
+    1
+   ],
+   "note": "יג מל וכל שמוא דכות ב מ ה",
+   "de": "13-mal plene; und das ganze Buch Samuel ebenso, außer fünf Stellen.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Name Samuel ist abgekürzt (שמוא). Die fünf Ausnahmen sind 1 Sam 9,6; 9,15; 2 Sam 3,35; 15,28; 16,21; außerhalb von Samuel steht בוא aber zwanzigmal, nicht dreizehnmal."
+  },
+  {
+   "stelle": "2:10",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Defektiv nur hier."
+  },
+  {
+   "stelle": "2:11",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 2:11",
+    "Isa 2:17"
+   ]
+  },
+  {
+   "stelle": "2:12",
+   "woerter": [
+    8
+   ],
+   "note": "ל וכל משנה תורה דכו ב מ א",
+   "de": "Einmalig; und das ganze Deuteronomium ebenso, außer einer Stelle.",
+   "belege": [],
+   "bemerkung": "Die Ausnahme ist Dtn 8,14 (וְרָם)."
+  },
+  {
+   "stelle": "2:14",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ohne sichtbaren Kringel; zugeordnet nach der Zeilenhöhe. Ein Leser bezog die Note nur auf הנשאות."
+  },
+  {
+   "stelle": "2:16",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:17",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:17",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 2:11",
+    "Isa 2:17"
+   ]
+  },
+  {
+   "stelle": "2:18",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 2:18",
+    "Ps 90:5",
+    "Job 4:15",
+    "Job 11:10"
+   ]
+  },
+  {
+   "stelle": "2:20",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:20",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 2:2",
+    "Josh 2:3",
+    "Isa 2:20"
+   ]
+  },
+  {
+   "stelle": "2:20",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:20",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:21",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "2:22",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:16",
+    "Isa 2:22"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "1:25",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ואשיבה ד וסימנהון",
+     [],
+     "Viermal, und ihre Merkworte:"
+    ],
+    [
+     "כל העם",
+     [
+      "2Sam 17:3"
+     ]
+    ],
+    [
+     "ידי עליך ואצרף",
+     [
+      "Isa 1:25"
+     ]
+    ],
+    [
+     "שפטיך כבראשנה",
+     [
+      "Isa 1:26"
+     ]
+    ],
+    [
+     "חכם בני",
+     [
+      "Prov 27:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:26",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "כבראשנה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "נגפים",
+     [
+      "Judg 20:32"
+     ]
+    ],
+    [
+     "ותשב יד המלך",
+     [
+      "1Kgs 13:6"
+     ]
+    ],
+    [
+     "ואשיבה",
+     [
+      "Isa 1:26"
+     ]
+    ],
+    [
+     "קול ששון",
+     [
+      "Jer 33:11"
+     ]
+    ],
+    [
+     "ובניתים",
+     [
+      "Jer 33:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:28",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "וחטאים ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ואנשי סדם רעים",
+     [
+      "Gen 13:13"
+     ]
+    ],
+    [
+     "ושבר פשעים וחט",
+     [
+      "Isa 1:28"
+     ]
+    ],
+    [
+     "על כן",
+     [
+      "Ps 1:5"
+     ]
+    ],
+    [
+     "אלמדה",
+     [
+      "Ps 51:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "2:3",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "אל הר יו",
+     [],
+     "16-mal."
+    ],
+    [
+     "ומשה היה רעה",
+     [
+      "Exod 3:1"
+     ]
+    ],
+    [
+     "לא יוכל העם",
+     [
+      "Exod 19:23"
+     ]
+    ],
+    [
+     "ויקם משה",
+     [
+      "Exod 24:13"
+     ]
+    ],
+    [
+     "והיה נכון",
+     [
+      "Exod 34:2"
+     ]
+    ],
+    [
+     "ויפסל שני",
+     [
+      "Exod 34:4"
+     ]
+    ],
+    [
+     "עלה",
+     [
+      "Num 27:12"
+     ]
+    ],
+    [
+     "עלה",
+     [
+      "Deut 32:49"
+     ]
+    ],
+    [
+     "ויעל משה",
+     [
+      "Deut 34:1"
+     ]
+    ],
+    [
+     "ונסב הגבול",
+     [
+      "Josh 15:10"
+     ]
+    ],
+    [
+     "שלחו כר",
+     [
+      "Isa 16:1"
+     ]
+    ],
+    [
+     "במראות אלהים",
+     [
+      "Ezek 40:2"
+     ]
+    ],
+    [
+     "והלכו וחבירו",
+     [
+      "Isa 2:3",
+      "Mic 4:2"
+     ],
+     "Mit der Parallelstelle."
+    ],
+    [
+     "והביאותים",
+     [
+      "Isa 56:7"
+     ]
+    ],
+    [
+     "שלח אורך ואמתך",
+     [
+      "Ps 43:3"
+     ]
+    ],
+    [
+     "עד שיפוח",
+     [
+      "Song 4:6"
+     ]
+    ],
+    [
+     "וכל אל הר הכרמל דכותהון",
+     [
+      "1Kgs 18:19",
+      "1Kgs 18:20",
+      "2Kgs 2:25",
+      "2Kgs 4:25"
+     ],
+     "Und jedes „zum Berg Karmel“ ebenso."
+    ]
+   ]
+  },
+  {
+   "stelle": "2:3",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "ויורנו ג ב מל וחד חס י",
+     [],
+     "Dreimal: zweimal plene und einmal defektiv, ohne Jod."
+    ],
+    [
+     "מה נעשה",
+     [
+      "Judg 13:8"
+     ]
+    ],
+    [
+     "מדרכיו ונלכה בארחתיו",
+     [
+      "Isa 2:3"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Mic 4:2"
+     ],
+     "Und die Parallelstelle."
+    ]
+   ],
+   "bemerkung": "Der kleine Buchstabe nach חס sieht wie Jod aus. In Jes 2,3 fehlt gegenüber den beiden anderen Stellen aber das Waw; vielleicht ist ו gemeint."
+  },
+  {
+   "stelle": "2:6",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "נטשתה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ועל מי נטשת",
+     [
+      "1Sam 17:28"
+     ]
+    ],
+    [
+     "כי נטשתה",
+     [
+      "Isa 2:6"
+     ]
+    ],
+    [
+     "בתר מל",
+     [],
+     "Die letzte Stelle plene."
+    ]
+   ]
+  },
+  {
+   "stelle": "2:7",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ואין קצה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "לאצרתיו",
+     [
+      "Isa 2:7"
+     ]
+    ],
+    [
+     "למרכבתיו",
+     [
+      "Isa 2:7"
+     ]
+    ],
+    [
+     "כוש עצמה",
+     [
+      "Nah 3:9"
+     ]
+    ],
+    [
+     "לתכונה",
+     [
+      "Nah 2:10"
+     ]
+    ],
+    [
+     "לגויה",
+     [
+      "Nah 3:3"
+     ]
+    ]
+   ]
+  }
+ ]
+}

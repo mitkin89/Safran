@@ -100,7 +100,9 @@ window.LibraryMasora = (() => {
         await Promise.all(ms.map(getManuscript));if(token!==generation||panel.hidden)return;
         const hits=D.query(index,datasets,ctx,options),verseMode=options.scope==='verse'&&!!ctx.verse;
         const split=verseMode?D.forVerse(hits,ctx):{primary:hits,related:[]};
-        let translationError=false;try{await getTranslations(split.primary.slice(0,limit));}catch{translationError=true;}if(token!==generation||panel.hidden)return;
+        // Die eigenen Noten (Leningradensis) dürfen die übrigen Handschriften im Kapitel nicht hinter „Weitere anzeigen“ verdrängen.
+        const cap=limit+(options.scope==='chapter'?split.primary.filter(h=>h.page.own).length:0);
+        let translationError=false;try{await getTranslations(split.primary.slice(0,cap));}catch{translationError=true;}if(token!==generation||panel.hidden)return;
         targets=[];
         const pageCount=new Set(hits.map(h=>h.page.id)).size;
         const count=verseMode?(split.primary.length===1?t('1 wortbezogene Notiz zum Vers'):t('{} wortbezogene Notizen zum Vers',split.primary.length)):t('{} Notizen auf {} Handschriftenseiten',hits.length,pageCount);
@@ -109,16 +111,16 @@ window.LibraryMasora = (() => {
         function renderHits(list){
           return D.wordGroups(list).map((group,i)=>'<section class="masora-word-group" data-word-group="'+i+'" data-masora-verse="'+(group.location?.verse||'')+'"><h3 class="masora-entry-head">'+entryLabel(group.hits[0])+'</h3><div class="masora-group-readings">'+group.hits.map(entryHtml).join('')+'</div></section>').join('');
         }
-        const groups=D.wordGroups(split.primary.slice(0,limit));
+        const groups=D.wordGroups(split.primary.slice(0,cap));
         const wordNavigation=groups.length?'<nav class="masora-word-nav" aria-label="'+safe(t('Bezugswörter'))+'">'+groups.map((g,i)=>'<button type="button" data-masora-group="'+i+'"><bdi dir="rtl" lang="he">'+safe(g.label)+'</bdi> <small>'+g.hits.length+'</small></button>').join('')+'</nav>':'';
         const navigation=groups.length>12?'<details class="masora-word-index"><summary>'+safe(t('Bezugswörter'))+' · '+groups.length+'</summary>'+wordNavigation+'</details>':wordNavigation;
-        const rows='<div class="masora-primary">'+renderHits(split.primary.slice(0,limit))+'</div>'+(verseMode&&!split.primary.length?'<p class="masora-no-word">'+safe(t('Für diesen Vers wurde kein eindeutiger Wortbezug ermittelt. Die Kapitelansicht zeigt die Notizen der Handschriftenseiten.'))+'</p>':'');
+        const rows='<div class="masora-primary">'+renderHits(split.primary.slice(0,cap))+'</div>'+(verseMode&&!split.primary.length?'<p class="masora-no-word">'+safe(t('Für diesen Vers wurde kein eindeutiger Wortbezug ermittelt. Die Kapitelansicht zeigt die Notizen der Handschriftenseiten.'))+'</p>':'');
         const empty=hits.length?'':'<p class="masora-empty">'+safe(t('Keine passenden Notizen im importierten Bestand.'))+'</p>'+
           (['chapter','verse'].includes(options.scope)?'<button type="button" id="masoraBrowse">'+safe(t('Gesamten Bestand durchsuchen'))+'</button>':'');
-        body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>limit?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
+        body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>cap?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
           '<footer class="masora-credit"><p>'+safe(t('Offline-Bestand: {} Handschriften · {} Seiten · {} Masora-Einträge',index.counts.manuscripts,index.counts.pages,index.counts.transcribedMasoraContexts))+'</p>'+
           (!index.complete?'<p>'+safe(t('Teilimport: Weitere veröffentlichte Seiten werden noch geladen.'))+'</p>':'')+
-          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher einzelne Blätter; nicht fachlich geprüft.'))+'</p></footer>';
+          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher das Buch Jesaja; nicht fachlich geprüft.'))+'</p></footer>';
         body.dataset.resultKey=key;body.dataset.listKey=listKey;syncControls();markCurrent(ctx);
       }catch(e){
         if(token!==generation||panel.hidden)return;

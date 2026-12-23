@@ -1,0 +1,889 @@
+{
+ "mp": [
+  {
+   "stelle": "41:10",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:10",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:11",
+    "Isa 45:24"
+   ]
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:11",
+    "Ps 9:4"
+   ]
+  },
+  {
+   "stelle": "41:12",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:14",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:14",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:15",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:15",
+    "Ps 149:6"
+   ]
+  },
+  {
+   "stelle": "41:15",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:15",
+    "Hab 3:12"
+   ]
+  },
+  {
+   "stelle": "41:15",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:15",
+    "Ps 1:4"
+   ]
+  },
+  {
+   "stelle": "41:16",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:16",
+    "Ps 35:9"
+   ]
+  },
+  {
+   "stelle": "41:16",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:16",
+    "Prov 31:30"
+   ],
+   "bemerkung": "Spr 31,30 steht die Form mit Patach."
+  },
+  {
+   "stelle": "41:17",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:17",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:17",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "כז",
+   "de": "27-mal.",
+   "belege": [],
+   "bemerkung": "Gezählt sind Stellen ohne vorangehendes יהוה; siehe die Masora magna."
+  },
+  {
+   "stelle": "41:18",
+   "woerter": [
+    3
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 41:18",
+    "Isa 49:9",
+    "Jer 3:21"
+   ],
+   "bemerkung": "Auch Jer 4,11 ist plene geschrieben; die Masora magna nennt diese Stelle nicht."
+  },
+  {
+   "stelle": "41:19",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:19",
+    "Isa 60:13"
+   ]
+  },
+  {
+   "stelle": "41:20",
+   "woerter": [
+    3
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "1Sam 17:46",
+    "1Sam 17:47",
+    "1Kgs 18:37",
+    "2Kgs 19:19",
+    "2Chr 12:8",
+    "Isa 19:12",
+    "Isa 37:20",
+    "Isa 41:20",
+    "Ps 59:14",
+    "Ps 83:19",
+    "Ps 109:27"
+   ]
+  },
+  {
+   "stelle": "41:20",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Kgs 18:23",
+    "Isa 41:20",
+    "Ps 78:7"
+   ]
+  },
+  {
+   "stelle": "41:20",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:20",
+    "Ps 78:41"
+   ]
+  },
+  {
+   "stelle": "41:20",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:20",
+    "Isa 45:18"
+   ]
+  },
+  {
+   "stelle": "41:21",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:22",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:22",
+   "woerter": [
+    6
+   ],
+   "note": "ל ה כת כן",
+   "de": "Einmalig; [ mit He ] so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Am ל hängt ein kleines ה oder ח; ein Leser las nur ל כת כן."
+  },
+  {
+   "stelle": "41:22",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 21:29",
+    "Isa 41:22"
+   ]
+  },
+  {
+   "stelle": "41:22",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 13:23",
+    "Isa 41:22"
+   ]
+  },
+  {
+   "stelle": "41:23",
+   "woerter": [
+    4
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 19:5",
+    "Judg 18:5",
+    "Isa 41:22",
+    "Isa 41:23",
+    "Hos 6:3",
+    "Jonah 1:7"
+   ],
+   "bemerkung": "Jes 5,19 und 41,26 steht das Wort mit Qamets und ist nicht mitgezählt."
+  },
+  {
+   "stelle": "41:23",
+   "woerter": [
+    12
+   ],
+   "note": "ונראה ק",
+   "de": "Zu lesen (Qere): „ונראה“.",
+   "belege": []
+  },
+  {
+   "stelle": "41:25",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:25",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:25",
+   "woerter": [
+    8
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "1Sam 4:3",
+    "Isa 26:2",
+    "Isa 41:25",
+    "Jer 48:8",
+    "Hos 6:3",
+    "Ps 24:7",
+    "Ps 24:9",
+    "Job 21:17",
+    "Dan 11:7",
+    "Dan 11:15"
+   ]
+  },
+  {
+   "stelle": "41:25",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 19:15",
+    "Isa 41:25"
+   ]
+  },
+  {
+   "stelle": "41:27",
+   "woerter": [
+    1
+   ],
+   "note": "ס יו",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (Nr. 16).",
+   "belege": [],
+   "bemerkung": "Über der Zahl יו steht eine ältere, dick überschriebene Zahl; sie wurde offenbar berichtigt."
+  },
+  {
+   "stelle": "41:28",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 9:19",
+    "Gen 10:32",
+    "Isa 41:28"
+   ]
+  },
+  {
+   "stelle": "41:28",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:28",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 1:22",
+    "Isa 41:28",
+    "Lam 1:19"
+   ],
+   "bemerkung": "Dtn 1,22 ist das Wort defektiv geschrieben."
+  },
+  {
+   "stelle": "41:29",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:17",
+    "Isa 41:29"
+   ]
+  },
+  {
+   "stelle": "42:1",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:1",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 36:21",
+    "Isa 42:1"
+   ]
+  },
+  {
+   "stelle": "42:3",
+   "woerter": [
+    4
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "42:5",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "פסק ב",
+   "de": "Paseq; zweimal.",
+   "belege": [
+    "Isa 42:5",
+    "Ps 85:9"
+   ],
+   "bemerkung": "פסק ist in anderer, feinerer Schrift geschrieben als die Zahl."
+  },
+  {
+   "stelle": "42:6",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:6",
+   "woerter": [
+    11
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Isa 5:20",
+    "Isa 42:6",
+    "Isa 49:6",
+    "Isa 51:4",
+    "Isa 60:19",
+    "Isa 60:20",
+    "Jer 13:16",
+    "Jer 31:35",
+    "Hab 3:11",
+    "Job 3:9",
+    "Job 30:26"
+   ]
+  },
+  {
+   "stelle": "42:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "41:17",
+   "woerter": [
+    12,
+    13
+   ],
+   "bemerkung": "Einige Stichworte sind entstellt; die Stellen Jes 29,23, 45,3 und 45,15 sind daraus erschlossen. וחבירו kann Ez 10,19 oder 11,22 meinen, denn beide Verse lauten hier gleich.",
+   "unsicher": true,
+   "teile": [
+    [
+     "אלהי ישראל כז",
+     [],
+     "27-mal."
+    ],
+    [
+     "ויצב שם",
+     [
+      "Gen 33:20"
+     ]
+    ],
+    [
+     "ויראו את",
+     [
+      "Exod 24:10"
+     ]
+    ],
+    [
+     "המעט מכם",
+     [
+      "Num 16:9"
+     ]
+    ],
+    [
+     "אשר מעלתם",
+     [
+      "Josh 22:16"
+     ]
+    ],
+    [
+     "ונתתם",
+     [
+      "1Sam 6:5"
+     ]
+    ],
+    [
+     "אמר אלהי",
+     [
+      "2Sam 23:3"
+     ]
+    ],
+    [
+     "יאמן",
+     [
+      "1Kgs 8:26"
+     ]
+    ],
+    [
+     "והנה שם כבוד",
+     [
+      "Ezek 8:4"
+     ]
+    ],
+    [
+     "וכבוד אלהי",
+     [
+      "Ezek 9:3"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Ezek 10:19",
+      "Ezek 11:22"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "היא החיה",
+     [
+      "Ezek 10:20"
+     ]
+    ],
+    [
+     "הנה כבוד",
+     [
+      "Ezek 43:2"
+     ]
+    ],
+    [
+     "יע[…]",
+     [
+      "Isa 29:23"
+     ],
+     "[ … ] Das Wort ist nicht sicher lesbar.",
+     "partial"
+    ],
+    [
+     "העניים והאביונים",
+     [
+      "Isa 41:17"
+     ]
+    ],
+    [
+     "למען […]ע העניים",
+     [
+      "Isa 45:3"
+     ],
+     "[ … ] Das Wort ist nicht sicher lesbar.",
+     "partial"
+    ],
+    [
+     "אכן או[…] אל",
+     [
+      "Isa 45:15"
+     ],
+     "[ … ] Das Wort ist nicht sicher lesbar.",
+     "partial"
+    ],
+    [
+     "שמעו שמעו זאת בית יעקב",
+     [
+      "Isa 48:1"
+     ]
+    ],
+    [
+     "ומאספכם",
+     [
+      "Isa 52:12"
+     ]
+    ],
+    [
+     "אל יבשו בי",
+     [
+      "Ps 69:7"
+     ]
+    ],
+    [
+     "ויקם ישוע",
+     [
+      "Ezra 3:2"
+     ]
+    ],
+    [
+     "ואלי יאספו",
+     [
+      "Ezra 9:4"
+     ]
+    ],
+    [
+     "ויקרא יעבץ",
+     [
+      "1Chr 4:10"
+     ]
+    ],
+    [
+     "גם סגרו",
+     [
+      "2Chr 29:7"
+     ]
+    ],
+    [
+     "ויער אלהי",
+     [
+      "1Chr 5:26"
+     ]
+    ],
+    [
+     "הבאים מהשבי",
+     [
+      "Ezra 8:35"
+     ]
+    ],
+    [
+     "את שלתך",
+     [
+      "1Sam 1:17"
+     ]
+    ],
+    [
+     "כי מעיר הקדש",
+     [
+      "Isa 48:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "41:18",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Jer 4,11 ist ebenfalls plene geschrieben, aber nicht genannt.",
+   "teile": [
+    [
+     "שפיים ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "אפתח על",
+     [
+      "Isa 41:18"
+     ]
+    ],
+    [
+     "לאמר",
+     [
+      "Isa 49:9"
+     ]
+    ],
+    [
+     "קול על שפיים",
+     [
+      "Jer 3:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "41:22",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "ויגידו ד רפ",
+     [],
+     "Viermal ohne Dagesch (und mit Schwa im Waw)."
+    ],
+    [
+     "נעריך",
+     [
+      "1Sam 25:8"
+     ]
+    ],
+    [
+     "חכמיך",
+     [
+      "Isa 19:12"
+     ]
+    ],
+    [
+     "יגישו",
+     [
+      "Isa 41:22"
+     ]
+    ],
+    [
+     "לעם נולד",
+     [
+      "Ps 22:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "41:23",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "ונראה ד וסימנהון",
+     [],
+     "Viermal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "חלמתיו",
+     [
+      "Gen 37:20"
+     ]
+    ],
+    [
+     "ונשתעה ונראה יחדו",
+     [
+      "Isa 41:23"
+     ]
+    ],
+    [
+     "ונשלחה",
+     [
+      "2Kgs 7:13"
+     ]
+    ],
+    [
+     "בשמחתכם והם יבשו",
+     [
+      "Isa 66:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "41:25",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "ויבא יא",
+     [],
+     "Elfmal."
+    ],
+    [
+     "המחנה",
+     [
+      "1Sam 4:3"
+     ]
+    ],
+    [
+     "שדד",
+     [
+      "Jer 48:8"
+     ]
+    ],
+    [
+     "העירותי",
+     [
+      "Isa 41:25"
+     ]
+    ],
+    [
+     "פתחו",
+     [
+      "Isa 26:2"
+     ]
+    ],
+    [
+     "ונדעה",
+     [
+      "Hos 6:3"
+     ]
+    ],
+    [
+     "כמה",
+     [
+      "Job 21:17"
+     ]
+    ],
+    [
+     "מלך",
+     [
+      "Dan 11:15"
+     ]
+    ],
+    [
+     "ועמד ב בו",
+     [
+      "Dan 11:7"
+     ],
+     "Zweimal darin."
+    ],
+    [
+     "שאו שערים",
+     [
+      "Ps 24:7"
+     ]
+    ],
+    [
+     "שאו שערים",
+     [
+      "Ps 24:9"
+     ]
+    ]
+   ]
+  }
+ ]
+}

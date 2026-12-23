@@ -1,0 +1,815 @@
+{
+ "mp": [
+  {
+   "stelle": "62:2",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:2",
+   "woerter": [
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Form finden sich drei Stellen. Vermutlich gehört sie zu der anders punktierten Form „und er rief“, die sechsmal vorkommt. Dieselbe Note steht bei Jes 61,3."
+  },
+  {
+   "stelle": "62:2",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:3",
+   "woerter": [
+    6
+   ],
+   "note": "וצניף ק",
+   "de": "Zu lesen (Qere): „וּצְנִיף“.",
+   "belege": []
+  },
+  {
+   "stelle": "62:4",
+   "woerter": [
+    13
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext finden sich 20 Stellen. Dieselbe Note steht bei Jes 62,12."
+  },
+  {
+   "stelle": "62:4",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über dem ersten Wort, das in diesem Vers aber zweimal vorkommt. Gemeint ist wohl die Wortverbindung."
+  },
+  {
+   "stelle": "62:4",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 54:1",
+    "Isa 62:4"
+   ]
+  },
+  {
+   "stelle": "62:5",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:5",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:6",
+    "Isa 62:5"
+   ]
+  },
+  {
+   "stelle": "62:5",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 28:63",
+    "Isa 62:5",
+    "Ps 19:6",
+    "Zeph 3:17"
+   ]
+  },
+  {
+   "stelle": "62:6",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:6",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 62:6",
+    "Isa 62:7",
+    "Ps 83:2"
+   ]
+  },
+  {
+   "stelle": "62:7",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 62:6",
+    "Isa 62:7",
+    "Ps 83:2"
+   ]
+  },
+  {
+   "stelle": "62:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:8",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:9",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 12:8",
+    "Lev 8:31",
+    "Num 9:11",
+    "Isa 62:9"
+   ]
+  },
+  {
+   "stelle": "62:9",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:11",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Exod 16:35",
+    "Josh 18:16",
+    "Josh 18:19",
+    "Judg 7:11",
+    "Isa 7:3",
+    "Isa 62:11"
+   ]
+  },
+  {
+   "stelle": "62:12",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "62:12",
+   "woerter": [
+    8
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext finden sich 20 Stellen. Dieselbe Note steht bei Jes 62,4."
+  },
+  {
+   "stelle": "63:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:1",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 36:33",
+    "Isa 63:1",
+    "1Chr 1:44"
+   ]
+  },
+  {
+   "stelle": "63:1",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 51:14",
+    "Isa 63:1"
+   ]
+  },
+  {
+   "stelle": "63:2",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:2",
+    "Prov 27:26"
+   ]
+  },
+  {
+   "stelle": "63:3",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 63:3",
+    "Hag 2:16"
+   ],
+   "bemerkung": "Als dritte Stelle ist vermutlich Jes 10,33 gezählt, dort mit Alef geschrieben."
+  },
+  {
+   "stelle": "63:3",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:3",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:3",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:3",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:3",
+    "Isa 63:6"
+   ]
+  },
+  {
+   "stelle": "63:4",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:5",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "2Kgs 14:26",
+    "Isa 63:5",
+    "Ps 72:12",
+    "Ps 107:12",
+    "Lam 1:7",
+    "Dan 11:45"
+   ]
+  },
+  {
+   "stelle": "63:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:6",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:6",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:13",
+    "Isa 63:6"
+   ]
+  },
+  {
+   "stelle": "63:6",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:3",
+    "Isa 63:6"
+   ]
+  },
+  {
+   "stelle": "63:7",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 63:7",
+    "Amos 5:3",
+    "Amos 5:4",
+    "Ps 98:3"
+   ],
+   "bemerkung": "Die Stellen in Ezechiel sind nicht mitgezählt; siehe die große Masora."
+  },
+  {
+   "stelle": "63:7",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:8",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:9",
+   "woerter": [
+    3
+   ],
+   "note": "לו ק",
+   "de": "Zu lesen (Qere): „לוֹ“.",
+   "belege": []
+  },
+  {
+   "stelle": "63:9",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:9",
+    "Mal 3:1"
+   ],
+   "unsicher": true,
+   "bemerkung": "So punktiert steht das Wort elfmal. Vermutlich zählen nur die beiden Stellen, an denen nicht der Gottesname folgt."
+  },
+  {
+   "stelle": "63:9",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:9",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:10",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 14:5",
+    "Isa 63:10"
+   ]
+  },
+  {
+   "stelle": "63:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über dem ersten Wort, das auch Hi 12,17 und 12,19 vorkommt. Gemeint ist wohl die Wortverbindung."
+  },
+  {
+   "stelle": "63:12",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:12",
+    "Eccl 10:9"
+   ]
+  },
+  {
+   "stelle": "63:13",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 20:25",
+    "Isa 63:13"
+   ]
+  },
+  {
+   "stelle": "63:14",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:14",
+    "Job 18:3"
+   ]
+  },
+  {
+   "stelle": "63:14",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:15",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:15",
+    "Ps 49:15"
+   ]
+  },
+  {
+   "stelle": "63:15",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 3:24",
+    "Isa 63:15",
+    "Ps 145:4"
+   ],
+   "bemerkung": "In Dtn 3,24 steht das Wort mit einer weiteren Vorsilbe („und wie deine Machttaten“)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "63:5",
+   "woerter": [
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "ואין עוזר ו",
+     [],
+     "Sechsmal."
+    ],
+    [
+     "כי ראה יהוה את עני",
+     [
+      "2Kgs 14:26"
+     ]
+    ],
+    [
+     "ואביט ואין עוזר",
+     [
+      "Isa 63:5"
+     ]
+    ],
+    [
+     "כי יציל אביון משוע",
+     [
+      "Ps 72:12"
+     ]
+    ],
+    [
+     "ויכנע בעמל לבם",
+     [
+      "Ps 107:12"
+     ]
+    ],
+    [
+     "ויטע אהלי אפדנו",
+     [
+      "Dan 11:45"
+     ]
+    ],
+    [
+     "זכרה ירושלם ימי עניה",
+     [
+      "Lam 1:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "63:6",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ואוריד ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כאביר יושבים",
+     [
+      "Isa 10:13"
+     ]
+    ],
+    [
+     "ואוריד לארץ נצחם",
+     [
+      "Isa 63:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "63:7",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "לבית ישראל ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "חסדי יהוה אזכיר",
+     [
+      "Isa 63:7"
+     ]
+    ],
+    [
+     "כי כה אמר אדני יהוה",
+     [
+      "Amos 5:3"
+     ]
+    ],
+    [
+     "לבית ישראל דרשוני",
+     [
+      "Amos 5:4"
+     ]
+    ],
+    [
+     "זכר חסדו ואמונתו",
+     [
+      "Ps 98:3"
+     ]
+    ],
+    [
+     "וכל יחזקאל דכותהון ב מ חד",
+     [],
+     "Und in ganz Ezechiel ebenso, außer einmal:"
+    ],
+    [
+     "ולבני ישראל חבריו",
+     [
+      "Ezek 37:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "63:7",
+   "woerter": [
+    18,
+    19
+   ],
+   "teile": [
+    [
+     "כרב חסדיו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אשר גמלם כרחמיו",
+     [
+      "Isa 63:7"
+     ]
+    ],
+    [
+     "וינחם כרב חסדיו",
+     [
+      "Ps 106:45"
+     ]
+    ],
+    [
+     "כי אם הוגה",
+     [
+      "Lam 3:32"
+     ]
+    ]
+   ],
+   "bemerkung": "In Jes 63,7 steht die Wortverbindung mit vorgesetztem „und“."
+  },
+  {
+   "stelle": "63:10",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "ויהפך ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ויהפך להם לאויב",
+     [
+      "Isa 63:10"
+     ]
+    ],
+    [
+     "ויהפך לבב",
+     [
+      "Exod 14:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "63:14",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "כבהמה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "בבקעה תרד",
+     [
+      "Isa 63:14"
+     ]
+    ],
+    [
+     "מדוע נחשבנו",
+     [
+      "Job 18:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "63:15",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "וגבורתך ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מי יעשה כמעשיך",
+     [
+      "Deut 3:24"
+     ]
+    ],
+    [
+     "הבט משמים וראה",
+     [
+      "Isa 63:15"
+     ]
+    ],
+    [
+     "לדור ישבח מעשיך וגבורתיך יגידו",
+     [
+      "Ps 145:4"
+     ]
+    ]
+   ],
+   "bemerkung": "In Dtn 3,24 steht das Wort mit einer weiteren Vorsilbe."
+  }
+ ]
+}

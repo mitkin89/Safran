@@ -1,0 +1,937 @@
+{
+ "mp": [
+  {
+   "stelle": "33:9",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:9",
+    "Zech 14:10"
+   ]
+  },
+  {
+   "stelle": "33:10",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:11",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:11",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:11",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:12",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich plene drei Stellen (Jes 33,12; Jer 4,3; Ps 118,12)."
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    2
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [
+    "Josh 9:22",
+    "Isa 33:13",
+    "Isa 46:12",
+    "Zech 6:15",
+    "Esth 9:20",
+    "Neh 4:13"
+   ]
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    6
+   ],
+   "note": "ה מל",
+   "de": "Fünfmal plene.",
+   "belege": [
+    "Isa 33:13",
+    "Ezek 23:5",
+    "Ezek 42:13",
+    "Esth 9:20",
+    "1Chr 12:41"
+   ]
+  },
+  {
+   "stelle": "33:13",
+   "woerter": [
+    7
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Gen 16:8",
+    "Isa 33:13"
+   ],
+   "bemerkung": "Gezählt ist die Schreibung; in Gen 16,8 ist es ein anderes Wort („meine Herrin“)."
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 33:15",
+    "Isa 45:24",
+    "Ps 11:7",
+    "Ps 103:6"
+   ]
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 33:15",
+    "Amos 5:10",
+    "Ps 15:2",
+    "Prov 16:13",
+    "Esth 10:3"
+   ]
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:15",
+    "Prov 15:32"
+   ],
+   "bemerkung": "Gezählt ist das Partizip; in Spr 15,32 steht es plene."
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:15",
+    "Prov 28:16"
+   ]
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 33:15",
+    "Prov 17:28",
+    "Prov 21:13"
+   ]
+  },
+  {
+   "stelle": "33:15",
+   "woerter": [
+    14
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "Isa 21:3",
+    "Isa 33:15",
+    "Prov 28:9",
+    "Eccl 1:8"
+   ]
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    2
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich nur Jes 33,16 und Spr 8,2, dazu dreimal במרומים."
+  },
+  {
+   "stelle": "33:16",
+   "woerter": [
+    8
+   ],
+   "note": "ד קמצ",
+   "de": "Viermal mit Qamets.",
+   "belege": [
+    "Exod 5:16",
+    "Isa 33:16",
+    "Ezek 32:25",
+    "2Chr 28:5"
+   ],
+   "bemerkung": "Das Qamets steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "33:17",
+   "woerter": [
+    7
+   ],
+   "note": "ב פת",
+   "de": "Zweimal mit Patach.",
+   "belege": [
+    "Isa 33:17",
+    "Jer 8:19"
+   ],
+   "bemerkung": "Das Patach steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 33:19",
+    "Ezek 3:5",
+    "Ezek 3:6"
+   ]
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    11
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [
+    "Exod 4:10",
+    "Isa 33:19",
+    "Isa 45:23",
+    "Isa 54:17",
+    "Isa 57:4",
+    "Ezek 3:5",
+    "Ezek 3:6",
+    "Ezek 36:3",
+    "Ps 12:4",
+    "Ps 120:3",
+    "Ps 140:12",
+    "Prov 6:24",
+    "Prov 15:4",
+    "Prov 16:1",
+    "Prov 18:21",
+    "Prov 28:23",
+    "Job 5:21"
+   ]
+  },
+  {
+   "stelle": "33:20",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Als „schau“ steht das Wort nur in Jes 33,20 und Jes 48,6. Vermutlich ist die gleich punktierte aramäische Form in Dan 3,19 mitgezählt."
+  },
+  {
+   "stelle": "33:20",
+   "woerter": [
+    9
+   ],
+   "note": "ל קמצ",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Qamets steht als Vokalzeichen unter der Zahl. Im Bibeltext ist auch Hi 12,5 so punktiert."
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    1
+   ],
+   "note": "חצי הספ",
+   "de": "Die Hälfte des Buches.",
+   "belege": []
+  },
+  {
+   "stelle": "33:21",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 33:22",
+    "Dan 9:12"
+   ]
+  },
+  {
+   "stelle": "33:23",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 16:8",
+    "Isa 33:23"
+   ]
+  },
+  {
+   "stelle": "33:23",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:23",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "33:24",
+   "woerter": [
+    8
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "34:2",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Deut 26:19",
+    "Isa 14:26",
+    "Isa 25:7",
+    "Isa 34:2",
+    "Jer 25:9",
+    "Jer 25:13",
+    "Jer 36:2",
+    "Obad 1:15",
+    "Zech 7:14",
+    "1Chr 14:17"
+   ],
+   "bemerkung": "Mitgezählt ist ועל כל הגוים (Jer 25,9; Jer 36,2)."
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:4",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 34:4",
+    "Ezek 4:17"
+   ]
+  },
+  {
+   "stelle": "34:4",
+   "woerter": [
+    9
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 2:1",
+    "Isa 34:2",
+    "Isa 34:4",
+    "Isa 40:26",
+    "Isa 45:12",
+    "Ps 33:6",
+    "Neh 9:6"
+   ]
+  },
+  {
+   "stelle": "34:4",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:5",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    9
+   ],
+   "note": "א",
+   "de": "[ … ]",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Geschrieben ist wohl א; gemeint ist vermutlich ה (fünfmal), wie in der Masora magna unten auf der Seite."
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 11:8",
+    "Num 16:30",
+    "Isa 34:7",
+    "Ezek 26:16",
+    "Ezek 27:29",
+    "Ezek 47:8",
+    "Hag 2:22"
+   ]
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 34:7",
+    "Ps 29:6"
+   ]
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 34:7",
+    "Prov 28:25"
+   ]
+  },
+  {
+   "stelle": "34:8",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Punktierung finden sich zwei Stellen (Jes 34,8; Jes 58,4), mit Qamets drei weitere."
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 7:17",
+    "Isa 34:9",
+    "Jer 30:6"
+   ]
+  },
+  {
+   "stelle": "34:9",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 34:9"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Dtn 28,66; Jes 34,10; Jer 14,17)."
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:10",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen תחרב und לנצח; „einmalig“ ist auch לנצח נצחים."
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 34:11",
+    "Isa 65:9",
+    "Jer 30:3",
+    "Ps 69:36"
+   ]
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 14:23",
+    "Isa 34:11",
+    "Zeph 2:14"
+   ]
+  },
+  {
+   "stelle": "34:11",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:12",
+   "woerter": [
+    9
+   ],
+   "note": "ב קמצ",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 34:12",
+    "Amos 6:10"
+   ],
+   "bemerkung": "Das Qamets steht als Vokalzeichen unter der Zahl."
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    2
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "Isa 34:13",
+    "Hos 8:14",
+    "Amos 1:7",
+    "Amos 1:10"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "33:17",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "מרחקים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "תראינה ארץ",
+     [
+      "Isa 33:17"
+     ]
+    ],
+    [
+     "הנה קול שועת בת עמי",
+     [
+      "Jer 8:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:19",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Die Worte לא היה stehen so nicht in Ez 3,5; das zweite Wort lautet dort וכבדי.",
+   "teile": [
+    [
+     "עמקי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "את עם נועז לא תראה",
+     [
+      "Isa 33:19"
+     ]
+    ],
+    [
+     "לא היה וכבודי לשון",
+     [
+      "Ezek 3:5"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Ezek 3:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:20",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "מעדנו דחזה ציון",
+     [
+      "Isa 33:20"
+     ],
+     "Das Wort מועדנו im Vers „Schau Zion“"
+    ],
+    [
+     "בקרב מועדך",
+     [
+      "Ps 74:4"
+     ],
+     "und מועדך:"
+    ],
+    [
+     "חס יוד",
+     [],
+     "defektiv, ohne Jod."
+    ]
+   ]
+  },
+  {
+   "stelle": "33:22",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "שפטנו ב חד חס וחד מל",
+     [],
+     "Zweimal: einmal defektiv, einmal plene."
+    ],
+    [
+     "כי יהוה שפטנו יהוה",
+     [
+      "Isa 33:22"
+     ]
+    ],
+    [
+     "ויקם את דבריו",
+     [
+      "Dan 9:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "33:23",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Das Wort ביזה („Beute“) sieht fast wie כי זה aus.",
+   "teile": [
+    [
+     "עד ב בלשון ביזה",
+     [],
+     "Zweimal in der Bedeutung „Beute“."
+    ],
+    [
+     "בנימין זאב יטרף בבקר יאכל",
+     [
+      "Gen 49:27"
+     ]
+    ],
+    [
+     "נטשו חבליך בל יחזקו כן תרנם",
+     [
+      "Isa 33:23"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:6",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "ועתודים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "חמאת בקר וחלב צאן",
+     [
+      "Deut 32:14"
+     ]
+    ],
+    [
+     "חרב ליהוה מלאה דם",
+     [
+      "Isa 34:6"
+     ]
+    ],
+    [
+     "למה לי רב זבחיכם",
+     [
+      "Isa 1:11"
+     ]
+    ],
+    [
+     "בשר גבורים",
+     [
+      "Ezek 39:18"
+     ]
+    ],
+    [
+     "ערב וכל נשיאי קדר",
+     [
+      "Ezek 27:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:7",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "ראמים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וירדו ראמים עמם",
+     [
+      "Isa 34:7"
+     ]
+    ],
+    [
+     "וירקידם כמו עגל",
+     [
+      "Ps 29:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "34:13",
+   "woerter": [
+    2
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Stichwort ist nicht zu deuten; die vierte defektive Stelle im Bibeltext ist Am 1,10.",
+   "teile": [
+    [
+     "ארמנתיה ד חס",
+     [],
+     "Viermal defektiv."
+    ],
+    [
+     "סירים",
+     [
+      "Isa 34:13"
+     ]
+    ],
+    [
+     "ישראל",
+     [
+      "Hos 8:14"
+     ]
+    ],
+    [
+     "עזה",
+     [
+      "Amos 1:7"
+     ]
+    ],
+    [
+     "נשאומי",
+     [],
+     "[ … ]",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite.",
+   "teile": [
+    [
+     "ה פסוק שמה שם וסימנהון",
+     [],
+     "Fünf Verse, in denen שמה und שם stehen."
+    ],
+    [
+     "עלת תמיד לדרתיכם",
+     [
+      "Exod 29:42"
+     ]
+    ],
+    [
+     "ובאת שמה וראה שם",
+     [
+      "2Kgs 9:2"
+     ]
+    ],
+    [
+     "ויצו מלך אשור",
+     [
+      "2Kgs 17:27"
+     ]
+    ],
+    [
+     "שמה קננה קפוז",
+     [
+      "Isa 34:15"
+     ]
+    ],
+    [
+     "ויבאו אלה הכתובים",
+     [
+      "1Chr 4:41"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	43:9	16	וְיִשְׁמְעוּ	ב		Jos 7,9; Jes 43,9	sicher	
+mp	1	43:10	1	אַתֶּם	ד רא פסוק	ארבעה ראש פסוק	Ex 5,11; Ex 19,4; Dtn 29,9; Jes 43,10	sicher	als Versanfang; Zählung bestätigt
+mp	1	43:11	1,2	אָנֹכִי אָנֹכִי	ג		Jes 43,11; Jes 43,25; Jes 51,12	sicher	Kringel zwischen den Wörtern; dazu mm unten
+mp	1	43:12	8,9	וְאַתֶּם עֵדַי	ב		Jes 43,12; Jes 44,8	sicher	Kringel zwischen den Wörtern
+mp	1	43:14	4	גֹּאַלְכֶם	ל			sicher	von zwei ל nebeneinander das rechte; das linke gehört zu 43:24 הרויתני
+mp	1	43:14	9	בָבֶלָה	כט			sicher	suche.py zählt 28 (mit Jer 40,1/40,7 u. a.)
+mp	1	43:14	11	בָרִיחִים	ב מל	תרין מלאין	2 Chr 14,6; Jes 43,14	sicher	
+mp	1	43:16	4	הַנּוֹתֵן	ד מל	ארבעה מלאין	Jes 40,23; Jes 43,16; Ps 18,48; Ps 144,10	sicher	
+mp	1	43:16	7	וּבְמַיִם	ח			unsicher	kleines, verkleckstes Zeichen: ח, ה oder verklecktes ג; ובמים 9mal, in der Punktierung וּבְמַיִם 3mal (so mm auf F236B unten: ג)
+mp	1	43:18	4	וְקַדְמֹנִיּוֹת	ב		Jes 43,18; Mal 3,4	sicher	
+mp	1	43:18	6	תִּתְבֹּנָנוּ	ג חס	שלשה חסר		sicher	so nur Jes 43,18 defektiv; תתבוננו plene Jer 23,20; 30,24 (zusammen 3mal, die Schreibung stimmt nicht)
+mp	2	43:19	5	תִצְמָח	ל זק קמ	לית זקף קמץ		sicher	auch Jes 58,8 תִצְמָח, dort anderer Akzent
+mp	2	43:19	12	בִּישִׁמוֹן	ל כת	לית כתיב		sicher	nur hier so geschrieben (ohne Jod)
+mp	2	43:21	2	זוּ	ג		Ex 15,13; Ex 15,16; Jes 43,21	unsicher	Zeichen ג (kaum ב); wohl עם זו gezählt, Kringel über זו
+mp	2	43:22	1,2	וְלֹא אֹתִי	ל			sicher	Kringel zwischen den Wörtern
+mp	2	43:23	2	הֵבֵיאתָ	ב מל		Jes 43,23	unsicher	zweite Stelle nicht gefunden (הביאת so nur hier); Kringel über הביאת deutlich
+mp	2	43:23	4	שֵׂה	ד		Dtn 14,4 (2x); Jes 43,23; Esr 5,15	sicher	dazu mm unten
+mp	2	43:24	9	הִרְוִיתָנִי	ל			sicher	linkes von zwei ל
+mp	2	43:24	12	בְּחַטֹּאותֶיךָ	ג מל	שלשה מלאין	Jes 43,24; Jes 44,22; Jer 15,13	sicher	Schreibung der Note מיל
+mp	2	43:26	1	הַזְכִּירֵנִי	ל			unsicher	kein deutlicher Kringel (schwache Spur über הזכירני); auch בורא ישראל 43:15 in Spalte 1 wäre auf dieser Höhe möglich
+mp	2	43:26	2	נִשָּׁפְטָה	ב		Jes 43,26	unsicher	Lesung ב deutlich; suche.py findet nur eine Stelle
+mp	2	43:26	7	תִּצְדָּק	ד		Jes 43,26; Ps 51,6; Hi 22,3; Hi 40,8	sicher	rechtes von zwei ד
+mp	2	43:28	1	וַאֲחַלֵּל	ל			sicher	
+mp	2	43:28	2,3	שָׂרֵי קֹדֶשׁ	ב		Jes 43,28; 1 Chr 24,5	sicher	
+mp	2	44:2	4	עֹשֶׂךָ	ב		Jes 44,2; Jes 51,13	sicher	
+mp	2	44:2	7	יַעְזְרֶךָּ	ל			sicher	
+mp	3	44:3	2	אֶצָּק	ל			sicher	
+mp	3	44:3	7,8	עַל יַבָּשָׁה	ל			sicher	Kringel am Zeilenende nach על
+mp	3	44:5	13,14	וּבְשֵׁם יִשְׂרָאֵל	ל			sicher	Kringel am Zeilenende nach ובשם
+mp	3	44:5	15	יְכַנֶּה	ל			sicher	
+mp	3	44:6	1	כֹּה	ס יז	סדר יז		unsicher	Seder-Zeichen (Samech, darüber ein kleines Zeichen wie ד) am rechten Rand der Spalte, darunter die Zahl; Zahl יז (kaum יד); paßt zu יה bei 40:1 (F235A) und יו bei 41:27 (F236A)
+mp	3	44:7	1,2	וּמִי כָמוֹנִי	ב		Jes 44,7; Neh 6,11	sicher	Kringel zwischen den Wörtern
+mp	3	44:7	11,12	וַאֲשֶׁר תָּבֹאנָה	ל			sicher	Kringel zwischen den Wörtern
+mp	3	44:8	2	תִּפְחֲדוּ	ל			unsicher	zwei ל nebeneinander, aber nur ein Kringel (über תרהו); das erste wohl zu תפחדו
+mp	3	44:8	4	תִּרְהוּ	ל			sicher	zweites von zwei ל
+mp	3	44:8	5	הֲלֹא	ו חס בסיפ	ששה חסר בסיפרא	Jes 10,8; Jes 10,9; Jes 10,11; Jes 36,12; Jes 44,8; Jes 57,11	sicher	
+mp	3	44:8	9,10	וְאַתֶּם עֵדָי	ד זוגין			unsicher	zweites ד, darunter ein Wort, wohl זוגן; dazu mm oben (Paare)
+mp	3	44:9	9	הֵׄמָּׄהׄ	הי נקוד	חמשה עשר נקוד		sicher	auf den Buchstaben von המה stehen Punkte; 15 punktierte Wörter
+mp	3	44:9	13	יֵדְעוּ	יב		Lev 23,43; 1 Kön 14,2; Jes 44,9; Jes 45,6; Jer 31,34; Ez 20,26; Hos 9,7; Ps 9,21; Ps 78,6; Neh 4,5; 2 Chr 6,29; 2 Chr 6,33	sicher	steht rechts der Spalte
+mp	3	44:11	3	חֲבֵרָיו	ד		Ez 37,16 (2x); Ez 37,19; Jes 44,11	sicher	dazu mm oben
+mm	oben	44:11	3	חֲבֵרָיו	חבריו ד חד מל וג חסירין ליהודה שנים בפסוקה וחברתיה הן כל חביריו יבשו	חבריו ארבעה, אחד מלא ושלשה חסרים	ליהודה שנים בפסוקה = Ez 37,16 (2x) | וחברתיה = Ez 37,19 | הן כל חביריו יבשו = Jes 44,11	sicher	וחברתיה sieht fast wie ודברתיה aus
+mm	oben	44:8	9,10	וְאַתֶּם עֵדָי	ד זוגין מן ג בעינ קדמיית לא נסב וא כי ימוך אחיך וכי ימוך אחיך וכי ימוך אחיך שש מאות איש ושש מאות איש ושש מאות איש אתם עדי ואתם עדי ואתם עדי עמים רבים אתך ועמים רבים אותך ועמים רבים אתך	ארבעה זוגין מן שלשה בענין, קדמייתא לא נסיב ואו	כי ימוך אחיך = Lev 25,25 | וכי ימוך אחיך = Lev 25,35; Lev 25,39 | שש מאות איש = Ri 18,11 | ושש מאות איש = Ri 18,16; Ri 18,17 | אתם עדי = Jes 43,10 | ואתם עדי = Jes 43,12; Jes 44,8 | עמים רבים אתך = Ez 38,6 | ועמים רבים אותך = Ez 38,9 | ועמים רבים אתך = Ez 38,15	sicher	bezieht sich auch auf 43:10 und 43:12; Ri 18,17 lautet ושש מאות האיש (sonst 1 Sam 27,2; 30,9)
+mm	unten	43:9	17	וְיֹאמְרוּ	ויאמרו ט זקניך נחלו חוסה כלם אמת תמיד תמיד בגוים הננו		זקניך = Dtn 32,7 | נחלו = Jer 16,19 | חוסה = Joel 2,17 | כלם = Jes 14,10 | אמת = Jes 43,9 | תמיד = Ps 35,27 | תמיד = Ps 70,5 | בגוים = 1 Chr 16,31 | הננו = Hi 38,35	sicher	ohne mp-Note auf dem Blatt; Zählung bestätigt
+mm	unten	43:11	1,2	אָנֹכִי אָנֹכִי	אנכי אנכי ג וסימנהון מושיע מחה פשעיך למעני הוא מנחמכם		מושיע = Jes 43,11 | מחה פשעיך למעני = Jes 43,25 | הוא מנחמכם = Jes 51,12	sicher	
+mm	unten	43:23	4	שֵׂה	שה ד ג כת הי וא כת א וסימנהון זאת הבהמה ב בו לא הבאת לי ואמר	ארבעה, שלשה כתיב ה"א ואחד כתיב אל"ף	זאת הבהמה ב בו = Dtn 14,4 (2x) | לא הבאת לי = Jes 43,23 | ואמר = Esr 5,15	sicher	הי eher wie חי; הבהמה undeutlich (wie הסומה); im Bild הבאת ohne Jod

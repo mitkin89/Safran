@@ -1,0 +1,955 @@
+{
+ "mp": [
+  {
+   "stelle": "56:6",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "56:6",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "לא",
+   "de": "31-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "56:6",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 10:12",
+    "Isa 56:6"
+   ]
+  },
+  {
+   "stelle": "56:6",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 56:4",
+    "Isa 56:6"
+   ]
+  },
+  {
+   "stelle": "56:7",
+   "woerter": [
+    1
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 56:7",
+    "Neh 1:9"
+   ]
+  },
+  {
+   "stelle": "56:7",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 56:7",
+    "Jer 31:13"
+   ]
+  },
+  {
+   "stelle": "56:7",
+   "woerter": [
+    8
+   ],
+   "note": "ב כת כן",
+   "de": "Zweimal so geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Schreibung kommt nur hier vor, die Zahl passt nicht. Der Kringel über dem Wort ist sehr blass."
+  },
+  {
+   "stelle": "56:7",
+   "woerter": [
+    12
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 20:23",
+    "Exod 21:14",
+    "1Sam 2:28",
+    "1Sam 2:33",
+    "Isa 56:7",
+    "Isa 60:7",
+    "Mal 1:7",
+    "Mal 1:10"
+   ]
+  },
+  {
+   "stelle": "56:7",
+   "woerter": [
+    17
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext steht das Wort in dieser Form 20-mal."
+  },
+  {
+   "stelle": "56:9",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 21:12",
+    "Isa 56:9",
+    "Isa 56:12"
+   ]
+  },
+  {
+   "stelle": "56:9",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "56:10",
+   "woerter": [
+    1
+   ],
+   "note": "צפיו ק",
+   "de": "Zu lesen (Qere): „צפיו“.",
+   "belege": []
+  },
+  {
+   "stelle": "56:10",
+   "woerter": [
+    11
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "2Sam 17:17",
+    "Isa 56:10",
+    "Jer 1:19",
+    "Jer 5:22",
+    "Jer 6:10",
+    "Jer 11:11",
+    "Jer 15:20",
+    "Hos 8:5",
+    "Ps 21:12",
+    "Song 8:7",
+    "Lam 4:14"
+   ]
+  },
+  {
+   "stelle": "56:11",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 3:11",
+    "Isa 28:19",
+    "Isa 56:11",
+    "Ps 32:9",
+    "Prov 14:8"
+   ]
+  },
+  {
+   "stelle": "56:11",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 56:11",
+    "Ezek 25:9"
+   ]
+  },
+  {
+   "stelle": "56:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "56:12",
+   "woerter": [
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 41:38",
+    "Isa 56:12",
+    "Jer 5:9",
+    "Jer 5:29",
+    "Jer 9:8"
+   ]
+  },
+  {
+   "stelle": "57:1",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Zakef und Qamets.",
+   "belege": [
+    "Isa 57:1",
+    "Mic 4:9"
+   ],
+   "bemerkung": "Akzent und Vokal sind als Zeichen über und unter das ב gesetzt. Ohne Rücksicht auf den Akzent steht die Form viermal, auch in Jona 4,10 und Hi 4,7."
+  },
+  {
+   "stelle": "57:1",
+   "woerter": [
+    16
+   ],
+   "note": "ב חד פת וחד קמצ",
+   "de": "Zweimal, einmal mit Patach und einmal mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Mit Patach steht das Wort in Jes 57,1 und Num 27,13, mit Qamets in Gen 49,29."
+  },
+  {
+   "stelle": "57:2",
+   "woerter": [
+    5
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 57:2",
+    "Hos 7:14",
+    "Mic 2:1",
+    "Ps 149:5"
+   ]
+  },
+  {
+   "stelle": "57:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:3",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die große Masora am unteren Rand zählt zwei Stellen: Ri 19,2 und Jes 57,3."
+  },
+  {
+   "stelle": "57:4",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 11:9",
+    "Deut 32:47",
+    "Isa 57:4"
+   ]
+  },
+  {
+   "stelle": "57:5",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:5",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Exod 15:11",
+    "Isa 57:5"
+   ],
+   "bemerkung": "In Ex 15,11 ist das Wort defektiv geschrieben."
+  },
+  {
+   "stelle": "57:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:6",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:6",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:6",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 1:24",
+    "Isa 57:6",
+    "Ezek 24:14"
+   ]
+  },
+  {
+   "stelle": "57:7",
+   "woerter": [
+    4
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Exod 25:28",
+    "2Kgs 20:17",
+    "Isa 2:2",
+    "Isa 6:1",
+    "Isa 39:6",
+    "Isa 52:13",
+    "Isa 57:7",
+    "Isa 57:15",
+    "Jer 51:9",
+    "Amos 4:2",
+    "Mic 4:1",
+    "Dan 11:12"
+   ]
+  },
+  {
+   "stelle": "57:7",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 22:1",
+    "Isa 57:7",
+    "Prov 31:29"
+   ]
+  },
+  {
+   "stelle": "57:8",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:8",
+   "woerter": [
+    15
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 57:8",
+    "Ezek 16:37"
+   ]
+  },
+  {
+   "stelle": "57:9",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:9",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 19:17",
+    "Isa 57:9"
+   ]
+  },
+  {
+   "stelle": "57:10",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 27:1",
+    "Isa 57:10",
+    "Jer 2:25",
+    "Jer 18:12"
+   ]
+  },
+  {
+   "stelle": "57:11",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 12:3",
+    "Isa 28:9",
+    "Isa 57:11",
+    "Job 12:3"
+   ]
+  },
+  {
+   "stelle": "57:11",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 45:21",
+    "Isa 57:11",
+    "1Chr 21:17"
+   ]
+  },
+  {
+   "stelle": "57:11",
+   "woerter": [
+    17
+   ],
+   "note": "ג חד מנה חס",
+   "de": "Dreimal, eine davon defektiv.",
+   "belege": [
+    "Isa 57:11",
+    "Isa 64:3",
+    "Ps 90:2"
+   ]
+  },
+  {
+   "stelle": "57:13",
+   "woerter": [
+    10
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "57:14",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 57:14",
+    "Isa 62:10"
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen den ersten beiden Wörtern; einmalig ist erst die Verbindung mit „אמר רם“."
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    5
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Exod 25:28",
+    "2Kgs 20:17",
+    "Isa 2:2",
+    "Isa 6:1",
+    "Isa 39:6",
+    "Isa 52:13",
+    "Isa 57:7",
+    "Isa 57:15",
+    "Jer 51:9",
+    "Amos 4:2",
+    "Mic 4:1",
+    "Dan 11:12"
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    12
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 57:15",
+    "Job 29:25"
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 57:15",
+    "Prov 16:19",
+    "Prov 29:23"
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht in dieser Form viermal (Gen 6,20; Gen 19,19; 2 Sam 8,2; Jes 57,15). Ein Leser bezog eine der beiden Noten dieser Zeile auf „ולהחיות“, das dreimal vorkommt."
+  },
+  {
+   "stelle": "57:16",
+   "woerter": [
+    7
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "57:17",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "57:18",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 15:7",
+    "Isa 57:18",
+    "Job 41:3"
+   ]
+  },
+  {
+   "stelle": "57:18",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 57:18",
+    "Zech 1:13"
+   ]
+  },
+  {
+   "stelle": "57:19",
+   "woerter": [
+    2
+   ],
+   "note": "ניב קרי",
+   "de": "Zu lesen (Qere): „ניב“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "56:7",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "Ex 20,23 ist in manchen Ausgaben als Ex 20,26 gezählt.",
+   "teile": [
+    [
+     "מזבחי ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "במעלות",
+     [
+      "Exod 20:23"
+     ]
+    ],
+    [
+     "בערמה",
+     [
+      "Exod 21:14"
+     ]
+    ],
+    [
+     "ובחור",
+     [
+      "1Sam 2:28"
+     ]
+    ],
+    [
+     "אכרית",
+     [
+      "1Sam 2:33"
+     ]
+    ],
+    [
+     "והביאותים",
+     [
+      "Isa 56:7"
+     ]
+    ],
+    [
+     "כל צאן",
+     [
+      "Isa 60:7"
+     ]
+    ],
+    [
+     "תאירו",
+     [
+      "Mal 1:10"
+     ]
+    ],
+    [
+     "מגישים",
+     [
+      "Mal 1:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "56:9",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "אתיו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "תבעיון בעיו שבו",
+     [
+      "Isa 21:12"
+     ]
+    ],
+    [
+     "אקחה",
+     [
+      "Isa 56:12"
+     ]
+    ],
+    [
+     "לאכל",
+     [
+      "Isa 56:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "56:11",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Aramäischer Merksatz, dessen Wörter an die Verse nur anklingen. „חזון“ ist für Jes 28,19 durch Ausschluss erschlossen.",
+   "unsicher": true,
+   "teile": [
+    [
+     "הבין ה וסימנהון",
+     [],
+     "Fünfmal, und ihre Merkwörter sind:"
+    ],
+    [
+     "חזון",
+     [
+      "Isa 28:19"
+     ]
+    ],
+    [
+     "כלביה",
+     [
+      "Isa 56:11"
+     ]
+    ],
+    [
+     "שאלין",
+     [
+      "1Kgs 3:11"
+     ]
+    ],
+    [
+     "חכמה",
+     [
+      "Prov 14:8"
+     ]
+    ],
+    [
+     "לסוסיה",
+     [
+      "Ps 32:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:3",
+   "woerter": [
+    8
+   ],
+   "bemerkung": "Die Randnote am Wort selbst sagt „einmalig“.",
+   "teile": [
+    [
+     "ותזנה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "עליו",
+     [
+      "Judg 19:2"
+     ]
+    ],
+    [
+     "זרע מנאף",
+     [
+      "Isa 57:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:8",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "אהבת ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אהבת משכבם",
+     [
+      "Isa 57:8"
+     ]
+    ],
+    [
+     "ואת כל אשר אהבת",
+     [
+      "Ezek 16:37"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:9",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ותשלחי ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "את איבי",
+     [
+      "1Sam 19:17"
+     ]
+    ],
+    [
+     "ותשלחי ציריך עד",
+     [
+      "Isa 57:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:14",
+   "woerter": [
+    2,
+    3
+   ],
+   "teile": [
+    [
+     "סלו סלו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ואמר סלו סלו",
+     [
+      "Isa 57:14"
+     ]
+    ],
+    [
+     "עברו בשערים",
+     [
+      "Isa 62:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    11
+   ],
+   "bemerkung": "Die Verbindung „וקדוש ישראל“ (Jes 41,20; Ps 78,41) ist nicht mitgezählt.",
+   "teile": [
+    [
+     "וקדוש ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מרום וקדוש אשכון",
+     [
+      "Isa 57:15"
+     ]
+    ],
+    [
+     "וקדוש שמו",
+     [
+      "Isa 57:15"
+     ]
+    ],
+    [
+     "אלוה מתימן יבוא וקדוש",
+     [
+      "Hab 3:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:15",
+   "woerter": [
+    12
+   ],
+   "bemerkung": "In Hi 29,25 steht das Wort mit „und“.",
+   "teile": [
+    [
+     "אשכון ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מרום וקדוש אשכון ואת דכא",
+     [
+      "Isa 57:15"
+     ]
+    ],
+    [
+     "כמלך בגדוד",
+     [
+      "Job 29:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "57:18",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "נחמים ב וחסיר",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "ואשלם נחמים",
+     [
+      "Isa 57:18"
+     ]
+    ],
+    [
+     "דברים נחמים",
+     [
+      "Zech 1:13"
+     ]
+    ]
+   ]
+  }
+ ]
+}

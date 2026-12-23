@@ -1,0 +1,725 @@
+{
+ "mp": [
+  {
+   "stelle": "43:9",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 7:9",
+    "Isa 43:9"
+   ]
+  },
+  {
+   "stelle": "43:10",
+   "woerter": [
+    1
+   ],
+   "note": "ד רא פסוק",
+   "de": "Viermal am Versanfang.",
+   "belege": [
+    "Exod 5:11",
+    "Exod 19:4",
+    "Deut 29:9",
+    "Isa 43:10"
+   ]
+  },
+  {
+   "stelle": "43:11",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:11",
+    "Isa 43:25",
+    "Isa 51:12"
+   ]
+  },
+  {
+   "stelle": "43:12",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 43:12",
+    "Isa 44:8"
+   ]
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    9
+   ],
+   "note": "כט",
+   "de": "29-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext findet sich die Form 28-mal."
+  },
+  {
+   "stelle": "43:14",
+   "woerter": [
+    11
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "2Chr 14:6",
+    "Isa 43:14"
+   ]
+  },
+  {
+   "stelle": "43:16",
+   "woerter": [
+    4
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Isa 40:23",
+    "Isa 43:16",
+    "Ps 18:48",
+    "Ps 144:10"
+   ]
+  },
+  {
+   "stelle": "43:16",
+   "woerter": [
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist verkleckst; ein Leser las ח. Die Masora magna zählt dreimal (Jes 23,3; 43,16; Ez 16,4)."
+  },
+  {
+   "stelle": "43:18",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 43:18",
+    "Mal 3:4"
+   ]
+  },
+  {
+   "stelle": "43:18",
+   "woerter": [
+    6
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Defektiv steht das Wort nur hier. Vermutlich sind auch die beiden Plene-Stellen gezählt (Jer 23,20; 30,24)."
+  },
+  {
+   "stelle": "43:19",
+   "woerter": [
+    5
+   ],
+   "note": "ל זק קמ",
+   "de": "Einmalig mit Zaqef und Qamets.",
+   "belege": []
+  },
+  {
+   "stelle": "43:19",
+   "woerter": [
+    12
+   ],
+   "note": "ל כת",
+   "de": "Einmalig so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "43:21",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 15:13",
+    "Exod 15:16",
+    "Isa 43:21"
+   ]
+  },
+  {
+   "stelle": "43:22",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:23",
+   "woerter": [
+    2
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "2Kgs 9:2",
+    "Isa 43:23"
+   ]
+  },
+  {
+   "stelle": "43:23",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "bemerkung": "Dtn 14,4 (zweimal), Jes 43,23 und Esr 5,15, dort mit Alef geschrieben; siehe die Masora magna."
+  },
+  {
+   "stelle": "43:24",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:24",
+   "woerter": [
+    12
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Schreibung mit und ohne Vorsilbe: Jes 43,24; 44,22; Jer 15,13."
+  },
+  {
+   "stelle": "43:26",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht deutlich zu sehen; die Note könnte auch zu קדושכם (Jes 43,15) in der Nachbarspalte gehören."
+  },
+  {
+   "stelle": "43:26",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext findet sich die Form nur hier."
+  },
+  {
+   "stelle": "43:26",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 43:26",
+    "Ps 51:6",
+    "Job 22:3",
+    "Job 40:8"
+   ]
+  },
+  {
+   "stelle": "43:28",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "43:28",
+   "woerter": [
+    2,
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Chr 24:5",
+    "Isa 43:28"
+   ]
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:2",
+    "Isa 51:13"
+   ]
+  },
+  {
+   "stelle": "44:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:3",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:3",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:5",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:5",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:6",
+   "woerter": [
+    1
+   ],
+   "note": "ס יז",
+   "de": "Seder: Hier beginnt ein Leseabschnitt (Nr. 17).",
+   "belege": []
+  },
+  {
+   "stelle": "44:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:7",
+    "Neh 6:11"
+   ]
+  },
+  {
+   "stelle": "44:7",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Zwei gleiche Noten stehen nebeneinander, ein Kringel ist nur über תרהו deutlich. Die erste gehört wohl zu תפחדו."
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    5
+   ],
+   "note": "ו חס בסיפ",
+   "de": "Sechsmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 10:8",
+    "Isa 10:9",
+    "Isa 10:11",
+    "Isa 36:12",
+    "Isa 44:8",
+    "Isa 57:11"
+   ]
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ד זוגין",
+   "de": "Vier Gruppen.",
+   "belege": [],
+   "bemerkung": "Siehe die Masora magna: vier Gruppen zu je drei Stellen."
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    9
+   ],
+   "note": "הי נקוד",
+   "de": "15 [ Stellen ] mit Punkten über den Buchstaben.",
+   "belege": []
+  },
+  {
+   "stelle": "44:9",
+   "woerter": [
+    13
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Lev 23:43",
+    "1Kgs 14:2",
+    "2Chr 6:29",
+    "2Chr 6:33",
+    "Isa 44:9",
+    "Isa 45:6",
+    "Jer 31:34",
+    "Ezek 20:26",
+    "Hos 9:7",
+    "Ps 9:21",
+    "Ps 78:6",
+    "Neh 4:5"
+   ]
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Ezek 37:16",
+    "Ezek 37:19",
+    "Isa 44:11"
+   ],
+   "bemerkung": "In Ez 37,16.19 ist nach dem Qere gezählt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "43:9",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "ויאמרו ט",
+     [],
+     "Neunmal."
+    ],
+    [
+     "זקניך",
+     [
+      "Deut 32:7"
+     ]
+    ],
+    [
+     "נחלו",
+     [
+      "Jer 16:19"
+     ]
+    ],
+    [
+     "חוסה",
+     [
+      "Joel 2:17"
+     ]
+    ],
+    [
+     "כלם",
+     [
+      "Isa 14:10"
+     ]
+    ],
+    [
+     "אמת",
+     [
+      "Isa 43:9"
+     ]
+    ],
+    [
+     "תמיד",
+     [
+      "Ps 35:27"
+     ]
+    ],
+    [
+     "תמיד",
+     [
+      "Ps 70:5"
+     ]
+    ],
+    [
+     "בגוים",
+     [
+      "1Chr 16:31"
+     ]
+    ],
+    [
+     "הננו",
+     [
+      "Job 38:35"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:11",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "אנכי אנכי ג וסימנהון",
+     [],
+     "Dreimal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "מושיע",
+     [
+      "Isa 43:11"
+     ]
+    ],
+    [
+     "מחה פשעיך למעני",
+     [
+      "Isa 43:25"
+     ]
+    ],
+    [
+     "הוא מנחמכם",
+     [
+      "Isa 51:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:23",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "שה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ג כת הי וא כת א וסימנהון",
+     [],
+     "Dreimal mit He geschrieben und einmal mit Alef, und dies sind ihre Merkworte:"
+    ],
+    [
+     "זאת הבהמה ב בו",
+     [
+      "Deut 14:4"
+     ],
+     "Zweimal darin."
+    ],
+    [
+     "לא הבאת לי",
+     [
+      "Isa 43:23"
+     ]
+    ],
+    [
+     "ואמר",
+     [
+      "Ezra 5:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:8",
+   "woerter": [
+    9,
+    10
+   ],
+   "bemerkung": "Ri 18,17 steht im Bibeltext האיש statt איש.",
+   "teile": [
+    [
+     "ד זוגין מן ג בעינינ קדמייה לא נסב וא",
+     [],
+     "Vier Gruppen zu je drei in einem Zusammenhang; die erste Stelle hat jeweils kein Waw."
+    ],
+    [
+     "כי ימוך אחיך",
+     [
+      "Lev 25:25"
+     ]
+    ],
+    [
+     "וכי ימוך אחיך",
+     [
+      "Lev 25:35"
+     ]
+    ],
+    [
+     "וכי ימוך אחיך",
+     [
+      "Lev 25:39"
+     ]
+    ],
+    [
+     "שש מאות איש",
+     [
+      "Judg 18:11"
+     ]
+    ],
+    [
+     "ושש מאות איש",
+     [
+      "Judg 18:16"
+     ]
+    ],
+    [
+     "ושש מאות איש",
+     [
+      "Judg 18:17"
+     ]
+    ],
+    [
+     "אתם עדי",
+     [
+      "Isa 43:10"
+     ]
+    ],
+    [
+     "ואתם עדי",
+     [
+      "Isa 43:12"
+     ]
+    ],
+    [
+     "ואתם עדי",
+     [
+      "Isa 44:8"
+     ]
+    ],
+    [
+     "עמים רבים אתך",
+     [
+      "Ezek 38:6"
+     ]
+    ],
+    [
+     "ועמים רבים אותך",
+     [
+      "Ezek 38:9"
+     ]
+    ],
+    [
+     "ועמים רבים אותך",
+     [
+      "Ezek 38:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:11",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "In Ezechiel ist nach dem Qere gezählt. Statt וחברתיה las ein Leser ודברתיה.",
+   "teile": [
+    [
+     "חבריו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "חד מל וג חסירין",
+     [],
+     "Einmal plene und dreimal defektiv."
+    ],
+    [
+     "ליהודה שנים בפסוקה",
+     [
+      "Ezek 37:16"
+     ],
+     "Zwei in diesem Vers."
+    ],
+    [
+     "וחברתיה",
+     [
+      "Ezek 37:19"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "הן כל חביריו יבשו",
+     [
+      "Isa 44:11"
+     ]
+    ]
+   ]
+  }
+ ]
+}

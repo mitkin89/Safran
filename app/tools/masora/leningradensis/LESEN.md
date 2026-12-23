@@ -1,15 +1,17 @@
-# Masora des Codex Leningradensis abschreiben (Probe)
+# Masora des Codex Leningradensis abschreiben – Jesaja
 
-Bilder je Seite in `<Arbeitsordner>/<Seite>/`: `spalte1_1.jpg` … (Spalte 1 = rechte Spalte, von oben nach unten 1–5, Ausschnitte überlappen etwas) mit den Randnoten (Masora parva, „mp") rechts und links der Spalte; `mm_oben_1..4`, `mm_unten_1..4` = Masora magna am oberen/unteren Rand (1 = ganz rechts, nach links weiter, überlappend; Zeilen laufen über alle Ausschnitte, aber jede Textspalten-Breite kann ein eigener Block sein – siehe Gesamtbild `<Arbeitsordner>/<Seite>.jpg`). Bei Bedarf eigene, größere Ausschnitte mit Python/PIL aus `<Arbeitsordner>/<Seite>.jpg` schneiden und ansehen (in den eigenen Ordner speichern).
-`text.txt`: Bibeltext der Seite (Westminster), Wörter je Vers numeriert.
+Bilder je Blatt in `<Arbeitsordner>/seiten/<Blatt>/`: `spalte1_1.jpg` … `spalte3_5.jpg` (Spalte 1 = rechte Spalte; 1–5 von oben nach unten, überlappend) mit den Randnoten (Masora parva, „mp") beiderseits der Spalte; `mm_oben_1..4`, `mm_unten_1..4` = Masora magna am oberen/unteren Rand (1 = ganz rechts, nach links weiter, überlappend; oft zwei oder drei Blöcke nebeneinander, jeder Block mit eigenen Zeilen). Ganzes Blatt: `<Arbeitsordner>/voll/<Blatt>.jpg`; für Schwieriges daraus mit Python/PIL vergrößerte Ausschnitte schneiden (in den eigenen Ordner).
+`text.txt`: Bibeltext des Blattes (Westminster), Wörter je Vers numeriert. Das Blatt beginnt und endet oft mitten im Vers.
 
 ## Vorgehen
-1. **Erst lesen, dann prüfen.** Schreib jede Note so ab, wie sie dasteht (hebräische Buchstaben, Abkürzungspunkte als ̇ weglassen, Trennzeichen „:o:" weglassen). Nichts aus Gedächtnis an gedruckte Ausgaben (BHS, BHQ, Weil) ergänzen; keine Websuche.
-2. **Wort bestimmen.** Ein kleiner Kringel (circellus) über einem Wort – oder zwischen zwei/mehreren Wörtern bei Wortgruppen – zeigt, wozu die Note gehört. Die mp-Note steht auf gleicher Höhe am Rand; mehrere Noten einer Zeile stehen in der Reihenfolge der Kringel (rechts → links). Auch Zeichen wie Ketiv/Qere (ק) und Seder-ס sind Noten.
-3. **Erst danach** die Zahl prüfen: `python3 <Arbeitsordner>/suche.py "Wort"` zählt im ganzen Tanach (Konsonanten; 2. Argument `punkte` = genau punktiert, `teil` = Wortteil). Paßt die Zahl nicht, sieh das Bild noch einmal an; bleibt die Lesung eindeutig, laß sie stehen und schreib „Zahl paßt nicht" in die Bemerkung. Lesung nie der Zählung anpassen.
-4. Masora magna: ganzer Wortlaut, eine Zeile je Note; Stichwort, Zahl, dann die Simanim (Zitatanfänge) mit Bibelstelle.
+1. **Erst lesen, dann prüfen.** Jede Note so abschreiben, wie sie dasteht (hebräische Buchstaben, Punkte über den Buchstaben und Trennzeichen „:o:" weglassen). Nichts aus Gedächtnis an gedruckte Ausgaben (BHS, BHQ, Weil, Ginsburg) ergänzen; keine Websuche.
+2. **Wort bestimmen.** Ein kleiner Kringel (circellus) über einem Wort – oder zwischen den Wörtern einer Wortgruppe – zeigt, wozu die Note gehört. Die mp-Note steht auf gleicher Höhe am Rand, rechts oder links; zwischen zwei Spalten kann sie zu jeder der beiden gehören (Höhe und Kringel entscheiden; jede Note nur einmal eintragen). Mehrere Noten einer Zeile stehen in der Reihenfolge der Kringel (rechts → links). Telischa sieht dem Kringel ähnlich, Zierhaken am Zeilenende sind keine Noten. Qere (ק), Seder-ס und פ/ס-Zeichen am Rand sind Noten; Bleistiftzahlen und durchscheinende Schrift nicht.
+3. **Danach** die Zahl prüfen: `python3 <Arbeitsordner>/suche.py "Wort"` zählt im ganzen Tanach (Konsonanten; 2. Argument `punkte` = genau punktiert, `teil` = Wortteil). Paßt die Zahl nicht: Bild und Zuordnung zum Wort noch einmal ansehen; bleibt es eindeutig, stehen lassen und vermerken. **Lesung nie der Zählung anpassen.** Eine Zahl kann verwandte Formen, eine Schreibung (מל/חס), einen Sinn oder nur ein Buch (בסיפ) zählen.
+4. Zahlzeichen, die leicht verwechselt werden: ד/ר, ה/ח, ו/ז/י, ב/כ, יו/יז.
+5. Masora magna: jede Note vollständig, in Stichworte (Simanim) zerlegt, zu jedem die Bibelstelle; Stellen immer mit `suche.py` belegen, nicht raten. Bezugswort kann auch auf dem Blatt ohne mp stehen.
+6. Nur Noten zu Jesaja (nicht zu Könige oder Jeremia auf dem ersten/letzten Blatt).
 
-## Ausgabe
-TSV, Spalten durch Tab, eine Note je Zeile, Reihenfolge des Textes:
-`art` (mp/mm) · `spalte` (1–3; bei mm oben/unten) · `stelle` (z. B. 40:12) · `wörter` (Nummern aus text.txt, z. B. `3` oder `5,6`; `?` wenn unklar) · `stichwort` · `note` (wie geschrieben) · `aufgelöst` (hebräisch/aramäisch ausgeschrieben) · `deutsch` (kurz) · `belege` (bei mm und wo ermittelt: Stellen, deutsch abgekürzt, durch `;`) · `sicherheit` (sicher/unsicher/unlesbar) · `bemerkung`
-Keine Note auslassen: unlesbare mit `?` für jeden fehlenden Buchstaben eintragen. Reste von durchscheinender Schrift der Rückseite und Noten der Nachbarseite nicht aufnehmen.
+## Ausgabe der Leser: `<Arbeitsordner>/<A|B>2/<Blatt>.tsv`
+Tab-getrennt, eine Note je Zeile, Reihenfolge des Textes:
+`art` (mp/mm) · `spalte` (1–3, bei mm oben/unten) · `stelle` (40:12) · `wörter` (Nummern aus text.txt, `3` oder `5,6`; `?` wenn unklar) · `stichwort` · `note` (wie geschrieben; unlesbare Buchstaben je `?`) · `aufgelöst` (nur wenn nicht offensichtlich) · `belege` (mp: Stellen, deutsch abgekürzt, `;`-getrennt, nur bei Zahlen 2–16; mm: Stichworte mit Stellen in der Form `ואל מי ד | ויאמרו אנשי בית שמש = 1 Sam 6,20 | ואל מי תדמיון אל = Jes 40,18; Jes 40,25`) · `sicherheit` (sicher/unsicher/unlesbar) · `bemerkung` (kurz)
+Keine Note auslassen.

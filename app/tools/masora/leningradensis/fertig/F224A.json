@@ -1,0 +1,744 @@
+{
+ "mp": [
+  {
+   "stelle": "9:12",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 9:12",
+    "Isa 31:1",
+    "Jer 10:21",
+    "Jer 50:4",
+    "Hos 5:4",
+    "Jonah 1:9"
+   ]
+  },
+  {
+   "stelle": "9:13",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 11:21",
+    "Isa 9:13"
+   ]
+  },
+  {
+   "stelle": "9:13",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Gen 1:5",
+    "Gen 27:45",
+    "Gen 33:13",
+    "Num 11:19",
+    "1Sam 9:15",
+    "1Sam 27:1",
+    "Isa 9:13",
+    "Zech 14:7",
+    "Jonah 3:4",
+    "Ezra 10:17"
+   ]
+  },
+  {
+   "stelle": "9:14",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 5:1",
+    "Isa 3:3",
+    "Isa 9:14",
+    "Job 22:8"
+   ]
+  },
+  {
+   "stelle": "9:14",
+   "woerter": [
+    6
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sechs Stellen."
+  },
+  {
+   "stelle": "9:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל בנב",
+   "de": "Einmalig [ in den Propheten ].",
+   "belege": [],
+   "status": "partial",
+   "unsicher": true,
+   "bemerkung": "Die Auflösung von בנב ist unsicher; das Wort kommt überhaupt nur hier vor."
+  },
+  {
+   "stelle": "9:16",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:16",
+   "woerter": [
+    9
+   ],
+   "note": "ב חד חס",
+   "de": "Zweimal, davon einmal defektiv.",
+   "belege": [
+    "Isa 9:16",
+    "Ps 109:12"
+   ],
+   "bemerkung": "Defektiv steht das Wort hier, plene in Ps 109,12 (ליתומיו)."
+  },
+  {
+   "stelle": "9:16",
+   "woerter": [
+    27
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "9:17",
+   "woerter": [
+    7
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "bemerkung": "Die Zahl ist klein geschrieben; andere Lesungen waren יא und ח. Zu יז stimmt der Bibeltext: תֹּאכֵל mit Tsere steht dort 17-mal."
+  },
+  {
+   "stelle": "9:17",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:18",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:19",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:20",
+   "woerter": [
+    16
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "10:1",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:1",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 5:15",
+    "Isa 10:1"
+   ]
+  },
+  {
+   "stelle": "10:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:2",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Josh 15:61",
+    "Judg 5:10",
+    "Isa 10:2"
+   ]
+  },
+  {
+   "stelle": "10:3",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:3",
+    "Jer 5:31"
+   ]
+  },
+  {
+   "stelle": "10:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 10:3",
+    "Ps 63:10"
+   ],
+   "bemerkung": "In Ps 63,10 steht das Wort ohne ו am Anfang."
+  },
+  {
+   "stelle": "10:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:4",
+    "Isa 14:19"
+   ]
+  },
+  {
+   "stelle": "10:4",
+   "woerter": [
+    13
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "10:5",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Kringel ist nicht zu erkennen; die Note steht auf der Höhe dieses Wortes, das so nur hier vorkommt."
+  },
+  {
+   "stelle": "10:6",
+   "woerter": [
+    12
+   ],
+   "note": "ולשומו ק",
+   "de": "Zu lesen (Qere): „ולשומו“.",
+   "belege": []
+  },
+  {
+   "stelle": "10:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:7",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 29:18",
+    "1Sam 21:13",
+    "2Chr 32:31",
+    "Isa 10:7",
+    "Ps 15:2"
+   ]
+  },
+  {
+   "stelle": "10:7",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:7",
+    "Jer 44:11"
+   ]
+  },
+  {
+   "stelle": "10:9",
+   "woerter": [
+    1
+   ],
+   "note": "ו חס בסיפ",
+   "de": "Sechsmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 10:8",
+    "Isa 10:9",
+    "Isa 10:11",
+    "Isa 36:12",
+    "Isa 44:8",
+    "Isa 57:11"
+   ]
+  },
+  {
+   "stelle": "10:9",
+   "woerter": [
+    6
+   ],
+   "note": "ל פת",
+   "de": "Einmalig mit Patach.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht nur das Vokalzeichen."
+  },
+  {
+   "stelle": "10:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:10",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 10:10",
+    "Jer 41:5"
+   ]
+  },
+  {
+   "stelle": "10:11",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:11",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:12",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    10
+   ],
+   "note": "ל כת",
+   "de": "Einmalig so geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    12
+   ],
+   "note": "ועתודותיהם ק",
+   "de": "Zu lesen (Qere): „ועתודותיהם“.",
+   "belege": []
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    16
+   ],
+   "note": "ל כת א",
+   "de": "Einmalig mit א geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "10:15",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Wortgruppe steht fünfmal, und so zählt auch die Note zu Jes 10,33. Möglich ist ein Bezug auf ein anderes Wort der Zeile."
+  },
+  {
+   "stelle": "10:16",
+   "woerter": [
+    9
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Deut 5:21",
+    "Isa 10:16"
+   ]
+  },
+  {
+   "stelle": "10:17",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 10:17",
+    "Jer 5:14",
+    "Prov 26:21"
+   ]
+  },
+  {
+   "stelle": "10:17",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht zwischen וקדושו und ללהבה, die beide nur hier vorkommen. Vermutlich ist קדושו mitgezählt (Jes 49,7)."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "8:18",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "teile": [
+    [
+     "מעם יהוה צבאות ג וסימנהון",
+     [],
+     "Dreimal, und das sind die Stichworte."
+    ],
+    [
+     "השכן",
+     [
+      "Isa 8:18"
+     ]
+    ],
+    [
+     "יצאה",
+     [
+      "Isa 28:29"
+     ]
+    ],
+    [
+     "תפקד",
+     [
+      "Isa 29:6"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Wörter stehen auf der vorigen Seite."
+  },
+  {
+   "stelle": "10:2",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "מדין ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מדין וסככה",
+     [
+      "Josh 15:61"
+     ]
+    ],
+    [
+     "ישבי על מדין",
+     [
+      "Judg 5:10"
+     ]
+    ],
+    [
+     "להטות מדין דלים",
+     [
+      "Isa 10:2"
+     ]
+    ],
+    [
+     "ואימן בתלת לשנין",
+     [],
+     "Und zwar in drei Bedeutungen."
+    ]
+   ],
+   "bemerkung": "ואימן steht wohl für ואינון „und sie sind“."
+  },
+  {
+   "stelle": "10:7",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "בלבבו ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "והיה כשמעו את דברי האלה",
+     [
+      "Deut 29:18"
+     ]
+    ],
+    [
+     "וישם דוד את הדברים האלה",
+     [
+      "1Sam 21:13"
+     ]
+    ],
+    [
+     "כי להשמיד בלבבו",
+     [
+      "Isa 10:7"
+     ]
+    ],
+    [
+     "לנסותו לדעת כל בלבבו",
+     [
+      "2Chr 32:31"
+     ]
+    ],
+    [
+     "ודבר אמת בלבבו",
+     [
+      "Ps 15:2"
+     ]
+    ],
+    [
+     "וחד ובלבבו יגדיל",
+     [
+      "Dan 8:25"
+     ],
+     "Und einmal mit ו am Anfang."
+    ]
+   ],
+   "bemerkung": "Im Bibeltext steht in Dtn 29,18 בשמעו."
+  },
+  {
+   "stelle": "10:7",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ולהכרית ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "גוים לא מעט",
+     [
+      "Isa 10:7"
+     ]
+    ],
+    [
+     "הנני שם פני",
+     [
+      "Jer 44:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:10",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "ומשמרון ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ופסיליהם מירושלם",
+     [
+      "Isa 10:10"
+     ]
+    ],
+    [
+     "ויבאו אנשים משכם",
+     [
+      "Jer 41:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "10:13",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ואסיר גבולת כת",
+     [
+      "Isa 10:13"
+     ],
+     "So geschrieben."
+    ],
+    [
+     "לעריה בגבלת",
+     [
+      "Num 32:33"
+     ]
+    ],
+    [
+     "יצב גבלת עמים כתב",
+     [
+      "Deut 32:8"
+     ],
+     "So geschrieben."
+    ],
+    [
+     "אותה הצבת כל גבולות כתב מל",
+     [
+      "Ps 74:17"
+     ],
+     "Plene geschrieben."
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note stellt die verschiedenen Schreibungen des Wortes zusammen. אותה ist undeutlich (im Bibeltext אתה), das letzte כתב sieht wie סתב aus."
+  },
+  {
+   "stelle": "10:17",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "לאש ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "והיה אור ישראל",
+     [
+      "Isa 10:17"
+     ]
+    ],
+    [
+     "הנני נתן דברי בפיך",
+     [
+      "Jer 5:14"
+     ]
+    ],
+    [
+     "פחם לגחלים ועצים לאש",
+     [
+      "Prov 26:21"
+     ]
+    ]
+   ]
+  }
+ ]
+}

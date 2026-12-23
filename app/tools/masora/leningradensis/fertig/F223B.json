@@ -1,0 +1,774 @@
+{
+ "mp": [
+  {
+   "stelle": "8:8",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:9",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:9",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 8:9"
+   ],
+   "bemerkung": "Alle drei Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "8:9",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 8:9",
+    "Jer 13:15",
+    "Joel 1:2"
+   ]
+  },
+  {
+   "stelle": "8:9",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:9"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "8:10",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 19:30",
+    "Isa 8:10"
+   ]
+  },
+  {
+   "stelle": "8:10",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 8:10",
+    "Job 8:15",
+    "Job 14:12",
+    "Job 15:29"
+   ]
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:11",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 14:31",
+    "Deut 34:12",
+    "Isa 8:11",
+    "Isa 14:26"
+   ]
+  },
+  {
+   "stelle": "8:12",
+   "woerter": [
+    1
+   ],
+   "note": "ו ראש פסו לא לא ולא",
+   "de": "Sechsmal ein Vers, der mit לא beginnt und weiter לא und ולא hat.",
+   "belege": [
+    "Lev 19:15",
+    "Lev 19:26",
+    "Deut 16:19",
+    "Josh 1:5",
+    "Isa 8:12",
+    "Ezek 29:11"
+   ]
+  },
+  {
+   "stelle": "8:12",
+   "woerter": [
+    2
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 32:5",
+    "1Sam 11:9",
+    "2Kgs 18:22",
+    "2Kgs 19:6",
+    "2Kgs 19:10",
+    "Isa 8:12",
+    "Isa 37:6",
+    "Isa 37:10",
+    "Jer 10:11"
+   ]
+  },
+  {
+   "stelle": "8:13",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:13",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht über נגף, das aber öfter als zweimal vorkommt. Vermutlich gehört die Zahl zu למקדש in derselben Zeile (Jes 8,14; Ez 11,16), zu dem unten eine Masora magna mit ב steht."
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 23:13",
+    "Isa 8:14"
+   ]
+  },
+  {
+   "stelle": "8:15",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:15",
+    "Isa 28:13"
+   ]
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel ist verblasst."
+  },
+  {
+   "stelle": "8:16",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:17",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 5:4",
+    "Isa 8:17"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Tsere; mit ו am Anfang steht sie nur hier."
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 8:18",
+    "Dan 1:17",
+    "Neh 12:43"
+   ]
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    11,
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 8:18",
+    "Isa 28:29",
+    "Isa 29:6"
+   ]
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:19",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:20",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:20",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:22",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:22",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:23",
+   "woerter": [
+    3
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "8:23",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:23",
+    "Ezek 41:12"
+   ]
+  },
+  {
+   "stelle": "9:1",
+   "woerter": [
+    1
+   ],
+   "note": "ג רא פס",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Isa 9:1",
+    "Isa 65:3",
+    "Jer 13:10"
+   ]
+  },
+  {
+   "stelle": "9:2",
+   "woerter": [
+    3
+   ],
+   "note": "לו ק",
+   "de": "Zu lesen (Qere): „לו“.",
+   "belege": []
+  },
+  {
+   "stelle": "9:3",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:3",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:3",
+   "woerter": [
+    12
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zehn Stellen."
+  },
+  {
+   "stelle": "9:4",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 10:18",
+    "Isa 9:4"
+   ]
+  },
+  {
+   "stelle": "9:4",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 11:3",
+    "Isa 9:4"
+   ]
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    1
+   ],
+   "note": "למרבה ק",
+   "de": "Zu lesen (Qere): „למרבה“.",
+   "belege": []
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 9:5",
+    "Isa 9:6"
+   ],
+   "bemerkung": "Ohne eigenen Kringel; die Zahl passt zu המשרה."
+  },
+  {
+   "stelle": "9:6",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "1Chr 29:10",
+    "Isa 9:6",
+    "Isa 59:21",
+    "Jer 7:7",
+    "Jer 25:5",
+    "Mic 4:7",
+    "Ps 103:17",
+    "Ps 113:2",
+    "Ps 115:18",
+    "Ps 121:8",
+    "Ps 125:2",
+    "Ps 131:3"
+   ]
+  },
+  {
+   "stelle": "9:8",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So punktiert steht das Wort nur hier."
+  },
+  {
+   "stelle": "9:8",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 9:8",
+    "Ezek 31:18"
+   ]
+  },
+  {
+   "stelle": "9:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 11:3",
+    "Exod 5:18",
+    "Isa 9:9"
+   ],
+   "bemerkung": "Ohne Kringel; die Zahl passt zu לבנים „Ziegel“."
+  },
+  {
+   "stelle": "9:10",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 9:10",
+    "Ps 107:41"
+   ]
+  },
+  {
+   "stelle": "9:10",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "9:11",
+   "woerter": [
+    15
+   ],
+   "note": "כג",
+   "de": "23-mal.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "8:6",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "לאט",
+     [],
+     "„Sanft“, mit Schwa."
+    ],
+    [
+     "לי גלעד לאבשלום",
+     [
+      "2Sam 18:5"
+     ]
+    ],
+    [
+     "ההלכים",
+     [
+      "Isa 8:6"
+     ]
+    ],
+    [
+     "ותרין לאט",
+     [],
+     "Und zwei mit Qamets."
+    ],
+    [
+     "והמלך לאט",
+     [
+      "2Sam 19:5"
+     ]
+    ],
+    [
+     "המעט ממך",
+     [
+      "Job 15:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. In der Note steht גלעד, im Bibeltext לנער."
+  },
+  {
+   "stelle": "8:7",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ולכן ה וסימנהון",
+     [],
+     "Fünfmal, und das ist der Merksatz (aramäisch)."
+    ],
+    [
+     "עלי",
+     [
+      "1Sam 3:14"
+     ]
+    ],
+    [
+     "סלק",
+     [
+      "Isa 8:7"
+     ]
+    ],
+    [
+     "לערסה",
+     [
+      "2Kgs 1:4"
+     ]
+    ],
+    [
+     "מסבי רחמין",
+     [
+      "Isa 30:18"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die fünf Stellen stehen fest (Jes 30,18 zweimal), die Verteilung der Merkwörter ist erschlossen. Statt מסבי ist vielleicht מסכי „wartet“ zu lesen."
+  },
+  {
+   "stelle": "8:10",
+   "woerter": [
+    6,
+    7
+   ],
+   "teile": [
+    [
+     "ולא יקום ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "עצו עצה",
+     [
+      "Isa 8:10"
+     ]
+    ],
+    [
+     "ואיש שכב",
+     [
+      "Job 14:12"
+     ]
+    ],
+    [
+     "לא יעשר",
+     [
+      "Job 15:29"
+     ]
+    ],
+    [
+     "ישען על ביתו",
+     [
+      "Job 8:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "למקדש ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והיה למקדש",
+     [
+      "Isa 8:14"
+     ]
+    ],
+    [
+     "ואהיה […]",
+     [
+      "Ezek 11:16"
+     ],
+     "[ … ]",
+     "partial"
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Wort sieht wie למשוד aus und ergibt so keinen Sinn. Gemeint ist Ez 11,16: ואהי להם למקדש."
+  },
+  {
+   "stelle": "8:14",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "ולמוקש ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והיו לכם לפח ולמוקש",
+     [
+      "Josh 23:13"
+     ]
+    ],
+    [
+     "לשני בתי […]",
+     [
+      "Isa 8:14"
+     ],
+     "[ … ]",
+     "partial"
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Schrift ist flüchtig und abgerieben; das letzte Wort ist wohl die Abkürzung von ישראל."
+  },
+  {
+   "stelle": "8:18",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "והילדים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הנה אנכי",
+     [
+      "Isa 8:18"
+     ]
+    ],
+    [
+     "והילדים האלה ארבעתם",
+     [
+      "Dan 1:17"
+     ]
+    ],
+    [
+     "וגם הנשים והילדים שמחו",
+     [
+      "Neh 12:43"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "9:2",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "השמחה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לא הגדלת השמחה",
+     [
+      "Isa 9:2"
+     ]
+    ],
+    [
+     "ושבחתי אני את השמחה",
+     [
+      "Eccl 8:15"
+     ]
+    ],
+    [
+     "ואין העם מכירים",
+     [
+      "Ezra 3:13"
+     ]
+    ]
+   ]
+  }
+ ]
+}

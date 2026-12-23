@@ -1,0 +1,675 @@
+{
+ "mp": [
+  {
+   "stelle": "16:10",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "note": "ד פסוק אית בהון לא לא ומילה חדה ביניה",
+   "de": "In vier Versen steht לא … לא mit einem Wort dazwischen.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Stellen nennt die Masora am oberen Rand. Ebenso gebaut sind auch Ex 20,13 und Jes 43,23."
+  },
+  {
+   "stelle": "16:12",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 16:12",
+    "Prov 26:15"
+   ]
+  },
+  {
+   "stelle": "16:12",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 10:5",
+    "Isa 16:12",
+    "Jer 44:22",
+    "Eccl 6:10"
+   ]
+  },
+  {
+   "stelle": "16:14",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 25:3",
+    "Isa 16:14"
+   ]
+  },
+  {
+   "stelle": "16:14",
+   "woerter": [
+    18
+   ],
+   "note": "לה מל",
+   "de": "35-mal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Ohne Vorsilben finden sich höchstens 28 Stellen."
+  },
+  {
+   "stelle": "17:2",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:2",
+    "Prov 27:23"
+   ]
+  },
+  {
+   "stelle": "17:3",
+   "woerter": [
+    1
+   ],
+   "note": "חצי הנביאים",
+   "de": "Mitte der Prophetenbücher.",
+   "belege": [],
+   "bemerkung": "Die Note steht zwischen zwei Zierzeichen am Rand."
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:5",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 17:5",
+    "Prov 22:8",
+    "Eccl 11:4"
+   ]
+  },
+  {
+   "stelle": "17:6",
+   "woerter": [
+    3
+   ],
+   "note": "ב כת כן",
+   "de": "Zweimal so geschrieben.",
+   "belege": [
+    "Isa 17:6",
+    "Isa 24:13"
+   ]
+  },
+  {
+   "stelle": "17:6",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:6",
+    "Hos 4:7"
+   ]
+  },
+  {
+   "stelle": "17:8",
+   "woerter": [
+    1
+   ],
+   "note": "ו ראש פסו בסיפ",
+   "de": "Sechsmal am Versanfang in diesem Buch.",
+   "belege": [
+    "Isa 17:8",
+    "Isa 19:15",
+    "Isa 32:3",
+    "Isa 43:22",
+    "Isa 44:19",
+    "Isa 48:21"
+   ]
+  },
+  {
+   "stelle": "17:8",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Das Qamets ist als Vokalzeichen unter das Zahlzeichen gesetzt."
+  },
+  {
+   "stelle": "17:9",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:9",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:10",
+    "Jer 31:5"
+   ]
+  },
+  {
+   "stelle": "17:10",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:11",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:12",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:12",
+    "Isa 28:2"
+   ]
+  },
+  {
+   "stelle": "17:12",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:12",
+    "Isa 17:13"
+   ]
+  },
+  {
+   "stelle": "17:13",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 17:12",
+    "Isa 17:13"
+   ]
+  },
+  {
+   "stelle": "17:13",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:13",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:14",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:14",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 16:8",
+    "Isa 17:14"
+   ]
+  },
+  {
+   "stelle": "18:1",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 2:3",
+    "Isa 18:2",
+    "Job 8:11"
+   ]
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 18:2",
+    "Isa 19:8",
+    "Hos 10:7",
+    "Job 24:18",
+    "Job 26:10"
+   ]
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    25
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 18:2",
+    "Isa 18:7",
+    "Isa 22:5"
+   ]
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    27
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 18:2",
+    "Isa 18:7"
+   ]
+  },
+  {
+   "stelle": "18:3",
+   "woerter": [
+    10
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    6
+   ],
+   "note": "אשקטה ק",
+   "de": "Zu lesen (Qere): „אשקטה“.",
+   "belege": []
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 18:1",
+    "1Sam 11:9",
+    "2Sam 4:5",
+    "Isa 18:4"
+   ],
+   "bemerkung": "Das Zahlzeichen ist verkleckst; die Masora am unteren Rand bestätigt die Zahl."
+  },
+  {
+   "stelle": "18:5",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 18:5",
+    "Prov 11:17"
+   ]
+  },
+  {
+   "stelle": "18:5",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:5",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "16:10",
+   "woerter": [
+    7,
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "ד פסוקין אית בהון לא לא וחדה מלה ביניהון",
+     [],
+     "In vier Versen steht לא … לא mit einem Wort dazwischen."
+    ],
+    [
+     "ובכל אשר אמרתי אליכם",
+     [
+      "Exod 23:13"
+     ]
+    ],
+    [
+     "ונאסף שמחה וגיל מן",
+     [
+      "Isa 16:10"
+     ]
+    ],
+    [
+     "ואת מי דאגת ותיראי",
+     [
+      "Isa 57:11"
+     ]
+    ],
+    [
+     "ומעולם לא שמעו לא האזינו",
+     [
+      "Isa 64:3"
+     ]
+    ],
+    [
+     "אלין בסיפ",
+     [],
+     "Diese in diesem Buch."
+    ]
+   ],
+   "bemerkung": "Der Zusatz am Schluss passt nicht ganz, denn Ex 23,13 ist mitgezählt."
+  },
+  {
+   "stelle": "16:12",
+   "woerter": [
+    13,
+    14
+   ],
+   "teile": [
+    [
+     "ולא יוכל ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "וכסה את עין הארץ",
+     [
+      "Exod 10:5"
+     ]
+    ],
+    [
+     "ובא אל מקדשו",
+     [
+      "Isa 16:12"
+     ]
+    ],
+    [
+     "עוד לשאת",
+     [
+      "Jer 44:22"
+     ]
+    ],
+    [
+     "לדין עם שתקיף",
+     [
+      "Eccl 6:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "17:5",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "יקצור ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וזרעו שבלים יקצור",
+     [
+      "Isa 17:5"
+     ]
+    ],
+    [
+     "זורע עולה יקצור און",
+     [
+      "Prov 22:8"
+     ]
+    ],
+    [
+     "וראה בעבים לא יקצור",
+     [
+      "Eccl 11:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "18:2",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "גמא ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "תבת גמא ותחמרה בחמר",
+     [
+      "Exod 2:3"
+     ]
+    ],
+    [
+     "ובכלי גמא על פני מים לכו",
+     [
+      "Isa 18:2"
+     ]
+    ],
+    [
+     "היגאה גמא בלא בצה",
+     [
+      "Job 8:11"
+     ]
+    ],
+    [
+     "וחד לקנה וגמא",
+     [
+      "Isa 35:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Die drei Stellen ohne „und“ sind Ex 2,3; Jes 18,2 und Hi 8,11; dazu kommt Jes 35,7."
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    6,
+    7
+   ],
+   "teile": [
+    [
+     "אשקוטה ג מליין",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "אשקוטה ואביטה במכוני",
+     [
+      "Isa 18:4"
+     ]
+    ],
+    [
+     "ולמען ירושלם לא אשקוט",
+     [
+      "Isa 62:1"
+     ]
+    ],
+    [
+     "כי עתה עשיתי",
+     [
+      "Job 3:13"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Stichwort ist als עשיתי geschrieben; gemeint ist wohl Hi 3,13 (כי עתה שכבתי ואשקוט)."
+  },
+  {
+   "stelle": "18:4",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "כחם ד וחסירין",
+     [],
+     "Viermal, und defektiv geschrieben."
+    ],
+    [
+     "כחם היום וחבירו",
+     [
+      "Gen 18:1",
+      "2Sam 4:5"
+     ]
+    ],
+    [
+     "כחם השמש",
+     [
+      "1Sam 11:9"
+     ]
+    ],
+    [
+     "כחם צח",
+     [
+      "Isa 18:4"
+     ]
+    ],
+    [
+     "וחד בחם קציר",
+     [
+      "Isa 18:4"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Nebenform בחם steht im selben Vers."
+  }
+ ]
+}

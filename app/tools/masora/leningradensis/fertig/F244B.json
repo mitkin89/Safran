@@ -1,0 +1,784 @@
+{
+ "mp": [
+  {
+   "stelle": "63:16",
+   "woerter": [
+    8
+   ],
+   "note": "לג",
+   "de": "33-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "63:16",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht am Zeilenanfang vor מעולם; gemeint ist wohl die Verbindung mit dem Wort davor."
+  },
+  {
+   "stelle": "63:17",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:18",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "63:18",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 63:18",
+    "Jer 12:10"
+   ],
+   "bemerkung": "Jer 12,10 ist defektiv geschrieben."
+  },
+  {
+   "stelle": "63:19",
+   "woerter": [
+    10
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "1Sam 14:30",
+    "Isa 48:18",
+    "Isa 63:19"
+   ]
+  },
+  {
+   "stelle": "64:1",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:1",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:3",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zwei Stellen (Jes 64,3; Ps 90,2)."
+  },
+  {
+   "stelle": "64:4",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 28:63",
+    "Deut 30:9",
+    "Isa 64:4",
+    "Ps 119:162"
+   ],
+   "bemerkung": "Die Masora magna oben auf der Seite zählt fünf, weil sie das סס in Jes 51,8 mitrechnet."
+  },
+  {
+   "stelle": "64:4",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung."
+  },
+  {
+   "stelle": "64:5",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 13:33",
+    "Isa 64:5"
+   ]
+  },
+  {
+   "stelle": "64:5",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 64:5",
+    "Jer 51:10",
+    "Dan 9:18"
+   ]
+  },
+  {
+   "stelle": "64:5",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 64:5",
+    "Job 30:15"
+   ]
+  },
+  {
+   "stelle": "64:6",
+   "woerter": [
+    2
+   ],
+   "note": "י מל",
+   "de": "Zehnmal plene.",
+   "belege": [
+    "Judg 15:19",
+    "Isa 6:4",
+    "Isa 40:3",
+    "Isa 45:3",
+    "Isa 64:6",
+    "Amos 5:8",
+    "Hab 2:2",
+    "Ps 42:8",
+    "1Chr 9:19",
+    "2Chr 31:14"
+   ],
+   "bemerkung": "Die Zählung schließt die Formen mit Artikel und mit „und“ ein."
+  },
+  {
+   "stelle": "64:6",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:7",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:8",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:9",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 14:24",
+    "Isa 64:9",
+    "Lam 1:8",
+    "2Chr 15:19"
+   ],
+   "bemerkung": "Gezählt wird die Form הָיָתָה."
+  },
+  {
+   "stelle": "64:10",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "64:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:1",
+   "woerter": [
+    2
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "2Chr 13:9",
+    "2Chr 15:3",
+    "Isa 65:1",
+    "Hos 2:25",
+    "Amos 6:13",
+    "Job 26:2",
+    "Job 26:3",
+    "Job 39:16"
+   ],
+   "bemerkung": "2 Chr 15,3 zählt dreifach, dieser Vers doppelt."
+  },
+  {
+   "stelle": "65:1",
+   "woerter": [
+    2
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "65:1",
+   "woerter": [
+    6
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "In der Zeile ist kein Kringel zu sehen; die Zuordnung folgt der Höhe und dem Sinn."
+  },
+  {
+   "stelle": "65:1",
+   "woerter": [
+    13
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 48:8",
+    "Isa 58:12",
+    "Isa 61:3",
+    "Isa 62:2",
+    "Isa 65:1",
+    "Ezek 10:13"
+   ],
+   "bemerkung": "Gezählt wird die passive Form, auch mit „und“."
+  },
+  {
+   "stelle": "65:2",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 65:2",
+    "Zech 2:10",
+    "Ps 143:6"
+   ]
+  },
+  {
+   "stelle": "65:3",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "Isa 9:1",
+    "Isa 65:3",
+    "Jer 13:10"
+   ]
+  },
+  {
+   "stelle": "65:3",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 5:7",
+    "Exod 5:8",
+    "Isa 65:3"
+   ],
+   "bemerkung": "Kein Kringel zu sehen; die Zuordnung folgt der Höhe, und die Zahl geht auf."
+  },
+  {
+   "stelle": "65:4",
+   "woerter": [
+    8
+   ],
+   "note": "ומרק ק",
+   "de": "Zu lesen (Qere): „ומרק“.",
+   "belege": []
+  },
+  {
+   "stelle": "65:5",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:7",
+   "woerter": [
+    1
+   ],
+   "note": "ב בליש",
+   "de": "Zweimal in dieser Form.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Die Form steht fünfmal. Vermutlich gilt die Note dem folgenden Wort ועונת, das mit „und“ nur noch in Neh 9,2 vorkommt."
+  },
+  {
+   "stelle": "65:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל מל בסיפ",
+   "de": "Einmalig plene in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "65:7",
+   "woerter": [
+    17
+   ],
+   "note": "אל ק",
+   "de": "Zu lesen (Qere): „אל“.",
+   "belege": []
+  },
+  {
+   "stelle": "65:8",
+   "woerter": [
+    19,
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Der Kringel steht zwischen den beiden Wörtern."
+  },
+  {
+   "stelle": "65:9",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "65:9",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 3:1",
+    "Isa 65:9"
+   ]
+  },
+  {
+   "stelle": "65:9",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 34:11",
+    "Isa 65:9",
+    "Jer 30:3",
+    "Ps 69:36"
+   ]
+  },
+  {
+   "stelle": "65:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:11",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:11",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "65:11",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 65:11",
+    "Prov 23:30"
+   ]
+  },
+  {
+   "stelle": "65:12",
+   "woerter": [
+    9
+   ],
+   "note": "ד פסוק ולא ולא לא",
+   "de": "Vier Verse mit der Folge „ולא … ולא … לא“.",
+   "belege": [
+    "Deut 17:17",
+    "2Sam 19:25",
+    "Isa 65:12",
+    "Ps 115:7"
+   ],
+   "bemerkung": "Die Note gilt dem ganzen Vers."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "64:3",
+   "woerter": [
+    10
+   ],
+   "bemerkung": "Gezählt wird die Form זוּלָתְךָ.",
+   "teile": [
+    [
+     "זולתך ב וסימנהון",
+     [],
+     "Zweimal; ihre Stichworte:"
+    ],
+    [
+     "ואדעה כי אין זולתך",
+     [
+      "Ruth 4:4"
+     ]
+    ],
+    [
+     "עין לא ראתה אלהים זולתך",
+     [
+      "Isa 64:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "64:4",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "שש ה וסימנהון",
+     [],
+     "Fünfmal; ihre Stichworte:"
+    ],
+    [
+     "והיה כאשר שש",
+     [
+      "Deut 28:63"
+     ]
+    ],
+    [
+     "כאשר שש",
+     [
+      "Deut 30:9"
+     ]
+    ],
+    [
+     "פגעת את שש ועשה",
+     [
+      "Isa 64:4"
+     ]
+    ],
+    [
+     "אנכי",
+     [
+      "Ps 119:162"
+     ]
+    ],
+    [
+     "וחד כת סס",
+     [
+      "Isa 51:8"
+     ],
+     "Und eines ist סס geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "64:7",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Das zweite Stichwort ist verwischt; die Stelle Jes 64,7 ergibt sich, weil sie als einzige übrig bleibt.",
+   "teile": [
+    [
+     "ומעשה י וסימנהון",
+     [],
+     "Zehnmal; ihre Stichworte:"
+    ],
+    [
+     "יביטו",
+     [
+      "Isa 5:12"
+     ]
+    ],
+    [
+     "[…]",
+     [
+      "Isa 64:7"
+     ],
+     "[ … ] Stichwort nicht sicher lesbar.",
+     "partial"
+    ],
+    [
+     "ברכו",
+     [
+      "Isa 19:25"
+     ]
+    ],
+    [
+     "יבלו",
+     [
+      "Isa 65:22"
+     ]
+    ],
+    [
+     "האופנים",
+     [
+      "1Kgs 7:33"
+     ]
+    ],
+    [
+     "מעמדם",
+     [
+      "1Chr 23:28"
+     ]
+    ],
+    [
+     "מספרים",
+     [
+      "Ps 19:2"
+     ]
+    ],
+    [
+     "נעם ב בו",
+     [
+      "Ps 90:17"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "יסדת",
+     [
+      "Ps 102:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "65:1",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "ללא יא וסימנהון",
+     [],
+     "Elfmal; ihre Stichworte:"
+    ],
+    [
+     "נדרשתי ב בו",
+     [
+      "Isa 65:1"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "ואמרתי",
+     [
+      "Hos 2:25"
+     ]
+    ],
+    [
+     "השמחים",
+     [
+      "Amos 6:13"
+     ]
+    ],
+    [
+     "מה עזרת",
+     [
+      "Job 26:2"
+     ]
+    ],
+    [
+     "מה יעצת",
+     [
+      "Job 26:3"
+     ]
+    ],
+    [
+     "הקשיח",
+     [
+      "Job 39:16"
+     ]
+    ],
+    [
+     "והיה",
+     [
+      "2Chr 13:9"
+     ]
+    ],
+    [
+     "וימים ג בו",
+     [
+      "2Chr 15:3"
+     ],
+     "Dreimal in diesem Vers."
+    ]
+   ]
+  },
+  {
+   "stelle": "65:9",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "In Jer 30,3 heißt es im Bibeltext והשבתים.",
+   "teile": [
+    [
+     "וירשוה ד וסימנהון",
+     [],
+     "Viermal; ihre Stichworte:"
+    ],
+    [
+     "קאת וקפוד",
+     [
+      "Isa 34:11"
+     ]
+    ],
+    [
+     "בחירי ועבדי ישכנו",
+     [
+      "Isa 65:9"
+     ]
+    ],
+    [
+     "והביאותים",
+     [
+      "Jer 30:3"
+     ]
+    ],
+    [
+     "וישבו שם",
+     [
+      "Ps 69:36"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "65:12",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "ובאשר ד וסימנהון",
+     [],
+     "Viermal; ihre Stichworte:"
+    ],
+    [
+     "אבחר",
+     [
+      "Isa 66:4"
+     ]
+    ],
+    [
+     "ותעשו הרע",
+     [
+      "Isa 65:12"
+     ]
+    ],
+    [
+     "ואפרחיו",
+     [
+      "Job 39:30"
+     ]
+    ],
+    [
+     "תליני",
+     [
+      "Ruth 1:16"
+     ]
+    ]
+   ]
+  }
+ ]
+}
