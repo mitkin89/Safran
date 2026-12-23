@@ -7,7 +7,7 @@ document.documentElement.classList.add('web'); window.__safranMB = __MB__;
 { const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1, viewport-fit=cover'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
 // ---------- Verbindung zum Kern ----------
 if (top0 === window) {
-  const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => { console.error('Kern:', e.message, e.filename, e.lineno); window.__laden?.stufe('fehler'); }; w.onmessage = e => { if (e.data && e.data.stufe) window.__laden?.stufe(e.data.stufe); };
+  const w = new Worker('j/core-' + V + '.js'); let n = 0; w.onerror = e => { console.error('Kern:', e.message, e.filename, e.lineno); window.__laden?.fehlt ? window.__laden.fehlt('j/core-' + V + '.js') : window.__laden?.stufe('fehler'); }; w.onmessage = e => { if (e.data && e.data.stufe) window.__laden?.stufe(e.data.stufe); };
   w.postMessage({ base: new URL('.', location.href).href }); window.__safranKern = () => { const c = new MessageChannel(); w.postMessage({ port: c.port2, frame: ++n }, [c.port2]); return c.port1; };
 }
 const port = top0.__safranKern(), wait = new Map(), on = new Map(); let seq = 0;
@@ -41,7 +41,7 @@ const ASK = {
 };
 // ---------- Datenskripte: gepackt laden und entpacken ----------
 const src = Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'src'), made = new Map();
-const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).blob(); }).then(b => URL.createObjectURL(new Blob([b], { type: 'text/javascript' }))).catch(e => { made.delete(id); throw e; })); return made.get(id); };
+const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(r => r.ok ? r : fetch(`s/${id}.gz`, { cache: 'reload' })).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).blob(); }).then(b => URL.createObjectURL(new Blob([b], { type: 'text/javascript' }))).catch(e => { made.delete(id); throw e; })); return made.get(id); };
 Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { const id = JS[String(v).replace(/^\.\//, '').replace(/\?.*$/, '')]; if (!id) return src.set.call(this, v); this.dataset.src = v; unpack(id).then(u => src.set.call(this, u), () => this.dispatchEvent(new Event('error'))); } });
 // ---------- Tasten, die am Rechner das Menü auslöst ----------
 addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });

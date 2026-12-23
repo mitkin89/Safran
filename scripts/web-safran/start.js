@@ -8,7 +8,11 @@ let lang = 'de'; try { lang = localStorage.getItem('uiLang') || (/^de/i.test(nav
 const done = () => { let n = 0; for (const k in ready) n += GR[k] || 0; return n / sum; }, box = () => document.getElementById('webLaden');
 const mark = k => { if (GR[k] && !ready[k]) { ready[k] = 1; last = performance.now(); } };
 document.addEventListener('load', e => { const s = e.target; if (s.tagName === 'SCRIPT') mark(s.getAttribute('src')); }, true);
-window.__laden = { stufe(s) { if (s === 'fehler') return fail(); mark(s); } };
+// Skript nicht angekommen (z. B. während eine neue Fassung verteilt wird): am Zwischenspeicher vorbei neu holen und einmal neu laden
+const lost = new Set(); let healing = 0;
+const heal = u => { lost.add(new URL(u, location.href).href); clearTimeout(healing); healing = setTimeout(async () => { let n = 0; try { n = +sessionStorage.getItem('neuGeholt') || 0; } catch { n = 9; } if (n > 2) return fail(); try { sessionStorage.setItem('neuGeholt', n + 1); } catch { /* ohne Speicher */ } await new Promise(f => setTimeout(f, 1500 * (n + 1))); await Promise.all([...lost].map(x => fetch(x, { cache: 'reload' }).catch(() => {}))); location.reload(); }, 600); };
+addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'SCRIPT' && /\/j\//.test(t.src) || t && t.tagName === 'LINK' && t.rel === 'stylesheet') heal(t.src || t.href); }, true);
+window.__laden = { fehlt: heal, stufe(s) { if (s === 'fehler') return fail(); mark(s); } };
 function fail() { const b = box(); if (!b || over) return; over = true; b.querySelector('.wlText').textContent = T[3]; b.querySelector('.wlZeit').innerHTML = ''; const n = document.createElement('button'); n.type = 'button'; n.textContent = T[4]; n.onclick = () => location.reload(); b.querySelector('.wlZeit').append(n); }
 function tick() {
   if (over) return; const b = box(), now = performance.now();

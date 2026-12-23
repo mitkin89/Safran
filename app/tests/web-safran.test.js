@@ -4,7 +4,7 @@ const ROOT = path.join(__dirname, '..', '..'), OUT = fs.mkdtempSync(path.join(os
 let TAB, call; const data = s => zlib.gunzipSync(fs.readFileSync(path.join(OUT, 's', s[0] + '.gz')));
 test.before(async () => {
   execFileSync(process.execPath, [path.join(ROOT, 'scripts/build-web-safran.cjs'), OUT], { stdio: 'ignore' });
-  const core = fs.readFileSync(path.join(OUT, 'j', fs.readdirSync(path.join(OUT, 'j')).find(f => f.startsWith('core-'))), 'utf8'), id = /fetch\(BASE \+ 's\/(\w+)\.gz'\)/.exec(core)[1]; TAB = JSON.parse(data([id]));
+  const core = fs.readFileSync(path.join(OUT, 'j', fs.readdirSync(path.join(OUT, 'j')).find(f => f.startsWith('core-'))), 'utf8'), id = /BASE \+ 's\/(\w+)\.gz'/.exec(core)[1]; TAB = JSON.parse(data([id]));
   // Web Worker nachgestellt: Dateien vom „Server“ aus dem Ausgabeordner, ohne Datenbank
   const file = u => fs.readFileSync(path.join(OUT, decodeURIComponent(u.replace('http://x/', ''))));
   const w = { console, setTimeout, clearTimeout, setInterval, clearInterval, queueMicrotask, performance, URL, TextDecoder, TextEncoder, Response, DecompressionStream, AbortController, structuredClone, crypto: globalThis.crypto, navigator: { platform: 'Linux', language: 'de', userAgent: 'x' }, location: { href: 'http://x/j/core.js' }, postMessage() {},

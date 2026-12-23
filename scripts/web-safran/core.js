@@ -22,17 +22,18 @@ const text = (buf, o) => { const enc = typeof o === 'string' ? o : o && o.encodi
 const packs = new Map(); // mehrere kleine Dateien in einer (Themen)
 const inflight = new Map(); // zwei gleichzeitige Anfragen nach derselben Datei: nur einmal holen
 function load(s) { if (typeof s[3] === 'string') return fetchData(s); if (!inflight.has(s[0])) { const r = fetchData(s); inflight.set(s[0], r); r.catch(() => {}).finally(() => inflight.delete(s[0])); } return inflight.get(s[0]); }
+// Während Cloudflare eine neue Fassung verteilt, kann eine Datei kurz fehlen; der Browser merkte sich dieses „fehlt“ sonst wie die Datei selbst ein Jahr lang
 async function fetchData([id, , kind, key]) {
   if (typeof key === 'string') { if (!packs.has(id)) { if (packs.size > 40) packs.delete(packs.keys().next().value); packs.set(id, load([id, 0, 1]).then(b => JSON.parse(new TextDecoder().decode(b)))); } return new TextEncoder().encode(JSON.stringify((await packs.get(id))[key])); }
   for (let i = 0; ; i++) {
-    try { const r = await fetch(url(id)); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await (kind === 2 ? r : new Response(r.body.pipeThrough(new DecompressionStream('gzip')))).arrayBuffer()); }
-    catch (e) { if (i > 1) throw fail('EIO', id + ' ' + e.message); await new Promise(f => setTimeout(f, 400 * (i + 1))); }
+    try { const r = await fetch(url(id), i ? { cache: 'reload' } : {}); if (!r.ok) throw new Error('HTTP ' + r.status); return new Uint8Array(await (kind === 2 ? r : new Response(r.body.pipeThrough(new DecompressionStream('gzip')))).arrayBuffer()); }
+    catch (e) { if (i > 2) throw fail('EIO', id + ' ' + e.message); await new Promise(f => setTimeout(f, [400, 1500, 4000][i])); }
   }
 }
 const syncCache = new Map();
 function loadSync([id, , kind]) {
   if (syncCache.has(id)) return syncCache.get(id);
-  const x = new XMLHttpRequest(); x.open('GET', url(id), false); x.responseType = 'arraybuffer'; x.send(); if (x.status !== 200) throw fail('EIO', id);
+  const get = fresh => { const x = new XMLHttpRequest(); x.open('GET', url(id), false); x.responseType = 'arraybuffer'; if (fresh) x.setRequestHeader('Cache-Control', 'no-cache'); x.send(); return x; }; let x = get(); if (x.status !== 200) x = get(true); if (x.status !== 200) throw fail('EIO', id);
   let b = new Uint8Array(x.response); if (kind !== 2) b = VENDOR.gunzipSync(b); if (b.length < 3e6) syncCache.set(id, b); return b;
 }
 // Datenbank des Browsers; ohne Datenbank (z. B. privates Fenster) bleibt alles bis zum Schließen im Speicher
@@ -199,7 +200,7 @@ function webDicts(D, norm) {
 // ---------- Start ----------
 const stage = s => { if (!wt.workerData && self.postMessage) self.postMessage({ stufe: s }); }; // für den Ladebalken
 async function boot(base) {
-  BASE = base; stage('kern'); const t = await fetch(BASE + '__TAB__'); if (!t.ok) throw new Error('HTTP ' + t.status); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text()); stage('verzeichnis');
+  BASE = base; stage('kern'); const tabUrl = BASE + '__TAB__'; let t = await fetch(tabUrl); if (!t.ok) t = await fetch(tabUrl, { cache: 'reload' }); if (!t.ok) throw new Error('HTTP ' + t.status); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text()); stage('verzeichnis');
   db = await openDb(); for (const [p, s] of Object.entries(TAB.lib)) if (typeof s === 'string') TAB.lib[p] = { inline: s };
   if (db) for (const p of await user.keys('/data/')) if (/^\/data\/[^/]+$/.test(p)) mem.set(p, await user.get(p));
   try { for (const p of JSON.parse(new TextDecoder().decode(mem.get('/data/.entfernt').d))) gone.add(p); } catch { /* nichts entfernt */ }
