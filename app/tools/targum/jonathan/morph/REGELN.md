@@ -50,7 +50,7 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 
 ## Auftrag für Leser ab Josua
 1. REGELN.md ganz lesen, dann als Muster etwa 150 Zeilen aus `lesung/Haggai.1-2.txt`.
-2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj6/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den schon fertigen Büchern, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
+2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj7/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den schon fertigen Büchern, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
 3. Eine Datei je zugeteiltem Abschnitt: `lesung/<Buch>.<von>-<bis>.txt`; kapitelweise schreiben, damit bei Abbruch nichts verloren geht.
 4. Vor einem neuen Lexem `lex.py` (auch andere Schreibung, Wurzel, `en:`) und `python3 abgleich.py neu | grep …`: schon angesetzte neue Lexeme genau gleich übernehmen (Lexem/Wurzel/Bedeutung).
 5. Eigennamen: steht der Name im Lexikon, die Nummer nehmen und bei Bedarf `% DE Nummer=Name`; sonst `=Name//Deutsche Form` mit `nmpr`. Mehrteilige Ortsnamen (בית חורון, קרית יערים): jedes Wort mit demselben Namenslexem `=בית_חורון//Bet_Choron`; steht der Name im Lexikon (קרית ארבע 52f), die Nummer. Übersetzt der Targum den Namen (מישר, רמתא als „Ebene, Höhe“), dann das gewöhnliche Wort. Stammesbezeichnung ראובן, גד usw. `nmpr`; „Kanaaniter, Chittiter“ mit Artikel-Endung `subs`.
@@ -101,3 +101,12 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - כלב in „wie das Herz einer Frau“ ist כ + לב, nicht „Hund“.
 - Gleich geschrieben, aber verschieden: עכובי „Distel“ und „Spinne“; חלם „Chalam“ (Ort) und „Chelem“ (Person); כרדיט „Grützkuchen“ und כרדוט „Leibrock“.
 - Zweite Lesung als Probe ohne Kenntnis der ersten: Jeremia 9, 15, 22 und 48, zusammen 1.987 Wörter; Lexem 97,8 %, Form 97,4 %, alles zusammen 96,1 % gleich. Von den 78 Abweichungen führten zwei zu einer Berichtigung, der Rest sind Ansatzfragen.
+
+## Festlegungen aus Ezechiel
+- „Menschensohn“ בר אדם: 85 + 91 `nmpr`. Kebar `=כבר//Kebar`, nicht „schon“. Rad 98d, Flügel efc maskulin, „Lebewesen“ 2d feminin.
+- מברא „außerhalb“ in allen Büchern ein Wort: b54 `advb`. אשתטח „sich niederwerfen“ `Gt`. „niedrig werden“ mit מא- 1008, מכך 963.
+- Tempelbau: תוא „Zelle, Gemach“, אילא „Pfeiler“ 11f7, כותרה „Kapitell“, ספא „Schwelle“ 93d, כיבש „Raum, Grundfläche“ (nicht כביש „Weg“), בצורה „abgesonderter Platz“ (nicht „Dürre“).
+- Männliche Endungen, wo Frauen angeredet sind (13,17–23): `2fp`/`3fp` mit `!`.
+- שלח רוגזי „ich sende meinen Zorn“ ist Partizip, auch bei Vokalen wie Perfekt.
+- Gleich geschrieben, aber verschieden: גלב „Bartscherer“ und „Schuppe“, פתכומר „Hülle“ und „Götzenbild“, קלע „Schleuder“ und „Segel“, נבט „Nabatäa“ und Nebat, סין „Sin“ und „Schlamm“, און „On“ und „Awen“, תמוז (Gottheit) und der Monat.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Ezechiel 7, 27, 33 und 40, zusammen 2.152 Wörter; Lexem 97,1 %, Form 98,2 %, alles zusammen 95,9 % gleich. Von den 88 Abweichungen betreffen 31 nur den Ansatz zweier Bauwörter in Kapitel 40; vier Wörter wurden berichtigt.

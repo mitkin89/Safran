@@ -1,0 +1,45 @@
+mp	1	4:2	8,9	מלך בחצור	ב		Ri 4,2	unsicher	Kringel vor dem Zeilenanfang (zwischen מלך und בחצור); בחצור so nur hier, zweite Stelle nicht ermittelt
+mp	1	4:3	1	ויצעקו	ז		Ex 5,15; Ex 14,10; Jos 24,7; Ri 4,3; 2 Chr 13,14; Ps 107,6; Ps 107,28	sicher	Zählung nur Qal
+mp	1	4:3	17	בחזקה	ד		Ri 4,3; Ri 8,1; 1 Sam 2,16; Jon 3,8	sicher	
+mp	1	4:4	1	ודבורה	ל			sicher	
+mp	1	4:4	5	לפידות	ל			sicher	Rand zwischen Sp. 1/2: ל ל ב
+mp	1	4:4	7	שפטה	ל			sicher	
+mp	1	4:5	4	תמר	ל			sicher	Rand zwischen Sp. 1/2, daneben Qere zu 4,11
+mp	1	4:5	17	למשפט	ה		Num 35,12; Dtn 17,8; Jos 20,6; Ri 4,5; 2 Sam 15,2; 2 Sam 15,6	unsicher	ה deutlich, aber לַמִּשְׁפָּט so vokalisiert 15mal; Zählweise unklar, Belege nur Tora und Vordere Propheten
+mp	1	4:6	11,12,13,14	צוה יהוה אלהי ישראל	ג		Jos 10,40; Ri 4,6; 1 Chr 24,19	sicher	zwei Kringel (vor צוה und vor אלהי); vgl. Masora magna
+mp	1	4:6	16	ומשכת	ל			sicher	
+mp	1	4:6	27	זבלון	ט כת כן וכל כתיב דכות ב מ א	neunmal so geschrieben, und alle Ketuvim ebenso außer einmal	Gen 30,20; Jos 19,27; Jos 19,34; Ri 4,6; Ri 5,18; Ri 6,35; Jes 8,23	unsicher	Lesung sicher; in Tora und Propheten außerhalb von ומזבולן nur 7 Belege für die Schreibung זבלון
+mp	1	4:7	15	ונתתיהו	ב		Ri 4,7; Ez 16,19	sicher	
+mp	1	4:8	8,9	ואם לא	ח באמצ פסוק	achtmal mitten im Vers		unsicher	ח eindeutig; im ganzen Tanach steht ואם לא öfter mitten im Vers (17mal)
+mp	1	4:9	9	תפארתך	ל			sicher	
+mp	2	4:9	14	הולך	ב מל בסיפ		Ri 4,9; Ri 14,3	sicher	vgl. Masora magna
+mp	2	4:9	27	קדשה	ב		Ri 4,9; Ri 4,10	sicher	
+mp	2	4:10	1	ויזעק	ד		Ri 4,10; Ri 4,13; Sach 6,8; Jon 3,7	sicher	
+mp	2	4:10	7	קדשה	ב		Ri 4,9; Ri 4,10	sicher	
+mp	2	4:10	8,9	ויעל ברגליו	ל			sicher	
+mp	2	4:10	10,11	עשרת אלפי	ל			sicher	
+mp	2	4:11	3	נפרד	ב		Ri 4,11; Spr 18,1	sicher	
+mp	2	4:11	4	מקין	ל			sicher	
+mp	2	4:11	13	בצענים	בצעננים קרי			sicher	Qere; kein Kringel erkennbar
+mp	2	4:13	1	ויזעק	ד		Ri 4,10; Ri 4,13; Sach 6,8; Jon 3,7	sicher	
+mp	2	4:13	10,11,12	ואת כל העם	ג		Ri 4,13; 1 Sam 15,8; Jer 41,10	sicher	
+mp	2	4:14	2	דברה	ג חס		Gen 35,8; Ri 4,14; Ri 5,15	sicher	
+mp	2	4:15	1	ויהם	ב		Ex 14,24; Ri 4,15	sicher	
+mp	2	4:15	8,9,10	ואת כל המחנה	ב		Ri 4,15; Ri 7,14	sicher	
+mp	2	4:16	1	וברק	ג		Ri 4,16; Ri 5,1; Ijob 20,25	sicher	
+mp	3	4:16	18,19	עד אחד	ב סופ פסוק		Ex 14,28; Ri 4,16	sicher	
+mp	3	4:18	7	סורה	ב בטע	zweimal mit diesem Akzent (Mil‘el/Milra‘)	Ri 4,18; Rut 4,1	unsicher	Zuordnung zum ersten סורה (Kringel); welche zweite Stelle gemeint ist, unklar; vgl. Masora magna
+mp	3	4:18	17	בשמיכה	ל וכת ש	einmal, und mit ש geschrieben		sicher	
+mp	3	4:19	8	צמאתי	ל			sicher	
+mp	3	4:20	15	ואמרת	ג		Ri 4,20; 1 Kön 1,13; Jes 49,21	sicher	
+mp	3	4:21	14	בלאט	ד		Ri 4,21; 1 Sam 18,22; 1 Sam 24,5; Rut 3,7	sicher	vgl. Masora magna
+mp	3	4:21	19	ותצנח	ג		Jos 15,18; Ri 1,14; Ri 4,21	sicher	
+mp	3	4:21	22	נרדם	ה		Ri 4,21; Ps 76,7; Spr 10,5; Dan 10,9; Jon 1,6	sicher	
+mp	3	4:22	1	והנה	ב ראש פסוק		Ri 4,22; Ri 19,16	sicher	nach der Masora magna in diesem Buch
+mm	oben	4:6	11,12,13,14	צוה יהוה אלהי ישראל	צוה יהוה אלהי ישראל ג וסימנהון ויכה יהוש ותשלח ותקרא לברק ותקרא אלה פקדתם לעב		ויכה יהוש = Jos 10,40 | ותשלח ותקרא לברק ותקרא = Ri 4,6 | אלה פקדתם לעב = 1 Chr 24,19	sicher	ותקרא nach לברק wiederholt (Schreiberversehen); am Ende לעב gekürzt für לעבדתם
+mm	oben	4:9	2	הלך	הלך ד חס ותאמר הלך אלך ועותה הלך הלכה במסלה אחת הלכו הלוך וילך ויעש כן הלוך ערום ויחף וכל ירמיה דכות ב מ ו וקנית לך אזור וקנית בקבק הלך להרגיעו אל בית הרכבים לעבד מלך הכושי הלוך ובכה	viermal defektiv, und ganz Jeremia ebenso außer sechsmal	ותאמר הלך אלך = Ri 4,9 | ועותה הלך הלכה = Gen 31,30 | במסלה אחת הלכו הלוך = 1 Sam 6,12 | ויעש כן הלוך ערום ויחף = Jes 20,2 | וקנית לך אזור = Jer 13,1 | וקנית בקבק = Jer 19,1 | הלך להרגיעו = Jer 31,2 | אל בית הרכבים = Jer 35,2 | לעבד מלך הכושי = Jer 39,16 | הלוך ובכה = Jer 50,4	sicher	in den Stichworten selbst teils plene geschrieben; וילך nach הלוך paßt nicht zu 1 Sam 6,12 (הלך וגעו); Jer 28,13 (plene) fehlt in der Liste
+mm	oben	4:9	14	הולך	הולך ב מל בסיפ על הדרך אשר לקחת		על הדרך אשר = Ri 4,9 | לקחת = Ri 14,3	sicher	
+mm	unten	4:18	17	בשמיכה	בשמיכה י כת ש וקרין ס וסימנהון בשמיכה ושפח משוכתו בשורי השירו שתם וכמשמרות שחיף שכו בשכות	zehn mit ש geschrieben und wie ס gelesen	בשמיכה = Ri 4,18 | ושפח = Jes 3,17 | משוכתו = Jes 5,5 | בשורי = Hos 9,12 | השירו = Hos 8,4 | שתם = Klgl 3,8 | וכמשמרות = Koh 12,11 | שחיף = Ez 41,16 | שכו = Klgl 2,6 | בשכות = Ijob 40,31	sicher	השירו scheint mit ס/ש überschrieben, שתם plene (שותם); Buchstaben י/ו dort undeutlich
+mm	unten	4:18	7	סורה	סורה ג מלרע וסימנהון יעל ב בו גולה	dreimal auf der letzten Silbe betont	יעל ב בו = Ri 4,18; Ri 4,18 | גולה = Jes 49,21	sicher	ב בו = zweimal in diesem Vers
+mm	unten	4:22	1	והנה	והנה ב ראש פסוק בסיפר ברק רדף את סיסרא איש זקן		ברק רדף את סיסרא = Ri 4,22 | איש זקן = Ri 19,16	sicher	
+mm	unten	4:21	14	בלאט	בלאט ד חד מל וג חס ותבוא אליו בלאט ויצו שאול את ויכר את כנף המעיל אשר ותבא בלט ותגל	viermal, einmal plene und dreimal defektiv	ותבוא אליו בלאט = Ri 4,21 | ויצו שאול את = 1 Sam 18,22 | ויכר את כנף המעיל אשר = 1 Sam 24,5 | ותבא בלט ותגל = Rut 3,7	sicher	ויכר für ויכרת

@@ -93,10 +93,10 @@
 7 דִ=3a:rela+מְסַגֵף=42a:verb.D.ptca.ms.a
 8 אֱנָשָׁא=d:subs.ms.e
 9 נַפְשֵׁהּ=7b:subs.fs.s~3ms
-10 כָּפֵיף==כפף/כפף/beugen:verb.G.ptca.ms.a
+10 כָּפֵיף==כפף/כפף/beugen,_krümmen:verb.G.ptca.ms.a
 11 רֵישֵׁה=59:subs.ms.s~3ms
 12 כְ=145:prep+אַגְמוֹן==אגמון/אגם/Binse:subs.ms.a
-13 כָּפֵיף==כפף/כפף/beugen:verb.G.ptcp.ms.a  ? „wie eine gebeugte Binse“; auch als wiederholtes „beugt er“ lesbar
+13 כָּפֵיף==כפף/כפף/beugen,_krümmen:verb.G.ptcp.ms.a  ? „wie eine gebeugte Binse“; auch als wiederholtes „beugt er“ lesbar
 14 וְ=7:conj+עַל=13:prep
 15 סַקָא=731:subs.ms.e
 16 וְ=7:conj+קִיטְמָא=496:subs.ms.e
@@ -875,7 +875,7 @@
 # 60:14
 1 וִ=7:conj+יהָכוּן=f2:verb.G.impf.3mp
 2 לְגַוִיךְ=7ae:prep~2fs
-3 כְּפִיפִין==כפף/כפף/beugen:verb.G.ptcp.mp.a
+3 כְּפִיפִין==כפף/כפף/beugen,_krümmen:verb.G.ptcp.mp.a
 4 בְּנֵי=85:subs.mp.c
 5 מְשַׁעְבְּדַיִךְ=2d8:verb.Sh.ptca.mp.s~2fs
 6 וְ=7:conj+יִשְׁטַתְּחוּן=d22:verb.Dt.impf.3mp
