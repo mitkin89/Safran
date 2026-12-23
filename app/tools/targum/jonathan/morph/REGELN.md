@@ -110,3 +110,7 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - שלח רוגזי „ich sende meinen Zorn“ ist Partizip, auch bei Vokalen wie Perfekt.
 - Gleich geschrieben, aber verschieden: גלב „Bartscherer“ und „Schuppe“, פתכומר „Hülle“ und „Götzenbild“, קלע „Schleuder“ und „Segel“, נבט „Nabatäa“ und Nebat, סין „Sin“ und „Schlamm“, און „On“ und „Awen“, תמוז (Gottheit) und der Monat.
 - Zweite Lesung als Probe ohne Kenntnis der ersten: Ezechiel 7, 27, 33 und 40, zusammen 2.152 Wörter; Lexem 97,1 %, Form 98,2 %, alles zusammen 95,9 % gleich. Von den 88 Abweichungen betreffen 31 nur den Ansatz zweier Bauwörter in Kapitel 40; vier Wörter wurden berichtigt.
+
+## Englische Fassung
+- `englisch.txt`: Lexem oder Nummer ⇥ englische Bedeutung, für alle neuen Lexeme und für Nummern, deren Angabe in `targum-lex.js` fehlt, abgeschnitten oder unpassend ist; sonst gilt `targum-lex.js`. `anmerkungen.en.txt`: deutsche Anmerkung ⇥ englische. Namen in der Form der JPS-Übersetzung.
+- Wer ein Lexem oder eine Anmerkung ändert oder neu ansetzt, ergänzt beide Dateien; der Test meldet Lücken. In Anmerkungen keine internen Lexemnummern.

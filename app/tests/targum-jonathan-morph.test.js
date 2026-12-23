@@ -12,9 +12,10 @@ for (const f of books) test(f, () => {
   text.forEach((ch, c) => { assert.strictEqual(D.V[c].length, ch.length); ch.forEach((v, i) => {
     const words = v.replace(/<[^>]+>/g, '').split(/\s+/).filter(w => /[א-ת]/.test(w)).map(w => w.replace(/[:.,׃;]+$/, '')), parts = D.V[c][i].split(' ').map(w => w.split('+').map(p => p.split('/').map(Number)));
     assert.deepStrictEqual(parts.map(p => p.reduce((a, x) => a + x[0], 0)), words.map(w => w.length), `${title} ${c + 1}:${i + 1}`); n += words.length;
-    parts.flat().forEach(([, l, t]) => { assert(D.L[l]?.[0] && D.L[l][2], 'Lexem ' + l); assert(D.T[t]); if (D.L[l][3]) assert(window.TARGUM_LEX[D.L[l][3]]); });
+    parts.flat().forEach(([, l, t]) => { assert(D.L[l]?.[0] && D.L[l][2], 'Lexem ' + l); assert(D.L[l][4] || window.TARGUM_LEX[D.L[l][3]]?.[2], 'englisch: ' + D.L[l][0]); assert(D.T[t]); if (D.L[l][3]) assert(window.TARGUM_LEX[D.L[l][3]]); });
   }); });
   Object.keys(D.N).forEach(k => { const [c, v, w] = k.split(/[:.]/); assert(D.V[c - 1][v - 1].split(' ')[w - 1], k); });
+  assert.deepStrictEqual(Object.keys(D.E), Object.keys(D.N)); Object.entries(D.E).forEach(([k, e]) => { assert.strictEqual(e[0], D.N[k][0], k); assert(!/[„‚]|\b(?:Vokale|gemeint|verschrieben|nicht|oder|und|für|wie|nach)\b/.test(e), `${title} ${k}: ${e}`); });
   total += n;
   assert(fs.readFileSync(path.join(root, 'library-word-popup.js'), 'utf8').includes(`'${title}'`), title + ' in TJ_BOOKS');
 });
