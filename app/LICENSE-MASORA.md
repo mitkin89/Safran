@@ -28,3 +28,10 @@ BIMA link to consult the facsimile and its owning institution's terms.
 
 Each source response has a SHA-256 recorded in
 `tools/masora/import-report.json`. Retrieval date: 24 November 2026.
+
+## Codex Leningradensis (`masora-own.js`)
+
+These notes do not come from Corpus Masoreticum. They are Safran's own AI-assisted
+reading from photographs of the manuscript, not yet reviewed by a specialist; see
+`tools/masora/leningradensis/README.md`. No photograph is included, only a link to
+the image on the Heidelberg server.

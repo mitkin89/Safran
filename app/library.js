@@ -3611,7 +3611,10 @@
       const words=cell?[...cell.querySelectorAll('.w[data-l]')]:[],tokens=words.flatMap(word=>D.matchTokens(word.textContent).map(text=>({text,word}))),needle=D.matchTokens(location.phrase),selected=new Set();
       if(row){await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));if(request!==masoraWordRequest)return false;row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}
       if(!needle.length)return !!row;
-      for(let i=0;i<=tokens.length-needle.length;i++)if(needle.every((w,j)=>tokens[i+j].text===w))for(let j=0;j<needle.length;j++)selected.add(tokens[i+j].word);
+      const at=[];for(let i=0;i<=tokens.length-needle.length;i++)if(needle.every((w,j)=>tokens[i+j].text===w))at.push(i);
+      // Eigene Lesungen kennen das gemeinte Wort; steht es mehrfach im Vers, wird nur dieses markiert.
+      const starts=location.method==='manuscript-reading'&&at.includes(location.wordIndex)?[location.wordIndex]:at;
+      for(const i of starts)for(let j=0;j<needle.length;j++)selected.add(tokens[i+j].word);
       if(!selected.size)return false;
       for(const word of selected)word.classList.add('tc-mt-selected');
       return true;
