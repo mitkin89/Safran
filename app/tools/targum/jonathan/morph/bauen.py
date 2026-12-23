@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """lesung/<Buch>.txt → app/targum-jonathan-morph/<Buch>.js. Je Vers Wörter durch Leerzeichen, Teile durch „+“: Länge/Lexem/Bestimmung (Stellen in L und T); N = Anmerkungen zu Zweifeln."""
 from gemein import *; F = str.maketrans('כמנפצ', 'ךםןףץ'); R = str.maketrans('ךםןףץ', 'כמנפצ'); os.makedirs(f'{A}/targum-jonathan-morph', exist_ok=True)
-raw = open(f'{D}/bedeutungen.txt', encoding='utf8').read().split('\n', 1)[1]; DE = {m[1]: m[2].strip() for m in re.finditer(r'(?:^|; )([0-9a-z]+)=(.*?)(?=; [0-9a-z]+=|\s*$)', raw, re.S)}
+X = B.collections.OrderedDict()
+for n, f in fertig(): X.setdefault(n, []).append(f)
+DE = deutsch([f for fs in X.values() for f in fs])
 end = lambda s: s[:-1] + s[-1].translate(F) if len(s) > 1 else s
-for f in sorted(glob.glob(f'{D}/lesung/*.txt')):
-    b = os.path.basename(f)[:-4]
-    if '.' in b or b.startswith('Onkelos'): continue
-    t = b.replace('_', ' '); W = woerter(t); o, fehler = lesen(f, W); L, T, N, V = [], [], {}, []; assert not fehler, fehler
+for b, dateien in X.items():
+    t = b.replace('_', ' '); W = woerter(t); L, T, N, V, o = [], [], {}, [], {}
+    for f in dateien: teil, fehler = lesen(f, W); assert not fehler, (f, fehler); assert not set(o) & set(teil), f; o.update(teil)
+    if any((c, v, n) not in o for c, ch in enumerate(W, 1) for v, ws in enumerate(ch, 1) for n in range(1, len(ws) + 1)): print(t, 'unvollständig, ausgelassen'); continue
     def nr(l, x):
         if x not in l: l.append(x)
         return l.index(x)

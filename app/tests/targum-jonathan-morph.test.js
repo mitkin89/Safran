@@ -4,6 +4,7 @@ const test = require('node:test'), assert = require('node:assert'), fs = require
 global.window = global.window || {}; const load = f => (0, eval)(fs.readFileSync(path.join(root, f), 'utf8'));
 load('targum-lex.js');
 const books = fs.readdirSync(path.join(root, 'targum-jonathan-morph')).filter(f => f.endsWith('.js'));
+let total = 0;
 for (const f of books) test(f, () => {
   load('targum-jonathan-morph/' + f); const title = f.slice(0, -3).replace(/_/g, ' '), D = window.TARGUM_JONATHAN_MORPH[title], dir = path.join(root, 'bundled/own', title, 'other');
   const text = JSON.parse(fs.readFileSync(path.join(dir, fs.readdirSync(dir).find(x => x.startsWith('Targum Jonathan'))), 'utf8')).text;
@@ -14,6 +15,7 @@ for (const f of books) test(f, () => {
     parts.flat().forEach(([, l, t]) => { assert(D.L[l]?.[0] && D.L[l][2], 'Lexem ' + l); assert(D.T[t]); if (D.L[l][3]) assert(window.TARGUM_LEX[D.L[l][3]]); });
   }); });
   Object.keys(D.N).forEach(k => { const [c, v, w] = k.split(/[:.]/); assert(D.V[c - 1][v - 1].split(' ')[w - 1], k); });
-  if (title === 'Jonah') assert.strictEqual(n, 745);
+  total += n;
   assert(fs.readFileSync(path.join(root, 'library-word-popup.js'), 'utf8').includes(`'${title}'`), title + ' in TJ_BOOKS');
 });
+test('die Zwölf Propheten vollständig', () => { assert.strictEqual(books.length, 12); assert.strictEqual(total, 17729); });

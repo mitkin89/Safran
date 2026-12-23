@@ -217,4 +217,3 @@ Bei der Durchsicht notiert, aus dem Zusammenhang erschlossen und nicht an einer 
 - Zechariah 14:3: "אנחותיה" (Wort 8) wohl Druckfehler für אגחותיה
 - Malachi 1:4: am Ende fehlt דיי nach לוט (hebr. זעם יהוה ohne Gegenstück)
 - Malachi 2:5: lückenhaft; nach "אוריתי שלים" fehlt wohl ודחיל מן קדמי ומן קדם (hebr. וייראני ומפני ohne Gegenstück)
-- Malachi 2:13: "בכן" (Wort 12) wohl Druckfehler für בכין (hebr. בכי)

@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Einmal nach dem Lesen: gleiche Lexeme gleich ansetzen (Zwölf Propheten); deutsche Bedeutungen nach bedeutungen.txt übernehmen."""
+from gemein import *; F = str.maketrans('כמנפצ', 'ךםןףץ'); C = B.collections
+def fin(s): return s[:-1] + s[-1].translate(F) if len(s) > 1 else s
+NEU = '''אוד//Holzscheit; אחז//Ahas; אכר//Bauer; איליא/אלי/Klagelied; אפרש/פרש/Dauer,_Ewigkeit; דוב//Bär; דוץ/דוץ/frohlocken; דיץ/דוץ/Jubel; דוש/דוש/treten,_dreschen; זכריה//Sacharja; זרובבל//Serubbabel; חבל/חבל/Geburtswehe; חורמיני//Armenien; חמדה/חמד/Kostbarkeit,_Begehrtes; חשיך/חשך/arm,_bedürftig; יאשיה//Joschija; ירבעם//Jerobeam; כלי/כלי/laut_rufen; כדב/כדב/Lüge; מוץ/מוץ/Spreu; מעדיא/עדי/Schwangere; מפלה/נפל/Sturz,_Fall; מרע/מרע/Krankheit,_Plage; נגן/נגן/spielen,_musizieren; סלעם/סלעם/verschlingen,_vernichten; סעורה/סער/Heimsuchung; עזרה/עזר/Tempelhof,_Vorhof; עמיר/עמר/Garben,_Schnittgetreide; עקם/עקם/krümmen,_verdrehen; צבאות//Zebaot; קולא/קול/Schlinge,_Falle; קשט/קשט/bereiten,_richten,_schmücken; רבק/רבק/Mast,_Maststall; רויה/רוי/Trunkenheit; רמס/רמס/treten,_zertreten; שידא//innerster_Teil,_Schiffsboden; תעני/עני/Fasten,_Kasteiung; אתרגושה/רגש/Getümmel,_Aufruhr; אשתממו/שממ/Entsetzen,_Verödung'''.split('; ')
+ZIEL = {x.split('/')[0]: x for x in NEU}
+GLEICH = {'איכר': 'אכר', 'אליא': 'איליא', 'אלי': 'איליא', 'זרבבל': 'זרובבל', 'חרמיני': 'חורמיני', 'יאשיהו': 'יאשיה', 'כדיב': 'כדב', 'מעדיה': 'מעדיא', 'מרוע': 'מרע', 'סעורן': 'סעורה', 'קול': 'קולא', 'רויו': 'רויה', 'אתרגוש': 'אתרגושה'}
+NR = {'אפוד': 'a67', 'בוע': '1174', 'בירנית': 'c72', 'זיע': '14f8', 'זיהור': '1536', 'קלקל': 'a43', 'כותל': '663', 'עדן': 'ec', 'צור': 'e10', 'שלם': '257', 'גופן': '2c2', 'עיבור': '469', 'לקיש': '654', 'נימוס': '699', 'מארה': '1339', 'שותפה': '9f8', 'רומאי': '714', 'מרת': 'fee', 'ליסת': 'f53', 'חרבה': '149c'}
+NRV = {'קבל': '987'}  # nur das Verb
+def teil(w, l, m):
+    g = m.split('~')[0].split('.')
+    if l[0] == '=':
+        a, b, c = l[1:].split('/'); a, b = fin(a), fin(b); k = GLEICH.get(a, a)
+        if k in NR and not (k == 'קלקל' and g[0] != 'verb'): l = NR[k]
+        elif a in NRV and g[0] == 'verb': l = NRV[a]
+        elif k in ZIEL and not (k == 'כלי' and g[0] != 'verb') and not (k in ('חבל', 'קשט') and g[0] == 'verb' and k == 'חבל'): z = ZIEL[k].split('/'); l = '=' + '/'.join([fin(z[0]), fin(z[1]), z[2]])
+        else: l = f'={a}/{b}/{c}'
+        if a in ('אלי', 'אתרגוש'): m = re.sub(r'^subs\.m', 'subs.f', m)
+    k = B.cons(w)
+    if l == '3e7': m = m.replace('.Qt.', '.Sht.').replace('.Q.', '.Sh.')
+    if l in ('a43', '3ea'): m = re.sub(r'^verb\.(PO|D)\.', 'verb.Q.', m)
+    if l == '2a3': m = re.sub(r'^subs\.m', 'subs.f', m)
+    if l == '14d' and k.startswith('דבב'): l = '=דבב/דבב/Feindschaft'
+    if l == 'daf' and 'רברבנ' not in k: l = '64'
+    if l == '843' and k == 'חטוף' or l == '1375' and k == 'חטוף': l = '25b'
+    l = {'9df': 'f2a', '837': '1cf', '1056': '25a', '420': '295'}.get(l, l)
+    if g[0] == 'verb' and l.startswith(('=נאף/', '=נוף/')): l = '142a'
+    if l == '49e' and k == 'סיופי': l = '=סיוף/סוף/Letztes,_Spätobst'
+    return f'{w}={l}:{m}'
+if __name__ == '__main__':
+    G = C.defaultdict(C.Counter); alt = deutsch(); n = 0; used = set()
+    for b, f in fertig():
+        out = []
+        for z in open(f, encoding='utf8').read().split('\n'):
+            m = re.match(r'% DE ([0-9a-z]+)=(.+)', z)
+            if m: G[m[1]][m[2].strip().replace('_', ' ')] += 1; continue
+            m = re.match(r'(\d+) (\S+)(.*)$', z)
+            if m and z[0] != '#':
+                y = '+'.join(teil(*re.match(r'([^=]+)=(=[^:]+|[0-9a-z]+):(.+)$', t).groups()) for t in m[2].split('+')); n += y != m[2]; z = f'{m[1]} {y}{m[3]}'; used |= set(re.findall(r'[^=]=([0-9a-z]+):', y))
+            out.append(z)
+        open(f, 'w', encoding='utf8').write('\n'.join(out).lstrip('\n'))
+    FEST = {'a67': 'Efod', '1174': 'jubeln', '14f8': 'Beben, Zittern', '1536': 'Glanz', 'ec': 'Eden', 'e10': 'Zor (Tyrus)', '469': 'Getreide', 'c72': 'Palast, Burg', '699': 'Brauch, Gesetz', '1339': 'Fluch, Verderben', '9f8': 'Gefährte, Gefährtin', '714': 'Römer, römisch', 'fee': 'Most', 'f53': 'Wange'}
+    neu = {l: FEST.get(l) or max(c.items(), key=lambda x: (x[1], len(x[0]) < 70, len(x[0])))[0] for l, c in G.items() if l not in alt}; neu.update({l: v for l, v in FEST.items() if l not in alt})
+    neu = {l: v for l, v in neu.items() if l in used}; print(n, 'Teile geändert;', len(neu), 'neue Bedeutungen; ohne:', sorted(used - set(alt) - set(neu)))
+    s = open(f'{D}/bedeutungen.txt', encoding='utf8').read().rstrip('\n'); open(f'{D}/bedeutungen.txt', 'w', encoding='utf8').write(s + '; ' + '; '.join(f'{l}={v}' for l, v in neu.items()) + '\n')

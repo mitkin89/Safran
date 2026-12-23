@@ -27,3 +27,19 @@ def lesen(datei, W):
         if ''.join(t[0] for t in teile) != w: fehler.append(f'{c}:{v}.{n} Wortlaut „{"".join(t[0] for t in teile)}“ statt „{w}“')
         out[c, v, n] = (teile, m[3] or '')
     return out, fehler
+
+def fertig():
+    """Endfassungen: [(Buch, Datei)] – „Buch.txt“ oder Teile „Buch.von-bis.txt“; „.A/.B“, „.zweit“ und Blindproben zählen nicht."""
+    r = []
+    for f in sorted(glob.glob(f'{D}/lesung/*.txt')):
+        m = re.match(r'([A-Z][A-Za-z_]*?)(\.\d+-\d+)?\.txt$', os.path.basename(f))
+        if m and not (os.environ.get('BLIND') and m[1] != 'Jonah'): r.append((m[1], f))  # BLIND=1: zweite Lesung, nur Jona als Muster
+    return r
+def deutsch(dateien=()):
+    """Bedeutungen: bedeutungen.txt, danach Zeilen „% DE Nummer=Bedeutung“ der Lesedateien."""
+    t = open(f'{D}/bedeutungen.txt', encoding='utf8').read().split('\n', 1)[1]; o = {m[1]: m[2].strip() for m in re.finditer(r'(?:^|; )([0-9a-z]+)=(.*?)(?=; [0-9a-z]+=|\s*$)', t, re.S)}
+    for f in dateien:
+        for z in open(f, encoding='utf8'):
+            m = re.match(r'% DE ([0-9a-z]+)=(.+)', z.strip())
+            if m: o.setdefault(m[1], m[2].strip())
+    return o

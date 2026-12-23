@@ -33,3 +33,17 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - Substantiviertes Adjektiv ohne Bezugswort: `subs`; Genus nach dem Lexem, bei schwankenden (רוּחַ) nach dem Bezugswort.
 - Vor ד-Genitiv steht kein Constructus: `a` oder `e`, vor nacktem Nomen `c`.
 - Namen ohne Wurzel: `=יפו//Jafo`. Schlussbuchstaben ausschreiben (ספן), Leerzeichen in der Bedeutung als `_`.
+
+## Arbeitsweise ab den Zwölf Propheten
+- Datei `lesung/<Buch>.<von>-<bis>.txt` (Kapitel). `zeigen.py` gibt den Vorschlag schon im Dateiformat aus: „gelesen:“ = dieselbe Form in einem fertigen Buch, vollständig bestimmt (am Zusammenhang prüfen!); sonst fehlen Person, Form, Genus usw. und müssen ergänzt werden. Steht `x` als Status, `a` oder `c` entscheiden. Der Vorschlag trennt manchmal falsch.
+- Fehlt zu einem benutzten Lexem die deutsche Bedeutung ([DE fehlt], `pruefen.py` zählt sie auf), am Dateianfang eine Zeile `% DE <Nummer>=<Bedeutung>`: knapp, Grundbedeutung, bei Verben nach Stämmen, wenn sie sich unterscheiden (`tragen; Aphel: …`), kein „; “ mit folgendem Gleichheitszeichen.
+- Neue Lexeme möglichst selten: vorher `lex.py` mit Konsonanten, Wurzel und englischer Bedeutung. Orts- und Personennamen dürfen neu sein, deutsche Namensform wie bei Zunz/Herxheimer üblich (Hoschea, Ephraim, Jehuda …).
+- Targum Jonathan ist oft frei; das hebräische Gegenstück ist nur Hilfe.
+- `?` und `!` sparsam: nur, wo ein Leser es wirklich wissen muss, in ganzen kurzen deutschen Worten.
+
+## Abgleich der Zwölf Propheten (Dezember 2026)
+- `abgleich.py neu|form|lex|de` listet, was die Bücher verschieden behandeln; `vereinheitlichen.py` setzt gleiche Lexeme gleich an und übernimmt die `% DE`-Zeilen nach `bedeutungen.txt`. Nach jedem neuen Buch laufen lassen.
+- שיזב, שיצי, שכלל, שעבד = `Sh`/`Sht`; פרנס, קלקל, טלטל, בלבל, סלעם = `Q`/`Qt`; עידן feminin; ביתאל und ביתלחם sind zwei Wörter mit demselben Namenslexem; דבב „Feindschaft“ eigenes Lexem.
+- Ist der Text verschrieben, folgt auch das Lexem dem gemeinten Wort; die Anmerkung nennt beides.
+- Vor einem neuen Lexem auch ähnliche Schreibungen suchen (נימוס steht als נמוס, מארה als מאירה im Lexikon).
+- Zweite Lesung als Probe, ohne Kenntnis der ersten (`BLIND=1 python3 zeigen.py …`): Hosea 7, Amos 2, Micha 6, Sacharja 9, Maleachi 2, zusammen 1.369 Wörter; Lexem 99,1 %, Form 98,6 %, alles zusammen 97,8 % gleich. Die 30 Abweichungen sind einzeln entschieden.
