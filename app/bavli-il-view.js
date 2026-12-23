@@ -10,7 +10,7 @@
   // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
   const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
-  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh'];
+  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV'];
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
   const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
@@ -28,7 +28,7 @@
           he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
           if (german) german.split('|').forEach(g => {
             const at = g.indexOf(':'), key = g.slice(0, at);
-            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
+            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine', ...(version === 'kautzsch' ? { row: ri } : {}) }); // row: Zusätze bleiben in ihrem Vers
           });
         });
         return built = { he, [version]: groups, ...(ready ? { pinner: ready.pinner } : {}) };
@@ -60,8 +60,10 @@
     versions.filter(v => page[v] && picks.includes(v)).forEach(version => {
       const groups = [...near.flatMap((other, k) => (other?.[version] || []).map((g, i) => ({ g, i })).filter(({ g }) => g.he.length && g.he.every(here)).map(({ g, i }) => ({ ...g, order: [-2e6, -1e6, 1e6, 2e6][k] + i }))),
         ...page[version].map((g, order) => ({ ...g, order })).filter(g => g.he.every(here))].sort((x, y) => x.order - y.order); let last = null;
-      const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : last);
-      let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i]) place[i] = next; }
+      const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : g.row != null && last?.[last.length - 1][0] !== g.row ? null : last);
+      let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i] && (groups[i].row == null || next?.[0][0] === groups[i].row)) place[i] = next; }
+      // Zusatz zwischen Wörtern, die auf Nachbarverse verweisen: beim nächsten Wort des eigenen Verses
+      groups.forEach((g, i) => { for (let d = 1; !place[i] && g.row != null && d < 60; d++) place[i] = [groups[i - d], groups[i + d]].map((x, k) => x?.he.length && place[k ? i + d : i - d]).find(p => p && p[0][0] === g.row && p[p.length - 1][0] === g.row); });
       groups.forEach((g, i) => {
         const p = place[i]; if (!p) return;
         const row = g.he.length ? p[0][0] : p[p.length - 1][0], words = g.he.length ? p.filter(x => x[0] === row).map(x => x[1]) : [];

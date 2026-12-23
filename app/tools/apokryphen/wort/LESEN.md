@@ -24,3 +24,5 @@ Arbeitsverzeichnis: `/home/claude/safran/app/tools/apokryphen/wort`. Du liest je
 - Unübersetzte griechische Wörter dürfen leer bleiben, wenn das Deutsche sie wirklich nicht wiedergibt.
 - Selbst lesen und entscheiden: keine Skripte, die Zuordnungen erzeugen, keinen Vers überspringen. Keine weiteren Agenten starten. Nur deine Dateien in `lesung/` schreiben, nichts löschen, nichts committen. Zwischendateien unter `/tmp/apo/`.
 - Textfehler (Texterkennung) im Deutschen, die auffallen: `lesung/<Buch>/textfehler-<erstes Kapitel>.txt`, je Zeile `Kapitel:Vers falsch → richtig` (`?` bei Unsicherheit). Den Text selbst nicht ändern.
+- „ist/sind/bin“ ohne griechisches Verb: `-`.
+- 1., 2. und 4. Makkabäer (`1Makk`, `2Makk`, `4Makk`): Kapitel und Vers sind die griechischen; der deutsche Text ist schon danach geteilt, seine Versgrenzen liegen aber manchmal um ein paar Wörter daneben (dann mit `5/3:` verweisen). Verse ohne griechischen Text: alles `-`. Der deutsche Text entscheidet nicht über die Reihenfolge im Griechischen.
