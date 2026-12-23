@@ -1,0 +1,33 @@
+mp	1	3:7	4	אוֹתִי	ל מל בסיפ	ל מלא בסיפרא		sicher	plene nur hier in Zefanja (nur einmal; in den Zwölf laut suche.py ebenfalls nur hier)
+mp	1	3:8	2	חַכּוּ	ל			sicher	so punktiert einmalig
+mp	1	3:8	7	קוּמִי	ב מלרע			unsicher	קוּמִי mit Ton auf der letzten Silbe laut Akzentsuche nur Zef 3,8; ב eindeutig, zweite Stelle offen
+mp	1	3:8	8	לְעַד	ז		Gen 31,44; Dtn 31,19; Dtn 31,21; Dtn 31,26; Jer 42,5; Mi 1,2; Hi 16,8	unsicher	ז oder ו; Belege = לעד „zum Zeugen“ mit Tsere (7 ohne Zef 3,8, das Patach hat und das achte wäre)
+mp	1	3:8	24	תֵּאָכֵל	ט		Lev 6,9; Lev 6,19; Ez 23,25; Sach 9,4; Zef 1,18; Zef 3,8; Lev 6,16; Lev 6,23; Lev 11,47	sicher	so punktiert
+mp	1	3:9	12	לְעָבְדוֹ	ל			unsicher	Konsonanten/Punkte auch Jer 27,6 (2mal); Kringel eindeutig
+mp	1	3:10	4	עֲתָרַי	ל			sicher	
+mp	1	3:10	6	פוּצַי	ל			sicher	
+mp	1	3:10	7	יוֹבִלוּן	ח		Jes 18,7; Jes 53,7; Jer 11,19; Hos 10,6; Hos 12,2; Hi 21,30; Hi 21,32; Zef 3,10	unsicher	Belege = Verbformen יובל/יובלו; יובלון selbst einmalig. ח steht neben ב (Rand zwischen Sp. 1 und 2, darunter בתרי לישנ), könnte auch zu משאת Sp. 2 gehören
+mp	1	3:11	4	תֵבוֹשִׁי	ב מל	ב מלא	Jes 54,4; Jer 2,36; Zef 3,11	sicher	plene dreimal (Jer 2,36 anders mit Dagesch)
+mp	1	3:11	6	עֲלִילֹתַיִךְ	ל חס	ל חסר		sicher	
+mp	1	3:11	17	תוֹסִפִי	ל חס	ל חסר		sicher	
+mp	1	3:12	5	וָדָל	ל			sicher	mit zweimal Qamets nur hier (Ex 23,3; Spr 19,4 וְדָל)
+mp	1	3:13	1	שְׁאֵרִית	ל ראש פסוק			sicher	am Versanfang
+mp	2	3:14	6	שִׂמְחִי	ל			unsicher	so punktiert einmalig; Kringel am Zeilenende über שמחי, Note rechts in Höhe der nächsten Zeile (ועלזי, ohne Kringel, auch einmalig)
+mp	2	3:15	1	הֵסִיר	ל רא פס	ל ראש פסוק		sicher	
+mp	2	3:17	1,2	יְהוָה אֱלֹהַיִךְ	ו		Jes 60,9; Jer 2,17; Jer 2,19; Jer 3,13; Mi 7,10; Zef 3,17	sicher	אלהיך fem.; s. mm; Kringel am Zeilenende nach יהוה
+mp	2	3:17	6	יָשִׂישׂ	ד		Dtn 28,63; Jes 62,5; Ps 19,6; Zef 3,17	sicher	
+mp	2	3:18	1	נוּגֵי	ל			sicher	
+mp	2	3:18	6	מַשְׂאֵת	ב בתרי לישנ	ב בתרי לישני	Jer 6,1; Zef 3,18	unsicher	mit Tsere auch Est 2,18; neben ב steht ח (s. 3,10 יובלון)
+mp	2	3:19	5	מְעַנַּיִךְ	ב		Jes 60,14; Zef 3,19	sicher	s. mm
+mp	2	3:19	10	הַצֹּלֵעָה	ג		Mi 4,6; Mi 4,7; Zef 3,19	sicher	ג mit Punkt darunter abgesetzt
+mp	2	3:19	15	וּלְשֵׁם	ד		Gen 10,21; Dtn 26,19; Jer 13,11; Zef 3,19	sicher	s. mm
+mp	2	3:19	18	בָּשְׁתָּם	ד		Ps 40,16; Ps 70,4; Ps 109,29; Zef 3,19	sicher	
+mp	2	3:20	1	בָּעֵת	ס יג	סדר 13		sicher	Seder-Zeichen (großes ס mit ל-artigem Aufsatz), darunter die Zahl יג
+mp	2	3:20	18	שְׁבוּתֵיכֶם	ל			sicher	
+mp	3	3:20	20,21	אָמַר יְהוָה	חמשים ושלשה פסיקין			sicher	Schlussvermerk über dem Anfang von Haggai: 53 Verse
+mm	oben	3:7	7,8	וְלֹא יִכָּרֵת	ולא יכרת ד כל בשר ועתה ארורים מעונה ולא יכרת שם המת		כל בשר = Gen 9,11 | ועתה ארורים = Jos 9,23 | מעונה = Zef 3,7 | ולא יכרת שם המת = Rut 4,10	sicher	Block 1, Zeile 1; danach Füllzeichen; ohne mp auf dem Blatt
+mm	oben	2:13	8	וְיָשֵׂם	וישם ד ו פ ישא יהוה את נינוה צדק לפניו ואם לא אפו וישם פניו וחבירו	וישם ו רפי (?) …	ישא יהוה = Num 6,26 | את נינוה = Zef 2,13 | צדק לפניו = Ps 85,14 | ואם לא אפו = Hi 24,25 | וישם פניו וחבירו = Dan 11,17; Dan 11,18	unsicher	Block 1 (Zeile 1 Ende, Zeile 2 Anfang); Bezugswort steht auf F318A (dort mp ו); Zahlzeichen undeutlich: wie ד ו פ, wohl ו רפ; sechs Stellen genannt
+mm	unten	3:19	15	וּלְשֵׁם	ולשם ד ילד גם הוא ולתתך האזור מעניך		ילד גם הוא = Gen 10,21 | ולתתך = Dtn 26,19 | האזור = Jer 13,11 | מעניך = Zef 3,19	sicher	Block 1, Zeile 1
+mm	unten	3:19	5	מְעַנַּיִךְ	מעניך ב והלכו אליך שחוח		והלכו אליך שחוח = Jes 60,14 | Zef 3,19	sicher	Block 1, Zeile 2; zweite Stelle (diese) nicht eigens genannt
+mm	unten	3:17	1,2	יְהוָה אֱלֹהַיִךְ	יהוה אלהיך ו כי לי הלוא זאת תיסרך איבתי דעי בקרבך וכל סוף פסוק דכות ב מ א ונטעתים על אדמתם	… וכל סוף פסוק דכותהון ב̇ מן א̇ (mit einer Ausnahme)	כי לי = Jes 60,9 | הלוא זאת = Jer 2,17 | תיסרך = Jer 2,19 | איבתי = Mi 7,10 | דעי = Jer 3,13 | בקרבך = Zef 3,17 | וכל סוף פסוק דכות ב מ א ונטעתים על אדמתם = Am 9,15	sicher	Block 2, Zeile 1; אלהיך fem.; in כי לי ein Klecks/Verbesserung am י
+mm	unten	3:13	9,10	וְלֹא יִמָּצֵא	ולא ימצא ד במכתתו בפיהם והשיבותים וישב פניו		במכתתו = Jes 30,14 | בפיהם = Zef 3,13 | והשיבותים = Sach 10,10 | וישב פניו = Dan 11,19	sicher	Block 2, Zeile 2; ausserdem Koh 8,17 ולא ימצא (nicht genannt); ד durch den Schaft des ך darüber wie ל

@@ -2498,7 +2498,7 @@
     "Handschriftenseite in BIMA öffnen (online)": "Open manuscript page in BIMA (online)",
     "Foto der Handschriftenseite öffnen (online)": "Open photograph of the manuscript page (online)",
     "Eigene Lesung nach Fotos, KI-gestützt von zwei Lesern unabhängig abgeschrieben; nicht fachlich geprüft.": "Safran’s own reading from photographs, AI-assisted, transcribed independently by two readers; not reviewed by a specialist.",
-    "Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Jesaja, Jeremia und Ezechiel; nicht fachlich geprüft.": "Leningrad Codex: Safran’s own AI-assisted reading from photographs, so far Isaiah, Jeremiah and Ezekiel; not reviewed by a specialist.",
+    "Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Jesaja bis Maleachi; nicht fachlich geprüft.": "Leningrad Codex: Safran’s own AI-assisted reading from photographs, so far Isaiah to Malachi; not reviewed by a specialist.",
     "Unsicher": "Uncertain",
     "Keine passenden Notizen im importierten Bestand.": "No matching notes in the imported collection.",
     "Gesamten Bestand durchsuchen": "Search the entire collection",

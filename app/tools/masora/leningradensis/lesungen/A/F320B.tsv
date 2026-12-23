@@ -1,0 +1,52 @@
+mp	1	2:16	7,8	אדמת הקדש	ל			sicher	Kringel zwischen den Wörtern; MM unten
+mp	1	2:17	7	נעור	ל			sicher	Neh 5,13 נעור ist eine andere Form (Qal Partizip)
+mp	1	3:1	10	והשטן	ל			sicher	MM unten
+mp	1	3:1	14	לשטנו	ל			sicher	
+mp	1	3:2	5	יגער	ל			sicher	
+mp	1	3:2	9	ויגער	ל			sicher	so punktiert; ויגער mit Patach steht Gen 37,10 und Ps 106,9
+mp	1	3:2	12	הבחר	ל			sicher	
+mp	1	3:2	17	מצל	ב		Am 4,11; Sach 3,2	sicher	MM unten: ב וחסרין ו; Ez 31,3 מצל ist eine andere Form
+mp	1	3:3	5	צואים	ל			sicher	Kringel über צואים
+mp	1	3:4	3,4	אל העמדים	יא			unsicher	Zeichen י und א, jedes mit Punkt; Kringel unten zwischen אל und העמדים. Was elfmal gezählt wird, ist unklar; ויאמר אל ה… in den Zwölf nur hier
+mp	1	3:4	8	הבגדים	ל			sicher	Zahl passt nur für die Zwölf Propheten (sonst Ex 28,4; 29,5; Lev 8,2; 21,10; 2 Kön 22,14; 2 Chr 34,22). Die Note ל בסיפ am linken Rand derselben Höhe gehört wohl zu תקראו 3,10, könnte aber auch hierher gehören
+mp	1	3:4	17	והלבש	ל			sicher	
+mp	1	3:5	3,4	צניף טהור	ל			sicher	Kringel zwischen den Wörtern
+mp	1	3:5	8,9	הצניף הטהור	ל			sicher	Kringel am Zeilenanfang vor הטהור, also zwischen den Wörtern
+mp	1	3:5	12	וילבשהו	ל			sicher	Note am linken Rand
+mp	2	3:6	1	ויעד	ב		2 Kön 17,13; Sach 3,6	sicher	MM unten
+mp	2	3:6	4	ביהושע	ל			sicher	
+mp	2	3:7	1,2	כה אמר	ל			unsicher	Lesung sicher; Kringel zwischen den Wörtern. Zahl passt nicht: MM unten zählt ב mit diesem Akzent (Sach 3,7; 8,19). Zwei ל stehen am Zwischenrand nebeneinander; das andere gehört zu מוצקות 4,2
+mp	2	3:7	12,13	וגם אתה	ג		Gen 21,26; 1 Kön 2,5; Sach 3,7	sicher	MM oben
+mp	2	3:7	20	חצרי	ב		Jes 1,12; Sach 3,7	sicher	
+mp	2	3:7	23	מהלכים	ל			sicher	
+mp	2	3:8	7	ורעיך	ב מל בנב	ב מלא בנביאים	2 Sam 12,11; Sach 3,8	sicher	zählt רעיך mit Jod in den Propheten
+mp	2	3:9	15	פתחה	ל			sicher	
+mp	2	3:9	19	ומשתי	ל			sicher	
+mp	2	3:10	6	תקראו	ל בסיפ			sicher	in den Zwölf Propheten nur hier
+mp	2	4:1	5	ויעירני	ל			sicher	
+mp	2	4:1	6	כאיש	כ			sicher	zwanzigmal; suche.py 21 mal, davon Ri 8,21 mit Qamets
+mp	2	4:2	1	ויאמר	ס	סדר		sicher	Seder-Zeichen mit Zierhaken; darunter blass, wohl von anderer Hand, יה oder יח (Zahl des Seder?)
+mp	2	4:2	6	ויאמר	ואמר ק	ואמר קרי		sicher	
+mp	2	4:2	10	מנורת	ב מל		2 Chr 13,11; Sach 4,2	sicher	Kringel über מנורת
+mp	2	4:2	13	וגלה	ל			unsicher	Lesung sicher; Note steht rechts neben dem ק der vorigen Zeile. Auch zwischen מנורת und זהב steht ein Kringel ohne eigene Note; ל könnte auch zu מנורת זהב gehören (plene ebenfalls einmalig)
+mp	3	4:2	21	מוצקות	ל			sicher	
+mp	3	4:3	6	הגלה	ל			sicher	so punktiert
+mp	3	4:3	9	שמאלה	ג		Sach 4,3; Sach 4,11; Spr 3,16	sicher	zählt שמאלה mit Mappiq in allen Schreibungen, auch בשמאולה; dieselbe Note bei 4,11
+mp	3	4:6	11,12	לא בחיל	ל			sicher	Kringel zwischen den Wörtern
+mp	3	4:6	13,14	ולא בכח	ל			sicher	Kringel zwischen den Wörtern
+mp	3	4:7	11	הראשה	ל			sicher	
+mp	3	4:7	12	תשאות	ד		Jes 22,2; Sach 4,7; Hi 36,29; Hi 39,7	sicher	
+mp	3	4:9	3	יסדו	ל			sicher	Ez 13,14 יסדו ist eine andere Form
+mp	3	4:9	6	וידיו	ד		Lev 15,11; Sach 4,9; Hi 5,18; Hi 20,10	sicher	
+mp	3	4:9	7	תבצענה	ל			sicher	
+mp	3	4:10	5	קטנות	ל			sicher	Handschrift schreibt קטנת defektiv; Ps 104,25 קטנות plene
+mp	3	4:10	9,10	האבן הבדיל	ל			sicher	Kringel zwischen den Wörtern
+mp	3	4:10	18	משוטטים	ל			sicher	
+mm	oben	2:15	1	ונלוו	ונלוו ד ונלוו גוים רבים ונלוו עליך ושמרו באו ונלוו אל יהוה ונלוו עליהם רבים בחלקלקות		ונלוו ד | ונלוו גוים רבים = Sach 2,15 | ונלוו עליך ושמרו = Num 18,4 | באו ונלוו אל יהוה = Jer 50,5 | ונלוו עליהם רבים בחלקלקות = Dan 11,34	sicher	zweite Zeile des rechten Blocks; das Wort steht am Ende der vorigen Seite
+mm	oben	2:15	13	וידעת	וידעת ז והיו מלכים וינקת חלב גוים והקמתי אני ונחלת בך וארשתיך ונלוו גוים רבים ויהי בשכבו		וידעת ז | והיו מלכים = Jes 49,23 | וינקת חלב גוים = Jes 60,16 | והקמתי אני = Ez 16,62 | ונחלת בך = Ez 22,16 | וארשתיך = Hos 2,22 | ונלוו גוים רבים = Sach 2,15 | ויהי בשכבו = Rut 3,4	sicher	weibliche Form; keine mp auf dem Blatt
+mm	oben	3:7	12,13	וגם אתה	וגם אתה ג ויאמר אבימלך וגם אתה ידעת את אשר וגם אתה תדין את ביתי		וגם אתה ג | ויאמר אבימלך = Gen 21,26 | וגם אתה ידעת את אשר = 1 Kön 2,5 | וגם אתה תדין את ביתי = Sach 3,7	sicher	linker Block
+mm	unten	2:16	7,8	אדמת הקדש	אדמת קדש ל וא כי המקום אשר אתה עומד עליו אדמת קדש הוא		אדמת קדש ל = Sach 2,16 | וא כי המקום אשר אתה עומד עליו אדמת קדש הוא = Ex 3,5	sicher	Kopf ohne Artikel geschrieben (Text: אדמת הקדש); וא = וחד
+mm	unten	3:1	10	והשטן	והשטן ל וא הפקד עליו רשע ושטן		והשטן ל = Sach 3,1 | וא הפקד עליו רשע ושטן = Ps 109,6	sicher	וא = וחד
+mm	unten	3:2	17	מצל	מצל ב וחסרין ו ותהיו כאוד מצל הלא זה אוד מצל		מצל ב וחסרין ו | ותהיו כאוד מצל = Am 4,11 | הלא זה אוד מצל = Sach 3,2	sicher	zweites Zeichen in וחסרין undeutlich; ו: defektiv ohne Waw
+mm	unten	3:6	1	ויעד	ויעד ב בישראל וביהודה מלאך יהוה ביהושע		ויעד ב | בישראל וביהודה = 2 Kön 17,13 | מלאך יהוה ביהושע = Sach 3,6	sicher	rechter Block
+mm	unten	3:7	1,2	כה אמר	כה אמר ב בט בס אם בדרכי צום הרביעי	כה אמר ב בטעם בסיפרא	כה אמר ב בט בס | אם בדרכי = Sach 3,7 | צום הרביעי = Sach 8,19	sicher	über אמר das Akzentzeichen Gerschajim; zweites Kürzel sieht wie בט oder בס aus; צום zusammengedrängt

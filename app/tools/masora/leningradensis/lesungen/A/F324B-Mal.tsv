@@ -1,0 +1,25 @@
+mp	2	1:1	1	משא	ס	Seder		sicher	großes ס mit Zeichen darüber; die Bleistiftzahl darunter nicht aufgenommen
+mp	2	1:1	4,5	אל ישראל	ז			unsicher	Lesung ז klar, Kringel zwischen אל und ישראל; suche.py zählt zehn Stellen
+mp	2	1:2	6	במה	ח		Gen 15,8; Ri 6,15; 1 Sam 14,38; 1 Kön 22,21; 2 Chr 18,20; Mi 6,6; Mal 1,2; Mal 2,17	sicher	במה mit Qamets; Zahl geht auf
+mp	2	1:2	14	ואהב	ל			sicher	
+mp	2	1:3	1,2	ואת עשו	ב		Jos 24,4; Mal 1,3	sicher	Kringel vor עשו am Zeilenanfang; ואת steht am Ende von Spalte 2
+mp	3	1:3	10	לתנות	ב		Ri 11,40; Mal 1,3	sicher	
+mp	3	1:4	4	רששנו	ל			sicher	
+mp	3	1:4	5,6	ונשוב ונבנה	ל			sicher	Kringel zwischen den Wörtern
+mp	3	1:4	15	אהרוס	ג מל		Jer 24,6; Jer 42,10; Mal 1,4	unsicher	Zahl ג geht auf (Form אהרס/אהרוס); plene geschrieben aber nur hier
+mp	3	1:5	1	ועיניכם	ב		Ez 33,25; Mal 1,5	sicher	mm oben: eins plene, eins defektiv
+mp	3	1:5	8,9	לגבול ישראל	ל			sicher	Kringel zwischen den Wörtern
+mp	3	1:6	12	אדונים	ו מל		Ri 13,8; Ri 19,26; 2 Chr 17,8; Mal 1,6; Ps 123,2; Ps 147,5	sicher	zählt die Plene-Schreibung אדונ־ (mm oben)
+mp	3	1:6	15	מוראי	ל			sicher	
+mp	3	1:6	21	בוזי	ב		Mal 1,6; Spr 19,16	sicher	mm unten
+mp	3	1:7	1	מגישים	ב		1 Kön 5,1; Mal 1,7	sicher	1 Kön 5,1 ohne Jod (מגשים)
+mp	3	1:7	3	מזבחי	ח		Ex 20,23; Ex 21,14; 1 Sam 2,28; 1 Sam 2,33; Jes 56,7; Jes 60,7; Mal 1,7; Mal 1,10	sicher	Zahl geht auf
+mp	3	1:7	8	גאלנוך	ל			sicher	
+mp	3	1:8	8	תגישו	ל			sicher	
+mp	3	1:8	13	הקריבהו	ל			sicher	
+mp	3	1:8	18	הישא	ב		Mal 1,8; Mal 1,9	sicher	
+mp	3	1:9	6	ויחננו	ל			sicher	
+mm	oben	1:6	12	אדונים	ו מל בליש בי אדני דמנוח אשר אדוניה שם ואם אדונים אני איה וטוב אדוניה הלוים אל יד אדוניהם כעיני גדול אדונינו ורב כח		ו מל בליש | בי אדני דמנוח = Ri 13,8 | אשר אדוניה שם = Ri 19,26 | ואם אדונים אני איה = Mal 1,6 | וטוב אדוניה הלוים = 2 Chr 17,8 | אל יד אדוניהם = Ps 123,2 | כעיני | גדול אדונינו ורב כח = Ps 147,5	sicher	בליש = in dieser Wortform. כעיני (Zeilenanfang 2) gehört noch zu Ps 123,2
+mm	oben	1:14	?	נוכל	נוכל ג חד כת נו וחד כת נא מפרי עץ הגן לחמנו נאכל ושמלתנו נלבש וארור נוכל ויש בעדרו		נוכל ג | חד כת נו וחד כת נא | מפרי עץ הגן = Gen 3,2 | לחמנו נאכל ושמלתנו נלבש = Jes 4,1 | וארור נוכל ויש בעדרו = Mal 1,14	sicher	Bezugswort נוכל (Mal 1,14, Wort 2) auf der nächsten Seite F325A
+mm	oben	1:5	1	ועיניכם	ועיניכם ב חד מל וחד חס ועיניכם תראינה ועינכם תשאו אל גלוליכם		ועיניכם ב | חד מל וחד חס | ועיניכם תראינה = Mal 1,5 | ועינכם תשאו אל גלוליכם = Ez 33,25	sicher	
+mm	unten	1:6	21	בוזי	בוזי ב חד כת זי וחד כת זה וסימנהון לכם הכהנים בוזי שמי בזה דרכיו יומת		בוזי ב | חד כת זי וחד כת זה וסימנהון | לכם הכהנים בוזי שמי = Mal 1,6 | בזה דרכיו יומת = Spr 19,16	sicher	

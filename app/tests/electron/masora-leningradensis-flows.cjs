@@ -27,4 +27,6 @@ module.exports=async({win,js,waitFor,book})=>{
  await go(31,34);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('31:34')&&document.querySelector('[data-masora-context^=\"leningradensis-F263\"]')",'Jer 31,34');await shot('jer');
  await book('Ezekiel');await waitFor("document.querySelectorAll('#rSection option').length===48",'Ezechiel');
  await go(1,3);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('1:3')&&document.querySelector('[data-masora-context^=\"leningradensis-F276B-Ez\"]')",'Ez 1,3');await shot('ez');
+ await book('Jonah');await waitFor("document.querySelectorAll('#rSection option').length===4",'Jona');
+ await go(1,2);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('1:2')&&document.querySelector('[data-masora-context^=\"leningradensis-F312B-Jonah\"]')",'Jona 1,2');await shot('jona');
 };

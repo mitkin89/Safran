@@ -1,0 +1,29 @@
+mp	1	1:8	9	ואכבד	ואכבדה ק	Qere ואכבדה		sicher	
+mp	1	1:9	5	למעט	ב		2Chr 29,34; Hag 1,9	sicher	Qamets unter dem Zahlbuchstaben; Num 26,56 (Versende) nicht gezählt; s. Masora magna unten
+mp	1	1:9	8	ונפחתי	ב		Ez 22,21; Hag 1,9	sicher	s. Masora magna oben
+mp	1	1:10	6	מטל	ג		Gen 27,28; Dtn 33,13; Hag 1,10	sicher	
+mp	1	1:10	8	כלאה	ל			sicher	
+mp	1	1:11	13,14	ועל אשר	ד		1Sam 30,14; 2Sam 12,6; 1Kön 16,7; Hag 1,11	sicher	s. Masora magna unten
+mp	1	1:12	10,11	וכל שארית	ג		Jes 46,3; Jer 39,3; Hag 1,12	sicher	Kringel am Zeilenanfang vor שארית; s. Masora magna unten
+mp	1	1:12	16,17	ועל דברי	ל			unsicher	kleiner Kringel unter der Zeile zwischen על und דברי; auch 1Chr 29,29 (zweimal), in den Propheten nur hier
+mp	1	1:13	5	במלאכות	ל			sicher	
+mp	1	1:14	1	ויער	ג		1Chr 5,26; 2Chr 21,16; Hag 1,14	sicher	
+mp	2	1:14	10,11	ואת רוח	ד		1Chr 5,26; Sach 13,2; Hag 1,14 (zweimal)	sicher	
+mp	2	1:14	25,26	בבית יהוה	לט			sicher	39mal
+mp	2	2:2	1,2	אמר נא	יא זוג מתח בטע	יא זוג מתחלפים בטעמים		sicher	Kringel am Zeilenanfang vor נא; Liste von 11 Paaren mit wechselndem Akzent
+mp	2	2:3	11,12	ומה אתם	ל			sicher	
+mp	2	2:4	22,23,24	נאם יהוה צבאות	כו			sicher	26mal
+mp	2	2:4	20	אני	ד			unsicher	kein Kringel erkennbar; ד in brauner Tinte im Zwischenraum Sp. 2/3 auf der Höhe von כי אני bzw. לאמר הן (Hag 2:12), daneben ein getilgtes, durchgestrichenes Zeichen (etwa ל נד)
+mp	3	2:6	4,5	יהוה צבאות	ה			unsicher	Kringel zwischen יהוה und צבאות; vielleicht כה אמר יהוה צבאות, in Haggai 5mal (1,2; 1,5; 1,7; 2,6; 2,11)
+mp	3	2:6	10,11	ואני מרעיש	ל			sicher	Kringel zwischen beiden Wörtern
+mp	3	2:6	16,17	ואת הים	ה		1Kön 7,39; 1Kön 7,44; 2Kön 16,17; Hag 2,6; 2Chr 4,10	unsicher	Kringel über את השמים und zwischen השמים und ואת הארץ in der Zeile davor; diese Wortgruppe hat aber nach F319B (Hag 2,21) selbst יג, ואת הים genau 5, s. Masora magna unten
+mp	3	2:7	9	ומלאתי	ד		1Kön 1,14; Ez 32,5; Ez 35,8; Hag 2,7	sicher	s. Masora magna oben
+mp	3	2:8	3	ולי	ח		Ri 14,16; 1Sam 18,8; 1Kön 1,26; Hag 2,8; Ps 60,9; Ps 116,6; Ps 139,17; Dan 4,33	sicher	s. Masora magna oben
+mp	3	2:9	12	ובמקום	ל			sicher	mit Artikelvokal
+mm	unten	1:9	5	למעט	מעט ז קמצ ונשארתם ואוספה יתנו בגוים פנה וקצף רק הכהנים תרוין מנהון למעט וכל אתנח וסופ פסו דכותהון	מעט ז קמץ … תרוין מנהון למעט וכל אתנח וסוף פסוק דכותהון	ונשארתם = Dtn 28,62 | ואוספה = 2 Sam 12,8 | יתנו בגוים = Hos 8,10 | פנה = Hag 1,9 | וקצף = Sach 1,15 | רק הכהנים = 2 Chr 29,34	sicher	nur sechs Stichworte zur Zahl ז; siebente wohl Hag 1,6 מְעָט; Qamets unter ע von למעט geschrieben
+mm	oben	1:9	8	ונפחתי	ונפחתי ב וכנסתי אתכם והבאתם הבית ואינון בתרין לשנין		וכנסתי אתכם = Ez 22,21 | והבאתם הבית = Hag 1,9	sicher	zwei Bedeutungen
+mm	unten	1:11	13,14	ועל אשר	ועל אשר ד אנחנו פשטנו ואת הכבשה וגם ביד יהוא ואקרא חרב		אנחנו פשטנו = 1 Sam 30,14 | ואת הכבשה = 2 Sam 12,6 | וגם ביד יהוא = 1 Kön 16,7 | ואקרא חרב = Hag 1,11	sicher	
+mm	unten	1:12	10,11	וכל שארית	וכל שארית ג שמעו אלי מלך בבל העם		שמעו אלי = Jes 46,3 | מלך בבל = Jer 39,3 | העם = Hag 1,12	sicher	
+mm	unten	2:6	16,17	ואת הים	ואת הים ה ואת הים האחד ואת הים נתן תריהון דמלכים ואת הורד ואמר עו אחת הים נתן דדברי ימי		ואת הים האחד = 1 Kön 7,44 | ואת הים נתן תריהון דמלכים = 1 Kön 7,39 | ואת הורד = 2 Kön 16,17 | ואמר עו אחת = Hag 2,6 | הים נתן דדברי ימי = 2 Chr 4,10	unsicher	עו אחת (= עוד אחת) eng und am Ende verkleckst; ה fast wie ח
+mm	oben	2:7	9	ומלאתי	ומלאתי ד ואני אבוא אחריך ומלאתי הגאיות ומלאתי את הריו את הבית הזה		ואני אבוא אחריך ומלאתי = 1 Kön 1,14 | הגאיות = Ez 32,5 | ומלאתי את הריו = Ez 35,8 | את הבית הזה = Hag 2,7	sicher	הגאיות eng, fast wie חטאות
+mm	oben	2:8	3	ולי	ולי ח לא הגדתה נתנו לדוד רבבות ולי אני עבדך לי הכסף ולי הזהב לי גלעד קדמייה דלתי ולי יהושיע ולי הדברי ורברבני ולי מה יקרו רעיך אל	קדמייה = die erste der beiden Stellen	לא הגדתה = Ri 14,16 | נתנו לדוד רבבות = 1 Sam 18,8 | ולי אני עבדך = 1 Kön 1,26 | לי הכסף ולי הזהב = Hag 2,8 | לי גלעד קדמייה = Ps 60,9 | דלתי ולי יהושיע = Ps 116,6 | ולי הדברי ורברבני = Dan 4,33 | ולי מה יקרו רעיך אל = Ps 139,17	sicher	
