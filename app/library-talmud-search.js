@@ -1,4 +1,4 @@
-// Grammatiksuche im Talmud (Bavli, Jeruschalmi) über den Talmud-Index (tools/talmud-index): dieselben Wortmerkmale
+// Grammatiksuche im Targum Jonathan, in Mischna und Tosefta und im Talmud (Bavli, Jeruschalmi) über den Talmud-Index (tools/talmud-index): dieselben Wortmerkmale
 // wie im Westminster-Tanach, dazu Korpus, Traktat und Herkunft der Bestimmung. Läuft im Leser, ohne Volltextdateien.
 window.LibraryTalmudSearch = (() => {
   'use strict';
@@ -27,7 +27,7 @@ window.LibraryTalmudSearch = (() => {
   }
   const IDS = {pos:'gPos', stem:'gStem', tense:'gTense', person:'gPerson', gender:'gGender', number:'gNumber', state:'gState', suffix:'gSuffix', article:'gArticle'};
 
-  function create({$, esc, load, readSource, relOf, ui}) {
+  function create({$, esc, load, readSource, relOf, targumOf, readRel, ui}) {
     const t = (s, ...a) => window.I18N ? I18N.t(s, ...a) : s, MR = () => window.MidrashRabbah;
     const form = $('#gForm'), book = $('#gBook'), note = $('#gNote'), noteTanach = note?.textContent || '';
     const TIERS = ['Maʾagarim bestätigt', 'KI im Satz', 'maschinell übertragen', 'unsicher'], tiersOn = new Set([0, 1, 2, 3]);
@@ -37,13 +37,20 @@ window.LibraryTalmudSearch = (() => {
     const getKit = async () => kit || (kit = await MR().talmudSearchKit(load, readSource));
     const corpus = () => $('#gCorpus').value;
     const fold = x => String(x || '').normalize('NFD').replace(/[^א-ת]/g, '').replace(/[ךםןףץ]/g, ch => 'כמנפצ'['ךםןףץ'.indexOf(ch)]);
+    // Targum Jonathan: Stämme ohne Gegenstück in den übrigen Korpora und ein gemeinsamer Infinitiv, nur dort sichtbar
+    const TJ = window.TargumJonathanForms;
+    if (TJ) { const og = document.createElement('optgroup'); og.label = 'Targum Jonathan'; og.dataset.lang = 'T';
+      for (const [v, l] of TJ.EXTRA_STEMS) og.append(new Option(t(l), v)); $('#gStem').append(og);
+      const inf = new Option(t('Infinitiv'), 'I'); inf.dataset.lang = 'T'; $('#gTense').append(inf); }
     // Felder je Korpus: aramäische Stämme nur, wo es Aramäisch gibt; Wajjiqtol, wᵉqatal, Kohortativ nur im Tanach
     function applyCaps(c) {
       const aram = !c || c === 'bavli' || c === 'yerushalmi' || c === 'talmud', stem = $('#gStem'), tense = $('#gTense');
-      for (const g of stem.querySelectorAll('optgroup')) { const on = g.dataset.lang === 'H' || aram; g.hidden = !on; for (const o of g.querySelectorAll('option')) o.disabled = !on; }
+      for (const g of stem.querySelectorAll('optgroup')) { const on = c === 'targum' ? g.dataset.lang !== 'H' : g.dataset.lang === 'H' || g.dataset.lang === 'A' && aram; g.hidden = !on; for (const o of g.querySelectorAll('option')) o.disabled = !on || c === 'targum' && o.value === 'Q'; }
       if (stem.selectedOptions[0]?.disabled) stem.value = '';
-      for (const o of tense.options) { const off = !!c && ['w', 'q', 'h'].includes(o.value); o.hidden = off; o.disabled = off; }
+      for (const o of tense.options) { const off = o.dataset.lang === 'T' ? c !== 'targum' : !!c && ['w', 'q', 'h', ...(c === 'targum' ? ['j', 'a', 'c'] : [])].includes(o.value); o.hidden = off; o.disabled = off; }
       if (tense.selectedOptions[0]?.disabled) tense.value = '';
+      for (const o of $('#gPos').options) if (o.value === 'Ng') { o.hidden = o.disabled = c === 'targum'; if (o.selected && o.disabled) $('#gPos').value = ''; } // Völkernamen sind im Targum Nomina
+      const art = $('#gArticle').closest('label'); art.hidden = c === 'targum'; if (art.hidden) $('#gArticle').value = '';
       const roleOn = c === 'bavli' || c === 'talmud'; $('#gRoleL').hidden = !roleOn; if (!roleOn) $('#gRole').value = ''; // Satzfunktion gibt es nur im Bavli
       for (const b of form.querySelectorAll('[data-gc]')) b.setAttribute('aria-pressed', String(b.dataset.gc === c));
     }
@@ -66,14 +73,32 @@ window.LibraryTalmudSearch = (() => {
       for (const a of Object.values(byCorpus)) a.sort((x, y) => x.loc - y.loc || x.tok - y.tok);
       return (mt = {D, byCorpus, forms});
     }
+    // Targum Jonathan: Wortteile eines Buches mit Text, erst bei Bedarf geladen
+    const tjBooks = new Map(), tjBook = i => { if (!tjBooks.has(i)) { const title = TJ.BOOKS[i], entry = targumOf?.(title);
+      tjBooks.set(i, Promise.all([load(TJ.file(title), () => window.TARGUM_JONATHAN_MORPH?.[title]), entry && readRel(entry.rel)]).then(([D, src]) => ({title, D, rel:entry?.rel, version:entry?.versionTitle || '', verses:(src?.text || []).map(ch => ch.map(TJ.words)), rows:[...TJ.parts(D)]})).catch(e => { tjBooks.delete(i); throw e; })); } return tjBooks.get(i); };
+    async function runTargum(my, G, q, qm, onlyBook) {
+      if (I18N.lang !== 'de') await load('targum-lex.js', () => window.TARGUM_LEX).catch(() => null);
+      const list = await Promise.all((onlyBook == null ? TJ.BOOKS.map((_, i) => i) : [onlyBook]).map(tjBook)); if (my !== token) return;
+      const has = Object.keys(G).length, cache = new Map(), ok = tag => { if (!has) return true; if (!cache.has(tag)) cache.set(tag, gramTest(G, TJ.gram(tag))); return cache.get(tag); }, hits = [], lem = new Map(), isLem = l => { if (!lem.has(l)) lem.set(l, qm(l)); return lem.get(l); };
+      list.forEach((b, k) => { const book = onlyBook ?? k; for (const p of b.rows) {
+        if (!ok(p.tag)) continue; const ws = b.verses[p.c]?.[p.v] || [], word = ws[p.w] || '', form = word.slice(p.at, p.at + p.len);
+        if (q && !isLem(p.lex[0]) && !qm(form) && !(p.lex[0].length > 1 && qm(word))) continue;
+        const d = TJ.describe(p.tag, t), gloss = I18N.lang !== 'de' && (p.lex[4] || window.TARGUM_LEX?.[p.lex[3]]?.[2]) || p.lex[2];
+        hits.push({book, head:p.lex[0], gloss, tl:p.lex[3], form, desc:[...d.main, ...(d.suffix ? [t('Suffix') + ' ' + d.suffix.join(' ')] : [])].join(' · '), version:b.version, rel:b.rel, path:[p.c, p.v], locPath:[p.c], label:String(p.v + 1), where:`${p.c + 1}:${p.v + 1} · ${t('Wort')} ${p.w + 1}`,
+          ctx:() => { const from = Math.max(0, p.w - 5), to = Math.min(ws.length, p.w + 6); return {before:(from > 0 ? '… ' : '') + ws.slice(from, p.w).join(' ') + ' ', hit:word, after:' ' + ws.slice(p.w + 1, to).join(' ') + (to < ws.length ? ' …' : '')}; }});
+      } });
+      return show(my, hits, '', i => TJ.BOOKS[i], true);
+    }
     const RAB = {mishnah:'Mishnah', tosefta:'Tosefta'};
-    const NOTES = {mishnah:'Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.',
+    const NOTES = {targum:'Durchsucht den Targum Jonathan (Josua bis Maleachi) nach Safrans Wortbestimmung, 2026 mit Claude Wort für Wort gelesen. Gesucht wird nach Grundform oder Wortform.',
+      mishnah:'Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.',
       tosefta:'Durchsucht die Tosefta (Wiener Handschrift) nach Safrans Wortbestimmung. Die Bestimmungen sind Vorschläge (Regel, Kontext, Übertragung); der Prüfstand steht an jedem Treffer.',
       talmud:'Durchsucht Safrans Wortbestimmung des Talmud. Die Bestimmungen sind Vorschläge (KI und maschineller Vergleich); „Herkunft“ schränkt auf besser gestützte Lesungen ein.'};
     async function fillBooks() {
       const c = corpus(); applyCaps(c); tierBar.hidden = true;
-      if (note) note.textContent = !c ? noteTanach : t(NOTES[RAB[c] ? c : 'talmud']);
+      if (note) note.textContent = !c ? noteTanach : t(NOTES[RAB[c] || c === 'targum' ? c : 'talmud']);
       if (!c) { const sx = $('#sxBook'); book.replaceChildren(...[...sx.options].map(o => o.cloneNode(true))); return; }
+      if (c === 'targum') { book.innerHTML = `<option value="">${esc(t('Alle Bücher'))}</option>` + TJ.BOOKS.map((b, i) => `<option value="${i}">${esc(b)}</option>`).join(''); return; }
       book.innerHTML = `<option value="">${esc(t('Alle Traktate'))}</option>`;
       if (RAB[c]) { const {D} = await getMT(); if (corpus() !== c) return;
         book.innerHTML += D.works.map((w, i) => [w, i]).filter(([w]) => w[3] === RAB[c]).map(([w, i]) => `<option value="${i}">${esc(w[0].replace(/^(Mishnah|Tosefta) /, '').replace(/ \(Lieberman\)$/, ''))}</option>`).join(''); return; }
@@ -89,7 +114,7 @@ window.LibraryTalmudSearch = (() => {
     const short = s => s.replace(/^Jerusalem Talmud /, t('Jeruschalmi') + ' ').replace(/ \(Lieberman\)$/, '');
     let token = 0;
     // Treffer → gewohnte Ergebnisanzeige (Verteilung, Bücherleiste, Export, „Als Lesetext“, „Treffer sammeln“)
-    function show(my, hits, info, bookName, more) {
+    function show(my, hits, info, bookName, books) { // books: Bücher statt Traktate
       const byBook = new Map(), tierN = [0, 0, 0, 0];
       for (const h of hits) { byBook.set(h.book, (byBook.get(h.book) || 0) + 1); if (h.tier != null) tierN[h.tier]++; }
       const sel = hits.filter(h => h.tier == null || tiersOn.has(h.tier)), counts = new Map(); for (const h of sel) counts.set(h.book, (counts.get(h.book) || 0) + 1);
@@ -98,12 +123,12 @@ window.LibraryTalmudSearch = (() => {
       tierBar.hidden = !hits.some(h => h.tier != null);
       tierBar.innerHTML = `<span class="muted">${esc(t('Herkunft'))}:</span> ` + TIERS.map((l, i) => tierN[i] ? `<button type="button" class="tsTier t${i}" data-tier="${i}" aria-pressed="${tiersOn.has(i)}">${esc(t(l))} <small>${tierN[i].toLocaleString(I18N.loc)}</small></button>` : '').join(' ');
       const results = shown.map(h => ({external:true, kind:'he', title:bookName(h.book), versionTitle:h.version || '', rel:h.rel, path:h.path, loc:{path:h.locPath, label:h.label}, where:h.where,
-        note:`<bdi lang="he">${esc(h.head)}</bdi>${h.lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''}${h.code ? ' · ' + esc(desc(h.code)) : ''}`, head:h.head, tier:h.tier, tierLabel:h.tier != null ? TIERS[h.tier] : '',
+        tl:h.tl, note:h.desc != null ? `<bdi lang="arc">${esc(h.head)}</bdi> (${esc(h.gloss)}) · ${esc(h.desc)}` : `<bdi lang="he">${esc(h.head)}</bdi>${h.lang === 'A' ? ' (' + esc(t('aram.')) + ')' : ''}${h.code ? ' · ' + esc(desc(h.code)) : ''}`, head:h.desc != null && !h.tl ? '' : h.head, tier:h.tier, tierLabel:h.tier != null ? TIERS[h.tier] : '',
         snippet:{before:'', hit:h.form || '', after:''}, words:h.form ? [h.form] : [], ctx:h.ctx}));
       const stats = [...counts].map(([b, n]) => ({title:bookName(b), n}));
       const titleToBook = new Map([...counts.keys()].map(b => [bookName(b), b]));
       ui.showExternal({results, stats, onlyTitle:onlyBook && stats.length ? stats[0].title : null, dist:stats.map(x => ({t:x.title, v:'', k:'he', h:x.n, o:x.n})), query:$('#gQuery').value.trim(),
-        info:t('{} Wortvorkommen · {} Traktate', sel.length.toLocaleString(I18N.loc), counts.size) + (sel.length > shown.length ? ' · ' + t('Gezeigt: je Traktat die ersten 25; Traktat wählen, um alle zu sehen.') : '') + (info ? ' · ' + info : ''),
+        info:t(books ? '{} Wortvorkommen · {} Bücher' : '{} Wortvorkommen · {} Traktate', sel.length.toLocaleString(I18N.loc), counts.size) + (sel.length > shown.length ? ' · ' + t(books ? 'Gezeigt: je Buch die ersten 25; Buch wählen, um alle zu sehen.' : 'Gezeigt: je Traktat die ersten 25; Traktat wählen, um alle zu sehen.') : '') + (info ? ' · ' + info : ''),
         onBook:title => { const b = title == null ? null : titleToBook.get(title); book.value = b == null ? '' : String(b); run(); }});
       // Satzausschnitt nachladen
       results.slice(0, 300).forEach((r, i) => { Promise.resolve(r.ctx?.()).then(sn => { if (my === token && sn) ui.setSnippet(i, sn); }).catch(() => {}); });
@@ -116,6 +141,7 @@ window.LibraryTalmudSearch = (() => {
       // Platzhalter: * beliebig viele, ? genau ein Buchstabe (auf Konsonanten)
       const wild = /[*?]/.test(q) ? new RegExp('^' + q.split('').map(ch => ch === '*' ? '.*' : ch === '?' ? '.' : fold(ch)).join('') + '$') : null;
       const qm = x => wild ? wild.test(fold(x)) : fold(x) === qf;
+      if (c === 'targum') return runTargum(my, G, q, qm, onlyBook);
       if (RAB[c]) {
         const {D, byCorpus, forms} = await getMT(); if (my !== token) return;
         const hits = byCorpus[RAB[c]].filter(h => (onlyBook == null || h.w === onlyBook) && (!q || qm(h.head) || qm(h.form)) && ok(h.code)).map(h => {

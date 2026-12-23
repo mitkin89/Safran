@@ -226,8 +226,8 @@ window.LibraryWordPopup = (() => {
     };
   }
   // Targum Jonathan: Wörter bestimmter Bücher nach targum-jonathan-morph/<Buch>.js anklickbar machen (Teile einzeln, Karte fürs ganze Wort)
-  const TJ_BOOKS = new Set(['Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi']), tjP = new Map();
-  const loadTj = title => { if (!tjP.has(title)) tjP.set(title, lazyScript('targum-jonathan-morph/' + title.replace(/ /g, '_') + '.js', () => window.TARGUM_JONATHAN_MORPH?.[title]).catch(() => { tjP.delete(title); return null; })); return tjP.get(title); };
+  const TJ = window.TargumJonathanForms, TJ_BOOKS = new Set(TJ?.BOOKS), tjP = new Map();
+  const loadTj = title => { if (!tjP.has(title)) tjP.set(title, lazyScript(TJ.file(title), () => window.TARGUM_JONATHAN_MORPH?.[title]).catch(() => { tjP.delete(title); return null; })); return tjP.get(title); };
   async function decorateTargumJonathan() {
     const view = reader.view, title = view?.group?.title, path = view?.sections?.[view.idx]?.path; if (!TJ_BOOKS.has(title) || !Number.isInteger(path?.[0])) return;
     const cells = $$('#rOut .cell[data-rel]').filter(c => c.dataset.rel.includes('/Targum Jonathan (Mikraot Gedolot')); if (!cells.length) return;
@@ -246,28 +246,18 @@ window.LibraryWordPopup = (() => {
       }
     }
   }
-  const TJ_SP = { ...T_SP, numr: 'Zahlwort', nega: 'Verneinung', rela: 'Relativpartikel', inrg: 'Fragewort', prps: 'Personalpronomen', prde: 'Demonstrativpronomen', prin: 'Fragepronomen' };
-  const TJ_VS = { G: 'Peal', D: 'Pael', C: 'Aphel', Gt: 'Itpeel', Dt: 'Itpaal', Ct: 'Ittaphal', Sh: 'Schaphel', Sht: 'Ischtaphal', PO: 'Polel', POT: 'Itpolel', Q: 'Vierradikalig', Qt: 'Vierradikalig reflexiv' };
-  const TJ_VT = { perf: 'Perfekt', impf: 'Imperfekt', impv: 'Imperativ', inf: 'Infinitiv', ptca: 'Partizip', ptcp: 'Partizip passiv' }, TJ_ST = { a: 'Absolutus', c: 'Constructus', e: 'Emphaticus', s: 'mit Suffix' };
-  const TJ_G = { m: 'maskulin', f: 'feminin' }, TJ_N = { s: 'Singular', p: 'Plural' };
-  function tjDescribe(tag) {
-    const t = s => I18N.t(s), [main, suffix] = tag.split('~'), x = main.split('.'), pgn = s => { const m = /^([123])?([mfc])?([sp])$/.exec(s || ''); return m ? [m[1] && t(m[1] + '. Person'), t(TJ_G[m[2]] || ''), t(TJ_N[m[3]])].filter(Boolean) : []; };
-    const out = [t(TJ_SP[x[0]] || x[0])];
-    if (x[0] === 'verb') out.push(t(TJ_VS[x[1]] || x[1]), t(TJ_VT[x[2]] || x[2]), ...pgn(x[3]), ...(x[4] ? [t(TJ_ST[x[4]])] : []));
-    else if (x[0] === 'numr') out.push(t(TJ_G[x[1]]), t(TJ_ST[x[2]])); else out.push(...pgn(x[1]), ...(x[2] ? [t(TJ_ST[x[2]])] : []));
-    return { main: out, suffix: suffix ? pgn(suffix) : null };
-  }
   function showTargumJonathanWord(w) {
     const box = w.closest('.tjw'), D = window.TARGUM_JONATHAN_MORPH[reader.view.group.title], note = I18N.lang !== 'de' && D.E?.[box.dataset.at] || D.N[box.dataset.at]; box.querySelectorAll('.wt').forEach(x => x.classList.add('sel'));
-    const parts = [...box.querySelectorAll('.wt')].map(p => ({ text: p.textContent, l: D.L[+p.dataset.tj], d: tjDescribe(p.dataset.m), on: p === w }));
+    const parts = [...box.querySelectorAll('.wt')].map(p => ({ text: p.textContent, l: D.L[+p.dataset.tj], d: TJ.describe(p.dataset.m, x => I18N.t(x)), m: p.dataset.m, on: p === w }));
     const best = parts.find(p => p.on && p.l[0].length > 1) || parts.reduce((a, p) => p.l[0].length > a.l[0].length ? p : a), gloss = l => I18N.lang !== 'de' && (l[4] || window.TARGUM_LEX?.[l[3]]?.[2]) || l[2];
     wpop = document.createElement('div'); wpop.id = 'wpop';
-    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${best.l[3] ? `<button class="wforms wtcard" data-tl="${esc(best.l[3])}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(best.l[3])}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>` : ''}`;
+    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${window.__safranSearchForm ? `<button class="wtsearch">${esc(I18N.t('Alle Stellen im Targum Jonathan'))}</button>` : ''}${best.l[3] ? `<button class="wforms wtcard" data-tl="${esc(best.l[3])}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(best.l[3])}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>` : ''}`;
     (w.closest('dialog[open]') || document.body).appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
     let y = r.bottom + 6; if (y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 6); wpop.style.top = y + 'px';
     wpop.onclick = ev => { if (ev.target.closest('.wx')) closeWpop(); const b = ev.target.closest('.wdict'); if (b) openDict(b.dataset.q);
+      if (ev.target.closest('.wtsearch')) { const g = TJ.gram(best.m); closeWpop(); window.__safranSearchForm({ lemma: best.l[0], corpus: 'targum', fields: { gPos: g.code } }); return; }
       const card = ev.target.closest('.wtcard, .wttable'); if (card) { closeWpop(); openTForms(card.dataset.tl, { form: best.text }, card.classList.contains('wttable') ? 'forms' : 'card'); } };
   }
   // Qumran (ETCBC DSS): data-l = Lemma, data-m = Wortart.Stamm.Zeit.Person.Genus.Numerus.Status ('-' = ohne Angabe)

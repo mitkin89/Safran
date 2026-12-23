@@ -200,6 +200,8 @@ window.LibrarySearch = (() => {
       label.querySelector('select').id = 'sx' + id;
       $('#sxGrammar').append(label);
     }
+    // gleiche Kürzel stehen im Hebräischen und Aramäischen für verschiedene Stämme (P: Pu‘al/Itpa‘al): die im Korpus wählbare Angabe nehmen
+    const gPick = (el, v) => { if (!el || !v) return; const o = [...el.options].find(x => x.value === v && !x.disabled); if (o) o.selected = true; };
     function gramParams(prefix = '') {
       const g = {}; let any = false;
       for (const [k, id] of Object.entries(GRAM_IDS)) { const el = $('#' + prefix + id); const v = el ? el.value : ''; g[k] = v; if (v) any = true; }
@@ -352,7 +354,7 @@ window.LibrarySearch = (() => {
         $('#sxKinds [data-syntax-kind="'+(record.type==='word'?'word':'clause')+'"]').click();
         if(record.type==='word')await window.LibraryTalmudSearch?.setCorpus?.(record.corpus||''); // gespeichertes Muster: Korpus zuerst, dann dessen Bücher
         $(selector).value=record.book;
-        const setGram=(gram,prefix='')=>{for(const [key,id]of Object.entries(GRAM_IDS))$('#'+prefix+id).value=gram?.[key]||'';};
+        const setGram=(gram,prefix='')=>{for(const [key,id]of Object.entries(GRAM_IDS)){const el=$('#'+prefix+id);el.value='';gPick(el,gram?.[key]);}};
         if(record.type==='word'){$('#gQuery').value=record.query;setGram(record.gram);$('#gError').hidden=true;return;}
         $('#sxAdvanced').checked=record.type==='advanced';$('#sxAdvanced').onchange();
         if(record.type==='advanced'){if(!syntaxBuilder.set(record.pattern))throw Error('Ungültiges Suchmuster.');return;}
@@ -643,7 +645,7 @@ window.LibrarySearch = (() => {
         else if (pos === 'N' || pos === 'A') Object.assign(f, { gPos: pos === 'N' ? (main[1] === 'p' ? 'Np' : main[1] === 'g' ? 'Ng' : 'Nc') : 'A', gGender: main[2], gNumber: main[3], gState: main[4] });
         else if (pos) f.gPos = pos;
         if (fields) { for (const k of Object.keys(f)) delete f[k]; Object.assign(f, fields); } // ausdrücklich gewählte Merkmale (gefilterte Wortkarte)
-        for (const [id, v] of Object.entries(f)) { const el = $('#' + id); if (el && v && [...el.options].some(o => o.value === v && !o.disabled)) el.value = v; }
+        for (const [id, v] of Object.entries(f)) { gPick($('#' + id), v); }
         $('#gGo').click();
       },
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),

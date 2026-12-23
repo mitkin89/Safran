@@ -2,7 +2,7 @@
 'use strict';
 const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), path = require('path'), root = path.join(__dirname, '..');
 global.window = global.window || {}; const load = f => (0, eval)(fs.readFileSync(path.join(root, f), 'utf8'));
-load('targum-lex.js');
+load('targum-lex.js'); const TJ = require('../targum-jonathan-forms');
 const books = fs.readdirSync(path.join(root, 'targum-jonathan-morph')).filter(f => f.endsWith('.js'));
 let total = 0;
 for (const f of books) test(f, () => {
@@ -17,6 +17,16 @@ for (const f of books) test(f, () => {
   Object.keys(D.N).forEach(k => { const [c, v, w] = k.split(/[:.]/); assert(D.V[c - 1][v - 1].split(' ')[w - 1], k); });
   assert.deepStrictEqual(Object.keys(D.E), Object.keys(D.N)); Object.entries(D.E).forEach(([k, e]) => { assert.strictEqual(e[0], D.N[k][0], k); assert(!/[„‚]|\b(?:Vokale|gemeint|verschrieben|nicht|oder|und|für|wie|nach)\b/.test(e), `${title} ${k}: ${e}`); });
   total += n;
-  assert(fs.readFileSync(path.join(root, 'library-word-popup.js'), 'utf8').includes(`'${title}'`), title + ' in TJ_BOOKS');
+  assert(TJ.BOOKS.includes(title) && 'targum-jonathan-morph/' + f === TJ.file(title), title); assert.deepStrictEqual(text.flat().map(TJ.words).map(w => w.length), D.V.flat().map(v => v.split(' ').length));
+  D.T.forEach(tag => { const g = TJ.gram(tag), d = TJ.describe(tag, x => x); assert(d.main.every(x => x && !/^[a-z]/.test(x) || /^(maskulin|feminin|mit Suffix)$/.test(x)), tag); assert(g.code && (g.pos !== 'V' || g.stem && g.tense), tag); });
 });
 test('alle 21 Bücher von Josua bis Maleachi vollständig', () => { assert.strictEqual(books.length, 21); assert.strictEqual(total, 157682); });
+
+test('Grammatiksuche: Itpaal, Suffix und Grundform finden die richtigen Wortteile', () => {
+  load('library-talmud-search.js'); const { gramTest } = window.LibraryTalmudSearch, D = window.TARGUM_JONATHAN_MORPH, find = (book, lemma, G) => [...TJ.parts(D[book])].filter(p => (!lemma || p.lex[0] === lemma) && gramTest(G, TJ.gram(p.tag)));
+  assert.strictEqual(find('Jonah', '', { pos: 'V', stem: 'Sht' }).length, 2); assert(find('Jeremiah', '', { stem: 'QU' }).every(p => p.tag.startsWith('verb.Q.')) && find('Jeremiah', '', { stem: 'QU' }).length === 35);
+  const refl = find('Jeremiah', '', { pos: 'V', stem: 'P' }); assert(refl.length > 100 && refl.every(p => p.tag.startsWith('verb.Dt.')));
+  const inf = find('Isaiah', 'תוב', { tense: 'I' }); assert(inf.length && inf.every(p => p.tag.includes('.inf')));
+  assert(find('Isaiah', '', { pos: 'Nc', suffix: '1', state: 'c' }).length === 0); // mit Suffix steht kein eigener Status
+  assert.strictEqual(new Set(TJ.BOOKS).size, 21);
+});
