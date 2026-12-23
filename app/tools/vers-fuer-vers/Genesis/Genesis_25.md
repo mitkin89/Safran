@@ -1,6 +1,6 @@
 # Genesis 25 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel schließt die Geschichte Abrahams ab und eröffnet die seiner Enkel. Zwei Stammbäume, der Söhne Keturas und der Söhne Ismaels, umrahmen den Bericht von seinem Tod. Sie zeigen, dass Gottes Zusage vieler Völker sich erfüllt (Sarna). Danach folgen die Geburt von Esau und Jakob und der Verkauf des Erstgeburtsrechts.
 
@@ -17,6 +17,7 @@ Die Namen stehen für Stämme und Orte von Südarabien bis Nordsyrien (Sarna). A
 **5–6 Isaak erbt alles, die übrigen Söhne erhalten Geschenke und ziehen fort.**
 Abraham ordnet seine Nachfolge zu Lebzeiten, damit niemand Isaak das Erbe streitig macht (Sarna, Daʿat Mikra). Daʿat Mikra denkt vor allem an das Land Kanaan, das Gott Isaak zugesagt hat (17,19–21). Zu den Beschenkten zählt Daʿat Mikra neben Keturas Söhnen auch Ismael. Ähnlich verfuhr später König Joschafat mit seinen Söhnen (2 Chr 21,3). Nach Gesetzen des alten Orients hatten Söhne von Nebenfrauen nur Anspruch, wenn der Vater sie ausdrücklich anerkannte. Die Geschenke wären dann eine freiwillige Geste oder eine Abfindung (Sarna).
 - *Wo liegt das „Land des Ostens“?* Nach Luzzatto in Arabien, nicht in Aram. Daʿat Mikra setzt es mit Paddan-Aram gleich. Sarna erwägt ein bestimmtes Land namens Kedem oder allgemein die Gebiete im Osten.
+- *Zum Hintergrund:* Schon die Gesetze des Lipit-Ischtar (20./19. Jahrhundert v.) behalten das Haupterbe den Söhnen der ersten Frau vor. Andere Söhne werden gesondert behandelt. Kitchen vergleicht damit Abrahams Regelung.
 
 **7 Abraham wird 175 Jahre alt.**
 Genau hundert Jahre hat er im Land gelebt (vgl. 12,4). Der Zeitfolge nach steht die Nachricht zu früh, denn Esau und Jakob waren bei seinem Tod schon fünfzehn (Daʿat Mikra, Sarna). Die Tora beendet gern das Leben des Vaters, bevor sie vom Sohn erzählt (Daʿat Mikra).
@@ -82,6 +83,7 @@ Beide Merkmale spielen auf Namen an: „rötlich“ auf Edom, „Haar“ auf das
 
 **26 Der Zweite hält Esaus Ferse. Er heißt Jakob.**
 Der Griff nach der „Ferse“ (hebräisch „Akew“) wirkt, als wolle er dem Bruder zuvorkommen (Sarna, Daʿat Mikra; vgl. Hos 12,4). Er wird zum Bild für das Verhältnis der beiden (Alter). Ursprünglich bedeutete der Name wohl „Gott möge schützen“ (Sarna, ähnlich Alter und Daʿat Mikra). Erst durch die Angabe, dass Isaak nun sechzig ist, erfährt der Leser, wie lange Rebekka gewartet hat (Alter).
+- *Zum Hintergrund:* „Jakob“, „Isaak“ und „Ismael“ sind im Hebräischen aus einer Verbform gebildet. Solche Namen gab es immer, doch nie so häufig wie im frühen 2. Jahrtausend v. Kitchen sieht darin eine Stütze für diese Datierung, andere Forscher bestreiten das.
 
 **27 Esau wird Jäger, Jakob bleibt bei den Zelten.**
 Auf die Jagd sah man in Israel eher herab. Außer Esau wird nur Nimrod als Jäger mit Namen genannt (10,9; Sarna). „In Zelten wohnen“ heißt, als Hirte zu leben (Luzzatto, Sarna, Daʿat Mikra). Der Midrasch denkt an die Zelte des Lernens (Daʿat Mikra).

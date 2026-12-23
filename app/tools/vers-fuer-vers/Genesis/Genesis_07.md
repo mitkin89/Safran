@@ -1,6 +1,6 @@
 # Genesis 7 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Arche ist fertig. Noah geht mit seiner Familie und den Tieren hinein, dann beginnt die Flut, und alles Leben auf dem Land geht zugrunde. Alter, Sarna und Daʿat Mikra lesen das Geschehen als Umkehrung der Schöpfung: Was in Kapitel 1 getrennt wurde, fließt wieder zusammen.
 
@@ -10,7 +10,7 @@ Was der Erzähler in 6,9 über Noah gesagt hat, bestätigt Gott nun selbst (Alte
 
 **2 Von den reinen Tieren soll er je sieben Paare nehmen, von den anderen je eines.**
 „Rein“ bedeutet hier: als Opfer geeignet. Darin sind sich alle fünf Kommentare einig. Um Speisegesetze geht es nicht, denn Fleisch wird erst in 9,3 erlaubt (Sarna, ähnlich Cassuto). Wozu die zusätzlichen Tiere dienen, zeigt sich nach der Flut, wenn Noah opfert (8,20).
-- *Warum war in 6,19–20 nur von je zwei die Rede?* Alter sieht zwei Fassungen der Fluterzählung, die nicht ganz ausgeglichen sind. Für Cassuto und Daʿat Mikra kommt ein neues Gebot zum ersten hinzu: Die Paare finden sich von selbst ein, die sieben Paare nimmt Noah aus seinen eigenen Herden. Sarna gibt die Erklärung derer wieder, die keine zwei Quellen annehmen: Ein Paar genügt für den Fortbestand der Art, die übrigen sind für das Opfer.
+- *Warum war in 6,19–20 nur von je zwei die Rede?* Für Cassuto und Daʿat Mikra kommt ein neues Gebot zum ersten hinzu: Die Paare finden sich von selbst ein, die sieben Paare nimmt Noah aus seinen eigenen Herden. Sarna gibt eine weitere Erklärung wieder: Ein Paar genügt für den Fortbestand der Art, die übrigen sind für das Opfer.
 - *Haben die sieben Paare noch einen anderen Zweck?* Luzzatto führt zwei weitere Gründe an: Diese Tiere werden gewöhnlich gegessen, und weil sie Raubtieren zur Beute fallen, wäre ihre Art sonst ausgestorben.
 
 **3 Auch von den Vögeln sollen es sieben Paare sein.**
@@ -42,6 +42,7 @@ Die Ankündigung aus Vers 4 trifft ein. Sprachlich kann der siebte Tag selbst od
 Das Wasser kommt von unten und von oben. Damit fällt die Trennung der Wasser vom zweiten Schöpfungstag (1,6–7), und die Welt sinkt ins Chaos zurück (Alter, Sarna, Daʿat Mikra). Das genaue Datum gibt dem Ereignis Gewicht (Alter, Daʿat Mikra). Gezählt wird nach Noahs Lebensjahren, wie sonst nach den Jahren eines Königs, denn mit ihm beginnt die neue Menschheit (Cassuto, Daʿat Mikra).
 - *Welcher Monat ist der zweite?* Schon Rabbi Elieser und Rabbi Jehoschua stritten darüber. Luzzatto nimmt den Ijar im Frühling an, weil die Tora ab Nisan zählt. Cassuto entscheidet sich für den Marcheschwan im Herbst, wenn die Regenzeit beginnt. Daʿat Mikra stellt beide Ansichten vor, Sarna ebenso, doch er findet in 8,22 einen Hinweis auf den Herbst.
 - *Stammt der dichterische Satz aus einem älteren Lied?* Cassuto hält das für möglich. Alter findet die Annahme unnötig, denn biblische Erzähler gehen an wichtigen Stellen oft selbst in Verse über.
+- *Zum Hintergrund:* Für Sumerer und Babylonier trennte die Flut zwei Abschnitte ihrer Königsgeschichte. Kitchen vermutet dahinter die Erinnerung an eine wirkliche, besonders schwere Überschwemmung; der Assyriologe W. W. Hallo setzt eine solche um 2900 v. an.
 
 **12 Vierzig Tage und vierzig Nächte fällt Regen.**
 Die mesopotamische Überlieferung kennt eine Flut von nur sieben Tagen; die lange Dauer macht die Folgen begreiflicher (Cassuto).

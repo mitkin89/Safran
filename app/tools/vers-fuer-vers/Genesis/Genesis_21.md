@@ -1,6 +1,6 @@
 # Genesis 21 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Isaak, der lange verheißene Sohn, wird geboren. Bald darauf müssen Hagar und Ismael das Haus verlassen, und Gott rettet sie in der Wüste. Am Ende schließt Abraham in Beerscheba einen Vertrag mit Abimelech. So geht es im ganzen Kapitel darum, wer Abrahams Erbe ist und welchen Platz er im Land hat.
 
@@ -78,6 +78,7 @@ Paran liegt am südlichen Rand des Landes (Daʿat Mikra). Hagar sucht die Frau i
 **22 Abimelech und sein Heerführer Pichol kommen zu Abraham.**
 Die Erzählung aus Kapitel 20 geht weiter. Abraham durfte sich im Land niederlassen, und nun ist sein Erfolg nicht mehr zu übersehen (Alter). Dass der Heerführer mitkommt, zeigt die Macht des Königs (Daʿat Mikra). Sarna denkt sogar an einen Kriegszug. Der Königstitel fehlt hier, und Abraham verhandelt als Gleichgestellter, sicherer als bei früheren Begegnungen mit Herrschern (Sarna).
 - *Warum gerade „zu jener Zeit“?* Daʿat Mikra führt eine Erklärung an, nach der Ismaels Verstoßung die Nachbarn beunruhigte. Wer so streng handeln konnte, mit dem wollte man sich lieber vertraglich absichern. Auch Sarna setzt die Szene kurz nach der Verstoßung an, versteht die Worte aber nur als Zeitangabe.
+- *Zum Hintergrund:* Der Name Pichol ist weder westsemitisch noch ägyptisch. Kitchen hält eine Herkunft aus der Ägäis oder aus Anatolien für gut möglich, wo ähnliche Namen belegt sind.
 
 **23 Abimelech verlangt einen Schwur auf gegenseitige Treue.**
 Er erinnert an die Güte, die er Abraham erwiesen hat (20,14–16). Sarna versteht den Vorschlag als Abkommen, einander nicht anzugreifen.
@@ -97,12 +98,14 @@ Er weist auch darauf hin, dass Abraham ihm nichts gesagt habe. Daʿat Mikra vert
 **28–30 Sieben Lämmer sollen bezeugen, dass Abraham den Brunnen gegraben hat.**
 Für Sarna ist die Annahme der Tiere ein öffentlicher Rechtsakt: Der Brunnen gehört Abraham, als sein erster Besitz im verheißenen Land. Luzzatto betont das Gedächtnis: Wer an den Bund denkt, denkt auch an die Lämmer und damit an den Brunnen. Daʿat Mikra vergleicht den Schuh, der in Rut 4,7 ein Geschäft bekräftigt.
 - *Gehören sie zu den Tieren aus V. 27?* Luzzatto und Sarna trennen beide Gaben. Daʿat Mikra lässt es offen.
+- *Zum Hintergrund:* Verträge aus Mari und Tell Leilan (frühes 2. Jahrtausend v.) nennen Zeugen, Eid und Bestimmungen. Kitchen findet diese Teile auch hier wieder: die Lämmer als Zeugen, das Recht am Brunnen, den Schwur in V. 31.
 
 **31 Der Ort heißt Beerscheba.**
 Der erste Teil des Namens bedeutet „Brunnen“, der zweite klingt an „sieben“ und an „schwören“ an. Die Erzählung verbindet beides (Alter, Sarna, Daʿat Mikra). Auch die Namen Abraham und Abimelech kommen im Abschnitt je siebenmal vor (Sarna). In 26,33 wird der Name noch einmal erklärt, dort für die Stadt, hier nach Daʿat Mikra für die Gegend.
+- *Erklärt der Vers den Namen doppelt?* Kitchen bestreitet es. Er versteht den Ort nur als „Brunnen der Sieben“, nach den Lämmern. Die zweite Vershälfte nenne keinen Grund, sondern den Zeitpunkt: „als“ beide dort schworen.
 
 **32 Abimelech und Pichol kehren ins Land der Philister zurück.**
-- *Gab es damals schon Philister?* Alter weist darauf hin, dass sie erst Jahrhunderte später aus Kreta kamen. Vielleicht verwendet der Erzähler nur den Namen, den seine Hörer für die Gegend kannten.
+- *Gab es damals schon Philister?* Alter weist darauf hin, dass sie erst Jahrhunderte später aus Kreta kamen. Vielleicht verwendet der Erzähler nur den Namen, den seine Hörer für die Gegend kannten. Ähnlich Kitchen: „Philister“ habe eine ältere Bezeichnung ersetzt, vielleicht „Kaftoriter“. Kretische Keramik und Wandmalerei in Kanaan belegen für ihn frühe Verbindungen zur Ägäis. Der Name „Philister“ selbst ist erst ab etwa 1180 v. bezeugt.
 - *Gehörte Beerscheba dazu?* Ja, meint Luzzatto, am Rand: Der König kehrt ins Landesinnere zurück. Daʿat Mikra schließt aus dem Vers das Gegenteil.
 
 **33 Abraham pflanzt eine Tamariske und ruft den Namen des Ewigen an.**

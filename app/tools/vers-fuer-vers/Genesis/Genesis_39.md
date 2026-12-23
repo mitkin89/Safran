@@ -1,12 +1,13 @@
 # Genesis 39 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef steigt im Haus seines ägyptischen Herrn auf, wird von dessen Frau bedrängt, verleumdet und eingesperrt. Anfang und Schluss des Kapitels entsprechen einander: Zweimal wird Josef ein Haus anvertraut, zweimal heißt es, der Ewige sei mit ihm.
 
 **1 Josef wird nach Ägypten gebracht, und Potifar kauft ihn.**
 Nach dem Kapitel über Juda knüpft der Vers wieder an 37,36 an (Daʿat Mikra, Sarna). Beide hören im betonten Wort „Ägypter“ schon die spätere Knechtschaft Israels.
 - *Wer verkauft ihn?* Hier sind es Ismaeliter, in 37,36 Midianiter. Daʿat Mikra hält beide für dieselbe Gruppe, denn „Ismaeliter“ könne auch verwandte Wüstenvölker bezeichnen.
+- *Warum wird Potifar „Ägypter“ genannt?* Kitchen erwägt einen sachlichen Grund: Im östlichen Delta lebten vom 19. bis ins 16. Jahrhundert v. viele Kanaanäer, wie Grabungen zeigen. Ein Ägypter war dort nicht selbstverständlich.
 
 **2 Der Ewige ist mit Josef, und alles gelingt ihm.**
 Er darf im Haus bleiben und muss nicht aufs Feld. Das ist sein erster Aufstieg (Luzzatto, Sarna). Luzzatto schreibt ihn noch nicht Potifar zu, der den neuen Sklaven kaum beachtet habe.
@@ -18,6 +19,7 @@ Er schließt aus Josefs Tüchtigkeit auf göttliche Hilfe (Sarna). Ähnlich urte
 
 **4 Josef wird persönlicher Diener und dann Verwalter des Hauses.**
 Das Wort für seinen Dienst klingt vornehmer als das übliche Wort für Sklavenarbeit (Luzzatto). Das Amt des Hausverwalters ist auch aus ägyptischen Texten bekannt (Sarna).
+- *Zum Hintergrund:* Kitchen ordnet Josefs zwei Stufen ägyptischen Titeln zu: erst Diener „im Haus“, dann Hausverwalter. Der erste Titel ist vor allem bis ins frühe 2. Jahrtausend v. belegt, der zweite auch später.
 
 **5 Um Josefs willen wird das Haus des Ägypters gesegnet.**
 Dasselbe hatte Jakob bei Laban bewirkt (30,27.30). Daʿat Mikra erinnert zudem an die Zusage an Abraham (12,3). „Im Haus und auf dem Feld“ heißt: überall (Sarna).

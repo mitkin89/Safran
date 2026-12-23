@@ -1,6 +1,6 @@
 # Genesis 50 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das letzte Kapitel der Genesis erzählt von zwei Todesfällen. Jakob wird mit großen Ehren nach Kanaan gebracht, Josef bleibt vorerst in einem Sarg in Ägypten. Dazwischen bricht die alte Schuld der Brüder noch einmal auf, und Josef nimmt ihnen die Angst. Am Ende steht die Zusage, dass Gott Israel aus Ägypten führen wird.
 
@@ -10,6 +10,7 @@ Umarmung, Tränen und Kuss kennt der Leser schon von Josef (Alter). Daʿat Mikra
 
 **2 Josef lässt Jakob von Ärzten einbalsamieren.**
 Der Leichnam muss den weiten Weg nach Kanaan überstehen (Luzzatto, Alter, Sarna). Alter nennt zusätzlich den Rang des Vaters. In Ägypten gehörte dieser Brauch zum Glauben an das Fortleben nach dem Tod. Hier hat er keine religiöse Bedeutung. Dazu passt nach Sarna, dass Josef Ärzte beauftragt und keine Totenpriester.
+- *Zum Hintergrund:* Unter Semiten war es nach Kitchen üblich, bei einer Überführung zu warten, bis nur noch die Gebeine übrig waren. Josef wählt stattdessen das ägyptische Verfahren, das in Kanaan nicht gebräuchlich war.
 
 **3 Vierzig Tage dauert das Einbalsamieren, siebzig Tage weint Ägypten.**
 Ägypten weint Josef zu Ehren (Luzzatto). Jakob erhält königliche Ehren (Sarna).
@@ -76,6 +77,7 @@ Erst mit diesen freundlichen Worten ist die Versöhnung abgeschlossen (Daʿat Mi
 
 **22 Josef wird hundertzehn Jahre alt.**
 In Ägypten galt diese Zahl als ideale Lebenszeit, in Israel hundertzwanzig (Alter, Sarna). Josef lebt kürzer als die Erzväter, regiert aber achtzig Jahre, länger als jeder andere in der Bibel genannte Herrscher (Daʿat Mikra).
+- *Zum Hintergrund:* Das Ideal der 110 Jahre ist in Ägypten vom Alten Reich bis in hellenistische Zeit belegt, am häufigsten im 13. und 12. Jahrhundert v. Kitchen lässt offen, ob es aus Josefs Zeit stammt oder ein späterer Erzähler es betont hat.
 
 **23 Er sieht noch Efraims und Manasses Nachkommen.**
 So viele Generationen zu erleben ist ein besonderes Glück (Sarna). Machir wurde später die wichtigste Sippe Manasses.
@@ -92,4 +94,5 @@ Trotz ägyptischer Bestattung sieht Josef seine Zukunft im Land der Väter (Alte
 
 **26 Josef stirbt und wird in Ägypten in einen Sarg gelegt.**
 Särge waren ägyptischer Brauch und kommen in der Bibel nur hier vor (Alter, Sarna). Dieser soll den Leichnam nur bis zum Auszug aufbewahren (Luzzatto). Anders als bei Jakob wird keine Trauer erwähnt, was für Sarna kommendes Unheil ahnen lässt.
+- *Zum Hintergrund:* In Sakkara fand man den ägyptischen Sarg eines Mannes mit dem semitischen Namen Abdu und dabei einen Dolch aus der Hyksoszeit. Für Kitchen zeigt das, dass auch andere Semiten sich nach ägyptischer Art bestatten ließen.
 - *Endet die Genesis hoffnungslos?* Nein. Alter verweist auf den Anfang des Buches Exodus mit seinen vielen Geburten. Sarna betont den Schwur Gottes, der das Land weiter verbürgt. Daʿat Mikra achtet auf das letzte Wort, „in Ägypten“: Dort wird aus der Familie das Volk Israel.

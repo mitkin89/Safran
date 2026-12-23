@@ -1,6 +1,6 @@
 # Genesis 47 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jakobs Familie erhält vom Pharao die Erlaubnis, in Goschen zu wohnen. Dann folgt ein Bericht über Josefs Maßnahmen in der Hungersnot: Geld, Vieh, Land und Arbeitskraft der Ägypter gehen an die Krone über. Am Ende steht Jakob, der seinen Tod nahen fühlt und nicht in Ägypten begraben werden will.
 
@@ -43,6 +43,7 @@ Das hebräische Verb ist dasselbe wie in Vers 7. Daʿat Mikra sieht darin eine E
 **11 Josef siedelt die Familie im „Land Ramses“ an.**
 Er handelt erst auf ausdrücklichen Befehl des Königs, aus Anstand, wie Daʿat Mikra nach Radak bemerkt.
 - *Was ist das „Land Ramses“?* Sarna und Alter halten es für einen anderen Namen von Goschen, Luzzatto und Daʿat Mikra für einen Teil davon. Der Name gehört nach Sarna erst in die Zeit Ramses’ II. (13. Jahrhundert v.). Alter vermutet einen Hinweis auf die spätere Knechtschaft, in der Israeliten eine Stadt dieses Namens bauen (Ex 1,11).
+- *Was folgt daraus für das Alter der Erzählung?* Auch Kitchen setzt den Namen frühestens unter Ramses II. an. Er stamme vom Erzähler oder von einem späteren Bearbeiter, der die Ortsangabe erneuerte. Den Kern der Überlieferung hält Kitchen für Jahrhunderte älter.
 
 **12 Josef versorgt alle mit Brot, bis zu den Kindern.**
 „Nach dem Mund der Kinder“ meint: nach ihrer Zahl (Luzzatto) oder nach ihrem Bedarf (Daʿat Mikra). Sarna führt auch die Deutung Chiskunis an, es sei reichlich gewesen. Daʿat Mikra nennt dagegen Sforno: Josef gab nur das Nötige, weil das ganze Land Mangel litt.
@@ -72,6 +73,7 @@ Den Vorschlag machen die Ägypter selbst, nicht Josef (Sarna). Auch der Boden �
 
 **20 Das Ackerland geht an den Pharao über.**
 In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna).
+- *Welche Zeit ist gemeint?* Anders als Sarna legt Kitchen sich fest: Aus den 400 bis 430 Jahren in Ägypten (15,13; Ex 12,40) und einem Auszug um 1260/1250 v. errechnet er Jakobs Ankunft um 1690/1680 v.
 
 **21 Josef siedelt die Bevölkerung um.**
 - *Wohin?* In die Städte können die Bauern kaum gezogen sein, denn jemand muss die Felder bestellen (Alter). Luzzatto und Alter verstehen den Ausdruck als „nach Städten geordnet“. Luzzatto sieht darin Rücksicht: Wer in einer Stadt zusammenlebte, blieb beisammen. Auch Daʿat Mikra denkt an Gruppen, die von einer Stadt in eine andere kamen.

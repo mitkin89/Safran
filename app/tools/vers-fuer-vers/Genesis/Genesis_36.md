@@ -1,6 +1,6 @@
 # Genesis 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Bevor die Tora sich ganz Jakobs Söhnen zuwendet, beschreibt sie, was aus Esau wird. Ebenso folgte auf Abrahams Tod die Liste der Söhne Ismaels (25,12–18; Sarna, Alter). Das Kapitel reiht mehrere Listen aneinander: Frauen, Söhne, Stämme, Ureinwohner und Könige. Sie zeigen, dass auch die Worte über Esau (25,23; 27,39–40) in Erfüllung gehen (Sarna, Alter, Daʿat Mikra).
 
@@ -36,6 +36,7 @@ Timna ist die Schwester Lotans (V. 22) und stammt damit aus einer führenden cho
 Die Namen kehren wieder, nun als politische Größen.
 - *Was ist ein „Alluf“?* Luzzatto leitet das Wort von „Elef“ ab und versteht darunter die Sippe oder den Stamm selbst; die übliche Deutung als Fürst gab er spät auf. Alter bleibt beim Oberhaupt einer Sippe. Daʿat Mikra sieht einen Ehrentitel für Herrscher, den Esaus Söhne von den Choritern übernahmen. Sarna lässt die Frage offen, findet aber „Sippe“ an mehreren Stellen passender.
 - *Warum steht Korach zweimal da (V. 16 und 18)?* Sarna und Daʿat Mikra vermuten eine Teilung: Ein Zweig der Sippe schloss sich Elifas an.
+- *Zum Hintergrund:* In der ägyptischen Erzählung von Sinuhe (um 1900 v.) kommt ein Häuptling Jausch aus Kuschu vor, dem späteren Edom. Kitchen weist auf den fast gleichen Namen Jeusch in V. 18 hin.
 
 **20–23 Die Choriter, die alten Bewohner des Landes.**
 Seir hat sieben Söhne, und jeder steht für einen Stamm. Dtn 2,12 berichtet, dass Esaus Nachkommen die Choriter verdrängten. Das Kapitel zeigt daneben, wie Teile von ihnen in Edom aufgingen (Sarna, Daʿat Mikra).
@@ -54,7 +55,7 @@ Alter liest in V. 26 mit alten Textzeugen „Dischon“ statt „Dischan“, den
 
 **31 Könige in Edom, „bevor ein König über die Israeliten herrschte“.**
 Mit den Königen beginnt in Edom eine neue Form der Herrschaft neben den Allufim (Daʿat Mikra). Israel sind Könige bisher nur verheißen (17,6; 35,11; Sarna).
-- *Welcher König Israels ist gemeint?* Saul, sagen Sarna und Alter. Für Alter zeigt sich hier die spätere Zeit des Erzählers. Die Deutung auf Davids Herrschaft über Edom lehnt er aus sprachlichen Gründen ab. Sarna betont die Folgen: Seit Saul und David gerät Edom unter Israels Macht, wie es 25,23 ankündigt.
+- *Welcher König Israels ist gemeint?* Saul, sagen Sarna und Alter. Für Alter zeigt sich hier die spätere Zeit des Erzählers. Die Deutung auf Davids Herrschaft über Edom lehnt er aus sprachlichen Gründen ab. Sarna betont die Folgen: Seit Saul und David gerät Edom unter Israels Macht, wie es 25,23 ankündigt. Kitchen führt zwei Lesarten an: Viele setzen das Königtum in Israel ab etwa 1020/1000 v. voraus. Andere verstehen, dass es zur Zeit dieser Könige in Israel erst als Möglichkeit bestand (vgl. Dtn 17,14–20).
 - *Kann der Satz aus Moses Zeit stammen?* Luzzatto sagt ja. Der Satz besage nur, dass Edom schon Könige hatte und Israel noch keinen. Dazu übernimmt er einen Beweis des Gelehrten C. B. Michaelis: In Davids Zeit gab es in Edom ein erbliches Königshaus (1 Kön 11,14), in dieser Liste folgt aber nie ein Sohn auf den Vater. Die Liste muss also älter sein.
 - *Oder ist Mose selbst der König?* So deuten Raschbam und Ibn Esra (vgl. Dtn 33,5). Daʿat Mikra schließt sich an, und auch Luzzatto kann der Erklärung etwas abgewinnen. Als vorsichtigen eigenen Gedanken erwägt Daʿat Mikra, dass Gottes Königtum gemeint ist, das Israel am Schilfmeer ausrief (Ex 15,18).
 
@@ -67,6 +68,7 @@ Jeder stammt aus einer anderen Familie, und fast jeder hat einen eigenen Ort. Da
 - *Rechobot „am Fluss“ (V. 37):* „Der Fluss“ ist sonst der Eufrat. Sarna denkt eher an den Grenzbach zwischen Edom und Moab. Daʿat Mikra erwägt, dass Saul vom Eufrat zuwanderte und seine neue Stadt nach der alten benannte.
 - *Hadar oder Hadad (V. 39)?* In 1 Chr 1,50 steht „Hadad“. Alter hält das für den richtigen Namen, Luzzatto dagegen „Hadar“.
 - *Warum fehlt Hadars Tod?* Daʿat Mikra führt den Gaon von Wilna an: Hadar lebte noch, als Mose schrieb. Auch Luzzatto setzt ihn in Moses Zeit, ohne den fehlenden Tod zu erwähnen. Sarna hält ihn eher für einen älteren Zeitgenossen Sauls. Dass seine Frau mit Mutter und Großmutter genannt wird, spricht für ihre vornehme Herkunft (Sarna, ähnlich Luzzatto).
+- *Gab es so früh Könige in Edom?* Manche bestreiten es, weil große Städte und Bauten erst spät nachweisbar sind. Kitchen entgegnet, Edoms Könige seien Hirtenherrscher gewesen. Auch die assyrische Königsliste beginnt mit siebzehn Königen, „die in Zelten wohnten“.
 
 **40–43 Eine zweite Liste der Allufim Edoms.**
 Elf Namen sind es, die meisten neu. Mehrere sind auch als Orte bekannt: Ela ist wohl Elat am Roten Meer, Pinon das Punon der Wüstenwanderung (Num 33,42; Sarna, Daʿat Mikra). Mibzar, „Festung“, setzt Sarna mit Bozra gleich, Daʿat Mikra eher mit Petra.

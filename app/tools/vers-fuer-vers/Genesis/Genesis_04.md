@@ -1,6 +1,6 @@
 # Genesis 4 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt vom Leben außerhalb des Gartens: vom ersten Mord, von Kains Nachkommen und von der Geburt Schets. Vieles erinnert an Kapitel 3, etwa die Frage „Wo?“, der Fluch und die Vertreibung (Sarna, Alter, Daʿat Mikra). Auf den Ungehorsam im Garten folgt nun die Gewalt unter Menschen, und auch sie trifft Gott (Sarna). Sarna und Cassuto vermuten hinter der knappen Erzählung eine ausführlichere Überlieferung. Die Zahl Sieben prägt das ganze Kapitel: So oft stehen darin etwa der Name Abel und das Wort „Bruder“ (Sarna, Cassuto).
 
@@ -81,6 +81,7 @@ Jabal steht für die wandernden Viehzüchter, Jubal für die Musik, Tubal-Kain f
 - *War nicht schon Abel Hirte?* Abel zog nicht umher (Sarna). Sein Beruf war mit ihm verloren gegangen, und Jabal belebte ihn neu (Cassuto, Daʿat Mikra).
 - *„Ugav“:* ein Blasinstrument (Sarna, Cassuto) oder eine Art Leier (Luzzatto).
 - *Warum wird Naama erwähnt?* Wohl gab es Erzählungen über sie (Sarna, Cassuto, Daʿat Mikra). Weil ihr Name an Gesang anklingt, vermuten Alter und Cassuto eine Sängerin.
+- *Zum Hintergrund:* Mesopotamische Überlieferungen stellen den acht Königen vor der Flut sieben Weise zur Seite. Kitchen vergleicht damit das Nebeneinander von Schets Hauptlinie und Kains Linie der Erfinder und sieht in den Listen von Kapitel 4 und 5 keine Varianten einer einzigen.
 
 **23–24 Das Lied Lamechs.**
 Das Gedicht ist streng gebaut: Die zweite Zeilenhälfte nimmt die erste auf oder steigert sie. In welche Geschichte es einst gehörte, ist nicht mehr bekannt (Alter, Sarna).

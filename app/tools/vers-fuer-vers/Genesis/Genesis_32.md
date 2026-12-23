@@ -1,6 +1,6 @@
 # Genesis 32 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jakob ist Laban losgeworden und muss nun Esau begegnen, vor dem er vor zwanzig Jahren geflohen ist. Er schickt Boten, teilt sein Lager, betet und stellt ein großes Geschenk zusammen. In der Nacht vor dem Treffen kämpft er am Jabbok mit einem Unbekannten und erhält den Namen Israel. Die Verse sind nach dem hebräischen Text gezählt; manche Übersetzungen rechnen V. 1 noch zu Kapitel 31 und liegen danach um einen Vers zurück.
 
@@ -31,6 +31,7 @@ Eine Antwort Esaus wird nicht mitgeteilt. Die Zahl passt zu einer bewaffneten Tr
 Mit kleinen Kindern und viel Vieh kann er kaum fliehen (Sarna). Also sorgt er dafür, dass ein Angriff nicht alles trifft. Daʿat Mikra denkt an zwei Lager in deutlichem Abstand, zur Verteidigung geordnet. Alter bemerkt, dass Zweiteilungen die ganze Jakobsgeschichte prägen.
 - *Warum Angst trotz Gottes Zusage?* Daʿat Mikra führt die Weisen an: Eine Sünde könnte Jakob den Schutz gekostet haben. Es selbst denkt vor allem an seine Schuldgefühle wegen des erschlichenen Segens. Auch Sarna spricht vom schlechten Gewissen.
 - *Warum „fürchtete“ und „ihm wurde eng“?* Daʿat Mikra zitiert den Midrasch: Er fürchtete, getötet zu werden, und ebenso, selbst zu töten.
+- *Zum Hintergrund:* Ein altassyrischer Brief rät einem Kaufmann auf unsicherem Weg, die Karawane in drei Gruppen zu teilen. Die nächste soll erst aufbrechen, wenn die vorige sicher angekommen ist. Kitchen sieht bei Jakob dieselbe Vorsicht.
 
 **10 Jakob wendet sich an den Gott Abrahams und Isaaks.**
 Er beginnt sein Gebet mit Worten, die Gott in Bet-El und in Haran zu ihm gesprochen hatte (Sarna).

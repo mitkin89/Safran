@@ -1,6 +1,6 @@
 # Genesis 16 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Abram hat die Zusage eines leiblichen Erben, doch von der Mutter war in Kapitel 15 keine Rede. Sarai handelt nun selbst und gibt ihm ihre ägyptische Sklavin Hagar. Der Plan führt zum Streit und zur Flucht. In der Wüste erfährt die Sklavin, dass Gott auch sie sieht und hört.
 
@@ -11,6 +11,7 @@ Hagar gehört Sarai persönlich, nicht dem Ehepaar gemeinsam (Sarna, Daʿat Mikr
 **2 Sarai bittet Abram, mit Hagar ein Kind zu zeugen.**
 Eine Sklavin als Ersatzmutter war im Alten Orient üblich und rechtlich geregelt (Alter, Sarna, Daʿat Mikra). Das hebräische Wort für „ich werde aufgebaut“ klingt an „Sohn“ an (Alter, Sarna). Abram handelt auf ihren Wunsch, nicht aus eigenem Begehren (Daʿat Mikra und Sarna, beide nach Ramban). Daʿat Mikra vermutet, dass seine Klage aus 15,2–3 sie zu diesem Schritt bewog.
 - *Hat Sarai die Hoffnung auf ein eigenes Kind aufgegeben?* Sarna lässt es offen. Vielleicht hofft sie, durch das angenommene Kind selbst fruchtbar zu werden.
+- *Zum Hintergrund:* Ein Ehevertrag aus der assyrischen Handelskolonie Kanesch in Anatolien (19. Jahrhundert v.) regelt einen ähnlichen Fall: Bleibt die Frau zwei Jahre kinderlos, darf sie selbst eine Sklavin kaufen, die dem Mann ein Kind gebären soll (Kitchen).
 
 **3 Nach zehn Jahren in Kanaan gibt Sarai ihm Hagar zur Frau.**
 Abram ist nun fünfundachtzig, und auch Sarai wird alt (Luzzatto). Der Text nennt Hagar „Frau“, nicht „Nebenfrau“. Daʿat Mikra erklärt das mit Ramban aus Sarais Großzügigkeit. Alter sieht die beiden Frauen gleichgestellt; umso schärfer wirkt Sarais spätere Härte.

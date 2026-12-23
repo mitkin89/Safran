@@ -1,6 +1,6 @@
 # Genesis 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nur in diesem Kapitel steht Isaak als Handelnder im Mittelpunkt (Alter). Vieles erinnert an Abraham: die Hungersnot, die als Schwester ausgegebene Frau, der Streit um Brunnen und der Vertrag mit dem König. Isaak wird so als Erbe der Verheißung bestätigt. Er allein unter den Erzvätern darf das Land nie verlassen (Daʿat Mikra).
 
@@ -8,7 +8,7 @@ Nur in diesem Kapitel steht Isaak als Handelnder im Mittelpunkt (Alter). Vieles 
 Der Text verweist selbst auf die frühere Hungersnot zur Zeit Abrahams (12,10). Gerar lag am Weg nach Ägypten und hatte gewiss Vorräte. Auch der Vertrag aus 21,22–34 ließ Gutes hoffen (Sarna).
 - *Wann geschah das?* Vor der Geburt der Zwillinge, meint Sarna, denn mit ihnen hätte Rebekka kaum als Schwester gelten können. Ebenso erklärt es eine Auslegung, die Luzzatto anführt. Daʿat Mikra hält an der Reihenfolge des Textes fest.
 - *Ist es derselbe Abimelech wie in Kapitel 20?* Wohl nicht, sagt Sarna: Es liegen mehr als 75 Jahre dazwischen, und der Name kann in der Dynastie üblich gewesen sein. Auch Daʿat Mikra unterscheidet die beiden und führt den Targum Onkelos an, nach dem es der Sohn ist.
-- *Philister zu dieser Zeit?* Alter hält die Bezeichnung für einen Rückgriff aus späterer Zeit. Daʿat Mikra denkt an eine frühe Gruppe von Philistern im westlichen Negev.
+- *Philister zu dieser Zeit?* Alter hält die Bezeichnung für einen Rückgriff aus späterer Zeit. Daʿat Mikra denkt an eine frühe Gruppe von Philistern im westlichen Negev. Kitchen hält für denkbar, dass der König und seine Leute aus der Ägäis stammten und erst später „Philister“ genannt wurden (siehe zu 21,32).
 
 **2 Gott verbietet ihm, nach Ägypten zu ziehen.**
 Von Abraham verlangte Gott den Aufbruch, von Isaak das Bleiben. Sarna sieht in beidem eine Probe: Wer von seinen Herden lebt, setzt mit dem Bleiben alles aufs Spiel. Luzzatto sieht den Zweck darin, dass Isaak gerade im Hungergebiet Gottes Fürsorge erfahren soll (V. 12). Schon Abraham wollte nicht, dass sein Sohn das Land verlässt (24,6; Daʿat Mikra).
@@ -98,6 +98,7 @@ Offener Tadel statt verborgenen Grolls entspricht dem späteren Gebot in Lev 19,
 
 **28 Sie bitten um einen Vertrag, weil Gott sichtbar mit Isaak ist.**
 Erkannt haben sie das an seiner Ernte, seinen Brunnen und seinem Reichtum (Sarna). Das Wort für den Eid bezeichnet eigentlich den Fluch, der den Vertragsbrüchigen trifft (Sarna, Daʿat Mikra). Mit Abraham hatte der König für sich und sein Haus verhandelt. Jetzt spricht er im Namen seines Volkes (Daʿat Mikra, ähnlich Sarna).
+- *Nur eine Wiederholung von Kapitel 21?* Kitchen lehnt das ab. Dass derselbe Herrscher mehrere Verträge nacheinander schloss, ist auch sonst bezeugt: Talmi-Scharruma von Aleppo tat es mit zwei hethitischen Königen.
 
 **29 Der König betont, man habe Isaak nur Gutes getan.**
 Er denkt an den Schutzbefehl aus V. 11 (Sarna, Daʿat Mikra). Isaaks Wort vom Wegschicken greift er auf und fügt „in Frieden“ hinzu. So wird aus der Vertreibung ein freundlicher Abschied (Alter). Der Gruß „Gesegneter des Ewigen“ soll Isaak versöhnlich stimmen (Sarna).

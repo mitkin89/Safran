@@ -1,6 +1,6 @@
 # Genesis 12 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Abram zieht auf Gottes Wort nach Kanaan, durchquert das Land von Norden nach Süden und muss es wegen einer Hungersnot bald wieder verlassen. Cassuto liest beide Teile als Vorausdeutung: Die Stationen im Land weisen auf die Einnahme unter Josua, der Aufenthalt in Ägypten auf Knechtschaft und Auszug Israels.
 
@@ -23,6 +23,7 @@ Abram antwortet nicht, er gehorcht (Alter, Sarna). Lot folgt nur seinem Onkel, n
 **5 Mit Familie und Besitz erreicht er Kanaan.**
 Der Satz greift 11,31 auf, doch diesmal endet der Weg nicht in Haran (Sarna, Daʿat Mikra).
 - *Wer sind „die Seelen, die sie in Haran gemacht hatten“?* Luzzatto und Alter denken an gekaufte Sklaven. Der Midrasch spricht von Menschen, die Abram und Sarai zum Glauben führten. Cassuto sieht darin einen Kern des einfachen Sinns, denn Sklaven seien schon im Besitz enthalten. Daʿat Mikra lässt beides gelten.
+- *Zum Hintergrund:* Die Archive von Mari zeigen, wie weit Hirtenstämme im frühen 2. Jahrtausend v. umherzogen: vom südlichen Babylonien über die Gegend von Haran bis ins mittlere Syrien. Für Kitchen passt der Weg von Terach und Abram in dieses Bild.
 
 **6 Abram kommt in die Gegend von Sichem, zum Baum von More.**
 Er lagert außerhalb der Stadt (Cassuto, Daʿat Mikra). „More“ bedeutet wohl „Lehrer“ (Sarna). Daʿat Mikra hält auch einen Personennamen für möglich.
@@ -46,6 +47,7 @@ Der Name des südlichen Landesteils hängt mit „trocken“ zusammen (Sarna, Da
 Kaum ist ihm das Land versprochen, muss er es verlassen: eine neue Prüfung (Cassuto, Daʿat Mikra). Vieles daran kehrt beim Aufenthalt Israels in Ägypten wieder (Alter, Cassuto, Daʿat Mikra).
 - *Hätte er bleiben sollen?* Ramban, den Daʿat Mikra anführt, hält den Weggang für eine Verfehlung aus Mangel an Vertrauen. Daʿat Mikra selbst betont, Abram habe alles versucht, um zu bleiben.
 - *Warum gibt es ähnliche Erzählungen in Kapitel 20 und 26?* Alter erkennt ein festes Erzählmuster, das jedes Mal abgewandelt wird. Nach Cassuto bekräftigt die Wiederholung, dass auf Gottes Hilfe Verlass ist.
+- *Zum Hintergrund:* Dass Leute aus Kanaan nach Ägypten kamen, zeigt ein Grabbild in Beni Hasan (um 1870 v.): Siebenunddreißig „Asiaten“ bringen Augenschminke. Ihr Anführer trägt einen westsemitischen Namen (Kitchen).
 
 **11 Kurz vor Ägypten spricht Abram mit Sarai über ihre Schönheit.**
 - *Ist Sarai nicht schon fünfundsechzig?* So ergibt es sich aus 12,4 und 17,17. Cassuto vermutet, dass die Geschichte ursprünglich ohne Altersangaben umlief. Im jetzigen Text gilt Sarai als Ausnahme, wie auch die späte Geburt Isaaks zeigt.
@@ -60,6 +62,7 @@ Abram bittet, er befiehlt nicht (Sarna). Nach 20,12 ist sie tatsächlich seine H
 
 **14–15 Sarai fällt auf und wird in das Haus des Pharao gebracht.**
 Mit einem Herrscher, der keinen Bruder fragen muss, hatte Abram nicht gerechnet (Cassuto, ähnlich Sarna). Dass gerade die Auskunft „Schwester“ den Zugriff möglich macht, versteht Cassuto als Strafe für das Vertrauen auf die eigene List.
+- *Zum Hintergrund:* Kitchen vermutet den Palast nicht im fernen Memphis, sondern im östlichen Nildelta. Dort hatten die Könige etwa 1970–1540 v. eine Residenz, danach erst wieder unter der 19. Dynastie. Er wertet das als Hinweis auf eine frühe Zeit.
 
 **16 Um ihretwillen geht es Abram gut, und er besitzt Vieh und Diener.**
 Der Wunsch aus Vers 13 erfüllt sich, aber anders als erhofft: Die Gaben kommen, während Sarai verloren scheint (Cassuto). Solche Gaben hatte er nach Daʿat Mikra gar nicht gemeint.

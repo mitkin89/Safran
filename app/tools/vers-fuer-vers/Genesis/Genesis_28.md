@@ -1,6 +1,6 @@
 # Genesis 28 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Isaak schickt Jakob nach Paddan-Aram, damit er dort heiratet. Diesmal segnet er ihn wissentlich, und zwar mit dem Segen Abrahams. Auf dem Weg übernachtet Jakob im Freien und sieht im Traum eine Verbindung zwischen Erde und Himmel. Gott sagt ihm Land, Nachkommen und Schutz zu, und Jakob antwortet mit einem Denkmal und einem Gelübde.
 
@@ -13,7 +13,7 @@ Vom Mordplan Esaus weiß Isaak nichts (Luzzatto, Sarna). Er sagt darum „geh“
 
 **3–4 Der Segen Abrahams geht auf Jakob über.**
 Im ersten Segen fehlte, was Abraham zugesagt war: ein Volk und sein Land (Sarna). Der Gottesname El Schaddai erinnert an den Bund in Kapitel 17 (Sarna, Daʿat Mikra). Mit der „Schar von Völkern“ sind die künftigen Stämme Israels gemeint (Sarna, Daʿat Mikra).
-- *Widerspricht das Kapitel 27?* Quellenkritiker weisen den Abschnitt einem anderen Verfasser zu. Alter hält beide Reisegründe für vereinbar: Die Brautsuche ist der Vorwand für die Flucht, und Isaak bestätigt nun bewusst Jakobs Vorrang.
+- *Widerspricht das Kapitel 27?* Alter hält beide Reisegründe für vereinbar: Die Brautsuche ist der Vorwand für die Flucht, und Isaak bestätigt nun bewusst Jakobs Vorrang.
 
 **5 Jakob bricht auf zu Laban, dem Bruder Rebekkas, „der Mutter Jakobs und Esaus“.**
 - *Wozu der bekannte Zusatz?* Raschi gestand, es nicht zu wissen (bei Luzzatto). Luzzatto schlug in jungen Jahren vor: Laban ist mit beiden gleich verwandt und würde beide schützen, falls Esau nachkäme. Sein Schüler betont, dass Jakob vorn steht: Gott lenkte Rebekkas Vorliebe. Daʿat Mikra hört den Zwiespalt der Mutter heraus, die nur Jakob für würdig hält und doch auch Esau liebt.
@@ -60,6 +60,7 @@ Ein Gebäude ist nicht gemeint, sondern die Stelle, an der Gott sich gezeigt hat
 **18 Er stellt den Stein als Denkmal auf und gießt Öl darüber.**
 Später verbietet die Tora solche Steinmale (Dtn 16,22), weil sie zum Götzendienst gehörten. Dieses hier ist nach Sarna Zeuge des Traums und der Zusagen Gottes. Wer einen so großen Stein aufrichtet, muss sehr stark sein; das zeigt sich am Brunnen wieder (29,10; Alter, Daʿat Mikra).
 - *Wozu das Öl?* Luzzatto: Es weiht den Stein, wie es alter Brauch war, ohne dass darauf geopfert wird. Sarna hält ein Zeichen vertraglicher Bindung für wahrscheinlicher, denn Öl gehörte im Alten Orient zu Verträgen. Daʿat Mikra stellt zwei Ansichten nebeneinander: die Weihe und, mit Radak, ein Kennzeichen, an dem Jakob den Stein wiederfindet.
+- *Zum Hintergrund:* Auch in der syrischen Stadt Emar salbte man bei Festen Steine, wie Texte des späten 13. Jahrhunderts v. zeigen (Kitchen).
 
 **19 Den Ort nennt er Bet-El, die Stadt hieß früher Luz.**
 „Luz“ kann „Mandelbaum“ bedeuten (Sarna). Auch Daʿat Mikra leitet den Namen von einem Baum ab.

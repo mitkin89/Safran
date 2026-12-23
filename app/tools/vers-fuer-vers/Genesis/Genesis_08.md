@@ -1,6 +1,6 @@
 # Genesis 8 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Wasser geht zurück, Noah erkundet mit Vögeln die Lage und verlässt auf Gottes Wort die Arche. Er bringt ein Opfer dar, und Gott beschließt, die Welt nicht noch einmal zu vernichten. Vieles erinnert an die Schöpfung: der Wind über dem Wasser, das trockene Land, der Segen für die Tiere.
 
@@ -68,7 +68,7 @@ Der Segen aus 1,22 wird erneuert (Sarna). Dort galt er Wassertieren und Vögeln,
 
 **20 Noah baut einen Altar und opfert von den reinen Tieren.**
 Es ist der erste Altar, von dem die Tora erzählt (Daʿat Mikra). Niemand hat das Opfer verlangt (Sarna, Daʿat Mikra). Jetzt wird klar, wozu die sieben Paare dienten (Cassuto, Daʿat Mikra). Das Brandopfer wird ganz verbrannt, kein Mensch isst davon (Sarna, Cassuto).
-- *Dank oder Sühne?* Allein Dank, sagt Cassuto. Sarna und Daʿat Mikra finden neben dem Dank auch Sühne.
+- *Dank oder Sühne?* Allein Dank, sagt Cassuto. Sarna und Daʿat Mikra finden neben dem Dank auch Sühne. Auch Kitchen spricht nur von Dank: Noah ist bereits angenommen, während der mesopotamische Flutheld erzürnte Götter besänftigen muss.
 
 **21 Gott nimmt das Opfer an und beschließt, nicht noch einmal alles Leben zu schlagen.**
 Der Beschluss „in seinem Herzen“ ist das Gegenstück zu 6,5–7: Dort führte das böse Sinnen der Menschen zur Vernichtung, hier folgt Schonung (Alter, Sarna). Im „angenehmen“ Geruch klingt nochmals Noahs Name an (Alter, Cassuto, Sarna, Daʿat Mikra).

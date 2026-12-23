@@ -1,6 +1,6 @@
 # Genesis 13 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto (V. 1–5, zum Übrigen nur seine Einleitung). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto (V. 1–5, zum Übrigen nur seine Einleitung); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Abram kehrt aus Ägypten zurück, und bald darauf trennt sich Lot von ihm. Für Cassuto schließen die Verse 1–4 noch die Ägypten-Erzählung ab. In der Trennung sieht er eine neue Prüfung: Um des Friedens willen gibt der kinderlose Abram den Neffen her. Danach bestätigt Gott ihm Land und Nachkommen ausführlicher als zuvor.
 
@@ -24,6 +24,7 @@ Gemeint ist das Gebiet um Bet-El und Ai (Daʿat Mikra). Weide und Wasser reichen
 **7 Zwischen den Hirten bricht Streit aus.**
 Abram und Lot selbst streiten noch nicht (Sarna, Daʿat Mikra). Der Midrasch, den Raschi bringt, nennt einen Anlass: Lots Hirten weideten auf fremden Feldern, weil Lot den kinderlosen Abram ja beerben werde.
 - *Warum werden Kanaaniter und Perisiter erwähnt?* Nach Alter können sich die beiden Fremden unter möglichen Feinden keinen Zwist leisten. Sarna sieht das Verhältnis zu den Bewohnern gefährdet, die ebenfalls von diesem Boden leben. Für Daʿat Mikra ist es eine Zeitangabe: Gerade während des Streits siedelten sie sich um Bet-El und Ai an. Im Midrasch ist der Satz eine Antwort an Lots Hirten: Das Land gehört Abram noch nicht.
+- *Zum Hintergrund:* Ägyptische Ächtungstexte, Fluchformeln gegen mögliche Feinde (19. und frühes 18. Jahrhundert v.), nennen in der Region neben Städten und ihren Herrschern auch Stammesgruppen. Kitchen erkennt darin die Welt der Erzväter, in der Hirten und Stadtbewohner nebeneinander lebten.
 
 **8 Abram bittet um Frieden: „Wir sind doch Brüder.“**
 „Brüder“ steht für nahe Verwandte (Daʿat Mikra). „Zwischen mir und dir“ meint den Streit der Hirten (Luzzatto). Alter vergleicht die Rede mit der vor Ägypten: Dort sprach Abram aus Angst, hier als besonnener Vermittler. Sarna bemerkt, dass das Wort für „Streit“ sonst nur Israels Klagen über Wassermangel in der Wüste bezeichnet. Er hört darin den Anlass des Zwists und vielleicht auch einen Vorwurf gegen den undankbaren Lot.
@@ -59,3 +60,4 @@ Daʿat Mikra führt Malbims Erklärung an, dass Gott einer Frage zuvorkommt: Wie
 **18 Abram lässt sich bei den Bäumen von Mamre in Hebron nieder und baut einen Altar.**
 Hier bleibt er länger, lebt aber weiter in Zelten (Daʿat Mikra). Dass er gerade nach der Zusage des ganzen Landes nach Hebron kommt, hält Cassuto für bedeutsam: Dort begann Davids Herrschaft, unter der sich die Verheißung erfüllte. Der Altar ist nach Sichem und Bet-El der dritte, den Abram im Land errichtet (Sarna, Daʿat Mikra).
 - *Was bedeutet „Mamre“?* Daʿat Mikra und Sarna führen den Ortsnamen auf einen Mann zurück, Abrams Verbündeten aus 14,13. Statt an Bäume denkt Daʿat Mikra an eine Ebene.
+- *Zum Hintergrund:* Altäre neben Bäumen lehnt das spätere Gesetz ab (Dtn 12,2). Kitchen zählt das zu den Zügen, in denen sich die Religion der Erzväter von der späteren unterscheidet, und schließt daraus auf eine alte Überlieferung.

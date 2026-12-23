@@ -1,6 +1,6 @@
 # Genesis 49 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Vor seinem Tod wendet sich Jakob in Versen an alle Söhne. Lob, Tadel, Segen und Aussagen über die späteren Stämme stehen nebeneinander, deshalb passt der gängige Titel „Jakobs Segen“ nur zum Teil (Sarna, nach Ibn Esra). Das Gedicht gehört zu den ältesten Stücken der Bibel, und manche Wörter sind heute nicht mehr sicher zu deuten (Alter). Juda und Josef erhalten am meisten Raum, denn sie werden später die führenden Stämme im Süden und im Norden (Alter).
 
@@ -134,6 +134,7 @@ Hier spricht die Tora erstmals von zwölf Stämmen Israels (Sarna). Jeder Sohn e
 
 **29–30 Jakob will in der Höhle Machpela begraben werden.**
 Was Josef schon beschworen hat (47,29–31), trägt Jakob nun allen auf. Einen Eid verlangt er nicht, denn nur Josef hat Zugang zum Hof (Sarna). Lage, Vorbesitzer und Kauf nennt er genau. Alter liest daraus den rechtmäßigen Anspruch auf das Land. Daʿat Mikra führt Raschbam und Chiskuni an: Die Einwohner sollen das Begräbnis nicht anfechten können.
+- *Zum Hintergrund:* Gemeinsame Familiengräber waren im Kanaan der Mittleren Bronzezeit, in die Kitchen die Erzväter datiert, die vorherrschende Sitte. Sie blieben aber auch in den meisten späteren Epochen üblich.
 
 **31 Dort liegen Abraham und Sara, Isaak und Rebekka, und Lea.**
 Von Rebekkas und Leas Begräbnis erfahren wir erst hier (Sarna). Jakob möchte neben Lea ruhen, der Mutter von sechs seiner Söhne (Daʿat Mikra).

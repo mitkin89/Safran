@@ -1,6 +1,6 @@
 # Genesis 24 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Abraham lässt durch seinen Knecht eine Frau für Isaak suchen, nicht unter den Kanaanitern, sondern in seiner alten Heimat. Am Brunnen begegnet der Knecht Rebekka. Im Haus ihrer Familie erzählt er alles noch einmal, und seine Rede weicht an vielen Stellen vom ersten Bericht ab. Gerade diese Unterschiede haben die Kommentatoren beschäftigt. Am Anfang bestimmt Abraham das Geschehen, am Ende steht Isaak im Mittelpunkt: Das längste Kapitel der Genesis leitet von einer Generation zur nächsten über (Sarna).
 
@@ -34,7 +34,7 @@ Daʿat Mikra führt dazu zwei Ansichten an. Nach Raschbam bezieht sich der Eid a
 
 **10 Mit zehn Kamelen und kostbaren Gütern zieht er nach Aram-Naharajim.**
 Von der langen Reise wird nichts erzählt, nur das Ziel zählt (Sarna). „Alles Gut“ meint das Beste aus Abrahams Besitz (Luzzatto, nach Ramban; ähnlich Daʿat Mikra). Aram-Naharajim ist nach Sarna das Gebiet am großen Eufratbogen. Die Stadt Nahors wird meist mit Haran gleichgesetzt, doch ist aus außerbiblischen Quellen auch eine Stadt namens Nahor bekannt (Daʿat Mikra).
-- *Gab es damals schon Lastkamele?* Alter hält sie eher für eine Rückprojektion aus späterer Zeit, schließt eine begrenzte frühe Nutzung aber nicht aus. Die Handlung braucht sie jedenfalls (Sarna): An ihnen zeigt sich Rebekkas Güte, und auf ihnen reist sie später nach Kanaan.
+- *Gab es damals schon Lastkamele?* Alter hält sie eher für eine Rückprojektion aus späterer Zeit, schließt eine begrenzte frühe Nutzung aber nicht aus. Die Handlung braucht sie jedenfalls (Sarna): An ihnen zeigt sich Rebekkas Güte, und auf ihnen reist sie später nach Kanaan. Kitchen widerspricht dem Vorwurf eines Anachronismus: Das Kamel war selten, aber bekannt. Er nennt unter anderem eine Figur aus Byblos und ein syrisches Rollsiegel (19./18. Jahrhundert v.) sowie einen Kieferknochen aus einem Grab in Kanaan.
 
 **11 Am Abend lagert er am Brunnen vor der Stadt.**
 Der Brunnen ist der natürliche Ort, um Wasser und Auskunft zu bekommen (Sarna). Auch Jakob und Mose begegnen später an einem Brunnen ihrer Frau (29,2; Ex 2,15). Alter spricht von einem festen Erzählmuster und achtet auf die Abweichungen: Hier fehlt der Bräutigam, und das Mädchen schöpft das Wasser. Das passt zu dem stillen Isaak und der tatkräftigen Rebekka.

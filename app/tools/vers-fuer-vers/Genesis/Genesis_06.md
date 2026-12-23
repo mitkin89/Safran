@@ -1,6 +1,6 @@
 # Genesis 6 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt von einer rätselhaften Erzählung über die „Gottessöhne“ (V. 1–4) zum Beschluss der Flut (V. 5–8) und zum Auftrag an Noah, eine Arche zu bauen (V. 9–22). Anders als in den Flutsagen Mesopotamiens richtet die Flut hier menschliches Unrecht und entspringt keiner Laune von Göttern (Sarna, Cassuto).
 
@@ -69,6 +69,7 @@ Noah dagegen ging mit Gott (Cassuto).
 
 **15 Die Arche misst dreihundert mal fünfzig mal dreißig Ellen.**
 Sarna kommt auf 450 Fuß Länge, rund 137 Meter. Daʿat Mikra nennt 150 bis 180 Meter. Babylonische Fassungen kennen weit größere Schiffe (Cassuto, Sarna). Ob alle Tiere hineinpassten, ist für Cassuto keine passende Frage an eine dichterische Erzählung.
+- *Zum Hintergrund:* Das mesopotamische Flutschiff war ein Würfel, Noahs Arche ist dagegen länglich wie ein Schiff. Wegen vieler solcher Unterschiede schließt Kitchen aus, dass eine der Erzählungen von der anderen abgeschrieben ist.
 
 **16 Sie erhält eine Lichtöffnung, eine Tür und drei Stockwerke.**
 - *Was ist „zohar“?* Luzzatto und Cassuto entscheiden sich für das Fenster aus 8,6. Sarna lässt auch „Dach“ zu, Daʿat Mikra führt daneben die Deutung auf Lampenöl an.

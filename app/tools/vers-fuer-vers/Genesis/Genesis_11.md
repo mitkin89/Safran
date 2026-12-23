@@ -1,12 +1,13 @@
 # Genesis 11 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt von der ganzen Menschheit zu einer einzigen Familie. Zuerst erzählt es, warum die Menschen verschiedene Sprachen sprechen und über die Erde verstreut sind (V. 1–9). Nach Cassuto ist diese Zerstreuung das eigentliche Thema, der Turm nur ein Teil davon. Dann verbindet eine Ahnenreihe Sem mit Abram (V. 10–26), und ein kurzer Bericht stellt Abrams Verwandte vor (V. 27–32).
 
 **1 Die ganze Menschheit spricht eine Sprache.**
 Der Anfang schildert den Zustand, den der Schluss der Erzählung aufhebt (Sarna, Cassuto). Auch ein sumerischer Text scheint von einer Verwirrung der Sprachen zu wissen, dort allerdings durch den Streit zweier Götter (Sarna).
 - *Was bedeuten die „einen Worte“ neben der „einen Sprache“?* Cassuto sieht zwei Ausdrücke für dieselbe Sache. Luzzatto unterscheidet: „Sprache“ meint Wörter und Formen, „Worte“ die Redewendungen. Daʿat Mikra folgt daneben der Deutung der Weisen: Alle waren sich in einem Vorhaben einig. Als alleinige Erklärung des Verses lehnt Luzzatto das ab, weil V. 7 klar vom Verstehen der Sprache handelt.
+- *Zum Hintergrund:* Von der einen Sprache, die ein Gott verändert, erzählt das sumerische Epos über Enmerkar, den König von Uruk, und den Herrn von Aratta. Kitchen datiert es ins 19. oder 18. Jh. v. und hält das Motiv daher für sehr alt.
 
 **2 Auf ihrer Wanderung finden sie eine Ebene im Land Schinar.**
 Schinar ist Babylonien, das flache Land an Euphrat und Tigris. Wahrscheinlich waren die Menschen zahlreich geworden und suchten Platz. Als sie den guten Boden sahen, beschlossen sie zu bleiben (Daʿat Mikra).
@@ -42,6 +43,7 @@ Die Babylonier verstanden den Namen als „Tor Gottes“. Die Tora verbindet ihn
 **10–11 Die Ahnenreihe beginnt mit Sem.**
 Wie zehn Generationen von Adam zu Noach führten, so führen zehn von Sem zu Abram (Daʿat Mikra, Alter, Sarna, Cassuto). Anders als in Kapitel 5 fehlt bei den Einzelnen der Satz „und er starb“. Dadurch liegt der Ton auf Leben und Neubeginn (Sarna, ähnlich Daʿat Mikra).
 - *Wie konnte Sem zwei Jahre nach der Flut hundert sein?* Nach 5,32 und 7,6 scheint er schon bei ihrem Beginn dieses Alter gehabt zu haben. Daʿat Mikra und Cassuto antworten, dass 5,32 nur das Geburtsjahr des ältesten Sohnes nennt und Sem etwa zwei Jahre jünger war. Sarna hält die Hundert für eine gerundete Zahl.
+- *Ist die Reihe lückenlos?* Kitchen bezweifelt es, denn „Söhne“ können auch Enkel und Urenkel sein (46,16–18). Zählt man die Jahre von Abraham (um 2000 v.) zurück, fiele die Flut um 2300 v. in die Zeit Sargons von Akkad, für die sie längst Vergangenheit war.
 
 **12–17 Es folgen Arpachschad, Schelach und Eber.**
 Sie werden mit 35, 30 und 34 Jahren Väter und leben danach noch 403, 403 und 430 Jahre, zusammen also 438, 433 und 464. Die Namen sind aus 10,24 bekannt. Dort standen sie auch für Völker, hier sind einzelne Menschen gemeint (Daʿat Mikra).

@@ -1,10 +1,11 @@
 # Genesis 5 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zehn Generationen führen von Adam zu Noah. Fast jeder Abschnitt folgt demselben Muster: Alter bei der Geburt des Sohnes, weitere Lebensjahre, andere Söhne und Töchter, Gesamtalter, Tod. Wo der Text davon abweicht, wie bei Henoch und Lamech, will er etwas hervorheben (Alter, Sarna, Cassuto). Die Liste zeigt, dass sich der Segen „Seid fruchtbar“ erfüllt und dass alle Menschen gemeinsame Vorfahren haben (Sarna, ähnlich Cassuto).
 
 - *Sind die hohen Lebensalter wörtlich gemeint?* Luzzatto sagt ja: Es sind gewöhnliche Jahre zu zwölf Monaten, und auch andere alte Völker kannten solche Überlieferungen. Die Ansicht des Rambam, nur die hier Genannten seien so alt geworden, lehnt er ab. Sarna und Cassuto vergleichen babylonische Listen, in denen Könige vor der Flut Zehntausende von Jahren regieren. Daneben wirken die Zahlen der Tora maßvoll. Niemand erreicht tausend Jahre (Cassuto, Alter).
+- *Zum Hintergrund:* In der sumerischen Königsliste regiert Enmenluanna 43 200 Jahre. Kitchen vermutet, dass man dort wie in der Tora mit hohen Zahlen einen langen Zeitraum überbrückte, aus dem nur wenige Namen bekannt waren; seine Rechenversuche dazu nennt er selbst Spekulation.
 - *Haben die Zahlen einen verborgenen Sinn?* Cassuto erklärt sie aus Vielfachen von fünf, zu denen manchmal sieben hinzukommt. Nach Sarna ist ein solcher Plan bisher nicht nachgewiesen. Die samaritanische Tora und die griechische Übersetzung nennen teils andere Zahlen (Sarna, Cassuto). Cassuto hält die hebräischen für ursprünglich.
 - *Warum ähneln die Namen denen in Kapitel 4?* Nach Cassuto stellte die Tora zwei alte Überlieferungen nebeneinander. Sarna betont, dass nur Henoch und Lamech wirklich gleich lauten. Für Daʿat Mikra sind gemeinsame Namen bei gleicher Sprache nicht erstaunlich.
 

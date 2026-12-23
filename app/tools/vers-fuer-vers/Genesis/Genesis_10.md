@@ -1,12 +1,12 @@
 # Genesis 10 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel leitet die bekannten Völker von den drei Söhnen Noachs ab. „Sohn“ und „zeugen“ sind meist bildlich gemeint, denn viele Namen bezeichnen Länder, Städte oder Stämme. Ohne Nimrod, der ein Einzelner ist, ergeben sich siebzig Namen, eine Zahl der Vollständigkeit (Daʿat Mikra, Alter, Sarna, Cassuto). Die Grundaussage lautet: Alle Menschen haben eine gemeinsame Herkunft (Luzzatto, Daʿat Mikra, Sarna, Cassuto). Viele Gleichsetzungen mit bekannten Völkern sind nur Vermutungen.
 
 **1 Nach der Flut bekommen Sem, Ham und Jafet Kinder.**
 Luzzatto sieht hier einen Widerspruch gegen Völker, die ihre Ahnen für Kinder der eigenen Erde oder der Götter hielten.
-- *Woher stammt die Liste?* Alter erwähnt die Annahme zweier verbundener Verzeichnisse. Cassuto hält das Kapitel wegen seiner Zahlenordnung für einheitlich.
+- *Woher stammt die Liste?* Cassuto hält das Kapitel wegen seiner Zahlenordnung für einheitlich. Kitchen nimmt ein Wachstum in Stufen an: Siebzehn Namen sind außerhalb der Bibel schon für das frühe 2. Jahrtausend v. bezeugt, vierunddreißig für das späte. Im 1. Jahrtausend v. sei die Liste nochmals ergänzt worden.
 
 **2 Die Söhne Jafets wohnen im Norden und Westen.**
 Madai sind die Meder, Jawan die Ionier, also Griechen. Gomer meint wohl die Kimmerier; Tubal und Meschech lebten vermutlich in Kleinasien.
@@ -34,7 +34,7 @@ Die meisten Orte sind unsicher. Sarna verteilt sie auf Afrika und Arabien, Cassu
 
 **8 Kusch zeugt Nimrod, den ersten Machthaber auf Erden.**
 Mit ihm beginnt nach der Flut ein Königtum, das auf Stärke beruht (Daʿat Mikra).
-- *Wer war er?* Das bleibt ungeklärt. Sarna nennt als Vorschläge Naram-Sin von Akkad und Tukulti-Ninurta I. von Assyrien. Cassuto vermutet hinter den Versen ein altes israelitisches Heldenlied.
+- *Wer war er?* Das bleibt ungeklärt. Sarna nennt als Vorschläge Naram-Sin von Akkad und Tukulti-Ninurta I. von Assyrien. Cassuto vermutet hinter den Versen ein altes israelitisches Heldenlied. Kitchen hält Tukulti-Ninurta (um 1208 v.) für viel zu spät. Mit Vorbehalt schlägt er Naram-Sin (um 2200 v.) oder Enmerkar von Uruk (um 2600 v.) vor.
 
 **9 Er ist ein gewaltiger Jäger und wird sprichwörtlich.**
 Jagd und Krieg gehörten zum Bild des Herrschers (Alter). Israels frühe Führer waren dagegen Hirten (Daʿat Mikra).
@@ -63,7 +63,7 @@ Die Jebusiter lebten in Jerusalem, die Amoriter im Bergland beiderseits des Jord
 
 **19 Das Gebiet der Kanaaniter reicht von Sidon bis Gasa und bis Lescha.**
 Die Grenzen bereiten die Verheißung des Landes vor (Sarna, Cassuto). Lescha ist unbekannt.
-- *Warum weichen sie von Num 34 ab?* Sarna sieht hier die ägyptische Provinz um 1280 v. Daʿat Mikra denkt nur an die Gruppe „Kanaaniter“.
+- *Warum weichen sie von Num 34 ab?* Sarna sieht hier die ägyptische Provinz um 1280 v. Daʿat Mikra denkt nur an die Gruppe „Kanaaniter“. Kitchen erkennt in den Versen 15–18 ein älteres Kanaan, das sich an der Küste bis Arwad und im Binnenland bis Hamat erstreckte. Die Südgrenze bei Gasa und Gerar hält er für jünger.
 
 **20 Damit schließt die Liste der Söhne Hams.**
 Eine Einteilung nach Sprachfamilien ist das nicht, denn Kanaaniter und Israeliten sprachen nahezu dieselbe Sprache (Sarna).

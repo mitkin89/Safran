@@ -1,12 +1,13 @@
 # Genesis 20 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zum zweiten Mal gibt Abraham seine Frau als Schwester aus, und wieder nimmt ein König sie in sein Haus (vgl. 12,10–20). Mit Abimelech von Gerar aber spricht Gott selbst, und der König verteidigt sich mit guten Gründen. Die Erzählung steht zwischen der Ankündigung und der Geburt Isaaks.
 
 **1 Abraham zieht in den Negev und hält sich in Gerar auf.**
 Er kommt aus der Gegend von Mamre bei Hebron (Sarna, Daʿat Mikra). In Gerar ist er nur ein Fremder auf Zeit und hat keinen Schutz (Sarna).
 - *Warum bricht er auf?* Der Text nennt keinen Grund, auch keine Hungersnot (Alter). Sarna denkt an Handel oder gute Weiden. Daʿat Mikra erwägt, dass die Zerstörung Sodoms auch Abrahams Weiden geschädigt hat oder dass er den Süden des verheißenen Landes in Besitz nehmen will.
+- *Zum Hintergrund:* Gerar lag wahrscheinlich auf dem Tel Haror. Dort bestand in der Mittleren Bronzezeit eine recht große Siedlung. In ihrem Tempel fand man einen Kelch mit Henkeln nach kretischer Art (Kitchen).
 
 **2 Abraham nennt Sara seine Schwester, und Abimelech lässt sie holen.**
 Anders als in Ägypten (12,13) bittet er sie nicht um ihr Einverständnis (Sarna). „Abimelech“ ist ein verbreiteter westsemitischer Name (Sarna), nach Daʿat Mikra auch ein Titel der Philisterkönige (vgl. 26,8).

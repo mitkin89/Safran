@@ -1,6 +1,6 @@
 # Genesis 23 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Sara stirbt, und Abraham braucht ein Grab. Das ganze Land ist ihm versprochen, doch er muss um ein kleines Stück davon verhandeln und viel Geld zahlen. Hinter den höflichen Reden stehen Rechtsfragen: Ein Fremder darf nicht ohne Weiteres Boden erwerben, und Abraham will ein Grab, das seiner Familie für immer gehört (Sarna, Daʿat Mikra).
 
@@ -16,7 +16,7 @@ Der Ort ist Hebron, „im Land Kanaan“. Der Zusatz erinnert an die Landzusage 
 
 **3 Abraham erhebt sich und spricht mit den Hetitern.**
 Trauernde saßen auf dem Boden (Sarna, Daʿat Mikra). Die Angesprochenen sind die führenden Männer der Stadt (Daʿat Mikra).
-- *Wer sind diese Hetiter?* Daʿat Mikra verbindet sie mit dem Volk aus Anatolien, das sich nach Süden ausbreitete. Alter lässt offen, ob der Name nicht allgemein nichtsemitische Bewohner Kanaans meint.
+- *Wer sind diese Hetiter?* Daʿat Mikra verbindet sie mit dem Volk aus Anatolien, das sich nach Süden ausbreitete. Alter lässt offen, ob der Name nicht allgemein nichtsemitische Bewohner Kanaans meint. Kitchen hält Zuwanderer aus Anatolien für möglich, aber nicht für bewiesen. Schon um 1800 v. nennt eine Inschrift im phönizischen Byblos einen Mann aus Lykien.
 
 **4 „Fremder und Beisasse bin ich bei euch.“**
 Abraham beginnt mit seiner schwachen Rechtslage, obwohl er weiß, dass ihm das Land versprochen ist (Alter). Er bittet um „Grabbesitz“, also um ein Grab, das sich vererben lässt (Sarna, Daʿat Mikra).
@@ -44,6 +44,7 @@ Dort wurden Rechtsgeschäfte geschlossen (Alter, Sarna). Je mehr Leute zuhören,
 **11 Efron will Feld und Höhle schenken.**
 Um das Feld hatte Abraham gar nicht gebeten. Seinen Wunsch nach dauerhaftem „Grabbesitz“ übergeht Efron (Daʿat Mikra).
 - *Ist das Angebot ehrlich?* Alter hält es für einen Zug im Handel: Efron will ein Kaufangebot hervorlocken, und das zusätzliche Feld bereitet einen hohen Preis vor. Sarna meint, das lasse sich nicht entscheiden. Daʿat Mikra führt Alschech an, nach dem Efron sich schämte, für die Höhle allein Geld zu verlangen.
+- *Ging es auch um Abgaben?* M. R. Lehmann verwies auf hethitische Gesetze, nach denen nur der ganze Besitz belastet war, nicht ein Teil davon. Darum habe Abraham nur die Höhle gewollt. H. A. Hoffner widersprach. Kitchen hält den Vergleich für möglich, aber für sehr unsicher.
 
 **12 Abraham verneigt sich noch einmal.**
 Es ist wieder ein Zeichen des Dankes (Sarna). Nach Luzzatto gilt es Efron.

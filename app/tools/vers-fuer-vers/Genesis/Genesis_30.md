@@ -1,6 +1,6 @@
 # Genesis 30 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der erste Teil erzählt vom Wettstreit der Schwestern Rahel und Lea und von der Geburt weiterer acht Kinder Jakobs. Er endet mit Josef, dem lange ersehnten Sohn Rahels. Im zweiten Teil handelt Jakob mit Laban einen neuen Lohn aus und wird reich. Beide Teile führen zu derselben Frage: Was bewirken menschliche Mittel, und was kommt von Gott?
 
@@ -97,6 +97,7 @@ Dann nennt er doch eine Bedingung.
 **32 Sein Lohn sollen die ungewöhnlich gefärbten Tiere sein.**
 Schafe sind dort meist weiß, Ziegen dunkel. Jakob verlangt die Ausnahmen, also gefleckte Ziegen und dunkle oder gefleckte Schafe (Alter, Sarna).
 - *Welche Tiere genau?* Nur die künftig geborenen (Luzzatto, Sarna, Daʿat Mikra). Die schon vorhandenen werden vorher entfernt, damit kein Verdacht auf ihn fällt (Luzzatto).
+- *Zum Hintergrund:* Nach altbabylonischem Brauch (frühes 2. Jahrtausend v.) bekam der Hirte von hundert Jungtieren zwanzig, der Besitzer achtzig. Jakob verlangt grundsätzlich weniger, denn gemusterte Tiere kamen seltener zur Welt (Kitchen).
 
 **33 Seine Ehrlichkeit soll für ihn aussagen.**
 Laban kann jederzeit nachsehen. Findet er bei Jakob ein einfarbiges Tier, gilt es als gestohlen. Luzzatto bemerkt, dass der hebräische Ausdruck sonst eine Aussage gegen jemanden bezeichnet. Jakob beginnt also, als spräche er von einem möglichen Vergehen, setzt dann aber „meine Ehrlichkeit“ ein, weil er an Diebstahl gar nicht denkt.

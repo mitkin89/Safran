@@ -1,6 +1,6 @@
 # Genesis 2 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die ersten drei Verse schließen die Schöpfungswoche ab. Danach geht es um den Menschen: Er bekommt einen Garten, eine Aufgabe, ein Verbot und eine Gefährtin. Alter rechnet mit zwei Schöpfungsberichten, die sich in ihrer jetzigen Anordnung ergänzen. Sarna und Cassuto sehen hier keinen zweiten Bericht, sondern eine nähere Ausführung, die Kapitel 1 voraussetzt.
 
@@ -18,7 +18,7 @@ Zum ersten Mal wird etwas heilig genannt, und es ist eine Zeit, kein Ort (Sarna)
 
 **4 Eine Überschrift leitet zur Geschichte des Menschen über.**
 Am Ende steht die Erde vor dem Himmel, weil es nun um das Geschehen auf der Erde geht (Sarna).
-- *Blickt der Vers zurück oder voraus?* Zurück auf Kapitel 1 (Luzzatto, Cassuto) oder auf das Folgende (Daʿat Mikra, Sarna). Alter teilt ihn zwischen beiden Abschnitten auf.
+- *Blickt der Vers zurück oder voraus?* Zurück auf Kapitel 1 (Luzzatto, Cassuto) oder auf das Folgende (Daʿat Mikra, Sarna). Alter teilt ihn zwischen beiden Abschnitten auf. Kitchen hält den Vers für unteilbar, weil seine Hälften spiegelbildlich gebaut sind: „Himmel und Erde“, dann „Erde und Himmel“.
 - *Warum heißt Gott jetzt „der Ewige, Gott“?* Der Schöpfer der Welt und der Gott, der dem Menschen nahe ist, sind derselbe (Cassuto; Sarna erwägt es). Luzzatto verbindet den neuen Namen mit der Verehrung durch Menschen, die es vorher nicht gab. Daʿat Mikra folgt den Weisen: Die Namen stehen für Erbarmen und Recht.
 
 **5 Noch wächst nichts auf dem Feld, denn Regen und Mensch fehlen.**
@@ -58,10 +58,11 @@ Der Garten hängt nicht vom Regen ab (Luzzatto, Sarna, Cassuto). Die vier Arme s
 Fluss und Land sind nicht sicher bestimmbar (Sarna). Zum Pischon siehe Vers 13.
 - *Wozu die Bodenschätze?* Luzzatto findet keinen besonderen Grund und hält sie für schmückendes Beiwerk. Cassuto hört einen Einspruch gegen Sagen von Bäumen, die Juwelen tragen: Gold kommt aus gewöhnlicher Erde.
 - *Was ist „Bedolach“?* Eine Perle (Luzzatto), ein Edelstein (Cassuto, Daʿat Mikra mit einem Midrasch) oder ein duftendes Harz. Sarna entscheidet sich nicht.
+- *Zum Hintergrund:* Ein heute trockenes Flussbett führt vom westarabischen Goldland über Kuwait zum Persischen Golf; Wasser floss dort wohl bis etwa 2500 oder 2200 v. Kitchen hält es für gut möglich, dass dies der Pischon war.
 
 **13 Der Gichon umfließt das Land Kusch.**
 „Gichon“ heißt auch eine Quelle bei Jerusalem. Kusch meint in der Bibel meist das Land südlich von Ägypten, manchmal aber andere Gegenden (Sarna).
-- *Sind Pischon und Gichon Nilarme?* Daʿat Mikra erkennt im Pischon den Blauen, im Gichon den Weißen Nil. Auch Cassuto denkt an zwei Nilströme, Sarna nennt es eine Möglichkeit. Luzzatto bezweifelt es für den Pischon, denn den Nil hätten die Israeliten gekannt. Für den Gichon stellt er Nil, Orontes und Oxus nebeneinander.
+- *Sind Pischon und Gichon Nilarme?* Daʿat Mikra erkennt im Pischon den Blauen, im Gichon den Weißen Nil. Auch Cassuto denkt an zwei Nilströme, Sarna nennt es eine Möglichkeit. Luzzatto bezweifelt es für den Pischon, denn den Nil hätten die Israeliten gekannt. Für den Gichon stellt er Nil, Orontes und Oxus nebeneinander. Kitchen sucht den Gichon dagegen östlich des Tigris, etwa im Karun oder Kercha, und versteht unter Kusch das Land der Kassiten im Westiran.
 - *Wie passen Nil und Eufrat zusammen?* Daʿat Mikra nimmt an, dass das Wasser unter der Erde weiterfließt (V. 10). Cassuto findet solche Annahmen weit hergeholt. Nach ihm hat sich die Ordnung der Flüsse seit der Sünde geändert, daher lässt sich Eden auf keiner Karte finden.
 
 **14 Dazu kommen Tigris und Eufrat.**

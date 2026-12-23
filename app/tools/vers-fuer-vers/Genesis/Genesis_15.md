@@ -1,6 +1,6 @@
 # Genesis 15 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott verspricht Abram einen leiblichen Sohn und schließt mit ihm einen Bund über das Land. Das Kapitel hat zwei Szenen, die sich ergänzen: Nachts geht es um die Nachkommen, bei Sonnenuntergang um das Land (Alter, Sarna). Nach Sarna folgen beide demselben Muster: Auf Abrams besorgten Einwand antwortet jedes Mal eine Bestätigung mit einem sichtbaren Zeichen.
 
@@ -16,6 +16,7 @@ Zum ersten Mal antwortet er Gott mit Worten (Alter, Sarna). Die Anrede „mein H
 **3 Er wiederholt die Klage und wird deutlicher.**
 Dass ein Diener erbt, war möglich: Kinderlose nahmen im Alten Orient Fremde an Kindes statt an, die sie im Alter versorgten. Abram hatte das offenbar vor (Sarna).
 - *Warum spricht er zweimal?* Weil Gott zunächst schweigt (Alter). Nach Daʿat Mikra gibt Vers 2 seine Gedanken wieder, erst Vers 3 das laut Gesagte.
+- *Zum Hintergrund:* In einem Vertrag aus Mari nimmt ein Ehepaar einen Mann namens Jachatti-El als Erben an. Er behält den doppelten Anteil, selbst wenn später leibliche Kinder kommen (Kitchen).
 
 **4 Gott verspricht ihm einen leiblichen Sohn als Erben.**
 Eine Adoption ist also nicht nötig (Sarna). Von der Mutter ist noch nicht die Rede, was in Kapitel 16 wichtig wird (Sarna).
@@ -30,6 +31,7 @@ Sein Vertrauen entsteht nicht erst jetzt, es bestand schon (Luzzatto). Für Alte
 
 **7 Gott stellt sich als der vor, der Abram aus Ur geführt hat.**
 Jetzt geht es um das Land. Der Satz erinnert an den Anfang der Zehn Gebote (Ex 20,2; Alter, Daʿat Mikra, Sarna). Sarna stellt deshalb Abrams Aufbruch neben den Auszug aus Ägypten: Auf solchen Taten Gottes ruht die Bindung an ihn. Schon beim Weggang aus Ur war dieses Land das Ziel (Luzzatto).
+- *Zum Hintergrund:* Kitchen sucht Ur im südlichen Babylonien. Der Zusatz „der Chaldäer“ sei jünger als die Zeit der Erzväter. Er kam vielleicht zwischen 1000 und 500 v. hinzu, um die Stadt von ähnlich benannten Orten im Norden zu unterscheiden.
 
 **8 Abram fragt, woran er erkennen soll, dass er das Land erben wird.**
 - *Ist das Unglaube, gleich nach Vers 6?* Alter spricht von einem Zweifel, den ein förmlicher Vertrag ausräumen soll. Luzzatto widerspricht: Abram frage, was er noch leisten müsse. Die Antwort laute, dass die Zusage an keine Bedingung geknüpft ist, nur an eine festgesetzte Zeit. Nach Sarna fragt er stellvertretend für das künftige Volk, auf welchem Weg es zu seinem Land kommt. Daʿat Mikra ergänzt mit Radak: und ob es ihm auf Dauer bleibt.
@@ -65,7 +67,7 @@ Das Schwere trifft erst spätere Generationen. Mit der Wendung „zu den Vätern
 
 **16 Erst die vierte Generation kehrt zurück, denn die Schuld der Amoriter ist noch nicht voll.**
 Das Land wird nicht nach Gunst vergeben, betont Sarna. Solange das Maß der Schuld nicht erreicht ist, hat auch Israel keinen Anspruch darauf, dass Gott eingreift. Die Frist lässt ihnen Zeit zur Umkehr (Daʿat Mikra).
-- *Wie passen vier Generationen zu vierhundert Jahren?* Luzzatto zählt mit Raschi ab dem Zug nach Ägypten: Juda, Perez, Chezron, Kaleb. Sarna versteht das Wort als Lebensspanne, was Alter als Vorschlag erwähnt. Daʿat Mikra bezieht es wie Raschbam und Ramban auf die vierte Generation der Amoriter, denn von ihrer Schuld ist die Rede.
+- *Wie passen vier Generationen zu vierhundert Jahren?* Luzzatto zählt mit Raschi ab dem Zug nach Ägypten: Juda, Perez, Chezron, Kaleb. Sarna versteht das Wort als Lebensspanne, was Alter als Vorschlag erwähnt. Daʿat Mikra bezieht es wie Raschbam und Ramban auf die vierte Generation der Amoriter, denn von ihrer Schuld ist die Rede. Für eine lange Zeitspanne spricht sich auch Kitchen aus. Er verweist auf den assyrischen König Schamschi-Adad I. (um 1800 v.), der mit dem verwandten Wort „daru“ ebenfalls große Zeiträume zählt.
 
 **17 Im Dunkeln ziehen ein rauchender Ofen und eine Feuerfackel zwischen den Stücken hindurch.**
 Rauch und Feuer zeigen Gottes Gegenwart (Luzzatto, Daʿat Mikra, Sarna), ähnlich wie am Sinai (Ex 19,18). Alter will das Geheimnisvolle der Szene nicht auflösen.

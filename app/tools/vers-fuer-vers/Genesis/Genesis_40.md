@@ -1,6 +1,6 @@
 # Genesis 40 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zwei hohe Hofbeamte kommen zu Josef ins Gefängnis, träumen in derselben Nacht und erhalten von ihm die Deutung. Drei Tage später trifft beides ein, die Begnadigung und die Hinrichtung. Für Sarna ist das ein Wendepunkt, denn bisher hatten Träume Josef nur geschadet. Zunächst aber vergisst ihn der Gerettete.
 
@@ -29,6 +29,7 @@ Träume galten als ernste Botschaften. Dazu kommen die Ungewissheit über ihr Sc
 **8 Josef sagt: „Sind Deutungen nicht Sache Gottes?“**
 In Ägypten war Traumdeutung ein erlernter Beruf mit eigener Ausbildung (Alter). Josef setzt dagegen, dass Gott die Bedeutung kennt und sie mitteilen kann, wem er will. Luzzatto führt den Gedanken so aus: Gott hätte den Traum nicht geschickt, wenn er unverstanden bleiben sollte. Darum darf auch ein Ungelehrter hoffen, die richtige Antwort zu erhalten.
 - *Bescheiden oder selbstsicher?* Daʿat Mikra hört gläubige Demut, wie später vor dem Pharao (41,16). Alter bemerkt, dass Josef sich ohne Zögern zutraut, der Empfänger solcher Einsicht zu sein.
+- *Zum Hintergrund:* Ein ägyptisches Traumbuch ist in einer Abschrift aus dem frühen 13. Jahrhundert v. erhalten. Zeile für Zeile nennt es ein Traumbild, das Urteil „gut“ oder „schlecht“ und die Deutung. Nach Kitchen könnte das Werk selbst einige Jahrhunderte älter sein.
 
 **9–11 Der Mundschenk erzählt von einem Weinstock, dessen Trauben er in den Becher des Pharaos presst.**
 Was sonst Monate dauert, geschieht in einem Augenblick: Knospe, Blüte, reife Trauben, fertiges Getränk (Alter, Sarna). Der Mundschenk tut dabei alles selbst, vom Pflücken bis zum Überreichen des Bechers. Daʿat Mikra sieht darin das Bild eines Mannes, der sein Amt bestens erfüllt.

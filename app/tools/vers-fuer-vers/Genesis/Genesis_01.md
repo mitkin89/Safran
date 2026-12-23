@@ -1,8 +1,10 @@
 # Genesis 1 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt, wie die Welt in sechs Tagen durch Gottes Wort entsteht und geordnet wird. Die Tage bilden zwei Reihen zu je drei, die einander entsprechen, und die Zahl Sieben prägt den Aufbau (Sarna, Cassuto). Luzzatto warnt davor, das Kapitel als Naturkunde zu lesen: Es soll zeigen, dass die Welt eine Einheit ist und die Menschheit ebenso.
+
+- *Zum Hintergrund:* Die sumerische Königsliste, das Atrahasis-Epos und die sumerische Fluterzählung ordnen die Urzeit ähnlich wie Gen 1–11: Schöpfung, Flut, Neubeginn. Weil solche Werke nach etwa 1600 v. offenbar nicht mehr neu entstanden, führt Kitchen den Grundbestand auf die Zeit der Erzväter zurück.
 
 **1 Gott erschafft Himmel und Erde.**
 „Himmel und Erde“ bezeichnet alles, was es gibt (Daʿat Mikra, Sarna). Cassuto denkt eher an zwei getrennte Bereiche. Der hier gebrauchte Name „Elohim“ ist das allgemeine Wort für Gott. Er passt zu einem Bericht für alle Menschen (Daʿat Mikra). Die Mehrzahlform erklärt Luzzatto so: Andere Völker verehrten viele einzelne Kräfte, Israel den Einen, der sie alle in sich vereint.
@@ -14,6 +16,7 @@ Das Kapitel erzählt, wie die Welt in sechs Tagen durch Gottes Wort entsteht und
 „Tohu wabohu“ meint nach Luzzatto eine Öde ohne Pflanzen und Tiere, nach Cassuto den noch ungeordneten Stoff. In Mesopotamien war die Urflut eine Göttin, die gegen den Schöpfergott kämpfte. Hier ist sie bloßes Wasser (Cassuto, Sarna).
 - *Was ist die Dunkelheit?* Für Sarna scheint sie mehr zu sein als fehlendes Licht. Daʿat Mikra denkt an dichte Wolken.
 - *Wind oder Geist Gottes?* Luzzatto hört einen gewaltigen Wind, der noch ohne feste Richtung weht. Cassuto lehnt den Wind ab: Gottes Geist sorgt für die leblose Erde, wie ein Adler über seinen Jungen schwebt (Dtn 32,11). Auch Alter verweist auf diese Stelle und hält einen Beiklang von Fürsorge für möglich. Sarna und Daʿat Mikra stellen mehrere Deutungen nebeneinander, ohne eine vorzuziehen: Sarna Wind, belebende Kraft oder Zeichen der Nähe Gottes, Daʿat Mikra wirklichen Wind oder Weisheit, dazu D. Hoffmanns Erklärung als belebender Geist.
+- *Hängt der Text vom babylonischen Schöpfungsepos Enuma Elisch ab?* Kitchen verneint es: Das hebräische Wort für die Urflut gibt es auch im Ugaritischen, wo es schlicht „Tiefe“ heißt. Das Epos will zudem vor allem den Gott Marduk verherrlichen.
 
 **3 Gott spricht, und es wird Licht.**
 Das Sprechen steht für Gottes Willen, der ohne Mühe und ohne Gegner wirkt (Sarna).

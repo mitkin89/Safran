@@ -1,12 +1,14 @@
 # Genesis 14 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Vier Könige aus dem Osten ziehen gegen fünf Stadtkönige am Toten Meer. Abram greift erst ein, als sein Neffe Lot verschleppt wird. Das Kapitel berichtet wie eine Chronik, deshalb nehmen Alter und Sarna eine eigene, wohl alte Quelle an. Nach Sarna soll es Abram von einer neuen Seite zeigen: mutig, treu zur Familie und ohne Gewinnsucht.
 
 **1 Vier Könige aus dem Osten werden genannt.**
 Die Namen klingen echt (Alter, Sarna). Mit bekannten Herrschern derselben Zeit lassen sie sich aber nicht sicher verbinden. Frühere Forscher setzten Amrafel mit Hammurabi gleich, was heute aufgegeben ist (Sarna).
 - *Was bedeutet „Gojim“?* Das Wort heißt sonst „Völker“. Luzzatto und Daʿat Mikra sehen darin den Namen eines Volkes. Sarna erwägt auch einen Verband verschiedener Völker.
+- *Zum Hintergrund:* Kedorlaomer ist nach Kitchen ein elamitischer Name, Tidal der hethitische Name Tudhalija. Arjoch ähnelt Namen aus Mari und Nuzi. Die Namen passen also zu den Gegenden, auch wenn keiner der Könige anderswo nachgewiesen ist.
+- *Wann war ein solches Bündnis möglich?* Kitchen antwortet: nur etwa 2000–1750 v. Damals war Mesopotamien unter viele Könige aufgeteilt, die sich verbündeten, und Elam griff dort mit Heeren ein. Er hält den Kern des Kapitels deshalb für eine sehr alte Erinnerung.
 
 **2 Sie führen Krieg gegen die fünf Städte der Jordanebene.**
 Jede Stadt hat ihren eigenen König, wie damals in Kanaan üblich (Sarna). In „Bera“ und „Birscha“ klingen „böse“ und „Frevel“ an. Luzzatto und Daʿat Mikra halten Spottnamen für möglich.
@@ -54,7 +56,7 @@ Abram ist mit dem Amoriter Mamre und dessen Brüdern verbündet. Da auch Amorite
 **14 Abram bricht mit 318 Mann auf und jagt den Königen nach.**
 Lot heißt nun „sein Bruder“. Für Abram zählt die Verwandtschaft mehr als der frühere Streit (Daʿat Mikra, ähnlich Sarna).
 - *Was sagt die Zahl?* Alter findet sie realistisch. Daʿat Mikra betont, wie klein die Schar war. Sarna erwägt ein Stilmittel für eine große Gruppe, hält das aber nicht für bewiesen.
-- *Welches Dan ist gemeint?* Die bekannte Stadt im Norden hieß früher Lajisch (Ri 18,29). Sarna denkt trotzdem an sie und räumt ein, dass der Name dann verfrüht wäre. Luzzatto nimmt einen anderen Ort an, Daʿat Mikra eine Landschaft.
+- *Welches Dan ist gemeint?* Die bekannte Stadt im Norden hieß früher Lajisch (Ri 18,29). Sarna denkt trotzdem an sie und räumt ein, dass der Name dann verfrüht wäre. Luzzatto nimmt einen anderen Ort an, Daʿat Mikra eine Landschaft. Auch Kitchen denkt an Lajisch, das unter diesem Namen schon in ägyptischen Texten des 19./18. Jahrhunderts v. steht. „Dan“ habe ein Bearbeiter frühestens im 12. Jahrhundert v. eingesetzt.
 
 **15 In der Nacht greift er an und verfolgt die Feinde bis über Damaskus hinaus.**
 Abram teilt seine Leute auf. Das vom Feldzug erschöpfte Heer erwartet keinen Kampf mehr, darum zählt seine Übermacht nicht (Sarna). Daʿat Mikra vergleicht Gideon (Ri 7) und folgert, man solle klug vorgehen und sich nicht auf ein Wunder verlassen.
@@ -78,6 +80,7 @@ Der Segen erinnert an 12,2–3. Dass Gott über Himmel und Erde gebietet, passt 
 **20 Er preist Gott für den Sieg, und der Zehnte wird gegeben.**
 Melchisedek schreibt den Sieg Gott zu. An dieser Stelle wird für Sarna aus dem Kriegsbericht eine religiöse Erzählung.
 - *Wer gibt wem?* Der Text nennt keinen Namen. Alter und Sarna verstehen, dass Abram gibt, und zwar einmalig aus der Beute (Sarna). Das ist auch die Mehrheitsmeinung. Josef Kimchi, dem sein Sohn Radak zustimmt, versteht es umgekehrt: Melchisedek gebe Abram den Anteil, der dem Retter fremden Guts zusteht. Daʿat Mikra führt beides an, ohne zu entscheiden, und denkt in jedem Fall an den Zehnten, der einem König gebührt, sei es Gott oder einem irdischen.
+- *Ist der religiöse Schluss ein Zusatz?* Kitchen verneint es: Kriegsberichte des Alten Orients enden regelmäßig mit Dank oder Gaben an die Gottheit. Als enge Entsprechung nennt er eine Inschrift des Königs Jachdun-Lim von Mari (19. Jahrhundert v.).
 
 **21 Der König von Sodom verlangt die Menschen und überlässt Abram den Besitz.**
 Mit den „Seelen“ meint er die befreiten Gefangenen (Daʿat Mikra). Statt zu danken, beginnt er mit einer Forderung (Sarna).

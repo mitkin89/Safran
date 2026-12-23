@@ -1,6 +1,6 @@
 # Genesis 31 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach zwanzig Jahren verlässt Jakob seinen Schwiegervater Laban. Er geht heimlich, wird verfolgt und muss sich gegen den Vorwurf des Diebstahls verteidigen, ohne zu wissen, dass Rahel wirklich etwas gestohlen hat. Am Ende steht ein Vertrag. Aus dem Familienstreit wird dabei eine Abmachung zwischen zwei Völkern, Israel und Aram.
 
@@ -124,7 +124,7 @@ Kein Muttertier hat unter seiner Obhut ein Junges verloren, denn er war sorgfäl
 
 **39 Für gerissene und gestohlene Tiere kam er selbst auf.**
 Ein Hirte konnte Überreste eines gerissenen Tieres vorzeigen und musste es dann nicht ersetzen (vgl. Ex 22,12; Luzzatto).
-- *Freiwillig oder erzwungen?* Alter und Daʿat Mikra sehen Großzügigkeit: Er tat mehr als seine Pflicht. Sarna versteht den Satz als Anklage, weil Laban gegen Recht und Brauch Ersatz verlangte. Ähnlich Luzzatto: Der Nachweis hätte Jakob nichts genützt, Laban forderte in jedem Fall.
+- *Freiwillig oder erzwungen?* Alter und Daʿat Mikra sehen Großzügigkeit: Er tat mehr als seine Pflicht. Sarna versteht den Satz als Anklage, weil Laban gegen Recht und Brauch Ersatz verlangte. Ähnlich Luzzatto: Der Nachweis hätte Jakob nichts genützt, Laban forderte in jedem Fall. Auch Kitchen liest eine Mehrleistung heraus. Nach den Gesetzen Hammurabis (§ 266) trug der Besitzer den Schaden durch Raubtiere, wenn der Hirte schwor und die Reste vorlegte.
 
 **40 Hitze am Tag, Kälte in der Nacht, kein Schlaf.**
 Jakob nennt jeweils das Schwerste, den heißen Sommertag und die lange kalte Winternacht (Luzzatto). Die Hitze und die Kälte haben ihn „gefressen“, er aber aß nichts von Labans Tieren (V. 38; Daʿat Mikra).
@@ -143,6 +143,7 @@ Rechtlich hat er unrecht. Verheiratete Töchter konnte er nicht zurückfordern, 
 **44 Er schlägt einen Vertrag vor.**
 Damit erkennt er Jakob als gleichrangigen Partner an (Sarna, Daʿat Mikra). Für das Alter der Erzählung spricht nach Sarna der friedliche Ausgleich mit Aram, denn später waren beide Völker verfeindet.
 - *Wer oder was ist „Zeuge“?* Gott, sagt Luzzatto. Stein und Hügel erinnern nur an den Bund. Sarna denkt an den Vertrag selbst und erwägt, das hebräische Wort „ed“ hier mit „Abkommen“ zu übersetzen.
+- *Zum Hintergrund:* Die Teile dieses Vertrags sind Zeugen, Grenzregelung, Eid, Mahl und die Anrufung Gottes als Richter anstelle eines Fluchs. Kitchen vergleicht sie mit Verträgen aus Mari und Tell Leilan und datiert die Form ins frühe 2. Jahrtausend v.
 
 **45–46 Jakob stellt einen Stein auf, dann entsteht ein Steinhügel.**
 Wieder greift er zu einem Stein, wie in Bet-El und am Brunnen (28,18; 29,10; Alter). Sarna erwägt, dass der Stein für ihn die Gegenwart des Gottes von Bet-El ausdrückt.
@@ -169,6 +170,7 @@ Stein und Hügel werden zu Grenzzeichen zwischen Aram und Israel (Alter, Sarna, 
 **53 Laban ruft den Gott Abrahams und den Gott Nahors an, Jakob schwört bei dem „Schrecken Isaaks“.**
 - *Ein Gott oder zwei?* „Richten“ steht in der Mehrzahl. Sarna schließt daraus, dass Laban zwei Gottheiten meint. Daʿat Mikra erklärt die Mehrzahl als Ausdruck der Ehrerbietung.
 - *„Der Gott ihres Vaters“:* Diese Worte passen nicht in Labans Rede. Alter vermutet einen erklärenden Zusatz, Sarna eine Bemerkung des Erzählers. Luzzatto liest sie mit Mendelssohn ebenfalls als Worte des Erzählers: Jeder schwor beim Gott seines Vaters. So erklärt auch Ramban (bei Daʿat Mikra). Daʿat Mikra selbst denkt an Terach, den Vater Abrahams und Nahors.
+- *Zum Hintergrund:* Den „Gott des Vaters“ als Zeugen kennen schon altassyrische Urkunden aus Kanesch (um 1900 v.). Dort steht er neben dem Gott Aschur (Kitchen).
 
 Jakob übernimmt Labans Formel nicht. Er stellt den Gott Abrahams nicht neben den Gott Nahors (Alter, Sarna).
 

@@ -1,6 +1,6 @@
 # Genesis 45 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Judas Rede hat Josef erreicht. Er gibt sich seinen Brüdern zu erkennen, nimmt ihnen die Angst und deutet ihre Tat als Teil eines göttlichen Plans. Er und der Pharao laden die ganze Familie nach Ägypten ein. Am Ende erfährt Jakob, dass sein Sohn lebt.
 
@@ -41,6 +41,7 @@ Aus „verkauft“ ist „geschickt“ geworden. Josef betont damit das gute Erg
 **10 Die Familie soll in Goschen wohnen, nahe bei Josef.**
 Gemeint ist ein Landstrich im östlichen Nildelta mit guten Weiden, nicht weit von der Grenze (Alter, Sarna). Ägyptische Quellen bezeugen dort Zuwanderer aus Asien. Der Name selbst ist wohl semitisch (Sarna). Josef denkt an eine Übersiedlung auf lange Zeit (Sarna).
 - *Warum gerade Goschen?* Daʿat Mikra führt Ramban an: Jakob würde nicht in der Gegend der Hauptstadt leben wollen. Das Werk selbst nennt Jakobs Wunsch, dass seine Familie für sich bleibt.
+- *Wie weit reichte Goschen?* Kitchen vermutet gutes Weideland südlich von Awaris, der späteren Hauptstadt der Hyksos. Spätestens zur Zeit des Auszugs habe auch ein Teil des Wadi Tumilat, eines Tals im östlichen Delta, dazugehört.
 
 **11 Josef will alle versorgen, solange der Hunger dauert.**
 Der Hinweis auf fünf weitere Hungerjahre soll Jakobs erwarteten Widerstand gegen den Umzug überwinden (Sarna). Daʿat Mikra führt Ramban an: Größere Getreidelieferungen nach Kanaan hätten Josef dem Verdacht ausgesetzt, sich dort zu bereichern.

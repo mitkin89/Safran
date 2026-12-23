@@ -1,6 +1,6 @@
 # Genesis 33 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto (nur zu V. 18–20, aus seinen Bemerkungen zu Gen 12). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto (nur zu V. 18–20, aus seinen Bemerkungen zu Gen 12); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 **1 Jakob sieht Esau mit vierhundert Mann kommen.**
 Aus der Meldung vom Vortag ist Wirklichkeit geworden, und ein Angriff bleibt möglich. Von Angst spricht der Text aber nicht mehr (Sarna). Hatte Jakob sein Lager zuvor für den Kampf geteilt, so ordnet er die Familie nun für eine friedliche Begegnung (Daʿat Mikra).
@@ -61,6 +61,7 @@ Die Brüder trennen sich in Frieden, ähnlich wie Abraham und Lot (Daʿat Mikra)
 **18 Jakob kommt nach Sichem im Land Kanaan.**
 Seine Wanderung, die in 28,10 begann, ist zu Ende (Sarna). Sichem war auch Abrahams erste Station; der Enkel geht den Weg des Großvaters nach (Cassuto, Daʿat Mikra).
 - *„Schalem“:* „unversehrt“ (Luzzatto), „in friedlicher Absicht“ (Alter, vgl. 34,21) oder der Name eines Ortes bei Sichem (Daʿat Mikra). Sarna lässt es offen.
+- *Zum Hintergrund:* Sichem ist auch außerhalb der Bibel früh bezeugt: auf der Stele des Ägypters Chu-Sobek (um 1860 v.) und in den Ächtungstexten (Kitchen).
 
 **19 Er kauft das Grundstück, auf dem sein Zelt steht.**
 Wie Abraham in Hebron erwirbt er Boden im verheißenen Land.

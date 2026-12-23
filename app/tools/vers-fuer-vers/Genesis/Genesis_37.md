@@ -1,6 +1,6 @@
 # Genesis 37 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mit diesem Kapitel beginnt die Josefsgeschichte. Bevorzugung, Eifersucht und Träume zerreißen Jakobs Familie, und am Ende ist Josef Sklave in Ägypten. Gott greift nirgends sichtbar ein. Sarna erkennt seine Führung dennoch in den scheinbaren Zufällen der Handlung, denn hier beginnt der Weg Israels nach Ägypten.
 
@@ -79,6 +79,7 @@ Solche Gruben waren zu tief, um ohne Hilfe herauszuklettern (Alter). Weil kein W
 **25 Die Brüder essen, da nähert sich eine Karawane.**
 Sarna sieht im Mahl kalte Gleichgültigkeit, Daʿat Mikra ein Zeichen fehlender Reue. Die Händler bringen Harze und Duftstoffe nach Ägypten, wo man sie für Heilmittel, Kosmetik und die Einbalsamierung brauchte (Sarna). Dieselben Waren schickt Jakob später dorthin (43,11; Sarna, Daʿat Mikra).
 - *Wer sind die Ismaeliter?* Der Name bezeichnet hier wohl allgemein wandernde Händler (Alter, Sarna) oder Wüstenbewohner, auch Midianiter (Daʿat Mikra, nach Ri 8,24).
+- *Zum Hintergrund:* Kamele in den Vätererzählungen gelten oft als Anachronismus. Kitchen verweist dagegen auf Funde, darunter eine Figur aus Byblos (etwa 19./18. Jahrhundert v.) und einen Kieferknochen aus einem kanaanäischen Grab. Das Tier sei selten, aber bekannt gewesen.
 
 **26–27 Juda schlägt vor, Josef zu verkaufen.**
 Den Bruder in der Grube sterben zu lassen, wäre ebenfalls Mord (Luzzatto, Daʿat Mikra). „Sein Blut bedecken“ heißt, die Tat zu verbergen. Mit Juda tritt der Sohn hervor, der bald die Führung übernimmt, während Rubens Einfluss schwindet (Sarna).
@@ -87,15 +88,15 @@ Den Bruder in der Grube sterben zu lassen, wäre ebenfalls Mord (Luzzatto, Daʿa
 
 **28 Josef wird aus der Grube gezogen und für zwanzig Silberstücke verkauft.**
 Der Preis entspricht Lev 27,5 (Sarna, Daʿat Mikra).
+- *Was verrät der Preis?* Zwanzig Schekel waren um das 18. Jahrhundert v. ein üblicher Sklavenpreis, etwa in Mari und bei Hammurabi. Früher zahlte man meist weniger, später dreißig und mehr. Kitchen sieht darin ein Zeichen für das Alter der Überlieferung. Den Vergleich mit Lev 27,5 lehnt er ab.
 - *Wer verkauft Josef an wen?* Der Satz lässt offen, wer handelt.
   - Die Brüder an die Ismaeliter: So versteht man es meist wegen 45,5 (Sarna).
   - Die Midianiter an die Ismaeliter, ohne Wissen der Brüder: So Luzzatto im Anschluss an Raschbam. Josef glaubte aber, die Brüder hätten ihn den Midianitern verkauft. Auch für Sarna ist denkbar, dass Midianiter ihn entführten (vgl. 40,15).
   - Daʿat Mikra sieht es ähnlich. Die Brüder verursachten den Verkauf, weil sie Josef nicht retteten. Von den Ismaelitern kam er an die Medaniter (V. 36).
-  - Alter erkennt zwei Fassungen, eine mit Ismaelitern und eine mit Midianitern, die hier nicht glatt verbunden sind.
 
 **29 Ruben findet die Grube leer und zerreißt seine Kleider.**
 Er wollte Josef unbemerkt befreien, bevor er verkauft würde (Luzzatto). Nun hält er ihn für tot (Sarna).
-- *Wo war Ruben?* Daʿat Mikra vermutet, dass er fern vom Essplatz bei den Herden zu tun hatte. Alter bemerkt, dass der Text seine Abwesenheit nirgends andeutet, und sieht darin einen weiteren Hinweis auf zwei Fassungen.
+- *Wo war Ruben?* Daʿat Mikra vermutet, dass er fern vom Essplatz bei den Herden zu tun hatte. Der Text selbst deutet seine Abwesenheit nirgends an (Alter).
 
 **30 „Der Junge ist nicht mehr da, und ich, wohin soll ich?“**
 Die hebräische Wendung kann Tod oder bloßes Verschwinden meinen, und diese Unklarheit wird später noch wichtig (Alter). „Kind“ nennt er den Siebzehnjährigen aus Zuneigung (Daʿat Mikra). Die Frage am Schluss versteht Sarna als Wunsch, dem Schmerz des Vaters zu entkommen. Luzzatto liest: In welches Unglück gerate ich nun?

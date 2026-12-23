@@ -1,6 +1,6 @@
 # Genesis 44 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef stellt die Brüder ein letztes Mal auf die Probe. Sein Silberbecher wird in Benjamins Sack gefunden, und Benjamin soll als Sklave in Ägypten bleiben. Nun muss sich zeigen, ob die Brüder auch Rahels zweiten Sohn im Stich lassen. Juda antwortet mit einer langen Rede und bietet sich selbst als Ersatz an.
 
@@ -18,6 +18,7 @@ Ihre Furcht, Freiheit und Tiere zu verlieren (43,18), scheint widerlegt (Sarna, 
 **4–6 Der Verwalter holt sie ein und wirft ihnen vor, Gutes mit Bösem zu vergelten.**
 Von Becher und Diebstahl spricht er nicht ausdrücklich. Sarna erklärt es damit, dass die Unklarheit Angst machen soll. Luzzatto meint, er tue so, als wüssten sie genau, worum es geht. Daʿat Mikra sieht darin auch Rücksicht auf ihre Ehre und die ihres Vaters.
 - *Wie diente der Becher der Wahrsagung?* Alter und Sarna denken an Zeichen in der Flüssigkeit, etwa an Muster auf der Oberfläche. Luzzatto widerspricht dieser Art von Deutung: Das Verb meine immer, ein Ereignis als Vorzeichen zu nehmen. Fiele der Becher oder ginge er verloren, so wäre das ein schlechtes Zeichen für den Herrn.
+- *Zum Hintergrund:* Aus Babylonien ist ein Handbuch des frühen 2. Jahrtausends v. bekannt, das Muster von Öl auf Wasser in einem Becher deutet. Für Ägypten sind sichere Belege viel jünger; zwei kleine Figuren könnten den Brauch nach Kitchen aber schon früher zeigen.
 - *Glaubt Josef daran?* Der Text sagt es nicht. Die Brüder sollen es nur annehmen (Sarna). Daʿat Mikra betont, dass der Becher nach ägyptischer Vorstellung fast ein heiliges Gerät war. Darum habe der Diebstahl als todeswürdig gelten können.
 
 **7–8 Die Brüder weisen den Verdacht zurück.**

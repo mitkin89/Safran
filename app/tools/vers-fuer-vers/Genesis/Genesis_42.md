@@ -109,7 +109,7 @@ Simeon sei nur „bei ihm gelassen“ worden, und von Todesgefahr sagen sie nich
 
 **35 Beim Leeren der Säcke findet jeder sein Geld.**
 Alle erschrecken, auch der Vater.
-- *Warum erst jetzt?* Einer hatte es schon unterwegs gefunden, und nach 43,21 war es bei allen so. Daʿat Mikra löst die Spannung mit der Lage des Geldes: Bei dem einen lag es oben, bei den anderen ganz unten. Sarna meint, die Brüder hätten den Fund vor Jakob gespielt, denn auf der langen Reise hätten alle ihre Säcke öffnen müssen. Alter rechnet eher mit zwei verbundenen Überlieferungen, lässt aber auch eine gespielte Entdeckung zu.
+- *Warum erst jetzt?* Einer hatte es schon unterwegs gefunden, und nach 43,21 war es bei allen so. Daʿat Mikra löst die Spannung mit der Lage des Geldes: Bei dem einen lag es oben, bei den anderen ganz unten. Sarna meint, die Brüder hätten den Fund vor Jakob gespielt, denn auf der langen Reise hätten alle ihre Säcke öffnen müssen. Auch Alter lässt eine gespielte Entdeckung zu.
 
 **36 „Mich macht ihr kinderlos“, klagt Jakob.**
 Das betonte „mich“ am Satzanfang rückt seinen eigenen Schmerz in den Mittelpunkt (Alter, Sarna). Josef und Simeon sind fort, nun soll auch Benjamin gehen.

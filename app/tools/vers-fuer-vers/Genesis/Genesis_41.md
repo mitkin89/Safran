@@ -1,6 +1,6 @@
 # Genesis 41 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Pharao träumt, und niemand kann ihm die Träume befriedigend erklären. So kommt Josef aus dem Gefängnis an den Hof und steigt an einem Tag zum zweiten Mann Ägyptens auf. Sarna sieht darin einen geschlossenen Bogen, denn auch Josefs Leidenszeit hing von Anfang an mit Träumen zusammen. Das Kapitel ist reich an ägyptischen Wörtern und Bräuchen und bereitet zugleich die Reise der Brüder nach Ägypten vor.
 
@@ -21,6 +21,7 @@ Viele Ähren auf einem einzigen Halm stehen für Überfluss (Sarna). Die mageren
 Er ist am Morgen aufgewühlt und ruft Zauberer und Weise. Die Herkunft des Wortes für „Zauberer“ ist umstritten. Luzzatto stellt mehrere Ableitungen vor und lässt die Frage offen. Alter, Sarna und Daʿat Mikra halten es für ägyptisch.
 - *Wussten sie gar nichts zu sagen?* Doch, aber nichts, was den König überzeugte (Alter, Sarna). Raschi, den Alter anführt, nennt als Beispiel sieben Töchter, die geboren und begraben werden. Nach Luzzatto sucht Pharao eine Deutung, die ihm und seinem Volk nützt, denn Gott werde ihn nicht ohne Zweck gewarnt haben. Luzzatto und Daʿat Mikra sehen den Fehler auch darin, dass die Gelehrten von zwei getrennten Träumen ausgingen.
 - *Was bedeutet ihr Scheitern?* Sarna findet hier den ersten Zusammenstoß zwischen heidnischer Magie und Gottes Willen. Wie Daʿat Mikra verweist er auf die späteren Zauberer vor Mose.
+- *Zum Hintergrund:* Kitchen führt das Wort für „Zauberer“ auf einen ägyptischen Titel zurück, der „Fachmann“ bedeutet und oft neben dem des Vorlesepriesters steht. Weil er schon im Mittleren Reich vorkommt, widerspricht Kitchen der Annahme einer Entlehnung erst im 7. Jahrhundert v.
 
 **9 Der Mundschenk erinnert sich an seine „Verfehlungen“.**
 Die Mehrzahl kann beides umfassen, die Schuld gegenüber Pharao und die gegenüber Josef (Daʿat Mikra, Sarna). Er gebraucht dasselbe Verb, mit dem Josef ihn einst gebeten hatte, ihn vor Pharao zu erwähnen (40,14; Sarna). Erinnern und Vergessen durchziehen die ganze Josefsgeschichte (Alter).
@@ -92,17 +93,20 @@ Pharao nimmt Josefs eigene Worte aus V. 33 auf (Daʿat Mikra, Sarna). Luzzatto a
 **40 Josef soll über Pharaos Haus stehen, nur der Thron bleibt höher.**
 „Über dem Haus“ ist der Titel des höchsten Amtes nach dem König (Luzzatto). Sarna vergleicht einen bekannten ägyptischen Hoftitel und denkt an die Aufsicht über die königlichen Güter. Daʿat Mikra bezieht das ganze Reich ein.
 - *Was bedeutet „jischak“?* Das Volk soll sich nach Josefs Befehl richten (Luzzatto, Sarna). Alter leitet es von einem Wort für Wirtschaftsverwaltung ab. Daʿat Mikra lässt zwei Erklärungen stehen: Josef versorgt das Volk, oder es huldigt ihm mit einem Kuss. Den Kuss hält Alter für sehr unwahrscheinlich.
+- *Welches Amt erhält Josef?* Der Text beschreibt Aufgaben, nennt aber keinen förmlichen Titel. Kitchen denkt an den Wesir, den höchsten Beamten nach dem König, oder an einen Sonderbeauftragten für die Landwirtschaft.
 
 **41 Pharao setzt Josef über ganz Ägypten.**
 Erneut heißt es „Pharao sagte zu Josef“, ohne dass Josef geantwortet hätte. Alter und Sarna schließen daraus, dass er vor Überraschung schweigt und Pharao sein Wort bekräftigen muss.
 
 **42 Er erhält Siegelring, feines Leinen und eine goldene Halskette.**
 Mit dem Ring kann Josef im Namen des Königs Urkunden siegeln (Daʿat Mikra, Sarna). Die Kette war eine hohe ägyptische Auszeichnung. Alter beschreibt sie nach alten Reliefs als breiten Schmuckkragen. Ähnlich stattete im 7. Jahrhundert v. ein assyrischer König einen ägyptischen Fürsten aus (Sarna). Daʿat Mikra erinnert an das besondere Gewand, das Jakob seinem Sohn gab (37,3): Nun trägt Josef wieder die Kleidung eines Herrschers.
+- *Zum Hintergrund:* Bilder solcher Amtseinsetzungen sind nach Kitchen bisher nur aus dem Neuen Reich (etwa 1550–1070 v.) bekannt. Er hält den Ablauf für echt ägyptisch und auch in früherer Zeit für denkbar.
 
 **43 Josef fährt im zweiten Wagen, und man ruft vor ihm „Awrech“.**
 Zum ersten Mal erwähnt die Bibel einen Wagen, hier als Zeichen des Ranges (Sarna).
 - *„Zweiter“ Wagen oder Wagen des „Zweiten“?* Luzzatto und Sarna: der Wagen des Stellvertreters. Daʿat Mikra bevorzugt den Wagen, der direkt hinter dem königlichen fährt.
 - *Was heißt „Awrech“?* Das Wort kommt nur hier vor. Luzzatto hält es für ägyptisch: „Neigt das Haupt!“ Alter erwägt „Macht Platz!“, Sarna „Achtung!“ oder einen verwandten akkadischen Titel für einen Verwalter. Daʿat Mikra verbindet es mit dem Beugen der Knie.
+- *Zum Hintergrund:* Streitwagen kamen in Ägypten spätestens unter den Hyksos auf, den Herrschern aus Asien. Pferde sind schon kurz davor bezeugt. Für Kitchen passt der Wagen deshalb auch in eine frühe Zeit Josefs.
 
 **44 Ohne Josef soll niemand Hand oder Fuß heben.**
 Das ist bildlich gemeint: Nichts geschieht ohne seine Zustimmung.
@@ -111,12 +115,15 @@ Das ist bildlich gemeint: Nichts geschieht ohne seine Zustimmung.
 **45 Josef bekommt einen neuen Namen und eine ägyptische Frau.**
 Ein neuer Name gehört zum neuen Stand (Luzzatto, Daʿat Mikra). Nach Sarna macht er Josef auch äußerlich zum Ägypter, was später wichtig wird, weil die Brüder ihn nicht erkennen dürfen. Asenat stammt aus einer angesehenen Familie. On, griechisch Heliopolis, war das Zentrum des Sonnenkults.
 - *„Zafenat-Paneach“:* Die alte jüdische Deutung lautet „Enthüller des Verborgenen“. Die Kommentare rechnen aber mit einem ägyptischen Namen. Alter erwägt „Gott spricht, er lebt“. Sarna findet „Erhalter des Lebens“ passender für Josefs Aufgabe. Daʿat Mikra meint, die Tora gebe den ägyptischen Namen in hebräischer Form wieder, mit dem Sinn der enthüllten Geheimnisse.
+- *Kitchens Vorschlag zum Namen:* Gegen „Gott spricht, er lebt“ wendet er ein, dass solche Namen bei der Geburt gegeben wurden und stets eine bestimmte Gottheit nennen. Er liest „genannt Ipi-anch“ und nimmt dafür zwei vertauschte Laute an. Ähnliche Doppelnamen trugen Semiten in Ägypten um 1730 v.
 - *Ist Potifera der frühere Herr Potifar?* Nein, sagen Luzzatto, Alter und Daʿat Mikra, trotz der fast gleichen Namen. Der eine ist Hofbeamter, der andere Priester (Luzzatto, Alter).
+- *Was bedeuten die beiden anderen Namen?* Asenat erklärt Kitchen als „sie gehört dir“, an die Mutter gerichtet. Potifera heißt „Gabe des Sonnengottes“. Diese Namensform ist erst ab dem 13. Jahrhundert v. belegt; Kitchen vermutet eine modernisierte ältere Form.
 - *Heiratet Josef eine Priestertochter?* Daʿat Mikra bezweifelt, dass ein ägyptischer Priester seine Tochter einem Hebräer gab, und versteht „Kohen“ als hohen Beamten. Sarna sieht dagegen eine Verbindung mit der Familie eines führenden Priesters.
 
 **46 Mit dreißig Jahren tritt Josef sein Amt an.**
 Zusammen mit der Angabe in 37,2, wo er siebzehn ist, ergeben sich dreizehn Jahre der Not (Sarna). Biblische Berichte nennen oft das Alter eines Herrschers beim Amtsantritt (Daʿat Mikra). Josef bereist sofort das Land, um die Vorräte zu organisieren (Luzzatto, Sarna).
 - *Konnte ein Fremder so hoch aufsteigen?* Sarna nennt belegte Fälle von Semiten in hohen ägyptischen Ämtern.
+- *Zum Hintergrund:* Kitchen verweist auf einen Kanzler mit dem semitischen Namen Hur, von dem mindestens 110 Siegel in Käferform erhalten sind.
 
 **47 In den sieben guten Jahren trägt das Land überreich.**
 - *„Likmazim“, „handvoll“:* Eine übertreibende Redensart, sagt Luzzatto. Dass jeder Halm eine Handvoll Ähren trug, wäre ein offenes Wunder. Daʿat Mikra denkt an eine Handvoll Körner aus jeder Ähre. Alter bezieht das Wort auf das planmäßige Einsammeln. Sarna nennt neben reichen Ernten auch die Deutung als Vorratsgruben.
