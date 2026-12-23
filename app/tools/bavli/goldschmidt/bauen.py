@@ -24,7 +24,7 @@ for f in sorted(glob.glob('vorschlag/*.json')):
     fn = os.path.basename(f)[:-5]; V = json.load(open(f)); F = {}
     if os.path.exists(f'fertig/{fn}.txt'):
         for l in open(f'fertig/{fn}.txt'):
-            k, r = l.rstrip('\n').split('\t'); p, j = k.split(':'); F.setdefault(p, {})[int(j)] = [tuple(g.split(':', 1)) for g in r.split(' | ')]
+            k, r = l.rstrip('\n').split('\t'); p, j = k.split(':'); F.setdefault(p, {})[int(j)] = [tuple(g.split(':', 1)) for g in r.split(' | ') if g]
     pages = {}
     for i in sorted(map(int, V)):
         p = blatt(i); S = V[str(i)]; rows = []

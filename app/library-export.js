@@ -72,7 +72,7 @@ td{vertical-align:top;padding:4pt;border-bottom:1px solid #ddd;overflow-wrap:any
 td.k-he{line-height:1.8}.nt{background:#fff6d6;padding:2pt 5pt;font-size:9pt}.lk{font-size:8pt;color:#555}
 .mt-diff{color:#d00000!important}ol.fn{font-size:9pt}ul.src{font-size:8pt;color:#555}tr{break-inside:avoid;page-break-inside:avoid}
 .ilprint .ilg{display:inline-flex;flex-direction:column;align-items:center;vertical-align:top;margin:0 .3em .7em;break-inside:avoid;page-break-inside:avoid;max-width:100%}
-.ilprint .ilw{display:block;white-space:nowrap;text-align:center}.ilprint .ilw .w{display:inline}
+.ilprint .ilw{display:block;white-space:nowrap;text-align:center}.ilprint .ilw .w{display:inline}.ilprint .il-extra>.ilw::before{content:'—';color:#888}.ilprint .il-extra>.ilt{max-width:20em}.ilprint .il-extra .il-plus{background:#e6e8ee}
 .ilprint .ilt{display:block;direction:ltr;unicode-bidi:isolate;font-family:Arial,sans-serif;font-size:.6em;line-height:1.3;color:#555;min-height:1.3em;max-width:14em;text-align:center;margin-top:.2em}
 .ilprint .ilt[lang="grc"]{font-family:"Times New Roman",serif;color:#705900;font-size:.72em}
 .ilprint .ilt[lang="he"],.ilprint .ilt[lang="arc"]{direction:rtl;font-family:"SBL Hebrew","Times New Roman",serif;font-size:.72em;color:#305c7e}

@@ -1597,7 +1597,7 @@ html.split #formsPanel { right: var(--p2w); }
 #wcBody .wcTgW small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; }
 #wcBody .wcTgX .b { display: flex; }
 #wcBody .wcTgX .b > i { border-radius: 0; opacity: .9; } #wcBody .wcTgX .b > i:last-child { border-radius: 0 4px 4px 0; }
-#wcBody .t0, #wcBody .wcTgX .b > i.t0 { background: var(--il6); } #wcBody .t1, #wcBody .wcTgX .b > i.t1 { background: var(--il7); } #wcBody .t2, #wcBody .wcTgX .b > i.t2 { background: var(--il8); }
+#wcBody .t0, #wcBody .wcTgX .b > i.t0 { background: var(--il6); } #wcBody .t1, #wcBody .wcTgX .b > i.t1 { background: var(--il7); } #wcBody .t2, #wcBody .wcTgX .b > i.t2 { background: var(--il8); } #wcBody .t3, #wcBody .wcTgX .b > i.t3 { background: var(--il2); }
 #wcBody .wcTgK { display: flex; flex-wrap: wrap; gap: 14px; margin: 6px 0 0; font-size: 12px; }
 #wcBody .wcTgK span { display: inline-flex; align-items: center; gap: 5px; } #wcBody .wcTgK i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
 #wcBody .wcHb .wcLxR .g span[lang=he] { font-family: "HeDict", var(--he-font); font-size: 18px; color: var(--accent); }
@@ -1702,6 +1702,15 @@ body.il .cell[data-k="he"] .ilw .w { display: inline; margin: 0; }
 #ilBtn.on { background: color-mix(in srgb, var(--accent) 22%, transparent); }
 body.il .cell[data-k="he"] .ilt[data-tr="JPS1985"] { color: var(--accent); }
 .illc[data-tr="JPS1985"], .ilpR:has(input[value="JPS1985"]) { --c: var(--accent); }
+/* Targum Jonathan (Propheten): Farbe wie Onkelos (Tora) – beide stehen nie im selben Buch */
+body.il .cell[data-k="he"] .ilt[data-tr="Jonathan"] { color: var(--il6); }
+/* Zusätze der Targumim: eigene Spalte ohne hebräisches Wort */
+body.il .cell[data-k="he"] .il-extra > .ilw { user-select: none; text-align: center; color: var(--muted, #888); }
+body.il .cell[data-k="he"] .il-extra > .ilw::before { content: "—"; opacity: .7; }
+body.il .cell[data-k="he"] .il-extra > .ilt { max-width: 15em; }
+body.il .cell[data-k="he"] .il-extra .il-plus { padding: 0 .25em; font-style: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+body.il .cell[data-k="he"] .il-extra .il-plus::before { content: none; }
+.illc[data-tr="Jonathan"], .ilpR:has(input[value="Jonathan"]) { --c: var(--il6); }
 /* Interlinear: Auswahl der Werke (Häkchen mit Bild) */
 .ilpop { position: fixed; z-index: 60; width: min(360px, calc(100vw - 16px)); max-height: 70vh; overflow: auto; padding: 8px; background: var(--bg); color: var(--fg, inherit); border: 1px solid var(--line, #8886); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); font: 13px var(--ui-font, system-ui, sans-serif); }
 .ilpop[hidden] { display: none; }
@@ -1990,7 +1999,8 @@ body.il .cell[data-k="he"] .ilt[data-i="16"] { color: var(--il16); }
 .gil .gil-block { display:inline-flex; flex-direction:column; align-items:center; vertical-align:top; margin:0 .25em .6em; max-width:100%; }
 .gil .gil-he { display:block; text-align:center; }
 .gil .gil-de { display:block; direction:ltr; unicode-bidi:isolate; font:400 .6em/1.25 var(--ui-font, system-ui, sans-serif); max-width:12em; min-height:1.25em; margin-top:.2em; text-align:center; }
-.gil .gil-goldschmidt { color:var(--il2); }
+.gil .gil-goldschmidt, .gil .gil-wuensche, .gil .gil-kautzsch { color:var(--il2); }
+.cell[data-gt] .gil .gil-de, .cell[data-gt] .gil.txt .gil-de { font-size:.78em; }
 .gil .gil-pinner { color:var(--il7); }
 .gil-piece { cursor:pointer; border-radius:3px; }
 .gil-machine { text-decoration:underline dotted color-mix(in srgb, currentColor 55%, transparent); text-underline-offset:.2em; }

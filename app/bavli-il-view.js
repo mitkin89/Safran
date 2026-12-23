@@ -1,30 +1,40 @@
-// Eigene Bavli-Wortanker: nie mit Westminster-Wortnummern oder Strong-IDs mischen.
+// Deutsche Übersetzung Wort für Wort unter dem Grundtext: Bavli (Goldschmidt, Pinner), Mechilta (Winter/Wünsche),
+// Midrasch Rabba (Wünsche) und Apokryphen (Kautzsch unter dem griechischen Text nach Rahlfs).
+// Eigene Wortanker: nie mit Westminster-Wortnummern oder Strong-IDs mischen.
 (function (g) {
   'use strict';
-  const versions = ['goldschmidt', 'pinner'];
+  const versions = ['goldschmidt', 'pinner', 'wuensche', 'kautzsch'];
   // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
-  const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga' };
+  const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga',
+    Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin' };
+  // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
+  const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
+  // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
+  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV'];
+  const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
+  // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
+  const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
-  function expand(raw, title, base) {
+  function expand(raw, title, base, version = 'goldschmidt') {
     const read = new Set(raw.read), pages = {};
     Object.entries(raw.pages).forEach(([page, rows]) => {
       const ready = base && base.pages[page]; if (ready && !read.has(page)) { pages[page] = ready; return; }
       let built;
       Object.defineProperty(pages, page, { enumerable: true, get() {
         if (built) return built;
-        const he = [], goldschmidt = [];
+        const he = [], groups = [];
         rows.forEach(([hebrew, german], ri) => {
           he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
           if (german) german.split('|').forEach(g => {
             const at = g.indexOf(':'), key = g.slice(0, at);
-            goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
+            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine', ...(version === 'kautzsch' ? { row: ri } : {}) }); // row: Zusätze bleiben in ihrem Vers
           });
         });
-        return built = { he, goldschmidt, ...(ready ? { pinner: ready.pinner } : {}) };
+        return built = { he, [version]: groups, ...(ready ? { pinner: ready.pinner } : {}) };
       } });
     });
-    return { title, pages, versions: base ? base.versions : { goldschmidt: { label: 'Goldschmidt' } } };
+    return { title, pages, versions: base ? base.versions : { [version]: { label: { wuensche: 'Winter/Wünsche', kautzsch: 'Kautzsch' }[version] || 'Goldschmidt' } } };
   }
   function indexPage(page) {
     const order = new Map(page.he.flat().map(([a], i) => [a, i]));
@@ -40,6 +50,7 @@
   const visible = (group, proposals) => group.status === 'reviewed' || proposals;
   const statusLabel = group => group.status === 'reviewed' ? (group.he.length ? 'Im Kontext geprüft' : 'Geprüfter Übersetzerzusatz') : group.status === 'machine' ? 'Maschineller Vorschlag · noch nicht im Kontext geprüft' : 'Zuordnung offen';
   const consonants = s => String(s).normalize('NFD').replace(/[^א-ת]/g, '');
+  const greek = s => String(s).normalize('NFC').replace(/[^\p{Script=Greek}]/gu, '');
   // Eine Blattseite nach Zeilen: jede deutsche Wortgruppe steht bei der Zeile, in der ihr erstes hebräisches Wort steht
   // (Goldschmidt zieht manche Abschnitte in das Nachbarsegment); Gruppen ohne Gegenstück bleiben bei der vorigen.
   // Gruppen, die auf die Nachbarseite verweisen, stehen dort und nicht hier.
@@ -49,8 +60,10 @@
     versions.filter(v => page[v] && picks.includes(v)).forEach(version => {
       const groups = [...near.flatMap((other, k) => (other?.[version] || []).map((g, i) => ({ g, i })).filter(({ g }) => g.he.length && g.he.every(here)).map(({ g, i }) => ({ ...g, order: [-2e6, -1e6, 1e6, 2e6][k] + i }))),
         ...page[version].map((g, order) => ({ ...g, order })).filter(g => g.he.every(here))].sort((x, y) => x.order - y.order); let last = null;
-      const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : last);
-      let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i]) place[i] = next; }
+      const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : g.row != null && last?.[last.length - 1][0] !== g.row ? null : last);
+      let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i] && (groups[i].row == null || next?.[0][0] === groups[i].row)) place[i] = next; }
+      // Zusatz zwischen Wörtern, die auf Nachbarverse verweisen: beim nächsten Wort des eigenen Verses
+      groups.forEach((g, i) => { for (let d = 1; !place[i] && g.row != null && d < 60; d++) place[i] = [groups[i - d], groups[i + d]].map((x, k) => x?.he.length && place[k ? i + d : i - d]).find(p => p && p[0][0] === g.row && p[p.length - 1][0] === g.row); });
       groups.forEach((g, i) => {
         const p = place[i]; if (!p) return;
         const row = g.he.length ? p[0][0] : p[p.length - 1][0], words = g.he.length ? p.filter(x => x[0] === row).map(x => x[1]) : [];
@@ -87,7 +100,8 @@
         if (child.nodeType === 3) {
           for (const part of child.data.split(/(\s+)/)) { if (!part) continue; if (/^\s/.test(part)) current = null; else put(document.createTextNode(part), chain); }
         } else if (child.nodeType !== 1) continue;
-        else if (child.matches('.note, sup, br')) { if (!current) current = tokens[tokens.length - 1] || null; put(child, []); }
+        else if (child.matches('br')) { const last = current || tokens[tokens.length - 1]; if (last) last.append(child); current = null; } // Umbruch trennt Wörter
+        else if (child.matches('.note, sup')) { if (!current) current = tokens[tokens.length - 1] || null; put(child, []); }
         else if (child.matches('.mhw, .w')) put(child, chain);
         else walk(child, [...chain, child]);
       }
@@ -97,16 +111,36 @@
   }
   function create(host) {
     const { $, esc, getView, chapterOf } = host, tr = s => (g.I18N ? g.I18N.t(s) : s);
-    let picks = ['goldschmidt'], generation = 0;
-    try { const p = JSON.parse(localStorage.getItem('bavliInterlinear') || 'null'); if (Array.isArray(p)) picks = versions.filter(v => p.includes(v)); } catch { /* egal */ }
-    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner' };
-    const title = () => getView()?.group?.title;
-    const pageOf = view => { const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
-    const active = () => !!tractates[title()] && !!pageOf(getView());
+    const stored = (key, first) => { try { const p = JSON.parse(localStorage.getItem(key) || 'null'); if (Array.isArray(p)) return versions.filter(v => p.includes(v)); } catch { /* egal */ } return [first]; };
+    let generation = 0; const chosen = { bavliInterlinear: stored('bavliInterlinear', 'goldschmidt'), mekhiltaInterlinear: stored('mekhiltaInterlinear', 'wuensche'), midrashInterlinear: stored('midrashInterlinear', 'wuensche'), apocryphaInterlinear: stored('apocryphaInterlinear', 'kautzsch') };
+    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)', wuensche: 'Winter/Wünsche (1909)', kautzsch: 'Kautzsch (1900)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner', wuensche: 'Wünsche', kautzsch: 'Kautzsch' };
+    const COLOR = { goldschmidt: 2, pinner: 7, wuensche: 2, kautzsch: 2 };
+    const titleOf = view => { const t = view?.group?.title; return ALIAS[t] || t; }, title = () => titleOf(getView());
+    const mek = () => title() === MEKHILTA, apo = () => apocrypha.includes(title()), mid = () => !!midrash[title()], KEY = () => mek() ? 'mekhiltaInterlinear' : mid() ? 'midrashInterlinear' : apo() ? 'apocryphaInterlinear' : 'bavliInterlinear', picksNow = () => chosen[KEY()];
+    // Mechilta: Pfad [„Tractate Pischa“, Kapitel ab 0]
+    const mekSection = view => { const p = view?.sections?.[view.idx]?.path || [], t = p.map(x => typeof x === 'string' && x.replace(/^Tractate /, '')).find(x => mekhilta.includes(x)), c = p.find(x => typeof x === 'number'); return t && c != null ? [t, String(c + 1)] : null; };
+    const pageOf = view => { if (view?.group?.title === MEKHILTA) return mekSection(view)?.[1] || null;
+      if (apocrypha.includes(titleOf(view)) || midrash[titleOf(view)]) { const p = view.sections?.[view.idx]?.path; return p?.length === 1 && Number.isInteger(p[0]) ? String(p[0] + 1) : null; }
+      const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
+    const label = v => v === 'wuensche' && midrash[title()] || LABEL[v];
+    const active = () => (mek() || mid() || apo() || !!tractates[title()]) && !!pageOf(getView());
     const withPinner = (t, page) => t === 'Berakhot' && /^(?:[2-9]|10)[ab]$/.test(page);
-    const available = () => versions.filter(v => v === 'goldschmidt' || withPinner(title(), pageOf(getView())));
+    const available = () => mek() || mid() ? ['wuensche'] : apo() ? ['kautzsch'] : versions.filter(v => v === 'goldschmidt' || v === 'pinner' && withPinner(title(), pageOf(getView())));
     async function load(t, page) {
+      if (t === MEKHILTA) {
+        const part = mekSection(getView())?.[0]; if (!part) return null; const name = file(part);
+        const pages = expand(await host.load('mekhilta-wuensche/' + name + '.js', () => g.WUENSCHE_IL && g.WUENSCHE_IL[name]), t, null, 'wuensche').pages;
+        return pages[page] && { page: pages[page], near: [-2, -1, 1, 2].map(d => pages[page * 1 + d]) };
+      }
+      if (midrash[t]) {
+        const name = file(t) + '_' + Math.ceil(page / 25), pages = expand(await host.load('midrasch-wuensche/' + name + '.js', () => g.WUENSCHE_IL && g.WUENSCHE_IL[name]), t, null, 'wuensche').pages;
+        return pages[page] && { page: pages[page], near: [] };
+      }
       const name = file(t);
+      if (apocrypha.includes(t)) {
+        const pages = expand(await host.load('kautzsch-il/' + name + '.js', () => g.KAUTZSCH_IL && g.KAUTZSCH_IL[name]), t, null, 'kautzsch').pages;
+        return pages[page] && { page: pages[page], near: [] };
+      }
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
         withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null,
         host.load('mishnah-german-case.js', () => g.MISHNAH_GERMAN_CAPITALISED).catch(() => null)]);
@@ -131,7 +165,7 @@
           pieces.forEach(x => {
             if (prev != null) line.append(x.order === prev + 1 ? ' ' : ' … '); prev = x.end;
             const piece = document.createElement('span'); piece.className = 'gil-piece gil-' + x.status + (x.words.length || !/\p{L}/u.test(x.de) ? '' : ' gil-free'); piece.textContent = x.de;
-            piece.dataset.words = x.words.join(','); piece.dataset.row = row; piece.title = LABEL[version] + ' · ' + tr(statusLabel({ status: x.status, he: x.words })); line.append(piece);
+            piece.dataset.words = x.words.join(','); piece.dataset.row = row; piece.title = label(version) + ' · ' + tr(statusLabel({ status: x.status, he: x.words })); line.append(piece);
           });
           if (prev == null && by[version + ':weiter']) { const more = document.createElement('span'); more.className = 'gil-piece gil-more'; more.textContent = '…'; more.dataset.words = by[version + ':weiter'][0].words.join(','); more.dataset.row = row; line.append(more); }
           block.append(line);
@@ -142,49 +176,58 @@
     }
     async function refresh() {
       const token = ++generation; if (!active()) return;
-      const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picks.includes(v)), root = $('#rOut');
+      const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picksNow().includes(v)), root = $('#rOut');
       $('#ilBtn').hidden = false; $('#ilBtn').classList.toggle('on', use.length > 0);
       root.querySelectorAll('.gil-notice, .illeg').forEach(n => n.remove());
       if (!use.length) return;
+      // Apokryphen öffnen meist nur mit der Übersetzung: ohne griechische Spalte gibt es nichts zu unterlegen, also anbieten
+      if (apo() && !root.querySelector('.cell[data-gt]')) {
+        $('#ilBtn').classList.remove('on');
+        const version = view.group.versions?.find(v => v.language === 'Greek' && /Rahlfs\)/.test(v.versionTitle || '')); if (!version) return;
+        const note = document.createElement('p'), add = document.createElement('button'); note.className = 'gil-notice muted'; add.type = 'button'; add.className = 'gil-add';
+        add.textContent = tr('Griechischen Text mit Kautzsch Wort für Wort zeigen'); add.onclick = async () => { view.selected.add(version.rel); host.remember?.(); await host.reload(view); };
+        note.append(add); const top = root.querySelector('.row.head'); if (top) top.after(note); else root.prepend(note); return;
+      }
       const loaded = await load(t, page), data = loaded?.page;
       if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
       const rows = rowsOf(data, use, page, loaded.near);
       // Goldschmidt druckt die Mischna in Großbuchstaben; angezeigt wird wie in der Mischna die übliche Schreibung
       const recase = g.MishnahGermanInterlinear?.recaseGroups;
       if (recase) rows.forEach((groups, r) => { const own = groups.filter(x => x.version === 'goldschmidt').sort((x, y) => x.order - y.order); if (own.length) rows[r] = [...recase(own), ...groups.filter(x => x.version !== 'goldschmidt')]; }); let done = 0, failed = 0;
-      for (const cell of root.querySelectorAll('.cell[data-k="he"][data-rel]')) {
-        const label = cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
+      const letters = apo() ? greek : consonants;
+      for (const cell of root.querySelectorAll(apo() ? '.cell[data-gt]' : '.cell[data-k="he"][data-rel]')) {
+        const label = cell.dataset.maccLabel || cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
         if (!txt || !data.he[r]) continue;
         if (txt.classList.contains('gil')) { done++; continue; }
-        const expected = data.he[r].map(([, w]) => consonants(w));
-        const shown = (() => { const c = txt.cloneNode(true); c.querySelectorAll('.note, sup').forEach(n => n.remove()); return c.textContent.trim().split(/\s+/).map(consonants); })();
+        const expected = data.he[r].map(([, w]) => letters(w));
+        const shown = (() => { const c = txt.cloneNode(true); c.querySelectorAll('.note, sup').forEach(n => n.remove()); c.querySelectorAll('br').forEach(n => n.replaceWith(' ')); return c.textContent.trim().split(/\s+/).map(letters); })();
         if (!expected.some(Boolean) || shown.length !== expected.length || shown.some((w, i) => w !== expected[i])) { failed++; continue; } // andere Textfassung: nichts zuordnen
         const words = split(txt); if (words.length !== expected.length) { failed++; continue; }
         render(txt, words, rows[r], r); done++;
       }
       if (!done && !failed) return;
       const states = new Set(use.flatMap(v => (data[v] || []).map(x => x.status))), notice = document.createElement('p'); notice.className = 'gil-notice muted';
-      notice.textContent = tr(!done ? 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.' : !states.has('machine') && !states.has('uncertain') ? 'Deutsch: Seite Wort für Wort gelesen.' : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
+      notice.textContent = tr(!done ? (mid() ? 'Diese Textfassung weicht vom zugeordneten Text ab; keine Wortzuordnung.' : mek() ? 'Diese Textfassung weicht von der Beeri-Ausgabe ab; keine Wortzuordnung.' : apo() ? 'Diese Textfassung weicht von Rahlfs ab; keine Wortzuordnung.' : 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.') : !states.has('machine') && !states.has('uncertain') ? (mek() || mid() || apo() ? 'Deutsch: Kapitel Wort für Wort gelesen.' : 'Deutsch: Seite Wort für Wort gelesen.') : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
       const head = root.querySelector('.row.head'); if (head) head.after(notice); else root.prepend(notice);
       if (done && use.length > 1) legend(use, notice);
     }
     function legend(use, notice) {
       const leg = document.createElement('div'); leg.className = 'illeg';
       use.forEach(v => {
-        const b = document.createElement('button'), pic = host.portraitOf?.(PIC[v]); b.type = 'button'; b.className = 'illc'; b.dataset.i = v === 'goldschmidt' ? '2' : '7'; b.title = tr('Klick: dieses Werk ausblenden');
-        b.innerHTML = (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<i></i>') + esc(LABEL[v]); b.onclick = () => choose(v, false); leg.append(b);
+        const b = document.createElement('button'), pic = host.portraitOf?.(PIC[v]); b.type = 'button'; b.className = 'illc'; b.dataset.i = COLOR[v]; b.title = tr('Klick: dieses Werk ausblenden');
+        b.innerHTML = (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<i></i>') + esc(label(v)); b.onclick = () => choose(v, false); leg.append(b);
       });
       notice.before(leg);
     }
     function menu() {
       return '<div class="ilpH"><b>' + esc(tr('Interlinear')) + '</b></div>' + available().map(v => { const pic = host.portraitOf?.(PIC[v]);
-        return '<label class="ilpR" data-i="' + (v === 'goldschmidt' ? 2 : 7) + '"><input type="checkbox" value="' + v + '"' + (picks.includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(LABEL[v]) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
-        '<p class="muted ilpN">' + esc(tr('Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
+        return '<label class="ilpR" data-i="' + COLOR[v] + '"><input type="checkbox" value="' + v + '"' + (picksNow().includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(label(v)) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
+        '<p class="muted ilpN">' + esc(tr(mid() ? 'Die Übersetzung steht Wort für Wort unter dem hebräischen Text (Sefaria, Wilnaer Fassung).' : mek() ? 'Die Übersetzung steht Wort für Wort unter dem Text der Beeri-Ausgabe.' : apo() ? 'Die Übersetzung steht Wort für Wort unter dem griechischen Text (Rahlfs).' : 'Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
     }
     async function choose(value, on) {
       const view = getView();
-      picks = value === 'all' ? [...versions] : value === 'none' ? [] : versions.filter(v => v === value ? on : picks.includes(v));
-      try { localStorage.setItem('bavliInterlinear', JSON.stringify(picks)); } catch { /* egal */ }
+      const key = KEY(), old = chosen[key], picks = chosen[key] = value === 'all' ? [...versions] : value === 'none' ? [] : versions.filter(v => v === value ? on : old.includes(v));
+      try { localStorage.setItem(key, JSON.stringify(picks)); } catch { /* egal */ }
       await host.reload(view);
       if (getView() === view && !$('#ilPop').hidden) $('#ilPop').innerHTML = menu();
     }
@@ -199,6 +242,6 @@
     });
     return { active, refresh, menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { tractates, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  const api = { tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);

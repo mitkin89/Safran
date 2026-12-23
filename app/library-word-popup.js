@@ -63,7 +63,7 @@ window.LibraryWordPopup = (() => {
     const txt = cell.querySelector('.txt') || cell, GM = window.GMorph;
     const nodes = []; let s = '';
     const tw = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT);
-    for (let n; (n = tw.nextNode());) { if (n.parentElement.closest('small, sup, .note')) { s += ' '; continue; } nodes.push([n, s.length]); s += n.nodeValue; }
+    for (let n; (n = tw.nextNode());) { if (n.parentElement.closest('small, sup, .note, .gil-de')) { s += ' '; continue; } nodes.push([n, s.length]); s += n.nodeValue; }
     const words = []; for (const m of s.matchAll(GM.WORD)) if (GM.GREEK.test(m[0])) words.push({ t: m[0], s: m.index, e: m.index + m[0].length });
     let at = -1;
     try { const r = e && document.caretRangeFromPoint(e.clientX, e.clientY); if (r && r.startContainer.nodeType === 3) { const f = nodes.find(q => q[0] === r.startContainer); if (f) at = f[1] + r.startOffset; } } catch { /* ohne Klickstelle: erstes Wort der Gruppe */ }
@@ -544,7 +544,7 @@ window.LibraryWordPopup = (() => {
     const w = e.target.closest('.w[data-m], .wa[data-m], .wt[data-m], .wq[data-m], .wg');
     gTok++; // ein noch ladendes griechisches Wort-Popup gilt nicht mehr
     // griechischer Text ohne Wortgruppen (Rahlfs): jedes Wort ist anklickbar
-    const gc = !w && !e.target.closest('#wpop, a, button, small, sup, .note, .lab, .head') ? e.target.closest('.cell[data-gt]') : null;
+    const gc = !w && !e.target.closest('#wpop, a, button, small, sup, .note, .lab, .head, .gil-de') ? e.target.closest('.cell[data-gt]') : null;
     if (!w && !gc) { if (!e.target.closest('#wpop')) closeWpop(); return; }
     if (!force && window.getSelection && String(window.getSelection())) return; // beim Markieren nicht stören
     if (gc || w.classList.contains('wg')) { return showGreekWord(gc || w.closest('.cell'), gc ? null : w, e); }

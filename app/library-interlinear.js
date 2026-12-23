@@ -47,11 +47,22 @@ window.LibraryInterlinear = (() => {
       const units = new Map(); // Anfang -> Ende
       for (let i = 1; i <= n; i++) { const r = find(i); units.set(r, Math.max(units.get(r) || 0, i)); }
       const multi = trs.length > 1, mk = (cls, txt, ix) => { const e = document.createElement('span'); e.className = cls; if (txt != null) e.textContent = txt; if (ix) e.dataset.ix = ix.join(','); return e; };
+      // Zusätze der Targumim: eigene Spalte, über der statt eines hebräischen Wortes ein Strich steht (CSS); immer ausgeschrieben
+      const extraColumns = (parts, name) => {
+        const runs = []; parts.sort((x, y) => x[0] - y[0]).forEach(x => { const r = runs[runs.length - 1]; if (r && r[r.length - 1][0] === x[0] - 1) r.push(x); else runs.push([x]); });
+        return runs.map(run => {
+          const g = mk('ilg il-extra'); g.appendChild(mk('ilw')); g.dataset.multi = multi ? '1' : ''; g.title = I18N.t('Zusatz des Targums: ohne Entsprechung im Hebräischen');
+          trs.forEach(([nm]) => { const line = mk('ilt'); line.dataset.tr = nm; line.dataset.i = order.indexOf(nm) + 1; if (nm === name) { line.lang = 'arc'; line.dir = 'rtl'; line.append(mk('ils il-plus', run.map(x => x[1]).join(' '))); } g.appendChild(line); });
+          return { first: run[0][0], g };
+        });
+      };
       [...units].forEach(([st, en]) => {
+        const before = [], after = [];
         const lines = info.map(inf => {
           const { name, lead, marks, sig } = inf;
           const line = mk('ilt'); line.dataset.tr = name; line.dataset.i = order.indexOf(name) + 1; line.title = (IL_LABEL[name] || name) + (sig ? ' · ' + sig : ''); if (name === 'JPS1985') { line.lang = 'en'; line.dir = 'ltr'; } else if(name==='Peshitta'){line.lang='syr';line.dir='rtl';line.classList.add('il-ps');} else if(name==='Aleppo'){line.lang='he';line.dir='rtl';line.classList.add('il-ma');if(sig){if(!inf.shown){inf.shown=true;line.classList.add('il-ma-lost');}line.title=I18N.t(IL_LABEL.Aleppo)+' · '+I18N.t('Aleppo-Kodex hier verloren; MAM folgt anderen tiberischen Handschriften');}} else if(name==='Samaritan'){line.lang='he';line.dir='rtl';line.classList.add('il-smr');} else if (name === 'LXX') line.lang = 'grc'; else if (IL_TG[name]) { line.lang = 'arc'; line.dir = 'rtl'; } else if (sig) { line.lang = 'he'; line.dir = 'rtl'; line.classList.add('ilq'); }
           const parts = []; for (let L = st; L <= en; L++) (lead.get(L) || []).forEach(x => parts.push(x));
+          if (IL_TG[name]) { const extra = parts.filter(x => x[4]?.kind === 'addition'); if (extra.length) { const own = parts.filter(x => x[4]?.kind !== 'addition'), min = Math.min(...own.map(x => x[0])); parts.length = 0; parts.push(...own); extraColumns(extra, name).forEach(c => (c.first < min ? before : after).push(c.g)); } }
           if (sig && name !== 'Samaritan' && name !== 'Aleppo' && parts.length && !inf.shown) { inf.shown = true; line.append(mk('ilsig', sig)); } // Sigel der Rolle beim ersten erhaltenen Wort des Verses
           const sorted = parts.sort((x, y) => x[0] - y[0]), runEnd = new Map(); // lange Zusätze (ab 4 Wörtern) eingeklappt
           for (let j = 0; j < sorted.length; ) { if (sorted[j][4]?.kind !== 'addition') { j++; continue; } let e = j; while (e + 1 < sorted.length && sorted[e + 1][4]?.kind === 'addition' && sorted[e + 1][0] === sorted[e][0] + 1) e++; if (e - j >= 3) runEnd.set(j, e); j = e + 1; }
@@ -65,6 +76,8 @@ window.LibraryInterlinear = (() => {
         ws[st - 1].parentNode.insertBefore(g, ws[st - 1]);
         for (let nd = ws[st - 1], last = ws[en - 1]; nd; ) { const nx = nd.nextSibling; inner.appendChild(nd); if (nd === last) break; nd = nx; }
         lines.forEach(l => g.appendChild(l));
+        before.forEach(x => g.before(x));
+        if (after.length) { const nx = g.nextSibling, at = nx && nx.nodeType === 3 && /^\s*[־׀׃]/.test(nx.data) ? nx : g; at.after(...after); } // Maqaf, Paseq und Sof Pasuq bleiben am Wort
       });
     }
     // ---------- Wörter über alle geöffneten Versionen verbinden ----------
@@ -125,10 +138,10 @@ window.LibraryInterlinear = (() => {
       if (src && (src.classList.contains('ilx') || src.closest('.row') && src.closest('.row').querySelector('.ilx'))) ilLink(src); else if ($('#rOut .ilhl')) ilHlClear();
     });
     // Feste Reihenfolge = feste Farbe je Werk (--il1 … --il16); „LXX“ = Septuaginta (CATSS), Wort für Wort unter dem Westminster-Text
-    const IL_ORDER = ['Zunz', 'Breuer', 'Philippson', 'Herxheimer', 'LXX', 'Onkelos', 'Pseudo-Jonathan', 'Neofiti', 'Goldschmidt', 'Hirsch', 'JuliusHirsch', 'Qumran', 'BuberRosenzweig', 'Umschrift', 'Wolf', 'Mendelssohn', 'Samaritan', 'Peshitta', 'Aleppo', 'JPS1985'];
-    const IL_LABEL = { JPS1985: 'JPS (1985)', Aleppo:'Aleppo-Text (MAM)', Peshitta:'Peschitta', Samaritan:'Samaritanus · Tal–Florentin', Mendelssohn: 'Mendelssohn (1815)', Wolf: 'Wolf', BuberRosenzweig: 'Buber/Rosenzweig', Zunz: 'Zunz (1838)', Breuer: 'Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt (1921)', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Onkelos: 'Onkelos', 'Pseudo-Jonathan': 'Pseudo-Jonathan', Neofiti: 'Neofiti 1', Qumran: 'Qumran-Rollen', Umschrift: 'Umschrift (Aussprache)' };
-    const IL_SUB = { JPS1985: 'Jewish Publication Society · englische Wortzuordnung zum Tanach', Aleppo:'Miqra according to the Masorah (Aleppo-Kodex, wo erhalten), dem Westminster-MT Wort für Wort zugeordnet; hervorgehoben: Abweichungen', Peshitta:'PaTraCoSy und eigene Vorschläge mit Onkelos als Hilfe; teils am Text geprüft (siehe Tooltip). Hebräische Umschrift: nur Konsonanten.', Samaritan:'Tal–Florentin (2024), dem Westminster-MT wortweise maschinell zugeordnet; rote Markierungen der Ausgabe bleiben erhalten', Mendelssohn: 'Moses Mendelssohn, Die fünf Bücher Mose, Dessau 1815 · deutsche Übersetzung', Wolf: 'Benedikt Pinchas Wolf, Das Buch Samuel', BuberRosenzweig: 'Martin Buber und Franz Rosenzweig · lokale Wortzuordnung', Zunz: 'Leopold Zunz, Die vier und zwanzig Bücher der Heiligen Schrift, Berlin 1838', Breuer: 'Raphael Breuer, Arba Megillot, Josua, Richter, Esra und Nehemia', Philippson: 'Ludwig Philippson, Die Israelitische Bibel', Herxheimer: 'Salomon Herxheimer, Die vier und zwanzig Bücher der Bibel', Goldschmidt: 'Lazarus Goldschmidt, Pentateuch, Berlin 1921', Hirsch: 'Samson Raphael Hirsch, Pentateuch (1867–1878) und Psalmen (1882)', JuliusHirsch: 'Julius Hirsch, Jesaia und die zwölf kleinen Propheten', LXX: 'Griechisch, Wortgruppen nach der Zuordnung von CATSS', Onkelos: 'Targum Onkelos (Sperber), Wort für Wort maschinell zugeordnet', 'Pseudo-Jonathan': 'Targum Pseudo-Jonathan; Zusätze bleiben ohne Zuordnung', Neofiti: 'Targum Neofiti 1; Zusätze bleiben ohne Zuordnung', Qumran: 'Biblische Rollen vom Toten Meer (ETCBC), je Rolle eine Zeile; farbig: abweichende Lesart', Umschrift: 'Phonetische Umschrift jedes Wortes (ETCBC phono, Dirk Roorda); ˈ Hauptton' };
-    const IL_PIC = { Aleppo:'Aleppo', BuberRosenzweig:'Martin Buber gemeinsam mit Franz Rosenzweig', Peshitta:'Peshitta', Samaritan:'Samaritanischer Pentateuch', Mendelssohn: 'Mendelssohn', Wolf: 'Wolf, Das Buch Samuel', Zunz: 'Zunz', Breuer: 'Raphael Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt', Hirsch: 'Samson Raphael Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Onkelos: 'Targum Onkelos', 'Pseudo-Jonathan': 'Targum Pseudo-Jonathan', Neofiti: 'Targum Neofiti', Qumran: 'Qumran' };
+    const IL_ORDER = ['Zunz', 'Breuer', 'Philippson', 'Herxheimer', 'LXX', 'Onkelos', 'Pseudo-Jonathan', 'Neofiti', 'Goldschmidt', 'Hirsch', 'JuliusHirsch', 'Qumran', 'BuberRosenzweig', 'Umschrift', 'Wolf', 'Mendelssohn', 'Samaritan', 'Peshitta', 'Aleppo', 'JPS1985', 'Jonathan'];
+    const IL_LABEL = { JPS1985: 'JPS (1985)', Aleppo:'Aleppo-Text (MAM)', Peshitta:'Peschitta', Samaritan:'Samaritanus · Tal–Florentin', Mendelssohn: 'Mendelssohn (1815)', Wolf: 'Wolf', BuberRosenzweig: 'Buber/Rosenzweig', Zunz: 'Zunz (1838)', Breuer: 'Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt (1921)', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Onkelos: 'Onkelos', 'Pseudo-Jonathan': 'Pseudo-Jonathan', Neofiti: 'Neofiti 1', Jonathan: 'Targum Jonathan', Qumran: 'Qumran-Rollen', Umschrift: 'Umschrift (Aussprache)' };
+    const IL_SUB = { JPS1985: 'Jewish Publication Society · englische Wortzuordnung zum Tanach', Aleppo:'Miqra according to the Masorah (Aleppo-Kodex, wo erhalten), dem Westminster-MT Wort für Wort zugeordnet; hervorgehoben: Abweichungen', Peshitta:'PaTraCoSy und eigene Vorschläge mit Onkelos als Hilfe; teils am Text geprüft (siehe Tooltip). Hebräische Umschrift: nur Konsonanten.', Samaritan:'Tal–Florentin (2024), dem Westminster-MT wortweise maschinell zugeordnet; rote Markierungen der Ausgabe bleiben erhalten', Mendelssohn: 'Moses Mendelssohn, Die fünf Bücher Mose, Dessau 1815 · deutsche Übersetzung', Wolf: 'Benedikt Pinchas Wolf, Das Buch Samuel', BuberRosenzweig: 'Martin Buber und Franz Rosenzweig · lokale Wortzuordnung', Zunz: 'Leopold Zunz, Die vier und zwanzig Bücher der Heiligen Schrift, Berlin 1838', Breuer: 'Raphael Breuer, Arba Megillot, Josua, Richter, Esra und Nehemia', Philippson: 'Ludwig Philippson, Die Israelitische Bibel', Herxheimer: 'Salomon Herxheimer, Die vier und zwanzig Bücher der Bibel', Goldschmidt: 'Lazarus Goldschmidt, Pentateuch, Berlin 1921', Hirsch: 'Samson Raphael Hirsch, Pentateuch (1867–1878) und Psalmen (1882)', JuliusHirsch: 'Julius Hirsch, Jesaia und die zwölf kleinen Propheten', LXX: 'Griechisch, Wortgruppen nach der Zuordnung von CATSS', Onkelos: 'Targum Onkelos (Sperber), Wort für Wort maschinell zugeordnet', 'Pseudo-Jonathan': 'Targum Pseudo-Jonathan; Zusätze bleiben ohne Zuordnung', Neofiti: 'Targum Neofiti 1; Zusätze bleiben ohne Zuordnung', Jonathan: 'Targum Jonathan zu den Propheten (Mikraot Gedolot), Wort für Wort durchgesehen; Zusätze bleiben ohne Zuordnung', Qumran: 'Biblische Rollen vom Toten Meer (ETCBC), je Rolle eine Zeile; farbig: abweichende Lesart', Umschrift: 'Phonetische Umschrift jedes Wortes (ETCBC phono, Dirk Roorda); ˈ Hauptton' };
+    const IL_PIC = { Aleppo:'Aleppo', BuberRosenzweig:'Martin Buber gemeinsam mit Franz Rosenzweig', Peshitta:'Peshitta', Samaritan:'Samaritanischer Pentateuch', Mendelssohn: 'Mendelssohn', Wolf: 'Wolf, Das Buch Samuel', Zunz: 'Zunz', Breuer: 'Raphael Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt', Hirsch: 'Samson Raphael Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Onkelos: 'Targum Onkelos', 'Pseudo-Jonathan': 'Targum Pseudo-Jonathan', Neofiti: 'Targum Neofiti', Jonathan: 'Targum Jonathan', Qumran: 'Qumran' };
     const ilBreuerJoseph = () => getView() && getView().group && ['Ezekiel', 'Jeremiah'].includes(getView().group.title);
     const ilPic = n => n === 'Breuer' && ilBreuerJoseph() ? 'Joseph Breuer' : IL_PIC[n];
     const ilSub = n => n === 'Breuer' && ilBreuerJoseph() ? (getView().group.title === 'Jeremiah' ? 'Joseph Breuer, Das Buch Jirmejah' : 'Joseph Breuer, Das Buch Jecheskel (1921)') : IL_SUB[n];
@@ -301,7 +314,7 @@ window.LibraryInterlinear = (() => {
       if (tok !== ilTok) return;
       const s0 = getView() && getView().sections && getView().sections[getView().idx], c0 = s0 && apChap(s0), names = ALL && title ? Object.keys(ALL).filter(n => ALL[n][title] && (!c0 || Object.keys(ALL[n][title]).some(k => k.startsWith(c0 + ':')))) : []; // nur Kapitel, für die eine Zuordnung vorliegt
       const lxx = !!(getView() && getView().group && ilLxxVer(getView().group)) && !!c0 && /^\d+$/.test(c0);
-      const TG = getView() && getView().group && Object.keys(IL_TG).some(n => tgVer(getView().group, n)) ? await loadTgIL() : null;
+      const TG = getView() && getView().group && Object.keys(IL_TG).some(n => tgVer(getView().group, n)) ? await loadTgIL(title) : null;
       if (tok !== ilTok) return;
       const tgHas = n => !!(TG && TG[n] && TG[n][title] && c0 && /^\d+$/.test(c0) && TG[n][title][+c0 - 1] && tgVer(getView().group, n));
       const QIL = getView() && getView().group && qVer(getView().group) ? await loadQIL() : null;
@@ -385,7 +398,7 @@ window.LibraryInterlinear = (() => {
       const al = picks.includes('Aleppo') ? await alPrepare(snapshot) : {data:null};
       if(ps.warning)checks.warnings.push(ps.warning);
       if(smr.warning)checks.warnings.push(smr.warning);
-      const TG = picks.some(n => IL_TG[n]) ? await loadTgIL() : null;
+      const TG = picks.some(n => IL_TG[n]) ? await loadTgIL(title) : null;
       const QIL = picks.includes('Qumran') && qVer(snapshot.group) ? await loadQIL() : null;
       const lx = picks.includes('LXX') && ilLxxVer(snapshot.group) ? await ilLxxDoc(snapshot.group) : null;
       const tgd = {};

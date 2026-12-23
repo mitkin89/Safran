@@ -52,7 +52,7 @@
     "Midrash Rabbah"
    ],
    "kind": "de",
-   "hash": "17ea70f9b5ed91f6e1e4f1f59a013bd1675a508f"
+   "hash": "8d092cd5776df1f9d5ab312c7e6ef3a7c58f235c"
   },
   {
    "rel": "own/Shemot Rabbah/de/Der Midrach Schemot Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1882 [de].json",
@@ -66,7 +66,7 @@
     "Midrash Rabbah"
    ],
    "kind": "de",
-   "hash": "426311ea4fac69f57205f89f1190f9eaaa1f4370"
+   "hash": "1f6812d8225948af8c0c0917497b50d50a199eb4"
   },
   {
    "rel": "own/Vayikra Rabbah/de/Der Midrach Wajikra Rabba. Zum ersten Male ins Deutsche übertragen von Dr. August Wünsche. Leipzig 1884 [de].json",
@@ -4366,7 +4366,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "0c643df95913f347303b258b6f8829c11cef1180"
+   "hash": "65b15c1339dabd8aa698bf49948285b9fd97bc45"
   },
   {
    "rel": "own/Book of Judith/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4379,7 +4379,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "2f08da660ec0722c1ee208625007f909df179d18"
+   "hash": "38e44156d09336296ddb1df4db2653cc88a75523"
   },
   {
    "rel": "own/The Book of Maccabees I/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4392,7 +4392,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "e303cd3ea531c6e310f2632e1fc77ec74a2916fa"
+   "hash": "81ed76b1160b9591e422af3e263587ba90637183"
   },
   {
    "rel": "own/The Book of Maccabees II/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4405,7 +4405,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "1d489c95b5a179e8eb994af2823498aa0f17353d"
+   "hash": "84a703463c3987d4b5230a6b0936a9489705d39d"
   },
   {
    "rel": "own/Prayer of Manasseh/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4431,7 +4431,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "34623404d8caeeacf24e74653d502766aa97a601"
+   "hash": "b8080ce861f67ad79828eea97420c6e925fb38a0"
   },
   {
    "rel": "own/Ben Sira (Kautzsch, Zusatz)/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4652,7 +4652,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "3a36939ae2d82fcec3708c8debfea69f9aa24828"
+   "hash": "29adbdbefa54586c5d256f0093ee4eb6888a549e"
   },
   {
    "rel": "own/Das vierte Buch Esra/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4717,7 +4717,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "9713454edd15259d9360da0308f3034a3f3cad39"
+   "hash": "cad588846f2c5747470706822666f25b65e73929"
   },
   {
    "rel": "own/Das Martyrium Jesajas/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -4795,7 +4795,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "526f6cdcdb7218e63fd3131cea99212d6155cdc4"
+   "hash": "949b022c1919302df3c5c6cd8466c64ab1e768a4"
   },
   {
    "rel": "own/The Testaments of the Twelve Patriarchs/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -7228,7 +7228,7 @@
     "Halakhah"
    ],
    "kind": "de",
-   "hash": "70aa994d8ee7c87c1563919d1ab70a2a18c286e4"
+   "hash": "f592827cfda456f734989fe2ed2a1bcbeb65365d"
   },
   {
    "rel": "own/Genesis/other/Targum Pseudo-Jonathan (ETCBC Targum Corpus, BL Add. Ms. 2703).json",
@@ -14740,6 +14740,292 @@
    ],
    "kind": "en",
    "hash": "402558e55200a7eb197b9c0d3090dc1397363ae6"
+  },
+  {
+   "rel": "own/Joshua/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Joshua",
+   "heTitle": "יהושע",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "ddc2ebb15dc2ad92b878aac071eeb4d0578ac352"
+  },
+  {
+   "rel": "own/Judges/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Judges",
+   "heTitle": "שופטים",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5952ee262a77fc3b8bde179ecb515500fbef322d"
+  },
+  {
+   "rel": "own/I Samuel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "I Samuel",
+   "heTitle": "שמואל א",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "fcacd823e26b3956f03d4bd9dd15ccc3bbacb863"
+  },
+  {
+   "rel": "own/II Samuel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "II Samuel",
+   "heTitle": "שמואל ב",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "452895946c7c862afff934cbf639c959dd58f0e7"
+  },
+  {
+   "rel": "own/I Kings/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "I Kings",
+   "heTitle": "מלכים א",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "c6b227b34fbbf94253821336c8b762d38d2f9a26"
+  },
+  {
+   "rel": "own/II Kings/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "II Kings",
+   "heTitle": "מלכים ב",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "23492bd6082cb128a899e8bbb2aacdf7aa80d1e5"
+  },
+  {
+   "rel": "own/Isaiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Isaiah",
+   "heTitle": "ישעיהו",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0bfeac9a9db0d70c3226def5c2706f46ee1c4949"
+  },
+  {
+   "rel": "own/Jeremiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Jeremiah",
+   "heTitle": "ירמיהו",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "b637191d755f3ea9b502bbf7548e78ddff917411"
+  },
+  {
+   "rel": "own/Ezekiel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Ezekiel",
+   "heTitle": "יחזקאל",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "d65dbea418b8e153a6f87d5dad37463054db2e91"
+  },
+  {
+   "rel": "own/Hosea/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Hosea",
+   "heTitle": "הושע",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "22d699ce587d5c79f01173e4144ecedad8f0ba83"
+  },
+  {
+   "rel": "own/Joel/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Joel",
+   "heTitle": "יואל",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5ad568ba74169fce1b891b35d2af38767979f9d6"
+  },
+  {
+   "rel": "own/Amos/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Amos",
+   "heTitle": "עמוס",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "f13146969b9982fe3ca24bcf207aa79e5faca2ea"
+  },
+  {
+   "rel": "own/Obadiah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Obadiah",
+   "heTitle": "עובדיה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0db95e50ee8916628bb2d1d7c537e057755c122d"
+  },
+  {
+   "rel": "own/Jonah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Jonah",
+   "heTitle": "יונה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "60d1ae1f7592cdc5fed8f5eb1c06367f7b75bb08"
+  },
+  {
+   "rel": "own/Micah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Micah",
+   "heTitle": "מיכה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "cd03d128f070517daff64899f85f31a30b40e029"
+  },
+  {
+   "rel": "own/Nahum/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Nahum",
+   "heTitle": "נחום",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "3dd75ff1ddb9d64a3155d71e209f3d61257f29c9"
+  },
+  {
+   "rel": "own/Habakkuk/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Habakkuk",
+   "heTitle": "חבקוק",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "06db3f5b5187de5b4ed0ab1cea3dc0533166e727"
+  },
+  {
+   "rel": "own/Zephaniah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Zephaniah",
+   "heTitle": "צפניה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "f7da7a0cb294b23a6051aca00dcf9ad4fe876e66"
+  },
+  {
+   "rel": "own/Haggai/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Haggai",
+   "heTitle": "חגי",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "14095c4372a47884068af05301919db859b118d0"
+  },
+  {
+   "rel": "own/Zechariah/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Zechariah",
+   "heTitle": "זכריה",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "5a7219b424e07ff694c2b9f54eac0c0d036fceb2"
+  },
+  {
+   "rel": "own/Malachi/other/Targum Jonathan (Mikraot Gedolot, über Sefaria).json",
+   "title": "Malachi",
+   "heTitle": "מלאכי",
+   "language": "Aramaic",
+   "versionTitle": "Targum Jonathan (Mikraot Gedolot, über Sefaria)",
+   "categories": [
+    "Tanakh",
+    "Prophets"
+   ],
+   "kind": "other",
+   "hash": "0847f3295b01a8c53798e225b49c40aa44459459"
+  },
+  {
+   "rel": "own/Vers für Vers (KI-Entwurf) on Genesis/de/KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert).json",
+   "title": "Vers für Vers (KI-Entwurf) on Genesis",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "b54972b72b6bdd450a0630c416c615534cdb97bc"
   }
  ]
 }
