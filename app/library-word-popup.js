@@ -226,7 +226,7 @@ window.LibraryWordPopup = (() => {
     };
   }
   // Targum Jonathan: Wörter bestimmter Bücher nach targum-jonathan-morph/<Buch>.js anklickbar machen (Teile einzeln, Karte fürs ganze Wort)
-  const TJ_BOOKS = new Set(['Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi']), tjP = new Map();
+  const TJ_BOOKS = new Set(['Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi']), tjP = new Map();
   const loadTj = title => { if (!tjP.has(title)) tjP.set(title, lazyScript('targum-jonathan-morph/' + title.replace(/ /g, '_') + '.js', () => window.TARGUM_JONATHAN_MORPH?.[title]).catch(() => { tjP.delete(title); return null; })); return tjP.get(title); };
   async function decorateTargumJonathan() {
     const view = reader.view, title = view?.group?.title, path = view?.sections?.[view.idx]?.path; if (!TJ_BOOKS.has(title) || !Number.isInteger(path?.[0])) return;
