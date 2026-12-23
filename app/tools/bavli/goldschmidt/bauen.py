@@ -51,7 +51,7 @@ for f in sorted(glob.glob('../interlinear/alignment-*.json')) if ber else []:
     for p, x in d['pages'].items():
         alt = [(w, q) for q in x['goldschmidt'] for w in q['de'].split()]
         if p not in ber['read'] and all(q['status'] == 'reviewed' for _, q in alt): continue
-        neu = [(w, [] if n in '-?' else [f'{p}:{z}' if '/' in z else f'{p}:{j}/{z}' for z in n.split(',')], n) for j, (_, r) in enumerate(ber['pages'][p], 1) for w, n in woerter(r)]
+        neu = [(w, [] if n in '-?' else [f'{p}:{z}' if '/' in z else f'{p}:{j}/{z}' for z in n.split(',') if z.count('/') < 2], n) for j, (_, r) in enumerate(ber['pages'][p], 1) for w, n in woerter(r)]
         Z = {}
         for a, b, l in difflib.SequenceMatcher(None, [w for w, _ in alt], [w for w, *_ in neu], autojunk=False).get_matching_blocks():
             for k in range(l): Z[a+k] = neu[b+k]

@@ -10,4 +10,4 @@ Deutsche Wörter der Goldschmidt-Übersetzung ↔ Wörter der William-Davidson-A
 
 Nur Seiten mit `##` in `korrekturen/` gelten als gelesen und erscheinen als geprüft; alles andere ist in der App als maschineller Vorschlag gekennzeichnet. Gemessen an Berakhot 2a–10b (früher geprüfte Stellen): 87 % der Vorschläge richtig, 84 % der Wörter richtig zugeordnet.
 
-Gelesen: Berakhot 4a–6b (2a–3b schon früher).
+Gelesen: Berakhot 4a–64a (2a–3b früher in ../interlinear). Außer 4a–6b von Opus-Agenten nach LESEN.md, Stichproben nachgelesen.

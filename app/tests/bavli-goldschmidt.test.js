@@ -6,8 +6,9 @@ global.window = global.window || {};
 for (const title of Object.keys(V.tractates)) test(title, () => {
   const name = V.file(title); (0, eval)(fs.readFileSync(path.join(dir, name + '.js'), 'utf8'));
   const raw = window.GOLDSCHMIDT_IL[name], data = V.expand(raw, title); let words = 0, linked = 0;
-  for (const page of Object.keys(data.pages)) {
-    const p = data.pages[page], anchors = new Set(p.he.flat().map(([a]) => a));
+  const names = Object.keys(data.pages), words1 = names.map(n => new Set(data.pages[n].he.flat().map(([a]) => a)));
+  for (const [k, page] of names.entries()) {
+    const p = data.pages[page], anchors = { has: a => [k - 1, k, k + 1].some(i => words1[i]?.has(a)) };
     for (const g of p.goldschmidt) {
       assert(g.he.every(a => anchors.has(a)), page + ' ' + g.he); assert(g.de.trim());
       assert.strictEqual(g.status === 'reviewed', raw.read.includes(page));

@@ -69,7 +69,8 @@ if __name__ == '__main__':
                 if q in m: c['gedächtnis'] += 1; c['davon richtig'] += g == w
         print(S, len(P), 'Wendungen', dict(c), 'genau gleich: vorher %.3f, nachher %.3f' % (c['vor']/c['n'], c['nach']/c['n']))
     else:
-        fn = re.sub('[^A-Za-z]', '_', sys.argv[1]); P = lernen(R); N = nachschlag(P); V = json.load(open(f'vorschlag/{fn}.json')); n = m = 0
-        for x in V.values():
+        fn = re.sub('[^A-Za-z]', '_', sys.argv[1]); P = lernen(R); N = nachschlag(P); V = json.load(open(f'vorschlag/{fn}.json')); n = m = 0; fest = {str(2*int(p[:-1]) - (2 if p[-1] == 'a' else 1)) for t, p, *_ in R if t == fn}
+        for i, x in V.items():
+            if i in fest: continue  # gelesene Seiten bleiben
             for s in x.values(): s['a'], z = anwenden(s, P, N); s['m'] = [int(q in z) for q in range(len(s['de']))]; n += len(s['de']); m += len(z)
         json.dump(V, open(f'vorschlag/{fn}.json', 'w'), ensure_ascii=False); print(fn, n, 'Wörter,', m, 'aus dem Gedächtnis')

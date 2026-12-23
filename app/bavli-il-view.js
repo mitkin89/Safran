@@ -18,7 +18,7 @@
           he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
           if (german) german.split('|').forEach(g => {
             const at = g.indexOf(':'), key = g.slice(0, at);
-            goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
+            goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
           });
         });
         return built = { he, goldschmidt };
@@ -42,16 +42,19 @@
   const consonants = s => String(s).normalize('NFD').replace(/[^א-ת]/g, '');
   // Eine Blattseite nach Zeilen: jede deutsche Wortgruppe steht bei der Zeile, in der ihr erstes hebräisches Wort steht
   // (Goldschmidt zieht manche Abschnitte in das Nachbarsegment); Gruppen ohne Gegenstück bleiben bei der vorigen.
-  function rowsOf(page, picks) {
+  // Gruppen, die auf die Nachbarseite verweisen, stehen dort und nicht hier.
+  function rowsOf(page, picks, name, near = []) {
+    const here = a => !name || a.startsWith(name + ':');
     const rows = page.he.map(() => []), at = a => { const m = /:(\d+)\/(\d+)$/.exec(a); return [m[1] - 1, m[2] - 1]; };
     versions.filter(v => page[v] && picks.includes(v)).forEach(version => {
-      const groups = page[version]; let last = null;
+      const groups = [...near.flatMap((other, k) => (other?.[version] || []).map((g, i) => ({ g, i })).filter(({ g }) => g.he.length && g.he.every(here)).map(({ g, i }) => ({ ...g, order: (k ? 1e6 : -1e6) + i }))),
+        ...page[version].map((g, order) => ({ ...g, order })).filter(g => g.he.every(here))].sort((x, y) => x.order - y.order); let last = null;
       const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : last);
       let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i]) place[i] = next; }
       groups.forEach((g, i) => {
         const p = place[i]; if (!p) return;
         const row = g.he.length ? p[0][0] : p[p.length - 1][0], words = g.he.length ? p.filter(x => x[0] === row).map(x => x[1]) : [];
-        rows[row].push({ version, order: i, de: g.de, status: g.status, note: g.note, words, after: g.he.length ? null : p[p.length - 1][1] });
+        rows[row].push({ version, order: g.order, de: g.de, status: g.status, note: g.note, words, after: g.he.length ? null : p[p.length - 1][1] });
       });
     });
     return rows;
@@ -106,7 +109,8 @@
       const name = file(t);
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
         withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null]);
-      return expand(raw, t, base).pages[page];
+      const pages = expand(raw, t, base).pages, names = Object.keys(pages), at = names.indexOf(page);
+      return pages[page] && { page: pages[page], near: [pages[names[at - 1]], pages[names[at + 1]]] };
     }
     function render(txt, words, groups, row) {
       const frag = document.createDocumentFragment(), shown = versions.filter(v => groups.some(x => x.version === v));
@@ -141,9 +145,9 @@
       $('#ilBtn').hidden = false; $('#ilBtn').classList.toggle('on', use.length > 0);
       root.querySelectorAll('.gil-notice, .illeg').forEach(n => n.remove());
       if (!use.length) return;
-      const data = await load(t, page);
+      const loaded = await load(t, page), data = loaded?.page;
       if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
-      const rows = rowsOf(data, use); let done = 0, failed = 0;
+      const rows = rowsOf(data, use, page, loaded.near); let done = 0, failed = 0;
       for (const cell of root.querySelectorAll('.cell[data-k="he"][data-rel]')) {
         const label = cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
         if (!txt || !data.he[r]) continue;
