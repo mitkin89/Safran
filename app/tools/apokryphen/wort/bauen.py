@@ -16,8 +16,8 @@ for b, t in BUECHER.items():
                 if gr and gr[-1][0] == k: gr[-1][1].extend(w)
                 else: gr.append((k, list(w)))
             rows.append([' '.join(g), '|'.join(f'{k}:{" ".join(w)}' for k, w in gr)]); V += 1
-        pages[str(c) + (' LXX' if b == 'BelLXX' else '')] = rows
-    pages = fertig[t] = {**fertig.get(t, {}), **pages}  # Bel: beide griechischen Fassungen in einer Datei
+        pages[str(c) + (' LXX' if b.endswith('LXX') else '')] = rows
+    pages = fertig[t] = {**fertig.get(t, {}), **pages}  # Bel und Susanna: beide griechischen Fassungen in einer Datei
     fn = re.sub('[^A-Za-z]', '_', t); d = {'read': list(pages), 'pages': pages}
     open(f'{A}/{fn}.js', 'w', encoding='utf8').write('// Erzeugt von tools/apokryphen/wort/bauen.py\n(window.KAUTZSCH_IL=window.KAUTZSCH_IL||{})[' + json.dumps(fn) + ']=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f'{V} Verse, {W} deutsche Wörter, {L} zugeordnet ({100 * L / W:.1f} %)')

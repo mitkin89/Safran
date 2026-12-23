@@ -8,17 +8,18 @@ global.window = global.window || {};
 const letters = s => String(s).replace(/<sup[^>]*>[^<]*<\/sup>\s*<i class="footnote">(?:[^<]|<i>.*?<\/i>|<(?!\/?i\b)[^>]*>)*<\/i>/gs, '').replace(/<sup[^>]*>[^<]*<\/sup>/g, '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^\p{L}]/gu, '');
 for (const title of V.apocrypha) test(title, () => {
   const name = V.file(title), german = Object.keys(V.greekTitle).find(k => V.greekTitle[k] === title); (0, eval)(fs.readFileSync(path.join(root, 'kautzsch-il', name + '.js'), 'utf8'));
-  const raw = window.KAUTZSCH_IL[name], data = V.expand(raw, title, null, 'kautzsch'), rows = /^Makkabäer/.test(title) && makk(title), bel = title.startsWith('Bel ');
-  // Seiten wie in der App: „1“, bei Bel dazu „1 LXX“ für die zweite griechische Fassung
+  const raw = window.KAUTZSCH_IL[name], data = V.expand(raw, title, null, 'kautzsch'), rows = /^Makkabäer/.test(title) && makk(title), bel = title.startsWith('Bel '), sus = title.startsWith('Susanna ');
+  // Seiten wie in der App: „1“, bei Susanna und Bel dazu „1 LXX“ für die zweite griechische Fassung
   const gr = {}, de = {}; let whole = german && read(german, 'de/' + KA);
   if (rows) rows.forEach((c, i) => { gr[i + 1] = c.map(v => v[0]); de[i + 1] = c.map(v => v[1]); });
   else {
     for (const [version, suffix] of Object.entries(V.greekVersions(title))) read(title, `other/${version}.json`).forEach((c, i) => { gr[i + 1 + suffix] = c; });
     if (bel) [de['1 LXX'], de[1]] = read('Zusätze zu Daniel', 'de/' + KA).slice(1); else read(german || title, 'de/' + KA).forEach((c, i) => { de[i + 1] = c; });
+    if (sus) [de['1 LXX']] = read(title, 'de/' + KA.replace('.json', ', nach der alten Septuaginta.json'));
   }
   const own = german || bel, text = c => letters(raw.pages[c].map(([, r]) => r ? r.split('|').map(x => x.replace(/^[^:]*:/, '')).join(' ') : '').join('')); // own: eigene Verszählung, Wortlaut im Ganzen
   assert.deepStrictEqual(Object.keys(data.pages).sort(), Object.keys(gr).sort()); assert.deepStrictEqual(raw.read, Object.keys(raw.pages), 'alle Kapitel gelesen');
-  if (whole) assert.strictEqual(Object.keys(raw.pages).map(text).join(''), whole.flat().map(letters).join(''), title + ' deutsch');
+  if (whole) assert.strictEqual(Object.keys(raw.pages).filter(c => !c.endsWith(' LXX')).map(text).join(''), whole.flat().map(letters).join(''), title + ' deutsch');
   let words = 0, linked = 0;
   for (const [c, page] of Object.entries(data.pages)) {
     assert.strictEqual(raw.pages[c].length, gr[c].length);
@@ -26,7 +27,7 @@ for (const title of V.apocrypha) test(title, () => {
       assert.strictEqual(letters(g), letters(gr[c][j]), `${title} ${c}:${j + 1} griechisch`);
       if (!own) assert.strictEqual(letters(r ? r.split('|').map(x => x.replace(/^[^:]*:/, '')).join(' ') : ''), letters(de[c][j]), `${title} ${c}:${j + 1} deutsch`);
     });
-    if (bel) assert.strictEqual(text(c), de[c].map(letters).join(''), `${title} ${c} deutsch`);
+    if (bel || sus) assert.strictEqual(text(c), de[c].map(letters).join(''), `${title} ${c} deutsch`);
     const anchors = new Set(page.he.flat().map(([a]) => a));
     for (const g of page.kautzsch) { assert(g.he.every(a => anchors.has(a)), `${c} ${g.he}`); const n = g.de.split(' ').length; words += n; if (g.he.length) linked += n; }
     // jede Wortgruppe einmal; Zusätze stehen in ihrem Vers (Verse ohne griechisches Wort bleiben leer)

@@ -385,7 +385,7 @@
     else { nv.nav = tabs[tabIdx] && tabs[tabIdx].nav; tabs[tabIdx] = nv; } // Verlauf des Tabs bleibt beim Buchwechsel erhalten
     view = nv;
     if (target.showCompare) nv.cmpRel = target.rel;
-    pickVersions(g).forEach(r => view.selected.add(r));
+    if (!target.only) pickVersions(g).forEach(r => view.selected.add(r));
     if (target.rel) view.selected.add(target.rel);
     showTab('read');
     showView();
@@ -1073,7 +1073,7 @@
   const bavliInterlinearUI = window.BavliInterlinear.create({
     $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),remember:()=>rememberKinds(),
     has:(title,version)=>entries.some(e=>e.title===title&&e.versionTitle===version),
-    open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,sectionPath:[chapter-1]});},
+    open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,only:true,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({

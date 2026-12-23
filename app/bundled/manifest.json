@@ -4470,7 +4470,7 @@
     "Apocrypha"
    ],
    "kind": "de",
-   "hash": "1caefe501afb205b05820d44a2df44226ab8218a"
+   "hash": "4e9203a34e932b24bc7d98e6ffe63f916a0d67c4"
   },
   {
    "rel": "own/The Testaments of the Twelve Patriarchs, The Testament of Benjamin the Twelfth Son of Jacob and Rachel (Kautzsch, Zusatz/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json",
@@ -10552,6 +10552,19 @@
    ],
    "kind": "other",
    "hash": "3615f56286115dc888ca51b09577185c9c02d9aa"
+  },
+  {
+   "rel": "own/Susanna (Septuaginta)/de/Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900), nach der alten Septuaginta.json",
+   "title": "Susanna (Septuaginta)",
+   "heTitle": "שושנה (תרגום השבעים)",
+   "language": "English",
+   "versionTitle": "Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900), nach der alten Septuaginta",
+   "categories": [
+    "Second Temple",
+    "Apocrypha"
+   ],
+   "kind": "de",
+   "hash": "6de4ea0e0e4fc090099c073c677117c5ca35392a"
   },
   {
    "rel": "own/Susanna (Septuaginta)/other/Septuaginta (Rahlfs).json",
