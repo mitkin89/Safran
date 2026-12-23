@@ -6,11 +6,14 @@ const KEY='syntaxPatterns',MAX=200;
 const fail=message=>{throw new Error(message);};
 const copy=x=>JSON.parse(JSON.stringify(x));
 function text(value,max){return typeof value==='string'&&value.length<=max&&!/[\u0000-\u001f]/u.test(value)?value:fail('Ungültiges Suchmuster.');}
-function grammar(g={}){
+const TARGUM={stem:['Sh','Sht','PO','POT','QU','QT'],tense:['I']}; // nur im Targum Jonathan
+function grammar(g={},targum=false){
  if(!g||typeof g!=='object'||Array.isArray(g))fail('Ungültiges Suchmuster.');
  const known=['pos','stem','tense','person','gender','number','state','suffix','article'];
  if(Object.entries(g).some(([key,value])=>!known.includes(key)||typeof value!=='string'))fail('Ungültiges Suchmuster.');
- const n=P.clean({op:'term',role:'subject',gram:g});if(!n)fail('Ungültiges Suchmuster.');return n.gram;
+ const own=targum?Object.fromEntries(Object.entries(TARGUM).filter(([k,v])=>v.includes(g[k])).map(([k])=>[k,g[k]])):{},rest=Object.fromEntries(Object.entries(g).filter(([k])=>!(k in own)));
+ if(!Object.values(rest).some(Boolean))return own;
+ const n=P.clean({op:'term',role:'subject',gram:rest});if(!n)fail('Ungültiges Suchmuster.');return {...n.gram,...own};
 }
 function editable(n,raw){
  if(n.children)return {...n,children:n.children.map((c,i)=>editable(c,raw.children[i]))};
@@ -24,9 +27,10 @@ function snapshot(raw){
  if(raw.type==='advanced'){
   const p=P.clean(raw.pattern);if(!p)fail('Ungültiges Suchmuster.');return {...base,pattern:editable(p,raw.pattern)};
  }
- const gram=grammar(raw.gram);
+ const corpus=raw.type==='word'?text(raw.corpus??'',20):'';if(!['','targum','mishnah','tosefta','bavli','yerushalmi','talmud'].includes(corpus))fail('Ungültiges Suchmuster.');
+ const gram=grammar(raw.gram,corpus==='targum');
  if(raw.type==='word'){
-  const query=text(raw.query??'',512).trim();if(!query&&!Object.keys(gram).length)fail('Das Suchmuster enthält keine Bedingung.');return {...base,query,gram};
+  const query=text(raw.query??'',512).trim();if(!query&&!Object.keys(gram).length)fail('Das Suchmuster enthält keine Bedingung.');return {...base,...(corpus?{corpus}:{}),query,gram};
  }
  const s=raw.syntax;if(!s||typeof s!=='object')fail('Ungültiges Suchmuster.');
  const verb=text(s.verb??'',128).trim(),subject=text(s.subject??'',256).trim(),object=text(s.object??'',256).trim();

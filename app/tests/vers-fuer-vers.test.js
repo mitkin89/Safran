@@ -1,9 +1,9 @@
 'use strict';
-// „Vers für Vers (KI-Entwurf) on …“ (Genesis, Exodus, Leviticus): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge
+// „Vers für Vers (KI-Entwurf) on …“ (Genesis, Exodus, Leviticus, Numbers): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const root = path.join(__dirname, '..', 'bundled'), manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8')).items;
 const shapes = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
-for (const name of ['Genesis', 'Exodus', 'Leviticus']) {
+for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers']) {
 const items = manifest.filter(x => x.title === 'Vers für Vers (KI-Entwurf) on ' + name);
 assert.equal(items.length, 1);
 const buf = fs.readFileSync(path.join(root, items[0].rel)), book = JSON.parse(buf);

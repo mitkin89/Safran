@@ -36,3 +36,9 @@ test('Invalid imports, quota errors and oversized batches leave existing storage
  assert.throws(()=>s.save('Unbekannt',{...word,gram:{case:'nominative'}}));
  assert.throws(()=>s.save('Leer',{type:'word',query:'',gram:{}}));
 });
+test('Grammatiksuche außerhalb des Tanach: Korpus und Targum-Merkmale bleiben gespeichert',()=>{
+ for(const q of [{type:'word',corpus:'targum',book:'7',query:'קום',gram:{pos:'V',stem:'P'}},{type:'word',corpus:'targum',book:'',query:'',gram:{stem:'Sh',tense:'I'}},{type:'word',corpus:'bavli',book:'3',query:'אמר',gram:{stem:'q'}}]){
+  const s=Saved.create(storage());s.save('x',q);assert.deepEqual(s.list()[0].query,q);assert.equal(Saved.parse(s.export()).length,1);
+ }
+ assert.throws(()=>Saved.snapshot({type:'word',corpus:'bavli',book:'',query:'',gram:{stem:'Sh'}}));assert.throws(()=>Saved.snapshot({type:'word',corpus:'x',book:'',query:'אמר',gram:{}}));
+});

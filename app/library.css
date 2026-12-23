@@ -884,7 +884,7 @@ img.g, #rOut img.g, #cmtBody img.g, .sres img.g { display: inline; height: 1.35e
 /* Grammatik-Suche */
 .gram { margin: 0 0 8px; font-size: 12.5px; }
 .gram > summary { cursor: pointer; color: var(--muted); user-select: none; }
-.gram .gramRow[hidden] { display: none; }
+.gram .gramRow[hidden], .gram .gramRow label[hidden], #gForm .gTiers[hidden] { display: none; }
 .gram .gramRow { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 6px 0 2px; align-items: center; }
 .gram label { display: inline-flex; gap: 4px; align-items: center; white-space: nowrap; }
 .gram select, .gram input { font-size: 12.5px; max-width: 150px; }

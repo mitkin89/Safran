@@ -3153,6 +3153,7 @@
     (async () => { await idle(() => wordCardsUI.loadForms()); await idle(() => wordCardsUI.corpusModel()); await idle(() => wordCardsUI.lazyScript('word-card-categories.js', () => window.WORD_CARD_CATEGORIES)); })(); }, 6000);
   // Grammatiksuche im Talmud (Korpus „Bavli“/„Jeruschalmi“ in der Wortmerkmal-Suche): eigener Index, Treffer öffnen die Stelle
   if (window.LibraryTalmudSearch) window.LibraryTalmudSearch.create({ $, esc, load: (f, g) => wordCardsUI.lazyScript(f, g), ui: searchUI,
+    targumOf: title => entries.find(e => e.title === title && /^Targum Jonathan \(Mikraot Gedolot/.test(e.versionTitle)), readRel: rel => cache.get(rel) || O.read(rel),
     readSource: hit => { const entry = entries.find(e => e.kind === 'he' && e.title === hit.title && e.versionTitle === hit.version); if (entry) return cache.get(entry.rel) || O.read(entry.rel); },
     relOf: (title, version) => (entries.find(e => e.title === title && e.versionTitle === version) || entries.find(e => e.title === title && e.kind === 'he'))?.rel });
   window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups, attachSuggest, selectedTitles: () => searchUI.selectedTitles(), selectedDicts: () => searchUI.selectedDicts(), clearSelection: () => searchUI.clearSelection() });
@@ -3272,6 +3273,7 @@
     const el = e.target.closest('.sres');
     if (!el || e.target.closest('.sxExplain, .sxSourceTree')) return;
     const r = searchUI.resultAt(+el.dataset.i, el.dataset.cp);
+    if (r?.external && r.tl && e.target.closest('mark')) { wordCardsUI.openTForms(r.tl, { form: r.snippet?.hit }, 'card'); return; }
     if (r?.external && r.head && e.target.closest('mark')) { wordCardsUI.openCorpusForms(r.head, false, 'card'); return; } // Trefferwort → Wortkarte
     { const mk = e.target.closest('mark'), entry0 = r && entries.find(x => x.rel === r.rel); if (mk && entry0 && !r.external && r.loc && /[\u05d0-\u05ea]/.test(mk.textContent) && !/\s/.test(mk.textContent.trim())) { // hebräisches Trefferwort: zur Stelle und gleich seine Wortkarte (eindeutig über die Bestimmung im Text)
         const bare = x => String(x).replace(/[^\u05d0-\u05ea]/g, ''), want = bare(mk.textContent);

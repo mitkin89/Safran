@@ -1,0 +1,84 @@
+# Bamidbar 36 – Zusammenfassung aus Kommentaren
+
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+
+Die Töchter Zelofchads sollen das Land ihres Vaters erben (27,1–11). Nun melden sich die Häupter ihrer eigenen Sippe. Heiraten die Schwestern in einen anderen Stamm, so geht dieses Land dem Stamm Manasse verloren. Gott gibt auch ihnen recht: Eine Erbin soll innerhalb ihres Stammes heiraten (V. 1–9). Die fünf Schwestern halten sich daran (V. 10–12), und mit einer Unterschrift unter die Gebote aus Moab endet das Buch (V. 13). Daʿat Mikra stellt beide Kapitel nebeneinander. In beiden tritt jemand mit einer Bitte vor Mose, bekommt mit demselben Wort recht, und der Einzelfall wird zum Gesetz für alle. Es fehlen hier aber der Priester Eleasar, die Vorlage vor Gott und der Ausdruck „Rechtssatzung“. Das Wort für Erbe steht in den dreizehn Versen siebzehnmal. Umstritten ist vor allem, ob die Vorschrift für immer gilt und ob sie für die Schwestern Gesetz war oder nur ein Rat.
+- *Warum steht das am Ende des Buches und nicht gleich nach Kap. 27?*
+  - Hier gehört es hin: So Leibtag. Seit 33,50 geht es um das Verteilen des Landes: um seine Grenzen, um die Männer, die es zuteilen, und um die Städte der Leviten. Daran schließt die Frage der Erbinnen an. Eher seien Kap. 26 und 27 nach vorn gezogen worden, damit der letzte Teil des Buches mit der Zählung der neuen Generation beginnt. Auch Ibn Esra knüpft an Kap. 35 an, wo Israel aus seinem Erbe Städte an die Leviten abgibt.
+  - Die beiden Berichte bilden einen Rahmen: Mit ihnen beginnt und endet, was nach der zweiten Zählung über die neue Generation gesagt wird. So eine Deutung, die Milgrom anführt.
+  - Der Schluss antwortet auf den Anfang der Tora: Von Adam bis Noah zählt man zehn Generationen, von Noah bis Terach, dem Vater Abrahams, wieder zehn, und noch einmal zehn von Abraham bis zu den Töchtern Zelofchads (ebenfalls bei Milgrom).
+  - Viele Forscher halten das Kapitel für einen späteren Anhang, und Milgrom neigt dazu. Die beiden vorigen Erklärungen, die er selbst anführt, kommen ohne diese Annahme aus. Alter nennt es zwar die übliche Einordnung, betont aber, wie gut der Schluss passt: Das Volk wartet auf den Einzug, und alles kreist um das Erbe.
+
+**1 Die Häupter der Sippe Gileads aus dem Stamm Manasse treten vor Mose und die Stammesfürsten.**
+Es sind die Verwandten der Schwestern. Zelofchads Vater Hefer war ein Sohn Gileads (26,30–33). Ob nur Hefers Sippe klagt oder alle Sippen Gileads, ist nicht sicher. Der Plural „Häupter“ spricht nach Milgrom dafür, dass mehrere beteiligt sind.
+- *Warum fehlt Eleasar?* In 27,2 stand er dabei, und die griechische Übersetzung nennt ihn auch hier. Milgrom hält das für eine Angleichung. Daʿat Mikra erklärt sein Fehlen aus dem Inhalt: Eleasar spricht durch die Urim und Tummim, und deren Bescheid lässt sich nach dem Talmud (Joma 73b) nicht mehr zurücknehmen. Das Gebot dieses Kapitels aber sollte nur für eine Zeit gelten.
+
+**2 „Der Ewige hat meinem Herrn befohlen, das Land durch das Los als Erbe zu geben. Und meinem Herrn wurde vom Ewigen befohlen, das Erbe unseres Bruders Zelofchad seinen Töchtern zu geben.“**
+Mit „mein Herr“ reden auch Josua, Aaron und die Stämme Gad und Ruben Mose an (11,28; 12,11; 32,25; Milgrom). Die Redner stellen zwei Befehle Gottes nebeneinander, die einander in die Quere kommen können. Sie bestreiten den zweiten nicht. Sie suchen einen Weg, auf dem beide gelten (Daʿat Mikra). Denn was das Los einem Stamm zuspricht, stimmt nicht mehr, wenn ein Teil davon einem anderen gehört (Sforno, ähnlich Daʿat Mikra).
+- *Warum sind die beiden Sätze verschieden gebaut?* Einmal ist Gott Subjekt, einmal Mose. Daʿat Mikra hört darin, dass es wirklich zwei Befehle sind. Der Netziv unterscheidet den Empfänger. Das Land verlosen werden erst Josua und Eleasar. Den Anteil der Schwestern aber hat Mose schon selbst vergeben, denn zu ihm hieß es: „Gib ihnen.“
+- *Warum betonen sie das Los?* Brüder können ein Erbe teilen, wie sie wollen. Beim Land Israel muss das Los fallen. Der Netziv schließt daraus, dass die Verteilung etwas Heiliges hat, und darauf stützt sich ihr Einwand (V. 3).
+
+**3 „Heiraten sie Männer aus anderen Stämmen Israels, so wird ihr Erbe vom Erbe unserer Väter abgezogen und dem Stamm hinzugefügt, zu dem sie dann gehören. Unser Losanteil wird kleiner.“**
+Stirbt eine Erbin, so erben ihr Mann oder ihr Sohn, und beide zählen zum Stamm des Mannes (Daʿat Mikra). Wenn das gleich nach der Verteilung geschieht, ist das Ergebnis des Loses schon wieder hinfällig. Die Schwestern sind demnach unverheiratet. Hätten sie bereits Männer aus einem anderen Stamm, so hätte sich der Wechsel von selbst ergeben (Milgrom).
+- *Warum gebrauchen sie dasselbe Wort wie die Töchter?* „Abziehen“ und „kleiner werden“ stammen von der Wurzel, mit der die Schwestern gefragt hatten, warum der Name ihres Vaters verschwinden soll (27,4). Nun wendet die Sippe ein, dass ihr Land schwindet. Daʿat Mikra stellt die beiden Klagen einander gegenüber: Die Töchter fürchten um ihren Platz unter den Brüdern des Vaters, die Sippe um den Bestand des Stammes.
+- *Warum sagen sie alles doppelt?*
+  - Aus Unruhe: Alter hört in den vielen Wiederholungen, wie besorgt sie sind. Mose antwortet ebenso ausführlich, damit keine Unklarheit bleibt (V. 7 und 9).
+  - Es sind zwei Einwände: So der Netziv. Dass ein anderer Stamm Land gewinnt, brauchte sie sonst nicht zu kümmern. Der erste Schaden trifft ihren Besitz, der zweite ganz Israel. Das Land ist nur dann im vollen Sinn heilig, wenn jeder Stamm dort wohnt, wohin ihn das Los gestellt hat. Darum gilt auch das Jowel (Jobeljahr) nicht mehr, seit die Stämme im Osten verschleppt sind (siehe Lev 25,10).
+
+**4 „Auch wenn für Israel das Jowel kommt, bleibt ihr Erbe beim Stamm ihrer Männer und fehlt dem Stamm unserer Väter.“**
+Im Jowel, dem fünfzigsten Jahr, kehrt verkaufter Boden zu seinem Eigentümer zurück (Lev 25,10). Diese Regel hilft hier nicht: Das Land wurde nicht verkauft, sondern vererbt (Daʿat Mikra, Milgrom, Alter, ebenso Raschi). Auch Ibn Esra versteht: Selbst das Jowel macht der Sippe keine Hoffnung.
+- *Warum erwähnen sie es überhaupt?*
+  - Der Netziv hört auch eine Sorge um das Jowel selbst. In ihm soll jeder zum Seinen zurückkehren. Bleibt ein Stück Land dauerhaft in fremder Hand, so ist es nicht vollkommen.
+  - Sforno denkt an die Eroberung, die nicht auf einmal gelingen wird (Ex 23,30). Wer sein Feld verkauft, kämpft trotzdem weiter für das Gebiet seines Stammes, denn im Jowel bekommt er es zurück. Für das Land der Schwestern, das nie zurückkäme, würde Manasse nicht mehr kämpfen. Vielleicht bliebe es gar in den Händen der Kanaaniter.
+- *Was lehrt der Vers über das Alter des Jowel?* Die Redner setzen es schon unter Mose als bekannt voraus. Hoffmann führt das gegen die Ansicht an, das Gesetz sei erst nach dem Exil entstanden (siehe die Einleitung zu Lev 25).
+
+**5 Mose gibt den Israeliten auf das Wort des Ewigen hin Weisung: „Der Stamm der Söhne Josefs hat recht.“**
+Mit demselben Wort *ken* hatte Gott den Töchtern recht gegeben (27,7). Zwei Bitten, die einander zu widersprechen scheinen, sind also beide berechtigt. „Der Stamm“ heißt es, weil die Häupter für alle sprachen (Ibn Esra).
+- *Hat Mose Gott noch einmal befragt?* Anders als in 27,5 steht davon nichts.
+  - Ja: Die Weisen sehen hier keinen Unterschied zwischen beiden Fällen, und „auf das Wort des Ewigen“ bestätigt es (Daʿat Mikra).
+  - Vielleicht hatte Gott die Schwierigkeit vorausgesehen. Schon als er den Schwestern das Land zusprach, hätte er ihnen dann gesagt, wen sie heiraten sollen, und Mose gibt es erst jetzt weiter. Milgrom stellt das neben die erste Antwort.
+  - Alter findet kein Zeichen für eine neue Anfrage. Mose legt das frühere Gotteswort für einen Fall aus, an den niemand gedacht hatte, und auch diese Auslegung gilt als Gottes Wort. Darin sieht Alter im Kleinen, wie die Weisen später ihre eigene Lehre verstanden, als Weisung, die auf Mose am Sinai zurückgeht.
+
+**6 „Das hat der Ewige für die Töchter Zelofchads befohlen: Sie sollen heiraten, wer ihnen gefällt; nur soll es jemand aus einer Sippe im Stamm ihres Vaters sein.“**
+Die Schwestern wählen selbst. Ihre Freiheit hat nur eine Grenze, den eigenen Stamm (Daʿat Mikra).
+- *Gebot oder Rat?*
+  - Ein Gebot: So nach dem einfachen Wortsinn Raschbam, und so erklärt auch Daʿat Mikra den Vers.
+  - Ein Rat: So der Talmud (Bava Batra 120a, bei Daʿat Mikra). Rav Jehuda lehrt im Namen Samuels, dass gerade ihnen alle Stämme offenstanden, denn es heißt „wer ihnen gefällt“. Der zweite Halbsatz empfiehlt ihnen nur, einen Mann zu nehmen, der zu ihnen passt. Die Pflicht traf dann die anderen Erbinnen. Der Netziv findet dafür schon in 27,7 einen Hinweis: „übergehen lassen“ erlaubt ihnen, das Land weiterzugeben. Der Rat bewahrte sie davor, über den anderen Frauen ihres Stammes zu stehen.
+- *Galt das nur für diese Generation?*
+  - Ja, sagen die Weisen: „Das“ meint das jetzige Geschlecht und kein späteres (Bava Batra 120a; Taanit 30b, bei Ramban und Daʿat Mikra). Auch die Form des Kapitels passt dazu, denn „Rechtssatzung“ wie in 27,11 heißt dieses Gesetz nicht (Daʿat Mikra).
+  - Warum nur damals? Solange das Land nicht verteilt war, konnten die Grenzen der Stämme verschwimmen. Sobald jeder Stamm sein Gebiet hatte und alle es kannten, kam es auf ein einzelnes Feld nicht mehr so an (Ramban, Daʿat Mikra). Der Netziv sagt es anders: Am Anfang, wenn die Heiligkeit des Landes entsteht, muss alles vollkommen sein. Ist sie einmal da, so hebt eine kleine Verschiebung sie nicht mehr auf.
+  - Warum nicht für immer? Meir Simcha von Dwinsk (bei Daʿat Mikra) sagt: Dürften die Stämme auf Dauer nicht untereinander heiraten, so wäre Israel kein Volk mehr, sondern in Teile zerfallen.
+  - Der Text selbst nennt die Befristung nicht. Mittelalterliche Gelehrte (bei Daʿat Mikra) vermuten, dass man sie zunächst verschwieg, damit niemand das Gebot auf die leichte Schulter nimmt. Als sie bekannt wurde, feierte man das. Der Talmud zählt den fünfzehnten Aw zu den fröhlichsten Tagen des Jahres, und einer der Gründe lautet: An diesem Tag wurden die Stämme füreinander freigegeben.
+  - Nicht alle lasen es so. Ibn Esra bezieht V. 7 auf die Zeit bis zur Verteilung und V. 8 auf die Zeit danach. Im Buch Tobit gilt die Regel noch in späten Tagen und wird sogar verschärft: Der Vater muss die Erbin einem Verwandten geben, und wer sich weigert, verdient den Tod (Tob 6,13; Milgrom).
+- *Stamm oder Sippe?* Der hebräische Ausdruck nennt beides. Die Septuaginta lässt in V. 6 und 8 das Wort „Stamm“ weg und spricht nur von der Sippe. Milgrom hält das für die ursprüngliche Absicht. Das Land ist ja nach Sippen verteilt, der Löser kommt aus der Sippe (Lev 25,49), und ein Mann kann zwei Felder nur bestellen, wenn sie nah beieinanderliegen. Auch Solons Gesetz in Athen gab dem nächsten Verwandten Anspruch auf eine Erbtochter. Der Netziv bemerkt ebenfalls, dass der Wortlaut nach der engeren Familie klingt. Nach der mündlichen Überlieferung kam es aber allein auf den Stamm an.
+
+**7 „Kein Erbe soll bei den Israeliten von einem Stamm auf einen anderen übergehen. Jeder bleibt mit dem Erbe seines väterlichen Stammes verbunden.“**
+Das hebräische Verb für „verbunden sein“ ist stark. Dewarim fordert mit ihm, an Gott festzuhalten (Dtn 10,20). Einen Acker anderswo besitzt man bloß. Im Land Israel aber, so der Netziv, hat Gott das Stück Boden eben diesem Menschen und seinen Nachkommen zugedacht.
+- *Begründung oder eigenes Gebot?*
+  - Eine Begründung für V. 6: So klingt es zunächst (Daʿat Mikra).
+  - Ein zweites Gebot: So Ramban nach dem Wortsinn. V. 6 spricht zu Frauen, die noch heiraten werden. V. 7 regelt, was gilt, wenn eine Frau schon mit einem Mann aus einem anderen Stamm verheiratet ist und dann erbt. In diesem Fall erben nach ihr nicht Mann und Söhne, sondern ihre Brüder und Verwandten. So bleibt das Land beim Stamm. Dasselbe gilt, wenn eine Erbin sich über das Heiratsverbot hinwegsetzt. Auch das galt nur für das Geschlecht, das das Land verteilte.
+- *Und wenn eine Frau erst später erbt?* Sie heiratet in einen anderen Stamm, und danach sterben ihre Brüder. Liest man V. 7 nur als Begründung, so wandert das Land trotz allem. Für diese Lesung gibt Ramban folgende Antwort: Die Tora will nur ordnen, was gerade ansteht. Das Erbrecht von Mann und Sohn wollte sie nicht aufheben, und was die Zukunft bringt, überlässt sie Gott, in dessen Hand jedes Leben liegt. Vielleicht gab es damals auch gar keine andere Erbin als die fünf Schwestern.
+
+**8–9 Jede Tochter, die in einem Stamm Israels erbt, soll einen Mann aus dem Stamm ihres Vaters heiraten, damit jeder das Erbe seiner Väter behält und kein Erbe von Stamm zu Stamm wandert.**
+Wie in Kap. 27 wird aus dem Einzelfall ein Gesetz für alle Stämme. V. 9 wiederholt V. 7. Dort ging es um die fünf Schwestern, hier um jede Erbin (Daʿat Mikra).
+- *Warum steht „Stämme“ in der Mehrzahl?* Wörtlich erbt die Tochter „von den Stämmen“. Daʿat Mikra versteht: aus welchem Stamm sie auch kommt. Der Talmud (Bava Batra 111a, bei Daʿat Mikra und dem Netziv) denkt an eine Frau, deren Eltern aus zwei Stämmen kamen und die beide beerbt. Der Netziv erklärt, warum für sie der Stamm des Vaters zählt: Ihr Sohn setzt den Großvater fort wie ein eigener Sohn, und so bleibt wenigstens dieses Erbe bei den „Vätern“.
+
+**10 Die Töchter Zelofchads tun, was der Ewige Mose befohlen hat.**
+Sonst wird meist erst die Tat berichtet und dann der Befehl, dem sie folgt. Hier steht der Befehl voran. Daʿat Mikra hört darin, wie genau die Schwestern gehorchen, auch wenn man ihnen bloß einen Rat gegeben hat. Sforno ergänzt den Beweggrund: Sie wollten Gottes Willen tun und folgten nicht einfach ihrer Neigung zu diesen Männern.
+
+**11–12 Machla, Tirza, Chogla, Milka und Noa heiraten Söhne ihrer Onkel, aus Sippen Manasses. So bleibt ihr Erbe beim Stamm ihres Vaters.**
+Sie hätten im ganzen Stamm wählen können und nahmen Vettern. Zur Reihenfolge der Namen siehe 27,1.
+- *Warum Vettern?* Weil sie ihnen am nächsten standen; so wechselte das Land nicht einmal die Sippe (Sforno). Der Talmud lobt sie: Sie nahmen nur Männer, die zu ihnen passten (Bava Batra 119b, beim Netziv).
+- *Was bedeutet das für das Erbe?* Hätte Zelofchad keine Töchter gehabt, so wäre das Land seinen Brüdern zugefallen (27,9). Durch die Heirat kommt es nun an deren Söhne. Am Ende steht es also bei denen, die ohnehin die Nächsten gewesen wären. Die Männer bleiben namenlos, denn wichtig sind sie nur als Väter der Kinder, die das Erbe weitertragen (Milgrom).
+- *Waren es Brüder?* Nein, sagen Ibn Esra und Daʿat Mikra, denn der Text spricht von mehreren Sippen. Milgrom liest mit der Septuaginta und einer hebräischen Handschrift „Sippe“ in der Einzahl: Als Vettern gehörten sie zur eigenen Sippe.
+- *Warum steht wörtlich, das Erbe sei „auf den Stamm“ gekommen?* Luzzatto denkt an einen Zuwachs. Der Stamm bekam nichts dazu, wohl aber die Familien, in die sie heirateten.
+
+**13 „Das sind die Gebote und Rechtssatzungen, die der Ewige den Israeliten durch Mose befohlen hat, in den Steppen Moabs am Jordan bei Jericho.“**
+Ein ähnlicher Satz schließt das dritte Buch, dort mit dem Sinai als Ort (Lev 27,34). So hat jeder der beiden großen Lagerplätze seine Unterschrift.
+- *Welche Gebote sind gemeint?*
+  - Alles seit der Ankunft in den Steppen Moabs (22,1): So Daʿat Mikra und an erster Stelle Milgrom. Dazu gehören die Verteilung des Landes, das Erbrecht, die Einsetzung Josuas, die täglichen Opfer und die Festopfer, die Gelübde, die Reinigung der Beute, die Zufluchtsstädte und die Gesetze über das Töten.
+  - Nur Kap. 35–36: Das erwägt Milgrom, weil 35,1 denselben Ort nennt und dazwischen auch viel erzählt wird.
+  - Ibn Esra zählt die Gesetze über Erbe, Gelübde, Erbtöchter und Bluttaten auf.
+  - Für das ganze Buch mit seinen Aufständen und Kriegen passt der Satz nach Alter weniger.
+- *Warum „Rechtssatzungen“?* In Lev 27,34 steht nur „Gebote“. Der Netziv versteht unter Rechtssatzungen das Auslegen nach festen Regeln. Am Sinai war es allein Mose und seinen Nachkommen anvertraut, in Moab lehrte er es das ganze Volk.
+- *Wie endet das Buch?* Ohne Tod und ohne Aufruhr. Seit Kap. 26 zeigt das Buch, wie das neue Geschlecht sich auf das Land vorbereitet, und nichts Schlimmes unterbricht es mehr (Leibtag). Das letzte Wort heißt „Jericho“. Dort wird Israel nach dem Übergang über den Jordan zuerst stehen, und so weist das Ende schon auf das Buch Josua voraus (Alter). Vorher aber hält Mose seine Abschiedsreden, das Buch Dewarim. Ramban beschließt seinen Kommentar mit einem Gebet: Wie Gott einst an den Vätern Großes tat, so möge er bald die Erlösung bringen und das Heiligtum wieder erbauen.

@@ -170,7 +170,7 @@ Jeder Arm trägt drei Kelche, der Schaft vier. Unter jeder Stelle, an der zwei A
 
 **37 Sieben Lampen werden daraufgesetzt; angezündet leuchten sie „auf seine Vorderseite hin“.**
 Es sind kleine Ölschalen, aus deren Tülle der Docht ragt (Cassuto). „Hinaufbringen“ steht für Anzünden, weil die Flamme steigt (Luzzatto, Daʿat Mikra). Aus welchem Stoff die Lampen waren, lässt Cassuto offen und denkt an Ton oder Kupfer; Propp entnimmt 37,23–24, dass sie golden waren. Nach Cassuto nahm man sie zum Reinigen ab. Maimonides (bei Daʿat Mikra) hält sie für fest verbunden. Auch Sarna lässt die Frage offen. Waren sie abnehmbar, dann wohl aus Ton; Genesis Rabba (bei Sarna) kennt einen goldenen Leuchter mit tönerner Lampe.
-- *Wohin fiel das Licht?* Auf den Tisch gegenüber: So Raschbam, Luzzatto, Cassuto, Sarna und Propp. Alle Tüllen zeigen nach vorn. Raschi und Daʿat Mikra lassen die sechs äußeren Lampen dagegen zum mittleren Schaft hin leuchten.
+- *Wohin fiel das Licht?* Auf den Tisch gegenüber: So Raschbam, Luzzatto, Cassuto, Sarna und Propp. Alle Tüllen zeigen nach vorn. Raschi lässt die sechs äußeren Lampen dagegen zum mittleren Schaft hin leuchten. Daʿat Mikra nennt das hier zuerst und den Tisch als zweite Möglichkeit; zu Num 8,2 erklärt es das Licht zum Tisch hin.
 
 **38–39 Auch Dochtzangen und Pfannen sind aus reinem Gold. Für alles wird ein Talent verwendet.**
 Ein Talent wiegt 3000 Schekel, rund 34 Kilogramm (Propp). Statt der Maße nennt die Tora hier das Gewicht: Der Künstler bekam eine bestimmte Menge Gold und richtete die Größe danach (Daʿat Mikra).
