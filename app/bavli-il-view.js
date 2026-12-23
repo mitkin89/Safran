@@ -1,31 +1,34 @@
-// Eigene Bavli-Wortanker: nie mit Westminster-Wortnummern oder Strong-IDs mischen.
+// Deutsche Übersetzung Wort für Wort unter dem hebräischen Text: Bavli (Goldschmidt, Pinner) und Mechilta (Winter/Wünsche).
+// Eigene Wortanker: nie mit Westminster-Wortnummern oder Strong-IDs mischen.
 (function (g) {
   'use strict';
-  const versions = ['goldschmidt', 'pinner'];
+  const versions = ['goldschmidt', 'pinner', 'wuensche'];
   // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
   const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga',
     Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin' };
+  // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
+  const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
-  function expand(raw, title, base) {
+  function expand(raw, title, base, version = 'goldschmidt') {
     const read = new Set(raw.read), pages = {};
     Object.entries(raw.pages).forEach(([page, rows]) => {
       const ready = base && base.pages[page]; if (ready && !read.has(page)) { pages[page] = ready; return; }
       let built;
       Object.defineProperty(pages, page, { enumerable: true, get() {
         if (built) return built;
-        const he = [], goldschmidt = [];
+        const he = [], groups = [];
         rows.forEach(([hebrew, german], ri) => {
           he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
           if (german) german.split('|').forEach(g => {
             const at = g.indexOf(':'), key = g.slice(0, at);
-            goldschmidt.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
+            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine' });
           });
         });
-        return built = { he, goldschmidt, ...(ready ? { pinner: ready.pinner } : {}) };
+        return built = { he, [version]: groups, ...(ready ? { pinner: ready.pinner } : {}) };
       } });
     });
-    return { title, pages, versions: base ? base.versions : { goldschmidt: { label: 'Goldschmidt' } } };
+    return { title, pages, versions: base ? base.versions : { [version]: { label: version === 'wuensche' ? 'Winter/Wünsche' : 'Goldschmidt' } } };
   }
   function indexPage(page) {
     const order = new Map(page.he.flat().map(([a], i) => [a, i]));
@@ -98,15 +101,24 @@
   }
   function create(host) {
     const { $, esc, getView, chapterOf } = host, tr = s => (g.I18N ? g.I18N.t(s) : s);
-    let picks = ['goldschmidt'], generation = 0;
-    try { const p = JSON.parse(localStorage.getItem('bavliInterlinear') || 'null'); if (Array.isArray(p)) picks = versions.filter(v => p.includes(v)); } catch { /* egal */ }
-    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner' };
+    const stored = (key, first) => { try { const p = JSON.parse(localStorage.getItem(key) || 'null'); if (Array.isArray(p)) return versions.filter(v => p.includes(v)); } catch { /* egal */ } return [first]; };
+    let generation = 0; const chosen = { bavliInterlinear: stored('bavliInterlinear', 'goldschmidt'), mekhiltaInterlinear: stored('mekhiltaInterlinear', 'wuensche') };
+    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)', wuensche: 'Winter/Wünsche (1909)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner', wuensche: 'Wünsche' };
+    const COLOR = { goldschmidt: 2, pinner: 7, wuensche: 2 };
     const title = () => getView()?.group?.title;
-    const pageOf = view => { const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
-    const active = () => !!tractates[title()] && !!pageOf(getView());
+    const mek = () => title() === MEKHILTA, KEY = () => mek() ? 'mekhiltaInterlinear' : 'bavliInterlinear', picksNow = () => chosen[KEY()];
+    // Mechilta: Pfad [„Tractate Pischa“, Kapitel ab 0]
+    const mekSection = view => { const p = view?.sections?.[view.idx]?.path || [], t = p.map(x => typeof x === 'string' && x.replace(/^Tractate /, '')).find(x => mekhilta.includes(x)), c = p.find(x => typeof x === 'number'); return t && c != null ? [t, String(c + 1)] : null; };
+    const pageOf = view => { if (view?.group?.title === MEKHILTA) return mekSection(view)?.[1] || null; const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
+    const active = () => (mek() || !!tractates[title()]) && !!pageOf(getView());
     const withPinner = (t, page) => t === 'Berakhot' && /^(?:[2-9]|10)[ab]$/.test(page);
-    const available = () => versions.filter(v => v === 'goldschmidt' || withPinner(title(), pageOf(getView())));
+    const available = () => mek() ? ['wuensche'] : versions.filter(v => v === 'goldschmidt' || v === 'pinner' && withPinner(title(), pageOf(getView())));
     async function load(t, page) {
+      if (t === MEKHILTA) {
+        const part = mekSection(getView())?.[0]; if (!part) return null; const name = file(part);
+        const pages = expand(await host.load('mekhilta-wuensche/' + name + '.js', () => g.WUENSCHE_IL && g.WUENSCHE_IL[name]), t, null, 'wuensche').pages;
+        return pages[page] && { page: pages[page], near: [-2, -1, 1, 2].map(d => pages[page * 1 + d]) };
+      }
       const name = file(t);
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
         withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null,
@@ -143,7 +155,7 @@
     }
     async function refresh() {
       const token = ++generation; if (!active()) return;
-      const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picks.includes(v)), root = $('#rOut');
+      const view = getView(), t = title(), page = pageOf(view), use = available().filter(v => picksNow().includes(v)), root = $('#rOut');
       $('#ilBtn').hidden = false; $('#ilBtn').classList.toggle('on', use.length > 0);
       root.querySelectorAll('.gil-notice, .illeg').forEach(n => n.remove());
       if (!use.length) return;
@@ -165,27 +177,27 @@
       }
       if (!done && !failed) return;
       const states = new Set(use.flatMap(v => (data[v] || []).map(x => x.status))), notice = document.createElement('p'); notice.className = 'gil-notice muted';
-      notice.textContent = tr(!done ? 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.' : !states.has('machine') && !states.has('uncertain') ? 'Deutsch: Seite Wort für Wort gelesen.' : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
+      notice.textContent = tr(!done ? (mek() ? 'Diese Textfassung weicht von der Beeri-Ausgabe ab; keine Wortzuordnung.' : 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.') : !states.has('machine') && !states.has('uncertain') ? (mek() ? 'Deutsch: Kapitel Wort für Wort gelesen.' : 'Deutsch: Seite Wort für Wort gelesen.') : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
       const head = root.querySelector('.row.head'); if (head) head.after(notice); else root.prepend(notice);
       if (done && use.length > 1) legend(use, notice);
     }
     function legend(use, notice) {
       const leg = document.createElement('div'); leg.className = 'illeg';
       use.forEach(v => {
-        const b = document.createElement('button'), pic = host.portraitOf?.(PIC[v]); b.type = 'button'; b.className = 'illc'; b.dataset.i = v === 'goldschmidt' ? '2' : '7'; b.title = tr('Klick: dieses Werk ausblenden');
+        const b = document.createElement('button'), pic = host.portraitOf?.(PIC[v]); b.type = 'button'; b.className = 'illc'; b.dataset.i = COLOR[v]; b.title = tr('Klick: dieses Werk ausblenden');
         b.innerHTML = (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<i></i>') + esc(LABEL[v]); b.onclick = () => choose(v, false); leg.append(b);
       });
       notice.before(leg);
     }
     function menu() {
       return '<div class="ilpH"><b>' + esc(tr('Interlinear')) + '</b></div>' + available().map(v => { const pic = host.portraitOf?.(PIC[v]);
-        return '<label class="ilpR" data-i="' + (v === 'goldschmidt' ? 2 : 7) + '"><input type="checkbox" value="' + v + '"' + (picks.includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(LABEL[v]) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
-        '<p class="muted ilpN">' + esc(tr('Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
+        return '<label class="ilpR" data-i="' + COLOR[v] + '"><input type="checkbox" value="' + v + '"' + (picksNow().includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(LABEL[v]) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
+        '<p class="muted ilpN">' + esc(tr(mek() ? 'Die Übersetzung steht Wort für Wort unter dem Text der Beeri-Ausgabe.' : 'Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
     }
     async function choose(value, on) {
       const view = getView();
-      picks = value === 'all' ? [...versions] : value === 'none' ? [] : versions.filter(v => v === value ? on : picks.includes(v));
-      try { localStorage.setItem('bavliInterlinear', JSON.stringify(picks)); } catch { /* egal */ }
+      const key = KEY(), old = chosen[key], picks = chosen[key] = value === 'all' ? [...versions] : value === 'none' ? [] : versions.filter(v => v === value ? on : old.includes(v));
+      try { localStorage.setItem(key, JSON.stringify(picks)); } catch { /* egal */ }
       await host.reload(view);
       if (getView() === view && !$('#ilPop').hidden) $('#ilPop').innerHTML = menu();
     }
@@ -200,6 +212,6 @@
     });
     return { active, refresh, menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { tractates, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  const api = { tractates, mekhilta, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);

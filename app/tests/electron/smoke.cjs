@@ -47,6 +47,13 @@ if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1')add('Genesis','other',/^ETCBC Peshi
 if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'){add('Genesis','other',/^ETCBC Peshitta/);add('Exodus','other',/^Targum Onkelos/);}
 if(process.env.SAFRAN_SMOKE_ANET==='1')add('II Kings','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_README_SHOTS==='1'){add('II Kings','he',/^Westminster/);add('II Kings','de',/Zunz/);add('Joshua','he',/^Westminster/);add('Joshua','de',/Zunz/);add('Deuteronomy','he',/^Westminster/);add('Deuteronomy','de',/Zunz/);}
+if(process.env.SAFRAN_SMOKE_MEKHILTA==='1'){ // hebräischer Text aus den Wortdaten; mit SAFRAN_MEKHILTA_HE die echte Sefaria-Datei samt Fußnoten
+ const T='Mekhilta DeRabbi Yishmael';add(T,'de',/Winter/);const base=[...docs.values()].find(d=>d.entry.title===T),V=require('../../bavli-il-view.js'),ctx={window:{}};
+ for(const t of V.mekhilta)require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'mekhilta-wuensche',V.file(t)+'.js'),'utf8'),ctx);
+ const real=process.env.SAFRAN_MEKHILTA_HE&&JSON.parse(fs.readFileSync(process.env.SAFRAN_MEKHILTA_HE,'utf8'));
+ const text=real?real.text:Object.fromEntries(V.mekhilta.map(t=>['Tractate '+t,Object.values(ctx.window.WUENSCHE_IL[V.file(t)].pages).map(c=>c.map(([h])=>h))])),rel='fixture/mekhilta/he.json';
+ docs.set(rel,{...base,...(real||{}),text,entry:{...base.entry,rel,kind:'he',language:'Hebrew',versionTitle:'merged'},versionTitle:'merged',textHash:hash(text)});
+}
 if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){add('Mishnah Sukkah','he',/Kaufmann/);add('The Antiquities of the Jews','de',/Clementz/);}
 add('Genesis','he',/^Westminster/);add('Isaiah','he',/^Westminster/);add('Genesis','de',/Zunz/);add('Exodus','de',/Zunz/);add('Exodus','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_NOTES_WORKSPACE==='1')add('Job','he',/^Westminster/);
@@ -133,6 +140,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
  if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){await require('./tosefta-jump-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
+ if(process.env.SAFRAN_SMOKE_MEKHILTA==='1'){await require('./mekhilta-interlinear-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){await require('./inscription-source-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  // README-Bilder (nicht Teil der Checks): SAFRAN_SMOKE_README_SHOTS=1, Zielordner SAFRAN_SHOTS_DIR, Sprache SAFRAN_SHOTS_LANG
  if(process.env.SAFRAN_SMOKE_README_SHOTS==='1'){await require('./readme-screenshots.cjs')({win,js,waitFor,book});win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
