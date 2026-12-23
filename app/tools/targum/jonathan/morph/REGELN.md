@@ -50,7 +50,7 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 
 ## Auftrag für Leser ab Josua
 1. REGELN.md ganz lesen, dann als Muster etwa 150 Zeilen aus `lesung/Haggai.1-2.txt`.
-2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj5/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den Zwölf Propheten, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
+2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj6/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den schon fertigen Büchern, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
 3. Eine Datei je zugeteiltem Abschnitt: `lesung/<Buch>.<von>-<bis>.txt`; kapitelweise schreiben, damit bei Abbruch nichts verloren geht.
 4. Vor einem neuen Lexem `lex.py` (auch andere Schreibung, Wurzel, `en:`) und `python3 abgleich.py neu | grep …`: schon angesetzte neue Lexeme genau gleich übernehmen (Lexem/Wurzel/Bedeutung).
 5. Eigennamen: steht der Name im Lexikon, die Nummer nehmen und bei Bedarf `% DE Nummer=Name`; sonst `=Name//Deutsche Form` mit `nmpr`. Mehrteilige Ortsnamen (בית חורון, קרית יערים): jedes Wort mit demselben Namenslexem `=בית_חורון//Bet_Choron`; steht der Name im Lexikon (קרית ארבע 52f), die Nummer. Übersetzt der Targum den Namen (מישר, רמתא als „Ebene, Höhe“), dann das gewöhnliche Wort. Stammesbezeichnung ראובן, גד usw. `nmpr`; „Kanaaniter, Chittiter“ mit Artikel-Endung `subs`.
@@ -88,7 +88,16 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 
 ## Festlegungen aus Jesaja
 - קדישא דישראל „der Heilige Israels“ `subs.ms.e`. „Hitze“ שחין eigenes Lexem, „Geschwür“ 8a0. „dürsten“ 9cc, Adjektiv צחי „dürr“ eigenes Lexem.
-- Seltene Wörter zuerst in Jastrow und Levy nachschlagen (`app/bundled/dict`); dort stehen oft die Targumstellen selbst.
+- Seltene Wörter zuerst in Jastrow und Levy nachschlagen: `python3 wb.py <Konsonanten>` nach Stichwort (auch Nennform auf א versuchen), `python3 wb.py st:Jeremiah:4` für alle Einträge, die das Kapitel anführen.
 - Druckvermerke wie [ת"א] „andere Fassung“ sind kein Wort des Targums: eigenes Lexem mit `!`.
 - `vereinheitlichen.py` legt nach der Schreibung zusammen. Gleich geschriebene, aber verschiedene Wörter (חבל „Strick“ und „Geburtswehe“, צור „Zur“ und „Zor“) dort ausnehmen; nach jedem Lauf die Änderungen gegen eine Sicherung prüfen.
 - Zweite Lesung als Probe ohne Kenntnis der ersten: Jesaja 10, 28, 41 und 53, zusammen 1.979 Wörter; Lexem 98,2 %, Form 97,4 %, alles zusammen 96,2 % gleich. Von den 76 Abweichungen führten drei zu einer Berichtigung, der Rest sind Ansatzfragen.
+
+## Festlegungen aus Jeremia
+- הָאֲנָא „siehe, ich“ getrennt: `ad:intj` + `163:prps.1s`. לרוחצן „in Sicherheit“ 13cf `advb`.
+- „Kehrt/wohnt“ תבו: Jeremia 40,9 und II Könige 25,24 beide „wohnt“ (MT שבו).
+- Weicht die Endung im Genus vom Bezugswort ab, folgt die Bestimmung dem Bezugswort, mit `!`. Wird Jerusalem oder die Gemeinde als Frau angeredet, `2fs`, auch bei männlicher Endung.
+- Nebukadrezzar und Nebukadnezar, Konja, Konjahu und Jechonja, Jesanja und Jaasanja bleiben getrennt, wie der Text sie schreibt. Mehrteilige Namen wie Nergal-Scharezer, Rab-Mag, Bet-Gamul: ein Lexem für alle Teile.
+- כלב in „wie das Herz einer Frau“ ist כ + לב, nicht „Hund“.
+- Gleich geschrieben, aber verschieden: עכובי „Distel“ und „Spinne“; חלם „Chalam“ (Ort) und „Chelem“ (Person); כרדיט „Grützkuchen“ und כרדוט „Leibrock“.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Jeremia 9, 15, 22 und 48, zusammen 1.987 Wörter; Lexem 97,8 %, Form 97,4 %, alles zusammen 96,1 % gleich. Von den 78 Abweichungen führten zwei zu einer Berichtigung, der Rest sind Ansatzfragen.
