@@ -1110,6 +1110,7 @@ window.I18N_HE = {
 "Text noch geschützt": "הטקסט עדיין מוגן בזכויות יוצרים",
 "frei ab": "חופשי החל מ־",
 "Todesjahr nicht ermittelt: Schutzfrist ungeklärt": "שנת הפטירה לא אותרה: מצב זכויות היוצרים אינו ברור",
+"Verfasser nicht genannt: Schutzfrist ungeklärt": "שם המחבר לא צוין: מצב זכויות היוצרים אינו ברור",
 "Kein Eintrag für „{}“ gefunden.": "לא נמצא ערך עבור „{}“.",
 "Es ist noch kein Wörterbuch eingebunden. Öffne unten „Wörterbücher verwalten“ und füge eine DSL-Datei hinzu.": "עדיין לא נוסף מילון. פתח למטה „ניהול מילונים“ והוסף קובץ DSL.",
 "Nur in: ": "רק ב: ",

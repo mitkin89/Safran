@@ -22,7 +22,7 @@ test('Bibliothek, Text, Gliederung, Verknüpfungen und Satzbau wie in der App', 
   assert.ok((await call('off:wordSyntax', 'Isaiah', '7:14', 3)).roles.length); assert.match((await call('links:preview', 'Isaiah 7:14', ['he', 'de'])).parts[1].items[0], /Immanuel/);
 });
 test('Wörterbücher: Nachschlagen, Vorschläge, Artikel zur Stelle; Suche; Notizen', async () => {
-  assert.equal((await call('dict:list')).list.length, 18); assert.ok((await call('dict:lookup', 'עלמה', null, false)).results.length > 2); assert.ok((await call('dict:suggest', 'עלמ')).list.length);
+  assert.equal((await call('dict:list')).list.length, 19); assert.ok((await call('dict:lookup', 'עלמה', null, false)).results.length > 2); assert.ok((await call('dict:suggest', 'עלמ')).list.length);
   const c = (await call('dict:cites', 'Isaiah', '7', 14)).list; assert.ok(c.length > 5 && c[0].head && c[0].dict); const e = await call('dict:entries', c[0].dictId, [c[0].k]); assert.ok(e.list[0].length > 20);
   assert.ok((await call('dict:lookup', 'Zitrone', null, true)).results.length > 3);
   await call('notes:save', { id: 'n1', ref: 'Genesis 1:1', text: 'Probe' }); assert.equal((await call('notes:list'))[0].text, 'Probe');
@@ -34,10 +34,10 @@ test('Verknüpfungen, Themen und Kommentare von Sefaria sind schon dabei, nur mi
   const he = new Set((await call('off:library')).filter(x => x.kind === 'he').map(x => x.title)), n = a => [...he].filter(t => t.startsWith(a + ' on ')).length; assert.equal(n('Rashi'), 75); assert.equal(n('Radak'), 25); assert.equal(n('Ibn Ezra'), 29);
   for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/kommentare/index.json')))) { assert.match(x.license, x.kind === 'he' ? /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?|unknown)$/ : /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title); assert.doesNotMatch(x.versionTitle, /McCaul/); }
 });
-test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
+test('geschützte Übersetzungen und Lexikonartikel mit ungeklärter Schutzfrist fehlen', async () => {
   const bad = /Dawidowicz|Rosenzweig|Martin Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation
-  for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
+  for (const s of [...TAB.dict['0a08d56b8c91'].a, ...TAB.dict['4c0e72b934f4'].a]) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
 test('Dateien: keine über 25 MB, unter 20.000 (Grenze von Cloudflare)', () => {
   let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 19500, String(n));;
