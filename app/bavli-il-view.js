@@ -42,7 +42,7 @@
           he.push(hebrew.split(' ').filter(Boolean).map((w, wi) => [`${page}:${ri + 1}/${wi + 1}`, w]));
           if (german) german.split('|').forEach(g => {
             const at = g.indexOf(':'), key = g.slice(0, at);
-            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine', ...(version === 'kautzsch' ? { row: ri } : {}) }); // row: Zusätze bleiben in ihrem Vers
+            groups.push({ he: key === '-' || key === '?' ? [] : key.split(',').map(n => n.split('/').length === 3 ? n.replace('/', ':').replace('.', ':') : n.includes('/') ? `${page}:${n}` : `${page}:${ri + 1}/${n}`), de: g.slice(at + 1), status: read.has(page) ? 'reviewed' : key === '?' ? 'uncertain' : 'machine', ...(version === 'kautzsch' ? { row: ri } : {}) }); // row: Zusätze bleiben in ihrem Vers
           });
         });
         return built = { he, [version]: groups, ...(ready ? { pinner: ready.pinner } : {}) };
@@ -53,8 +53,10 @@
   // Jeruschalmi: alle Halachot eines Kapitels als eine Seite, wie im Lesefenster (Zeilen „Halacha:Abschnitt“)
   function chapterPage(pages, chapter) {
     const he = [], labels = [], groups = [];
-    Object.keys(pages).filter(p => p.split(':')[0] === String(chapter)).sort((a, b) => a.split(':')[1] - b.split(':')[1]).forEach(p => {
-      const from = he.length, move = a => { const m = /:(\d+)\/(\d+)$/.exec(a); return `${chapter}:${from + Number(m[1])}/${m[2]}`; };
+    const names = Object.keys(pages).filter(p => p.split(':')[0] === String(chapter)).sort((a, b) => a.split(':')[1] - b.split(':')[1]), start = {};
+    names.reduce((n, p) => (start[p] = n) + pages[p].he.length, 0); // eine Übersetzung kann in der Nachbarhalacha stehen
+    const move = a => { const m = /^(.*):(\d+)\/(\d+)$/.exec(a); return `${chapter}:${start[m[1]] + Number(m[2])}/${m[3]}`; };
+    names.forEach(p => {
       pages[p].he.forEach((row, i) => { labels.push(p.split(':')[1] + ':' + (i + 1)); he.push(row.map(([a, w]) => [move(a), w])); });
       pages[p].guggenheimer.forEach(x => groups.push({ ...x, he: x.he.map(move) }));
     });
