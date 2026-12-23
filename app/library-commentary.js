@@ -82,10 +82,12 @@ window.LibraryCommentary = (() => {
       }
       if (v == null) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">Klicke links bei einer Zeile auf die Versnummer.</p>'; return; }
       // Kommentare zu diesem Vers, nach Kommentator gruppiert
-      const groupsC = new Map();
+      const groupsC = new Map(), bible = new Set(reader.groups.filter(g => g.cats?.[0] === 'Tanakh' && /^(Torah|Prophets|Writings)$/.test(g.cats[1] || '')).map(g => g.title));
       for (const x of links) {
         if (x.type !== 'commentary' || !(x.v1 > 0 && (whole || (v >= x.v1 && v <= x.v2)))) continue;
         const book = splitOther(x.other);
+        // Verknüpfung in Gegenrichtung (der gelesene Text erklärt diesen Bibelvers, z. B. Schabbat 31a zu Lev 19,18): der Vers ist kein Kommentator
+        if (bible.has(book)) continue;
         const name = book.replace(/ on .*$/i, '');
         if (!groupsC.has(name)) groupsC.set(name, { name, book, refs: [], vOf: new Map() });
         const g0 = groupsC.get(name); if (!g0.vOf.has(x.other)) { g0.refs.push(x.other); g0.vOf.set(x.other, x.v1); }

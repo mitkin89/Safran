@@ -77,3 +77,9 @@ test('Startadresse öffnet Safran, die Vorstellungsseite liegt unter /ueber/ und
   assert.match(fs.readFileSync(red, 'utf8'), /^\/ \/safran\/ 302$/m);
   for (const d of ['ueber', 'ueber/en']) { const h = fs.readFileSync(path.join(site, d, 'index.html'), 'utf8'); for (const [, f] of h.matchAll(/(?:href|src)="(?!https?:|#|mailto:)([^"]+)"/g)) assert.ok(fs.existsSync(path.join(site, d, f)), d + ' ' + f); }
 });
+
+test('Schneller Start: kein CSP-<meta> (hielte das Vorausladen der Skripte an), dafür im Kopf von Cloudflare; Goldschmidt ist schon berichtigt', () => {
+  const html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8'), head = fs.readFileSync(path.join(ROOT, 'site/_headers'), 'utf8');
+  assert.ok(!/http-equiv="Content-Security-Policy"/.test(html)); assert.match(head, /\n\/safran\/\n  Content-Security-Policy: default-src 'self';.*object-src 'none'/); assert.ok(!/\/safran\/(\*|j\/\*)\n  Content-Security/.test(head));
+  const GK = require('../goldschmidt-korrektur.js'), E = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(GK.applies); assert.ok(E.length > 30 && E.every(e => e.corrected === require('../goldschmidt-korrekturen.json').stand));
+});

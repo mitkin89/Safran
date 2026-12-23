@@ -1318,7 +1318,7 @@
     if (!panelOpen || (document.documentElement.dataset.tab || 'read') !== 'read') return;
     if (e.target.closest('aside:not(#dictPanel):not(#cmtPanel):not(#linkPanel), nav, #togglePanel, #suggest, #ctxMenu, #tip, #dheadPop, #dictSelP, dialog')) return;
     // Knöpfe, Links, Auswahlfelder: erst beim Klick schließen – sonst verschiebt sich das Layout schon beim Drücken und der Klick geht ins Leere
-    if (e.type !== 'click' && e.target.closest('button, a, select, label, input, [role=button], .chip, [data-ref]')) return;
+    if (e.type !== 'click' && e.target.closest('button, a, select, label, input, summary, [role=button], .chip, [data-ref]')) return;
     panelOpen = false; applyPanel();
   };
   ['pointerdown', 'mousedown', 'click'].forEach(ev => document.addEventListener(ev, closeListOutside, true));

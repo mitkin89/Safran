@@ -63,6 +63,23 @@ const deNames = title => { const l = DE_BOOKS[title]; return l ? l.filter(x => x
 const nkBook = x => { let f = fold(x); const m = f.match(/^([123])\s*(?=[a-z])|^(i{1,3})\s+/); if (m) f = ({ '1': 'i', '2': 'ii', '3': 'iii' }[m[1]] || m[2]) + ' ' + f.slice(m[0].length); return f; };
 const BOOK_BY_NAME = new Map(); for (const [t, l] of Object.entries(DE_BOOKS)) { BOOK_BY_NAME.set(nkBook(t), t); for (const a of l) if (!BOOK_BY_NAME.has(nkBook(a))) BOOK_BY_NAME.set(nkBook(a), t); }
 const canonBook = x => BOOK_BY_NAME.get(nkBook(String(x).replace(/[_]+/g, ' '))) || '';
+// Hebräische Buchnamen in deutscher oder englischer Umschrift („Bereschit 22“, „Tehillim 23“, „Schmuel I 3“, „Pirke Awot 1“) -> Sefaria-Titel.
+// Verglichen wird nach dem Klang, damit Bereschit, Bereshit und Berejschit dasselbe sind
+const sound = x => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’.-]/g, '').replace(/sch/g, '$').replace(/sh/g, '$').replace(/tz/g, 'z').replace(/[ck]h?|q/g, 'k').replace(/ph/g, 'p').replace(/h/g, '').replace(/[vw]/g, 'b').replace(/ei|ej|ey/g, 'e').replace(/j/g, 'y').replace(/(.)\1+/g, '$1').replace(/\s+/g, ' ').trim();
+const HEB_NAMES = new Map(Object.entries({
+  'Genesis': 'Bereschit, Breschit', 'Exodus': 'Schemot, Schmot', 'Leviticus': 'Wajikra, Vayikra', 'Numbers': 'Bamidbar, Bemidbar', 'Deuteronomy': 'Dewarim, Dvarim',
+  'Joshua': 'Jehoschua, Yehoshua', 'Judges': 'Schoftim, Schofetim', 'Samuel': 'Schmuel, Schemuel', 'Kings': 'Melachim, Melakhim', 'Isaiah': 'Jeschajahu, Jeschaja, Yeshayahu, Yeshaya',
+  'Jeremiah': 'Jirmejahu, Jirmijahu, Jirmeja, Yirmiyahu, Yirmeyahu, Yirmiya', 'Ezekiel': 'Jecheskel, Yechezkel, Jechezkel', 'Hosea': 'Hoschea', 'Joel': 'Joel, Yoel', 'Obadiah': 'Owadja, Ovadia, Ovadya', 'Jonah': 'Jona, Yona',
+  'Micah': 'Micha, Mikha', 'Nahum': 'Nachum', 'Habakkuk': 'Chawakuk, Chabakuk', 'Zephaniah': 'Zefanja, Tzefania, Zefania', 'Haggai': 'Chaggai, Chagai', 'Zechariah': 'Secharja, Zecharja, Zekharia', 'Malachi': 'Malachi, Maleachi',
+  'Psalms': 'Tehillim, Tehilim, Thillim', 'Proverbs': 'Mischle, Mischlej, Mishlei', 'Job': 'Ijow, Ijob, Iyov, Iow', 'Song of Songs': 'Schir haSchirim, Schir ha Schirim, Schir', 'Lamentations': 'Echa, Ejcha, Eikhah, Eicha',
+  'Ecclesiastes': 'Kohelet, Kohelet, Qohelet', 'Daniel': 'Danijel', 'Ezra': 'Esra', 'Nehemiah': 'Nechemja, Nechemia', 'Chronicles': 'Diwre haJamim, Diwre ha Jamim, Divrei Hayamim',
+  'Pirkei Avot': 'Awot, Avot, Abot, Aboth, Pirke Awot, Pirkei Avot, Pirkej Awot, Pirke Abot, Sprüche der Väter'
+}).flatMap(([t, l]) => l.split(',').map(x => [sound(x), t])));
+function hebName(x) {
+  const m = String(x).trim().match(/^(?:([12]|i{1,2})\.?\s+)?(.*?)(?:\s+(i{1,2}))?$/i), t = m && HEB_NAMES.get(sound(m[2])); if (!t) return '';
+  const n = { 1: 'I', 2: 'II', i: 'I', ii: 'II' }[(m[1] || m[3] || '').toLowerCase()], two = /^(Samuel|Kings|Chronicles)$/.test(t);
+  return two ? (n || 'I') + ' ' + t : n ? '' : t;
+}
 function parseMulti(q, bestGroup, defaultBook) {
   // Aufteilen: „;“ trennt immer. „,“ trennt, wenn danach ein Buchname („gen“, „1 Kings 2:1“) oder Kapitel:Vers („2:5“) folgt;
   // eine bloße Zahl gehört zur Versliste („gen 1:1-5, 9“), außer die Stelle davor hat noch kein „:“ („Psalms 23, 24“ = zwei Kapitel)
@@ -162,10 +179,11 @@ function normalizeInputRef(q, lookups = {}) {
       let book = bm[1].trim(), rest = bm[2];
       const pm = book.match(/^([bmtyj])\.?\s*(\p{Lu}[\p{L}. ]*)$/u), pt = pm && tract(pm[2].replace(/\.$/, '').trim());
       if (pt) book = TRACT_PRE[pm[1].toLowerCase()] + pt.title;
-      else { const t = lookups.titleOf && lookups.titleOf(book); if (t) book = t; else if (/^\d+[ab]\b/.test(rest)) { const t2 = tract(book.replace(/\.$/, '')); if (t2 && t2.bavli) book = t2.title; } }
+      else { const t = lookups.titleOf && lookups.titleOf(book) || hebName(book); if (t) book = t; else if (/^\d+[ab]\b/.test(rest)) { const t2 = tract(book.replace(/\.$/, '')); if (t2 && t2.bavli) book = t2.title; } }
       if (/^(?:m\.?\s*|Mishnah\s+)?(?:avot|abot|aboth)$/i.test(book.trim())) book = 'Pirkei Avot'; // „Avot 1:1“, „mAvot 1,1“: die Mischna (Pirke Avot), nicht Avot deRabbi Natan
       c = book + ' ' + rest;
     }
+    else if (/\p{L}/u.test(c)) { const t = hebName(c); if (t && !/^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Judges)$/.test(t)) c = t; } // ohne Zahl; Bereschit, Schoftim … bleiben Wochenabschnitte
     if (!c.includes(':')) {
       let done = false;
       c = c.replace(/(\d+[ab]?),(?=\d)/, (all, n) => { done = true; return n + ':'; });
@@ -188,6 +206,6 @@ function toseftaZuck(ref, Z) {
   for (let k = h - 1; !r && k > 0; k--) { r = mm[c + ':' + k] || (ok(k) ? c + ':' + k : ''); approx = !!r; }
   return r ? { ref: tt + ' ' + r, approx } : null;
 }
-const api = { toseftaZuck, parseTail, normalizeInputRef, sefariaLinkRef, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
+const api = { toseftaZuck, parseTail, normalizeInputRef, sefariaLinkRef, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook, hebName };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Refs = api;
 })();

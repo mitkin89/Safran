@@ -7,7 +7,7 @@
 .webBtns { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
 .webBtns button { font: inherit; padding: 7px 16px; border-radius: 8px; border: 1px solid #8888; background: ButtonFace; color: ButtonText; cursor: pointer; }
 /* Diese Fassung bringt ihre Texte mit: keine Anleitung zum Herunterladen, keine Einträge, die nur am Rechner gehen */
-.web #startGuide, .web .startGuide, .web #chooseDir, .web #reveal, .web #ownExport, .web #updNow, .web label:has(> #updAuto) { display: none !important; }
+.web #startGuide, .web .startGuide, .web #chooseDir, .web #reveal, .web #ownExport, .web #updNow, .web #linkCard, .web #auInfo, .web label:has(> #updAuto) { display: none !important; }
 #mapCv { touch-action: none; }
 /* Ladebalken (Farben wie die Oberfläche) */
 #webLaden { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #fbfaf7; color: #222; font: 16px/1.5 -apple-system, "Segoe UI", Inter, sans-serif; transition: opacity .4s; }

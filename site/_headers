@@ -13,3 +13,10 @@
   Cache-Control: public, max-age=604800
 /safran/portraits/*
   Cache-Control: public, max-age=604800
+# Sicherheitsangabe der Seite selbst (nicht der Skripte: der Kern im Worker übersetzt seine Module selbst)
+/safran/
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https:; object-src 'none'; form-action 'none'
+/safran/library
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https:; object-src 'none'; form-action 'none'
+/safran/library.html
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' https: blob:; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https:; object-src 'none'; form-action 'none'
