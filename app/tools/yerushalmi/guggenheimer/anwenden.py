@@ -2,15 +2,17 @@
 """korrekturen/<Traktat>*.txt → fertig/<Traktat>.txt („Kap:Hal:Abschn TAB n[,n]:Text | …“, „-“ ohne Gegenstück).   anwenden.py <Traktat> [-v]
 „## 1:3“ beginnt eine gelesene Halacha; „3 14 which; 22 he wants; - indeed“ = Abschnitt 3, das Wort „which“ gehört zu hebräischem Wort 14 usw.
 Die Wortfolgen stehen in englischer Reihenfolge und werden nacheinander gesucht (Satzzeichen zählen nicht); „<“ davor: Suche wieder ab Anfang. „9/22“: Wort 22 in Abschnitt 9.
+`--nur <Datei>` prüft nur diese Datei und schreibt nichts.
 Halachot ohne „##“ gelten als nicht gelesen. Der Vorschlag muss der sein, der beim Lesen vorlag (deshalb steht das fertige Ergebnis im Repo)."""
 import glob, json, re, sys, unicodedata
 T = sys.argv[1]; V = json.load(open(f'vorschlag/{T}.json')); norm = lambda w: unicodedata.normalize('NFC', re.sub(r'[.,;:?!–—"“”‘’\'()\[\]]', '', w).lower() or w); bad = 0; S = {}; c = 0
-for f in sorted(glob.glob(f'korrekturen/{T}.txt') + glob.glob(f'korrekturen/{T}/*.txt')):
+nur = sys.argv[sys.argv.index('--nur') + 1] if '--nur' in sys.argv else None  # nur diese Datei prüfen, nichts schreiben
+for f in [nur] if nur else sorted(glob.glob(f'korrekturen/{T}.txt') + glob.glob(f'korrekturen/{T}/*.txt')):
     cur = None
     for ln, l in enumerate(open(f), 1):
         l = l.strip()
         if not l or l[0] == '%': continue
-        if l.startswith('##'): cur = l[2:].strip(); S[cur] = {k: s for k, s in V.items() if k.rsplit(':', 1)[0] == cur}; assert S[cur], cur; continue
+        if l.startswith('##'): cur = l[2:].strip(); assert cur not in S, ('doppelt', cur); S[cur] = {k: s for k, s in V.items() if k.rsplit(':', 1)[0] == cur}; assert S[cur], cur; continue
         m = re.match(r'(\d+) (.*)', l); s = S[cur].get(f'{cur}:{m[1]}')
         if not s: print(f, ln, 'Abschnitt fehlt'); bad += 1; continue
         pos = 0; low = [norm(w) for w in s['en']]
@@ -44,5 +46,6 @@ for p in sorted(S, key=lambda p: tuple(map(int, p.split(':')))):
         if h: ohne.append(k + ' ' + ' '.join(h))
         out.append(k + '\t' + ' | '.join(f"{q}:{' '.join(w)}" for q, w in g))
 if '-v' in sys.argv: print('Hebräisch ohne Englisch:', *ohne, sep='\n')
+if nur: print(f'{len(S)} Halachot, {n} Wörter, {c} von Hand gesetzt, {leer} offen'); sys.exit()
 import os; os.makedirs('fertig', exist_ok=True); open(f'fertig/{T}.txt', 'w').write('\n'.join(out) + '\n')
 print(f'{len(S)} Halachot, {n} Wörter, {c} von Hand gesetzt, {leer} offen')

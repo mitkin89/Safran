@@ -291,7 +291,7 @@ Die Wortkarten der Wiener Tosefta in allen sechs Ordnungen (`tosefta-morph/`) ze
 
 ### Jeruschalmi – Guggenheimer Wort für Wort (Seraim)
 
-Unter dem hebräischen Text steht die englische Übersetzung von Heinrich W. Guggenheimer (*The Jerusalem Talmud*, De Gruyter 1999–2015, über [Sefaria](https://www.sefaria.org/texts/Talmud/Yerushalmi), dort als CC BY geführt), Wort für Wort dem Text seiner Ausgabe zugeordnet (`yerushalmi-guggenheimer/`, `tools/yerushalmi/guggenheimer/`). Die Zuordnung ist maschinell und als Vorschlag gekennzeichnet; von Hand gelesen sind Berachot 1:3, 1:4 und 2:2. An diesen 1.023 Wörtern gemessen, war im Vorschlag etwa jedes sechste Wort falsch oder gar nicht zugeordnet.
+Unter dem hebräischen Text steht die englische Übersetzung von Heinrich W. Guggenheimer (*The Jerusalem Talmud*, De Gruyter 1999–2015, über [Sefaria](https://www.sefaria.org/texts/Talmud/Yerushalmi), dort als CC BY geführt), Wort für Wort dem Text seiner Ausgabe zugeordnet (`yerushalmi-guggenheimer/`, `tools/yerushalmi/guggenheimer/`). Berachot ist ganz gelesen (KI-Agenten, Abschnitt für Abschnitt, mit Stichproben nachgelesen). In den übrigen zehn Traktaten ist die Zuordnung maschinell und als Vorschlag gekennzeichnet; gemessen an Berachot (68.066 Wörter) ist im Vorschlag etwa jedes achte Wort falsch oder gar nicht zugeordnet.
 
 ### Jeruschalmi – Seraim, Moed, Naschim, Nesikin und Nidda
 

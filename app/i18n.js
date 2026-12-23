@@ -31,7 +31,7 @@
     "Deutsch: Seite Wort für Wort gelesen.": "German: page read word by word.",
     "Englisch: Kapitel Wort für Wort gelesen.": "English: chapter read word by word.",
     "Englisch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.": "English: partly checked; dotted = automatic suggestion, ? = open.",
-    "Englisch: maschinelle Wortzuordnung, noch nicht gelesen; in einer Probe war etwa jedes sechste Wort falsch oder gar nicht zugeordnet.": "English: automatic word alignment, not yet read; in a sample, about one word in six was linked wrongly or not at all.",
+    "Englisch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jedes achte Wort ist falsch oder gar nicht zugeordnet.": "English: automatic word alignment, not yet read; about one word in eight is linked wrongly or not at all.",
     "Diese Textfassung weicht von der Guggenheimer-Ausgabe ab; keine Wortzuordnung.": "This text version differs from Guggenheimer’s edition; no word alignment.",
     "Die Übersetzung steht Wort für Wort unter dem Text der Guggenheimer-Ausgabe.": "The translation is shown word by word under the text of Guggenheimer’s edition.",
     "Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.": "This text version differs from the William Davidson edition; no word alignment.",

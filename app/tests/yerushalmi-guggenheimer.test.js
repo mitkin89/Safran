@@ -19,4 +19,5 @@ test('Kapitel als eine Seite: Zeilen „Halacha:Abschnitt“, jede Wortgruppe ge
   const r = one.labels.indexOf('4:1'), w = one.he[r].findIndex(([, x]) => x.normalize('NFD').replace(/[^א-ת]/g, '') === 'הליסטין');
   assert.match(rows[r].filter(g => g.words.includes(w)).map(g => g.de).join(' '), /robbers/); assert(rows[r].every(g => g.status === 'reviewed'));
 });
+test('Berakhot ist ganz gelesen', () => { const raw = load('Berakhot'); assert.deepStrictEqual(raw.read.length, Object.keys(raw.pages).length); });
 test('nur Traktate des Jeruschalmi mit Daten', () => { assert.strictEqual(V.jerusalem('Jerusalem Talmud Maaser Sheni'), 'Maaser Sheni'); assert.strictEqual(V.jerusalem('Jerusalem Talmud Shabbat'), null); assert.strictEqual(V.jerusalem('Berakhot'), null); });
