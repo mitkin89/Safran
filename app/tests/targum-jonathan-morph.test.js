@@ -18,4 +18,4 @@ for (const f of books) test(f, () => {
   total += n;
   assert(fs.readFileSync(path.join(root, 'library-word-popup.js'), 'utf8').includes(`'${title}'`), title + ' in TJ_BOOKS');
 });
-test('die Zwölf Propheten vollständig', () => { assert.strictEqual(books.length, 12); assert.strictEqual(total, 17729); });
+test('Josua, Richter und die Zwölf Propheten vollständig', () => { assert.strictEqual(books.length, 14); assert.strictEqual(total, 38716); });

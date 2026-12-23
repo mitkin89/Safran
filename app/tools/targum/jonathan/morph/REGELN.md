@@ -47,3 +47,22 @@ Je Vers eine Kopfzeile `# 1:1`, dann je Wort eine Zeile `Nummer Teil+Teil…`, j
 - Ist der Text verschrieben, folgt auch das Lexem dem gemeinten Wort; die Anmerkung nennt beides.
 - Vor einem neuen Lexem auch ähnliche Schreibungen suchen (נימוס steht als נמוס, מארה als מאירה im Lexikon).
 - Zweite Lesung als Probe, ohne Kenntnis der ersten (`BLIND=1 python3 zeigen.py …`): Hosea 7, Amos 2, Micha 6, Sacharja 9, Maleachi 2, zusammen 1.369 Wörter; Lexem 99,1 %, Form 98,6 %, alles zusammen 97,8 % gleich. Die 30 Abweichungen sind einzeln entschieden.
+
+## Auftrag für Leser ab Josua
+1. REGELN.md ganz lesen, dann als Muster etwa 150 Zeilen aus `lesung/Haggai.1-2.txt`.
+2. Je Kapitel `python3 zeigen.py <Buch> <Kapitel>` in den eigenen Ordner unter /tmp/tj2/ ausgeben und lesen. „gelesen:“ = dieselbe Form in den Zwölf Propheten, bei mehreren mit Häufigkeit; „ähnlich gelesen:“ = gleiche Konsonanten, andere Vokale. Beides nur Vorschlag, der Vers entscheidet.
+3. Eine Datei je zugeteiltem Abschnitt: `lesung/<Buch>.<von>-<bis>.txt`; kapitelweise schreiben, damit bei Abbruch nichts verloren geht.
+4. Vor einem neuen Lexem `lex.py` (auch andere Schreibung, Wurzel, `en:`) und `python3 abgleich.py neu | grep …`: schon angesetzte neue Lexeme genau gleich übernehmen (Lexem/Wurzel/Bedeutung).
+5. Eigennamen: steht der Name im Lexikon, die Nummer nehmen und bei Bedarf `% DE Nummer=Name`; sonst `=Name//Deutsche Form` mit `nmpr`. Mehrteilige Ortsnamen (בית חורון, קרית יערים): jedes Wort mit demselben Namenslexem `=בית_חורון//Bet_Choron`; steht der Name im Lexikon (קרית ארבע 52f), die Nummer. Übersetzt der Targum den Namen (מישר, רמתא als „Ebene, Höhe“), dann das gewöhnliche Wort. Stammesbezeichnung ראובן, גד usw. `nmpr`; „Kanaaniter, Chittiter“ mit Artikel-Endung `subs`.
+6. Zahlen: `numr.<Genus>.<Status>`; das Genus ist das des Gezählten (עַסְרָא גֻּבְרִין = m). „erster, zweiter“ `adjv`. עסר nach Einer („elf bis neunzehn“) ebenfalls `numr`. מאה und אלף als Zahl immer `numr` mit eigenem Genus: מאה `f`, אלף `m`.
+7. Prüfen mit `pruefen.py`: 0 Fehler, 0 fehlend, keine fehlende Bedeutung. Danach die eigene Datei einmal auf Genus, Status und Stamm durchsehen.
+8. Nur die eigene Datei und den eigenen Ordner beschreiben; kein git; keine Skripte, die Bestimmungen erzeugen (nur Nummerierung und Zeichenfolge dürfen automatisch sein); keine weiteren Agenten.
+9. Bericht: höchstens 10 Zeilen, nur Zweifel, vermutete Druckfehler, uneindeutige Regeln.
+
+## Festlegungen aus Josua und Richter
+- כל vor ד („alles, was“) `c`. מכא „von hier“ ungetrennt 498. אפך „fliehen“ 293, הפך „umkehren, zerstören“ 3c4.
+- Chiwwiter `=חואי//Chiwwiter`; Ajalon 5c0, Elon `=אילון//Elon`; Tabor b09; Pinchas 8ef; Issachar 62e; Binjamin 6c6; Rama `=רמתא//Rama`; Baschan `=מתנן//Baschan`.
+- זמן „Mal“ feminin, „Zeit, Frist“ maskulin. רתיך immer feminin.
+- Völkernamen mit Endung ‑אה/‑אי `subs`, ohne Endung `nmpr`.
+- Grenzbeschreibungen: נָפֵק, סָלֵק, נָחִית Partizip; נְפַק, סְלֵיק, נְחַת Perfekt, je nach Vokalen.
+- Zweite Lesung als Probe ohne Kenntnis der ersten: Josua 2 und 7, Richter 5 (Deboralied) und 14, zusammen 2.162 Wörter; Lexem 99,1 %, Form 97,5 %, alles zusammen 97,1 % gleich. Die meisten der 63 Abweichungen sind Ansatzfragen (Itpeel oder Itpaal, Genus); sechs Stellen wurden berichtigt oder mit einer Anmerkung versehen.
