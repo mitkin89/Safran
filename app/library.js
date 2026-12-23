@@ -925,7 +925,7 @@
     markMismatch();
     displayUI.taamLayout();
     const layoutReady=ilRefresh();
-    decorateBavliReader();
+    decorateBavliReader(); wordPopupUI.decorateTargumJonathan();
     linksUI.loadLinks(s).then(apSoon, apSoon); // „Alles zu dieser Stelle“ folgt in den neuen Abschnitt
     if (window.__refind) setTimeout(window.__refind, 0);
     { const ck = view.group.key + '|' + s.k; if (ck !== lastCmtKey) { cmtRow = null; lastCmtKey = ck; } }

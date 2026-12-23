@@ -225,6 +225,51 @@ window.LibraryWordPopup = (() => {
       const card = ev.target.closest('.wtcard, .wttable'); if (card) { closeWpop(); openTForms(card.dataset.tl, { form: w.textContent }, card.classList.contains('wttable') ? 'forms' : 'card'); }
     };
   }
+  // Targum Jonathan: Wörter bestimmter Bücher nach targum-jonathan-morph/<Buch>.js anklickbar machen (Teile einzeln, Karte fürs ganze Wort)
+  const TJ_BOOKS = new Set(['Jonah']), tjP = new Map();
+  const loadTj = title => { if (!tjP.has(title)) tjP.set(title, lazyScript('targum-jonathan-morph/' + title.replace(/ /g, '_') + '.js', () => window.TARGUM_JONATHAN_MORPH?.[title]).catch(() => { tjP.delete(title); return null; })); return tjP.get(title); };
+  async function decorateTargumJonathan() {
+    const view = reader.view, title = view?.group?.title, path = view?.sections?.[view.idx]?.path; if (!TJ_BOOKS.has(title) || !Number.isInteger(path?.[0])) return;
+    const cells = $$('#rOut .cell[data-rel]').filter(c => c.dataset.rel.includes('/Targum Jonathan (Mikraot Gedolot')); if (!cells.length) return;
+    const D = await loadTj(title); if (!D) return;
+    for (const cell of cells) {
+      const verse = verseOf(cell.closest('.row')?.dataset.l || ''), words = D.V[path[0]]?.[verse - 1]?.split(' '), text = cell.querySelector('.txt');
+      if (!words || !text || !cell.isConnected || text.querySelector('.wt')) continue;
+      const nodes = [], walker = document.createTreeWalker(text, NodeFilter.SHOW_TEXT);
+      for (let nd; (nd = walker.nextNode()); ) { if (nd.parentElement.closest('.note, sup')) continue; for (const m of nd.data.matchAll(/\S+/g)) if (/[א-ת]/.test(m[0])) nodes.push({ nd, start: m.index, word: m[0].replace(/[:.,׃;]+$/, '') }); }
+      const parts = words.map(w => w.split('+').map(p => p.split('/').map(Number)));
+      if (nodes.length !== parts.length || nodes.some((n, i) => n.word.length !== parts[i].reduce((a, p) => a + p[0], 0))) continue; // andere Textfassung
+      for (let i = nodes.length - 1; i >= 0; i--) {
+        const { nd, start, word } = nodes[i], rest = start ? nd.splitText(start) : nd; if (word.length < rest.data.length) rest.splitText(word.length);
+        const box = document.createElement('span'); box.className = 'tjw'; box.dataset.at = `${path[0] + 1}:${verse}.${i + 1}`; rest.replaceWith(box); let at = 0;
+        parts[i].forEach(([len, lex, tag]) => { const s = document.createElement('span'); s.className = 'wt'; s.dataset.l = D.L[lex][3]; s.dataset.m = D.T[tag]; s.dataset.tj = lex; s.textContent = word.slice(at, at += len); box.append(s); });
+      }
+    }
+  }
+  const TJ_SP = { ...T_SP, numr: 'Zahlwort', nega: 'Verneinung', rela: 'Relativpartikel', inrg: 'Fragewort', prps: 'Personalpronomen', prde: 'Demonstrativpronomen', prin: 'Fragepronomen' };
+  const TJ_VS = { G: 'Peal', D: 'Pael', C: 'Aphel', Gt: 'Itpeel', Dt: 'Itpaal', Ct: 'Ittaphal', Sh: 'Schaphel', Sht: 'Ischtaphal', PO: 'Polel', POT: 'Itpolel', Q: 'Vierradikalig', Qt: 'Vierradikalig reflexiv' };
+  const TJ_VT = { perf: 'Perfekt', impf: 'Imperfekt', impv: 'Imperativ', inf: 'Infinitiv', ptca: 'Partizip', ptcp: 'Partizip passiv' }, TJ_ST = { a: 'Absolutus', c: 'Constructus', e: 'Emphaticus', s: 'mit Suffix' };
+  const TJ_G = { m: 'maskulin', f: 'feminin' }, TJ_N = { s: 'Singular', p: 'Plural' };
+  function tjDescribe(tag) {
+    const t = s => I18N.t(s), [main, suffix] = tag.split('~'), x = main.split('.'), pgn = s => { const m = /^([123])?([mfc])?([sp])$/.exec(s || ''); return m ? [m[1] && t(m[1] + '. Person'), t(TJ_G[m[2]] || ''), t(TJ_N[m[3]])].filter(Boolean) : []; };
+    const out = [t(TJ_SP[x[0]] || x[0])];
+    if (x[0] === 'verb') out.push(t(TJ_VS[x[1]] || x[1]), t(TJ_VT[x[2]] || x[2]), ...pgn(x[3]), ...(x[4] ? [t(TJ_ST[x[4]])] : []));
+    else if (x[0] === 'numr') out.push(t(TJ_G[x[1]]), t(TJ_ST[x[2]])); else out.push(...pgn(x[1]), ...(x[2] ? [t(TJ_ST[x[2]])] : []));
+    return { main: out, suffix: suffix ? pgn(suffix) : null };
+  }
+  function showTargumJonathanWord(w) {
+    const box = w.closest('.tjw'), D = window.TARGUM_JONATHAN_MORPH[reader.view.group.title], note = D.N[box.dataset.at]; box.querySelectorAll('.wt').forEach(x => x.classList.add('sel'));
+    const parts = [...box.querySelectorAll('.wt')].map(p => ({ text: p.textContent, l: D.L[+p.dataset.tj], d: tjDescribe(p.dataset.m), on: p === w }));
+    const best = parts.find(p => p.on && p.l[0].length > 1) || parts.reduce((a, p) => p.l[0].length > a.l[0].length ? p : a), gloss = l => I18N.lang !== 'de' && window.TARGUM_LEX?.[l[3]]?.[2] || l[2];
+    wpop = document.createElement('div'); wpop.id = 'wpop';
+    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${best.l[3] ? `<button class="wforms wtcard" data-tl="${esc(best.l[3])}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(best.l[3])}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>` : ''}`;
+    (w.closest('dialog[open]') || document.body).appendChild(wpop);
+    const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
+    wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
+    let y = r.bottom + 6; if (y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 6); wpop.style.top = y + 'px';
+    wpop.onclick = ev => { if (ev.target.closest('.wx')) closeWpop(); const b = ev.target.closest('.wdict'); if (b) openDict(b.dataset.q);
+      const card = ev.target.closest('.wtcard, .wttable'); if (card) { closeWpop(); openTForms(card.dataset.tl, { form: best.text }, card.classList.contains('wttable') ? 'forms' : 'card'); } };
+  }
   // Qumran (ETCBC DSS): data-l = Lemma, data-m = Wortart.Stamm.Zeit.Person.Genus.Numerus.Status ('-' = ohne Angabe)
   const Q_SP = { subs: 'Substantiv', verb: 'Verb', ptcl: 'Partikel', adjv: 'Adjektiv', numr: 'Zahlwort', pron: 'Pronomen', prep: 'Präposition', conj: 'Konjunktion', art: 'Artikel', advb: 'Adverb', nmpr: 'Eigenname', prps: 'Personalpronomen', prde: 'Demonstrativpronomen', prin: 'Fragepronomen', nega: 'Verneinung', inrg: 'Fragepartikel', intj: 'Interjektion' };
   const Q_VS = { qal: 'Qal', hif: 'Hifil', nif: 'Nifal', hit: 'Hitpael', hof: 'Hofal', etpe: 'Etpeel (aram.)', hifil: 'Hifil', piel: 'Piel', nifal: 'Nifal', hitpael: 'Hitpael', hofal: 'Hofal', pual: 'Pual', polel: 'Polel', poel: 'Poel', poal: 'Poal', pilpel: 'Pilpel', hitpoel: 'Hitpoel', hitopel: 'Hitpolel', peal: 'Peal (aram.)', pael: 'Pael (aram.)', aphel: 'Afel (aram.)', haphel: 'Hafel (aram.)', shaphel: 'Schafel (aram.)', ithpeel: 'Itpeel (aram.)', ithpaal: 'Itpaal (aram.)', peil: 'Peil (aram.)', passive: 'Passiv' };
@@ -551,6 +596,7 @@ window.LibraryWordPopup = (() => {
     const same = w.classList.contains('sel');
     closeWpop();
     if (same) return;
+    if (w.dataset.tj) { showTargumJonathanWord(w); return; }
     if (w.classList.contains('wt')) { showTargumWord(w); return; }
     if (w.classList.contains('wq')) { return showQumranWord(w); }
     if (window.SamaritanMorph && window.SamaritanMorph.own(w.dataset.l)) { return showSamaritanWord(w); }
@@ -665,7 +711,7 @@ window.LibraryWordPopup = (() => {
     if(shown){e.preventDefault();e.stopImmediatePropagation();}
   },true);
 
-    return { syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
+    return { decorateTargumJonathan, syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
   }
   return { create };
 })();
