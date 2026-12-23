@@ -19,7 +19,7 @@ function otherPerson(morph, gloss) {
   for (const [re, p, n] of PERSON) if (re.test(gloss)) return /[123]/.test(M[3]) && M[3] !== p || /[sp]/.test(M[5]) && M[5] !== n;
   return false;
 }
-const base = {}, forms = {}, rows = new Map(), used = new Set(), stat = {Grundform:0, Person:0, Form:0, gleich:0};
+const base = {...T}, forms = {}, rows = new Map(), used = new Set(), stat = {Grundform:0, Person:0, Form:0, gleich:0};
 const win = {}; win.window = win;
 for (const f of fs.readdirSync(path.join(ROOT, 'gemara')).filter(f => f.endsWith('.js')).sort()) vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'gemara', f), 'utf8'), {window:win});
 for (const g of Object.values(win.GEMARA_CARDS)) for (const [addr, list] of Object.entries(g.units)) list.forEach((r, i) => {
