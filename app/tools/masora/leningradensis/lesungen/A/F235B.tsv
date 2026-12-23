@@ -1,0 +1,42 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	deutsch	belege	sicherheit	bemerkung
+mp	1	40:12	7	תִּכֵּן	ג	שלשה	3mal	Jes 40,12; Jes 40,13; Hi 28,25	sicher	
+mp	1	40:12	9	בַּשָּׁלִשׁ	ל וחס	לית וחסר	kommt sonst nicht vor, und defektiv	Jes 40,12	sicher	
+mp	1	40:13	2	תִכֵּן	ג	שלשה	3mal	Jes 40,12; Jes 40,13; Hi 28,25	sicher	steht am linken Rand
+mp	1	40:13	8	יוֹדִיעֶנּוּ	ב	שנים	2mal	Jes 40,13; Jes 40,14	sicher	
+mp	1	40:14	4	וַיְבִינֵהוּ	ל	לית	kommt sonst nicht vor	Jes 40,14	sicher	
+mp	1	40:14	5	וַיְלַמְּדֵהוּ	ב	שנים	2mal	Jes 40,14 (2mal)	sicher	
+mp	1	40:16	1	וּלְבָנוֹן	ב	שנים	2mal	Jes 40,16; Sach 10,10	sicher	
+mp	1	40:16	3	דֵּי	ו	ששה	6mal	Lev 5,7; Lev 12,8; Lev 25,28; Dtn 15,8; Jes 40,16 (2mal)	sicher	
+mp	1	40:16	8	עוֹלָה	ב מל בסיפ	שנים מלאים בסיפרא	2mal plene im Buch (Jesaja)		unsicher	Lesung klar; kein Kringel in der Zeile zu sehen, Zuordnung zu עולה erschlossen; zweite Stelle vermutlich 61,8 בעולה (nicht im Bild)
+mp	1	40:18	1,2	וְאֶל מִי	ד	ארבעה	4mal	1 Sam 6,20; Jes 40,18; Jes 40,25; Hi 5,1	sicher	Kringel vor מי am Zeilenanfang (ואל steht am Ende der Vorzeile); dazu Masora magna oben
+mp	1	40:18	3	תְּדַמְּיוּן	ל	לית	kommt sonst nicht vor	Jes 40,18	sicher	am linken Rand
+mp	1	40:19	4	וְצֹרֵף	ד חס	ארבעה חסר	4mal, defektiv		sicher	Zählung umfaßt offenbar Formen von צרף defektiv; nicht einzeln geprüft
+mp	1	40:21	7	מֵרֹאשׁ	יד	ארבעה עשר	14mal		sicher	Zählung im Text: 14
+mp	1	40:23	2	רוֹזְנִים	ג מל	שלשה מלא	3mal, plene		unsicher	Lesung klar, am linken Rand neben der letzten Zeile; diese Form ohne Vorsilbe nur hier, Zählung umfaßt wohl andere Formen
+mp	2	40:24	9	שֹׁרֵשׁ	ל בט	לית בטעם	so (mit diesem Akzent/dieser Betonung) nur hier		unsicher	Lesung klar; Auflösung von בט unsicher
+mp	2	40:24	15	וַיִּבָשׁוּ	ה חס	חמשה חסר	5mal, defektiv		sicher	Zahl mit suche.py nicht unmittelbar prüfbar (gemeint wohl Formen von יבש ohne zweites Jod)
+mp	2	40:25	3	תְדַמְּיוּנִי	ב	שנים	2mal	Jes 40,25; Jes 46,5	sicher	
+mp	2	40:26	10	צְבָאָם	ז	שבעה	7mal	Gen 2,1; Jes 34,2; Jes 34,4; Jes 40,26; Jes 45,12; Ps 33,6; Neh 9,6	sicher	
+mp	2	40:27	4	וּתְדַבֵּר	ג	שלשה	3mal	1 Sam 25,24; Jes 40,27; Ez 24,27	sicher	dazu Masora magna unten
+mp	2	40:27	10	מִשְׁפָּטִי	יו	ששה עשר	16mal		sicher	dazu Masora magna unten
+mp	2	40:29	6	עָצְמָה	ב	שנים	2mal	Jes 40,29; Nah 3,9	sicher	
+mp	2	40:31	1	וְקוֹיֵ	ל וחד וקוי יהוה המה	לית וחד וקוי יהוה המה	nur hier (so geschrieben), und einmal וקוי יהוה המה	Jes 40,31; Ps 37,9	sicher	
+mp	3	41:1	11	לַמִּשְׁפָּט	הו	חמשה עשר	15mal		sicher	Schreibung הו für 15; Zählung im Text: 15
+mp	3	41:3	2	יַעֲבוֹר	ז מל	שבעה מלא	7mal, plene	Jes 31,9; Jes 40,27; Jes 41,3; Ps 148,6; Hi 14,5; Est 1,19; Est 9,27	sicher	
+mp	3	41:4	6	מֵרֹאשׁ	יד	ארבעה עשר	14mal		sicher	Zählung im Text: 14; vgl. 40,21
+mp	3	41:5	3	וְיִירָאוּ	ו	ששה	6mal		sicher	dazu Masora magna oben
+mp	3	41:6	4	יַעְזֹרוּ	ב	שנים	2mal	Jes 30,7; Jes 41,6	sicher	
+mp	3	41:6	7	חֲזָק	ל	לית	kommt sonst nicht vor	Jes 41,6	sicher	
+mp	3	41:7	1	וַיְחַזֵּק	ח	שמונה	8mal	Ex 9,12; Ex 10,20; Ex 10,27; Ex 11,10; Ex 14,8; 2 Chr 11,11; Jes 41,7; Neh 3,19	unsicher	ohne Punkt geschrieben; Zahl paßt nicht: genau punktiert 11 (dazu Ri 3,12; 1 Sam 23,16; 2 Chr 32,5); Belege nur Vorschlag
+mp	3	41:7	11	לַדֶּבֶק	ל	לית	kommt sonst nicht vor	Jes 41,7	sicher	
+mp	3	41:7	15	בְמַסְמְרִים	ל	לית	kommt sonst nicht vor	Jes 41,7	sicher	
+mp	3	41:8	1,2	וְאַתָּה יִשְׂרָאֵל	ל	לית	kommt sonst nicht vor	Jes 41,8	sicher	Kringel nach ואתה am Zeilenende
+mp	3	41:8	9	אֹהֲבִי	ל	לית	kommt sonst nicht vor	Jes 41,8	sicher	
+mp	3	41:9	5	וּמֵאֲצִילֶיהָ	ל	לית	kommt sonst nicht vor	Jes 41,9	sicher	
+mp	3	41:10	4,5	עִמְּךָ אָנִי	ל	לית	kommt sonst nicht vor	Jes 41,10	sicher	
+mm	oben	40:18	1,2	ואל מי	ואל מי ד ויאמרו אנשי בית שמש ואל מי תדמיון אל קרא נא היש עונך	ואל מי ארבעה: ויאמרו אנשי בית שמש; ואל מי תדמיון אל; קרא נא היש עונך	„und zu wem“ 4mal	1 Sam 6,20; Jes 40,18; Jes 40,25; Hi 5,1	sicher	ausgeschrieben sind nur 3 Simanim; Jes 40,25 (ואל מי תדמיוני) aus der Zahl ergänzt
+mm	oben	41:5	3	וייראו	וייראו ו וכל ישראל וחבירו והנשארים ראו איים וייראו ויראו רבים ויראו צדיקים וייראו	וייראו ששה: וכל ישראל וחבירו; והנשארים; ראו איים וייראו; יראו רבים; ויראו צדיקים וייראו	„und sie werden sich fürchten“ 6mal; „ganz Israel und sein Genosse“ = zwei verwandte Verse	Dtn 21,21; Dtn 17,13; Dtn 19,20; Jes 41,5; Ps 40,4; Ps 52,8	sicher	וחבירו: Endung schwach (oder וחביריו)
+mm	oben	41:2	2	העיר	העיר ה מי העיר ממזרח הברו החצים ויקמו ובשנת אחת	העיר חמשה: מי העיר ממזרח; הברו החצים; ויקמו; ובשנת אחת	„er hat erweckt“ 5mal	Jes 41,2; Jer 51,11; Esr 1,5; Esr 1,1; 2 Chr 36,22	sicher	ובשנת אחת steht für zwei Stellen; in der mp kein Vermerk zu diesem Wort
+mm	unten	40:27	10	משפטי	משפטי יו למה תאמר ואני אמרתי קרוב מצדיקי הקשיבו אלי ונתתי את כבודי זעף יהוה לכן חכו לי נאם יהוה העירה והקיצה כי עשית משפטי ראיתה יהוה חי יהוה חי אל ????? צדק לבשתי כי אמר איוב האף תפר לא אכזב	משפטי ששה עשר: למה תאמר; ואני אמרתי; קרוב מצדיקי; הקשיבו אלי; ונתתי את כבודי; זעף יהוה; לכן חכו לי נאם יהוה; העירה והקיצה; כי עשית משפטי; ראיתה יהוה; חי יהוה (?); חי אל; ? ; צדק לבשתי; כי אמר איוב; האף תפר; (על משפטי) אכזב	„mein Recht“ 16mal	Jes 40,27; Jes 49,4; Jes 50,8; Jes 51,4; Ez 39,21; Mi 7,9; Zef 3,8; Ps 35,23; Ps 9,5; Klgl 3,59; Ps 17,2; Hi 27,2; Hi 29,14; Hi 34,5; Hi 40,8; Hi 34,6	unsicher	abgeblättert; ראיתה nicht ganz sicher; „חי יהוה“ gibt keinen passenden Vers; Wort am Anfang der 2. Zeile nicht entziffert (evtl. הסיר zu Hi 27,2); Ps 17,2 nicht als Siman gelesen, nur aus der Zahl erschlossen; „לא אכזב“ meint Hi 34,6 (im Text על משפטי אכזב)
+mm	unten	40:22	3	חוג	חוג ב הישב על חוג הארץ בחוקו חוג וחד וחוג שמים יתהלך	חוג שנים: הישב על חוג הארץ; בחוקו חוג; וחד וחוג שמים יתהלך	„Kreis“ 2mal, und einmal „und der Kreis“	Jes 40,22; Spr 8,27; Hi 22,14	sicher	in der mp kein Vermerk zu diesem Wort
+mm	unten	40:27	4	ותדבר	ותדבר ג ותדבר נא אמתך למה תאמר ולא	ותדבר שלשה: ותדבר נא אמתך; למה תאמר; ולא (תאלם)	„und du/sie redest“ 3mal	1 Sam 25,24; Jes 40,27; Ez 24,27	sicher	das zweite ותדבר ist gedrängt geschrieben (תד fast wie ס); אמתך: Buchstaben verklebt

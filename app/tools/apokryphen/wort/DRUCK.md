@@ -1,9 +1,9 @@
 # Abgleich mit dem Druck
 
-Kautzsch, *Die Apokryphen und Pseudepigraphen des Alten Testaments* (Tübingen 1900), Bilder: archive.org `dieapokryphenund01kautuoft`, `dieapokryphenund02kautuoft` (Seite S = Bild n(S+39) in Band 1, n(S+19) in Band 2). Verse nach Safrans deutscher Zählung, sofern nicht anders angegeben. Geprüft wurden nur die beim Lesen aufgefallenen Stellen, nicht der ganze Text.
+Kautzsch, *Die Apokryphen und Pseudepigraphen des Alten Testaments* (Tübingen 1900), Bilder: archive.org `dieapokryphenund01kautuoft`, `dieapokryphenund02kautuoft` (Seite S = Bild n(S+39) in Band 1, n(S+19) in Band 2). Verse nach Safrans deutscher Zählung, sofern nicht anders angegeben. Geprüft wurden nur die beim Lesen aufgefallenen Stellen, nicht der ganze Text; nur Tobit (S. 136–147) ist ganz mit dem Druck verglichen.
 
 ## Berichtigt: Fehler unserer Übertragung
-1. Makk 3,27.33 (leere Auslassungszeichen ‛ ’); 2. Makk 4,5 (Komma: nur ein Spieß im Druck); 2. Makk 10,32 „Widersachern“; 4. Makk 14,9 „Augen- noch“; 4. Makk 18,24 (S. 178 aus Band 2 angehängt); 3. Esra 5,15–23 und 8,44 (öffnendes ‘ als hochgestelltes c gelesen).
+1. Makk 3,27.33 (leere Auslassungszeichen ‛ ’); 2. Makk 4,5 (Komma: nur ein Spieß im Druck); 2. Makk 10,32 „Widersachern“; 4. Makk 14,9 „Augen- noch“; 4. Makk 18,24 (S. 178 aus Band 2 angehängt); 3. Esra 5,15–23 und 8,44 (öffnendes ‘ als hochgestelltes c gelesen); Tobit 5,13 „Ananias“.
 
 ## Berichtigt nach „Druckfehler und Berichtigungen“ (Band 1, S. XXXII und Bandende)
 3. Esra 4,60; 2. Makk 9,21 „darzureichen“; Judit 2,1; 8,1 (nur am Bandende); Sirach 7,25; Jubiläen 45,4; 50,8; 50,10; Zusätze zu Esther, zwei Anmerkungen (παραφυλάσσον, Froharân). Die übrigen Einträge betreffen Einleitungen, Seitenangaben und Anmerkungen; sie sind hier nicht abgeglichen.

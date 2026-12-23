@@ -385,7 +385,7 @@
     else { nv.nav = tabs[tabIdx] && tabs[tabIdx].nav; tabs[tabIdx] = nv; } // Verlauf des Tabs bleibt beim Buchwechsel erhalten
     view = nv;
     if (target.showCompare) nv.cmpRel = target.rel;
-    pickVersions(g).forEach(r => view.selected.add(r));
+    if (!target.only) pickVersions(g).forEach(r => view.selected.add(r));
     if (target.rel) view.selected.add(target.rel);
     showTab('read');
     showView();
@@ -1073,7 +1073,7 @@
   const bavliInterlinearUI = window.BavliInterlinear.create({
     $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),remember:()=>rememberKinds(),
     has:(title,version)=>entries.some(e=>e.title===title&&e.versionTitle===version),
-    open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,sectionPath:[chapter-1]});},
+    open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,only:true,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({
@@ -3613,7 +3613,10 @@
       const words=cell?[...cell.querySelectorAll('.w[data-l]')]:[],tokens=words.flatMap(word=>D.matchTokens(word.textContent).map(text=>({text,word}))),needle=D.matchTokens(location.phrase),selected=new Set();
       if(row){await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));if(request!==masoraWordRequest)return false;row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}
       if(!needle.length)return !!row;
-      for(let i=0;i<=tokens.length-needle.length;i++)if(needle.every((w,j)=>tokens[i+j].text===w))for(let j=0;j<needle.length;j++)selected.add(tokens[i+j].word);
+      const at=[];for(let i=0;i<=tokens.length-needle.length;i++)if(needle.every((w,j)=>tokens[i+j].text===w))at.push(i);
+      // Eigene Lesungen kennen das gemeinte Wort; steht es mehrfach im Vers, wird nur dieses markiert.
+      const starts=location.method==='manuscript-reading'&&at.includes(location.wordIndex)?[location.wordIndex]:at;
+      for(const i of starts)for(let j=0;j<needle.length;j++)selected.add(tokens[i+j].word);
       if(!selected.size)return false;
       for(const word of selected)word.classList.add('tc-mt-selected');
       return true;

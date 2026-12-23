@@ -21,7 +21,8 @@ window.LibraryMasora = (() => {
     function getIndex(){
       return index?Promise.resolve(index):indexPending||(indexPending=load('masora-index.js',()=>window.MASORA_INDEX).then(async d=>{
         if(d?.schema!==1)throw Error('Unsupported Masorah index');
-        D.setWordLinks(await load('masora-word-links.js',()=>window.MASORA_WORD_LINKS));index=d;
+        D.setWordLinks(await load('masora-word-links.js',()=>window.MASORA_WORD_LINKS));
+        const own=await load('masora-own.js',()=>window.MASORA_OWN);d=D.withOwn(d,own);datasets[own.manuscript.id]={id:own.manuscript.id,pages:own.pages};index=d;
         $('#masoraMs').innerHTML='<option value="">'+safe(t('Alle Handschriften'))+'</option>'+d.manuscripts.map(m=>'<option value="'+safe(m.id)+'">'+safe(m.label)+'</option>').join('');
         return d;
       }).finally(()=>{indexPending=null;}));
@@ -43,7 +44,7 @@ window.LibraryMasora = (() => {
         return translationPending.get(batch.part);
       }));
     }
-    function translationFor(entry){const batch=translationMap?.get(entry.uuid);return batch?T.match(entry,translationParts.get(batch.part)?.[entry.uuid],D):null;}
+    function translationFor(entry){if(entry.readings.some(r=>r.de))return {readings:entry.readings.filter(r=>r.de)};const batch=translationMap?.get(entry.uuid);return batch?T.match(entry,translationParts.get(batch.part)?.[entry.uuid],D):null;}
     const note=value=>D.prose(value);
     function plain(value){
       // Original editorial prose may contain HTML; keep its text, never executable source markup.
@@ -75,13 +76,13 @@ window.LibraryMasora = (() => {
     }
     function entryHtml(hit){
       const {page,entry,readings}=hit,info=D.explain(entry),kind=kinds[entry.type]||entry.type;
-      const source='<details class="masora-page-source"><summary title="'+safe(hit.manuscript.label+' · '+(page.folio||page.label))+'">'+safe(t('Quelle'))+'</summary><p>'+safe(hit.manuscript.label)+' · '+safe(page.folio||page.label)+'</p><p class="muted">'+safe(D.referenceSummary(page.bibleRefs))+'</p><a class="masora-external" href="'+safe(page.url)+'">'+safe(t('Handschriftenseite in BIMA öffnen (online)'))+' ↗</a></details>';
+      const source='<details class="masora-page-source"><summary title="'+safe(hit.manuscript.label+' · '+(page.folio||page.label))+'">'+safe(t('Quelle'))+'</summary><p>'+safe(hit.manuscript.label)+' · '+safe(page.folio||page.label)+'</p><p class="muted">'+safe(D.referenceSummary(page.bibleRefs))+'</p>'+(page.own?'<p class="muted">'+safe(t('Eigene Lesung nach Fotos, KI-gestützt von zwei Lesern unabhängig abgeschrieben; nicht fachlich geprüft.'))+'</p>':'')+'<a class="masora-external" href="'+safe(page.url)+'">'+safe(t(page.own?'Foto der Handschriftenseite öffnen (online)':'Handschriftenseite in BIMA öffnen (online)'))+' ↗</a></details>';
       const translation=translationFor(entry),explanation=translation?T.html(translation,safe,t):'<div class="masora-explanation" role="note" title="'+safe(t('Automatisch erschlossene Lesehilfe; keine wissenschaftlich geprüfte Einzelerklärung.'))+'"><div class="masora-interpretation-label">'+safe(t('Lesehilfe'))+'</div><p>'+safe(t(info.meaning))+'</p></div>';
       return '<article class="masora-entry" data-masora-context="'+safe(entry.uuid)+'" data-masora-type="'+safe(entry.type)+'"><div class="masora-entry-line"><span class="masora-kind" title="'+safe(t(kind))+'">'+safe(({mp:'Mp',mm:'Mm',mf:'Mf'})[entry.type]||t(kind))+'</span><div class="masora-transcription">'+readings.map(({source:r,text,notes})=>
         '<span class="masora-reading">'+(text?'<bdi class="'+(/[\u0590-\u05ff]/.test(text)?'masora-he':'masora-note')+'" dir="'+(['rtl','ltr'].includes(r.dir)?r.dir:'auto')+'">'+safe(plain(text))+'</bdi>':'')+
         (r.references?.length?' <span class="masora-refs">'+r.references.map(ref=>referenceButton(ref,hit)).join(' · ')+'</span>':'')+
         (notes?' <span class="masora-note" dir="auto">'+safe(plain(notes))+'</span>':'')+'</span>').join('<span class="masora-separator" aria-hidden="true"> · </span>')+
-        (note(entry.notes)?'<p class="masora-note" dir="auto">'+safe(plain(note(entry.notes)))+'</p>':'')+'</div></div><div class="masora-interpretation">'+explanation+'</div><div class="masora-actions">'+source+'</div></article>';
+        (note(entry.notes)?'<p class="masora-note" dir="auto">'+safe(plain(note(entry.notes)))+'</p>':'')+(entry.remark?'<p class="masora-note masora-remark" lang="de" dir="ltr">'+(entry.uncertain?'<b>'+safe(t('Unsicher'))+':</b> ':'')+safe(entry.remark)+'</p>':'')+'</div></div><div class="masora-interpretation">'+explanation+'</div><div class="masora-actions">'+source+'</div></article>';
     }
     async function render(){
       getHover?.()?.hideWithin(body);
@@ -117,7 +118,7 @@ window.LibraryMasora = (() => {
         body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>limit?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
           '<footer class="masora-credit"><p>'+safe(t('Offline-Bestand: {} Handschriften · {} Seiten · {} Masora-Einträge',index.counts.manuscripts,index.counts.pages,index.counts.transcribedMasoraContexts))+'</p>'+
           (!index.complete?'<p>'+safe(t('Teilimport: Weitere veröffentlichte Seiten werden noch geladen.'))+'</p>':'')+
-          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p></footer>';
+          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher einzelne Blätter; nicht fachlich geprüft.'))+'</p></footer>';
         body.dataset.resultKey=key;body.dataset.listKey=listKey;syncControls();markCurrent(ctx);
       }catch(e){
         if(token!==generation||panel.hidden)return;
@@ -187,7 +188,7 @@ window.LibraryMasora = (() => {
         }catch{const status=$('#masoraWordStatus');if(status)status.textContent=t('Die Stelle konnte nicht geöffnet werden.');}
         return;
       }
-      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/(bima2\.corpusmasoreticum\.de|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
+      const link=e.target.closest('.masora-external');if(link){e.preventDefault();if(/^https:\/\/((?:bima2|melon)\.corpusmasoreticum\.de|creativecommons\.org)\//.test(link.href))openExternal(link.href);return;}
       if(e.target.closest('#masoraMore')){limit+=100;render();}
       if(e.target.closest('#masoraRetry'))render();
       if(e.target.closest('#masoraBrowse')){$('#masoraScope').value='all';filter();}

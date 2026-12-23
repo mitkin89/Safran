@@ -2959,6 +2959,7 @@ body .pinp[data-study-side=left]:not(.panel-sized):not(.docked) { left:0!importa
 
 .masora-de { white-space:pre-wrap; }
 .masora-de > small { display:block; font-size:.82em; }
+#masoraBody .masora-remark { margin:.35em 0 .5em; font:.78em/1.45 system-ui,sans-serif; color:var(--muted); }
 .masora-translation .masora-de[data-status="partial"] { border-inline-start:2px solid var(--muted); padding-inline-start:6px; }
 
 /* Shared notebook: compact navigation, full editor, preserved source excerpts. */
