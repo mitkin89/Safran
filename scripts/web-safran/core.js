@@ -152,9 +152,12 @@ function webDicts(D) {
     if (this.cache.has(id)) return this.cache.get(id); const w = TAB.dict[id]; if (!w || await user.get(this.file(id))) return load0.call(this, id);
     const j = await json(w.h); if (this.cache.has(id)) return this.cache.get(id); const parts = w.a.map(() => null), n = w.n;
     const at = k => { let i = 0; while (i + 1 < w.a.length && w.a[i + 1][3] <= k) i++; const s = w.a[i]; return (parts[i] ||= JSON.parse(new TextDecoder().decode(loadSync(s))))[k - s[3]]; };
+    // alle Artikel eines Wörterbuchs gleichzeitig holen (Volltextsuche)
+    j.all = async () => { const todo = w.a.map((x, i) => i).filter(i => !parts[i]); await Promise.all(Array.from({ length: 10 }, async () => { for (let i; (i = todo.shift()) != null;) parts[i] ||= await json(w.a[i]); })); };
     j.html = new Proxy(new Array(n), { get: (t, k) => typeof k === 'string' && /^\d+$/.test(k) ? (+k < n ? at(+k) : undefined) : Reflect.get(t, k), has: (t, k) => /^\d+$/.test(String(k)) ? +k < n : Reflect.has(t, k) });
     this.cache.set(id, j); return j;
   };
+  for (const m of ['fulltext', 'syriacMentions']) { const f = P[m]; P[m] = async function (q, o = {}) { const only = [].concat(o.only || []); await Promise.all((await this.list()).filter(d => !only.length || only.includes(d.id)).map(async d => { const j = await this.load(d.id); if (j.all) await j.all(); })); return f.call(this, q, o); }; }
   const shard = s => (shard[s] ||= json(TAB.cites[s]));
   // Artikel, die eine Stelle anführen: aus dem beim Bauen erzeugten Verzeichnis (eigene Wörterbücher bleiben hier außen vor)
   P.citesAt = async function (book, chap, verse) {

@@ -24,6 +24,7 @@ test('Bibliothek, Text, Gliederung, Verknüpfungen und Satzbau wie in der App', 
 test('Wörterbücher: Nachschlagen, Vorschläge, Artikel zur Stelle; Suche; Notizen', async () => {
   assert.equal((await call('dict:list')).list.length, 18); assert.ok((await call('dict:lookup', 'עלמה', null, false)).results.length > 2); assert.ok((await call('dict:suggest', 'עלמ')).list.length);
   const c = (await call('dict:cites', 'Isaiah', '7', 14)).list; assert.ok(c.length > 5 && c[0].head && c[0].dict); const e = await call('dict:entries', c[0].dictId, [c[0].k]); assert.ok(e.list[0].length > 20);
+  assert.ok((await call('dict:lookup', 'Zitrone', null, true)).results.length > 3);
   await call('notes:save', { id: 'n1', ref: 'Genesis 1:1', text: 'Probe' }); assert.equal((await call('notes:list'))[0].text, 'Probe');
 });
 test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
