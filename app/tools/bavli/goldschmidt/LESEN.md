@@ -26,3 +26,6 @@ Hilfsdateien nur unter `/tmp/<Traktat>-<erste Seite>-…`, weil mehrere gleichze
 Muster: `korrekturen/Berakhot.txt` (die Seiten 6a, 6b). Üblich sind Berichtigungen an etwa 20–45 % der Wörter.
 
 Textfehler (OCR, Druck) im Deutschen, die dir beim Lesen auffallen, in die im Auftrag genannte Datei `textfehler/…` schreiben, je Zeile `Seite:Segment falsch → richtig` (`?` wenn unsicher). Nicht eigens danach suchen.
+
+## Auftrag in Kurzform
+„Traktat T, Seiten X–Y“ heißt: alle Seiten von X bis Y (a und b) selbst und vollständig lesen; Datei `korrekturen/T/X.txt`, Textfehler nach `textfehler/T-X.txt`; am Ende `python3 anwenden.py T --nur korrekturen/T/X.txt -v`. Keine Unteragenten. Schlussantwort: eine kurze Zeile (fertig, Zahl offen).
