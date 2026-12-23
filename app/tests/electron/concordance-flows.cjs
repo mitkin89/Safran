@@ -80,8 +80,8 @@ module.exports=async({win,js,waitFor})=>{
  assert(await js("!document.querySelector('#wcHex')"),'Field uses the common source picker');
  await js("document.querySelector('#wcTr [data-src=Aquila]').click();document.querySelector('#wcTr .wcTrR.can').click()");
  await waitFor("document.querySelector('#wcTr .wcFieldNote')",'Field citation in rendering details');
- await js("document.querySelector('#wcTr .wcFieldNote').open=true");
- await waitFor("document.querySelector('#wcTr .wcHexOriginal p')",'Field original and notes');
+ // Die Karte zeichnet sich nach, sobald weitere Daten da sind: beim Warten jedes Mal neu aufklappen
+ await waitFor("(()=>{const d=document.querySelector('#wcTr .wcFieldNote');if(d&&!d.open)d.open=true;return document.querySelector('#wcTr .wcHexOriginal p');})()",'Field original and notes');
  assert(await js("document.querySelector('#wcTr .wcTrRing')"),'Field uses the rendering chart');
  await js("document.querySelector('#wcTr .wcTrCmpB').click();document.querySelector('#wcTr [data-src=LXX]').click()");
  assert(await js("document.querySelector('#wcTr .wcTrP')"),'Aquila compares with LXX');

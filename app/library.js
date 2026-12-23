@@ -310,6 +310,16 @@
   const bookVersionsKey = document.documentElement.classList.contains('pane2') ? 'bookVersions2' : 'bookVersions';
   let bookVersions = {};
   try { const saved = JSON.parse(localStorage.getItem(bookVersionsKey) || '{}'); if (saved && typeof saved === 'object' && !Array.isArray(saved)) bookVersions = saved; } catch { /* egal */ }
+  // Bis 23.12.2026 war bei der Mischna neben der Kaufmann-Lesefassung ungewollt die Handschrift Cambridge vorausgewählt: die gemerkte Auswahl einmal bereinigen
+  try {
+    if (!localStorage.getItem('mischnaVorgabe:' + bookVersionsKey)) {
+      localStorage.setItem('mischnaVorgabe:' + bookVersionsKey, '1');
+      const camb = t => /^Cambridge Add\. 470\.1/.test(t || ''), read = t => /^Kaufmann A50 \(Digital Mishnah\)/.test(t || '');
+      for (const [k, v] of Object.entries(bookVersions)) if (Array.isArray(v) && v.some(x => camb(x?.versionTitle)) && v.some(x => read(x?.versionTitle))) bookVersions[k] = v.filter(x => !camb(x?.versionTitle));
+      if (Array.isArray(prefVer.he) && prefVer.he.some(read)) prefVer.he = prefVer.he.filter(t => !camb(t));
+      localStorage.setItem(bookVersionsKey, JSON.stringify(bookVersions)); localStorage.setItem('prefVer', JSON.stringify(prefVer));
+    }
+  } catch { /* egal */ }
   function saveBookVersions() { try { localStorage.setItem(bookVersionsKey, JSON.stringify(bookVersions)); } catch { /* egal */ } }
   const kindKey = v => (['he', 'en', 'de'].includes(v.kind) ? v.kind : 'other');
   function rememberVersions() {
@@ -352,7 +362,7 @@
   }
   // Voreinstellung der Versionen eines Buchs (Hebräisch immer, dazu die Sprache der Oberfläche)
   // Reihenfolge der hebräischen Fassungen als Vorgabe: Westminster, vokalisierte Ausgabe, andere, zuletzt „zusammengeführt“
-  function heRank(t) { return t==='Kaufmann A50 (Digital Mishnah), provisional Accordance pointing'?-1:/^Kaufmann A50 · Digital Mishnah$/.test(t)?0:/Safran-Morphologie/.test(t) ? 3 : /westminster/i.test(t) ? 0 : /vocalized|vokalisiert/i.test(t) ? 1 : t === 'merged' ? 9 : 2; }
+  function heRank(t) { return /^Kaufmann A50 \(Digital Mishnah\), (?:provisional Accordance pointing|pointing read from the manuscript images)$/.test(t)?-1:/^(?:Cambridge Add|Parma, de Rossi)/.test(t)?8:/^Kaufmann A50 · Digital Mishnah$/.test(t)?0:/Safran-Morphologie/.test(t) ? 3 : /westminster/i.test(t) ? 0 : /vocalized|vokalisiert/i.test(t) ? 1 : t === 'merged' ? 9 : 2; }
   function pickVersions(g) {
     const remembered = window.BibleVersions.restore(g.versions, bookVersions[g.key]);
     if (remembered.size) return remembered;

@@ -10,8 +10,8 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody .apBox')",'Überblick');
  await js("document.querySelector('#apWhole')?.hidden||document.querySelector('#apWhole').click()");
  await waitFor("document.querySelector('#apBody .apBox[data-b=things]:not([hidden]) [data-th-pos]')",'Fach Dinge');
- const order=await js("[...document.querySelectorAll('#apBody .apBox')].map(b=>b.dataset.b).slice(0,4)");
- assert.deepEqual(order,['stats','persons','places','things'],'Reihenfolge: '+order);
+ const order=await js("[...document.querySelectorAll('#apBody .apBox')].map(b=>b.dataset.b).filter(b=>['stats','persons','places','anet','inscr','things'].includes(b))");
+ assert.deepEqual(order,['stats','persons','places','anet','inscr','things'],'Reihenfolge: '+order);
  const t=await js("document.querySelector('#apBody .apBox[data-b=things]').textContent");
  assert(/Stein/.test(t),'Stein in Gen 31: '+t.slice(0,300));
  await js("[...document.querySelectorAll('#apBody .apBox[data-b=things] [data-th-pos]')].find(b=>/אבן/.test(b.textContent.replace(/[\u0591-\u05C7]/g,''))).click()");

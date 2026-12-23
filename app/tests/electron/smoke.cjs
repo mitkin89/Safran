@@ -10,7 +10,7 @@ app.on('window-all-closed',()=>{});
 const manifest=require(path.join(root,'bundled/manifest.json'));
 // Historical comparison scenarios explicitly load tool fixtures outside the shipped catalog.
 const reference=require('../../tools/kaufmann/reference/manifest.json');
-const docs=new Map();let oldTranslation=false,win;
+const docs=new Map();let oldTranslation=false,outlines=false,win;
 const hash=text=>crypto.createHash('sha256').update(JSON.stringify(text)).digest('hex');
 function add(book,kind,pattern,catalog=manifest){const item=catalog.items.find(e=>e.title===book&&e.kind===kind&&pattern.test(e.versionTitle));assert(item);const doc=JSON.parse(fs.readFileSync(path.join(root,catalog===reference?'tools/kaufmann/reference':'bundled',item.rel)));const entry={...item,own:false,bytes:Buffer.byteLength(JSON.stringify(doc))};docs.set(entry.rel,{...doc,entry,textHash:hash(doc.text)});}
 if(process.env.SAFRAN_SMOKE_MACCABEES==='1'||process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
@@ -109,7 +109,7 @@ const handlers={
    if(process.env.SAFRAN_SMOKE_MASORA!=='1'&&process.env.SAFRAN_SMOKE_MASORA_L!=='1')return {missing:true};const links=require(path.join(root,'links')),parsed=links.splitRef(ref),doc=[...docs.values()].find(d=>d.entry.title===parsed.book&&d.entry.kind==='he');return doc?{parts:[{he:true,versionTitle:doc.entry.versionTitle,items:links.resolveText(doc,parsed.tail)}]}:{missing:true};}, 'topics:section':()=>[],
  'links:versification':()=>require(path.join(root,'bundled/versification.json')),
  'links:mishnahTalmud':()=>require(path.join(root,'bundled/mishnah_talmud.json')),
- 'outline:get':()=>null,'dict:cites':()=>({list:[]}), 'audio:index':()=>({dir:'',files:[]}), 'audio:list':()=>({items:[]}),
+ 'outline:get':(_e,book)=>outlines?require(path.join(root,'outline-store')).getOutline([path.join(root,'outlines')],book):null,'dict:cites':()=>({list:[]}), 'audio:index':()=>({dir:'',files:[]}), 'audio:list':()=>({items:[]}),
  'app:calendar':()=>({today:'2026-11-17',items:[]}), 'app:checkUpdate':()=>({current:'2.5.0'}),
  'app:setLang':()=>true,'app:setTheme':()=>true,'app:startupLog':()=>true,
 };
@@ -121,6 +121,9 @@ for(const [channel,fn]of Object.entries(handlers))ipcMain.handle(channel,fn);
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function js(code){try{return await win.webContents.executeJavaScript(code,true);}catch(err){throw new Error('Renderer evaluation failed: '+code,{cause:err});}}
 async function waitFor(expression,label){const until=Date.now()+20000;while(Date.now()<until){if(await js(`Boolean(${expression})`))return;await pause(50);}throw Error('Zeitüberschreitung: '+label+'\n'+await js("document.querySelector('#rOut').textContent.slice(0,500)"));}
+// Neuer Darstellungsprozess: der lange Durchlauf öffnet fast alle Datensätze und sammelte sonst rund 6 GB an
+let renewing=false;
+async function fresh(){renewing=true;win.webContents.forcefullyCrashRenderer();await pause(500);const done=new Promise(r=>win.webContents.once('did-finish-load',r));win.webContents.reload();await done;renewing=false;await waitFor("document.querySelector('#tree .lib-item')&&document.querySelector('#rOut .row[data-l]')",'Neuer Darstellungsprozess');}
 async function book(title,prefix='document'){await js(`{const d=${prefix};d.querySelectorAll('dialog[open]').forEach(n=>n.close());const a=[...d.querySelectorAll('#tree .lib-item')].find(a=>a.dataset.key.endsWith('¦'+${JSON.stringify(title)}));if(!a)throw Error('Buch fehlt');a.click();}`);}
 (async()=>{
  await app.whenReady();app.dock?.hide();session.defaultSession.webRequest.onBeforeRequest({urls:['http://*/*','https://*/*']},(_details,cb)=>cb({cancel:true}));
@@ -129,7 +132,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
  const researchFlows=await require('./research-flows.cjs')({profile,docs,handlers});
  win=new BrowserWindow({show:false,width:1250,height:900,webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,nodeIntegrationInSubFrames:true,sandbox:false}});
  const errors=[];win.webContents.on('console-message',event=>{if(event.level==='error'){errors.push(event.message);console.error('Renderer:',event.message)}});
- win.webContents.on('render-process-gone',(_e,d)=>{console.error(d);app.exit(1)});
+ win.webContents.on('render-process-gone',(_e,d)=>{if(renewing)return;console.error(d);app.exit(1)});
  const expectedTitles=require('../../library-works').groupEntries([...docs.values()].map(doc=>doc.entry)).length;
  await win.loadFile(path.join(root,'library.html'));await waitFor(`document.querySelectorAll('#tree .lib-item').length===${expectedTitles}`,'Start');
  await book('Genesis');await waitFor("document.querySelector('#rOut .w')",'Genesis');
@@ -292,17 +295,17 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
  oldTranslation=true;await win.reload();await waitFor("document.querySelector('#rOut .il-source-warning')",'Abweichende beibehaltene Fassung');
  assert(await js("document.querySelector('#rOut').textContent.includes('[abweichende Fassung]')"));assert.equal(await js("!!document.querySelector('#rOut .ilt[data-tr=Zunz]')"),false);
  console.log('Electron: Abweichende Textfassung bleibt sichtbar, fremde Wortzuordnung unterbleibt.');
- await book('Berakhot');await waitFor("document.querySelector('#rOut .w[data-l^=\"bavli:\"]')",'Berachot-Wortmarkierungen');
- await js("document.querySelectorAll('#rOut .w')[1].click()");await waitFor("document.querySelector('#wpop .bvforms')",'Bavli-Morphologie');await js("document.querySelector('#wpop .wx').click();document.querySelector('#bavliIlBtn').click()");
- await waitFor("document.querySelector('#bavliInterlinear[open] [data-anchor=\"2a:1/2\"]')",'Wortzuordnungs-Dialog');
- await js("document.querySelector('#bavliInterlinear [data-anchor=\"2a:1/2\"]').click()");await waitFor("document.querySelector('#bavliInterlinear #wpop .bvforms')",'Karte im modalen Dialog');
- assert(await js("{const p=document.querySelector('#bavliInterlinear #wpop'),r=p.getBoundingClientRect();r.width>0&&r.height>0&&!!document.elementFromPoint(r.left+10,r.top+10)?.closest('#wpop')}"));
- await js("document.querySelector('#bavliInterlinear #wpop .bvforms').click()");await waitFor("document.querySelector('#bavliForms[open] [data-ref]')",'Belegte Formen');
- await js("document.querySelector('#bavliForms [data-ref]').click()");await waitFor("!document.querySelector('#bavliInterlinear[open]')",'Rückkehr zur Stelle');
- console.log('Electron: Bavli-Klick, sichtbare modale Karte, Formen und Stellensprung bestanden.');
+ // Die Wörter sind über die gemeinsame Talmudkarte anklickbar; die eigene Morphologie zu 2a–10b liegt dort hinter einem Knopf.
+ await book('Berakhot');await waitFor("document.querySelector('#rOut .mhw[data-bavli-anchor=\"2a:1/2\"]')",'Berachot-Wortmarkierungen');await waitFor("document.querySelector('#rOut .gil-goldschmidt .gil-piece')",'Goldschmidt unter den Wörtern');
+ await js("document.querySelector('#rOut .mhw[data-bavli-anchor=\"2a:1/2\"]').click()");await waitFor("document.querySelector('#mishnahMorphPopup .mhm-actions')",'Talmud-Wortkarte');
+ await js("[...document.querySelectorAll('#mishnahMorphPopup .mhm-actions button')].find(b=>/Eigene Morphologie/.test(b.textContent)).click()");await waitFor("document.querySelector('#wpop .bvforms')",'Bavli-Morphologie');
+ assert(await js("{const p=document.querySelector('#wpop'),r=p.getBoundingClientRect();r.width>0&&r.height>0&&!!document.elementFromPoint(r.left+10,r.top+10)?.closest('#wpop')}"));
+ await js("document.querySelector('#wpop .bvforms').click()");await waitFor("document.querySelector('#bavliForms[open] [data-ref]')",'Belegte Formen');
+ await js("document.querySelector('#bavliForms [data-ref]').click()");await waitFor("!document.querySelector('#bavliForms[open]')&&document.querySelector('#rOut .mhw')",'Rückkehr zur Stelle');
+ console.log('Electron: Bavli-Klick, Wortkarte, eigene Morphologie, Formen und Stellensprung bestanden.');
  await js("document.querySelector('#splitBtn').click()");await waitFor("document.querySelector('#pane2')?.contentDocument?.querySelectorAll('#tree .lib-item').length===4",'Zweites Lesefenster');
- await book('Berakhot',"document.querySelector('#pane2').contentDocument");await waitFor("document.querySelector('#pane2').contentDocument.querySelector('#rOut .w[data-l^=\"bavli:\"]')",'Berachot im zweiten Fenster');
- await js("document.querySelector('#pane2').contentDocument.querySelectorAll('#rOut .w')[1].click()");await waitFor("document.querySelector('#pane2').contentDocument.querySelector('#wpop .bvforms')",'Wortkarte im zweiten Fenster');
+ await book('Berakhot',"document.querySelector('#pane2').contentDocument");await waitFor("document.querySelector('#pane2').contentDocument.querySelector('#rOut .mhw[data-bavli-anchor]')",'Berachot im zweiten Fenster');
+ await js("document.querySelector('#pane2').contentDocument.querySelectorAll('#rOut .mhw')[1].click()");await waitFor("document.querySelector('#pane2').contentDocument.querySelector('#mishnahMorphPopup .mhm-actions')",'Wortkarte im zweiten Fenster');
  console.log('Electron: Zweites Lesefenster mit eigenständiger Wortkarte bestanden.');
  await libraryFlows({js,waitFor});
  await require('./syntax-flows.cjs')({js,waitFor});
@@ -314,12 +317,12 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
  oldTranslation=false;await book('Genesis');
  await require('./export-flows.cjs')({profile,docs,win,js,waitFor,book});
  await readerExtras({win,js,waitFor,book});
- await require('./samaritan-flows.cjs')({docs,win,js,waitFor,book});
+ await fresh();await require('./samaritan-flows.cjs')({docs,win,js,waitFor,book});
  await require('./textcrit-flows.cjs')({win,js,waitFor,book});
  await require('./textcrit-header-flows.cjs')({win,js,waitFor,book});
  await require('./textcrit-summary-flows.cjs')({win,js,waitFor,book});
  await require('./tov-flows.cjs')({docs,win,js,waitFor,book});
- await require('./qumran-apparatus-flows.cjs')({win,js,waitFor,book});
+ await fresh();await require('./qumran-apparatus-flows.cjs')({win,js,waitFor,book});
  await require('./kennicott-flows.cjs')({win,js,waitFor,book});
  await require('./qumran-all-flows.cjs')({docs,win,js,waitFor,book});
  await require('./kennicott-all-flows.cjs')({docs,win,js,waitFor,book});
@@ -327,18 +330,19 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
  await require('./samaritan-interlinear-flows.cjs')({win,js,waitFor,book});
  await require('./taamim-flows.cjs')({win,js,waitFor,book});
  await require('./textcrit-english-flows.cjs')({win,js,waitFor,book});
- await require('./passage-statistics-flows.cjs')({win,js,waitFor,book});
+ await fresh();await require('./passage-statistics-flows.cjs')({win,js,waitFor,book});
  await require('./mishnah-textcrit-flows.cjs')({docs,win,js,waitFor,book});
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler im Renderer');
- await require('./greek-corpus-flows.cjs')({docs,win,js,waitFor,book});
+ await fresh();await require('./greek-corpus-flows.cjs')({docs,win,js,waitFor,book});
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler nach griechischer Morphologie');
  await require('./peshitta-flows.cjs')({profile,docs,win,js,waitFor,book});
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler nach Peschitta');
  await require('./jump-field-flows.cjs')({win,js,waitFor,book});
  await require('./referents-flows.cjs')({win,js,waitFor,book});
- await require('./persons-flows.cjs')({win,js,waitFor,book});
+ await js("localStorage.setItem('uiLang','de')");await fresh();await require('./persons-flows.cjs')({win,js,waitFor,book});
  await require('./things-flows.cjs')({win,js,waitFor,book});
  await require('./place-card-flows.cjs')({win,js,waitFor,book});
+ outlines=true;await fresh(); // Ereignisse im Ortsfenster kommen aus der Gliederung
  await require('./map-navigation-flows.cjs')({win,js,waitFor});
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler nach Karten-Navigation');
  await require('./font-restart.cjs')();
