@@ -1,9 +1,9 @@
 // Deutsche Übersetzung Wort für Wort unter dem Grundtext: Bavli (Goldschmidt, Pinner), Mechilta (Winter/Wünsche),
-// Midrasch Rabba (Wünsche) und Apokryphen (Kautzsch unter dem griechischen Text nach Rahlfs).
+// Midrasch Rabba (Wünsche) und Apokryphen (Kautzsch unter dem griechischen Text nach Rahlfs); englisch: Jeruschalmi (Guggenheimer).
 // Eigene Wortanker: nie mit Westminster-Wortnummern oder Strong-IDs mischen.
 (function (g) {
   'use strict';
-  const versions = ['goldschmidt', 'pinner', 'wuensche', 'kautzsch'];
+  const versions = ['goldschmidt', 'pinner', 'wuensche', 'kautzsch', 'guggenheimer'];
   // Traktate mit Goldschmidts Übersetzung und Wortzuordnung (Dateien bavli-goldschmidt/<Traktat>.js)
   const tractates = { Berakhot: 'Berachot', Shabbat: 'Schabbat', Eruvin: 'Eruwin', Pesachim: 'Pesachim', Yoma: 'Joma', Sukkah: 'Sukka', Beitzah: 'Beza', 'Rosh Hashanah': 'Rosch ha-Schana', Taanit: 'Taanit', Megillah: 'Megilla', 'Moed Katan': 'Moed Katan', Chagigah: 'Chagiga',
     Yevamot: 'Jebamot', Ketubot: 'Ketubbot', Nedarim: 'Nedarim', Nazir: 'Nasir', Sotah: 'Sota', Gittin: 'Gittin', Kiddushin: 'Qidduschin',
@@ -25,6 +25,9 @@
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
   const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)', 'Vayikra Rabbah': 'Wünsche (1884)' };
+  // Jeruschalmi, Seder Seraim, mit Guggenheimers englischer Übersetzung (Dateien yerushalmi-guggenheimer/<Traktat>.js), „Seite“ = Kapitel:Halacha
+  const JT = 'Jerusalem Talmud ', yerushalmi = ['Berakhot', 'Peah', 'Demai', 'Kilayim', 'Sheviit', 'Terumot', 'Maasrot', 'Maaser Sheni', 'Challah', 'Orlah', 'Bikkurim'];
+  const jerusalem = title => typeof title === 'string' && title.startsWith(JT) && yerushalmi.includes(title.slice(JT.length)) ? title.slice(JT.length) : null;
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
   function expand(raw, title, base, version = 'goldschmidt') {
@@ -45,7 +48,17 @@
         return built = { he, [version]: groups, ...(ready ? { pinner: ready.pinner } : {}) };
       } });
     });
-    return { title, pages, versions: base ? base.versions : { [version]: { label: { wuensche: 'Winter/Wünsche', kautzsch: 'Kautzsch' }[version] || 'Goldschmidt' } } };
+    return { title, pages, versions: base ? base.versions : { [version]: { label: { wuensche: 'Winter/Wünsche', kautzsch: 'Kautzsch', guggenheimer: 'Guggenheimer' }[version] || 'Goldschmidt' } } };
+  }
+  // Jeruschalmi: alle Halachot eines Kapitels als eine Seite, wie im Lesefenster (Zeilen „Halacha:Abschnitt“)
+  function chapterPage(pages, chapter) {
+    const he = [], labels = [], groups = [];
+    Object.keys(pages).filter(p => p.split(':')[0] === String(chapter)).sort((a, b) => a.split(':')[1] - b.split(':')[1]).forEach(p => {
+      const from = he.length, move = a => { const m = /:(\d+)\/(\d+)$/.exec(a); return `${chapter}:${from + Number(m[1])}/${m[2]}`; };
+      pages[p].he.forEach((row, i) => { labels.push(p.split(':')[1] + ':' + (i + 1)); he.push(row.map(([a, w]) => [move(a), w])); });
+      pages[p].guggenheimer.forEach(x => groups.push({ ...x, he: x.he.map(move) }));
+    });
+    return he.length ? { he, labels, guggenheimer: groups } : null;
   }
   function indexPage(page) {
     const order = new Map(page.he.flat().map(([a], i) => [a, i]));
@@ -123,20 +136,21 @@
   function create(host) {
     const { $, esc, getView, chapterOf } = host, tr = s => (g.I18N ? g.I18N.t(s) : s);
     const stored = (key, first) => { try { const p = JSON.parse(localStorage.getItem(key) || 'null'); if (Array.isArray(p)) return versions.filter(v => p.includes(v)); } catch { /* egal */ } return [first]; };
-    let generation = 0; const chosen = { bavliInterlinear: stored('bavliInterlinear', 'goldschmidt'), mekhiltaInterlinear: stored('mekhiltaInterlinear', 'wuensche'), midrashInterlinear: stored('midrashInterlinear', 'wuensche'), apocryphaInterlinear: stored('apocryphaInterlinear', 'kautzsch') };
-    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)', wuensche: 'Winter/Wünsche (1909)', kautzsch: 'Kautzsch (1900)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner', wuensche: 'Wünsche', kautzsch: 'Kautzsch' };
-    const COLOR = { goldschmidt: 2, pinner: 7, wuensche: 2, kautzsch: 2 };
+    let generation = 0; const chosen = { bavliInterlinear: stored('bavliInterlinear', 'goldschmidt'), mekhiltaInterlinear: stored('mekhiltaInterlinear', 'wuensche'), midrashInterlinear: stored('midrashInterlinear', 'wuensche'), apocryphaInterlinear: stored('apocryphaInterlinear', 'kautzsch'), yerushalmiInterlinear: stored('yerushalmiInterlinear', 'guggenheimer') };
+    const LABEL = { goldschmidt: 'Goldschmidt (1929)', pinner: 'Pinner (1842)', wuensche: 'Winter/Wünsche (1909)', kautzsch: 'Kautzsch (1900)', guggenheimer: 'Guggenheimer (1999–2015)' }, PIC = { goldschmidt: 'Goldschmidt', pinner: 'Pinner', wuensche: 'Wünsche', kautzsch: 'Kautzsch', guggenheimer: 'Guggenheimer' };
+    const COLOR = { goldschmidt: 2, pinner: 7, wuensche: 2, kautzsch: 2, guggenheimer: 2 };
     const titleOf = view => { const t = view?.group?.title; return ALIAS[t] || t; }, title = () => titleOf(getView());
-    const mek = () => title() === MEKHILTA, apo = () => apocrypha.includes(title()), mid = () => !!midrash[title()], KEY = () => mek() ? 'mekhiltaInterlinear' : mid() ? 'midrashInterlinear' : apo() ? 'apocryphaInterlinear' : 'bavliInterlinear', picksNow = () => chosen[KEY()];
+    const mek = () => title() === MEKHILTA, apo = () => apocrypha.includes(title()), mid = () => !!midrash[title()], jer = () => !!jerusalem(title()), KEY = () => jer() ? 'yerushalmiInterlinear' : mek() ? 'mekhiltaInterlinear' : mid() ? 'midrashInterlinear' : apo() ? 'apocryphaInterlinear' : 'bavliInterlinear', picksNow = () => chosen[KEY()];
     // Mechilta: Pfad [„Tractate Pischa“, Kapitel ab 0]
     const mekSection = view => { const p = view?.sections?.[view.idx]?.path || [], t = p.map(x => typeof x === 'string' && x.replace(/^Tractate /, '')).find(x => mekhilta.includes(x)), c = p.find(x => typeof x === 'number'); return t && c != null ? [t, String(c + 1)] : null; };
     const pageOf = view => { if (view?.group?.title === MEKHILTA) return mekSection(view)?.[1] || null;
       if (apocrypha.includes(titleOf(view)) || midrash[titleOf(view)]) { const p = view.sections?.[view.idx]?.path; return p?.length === 1 && Number.isInteger(p[0]) ? String(p[0] + 1) : null; }
-      const s = view?.sections?.[view.idx], p = s && chapterOf(s); return /^\d+[ab]$/.test(p || '') ? p : null; };
+      const s = view?.sections?.[view.idx], p = s && chapterOf(s); if (jerusalem(titleOf(view))) return /^\d+$/.test(p || '') ? p : null;
+      return /^\d+[ab]$/.test(p || '') ? p : null; };
     const label = v => v === 'wuensche' && midrash[title()] || LABEL[v];
-    const active = () => (mek() || mid() || apo() || !!tractates[title()]) && !!pageOf(getView());
+    const active = () => (mek() || mid() || apo() || jer() || !!tractates[title()]) && !!pageOf(getView());
     const withPinner = (t, page) => t === 'Berakhot' && /^(?:[2-9]|10)[ab]$/.test(page);
-    const available = () => mek() || mid() ? ['wuensche'] : apo() ? ['kautzsch'] : versions.filter(v => v === 'goldschmidt' || v === 'pinner' && withPinner(title(), pageOf(getView())));
+    const available = () => jer() ? ['guggenheimer'] : mek() || mid() ? ['wuensche'] : apo() ? ['kautzsch'] : versions.filter(v => v === 'goldschmidt' || v === 'pinner' && withPinner(title(), pageOf(getView())));
     async function load(t, page) {
       if (t === MEKHILTA) {
         const part = mekSection(getView())?.[0]; if (!part) return null; const name = file(part);
@@ -146,6 +160,10 @@
       if (midrash[t]) {
         const name = file(t) + '_' + Math.ceil(page / 25), pages = expand(await host.load('midrasch-wuensche/' + name + '.js', () => g.WUENSCHE_IL && g.WUENSCHE_IL[name]), t, null, 'wuensche').pages;
         return pages[page] && { page: pages[page], near: [] };
+      }
+      if (jerusalem(t)) {
+        const name = jerusalem(t).replace(/ /g, '_'), pages = expand(await host.load('yerushalmi-guggenheimer/' + name + '.js', () => g.GUGGENHEIMER_IL && g.GUGGENHEIMER_IL[name]), t, null, 'guggenheimer').pages;
+        const whole = chapterPage(pages, page); return whole && { page: whole, near: [] };
       }
       const name = file(t);
       if (apocrypha.includes(t)) {
@@ -165,7 +183,7 @@
         for (let i = a; i <= b; i++) { words[i].dataset.gil = row + '/' + i; if (i > a) he.append(' '); he.append(words[i]); }
         block.append(he);
         shown.forEach(version => {
-          const line = document.createElement('span'); line.className = 'gil-de gil-' + version; line.lang = 'de'; line.dir = 'ltr';
+          const line = document.createElement('span'); line.className = 'gil-de gil-' + version; line.lang = version === 'guggenheimer' ? 'en' : 'de'; line.dir = 'ltr';
           let prev = null;
           // Aufeinanderfolgende Wörter ohne Gegenstück stehen als eine Gruppe
           const pieces = (by[version] || []).sort((x, y) => x.order - y.order).reduce((all, x) => {
@@ -220,7 +238,7 @@
       for (const cell of root.querySelectorAll(apo() ? '.cell[data-gt]' : '.cell[data-k="he"][data-rel]')) {
         if (!fits(cell)) continue;
         const text = wanted ? loaded.versions[cell.dataset.gv] : data, lines = wanted ? linesOf[cell.dataset.gv] : rows; if (!text) continue;
-        const label = cell.dataset.maccLabel || cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
+        const label = cell.dataset.maccLabel || cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = data.labels ? data.labels.indexOf(label) : Number(label) - 1;
         if (!txt || !text.he[r]) continue;
         if (txt.classList.contains('gil')) { done++; continue; }
         const expected = text.he[r].map(([, w]) => letters(w));
@@ -231,7 +249,7 @@
       }
       if (!done && !failed) return;
       const states = new Set(use.flatMap(v => (data[v] || []).map(x => x.status))), notice = document.createElement('p'); notice.className = 'gil-notice muted';
-      notice.textContent = tr(!done ? (mid() ? 'Diese Textfassung weicht vom zugeordneten Text ab; keine Wortzuordnung.' : mek() ? 'Diese Textfassung weicht von der Beeri-Ausgabe ab; keine Wortzuordnung.' : apo() ? 'Diese Textfassung weicht von Rahlfs ab; keine Wortzuordnung.' : 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.') : !states.has('machine') && !states.has('uncertain') ? (mek() || mid() || apo() ? 'Deutsch: Kapitel Wort für Wort gelesen.' : 'Deutsch: Seite Wort für Wort gelesen.') : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
+      notice.textContent = tr(jer() ? (!done ? 'Diese Textfassung weicht von der Guggenheimer-Ausgabe ab; keine Wortzuordnung.' : !states.has('machine') && !states.has('uncertain') ? 'Englisch: Kapitel Wort für Wort gelesen.' : states.has('reviewed') ? 'Englisch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Englisch: maschinelle Wortzuordnung, noch nicht gelesen; in einer Probe war etwa jedes sechste Wort falsch oder gar nicht zugeordnet.') : !done ? (mid() ? 'Diese Textfassung weicht vom zugeordneten Text ab; keine Wortzuordnung.' : mek() ? 'Diese Textfassung weicht von der Beeri-Ausgabe ab; keine Wortzuordnung.' : apo() ? 'Diese Textfassung weicht von Rahlfs ab; keine Wortzuordnung.' : 'Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.') : !states.has('machine') && !states.has('uncertain') ? (mek() || mid() || apo() ? 'Deutsch: Kapitel Wort für Wort gelesen.' : 'Deutsch: Seite Wort für Wort gelesen.') : states.has('reviewed') ? 'Deutsch: teils geprüft; gepunktet = maschineller Vorschlag, ? = offen.' : 'Deutsch: maschinelle Wortzuordnung, noch nicht gelesen; etwa jede achte Zuordnung ist falsch.');
       const head = root.querySelector('.row.head'); if (head) head.after(notice); else root.prepend(notice);
       if (done && use.length > 1) legend(use, notice);
     }
@@ -246,7 +264,7 @@
     function menu() {
       return '<div class="ilpH"><b>' + esc(tr('Interlinear')) + '</b></div>' + available().map(v => { const pic = host.portraitOf?.(PIC[v]);
         return '<label class="ilpR" data-i="' + COLOR[v] + '"><input type="checkbox" value="' + v + '"' + (picksNow().includes(v) ? ' checked' : '') + '>' + (pic ? '<img class="vpic" src="portraits/' + encodeURIComponent(pic.img) + '" alt="">' : '<span class="ilpPh" lang="de">Aa</span>') + '<span class="ilpT"><b>' + esc(label(v)) + '</b></span><i class="ilpDot"></i></label>'; }).join('') +
-        '<p class="muted ilpN">' + esc(tr(mid() ? 'Die Übersetzung steht Wort für Wort unter dem hebräischen Text (Sefaria, Wilnaer Fassung).' : mek() ? 'Die Übersetzung steht Wort für Wort unter dem Text der Beeri-Ausgabe.' : apo() ? 'Die Übersetzung steht Wort für Wort unter dem griechischen Text (Rahlfs).' : 'Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
+        '<p class="muted ilpN">' + esc(tr(mid() ? 'Die Übersetzung steht Wort für Wort unter dem hebräischen Text (Sefaria, Wilnaer Fassung).' : mek() ? 'Die Übersetzung steht Wort für Wort unter dem Text der Beeri-Ausgabe.' : apo() ? 'Die Übersetzung steht Wort für Wort unter dem griechischen Text (Rahlfs).' : jer() ? 'Die Übersetzung steht Wort für Wort unter dem Text der Guggenheimer-Ausgabe.' : 'Die Übersetzung steht Wort für Wort unter dem Text der William-Davidson-Ausgabe.')) + '</p>';
     }
     async function choose(value, on) {
       const view = getView();
@@ -266,6 +284,6 @@
     });
     return { active, refresh, pointer: () => pointer($('#rOut')), menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { greekTitle, greekVersions, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  const api = { yerushalmi, jerusalem, chapterPage, greekTitle, greekVersions, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);
