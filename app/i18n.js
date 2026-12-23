@@ -26,6 +26,8 @@
     "Diese Textfassung weicht von Rahlfs ab; keine Wortzuordnung.": "This text version differs from Rahlfs; no word alignment.",
     "Deutsch: Kapitel Wort für Wort gelesen.": "German: chapter read word by word.",
     "Diese Textfassung weicht von der Beeri-Ausgabe ab; keine Wortzuordnung.": "This text version differs from the Beeri edition; no word alignment.",
+    "Die Übersetzung steht Wort für Wort unter dem hebräischen Text (Sefaria, Wilnaer Fassung).": "The translation stands word by word beneath the Hebrew text (Sefaria, Vilna version).",
+    "Diese Textfassung weicht vom zugeordneten Text ab; keine Wortzuordnung.": "This text version differs from the aligned text; no word alignment.",
     "Deutsch: Seite Wort für Wort gelesen.": "German: page read word by word.",
     "Diese Textfassung weicht von der William-Davidson-Ausgabe ab; keine Wortzuordnung.": "This text version differs from the William Davidson edition; no word alignment.",
     "Aleppo (MAM)": "Aleppo (MAM)",

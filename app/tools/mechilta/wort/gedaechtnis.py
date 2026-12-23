@@ -8,6 +8,7 @@ R = []; fest = set()
 def zeilen(f, he):
     for l in open(f):
         k, r = l.rstrip('\n').split('\t'); p, j = k.split(':'); de, a = [], []
+        if not r: continue
         for g in r.split(' | '):
             n, w = g.split(':', 1); x = None if '/' in n else [] if n == '-' else [int(z) for z in n.split(',')]
             for q in w.split(' '): de.append(q); a.append(x)
@@ -15,6 +16,11 @@ def zeilen(f, he):
 if '--nur-eigen' not in sys.argv:
     for f in glob.glob(B + '/fertig/*.txt'):
         t = os.path.basename(f)[:-4]; d = json.loads(re.search(r'\]=(\{.*\});$', open(f'{B}/../../../bavli-goldschmidt/{t}.js').read().strip(), re.S)[1])['pages']
+        zeilen(f, lambda p, j: d[p][int(j) - 1][0].split(' '))
+M = os.path.dirname(os.path.abspath(__file__))
+if '--nur-eigen' not in sys.argv and os.path.realpath('.') != M:  # anderes Werk: auch aus der gelesenen Mechilta
+    for f in glob.glob(M + '/fertig/*.txt'):
+        d = json.loads(re.search(r'\]=(\{.*\});$', open(f'{M}/../../../mekhilta-wuensche/{os.path.basename(f)[:-4]}.js').read().strip(), re.S)[1])['pages']
         zeilen(f, lambda p, j: d[p][int(j) - 1][0].split(' '))
 for f in glob.glob('fertig/*.txt'):
     V = json.load(open(f'vorschlag/{os.path.basename(f)}'.replace('.txt', '.json'))); a = len(R); zeilen(f, lambda p, j: V[p][str(int(j) - 1)]['he']); fest |= {(os.path.basename(f)[:-4], r[1]) for r in R[a:]}

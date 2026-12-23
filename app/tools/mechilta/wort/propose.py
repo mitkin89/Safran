@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Vorschlag der Wortzuordnung Winter/Wünsche ↔ Mechilta (Beeri-Ausgabe, Koren 2019, über Sefaria).
 propose.py <he.json aus dem Sefaria-Export (merged.json)> → vorschlag/<Traktat>.json
+propose.py <he.json> "Bereshit Rabbah" → vorschlag/Bereshit_Rabbah.json (Werk ohne Traktate; schreibt ins aktuelle Verzeichnis und lernt auch aus der Mechilta)
 Lernmaterial des automatischen Laufs (eflomal): die Mechilta selbst, die Tora mit Zunz/Philippson/Hirsch, die Bavli-Zuordnungen (Goldschmidt).
 Je Kapitel und Segment: {"he": [Wörter], "de": [Wörter], "a": [je deutschem Wort Liste hebräischer Wortnummern ab 1], "s": [1 sicher, 0 unsicher]}"""
 import collections, glob, html, json, os, re, subprocess, sys, tempfile
@@ -24,10 +25,12 @@ def flach(t):
     return [y for x in t for y in flach(x)]
 def lies(f): return json.load(open(f))
 paare = []  # (Quelle, he, de)
-H, G = lies(sys.argv[1])['text'], lies(glob.glob(f'{APP}/bundled/own/Mekhilta DeRabbi Yishmael/de/*.json')[0])['text']
+WERK = sys.argv[2] if len(sys.argv) > 2 else 'Mekhilta DeRabbi Yishmael'
+H, G = lies(sys.argv[1])['text'], lies([f for f in glob.glob(f'{APP}/bundled/own/{WERK}/de/*.json') if 'nsche' in f][0])['text']
+if isinstance(H, list): H, G = {'Tractate ' + WERK: H}, {'Tractate ' + WERK: G}
 for t in H:
     for c, (hc, gc) in enumerate(zip(H[t], G[t]), 1):
-        for j, h in enumerate(hc): paare.append(((t[9:], c, j), lesetext(h), lesetext(gc[j]) if j < len(gc) else []))
+        for j in range(max(len(hc), len(gc))): paare.append(((t[9:], c, j), lesetext(hc[j]) if j < len(hc) else [], lesetext(gc[j]) if j < len(gc) else []))
 n = len(paare)
 for b in ('Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'):
     he = lies(glob.glob(f'{APP}/bundled/own/{b}/he/Westminster*.json')[0])['text']
@@ -38,7 +41,7 @@ for b in ('Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'):
             if len(hc) == len(gc):
                 for h, g in zip(hc, gc):
                     if isinstance(g, str): paare.append((None, lesetext(h.replace('־', ' ')), lesetext(g)))
-for f in glob.glob(f'{APP}/bavli-goldschmidt/*.js'):
+for f in glob.glob(f'{APP}/bavli-goldschmidt/*.js') + (glob.glob(f'{APP}/mekhilta-wuensche/*.js') if len(sys.argv) > 2 else []):
     d = json.loads(re.search(r'\]=(\{.*\});$', open(f).read().strip(), re.S)[1])
     for S in d['pages'].values():
         for h, r in S: paare.append((None, h.split(), [w for g in r.split('|') if r for w in g.split(':', 1)[1].split(' ')]))
@@ -57,7 +60,7 @@ A, B, idx = [], [], []
 for k, (_, h, g) in enumerate(paare):
     hi = [i for i, w in enumerate(h) if kons(w)]; gi = [i for i, w in enumerate(g) if ds(w)]
     if hi and gi and len(hi) < 1000 and len(gi) < 1000: A.append(' '.join(hs(h[i]) for i in hi)); B.append(' '.join(ds(g[i]) for i in gi)); idx.append((k, hi, gi))
-print(len(paare), 'Paare,', n, 'aus der Mechilta')
+print(len(paare), 'Paare,', n, 'aus dem Werk')
 tmp = tempfile.mkdtemp(); Aligner().align(A, B, links_filename_fwd=tmp + '/f', links_filename_rev=tmp + '/r', quiet=True)
 P = lambda l: {tuple(map(int, x.split('-'))) for x in l.split()}
 def gdfa(f, r):

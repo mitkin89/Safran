@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """vorschlag/ + fertig/ → app/mekhilta-wuensche/<Traktat>.js (faul geladen).
-bauen.py            baut alle Traktate
+bauen.py            baut alle Traktate; in einem anderen Werkverzeichnis (tools/bereschit-rabba/wort) nach app/midrasch-wuensche, große Werke in Dateien zu 25 Kapiteln (<Werk>_1.js …)
 bauen.py --zurueck  stellt vorschlag/ aus den App-Dateien wieder her (vorschlag/ steht nicht im Repo)
 Je Kapitel: Liste von [hebräisches Segment, „n[,n]:Text|…“]; n = Wortnummer im Segment, „s/n“ = Wort n in Segment s desselben Kapitels, „c/s/n“ = Kapitel c, „-“ ohne Gegenstück, „?“ offen."""
 import glob, json, os, re, sys
-A = '../../../mekhilta-wuensche/'; os.makedirs(A, exist_ok=True); os.makedirs('vorschlag', exist_ok=True)
+MEK = os.path.realpath('.') == os.path.dirname(os.path.realpath(__file__)); A = '../../../mekhilta-wuensche/' if MEK else '../../../midrasch-wuensche/'; os.makedirs(A, exist_ok=True); os.makedirs('vorschlag', exist_ok=True)
 def woerter(r):
     for g in r.split('|') if r else []:
         n, w = g.split(':', 1)
         for q in w.split(' '): yield q, n
 if '--zurueck' in sys.argv:
-    for f in glob.glob(A + '*.js'):
-        V = {}
+    W = {}
+    for f in sorted(glob.glob(A + '*.js')):
+        V = W.setdefault(re.sub(r'_\d+$', '', os.path.basename(f)[:-3]), {})
         for p, S in json.loads(re.search(r'\]=(\{.*\});$', open(f).read().strip(), re.S)[1])['pages'].items():
             V[p] = {str(j): {'he': h.split(' ') if h else [], 'de': [w for w, _ in woerter(r)], 'a': [[] if n in '-?' or '/' in n else [int(z) for z in n.split(',')] for _, n in woerter(r)], 's': [1] * sum(1 for _ in woerter(r))} for j, (h, r) in enumerate(S)}
-        json.dump(V, open(f'vorschlag/{os.path.basename(f)[:-3]}.json', 'w'), ensure_ascii=False)
+    for t, V in W.items(): json.dump(V, open(f'vorschlag/{t}.json', 'w'), ensure_ascii=False)
     sys.exit()
 n = r = 0
 for f in sorted(glob.glob('vorschlag/*.json')):
@@ -37,6 +38,8 @@ for f in sorted(glob.glob('vorschlag/*.json')):
             assert not any('|' in w for w in s['de']), (fn, p, j + 1)
             rows.append([' '.join(s['he']), '|'.join(f'{k}:{w}' for k, w in g)]); n += len(s['de']); r += len(s['de']) * (p in F)
         pages[p] = rows
-    d = {'read': sorted(F, key=int), 'pages': pages}
-    open(f'{A}{fn}.js', 'w').write('// Erzeugt von tools/mechilta/wort/bauen.py\n(window.WUENSCHE_IL=window.WUENSCHE_IL||{})[' + json.dumps(fn) + ']=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    for i in range(1, 2 if MEK else -(-len(pages) // 25) + 1):
+      teil = pages if MEK else {p: x for p, x in pages.items() if -(-int(p) // 25) == i}; name = fn if MEK else f'{fn}_{i}'; d = {'read': [p for p in sorted(F, key=int) if p in teil], 'pages': teil}
+      assert MEK or not re.search(r'[:|]\d+/\d+/\d+', json.dumps(teil)), 'Verweis auf anderes Kapitel'
+      open(f'{A}{name}.js', 'w').write('// Erzeugt von tools/mechilta/wort/bauen.py\n(window.WUENSCHE_IL=window.WUENSCHE_IL||{})[' + json.dumps(name) + ']=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f'{n} deutsche Wörter, davon {r} in gelesenen Kapiteln')
