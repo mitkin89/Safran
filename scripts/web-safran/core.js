@@ -48,8 +48,15 @@ const saveGone = () => user.put('/data/.entfernt', { d: Buffer.from(JSON.stringi
 const stat = (size, t, dir) => ({ size, mtimeMs: t, ctimeMs: t, mtime: new Date(t), isDirectory: () => !!dir, isFile: () => !dir });
 const isDir = p => p === '/' || dirs.has(p.replace(/\/$/, '')) || /^\/(app|data|tmp|download|upload)(\/library(\/own)?)?\/?$/.test(p);
 const bytes = d => typeof d === 'string' ? new TextEncoder().encode(d) : d instanceof ArrayBuffer ? new Uint8Array(d) : new Uint8Array(d.buffer, d.byteOffset, d.byteLength).slice();
+// Suche: liest die Texte der Reihe nach; hier werden die nächsten zwölf schon mitgeladen, sonst wartet jede Datei einzeln auf das Netz
+const ahead = { list: [], pos: new Map(), got: new Map(), seen: new Set() }; // seen: schon einmal angefordert
+const readAhead = (p, s) => {
+  const i = ahead.pos.get(p); if (i == null) return load(s);
+  for (let k = i; k <= i + 12 && k < ahead.list.length; k++) { const q = ahead.list[k], x = shipped(q); if (!x || x.inline || ahead.seen.has(q)) continue; ahead.seen.add(q); const r = load(x); r.catch(() => {}); ahead.got.set(q, r); }
+  const r = ahead.got.get(p) || load(s); ahead.got.delete(p); return r;
+};
 const fsp = {
-  async readFile(p, o) { p = norm(p); const u = p.startsWith('/app/') ? null : await user.get(p); if (u) return text(u.d, o); const s = shipped(p); if (!s) throw fail('ENOENT', p); return text(s.inline ? bytes(s.inline) : await load(s), o); },
+  async readFile(p, o) { p = norm(p); const u = p.startsWith('/app/') ? null : await user.get(p); if (u) return text(u.d, o); const s = shipped(p); if (!s) throw fail('ENOENT', p); return text(s.inline ? bytes(s.inline) : await readAhead(p, s), o); },
   async stat(p) { p = norm(p); const u = p.startsWith('/app/') ? null : await user.get(p); if (u) return stat(u.d.length, u.t); const s = shipped(p); if (s) return stat(s.inline ? s.inline.length : s[1], 0); if (isDir(p) || (await user.keys(p.replace(/\/?$/, '/'))).length) return stat(0, 0, true); throw fail('ENOENT', p); },
   async access(p) { await fsp.stat(p); },
   async writeFile(p, d, o) {
@@ -208,7 +215,7 @@ self.onmessage = e => {
   if (m.start) { // Suchprozess
     const pp = Object.assign(new Emitter(), { postMessage: x => self.postMessage({ m: x }), close() { self.postMessage({ x: 1 }); } }); wt = { isMainThread: false, workerData: m.workerData, parentPort: pp };
     const early = []; self.onmessage = x => { if (pp._l.message) pp.emit('message', x.data.m); else early.push(x.data.m); };
-    boot(m.base).then(() => { requireFrom('/app/x.js')('./' + m.start); early.forEach(x => pp.emit('message', x)); }).catch(x => self.postMessage({ m: { type: 'error', error: errOf(x) } })); return;
+    boot(m.base).then(() => { const w = m.workerData || {}; (w.entries || []).forEach((e, i) => { const p = norm(path.join(w.dir, e.rel)); ahead.list.push(p); ahead.pos.set(p, i); }); requireFrom('/app/x.js')('./' + m.start); early.forEach(x => pp.emit('message', x)); }).catch(x => self.postMessage({ m: { type: 'error', error: errOf(x) } })); return;
   }
   if (m.base) ready = boot(m.base).then(refreshIndex).then(() => { requireFrom('/app/x.js')('./main.js'); stage('bereit'); }); if (m.base) ready.catch(e => self.postMessage({ stufe: 'fehler', text: errOf(e) }));
   if (m.port) connect(m.port, m.frame);
