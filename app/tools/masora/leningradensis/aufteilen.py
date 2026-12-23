@@ -1,11 +1,11 @@
 # Verteilt fertige Blätter mit mehreren Büchern (Stellen mit Buchkürzel, "Hos 1:2") auf die Einträge in blaetter.json.
-# Aufruf: aufteilen.py <Arbeitsordner>; schreibt lesungen/A|B/<id>.tsv und fertig/<id>.json
+# Aufruf: aufteilen.py <Arbeitsordner> [weitere Bücher, die ganz auf einem Blatt stehen]; schreibt lesungen/A|B/<id>.tsv und fertig/<id>.json
 import json,os,re,sys
 W=sys.argv[1];H=os.path.dirname(os.path.abspath(__file__));B=json.load(open(H+'/blaetter.json'));S=json.load(open(W+'/bereiche.json'));L=list(S)
 ein={}                                              # (Blatt, Buchkürzel) -> id
 for b in B:
     n='F'+b['blatt'][:3]+('A' if 'recto' in b['blatt'] else 'B')
-    if n in S and b['buch'] in ('Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi'): ein[n,b['kurz']]=b['id']
+    if n in S and b['buch'] in (S[n][0][0],S[n][1][0],*sys.argv[2:]): ein[n,b['kurz']]=b['id']
 def ziel(n,k):
     i=L.index(n)
     for j in (i,i-1,i+1):

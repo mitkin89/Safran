@@ -1,0 +1,40 @@
+mp	1	24:15	20	בעבר	מעבר ק	zu lesen (Qere): מעבר		sicher	
+mp	1	24:15	31,32	ואנכי וביתי	ל			sicher	Kringel zwischen ואנכי und וביתי.
+mp	1	24:17	4,5	הוא המעלה	ל			sicher	Kringel zwischen הוא und המעלה; einmalig ist הוא המעלה (über הוא auch ein Telischa).
+mp	1	24:17	13,14	ואשר עשה	ז		Dtn 11,4; Dtn 11,5; Dtn 11,6; Jos 24,17; 1 Kön 2,24; 1 Kön 16,5; 2 Kön 20,20	sicher	Kringel zwischen ואשר und עשה; Buchstabe klein und dick.
+mp	1	24:17	26,27	ובכל העמים	ל			sicher	Kringel zwischen ובכל und העמים.
+mp	1	24:18	6,7	ואת האמרי	ד		Gen 10,16; Gen 15,21; Jos 24,18; 1 Chr 1,14	sicher	Vgl. Masora magna oben.
+mp	1	24:18	10	מפנינו	ה		Jos 2,24; Jos 4,23; Jos 24,18; Ri 11,24; Jes 30,11	sicher	ה oder ח. Über כי הוא (Zeile darunter) scheint ein weiterer Kringel ohne Note zu stehen.
+mp	1	24:19	11,12	אלהים קדשים	ל			sicher	Kringel zwischen אלהים und קדשים.
+mp	1	24:19	15	קנוא	ד			unsicher	Plene nur Jos 24,19 und Nah 1,2. Vgl. Masora magna oben (ד, ב מלין וב חסירין).
+mp	1	24:19	20	ולחטאותיכם	ד מל	viermal plene	Jos 24,19; Jes 59,2; Jer 5,25; Ez 21,29	sicher	Mit verschiedenen Vorsilben; vgl. Masora magna unten.
+mp	1	24:20	6,7	אלהי נכר	ג		Dtn 31,16; Jos 24,20; Jer 5,19	sicher	Vgl. Masora magna unten.
+mp	1	24:20	9	והרע	ל			sicher	So vokalisiert.
+mp	2	24:20	11	וכלה	ו		Gen 41,30; Lev 16,20; Num 4,15; Jos 24,20; Jes 27,10; Ez 42,15	sicher	So vokalisiert (Piel); vgl. Masora magna oben.
+mp	2	24:22	15	אותו	ד מל בסיפ	viermal plene in diesem Buch		unsicher	suche.py zählt fünf Stellen: Jos 6,18; 16,6; 24,3; 24,4; 24,22.
+mp	2	24:24	1,2	ויאמרו העם	ג		Jos 24,24; Ri 10,18; 1 Sam 14,40	sicher	Kringel zwischen ויאמרו und העם; vgl. Masora magna unten.
+mp	2	24:24	9	ובקולו	ב חד מל	zweimal, einmal plene	Dtn 13,5; Jos 24,24	sicher	Vgl. Masora magna unten.
+mp	2	24:25	9,10	חק ומשפט	ג		Ex 15,25; Jos 24,25; Esra 7,10	sicher	Zwischen Spalte 2 und 3; in derselben Zeile steht auch über עצמות יוסף (24,32) ein Kringel, das nur zweimal vorkommt.
+mp	2	24:26	7,8	תורת אלהים	ל			sicher	Kringel vor אלהים.
+mp	2	24:26	12	ויקימה	ל			sicher	
+mp	2	24:26	17	במקדש	ב		Jos 24,26; Klgl 2,20	sicher	Kringel (ausgefüllt) zwischen במקדש und יהוה.
+mp	2	24:27	11	לעדה	ג		Gen 21,30; Jos 24,27; Jos 24,27	sicher	So vokalisiert (לְעֵדָה).
+mp	2	24:27	17,18	אמרי יהוה	ל			sicher	Kringel nach אמרי. Großes ל.
+mp	3	24:29	1,2,3,4	ויהי אחרי הדברים האלה	ג		Gen 22,20; Gen 48,1; Jos 24,29	sicher	Kringel zwischen ויהי und אחרי und zwischen אחרי und הדברים.
+mp	3	24:29	7,8,9,10	בן נון עבד יהוה	ב		Jos 24,29; Ri 2,8	sicher	Kringel zwischen יהושע und בן und vor יהוה.
+mp	3	24:30	5,6	בתמנת סרח	ל			sicher	Kringel zwischen בתמנת und סרח.
+mp	3	24:31	8,9	וכל ימי	ג		Jos 24,31; Ri 2,7; 2 Kön 23,22	sicher	Kringel zwischen וכל und ימי.
+mp	3	24:31	16,17	ואשר ידעו	ל			sicher	Kringel vor ידעו.
+mp	3	24:32	21	במאה	ה		Gen 33,19; Jos 24,32; 1 Sam 18,25; 2 Sam 3,14; 2 Chr 25,6	sicher	Linker Rand.
+mp	3	24:32	22	קשיטה	ג		Gen 33,19; Jos 24,32; Ijob 42,11	sicher	
+mp	3	24:32	26	לנחלה	הי	fünfzehnmal	Num 18,21; Num 18,24; Dtn 29,7; Jos 11,23; Jos 14,9; Jos 14,13; Jos 14,14; Jos 24,32; 1 Kön 8,36; 1 Kön 8,53; Ez 36,12; Ez 44,28; Ps 33,12; Ps 136,21; 2 Chr 6,27	sicher	
+mp	3	24:33	11	נתן	כא	einundzwanzigmal		unsicher	So vokalisiert (נִתַּן) zählt suche.py 15 Stellen; mit Vorsilben zu prüfen.
+mp	3	24:33	14	אפרים	סכום הפסוקים של ספר שש מאות וחמשים וששה	Schlussvermerk: Summe der Verse des Buches: 656		unsicher	Drei sehr blasse Zeilen unter dem Buchende. Zeile 1 (סכום הפסוקים של ספר) und Zeile 2 (שש מאות וחמשים, langgezogenes ם) in Umrissen gut erkennbar. Zeile 3 sicher nur וש…, der Rest nach den Resten am ehesten וששה, danach Schlusszeichen; die Einerzahl ist also unsicher. tanach.json hat 658 Verse; ohne Jos 21,36–37, die auf Blatt F133B im Text fehlen, sind es 656. Keine Zahl der Sedarim erkennbar.
+mm	oben	24:15	1	ואם	כל יהושע ושפטים ואם ראש פסוק וכל שמואל דכותהון ואם ב מ ו אם	in ganz Josua und Richter steht am Versanfang ואם, und in ganz Samuel ebenso ואם, außer sechsmal אם	כל יהושע ושפטים ואם ראש פסוק | וכל שמואל דכותהון ואם ב מ ו אם = 1 Sam 2,25; 1 Sam 12,14; 1 Sam 14,9; 1 Sam 17,9; 1 Sam 20,6; 1 Sam 20,7	sicher	Das Wort (24,15 Anfang) steht auf dem vorigen Blatt (F135A). Die sechs Stellen sind aus der Zählung ergänzt, nicht genannt.
+mm	oben	24:18	6,7	ואת האמרי	ואת האמרי ד וסימנהון ואת היבוסי ואת האמרי ויגרש יהוה הגרגשי		ואת האמרי ד | ואת היבוסי ואת האמרי = Gen 10,16; 1 Chr 1,14 | ויגרש יהוה = Jos 24,18 | הגרגשי = Gen 15,21	sicher	
+mm	oben	24:19	15	קנוא	קנוא ד ב מלין וב חסירין ויאמר וחבירו אל אל	viermal, zweimal plene und zweimal defektiv	קנוא ד ב מלין וב חסירין | ויאמר = Jos 24,19 | וחבירו = Nah 1,2 | אל אל = ?	unsicher	וחבירו undeutlich. Plene stehen Jos 24,19 und Nah 1,2; die beiden defektiven (אל אל) sind nicht sicher zu bestimmen (קנא u. a. Ex 20,5; 34,14; Dtn 4,24; 5,9; 6,15).
+mm	oben	24:20	11	וכלה	וכלה ו וסימנ הרעב מכפר אהרן סעיפיה אתכם את מדות		וכלה ו | הרעב = Gen 41,30 | מכפר = Lev 16,20 | אהרן = Num 4,15 | סעיפיה = Jes 27,10 | אתכם = Jos 24,20 | את מדות = Ez 42,15	sicher	
+mm	unten	24:19	20	ולחטאותיכם	ולחטאותיכם ד מל לפשעיכם ולחטאותיכם וחטאותיכם הסתירו פנים וחטאותיכם מנעו הטוב להראות	viermal plene	ולחטאותיכם ד מל | לפשעיכם ולחטאותיכם = Jos 24,19 | וחטאותיכם הסתירו פנים = Jes 59,2 | וחטאותיכם מנעו הטוב = Jer 5,25 | להראות = Ez 21,29	sicher	
+mm	unten	24:24	9	ובקולו	ובקולו ב חד מל וחד חס אחרי יהוה אלהיכם תלכו ואתו ויאמרו העם אל יהושע את יהוה	zweimal, einmal plene und einmal defektiv	ובקולו ב חד מל וחד חס | אחרי יהוה אלהיכם תלכו ואתו = Dtn 13,5 | ויאמרו העם אל יהושע את יהוה = Jos 24,24	sicher	
+mm	unten	24:24	1,2	ויאמרו העם	ויאמרו העם ג נעבד ב???ייה שרי גלעד וא?????ין לן לעבר אחד		ויאמרו העם ג | נעבד = Jos 24,24 | שרי גלעד = Ri 10,18 | לעבר אחד = 1 Sam 14,40	unsicher	Zwei Wörter (zwischen נעבד und שרי, etwa בתרייה, und vor לעבר אחד, etwa ואתנסיסדרון לן) nicht sicher lesbar, wohl aramäische Verbindungswörter; die drei Stellen gehen auf.
+mm	unten	24:20	6,7	אלהי נכר	אלהי נכר ג כי תעזבו אלהי נכר כאשר עזבתם אותי וקם העם הזה וזנה אחרי		אלהי נכר ג | כי תעזבו אלהי נכר = Jos 24,20 | כאשר עזבתם אותי = Jer 5,19 | וקם העם הזה וזנה אחרי = Dtn 31,16	sicher	

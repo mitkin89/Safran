@@ -1,0 +1,39 @@
+mp	1	4:3	1	וצוו	ב		Jos 1,11; Jos 4,3	sicher	
+mp	1	4:3	12	הכין	ל	לית		sicher	so punktiert (הָכין) einmalig
+mp	1	4:3	19	והנחתם	ב		Jos 4,3; Jes 65,15	sicher	והִנַּחתם; Num 17,19 anders punktiert; mm dazu auf F122B
+mp	1	4:4	4,5	שנים העשר	ל	לית		sicher	Kringel zwischen den Wörtern
+mp	1	4:5	1,2	ויאמר להם	כג			unsicher	erster Buchstabe beschädigt (כ, ב oder נ); Kringel zwischen ויאמר und להם; Zählung: 38 im Tanach, 18 in den Propheten; Kreis über עברו ist Telischa
+mp	1	4:5	20,21,22	שבטי בני ישראל	ג		Num 36,3; Jos 4,5; Jos 4,8	sicher	Kringel zwischen שבטי und בני und am Zeilenende
+mp	1	4:6	7	ישאלון	ב		Jos 4,6; Jos 4,21	sicher	
+mp	1	4:7	1,2	ואמרתם להם	ב		Jos 4,7; 1 Sam 14,34	sicher	siehe mm oben
+mp	2	4:7	19	לזכרון	?			unlesbar	Kringel über לזכרון; am linken Rand nur ein verwischtes Zeichen (evtl. ו); לזכרון plene 5mal: Ex 12,14; Ex 30,16; Num 10,10; Jos 4,7; Sach 6,14
+mp	2	4:8	20,21,22	שבטי בני ישראל	ג		Num 36,3; Jos 4,5; Jos 4,8	sicher	Kringel am Zeilenende nach שבטי und nach בני; siehe mm oben
+mp	2	4:8	23	ויעברום	ל	לית		sicher	
+mp	2	4:8	27	וינחום	ב חמ חס וחד מל	ב חד חסיר וחד מלא	Jos 4,8; Jos 6,23	unsicher	2. Buchstabe von חמ sieht wie מ aus, nach dem Sinn חד
+mp	2	4:10	19,20,21,22	ככל אשר צוה משה	ב		Jos 4,10; 1 Chr 6,34	sicher	Kringel zwischen ככל und אשר und am Zeilenanfang vor צוה; ככל אשר צוה allein 18mal
+mp	2	4:10	27	ויעברו	ב		Jos 4,10; Mi 2,13	sicher	mit Cholem (Pausa); siehe mm oben
+mp	2	4:11	6	לעבור	ד מל	ד מלא	Jos 4,1; Jos 4,11; 2 Sam 15,24; Nah 2,1	sicher	
+mp	2	4:12	9	חמשים	ד וחס	ד וחסיר	Ex 13,18; Jos 1,14; Jos 4,12; Ri 7,11	sicher	ד verkleckst; Bedeutung „gerüstet“
+mp	3	4:13	1	כארבעים	ל	לית		sicher	
+mp	3	4:13	3,4	חלוצי הצבא	ל	לית		sicher	Kringel am Zeilenende nach חלוצי
+mp	3	4:14	3	גדל	ב את המן		Jos 4,14; Est 3,1	sicher	Stichwort = Est 3,1
+mp	3	4:14	10	ויראו	ד חס וכל שמ כות ב מ א	ד חסיר וכל שמואל דכותהון בר מן א	Jos 4,14; 1 Kön 3,28; 2 Kön 10,4; Mi 7,17	sicher	ויראו „fürchten“ mit nur einem Jod; Buchstaben von כות verkleckst (evtl. דכות); Ausnahme in Samuel: 1 Sam 17,24 וייראו
+mp	3	4:15	1,2,3,4	ויאמר יהוה אל יהושע	ג			unsicher	Kringel zwischen יהוה und אל; Zahl nicht bestätigt (ויאמר יהוה אל יהושע 11mal, mit לאמר 2mal: Jos 4,1.15)
+mp	3	4:16	1	צוה	ג		Jos 4,16; 1 Kön 5,20; Ps 44,5	sicher	
+mp	3	4:16	6	העדות	יב		Ex 26,33; Ex 40,3; Ex 40,21; Lev 16,13; Num 1,53; Num 17,19; Num 17,23; Num 17,25; Jos 4,16; 2 Kön 11,12; 2 Chr 23,11; 2 Chr 24,6	sicher	plene geschrieben 12mal; steht doppelt: am rechten Rand (zwischen Sp. 2 und 3) und am linken Rand links neben ג
+mp	3	4:16	7	ויעלו	ג		Jos 4,16; Ez 27,30; Joel 4,12	sicher	mit Waw copulativum (Schwa)
+mp	3	4:18	2	בעלות	כעלות ק	כעלות קרי		sicher	Qere (Ketiv בעלות)
+mp	3	4:18	22,23	כתמול שלשום	ג בנביא		Jos 4,18; 2 Kön 13,5	unsicher	Kringel zwischen den Wörtern; Lesung klar, Zahl nicht bestätigt: כתמול שלשום in den Propheten 2mal (dazu Gen 31,2), mit כאתמול (1 Sam 14,21; 1 Sam 19,7) 4mal
+mp	3	4:18	24,25	על כל	ג בס	ג בסיפרא	Jos 3,15; Jos 4,18; Jos 22,20	sicher	Kringel am Zeilenanfang vor כל; Note zwischen Sp. 2 und 3; Jos 22,20 ועל כל
+mp	3	4:21	1,2,3,4	ויאמר אל בני ישראל	ב		Jos 4,21; 1 Sam 10,18	sicher	Kringel zwischen ויאמר und אל und zwischen בני und ישראל
+mm	oben	4:5	6,7	ארון יהוה	ארון יהוה יא בסיפר וסימנהון כפות עברו תם יובלים ושלאחר ויסב א ושלאחר ושלאחר ב בו ויקרע יהושע		ארון יהוה יא בסיפר וסימנהון | כפות = Jos 3,13 | עברו = Jos 4,5 | תם = Jos 4,11 | יובלים = Jos 6,6 | ושלאחר = Jos 6,7 | ויסב א = Jos 6,11 | ושלאחר = Jos 6,12 | ושלאחר ב בו = Jos 6,13 | ויקרע יהושע = Jos 7,6	unsicher	Zahl יא (11), aufgezählt und gezählt werden 10 (Jos 6,13 zweimal); תם sieht wie הם aus; ושלאחר(יו) = der folgende Vers; א nach ויסב nicht sicher gedeutet
+mm	oben	4:5	20,21,22	שבטי בני ישראל	שבטי בני ישראל ג והיו לאחד למספר וחבירו		שבטי בני ישראל ג | והיו לאחד = Num 36,3 | למספר וחבירו = Jos 4,5; Jos 4,8	sicher	
+mm	oben	4:7	1,2	ואמרתם להם	ואמרתם להם ב אשר נכרתו מימי פצו		ואמרתם להם ב | אשר נכרתו מימי = Jos 4,7 | פצו = 1 Sam 14,34	sicher	צ von פצו sieht wie ינ aus
+mm	oben	4:10	27	ויעברו	ויעברו ב וימהרו העם עלה הפרץ וחד יגעשו עם ויעברו		ויעברו ב | וימהרו העם = Jos 4,10 | עלה הפרץ = Mi 2,13 | וחד יגעשו עם ויעברו = Ijob 34,20	sicher	
+mm	oben	4:13	1	כארבעים	יהושע כארבעים כשם שפטים בארבעים בשם		יהושע כארבעים כשם = Jos 4,13 | שפטים בארבעים בשם = Ri 5,8	sicher	Merkhilfe zum Unterschied כארבעים / בארבעים; Sinn von כשם / בשם unklar
+mm	unten	3:7	13	ידעון	ידעון ד גדלך כל תפלה דמלכ ושלאחר שפתי צדיק		ידעון ד | גדלך = Jos 3,7 | כל תפלה דמלכ = 1 Kön 8,38 | ושלאחר = 1 Kön 8,43 | שפתי צדיק = Spr 10,32	sicher	Bezugswort auf der vorigen Seite F122B
+mm	unten	3:8	1,2	ואתה תצוה	ואתה תצוה ב את הכהנים נשאי את בני ישראל		ואתה תצוה ב | את הכהנים נשאי = Jos 3,8 | את בני ישראל = Ex 27,20	sicher	Bezugswort auf der vorigen Seite F122B
+mm	unten	3:8	9	כבאכם	כבאכם ג וחסי עד קצה מי הירדן אל עם העיר		כבאכם ג וחסי | עד קצה מי הירדן = Jos 3,8 | אל עם = Ri 18,10 | העיר = 1 Sam 9,13	sicher	Bezugswort auf der vorigen Seite F122B
+mm	unten	3:9	6	גשו	גשו ג וחס גשו הנה גשו הלם גשו והביאו		גשו ג וחס | גשו הנה = Jos 3,9 | גשו הלם = 1 Sam 14,38 | גשו והביאו = 2 Chr 29,31	sicher	Bezugswort auf der vorigen Seite F122B
+mm	unten	3:10	4	תדעון	תדעון ד בזאת בזאת למען למען		תדעון ד | בזאת = Num 16,28 | בזאת = Jos 3,10 | למען = Ex 11,7 | למען = Ijob 19,29	sicher	Bezugswort auf der vorigen Seite F122B
+mm	unten	3:12	4,5	שני עשר	שני עשר ו תהיין קרבנם ועתה גוא גבול עומד דמלכ חדש דשא קינה		שני עשר ו | תהיין = Ex 28,21 | קרבנם = Num 7,3 | ועתה = Jos 3,12 | גוא גבול = Ez 47,13 | עומד דמלכ = 1 Kön 7,25 | חדש דשא קינה = Ez 32,1	sicher	Bezugswort auf der vorigen Seite F122B; גוא für גה (Ez 47,13); שא קינה = Ez 32,2

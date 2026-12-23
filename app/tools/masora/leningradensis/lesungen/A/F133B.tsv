@@ -1,0 +1,40 @@
+mp	1	21:34	14	קרתה	ל			sicher	
+mp	1	21:35	6	נהלל	ל			sicher	Kringel über נהלל; konsonantisch auch Ri 1,30 (dort andere Vokale).
+mp	1	21:35	8,9	מגרשה ערים	ג			unsicher	Kringel zwischen מגרשה und ערים; die Verbindung steht elfmal in Jos 21. Bezug der Zahl unklar.
+mp	1	21:42	1	תהיינה	ל ראש פסוק	einmal am Versanfang		sicher	
+mp	1	21:42	6	ומגרשיה	ב מל	zweimal plene		unsicher	Mit ו nur hier; Zahl passt nicht (מגרשיה plene sonst oft in 1 Chr 6).
+mp	1	21:43	1	ויתן	ס יד	Seder 14		sicher	Verziertes ס; יד darunter in größerer, dunklerer Schrift.
+mp	2	21:43	4,5,6	את כל הארץ	יד	vierzehnmal		unsicher	Kringel zwischen את־כל und הארץ; suche.py zählt 13 (12 davon את כל הארץ gleich punktiert, dazu Ps 72,19).
+mp	2	21:43	11	וירשוה	ל חס	einmal, defektiv		sicher	
+mp	2	21:44	1	וינח	ו		Ex 10,14; Ex 20,11; Jos 21,44; 2 Chr 14,6; 2 Chr 15,15; 2 Chr 20,30	sicher	
+mp	2	21:44	9,10	ולא עמד	ג		Gen 45,1; Jos 21,44; 2 Kön 15,20	sicher	Vgl. Masora magna oben.
+mp	2	21:44	12	בפניהם	ב		Jos 21,44; Ez 6,9	sicher	
+mp	2	21:45	1	לא	ז ראש פסוק בסיפ	siebenmal am Versanfang in diesem Buch	Jos 1,5; Jos 1,8; Jos 8,35; Jos 11,19; Jos 11,22; Jos 21,45; Jos 22,3	sicher	
+mp	2	22:1	7,8	מטה מנשה	ג וכל מחצי	dreimal, und ebenso alle Stellen mit מחצי		sicher	Ohne מחצי/ממחצית/חצי bleiben u. a. Num 2,20; Num 34,14; Jos 22,1.
+mp	2	22:2	11,12	עבד יהוה	יד בסיפ	vierzehnmal in diesem Buch	Jos 1,1; Jos 1,13; Jos 1,15; Jos 8,31; Jos 8,33; Jos 11,12; Jos 12,6; Jos 13,8; Jos 14,7; Jos 18,7; Jos 22,2; Jos 22,4; Jos 22,5; Jos 24,29	sicher	Kringel vor עבד und über יהוה.
+mp	2	22:3	14	מצות	ו			unsicher	Kringel hinter מצות (vor יהוה). מצות im Singular steht 17mal, מצות יהוה nach der Masora magna dreimal; Bezug der Zahl unklar.
+mp	2	22:5	7,8	ואת התורה	ל			sicher	
+mp	3	22:5	13,14	עבד יהוה	יד בסיפ	vierzehnmal in diesem Buch	Jos 1,1; Jos 1,13; Jos 1,15; Jos 8,31; Jos 8,33; Jos 11,12; Jos 12,6; Jos 13,8; Jos 14,7; Jos 18,7; Jos 22,2; Jos 22,4; Jos 22,5; Jos 24,29	sicher	Auch über לאהבה scheint ein Kringel zu stehen, eine eigene Note dazu fehlt.
+mp	3	22:5	19	וללכת	ד		Dtn 19,9; Dtn 26,17; Jos 22,5; Ijob 34,8	sicher	Vgl. Masora magna oben.
+mp	3	22:5	26	ולעבדו	ב		Dtn 11,13; Jos 22,5	sicher	
+mp	3	22:6	3	וישלחם	ד			unsicher	Lesung ד (gleiches Zeichen wie bei וללכת); die Form steht neunmal, mit folgendem וילכו zweimal.
+mp	3	22:6	5,6	אל אהליהם	ב		Jos 22,6; Jos 22,7	sicher	Kringel am Zeilenanfang vor אהליהם, zwischen אל und אהליהם.
+mp	3	22:7	7	ולחציו	ל			sicher	
+mp	3	22:7	12	מעבר	בעבר ק	zu lesen (Qere): בעבר		sicher	
+mp	3	22:7	20,21	אל אהליהם	ב		Jos 22,6; Jos 22,7	sicher	Über וגם (Zeile darüber) steht ein Kringel ohne erkennbare Note.
+mp	3	22:7	22	ויברכם	ב			unsicher	Linker Rand. ויברכם steht fünfmal, in der Schreibung von 22,7 dreimal (Gen 48,20; Jos 22,7; Ps 107,38), am Versende nur hier.
+mp	3	22:8	4	בנכסים	ל			sicher	
+mp	3	22:8	7,8	אל אהליכם	ל			sicher	Kringel am Zeilenanfang vor אהליכם.
+mp	3	22:8	12	בכסף	הי	fünfzehnmal		unsicher	Punktiert בְּכסף zählt suche.py zwölf Stellen.
+mp	3	22:8	13	ובזהב	ג		Jos 22,8; Jer 10,4; Esra 1,4	sicher	Kringel über ובזהב; Masora magna unten: בכסף ובזהב ג.
+mp	3	22:8	16	ובשלמות	ל			sicher	
+mp	3	22:9	3,4	בני ראובן	ד בטע בסיפ	viermal mit diesem Akzent in diesem Buch		unsicher	Kringel zwischen בני und ראובן. Mit Asla auf ראובן nur Jos 4,12; 22,9; 22,31 (22,32 Telischa). Die Note steht unter und links neben dem ו zu מצות.
+mp	3	22:9	27,28,29	על פי יהוה	ו		Num 4,37; Num 4,45; Num 4,49; Num 9,23; Num 10,13; Jos 22,9	sicher	Zahl gilt für על פי יהוה ביד משה, vgl. Masora magna unten.
+mp	3	22:10	3,4	גלילות הירדן	ב		Jos 22,10; Jos 22,11	sicher	Kringel über גלילות und vor הירדן.
+mp	3	22:10	9,10,11,12,13,14	בני ראובן ובני גד וחצי שבט	ה		Jos 4,12; Jos 22,9; Jos 22,10; Jos 22,11; Jos 22,21	sicher	Kringel am Zeilenanfang zwischen בני und ראובן; die Zahl geht für בני ראובן ובני גד וחצי שבט auf.
+mm	oben	21:44	9,10	ולא עמד	ולא עמד ג וסימנהון בהתודע יוסף את אחיו מסביב ככל אשר נשבע מנחם		ולא עמד ג | בהתודע יוסף את אחיו = Gen 45,1 | מסביב ככל אשר נשבע = Jos 21,44 | מנחם = 2 Kön 15,20	sicher	
+mm	oben	22:3	14,15	מצות יהוה	מצות יהוה ג וסימנהון לא עזבתם את אחיכם נסכלת ברה		מצות יהוה ג | לא עזבתם את אחיכם = Jos 22,3 | נסכלת = 1 Sam 13,13 | ברה = Ps 19,9	sicher	Unter מצות ist Patach gesetzt.
+mm	oben	22:5	19	וללכת	וללכת ד וסימנהון כי תשמר האמרת היום להיות רק שמרו מאד לעשות וארח לחברה		וללכת ד | כי תשמר = Dtn 19,9 | האמרת היום להיות = Dtn 26,17 | רק שמרו מאד לעשות = Jos 22,5 | וארח לחברה = Ijob 34,8	sicher	
+mm	unten	22:9	27,28,29,30,31	על פי יהוה ביד משה	על פי יהוה ביד משה ו משפחת הקהתי בני מררי ויסעו בראשנה יהוה שמרו וישבו וילכו פקד אותם		על פי יהוה ביד משה ו | משפחת הקהתי = Num 4,37 | בני מררי = Num 4,45 | ויסעו בראשנה = Num 10,13 | יהוה שמרו = Num 9,23 | וישבו וילכו = Jos 22,9 | פקד אותם = Num 4,49	sicher	
+mm	unten	22:19	1	ואך	ואך ג ואך את דמכם לנפשתיכם ואך אם טמאה ואך את הדבר		ואך ג | ואך את דמכם לנפשתיכם = Gen 9,5 | ואך אם טמאה = Jos 22,19 | ואך את הדבר = Num 22,20	sicher	Das Wort steht auf dem nächsten Blatt (F134A). לנפשתיכם wohl mit zusätzlichem י/ו geschrieben (לנפשותיכם).
+mm	unten	22:8	12,13	בכסף ובזהב	בכסף ובזהב ג ובנחשת ובברזל ייפהו במסמרות ינשאוהו וחד וכבד בכסף ובכסף		בכסף ובזהב ג | ובנחשת ובברזל = Jos 22,8 | ייפהו במסמרות = Jer 10,4 | ינשאוהו = Esra 1,4 | וחד וכבד בכסף ובכסף = Gen 13,2	unsicher	Schluss so geschrieben (ובכסף wohl verschrieben für ובזהב), Buchstaben teils nachgezogen; gemeint ist Gen 13,2 mit בַּכסף ובַזהב.

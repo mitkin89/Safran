@@ -1,0 +1,58 @@
+mp	1	22:10	15	המנשה	כל סיפ ב מ ג	im ganzen Buch (so, המנשה nach שבט), außer dreimal		sicher	Kringel vor המנשה. Die drei Ausnahmen (שבט מנשה): Jos 13,29; 22,13; 22,15.
+mp	1	22:10	22	למראה	ב		Gen 2,9; Jos 22,10	sicher	Mit Segol; Kringel über למראה.
+mp	1	22:11	21,22	גלילות הירדן	ב		Jos 22,10; Jos 22,11	sicher	
+mp	1	22:12	11,12	עליהם לצבא	ב		Jos 22,12; Jos 22,33	sicher	Kringel nach לעלות und zwischen עליהם und לצבא; Masora magna: לעלות עליהם לצבא ב.
+mp	1	22:13	12,13	שבט מנשה	ג בסיפ	dreimal in diesem Buch	Jos 13,29; Jos 22,13; Jos 22,15	sicher	Blass.
+mp	1	22:14	2	נשאים	ד כת כן	viermal so geschrieben	Jos 22,14; Jer 10,13; Jer 51,16; Ps 135,7	sicher	
+mp	1	22:14	14,15	ראש בית	ל			sicher	Kringel vor ראש.
+mp	1	22:14	18,19	לאלפי ישראל	ל			sicher	Blass, Kringel zwischen לאלפי und ישראל.
+mp	1	22:15	10,11	שבט מנשה	ג בסיפ	dreimal in diesem Buch	Jos 13,29; Jos 22,13; Jos 22,15	sicher	
+mp	1	22:15	15,16	וידברו אתם	ל			sicher	
+mp	1	22:16	11,12	באלהי ישראל	יח מיוחד	achtzehnmal, besonders		unsicher	Kringel zwischen באלהי und ישראל. באלהי ישראל steht nur hier; wohl Zahl der Stellen mit אלהי ישראל ohne יהוה.
+mp	1	22:16	17	בבנותכם	ב		Jos 22,16; Jos 22,19	sicher	Einmal plene, einmal defektiv.
+mp	1	22:16	20	למרדכם	ל			sicher	
+mp	2	22:17	8	הטהרנו	ל			sicher	
+mp	2	22:17	13,14	ויהי הנגף	ל			sicher	
+mp	2	22:18	1,2	ואתם תשבו	ל			sicher	Kringel zwischen ואתם und תשבו.
+mp	2	22:18	11	ומחר	ו		Ex 19,10; Jos 22,18; 1 Sam 28,19; 2 Sam 11,12; Spr 3,28; Est 5,8	sicher	
+mp	2	22:18	14,15	עדת ישראל	יא			unsicher	Kringel vor ישראל. עדת ישראל zählt suche.py neunmal, כל עדת ישראל fünfmal.
+mp	2	22:19	1	ואך	ג ב ראש פסו וחד מציע	dreimal: zweimal am Versanfang und einmal in der Mitte	Gen 9,5; Num 22,20; Jos 22,19	sicher	Mit Patach (ואך in Ex 9,15 andere Form). ראש פסוק abgekürzt פסו. Vgl. Masora magna oben.
+mp	2	22:19	17	והאחזו	ל			sicher	Konsonantisch auch Gen 34,10.
+mp	2	22:19	19	וביהוה	ב		Jos 22,19; Ps 26,1	sicher	
+mp	2	22:19	25	בבנתכם	ב חד חס וחד מל	zweimal, einmal defektiv und einmal plene	Jos 22,16; Jos 22,19	sicher	
+mp	2	22:20	18	גוע	ל			sicher	Kringel (Punkt) vor גוע.
+mp	2	22:22	1,2	אל אלהים	ג		Jos 22,22; Jos 22,22; Ps 50,1	sicher	Kringel vor אלהים; rechter Rand.
+mp	2	22:22	4,5	אל אלהים	ג		Jos 22,22; Jos 22,22; Ps 50,1	sicher	Kringel zwischen אל und אלהים; linker Rand.
+mp	2	22:22	9,10	וישראל הוא	ל			sicher	
+mp	2	22:22	11	ידע	יט	neunzehnmal		sicher	Zählt יֵדַע und יֵדָע zusammen, vgl. Masora magna oben (geht auf).
+mp	2	22:22	13	במרד	ל			sicher	
+mp	2	22:22	14	ואם	ח פסוק אית בהון ואם ואם	acht Verse, in denen ואם – ואם steht		unsicher	Kringel über ואם. suche.py findet zweimal ואם in 13 Versen, dieser Vers hat אם – ואם. Dieselbe Note noch einmal in Spalte 3 links.
+mp	2	22:22	15	במעל	ג		Jos 22,22; Esra 9,2; Neh 8,6	sicher	ג steht hoch, zwischen den Zeilen; drei Noten (ל ג ל) für drei Kringel במרד, במעל, במעל ביהוה.
+mp	2	22:22	15,16	במעל ביהוה	ל			sicher	Kringel zwischen במעל und ביהוה.
+mp	2	22:23	10	עולה	ג מל בסיפ	dreimal plene in diesem Buch	Jos 22,23; Jos 22,26; Jos 22,28	sicher	Vgl. Masora magna unten.
+mp	3	22:23	7,12	ואם ואם	ח פסוק אית בהון ואם ואם	acht Verse, in denen ואם – ואם steht		unsicher	Steht am linken Rand ab der Zeile von 22,24, ohne Kringel; ואם zweimal steht in 22,23.
+mp	3	22:24	3	מדאגה	ל			sicher	
+mp	3	22:24	4	מדבר	ל			sicher	So vokalisiert (מִדָּבָר).
+mp	3	22:24	16	וליהוה	ב התשועה	zweimal; das andere Mal: התשועה	Jos 22,24; Spr 21,31	sicher	Konsonantisch auch Ps 68,21.
+mp	3	22:25	4	ביננו	ל חס	einmal, defektiv		sicher	Zwischen נתן und יהוה steht ebenfalls ein Kringel, dazu keine eigene Note erkennbar.
+mp	3	22:25	16	והשביתו	ל			sicher	
+mp	3	22:25	21	ירא	ל			sicher	So vokalisiert (יְרֹא); kleines ל.
+mp	3	22:26	9	לעולה	ג מל בסיפ	dreimal plene in diesem Buch	Jos 22,23; Jos 22,26; Jos 22,28	sicher	
+mp	3	22:27	7	דרותינו	ב חד חס וחד מל	zweimal, einmal defektiv und einmal plene	Jos 22,27; Jos 22,28	sicher	
+mp	3	22:27	11,12	עבדת יהוה	ג		Num 8,11; Jos 22,27; 2 Chr 35,16	sicher	Kringel vor יהוה.
+mp	3	22:27	14	בעלותינו	ל			sicher	
+mp	3	22:27	15	ובזבחינו	ל			sicher	
+mp	3	22:27	16	ובשלמינו	ל			sicher	
+mp	3	22:27	17,18	ולא יאמרו	ב		Jos 22,27; Jer 23,7	sicher	
+mp	3	22:28	7	דרתינו	ב		Jos 22,27; Jos 22,28	sicher	Über תבנית (Zeile darunter) Kringel ohne erkennbare Note.
+mp	3	22:28	17	אבותינו	יא מל	elfmal plene		unsicher	suche.py zählt 15 plene geschriebene Stellen. Kringel ausgefüllt.
+mp	3	22:28	19	לעולה	ג מל בסיפ	dreimal plene in diesem Buch	Jos 22,23; Jos 22,26; Jos 22,28	sicher	ג mit nachgezogenem Punkt; בסיפ abgekürzt בס.
+mp	3	22:29	6	ולשוב	ג		Jos 22,29; Jer 44,14; 2 Chr 30,9	sicher	Über חלילה (Zeile darüber) Kringel ohne erkennbare Note.
+mp	3	22:29	13	למנחה	ל			unsicher	Kringel über למנחה (Buchstaben verbessert); konsonantisch steht das Wort 19mal, ebenso vokalisiert 17mal; Bezug der Zahl unklar.
+mm	oben	22:12	10,11,12	לעלות עליהם לצבא	לעלות עליהם לצבא ב וישמעו בני ישראל וייטב הדבר		לעלות עליהם לצבא ב | וישמעו בני ישראל = Jos 22,12 | וייטב הדבר = Jos 22,33	sicher	
+mm	oben	22:19	1	ואך	ואך ב ראש פסוק ואך את דמכם אם	ואך zweimal am Versanfang	ואך ב ראש פסוק | ואך את דמכם = Gen 9,5 | אם = Jos 22,19	sicher	
+mm	oben	22:22	1,2	אל אלהים	אל אלהים ג וסימנהון הוא ידע וישראל ב בו דבר ויקרא		אל אלהים ג | הוא ידע וישראל ב בו = Jos 22,22; Jos 22,22 | דבר ויקרא = Ps 50,1	sicher	ב בו: zweimal in diesem Vers.
+mm	oben	22:22	11	ידע	ידע יט אם במרד יעצב מאומה בטרם בטרם המדבר אפוא יככה בדברים יכבדו תבואהו יצבר בער ונצר חסר שמר ב בו כדגים סכל		ידע יט | אם במרד = Jos 22,22 | יעצב = 1 Sam 20,3 | מאומה = 1 Sam 21,3 | בטרם בטרם = Jes 7,16; Jes 8,4 | המדבר = Jes 52,6 | אפוא = Jer 36,19 | יככה = Jer 40,15 | בדברים = Jer 38,24 | יכבדו = Ijob 14,21 | תבואהו = Ps 35,8 | יצבר = Ps 39,7 | בער = Ps 92,7 | ונצר = Spr 24,12 | חסר = Spr 28,22 | שמר ב בו = Koh 8,5; Koh 8,5 | כדגים = Koh 9,12 | סכל = Koh 10,14	sicher	Alle 19 Stellen belegt. אפוא so geschrieben (Text איפה); über שמר ein Zeichen (wohl Tilgung/Verbesserung).
+mm	unten	22:14	2	נשאים	נשאים ד כת כן ועשרה נשאים ויעל נשאים מעלה נשאים ויעלה נשאים וכל אורית דכותהון ב מ ד נשיאם שנים עשר שנים עשר ובתרי דויקריבו הנשיאם ותעמדנה לפני	viermal so geschrieben; und die ganze Tora ebenso, außer viermal: נשיאם	נשאים ד כת כן | ועשרה נשאים = Jos 22,14 | ויעל נשאים = Jer 10,13; Jer 51,16 | מעלה נשאים = Ps 135,7 | ויעלה נשאים = Jer 10,13; Jer 51,16 | וכל אורית דכותהון ב מ ד נשיאם | שנים עשר = Gen 17,20 | שנים עשר = Gen 25,16 | ובתרי דויקריבו הנשיאם = Num 7,10 | ותעמדנה לפני = Num 27,2	sicher	Schreibung der Wörter in der Note teils voller (נשיאים, הנשיאים). ובתרי: das zweite הנשיאם in Num 7,10. ויעל/ויעלה: je eine der Stellen Jer 10,13 und Jer 51,16.
+mm	unten	22:14	2	נשאים	והנשאם הביאו את חס דחסירי ואם באחת יתקעו הנשיאים שלמ ד שי למ בוטר ושאר נביאייא וכתיבייא הנשיאים הנשיאים שלמ		והנשאם הביאו את חס דחסירי = Ex 35,27 | ואם באחת יתקעו הנשיאים שלמ = Num 10,4 | ושאר נביאייא וכתיבייא הנשיאים הנשיאים שלמ	unsicher	Fortsetzung der vorigen Note (zweite Zeile). Die Wörter nach שלמ (etwa ד שי למ בוטר) sind nicht sicher lesbar.
+mm	unten	22:23	10	עולה	עולה ג מל בסיפ להעלות תאמר תאמר	dreimal plene in diesem Buch	עולה ג מל בסיפ | להעלות = Jos 22,23 | תאמר תאמר = Jos 22,26; Jos 22,28	sicher	תאמר/ונאמר: gemeint ist ונאמר am Anfang von 22,26 und 22,28.

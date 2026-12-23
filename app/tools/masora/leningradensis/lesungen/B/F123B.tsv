@@ -1,0 +1,37 @@
+mp	1	4:22	1	והודעתם	ל			sicher	So punktiert nur hier (Dtn 4,9 anders).
+mp	1	4:23	2	הוביש	כל סיפ מל	כל סיפרא מלא		sicher	Alle vier Stellen in Josua plene (2,10; 4,23 zweimal; 5,1).
+mp	1	4:24	1	למען	ס ב	סדר ב		sicher	Verziertes Seder-Zeichen, darunter ב: Seder Nr. 2.
+mp	1	4:24	13	יראתם	ל			sicher	So punktiert nur hier.
+mp	1	5:1	10,11	וכל מלכי	ו		Jos 5,1; 1 Kön 10,15; 2 Chr 9,14; 2 Chr 9,23; 2 Chr 35,18; Ps 102,16	sicher	Mit Masora magna oben.
+mp	1	5:1	27	עברנו	עברם ק			sicher	Qere zum Ketiv עברנו.
+mp	1	5:2	9,10	חרבות צרים	ב		Jos 5,2; Jos 5,3	sicher	
+mp	1	5:2	12	מל	ב			unsicher	Lesung ב klar, Kringel über dem מ. מל steht dreimal in Josua, als מֹל nur hier.
+mp	2	5:3	4,5	חרבות צרים	ב		Jos 5,2; Jos 5,3	sicher	
+mp	2	5:3	10,11	אל גבעת	ל			sicher	
+mp	2	5:3	12	הערלות	ל			sicher	
+mp	2	5:4	1,2	וזה הדבר	ד		Ex 29,1; Jos 5,4; Ri 21,11; 1 Kön 11,27	sicher	Mit Masora magna oben.
+mp	2	5:5	2	מלים	ל			sicher	
+mp	2	5:5	9	הילדים	ג		Jos 5,5; 2 Sam 5,14; Jer 16,3	sicher	Zählt הַיִּלֹּדִים/הילודים (Jer 16,3 plene).
+mp	2	5:6	26	הראותם	ל			sicher	
+mp	2	5:6	30,31,32	נשבע יהוה לאבותם	ב		Dtn 31,7; Jos 5,6	sicher	Kringel zwischen יהוה und לאבותם. Mit Masora magna oben.
+mp	2	5:7	5	אתם	ו חס בסיפ		Jos 5,7; Jos 7,24; Jos 7,25; Jos 7,25; Jos 8,4; Jos 23,5	sicher	אֹתָם defektiv in Josua.
+mp	2	5:8	1	ויהי	כ בטע רא פס	כ בטעם ראש פסוק		sicher	ויהי mit Tevir am Versanfang; die Zählung ergibt genau 20.
+mp	2	5:8	11	חיותם	ל			sicher	
+mp	3	5:10	11,12	לחדש בערב	ד		Ex 12,18; Ex 12,18; Lev 23,32; Jos 5,10	sicher	Kringel zwischen den beiden Wörtern.
+mp	3	5:11	2	מעבור	ב		Jos 5,11; Jos 5,12	sicher	Klgl 3,44 anders punktiert.
+mp	3	5:11	7	וקלוי	ל			sicher	
+mp	3	5:12	1	וישבת	ב		Gen 2,2; Jos 5,12	sicher	Punktiert וַיִּשְׁבֹּת.
+mp	3	5:12	4	באכלם	ב		Lev 22,16; Jos 5,12	sicher	
+mp	3	5:13	5,6	וישא עיניו	ה		Gen 18,2; Gen 24,63; Gen 43,29; Jos 5,13; Ri 19,17	sicher	
+mp	3	5:13	20	הלנו	ל			sicher	
+mp	3	5:14	5,6,7	שר צבא יהוה	ב		Jos 5,14; Jos 5,15	sicher	Kringel steht im Zeilenraum zwischen שר und צבא; שר צבא allein steht öfter.
+mp	3	5:14	12,13	אל פניו	ו		Dtn 7,10; Dtn 7,10; Jos 5,14; 2 Sam 14,22; 2 Chr 19,2; Ijob 13,15	sicher	Kringel durch braunen Fleck verdeckt; Zuordnung nach der Masora magna oben auf F124A. Der Ring über ויפל ist Telischa.
+mp	3	5:14	15	וישתחו	ב זק קמ	ב זקף קמץ	Jos 5,14; Jes 44,15	sicher	Mit Masora magna unten.
+mp	3	5:15	10	רגלך	ה חס			sicher	Mit Masora magna unten, die die Torastellen als eine zählt.
+mm	oben	5:1	10,11	וכל מלכי	וכל מלכי ו וכל מלכי הכנעני וכל מלכי הערב וכל מלכי ערב וכל מלכי הארץ מבקשים וכל מלכי ישראל לא עשו וייראו גוים את שם		וכל מלכי ו | וכל מלכי הכנעני = Jos 5,1 | וכל מלכי הערב = 1 Kön 10,15 | וכל מלכי ערב = 2 Chr 9,14 | וכל מלכי הארץ מבקשים = 2 Chr 9,23 | וכל מלכי ישראל לא עשו = 2 Chr 35,18 | וייראו גוים את שם = Ps 102,16	sicher	
+mm	oben	5:4	1,2	וזה הדבר	וזה הדבר ד אשר תעשה להם אשר תעשון כל זכר אשר מל יהושע אשר הרים יד		וזה הדבר ד | אשר תעשה להם = Ex 29,1 | אשר תעשון כל זכר = Ri 21,11 | אשר מל יהושע = Jos 5,4 | אשר הרים יד = 1 Kön 11,27	sicher	Geschrieben תעשון, im Text Ri 21,11 תעשו.
+mm	oben	5:6	29,30,31,32	אשר נשבע יהוה לאבותם	אשר נשבע יהוה לאבותם ב ויקרא משה ליהושע כי ארב שנה הלכו בני ישראל במדבר	ארב = ארבעים	אשר נשבע יהוה לאבותם ב | ויקרא משה ליהושע = Dtn 31,7 | כי ארב שנה הלכו בני ישראל במדבר = Jos 5,6	sicher	
+mm	unten	5:15	10	רגלך	רגלך ה חס כל משנה תורה ויאמר שר צבא יהוה ונעלך תחלץ מעל רגלך אם תשיב משבת הטבעו בבץ רגלך וכל כתיביה דכותהון ב מ א עד אשית איביך הדם	ב מ א = בר מן אחד	רגלך ה חס | כל משנה תורה | ויאמר שר צבא יהוה = Jos 5,15 | ונעלך תחלץ מעל רגלך = Jes 20,2 | אם תשיב משבת = Jes 58,13 | הטבעו בבץ רגלך = Jer 38,22 | וכל כתיביה דכותהון ב מ א | עד אשית איביך הדם = Ps 110,1	sicher	Fünf Posten, wenn das ganze Deuteronomium („Mischne Tora“) als einer gilt (dort 28,65; 29,4).
+mm	unten	5:14	15	וישתחו	וישתחו ב זקפ קמצ ויפל יהושע אף יפעל אל		וישתחו ב זקפ קמצ | ויפל יהושע = Jos 5,14 | אף יפעל אל = Jes 44,15	sicher	
+mm	unten	5:7	1,2	ואת בניהם	ואת בניהם ד ילמדון הקים כלו בבות לא המית		ואת בניהם ד | ילמדון = Dtn 4,10 | הקים = Jos 5,7 | כלו בבות = 1 Sam 6,10 | לא המית = 2 Chr 25,4	sicher	Ohne mp auf dem Blatt. Geschrieben wohl בבות für בבית.
+mm	unten	5:8	10	עד	עד יא בטע וסימנהון שלהך אבדך רדתה שובך חיותם לשמים קדקדך קדקדו שתחפץ שלוש		עד יא בטע וסימנהון | שלהך = Gen 38,17 | אבדך = Dtn 28,22 | רדתה = Dtn 20,20 | שובך = Ri 6,18 | חיותם = Jos 5,8 | לשמים = Esr 9,6 | קדקדך = Dtn 28,35 | קדקדו = Ijob 2,7 | שתחפץ שלוש = Hld 2,7; Hld 3,5; Hld 8,4	unsicher	Zahl und Stellen (עד mit Mercha vor dem letzten Wort) gehen genau auf. Schrift bei שלהך, רדתה (sieht aus wie רויער) und dem Schlusswort (שלוע/שלוש) unklar. Ohne mp auf dem Blatt.

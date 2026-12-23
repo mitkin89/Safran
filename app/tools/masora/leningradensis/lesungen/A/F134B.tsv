@@ -1,0 +1,43 @@
+mp	1	22:30	6	וראשי	י		Num 31,26; Jos 14,1; Jos 19,51; Jos 22,30; Esra 3,12; Neh 12,24; 1 Chr 24,6; 1 Chr 24,31; 1 Chr 26,26; 2 Chr 23,2	sicher	
+mp	1	22:30	22	בעיניהם	י		Num 13,33; Num 36,6; Jos 22,30; 1 Sam 21,14; 2 Sam 3,36; Jes 5,21; Ez 21,28; Ijob 19,15; Esra 3,12; Neh 6,16	sicher	
+mp	1	22:31	13,14	בני מנשה	ב			unsicher	Kringel zwischen בני und מנשה. בני מנשה steht elfmal; Bezug der Zahl unklar.
+mp	1	22:32	1,2	וישב פינחס	ל			sicher	Kringel zwischen וישב und פינחס.
+mp	1	22:32	6	והנשיאים	ב חד מל וחד חס	zweimal, einmal plene und einmal defektiv	Ex 35,27; Jos 22,32	sicher	Kringel undeutlich. Weiterer Kringel (oder Akzent) bei ומאת in der nächsten Zeile ohne Note.
+mp	1	22:32	21	וישבו	י		Num 13,26; Dtn 1,25; Jos 22,32; 1 Sam 5,3; 2 Sam 3,26; 1 Kön 12,16; 2 Kön 22,20; Jer 34,11; 2 Chr 10,16; 2 Chr 34,28	sicher	So vokalisiert (וַיָּשִׁבוּ), plene und defektiv.
+mp	1	22:33	3,4,5	בעיני בני ישראל	ל			sicher	Kringel über und nach בני und vor ישראל.
+mp	1	22:33	10,11	ולא אמרו	ב			unsicher	Kringel zwischen ולא und אמרו. Die Masora magna unten hat ד, und die Verbindung steht viermal (Jos 22,33; Jer 2,6; Jer 5,24; Ps 129,8); hier steht aber deutlich ב.
+mp	1	22:33	13,14	עליהם לצבא	ב		Jos 22,12; Jos 22,33	sicher	Kringel vor עליהם und zwischen עליהם und לצבא.
+mp	1	22:34	1	ויקראו	ס יה	Seder 15		sicher	Verziertes ס; יה darunter in größerer, dunklerer Schrift.
+mp	1	22:34	10	בינתינו	ג		Gen 26,28; Jos 22,34; Ri 11,10	sicher	
+mp	1	22:34	12,13	יהוה האלהים	י		Jos 22,34; 1 Sam 6,20; 1 Kön 18,21; 1 Kön 18,37; Dan 9,3; Neh 8,6; Neh 9,7; 1 Chr 22,1; 1 Chr 22,19; 2 Chr 32,16	sicher	Kringel vor האלהים. Mit Dan 9,3 (dort אדני) gerechnet, vgl. Masora magna oben.
+mp	2	23:1	1,2	ויהי מימים	ג		Jos 23,1; Ri 11,4; Ri 15,1	sicher	Kringel zwischen ויהי und מימים.
+mp	2	23:2	6	ולראשיו	ב		Jos 23,2; Jos 24,1	sicher	Vgl. Masora magna oben. Über בא בימים (23,1) steht ein Kringel ohne erkennbare Note.
+mp	2	23:2	10	אלהם	ב חס בסיפ	zweimal defektiv in diesem Buch		unsicher	suche.py zählt drei Stellen: Jos 6,6; 9,8; 23,2.
+mp	2	23:3	9,10	לכל הגוים	ל			sicher	Kringel über הגוים undeutlich (bei dem Akzent). Zu את כל (23,3) Kringel ohne erkennbare Note.
+mp	2	23:4	12,13	וכל הגוים	ב		Jos 23,4; Am 9,12	sicher	Kringel zwischen וכל und הגוים, unten in der Zeile. Vgl. Masora magna oben.
+mp	2	23:4	16	והים	ז		Jos 15,47; Jos 23,4; 1 Kön 7,25; Koh 1,7; Neh 9,11; 2 Chr 4,4; 2 Chr 4,6	sicher	
+mp	2	23:5	4	יהדפם	ל			sicher	
+mp	2	23:5	7	אתם	ו חס בסיפ	sechsmal defektiv in diesem Buch	Jos 5,7; Jos 7,24; Jos 7,25; Jos 7,25; Jos 8,4; Jos 23,5	sicher	In 7,25 zweimal.
+mp	2	23:5	8	מלפניכם	ג		Dtn 11,23; Jos 23,5; Jos 23,13	sicher	
+mp	2	23:5	13,14,15,16	דבר יהוה אלהיכם לכם	ל			sicher	Kringel über דבר, über יהוה und am Zeilenanfang vor אלהיכם; einmalig ist דבר יהוה אלהיכם לכם.
+mp	2	23:6	4	ולעשות	הי	fünfzehnmal	Dtn 24,8; Dtn 28,13; Jos 23,6; 1 Sam 8,12; 2 Sam 7,23; 2 Sam 19,19; Koh 3,12; Est 5,8; Esra 7,10; Neh 4,2; Neh 8,12; Neh 10,30; 1 Chr 29,19; 2 Chr 7,17; 2 Chr 14,3	sicher	Vgl. Masora magna unten.
+mp	2	23:6	8,9,10	בספר תורת משה	ג		Jos 8,31; Jos 23,6; 2 Kön 14,6	sicher	Kringel über תורת und vor משה.
+mp	3	23:7	10,11,12,13,14,15,16,17	לא תזכירו ולא תשביעו ולא תעבדום ולא תשתחוו	ט פסוק אית בהון לא ולא ולא ולא	neun Verse, in denen לא ולא ולא ולא steht	Dtn 4,28; Dtn 5,17; Jos 23,7; 2 Kön 17,35; 2 Kön 19,32; Jes 5,27; Jes 37,33; Jer 16,6; Ez 7,11	sicher	Ohne eigenen Kringel. Gezählt sind Verse mit einmal לא und dreimal ולא.
+mp	3	23:7	11	תזכירו	ב		Ex 23,13; Jos 23,7	sicher	
+mp	3	23:10	9,10	הוא הנלחם	ג		Dtn 3,22; Jos 23,3; Jos 23,10	sicher	Linker Rand.
+mp	3	23:11	1	ונשמרתם	ה		Dtn 2,4; Dtn 4,15; Jos 23,11; Mal 2,15; Mal 2,16	sicher	Zwischen Spalte 2 und 3; auch über ראו und את הגוים (23,4) stehen Kringel, dort keine Note erkennbar.
+mp	3	23:12	4	תשובו	ל מל בנביא	einmal plene in den Propheten		unsicher	בנביא: die letzten Buchstaben verbessert. Konsonantisch auch Jer 3,19.
+mp	3	23:13	1	ידוע	ל מל	einmal plene		sicher	So vokalisiert (יָדוֹעַ); Neh 10,22 und 12,11 Eigenname.
+mp	3	23:13	12	מלפניכם	ג		Dtn 11,23; Jos 23,5; Jos 23,13	sicher	
+mp	3	23:13	16	ולמוקש	ב		Jos 23,13; Jes 8,14	sicher	
+mp	3	23:13	17	ולשטט	ל			sicher	
+mp	3	23:13	24,25,26	האדמה הטובה הזאת	ג		Jos 23,13; Jos 23,15; 1 Kön 14,15	sicher	Kringel vor הטובה, ein weiterer über מעל.
+mp	3	23:14	1,2	והנה אנכי	ה		Gen 28,15; Jos 23,14; Ri 7,17; 1 Sam 10,8; Sach 11,6	sicher	ה oder ח; fünf Stellen, vgl. Masora magna unten.
+mp	3	23:14	3	הולך	ל מל בסיפ	einmal plene in diesem Buch		sicher	Konsonantisch noch Jos 6,13 (Ketiv/Qere).
+mm	oben	22:34	12,13	יהוה האלהים	יהוה האלהים י וסימנהון ויקראו בני ראובן מי יוכל לעמד ויגש אליהו ענני יהוה ענני ואתנה את פני אל יהוה ויברך עזרא אשר בחרת ויאמר דוד זה הוא תנו לבבכם ועוד דברו עבדיו		יהוה האלהים י | ויקראו בני ראובן = Jos 22,34 | מי יוכל לעמד = 1 Sam 6,20 | ויגש אליהו = 1 Kön 18,21 | ענני יהוה ענני = 1 Kön 18,37 | ואתנה את פני אל יהוה = Dan 9,3 | ויברך עזרא = Neh 8,6 | אשר בחרת = Neh 9,7 | ויאמר דוד זה הוא = 1 Chr 22,1 | תנו לבבכם = 1 Chr 22,19 | ועוד דברו עבדיו = 2 Chr 32,16	sicher	Dan 9,3 hat im Text אדני האלהים. Erstes ענני verbessert.
+mm	oben	23:4	12,13	וכל הגוים	וכל הגוים ב אשר הכרתי את שארית אדום		וכל הגוים ב | אשר הכרתי = Jos 23,4 | את שארית אדום = Am 9,12	sicher	
+mm	oben	23:10	9,10,11	הוא הנלחם לכם	הוא הנלחם לכם ג אשר הניח יהוה וילחמו בני עמון קציר חטים היום		הוא הנלחם לכם ג | אשר הניח יהוה = Jos 23,1 | וילחמו בני עמון = Ri 11,4 | קציר חטים היום = Ri 15,1	unsicher	Kopf und Stichworte passen nicht zusammen: die Stichworte gehören zu ויהי מימים (Jos 23,1; Ri 11,4; Ri 15,1). הוא הנלחם לכם steht Dtn 3,22; Jos 23,3; Jos 23,10. קציר חטים היום wörtlich auch 1 Sam 12,17.
+mm	oben	23:2	6	ולראשיו	ולראשיו ב ויקרא ויאסף		ולראשיו ב | ויקרא = Jos 23,2 | ויאסף = Jos 24,1	sicher	
+mm	unten	22:33	10,11	ולא אמרו	ולא אמרו ד וסימנהון לעלות עליהם לצבא איה יהוה המעלה בלבבם העברים		ולא אמרו ד | לעלות עליהם לצבא = Jos 22,33 | איה יהוה המעלה = Jer 2,6 | בלבבם = Jer 5,24 | העברים = Ps 129,8	sicher	
+mm	unten	23:6	4	ולעשות	ולעשות הי וסימנהון השמר ונתנך וחזקתם מלחמות בישראל העברה ולבנות ככל התורה ולשמח בקשתי הכין ולשלוח מחזיקים יטעו		ולעשות הי | השמר = Dtn 24,8 | ונתנך = Dtn 28,13 | וחזקתם = Jos 23,6 | מלחמות = 1 Sam 8,12 | בישראל = 2 Sam 7,23 | העברה = 2 Sam 19,19 | ולבנות = 1 Chr 29,19 | ככל = 2 Chr 7,17 | התורה = 2 Chr 14,3 | ולשמח = Koh 3,12 | בקשתי = Est 5,8 | הכין = Esra 7,10 | ולשלוח = Neh 8,12 | מחזיקים = Neh 10,30 | יטעו = Neh 4,2	sicher	Geht auf fünfzehn auf. Letztes Stichwort יטעו/ותעו für תועה (Neh 4,2); מלחמות für מלחמתו.
+mm	unten	23:14	1,2	והנה אנכי	והנה אנכי ה עמך הולך ממני תראו וירדת לפני ממציא		והנה אנכי ה | עמך = Gen 28,15 | הולך = Jos 23,14 | ממני תראו = Ri 7,17 | וירדת לפני = 1 Sam 10,8 | ממציא = Sach 11,6	sicher	ה kann auch ח gelesen werden; fünf Stichworte, fünf Stellen.

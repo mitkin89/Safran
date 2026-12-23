@@ -1,0 +1,36 @@
+mp	1	23:15	14	יביא	יג		Lev 4,32; Lev 5,25; Lev 7,29; Num 6,10; Num 6,13; Jos 23,15; Jes 7,17; Jer 27,11; Ps 78,29; Hld 8,11; Koh 12,14; Dan 11,8; 2 Chr 24,11	sicher	יָביא plene und defektiv zusammen; vgl. Masora magna oben.
+mp	1	23:15	22	השמידו	ל			sicher	So vokalisiert (הַשְׁמִידוֹ).
+mp	1	23:15	23	אותכם	ל			sicher	So geschrieben (plene).
+mp	1	23:16	19,20	ואבדתם מהרה	יא זוגין	elf Paare		sicher	Kringel vor מהרה. Gemeint sind Paare, einmal mit Revia und einmal mit Sakef: Dtn 11,17 und Jos 23,16; vgl. Masora magna unten.
+mp	1	24:1	11	ולראשיו	ב		Jos 23,2; Jos 24,1	sicher	
+mp	1	24:1	14	ויתיצבו	ה		Ex 19,17; Dtn 31,14; Jos 24,1; Ri 20,2; 1 Chr 11,14	sicher	
+mp	1	24:1	15,16	לפני האלהים	ז			unsicher	Kringel vor האלהים. suche.py zählt neun Stellen.
+mp	1	24:2	1,2	ויאמר יהושע	ח			unsicher	Kringel zwischen ויאמר und יהושע; ה oder ח. ויאמר יהושע אל steht elfmal, ויאמר יהושע אל כל העם zweimal (Jos 24,2; 24,27).
+mp	2	24:2	14	אבותיכם	כל סיפ מל	im ganzen Buch plene	Jos 18,3; Jos 24,2; Jos 24,6; Jos 24,6; Jos 24,14; Jos 24,15	sicher	Kringel über אבותיכם.
+mp	2	24:3	8	ואולך	ד		Lev 26,13; Dtn 29,4; Jos 24,3; Am 2,10	sicher	Vgl. Masora magna unten.
+mp	2	24:3	13	וארב	וארבה ק	zu lesen (Qere): וארבה		sicher	
+mp	2	24:4	5,6	ואת עשו	ב		Jos 24,4; Mal 1,3	sicher	Kringel vor עשו; vgl. Masora magna oben.
+mp	2	24:4	14	ויעקב	יד		Gen 25,27; Gen 25,34; Gen 30,36; Gen 31,25; Gen 31,47; Gen 32,2; Gen 33,17; Gen 34,5; Gen 35,29; Ex 3,16; Jos 24,4; 2 Kön 13,23; Jer 33,26; Ps 105,23	sicher	Zwischen Spalte 2 und 3; in derselben Zeile steht auch über יריחו (24,11, Spalte 3) ein Kringel, die Zahl geht für ויעקב auf.
+mp	2	24:5	6	ואגף	ל			sicher	
+mp	2	24:6	1	ואוציא	ג ב חס וחד מל	dreimal, zweimal defektiv und einmal plene		unsicher	Mit Ez 28,18 (ואוצא defektiv) findet suche.py zwei Stellen; dazu nur ואוציאם Ez 20,10.
+mp	2	24:7	1	ויצעקו	ז		Ex 5,15; Ex 14,10; Jos 24,7; Ri 4,3; 2 Chr 13,14; Ps 107,6; Ps 107,28	sicher	So vokalisiert (Qal); vgl. Masora magna oben.
+mp	2	24:7	5	מאפל	ל			sicher	
+mp	2	24:7	8	המצרים	ה		Gen 12,12; Gen 12,14; Gen 43,32; Dtn 26,6; Jos 24,7	sicher	
+mp	2	24:7	9,10	ויבא עליו	ל			unsicher	Kringel zwischen ויבא und עליו; so vokalisiert, konsonantisch auch 2 Chr 28,20.
+mp	2	24:8	1	ואבאה	ואביא קרי	zu lesen (Qere): ואביא		sicher	
+mp	3	24:9	10,11	ויקרא לבלעם	ל			sicher	Kringel zwischen ויקרא und לבלעם.
+mp	3	24:10	3,4	לשמע לבלעם	ל			sicher	Kringel zwischen לשמע und לבלעם.
+mp	3	24:10	8	ואצל	ג			unsicher	So vokalisiert Jos 24,10 und Ri 6,9; konsonantisch noch ואצל Spr 7,12.
+mp	3	24:11	11,12,13,14,15,16,17	האמרי והפרזי והכנעני והחתי והגרגשי החוי והיבוסי	מפכתגוס	Merkwort für die Reihenfolge der Völker: מ = האמרי, פ = הפרזי, כ = הכנעני, ת = החתי, ג = הגרגשי, ו = החוי, ס = היבוסי		sicher	Punkt über jedem Buchstaben; steht eine Zeile höher (bei בעלי).
+mp	3	24:11	16,17	החוי והיבוסי	ז		Ex 23,23; Ex 33,2; Dtn 20,17; Jos 9,1; Jos 12,8; Jos 24,11; 1 Kön 9,20	sicher	Kringel zwischen החוי und והיבוסי.
+mp	3	24:12	4	הצרעה	ג		Ex 23,28; Dtn 7,20; Jos 24,12	sicher	
+mp	3	24:12	14	בקשתך	ב			unsicher	So vokalisiert (pausal, mit ב) nur hier; mit anderer Vorsilbe וקשתך Gen 27,3, קשתך Hab 3,9.
+mp	3	24:13	5,10,17	לא לא לא	מז פסוק לא לא לא	47 Verse, in denen לא – לא – לא steht		unsicher	Kringel zwischen אשר und לא (vor בניתם). Zahl מז (oder מח). suche.py zählt 52 Verse mit genau dreimal לא, davon 50 ohne ולא.
+mp	3	24:14	8	ובאמת	ל			sicher	
+mp	3	24:14	14	אבותיכם	כל סיפ מל	im ganzen Buch plene	Jos 18,3; Jos 24,2; Jos 24,6; Jos 24,6; Jos 24,14; Jos 24,15	sicher	
+mm	oben	23:15	14	יביא	יביא יג וסימנהון כבש אשמו המקריב הנזיר כאשר בא ועל עמך והגוי הארון וביום השמיני ותאותם נסיכיהם בפריו במשפט		יביא יג | כבש = Lev 4,32 | אשמו = Lev 5,25 | המקריב = Lev 7,29 | הנזיר = Num 6,13 | כאשר בא = Jos 23,15 | ועל עמך = Jes 7,17 | והגוי = Jer 27,11 | הארון = 2 Chr 24,11 | וביום השמיני = Num 6,10 | ותאותם = Ps 78,29 | נסיכיהם = Dan 11,8 | בפריו = Hld 8,11 | במשפט = Koh 12,14	sicher	Geht mit plene und defektiv geschriebenen Stellen auf dreizehn auf. הנזיר und ותאותם undeutlich geschrieben.
+mm	oben	24:4	5,6	ואת עשו	ואת עשו ב שנאתי ואתן ליצחק		ואת עשו ב | שנאתי = Mal 1,3 | ואתן ליצחק = Jos 24,4	sicher	
+mm	oben	24:12	4	הצרעה	הצרעה ג ישלח ייי ושלחתי את ואשלח לפניכם את		הצרעה ג | ישלח ייי = Dtn 7,20 | ושלחתי את = Ex 23,28 | ואשלח לפניכם את = Jos 24,12	sicher	ייי für den Gottesnamen.
+mm	oben	24:7	1	ויצעקו	ויצעקו ז וסימנהון שטרי נסע מאפל רכב ברזל יצילם יוציאם ויפנו		ויצעקו ז | שטרי = Ex 5,15 | נסע = Ex 14,10 | מאפל = Jos 24,7 | רכב ברזל = Ri 4,3 | יצילם = Ps 107,6 | יוציאם = Ps 107,28 | ויפנו = 2 Chr 13,14	sicher	יצילם undeutlich, fast wie ימלם.
+mm	unten	23:16	19,20	ואבדתם מהרה	יא זוגין מן תרין תרין חד רבע וחד זקף הוא הסבב הוא הסבב ואבדתם מהרה ואבדתם מהרה אמר אל רחבעם אמר אל רחבעם ויהיו המיתים ויהיו המיתים ויהושע בן נון ויהושע בן נון וישחט וישחט ויען בלעם ויען בלעם ויאמר ישעיהו ויאמר ישעיהו בן אדם בן אדם ותבא בי רוח ותבא בי רוח אמר נא אל זרבבל אמר אל זרבבל בן	elf Paare von je zwei, eines mit Revia und eines mit Sakef	יא זוגין מן תרין תרין חד רבע וחד זקף | הוא הסבב = Gen 2,11; Gen 2,13 | ואבדתם מהרה = Dtn 11,17; Jos 23,16 | אמר אל רחבעם = 1 Kön 12,23; 2 Chr 11,3 | ויהיו המיתים = Num 17,14; Num 25,9 | ויהושע בן נון = Num 14,6; Num 14,38 | וישחט = Lev 8,15; Lev 8,19 | ויען בלעם = Num 22,18; Num 23,26 | ויאמר ישעיהו = 2 Kön 20,9; 2 Kön 20,7 | בן אדם = ? | ותבא בי רוח = Ez 2,2; Ez 3,24 | אמר נא אל זרבבל = Hag 2,2 | אמר אל זרבבל בן = Hag 2,21	unsicher	Lesung sicher bis auf רבע (Buchstaben zusammengezogen). Über den beiden הסבב stehen die Akzente (ein Punkt, zwei Punkte). בן אדם kommt in Ez zu oft vor, um das Paar zu bestimmen; bei וישחט (auch Lev 8,23) und ויהושע בן נון (auch Dtn 34,9; Jos 14,1) sind die nächstliegenden Verse gewählt.
+mm	unten	24:3	8	ואולך	ואולך ד ומל אתכם קוממיות ארבעים שנה במדבר אתו בכל ארץ ארבעים	viermal, und plene	ואולך ד ומל | אתכם קוממיות = Lev 26,13 | ארבעים שנה במדבר = Dtn 29,4 | אתו בכל ארץ = Jos 24,3 | ארבעים = Am 2,10	sicher	
