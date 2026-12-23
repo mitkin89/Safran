@@ -27,8 +27,8 @@ test('Wörterbücher: Nachschlagen, Vorschläge, Artikel zur Stelle; Suche; Noti
   await call('notes:save', { id: 'n1', ref: 'Genesis 1:1', text: 'Probe' }); assert.equal((await call('notes:list'))[0].text, 'Probe');
 });
 test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfrist fehlen', async () => {
-  const bad = /Joseph Breuer|Dawidowicz|Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
-  for (const b of ['Jeremiah', 'Ezekiel']) assert.doesNotMatch(data(TAB.f[`interlin/${b}.js`]).toString(), /"Breuer":/);
+  const bad = /Dawidowicz|Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
+  const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation
   for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
 test('Dateien: keine über 25 MB, zusammen mit der Tora-Fassung unter 20.000', () => {

@@ -6,11 +6,11 @@
 //   index.html = library.html der App; Stile, Schriften, Bilder und kleine Skripte unverändert unter ihrem Pfad
 // Nur Dateien, die im Git liegen; Übersetzungen mit laufender Schutzfrist und Judaica-Artikel mit ungeklärter Schutzfrist bleiben draußen.
 'use strict';
-const fs = require('fs'), path = require('path'), zlib = require('zlib'), vm = require('vm'), crypto = require('crypto'), { execFileSync } = require('child_process');
+const fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto'), { execFileSync } = require('child_process');
 const ROOT = path.join(__dirname, '..'), APP = path.join(ROOT, 'app'), SRC = path.join(__dirname, 'web-safran'), OUT = path.resolve(process.argv.slice(2).find(x => !x.startsWith('--')) || path.join(ROOT, 'site', 'safran'));
 const SKIP = /^(tools|tests|build|node_modules|dist)\/|^(main|preload)\.js$|^(package|package-lock)\.json$|^(index|offline|library)\.html$|\.(md|d\.ts|map)$|^\.|^test/;
-// Joseph Breuer († 1980): geschützt bis Ende 2050; David Dawidowicz: Schutzfrist nicht geklärt
-const PROTECTED = /Joseph Breuer|Dawidowicz/, EJ = '0a08d56b8c91';
+// David Dawidowicz: Schutzfrist nicht geklärt. Joseph Breuer († 1980) erscheint mit ausdrücklicher Erlaubnis der Breuer Foundation (SOURCES.de.md)
+const PROTECTED = /Dawidowicz/, EJ = '0a08d56b8c91';
 const NOTE = '<p>Für diesen Artikel ist die Schutzfrist noch ungeklärt. Der Text steht deshalb nicht im Netz.</p><p lang="en">The copyright term of this article has not been settled yet, so its text is not online.</p><p lang="he" dir="rtl">זכויות היוצרים של ערך זה טרם הובררו, ולכן הטקסט אינו מוצג ברשת.</p>';
 const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer: 1 << 28 }).toString().split('\0').filter(f => f && !SKIP.test(f));
 const read = f => fs.readFileSync(path.join(APP, f)), nfc = s => s.normalize('NFC');
@@ -55,13 +55,12 @@ const json = x => Buffer.from(JSON.stringify(x));
   shards.forEach((x, i) => { T.cites[i] = store(json(x)); }); fs.rmSync(tmp, { recursive: true, force: true });
   // ---------- Alle übrigen Dateien ----------
   const J = {}, direct = (f, buf) => { J[f] = `j/${path.basename(f, '.js')}-${crypto.createHash('sha1').update(buf).digest('hex').slice(0, 8)}.js`; put(J[f], buf); }; // Skripte der Seite: Kennung im Namen
-  const noBreuer = f => { const w = {}; w.window = w; vm.runInNewContext(read(f).toString(), w); const b = Object.keys(w.INTERLIN_PARTS)[0], x = w.INTERLIN_PARTS[b]; delete x.Breuer; return Buffer.from(`(window.INTERLIN_PARTS=window.INTERLIN_PARTS||{})[${JSON.stringify(b)}]=${JSON.stringify(x)};`); };
   for (const f of list) {
     const k = nfc(f), ext = path.extname(f).toLowerCase();
     if (f.startsWith('bundled/own/') && !shown.has(k)) continue; if (/^bundled\/dict\//.test(f)) { if (f.endsWith('manifest.json')) T.f[k] = store(read(f)); continue; }
     if (f.startsWith('bundled/judaica/')) { if (images.has(f)) put(f, read(f)); continue; }
     if (/^\.(js|cjs|json|tsv|txt|gz|csv)$/.test(ext)) {
-      const buf = f === 'bundled/manifest.json' ? json(man) : /^interlin\/(Jeremiah|Ezekiel)\.js$/.test(f) ? noBreuer(f) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
+      const buf = f === 'bundled/manifest.json' ? json(man) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
       if (now.has(f)) direct(f, buf); T.f[k] = store(buf, ext === '.gz' ? 2 : 1); if (ext === '.js' && !now.has(f)) JS[k] = T.f[k][0];
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));
