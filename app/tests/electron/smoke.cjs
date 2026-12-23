@@ -54,11 +54,11 @@ if(process.env.SAFRAN_SMOKE_MEKHILTA==='1'){ // hebräischer Text aus den Wortda
  const text=real?real.text:Object.fromEntries(V.mekhilta.map(t=>['Tractate '+t,Object.values(ctx.window.WUENSCHE_IL[V.file(t)].pages).map(c=>c.map(([h])=>h))])),rel='fixture/mekhilta/he.json';
  docs.set(rel,{...base,...(real||{}),text,entry:{...base.entry,rel,kind:'he',language:'Hebrew',versionTitle:'merged'},versionTitle:'merged',textHash:hash(text)});
 }
-if(process.env.SAFRAN_SMOKE_BERESHIT_RABBAH==='1'){ // wie oben; mit SAFRAN_MIDRASH_HE die echte Sefaria-Datei
- const T='Bereshit Rabbah';add(T,'de',/Wünsche/);const base=[...docs.values()].find(d=>d.entry.title===T),ctx={window:{}},text=[];
- for(let i=1;i<=4;i++)require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'midrasch-wuensche','Bereshit_Rabbah_'+i+'.js'),'utf8'),ctx);
+if(process.env.SAFRAN_SMOKE_MIDRASH){ // Titel, z. B. „Shemot Rabbah“; wie oben; mit SAFRAN_MIDRASH_HE die echte Sefaria-Datei
+ const T=process.env.SAFRAN_SMOKE_MIDRASH;add(T,'de',/W(ü|u\u0308)nsche/);const base=[...docs.values()].find(d=>d.entry.title===T),ctx={window:{}},text=[],start=require('../../bavli-il-view.js').file(T)+'_';
+ for(const f of fs.readdirSync(path.join(root,'midrasch-wuensche')).filter(f=>f.startsWith(start)))require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'midrasch-wuensche',f),'utf8'),ctx);
  for(const d of Object.values(ctx.window.WUENSCHE_IL))for(const [c,rows]of Object.entries(d.pages))text[c-1]=rows.map(([h])=>h);
- const real=process.env.SAFRAN_MIDRASH_HE&&JSON.parse(fs.readFileSync(process.env.SAFRAN_MIDRASH_HE,'utf8')),t=real?real.text:text,rel='fixture/bereshit-rabbah/he.json';
+ const real=process.env.SAFRAN_MIDRASH_HE&&JSON.parse(fs.readFileSync(process.env.SAFRAN_MIDRASH_HE,'utf8')),t=real?real.text:text,rel='fixture/midrash/he.json';process.env.SAFRAN_MIDRASH_CHAPTERS=String(t.length);
  docs.set(rel,{...base,...(real||{}),text:t,entry:{...base.entry,rel,kind:'he',language:'Hebrew',versionTitle:'merged'},versionTitle:'merged',textHash:hash(t)});
 }
 if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){add('Mishnah Sukkah','he',/Kaufmann/);add('The Antiquities of the Jews','de',/Clementz/);}
@@ -147,7 +147,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
  if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){await require('./tosefta-jump-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
- if(process.env.SAFRAN_SMOKE_MEKHILTA==='1'||process.env.SAFRAN_SMOKE_BERESHIT_RABBAH==='1'){await require('./mekhilta-interlinear-flows.cjs')({win,js,waitFor,book,...(process.env.SAFRAN_SMOKE_BERESHIT_RABBAH==='1'?{title:'Bereshit Rabbah',chapters:100,key:'midrashInterlinear'}:{})});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
+ if(process.env.SAFRAN_SMOKE_MEKHILTA==='1'||process.env.SAFRAN_SMOKE_MIDRASH){await require('./mekhilta-interlinear-flows.cjs')({win,js,waitFor,book,...(process.env.SAFRAN_SMOKE_MIDRASH?{title:process.env.SAFRAN_SMOKE_MIDRASH,chapters:Number(process.env.SAFRAN_MIDRASH_CHAPTERS),key:'midrashInterlinear'}:{})});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){await require('./inscription-source-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  // README-Bilder (nicht Teil der Checks): SAFRAN_SMOKE_README_SHOTS=1, Zielordner SAFRAN_SHOTS_DIR, Sprache SAFRAN_SHOTS_LANG
  if(process.env.SAFRAN_SMOKE_README_SHOTS==='1'){await require('./readme-screenshots.cjs')({win,js,waitFor,book});win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}

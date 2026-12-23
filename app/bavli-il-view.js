@@ -13,7 +13,7 @@
   const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh'];
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
-  const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)' };
+  const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
   const file = title => title.replace(/[^A-Za-z]/g, '_');
   // [hebräisches Segment, „n[,n]:Text|…“] → Seiten im Format von bavli-il-data.js; bereits vorhandene Seiten (mit Pinner) gehen vor
   function expand(raw, title, base, version = 'goldschmidt') {

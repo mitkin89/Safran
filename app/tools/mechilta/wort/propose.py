@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vorschlag der Wortzuordnung Winter/Wünsche ↔ Mechilta (Beeri-Ausgabe, Koren 2019, über Sefaria).
 propose.py <he.json aus dem Sefaria-Export (merged.json)> → vorschlag/<Traktat>.json
-propose.py <he.json> "Bereshit Rabbah" → vorschlag/Bereshit_Rabbah.json (Werk ohne Traktate; schreibt ins aktuelle Verzeichnis und lernt auch aus der Mechilta)
+propose.py <he.json> "Bereshit Rabbah" → vorschlag/Bereshit_Rabbah.json (Werk ohne Traktate; schreibt ins aktuelle Verzeichnis und lernt auch aus Mechilta und den anderen gelesenen Midraschbänden)
 Lernmaterial des automatischen Laufs (eflomal): die Mechilta selbst, die Tora mit Zunz/Philippson/Hirsch, die Bavli-Zuordnungen (Goldschmidt).
 Je Kapitel und Segment: {"he": [Wörter], "de": [Wörter], "a": [je deutschem Wort Liste hebräischer Wortnummern ab 1], "s": [1 sicher, 0 unsicher]}"""
 import collections, glob, html, json, os, re, subprocess, sys, tempfile
@@ -41,7 +41,7 @@ for b in ('Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'):
             if len(hc) == len(gc):
                 for h, g in zip(hc, gc):
                     if isinstance(g, str): paare.append((None, lesetext(h.replace('־', ' ')), lesetext(g)))
-for f in glob.glob(f'{APP}/bavli-goldschmidt/*.js') + (glob.glob(f'{APP}/mekhilta-wuensche/*.js') if len(sys.argv) > 2 else []):
+for f in glob.glob(f'{APP}/bavli-goldschmidt/*.js') + (glob.glob(f'{APP}/mekhilta-wuensche/*.js') + [f for f in glob.glob(f'{APP}/midrasch-wuensche/*.js') if not os.path.basename(f).startswith(re.sub('[^A-Za-z]', '_', WERK))] if len(sys.argv) > 2 else []):
     d = json.loads(re.search(r'\]=(\{.*\});$', open(f).read().strip(), re.S)[1])
     for S in d['pages'].values():
         for h, r in S: paare.append((None, h.split(), [w for g in r.split('|') if r for w in g.split(':', 1)[1].split(' ')]))

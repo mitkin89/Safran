@@ -22,6 +22,12 @@ if '--nur-eigen' not in sys.argv and os.path.realpath('.') != M:  # anderes Werk
     for f in glob.glob(M + '/fertig/*.txt'):
         d = json.loads(re.search(r'\]=(\{.*\});$', open(f'{M}/../../../mekhilta-wuensche/{os.path.basename(f)[:-4]}.js').read().strip(), re.S)[1])['pages']
         zeilen(f, lambda p, j: d[p][int(j) - 1][0].split(' '))
+if '--nur-eigen' not in sys.argv:  # gelesene Midraschbände in den Nachbarverzeichnissen
+    for f in glob.glob(M + '/../../*/wort/fertig/*.txt'):
+        if os.path.realpath(os.path.dirname(f)) in (os.path.realpath('fertig'), os.path.realpath(M + '/fertig')): continue
+        d = {}
+        for g in glob.glob(f'{M}/../../../midrasch-wuensche/{os.path.basename(f)[:-4]}_*.js'): d.update(json.loads(re.search(r'\]=(\{.*\});$', open(g).read().strip(), re.S)[1])['pages'])
+        zeilen(f, lambda p, j: d[p][int(j) - 1][0].split(' '))
 for f in glob.glob('fertig/*.txt'):
     V = json.load(open(f'vorschlag/{os.path.basename(f)}'.replace('.txt', '.json'))); a = len(R); zeilen(f, lambda p, j: V[p][str(int(j) - 1)]['he']); fest |= {(os.path.basename(f)[:-4], r[1]) for r in R[a:]}
 P = gd.lernen(R); N = gd.nachschlag(P); print(len(P), 'Wendungen aus', len(R), 'Segmenten')

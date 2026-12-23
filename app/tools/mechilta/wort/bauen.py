@@ -11,7 +11,9 @@ def woerter(r):
         for q in w.split(' '): yield q, n
 if '--zurueck' in sys.argv:
     W = {}
+    hier = {os.path.basename(x)[:-4] for x in glob.glob('fertig/*.txt')}  # nur die Werke dieses Verzeichnisses
     for f in sorted(glob.glob(A + '*.js')):
+        if re.sub(r'_\d+$', '', os.path.basename(f)[:-3]) not in hier: continue
         V = W.setdefault(re.sub(r'_\d+$', '', os.path.basename(f)[:-3]), {})
         for p, S in json.loads(re.search(r'\]=(\{.*\});$', open(f).read().strip(), re.S)[1])['pages'].items():
             V[p] = {str(j): {'he': h.split(' ') if h else [], 'de': [w for w, _ in woerter(r)], 'a': [[] if n in '-?' or '/' in n else [int(z) for z in n.split(',')] for _, n in woerter(r)], 's': [1] * sum(1 for _ in woerter(r))} for j, (h, r) in enumerate(S)}
