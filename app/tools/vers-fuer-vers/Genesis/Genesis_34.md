@@ -2,51 +2,68 @@
 
 Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
-Das Kapitel erzählt von der Vergewaltigung Dinas durch Sichem und von der Rache ihrer Brüder an der ganzen Stadt. Dina selbst kommt nicht zu Wort, ihr Vater schweigt lange, und am Ende stehen zwei Urteile unversöhnt nebeneinander. Luzzatto führt die Erklärung an, die Erzählung stehe hier, damit man Jakobs Worte über Simeon und Levi in 49,5–7 versteht. Seit der Ankunft in Sichem müssen Jahre vergangen sein, denn Dina und ihre Brüder sind herangewachsen (Sarna).
+Das Kapitel erzählt von der Vergewaltigung Dinas durch Sichem und von der Rache ihrer Brüder an der ganzen Stadt. Dina selbst kommt nicht zu Wort, ihr Vater schweigt lange, und am Ende stehen zwei Urteile unversöhnt nebeneinander. Luzzatto führt die Erklärung M. Ehrenreichs an, die Erzählung stehe hier, damit man Jakobs Worte über Simeon und Levi in 49,5–7 versteht. Seit der Ankunft in Sichem müssen Jahre vergangen sein, denn Dina und ihre Brüder sind herangewachsen (Sarna).
+
+Einige Wörter kehren mit wechselndem Sinn wieder: „sehen“, „nehmen“, „geben“ und „Tochter“ (Alter). Mit „hinausgehen“ und „nehmen“ beginnt die Geschichte in V. 1–2, und mit denselben Verben in umgekehrter Folge endet Dinas Gefangenschaft in V. 26 (Sarna).
+
+- *Wie alt ist die Überlieferung?* Gegen die Annahme, das Kapitel sei spät erdacht, nennt Sarna Gründe für hohes Alter:
+  - Der Streit passt nicht zum sonst friedlichen Verhältnis der Erzväter zu ihren Nachbarn.
+  - Levi tritt als Krieger auf, nicht als Priesterstamm. Simeon ist kampfstark, während der Stamm später unbedeutend wurde und in Juda aufging. Ein Bündnis der beiden kennt man sonst nicht. Ruben und Juda, ebenfalls Dinas volle Brüder, werden nicht genannt.
+  - Dass Sichem ein „Land“ ist und sein Herr nicht „König“ heißt, entspricht den Verhältnissen vor der Zeit Israels (zu V. 2).
+  - Wer so etwas spät erfunden hätte, hätte sich an Vertrautes gehalten, damit es glaubhaft klingt.
+
+  Sarna schließt daraus auf ein Ereignis aus der Zeit vor der Landnahme. Er hält es allerdings für möglich, dass hinter den einzelnen Personen ganze Stämme stehen.
 
 **1 Dina geht aus, um die Frauen des Landes zu sehen.**
 Sie will die Frauen und ihre Kleidung ansehen (Luzzatto). Daʿat Mikra denkt an Feste, bei denen die jungen Frauen geschmückt zum Tanz gingen (vgl. Ri 21,21). Dass sie „Leas Tochter“ heißt, weist auf Simeon und Levi voraus: Sie sind ihre Brüder von derselben Mutter (Sarna).
 - *Tadelt der Text ihren Ausgang?* Sarna hört in der Wortwahl Missbilligung, denn eine junge Frau ging üblicherweise nicht ohne Begleitung in eine fremde Stadt. Alter betont dagegen ihre schutzlose Lage als Tochter von Einwanderern. Daʿat Mikra stellt nur fest, dass sie von sich aus ging.
+- *Sehen oder gesehen werden?* Der samaritanische Text liest „um sich zu zeigen“ (Luzzatto). Auch der Midrasch hört das mit (Daʿat Mikra).
 
 **2 Sichem, der Sohn des Landesfürsten, ergreift und vergewaltigt sie.**
-Die Verben folgen dicht aufeinander. Für Sarna steigern sie die Härte der Tat, für Alter und Daʿat Mikra zeigen sie, wie schnell alles geschieht. Es geschah gegen ihren Willen (Luzzatto). Auch die ungewöhnliche Form, in der vom Beischlaf gesprochen wird, kann auf Gewalt deuten (Alter); Daʿat Mikra verbindet sie vor allem mit verbotenem Verkehr.
+Die Verben folgen dicht aufeinander. Für Sarna steigern sie die Härte der Tat, für Alter und Daʿat Mikra zeigen sie, wie schnell alles geschieht. Es geschah gegen ihren Willen (Luzzatto). Auch die ungewöhnliche Form, in der vom Beischlaf gesprochen wird, kann auf Gewalt deuten (Alter); Daʿat Mikra verbindet sie vor allem mit verbotenem Verkehr. „Er sah und nahm“ hieß es ähnlich von den Gottessöhnen (6,2) und bei Sara in Ägypten (12,15; Daʿat Mikra).
 - *Warum heißt Hamor „Fürst“ und nicht „König“?* Nach Sarna regierte er über Stadt und Umland und war auf Zustimmung angewiesen. Für Daʿat Mikra meint der Titel an dieser Stelle einen König.
+- *Zum Hintergrund:* „Fürst des Landes“ passt zu Sichem. Der Stadtstaat beherrschte zeitweise das Bergland von der Gegend um Jerusalem und Geser bis Megiddo. Eine ägyptische Inschrift aus der Zeit Sesostris’ III. nennt ihn ein fremdes Land, und ein Amarna-Brief spricht vom „Land Sichem“ (Sarna).
+- *Was bedeutet „Hamor“?* Das Wort heißt „Esel“. In Texten aus Mari besiegelt man einen Bund, indem man ein Eselsfohlen tötet. „Söhne Hamors“ könnten also Verbündete sein, und Sichem ein Zusammenschluss mehrerer Sippen (Sarna).
 
 **3 Sichem hängt an Dina und redet ihr zu.**
-Seine Worte sollen trösten; der Trost besteht im Versprechen der Ehe (Luzzatto). Ob Dina darauf einging, verschweigt der Text (Daʿat Mikra). Alter, Sarna und Daʿat Mikra vergleichen den Fall mit Amnon, der Tamar nach der Tat hasste (2 Sam 13,15). Sichems Zuneigung macht das moralische Urteil über die Geschichte schwieriger (Alter).
+Seine Worte sollen trösten; der Trost besteht im Versprechen der Ehe (Luzzatto). Ob Dina darauf einging, verschweigt der Text (Daʿat Mikra). Alter, Sarna und Daʿat Mikra vergleichen den Fall mit Amnon, der Tamar nach der Tat hasste (2 Sam 13,15). Sichems Zuneigung macht das moralische Urteil über die Geschichte schwieriger (Alter). Auf drei Verben der Gewalt folgen drei der Zuneigung und in V. 13–14 drei des Redens, mit denen die Brüder antworten (Sarna).
 
 **4 Er bittet seinen Vater, die Ehe zu vermitteln.**
-Üblicherweise verhandelten die Eltern über eine Heirat (Sarna, Daʿat Mikra). „Nimm mir“ verwendet dasselbe Verb wie die Gewalttat in Vers 2, jetzt in der geordneten Sprache der Eheschließung (Alter). Sarna versteht das zweite Nehmen als Versuch, das erste gutzumachen.
+Üblicherweise verhandelten die Eltern über eine Heirat (Sarna, Daʿat Mikra). „Nimm mir“ verwendet dasselbe Verb wie die Gewalttat in Vers 2, jetzt in der geordneten Sprache der Eheschließung (Alter). Sarna versteht das zweite Nehmen als Versuch, das erste gutzumachen. „Dieses Kind“ sagt Sichem hier vor dem Vater; das Wort zeigt Dinas Schutzlosigkeit und seine Zärtlichkeit zugleich. Den Brüdern gegenüber spricht er von der „jungen Frau“, wie es sich für eine Heirat gehört (V. 12; Alter).
 
 **5 Jakob erfährt davon und schweigt, bis die Söhne kommen.**
 Zum ersten Mal in der Bibel fällt hier das Wort „verunreinigen“ (Daʿat Mikra). Betroffen sind nicht nur Dina und die Ehre der Familie, sondern die ganze Gemeinschaft (Sarna).
-- *Wie ist das Schweigen zu verstehen?* Luzzatto beschreibt es als stilles Abwarten. Daʿat Mikra sieht darin Selbstbeherrschung und führt Josephus an, nach dem Jakob Zeit zur Beratung suchte. Sarna findet das Warten verständlich, die Untätigkeit im ganzen Kapitel jedoch auffallend. Alter spricht von einem Versagen des Vaters.
+- *Wie ist das Schweigen zu verstehen?* Luzzatto beschreibt es als stilles Abwarten. Daʿat Mikra sieht darin Selbstbeherrschung und führt Josephus an, nach dem Jakob Zeit zur Beratung suchte. Sarna findet das Warten verständlich, die Untätigkeit im ganzen Kapitel jedoch auffallend. Alter spricht von einem Versagen des Vaters. Er vergleicht David, der nach der Gewalt an Tamar nichts unternahm und dann den Bruderhass seiner Söhne erlebte (2 Sam 13).
 
 **6 Hamor kommt zu Jakob.**
 Er will über die Heirat verhandeln. Das Verb „hinausgehen“ verbindet seinen Weg mit dem der Dina in Vers 1 (Daʿat Mikra, Sarna). Sichem ist wohl mitgekommen, denn in Vers 11 spricht er selbst.
 
 **7 Die Brüder sind gekränkt und zornig.**
-Der Satz über die Schandtat gibt wieder, was die Brüder denken oder untereinander sagen (Alter). Vom Vater wird nichts dergleichen berichtet.
-- *„In Israel“, bevor es ein Volk gibt?* Daʿat Mikra bezieht das Wort auf Jakobs Haus und hält den Satz für eine Bemerkung des Mose. Alter hört beides mit: das spätere Volk und den Vater, der diesen Namen trägt. Für Sarna greift der Ausdruck vor: Die Normen des Volkes gelten schon jetzt.
+Der Satz über die Schandtat gibt wieder, was die Brüder denken oder untereinander sagen (Alter). Vom Vater wird nichts dergleichen berichtet. „So etwas tut man nicht“ ruft auch Tamar, als Amnon sie bedrängt (2 Sam 13,12; Daʿat Mikra). Gemeint ist: bei keinem gesitteten Volk (Luzzatto, Sarna). Die Weisen sagen, seit der Flut hätten die Völker sich hier selbst Grenzen gesetzt (Daʿat Mikra).
+- *„In Israel“, bevor es ein Volk gibt?* Daʿat Mikra bezieht das Wort auf Jakobs Haus und hält den Satz für eine Bemerkung des Mose. Der Name war dem Vater ja schon gegeben, und er hatte ihn eben erst selbst gebraucht (33,20). Alter hört beides mit: das spätere Volk und den Vater, der diesen Namen trägt. Für Sarna greift der Ausdruck vor: Die Normen des Volkes gelten schon jetzt.
 - *Wem gilt die „Schande“?* Meist bezeichnet das Wort eine Tat, die den Täter entehrt. Luzzatto versteht es hier als Schmach, die der Familie angetan wurde. Die Brüder fürchten, dass ein Mann, der sie so gering achtet, sie künftig auch töten könnte.
 
 **8 Hamor bittet um Dina für seinen Sohn.**
 Das Verbrechen erwähnt er mit keinem Wort (Sarna, Daʿat Mikra). „Eure Tochter“ sagt er in der Mehrzahl, vielleicht aus Höflichkeit, vielleicht um die Brüder einzubeziehen, die bei der Heirat einer Schwester mitzureden hatten (Daʿat Mikra).
 
 **9–10 Er bietet Heiraten zwischen beiden Gruppen, Wohnrecht und Landbesitz an.**
-Sarna hält das Angebot für berechnend: Der Vorteil soll die Familie besänftigen. Zugleich erinnert es Jakob daran, dass er ein Fremder ohne Bodenrecht ist. Zum ersten Mal bietet hier ein kanaanäisches Volk den Nachkommen Abrahams ausdrücklich an, Land zu erwerben (Daʿat Mikra).
+Sarna hält das Angebot für berechnend: Der Vorteil soll die Familie besänftigen. Zugleich erinnert es Jakob daran, dass er ein Fremder ohne Bodenrecht ist. Zum ersten Mal bietet hier ein kanaanäisches Volk den Nachkommen Abrahams ausdrücklich an, Land zu erwerben (Daʿat Mikra). Heiraten mit den Bewohnern des Landes hatte Abraham aber gerade vermeiden wollen (24,3), und die Tora verbietet sie später (Dtn 7,3; Daʿat Mikra).
 - *Umherziehen oder Handel treiben?* Das Verb kann beides heißen. Alter schließt den Handel eher aus, weil Jakobs Familie von Herden lebt. Sarna hält das Umherziehen für die Grundbedeutung und denkt an Weiderechte, lässt den Handel aber als ebenso möglich gelten. Daʿat Mikra verbindet beides: freie Bewegung für ihre Geschäfte.
 
 **11–12 Sichem verspricht jeden Brautpreis.**
 Er redet persönlicher als sein Vater, doch auch er entschuldigt sich nicht. Dass er weit mehr als üblich zahlen will, wertet Sarna als stilles Eingeständnis einer Schuld. Der Brautpreis ging an den Vater der Braut, dazu kamen Geschenke an die Familie (Daʿat Mikra, Sarna). Das spätere Gesetz verpflichtet den Täter zu Zahlung und Ehe (Dtn 22,28–29; Daʿat Mikra, Alter), doch der Vater kann die Ehe verweigern (Ex 22,15–16; Sarna).
+- *Zum Hintergrund:* Fast genauso regeln es die mittelassyrischen Gesetze: Der Täter zahlt dem Vater zusätzlich zum Brautpreis eine feste Menge Silber, und der Vater entscheidet, ob er ihm die Tochter gibt. Brautpreis und Geschenke lassen sich auch in akkadischen Texten unterscheiden; ein Ehevertrag aus Alalach beruft sich dafür auf den Brauch von Aleppo. Ob ein zugewanderter Hirte vor dem Herrn der Stadt sein Recht bekommen hätte, ist freilich fraglich (Sarna).
+- *Was stimmt an diesem Angebot nicht?* Daʿat Mikra führt S. R. Hirsch an: Dina sitzt noch in der Stadt fest, während um sie geworben wird. Frei verhandeln könnte die Familie erst nach ihrer Rückkehr; so aber soll sie einer Gewalttat, die längst geschehen ist, nachträglich zustimmen.
 
 **13 Die Brüder antworten mit List.**
-Der Erzähler nennt sofort den Grund: Ihre Schwester wurde entehrt. „Schwester“ statt „Jakobs Tochter“ heißt es, weil Brüder eine besondere Pflicht tragen und Jakob am Plan nicht beteiligt ist (Sarna). „List“ hieß auch Jakobs Betrug am Vater (27,35; Alter, Daʿat Mikra).
+Der Erzähler nennt sofort den Grund: Ihre Schwester wurde entehrt. „Schwester“ statt „Jakobs Tochter“ heißt es, weil Brüder eine besondere Pflicht tragen und Jakob am Plan nicht beteiligt ist (Sarna). „List“ hieß auch Jakobs Betrug am Vater (27,35; Alter, Daʿat Mikra), und mit einem Wort derselben Wurzel klagte Jakob über Laban (29,25; Alter).
 - *Verurteilt der Text die List?* Sarna verneint es: Dina ist noch in der Hand des Täters, und eine kleine Gruppe hat gegen eine Stadt kein anderes Mittel. Daʿat Mikra erwägt, dass das Wort auch im guten Sinn Klugheit bedeuten kann, wie Onkelos übersetzt.
 - *War das Töten von Anfang an geplant?* Luzzatto sagt nein und beruft sich auf Ramban: Die Brüder rechneten mit einer Ablehnung, durch die Dina freikäme. Erst als die Männer zustimmten, handelten Simeon und Levi allein und im Zorn. Sonst hätte Jakob später nicht nur den Zorn dieser beiden verflucht. Daʿat Mikra hält es für wahrscheinlich, dass eben sie schon hier das Wort führten.
+- *Wusste Jakob Bescheid?* Er war bei dem Gespräch dabei. Warum wird er dann später zornig? Daʿat Mikra führt Rambans Antwort an: Mit seinem Einverständnis wollten die Söhne Dina am dritten Tag aus der Stadt holen, während die Männer krank lagen. Das Töten war allein die Sache von Simeon und Levi. Sarna meint dagegen, der Vater habe mit dem Plan nichts zu tun gehabt.
 
 **14 Einem Unbeschnittenen können sie die Schwester nicht geben.**
 Auf das Geld gehen sie nicht ein. Die Bedingung dient als Vorwand, entspricht aber einer wirklichen Ordnung: Die Beschneidung ist seit Kapitel 17 Voraussetzung der Zugehörigkeit (Sarna, ähnlich Daʿat Mikra). Alter und Sarna bemerken, dass sie den Täter an dem Körperteil trifft, mit dem er das Unrecht beging.
+- *Zum Hintergrund:* Was Beschneidung ist, muss niemand erklären. Daʿat Mikra schließt daraus, dass der Brauch in der Gegend bekannt war, auch durch Abrahams Haus. Es verweist zudem auf sehr alte ägyptische Darstellungen.
 
 **15–16 Alle Männer der Stadt sollen sich beschneiden lassen.**
 Dann will man untereinander heiraten und „ein Volk“ werden. So deutlich hatte Hamor dieses Ziel nicht ausgesprochen (Alter, Daʿat Mikra). Sichems Tat übergehen die Brüder (Daʿat Mikra).
@@ -59,19 +76,20 @@ Sein Verlangen treibt ihn. Weil er in der Familie das höchste Ansehen hat, hör
 - *Lässt er sich sofort beschneiden?* So versteht es Daʿat Mikra zunächst, nennt aber auch eine andere Erklärung: Gemeint sei sein Eifer, die Stadt zu überreden. Sarna sieht einen Vorgriff: Frisch beschnitten hätte er kaum vor der Versammlung auftreten können.
 
 **20–21 Am Stadttor werben sie um Zustimmung.**
-Dort werden öffentliche Angelegenheiten entschieden. Jakobs Leute seien friedlich, und Platz sei genug. Sarna denkt bei „friedlich“ an einen möglichen Vertrag zwischen Stadt und Sippe. Auch die Heiratsfrage klingt nun anders: Vor Jakobs Söhnen lag die Wahl bei diesen, vor den Bürgern liegt sie bei der Stadt. So wird jede Seite gewonnen (Luzzatto, nach Raschi und Raschbam).
+Dort werden öffentliche Angelegenheiten entschieden. Jakobs Leute seien friedlich, und Platz sei genug. Sarna denkt bei „friedlich“ an einen möglichen Vertrag zwischen Stadt und Sippe. Eine Versammlung freier Bürger, die über solche Fragen entscheidet, kennen auch Amarna-Briefe aus mehreren Städten der Gegend, unter demselben Namen „Männer der Stadt“ (Sarna). Auch die Heiratsfrage klingt nun anders: Vor Jakobs Söhnen lag die Wahl bei diesen, vor den Bürgern liegt sie bei der Stadt. So wird jede Seite gewonnen (Luzzatto, nach Raschi und Raschbam).
 
 **22–23 Sie nennen die Bedingung und locken mit Gewinn.**
 Die Herden der Fremden würden bald der Stadt gehören. Das hatten sie Jakob nicht gesagt. Umgekehrt verschweigen sie den Bürgern das Versprechen von Landbesitz (Daʿat Mikra, Sarna) und ihr eigenes Interesse an der Sache (Sarna).
 - *Absicht oder Werbung?* Luzzatto führt Ibn Esra an: Sie planten Böses gegen Jakob. Sarna spricht von doppeltem Spiel. Alter lässt offen, ob Hamor nur überreden will oder ob sich hier wirkliche Habgier zeigt.
 
 **24 Die Männer stimmen zu und lassen sich beschneiden.**
-- *Wer sind „alle, die zum Tor hinausgehen“?* Alter und Sarna denken eher an die waffenfähigen Männer. Das passt zur Lage, denn gerade sie werden nun wehrlos (Alter). Daʿat Mikra versteht darunter die führenden Männer, die im Tor Recht sprechen; die Beschnittenen seien aber die Krieger.
+- *Wer sind „alle, die zum Tor hinausgehen“?* Alter und Sarna denken eher an die waffenfähigen Männer. Das passt zur Lage, denn gerade sie werden nun wehrlos (Alter). Daʿat Mikra versteht darunter die führenden Männer, die im Tor Recht sprechen; die Beschnittenen seien aber die Krieger. „Hinausgehen“ setzt die Kette fort, die mit Dinas Ausgang begann (Sarna).
 
 **25 Am dritten Tag töten Simeon und Levi die Männer der Stadt.**
-Die Männer sind noch wund. „Dinas Brüder“ heißen die beiden, weil sie für die Schwester ihr Leben einsetzen (Daʿat Mikra). Als Söhne derselben Mutter trifft sie ihr Leid besonders (Sarna).
+Die Männer sind noch wund. Beide „nehmen“ ihr Schwert, wie Sichem Dina „nahm“ (V. 2; Sarna). „Dinas Brüder“ heißen die beiden, weil sie für die Schwester ihr Leben einsetzen (Daʿat Mikra). Als Söhne derselben Mutter trifft sie ihr Leid besonders (Sarna).
 - *Wer ist „sicher“?* Nach Raschbam die Stadt, die nichts Böses ahnt; so auch Daʿat Mikra. Luzzatto nennt diese Deutung, folgt in seiner Übersetzung aber Raschi und dem Midrasch und bezieht das Wort auf die Brüder. Sarna lässt beides zu.
 - *Handelten sie allein?* Daʿat Mikra führt Ibn Kaspi an: Die Tat trägt ihren Namen, weil sie sie planten und leiteten, doch kampferprobte Knechte seien sicher dabei gewesen.
+- *Wie alt waren die beiden?* Nach einer Überlieferung, die Raschi zum Talmud anführt, dreizehn. Schon in diesem Alter heißen sie hier „Mann“ (in Daʿat Mikra).
 
 **26 Sie töten Hamor und Sichem und holen Dina aus dessen Haus.**
 Erst jetzt wird ausdrücklich gesagt, wo Dina die ganze Zeit war. Das Werben um ihre Hand erscheint damit in anderem Licht: Sie wurde festgehalten, während man verhandelte (Alter, der sich auf M. Sternberg beruft). Ihre Befreiung war das Ziel der Tat (Daʿat Mikra).
@@ -83,13 +101,15 @@ Als Grund nennt der Text die Entehrung der Schwester und nicht die Beute (Sarna)
 - *Warum „sie haben entehrt“, wenn einer der Täter war?* Daʿat Mikra erklärt, die Oberen der Stadt hätten Sichem weder gehindert noch vor Gericht gestellt und seien so mitschuldig geworden. Es verweist dafür auf Maimonides. Alter hört in der Mehrzahl die übertreibende Rechtfertigung der Brüder.
 
 **28–29 Sie nehmen Vieh und Besitz und führen Frauen und Kinder gefangen fort.**
-Die Aufzählung kehrt Hamors Rechnung aus Vers 23 um: Wer den Besitz der anderen erwartete, verliert den eigenen (Daʿat Mikra, Sarna).
+Die Aufzählung kehrt Hamors Rechnung aus Vers 23 um: Wer den Besitz der anderen erwartete, verliert den eigenen (Daʿat Mikra, Sarna). Von einer Zerstörung der Stadt sagt der Text nichts (Sarna).
 
 **30 Jakob macht Simeon und Levi Vorwürfe.**
-Sie haben ihn bei den Nachbarn verhasst gemacht. Seine Leute sind wenige, und ein gemeinsamer Angriff könnte sein ganzes Haus vernichten.
-- *Warum spricht er nur von der Gefahr?* Daʿat Mikra unterscheidet: Jakob tadelt hier nur, dass sie ihn nicht fragten und die Sicherheit der Familie nicht bedachten. Über die Tat selbst urteilt er erst in 49,5–7. Auch Sarna bemerkt, dass er zum Leid der Unschuldigen hier schweigt.
+Sie haben ihn bei den Nachbarn verhasst gemacht. Das erste Verb bedeutet eigentlich „trüben“, wie man Wasser aufwühlt (Alter, Sarna), das zweite „stinkend machen“ (Sarna, Daʿat Mikra). Seine Leute sind wenige, und ein gemeinsamer Angriff könnte sein ganzes Haus vernichten.
+- *Warum spricht er nur von der Gefahr?* Daʿat Mikra unterscheidet: Jakob tadelt hier nur, dass sie ihn nicht fragten und die Sicherheit der Familie nicht bedachten. Über die Tat selbst urteilt er erst in 49,5–7. Auch Sarna bemerkt, dass er zum Leid der Unschuldigen hier schweigt. Samuel ben Chofni Gaon hebt hervor, dass Jakob die Tat nicht verboten nennt und auch keine Rückgabe der Gefangenen und der Beute verlangt (in Daʿat Mikra).
+- *Stand Jakob ihnen trotzdem bei?* So erzählt es der Midrasch: Er war gegen die Tat, wollte seine Söhne aber nicht den Nachbarn überlassen und stellte sich mit Schwert und Bogen ans Tor. Darauf beziehe sich 48,22 (angeführt in Daʿat Mikra).
+- *Fürchtet er auch um sein Gelübde?* So der Chatam Sofer: Jakob glaubte, nach dem vergossenen Blut dürfe er kein Gotteshaus mehr bauen, wie es später David verwehrt war (1 Chr 22,8). Erst Gottes Befehl in 35,1 nahm ihm diese Sorge (in Daʿat Mikra).
 
 **31 Die Brüder antworten: Darf man unsere Schwester wie eine Hure behandeln?**
-Es sprechen Simeon und Levi (Luzzatto, Daʿat Mikra). Mit ihrer Frage endet das Kapitel, und Jakob erwidert nichts.
-- *Behalten sie recht?* Sarna versteht die Frage als starkes Argument: Israels Frauen darf niemand ungestraft entwürdigen. Alter findet ihre Vergeltung maßlos; der Vater, der schweigt, verliert von nun an Macht über seine Söhne. Nach Daʿat Mikra entscheidet der Text den Streit nicht hier, sondern erst in Jakobs letzten Worten.
+Es sprechen Simeon und Levi (Luzzatto, Daʿat Mikra). Mit ihrer Frage endet das Kapitel, und Jakob erwidert nichts. Auch das Buch Jona schließt mit einer Frage, die für sich selbst spricht (Sarna).
+- *Behalten sie recht?* Sarna versteht die Frage als starkes Argument: Israels Frauen darf niemand ungestraft entwürdigen. Alter findet ihre Vergeltung maßlos; der Vater, der schweigt, verliert von nun an Macht über seine Söhne. Nach Daʿat Mikra entscheidet der Text den Streit nicht hier, sondern erst in Jakobs letzten Worten. Es führt auch Stimmen an, die den Brüdern zustimmen: In einer alten aramäischen Übersetzung erklären sie, was man sich künftig erzählen soll: nicht, dass Unbeschnittene eine Tochter Jakobs entehrten, sondern dass sie dafür mit dem Leben bezahlten. Das Buch der Jubiläen rechnet ihnen die Tat als gerecht an.
 - *Wie beurteilt Luzzatto die Antwort?* Er gibt ihren Sinn so wieder: Die Brüder mussten ihre verletzte Ehre rächen. Diesem Gedanken widerspricht er. Eine Ehe, für die Sichem sogar die Beschneidung annahm, hätte das Ansehen der Familie eher gehoben, und als Verwandte des Landesfürsten wären sie künftig sicher gewesen. Aus den beiden sprachen also Zorn und Rache, und diesen Zorn verflucht der Vater vor seinem Tod (49,7).

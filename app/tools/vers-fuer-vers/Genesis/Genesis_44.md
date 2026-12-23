@@ -6,63 +6,71 @@ Josef stellt die Brüder ein letztes Mal auf die Probe. Sein Silberbecher wird i
 
 **1 Josef lässt die Säcke füllen und das Geld wieder hineinlegen.**
 Er gibt mehr Getreide, als bezahlt wurde. So wirkt der angebliche Diebstahl später umso undankbarer (Sarna).
-- *Wozu das Geld?* Bei der Durchsuchung ist davon keine Rede. Sarna führt Ramban an: Es sei diesmal mit Wissen der Brüder geschehen, als Ausgleich für die Leiden der ersten Reise. Alter vermutet, dass die Brüder verunsichert werden sollen. Das Silber, das immer wieder zu ihnen kommt, erinnert zudem an den Erlös für Josef.
+- *Wozu das Geld?* Sarna führt Ramban an: Es sei diesmal mit Wissen der Brüder geschehen, als Ausgleich für die Leiden der ersten Reise. Alter vermutet, dass die Brüder verunsichert werden sollen. Das Silber, das immer wieder zu ihnen kommt, erinnert zudem an den Erlös für Josef.
+- *Warum spricht später niemand davon?* Manche Forscher halten den Zug deshalb für entbehrlich, doch Alter widerspricht: Josef will, dass die Brüder sich nicht mehr erklären können, was mit ihnen geschieht, und dazu passt die Wiederholung. Dem Verwalter geht es allein um den Becher. Daʿat Mikra nennt einen weiteren Grund für dessen Schweigen (zu 44,12): Er hatte das erste Geld als Geschenk ihres Gottes ausgegeben (43,23) und will sich nicht widersprechen.
 
 **2 Der Silberbecher kommt in Benjamins Sack.**
-Das Gefäß ist größer als ein gewöhnlicher Trinkbecher (Daʿat Mikra, Sarna). Dass es aus Silber ist, erinnert nach Sarna an den Preis, für den Josef verkauft wurde (37,28).
-- *Was will Josef herausfinden?* Daʿat Mikra: ob sich die Brüder für den anderen Sohn der geliebten Frau einsetzen. Es führt auch andere Erklärungen an: Der Kummer solle den Verkauf sühnen, oder Josef prüfe, ob der Mitgebrachte wirklich Benjamin sei.
+Das Gefäß ist größer als ein gewöhnlicher Trinkbecher (Daʿat Mikra, Sarna). Dass es aus Silber ist, erinnert nach Sarna an den Preis, für den Josef verkauft wurde (37,28). Das Wort für Silber und Geld kommt in den Kapiteln 42–45 zwanzigmal vor, ebenso oft, wie Silberstücke für Josef gezahlt wurden (Sarna).
+- *Woher kommt das Wort?* „Gawia“ stammt nach Sarna wahrscheinlich aus dem Ägyptischen, wo es ein Gefäß für Trankopfer bezeichnet. Sonst steht es für große Weingefäße und für die Ölkelche am Leuchter.
+- *Was will Josef herausfinden?* Daʿat Mikra: ob sich die Brüder für den anderen Sohn der geliebten Frau einsetzen. Daran könne er erkennen, ob ihr Hass der Bevorzugung Rahels galt oder seinem eigenen Verhalten. Es führt auch andere Erklärungen an: Der Kummer solle den Verkauf sühnen, oder Josef prüfe, ob der Mitgebrachte wirklich Benjamin sei.
 
 **3 Bei Tagesanbruch ziehen die Brüder mit ihren Eseln ab.**
-Ihre Furcht, Freiheit und Tiere zu verlieren (43,18), scheint widerlegt (Sarna, Daʿat Mikra). Nach dem Weingenuss haben sie fest geschlafen. Die beladenen Säcke prüfen sie nicht, obwohl sie es nach der ersten Reise besser wissen könnten (Daʿat Mikra).
+Ihre Furcht, Freiheit und Tiere zu verlieren (43,18), scheint widerlegt (Sarna, Daʿat Mikra). Nach dem Weingenuss haben sie fest geschlafen. Die beladenen Säcke prüfen sie nicht, obwohl sie es nach der ersten Reise besser wissen könnten (Daʿat Mikra). Das Verb für „entlassen“ hatte Jakob in seinem Gebet verwendet (43,14). Daʿat Mikra hört hier einen Bezug auf diese Bitte.
+- *Warum erst am Morgen?* Händler brachen oft mitten in der Nacht auf. Daʿat Mikra führt Chiskuni an: Josef entließ sie erst bei Licht. Es versteht das als ehrenvolles Geleit, das ihnen auch Kontrollen am Stadttor ersparte.
 
 **4–6 Der Verwalter holt sie ein und wirft ihnen vor, Gutes mit Bösem zu vergelten.**
-Von Becher und Diebstahl spricht er nicht ausdrücklich. Sarna erklärt es damit, dass die Unklarheit Angst machen soll. Luzzatto meint, er tue so, als wüssten sie genau, worum es geht. Daʿat Mikra sieht darin auch Rücksicht auf ihre Ehre und die ihres Vaters.
-- *Wie diente der Becher der Wahrsagung?* Alter und Sarna denken an Zeichen in der Flüssigkeit, etwa an Muster auf der Oberfläche. Luzzatto widerspricht dieser Art von Deutung: Das Verb meine immer, ein Ereignis als Vorzeichen zu nehmen. Fiele der Becher oder ginge er verloren, so wäre das ein schlechtes Zeichen für den Herrn.
+Von Becher und Diebstahl spricht er nicht ausdrücklich. Sarna erklärt es damit, dass die Unklarheit Angst machen soll. Luzzatto meint, er tue so, als wüssten sie genau, worum es geht. Daʿat Mikra sieht darin auch Rücksicht auf ihre Ehre und die ihres Vaters. „Gutes mit Bösem“ weist auf 50,20 voraus: Dort sagt Josef, Gott habe ihre böse Absicht zum Guten gewendet (Sarna). „Nachjagen“ und „einholen“ kehren beim Auszug wieder (Ex 14,8–9; Daʿat Mikra).
+- *Wie diente der Becher der Wahrsagung?* Alter und Sarna denken an Zeichen in der Flüssigkeit, etwa an Muster auf der Oberfläche. Luzzatto widerspricht dieser Art von Deutung: Das Verb meine immer, ein Ereignis als Vorzeichen zu nehmen. Fiele der Becher oder ginge er verloren, so wäre das ein schlechtes Zeichen für den Herrn. Luzzatto stützt sich auf den Talmud (Sanhedrin 65–66): Dort deutet einer es als Zeichen, wenn ihm das Brot aus dem Mund oder der Stock aus der Hand fällt. So verstehe auch Laban seinen Wohlstand (30,27).
 - *Zum Hintergrund:* Aus Babylonien ist ein Handbuch des frühen 2. Jahrtausends v. bekannt, das Muster von Öl auf Wasser in einem Becher deutet. Für Ägypten sind sichere Belege viel jünger; zwei kleine Figuren könnten den Brauch nach Kitchen aber schon früher zeigen.
-- *Glaubt Josef daran?* Der Text sagt es nicht. Die Brüder sollen es nur annehmen (Sarna). Daʿat Mikra betont, dass der Becher nach ägyptischer Vorstellung fast ein heiliges Gerät war. Darum habe der Diebstahl als todeswürdig gelten können.
+- *Glaubt Josef daran?* Der Text sagt es nicht. Die Brüder sollen es nur annehmen (Sarna). Für Israel ist Wahrsagerei später verboten (Dtn 18,10; Sarna). Daʿat Mikra betont, dass der Becher nach ägyptischer Vorstellung fast ein heiliges Gerät war. Darum habe der Diebstahl als todeswürdig gelten können.
 
 **7–8 Die Brüder weisen den Verdacht zurück.**
-Sie schließen vom Kleineren auf das Größere: Sie haben sogar gefundenes Geld aus Kanaan zurückgebracht. Wie sollten sie dann Silber oder Gold stehlen (Daʿat Mikra, Sarna)? Auf den Hinweis, der Becher diene der Wahrsagung, gehen sie nicht ein (Daʿat Mikra).
+Sie schließen vom Kleineren auf das Größere: Sie haben sogar gefundenes Geld aus Kanaan zurückgebracht. Wie sollten sie dann Silber oder Gold stehlen (Daʿat Mikra, Sarna)? Auf den Hinweis, der Becher diene der Wahrsagung, gehen sie nicht ein (Daʿat Mikra). Nach dem Midrasch ist dies der erste von zehn solchen Schlüssen in der Bibel (Sarna, auch Daʿat Mikra).
 
 **9 Sie setzen für den Dieb den Tod fest und für sich alle die Sklaverei.**
-So spricht, wer sich seiner Unschuld sicher ist. Alter und Daʿat Mikra erinnern an Jakob, der Laban ebenso unvorsichtig antwortete, als Rahel dessen Hausgötter genommen hatte (31,32). Für Alter gehört das zur Wiedergutmachung: Sie setzen die Freiheit ein, die sie Josef genommen haben.
-- *War das geltendes Recht?* Sarna lässt es offen. Die altorientalischen Gesetze behandeln Diebstahl verschieden streng, und für heilige Gegenstände galt wohl eine härtere Strafe. Nach dem Recht der Tora wäre der Tod hier ausgeschlossen.
+So spricht, wer sich seiner Unschuld sicher ist. Alter und Daʿat Mikra erinnern an Jakob, der Laban ebenso unvorsichtig antwortete, als Rahel dessen Hausgötter genommen hatte (31,32). Jakobs Wort scheint sich nach Alter später zu erfüllen: Rahel stirbt bei der Geburt Benjamins, eben des Sohnes, um den es jetzt geht. Für Alter gehört das zur Wiedergutmachung: Sie setzen die Freiheit ein, die sie Josef genommen haben.
+- *War das geltendes Recht?* Sarna lässt es offen. Die altorientalischen Gesetze behandeln Diebstahl verschieden streng: Hammurabi und die mittelassyrischen Gesetze kennen für manche Fälle Tod oder Verstümmelung, die Gesetze von Eschnunna und Lipit-Ischtar sind milder. Ein ägyptisches Gesetz dazu ist nicht bekannt, und für heilige Gegenstände galt wohl eine härtere Strafe. Nach dem Recht der Tora wäre der Tod hier ausgeschlossen.
 
 **10 Der Verwalter mildert das Urteil: Nur der Schuldige soll Sklave werden.**
 Seine ersten Worte sind schwer zu verstehen.
-- *Worin gibt er ihnen recht?* Alter und Daʿat Mikra: Er stimmt dem Grundsatz zu, dass Strafe sein muss, will aber weniger streng sein. Luzzatto folgt einer älteren Erklärung: Die meisten von ihnen haben sich beim Geld als ehrlich erwiesen, darum fällt der Verdacht nicht auf alle. Sarna führt beide Möglichkeiten an.
+- *Worin gibt er ihnen recht?* Alter und Daʿat Mikra: Er stimmt dem Grundsatz zu, dass Strafe sein muss, will aber weniger streng sein. Luzzatto folgt einer Erklärung, die Gersonides von seinem Vater überliefert: Die meisten von ihnen haben sich beim Geld als ehrlich erwiesen, darum fällt der Verdacht nicht auf alle. Sarna führt beide Möglichkeiten an.
 
 **11–12 Die Säcke werden vom Ältesten bis zum Jüngsten durchsucht, der Becher findet sich bei Benjamin.**
-Die Eile der Brüder soll ihre Unschuld beweisen (Daʿat Mikra, Sarna). Zunächst scheint die Suche ihnen recht zu geben (Sarna). Die Reihenfolge verdeckt, dass der Verwalter das Ergebnis kennt (Daʿat Mikra nach Raschi). Daʿat Mikra vergleicht die Szene mit Labans Suche in Kapitel 31. Dort blieb Rahels Diebstahl verborgen, hier wird bei ihrem Sohn etwas gefunden, das er nicht gestohlen hat.
+Die Eile der Brüder soll ihre Unschuld beweisen (Daʿat Mikra, Sarna). Zunächst scheint die Suche ihnen recht zu geben (Sarna). Die Reihenfolge verdeckt, dass der Verwalter das Ergebnis kennt (Daʿat Mikra nach Raschi). Daʿat Mikra vergleicht die Szene mit Labans Suche in Kapitel 31. Dort blieb Rahels Diebstahl verborgen, hier wird bei ihrem Sohn etwas gefunden, das er nicht gestohlen hat. Selbst die Wörter kehren wieder: suchen, finden, groß und klein. Auch die Hausgötter dienten wie der Becher der Wahrsagung.
 
 **13 Sie zerreißen ihre Kleider und kehren alle in die Stadt zurück.**
-Dasselbe tat ihr Vater, als sie ihm Josefs Gewand brachten (37,34; Sarna, Daʿat Mikra). Das Zerreißen ist ein Zeichen der Trauer. Daʿat Mikra nennt zwei Gründe: Benjamin könnte doch zum Tod verurteilt werden, und auch lebenslange Sklaverei kommt dem Verlust des Lebens nahe.
+Dasselbe tat ihr Vater, als sie ihm Josefs Gewand brachten (37,34; Sarna, Daʿat Mikra). Das Zerreißen ist ein Zeichen der Trauer. Daʿat Mikra nennt zwei Gründe: Benjamin könnte doch zum Tod verurteilt werden, und auch lebenslange Sklaverei kommt dem Verlust des Lebens nahe. Deshalb steht in der Tora auf Menschenraub dieselbe Strafe wie auf Mord (Ex 21,12.16).
+- *Ein Kreis schließt sich:* Zuerst zerriss Ruben seine Kleider an der leeren Grube (37,29), dann Jakob, nun alle Brüder. Daʿat Mikra führt einen Midrasch an: Sie hatten den Vater ohne Grund zum Zerreißen gebracht, nun tun sie es selbst ohne Grund.
 
 **14 Juda und seine Brüder werfen sich vor Josef nieder.**
 Das Verb steht in der Einzahl und stellt Juda in den Vordergrund (Alter). Er geht voran, weil er für Benjamin gebürgt hat (Luzzatto, Daʿat Mikra, Sarna). Josef ist noch zu Hause und hat auf sie gewartet (Daʿat Mikra). Zum dritten Mal liegen die Brüder vor ihm am Boden, und seine Träume werden immer deutlicher wahr (Daʿat Mikra). Sarna sieht im Hinfallen vor allem Verzweiflung.
+- *Zwei Gerichtsszenen:* Daʿat Mikra stellt diese Verhandlung neben die von Dotan (Kapitel 37). Dort entschieden die Brüder über Josef, hier entscheidet er über sie. Beide Male führt Juda das Wort. Beide Male geht es um Diebstahl, dort um den eines Menschen (vgl. 40,15), hier um den eines Bechers. Und beide Male wird jemand getäuscht: dort der Vater, hier die Brüder.
 
 **15 Josef hält ihnen vor, ein Mann wie er könne wahrsagen.**
 Er redet alle an, als wären alle beteiligt. Umso milder wirkt später sein Urteil (Sarna). Den Gegenstand nennt er nicht, vermutlich um die Brüder vor den Anwesenden zu schonen (Daʿat Mikra).
-- *Was meint er damit?* Sarna: Er rühmt sich, einen Dieb durch Wahrsagung finden zu können. Luzzatto: Ein Herrscher muss aus Vorzeichen erkennen, was dem Land bevorsteht. Mit dem Becher hätten sie also dem ganzen Land geschadet. Alter hört beides, die Bedeutung des Bechers und Josefs überlegenes Wissen.
+- *Was meint er damit?* Sarna: Er rühmt sich, einen Dieb durch Wahrsagung finden zu können. Luzzatto: Ein Herrscher muss aus Vorzeichen erkennen, was dem Land bevorsteht. Mit dem Becher hätten sie also dem ganzen Land geschadet. Alter hört beides, die Bedeutung des Bechers und Josefs überlegenes Wissen. Daʿat Mikra erwägt einen Bezug zum alten Spionagevorwurf: Wahrsagung diente Königen auch im Krieg, wie Bileam und Ez 21,26 zeigen.
 
 **16 Juda verteidigt sich nicht: „Gott hat die Schuld deiner Knechte gefunden.“**
 Er bestreitet den Fund nicht und bietet alle als Sklaven an.
-- *Welche Schuld?* Alter hört unter dem Zugeständnis das Bewusstsein der wirklichen Schuld an Josef (vgl. 42,21). Daʿat Mikra deutet ähnlich: Schuldig seien sie vor Gott, nicht in dieser Sache vor dem Menschen. Sarna hält das für möglich, ebenso den alten Glauben, jedes Unglück sei Strafe für eine Sünde.
-- *Ist das Geständnis Taktik?* Luzzatto meint, ja: Leugnen hätte Josef nur erzürnt. Juda will, dass alle bei Benjamin bleiben, statt ihn allein der Willkür des Herrn zu überlassen. Vielleicht könnten sie später gemeinsam fliehen. Auch die Reue über Josef nennt er als möglichen Grund. Sarna erwägt ebenfalls ein bewusst falsches Geständnis zu Benjamins Schutz.
+- *Welche Schuld?* Alter hört unter dem Zugeständnis das Bewusstsein der wirklichen Schuld an Josef (vgl. 42,21). Daʿat Mikra deutet ähnlich: Schuldig seien sie vor Gott, nicht in dieser Sache vor dem Menschen. Sarna hält das für möglich, ebenso den alten Glauben, jedes Unglück sei Strafe für eine Sünde. Ein Midrasch, den Daʿat Mikra dem einfachen Sinn sehr nahe sieht, vergleicht Gott mit einem Gläubiger: Er hat eine Gelegenheit gefunden, einen alten Schuldschein einzulösen.
+- *Ist das Geständnis Taktik?* Luzzatto meint, ja: Leugnen hätte Josef nur erzürnt. Juda will, dass alle bei Benjamin bleiben, statt ihn allein der Willkür des Herrn zu überlassen. Vielleicht könnten sie später gemeinsam fliehen. Auch die Reue über Josef nennt er als möglichen Grund. Sarna erwägt ebenfalls ein bewusst falsches Geständnis zu Benjamins Schutz. Nach Rosenmüller, den Luzzatto anführt, hielt Juda Benjamin wirklich für den Dieb.
+- *Maß für Maß:* Die Josef in die Sklaverei brachten, bieten sich ihm selbst als Sklaven an, ohne ihn zu erkennen (Alter, Daʿat Mikra). Der Becher lag im Sack, doch Juda spricht von der „Hand“. Alter sieht darin das Motiv der Hände wieder, das für Tat und Verantwortung steht.
 
 **17 Josef will nur Benjamin behalten, die anderen sollen in Frieden heimkehren.**
-Das ist die eigentliche Probe. Sie könnten gehen und den Bruder zurücklassen, wie sie es mit Josef taten (Alter). Doch auch die Treue zu Benjamin hätte einen Preis, denn zu Hause wartet man auf das Getreide (Sarna). Benjamin heißt hier „der Mann“. Daʿat Mikra erklärt: Als Erwachsener ist er für seine Tat verantwortlich.
+Das ist die eigentliche Probe. Sie könnten gehen und den Bruder zurücklassen, wie sie es mit Josef taten (Alter). Doch auch die Treue zu Benjamin hätte einen Preis, denn zu Hause wartet man auf das Getreide (Sarna). Benjamin heißt hier „der Mann“. Daʿat Mikra erklärt: Als Erwachsener ist er für seine Tat verantwortlich. Mit „Das sei fern von mir“ greift Josef zu dem Wort, mit dem Abraham Gerechtigkeit für Sodom forderte (18,25): Unschuldige sollen nicht mit dem Schuldigen büßen (nach Daʿat Mikra).
 
 **18 Juda tritt vor und bittet um Gehör.**
-Es beginnt die längste Rede der Genesis. Ihr Ziel ist Judas Angebot am Schluss. Rückblick und Sorge um den Vater bereiten es vor (Sarna). Vom Becher schweigt sie ganz (Daʿat Mikra, Sarna). „Vater“ kommt vierzehnmal vor, denn auf ihn soll Josef Rücksicht nehmen (Daʿat Mikra).
-- *„Du bist wie Pharao“:* Luzzatto (nach seinem Schüler A. Ch. Mainster) versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich.
+Es beginnt die längste Rede der Genesis. Ihr Ziel ist Judas Angebot am Schluss. Rückblick und Sorge um den Vater bereiten es vor (Sarna). Vom Becher schweigt sie ganz (Daʿat Mikra, Sarna). „Vater“ kommt vierzehnmal vor, denn auf ihn soll Josef Rücksicht nehmen (Daʿat Mikra). Auch andere Leitwörter hat Daʿat Mikra gezählt: je siebenmal „mein Herr“, „der Knabe“ und Bezeichnungen für den Bruder, dreizehnmal „Knecht“.
+- *Bitte oder Angriff?* Daʿat Mikra stellt zwei Ansichten gegenüber. Raschi hört nach dem Midrasch Härte: Von Anfang an habe Josef Vorwände gesucht. Ramban hört nur das Werben um Mitleid. „Er trat vor“ steht auch bei Abraham, als er für Sodom eintritt (18,23).
+- *Warum „in die Ohren meines Herrn“?* Daʿat Mikra führt Reggio an: Wegen der Sitzordnung, des Geldes und des Bechers ahnt Juda, dass der Ägypter Hebräisch versteht. Er will ihn ohne Dolmetscher erreichen, der die Worte entstellen könnte.
+- *„Du bist wie Pharao“:* Luzzatto (nach seinem Schüler A. Ch. Mainster) versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich und erinnert daran, dass Juda selbst einst ein Todesurteil aufhob, als er seinen Irrtum erkannte (38,26).
 
 **19 Juda erinnert daran, dass Josef nach Vater und Bruder gefragt hat.**
 - *Hat Josef wirklich gefragt?* Luzzatto (nach seinem Schüler A. Ch. Mainster): Nein, er warf ihnen Spionage vor und brachte sie so zum Reden. Juda stellt es klug anders dar, um harte Worte nicht zu wiederholen. Sarna und Daʿat Mikra meinen dagegen, die Frage sei gestellt und in Kapitel 42 nur ausgelassen worden. Luzzatto erwähnt diese Ansicht ebenfalls, aber als die seines Sohnes.
 
 **20 Er beschreibt den alten Vater und den Jüngsten, den dieser liebt.**
-Die Worte „alt“, „klein“ und „Kind des Alters“ sollen Mitgefühl wecken (Daʿat Mikra). Dass der Vater einen Sohn vorzieht, spricht Juda offen aus. Der alte Groll darüber ist der Sorge um ihn gewichen (Alter).
-- *Warum „sein Bruder ist tot“?* Nach Alter glaubt er es nach so langer Zeit, oder er vereinfacht. Sarna: Er greift Jakobs Worte auf (42,38), denn die Wahrheit kann er nicht sagen. Daʿat Mikra folgt Raschi: Er fürchtet, sonst auch diesen Bruder herbeischaffen zu müssen.
+Die Worte „alt“, „klein“ und „Kind des Alters“ sollen Mitgefühl wecken (Daʿat Mikra). Dass der Vater einen Sohn vorzieht, spricht Juda offen aus. Der alte Groll darüber ist der Sorge um ihn gewichen (Alter). „Kind“ und „Sohn des Alters“ waren einst Bezeichnungen für Josef (37,3.30). Nun gebraucht Juda sie liebevoll für Benjamin (Daʿat Mikra).
+- *Warum „sein Bruder ist tot“?* Nach Alter glaubt er es nach so langer Zeit, oder er vereinfacht. Sarna: Er greift Jakobs Worte auf (42,38), denn die Wahrheit kann er nicht sagen. Daʿat Mikra folgt Raschi: Er fürchtet, sonst auch diesen Bruder herbeischaffen zu müssen. Aus dem Meschech Chochma bringt es einen weiteren Gedanken: Josef hing so sehr am Vater, dass er sich gemeldet hätte, wenn er noch lebte.
 
 **21 „Ich will mein Auge auf ihn richten“, habe Josef gesagt.**
 Der Ausdruck bedeutet, jemandem besondere Aufmerksamkeit zu schenken, im Guten oder im Bösen (Daʿat Mikra, Sarna). In Kapitel 42 steht er nicht.
@@ -76,16 +84,16 @@ Ohne Benjamin, so die Bedingung, dürften sie nicht wiederkommen. Alter hört im
 Jakobs Auftrag gibt er wörtlich wieder (43,2), die Antwort der Söhne freier (Alter). Den alten Spionagevorwurf und Simeons Haft erwähnt er bewusst nicht (Daʿat Mikra).
 
 **27 „Zwei Söhne hat mir meine Frau geboren“, zitiert er Jakob.**
-Jakob spricht, als wäre Rahel seine einzige Frau. Juda, Leas Sohn, kann das inzwischen aussprechen und hält trotzdem zum Vater (Alter). Der Satz ist vorher nirgends überliefert. Daʿat Mikra vermutet, Juda spreche hier aus, was der Vater empfindet. Vielleicht deute er auch an, dass der Hass auf Josef nicht Rahel galt.
+Jakob spricht, als wäre Rahel seine einzige Frau. Juda, Leas Sohn, kann das inzwischen aussprechen und hält trotzdem zum Vater (Alter). Der Satz ist vorher nirgends überliefert. Daʿat Mikra vermutet, Juda spreche hier aus, was der Vater empfindet. Vielleicht deute er auch an, dass der Hass auf Josef nicht Rahel galt. Auch der Erzähler nennt allein Rahel „Jakobs Frau“ (46,19). In 49,31 sagt Jakob bei Sara und Rebekka „seine Frau“, bei Lea lässt er das Wort weg (Daʿat Mikra).
 
 **28 Vom ersten Sohn heißt es: zerrissen, und seither nicht gesehen.**
 Zuerst wiederholt Juda wörtlich, was Jakob beim Anblick von Josefs Gewand ausrief (37,33; Alter). Der zweite Halbsatz lässt einen Zweifel erkennen: Ganz hat Jakob sich mit Josefs Tod nicht abgefunden (Alter, Daʿat Mikra, Sarna).
 
 **29 Verliert er auch den zweiten, so stirbt er im Unglück.**
-Juda gibt Jakobs Worte aus 42,38 wieder. Daʿat Mikra verweist auf Raschi, der den Schmerz erklärt: In Benjamin fand Jakob Trost für Rahel und Josef. Mit ihm verlöre er alle drei auf einmal.
+Juda gibt Jakobs Worte aus 42,38 wieder. Daʿat Mikra verweist auf Raschi, der den Schmerz erklärt: In Benjamin fand Jakob Trost für Rahel und Josef. Mit ihm verlöre er alle drei auf einmal. „Graues Haar im Unglück“ ist das Gegenbild zu Abraham, der in gutem Alter sterben durfte (15,15; Daʿat Mikra).
 
 **30–31 Sieht der Vater, dass der Knabe fehlt, so stirbt er.**
-Beider Leben ist miteinander verbunden. Daʿat Mikra vergleicht die Liebe zwischen Jonatan und David (1 Sam 18,1). „Mit uns“ fehlt in Vers 31 im hebräischen Text, alte Übersetzungen haben es (Alter, Sarna).
+Beider Leben ist miteinander verbunden. Daʿat Mikra vergleicht die Liebe zwischen Jonatan und David (1 Sam 18,1). „Mit uns“ fehlt in Vers 31 im hebräischen Text, die Septuaginta, die samaritanische Überlieferung und die Peschitta haben es (Sarna, ähnlich Alter).
 - *Wer trägt die Schuld am Tod des Vaters?* Juda sagt „deine Knechte“, also die Brüder. So versteht es auch Daʿat Mikra. Sarna hört dahinter den Vorwurf an Josef, er sei verantwortlich.
 
 **32 Juda erklärt, dass er für Benjamin gebürgt hat.**
@@ -97,3 +105,5 @@ Auf diese Bitte zielt die ganze Rede. Das Angebot, alle zu behalten, hatte Josef
 **34 „Wie könnte ich zu meinem Vater hinaufziehen ohne den Knaben?“**
 Es geht nicht um den Weg, sondern darum, ob er dem Leid des Vaters standhalten könnte (Daʿat Mikra). Luzzatto verbindet den Schluss mit Vers 33: Lass mich hierbleiben, damit ich dieses Unglück nicht sehen muss.
 - *Was hat sich verändert?* Einst nahm Juda den Schmerz des Vaters um Josef in Kauf, jetzt erträgt er den Gedanken daran nicht. Alter erkennt darin einen inneren Wandel, den Josefs Prüfung mit herbeigeführt hat. Für Daʿat Mikra zeigt sich hier auch, was einen König ausmacht: Verantwortung für die eigenen Verfehlungen.
+- *Ein Nachklang bei Ester:* „Wie könnte ich das Unheil sehen, das mein Volk trifft?“ (Est 8,6). Daʿat Mikra hält es für möglich, dass Ester, eine Nachfahrin Benjamins, mit Judas Worten für ihr Volk bittet.
+- *Das letzte Wort:* Judas Rede endet auf „mein Vater“. Darüber verliert Josef die Fassung (Daʿat Mikra). Das Werk vergleicht Spr 15,1: Eine sanfte Antwort wendet den Zorn ab.

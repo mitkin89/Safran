@@ -15038,7 +15038,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "5bb3aff3bdb3201d9f47c4c894ca9d679aa905b1"
+   "hash": "f7c31945bfb3bebf7a9844fed7a0bb796b8b2bfd"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
@@ -15051,7 +15051,20 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "2c2c9271caa9d5e76233be78e654ac0d911a9bfe"
+   "hash": "4c56c6a3ba68731bfcbabd6ef1026f30c081b7ae"
+  },
+  {
+   "rel": "own/Vers für Vers (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
+   "title": "Vers für Vers (KI-Entwurf) on Exodus",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "5d172d14af67479e50b2443851472924c18d0f81"
   }
  ]
 }
