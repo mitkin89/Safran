@@ -70,7 +70,7 @@ function create(host){
   const view=getView(),chapter=view.sections[view.idx]?.path?.[0];if(!Number.isInteger(chapter))return;
   if(!preferredViews.has(view)){preferredViews.add(view);const work=readings().find(e=>workingVersion(e.versionTitle));if(work&&!view.selected.has(work.rel)){view.selected.add(work.rel);host.remember();await host.reload(view);return;}}
   const preferred=reading();if(preferred&&hasK()&&!workingVersion(preferred.versionTitle)){view.selected.delete(prefix(view.group.title)+'K');view.selected.add(preferred.rel);host.remember();await host.reload(view);return;}
-  $('#ilBtn').hidden=false;$('#ilBtn').classList.toggle('on',(hasReading()||hasK())&&(picks.length>0||german?.enabled(view.group.title)));$('#bavliIlBtn').hidden=true;
+  $('#ilBtn').hidden=false;$('#ilBtn').classList.toggle('on',(hasReading()||hasK())&&(picks.length>0||german?.enabled(view.group.title)));
   const data=await adapter.load(view.group.title),vocalized=new Map(),germanData=await german?.load(view.group.title);
   for(const doc of view.loaded.filter(d=>isReadingEntry(d.entry))){const v=await adapter.loadVocalized(view.group.title,doc.entry.versionTitle);if(v)vocalized.set(doc.entry.rel,v);}
   if(token!==generation||getView()!==view||view.sections[view.idx]?.path?.[0]!==chapter)return;

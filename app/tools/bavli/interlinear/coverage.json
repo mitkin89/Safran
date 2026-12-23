@@ -82,13 +82,12 @@
   "4a": {
     "goldschmidt": {
       "germanWords": 694,
-      "groups": 674,
+      "groups": 463,
       "statuses": {
-        "uncertain": 523,
-        "machine": 171
+        "reviewed": 694
       },
-      "mappedHebrewWords": 124,
-      "unmappedHebrewWords": 321
+      "mappedHebrewWords": 428,
+      "unmappedHebrewWords": 17
     },
     "pinner": {
       "germanWords": 784,
@@ -104,13 +103,12 @@
   "4b": {
     "goldschmidt": {
       "germanWords": 913,
-      "groups": 866,
+      "groups": 544,
       "statuses": {
-        "uncertain": 678,
-        "machine": 235
+        "reviewed": 913
       },
-      "mappedHebrewWords": 163,
-      "unmappedHebrewWords": 381
+      "mappedHebrewWords": 509,
+      "unmappedHebrewWords": 35
     },
     "pinner": {
       "germanWords": 1027,
@@ -126,14 +124,12 @@
   "5a": {
     "goldschmidt": {
       "germanWords": 1229,
-      "groups": 745,
+      "groups": 724,
       "statuses": {
-        "machine": 680,
-        "uncertain": 371,
-        "reviewed": 178
+        "reviewed": 1229
       },
-      "mappedHebrewWords": 431,
-      "unmappedHebrewWords": 300
+      "mappedHebrewWords": 700,
+      "unmappedHebrewWords": 31
     },
     "pinner": {
       "germanWords": 1492,
@@ -150,14 +146,12 @@
   "5b": {
     "goldschmidt": {
       "germanWords": 978,
-      "groups": 602,
+      "groups": 597,
       "statuses": {
-        "machine": 504,
-        "uncertain": 292,
-        "reviewed": 182
+        "reviewed": 978
       },
-      "mappedHebrewWords": 366,
-      "unmappedHebrewWords": 226
+      "mappedHebrewWords": 564,
+      "unmappedHebrewWords": 28
     },
     "pinner": {
       "germanWords": 1101,
@@ -174,13 +168,12 @@
   "6a": {
     "goldschmidt": {
       "germanWords": 953,
-      "groups": 593,
+      "groups": 570,
       "statuses": {
-        "machine": 568,
-        "uncertain": 385
+        "reviewed": 953
       },
-      "mappedHebrewWords": 288,
-      "unmappedHebrewWords": 238
+      "mappedHebrewWords": 510,
+      "unmappedHebrewWords": 16
     },
     "pinner": {
       "germanWords": 1108,
@@ -196,13 +189,12 @@
   "6b": {
     "goldschmidt": {
       "germanWords": 1132,
-      "groups": 716,
+      "groups": 698,
       "statuses": {
-        "uncertain": 454,
-        "machine": 678
+        "reviewed": 1132
       },
-      "mappedHebrewWords": 351,
-      "unmappedHebrewWords": 345
+      "mappedHebrewWords": 667,
+      "unmappedHebrewWords": 29
     },
     "pinner": {
       "germanWords": 1279,
@@ -218,14 +210,12 @@
   "7a": {
     "goldschmidt": {
       "germanWords": 1466,
-      "groups": 897,
+      "groups": 884,
       "statuses": {
-        "machine": 890,
-        "uncertain": 530,
-        "reviewed": 46
+        "reviewed": 1466
       },
-      "mappedHebrewWords": 454,
-      "unmappedHebrewWords": 403
+      "mappedHebrewWords": 825,
+      "unmappedHebrewWords": 32
     },
     "pinner": {
       "germanWords": 1698,
@@ -242,14 +232,12 @@
   "7b": {
     "goldschmidt": {
       "germanWords": 1142,
-      "groups": 681,
+      "groups": 710,
       "statuses": {
-        "machine": 671,
-        "uncertain": 463,
-        "reviewed": 8
+        "reviewed": 1142
       },
-      "mappedHebrewWords": 338,
-      "unmappedHebrewWords": 356
+      "mappedHebrewWords": 674,
+      "unmappedHebrewWords": 20
     },
     "pinner": {
       "germanWords": 1370,
@@ -266,14 +254,12 @@
   "8a": {
     "goldschmidt": {
       "germanWords": 1088,
-      "groups": 748,
+      "groups": 682,
       "statuses": {
-        "reviewed": 791,
-        "uncertain": 80,
-        "machine": 217
+        "reviewed": 1088
       },
-      "mappedHebrewWords": 597,
-      "unmappedHebrewWords": 88
+      "mappedHebrewWords": 667,
+      "unmappedHebrewWords": 18
     },
     "pinner": {
       "germanWords": 1243,
@@ -290,14 +276,12 @@
   "8b": {
     "goldschmidt": {
       "germanWords": 817,
-      "groups": 796,
+      "groups": 530,
       "statuses": {
-        "reviewed": 58,
-        "machine": 531,
-        "uncertain": 228
+        "reviewed": 817
       },
-      "mappedHebrewWords": 296,
-      "unmappedHebrewWords": 242
+      "mappedHebrewWords": 507,
+      "unmappedHebrewWords": 31
     },
     "pinner": {
       "germanWords": 917,
@@ -314,14 +298,12 @@
   "9a": {
     "goldschmidt": {
       "germanWords": 919,
-      "groups": 884,
+      "groups": 575,
       "statuses": {
-        "reviewed": 85,
-        "machine": 581,
-        "uncertain": 253
+        "reviewed": 919
       },
-      "mappedHebrewWords": 358,
-      "unmappedHebrewWords": 184
+      "mappedHebrewWords": 515,
+      "unmappedHebrewWords": 27
     },
     "pinner": {
       "germanWords": 1010,
@@ -338,14 +320,12 @@
   "9b": {
     "goldschmidt": {
       "germanWords": 1042,
-      "groups": 1007,
+      "groups": 676,
       "statuses": {
-        "uncertain": 250,
-        "reviewed": 78,
-        "machine": 714
+        "reviewed": 1042
       },
-      "mappedHebrewWords": 414,
-      "unmappedHebrewWords": 234
+      "mappedHebrewWords": 621,
+      "unmappedHebrewWords": 27
     },
     "pinner": {
       "germanWords": 1168,
@@ -362,14 +342,12 @@
   "10a": {
     "goldschmidt": {
       "germanWords": 1374,
-      "groups": 1297,
+      "groups": 875,
       "statuses": {
-        "machine": 757,
-        "uncertain": 417,
-        "reviewed": 200
+        "reviewed": 1374
       },
-      "mappedHebrewWords": 502,
-      "unmappedHebrewWords": 354
+      "mappedHebrewWords": 819,
+      "unmappedHebrewWords": 37
     },
     "pinner": {
       "germanWords": 1545,
@@ -386,14 +364,12 @@
   "10b": {
     "goldschmidt": {
       "germanWords": 1411,
-      "groups": 1393,
+      "groups": 909,
       "statuses": {
-        "reviewed": 49,
-        "machine": 916,
-        "uncertain": 446
+        "reviewed": 1411
       },
-      "mappedHebrewWords": 514,
-      "unmappedHebrewWords": 320
+      "mappedHebrewWords": 810,
+      "unmappedHebrewWords": 24
     },
     "pinner": {
       "germanWords": 1581,
