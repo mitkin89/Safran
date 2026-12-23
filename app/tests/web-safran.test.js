@@ -39,8 +39,8 @@ test('geschützte Übersetzungen und Judaica-Artikel mit ungeklärter Schutzfris
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation
   for (const s of TAB.dict['0a08d56b8c91'].a) assert.doesNotMatch(data(s).toString(), /data-ej=\\"u\\"/); for (const f in TAB.f) assert.doesNotMatch(f, /^(tools|tests)\/|manifest\.private|interlin\.private/i);
 });
-test('Dateien: keine über 25 MB, zusammen mit der Tora-Fassung unter 20.000', () => {
-  let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 7900, String(n)); // Tora-Fassung: rund 11.850;
+test('Dateien: keine über 25 MB, unter 20.000 (Grenze von Cloudflare)', () => {
+  let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 19500, String(n));;
 });
 test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur vorhandene Knöpfe', () => {
   const S = f => fs.readFileSync(path.join(ROOT, 'scripts/web-safran', f), 'utf8'), js = S('handy.js'), css = S('handy.css').replace(/\/\*[\s\S]*?\*\//g, ''), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');

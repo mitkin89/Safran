@@ -10,6 +10,15 @@
 // Nur gemeinfreie Übersetzungen (feste Liste), dazu JPS 1985 (© Jewish Publication Society, laut Sefaria CC BY-NC: nur nichtkommerziell, mit Nennung). Judaica-Artikel mit ungeklärter Schutzfrist erscheinen hier nicht im Volltext.
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
+// Cloudflare (WORKERS_CI) liefert nur noch ganz Safran (/safran/); die Tora-Fassung gibt es dort nicht mehr, /lesen/ leitet um. GitHub Pages baut weiter unten nur die Tora-Fassung.
+if (process.env.WORKERS_CI) {
+  const SITE = path.join(__dirname, '..', 'site'), L = path.join(SITE, 'lesen');
+  fs.rmSync(L, { recursive: true, force: true }); fs.mkdirSync(L);
+  // Wer die Tora-Fassung schon geöffnet hatte: ihr Zwischenspeicher räumt sich weg und die Seite wechselt zu Safran
+  fs.writeFileSync(path.join(L, 'sw.js'), "self.addEventListener('install', () => self.skipWaiting());\nself.addEventListener('activate', e => e.waitUntil((async () => { for (const k of ['safran-seite', 'safran-daten']) await caches.delete(k); await self.registration.unregister(); for (const c of await self.clients.matchAll({ type: 'window' })) if (new URL(c.url).pathname.startsWith('/lesen')) c.navigate('/safran/'); })()));\n");
+  fs.writeFileSync(path.join(SITE, '_redirects'), '/lesen /safran/ 302\n/lesen/ /safran/ 302\n/lesen/index.html /safran/ 302\n');
+  require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-web-safran.cjs')], { stdio: 'inherit' }); process.exit(0);
+}
 const APP = path.join(__dirname, '..', 'app'), OUT = path.resolve(process.argv.slice(2).find(x => !x.startsWith('--')) || path.join(__dirname, '..', 'site', 'lesen', 'd'));
 const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'], SRC = path.join(__dirname, 'web-quellen');
 // Kennung -> [Anfang des Dateinamens, Anzeigename]
@@ -309,6 +318,5 @@ dicts.ge.heads.forEach((h, i) => { const x = h[0]; if (!/[\u05d0-\u05ea]/.test(x
   if (jpsOff) console.log(`JPS 1985: ${jpsOff} zugeordnete Wörter nicht im Text gefunden`);
   if (gaps.length) console.log('Abweichende Verszahl:', gaps.join('; '));
   console.log(`${files} Dateien, ${(bytes / 1e6).toFixed(1)} MB; ${lemmas.size} Wörter (${noCard} ohne Karte), Gesenius ${withGes}, Lexikon ${withReg}, ${texts.size} Midraschstellen, ${places.length} Orte, ${articles.size} Artikel, davon ${[...articles.values()].filter(a => a.u).length} ungeklärt, ${images.size} Bilder`);
-  // Cloudflare (WORKERS_CI) liefert dazu ganz Safran aus; für GitHub Pages wäre es mit der Tora-Fassung zu groß
-  if (process.env.WORKERS_CI || process.argv.includes('--safran')) require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-web-safran.cjs')], { stdio: 'inherit' });
+  if (process.argv.includes('--safran')) require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-web-safran.cjs')], { stdio: 'inherit' }); // beide zusammen, zum Ausprobieren
 })().catch(e => { console.error(e); process.exit(1); });
