@@ -172,7 +172,7 @@ window.MidrashRabbah = (() => {
       ? lazy('bavli-context/' + slug + '.js', () => window.BAVLI_CONTEXT?.[title]).catch(() => null)
       : null;
     const gemara = corpus === 'bavli'
-      ? Promise.all([lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]), lazy('talmud-index/harmonize.js', () => window.TALMUD_HARMONIZE).catch(() => null)]).then(([g]) => g).catch(() => null)
+      ? Promise.all([lazy('gemara/' + slug + '.js', () => window.GEMARA_CARDS?.[title]), lazy('talmud-index/harmonize.js', () => window.TALMUD_HARMONIZE).catch(() => null), lazy('bavli-glossen.js', () => window.bavliGloss).catch(() => null)]).then(([g]) => g).catch(() => null)
       : null;
     const jerusalemContext = jerusalemGrammar.has(title)
       ? lazy('yerushalmi-context/' + slug + '.js', () => window.YERUSHALMI_CONTEXT?.[title]).catch(() => null)
@@ -357,7 +357,8 @@ window.MidrashRabbah = (() => {
     if (!options.length) return {...form, badge};
 
     const existing = form.analyses.filter(a => a.academy);
-    const proposals = options.map(([lemma,morph,source,gloss,role,note,subject]) => {
+    const proposals = options.map(([lemma,morph,source,gloss0,role,note,subject]) => {
+      const gloss = window.bavliGloss ? window.bavliGloss(hit[0], lemma, morph, gloss0, note) : gloss0; // berichtigte Bedeutungen: tools/bavli-glossen
       const language = {H:'Hebräisch',A:'Babylonisches Aramäisch'}[morph[0]];
       const decoded = morph && window.BavliMorph && window.Morph
         ? window.BavliMorph.describe({lemma,morph}, window.Morph).map(s => s.label).join(' + ') : '';
