@@ -47,6 +47,8 @@ Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { con
 addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });
 // ---------- Handy: Klasse „handy“ (und „quer“) am Wurzelelement; alles Weitere in handy.css und handy.js ----------
 { const q = matchMedia('(max-width: 760px), (max-height: 500px) and (pointer: coarse)'), l = matchMedia('(max-height: 500px) and (orientation: landscape)'), set = () => { document.documentElement.classList.toggle('handy', q.matches && top0 === window); document.documentElement.classList.toggle('quer', q.matches && l.matches); }; q.addEventListener('change', set); l.addEventListener('change', set); set(); }
+// Kommentare beginnen in der Sprache der Oberfläche, bis jemand selbst wählt
+try { if (localStorage.getItem('cmtLang') == null) localStorage.setItem('cmtLang', L('de', 'en', 'he')); } catch { /* ohne Speicher */ }
 try { if (localStorage.getItem('welcomeNever') == null) { localStorage.setItem('welcomeNever', '1'); localStorage.setItem('updCheck', '0'); } } catch { /* ohne Speicher */ }
 // ---------- preload.js ausführen ----------
 window.process = { platform: /Mac|iPhone|iPad/.test(navigator.platform) ? 'darwin' : 'linux', env: {} };
