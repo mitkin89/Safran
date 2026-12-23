@@ -8,7 +8,7 @@ for (const title of Object.keys(V.tractates)) test(title, () => {
   const raw = window.GOLDSCHMIDT_IL[name], data = V.expand(raw, title); let words = 0, linked = 0;
   const names = Object.keys(data.pages), words1 = names.map(n => new Set(data.pages[n].he.flat().map(([a]) => a)));
   for (const [k, page] of names.entries()) {
-    const p = data.pages[page], anchors = { has: a => [k - 1, k, k + 1].some(i => words1[i]?.has(a)) };
+    const p = data.pages[page], anchors = { has: a => [k - 2, k - 1, k, k + 1, k + 2].some(i => words1[i]?.has(a)) };
     for (const g of p.goldschmidt) {
       assert(g.he.every(a => anchors.has(a)), page + ' ' + g.he); assert(g.de.trim());
       assert.strictEqual(g.status === 'reviewed', raw.read.includes(page));
@@ -36,4 +36,10 @@ test('Anzeige im Lesefenster: jede deutsche Wortgruppe genau einmal', () => {
   }
   // 5b: Goldschmidt zieht Segment 18 in Segment 17; das Deutsche steht trotzdem unter seinen Wörtern
   assert.match(V.rowsOf(data.pages['5b'], ['goldschmidt'])[17].map(g => g.de).join(' '), /Meister/);
+});
+test('Satz über die Seitengrenze steht auf der Seite seines hebräischen Wortes', () => {
+  const pages = V.expand(window.GOLDSCHMIDT_IL.Berakhot, 'Berakhot').pages, near = [null, pages['9a'], pages['10a'], pages['10b']];
+  const here = V.rowsOf(pages['9a'], ['goldschmidt'], '9a', [null, pages['8b'], pages['9b'], pages['10a']])[28].map(g => g.de).join(' ');
+  assert.match(here, /damit nicht/);
+  assert.doesNotMatch(V.rowsOf(pages['9b'], ['goldschmidt'], '9b', near)[0].map(g => g.de).join(' '), /damit nicht/);
 });

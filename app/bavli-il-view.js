@@ -47,7 +47,7 @@
     const here = a => !name || a.startsWith(name + ':');
     const rows = page.he.map(() => []), at = a => { const m = /:(\d+)\/(\d+)$/.exec(a); return [m[1] - 1, m[2] - 1]; };
     versions.filter(v => page[v] && picks.includes(v)).forEach(version => {
-      const groups = [...near.flatMap((other, k) => (other?.[version] || []).map((g, i) => ({ g, i })).filter(({ g }) => g.he.length && g.he.every(here)).map(({ g, i }) => ({ ...g, order: (k ? 1e6 : -1e6) + i }))),
+      const groups = [...near.flatMap((other, k) => (other?.[version] || []).map((g, i) => ({ g, i })).filter(({ g }) => g.he.length && g.he.every(here)).map(({ g, i }) => ({ ...g, order: [-2e6, -1e6, 1e6, 2e6][k] + i }))),
         ...page[version].map((g, order) => ({ ...g, order })).filter(g => g.he.every(here))].sort((x, y) => x.order - y.order); let last = null;
       const place = groups.map(g => g.he.length ? (last = [...g.he].map(at).sort((x, y) => x[0] - y[0] || x[1] - y[1])) : last);
       let next = null; for (let i = groups.length - 1; i >= 0; i--) { if (groups[i].he.length) next = place[i]; else if (!place[i]) place[i] = next; }
@@ -110,7 +110,7 @@
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
         withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null]);
       const pages = expand(raw, t, base).pages, names = Object.keys(pages), at = names.indexOf(page);
-      return pages[page] && { page: pages[page], near: [pages[names[at - 1]], pages[names[at + 1]]] };
+      return pages[page] && { page: pages[page], near: [-2, -1, 1, 2].map(d => pages[names[at + d]]) };
     }
     function render(txt, words, groups, row) {
       const frag = document.createDocumentFragment(), shown = versions.filter(v => groups.some(x => x.version === v));
