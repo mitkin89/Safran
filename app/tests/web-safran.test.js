@@ -71,3 +71,9 @@ test('Weitere Texte: hebräische Fassung neben dem Deutschen, Mischna-Kommentare
   assert.ok(!E.some(e => e.title === 'Kuzari')); assert.ok(TAB.lib['links/by_book/Sefer Kuzari.tsv'] && TAB.lib['links/by_book/Tosafot on Shabbat.tsv']);
   for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/weitere/index.json'), 'utf8'))) assert.match(x.license, /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title);
 });
+
+test('Startadresse öffnet Safran, die Vorstellungsseite liegt unter /ueber/ und findet ihre Bilder', () => {
+  const site = path.join(ROOT, 'site'), red = path.join(site, '_redirects'); if (!fs.existsSync(red)) return; // nur beim Bau für Cloudflare
+  assert.match(fs.readFileSync(red, 'utf8'), /^\/ \/safran\/ 302$/m);
+  for (const d of ['ueber', 'ueber/en']) { const h = fs.readFileSync(path.join(site, d, 'index.html'), 'utf8'); for (const [, f] of h.matchAll(/(?:href|src)="(?!https?:|#|mailto:)([^"]+)"/g)) assert.ok(fs.existsSync(path.join(site, d, f)), d + ' ' + f); }
+});

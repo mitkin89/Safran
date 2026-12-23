@@ -42,6 +42,8 @@ nav.main a:hover { color: var(--ink); }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: transparent; }
 .btn.primary { background: var(--accent); color: #fff; }
 @media (prefers-color-scheme: dark) { .btn.primary { color: #1c1915; } }
+/* Das Logo ist schwarz auf durchsichtigem Grund */
+@media (prefers-color-scheme: dark) { .brand img, .hero img.logo { filter: invert(.9) sepia(.35); } }
 .btn:hover { filter: brightness(1.06); }
 .ver { color: var(--muted); font-size: 14px; }
 .shot { margin: 36px auto 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
