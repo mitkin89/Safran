@@ -11,7 +11,7 @@ Der Ton ist milder als zuvor. Daʿat Mikra vergleicht drei Befehle, die alle mit
 **2 Ein Bote soll vorausgehen, und Gott wird die sechs Völker Kanaans vertreiben.**
 Der Vers greift die Zusage aus 23,20–23 auf. Dass Gott „ich werde vertreiben“ sagt, zeigt, dass der Bote nichts aus eigener Kraft tut (Daʿat Mikra).
 - *Geschenk oder Strafe?* In 23,20 war der Bote eine Zusage, hier wird er zum Ersatz. Daʿat Mikra erklärt: Schutz und Hilfe bei der Eroberung bleiben, die Nähe fällt weg. Ein kleines Zeichen dafür findet Sarna im Wortlaut: In 23,23 und 32,34 sagte Gott „mein Bote“, jetzt nur noch „ein Bote“. Allerdings stand auch in 23,20 schon „ein Bote“, das Zeichen ist also schwach. Daʿat Mikra nennt auch Ausleger, die an einen Boten von geringerem Rang denken; ebenso Leibtag. Propp führt Spinoza an: Mit einem bloßen Schutzboten stünde Israel nur noch da, wo die anderen Völker stehen.
-- *Wer ist der Bote?* Mose selbst weiß es offenbar nicht (V. 12). Propp zählt Möglichkeiten auf, vom himmlischen Heerführer (Jos 5,14) bis zum Midianiter Hobab, und hält für denkbar, dass Mose nach und nach sich selbst als diesen Boten erkennen soll.
+- *Wer ist der Bote?* Mose selbst weiß es offenbar nicht (V. 12). Propp zählt Möglichkeiten auf, vom himmlischen Heerführer (Jos 5,14) bis zum Midianiter Chobab, und hält für denkbar, dass Mose nach und nach sich selbst als diesen Boten erkennen soll.
 
 **3 Das Land fließt von Milch und Honig, aber Gott zieht nicht in Israels Mitte hinauf.**
 Der Satz schließt an V. 1 an; V. 2 steht wie in Klammern (Cassuto, Daʿat Mikra). Das Land bleibt also gut, es wird nur nicht das Land, in dem Gott wohnt (Daʿat Mikra).
