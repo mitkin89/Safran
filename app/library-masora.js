@@ -127,7 +127,7 @@ window.LibraryMasora = (() => {
         body.innerHTML='<p id="masoraWordStatus" role="status"></p>'+(translationError?'<p class="muted">'+safe(t('Arbeitsübersetzungen konnten nicht geladen werden. Die Originalnotizen bleiben verfügbar.'))+'</p>':'')+intro+navigation+rows+empty+(split.primary.length>cap?'<button type="button" id="masoraMore">'+safe(t('Weitere anzeigen'))+'</button>':'')+
           '<footer class="masora-credit"><p>'+safe(t('Offline-Bestand: {} Handschriften · {} Seiten · {} Masora-Einträge',index.counts.manuscripts,index.counts.pages,index.counts.transcribedMasoraContexts))+'</p>'+
           (!index.complete?'<p>'+safe(t('Teilimport: Weitere veröffentlichte Seiten werden noch geladen.'))+'</p>':'')+
-          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Josua und Jesaja bis Maleachi; nicht fachlich geprüft.'))+'</p></footer>';
+          '<p>Corpus Masoreticum / BIMA · <a href="'+safe(index.source.licenseUrl)+'" class="masora-external">'+safe(index.source.license)+'</a> · '+safe(t('Import'))+' '+safe(index.source.retrieved)+'</p><p>'+safe(t('Codex Leningradensis: eigene, KI-gestützte Lesung nach Fotos, bisher Josua, Richter und Jesaja bis Maleachi; nicht fachlich geprüft.'))+'</p></footer>';
         body.dataset.resultKey=key;body.dataset.listKey=listKey;syncControls();markCurrent(ctx);
       }catch(e){
         if(token!==generation||panel.hidden)return;

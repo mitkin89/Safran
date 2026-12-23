@@ -1,0 +1,41 @@
+mp	1	21:10	10	וַיְצַוּוּ	ל			unsicher	Lamed dünn und blaß, Kringel über ויצוו; suche.py zählt 4 (Gen 50,16; Jos 3,3; Ri 21,10; Ri 21,20 Qere), ויצוו אותם nur hier
+mp	1	21:10	15,16,17	אֶת יוֹשְׁבֵי יָבֵשׁ	ל			unsicher	zweites, tiefer links stehendes Lamed neben dem vorigen; Bezug nicht sicher, nur ein Kringel in der Zeile
+mp	1	21:10	16	יוֹשְׁבֵי	ל			sicher	Kringel über יושבי; gemeint wohl את יושבי יבש; das Zeichen über לכו ist Telischa
+mp	1	21:11	1,2	וְזֶה הַדָּבָר	ד ראש פסוק	4mal am Versanfang	Ex 29,1; Jos 5,4; Ri 21,11; 1 Kön 11,27	sicher	ראש פסוק gekürzt (ראש פסו); dazu mm unten
+mp	1	21:11	7,8	וְכָל אִשָּׁה	ג		Ex 35,25; Num 31,17; Ri 21,11	sicher	
+mp	1	21:11	9	יֹדַעַת	ג		Num 31,17; Ri 21,11; Ps 139,14	sicher	
+mp	1	21:12	13,14	לְמִשְׁכַּב זָכָר	ב		Num 31,17; Ri 21,12	sicher	Kringel am Zeilenanfang vor זכר
+mp	1	21:14	8,9	אֲשֶׁר חִיּוּ	ל			sicher	Kringel zwischen den Wörtern
+mp	1	21:14	11	יָבֵשׁ	ד חס	4mal defektiv	Ri 21,9; Ri 21,10; Ri 21,14; 1 Sam 11,1	unsicher	sehr blaß auf vergilbter Stelle am rechten Rand, erst kontrastverstärkt lesbar; ד (oder ג), darunter חס
+mp	1	21:17	2	יְרֻשַּׁת	ב וחס	2mal und defektiv	Ri 21,17; Ps 61,6	sicher	
+mp	2	21:18	7	מִבְּנוֹתֵינוּ	ד מל	4mal plene	Ri 21,7; Ri 21,18; Ps 144,12; 2 Chr 29,9	sicher	alle Formen von בנותינו
+mp	2	21:18	13	אָרוּר	ח בטע	8mal mit diesem Akzent (בטעם)		sicher	Zaqef gadol; tanach_akzente.json hat 7 Stellen: Dtn 27,16; 27,17; 27,18; 27,21; 27,23; 27,24; Ri 21,18
+mp	2	21:19	3,4	חַג יְהוָה	ד		Ex 10,9; Lev 23,39; Ri 21,19; Hos 9,5	sicher	dazu mm unten; das Zeichen über הנה ist Telischa
+mp	2	21:19	9	מִצְּפוֹנָה	ל			unsicher	suche.py: מצפונה auch Jos 15,10 (dort ohne Dagesch-Form מִצָּפוֹנָה), so punktiert nur hier
+mp	2	21:19	14	לִמְסִלָּה	ל			sicher	so punktiert nur hier
+mp	2	21:19	18	שְׁכֶמָה	ו		Gen 37,14; Jos 24,1; Ri 9,1; Ri 9,31; Ri 21,19; 2 Chr 10,1	sicher	Ortsname mit Richtungsendung; Note steht links neben ראש פסוק
+mp	2	21:19	19	וּמִנֶּגֶב	ל			sicher	
+mp	2	21:20	1,2	ויצו וַיְצַוּוּ	ויצוו ק	Qere ויצוו		sicher	
+mp	2	21:20	8	וַאֲרַבְתֶּם	ל			sicher	
+mp	2	21:21	4	יֵצְאוּ	יד	14	Gen 15,14; Num 27,21; Dtn 28,7; Jos 8,5; Ri 21,21; 2 Kön 7,12; 2 Kön 20,18; Jes 39,7; Jer 17,19; Ez 21,24; Ez 30,9; Ez 42,14; Sach 14,8; 2 Chr 21,15	unsicher	י und ד ineinandergeschrieben, zwei Punkte; mit Tsere und Schwa genau 14mal
+mp	2	21:21	8	בַּמְּחֹלוֹת	ל			unsicher	suche.py: במחלות noch 1 Sam 21,12; 29,5; לחול במחלות nur hier
+mp	2	21:21	9	וִיצָאתֶם	ב		Ri 21,21; Mal 3,20	sicher	dazu mm oben
+mp	2	21:21	12	וַחֲטַפְתֶּם	ל			sicher	
+mp	2	21:21	17	שִׁילוֹ	ג מל	3mal plene	Gen 49,10; Ri 21,21 (2mal)	sicher	Gen 49,10 Qere
+mp	2	21:21	18	וַהֲלַכְתֶּם	ב			unsicher	ב steht links neben ג מל; kein Kringel erkennbar, nach der Reihenfolge והלכתם; suche.py zählt 10, in Richter nur hier
+mp	2	21:22	7,8	לרוב לָרִיב	לריב ק	Qere לריב		sicher	dazu mm oben
+mp	2	21:22	12	חָנּוּנוּ	ל ומל	einmalig und plene		sicher	
+mp	2	21:22	17,18	אִישׁ אִשְׁתּוֹ	ג			unsicher	Kringel (ausgefüllt) am Zeilenanfang vor אשתו; suche.py zählt nur 2 (Ri 21,21; 21,22)
+mp	2	21:22	26	תֶּאְשָׁמוּ	ב		Ri 21,22; 2 Chr 19,10	sicher	
+mp	2	21:23	1,2	וַיַּעֲשׂוּ כֵן	ב			unsicher	Höhe der Zeile ויעשו כן, kein Kringel sichtbar; Zahl paßt dazu nicht (15mal), wohl aber zu למספרם in der Folgezeile (Ri 21,23; 1 Chr 27,1)
+mp	2	21:23	9	הַמְּחֹלְלוֹת	ל			sicher	
+mp	2	21:23	13	וַיָּשׁוּבוּ	ו מל בנביא	6mal plene in den Propheten	Ri 8,33; Ri 21,23; 1 Kön 22,33; 2 Kön 1,5; Jer 34,11; Sach 1,6	sicher	בנביא gekürzt (בנב)
+mp	2	21:23	16	וַיִּבְנוּ	ט			unsicher	kein Kringel sichtbar; Wort nach der Höhe und Lage links; suche.py zählt ויבנו 15mal (in den Propheten 10)
+mp	2	21:24	1,2	וַיִּתְהַלְּכוּ מִשָּׁם	ל			sicher	Kringel am Zeilenanfang vor משם
+mp	2	21:24	9	וּלְמִשְׁפַּחְתּוֹ	ל			sicher	
+mp	3	21:25	9	יַעֲשֶׂה	סכום הפסוקים שלספר שש מאות ושמנה עשר	Zahl der Verse des Buches: 618		unsicher	blasser zweizeiliger Schlußvermerk zwischen den Büchern; Zeile 1 sicher; Zeile 2 abgerieben: שש מ..ות ושמ..נה עשר, sichtbar ש ש מ…ות ו ש מ נ… עש(ר); keine Zahl der Sedarim, kein weiterer Vermerk erkennbar
+mm	oben	21:22	7,8	לרוב לָרִיב	לריב ה והיה כי יבאו אבותם והנה קרא לריב באש נצב לריב יהוה אם יחפץ לריב עמו אל תצא לרב בתרי חס וחד למשפט יהוה ולריב	5mal; zwei davon defektiv; und einmal ולריב	לריב ה | והיה כי יבאו אבותם = Ri 21,22 | והנה קרא לריב באש = Am 7,4 | נצב לריב יהוה = Jes 3,13 | אם יחפץ לריב עמו = Ijob 9,3 | אל תצא לרב = Spr 25,8 | בתרי חס | וחד למשפט יהוה ולריב = 2 Chr 19,8	sicher	linker Block; בתרי undeutlich geschrieben; defektiv Am 7,4 und Spr 25,8
+mm	oben	21:21	9	וִיצָאתֶם	ויצאתם ב מן הכרמים ויצאתם ופשתם	2mal	ויצאתם ב | מן הכרמים = Ri 21,21 | ויצאתם ופשתם = Mal 3,20	sicher	linker Block, zweite Zeile; danach und im rechten Block mm zu 1 Sam 1 (צופים, ולו) weggelassen
+mm	unten	21:19	5	בְּשִׁלוֹ	בשילו ח חס הנה חג יהוה בשלה ויבאהו בית יהוה כי נגלה יהוה תנינ דפסוק בן פינחס ועשיתי מדוע נבית אנשים ויטש משכן שלו	8mal defektiv (ohne י)	בשילו ח חס | הנה חג יהוה בשלה = Ri 21,19 | ויבאהו בית יהוה = 1 Sam 1,24 | כי נגלה יהוה תנינ דפסוק = 1 Sam 3,21 | בן פינחס = 1 Sam 14,3 | ועשיתי = Jer 7,14 | מדוע נבית = Jer 26,9 | אנשים = Jer 41,5 | ויטש משכן שלו = Ps 78,60	unsicher	rechter Block; תנינ דפסוק = das zweite im Vers; Zahl ח (oder ה), 8 Stellen genannt; Ende der ersten Zeile (מדוע נבית) schwer lesbar
+mm	unten	21:19	3,4	חַג יְהוָה	חג יהוה ד בנערינו ובזקנינו באספכם את תבואת הנה חג יהוה בשלה ליום מועד	4mal	חג יהוה ד | בנערינו ובזקנינו = Ex 10,9 | באספכם את תבואת = Lev 23,39 | הנה חג יהוה בשלה = Ri 21,19 | ליום מועד = Hos 9,5	sicher	rechter Block, zweite Zeile
+mm	unten	21:11	1,2	וְזֶה הַדָּבָר	וזה הדבר ד ראש פסוק אשר תעשה אשר מל יהושע תעשו את הרים	4mal am Versanfang	וזה הדבר ד ראש פסוק | אשר תעשה = Ex 29,1 | אשר מל יהושע = Jos 5,4 | תעשו = Ri 21,11 | הרים = 1 Kön 11,27	sicher	linker Block; vor הרים steht את oder אשר

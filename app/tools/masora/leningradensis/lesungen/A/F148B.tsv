@@ -1,0 +1,62 @@
+mp	1	19:20	13	תָּלַן	ב		Ri 19,20; Ijob 17,2	sicher	mit Patach
+mp	1	19:21	1	וַיְבִיאֵהוּ	ח מל	8mal plene	Gen 29,13; Ri 1,7; Ri 19,21; 1 Sam 16,12; 2 Kön 4,20; Ez 17,4; 2 Chr 25,23; 2 Chr 36,4	unsicher	Buchstabe ח oder ה; Ri 1,7 im Plural
+mp	1	19:21	3	וַיָּבָול	ח מל	8mal (oder ה: 5mal) plene		unsicher	Text ויבול (Qere ohne ו); suche.py kennt ויבול nur hier, Zahl nicht nachvollziehbar
+mp	1	19:21	4	לַחֲמוֹרִים	ו מל	6mal plene	Ri 19,10; Ri 19,21; 2 Sam 16,2; Ez 23,20; 1 Chr 5,21; 1 Chr 12,41	sicher	mit Vorsilben; dazu mm auf F148A
+mp	1	19:22	1	הֵמָּה	יט ראש פסוק	19mal am Versanfang		sicher	gekürzt רא פס; der sichtbare Kringel steht über מיטיבים, die Zahl paßt genau zu המה (suche.py: 19 Versanfänge)
+mp	1	19:22	14	מִתְדַּפְּקִים	ל			sicher	
+mp	1	19:22	15,16	עַל הַדָּלֶת	ל			sicher	Kringel zwischen den Wörtern
+mp	1	19:22	20,21,22	בַּעַל הַבַּיִת הַזָּקֵן	ל			sicher	Kringel zwischen בעל und הבית und am Zeilenanfang vor הזקן; בעל הבית allein 3mal
+mp	1	19:22	24	הוֹצֵא	ה		Gen 19,12; Lev 24,14; Ri 6,30; Ri 19,22; 2 Kön 10,22	sicher	ה wie ח; Gen 8,17 (Ketiv) nicht gezählt
+mp	1	19:22	31	וְנֵדָעֶנּוּ	ל			sicher	
+mp	1	19:23	7	אֲלֵהֶם	ו חס בסיפ	6mal defektiv im Buch	Ri 3,28; Ri 8,23; Ri 8,24; Ri 18,2; Ri 18,4; Ri 19,23	sicher	dazu mm unten
+mp	1	19:23	10,11	אַל תָּרֵעוּ	ג		Ri 19,23; Ps 105,15; 1 Chr 16,22	sicher	kein Kringel erkennbar; das Zeichen über אחרי ist Telischa
+mp	1	19:23	20,21	אַל תַּעֲשׂוּ	ג		Gen 19,8; Ri 19,23; Jer 5,10	sicher	Kringel am Zeilenanfang vor תעשו
+mp	1	19:24	4	וּפִילַגְשֵׁהוּ	ל			sicher	
+mp	1	19:24	5	אוֹצִיאָה	ב		Gen 19,8; Ri 19,24	sicher	
+mp	1	19:24	8	וְעַנּוּ	ל			sicher	so punktiert nur hier
+mp	1	19:24	14	וְלָאִישׁ	ל			sicher	mit Artikel nur hier
+mp	1	19:25	9,10	וַיֹּצֵא אֲלֵיהֶם	ב		Gen 43,23; Ri 19,25	sicher	nur Hifil; dazu mm oben
+mp	1	19:25	12	וַיֵּדְעוּ	ו			sicher	וַיֵּדְעוּ nach suche.py genau 6mal, davon 4 in den Propheten
+mp	1	19:25	20	וַיְשַׁלְּחוּהָ	ל			sicher	
+mp	1	19:25	21,22	בעלות כַּעֲלוֹת	כעלות ק	Qere כעלות		sicher	
+mp	2	19:26	3,4	לִפְנוֹת הַבֹּקֶר	ל			sicher	Kringel am Zeilenanfang vor הבקר
+mp	2	19:26	10	אֲדוֹנֶיהָ	ה מל	5mal plene	Ri 13,8; Ri 19,26; Mal 1,6; Ps 123,2; Ps 147,5	sicher	ה wie ח; alle Formen von אדון mit ו nach ד und Endung
+mp	2	19:27	11,12	הָאִשָּׁה פִילַגְשׁוֹ	ל			sicher	
+mp	2	19:27	16	וְיָדֶיהָ	ל			unsicher	suche.py: וידיה noch Spr 31,20
+mp	2	19:28	4	וְנֵלֵכָה	ל			unsicher	Kringel über ונלכה; so punktiert noch Gen 33,12; 43,8; קומי ונלכה nur hier
+mp	2	19:28	5,6	וְאֵין עֹנֶה	ה		Ri 19,28; 1 Kön 18,26; 1 Kön 18,29; Jes 50,2; Jes 66,4	sicher	Kringel am Zeilenanfang vor ענה; Jes-Stellen plene
+mp	2	19:28	13	לִמְקֹמוֹ	ג חס	3mal defektiv		unsicher	Buchstabe deutlich ג; suche.py: למקמו defektiv 9mal, plene 3mal (1 Sam 5,3; 6,2; 26,25)
+mp	2	19:29	9	וַיְנַתְּחֶהָ	ב			unsicher	וינתחה nur hier; mit anderer Endung noch 1 Sam 11,7
+mp	2	19:29	14	וַיְשַׁלְּחֶהָ	ב		Gen 21,14; Ri 19,29	sicher	
+mp	2	19:30	10	לְמִיּוֹם	ג		Ri 19,30; 2 Sam 7,6; Jes 7,17	sicher	dazu mm oben
+mp	2	19:30	11	עֲלוֹת	ל ומל	einmalig und plene		unsicher	steht zwischen Sp. 1 und 2; Kringel über עלות; suche.py: so punktiert 5mal, עלות בני nur hier
+mp	2	19:30	22	עֻצוּ	ב חס	2mal defektiv	Ri 19,30; Jes 8,10	sicher	dazu mm oben
+mp	2	20:1	5	וַתִּקָּהֵל	ב		Lev 8,4; Ri 20,1	sicher	
+mp	2	20:2	1	וַיִּתְיַצְּבוּ	ה	5mal	Ex 19,17; Dtn 31,14; Jos 24,1; Ri 20,2; 1 Chr 11,14	sicher	daneben ein waagerechter Strich (Patach, für das ו mit Patach); Ijob 38,14 mit Schwa nicht gezählt
+mp	2	20:2	14,15	אִישׁ רַגְלִי	ב			unsicher	zwei Zahlen ב und ג nebeneinander zwischen Sp. 2 und 3, die rechte hierher gezogen; suche.py: 4mal, in den Propheten 2mal (Ri 20,2; 2 Sam 8,4)
+mp	3	20:3	13	אֵיכָה	יז	17		sicher	suche.py: genau 17 (ohne Gen 3,9 und 2 Kön 6,13)
+mp	3	20:4	2,3	הָאִישׁ הַלֵּוִי	ל			sicher	Kringel am Zeilenanfang vor הלוי
+mp	3	20:4	6	הַנִּרְצָחָה	ל			sicher	
+mp	3	20:5	11	דִּמּוּ	ל			sicher	Piel, so punktiert nur hier
+mp	3	20:5	13,14	וְאֶת פִּילַגְשִׁי	ל			sicher	
+mp	3	20:5	16	וַתָּמֹת	ל			sicher	וַתָּמֹת mit Cholem nur hier
+mp	3	20:6	1	וָאֹחֵז	ל			sicher	so punktiert nur hier
+mp	3	20:6	3	וָאֲנַתְּחֶהָ	ל			sicher	
+mp	3	20:6	4	וָאֲשַׁלְּחֶהָ	ל			sicher	so punktiert nur hier
+mp	3	20:8	4	כְּאִישׁ	כ	20		sicher	dazu mm unten
+mp	3	20:9	8	בְּגוֹרָל	ד			unsicher	בְּגוֹרָל nach suche.py 7mal, davon 4 in der Tora
+mp	3	20:10	4	לַמֵּאָה	ל			sicher	mit Artikel nur hier; das Zeichen bei עשרה ist Telischa
+mp	3	20:10	9	לָאֶלֶף	ב		Ri 20,10; Jes 60,22	sicher	mit Artikel; dazu mm unten auf F149A
+mp	3	20:10	11	לָרְבָבָה	ל			sicher	
+mp	3	20:10	13	צֵדָה	ג חס	3mal defektiv		unsicher	Buchstabe deutlich ג; suche.py: צֵדָה 5mal defektiv (Gen 42,25; 45,21; Ex 12,39; Ri 7,8; 20,10)
+mp	3	20:10	16	לְבוֹאָם	ב		Ri 20,10; Esr 3,8	sicher	
+mp	3	20:10	17,18	לְגֶבַע בִּנְיָמִן	ל			sicher	Kringel am Zeilenanfang vor בנימן
+mp	3	20:11	1	וַיֵּאָסֵף	ג			unsicher	siehe 20:2 (ב und ג nebeneinander, die linke hierher gezogen); וַיֵּאָסֵף nach suche.py 2mal (Num 11,30; Ri 20,11), Zuordnung also vielleicht umgekehrt
+mp	3	20:11	7	כְּאִישׁ	כ	20		sicher	
+mm	oben	19:29	6	הַמַּאֲכֶלֶת	המאכלת ג וסימנהון ויקח אברהם וישלח אברהם ידו ויבא אל	3mal	המאכלת ג וסימנהון | ויקח אברהם = Gen 22,6 | וישלח אברהם ידו = Gen 22,10 | ויבא אל = Ri 19,29	sicher	rechter Block
+mm	oben	19:25	9,10	וַיֹּצֵא אֲלֵיהֶם	ויצא אלהם ב את שמעון ויחזק האיש	2mal	ויצא אלהם ב | את שמעון = Gen 43,23 | ויחזק האיש = Ri 19,25	sicher	rechter Block, zweite Zeile
+mm	oben	19:30	10	לְמִיּוֹם	למיום ג עלות העלותי דשמואל סור אפרים	3mal	למיום ג | עלות = Ri 19,30 | העלותי דשמואל = 2 Sam 7,6 | סור אפרים = Jes 7,17	sicher	linker Block; דשמואל = in Samuel
+mm	oben	19:30	22	עֻצוּ	עצו ב וחס ודברו עצה ותפר	2mal und defektiv	עצו ב וחס | ודברו = Ri 19,30 | עצה ותפר = Jes 8,10	sicher	linker Block
+mm	oben	19:25	9	וַיֹּצֵא	ויצא יג חס פרח המטות בפילגשו הדדעזר משרתו מע למרחב מנחם האשרה המלתחה פשחור מאצרות מגלה	13mal defektiv	ויצא יג חס | פרח = Num 17,23 | המטות = Num 17,24 | בפילגשו = Ri 19,25 | הדדעזר = 2 Sam 10,16 | משרתו = 2 Sam 13,18 | מע | למרחב = 2 Sam 22,20 | מנחם = 2 Kön 15,20 | האשרה = 2 Kön 23,6 | המלתחה = 2 Kön 10,22 | פשחור = Jer 20,3 | מאצרות = Jer 51,16 | מגלה = Ijob 12,22	unsicher	linker Block; מע (mit Kürzungspunkt) ungeklärt; suche.py zählt 14 (Jer 52,31 und 2 Chr 16,2 nicht genannt)
+mm	unten	20:8	4	כְּאִישׁ	כאיש כ והמתה את העם הזה והכית ותקהל ויקם כל ויאסף צמד ויט גבור יצוא אשר אמו תנחמנו קשת וכידון כאיש נדהם לנביאים נשבר לבי בקרבי ויעירני כאיש אשר ואהי כאיש אשר ובא כמהלך ראשך ויגע החדש ואצוה את חנני ויאספו	20mal	כאיש כ | והמתה את העם הזה = Num 14,15 | והכית = Ri 6,16 | ותקהל = Ri 20,1 | ויקם כל = Ri 20,8 | ויאסף = Ri 20,11 | צמד = 1 Sam 11,7 | ויט = 2 Sam 19,15 | גבור יצוא = Jes 42,13 | אשר אמו תנחמנו = Jes 66,13 | קשת וכידון = Jer 6,23; Jer 50,42 | כאיש נדהם = Jer 14,9 | לנביאים נשבר לבי בקרבי = Jer 23,9 | ויעירני כאיש אשר = Sach 4,1 | ואהי כאיש אשר = Ps 38,15 | ובא כמהלך ראשך = Spr 6,11; Spr 24,34 | ויגע החדש = Esr 3,1 | ואצוה את חנני = Neh 7,2 | ויאספו = Neh 8,1	unsicher	über die ganze Blattbreite; unsicher nur das Stück nach צמד (ויט/וישם, dann גבור oder ג?וד יצוא); Summe der Stellen genau 20
+mm	unten	19:23	7	אֲלֵהֶם	אלהם ו חס בסיפ וסימנהון רדפו אחרי לא אמשל אני אשאלה מכם שאלה לכו חקרו וישכרני אל תרעו	6mal defektiv im Buch	אלהם ו חס בסיפ וסימנהון | רדפו אחרי = Ri 3,28 | לא אמשל אני = Ri 8,23 | אשאלה מכם שאלה = Ri 8,24 | לכו חקרו = Ri 18,2 | וישכרני = Ri 18,4 | אל תרעו = Ri 19,23	sicher	linker Block, zweite Zeile; אחרי verschrieben (wie אחדו), אני wie אנו
