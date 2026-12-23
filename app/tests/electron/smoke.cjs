@@ -123,8 +123,15 @@ async function js(code){try{return await win.webContents.executeJavaScript(code,
 async function waitFor(expression,label){const until=Date.now()+20000;while(Date.now()<until){if(await js(`Boolean(${expression})`))return;await pause(50);}throw Error('Zeitüberschreitung: '+label+'\n'+await js("document.querySelector('#rOut').textContent.slice(0,500)"));}
 // Neuer Darstellungsprozess: der lange Durchlauf öffnet fast alle Datensätze und sammelte sonst rund 6 GB an
 let renewing=false;
-async function fresh(){renewing=true;win.webContents.forcefullyCrashRenderer();await pause(500);const done=new Promise(r=>win.webContents.once('did-finish-load',r));win.webContents.reload();await done;renewing=false;await waitFor("document.querySelector('#tree .lib-item')&&document.querySelector('#rOut .row[data-l]')",'Neuer Darstellungsprozess');}
+async function fresh(){
+ renewing=true;const within=(p,ms)=>Promise.race([p.then(()=>true),pause(ms).then(()=>false)]);
+ const gone=new Promise(r=>win.webContents.once('render-process-gone',r));win.webContents.forcefullyCrashRenderer();await within(gone,60000); // erst neu laden, wenn der alte Prozess wirklich beendet ist
+ for(let n=0;;n++){const done=new Promise(r=>win.webContents.once('did-finish-load',r));win.webContents.reload();if(await within(done,45000))break;if(n>1)throw Error('Neuer Darstellungsprozess lädt nicht');}
+ renewing=false;await waitFor("document.querySelector('#tree .lib-item')&&document.querySelector('#rOut .row[data-l]')",'Neuer Darstellungsprozess');
+}
 async function book(title,prefix='document'){await js(`{const d=${prefix};d.querySelectorAll('dialog[open]').forEach(n=>n.close());const a=[...d.querySelectorAll('#tree .lib-item')].find(a=>a.dataset.key.endsWith('¦'+${JSON.stringify(title)}));if(!a)throw Error('Buch fehlt');a.click();}`);}
+// Obergrenze: bleibt etwas hängen, endet der Test mit einer Meldung statt nach Stunden
+setTimeout(()=>{console.error('Error: Klicktest nach 25 Minuten abgebrochen');app.exit(1);},25*60000).unref?.();
 (async()=>{
  await app.whenReady();app.dock?.hide();session.defaultSession.webRequest.onBeforeRequest({urls:['http://*/*','https://*/*']},(_details,cb)=>cb({cancel:true}));
  const libraryFlows=await require('./library-flows.cjs')({profile,docs,handlers});
