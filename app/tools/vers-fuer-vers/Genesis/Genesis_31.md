@@ -127,7 +127,7 @@ Ein Hirte konnte Überreste eines gerissenen Tieres vorzeigen und musste es dann
 - *Freiwillig oder erzwungen?* Alter und Daʿat Mikra sehen Großzügigkeit: Er tat mehr als seine Pflicht. Sarna versteht den Satz als Anklage, weil Laban gegen Recht und Brauch Ersatz verlangte. Ähnlich Luzzatto: Der Nachweis hätte Jakob nichts genützt, Laban forderte in jedem Fall. Auch Kitchen liest eine Mehrleistung heraus. Nach den Gesetzen Hammurabis (§ 266) trug der Besitzer den Schaden durch Raubtiere, wenn der Hirte schwor und die Reste vorlegte.
 
 **40 Hitze am Tag, Kälte in der Nacht, kein Schlaf.**
-Jakob nennt jeweils das Schwerste, den heißen Sommertag und die lange kalte Winternacht (Luzzatto). Die Hitze und die Kälte haben ihn „gefressen“, er aber aß nichts von Labans Tieren (V. 38; Daʿat Mikra).
+Jakob nennt jeweils das Schwerste, den heißen Sommertag und die lange kalte Winternacht (Luzzatto nach seinem Schüler J. A. Osimo). Die Hitze und die Kälte haben ihn „gefressen“, er aber aß nichts von Labans Tieren (V. 38; Daʿat Mikra).
 
 **41 Vierzehn Jahre für die Töchter, sechs für die Herde.**
 Schon in V. 38 sprach er von zwanzig Jahren. Dort ging es um Labans Nutzen, hier geht es um seinen eigenen Schaden (Luzzatto). Dass Laban ihm Lea untergeschoben hat, erwähnt er nicht, um sie nicht zu kränken (Daʿat Mikra).
@@ -148,7 +148,7 @@ Damit erkennt er Jakob als gleichrangigen Partner an (Sarna, Daʿat Mikra). Für
 **45–46 Jakob stellt einen Stein auf, dann entsteht ein Steinhügel.**
 Wieder greift er zu einem Stein, wie in Bet-El und am Brunnen (28,18; 29,10; Alter). Sarna erwägt, dass der Stein für ihn die Gegenwart des Gottes von Bet-El ausdrückt.
 - *Wer sind die „Brüder“?* Labans Leute (Luzzatto, Daʿat Mikra) oder die Verwandten beider Seiten (Sarna).
-- *Warum Stein und Hügel?* Luzzatto erwägt verschiedene Bräuche. Der eine Stein der Hebräer könnte für den einen Gott stehen, der Haufen der Aramäer für ihre vielen Götter.
+- *Warum Stein und Hügel?* Luzzatto erwägt (nach seinem Schüler A. Ch. Mainster) verschiedene Bräuche. Er selbst ergänzt: Der eine Stein der Hebräer könnte für den einen Gott stehen, der Haufen der Aramäer für ihre vielen Götter.
 - *Essen sie schon jetzt?* Nach Sarna aßen zunächst wohl nur Laban und Jakob. Daʿat Mikra folgt Ramban, der den Satz als Vorgriff auf V. 54 versteht.
 
 **47–48 Der Hügel erhält einen aramäischen und einen hebräischen Namen.**
@@ -165,7 +165,7 @@ Er darf sie nicht schlecht behandeln und keine weiteren Frauen nehmen. Ehevertr�
 
 **51–52 Zweite Bedingung: Keiner überschreitet die Grenze in böser Absicht.**
 Stein und Hügel werden zu Grenzzeichen zwischen Aram und Israel (Alter, Sarna, Daʿat Mikra). Um Gilead stritten beide Völker noch in der Königszeit (Sarna). Die feierlichen Wiederholungen gehören zur Form eines Vertrags (Alter).
-- *Warum sagt Laban „den ich aufgestellt habe“?* Den Stein hatte Jakob errichtet. Laban meint, dass der Vertrag sein Vorschlag war (Luzzatto, ähnlich Daʿat Mikra).
+- *Warum sagt Laban „den ich aufgestellt habe“?* Den Stein hatte Jakob errichtet. Laban meint, dass der Vertrag sein Vorschlag war (Luzzatto nach seinem Schüler A. Ch. Mainster, ähnlich Daʿat Mikra).
 
 **53 Laban ruft den Gott Abrahams und den Gott Nahors an, Jakob schwört bei dem „Schrecken Isaaks“.**
 - *Ein Gott oder zwei?* „Richten“ steht in der Mehrzahl. Sarna schließt daraus, dass Laban zwei Gottheiten meint. Daʿat Mikra erklärt die Mehrzahl als Ausdruck der Ehrerbietung.

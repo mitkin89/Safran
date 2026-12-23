@@ -4,9 +4,13 @@ HIER = os.path.dirname(os.path.abspath(__file__)); APP = os.path.join(HIER, '..'
 KAUTZSCH = 'Die Apokryphen und Pseudepigraphen des Alten Testaments, übersetzt und herausgegeben von E. Kautzsch (1900).json'
 # Kürzel → Titel. Bei 1., 2. und 4. Makkabäer kommt Kautzschs Text je griechischem Vers aus der geprüften Versabgleichung (makkabaeer.js);
 # in den übrigen Büchern stimmen Kapitel und Verse beider Fassungen überein.
-BUECHER = {'Bar': 'Das Buch Baruch', 'EpJer': 'Der Brief Jeremias', '3Makk': 'Das dritte Buch der Makkabäer', 'PsSal': 'Die Psalmen Salomos', 'GebMan': 'Prayer of Manasseh', '1Makk': 'Makkabäer I', '2Makk': 'Makkabäer II', '4Makk': 'Makkabäer IV', 'Weish': 'Weisheit Salomos (Septuaginta)', '3Esr': 'Esdras I (Septuaginta)'}
+BUECHER = {'Bar': 'Das Buch Baruch', 'EpJer': 'Der Brief Jeremias', '3Makk': 'Das dritte Buch der Makkabäer', 'PsSal': 'Die Psalmen Salomos', 'GebMan': 'Prayer of Manasseh', '1Makk': 'Makkabäer I', '2Makk': 'Makkabäer II', '4Makk': 'Makkabäer IV', 'Weish': 'Weisheit Salomos (Septuaginta)', '3Esr': 'Esdras I (Septuaginta)', 'Jdt': 'Judit (Septuaginta)', 'Sus': 'Susanna (Septuaginta)', 'Bel': 'Bel und der Drache (Septuaginta)', 'BelLXX': 'Bel und der Drache (Septuaginta)'}
+THEODOTION = {'Sus', 'Bel'}  # griechisch nach Theodotion; BelLXX nach der alten Septuaginta
 # Kapitel gleich, Verse verschieden gezählt: Der deutsche Text eines Kapitels läuft durch und wird beim Lesen auf die griechischen Verse verteilt.
-STROM = {'Weish': 'The Wisdom of Solomon', '3Esr': 'Das dritte Buch Esra'}
+STROM = {'Weish': 'The Wisdom of Solomon', '3Esr': 'Das dritte Buch Esra', 'Jdt': 'Book of Judith', 'Sus': 'The Book of Susanna', 'Bel': 'Zusätze zu Daniel', 'BelLXX': 'Zusätze zu Daniel'}
+NUR = {'BelLXX': 1, 'Bel': 2}  # Kapitel (ab 0) der „Zusätze zu Daniel“
+VORZIEHEN = {'Jdt': {6: 4, 16: 1}}  # Kautzschs erste n Verse des Kapitels gehören griechisch noch zum vorigen
+ZURUECK = {'Jdt': {16: 3}}  # davon die letzten n Wörter („Und Judith sprach:“) wieder zum Kapitel
 def klar(s):
     s = re.sub(r'<sup class="footnote-marker">[^<]*</sup>\s*<i class="footnote">(?:[^<]|<(?!/?i\b)[^>]*>|<i>.*?</i>)*</i>', '', s, flags=re.S)
     s = re.sub(r'<sup[^>]*>[^<]*</sup>', '', s)  # Zeichen, die auf eine frühere Fußnote zurückverweisen
@@ -14,14 +18,18 @@ def klar(s):
     return html.unescape(re.sub(r'<[^>]+>', ' ' if '<br' in s else '', s)).split()
 def strom(buch):
     """[Kapitel][deutscher Vers] → Wörter"""
-    return [[klar(v) for v in c] for c in json.load(open(f'{OWN}/{STROM[buch]}/de/{KAUTZSCH}', encoding='utf8'))['text']]
+    t = [[klar(v) for v in c] for c in json.load(open(f'{OWN}/{STROM[buch]}/de/{KAUTZSCH}', encoding='utf8'))['text']]
+    if buch in NUR: t = [t[NUR[buch]]]
+    for c, n in VORZIEHEN.get(buch, {}).items(): t[c - 2] += t[c - 1][:n]; t[c - 1] = t[c - 1][n:]
+    for c, n in ZURUECK.get(buch, {}).items(): t[c - 1] = [t[c - 2][-1][-n:]] + t[c - 1]; t[c - 2][-1] = t[c - 2][-1][:-n]
+    return t
 def laden(buch):
     """[Kapitel][Vers] → (griechische Wörter, deutsche Wörter)"""
     t = BUECHER[buch]
     if buch in ('1Makk', '2Makk', '4Makk'):
         r = json.loads(subprocess.run(['node', f'{HIER}/makkabaeer.js', t], capture_output=True, text=True, check=True).stdout)
         return [[(klar(a), klar(b)) for a, b in c] for c in r]
-    g = json.load(open(f'{OWN}/{t}/other/Septuaginta (Rahlfs).json', encoding='utf8'))['text']
+    g = json.load(open(f'{OWN}/{t}/other/Septuaginta (Rahlfs{", Theodotion" if buch in THEODOTION else ""}).json', encoding='utf8'))['text']
     if buch in STROM: return [[(klar(v), None) for v in c] for c in g]
     d = json.load(open(f'{OWN}/{t}/de/{KAUTZSCH}', encoding='utf8'))['text']
     if isinstance(g[0], str): g, d = [g], [d]

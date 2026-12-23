@@ -68,7 +68,7 @@ Der Vers verbindet die beiden Teile des Kapitels. Die Männer stehen wohl auf ei
 Der Vers begründet, warum Abraham Vertrauen verdient (Luzzatto, Daʿat Mikra). Wer den Völkern zum Segen werden soll, den geht auch ihr Schicksal an (Sarna).
 
 **19 Er ist erwählt, damit seine Nachkommen Recht und Gerechtigkeit üben.**
-Das hebräische „ich kenne ihn“ drückt Zuneigung und Erwählung aus (Luzzatto, Daʿat Mikra; ähnlich Sarna). Abraham wird nach Luzzatto nicht um seiner selbst willen gewählt, und auch sein Volk nicht: Das Ziel ist die ganze Menschheit. Die Verheißung ist nun ausdrücklich an das Handeln der Nachkommen gebunden (Luzzatto, Alter, Sarna). Darum gehört die Erziehung der Kinder zum Auftrag. Sarna vergleicht sie mit einem Vermächtnis vor dem Tod.
+Das hebräische „ich kenne ihn“ drückt Zuneigung und Erwählung aus (Luzzatto, Daʿat Mikra; ähnlich Sarna). Abraham wird nach Luzzatto nicht um seiner selbst willen gewählt, und auch sein Volk nicht: Das Ziel ist die ganze Menschheit. Die Verheißung ist nun ausdrücklich an das Handeln der Nachkommen gebunden (Luzzatto nach seinem Schüler A. Ch. Mainster, Alter, Sarna). Darum gehört die Erziehung der Kinder zum Auftrag. Sarna vergleicht sie mit einem Vermächtnis vor dem Tod.
 - *Was unterscheidet die beiden Begriffe?* Luzzatto erklärt „Zedaka“ als Gutes, das man anderen tut, und „Mischpat“ als Verzicht auf jedes Unrecht. Nach Daʿat Mikra ist „Mischpat“ die geltende Rechtsordnung, „Zedaka“ der Maßstab der Redlichkeit bei ihrer Anwendung.
 
 **20 Die Klage über Sodom und Gomorra ist groß.**

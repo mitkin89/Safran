@@ -15,7 +15,7 @@ Anders als in Ägypten (12,13) bittet er sie nicht um ihr Einverständnis (Sarna
 
 **3 Gott warnt Abimelech im Traum.**
 Dass Gott ihn persönlich anspricht, hebt Abimelech für Alter über den Pharao, der nur Plagen zu spüren bekam.
-- *Ist das Todesurteil endgültig?* Nein, sagt Luzzatto: Es gilt nur, wenn er Sara behält und berührt. Abimelech habe die Bedingung nicht verstanden.
+- *Ist das Todesurteil endgültig?* Nein, sagt Luzzatto (nach einem seiner Schüler): Es gilt nur, wenn er Sara behält und berührt. Abimelech habe die Bedingung nicht verstanden.
 
 **4 Abimelech fragt, ob Gott auch ein unschuldiges Volk tötet.**
 Er hat Sara nicht berührt. Warum, wird erst später erklärt (Sarna). Seine Frage gleicht der, die Abraham für Sodom stellte (18,23–25; Alter, Sarna, Daʿat Mikra).

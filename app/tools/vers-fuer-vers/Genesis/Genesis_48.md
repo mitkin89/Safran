@@ -29,7 +29,7 @@ Alter hört in der Erinnerung einen Schmerz, der auch nach Jahrzehnten nicht ver
 - *Was hat das mit den Enkeln zu tun?* Alter und Sarna verstehen sie als Ersatz für die Kinder, die Rahel nicht mehr bekommen konnte. Luzzatto verbindet beides: Jakob schmerzt, dass er im Tod von Rahel getrennt bleibt, weil er den Vätern verpflichtet ist. Zum Zeichen seiner Liebe macht er ihre Enkel zu zwei Stämmen.
 
 **8–9 Jakob fragt, wer die beiden sind, und will sie segnen.**
-- *Kennt Jakob seine Enkel nach siebzehn Jahren nicht?* Seine Augen sind schwach (V. 10), und die beiden hielten aus Achtung Abstand (Luzzatto, ähnlich Daʿat Mikra). Sarna versteht die Frage als Teil des Rechtsvorgangs: Vor der Adoption bestätigt der leibliche Vater, wer die Kinder sind. Alter hält beides für möglich.
+- *Kennt Jakob seine Enkel nach siebzehn Jahren nicht?* Seine Augen sind schwach (V. 10), und die beiden hielten aus Achtung Abstand (Luzzatto nach seinem Schüler J. Pardo, ähnlich Daʿat Mikra). Sarna versteht die Frage als Teil des Rechtsvorgangs: Vor der Adoption bestätigt der leibliche Vater, wer die Kinder sind. Alter hält beides für möglich.
 
 **10 Jakobs Augen sind schwach, und er küsst und umarmt die Enkel.**
 Anders als bei Isaak (27,1) hängt an der Blindheit nicht die ganze Handlung. Sie erklärt nur nachträglich Jakobs Frage (Luzzatto). Kuss und Umarmung bekräftigen nach Sarna auch die Annahme der Enkel.
@@ -45,7 +45,7 @@ So läge die rechte Hand, Zeichen von Kraft und Vorrang, von selbst auf Manasse.
 
 **14 Jakob legt die rechte Hand auf Efraim, den Jüngeren.**
 Anders als Isaak, der im Ungewissen blieb, weiß Jakob genau, wen er segnet (Daʿat Mikra). Alter sieht in dieser Geste ein Leitthema der Genesis zusammengefasst, den Vorzug des Jüngeren.
-- *Was bedeutet das seltene Verb für die Handbewegung?* Der Sinn ist klar, die Herkunft nicht (Sarna). Onkelos und Raschi leiten es von „Einsicht“ ab: Jakob handelt mit Bedacht (so auch Daʿat Mikra). Raschbam denkt an „verdrehen“. Luzzatto bevorzugt „töricht machen“: Für Zuschauer sah es aus, als wüssten die Hände nicht, was sie tun.
+- *Was bedeutet das seltene Verb für die Handbewegung?* Der Sinn ist klar, die Herkunft nicht (Sarna). Onkelos und Raschi leiten es von „Einsicht“ ab: Jakob handelt mit Bedacht (so auch Daʿat Mikra). Raschbam denkt an „verdrehen“. Luzzatto (nach seinem Schüler J. Pardo) bevorzugt „töricht machen“: Für Zuschauer sah es aus, als wüssten die Hände nicht, was sie tun.
 - *Hat er die Arme gekreuzt?* Daʿat Mikra geht davon aus, führt aber auch Rabbenu Bachja an: Jakob habe die Enkel umgestellt, nicht die Hände.
 
 **15 Er segnet Josef im Namen des Gottes, der ihn geführt hat.**

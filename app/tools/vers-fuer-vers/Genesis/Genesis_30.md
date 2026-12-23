@@ -55,7 +55,7 @@ Gemeint ist ihr Zelt, denn jede der Frauen hatte ein eigenes (Luzzatto, Daʿat M
 
 **17–18 Issachar: „Gott hat mir meinen Lohn gegeben.“**
 Gott erhört Lea. Nach dem Text führt also nicht die Pflanze zur Geburt, sondern Gott. In dem Namen steckt das Wort „Lohn“.
-- *Lohn wofür?* Lea nennt die Übergabe ihrer Magd. Der Leser denkt an die „gemietete“ Nacht. Luzzatto meint, dies sei auch für Lea der eigentliche Anlass gewesen, sie habe aber den würdigeren Grund ausgesprochen. Darum werde die Geschichte der Dudaim überhaupt erzählt. Nach Alter und Sarna stehen beide Erklärungen nebeneinander. Alter schließt daraus, dass solche Namensdeutungen mit Anklängen spielen und keine genaue Herkunft angeben wollen.
+- *Lohn wofür?* Lea nennt die Übergabe ihrer Magd. Der Leser denkt an die „gemietete“ Nacht. Luzzatto meint, dies sei auch für Lea der eigentliche Anlass gewesen, sie habe aber den würdigeren Grund ausgesprochen. Darum werde (so sein Schüler E. E. Igel) die Geschichte der Dudaim überhaupt erzählt. Nach Alter und Sarna stehen beide Erklärungen nebeneinander. Alter schließt daraus, dass solche Namensdeutungen mit Anklängen spielen und keine genaue Herkunft angeben wollen.
 
 **19–20 Sebulon: ein gutes Geschenk.**
 Auch dieser Name erhält zwei Erklärungen. Die erste beruht nur auf einem ähnlichen Klang („sebed“). Nach sechs Söhnen hofft Lea noch einmal, dass ihr Mann sich ihr zuwendet, wie schon bei Levi (29,34; Sarna, Alter).
@@ -121,7 +121,7 @@ An der Tränke kamen die Tiere zusammen und paarten sich (Luzzatto). Es ist ein 
 
 **40 Jakob bildet eigene Herden.**
 Der Satz ist dunkel, wie Daʿat Mikra einräumt.
-- *Was tut er?* Luzzatto und Daʿat Mikra folgen Raschi. Jakob trennt die gefleckten Jungtiere ab und lässt sie vor den übrigen hergehen, damit diese sie vor Augen haben. Zugleich paaren sich so die Gefleckten untereinander, was noch mehr gefleckte Junge erwarten lässt (Luzzatto). Eine andere Erklärung in Daʿat Mikra versteht „das Gesicht der Herde“ als ihre besten Tiere.
+- *Was tut er?* Luzzatto und Daʿat Mikra folgen Raschi. Jakob trennt die gefleckten Jungtiere ab und lässt sie vor den übrigen hergehen, damit diese sie vor Augen haben. Zugleich paaren sich so die Gefleckten untereinander, was noch mehr gefleckte Junge erwarten lässt (Luzzatto nach seinem Schüler A. Ch. Mainster). Eine andere Erklärung in Daʿat Mikra versteht „das Gesicht der Herde“ als ihre besten Tiere.
 
 **41–42 Die Stäbe legt er nur für die kräftigen Tiere aus.**
 So bekommt Laban die schwachen und Jakob die starken. Gerade die kräftigen trugen eher die verborgene Anlage (Feliks bei Alter, ähnlich Sarna). Luzzatto denkt an die Zeit des Wurfs: kräftige Tiere werfen im Frühjahr, schwache Junge kommen im Herbst. Daʿat Mikra meint, die schwachen würden später brünstig.

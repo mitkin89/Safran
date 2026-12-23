@@ -104,7 +104,7 @@ Diesmal fehlt in der Frage „mein Sohn“. Esau stellt gerade dieses Wort an de
 - *Warum nimmt er den Segen nicht zurück?* Ein ausgesprochener Segen wirkt nach damaliger Vorstellung von selbst weiter (Sarna). Luzzatto erklärt es anders: Isaak erkennt am Gelingen, dass Gott es so gewollt hat, und zürnt Jakob nicht. Ähnlich Daʿat Mikra.
 
 **34 Esau schreit laut und bitter: „Segne auch mich, mein Vater!“**
-Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esau (Sarna).
+Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto nach seinem Schüler J. Jare). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esau (Sarna).
 
 **35 „Dein Bruder kam mit List und nahm deinen Segen.“**
 Isaak spricht den Betrug aus. Der Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.

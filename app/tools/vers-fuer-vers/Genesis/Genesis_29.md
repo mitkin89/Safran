@@ -59,7 +59,7 @@ Jakob hatte aus Zuneigung zu Rahel begonnen, die Herde zu hüten (Luzzatto, nach
 Der Einschub erklärt, was danach geschieht (Luzzatto, Sarna). „Lea“ kann „Kuh“ oder „Herrin“ bedeuten (Sarna). Daʿat Mikra bevorzugt „Herrin“.
 
 **17 Leas Augen sind „rakhot“, Rahel ist schön von Gestalt und Aussehen.**
-- *Schwache oder sanfte Augen?* Luzzatto: empfindlich und schwach. Der Hinweis soll verhindern, dass man Jakobs Zurückhaltung mit einem schlechten Charakter Leas erklärt. Sarna meint fehlenden Glanz, keine Sehschwäche. Daʿat Mikra folgt Onkelos und Saadja: Die Augen waren schön, bei Rahel aber war es die ganze Erscheinung. Alter lässt die Frage offen, hält jedoch „glanzlos“ für geraten, da das Wort sonst nie so gebraucht wird.
+- *Schwache oder sanfte Augen?* Luzzatto: empfindlich und schwach. Der Hinweis soll (so sein Schüler E. E. Igel) verhindern, dass man Jakobs Zurückhaltung mit einem schlechten Charakter Leas erklärt. Sarna meint fehlenden Glanz, keine Sehschwäche. Daʿat Mikra folgt Onkelos und Saadja: Die Augen waren schön, bei Rahel aber war es die ganze Erscheinung. Alter lässt die Frage offen, hält jedoch „glanzlos“ für geraten, da das Wort sonst nie so gebraucht wird.
 
 **18 Jakob bietet sieben Jahre Arbeit für Rahel.**
 Er bestimmt Dauer, Namen und Rang der Tochter genau, was ihm am Ende nichts nützt (Alter).

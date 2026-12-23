@@ -76,7 +76,7 @@ In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch
 - *Welche Zeit ist gemeint?* Anders als Sarna legt Kitchen sich fest: Aus den 400 bis 430 Jahren in Ägypten (15,13; Ex 12,40) und einem Auszug um 1260/1250 v. errechnet er Jakobs Ankunft um 1690/1680 v.
 
 **21 Josef siedelt die Bevölkerung um.**
-- *Wohin?* In die Städte können die Bauern kaum gezogen sein, denn jemand muss die Felder bestellen (Alter). Luzzatto und Alter verstehen den Ausdruck als „nach Städten geordnet“. Luzzatto sieht darin Rücksicht: Wer in einer Stadt zusammenlebte, blieb beisammen. Auch Daʿat Mikra denkt an Gruppen, die von einer Stadt in eine andere kamen.
+- *Wohin?* In die Städte können die Bauern kaum gezogen sein, denn jemand muss die Felder bestellen (Alter). Luzzatto (nach seinem Schüler M. Ehrenreich) und Alter verstehen den Ausdruck als „nach Städten geordnet“. Luzzatto sieht darin Rücksicht: Wer in einer Stadt zusammenlebte, blieb beisammen. Auch Daʿat Mikra denkt an Gruppen, die von einer Stadt in eine andere kamen.
 - *Wozu?* Die Menschen sollten sich vom ererbten Boden lösen und wissen, dass er nun dem König gehört (Alter; Sarna vermutet Ähnliches). Daʿat Mikra hält auch eine Neuordnung der Landwirtschaft für möglich, etwa mit neuen Bewässerungsanlagen.
 
 **22 Nur das Land der Priester bleibt ausgenommen.**

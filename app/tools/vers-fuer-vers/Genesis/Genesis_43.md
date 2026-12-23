@@ -5,7 +5,7 @@ Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worte
 Der Hunger zwingt die Familie zu einer zweiten Reise nach Ägypten. Juda übernimmt die Verantwortung für Benjamin, und Jakob lässt ihn schließlich ziehen. In Ägypten erwartet die Brüder kein Verhör, sondern ein Festmahl. Dass der Gastgeber ihr Bruder Josef ist, wissen sie noch immer nicht.
 
 **1–2 Der Hunger hält an, das Getreide geht zu Ende, und Jakob schickt die Söhne erneut los.**
-Ganz verbraucht war der Vorrat nicht. Sonst hätten Frauen und Kinder während der Reise nichts zu essen gehabt (Luzzatto, ähnlich Sarna).
+Ganz verbraucht war der Vorrat nicht. Sonst hätten Frauen und Kinder während der Reise nichts zu essen gehabt (Luzzatto nach seinem Schüler J. Jare, ähnlich Sarna).
 - *Warum wartet Jakob so lange?* Daʿat Mikra führt einen Midrasch an: Juda riet den Brüdern, den Vater nicht zu drängen, bis das Brot ausgehe. Sarna sieht es ähnlich: Die Söhne wissen, dass der Hunger Jakobs Widerstand brechen wird.
 
 **3–5 Juda erinnert daran, dass sie ohne Benjamin nicht vor „den Mann“ treten dürfen.**

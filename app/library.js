@@ -1072,7 +1072,8 @@
   });
   const bavliInterlinearUI = window.BavliInterlinear.create({
     $,esc,getView:()=>view,chapterOf:s=>apChap(s),portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),remember:()=>rememberKinds(),
-    has:title=>entries.some(e=>e.title===title),open:(title,chapter)=>jumpTo(title+' '+chapter),
+    has:(title,version)=>entries.some(e=>e.title===title&&e.versionTitle===version),
+    open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({

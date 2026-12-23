@@ -53,7 +53,7 @@ Nicht einmal eine kleine Verletzung ist erlaubt (Daʿat Mikra, nach dem Midrasch
 
 **13 Ein Widder wird an Isaaks Stelle geopfert.**
 Einen Befehl dazu gibt es nicht. Abraham versteht das unerwartete Tier als Hinweis (Sarna). Seine Worte aus Vers 8 sind eingetroffen; das Tier war herrenlos, sonst hätte er es nicht opfern dürfen (Daʿat Mikra).
-- *Was bedeutet das schwierige Wort „achar“?* Luzzatto übersetzt „danach“: Abraham sah einen Widder, der sich dann im Dickicht verfing. Alter liest mit vielen alten Textzeugen „echad“, also „einen Widder“; im Hebräischen sehen die Wörter fast gleich aus. Sarna nennt beide Lesarten, Daʿat Mikra stellt mehrere Deutungen nebeneinander, darunter „hinter“ dem Dickicht.
+- *Was bedeutet das schwierige Wort „achar“?* Luzzatto (nach seinem Schüler M. Ehrenreich) übersetzt „danach“: Abraham sah einen Widder, der sich dann im Dickicht verfing. Alter liest mit vielen alten Textzeugen „echad“, also „einen Widder“; im Hebräischen sehen die Wörter fast gleich aus. Sarna nennt beide Lesarten, Daʿat Mikra stellt mehrere Deutungen nebeneinander, darunter „hinter“ dem Dickicht.
 
 **14 Abraham nennt den Ort „Der Ewige sieht“.**
 Der Name erinnert an die Antwort, die er Isaak gegeben hatte (Sarna, Daʿat Mikra). Daran schließt sich ein Sprichwort über den Berg an.

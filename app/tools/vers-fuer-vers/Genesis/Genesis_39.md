@@ -41,7 +41,7 @@ Auf seine Gründe geht sie nicht ein, sie setzt auf Ausdauer (Sarna).
 - *Was heißt „bei ihr zu liegen, mit ihr zu sein“?* Vielleicht verlangt sie nun weniger, am Ende nur noch seine Gesellschaft. „Mit ihr sein“ kann aber auch den Beischlaf umschreiben. Sarna lässt beides zu, Daʿat Mikra übernimmt die zweite Erklärung. Luzzatto versteht wörtlich: Josef mied sogar ihre Nähe, vielleicht aus Sorge um die eigene Standhaftigkeit.
 
 **11 Eines Tages kommt Josef ins Haus, und niemand vom Gesinde ist dort.**
-Luzzatto gibt eine Erklärung wieder, nach der es ein Tag wie jeder andere war. Daʿat Mikra führt dagegen Josephus an: Alle waren bei einem öffentlichen Fest. Ganz leer war das Anwesen wohl nicht (Luzzatto, Sarna).
+Luzzatto gibt eine Erklärung wieder, nach der es ein Tag wie jeder andere war. Daʿat Mikra führt dagegen Josephus an: Alle waren bei einem öffentlichen Fest. Ganz leer war das Anwesen wohl nicht (Luzzatto nach seinem Schüler E. E. Igel, Sarna).
 - *Welche Arbeit hat er zu tun?* Eine alte Auslegung denkt an die Abrechnungen des Hauses (Daʿat Mikra, Sarna). Sarna erwähnt auch eine talmudische Deutung: Josef war schon bereit nachzugeben, bis ihm das Bild seines Vaters erschien.
 
 **12 Sie packt ihn am Gewand. Er lässt es zurück und flieht.**
@@ -72,7 +72,7 @@ Jetzt spricht sie vom „hebräischen Sklaven“, um die Anmaßung zu betonen. V
 Es liegt auf dem Anwesen seines Herrn (vgl. 40,3; Sarna, Daʿat Mikra). Haftstrafen kennt das übrige altorientalische Recht nicht, in Ägypten sind sie gut bezeugt (Sarna).
 - *Warum wird er nicht hingerichtet?* Daʿat Mikra hält es für wahrscheinlich, dass Potifar seiner Frau nicht glaubte. Sarna erwägt solche Zweifel oder besondere Zuneigung zu Josef. Luzzatto nennt zwei Ansichten: Potifar war unsicher (Ibn Esra), oder er wusste um Josefs Unschuld und wollte seine Frau decken.
 - *Was bedeutet „Sohar“?* Das Wort für das Gefängnis steht nur in dieser Erzählung. Luzzatto hält es mit Ibn Esra für ägyptisch. Sarna denkt an einen runden, umschlossenen Bau, schließt ein Fremdwort aber nicht aus.
-- *Wohin gehört „und er war dort im Gefängnis“?* Luzzatto zieht den Satz zu V. 21: Während Josef dort war, stand der Ewige ihm bei. Alter und Sarna folgen ihm.
+- *Wohin gehört „und er war dort im Gefängnis“?* Luzzatto (nach seinem Schüler Sch. Modena) zieht den Satz zu V. 21: Während Josef dort war, stand der Ewige ihm bei. Alter und Sarna folgen ihm.
 
 **21 Auch im Gefängnis ist der Ewige mit Josef.**
 Hier kann sich Josef noch durch keine Leistung empfehlen. Darum braucht er zuerst Gottes Güte (Sarna). Luzzatto unterscheidet: „Güte“ geht vom Liebenden aus, „Gunst“ haftet am Geliebten. Daʿat Mikra sieht einen Vorklang des Auszugs, bei dem Gott dem Volk Gunst bei den Ägyptern gibt (Ex 3,21).

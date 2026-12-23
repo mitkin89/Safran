@@ -11,9 +11,14 @@
   // Mechilta: ein Werk mit Traktaten (Dateien mekhilta-wuensche/<Traktat>.js), „Seite“ = Kapitel
   const MEKHILTA = 'Mekhilta DeRabbi Yishmael', mekhilta = ['Pischa', 'Vayehi Beshalach', 'Shirah', 'Vayassa', 'Amalek', 'Bachodesh', 'Nezikin', 'Kaspa', 'Shabbata'];
   // Apokryphen, deren griechischer Text (Rahlfs) mit Kautzschs Übersetzung verbunden ist (Dateien kautzsch-il/<Titel>.js), „Seite“ = Kapitel
-  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV', 'Weisheit Salomos (Septuaginta)', 'Esdras I (Septuaginta)'];
+  const apocrypha = ['Das Buch Baruch', 'Der Brief Jeremias', 'Das dritte Buch der Makkabäer', 'Die Psalmen Salomos', 'Prayer of Manasseh', 'Makkabäer I', 'Makkabäer II', 'Makkabäer IV', 'Weisheit Salomos (Septuaginta)', 'Esdras I (Septuaginta)', 'Judit (Septuaginta)', 'Susanna (Septuaginta)', 'Bel und der Drache (Septuaginta)'];
   // Eigene Titel wegen abweichender Verszählung: Kautzschs Ausgabe verweist auf den griechischen Text, dort steht die Zuordnung
-  const greekTitle = { 'The Wisdom of Solomon': 'Weisheit Salomos (Septuaginta)', 'Das dritte Buch Esra': 'Esdras I (Septuaginta)' };
+  const greekTitle = { 'The Wisdom of Solomon': 'Weisheit Salomos (Septuaginta)', 'Das dritte Buch Esra': 'Esdras I (Septuaginta)', 'Book of Judith': 'Judit (Septuaginta)', 'The Book of Susanna': 'Susanna (Septuaginta)' };
+  // Griechische Fassungen, zu denen Safran Kautzschs Übersetzung hat; „Seite“ der zweiten Fassung mit Zusatz
+  const RAHLFS = 'Septuaginta (Rahlfs)', THEODOTION = 'Septuaginta (Rahlfs, Theodotion)';
+  const greekVersions = title => title === 'Susanna (Septuaginta)' ? { [THEODOTION]: '' } : title === 'Bel und der Drache (Septuaginta)' ? { [THEODOTION]: '', [RAHLFS]: ' LXX' } : { [RAHLFS]: '' };
+  // „Zusätze zu Daniel“ 2 = Bel nach der alten Septuaginta, 3 = nach Theodotion
+  const greekTarget = (title, chapter) => title === 'Zusätze zu Daniel' ? (chapter === 2 || chapter === 3 ? ['Bel und der Drache (Septuaginta)', 1, chapter === 2 ? RAHLFS : THEODOTION] : null) : greekTitle[title] ? [greekTitle[title], chapter, Object.keys(greekVersions(greekTitle[title]))[0]] : null;
   const ALIAS = { 'Makkabäer III': 'Das dritte Buch der Makkabäer' }; // Sammeltitel aus library-works.js
   // Midraschwerke ohne Traktate: Dateien midrasch-wuensche/<Werk>_<n>.js zu je 25 Kapiteln
   const midrash = { 'Bereshit Rabbah': 'Wünsche (1881)', 'Shemot Rabbah': 'Wünsche (1882)' };
@@ -142,7 +147,7 @@
       const name = file(t);
       if (apocrypha.includes(t)) {
         const pages = expand(await host.load('kautzsch-il/' + name + '.js', () => g.KAUTZSCH_IL && g.KAUTZSCH_IL[name]), t, null, 'kautzsch').pages;
-        return pages[page] && { page: pages[page], near: [] };
+        return pages[page] && { page: pages[page], near: [], versions: Object.fromEntries(Object.entries(greekVersions(t)).map(([v, suffix]) => [v, pages[page + suffix]])), suffix: greekVersions(t) };
       }
       const [raw, base] = await Promise.all([host.load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]),
         withPinner(t, page) ? host.load('bavli-il-data.js', () => g.BAVLI_IL) : null,
@@ -180,9 +185,9 @@
     // Auf der Seite von Kautzschs Ausgabe: Knopf zum selben Kapitel des griechischen Textes
     function pointer(root) {
       root.querySelectorAll('.gil-notice').forEach(n => n.remove());
-      const view = getView(), target = greekTitle[view?.group?.title], p = target && view.sections?.[view.idx]?.path;
-      if (!target || !host.open || p?.length !== 1 || !Number.isInteger(p[0]) || !host.has?.(target)) return;
-      note(root, () => host.open(target, p[0] + 1));
+      const view = getView(), p = view?.sections?.[view.idx]?.path; if (!host.open || p?.length !== 1 || !Number.isInteger(p[0])) return;
+      const target = greekTarget(view.group?.title, p[0] + 1); if (!target || !host.has?.(target[0], target[2])) return;
+      note(root, () => host.open(...target));
     }
     function note(root, run) {
       const box = document.createElement('p'), add = document.createElement('button'); box.className = 'gil-notice muted'; add.type = 'button'; add.className = 'gil-add';
@@ -196,27 +201,30 @@
       root.querySelectorAll('.gil-notice, .illeg').forEach(n => n.remove());
       if (!use.length) return;
       // Apokryphen öffnen meist nur mit der Übersetzung: ohne griechische Spalte gibt es nichts zu unterlegen, also anbieten
-      if (apo() && !root.querySelector('.cell[data-gt]')) {
+      const wanted = apo() ? greekVersions(t) : null, fits = cell => !wanted || cell.dataset.gv in wanted;
+      if (apo() && ![...root.querySelectorAll('.cell[data-gt]')].some(fits)) {
         $('#ilBtn').classList.remove('on');
-        const version = view.group.versions?.find(v => v.language === 'Greek' && /Rahlfs\)/.test(v.versionTitle || '')); if (!version) return;
+        const version = view.group.versions?.find(v => v.language === 'Greek' && (v.versionTitle || '') in wanted); if (!version) return;
         note(root, async () => { view.selected.add(version.rel); host.remember?.(); await host.reload(view); }); return;
       }
       const loaded = await load(t, page), data = loaded?.page;
       if (token !== generation || getView() !== view || pageOf(view) !== page || !data) return;
-      const rows = rowsOf(data, use, page, loaded.near);
+      const rows = rowsOf(data, use, page, loaded.near), linesOf = wanted ? Object.fromEntries(Object.entries(loaded.versions).filter(([, d]) => d).map(([v, d]) => [v, rowsOf(d, use, page + loaded.suffix[v])])) : null;
       // Goldschmidt druckt die Mischna in Großbuchstaben; angezeigt wird wie in der Mischna die übliche Schreibung
       const recase = g.MishnahGermanInterlinear?.recaseGroups;
       if (recase) rows.forEach((groups, r) => { const own = groups.filter(x => x.version === 'goldschmidt').sort((x, y) => x.order - y.order); if (own.length) rows[r] = [...recase(own), ...groups.filter(x => x.version !== 'goldschmidt')]; }); let done = 0, failed = 0;
       const letters = apo() ? greek : consonants;
       for (const cell of root.querySelectorAll(apo() ? '.cell[data-gt]' : '.cell[data-k="he"][data-rel]')) {
+        if (!fits(cell)) continue;
+        const text = wanted ? loaded.versions[cell.dataset.gv] : data, lines = wanted ? linesOf[cell.dataset.gv] : rows; if (!text) continue;
         const label = cell.dataset.maccLabel || cell.closest('.row')?.dataset.l, txt = cell.querySelector('.txt'), r = Number(label) - 1;
-        if (!txt || !data.he[r]) continue;
+        if (!txt || !text.he[r]) continue;
         if (txt.classList.contains('gil')) { done++; continue; }
-        const expected = data.he[r].map(([, w]) => letters(w));
+        const expected = text.he[r].map(([, w]) => letters(w));
         const shown = (() => { const c = txt.cloneNode(true); c.querySelectorAll('.note, sup').forEach(n => n.remove()); c.querySelectorAll('br').forEach(n => n.replaceWith(' ')); return c.textContent.trim().split(/\s+/).map(letters); })();
         if (!expected.some(Boolean) || shown.length !== expected.length || shown.some((w, i) => w !== expected[i])) { failed++; continue; } // andere Textfassung: nichts zuordnen
         const words = split(txt); if (words.length !== expected.length) { failed++; continue; }
-        render(txt, words, rows[r], r); done++;
+        render(txt, words, lines[r], r); done++;
       }
       if (!done && !failed) return;
       const states = new Set(use.flatMap(v => (data[v] || []).map(x => x.status))), notice = document.createElement('p'); notice.className = 'gil-notice muted';
@@ -255,6 +263,6 @@
     });
     return { active, refresh, pointer: () => pointer($('#rOut')), menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { greekTitle, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  const api = { greekTitle, greekVersions, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);

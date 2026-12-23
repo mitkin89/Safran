@@ -55,10 +55,10 @@ Das ist die eigentliche Probe. Sie könnten gehen und den Bruder zurücklassen, 
 
 **18 Juda tritt vor und bittet um Gehör.**
 Es beginnt die längste Rede der Genesis. Ihr Ziel ist Judas Angebot am Schluss. Rückblick und Sorge um den Vater bereiten es vor (Sarna). Vom Becher schweigt sie ganz (Daʿat Mikra, Sarna). „Vater“ kommt vierzehnmal vor, denn auf ihn soll Josef Rücksicht nehmen (Daʿat Mikra).
-- *„Du bist wie Pharao“:* Luzzatto versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich.
+- *„Du bist wie Pharao“:* Luzzatto (nach seinem Schüler A. Ch. Mainster) versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich.
 
 **19 Juda erinnert daran, dass Josef nach Vater und Bruder gefragt hat.**
-- *Hat Josef wirklich gefragt?* Luzzatto: Nein, er warf ihnen Spionage vor und brachte sie so zum Reden. Juda stellt es klug anders dar, um harte Worte nicht zu wiederholen. Sarna und Daʿat Mikra meinen dagegen, die Frage sei gestellt und in Kapitel 42 nur ausgelassen worden. Luzzatto erwähnt diese Ansicht ebenfalls, aber als die seines Sohnes.
+- *Hat Josef wirklich gefragt?* Luzzatto (nach seinem Schüler A. Ch. Mainster): Nein, er warf ihnen Spionage vor und brachte sie so zum Reden. Juda stellt es klug anders dar, um harte Worte nicht zu wiederholen. Sarna und Daʿat Mikra meinen dagegen, die Frage sei gestellt und in Kapitel 42 nur ausgelassen worden. Luzzatto erwähnt diese Ansicht ebenfalls, aber als die seines Sohnes.
 
 **20 Er beschreibt den alten Vater und den Jüngsten, den dieser liebt.**
 Die Worte „alt“, „klein“ und „Kind des Alters“ sollen Mitgefühl wecken (Daʿat Mikra). Dass der Vater einen Sohn vorzieht, spricht Juda offen aus. Der alte Groll darüber ist der Sorge um ihn gewichen (Alter).

@@ -39,7 +39,7 @@ Er beginnt sein Gebet mit Worten, die Gott in Bet-El und in Haran zu ihm gesproc
 
 **11 „Ich bin zu gering für all die Güte.“**
 Jakob hält sich der Wohltaten Gottes nicht für würdig (Daʿat Mikra, Sarna). Einst ging er nur mit einem Stab über den Jordan, jetzt füllt sein Besitz zwei Lager.
-- *Wie führt das zur Bitte?* Luzzatto bietet zwei Wege an. Jakob hat schon mehr als genug bekommen und muss Gott dennoch weiter bemühen. Oder: Alle Güte wäre vergeblich, wenn Esau ihn nun erschlüge.
+- *Wie führt das zur Bitte?* Luzzatto bietet zwei Wege an. Jakob hat schon mehr als genug bekommen und muss Gott dennoch weiter bemühen. Oder (so sein Schüler J. A. Osimo): Alle Güte wäre vergeblich, wenn Esau ihn nun erschlüge.
 
 **12 „Rette mich aus der Hand meines Bruders.“**
 Jetzt spricht Jakob die Angst offen aus. „Mutter samt Kindern“ ist eine feste Wendung für besonders grausames Töten (Luzzatto, vgl. Hos 10,14). Daʿat Mikra führt daneben eine Erklärung an, die an die Mutter denkt, die ihre Kinder mit dem eigenen Körper schützt.
