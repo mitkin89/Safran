@@ -1,0 +1,672 @@
+{
+ "mp": [
+  {
+   "stelle": "42:7",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:7",
+    "Ps 142:8"
+   ]
+  },
+  {
+   "stelle": "42:8",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:8",
+    "Isa 48:9"
+   ]
+  },
+  {
+   "stelle": "42:9",
+   "woerter": [
+    1
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 41:20",
+    "Isa 41:22",
+    "Isa 42:9",
+    "Isa 48:3",
+    "Isa 65:16",
+    "Isa 65:17"
+   ]
+  },
+  {
+   "stelle": "42:10",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Isa 42:10",
+    "Ps 33:3",
+    "Ps 40:4",
+    "Ps 96:1",
+    "Ps 98:1",
+    "Ps 144:9",
+    "Ps 149:1"
+   ]
+  },
+  {
+   "stelle": "42:10",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:11",
+   "woerter": [
+    10
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Num 23:9",
+    "Deut 32:42",
+    "Josh 15:9",
+    "2Chr 25:12",
+    "Isa 40:21",
+    "Isa 41:4",
+    "Isa 41:26",
+    "Isa 42:11",
+    "Isa 48:16",
+    "Ezek 17:22",
+    "Prov 8:23",
+    "Song 4:8",
+    "Eccl 3:11"
+   ]
+  },
+  {
+   "stelle": "42:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:13",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:13",
+   "woerter": [
+    4
+   ],
+   "note": "כ",
+   "de": "20-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "42:13",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:13",
+    "Job 15:25"
+   ]
+  },
+  {
+   "stelle": "42:14",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:16",
+    "Ezek 36:12"
+   ]
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    13
+   ],
+   "note": "ז",
+   "de": "Siebenmal mit Qamets.",
+   "belege": [
+    "Gen 1:5",
+    "Isa 42:16",
+    "Isa 59:9",
+    "Mic 7:9",
+    "Job 12:22",
+    "Job 24:14",
+    "Zeph 3:5"
+   ],
+   "bemerkung": "Unter der Zahl steht ein Qamets-Zeichen."
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 19:6",
+    "Exod 35:1",
+    "Deut 1:1",
+    "Isa 42:16",
+    "Zech 8:16"
+   ]
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 6:7",
+    "Isa 42:16"
+   ]
+  },
+  {
+   "stelle": "42:17",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:17",
+    "Ps 106:19"
+   ]
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:18",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:19",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "42:20",
+   "woerter": [
+    1
+   ],
+   "note": "ראות ק",
+   "de": "Zu lesen (Qere): „ראות“.",
+   "belege": []
+  },
+  {
+   "stelle": "42:20",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Exod 7:4",
+    "Deut 21:18",
+    "Josh 1:18",
+    "Isa 42:20"
+   ]
+  },
+  {
+   "stelle": "42:22",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:22",
+    "Ezek 21:35"
+   ]
+  },
+  {
+   "stelle": "42:23",
+   "woerter": [
+    5
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "42:24",
+   "woerter": [
+    3
+   ],
+   "note": "למשסה ק",
+   "de": "Zu lesen (Qere): „למשסה“.",
+   "belege": []
+  },
+  {
+   "stelle": "42:25",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 20:10",
+    "Isa 42:25"
+   ]
+  },
+  {
+   "stelle": "42:25",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:25",
+    "Ps 145:6"
+   ]
+  },
+  {
+   "stelle": "42:25",
+   "woerter": [
+    10
+   ],
+   "note": "ל וכל שם אנש דכות",
+   "de": "Einmalig; und jeder Personenname (Jada) ebenso.",
+   "belege": []
+  },
+  {
+   "stelle": "43:2",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 43:2",
+    "Ps 89:26"
+   ]
+  },
+  {
+   "stelle": "43:2",
+   "woerter": [
+    15
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:2",
+    "Jer 48:45",
+    "Joel 1:19"
+   ]
+  },
+  {
+   "stelle": "43:4",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:4",
+    "Jer 3:19",
+    "Jer 42:12"
+   ],
+   "bemerkung": "Jer 3,19 steht das Wort mit Segol."
+  },
+  {
+   "stelle": "43:5",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:5",
+    "Ps 75:7",
+    "Ps 107:3"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 13:10",
+    "Isa 16:3",
+    "Isa 43:6"
+   ]
+  },
+  {
+   "stelle": "43:6",
+   "woerter": [
+    10
+   ],
+   "note": "ל מל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "43:8",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסו",
+   "de": "Zweimal am Versanfang.",
+   "belege": [
+    "Isa 43:8",
+    "Jer 51:10"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "42:15",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "לאיים ב קמצין",
+     [],
+     "Zweimal mit Qamets."
+    ],
+    [
+     "ושמתי נהרות לאיים",
+     [
+      "Isa 42:15"
+     ]
+    ],
+    [
+     "גמול ישלם",
+     [
+      "Isa 59:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    16,
+    17
+   ],
+   "teile": [
+    [
+     "אלה הדברים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ואתם תהיו לי",
+     [
+      "Exod 19:6"
+     ]
+    ],
+    [
+     "ויקהל משה את כל",
+     [
+      "Exod 35:1"
+     ]
+    ],
+    [
+     "אלה הדברים אשר דבר דראש פסוק",
+     [
+      "Deut 1:1"
+     ],
+     "Am Versanfang."
+    ],
+    [
+     "עשיתם ולא עזבתים",
+     [
+      "Isa 42:16"
+     ]
+    ],
+    [
+     "אשר תעשו דתרי עשר",
+     [
+      "Zech 8:16"
+     ],
+     "Im Zwölfprophetenbuch."
+    ],
+    [
+     "וחד ואלה הדברים אשר דבר יהוה",
+     [
+      "Jer 30:4"
+     ],
+     "Und einmal „ואלה הדברים“."
+    ]
+   ]
+  },
+  {
+   "stelle": "42:16",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "עשיתם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי נחמתי כי עשיתם",
+     [
+      "Gen 6:7"
+     ]
+    ],
+    [
+     "והולכתי עורים בדרך",
+     [
+      "Isa 42:16"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "Und einmal „ועשיתם“:"
+    ],
+    [
+     "ועשיתם לעץ אחד והיו",
+     [
+      "Ezek 37:19"
+     ]
+    ],
+    [
+     "ל וחס",
+     [],
+     "Einmalig, und defektiv geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "42:23",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "וישמע ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וישמע אליכם",
+     [
+      "Judg 9:7"
+     ]
+    ],
+    [
+     "מי בכם יאזין זאת",
+     [
+      "Isa 42:23"
+     ]
+    ],
+    [
+     "וישמע את דברו",
+     [
+      "Jer 23:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "42:25",
+   "woerter": [
+    5
+   ],
+   "bemerkung": "Der Anfang von נוראותיך ist verkleckst.",
+   "teile": [
+    [
+     "ועזוז ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מלחמה",
+     [
+      "Isa 42:25"
+     ]
+    ],
+    [
+     "נוראותיך יאמרו",
+     [
+      "Ps 145:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:2",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "ובנהרות ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי תעבר במים",
+     [
+      "Isa 43:2"
+     ]
+    ],
+    [
+     "ושמתי בים",
+     [
+      "Ps 89:26"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:8",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "הוציא ב ראש פסוק וסימנהון",
+     [],
+     "Zweimal am Versanfang, und dies sind ihre Merkworte:"
+    ],
+    [
+     "הוציא עם עור ועינים יש",
+     [
+      "Isa 43:8"
+     ]
+    ],
+    [
+     "הוציא יהוה את צדקותינו",
+     [
+      "Jer 51:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "43:16",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite.",
+   "teile": [
+    [
+     "ובמים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ובמים עזים נתיבה",
+     [
+      "Isa 43:16"
+     ]
+    ],
+    [
+     "ומולדותיך ביום",
+     [
+      "Ezek 16:4"
+     ]
+    ],
+    [
+     "ובמים רבים",
+     [
+      "Isa 23:3"
+     ]
+    ]
+   ]
+  }
+ ]
+}

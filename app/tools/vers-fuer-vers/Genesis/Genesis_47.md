@@ -5,111 +5,131 @@ Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen. I
 Jakobs Familie erhält vom Pharao die Erlaubnis, in Goschen zu wohnen. Dann folgt ein Bericht über Josefs Maßnahmen in der Hungersnot: Geld, Vieh, Land und Arbeitskraft der Ägypter gehen an die Krone über. Am Ende steht Jakob, der seinen Tod nahen fühlt und nicht in Ägypten begraben werden will.
 
 **1 Josef meldet dem Pharao die Ankunft der Familie.**
-Über ihn war die Einladung ergangen. Goschen nennt er schon jetzt, damit der König auf die spätere Bitte vorbereitet ist (Sarna). Daʿat Mikra führt eine Beobachtung Alschichs an: Josef sagt nicht, sie seien „zu mir“ gekommen, und erwähnt nur ihre Herden, nicht ihren Beruf. So vermeidet er den Anschein der Begünstigung.
+Über ihn war die Einladung ergangen. Goschen nennt er schon jetzt, damit der König auf die spätere Bitte vorbereitet ist (Sarna). Daʿat Mikra führt eine Beobachtung Alschichs an: Josef sagt nicht, sie seien „zu mir“ gekommen, und erwähnt nur ihre Herden, nicht ihren Beruf. Auch wohnen sie noch nicht in Goschen, sie warten dort auf Erlaubnis. So ehrt Josef den König und vermeidet den Anschein der Begünstigung.
+- *Was hat Ägypten davon?* Goschen lag an der Grenze zu Kanaan. Daʿat Mikra erwägt, dass eine treue Bevölkerung dort das Land vor Räubern aus der Wüste schützen konnte.
 
 **2 Fünf Brüder werden dem Pharao vorgestellt.**
-- *Nach welcher Auswahl?* Das hebräische Wort „mikze“ bedeutet eigentlich „vom Ende“. Luzzatto versteht es schlicht als „aus ihrer Mitte“, Sarna denkt an eine zufällige Auswahl. Alter hält für wahrscheinlich, dass Josef die ansehnlichsten nimmt. Der Midrasch, den Raschi aufnimmt, sagt das Gegenteil: die schwächsten, damit der König sie nicht zu Soldaten macht.
-- *Warum fünf?* Für Sarna ist es eine runde Zahl. Alter sieht darin eine der Zahlen, die in der Josefsgeschichte absichtlich wiederkehren (vgl. 43,34; 45,22; V. 24). Daʿat Mikra erwägt einen ägyptischen Brauch für Abordnungen.
+- *Nach welcher Auswahl?* Das hebräische Wort „mikze“ bedeutet eigentlich „vom Ende“. Luzzatto versteht es schlicht als „aus ihrer Mitte“, Sarna denkt an eine zufällige Auswahl. Alter hält für wahrscheinlich, dass Josef die ansehnlichsten nimmt. Er vergleicht Ri 18,2, wo die Daniten mit demselben Ausdruck fünf tüchtige Männer auswählen. Der Midrasch, den Raschi aufnimmt, sagt das Gegenteil: die schwächsten, damit der König sie nicht zu Soldaten macht. Genannt werden Ruben, Simeon, Levi, Issachar und Benjamin, deren Namen Mose in seinem Segen (Dtn 33) nicht wiederholt.
+- *Warum fünf?* Für Sarna ist es eine runde Zahl. Alter sieht darin eine der Zahlen, die in der Josefsgeschichte absichtlich wiederkehren (vgl. 43,34; 45,22; V. 24). Fünf ist auch die Hälfte der zehn Brüder, die Josef verkauft hatten. Daʿat Mikra erwägt einen ägyptischen Brauch für Abordnungen.
 
 **3 Der Pharao fragt nach ihrem Beruf, und sie nennen sich Hirten.**
-Josef hatte die Frage vorausgesehen (46,33), und die Brüder antworten, wie er es ihnen aufgetragen hat (Daʿat Mikra).
+Josef hatte die Frage vorausgesehen (46,33), und die Brüder antworten, wie er es ihnen aufgetragen hat (Daʿat Mikra). „Hirte“ steht im Hebräischen in der Einzahl. Vielleicht hat jeder für sich geantwortet, und alle sagten dasselbe (Daʿat Mikra).
 
 **4 Sie bitten darum, in Goschen wohnen zu dürfen.**
 Ohne Weide können sie von ihrem Beruf nicht leben. Deshalb suchen sie in Ägypten irgendein Auskommen (Luzzatto). Zuerst sprechen sie von einem Aufenthalt als Fremde, dann vom Wohnen (Alter). Das erste Wort bezeichnet ein Bleiben auf Zeit (Daʿat Mikra). Sarna verbindet es mit der Ankündigung an Abraham, seine Nachkommen würden Fremde sein (15,13).
+- *Was wurde aus diesem Satz?* Die Pessach-Haggada stützt auf ihn, dass Jakob nur vorübergehend bleiben wollte. Auf diese Zeit als Fremde berufen sich später mehrere Gebote: Man darf den Fremden nicht bedrücken und soll ihn lieben (Ex 22,20; 23,9; Lev 19,34; Dtn 10,19; Sarna).
+- *Warum reden sie zuerst vom Futter der Tiere?* Daʿat Mikra vergleicht Dtn 11,15: Auch dort kommt das Vieh vor dem Menschen.
 
 **5 Der Pharao antwortet nicht den Brüdern, sondern Josef.**
-- *Warum sagt er ihm, was Josef längst weiß?* Sarna versteht den Satz als amtliche Anerkennung: Die Familie darf im Land sein, und zwar Josef zuliebe, der nun für die Ausführung zuständig ist. Auch nach Daʿat Mikra wahrt der König damit Josefs Rang. Luzzatto hört in „zu dir“ die Aufforderung, den Verwandten zu helfen. Alter hält den überlieferten Text für gestört und folgt in Wortlaut und Reihenfolge der Verse 5–6 der griechischen Übersetzung.
+- *Warum sagt er ihm, was Josef längst weiß?* Sarna versteht den Satz als amtliche Anerkennung: Die Familie darf im Land sein, und zwar Josef zuliebe, der nun für die Ausführung zuständig ist. Auch nach Daʿat Mikra wahrt der König damit Josefs Rang. Luzzatto hört in „zu dir“ die Aufforderung, den Verwandten zu helfen. Josef hatte ja nur gemeldet, dass sie in Goschen seien, als brauchten sie ihn nicht. Das Werk „Orach Chajim“, das Daʿat Mikra anführt, versteht: Für Gäste, die deinetwegen kommen, musst du mich nicht um Erlaubnis bitten. Alter hält den überlieferten Text für gestört und folgt in Wortlaut und Reihenfolge der Verse 5–6 der griechischen Übersetzung. Sarnas Erklärung kommt ohne einen solchen Eingriff aus. Auch der knappe Ton passt für ihn zu einem Herrscher, der Abstand hält.
 
 **6 Er überlässt ihnen das beste Weideland und bietet Stellen als Aufseher an.**
-„Das Beste des Landes“ sind hier gute Weiden, nicht unbedingt bewässerte Äcker (Daʿat Mikra). Aufseher über die königlichen Herden sind aus ägyptischen Inschriften gut bekannt. Wer ein solches Amt hatte, genoss einen Schutz, den Fremde sonst nicht hatten (Sarna).
+„Das Beste des Landes“ sind hier gute Weiden, nicht unbedingt bewässerte Äcker (Daʿat Mikra). Aufseher über die königlichen Herden sind aus ägyptischen Inschriften gut bekannt. Ramses III. soll 3264 Männer für sein Vieh beschäftigt haben, überwiegend Fremde. Wer ein solches Amt hatte, genoss einen Schutz, den Fremde sonst nicht hatten (Sarna). Auch König David hatte Verwalter für seine Herden (1 Chr 27,29–31; Daʿat Mikra). Dasselbe Verb für „einsetzen“ kehrt in Ex 1,11 wieder. Dort setzt ein anderer Pharao Fronaufseher über Israel ein (Daʿat Mikra).
 - *Hat Josef die Brüder ernannt?* Daʿat Mikra bemerkt, dass davon nichts berichtet wird. Josef übergeht den Wunsch, der Grund bleibt offen.
 - *Warum besitzt der König Vieh, wenn Hirten verachtet sind?* Luzzatto führt Ibn Esra an, der an Pferde und Maultiere denkt. Falls der König aber, wie der Historiker Jost annahm, zu den aus Asien eingedrungenen Hirtenkönigen gehörte, kann er nach Luzzatto auch Schafe und Rinder besessen haben.
+- *Zum Hintergrund:* König Kamose von Theben erwähnt, dass seine Leute ihr Vieh im Norden weiden lassen konnten. Der Text entstand nach Kitchen kaum ein Jahrhundert nach der Zeit, in die er Josef und Jakob setzt. Er bestätigt das östliche Delta als Weideland.
 
 **7 Josef bringt seinen Vater zum Pharao, und Jakob segnet ihn.**
-Er kommt getrennt von den Brüdern, wohl um nicht als Bittsteller aufzutreten (Sarna). Daʿat Mikra fällt auf, dass Jakob sich weder verneigt noch „dein Knecht“ sagt.
-- *Gruß oder Segen?* Sarna versteht das Wort als Gruß, vermutlich mit dem Wunsch eines langen Lebens. Luzzatto erinnert daran, dass jeder Gruß einen Segen enthält. Alter hört beides: den Gruß, der einem König zusteht, und den Segen eines Erzvaters, der sich seiner Würde bewusst ist.
+Er kommt getrennt von den Brüdern, wohl um nicht als Bittsteller aufzutreten (Sarna). Daʿat Mikra fällt auf, dass Jakob sich weder verneigt noch „dein Knecht“ sagt. Auch Abraham tat das vor keinem König. Beide stehen für das Werk höher als die Herrscher ihrer Zeit.
+- *Gruß oder Segen?* Sarna versteht das Wort als Gruß, vermutlich mit dem Wunsch eines langen Lebens, wie er Königen galt (1 Kön 1,31). Er erinnert auch an den Segensspruch, den die Weisen für den Anblick eines nichtjüdischen Königs vorsehen (Berachot 58a). Luzzatto erinnert daran, dass jeder Gruß einen Segen enthält. Alter hört beides: den Gruß, der einem König zusteht, und den Segen eines Erzvaters, der sich seiner Würde bewusst ist.
 
 **8 Der Pharao fragt nach Jakobs Alter.**
 Mehr fragt er ihn nicht. Jakob sah ungewöhnlich alt aus (Daʿat Mikra nach Ramban). Sarna verweist auf die 110 Jahre, die in Ägypten als ideales Lebensalter galten.
+- *Eine Legende dazu:* Das jiddische Volksbuch Zeena u-Reena, das Daʿat Mikra anführt, erzählt von einer niedrigen Tür am Hof Abimelechs. Wer eintrat, musste sich vor einem Götzenbild bücken. Vor Abraham aber hob sich die Tür, und der Pharao war Zeuge. Als dasselbe nun bei Jakob geschah, hielt er ihn für Abraham und fragte nach seinem Alter.
 
 **9 Jakob nennt seine 130 Jahre wenige und schlechte.**
-Seine Ziele hat er erreicht, aber jedes Mal um den Preis von Streit, Angst oder Verlust (Alter). Daʿat Mikra zählt dazu die zwanzig Jahre bei Laban und die 22 Jahre der Trauer um Josef.
-- *Warum „Jahre meiner Fremdlingschaft“?* Sarna und Alter denken an Jakobs unstetes Leben oder an das Leben überhaupt als Wanderschaft. Luzzatto nennt mehrere Deutungen, darunter die seines Sohnes: Der Mensch ist bei Gott zu Gast und bestimmt nicht selbst, was ihm geschieht.
+Erstgeburt und Segen, Rahel, Söhne und Wohlstand: Seine Ziele hat er erreicht, aber jedes Mal um den Preis von Streit, Angst oder Verlust (Alter). Daʿat Mikra zählt dazu die zwanzig Jahre bei Laban und die 22 Jahre der Trauer um Josef. Abraham und Isaak starben „alt und satt“ (25,8; 35,29). Bei Jakob fehlt diese Wendung (49,33; Daʿat Mikra).
+- *Warum „Jahre meiner Fremdlingschaft“?* Sarna und Alter denken an Jakobs unstetes Leben oder an das Leben überhaupt als Wanderschaft. Daʿat Mikra verweist auf Lev 25,23 und Davids Gebet (1 Chr 29,15), nach denen alle Menschen auf der Erde nur Gäste sind. Luzzatto nennt mehrere Deutungen. I. S. Reggio findet einen Hinweis auf das Fortleben der Seele. Gesenius lässt nur die Kürze des Lebens gelten. Luzzattos Sohn erklärt: Der Mensch ist bei Gott zu Gast und bestimmt nicht selbst, was ihm geschieht.
 - *Worin reichen sie nicht an die Jahre der Väter heran?* Luzzatto bezieht es, wie Raschi, auf das Gute im Leben. Die Zahl könne nicht gemeint sein, denn Jakob kannte sein Ende nicht. Alter hört das Gefühl, dem Tod nahe zu sein, und hält auch Berechnung für möglich: Die Worte sollen den Pharao beeindrucken.
+- *Warum antwortet er so ausführlich?* Luzzatto erklärt es mit Raschbam und Ramban: Jakob sah älter aus, als er war. Er sagt dem König, nicht die Zahl der Jahre habe ihn so gezeichnet, sondern ihr Leid.
 
 **10 Jakob segnet den Pharao zum Abschied und geht.**
 Das hebräische Verb ist dasselbe wie in Vers 7. Daʿat Mikra sieht darin eine Erfüllung der Zusage an Abraham, dass durch ihn die Völker gesegnet werden (12,3).
+- *Worin bestand der Segen?* Der Midrasch bei Raschi, auf den Daʿat Mikra verweist, sagt: Der Nil soll dem König entgegenkommen und das Land tränken, denn Ägypten lebt nicht vom Regen.
+- *Was folgt daraus für später?* Die Tora verbietet, den Ägypter zu verabscheuen, „denn ein Fremder warst du in seinem Land“ (Dtn 23,8). Daʿat Mikra hört das Gegenstück zum „Gräuel“, der Hebräer und Hirten für die Ägypter waren (43,32; 46,34). Ägypten sei auch nach dem Pharao zu beurteilen, der Jakobs Haus aufnahm, nicht nur nach dem, der es versklavte.
 
 **11 Josef siedelt die Familie im „Land Ramses“ an.**
 Er handelt erst auf ausdrücklichen Befehl des Königs, aus Anstand, wie Daʿat Mikra nach Radak bemerkt.
-- *Was ist das „Land Ramses“?* Sarna und Alter halten es für einen anderen Namen von Goschen, Luzzatto und Daʿat Mikra für einen Teil davon. Der Name gehört nach Sarna erst in die Zeit Ramses’ II. (13. Jahrhundert v.). Alter vermutet einen Hinweis auf die spätere Knechtschaft, in der Israeliten eine Stadt dieses Namens bauen (Ex 1,11).
-- *Was folgt daraus für das Alter der Erzählung?* Auch Kitchen setzt den Namen frühestens unter Ramses II. an. Er stamme vom Erzähler oder von einem späteren Bearbeiter, der die Ortsangabe erneuerte. Den Kern der Überlieferung hält Kitchen für Jahrhunderte älter.
+- *Was ist das „Land Ramses“?* Sarna und Alter halten es für einen anderen Namen von Goschen, Luzzatto und Daʿat Mikra für einen Teil davon. Die überlieferte Aussprache unterscheidet die Gegend leicht von der Stadt gleichen Namens (Daʿat Mikra). Der Name gehört nach Sarna erst in die Zeit Ramses’ II. (13. Jahrhundert v.). Alter vermutet einen Hinweis auf die spätere Knechtschaft, in der Israeliten eine Stadt dieses Namens bauen (Ex 1,11). Luzzatto nennt zwei Herleitungen: aus ägyptischen Wörtern für „Mensch“ und „Hirte“, also nach den Israeliten selbst, oder nach einem König, „Sohn der Sonne“. Im zweiten Fall hieß das Gebiet zur Zeit Moses so, noch nicht zur Zeit Josefs.
+- *Spricht der Name gegen das Alter der Überlieferung?* Kitchen verneint das. Auch er setzt den Namen frühestens unter Ramses II. an, doch keine der handelnden Personen spricht ihn aus. Er gehört für ihn zur Sprache des Erzählers oder zu einer jüngeren Form des Ortsnamens. Andere Züge der Josefsgeschichte weisen für Kitchen ins 18. und 17. Jahrhundert v.
 
 **12 Josef versorgt alle mit Brot, bis zu den Kindern.**
 „Nach dem Mund der Kinder“ meint: nach ihrer Zahl (Luzzatto) oder nach ihrem Bedarf (Daʿat Mikra). Sarna führt auch die Deutung Chiskunis an, es sei reichlich gewesen. Daʿat Mikra nennt dagegen Sforno: Josef gab nur das Nötige, weil das ganze Land Mangel litt.
+- *Warum zahlt die Familie nichts?* Daʿat Mikra antwortet: Der Pharao hatte es so angeordnet (45,18), und mit ihrer Ansiedlung an der Grenze leistete sie dem Land einen Dienst. Ihre Stellung gleicht der der Priester, die ebenfalls vom König versorgt werden (V. 22).
 
 **13 Die Hungersnot erschöpft Ägypten und Kanaan.**
-Der Abschnitt schließt an Kapitel 41 an. Dass es kein Brot gab, steht in deutlicher Spannung zum vorigen Vers (Alter).
-- *Wozu wird das alles erzählt?* Sarna nennt mehrere Gründe. Der Bericht zeigt Josefs Klugheit und erklärt, warum in Ägypten der Boden dem Staat gehörte, anders als es Israel für richtig hielt. Er macht auch deutlich, wie undankbar der spätere Pharao war, der von Josef nichts wissen wollte (Ex 1,8).
+Der Abschnitt schließt an Kapitel 41 an. Dass es kein Brot gab, steht in deutlicher Spannung zum vorigen Vers (Alter). „Brot“ ist das Leitwort des Abschnitts (Daʿat Mikra).
+- *Wozu wird das alles erzählt?* Sarna nennt mehrere Gründe. Der Bericht zeigt Josefs Klugheit und erklärt, warum in Ägypten der Boden dem Staat gehörte, anders als es Israel für richtig hielt. Er macht auch deutlich, wie undankbar der spätere Pharao war, der von Josef nichts wissen wollte (Ex 1,8). Damit schlägt er eine Brücke zum Buch Exodus.
+- *Wann geschah das?* Raschi geht hier an den Anfang der Hungersnot zurück, denn nach dem Midrasch endete sie mit Jakobs Ankunft. Luzzatto hält sich mit Ramban, Radak und Sforno an den einfachen Sinn: Fünf Jahre lang reichte das Geld, im sechsten gaben die Leute ihr Vieh, im siebten Boden und Arbeitskraft.
 
 **14 Josef sammelt alles Geld ein und liefert es dem Pharao ab.**
 Für sich behält er nichts (Sarna). Daʿat Mikra führt Radak an: Josef hätte Geld zurücklegen können, ohne dass jemand nachrechnete, mied aber schon den Verdacht.
+- *Ein Vorzeichen?* Manche frühe Ausleger, die Daʿat Mikra anführt, denken an die Zusage, Israel werde Ägypten mit großem Besitz verlassen (15,14; Ex 12,36).
 
 **15 Das Geld ist aufgebraucht, und die Ägypter verlangen Brot.**
-Dreimal ist in den Versen 13–15 auch von Kanaan die Rede. Für Sarna soll der Leser bedenken, welche Not Jakobs Familie dort gedroht hätte.
+Dreimal ist in den Versen 13–15 auch von Kanaan die Rede. Für Sarna soll der Leser bedenken, welche Not Jakobs Familie dort gedroht hätte. Brot fordern hier nur noch die Ägypter. Das Getreide stammte ja aus den Abgaben ihrer eigenen Felder (Daʿat Mikra).
 
 **16–17 Josef gibt Brot gegen Vieh.**
-Pferde kommen hier zum ersten Mal in der Bibel vor. Sie stehen an der Spitze der Liste, weil sie wertvoll waren (Sarna, Daʿat Mikra). Das Verb für die Versorgung bedeutet sonst „führen“ (Alter) und passt zu einem Hirten (Daʿat Mikra).
+Pferde kommen hier zum ersten Mal in der Bibel vor. Sie stehen an der Spitze der Liste, weil sie wertvoll waren (Sarna, Daʿat Mikra). Um die Mitte des 16. Jahrhunderts v. waren sie im ganzen Nahen Osten verbreitet (Sarna). Nach Kitchen gab es sie in Ägypten schon kurz vor den Hyksos (vgl. 41,43). Ägypten war als Land der Pferde bekannt und führte sie auch aus (vgl. Dtn 17,16; Daʿat Mikra). Das Verb für die Versorgung bedeutet sonst „führen“ (Alter) und passt zu einem Hirten (Daʿat Mikra).
 - *Wo blieben die Tiere?* Daʿat Mikra nennt als eine Möglichkeit, dass die Besitzer sie weiter nutzen durften, obwohl sie nun dem Pharao gehörten.
+- *Hatten Ägypter Schafe?* Luzzatto führt einen Ausleger an, der aufteilt: Pferde und Esel, vielleicht auch Rinder, kamen von den Ägyptern, die Schafe von den Bewohnern Goschens.
 
 **18 Im nächsten Jahr haben sie nur noch sich selbst und ihren Boden.**
 Das Wort, das sie für ihre Körper verwenden, bezeichnet oft einen Leichnam. Alter hört darin bittere Selbstironie.
-- *Welches „zweite Jahr“ ist gemeint?* Luzzatto denkt an das siebte und letzte Hungerjahr, weil das Volk schon um Saatgut für das nächste Jahr bittet. Daʿat Mikra nennt drei Ansichten: das zweite Jahr der Not (Raschi), das zweite nach Jakobs Ankunft (Chiskuni) oder das Jahr nach der Abgabe des Viehs (Radak). Sarna lässt es offen.
+- *Welches „zweite Jahr“ ist gemeint?* Luzzatto denkt an das siebte und letzte Hungerjahr, weil das Volk schon um Saatgut für das nächste Jahr bittet. Abarbanel, den er anführt, zählt anders: Es sei das zweite der fünf Jahre nach Jakobs Ankunft, also das vierte der Not. Daʿat Mikra nennt drei Ansichten: das zweite Jahr der Not (Raschi), das zweite nach Jakobs Ankunft (Chiskuni) oder das Jahr nach der Abgabe des Viehs (Radak). Sarna lässt es offen. Er warnt aber vor dem Schluss, in Hungerjahren habe niemand gesät.
 - *Was wollen sie nicht verbergen?* Ihre Armut war schon bekannt. Nach Luzzatto versichern sie, keinen Besitz zurückgehalten zu haben.
 
 **19 Sie bieten sich und ihr Land dem Pharao an.**
-Den Vorschlag machen die Ägypter selbst, nicht Josef (Sarna). Auch der Boden „stirbt“, wenn niemand ihn besät (Luzzatto). Dass der Staat Saatgut gegen Rückgabe bei der Ernte verlieh, ist aus Ägypten bekannt (Sarna).
+Den Vorschlag machen die Ägypter selbst, nicht Josef (Sarna). Auch der Boden „stirbt“, wenn niemand ihn besät (Luzzatto). Dass der Staat Saatgut gegen Rückgabe bei der Ernte verlieh, ist aus Ägypten bekannt (Sarna). So reden Bauern, die mit ihrem Boden fühlen. Daʿat Mikra vergleicht Ijob 31,38, wo der Acker schreit und seine Furchen weinen.
 - *Wie ist das zu beurteilen?* Der Erzähler will nach Alter wohl nicht Härte zeigen, sondern Josefs Können als Verwalter. Daʿat Mikra stellt das Gesetz der Tora daneben: Das Land gehört Gott und darf nicht für immer verkauft werden (Lev 25,23).
 
 **20 Das Ackerland geht an den Pharao über.**
-In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna).
+In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna). Dass jemand das Erbe der Väter hergibt, ist in Israel nicht selbstverständlich. Daʿat Mikra erinnert an Nabot, der seinen Weinberg selbst dem König verweigert (1 Kön 21,3).
 - *Welche Zeit ist gemeint?* Anders als Sarna legt Kitchen sich fest: Aus den 400 bis 430 Jahren in Ägypten (15,13; Ex 12,40) und einem Auszug um 1260/1250 v. errechnet er Jakobs Ankunft um 1690/1680 v.
 
 **21 Josef siedelt die Bevölkerung um.**
 - *Wohin?* In die Städte können die Bauern kaum gezogen sein, denn jemand muss die Felder bestellen (Alter). Luzzatto (nach seinem Schüler M. Ehrenreich) und Alter verstehen den Ausdruck als „nach Städten geordnet“. Luzzatto sieht darin Rücksicht: Wer in einer Stadt zusammenlebte, blieb beisammen. Auch Daʿat Mikra denkt an Gruppen, die von einer Stadt in eine andere kamen.
 - *Wozu?* Die Menschen sollten sich vom ererbten Boden lösen und wissen, dass er nun dem König gehört (Alter; Sarna vermutet Ähnliches). Daʿat Mikra hält auch eine Neuordnung der Landwirtschaft für möglich, etwa mit neuen Bewässerungsanlagen.
+- *Weitere Gründe:* Raschbam vergleicht die Umsiedlungen des Assyrerkönigs Sanherib (Luzzatto, Daʿat Mikra). Niemand sollte später auf altem Besitz bestehen. Der Midrasch bei Raschi, auf den Daʿat Mikra verweist, sieht Rücksicht auf die Familie: Wo alle umgesiedelt sind, kann niemand Josefs Brüder als Fremde verspotten.
+- *Oder machte er sie zu Knechten?* So lesen der samaritanische Text und die griechische Übersetzung, mit einem ganz ähnlichen Verb. Luzzatto verteidigt mit Rosenmüller den überlieferten Wortlaut: „Zu Knechten knechten“ sagt das Hebräische nirgends.
 
 **22 Nur das Land der Priester bleibt ausgenommen.**
-Die Priester lebten von einer festen Zuteilung des Königs und mussten nichts verkaufen. Luzzatto verweist auf Herodot und Diodor, nach denen Priesterland steuerfrei war. Daʿat Mikra sieht einen stillen Gegensatz zu Israel: Dort erhalten gerade die Priester keinen eigenen Landbesitz (Num 18,20).
+Die Priester lebten von einer festen Zuteilung des Königs und mussten nichts verkaufen. Luzzatto verweist auf Herodot und Diodor, nach denen Priesterland steuerfrei war. Daʿat Mikra sieht einen stillen Gegensatz zu Israel: Dort erhalten gerade die Priester keinen eigenen Landbesitz (Num 18,20). Diese Zuteilung war wohl schon älter als Josefs Amt (Daʿat Mikra).
 
 **23–24 Josef gibt Saatgut und verlangt ein Fünftel der Ernte.**
 Die Ägypter hatten sich als Sklaven angeboten. Josef macht sie eher zu Pächtern auf königlichem Boden (Daʿat Mikra). Vier Fünftel bleiben ihnen für Saat und Nahrung.
-- *Ist ein Fünftel viel?* Nach damaligen Maßstäben nicht, sagt Sarna. In Babylonien nahm der Staat unter Hammurabi von seinen Feldern die Hälfte bis zwei Drittel, nach Abzug der Kosten. Daʿat Mikra rechnet das Fünftel als zwei Zehnte und vergleicht es mit den Abgaben in Israel.
+- *Ist ein Fünftel viel?* Nach damaligen Maßstäben nicht, sagt Sarna. In Babylonien nahm der Staat unter Hammurabi von seinen Feldern die Hälfte bis zwei Drittel, nach Abzug der Kosten. Für geliehenes Geld waren dort zwanzig Prozent Zins üblich, für geliehene Feldfrüchte meist ein Drittel. Daʿat Mikra rechnet das Fünftel als zwei Zehnte und vergleicht es mit den Abgaben in Israel: einem Zehnten für die Leviten, weiteren Zehnten für eigene Festzwecke und die Armen, unter den Königen dazu dem Zehnten für den Hof (1 Sam 8,15).
 
 **25 Die Ägypter danken Josef für ihr Leben.**
-„Mögen wir Gunst finden“ ist hier eine Form des Dankes (Luzzatto).
+„Mögen wir Gunst finden“ ist hier eine Form des Dankes (Luzzatto). Mit „du hast uns am Leben erhalten“ antworten sie auf ihre eigene Angst vor dem Tod (V. 15.19; Sarna, Daʿat Mikra). Knechte wollen sie dem Pharao sein. Josef nennen sie dabei nicht, wie das Werk „Orach Chajim“ bei Daʿat Mikra bemerkt.
 - *Darf man Josef dafür loben?* Sarna misst ihn am Alten Orient, nicht an den Propheten. Dort galt er als vorbildlicher Verwalter. Ein leises Urteil erkennt Sarna trotzdem: Der Text schiebt die Verantwortung den Ägyptern selbst zu. Alter vermutet, dass die starke Zentralmacht Ägyptens den hebräischen Erzähler erstaunt und vielleicht auch beunruhigt hat.
+- *Wie denkt die Tora über solche Knechtschaft?* Daʿat Mikra stellt ihr Lev 25,39–42 gegenüber. Auch wer sich aus Not verkauft, darf in Israel nicht wie ein Sklave behandelt werden, denn Gott hat das Volk aus Ägypten geführt.
 
 **26 Die Abgabe wird dauerhaftes Gesetz.**
-„Bis auf diesen Tag“ bezeugt, dass die Regel zur Zeit des Erzählers noch galt (Sarna). Die Ausnahme für die Priester wird wiederholt, vielleicht damit Israel die Gaben an die eigenen Priester nicht für zu hoch hält (Luzzatto).
+„Bis auf diesen Tag“ bezeugt, dass die Regel zur Zeit des Erzählers noch galt (Sarna). Die Ausnahme für die Priester wird wiederholt, vielleicht damit Israel die Gaben an die eigenen Priester nicht für zu hoch hält (Luzzatto). Auch die Steuerfreiheit einzelner Tempelgüter ist aus verschiedenen Zeiten der ägyptischen Geschichte bekannt (Sarna).
 
 **27 Israel wohnt in Goschen und vermehrt sich.**
-Die Erzählung kehrt zu Vers 11 zurück. Das erste Verb steht in der Einzahl, die folgenden in der Mehrzahl. So geht der Mann Israel in das Volk Israel über, und der Segen aus 35,11 beginnt sich zu erfüllen (Sarna).
+Die Erzählung kehrt zu Vers 11 zurück. Das erste Verb steht in der Einzahl, die folgenden in der Mehrzahl. So geht der Mann Israel in das Volk Israel über, und der Segen aus 35,11 beginnt sich zu erfüllen (Sarna). Der Satz bildet ein Gegenstück zu 37,1, wo Jakob „im Land Kanaan“ wohnte (Daʿat Mikra).
 - *Warum ziehen sie nach der Hungersnot nicht zurück?* Daʿat Mikra antwortet: Sie waren in Gottes Auftrag gekommen und meinten, auch nur auf sein Geheiß gehen zu dürfen.
 
 **28 Jakob lebt noch siebzehn Jahre in Ägypten.**
-Ebenso viele Jahre war Josef vor dem Verkauf bei ihm gewesen (37,2). Alter führt dafür Radak an, auch Sarna und Daʿat Mikra weisen darauf hin. „Er lebte“ passt hier besonders, weil Jakob nach langer Trauer wieder auflebt (Sarna) und zur Ruhe kommt (Daʿat Mikra nach Chiskuni).
-- *Bedeuten die Lebensjahre der Väter etwas?* Sarna zerlegt 175, 180 und 147 in Faktoren und findet eine regelmäßige Reihe (5×5×7, 6×6×5, 7×7×3). Sie drücke aus, dass Israels Anfänge einem Plan Gottes folgen.
+Ebenso viele Jahre war Josef vor dem Verkauf bei ihm gewesen (37,2). Alter führt dafür Radak an, auch Sarna und Daʿat Mikra weisen darauf hin. „Er lebte“ passt hier besonders, weil Jakob nach langer Trauer wieder auflebt (Sarna) und zur Ruhe kommt (Daʿat Mikra nach Chiskuni). Ähnlich verteilt sind Abrahams Jahre: 75 lebte er im Haus seines Vaters und ebenso viele mit seinem Sohn Isaak (12,4; 21,5; 25,7; Sarna).
+- *Bedeuten die Lebensjahre der Väter etwas?* Sarna zerlegt 175, 180 und 147 in Faktoren und findet eine regelmäßige Reihe (5×5×7, 6×6×5, 7×7×3). Die Summe der Faktoren ist jedes Mal siebzehn. Sie drücke aus, dass Israels Anfänge einem Plan Gottes folgen.
+- *Warum wird Jakobs Ende so breit erzählt?* Abrahams Tod nimmt vier Verse ein, der Isaaks zwei. Jakob stirbt als Einziger der drei in der Fremde. Sein Begräbnis im Land der Väter muss vorbereitet, beschworen und genehmigt werden (Sarna).
+- *Wie ist der Schluss des Buches gebaut?* Daʿat Mikra erkennt eine Überkreuzung: Schwur Josefs (47,29–31), Segen für Josefs Söhne (48), Segen für alle Söhne (49,1–28), letzter Auftrag an alle (49,29–32).
+- *Warum fehlt vor diesem Vers der übliche Abstand?* In der Torarolle ist der Abschnitt „verschlossen“. Raschi nimmt dazu zwei Midraschim auf: Mit Jakobs Tod verschlossen sich Augen und Herz der Israeliten, weil die Knechtschaft begann. Oder: Jakob wollte das Ende der Zeiten enthüllen, und es blieb ihm verschlossen.
 
 **29 Jakob bittet Josef, ihn nicht in Ägypten zu begraben.**
-Er ruft Josef, weil dieser die Macht hat, die Bitte zu erfüllen (Daʿat Mikra, nach Raschi). „Liebe und Treue“ erklärt Luzzatto so: Josef soll ihm seine Liebe auch nach dem Tod bewahren. Die Hand unter der Hüfte ist eine Schwurgeste (vgl. 24,2).
-- *Warum ist ihm das so wichtig?* Menschen wünschen sich seit jeher ein Grab bei den Vorfahren (Daʿat Mikra). Die ägyptische Erzählung von Sinuhe kennt Ähnliches. Bei Jakob kommt die Verheißung des Landes hinzu (Sarna).
+Er ruft Josef, weil dieser die Macht hat, die Bitte zu erfüllen (Daʿat Mikra, nach Raschi). „Liebe und Treue“ erklärt Luzzatto so: Josef soll ihm seine Liebe auch nach dem Tod bewahren. Raschi betont, dass man von Toten keinen Gegendienst erwarten kann. Eben darum sei eine solche Liebe wahr. Die Hand unter der Hüfte ist eine Schwurgeste (vgl. 24,2).
+- *Warum ist ihm das so wichtig?* Menschen wünschen sich seit jeher ein Grab bei den Vorfahren (Daʿat Mikra). Die ägyptische Erzählung von Sinuhe kennt Ähnliches. Bei Jakob kommt die Verheißung des Landes hinzu (Sarna). Raschi nimmt weitere Gründe aus dem Midrasch auf, etwa dass die Ägypter Jakob nicht zum Götzen machen sollen.
+- *Genügt nicht Gottes Zusage (46,4)?* Daʿat Mikra antwortet: Der Mensch soll das Seine tun, auch wo Gott versprochen hat zu helfen.
+- *Was macht die Bitte heikel?* Ein Begräbnis in Kanaan berührt das Verhältnis Ägyptens zu den dortigen Herrschern. Ohne den Pharao geht es deshalb nicht (Daʿat Mikra).
 
 **30 Er will im Grab seiner Väter liegen, und Josef sagt es zu.**
-„Bei den Vätern liegen“ bezeichnet den Tod, nicht das Begräbnis (Sarna, Daʿat Mikra). Gemeint ist die Höhle Machpela.
-- *Warum legt Josef die Hand nicht unter die Hüfte?* Der Text schweigt davon. Daʿat Mikra stimmt Auslegern zu, nach denen er es aus Achtung vermied und nur sein Wort gab.
+„Bei den Vätern liegen“ bezeichnet den Tod, nicht das Begräbnis (Sarna, Daʿat Mikra). Sarna belegt es an Mose und David: Von beiden heißt es so, obwohl keiner im Grab seiner Vorfahren liegt. Gemeint ist die Höhle Machpela.
+- *Warum legt Josef die Hand nicht unter die Hüfte?* Der Text schweigt davon. Nach dem Neziv verweigerte er die Geste, weil sie seiner Würde nicht entsprach, und gab nur sein Wort. Ch. S. Grossberg denkt an die Scheu vor dem Vater und erinnert an Sem und Jafet, die dessen Blöße nicht sehen wollten (9,23). Daʿat Mikra stimmt beiden zu.
 
 **31 Jakob lässt ihn schwören und verneigt sich.**
-Der Eid ist kein Zeichen von Misstrauen. Er soll Josef gegenüber dem Pharao helfen, der die Reise genehmigen muss (Sarna; Daʿat Mikra nach Ramban; vgl. 50,6).
-- *Vor wem verneigt er sich?* Luzzatto denkt zuerst an Josef, dem er dankt, lässt aber auch Gott gelten. Sarna entscheidet nicht. Daʿat Mikra führt für Josef Raschbam an, für Gott Ibn Esra, und legt sich nicht fest. So oder so sieht es Josefs zweiten Traum erfüllt (37,9).
-- *„Am Kopfende des Bettes“:* Der Kranke kann nur vom Bett aus eine Geste machen (Sarna). Die griechische Übersetzung liest „Stab“ statt „Bett“. Luzzatto widerspricht: Wer sich auf einen Stab stützt, verneigt sich nicht.
+Der Eid ist kein Zeichen von Misstrauen. Er soll Josef gegenüber dem Pharao helfen, der die Reise genehmigen muss (Sarna; Daʿat Mikra nach Ramban; vgl. 50,6). Der Malbim, den Daʿat Mikra anführt, achtet auf die Form: Abraham ließ seinen Knecht schwören (24,3). Zu Josef sagt Jakob „schwöre mir“, denn ein Herrscher verpflichtet sich aus freiem Willen.
+- *Vor wem verneigt er sich?* Luzzatto denkt zuerst an Josef, dem er dankt, lässt aber auch Gott gelten. Sarna entscheidet nicht. Daʿat Mikra führt für Josef Raschbam an, für Gott Ibn Esra, und legt sich nicht fest. So oder so sieht es Josefs zweiten Traum erfüllt (37,9). Ähnlich verneigt sich der alte David auf seinem Lager (1 Kön 1,47; Luzzatto, Daʿat Mikra).
+- *„Am Kopfende des Bettes“:* Der Kranke kann nur vom Bett aus eine Geste machen (Sarna). Die griechische Übersetzung liest „Stab“ statt „Bett“. Luzzatto widerspricht: Wer sich auf einen Stab stützt, verneigt sich nicht. Auch die Ansicht, der erschöpfte Jakob habe sich nur zurückgelegt, lehnt er ab, denn verneigen kann man sich nur nach vorn.

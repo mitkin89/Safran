@@ -1,0 +1,716 @@
+{
+ "mp": [
+  {
+   "stelle": "45:8",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 45:8",
+    "Ps 106:17"
+   ]
+  },
+  {
+   "stelle": "45:8",
+   "woerter": [
+    10
+   ],
+   "note": "יה",
+   "de": "15-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zuordnung ist offen: Die Note steht zwischen zwei Spalten ohne eigenen Kringel. Für ישע passt die Zahl nicht; die Masora magna derselben Seite zählt fünf (ה)."
+  },
+  {
+   "stelle": "45:9",
+   "woerter": [
+    8
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Gen 4:2",
+    "Exod 20:21",
+    "2Kgs 5:17",
+    "Isa 15:9",
+    "Isa 45:9",
+    "Joel 1:10",
+    "Joel 2:21",
+    "Amos 7:17",
+    "Zech 13:5",
+    "Ps 104:30",
+    "2Chr 26:10"
+   ],
+   "bemerkung": "Gezählt ist nur das Wort mit der Bedeutung „Erdboden“ ohne Artikel; ein Kringel ist nicht zu sehen."
+  },
+  {
+   "stelle": "45:10",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:10",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:11",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:12",
+   "woerter": [
+    4
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 2:5",
+    "Isa 13:12",
+    "Isa 45:12",
+    "Ps 49:13",
+    "Prov 3:4",
+    "Prov 3:13",
+    "Prov 20:24",
+    "Job 34:15",
+    "Eccl 9:15"
+   ]
+  },
+  {
+   "stelle": "45:12",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 2:1",
+    "Isa 34:4",
+    "Isa 45:12",
+    "Neh 9:6"
+   ]
+  },
+  {
+   "stelle": "45:12",
+   "woerter": [
+    13
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 8:31",
+    "Lev 10:18",
+    "Deut 3:21",
+    "Isa 13:3",
+    "Isa 45:12"
+   ]
+  },
+  {
+   "stelle": "45:13",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 45:2",
+    "Isa 45:13"
+   ]
+  },
+  {
+   "stelle": "45:13",
+   "woerter": [
+    16,
+    17,
+    18
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Isa 45:13",
+    "Hag 2:7",
+    "Hag 2:9",
+    "Zech 1:3",
+    "Zech 4:6",
+    "Zech 7:13",
+    "Zech 8:14",
+    "Mal 1:6"
+   ],
+   "bemerkung": "Gemeint sind Verse ohne vorausgehendes כה; die Masora magna derselben Seite nennt die Stellen."
+  },
+  {
+   "stelle": "45:15",
+   "woerter": [
+    1
+   ],
+   "note": "יח",
+   "de": "18-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "45:15",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 23:19",
+    "1Sam 26:1",
+    "Isa 45:15",
+    "Ps 54:2"
+   ]
+  },
+  {
+   "stelle": "45:17",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Darunter steht verblasst eine Zahl, wohl יח (der achtzehnte). Das Zeichen steht zwischen zwei Spalten und könnte der Höhe nach auch zu Jes 45,9 gehören."
+  },
+  {
+   "stelle": "45:17",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Patach.",
+   "belege": [
+    "Deut 33:29",
+    "Isa 45:17"
+   ]
+  },
+  {
+   "stelle": "45:18",
+   "woerter": [
+    9
+   ],
+   "note": "ד חס",
+   "de": "Viermal defektiv.",
+   "belege": [
+    "Isa 45:18",
+    "Hab 2:18",
+    "Ps 94:9",
+    "Ps 94:20"
+   ]
+  },
+  {
+   "stelle": "45:20",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal mit Qamets.",
+   "belege": [
+    "Isa 45:20",
+    "Ezek 39:17",
+    "Joel 4:11"
+   ]
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 45:21",
+    "Isa 57:11",
+    "1Chr 21:17"
+   ],
+   "bemerkung": "An den beiden anderen Stellen ist הלא defektiv geschrieben."
+  },
+  {
+   "stelle": "45:21",
+   "woerter": [
+    21
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 45:21",
+    "Hos 13:4"
+   ]
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Deut 28:31",
+    "Isa 45:23",
+    "Jer 8:4",
+    "Ps 78:39",
+    "Prov 30:30",
+    "Job 39:22"
+   ]
+  },
+  {
+   "stelle": "45:23",
+   "woerter": [
+    16
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die zweite Ziffer ist nicht sicher; ein Leser las יו (16). Im Bibeltext steht das Wort in dieser Form 17-mal."
+  },
+  {
+   "stelle": "45:24",
+   "woerter": [
+    5
+   ],
+   "note": "ד ומל",
+   "de": "Viermal, und plene.",
+   "belege": [
+    "Isa 33:15",
+    "Isa 45:24",
+    "Ps 11:7",
+    "Ps 103:6"
+   ]
+  },
+  {
+   "stelle": "45:24",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 41:11",
+    "Isa 45:24"
+   ]
+  },
+  {
+   "stelle": "46:1",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 46:1",
+    "Jer 50:2",
+    "Jer 51:44"
+   ]
+  },
+  {
+   "stelle": "46:1",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 7:26",
+    "2Kgs 3:9",
+    "Isa 46:1"
+   ]
+  },
+  {
+   "stelle": "46:2",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 46:2",
+    "Jer 39:18"
+   ]
+  },
+  {
+   "stelle": "46:3",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 46:3",
+    "Jer 39:3",
+    "Hag 1:12"
+   ]
+  },
+  {
+   "stelle": "46:3",
+   "woerter": [
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: In dieser Form steht das Wort dreimal (Jes 46,3; Ez 20,26; Spr 30,16), dazu einmal mit „und“ (Gen 49,25)."
+  },
+  {
+   "stelle": "46:4",
+   "woerter": [
+    1
+   ],
+   "note": "חי פסוקין ועד ועד",
+   "de": "18 Verse mit ועד … ועד.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 17 Verse mit genau zweimal ועד."
+  },
+  {
+   "stelle": "46:5",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:5",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 40:25",
+    "Isa 46:5"
+   ]
+  },
+  {
+   "stelle": "46:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "45:8",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "תפתח ארץ ב וסימנהון",
+     [],
+     "Zweimal, und dies sind die Stellen:"
+    ],
+    [
+     "תפתח ארץ ויפרו ישע",
+     [
+      "Isa 45:8"
+     ]
+    ],
+    [
+     "תפתח ארץ ותבלע דתן ותכס",
+     [
+      "Ps 106:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:8",
+   "woerter": [
+    10
+   ],
+   "bemerkung": "Mitgezählt ist מישע in Hi 5,4, nicht aber ישע in Ps 20,7.",
+   "teile": [
+    [
+     "ישע ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "הרעיפו שמים",
+     [
+      "Isa 45:8"
+     ]
+    ],
+    [
+     "שוש אשיש ביהוה",
+     [
+      "Isa 61:10"
+     ]
+    ],
+    [
+     "וכהניה אלביש",
+     [
+      "Ps 132:16"
+     ]
+    ],
+    [
+     "וקדרים שגבו ישע",
+     [
+      "Job 5:11"
+     ]
+    ],
+    [
+     "ירחקו בניו מישע",
+     [
+      "Job 5:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:12",
+   "woerter": [
+    11,
+    12
+   ],
+   "teile": [
+    [
+     "וכל צבאם ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ויכלו השמים והארץ",
+     [
+      "Gen 2:1"
+     ]
+    ],
+    [
+     "ונמקו כל צבא",
+     [
+      "Isa 34:4"
+     ]
+    ],
+    [
+     "אנכי עשיתי ארץ",
+     [
+      "Isa 45:12"
+     ]
+    ],
+    [
+     "אתה הוא יהוה",
+     [
+      "Neh 9:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:13",
+   "woerter": [
+    16,
+    17,
+    18
+   ],
+   "bemerkung": "Die letzten drei Stichworte sind die Ausnahmen in Maleachi. בהקציף ist eng geschrieben und nicht ganz deutlich.",
+   "teile": [
+    [
+     "אמר יהוה צבאות ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "לא במחיר",
+     [
+      "Isa 45:13"
+     ]
+    ],
+    [
+     "ומלאתי",
+     [
+      "Hag 2:7"
+     ]
+    ],
+    [
+     "גדול יהיה",
+     [
+      "Hag 2:9"
+     ]
+    ],
+    [
+     "ואשוב אליכם",
+     [
+      "Zech 1:3"
+     ]
+    ],
+    [
+     "לא בחיל",
+     [
+      "Zech 4:6"
+     ]
+    ],
+    [
+     "כאשר קרא",
+     [
+      "Zech 7:13"
+     ]
+    ],
+    [
+     "בהקציף",
+     [
+      "Zech 8:14"
+     ]
+    ],
+    [
+     "ומן בן יכבד אב",
+     [
+      "Mal 1:6"
+     ],
+     "Und von hier an (Mal 1,6)"
+    ],
+    [
+     "עד סופ דסיפ דכות",
+     [],
+     "bis zum Ende des Buches ebenso,"
+    ],
+    [
+     "ב מ ג",
+     [],
+     "außer dreien:"
+    ],
+    [
+     "הארצה",
+     [
+      "Mal 1:13"
+     ]
+    ],
+    [
+     "כי שנא שלח",
+     [
+      "Mal 2:16"
+     ]
+    ],
+    [
+     "חזקו",
+     [
+      "Mal 3:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:16",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "בושו ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "בושו וגם נכלמו",
+     [
+      "Isa 45:16"
+     ]
+    ],
+    [
+     "בושו והכלמו",
+     [
+      "Ezek 36:32"
+     ]
+    ],
+    [
+     "בך בטחו ולא בושו",
+     [
+      "Ps 22:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "45:20",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "הקבצו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "הקבצו ושמעו בני יעקב",
+     [
+      "Gen 49:2"
+     ]
+    ],
+    [
+     "ובאו התנגשו",
+     [
+      "Isa 45:20"
+     ]
+    ],
+    [
+     "כלכם ושמעו",
+     [
+      "Isa 48:14"
+     ]
+    ],
+    [
+     "ובאו האספו",
+     [
+      "Ezek 39:17"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,814 @@
+{
+ "mp": [
+  {
+   "stelle": "1:1",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל וחד בחזון ישעיהו",
+   "de": "Einmalig; und einmal „in der Vision Jesajas“ (בחזון ישעיהו).",
+   "belege": [
+    "2Chr 32:32"
+   ]
+  },
+  {
+   "stelle": "1:1",
+   "woerter": [
+    14
+   ],
+   "note": "ג בנביא וכל דבר הימ דכות ב מ ה",
+   "de": "Dreimal in den Prophetenbüchern; und die ganze Chronik ebenso, außer fünf Stellen.",
+   "belege": [
+    "2Kgs 20:10",
+    "Isa 1:1",
+    "Jer 15:4"
+   ],
+   "bemerkung": "Die fünf Ausnahmen der Chronik (1 Chr 3,13; 2 Chr 29,18; 29,27; 30,24; 32,15) schreiben חזקיהו; die Masora magna am unteren Rand zählt sie auf."
+  },
+  {
+   "stelle": "1:2",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 25:4",
+    "Isa 1:2",
+    "Isa 23:4"
+   ]
+  },
+  {
+   "stelle": "1:2",
+   "woerter": [
+    10
+   ],
+   "note": "ב חד מל וחד חס",
+   "de": "Zweimal: einmal plene und einmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl ist nicht belegt: ורוממתי steht nur hier; vermutlich ist רוממתי Jes 23,4 mitgezählt, das im Text aber ebenfalls plene steht."
+  },
+  {
+   "stelle": "1:3",
+   "woerter": [
+    5
+   ],
+   "note": "ב באין אלפים",
+   "de": "Zweimal; die andere Stelle: „ohne Rinder“.",
+   "belege": [
+    "Isa 1:3",
+    "Prov 14:4"
+   ],
+   "bemerkung": "באין אלפים ist das Stichwort der zweiten Stelle, Spr 14,4."
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    3
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Eccl 8:12",
+    "Eccl 9:2",
+    "Isa 1:4"
+   ],
+   "bemerkung": "Gezählt ist das Partizip ohne Waw; in Koh 8,12 und 9,2 lautet es חֹטֶא."
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    10
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Judg 20:42",
+    "2Chr 27:2",
+    "Isa 1:4",
+    "Jer 6:28"
+   ]
+  },
+  {
+   "stelle": "1:4",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:4",
+    "Ezek 14:5"
+   ]
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 33:3",
+    "Isa 1:5"
+   ]
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 21:18",
+    "Isa 1:5"
+   ]
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Judg 20:48",
+    "Isa 1:6",
+    "Ps 38:4",
+    "Ps 38:8"
+   ]
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:6",
+    "Jer 6:7"
+   ]
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 15:15",
+    "Isa 1:6"
+   ]
+  },
+  {
+   "stelle": "1:7",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Neh 3:34",
+    "Isa 1:7"
+   ]
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Jes 24,20 stehen dieselben Buchstaben mit anderer Punktierung."
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:8",
+    "Ps 122:3"
+   ]
+  },
+  {
+   "stelle": "1:8",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 1:9",
+    "Prov 10:20"
+   ],
+   "bemerkung": "Unter der Zahl steht statt eines Wortes das Vokalzeichen Qamets; ausgeschrieben in der Masora magna am unteren Rand."
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 1:9",
+    "Isa 3:9",
+    "Jer 23:14",
+    "Zeph 2:9"
+   ]
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:10",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ohne Kringel; die Note steht zwischen den Spalten und könnte auch zu שמעו שמים (Jes 1,2) gehören."
+  },
+  {
+   "stelle": "1:11",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 29:21",
+    "Isa 1:11"
+   ]
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 34:24",
+    "Deut 31:11",
+    "Isa 1:12"
+   ]
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:12",
+    "Zech 3:7"
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    3
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הָבִיא steht siebenmal, stets plene. Welche zwei Stellen gemeint sind, bleibt offen."
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:13",
+    "Lam 2:6"
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 3:6",
+    "1Sam 3:8",
+    "Isa 1:13",
+    "Isa 8:4"
+   ]
+  },
+  {
+   "stelle": "1:14",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:15",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:16",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 1:16",
+    "Isa 2:22"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen ist fast abgerieben; die Zahl passt."
+  },
+  {
+   "stelle": "1:18",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "1:20",
+   "woerter": [
+    1
+   ],
+   "note": "ל ראש פסו בסיפ",
+   "de": "Einmalig am Versanfang in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "1:21",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 38:15",
+    "Isa 1:21"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen ist verblasst; die Zahl passt."
+  },
+  {
+   "stelle": "1:22",
+   "woerter": [
+    3
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "לסיגים steht nur hier; gezählt ist סיגים in dieser Schreibung mit Spr 25,4 und 26,23."
+  },
+  {
+   "stelle": "1:23",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 1:23",
+    "Isa 51:5",
+    "Mic 3:11"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Cholem. Auch über וריב steht ein Kringel; die Note dazu am linken Rand ist abgerieben."
+  },
+  {
+   "stelle": "1:24",
+   "woerter": [
+    3,
+    4,
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 1:24",
+    "Isa 3:1",
+    "Isa 10:16",
+    "Isa 10:33",
+    "Isa 19:4"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen ist stark abgerieben; die Zahl passt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "1:1",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "יחזקיהו ח וסימנהון",
+     [],
+     "Achtmal, und ihre Merkworte:"
+    ],
+    [
+     "חזון",
+     [
+      "Isa 1:1"
+     ]
+    ],
+    [
+     "בגלל",
+     [
+      "Jer 15:4"
+     ]
+    ],
+    [
+     "נקל",
+     [
+      "2Kgs 20:10"
+     ]
+    ],
+    [
+     "וכל דברי ימים כותהון בר מן ה",
+     [],
+     "Und die ganze Chronik ebenso, außer fünf Stellen:"
+    ],
+    [
+     "אחז",
+     [
+      "1Chr 3:13"
+     ]
+    ],
+    [
+     "פנימה",
+     [
+      "2Chr 29:18"
+     ]
+    ],
+    [
+     "הרים",
+     [
+      "2Chr 30:24"
+     ]
+    ],
+    [
+     "להעלות",
+     [
+      "2Chr 29:27"
+     ]
+    ],
+    [
+     "ישיא",
+     [
+      "2Chr 32:15"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl sieht wie ח aus (auch ה ist möglich). Aufgezählt sind drei Stellen und fünf Ausnahmen, zusammen acht; die Masora parva nennt drei."
+  },
+  {
+   "stelle": "1:2",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "גדלתי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "בנים",
+     [
+      "Isa 1:2"
+     ]
+    ],
+    [
+     "לא אמ[…]",
+     [],
+     "[ … ] …",
+     "partial"
+    ],
+    [
+     "בחורים",
+     [
+      "Isa 23:4"
+     ]
+    ],
+    [
+     "אליאתה",
+     [
+      "1Chr 25:4"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Nach בנים steht am Zeilenende לא אמ und ein Strich; vielleicht nur Zeilenfüllung oder zu Jes 23,4 gehörig."
+  },
+  {
+   "stelle": "1:5",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "דוי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וכל לבב",
+     [
+      "Isa 1:5"
+     ]
+    ],
+    [
+     "מבליגיתי",
+     [
+      "Jer 8:18"
+     ]
+    ],
+    [
+     "כי רבות אנחתי",
+     [
+      "Lam 1:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:6",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "טריה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לחי חמור טריה",
+     [
+      "Judg 15:15"
+     ]
+    ],
+    [
+     "מכף רגל",
+     [
+      "Isa 1:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "כמעט ב קמצין",
+     [],
+     "Zweimal mit Qamets."
+    ],
+    [
+     "הותיר לנו שריד כמעט",
+     [
+      "Isa 1:9"
+     ]
+    ],
+    [
+     "לב רשעים",
+     [
+      "Prov 10:20"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:9",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "כסדם ד וסימנהון",
+     [],
+     "Viermal, und ihre Merkworte:"
+    ],
+    [
+     "היינו",
+     [
+      "Isa 1:9"
+     ]
+    ],
+    [
+     "וחטאתם",
+     [
+      "Isa 3:9"
+     ]
+    ],
+    [
+     "היו לי כלם",
+     [
+      "Jer 23:14"
+     ]
+    ],
+    [
+     "כי מואב",
+     [
+      "Zeph 2:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:12",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "לראות ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "לעלות",
+     [
+      "Exod 34:24"
+     ]
+    ],
+    [
+     "בבא כל ישראל",
+     [
+      "Deut 31:11"
+     ]
+    ],
+    [
+     "כי תבאו",
+     [
+      "Isa 1:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "1:13",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "הביא ח קמצין וסימנהון",
+     [],
+     "Achtmal mit Qamets, und ihre Merkworte:"
+    ],
+    [
+     "כי ידעתיו",
+     [
+      "Gen 18:19"
+     ]
+    ],
+    [
+     "ואותנו הוציא",
+     [
+      "Deut 6:23"
+     ]
+    ],
+    [
+     "לבעבור יהוה",
+     [
+      "2Sam 17:14"
+     ]
+    ],
+    [
+     "לא תוסיפו",
+     [
+      "Isa 1:13"
+     ]
+    ],
+    [
+     "יבשו רדפי",
+     [
+      "Jer 17:18"
+     ]
+    ],
+    [
+     "והיה אם שמע",
+     [
+      "Jer 17:24"
+     ]
+    ],
+    [
+     "וגם אני נשאתי",
+     [
+      "Ezek 20:15"
+     ]
+    ],
+    [
+     "ויאמר הבי המטפחת אשר עליך",
+     [
+      "Ruth 3:15"
+     ]
+    ],
+    [
+     "בתרייה ח א והוא לשון נקבה",
+     [],
+     "Die letzte Stelle ohne Alef, und sie ist weibliche Form."
+    ],
+    [
+     "לתכונה",
+     [
+      "Nah 2:10"
+     ]
+    ],
+    [
+     "לגויה",
+     [
+      "Nah 3:3"
+     ]
+    ]
+   ],
+   "bemerkung": "Die beiden letzten Wörter gehören nicht zu dieser Note, sondern zu ואין קצה (Jes 2,7); dort stehen sie in der Masora magna der nächsten Seite."
+  }
+ ]
+}

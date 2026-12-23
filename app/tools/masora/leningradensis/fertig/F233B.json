@@ -1,0 +1,570 @@
+{
+ "mp": [
+  {
+   "stelle": "36:11",
+   "woerter": [
+    19
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 26:34",
+    "2Kgs 18:26",
+    "2Kgs 18:28",
+    "Isa 36:11",
+    "Isa 36:13",
+    "Neh 13:24",
+    "2Chr 32:18"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 4:7",
+    "2Kgs 18:27",
+    "Isa 36:12"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    13
+   ],
+   "note": "ו חס בסיפ",
+   "de": "Sechsmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 10:8",
+    "Isa 10:9",
+    "Isa 10:11",
+    "Isa 36:12",
+    "Isa 44:8",
+    "Isa 57:11"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 5:9",
+    "2Kgs 18:27",
+    "Isa 36:12",
+    "Zeph 1:12",
+    "1Chr 19:5"
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    21,
+    22
+   ],
+   "note": "צואתם ק",
+   "de": "Zu lesen (Qere): „צואתם“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    25,
+    26,
+    27
+   ],
+   "note": "מימי רגליהם קרי",
+   "de": "Zu lesen (Qere): „מימי רגליהם“.",
+   "belege": []
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 26:34",
+    "2Kgs 18:26",
+    "2Kgs 18:28",
+    "Isa 36:11",
+    "Isa 36:13",
+    "Neh 13:24",
+    "2Chr 32:18"
+   ]
+  },
+  {
+   "stelle": "36:13",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich vier Stellen, und zu Jes 36,4 steht auch „viermal“ am Rand."
+  },
+  {
+   "stelle": "36:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:30",
+    "Isa 36:15"
+   ]
+  },
+  {
+   "stelle": "36:16",
+   "woerter": [
+    23
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Angabe passt nicht: בורו steht ebenso in 2 Kön 18,31."
+  },
+  {
+   "stelle": "36:17",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:32",
+    "Isa 36:17"
+   ]
+  },
+  {
+   "stelle": "36:19",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:21",
+   "woerter": [
+    2
+   ],
+   "note": "ז פסוק ולא לא",
+   "de": "Sieben Verse mit ולא … לא.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Gemeint sind Verse mit der Folge ולא … לא; im Bibeltext gibt es deutlich mehr als sieben. Nach welcher Bedingung gezählt ist, bleibt offen."
+  },
+  {
+   "stelle": "36:21",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:36",
+    "Isa 36:21"
+   ]
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    9
+   ],
+   "note": "ב מל בנביא",
+   "de": "Zweimal plene in den Propheten.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Masora magna nennt 2 Sam 8,17 (סופר) und Jes 37,2; im Bibeltext steht das Wort aber auch hier plene, zusammen also dreimal."
+  },
+  {
+   "stelle": "36:22",
+   "woerter": [
+    16
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "2Kgs 18:37",
+    "Isa 36:22"
+   ]
+  },
+  {
+   "stelle": "37:3",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:3",
+    "Isa 37:3"
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:4",
+    "Isa 37:4"
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    23
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Kgs 19:4",
+    "Isa 14:4",
+    "Isa 37:4",
+    "Ezek 4:5",
+    "Ezek 4:6"
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    27
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht nur zweimal, wie auch die Masora magna angibt. Vermutlich gehört die Note zu תאמרון in Jes 37,6, das neunmal gezählt wird."
+  },
+  {
+   "stelle": "37:6",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 19:6",
+    "Isa 37:6",
+    "Ezek 20:27"
+   ]
+  },
+  {
+   "stelle": "37:7",
+   "woerter": [
+    2
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [
+    "Isa 37:7",
+    "Ps 37:21",
+    "Ps 145:15",
+    "Ps 147:9",
+    "Prov 26:8",
+    "Prov 28:27"
+   ],
+   "bemerkung": "Mitgezählt ist ונותן in Ps 37,21."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "36:10",
+   "woerter": [
+    5,
+    6
+   ],
+   "bemerkung": "Die Wörter stehen auf der vorigen Seite.",
+   "teile": [
+    [
+     "על הארץ ב בסיפרא וסימנהון",
+     [],
+     "Zweimal in diesem Buch."
+    ],
+    [
+     "ועתה המבלעדי יהוה",
+     [
+      "Isa 36:10"
+     ]
+    ],
+    [
+     "כי מי נח זאת לי",
+     [
+      "Isa 54:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    4
+   ],
+   "unsicher": true,
+   "bemerkung": "Das zweite Wort ist verblasst; ein Leser las ודומי („und ähnliche“). Aufgezählt sind Fragewörter, die mit הַ beginnen.",
+   "teile": [
+    [
+     "האל ל",
+     [],
+     "Einmalig."
+    ],
+    [
+     "ואומר",
+     [],
+     "[ … ]",
+     "partial"
+    ],
+    [
+     "האלהים אני",
+     [
+      "2Kgs 5:7"
+     ]
+    ],
+    [
+     "האמת שלחו",
+     [
+      "Gen 42:16"
+     ]
+    ],
+    [
+     "האל ישעיה",
+     [
+      "Isa 36:12"
+     ]
+    ],
+    [
+     "מלכים העל אדניך",
+     [
+      "2Kgs 18:27"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:2",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Im Bibeltext steht das Wort auch in Jes 36,22 plene. Geschrieben ist יהויקים; in Neh 12,26 heißt es יויקים.",
+   "teile": [
+    [
+     "הסופר ב מל בנביא",
+     [],
+     "Zweimal plene in den Propheten."
+    ],
+    [
+     "ושריה סופר דשמואל",
+     [
+      "2Sam 8:17"
+     ]
+    ],
+    [
+     "ואת שבנא הסופר דישעיה",
+     [
+      "Isa 37:2"
+     ]
+    ],
+    [
+     "ומן ראש דעזרא עד",
+     [],
+     "Vom Anfang des Buches Esra bis"
+    ],
+    [
+     "אלה בימי יהויקים",
+     [
+      "Neh 12:26"
+     ]
+    ],
+    [
+     "חס",
+     [],
+     "defektiv,"
+    ],
+    [
+     "ושאר סיפרא מל",
+     [],
+     "und im Rest des Buches plene."
+    ]
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    5
+   ],
+   "unsicher": true,
+   "bemerkung": "Lesung und Zuordnung sind nur teilweise gesichert. פקח kann Jes 37,17 oder 2 Kön 19,16 meinen, רב שקה auch Jes 36,22 oder 2 Kön 19,4.",
+   "teile": [
+    [
+     "את ז בטע מיוחד",
+     [],
+     "Siebenmal mit besonderem Akzent."
+    ],
+    [
+     "פקח",
+     []
+    ],
+    [
+     "רב שקה",
+     [
+      "Isa 37:4"
+     ]
+    ],
+    [
+     "והושע",
+     []
+    ],
+    [
+     "המגלה",
+     []
+    ],
+    [
+     "ויהפכו",
+     []
+    ],
+    [
+     "תחזקנה",
+     [
+      "Zech 8:9"
+     ]
+    ],
+    [
+     "זעקתם",
+     []
+    ]
+   ]
+  },
+  {
+   "stelle": "37:4",
+   "woerter": [
+    27
+   ],
+   "teile": [
+    [
+     "הנמצאה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "השארית השארית",
+     [
+      "2Kgs 19:4",
+      "Isa 37:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:6",
+   "woerter": [
+    5
+   ],
+   "bemerkung": "In Jer 21,3 steht das Wort defektiv (תאמרן). Das Merkwort ישיאך ist undeutlich geschrieben.",
+   "teile": [
+    [
+     "תאמרון ט",
+     [],
+     "Neunmal."
+    ],
+    [
+     "ויצו",
+     [
+      "Gen 32:5"
+     ]
+    ],
+    [
+     "למלאכים",
+     [
+      "1Sam 11:9"
+     ]
+    ],
+    [
+     "בטחנו דמלכים",
+     [
+      "2Kgs 18:22"
+     ]
+    ],
+    [
+     "אדניכם",
+     [
+      "2Kgs 19:6",
+      "Isa 37:6"
+     ]
+    ],
+    [
+     "ושיאך ישיאך",
+     [
+      "2Kgs 19:10",
+      "Isa 37:10"
+     ]
+    ],
+    [
+     "קשר",
+     [
+      "Isa 8:12"
+     ]
+    ],
+    [
+     "צדקיהו",
+     [
+      "Jer 21:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "37:6",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "גדפו ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "נערי מלך וחבירו",
+     [
+      "2Kgs 19:6",
+      "Isa 37:6"
+     ]
+    ],
+    [
+     "עוד זאת",
+     [
+      "Ezek 20:27"
+     ]
+    ]
+   ]
+  }
+ ]
+}

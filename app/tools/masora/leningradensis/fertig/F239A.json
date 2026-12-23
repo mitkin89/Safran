@@ -1,0 +1,773 @@
+{
+ "mp": [
+  {
+   "stelle": "48:2",
+   "woerter": [
+    1
+   ],
+   "note": "ס יט",
+   "de": "Seder: Hier beginnt ein Leseabschnitt, der neunzehnte.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Unter dem ס steht zuerst eine nachgezogene, verwischte Zahl, wohl יח (18), rechts darunter יט (19), vermutlich als Berichtigung. Ein Leser las statt יט den Zusatz דכו."
+  },
+  {
+   "stelle": "48:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 48:2",
+    "Dan 11:37"
+   ]
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    1
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 41:20",
+    "Isa 41:22",
+    "Isa 42:9",
+    "Isa 48:3",
+    "Isa 65:16",
+    "Isa 65:17"
+   ]
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 48:3",
+    "Isa 59:21"
+   ],
+   "bemerkung": "In Jes 59,21 steht das Wort zweimal."
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal, mit Patach.",
+   "belege": [
+    "Deut 4:10",
+    "Isa 48:3"
+   ]
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    9
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 41:21",
+    "Exod 2:16",
+    "Exod 2:18",
+    "Isa 48:3",
+    "Esth 4:4"
+   ]
+  },
+  {
+   "stelle": "48:5",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 48:5",
+    "1Chr 4:10"
+   ]
+  },
+  {
+   "stelle": "48:6",
+   "woerter": [
+    2
+   ],
+   "note": "ג וכל תנופ",
+   "de": "Dreimal, und ebenso überall bei תנופה.",
+   "belege": [
+    "Isa 33:20",
+    "Isa 48:6",
+    "Dan 3:19"
+   ],
+   "bemerkung": "Gemeint sind außerdem die Stellen mit חזה התנופה (Ex 29,27; Lev 7,34; Lev 10,14; Num 6,20)."
+  },
+  {
+   "stelle": "48:7",
+   "woerter": [
+    1
+   ],
+   "note": "כה רא פסו",
+   "de": "25-mal am Versanfang.",
+   "belege": [],
+   "bemerkung": "Ein Leser las כח (28); im Bibeltext beginnen 25 Verse mit עתה."
+  },
+  {
+   "stelle": "48:7",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht ein Qamets."
+  },
+  {
+   "stelle": "48:8",
+   "woerter": [
+    1
+   ],
+   "note": "יב פסוק גם גם גם",
+   "de": "Zwölf Verse mit dreimal גם.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht genau: Im Bibeltext finden sich 13 solche Verse."
+  },
+  {
+   "stelle": "48:9",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 48:9",
+    "Job 6:11"
+   ]
+  },
+  {
+   "stelle": "48:9",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 42:8",
+    "Isa 48:9"
+   ]
+  },
+  {
+   "stelle": "48:9",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Das Pergament ist hier beschädigt; der Kringel ist erhalten."
+  },
+  {
+   "stelle": "48:9",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:10",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich drei Stellen (Jes 41,8; Jes 41,9; Jes 48,10)."
+  },
+  {
+   "stelle": "48:12",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:14",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 49:2",
+    "Isa 45:20",
+    "Isa 48:14",
+    "Ezek 39:17"
+   ]
+  },
+  {
+   "stelle": "48:14",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 44:20",
+    "1Sam 20:17",
+    "2Sam 12:24",
+    "Isa 48:14"
+   ]
+  },
+  {
+   "stelle": "48:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Deut 32:39",
+    "Isa 48:15",
+    "Hos 5:14"
+   ],
+   "bemerkung": "Die Zahl ist nach unten verwischt."
+  },
+  {
+   "stelle": "48:16",
+   "woerter": [
+    6
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Num 23:9",
+    "Deut 32:42",
+    "Josh 15:9",
+    "Isa 40:21",
+    "Isa 41:4",
+    "Isa 41:26",
+    "Isa 42:11",
+    "Isa 48:16",
+    "Ezek 17:22",
+    "Prov 8:23",
+    "Song 4:8",
+    "Eccl 3:11",
+    "2Chr 25:12"
+   ],
+   "bemerkung": "In Hld 4,8 steht das Wort zweimal."
+  },
+  {
+   "stelle": "48:16",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Sam 7:28",
+    "Isa 48:16",
+    "Dan 9:15"
+   ],
+   "bemerkung": "Gezählt ist nur der Gottesname, nicht אדני als Anrede eines Menschen."
+  },
+  {
+   "stelle": "48:16",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 30:28",
+    "Isa 34:16",
+    "Isa 48:16"
+   ]
+  },
+  {
+   "stelle": "48:18",
+   "woerter": [
+    1
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "1Sam 14:30",
+    "Isa 48:18",
+    "Isa 63:19"
+   ],
+   "bemerkung": "Gezählt ist die Wunschpartikel לוא, nicht die plene geschriebene Verneinung."
+  },
+  {
+   "stelle": "48:18",
+   "woerter": [
+    6
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 48:18",
+    "Jer 38:22",
+    "Obad 1:7"
+   ]
+  },
+  {
+   "stelle": "48:19",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:19",
+   "woerter": [
+    12
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Gen 23:4",
+    "Gen 23:8",
+    "Lev 22:3",
+    "1Kgs 8:25",
+    "1Kgs 21:29",
+    "Isa 48:19",
+    "Isa 57:16",
+    "Jer 16:17",
+    "Jer 31:36",
+    "Jer 33:18",
+    "Ezek 30:9",
+    "2Chr 6:16"
+   ]
+  },
+  {
+   "stelle": "48:20",
+   "woerter": [
+    10
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 38:24",
+    "Isa 48:20",
+    "2Chr 23:14"
+   ]
+  },
+  {
+   "stelle": "48:21",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 48:21",
+    "Ezek 13:4"
+   ]
+  },
+  {
+   "stelle": "48:21",
+   "woerter": [
+    11
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext finden sich drei Stellen (Jes 48,21; Ps 78,20; Ps 105,41). Vermutlich ist יזובו in Klgl 4,9 mitgezählt."
+  },
+  {
+   "stelle": "49:1",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 49:1",
+    "Hos 5:1",
+    "Prov 4:1",
+    "Prov 7:24"
+   ]
+  },
+  {
+   "stelle": "49:1",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht ein Qamets."
+  },
+  {
+   "stelle": "49:2",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 49:2",
+    "Zech 9:13",
+    "Prov 5:4"
+   ]
+  },
+  {
+   "stelle": "49:2",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Josh 19:21",
+    "Isa 49:2",
+    "Ezek 5:1",
+    "Ps 57:5",
+    "Prov 5:4"
+   ]
+  },
+  {
+   "stelle": "49:3",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Judg 13:7",
+    "2Sam 1:8",
+    "Isa 49:3",
+    "Prov 4:4",
+    "Neh 2:2",
+    "Neh 2:4",
+    "Neh 2:6",
+    "1Chr 28:6"
+   ]
+  },
+  {
+   "stelle": "49:4",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 49:4",
+    "Job 39:16"
+   ]
+  },
+  {
+   "stelle": "49:4",
+   "woerter": [
+    9
+   ],
+   "note": "יח",
+   "de": "18-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "49:4",
+   "woerter": [
+    10
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die zweite Ziffer ist nicht sicher; ein Leser las יו (16). Beides passt nicht: Im Bibeltext steht das Wort in dieser Form 14-mal."
+  },
+  {
+   "stelle": "49:5",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "49:5",
+   "woerter": [
+    12
+   ],
+   "note": "לו ק",
+   "de": "Zu lesen (Qere): „לו“.",
+   "belege": []
+  },
+  {
+   "stelle": "49:6",
+   "woerter": [
+    10
+   ],
+   "note": "ונצורי ק",
+   "de": "Zu lesen (Qere): „ונצורי“.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "47:12",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Ein Leser las die Zahl als חי (18); aufgezählt sind 15 Stellen.",
+   "teile": [
+    [
+     "באשר הי",
+     [],
+     "15-mal."
+    ],
+    [
+     "הגר",
+     [
+      "Gen 21:17"
+     ]
+    ],
+    [
+     "חשך",
+     [
+      "Gen 39:9"
+     ]
+    ],
+    [
+     "הסהר",
+     [
+      "Gen 39:23"
+     ]
+    ],
+    [
+     "כרע",
+     [
+      "Judg 5:27"
+     ]
+    ],
+    [
+     "תגורי",
+     [
+      "2Kgs 8:1"
+     ]
+    ],
+    [
+     "בחבריך",
+     [
+      "Isa 47:12"
+     ]
+    ],
+    [
+     "ובחרו",
+     [
+      "Isa 56:4"
+     ]
+    ],
+    [
+     "ימצא",
+     [
+      "Judg 17:8"
+     ]
+    ],
+    [
+     "אמצא",
+     [
+      "Judg 17:9"
+     ]
+    ],
+    [
+     "ויתהלכו",
+     [
+      "1Sam 23:13"
+     ]
+    ],
+    [
+     "הגידה נא",
+     [
+      "Jonah 1:8"
+     ]
+    ],
+    [
+     "תמותי אמות",
+     [
+      "Ruth 1:17"
+     ]
+    ],
+    [
+     "מה יתרון",
+     [
+      "Eccl 3:9"
+     ]
+    ],
+    [
+     "סוף",
+     [
+      "Eccl 7:2"
+     ]
+    ],
+    [
+     "דבר מלך שלטון",
+     [
+      "Eccl 8:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    6
+   ],
+   "bemerkung": "Die Zahl steht nur in der Randnote neben der Spalte (ב).",
+   "teile": [
+    [
+     "ואשמיעם",
+     [],
+     "Zweimal (die Zahl fehlt hier)."
+    ],
+    [
+     "את דברי",
+     [
+      "Deut 4:10"
+     ]
+    ],
+    [
+     "מפי יצאו ואשמיעם",
+     [
+      "Isa 48:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "48:3",
+   "woerter": [
+    9
+   ],
+   "bemerkung": "Die Abkürzung בתרי ist nicht sicher aufzulösen; vermutlich ist die zuletzt genannte Stelle gemeint, die plene geschrieben ist.",
+   "teile": [
+    [
+     "ותבאנה ה וסימנהון",
+     [],
+     "Fünfmal, und dies sind die Stellen:"
+    ],
+    [
+     "ותבאנה אל קרבנה ולא",
+     [
+      "Gen 41:21"
+     ]
+    ],
+    [
+     "ותבאנה אל רעואל",
+     [
+      "Exod 2:18"
+     ]
+    ],
+    [
+     "ותבאנה ותדלנה ותמלאנה",
+     [
+      "Exod 2:16"
+     ]
+    ],
+    [
+     "פתאם עשיתי",
+     [
+      "Isa 48:3"
+     ]
+    ],
+    [
+     "ותבואנה נערות אסתר",
+     [
+      "Esth 4:4"
+     ]
+    ],
+    [
+     "בתרי מל",
+     [],
+     "[ die letzte ] plene.",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "48:6",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "ידעתם ד קמצין וסימנהון",
+     [],
+     "Viermal mit Qamets, und dies sind die Stellen:"
+    ],
+    [
+     "ובא האות",
+     [
+      "Deut 13:3"
+     ]
+    ],
+    [
+     "שמעת חזה",
+     [
+      "Isa 48:6"
+     ]
+    ],
+    [
+     "קרא אלי ואענך",
+     [
+      "Jer 33:3"
+     ]
+    ],
+    [
+     "והכעסתי לב",
+     [
+      "Ezek 32:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "48:20",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "הוציאוה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "הוציאוה ותשרף",
+     [
+      "Gen 38:24"
+     ]
+    ],
+    [
+     "הוציאוה עד קצה הארץ",
+     [
+      "Isa 48:20"
+     ]
+    ],
+    [
+     "השדרות",
+     [
+      "2Chr 23:14"
+     ]
+    ]
+   ]
+  }
+ ]
+}

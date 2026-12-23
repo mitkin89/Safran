@@ -1,0 +1,728 @@
+{
+ "mp": [
+  {
+   "stelle": "50:2",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [
+    "Isa 50:2",
+    "Isa 66:4",
+    "Job 32:12"
+   ]
+  },
+  {
+   "stelle": "50:2",
+   "woerter": [
+    8
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht so nur hier."
+  },
+  {
+   "stelle": "50:2",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:2",
+    "Isa 59:1"
+   ]
+  },
+  {
+   "stelle": "50:2",
+   "woerter": [
+    28
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:3",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort steht so nur hier."
+  },
+  {
+   "stelle": "50:4",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:4",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:4",
+   "woerter": [
+    13,
+    14
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Exod 16:21",
+    "Exod 30:7",
+    "Exod 36:3",
+    "Lev 6:5",
+    "2Sam 13:4",
+    "Isa 28:19",
+    "Isa 50:4",
+    "Ezek 46:13",
+    "Ezek 46:14",
+    "Ezek 46:15",
+    "Zeph 3:5",
+    "1Chr 23:30",
+    "2Chr 13:11"
+   ]
+  },
+  {
+   "stelle": "50:4",
+   "woerter": [
+    15
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Deut 32:11",
+    "Isa 42:13",
+    "Isa 50:4",
+    "Ps 78:38",
+    "Job 8:6",
+    "Dan 11:2",
+    "1Chr 20:5"
+   ]
+  },
+  {
+   "stelle": "50:5",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 50:5",
+    "Lam 1:18",
+    "Lam 1:20"
+   ]
+  },
+  {
+   "stelle": "50:6",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:6",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:6",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:7",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 50:7",
+    "Jer 32:8",
+    "Ezek 10:20"
+   ]
+  },
+  {
+   "stelle": "50:8",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:8",
+    "2Chr 20:9"
+   ]
+  },
+  {
+   "stelle": "50:8",
+   "woerter": [
+    10
+   ],
+   "note": "יז",
+   "de": "17-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 14 Stellen, mit den Formen ומשפטי und למשפטי 16. Ein Leser las יו (16)."
+  },
+  {
+   "stelle": "50:9",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:9",
+    "Job 9:20"
+   ]
+  },
+  {
+   "stelle": "50:10",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 50:10",
+    "Job 24:23"
+   ]
+  },
+  {
+   "stelle": "50:11",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "50:11",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:1",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Zahlbuchstabe ist deutlich ein ג, die Zahl passt aber nicht: Die Verbindung findet sich nur in Jes 30,29 und 51,1."
+  },
+  {
+   "stelle": "51:2",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:2",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:4",
+   "woerter": [
+    12
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Isa 5:20",
+    "Isa 42:6",
+    "Isa 49:6",
+    "Isa 51:4",
+    "Isa 60:19",
+    "Isa 60:20",
+    "Jer 13:16",
+    "Jer 31:35",
+    "Hab 3:11",
+    "Job 3:9",
+    "Job 30:26"
+   ]
+  },
+  {
+   "stelle": "51:5",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 1:23",
+    "Isa 51:5",
+    "Mic 3:11"
+   ]
+  },
+  {
+   "stelle": "51:6",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:6",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 16:29",
+    "Isa 51:6"
+   ]
+  },
+  {
+   "stelle": "51:7",
+   "woerter": [
+    7
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "1Sam 10:26",
+    "Isa 51:7",
+    "Ezek 14:5",
+    "Hos 7:14",
+    "Zech 12:5",
+    "Ps 35:25",
+    "Ps 37:15",
+    "Ps 74:8",
+    "Eccl 3:11"
+   ]
+  },
+  {
+   "stelle": "51:8",
+   "woerter": [
+    7
+   ],
+   "note": "ל כת ס",
+   "de": "Einmalig, mit Samech geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "51:8",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Verbindung דור דורים (Jes 51,8; Ps 72,5; Ps 102,25), wie die Masora magna am unteren Rand zeigt."
+  },
+  {
+   "stelle": "51:9",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:9",
+   "woerter": [
+    18
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 7:9",
+    "Exod 7:10",
+    "Isa 27:1",
+    "Isa 51:9",
+    "Jer 51:34",
+    "Ps 91:13",
+    "Job 7:12",
+    "Neh 2:13"
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    3
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "1Kgs 8:35",
+    "Isa 35:10",
+    "Isa 51:11",
+    "Jer 44:28",
+    "Mic 5:2",
+    "Ps 104:9",
+    "Ps 104:29",
+    "Job 36:10",
+    "Prov 2:19",
+    "2Chr 6:26"
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 35:10",
+    "Isa 51:11"
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "51:12",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 43:11",
+    "Isa 43:25",
+    "Isa 51:12"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "50:2",
+   "woerter": [
+    3,
+    4
+   ],
+   "bemerkung": "Die Wörter stehen auf der vorigen Seite. Im dritten Stichwort ist איש ohne Jod geschrieben (אש).",
+   "teile": [
+    [
+     "ואין איש ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "מאנשי הבית שם",
+     [
+      "Gen 39:11"
+     ]
+    ],
+    [
+     "מבני ישראל",
+     [
+      "1Sam 9:2"
+     ]
+    ],
+    [
+     "וארא ואין אש",
+     [
+      "Isa 41:28"
+     ]
+    ],
+    [
+     "ואין איש שם על לב",
+     [
+      "Isa 57:1"
+     ]
+    ],
+    [
+     "מדוע באתי ואין איש",
+     [
+      "Isa 50:2"
+     ]
+    ],
+    [
+     "ואין איש מאסף",
+     [
+      "Judg 19:15"
+     ]
+    ],
+    [
+     "וחברו",
+     [
+      "Judg 19:18"
+     ],
+     "Und die zugehörige Parallelstelle."
+    ]
+   ]
+  },
+  {
+   "stelle": "50:2",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "עונה ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "מדוע באתי ואין איש קראתי ואין",
+     [
+      "Isa 50:2"
+     ]
+    ],
+    [
+     "יען קראתי ואין",
+     [
+      "Isa 66:4"
+     ]
+    ],
+    [
+     "ועדיכם אתבונן",
+     [
+      "Job 32:12"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "50:2",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "קצרה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "הקצור קצרה",
+     [
+      "Isa 50:2"
+     ]
+    ],
+    [
+     "הן לא קצרה יד יהוה מהושיע",
+     [
+      "Isa 59:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:3",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Teilweise verwischt. Die zweite Stelle ist nicht genannt; es ist Jes 44,26, dort plene (וחרבותיה).",
+   "teile": [
+    [
+     "חרבתיה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ח ח ו מ",
+     [],
+     "Einmal defektiv und einmal plene."
+    ],
+    [
+     "כי נחם ציון",
+     [
+      "Isa 51:3"
+     ]
+    ]
+   ],
+   "unsicher": true
+  },
+  {
+   "stelle": "51:6",
+   "woerter": [
+    18
+   ],
+   "teile": [
+    [
+     "ימותון ב חד חס וחד מל",
+     [],
+     "Zweimal: einmal defektiv und einmal plene."
+    ],
+    [
+     "אם כמות כל האדם",
+     [
+      "Num 16:29"
+     ]
+    ],
+    [
+     "כי שמים כעשן נמלחו והארץ כבגד תבלה",
+     [
+      "Isa 51:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:8",
+   "woerter": [
+    12,
+    13
+   ],
+   "bemerkung": "Gezählt ist die Verbindung דור דורים.",
+   "teile": [
+    [
+     "לדור דורים ג וסימנהון",
+     [],
+     "Dreimal, und dies sind ihre Merkworte."
+    ],
+    [
+     "וישועתי לדור",
+     [
+      "Isa 51:8"
+     ]
+    ],
+    [
+     "ולפני ירח דור דורים",
+     [
+      "Ps 72:5"
+     ]
+    ],
+    [
+     "שנותיך",
+     [
+      "Ps 102:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "51:11",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Der Zahlbuchstabe ist beschädigt; י (zehn) stützt sich auch auf die Randnote. Genannt sind acht Stellen, es fehlen Mi 5,2 und Hi 36,10.",
+   "teile": [
+    [
+     "ישובון י",
+     [],
+     "Zehnmal."
+    ],
+    [
+     "בהעצר שמים",
+     [
+      "1Kgs 8:35"
+     ]
+    ],
+    [
+     "בהעצר השמים",
+     [
+      "2Chr 6:26"
+     ]
+    ],
+    [
+     "גבול שמת",
+     [
+      "Ps 104:9"
+     ]
+    ],
+    [
+     "ופדויי יהוה ישובון",
+     [
+      "Isa 51:11"
+     ]
+    ],
+    [
+     "ופדויי יהוה",
+     [
+      "Isa 35:10"
+     ]
+    ],
+    [
+     "ופליטי חרב",
+     [
+      "Jer 44:28"
+     ]
+    ],
+    [
+     "תסתיר פניך יבהלון",
+     [
+      "Ps 104:29"
+     ]
+    ],
+    [
+     "כל באיה לא ישובון",
+     [
+      "Prov 2:19"
+     ]
+    ]
+   ],
+   "unsicher": true
+  }
+ ]
+}

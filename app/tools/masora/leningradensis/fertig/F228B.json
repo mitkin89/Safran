@@ -1,0 +1,834 @@
+{
+ "mp": [
+  {
+   "stelle": "23:1",
+   "woerter": [
+    9
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 24:62",
+    "1Sam 25:26",
+    "1Sam 25:33",
+    "2Kgs 23:11",
+    "Isa 23:1",
+    "Isa 24:10"
+   ],
+   "bemerkung": "In 2 Kön 23,11 ist das Wort defektiv geschrieben. Die Masora am unteren Rand nennt nur drei."
+  },
+  {
+   "stelle": "23:2",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 14:9",
+    "Isa 23:2"
+   ]
+  },
+  {
+   "stelle": "23:2",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:3",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 23:3",
+    "Isa 43:16",
+    "Ezek 16:4"
+   ]
+  },
+  {
+   "stelle": "23:4",
+   "woerter": [
+    14
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 25:4",
+    "Isa 1:2",
+    "Isa 23:4"
+   ]
+  },
+  {
+   "stelle": "23:4",
+   "woerter": [
+    17
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich fünf Stellen (Jes 23,4; Ps 45,15; 148,12; Est 2,2; 2,19)."
+  },
+  {
+   "stelle": "23:5",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 23:5",
+    "Hos 7:12"
+   ]
+  },
+  {
+   "stelle": "23:6",
+   "woerter": [
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Chr 1:7",
+    "Isa 23:6",
+    "Jonah 1:3",
+    "Jonah 4:2"
+   ],
+   "bemerkung": "Jon 1,3 zählt zweimal."
+  },
+  {
+   "stelle": "23:7",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 23:7",
+    "Job 20:4",
+    "Job 35:2",
+    "Ruth 1:19",
+    "Lam 2:15"
+   ]
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 23:8",
+    "Ezek 27:2"
+   ]
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    11
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 23:8",
+    "Isa 23:9",
+    "Prov 8:24"
+   ]
+  },
+  {
+   "stelle": "23:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:12",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:12",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:12",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "כתים ק",
+   "de": "Zu lesen (Qere): „כתים“.",
+   "belege": []
+  },
+  {
+   "stelle": "23:13",
+   "woerter": [
+    9
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 23:13",
+    "Amos 9:6",
+    "Ps 24:2",
+    "Ps 78:69"
+   ]
+  },
+  {
+   "stelle": "23:13",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "בחוניו ק",
+   "de": "Zu lesen (Qere): „בחוניו“.",
+   "belege": []
+  },
+  {
+   "stelle": "23:13",
+   "woerter": [
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 23:13",
+    "Jer 12:11",
+    "Jer 13:16"
+   ]
+  },
+  {
+   "stelle": "23:14",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:15",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:16",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "23:17",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich vier Stellen (Num 27,16; Jes 23,17; 24,21; 27,1)."
+  },
+  {
+   "stelle": "23:17",
+   "woerter": [
+    9
+   ],
+   "note": "ג בטע",
+   "de": "Dreimal mit diesem Akzent.",
+   "belege": [
+    "Lev 22:13",
+    "Isa 6:13",
+    "Isa 23:17"
+   ]
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 23:18",
+    "Prov 3:14",
+    "Prov 31:18"
+   ],
+   "bemerkung": "Jes 23,18 zählt zweimal."
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 23:18",
+    "Isa 55:2",
+    "Ezek 39:19",
+    "Hag 1:6"
+   ]
+  },
+  {
+   "stelle": "24:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:2",
+    "Hos 4:9"
+   ]
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Mit Patach kommt das Wort nur hier vor; ohne Artikel steht es noch Jes 42,19 und Hi 7,2."
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    9
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist מוכר auch mit anderen Vorsilben: Jes 24,2; Ez 7,12; 7,13."
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:2",
+   "woerter": [
+    14
+   ],
+   "note": "ב כת א",
+   "de": "Zweimal mit א geschrieben.",
+   "belege": [
+    "1Sam 22:2",
+    "Isa 24:2"
+   ]
+  },
+  {
+   "stelle": "24:5",
+   "woerter": [
+    1
+   ],
+   "note": "ח ראש פסוק",
+   "de": "Achtmal am Versanfang.",
+   "belege": [
+    "Gen 1:2",
+    "Lev 25:23",
+    "Lev 26:43",
+    "Deut 11:11",
+    "Josh 13:5",
+    "Isa 24:5",
+    "Ezek 36:34",
+    "Hos 2:24"
+   ]
+  },
+  {
+   "stelle": "24:6",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Verbindung der beiden Wörter."
+  },
+  {
+   "stelle": "24:6",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:6",
+    "Ezek 25:12"
+   ]
+  },
+  {
+   "stelle": "24:6",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:7",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 24:7",
+    "Isa 33:9",
+    "Hos 10:5"
+   ]
+  },
+  {
+   "stelle": "24:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 6:17",
+    "1Chr 25:6",
+    "Isa 24:9"
+   ]
+  },
+  {
+   "stelle": "24:9",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:10",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "24:11",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 24:11",
+    "Ps 144:14"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "23:1",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "מבוא ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "בדמים",
+     [
+      "1Sam 25:26",
+      "1Sam 25:33"
+     ]
+    ],
+    [
+     "מבית",
+     [
+      "Isa 23:1"
+     ]
+    ],
+    [
+     "סגר כל בית מבוא",
+     [
+      "Isa 24:10"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Randnote zum Wort zählt sechs Stellen; hier fehlen Gen 24,62 und 2 Kön 23,11, und das erste Stichwort trifft auf zwei Stellen zu."
+  },
+  {
+   "stelle": "23:2",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "דמו ב וחס",
+     [],
+     "Zweimal, und defektiv geschrieben."
+    ],
+    [
+     "עד הגיענו אליך",
+     [
+      "1Sam 14:9"
+     ]
+    ],
+    [
+     "ישבי אי",
+     [
+      "Isa 23:2"
+     ]
+    ]
+   ],
+   "bemerkung": "Im Bibeltext steht 1 Sam 14,9 אליכם."
+  },
+  {
+   "stelle": "23:3",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ובמים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "עזים",
+     [
+      "Isa 43:16"
+     ]
+    ],
+    [
+     "שחר",
+     [
+      "Isa 23:3"
+     ]
+    ],
+    [
+     "לא רחצת",
+     [
+      "Ezek 16:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:6",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "תרשישה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "עברו תרשישה",
+     [
+      "Isa 23:6"
+     ]
+    ],
+    [
+     "ויקם יונה לברח",
+     [
+      "Jonah 1:3"
+     ]
+    ],
+    [
+     "שנים בפסוקה קדמיה ובתריה",
+     [],
+     "Zweimal im Vers, das erste und das letzte."
+    ],
+    [
+     "על כן קדמתי",
+     [
+      "Jonah 4:2"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "Und eine Stelle:"
+    ],
+    [
+     "ובני יון אלישה ותרשישה דדברי הימים",
+     [
+      "1Chr 1:7"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:7",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "הזאת ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "עליזה",
+     [
+      "Isa 23:7"
+     ]
+    ],
+    [
+     "העיר",
+     [
+      "Lam 2:15"
+     ]
+    ],
+    [
+     "חשבת",
+     [
+      "Job 35:2"
+     ]
+    ],
+    [
+     "ידעת",
+     [
+      "Job 20:4"
+     ]
+    ],
+    [
+     "נעמי",
+     [
+      "Ruth 1:19"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "על צר ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "מי יעץ זאת",
+     [
+      "Isa 23:8"
+     ]
+    ],
+    [
+     "שא על צר",
+     [
+      "Ezek 27:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "נכבדי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "נכבדי ארץ",
+     [
+      "Isa 23:8"
+     ]
+    ],
+    [
+     "נכבדי ארץ",
+     [
+      "Isa 23:9"
+     ]
+    ],
+    [
+     "נכבדי מים",
+     [
+      "Prov 8:24"
+     ]
+    ]
+   ],
+   "bemerkung": "Dieselbe Masora steht auch am unteren Rand."
+  },
+  {
+   "stelle": "23:8",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "נכבדי ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ארץ",
+     [
+      "Isa 23:8"
+     ]
+    ],
+    [
+     "ארץ",
+     [
+      "Isa 23:9"
+     ]
+    ],
+    [
+     "מים",
+     [
+      "Prov 8:24"
+     ]
+    ]
+   ],
+   "bemerkung": "Wiederholung vom oberen Rand, mit kürzeren Stichworten."
+  },
+  {
+   "stelle": "23:13",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "יסדה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "אשור יסדה לציים",
+     [
+      "Isa 23:13"
+     ]
+    ],
+    [
+     "ואגדתו",
+     [
+      "Amos 9:6"
+     ]
+    ],
+    [
+     "על ימים",
+     [
+      "Ps 24:2"
+     ]
+    ],
+    [
+     "כארץ",
+     [
+      "Ps 78:69"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "23:18",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "סחרה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "והיה סחרה ואתננה",
+     [
+      "Isa 23:18"
+     ]
+    ],
+    [
+     "שנים בפסוקה",
+     [],
+     "Zweimal im Vers."
+    ],
+    [
+     "כי טוב סחרה מסחר",
+     [
+      "Prov 3:14"
+     ]
+    ],
+    [
+     "טעמה כי טוב סחרה",
+     [
+      "Prov 31:18"
+     ]
+    ]
+   ]
+  }
+ ]
+}

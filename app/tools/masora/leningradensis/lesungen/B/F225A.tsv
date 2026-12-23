@@ -1,0 +1,48 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	11:12	7	ונפצות	ל			sicher	
+mp	1	11:13	4	וצררי	ג חס	3mal defektiv	Jes 11,13; Am 5,12; Ps 143,12	sicher	Ps 23,5 und 31,12 andere Form (Endung mit Qamez)
+mm	oben	11:13	4	וצררי	צררי ג חס יהודה צדיק והאבדת כל צררי נפשי	3mal defektiv	יהודה = Jes 11,13 | צדיק = Am 5,12 | והאבדת כל צררי נפשי = Ps 143,12	sicher	
+mp	1	11:13	14	יצר	ל			sicher	nur in dieser Punktierung
+mp	1	11:14	1	ועפו	ל			sicher	
+mp	1	11:14	12	משלוח	ג מל	3mal plene	Jes 11,14; Est 9,19; Est 9,22	sicher	Est mit ומשלוח
+mp	1	11:15	16	והדריך	ל			sicher	
+mp	1	11:15	17	בנעלים	ב		Jes 11,15; Hld 7,2	sicher	
+mp	1	11:16	12	עלתו	ג		Ex 3,8; 1 Sam 15,2; Jes 11,16	sicher	mit Vorsilben (להעלתו, בעלתו)
+mp	1	12:1	9	ישב	ה		Ri 7,3; 1 Sam 20,5; 2 Sam 15,8; Jes 12,1; Ps 74,21	sicher	mm unten dazu; 2 Sam 15,8 Ketiv/Qere
+mm	unten	12:1	9	ישב	ישב ה ואנכי ישב אשב עם מי ירא וחרד אם ישוב ישיבני יהוה ישוב אל ישוב דך נכלם		ואנכי ישב אשב עם = 1 Sam 20,5 | מי ירא וחרד = Ri 7,3 | אם ישוב ישיבני יהוה = 2 Sam 15,8 | ישוב = Jes 12,1 | אל ישוב דך נכלם = Ps 74,21	sicher	Stichwort zu Jes 12,1 nur ישוב (Abteilung erschlossen)
+mp	1	12:2	8	עזי	ג		Ex 15,2; Jes 12,2; Ps 118,14	sicher	
+mp	1	12:3	4	ממעיני	ל			sicher	
+mp	1	12:3	5	הישועה	ג		1 Sam 14,45; Jes 12,3; Ps 3,9	sicher	
+mm	unten	12:3	5	הישועה	הישועה ג ויאמר העם אל שאול ה ושאבתם מים ליהוה הישועה		ויאמר העם אל שאול = 1 Sam 14,45 | ושאבתם מים = Jes 12,3 | ליהוה הישועה = Ps 3,9	sicher	ה nach שאול = Anfang von היונתן (Zeilenfüller)
+mp	2	12:4	10	עלילתיו	ב חס	2mal defektiv	1 Chr 16,8; Jes 12,4	sicher	
+mm	oben	12:4	10	עלילתיו	עלילותיו ב חסירין ואמרתם ביום ההוא הודו ליהוה דדברי הימים	2mal defektiv	ואמרתם ביום ההוא = Jes 12,4 | הודו ליהוה דדברי הימים = 1 Chr 16,8	sicher	
+mm	unten	12:4	13	נשגב	נשגב ונשגב ד קמצין הזכירו כי שכן יהללו את שם יהוה מגדל עז	4mal mit Qamez	הזכירו כי = Jes 12,4 | שכן = Jes 33,5 | יהללו את שם = Ps 148,13 | יהוה מגדל עז = Spr 18,10	sicher	ohne mp; Lemma-Ende ונשגבי?
+mp	2	12:5	6	מידעת	מודעת ק	Qere מודעת		sicher	Ketiv מידעת
+mp	2	12:6	1	צהלי	ב		Jes 10,30; Jes 12,6	sicher	
+mp	2	13:2	11	ויבאו	ז		Ex 14,16; Ex 14,17; Dtn 10,11; Jos 18,4; Jes 13,2; Jer 3,18; Ez 33,31	sicher	וְיבאו; Ez 33,31 plene
+mm	unten	13:2	11	ויבאו	ויבאו ז ובקעהו מחזק למסע הבו לכם נשפה בימים כמבוא		ובקעהו = Ex 14,16 | מחזק = Ex 14,17 | למסע = Dtn 10,11 | הבו לכם = Jos 18,4 | נשפה = Jes 13,2 | בימים = Jer 3,18 | כמבוא = Ez 33,31	sicher	erstes Stichwort undeutlich (ובקעהו/ובקעתו); ergibt genau 7
+mp	2	13:3	3	למקדשי	ה		2 Chr 26,18; 2 Chr 31,6; Jes 13,3; Ez 48,11; Esr 3,5	sicher	zählt alle Formen von מְקֻדָּשׁ; Zahl stimmt genau
+mp	2	13:4	11	נאספים	ג		1 Sam 13,11; Jes 13,4; Jes 57,1	sicher	
+mp	2	13:8	1	ונבהלו	ז בטע	7mal mit diesem Akzent (Schalschelet)		sicher	Akzent, mit suche.py nicht prüfbar
+mp	2	13:8	3	וחבלים	ל			unsicher	Kringel über וחבלים; Zählung findet mehr, in dieser Bedeutung („Wehen“) nur hier?
+mp	2	13:8	4	יאחזון	ל			sicher	
+mp	2	13:8	6	יחילון	ל			sicher	
+mp	2	13:8	12	להבים	ג		Gen 10,13; 1 Chr 1,11; Jes 13,8	sicher	Gen/Chr Volksname
+mp	3	13:9	12	וחטאיה	ל			sicher	
+mp	3	13:10	7	אורם	ג		Jes 13,10; Jer 4,23; Ijob 38,15	sicher	
+mm	oben	13:10	7	אורם	אורם ג וסימנהון כי כוכבי השמים ואל השמים ואין אורם וימנע מרשעים		כי כוכבי השמים = Jes 13,10 | ואל השמים ואין אורם = Jer 4,23 | וימנע מרשעים = Ijob 38,15	sicher	
+mp	3	13:10	8	חשך	ד		Jes 5,30; Jes 13,10; Ijob 18,6; Klgl 4,8	sicher	nur in dieser Punktierung
+mp	3	13:11	10	זדים	ד		Jes 13,11; Mal 3,15; Mal 3,19; Ps 86,14	sicher	dazu 6mal in Ps 119 (von der Note nicht erwähnt)
+mp	3	13:12	4	ואדם	ט		Gen 2,5; Jes 13,12; Jes 45,12; Ps 49,13; Spr 3,4; Spr 3,13; Spr 20,24; Ijob 34,15; Koh 9,15	sicher	Kringel ausgefüllt (Punkt über ד); Zahl stimmt genau
+mp	3	13:13	5	ותרעש	ל			sicher	nur in dieser Punktierung
+mp	3	13:14	2	כצבי	ב		Jes 13,14; Spr 6,5	sicher	Dtn 12,15 und 15,22 כַּצבי
+mp	3	13:14	4	וכצאן	ל			sicher	
+mm	oben	13:14	11,12,13	ואיש אל ארצו	ואיש אל ארצו ב ויעבר הרנה במחנה והיה כצבי מדח		ויעבר הרנה במחנה = 1 Kön 22,36 | והיה כצבי מדח = Jes 13,14	sicher	ohne mp
+mp	3	13:14	14	ינוסו	ב מל	2mal plene	Dtn 28,7; Jes 13,14	sicher	
+mm	oben	13:14	14	ינוסו	ינוסו ב מל ובשבעה דרכים דוברכות והיה כצבי	2mal plene; דוברכות = im Segensabschnitt	ובשבעה דרכים = Dtn 28,7 | והיה כצבי = Jes 13,14	sicher	
+mp	3	13:15	6	יפול	ז מל וכל משלי כות ב מ	7mal plene, und alle in Sprüche ebenso außer 2	1 Chr 12,20; Jes 10,34; Jes 13,15; Jes 54,15; Ez 6,12; Am 9,9; Koh 10,8; Koh 11,3	sicher	Zählung findet 8 außerhalb von Sprüche; Ende der Note mit Fleck
+mp	3	13:16	7	תשגלנה	תשכבנה ק	Qere תשכבנה		sicher	Ketiv תשגלנה; Note zwischen Sp. 2 und 3
+mp	3	13:17	1,2	הנני מעיר	ג		Jes 13,17; Jer 51,1; Ez 23,22	unsicher	kein Kringel erkennbar; Zahl paßt genau zu הנני מעיר
+mp	3	13:18	1	וקשתות	ב		2 Chr 26,14; Jes 13,18	sicher	
+mp	3	13:18	4,5	ופרי בטן	ל			sicher	mit ו nur hier
+mp	3	13:18	12	עינם	ב		Jes 13,18; Sach 5,6	sicher	mm dazu auf F225B unten

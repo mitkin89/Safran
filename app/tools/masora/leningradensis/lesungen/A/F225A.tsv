@@ -1,0 +1,47 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	11:12	7	וּנְפֻצוֹת	ל			sicher	
+mp	1	11:13	4	וְצֹרְרֵי	ג חס	שלשה חסר	Jes 11,13; Am 5,12; Ps 143,12	sicher	zählt ohne die Präfixe; Belege nach der mm am oberen Rand
+mp	1	11:13	14	יָצֹר	ל			sicher	
+mp	1	11:14	1	וְעָפוּ	ל			sicher	
+mp	1	11:14	12	מִשְׁלוֹח	ג מל	שלשה מלא	Jes 11,14; Est 9,19; Est 9,22	sicher	zweimal ומשלוח
+mp	1	11:15	16	וְהִדְרִיךְ	ל			sicher	
+mp	1	11:15	17	בַּנְּעָלִים	ב	שנים	Jes 11,15; Hld 7,2	sicher	
+mp	1	11:16	12	עֲלֹתוֹ	ג	שלשה	Ri 11,13; 1 Sam 15,2; Jes 11,16	sicher	die beiden anderen בעלותו / בעלתו
+mp	1	12:1	9	יָשֹׁב	ה	חמשה	Ri 7,3; 1 Sam 20,5; 2 Sam 15,8; Jes 12,1; Ps 74,21	sicher	Belege nach der mm am unteren Rand; 2 Sam 15,8 Ketiv ישיב
+mp	1	12:2	8	עָזִּי	ג	שלשה	Ex 15,2; Jes 12,2; Ps 118,14	sicher	
+mp	1	12:3	4	מִמַּעַיְנֵי	ל			sicher	
+mp	1	12:3	5	הַיְשׁוּעָה	ג	שלשה	1 Sam 14,45; Jes 12,3; Ps 3,9	sicher	
+mp	2	12:4	10	עֲלִילֹתָיו	ב חס	שנים חסר	1 Chr 16,8; Jes 12,4	sicher	
+mp	2	12:5	6,7	מידעת מוּדַעַת	מודעת ק	מודעת קרי		sicher	Qere
+mp	2	12:6	1	צַהֲלִי	ב	שנים	Jes 10,30; Jes 12,6	sicher	am linken Rand unter dem Qere
+mp	2	13:2	11	וְיָבֹאוּ	ז	שבעה	Ex 14,16; Ex 14,17; Dtn 10,11; Jos 18,4; Jes 13,2; Jer 3,18; Ez 33,31	sicher	Belege nach der mm am unteren Rand
+mp	2	13:3	3	לִמְקֻדָּשָׁי	ה	חמשה	2 Chr 26,18; 2 Chr 31,6; Jes 13,3; Ez 48,11; Esr 3,5	sicher	zählt die Formen von מקדש (Pual)
+mp	2	13:4	11	נֶאֱסָפִים	ג	שלשה	1 Sam 13,11; Jes 13,4; Jes 57,1	sicher	
+mp	2	13:8	1	וְנִבְהָלוּ	ז בטע	שבעה בטעם	Gen 19,16; Gen 24,12; Gen 39,8; Lev 8,23; Jes 13,8; Am 1,2; Esr 5,15	sicher	Wörter mit Schalschelet; Belegstellen nicht durch suche.py prüfbar (Text ohne Akzente)
+mp	2	13:8	3	וַחֲבָלִים	ל			sicher	
+mp	2	13:8	4	יֹאחֵזוּן	ל			sicher	
+mp	2	13:8	6	יְחִילוּן	ל			sicher	
+mp	2	13:8	12	לְהָבִים	ג	שלשה	Gen 10,13; 1 Chr 1,11; Jes 13,8	sicher	
+mp	3	13:9	12	וְחַטָּאֶיהָ	ל			sicher	
+mp	3	13:10	7	אוֹרָם	ג	שלשה	Jes 13,10; Jer 4,23; Hi 38,15	sicher	
+mp	3	13:10	8	חָשַׁךְ	ד	ארבעה	Jes 5,30; Jes 13,10; Hi 18,6; Klgl 4,8	sicher	
+mp	3	13:11	10	זֵדִים	ד	ארבעה	Jes 13,11; Mal 3,15; Mal 3,19; Ps 86,14	sicher	im ganzen 10mal; dazu 6mal in Ps 119, den die Zahl offenbar nicht mitrechnet
+mp	3	13:12	4	וְאָדָם	ט	תשעה	Gen 2,5; Jes 13,12; Jes 45,12; Ps 49,13; Spr 3,4; Spr 3,13; Spr 20,24; Hi 34,15; Koh 9,15	sicher	
+mp	3	13:13	5	וְתִרְעַשׁ	ל			sicher	so punktiert (sonst וַתִּרְעַשׁ)
+mp	3	13:14	2	כִּצְבִי	ב	שנים	Jes 13,14; Spr 6,5	sicher	
+mp	3	13:14	4	וּכְצֹאן	ל			sicher	
+mp	3	13:14	14	יָנוּסוּ	ב מל	שנים מלא	Dtn 28,7; Jes 13,14	sicher	
+mp	3	13:15	6	יִפּוֹל	ז מל וכל משלי כות במ ג	שבעה מלא וכל משלי כותיה בר מן שלשה		unsicher	auf mehreren Zeilen; ב durch Fleck beschädigt; plene außerhalb der Sprüche 8mal (1 Chr 12,20; Jes 10,34; 13,15; 54,15; Ez 6,12; Am 9,9; Koh 10,8; 11,3); defektives יפל mit Cholem in Spr 4mal (11,5; 11,28; 13,17; 26,27)
+mp	3	13:16	7,8	תשגלנה תִּשָּׁכַבְנָה	תשכבנה ק	תשכבנה קרי		sicher	Qere, am rechten Rand
+mp	3	13:18	1	וּקְשָׁתוֹת	ב	שנים	2 Chr 26,14; Jes 13,18	sicher	
+mp	3	13:18	4,5	וּפְרִי בֶטֶן	ל			sicher	
+mp	3	13:18	12	עֵינָם	ב	שנים	Jes 13,18; Sach 5,6	sicher	
+mm	oben	13:10	7	אוֹרָם	אורם ג וסימנהון כי כוכבי השמים ואל השמים ואין אורם וימנע מרשעים	אורם שלשה וסימנהון	כי כוכבי השמים = Jes 13,10 | ואל השמים ואין אורם = Jer 4,23 | וימנע מרשעים = Hi 38,15	sicher	
+mm	oben	13:14	11,12,13	וְאִישׁ אֶל אַרְצוֹ	ואיש אל ארצו ב ויעבר הרנה במחנה והיה כצבי מדח	ואיש אל ארצו שנים	ויעבר הרנה במחנה = 1 Kön 22,36 | והיה כצבי מדח = Jes 13,14	sicher	
+mm	oben	13:14	14	יָנוּסוּ	ינוסו ב מל ובשבעה דרכים דוברכות והיה כצבי	ינוסו שנים מלא	ובשבעה דרכים דוברכות = Dtn 28,7 | והיה כצבי = Jes 13,14	sicher	דוברכות = der Vers im Abschnitt der Segenssprüche
+mm	oben	11:13	4	וְצֹרְרֵי	צררי ג חס יהודה צדיק והאבדת כל צררי נפשי	צררי שלשה חסר	יהודה = Jes 11,13 | צדיק = Am 5,12 | והאבדת כל צררי נפשי = Ps 143,12	sicher	
+mm	oben	12:4	10	עֲלִילֹתָיו	עלילותיו ב חסירין ואמרתם ביום ההוא הודו ליהוה דדברי הימים	עלילתיו שנים חסרין	ואמרתם ביום ההוא = Jes 12,4 | הודו ליהוה דדברי הימים = 1 Chr 16,8	sicher	Stichwort in der Note selbst plene geschrieben
+mm	unten	12:1	9	יָשֹׁב	ישב ה ואנכי ישב אשב עם מי ירא וחרד אם ישוב ישיבני יהוה ישוב אל ישוב דך נכלם	ישב חמשה	ואנכי ישב אשב עם = 1 Sam 20,5 | מי ירא וחרד = Ri 7,3 | אם ישוב ישיבני יהוה = 2 Sam 15,8 | ישוב = Jes 12,1 | אל ישוב דך נכלם = Ps 74,21	sicher	Buchstaben von עם מי ירא וחרד eng und teils undeutlich; das einzelne ישוב als Jes 12,1 gedeutet
+mm	unten	12:4	13	נִשְׂגָּב	נשגב ונשגב ד קמצין הזכירו כי שוכן והללו את שם יהוה מגדל עז	נשגב ונשגב ארבעה קמצין	הזכירו = Jes 12,4 | כי שוכן = Jes 33,5 | והללו את שם יהוה = Ps 148,13 | מגדל עז = Spr 18,10	sicher	יהללו im Bibeltext
+mm	unten	12:3	5	הַיְשׁוּעָה	הישועה ג ויאמר העם אל שאול ה ושאבתם מים ליהוה הישועה	הישועה שלשה	ויאמר העם אל שאול = 1 Sam 14,45 | ושאבתם מים = Jes 12,3 | ליהוה הישועה = Ps 3,9	sicher	am Zeilenende ein einzelnes ה als Füllung
+mm	unten	13:2	11	וְיָבֹאוּ	ויבאו ז ובקעהו מחזק למסע הבו לכם נשפה בימים כמבוא	ויבאו שבעה	ובקעהו = Ex 14,16 | מחזק = Ex 14,17 | למסע = Dtn 10,11 | הבו לכם = Jos 18,4 | נשפה = Jes 13,2 | בימים = Jer 3,18 | כמבוא = Ez 33,31	sicher	

@@ -1,0 +1,703 @@
+{
+ "mp": [
+  {
+   "stelle": "44:12",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 28:11",
+    "Isa 44:12",
+    "Isa 44:13"
+   ]
+  },
+  {
+   "stelle": "44:12",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:12",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 28:11",
+    "Isa 44:12",
+    "Isa 44:13"
+   ],
+   "bemerkung": "Gezählt ist חרש auch hier; ein Kringel über dem Wort ist nicht deutlich zu erkennen."
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Patach.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht ein Patach: Nur hier hat das Alef Chatef-Patach, das zweite Mal im Vers Chatef-Qamets."
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:13",
+   "woerter": [
+    10
+   ],
+   "note": "בן נפתלי חילופא",
+   "de": "Ben Naftali weicht ab: mit Chatef-Patach.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das dritte Wort ist eng geschrieben und nicht sicher zu lesen. Darunter stehen die Zeichen Schwa und Patach: Ben Naftali liest wohl auch hier Chatef-Patach."
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:14",
+    "2Chr 36:13"
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    12
+   ],
+   "note": "ג נונין זעירין",
+   "de": "Drei kleine Nun.",
+   "belege": [],
+   "bemerkung": "Das Schluss-Nun von ארן ist eines von drei klein geschriebenen Nun. Das Wort נונין ist eng geschrieben und sieht fast wie נומן aus."
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    14
+   ],
+   "note": "ב זקף קמצ",
+   "de": "Zweimal mit Zaqef und Qamets.",
+   "belege": [
+    "Josh 5:14",
+    "Isa 44:15"
+   ]
+  },
+  {
+   "stelle": "44:17",
+   "woerter": [
+    5
+   ],
+   "note": "יסגד ק",
+   "de": "Zu lesen (Qere): „יסגד“.",
+   "belege": []
+  },
+  {
+   "stelle": "44:18",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:18",
+    "Ps 82:5",
+    "Dan 12:10"
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    1
+   ],
+   "note": "ט פסוק ולא ולא ולא",
+   "de": "Neun Verse mit dreimal ולא.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Es gibt 18 Verse mit genau dreimal ולא; lässt man die Verse beiseite, in denen auch לא vorkommt, sind es acht."
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    27
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 44:19"
+   ],
+   "bemerkung": "Die zweite Stelle ist das Ketiv יסגוד in Jes 44,17."
+  },
+  {
+   "stelle": "44:21",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "44:22",
+   "woerter": [
+    2
+   ],
+   "note": "ב קמ",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 44:22",
+    "Isa 60:8"
+   ]
+  },
+  {
+   "stelle": "44:22",
+   "woerter": [
+    6
+   ],
+   "note": "ח בטע",
+   "de": "Achtmal mit diesem Akzent.",
+   "belege": [
+    "Num 10:36",
+    "Isa 44:22",
+    "Jer 3:12",
+    "Hos 14:2",
+    "Ps 6:5",
+    "Ps 7:8",
+    "Ps 90:13",
+    "Ps 126:4"
+   ]
+  },
+  {
+   "stelle": "44:23",
+   "woerter": [
+    20
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:23",
+    "Jer 32:20",
+    "Ps 78:71"
+   ]
+  },
+  {
+   "stelle": "44:24",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "מאתי ק",
+   "de": "Zu lesen (Qere): „מאתי“.",
+   "belege": []
+  },
+  {
+   "stelle": "44:25",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 44:25",
+    "Job 12:17",
+    "Eccl 7:7"
+   ]
+  },
+  {
+   "stelle": "44:26",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 44:26",
+    "Isa 44:28",
+    "Prov 16:7",
+    "Job 23:14"
+   ],
+   "bemerkung": "Mitgezählt sind die defektiven Schreibungen ישלם in Jes 44,28 und Spr 16,7."
+  },
+  {
+   "stelle": "44:28",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 38:12",
+    "Isa 44:28",
+    "Zech 11:17",
+    "Zech 13:7",
+    "Ps 23:1"
+   ]
+  },
+  {
+   "stelle": "44:28",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 44:28",
+    "Ezra 3:6"
+   ]
+  },
+  {
+   "stelle": "44:28",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:1",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "45:2",
+   "woerter": [
+    5
+   ],
+   "note": "אישר ק",
+   "de": "Zu lesen (Qere): „אישר“.",
+   "belege": []
+  },
+  {
+   "stelle": "45:2",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 45:2",
+    "Ps 75:11"
+   ]
+  },
+  {
+   "stelle": "45:3",
+   "woerter": [
+    3
+   ],
+   "note": "יא מל",
+   "de": "Elfmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht das Wort neunmal so geschrieben, mit Vorsilben 13-mal."
+  },
+  {
+   "stelle": "45:5",
+   "woerter": [
+    3
+   ],
+   "note": "ו פסוק ואין אין",
+   "de": "Sechs Verse mit ואין und danach אין.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben solche Verse."
+  },
+  {
+   "stelle": "45:6",
+   "woerter": [
+    2
+   ],
+   "note": "יב",
+   "de": "Zwölfmal.",
+   "belege": [
+    "Lev 23:43",
+    "1Kgs 14:2",
+    "Isa 44:9",
+    "Isa 45:6",
+    "Jer 31:34",
+    "Ezek 20:26",
+    "Hos 9:7",
+    "Ps 9:21",
+    "Ps 78:6",
+    "Neh 4:5",
+    "2Chr 6:29",
+    "2Chr 6:33"
+   ]
+  },
+  {
+   "stelle": "45:7",
+   "woerter": [
+    3
+   ],
+   "note": "ל בטע",
+   "de": "Einmalig mit diesem Akzent.",
+   "belege": [],
+   "bemerkung": "Das Wort steht im selben Vers noch einmal, dort mit anderem Akzent."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "44:7",
+   "woerter": [
+    8,
+    9
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite.",
+   "teile": [
+    [
+     "עם עולם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "משומי עם עולם ואתיות",
+     [
+      "Isa 44:7"
+     ]
+    ],
+    [
+     "את יורדי בור",
+     [
+      "Ezek 26:20"
+     ]
+    ],
+    [
+     "ושאר עד עולם",
+     [],
+     "Und sonst: „עד עולם“."
+    ]
+   ]
+  },
+  {
+   "stelle": "44:12",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "חרש ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מעשה חרש אבן",
+     [
+      "Exod 28:11"
+     ]
+    ],
+    [
+     "חרש ברזל",
+     [
+      "Isa 44:12"
+     ]
+    ],
+    [
+     "חרש עצים",
+     [
+      "Isa 44:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:14",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "ויאמץ ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "ויאמץ לו בעצי",
+     [
+      "Isa 44:14"
+     ]
+    ],
+    [
+     "ויאמץ את לבבו",
+     [
+      "2Chr 36:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:15",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "וישתחו ב זקף קמץ",
+     [],
+     "Zweimal mit Zaqef und Qamets."
+    ],
+    [
+     "ויפל יהושע",
+     [
+      "Josh 5:14"
+     ]
+    ],
+    [
+     "אף יפעל אל וישתחו",
+     [
+      "Isa 44:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:19",
+   "woerter": [
+    2
+   ],
+   "bemerkung": "וחבירו („und die Parallelstelle“) meint Ps 18,21. In Ps 54,7 und Spr 12,14 ist ישיב das Qere. Einige Stichworte sind eng geschrieben: כבר sieht wie ככר aus, יונה fast wie חנה.",
+   "teile": [
+    [
+     "ישיב כד",
+     [],
+     "24-mal."
+    ],
+    [
+     "ישטמנו",
+     [
+      "Gen 50:15"
+     ]
+    ],
+    [
+     "בעל",
+     [
+      "Exod 21:34"
+     ]
+    ],
+    [
+     "רבות",
+     [
+      "Lev 25:51"
+     ]
+    ],
+    [
+     "מעט",
+     [
+      "Lev 25:52"
+     ]
+    ],
+    [
+     "ירבה",
+     [
+      "Deut 17:16"
+     ]
+    ],
+    [
+     "הרנינו",
+     [
+      "Deut 32:43"
+     ]
+    ],
+    [
+     "לאיש",
+     [
+      "1Sam 26:23"
+     ]
+    ],
+    [
+     "כבר וחבירו",
+     [
+      "2Sam 22:21",
+      "Ps 18:21"
+     ]
+    ],
+    [
+     "אמרי",
+     [
+      "1Kgs 2:17"
+     ]
+    ],
+    [
+     "תבונה",
+     [
+      "Isa 44:19"
+     ]
+    ],
+    [
+     "יונה",
+     [
+      "Ezek 18:7"
+     ]
+    ],
+    [
+     "בנשך",
+     [
+      "Ezek 18:8"
+     ]
+    ],
+    [
+     "עני",
+     [
+      "Ezek 18:12"
+     ]
+    ],
+    [
+     "וחבל",
+     [
+      "Ezek 33:15"
+     ]
+    ],
+    [
+     "וריב",
+     [
+      "Hos 12:3"
+     ]
+    ],
+    [
+     "הכעיס",
+     [
+      "Hos 12:15"
+     ]
+    ],
+    [
+     "הרע",
+     [
+      "Ps 54:7"
+     ]
+    ],
+    [
+     "אלוה",
+     [
+      "Job 9:13"
+     ]
+    ],
+    [
+     "התאמין",
+     [
+      "Job 39:12"
+     ]
+    ],
+    [
+     "מענה רך ישיב חמה",
+     [
+      "Prov 15:1"
+     ]
+    ],
+    [
+     "מפרי",
+     [
+      "Prov 12:14"
+     ]
+    ],
+    [
+     "כצנת",
+     [
+      "Prov 25:13"
+     ]
+    ],
+    [
+     "לאיים",
+     [
+      "Dan 11:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "44:23",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "דיהושע heißt „im Buch Josua“ und unterscheidet die Stelle von Ri 1,15.",
+   "teile": [
+    [
+     "תחתיות ז ומל",
+     [],
+     "Siebenmal, und plene."
+    ],
+    [
+     "נתתני דיהושע",
+     [
+      "Josh 15:19"
+     ]
+    ],
+    [
+     "שתני בבור",
+     [
+      "Ps 88:7"
+     ]
+    ],
+    [
+     "והורדתיך",
+     [
+      "Ezek 26:20"
+     ]
+    ],
+    [
+     "רנו",
+     [
+      "Isa 44:23"
+     ]
+    ],
+    [
+     "נהה",
+     [
+      "Ezek 32:18"
+     ]
+    ],
+    [
+     "עילם",
+     [
+      "Ezek 32:24"
+     ]
+    ],
+    [
+     "קראתי שמך יהוה",
+     [
+      "Lam 3:55"
+     ]
+    ]
+   ]
+  }
+ ]
+}

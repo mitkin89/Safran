@@ -1,0 +1,811 @@
+{
+ "mp": [
+  {
+   "stelle": "26:5",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:8",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:9",
+   "woerter": [
+    7
+   ],
+   "note": "ב אלי אתה",
+   "de": "Zweimal; die andere Stelle: „mein Gott bist du“ (Ps 63,2).",
+   "belege": [
+    "Isa 26:9",
+    "Ps 63:2"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Wort אתה ist undeutlich geschrieben, es sieht eher wie אוסד aus."
+  },
+  {
+   "stelle": "26:11",
+   "woerter": [
+    2
+   ],
+   "note": "ג מלעל",
+   "de": "Dreimal, mit Betonung auf der vorletzten Silbe.",
+   "belege": [
+    "Deut 32:27",
+    "1Sam 2:1",
+    "Isa 26:11"
+   ]
+  },
+  {
+   "stelle": "26:12",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:13",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:14",
+   "woerter": [
+    3
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 9:21",
+    "Isa 26:14",
+    "Isa 26:19",
+    "Isa 38:16",
+    "Ezek 20:25",
+    "Zech 1:5",
+    "Job 21:7"
+   ],
+   "bemerkung": "Ein Leser las die Zahl als ו. Zum selben Wort in Jes 26,19 steht deutlich ז."
+  },
+  {
+   "stelle": "26:14",
+   "woerter": [
+    6
+   ],
+   "note": "ז חס",
+   "de": "Siebenmal defektiv.",
+   "belege": [
+    "Num 30:8",
+    "2Sam 2:14",
+    "Isa 14:21",
+    "Isa 26:14",
+    "Isa 27:9",
+    "Ps 1:5",
+    "Ps 78:6"
+   ]
+  },
+  {
+   "stelle": "26:15",
+   "woerter": [
+    5
+   ],
+   "note": "ב בפס",
+   "de": "Zweimal im Vers.",
+   "belege": [
+    "Isa 26:15"
+   ]
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:16",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 9:21",
+    "Isa 26:14",
+    "Isa 26:19",
+    "Isa 38:16",
+    "Ezek 20:25",
+    "Zech 1:5",
+    "Job 21:7"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    2
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Diese Form steht nur hier. Der Kringel steht am Ende von מתיך."
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    4
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Deut 33:11",
+    "2Sam 22:39",
+    "Isa 26:19",
+    "Ps 35:11",
+    "Dan 7:10",
+    "Dan 7:17",
+    "Dan 7:24"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 4:39",
+    "Isa 26:19"
+   ]
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    6
+   ],
+   "note": "יתיר י",
+   "de": "Überzähliges Jod.",
+   "belege": []
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    6
+   ],
+   "note": "דלתך ק",
+   "de": "Zu lesen (Qere): „דלתך“.",
+   "belege": []
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    13
+   ],
+   "note": "יעבר ק",
+   "de": "Zu lesen (Qere): „יעבר“.",
+   "belege": []
+  },
+  {
+   "stelle": "26:20",
+   "woerter": [
+    13
+   ],
+   "note": "יתיר ו",
+   "de": "Überzähliges Waw.",
+   "belege": []
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    8
+   ],
+   "note": "ה חס בסיפ",
+   "de": "Fünfmal defektiv in diesem Buch.",
+   "belege": [
+    "Isa 6:1",
+    "Isa 10:24",
+    "Isa 20:6",
+    "Isa 26:21",
+    "Isa 37:16"
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 13:9",
+    "Isa 26:21"
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    19
+   ],
+   "note": "ב חד מל",
+   "de": "Zweimal, davon einmal plene.",
+   "belege": [
+    "Isa 26:21",
+    "Prov 7:26"
+   ]
+  },
+  {
+   "stelle": "27:1",
+   "woerter": [
+    12
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Isa 27:1",
+    "Job 26:13"
+   ],
+   "bemerkung": "Hi 26,13 hat im gedruckten Text בריח mit Jod."
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort allein steht öfter (zum Beispiel Jes 32,12); einmalig ist die Verbindung כרם חמד."
+  },
+  {
+   "stelle": "27:2",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 27:3",
+    "Ezek 26:16",
+    "Ezek 32:10",
+    "Job 7:18"
+   ]
+  },
+  {
+   "stelle": "27:4",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:4",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:6",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:7",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:7",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:7",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:8",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:8",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:9",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Num 35:33",
+    "Isa 22:14",
+    "Isa 27:9",
+    "Prov 16:6"
+   ]
+  },
+  {
+   "stelle": "27:9",
+   "woerter": [
+    9
+   ],
+   "note": "ב חד חס הסיר המצנפת",
+   "de": "Zweimal, davon einmal defektiv; die andere Stelle: „nimm den Kopfbund ab“ (Ez 21,31).",
+   "belege": [
+    "Isa 27:9",
+    "Ezek 21:31"
+   ]
+  },
+  {
+   "stelle": "27:10",
+   "woerter": [
+    8
+   ],
+   "note": "ו",
+   "de": "Sechsmal mit Patach.",
+   "belege": [
+    "Isa 14:17",
+    "Isa 27:10",
+    "Jer 9:11",
+    "Hos 2:5",
+    "Zeph 2:13",
+    "Ps 106:9"
+   ],
+   "bemerkung": "Das Vokalzeichen steht unter dem Zahlzeichen."
+  },
+  {
+   "stelle": "27:10",
+   "woerter": [
+    14
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 41:30",
+    "Lev 16:20",
+    "Num 4:15",
+    "Josh 24:20",
+    "Isa 27:10",
+    "Ezek 42:15"
+   ],
+   "bemerkung": "Die Masora magna zum selben Wort nennt ז (sieben), führt aber ebenfalls sechs Stellen auf."
+  },
+  {
+   "stelle": "27:11",
+   "woerter": [
+    7
+   ],
+   "note": "ג מל בסיפ",
+   "de": "Dreimal plene in diesem Buch.",
+   "belege": [
+    "Isa 27:11",
+    "Isa 28:4",
+    "Isa 37:26"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "26:19",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "יקומון ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "ומשנאיו מן יקומון",
+     [
+      "Deut 33:11"
+     ]
+    ],
+    [
+     "ואכלם ואמחצם",
+     [
+      "2Sam 22:39"
+     ]
+    ],
+    [
+     "יחיו מתיך",
+     [
+      "Isa 26:19"
+     ]
+    ],
+    [
+     "יקומון עדי חמס",
+     [
+      "Ps 35:11"
+     ]
+    ],
+    [
+     "ורבו רבון",
+     [
+      "Dan 7:10"
+     ]
+    ],
+    [
+     "ארבעה מלכין",
+     [
+      "Dan 7:17"
+     ]
+    ],
+    [
+     "עשרה מלכין יקמון",
+     [
+      "Dan 7:24"
+     ]
+    ],
+    [
+     "בתרייה יקמון כת",
+     [],
+     "Das letzte יקמון geschrieben."
+    ],
+    [
+     "ושאר מל",
+     [],
+     "Die übrigen plene."
+    ]
+   ],
+   "bemerkung": "Die Mitte beider Zeilen ist abgerieben. Das Wort בתרייה („das letzte“) ist undeutlich; ein Leser las בסיפיה."
+  },
+  {
+   "stelle": "26:19",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "ארות ב חד מל וחד חס",
+     [],
+     "Zweimal: einmal plene und einmal defektiv."
+    ],
+    [
+     "ויצא אחד אל ארת כת",
+     [
+      "2Kgs 4:39"
+     ],
+     "ארת geschrieben."
+    ],
+    [
+     "כי טל אורת כתב",
+     [
+      "Isa 26:19"
+     ],
+     "אורת geschrieben."
+    ]
+   ]
+  },
+  {
+   "stelle": "26:21",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "דמיה ג ומל וסימנהון",
+     [],
+     "Dreimal, und plene, und das sind die Stichworte."
+    ],
+    [
+     "וטהרה ממקר דמיה",
+     [
+      "Lev 12:7"
+     ]
+    ],
+    [
+     "והיא גלתה",
+     [
+      "Lev 20:18"
+     ]
+    ],
+    [
+     "וגלתה הארץ",
+     [
+      "Isa 26:21"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:3",
+   "woerter": [
+    9,
+    10
+   ],
+   "teile": [
+    [
+     "לילה ויום ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "להיות עיניך פתחות דמלכים",
+     [
+      "1Kgs 8:29"
+     ],
+     "In den Königsbüchern."
+    ],
+    [
+     "אצרנה",
+     [
+      "Isa 27:3"
+     ]
+    ],
+    [
+     "לך כנוס",
+     [
+      "Esth 4:16"
+     ]
+    ]
+   ],
+   "bemerkung": "Der Zusatz דמלכים grenzt die Stelle gegen die Parallele 2 Chr 6,20 ab."
+  },
+  {
+   "stelle": "27:10",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "משלח ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "והיה כעוף נדד קן",
+     [
+      "Isa 16:2"
+     ]
+    ],
+    [
+     "כי עיר בצורה",
+     [
+      "Isa 27:10"
+     ]
+    ],
+    [
+     "ונער משלח",
+     [
+      "Prov 29:15"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "27:10",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "וכלה ז וסימנהון",
+     [],
+     "Siebenmal, und das sind die Stichworte."
+    ],
+    [
+     "הרעב",
+     [
+      "Gen 41:30"
+     ]
+    ],
+    [
+     "מכפר",
+     [
+      "Lev 16:20"
+     ]
+    ],
+    [
+     "אהרן ובניו",
+     [
+      "Num 4:15"
+     ]
+    ],
+    [
+     "וכלה אתכם",
+     [
+      "Josh 24:20"
+     ]
+    ],
+    [
+     "סעיפיה",
+     [
+      "Isa 27:10"
+     ]
+    ],
+    [
+     "וכלה את מדות",
+     [
+      "Ezek 42:15"
+     ]
+    ]
+   ],
+   "bemerkung": "Die Zahl sieht wie ז (sieben) aus, aufgeführt sind sechs Stellen; auch die Randnote zum selben Wort zählt sechs."
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "לאחד ז פתח",
+     [],
+     "Siebenmal mit Patach."
+    ],
+    [
+     "מתת לאחד",
+     [
+      "Deut 28:55"
+     ]
+    ],
+    [
+     "ויקרא",
+     [
+      "2Sam 1:15"
+     ]
+    ],
+    [
+     "קרא",
+     [
+      "2Kgs 9:1"
+     ]
+    ],
+    [
+     "ואתם תלקטו",
+     [
+      "Isa 27:12"
+     ]
+    ],
+    [
+     "מתנה",
+     [
+      "Ezek 46:17"
+     ]
+    ],
+    [
+     "נעם ב בו",
+     [
+      "Zech 11:7"
+     ],
+     "Zweimal in diesem Vers."
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite. Das Stichwort קרא ist verwischt und aus der Stelle erschlossen."
+  }
+ ]
+}

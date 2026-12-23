@@ -1,0 +1,62 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	56:6	1,2	וּבְנֵי הַנֵּכָר	ל			sicher	
+mp	1	56:6	4,5	עַל יְהוָה	לא	31		sicher	Zahl 31; suche.py zählt genau 31
+mp	1	56:6	7	וּלְאַהֲבָה	ב		Dtn 10,12; Jes 56,6	sicher	
+mp	1	56:6	18,19	וּמַחֲזִיקִים בִּבְרִיתִי	ב		Jes 56,4; Jes 56,6	sicher	Kringel am Zeilenanfang vor בבריתי
+mp	1	56:7	1	וַהֲבִיאוֹתִים	ב מל		Jes 56,7; Neh 1,9	sicher	
+mp	1	56:7	5	וְשִׂמַּחְתִּים	ב		Jes 56,7; Jer 31,13	sicher	
+mp	1	56:7	8	עוֹלֹתֵיהֶם	ב כת כן	ב כתיב כן	Jes 56,7	unsicher	Lesung klar; blasser Kringel über עולתיהם, Schreibung sonst nicht gefunden. Wegen der Höhe zu dieser Zeile, nicht zu 57,5
+mp	1	56:7	12	מִזְבְּחִי	ח		Ex 20,23; Ex 21,14; 1 Sam 2,28; 1 Sam 2,33; Jes 56,7; Jes 60,7; Mal 1,7; Mal 1,10	sicher	מִזְבְּחִי; siehe mm unten
+mp	1	56:7	17	יִקָּרֵא	כא	21		sicher	יִקָּרֵא: suche.py zählt 20
+mp	1	56:9	4	אֵתָיוּ	ג		Jes 21,12; Jes 56,9; Jes 56,12	sicher	siehe mm unten
+mp	1	56:9	4,5	אֵתָיוּ לֶאֱכֹל	ל			sicher	Kringel zwischen אתיו und לאכל; rechtes der beiden ל zwischen Sp. 1 und 2
+mp	1	56:10	1	צפו	צפיו ק	צפיו קרי		sicher	Ketiv צפו
+mp	1	56:10	11	יוּכְלוּ	יא	אחד עשר	2 Sam 17,17; Jes 56,10; Jer 1,19; Jer 5,22; Jer 6,10; Jer 11,11; Jer 15,20; Hos 8,5; Ps 21,12; Hld 8,7; Klgl 4,14	sicher	Buchstabenform des י ungewöhnlich breit; Zählung ohne Jos 15,63 (Qere) und Ez 42,5 paßt
+mp	1	56:11	11	הָבִין	ה		1 Kön 3,11; Jes 28,19; Jes 56,11; Ps 32,9; Spr 14,8	sicher	הָבִין; siehe mm unten
+mp	1	56:11	17	מִקָּצֵהוּ	ב		Jes 56,11; Ez 25,9	sicher	
+mp	1	56:12	4	וְנִסְבְּאָה	ל			sicher	Kringel über dem Wortende
+mp	2	56:12	7	כָזֶה	ה		Gen 41,38; Jes 56,12; Jer 5,9; Jer 5,29; Jer 9,8	sicher	כזה mit Qamats
+mp	2	57:1	2	אָבָד	ב	ב זקף קמץ	Jes 57,1	unsicher	Über dem ב steht das Zeichen Zaqef, darunter ein Qamats: אָבָד mit diesem Akzent 2mal. אָבָד im ganzen: Jes 57,1; Mi 4,9; Jon 4,10; Hi 4,7. Note zwischen Sp. 2 und 3, möglich auch zu נואש 57,10
+mp	2	57:1	16	נֶאֱסַף	ב חד פת וחד קמצ	ב, חד פתח וחד קמץ	Gen 49,29; Jes 57,1	unsicher	Lesung klar; suche.py: נֶאֱסַף auch Num 27,13; Num 27,13 am Satzende, Gen 49,29 נֶאֱסָף
+mp	2	57:2	5	מִשְׁכְּבוֹתָם	ד		Jes 57,2; Hos 7,14; Mi 2,1; Ps 149,5	sicher	Note rechts der Spalte, Kringel über משכבותם
+mp	2	57:3	5	עֹנְנָה	ל			sicher	
+mp	2	57:3	8	וַתִּזְנֶה	ל			unsicher	Lesung ל klar, widerspricht aber der mm unten (ב)
+mp	2	57:4	8	תַּאֲרִיכוּ	ג		Dtn 11,9; Dtn 32,47; Jes 57,4	sicher	
+mp	2	57:5	1	הַנֵּחָמִים	ל			sicher	
+mp	2	57:5	2	בָּאֵלִים	ב		Jes 57,5	unsicher	Kringel über באלים; Schreibung nur hier, zweite Stelle wohl Ex 15,11 באלם
+mp	2	57:6	1	בְּחַלְּקֵי	ל			sicher	
+mp	2	57:6	4,5	הֵם הֵם	ל			sicher	
+mp	2	57:6	11	הֶעֱלִית	ל			sicher	הֶעֱלִית so nur hier; linkes der beiden ל zwischen Sp. 1 und 2
+mp	2	57:6	15	אֶנָּחֵם	ג		Jes 1,24; Jes 57,6; Ez 24,14	sicher	
+mp	2	57:7	4	וְנִשָּׂא	יב	שנים עשר		sicher	Nifal ונשא; dieselbe Note zu 57,15
+mp	2	57:7	9	עָלִית	ג		Jes 22,1; Jes 57,7; Spr 31,29	sicher	עָלִית
+mp	2	57:8	8,9	גִּלִּית וַתַּעֲלִי	ל			sicher	Kringel zwischen גלית und ותעלי
+mp	2	57:8	15	אָהַבְתְּ	ב		Jes 57,8; Ez 16,37	sicher	siehe mm oben
+mp	2	57:9	5	רִקֻּחָיִךְ	ל			sicher	
+mp	2	57:9	6	וַתְּשַׁלְּחִי	ב		1 Sam 19,17; Jes 57,9	sicher	siehe mm oben
+mp	3	57:10	6	נוֹאָשׁ	ד		1 Sam 27,1; Jes 57,10; Jer 2,25; Jer 18,12	sicher	mit ונואש 1 Sam 27,1
+mp	3	57:11	1,2	וְאֶת מִי	ד		1 Sam 12,3; Jes 28,9; Jes 57,11; Hi 12,3	sicher	
+mp	3	57:11	14,15	הֲלֹא אֲנִי	ג		Jes 45,21; Jes 57,11; 1 Chr 21,17	sicher	Jes 45,21 הלוא
+mp	3	57:11	17	וּמֵעֹלָם	ג חד מנה חס	ג, חד מנהון חסר	Jes 57,11; Jes 64,3; Ps 90,2	unsicher	drittes Wort (מנה) undeutlich, Rest klar
+mp	3	57:13	10	וְהַחוֹסֶה	ל מל			sicher	
+mp	3	57:14	2,3	סֹלּוּ סֹלּוּ	ב		Jes 57,14; Jes 62,10	sicher	siehe mm unten
+mp	3	57:15	1,2,3,4	כִּי כֹה אָמַר רָם	ל			sicher	Kringel zwischen כי und כה; כי כה אמר רם nur hier
+mp	3	57:15	5	וְנִשָּׂא	יב	שנים עשר		sicher	Nifal ונשא; dieselbe Note zu 57,7
+mp	3	57:15	12	אֶשְׁכּוֹן	ב מל		Jes 57,15; Hi 29,25	sicher	siehe mm oben
+mp	3	57:15	15,16	וּשְׁפַל רוּחַ	ג		Jes 57,15; Spr 16,19; Spr 29,23	sicher	rechtes der beiden ג
+mp	3	57:15	17	לְהַחֲיוֹת	ג		Gen 6,20; Gen 19,19; 2 Sam 8,2; Jes 57,15	unsicher	linkes der beiden ג, Lesung klar; suche.py zählt 4
+mp	3	57:16	7	אֶקְּצוֹף	ל מל			sicher	
+mp	3	57:17	6	וְאֶקְצֹף	ל			sicher	
+mp	3	57:18	5	וַאֲשַׁלֵּם	ג		2 Sam 15,7; Jes 57,18; Hi 41,3	sicher	
+mp	3	57:18	6	נִחֻמִים	ב		Jes 57,18; Sach 1,13	sicher	siehe mm unten
+mp	3	57:19	2	נוב	ניב קרי			sicher	Ketiv נוב
+mm	unten	56:7	12	מִזְבְּחִי	מזבחי ח במעלות בערמה ובחור אכרית והביאותים כל צאן תאירו מגישים		במעלות = Ex 20,23 | בערמה = Ex 21,14 | ובחור = 1 Sam 2,28 | אכרית = 1 Sam 2,33 | והביאותים = Jes 56,7 | כל צאן = Jes 60,7 | תאירו = Mal 1,10 | מגישים = Mal 1,7	sicher	Einzelne Buchstaben (ובחור, אכרית, תאירו) undeutlich
+mm	unten	56:9	4	אֵתָיוּ	אתיו ג תבעיון בעיו שבו אקחה לאכל		תבעיון בעיו שבו = Jes 21,12 | אקחה = Jes 56,12 | לאכל = Jes 56,9	sicher	Fleck auf dem Stichwort
+mm	unten	56:11	11	הָבִין	הבין ה וסימנהון חזון כלביה שאלין חכמה לסוסיה	ה וסימנהון (Merksatz in aramäischer Form)	חזון = Jes 28,19 | כלביה = Jes 56,11 | שאלין = 1 Kön 3,11 | חכמה = Spr 14,8 | לסוסיה = Ps 32,9	unsicher	Merksatz, keine wörtlichen Stichworte: כלבים 56,11; שאלת 1 Kön 3,11; חכמת ערום Spr 14,8; כסוס Ps 32,9. חזון für Jes 28,19 erschlossen
+mm	unten	57:3	8	וַתִּזְנֶה	ותזנה ב עליו זרע מנאף		עליו = Ri 19,2 | זרע מנאף = Jes 57,3	sicher	mp hat ל
+mm	oben	57:8	15	אָהַבְתְּ	אהבת ב אהבת משכבם ואת כל אשר אהבת		אהבת משכבם = Jes 57,8 | ואת כל אשר אהבת = Ez 16,37	sicher	
+mm	oben	57:9	6	וַתְּשַׁלְּחִי	ותשלחי ב את איבי ותשלחי ציריך עד		את איבי = 1 Sam 19,17 | ותשלחי ציריך עד = Jes 57,9	sicher	
+mm	unten	57:14	2,3	סֹלּוּ סֹלּוּ	סלו סלו ב ואמר סלו סלו עברו בשערים		ואמר סלו סלו = Jes 57,14 | עברו בשערים = Jes 62,10	sicher	
+mm	oben	57:15	11	וְקָדוֹשׁ	וקדוש ג מרום וקדוש אשכון וקדוש שמו אלוה מתימן יבוא וקדוש		מרום וקדוש אשכון = Jes 57,15 | וקדוש שמו = Jes 57,15 | אלוה מתימן יבוא וקדוש = Hab 3,3	sicher	keine mp am Wort; וקדוש ישראל Jes 41,20 und Ps 78,41 nicht mitgezählt
+mm	oben	57:15	12	אֶשְׁכּוֹן	אשכון ב מרום וקדוש אשכון ואת דכא כמלך בגדוד		מרום וקדוש אשכון ואת דכא = Jes 57,15 | כמלך בגדוד = Hi 29,25	sicher	in Hi 29,25 ואשכון
+mm	unten	57:18	6	נִחֻמִים	נחמים ב וחסיר ואשלם נחמים דברים נחמים	ב וחסיר	ואשלם נחמים = Jes 57,18 | דברים נחמים = Sach 1,13	sicher	

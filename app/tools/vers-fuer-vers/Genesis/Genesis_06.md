@@ -2,96 +2,117 @@
 
 Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
-Das Kapitel führt von einer rätselhaften Erzählung über die „Gottessöhne“ (V. 1–4) zum Beschluss der Flut (V. 5–8) und zum Auftrag an Noah, eine Arche zu bauen (V. 9–22). Anders als in den Flutsagen Mesopotamiens richtet die Flut hier menschliches Unrecht und entspringt keiner Laune von Göttern (Sarna, Cassuto).
+Das Kapitel führt von einer rätselhaften Erzählung über die „Gottessöhne“ (V. 1–4) zum Beschluss der Flut (V. 5–8) und zum Auftrag an Noah, eine Arche zu bauen (V. 9–22). Anders als in den Flutsagen Mesopotamiens richtet die Flut hier menschliches Unrecht und entspringt keiner Laune von Göttern (Sarna, Cassuto). Die folgenden Punkte betreffen die ganze Fluterzählung bis Kapitel 9.
+
+- *Wie verhält sich die Erzählung zu den Flutsagen Mesopotamiens?* Vieles stimmt überein: der Beschluss der Vernichtung, der eine Gerettete, das abgedichtete Schiff oder die Arche, die Tiere, die Vögel, das Opfer.
+  - Unterschiede: Dort stört der Lärm der Menschen einen Gott beim Schlafen, oder es wird gar kein Grund genannt. Die Götter streiten, fürchten sich vor der eigenen Flut und drängen sich hungrig um das Opfer. Der Held ist ein König, wird durch die List eines einzelnen Gottes gerettet und selbst vergöttlicht. Noah ist ein gewöhnlicher Mensch, wird wegen seiner Gerechtigkeit gerettet und bleibt sterblich (Cassuto, ähnlich Sarna).
+  - Herkunft: Dass die Tora einen heidnischen Text bearbeitet hätte, hält Cassuto für kaum vorstellbar. Die Vorfahren Israels brachten die Überlieferung aus Ur mit und erzählten sie nach ihrem Glauben neu, lange vor der Tora auch in Gedichten. Aus Kanaan selbst kannte Cassuto keine Flutsage. Sarna spricht von einer eigenständigen israelitischen Fassung, da keine bekannte Fassung ihre direkte Vorlage sein kann. Kitchen betont, wie knapp sie ist: Der Text von 6,9 bis 8,22 entspräche etwa 120 Zeilen Keilschrift. Das Atrahasis-Epos braucht für die Flut mindestens 370, das Gilgamesch-Epos rund 200. Sie sei also keine ausgeschmückte Bearbeitung eines mesopotamischen Textes.
+- *Gab es eine solche Flut?* Sarna hält ein einzelnes geschichtliches Ereignis in Mesopotamien für wahrscheinlich. In Schuruppak, der Stadt des babylonischen Fluthelden, und in Kisch fand man Ablagerungen einer schweren Überschwemmung um 2900 v., und auch König Gilgamesch hat wirklich gelebt. Cassuto ist zurückhaltend: Die Lehmschichten von Ur und anderen Orten stammen aus verschiedenen Zeiten und fehlen an Nachbarorten. Die jährlichen Hochwasser können eine so außergewöhnliche Erzählung aber ebenso wenig erklären. Der Tora gehe es um die Lehre, nicht um den Naturvorgang.
+- *Ist die Fluterzählung einheitlich?* Manche Forscher, auch Alter, sehen in ihr zwei verbundene Fassungen, doch Cassuto widerspricht mit Gründen:
+  - Aufbau: Er zählt zwölf Absätze in zwei Hälften. In der ersten wird es immer dunkler, bis nur die Arche auf dem Wasser bleibt, in der zweiten kehrt das Leben zurück. Die Hälften spiegeln sich: Beschluss der Flut und Zusage, keine mehr zu bringen; Befehl zum Einsteigen und zum Aussteigen; Fristen von 7, 40 und 150 Tagen und dann von 150, 40 und 7 Tagen.
+  - Zahlen: Gott spricht siebenmal zu Noah. „Machen“ steht beim Bau siebenmal, „kommen“ beim Einzug siebenmal, „verderben“ im Ganzen siebenmal, „Bund“ am Ende siebenmal, „Wasser“ insgesamt einundzwanzigmal. Einen Teil dieser Zahlen nennen auch Sarna und Daʿat Mikra. Aus zusammengefügten Bruchstücken entstehe kein so geordnetes Werk.
+  - Wiederholungen: Sie gehören zum Erzählstil des alten Orients, und jede bringt etwas Neues. Dass das Wasser steigt, sagt Kapitel 7 sechsmal. Wer Wiederholungen auf mehrere Verfasser verteilt, brauchte folgerichtig auch sechs.
+  - Scheinbare Widersprüche: Sie lösen sich bei genauem Lesen. Näheres steht bei den Versen, so zum Gottesnamen (6,9), zur Zahl der Tiere (7,2), zu Regen und Quellen (7,12), zu den Zeitangaben (8,4), zu Berggipfeln und Taube (8,9) und zum Auszug aus der Arche (8,15–16).
+  - Einschränkung: Cassuto nimmt an, dass die Tora eine ältere israelitische Flutdichtung aufnahm und von heidnischen Zügen befreite (siehe zu V. 14). Sarna lässt die Vorgeschichte offen. Die Unterschiede in Zeitangaben und Tierzahl hält er für anders erklärbar, und die Erzählung ist für ihn ein eigenständiges Werk Israels.
+- *Was hat die Flut mit der Schöpfung zu tun?* Sie nimmt sie zurück und beginnt sie neu. Die getrennten Wasser vereinen sich wieder (7,11), der Wind über der Erde erinnert an 1,2 (8,1), und der erste Segen kehrt wieder (9,1.7). Noah wird ein zweiter Adam: Auch er hat drei Söhne, von denen einer missrät, und lebt in Frieden mit den Tieren (Sarna).
 
 **1 Die Menschen vermehren sich, und Töchter werden ihnen geboren.**
-Der Vers knüpft an Kapitel 5 an, das bei jedem Geschlecht Söhne und Töchter erwähnt (Cassuto, Sarna). Der Segen „seid fruchtbar“ (1,28) erfüllt sich (Daʿat Mikra).
+Der Vers knüpft an Kapitel 5 an, das bei jedem Geschlecht Söhne und Töchter erwähnt (Cassuto, Sarna). Der Segen „seid fruchtbar“ (1,28) erfüllt sich (Daʿat Mikra). Auch zum Folgenden gibt es Fäden: Die Menschen „mehren“ sich, und in V. 5 mehrt sich ihre Bosheit; die Töchter sind „gut“, das Herz der Menschen ist „böse“ (V. 2.5; Cassuto). Die Verse stehen also nicht zufällig hier. Einen Hinweis, dass die Ehen der Gottessöhne die Flut auslösten, findet Cassuto im Text nicht. Nach Sarna entsteht immerhin der Eindruck, die Ordnung der Welt sei gestört.
 
 **2 Die „Gottessöhne“ nehmen sich Frauen von den „Menschentöchtern“.**
 - *Wer sind die „Gottessöhne“?*
-  - Himmlische Wesen: So lesen Alter, Sarna und Cassuto. Die beiden Letzten verweisen auf Ijob 1,6 und 38,7, wo der Ausdruck Gottes Hofstaat bezeichnet. Cassuto denkt an dessen niedrige Ränge.
-  - Mächtige Menschen: Daʿat Mikra entscheidet sich für Fürsten und Herrscher. „Elohim“ kann auch Richter bezeichnen, und bestraft werden nur Menschen.
-  - Wilde Nachkommen Kains: Luzzatto vermutet umherziehende, große und harte Männer, die man aus Furcht so nannte. Engel hätte Gott mitbestraft.
-- *Geschieht den Frauen Gewalt?* Daʿat Mikra rechnet auch mit Zwang, Luzzatto spricht von Raub. Sarna und Cassuto widersprechen: „Eine Frau nehmen“ ist der übliche Ausdruck für die Ehe.
+  - Himmlische Wesen: So lesen Alter, Sarna und Cassuto. Die beiden Letzten verweisen auf Ijob 1,6 und 38,7, wo der Ausdruck Gottes Hofstaat bezeichnet. Kanaanäische Texte nennen so die Versammlung der Götter. In Israel, das nur einen Gott kennt, wurden daraus seine Diener (Cassuto). Weil die Boten Gottes in der Genesis sonst rein und erhaben sind, denkt Cassuto an niedrige Ränge.
+  - Mächtige Menschen: Daʿat Mikra entscheidet sich für Fürsten und Herrscher. „Elohim“ kann auch Richter bezeichnen, und bestraft werden nur Menschen. Altorientalische Könige gaben sich selbst als Götter aus. Rabbi Schimon ben Jochai wies die Deutung auf Engel scharf zurück (auch Luzzatto). Ramban findet sie dagegen dem Wortlaut am nächsten, wie Daʿat Mikra berichtet.
+  - Wilde Nachkommen Kains: Luzzatto vermutet umherziehende, große und harte Männer, die man aus Furcht so nannte. Engel hätte Gott mitbestraft wie die Schlange, und einen wirklichen Körper hätten sie nach der Bibel nie.
+- *Geschieht den Frauen Gewalt?* Daʿat Mikra rechnet auch mit Zwang und verweist auf dieselbe Folge von „sehen“ und „nehmen“ bei Sara im Haus des Pharao (12,15) und bei Dina (34,2). Luzzatto spricht von Raub. Sarna und Cassuto widersprechen: „Eine Frau nehmen“ ist der übliche Ausdruck für die Ehe. Dass allein das Aussehen zählte, zeigt nach Sarna aber die Begierde.
 
 **3 Gott setzt dem Menschen eine Grenze: hundertzwanzig Jahre.**
-Der Wortlaut ist teilweise dunkel (Alter).
-- *„Mein Geist“:* Sarna und Cassuto verstehen darunter den Lebensatem aus 2,7. Er bleibt nicht für immer, auch nicht in den Kindern der Gottessöhne. Luzzatto folgt Raschi und Raschbam: Gott will nicht endlos mit sich ringen, ob er strafen oder schonen soll. Daʿat Mikra führt beides an.
-- *Wofür stehen die 120 Jahre?* Luzzatto und Daʿat Mikra sehen eine Frist zur Umkehr. Als Lebensgrenze passe die Zahl nicht: Psalm 90,10 nennt siebzig bis achtzig Jahre (Luzzatto), und viele spätere Gestalten werden älter (Daʿat Mikra). Alter, Sarna und Cassuto denken dennoch an die Lebensdauer. Nach Cassuto sinkt sie erst allmählich so weit.
+Der Wortlaut ist teilweise dunkel (Alter). Luzzatto nimmt an, dass Gott die Worte einem Propheten sagte, damit er das Volk zur Umkehr rufe.
+- *„Mein Geist“:* Sarna und Cassuto verstehen darunter den Lebensatem aus 2,7. Er bleibt nicht für immer, auch nicht in den Kindern der Gottessöhne. Das seltene Verb „jadon“ bedeutet dann „bleiben“; Cassuto stützt das mit verwandten Wörtern im Arabischen und Akkadischen. Luzzatto folgt Raschi und Raschbam: Gott will nicht endlos mit sich ringen, ob er strafen oder schonen soll. Daʿat Mikra führt beides an und vergleicht Hosea 11,8–9, wo Gott mit sich kämpft, ob er Israel preisgeben soll.
+- *Wofür stehen die 120 Jahre?* Luzzatto und Daʿat Mikra sehen eine Frist zur Umkehr, dreimal vierzig Jahre. Ninive bekam später vierzig Tage und nutzte sie (Jona 3; Daʿat Mikra). Als Lebensgrenze passe die Zahl nicht: Psalm 90,10 nennt siebzig bis achtzig Jahre (Luzzatto), und viele spätere Gestalten werden älter (Daʿat Mikra). Alter, Sarna und Cassuto denken dennoch an die Lebensdauer. Nach Cassuto sinkt sie erst allmählich so weit. Gegen eine Frist wendet er ein, dass noch von keiner Schuld die Rede war und ihr Ablauf später nicht erwähnt wird. Mose erreicht genau dieses Alter (Dtn 34,7), was schon die Weisen mit unserem Vers verbanden (Daʿat Mikra).
 
 **4 In jenen Tagen leben die Nefilim, die berühmten Helden der Vorzeit.**
 Gemeint sind Riesen (Luzzatto, Cassuto, Daʿat Mikra; vgl. Num 13,33). Cassuto und, mit Vorbehalt, Sarna halten sie für Kinder aus den Verbindungen von V. 2.
-- *Was bedeutet der Name?* Er klingt nach „Gefallene“. Alter erwägt Wesen, die aus dem Bereich der Götter herabkamen, Cassuto denkt an im Kampf Gefallene. Luzzatto lässt die Frage offen und erwägt „die Erstaunlichen“.
-- *Gab es sie auch nach der Flut?* „Auch danach“ legt es nahe (Luzzatto, Daʿat Mikra, Cassuto). Sarna widerspricht: In Num 13 diene das Wort nur der rednerischen Wirkung.
+- *Was bedeutet der Name?* Er klingt nach „Gefallene“. Alter erwägt Wesen, die aus dem Bereich der Götter herabkamen, Cassuto denkt an im Kampf Gefallene, wie die Helden, die nach Ez 32 im Totenreich liegen. Luzzatto lässt die Frage offen und erwägt „die Erstaunlichen“.
+- *Gab es sie auch nach der Flut?* „Auch danach“ legt es nahe (Luzzatto, Daʿat Mikra, Cassuto). Luzzatto nennt Og, die Riesen der Kundschafter und Goliat. Man habe ja auch Knochen von Tieren gefunden, die weit größer waren als ihre heutigen Verwandten. Sarna widerspricht: In Num 13 diene das Wort nur der rednerischen Wirkung. Daʿat Mikra folgert aus der Stelle in Num 13, dass schon die Generation des Auszugs diese Geschichten kannte, mündlich oder aus Schriften.
 - *„Männer des Namens“:* Daʿat Mikra denkt an Erbauer befestigter Städte, Alter vermutet ein altes Heldenlied.
-- *Wozu wird das erzählt?* Als Widerspruch gegen den Glauben an Halbgötter: Auch die stärksten Helden waren keine göttlichen Wesen (Luzzatto, Sarna, Cassuto).
+- *Wozu wird das erzählt?* Als Widerspruch gegen den Glauben an Halbgötter: Auch die stärksten Helden waren keine göttlichen Wesen (Luzzatto, Sarna, Cassuto). Sie lebten „auf der Erde“, sind längst tot und bleiben „Männer“ (Cassuto). Malbim, den Daʿat Mikra anführt, versteht es ähnlich: Die Herrscher selbst nannten sich Göttersöhne, und die Tora erklärt solche Sagen für Lüge.
+- *Ist es der Rest eines alten Mythos?* Alter hört hier mythische Überlieferung, Sarna den Auszug aus einer längeren Erzählung, die jeder kannte. Cassuto bestreitet, dass ein fremdes Bruchstück stehen geblieben sei. Die Tora beantworte bewusst und knapp die Frage, woher die Riesen kamen, und lasse von den Sagen nur übrig, was dem Glauben an den einen Gott nicht widerspricht.
 
 **5 Der Ewige sieht, wie groß die Bosheit des Menschen ist.**
-Das „Sehen“ ist die Prüfung vor einem Urteil (Sarna) und umfasst einen langen Zeitraum (Daʿat Mikra, Cassuto). Was Gott sieht, ist das Gegenbild zum „sehr gut“ von 1,31 (Cassuto, Daʿat Mikra). Mit den Menschen hat sich das Böse vermehrt (Sarna, Alter). „Jezer“ meint, was der Mensch sich ausdenkt (Luzzatto, Cassuto), noch nicht den „bösen Trieb“ der späteren Sprache (Cassuto, Sarna).
+Das „Sehen“ ist die Prüfung vor einem Urteil (Sarna) und umfasst einen langen Zeitraum (Daʿat Mikra, Cassuto). Was Gott sieht, ist das Gegenbild zum „sehr gut“ von 1,31 (Cassuto, Daʿat Mikra). Mit den Menschen hat sich das Böse vermehrt (Sarna, Alter). „Jezer“ meint, was der Mensch sich ausdenkt (Luzzatto, Cassuto), noch nicht den „bösen Trieb“ der späteren Sprache (Cassuto, Sarna). Das Herz ist in der Bibel vor allem der Ort des Denkens und Wollens (Sarna, Daʿat Mikra). Siebenmal enthält der hebräische Vers den Laut R, der auch in „ra“, böse, steckt (Daʿat Mikra). Nach der Mischna zeigen die zehn Generationen bis Noah, wie lange Gott Geduld hat (Avot 5,2; Daʿat Mikra).
 
 **6 Er bereut, den Menschen gemacht zu haben, und es schmerzt ihn.**
-Drei Wörter aus Lamechs Hoffnung für Noah (5,29) kehren wieder. Lamech erwartete Trost, nun empfindet Gott selbst Schmerz (Cassuto).
-- *Kann Gott bereuen?* Die Tora spricht in menschlicher Sprache (Luzzatto, Daʿat Mikra). Nur so bleibt Gott als Gegenüber erkennbar; dass er nicht wankelmütig ist, sagt Num 23,19 (Sarna). Daʿat Mikra hört im selben Verb auch „Trost finden“, weil es Noah gibt.
+Drei Wörter aus Lamechs Hoffnung für Noah (5,29) kehren in derselben Folge wieder. Lamech erwartete Trost, nun empfindet Gott selbst Schmerz (Cassuto). Der Beschluss kommt aus Trauer, nicht aus Zorn (Sarna).
+- *Kann Gott bereuen?* Die Tora spricht in menschlicher Sprache (Luzzatto, Daʿat Mikra). Nur so bleibt Gott als Gegenüber erkennbar; dass er nicht wankelmütig ist, sagen Num 23,19 und 1 Sam 15,29 mit demselben Verb (Sarna). An den meisten Stellen, wo Gott „bereut“, nimmt er eine Strafe zurück; hier ist es umgekehrt (Daʿat Mikra). Cassuto rät, den Vers nicht an späterer Philosophie zu messen, denn die Tora redet zum ganzen Volk. Daʿat Mikra hört im selben Verb auch „Trost finden“, weil es Noah gibt.
 - *Wessen Herz?* Gottes Herz, im Gegensatz zum bösen des Menschen (Alter, Cassuto). Daʿat Mikra denkt hier an das Herz des Menschen, über dessen böse Pläne Gott trauert.
 
 **7 Mensch und Tier sollen von der Erde getilgt werden.**
-Das Verb bezeichnet eigentlich das Auslöschen von Schrift (Cassuto, Daʿat Mikra).
+Das Verb bezeichnet eigentlich das Auslöschen von Schrift (Cassuto, Daʿat Mikra). Num 5,23 gebraucht es für Schrift, die mit Wasser abgewaschen wird, und mit Wasser geschieht es auch hier (Daʿat Mikra). Die Schöpfungsverben „erschaffen“ und „machen“ aus 1,26–27 kehren in umgekehrter Folge wieder, ein Zeichen, dass das Werk zurückgenommen wird (Sarna).
+- *Ist der Vers später erweitert?* Manche halten „die ich erschaffen habe“ und die Aufzählung der Tiere für Zusätze. Cassuto widerspricht: „Erschaffen“ verbindet den Schluss des Abschnitts mit seinem Anfang (5,1–2). Die Tiere müssen genannt sein, weil 7,23 die Ausführung mit denselben Worten berichtet.
 - *Warum auch die Tiere?* Sie wurden für den Menschen geschaffen und sind ohne ihn zwecklos (Daʿat Mikra). Cassuto sieht eine unvermeidliche Folge der Flut, die dem Menschen gilt.
 
 **8 Noah aber findet Gunst.**
-„Noah“ und „chen“ (Gunst) bestehen aus denselben Buchstaben in umgekehrter Folge (Sarna, Cassuto, Daʿat Mikra).
+„Noah“ und „chen“ (Gunst) bestehen aus denselben Buchstaben in umgekehrter Folge (Sarna, Cassuto, Daʿat Mikra). Im Augenblick des Urteils ist die Rettung schon vorbereitet, und der Abschnitt schließt mit Hoffnung. Weder die Erfindungen der Kainiten noch der Ruhm der Helden helfen, sondern allein Gerechtigkeit (Cassuto).
 
 **9 Noah ist gerecht und untadelig und geht mit Gott.**
-Seine Erwählung ist also keine Willkür (Sarna).
+Seine Erwählung ist also keine Willkür (Sarna). Mit Gott gehen heißt, auf Wegen des Rechts zu gehen (Cassuto). „Mit Gott“ steht im Hebräischen betont voran: Gottes Maßstab zählt, nicht der menschliche (Sarna). Ezechiel nennt Noah neben Daniel und Ijob als Muster des Gerechten (Ez 14; Sarna, Cassuto).
 - *Ein Lob oder zwei?* Cassuto liest „vollkommen gerecht“. Sarna unterscheidet den Rechtsbegriff „zaddik“ vom Opferbegriff „tamim“, „ohne Fehl“. Daʿat Mikra hält beides für möglich.
-- *„In seinen Geschlechtern“:* Luzzatto erklärt mit Ramban, er sei damals der einzige Gerechte gewesen. Einige Weise meinten, neben Abraham hätte er wenig gegolten. Sarna findet das nicht unbegründet, denn Noah bittet anders als Abraham für niemanden.
-- *Warum wechselt der Gottesname?* Luzzatto und Cassuto lehnen es ab, daraus auf mehrere Quellen zu schließen. Nach Cassuto steht „Gott“ für den Herrn der ganzen Welt, „der Ewige“ für persönliche Nähe und beim Opfer.
+- *„In seinen Geschlechtern“:* Luzzatto erklärt mit Ramban, er sei damals der einzige Gerechte gewesen. Nach Cassuto überragte er alle Generationen, die zu seiner Zeit lebten. Einige Weise meinten, neben Abraham hätte er wenig gegolten. Sarna findet das nicht unbegründet, denn Noah bittet anders als Abraham für niemanden. Eine alte Auslegung beachtet auch das kleine Wort: Noah geht „mit“ Gott und braucht Halt, Abraham geht „vor“ ihm her (17,1; von Sarna angeführt).
+- *Warum wechselt der Gottesname?* Luzzatto und Cassuto lehnen es ab, daraus auf mehrere Quellen zu schließen.
+  - Luzzatto: Die Forschung habe nichts Festes erbracht. Einer fand zwölf Vorlagen, ein anderer zwei, ein dritter drei. Er führt dazu Rosenmüller an: Denselben Satz teilen die Forscher verschieden zu. Hätte ein Sammler ausgewählt, warum ließ er Wiederholungen stehen? Hätte er alles übernommen, warum ist dann jede Vorlage für sich lückenhaft? Rosenmüller meint, der Verfasser habe nur im Ausdruck abwechseln wollen.
+  - Cassuto: Der Wechsel hat einen Sinn. „Gott“ steht für den Herrn der ganzen Welt, darum überwiegt der Name in einer Erzählung über alle Menschen. „Der Ewige“ steht, wo es um persönliche Nähe geht (7,16) oder um Opfer und opferfähige Tiere (7,1–5; 8,20–21).
 
 **10 Noah hat drei Söhne: Sem, Ham und Jafet.**
-Die Wiederholung aus 5,32 stellt sie als Stammväter der neuen Menschheit vor (Sarna). Cassuto folgert unter anderem aus Ez 14, dass eigenes Verdienst sie rettete; Daʿat Mikra hält das für möglich.
+Die Wiederholung aus 5,32 stellt sie als Stammväter der neuen Menschheit vor (Sarna). Cassuto folgert unter anderem aus Ez 14, dass eigenes Verdienst sie rettete, denn jeder werde nach seinen Taten beurteilt; Daʿat Mikra hält das für möglich.
 
 **11 Die Erde ist verdorben und voller Unrecht.**
 Gemeint sind ihre Bewohner, doch ihre Taten verunreinigen auch den Boden (Daʿat Mikra, Cassuto). Die Menschen sollten die Erde füllen (1,28), und sie füllen sie mit „chamas“ (Alter, Cassuto, Daʿat Mikra).
-- *Was ist „chamas“?* Daʿat Mikra und Sarna denken vor allem an Gewalt gegen das Leben, Daʿat Mikra schließt Raub und Unterdrückung ein. Cassuto versteht jede Art von Unrecht.
-- *„Vor Gott“:* Gott weiß, dass eine solche Gesellschaft nicht bestehen kann (Luzzatto).
+- *Was ist „chamas“?* Daʿat Mikra und Sarna denken vor allem an Gewalt gegen das Leben, Daʿat Mikra schließt Raub und Unterdrückung ein. Cassuto versteht jede Art von Unrecht, denn die Bibel gebraucht das Wort auch für falsches Zeugnis, Betrug und Verleumdung.
+- *Warum gab gerade das den Ausschlag?* Die Weisen sagen: Alle Sünden begingen sie, aber erst wegen des Raubes wurde ihr Urteil besiegelt. Ramban begründet es damit, dass jeder Mensch dieses Verbot mit der Vernunft erkennt und keinen Propheten dafür braucht (Daʿat Mikra).
+- *„Vor Gott“:* Gott weiß, dass eine solche Gesellschaft nicht bestehen kann, auch wenn die Täter es nicht begreifen (Luzzatto).
 
 **12 Gott sieht: Alles Fleisch hat seinen Weg verdorben.**
-Noah dagegen ging mit Gott (Cassuto).
-- *Auch die Tiere?* Daʿat Mikra bezieht „alles Fleisch“ hier auf die Menschen, Cassuto auf alle Lebewesen. Sarna lässt es offen.
+Das „Sehen“ antwortet auf 1,31: Dort war alles sehr gut, hier ist es verdorben (Cassuto, Daʿat Mikra). Noah dagegen ging mit Gott (Cassuto). Dreimal steht „verderben“ in V. 11–12, und dreimal steht „Erde“ an derselben Stelle im Satz, ehe das Wort den Absatz beschließt (Cassuto).
+- *Auch die Tiere?* Daʿat Mikra bezieht „alles Fleisch“ hier auf die Menschen, Cassuto auf alle Lebewesen. Vielleicht deute die Tora damit an, warum auch Tiere umkamen. Sarna lässt es offen, schließt aber aus 9,5, dass Tiere offenbar Fleisch fraßen, obwohl 1,30 ihnen nur Pflanzen gab.
 
 **13 Gott kündigt Noah das Ende an.**
-„Verderben“ und „vernichten“ sind im Hebräischen dasselbe Verb, die Strafe entspricht also der Tat (Alter, Cassuto, Daʿat Mikra). Cassuto und Daʿat Mikra verweisen auf den Töpfer in Jer 18, der ein misslungenes Gefäß neu formt.
+Er zieht ihn ins Vertrauen, wie später Abraham vor dem Ende Sodoms (18,17; Daʿat Mikra). In den mesopotamischen Sagen sollte der Beschluss den Menschen verborgen bleiben (Sarna). „Verderben“ und „vernichten“ sind im Hebräischen dasselbe Verb, die Strafe entspricht also der Tat (Alter, Cassuto, Daʿat Mikra). Cassuto und Daʿat Mikra verweisen auf den Töpfer in Jer 18, der ein misslungenes Gefäß neu formt.
 - *„Ist vor mich gekommen“:* Die Sache liegt dem Richter zur Entscheidung vor (Cassuto, ähnlich Daʿat Mikra). Nach Luzzatto steht das Ende in Gottes Gedanken schon fest.
+- *Was heißt „mit der Erde“?* So verstehen es Luzzatto, Cassuto, Sarna und Daʿat Mikra. Gott hätte die Menschen auch durch eine Seuche töten können, doch das Land selbst sollte getroffen werden (Luzzatto). Dahinter steht der Gedanke, dass Unrecht den Boden unrein macht. Sarna versteht es auch so: Eine Gesellschaft, die das Recht zerstört, zerstört sich selbst.
 
 **14 Noah soll eine Arche aus Goferholz bauen.**
-„Teva“ meint einen Kasten, kein Schiff. Ohne Steuermann hängt die Rettung allein an Gott (Sarna, Cassuto). Sonst heißt in der Bibel nur das Körbchen so, in dem Mose gerettet wird (Ex 2). Beide Male wird jemand bewahrt, der anderen Rettung bringt (Cassuto, Daʿat Mikra).
-- *Welches Holz?* Die alte Auslegung denkt an die Zeder, viele Neuere an die Zypresse (Sarna).
+„Teva“ meint einen Kasten, kein Schiff. Ohne Steuermann hängt die Rettung allein an Gott (Sarna, Cassuto). Der babylonische Held baut dagegen ein richtiges Schiff mit Mannschaft. Sonst heißt in der Bibel nur das Körbchen so, in dem Mose gerettet wird (Ex 2). Beide Male wird jemand bewahrt, der anderen Rettung bringt (Cassuto, Daʿat Mikra). Wozu die Arche dient, erfährt Noah erst in V. 17; er baut im Vertrauen (Cassuto). Zugleich soll der Mensch selbst tun, was er kann, und sich nicht auf Wunder verlassen (Daʿat Mikra nach Rabbenu Bechaje).
+- *Welches Holz?* Die alte Auslegung denkt an die Zeder, viele Neuere an die Zypresse, die nicht fault und im Schiffbau beliebt war (Sarna).
+- *Was verraten die seltenen Wörter?* „Gofer“, „kofer“ (Pech), „zohar“ (V. 16), „mabbul“ (V. 17) und „jekum“ (7,4) kommen sonst kaum oder gar nicht vor. „Kofer“ heißt im Akkadischen fast gleich und steht auch in der babylonischen Flutsage. Cassuto und Sarna schließen daraus, dass Israel schon vor der Tora ein altes Gedicht über die Flut besaß. Auch die Propheten scheinen es zu kennen: Jesaja spricht von den „Wassern Noahs“ und einem Schwur Gottes (Jes 54,9), beides steht so nicht in der Tora.
 
 **15 Die Arche misst dreihundert mal fünfzig mal dreißig Ellen.**
-Sarna kommt auf 450 Fuß Länge, rund 137 Meter. Daʿat Mikra nennt 150 bis 180 Meter. Babylonische Fassungen kennen weit größere Schiffe (Cassuto, Sarna). Ob alle Tiere hineinpassten, ist für Cassuto keine passende Frage an eine dichterische Erzählung.
-- *Zum Hintergrund:* Das mesopotamische Flutschiff war ein Würfel, Noahs Arche ist dagegen länglich wie ein Schiff. Wegen vieler solcher Unterschiede schließt Kitchen aus, dass eine der Erzählungen von der anderen abgeschrieben ist.
+Sarna kommt auf 450 Fuß Länge, rund 137 Meter. Daʿat Mikra nennt 150 bis 180 Meter. Babylonische Fassungen kennen weit größere Schiffe (Cassuto, Sarna). Bei Berossus ist es fast einen Kilometer lang, und wie bei den Lebensaltern bleibt die Tora beim Maßvollen (Cassuto). Genaue Maße gibt Gott sonst für das Heiligtum in der Wüste; beide Bauten dienen der Rettung des Menschen (Daʿat Mikra). Ob alle Tiere hineinpassten, ist für Cassuto keine passende Frage an eine dichterische Erzählung.
+- *Zum Hintergrund:* Das mesopotamische Flutschiff war ein Würfel (auch Sarna), Noahs Arche ist dagegen länglich wie ein Schiff. Cassuto bezieht die Würfelmaße nur auf einen Aufbau im Schiff. Wegen vieler solcher Unterschiede schließt Kitchen aus, dass eine der Erzählungen von der anderen abgeschrieben ist.
 
 **16 Sie erhält eine Lichtöffnung, eine Tür und drei Stockwerke.**
-- *Was ist „zohar“?* Luzzatto und Cassuto entscheiden sich für das Fenster aus 8,6. Sarna lässt auch „Dach“ zu, Daʿat Mikra führt daneben die Deutung auf Lampenöl an.
+- *Was ist „zohar“?* Luzzatto und Cassuto entscheiden sich für das Fenster aus 8,6. Cassuto begründet es: Dort heißt es „das er gemacht hatte“, also muss es vorher geboten sein, während sich ein Dach von selbst versteht. Sarna lässt auch „Dach“ zu, Daʿat Mikra führt daneben die Deutung auf Lampenöl an. Die Weisen denken an einen leuchtenden Edelstein (Cassuto, Daʿat Mikra).
 - *„Bis zu einer Elle“:* Luzzatto und Cassuto denken an ein schräges Dach, das oben bis auf eine Elle zuläuft. Daʿat Mikra erwägt auch ein Fenster eine Elle unter dem Dach.
+- *Zum Vergleich:* Das Schiff im Gilgamesch-Epos hat sieben Stockwerke mit je neun Abteilungen, zusammen dreiundsechzig (Sarna).
 
 **17 Gott selbst wird die Flut bringen.**
-„Ich aber“ verteilt die Aufgaben: Noah baut, Gott handelt (Sarna, Cassuto, Daʿat Mikra). Nach Cassuto hat die Erzählung nur die damals bewohnte Welt im Blick.
-- *Woher kommt das Wort „mabbul“?* Cassuto und Daʿat Mikra leiten es vom Strömen des Wassers ab, Luzzatto von einer Wurzel für Welken und Verderben. Sarna vermutet einen Namen für den himmlischen Teil des Urmeeres.
+„Ich aber“ verteilt die Aufgaben: Noah baut, Gott handelt (Sarna, Cassuto, Daʿat Mikra). Wassertiere sind nicht betroffen (Cassuto, Daʿat Mikra). Nach Cassuto hat die Erzählung nur die damals bewohnte Welt im Blick, das Gebiet Mesopotamiens. Schon Rabbi Jochanan lehrte, dass die Flut nicht auf das Land Israel kam (Daʿat Mikra, ähnlich Cassuto und Sarna).
+- *Woher kommt das Wort „mabbul“?* Es bezeichnet nur diese Flut und steht sonst allein in Ps 29,10. Cassuto und Daʿat Mikra leiten es vom Strömen des Wassers ab, Luzzatto von einer Wurzel für Welken und Verderben. Sarna vermutet einen Namen für den himmlischen Teil des Urmeeres. Cassuto hält es für ein rein hebräisches Wort. In einem ugaritischen Gedicht findet er dieselbe Wurzel, ebenfalls mit Regen von oben und Wasser aus der Tiefe.
 
 **18 Mit Noah richtet Gott seinen Bund auf.**
-Zum ersten Mal steht in der Bibel das Wort „Bund“ (Sarna).
-- *Ein neuer Bund?* Luzzatto bejaht es: Gott sagt zu, sie am Leben zu erhalten. Cassuto versteht das Verb als Erfüllen: Durch Noah verwirklicht sich die Zusage an Adam (1,28). Daʿat Mikra denkt an diesen Segen oder an die Ordnungen der Natur. Sarna hält beides für möglich, dazu einen Vorgriff auf Kapitel 9.
+Zum ersten Mal steht in der Bibel das Wort „Bund“ (Sarna). Acht Menschen gehen in die Arche, eine einzige Familie. In den anderen Sagen fahren Handwerker, Schiffer und Freunde mit; nur hier kann die neue Menschheit deshalb wieder eine Familie sein (Sarna). Männer und Frauen werden getrennt genannt. Daʿat Mikra hört darin mit den Weisen, dass das Eheleben ruht, solange die Welt leidet.
+- *Ein neuer Bund?* Luzzatto bejaht es: Gott sagt zu, sie am Leben zu erhalten. Das Verb könne beides heißen, einen Bund schließen (9,17) und ihn halten (Dtn 8,18). Cassuto trennt: „Einen Bund schneiden“ heißt ihn schließen, „aufrichten“ heißt ihn erfüllen. Durch Noah verwirklicht sich die Zusage an Adam (1,28), wie später die Zusage an Abraham durch Isaak (17,21). Die beiden Ausdrücke zeigen also zwei verschiedene Sachen an, nicht zwei verschiedene Verfasser. Daʿat Mikra denkt an diesen Segen oder an die Ordnungen der Natur. Sarna hält beides für möglich, dazu einen Vorgriff auf Kapitel 9.
 
 **19–20 Von allen Tieren sollen Männchen und Weibchen überleben.**
 So bestehen die Arten fort (Cassuto, Daʿat Mikra).
-- *Wie viele?* Je ein Paar, sagen Cassuto und Daʿat Mikra. Luzzatto versteht „zwei“ als zwei Paare, also vier Tiere. Die sieben Paare reiner Tiere (7,2) nimmt Noah nach Cassuto zusätzlich mit.
-- *Bringt Noah sie, oder kommen sie selbst?* Nach Cassuto treibt Gott sie an, und Noah lässt sie nur ein. Daʿat Mikra teilt auf: V. 19 meine Haustiere, V. 20 wilde Tiere und Vögel, die von selbst kommen.
+- *Wie viele?* Je ein Paar, sagen Cassuto und Daʿat Mikra. Luzzatto versteht „zwei“ als zwei Paare, also vier Tiere, und verweist auf 7,2, wo „sieben“ ebenfalls Paare zählt. Zu den sieben Paaren reiner Tiere siehe 7,2.
+- *Bringt Noah sie, oder kommen sie selbst?* Nach Cassuto treibt Gott sie an, und Noah lässt sie nur ein. V. 20 wiederholt also nicht V. 19, sondern beantwortet Noahs mögliche Frage, wie er alle Tiere fangen soll. Auch die Taube „bringt“ er in die Arche, obwohl sie selbst geflogen kommt (8,9). Im Atrahasis-Epos schickt ebenfalls der Gott die Tiere. Daʿat Mikra teilt auf: V. 19 meine Haustiere, V. 20 wilde Tiere und Vögel, die von selbst kommen.
 
 **21 Noah soll Nahrung für alle sammeln.**
-Es ist pflanzliche Kost, wie in 1,29–30 bestimmt (Sarna, Cassuto, Daʿat Mikra). Dass Noah nicht fragt, wie lange der Vorrat reichen muss, zeigt sein Vertrauen (Daʿat Mikra).
+Es ist pflanzliche Kost, wie in 1,29–30 bestimmt (Sarna, Cassuto, Daʿat Mikra). Dass Noah nicht fragt, wie lange der Vorrat reichen muss, zeigt sein Vertrauen (Daʿat Mikra). Mensch und Tier bekommen dieselbe Kost, wie später im Schabbatjahr (Lev 25,6–7; Daʿat Mikra).
 
 **22 Noah tut alles, was Gott ihm geboten hat.**
-Fast gleich heißt es von Mose beim Bau des Heiligtums (Ex 40,16; Daʿat Mikra).
-- *Wie lange baut er?* Etwa vierzig Tage, erschließen Sarna und Cassuto aus Kapitel 7. Die Weisen rechnen mit vielen Jahren (Daʿat Mikra).
+Fast gleich heißt es von Mose beim Bau des Heiligtums (Ex 40,16; Daʿat Mikra). Dort wird jeder Handgriff wiederholt, hier genügt ein Satz, weil es der Erzählung auf die Ereignisse ankommt (Cassuto zu 7,6–9).
+- *Wie lange baut er?* Etwa vierzig Tage, erschließen Sarna und Cassuto aus Kapitel 7. Der erste Befehl fiele dann auf den Neujahrstag. Die Weisen rechnen mit vielen Jahren (Daʿat Mikra).
+- *Was sagte Noah den Leuten?* Nach den Weisen warnte er sie und rief zur Umkehr (Sarna). Auch in den mesopotamischen Sagen fragen die Nachbarn, doch dort täuscht sie der Held auf Rat seines Gottes. Cassuto hält die rabbinische Erzählung deshalb für möglicherweise alt.
 - *Warum bittet er nicht für die anderen?* Daʿat Mikra findet sein Schweigen befremdlich und verweist auf Abraham und Mose.

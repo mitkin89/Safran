@@ -4,69 +4,84 @@ Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna. In eigenen Worte
 
 Das Kapitel unterbricht die Josefsgeschichte und erzählt von Juda und seiner Schwiegertochter Tamar. Alter und Sarna zeigen, dass es durch viele Stichworte mit seiner Umgebung verbunden ist: hinabsteigen, erkennen, trösten, Pfand, Ziegenböckchen, Gewand. Zugleich beginnt hier die Linie, aus der König David hervorgeht. Daʿat Mikra stellt das Kapitel darum unter das Thema der Anfänge von Judas Königtum.
 
+- *Ein Fremdkörper in der Josefsgeschichte?* So wirkt das Kapitel auf manche Leser. Alter und Sarna halten den Platz dagegen für überlegt gewählt, und schon der Midrasch bemerkte die Verbindungen.
+  - Nach dem Verkauf bleibt offen, wie es Josef ergeht. Die Unterbrechung hält die Spannung (Sarna).
+  - Beide Geschichten handeln von einer Täuschung mit Gewand und Ziegenböckchen und von einem vorgelegten Beweisstück (Alter, Sarna). Auf Judas Begierde folgt in Kap. 39 Josefs Standhaftigkeit (Alter).
+  - Die Stammliste in 46,12 ist ohne dieses Kapitel nicht zu verstehen (Sarna).
+  - Neben Josefs Aufstieg läuft leise der Aufstieg Judas mit. Juda und Josef heißen später die beiden Reiche Israels. So bereitet sich vor, was Abraham und Jakob über künftige Könige zugesagt war (17,6; 35,11; Sarna).
+- *Wie alt ist die Überlieferung?* Sarna findet viele Züge hohen Alters. Juda zieht noch als Hirte durch das Grenzgebiet seines späteren Stammes, nicht durch dessen Kernland. Mit den Kanaanitern lebt er in Frieden. Seine Heirat mit einer Kanaaniterin hätte eine spätere Zeit kaum erfunden. Der Familienvater entscheidet noch über Leben und Tod. Die Schwagerehe liegt in der Hand des Schwiegervaters, und einen Verzicht wie in Dtn 25 gibt es nicht. An der Geburt der Zwillinge haftet kein Makel.
+- *Was geschieht im Verborgenen?* Daʿat Mikra führt Rabbi Samuel bar Nachman an: Die Brüder waren mit dem Verkauf beschäftigt, Jakob mit seiner Trauer und Juda mit seiner Heirat. Gott aber schuf unterdessen das Licht des Messias.
+
 **1 Juda trennt sich von den Brüdern und zieht nach Adullam.**
-Er steigt vom Bergland in das westliche Hügelland hinab. Dasselbe Verb beschreibt vorher und nachher den Weg nach Ägypten (Alter, Daʿat Mikra). Adullam spielt später in Davids Leben eine Rolle (Sarna, Daʿat Mikra).
-- *Wann geschieht das?* Vom Verkauf Josefs bis zum Umzug nach Ägypten vergehen nur zweiundzwanzig Jahre, und nach 46,12 hat Perez dann schon Söhne. Luzzatto (mit Ibn Esra und Gersonides) und Daʿat Mikra setzen Judas Heirat deshalb vor den Verkauf, auch Alter rechnet damit. Sarna widerspricht: „Um jene Zeit“ knüpfe an den Verkauf an. Die Jahre reichten knapp, wenn die Zwillinge beim Umzug erst etwa ein Jahr alt waren. Zu 46,12 passt das nicht. Sarna führt dafür zwei Lösungen an: eine andere Überlieferung oder eine Liste, die später geborene Enkel mitzählt.
-- *Warum steht es dann hier?* Luzzatto (nach seinem Schüler Ehud Lolli): Was die ganze Familie betrifft, geht Judas eigener Geschichte vor.
+Er steigt vom Bergland in das westliche Hügelland hinab. Dasselbe Verb beschreibt vorher und nachher den Weg nach Ägypten (Alter, Daʿat Mikra). Adullam spielt später in Davids Leben eine Rolle (Sarna, Daʿat Mikra). „Ein Mann aus Adullam“ meint nach Daʿat Mikra einen Großen des Ortes, so wie Briefe der Amarna-Zeit den König von Hazor „Mann von Hazor“ nennen. Der Name Chira gleiche dem des tyrischen Königs Hiram.
+- *Wann geschieht das?* Vom Verkauf Josefs bis zum Umzug nach Ägypten vergehen nur zweiundzwanzig Jahre, und nach 46,12 hat Perez dann schon Söhne. Eine alte jüdische Zeitrechnung lässt Judas Söhne darum schon mit sieben oder acht Jahren Väter werden, was Luzzatto für unmöglich hält. Luzzatto (mit Ibn Esra und Gersonides) und Daʿat Mikra setzen Judas Heirat vor den Verkauf, auch Alter rechnet damit. Seit Jakobs Rückkehr waren bis dahin elf Jahre vergangen (Luzzatto zu 37,2). Dass Juda beim Verkauf dennoch bei den Brüdern ist, erklärt Gersonides so: Er ging hin und her. Sarna widerspricht: „Um jene Zeit“ knüpfe an den Verkauf an, wie der Ausdruck auch in 21,22 zeige. Die Jahre reichten knapp, wenn die drei Söhne Jahr für Jahr geboren wurden, Er mit etwa achtzehn heiratete und die Zwillinge beim Umzug erst etwa ein Jahr alt waren. Zu 46,12 passt das nicht. Sarna nennt dafür unter anderem die Erklärung, dass die Liste auch später geborene Enkel mitzählt.
+- *Warum steht es dann hier?* Luzzatto (nach seinem Schüler Ehud Lolli): Was die ganze Familie betrifft, geht Judas eigener Geschichte vor. Nach einem Midrasch, den Sarna erwähnt, trennte sich Juda im Unfrieden, denn die Brüder verübelten ihm nun seinen Rat. Sarna hört zudem die Abgeschiedenheit des Stammes in der Zeit vor den Königen heraus, auf die auch Dtn 33,7 anspiele.
 
 **2 Juda heiratet die Tochter des Kanaaniters Schua.**
-Ihr Name bleibt ungenannt.
-- *Ein Kanaaniter?* Viele jüdische Ausleger übersetzen „Kaufmann“, weil die Tora solche Ehen später verbietet (Sarna). Luzzatto widerspricht: Das Wort bezeichnet das Volk. Ebenso versteht Daʿat Mikra den einfachen Sinn und verweist auf 1 Chr 2,3. Sarna sieht in der ungeschönten Nachricht ein Zeichen für das Alter der Überlieferung.
+Ihr Name bleibt ungenannt. Sie heißt nur „Tochter Schuas“, hebräisch *bat schua*. Diesen Namen trägt in 1 Chr 3,5 auch Davids Frau Batseba (Sarna, Daʿat Mikra).
+- *Ein Kanaaniter?* Viele jüdische Ausleger übersetzen „Kaufmann“, weil die Tora solche Ehen später verbietet (Sarna). Luzzatto widerspricht: Das Wort bezeichnet das Volk. Wo „Kaufmann“ gemeint ist, sage die Bibel „Kanaan“ und nicht „Kanaaniter“ (Hos 12,8; Jes 23,8). Ebenso versteht Daʿat Mikra den einfachen Sinn und verweist auf 1 Chr 2,3. Sarna sieht in der ungeschönten Nachricht ein Zeichen für das Alter der Überlieferung. Auch Simeon hatte eine kanaanäische Frau. In beiden Fällen geht die Fremde in Israel auf und nicht umgekehrt (Sarna).
 
 **3–5 Drei Söhne werden geboren: Er, Onan und Schela.**
 Den ersten benennt der Vater, die anderen die Mutter. Alter liest mit einigen Textzeugen auch beim ersten „sie nannte“. „Er“ klingt nach „wach“ (Sarna) oder „eifrig“ (Daʿat Mikra), „Onan“ nach „Kraft“ (Sarna, Daʿat Mikra).
-- *Schela und Kesib:* Der Ort heißt sonst Achsib und liegt in Juda. Beide Namen erinnern an hebräische Wörter für „täuschen“. Luzzatto erklärt den Namen des Kindes daraus, im Anschluss an Ramban. Daʿat Mikra leitet ihn von „Ruhe“ ab, hört aber ebenfalls den Hinweis darauf, dass Juda Tamar mit Schela hinhalten wird.
+- *Schela und Kesib:* Der Ort heißt sonst Achsib und liegt in Juda. Dort saß später eine Sippe Schelas (1 Chr 4,22); darum wird der Ort gerade bei ihm genannt (Sarna). Beide Namen erinnern an hebräische Wörter für „täuschen“. Luzzatto erklärt den Namen des Kindes daraus, im Anschluss an Ramban. Daʿat Mikra leitet ihn von „Ruhe“ ab, hört aber ebenfalls den Hinweis darauf, dass Juda Tamar mit Schela hinhalten wird. Vielleicht stammte von hier auch Bar Kochba, der seinen Namen „Ben Kosiba“ schrieb (Daʿat Mikra).
 
 **6 Juda wählt für Er eine Frau namens Tamar.**
-Dass der Vater die Ehe stiftet, war üblich (Sarna, Daʿat Mikra). Der Name bedeutet „Dattelpalme“ und kommt in der Bibel sonst nur in Davids Familie vor (Sarna). Ihre Herkunft verschweigt der Text (Daʿat Mikra).
+Dass der Vater die Ehe stiftet, war üblich (Sarna, Daʿat Mikra). Der Name bedeutet „Dattelpalme“ und kommt in der Bibel sonst nur in Davids Familie vor (Sarna). Ihre Herkunft verschweigt der Text; eine verbreitete Überlieferung zählt sie zu den Nachkommen Sems (Daʿat Mikra).
 
 **7 Er missfällt dem Ewigen und stirbt.**
-Sein Name und das Wort für „böse“ bestehen im Hebräischen aus denselben Buchstaben (Sarna, Daʿat Mikra). Juda, der seinen Vater um einen Sohn trauern ließ, verliert nun selbst zwei Söhne. Von seinem Schmerz erfährt man nichts (Alter).
+Sein Name und das Wort für „böse“ bestehen im Hebräischen aus denselben Buchstaben in umgekehrter Folge (Sarna, Daʿat Mikra). Vielleicht deutet das an, dass er die Ordnung verkehrte (Sarna). Juda, der seinen Vater um einen Sohn trauern ließ, verliert nun selbst zwei Söhne. Von seinem Schmerz erfährt man nichts (Alter).
 - *Was hat Er getan?* Der Text schweigt. Nach dem Talmud wollte er nicht, dass eine Schwangerschaft Tamars Schönheit mindert (Sarna, Daʿat Mikra). Alter verweist darauf, dass die Erstgeborenen in der Genesis fast immer verworfen werden.
 
 **8 Onan soll mit der Witwe seines Bruders ein Kind zeugen.**
-Stirbt ein Mann kinderlos, tritt sein Bruder für ihn ein. Diese Schwagerehe kannte der Alte Orient schon vor der Tora (Sarna, Daʿat Mikra). Anders als später in Dtn 25 kann der Bruder hier nicht ablehnen (Sarna).
-- *Was heißt „dem Bruder Nachkommen schaffen“?* Das Kind gilt als Sohn und Erbe des Toten. Es muss aber nicht dessen Namen tragen (Luzzatto, Sarna, Daʿat Mikra).
+Stirbt ein Mann kinderlos, tritt sein Bruder für ihn ein. Diese Schwagerehe kannte der Alte Orient schon vor der Tora (Sarna, Daʿat Mikra). In der Tora ist sie die einzige Ausnahme vom Verbot, die Frau des Bruders zu heiraten (Lev 18,16; Sarna). Anders als später in Dtn 25 kann der Bruder hier nicht ablehnen (Sarna).
+- *Was heißt „dem Bruder Nachkommen schaffen“?* Das Kind gilt als Sohn und Erbe des Toten. Es muss aber nicht dessen Namen tragen (Luzzatto, Sarna, Daʿat Mikra). Das zeigen auch V. 29–30 und Rut 4,17 (Sarna).
+- *Zum Hintergrund:* Nach den hethitischen Gesetzen (14.–13. Jahrhundert v.) nimmt der Bruder des Toten die Witwe, nach ihm der Schwiegervater. Ein Vertrag aus Nuzi (Mitte des 2. Jahrtausends v.) sichert die Witwe dem zweiten Sohn zu und notfalls den weiteren. Ähnliches scheinen mittelassyrische Gesetze vorzusehen (Sarna).
+- *Juda als Erster:* Nach den Weisen begann mit ihm das Gebot der Schwagerehe. Seit der Tora kann der Bruder sie ablehnen, muss dafür aber eine beschämende Zeremonie hinnehmen (Daʿat Mikra).
 
 **9–10 Onan entzieht sich der Pflicht und stirbt ebenfalls.**
 Er vollzieht die Ehe, verhindert aber eine Schwangerschaft.
-- *Warum weigert er sich?* Ohne einen Erben des Erstgeborenen fällt ihm selbst mehr zu. Darin sieht Sarna ein starkes Motiv, und auch Luzzatto nennt das Erbe, daneben bloße Bosheit. Alter meint, Onan störe sich daran, dass das Kind nicht als seines gelten würde.
+- *Warum weigert er sich?* Ohne einen Erben des Erstgeborenen fällt ihm selbst mehr zu, nach Sarna die Hälfte des väterlichen Besitzes. Darin sieht Sarna ein starkes Motiv, und auch Luzzatto nennt das Erbe, daneben bloße Bosheit. Alter meint, Onan störe sich daran, dass das Kind nicht als seines gelten würde.
 - *Was tut er genau?* Alter denkt an unterbrochenen Verkehr. Daʿat Mikra versteht den Vers als widernatürlichen Verkehr. Sarna führt beide Auffassungen aus der jüdischen Tradition an.
-- *Worin liegt die Schuld?* Nach Sarna im Verrat am toten Bruder. Um Empfängnisverhütung im Allgemeinen gehe es hier nicht.
+- *Worin liegt die Schuld?* Nach Sarna im Verrat am toten Bruder. Um Empfängnisverhütung im Allgemeinen gehe es hier nicht. Weil er den Zweck der Schwagerehe vereitelt, bleibt nur die verbotene Verbindung mit der Frau des Bruders.
 
 **11 Juda schickt Tamar in das Haus ihres Vaters.**
 Sie soll warten, bis Schela erwachsen ist. Als Witwe in das Elternhaus zurückzumüssen, war eine Zurücksetzung (Alter). Einen anderen darf sie nicht heiraten, denn sie untersteht weiter Juda (Sarna, Daʿat Mikra). Tamar verrät nicht, was Onan getan hat, sodass Juda ihr die Schuld am Tod der Söhne geben kann (Alter, Daʿat Mikra).
-- *Meint Juda sein Versprechen ernst?* Nein, sagt Sarna. Nach Luzzatto fürchtete er zunächst, eine zu frühe Ehe könne Schela schaden. Später habe er es vielleicht vergessen oder Tamar gescheut, weil ihr schon zwei Männer gestorben waren. Diese Furcht nennt auch Daʿat Mikra.
+- *Meint Juda sein Versprechen ernst?* Nein, sagt Sarna. Nach Luzzatto fürchtete er zunächst, eine zu frühe Ehe könne Schela schaden. Später habe er es vielleicht vergessen oder Tamar gescheut, weil ihr schon zwei Männer gestorben waren. Diese Furcht nennt auch Daʿat Mikra. Der Talmud kennt sie: Er erörtert, ob eine Frau, der zwei oder drei Männer gestorben sind, noch einmal heiraten soll (Jevamot 64b).
 
 **12 Judas Frau stirbt, und nach der Trauer geht er zur Schafschur nach Timna.**
 Wörtlich heißt es, Juda „ließ sich trösten“. Jakob hatte das in 37,35 verweigert (Alter). Die Schur war ein Fest mit reichlich Essen und Wein. Dass Juda Witwer ist, soll ihn wohl entlasten (Sarna). Timna liegt im Bergland von Juda (Sarna, Daʿat Mikra).
 - *Wie viel Zeit ist vergangen?* Daʿat Mikra denkt an zwölf Monate, Sarna nach seiner Zeitrechnung ebenfalls an etwa ein Jahr. Alter spricht von einer sehr langen Zeit, in der Schela herangewachsen ist.
+- *Hinab und hinauf:* Das Kapitel begann mit Judas Abstieg, nun steigt er zweimal „hinauf“ (Alter, Sarna).
 
 **13–14 Tamar legt die Witwenkleider ab, verhüllt sich und setzt sich an den Weg.**
-Sie hat verstanden, dass man sie hinhält: Schela ist erwachsen, und nichts geschieht. Die vielen Verben hintereinander zeigen, wie rasch sie handelt (Daʿat Mikra). Wie in Josefs Geschichte dient ein Kleidungsstück der Täuschung (Alter, Sarna).
+Sie hat verstanden, dass man sie hinhält: Schela ist erwachsen, und nichts geschieht. Die vielen Verben hintereinander zeigen, wie rasch sie handelt (Daʿat Mikra). Wie in Josefs Geschichte dient ein Kleidungsstück der Täuschung (Alter, Sarna). Die Witwenkleider trug sie vielleicht länger als üblich, als Zeichen des uneingelösten Anspruchs (Sarna).
 - *Wo sitzt sie?* „Petach Enajim“ lässt sich als „Eingang von Enajim“ verstehen, eines Ortes bei Adullam und Timna, der in Jos 15,34 Enam heißt (Luzzatto, Sarna, Daʿat Mikra). Der Name bedeutet vielleicht „zwei Quellen“ (Luzzatto, Alter). Alter erinnert das an die Brautwerbung am Brunnen, nur dass hier ein Geschäft daraus wird.
-- *Warum richtet sie sich an Juda?* Nach altem Brauch, der auch in hethitischen Gesetzen steht, war der Schwiegervater für die Schwagerehe verantwortlich (Sarna). Daʿat Mikra nimmt an, dass diese Pflicht auch ihn selbst treffen konnte.
+- *Warum richtet sie sich an Juda?* Nach altem Brauch, der auch in hethitischen Gesetzen steht, war der Schwiegervater für die Schwagerehe verantwortlich (Sarna). Daʿat Mikra nimmt an, dass diese Pflicht auch ihn selbst treffen konnte. Es beruft sich auf Rabbi Maimon, den Vater des Maimonides: Vor der Tora ging sie vom Bruder auf den Vater oder andere Verwandte über.
+- *Was wurde aus Schela?* Erzählt wird nichts mehr von ihm. Seine Sippe steht aber in Num 26,20, und einen Sohn nannte er Er, wie den verstorbenen Bruder (1 Chr 4,21; Sarna).
 
 **15 Juda hält sie für eine Hure.**
-Wissentlich hätte er sich seiner Schwiegertochter nie genähert, das macht der Erzähler deutlich (Sarna, zu V. 16 auch Daʿat Mikra). Mit Maimonides erinnert Daʿat Mikra daran, dass solcher Verkehr vor der Gabe der Tora nicht verboten war.
+Wissentlich hätte er sich seiner Schwiegertochter nie genähert, das macht der Erzähler deutlich (Sarna, zu V. 16 auch Daʿat Mikra). Dass er es so betont, zeigt nach Sarna, wie alt die Begebenheit ist: Die strengeren Maßstäbe seiner eigenen Zeit galten damals noch nicht. Mit Maimonides erinnert Daʿat Mikra daran, dass solcher Verkehr vor der Gabe der Tora nicht verboten war.
 - *Warum erkennt er sie nicht?* Nach Sarna trug Tamar sonst keinen Schleier und machte sich nun unkenntlich. Daʿat Mikra bezieht das Verhüllen auf die Augen und folgt darin Ch. S. Grossberg: Aus ständigem Kummer habe sie diese schon in Judas Haus bedeckt. Daneben führt es Raschbam an, nach dem sie es erst jetzt tat.
+- *War der Schleier das Kennzeichen einer Hure?* Im alten Assyrien jedenfalls nicht. Mittelassyrische Gesetze verboten Huren und unverheirateten Kultdirnen den Schleier bei schwerer Strafe (Sarna).
 
 **16 Er spricht sie an, und sie fragt nach dem Preis.**
 Juda kommt ohne Gruß zur Sache. Seine Begierde steht im Gegensatz zu Josefs Zurückhaltung im nächsten Kapitel (Alter). Daʿat Mikra bemerkt, dass vom „Nehmen“ zur Frau hier nicht die Rede ist: An eine Ehe denkt Juda nicht.
 
 **17 Er verspricht ein Ziegenböckchen, sie verlangt ein Pfand.**
 Juda hat nichts zum Bezahlen bei sich, er handelt also aus einem plötzlichen Antrieb (Sarna). Das Böckchen erinnert an das Tier, mit dessen Blut die Brüder Jakob täuschten (Alter, Daʿat Mikra). Tamar denkt voraus: Mit dem Pfand kann sie später beweisen, wer der Vater ist (Alter).
+- *Das Wort „Pfand“:* Hebräisch *erawon*, es lebt im Griechischen, Lateinischen und Italienischen weiter (Luzzatto). Mit demselben Wortstamm verbürgt sich Juda später für Benjamin (43,9; 44,32; Sarna, Daʿat Mikra).
 
 **18 Sie erhält Siegel, Schnur und Stab und wird schwanger.**
-Das Siegel, meist eine kleine Rolle an einer Schnur, vertrat die Unterschrift und war etwas sehr Persönliches (Alter, Sarna). Herodot berichtet, dass jeder Babylonier Siegel und Stab bei sich trug (Luzzatto, Sarna). Juda gibt also viel aus der Hand.
+Das Siegel, meist eine kleine Rolle an einer Schnur, vertrat die Unterschrift und war etwas sehr Persönliches (Alter, Sarna). Herodot berichtet, dass jeder Babylonier Siegel und Stab bei sich trug (Luzzatto, Sarna). Auch der Stab trug wohl ein persönliches Zeichen. Aus Syrien kennt man Bronzestäbe mit kleinen Löwenköpfen, allerdings erst aus dem 8.–7. Jahrhundert v., aus anderen Gegenden Stabköpfe mit eingeritzten Namen (Sarna). Juda gibt also viel aus der Hand.
 - *Warum lässt er sich darauf ein?* Daʿat Mikra meint, die Leidenschaft habe ihn die Folgen nicht bedenken lassen. Nach Sarna rechnet der wohlhabende Mann damit, das Pfand schnell und ohne Mühe auszulösen.
+- *Zeichen des Königtums?* Siegel und Stab gehören in der Bibel auch zu Herrschern (1 Kön 21,8; Ez 19,11). Daʿat Mikra sieht darin einen Hinweis: Ohne es zu wissen, macht Juda Tamar zur Mutter der Könige.
 
 **19 Tamar geht und zieht wieder die Witwenkleider an.**
 Wieder folgen die Verben schnell aufeinander (Daʿat Mikra). Sie kehrt in das Haus ihres Vaters zurück, das Pfand nimmt sie mit.
 
 **20–22 Chira sucht die Frau vergeblich.**
-Juda hält Wort und schickt das Böckchen sofort (Daʿat Mikra). Weil er nicht einmal den Namen der Frau kennt, nennt auch der Erzähler sie hier nur „die Frau“ (Alter, ähnlich Sarna).
-- *Hure oder „Kedescha“?* Der Erzähler sprach in V. 15 von einer Hure, Chira fragt nach einer *kedescha*. So hieß wohl eine Frau, die im Dienst eines Kultes stand. Ihre Aufgabe ist nicht genau bekannt (Sarna). Sarna denkt an kanaanäische Vorstellungen oder an die Scheu, offen zu reden. Auch Alter und Daʿat Mikra hören das höflichere Wort. In der Sache meint es für Daʿat Mikra dasselbe.
+Juda hält Wort und schickt das Böckchen sofort (Daʿat Mikra). Der Midrasch bemerkt dazu: Mit einem Böckchen hatte er seinen Vater getäuscht, mit einem Böckchen wird er nun selbst getäuscht (Daʿat Mikra). Weil er nicht einmal den Namen der Frau kennt, nennt auch der Erzähler sie hier nur „die Frau“ (Alter, ähnlich Sarna).
+- *Hure oder „Kedescha“?* Der Erzähler sprach in V. 15 von einer Hure, Chira fragt nach einer *kedescha*. So hieß wohl eine Frau, die im Dienst eines Kultes stand. Tempellisten aus Mesopotamien und babylonische Gesetze nennen ein entsprechendes Amt. Seine Aufgabe ist nicht genau bekannt, und Dtn 23,18 verbietet es in Israel (Sarna). Mit dem Wort „Hure“ gibt der Erzähler nach Sarna das Urteil Israels darüber wieder. Sarna denkt an kanaanäische Vorstellungen oder an die Scheu, offen zu reden. Auch Alter und Daʿat Mikra hören das höflichere Wort. In der Sache meint es für Daʿat Mikra dasselbe.
 
 **23 Juda verzichtet auf das Pfand, um nicht zum Gespött zu werden.**
 Er hat seine Schuldigkeit getan, denn er hat den Lohn geschickt (Luzzatto, Daʿat Mikra).
@@ -74,7 +89,7 @@ Er hat seine Schuldigkeit getan, denn er hat den Lohn geschickt (Luzzatto, Daʿa
 
 **24 Juda erfährt von Tamars Schwangerschaft und verurteilt sie zum Feuertod.**
 Tamar gilt als an Schela gebunden, darum wird ihr Verhalten wie Ehebruch behandelt (Luzzatto nach Raschbam, Sarna, Daʿat Mikra). Als Familienoberhaupt entscheidet Juda über Leben und Tod (Luzzatto, Sarna), und zwar ohne jede Prüfung (Alter).
-- *Warum Feuer?* Luzzatto erklärt die Härte aus der verletzten Familienehre, die Jakobs Söhnen viel galt. Sarna erwägt kanaanäischen Brauch, mit Ramban Judas hohen Rang oder eine Verbrennung erst nach der Steinigung. Das Letzte lehnt Luzzatto ab.
+- *Warum Feuer?* Luzzatto erklärt die Härte aus der verletzten Familienehre, die Jakobs Söhnen viel galt. Sarna erwägt kanaanäischen Brauch, mit Ramban Judas hohen Rang oder eine Verbrennung erst nach der Steinigung. Das Letzte lehnt Luzzatto ab: Dann stünde hier „sie soll gesteinigt werden“. Die Tora kennt die Feuerstrafe nur in zwei Fällen (Lev 20,14; 21,9; Sarna).
 - *Warum schweigt Tamars Vater?* Luzzatto vermutet, dass er von dem Pfand wusste und auf dessen Wirkung vertraute.
 
 **25 Tamar schickt Juda das Pfand: „Erkenne doch, wem das gehört.“**
@@ -82,8 +97,8 @@ Mit denselben Worten ließen die Brüder Jakob das blutige Gewand vorlegen (37,3
 - *Warum nennt sie Juda nicht beim Namen?* Die bloße Andeutung schont ihn und macht ihm ein ehrliches Eingeständnis leichter (Sarna). Aus ihrem Verhalten lernten die Weisen, dass man lieber den Feuertod erleiden soll, als einen Menschen öffentlich zu beschämen (Daʿat Mikra).
 
 **26 Juda gesteht: „Sie ist mehr im Recht als ich.“**
-Er bekennt öffentlich, dass die Sachen ihm gehören und dass er Tamar seinen Sohn vorenthalten hat. Das „mehr als ich“ stützt Luzzatto auf mehrere mittelalterliche Ausleger. Daʿat Mikra verweist daneben auf Raschi: „Sie hat recht, von mir ist sie schwanger.“ Ihr eigenmächtiges Handeln ist damit gerechtfertigt (Alter). Für Daʿat Mikra wird Juda durch dieses Geständnis zum Vorbild der Umkehr, dem später David folgt.
-- *Lebten die beiden danach zusammen?* Der letzte Satz bedeutet meist, dass er nicht mehr mit ihr schlief. So versteht ihn Sarna: Tamar hatte Anspruch auf ein Kind, nicht auf eine Ehe. Man kann ihn auch umgekehrt lesen: Er hörte nicht mehr damit auf. Daʿat Mikra nennt beide Auffassungen.
+Er bekennt öffentlich, dass die Sachen ihm gehören und dass er Tamar seinen Sohn vorenthalten hat. Das „mehr als ich“ stützt Luzzatto auf mehrere mittelalterliche Ausleger. Daʿat Mikra verweist daneben auf Raschi: „Sie hat recht, von mir ist sie schwanger.“ Ihr eigenmächtiges Handeln ist damit gerechtfertigt (Alter). Luzzatto gibt eine Beobachtung zu den hebräischen Akzenten weiter: Jakob schrie in 37,33 sofort auf, als er das Gewand erkannte. Bei Juda steht zwischen „er erkannte“ und „er sprach“ eine Pause, denn er zögerte, bevor er seine Schuld zugab. Luzzatto selbst erklärt den Unterschied einfacher: Jakobs Ausruf spricht das Erkennen aus, Judas Satz dagegen bringt einen neuen Gedanken. Für Daʿat Mikra wird Juda durch dieses Geständnis zum Vorbild der Umkehr, dem später David folgt (2 Sam 12,13; 24,17). Mit fast denselben Worten gibt auch Saul David recht (1 Sam 24,18).
+- *Lebten die beiden danach zusammen?* Der letzte Satz bedeutet meist, dass er nicht mehr mit ihr schlief. So versteht ihn Sarna: Tamar hatte Anspruch auf ein Kind, nicht auf eine Ehe. Nach Dtn 25,5 wird die Witwe dagegen Ehefrau des Schwagers. Auch darin erkennt Sarna einen viel älteren Rechtszustand. Man kann ihn auch umgekehrt lesen: Er hörte nicht mehr damit auf. Daʿat Mikra nennt beide Auffassungen.
 
 **27 Tamar erwartet Zwillinge.**
 Anders als bei Rebekka (25,24) kommt das offenbar überraschend (Sarna, ähnlich Daʿat Mikra). Sarna erwägt, dass die beiden Judas verstorbene Söhne ersetzen. Daʿat Mikra führt dies als alte Auslegung an und findet es in den späteren Stammlisten bestätigt.
@@ -92,10 +107,11 @@ Anders als bei Rebekka (25,24) kommt das offenbar überraschend (Sarna, ähnlich
 Der Faden soll festhalten, wer der Erstgeborene ist. Wie bei Jakob und Esau geht es um den Vorrang unter Brüdern (Alter). Sarna erkennt darin die Erinnerung an den Wettstreit zweier Sippen.
 
 **29 Doch der andere kommt zuerst und heißt Perez, „Durchbruch“.**
-Perez wird Stammvater Davids, der von ihm an gezählt die zehnte Generation bildet (Sarna, Daʿat Mikra).
+Perez wird Stammvater Davids, der von ihm an gezählt die zehnte Generation bildet (Sarna, Daʿat Mikra). Zehn Generationen bilden in der Genesis eine abgeschlossene Einheit, seine Geburt gilt also als Wendepunkt (Sarna). Nur sein Name wird in diesem Kapitel erklärt. An ihn erinnert auch der Segenswunsch für Boas (Rut 4,12; Daʿat Mikra).
 - *Was bedeutet der Ausruf?* Luzzatto teilt ihn nach den hebräischen Akzenten: Warum bist du durchgebrochen? Die Verantwortung dafür liegt bei dir. Daneben nennt er die aramäische Übersetzung, die von großer Kraft spricht und an das spätere Königtum denkt.
 - *Wer ruft, und wer gibt den Namen?* Sarna und Daʿat Mikra denken bei dem Ausruf an die Hebamme, den Namen gebe Juda. Alter schreibt beides der Mutter zu und hört Staunen und Zuneigung.
+- *Eine Eigenheit der Schreibung:* Das hebräische Wort für „Geschichte, Nachkommen“ ist nur zweimal ganz ausgeschrieben, bei Himmel und Erde (2,4) und bei Perez (Rut 4,18). Der Midrasch deutet es so: Von Perez stammt der Messias, in dessen Tagen die Welt wieder vollkommen wird (Daʿat Mikra).
 
 **30 Danach kommt der Bruder mit dem roten Faden, Serach.**
-Der Name bedeutet „Aufleuchten“ und passt zur roten Farbe des Fadens (Alter, Sarna, Daʿat Mikra). Luzzatto denkt an die Sonne, die sich verbirgt und wieder hervortritt. Alter erinnert das Rot an Esau, der ebenfalls den ersten Platz verlor.
+Der Name bedeutet „Aufleuchten“ und passt zur roten Farbe des Fadens (Alter, Sarna, Daʿat Mikra). Luzzatto denkt an die Sonne, die sich verbirgt und wieder hervortritt. Alter erinnert das Rot an Esau, der ebenfalls den ersten Platz verlor. Indem Juda die Namen gibt, bekennt er sich öffentlich als Vater (Daʿat Mikra).
 - *Ein Makel in Davids Stammbaum?* Daʿat Mikra führt dazu den Talmud an: Wer ein Volk leitet, soll dunkle Stellen in seiner Herkunft haben, damit er nicht überheblich wird.

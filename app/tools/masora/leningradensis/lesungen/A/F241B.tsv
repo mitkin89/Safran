@@ -1,0 +1,55 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	54:10	15	מְרַחֲמֵךְ	ל			sicher	
+mp	1	54:11	8	בַּפּוּךְ	ג		2 Kön 9,30; Jes 54,11; Jer 4,30	sicher	
+mp	1	54:11	11	בַּסַּפִּירִים	ב מל		Jes 54,11	unsicher	Lesung klar; suche.py: בספירים nur hier, Zählung ב wohl mit anderer Form (ספירים plene)
+mp	1	54:12	8	גְּבוּלֵךְ	ב		Jes 54,12; Ps 147,14	sicher	
+mp	1	54:13	6	שְׁלוֹם	י		Gen 37,14; Gen 37,14; Gen 41,16; Jes 54,13; Jer 14,13; Jer 29,7; Ps 35,27; Ps 73,3; Ps 122,6; Est 2,11	sicher	שְׁלוֹם (st. cs.); siehe mm unten
+mp	1	54:14	8	וּמִמְּחִתָּה	ל			sicher	
+mp	1	54:16	1	הן	הנה ק	הנה קרי		sicher	Ketiv הן
+mp	1	54:16	15	לְחַבֵּל	ג		Jes 13,5; Jes 32,7; Jes 54,16	sicher	
+mp	1	54:17	6	יִצְלָח	ל			sicher	Zählt die Pausalform יִצְלָח (Konsonanten 7mal)
+mp	1	54:17	7,8	וְכָל לָשׁוֹן	ל			sicher	Kringel am Zeilenanfang vor לשון, verbindet mit וכל
+mp	1	54:17	11	לַמִּשְׁפָּט	ה		Jes 28,26; Jes 41,1; Jes 54,17; Jes 59,11	unsicher	Lesung ה deutlich; לַמִּשְׁפָּט 15mal im Tanach, 4mal in Jesaja – Zählung paßt nicht
+mp	1	54:17	12	תַּרְשִׁיעִי	ל			sicher	Über נחלת עבדי (Wörter 14,15) steht ein weiterer Kringel, wozu keine eigene Note sicher zu erkennen ist
+mp	1	55:1	5	לַמַּיִם	ה		Ex 17,3; 2 Kön 2,21; Jes 55,1; Jer 14,3; Am 8,11	sicher	
+mp	1	55:1	15	בְּלוֹא	ו מל		Jes 55,1; Jes 55,1; Jes 55,2; Jes 55,2; Jer 2,11; Pred 10,11	sicher	5mal בלוא und 1mal ובלוא
+mp	2	55:2	8	לְשָׂבְעָה	ד		Jes 23,18; Jes 55,2; Ez 39,19; Hag 1,6	sicher	
+mp	2	55:2	14	וְתִתְעַנַּג	ל			sicher	
+mp	2	55:3	1	הַטּוּ	ג		Jes 30,11; Jes 55,3; Ps 78,1	sicher	Imperativ הַטּוּ
+mp	2	55:3	6	וּתְחִי	ג		Gen 19,20; Jes 55,3; Jer 38,20	sicher	וּתְחִי
+mp	2	55:4	3	לְאוּמִּים	ל מל			sicher	
+mp	2	55:5	6	וְגוֹי	ד		Ex 19,6; Jes 55,5; Jer 6,22; Jer 50,41	sicher	
+mp	2	55:5	14	וְלִקְדוֹשׁ	ג		Jes 55,5; Jes 60,9; Ps 89,19	sicher	
+mp	2	55:6	1,2	דִּרְשׁוּ יְהוָה	ג		Jes 55,6; Ps 105,4; 1 Chr 16,11	sicher	
+mp	2	55:7	7	וְיָשֹׁב	הי	חמשה עשר	Num 25,4; Dtn 20,5; Dtn 20,6; Dtn 20,7; Dtn 20,8; 1 Sam 5,11; 1 Sam 29,4; 2 Kön 5,10; Jes 55,7; Pred 12,7; Dan 11,10; Dan 11,28; 2 Chr 29,10; 2 Chr 30,6; 2 Chr 30,8	sicher	15 als ה+י geschrieben, sieht wie חי aus; וְיָשֹׁב 15mal
+mp	2	55:7	10	וִירַחֲמֵהוּ	ל			sicher	
+mp	2	55:7	13,14	כִּי יַרְבֶּה	ל			sicher	Strich unter dem ל; כִּי יַרְבֶּה nur hier so punktiert
+mp	2	55:7	15	לִסְלוֹחַ	ל מל			sicher	
+mp	2	55:8	4	מַחְשְׁבוֹתֵיכֶם	ל מל			sicher	Konsonanten auch Hi 21,27 (plene)
+mp	2	55:9	10	מִמַּחְשְׁבֹתֵיכֶם	ל			sicher	Note steht zwischen Sp. 1 und 2, Höhe paßt zu ממחשבתיכם; möglich auch 54,17 נחלת עבדי
+mp	2	55:10	8	וְשָׁמָּה	ח		Gen 49,31; Dtn 32,52; Dtn 34,4; Ri 16,27; Jes 22,18; Jes 55,10; Jer 18,2; Jer 27,22	sicher	Gen 49,31 שמה ... ושמה; Kringel auch über ירד (V. 10 Wort 3,4) ohne erkennbare eigene Note
+mp	2	55:11	3	דְבָרִי	ל			unsicher	Zwischen Sp. 2 und 3; Kringel auch über ומחזיקים בבריתי 56,4 in Sp. 3 auf gleicher Höhe, dort aber 2mal (56,4.6)
+mp	3	55:11	19	שְׁלַחְתִּיו	ל			sicher	suche.py 2mal: Jes 55,11; Jer 29,31 (dort לא שלחתיו) – Zählung paßt nur für die Verbindung אשר שלחתיו
+mp	2	55:11	?		יג			unsicher	Zwischen Sp. 1 (Zeile 55,1–2 וחלב למה תשקלו כסף) und Sp. 2 (Zeile 55,10–11 לאכל כן יהיה דברי); kein passender Kringel sichtbar
+mp	3	55:12	4	וּבְשָׁלוֹם	ל			sicher	
+mp	3	55:12	5	תּוּבָלוּן	ל			sicher	
+mp	3	55:12	14	יִמְחֲאוּ	ב		Jes 55,12; Ps 98,8	sicher	
+mp	3	55:13	1	תַּחַת	ס	סדר		sicher	Großes ס mit Zierstrich darüber
+mp	3	55:13	1,8	תַּחַת יַעֲלֶה	ג פסוק	ג פסוקים		unsicher	ג neben der Zeile mit תחת הנעצוץ, פסוק darunter; Kringel über תחת und dem zweiten יעלה. Was gezählt wird, unklar
+mp	3	55:13	5	תחת	ותחת ק	ותחת קרי		sicher	Ketiv תחת
+mp	3	55:13	?		???			unlesbar	Blasse spätere Schrift (zwei Zeilen, untere etwa ב) unter dem Qere; wohl keine Masora der ersten Hand
+mp	3	56:1	1	כֹּה	ד בט בסי	ד בטעמא בסיפרא		unsicher	כֹּה mit diesem Akzent 4mal im Buch
+mp	3	56:1	13	לְהִגָּלוֹת	ל			sicher	
+mp	3	56:2	1,2	אַשְׁרֵי אֱנוֹשׁ	ב		Jes 56,2; Hi 5,17	sicher	Kringel am Zeilenanfang vor אנוש
+mp	3	56:2	5,6	וּבֶן אָדָם	ה		Num 23,19; Jes 56,2; Ps 8,5; Hi 16,21; Hi 25,6	sicher	
+mp	3	56:2	10,11	שַׁבָּת מֵחַלְּלוֹ	ב		Jes 56,2; Jes 56,6	sicher	Kringel am Zeilenanfang vor מחללו
+mp	3	56:3	1,2,3	וְאַל יֹאמַר בֶּן	ל			sicher	Kringel zwischen אל und יאמר und nach יאמר; ואל יאמר allein 2mal (56,3.3)
+mp	3	56:3	10	יַבְדִּילַנִי	ל			sicher	
+mp	3	56:3	17,18	הֵן אֲנִי	ד		Ex 6,30; Jes 49,21; Jes 56,3; Hi 33,6	sicher	
+mp	3	56:4	11	בַּאֲשֶׁר	הי	חמשה עשר	Gen 21,17; Gen 39,9; Gen 39,23; Ri 5,27; Ri 17,8; Ri 17,9; 1 Sam 23,13; 2 Kön 8,1; Jes 47,12; Jes 56,4; Jon 1,8; Rut 1,17; Pred 3,9; Pred 7,2; Pred 8,4	sicher	15 als ה+י geschrieben; siehe mm unten
+mm	oben	54:12	8	גְּבוּלֵךְ	גבולך ב וכל גבולך לאבני חפץ השם גבולך שלום		וכל גבולך לאבני חפץ = Jes 54,12 | השם גבולך שלום = Ps 147,14	sicher	
+mm	oben	54:13	3	לִמּוּדֵי	למודי ב חד מל וחד חס וכל בניך למודי יהוה למודי הרע וחד ולמודי מלחמה ל ומל	למודי ב, חד מלא וחד חסר; וחד ולמודי מלחמה לית ומלא	וכל בניך למודי יהוה = Jes 54,13 | למודי הרע = Jer 13,23 | ולמודי מלחמה = 1 Chr 5,18	sicher	keine mp am Wort
+mm	unten	54:13	6	שְׁלוֹם	שלום י לך נא ראה את שלום שנים בפסוקיה אלהים יענה את וכל בניך למודי שלום אתן ודרשו את שלום החפץ בהוללים שאלו שלום לדעת את שלום	שנים בפסוקיה = zweimal in seinem Vers	לך נא ראה את שלום שנים בפסוקיה = Gen 37,14 | אלהים יענה את = Gen 41,16 | וכל בניך למודי = Jes 54,13 | שלום אתן = Jer 14,13 | ודרשו את שלום = Jer 29,7 | החפץ = Ps 35,27 | בהוללים = Ps 73,3 | שאלו שלום = Ps 122,6 | לדעת את שלום = Est 2,11	unsicher	Einzelne Buchstaben verwischt: שנים, אתן (Text: שלום אמת אתן), החפץ; nach למודי ein kleines Zeichen (etwa ס)
+mm	oben	54:16	9	וּמוֹצִיא	ומוציא ב חד מל וחד חס ומוציא כלי למעשהו ומוצא דבה הוא כסיל	ב, חד מלא וחד חסר	ומוציא כלי למעשהו = Jes 54,16 | ומוצא דבה הוא כסיל = Spr 10,18	sicher	keine mp am Wort; eigener Block links
+mm	oben	55:1	20	וְחָלָב	וחלב ג ויקח חמאה וחלב ובן ובלוא מחיר יין וחלב דבש וחלב תחת לשונך		ויקח חמאה וחלב ובן = Gen 18,8 | ובלוא מחיר יין וחלב = Jes 55,1 | דבש וחלב תחת לשונך = Hld 4,11	sicher	keine mp am Wort
+mm	unten	56:4	11	בַּאֲשֶׁר	באשר הי הוא שם איננו גדול אין שר בית הסהר בין רגליה וילך האיש ויאמר לו מיכה ויתהלכו וגורי באשר בחבריך וברב ובחרו הגידה נא לנו תמותי אמות מה יתרון טוב ללכת דבר מלך	הי = חמשה עשר	הוא שם = Gen 21,17 | איננו גדול = Gen 39,9 | אין שר בית הסהר = Gen 39,23 | בין רגליה = Ri 5,27 | וילך האיש = Ri 17,8 | ויאמר לו מיכה = Ri 17,9 | ויתהלכו = 1 Sam 23,13 | וגורי באשר = 2 Kön 8,1 | בחבריך וברב = Jes 47,12 | ובחרו = Jes 56,4 | הגידה נא לנו = Jon 1,8 | תמותי אמות = Rut 1,17 | מה יתרון = Pred 3,9 | טוב ללכת = Pred 7,2 | דבר מלך = Pred 8,4	unsicher	15 Stichworte, passend zu הי; ויתהלכו, וברב und ובחרו schwer lesbar, Fleck auf באשר/בחבריך

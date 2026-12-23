@@ -1,0 +1,886 @@
+{
+ "mp": [
+  {
+   "stelle": "27:12",
+   "woerter": [
+    8,
+    9,
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 15:47",
+    "1Kgs 8:65",
+    "2Chr 7:8",
+    "Isa 27:12"
+   ]
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:12",
+   "woerter": [
+    13
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Deut 28:55",
+    "2Sam 1:15",
+    "2Kgs 9:1",
+    "Isa 27:12",
+    "Ezek 46:17",
+    "Zech 11:7"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zahlzeichen könnte auch ד sein; die Masora magna zählt ebenfalls sieben. In Sach 11,7 steht das Wort zweimal."
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Unter dem ס stand wohl eine Zahl, sie ist abgerieben."
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "27:13",
+   "woerter": [
+    14
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 11:8",
+    "Exod 33:10",
+    "Isa 27:13",
+    "Isa 60:14",
+    "Ezek 46:3",
+    "Ps 99:5",
+    "Ps 99:9"
+   ]
+  },
+  {
+   "stelle": "28:1",
+   "woerter": [
+    4
+   ],
+   "note": "ג חס בליש",
+   "de": "Dreimal defektiv in dieser Wortfamilie.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Welche drei Stellen gemeint sind, ist offen."
+  },
+  {
+   "stelle": "28:2",
+   "woerter": [
+    3
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "2Sam 15:12",
+    "Isa 28:2"
+   ]
+  },
+  {
+   "stelle": "28:3",
+   "woerter": [
+    5
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "28:4",
+   "woerter": [
+    11
+   ],
+   "note": "ל וחד כבכורה בתאנה",
+   "de": "Einmalig, und einmal „wie eine Frühfeige am Feigenbaum“ (Hos 9,10).",
+   "belege": [
+    "Hos 9:10"
+   ]
+  },
+  {
+   "stelle": "28:5",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:6",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 28:6",
+    "Job 6:26"
+   ]
+  },
+  {
+   "stelle": "28:6",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ג בליש",
+   "de": "Dreimal in dieser Wortfamilie.",
+   "belege": [
+    "Num 35:24",
+    "Deut 17:11",
+    "Isa 28:6"
+   ],
+   "bemerkung": "Mitgezählt sind על המשפטים (Num 35,24) und ועל המשפט (Dtn 17,11)."
+  },
+  {
+   "stelle": "28:6",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    19
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:7",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:9",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 12:3",
+    "Isa 28:9",
+    "Isa 57:11",
+    "Job 12:3"
+   ]
+  },
+  {
+   "stelle": "28:11",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    11
+   ],
+   "note": "ל מל",
+   "de": "Einmalig plene.",
+   "belege": []
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    12
+   ],
+   "note": "ד מל",
+   "de": "Viermal plene.",
+   "belege": [
+    "Isa 28:12",
+    "Isa 30:9",
+    "Jer 19:15",
+    "Dan 9:11"
+   ],
+   "bemerkung": "Stellen nach der Masora magna; auch Jer 17,23 ist im gedruckten Text plene geschrieben."
+  },
+  {
+   "stelle": "28:13",
+   "woerter": [
+    22
+   ],
+   "note": "ב ובליש",
+   "de": "Zweimal, [ und in dieser Wortfamilie ].",
+   "belege": [
+    "Isa 8:15",
+    "Isa 28:13"
+   ],
+   "unsicher": true,
+   "status": "partial",
+   "bemerkung": "Ein Leser las ומליש statt ובליש; die Auflösung der Abkürzung ist nicht sicher."
+  },
+  {
+   "stelle": "28:15",
+   "woerter": [
+    11
+   ],
+   "note": "שוט ק",
+   "de": "Zu lesen (Qere): „שוט“.",
+   "belege": []
+  },
+  {
+   "stelle": "28:15",
+   "woerter": [
+    15
+   ],
+   "note": "יעבר ק",
+   "de": "Zu lesen (Qere): „יעבר“.",
+   "belege": []
+  },
+  {
+   "stelle": "28:15",
+   "woerter": [
+    24
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Chr 9:22",
+    "Isa 14:32",
+    "Isa 28:16",
+    "Esth 1:8"
+   ]
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 28:16",
+    "Ezek 21:18"
+   ]
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Chr 8:16",
+    "Isa 28:16"
+   ]
+  },
+  {
+   "stelle": "28:17",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:17",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:17",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:19",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 4:8",
+    "Isa 28:19"
+   ]
+  },
+  {
+   "stelle": "28:19",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [
+    "Exod 16:21",
+    "Exod 30:7",
+    "Exod 36:3",
+    "Lev 6:5",
+    "2Sam 13:4",
+    "1Chr 23:30",
+    "2Chr 13:11",
+    "Isa 28:19",
+    "Isa 50:4",
+    "Ezek 46:13",
+    "Ezek 46:14",
+    "Ezek 46:15",
+    "Zeph 3:5"
+   ]
+  },
+  {
+   "stelle": "28:19",
+   "woerter": [
+    10
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 1:18",
+    "Isa 28:19",
+    "Ps 42:9",
+    "Job 24:14",
+    "Eccl 8:16"
+   ]
+  },
+  {
+   "stelle": "28:20",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:20",
+   "woerter": [
+    6
+   ],
+   "note": "ל מלע",
+   "de": "Einmalig, mit Betonung auf der vorletzten Silbe.",
+   "belege": [],
+   "bemerkung": "Geschrieben ist nur מלע. Hier ist das Wort ein Verb („ist zu eng“); sonst heißt es „Not“ und ist auf der letzten Silbe betont."
+  },
+  {
+   "stelle": "28:21",
+   "woerter": [
+    2
+   ],
+   "note": "ב ציון",
+   "de": "Zweimal; die andere Stelle: „Zion“ (Ps 125,1).",
+   "belege": [
+    "Isa 28:21",
+    "Ps 125:1"
+   ]
+  },
+  {
+   "stelle": "28:21",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 10:12",
+    "Isa 28:21"
+   ]
+  },
+  {
+   "stelle": "28:22",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:22",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "28:22",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 10:23",
+    "Isa 28:22",
+    "Dan 9:27"
+   ]
+  },
+  {
+   "stelle": "28:22",
+   "woerter": [
+    15,
+    16,
+    17
+   ],
+   "note": "ז וכל תהלים דכות ב מ א",
+   "de": "Siebenmal, und in allen Psalmen ebenso, außer einer Stelle.",
+   "belege": [
+    "Judg 6:37",
+    "Judg 6:39",
+    "Judg 6:40",
+    "Isa 14:26",
+    "Isa 28:22",
+    "Jer 1:18",
+    "Zech 14:9"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Zahl geht auf, wenn ועל כל הארץ (Ri 6) mitzählt. Die letzten Zeichen sind blass; die Ausnahme in den Psalmen ist vermutlich Ps 108,6 mit ועל."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "27:13",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "והשתחוו ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "עבדיך",
+     [
+      "Exod 11:8"
+     ]
+    ],
+    [
+     "וראה כל ה",
+     [
+      "Exod 33:10"
+     ]
+    ],
+    [
+     "בשופר",
+     [
+      "Isa 27:13"
+     ]
+    ],
+    [
+     "שחוח",
+     [
+      "Isa 60:14"
+     ]
+    ],
+    [
+     "השער",
+     [
+      "Ezek 46:3"
+     ]
+    ],
+    [
+     "רוממו",
+     [
+      "Ps 99:5"
+     ]
+    ],
+    [
+     "רוממו",
+     [
+      "Ps 99:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:2",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "לאדני ז כת",
+     [],
+     "Siebenmal so geschrieben."
+    ],
+    [
+     "אל נא",
+     [
+      "Gen 18:30"
+     ]
+    ],
+    [
+     "וחבירו",
+     [
+      "Gen 18:32"
+     ],
+     "Und die Parallelstelle."
+    ],
+    [
+     "הנה חזק",
+     [
+      "Isa 28:2"
+     ]
+    ],
+    [
+     "וארור",
+     [
+      "Mal 1:14"
+     ]
+    ],
+    [
+     "והסליחות",
+     [
+      "Dan 9:9"
+     ]
+    ],
+    [
+     "וסופר",
+     [
+      "Ps 22:31"
+     ]
+    ],
+    [
+     "נפשי",
+     [
+      "Ps 130:6"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort הנה ist undeutlich; ein Leser las המו. Die Stellen mit folgendem Gottesnamen (Jes 22,5; Jer 46,10; 50,25) zählen nicht mit."
+  },
+  {
+   "stelle": "28:9",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ואת מי ד וסימנהון",
+     [],
+     "Viermal, und das sind die Stichworte."
+    ],
+    [
+     "עשקתי",
+     [
+      "1Sam 12:3"
+     ]
+    ],
+    [
+     "ואת מי יבין שמועה",
+     [
+      "Isa 28:9"
+     ]
+    ],
+    [
+     "דאגת ותיראי",
+     [
+      "Isa 57:11"
+     ]
+    ],
+    [
+     "כמו אלה",
+     [
+      "Job 12:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:12",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "שמוע ד מל",
+     [],
+     "Viermal plene."
+    ],
+    [
+     "פשחור",
+     [
+      "Jer 19:15"
+     ]
+    ],
+    [
+     "המרגעה",
+     [
+      "Isa 28:12"
+     ]
+    ],
+    [
+     "כחשים",
+     [
+      "Isa 30:9"
+     ]
+    ],
+    [
+     "וסור",
+     [
+      "Dan 9:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Stichwort פשחור stammt aus dem folgenden Vers Jer 20,1."
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "יסד ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ציון",
+     [
+      "Isa 14:32"
+     ]
+    ],
+    [
+     "בציון",
+     [
+      "Isa 28:16"
+     ]
+    ],
+    [
+     "דוד",
+     [
+      "1Chr 9:22"
+     ]
+    ],
+    [
+     "המלך",
+     [
+      "Esth 1:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "28:16",
+   "woerter": [
+    14
+   ],
+   "teile": [
+    [
+     "מוסד ב חד קמ וחד פת וסימנהון",
+     [],
+     "Zweimal: einmal mit Qamets und einmal mit Patach, und das sind die Stichworte."
+    ],
+    [
+     "פנת יקרת קמצ",
+     [
+      "Isa 28:16"
+     ],
+     "Mit Qamets."
+    ],
+    [
+     "מוסד בית יהוה פתח",
+     [
+      "2Chr 8:16"
+     ],
+     "Mit Patach."
+    ]
+   ]
+  },
+  {
+   "stelle": "28:19",
+   "woerter": [
+    1,
+    2
+   ],
+   "teile": [
+    [
+     "מדי עברו ב וסימנהון",
+     [],
+     "Zweimal, und das sind die Stichworte."
+    ],
+    [
+     "והיה מדי עברו",
+     [
+      "2Kgs 4:8"
+     ]
+    ],
+    [
+     "יקח אתכם",
+     [
+      "Isa 28:19"
+     ]
+    ]
+   ],
+   "bemerkung": "In 2 Kön 4,8 hat der Bibeltext ויהי statt והיה."
+  },
+  {
+   "stelle": "28:19",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ובלילה ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ולמשל ביום ובלילה",
+     [
+      "Gen 1:18"
+     ]
+    ],
+    [
+     "מדי עברו",
+     [
+      "Isa 28:19"
+     ]
+    ],
+    [
+     "יומם יצוה יהוה",
+     [
+      "Ps 42:9"
+     ]
+    ],
+    [
+     "יהי כגנב",
+     [
+      "Job 24:14"
+     ]
+    ],
+    [
+     "כי גם ביום ובלילה",
+     [
+      "Eccl 8:16"
+     ]
+    ],
+    [
+     "וחד ובלילה ימששו",
+     [
+      "Job 5:14"
+     ],
+     "Und einmal als Sonderfall."
+    ]
+   ],
+   "bemerkung": "In Hi 5,14 hat der Bibeltext וכלילה."
+  },
+  {
+   "stelle": "29:2",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "לאריאל ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "והציקותי לאריאל",
+     [
+      "Isa 29:2"
+     ]
+    ],
+    [
+     "ואשלחה לאליעזר",
+     [
+      "Ezra 8:16"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der nächsten Seite."
+  }
+ ]
+}

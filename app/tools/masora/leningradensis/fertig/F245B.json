@@ -1,0 +1,751 @@
+{
+ "mp": [
+  {
+   "stelle": "66:10",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:11",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:11",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:11",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:11",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung."
+  },
+  {
+   "stelle": "66:12",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:13",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:13",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:13",
+   "woerter": [
+    8
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "bemerkung": "Ohne das aramäische Vorkommen in Esr 5,1."
+  },
+  {
+   "stelle": "66:14",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung."
+  },
+  {
+   "stelle": "66:14",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 18:5",
+    "Isa 66:14",
+    "Ps 48:14"
+   ]
+  },
+  {
+   "stelle": "66:14",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich zwei Stellen (Lev 4,14; Jes 66,14)."
+  },
+  {
+   "stelle": "66:16",
+   "woerter": [
+    4
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 59:4",
+    "Isa 66:16",
+    "Jer 2:35",
+    "Jer 25:31",
+    "Prov 29:9"
+   ]
+  },
+  {
+   "stelle": "66:17",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:17",
+   "woerter": [
+    6
+   ],
+   "note": "אחת ק",
+   "de": "Zu lesen (Qere): „אחת“.",
+   "belege": []
+  },
+  {
+   "stelle": "66:17",
+   "woerter": [
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 15:10",
+    "Num 35:5",
+    "Josh 8:22",
+    "Judg 15:4",
+    "Isa 66:17"
+   ],
+   "bemerkung": "Gezählt wird die Form בַּתָּוֶךְ."
+  },
+  {
+   "stelle": "66:17",
+   "woerter": [
+    15
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung."
+  },
+  {
+   "stelle": "66:18",
+   "woerter": [
+    1
+   ],
+   "note": "י ריש פסוק",
+   "de": "Zehnmal am Versanfang.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext beginnen 14 Verse mit ואנכי."
+  },
+  {
+   "stelle": "66:19",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:19",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 36:20",
+    "Ezek 39:28",
+    "Zech 2:12",
+    "Ps 79:6"
+   ],
+   "bemerkung": "Das Zahlzeichen ließe sich auch als ח lesen; im Bibeltext finden sich fünf Stellen."
+  },
+  {
+   "stelle": "66:19",
+   "woerter": [
+    14
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 27:13",
+    "Ezek 32:26",
+    "Ezek 38:2",
+    "Ezek 38:3",
+    "Ezek 39:1"
+   ],
+   "unsicher": true,
+   "bemerkung": "Als Volksname steht das Wort achtmal. Vermutlich sind nur die sechs Stellen in den Propheten gezählt."
+  },
+  {
+   "stelle": "66:19",
+   "woerter": [
+    23,
+    24
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 66:19",
+    "Ezek 12:2"
+   ]
+  },
+  {
+   "stelle": "66:20",
+   "woerter": [
+    1
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 4:14",
+    "Lev 14:42",
+    "Isa 49:22",
+    "Isa 66:20"
+   ],
+   "bemerkung": "Gezählt wird die Form וְהֵבִיאוּ."
+  },
+  {
+   "stelle": "66:20",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:20",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:20",
+   "woerter": [
+    21
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Exod 16:5",
+    "Exod 18:22",
+    "Lev 10:15",
+    "Lev 17:5",
+    "Num 18:13",
+    "1Kgs 5:8",
+    "Isa 66:20",
+    "Esth 6:8",
+    "Neh 10:40"
+   ]
+  },
+  {
+   "stelle": "66:21",
+   "woerter": [
+    1
+   ],
+   "note": "ג ריש פסו בס",
+   "de": "Dreimal am Versanfang in diesem Buch.",
+   "belege": [
+    "Isa 28:7",
+    "Isa 31:2",
+    "Isa 66:21"
+   ]
+  },
+  {
+   "stelle": "66:22",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:23",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung; sonst ist es der Name „Medien“."
+  },
+  {
+   "stelle": "66:24",
+   "woerter": [
+    1
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Exod 17:6",
+    "Exod 21:22",
+    "Deut 21:2",
+    "Josh 8:6",
+    "Isa 66:24",
+    "Ezek 9:7",
+    "Ezek 39:9"
+   ],
+   "bemerkung": "Gezählt wird die Form וְיָצְאוּ."
+  },
+  {
+   "stelle": "66:24",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "In dieser Punktierung."
+  },
+  {
+   "stelle": "66:24",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "66:24",
+   "woerter": [
+    16,
+    17
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 66:24",
+    "Jer 12:12",
+    "Jer 25:31",
+    "Ps 136:25"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Verbindung steht siebenmal. Vermutlich sind die drei Stellen in der Tora (Num 16,22; 18,15; 27,16) nicht mitgezählt."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "66:13",
+   "woerter": [
+    1
+   ],
+   "bemerkung": "Nicht mitgezählt ist Ri 8,21, wo das Wort mit Qamets steht. Die Zeilenanfänge sind berieben.",
+   "teile": [
+    [
+     "כאיש כ",
+     [],
+     "20-mal."
+    ],
+    [
+     "והמתה",
+     [
+      "Num 14:15"
+     ]
+    ],
+    [
+     "את מדיין",
+     [
+      "Judg 6:16"
+     ]
+    ],
+    [
+     "ויצאו",
+     [
+      "Judg 20:1"
+     ]
+    ],
+    [
+     "ויקם",
+     [
+      "Judg 20:8"
+     ]
+    ],
+    [
+     "ויאסף",
+     [
+      "Judg 20:11"
+     ]
+    ],
+    [
+     "צמד",
+     [
+      "1Sam 11:7"
+     ]
+    ],
+    [
+     "ויט",
+     [
+      "2Sam 19:15"
+     ]
+    ],
+    [
+     "כגבור",
+     [
+      "Isa 42:13"
+     ]
+    ],
+    [
+     "תנחמנו",
+     [
+      "Isa 66:13"
+     ]
+    ],
+    [
+     "קשת",
+     [
+      "Jer 6:23"
+     ]
+    ],
+    [
+     "קשת",
+     [
+      "Jer 50:42"
+     ]
+    ],
+    [
+     "נדהם",
+     [
+      "Jer 14:9"
+     ]
+    ],
+    [
+     "לנביאים",
+     [
+      "Jer 23:9"
+     ]
+    ],
+    [
+     "המלאך",
+     [
+      "Zech 4:1"
+     ]
+    ],
+    [
+     "ואהי",
+     [
+      "Ps 38:15"
+     ]
+    ],
+    [
+     "כמהלך",
+     [
+      "Prov 6:11"
+     ]
+    ],
+    [
+     "מתהלך",
+     [
+      "Prov 24:34"
+     ]
+    ],
+    [
+     "ויגע",
+     [
+      "Ezra 3:1"
+     ]
+    ],
+    [
+     "ואצוה",
+     [
+      "Neh 7:2"
+     ]
+    ],
+    [
+     "ויאספו",
+     [
+      "Neh 8:1"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "66:14",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "לבכם ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "וסעדו לבכם אחר תעברו כי על כן",
+     [
+      "Gen 18:5"
+     ]
+    ],
+    [
+     "וראיתם ושש לבכם ועצמותיכם",
+     [
+      "Isa 66:14"
+     ]
+    ],
+    [
+     "שיתו לבכם",
+     [
+      "Ps 48:14"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "66:18",
+   "woerter": [
+    4
+   ],
+   "bemerkung": "Das Stichwort מגדיל meint wohl מגדל עדר in Mi 4,8, wo ובאה steht; das passt zur Reihenfolge der Bücher und zur Zahl elf.",
+   "teile": [
+    [
+     "באה יא מלרע",
+     [],
+     "Elfmal mit Betonung auf der letzten Silbe."
+    ],
+    [
+     "שלום",
+     [
+      "Gen 29:6"
+     ]
+    ],
+    [
+     "ארחת",
+     [
+      "Gen 37:25"
+     ]
+    ],
+    [
+     "לנעריה",
+     [
+      "1Sam 25:19"
+     ]
+    ],
+    [
+     "מעשיהם",
+     [
+      "Isa 66:18"
+     ]
+    ],
+    [
+     "שמועה",
+     [
+      "Jer 10:22"
+     ]
+    ],
+    [
+     "ויקם",
+     [
+      "Jonah 1:3"
+     ]
+    ],
+    [
+     "מגדיל",
+     [
+      "Mic 4:8"
+     ]
+    ],
+    [
+     "משפחת",
+     [
+      "Zech 14:18"
+     ]
+    ],
+    [
+     "תוחלת",
+     [
+      "Prov 13:12"
+     ]
+    ],
+    [
+     "ובזה",
+     [
+      "Esth 2:13"
+     ]
+    ],
+    [
+     "בערב",
+     [
+      "Esth 2:14"
+     ]
+    ],
+    [
+     "וכל מלכ ויחז כות ב מ ב",
+     [],
+     "Und in ganz Könige und Ezechiel ebenso, außer zwei Stellen."
+    ]
+   ]
+  },
+  {
+   "stelle": "66:20",
+   "woerter": [
+    21
+   ],
+   "teile": [
+    [
+     "יביאו ט",
+     [],
+     "Neunmal."
+    ],
+    [
+     "והיה ביום הששי",
+     [
+      "Exod 16:5"
+     ]
+    ],
+    [
+     "ושפטו את העם",
+     [
+      "Exod 18:22"
+     ]
+    ],
+    [
+     "שוק התרומה",
+     [
+      "Lev 10:15"
+     ]
+    ],
+    [
+     "למען אשר יביאו",
+     [
+      "Lev 17:5"
+     ]
+    ],
+    [
+     "בכורי כל אשר בארצם",
+     [
+      "Num 18:13"
+     ]
+    ],
+    [
+     "והשערים והתבן",
+     [
+      "1Kgs 5:8"
+     ]
+    ],
+    [
+     "את כל אחיכם",
+     [
+      "Isa 66:20"
+     ]
+    ],
+    [
+     "יביאו לבוש מלכות",
+     [
+      "Esth 6:8"
+     ]
+    ],
+    [
+     "כי אל הלשכות יביאו",
+     [
+      "Neh 10:40"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "66:21",
+   "woerter": [
+    4,
+    5
+   ],
+   "teile": [
+    [
+     "ג זוגין מיחד בחד לשנ",
+     [],
+     "Drei Paare, jedes einmalig in seiner Form."
+    ],
+    [
+     "לא יהיה לכהנים הלוים",
+     [
+      "Deut 18:1"
+     ]
+    ],
+    [
+     "וגם מהם אקח לכהנים",
+     [
+      "Isa 66:21"
+     ]
+    ],
+    [
+     "ולכהנים הלוים",
+     [
+      "Jer 33:18"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "66:24",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Schlussvermerk unter dem letzten Vers des Buches; er gilt dem ganzen Buch Jesaja, nicht diesem Wort.",
+   "teile": [
+    [
+     "סכום הפסוקים אלף ומאתים ואחד ותשעים",
+     [],
+     "Summe der Verse: 1291."
+    ]
+   ]
+  }
+ ]
+}

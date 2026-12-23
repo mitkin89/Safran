@@ -1,0 +1,782 @@
+{
+ "mp": [
+  {
+   "stelle": "18:5",
+   "woerter": [
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "18:6",
+   "woerter": [
+    9
+   ],
+   "note": "ב קמצ",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Gen 15:11",
+    "Isa 18:6"
+   ],
+   "bemerkung": "Das Qamets ist nur als Zeichen unter dem ב geschrieben."
+  },
+  {
+   "stelle": "18:7",
+   "woerter": [
+    25,
+    26,
+    27
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 17:45",
+    "2Sam 6:2",
+    "2Sam 6:18",
+    "Isa 18:7"
+   ]
+  },
+  {
+   "stelle": "19:1",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:2",
+   "woerter": [
+    9,
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:3",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:3",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:4",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 18:26",
+    "Deut 31:27",
+    "1Sam 25:3",
+    "Isa 19:4",
+    "Isa 48:4"
+   ],
+   "bemerkung": "Gezählt sind קשה und הקשה."
+  },
+  {
+   "stelle": "19:4",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 1:24",
+    "Isa 3:1",
+    "Isa 10:16",
+    "Isa 10:33",
+    "Isa 19:4"
+   ]
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 2:10",
+    "Isa 19:5",
+    "Job 14:11",
+    "Jonah 2:4"
+   ]
+  },
+  {
+   "stelle": "19:7",
+   "woerter": [
+    6
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [
+    "Isa 19:7",
+    "Isa 19:8",
+    "Isa 23:3",
+    "Amos 8:8"
+   ],
+   "bemerkung": "Jes 19,7 zählt dreimal."
+  },
+  {
+   "stelle": "19:8",
+   "woerter": [
+    5
+   ],
+   "note": "ג מל",
+   "de": "Dreimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt sind die Formen von משליך: Jes 19,8; Mi 2,5; Ps 147,17."
+  },
+  {
+   "stelle": "19:8",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Isa 18:2",
+    "Isa 19:8",
+    "Hos 10:7",
+    "Job 24:18",
+    "Job 26:10"
+   ]
+  },
+  {
+   "stelle": "19:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 19:9",
+    "Jer 12:13",
+    "Mic 3:7"
+   ]
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Das Wort kommt nur hier vor. Vermutlich ist die Einzahl מדכא (Jes 53,5) mitgezählt."
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    5
+   ],
+   "note": "יו כת י",
+   "de": "16-mal mit Jod geschrieben.",
+   "belege": [],
+   "bemerkung": "Die Stellen nennt die Masora am unteren Rand."
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:10",
+    "Prov 11:18"
+   ]
+  },
+  {
+   "stelle": "19:11",
+   "woerter": [
+    2
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich vier Stellen (Jes 19,11; Ps 107,17; Spr 14,9; 16,22)."
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:12",
+    "Nah 3:17"
+   ]
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "1Sam 25:8",
+    "Isa 19:12",
+    "Isa 41:22",
+    "Ps 22:32"
+   ]
+  },
+  {
+   "stelle": "19:12",
+   "woerter": [
+    7
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "1Sam 17:46",
+    "1Sam 17:47",
+    "1Kgs 18:37",
+    "2Kgs 19:19",
+    "2Chr 12:8",
+    "Isa 19:12",
+    "Isa 37:20",
+    "Isa 41:20",
+    "Ps 59:14",
+    "Ps 83:19",
+    "Ps 109:27"
+   ]
+  },
+  {
+   "stelle": "19:13",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:13",
+    "Jer 5:4"
+   ]
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:14",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:15",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ד רא פסו",
+   "de": "Viermal am Versanfang.",
+   "belege": [
+    "Isa 19:15",
+    "Jer 44:14",
+    "Ezek 28:24",
+    "Ezek 29:16"
+   ]
+  },
+  {
+   "stelle": "19:15",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 9:13",
+    "Isa 19:15"
+   ]
+  },
+  {
+   "stelle": "19:16",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 18:11",
+    "Exod 1:19",
+    "Isa 19:16"
+   ]
+  },
+  {
+   "stelle": "19:16",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:16",
+    "Isa 60:5"
+   ]
+  },
+  {
+   "stelle": "19:17",
+   "woerter": [
+    5
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort kommt nur hier vor. Was die Zahl zählt, ist offen; vielleicht Wörter, die mit א statt ה enden."
+  },
+  {
+   "stelle": "19:17",
+   "woerter": [
+    13,
+    14,
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "19:19",
+   "woerter": [
+    6,
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 19:19",
+    "Ezek 20:8"
+   ]
+  },
+  {
+   "stelle": "19:19",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 26:1",
+    "Isa 19:19"
+   ]
+  },
+  {
+   "stelle": "19:20",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 19:20",
+    "Job 35:12",
+    "Neh 9:27"
+   ]
+  },
+  {
+   "stelle": "19:20",
+   "woerter": [
+    17
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 9:14",
+    "Deut 26:5",
+    "1Sam 14:19",
+    "2Sam 15:12",
+    "Isa 19:20"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "19:4",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "קשה הקשה ה וסימנהון",
+     [],
+     "Fünfmal, mit und ohne Artikel; die Merkworte dazu:"
+    ],
+    [
+     "מדעתכו",
+     [
+      "Isa 48:4"
+     ]
+    ],
+    [
+     "סכרת",
+     [
+      "Isa 19:4"
+     ]
+    ],
+    [
+     "לגוברא",
+     [
+      "1Sam 25:3"
+     ]
+    ],
+    [
+     "דמלוי",
+     [
+      "Exod 18:26"
+     ]
+    ],
+    [
+     "חריפין",
+     [
+      "Deut 31:27"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Stichworte bilden einen aramäischen Merksatz. Die Zuordnung zu Ex 18,26 und Dtn 31,27 ist erschlossen."
+  },
+  {
+   "stelle": "19:5",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "ונהר ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "יצא מעדן",
+     [
+      "Gen 2:10"
+     ]
+    ],
+    [
+     "יחרב יחרב",
+     [
+      "Isa 19:5",
+      "Job 14:11"
+     ]
+    ],
+    [
+     "יסובבני",
+     [
+      "Jonah 2:4"
+     ]
+    ]
+   ],
+   "bemerkung": "י und ו sind hier kaum zu unterscheiden."
+  },
+  {
+   "stelle": "19:10",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "עשי יו כת כן",
+     [],
+     "16-mal so geschrieben."
+    ],
+    [
+     "מלא אתם חכמת",
+     [
+      "Exod 35:35"
+     ]
+    ],
+    [
+     "שכר אגמי",
+     [
+      "Isa 19:10"
+     ]
+    ],
+    [
+     "מים מאשרים",
+     [
+      "Mal 3:15"
+     ]
+    ],
+    [
+     "ועמך לרב",
+     [
+      "1Chr 22:15"
+     ]
+    ],
+    [
+     "ועל ידם חיל צבא",
+     [
+      "2Chr 26:13"
+     ]
+    ],
+    [
+     "ויתנו דדברי ימים תינינה דפסוק",
+     [
+      "2Chr 34:10"
+     ],
+     "„ויתנו“ in der Chronik, das zweite im Vers."
+    ],
+    [
+     "ויתיכו את הכסף",
+     [
+      "2Chr 34:17"
+     ]
+    ],
+    [
+     "ויעשו",
+     [
+      "2Chr 24:13"
+     ]
+    ],
+    [
+     "אשר מלאכת השדה",
+     [
+      "1Chr 27:26"
+     ]
+    ],
+    [
+     "גברי כח",
+     [
+      "Ps 103:20"
+     ]
+    ],
+    [
+     "משריתיו",
+     [
+      "Ps 103:21"
+     ]
+    ],
+    [
+     "יורדי הים",
+     [
+      "Ps 107:23"
+     ]
+    ],
+    [
+     "אמונה רצונו",
+     [
+      "Prov 12:22"
+     ]
+    ],
+    [
+     "מניות הלוים",
+     [
+      "Neh 13:10"
+     ]
+    ],
+    [
+     "אשקול על",
+     [
+      "Esth 3:9"
+     ]
+    ],
+    [
+     "מנשאים",
+     [
+      "Esth 9:3"
+     ]
+    ],
+    [
+     "ומן ויהי עשרים ושלש עד סוף סיפ דכותהון",
+     [
+      "2Kgs 12:7"
+     ],
+     "Und von „ויהי … עשרים ושלש“ (2 Kön 12,7) bis zum Ende des Buches ebenso."
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Wörter מים (vor מאשרים) und אשר (vor מלאכת) gehören zu keinem der Verse. In 2 Chr 26,13; 34,10 und 34,17 steht das Wort im Bibeltext plene."
+  },
+  {
+   "stelle": "19:13",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "נואלו ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "שרי צען",
+     [
+      "Isa 19:13"
+     ]
+    ],
+    [
+     "כי לא ידעו",
+     [
+      "Jer 5:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "19:16",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "כנשים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "חדל להיות לשרה",
+     [
+      "Gen 18:11"
+     ]
+    ],
+    [
+     "כי לא כנשים המצריות הע",
+     [
+      "Exod 1:19"
+     ]
+    ],
+    [
+     "יהיה מצרים כנשים",
+     [
+      "Isa 19:16"
+     ]
+    ]
+   ],
+   "bemerkung": "הע am Zeilenende ist wohl der Anfang von העבריות (Ex 1,19)."
+  },
+  {
+   "stelle": "19:16",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "ופחד ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אז תיראי ונהרת",
+     [
+      "Isa 60:5"
+     ]
+    ],
+    [
+     "מצרים כנשים וחרד",
+     [
+      "Isa 19:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "19:20",
+   "woerter": [
+    17
+   ],
+   "teile": [
+    [
+     "ורב ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "הרף ממני ואשמידם",
+     [
+      "Deut 9:14"
+     ]
+    ],
+    [
+     "וענית ואמרת",
+     [
+      "Deut 26:5"
+     ]
+    ],
+    [
+     "וההמון",
+     [
+      "1Sam 14:19"
+     ]
+    ],
+    [
+     "אמיץ",
+     [
+      "2Sam 15:12"
+     ]
+    ],
+    [
+     "וישלח להם מושיע",
+     [
+      "Isa 19:20"
+     ]
+    ]
+   ]
+  }
+ ]
+}

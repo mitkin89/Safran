@@ -1,0 +1,928 @@
+{
+ "mp": [
+  {
+   "stelle": "34:14",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 21:14",
+    "Deut 22:26",
+    "Isa 34:14",
+    "Jer 23:35",
+    "Prov 29:5"
+   ]
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    1
+   ],
+   "note": "ה רא פסו",
+   "de": "Fünfmal am Versanfang.",
+   "belege": [
+    "Gen 49:31",
+    "Isa 34:15",
+    "Ezek 32:29",
+    "Ezek 32:30",
+    "Ps 76:4"
+   ]
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:15",
+   "woerter": [
+    13
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 11:2",
+    "Isa 34:15",
+    "Isa 34:16",
+    "Jer 9:19",
+    "Zech 11:9"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    7
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Lev 4:2",
+    "Isa 34:16",
+    "Jer 5:6",
+    "Ezek 16:51",
+    "Ezek 42:5",
+    "Ps 34:21",
+    "1Chr 21:10"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    11
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 11:2",
+    "Isa 34:15",
+    "Isa 34:16",
+    "Jer 9:19",
+    "Zech 11:9"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 30:28",
+    "Isa 34:16",
+    "Isa 48:16"
+   ]
+  },
+  {
+   "stelle": "34:16",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    3
+   ],
+   "note": "יד",
+   "de": "14-mal.",
+   "belege": [
+    "Gen 19:8",
+    "Gen 26:18",
+    "Gen 31:5",
+    "Exod 1:18",
+    "Num 27:7",
+    "1Sam 9:11",
+    "Isa 34:17",
+    "Ezek 23:36",
+    "Ezek 34:23",
+    "Ezek 42:6",
+    "Job 30:24",
+    "Ruth 1:9",
+    "2Chr 18:16"
+   ],
+   "bemerkung": "In Gen 26,18 steht das Wort zweimal."
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 25:26",
+    "Isa 14:27",
+    "Isa 34:17"
+   ]
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "34:17",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 1:39",
+    "Isa 34:17"
+   ]
+  },
+  {
+   "stelle": "35:1",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:1",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:2",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 13:12",
+    "Isa 35:2"
+   ],
+   "bemerkung": "In Lev 13,12 plene geschrieben (פרוח)."
+  },
+  {
+   "stelle": "35:2",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:2",
+   "woerter": [
+    18,
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: הדר אלהינו steht nur hier. Vermutlich ist הדר gezählt, das in diesem Vers zweimal steht."
+  },
+  {
+   "stelle": "35:3",
+   "woerter": [
+    3
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 35:3",
+    "Job 4:3"
+   ]
+  },
+  {
+   "stelle": "35:4",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 35:4",
+    "Isa 40:9"
+   ]
+  },
+  {
+   "stelle": "35:4",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:5",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:5",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:6",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:6",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 35:7",
+    "Isa 41:18",
+    "Ps 107:35"
+   ]
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 8:15",
+    "Isa 35:7"
+   ]
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:7",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:9",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": [],
+   "bemerkung": "Unter dem Zeichen stehen zwei blasse, fast erloschene Zahlen, die untere vielleicht יג (13)."
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    3
+   ],
+   "note": "ג חס",
+   "de": "Dreimal defektiv.",
+   "belege": [
+    "Isa 35:10",
+    "Jer 44:28",
+    "Job 36:10"
+   ]
+  },
+  {
+   "stelle": "35:10",
+   "woerter": [
+    14
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Lev 26:36",
+    "Isa 35:10",
+    "Song 2:17",
+    "Song 4:6"
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    3
+   ],
+   "note": "לגר",
+   "de": "Mit dem Akzent Legarmeh.",
+   "belege": []
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    8
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Kgs 10:2",
+    "2Kgs 9:28",
+    "Isa 36:2",
+    "Ezek 8:3",
+    "2Chr 32:9"
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:17",
+    "Isa 36:2"
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    20
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 18:17",
+    "Isa 7:3",
+    "Isa 36:2"
+   ]
+  },
+  {
+   "stelle": "36:4",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Kgs 18:19",
+    "2Kgs 18:28",
+    "Isa 36:4",
+    "Isa 36:13"
+   ]
+  },
+  {
+   "stelle": "36:4",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:19",
+    "Isa 36:4"
+   ]
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:21",
+    "Isa 36:6"
+   ]
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:21",
+    "Isa 36:6"
+   ]
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:21",
+    "Isa 36:6"
+   ]
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    1,
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 18:21",
+    "Isa 36:7"
+   ]
+  },
+  {
+   "stelle": "36:7",
+   "woerter": [
+    19
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich acht hebräische Stellen."
+  },
+  {
+   "stelle": "36:8",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 18:23",
+    "Isa 36:8"
+   ]
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    1
+   ],
+   "note": "ג ראש פסוק",
+   "de": "Dreimal am Versanfang.",
+   "belege": [
+    "2Kgs 18:24",
+    "Isa 36:9",
+    "Job 21:34"
+   ]
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 18:25",
+    "Isa 36:10",
+    "Jer 44:19"
+   ]
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב בסיפ",
+   "de": "Zweimal in diesem Buch.",
+   "belege": [
+    "Isa 36:10",
+    "Isa 54:9"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "34:17",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Das Merkwort zu Hi 30,24 ist undeutlich geschrieben; gemeint ist wohl בעי.",
+   "teile": [
+    [
+     "להן יד וסימנ",
+     [],
+     "14-mal."
+    ],
+    [
+     "אוציאה",
+     [
+      "Gen 19:8"
+     ]
+    ],
+    [
+     "ויחפר ב בו",
+     [
+      "Gen 26:18"
+     ],
+     "zweimal in diesem Vers"
+    ],
+    [
+     "פני אביכן",
+     [
+      "Gen 31:5"
+     ]
+    ],
+    [
+     "למילדת",
+     [
+      "Exod 1:18"
+     ]
+    ],
+    [
+     "בנות צלפחד תינינ דפסוק",
+     [
+      "Num 27:7"
+     ],
+     "das zweite im Vers"
+    ],
+    [
+     "והמה",
+     [
+      "1Sam 9:11"
+     ]
+    ],
+    [
+     "הפיל",
+     [
+      "Isa 34:17"
+     ]
+    ],
+    [
+     "התשפט",
+     [
+      "Ezek 23:36"
+     ]
+    ],
+    [
+     "והקמתי",
+     [
+      "Ezek 34:23"
+     ]
+    ],
+    [
+     "משלשות",
+     [
+      "Ezek 42:6"
+     ]
+    ],
+    [
+     "כצאן דדברי ימים",
+     [
+      "2Chr 18:16"
+     ]
+    ],
+    [
+     "בעינ",
+     [
+      "Job 30:24"
+     ]
+    ],
+    [
+     "יתן",
+     [
+      "Ruth 1:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "ירושלמה ה ד חסירין וחד מל",
+     [],
+     "Fünfmal, viermal defektiv und einmal plene."
+    ],
+    [
+     "ותבא ירושלמה",
+     [
+      "1Kgs 10:2"
+     ]
+    ],
+    [
+     "וירכבו אתו",
+     [
+      "2Kgs 9:28"
+     ]
+    ],
+    [
+     "רבשקה דישעיה",
+     [
+      "Isa 36:2"
+     ]
+    ],
+    [
+     "וישלח תבנית יד ויקחני",
+     [
+      "Ezek 8:3"
+     ]
+    ],
+    [
+     "אחר זה שלח",
+     [
+      "2Chr 32:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:2",
+   "woerter": [
+    20
+   ],
+   "bemerkung": "Die Merkworte kommen an allen drei Stellen vor und lassen sich nicht einzeln verteilen.",
+   "teile": [
+    [
+     "כובס ג וסימנהון",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מסלת מסלת תעלת",
+     [
+      "2Kgs 18:17",
+      "Isa 7:3",
+      "Isa 36:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:4",
+   "woerter": [
+    16
+   ],
+   "bemerkung": "Das Merkwort steht jeweils im folgenden Vers (2 Kön 18,20; Jes 36,5). Die letzten beiden Wörter verweisen wohl auf eine Musterhandschrift.",
+   "teile": [
+    [
+     "הבטחון ב ומל",
+     [],
+     "Zweimal, und plene."
+    ],
+    [
+     "אך דבר שפתים",
+     [
+      "2Kgs 18:19",
+      "Isa 36:4"
+     ]
+    ],
+    [
+     "במחזור רובא",
+     [],
+     "[ … ] im „großen Machsor“",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "36:6",
+   "woerter": [
+    11
+   ],
+   "teile": [
+    [
+     "יסמך ב וסימנהון",
+     [],
+     "Zweimal."
+    ],
+    [
+     "אשר יסמך איש וחבירו",
+     [
+      "2Kgs 18:21",
+      "Isa 36:6"
+     ]
+    ],
+    [
+     "וחד",
+     [],
+     "und einmal:"
+    ],
+    [
+     "ויסמך עליהם אחד בימינו",
+     [
+      "Judg 16:29"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:9",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ואיך ג ראש פסוק",
+     [],
+     "Dreimal am Versanfang."
+    ],
+    [
+     "ואיך תשיב את ואיך תשיב את",
+     [
+      "2Kgs 18:24",
+      "Isa 36:9"
+     ]
+    ],
+    [
+     "ואיך תנחמוני הבל",
+     [
+      "Job 21:34"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:10",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "להשחיתה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "עליתי על הארץ",
+     [
+      "Isa 36:10"
+     ]
+    ],
+    [
+     "כי על בבל מזמתו",
+     [
+      "Jer 51:11"
+     ]
+    ],
+    [
+     "וישלח האלהים מלאך",
+     [
+      "1Chr 21:15"
+     ]
+    ],
+    [
+     "ובת הנשים יתן",
+     [
+      "Dan 11:17"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "36:12",
+   "woerter": [
+    14,
+    15
+   ],
+   "bemerkung": "Die Wörter stehen auf der nächsten Seite. Das Merkwort zu Zef 1,12 sieht wie אחבשן aus; gemeint ist wohl אחפש.",
+   "teile": [
+    [
+     "על האנשים ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ותכבד העבדה על האנשים",
+     [
+      "Exod 5:9"
+     ]
+    ],
+    [
+     "העל אדניך",
+     [
+      "2Kgs 18:27"
+     ]
+    ],
+    [
+     "האל אדניך",
+     [
+      "Isa 36:12"
+     ]
+    ],
+    [
+     "אחבשן",
+     [
+      "Zeph 1:12"
+     ]
+    ],
+    [
+     "וילכו ויגידו",
+     [
+      "1Chr 19:5"
+     ]
+    ]
+   ]
+  }
+ ]
+}

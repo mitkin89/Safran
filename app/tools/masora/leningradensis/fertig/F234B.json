@@ -1,0 +1,645 @@
+{
+ "mp": [
+  {
+   "stelle": "37:33",
+   "woerter": [
+    1
+   ],
+   "note": "יא בטע בסיפ",
+   "de": "Elfmal mit diesem Akzent in diesem Buch.",
+   "belege": []
+  },
+  {
+   "stelle": "37:33",
+   "woerter": [
+    8
+   ],
+   "note": "ט פסוק לא ולא ולא ולא",
+   "de": "Neun Verse mit לא … ולא … ולא … ולא.",
+   "belege": [
+    "Deut 4:28",
+    "Deut 5:17",
+    "Josh 23:7",
+    "2Kgs 17:35",
+    "2Kgs 19:32",
+    "Isa 5:27",
+    "Isa 37:33",
+    "Jer 16:6",
+    "Ezek 7:11"
+   ]
+  },
+  {
+   "stelle": "37:36",
+   "woerter": [
+    4
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Josh 10:40",
+    "1Kgs 22:24",
+    "1Kgs 22:34",
+    "2Kgs 2:8",
+    "2Kgs 2:14",
+    "2Kgs 8:21",
+    "Isa 37:36",
+    "Jer 20:2",
+    "Jer 52:27"
+   ],
+   "bemerkung": "In 2 Kön 2,14 steht das Wort zweimal."
+  },
+  {
+   "stelle": "37:36",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "37:38",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:37",
+    "Isa 37:38"
+   ]
+  },
+  {
+   "stelle": "37:38",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 19:37",
+    "Isa 37:38"
+   ]
+  },
+  {
+   "stelle": "37:38",
+   "woerter": [
+    10
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [
+    "2Kgs 9:27",
+    "2Kgs 12:22",
+    "2Kgs 19:37",
+    "Isa 37:38",
+    "2Chr 22:6"
+   ],
+   "bemerkung": "Vermutlich ist die Befehlsform in 2 Kön 9,27 mitgezählt; ohne sie sind es vier Stellen."
+  },
+  {
+   "stelle": "37:38",
+   "woerter": [
+    15
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 8:4",
+    "2Kgs 19:37",
+    "Isa 37:38",
+    "Jer 51:27"
+   ]
+  },
+  {
+   "stelle": "38:1",
+   "woerter": [
+    6
+   ],
+   "note": "חי מל וכל מגלה דכות ב מ ב",
+   "de": "18-mal plene, und in der ganzen Megilla ebenso, außer zwei.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht das Wort 20-mal plene, davon viermal in Ester. Mit „Megilla“ ist das Buch Ester gemeint."
+  },
+  {
+   "stelle": "38:3",
+   "woerter": [
+    2
+   ],
+   "note": "ו כת ה",
+   "de": "Sechsmal mit ה geschrieben.",
+   "belege": [
+    "2Kgs 20:3",
+    "Isa 38:3",
+    "Jonah 1:14",
+    "Jonah 4:2",
+    "Ps 116:4",
+    "Ps 116:16"
+   ]
+  },
+  {
+   "stelle": "38:3",
+   "woerter": [
+    11,
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 38:3",
+    "1Chr 28:9",
+    "1Chr 29:9"
+   ],
+   "bemerkung": "In 1 Chr 28,9 und 29,9 steht בלב שלם ohne ו."
+  },
+  {
+   "stelle": "38:3",
+   "woerter": [
+    13
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Deut 6:18",
+    "2Kgs 20:3",
+    "Isa 38:3",
+    "Lam 3:38"
+   ]
+  },
+  {
+   "stelle": "38:5",
+   "woerter": [
+    18
+   ],
+   "note": "ה חס",
+   "de": "Fünfmal defektiv.",
+   "belege": [
+    "1Sam 14:44",
+    "2Kgs 6:31",
+    "Isa 29:14",
+    "Isa 38:5",
+    "Prov 10:22"
+   ]
+  },
+  {
+   "stelle": "38:6",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Judg 1:8",
+    "Judg 18:27",
+    "2Kgs 20:6",
+    "Isa 38:6",
+    "Jer 19:11",
+    "Jer 23:39",
+    "Jer 26:6",
+    "Jer 38:23"
+   ]
+  },
+  {
+   "stelle": "38:7",
+   "woerter": [
+    1
+   ],
+   "note": "כג ראש פסוק",
+   "de": "23-mal am Versanfang.",
+   "belege": []
+  },
+  {
+   "stelle": "38:8",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "38:8",
+   "woerter": [
+    11
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Gen 9:23",
+    "1Sam 4:18",
+    "1Kgs 18:37",
+    "2Kgs 20:10",
+    "2Kgs 20:11",
+    "Isa 38:8"
+   ],
+   "bemerkung": "In Gen 9,23 steht das Wort zweimal."
+  },
+  {
+   "stelle": "38:8",
+   "woerter": [
+    18
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Kgs 20:11",
+    "Isa 38:8"
+   ]
+  },
+  {
+   "stelle": "38:8",
+   "woerter": [
+    20
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem Zahlzeichen steht ein Qamets."
+  },
+  {
+   "stelle": "38:10",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 38:10",
+    "Isa 38:15"
+   ]
+  },
+  {
+   "stelle": "38:11",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 38:11",
+    "Ps 142:6",
+    "Job 28:13"
+   ]
+  },
+  {
+   "stelle": "38:11",
+   "woerter": [
+    13
+   ],
+   "note": "לד מל",
+   "de": "34-mal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl lässt sich nicht bestätigen: Im Bibeltext finden sich ohne Vorsilben 26, mit Vorsilben 37 Stellen."
+  },
+  {
+   "stelle": "38:12",
+   "woerter": [
+    12,
+    13,
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 38:12",
+    "Isa 38:13"
+   ]
+  },
+  {
+   "stelle": "38:13",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 38:13",
+    "Ps 22:17"
+   ],
+   "bemerkung": "Unter dem Zahlzeichen steht ein Qamets."
+  },
+  {
+   "stelle": "38:13",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 38:12",
+    "Isa 38:13"
+   ]
+  },
+  {
+   "stelle": "38:14",
+   "woerter": [
+    13
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 38:14",
+    "Job 17:3"
+   ]
+  },
+  {
+   "stelle": "38:15",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "38:16",
+   "woerter": [
+    3
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Josh 9:21",
+    "Isa 26:14",
+    "Isa 26:19",
+    "Isa 38:16",
+    "Ezek 20:25",
+    "Zech 1:5",
+    "Job 21:7"
+   ]
+  },
+  {
+   "stelle": "38:17",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "37:34",
+   "woerter": [
+    1,
+    2,
+    3
+   ],
+   "bemerkung": "Die Note stellt den abweichenden Wortlaut der beiden Parallelstellen gegenüber.",
+   "teile": [
+    [
+     "מלכים",
+     [],
+     "In Könige:"
+    ],
+    [
+     "בדרך אשר יבוא",
+     [
+      "2Kgs 19:33"
+     ]
+    ],
+    [
+     "ישעיה",
+     [],
+     "In Jesaja:"
+    ],
+    [
+     "בדרך אשר בא בה ישוב",
+     [
+      "Isa 37:34"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "38:3",
+   "woerter": [
+    11,
+    12
+   ],
+   "bemerkung": "Vor את ist wohl דע ausgefallen (דע את אלהי אביך, 1 Chr 28,9).",
+   "teile": [
+    [
+     "ובלב שלם ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אנה יהוה זכר נא דישעיה",
+     [
+      "Isa 38:3"
+     ]
+    ],
+    [
+     "את",
+     [
+      "1Chr 28:9"
+     ]
+    ],
+    [
+     "על התנדבם כי בלב שלם",
+     [
+      "1Chr 29:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "38:3",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "והטוב ד ומל",
+     [],
+     "Viermal, und plene."
+    ],
+    [
+     "ועשית",
+     [
+      "Deut 6:18"
+     ]
+    ],
+    [
+     "בעיניך וחבירו",
+     [
+      "2Kgs 20:3",
+      "Isa 38:3"
+     ]
+    ],
+    [
+     "מפי עליון",
+     [
+      "Lam 3:38"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "38:6",
+   "woerter": [
+    5,
+    6
+   ],
+   "bemerkung": "Das Merkwort ונתתי (Jer 26,6) ist undeutlich geschrieben; das zweite דישעיה ist wohl versehentlich wiederholt.",
+   "teile": [
+    [
+     "ואת העיר ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "וילחמו בני יהודה",
+     [
+      "Judg 1:8"
+     ]
+    ],
+    [
+     "ואת כל נשיך",
+     [
+      "Jer 38:23"
+     ]
+    ],
+    [
+     "ונתתי את הבית",
+     [
+      "Jer 26:6"
+     ]
+    ],
+    [
+     "ואמרת אליהם ככה",
+     [
+      "Jer 19:11"
+     ]
+    ],
+    [
+     "לכן הנני ונשיתי",
+     [
+      "Jer 23:39"
+     ]
+    ],
+    [
+     "והמה לקחו את אשר",
+     [
+      "Judg 18:27"
+     ]
+    ],
+    [
+     "והוספתי על ימיך דמלכים",
+     [
+      "2Kgs 20:6"
+     ]
+    ],
+    [
+     "ומכף מלך אשור דישעיה וגנותי על העיר הזאת דישעיה",
+     [
+      "Isa 38:6"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "38:6",
+   "woerter": [
+    5,
+    6
+   ],
+   "bemerkung": "Dieselbe Note steht auf dieser Seite auch oben, dort mit ausführlicheren Merkworten.",
+   "teile": [
+    [
+     "ואת העיר ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "וילחמו",
+     [
+      "Judg 1:8"
+     ]
+    ],
+    [
+     "כל נשיך",
+     [
+      "Jer 38:23"
+     ]
+    ],
+    [
+     "על ליש",
+     [
+      "Judg 18:27"
+     ]
+    ],
+    [
+     "והוספתי דמלכים",
+     [
+      "2Kgs 20:6"
+     ]
+    ],
+    [
+     "ומכף דישעיה",
+     [
+      "Isa 38:6"
+     ]
+    ],
+    [
+     "כשולה",
+     [
+      "Jer 26:6"
+     ]
+    ],
+    [
+     "ככה אשבר",
+     [
+      "Jer 19:11"
+     ]
+    ],
+    [
+     "ונטשתי",
+     [
+      "Jer 23:39"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "38:11",
+   "woerter": [
+    6,
+    7
+   ],
+   "bemerkung": "Der Anfang des letzten Merkworts ist undeutlich; ein Leser las ומצא.",
+   "teile": [
+    [
+     "בארץ החיים ג וסימנהון",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אמרתי",
+     [
+      "Isa 38:11"
+     ]
+    ],
+    [
+     "חלקי",
+     [
+      "Ps 142:6"
+     ]
+    ],
+    [
+     "תמצא",
+     [
+      "Job 28:13"
+     ]
+    ]
+   ]
+  }
+ ]
+}

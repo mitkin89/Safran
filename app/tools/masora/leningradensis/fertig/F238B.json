@@ -1,0 +1,659 @@
+{
+ "mp": [
+  {
+   "stelle": "46:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "46:7",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 46:7",
+    "Dan 11:16"
+   ]
+  },
+  {
+   "stelle": "46:7",
+   "woerter": [
+    14,
+    15
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sechs Stellen (1 Sam 8,18; Jes 46,7; Mi 3,4; Spr 21,13; Hi 19,16; Hi 35,12)."
+  },
+  {
+   "stelle": "46:8",
+   "woerter": [
+    5
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "Isa 46:8",
+    "Ezek 20:38"
+   ]
+  },
+  {
+   "stelle": "46:10",
+   "woerter": [
+    2
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Num 15:21",
+    "Deut 26:2",
+    "1Sam 2:29",
+    "Isa 46:10"
+   ],
+   "bemerkung": "Ein Kringel ist nicht zu sehen. Der Höhe nach könnte die Note auch zu ואפס in Jes 46,9 gehören, das ebenfalls fünfmal vorkommt; für מראשית spricht die Masora magna derselben Seite. Die fünfte Stelle, Dtn 11,12, ist ohne Alef geschrieben (מרשית)."
+  },
+  {
+   "stelle": "46:11",
+   "woerter": [
+    7
+   ],
+   "note": "עצתי ק",
+   "de": "Zu lesen (Qere): „עצתי“.",
+   "belege": []
+  },
+  {
+   "stelle": "46:12",
+   "woerter": [
+    5
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich, mit und ohne Vorsilben, sechs Stellen mit dieser Schreibung."
+  },
+  {
+   "stelle": "46:13",
+   "woerter": [
+    4
+   ],
+   "note": "ל זקף קמצ",
+   "de": "Einmalig mit Zaqef und Qamets.",
+   "belege": []
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    19
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 47:1",
+    "Prov 25:15"
+   ]
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:2",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 47:2"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "47:3",
+   "woerter": [
+    7
+   ],
+   "note": "ל זק קמ",
+   "de": "Einmalig mit Zaqef und Qamets.",
+   "belege": []
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    3
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 19:34",
+    "1Kgs 1:13",
+    "Isa 47:5",
+    "Song 4:16"
+   ]
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Segol.",
+   "belege": [],
+   "bemerkung": "Unter dem ל stehen drei Punkte (Segol)."
+  },
+  {
+   "stelle": "47:7",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig, mit Qamets.",
+   "belege": [],
+   "bemerkung": "Unter dem ל steht ein Qamets."
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 47:8"
+   ],
+   "bemerkung": "Die zweite Stelle, 1 Chr 11,42, ist mit Alef geschrieben (עדינא)."
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 47:8",
+    "Ps 73:22",
+    "Job 42:3"
+   ]
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 47:9",
+    "Jer 9:16"
+   ],
+   "bemerkung": "Über der Zeile stehen zwei Kringel (über ותבאנה und vor לך), aber nur eine Note."
+  },
+  {
+   "stelle": "47:9",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:10",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:11",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:11",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:12",
+   "woerter": [
+    6
+   ],
+   "note": "הי",
+   "de": "15-mal.",
+   "belege": [
+    "Gen 21:17",
+    "Gen 39:9",
+    "Gen 39:23",
+    "Judg 5:27",
+    "Judg 17:8",
+    "Judg 17:9",
+    "1Sam 23:13",
+    "2Kgs 8:1",
+    "Isa 47:12",
+    "Isa 56:4",
+    "Jonah 1:8",
+    "Ruth 1:17",
+    "Eccl 3:9",
+    "Eccl 7:2",
+    "Eccl 8:4"
+   ],
+   "bemerkung": "Ein Leser las חי (18). Die Masora magna auf der nächsten Seite nennt 15 Stellen."
+  },
+  {
+   "stelle": "47:12",
+   "woerter": [
+    13
+   ],
+   "note": "ד מל בליש",
+   "de": "Viermal plene in dieser Wortfamilie.",
+   "belege": [
+    "Isa 47:12"
+   ],
+   "bemerkung": "Die anderen Stellen haben verwandte Formen: Hi 13,25; Hi 30,6; Hi 31,34."
+  },
+  {
+   "stelle": "47:13",
+   "woerter": [
+    7
+   ],
+   "note": "הברי ק",
+   "de": "Zu lesen (Qere): „הברי“.",
+   "belege": []
+  },
+  {
+   "stelle": "47:14",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "47:15",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:1",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "48:1",
+   "woerter": [
+    10
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Josh 2:5",
+    "1Sam 14:41",
+    "1Kgs 20:18",
+    "Isa 48:1",
+    "Jer 9:2",
+    "Ezek 15:7",
+    "Ezek 36:20"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets; in 1 Kön 20,18 steht sie zweimal."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "46:10",
+   "woerter": [
+    2
+   ],
+   "teile": [
+    [
+     "מראשית ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "השנה ועד",
+     [
+      "Deut 11:12"
+     ]
+    ],
+    [
+     "עריסתיכם",
+     [
+      "Num 15:21"
+     ]
+    ],
+    [
+     "ולקחת",
+     [
+      "Deut 26:2"
+     ]
+    ],
+    [
+     "להבריאכם",
+     [
+      "1Sam 2:29"
+     ]
+    ],
+    [
+     "מגיד מראשית",
+     [
+      "Isa 46:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "46:13",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "Das erste תדר ist eng geschrieben; ein Leser las ונדר.",
+   "teile": [
+    [
+     "תאחר ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "מלאתך ודמעך",
+     [
+      "Exod 22:28"
+     ]
+    ],
+    [
+     "תדר",
+     [
+      "Deut 23:22"
+     ]
+    ],
+    [
+     "תדר",
+     [
+      "Eccl 5:3"
+     ]
+    ],
+    [
+     "קרבתי",
+     [
+      "Isa 46:13"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:1",
+   "woerter": [
+    8,
+    9
+   ],
+   "bemerkung": "Gezählt wird nach dem Sinn, nicht nach der Form.",
+   "teile": [
+    [
+     "ישיבה לארץ ג",
+     [],
+     "„Auf der Erde sitzen“ dreimal."
+    ],
+    [
+     "שבי לארץ אין כסא",
+     [
+      "Isa 47:1"
+     ]
+    ],
+    [
+     "וישבו אתו לארץ שבעת ימים",
+     [
+      "Job 2:13"
+     ]
+    ],
+    [
+     "ישבו לארץ ידמו זקני",
+     [
+      "Lam 2:10"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Diese Note steht am oberen Rand; am unteren Rand steht sie noch einmal ausführlicher.",
+   "teile": [
+    [
+     "ובאי ד ג חסירין וחד מל",
+     [],
+     "Viermal: dreimal defektiv und einmal plene."
+    ],
+    [
+     "שכבי",
+     [
+      "Gen 19:34"
+     ]
+    ],
+    [
+     "בחשך",
+     [
+      "Isa 47:5"
+     ]
+    ],
+    [
+     "לכי",
+     [
+      "1Kgs 1:13"
+     ]
+    ],
+    [
+     "תימן",
+     [
+      "Song 4:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:5",
+   "woerter": [
+    3
+   ],
+   "bemerkung": "Plene steht im Bibeltext Hld 4,16; in der Note ist dagegen das Stichwort zu 1 Kön 1,13 so geschrieben.",
+   "teile": [
+    [
+     "ובאי ד ג חס וחד מל",
+     [],
+     "Viermal: dreimal defektiv und einmal plene."
+    ],
+    [
+     "ובאי שכבי עמו",
+     [
+      "Gen 19:34"
+     ]
+    ],
+    [
+     "לכי ובואי אל המלך דוד",
+     [
+      "1Kgs 1:13"
+     ]
+    ],
+    [
+     "ובאי תימן",
+     [
+      "Song 4:16"
+     ]
+    ],
+    [
+     "ובאי בחשך בת",
+     [
+      "Isa 47:5"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "עדינה ב חד כת נא וחד כת נה וסימנהון",
+     [],
+     "Zweimal: einmal mit נא und einmal mit נה am Ende geschrieben, und dies sind die Stellen:"
+    ],
+    [
+     "ועתה שמעי זאת עדינה",
+     [
+      "Isa 47:8"
+     ]
+    ],
+    [
+     "בן שיזא",
+     [
+      "1Chr 11:42"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:8",
+   "woerter": [
+    15,
+    16
+   ],
+   "teile": [
+    [
+     "ולא אדע ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "ועתה שמעי זאת עדינה",
+     [
+      "Isa 47:8"
+     ]
+    ],
+    [
+     "מי זה מעלים",
+     [
+      "Job 42:3"
+     ]
+    ],
+    [
+     "ואני בער",
+     [
+      "Ps 73:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "47:12",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "תערוצי ד מל בלישנ",
+     [],
+     "Viermal plene in dieser Wortfamilie."
+    ],
+    [
+     "עמדי נא בחבריך",
+     [
+      "Isa 47:12"
+     ]
+    ],
+    [
+     "העלה נדף תערוץ",
+     [
+      "Job 13:25"
+     ]
+    ],
+    [
+     "כי אערוץ",
+     [
+      "Job 31:34"
+     ]
+    ],
+    [
+     "בערוץ נחלים",
+     [
+      "Job 30:6"
+     ]
+    ]
+   ]
+  }
+ ]
+}

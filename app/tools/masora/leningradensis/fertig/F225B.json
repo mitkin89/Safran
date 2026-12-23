@@ -1,0 +1,888 @@
+{
+ "mp": [
+  {
+   "stelle": "13:19",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 13:19",
+    "Jer 50:40",
+    "Amos 4:11"
+   ]
+  },
+  {
+   "stelle": "13:20",
+   "woerter": [
+    1
+   ],
+   "note": "ב פסוק מיחד לא ולא ולא ולא",
+   "de": "Zwei Verse mit der besonderen Folge לא, ולא, ולא, ולא.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort מיחד ist verkleckst. Der Vers selbst hat die Folge לא, ולא, ולא, לא, die auch in Sach 14,18 und Dan 5,23 steht; die in der Note genannte Folge kommt öfter als zweimal vor."
+  },
+  {
+   "stelle": "13:21",
+   "woerter": [
+    11
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [
+    "2Chr 11:15",
+    "Isa 13:21"
+   ],
+   "bemerkung": "Gezählt ist auch die Form mit Vorsilbe in 2 Chr 11,15."
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 13:22",
+    "Prov 30:28"
+   ]
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    7
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 13:22",
+    "Ezek 30:3",
+    "Ps 75:2",
+    "Eccl 4:17"
+   ]
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 13:22",
+    "Ezek 22:3"
+   ]
+  },
+  {
+   "stelle": "14:1",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 16:23",
+    "Isa 14:1"
+   ]
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: So steht das Wort nur zweimal (Jes 14,2; Jer 20,5), mit הביאום viermal. Daneben steht ein ב, das zu נבליך (Jes 14,11) in der Nachbarspalte gehört; die beiden Zeichen könnten auch umgekehrt zuzuordnen sein."
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 32:17",
+    "Isa 14:2"
+   ]
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:2",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 26:17",
+    "Isa 14:2"
+   ]
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Das Qamets ist als Vokalzeichen unter das Zahlzeichen gesetzt."
+  },
+  {
+   "stelle": "14:3",
+   "woerter": [
+    12
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Deut 21:3",
+    "Isa 14:3"
+   ]
+  },
+  {
+   "stelle": "14:4",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "2Kgs 23:29",
+    "2Kgs 24:12",
+    "2Kgs 25:20",
+    "2Chr 16:7",
+    "Isa 14:4",
+    "Jer 25:12",
+    "Ezek 28:12",
+    "Dan 11:14",
+    "Dan 11:25"
+   ]
+  },
+  {
+   "stelle": "14:4",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "bemerkung": "Das Qamets ist als Vokalzeichen unter das Zahlzeichen gesetzt."
+  },
+  {
+   "stelle": "14:4",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Lev 26:35",
+    "Isa 14:4"
+   ]
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Exod 2:11",
+    "Exod 7:17",
+    "2Kgs 6:22",
+    "Isa 14:6",
+    "Ezek 7:9"
+   ]
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 5:4",
+    "Isa 14:6"
+   ]
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 14:6",
+    "Lam 3:43"
+   ],
+   "bemerkung": "Das Qamets ist als Vokalzeichen unter das Zahlzeichen gesetzt."
+  },
+  {
+   "stelle": "14:6",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Qamets ist als Vokalzeichen unter das Zahlzeichen gesetzt. Nach der Reihenfolge am Rand könnte die Note auch zu נחה (Jes 14,7) gehören; dem Sinn nach passt sie nur hier."
+  },
+  {
+   "stelle": "14:7",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "2Kgs 2:15",
+    "Isa 7:2",
+    "Isa 14:7"
+   ],
+   "unsicher": true,
+   "bemerkung": "Nach der Reihenfolge am Rand könnte die Note auch zu חשך (Jes 14,6) gehören; die Zahl passt aber nur zu diesem Wort."
+  },
+  {
+   "stelle": "14:9",
+   "woerter": [
+    6
+   ],
+   "note": "ו מל",
+   "de": "Sechsmal plene.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich acht plene geschriebene Stellen."
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    3
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Deut 32:7",
+    "1Chr 16:31",
+    "Isa 14:10",
+    "Isa 43:9",
+    "Jer 16:19",
+    "Joel 2:17",
+    "Ps 35:27",
+    "Ps 70:5",
+    "Job 38:35"
+   ]
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    8
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 34:15",
+    "Deut 5:23",
+    "2Sam 18:3",
+    "Isa 14:10"
+   ]
+  },
+  {
+   "stelle": "14:11",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 39:1",
+    "Isa 14:11"
+   ]
+  },
+  {
+   "stelle": "14:11",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:11",
+    "Amos 5:23"
+   ]
+  },
+  {
+   "stelle": "14:11",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:11",
+    "Esth 4:3"
+   ]
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:12",
+    "Zech 11:2"
+   ]
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    9
+   ],
+   "note": "ל ומל",
+   "de": "Einmalig, und plene geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    10,
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:12",
+    "Ps 47:9"
+   ]
+  },
+  {
+   "stelle": "14:13",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:13",
+    "Job 29:25"
+   ]
+  },
+  {
+   "stelle": "14:14",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:15",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:16",
+   "woerter": [
+    6
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 43:29",
+    "1Sam 21:16",
+    "Isa 14:16",
+    "Eccl 11:6"
+   ]
+  },
+  {
+   "stelle": "14:17",
+   "woerter": [
+    3
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Isa 14:17",
+    "Isa 27:10",
+    "Jer 9:11",
+    "Hos 2:5",
+    "Ps 106:9",
+    "Zeph 2:13"
+   ]
+  },
+  {
+   "stelle": "14:19",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:19",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Chr 21:6",
+    "Isa 14:19",
+    "Job 15:16"
+   ]
+  },
+  {
+   "stelle": "14:20",
+   "woerter": [
+    2
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Gen 49:6",
+    "Isa 14:20"
+   ]
+  },
+  {
+   "stelle": "14:20",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:20",
+    "Ezek 28:17"
+   ]
+  },
+  {
+   "stelle": "14:20",
+   "woerter": [
+    11
+   ],
+   "note": "כא",
+   "de": "21-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht ganz: Im Bibeltext finden sich 20 Stellen mit dieser Aussprache."
+  },
+  {
+   "stelle": "14:21",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal mit Qamets.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen unter dem ב ist undeutlich, wohl ein Qamets. Die Zahl passt nicht: So punktiert steht das Wort viermal (Jos 1,11; 1 Sam 23,22; Jes 14,21; Jer 51,12)."
+  },
+  {
+   "stelle": "14:21",
+   "woerter": [
+    7
+   ],
+   "note": "ז חס",
+   "de": "Siebenmal defektiv.",
+   "belege": [
+    "Num 30:8",
+    "2Sam 2:14",
+    "Isa 14:21",
+    "Isa 26:14",
+    "Isa 27:9",
+    "Ps 1:5",
+    "Ps 78:6"
+   ]
+  },
+  {
+   "stelle": "14:21",
+   "woerter": [
+    13
+   ],
+   "note": "ה בליש שנאה",
+   "de": "Fünfmal in der Bedeutung „Hass, Feind“.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ein Leser las ח (achtmal). In Frage kommen sechs Stellen: 1 Sam 28,16; Jes 14,21; Mi 5,13; Ps 9,7; Ps 139,20; Dan 4,16."
+  },
+  {
+   "stelle": "14:22",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:23",
+   "woerter": [
+    3
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 14:23",
+    "Isa 34:11",
+    "Zeph 2:14"
+   ]
+  },
+  {
+   "stelle": "14:23",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:23",
+   "woerter": [
+    7
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:24",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Num 33:56",
+    "Isa 14:24"
+   ]
+  },
+  {
+   "stelle": "14:24",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "2Chr 15:19",
+    "Isa 14:24",
+    "Isa 64:9",
+    "Lam 1:8"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "13:18",
+   "woerter": [
+    12
+   ],
+   "teile": [
+    [
+     "עינם ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "לא תחוס עינם",
+     [
+      "Isa 13:18"
+     ]
+    ],
+    [
+     "זאת עינם בכל הארץ",
+     [
+      "Zech 5:6"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Das letzte Wort ist am Zeilenende gekürzt."
+  },
+  {
+   "stelle": "13:19",
+   "woerter": [
+    8,
+    9
+   ],
+   "teile": [
+    [
+     "כמהפכת אלהים ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "והיתה בבל צבי",
+     [
+      "Isa 13:19"
+     ]
+    ],
+    [
+     "ושכניה אמר",
+     [
+      "Jer 50:40"
+     ]
+    ],
+    [
+     "הפכתי בכם כמהפכת",
+     [
+      "Amos 4:11"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "וקרוב ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "וקרוב לבוא עתה",
+     [
+      "Isa 13:22"
+     ]
+    ],
+    [
+     "וקרוב לשמוע",
+     [
+      "Eccl 4:17"
+     ]
+    ],
+    [
+     "כי קרוב יום וקרוב",
+     [
+      "Ezek 30:3"
+     ]
+    ],
+    [
+     "הודינו לך",
+     [
+      "Ps 75:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "13:22",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "עתה ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "וקרוב לבוא עתה",
+     [
+      "Isa 13:22"
+     ]
+    ],
+    [
+     "עיר שפכת דם",
+     [
+      "Ezek 22:3"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "14:8",
+   "woerter": [
+    5,
+    6
+   ],
+   "teile": [
+    [
+     "ארזי לבנון ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "גם ברושים",
+     [
+      "Isa 14:8"
+     ]
+    ],
+    [
+     "ישבעו עצי יהוה",
+     [
+      "Ps 104:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "14:10",
+   "woerter": [
+    8
+   ],
+   "teile": [
+    [
+     "כמונו ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "אך בזאת נאותה להם",
+     [
+      "Gen 34:15"
+     ]
+    ],
+    [
+     "כי מי כל בשר אשר",
+     [
+      "Deut 5:23"
+     ]
+    ],
+    [
+     "כי עתה כמנו",
+     [
+      "2Sam 18:3"
+     ]
+    ],
+    [
+     "גם אתה חלית כמונו",
+     [
+      "Isa 14:10"
+     ]
+    ]
+   ],
+   "bemerkung": "Das erste Stichwort lautet im Bibeltext anders: אך בזאת נאות לכם."
+  },
+  {
+   "stelle": "14:12",
+   "woerter": [
+    10,
+    11
+   ],
+   "teile": [
+    [
+     "אל גוים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "חולש על גוים",
+     [
+      "Isa 14:12"
+     ]
+    ],
+    [
+     "מלך אלהים על גוים",
+     [
+      "Ps 47:9"
+     ]
+    ],
+    [
+     "ותריין אל גוים",
+     [],
+     "Und zweimal אל גוים."
+    ],
+    [
+     "הנה אשא",
+     [
+      "Isa 49:22"
+     ]
+    ],
+    [
+     "ויאמר אלי בן אדם שולח אני אותך",
+     [
+      "Ezek 2:3"
+     ]
+    ]
+   ],
+   "bemerkung": "Am Anfang steht אל גוים, gemeint ist על גוים."
+  },
+  {
+   "stelle": "14:16",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "הזה ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "הזה או זה ואם שניהם",
+     [
+      "Eccl 11:6"
+     ]
+    ],
+    [
+     "הזה האיש",
+     [
+      "Isa 14:16"
+     ]
+    ],
+    [
+     "הזה יבוא אל ביתי",
+     [
+      "1Sam 21:16"
+     ]
+    ],
+    [
+     "הזה אחיכם הקטן",
+     [
+      "Gen 43:29"
+     ]
+    ]
+   ]
+  }
+ ]
+}

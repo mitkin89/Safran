@@ -1,0 +1,55 @@
+art	spalte	stelle	wörter	stichwort	note	aufgelöst	belege	sicherheit	bemerkung
+mp	1	57:20	2	כַּיָּם	ד		Jes 57,20; Jer 6,23; Jer 50,42; Klgl 2,13	sicher	siehe mm oben
+mp	1	57:20	8	וַיִּגְרְשׁוּ	ל			sicher	so punktiert nur hier (Ri 11,2 anders)
+mp	1	57:20	10	רֶפֶשׁ	ל			sicher	
+mp	1	57:21	3,4	אָמַר אֱלֹהַי	ל			sicher	Kringel am Zeilenanfang vor אלהי; 2 Sam 23,3 אמר אלהי ישראל
+mp	1	58:1	5	כַּשּׁוֹפָר	ל			sicher	
+mp	1	58:1	11	וּלְבֵית	יג	שלשה עשר		unsicher	Lesung klar; suche.py zählt 17 (mit Lev 14,55), וּלְבֵית 10 – was gezählt wird, unklar
+mp	1	58:1	13	חַטֹּאתָם	ג			unsicher	Lesung ג klar; suche.py: חַטֹּאתָם 6mal, siehe mm oben (dort weitere Fälle ausgenommen)
+mp	1	58:2	7	יֶחְפָּצוּן	ב		Jes 58,2; Jes 58,2	sicher	
+mp	1	58:2	15	עָזָב	ל זק קמ	לית זקף קמץ		sicher	עָזָב mit Qamats beim Akzent Zaqef; steht links vom ב zu ישאלוני, also in umgekehrter Folge
+mp	1	58:2	16	יִשְׁאָלוּנִי	ב		Jes 58,2; Ps 35,11	sicher	
+mp	1	58:3	11	צֹמְכֶם	ל			sicher	
+mp	1	58:3	16	תִּנְגֹּשׂוּ	ל			sicher	
+mp	1	58:4	3	וּמַצָּה	ג		Jes 58,4; Spr 13,10; Spr 17,19	sicher	מצה im Sinne von Streit; ומצה nur hier
+mp	1	58:4	6	בְּאֶגְרֹף	ב		Ex 21,18; Jes 58,4	sicher	
+mp	1	58:5	4	אֶבְחָרֵהוּ	ב		Jes 58,5; Jes 58,6	sicher	
+mp	1	58:5	6	עַנּוֹת	ב		Ex 32,18; Jes 58,5	sicher	siehe mm oben
+mp	1	58:5	10	כְּאַגְמֹן	ג חס		Jes 58,5; Hi 41,12	unsicher	Lesung klar; defektives אגמן findet suche.py nur 2mal
+mp	2	58:6	6	חַרְצֻבּוֹת	ב		Jes 58,6; Ps 73,4	sicher	siehe mm oben
+mp	2	58:6	7	רֶשַׁע	יז	17		sicher	רֶשַׁע: suche.py zählt genau 17
+mp	2	58:6	10	מוֹטָה	ג		Jes 58,6; Jes 58,6; Jes 58,9	sicher	
+mp	2	58:7	11	עָרֹם	ד חס		1 Sam 19,24; Jes 58,7; Hi 1,21; Hi 1,21	sicher	
+mp	2	58:7	15	תִתְעַלָּם	ב		Jes 58,7; Ps 55,2	sicher	
+mp	2	58:8	13	יַאַסְפֶךָ	ל			sicher	
+mp	2	58:9	11	מוֹטָה	ג		Jes 58,6; Jes 58,6; Jes 58,9	sicher	
+mp	2	58:11	12	וּכְמוֹצָא	ל			sicher	
+mp	2	58:12	8	תְּקוֹמֵם	ל			sicher	
+mp	2	58:13	2	תָּשִׁיב	י		Gen 24,6; Dtn 24,13; Ri 5,29; 2 Kön 18,24; Jes 36,9; Jes 58,13; Ps 74,11; Ps 89,44; Hi 15,13; Klgl 3,64	sicher	Buchstabe sieht fast wie ר aus
+mp	2	58:13	4	רַגְלֶךָ	ח חס		Dtn 28,65; Dtn 29,4; Jos 5,15; Jes 58,13; Jer 38,22; Ps 91,12; Ps 121,3; Spr 4,26	sicher	רַגְלֶךָ
+mp	2	58:13	6	חֲפָצֶיךָ	ב		Jes 58,13; Spr 3,15	sicher	
+mp	3	58:13	14	מְכֻבָּד	ל			sicher	
+mp	3	58:13	18	מִמְּצוֹא	ב		Jes 58,13	unsicher	Lesung klar; suche.py findet ממצוא nur hier
+mp	3	58:14	1	אָז	ס	סדר		sicher	Großes ס mit Zierstrich zwischen Sp. 2 und 3, auf Höhe von אז תתענג
+mp	3	58:14	7	בָּמֳותֵי	ג מל		Dtn 32,13; Jes 58,14; Mi 1,3	unsicher	Lesung klar; Belege nach dem Ketiv במותי mit Sinn Höhen
+mp	3	58:14	13,14,15,16	כִּי פִּי יְהוָה דִּבֵּר	ג		Jes 1,20; Jes 40,5; Jes 58,14	sicher	
+mp	3	58:14	?		כ? ג			unlesbar	Unter dem ס: große Buchstaben, der erste Teil (etwa כ mit einem getilgten Zeichen, zwei Punkte darüber) ausgewischt, darunter großes ג ohne Punkt. Wohl zur Seder-Angabe (Zahl), Deutung unsicher; Kringel über נחלת (58,14 Wort 10) ohne sonstige Note
+mp	3	59:1	3	קָצְרָה	ב		Jes 50,2; Jes 59,1	sicher	Kringel zwischen לא und קצרה
+mp	3	59:2	6	בֵּינֵכֶם	ל חס			sicher	
+mp	3	59:2	9	וְחַטֹּאותֵיכֶם	ד מל		Jos 24,19; Jes 59,2; Jer 5,25; Ez 21,29	sicher	mit verwandten Formen חטאותיכם
+mp	3	59:3	5	וְאֶצְבְּעוֹתֵיכֶם	ל מל			sicher	
+mp	3	59:4	5	נִשְׁפָּט	ה		Jes 59,4; Jes 66,16; Jer 2,35; Jer 25,31; Spr 29,9	sicher	
+mp	3	59:4	14	וְהוֹלֵיד	ל ומל	לית ומלא		sicher	וְהוֹלֵיד (Infinitiv) so nur hier; Konsonanten 4mal
+mp	3	59:5	6	יֶאֱרֹגוּ	ל			sicher	
+mp	3	59:5	10	וְהַזּוּרֶה	ל			sicher	Unter dem ל noch ein Vokalzeichen (Segol oder Qamats), wohl für וְהַזּוּרֶה
+mp	3	59:5	12	אֶפְעֶה	ד		Jes 30,6; Jes 42,14; Jes 59,5; Hi 20,16	sicher	
+mp	3	59:6	9	מַעֲשֵׂי	יא כת י	אחד עשר כתיב י	Jes 59,6; Ps 8,4; Ps 45,2; Ps 107,24; Ps 111,2; Ps 111,7; Ps 118,17; Ps 138,8; Pred 2,4; Pred 2,11; 2 Chr 34,25	sicher	
+mp	3	59:7	2	לָרַע	ד		Lev 27,33; Jes 5,20; Jes 59,7; Spr 1,16	sicher	לָרַע
+mp	3	59:7	3	יָרֻצוּ	ל חס			sicher	
+mm	oben	57:20	2	כַּיָּם	כים ד והרשעים כים נגרש כים יהמה וחבירו כי גדול כים שברך		והרשעים כים נגרש = Jes 57,20 | כים יהמה = Jer 6,23 | וחבירו = Jer 50,42 | כי גדול כים שברך = Klgl 2,13	sicher	Loch/Fleck bei גדול
+mm	oben	58:1	13	חַטֹּאתָם	חטאתם ג פן תספו בכל קרא בגרון ותשליך במצולות ים וכל יזכר ויפקד ומן אחרי מות עד והיתה זאת לכם דכותהון	ג; und alle bei יזכר ויפקד, und von אחרי מות bis והיתה זאת לכם ebenso	פן תספו בכל = Num 16,26 | קרא בגרון = Jes 58,1 | ותשליך במצולות ים = Mi 7,19 | וכל יזכר ויפקד = Jer 14,10; Hos 8,13; Hos 9,9 | ומן אחרי מות עד והיתה זאת לכם = Lev 16,16; Lev 16,21; Lev 16,34	sicher	
+mm	oben	58:5	6	עַנּוֹת	ענות ב קול ענות אנכי יום ענות אדם נפשו		קול ענות אנכי = Ex 32,18 | יום ענות אדם נפשו = Jes 58,5	sicher	
+mm	oben	58:6	6	חַרְצֻבּוֹת	חרצבות ב פתח חרצבות רשע התר כי אין חרצבות למותם		פתח חרצבות רשע התר = Jes 58,6 | כי אין חרצבות למותם = Ps 73,4	sicher	
+mm	unten	58:7	7	תָּבִיא	תביא יג החי בכורי וחבירו ובמלאת אתנן תועבה מראשית ויצו עשרת זעקה מרודים במשפט ממרחק	יג = שלשה עשר	החי = Gen 6,19 | בכורי = Ex 23,19 | וחבירו = Ex 34,26 | ובמלאת = Lev 12,6 | אתנן = Dtn 23,19 | תועבה = Dtn 7,26 | מראשית = Dtn 26,2 | ויצו = Dtn 31,23 | עשרת = 1 Sam 17,18 | זעקה = Jer 18,22 | מרודים = Jes 58,7 | במשפט = Hi 14,3 | ממרחק = Spr 31,14	unsicher	13 Stichworte wie die Zahl; keine mp am Wort; החי, ויצו und מרודים undeutlich geschrieben
+mm	unten	58:9	6	וְיֹאמַר	ויאמר ו רפ וסימנהון הצילם השלום המרבה תשוע יחום אדם	ו רפי וסימנהון	הצילם = Jes 44,17 | השלום = 2 Kön 9,17 | המרבה = Hab 2,6 | תשוע = Jes 58,9 | יחום = Jes 44,16 | אדם = Ps 58,12	unsicher	keine mp am Wort; Buchstabe am Ende von הצילם undeutlich (Text: הצילני), sonst klar
+mm	unten	58:10	7	וְזָרַח	וזרח ג משעיר בחשך השמש		משעיר = Dtn 33,2 | בחשך = Jes 58,10 | השמש = Pred 1,5	sicher	keine mp am Wort; der Name Serach nicht mitgezählt

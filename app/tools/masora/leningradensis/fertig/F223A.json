@@ -1,0 +1,773 @@
+{
+ "mp": [
+  {
+   "stelle": "7:6",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Lev 20:14",
+    "Lev 26:37",
+    "Num 27:17",
+    "Deut 28:13",
+    "1Sam 25:31",
+    "Isa 7:7",
+    "Ezek 3:26",
+    "Dan 11:29"
+   ]
+  },
+  {
+   "stelle": "7:8",
+   "woerter": [
+    5
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Deut 32:33",
+    "Judg 7:25",
+    "Judg 9:37",
+    "1Sam 5:4",
+    "1Sam 17:57",
+    "2Sam 15:30",
+    "1Kgs 10:19",
+    "Isa 7:8",
+    "Isa 7:9",
+    "Prov 8:26"
+   ],
+   "bemerkung": "In Jes 7,9 steht das Wort zweimal."
+  },
+  {
+   "stelle": "7:9",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:10",
+   "woerter": [
+    1
+   ],
+   "note": "ז מל",
+   "de": "Siebenmal plene.",
+   "belege": [
+    "Num 22:26",
+    "Judg 11:14",
+    "1Sam 20:17",
+    "1Sam 23:4",
+    "1Kgs 16:33",
+    "2Chr 28:22",
+    "Isa 7:10"
+   ]
+  },
+  {
+   "stelle": "7:11",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Deut 18:16",
+    "Deut 29:17",
+    "2Sam 3:28",
+    "1Kgs 2:33",
+    "1Kgs 11:9",
+    "1Kgs 12:15",
+    "Isa 7:11",
+    "Ps 121:2",
+    "Ruth 2:12"
+   ],
+   "bemerkung": "Neun Stellen ohne die drei mit מעם יהוה צבאות, die zu Jes 8,18 eigens gezählt werden."
+  },
+  {
+   "stelle": "7:11",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 7:11",
+    "Ezek 21:31"
+   ]
+  },
+  {
+   "stelle": "7:12",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 6:39",
+    "Isa 7:12"
+   ]
+  },
+  {
+   "stelle": "7:13",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:14",
+   "woerter": [
+    1
+   ],
+   "note": "ב בט בסיפ",
+   "de": "Zweimal mit diesem Akzent in diesem Buch.",
+   "belege": [],
+   "bemerkung": "Welche zweite Stelle gemeint ist, sagt die Note nicht."
+  },
+  {
+   "stelle": "7:14",
+   "woerter": [
+    12
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 16:11",
+    "Deut 31:29",
+    "Isa 7:14",
+    "Isa 60:18"
+   ]
+  },
+  {
+   "stelle": "7:15",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 7:15",
+    "Isa 7:16",
+    "Lam 5:22"
+   ]
+  },
+  {
+   "stelle": "7:15",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "1Sam 2:28",
+    "Isa 7:15",
+    "Isa 7:16"
+   ]
+  },
+  {
+   "stelle": "7:15",
+   "woerter": [
+    8
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 20:15",
+    "Deut 23:17",
+    "2Chr 6:41",
+    "Isa 7:15",
+    "Isa 7:16",
+    "Jer 29:32",
+    "Ps 103:5",
+    "Job 21:13",
+    "Job 36:11"
+   ]
+  },
+  {
+   "stelle": "7:16",
+   "woerter": [
+    3
+   ],
+   "note": "יט",
+   "de": "19-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "7:16",
+   "woerter": [
+    13
+   ],
+   "note": "ב קמצ",
+   "de": "Zweimal mit Qamets.",
+   "belege": [
+    "Isa 7:16",
+    "Isa 18:6"
+   ],
+   "bemerkung": "Unter der Zahl steht nur das Vokalzeichen. Die zweite Stelle ist וקץ (Jes 18,6)."
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    1
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext steht יביא achtmal."
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Judg 19:30",
+    "2Sam 7:6",
+    "Isa 7:17"
+   ]
+  },
+  {
+   "stelle": "7:18",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:19",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:19",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:19",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:20",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "7:20",
+   "woerter": [
+    17
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Lev 13:30",
+    "Isa 7:20",
+    "Ps 133:2"
+   ]
+  },
+  {
+   "stelle": "7:20",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 18:23",
+    "Gen 18:24",
+    "Isa 7:20"
+   ]
+  },
+  {
+   "stelle": "7:21",
+   "woerter": [
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben Stellen."
+  },
+  {
+   "stelle": "7:22",
+   "woerter": [
+    5
+   ],
+   "note": "יג",
+   "de": "13-mal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Ohne Kringel; die Note steht zwischen den Spalten auf der Höhe von הרה (Jes 7,14) und יאכל (Jes 7,22). Vermutlich ist יֹאכֵל mit Tsere gemeint, das genau 13-mal vorkommt (auch Jes 7,15)."
+  },
+  {
+   "stelle": "7:23",
+   "woerter": [
+    5,
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Josh 1:3",
+    "Isa 7:23"
+   ]
+  },
+  {
+   "stelle": "7:24",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ב מלעל",
+   "de": "Zweimal, mit Betonung auf der vorletzten Silbe.",
+   "belege": [
+    "Isa 7:24",
+    "Ezek 47:9"
+   ]
+  },
+  {
+   "stelle": "7:25",
+   "woerter": [
+    1
+   ],
+   "note": "ב ראש פסוק בסיפ",
+   "de": "Zweimal am Versanfang in diesem Buch.",
+   "belege": [
+    "Isa 7:25",
+    "Isa 54:13"
+   ]
+  },
+  {
+   "stelle": "8:1",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:1",
+   "woerter": [
+    12
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 12:33",
+    "1Chr 12:9",
+    "Isa 8:1"
+   ]
+  },
+  {
+   "stelle": "8:2",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Deut 31:28",
+    "Isa 8:2",
+    "Jer 6:10",
+    "Ps 50:7",
+    "Ps 81:9"
+   ]
+  },
+  {
+   "stelle": "8:2",
+   "woerter": [
+    9
+   ],
+   "note": "ב בנביא",
+   "de": "Zweimal in den Propheten.",
+   "belege": [
+    "2Kgs 15:8",
+    "Isa 8:2"
+   ]
+  },
+  {
+   "stelle": "8:4",
+   "woerter": [
+    3
+   ],
+   "note": "יט",
+   "de": "19-mal.",
+   "belege": []
+  },
+  {
+   "stelle": "8:4",
+   "woerter": [
+    12,
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:6",
+   "woerter": [
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "8:6",
+   "woerter": [
+    10
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "2Sam 18:5",
+    "Isa 8:6"
+   ]
+  },
+  {
+   "stelle": "8:6",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 8:6",
+    "Isa 62:5"
+   ]
+  },
+  {
+   "stelle": "8:7",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "1Sam 3:14",
+    "2Kgs 1:4",
+    "Isa 8:7",
+    "Isa 30:18"
+   ],
+   "bemerkung": "In Jes 30,18 steht das Wort zweimal."
+  },
+  {
+   "stelle": "8:7",
+   "woerter": [
+    4
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich sieben Stellen; ה und ח sind in den Noten kaum zu unterscheiden. Mit מעלה (Tsere) in Jes 66,3 wären es acht."
+  },
+  {
+   "stelle": "8:7",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "7:3",
+   "woerter": [
+    21
+   ],
+   "teile": [
+    [
+     "כובס ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "מסלת",
+     [
+      "2Kgs 18:17"
+     ]
+    ],
+    [
+     "מסלת",
+     [
+      "Isa 7:3"
+     ]
+    ],
+    [
+     "מסלת",
+     [
+      "Isa 36:2"
+     ]
+    ]
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Als Stichwort steht dreimal dasselbe Wort."
+  },
+  {
+   "stelle": "7:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "ולא תהיה ח",
+     [],
+     "Achtmal."
+    ],
+    [
+     "ולא תהיה זמה",
+     [
+      "Lev 20:14"
+     ]
+    ],
+    [
+     "ולא תהיה לכם תקומה",
+     [
+      "Lev 26:37"
+     ]
+    ],
+    [
+     "ולא תהיה עדת יהוה",
+     [
+      "Num 27:17"
+     ]
+    ],
+    [
+     "ולא תהיה זאת לך",
+     [
+      "1Sam 25:31"
+     ]
+    ],
+    [
+     "ולא תהיה למטה",
+     [
+      "Deut 28:13"
+     ]
+    ],
+    [
+     "לא תקום ולא תהיה",
+     [
+      "Isa 7:7"
+     ]
+    ],
+    [
+     "ולא תהיה להם לאיש מוכיח",
+     [
+      "Ezek 3:26"
+     ]
+    ],
+    [
+     "ולא תהיה כראשנה וכאחרונה",
+     [
+      "Dan 11:29"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "7:8",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "וראש יא",
+     [],
+     "Elfmal."
+    ],
+    [
+     "וראש פתנים אכזר",
+     [
+      "Deut 32:33"
+     ]
+    ],
+    [
+     "וראש אחד בא",
+     [
+      "Judg 9:37"
+     ]
+    ],
+    [
+     "וראש הפלשתי בידו",
+     [
+      "1Sam 17:57"
+     ]
+    ],
+    [
+     "וראש לו חפוי",
+     [
+      "2Sam 15:30"
+     ]
+    ],
+    [
+     "וראש עגל לכסה",
+     [
+      "1Kgs 10:19"
+     ]
+    ],
+    [
+     "וראש דמשק",
+     [
+      "Isa 7:8"
+     ]
+    ],
+    [
+     "וראש אפרים שנים בו",
+     [
+      "Isa 7:9"
+     ],
+     "Zweimal in diesem Vers."
+    ],
+    [
+     "וראש ערב וזאב",
+     [
+      "Judg 7:25"
+     ]
+    ],
+    [
+     "וראש דגון",
+     [
+      "1Sam 5:4"
+     ]
+    ],
+    [
+     "וראש עפרות תבל",
+     [
+      "Prov 8:26"
+     ]
+    ],
+    [
+     "ותריין וראש",
+     [],
+     "Und zwei mit Qamets."
+    ],
+    [
+     "ובני בנימן",
+     [
+      "Gen 46:21"
+     ]
+    ],
+    [
+     "זכר עניי ומרודי",
+     [
+      "Lam 3:19"
+     ]
+    ]
+   ],
+   "bemerkung": "Am Ende des letzten Wortes steht ein zusätzlicher Strich, es sieht wie ומרודיה aus."
+  },
+  {
+   "stelle": "7:15",
+   "woerter": [
+    5
+   ],
+   "teile": [
+    [
+     "מאוס ג וסימנהון",
+     [],
+     "Dreimal, und das sind die Stichworte."
+    ],
+    [
+     "חמאה ודבש יאכל",
+     [
+      "Isa 7:15"
+     ]
+    ],
+    [
+     "כי בטרם ידע הנער",
+     [
+      "Isa 7:16"
+     ]
+    ],
+    [
+     "כי אם מאוס",
+     [
+      "Lam 5:22"
+     ]
+    ],
+    [
+     "סחי ומאוס",
+     [
+      "Lam 3:45"
+     ]
+    ]
+   ],
+   "bemerkung": "Zur Zahl drei sind vier Stichworte genannt; das letzte hat ו am Anfang und ist wohl ein Zusatz."
+  },
+  {
+   "stelle": "7:17",
+   "woerter": [
+    13
+   ],
+   "teile": [
+    [
+     "למיום ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "עלות",
+     [
+      "Judg 19:30"
+     ]
+    ],
+    [
+     "העלו דשמואל",
+     [
+      "2Sam 7:6"
+     ]
+    ],
+    [
+     "סור",
+     [
+      "Isa 7:17"
+     ]
+    ]
+   ],
+   "bemerkung": "דשמואל heißt „aus Samuel“; im Bibeltext steht dort העלתי."
+  }
+ ]
+}

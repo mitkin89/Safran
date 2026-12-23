@@ -13,7 +13,8 @@ test('der BIMA-Bestand bleibt unverändert, die eigene Lesung kommt dazu',()=>{
 });
 test('Jesaja 40 hat jetzt Noten, jede mit Vers, Wort und deutscher Fassung',()=>{
  const hits=D.query(index,data,{book:'Isaiah',chapter:40},{manuscript:own.manuscript.id});assert(hits.length>30);
- const all=own.pages.flatMap(p=>p.contexts.map(e=>[p,e]));assert.equal(new Set(all.map(x=>x[1].uuid)).size,106);
+ const all=own.pages.flatMap(p=>p.contexts.map(e=>[p,e]));assert.equal(new Set(all.map(x=>x[1].uuid)).size,own.counts.transcribedMasoraContexts);assert(all.length>2500);
+ for(let c=1;c<=66;c++)assert(D.query(index,data,{book:'Isaiah',chapter:c},{manuscript:own.manuscript.id}).length>5,'Jesaja '+c);
  for(const [p,e]of all){assert.equal(D.locations(p,e).length,1);assert(e.readings[0].de,e.uuid);assert(T.html({readings:e.readings.filter(r=>r.de)},x=>x));for(const r of e.readings)for(const x of r.references||[])assert(D.bibleRef(x.label));}
  const v=D.forVerse(D.query(index,data,{book:'Isaiah',chapter:40,verse:18},{scope:'verse'}),{book:'Isaiah',chapter:40,verse:18}).primary;
  const mm=v.find(h=>h.entry.type==='mm');assert.equal(mm.entry.label,'ואל מי');assert.deepEqual(mm.entry.readings.flatMap(r=>(r.references||[]).map(x=>x.label)),['1Sam 6:20','Isa 40:18','Isa 40:25','Job 5:1']);

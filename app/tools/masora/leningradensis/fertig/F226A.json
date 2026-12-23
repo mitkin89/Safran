@@ -1,0 +1,874 @@
+{
+ "mp": [
+  {
+   "stelle": "14:25",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:25",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:26",
+   "woerter": [
+    4,
+    5,
+    6
+   ],
+   "note": "ז וכל תלים ב מ ב",
+   "de": "Siebenmal, und ebenso überall in den Psalmen außer zweimal.",
+   "belege": [
+    "Judg 6:37",
+    "Judg 6:39",
+    "Judg 6:40",
+    "Isa 14:26",
+    "Isa 28:22",
+    "Jer 1:18",
+    "Zech 14:9"
+   ],
+   "unsicher": true,
+   "bemerkung": "Mitgezählt sind die Stellen mit ועל. Das letzte ב steht neben der folgenden Zeile und könnte auch eine eigene Note zu יעץ (Jes 14,27) sein."
+  },
+  {
+   "stelle": "14:26",
+   "woerter": [
+    10,
+    11,
+    12
+   ],
+   "note": "י",
+   "de": "Zehnmal.",
+   "belege": [
+    "Deut 26:19",
+    "1Chr 14:17",
+    "Isa 14:26",
+    "Isa 25:7",
+    "Isa 34:2",
+    "Jer 25:9",
+    "Jer 25:13",
+    "Jer 36:2",
+    "Zech 7:14",
+    "Obad 1:15"
+   ],
+   "bemerkung": "Mitgezählt sind die Stellen mit ועל."
+  },
+  {
+   "stelle": "14:27",
+   "woerter": [
+    5
+   ],
+   "note": "ד פסו ומי ומי",
+   "de": "In vier Versen steht ומי … ומי.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nicht: Es finden sich sieben solche Verse (2 Chr 2,5; Jes 14,27; Jer 15,5; Jer 49,19; Jer 50,44; Mal 3,2; Hi 34,29)."
+  },
+  {
+   "stelle": "14:29",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:29",
+    "Isa 14:31"
+   ]
+  },
+  {
+   "stelle": "14:29",
+   "woerter": [
+    14
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:29",
+    "Song 2:3"
+   ]
+  },
+  {
+   "stelle": "14:30",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:30",
+    "Hos 9:16"
+   ]
+  },
+  {
+   "stelle": "14:31",
+   "woerter": [
+    1
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 14:31",
+    "Jer 49:3"
+   ]
+  },
+  {
+   "stelle": "14:31",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 14:31",
+    "Hos 8:9",
+    "Ps 102:8"
+   ]
+  },
+  {
+   "stelle": "14:31",
+   "woerter": [
+    14
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "14:32",
+   "woerter": [
+    9
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 24:14",
+    "1Chr 20:2",
+    "Isa 14:32"
+   ]
+  },
+  {
+   "stelle": "15:1",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:1"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "15:1",
+   "woerter": [
+    8
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das Wort steht so auch in Hos 10,15 und Zef 1,11. Vermutlich ist die Verbindung מואב נדמה gemeint, die zweimal in diesem Vers steht."
+  },
+  {
+   "stelle": "15:2",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:2",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:2",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:2",
+    "Jer 48:37"
+   ]
+  },
+  {
+   "stelle": "15:3",
+   "woerter": [
+    6
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:3",
+    "Jer 48:38"
+   ]
+  },
+  {
+   "stelle": "15:3",
+   "woerter": [
+    7
+   ],
+   "note": "ג כת ה וכל ירמי ויחזק ותרי עשר דכות ב מ ג",
+   "de": "Dreimal mit He geschrieben, und ebenso überall in Jeremia, Ezechiel und den Zwölf Propheten außer dreimal.",
+   "belege": [
+    "2Sam 2:9",
+    "Isa 15:3",
+    "Isa 16:7"
+   ]
+  },
+  {
+   "stelle": "15:4",
+   "woerter": [
+    10
+   ],
+   "note": "ל וח",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "15:5",
+   "woerter": [
+    4
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Isa 15:5",
+    "Jer 51:30",
+    "Jonah 2:7",
+    "Lam 2:9"
+   ]
+  },
+  {
+   "stelle": "15:5",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 15:5",
+    "Isa 19:24",
+    "Jer 48:34"
+   ]
+  },
+  {
+   "stelle": "15:5",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 15:5",
+    "Jer 48:5"
+   ]
+  },
+  {
+   "stelle": "15:5",
+   "woerter": [
+    12
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 45:2",
+    "Isa 15:5",
+    "Isa 16:9",
+    "Jer 31:9",
+    "Jer 48:5",
+    "Ps 102:10"
+   ],
+   "unsicher": true,
+   "bemerkung": "Das Zeichen steht in dickerer Schrift neben der Note zu הלוחית, eine Zeile über diesem Wort. Vermutlich gehört es hierher, denn die Zahl passt genau (siehe Jes 16,9)."
+  },
+  {
+   "stelle": "15:5",
+   "woerter": [
+    18
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Gen 18:20",
+    "Isa 15:5",
+    "Ezek 27:28"
+   ]
+  },
+  {
+   "stelle": "15:7",
+   "woerter": [
+    3
+   ],
+   "note": "ב חד כת רה וחד כת רא",
+   "de": "Zweimal: einmal mit רה geschrieben und einmal mit רא.",
+   "belege": [
+    "Isa 15:7"
+   ],
+   "bemerkung": "Die zweite Stelle, mit Alef geschrieben, ist 2 Sam 17,25."
+  },
+  {
+   "stelle": "15:8",
+   "woerter": [
+    10
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Josh 15:28",
+    "Isa 15:8",
+    "Amos 5:5",
+    "Prov 23:27"
+   ]
+  },
+  {
+   "stelle": "15:9",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "15:9",
+   "woerter": [
+    15
+   ],
+   "note": "יא",
+   "de": "Elfmal.",
+   "belege": [
+    "Gen 4:2",
+    "Exod 20:21",
+    "2Kgs 5:17",
+    "2Chr 26:10",
+    "Isa 15:9",
+    "Isa 45:9",
+    "Joel 1:10",
+    "Joel 2:21",
+    "Amos 7:17",
+    "Zech 13:5",
+    "Ps 104:30"
+   ]
+  },
+  {
+   "stelle": "16:1",
+   "woerter": [
+    6
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Josh 18:12",
+    "1Kgs 19:15",
+    "1Chr 5:9",
+    "1Chr 12:9",
+    "Isa 16:1"
+   ]
+  },
+  {
+   "stelle": "16:2",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Isa 16:2",
+    "Isa 27:10",
+    "Prov 29:15"
+   ]
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    1
+   ],
+   "note": "הביאי ק",
+   "de": "Zu lesen (Qere): „הביאי“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:4",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    10
+   ],
+   "note": "ג וחס",
+   "de": "Dreimal, und defektiv geschrieben.",
+   "belege": [
+    "Deut 18:11",
+    "Isa 16:5",
+    "Prov 11:27"
+   ]
+  },
+  {
+   "stelle": "16:6",
+   "woerter": [
+    4
+   ],
+   "note": "ל כת א",
+   "de": "Einmalig mit Alef geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "16:7",
+   "woerter": [
+    5
+   ],
+   "note": "ג כת",
+   "de": "Dreimal [so] geschrieben.",
+   "belege": [
+    "2Sam 2:9",
+    "Isa 15:3",
+    "Isa 16:7"
+   ],
+   "bemerkung": "Gemeint ist die Schreibung mit He am Ende (siehe Jes 15,3). Unter der Note ist ein Fleck, dort stand vielleicht ein ה."
+  },
+  {
+   "stelle": "16:8",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Judg 5:22",
+    "Isa 16:8"
+   ],
+   "unsicher": true,
+   "bemerkung": "Die Note steht zwischen zwei Spalten und könnte auch zu דימון (Jes 15,9) gehören, das zweimal in jenem Vers steht."
+  },
+  {
+   "stelle": "16:8",
+   "woerter": [
+    14
+   ],
+   "note": "ל בטע",
+   "de": "Einmalig mit diesem Akzent.",
+   "belege": []
+  },
+  {
+   "stelle": "16:8",
+   "woerter": [
+    17
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Isa 16:8",
+    "Isa 33:23"
+   ]
+  },
+  {
+   "stelle": "16:9",
+   "woerter": [
+    4
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 45:2",
+    "Isa 15:5",
+    "Isa 16:9",
+    "Jer 31:9",
+    "Jer 48:5",
+    "Ps 102:10"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "14:27",
+   "woerter": [
+    4
+   ],
+   "teile": [
+    [
+     "יעץ ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "כי יהוה צבאות",
+     [
+      "Isa 14:27"
+     ]
+    ],
+    [
+     "הוא זמות יעץ",
+     [
+      "Isa 32:7"
+     ]
+    ]
+   ],
+   "bemerkung": "Nicht genannt ist Jes 32,8, wo das Wort im Bibeltext ebenso punktiert ist."
+  },
+  {
+   "stelle": "14:32",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "יסד ד",
+     [],
+     "Viermal."
+    ],
+    [
+     "ציון",
+     [
+      "Isa 14:32"
+     ]
+    ],
+    [
+     "בציון",
+     [
+      "Isa 28:16"
+     ]
+    ],
+    [
+     "דוד",
+     [
+      "1Chr 9:22"
+     ]
+    ],
+    [
+     "המלך",
+     [
+      "Esth 1:8"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "14:32",
+   "woerter": [
+    9
+   ],
+   "teile": [
+    [
+     "ובה ג",
+     [],
+     "Dreimal."
+    ],
+    [
+     "אדע",
+     [
+      "Gen 24:14"
+     ]
+    ],
+    [
+     "אבן יקרה",
+     [
+      "1Chr 20:2"
+     ]
+    ],
+    [
+     "יחסו עניי עמו",
+     [
+      "Isa 14:32"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:3",
+   "woerter": [
+    7
+   ],
+   "teile": [
+    [
+     "כלה ג כת הי",
+     [],
+     "Dreimal mit He geschrieben."
+    ],
+    [
+     "ועל ישראל כלה",
+     [
+      "2Sam 2:9"
+     ]
+    ],
+    [
+     "בחוצותיו חגרו שק",
+     [
+      "Isa 15:3"
+     ]
+    ],
+    [
+     "לכן ייליל מואב",
+     [
+      "Isa 16:7"
+     ]
+    ],
+    [
+     "וכל ירמיה ויחזקאל דכותהון ותרי עשר בר מן ג",
+     [],
+     "Und ebenso überall in Jeremia, Ezechiel und den Zwölf Propheten außer dreimal."
+    ],
+    [
+     "כי מקטנם ועד גדולם",
+     [
+      "Jer 6:13"
+     ]
+    ],
+    [
+     "שנים בפסוק",
+     [],
+     "Zweimal im Vers."
+    ],
+    [
+     "במיארה אתם נארים",
+     [
+      "Mal 3:9"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:7",
+   "woerter": [
+    3
+   ],
+   "teile": [
+    [
+     "יתרה ב חד כת רה וחד כת רא",
+     [],
+     "Zweimal: einmal mit רה geschrieben und einmal mit רא."
+    ],
+    [
+     "על כן",
+     [
+      "Isa 15:7"
+     ]
+    ],
+    [
+     "הישראלי",
+     [
+      "2Sam 17:25"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "15:9",
+   "woerter": [
+    15
+   ],
+   "teile": [
+    [
+     "אדמה יא",
+     [],
+     "Elfmal."
+    ],
+    [
+     "עובד",
+     [
+      "Gen 4:2"
+     ]
+    ],
+    [
+     "מזבח",
+     [
+      "Exod 20:21"
+     ]
+    ],
+    [
+     "צמד",
+     [
+      "2Kgs 5:17"
+     ]
+    ],
+    [
+     "ולשארית",
+     [
+      "Isa 15:9"
+     ]
+    ],
+    [
+     "חרשי",
+     [
+      "Isa 45:9"
+     ]
+    ],
+    [
+     "תיראי",
+     [
+      "Joel 2:21"
+     ]
+    ],
+    [
+     "שדד שדה",
+     [
+      "Joel 1:10"
+     ]
+    ],
+    [
+     "טמאה",
+     [
+      "Amos 7:17"
+     ]
+    ],
+    [
+     "הקנני",
+     [
+      "Zech 13:5"
+     ]
+    ],
+    [
+     "כי אוהב",
+     [
+      "2Chr 26:10"
+     ]
+    ],
+    [
+     "ותחדיש",
+     [
+      "Ps 104:30"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:3",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "שיתי ג ב מל וא חס",
+     [],
+     "Dreimal: zweimal plene und einmal defektiv."
+    ],
+    [
+     "אותתי אלה",
+     [
+      "Exod 10:1"
+     ]
+    ],
+    [
+     "למסלה",
+     [
+      "Jer 31:21"
+     ]
+    ],
+    [
+     "כליל צלך",
+     [
+      "Isa 16:3"
+     ]
+    ]
+   ],
+   "unsicher": true,
+   "bemerkung": "Im Bibeltext ist umgekehrt nur Jes 16,3 plene geschrieben. Das erste Stichwort ist undeutlich."
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "והוכן ג ב מל וחד חס",
+     [],
+     "Dreimal: zweimal plene und einmal defektiv."
+    ],
+    [
+     "והוכן בחסד כסא",
+     [
+      "Isa 16:5"
+     ]
+    ],
+    [
+     "הסוכך",
+     [
+      "Nah 2:6"
+     ]
+    ],
+    [
+     "והוכן והניחה שם על מכונתה",
+     [
+      "Zech 5:11"
+     ]
+    ]
+   ],
+   "bemerkung": "Defektiv geschrieben ist Nah 2,6."
+  },
+  {
+   "stelle": "16:5",
+   "woerter": [
+    10
+   ],
+   "teile": [
+    [
+     "ודרש ג חסר",
+     [],
+     "Dreimal defektiv."
+    ],
+    [
+     "וחבר חבר ושאל",
+     [
+      "Deut 18:11"
+     ]
+    ],
+    [
+     "והוכן בחסד",
+     [
+      "Isa 16:5"
+     ]
+    ],
+    [
+     "שחר טוב יבקש",
+     [
+      "Prov 11:27"
+     ]
+    ]
+   ]
+  }
+ ]
+}
