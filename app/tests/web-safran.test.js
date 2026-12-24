@@ -68,6 +68,7 @@ test('Weitere Texte: hebräische Fassung neben dem Deutschen, Mischna-Kommentare
   const E = Object.values(JSON.parse(TAB.lib['library.json']).entries), he = new Set(E.filter(e => e.kind === 'he').map(e => e.title)), de = new Set(E.filter(e => e.kind === 'de').map(e => e.title));
   for (const t of de) if (/^(Mishneh Torah, |Kitzur Shulchan Arukh$|Guide for the Perplexed$|Sefer Kuzari$)/.test(t)) assert.ok(he.has(t), t);
   for (const t of ['Tosafot on Shabbat', 'Bartenura on Mishnah Berakhot', 'Rambam on Mishnah Berakhot', 'Tosafot Yom Tov on Pirkei Avot', 'Shulchan Arukh, Choshen Mishpat', 'Tur', 'Sefer HaChinukh', 'Mishneh Torah, Vows']) assert.ok(he.has(t), t);
+  const deu = (t, v) => E.some(e => e.title === t && e.kind === 'de' && e.versionTitle.includes(v)); assert.ok(deu('Genesis', 'Wohlgemuth') && deu('Amos', 'Bernfeld') && deu('Mishnah Chullin', 'Goldschmidt') && deu('German Commentary on Mishnah Peah', 'Berlin 1887'));
   assert.ok(!E.some(e => e.title === 'Kuzari')); assert.ok(TAB.lib['links/by_book/Sefer Kuzari.tsv'] && TAB.lib['links/by_book/Tosafot on Shabbat.tsv']);
   for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/weitere/index.json'), 'utf8'))) assert.match(x.license, /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title);
 });

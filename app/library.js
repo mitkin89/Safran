@@ -3546,7 +3546,7 @@
   }
   let cmtOpen = false, cmtRow = null;
   var cmtWhole = false; // Kommentare zum ganzen Kapitel bzw. zur ganzen Seite (über den Knopf), sonst zum gewählten Vers
-  const dispName = n => String(n).replace(/, [^,]+$/, ''); // „Bekhor Shor, Genesis“ → „Bekhor Shor“
+  const dispName = n => n === 'German Commentary' && I18N.lang === 'de' ? 'Berliner Mischna-Kommentar' : String(n).replace(/, [^,]+$/, ''); // „Bekhor Shor, Genesis“ → „Bekhor Shor“
   const CMT_PRIO = ['Rashi', 'Ibn Ezra', 'Ramban', 'Rashbam', 'Sforno', 'Or HaChaim', 'Chizkuni', 'Radak', 'Kli Yakar', 'Bekhor Shor', 'Onkelos'];
   const commentSelection = window.LibraryCommentSelection.create({ $, $$, CMT_PRIO, renderCmt });
   const commentaryUI = window.LibraryCommentary.create({
