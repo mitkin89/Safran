@@ -926,7 +926,7 @@ img.g, #rOut img.g, #cmtBody img.g, .sres img.g { display: inline; height: 1.35e
 .aud { cursor: pointer; color: var(--accent); font-size: 11px; margin-right: 3px; user-select: none; }
 .aud:hover { filter: brightness(1.3); }
 #rOut .row.playing { background: color-mix(in srgb, var(--accent) 14%, transparent); }
-#audioBar { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 60; display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 8px 14px; border-radius: 16px; background: var(--panel, #222); border: 1px solid var(--line); box-shadow: 0 4px 18px rgba(0,0,0,.4); }
+#audioBar { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 60; display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 8px 14px; border-radius: 16px; background: var(--card); color: var(--fg); border: 1px solid var(--line); box-shadow: 0 4px 18px rgba(0,0,0,.4); }
 #audioBar[hidden] { display: none; }
 #audioBar .auSeekRow, #audioBar .auCtl { display: flex; align-items: center; gap: 8px; }
 #audioBar .auCtl { justify-content: center; }
