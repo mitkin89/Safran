@@ -37,9 +37,9 @@ Tausend Ellen sind rund 450 Meter (Milgrom). Die beiden Zahlen scheinen sich zu 
   - Maimonides: 7000 mal 7000, das Umland ist achtundvierzigmal so groß.
 - *Ist der Plan wirklichkeitsfremd?* Das wird oft behauptet, gerade wegen der beiden Zahlen. Milgrom hält ihn für durchdacht. Jede Stadt beginnt mit einer festen Weide von zweitausend mal zweitausend Ellen. Wächst sie um eine Straße, wächst die Weide mit, aber langsamer als die Stadt. Das ist sinnvoll, denn in einer großen Stadt leben viele von Handwerk und Handel. Ein Beispiel mit zweitausend Ellen als Maßeinheit: Misst die Stadt 1 mal 2 Einheiten, also 2 Flächeneinheiten, so kommen 3 zur Grundweide hinzu. Bei 2 mal 3 (Fläche 6) sind es 5, bei 3 mal 4 (Fläche 12) sind es 7.
 
-**6–7 Unter den Städten sollen die sechs Zufluchtsstädte sein, dazu zweiundvierzig weitere, zusammen achtundvierzig.**
+**6–7 Unter den Städten sollen die sechs Asylstädte sein, dazu zweiundvierzig weitere, zusammen achtundvierzig.**
 Josua 21 zählt sie einzeln auf.
-- *Warum liegt die Zuflucht bei den Leviten?* Der ganze Stamm ist heilig (Luzzatto). Nach Milgrom gehören sie zu keiner der beiden Familien und können deshalb unparteiisch handeln. Das „Buch der Erziehung“ (*Sefer ha-Chinuch*, bei Daʿat Mikra) sagt es menschlicher: Bei ihnen ist der Flüchtling sicher, weil sie ihm selbst dann nichts nachtragen, wenn er einen ihrer Freunde getötet hat.
+- *Warum liegt die Zuflucht bei den Leviten?* Der ganze Stamm ist heilig (Luzzatto). Nach Milgrom gehören sie zu keiner der beiden Familien und können deshalb unparteiisch handeln. Das „Buch der Erziehung“ (*Sefer ha-Chinnuch*, bei Daʿat Mikra) sagt es menschlicher: Bei ihnen ist der Flüchtling sicher, weil sie ihm selbst dann nichts nachtragen, wenn er einen ihrer Freunde getötet hat.
 - *Schützten auch die zweiundvierzig?* Ja, sagen die Weisen, doch mit einem Unterschied: Die sechs schützten jeden, die anderen nur den, der wusste, wohin er floh (Makkot 10a, bei Daʿat Mikra). Ramban führt das an, entscheidet nach dem einfachen Sinn aber, dass nur die sechs Zuflucht boten.
 
 **8 Wer viel hat, von dem nehmt viel, und wer wenig hat, von dem nehmt wenig.**
@@ -49,13 +49,13 @@ Josua 21 zählt sie einzeln auf.
   - Milgrom findet keine Lösung im Text und zieht einen anderen Schluss. Wer Josua 21 schon kannte, hätte keinen Satz erfunden, der ihm so offen widerspricht. Unsere Vorschrift ist also die ältere, und bei der Ausführung passte man sie den Verhältnissen an.
 - *Wer wählt die Städte aus?* „Jeder“ meint nach dem Netziv und Daʿat Mikra den Stammesfürsten. Er sondert sie ab, bevor er das Land an die Familien verteilt. So muss man niemandem etwas wieder wegnehmen.
 
-**9–11 „Wenn ihr den Jordan überschreitet, bestimmt euch Städte. Zufluchtsstädte sollen sie sein; dorthin flieht, wer einen Menschen ohne Vorsatz getötet hat.“**
+**9–11 „Wenn ihr den Jordan überschreitet, bestimmt euch Städte. Asylstädte sollen sie sein; dorthin flieht, wer einen Menschen ohne Vorsatz getötet hat.“**
 Ex 21,13 hatte nur „einen Ort“ versprochen. Hier, an der Schwelle zum Land, wird er genauer beschrieben (Daʿat Mikra). Die Städte sollen im Voraus bereitstehen (Luzzatto mit Raschi, Raschbam, Daʿat Mikra). Ibn Esra leitet das Verb von „Stadt“ ab, was Luzzatto ablehnt. Schon unterwegs soll man nach geeigneten Orten Ausschau halten (Netziv). Der Name *miklat* hängt mit „aufnehmen“ (Milgrom) oder mit „umschließen“ (Daʿat Mikra) zusammen. Das Wort *rozeach* bezeichnet in diesem Kapitel jeden, der einen Menschen getötet hat, den Mörder ebenso wie den Unvorsichtigen. Mit seinen Ableitungen steht es zwanzigmal.
 - *Gab es so etwas auch anderswo?* Ja. In Mesopotamien gab es Asylstädte, in Ägypten Schutzbezirke unter der Aufsicht von Priestern (Alter), und bei Griechen und Römern schützte der Altar (Milgrom). Neu ist, dass sie allein dem gilt, der ohne Absicht tötete (Milgrom).
 - *Wie verhält sich die Stadt zum Altar?* Nach Ex 21,14 suchten Flüchtlinge zuerst am Altar Schutz (dazu Ex 21,12–14). Noch Adonija und Joab griffen nach seinen Hörnern (1 Kön 1,50; 2,28).
   - Die Tora schafft den alten Brauch ab: So Luzzatto. Bei den Völkern schützten Tempel jeden Verbrecher. Die Tora lässt nur den Schutz für den Unvorsätzlichen bestehen. Er konnte nicht beim Heiligtum liegen, denn davon gab es nur eines, und für die meisten war der Weg zu weit. Darum sechs Städte, über das Land verteilt.
   - Die Städte traten an die Stelle örtlicher Heiligtümer: So viele Forscher; Alter führt B. Levine dafür an. Als der Gottesdienst auf einen Ort beschränkt wurde, hätten die Städte ihre Aufgabe übernommen, nach verbreiteter Ansicht erst unter König Joschija.
-  - Milgrom widerspricht dem mit mehreren Gründen. Zufluchtsstädte können keine Tempelstädte gewesen sein. Drei lagen jenseits des Jordans, wo ein zweiter Altar als Abfall von Gott galt (Jos 22). Auch hätte niemand Totschläger neben das Heiligtum gesetzt. Und Joschija kann sie nicht erfunden haben. Dtn 19 spricht beim Asyl mit keinem Wort von dem einen erwählten Ort, obwohl Dewarim das sonst ständig tut. Es setzt die Städte als bekannt voraus.
+  - Milgrom widerspricht dem mit mehreren Gründen. Asylstädte können keine Tempelstädte gewesen sein. Drei lagen jenseits des Jordans, wo ein zweiter Altar als Abfall von Gott galt (Jos 22). Auch hätte niemand Totschläger neben das Heiligtum gesetzt. Und Joschija kann sie nicht erfunden haben. Dtn 19 spricht beim Asyl mit keinem Wort von dem einen erwählten Ort, obwohl Dewarim das sonst ständig tut. Es setzt die Städte als bekannt voraus.
   - Seine eigene Erklärung: Berührt ein Mensch den Altar, so macht ihn das nicht heilig. Also schützt es ihn auch nicht. Damit blieb das Heiligtum frei von Verbrechern, und für den Unvorsätzlichen musste ein anderer Ort her.
   - Wann wurden die Städte eingerichtet? Nach der Bibel bestimmte Mose die ersten drei (Dtn 4,41–43) und Josua die übrigen (Jos 20,7–8). Milgrom vermutet, dass man das Gesetz erst unter Salomo voll durchsetzen konnte, als wohl alle Levitenstädte in Israels Hand waren. Denn noch zwei Gegner Salomos suchten Schutz am Altar, und die Frau von Tekoa bat David um Schutz für ihren Sohn (2 Sam 14). Das Gesetz selbst hält er für älter: Salomo setzte es um, er verfasste es nicht.
 
@@ -67,7 +67,7 @@ Der „Löser“ (*goel*) ist der nächste Verwandte. Er stellt wieder her, was 
   - Seine Absicht entscheidet.
   - Geld wird nicht angenommen.
   - Das Urteil spricht nicht die Familie, sondern ein Gericht des ganzen Volkes.
-  - Den Mörder tötet der Löser, doch nun im Auftrag dieses Gerichts. Der andere muss in die Zufluchtsstadt.
+  - Den Mörder tötet der Löser, doch nun im Auftrag dieses Gerichts. Der andere muss in die Asylstadt.
 - *Dürfen auch Mörder dorthin fliehen?* Zunächst ja. Vor dem Urteil weiß niemand sicher, wer Mörder ist. Nach der Mischna (Makkot 2,6, bei Daʿat Mikra) flieht jeder zuerst in die Stadt. Das Gericht lässt ihn holen und verurteilt ihn, spricht ihn frei oder schickt ihn zurück.
 - *Wen schützt die Stadt?* Den Flüchtling, sagt der Vers. Leibtag fragt weiter und findet in Dtn 19,6.10 auch den Verwandten: Er soll nicht im ersten Zorn einen töten, der den Tod nicht verdient hat. Nach dem Urteil könnte die Stadt auch die Gesellschaft vor einem gewalttätigen Menschen schützen, oder der Aufenthalt dient der Sühne (siehe V. 25).
 
@@ -105,7 +105,7 @@ Hier gibt es keine Waffe, die den Täter überführt. Also muss die Feindschaft 
 Auch ein tödlicher Stein beweist für sich allein noch nichts. Umgekehrt genügt eine bekannte Feindschaft nicht, wenn alle sehen konnten, dass gerade dieser Stoß plötzlich und ungewollt kam (Netziv, ähnlich Daʿat Mikra). Alter gibt ein Beispiel: Jemand wirft ihn achtlos aus dem Fenster und weiß nicht, dass unten einer steht.
 - *Ist das ein reiner Unfall?* Dtn 19,5 erzählt von einem, dessen Axt beim Holzfällen vom Stiel fliegt. Unser Kapitel geht nach Leibtag weiter. Es spricht von Stoßen und Werfen, also von Gewalt. Ob der Täter töten oder nur verletzen wollte, lässt sich nicht beweisen. „Ohne Vorsatz“ heißt auch in Lev 4 und 5 nicht „schuldlos“: Man hätte besser aufpassen können. Darum schweigt Dtn 19 über das, was nach dem Urteil geschieht, und hier muss der Täter in der Stadt bleiben.
 
-**24–25 Die Gemeinde richtet zwischen dem, der geschlagen hat, und dem Bluträcher. Sie rettet den Totschläger und bringt ihn zurück in seine Zufluchtsstadt. Dort bleibt er bis zum Tod des Hohepriesters, den man mit dem heiligen Öl gesalbt hat.**
+**24–25 Die Gemeinde richtet zwischen dem, der geschlagen hat, und dem Bluträcher. Sie rettet den Totschläger und bringt ihn zurück in seine Asylstadt. Dort bleibt er bis zum Tod des Hohepriesters, den man mit dem heiligen Öl gesalbt hat.**
 „Zurück“ zeigt, dass das Gericht an einem anderen Ort tagte (Milgrom). „Gemeinde“ steht für ihre Richter. Die Weisen schließen auf ein Gericht aus dreiundzwanzig (Mischna Sanhedrin 1,6), die Gemeinschaft von Qumran auf zehn (bei Milgrom). Der Netziv hebt das Wort „retten“ hervor: Richter sollen eher zum Leben neigen als zum Tod.
 - *Ist der Aufenthalt Schutz oder Strafe?* Beides (Daʿat Mikra). Der Mann bleibt am Leben, verliert aber Haus, Familie und Erwerb. Milgrom findet die Strafe genau abgestimmt: Wer vorsätzlich tötet, wird vorsätzlich getötet. Wer durch einen Zufall tötet, muss auf einen anderen Zufall warten.
 - *Warum bis zum Tod des Hohepriesters?* Der Text begründet es nicht.
@@ -125,7 +125,7 @@ Er ist rechtlich wie ein Toter, sagt Raschi (bei Luzzatto und Daʿat Mikra). Der
 - *Soll der Rächer ihn draußen töten?* Rabbi Jose der Galiläer sieht darin eine Pflicht, Rabbi Akiba nur ein Recht (Makkot 2,7, bei Daʿat Mikra).
 - *Wo endet das Gebiet?* Zu V. 2 zählt Milgrom das Weideland dazu. An unserer Stelle lässt er die Frage offen.
 - *Ist er nach der Heimkehr sicher?* Ja. Nur bis zum Tod des Hohepriesters steht er gleichsam unter Todesurteil. Danach ist das Blut gesühnt (Milgrom).
-- *Und wenn er vorher stirbt?* Dann wird er in der Zufluchtsstadt begraben. Die Weisen hören das im Wort „dorthin“: Dort soll er wohnen, sterben und sein Grab finden (Makkot 11b, bei Daʿat Mikra). Sonst liegt innerhalb des freien Rings niemand begraben (V. 3).
+- *Und wenn er vorher stirbt?* Dann wird er in der Asylstadt begraben. Die Weisen hören das im Wort „dorthin“: Dort soll er wohnen, sterben und sein Grab finden (Makkot 11b, bei Daʿat Mikra). Sonst liegt innerhalb des freien Rings niemand begraben (V. 3).
 
 **29 „Das sei euch Rechtssatzung für alle Generationen, in allen euren Wohnsitzen.“**
 - *Gilt das auch außerhalb des Landes?* Nach den Weisen dürfen dort Gerichte über Leben und Tod urteilen, solange sie es im Land selbst tun, und das endet mit dem Tempel. Ramban stört sich daran. „In allen Wohnsitzen“ sagt die Tora sonst von Geboten, die nicht an den Tempel gebunden sind. Vielleicht meine der Vers nur, dass Israel zu jeder Zeit Gerichte haben soll, auch wenn sie bloß über Geld und Schäden entscheiden.
@@ -145,7 +145,7 @@ Der Vers richtet sich gegen einen verbreiteten Brauch. Nach Milgrom ließen alle
   - Dass man Lösegeld verbietet, zeigt nur, dass es vorkam, und nicht, dass es je rechtens war.
 - *Folgte man dem?* In 2 Sam 21,4 sagen die Gibeoniter zu David, es gehe ihnen gegenüber Saul nicht um Silber und Gold. Milgrom sieht daran, dass solche Zahlungen denkbar waren.
 
-**32 „Nehmt auch kein Lösegeld, damit einer, der in seine Zufluchtsstadt geflohen ist, vor dem Tod des Priesters heimkehren kann.“**
+**32 „Nehmt auch kein Lösegeld, damit einer, der in seine Asylstadt geflohen ist, vor dem Tod des Priesters heimkehren kann.“**
 Was für den Mörder gilt, gilt auch hier: Selbst unabsichtlich vergossenes Blut hat keinen Preis (Milgrom). Außerdem dient die Verbannung der Sühne, und die lässt sich nicht kaufen (Daʿat Mikra).
 - *Was heißt wörtlich „Lösegeld zu fliehen“?*
   - Für den, der schon geflohen ist: So Raschi. Luzzatto verteidigt ihn mit vielen Beispielen: Die ungewöhnliche Form beschreibt jemanden, der die Handlung hinter sich hat, wie bei „Heimgekehrte vom Krieg“ (Mi 2,8).

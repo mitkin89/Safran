@@ -70,7 +70,7 @@ Sonst ist das Sündopfer der Gemeinde ein Ziegenbock; der Stier ist eine Ausnahm
 - *Warum nennt Num 15,22–26 ein anderes Opfer?* Dort bringt die Gemeinde einen Stier als Ganzopfer und einen Ziegenbock als Sündopfer. Nach den Weisen geht es dort um irrtümlichen Götzendienst (Daʿat Mikra). Ibn Esra bezieht jene Stelle auf versäumte Gebote, unsere auf übertretene Verbote. Ramban wendet ein, dass auch dort von einem Tun die Rede ist. Milgrom, der beide anführt, hält die Frage für noch nicht gelöst.
 
 **15 Die Ältesten stützen die Hände auf den Kopf des Stieres.**
-Sie handeln für alle. Nach den Weisen sind es drei oder fünf Mitglieder des obersten Gerichts (Hoffmann, Daʿat Mikra). Der Targum Jonatan denkt an die zwölf Stammesfürsten (Hoffmann). Wer schlachtet, bleibt offen; gemeint ist „man schlachte“ (Hoffmann, Daʿat Mikra, Milgrom).
+Sie handeln für alle. Nach den Weisen sind es drei oder fünf Mitglieder des obersten Gerichts (Hoffmann, Daʿat Mikra). Das Targum Jonatan denkt an die zwölf Stammesfürsten (Hoffmann). Wer schlachtet, bleibt offen; gemeint ist „man schlachte“ (Hoffmann, Daʿat Mikra, Milgrom).
 
 **16–19 Mit Blut und Fett verfährt der Hohepriester wie beim ersten Stier.**
 Der Text kürzt hier, weil das Verfahren schon beschrieben ist (Hoffmann, Milgrom). Daʿat Mikra sieht darin eine Regel für alle Opferabschnitte: Was in einem fehlt, ist aus den anderen zu ergänzen. In V. 17 heißt der Vorhang nicht mehr „Vorhang des Heiligtums“. Ein Midrasch, den Hoffmann nach Raschi anführt, hört darin: Hat das ganze Volk gesündigt, ist die Heiligkeit bis zur Sühne gleichsam gewichen.

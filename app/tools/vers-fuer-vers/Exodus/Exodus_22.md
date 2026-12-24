@@ -83,7 +83,7 @@ Der Verwahrer steht im Verdacht, weil nur er vom Diebstahl berichtet. „Herantr
 - *Zum Vergleich:* In Eschnunna (§ 37) schwört der Verwahrer am Tempeltor, dass seine eigene Habe zusammen mit der fremden verschwunden ist (Propp). Fehlt jede Spur eines Einbruchs, muss er ersetzen (Sarna). Bei Hammurabi (§ 125) muss er nach einem Einbruch zahlen, wenn er nachlässig war (Cassuto, Propp).
 
 **8 Bei jedem Vergehen am Eigentum, bei Tier, Kleid oder Verlorenem, von dem jemand sagt: „Das ist es“, entscheidet *elohim*; wer schuldig gesprochen wird, zahlt doppelt.**
-Hoffmann nennt den Vers sehr schwierig. Sarna erinnert an Rabbi Chijja bar Josef, der hier eine „Verflechtung von Abschnitten“ sah (Baba Kamma 107a): Der Satz gehört, wie Raschi das erklärt, eigentlich nicht in das Gesetz über Verwahrung. Sarna vermutet, dass er wegen des ähnlichen Falles und der gemeinsamen Ausdrücke zwischen Sachen und Tieren steht.
+Hoffmann nennt den Vers sehr schwierig. Sarna erinnert an Rabbi Chijja bar Josef, der hier eine „Verflechtung von Abschnitten“ sah (Bava Kamma 107a): Der Satz gehört, wie Raschi das erklärt, eigentlich nicht in das Gesetz über Verwahrung. Sarna vermutet, dass er wegen des ähnlichen Falles und der gemeinsamen Ausdrücke zwischen Sachen und Tieren steht.
 
 Das Wort für „Vergehen“, *pescha*, bezeichnet auch den Abfall eines Vasallen und den Bruch des Bundes mit Gott. Hier meint es nach Sarna einen Vertrauensbruch: Jemand bestreitet dem anderen sein Recht an der Sache.
 - *Worum geht es?*

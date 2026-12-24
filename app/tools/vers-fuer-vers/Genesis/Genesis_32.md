@@ -16,11 +16,11 @@ Schon bei seinem Aufbruch hatte Jakob Engel gesehen (28,12), nun sieht er sie be
 - *Bedeutet der Name „zwei Lager“?* Alter hört die Zweizahl und sieht darin einen Vorgriff auf V. 8. Sarna erkennt dort ein Wortspiel, hält die Form aber nicht zwingend für eine Zweizahl. Auch für Luzzatto ist es eine Zweizahl, doch solle man bei Ortsnamen keinen genauen Sinn suchen.
 - *Wo lag der Ort?* Sarna hält die Frage für offen. Daʿat Mikra folgt Estori ha-Parchi und denkt an al-Mahne im Gilead. Später war Machanajim bedeutend: Königssitz von Sauls Sohn Isch-Boschet, Zuflucht Davids vor Absalom und Bezirkshauptstadt unter Salomo (Sarna).
 
-**4 Jakob schickt Boten zu Esau nach Seir.**
+**4 Jakob schickt Boten zu Esau nach Seïr.**
 „Engel“ und „Boten“ sind im Hebräischen dasselbe Wort. So knüpft der Vers an die vorige Szene an, obwohl es hier um Menschen geht (Alter). Jakob will herausfinden, wie Esau zu ihm steht, und ihn versöhnen (Daʿat Mikra).
-- *Warum „Seir, Gefilde Edoms“?* Nach Luzzatto hieß das Land damals Seir und erst später Edom. Sarna und Daʿat Mikra hören Anspielungen auf Esau selbst, den behaarten, rötlichen Mann des Feldes (25,25–30).
+- *Warum „Seïr, Gefilde Edoms“?* Nach Luzzatto hieß das Land damals Seïr und erst später Edom. Sarna und Daʿat Mikra hören Anspielungen auf Esau selbst, den behaarten, rötlichen Mann des Feldes (25,25–30).
 - *Warum sucht Jakob die Begegnung überhaupt?* Er hätte über den Jordan geradewegs nach Kanaan ziehen können. Nach Daʿat Mikra wählt er den weiten Weg nach Edom mit Absicht: Ein Unrecht an einem Menschen ist erst gesühnt, wenn man zu ihm geht und ihn versöhnt (Mischna Joma 8,9).
-- *Wohnte Esau damals schon in Seir?* Erst 36,6–8 berichtet, dass er Kanaan verließ. Daʿat Mikra vermutet, dass er seine Stellung in Seir der Heirat in eine dort ansässige Familie verdankte. Es führt auch Bechor Schor an: Esau lebte zunächst an beiden Orten und gab Kanaan erst nach Jakobs Rückkehr ganz auf.
+- *Wohnte Esau damals schon in Seïr?* Erst 36,6–8 berichtet, dass er Kanaan verließ. Daʿat Mikra vermutet, dass er seine Stellung in Seïr der Heirat in eine dort ansässige Familie verdankte. Es führt auch Bechor Schor an: Esau lebte zunächst an beiden Orten und gab Kanaan erst nach Jakobs Rückkehr ganz auf.
 
 **5 Er lässt sich als „dein Knecht Jakob“ melden.**
 Nach Alter und Sarna gehört „An meinen Herrn Esau“ schon zum Wortlaut der Botschaft, denn so beginnen altorientalische Briefe. Jakob erklärt sein langes Schweigen: Er lebte als Fremder unter Labans Gewalt (Daʿat Mikra, ähnlich Sarna). Den Grund seiner Flucht übergeht er (Sarna).
@@ -77,7 +77,7 @@ Sarna kommt auf 550 Tiere. Daʿat Mikra rechnet dreißig Kamelfohlen hinzu und z
 
 **18–20 Jeder Hirte lernt dieselbe Antwort.**
 Esau wird fragen, wem der Hirte dient, wohin er geht und für wen die Tiere bestimmt sind (Luzzatto, Daʿat Mikra). Mit jeder Herde hört er aufs Neue „dein Knecht Jakob“ und „mein Herr Esau“.
-- *Sollen die Hirten Esau erkennen?* Nein, meint Luzzatto. Sie sollen tun, als vermuteten sie ihn noch in Seir. Erst auf seine Frage erfährt er, dass alles ihm gehört. Sonst hätte Jakob einfach befohlen, Esau die Herden zu übergeben, statt nur Antworten auf Fragen einzuüben. Daʿat Mikra führt dagegen die Ansicht an, sie sollten die Botschaft auch ungefragt ausrichten.
+- *Sollen die Hirten Esau erkennen?* Nein, meint Luzzatto. Sie sollen tun, als vermuteten sie ihn noch in Seïr. Erst auf seine Frage erfährt er, dass alles ihm gehört. Sonst hätte Jakob einfach befohlen, Esau die Herden zu übergeben, statt nur Antworten auf Fragen einzuüben. Daʿat Mikra führt dagegen die Ansicht an, sie sollten die Botschaft auch ungefragt ausrichten.
 
 **21 „Ich will sein Angesicht versöhnen.“**
 Wörtlich will Jakob Esaus Gesicht „bedecken“, also den Zorn darin (Alter, Daʿat Mikra). Luzzatto versteht es ähnlich: Esau soll ihn nicht mehr feindselig ansehen. Das Wort „Gesicht“ kehrt im Vers mehrfach wieder und weist auf den Ortsnamen Peniel voraus (Daʿat Mikra, Sarna). „Das Angesicht sehen“ sagt man vom Erscheinen vor einem Herrscher (Alter) und später vor Gott (Ex 23,17; Daʿat Mikra). „Das Angesicht erheben“ heißt vergeben: Wer Schuld trägt, senkt den Kopf, und der andere richtet ihn auf (Daʿat Mikra, ähnlich Alter). Grumet hört im „Bedecken“ noch etwas anderes: Die Tiere sollen sich zwischen die Brüder schieben, damit Jakob dem Bruder nicht selbst gegenübertreten muss. Am nächsten Tag wird es anders sein (33,3.10).

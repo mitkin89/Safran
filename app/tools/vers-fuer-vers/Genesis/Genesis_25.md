@@ -105,7 +105,7 @@ Was Rebekka gesagt worden war, bestätigt sich bei der Geburt (Luzzatto). Bei Ta
 - *Warum ist „Zwillinge“ verkürzt geschrieben?* Luzzatto sieht nur einen ausgefallenen Buchstaben. Chiskuni hört einen Hinweis: Diesen Zwillingen fehlt, was Zwillinge sonst ausmacht, die Ähnlichkeit (in Daʿat Mikra).
 
 **25 Der Erste ist rötlich und ganz behaart. Man nennt ihn Esau.**
-Beide Merkmale spielen auf Namen an: „rötlich“ auf Edom, „Haar“ auf das Land Seir (Alter, Sarna, Daʿat Mikra). Beide passen zum Land: Edom hat rötlichen Sandstein, und Seir war bis in die Neuzeit dicht bewaldet, gleichsam behaart (Sarna). Die Behaarung wird in Kapitel 27 wichtig (Sarna).
+Beide Merkmale spielen auf Namen an: „rötlich“ auf Edom, „Haar“ auf das Land Seïr (Alter, Sarna, Daʿat Mikra). Beide passen zum Land: Edom hat rötlichen Sandstein, und Seïr war bis in die Neuzeit dicht bewaldet, gleichsam behaart (Sarna). Die Behaarung wird in Kapitel 27 wichtig (Sarna).
 - *Was ist rot?* Das Haar, sagt Luzzatto. Sarna denkt an die Hautfarbe, denn dasselbe Wort beschreibt auch David, und zwar anerkennend (1 Sam 16,12). In der Kunst Ägyptens und Kretas hat der Held rote Haut. Starke Behaarung galt dagegen als Zeichen von Rohheit, wie bei Enkidu im Gilgamesch-Epos (Sarna).
 - *Was bedeutet „Esau“?* Luzzatto leitet den Namen aus dem Arabischen ab: der Behaarte. Sarna erwägt „der Bedeckte“. Daʿat Mikra nennt neben dieser Erklärung die Raschis, nach der das Kind schon fertig „gemacht“ war. Alter vermutet, dass schon der Erzähler die Bedeutung nicht mehr sicher kannte.
 

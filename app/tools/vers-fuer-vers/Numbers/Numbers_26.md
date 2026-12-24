@@ -55,7 +55,7 @@ Die Stämme stehen in derselben Reihenfolge wie in 1,20–43, nur Manasse und Ef
 **8–11 Von Ruben stammen auch Datan und Abiram, die sich mit Korachs Anhang gegen den Ewigen auflehnten. Die Erde verschlang sie zum Zeichen. Die Söhne Korachs aber starben nicht.**
 Die Liste hält bei den Männern an, deren Linie abbrach (Alter). Erben konnte in dieser Familie nur noch ihr Bruder Nemuel (Ramban). Für Daʿat Mikra klärt der Rückblick die Schuld. Korach steht hier am Rand, die treibende Kraft waren Datan und Abiram. Auch Ibn Esra schließt aus dem Vergleich der Kinder, dass deren Vergehen schwerer wog. Der Netziv unterscheidet die Ziele: Datan und Abiram hassten Mose, die zweihundertfünfzig wollten Gott mit Weihrauch nahe sein und ließen sich von ihnen missbrauchen.
 - *Wie starb Korach?* Nach V. 10 wurde er mit ihnen verschlungen. Der Samaritanus stellt den Satz anders, sodass Korach zu den Verbrannten gehört (Milgrom). Der Netziv führt beides zusammen: Korach verbrannte und wurde danach von der noch offenen Erde aufgenommen. Zur Hauptfrage siehe Kap. 16.
-- *Warum überlebten seine Söhne?* Sie folgten Mose und nicht dem Vater, so der Targum (bei Daʿat Mikra), ähnlich der Netziv. Raschi (bei Daʿat Mikra) lässt sie zunächst beteiligt sein und im letzten Augenblick umkehren. Der Talmud (Sanhedrin 110a, bei Daʿat Mikra) erzählt, dass ihnen in der Tiefe ein Platz bereitet wurde, an dem sie sitzen und singen.
+- *Warum überlebten seine Söhne?* Sie folgten Mose und nicht dem Vater, so das Targum (bei Daʿat Mikra), ähnlich der Netziv. Raschi (bei Daʿat Mikra) lässt sie zunächst beteiligt sein und im letzten Augenblick umkehren. Der Talmud (Sanhedrin 110a, bei Daʿat Mikra) erzählt, dass ihnen in der Tiefe ein Platz bereitet wurde, an dem sie sitzen und singen.
 - *Was wurde aus ihnen?* Tempelsänger und Torwächter (1 Chr 9,19); viele Psalmen tragen ihren Namen, etwa Ps 42 und 44–49. Auch der Prophet Samuel stammt von ihnen ab (Ibn Esra). In Arad fand man eine Schale aus der Königszeit mit der Aufschrift „Söhne Korachs“ (Milgrom, Daʿat Mikra).
 
 **12–14 Simeon: 22.200 Männer.**
@@ -110,7 +110,7 @@ Nach vierzig Jahren und dem Tod einer ganzen Generation fehlen nur 1.820 Mann. F
 - *Zählt die alte oder die neue Generation?* V. 53 nennt „diese“, V. 55 aber die „Stämme ihrer Väter“. Daʿat Mikra stellt drei Ansichten der Weisen dar (Bava Batra 117).
   - Rabbi Joschija: Das Land gehört denen, die aus Ägypten zogen. Die Lebenden erhalten es als ihre Erben.
   - Rabbi Jonatan: Es gehört denen, die einziehen. Ihre Anteile fallen aber noch einmal an die Väter zurück, die in der Wüste starben, und werden von ihnen neu vererbt. Hatte ein Bruder einen Sohn und der andere zehn, so entstehen elf Teile, und jede der beiden Familien bekommt fünfeinhalb.
-  - Rabbi Simeon ben Elasar: Beide Generationen haben Anspruch; mancher bekommt einen Teil für sich und einen als Erbe seines Vaters.
+  - Rabbi Schimon ben Elasar: Beide Generationen haben Anspruch; mancher bekommt einen Teil für sich und einen als Erbe seines Vaters.
   - Milgrom schließt aus Jos 17,5–6, dass die zweite Zählung maßgebend war, denn Zelofchads Töchter erhielten ebenso große Anteile wie ihre Onkel.
 
 **55–56 „Doch durch das Los soll das Land verteilt werden. Nach dem Los wird das Erbe zwischen Groß und Klein verteilt.“**

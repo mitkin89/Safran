@@ -51,13 +51,13 @@ Er glaubt, Jakob sei auf dem Weg zu ihm (Sarna), und bietet an, sich dessen Temp
 **13 Jakob verweist auf Kinder und Tiere.**
 Hartes Treiben würde das Kleinvieh töten und den Rindern schaden (Luzzatto, nach Ramban). Jakob zieht sich zugleich vorsichtig zurück, denn er traut dem Frieden noch nicht ganz (Sarna).
 
-**14 Jakob will langsam nachkommen, „bis nach Seir“.**
+**14 Jakob will langsam nachkommen, „bis nach Seïr“.**
 - *Meint er das ernst?* Nein, sagt Luzzatto, er vertraut Esau nicht. Auch Alter und Sarna halten die Zusage für Taktik. Daʿat Mikra verteidigt Jakob: Der Besuch ist nur verschoben, weil Gott ihm die Rückkehr ins eigene Land befohlen hat. Der Midrasch sagt: Die Zusage steht noch aus und wird in messianischer Zeit eingelöst, wenn Retter hinaufziehen, um über Esaus Gebirge zu richten (Ob 21; Daʿat Mikra verweist darauf). Grumet hat Verständnis für die Ablehnung: Kaum ist Jakob Laban entkommen, da will er nicht in Esaus Haus aufgehen, und sein Weg führt ins verheißene Land. Dass er den Grund verschweigt, zeigt für Grumet aber, dass seine Wandlung noch nicht abgeschlossen ist.
 
 **15 Auch eine Begleitmannschaft lehnt er ab.**
 Dahinter steht weiterhin Misstrauen (Alter). Mit der Anrede „mein Herr“, seinem letzten Wort an Esau, will Jakob auch altes Unrecht gutmachen (Daʿat Mikra).
 
-**16 Esau kehrt nach Seir zurück.**
+**16 Esau kehrt nach Seïr zurück.**
 Die Brüder trennen sich in Frieden, ähnlich wie Abraham und Lot (Daʿat Mikra). Gemeinsam erscheinen sie erst wieder an Isaaks Grab (35,29).
 
 **17 Jakob zieht nach Sukkot und baut dort ein Haus.**

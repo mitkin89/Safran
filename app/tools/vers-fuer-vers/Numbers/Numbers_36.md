@@ -76,7 +76,7 @@ Sie hätten im ganzen Stamm wählen können und nahmen Vettern. Zur Reihenfolge 
 **13 „Das sind die Gebote und Rechtssatzungen, die der Ewige den Israeliten durch Mose befohlen hat, in den Steppen Moabs am Jordan bei Jericho.“**
 Ein ähnlicher Satz schließt das dritte Buch, dort mit dem Sinai als Ort (Lev 27,34). So hat jeder der beiden großen Lagerplätze seine Unterschrift.
 - *Welche Gebote sind gemeint?*
-  - Alles seit der Ankunft in den Steppen Moabs (22,1): So Daʿat Mikra und an erster Stelle Milgrom. Dazu gehören die Verteilung des Landes, das Erbrecht, die Einsetzung Josuas, die täglichen Opfer und die Festopfer, die Gelübde, die Reinigung der Beute, die Zufluchtsstädte und die Gesetze über das Töten.
+  - Alles seit der Ankunft in den Steppen Moabs (22,1): So Daʿat Mikra und an erster Stelle Milgrom. Dazu gehören die Verteilung des Landes, das Erbrecht, die Einsetzung Josuas, die täglichen Opfer und die Festopfer, die Gelübde, die Reinigung der Beute, die Asylstädte und die Gesetze über das Töten.
   - Nur Kap. 35–36: Das erwägt Milgrom, weil 35,1 denselben Ort nennt und dazwischen auch viel erzählt wird.
   - Ibn Esra zählt die Gesetze über Erbe, Gelübde, Erbtöchter und Bluttaten auf.
   - Für das ganze Buch mit seinen Aufständen und Kriegen passt der Satz nach Alter weniger.

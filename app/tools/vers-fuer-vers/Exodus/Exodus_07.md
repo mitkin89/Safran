@@ -9,7 +9,7 @@ So antwortet Gott auf 6,30, wo Mose über seine schwere Zunge klagt und fragt, w
 - *Warum „Gott“?*
   - Der Pharao galt selbst als Gott. Alter hört deshalb eine Spitze: Wer sich für göttlich hält, bekommt einen „Gott“ über sich gesetzt. Ebenso Sarna: An Moses Vollmacht soll sichtbar werden, wie leer dieser Anspruch ist.
   - Cassuto denkt an ägyptische Gewohnheiten. Der König war es gewohnt, dass Götter ihm durch ihre Propheten etwas ausrichten. So wird ihm auch Mose erscheinen. Vielleicht liegt darin Spott über Götter, die gar nicht reden können.
-  - Daʿat Mikra versteht *elohim* im Anschluss an den Targum als Herrn und Richter. Mose hat Vollmacht über den König.
+  - Daʿat Mikra versteht *elohim* im Anschluss an das Targum als Herrn und Richter. Mose hat Vollmacht über den König.
 
 **2 Mose soll alles sagen, was Gott befiehlt, und Aaron soll es dem Pharao vortragen.**
 Mose spricht zu Aaron, Aaron zum Pharao. Hoffmann leitet daraus eine Regel ab: Auch wo es heißt, Gott habe zu Mose und Aaron gesprochen, erging das Wort unmittelbar nur an Mose. Cassuto verteilt die Rollen anders. Mose selbst sagt vor dem Pharao wenige, entscheidende Worte, und Aaron führt sie aus.

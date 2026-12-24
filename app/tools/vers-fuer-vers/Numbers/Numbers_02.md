@@ -28,7 +28,7 @@ Aaron wird mit angesprochen, weil er und seine Söhne den Leviten von Kehat ihre
 - *Wie sahen die Zeichen aus?* Der Text schweigt, die Überlieferung malt.
   - Farbige Tücher, je Stamm in der Farbe seines Steins auf dem Brustschild des Hohepriesters: So Raschi (bei Ramban) und der Midrasch.
   - Bilder: Bei Ruben ein Mensch, auch die Alraunen aus Gen 30,14, bei Juda ein Löwe, bei Efraim ein Stier, bei Dan ein Adler. Ibn Esra gibt das als alte Überlieferung wieder. Es sind die vier Gesichter der Wesen, die Ezechiel sah. Auch Raschbam nennt Löwe und Stier.
-  - Bilder und Verse: Nach dem Targum Jonathan (bei Daʿat Mikra) trug jede Fahne drei Farben, die Namen der drei Stämme, ein Bild und einen Vers, bei Ruben etwa das „Höre, Israel“. Die Bilder sind zum Teil andere: bei Efraim ein Knabe, bei Dan eine Schlange.
+  - Bilder und Verse: Nach dem Targum Jonatan (bei Daʿat Mikra) trug jede Fahne drei Farben, die Namen der drei Stämme, ein Bild und einen Vers, bei Ruben etwa das „Höre, Israel“. Die Bilder sind zum Teil andere: bei Efraim ein Knabe, bei Dan eine Schlange.
   - Kein Tuch, sondern ein Vermächtnis: Nach dem Midrasch Tanchuma (bei Raschi und Daʿat Mikra) ist das „Zeichen“ die Ordnung, die Jakob seinen Söhnen hinterließ. So wie sie seinen Sarg trugen, lagern nun ihre Nachkommen.
   - Der Netziv denkt praktisch: Neben der großen Fahne des Stammes hatte jedes Vaterhaus eine kleine mit demselben Bild und einer eigenen Nummer.
 

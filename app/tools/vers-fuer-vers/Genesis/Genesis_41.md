@@ -126,7 +126,7 @@ Zum ersten Mal erwähnt die Bibel einen Wagen, hier als Zeichen des Ranges. Ausr
 **44 Ohne Josef soll niemand Hand oder Fuß heben.**
 Das ist bildlich gemeint: Nichts geschieht ohne seine Zustimmung.
 - *„Ich bin Pharao“:* Luzzatto hört eine Abgrenzung, König bleibe Pharao selbst. Alter und Daʿat Mikra erkennen die feierliche Eröffnung eines königlichen Erlasses, ähnlich Sarna.
-- *Warum Hand und Fuß?* Der Targum Onkelos denkt an Waffe und Pferd: Niemand greift ohne Josef zum Schwert oder steigt in den Sattel. Daʿat Mikra schließt sich an und folgert, dass Josef auch für die innere Sicherheit zuständig war. Die Verdächtigung der Brüder als Spione passt dazu.
+- *Warum Hand und Fuß?* Das Targum Onkelos denkt an Waffe und Pferd: Niemand greift ohne Josef zum Schwert oder steigt in den Sattel. Daʿat Mikra schließt sich an und folgert, dass Josef auch für die innere Sicherheit zuständig war. Die Verdächtigung der Brüder als Spione passt dazu.
 
 **45 Josef bekommt einen neuen Namen und eine ägyptische Frau.**
 Ein neuer Name gehört zum neuen Stand (Luzzatto, Daʿat Mikra). Nach Sarna macht er Josef auch äußerlich zum Ägypter, was später wichtig wird, weil die Brüder ihn nicht erkennen dürfen. Das war dort nichts Ungewöhnliches: Ben Ozen, ein Fremder am Hof des 13. Jahrhunderts v., erhielt sogar zwei ägyptische Namen (Sarna). Asenat stammt aus einer angesehenen Familie. On, griechisch Heliopolis, war das Zentrum des Sonnenkults; der Name bedeutet „Säule“. Der dortige Hohepriester trug den Titel „Größter der Seher“ (Sarna).

@@ -16,7 +16,7 @@ Der Satz klingt nach nahem Tod, doch Isaak lebt noch viele Jahre (35,28; Sarna).
 
 **3 Esau soll mit seinen Waffen auf die Jagd gehen.**
 Waffen, Bogen, Feld und zweimal die Jagd: Isaak zählt auf, was ihn an Esau anzieht. Nach Grumet geht es ihm weniger um das Fleisch als um die Jagd, denn sie verkörpert die Kraft, die ihm selbst fehlt.
-- *Welches Gerät ist neben dem Bogen gemeint?* Luzzatto und Sarna verstehen den Köcher für die Pfeile. Daʿat Mikra denkt an eine Waffe am Gürtel und verweist auf den Targum, der „Schwert“ übersetzt.
+- *Welches Gerät ist neben dem Bogen gemeint?* Luzzatto und Sarna verstehen den Köcher für die Pfeile. Daʿat Mikra denkt an eine Waffe am Gürtel und verweist auf das Targum, das „Schwert“ übersetzt.
 - *Zum Hintergrund:* Wild war in Kanaan zur Mittleren Bronzezeit eine übliche Ergänzung der Mahlzeiten. Der Ägypter Sinuhe, der im 20. Jahrhundert v. dort lebte, ließ wie Isaak andere für sich jagen (Kitchen).
 
 **4 Nach dem Essen will Isaak ihn „mit seiner Seele“ segnen.**
@@ -49,7 +49,7 @@ Er fürchtet die Entdeckung und den Fluch. Bedenken gegen die Tat selbst äußer
 - *„Wie einer, der irreführt“:* Das seltene Verb steht sonst nur noch in 2 Chr 36,16. Ibn Esra und Radak leiten es von „umherirren“ ab. Neuere Wörterbücher nehmen eine eigene Wurzel mit der Bedeutung „spotten“ an, die in der Chronikstelle gut passt; dann fürchtet Jakob, als Spötter dazustehen. Grumet folgt der ersten Ableitung und denkt an das Umherirren, das von Abraham, Hagar und Josef erzählt wird (20,13; 21,14; 37,15), von Isaak aber nie. Ihn in die Irre zu führen hieße demnach, ihm das zu nehmen, was ihn ausmacht.
 
 **13 Rebekka nimmt den möglichen Fluch auf sich.**
-Ihre Zuversicht stützt sich auf das Gotteswort aus der Schwangerschaft (Sarna; ebenso Raschbam bei Daʿat Mikra). Der Targum lässt sie ausdrücklich sagen, eine Prophezeiung schließe den Fluch aus.
+Ihre Zuversicht stützt sich auf das Gotteswort aus der Schwangerschaft (Sarna; ebenso Raschbam bei Daʿat Mikra). Das Targum lässt sie ausdrücklich sagen, eine Prophezeiung schließe den Fluch aus.
 
 **14 Jakob holt die Tiere, und sie kocht.**
 Drei kurze Verben folgen dicht aufeinander.
@@ -98,7 +98,7 @@ Für Sarna ist auch das eine Prüfung, denn er kennt den Geschmack von Esaus Ger
 
 **27 Der Geruch der Kleider überzeugt ihn, und er segnet.**
 Jetzt wird klar, wozu die Kleider nötig waren: Rebekka hat auch mit dem Geruchssinn gerechnet (Alter). Der Jäger riecht nach Feld, der Hirte nach Vieh (Sarna). Vom Duft des Feldes geht Isaak zum Wunsch nach fruchtbarem Land über (Luzzatto). Grumet versteht den Augenblick anders als eine Beweisführung: Die Tatsachen widersprechen einander, da gibt der Geruch, der starke Gefühle weckt, den Ausschlag.
-- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Der Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Morija. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (Mi 3,12).
+- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Das Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Morija. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (Mi 3,12).
 
 **28 Er wünscht Tau, fruchtbaren Boden, Korn und Wein.**
 Im Sommer fällt kein Regen, daher ist der Tau für die Pflanzen lebenswichtig (Sarna, ähnlich Luzzatto). Das gilt besonders im Negev, wo Isaak lebt (Daʿat Mikra). Der jüdische Gottesdienst hat diese Bitte bewahrt: Zu Beginn der trockenen Zeit, am ersten Tag von Pessach, betet man um Tau (Sarna).
@@ -131,7 +131,7 @@ Diesmal fehlt in der Frage „mein Sohn“. Esau stellt gerade dieses Wort an de
 Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto nach seinem Schüler J. Jare). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). „Laut und bitter“ schreit in der Bibel sonst nur noch Mordechai (Est 4,1; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esau (Sarna).
 
 **35 „Dein Bruder kam mit List und nahm deinen Segen.“**
-Isaak spricht den Betrug aus. Der Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.
+Isaak spricht den Betrug aus. Das Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.
 - *Wie urteilt die Tora über die Täuschung?* Sie sagt es hier nicht. Die Ausleger lesen das Urteil aus dem, was folgt.
   - Sarna: Der Segen gilt rechtlich, die Tat bleibt verwerflich. Was er dem blinden Vater antat, widerfährt ihm selbst im Dunkel der Hochzeitsnacht durch Laban. Seine Klage „Warum hast du mich betrogen?“ (29,25) hat dieselbe Wurzel wie hier „List“. Seine Söhne täuschen ihn mit Josefs Kleid. Am Ende nennt er seine Jahre „wenig und böse“ (47,9), während Abraham und Isaak alt und satt an Tagen sterben. Erwählt ist er durch das Gotteswort (25,23), nicht durch die List.
   - Daʿat Mikra ergänzt Labans Antwort: Bei uns gibt man nicht die Jüngere vor der Erstgeborenen (29,26). Auch Rebekka zahlt einen Preis, denn sie sieht den Sohn wohl nie wieder. Durch die Leiden in der Fremde wird Jakob geläutert. Die List selbst steht in einer Reihe mit denen Abrahams und Isaaks in Gerar, ist ihnen aber nicht gleichzusetzen: Daʿat Mikra erinnert an das Verbot, einem Blinden ein Hindernis hinzulegen (Lev 19,14), das die Weisen auf jeden Ahnungslosen beziehen.

@@ -1,7 +1,7 @@
 """Baut die Kommentare „Vers für Vers (KI-Entwurf) on …“ aus den Markdown-Kapiteln in tools/vers-fuer-vers/<Buch>/.
 
 Aufruf (im Ordner app): python3 tools/vers-fuer-vers/build.py && node tools/ownlinks/build.js --only "Vers für Vers (KI-Entwurf) on Genesis"
-(ebenso für „… on Exodus“, „… on Leviticus“ und „… on Numbers“).
+(ebenso für „… on Exodus“, „… on Leviticus“, „… on Numbers“ und „… on Deuteronomy“).
 Korrekturen gehören in die Markdown-Dateien, nicht in die JSON-Datei."""
 import hashlib, html, json, os, re
 
@@ -13,6 +13,7 @@ BOOKS = {
     'Exodus': 'KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert)',
     'Leviticus': 'KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert)',
     'Numbers': 'KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert)',
+    'Deuteronomy': 'KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)',
 }
 
 
