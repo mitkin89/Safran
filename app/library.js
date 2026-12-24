@@ -542,7 +542,7 @@
     });
     document.addEventListener('scroll', hideH, true); document.addEventListener('mousedown', hideH, true);
   }
-  const portraitOf = t => { const s = String(t || '').toLowerCase(); return (window.PORTRAITS || []).find(p => p.match && p.img && s.includes(String(p.match).toLowerCase())) || null; };
+  const portraitOf = t => { const s = String(t || '').toLowerCase(); if (/ki-(?:zusammenfassung|entwurf)/.test(s)) return null; /* nennt mehrere Ausleger, stammt von keinem */ return (window.PORTRAITS || []).find(p => p.match && p.img && s.includes(String(p.match).toLowerCase())) || null; };
   function versionInterlinear(v){
     const available=interlinearUI.availableSources,t=v.versionTitle||'',name=ilName(t);
     return !!(name&&available.includes(name)||/^Tanakh:? The Holy Scriptures,? published by JPS/.test(t)&&available.includes('JPS1985')||/^Westminster/.test(t)&&available.length||v.rel===ilLxxVer(view.group)?.rel&&available.includes('LXX')||t==='Qumran-Rollen (ETCBC DSS)'&&available.includes('Qumran')||v.kind==='he'&&/^Samaritanischer Pentateuch/.test(t)&&available.includes('Samaritan')||v.language==='Syriac'&&/^ETCBC Peshitta/.test(t)&&available.includes('Peshitta'));
