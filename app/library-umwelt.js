@@ -1,0 +1,76 @@
+// Verweise auf altorientalische Texte in Kommentaren: „ANET 321“ und „COS 2.28“ führen zum COS-Text im Reiter „ANET“ (Seiten nach der Konkordanz in anet-data.js);
+// in „Vers für Vers“ auch die Namen bekannter Texte (Gesetze Hammurabis, Gilgamesch …). Dazu die Bilder zu „Vers für Vers“ (vfv-bilder.js).
+window.LibraryUmwelt = (() => {
+'use strict';
+const ANET = /\bANET(?:S|[²³]|[23](?=[\s,]))?[,:]?\s*(?:(?:pp?|S)\.\s*)?(\d{1,3})(?!\d)[a-dA-D]?(?:\s*[-–]\s*(\d{1,3})(?!\d))?/g, COS = /\bCOS\s+(?:(\d)\.(\d{1,3}[A-Z]?)|(I{1,3}|IV)[,:]?\s*(?:Nr\.|no\.)\s*(\d{1,3}[A-Z]?))(?![\d])/g;
+// [Muster, COS-Nummer, Bedingung für den Absatz]: ohne Bedingung ist der Name eindeutig
+const LAW = /§|Gesetz|Kodex|Recht/, NAMES = [
+  [/Enuma Elisch/, '1.111'], [/Gilgamesch/, '1.132'], [/Atrahasis/, '1.130'], [/Adapa/, '1.129'], [/Aqhat/, '1.103'], [/\bKeret\b/, '1.102'], [/Baal-Epos/, '1.86'],
+  [/Hammurabis?\b/, '2.131', LAW], [/Eschnunna/, '2.130', LAW], [/Lipit-Ischtar/, '2.154', LAW], [/Ur-Nammu/, '2.153', LAW], [/hethitische[nrs]? (?:Gesetz|Recht)\w*/i, '2.19'], [/mittelassyrische[nrsm]? (?:Gesetz|Recht)\w*/i, '2.132'],
+  [/Mescha\b/, '2.23', /Moab/], [/Schiloach-(?:Tunnel|Inschrift)|Siloam/, '2.28'], [/Kalender von Geser/, '2.85'], [/Kuntillet Adschrud/, '2.47A', /Inschrift|Krug|Krüge|segne/], [/Ketef Hinnom/, '2.83'], [/Deir Alla/, '2.27', /Bileam/], [/Tel Dan/, '2.39', /Inschrift|Stele/],
+  [/Merenptahs?/, '2.6', /Stele|Inschrift|Siegesinschrift/], [/Sinuhe/, '1.38'], [/zwei Brüdern/, '1.40', /ägypt/i], [/Amenemope/, '1.47'], [/Anastasi VI\b/, '3.5'], [/Anastasi V\b/, '3.4'], [/Hymnus an den Sonnengott/, '1.28', /Echnaton/],
+  [/Sfire/, '2.82'], [/Asarhaddons? /, '4.36', /Vertr[aä]g/], [/Assurniraris/, '4.34', /Vertr[aä]g/], [/Idrimi/, '1.148'], [/Mursilis?/, '1.60', /Gebet|Pest|Seuche/], [/Sargons? von Akkad/, '1.133', /Korb|Körbchen|Kästchen|Schilf/], [/Mutter des babylonischen Königs Nabonid/, '1.147'], [/assyrische[nr]? Königsliste/i, '1.135'], [/Javne-Jam|Mezad Chaschavjahu/, '3.41'],
+];
+const ROMAN = { I: 1, II: 2, III: 3, IV: 4 };
+const spans = s => [...String(s || '').matchAll(/(\d+)(?:\s*-\s*(\d+))?/g)].map(m => [+m[1], +(m[2] || m[1])]);
+let index = null;
+// COS-Texte zu einer ANET-Seite; bei einem Bereich zuerst die Texte, die genau dort stehen, dann die engeren vor den weiteren
+function byPage(docs, from, to = from) {
+  if (to < from) to = +(String(from).slice(0, -String(to).length) + to); // „60–2“ = 60–62
+  index ||= Object.entries(docs).flatMap(([id, d]) => spans(d[3]).map(x => [id, ...x]));
+  const best = new Map();
+  for (const [id, a, b] of index) if (a <= to && b >= from) { const d = Math.abs(a - from) + Math.abs(b - to); if (!best.has(id) || best.get(id) > d) best.set(id, d); }
+  const l = [...best].sort((x, y) => x[1] - y[1]); return (to > from && l.length && !l[0][1] ? l.filter(x => !x[1]) : l).map(x => x[0]);
+}
+// Fundstellen in einem Textstück: [Anfang, Ende, COS-Nummern]
+function literal(text, docs) {
+  const out = [];
+  for (const m of text.matchAll(ANET)) { const ids = byPage(docs, +m[1], m[2] ? +m[2] : +m[1]); if (ids.length) out.push([m.index, m.index + m[0].length, ids.slice(0, 5)]); }
+  for (const m of text.matchAll(COS)) { const id = m[1] ? m[1] + '.' + m[2] : ROMAN[m[3]] + '.' + m[4], hit = docs[id] ? [id] : Object.keys(docs).filter(k => k.startsWith(id) && /^[A-Z]$/.test(k.slice(id.length))).sort().slice(0, 5); if (hit.length) out.push([m.index, m.index + m[0].length, hit]); }
+  return out.sort((a, b) => a[0] - b[0]);
+}
+// Namen in „Vers für Vers“: je Absatz jeder Text einmal
+function named(text, para, seen) {
+  const out = [];
+  for (const [re, id, cond] of NAMES) { if (seen.has(id) || (cond && !cond.test(para))) continue; const m = re.exec(text); if (!m || out.some(o => m.index < o[1] && m.index + m[0].length > o[0])) continue; seen.add(id); out.push([m.index, m.index + m[0].trimEnd().length, [id]]); }
+  return out.sort((a, b) => a[0] - b[0]);
+}
+function create(host) {
+  const { esc, t } = host, $$ = s => host.$$(s), docs = () => window.ANET_DATA && window.ANET_DATA.docs;
+  const need = () => docs() ? Promise.resolve() : window.loadScript('anet-data.js', () => window.ANET_DATA);
+  const tip = id => { const d = docs() && docs()[id]; return `COS ${id}${d ? ' · ' + d[0] + (d[3] ? ' · ANET ' + d[3] : '') : ''}`; };
+  function wrap(node, hits) {
+    const s = node.nodeValue, f = document.createDocumentFragment(); let at = 0;
+    for (const [a, b, ids] of hits) {
+      f.append(s.slice(at, a)); const l = document.createElement('a'); l.className = 'umRef'; l.dataset.cos = ids[0]; l.title = tip(ids[0]); l.textContent = s.slice(a, b); f.append(l); at = b;
+      if (ids.length > 1) for (const id of ids) { const c = document.createElement('a'); c.className = 'umRef umMore'; c.dataset.cos = id; c.dataset.l = id; c.title = tip(id); c.setAttribute('aria-label', tip(id)); f.append(c); } // Zahl nur als Zeichen (CSS): der kopierte Text bleibt der des Kommentars
+    }
+    f.append(s.slice(at)); node.replaceWith(f);
+  }
+  function walk(root, find) {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), ns = [];
+    while (w.nextNode()) if (!w.currentNode.parentElement.closest('a, button, figure')) ns.push(w.currentNode);
+    for (const n of ns) { const h = find(n.nodeValue); if (h.length) wrap(n, h); }
+  }
+  function mark() {
+    const cs = $$('#cmtBody .cmt').filter(c => !c.dataset.um && /\b(?:ANET|COS)/.test(c.textContent)); if (!cs.length) return;
+    need().then(() => { for (const c of cs) if (!c.dataset.um) { c.dataset.um = '1'; for (const ct of c.querySelectorAll('.ct')) walk(ct, s => /ANET|COS/.test(s) ? literal(s, docs()) : []); } }).catch(() => {});
+  }
+  // „Vers für Vers“: Absätze sind schon getrennt (library-schlagworte.js); segs = [[Element, Text]]
+  function paragraphs(segs, book, chap) {
+    for (const [el, text] of segs) if (!el.dataset.um) { el.dataset.um = '1'; const seen = new Set(); walk(el, s => named(s, text, seen)); }
+    const pics = ((window.VFV_BILDER || {})[book] || {})[chap]; if (!pics) return;
+    for (const p of pics) {
+      const seg = segs.find(([, text]) => text.replace(/^[\s•◦–·]+/, '').startsWith(p.a)); if (!seg || seg[0].querySelector('figure')) continue;
+      const g = document.createElement('figure'); g.className = 'vfBild';
+      g.innerHTML = `<img src="vfv-bilder/${encodeURIComponent(p.f)}" alt="${esc(p.t)}" loading="lazy"><figcaption>${esc(p.t)}<small>${p.l ? esc(p.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(p.l)}">${m}</a>`) : esc(p.q)} · <a class="anExt" data-url="${esc(p.u)}">${esc(t('Quelle'))}</a></small></figcaption>`;
+      seg[0].append(g);
+    }
+  }
+  document.addEventListener('safran:commentary', mark);
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a.umRef'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.show('cos:' + a.dataset.cos); }, true);
+  return { mark, paragraphs };
+}
+return { create, byPage, literal, named, NAMES };
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = window.LibraryUmwelt;
