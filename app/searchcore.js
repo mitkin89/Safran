@@ -5,6 +5,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const R = require('./reader');
 const S = require('./search');
+const { varianten } = require('./namen-varianten');
 const SefOrder = require('./order');
 const Morph = require('./morph');
 const GMorph = require('./gmorph');
@@ -194,10 +195,15 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
   const usesBhsa = syntax && (syntax.pattern || syntax.bhsa.domain || syntax.bhsa.relation);
   const bhsaIndex = usesBhsa ? await (params.bhsaFile ? BHSA.readIndex(params.bhsaFile) : BHSA.readBundled()) : null;
   const terms = [query, ...extra].filter(t => String(t || '').trim());
-  const advanced = multi || terms.length > 1 || fuzzy || exact || /[*?]/.test(query); // exact: genau dieses Wort (Wortvergleich, keine Vorsilben, keine anderen Formen)
+  // Namen in anderer Schreibweise mitsuchen (Kain – Kajin); in Anführungszeichen, unscharf oder mit Platzhaltern nicht
+  const auch = w => params.parse && !fuzzy && !/[*?]/.test(w) ? varianten(S.fold(R.normalize(w)).trim()) : [], names = [];
+  for (const u of units) if (!u.quoted) for (const w of u.words) { const v = auch(w); if (v.length && !names.some(x => x.w === w)) names.push({ w, auch: v }); }
+  const single = units.length === 1 && !multi && names.length;
+  const advanced = multi || single || terms.length > 1 || fuzzy || exact || /[*?]/.test(query); // exact: genau dieses Wort (Wortvergleich, keine Vorsilben, keine anderen Formen)
   const words = multi
-    ? units.map(u => ({ seq: u.words, partial: partial && !u.quoted && !exact })) // Wortfolge in Anführungszeichen: immer ganze Wörter
+    ? units.map(u => ({ seq: u.words, partial: partial && !u.quoted && !exact, names: !u.quoted && names.length > 0 })) // Wortfolge in Anführungszeichen: immer ganze Wörter
       .concat(extra.flatMap(t => String(t).split(/[\s\u05BE]+/).filter(Boolean)))
+    : single ? [{ seq: units[0].words, partial: partial && !exact, names: true }].concat(extra.flatMap(t => String(t).split(/[\s\u05BE]+/).filter(Boolean)))
     : terms.flatMap(t => String(t).split(/[\s\u05BE]+/).filter(Boolean)); // „עיר דוד“ = zwei Wörter (ein Suchwort mit Leerzeichen würde sonst nie als Wort gefunden)
   const matcher = advanced ? S.makeMatcher({ terms: words, fuzzy, prefix: exact ? false : prefix, distance, ordered }) : null;
   // „Ganze Wörter“: Suchwort muss ein ganzes Wort sein (Satzzeichen davor/danach sind erlaubt), hebräische Vorsilben (ו ה ב כ ל מ ש …) davor ebenfalls
@@ -209,12 +215,12 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
   const list = SefOrder.sortTitles(entries.filter(e => (syntaxOn ? TanakhSyntax.supports(e) : gramOn ? TanakhSyntax.supports(e) : !skip(e))), e => e.title); // Treffer in der Reihenfolge wie auf Sefaria
 
   const need = e => !!(lemMatcher && (isMorph(e) || isLxx(e))), pair = w => w.seq?.length === 2 && !fuzzy && !w.partial && /^[\u05d0-\u05ea]$/.test(S.fold(w.seq[1])) && !/[*?]/.test(w.seq[0]),
-    atoms = matcher ? words.flatMap(w => typeof w === 'string' ? [{ w, partial: false }] : pair(w) ? [{ w: w.seq.join('~'), paar: w.seq }] : w.seq.map(x => ({ w: x, partial: !!w.partial }))) : [{ w: q }];
+    atoms = matcher ? words.flatMap(w => typeof w === 'string' ? [{ w, partial: false }] : pair(w) ? [{ w: w.seq.join('~'), paar: w.seq }] : w.seq.map(x => ({ w: x, partial: !!w.partial, names: !!w.names }))) : [{ w: q }];
   const pre = !source || gramOn ? null : await source({
     list, perFile, limit, countAll, onProgress, isCancelled, allein: atoms.length === 1 && !/[^\p{L}\p{N}*?~]/u.test(atoms[0].w) && (!!matcher || S.fold(q) === q),
     // Lemma-Suche: Texte mit Wortbestimmung ganz lesen – außer das Suchwort hat eine andere Schrift, dann gibt es dort keinen Treffer
     ganz: e => need(e) && (isLxx(e) ? /[\u0370-\u03ff\u1f00-\u1fff*?]/.test(query) : /[\u05d0-\u05ea*?]/.test(query)), nie: need,
-    teile: atoms.map(a => { if (a.paar) { const [m1, m2] = a.paar.map(x => S.makeMatcher({ terms: [x], prefix: exact ? false : prefix })); return { w: a.w, paar: true, test: v => { const [x, y] = v.split('~'); return !!m1(x) && !!m2(y); } }; } const m = matcher && S.makeMatcher({ terms: [{ seq: [a.w], partial: a.partial }], fuzzy, prefix: exact ? false : prefix }), lit = S.fold(a.w); return { w: a.w, fuzzy: !!matcher && fuzzy, test: m ? v => !!m(v) : preRe ? v => lit !== a.w || preRe.test(v) : () => true }; }),
+    teile: atoms.map(a => { if (a.paar) { const [m1, m2] = a.paar.map(x => S.makeMatcher({ terms: [x], prefix: exact ? false : prefix })); return { w: a.w, paar: true, test: v => { const [x, y] = v.split('~'); return !!m1(x) && !!m2(y); } }; } const m = matcher && S.makeMatcher({ terms: [{ seq: [a.w], partial: a.partial, names: a.names }], fuzzy, prefix: exact ? false : prefix }), lit = S.fold(a.w); return { w: a.w, auch: a.names ? auch(a.w) : [], fuzzy: !!matcher && fuzzy, test: m ? v => !!m(v) : preRe ? v => lit !== a.w || preRe.test(v) : () => true }; }),
   });
   const results = [];
   const syntaxCoverage=syntax?{books:[],unreadable:[],advanced:!!syntax.pattern,readings:{macula:'qere',bhsa:usesBhsa?'ketiv':null},alignmentIssues:(bhsaIndex?.alignment?.rejected||[]).filter(r=>list.some(e=>e.title===r.book))}:null;
@@ -346,7 +352,7 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
     await new Promise(r => setImmediate(r)); // andere Aufgaben (z. B. Abbrechen) dürfen dazwischen
   }
   return {
-    ...(pre?.rund ? { approx: true } : {}), results, scanned, total: list.length, truncated, capped, cancelled: isCancelled(),
+    ...(pre?.rund ? { approx: true } : {}), ...(names.length ? { names } : {}), results, scanned, total: list.length, truncated, capped, cancelled: isCancelled(),
     ...(syntaxCoverage?{syntaxCoverage:{...syntaxCoverage,incomplete:truncated||isCancelled()||syntaxCoverage.unreadable.length>0}}:{}),
     dist: [...dist.values()],
     stats: SefOrder.sortTitles([...stats.entries()].map(([title, n]) => ({ title, n })), x => x.title),

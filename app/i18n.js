@@ -2273,6 +2273,7 @@
     'Wortvergleich dieses Abschnitts mit „{}“ (': 'Word comparison of this section with “{}” (', 'nur dort': 'only there', 'nur in deinem Text': 'only in your text',
     // Zusammengesetzte Meldungen (im Code mit I18N.t gebaut)
     '{#} Treffer in {#} {} ({#} von {#} Dateien durchsucht)': '{} matches in {} {} ({} of {} files searched)', 'Buch': 'book', 'Büchern': 'books',
+    'Auch gesucht: {}': 'Also searched: {}', 'Nur eingegebene Schreibweise': 'Only the spelling entered',
     '– abgebrochen': '– cancelled', '– bei 1000 angezeigten Treffern gestoppt, bitte genauer suchen': '– stopped at 1000 displayed matches, please narrow the search',
     '– je Buch werden die ersten 25 gezeigt; ein Klick auf den Buchnamen oben zeigt alle': '– the first 25 per book are shown; click a book name above to show all',
     'keiner gewählt – alle {#} auf {} werden gezeigt': 'none selected – all {} in {} are shown', 'keiner auf {} vorhanden': 'none available in {}',

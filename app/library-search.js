@@ -467,6 +467,13 @@ window.LibrarySearch = (() => {
         + (res.excludedWithoutLemma ? ' · ' + I18N.t('{} Fassungen ohne nutzbare Lemma-Zuordnungen ausgeschlossen.', res.excludedWithoutLemma) : '')
         + (res.crossLanguage ? ' · ' + I18N.t('Entsprechungen aus Wortzuordnungen; getrennt von den Vorkommenszahlen.') : '')
         + (res.errors ? ' · ' + I18N.t('{} Dateien konnten nicht gelesen werden', res.errors) : '');
+      if (res.names?.length) { // Namen: auch andere Schreibweisen gesucht (namen-varianten.js); ein Klick sucht nur die eingegebene
+        const up = w => w[0].toUpperCase() + w.slice(1), p = document.createElement('span'), b = document.createElement('button');
+        p.className = 'sNames'; p.textContent = ' · ' + I18N.t('Auch gesucht: {}', res.names.flatMap(x => x.auch).map(up).join(', ')) + ' ';
+        b.type = 'button'; b.className = 'apMoreB'; b.id = 'sNamesOff'; b.textContent = I18N.t('Nur eingegebene Schreibweise');
+        b.onclick = () => { const f = $('#sq'); f.value = f.value.split(/\s+/).filter(Boolean).map(w => res.names.some(x => w.toLowerCase().includes(x.w.toLowerCase())) && !/["„“”]/.test(w) ? `"${w}"` : w).join(' '); manualFind(); };
+        p.append(b); $('#sInfo').append(p);
+      }
       if (res.concordance) $('#sLemmaCoverage').innerHTML = concordanceCoverageHtml(res);
       sSumState = { res, onlyTitle, n: 40 };
       renderSum();

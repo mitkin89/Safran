@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Search finds other spellings of names:** *Kain* also finds *Kajin*, *Hiob* finds *Ijob*, *Mose* finds *Mosche* and *Moscheh* (about 210 names, read off the German Bible editions). The spellings searched are shown; quotation marks search only the one entered.
 - **Jerusalem Talmud word by word (Seder Zeraim):** Guggenheimer’s English translation under the Hebrew text in all eleven tractates. All eleven tractates have been read segment by segment and corrected.
 - **Goldschmidt’s Talmud corrected from the printed book:** 18,180 segments of the Sefaria text in all 37 tractates (misread, missing and split words, spacing, broken markup), both in the normal view and in the word-by-word view. Tractates already downloaded are corrected at the next start.
 - **New commentary “Vers für Vers (KI-Entwurf)” on Genesis (in German):** a short summary of what modern commentators say on each of the 1,533 verses (Luzzatto, Daʿat Mikra, Alter, Sarna; Cassuto on Genesis 1:1–13:5; K. A. Kitchen on the historical background), in its own words and with every interpretation named. Written with AI, checked against the sources by further AI passes, not yet edited by a person; its name says so. It appears in the commentary column of Genesis.
