@@ -3,12 +3,13 @@
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const root = path.join(__dirname, '..'), T = require('../tools/vers-fuer-vers/schlagworte.cjs');
 const ctx = { window: {} }; vm.createContext(ctx);
-for (const f of ['schlagworte-data.js', 'library-schlagworte.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx);
+for (const f of [...T.BOOKS.map(b => `schlagworte-${b}.js`), 'library-schlagworte.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx);
 const D = ctx.window.VFV_TAGS, S = ctx.window.LibrarySchlagworte, F = o => ({ tags: new Set(), name: -1, q: '', ...o }), key = k => D.tags.findIndex(t => t[0] === k);
 
 test('Datei ist aus den aktuellen Kapiteln gebaut, jeder Absatz hat einen Eintrag', () => {
   const r = T.build(); assert.deepEqual(r.missing, []);
-  assert.equal(fs.readFileSync(path.join(root, 'schlagworte-data.js'), 'utf8'), r.js, 'node tools/vers-fuer-vers/schlagworte.cjs ausführen');
+  for (const b of T.BOOKS) assert.ok(fs.readFileSync(path.join(root, `schlagworte-${b}.js`), 'utf8') === r.files[`schlagworte-${b}.js`], 'node tools/vers-fuer-vers/schlagworte.cjs ausführen');
+  assert.deepEqual(T.BOOKS.map(b => Object.keys(D.books[b]).length), [50, 40, 27, 36]);
 });
 test('höchstens drei bis vier Schlagworte je Einheit, höchstens drei Diskussionsfragen je Kapitel', () => {
   for (const [b, cs] of Object.entries(D.books)) for (const [c, vs] of Object.entries(cs)) {

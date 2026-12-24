@@ -10,15 +10,15 @@ c050b42458	ort
 053c57ff0a	ort
 b0a3e80e27	person
 a2b7390975	
-4515cff3fb	ort
-372e821e19	arch,hist
-30c767d2fd	hist
+4515cff3fb	ort,arch
+372e821e19	arch,hist,tradition
+30c767d2fd	hist,ort
 878354db3d	ort,arch
 c5160b55d8	hist
 ccd1f897c9	midrasch
-fcfd023c20	sprache,orient
+fcfd023c20	sprache,orient,krieg
 8673c5580b	krieg
-9211773d07	ethik
+9211773d07	ethik,krieg
 e827e094f4	sprache
 683c4d42b8	hist
 81a19efefd	hist
@@ -39,20 +39,20 @@ bebd6a8bae	ethik,frage,wunder
 fa8c2966b3	midrasch,ethik
 ecd9c8b44b	wunder
 2b410c84cb	wunder
-3d8948244b	wunder
+3d8948244b	wunder,midrasch
 67b0a6ddd5	wunder,ethik
 1dcfdabfdf	wunder
 ede0658332	
-c9cfbafbf4	aufbau
+c9cfbafbf4	aufbau,midrasch
 81e425be9b	
 963c90db85	ethik
 116a151111	
-a4ef8c5e31	tradition,kult
+a4ef8c5e31	tradition,kult,hist
 850320a6c3	arch
-3aff7dc89a	orient
-5769976461	orient
+3aff7dc89a	orient,wunder
+5769976461	orient,wunder
 5e6f382b03	orient
-5977d3224d	orient
+5977d3224d	orient,arch
 f328253935	arch
 214aebb706	orient
 624151e376	ort
@@ -74,13 +74,13 @@ a5ab3044f6
 a547bdb40c	
 a37d8b8706	
 eacc8f4ab0	
-7e9935761a	sprache
+7e9935761a	sprache,midrasch
 d016104c2d	sprache,ort
 767e9534e2	aufbau
 da496f72af	ethik
 477f463862	
-1a9891cc36	
-e62e0122a6	
+1a9891cc36	wunder
+e62e0122a6	midrasch
 afabec5beb	aufbau
 7ace1015ae	orient
 9f31557eb3	
@@ -103,7 +103,7 @@ acfa1d4047	arch,midrasch
 c7cb0e0fc0	person,krieg
 e64729c48d	midrasch,halacha,krieg
 6dd0c9aea6	aufbau
-153981324d	
+153981324d	krieg
 77a33db13c	
 918f1abc47	ort
 a75bf7e60a	ort
@@ -117,7 +117,7 @@ ad47afe441
 8af5bc94dd	ethik,midrasch,frage,krieg
 bbf41113db	sprache
 578e39ba3d	hist,arch
-280ba219c2	arch,hist
+280ba219c2	arch,hist,ort
 4826b6abbe	aufbau
 8dff8ac2ba	aufbau
 dec8ae2b95	aufbau
@@ -127,7 +127,7 @@ c898d23788	midrasch
 bcca84e6cb	ethik
 13f8c7a727	orient
 659fa1c6af	aufbau
-d15c427f70	
+d15c427f70	ort
 48d2849688	
 4ef3df044c	
 678b4543c6	
@@ -137,10 +137,10 @@ d75a8b8001	aufbau
 a775ff49d0	
 63eec07ca6	ort
 09d0ce417b	midrasch
-c298e58a32	
+c298e58a32	krieg
 5052319d2f	ort
-228806eb93	
-121b7be997	
+228806eb93	krieg
+121b7be997	krieg
 4003f91f3a	person
 d3cf34236e	midrasch,ethik
 73c37dfdaa	

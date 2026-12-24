@@ -1,6 +1,6 @@
 'use strict';
 // Schlagworte zu „Vers für Vers“: je Absatz/Stichpunkt 0–3 Themen, gespeichert in schlagworte/<Buch>_<Kapitel>.tsv (Kennung des Textes <TAB> Kürzel).
-//   node tools/vers-fuer-vers/schlagworte.cjs                     baut schlagworte-data.js
+//   node tools/vers-fuer-vers/schlagworte.cjs                     baut schlagworte-<Buch>.js (je Buch eine Datei, damit das Handy nur das offene Buch lädt)
 //   node tools/vers-fuer-vers/schlagworte.cjs einheiten Numbers 21  gibt die nummerierten Einheiten zum Verschlagworten aus
 //   node tools/vers-fuer-vers/schlagworte.cjs uebernehmen Numbers 21 <datei>  übernimmt „Nummer <TAB> Kürzel,Kürzel“
 // Ändert sich ein Absatz, passt seine Kennung nicht mehr; der Aufruf nennt solche Einheiten, sie müssen neu verschlagwortet werden.
@@ -8,9 +8,9 @@ const fs = require('node:fs'), path = require('node:path'), crypto = require('no
 const HERE = __dirname, ROOT = path.join(HERE, '..', '..'), DIR = path.join(HERE, 'schlagworte');
 const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers'];
 const TAGS = [['arch', 'Archäologie'], ['hist', 'Geschichte und Datierung'], ['orient', 'Alter Orient'], ['ort', 'Orte und Geografie'], ['sprache', 'Sprache und Wortsinn'],
-  ['aufbau', 'Aufbau und Stil'], ['halacha', 'Halacha'], ['midrasch', 'Midrasch und frühe Auslegung'], ['ethik', 'Glaube und Ethik'], ['wunder', 'Wunder und Natur'],
-  ['krieg', 'Krieg, Frieden, Landrecht'], ['kult', 'Heiligtum und Opfer'], ['person', 'Personen'], ['text', 'Textvarianten'], ['tradition', 'Verteidigung der Tradition'],
-  ['antwort', 'Antwort an Andersgläubige'], ['frage', 'Gute Diskussionsfrage']];
+  ['aufbau', 'Aufbau und Stil'], ['halacha', 'Halacha'], ['midrasch', 'Midrasch und frühe Auslegung'], ['ethik', 'Glaube und Ethik'], ['wunder', 'Wunder, Magie und Natur'],
+  ['prophetie', 'Prophetie und Zukunft'], ['krieg', 'Land, Krieg und Frieden'], ['kult', 'Heiligtum und Opfer'], ['person', 'Personen'], ['text', 'Textvarianten und Schreibweise'], ['tradition', 'Verteidigung der Tradition'],
+  ['antwort', 'Antwort an Andersgläubige und Kritiker'], ['frage', 'Gute Diskussionsfrage']];
 // Ausleger werden am Namen erkannt. „Alter“ (Robert Alter) nur ohne Artikel davor, sonst ist das Lebensalter gemeint.
 const NAMES = [['Daʿat Mikra', /Daʿat Mikra/], ['Milgrom', /Milgrom/], ['Luzzatto', /Luzzatto/], ['Hoffmann', /Hoffmann/], ['Cassuto', /Cassuto/], ['Sarna', /Sarna(?!i)/],
   ['Alter', /(?<!\b(?:[Dd]as|[Dd]em|[Dd]es|[Vv]om|[Ii]m|[Hh]ohe[sm]?|ins|[Ee]in|[Ii]hr|[Ss]ein|[Ii]hrem|[Ss]einem|[Hh]ohes) )\bAlter\b(?! von| der)/], ['Propp', /Propp/], ['Kitchen', /Kitchen/], ['Grumet', /Grumet/], ['Leibtag', /Leibtag/],
@@ -47,7 +47,8 @@ function build() {
       return [u.l, inline(u.t), (g.get(id(u.t)) || []).map(k => { const i = keys.indexOf(k); if (i < 0) throw Error('Unbekanntes Schlagwort: ' + k); return i; }), NAMES.flatMap((n, i) => n[1].test(u.t) ? [i] : [])];
     })]);
   }
-  return { js: '// Erzeugt von tools/vers-fuer-vers/schlagworte.cjs – nicht von Hand ändern\nwindow.VFV_TAGS = ' + JSON.stringify(data) + ';\n', missing };
+  const files = {}; for (const b of Object.keys(data.books)) files[`schlagworte-${b}.js`] = `// Erzeugt von tools/vers-fuer-vers/schlagworte.cjs – nicht von Hand ändern\n(window.VFV_TAGS ||= ${JSON.stringify({ tags: data.tags, names: data.names, books: {} })}).books.${b} = ${JSON.stringify(data.books[b])};\n`;
+  return { files, missing };
 }
 if (require.main === module) {
   const [cmd, b, c, f] = process.argv.slice(2);
@@ -57,6 +58,6 @@ if (require.main === module) {
     const bad = us.map((_, i) => i + 1).filter(i => !got.has(i)); if (bad.length) throw Error(`${b} ${c}: ohne Zeile: ${bad.join(', ')}`);
     for (const g of got.values()) for (const k of g) if (!TAGS.some(t => t[0] === k)) throw Error(`${b} ${c}: unbekannt: ${k}`);
     fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(tsv(b, c), us.map((u, i) => id(u.t) + '\t' + got.get(i + 1).join(',')).join('\n') + '\n');
-  } else { const r = build(); fs.writeFileSync(path.join(ROOT, 'schlagworte-data.js'), r.js); if (r.missing.length) console.log('Ohne Schlagwort-Eintrag (Text geändert?):\n' + r.missing.join('\n')); console.log('schlagworte-data.js:', Math.round(r.js.length / 1024), 'KB'); }
+  } else { const r = build(); for (const [n, s] of Object.entries(r.files)) { fs.writeFileSync(path.join(ROOT, n), s); console.log(n + ':', Math.round(s.length / 1024), 'KB'); } if (r.missing.length) console.log('Ohne Schlagwort-Eintrag (Text geändert?):\n' + r.missing.join('\n')); }
 }
 module.exports = { build, chapter, TAGS, BOOKS };

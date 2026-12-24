@@ -1,20 +1,18 @@
 // Schlagworte zu „Vers für Vers“: Absätze und Stichpunkte nach Thema, Ausleger und Text filtern, im Kapitel oder über alle verschlagworteten Kapitel.
-// Daten: schlagworte-data.js (lazy, erzeugt von tools/vers-fuer-vers/schlagworte.cjs aus den Markdown-Kapiteln und den Schlagwort-Listen).
+// Daten: schlagworte-<Buch>.js (lazy, je Buch; erzeugt von tools/vers-fuer-vers/schlagworte.cjs aus den Markdown-Kapiteln und den Schlagwort-Listen).
 window.LibrarySchlagworte = (() => {
 'use strict';
-const SRC = 'schlagworte-data.js', LIMIT = 150;
+const LIMIT = 100;
 const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num' };
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const data = () => window.VFV_TAGS || null;
-let loading = null;
-function load() {
-  if (data()) return Promise.resolve(data());
-  if (!loading) loading = window.loadScript(SRC, data).then(data).catch(e => { loading = null; throw e; });
-  return loading;
-}
+const has = b => !!(data() && data().books[b]), loading = {};
+const loadBook = b => has(b) ? Promise.resolve() : loading[b] ||= window.loadScript(`schlagworte-${b}.js`, () => has(b)).catch(e => { delete loading[b]; throw e; });
+const load = bs => Promise.all(bs.map(loadBook));
+const low = new WeakMap(), lower = u => { let s = low.get(u); if (s === undefined) low.set(u, s = plain(u[1]).toLowerCase()); return s; };
 // Einheit: [Ebene, HTML, Schlagworte, Ausleger]; f = { tags: Set, name: Nummer | -1, q: Kleinbuchstaben }
-const hit = (u, f) => [...f.tags].every(k => u[2].includes(k)) && (f.name < 0 || u[3].includes(f.name)) && (!f.q || plain(u[1]).toLowerCase().includes(f.q));
+const hit = (u, f) => [...f.tags].every(k => u[2].includes(k)) && (f.name < 0 || u[3].includes(f.name)) && (!f.q || lower(u).includes(f.q));
 // Treffer eines Verses mit Zusammenhang: über einem Unterpunkt steht seine Frage, unter einer passenden Frage stehen ihre Unterpunkte
 function pick(units, f) {
   const act = f.tags.size || f.name >= 0 || f.q, out = []; let parent = null, shown = false, n = 0;
@@ -29,7 +27,7 @@ function pick(units, f) {
 
 function create(host) {
   const { esc, t } = host, $ = s => host.$(s);
-  let all = false; const f = { tags: new Set(), name: -1, q: '' };
+  let all = false, book = '', max = LIMIT, sig = ''; const f = { tags: new Set(), name: -1, q: '' };
   const mark = h => { if (!f.q) return h; const r = new RegExp(esc(f.q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'); return h.split(/(<[^>]+>|&[a-z]+;)/).map(x => /^[<&]/.test(x) ? x : x.replace(r, '<mark>$&</mark>')).join(''); };
   const link = h => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '' }) : h; } catch { return h; } };
   const chapOf = () => { const v = host.view, s = v && v.sections ? v.sections[v.idx] : null, c = s ? host.apChap(s) : null; return /^\d+$/.test(String(c ?? '')) ? +c : null; };
@@ -38,7 +36,7 @@ function create(host) {
   function chapters() {
     const D = data(), b = title(), c = chapOf();
     if (!all) return D.books[b] && D.books[b][c] ? [[b, c, D.books[b][c]]] : [];
-    return BOOKS.flatMap(x => Object.keys(D.books[x] || {}).map(Number).sort((p, q) => p - q).map(n => [x, n, D.books[x][n]]));
+    return BOOKS.filter(x => !book || x === book).flatMap(x => Object.keys(D.books[x] || {}).map(Number).sort((p, q) => p - q).map(n => [x, n, D.books[x][n]]));
   }
   function verseHtml(b, c, x, got) {
     const D = data();
@@ -47,7 +45,10 @@ function create(host) {
   }
   function render() {
     const body = $('#vfBody'); if (!body) return;
-    if (!data()) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Konnte nicht geladen werden.'))}</p>`; }); return; }
+    const need = (all ? BOOKS : [title()]).filter(b => BOOKS.includes(b));
+    if (!need.every(has)) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load(need).then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Konnte nicht geladen werden.'))}</p>`; }); return; }
+    { const s = [all, all ? book : title() + chapOf(), ...f.tags, f.name, f.q].join('|'); if (s !== sig) { sig = s; max = LIMIT; } } // neue Auswahl: wieder von vorn
+    const bs = $('#vfBook'); bs.hidden = !all; if (all) bs.innerHTML = `<option value="">${esc(t('Alle Bücher'))}</option>` + BOOKS.map(b => `<option value="${b}"${b === book ? ' selected' : ''}>${esc(AB[b])}</option>`).join('');
     const D = data(), xs = chapters(), units = xs.flatMap(x => x[2]).flatMap(x => x[4]), act = f.tags.size || f.name >= 0 || f.q;
     $('#vfTitle').textContent = all ? t('Schlagworte · alle Kapitel') : t('Schlagworte zu {}', AB[title()] ? AB[title()] + ' ' + (chapOf() ?? '') : '');
     $('#vfAll').textContent = t(all ? 'Dieses Kapitel' : 'Alle Kapitel');
@@ -56,13 +57,14 @@ function create(host) {
     const nc = D.names.map((_, i) => units.reduce((n, u) => n + u[3].includes(i), 0));
     $('#vfName').innerHTML = `<option value="-1">${esc(t('Alle Ausleger'))}</option>` + D.names.map((x, i) => [x, i]).filter(([, i]) => nc[i] || f.name === i).sort((p, q) => nc[q[1]] - nc[p[1]]).map(([x, i]) => `<option value="${i}"${f.name === i ? ' selected' : ''}>${esc(x)} (${nc[i]})</option>`).join('');
     $('#vfReset').hidden = !act;
-    let n = 0, html = '';
+    let n = 0, shownN = 0, html = '';
     if (all && !act) html = `<p class="muted">${esc(t('Wähle oben ein Schlagwort oder einen Ausleger, oder suche im Text.'))}</p>`
-      + BOOKS.filter(b => D.books[b]).map(b => `<p><b>${esc(AB[b])}</b> ` + Object.keys(D.books[b]).map(c => `<button type="button" class="apChip vfGo" data-ref="${esc(b + ' ' + c + ':1')}">${c}</button>`).join(' ') + '</p>').join('');
-    else for (const [b, c, vs] of xs) for (const x of vs) { const got = pick(x[4], f); if (!got.n) continue; if (n < LIMIT) html += verseHtml(b, c, x, got); n += got.n; }
+      + BOOKS.filter(b => D.books[b] && (!book || b === book)).map(b => `<p><b>${esc(AB[b])}</b> ` + Object.keys(D.books[b]).map(c => `<button type="button" class="apChip vfGo" data-ref="${esc(b + ' ' + c + ':1')}">${c}</button>`).join(' ') + '</p>').join('');
+    else for (const [b, c, vs] of xs) for (const x of vs) { const got = pick(x[4], f); if (!got.n) continue; if (n < max || !all) { html += verseHtml(b, c, x, got); shownN += got.n; } n += got.n; }
+    if (n > shownN && html) html += `<p><button type="button" class="apChip vfMore">${esc(t('Weitere {} zeigen', Math.min(LIMIT, n - shownN)))}</button></p>`;
     if (!xs.length) html = `<p class="muted">${esc(t('Dieses Kapitel ist noch nicht verschlagwortet.'))}</p>`;
     else if (!html) html = `<p class="muted">${esc(t('Keine Treffer.'))}</p>`;
-    $('#vfCount').textContent = act ? t('{} von {} Abschnitten', n, units.length) + (n > LIMIT ? ' · ' + t('Die ersten Treffer werden gezeigt; grenze die Auswahl weiter ein.') : '') : t('{} Abschnitte', units.length);
+    $('#vfCount').textContent = act ? t('{} von {} Abschnitten', n, units.length) : t('{} Abschnitte', units.length);
     body.innerHTML = html; select(host.cmtRow);
   }
   function select(label) {
@@ -88,7 +90,7 @@ function create(host) {
   }
   function decorate() {
     const box = host.$$('#cmtBody .cmt').find(x => x.dataset.n.startsWith('Vers für Vers')); if (!box || !available()) return;
-    if (!data()) { load().then(decorate).catch(() => {}); return; }
+    if (!has(title())) { load([title()]).then(decorate).catch(() => {}); return; }
     const D = data(), vs = (D.books[title()] || {})[chapOf()]; if (!vs) return;
     const by = new Map(vs.flatMap(x => x[4]).map(u => [norm(plain(u[1])), u])), cts = [...box.querySelectorAll('.ct')].map(ct => {
       const segs = split(ct).map(el => { if (el.vfUnit === undefined) { el.vfUnit = by.get(norm(el.textContent)) || null; if (el.vfUnit) { const at = el.querySelector('br'), g = document.createElement('span'); g.innerHTML = el.vfUnit[2].map(k => ` <button type="button" class="vfTag" data-k="${k}" title="${esc(t('Nach diesem Schlagwort filtern'))}">${esc(t(D.tags[k][1]))}</button>`).join(''); el.insertBefore(g, at); } } return el; });
@@ -123,10 +125,12 @@ function create(host) {
     $('#vfAll').onclick = () => { all = !all; render(); $('#vfvPanel').scrollTop = 0; };
     $('#vfReset').onclick = () => { f.tags.clear(); f.name = -1; f.q = ''; $('#vfFilter').value = ''; render(); };
     $('#vfFilter').addEventListener('input', () => { f.q = $('#vfFilter').value.trim().toLowerCase(); render(); });
+    $('#vfBook').addEventListener('change', () => { book = $('#vfBook').value; render(); });
     $('#vfName').addEventListener('change', () => { f.name = +$('#vfName').value; render(); });
     $('#vfvPanel').addEventListener('click', e => {
       const bg = e.metaKey || e.ctrlKey, a = e.target.closest('a.aref[data-sref]');
       if (a) { e.preventDefault(); Promise.resolve(host.jumpTo(a.dataset.sref, bg)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); return; }
+      if (e.target.closest('.vfMore')) { max += LIMIT; const p = $('#vfvPanel'), y = p.scrollTop; render(); p.scrollTop = y; return; }
       const g = e.target.closest('.vfTog[data-k], .vfTag[data-k]'); if (g) { toggle(+g.dataset.k); return; }
       const go = e.target.closest('.vfGo[data-ref]'); if (go) { e.preventDefault(); host.jumpTo(go.dataset.ref, bg); }
     });

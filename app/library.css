@@ -3824,8 +3824,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #abarbPanel .abChips { display: flex; flex-wrap: wrap; gap: 4px; }
 /* Schlagworte zu „Vers für Vers“ (library-schlagworte.js) */
 #vfvPanel .lhead #vfTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-#vfvPanel .vfBar { display: flex; gap: 8px; margin: 0 0 8px; }
-#vfvPanel .vfBar select { flex: 1; min-width: 0; }
+#vfvPanel .vfBar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+#vfvPanel .vfBar select { flex: 1 1 110px; min-width: 0; }
+#vfvPanel .vfBar [hidden] { display: none; }
 #vfTags { display: flex; flex-wrap: wrap; gap: 4px; }
 #vfTags .vfTog[aria-pressed="true"] { border-color: var(--accent, #6aa0ff); color: var(--accent, #6aa0ff); font-weight: 600; }
 #vfTags .vfTog small { opacity: .7; }
