@@ -21,9 +21,15 @@ f16551cbab	kult
 66f25f966f	arch,tradition,orient
 9779b280eb	orient,tradition
 399230a0db	orient,tradition
+a84f54f9e1	orient
 54f1559526	hist
 ab4167807a	ort
 29afa163ed	
+e7134279c4	arch
+91b8332cc5	arch,kult
+c828aa25c3	arch
+93dcbdaa30	arch,tradition
+0b00b861c7	hist,kult
 4aa6823675	orient,aufbau
 a898a21fa1	ethik
 c38c9fe23a	
@@ -34,6 +40,8 @@ d3ad0cde3f	sprache
 0446719a49	hist,kult
 0ea4c2a243	arch,ort,sprache
 032d7a2c5b	sprache,tradition
+a3e163bd3a	sprache,orient
+b0b59bd1c2	orient
 b8e1086f48	halacha,kult
 0b5fe5487e	hist
 49d09641f3	ort
@@ -43,6 +51,7 @@ edb1fd3704
 6d102d26fa	
 2558d9ca65	
 06468fb8d4	sprache
+1d92796a7b	sprache
 64f0ee330f	ethik,sprache
 4485b8e1ae	ethik
 523b9f4bfd	sprache
@@ -51,12 +60,14 @@ fddeae3bdb
 2ef5c68f8e	kult
 eaa342bf99	orient,midrasch
 93151f0093	sprache
+2fc4cc77fe	text
 2f84e7a53f	
 7e26346a4f	kult
 722ebd67ce	kult,sprache
 0ae1b504fe	
 7b6df6b5b5	arch,kult
 90ed485bb0	kult
+81784e9073	sprache
 cfd8168300	kult
 7533b57749	arch
 58fdea8984	sprache
@@ -68,6 +79,7 @@ cfd8168300	kult
 56581c2704	kult
 b9cc3ba99b	
 df41b60d0d	kult
+57daa1abc5	orient,kult
 ffd681f123	sprache
 4c43bd7085	orient,kult
 87586b9068	
@@ -81,6 +93,10 @@ a83f15d3f5
 0ede9f41c1	kult
 28deea47ea	arch
 4364317de8	orient
+744dd1f02f	arch
+e17a4d15bf	arch
+7717deeb9c	arch
+0077ac1654	ethik,orient
 a0d18973ae	sprache
 e956f80bb3	kult,ethik
 14347e52a9	orient
@@ -111,6 +127,7 @@ f56f424910	kult
 21b925472e	
 49610a2fff	
 bccf17805b	
+78335aab2f	sprache
 3dbdb706d0	
 95d11d1999	kult,orient
 f3f3628825	sprache
@@ -130,6 +147,7 @@ dd7c75e697
 a444306cc2	halacha
 ebf1f7c475	
 8a395769f8	sprache
+35a1adfe83	aufbau
 c9600c55b3	sprache
 02b03d2dd0	
 df3047f181	kult

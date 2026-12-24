@@ -1,6 +1,6 @@
 # Genesis 8 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Wasser geht zurück, Noah erkundet mit Vögeln die Lage und verlässt auf Gottes Wort die Arche. Er bringt ein Opfer dar, und Gott beschließt, die Welt nicht noch einmal zu vernichten. Vieles erinnert an die Schöpfung: der Wind über dem Wasser, das trockene Land, der Segen für die Tiere. Grumet findet die Schöpfungstage der Reihe nach wieder: Die oberen und unteren Wasser werden getrennt (V. 2, zweiter Tag), das Land taucht auf und Noah sucht nach Bewuchs (V. 3–8, dritter Tag), der Vogel bleibt draußen (V. 12, fünfter Tag), Landtiere und Menschen treten hinaus (V. 18–19, sechster Tag). Zum fehlenden vierten Tag siehe V. 22.
 
@@ -14,6 +14,7 @@ Gottes „Erinnern“ meint kein vorheriges Vergessen, sondern ein Handeln (Sarn
 
 **2 Die Quellen der Tiefe und die Fenster des Himmels schließen sich.**
 Der Vers nimmt die Worte vom Beginn der Flut (7,11–12) in derselben Reihenfolge auf (Alter). Gott bleibt Herr des Geschehens. Im Gilgamesch-Epos dagegen erschrecken die Götter vor der Flut, die sie selbst geschickt haben (Sarna).
+- *Gibt es ähnliche Worte in Babylonien?* Im Atrahasis-Epos soll oben der Wettergott Adad seinen Regen zurückhalten und unten kein Wasser mehr aus der Tiefe quellen. Auch dort stehen Himmel und Tiefe einander gegenüber (Olam ha-Tanach).
 - *Warum fehlen jetzt die Wörter „alle“ und „groß“?* Nicht jede Quelle wurde verschlossen, erklärt Daʿat Mikra mit Verweis auf Raschi.
 - *Warum wird die Sonne nicht erwähnt?* Naheliegend wäre, dass auch sie das Wasser trocknete. In den mesopotamischen Sagen wirft sich der Held am Ende der Flut vor dem Sonnengott nieder. Cassuto hält es für möglich, dass die Tora die Sonne deshalb absichtlich übergeht.
 
@@ -24,7 +25,12 @@ Es „kehrt zurück“, woher es kam: teils als Dunst zum Himmel, teils in die T
 **4 Am siebzehnten Tag des siebten Monats setzt die Arche auf dem Gebirge von Ararat auf.**
 Seit Beginn der Flut sind fünf Monate vergangen (Cassuto, Daʿat Mikra). Das Verb „ruhen“ klingt an Noahs Namen an (Cassuto, Sarna, Daʿat Mikra). Es setzt voraus, dass die Arche bis dahin von den Wellen umhergeworfen wurde (Daʿat Mikra).
 - *Welcher Berg ist es?* Ararat ist in der Bibel ein Land, das assyrische Urartu im Gebiet von Armenien. Der Text nennt keinen bestimmten Berg (Cassuto, Daʿat Mikra). Dass heute ein Gipfel so heißt, führt Cassuto auf ein Missverständnis des Verses zurück. Auf Persisch trägt er den Namen „Berg Noahs“ (Luzzatto, Cassuto).
+- *Was weiß man über das Land Ararat?* Es lag im Bergland am Vansee, nördlich von Assyrien. Von etwa 900 bis 600 v. war es ein starkes Königreich, das mit Assyrien um Nordsyrien kämpfte. Dorthin flohen die Söhne Sanheribs, nachdem sie ihren Vater ermordet hatten (2 Kön 19,37; Olam ha-Tanach).
 - *Welche Überlieferungen gibt es?* Die aramäischen Übersetzungen nennen die Berge von Kardu, also Kurdistan. Auch der Babylonier Berossus erzählt, dort seien noch Reste des Schiffes zu sehen. Das Jubiläenbuch kennt den Berg Lubar, und die Stadt Apameia in Phrygien prägte die Arche mit Noahs Namen auf ihre Münzen (Cassuto). Im Gilgamesch-Epos strandet das Schiff weiter südlich, am Berg Nisir (Cassuto, Sarna).
+- *Wo liegen die Berge, an die man dachte?* Olam ha-Tanach beschreibt drei und betont, dass der Vers selbst keinen festlegt:
+  - der erloschene Vulkan in der Osttürkei, der heute Ararat heißt, südlich von Eriwan und 5156 Meter hoch;
+  - der Dschudi südlich des Vansees, den Einheimische bis in die neue Zeit für den Berg der Arche halten; vielleicht sind mit den Bergen von Kurdistan er und seine Umgebung gemeint;
+  - der Berg Nisir des Gilgamesch-Epos, wohl der Pir Omar Gudrun im südlichen Kurdistan, etwa 450 km nördlich von Schuruppak.
 - *War es der höchste?* Sarna denkt an den höchsten Gipfel des Landes. Luzzatto sagt mit Ramban, dass es höhere Berge gab, die schon frei waren. Raschi hielt die Berge von Ararat für die höchsten. Deshalb musste er nach Luzzatto den „siebten“ und den „zehnten Monat“ von verschiedenen Anfängen aus zählen, was Luzzatto unannehmbar findet.
 - *Widersprechen sich die Zeitangaben der Flut?* Manche Forscher nehmen das an. Cassuto hält sie für eine geschlossene Rechnung:
   - Beginn am 17. des zweiten Monats, Ende des Regens am 27. des dritten;
@@ -41,15 +47,19 @@ Obwohl die Arche feststeht, sinkt das Wasser weiter (Cassuto, Daʿat Mikra). Das
 
 **6 Nach vierzig Tagen öffnet Noah das Fenster.**
 Gemeint sind nicht die Regentage, sondern eine neue Frist (Alter). Sie läuft ab dem Datum in Vers 5 (Cassuto, Daʿat Mikra). Luzzatto stellt sich das Fenster so schmal vor, dass Noah nicht hinausschauen konnte. Die Wendung „am Ende von“ enthält dasselbe Wort wie die Ankündigung „das Ende alles Fleisches“ in 6,13. So antwortet die Rettung auf das Urteil, und die vierzig Tage entsprechen denen des Regens (Sarna).
+- *Was sieht der babylonische Held, als er das Fenster öffnet?* Im Gilgamesch-Epos fällt Utnapischtim das Tageslicht ins Gesicht. Ringsum ist es still, alle Menschen sind zu Staub geworden. Er kniet nieder und weint (Olam ha-Tanach). Was Noah empfindet, sagt die Tora hier nicht.
 
 **7 Er lässt den Raben frei, der hin und her fliegt.**
 Seefahrer erkannten früher am Flug mitgeführter Vögel, ob Land in der Nähe war (Cassuto, Sarna). Auch das Gilgamesch-Epos kennt die Vögel, in anderer Reihenfolge und mit einer Schwalbe (Cassuto, Sarna). Kitchen betont, dass die Einzelheiten ganz verschieden sind, und schließt auch daraus, dass keine Erzählung von der anderen abgeschrieben wurde.
 - *Was sollte der Rabe leisten?* Der Text sagt es nicht. Cassuto und Daʿat Mikra nehmen an, dass Noah sein Verhalten beobachten wollte. Die griechische Übersetzung trägt den Zweck aus Vers 8 nach. Cassuto und Sarna halten das für einen erklärenden Zusatz, keinen besseren Text. Grumet vermutet, dass Noah ihn nicht auf Erkundung schickte, sondern loswerden wollte. Anders als bei der Taube nennt der Text keinen Auftrag und keine Hand, die ihn hereinholt. Ein Midrasch wirft dem Raben vor, sich in der Arche verbotenerweise gepaart zu haben (bei Grumet).
+- *Wie erzählt der Babylonier Berossus von den Vögeln?* Auch bei ihm lässt der Held dreimal Vögel fliegen, ohne dass ihre Art genannt wird. Zuerst kehren sie ohne Zeichen zurück, dann mit Schlamm an den Füßen, beim dritten Mal gar nicht mehr. Ebenso steigert sich die Hoffnung bei Noahs Taube, nur bringt sie statt Schlamm ein Olivenblatt (Olam ha-Tanach).
 - *Warum kommt er immer wieder?* Er fand keinen Ruheplatz (Luzzatto). Nach Sarna fraß er wohl treibende Kadaver und flog darum mehrmals aus. Die griechische Übersetzung schreibt „er kehrte nicht zurück“. Luzzatto hält das für einen Fehler, auch Cassuto findet es im Satz unpassend.
 - *Warum gerade Rabe und Taube?* Sie sind Gegensätze: schwarz und weiß, unrein und rein, wild und zahm (Cassuto, ähnlich Daʿat Mikra). Der Rabe meidet den Menschen, die Taube steht in der Bibel für Sanftmut und Treue. Im Gilgamesch-Epos bringt der Rabe die Entscheidung. Dass hier die Taube die gute Nachricht trägt, passt nach Cassuto zum sittlichen Ernst der Erzählung.
+- *Was ist der Rabe für ein Vogel?* Das hebräische Wort umfasst die ganze Familie der Rabenvögel; auch Dtn 14,14 sagt „nach seiner Art“. Sie sind klug, laut und lassen sich zähmen, vor allem wenn man sie jung aus dem Nest nimmt. Beim Futter sind sie nicht wählerisch und fressen Tierisches wie Pflanzliches (Olam ha-Tanach).
 
 **8 Dann schickt er die Taube, um zu erfahren, ob das Wasser gesunken ist.**
 Aus Vers 10 ergibt sich, dass dazwischen sieben Tage lagen (Cassuto, Sarna, Daʿat Mikra). Nur bei der Taube heißt es, Noah schicke sie „von sich“ aus. Darin zeigt sich seine Vertrautheit mit ihr (Cassuto, Daʿat Mikra).
+- *Warum eignet sich eine Taube als Bote?* Sie fliegt weite Strecken, und die Haustaube ist gewöhnt, am Abend in ihren Schlag zurückzukehren (Olam ha-Tanach). Zur Abendzeit kommt sie auch in V. 11.
 - *Fehlt im Text ein Satz über die sieben Tage?* Manche nehmen an, er sei beim Abschreiben ausgefallen. Cassuto kann sich einen solchen Fehler kaum vorstellen, und die Frist ergibt sich ohnehin aus Vers 10.
 
 **9 Die Taube findet keinen Ruheplatz, und Noah holt sie herein.**
@@ -60,6 +70,9 @@ Die ausgestreckte Hand ist eine Geste der Zuneigung (Cassuto). Sarna nennt einen
 **10–11 Nach einer Woche bringt sie ein frisches Olivenblatt.**
 Sie bleibt bis zum Abend aus und hat also Plätze zum Ausruhen gefunden (Sarna). Weil das Blatt frisch ist, weiß Noah, dass Bäume wieder frei stehen (Luzzatto, Cassuto, ähnlich Sarna). Genauer sind es die niedrigen Hügel, auf denen Ölbäume wachsen (Cassuto). Der zähe, immergrüne Ölbaum ist für Sarna ein Bild für neues Leben und Gottes Segen.
 - *„Taraf“:* Raschi versteht das Wort als Verb, die Taube habe das Blatt abgerissen. Luzzatto und Cassuto erklären es als „frisch“, Sarna als „frisch gepflückt“. Daʿat Mikra stellt beide Deutungen vor. Luzzatto führt dazu Wessely an: „Taraf“ heiße ein Blatt, solange es am Baum hängt oder eben erst gepflückt ist, „ale“ dagegen auch das abgefallene.
+- *Warum ein Olivenblatt?* Der Midrasch hört die Taube sagen: „Lieber sei meine Nahrung bitter wie die Olive und komme aus Gottes Hand, als süß wie Honig und aus der Hand von Menschen“ (Bereschit Rabba 33,6). Olivenblätter schmecken nämlich sehr bitter (Olam ha-Tanach).
+- *Was ist das Besondere am Ölbaum?* Er gehört zu den ältesten Fruchtbäumen, die der Mensch angebaut hat; wild wächst er in Obergaliläa und auf dem Karmel. Die Unterseite seiner Blätter schimmert silbern. Selbst sehr alte Bäume tragen noch, und wenn der Stamm hohl wird, treiben ringsum junge Schößlinge, die ihn schützen und sein Leben fortsetzen (Olam ha-Tanach).
+- *Gibt es ein altes Bild von einem Olivenzweig?* Ein seltenes Relief aus El-Amarna in Ägypten, der Hauptstadt Amenophis’ IV. (Echnaton), zeigt einen bemalten Zweig mit Blättern und Früchten. Der König hält ihn fest. Die übrigen Hände auf dem Relief sind die Enden der Sonnenstrahlen (Olam ha-Tanach).
 - *Ein Blatt oder mehrere?* Cassuto versteht das Wort als Sammelbegriff und denkt an einen kleinen Zweig.
 
 **12 Beim dritten Mal kehrt sie nicht zurück.**
@@ -89,6 +102,7 @@ Der Segen aus 1,22 wird erneuert (Sarna). Dort galt er Wassertieren und Vögeln,
 **20 Noah baut einen Altar und opfert von den reinen Tieren.**
 Es ist der erste Altar, von dem die Tora erzählt (Daʿat Mikra). Niemand hat das Opfer verlangt (Sarna, Daʿat Mikra). Jetzt wird klar, wozu die sieben Paare dienten (Cassuto, Daʿat Mikra). Noah gibt von dem wenigen Vieh her, das ihm für den Neuanfang geblieben ist (Cassuto). Er baut den Altar, bevor von einem Haus für ihn die Rede ist (Daʿat Mikra). Das Brandopfer wird ganz verbrannt, kein Mensch isst davon (Sarna, Cassuto).
 - *Dank oder Sühne?* Allein Dank, sagt Cassuto. Sarna und Daʿat Mikra finden neben dem Dank auch Sühne. Auch Kitchen spricht nur von Dank: Noah ist bereits angenommen, während der mesopotamische Flutheld erzürnte Götter besänftigen muss. Daʿat Mikra verweist für die Sühne auf Ijob 1,5: Dort gilt das Brandopfer auch sündigen Gedanken.
+- *War ein Opfer nach der Rettung üblich?* Wer einer Gefahr entkam, besonders auf dem Meer, brachte im alten Orient ein Dankopfer. Nach Olam ha-Tanach ist der Brauch auch aus Ägypten und Mesopotamien bekannt. Von solchem Dank spricht Ps 107,21–22.
 - *Was hat Noah in der Arche gelernt?* Grumet nennt zweierlei. Der erste Mensch fand eine fertige Welt vor; Noah hat ein Jahr lang für alles Lebendige gesorgt und wird Gottes Mitarbeiter beim Neuanfang. Und aus dem engen Zusammenleben weiß er, dass der Mensch kein Tier ist. Sein Opfer spricht das aus, noch bevor Gott es in 9,2–6 bestätigt.
 - *Warum steht hier „der Ewige“ und nicht „Gott“?* Der Wechsel gilt vielen als Merkmal verschiedener Berichte. Cassuto und Daʿat Mikra erklären ihn aus dem Inhalt: Beim Opfer steht in der Tora stets der Eigenname Gottes (siehe zu 6,9 und 7,1).
 

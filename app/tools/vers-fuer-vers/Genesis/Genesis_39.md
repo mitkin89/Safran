@@ -1,6 +1,6 @@
 # Genesis 39 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef steigt im Haus seines ägyptischen Herrn auf, wird von dessen Frau bedrängt, verleumdet und eingesperrt. Anfang und Schluss des Kapitels entsprechen einander: Zweimal wird Josef ein Haus anvertraut, zweimal heißt es, der Ewige sei mit ihm. Viermal steht dieser Satz im Kapitel. Er gibt Ereignissen, die zufällig aussehen, ihren Zusammenhang und erklärt, wie aus dem verwöhnten Jungen ein gefestigter Mann wird (Sarna). Auch die Leitwörter „alles“, „Hand“, „Haus“, „Segen“ und „gelingen“ halten den Text zusammen. Für Alter ist kaum ein anderer Abschnitt der Genesis so regelmäßig gebaut.
 
@@ -27,6 +27,7 @@ Das Wort für seinen Dienst klingt vornehmer als das übliche Wort für Sklavena
 
 **5 Um Josefs willen wird das Haus des Ägypters gesegnet.**
 Dasselbe hatte Jakob bei Laban bewirkt (30,27.30). Daʿat Mikra erinnert zudem an die Zusage an Abraham (12,3). „Im Haus und auf dem Feld“ heißt: überall (Sarna).
+- *Wer beaufsichtigte sonst die Felder?* Meist der Gutsherr selbst. So zeigt es ein Wandbild im Grab des Menna in Theben (15. oder 14. Jahrhundert v.). Josef übernimmt im Haus und auf dem Feld also Aufgaben, die sonst dem Besitzer zufielen (Olam ha-Tanach).
 
 **6 Potifar überlässt Josef alles außer dem Brot, das er isst.**
 Er verlangt nicht einmal mehr eine Abrechnung (Daʿat Mikra, ähnlich eine von Luzzatto angeführte Erklärung). Der Hinweis auf seine Schönheit bereitet das Folgende vor. Mit denselben Worten wurde seine Mutter Rahel beschrieben (29,17). Von keinem anderen Mann sagt die Bibel dies in dieser Form (Sarna).
@@ -38,9 +39,11 @@ Er verlangt nicht einmal mehr eine Abrechnung (Daʿat Mikra, ähnlich eine von L
 Ihr Name fehlt. Die Bezeichnung „Frau seines Herrn“ zeigt, wie gefährlich eine Weigerung für Josef ist (Sarna). Daʿat Mikra erwägt, dass die Einleitung an 22,1 erinnern soll: Auch Josef wird geprüft.
 - *Warum spricht sie so schroff?* Sie befiehlt einem Sklaven (Sarna). Zärtlichkeit wäre unter ihrer Würde, und mit einem Nein rechnet sie nicht; vielleicht lässt der Text ein Vorspiel aber auch weg (Luzzatto). Daʿat Mikra nimmt an, dass sie es zuerst mit freundlichen Worten versucht hat.
 - *Eine Wandererzählung?* Von einer Frau, die einen Unschuldigen aus Rache verleumdet, erzählen viele Völker, am frühesten das ägyptische „Brüdermärchen“ (Handschrift um 1225 v., der Stoff ist älter). Sarna ist sicher, dass es nicht die Vorlage war; die Form der Darstellung könne es aber beeinflusst haben. Dort gibt es sprechende Kühe und Wunder, und die Frau wird am Ende getötet. Hier fehlt all das. Die knappe Szene ist auch keine eigene Geschichte, sondern ein notwendiges Glied in der Kette, die zu Josefs Aufstieg und zur Versöhnung führt.
+- *Dasselbe Motiv in Kanaan:* Ein kanaanäischer Mythos, der nur auf Hethitisch erhalten ist, erzählt von einer abgewiesenen Verführerin unter den Göttern. Aschera, die Frau des Elkunirsa, will Baal verführen. Baal weigert sich und berichtet es ihrem Mann. Dieser rät ihm, zum Schein nachzugeben, damit er sie auf frischer Tat ertappen kann (Olam ha-Tanach).
 
 **8–9 Josef weigert sich und nennt seine Gründe.**
 Auf ihren Befehl aus zwei hebräischen Wörtern folgt eine Antwort aus fünfunddreißig; der Gegensatz kennzeichnet beide Personen (Alter). Über „er weigerte sich“ steht ein seltener, lang gezogener Akzent. Daʿat Mikra hört darin einen überlegten und festen Entschluss. Sarna unterscheidet drei Gründe: das Vertrauen des Herrn, dessen Recht als Ehemann und die Sünde vor Gott. Luzzatto erklärt „das große Unrecht“ als Undank; selbst wenn Potifar nichts erfährt, weiß Gott davon. Daʿat Mikra entnimmt dem Vers, dass jedes Unrecht an einem Menschen auch Gott trifft. Dieselbe Wendung „nichts vorenthalten“ steht in der Erzählung von Isaaks Bindung (22,12), wo auch Abraham geprüft wird (Daʿat Mikra).
+- *Wie nahe steht das ägyptische „Brüdermärchen“?* Der jüngere Bruder begründet sein Nein ähnlich wie Josef: „Ist dein Mann nicht wie ein Vater für mich?“ Das Ansinnen nennt er „das große Gräuel“, Josef „das große Unrecht“. Und auch dort packt die Frau den jungen Mann (vgl. V. 12; Olam ha-Tanach).
 - *Warum sagt Josef „Gott“ und nicht den Gottesnamen?* Er spricht mit einer Frau aus einem anderen Volk (Sarna, ähnlich der von Daʿat Mikra angeführte Netziv).
 - *Galt Ehebruch auch bei anderen Völkern als Unrecht?* Ja. Daʿat Mikra verweist auf die Worte des Pharao (12,18) und Abimelechs (26,10), auf Hammurabis Gesetze und auf die ägyptische Erzählung von den zwei Brüdern. Sarna sieht dennoch einen Unterschied: Im Alten Orient war Ehebruch vor allem eine Kränkung des Ehemanns, in Israel verstößt er gegen Gottes Willen. Josef nennt beides.
 - *Warum nennt Josef Gott erst am Schluss?* Die Überlieferung hört hier Josefs Standhaftigkeit.
@@ -84,6 +87,7 @@ Jetzt spricht sie vom „hebräischen Sklaven“, um die Anmaßung zu betonen. V
 
 **20 Josef kommt in das Gefängnis für die Gefangenen des Königs.**
 Es liegt auf dem Anwesen seines Herrn (vgl. 40,3; Sarna, Daʿat Mikra). Haftstrafen kennt das übrige altorientalische Recht nicht, in Ägypten sind sie gut bezeugt. Die Erzählung trifft also eine ägyptische Eigenheit. Ein Papyrus berichtet sogar von Sklaven, die in das „kleine Gefängnis“ eines hohen Schatzbeamten kamen (Sarna). Nach Ps 105,18 lag Josef in Fesseln.
+- *Haft in einer Festung:* Pharao Haremhab (14. Jahrhundert v.) ordnete an, wer bestimmte Abgaben nachlässig behandelt, dem solle man die Nase abschneiden und ihn in die Festung Tjaru an der Ostgrenze des Deltas schicken. Olam ha-Tanach schließt nicht aus, dass Josef in dieser oder einer ähnlichen Grenzfestung saß.
 - *Warum wird er nicht hingerichtet?* Daʿat Mikra hält es für wahrscheinlich, dass Potifar seiner Frau nicht glaubte. Sarna erwägt solche Zweifel oder besondere Zuneigung zu Josef. Luzzatto nennt zwei Ansichten: Potifar war unsicher (Ibn Esra), oder er wusste um Josefs Unschuld und wollte seine Frau decken. Dass Josef sich verteidigt hat, sagt der Text nicht. Sarna nimmt es an, denn auch sein Flehen in der Grube erfährt man erst später (42,21). Daʿat Mikra vermutet, dass er seine Unschuld beteuerte, seine Herrin aber nicht bloßstellte. Grumet hält für gut möglich, dass Potifar nur handelt, weil die Anklage ihn bloßstellt. Den wertvollen Mann behalte er in der Nähe, um ihn vielleicht einmal zurückzuholen.
 - *Was bedeutet „Sohar“?* Das Wort für das Gefängnis steht nur in dieser Erzählung. Luzzatto hält es mit Ibn Esra für ägyptisch. Sarna denkt an einen runden, umschlossenen Bau, schließt ein Fremdwort aber nicht aus.
 - *Ein Hinweis auf das Alter der Tora:* Luzzatto zieht aus diesem Wort einen Schluss. Der Text erklärt es sofort selbst: „der Ort, wo die Gefangenen des Königs lagen“. Die Propheten sprechen oft vom Gefängnis, gebrauchen dafür aber immer andere Ausdrücke. Also schrieb hier Mose ein ägyptisches Wort, das seine Zeitgenossen kannten und spätere Geschlechter nicht mehr.
@@ -92,6 +96,8 @@ Es liegt auf dem Anwesen seines Herrn (vgl. 40,3; Sarna, Daʿat Mikra). Haftstra
 
 **21 Auch im Gefängnis ist der Ewige mit Josef.**
 Hier kann sich Josef noch durch keine Leistung empfehlen. Darum braucht er zuerst Gottes Güte (Sarna). Luzzatto unterscheidet: „Güte“ geht vom Liebenden aus, „Gunst“ haftet am Geliebten. Daʿat Mikra sieht einen Vorklang des Auszugs, bei dem Gott dem Volk Gunst bei den Ägyptern gibt (Ex 3,21).
+- *Eine seltene Wendung:* Dass Gott jemandem „Gunst in den Augen“ anderer gibt, sagt die Bibel mit diesen Worten nur hier und dreimal beim Auszug (Ex 3,21; 11,3; 12,36). In Potifars Haus hieß es noch, Josef „fand Gunst“ (V. 4). Dort scheint der Erfolg sein eigenes Verdienst, hier handelt Gott (Olam ha-Tanach).
+- *Gunst als Gabe bei den Phöniziern:* Auch in einer phönizischen Inschrift schenkt eine Gottheit „Gunst in den Augen“ anderer. Die Herrin von Byblos soll dem König Gunst geben „in den Augen der Götter und in den Augen des Volkes dieses Landes“ (Olam ha-Tanach). Eine ähnliche Inschrift steht bei Ex 11,3.
 
 **22 Der Gefängnisaufseher vertraut ihm alle Gefangenen an.**
 - *Was heißt „alles, was man dort tat, tat er“?* Nach Luzzatto geschah nichts mit den Gefangenen ohne Josefs Wort. Daʿat Mikra vermutet, dass er öffentliche Arbeiten der Häftlinge plante und beaufsichtigte. Dazu passt, dass ägyptische Gefängnisse auch als Lager für Zwangsarbeiter dienten (Sarna zu V. 20). Welche Aufgaben Josef hatte, bestimmt der Text nach Sarna nicht näher.

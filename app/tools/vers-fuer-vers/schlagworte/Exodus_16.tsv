@@ -10,6 +10,7 @@ f535cee987	tradition
 b8b1e5328c	tradition
 e4db2a2011	
 0ab936325c	ort
+1f9f5517fa	ort
 7560546cf9	
 6f3a8f3999	person
 8d4d1a35cb	
@@ -58,9 +59,13 @@ d72042c0a8	aufbau
 15e345e7cf	wunder,ort
 1e4de997bd	
 e77267710e	ort,tradition
+f6521df283	arch
+5f9cc29d76	aufbau
 73c027a623	sprache,text
 365a7e8d78	wunder
 c0af02e375	ort,wunder
+6877558efb	wunder
+4f5608c79b	wunder
 13d280bd54	wunder
 0543f24f33	wunder,antwort
 12b6f12947	wunder
@@ -79,6 +84,8 @@ c12ef8b184
 21b62bb259	wunder
 0cc42b5f4f	ethik
 436af44e14	wunder,ethik
+df39162e3a	wunder
+13ed9ce4aa	aufbau
 fe04bf0d6a	person
 a82ba5b30c	ethik
 208d3434bd	ethik
@@ -108,6 +115,7 @@ c60f000681	ethik
 3107418dd2	halacha
 9528d4ae9e	ethik,halacha
 0716150260	sprache
+9fc377485f	ort
 03d6074922	
 a43511aa0c	sprache
 e8e1a55617	aufbau
@@ -127,4 +135,5 @@ bcfeddda53
 920f008381	
 7d75f2c0fa	tradition
 593fcb47ec	sprache
+3e4e6e3198	hist
 dce44723e3	halacha,ethik

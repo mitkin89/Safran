@@ -1,8 +1,9 @@
 90bf8177b2	aufbau
 9151c4e374	orient
+f2b2c10026	arch
 495a63908c	orient,tradition
 d25c24eb0d	orient
-eb48a9f8c1	orient
+a20dff3897	orient
 52112d4b3c	orient
 0b2eb584c5	tradition,hist
 a9e1106584	orient
@@ -16,6 +17,8 @@ ec4a8f6e3b	tradition
 46ff75a5f5	ethik,antwort,frage
 110b5a6a68	ethik
 38bc5b0fb9	sprache,halacha
+3c31d314c1	sprache
+35fd23324e	arch
 3938b9758e	midrasch
 eebd246eda	
 c88db93805	midrasch
@@ -26,15 +29,19 @@ bd4e356d7e	sprache
 057bdf86c9	
 091bd77345	hist
 e1b2b00b42	arch
+8a1db66b88	ort
+5eac55dbc3	ort
 71cc3420cf	
 b69cf98eff	ort,krieg
 6125f08a6a	
 cd57fdc354	wunder
+1bd70cfa4e	ort
 0087802ecc	orient
 2a7e36cb55	krieg
 76af852929	krieg
 c75f9d14f0	
 ba38c6ce5f	sprache
+7e11a54bef	orient
 97f4822767	aufbau
 4617763a71	wunder
 225d23d34f	sprache
@@ -57,20 +64,25 @@ c98a7c0453
 00603de5b4	
 a6ee238bb0	sprache
 67697dd433	orient
+f8dab750bf	arch
+559db73361	orient
 eef2abf15c	aufbau
 c804ea19bd	
 e936fdc20a	sprache,ethik
 0809223e15	sprache
 d015d47bd8	ort
 69c114b513	sprache
-af4dd68cc6	orient
+faa771d99e	orient
 1b2f019b59	ethik
 ba3d0062ff	
 e1a27c4b52	midrasch
 cc662d6463	
 7934b4d737	midrasch
-1eb09775a2	orient
+2b90ac961a	arch
+803639b6fe	
+17f0d1704e	orient
 5fbd49f9f6	ethik
+648f4ff222	aufbau
 c4f92388e3	
 327084fe28	sprache
 5b82c2e38b	sprache

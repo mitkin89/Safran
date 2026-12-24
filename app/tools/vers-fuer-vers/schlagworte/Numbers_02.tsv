@@ -12,21 +12,34 @@ f5b044a66a	kult
 77964c99b0	ort
 cf601c0c01	orient,arch,tradition
 674797033a	orient,kult
+5f35c97900	arch,orient,krieg
+d991e1ce10	krieg
+c8bc638b69	
+22db3ff3b3	arch,hist
+37bf7cbdc3	aufbau
+07edc1a188	
+c9289d4e24	
+d7b41146ce	ort
 7c3a088149	midrasch,krieg,prophetie
 83f6a8e952	halacha
 c55ace73c4	sprache
 0666cdf3b4	sprache
 4d6d28c7df	sprache,orient
 e1a2061d29	
+2e4a6f1d79	arch,sprache
 6184c5880a	midrasch
 dfe3a7d358	midrasch
 3a518f38d5	midrasch
 67729acb9d	midrasch
 830242663f	midrasch
 93d05a1669	
+551f56c659	arch
+d3060f59a3	sprache,arch
+7b516549b1	arch
 924038aed9	sprache
 5845dfffa7	person
 30a9174ec2	
+9076b3ecfe	sprache
 c8c80a886c	sprache
 10640e0bbf	
 ce7092e5ad	text
@@ -44,6 +57,7 @@ b1a30f8dd1
 51cc99422f	
 c0bd2ff7c5	hist
 a7cc4258df	
+7b48777980	aufbau
 194ea8b6ac	
 30af4c46d5	aufbau
 e7f3c839db	wunder

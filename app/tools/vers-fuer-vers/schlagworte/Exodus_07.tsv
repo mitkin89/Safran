@@ -36,6 +36,7 @@ eeb02d88c3	sprache
 ee817c776d	sprache,orient
 79b16c93e7	
 623780447e	orient,aufbau
+68b8f7d2f6	sprache
 8194d5ed77	
 74e14ba2bc	
 698d9550b8	
@@ -47,6 +48,8 @@ ee817c776d	sprache,orient
 88cdc43320	wunder
 96e0b49bd9	wunder,ethik
 c0ad2894b3	orient,midrasch,wunder
+20761dc9e0	orient,wunder
+61ab826660	arch,wunder
 023dcb7198	wunder
 508434e798	midrasch
 2881b09ba4	
@@ -74,6 +77,7 @@ db8dc138cb	tradition
 c8d991fc10	tradition
 745d364eef	tradition
 24c497011c	tradition
+63d415c98b	aufbau
 6150ebe4ae	
 998eba4eec	
 ea714aea61	
@@ -93,6 +97,7 @@ dd92679867	aufbau
 90c84fbb2b	wunder
 649cd48950	wunder
 767ab18c97	
+5ee584eca7	wunder
 a2e9f8b1ca	wunder,frage
 677b30a143	wunder
 b6e1ac0687	wunder
@@ -101,6 +106,8 @@ b6e1ac0687	wunder
 02f0a4df37	wunder
 cb6034ce82	orient
 40ef8cdd23	sprache
+6067ed2003	orient
+0121bcbfac	arch
 a293e3e06a	
 a271a78176	tradition
 d9480fb665	
@@ -112,6 +119,7 @@ de1dfb2fbc	sprache
 b58eea54c1	
 2fc79e9340	orient
 c93187f347	ethik
+1f802edbe4	orient
 ac3baa0287	aufbau
 bf67203279	
 d2504c194b	
@@ -124,6 +132,7 @@ a6a8735343
 464fef197d	person
 618154a16e	
 b2fbc0f89d	ethik
+ecca1ec5f6	wunder
 a7dab918ca	aufbau
 5e6f2a8d81	
 8d6d839125	
@@ -131,7 +140,13 @@ c1114a77ac
 2b9bd30135	sprache
 7155aedd85	
 9c89b7bc9a	orient
+f4a7c82d39	orient
+48d81b44c9	orient
+a27a7a0a08	orient
+932e10dc44	sprache
+e7f219d3ca	orient
 96909fb406	wunder
+c0ea359bcb	wunder
 2d07f41127	
 172f42827a	
 69688221f0	aufbau
@@ -139,3 +154,4 @@ c1114a77ac
 7bef94601a	aufbau
 54ad0730e6	aufbau
 32e8987343	midrasch
+8290a6f1a4	aufbau

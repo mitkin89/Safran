@@ -1,6 +1,6 @@
 # Wajikra 4 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mit Kapitel 4 beginnen die Pflichtopfer. Es behandelt den *chattat*, das Opfer nach einem Verstoß, der aus Versehen geschah. Vier Fälle werden nach dem Rang geordnet: der Hohepriester, die ganze Gemeinde, der Fürst und der einfache Mensch. In den ersten beiden Fällen kommt das Blut ins Zelt, und das Tier wird außerhalb des Lagers verbrannt. In den beiden anderen kommt das Blut an den äußeren Altar, und die Priester essen das Fleisch (6,19).
 
@@ -26,6 +26,7 @@ Gemeint ist der Hohepriester, dem das Salböl auf das Haupt gegossen wurde. Nach
 
 **4 Er bringt den Stier vor das Zelt, stützt die Hand auf seinen Kopf und schlachtet ihn.**
 Die Handauflegung ist dieselbe wie beim Ganzopfer (1,4). Nach den Weisen gehört dazu ein Bekenntnis. Daʿat Mikra gibt die Fassung des Maimonides wieder: Der Mensch nennt seine Tat, erklärt, dass er umkehrt, und bezeichnet das Tier als seine Sühne. „Vor dem Ewigen“ meint nach Hoffmann und Daʿat Mikra die Nordseite des Altars. Milgrom lässt beim Stier den ganzen Vorhof gelten.
+- *Wie führte man in Ägypten einen Opferstier zum Tempel?* Man schmückte das Tier und brachte es in einem Festzug. Olam ha-Tanach zeigt dazu das Bild eines Ägypters, der seinem Gott Gaben bringt und einen Stier führt.
 
 **5 Der Hohepriester bringt vom Blut des Stieres ins Zelt.**
 Das Blut wird in einem Gefäß aufgefangen und darf nicht erst vom Boden aufgenommen werden (Hoffmann).
@@ -35,6 +36,7 @@ Das Blut wird in einem Gefäß aufgefangen und darf nicht erst vom Boden aufgeno
 Der Vorhang trennt den vorderen Raum vom Allerheiligsten, in dem die Lade steht. Sein Name *parochet* wird für keinen anderen Vorhang gebraucht (Daʿat Mikra). Milgrom verbindet ihn mit einem akkadischen Verb für „absperren“. Der Hohepriester steht zwischen Eingang und Räucheraltar, am Versöhnungstag dagegen zwischen Räucheraltar und Vorhang (Hoffmann, Daʿat Mikra). Nach den Weisen ist es der rechte Zeigefinger, und er wird für jede Sprengung neu eingetaucht (Hoffmann). Den Vorhang muss das Blut nicht treffen (Hoffmann, Daʿat Mikra); nach Milgrom berührt es ihn nicht.
 - *Wozu dient das Sprengen?* Nach Milgrom reinigt es den ganzen vorderen Raum. Dass es das Blut erst weihen soll, wie andere meinen, lehnt er ab: Am Versöhnungstag wird siebenmal gesprengt, nachdem das Blut schon gebraucht wurde (16,14).
 - *Warum siebenmal?* Die Sieben ist in der Bibel wie im Alten Orient eine besondere Zahl (Alter, Milgrom). Ibn Esra, den Milgrom anführt, nennt den siebten Tag, die siebte Woche, den siebten Monat, das siebte Jahr und Bileams sieben Altäre.
+- *Auch die Handlungen sind gezählt:* Olam ha-Tanach kommt in V. 4–10 auf zehn, wie beim Ganzopfer in Kap. 1. Hineinbringen, Handauflegen, Schlachten, Blutnehmen, ins Zelt Bringen und Eintauchen sind die ersten sechs. Die siebte ist eben das Sprengen, das siebenmal geschieht. Das hält Olam ha-Tanach für Absicht. Es folgen das Bestreichen der Hörner, das Ausgießen und das Abheben des Fettes, das verbrannt wird.
 - *Wie spricht die Tora vom Umgang mit Blut?* Sie unterscheidet genau: *hisa* ist das Sprengen weniger Tropfen mit dem Finger, *sarak* das kräftige Ansprengen aus der Schale, *natan* das ruhige Auftragen mit dem Finger und *schafach* das Ausgießen (Hoffmann, die ersten drei auch Daʿat Mikra nach Malbim).
 
 **7 Er streicht Blut an die Hörner des Räucheraltars und gießt den Rest am Fuß des Brandopferaltars aus.**
@@ -61,6 +63,7 @@ Das Volk weiß, was es tut, aber nicht, dass es verboten ist (Milgrom).
 - *Welcher Irrtum zählt?* Nach den Weisen nur einer in Fragen, die nicht ausdrücklich in der Tora stehen. Was schon Kinder in der Schule lernen, kann ein Gericht nicht versehentlich erlauben (Hoffmann). Hebt es ein ganzes Gebot auf, beweist es damit nur, dass ihm die Kenntnis zum Entscheiden fehlt (Daʿat Mikra).
 - *Wurde das je angewandt?* Hoffmann vermutet es für die Zeit, als Pharisäer und Sadduzäer über das Gesetz stritten. Nach Daʿat Mikra verlor die Vorschrift schon mit der Teilung des Reiches ihre Wirkung, weil die zehn Stämme das Gericht in Jerusalem nicht mehr anerkannten.
 - *Was verrät das Wort eda?* Milgrom hält es für einen sehr alten Begriff: die Versammlung, die von den Stammesführern in Angelegenheiten des ganzen Volkes einberufen wurde. Unter den Königen verlor sie ihre Aufgabe. Ezechiel gebraucht das Wort nicht mehr, obwohl er die Gesetze der Priester kennt: In der Tora vollzieht die *eda* die Steinigung (24,16; Num 15,35), bei ihm der *kahal* (Ez 16,40; 23,46–47). Dieses Wort überwiegt auch in den Büchern nach dem Exil. So steht es in 2 Chr 24,6, wo die Tora von der *eda* spricht (Ex 35,4.20). Ganz verschwunden ist das ältere Wort allerdings nicht, denn 2 Chr 5,6 hat es wie 1 Kön 8,5. Für Milgrom gehört *eda* zu den Ausdrücken, in denen die Tora Einrichtungen aus der Zeit vor den Königen zutreffend bewahrt.
+- *Kennt auch Ugarit das Wort eda?* Ja, dort heißt die Versammlung der Götter ähnlich. In Ps 82,1 steht *eda* für Gottes himmlischen Hof. Für Olam ha-Tanach ist das ein Beispiel dafür, dass *eda* nicht nur das ganze Volk, sondern auch einen kleinen Kreis von Vertretern meinen kann. So entspricht der *eda* in Num 35,24 bei der Mordklage der Kreis der „Ältesten“ in Dtn 19,12.
 - *Wie irrt ein ganzes Volk?* Milgrom und Alter denken an einen falsch angesetzten Festtag.
 - *„Sie sind schuldig“ oder „sie fühlen sich schuldig“?* Milgrom übersetzt das Verb *ascham* hier und in V. 22 und 27 mit dem Gefühl der Schuld, weil Reue zum Opfer gehört. Hoffmann widerspricht entschieden: Es bezeichnet immer die Schuld selbst. Wer sündigt, steht bei Gott in der Schuld wie ein Schuldner, ob er es weiß oder nicht.
 
@@ -71,6 +74,7 @@ Sonst ist das Sündopfer der Gemeinde ein Ziegenbock; der Stier ist eine Ausnahm
 
 **15 Die Ältesten stützen die Hände auf den Kopf des Stieres.**
 Sie handeln für alle. Nach den Weisen sind es drei oder fünf Mitglieder des obersten Gerichts (Hoffmann, Daʿat Mikra). Das Targum Jonatan denkt an die zwölf Stammesfürsten (Hoffmann). Wer schlachtet, bleibt offen; gemeint ist „man schlachte“ (Hoffmann, Daʿat Mikra, Milgrom).
+- *Gab es Älteste auch bei anderen Völkern?* Ja, in Mesopotamien, bei den Hethitern, den Griechen und den Kanaanitern. Olam ha-Tanach vergleicht sie mit den Scheichs arabischer Stämme und zählt sie zu den ältesten Einrichtungen Israels, älter als die Richter, neben denen sie in Dtn 21,2 stehen. Auch unter den Königen gab es sie noch (1 Kön 20,7).
 
 **16–19 Mit Blut und Fett verfährt der Hohepriester wie beim ersten Stier.**
 Der Text kürzt hier, weil das Verfahren schon beschrieben ist (Hoffmann, Milgrom). Daʿat Mikra sieht darin eine Regel für alle Opferabschnitte: Was in einem fehlt, ist aus den anderen zu ergänzen. In V. 17 heißt der Vorhang nicht mehr „Vorhang des Heiligtums“. Ein Midrasch, den Hoffmann nach Raschi anführt, hört darin: Hat das ganze Volk gesündigt, ist die Heiligkeit bis zur Sühne gleichsam gewichen.
@@ -78,6 +82,7 @@ Der Text kürzt hier, weil das Verfahren schon beschrieben ist (Hoffmann, Milgro
 **20 Der Priester erwirkt Sühne für sie, und ihnen wird vergeben.**
 Sühnen ist Sache des Priesters, vergeben kann nur Gott (Hoffmann, Milgrom).
 - *Was heißt „sühnen“ (kipper)?* Hoffmann erklärt „bedecken“: Die Sünde wird unsichtbar gemacht. Milgrom versteht „reinigen“, und zwar das Heiligtum zugunsten der Menschen. Auch „vergeben“ (*salach*) fasst er weiter: Gott stellt die gestörte Beziehung wieder her. Als Mose nach der Sünde der Kundschafter darum bittet, gewährt Gott es, und doch muss jene Generation in der Wüste sterben (Num 14,19–24). Die Strafe entfällt also nicht, aber Gott verstößt sein Volk nicht.
+- *Bat man auch in Ugarit für ein ganzes Volk um Vergebung?* Olam ha-Tanach vergleicht einen Text aus Ugarit, in dem König, Königin und Bürger für ihre Verfehlungen um Vergebung bitten, und zwar auch für die Fremden in der Stadt. So schließt Num 15,26 in die Vergebung für die Gemeinde den Fremden ein, der bei ihr wohnt. In Opfertexten aus Ugarit erscheint auch schon die Wurzel *salach*, „vergeben“.
 - *Warum fehlt der Satz beim Hohepriester?* Nach Hoffmann folgt er von selbst: Wird dem ganzen Volk durch dieses Opfer vergeben, dann erst recht einem Einzelnen. Milgrom bezieht „ihnen“ mit Abarbanel auf Volk und Hohepriester zugleich.
 - *Warum steht „ihm wird vergeben“ nicht bei jedem Sündopfer?* Leibtag macht auf die Verteilung aufmerksam: In Kap. 4–5 endet fast jeder Fall mit diesen Worten. Bei der Wöchnerin (12,8) oder nach einem krankhaften Ausfluss (15,15.30) fehlen sie, denn dort hat niemand gesündigt. Milgrom beobachtet dasselbe: Der Unreine soll rein werden, der Sünder braucht Vergebung.
 
@@ -114,6 +119,7 @@ Gemeint ist, wer weder Hohepriester noch Fürst ist. Leviten und gewöhnliche Pr
 **28 Er bringt eine fehlerlose weibliche Ziege.**
 Nach Num 15,27 ist sie höchstens ein Jahr alt (Hoffmann, Daʿat Mikra).
 - *Warum ein weibliches Tier?* Daʿat Mikra erklärt es nach Ibn Esra mit dem Rang: Männliche Tiere galten beim Opfer mehr. Milgrom findet das erklärungsbedürftig, denn ein weibliches Tier ist an sich wertvoller. Er vermutet einen wirtschaftlichen Grund: Einfache Leute hielten vor allem weibliche Tiere, weil diese sie ernährten; ein Fürst konnte sich mehrere Böcke leisten.
+- *Ein Mann mit einem Böckchen:* In Mari am Eufrat fand man die Statue eines Vornehmen, der ein Zicklein oder eine Ziege in den Händen hält, wohl als Opfer für die Götter. Sie stammt etwa vom Anfang des 2. Jahrtausends v. Dieses Motiv war in der Kunst Mesopotamiens sehr beliebt (Olam ha-Tanach).
 
 **29–30 Handauflegung, Schlachtung und Blut sind wie beim Fürsten.**
 Siehe V. 24–25.

@@ -19,6 +19,8 @@ aed06309e6	person,ethik
 7cf0bb49a0	ethik
 05367a5f43	ort,arch
 dd347dc754	ethik
+cd2b7955b3	ort
+fdcbab878e	ort,arch
 01c8228dc3	sprache,ort
 4959d6c24a	ort
 8c513d376f	midrasch
@@ -33,6 +35,7 @@ b52c832f5f	krieg
 c1145e0091	
 6f97f59c07	orient,krieg
 773e9090dd	ort
+3dcd6aa3b8	ort,midrasch
 532817d1d6	
 bfbd0f8033	
 e5a867bdbd	aufbau
@@ -40,10 +43,14 @@ e5a867bdbd	aufbau
 fc0b7fadcf	orient
 dbf4e4cb4f	orient
 c8199898d7	
+46dd95ceeb	krieg
+9fc5ee128c	arch,krieg
 d53826d645	halacha,midrasch
 e1d4d19ec0	
 7192b08afa	
 3fb01daee1	sprache
+1ae525e641	midrasch
+49ddb36d3f	ort
 2b214a6cad	person
 64411cd949	person
 df0284dc4f	hist

@@ -1,6 +1,6 @@
 # Genesis 43 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der Hunger zwingt die Familie zu einer zweiten Reise nach Ägypten. Juda übernimmt die Verantwortung für Benjamin, und Jakob lässt ihn schließlich ziehen. In Ägypten erwartet die Brüder kein Verhör, sondern ein Festmahl. Dass der Gastgeber ihr Bruder Josef ist, wissen sie noch immer nicht.
 
@@ -32,13 +32,16 @@ In Kapitel 42 steht davon nichts. Dort erzählen sie scheinbar ungefragt von Vat
 Er gebraucht zwei Rechtsformeln: Er steht für Benjamin ein wie ein Bürge für einen Schuldner, und von ihm darf Rechenschaft gefordert werden. Die zweite Formel gehört vor allem zur Haftung für vergossenes Blut (Sarna; Daʿat Mikra vergleicht 9,5). Ruben hatte voreilig das Leben seiner Söhne angeboten (42,37), Juda haftet selbst. Dabei stammte von ihm einst der Vorschlag, Josef zu verkaufen (Alter). Was er selbst nach Tamars Botschaft gelernt hat, verlangt er nun auch vom Vater: das Liebste zu wagen, damit die Familie eine Zukunft hat (Grumet). Zugleich drängt er: Ohne das Zögern wären sie längst zweimal zurück.
 - *„Schuldig für alle Tage“:* Sarna denkt an die Last eines Gewissens, das nie zur Ruhe kommt. Daʿat Mikra versteht es als lebenslange Schuld gegenüber dem Vater. Raschi, den es ebenfalls bringt, denkt an die kommende Welt.
 - *Woran erinnert der Satz Jakob?* „Ich bürge für ihn, von meiner Hand sollst du ihn fordern“ ist fast so gebaut wie Jakobs eigene Worte an Laban über die verlorenen Tiere (31,39). Ob Juda das beabsichtigt, lässt Grumet offen. Jedenfalls hält er dem Vater dessen eigene Redlichkeit vor.
+- *Warum immer wieder die „Hand“?* Sie steht für Verantwortung, bei Ruben („gib ihn auf meine Hand“, 42,37) wie bei Juda. Im Akkadischen ist es ebenso. In 2 Kön 10,24 haftet der Wächter mit seinem Leben für jeden, der ihm „auf die Hand“ gegeben ist. Auch „ich stelle ihn vor dich hin“ klingt nach Recht: So sprach man davon, eine Sache ihrem Besitzer zurückzugeben. Der Bürge tritt an die Stelle dessen, für den er bürgt, und genau das bietet Juda später an (44,33; Olam ha-Tanach).
 
 **11 Jakob gibt nach und lässt ein Geschenk aus den Erträgen des Landes packen.**
 Einige dieser Waren führte schon die Karawane mit sich, die Josef nach Ägypten brachte (37,25). Nun bringen die Brüder sie ihm selbst, ohne es zu ahnen (Alter, Sarna). Daʿat Mikra hält es für möglich, dass die Gaben Josef an jene Karawane erinnern.
 - *Was heißt „Simrat ha-Arez“?* Luzzatto denkt an besonders gerühmte Früchte. Dazu passt die Ableitung von „singen“, die Daʿat Mikra von Ibn Esra anführt. Sarna und Alter ziehen eine Wurzel für „Kraft“ vor, also den kräftigen Ertrag des Bodens. Sarna verweist auf Ex 15,2 und auf Namen wie Simri und Simran, die in verwandter Form auch in Mari, Ugarit und Phönizien vorkommen.
 - *Welcher Honig?* Sarna lässt offen, ob Bienenhonig oder eingedickter Fruchtsaft gemeint ist. Luzzatto führt die Ansicht an, es sei Sirup aus Rosinen, wie er noch zu seiner Zeit aus Hebron nach Ägypten ging: jährlich dreihundert Kamellasten, die man mit Wasser verdünnt anstelle von Wein trank. Daʿat Mikra verweist auf die Weisen, die bei den sieben Arten des Landes an Datteln denken.
+- *Gab es Bienenzucht?* Olam ha-Tanach denkt hier und meist in der Bibel an Dattelhonig, den das Land auch ausführte (Ez 27,17). Honig von Bienen kommt daneben vor, aber von wilden: im Wald (1 Sam 14,25–27), im Löwengerippe (Ri 14,8–9), in Felsspalten (Dtn 32,13). Von gehaltenen Bienen spricht die Bibel nicht. In Ägypten gab es Bienenzucht dagegen schon im 3. Jahrtausend v., in Mesopotamien und bei den Hethitern im 2. Jahrtausend v.
 - *Zum Hintergrund:* Die ägyptische Erzählung von Sinuhe aus dem Mittleren Reich rühmt ein Land in Südsyrien oder im Norden Israels. Sie nennt Feigen, Trauben, reichlich Honig und Oliven (Sarna).
 - *Woher kamen die Pistazien?* Daʿat Mikra erwägt vorsichtig, dass sie aus Jakobs Besitz im Gilead stammten. Im Gebiet Gads liegt später ein Ort mit dem Namen Betonim, „Pistazien“ (Jos 13,26).
+- *Warum waren Pistazien ein Geschenk für einen Herrscher?* Verwandte Bäume mit kleinen Früchten wachsen im Land wild, doch die schmecken nicht gut. Gemeint ist nach Olam ha-Tanach die echte Pistazie mit dem grünlichen Kern, die besonders gut schmeckt. So übersetzt es schon der samaritanische Targum. Heute kommt sie im Land nicht wild vor. In biblischer Zeit sammelte man sie aber wohl noch von wilden Bäumen.
 
 **12 Sie sollen doppeltes Geld mitnehmen und das zurückgelegte Geld erstatten.**
 Jakob hofft auf ein bloßes Versehen der Ägypter (Sarna).
@@ -75,6 +78,7 @@ Sie wollen der Anklage zuvorkommen (Sarna). Dabei verkürzen sie: In der Herberg
 **23 Der Verwalter beruhigt sie und bringt Simeon heraus.**
 Ihr Gott habe ihnen einen Schatz geschenkt, sagt er, ihre Zahlung sei angekommen. „Euer Geld ist zu mir gekommen“ klingt wie eine förmliche Quittung (Alter, Sarna). Sarna kennt die Formel von westsemitischen Kaufleuten. Mit ihr verzichtete man auch auf weitere Forderungen.
 - *Was weiß der Verwalter?* Er ist in Josefs Plan eingeweiht (Sarna). Er hat das Geld ja selbst in die Säcke gelegt (Daʿat Mikra, vgl. 42,25).
+- *Eine Quittung aus Ägypten:* In aramäischen Urkunden aus Elephantine heißt es ganz ähnlich, der Kaufpreis oder das Brautgeld sei zu jemandem „gekommen“ und sein Herz sei damit zufrieden. Olam ha-Tanach verweist auch auf Num 32,19: Den Stämmen im Osten ist ihr Erbteil „gekommen“, also fordern sie im Westen nichts mehr.
 - *Wundern sich die Brüder nicht?* Luzzatto gibt eine Erklärung seines Schülers Jehuda Luzzatto wieder: Es befremdete sie, dass ein Ägypter vom Gott ihres Vaters sprach. Sie schwiegen aber, um nicht wieder als Spione zu gelten.
 - *Wie sollen sie sich den Fund erklären?* Daʿat Mikra führt Ramban an, nach dem der Verwalter ihnen eine harmlose Erklärung nahelegt: Im Gedränge der Käufer werden Säcke und Geld leicht verwechselt.
 
@@ -103,6 +107,7 @@ Das hebräische Wort für „Erbarmen“ meint hier nicht Mitleid, sondern Zunei
 **32 Josef, die Brüder und die Ägypter essen getrennt.**
 Josef speist allein, weil sein Rang es verlangt (Daʿat Mikra, Sarna). Den Ägyptern war das gemeinsame Mahl mit Hebräern durch feste Regeln verboten (Sarna, Daʿat Mikra). Herodot berichtet Ähnliches über den Umgang mit Griechen: Kein Ägypter küsste einen Griechen, benutzte dessen Kochgerät oder aß Fleisch, das mit dessen Messer geschnitten war (Sarna).
 - *Was stößt die Ägypter ab?* Sarna nennt die Verachtung für Fremde und besonders für Hirten (46,34), dazu das Essen von Schafen. Auch Daʿat Mikra bezieht den Ausdruck auf die Menschen und auf ihre Speise. Luzzatto wendet ein, dass in Josefs Haus sicher nur Erlaubtes gekocht wurde, schon wegen seiner Frau, einer Priestertochter. Speisegesetze allein erklären die Trennung nicht: Auch Juden laden Fremde an ihren Tisch, wenn das Essen erlaubt ist. Er hält das Verbot für gesichert, seinen Grund aber für unbekannt.
+- *Wie alt ist die Bemerkung über das getrennte Essen?* Olam ha-Tanach hält die Überlieferung für alt. Sie stamme aus einer Zeit, in der man sich noch wunderte, dass ein Volk nicht mit Fremden isst. Von einer ähnlichen Zurückhaltung bei Juden hört man ab der Zeit des Zweiten Tempels.
 - *Fällt es den Brüdern nicht auf?* Josef sitzt weder bei den Hebräern noch bei den Ägyptern. Auch das könnte nach Grumet die Frage wecken, ob er überhaupt Ägypter ist.
 
 **33 Die Brüder sitzen nach dem Alter geordnet und staunen.**
@@ -112,6 +117,7 @@ Die Sitzordnung kann nur von Josef stammen (Alter, Daʿat Mikra, Sarna). Er kenn
 **34 Benjamin erhält fünfmal so viel wie die anderen, und alle trinken reichlich.**
 Ehrengaben von der Tafel des Herrschers waren eine Auszeichnung (Daʿat Mikra). „Fünfmal“ ist nach Sarna eine runde Zahl. Daʿat Mikra zeigt, wie oft die Fünf in der Josefsgeschichte wiederkehrt: in Josefs Plan für Ägypten (41,34), beim Fünftel der Ernte (47,24) und bei den fünf Brüdern vor dem Pharao (47,2).
 - *Speisen oder Geschenke?* Daʿat Mikra erklärt das Wort zunächst als Anteil am Mahl des Königs. Es führt aber auch Reggio an: Josef habe Geschenke verteilt, denn fünf Portionen könne Benjamin nicht essen. Reggio unterscheidet zwei Wörter: „Mas'et“ gibt der Hohe dem Geringeren, „Mincha“ (Vers 11) bringt der Geringere dem Hohen.
+- *Wie sah ein ägyptisches Festmahl aus?* Ein Bild im Grab des Nacht in Theben (etwa 14. Jh. v.) zeigt große Mengen an Speisen und Getränken. Männer und Frauen sitzen getrennt, und die Gäste riechen an Lotosblüten, einem Sinnbild für die Kraft, aus der sich die Sonne jeden Morgen erneuert. Nach Olam ha-Tanach ging es bei solchen Festen steif und förmlich zu. An Josefs Tisch dagegen herrscht Fröhlichkeit.
 - *Warum bevorzugt Josef ihn?* Sarna vermutet eine Probe, ob der alte Neid auf den Liebling des Vaters noch lebt.
 - *Warum viel Wein?* Luzzatto sieht eine Absicht: Die Brüder sollen nicht merken, was mit dem Becher geschieht. Daʿat Mikra führt Reggio an, der beides verbindet: Die Brüder waren erleichtert und Josef froh, und doch sollte das Fest sie später verdächtig machen. Alter bemerkt, dass das Trinken schon auf den Silberbecher des nächsten Kapitels vorausweist.
 - *Was sagt der Midrasch?* Seit dem Verkauf hatten weder die Brüder noch Josef Wein getrunken, erst an diesem Tag wieder. Daʿat Mikra findet darin den tieferen Sinn des einfachen Wortlauts.

@@ -5,13 +5,19 @@ f381fee5ad	sprache
 6f2dfcb03e	
 dcb0b3eb20	text
 3666a0c977	orient,aufbau
+ac0153be5b	orient
 2d7af0ebcd	
 6687fb29da	orient
 094a579fd2	wunder
 f38344b247	
 84c7fc01fd	aufbau
 6e49ce48b1	ort
+c0fa809c20	ort,hist
 97ca8de1a4	ort,arch
+8b1ec60fb4	ort
+fd6cce9940	
+7a4f7e4886	
+d591b347a2	
 9e42481fef	
 d043a08877	hist,tradition
 9d3943adb7	
@@ -23,17 +29,24 @@ a1e44953dc	tradition
 2da7d4a65a	aufbau
 978ada6794	sprache
 3f189beb70	aufbau
+b48b7031bc	orient
 239ccc2ede	orient,tradition
 88c68d0784	text
+48628fab5b	orient
 433509140e	text
 3a80d9407d	ort,orient
+6df7d23acb	ort
 42d0c145fb	person
+08b3adefba	ort
 566bf80dc2	tradition
 554fd2790f	ethik
 3dca31b002	ort
 0673fbb786	tradition,orient
 da2942ab3e	ort
 98345890ed	sprache
+3db9d5f127	midrasch
+e5c2a66871	ort
+8bbebe3462	arch
 7c13196cd0	
 189620c9e6	
 17801fb6ab	
@@ -49,6 +62,7 @@ ba9ff2f534	aufbau
 2b5dfa83ba	person
 f35a348a43	kult
 5aa30c0352	kult,orient
+c4e20473b7	orient,kult
 bddf0c5088	person,ethik
 e7ef47724c	tradition
 e7ac5162c8	aufbau

@@ -1,6 +1,6 @@
 # Genesis 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Isaak will Esau segnen, doch durch Rebekkas List erhält Jakob den Segen. Die Erzählung läuft bis 28,5 in sieben Szenen ab, in denen immer nur zwei Personen auftreten. Die beiden Brüder begegnen sich dabei nie, ebenso wenig Rebekka und Esau (Alter, Sarna). Das Kapitel zeigt den Schmerz des Betrogenen und lässt die Frage nach dem Recht des Betrugs zunächst offen. Bis 28,4 steht „Segen“ siebenmal, das Verb „segnen“ bis 28,6 einundzwanzigmal (Sarna, Daʿat Mikra).
 
@@ -129,6 +129,7 @@ Diesmal fehlt in der Frage „mein Sohn“. Esau stellt gerade dieses Wort an de
 
 **34 Esau schreit laut und bitter: „Segne auch mich, mein Vater!“**
 Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto nach seinem Schüler J. Jare). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). „Laut und bitter“ schreit in der Bibel sonst nur noch Mordechai (Est 4,1; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esau (Sarna).
+- *Was verbindet Vater und Sohn in diesem Augenblick?* Olam ha-Tanach achtet auf den Satzbau: Isaak „erschrak einen sehr großen Schrecken“ (V. 33), Esau „schrie einen sehr großen und bitteren Schrei“. Beide Sätze sind im Hebräischen fast gleich gebaut. So rückt der Erzähler die beiden Betrogenen wieder zusammen.
 
 **35 „Dein Bruder kam mit List und nahm deinen Segen.“**
 Isaak spricht den Betrug aus. Das Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.
@@ -156,6 +157,7 @@ Das Wort „Segen“ fällt nicht, und Gott wird nicht genannt (Daʿat Mikra). D
 
 **40 Er wird vom Schwert leben und dem Bruder dienen, bis er das Joch abwirft.**
 Sarna denkt an Raubzüge gegen Nachbarn und Karawanen. Luzzatto nennt Beutezüge neben dem fruchtbaren Land. Daʿat Mikra denkt an Kriegserfolg. Nach Grumet gibt Isaak hier den Gedanken auf, aus Esau einen sesshaften Mann zu machen. Er sieht nun ein, dass der Jäger nicht zum Haupt der Familie taugt.
+- *Schwerter aus Kanaan:* In Gräbern bei Akko fand man Schwerter der Späten Bronzezeit (14. Jh. v.). Mit ihnen veranschaulicht Olam ha-Tanach das Leben „vom Schwert“.
 - *Wann fällt das Joch?* Das hebräische Verb ist unklar. Luzzatto: wenn Esau unter dem Druck stöhnt. Alter: wenn er sich auflehnt. Daʿat Mikra: wenn er fortzieht. Isaak rate ihm damit, Kanaan zu verlassen, was Esau später tut (36,6–8).
 - *Steht Esaus Schicksal fest?* Nein, sagt Grumet: Ob er dient, hängt auch von ihm selbst ab. Offen war schon das Gotteswort an Rebekka (25,23), nur hatte sie das nicht bemerkt. Isaak spricht es aus.
 - *Hat sich das erfüllt?* Sarna verweist auf die Geschichte: David unterwarf Edom (2 Sam 8,14), unter König Joram von Juda wurde es im 9. Jahrhundert v. wieder frei (2 Kön 8,20–22). Unter Ahas verlor Juda auch die Hafenstadt Elat an Edom.
@@ -176,6 +178,6 @@ Von dem, „was du ihm getan hast“, spricht sie, als wäre es allein Jakobs Ta
 - *Wie könnte sie „beide“ verlieren?* Der Mörder würde von Richtern oder Verwandten getötet (Luzzatto, ähnlich Sarna) oder müsste fliehen (Luzzatto). Luzzatto vergleicht die Frau aus Tekoa, deren einem Sohn nach dem Tod des anderen die Blutrache droht (2 Sam 14,7). Alter denkt daran, dass die Brüder einander umbringen. Sarna nennt daneben eine andere Lösung: „Beide“ sind Isaak und Jakob, weil Esau zuschlagen will, sobald der Vater tot ist.
 - *Was verrät das Wort „verwaist“?* Das hebräische Verb meint vor allem den Verlust eigener Kinder (vgl. 42,36; 43,14). Bezieht man „beide“ auf die Söhne, so träfe Rebekka der Verlust Esaus ebenso wie der Jakobs. Sie bevorzugt den einen und bleibt doch die Mutter beider (Grumet).
 
-**46 Vor Isaak klagt sie nur über die hetitischen Frauen.**
+**46 Vor Isaak klagt sie nur über die hethitischen Frauen.**
 Jakob muss fort, und dafür braucht sie Isaaks Einverständnis. Von Esaus Mordplan sagt sie nichts. Sarna nennt zwei Gründe: Rücksicht auf Isaak und die Sorge, ihre Rolle bei der Täuschung könnte bekannt werden. Das Argument trifft, weil Isaak unter Esaus Ehen ebenso leidet (26,35). Zugleich setzt sie Esau herab, ohne ihn zu nennen (Alter). Sarna hört auch einen leisen Vorwurf an Isaak, der diesen Sohn bevorzugt hat. Die Frage, was ihr das Leben noch soll, erinnert an ihre Klage in der Schwangerschaft (25,22; Alter, Daʿat Mikra). Grumet betont, dass sie auch jetzt nicht ganz aufrichtig ist, denn von der Täuschung sagt sie ebenfalls nichts. Zugleich bringt sie Isaak zu der Einsicht, dass Jakob der rechte Nachfolger ist, und übernimmt damit die Rolle, die Sara gegenüber Ismael hatte.
 - *Warum ist ein Buchstabe klein geschrieben?* Im hebräischen Text ist das Kof am Anfang von „ich bin überdrüssig“ klein. Luzzatto vermutet einen alten Schreiberbrauch: Endete ein Wort mit demselben Buchstaben, mit dem das nächste begann, so schrieb man ihn nur einmal. Als man ihn später ergänzte, war nur wenig Platz. Ebenso erklärt er das kleine Alef in Lev 1,1.

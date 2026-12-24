@@ -171,12 +171,12 @@ Eben ging es um den Unterhalt jedes Einzelnen, nun geht es um das ganze Volk und
 **23 Dann vertreibt der Ewige all diese Völker, und ihr beerbt Völker, die größer und mächtiger sind als ihr.**
 In 9,1–2 klang derselbe Satz wie eine feste Zusage. Hier zeigt sich, dass sie an eine Bedingung geknüpft ist (Tigay). Sforno nennt einen Zweck: Israel soll einen Ort haben, an dem es ohne Not leben und Gottes Willen tun kann.
 
-**24 „Jeder Ort, auf den eure Fußsohle tritt, wird euch gehören“: von der Wüste und dem Libanon, vom Strom, dem Euphrat, bis an das hintere Meer.**
+**24 „Jeder Ort, auf den eure Fußsohle tritt, wird euch gehören“: von der Wüste und dem Libanon, vom Strom, dem Eufrat, bis an das hintere Meer.**
 Ein Land zu durchschreiten war vielleicht eine alte Form, es zu erwerben. So sollte schon Abraham das Land durchziehen (Gen 13,17; Tigay). Das „hintere Meer“ ist das Mittelmeer. Man richtete sich im Altertum nach Osten aus, und so lag der Westen im Rücken (Tigay, Alter). Aus demselben Grund ist der Süden im Hebräischen „rechts“ und der Norden „links“.
 - *Eine Zusage oder zwei?*
   - Eine: So Raschbam. Der erste Teil gilt dem Kampf gegen die sieben Völker, der zweite nennt die Grenzen.
   - Zwei: So Ramban mit dem Sifre. Zuerst ist jeder Ort gemeint, den Israel einmal hinzugewinnt, dann das eigentliche Land. Daʿat Mikra findet das im Wortlaut bestätigt. „Wird euch gehören“ steht schon vor den Grenzen, die Akzente setzen dort eine Pause, und in Jos 1,3–4 sind es zwei Verse. Die Weisen knüpfen daran eine Reihenfolge: erst das eigene Land, dann anderes. David habe sie missachtet, als er Teile Syriens eroberte, während neben Jerusalem noch Jebusiter saßen. Darum stritten sie, ob diese Gebiete als Land Israel gelten.
-- *Wo verlaufen die Grenzen?* Die Wüste liegt im Süden (Raschbam, Hoffmann, Daʿat Mikra, Tigay), der Libanon im Norden. Der Netziv sucht die Wüste im Osten. Den Euphrat rechnet Hoffmann zum Osten; Raschbam, der Netziv und Tigay rechnen ihn zum Norden, Daʿat Mikra zum Nordosten. Für den Osten vermisst Tigay eine Angabe. Sie sei aber klar, denn das Volk ist im Begriff, den Jordan zu überschreiten.
+- *Wo verlaufen die Grenzen?* Die Wüste liegt im Süden (Raschbam, Hoffmann, Daʿat Mikra, Tigay), der Libanon im Norden. Der Netziv sucht die Wüste im Osten. Den Eufrat rechnet Hoffmann zum Osten; Raschbam, der Netziv und Tigay rechnen ihn zum Norden, Daʿat Mikra zum Nordosten. Für den Osten vermisst Tigay eine Angabe. Sie sei aber klar, denn das Volk ist im Begriff, den Jordan zu überschreiten.
 - *Warum reichte das Land nie dauerhaft so weit?* Die Zusage steht unter der Bedingung von V. 22, und die wurde nicht erfüllt (Hoffmann). Zu den engeren Grenzen in Num 34 siehe dort.
 
 **25 „Niemand wird vor euch bestehen“; Furcht und Schrecken vor euch legt der Ewige auf das ganze Land.**

@@ -28,6 +28,11 @@ f19b88863c
 4879b06729	tradition,arch
 8547001a62	aufbau
 52c05d8003	sprache,orient
+20bfa52259	arch,sprache
+3a4974a5fb	arch
+834e4c0183	arch
+a32509cc43	sprache
+613369fceb	orient
 4dfa26c0b9	
 277921629c	sprache
 ce748e5269	person
@@ -60,18 +65,24 @@ b21aedf795
 20033c75dc	hist,sprache
 9640fa57c5	sprache
 517ca30a6a	
-a5e6c81d1a	orient
+730224eea6	orient
 7245bdf1d7	hist,ort
 22670e1e7b	
 3da7c4a8ef	midrasch
 0ab43dd56d	
 68aeb448ef	
 c91b5237bb	hist
+7768ae99f0	ort
+190abdad8d	arch
+e510c393fe	
+d49ec11725	hist
+30a7415e6d	sprache
 2eabf3c78d	ort
 e7127626e9	
 fb75b4c613	
 0f68b965eb	
 f72cff2f1a	
+2d385d7e81	arch
 2705870342	hist
 b1a8477b2a	
 58071ccf3c	person
@@ -81,7 +92,9 @@ b1a8477b2a
 2cd63ce02b	ort
 abbc2cf047	
 52f55be695	sprache
-ab9144c7e3	arch,hist,tradition
+03d1b79745	arch,hist,tradition
+e01d2a4ab1	arch,krieg
+d0e8678fd8	hist
 a682d8f62f	person
 d9c942ef1d	midrasch
 9403e172bf	person
@@ -106,6 +119,7 @@ bf9ee7a1e1
 1b8c473925	
 ca0d88d878	sprache
 d2a5eaf3e1	aufbau
+88ec82ab50	person
 248ebd70cf	person,frage
 3a5c364a3b	midrasch
 a56386d1fd	midrasch

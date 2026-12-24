@@ -18,14 +18,17 @@ d831b8519f	halacha
 2affa8e001	
 084edb9542	orient,arch,hist
 afb5da0d92	sprache
+6102c97e7d	sprache,kult
 d7872b45db	kult
 8d837b938c	
 65860a9da3	
 058747994e	
 b823f554e4	hist
+3829a48667	orient,kult
 bc14502019	
 f61b9a7012	halacha
 97c3d08828	kult
+a81f253c07	arch,orient
 45ba621f65	sprache
 cf0220d1af	
 67230b5e62	kult
@@ -110,6 +113,7 @@ dd52e84e31	orient,prophetie
 5a31ba2fc0	orient
 ceb3a648a0	aufbau
 7a2d4f7a6b	sprache,arch
+46baefcb33	arch,ort
 6f0834ec27	
 ca05a04e24	
 788cf39187	ethik

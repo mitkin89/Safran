@@ -27,6 +27,8 @@ b9c862d7c2
 37456579d5	person
 7dcfe7839a	midrasch
 f3da59c92f	sprache
+08214ef1c4	arch
+87c5efde88	ort
 79f39532c6	
 643f303e33	person
 12180db894	
@@ -43,23 +45,28 @@ a781750af6	sprache
 0d9fb5acc0	
 d1b042f2d4	midrasch
 86886b14ff	sprache,hist
+79d4c8bd6a	orient
+4962a2c75d	sprache
 1970e44d04	
 606d0ef549	sprache
 86a99cde94	
+1b360a4ab3	sprache,orient
 bb3d12add5	ethik
 d4b5593fb0	
 9eb2812e45	
 e3995f0c01	aufbau
 0db5c228a0	
 8c6ab3dbf1	krieg,midrasch
-5cafcba29f	orient,tradition
+8534937054	orient,tradition
 19b8abad7a	krieg
 bbe3fa812e	
 de842cd0d7	orient,tradition
 fb9dcd2926	midrasch
+e064d36962	orient
 3246b3f077	sprache,aufbau
 15653adfb9	sprache
 77f5ad71eb	arch,tradition,ort
+24ee5c6f46	ort
 7d4275b6c4	hist,arch
 c952472de4	tradition,hist
 e217c590eb	ort
@@ -69,4 +76,5 @@ e78cae0415	midrasch,ethik
 2357c5284c	sprache,orient,arch
 4678a0a0b0	ethik,antwort
 ea0d3068c6	arch
+a76d8cbd08	ort
 6053947595	

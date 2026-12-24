@@ -1,6 +1,6 @@
 # Genesis 44 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef stellt die Brüder ein letztes Mal auf die Probe. Sein Silberbecher wird in Benjamins Sack gefunden, und Benjamin soll als Sklave in Ägypten bleiben. Nun muss sich zeigen, ob die Brüder auch Rahels zweiten Sohn im Stich lassen. Juda antwortet mit einer langen Rede und bietet sich selbst als Ersatz an.
 
@@ -21,8 +21,10 @@ Ihre Furcht, Freiheit und Tiere zu verlieren (43,18), scheint widerlegt (Sarna, 
 
 **4–6 Der Verwalter holt sie ein und wirft ihnen vor, Gutes mit Bösem zu vergelten.**
 Von Becher und Diebstahl spricht er nicht ausdrücklich. Sarna erklärt es damit, dass die Unklarheit Angst machen soll. Luzzatto meint, er tue so, als wüssten sie genau, worum es geht. Daʿat Mikra sieht darin auch Rücksicht auf ihre Ehre und die ihres Vaters. „Gutes mit Bösem“ weist auf 50,20 voraus: Dort sagt Josef, Gott habe ihre böse Absicht zum Guten gewendet (Sarna). „Nachjagen“ und „einholen“ kehren beim Auszug wieder (Ex 14,8–9; Daʿat Mikra).
+- *Was war „der über dem Haus“ für ein Amt?* In Ägypten hieß so ein hoher Beamter, der den Palast und den Staatsschatz verwaltete. In Inschriften der 12. und 18. Dynastie steht er gleich nach dem Wesir. Auch die Assyrer kannten den Titel. In Israel trugen ihn Achischar unter Salomo, Obadja unter Ahab und Eljakim unter Hiskija (1 Kön 4,6; 18,3; Jes 36,3; Olam ha-Tanach). In unserer Erzählung dient ein solcher Mann in Josefs eigenem Haus.
 - *Wie diente der Becher der Wahrsagung?* Alter und Sarna denken an Zeichen in der Flüssigkeit, etwa an Muster auf der Oberfläche. Luzzatto widerspricht dieser Art von Deutung: Das Verb meine immer, ein Ereignis als Vorzeichen zu nehmen. Fiele der Becher oder ginge er verloren, so wäre das ein schlechtes Zeichen für den Herrn. Luzzatto stützt sich auf den Talmud (Sanhedrin 65–66): Dort deutet einer es als Zeichen, wenn ihm das Brot aus dem Mund oder der Stock aus der Hand fällt. So verstehe auch Laban seinen Wohlstand (30,27).
 - *Zum Hintergrund:* Aus Babylonien ist ein Handbuch des frühen 2. Jahrtausends v. bekannt, das Muster von Öl auf Wasser in einem Becher deutet. Für Ägypten sind sichere Belege viel jünger; zwei kleine Figuren könnten den Brauch nach Kitchen aber schon früher zeigen.
+- *Was sah man im Becher?* Olam ha-Tanach nennt neben Tropfen von Wasser, Wein oder Öl einen weiteren Brauch: Man legte Stücke aus Edelmetall hinein und betrachtete ihr Bild in der Flüssigkeit. Ein mesopotamischer Hymnus rühmt den Sonnengott, er gebe dem Fragenden Antwort im Becher des Sehers. Darum zählt an Josefs Becher nicht der Wert des Silbers, sondern sein angeblicher Gebrauch.
 - *Glaubt Josef daran?* Der Text sagt es nicht. Die Brüder sollen es nur annehmen (Sarna). Für Israel ist Wahrsagerei später verboten (Dtn 18,10; Sarna). Daʿat Mikra betont, dass der Becher nach ägyptischer Vorstellung fast ein heiliges Gerät war. Darum habe der Diebstahl als todeswürdig gelten können.
 
 **7–8 Die Brüder weisen den Verdacht zurück.**
@@ -57,6 +59,7 @@ Er bestreitet den Fund nicht und bietet alle als Sklaven an.
 - *Welche Schuld?* Alter hört unter dem Zugeständnis das Bewusstsein der wirklichen Schuld an Josef (vgl. 42,21). Daʿat Mikra deutet ähnlich: Schuldig seien sie vor Gott, nicht in dieser Sache vor dem Menschen. Sarna hält das für möglich, ebenso den alten Glauben, jedes Unglück sei Strafe für eine Sünde. Ein Midrasch, den Daʿat Mikra dem einfachen Sinn sehr nahe sieht, vergleicht Gott mit einem Gläubiger: Er hat eine Gelegenheit gefunden, einen alten Schuldschein einzulösen.
 - *Ist das Geständnis Taktik?* Luzzatto meint, ja: Leugnen hätte Josef nur erzürnt. Juda will, dass alle bei Benjamin bleiben, statt ihn allein der Willkür des Herrn zu überlassen. Vielleicht könnten sie später gemeinsam fliehen. Auch die Reue über Josef nennt er als möglichen Grund. Sarna erwägt ebenfalls ein bewusst falsches Geständnis zu Benjamins Schutz. Nach Rosenmüller, den Luzzatto anführt, hielt Juda Benjamin wirklich für den Dieb.
 - *Maß für Maß:* Die Josef in die Sklaverei brachten, bieten sich ihm selbst als Sklaven an, ohne ihn zu erkennen (Alter, Daʿat Mikra). Der Becher lag im Sack, doch Juda spricht von der „Hand“. Alter sieht darin das Motiv der Hände wieder, das für Tat und Verantwortung steht.
+- *Gefunden oder ertappt?* „Finden“ steht in V. 1–17 siebenmal. Das Verb kann auch „erwischen“ bedeuten. Olam ha-Tanach hält für möglich, dass die Wiederholung darauf hinaus will: Gesucht wird ein Becher, ertappt werden die Brüder bei ihrer alten Schuld.
 
 **17 Josef will nur Benjamin behalten, die anderen sollen in Frieden heimkehren.**
 Das ist die eigentliche Probe. Sie könnten gehen und den Bruder zurücklassen, wie sie es mit Josef taten (Alter). Doch auch die Treue zu Benjamin hätte einen Preis, denn zu Hause wartet man auf das Getreide (Sarna). Benjamin heißt hier „der Mann“. Daʿat Mikra erklärt: Als Erwachsener ist er für seine Tat verantwortlich. Mit „Das sei fern von mir“ greift Josef zu dem Wort, mit dem Abraham Gerechtigkeit für Sodom forderte (18,25): Unschuldige sollen nicht mit dem Schuldigen büßen (nach Daʿat Mikra).
@@ -64,8 +67,13 @@ Das ist die eigentliche Probe. Sie könnten gehen und den Bruder zurücklassen, 
 **18 Juda tritt vor und bittet um Gehör.**
 Es beginnt die längste Rede der Genesis. Ihr Ziel ist Judas Angebot am Schluss. Rückblick und Sorge um den Vater bereiten es vor (Sarna). Vom Becher schweigt sie ganz (Daʿat Mikra, Sarna). „Vater“ kommt vierzehnmal vor, denn auf ihn soll Josef Rücksicht nehmen (Daʿat Mikra). Auch andere Leitwörter hat Daʿat Mikra gezählt: je siebenmal „mein Herr“, „der Knabe“ und Bezeichnungen für den Bruder, dreizehnmal „Knecht“.
 - *Bitte oder Angriff?* Daʿat Mikra stellt zwei Ansichten gegenüber. Raschi hört nach dem Midrasch Härte: Von Anfang an habe Josef Vorwände gesucht. Ramban hört nur das Werben um Mitleid. „Er trat vor“ steht auch bei Abraham, als er für Sodom eintritt (18,23).
+- *Wie ist die Rede gebaut?* Olam ha-Tanach erkennt drei Schritte, die beiden letzten beginnen mit „und nun“:
+  - V. 18–29: Juda blickt zurück. Scheinbar berichtet er nur, in Wahrheit klagt er über ein Unrecht, das er nicht offen beim Namen nennen darf.
+  - V. 30–32: Er schildert, was dem Vater droht.
+  - V. 33–34: Er macht sein Angebot und begründet es zweifach. Aus der Vergangenheit bindet ihn die Bürgschaft, in der Zukunft fürchtet er den Tod des Vaters. Der letzte Satz ist eine Frage, auf die es keine Antwort braucht.
 - *Warum „in die Ohren meines Herrn“?* Daʿat Mikra führt Reggio an: Wegen der Sitzordnung, des Geldes und des Bechers ahnt Juda, dass der Ägypter Hebräisch versteht. Er will ihn ohne Dolmetscher erreichen, der die Worte entstellen könnte.
 - *„Du bist wie Pharao“:* Luzzatto (nach seinem Schüler A. Ch. Mainster) versteht es als Entschuldigung. Einem so hohen Herrn zu widersprechen, steht Juda eigentlich nicht zu. Sarna hört auch den Hinweis, dass Josef begnadigen kann. Daʿat Mikra hält das ebenfalls für möglich und erinnert daran, dass Juda selbst einst ein Todesurteil aufhob, als er seinen Irrtum erkannte (38,26).
+- *Sah Josef auch so aus?* Olam ha-Tanach hält es für fast sicher, dass „wie Pharao“ auch das Äußere meint: Kleidung und Glanz des zweiten Mannes im Reich.
 - *Wie verändert Juda den Hergang?* Kein Wort davon, dass Josef die Brüder je beschuldigt hat, weder als Spione noch als Diebe. Bei aller Höflichkeit klingt es nun so, als habe eher Josef Unrecht getan: Er fragte nach der Familie und will ihr jetzt den Liebsten nehmen. Grumet vergleicht Jakobs empörte Rede an Laban (31,36–42), die ebenfalls die ganze Vorgeschichte aufrollt.
 
 **19 Juda erinnert daran, dass Josef nach Vater und Bruder gefragt hat.**

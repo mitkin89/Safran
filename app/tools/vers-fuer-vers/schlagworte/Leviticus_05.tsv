@@ -2,8 +2,10 @@ d2ce38ff98	kult
 0bd3925bf5	sprache
 e40cc99cbf	halacha,orient
 7d72ce862d	ethik
+61caf0ec0d	sprache,ethik
 61ff268ade	ethik,orient,frage
 3cde904e77	
+75b25cd00d	ethik
 192fe27025	kult
 0e3f066c86	kult,orient
 6c99c92c3e	sprache
@@ -19,11 +21,14 @@ c18cc80429
 b7265f553d	halacha
 1c836f0ba9	ethik
 7b24bc313d	tradition,orient,hist
+99e95a5ada	orient,kult
+8a4bac20ce	orient,ethik
 be1ff61b92	text
 5566394a82	sprache
 3a945f68af	halacha
 090a1b24b2	ethik
 f289a9c00b	arch,orient
+d1bec146f6	sprache
 bf58184282	kult,midrasch
 c87bb99a8e	
 b22911b165	
@@ -46,7 +51,7 @@ c1c0d26133	halacha
 1b5a4e2a49	ethik
 9a160ddef8	
 2a0ec498a9	halacha
-35c2f5189c	orient,ethik
+512252c812	orient,ethik
 67e5c8c95e	ethik,midrasch
 a91fe54e37	halacha
 3cfd61d522	

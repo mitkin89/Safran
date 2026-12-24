@@ -1,6 +1,6 @@
 # Wajikra 21 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; J. Milgrom; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach den Heiligkeitsgesetzen für ganz Israel (Kap. 18–20) folgen Vorschriften für die Priester. Leibtag beobachtet, dass es zunächst um ihr Verhalten außerhalb des Heiligtums geht: Weil sie dort dienen, gelten für sie auch im Alltag strengere Regeln. Das Kapitel behandelt Trauer und Ehe, erst für alle Priester (V. 1–9), dann für den Hohepriester (V. 10–15), und schließlich körperliche Fehler, die vom Altardienst ausschließen (V. 16–23). Hoffmann sieht eine Stufung: Wie Israel unter den Völkern, so sind die Priester in Israel zu besonderer Heiligkeit und zum Vorbild bestimmt. Nach Milgrom sind Priester von Geburt an heilig, können diese Heiligkeit aber durch ihr Verhalten mindern.
 - *Wie ist das Kapitel gebaut?* Die Abschnitte über Priester (V. 1–9) und Hohepriester (V. 10–15) laufen parallel: Tote und Trauer, Mahnung zur Heiligkeit, Ehe, Entweihung zwischen Eltern und Kindern. Im Einzelnen kehrt der zweite die Folge oft um, etwa „Mutter und Vater“ (V. 2) in „Vater und Mutter“ (V. 11). So zeigt es ein Beitrag von C. E. Hayes in Milgroms Kommentar. Milgrom hält die Wiederholungen, die manchen überflüssig schienen, darum für bewusst gesetzt.
@@ -67,6 +67,7 @@ Das „du“ gilt ganz Israel; nach Hoffmann ist vielleicht Mose als dessen Vert
 **9 Die Tochter eines Priesters, die sich durch Unzucht entweiht, wird mit dem Feuertod bestraft.**
 Sie entweiht zugleich ihren Vater: Die Schande fällt auf ihn, doch dienstfähig bleibt er (Daʿat Mikra, Milgrom). Nach dem Talmud verflucht man nun den, der sie gezeugt und aufgezogen hat (Milgrom).
 - *Um wen geht es?* Die Weisen schließen eine Unverlobte aus; nach der geltenden Lehre ist die Verheiratete gemeint (Daʿat Mikra). Hoffmann räumt ein, dass der Wortlaut weiter klingt und dass Philo und Josephus ihn so verstanden. Er stützt die Weisen aber durch Dtn 22,20–21: Töchter wurden meist schon früh verlobt, bestraft wurden sie erst als Erwachsene. Milgrom hält es für möglich, dass auch vorehelicher Verkehr gemeint ist.
+- *„Sie fängt an“ oder „sie entweiht sich“?* Das Verb *techel* könnte „anfangen“ heißen. Olam ha-Tanach zieht „sich entweihen“ vor, denn gleich danach steht dieselbe Wurzel: „Ihren Vater entweiht sie.“
 - *Warum Feuer?* Hoffmann sieht darin eine Läuterung der Priesterschaft. Milgrom erkennt eine alte Strafe für Ehebruch, die schon bei Tamar (Gen 38,24) und in der Zeit Simsons (Ri 15,6) begegnet.
 
 **10 Der Hohepriester darf auch in Trauer sein Haar nicht wild wachsen lassen und seine Kleider nicht einreißen.**
@@ -107,6 +108,9 @@ Die Regel gilt für alle Generationen. Sie betrifft den Dienst, nicht die Zugeh�
 **18 Genannt werden zuerst Blinde, Lahme und Menschen mit Veränderungen an Gesicht oder Gliedern.**
 Nach den Weisen genügt es, dass ein Auge blind oder ein Bein lahm ist (Daʿat Mikra). Die zwölf Fehler in V. 18–20 sind Beispiele, zu denen die Überlieferung viele weitere stellt (Hoffmann, Daʿat Mikra, Milgrom), insgesamt rund 140 (Daʿat Mikra, Milgrom). Hoffmann schließt daraus, dass die Einzelheiten von jeher mündlich überliefert waren. Auch ein vorübergehender Fehler schließt aus, solange er besteht (Hoffmann, Daʿat Mikra).
 - *Was heißen „charum“ und „sarua“?* Beides ist unsicher (Alter, Milgrom). Daʿat Mikra bezieht „charum“ mit den Weisen auf eine eingedrückte Nase, „sarua“ auf ein Glied, das länger ist als das andere. Die Weisen denken dabei besonders an die Hüfte (Hoffmann).
+- *Warum werden Blinde und Lahme so oft zusammen genannt (etwa 2 Sam 5,6)?* Blindheit war in der alten Welt häufig. Olam ha-Tanach führt sie meist auf ansteckende Krankheiten zurück. Dieselben Krankheiten schädigten oft auch die Beine.
+- *Woran denkt man bei „pisseach“, dem Lahmen?* Vielleicht an seinen Gang: Er setzt springend auf, wie Gott in Ägypten die Türen „überspringt“ (Ex 12,23). Die Mischna (Schabbat 6,8) kennt schon ein Hilfsmittel. Wem ein Fuß fehlt, der geht mit einer Stütze aus Holz (Olam ha-Tanach).
+- *Steckt „charum“ in einem Namen?* In Neh 3,10 kommt ein Mann vor, dessen Vater Charumaf heißt. Manche halten das für einen Beinamen, der von einem solchen Fehler an der Nase kommt (Olam ha-Tanach).
 - *Warum fehlen Taube und Stumme?* Die Weisen zählen sie zu den weiteren Fehlern (Milgrom). Milgrom selbst vermutet, dass die Auswahl den zwölf Fehlern der Opfertiere angepasst ist (22,22–24).
 
 **19 Es folgen Bein- und Armbrüche.**
@@ -114,8 +118,11 @@ Milgrom denkt an einen unverheilten Bruch. Daʿat Mikra schließt Glieder ein, d
 
 **20 Die Liste schließt mit Fehlern an Wuchs, Augen, Haut und Hoden.**
 - *„Gibben“ und „dak“:* Milgrom denkt an gekrümmten Rücken und Kleinwuchs, Daʿat Mikra zuerst an ungewöhnlich hohen und kleinen Wuchs. Hoffmann neigt mit den Weisen zu Fehlern der Augenbrauen und einem Häutchen im Auge, weil der Satz Fehler aufzählt und nicht Menschen.
+- *Auch Berge haben Fehler:* In Ps 68,17 heißen die Berge, die neidisch auf den Sinai blicken, *gawnunim*. Bar Kappara (Megilla 29a) hört darin *gibben*. Eine Stimme vom Himmel fragt sie: Warum streitet ihr mit dem Sinai? Neben ihm seid ihr alle voller Fehler (Olam ha-Tanach).
 - *„Teballul“ im Auge:* Nach den Weisen gehen Weiß und Dunkel ineinander über (Hoffmann, Daʿat Mikra). Luzzatto vergleicht das Wort mit dem für „Schnecke“ und denkt an ein Auge, das Schleim absondert.
+- *Was sagt die Heilkunde zu den Augen?* Olam ha-Tanach denkt bei *dak* an den grauen Star, der die Linse trübt. Beim *teballul* wächst vielleicht die Bindehaut über den Rand der Hornhaut. Eine Bildlegende im selben Buch deutet allerdings auch ihn als grauen Star.
 - *„Garab“ und „jallefet“:* Hautkrankheiten, deren Art nicht mehr bekannt ist (Daʿat Mikra). Milgrom nimmt an, dass sie anders als der Aussatz in Kap. 13 nicht unrein machten.
+- *Sind es Formen einer Krankheit?* Olam ha-Tanach hält zwei Arten des Ekzems für möglich. Beim *garab* ist die Haut trocken und juckt. Bei *jallefet* folgt es der alten Beschreibung, die Raschi wiedergibt: außen feucht und innen trocken.
 - *„Meroach aschech“:* Eine Quetschung oder eine Schwellung der Hoden; beide Deutungen sind alt (Hoffmann, Milgrom). Daʿat Mikra vertritt die erste, Luzzatto nennt beide. Milgrom bemerkt, dass dieser Fehler nicht zu sehen ist; er stehe hier wohl, weil auch die Liste der Opfertiere ihn nennt (22,24).
 
 **21 Kein Nachkomme Aarons mit einem solchen Fehler tritt heran, um Opfer darzubringen.**

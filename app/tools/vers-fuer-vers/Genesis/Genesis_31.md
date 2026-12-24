@@ -1,6 +1,6 @@
 # Genesis 31 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach zwanzig Jahren verlässt Jakob seinen Schwiegervater Laban. Er geht heimlich, wird verfolgt und muss sich gegen den Vorwurf des Diebstahls verteidigen, ohne zu wissen, dass Rahel wirklich etwas gestohlen hat. Am Ende steht ein Vertrag. Aus dem Familienstreit wird dabei eine Abmachung zwischen zwei Völkern, Israel und Aram. Sarna gliedert das Geschehen in sechs Szenen. In den ersten beiden handelt vor allem Jakob, in den nächsten beiden Laban, dann wieder Jakob, bis zuletzt beide als gleiche Partner einen Vertrag schließen.
 
@@ -62,7 +62,12 @@ Er handelt schnell und plant gut (Daʿat Mikra). Labans eigene Herde lässt er b
 Die Schur war harte Arbeit mit vielen Leuten und endete mit einem Fest. Der Zeitpunkt ist für die Flucht also günstig (Luzzatto, Alter, Sarna). Mesopotamische Texte des 18. Jahrhunderts v. zeigen den Aufwand: Ein Brief aus Mari verlangt drei- bis vierhundert Mann für drei Tage, anderswo reichten nicht einmal tausend (Sarna).
 - *Was sind Terafim?* Alter denkt an kleine Figuren der Hausgötter, die Familie und Wohlstand schützen sollten. Sarna nennt das als verbreitete Ansicht, hält aber vieles für ungeklärt. Luzzatto hält sie für ein Gerät, mit dem man wie durch ein Los die Zukunft erfragte. Auch für Daʿat Mikra sind sie ein Mittel der Wahrsagerei (vgl. Ez 21,26), das Laban zugleich als Gott verehrte. Sarna sieht diesen Gebrauch in der Bibel ebenfalls belegt. Kitchen denkt an kleine Ahnenfiguren, die vielleicht der Wahrsagerei dienten. Ihre Größe war verschieden: Hier passen sie in einen Sattel, bei David liegt eine so große Figur im Bett, dass man sie für einen Menschen hält (1 Sam 19,13.16; Sarna).
 - *Was bedeutet das Wort?* Sicher ist es nicht. Sarna erwägt einen Spottnamen, etwa „Schlaffes“ oder eher „Faulendes“, aber auch ein hethitisches Wort für „Geist“.
+- *Schutzgeister des Hauses?* Olam ha-Tanach verbindet das Wort mit dem hethitischen *tarpi*. Ihm entsprechen im Akkadischen die Schutzgeister *schedu* und *lamassu*, die über den Menschen wachen, wenn er kommt und geht; ihre Figuren standen am Tor von Haus und Tempel. Die Terafim stellten nach dieser Erklärung die Seelen der Ahnen dar, die das Haus behüten. Die Bibel nennt ihre Auskünfte Trug (Sach 10,2).
 - *Warum nimmt Rahel sie mit?* Sie glaubte an ihre Auskunft, ohne Götzen zu dienen (Luzzatto). Alter rechnet damit, dass sie auch als Jakobs Frau noch an den Hausgöttern hing. Sarna und Daʿat Mikra erwägen, dass Laban nicht durch Wahrsagen von der Flucht erfahren sollte. Der Midrasch sagt, sie wollte den Vater vom Götzendienst abbringen (Daʿat Mikra). Um ein Erbrecht, wie es ein Vertrag aus Nuzi mit den Hausgöttern verbindet, ging es nach Sarna nicht: Jakob verlässt das Land für immer.
+- *Nahm man Hausgötter auf Reisen mit?* Dafür gibt es Beispiele aus mehreren Völkern (Olam ha-Tanach):
+  - Der Assyrerkönig Sanherib berichtet, er habe den König von Aschkelon samt den Göttern seines Vaterhauses, seiner Frau und seinen Kindern weggeführt.
+  - Josephus erzählt von einer Frau aus dem Partherreich, die in Gefangenschaft geriet und die Götterbilder ihres Mannes heimlich mitnahm. Das sei dort Brauch, wenn man in die Fremde ziehe (Altertümer 18, 344).
+  - In der römischen Sage nimmt Äneas auf der Flucht aus Troja die Götter seines Hauses mit. Auf einem etruskischen Krug (um 470 v.) trägt seine Frau sie auf dem Kopf.
 - *Oder steckt ein Plan dahinter?* Der Text nennt kein Motiv. Grumet schließt aus den Folgen auf eine andere Absicht. Rahel weiß, dass ihr Vater Jakob nachjagen und ihn des Diebstahls beschuldigen wird. Gerade dieser falsche Vorwurf soll Jakob so aufbringen, dass er Laban endlich entgegentritt. Ohne die Terafim bliebe nur die Klage über die heimliche Abreise. Diese hält Grumet für berechtigt, und Jakob wäre nach seiner Ansicht beschämt mit zurückgegangen.
 - *War es recht?* Sarna verneint das. Dass Rahel unter ihrem Vater gelitten hat, lässt er nicht als Entschuldigung gelten. Der Sohar, den Daʿat Mikra anführt, urteilt ähnlich streng: Ihre Absicht war gut, dennoch wurde sie bestraft, weil sie dem Vater Schmerz zufügte.
 
@@ -73,6 +78,10 @@ Das heißt, er täuscht ihn, indem er seine Abreise verschweigt. Rahel stiehlt e
 
 **21 Er überquert den Eufrat in Richtung Gilead.**
 „Der Strom“ ist in der Bibel der Eufrat. Gilead ist das Bergland östlich des Jordans, gemeint ist hier der nördliche Teil (Daʿat Mikra). Einst floh Jakob vor Esau zu Laban, nun flieht er vor Laban zurück. Dieselben Verben „fliehen“ und „aufstehen“ rahmen die ganze Zeit in der Fremde (vgl. 27,43; Sarna).
+- *Welche Wege führten von Haran nach Gilead?* Zwei, und beide überqueren den Eufrat und treffen sich bei Damaskus (Olam ha-Tanach):
+  - im Westen bei Karkemisch, dann über Aleppo und Hamat
+  - im Osten den Fluss Balich entlang, dann durch die Wüste über die Oase Tadmor
+- *Welches Gebirge heißt hier Gilead?* Das Bergland zwischen den Flüssen Jarmuk und Jabbok, das heute Adschlun heißt. Von Damaskus aus erreichte Jakob es auf der Königsstraße, die nach Süden führt (Olam ha-Tanach).
 
 **22–23 Laban erfährt es am dritten Tag und holt ihn nach sieben Tagen ein.**
 Er nimmt „seine Brüder“ mit, also Verwandte und wohl auch bewaffnete Leute und Verbündete (Daʿat Mikra). Daʿat Mikra vergleicht den Auszug aus Ägypten: Auch dem Pharao meldet man, dass Israel geflohen ist, und auch er jagt hinterher (Ex 14,5; 15,9). In Jakobs Flucht selbst sieht es ein Vorzeichen für die Nachkommen, die einmal aus Babylonien fliehen sollen (Jes 48,20).
@@ -96,6 +105,7 @@ Mit „Söhnen“ sind die Enkel gemeint (Alter, Daʿat Mikra). Laban behandelt 
 
 **29 Laban könnte ihm schaden, aber Gott hat es verboten.**
 Er hat genügend Männer bei sich (Alter, Daʿat Mikra). „El“ bedeutet in dieser Redewendung nicht „Gott“, sondern „Kraft“ (Luzzatto, Daʿat Mikra). Dass er „der Gott eures Vaters“ sagt, erklärt Daʿat Mikra mit Radak: Er spricht Jakob zusammen mit den Kindern an.
+- *Oder ist doch ein Gott gemeint?* Olam ha-Tanach vergleicht die Wendung *el jadi* mit dem akkadischen *il idi*. So nannte man den persönlichen Schutzgott eines Menschen. Laban spräche dann nicht von der „Kraft“ seiner Hand, sondern von einem solchen Schutzgott.
 
 **30 „Warum hast du meine Götter gestohlen?“**
 Erst zeigt Laban Verständnis für das Heimweh, dann bringt er den schwersten Vorwurf vor. Sarna sieht darin Berechnung. Laban sagt „meine Götter“. Der Erzähler sagt „Terafim“, was vielleicht abschätzig klingt (Alter, Sarna). Grumet hört auch Spott: Jakob habe Heimweh wie ein Kind. Dreimal spricht Laban in dieser Rede vom Stehlen (V. 26.27.30) und trifft damit den Mann, der seit der Sache mit dem Segen den Ruf des Diebes loswerden will.
@@ -117,6 +127,7 @@ Er antwortet nicht, sondern beginnt sofort.
 
 **34 Rahel sitzt auf den Terafim.**
 Sie hat sie im Sattel des Kamels versteckt. Ein Relief aus Tell Halaf (um 900 v.) zeigt einen kastenförmigen Sattel dieser Art (Sarna). Luzzatto führt die Erklärung an, es sei ein überdachter Sitz für Frauen gewesen. Dass jemand auf den „Göttern“ sitzt, gibt sie der Lächerlichkeit preis (Alter).
+- *Passen Götterfiguren in einen Kamelsattel?* Olam ha-Tanach zeigt dazu eine Tonfigur, die wohl aus der Gegend von Palmyra stammt (2.–3. Jh. n.): Zwei junge Musikantinnen reiten auf einem Kamel. In solchen Sätteln konnte man auch ziemlich große Dinge leicht verstecken. Bilder von Frauen auf Kamelen kennt man allerdings erst aus der Zeit der Römer und danach.
 
 **35 Sie kann angeblich nicht aufstehen, weil sie ihre Tage hat.**
 Eine Frau in dieser Zeit berührte man nicht, auch nicht ihren Sitz. So hält sie den Vater fern (Luzzatto, Sarna). Laban, der Rahel um ihre Hochzeit gebracht hat, wird nun selbst von ihr getäuscht (Sarna). Zugleich zeigt die Szene, wie wenig sie die Figuren achtet, denn was heilig ist, hält man von solcher Unreinheit fern (Sarna). Jesaja vergleicht Götzenbilder ausdrücklich mit dieser Unreinheit (Jes 30,22; Daʿat Mikra). Alter hört noch einen bitteren Unterton: Jahrelang war ihre Regel für Rahel das Zeichen, dass sie wieder kein Kind erwartete. Wie Jakob hat nun auch Rahel den eigenen Vater bestohlen und getäuscht. Grumet sieht sie darin als seine Seelenverwandte und als seine Partnerin im Bund: Gerade sie verhilft ihm dazu, sich zu ändern. Verwickelte Pläne findet er auch bei ihren Nachkommen, bei Josef, Ehud, Mordechai und Ester.
@@ -139,6 +150,7 @@ Ein Hirte konnte Überreste eines gerissenen Tieres vorzeigen und musste es dann
 
 **40 Hitze am Tag, Kälte in der Nacht, kein Schlaf.**
 Jakob nennt jeweils das Schwerste, den heißen Sommertag und die lange kalte Winternacht (Luzzatto nach seinem Schüler J. A. Osimo). Die Hitze und die Kälte haben ihn „gefressen“, er aber aß nichts von Labans Tieren (V. 38; Daʿat Mikra).
+- *Hätte Laban für Kleidung sorgen müssen?* Bei den Beduinen ist es verbreitet, dass der Besitzer der Herde dem Hirten Kleider für Sommer und Winter stellt. Gab es das schon damals, dann ist Jakobs Satz auch ein Vorwurf: Laban ließ ihn schutzlos in Hitze und Kälte. Olam ha-Tanach nennt das eine Möglichkeit.
 
 **41 Vierzehn Jahre für die Töchter, sechs für die Herde.**
 Schon in V. 38 sprach er von zwanzig Jahren. Dort ging es um Labans Nutzen, hier geht es um seinen eigenen Schaden (Luzzatto). Dass Laban ihm Lea untergeschoben hat, erwähnt er nicht, um sie nicht zu kränken (Daʿat Mikra). Hier geht seine Rede von Versen in Prosa über. Er wiederholt, was er den Frauen über den Lohn gesagt hat, lässt aber das harte Wort „betrogen“ weg (Alter).
@@ -170,6 +182,7 @@ Wieder greift er zu einem Stein, wie in Bet-El und am Brunnen (28,18; 29,10; Alt
 **49 „Mizpa“: Der Ewige wache zwischen uns.**
 Der Name kommt vom Verb für „ausschauen“. Wenn sich beide nicht mehr sehen, sieht doch Gott, ob sie den Vertrag halten. Ein Gericht über den Völkern gab es nicht. Darum stellte man Verträge im Alten Orient unter den Schutz der Götter (Sarna). Im Vertrag von Sfire werden die Götter sogar aufgefordert, die Augen offen zu halten (Sarna).
 - *Was heißt Mizpa?* Der Hügel selbst (Luzzatto), der Platz des aufgestellten Steins (Daʿat Mikra) oder die Höhe von Gilead (Alter). Sarna denkt an einen eigenen Ort neben dem Berg Gilead (vgl. Ri 10,17).
+- *Wo lag Mizpa?* Olam ha-Tanach sucht den Ort nördlich des Jabbok, bei der Ruine Kabda. Etwa einen Kilometer südlich davon liegt die Ruine al-Masbata, die den alten Namen vielleicht bewahrt hat. Die Königsstraße steigt dort auf den höchsten Bergrücken zwischen Jarmuk und Jabbok, rund 1096 Meter hoch. Zu einem „Ausschauplatz“ passt das gut. Hier machten die Leute von Gilead später Jiftach zu ihrem Anführer (Ri 11,11). Ramat-Mizpe (Jos 13,26) ist ein anderer Ort südlich des Jabbok.
 
 **50 Erste Bedingung: Jakob soll Labans Töchter gut behandeln.**
 Er darf sie nicht schlecht behandeln und keine weiteren Frauen nehmen. Eheverträge aus Nuzi enthalten ähnliche Verbote (Sarna). „Meine Töchter“ sagt Laban zweimal. Der Midrasch schließt daraus, dass auch Bilha und Silpa seine Töchter waren, von einer Nebenfrau (Daʿat Mikra).
@@ -178,6 +191,7 @@ Er darf sie nicht schlecht behandeln und keine weiteren Frauen nehmen. Ehevertr�
 
 **51–52 Zweite Bedingung: Keiner überschreitet die Grenze in böser Absicht.**
 Stein und Hügel werden zu Grenzzeichen zwischen Aram und Israel (Alter, Sarna, Daʿat Mikra). Um Gilead stritten beide Völker noch in der Königszeit (Sarna). Wie gemischt die Bevölkerung dort war, zeigt die Nachricht, dass Machir, der Vater Gileads, von einer aramäischen Nebenfrau stammte (1 Chr 7,14; Sarna, Daʿat Mikra). Für Daʿat Mikra hat Laban mit diesem Vertrag mittelbar anerkannt, dass Gilead den Nachkommen Jakobs zusteht. Die feierlichen Wiederholungen gehören zur Form eines Vertrags (Alter).
+- *Ein Schwur am Grenzstein in Ägypten:* Eine Wandmalerei, wohl aus einem Grab in Theben (um das 15. Jh. v.), zeigt einen Dorfältesten bei einem Grenzstein. Er schwört beim großen, ewigen Gott im Himmel, dass der Stein richtig gesetzt ist. In der Hand hält er einen Stab als Zeichen, dass sein Wort wahr ist und für immer gilt. Auch Laban ruft Gott und den Stein zusammen als Zeugen an (V. 50–52; Olam ha-Tanach).
 - *Warum setzt Laban noch einmal an?* Auf die erste Bedingung, die nur Jakob bindet (V. 50), antwortet dieser nicht. Grumet versteht das Schweigen als Weigerung. Erst danach nennt Laban eine Pflicht, die für beide gilt, und nun schwört Jakob.
 - *Warum sagt Laban „den ich aufgestellt habe“?* Den Stein hatte Jakob errichtet. Laban meint, dass der Vertrag sein Vorschlag war (Luzzatto nach seinem Schüler A. Ch. Mainster, ähnlich Daʿat Mikra). Dass Jakob nicht widerspricht, erklärt Grumet so: Er streitet nur noch um das, was ihm wichtig ist.
 - *Nur Verzicht auf Angriff?* Chiskuni hört auch eine Pflicht: Jeder soll dem anderen zu Hilfe kommen, wenn er angegriffen wird. Nach den Weisen brachen die Aramäer den Bund später durch Bileam und durch Kuschan Rischatajim. Deshalb durfte David gegen Aram Krieg führen (beide bei Daʿat Mikra).

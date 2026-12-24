@@ -1,6 +1,6 @@
 # Schemot 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt die fünfte bis siebte Plage: Viehpest (V. 1–7), Geschwüre (V. 8–12) und Hagel (V. 13–35). Wie die Plagen insgesamt geordnet sind, wird zu Kap. 7 besprochen. Hier wendet sich vieles. Zum ersten Mal sterben Tiere, dann auch Menschen. Die Zauberer verschwinden aus der Geschichte. Einige Ägypter nehmen Gottes Wort ernst, und der Pharao sagt erstmals: „Ich habe gesündigt.“ Zugleich heißt es nun, dass Gott selbst sein Herz festmacht. Schwierig sind vor allem drei Punkte: was sich ändert, wenn Gott selbst das Herz des Pharao festmacht, woher nach dem Tod „allen Viehs“ wieder Vieh kommt und warum die Tora mitten im Gespräch von Flachs und Gerste spricht.
 
@@ -35,12 +35,17 @@ Im Hebräischen klingen *dewer*, „Pest“, und *dawar*, „Sache“, zusammen:
   - Asche gleicht der kranken Haut: Propp verweist auf ein akkadisches Wort, das sowohl Asche als auch ein schuppiges Hautleiden bezeichnet.
   - Der Stoff bewirkt nichts: Luzzatto betont, dass der Wurf nur ein Zeichen ist. Durch die Handlung des Propheten wird sichtbar, dass Gott das Wunder will.
   - Der gewöhnliche Lauf kehrt sich um: So Grumet. Ruß ist, was vom Verbrannten bleibt, und kann selbst nicht mehr brennen. Auf der Haut der Ägypter aber brennt er. Der Schöpfer gebietet also auch über die Richtung, in der die Dinge verlaufen.
+  - Das Heilmittel macht krank: So Olam ha-Tanach. Ijob setzt sich mit seinen Geschwüren in die Asche (Ijob 2,8), wohl weil sie das Jucken lindert. Hier bringt gerade der Ofenruß die Krankheit. Das könne auf das Wunder hinweisen.
   - Der Sinn bleibt offen: So Sarna, für den Stoff wie für die Handlung. Klar sei nur, warum der Pharao zusehen soll: Er soll merken, dass dies nicht die übliche Krankheit ist.
+- *Was für ein Ofen ist das?* Kein Backofen, sondern ein Brennofen für Ziegel, Tongefäße, Glas oder Metall. Er musste viel heißer werden als ein Herd. Olam ha-Tanach beschreibt ihn als runden Raum, in die Erde gegraben oder aufgemauert, meist mit einer Kuppel. Unten lag der Brennstoff, und ein Blasebalg fachte durch ein Tonrohr das Feuer an. Eine andere Bauart für Tongefäße und Ziegel war ringsum geschlossen. Man bedeckte sie außen mit Brennstoff und zündete ihn an. War das Feuer erloschen, hielt sich die Hitze im Inneren noch einen Tag oder länger. Nach dem Abkühlen brach man einen Teil des Daches ab und holte die fertigen Stücke heraus.
 - *Warum nehmen beide den Ruß, wirft ihn aber nur Mose?* Cassuto stellt sich vor, dass sie ihn in ein Gefäß taten, weil man nicht mit schwarzen Händen vor den König tritt. Hoffmann folgt Philo: Was auf der Erde beginnt, bewirkt Aaron, was vom Himmel kommt, Mose. Luzzatto vermutet, dass Mose von nun an selbst handelt, weil die Plagen Leib, Leben und Nahrung bedrohen. Propp denkt an Aarons künftiges Priesteramt, zu dem es schlecht passen würde, eine verunreinigende Hautkrankheit auszulösen.
 
 **9–10 Der Ruß wird zu Staub über ganz Ägypten, und an Mensch und Tier brechen Geschwüre auf.**
 Das Wort *schechin* hängt mit Hitze zusammen (Alter, Hoffmann, Propp, Daʿat Mikra, Sarna). Dass zwei Handvoll oder vier für ein ganzes Land reichen, versteht Luzzatto als bildhafte Übersteigerung, Daʿat Mikra als Vermehrung oder Vermischung mit dem Staub des Landes.
 - *Welche Krankheit ist gemeint?* Cassuto denkt an Pocken. Propp nennt die „Nilgeschwüre“ an den Beinen, hält aber auch etwas Ernsteres für möglich. Hoffmann vergleicht einen in Ägypten verbreiteten Ausschlag; das Wunder liege dann darin, dass er auf Moses Tat hin sofort ausbrach. Kitchen übernimmt Horts Vorschlag, einen durch Stechfliegen übertragenen, nicht tödlichen Hautmilzbrand. Auch Sarna denkt an Milzbrand, falls die vorigen Plagen richtig gedeutet sind. Die Krankheit müsse in Ägypten verbreitet und gefürchtet gewesen sein, denn Dtn 28,27 droht eigens mit dem „*schechin* Ägyptens“. Alter hält die Frage für ungeklärt.
+- *Gibt es weitere Vorschläge?* Olam ha-Tanach sammelt, was die Bibel über *schechin* sagt: Die Haut ist betroffen (Lev 13,18), es juckt quälend (Ijob 2,8), manchmal am ganzen Körper, manchmal nur an Knien und Schenkeln (Dtn 28,35).
+  - Ein allergischer Ausschlag wie Nesselsucht oder Ekzem: Das hält Olam ha-Tanach selbst für wahrscheinlich, betont aber, dass keine Bestimmung sicher ist.
+  - Eine Folge der Bilharziose: So andere Forscher. Diese Krankheit wird von einem Parasiten verursacht und ist im Nildelta häufig. Wandert er durch das Blut, können Ausschlag und Juckreiz auftreten.
 - *Starben Menschen daran?* Nein, sagt Luzzatto mit Rosenmüller: Mose hätte es sonst erwähnt, und V. 15 setzt voraus, dass Gott die Menschen noch nicht mit der Pest getroffen hat. Sarna spricht nicht von Toten, sieht hier aber zum ersten Mal Menschenleben unmittelbar bedroht.
 
 **11 Die Zauberer können vor Mose nicht mehr stehen, denn auch sie sind krank.**
@@ -79,6 +84,7 @@ V. 15 nennt, was möglich gewesen wäre: Schon mit dem Vieh hätten auch die Men
   - Hochmut, der zu Willkür gegen Schwache wird: So Luzzatto.
   - „Du trittst sie nieder“ oder machst sie zum Damm, über den man geht: So Raschi (bei Propp) und Hoffmann. Sarna führt dafür Raschbam, den Midrasch und wohl auch Onkelos an.
   - „Du versperrst ihnen den Weg“: So Alter, der an den Wall eines Belagerungsheeres denkt. Auch Sarna erwägt „sich wie ein Wall entgegenstellen“, hält das nur hier belegte Wort aber für unsicher.
+  - „Du gehst krumme Wege“ oder „du bist unverschämt“: Beides erwägt Olam ha-Tanach nach dem Buch Ben Sira, das dasselbe Wort noch zweimal gebraucht. Einmal steht es im Gegensatz zu geraden Wegen (39,24). Das andere Mal geht es um einen, der von Geschenken lebt (40,28). In der Handschrift aus Masada steht dort stattdessen „frech“.
 
 **18 Morgen um diese Zeit fällt ein Hagel, wie ihn Ägypten seit seiner Gründung nicht erlebt hat.**
 Hagel ist dort selten (Cassuto, Hoffmann, Daʿat Mikra). Die Wendung klingt ägyptisch: Auch ägyptische Texte messen Großes daran, was es seit der Gründung des Landes gab (Cassuto mit einem Beispiel aus der Zeit Thutmosis’ III., ähnlich Propp). Luzzatto findet den Ausdruck „gegründet“ sachlich passend, weil erst Bauarbeiten das vom Nil überschwemmte Land bewohnbar machten; er vergleicht Venedig.
@@ -97,6 +103,8 @@ Am Hof steht man nicht mehr geschlossen hinter dem König (Alter). Der Satzbau s
 
 **22–23 Mose streckt seinen Stab zum Himmel, und der Ewige lässt Donner, Hagel und Feuer zur Erde fahren.**
 Befohlen war die Hand, ausgestreckt wird der Stab: Gemeint ist die Hand, die ihn hält (Luzzatto mit Ibn Esra, Daʿat Mikra). Der Satzbau hebt hervor, dass Gott den Donner gibt. Moses Geste ist also keine Zauberei (Daʿat Mikra, ähnlich Propp). Der Donner heißt im Hebräischen „Stimmen“. So sprach man auch in Kanaan von der Stimme des Wettergottes, und verwandt klingt Ps 18 (Cassuto, Propp). Zum ersten Mal kommt das Unheil sichtbar von oben, was Alter an den Untergang von Sodom erinnert.
+- *In welcher Reihenfolge trifft der Hagel?* V. 22 nennt Menschen, Tiere und Pflanzen. Olam ha-Tanach bemerkt, dass das die umgekehrte Reihenfolge der Schöpfung ist: In Gen 1 entstehen zuerst die Pflanzen, dann die Tiere und zuletzt der Mensch.
+- *Stand am Anfang ein Lied?* V. 23 und 25 klingen nach Dichtung: je drei parallele Glieder, von denen das dritte eine andere Länge hat. Olam ha-Tanach hält es für möglich, dass hier Reste eines alten Liedes über die Plagen erhalten sind. Auch die Dichtung aus Ugarit stellt „regnen“ und „gehen“ nebeneinander wie V. 23: „Die Himmel sollen Öl regnen, die Bäche von Honig gehen.“
 
 **24–25 Feuer lodert mitten im Hagel. Er erschlägt Mensch und Vieh auf dem Feld, trifft alles Kraut und zerbricht die Bäume.**
 Dreimal steht in V. 25 „Feld“, jedes Mal mit „alles“. Cassuto hört darin drei wuchtige Schläge. In V. 13–35 kommt „Hagel“ vierzehnmal und „Feld“ siebenmal vor.
@@ -119,11 +127,13 @@ Seine Worte stammen aus der Sprache des Gerichts (Alter, Cassuto, Propp).
 
 **28 Sie sollen beten, denn es sei genug; dann werde er das Volk ziehen lassen.**
 Zum ersten Mal scheint das Zugeständnis des Pharao ohne Einschränkung zu sein (Sarna). Er spricht vom „Donner Gottes“, nicht vom Donner des Ewigen. Cassuto und Daʿat Mikra schließen daraus, dass er eine höhere Macht anerkennt, aber noch nicht den Gott Israels. Hoffmann urteilt günstiger: Jetzt habe er verstanden, von wem die Plage kommt.
+- *Oder heißt es einfach „gewaltiger Donner“?* So versteht es Olam ha-Tanach. „Gottes-“ kann im Hebräischen etwas besonders Großes bezeichnen, etwa einen „Gottesschrecken“ (1 Sam 14,15) oder ein „Gottesfeuer“ (Ijob 1,16).
 
 **29 Mose will außerhalb der Stadt seine Hände ausbreiten; dann hört das Unwetter auf, „damit du erkennst, dass dem Ewigen die Erde gehört“.**
 Nicht weil der Pharao glaubwürdig wäre, wird die Bitte erfüllt, sondern damit er Gottes Herrschaft erkennt (Daʿat Mikra, Cassuto). Nicht Ägyptens Götter gebieten über die Natur, sondern er (Sarna). Die ausgebreiteten Hände sind eine Haltung des Gebets (Sarna, vgl. 1 Kön 8,22; Jes 1,15).
 - *Warum muss er die Stadt verlassen?* Er sucht Stille (Cassuto). Nach dem Midrasch war die Stadt voller Götzenbilder (Daʿat Mikra, Hoffmann mit Raschi). Isaak Pardo (bei Luzzatto) vermutet, dass es nur draußen hagelte und Mose sehen wollte, worum er bat. So erklärt sich auch, wie Boten ihn unterwegs erreichen konnten.
 - *Warum steht das nur hier?* Früher setzte Mose das Ende auf den nächsten Tag. Diesmal soll es sofort aufhören, also muss er sagen, dass er zuvor hinausgeht (Hoffmann).
+- *Gibt es Bilder dieser Haltung?* Eine kleine Bronzefigur aus Aschkelon (4. Jh. v.) zeigt einen knienden Beter, der beide Arme ausstreckt (Olam ha-Tanach). Bei Mose macht die Geste nach diesem Werk sichtbar, wie eng Gott und sein Bote verbunden sind.
 
 **30 „Du und deine Diener, ich weiß, dass ihr euch noch nicht vor dem Ewigen fürchtet.“**
 Mose lässt sich nicht täuschen und betet trotzdem (Cassuto, Hoffmann, ähnlich Sarna). Der Pharao hat Angst vor dem Hagel, aber keine Ehrfurcht vor Gott (Alter, Cassuto).
@@ -137,7 +147,13 @@ Aus Flachs machte man Leinen, aus Gerste billiges Brot für Arme und Sklaven, au
   - Es begründet V. 30: Weil das wichtigere Getreide noch steht, nimmt der Pharao die Sache nicht ernst genug. Auch das erwähnt Daʿat Mikra.
   - Es hält die Spannung: Nach V. 30 weiß der Leser noch nicht, wie Mose auf die Bitte antwortet. So Sarna als zweiten Grund.
   - Ein Angebot an den König: So Ramban (bei Sarna), der auch diese Verse Mose sprechen lässt. Bei ehrlicher Umkehr seien Weizen und Emmer noch zu retten.
+- *Warum traf es die einen Pflanzen und die anderen nicht?* Olam ha-Tanach erklärt es aus ihrem Wuchs.
+  - Gerste: Sie hatte schon hohe Halme, und in den Ähren saßen noch weiche Körner. Der Hagel drückte sie zu Boden. Solches Getreide ist schwer zu ernten, und ein Teil der Ähren gibt kein Korn.
+  - Flachs: *Givʿol* meint nicht den Stängel wie im heutigen Hebräisch, sondern die runde Kapsel mit den Samen. Der Flachs war also verblüht und trug schon Frucht. Ein Midrasch (Bamidbar Rabba 7,4) erzählt von einem Mann, dessen Flachsfeld am Abend noch schön war und am Morgen voller solcher Kapseln stand.
+  - Weizen und Emmer: Ihre Halme waren noch so niedrig, dass der Hagel ihnen kaum schaden konnte. Weizen braucht von der Saat bis zur Reife fünf bis sechs Monate, viel länger als Gerste.
+- *Wie wurde Flachs geerntet?* Der Kalender von Geser (siehe zu Lev 23,24) nennt einen eigenen Monat für das „Hacken“ des Flachses, gleich vor dem Monat der Gerstenernte. Denn Flachs reift etwas früher als Gerste. Man schlug ihn mit der Hacke heraus, statt ihn zu schneiden, damit die Stängel mit den kostbaren Fasern lang blieben (Olam ha-Tanach). Solche Stängel lagen auf Rahabs Dach in Jericho (Jos 2,6).
 - *In welchem Monat hagelte es?* Der Auszug fällt in den „Monat der Ähre“ (13,4), etwa März bis April. Hier hat die Gerste schon Wochen vorher Ähren. Propp sieht darin keinen Fehler: In Ägypten reift sie früher als in Kanaan, nämlich im Februar oder Anfang März. Der Erzähler kennt also das ägyptische Bauernjahr. Propp erklärt das damit, dass man in Kanaan seit jeher ägyptisches Getreide kaufte. Auch Kitchen kommt nach Hort auf Februar, Sarna auf Anfang Februar, Hoffmann auf Januar.
+- *Oder war es März?* Daran denkt Olam ha-Tanach, mit einem „wohl“. Um diese Zeit trägt die Gerste in Ägypten schon Ähren, während der Weizen noch niedrig steht.
 
 **33 Mose geht hinaus und breitet die Hände aus; Donner, Hagel und Regen hören auf.**
 Dass alles auf einmal endet, zeigt Gottes Hand ebenso wie der Ausbruch (Hoffmann). Gewöhnlich geht Hagel in Regen über oder kommt mit ihm. Hier fällt kein Tropfen mehr (Daʿat Mikra, Luzzatto).

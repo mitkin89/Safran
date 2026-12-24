@@ -97,6 +97,7 @@ a309d68b35
 0628c6a2ab	ethik
 a1900ab546	ethik
 bc4512defa	sprache,ethik
+573bd03d58	sprache,ethik
 eea1b61c10	ethik
 414d01ce6a	
 d09af16f34	
@@ -124,6 +125,7 @@ b143f0bfe3
 2a4f5c8302	
 de9ca0ff07	ort
 9c230f8a13	ort
+cfdbe6b992	arch
 0f3ab39a01	
 c2426fb7af	aufbau
 c41ef866be	aufbau
@@ -137,6 +139,7 @@ c79ba70ab8	ethik
 e57517ef8f	ethik
 4eff0ddcc4	
 0e7b9450b9	aufbau
+67bdb1589e	orient,sprache
 5e45e96edb	
 c7a9669a9b	sprache
 d644880735	sprache
@@ -151,6 +154,7 @@ e5548e7ecb	hist
 077263a098	hist
 a052fd7501	hist
 abf01ced03	
+a4dccacc57	sprache,orient
 5a4c049956	midrasch
 51c2dafd65	sprache
 bffa35e4fa	ethik
@@ -162,6 +166,7 @@ e3fc2f7044	ethik
 39c8a040b5	ethik
 0d43b16b7e	sprache
 1333f2e672	ethik
+5f0b0639ad	midrasch,krieg
 5b8b465852	person
 7c6d07d748	ethik
 bff0f6879c	ethik,frage
@@ -178,6 +183,7 @@ ba2084d08a	sprache
 b87f0f350a	
 dd9c953ab8	sprache
 87e5b88bfd	midrasch
+e931607711	sprache
 f46003d46b	text
 ddea220852	
 566a2064e2	ort

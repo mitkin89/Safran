@@ -1,6 +1,6 @@
 # Genesis 42 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der Hunger führt zehn Söhne Jakobs nach Ägypten, wo sie vor Josef stehen, ohne ihn zu erkennen. Gegenüber der Szene an der Grube ist die Macht nun anders verteilt. Damals schickte der Vater Josef zu den Brüdern, jetzt schickt er die Brüder, ohne es zu wissen, zu Josef (Sarna). Josef klagt sie als Spione an, behält Simeon zurück und verlangt, dass sie Benjamin bringen. Unter dem Druck sprechen die Brüder erstmals offen über ihre Schuld.
 
@@ -32,6 +32,7 @@ Der Name deutet an, dass die Reise das künftige Volk betrifft (Daʿat Mikra, Sa
 Damit beginnt sich sein Jugendtraum zu erfüllen (37,7; Daʿat Mikra, Sarna).
 - *Verkauft der Herrscher selbst Getreide?* Nicht jede einzelne Menge, meint Daʿat Mikra. Fremde brauchten aber wohl seine Genehmigung. So konnte er, wie es dort nach älteren Auslegern heißt, auch nach den Brüdern Ausschau halten. Sarna erklärt den Titel „Machthaber“ mit dem Folgenden: Wer nur Korn verteilt, würde keine Spione verhören.
 - *Ist „Schallit“ (Machthaber) ein spätes Wort?* Sonst steht es nur in hebräischen Texten aus der Zeit nach dem Exil. Sarna gibt aber zu bedenken, dass der erste Hyksoskönig Ägyptens Salitis hieß, was dasselbe Wort zu sein scheint. Verwandte Formen kennt auch das Altassyrische.
+- *Wer die Speicher öffnet:* Josef ist zugleich Machthaber und der, der das Korn verkauft, hebräisch *maschbir*. Dasselbe Wort steht in Spr 11,26: Wer Getreide zurückhält, den verwünscht das Volk, wer es verkauft, den segnet man. Olam ha-Tanach stellt eine babylonische Klage daneben. In ihr füllt man dem Unterdrücker die Schatzkammer mit Gold, leert dem Armen den Speicher und stärkt noch den Machthaber.
 
 **7 Josef erkennt sie, stellt sich fremd und spricht hart.**
 „Erkennen“ und „sich fremd stellen“ klingen im Hebräischen fast gleich. Das Erkennen verbindet die Szene mit dem Gewand, das Jakob erkennen musste (37,32–33), und mit Tamars Pfändern (38,25; Alter, für das Gewand auch Daʿat Mikra). Daʿat Mikra führt den Ramban an, nach dem Josef sein Gesicht teilweise verhüllte. Eine andere dort genannte Erklärung sieht darin Rücksicht: Die Brüder sollten sich nicht schämen, sich vor ihm zu verneigen. Auf die Frage nach ihrer Herkunft nennen die Brüder ungefragt auch den Zweck ihrer Reise (Luzzatto, Sarna).
@@ -57,7 +58,7 @@ Ihre Verneigung ruft die Träume zurück, zugleich aber auch den Hass, den sie a
 Die kurzen, unverbundenen Sätze lassen ihre Angst spüren (Alter).
 - *Was beweist die Verwandtschaft?* Sie erklärt, warum sie gemeinsam reisen (Luzzatto, nach Raschbam). Zudem würde keine Familie so viele Angehörige bei einem derart gefährlichen Auftrag aufs Spiel setzen (Daʿat Mikra, Sarna).
 - *Was heißt „ehrlich“?* Das hebräische Wort hat mit „feststehen“ zu tun; aufrichtig ist, worauf man sich verlassen kann (Luzzatto).
-- *War der Verdacht abwegig?* Nein, sagt Daʿat Mikra: Manche Völker Kanaans spionierten für die Hetiter, die Feinde Ägyptens.
+- *War der Verdacht abwegig?* Nein, sagt Daʿat Mikra: Manche Völker Kanaans spionierten für die Hethiter, die Feinde Ägyptens.
 
 **12 Josef bleibt bei der Anklage.**
 Er weist ihre Begründung einfach zurück. Daʿat Mikra vermutet weitere Fragen, die der Text auslässt. Dafür spricht der spätere Bericht der Brüder (43,7).
@@ -73,6 +74,7 @@ Wieder haben sie mehr erzählt, als gefragt war. Josef wertet das als Zeichen vo
 **15 Josef schwört beim Leben Pharaos: Benjamin muss kommen.**
 Ein Eid beim König ist in Ägypten schon im 20. Jahrhundert v. bezeugt und kommt auch in Israel vor (Sarna). Zugleich gehört er zu Josefs Rolle als Ägypter (Alter). Luzzatto übersetzt: „Pharao möge leben“. Solche Schwüre sagten das Gegenteil des Gemeinten, um den Fluch nicht auszusprechen: Der König solle sterben, falls die Brüder ohne Benjamin freikämen.
 - *Warum lautet die Formel bei Gott anders?* Beim Menschen heißt es „chei“, bei Gott „chai“. Luzzatto erklärt das so: Dass der König am Leben bleibt, kann man nur wünschen. Dass Gott lebt, steht fest und gilt immer.
+- *Schwor man in Ägypten wirklich so?* Olam ha-Tanach verweist auf Verträge. In einem aus der Zeit der 22. Dynastie steht „so wahr der Pharao lebt“, in sechs weiteren aus dem 8. bis 6. Jh. v. „so wahr der Gott Amun lebt“. Josef gebraucht den Schwur auf zwei Arten: Hier bekräftigt er eine Ankündigung, in V. 16 eine Behauptung, nämlich dass die Brüder Spione sind.
 
 **16 Einer soll ihn holen, die anderen bleiben gefangen.**
 Sarna versteht das als erste Prüfung. Die Brüder müssen entscheiden, wer gehen darf, während die übrigen auf seine Rückkehr angewiesen sind. Dabei könnten alte Rivalitäten aufbrechen.
@@ -89,6 +91,7 @@ Er begründet es damit, dass er Gott fürchtet. Dieselben Worte fielen bei der B
 Statt neun Brüdern soll nun ein einziger in Haft bleiben. Daʿat Mikra betont die Eile: Die Angehörigen dürfen nicht in Lebensgefahr geraten.
 - *Wer wählt den Gefangenen aus?* Josef sagt nur „einer“ und überlässt nach Daʿat Mikra den Brüdern die Wahl. In V. 24 greift er dann doch selbst zu und erleichtert so ihr Gewissen. Daʿat Mikra sieht hier eine schwere Frage des jüdischen Rechts berührt: Eine bedrohte Gruppe darf niemanden aus ihrer Mitte dem Tod ausliefern, um sich zu retten.
 - *Was wird jetzt geprüft?* Die Lage gleicht dem Verkauf: Ein Bruder ist verschwunden, und die anderen könnten ohne ihn weiterleben. Josef will sehen, ob sie Simeon holen oder ihn aufgeben wie einst ihn selbst (Grumet).
+- *Was ist „Getreide des Hungers“?* So heißt es wörtlich, und nur hier. Olam ha-Tanach kennt den gleichen Ausdruck aus dem Akkadischen. Dort bezeichnet er die einfache Ration, mit der Arme oder Lohnarbeiter am Leben blieben. Radak versteht: Speise, die den Hunger „bricht“. Für ihn spricht Ps 104,11, wo die Wildesel ihren Durst „brechen“.
 
 **20 Benjamin soll ihre Worte bestätigen, „und ihr werdet nicht sterben“.**
 - *Welcher Tod droht?* Hunger, denn ohne Benjamin bekommen sie nichts mehr zu kaufen (Luzzatto, Sarna). Daʿat Mikra denkt an die Todesstrafe für Spione. Es führt dazu Sforno an, der vermutet, dass Ägyptens Arm bis nach Kanaan reichte.
@@ -104,6 +107,7 @@ Sie hatten seine Not gesehen und sein Flehen überhört, nun trifft sie selbst N
 
 **23 Sie ahnen nicht, dass Josef sie versteht.**
 Bisher sprach ein Dolmetscher zwischen ihnen. In den Vätererzählungen ist es das einzige Mal, dass verschiedene Sprachen das Gespräch behindern (Sarna). Raschi nennt als Dolmetscher Josefs Sohn Manasse. Daʿat Mikra nimmt an, dass er gerade weggegangen war und sie sich deshalb unbelauscht glaubten. Alter weist auf das Wort „hören“: Damals hörten die Brüder nicht auf Josef, jetzt hört er sie.
+- *Mehr als ein Übersetzer:* Das hebräische *meliz* bedeutet nach Olam ha-Tanach zuerst einen hohen Beamten und Gesandten (vgl. 2 Chr 32,31). Weil er zwischen Reichen vermittelte, konnte er auch übersetzen. Das andere Wort für Dolmetscher, *turgeman*, kennt schon das Akkadische. Wahrscheinlich stammt es aus dem Hethitischen, und in europäischen Sprachen lebt es als „Dragoman“ weiter.
 
 **24 Josef weint abseits und lässt dann Simeon fesseln.**
 Die Reue bewegt ihn, doch er will sich noch nicht zeigen (Sarna). Es ist das erste von drei Malen, dass ihn die Brüder zu Tränen bringen, jedes Mal stärker (Alter). Nach Daʿat Mikra könnte er auch über seinen eigenen Anteil am Streit nachdenken.
@@ -130,6 +134,7 @@ Sie geben das Gespräch meist wörtlich wieder. Statt „Söhne eines Mannes“ 
 **33–34 Die Bedingung klingt in ihrem Bericht milder.**
 Simeon sei nur „bei ihm gelassen“ worden, und von Todesgefahr sagen sie nichts. Daʿat Mikra erklärt mit dem Ramban, dass sie Jakob dazu bewegen wollen, Benjamin mitzuschicken.
 - *Was wird ihnen zusätzlich versprochen?* Handel im Land, so Alter. Sarna übersetzt „sich frei bewegen“, lässt aber auch „handeln“ zu. Josef selbst hatte davon nichts gesagt (Daʿat Mikra). Dasselbe Verb gebrauchte Hamor, als er für Dina freien Handel im Land anbot (34,10). Nach Grumet kann gerade dieser Zusatz Jakob misstrauisch machen: Hatten die Söhne auch mit Simeon ein Geschäft gemacht?
+- *Warum ist die Erlaubnis zum Handel etwas wert?* In Ägypten lag die Wirtschaft weitgehend in der Hand des Königs. Fremde Händler standen vermutlich unter staatlicher Aufsicht, doch die genauen Regeln kennt man nicht. Unsere Erzählung zeigt jedenfalls, dass die Brüder ohne Wissen des Wesirs kein Getreide kaufen konnten (Olam ha-Tanach).
 
 **35 Beim Leeren der Säcke findet jeder sein Geld.**
 Alle erschrecken, auch der Vater. „Sie sahen“ und „sie fürchteten sich“ klingen im Hebräischen fast gleich (Sarna, Daʿat Mikra).
@@ -151,3 +156,4 @@ Er meint es gut, aber das Angebot ist verfehlt. Wer um Kinder trauert, will nich
 Zum ersten Mal nennt er Josef ausdrücklich tot (Daʿat Mikra). „Er allein ist übrig“ heißt: von den Kindern Rahels. Wieder spricht er davon, im Kummer in die Unterwelt hinabzufahren, wie nach Josefs Verschwinden (37,35).
 - *Was sagt „mein Sohn“ über die anderen?* Alter hört eine verletzende Bevorzugung, als wären sie nicht ebenfalls seine Söhne. Sarna vermutet einen Vorwurf, weil die Brüder einst „das Gewand deines Sohnes“ gesagt hatten (37,32).
 - *Wovor hat Jakob Angst?* Vor den Gefahren der Reise. Ruben wollte ihm dagegen einen guten Ausgang in Ägypten zusichern. So reden sie aneinander vorbei (Sarna). Was Jakob in V. 4 nur dachte, spricht er nun aus. Der Leser aber weiß, dass hinter den Ereignissen Josef steht und nicht der blinde Zufall, den der Vater fürchtet (Alter).
+- *Eine alte Redewendung:* „Ihr bringt mein graues Haar in Kummer hinab in die Unterwelt.“ Juda wiederholt den Satz zweimal vor Josef (44,29.31), und David gebraucht ihn auf dem Sterbebett (1 Kön 2,6.9). Olam ha-Tanach findet etwas Ähnliches in Ugarit: Die Göttin Anat droht ihrem Vater El, sein graues Haar mit Blut zu überströmen, wenn er ihr nicht nachgibt. Am ähnlichsten ist Davids Wort über Schimi, denn auch dort ist von Blut die Rede (1 Kön 2,9).

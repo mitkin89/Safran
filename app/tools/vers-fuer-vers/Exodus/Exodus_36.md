@@ -1,6 +1,6 @@
 # Schemot 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mose übergibt den Handwerkern die Spenden, und das Volk bringt so viel, dass er es zurückhalten muss (V. 1–7). Dann beginnt die Arbeit. Zuerst entsteht das Zelt selbst: die Stoffbahnen und Decken (V. 8–19), das Gerüst aus Holz (V. 20–34), der Vorhang und der Türbehang (V. 35–38). Ab V. 8 folgt der Text eng Kap. 26. Was Maße und Wörter bedeuten, ist dort erklärt; hier geht es vor allem um die Unterschiede. Ein Merkmal des ganzen Berichts ist für Sarna die wiederkehrende Versicherung, dass alles genau nach Gottes Auftrag an Mose geschah (36,1; 38,22; oft in Kap. 39 und 40). Warum der Bau überhaupt zweimal beschrieben wird, steht in der Einleitung zu Kap. 35.
 
@@ -10,6 +10,7 @@ Bezalel soll also nicht nur lehren, sondern selbst mitarbeiten. Daʿat Mikra zä
 
 **2–3 Mose beruft die Handwerker und gibt ihnen die Spenden; doch jeden Morgen kommen neue.**
 Wie das Geben ist auch das Mitarbeiten freiwillig: Es kommt, „wen sein Herz erhob“ (Cassuto, Daʿat Mikra). Können allein reicht nicht, der Wille gehört dazu (Daʿat Mikra). „Morgen für Morgen“ sagt nach Daʿat Mikra zweierlei. Kein Tag verging ohne Gaben, und niemand wartete damit bis zum Mittag. Der Bericht über die Spenden beginnt mit *teruma*, „Abgabe“, und endet mit *nedawa*, „freiwillige Gabe“: Die Freude am Geben ließ nicht nach (Daʿat Mikra).
+- *Wie waren Handwerker sonst organisiert?* Olam ha-Tanach beschreibt Ugarit im 14.–13. Jh. v. Dort gehörten sie zu den „Leuten des Königs“ und waren nach Berufen in Gruppen eingeteilt, etwa Silberschmiede und Bronzegießer, mit einem Aufseher an der Spitze. Metall und anderen Rohstoff bekamen sie aus den Lagern des Königs, dorthin ging auch das fertige Stück. Bezahlt wurden sie mit Land, das sie zurückgeben mussten, wenn sie ihre Pflicht nicht erfüllten. Meist erbte der Sohn den Beruf. Ähnliches gab es wohl auch in Juda: 1 Chr 4,21–23 nennt Familien, die Byssus verarbeiteten, und Töpfer im Dienst des Königs.
 
 **4–5 Die Handwerker verlassen ihre Arbeit und melden Mose: Das Volk bringt mehr, als nötig ist.**
 Aus jedem Handwerk kamen wohl einige als Vertreter (Daʿat Mikra). Offenbar ließ Mose ihnen das Gebrachte täglich zustellen, und das wurde zur Last (Daʿat Mikra). Propp ergänzt, dass das Wegtragen sie von der Arbeit abhielt. Er bemerkt auch die Umkehrung: Einst klagte das Volk über den Dienst für den Pharao, jetzt klagt man, dass es für Gottes Dienst zu eifrig ist.
@@ -26,6 +27,7 @@ Erst ein ausdrückliches Verbot hält das Volk zurück, beinahe gegen seinen Wil
   - Ungebremster Eifer hatte schon zum Kalb geführt. Deshalb gehört für Grumet auch der Spendenstopp zu den Grenzen, die Mose diesem Bau setzt (zu 35,2).
 - *Warum legte Gott nicht von Anfang an eine Menge fest?* Beim Manna hatte am Ende jeder genau genug (16,18). Hier sollte das Volk zeigen können, wie großzügig es ist. Vielleicht nennen die Anweisungen deshalb für die Cherubim oder die silbernen Sockel kein Gewicht, wohl aber für den Leuchter (25,39; Propp).
 - *Was geschah mit dem Rest?* Die Tora sagt es nicht. Bechor Schor vermutet, er sei in den Schatz des Heiligtums gekommen; Propp hält das für einleuchtend.
+- *Eine andere Lesart:* „Und es blieb übrig“ steht am Ende von V. 7 als bloßer Infinitiv. Der Samaritanus und die Septuaginta lesen „und sie ließen übrig“ (Olam ha-Tanach).
 - *Was lernt der Midrasch daraus?* Auf „keine Arbeit mehr“ folgt „das Volk hörte auf zu bringen“. Also gilt auch das Tragen von einem Bereich in den anderen als Arbeit und ist am Schabbat verboten (Daʿat Mikra).
 
 **8–13 Die Kundigen fertigen das innere Zelt: zehn bunte Bahnen mit Cherubim, verbunden durch Schleifen und goldene Haken.**
@@ -36,6 +38,8 @@ Das entspricht 26,1–6. Jede Bahn misst 28 mal 4 Ellen. Je fünf werden zusamme
   - In der Reihenfolge zeigt sich auch Moses Ungewissheit: So Grumet. Gott beginnt mit der Lade, von der aus er mit Israel in Verbindung bleiben will (25,22). Mose weiß noch nicht, ob es dazu kommt. Er hält sich an das, was praktisch zu tun ist, und führt genau aus, was ihm gesagt wurde.
 - *Warum heißt es erst „sie machten“ und dann „er machte“?* Gemeint ist jeder kundige Handwerker oder einfach „man machte“ (Alter, Daʿat Mikra, Propp). Dass Bezalel alles allein herstellte, folgt daraus nicht.
 - *Waren so kunstvolle Stoffe damals möglich?* Ja, sagt Kitchen. Schon das Schiff des ägyptischen Königs Sahure (Mitte des 3. Jahrtausends v.) trägt auf einer Darstellung ein Segel, das ganz mit Sternen und Rosetten bestickt ist. Weitere Beispiele stehen zu 35,23 und Kap. 26.
+- *Gibt es Bilder von solchen Werkstätten?* Ja, aus Ägypten. Ein Bild zeigt Handwerker bei verschiedenen Arbeiten, ein anderes Tischler (Olam ha-Tanach).
+- *Was steckt in „choscheb“?* So heißt der Künstler, der die Cherubim webt. Das Wort kommt vom Planen und Berechnen. In Karthago nannte man mit einem verwandten Wort Beamte der Schatzkammer, die für das Prägen von Münzen und das Einziehen von Strafgeldern zuständig waren (Olam ha-Tanach).
 
 **14–19 Darüber kommen elf Bahnen aus Ziegenhaar mit bronzenen Haken und zwei Decken aus Leder.**
 Dieser Abschnitt folgt 26,7–14. Die Bahnen sind mit 30 Ellen etwas länger als die inneren.

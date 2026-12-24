@@ -34,6 +34,7 @@ e05abbf945	midrasch
 534c0f95fa	
 4aaf10014f	midrasch
 14cef3b9ea	midrasch
+f3c463c88b	arch,sprache
 3e945213b5	hist,tradition
 d903ddf885	hist
 4c3396b214	tradition,hist
@@ -42,6 +43,8 @@ d903ddf885	hist
 355a6cd6f1	wunder
 d6390d6f46	sprache
 9c2f953043	krieg
+b1a6fdd7eb	sprache
+2bc0d2f603	arch,krieg
 6e64e2f01c	
 9e3f41b998	
 70aaffaf5a	midrasch
@@ -63,6 +66,7 @@ ed9ac304ba
 8f3407e746	ethik
 3871c45b32	
 508dee9f39	sprache
+cecd7626ec	sprache,orient
 7d7bb6c96d	krieg
 54a59a7749	ethik,krieg
 78001c06e3	krieg
@@ -89,14 +93,22 @@ f849de08ec	halacha
 8a51a63069	
 756cba3c33	sprache,halacha
 6942f9b3e2	
+204111be4a	midrasch,halacha
+57c250169c	orient,krieg
+0de94eaf2b	orient
+0136900875	orient
+de7e7ea645	orient
+7c0d656c44	hist,arch
 ecb8ae120f	kult
 8fbcd8cc11	krieg,ethik
 724d6d6bf7	tradition,midrasch
+14d087bdf0	sprache
 88bef5178e	ethik
 ceaa297c51	
 4ecbeb7eeb	orient
 2e9a4f348c	sprache,orient,tradition
 f271375ea0	kult
+3a004255ad	orient,sprache
 225425bd36	ethik
 6c33d492d6	
 28cac21d6c	
@@ -113,6 +125,7 @@ faf3d5f3b0
 96052758d4	
 a50393ef06	
 421505b259	hist
+1904facb66	hist,ort
 24c88ce7f0	sprache
 459f210f0c	ethik
 c68b7f1007	
@@ -121,6 +134,7 @@ c68b7f1007
 6e4880a887	
 18ae46dbf2	midrasch
 e49b99dc39	
+d2e43ee62b	arch
 aceedb2d4f	hist
 d0a7aee71f	kult
 10203fb12d	

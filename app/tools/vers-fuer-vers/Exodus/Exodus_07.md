@@ -1,6 +1,6 @@
 # Schemot 7 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott antwortet auf Moses letzten Einwand und kündigt an, wie die Befreiung ablaufen wird (V. 1–7). Vor dem Pharao wird der Stab zum Reptil (V. 8–13). Dann beginnen die Plagen: Das Wasser wird zu Blut (V. 14–25), und die Frösche werden angedroht (V. 26–29). Leibtag liest Kap. 7–11 als geschlossene Einheit. Israel tritt darin zurück, und alles spielt zwischen Mose und dem Pharao: Bevor das Volk ausziehen kann, muss Ägypten so weit gebracht werden, dass es Israel ziehen lässt. Vier Fragen begleiten den ganzen Abschnitt: warum Gott das Herz des Pharao hart macht (V. 3), wozu es so viele Plagen gibt (V. 5), wie sie aufgebaut sind (V. 14) und wie sich in ihnen Natur und Wunder verhalten (V. 17).
 
@@ -56,6 +56,7 @@ Wie ein Gesandter sein Beglaubigungsschreiben vorlegt, so weisen sich Mose und A
   - Eine Kobra: Das findet Propp einleuchtender. Sie war das Zeichen der ägyptischen Könige, und die Entsprechung zu 4,3 bleibt gewahrt. In dichterischer Sprache kann *tannin* tatsächlich „Schlange“ heißen (Dtn 32,33; Ps 91,13).
   - Ein Ungeheuer: Für Israel genügte irgendeine Schlange als Zeichen. Der Pharao aber sollte Gottes Macht sehen und brauchte einen stärkeren Eindruck (Hoffmann).
   - Ein Geschöpf und kein Gott: So Grumet, der ebenfalls an ein Krokodil denkt. In Gen 1 sind die großen *tanninim* die einzigen Tiere, die einen eigenen Namen tragen (Gen 1,21). Was Ägypten verehrte, hat also der Ewige erschaffen. L. Kass (bei Grumet) nennt dazu den Krokodilgott Sobek, dem man die Entstehung des Nils zuschrieb.
+  - Eine Schlange: So Olam ha-Tanach. In V. 15 soll Mose den Stab nehmen, „der sich in eine Schlange verwandelt hat“, und dort steht das gewöhnliche Wort *nachasch*. Cassuto bezieht das allerdings auf Moses eigenen Stab (4,3).
 - *Wessen Stab ist es?* Cassuto und Daʿat Mikra unterscheiden Aarons Stab vom „Gottesstab“ Moses. Nach Hoffmann gibt es nur einen: Er heißt nach dem, der ihn gerade in der Hand hält.
 - *Wer sagt „Er werde zum tannin“?* Luzzatto rechnet die Worte noch zu dem, was Mose laut vor dem Pharao sprechen soll. Cassuto und Hoffmann hören Gottes eigenen Beschluss; Hoffmann vergleicht das „Es werde“ der Schöpfung.
 
@@ -71,6 +72,8 @@ Mose hat Aaron handeln lassen; nun lässt auch der König seine Leute handeln, a
 - *War dann auch Moses Wunder ein Trick?* Das behauptete der Forscher J. G. Eichhorn. Rosenmüller (bei Luzzatto) antwortet: Mose war am Hof erzogen und wusste, dass die Zauberer diesen Kunstgriff kannten. Er konnte nicht hoffen, den König damit zu beeindrucken.
 - *Was unterscheidet beide Seiten?* Wer zaubert, will die Natur, Dämonen und sogar Götter durch Handlungen und Sprüche zwingen. Das verträgt sich nicht mit dem Glauben Israels. Aaron sagt kein Wort und wartet ab, was Gott tut (Cassuto, ähnlich Sarna).
 - *Zum Hintergrund:* Eine ägyptische Erzählung handelt von einem Zauberer, der ein Krokodil aus Wachs lebendig werden lässt (Cassuto, Propp). Spätere jüdische Überlieferung gibt den Gegnern Moses Namen wie Jannes und Jambres. Es sind griechische Formen der Namen Jochni und Mamre; manche machten die beiden zu Söhnen Bileams (bei Sarna). Auch nichtjüdische Schriftsteller der Antike, etwa Plinius und Apuleius, kennen einen solchen Zauberer (Luzzatto).
+- *Wie alt sind Ägyptens Zaubergeschichten?* Olam ha-Tanach verweist auf den Papyrus Westcar aus dem 17. oder 16. Jh. v. Darin unterhält Prinz Chephren seinen Vater, den König Cheops, mit Wundergeschichten aus der Zeit des Königs Snofru. Der Stoff reicht vielleicht bis in die Zeit der Pyramidenbauer zurück (27.–26. Jh. v.). Dann erzählte man so etwas am Nil schon mindestens tausend Jahre, bevor Israel dort lebte.
+- *Gibt es Bilder von dem Kunststück?* Ja. Auf ägyptischen Skarabäen ist dargestellt, wie eine Schlange zum Stab wird (Olam ha-Tanach). Dass Aarons Stab die ihren verschlingt (V. 12), konnten die Zauberer trotz dieser Kunst nicht verhindern.
 
 **12 Auch ihre Stäbe werden zu Reptilien, aber Aarons Stab verschlingt sie.**
 Zuerst scheint jeder Zauberer Aaron ebenbürtig. Dann zeigt sich, dass der eine mehr vermag als alle zusammen (Daʿat Mikra). Das Verschlingen schließt eine bloße Sinnestäuschung aus (Fox bei Propp). Aarons Stab war nach Sarna ein wirklicher Stab. Er scheint von sich aus zu handeln, denn Aaron tut nichts mehr dazu. Daʿat Mikra erwägt einen Hinweis auf das Ende: So wird Aarons einer Gott die vielen Götter Ägyptens besiegen (12,12).
@@ -104,6 +107,7 @@ Hier beginnt die Reihe der eigentlichen Plagen. Sarna rechnet für sie ungefähr
   - Die Querverweise: V. 14 setzt V. 13 voraus. „Auch darauf“ in V. 23 setzt ein früheres Wunder voraus. Dass Aaron Sprecher sein soll (V. 1), hat nur Sinn, wenn auch geredet wird; in der angeblich eigenen Quelle, zu der man diesen Vers rechnet, wird aber nie gesprochen (Hoffmann).
   - Die Übertreibungen: Vieh, das erst ganz verendet (9,6) und dann noch vom Hagel getroffen wird (9,19), beweist nach Propp keine zwei Berichte. Es ist die Freude am großen Wort, die den ganzen Abschnitt prägt; „alle“ und „nicht einer“ kehren ständig wieder. Wer solche Stellen für sich allein als Beweis nimmt, sei kleinlich.
 - *Waren es immer zehn?* Ps 78 und Ps 105 nennen weniger Plagen und ordnen sie anders. Alter und Propp folgern, dass Zahl und Folge in der Überlieferung schwankten. Kitchen widerspricht: Wo es im Alten Orient über ein Ereignis einen Prosabericht und ein Gedicht gibt, sei die Prosa die Grundlage und das Gedicht die Feier danach. Die Psalmen wählten aus; Kitchen zählt in beiden sieben Plagen und hält die Zahl für bewusst gewählt. Am Text geht das nur mit einer bestimmten Zählweise auf. Ps 78,44–51 nennt Blut, *arow*, Frösche, Heuschrecken, Hagel und den Tod der Erstgeborenen; sieben werden es, wenn man die Pest in V. 50 (*dewer*) mitzählt. Ps 105,28–36 nennt Finsternis, Blut, Frösche, *arow*, *kinnim*, Hagel, Heuschrecken und den Tod der Erstgeborenen, also acht; sieben sind es nur, wenn *arow* und *kinnim*, die in V. 31 nebeneinanderstehen, als eine Plage gelten. Sarna lässt die Frage offen. In Ps 78 vermisst er *kinnim*, Geschwüre und Finsternis, in Ps 105 Geschwüre und Viehpest. Da einige Wörter der Psalmen unsicher sind, lasse sich die Zahl nicht genau bestimmen. Ob dahinter verschiedene Überlieferungen stehen oder dichterische Freiheit, sei nicht zu entscheiden.
+- *Haben die Psalmen eine eigene Ordnung?* Nach Olam ha-Tanach steigern beide die Not bis zum siebten Schlag. Zuerst kommen Plagen, die lästig sind, dann solche, die Ernte und Vieh vernichten, zuletzt der Tod der Erstgeborenen. Auf sieben kommt das Werk so: In Ps 105 zählt es *arow* und *kinnim* zusammen, in Ps 78 *arow* und Frösche. Dafür rechnet es in Ps 78 mit zwei Seuchen, einer am Vieh und einer an den Menschen.
 
 **15 Mose soll dem Pharao morgens am Ufer des Nils entgegentreten, den Stab in der Hand.**
 Er soll aufrecht stehen und keine Furcht zeigen (Cassuto, Hoffmann). Der Ort ist bekannt: Am Rand des Nils begann einst Moses Rettung (2,3–5; Cassuto, Alter). Es ist Moses eigener Stab, der am Horeb zur Schlange wurde (Cassuto, Daʿat Mikra).
@@ -129,6 +133,7 @@ Damit wird 5,2 beantwortet (Propp, Cassuto). Ägypten lebt vom Nil. Blut kann in
   - Wirkliches Blut: So Hoffmann. Das gewöhnliche rote Wasser ist trinkbar und willkommen, weil es auf das faulige grüne folgt. Gerade darum beschreibt V. 18 so genau, wie anders es diesmal ist.
   - So verdorben, als wäre es Blut: So Luzzatto. Kein Reisender berichtet, dass beim gewöhnlichen Hochwasser die Fische sterben.
   - Ein blutender Strom: Daʿat Mikra hält ein Bild für möglich. Der Nil, den man in Ägypten verehrte, erscheint wie ein lebendes Wesen, das verwundet wird.
+- *Können Algen Wasser röten?* Olam ha-Tanach berichtet von Versuchen im Biblischen Zoo in Jerusalem. Es gibt Algen, die im Schatten grün sind und in der Sonne rot werden. In den Versuchen dauerte der Wechsel nur wenige Minuten, und im Schatten wurden sie wieder grün. Vermehren sich manche Algen sehr schnell, so sterben auch Tiere im Wasser (vgl. V. 18 und 24). Ein Zufall der Natur sind die Plagen für Olam ha-Tanach trotzdem nicht. Ihre Wucht, der genaue Zeitpunkt, das sofortige Ende und der Schutz Israels zeigen, dass Gott eingreift und straft.
 - *Natur oder Wunder?* Die Frage betrifft alle Plagen.
   - Natürliche Vorgänge, von Gott gelenkt: So Cassuto. Neu sind der rechte Augenblick und das ungewöhnliche Ausmaß. Ähnlich Luzzatto: Auch bei Wundern hält Gott sich gern teilweise an die Ordnung der Natur. Was in Ägypten sonst auf verschiedene Jahre fällt, kam in einem Jahr zusammen, und zu jeder Plage trat etwas hinzu, das die Natur nicht erklärt.
   - Woran man das Wunder erkennt: Daʿat Mikra nennt vier Merkmale. Die Plagen kommen und gehen auf Moses und Aarons Wort. Zehn folgen aufeinander. Ihre Stärke ist ohne Beispiel. Und Israel bleibt verschont.
@@ -139,6 +144,8 @@ Damit wird 5,2 beantwortet (Propp, Cassuto). Ägypten lebt vom Nil. Blut kann in
 
 **18 Die Fische werden sterben, der Nil wird stinken, und die Ägypter werden sein Wasser nicht trinken können.**
 Das Wasser ist doppelt verdorben, durch die Verwandlung und durch die toten Fische (Cassuto). Fisch gehörte zur täglichen Nahrung des Volkes, auch wenn manche fromme Kreise ihn mieden. Sein Verderben war daher ein schwerer Schlag (Sarna). Das seltene Verb für „nicht können“ hat mit Müdigkeit zu tun: Sie versuchen es wieder und wieder und überwinden ihren Ekel nicht (Hoffmann). V. 21 ersetzt es durch das gewöhnliche Wort (Alter, Propp).
+- *Warum traf das tote Wasser Ägypten so hart?* Der Fischfang war nach Olam ha-Tanach einer der wichtigsten Erwerbszweige. Etwa siebzig Arten leben im Nil. Fisch wurde frisch gegessen und haltbar gemacht, und aus dem Rogen bereitete man Leckerbissen. Reiche angelten zum Vergnügen in Teichen, die sie in ihren Gärten graben ließen.
+- *Wie fing man die Fische?* Ein Relief aus dem Grab des Ti in Sakkara (25. Jh. v.) zeigt Männer mit Angel und Harpune. Die Harpune war etwa drei Meter lang. Ihre Metallspitze hatte Widerhaken, und am anderen Ende hing eine Schnur, damit sie nicht im Wasser verloren ging (Olam ha-Tanach).
 
 **19 Aaron soll den Stab über alle Gewässer Ägyptens ausstrecken, und Blut wird im ganzen Land sein.**
 Genannt werden die Arme des Nils, die Kanäle, die Teiche und jede andere Wasserstelle (Daʿat Mikra, Hoffmann). Aaron muss dafür nicht durchs Land reisen. Er weist mit dem Stab in alle Richtungen (Cassuto, Daʿat Mikra; Ibn Esra bei Propp).
@@ -152,6 +159,7 @@ Genannt werden die Arme des Nils, die Kanäle, die Teiche und jede andere Wasser
   - Gebäude aus Holz und Stein: So Propp. Gemeint wäre, dass das Blut bis in die Häuser reicht.
   - Götterbilder: Das erwägt Cassuto, und Daʿat Mikra führt es als weitere Erklärung an. „Holz und Stein“ ist in der Bibel ein festes Wort für Götzen, und ägyptische Priester wuschen ihre Götterbilder jeden Morgen.
   - Götterbilder, und zugleich mehr: So Grumet mit Verweis auf Cassuto. Dieselbe Plage zeigt den Schöpfer am Werk und die Götter Ägyptens als hilflos.
+  - Teile der Schöpfung: So Olam ha-Tanach, das ein Gedicht aus Ugarit vergleicht. Dort stehen neben Himmel, Erde, Urfluten und Sternen auch das „Wort des Baumes“ und das „Flüstern des Steins“. Das stützt die Deutung, die Sarna mit Loewenstamm erwägt.
 
 **20–21 Vor den Augen des Pharao wird das Wasser zu Blut; die Fische sterben, und der Nil stinkt.**
 Fast jedes Wort der Drohung kehrt wieder. Oft ändert die Bibel bei solchen Wiederholungen etwas Bedeutsames. Hier kommt es darauf an, dass sich alles genau erfüllt (Alter). Ein Land, das aus seiner Hauptader blutet, musste israelitische Hörer besonders verstören, denn Blut macht unrein (Propp).
@@ -172,6 +180,7 @@ Er geht ruhig heim, als wäre nichts geschehen. Wahrscheinlich hatte er andere G
 
 **24 Die Ägypter graben rings um den Nil nach Trinkwasser.**
 Wahrscheinlich blieb das Grundwasser verschont (Daʿat Mikra). Wäre auch das verdorben gewesen, so hätte niemand überlebt. Es ging nicht darum, sie umzubringen. Sie sollten sehen, dass der Fluss, auf den sie bauen, Gott untersteht und dass auch sie sich ihr Wasser wie andere Völker mühsam verschaffen müssen (Hoffmann).
+- *Kann Graben wirklich helfen?* Neben einem Teich mit algenrotem Wasser hob man versuchsweise einen Graben aus. Das Wasser, das hineinsickerte, war klar, weil die Algen nicht durch den Boden dringen (Olam ha-Tanach; siehe V. 17). Wer den Vers so versteht, denkt an gefärbtes Wasser und nicht an wirkliches Blut.
 
 **25 Sieben Tage vergehen, nachdem der Ewige den Nil geschlagen hat.**
 Das Wort für den Nil, *jeʾor*, kommt in V. 14–25 vierzehnmal vor, also zweimal sieben (Cassuto).
@@ -185,7 +194,13 @@ Diesmal begegnet er ihm im Palast. Dort thront der König wie ein Gott, und dort
 **27 Weigert er sich, so schlägt Gott das ganze Gebiet mit Fröschen.**
 Das Verb meint einen schweren Schlag (Daʿat Mikra). Frösche leben sonst am Wasser. Jetzt sollen sie bis an den Rand der Wüste vordringen (Daʿat Mikra).
 - *Warum Frösche?* Sie standen in Ägypten für Fruchtbarkeit, und die Göttin Heqet, die man mit Geburten verband, hatte einen Froschkopf. Das Sinnbild des Segens wird zum Fluch (Cassuto, ähnlich Daʿat Mikra und Kitchen). Sarna nennt es möglich, dass man die Plage auch als Vergeltung verstand: Heqet galt als Helferin der Gebärenden, und der Pharao hatte befohlen, die neugeborenen Knaben bei der Geburt zu töten (1,16). Propp hört hier mehr Spott als Bedrohung; keine andere Plage erzählt die Tora mit so viel Humor.
+- *Was dachten die Ägypter sonst über Frösche?* Olam ha-Tanach nennt mehreres.
+  - Frösche und Schlangen galten als die ersten Lebewesen, die im Urwasser wimmelten.
+  - Eine Kaulquappe war das Schriftzeichen für eine riesige Menge, wörtlich „hunderttausend“.
+  - Der ägyptische Name des Froschs, *krr*, ahmt sein Quaken nach.
+  - Die Göttin Heqet hauchte nach dem Glauben der Ägypter den Wesen Leben ein, die ihr Mann, der Gott Chnum, auf der Töpferscheibe formte.
 - *Kommt so etwas natürlicherweise vor?* Wenn das Hochwasser zurückgeht, wimmelt das Land im Herbst von Fröschen (Cassuto, Hoffmann, Hort bei Propp; Sarna). Luzzatto bestreitet, dass Reisende je von einer jährlichen Froschplage berichtet hätten. Mit S. Bochart nennt er, was in jedem Fall ein Wunder ist: die Menge, der angesagte Zeitpunkt, der Weg aus dem Wasser in die Häuser und das Ende genau zu der Stunde, die der Pharao wählt.
+- *Wie können es so plötzlich so viele werden?* Ein Weibchen legt Dutzende oder Hunderte Eier. Gewöhnlich werden daraus nur zwei Frösche, die sich wieder vermehren, und so bleibt ihre Zahl gleich. Fehlen aber einmal die Feinde oder ändert sich das Wetter, so kann schon die nächste Generation um ein Vielfaches größer sein. Ebenso schnell bricht sie wieder zusammen, weil die Nahrung nicht reicht (Olam ha-Tanach).
 - *Waren es Krokodile?* Diese im Mittelalter verbreitete Deutung lehnt Cassuto ab. Krokodile kommen nicht in Betten und Backtröge, und man häuft sie auch nicht so leicht auf (8,10).
 
 **28 Der Nil wird von Fröschen wimmeln, und sie dringen in Schlafzimmer, Betten, Öfen und Backtröge.**
@@ -197,3 +212,4 @@ Die Aufzählung geht vom Palast über die Häuser der Diener zu denen des Volkes
 
 **29 Auch auf den Pharao selbst, sein Volk und seine Diener werden die Frösche steigen.**
 Sie klettern an den Menschen hoch, den König nicht ausgenommen (Cassuto, Daʿat Mikra), bis in die Kleider (Luzzatto). Wörtlich steht da „in dich“. Der Midrasch nimmt das beim Wort und lässt die Frösche aus den Bäuchen der Ägypter quaken (Alter, Daʿat Mikra).
+- *Wie viele Orte nennt die Drohung?* Zehn, zählt Olam ha-Tanach in V. 28–29: Haus, Schlafzimmer, Bett, die Häuser der Diener, das Volk, Öfen, Backtröge und dann noch einmal der König, das Volk und die Diener. Volk und Diener kommen doppelt vor, damit die runde Zahl voll wird. Kein Ort ist mehr sicher.

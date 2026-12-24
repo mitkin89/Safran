@@ -1,5 +1,7 @@
 9d5ab59f03	kult,aufbau
 a3f1dffaf8	orient
+d6f7ae8380	orient,ethik
+a97c91e3bf	orient,ethik,kult
 128b47d87e	halacha
 ff9a7807b1	sprache,text
 ad931041c2	halacha
@@ -17,15 +19,18 @@ db06ec42c8	halacha,orient
 110e3f6376	halacha
 8f3d343e41	orient
 a6875a370b	midrasch
+6119284c71	midrasch
 66da6d8a18	ethik,midrasch
 f5239aad77	
 b40a3564bd	kult
+19273deab3	kult
 fb6335424e	kult,midrasch
 edc3d782c5	
 24a6f1f367	orient,kult
 12f500dd68	kult
 9846f3f814	ethik,kult
 b3ed0b48ac	
+ce4524c8d9	orient,aufbau
 712dff617d	tradition
 132d2f6c78	kult
 6b1562325d	

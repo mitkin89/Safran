@@ -3,6 +3,7 @@ a64e7a6311	ethik
 99a46be5e5	
 a2449e7000	aufbau
 1d6ff43d70	sprache
+f42cd7a70c	sprache
 8313cc5544	sprache,aufbau
 66c3a57ff3	sprache
 bb0ad0e1f6	
@@ -11,6 +12,8 @@ bb0ad0e1f6
 dc9f7f9637	person
 c74606cef5	sprache
 b2fbc1b2d8	arch,orient
+9d2b4698f3	arch
+c44f1fd3f0	sprache
 b1b66cfaee	ethik,midrasch
 4e9b7de9b6	sprache
 b48f6ee19c	person
@@ -38,14 +41,17 @@ b1de6721c4	person
 1e1833f28d	aufbau
 8261d52984	person
 045bf8fbcc	ort,midrasch
+cf97fc3a25	ort
 f732476821	ethik,prophetie
 0079adf5f5	person
 0ce5f31727	ort
+6580432a1b	arch,ort
 f50c07c85c	midrasch,ethik
 e651e4720f	
 e81c66d58c	
 c8db491489	sprache
 3534fb1daf	
+993e4631f6	arch
 ecd6ec1ade	
 2ba452456d	person
 24b286a72c	person
@@ -55,6 +61,10 @@ a05b3db325
 c56e3f3365	aufbau
 dcb9c123f0	hist
 da62e2dbfc	ort
+7d3106135c	ort
+c2fe9da9b4	
+b7710e08b7	
+7dfc39a35b	
 e5dbf462e6	midrasch
 404e49bca9	arch,tradition,hist
 9c38985fed	ethik
@@ -84,6 +94,7 @@ d6ea1aaf8b	aufbau
 784d5b6362	
 a2d7601f18	person
 6842a62233	midrasch,sprache
+eba7870b14	orient
 baf488b3bc	
 cd4e43ede3	antwort,sprache,midrasch
 3467ae3dc7	
@@ -92,5 +103,6 @@ a54bc712d8	person
 a14aeb05a2	
 65150e7818	
 b82a9b090a	sprache,tradition
+b3e122544c	orient
 674322766f	sprache
 5e492a82f8	sprache

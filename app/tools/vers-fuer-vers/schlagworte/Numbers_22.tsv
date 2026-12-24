@@ -22,19 +22,26 @@ a7dd1334c0	hist
 00c31e3e86	
 14db67e692	midrasch
 6f80c32b7d	
+46971702ed	arch
 be1268a92c	aufbau
 176d3b3854	sprache
 4b561a282b	ort
-acc7b17398	ort
+c8371d7b45	ort
+d9913693b4	ort,orient
 c058d101bb	ort,text
 5b73e18e2a	ort
 13eaeee370	person
 2f757e0402	arch
 35a0c67000	arch,hist
+0d28cfd36b	arch,hist
 d1a426c822	arch
 b2956c25f1	arch
 b4aa410f43	arch
+1199f3a6e1	orient,arch
 c92ca6ef85	arch
+7623737bfe	arch,prophetie
+16df8f9f90	sprache,arch
+b6223a4f4d	sprache,arch
 488847e726	arch,ethik
 a3e0b68866	arch,tradition
 0b9c290415	arch
@@ -50,8 +57,10 @@ b6e0b89ada	ethik,wunder
 9336bb0df7	ethik
 6e3eceb723	
 5d05545302	ethik
+286adcdcc8	aufbau
 371307dea3	
 b8972f0732	
+0b764ca0cb	sprache
 826fb3d48a	wunder
 efd3070e9b	
 63249fd4ee	
@@ -60,6 +69,8 @@ da91d5cc6a	ethik
 11086327db	
 9159f4cbaa	aufbau
 2e7989c6ba	
+aefb18662e	orient,prophetie
+c21fa4ce1e	hist
 355664015f	midrasch
 1aed10a2ee	person,prophetie,wunder
 e026ee821f	person,prophetie
@@ -96,6 +107,7 @@ a7cb3c52f7	person
 263668ceff	
 8458a6b0aa	
 97cf7e077c	orient,ethik,wunder
+3ec8bdb1a3	orient,wunder
 1b4721a59f	
 f3e6e87960	
 586b83cc90	
@@ -124,7 +136,12 @@ fddec019e7	person
 29a863cdcc	midrasch
 e30a39e4a8	aufbau
 0c7108a9a9	person
+a4afbf4ac3	sprache
 e2a7515d7b	aufbau
+1d7dee2371	aufbau
+0690d2e161	
+1a530516b9	person,aufbau
+cf20732e9b	aufbau,person
 697d45df1e	aufbau,wunder
 c98eb0215c	wunder,frage
 7e33961060	wunder,midrasch
@@ -143,6 +160,7 @@ d856eba5f2
 d145a3feb6	ethik
 fd055818b9	aufbau
 79614f9e47	person,prophetie
+ef1c1fc822	arch,orient
 450a97e080	ethik
 ab2349627c	sprache
 5b64ade721	sprache
@@ -167,6 +185,8 @@ aad99eb304
 69bb754535	ethik
 b31e882a70	aufbau
 60f6dcf874	ort
+fc35370bf0	ort
+bfc191253d	hist,aufbau
 aa62dbf83f	aufbau
 49dff5ca4a	person
 43ce94daad	

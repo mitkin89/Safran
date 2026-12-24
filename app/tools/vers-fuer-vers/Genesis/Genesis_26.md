@@ -1,6 +1,6 @@
 # Genesis 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nur in diesem Kapitel steht Isaak als Handelnder im Mittelpunkt (Alter). Vieles erinnert an Abraham: die Hungersnot, die als Schwester ausgegebene Frau, der Streit um Brunnen und der Vertrag mit dem König. Isaak wird so als Erbe der Verheißung bestätigt. Er allein unter den Erzvätern darf das Land nie verlassen (Daʿat Mikra). Mit 180 Jahren lebt er dort auch am längsten (35,28; Daʿat Mikra).
 
@@ -16,6 +16,7 @@ Der Text verweist selbst auf die frühere Hungersnot zur Zeit Abrahams (12,10). 
   - Sarna widerspricht. Wer später lebte, hätte die Philister seiner eigenen Zeit beschrieben: fünf verbündete Städte unter Fürsten, dazu alte Feindschaft mit Israel. Hier regiert ein einzelner König mit semitischem Namen im südlichen Binnenland und schließt Freundschaftsverträge. Für so viele Fehler, noch dazu ohne erkennbaren Zweck, findet er keine Erklärung. Sarna rechnet eher mit einer kleinen, viel früheren Einwanderung aus der Ägäis.
   - Daʿat Mikra denkt ebenfalls an eine frühe Gruppe von Philistern im westlichen Negev.
   - Kitchen hält für denkbar, dass der König und seine Leute aus der Ägäis stammten und erst später „Philister“ genannt wurden (siehe zu 21,32).
+- *Zum Hintergrund:* Hungersnöte trafen wandernde Hirten auch anderswo. Ein Relief aus einem Grab in Meir in Ägypten (etwa 19. Jahrhundert v.) zeigt einen abgemagerten Rinderhirten, vermutlich einen Libyer (Olam ha-Tanach).
 
 **2 Gott verbietet ihm, nach Ägypten zu ziehen.**
 Von Abraham verlangte Gott den Aufbruch, von Isaak das Bleiben. Sarna sieht in beidem eine Probe: Wer von seinen Herden lebt, setzt mit dem Bleiben alles aufs Spiel. Luzzatto sieht den Zweck darin, dass Isaak gerade im Hungergebiet Gottes Fürsorge erfahren soll (V. 12). Schon Abraham wollte nicht, dass sein Sohn das Land verlässt (24,6; Daʿat Mikra). Grumet beachtet auch die Form: Bei Abraham blieb das Ziel offen (12,1; 22,2). Isaak hört zunächst ähnlich unbestimmte Worte, dann aber sogleich den klaren Auftrag, hier zu wohnen (V. 3).
@@ -64,6 +65,9 @@ Das hebräische Verb kann „schaden“ und „berühren“ heißen; Sarna hört
 Der Segen aus V. 3 zeigt sich sofort, und das im Hungerjahr. Anders als bei Abraham stammt der Reichtum nicht aus Geschenken des Königs, sondern aus eigener Arbeit (Alter). Sesshaft wird Isaak damit nicht: Auch die Hirten von Mari bauten zeitweise Getreide an (Sarna). Von keinem anderen Erzvater wird Ackerbau so ausdrücklich berichtet. Korn und fruchtbarer Boden kehren in dem Segen wieder, den Isaak später erteilt (27,28; Daʿat Mikra). Für Grumet ist die Aussaat ein erster eigener Schritt. Hirten ziehen in der Dürre weiter, Isaak aber bindet sich gerade jetzt an den Boden. Vernünftig ist das nicht, darum nennt der Text sogleich Gottes Segen als Grund des Erfolgs.
 - *Hundertfach wovon?* Vom ausgesäten Korn (Sarna) oder von der Menge, die man erwartet hatte (Daʿat Mikra nach dem Targum Onkelos).
 - *Was wuchs dort?* Der Text sagt es nicht. Sarna denkt an Weizen, der im Herbst gesät und im Frühsommer geerntet wird. Die griechische Übersetzung las statt „hundert Maße“ „hundertfache Gerste“; beide Wörter sind im Hebräischen fast gleich (Daʿat Mikra).
+- *Ist das Hundertfache möglich?* Es wäre eine Ernte an der obersten Grenze. Heute rechnet Olam ha-Tanach mit etwa dem Fünfundzwanzigfachen der Aussaat. Früher säte man aber nur ungefähr halb so dicht, und in einem guten Jahr konnte der Ertrag im Verhältnis zur Saat sehr hoch sein. Der Römer Varro nennt für Italien das Fünfzehnfache, für fruchtbare Gegenden Syriens, zu dem man damals auch das Land Israel zählte, das Hundertfache. Der Jerusalemer Talmud rechnet einmal mit dem Fünfundvierzigfachen (Pea 5,1).
+- *Warum betont der Vers „in jenem Jahr“?* Weil es eine Ausnahme war. Im westlichen Negev sind Dürrejahre häufig, ganz oder teilweise (Olam ha-Tanach).
+- *Brot und Wasser:* Beides findet Isaak in Fülle, erst bei der Ernte, dann bei den Brunnen. Olam ha-Tanach denkt dabei an die Zusage, die Israel vor dem Einzug in das Land erhält: Gott werde sein Brot und sein Wasser segnen (Ex 23,25).
 
 **13–14 Er wird immer reicher, und die Philister beneiden ihn.**
 Dreimal steht das Wort für „groß werden“. Es umfasst Besitz, Ehre und politisches Gewicht (Daʿat Mikra). Das Wort für „Gesinde“ steht so nur noch bei Ijob (Ijob 1,3; Daʿat Mikra). Der Neid bereitet nach Alter schon das nächste Kapitel vor, in dem zwei Brüder um Segen und Erbe ringen.
@@ -82,6 +86,7 @@ Ohne Wasser kann ein Hirte nicht leben. Die Winterfluten verschlammten solche Br
 **17 Isaak lagert im Tal von Gerar.**
 Er fügt sich ohne Widerspruch (Sarna), bleibt aber im weiteren Gebiet von Gerar. Gemeint ist ein Bachtal, das nur in der Regenzeit Wasser führt. Darunter kann es Grundwasser geben (Alter).
 - *Wo liegt es?* Daʿat Mikra nennt die Vermutung, der Name lebe im Wadi Dscherur westlich von Kadesch weiter. Wer Gerar auf dem Tel Haror sucht, denkt an einen Zufluss des Besor weiter nördlich.
+- *Was zeigt die Karte von Madaba?* Auf dem alten Landkartenmosaik ist ein Gebiet nach Gerar benannt. Unter anderem deshalb sucht Olam ha-Tanach die Stadt im westlichen Negev und das Tal im Wadi esch-Scharia, dem Hauptzufluss des Besor. Vielleicht meint auch 1 Chr 4,39 dieses Tal: Der hebräische Text hat dort „Gedor“, die griechische Übersetzung „Gerar“.
 
 **18 Er gräbt die Brunnen seines Vaters wieder auf und gibt ihnen die alten Namen.**
 Die Namen belegen, dass die Brunnen ihm gehören (Sarna; ebenso Raschbam, den Daʿat Mikra anführt). Saadja, den Daʿat Mikra ebenfalls anführt, rühmt darin die Achtung vor dem Vater. Zum Lohn sei Isaaks eigener Name nie geändert worden, anders als der Abrahams und Jakobs. Grumet erkennt einen Wandel: Isaak wiederholt nicht mehr unbedacht, was der Vater tat, er bewahrt bewusst dessen Erbe und stellt sich selbst dabei zurück.
@@ -133,6 +138,7 @@ Ein Mahl gehörte in der alten Welt oft zum Vertragsschluss (Sarna). Ein Midrasc
 
 **31 Am Morgen schwören sie einander, und die Gäste gehen in Frieden.**
 „In Frieden“ kann ein rechtlicher Ausdruck sein (Sarna) oder eine übliche Formel beim Abschied nach einem Vertrag (Alter). Daʿat Mikra hört mehr Herzlichkeit als in der Erzählung von Abraham: Hier heißt es „einer dem anderen“, wörtlich „seinem Bruder“, und Isaak begleitet die Gäste. Über die ganze Szene setzt es den Spruch, dass Gott auch die Feinde eines Menschen mit ihm versöhnt (Spr 16,7). Grumet hört in dem Geleit eher Unruhe: Isaak fühlt sich noch bedroht und möchte die Gäste rasch loswerden. Von Abraham wird nichts Ähnliches erzählt.
+- *Gehört der Friedensgruß zum Vertrag?* Dafür sprechen andere Stellen. Auch David entlässt Abner nach einem Abkommen „in Frieden“ (2 Sam 3,21), und in Jos 9,15 stehen „Frieden“ und „Bund“ nebeneinander. Im Akkadischen und Aramäischen kann „Frieden“ ebenfalls einen Bund bezeichnen (Olam ha-Tanach).
 
 **32–33 Am selben Tag wird Wasser gefunden. Der Brunnen heißt „Schiwa“, die Stadt Beerscheba.**
 Der Fund am Tag des Eides ist kein Zufall. Er verbindet den Namen mit dem Schwur (Sarna).
@@ -141,7 +147,7 @@ Der Fund am Tag des Eides ist kein Zufall. Er verbindet den Namen mit dem Schwur
 - *Warum wird der Name hier Isaak zugeschrieben?* Offenbar hatte er sich nach Abraham nicht durchgesetzt, meint Grumet. Erst die zweite Generation gibt ihm Dauer. Darin sieht er Isaaks Aufgabe im Kleinen: Was der Vater begann, bleibt, weil der Sohn es erneuert.
 - *Welche Stadt?* Zur Zeit der Erzväter gab es dort noch keine, sagt Sarna: Die älteste israelitische Siedlung auf dem Tell gehört ins 13.–11. Jahrhundert v. Eben das passt zur Erzählung, die nur Brunnen und Altar kennt und nie einen König oder Bewohner von Beerscheba. Dieser Satz sage den Lesern, woher die bekannte Stadt ihren Namen hat. Auch Kitchen denkt für die Zeit der Erzväter eher an Brunnen als an eine Siedlung, hält ältere Reste aber für möglich. Daʿat Mikra nimmt an, dass zwischen Abrahams und Isaaks Vertrag eine Stadt entstand.
 
-**34 Esau heiratet mit vierzig Jahren zwei hetitische Frauen.**
+**34 Esau heiratet mit vierzig Jahren zwei hethitische Frauen.**
 Auch Isaak war bei seiner Heirat vierzig (25,20), und Esau gibt sich den Anschein, ihm zu gleichen (Radak bei Daʿat Mikra). Doch er übergeht die Eltern, heiratet außerhalb der Sippe und nimmt Frauen aus dem Volk des Landes (Sarna). Die Notiz zeigt, dass er als Erbe nicht taugt (Alter, Sarna), und bereitet Rebekkas Worte in 27,46 vor (Luzzatto nach Raschbam, Alter, Sarna).
 - *Was sagte Isaak dazu?* Josephus, den Daʿat Mikra anführt, ergänzt: Esau fragte ihn nicht, weil er ein Nein erwartete. Isaak schwieg, um sich den Sohn nicht zum Feind zu machen.
 

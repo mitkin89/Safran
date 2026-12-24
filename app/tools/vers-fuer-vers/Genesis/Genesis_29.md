@@ -1,6 +1,6 @@
 # Genesis 29 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jakob erreicht die Heimat seiner Mutter und trifft am Brunnen Rahel. Die Szene ruft Kapitel 24 wach: Damals suchte Abrahams Knecht mit einer reich beladenen Karawane eine Braut für Isaak, jetzt kommt der Sohn allein, zu Fuß und ohne Geschenke (Sarna). Sieben Jahre arbeitet er für sie, dann gibt ihm Laban heimlich Lea. Der Betrug erinnert bis in einzelne Wörter an das, was Jakob seinem Vater und Esau angetan hat. Am Ende stehen Leas erste vier Söhne, deren Namen von ihrer Sehnsucht nach Jakobs Liebe erzählen.
 
@@ -36,6 +36,7 @@ In Israel war das für Frauen ungewöhnlich, bei den Nomaden des Sinai nicht (vg
 
 **10 Jakob wälzt den Stein allein weg und tränkt Labans Herde.**
 Dreimal steht hier „Bruder seiner Mutter“. Das erinnert an den Auftrag der Eltern und deutet die Heirat an (Sarna, ähnlich Daʿat Mikra). Rebekka hatte einst für zehn Kamele Wasser geschöpft; der Sohn vollbringt eine ähnliche Kraftprobe (Alter). Anders als in Kapitel 24 ist der Bräutigam selbst am Brunnen, und er schöpft für die Frau. Dreimal bewegt Jakob ohne Hilfe einen großen Stein: in Bet-El, hier und beim Vertrag mit Laban (28,18; 31,45). Daʿat Mikra schließt daraus, dass der „schlichte Mann“ der Zelte auch ein Mann von großer Kraft war. Für Alter wird so auch Rebekkas Sorge verständlich, die Brüder könnten einander umbringen (27,45).
+- *Kraft wie bei Homer:* In der Ilias wirft ein Held einen Stein, den zwei Männer „von heute“ nicht heben könnten. Auch bei Jakob bewegt einer, wofür sonst mehrere nötig sind. Olam ha-Tanach erwägt, dass er Rahel damit ritterlich helfen will. Vielleicht soll die Szene aber einfach zeigen, wie sehr er andere überragt, so wie später im Kampf mit dem Engel (32,25).
 - *Was bedeutet der verschlossene Brunnen?* Alter versteht ihn als Bild für Rahel, die viele Jahre kein Kind bekommen wird.
 - *Darf er die Regel der Hirten brechen?* Ihn bindet die Absprache nicht, meint Luzzatto. Er will Rahel rasch nach Hause entlassen, da sie allein unter Männern ist. Die anderen fügen sich, vielleicht aus Furcht vor seiner Stärke. Auch ihnen nützt er, denn der Brunnen ist nun offen.
 - *Ist es Liebe auf den ersten Blick?* Grumet bezweifelt das und stützt sich auf das dreifache „Bruder seiner Mutter“. Jakob sei überwältigt, weil er nach der einsamen Reise ein Stück Zuhause findet: eine Hirtin wie er selbst, aus der Familie seiner Mutter.
@@ -84,6 +85,7 @@ Mit denselben Worten hatte Rebekka von einem kurzen Aufenthalt gesprochen (27,44
 
 **21 Jakob verlangt „meine Frau“.**
 Eine Verlobte galt rechtlich bereits als Ehefrau (Sarna, ähnlich Daʿat Mikra). So sehen es die Gesetze Hammurabis (§§ 130 und 161) und die Tora (Dtn 20,7; 22,23–24; Sarna). Seine unverblümten Worte zeigen Ungeduld. Der Midrasch hat sie deshalb eigens gerechtfertigt (Alter). Rahels Namen nennt er diesmal nicht. Daʿat Mikra führt die Beobachtung von Rabbi Ch. Z. Grossberg an, dass Laban genau diese Lücke ausnutzte.
+- *Durfte ein Bräutigam die Braut einfordern?* Ja, sobald er seinen Teil geleistet hatte. In Babylonien nannte man das „zum Haus des Schwiegervaters rufen“; die Gesetze von Eschnunna (§ 25) behandeln den Fall, dass der Vater die Tochter danach einem anderen gibt. Auch die Mischna spricht davon, dass der Mann die Braut „einfordert“; sie hat dann zwölf Monate, um sich auszustatten (Ketubbot 5,2). „Meine Tage sind voll“ heißt: Der vereinbarte Zeitpunkt ist da. Bei David und Sauls Tochter Michal steht es ähnlich (1 Sam 18,26; Olam ha-Tanach).
 
 **22 Laban lädt den ganzen Ort zum Festmahl.**
 Es ist ein Hochzeitsfest mit Wein, das sieben Tage dauert (Daʿat Mikra). Eine aramäische Übersetzung, die Daʿat Mikra anführt, lässt Laban die Ortsgrößen vorab um Rat für seine List fragen. Auch Grumet nimmt an, dass viele eingeweiht waren, vielleicht alle außer dem Bräutigam. Er stellt sich vor, dass der Ort über den Ahnungslosen lachte.
@@ -95,6 +97,7 @@ Es ist ein Hochzeitsfest mit Wein, das sieben Tage dauert (Daʿat Mikra). Eine a
 Solche Gaben des Vaters sind aus Mesopotamien gut bezeugt. Die Bemerkung zögert Jakobs Entdeckung hinaus und bereitet Kapitel 30 vor (Sarna). Rebekka hatte mehrere Mägde, Lea erhält nur eine (Daʿat Mikra).
 - *Wer war Silpa?* Den Namen hat man aus dem Arabischen als „Würde“ oder „klein sein“ erklärt (Sarna). Daʿat Mikra hält ihn für horitisch. Im Midrasch, den es anführt, sind Silpa und Bilha Labans Töchter von Nebenfrauen (siehe zu 31,50).
 - *Zum Hintergrund:* In der ersten Hälfte des 2. Jahrtausends v. war eine solche Mitgift nach Kitchen üblich. Die Magd sollte Kinder gebären, falls die Frau kinderlos blieb.
+- *Ein Beispiel aus Nuzi:* Eine Urkunde hält fest, dass die Braut Gilimninu ein Mädchen namens Jalampa als Magd bekommt (Olam ha-Tanach).
 
 **25 Am Morgen ist es Lea, und Jakob klagt Laban an.**
 Sein Wort für „betrügen“ hat dieselbe Wurzel wie das, mit dem Isaak Jakobs eigene Tat benannte (27,35; Alter, Sarna, Daʿat Mikra). Auch die Frage „Was hast du mir getan?“ klingt an, denn von dem, „was du ihm getan hast“, sprach Rebekka über Jakobs Tat an Esau (27,45; Daʿat Mikra). Zudem ähnelt das Verb der Bezeichnung „Aramäer“ (arami), die Laban trägt (Sarna, Daʿat Mikra).
@@ -123,8 +126,10 @@ Der Name könnte mit dem horitischen Bilhan (36,27) zusammenhängen (Daʿat Mikr
 **31 Gott sieht Leas Zurücksetzung und schenkt ihr Kinder, Rahel bleibt kinderlos.**
 Hier beginnt der Bericht über die Geburt von elf Söhnen und einer Tochter. Sarna erkennt einen klaren Aufbau: vier Söhne Leas, vier Söhne der Mägde, dann noch einmal vier Kinder von Lea und Rahel.
 Lea leidet unter der List ihres Vaters und erfährt darum Gottes Erbarmen (Sarna). Eine geliebte Frau ohne Kinder neben einer weniger geliebten mit Kindern kennt auch die Geschichte Hannas (1 Sam 1; Alter, Daʿat Mikra). Dass Gott Leas Schoß erst öffnen musste, zeigt nach Sarna und Daʿat Mikra, dass auch sie zunächst kein Kind bekam. Alle Mütter Israels waren demnach anfangs unfruchtbar. Daʿat Mikra versteht das als Zeichen: Dieses Volk verdankt sein Dasein nicht dem gewöhnlichen Lauf der Geschichte.
+- *Wer öffnet den Mutterleib?* Bei den Nachbarn waren eigene Göttinnen für Empfängnis und Geburt zuständig. Eine Tonfigur aus Babylonien (etwa 19. Jh. v.) zeigt die sumerische Göttin Ninchursag, die man „Mutter aller Kinder“ nannte: Ein Kind hält sie an der Brust, zwei weitere trägt sie auf dem Rücken. In der Tora liegt das allein bei dem einen Gott. Auch ein Mensch kann es nicht geben, wie Jakob selbst sagt (30,2; Olam ha-Tanach).
 - *War sie „gehasst“?* Nein, nur weniger geliebt, sagen Luzzatto und Sarna. Alter erkennt einen Rechtsbegriff für die zurückgesetzte Ehefrau, hört aber auch das Gefühl mit.
 - *Menschen oder Stämme?* Manche Forscher sehen in den Söhnen nur Sinnbilder für Stämme. Sarna hält dagegen: Hier treten einzelne Menschen mit eigenen Zügen auf, und die Namensdeutungen handeln von den Müttern, nicht von der Geschichte der Stämme, die später nach ihnen heißen. Kitchen fügt hinzu, dass Namen wie Sebulon und Ascher schon im 19. und 18. Jahrhundert v. bezeugt sind, und zwar vor allem als Namen einzelner Menschen (siehe zu 30,13 und 30,20).
+- *Verrät die Reihenfolge der Söhne ein hohes Alter?* Olam ha-Tanach bejaht das. An der Spitze stehen Ruben, Simeon und Levi. In der Zeit, die wir aus der Geschichte Israels kennen, waren diese Stämme aber weniger bedeutend: Ruben und Simeon wohnten am Rand, Simeon ging in Juda auf, Levi bekam kein eigenes Gebiet. Josef und Benjamin, die später eine führende Rolle hatten, stehen am Ende. Diese Ordnung muss also älter sein als ihr Aufstieg.
 
 **32 Der erste Sohn heißt Ruben.**
 Der Name bedeutet wohl einfach „Seht, ein Sohn!“ (Sarna, Daʿat Mikra). Lea deutet ihn um: Gott hat ihr Elend gesehen. Solche Erklärungen spielen mit dem Klang und wollen keine genaue Herleitung sein (Alter, Daʿat Mikra). Sie hofft, dass Jakob sie nun lieben wird. Nur beim Erstgeborenen nennt sie den Namen vor der Erklärung, bei allen folgenden Söhnen ist es umgekehrt (Daʿat Mikra).

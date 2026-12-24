@@ -5,11 +5,13 @@ d558d4ccee	ethik,midrasch
 7bc4b9f5dd	midrasch
 26ed3a14d6	hist,midrasch
 514011101f	aufbau
+bc36451713	aufbau
 ac282c92c2	sprache
 0840990ddc	orient
 1efba28ce4	
 c8053bafad	midrasch,ethik,frage
 39840aea6b	kult
+6e63d0ad04	sprache
 fce49572ae	kult
 a60eeea2f0	text
 019dc21e0d	orient,ethik
@@ -18,6 +20,7 @@ a60eeea2f0	text
 800f506f1e	
 70b08feba9	ethik
 e54eda8469	
+88c9354cf9	sprache,ethik
 806320d08a	ethik
 a64dc5fdf8	midrasch,person
 01dc338470	text
@@ -37,6 +40,7 @@ aefa1c884c
 69c942fdcf	kult
 dce65be098	
 29e50a0cb8	
+3fe6a14910	kult,midrasch
 c386f61621	orient
 9dfeeb5bc9	
 ce08d01f10	kult
@@ -44,11 +48,14 @@ ed51bd2837	text
 70ad969f57	ethik
 6b7f8f37fa	arch
 40f48a7d9f	
+c7f2d74fff	kult
 1ae2b0b8d6	
 93b3b0af7d	ethik
 c4536ffdda	wunder
 c3ef83cf66	orient
+d57c3e49bf	tradition
 8a2d130cd6	wunder
 e204467503	wunder
+3d663f9163	wunder
 a8011d5940	kult
 173edf9452	sprache

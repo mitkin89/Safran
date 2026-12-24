@@ -151,16 +151,16 @@ Moses erste Worte handeln von Gott, und zwar von „unserem“ Gott. Josua und d
   - Nicht ganz: So Ramban. Horeb hieß ein Ort oder die Gegend, Sinai der Berg daneben. Dort lagerte Israel ein Jahr lang.
   - In Dewarim steht fast immer „Horeb“, neunmal im ganzen Buch. „Sinai“ kommt nur einmal vor, in Moses Segen (33,2). Wo der Berg liegt, ist unbekannt. Vielleicht wusste man es schon in biblischer Zeit nicht mehr, denn außer Elija ging offenbar nie jemand hin (Tigay).
 
-**7 „Wendet euch und brecht auf! Zieht zum Bergland der Amoriter und zu allen seinen Nachbarn: in die Araba, das Gebirge, die Schefela, das Südland und an die Küste, in das Land der Kanaaniter und zum Libanon, bis zum großen Strom, dem Euphrat.“**
+**7 „Wendet euch und brecht auf! Zieht zum Bergland der Amoriter und zu allen seinen Nachbarn: in die Araba, das Gebirge, die Schefela, das Südland und an die Küste, in das Land der Kanaaniter und zum Libanon, bis zum großen Strom, dem Eufrat.“**
 Das Land wird von der Mitte aus beschrieben. Das Bergland, auf das Israel von Süden her zuerst stößt, wurde später sein Kernland. „Araba“ meint hier die Jordansenke und nicht wie in V. 1 den Graben südlich des Toten Meeres. Die Schefela ist das Hügelland zwischen Gebirge und Küste, der Negev der trockene Süden (Tigay, Daʿat Mikra).
 - *Wer sind „alle Nachbarn“?*
   - Die umliegenden Gegenden: So Tigay und Daʿat Mikra. Der Vers zählt sie gleich auf.
   - Ammon, Moab und Edom: So der Sifre, dem Hoffmann folgt. Hätte Israel sofort gehorcht, so wären ihm auch diese Länder zugefallen. Erst nach der Verfehlung der Kundschafter verbot Gott, sie anzugreifen (2,5.9.19).
 - *Wer sind die Amoriter?* Der Name kommt aus dem Osten. In akkadischen Texten des 3. Jahrtausends v. heißt *Amurru* einfach „Westland“. Später nannte man so die Königreiche in Syrien und im Land Israel, und schließlich hieß ein einzelnes Reich im Libanon so. In der Bibel steht der Name oft für alle früheren Bewohner. Wo sie genauer unterscheidet, wohnen die Amoriter im Gebirge und die Kanaaniter an der Küste, so auch in unserem Vers und in Num 13,29 (Olam ha-Tanach).
-- *Bis zum Euphrat?* So weit reichte nach Alter nie ein israelitischer Staat. Immerhin herrschte Salomo nach 1 Kön 5,1 über die Königreiche bis zum Strom. In Num 34,8 endet das Land schon bei Lebo-Hamat, viel weiter südlich.
+- *Bis zum Eufrat?* So weit reichte nach Alter nie ein israelitischer Staat. Immerhin herrschte Salomo nach 1 Kön 5,1 über die Königreiche bis zum Strom. In Num 34,8 endet das Land schon bei Lebo-Hamat, viel weiter südlich.
   - Zwei Stufen: So der Malbim (bei Tigay). Die nähere Grenze galt für den Anfang, die weitere für später, wenn das Volk groß genug ist (Ex 23,30).
   - Ein verpasstes Angebot: So Hoffmann. Beim ersten Anlauf hätte Israel das Land gleich in voller Größe bekommen.
-  - Zwei alte Landkarten: Tigay sieht beide Grenzen im 2. Jahrtausend v. bezeugt. Lebo-Hamat lag wohl an der Grenze, die Ägypter und Hethiter um 1275 v. zwischen sich zogen. Bis an den Euphrat zogen ägyptische Heere im 15. bis 13. Jh. v. gelegentlich, um ihr Reich so weit auszudehnen.
+  - Zwei alte Landkarten: Tigay sieht beide Grenzen im 2. Jahrtausend v. bezeugt. Lebo-Hamat lag wohl an der Grenze, die Ägypter und Hethiter um 1275 v. zwischen sich zogen. Bis an den Eufrat zogen ägyptische Heere im 15. bis 13. Jh. v. gelegentlich, um ihr Reich so weit auszudehnen.
 - *Ist der Weg klug gewählt?* Kein Eroberer ginge so vor, sagt der Netziv: erst ins Gebirge, dann hinab in die Senke, wieder hinauf und quer durch das Land, mit Feinden im Rücken. Gerade daran sieht man für ihn, dass dieser Zug unter offenen Wundern stehen sollte. Der Sifre sagt es kürzer: Ihr braucht keine Waffen, nur ein Messgerät zum Verteilen (zu V. 8).
 
 **8 „Sieh, ich habe das Land vor euch hingelegt. Kommt und nehmt es in Besitz, das Land, das der Ewige euren Vätern Abraham, Isaak und Jakob zugeschworen hat.“**
