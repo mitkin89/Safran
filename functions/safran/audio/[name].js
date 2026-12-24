@@ -1,7 +1,7 @@
 // Cloudflare Pages: Aufnahme des Tanach (Kapiteldateien „Genesis_01.mp3“) aus dem R2-Speicher safran-audio.
 // Bindung im Pages-Projekt: Settings → Bindings → R2 bucket, Name AUDIO. Ohne Bindung antwortet die Adresse mit 404,
 // Safran zeigt dann keine ▶ an: Bindung entfernen und neu veröffentlichen schaltet die Aufnahme also ab.
-const NAME = /^[1-3A-Z][A-Za-z0-9_]{1,40}_\d{2,3}\.mp3$/;
+const NAME = /^[1-3A-Z][A-Za-z0-9_]{1,40}_\d{1,3}\.mp3$/;
 export async function onRequest({ request, env, params }) {
   const no = s => new Response(null, { status: s, headers: { 'Cache-Control': 'no-store' } }), get = request.method === 'GET';
   if (!get && request.method !== 'HEAD') return no(405); if (!env.AUDIO) return no(404);

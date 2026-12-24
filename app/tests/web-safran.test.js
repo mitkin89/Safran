@@ -109,8 +109,9 @@ test('Rundgang: im Bau enthalten, jede Station in drei Sprachen, Einstieg im Men
 test('Aufnahme: ohne Speicher keine ▶, mit Speicher Kapitel samt Versmarken; Teilabruf und fremde Namen', async () => {
   assert.deepEqual((await call('audio:index')).chapters, []);
   const M = JSON.parse(data(TAB.f['audio-marken.json'])); assert.equal(Object.keys(M).length, 929); assert.equal(M['Genesis_01.mp3'].length, 31); assert.ok(!Object.keys(TAB.f).some(k => /^audio-markers\//.test(k)));
-  const { onRequest } = await import(path.join(ROOT, 'functions/safran/audio/[name].js')), body = Buffer.from('0123456789');
+  const { onRequest } = await import(require('node:url').pathToFileURL(path.join(ROOT, 'functions/safran/audio/[name].js'))), body = Buffer.from('0123456789');
   const AUDIO = { list: async () => ({ objects: [{ key: 'Genesis_01.mp3' }, { key: 'geheim.txt' }], truncated: false }), head: async () => ({ size: 10, httpEtag: '"e"' }), get: async (k, o) => { if (k !== 'Genesis_01.mp3') return null; const m = o.range && /bytes=(\d+)-(\d*)/.exec(o.range.get('Range')), a = m ? +m[1] : 0, b = m && m[2] ? +m[2] + 1 : 10; return { size: 10, httpEtag: '"e"', range: { offset: a, length: b - a }, body: body.subarray(a, b) }; } };
+  const NAME = eval(/const NAME = (.+);/.exec(fs.readFileSync(path.join(ROOT, 'functions/safran/audio/[name].js'), 'utf8'))[1]); assert.deepEqual(Object.keys(M).filter(k => !NAME.test(k)), []);
   const go = (name, h, env = { AUDIO }, method = 'GET') => onRequest({ request: new Request('https://x/safran/audio/' + name, { headers: h, method }), env, params: { name } });
   assert.deepEqual(await (await go('index.json')).json(), ['Genesis_01.mp3']); assert.equal((await go('index.json', {}, {})).status, 404); assert.equal((await go('geheim.txt')).status, 404); assert.equal((await go('Genesis_01.mp3', {}, { AUDIO }, 'POST')).status, 405);
   const r = await go('Genesis_01.mp3', { Range: 'bytes=2-4' }); assert.equal(r.status, 206); assert.equal(r.headers.get('content-range'), 'bytes 2-4/10'); assert.equal(await r.text(), '234'); assert.equal((await go('Genesis_01.mp3')).status, 200);
