@@ -50,7 +50,7 @@ Die Mahnung richtet sich an das ganze Volk, nicht nur an die Bauleute (Propp). I
   - Für die Heiligung: Wer am Schabbat ruht, zeigt, dass Gott ihn durch Gebote heiligt, und findet Zeit für Tora und Gebet (Daʿat Mikra). Gottes Heiligkeit teilt sich dem mit, der ihn nachahmt (Propp).
   - Für den Sinn der Erwählung: Leibtag vergleicht drei Bundeszeichen, den Regenbogen, die Beschneidung und den Schabbat. Wie Gott einen Tag aussonderte, damit er auf die übrigen sechs wirkt, so sonderte er ein Volk aus zum Dienst an den anderen.
   - Für ein dreifaches Bekenntnis: So Sarna. Schon wer den Tag hält, spricht es aus. Seine Heiligkeit verdankt Israel Gott und keiner eigenen Art. Mit Gott lebt es in einem Bund. Und die Welt ist gewollt; der sie schuf, ist selbst kein Teil von ihr.
-- *Wer soll es „wissen“?* Israel (Cassuto, Daʿat Mikra), nach Raschi (bei Propp) die Völker. Propp selbst denkt an beide Bundespartner. Der Tag kommt von allein, aber man sieht ihn nicht; zum Zeichen wird er erst, wenn Menschen ruhen.
+- *Wer soll es „wissen“?* Israel (Cassuto, Daʿat Mikra), nach Raschi (bei Propp) die Völker. Propp selbst denkt an beide Bundespartner. Der Tag kommt von allein, aber man sieht ihn nicht; zum Zeichen wird er erst, wenn Menschen ruhen. Auch Chiskuni denkt an die Völker: Das Zeichen gilt zwischen Gott und Israel, und weil Israel ruht wie Gott, erkennt alle Welt, dass es sein Volk ist.
 
 **14 Wer den Schabbat entweiht, hat sein Leben verwirkt.**
 „Entweihen“ steht dem „Heiligen“ in V. 13 gegenüber (Propp). Zwei Strafen sind genannt: der Tod durch das Gericht (vgl. Num 15,32–36) und *karet*, das „Abgeschnittenwerden“ durch Gott. Die zweite trifft den, der der ersten entgeht (Daʿat Mikra).
@@ -64,6 +64,7 @@ Die Mahnung richtet sich an das ganze Volk, nicht nur an die Bauleute (Propp). I
 **16 Die Israeliten sollen den Schabbat halten und ihn „machen“, als ewigen Bund.**
 - *Wie „macht“ man einen Tag, an dem man nichts macht?* Cassuto hört ein Wortspiel: Statt Arbeit „macht“ man den Schabbat. Ibn Esra (bei Propp) denkt an die Vorbereitungen am Tag zuvor. Nach Daʿat Mikra kann „halten“ das Unterlassen meinen und „machen“ das, was den Tag füllt: Freude, Gebet und Tora. Propp und Daʿat Mikra verweisen auf den Bau. Dort steht dasselbe Verb immer wieder: Sechs Tage macht Israel das Heiligtum im Raum, am siebten das in der Zeit.
 - *Warum „Bund“?* Der Schabbat ist das Zeichen des Bundes und steht darum für ihn selbst (Propp). Daʿat Mikra erklärt „Bund“ auch als unaufhebbare Pflicht und bemerkt die Nähe zu den Worten über die Beschneidung (Gen 17).
+- *Gilt das auf Dauer?* Ja, betont Abarbanel. „Für ihre Generationen“ heißt für ihn immer, im Land ebenso wie im Exil. Den Schabbat zu halten soll niemals aufhören, denn auch das Zeichen heißt in V. 17 „für immer“.
 
 **17 Er ist ein Zeichen für immer, denn in sechs Tagen schuf Gott Himmel und Erde, und am siebten ruhte er „wa-jinnafasch“.**
 Wer den Schabbat hält, bekennt, dass Gott die Welt erschaffen hat (Daʿat Mikra; Ibn Esra bei Propp). Zugleich folgt daraus noch einmal, warum der Bau ruht: Auch Gott schuf seine Wohnung, den Himmel, in sechs Tagen und nicht am siebten (Daʿat Mikra).

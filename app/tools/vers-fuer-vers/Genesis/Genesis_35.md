@@ -34,7 +34,7 @@ Niemand verfolgt Jakobs Söhne. Seine Furcht aus 34,30 erfüllt sich nicht (Sarn
 
 **6–7 In Bet-El baut er den Altar.**
 Lus ist der alte Name der Stadt. Jakob lagert außerhalb der Mauern, wie bei seinem ersten Aufenthalt (Daʿat Mikra). Der Hinweis auf „das Land Kanaan“ unterscheidet den Ort vielleicht von einem anderen Lus (Ri 1,26), oder er betont, dass nur dieses Land für ein Gotteshaus bestimmt ist (Daʿat Mikra). Den Ort nennt er „El-Bet-El“, also „Gott von Bet-El“ (Sarna). Luzzatto erklärt den Namen mit Raschi: Gott zeigt sich in Bet-El.
-- *Warum steht „offenbarten sich“ in der Mehrzahl?* Luzzatto bezieht das Wort auf den einen Gott mit der Fülle seiner Kräfte; mit ihm erschienen im Traum die Engel. Daʿat Mikra nennt ebenfalls Gott samt Engeln, daneben eine Mehrzahl der Ehrerbietung wie in 20,13. Sarna denkt an himmlische Wesen, sieht aber eine offene Schwierigkeit: Im Traum sprachen die Engel nicht mit Jakob.
+- *Warum steht „offenbarten sich“ in der Mehrzahl?* Luzzatto bezieht das Wort auf den einen Gott mit der Fülle seiner Kräfte; mit ihm erschienen im Traum die Engel. Daʿat Mikra nennt ebenfalls Gott samt Engeln, daneben eine Mehrzahl der Ehrerbietung wie in 20,13. Sarna denkt an himmlische Wesen, sieht aber eine offene Schwierigkeit: Im Traum sprachen die Engel nicht mit Jakob. Andersgläubigen, die daraus auf mehrere Götter schlossen, hält Rabbi Jochanan V. 3 entgegen: „dem Gott, der mir antwortet“, steht in der Einzahl (Sanhedrin 38b). Nach Raschi stehen Wörter für Herrschaft oft in der Mehrzahl.
 
 **8 Debora, Rebekkas Amme, stirbt.**
 Sie wird unter einer Eiche begraben, die seither „Eiche des Weinens“ heißt. Zuvor wird die Amme nur einmal erwähnt, ohne Namen (24,59).
