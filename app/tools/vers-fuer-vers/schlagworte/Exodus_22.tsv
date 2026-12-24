@@ -12,7 +12,7 @@ b76f10a3fa	sprache
 83f1ae74e0	halacha
 732ddf6542	
 bafeeda095	ethik
-3c74674792	midrasch
+e8b7b5df6c	midrasch
 5c5a0cc2b0	
 d805459599	
 5a248e97bd	
@@ -31,7 +31,7 @@ ab62371833	sprache
 2ef8f3424a	midrasch
 0dc17e4940	halacha
 4ea741dd20	
-94e51e6d6a	
+2ca2d262a9	
 2c25890770	halacha
 8c8d6ca03d	text
 a0ebb8d79b	orient
@@ -80,41 +80,41 @@ e39e42b90c
 326e65cf0e	
 06b373cd20	
 e98276c3b1	sprache,midrasch,text
-753fabde3d	halacha
+70c0a00f35	halacha
 a17ed4740a	orient
 3376644531	halacha
 716c939d8a	halacha
 a0871d549c	
 9a4765aecf	
 7181e9146b	sprache
-00e758447d	halacha
-580a3181ae	
+794ffb8c6e	halacha
+aabc9d544b	
 428ba2a4d8	
 239dcb8cdf	sprache
 f3a900024b	halacha
 4278a5d6f8	ethik
 3d0de98ac8	ethik,hist
-819fdb0ada	halacha,hist
+b44a49935d	halacha,hist
 1a8b06c4fc	halacha
 bfd0466b9d	orient
 9b77e4b5f6	orient,halacha
 eaca88e204	aufbau,ethik
 c103f21547	
 d6f36d0b0f	ethik
-c04b1aa88a	halacha
+f8c548920e	halacha
 3e76ebcdc1	orient
 940c870b83	aufbau
 0aa55dcb0f	
 748cf0885d	wunder
 e80b802b44	orient
-3dc230aa29	ethik
+d27964c94b	ethik
 1059fcee48	
 90f0b111e9	
 d15ff70dc0	
 8102aaae12	wunder
 ac16539419	sprache
 60075a7d87	
-398b9a9b35	
+848bb4c342	
 a45f3215f8	
 acec20a5b1	
 8889763ba6	orient,wunder
@@ -133,7 +133,7 @@ a35aa54a50
 05d7ff2b0b	
 8720635c1b	ethik
 53c46e02f1	ethik
-85131bdde8	ethik
+40b48db1e9	ethik
 4ab2af2112	ethik
 fd1075fcba	orient,ethik
 36bb4622ee	orient,ethik
@@ -141,15 +141,15 @@ e13568db69	aufbau
 efdb19c45e	aufbau
 5c9a1169db	ethik
 f10e67989f	
-d6c64041e0	hist,ethik
-1e929ace7d	halacha
+a83de95c8f	hist,ethik
+04733192bc	halacha
 e83d733bc3	halacha,ethik
 3f57b803b2	ethik,sprache
 e870537a31	sprache,orient
 ff21ab278c	halacha
 d1eb9f1a4a	halacha
 7901a73029	
-ee453d4490	orient
+8a2c585ff1	orient
 fec75d61bb	ethik
 e5a89e7981	halacha
 e018b79663	
@@ -161,7 +161,7 @@ e83d29eead	ethik,sprache
 a91ff67bb3	arch
 fbf6db08e5	sprache
 13ee5a66af	
-ce50452ab8	
+e09c8801ab	
 2a4246a532	halacha
 e1022b15d5	midrasch
 e1915f6c14	halacha
@@ -173,14 +173,14 @@ f7acc44347	sprache
 c1acf37ea1	kult,orient
 cb9cb2f470	ethik,kult
 f8e7871db3	
-567dd8b010	hist
+46a7066866	hist
 8ddad7794a	kult
-20074c10bb	hist
+bcc31906c0	hist
 71158aab3c	arch,hist
 92722c5ff9	kult
 1cca967ad9	ethik
 98beae23da	kult
-1dfe22cfb5	kult,tradition
+5216c0a779	kult,tradition
 ffa2a294bf	aufbau,ethik
 1918e6a7b4	halacha,ethik,frage
 4f19bd5785	

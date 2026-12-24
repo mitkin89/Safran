@@ -63,12 +63,12 @@ b4456f4534
 e762dfeb9b	halacha,hist
 b88b669ecb	ethik
 aea83ba539	aufbau
-38b5c3f091	sprache
+6e6129a480	sprache
 d7ed294fc1	sprache,ethik
 daf1327fe3	ethik,orient
 7390f034bd	aufbau
 bbd1719dd9	halacha
-2f6f1a8ccd	
+6267ad589d	
 3d263a1000	
 dd97b61979	sprache
 7df12ba636	sprache
@@ -81,7 +81,7 @@ ce28d9dfb3	ethik
 6f7f3277be	
 9337f3bc73	kult
 f04fc92565	hist,kult
-9e40eb8f28	hist,tradition
+4859939222	hist,tradition
 fb5456eeb6	hist
 2e8107ba84	hist
 c28ca5daed	hist
@@ -102,7 +102,7 @@ f36d6484cd	ethik,sprache
 06eadf6d01	text
 318f2f21c3	
 f516df3bcb	
-f8d8eb2236	halacha
+5109c00fb0	halacha
 1a22a237c0	tradition,hist
 aee7baf630	kult
 127c590ba1	
@@ -114,7 +114,7 @@ bb7a9844b8	kult
 584f37dc69	halacha
 46b1f0b271	
 9a04c12062	antwort,sprache
-b5b5421542	sprache
+76875805f2	sprache
 f79a7f1685	halacha,frage
 70d135bfaf	orient
 68d8d90bd5	orient
@@ -129,15 +129,15 @@ f01976106b	ethik
 fd15f26d64	orient
 9fc9aa680b	orient
 147151e4db	ethik
-535531cd5e	
+60d0b16a0f	
 302507e4e0	
-47814116e3	
-2b0ce4b429	
-f329c124e1	
-4a6bf0926b	ethik
+33f3fea363	
+55cc3a540a	
+bf96401e86	
+ac6dd9e1b7	ethik
 3866a522a1	ort
 bda634b2d1	sprache
-234e9cceae	ethik
+42fc0c92aa	ethik
 99c651c727	ethik
 38d639a28d	
 50066d1b9c	
@@ -157,7 +157,7 @@ cf786ec43e	kult,sprache
 2d57537b79	krieg,sprache
 639241cbf4	
 57b334c64d	sprache
-4d3658be99	ort
+2a3676a9a9	ort
 5057727aa2	
 501e0ca7a6	
 56ab2fe98e	orient,sprache
@@ -174,11 +174,11 @@ c28f675416	krieg
 23d7c9b024	ort,krieg
 8777558f76	ort
 e0c082db06	hist,ort
-a86d454370	
+114764e98a	
 c9d135325b	
-c5aa3c615c	orient
+1ed2366a86	orient
 7e6868848b	
-3e81b0bb03	ort,hist
+91853ed95d	ort,hist
 bd9b99bc93	ort,krieg
 095ce3fa1f	hist,tradition
 b102a74fae	krieg,ethik
@@ -188,4 +188,4 @@ a428da5265	krieg
 70937b2968	ethik
 d85b1a9f20	
 1ba25b52c2	aufbau
-af285729e0	krieg,ethik
+e11c17f5c4	krieg,ethik

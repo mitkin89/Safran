@@ -3846,6 +3846,16 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #cmtBody .vfTag[aria-pressed="true"] { color: var(--accent, #6aa0ff); border-color: currentColor; font-weight: 600; }
 #cmtBody [hidden] { display: none; }
 #vfBody .vfTag:hover, #cmtBody .vfTag:hover { color: var(--accent, #6aa0ff); border-color: currentColor; }
+/* Verweise auf altorientalische Texte und Bilder in Kommentaren (library-umwelt.js) */
+#cmtBody a.umRef { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; cursor: pointer; }
+#cmtBody a.umRef:hover { color: var(--accent, #6aa0ff); }
+#cmtBody a.umMore { text-decoration: none; }
+#cmtBody a.umMore::before { content: " " attr(data-l); font-size: .72em; vertical-align: super; color: var(--accent, #6aa0ff); }
+#cmtBody figure.vfBild { margin: 10px 0 14px; }
+#cmtBody figure.vfBild img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+#cmtBody figure.vfBild figcaption { font-size: .88em; margin-top: 5px; }
+#cmtBody figure.vfBild small { display: block; color: var(--muted); }
+#cmtBody figure.vfBild a.anExt { color: inherit; text-decoration: underline; cursor: pointer; }
 #apBody .abGoOv { cursor: pointer; color: var(--accent, #6aa0ff); }
 #wcBody .dahpnSec .dahpnKom { margin: 4px 0 2px; }
 #wcBody .dahpnSec .dahpnKom > summary { cursor: pointer; font-size: 13px; color: var(--muted); }

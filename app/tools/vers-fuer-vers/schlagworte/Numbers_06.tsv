@@ -18,12 +18,12 @@ ddd96d1665	aufbau
 36e17e1c4d	aufbau
 3b7025843e	aufbau
 c1be577c73	aufbau
-83c9604f38	orient,arch
-c8114ff2e0	halacha
+bc0a37ff86	orient,arch
+b1d8dbe32d	halacha
 34b2ffc7ca	ethik
 b3396caf7f	
 f06ec780c9	ethik
-c7ce61216a	orient
+89ea35766e	orient
 c297744fd1	sprache
 99cc67523b	sprache,orient,arch
 5742fcc82c	midrasch
@@ -34,17 +34,17 @@ a14b34ef0a	sprache
 b0e910d5dd	sprache
 2abd5d9331	halacha
 6354c7a95f	halacha
-0c9a04c8ca	
+4f8280196b	
 5daa1fdb27	arch
 1d56217362	ethik
 cfdea4306d	ethik
 ff70cf17cb	sprache
 04e703af06	orient
-f0c582320f	
+f0c0a1206a	
 22fdc12751	kult
 2cc7e40528	person
-47058004dc	person,halacha
-9cc5645181	text,person,midrasch
+c627408dc7	person,halacha
+9b2dbdc370	text,person,midrasch
 d40d09adef	midrasch
 94e3371632	kult
 9a3918ed2d	kult
@@ -54,7 +54,7 @@ a9405faa14	kult
 8d3c0b4a64	
 1a9156aee3	halacha
 4df15fa00d	
-c61f14cdb3	ethik
+e53a7652b4	ethik
 da71b0a49d	halacha
 3f46654d1e	halacha
 c643661c80	ethik
@@ -68,13 +68,13 @@ c2c123e3e5	halacha,kult
 807c56657f	halacha
 08aaa2a178	sprache
 bc65a11cb4	
-c96cc68309	kult
+fc66e81c9a	kult
 8b51683d87	midrasch
 2df0d04661	kult
 62ed12195a	ethik,frage
 6ea309ead3	ethik
 8e4095d2b4	
-20dbb82c53	sprache
+f1c2fa8763	sprache
 284baa8bdd	ethik
 1613a86d6c	ethik,midrasch
 9974c2b89c	ethik
@@ -89,7 +89,7 @@ b328411e2c	midrasch
 be1d680241	
 8ee2ca7ea0	aufbau
 8444479c73	sprache
-7ba649ad12	
+b81d42ab1a	
 573ead076f	
 aea2368047	
 4da3192b2d	
@@ -108,7 +108,7 @@ d1a9315f3f	ethik
 2b4d07f05b	midrasch,ethik
 8d0d90dd68	midrasch
 a48b6b54fe	hist
-dfc89c1a00	aufbau,kult
+42e7d928b2	aufbau,kult
 2d34979469	kult
 7d06763d74	
 7249cba299	kult
@@ -130,16 +130,16 @@ d45966de41	halacha
 53675b9d28	
 40eb538cb8	ethik
 4ecc18939f	ethik
-ddecc19101	ethik,aufbau
+9da806100d	ethik,aufbau
 2680da0ba3	aufbau
 971bdef695	
-117132e5f4	antwort
-80489e5a92	kult
-a9bc201bca	aufbau
-54cb889459	aufbau
+eeed76b9c1	antwort
+4f7652eba1	kult
+4281ede141	aufbau
+665c9b9c59	aufbau
 a22e39dc5b	
 3c6e2d3fd4	
-248510143a	halacha
+aa67ea675d	halacha
 d5d7252c57	sprache,orient
 51df3cfc2c	
 69d62a6a93	aufbau
@@ -187,6 +187,6 @@ d04c716230	arch,hist,tradition
 0d418930ac	arch,text
 ba1fa14b4c	arch
 192a1ffbf1	arch,tradition
-a6927b14bf	
-27f771154a	arch,hist
-3c57c1045b	aufbau
+c32527e303	
+e602ca8912	arch,hist
+1774c0d843	aufbau

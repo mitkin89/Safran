@@ -1,4 +1,4 @@
-90836a67fb	aufbau
+36d64322d2	aufbau
 39650bbf88	aufbau
 6a703f9be2	aufbau
 70cf809304	aufbau
@@ -10,18 +10,18 @@ bc5b6b6f0d
 5fe3b26228	ethik
 04df5f1681	aufbau
 a2fddb8c91	aufbau
-4bf3c9e881	sprache
+0322bca374	sprache
 cc90402c12	ethik
 0b99c44596	
 84be8395cf	halacha
-99579c00c1	midrasch
+1c314fe0a6	midrasch
 a8c83a29e5	orient
 3c3506fb2d	orient,hist
 073afed543	orient
 5a332f6b5d	orient
 451c9e221b	tradition,hist,orient
 f993679d46	orient
-a8fa0eaa84	orient,arch
+ac86d3b78a	orient,arch
 83314edcb7	ethik,orient
 fe5bd1b4e3	aufbau,orient
 008d01c383	orient
@@ -42,14 +42,14 @@ f54f3a1bee	halacha
 b9ef54bb0e	orient,arch
 6904ca55f4	halacha
 7218113608	
-49a64ffb30	
+6e46f8b185	
 c6a3323027	
 cb9f3df860	halacha
 9398cc3326	sprache
 586e8597b0	orient
 43d1ef3d02	sprache
 abaa2ef9b0	halacha
-0ab32bbbf0	midrasch
+9a3e3a70d6	midrasch
 5fdaa89b3a	halacha
 7d4e1dba04	halacha
 4c88a270c5	halacha
@@ -89,7 +89,7 @@ e26a6ecd46	halacha
 67ae9510d3	hist,ethik
 1b64609803	arch,orient
 6557f2091e	ethik
-2efcb04d92	text
+f13f9f94f8	text
 da31c9387a	sprache
 3a1e4cfdf5	
 c2755f8067	halacha
@@ -120,10 +120,10 @@ ed49ea1996	halacha
 e35bfc707a	
 65f7799322	kult
 ad01d5cbb8	orient
-62d64f6b2e	ethik,kult
+a9c9b617d3	ethik,kult
 840ca35aa6	halacha
 19b97b527d	halacha
-298fb1e769	halacha,ethik
+aafacce448	halacha,ethik
 eefb96e9b5	
 87dd335c00	halacha
 c4503e47e9	ethik
@@ -141,13 +141,13 @@ a0ba25743a
 3dbb103289	text
 092977ad69	orient
 8abff73b84	sprache
-5c0d6af687	ethik
+99367f7d54	ethik
 98babb295b	halacha
 ce73946126	orient
 abe2daf47e	orient,sprache
 bb31e8dc1d	orient
 df98773f76	halacha
-14e7b01a08	sprache
+9b20ba766f	sprache
 85c0eda120	halacha
 5d660bf364	halacha,hist
 bae22924d5	ethik,halacha
@@ -161,7 +161,7 @@ e624d99f89	ethik
 8938c189ce	halacha
 43a77c572f	
 ffe6ff9b21	halacha
-30de0d2a1d	sprache
+7a8e3649c5	sprache
 9ebaa8d95d	
 d6e9a68198	
 60fad477cc	midrasch
@@ -174,9 +174,9 @@ da75824e4d	orient
 aa9b554e65	ethik
 1f91d99b3f	aufbau
 80a8e3c7c0	aufbau
-960d5e6751	aufbau
+e6bc996cf0	aufbau
 fed7916a76	halacha
-582f32f0d6	
+8fbe5e303e	
 106f013c84	
 6506bfdf97	antwort
 63f720cf6f	
@@ -188,7 +188,7 @@ efd3d5ae72
 9308f60dbd	
 fda89dcab5	
 f9d4253e61	
-9b11de7354	orient,ethik,frage
+e650998a2e	orient,ethik,frage
 68ba9aa63f	orient
 3065f43042	ethik
 0100f09b08	halacha

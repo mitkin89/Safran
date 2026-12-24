@@ -16,4 +16,10 @@ for (const [c, ch] of book.text.entries()) for (const [v, t] of ch.entries()) {
   assert.doesNotMatch(t, /HERR\b|Jesus|Christ(?:us|en|lich)|Neue[sn]? Testament|Hieronymus|Seitenbild|OCR/, at);
 }
 }
+// Der Name der Ausgabe nennt mehrere Ausleger: kein Porträt eines Einzelnen davor (Hoffmann bei Dewarim, 24.12.2026)
+const src = fs.readFileSync(path.join(__dirname, '../library.js'), 'utf8').match(/const portraitOf = (t => \{.*\});/)[1];
+const all = {}; new Function('window', fs.readFileSync(path.join(__dirname, '../portraits/index.js'), 'utf8'))(all);
+const portraitOf = new Function('window', `return ${src}`)(all);
+assert.equal(portraitOf('KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)'), null);
+assert.equal(portraitOf('Hoffmann').img, 'hoffmann.jpg');
 console.log('vers-fuer-vers: ok');

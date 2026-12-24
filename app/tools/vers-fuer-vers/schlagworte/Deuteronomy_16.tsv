@@ -1,5 +1,5 @@
 8cd5521f8e	aufbau
-58d5ec3eb2	halacha,aufbau
+17dbd6d405	halacha,aufbau
 843ab91187	aufbau
 97ca85d14d	aufbau
 568e0d0f36	aufbau
@@ -18,25 +18,25 @@ ae26d8c2ee
 ee1f6560b4	ethik
 6b3a574295	
 8a7a0ff2cf	kult,halacha
-79a0dcb9fb	kult,halacha
+f37c5e47c7	kult,halacha
 370ab15be0	kult
 b7080ee19f	kult
 24c413f73b	
 163289e54c	sprache
-c00cf2d453	sprache
+419d8f4187	sprache
 0ea6dbbb0b	
 ccbda85206	halacha
 4cf5e0b2a0	kult
 6fcf17bb86	sprache
 99b2dad1d7	sprache
 a3cd2b8570	
-1a73f4d613	halacha
+1383955bdb	halacha
 351b5d0c96	halacha
 ac228a674c	sprache
 bbd270894c	midrasch
 37a31b0255	
 6e811d09aa	
-24e6f5aa1f	ethik
+8c5f8405d4	ethik
 d89ded4eb4	midrasch,ethik
 b063d502ae	midrasch
 5a79f601e0	midrasch
@@ -46,7 +46,7 @@ b063d502ae	midrasch
 26529e645b	ethik
 4df30dd5e6	kult
 ccd999678c	
-2988c98371	kult
+44857cb490	kult
 afde38e8ba	kult
 e9c49ab8e4	kult
 87277100b2	midrasch
@@ -55,8 +55,8 @@ e63585c08c
 a9a839613a	
 9c0f058919	sprache
 58b27dd5af	
-76a3ca5c50	halacha
-ec128a7aec	
+8ff357f76d	halacha
+603e24762a	
 f5fe297656	sprache,halacha
 a53ba5277d	sprache
 ab0c1190f7	halacha
@@ -64,7 +64,7 @@ b6833d36c7
 d35a05059e	halacha
 436cc148aa	halacha
 8ba1c53b4f	halacha
-313437a6e1	antwort,halacha
+bb5c6ba6b5	antwort,halacha
 9289fc0f74	
 235c7121a9	sprache
 6aef1c9a14	halacha
@@ -103,7 +103,7 @@ e43e4c5438
 88b1b6c64e	
 2baeec414e	ethik
 abddb87415	halacha,hist
-ad1500a43e	
+c588b52dc9	
 002b88aba3	hist
 f43e9980d3	
 a29d75441d	ethik
@@ -122,7 +122,7 @@ bd0447dd9c	halacha
 4ba166e4ea	tradition
 99a69cbff1	sprache
 200995419d	ethik
-635a99ad88	hist,tradition
+ee518b1e73	hist,tradition
 32003fa311	halacha
 979dd99916	halacha,ethik
 a5fadaa60e	ethik
@@ -141,11 +141,11 @@ d63cc98070	sprache
 2c62781b1a	
 00b78d3100	halacha
 db408f67d8	ethik
-25832c96b8	ethik,midrasch
+37e63c96c5	ethik,midrasch
 c4cf7aee19	tradition,halacha
 82e69cf77d	tradition
 ef79e8ca1f	
-60149c9b97	tradition,hist
+94201133db	tradition,hist
 f448d00420	tradition
 9a2b250909	tradition
 ffe32f2053	tradition
@@ -154,7 +154,7 @@ ffe32f2053	tradition
 6edeec7d72	halacha
 f0b1c84f6a	halacha
 e1d36a9694	
-b3df16cd03	ethik,text
+e1fe948496	ethik,text
 0292174e42	sprache,orient
 d5d6d42479	ethik
 4429aed389	ethik,halacha
@@ -178,9 +178,9 @@ b036bb6872	ethik
 d5c101072d	
 cf85c5170b	
 d1552ee97b	ethik,krieg
-f817aa7e44	orient,sprache
+4cf815250a	orient,sprache
 10517db2e2	arch,kult
-4351a5d132	kult
+e425ff031f	kult
 ae0637f2eb	halacha
 a477236fc9	halacha
 897da05e4a	aufbau
@@ -188,14 +188,14 @@ a477236fc9	halacha
 1ecaad4442	aufbau
 3d47b82b3f	aufbau
 47c12c715e	sprache
-4655d92dd7	orient,kult
-ac1a708519	text
-3dc6434706	kult
+e3012381c1	orient,kult
+407909c6eb	text
+8989228fe2	kult
 d825389b19	kult
-868a627523	
+dc862c0b9f	
 f5407e3d55	kult
 e4a153f8a8	ethik
 cbc6a439a7	kult
 ace8d71421	
-bf840f003c	kult
+8bdb976865	kult
 67e70f8483	

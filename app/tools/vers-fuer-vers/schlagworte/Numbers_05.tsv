@@ -9,11 +9,11 @@ e8da745a3b	halacha
 e0648e7400	halacha
 b169a86295	
 6c169b638b	kult
-5254dac707	
+952f886956	
 0025af13b3	kult,orient
 1849245638	kult
 b4fb082a6f	
-4a076390ae	kult
+3da03bd151	kult
 b2c1424a57	ethik,orient
 d59e6324a9	kult
 a625652763	
@@ -38,8 +38,8 @@ e063641074	ethik,halacha
 76f883b690	halacha
 0c6cc60490	halacha
 27191af29d	halacha,ethik
-58ffe21ebc	halacha,midrasch
-92c559ed1c	orient
+33b375a7e0	halacha,midrasch
+57bd3e5afb	orient
 2cd10d7df8	kult
 62eba075fc	
 1d52a8c2f6	kult
@@ -47,7 +47,7 @@ a4e0554a73	halacha
 f9320092ca	halacha
 a78b281461	halacha
 8381e92142	
-accec533ae	
+7bec946df3	
 16466c78a3	
 cd790d79f7	aufbau
 45bc75f35e	
@@ -77,17 +77,17 @@ ff9e4560f6	kult
 9ca66e67a6	kult
 1ec48a1051	
 20f3006771	midrasch
-0f6499e9d6	aufbau
+942efb70a4	aufbau
 93c16b7302	ethik
 76bd9a577d	
-f50e1886ba	sprache
+177564322c	sprache
 375d324508	
 90ec9d362e	
 3a6ba602f0	
 3050bd51b6	midrasch
 2bffcc905a	
-fc5c2407a6	kult
-754d103ab0	kult
+7a588ca42c	kult
+a260603401	kult
 2cfaa7c4d6	kult
 3e4444e759	orient
 4aa8b23b5e	hist
@@ -105,7 +105,7 @@ f926e72fcc	sprache
 1f63453449	sprache
 4b82d08a65	tradition
 b3563bca39	ethik
-efce180ca6	midrasch,ethik
+4568cc07e9	midrasch,ethik
 285e3e5c1b	halacha
 dc69218023	
 14f7b78e77	
@@ -114,11 +114,11 @@ af52e5552a	halacha
 5a3f3185cb	
 6630045001	ethik
 c4aa996261	aufbau
-6a42b88fdb	
-037df4e135	sprache
+449cc79442	
+93781f1a1b	sprache
 1aa82a4e87	aufbau
 4d0c505715	ethik,wunder
-3206d26efd	sprache
+c8be3aecf8	sprache
 9f8f4e270b	orient
 906537fb63	aufbau,tradition
 65dde95012	
@@ -128,7 +128,7 @@ fcde0cee69
 4f9c8cc7e6	halacha
 771ee9bd4e	hist
 38a45e7e16	
-8bd6eb68e6	wunder
+caf58a06e6	wunder
 99569d8a35	
 337b7fbd39	halacha
 513979c965	
@@ -151,14 +151,14 @@ e532dc70f4	orient
 a9dcc125b7	orient
 73615ba589	orient,wunder
 6111ad2175	halacha
-12dea87773	midrasch
+70e62d9450	midrasch
 0c43441f37	halacha
 0e407541a7	ethik
 40e9373644	
 2590dca8a0	
 5ebba93b28	ethik
 9934b38609	
-d745d40e23	midrasch
+72b62e8031	midrasch
 18bb1b5daa	
 d3df8a7d45	aufbau
 92c3dbb8cc	tradition
@@ -184,6 +184,6 @@ e9b62b9e74	ethik
 08dc54ee3f	hist
 cb2f0b43df	hist
 b54c4e05e5	hist,halacha
-913a9c7819	ethik
+5a417998e0	ethik
 617a5077ef	midrasch
 1e0919650f	aufbau,midrasch

@@ -6,7 +6,7 @@ Kapitel 20 nimmt die Verbote aus Kap. 18 wieder auf und nennt nun die Strafen. K
 - *Wie ist das Kapitel gebaut?* Milgrom beschreibt einen Ring: Außen stehen Molech und Totenbefragung (V. 1–6 und 27), dann folgen der Ruf zur Heiligkeit (V. 7 und 26) und die Mahnung zum Gehorsam (V. 8 und 22–25), in der Mitte die Strafen (V. 9–21). Zugleich spiegelt Kap. 20 das Kap. 18, sodass Kap. 19 mit seinem Heiligkeitsgebot in die Mitte rückt.
 - *Warum kommen die Strafen erst jetzt?* Hoffmann verweist auf einen Midrasch: Erst nachdem die Gebote vom Sinai im Stiftszelt wiederholt waren, wurde ihre Übertretung bestraft.
 - *Wurden solche Todesurteile vollstreckt?* Selten, wie Daʿat Mikra aus der Mischna belegt. Verlangt waren zwei Zeugen der Tat und eine Warnung unmittelbar zuvor. Ein Gericht, das einmal in sieben, nach anderer Meinung in siebzig Jahren hinrichten ließ, hieß „verderblich“; Rabbi Tarfon und Rabbi Akiba hätten nie jemanden verurteilt. Auch Leibtag betont diese Hürden.
-- *Wie alt ist das Kapitel?* Milgrom hält es für älter als Ezechiel, der sich an ihm ausrichtet (Ez 18,5–9). Dass in Ez 22,10–11 die Fälle aus V. 19–21 fehlen, beweist für ihn nicht das Gegenteil, wie manche Forscher meinen: Dort fehlen auch die aus V. 13–16, denn der Prophet habe nur besonders schwere ausgewählt. Milgrom selbst denkt an die Königszeit, Hoffmann an die Offenbarung im Stiftszelt.
+- *Wie alt ist das Kapitel?* Milgrom hält es für älter als Jecheskel, der sich an ihm ausrichtet (Ez 18,5–9). Dass in Ez 22,10–11 die Fälle aus V. 19–21 fehlen, beweist für ihn nicht das Gegenteil, wie manche Forscher meinen: Dort fehlen auch die aus V. 13–16, denn der Prophet habe nur besonders schwere ausgewählt. Milgrom selbst denkt an die Königszeit, Hoffmann an die Offenbarung im Stiftszelt.
 - *Welche Taten kehren in Dtn 27 wieder?* Fünf Taten aus diesem Kapitel trifft dort der Fluch, den die Leviten ausrufen: Verachtung der Eltern und die Verbindung mit der Frau des Vaters, einem Tier, der Schwester und der Schwiegermutter (Dtn 27,16–23). Vier davon stehen sogar in derselben Reihenfolge (Olam ha-Tanach).
 
 **1–2 Wer eines seiner Kinder dem Molech gibt, wird vom Volk gesteinigt.**
@@ -38,7 +38,7 @@ Ein solcher Kult brauchte Feuer und Helfer und blieb kaum verborgen. Unterbleibt
 *Ow* und *jidoni* stehen für Geister, von denen man Auskunft erhoffte (vgl. 19,31). Wie beim Molech drohen Steinigung (V. 27) und Ausrottung; daraus erklärt Hoffmann die Nachbarschaft beider Gesetze. Milgrom sieht in beiden Ahnenverehrung. Wieder antwortet die Strafe der Tat: Der Mensch wendet sein Gesicht den Geistern zu, Gott wendet sein Angesicht gegen ihn (Milgrom).
 - *Wer ist gemeint?* Daʿat Mikra und Milgrom denken an den Ratsuchenden, Hoffmann an den Beschwörer, dessen Treiben noch nicht öffentlich bekannt ist. Daʿat Mikra stützt sich auf Rabbi Elieser von Metz, räumt aber ein, dass die meisten Gesetzeslehrer für den Ratsuchenden zwar ein Verbot, doch keine Strafe annehmen.
 - *Was tat ein Beschwörer?* Bei Hethitern und anderen Nachbarn hob man nachts eine Grube aus und lockte die Geister mit Speisen und Blut herauf. Man wollte sie befragen, aber auch besänftigen, denn unzufriedene Tote galten als gefährlich (Milgrom).
-- *Warum so streng?* Milgrom: Der Beschwörer maßt sich an, was Gott seinen Propheten vorbehält (Dtn 18,10–15), und kann ein ganzes Volk irreführen. Den Kampf dagegen hält Milgrom schon für die Zeit Sauls für bezeugt (1 Sam 28,9), auch wenn er die Gesetze selbst später ansetzt.
+- *Warum so streng?* Milgrom: Der Beschwörer maßt sich an, was Gott seinen Propheten vorbehält (Dtn 18,10–15), und kann ein ganzes Volk irreführen. Den Kampf dagegen hält Milgrom schon für die Zeit Schauls für bezeugt (1 Sam 28,9), auch wenn er die Gesetze selbst später ansetzt.
 
 **7–8 Israel soll sich heiligen und Gottes Satzungen halten, denn er heiligt es.**
 Die Verse schließen den ersten Teil ab und leiten die Ehe- und Sexualgesetze ein (Daʿat Mikra, ähnlich Milgrom). Nach Milgrom ist Israel nicht von Natur aus heilig. Es wird es, indem es die Gebote erfüllt, und dieser Weg steht ganz Israel offen, nicht nur den Priestern. So entsteht ein Wechselverhältnis: In dem Maß, in dem Israel sich heiligt, heiligt es Gott. Für Alter ist der Satz, dass Gott Israel heiligt, die gedankliche Mitte des Kapitels, aus der sich alle Verbote begründen.
@@ -73,7 +73,7 @@ Der Vers ergänzt 18,22 um die Strafe und nennt die Tat wie dort *toewa*, „Gr�
 **14 Wer eine Frau und ihre Mutter nimmt, wird mit Feuer bestraft.**
 Der Vers nennt das *simma*, Schandtat, wie 18,17. Dort geht es umgekehrt um eine Frau und ihre Tochter; die Weisen verbinden beide Stellen und beziehen die Strafe auch auf weitere nahe Verwandte (Hoffmann). Milgrom versteht unter *simma* eher einen „Anschlag“, eine Absprache der Beteiligten, und erklärt so die schwere Strafe. Für Hoffmann läutert das Feuer das Land.
 - *Wer ist mit „ihn und sie“ gemeint?* Die erste Ehe war ja erlaubt.
-  - Nach Rabbi Ismael trifft die Strafe nur die zweite Frau, so auch Daʿat Mikra.
+  - Nach Rabbi Jischmael trifft die Strafe nur die zweite Frau, so auch Daʿat Mikra.
   - Rabbi Akiba bezieht sie auf „beide“. Dass die rechtmäßige Ehefrau sterben soll, schließt der Talmud aber aus. Abaje denkt darum an drei Generationen: Schuldig sind Mutter und Großmutter, die nach der Tochter geheiratet wurden. Rawa versteht: Der Feuertod gilt nur, solange beide Frauen leben, und trifft dann den Mann und die zuletzt geheiratete (Hoffmann).
   - Nach einer Überlieferung aus den Schulen Hillels und Schammais wird auch die erste Frau getroffen, weil sie ihrem Mann nun verboten ist (Hoffmann).
   - Luzzatto gibt eine Erklärung wieder, die er nur mit dem Kürzel שש״א zeichnet: Beide sind schuldig, wenn die erste von der zweiten Ehe weiß und trotzdem bei ihm bleibt.
@@ -88,8 +88,8 @@ Das Verbot steht in 18,23, die Strafe schon in Ex 22,18. Beim zweiten Fall geht 
 - *Warum steht der Fall erst nach der Feuerstrafe in V. 14?* Manche Forscher halten ihn deshalb für einen Anhang. Milgrom findet die Folge dagegen schlüssig: Erst geht es um drei schuldige Menschen, dann um Mensch und Tier. Zudem ist das Tabu alt. Schon die hethitischen Gesetze behandeln es ausführlich; sie ließen allerdings Pferd und Maultier straffrei.
 
 **17 Nimmt ein Mann seine Schwester oder Halbschwester, so werden beide vor den Augen des Volkes ausgerottet.**
-Hier beginnen die Fälle, deren Strafe Gott vorbehalten ist (Hoffmann, Milgrom). Hoffmann knüpft daran eine Ansicht Rabbi Akibas: Die Verbote mit gerichtlicher Todesstrafe gelten allen Menschen, die folgenden nur Israel, das zu besonderer Heiligkeit berufen ist. „Die Blöße sehen“ umschreibt den Verkehr, hier mit Zustimmung beider (Daʿat Mikra, Milgrom). Luzzatto nimmt es wörtlich: Schon der Blick ist anstößig. Geschwister wachsen vertraut miteinander auf, darum sei hier besondere Strenge nötig. Das Wort *chesed*, sonst „Güte“, bedeutet hier „Schande“ (vgl. Spr 25,10). Der Bruder sollte die Ehre der Schwester schützen, wie Simeon und Levi es taten (Gen 34), und verletzt sie selbst (Hoffmann).
-- *War die Ehe mit der Halbschwester üblich?* Milgrom schließt es aus Abraham und Sara (Gen 20,12), aus den Worten Tamars (2 Sam 13,13) und daraus, dass die Tora das Verbot mehrfach wiederholt. Auch Athen kannte solche Ehen.
+Hier beginnen die Fälle, deren Strafe Gott vorbehalten ist (Hoffmann, Milgrom). Hoffmann knüpft daran eine Ansicht Rabbi Akibas: Die Verbote mit gerichtlicher Todesstrafe gelten allen Menschen, die folgenden nur Israel, das zu besonderer Heiligkeit berufen ist. „Die Blöße sehen“ umschreibt den Verkehr, hier mit Zustimmung beider (Daʿat Mikra, Milgrom). Luzzatto nimmt es wörtlich: Schon der Blick ist anstößig. Geschwister wachsen vertraut miteinander auf, darum sei hier besondere Strenge nötig. Das Wort *chesed*, sonst „Güte“, bedeutet hier „Schande“ (vgl. Spr 25,10). Der Bruder sollte die Ehre der Schwester schützen, wie Schimon und Levi es taten (Gen 34), und verletzt sie selbst (Hoffmann).
+- *War die Ehe mit der Halbschwester üblich?* Milgrom schließt es aus Awraham und Sara (Gen 20,12), aus den Worten Tamars (2 Sam 13,13) und daraus, dass die Tora das Verbot mehrfach wiederholt. Auch Athen kannte solche Ehen.
 - *Warum öffentlich?* Die Strafe antwortet auf die heimliche Tat (Luzzatto, Milgrom). Daʿat Mikra denkt zuerst an eine Hinrichtung zur Abschreckung, Hoffmann und Milgrom an Gottes Strafe.
 - *Woher kommt „chesed“ im Sinn von „Schande“?* Im Akkadischen und Syrischen gibt es verwandte Wörter, die „Schmach“ bedeuten. Onkelos übersetzt hier „Schande“. Umgekehrt gibt das Targum das hebräische Wort für „Schmach“ in Gen 30,23 mit einem Wort derselben Wurzel wieder (Olam ha-Tanach).
 - *Warum heißt es am Ende nur „er trägt seine Schuld“?* Hoffmann sieht beim Bruder die größere Schuld. Daʿat Mikra erwägt, dass er sie gezwungen haben könnte.
@@ -109,7 +109,7 @@ Sie sind Blutsverwandte. Anders als die übrigen Fälle ist der Vers als Verbot 
 
 **20 Wer mit der Frau seines Onkels schläft, stirbt mit ihr kinderlos.**
 Gemeint ist die Frau des Vaterbruders (18,14; Hoffmann, Daʿat Mikra); die Frau des Mutterbruders ist nach der Tora nicht verboten (Hoffmann, Milgrom). Hoffmann vermutet eine alte Sitte, die hier untersagt wird: Fehlte für die Schwagerehe (Dtn 25,5) ein Bruder, trat dessen Sohn ein.
-- *Warum gerade Kinderlosigkeit?* Luzzatto: Wer auf diesem Weg Nachkommen sucht, erreicht das Gegenteil. Milgrom erinnert daran, dass Kinder in der Bibel als Lohn Gottes gelten (Ps 127,3) und dass Gott schon bei Abimelech ein Vergehen dieser Art mit Unfruchtbarkeit beantwortet (Gen 20,17–18).
+- *Warum gerade Kinderlosigkeit?* Luzzatto: Wer auf diesem Weg Nachkommen sucht, erreicht das Gegenteil. Milgrom erinnert daran, dass Kinder in der Bibel als Lohn Gottes gelten (Ps 127,3) und dass Gott schon bei Awimelech ein Vergehen dieser Art mit Unfruchtbarkeit beantwortet (Gen 20,17–18).
 - *Wie verhält sie sich zur Ausrottung?* Raschi sieht sie als Teil jeder Ausrottung, andere nur, wo sie genannt ist (Hoffmann). Milgrom hält sie für leichter: Der Kinderlose wird mit seinen Vorfahren vereint.
 - *Welches Bild steckt im Wort „ariri“, „kinderlos“?* Olam ha-Tanach verbindet es mit einer Wurzel für „entblößen“. Wer keine Kinder hat, steht gleichsam nackt da.
 
@@ -122,7 +122,7 @@ Gemeint ist die Frau des Vaterbruders (18,14; Hoffmann, Daʿat Mikra); die Frau 
   - Von den Samaritanern wird überliefert, dass sie die Schwagerehe nur zuließen, wenn die Frau mit dem Verstorbenen erst verlobt war (Hoffmann, Milgrom).
 - *Warum fehlt die Schwester der Ehefrau (18,18)?* Straflos ist der Fall nicht, denn die Ausrottung in 18,29 gilt auch für ihn (Hoffmann, Daʿat Mikra).
   - Hoffmann und Luzzatto vermuten den Grund darin, dass sie nach dem Tod der ersten erlaubt ist. Die Ehe mit ihr ist also, so Hoffmann, nicht an sich eine Schandtat.
-  - Ibn Esra denkt an die Ehre Jakobs, der zwei Schwestern heiratete (Hoffmann). Luzzatto weist das zurück.
+  - Ibn Esra denkt an die Ehre Jaakows, der zwei Schwestern heiratete (Hoffmann). Luzzatto weist das zurück.
   - Daʿat Mikra kennt keine Antwort, die ganz überzeugt.
 
 **22–23 Israel soll Gottes Gesetze halten und nicht den Bräuchen der Völker folgen, damit das Land es nicht ausspeit.**
@@ -143,7 +143,7 @@ Der Satz kehrt zu 19,2 zurück (Daʿat Mikra, Milgrom). Neu ist das „mir“: H
 
 **27 Ein Mann oder eine Frau, in denen ein Totengeist oder Wahrsagegeist ist, wird gesteinigt.**
 Gemeint sind Menschen, die als Sprachrohr solcher Geister auftreten, in V. 6 dagegen die Ratsuchenden (Daʿat Mikra, Milgrom). Hoffmann unterscheidet den bekannten Beschwörer hier vom Anfänger dort. Die Mischna beschreibt, wie sie vorgingen: Bei dem einen kam die Stimme aus der Achsel, bei dem anderen aus dem Mund (Milgrom). Gesteinigt wird nur, wer eine Beschwörung wirklich ausführt (Daʿat Mikra).
-- *Warum wird die Frau eigens genannt?* Olam ha-Tanach nimmt an, dass diese Kunst mehr Frauen als Männer ausübten. So sucht Saul eine Frau auf (1 Sam 28), und auch Ex 22,17 spricht von der Zauberin.
+- *Warum wird die Frau eigens genannt?* Olam ha-Tanach nimmt an, dass diese Kunst mehr Frauen als Männer ausübten. So sucht Schaul eine Frau auf (1 Sam 28), und auch Ex 22,17 spricht von der Zauberin.
 - *Warum steht der Vers am Schluss?*
   - Hoffmann sieht einen Rahmen: Molech und Totenbeschwörung, beide mit Steinigung bestraft, umschließen die Ehe- und Sexualgesetze. Die Folge hat auch einen Sinn: Aus dem Götzendienst kommt die Unzucht, und die Unzucht endet in der Hingabe an unreine Geister.
   - Daʿat Mikra: Das Kapitel beginnt und endet mit der schwersten Strafe des Gerichts, um eindringlich zu warnen. Auch sonst folgt auf eine Zusammenfassung manchmal noch ein einzelnes Gebot (Dtn 14,21).

@@ -26,3 +26,5 @@ test('Filter: Schlagworte, Ausleger und Text gelten zusammen; Fragen und Unterpu
   assert.equal(g({ tags: new Set([2]), name: 1 }).n, 1);
   assert.equal(g({ q: '& fund' }).n, 1);
 });
+
+test('Suche: deutsche Namen führen zu den hebräischen im Kommentar', () => { assert.equal(S.query(' Mose '), 'mosche'); assert.equal(S.query('Rebekka'), 'riwka'); assert.equal(S.query('Hethiter'), 'hethiter'); });
