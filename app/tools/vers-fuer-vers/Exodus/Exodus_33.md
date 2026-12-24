@@ -1,6 +1,6 @@
 # Schemot 33 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach dem Goldenen Kalb ist die Vernichtung abgewendet, aber die Nähe zu Gott verloren. Israel darf ins Land ziehen, doch Gott will nicht in seiner Mitte mitgehen (V. 1–6). Mose stellt sein Zelt vor das Lager (V. 7–11) und ringt dann im Gespräch darum, dass Gott selbst mitzieht (V. 12–17). Zuletzt bittet er, Gottes Herrlichkeit zu sehen (V. 18–23). Leibtag beschreibt, was auf dem Spiel steht: Das Versprechen an die Väter hält Gott ein, Israel bekommt also sein Land. Es wäre dann ein großes Volk, aber nicht mehr das heilige, das Gott vertritt. Sarna sieht darin eine bittere Umkehrung: Das Kalb sollte dem Volk Gottes Nähe sichern, und gerade das Kalb hat sie zerstört. Daʿat Mikra verfolgt vom Kalb bis V. 17 sieben Stufen, auf denen Gott sich wieder zuwendet. Leitwort ist *panim*, „Gesicht“, „Gegenwart“ (Propp, Alter); daneben steht das Wort „erkennen“ (Cassuto, Alter). Umstritten sind vor allem drei Fragen: welches Zelt Mose aufstellt, was er mit Gottes „Weg“ und „Herrlichkeit“ meint und wie „von Angesicht zu Angesicht“ zu dem Satz passt, dass kein Mensch Gott sehen kann.
 
@@ -24,6 +24,11 @@ Dass Gott fernbleibt, schmerzt sie, obwohl ihnen das Land sicher ist. Die Nachri
   - Zeichen der Trauer: So Ibn Esra (bei Luzzatto), Raschbam (bei Propp) und Daʿat Mikra.
   - Maß für Maß: Mit Schmuck hatten sie gesündigt, als sie ihre Ringe für das Kalb gaben (Cassuto). Auch Luzzatto erwägt, dass er an das Kalb erinnerte.
 - *Hatten sie nicht schon alles weggegeben?* Alter schließt aus dem Vers, wie reich geschmückt sie Ägypten verlassen hatten. Propp vermutet, beim Kalb hätten vor allem Frauen und junge Leute gegeben oder nur Gold.
+- *War der Bund selbst zerbrochen?* Grumet stellt vier Antworten zusammen.
+  - Nein, nur Gottes Gegenwart stand auf dem Spiel: So Ibn Esra.
+  - Israels Vorrang als erwähltes Volk war in Gefahr: So Bechor Schor.
+  - Es ging um Israels Ansehen bei den Völkern: So Sforno zu V. 16. Dass ein Volk das andere vertreibt, kommt in jedem Krieg vor. Erst Gottes Mitgehen zeigt, dass hier mehr geschieht.
+  - Ja: So Luzzatto zu 32,19. Das Zerbrechen der Tafeln machte den Bruch sichtbar.
 
 **5 Gott lässt den Israeliten sagen: Nur einen Augenblick in eurer Mitte, und ich würde euch vernichten. Legt den Schmuck ab.**
 Seit dem Kalb hieß Israel nur „dein Volk“ oder „das Volk“. Jetzt nennt Gott es wieder „Söhne Israels“ und lässt ihm etwas ausrichten (Daʿat Mikra). Luzzatto hört schon Zuneigung: Gott sieht die Trauer und erklärt, dass die Trennung zu ihrem Besten ist. „Ich will erkennen, was ich dir tue“ lässt die Entscheidung offen (Propp, Daʿat Mikra, Cassuto).
@@ -55,6 +60,7 @@ Gemeint ist, dass Gott aus der Wolke spricht. Der Text sagt es so, wie es von we
 
 **10 Sieht das Volk die Wolkensäule, wirft sich jeder am Eingang seines Zeltes nieder.**
 Vor Mose stehen sie auf, vor der Wolke werfen sie sich nieder. Daʿat Mikra sieht darin den Fehler des Kalbs geheilt: Das Volk hatte Moses Person und Gottes Gegenwart vermischt, jetzt unterscheidet es beide. Damals verneigte es sich vor einem Bild zum Anfassen, jetzt vor einer Wolke, die Gott verhüllt. Dreimal steht hier und in V. 9 der „Eingang“ des Zeltes (Cassuto). Er verbindet jede Familie im Lager mit dem Zelt draußen, obwohl der Bann noch gilt (Daʿat Mikra).
+- *Ein Leitwort:* In V. 7–11 steht elfmal *ohel*, „Zelt“, neunmal für das Zelt Moses und zweimal für das eigene Zelt des Israeliten. Grumet hört darin den Gegensatz: Dort draußen erscheint Gott, in den Zelten des Lagers sehnt man sich nach ihm.
 
 **11 Der Ewige redet mit Mose von Angesicht zu Angesicht, wie ein Mensch mit seinem Freund. Josua verlässt das Zelt nicht.**
 - *Wie passt das zu V. 20, wonach niemand Gottes Gesicht sehen kann?*
@@ -75,6 +81,8 @@ Mose hat Gunst gefunden und bittet doch darum, sie zu finden. Gemeint ist, dass 
   - Was Gott jetzt vorhat: So Luzzatto. Wird Gott mitziehen und den Bau des Wohnzelts erlauben? Mose hatte den Auftrag schon in den ersten vierzig Tagen erhalten, dem Volk aber nichts davon gesagt, weil es in Ungnade stand.
   - Den Weg durch die Wüste: So Raschbam (bei Propp). Auch Daʿat Mikra hört mit, dass Gott selbst wieder vorangehen soll wie in 13,21.
   - Wie Gott mit seinen Geschöpfen umgeht: So Daʿat Mikra zuerst.
+  - Gott so kennen, wie Gott ihn kennt: So Grumet. Mose wünscht sich eine Beziehung, die von beiden Seiten getragen wird. Je besser er Gott versteht, desto wirksamer kann er für das schwierige Volk eintreten und die Last mittragen.
+- *Warum kommt Mose auf „dein Volk“ zurück?* Der Leser weiß seit 32,14, dass Israel noch „sein Volk“ ist, denn der Erzähler sagt es. Mose weiß es nach Grumet nicht. Ihn beunruhigt der Verlust dieses Namens vielleicht noch mehr als die Drohung der Vernichtung. Darum besteht er in 32,11, hier und in V. 16 darauf.
 
 **14 Gott antwortet: „Mein Angesicht wird gehen, und ich werde dir Ruhe verschaffen.“**
 Im Hebräischen sind es nur vier Wörter. „Mein Angesicht“ heißt „ich selbst“, wie in 2 Sam 17,11 (Cassuto, Daʿat Mikra; Raschi und Ibn Esra bei Propp). Luzzatto übersetzt das in die Sache: Das Wohnzelt darf gebaut werden. Propp sieht das „Angesicht“ etwas anders, nämlich als höchste Form, in der Gott sich senden kann, ihm gleich und doch nicht sein ganzes Wesen.
@@ -106,6 +114,7 @@ Er spürt eine günstige Stunde und wagt mehr (Raschi bei Propp). Am Dornbusch h
   - Mit dem Verstand begreifen: So Maimonides, dem Radak folgt (bei Sarna). Mose bittet nicht um einen Anblick, er will Gottes Wesen erkennen.
   - Einen neuen Bund: So Luzzatto mit Raschbam. Abraham sah beim Bundesschluss Rauch und Feuer zwischen den Stücken hindurchziehen (Gen 15,17); etwas Ähnliches erbittet Mose, damit künftige Sünden das Volk nicht verderben. Propp führt als Stütze an, dass auch das „Woran soll man erkennen“ in V. 16 an Abrahams Frage in Gen 15,8 erinnert.
   - Gewissheit und Einsicht: Mose will verstehen, wie Gott Israel führt, und einen Beweis, dass er wirklich mitgeht (Daʿat Mikra).
+  - Gottes Handeln vorhersehen: So vermutet Grumet aus der Antwort. Mose möchte im Voraus wissen, wie Gott reagieren wird, um den Zorn rechtzeitig abzuwenden. Das wird ihm verwehrt. Gott bleibt frei in seiner Gnade (V. 19), und verstehen lässt sich erst, was geschehen ist (V. 23).
 
 **19 „Ich lasse all meine Güte an dir vorüberziehen und rufe den Namen des Ewigen vor dir aus. Ich bin gnädig, wem ich gnädig bin.“**
 Mose bat um die Herrlichkeit und bekommt die „Güte“. Darunter verstehen die meisten Gottes Eigenschaften (Cassuto, Daʿat Mikra, Alter); in Ps 145,7 steht das Wort ebenfalls in diesem Zusammenhang (Propp). Sarna hält zusätzlich eine Anspielung auf den neuen Bund für möglich: In Verträgen des Alten Orients und an einigen Bibelstellen bezeichnet „Gutes“ die Freundschaft, die ein Bund stiftet. Luzzatto übersetzt anders: das Kostbarste, was sich zeigen lässt. „Vorüberziehen“ heißt, dass Mose nur kurz hinsehen kann (Cassuto, Daʿat Mikra). Propp denkt an eine Herde, die am Hirten vorbeizieht.

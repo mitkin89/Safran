@@ -1,0 +1,29 @@
+mp	2	1:1	1,2	והמלך דוד	ג ראש פסוק	3mal am Versanfang	2 Sam 13,21; 2 Sam 19,12; 1 Kön 1,1	sicher	
+mp	2	1:1	1	והמלך	ס א	Seder 1		sicher	Seder-Zeichen, א klein links unter dem ס
+mp	2	1:1	4,5	בא בימים	ד		Gen 24,1; Jos 13,1; Jos 23,1; 1 Kön 1,1	sicher	
+mp	2	1:1	6	ויכסהו	ל			sicher	
+mp	2	1:2	1,2,3	ויאמרו לו עבדיו	ל			sicher	Kringel zwischen den drei Wörtern
+mp	2	1:2	12	ותהי	יד		Gen 24,51; Lev 15,24; Num 23,10; 1 Sam 18,17; 1 Sam 18,21 (2mal); 1 Kön 1,2; 2 Kön 19,25; Jes 30,8; Jes 37,26; Ijob 6,10; Ijob 13,5; Ijob 21,2; Rut 2,12	sicher	gezählt ist die Form mit Schureq (וּתְהִי)
+mp	2	1:2	14	סכנת	ב		1 Kön 1,2; 1 Kön 1,4	sicher	zwei ב nebeneinander zwischen Spalte 1 und 2; das rechte gehört zu ותעצר (2 Sam 24,21)
+mp	2	1:2	17	וחם	ג		Ex 16,21; 1 Kön 1,2; Koh 4,11	sicher	Kringel ausgefüllt; dazu mm unten
+mp	2	1:3	11	ויבאו	ד וחס בסיפ	4mal und defektiv in diesem Buch	1 Kön 1,3; 1 Kön 3,24; 1 Kön 8,6; 1 Kön 9,28	sicher	
+mp	3	1:4	8	ותשרתהו	ל			sicher	am linken Rand ל ב nebeneinander, in der Reihenfolge der Kringel; das ל zwischen Spalte 2 und 3 gehört zu המלך למלך (2 Sam 24,23)
+mp	3	1:4	11	ידעה	ב		Gen 24,16; 1 Kön 1,4	sicher	
+mp	3	1:5	4	מתנשא	ל			sicher	
+mp	3	1:6	2	עצבו	ל			sicher	
+mp	3	1:6	6,7,8	מדוע ככה עשית	ל			sicher	Kringel zwischen מדוע/ככה und nach ככה
+mp	3	1:6	9,10	וגם הוא	ו			sicher	ו sehr klein; Suche findet 7 Stellen
+mp	3	1:6	11,12	טוב תאר	ל			sicher	
+mp	3	1:7	12	אדניה	ח			sicher	gemeint wohl der Name ohne Schluß-ו; Suche 2 Sam 3,4; 1 Kön 1,5.7.18; 2,28; 1 Chr 3,2; Neh 10,17 = 7, dazu 2 Chr 17,8 plene
+mp	3	1:8	9	ורעי	ל			sicher	Über וצדוק הכהן (Zeile davor) ein Kringel ohne sichtbare Note
+mp	3	1:8	10	והגבורים	ו מל	6mal plene		sicher	Suche: הגבורים 7, והגבורים 2 plene
+mp	3	1:9	8	הזחלת	ל וחס			sicher	
+mp	3	1:10	1,2,3	ואת נתן הנביא	ב		1 Kön 1,10; 1 Kön 1,44	sicher	dazu mm unten
+mp	3	1:10	6	הגבורים	ו מל	6mal plene		sicher	Kringel ausgefüllt; Suche: הגבורים 7mal plene
+mp	3	1:10	7,8,9	ואת שלמה אחיו	ל			unsicher	kein deutlicher Kringel; nach Höhe diese Zeile
+mp	3	1:11	10	שמעת	ד			sicher	שמעת feminin; Stellen s. mm unten
+mp	3	1:11	16	ואדנינו	ב		1 Kön 1,11; Ps 135,5	sicher	dazu mm unten
+mm	unten	1:2	17	וחם	וחם ג וסימנהון		וחם ג וסימנהון | וילקטו אתו בבקר בבקר = Ex 16,21 | ושכבה בחיקך = 1 Kön 1,2 | גם אם ישכבו שנים וחם להם = Koh 4,11	sicher	rechter Block, Ende Zeile 1 und Zeile 2
+mm	unten	1:10	1,2	ואת נתן	ואת נתן ב		ואת נתן ב | ואת הגברים = 1 Kön 1,10 | וישלח אתו = 1 Kön 1,44	sicher	linker Block, Zeile 2; הגברים ohne ו geschrieben
+mm	unten	1:11	10	שמעת	שמעת ד		שמעת ד | הלא שמעת כי מלך = 1 Kön 1,11 | כי קול שופר שמעת = Jer 4,19 | דברתי אליך בשלותיך = Jer 22,21 | ויאמר בעז אל רות = Rut 2,8	sicher	rechter Block, Zeile 1; בשלותיך undeutlich geschrieben
+mm	unten	1:11	16	ואדנינו	ואדנינו ב וסימנהון		ואדנינו ב וסימנהון | ואדנינו דוד לא ידע = 1 Kön 1,11 | ואדנינו מכל אלהים = Ps 135,5	sicher	linker Block, Zeile 1/2

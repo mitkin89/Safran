@@ -1,51 +1,819 @@
-{"mp":[
-{"stelle": "16:47", "woerter": [5], "note": "עשית ק", "de": "Zu lesen (Qere): „עשית“.", "belege": []},
-{"stelle": "16:49", "woerter": [7], "note": "ג", "de": "Dreimal.", "belege": ["Ezek 16:49", "Prov 16:18", "Job 40:10"], "bemerkung": "Gezählt ist die Form mit Qamets."},
-{"stelle": "16:51", "woerter": [2], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:51", "woerter": [5], "note": "ב", "de": "Zweimal.", "belege": ["Jer 50:14", "Ezek 16:51"], "bemerkung": "Gezählt ist die Pausaform mit Qamets."},
-{"stelle": "16:51", "woerter": [12], "note": "אחותיך ק", "de": "Zu lesen (Qere): „אחותיך“.", "belege": []},
-{"stelle": "16:51", "woerter": [17], "note": "עשית ק", "de": "Zu lesen (Qere): „עשית“.", "belege": []},
-{"stelle": "16:52", "woerter": [6], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:52", "woerter": [11], "note": "ב", "de": "Zweimal.", "belege": ["Ezek 16:47", "Ezek 16:52"]},
-{"stelle": "16:53", "woerter": [5], "note": "שבות ק", "de": "Zu lesen (Qere): „שבות“.", "belege": []},
-{"stelle": "16:53", "woerter": [10], "note": "שבות ק", "de": "Zu lesen (Qere): „שבות“.", "belege": [], "bemerkung": "Im Text der Handschrift scheint hier schon die Leseform mit Waw zu stehen."},
-{"stelle": "16:53", "woerter": [14], "note": "ושבות ק", "de": "Zu lesen (Qere): „ושבות“.", "belege": []},
-{"stelle": "16:54", "woerter": [9], "note": "ל וחס", "de": "Einmalig, und defektiv geschrieben.", "belege": []},
-{"stelle": "16:55", "woerter": [1], "note": "ג", "de": "Dreimal.", "belege": ["Ezek 16:51", "Ezek 16:55", "Ezek 16:61"], "bemerkung": "Gezählt ist die Form mit und ohne Waw davor."},
-{"stelle": "16:55", "woerter": [9], "note": "ב", "de": "Zweimal.", "belege": ["Ezek 16:55"], "bemerkung": "Beide Stellen stehen in diesem Vers."},
-{"stelle": "16:55", "woerter": [13], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:56", "woerter": [1], "note": "לה מל", "de": "35-mal plene.", "belege": [], "unsicher": true, "bemerkung": "Das He sieht wie ein Chet aus, ein Leser las 38. Im Bibeltext finden sich 36 plene geschriebene Stellen; im Text der Handschrift steht das Wort hier ohne Waw."},
-{"stelle": "16:56", "woerter": [5], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:57", "woerter": [2], "note": "ג", "de": "Dreimal.", "belege": ["Exod 20:23", "Ezek 16:57", "Prov 26:26"]},
-{"stelle": "16:57", "woerter": [13], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:58", "woerter": [3, 4], "note": "ל", "de": "Einmalig.", "belege": [], "unsicher": true, "bemerkung": "Der Kringel steht am Zeilenende über dem zweiten Wort, das allein öfter vorkommt. Einmalig ist die Verbindung mit „und“ und dem Akkusativzeichen davor, ebenso die mit dem folgenden Wort."},
-{"stelle": "16:58", "woerter": [6], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:58", "woerter": [7, 8], "note": "ד בסיפ", "de": "Viermal in diesem Buch.", "belege": ["Ezek 13:6", "Ezek 13:7", "Ezek 16:58", "Ezek 37:14"]},
-{"stelle": "16:59", "woerter": [6], "note": "ועשיתי ק", "de": "Zu lesen (Qere): „ועשיתי“.", "belege": []},
-{"stelle": "16:60", "woerter": [1], "note": "ס", "de": "Seder: Hier beginnt ein Leseabschnitt.", "belege": []},
-{"stelle": "16:60", "woerter": [1], "note": "ד ראש פסוק", "de": "Viermal am Versanfang.", "belege": ["Gen 9:15", "Lev 26:42", "Lev 26:45", "Ezek 16:60"]},
-{"stelle": "16:61", "woerter": [4], "note": "ב", "de": "Zweimal.", "belege": [], "unsicher": true, "bemerkung": "Die Zahl passt nur für Ezechiel (16,54 und 16,61); eine dritte Stelle ist Jer 22,22."},
-{"stelle": "16:61", "woerter": [7], "note": "ג", "de": "Dreimal.", "belege": ["Ezek 16:51", "Ezek 16:55", "Ezek 16:61"]},
-{"stelle": "16:61", "woerter": [16], "note": "ד", "de": "Viermal.", "belege": ["Gen 30:37", "Lev 13:38", "Lev 13:39", "Ezek 16:61"], "bemerkung": "Gezählt ist die Form mit Qamets, die an den anderen Stellen „weiße“ bedeutet."},
-{"stelle": "16:62", "woerter": [6], "note": "ז", "de": "Siebenmal.", "belege": ["Isa 49:23", "Isa 60:16", "Ezek 16:62", "Ezek 22:16", "Hos 2:22", "Zech 2:15", "Ruth 3:4"], "bemerkung": "Gezählt ist die weibliche Form."},
-{"stelle": "16:63", "woerter": [3], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "16:63", "woerter": [8, 9], "note": "ב", "de": "Zweimal.", "belege": ["Ezek 16:63", "Ezek 29:21"]},
-{"stelle": "17:2", "woerter": [3], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "17:3", "woerter": [8], "note": "ג", "de": "Dreimal.", "belege": ["Jer 32:19", "Ezek 17:3", "Ezek 17:7"], "bemerkung": "Gezählt ist die Form mit Schwa am Anfang; in Jer 32,19 ist sie defektiv geschrieben."},
-{"stelle": "17:4", "woerter": [3], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "17:4", "woerter": [4], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "17:4", "woerter": [5], "note": "ח מל וכל כתיב דכות ב מ א", "de": "Achtmal plene, und alle Stellen in den Schriften (Ketuvim) ebenso, außer einer.", "belege": ["Gen 29:13", "Judg 1:7", "Judg 19:21", "1Sam 16:12", "2Kgs 4:20", "Ezek 17:4", "2Chr 25:23", "2Chr 36:4"], "unsicher": true, "bemerkung": "Acht plene geschriebene Stellen sind es nur, wenn man zwei aus der Chronik mitzählt. In den Schriften sind außerdem zwei Stellen defektiv (2 Chr 22,9; 36,10), nicht eine."},
-{"stelle": "17:5", "woerter": [7], "note": "ב", "de": "Zweimal.", "belege": ["1Sam 21:10", "Ezek 17:5"], "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets: Gezählt ist die Form mit Qamets."},
-{"stelle": "17:5", "woerter": [11], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "17:6", "woerter": [1], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Ein zweiter Kringel steht über den folgenden Wörtern „und wurde zum Weinstock“, die ebenfalls nur hier vorkommen; am Rand steht nur ein Lamed."},
-{"stelle": "17:6", "woerter": [17], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "17:7", "woerter": [5], "note": "ג", "de": "Dreimal.", "belege": ["Jer 32:19", "Ezek 17:3", "Ezek 17:7"], "bemerkung": "Gezählt ist die Form mit Schwa am Anfang; in Jer 32,19 ist sie defektiv geschrieben."},
-{"stelle": "17:7", "woerter": [16], "note": "ו", "de": "Sechsmal.", "belege": ["Gen 43:8", "1Sam 16:11", "1Sam 16:19", "2Kgs 4:22", "Ezek 17:7", "Ezek 31:4"]},
-{"stelle": "17:8", "woerter": [15], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets: Einmalig ist die Form mit Qamets."}
-],
-"mm":[
-{"stelle": "16:43", "woerter": [17], "bemerkung": "Das Wort steht auf der vorigen Seite. Genannt sind 34 Stellen, es fehlt Ps 72,16. In Am 9,1 steht im Stichwort der Gottesname statt „Herr“.", "teile": [["בראש לה", [], "35-mal."], ["ומראה כבוד יהוה", ["Exod 24:17"]], ["ואיש או אשה", ["Lev 13:29"]], ["ויפשט משה", ["Num 20:28"]], ["ככלות השוטרים", ["Deut 20:9"]], ["ויגידו ליותם", ["Judg 9:7"]], ["ויקח שמואל", ["1Sam 9:22"]], ["ויחזיקו איש", ["2Sam 2:16"]], ["ושבו דמיהם", ["1Kgs 2:33"]], ["קראו צום", ["1Kgs 21:12"]], ["ותכתב בספרים", ["1Kgs 21:9"]], ["והיה באחרית", ["Isa 2:2", "Mic 4:1"]], ["ונשאר בו", ["Isa 17:6"]], ["בניך עלפו", ["Isa 51:20"]], ["רנו ליעקב", ["Jer 31:7"]], ["בבנותיך גבך", ["Ezek 16:31"]], ["אשר לא זכרת", ["Ezek 16:43"]], ["כי עמד מלך בבל", ["Ezek 21:26"]], ["ואתה בן אדם", ["Ezek 21:24"]], ["רכלי שבא", ["Ezek 27:22"]], ["בעשרים וחמשת", ["Ezek 40:1"]], ["פתחי", ["Ezek 42:12"]], ["השאפים", ["Amos 2:7"]], ["עתה יגלו", ["Amos 6:7"]], ["ראיתי את יהוה", ["Amos 9:1"]], ["ואם יחבאו", ["Amos 9:3"]], ["גם היא לגלה", ["Nah 3:10"]], ["ולקחת", ["Zech 6:11"]], ["הומיות", ["Prov 1:21"]], ["מרומים", ["Prov 8:2"]], ["כשכב", ["Prov 23:34"]], ["רני", ["Lam 2:19"]], ["יועם", ["Lam 4:1"]], ["כראות", ["Esth 5:2"]]]},
-{"stelle": "16:62", "woerter": [1], "unsicher": true, "bemerkung": "Das letzte Wort ist verkleckst; gemeint ist wohl „dein Königtum“ (2 Chr 7,18). Plene stehen im Bibeltext Ez 16,62, 1 Chr 17,11 und 2 Chr 7,18; das erste Stichwort führt dagegen zu Ez 16,60, wo das Wort ohne Jod steht.", "teile": [["והקימותי ג מל", [], "Dreimal plene."], ["והקימותי לך ברית עולם", ["Ezek 16:60"]], ["והקימותי את זרעך דדברי הימים", ["1Chr 17:11"]], ["מלכ[…]קי", [], "[ … ] …", "partial"]]},
-{"stelle": "16:62", "woerter": [6], "teile": [["וידעת ז", [], "Siebenmal."], ["והקימותי", ["Ezek 16:62"]], ["ונחלת בך", ["Ezek 22:16"]], ["והיו מלכים", ["Isa 49:23"]], ["וינקת", ["Isa 60:16"]], ["וארשתיך", ["Hos 2:22"]], ["ונלוו גוים", ["Zech 2:15"]], ["ויהי בשכבו", ["Ruth 3:4"]]]},
-{"stelle": "17:5", "woerter": [7], "bemerkung": "In Ez 17,5 ist das Wort schwer zu deuten, in 1 Sam 21,10 heißt es „nimm“.", "teile": [["קח ב בתרי לשני", [], "Zweimal, in zwei Bedeutungen."], ["קח על מים רבים", ["Ezek 17:5"]], ["אם אותה תקח לך קח", ["1Sam 21:10"]]]}
-]}
+{
+ "mp": [
+  {
+   "stelle": "16:47",
+   "woerter": [
+    5
+   ],
+   "note": "עשית ק",
+   "de": "Zu lesen (Qere): „עשית“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:49",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 16:49",
+    "Prov 16:18",
+    "Job 40:10"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "16:51",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:51",
+   "woerter": [
+    5
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Jer 50:14",
+    "Ezek 16:51"
+   ],
+   "bemerkung": "Gezählt ist die Pausaform mit Qamets."
+  },
+  {
+   "stelle": "16:51",
+   "woerter": [
+    12
+   ],
+   "note": "אחותיך ק",
+   "de": "Zu lesen (Qere): „אחותיך“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:51",
+   "woerter": [
+    17
+   ],
+   "note": "עשית ק",
+   "de": "Zu lesen (Qere): „עשית“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:52",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:52",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:47",
+    "Ezek 16:52"
+   ]
+  },
+  {
+   "stelle": "16:53",
+   "woerter": [
+    5
+   ],
+   "note": "שבות ק",
+   "de": "Zu lesen (Qere): „שבות“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:53",
+   "woerter": [
+    10
+   ],
+   "note": "שבות ק",
+   "de": "Zu lesen (Qere): „שבות“.",
+   "belege": [],
+   "bemerkung": "Im Text der Handschrift scheint hier schon die Leseform mit Waw zu stehen."
+  },
+  {
+   "stelle": "16:53",
+   "woerter": [
+    14
+   ],
+   "note": "ושבות ק",
+   "de": "Zu lesen (Qere): „ושבות“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:54",
+   "woerter": [
+    9
+   ],
+   "note": "ל וחס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "16:55",
+   "woerter": [
+    1
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 16:51",
+    "Ezek 16:55",
+    "Ezek 16:61"
+   ],
+   "bemerkung": "Gezählt ist die Form mit und ohne Waw davor."
+  },
+  {
+   "stelle": "16:55",
+   "woerter": [
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:55"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "16:55",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:56",
+   "woerter": [
+    1
+   ],
+   "note": "לה מל",
+   "de": "35-mal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt sind לוא und ולוא mit geschriebenem Waw; im heutigen Bibeltext finden sich 36 Stellen. Im Text der Handschrift steht das Wort hier ohne Waw."
+  },
+  {
+   "stelle": "16:56",
+   "woerter": [
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:57",
+   "woerter": [
+    2
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Exod 20:23",
+    "Ezek 16:57",
+    "Prov 26:26"
+   ]
+  },
+  {
+   "stelle": "16:57",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:58",
+   "woerter": [
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Der Kringel steht am Zeilenende über dem zweiten Wort, das allein öfter vorkommt. Einmalig ist die Verbindung mit „und“ und dem Akkusativzeichen davor, ebenso die mit dem folgenden Wort."
+  },
+  {
+   "stelle": "16:58",
+   "woerter": [
+    6
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:58",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ד בסיפ",
+   "de": "Viermal in diesem Buch.",
+   "belege": [
+    "Ezek 13:6",
+    "Ezek 13:7",
+    "Ezek 16:58",
+    "Ezek 37:14"
+   ]
+  },
+  {
+   "stelle": "16:59",
+   "woerter": [
+    6
+   ],
+   "note": "ועשיתי ק",
+   "de": "Zu lesen (Qere): „ועשיתי“.",
+   "belege": []
+  },
+  {
+   "stelle": "16:60",
+   "woerter": [
+    1
+   ],
+   "note": "ס",
+   "de": "Seder: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "16:60",
+   "woerter": [
+    1
+   ],
+   "note": "ד ראש פסוק",
+   "de": "Viermal am Versanfang.",
+   "belege": [
+    "Gen 9:15",
+    "Lev 26:42",
+    "Lev 26:45",
+    "Ezek 16:60"
+   ]
+  },
+  {
+   "stelle": "16:61",
+   "woerter": [
+    4
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Die Zahl passt nur für Ezechiel (16,54 und 16,61); eine dritte Stelle ist Jer 22,22."
+  },
+  {
+   "stelle": "16:61",
+   "woerter": [
+    7
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Ezek 16:51",
+    "Ezek 16:55",
+    "Ezek 16:61"
+   ]
+  },
+  {
+   "stelle": "16:61",
+   "woerter": [
+    16
+   ],
+   "note": "ד",
+   "de": "Viermal.",
+   "belege": [
+    "Gen 30:37",
+    "Lev 13:38",
+    "Lev 13:39",
+    "Ezek 16:61"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets, die an den anderen Stellen „weiße“ bedeutet."
+  },
+  {
+   "stelle": "16:62",
+   "woerter": [
+    6
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Isa 49:23",
+    "Isa 60:16",
+    "Ezek 16:62",
+    "Ezek 22:16",
+    "Hos 2:22",
+    "Zech 2:15",
+    "Ruth 3:4"
+   ],
+   "bemerkung": "Gezählt ist die weibliche Form."
+  },
+  {
+   "stelle": "16:63",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "16:63",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 16:63",
+    "Ezek 29:21"
+   ]
+  },
+  {
+   "stelle": "17:2",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:3",
+   "woerter": [
+    8
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 32:19",
+    "Ezek 17:3",
+    "Ezek 17:7"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Schwa am Anfang; in Jer 32,19 ist sie defektiv geschrieben."
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:4",
+   "woerter": [
+    5
+   ],
+   "note": "ח מל וכל כתיב דכות ב מ א",
+   "de": "Achtmal plene, und alle Stellen in den Schriften (Ketuvim) ebenso, außer einer.",
+   "belege": [
+    "Gen 29:13",
+    "Judg 1:7",
+    "Judg 19:21",
+    "1Sam 16:12",
+    "2Kgs 4:20",
+    "Ezek 17:4",
+    "2Chr 25:23",
+    "2Chr 36:4"
+   ],
+   "unsicher": true,
+   "bemerkung": "Acht plene geschriebene Stellen sind es nur, wenn man zwei aus der Chronik mitzählt. In den Schriften sind außerdem zwei Stellen defektiv (2 Chr 22,9; 36,10), nicht eine."
+  },
+  {
+   "stelle": "17:5",
+   "woerter": [
+    7
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Sam 21:10",
+    "Ezek 17:5"
+   ],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets: Gezählt ist die Form mit Qamets."
+  },
+  {
+   "stelle": "17:5",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:6",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Ein zweiter Kringel steht über den folgenden Wörtern „und wurde zum Weinstock“, die ebenfalls nur hier vorkommen; am Rand steht nur ein Lamed."
+  },
+  {
+   "stelle": "17:6",
+   "woerter": [
+    17
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "17:7",
+   "woerter": [
+    5
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [
+    "Jer 32:19",
+    "Ezek 17:3",
+    "Ezek 17:7"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Schwa am Anfang; in Jer 32,19 ist sie defektiv geschrieben."
+  },
+  {
+   "stelle": "17:7",
+   "woerter": [
+    16
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Gen 43:8",
+    "1Sam 16:11",
+    "1Sam 16:19",
+    "2Kgs 4:22",
+    "Ezek 17:7",
+    "Ezek 31:4"
+   ]
+  },
+  {
+   "stelle": "17:8",
+   "woerter": [
+    15
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Unter dem Zahlbuchstaben steht ein Qamets: Einmalig ist die Form mit Qamets."
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "16:43",
+   "woerter": [
+    17
+   ],
+   "bemerkung": "Das Wort steht auf der vorigen Seite. Genannt sind 34 Stellen, es fehlt Ps 72,16. In Am 9,1 steht im Stichwort der Gottesname statt „Herr“.",
+   "teile": [
+    [
+     "בראש לה",
+     [],
+     "35-mal."
+    ],
+    [
+     "ומראה כבוד יהוה",
+     [
+      "Exod 24:17"
+     ]
+    ],
+    [
+     "ואיש או אשה",
+     [
+      "Lev 13:29"
+     ]
+    ],
+    [
+     "ויפשט משה",
+     [
+      "Num 20:28"
+     ]
+    ],
+    [
+     "ככלות השוטרים",
+     [
+      "Deut 20:9"
+     ]
+    ],
+    [
+     "ויגידו ליותם",
+     [
+      "Judg 9:7"
+     ]
+    ],
+    [
+     "ויקח שמואל",
+     [
+      "1Sam 9:22"
+     ]
+    ],
+    [
+     "ויחזיקו איש",
+     [
+      "2Sam 2:16"
+     ]
+    ],
+    [
+     "ושבו דמיהם",
+     [
+      "1Kgs 2:33"
+     ]
+    ],
+    [
+     "קראו צום",
+     [
+      "1Kgs 21:12"
+     ]
+    ],
+    [
+     "ותכתב בספרים",
+     [
+      "1Kgs 21:9"
+     ]
+    ],
+    [
+     "והיה באחרית",
+     [
+      "Isa 2:2",
+      "Mic 4:1"
+     ]
+    ],
+    [
+     "ונשאר בו",
+     [
+      "Isa 17:6"
+     ]
+    ],
+    [
+     "בניך עלפו",
+     [
+      "Isa 51:20"
+     ]
+    ],
+    [
+     "רנו ליעקב",
+     [
+      "Jer 31:7"
+     ]
+    ],
+    [
+     "בבנותיך גבך",
+     [
+      "Ezek 16:31"
+     ]
+    ],
+    [
+     "אשר לא זכרת",
+     [
+      "Ezek 16:43"
+     ]
+    ],
+    [
+     "כי עמד מלך בבל",
+     [
+      "Ezek 21:26"
+     ]
+    ],
+    [
+     "ואתה בן אדם",
+     [
+      "Ezek 21:24"
+     ]
+    ],
+    [
+     "רכלי שבא",
+     [
+      "Ezek 27:22"
+     ]
+    ],
+    [
+     "בעשרים וחמשת",
+     [
+      "Ezek 40:1"
+     ]
+    ],
+    [
+     "פתחי",
+     [
+      "Ezek 42:12"
+     ]
+    ],
+    [
+     "השאפים",
+     [
+      "Amos 2:7"
+     ]
+    ],
+    [
+     "עתה יגלו",
+     [
+      "Amos 6:7"
+     ]
+    ],
+    [
+     "ראיתי את יהוה",
+     [
+      "Amos 9:1"
+     ]
+    ],
+    [
+     "ואם יחבאו",
+     [
+      "Amos 9:3"
+     ]
+    ],
+    [
+     "גם היא לגלה",
+     [
+      "Nah 3:10"
+     ]
+    ],
+    [
+     "ולקחת",
+     [
+      "Zech 6:11"
+     ]
+    ],
+    [
+     "הומיות",
+     [
+      "Prov 1:21"
+     ]
+    ],
+    [
+     "מרומים",
+     [
+      "Prov 8:2"
+     ]
+    ],
+    [
+     "כשכב",
+     [
+      "Prov 23:34"
+     ]
+    ],
+    [
+     "רני",
+     [
+      "Lam 2:19"
+     ]
+    ],
+    [
+     "יועם",
+     [
+      "Lam 4:1"
+     ]
+    ],
+    [
+     "כראות",
+     [
+      "Esth 5:2"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "16:62",
+   "woerter": [
+    1
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Wort ist verkleckst; gemeint ist wohl „dein Königtum“ (2 Chr 7,18). Plene stehen im Bibeltext Ez 16,62, 1 Chr 17,11 und 2 Chr 7,18; das erste Stichwort führt dagegen zu Ez 16,60, wo das Wort ohne Jod steht.",
+   "teile": [
+    [
+     "והקימותי ג מל",
+     [],
+     "Dreimal plene."
+    ],
+    [
+     "והקימותי לך ברית עולם",
+     [
+      "Ezek 16:60"
+     ]
+    ],
+    [
+     "והקימותי את זרעך דדברי הימים",
+     [
+      "1Chr 17:11"
+     ]
+    ],
+    [
+     "מלכ[…]קי",
+     [],
+     "[ … ] …",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "16:62",
+   "woerter": [
+    6
+   ],
+   "teile": [
+    [
+     "וידעת ז",
+     [],
+     "Siebenmal."
+    ],
+    [
+     "והקימותי",
+     [
+      "Ezek 16:62"
+     ]
+    ],
+    [
+     "ונחלת בך",
+     [
+      "Ezek 22:16"
+     ]
+    ],
+    [
+     "והיו מלכים",
+     [
+      "Isa 49:23"
+     ]
+    ],
+    [
+     "וינקת",
+     [
+      "Isa 60:16"
+     ]
+    ],
+    [
+     "וארשתיך",
+     [
+      "Hos 2:22"
+     ]
+    ],
+    [
+     "ונלוו גוים",
+     [
+      "Zech 2:15"
+     ]
+    ],
+    [
+     "ויהי בשכבו",
+     [
+      "Ruth 3:4"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "17:5",
+   "woerter": [
+    7
+   ],
+   "bemerkung": "In Ez 17,5 ist das Wort schwer zu deuten, in 1 Sam 21,10 heißt es „nimm“.",
+   "teile": [
+    [
+     "קח ב בתרי לשני",
+     [],
+     "Zweimal, in zwei Bedeutungen."
+    ],
+    [
+     "קח על מים רבים",
+     [
+      "Ezek 17:5"
+     ]
+    ],
+    [
+     "אם אותה תקח לך קח",
+     [
+      "1Sam 21:10"
+     ]
+    ]
+   ]
+  }
+ ]
+}

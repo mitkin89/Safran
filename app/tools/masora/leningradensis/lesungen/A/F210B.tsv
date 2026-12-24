@@ -1,0 +1,48 @@
+mp	1	12:5	17	ערכו	ג		Ex 40,4; 2 Kön 12,5; Ijob 41,4	sicher	
+mp	1	12:5	25	להביא	לב	32mal		sicher	suche.py: 32; Kringel klein, tief zwischen איש und להביא; Note auch auf Höhe von והכהן הגדול (Spalte 2, Kringel ohne eigene mp, mm ב)
+mp	1	12:6	6	מכרו	ל			sicher	Kringel über מַכָּרוֹ
+mp	1	12:6	12,13,14	לכל אשר ימצא	ל			sicher	zwei Kringel: zwischen לכל und אשר und über ימצא
+mp	1	12:7	9	חזקו	ד		Ri 9,24; 2 Kön 12,7; Jer 5,3; Esra 1,6	sicher	Piel Perfekt חִזְּקוּ
+mp	1	12:8	6	ולכהנים	ה		2 Kön 12,8; Jer 33,18; Neh 2,16; 2 Chr 35,14; 2 Chr 35,14	sicher	rechte von zwei Noten im Zwischenraum; ה wie ח; mm oben
+mp	1	12:8	8	אלהם	יג חס בסיפ		1 Kön 12,28; 1 Kön 13,12; 1 Kön 22,6; 2 Kön 1,2; 2 Kön 1,3; 2 Kön 1,7; 2 Kön 2,18; 2 Kön 6,19; 2 Kön 9,19; 2 Kön 10,18; 2 Kön 12,8; 2 Kön 18,18; 2 Kön 18,19	sicher	
+mp	1	12:8	20	מכריכם	ל			sicher	
+mp	1	12:9	9	חזק	ד		Dtn 1,38; 2 Kön 12,9; Nah 2,2; Neh 6,9	sicher	חַזֵּק; mm oben
+mp	1	12:10	4,5	ארון אחד	ב		2 Kön 12,10; 2 Chr 24,8	unsicher	Note am rechten Rand, kein Kringel zu sehen; Zuordnung nach Zahl
+mp	1	12:10	6	ויקב	ב		Lev 24,11; 2 Kön 12,10	sicher	rechte von zwei Noten im Zwischenraum
+mp	1	12:10	7	חר	ב		2 Kön 12,10; Ez 8,7	sicher	linke von zwei Noten; mm oben
+mp	1	12:10	13,14	בימין	מימין קרי			sicher	
+mp	1	12:10	15	בבוא	ט מל		Gen 42,15; Dtn 31,11; 2 Kön 5,18; 2 Kön 12,10; Ps 51,2; Ps 52,2; Ps 54,2; Spr 18,3	sicher	suche.py findet 8 plene
+mp	1	12:10	27	המובא	ה		2 Kön 12,10; 2 Kön 12,14; 2 Kön 22,4; 2 Chr 34,9; 2 Chr 34,14	unsicher	Kringel sehr blaß; die Note steht zugleich auf der Höhe von יובא 12,17 (Spalte 2, mit Kringel; ebenfalls 5mal)
+mp	2	12:11	8,9	ספר המלך	ל			sicher	
+mp	2	12:12	4	המתכן	ל			sicher	
+mp	2	12:12	6,7	יד	ידי ק			sicher	
+mp	2	12:12	10,11	הפקדים	המפקדים קרי			sicher	
+mp	2	12:12	17	ולבנים	ה חס		2 Kön 12,12; 2 Kön 22,6; Esra 3,10; Ijob 3,14; 2 Chr 34,11	sicher	Kringel über dem Wortende; ה deutlich; vgl. mm oben (Belege nach dieser)
+mp	2	12:13	4	ולקנות	ב חד חס וחד מל		2 Kön 12,13; 2 Kön 22,6	sicher	
+mp	2	12:13	13,14	ולכל אשר	ג		2 Kön 12,13; Jer 42,21; Ez 44,14	sicher	linke von zwei Noten im Zwischenraum
+mp	2	12:14	3	יעשה	לו	36mal		unsicher	ל mit Punkt, daneben ו mit Punkt; יֵעָשֶׂה (Nifal) zählt 32 (= לב)
+mp	2	12:14	8,9	מזמרות מזרקות	ל			sicher	Kringel vor מזרקות am Zeilenanfang
+mp	2	12:14	12,13	כלי זהב	ג		Ex 35,22; Num 31,50; 2 Kön 12,14	sicher	Singular; Kringel vor זהב am Zeilenanfang
+mp	2	12:15	4	יתנהו	ל חס			sicher	
+mp	2	12:16	2	יחשבו	ב		2 Kön 12,16; Hos 7,15	sicher	Piel יְחַשְּׁבוּ
+mp	2	12:16	15	באמנה	ה חס		Dtn 32,20; 1 Sam 26,23; 2 Kön 12,16; Jes 26,2; Ps 143,1	sicher	ה wie ח; Belege nach mm unten (verwandte Formen)
+mp	2	12:17	4	חטאות	ג		2 Kön 12,17; Ijob 13,23; Neh 10,34	sicher	mm unten
+mp	2	12:17	6	יובא	ה		Lev 6,23; Lev 11,32; 2 Kön 12,5; 2 Kön 12,17; Jer 10,9	unsicher	dieselbe Note im Zwischenraum wie bei המובא 12,10; der deutliche Kringel steht hier
+mp	3	12:18	13	לעלות	יד			unsicher	sehr blaß, zweiter Buchstabe ד oder ח; suche.py: לַעֲלוֹת 19
+mp	3	12:19	17	קדשיו	ב		Num 5,10; 2 Kön 12,19	sicher	mm unten
+mp	3	12:19	25,26	ובית המלך	ג		2 Kön 12,19; Hos 5,1; 2 Chr 16,2	sicher	mm unten
+mp	3	12:20	3	יואש	יו		1 Kön 22,26; 2 Kön 11,2; 2 Kön 12,20; 2 Kön 12,21; 2 Kön 13,9; 2 Kön 13,12; 2 Kön 13,13 (2mal); 2 Kön 13,14; 2 Kön 13,25; 2 Kön 14,1; 2 Kön 14,3; 2 Kön 14,17; 2 Kön 14,23 (2mal); 2 Kön 14,27	sicher	gilt für Könige
+mp	3	12:20	7	הלוא	יז מל בסיפ			sicher	suche.py: 20 plene in Könige
+mp	3	12:21	7	יואש	יו			sicher	wie 12,20
+mp	3	12:21	9	מלא	ב חס		2 Sam 17,27; 2 Kön 12,21	unsicher	Belege: מִלֹּא; sonst מלוא (vgl. Ri 9)
+mp	3	12:22	4	ויהוזבד	ד		2 Kön 12,22; 1 Chr 26,4; 2 Chr 17,18; 2 Chr 24,26	sicher	mit יהוזבד zusammen 4
+mp	3	12:22	17	אמציה	ט		2 Kön 12,22; 2 Kön 13,12; 2 Kön 14,8; 2 Kön 15,1; Am 7,10; Am 7,12; Am 7,14; 1 Chr 4,34; 1 Chr 6,30	sicher	
+mm	oben	12:10	7	חר	חר ב וחס ויקב חר בדלתו ויבא אתי		חר ב וחס | ויקב חר בדלתו = 2 Kön 12,10 | ויבא אתי = Ez 8,7	sicher	
+mm	oben	12:9	9	חזק	וחזק ד יהושע בן נון העמד לפניך ועתה חזק את ידי ולבלתי חזק מתנים		חזק ד | יהושע בן נון העמד לפניך = Dtn 1,38 | ועתה חזק את ידי = Neh 6,9 | ולבלתי = 2 Kön 12,9 | חזק מתנים = Nah 2,2	sicher	Kopfwort ויחזק oder וחזק geschrieben
+mm	oben	12:8	6	ולכהנים	ולכהנים ה ויקרא המלך יהואש לא יכרת איש ואחר הכינו להם שנים בפסוקה והסגנים		ולכהנים ה | ויקרא המלך יהואש = 2 Kön 12,8 | לא יכרת איש = Jer 33,18 | ואחר הכינו להם שנים בפסוקה = 2 Chr 35,14; 2 Chr 35,14 | והסגנים = Neh 2,16	sicher	
+mm	oben	12:12	17	ולבנים	ולבנים ה חסיר בלישנ לחרשי לחרשים חרבות ויתנו על יד ויסדו		ולבנים ה חס בלישנא | לחרשי = 2 Kön 12,12 | לחרשים = 2 Kön 22,6 | חרבות = Ijob 3,14 | ויתנו על יד = 2 Chr 34,11 | ויסדו = Esra 3,10	sicher	ויתנו על יד steht 2 Chr 34,10, das Wort ולבנים in 34,11 (ויתנו לחרשים)
+mm	oben	12:11	10,11	והכהן הגדול	והכהן הגדול ב מאחיו אשר יוצק על ראשו ויעל סופר המלך		והכהן הגדול ב | מאחיו אשר יוצק על ראשו = Lev 21,10 | ויעל סופר המלך = 2 Kön 12,11	sicher	Kringel im Text, keine eigene mp
+mm	unten	12:19	25,26	ובית המלך	ובית המלך ג ויקח יהואש מלך יהודה שמעו זאת הכהנים ויצא אסא כסף וזהב מאצרות		ובית המלך ג | ויקח יהואש מלך יהודה = 2 Kön 12,19 | שמעו זאת הכהנים = Hos 5,1 | ויצא אסא כסף וזהב מאצרות = 2 Chr 16,2	sicher	
+mm	unten	12:17	4	חטאות	חטאות ג ומל כסף אשם וכסף חטאות כמה לי עונות וחטאות ללחם המערכת		חטאות ג ומל | כסף אשם וכסף חטאות = 2 Kön 12,17 | כמה לי עונות וחטאות = Ijob 13,23 | ללחם המערכת = Neh 10,34	sicher	ומל durch Fleck verwischt, ל mit Punkt klar
+mm	unten	12:16	15	באמנה	באמנה ה חס בנים לא אמן בם את צדקתו ואת כי באמנה הם עשים ויבא גוי צדיק באמנתך ענני		באמנה ה חס | בנים לא אמן בם = Dtn 32,20 | את צדקתו ואת = 1 Sam 26,23 | כי באמנה הם עשים = 2 Kön 12,16 | ויבא גוי צדיק = Jes 26,2 | באמנתך ענני = Ps 143,1	sicher	die Gruppe הם עשים läuft über Zeilenende (geschrieben etwa באמנה הם); zählt verwandte Formen
+mm	unten	12:19	17	קדשיו	קדשיו ב ואיש את קדשיו ויקח יהואש מלך יהודה וחד ויבא את קדשי אביו וקדשיו בית		קדשיו ב | ואיש את קדשיו = Num 5,10 | ויקח יהואש מלך יהודה = 2 Kön 12,19 | וחד ויבא את קדשי אביו וקדשיו בית = 1 Kön 15,15	sicher	darunter links groß מלך = Kustode, keine Note

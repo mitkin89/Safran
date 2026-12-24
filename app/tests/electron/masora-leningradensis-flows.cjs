@@ -33,4 +33,8 @@ module.exports=async({win,js,waitFor,book})=>{
  await go(1,8);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('1:8')&&document.querySelector('[data-masora-context^=\"leningradensis-F121B\"]')",'Jos 1,8');await shot('jos');
  await book('Judges');await waitFor("document.querySelectorAll('#rSection option').length===21",'Richter');
  await go(5,3);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('5:3')&&document.querySelector('[data-masora-context^=\"leningradensis-F138B\"]')",'Ri 5,3');await shot('ri');
+ await book('II Samuel');await waitFor("document.querySelectorAll('#rSection option').length===24",'2 Samuel');
+ await go(22,3);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('22:3')&&document.querySelector('[data-masora-context^=\"leningradensis-F182A\"]')",'2 Sam 22,3');await shot('sam');
+ await book('II Kings');await waitFor("document.querySelectorAll('#rSection option').length===25",'2 Könige');
+ await go(25,30);await waitFor("document.querySelector('#masoraPlace').textContent.endsWith('25:30')&&document.querySelector('[data-masora-context^=\"leningradensis-F220B-2Kgs\"]')",'2 Kön 25,30');await shot('koe');
 };

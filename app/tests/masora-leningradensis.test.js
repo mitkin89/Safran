@@ -19,8 +19,8 @@ test('der BIMA-Bestand bleibt unverändert, die eigene Lesung kommt dazu',()=>{
 });
 test('Jesaja 40 hat jetzt Noten, jede mit Vers, Wort und deutscher Fassung',()=>{
  const hits=D.query(index,data,{book:'Isaiah',chapter:40},{manuscript:own.manuscript.id});assert(hits.length>30);
- const all=ownPages.flatMap(p=>p.contexts.map(e=>[p,e]));assert.equal(new Set(all.map(x=>x[1].uuid)).size,own.counts.transcribedMasoraContexts);assert(all.length>12300);
- for(const [book,n]of [['Joshua',24],['Judges',21],['Isaiah',66],['Jeremiah',52],['Ezekiel',48],['Hosea',14],['Joel',4],['Amos',9],['Obadiah',1],['Jonah',4],['Micah',7],['Nahum',3],['Habakkuk',3],['Zephaniah',3],['Haggai',2],['Zechariah',14],['Malachi',3]])for(let c=1;c<=n;c++)assert(D.query(index,data,{book,chapter:c},{manuscript:own.manuscript.id}).length>5,book+' '+c);
+ const all=ownPages.flatMap(p=>p.contexts.map(e=>[p,e]));assert.equal(new Set(all.map(x=>x[1].uuid)).size,own.counts.transcribedMasoraContexts);assert(all.length>18500);
+ for(const [book,n]of [['Joshua',24],['Judges',21],['I Samuel',31],['II Samuel',24],['I Kings',22],['II Kings',25],['Isaiah',66],['Jeremiah',52],['Ezekiel',48],['Hosea',14],['Joel',4],['Amos',9],['Obadiah',1],['Jonah',4],['Micah',7],['Nahum',3],['Habakkuk',3],['Zephaniah',3],['Haggai',2],['Zechariah',14],['Malachi',3]])for(let c=1;c<=n;c++)assert(D.query(index,data,{book,chapter:c},{manuscript:own.manuscript.id}).length>5,book+' '+c);
  for(const [p,e]of all){assert.equal(D.locations(p,e).length,1);assert(e.readings[0].de,e.uuid);assert(T.html({readings:e.readings.filter(r=>r.de)},x=>x));for(const r of e.readings)for(const x of r.references||[])assert(D.bibleRef(x.label));}
  const v=D.forVerse(D.query(index,data,{book:'Isaiah',chapter:40,verse:18},{scope:'verse'}),{book:'Isaiah',chapter:40,verse:18}).primary;
  const mm=v.find(h=>h.entry.type==='mm');assert.equal(mm.entry.label,'ואל מי');assert.deepEqual(mm.entry.readings.flatMap(r=>(r.references||[]).map(x=>x.label)),['1Sam 6:20','Isa 40:18','Isa 40:25','Job 5:1']);

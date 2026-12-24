@@ -1,0 +1,35 @@
+mp	1	13:23	1	ויחן	ס כו	Seder 26		sicher	ס mit Strich, Zahl blaß; ו kaum zu sehen
+mp	1	13:23	4	וירחמם	ל			sicher	auch über ויחן ein Kringel, dafür keine eigene Note
+mp	1	13:23	10,11,12	אברהם יצחק ויעקב	ב		Ex 3,16; 2 Kön 13,23	sicher	Kringel zwischen den Namen; mm oben
+mp	1	13:23	12	ויעקב	יד		Gen 25,27; Gen 25,34; Gen 30,36; Gen 31,25; Gen 31,47; Gen 32,2; Gen 33,17; Gen 34,5; Gen 35,29; Ex 3,16; Jos 24,4; 2 Kön 13,23; Jer 33,26; Ps 105,23	sicher	
+mp	1	13:23	15	השחיתם	ל	einmal mit Patach		sicher	unter dem ל ein Patach
+mp	1	13:23	20,21	עד עתה	ד		Gen 32,5; Dtn 12,9; 2 Sam 19,8; 2 Kön 13,23	sicher	Kringel vor עתה am Zeilenanfang; mm oben
+mp	1	13:25	22	יואש	יו וכל שפטים ותרי עשר ודברי הימי דכות	16mal (in Könige), und ganz Richter, Zwölf Propheten und Chronik ebenso		sicher	
+mp	1	14:1	5	יואחז	ד		2 Kön 14,1; 2 Chr 34,8; 2 Chr 36,2; 2 Chr 36,4	sicher	über dem ד ein waagrechter Strich
+mp	1	14:2	5,6	היה במלכו	ו		2 Kön 8,17; 2 Kön 14,2; 2 Kön 15,2; 2 Kön 15,33; 2 Kön 18,2; 2 Chr 21,20; 2 Chr 27,8	sicher	Kringel zwischen den Wörtern; ו oder ז; suche.py: 7
+mp	1	14:2	14,15	יהועדין	יהועדן ק			sicher	
+mp	1	14:2	16,17	מן ירושלם	ב		2 Kön 14,2; 2 Chr 26,3	sicher	Kringel vor ירושלם am Zeilenanfang
+mp	2	14:3	12	יואש	יו			sicher	wie 13,25
+mp	2	14:6	1,2	ואת בני	י			sicher	suche.py: 14
+mp	2	14:6	7,8,9	בספר תורת משה	ג		Jos 8,31; Jos 23,6; 2 Kön 14,6	sicher	drei Kringel
+mp	2	14:6	28,29	ימות	יומת ק			sicher	Note auf Zeilenhöhe rechts
+mp	2	14:7	6,7	המלח	מלח ק			sicher	
+mp	2	14:7	14,15,16	ויקרא את שמה	ב		1 Sam 7,12; 2 Kön 14,7	sicher	im Zwischenraum, rechts neben ויבא ק (Spalte 3)
+mp	2	14:7	17	יקתאל	ל			sicher	
+mp	2	14:8	3	אמציה	ט		2 Kön 12,22; 2 Kön 13,12; 2 Kön 14,8; 2 Kön 15,1; Am 7,10; Am 7,12; Am 7,14; 1 Chr 4,34; 1 Chr 6,30	sicher	
+mp	3	14:10	5	ונשאך	ב		2 Kön 14,10; 2 Chr 25,19	sicher	
+mp	3	14:10	11	תתגרה	ב		2 Kön 14,10; 2 Chr 25,19	sicher	
+mp	3	14:10	13	ונפלתה	ל מל			sicher	
+mp	3	14:11	8	ויתראו	ב		2 Kön 14,11; 2 Chr 25,21	sicher	
+mp	3	14:12	1,2,3,4,5,6,7	וינגף יהודה	ז פסוק מן ז מלין כל מלה אות בהון יוד	7 Verse aus 7 Wörtern, in denen jedes Wort ein Jod hat	2 Sam 22,49; 2 Kön 14,12; Ez 14,1; Ez 30,19; Hos 6,2; Ps 3,6; Ps 68,2; Ijob 7,13; Hld 1,2; Neh 7,52; 1 Chr 4,36; 1 Chr 12,6; 2 Chr 25,22	sicher	langer Text untereinander am linken Rand; gehört dem Inhalt nach zum ganzen Vers 12; eigene Suche findet 13 solche Verse
+mp	3	14:12	7,8	לאהלו	לאהליו ק			sicher	
+mp	3	14:13	15,16	ויבאו	ויבא ק			sicher	
+mp	3	14:14	15,16	ואת בני	י			sicher	wie 14,6; suche.py: 14
+mp	3	14:14	17	התערבות	ב		2 Kön 14,14; 2 Chr 25,24	sicher	
+mp	3	14:14	19	שמרונה	ג		1 Kön 20,43; 2 Kön 6,19; 2 Kön 14,14	sicher	
+mp	3	14:15	8	נלחם	יב		Num 21,26; Ri 9,17; Ri 11,25; 2 Sam 8,10; 1 Kön 14,19; 2 Kön 13,12; 2 Kön 14,15; Jes 30,32; Jes 63,10; 1 Chr 18,10; 2 Chr 20,29; 2 Chr 27,5	sicher	נִלְחַם mit Patach; Kringel vor dem Wort am Zeilenanfang
+mm	oben	13:21	9	וישליכו	וישליכו ד מל וסימנהון וישליכו איש מטהו וישליכו אותה דמלך העי וישליכו שמה איש בקבר אלישע וכל כתיבי דכות בר מן חד וישלכו את תורתך דעזרא		וישליכו ד מל | איש מטהו = Ex 7,12 | אותה דמלך העי = Jos 8,29 | שמה = Ri 8,25 | איש בקבר אלישע = 2 Kön 13,21 | וכל כתיבי דכות = 2 Chr 24,10; 2 Chr 30,14 | בר מן חד וישלכו את תורתך = Neh 9,26	sicher	Bezugswort steht auf F211A (13,21), dort und hier keine mp; suche.py zählt auch 2 Sam 18,17 plene
+mm	oben	13:23	10,11,12	אברהם יצחק ויעקב	אברהם יצחק ויעקב לך ואספת את זקני ויחן יהוה אתם וירחמם ויפן		אברהם יצחק ויעקב | לך ואספת את זקני = Ex 3,16 | ויחן יהוה אתם וירחמם ויפן = 2 Kön 13,23	sicher	ohne Zahl (mp: ב)
+mm	oben	13:23	20,21	עד עתה	עד עתה ד עם לבן גרתי ואחר עד מנעוריך כי לא באתם עד עתה אל המנוחה מעל פניו		עד עתה ד | עם לבן גרתי ואחר = Gen 32,5 | מנעוריך = 2 Sam 19,8 | כי לא באתם עד עתה אל המנוחה = Dtn 12,9 | מעל פניו = 2 Kön 13,23	sicher	
+mm	unten	14:12	7,8	לאהלו	לאהלו ב חסירין וסימנהון ויקחו את אבשלום וינגף יהודה לפני דמלכ		לאהלו ב | ויקחו את אבשלום = 2 Sam 18,17 | וינגף יהודה לפני דמלכים = 2 Kön 14,12	unsicher	Wort nach ב stark verblaßt, nur …ין/…רין sicher (חסירין oder קוריין)
+mm	unten	14:13	1,2	ואת אמציהו	ואת אמציהו מלך יהודה הראשון תלש והשני חטף הראשון נתלש מן הממלכות וחזר למלכות צדקיהו נחטף מן המלכות ולא חזר למלכות		ואת אמציהו מלך יהודה = 2 Kön 14,13; 2 Chr 25,23 | צדקיהו = Jer 34,21	unsicher	Merkspruch über die Akzente (תלש = Telischa bei ואת אמציהו, חטף bei ואת צדקיהו): Amazja verlor die Herrschaft und kehrte zurück, Zedekia nicht. Über ואת und אמציהו Punkte/Kringel. נחטף wie סחטף, ולא חזר wie ולאחור geschrieben

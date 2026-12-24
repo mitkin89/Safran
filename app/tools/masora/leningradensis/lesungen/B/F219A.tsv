@@ -1,0 +1,24 @@
+mp	1	23:25	1	וכמהו	ס לב	Seder 32		sicher	eingekreistes ס mit Zeichen darüber; Zahl לב blaß/graugrün darunter; steht auf der Zeile mit וכמהו (Versanfang)
+mp	1	23:25	14,15	ובכל מאדו	ל			unsicher	zwei Kringel in der Zeile (über מאדו und zwischen תורת und משה), nur eine Note ל; ובכל מאדו 1 mal, ככל תורת משה 1 mal; vielleicht die ganze Verbindung
+mp	1	23:26	14	הכעסים	ל			sicher	rechts der Spalte
+mp	1	23:26	16	הכעיסו	ל			sicher	links der Spalte; als Verb mit Suffix 1 mal (Neh 3,37 הכעיסו Plural)
+mp	1	23:27	21,22	ואת הבית	ה		Lev 14,41; 1 Kön 9,7; 2 Kön 23,27; 2 Chr 3,5; 2 Chr 7,20	sicher	Kringel zwischen den Wörtern; Form könnte auch ח sein
+mp	1	23:29	7,8	על מלך	ט		2 Kön 23,29; 2 Kön 24,12; 2 Kön 25,20; 2 Chr 16,7; Jes 14,4; Jer 25,12; Ez 28,12; Dan 11,14; Dan 11,25	sicher	Kringel zwischen den Wörtern; links neben der Note das ל zu נגש (Spalte 2)
+mp	1	23:29	17	וימיתהו	ח מל		1 Sam 17,50; 2 Sam 21,17; 1 Kön 13,24; 1 Kön 16,10; 2 Kön 15,10; 2 Kön 15,14; 2 Kön 15,25; 2 Kön 15,30; 2 Kön 23,29; 1 Chr 2,3; 1 Chr 10,14	sicher	ח eindeutig; suche: so vokalisiert (Singular) 11 mal, davon 7 in Könige
+mp	1	23:29	19	כראתו	ב חד חס		2 Kön 6,21; 2 Kön 23,29	unsicher	mittleres Wort verwischt (חד, vielleicht getilgt); mm oben: ב חסירין; plene Gen 44,31; Ri 11,35
+mp	2	23:33	7	במלך	ממלך קר			sicher	Qere
+mp	2	23:35	1,2	והכסף והזהב	ב		2 Kön 23,35; Esr 8,28	sicher	Kringel zwischen den Wörtern
+mp	2	23:35	7	העריך	ל			sicher	
+mp	2	23:35	17	כערכו	ל			sicher	
+mp	2	23:35	18	נגש	ל			sicher	rechts der Spalte, neben dem ט zu על מלך (Spalte 1)
+mp	3	23:36	14	זבידה	זבודה קר			sicher	Qere; Fleck über der Note
+mp	3	24:2	1	וישלח	כב			sicher	suche: וַיְשַׁלַּח 21 mal
+mp	3	24:3	10	בחטאת	ו חס		Num 5,6; 2 Kön 13,2; 2 Kön 24,3; Jer 50,20; Ez 18,14; Klgl 4,13	sicher	חטאת mit Cholem, defektiv geschrieben
+mp	3	24:4	2,3	דם הנקי	ג		Dtn 19,13; 2 Kön 24,4; Jer 22,17	sicher	Kringel zwischen den Wörtern; mm oben
+mp	3	24:4	5	שפך	ב זקף קמצ		Lev 17,4; 2 Kön 24,4	sicher	beide mit Zaqef
+mp	3	24:7	12	מנחל	ד		Dtn 3,8; Jos 12,1; 2 Kön 24,7; Ps 110,7	sicher	mm unten
+mm	oben	23:29	19	כראתו	כראותו ב חסירין ויאמר מלך ישראל אל אלישע וימיתהו במגדו כראותו		ויאמר מלך ישראל אל אלישע = 2 Kön 6,21 | וימיתהו במגדו כראותו = 2 Kön 23,29	sicher	in der Note plene geschrieben
+mm	oben	24:4	2,3	דם הנקי	דם הנקי ג וסימנהון ובערת דם הנקי ועל דם הנקי אשר שפך		ובערת דם הנקי = Dtn 19,13 | ועל דם הנקי = Jer 22,17 | אשר שפך = 2 Kön 24,4	sicher	
+mm	oben	24:2	17	וישלחם	וישלחם ד וסימנהון מעל יצחק בנו מאותו בש ויכרה ביהודה להאבידו		מעל יצחק בנו = Gen 25,6 | מאותו בש = Gen 26,31 | ויכרה = 2 Kön 6,23 | ביהודה להאבידו = 2 Kön 24,2	unsicher	drittes Stichwort: מאותו oder מאיתו, בש gekürzt für בשלום; so vokalisiert auch Jos 22,6; 2 Sam 10,4; 1 Chr 19,4; Jer 38,11; Ijob 8,4
+mm	unten	24:7	12	מנחל	מנחל ד וסימנהון ארנן ארנן מצרים בדרך ישתה		ארנן = Dtn 3,8; Jos 12,1 | מצרים = 2 Kön 24,7 | בדרך ישתה = Ps 110,7	sicher	
+mm	unten	23:31	13	חמוטל	ה זוגין מן תרין תרין כת יוד וקרי וו וסימנהון כל האסורים כל האסירים שני גוים בבטנך וידע בגוים לעינינו מבית הסהרים הכלוא מבית הכלוא חמוטל דצדקיהו חמוטל דצדקיהו	5 Paare zu je zwei: geschrieben Jod, gelesen Waw	כל האסורים כל האסירים = Gen 39,20; Gen 39,22 | שני גוים בבטנך = Gen 25,23 | וידע בגוים לעינינו = Ps 79,10 | מבית הסהרים = Ri 16,21; Ri 16,25 | הכלוא = Jer 37,4 | מבית הכלוא = Jer 52,31 | חמוטל דצדקיהו = 2 Kön 24,18 | חמוטל דצדקיהו = Jer 52,1	unsicher	kein mp dazu; Bezugswort חמוטל auf dem Blatt (hier ohne Ketiv/Qere). Lesungen מן תרין תרין, לעינינו (wie לעינים) und הסהרים (auch הסחירים möglich; gemeint wohl האסירים) unsicher

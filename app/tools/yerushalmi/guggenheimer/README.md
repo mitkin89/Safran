@@ -8,6 +8,6 @@ Englische Wörter der Übersetzung von Heinrich W. Guggenheimer ↔ hebräisch-a
 4. `show.py <Traktat> <Kap:Hal>`: Lesevorlage; Berichtigungen in `korrekturen/<Traktat>.txt`; `anwenden.py <Traktat> [-v]` → `fertig/`.
 5. `bauen.py` → `app/yerushalmi-guggenheimer/*.js`.
 
-Gelesen: Berakhot ganz (Dezember 2026; 1:3, 1:4 und 2:2 im Hauptdurchgang, der Rest von Opus-Agenten nach `LESEN.md`; 18 Abschnitte mit `zeige.py` nachgelesen). An Berakhot gemessen (68.066 Wörter, `messen.py`) sind im Vorschlag 81,7 % der Wörter genau richtig, 5,7 % teilweise, 10,5 % falsch, 2,1 % offen. Alles andere ist in der App als maschineller Vorschlag gekennzeichnet.
-Beim Lesen aufgefallene Textfehler der Sefaria-Fassung: `textfehler/Berakhot.txt` (nicht am Druck geprüft, Text unverändert).
+Gelesen: ganz Seraim (Dezember 2026), Berakhot 1:3, 1:4 und 2:2 im Hauptdurchgang, der Rest von Opus-Agenten nach `LESEN.md`; je Traktat Stichproben mit `zeige.py` nachgelesen. `uebernehmen.sh <Traktat>` setzt einen gelesenen Traktat zusammen. An Berakhot gemessen (68.066 Wörter, `messen.py`) waren im Vorschlag 81,7 % der Wörter genau richtig, 5,7 % teilweise, 10,5 % falsch, 2,1 % offen.
+Beim Lesen aufgefallene Textfehler der Sefaria-Fassung: `textfehler/` (nicht am Druck geprüft, Text unverändert). Steht eine Übersetzung in der Nachbarhalacha (z. B. Kilayim 9:5/9:6), verweist die Zuordnung mit `9.5/1/73` dorthin.
 Stellenangaben in Klammern, die der Übersetzer zusetzt, haben kein Gegenstück („-“).

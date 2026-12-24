@@ -1,0 +1,54 @@
+mp	1	4:10	5,6	הנה מת	ל			sicher	Note rechts, Kringel vor מת
+mp	1	4:10	10	כמבשר	ל			unsicher	Note links zwischen Zeile 1 und 2; auch המגיד לי (Kringel, einmal gezählt) möglich
+mp	1	4:10	12	ואחזה	ל			sicher	so punktiert einmal
+mp	1	4:10	14	ואהרגהו	ב		2 Sam 4,10; 2 Kön 10,9	sicher	
+mp	1	4:10	15	בצקלג	ב		2 Sam 1,1; 2 Sam 4,10	sicher	
+mp	1	4:10	19	בשרה	ג חס		2 Sam 4,10; 2 Sam 18,20; 2 Kön 7,9	sicher	
+mp	1	4:12	6	ויקצצו	ב		Ri 1,6; 2 Sam 4,12	sicher	
+mp	1	4:12	15,16	ואת ראש	ב		Gen 40,20; 2 Sam 4,12	sicher	
+mp	1	5:1	7	חברונה	?			unlesbar	Reste eines Zeichens am beschädigten rechten Rand, vielleicht ט wie 5:3
+mp	1	5:1	8,9	ויאמרו לאמר	ג		Ex 15,1; Num 20,3; 2 Sam 5,1	sicher	
+mp	1	5:1	10	הננו	ל			unsicher	nur der untere Teil des ל erhalten; הננו so punktiert 4-mal, הננו עצמך einmal
+mp	1	5:2	12,13	מוציא המוציא	המוציא ק			sicher	Text: מוציא (ohne ה)
+mp	1	5:2	14,15	והמבי והמביא	והמביא ק			sicher	Text: והמבי
+mp	1	5:2	18	ויאמר	ס	Seder		unsicher	großes Sederzeichen ס mit Strich darüber links neben ישראל ויאמר יהוה; daneben graues כג oder כב
+mp	1	5:2	24,25,26	עמי את ישראל	ו		2 Sam 5,2; 2 Sam 7,7; 1 Kön 8,16; 1 Chr 11,2; Jer 12,14; Jer 23,13	sicher	
+mp	1	5:2	27	ואתה	מז בטע	siebenundvierzigmal mit diesem Akzent		unsicher	blaß; zweites Zeichen ז oder ו
+mp	1	5:3	7	חברונה	ט		Jos 10,36; 2 Sam 5,1; 2 Sam 5,3; 2 Sam 15,9; 1 Chr 11,1; 1 Chr 11,3; 1 Chr 12,24; 1 Chr 12,39	sicher	gezählt 8
+mp	1	5:3	9,10	להם המלך	ז בטע בסיפ	siebenmal mit diesem Akzent in diesem Buch		unsicher	Kringel zwischen להם und המלך; Bezug vielleicht nur המלך
+mp	2	5:4	6,7,8	ארבעים שנה מלך	ל			sicher	zwei Kringel
+mp	2	5:5	9	ובירושלם	כא			sicher	gezählt 22
+mp	2	5:5	14,15,16	על כל ישראל	ג בסיפ		1 Sam 11,2; 2 Sam 5,5; 2 Sam 8,15	sicher	zwei Kringel
+mp	2	5:6	3	ואנשיו	כה			sicher	ה wie ח; gezählt 25
+mp	2	5:6	6	היבסי	ה חס		2 Sam 5,6; 2 Sam 5,8; 2 Sam 24,16; 2 Sam 24,18; 1 Chr 21,18	sicher	Zeichen sieht wie ח aus; mit יבסי gezählt 5
+mp	2	5:6	7	יושב	ג מל בסיפ			unsicher	gezählt in Samuel 9-mal יושב plene
+mp	2	5:6	17	הסירך	ל			sicher	
+mp	2	5:6	19	והפסחים	ל			sicher	
+mp	2	5:7	4	מצדת	ד חס		2 Sam 5,7; 2 Sam 5,9; 1 Chr 11,5	sicher	gezählt 3 mit במצדה
+mp	2	5:8	7	יבסי	ה חס בליש	fünfmal defektiv in dieser Wortform	2 Sam 5,6; 2 Sam 5,8; 2 Sam 24,16; 2 Sam 24,18; 1 Chr 21,18	sicher	Zeichen sieht wie ח aus
+mp	2	5:8	9	בצנור	ל			sicher	
+mp	2	5:9	3	במצדה	ד חס		2 Sam 5,7; 2 Sam 5,9; 1 Chr 11,5	sicher	gezählt 3 mit מצדת
+mp	2	5:10	3,4	הלוך וגדול	ב		2 Sam 5,10; 1 Chr 11,9	sicher	
+mp	2	5:10	6,7	אלהי צבאות	יא			unsicher	Kringel vor und nach צבאות; אלהי צבאות 15, יהוה אלהי צבאות 12 gezählt
+mp	3	5:12	10,11	נשא ממלכתו	ל			sicher	
+mp	3	5:13	2,3	דוד עוד	ד		2 Sam 5,13; 2 Sam 7,20; 1 Chr 14,3; 1 Chr 14,3	sicher	Belege nach der Masora magna; zwei Kringel
+mp	3	5:13	5	ונשים	ט		2 Sam 5,13; Jes 3,12; Jer 6,12; Jer 40,7; Jer 41,16; Ez 9,6; Est 3,13; Est 8,11; Esr 10,1	sicher	
+mp	3	5:13	10	ויולדו	ה		Gen 10,1; 2 Sam 3,2; 2 Sam 5,13; 2 Sam 14,27; Hi 1,2	sicher	blaß, auch ד möglich; gezählt 5
+mp	3	5:14	1,2	ואלה שמות	ו		Jos 17,3; 2 Sam 5,14; 1 Chr 6,2; 1 Chr 14,4; Ez 48,1	unsicher	langer Strich, ו; gezählt 15, außerhalb der Tora 5
+mp	3	5:14	3	הילדים	ג		Jos 5,5; 2 Sam 5,14; Jer 16,3	sicher	Belege nach der Masora magna
+mp	3	5:15	2	ואלישוע	ב		2 Sam 5,15; 1 Chr 14,5	sicher	
+mp	3	5:17	11,12	כל פלשתים	ב		2 Sam 5,17; 1 Chr 14,8	sicher	Jer 47,4 anders punktiert (כָּל)
+mp	3	5:17	19,20	אל המצודה	ל			sicher	
+mp	3	5:19	1,2,3	וישאל דוד ביהוה	ד		1 Sam 23,2; 1 Sam 30,8; 2 Sam 2,1; 2 Sam 5,19; 2 Sam 5,23	sicher	Kringel vor und nach דוד; blaß; gezählt 5
+mp	3	5:19	6,7	אל פלשתים	ב		2 Sam 5,19; Jer 47,1	sicher	
+mp	3	5:19	8	התתנם	ב		1 Sam 14,37; 2 Sam 5,19	sicher	
+mp	3	5:19	19	הפלשתים	ח		Jos 13,2; 1 Sam 4,7; 1 Sam 7,13; 1 Sam 13,20; 1 Sam 17,51; 1 Sam 17,52; 2 Sam 5,19; 2 Chr 21,16	sicher	blaß
+mp	3	5:20	4	פרצים	ה		2 Sam 5,20; 2 Sam 5,20; 1 Chr 14,11; 1 Chr 14,11; Jes 28,21	sicher	Zeichen sieht wie ח aus; Masora magna nennt fünf Stellen
+mm	oben	5:13	2,3	דוד עוד	דוד עוד ד וסימנהון ויקח דוד ומה יוסיף עוד דשמואל ויקח דוד עוד שנים בפסוקה דדב ימ		דוד עוד ד | ויקח דוד = 2 Sam 5,13 | ומה יוסיף עוד דשמואל = 2 Sam 7,20 | ויקח דוד עוד שנים בפסוקה דדברי ימים = 1 Chr 14,3; 1 Chr 14,3	sicher	
+mm	oben	5:14	3	הילדים	הילדים ג ב חס וחד מל וכל העם הילדים ואלה שמות הילדים דשמואל על הבנים ועל הבנות		הילדים ג ב חס וחד מל | וכל העם הילדים = Jos 5,5 | ואלה שמות הילדים דשמואל = 2 Sam 5,14 | על הבנים ועל הבנות = Jer 16,3	sicher	
+mm	oben	5:20	4	פרצים	פרצים ה וסימנ ויבא דוד בבעל פרצים שנים בפסוק ויעלו בבעל פרצים שנים בפסוק כי כהר פרצים וחד ופרצים תצאנה		פרצים ה | ויבא דוד בבעל פרצים שנים בפסוק = 2 Sam 5,20; 2 Sam 5,20 | ויעלו בבעל פרצים שנים בפסוק = 1 Chr 14,11; 1 Chr 14,11 | כי כהר פרצים = Jes 28,21 | וחד ופרצים תצאנה = Am 4,3	sicher	Zahlzeichen sieht wie ח aus, fünf Stellen; beginnt am Ende von Zeile 1
+mm	unten	5:19	19	הפלשתים	הפלשתים ח ויראו הפלשתים ויכנעו הפלשתים כי מת גבורם ויקמו אנשי וירדו כל ישראל כל גלילות כי נתן אתן והערבים וחד והפלשתים נאספו		הפלשתים ח | ויראו הפלשתים = 1 Sam 4,7 | ויכנעו הפלשתים = 1 Sam 7,13 | כי מת גבורם = 1 Sam 17,51 | ויקמו אנשי = 1 Sam 17,52 | וירדו כל ישראל = 1 Sam 13,20 | כל גלילות = Jos 13,2 | כי נתן אתן = 2 Sam 5,19 | והערבים = 2 Chr 21,16 | וחד והפלשתים נאספו = 1 Chr 11,13	sicher	ויכנעו undeutlich geschrieben
+mm	unten	5:10	4	וגדול	וגדול ח שכר תדעו כמוך חפשי וילך דוד וחבירו מרדכי וחבירו		וגדול ח | שכר = 1 Sam 25,36 | תדעו = 2 Sam 3,38 | כמוך = Jer 10,6 | חפשי = Hi 3,19 | וילך דוד וחבירו = 2 Sam 5,10; 1 Chr 11,9 | מרדכי וחבירו = Est 9,4; Est 10,3	unsicher	שכר als eigenes Stichwort genommen (Nabal, 1 Sam 25,36), dann acht Stellen; läuft von Zeile 1 (links) nach Zeile 2 (rechts)
+mm	unten	5:19	6,7	אל פלשתים	אל פלשתים ב האעלה דשמואל אשר היה דבר יהוה דירמיהו		אל פלשתים ב | האעלה דשמואל = 2 Sam 5,19 | אשר היה דבר יהוה דירמיהו = Jer 47,1	sicher	
+mm	unten	5:22	1	ויסיפו	ויסיפו ד כת כן		ויסיפו ד כת כן	unsicher	Bezugswort nicht auf diesem Blatt: ויספו 2 Sam 5,22 (nächstes Blatt); Zählung ויסיפו plene nur 1 Chr 14,13
+mm	unten	5:9	13	וביתה	וביתה ג וסימנהון מן המלוא דשמואל בשרתם החצר הפנימית		וביתה ג | מן המלוא דשמואל = 2 Sam 5,9 | בשרתם החצר הפנימית = Ez 44,17	unsicher	Zahl ג, aber nur zwei Stichworte und nur zwei Stellen gefunden

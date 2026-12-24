@@ -1,0 +1,52 @@
+mp	1	7:21	3	וכלבך	ב		2 Sam 7,21; 1 Chr 17,19	sicher	
+mp	1	7:21	7	הגדולה	ד ג מל וחד חס		2 Sam 7,21; 2 Sam 7,23; 1 Chr 17,19; 1 Chr 29,11	sicher	Das defektive ist 1 Chr 29,11 (הגדלה)
+mp	1	7:22	9,10	ואין אלהים	ג		Dtn 32,39; 2 Sam 7,22; 1 Chr 17,20	sicher	
+mp	1	7:22	15	באזנינו	ו		2 Sam 7,22; 2 Sam 18,12; 1 Chr 17,20; Jer 36,15; Ps 44,2; Hi 28,22	sicher	
+mp	1	7:23	3	כישראל	ל			sicher	
+mp	1	7:23	8,9	הלכו אלהים	ל			sicher	Kringel rechts vor אלהים am Zeilenanfang: Wortgruppe über die Zeilengrenze
+mp	1	7:23	13	ולשום	ב		1 Sam 8,12; 2 Sam 7,23	sicher	
+mp	1	7:23	16	ולעשות	חי			unsicher	18; gezählt 14 Stellen
+mp	1	7:23	18	הגדולה	ד		2 Sam 7,21; 2 Sam 7,23; 1 Chr 17,19; 1 Chr 29,11	sicher	Vgl. zu 7,21
+mp	1	7:23	19	ונראות	כה			unsicher	Kringel über ונראות; zweiter Buchstabe ה oder ח (כח); die Form steht nur zweimal (noch 1 Chr 17,21), die Zahl zählt wohl eine Wortfamilie
+mp	1	7:25	2,3	יהוה אלהים	ד			unsicher	Kringel rechts vor אלהים am Zeilenanfang, also wohl יהוה אלהים über die Zeilengrenze; diese Verbindung steht weit öfter
+mp	1	7:25	9,10	ועל ביתו	ב			unsicher	Kringel unter der Zeile zwischen ועל und ביתו; gezählt drei Stellen (2 Sam 7,25; 1 Chr 17,23; Jer 23,34)
+mp	1	7:26	1	ויגדל	ב		2 Sam 7,26; 1 Chr 17,24	sicher	וְיִגְדַּל mit Schwa nur an diesen Stellen
+mp	1	7:26	11,12,13	ובית עבדך דוד	ל			sicher	Kringel unter und über der Zeile
+mp	1	7:27	7	גליתה	ל מל	ל ומל		sicher	
+mp	2	7:27	22	אליך	י			unsicher	Kringel rechts vor אליך am Zeilenanfang, vielleicht להתפלל אליך über die Zeilengrenze (nur hier); Zahl nicht zu bestätigen
+mp	2	7:28	2,3,4	אדני יהוה אתה	ד		Dtn 3,24; 2 Sam 7,28; Ez 28,12; Ez 37,3	sicher	Kringel über אדני und über יהוה
+mp	2	7:29	2	הואל	ד		Ri 19,6; 2 Sam 7,29; 2 Kön 5,23; 2 Kön 6,3	sicher	
+mp	2	7:29	3	וברך	ג		Dtn 26,15; 2 Sam 7,29; Ps 28,9	sicher	So punktiert
+mp	2	7:29	15	ומברכתך	ל			sicher	
+mp	2	7:29	16	יברך	ד ב פת ב קמ	ד ב פתחין ב קמצין	2 Sam 7,29; Ps 112,2; Ps 128,4; Spr 22,9	sicher	Vgl. Masora magna
+mp	2	8:2	4	וימדדם	ל			sicher	
+mp	2	8:2	6	השכב	ל			sicher	הַשְׁכֵּב mit dieser Punktierung nur hier
+mp	2	8:2	7	אותם	ד מל בסיפ			unsicher	In Samuel gezählt drei Stellen mit ו (nach suche.py)
+mp	2	8:2	13	ומלא	ב		Lev 16,12; 2 Sam 8,2	unsicher	Note zwischen Sp. 1 und 2; vgl. Masora magna. In Sp. 1 auf gleicher Höhe Kringel über לאלהים (7,24): היית להם לאלהים ebenfalls zweimal (noch 1 Chr 17,22); die Note kann auch dazu gehören
+mp	2	8:3	6	רחב	ב חס בגב	ב חסירין בגברי	2 Sam 8,3; 2 Sam 8,12	unsicher	Letztes Wort undeutlich (auch בנבי möglich); vgl. Masora magna: חסירין בגברי
+mp	2	8:3	13	פרת	פרת קרי ולא כתב			sicher	Im Text freier Raum mit den Vokalzeichen
+mp	2	8:4	10,11	איש רגלי	ד		Ri 20,2; 2 Sam 8,4; 1 Chr 18,4; 1 Chr 19,18	sicher	
+mp	2	8:4	12	ויעקר	ב		2 Sam 8,4; 1 Chr 18,4	sicher	
+mp	2	8:4	17	ויותר	י מל			unsicher	Zwischen Sp. 1 und 2; Kringel über ויותר. ויּוֹתֵר selbst nur 2 Sam 8,4; 1 Chr 18,4. In Sp. 1 auf gleicher Höhe Kringel über כי אתה (7,27)
+mp	2	8:5	1,2	ותבא ארם	ל			sicher	
+mp	3	8:6	10	נושאי	ל מל	ל ומל		sicher	
+mp	3	8:8	1	ומבטח	ל			sicher	
+mp	3	8:8	2	ומברתי	ל			sicher	ומברתי als Ortsname nur hier
+mp	3	8:9	2	תעי	ג			unlesbar	Am linken Rand neben Löchern nur Tintenreste; aus den gleichen Noten zu 8,10 erschlossen
+mp	3	8:10	2	תעי	ג		2 Sam 8,9; 2 Sam 8,10; 2 Sam 8,10	sicher	
+mp	3	8:10	4,5	יורם בנו	י			unsicher	Kringel zwischen יורם und בנו; Zahl nicht nachzuvollziehen (יורם בנו noch 1 Chr 3,11; יורם 16 Stellen)
+mp	3	8:10	9	לשאל	ו חס			sicher	Vgl. Masora magna; blaß
+mp	3	8:10	12,13,14	ולברכו על אשר	ב		2 Sam 8,10; 1 Chr 18,10	sicher	Kringel über ולברכו und über על אשר
+mp	3	8:10	21	תעי	ג		2 Sam 8,9; 2 Sam 8,10; 2 Sam 8,10	sicher	
+mp	3	8:11	15	כבש	ל			sicher	
+mp	3	8:12	7	ומשלל	ל			sicher	
+mp	3	8:12	9,10	בן רחב	ב		2 Sam 8,3; 2 Sam 8,12	sicher	Zwischen Sp. 2 und 3; ויותר (8,4) in Sp. 2 ebenfalls mit Kringel und zweimal
+mp	3	8:13	4	בשבו	ל חס			sicher	
+mp	3	8:13	10	שמונה	ד מל			unsicher	In den Propheten gezählt fünf Stellen (Ri 3,14; 2 Sam 8,13; Jer 52,29; Ez 40,31; 40,41)
+mm	oben	7:29	16	יברך	יברך ד ב פת וב קמיצין מברכתך יברך בית הנה כי כן יברך גבר דור ישרים יברך טוב עין הוא יברך		יברך ד ב פת וב קמיצין | מברכתך יברך בית = 2 Sam 7,29 | הנה כי כן יברך גבר = Ps 128,4 | דור ישרים יברך = Ps 112,2 | טוב עין הוא יברך = Spr 22,9	sicher	
+mm	oben	8:4	10,11	איש רגלי	איש רגלי ד ויתיצבו פנות כל העם וילכד דוד וחבירו וינס ארם דדברי הימים		איש רגלי ד | ויתיצבו פנות כל העם = Ri 20,2 | וילכד דוד = 2 Sam 8,4 | וחבירו = 1 Chr 18,4 | וינס ארם דדברי הימים = 1 Chr 19,18	sicher	
+mm	oben	8:2	13	ומלא	ומלא ב ומלא חפניו קטרת ומלא החבל להחיות		ומלא ב | ומלא חפניו קטרת = Lev 16,12 | ומלא החבל להחיות = 2 Sam 8,2	sicher	
+mm	oben	8:3	6	רחב	רחב ב חסירין בגברי ויך דוד מארם		רחב ב חסירין בגברי | ויך דוד = 2 Sam 8,3 | מארם = 2 Sam 8,12	sicher	Als Männername
+mm	unten	8:6	12	וישע	וישע ג חס וסימנהון ישבי קעילה את דוד מחרב מפיהם		וישע ג חס וסימנהון | ישבי קעילה = 1 Sam 23,5 | את דוד = 2 Sam 8,6 | מחרב מפיהם = Hi 5,15	sicher	
+mm	unten	8:10	9	לשאל	לשאול ו חסירין ותסיתהו דשפטים כי יוספנו ולברכו ומי יסור בלבבם באלה		לשאול ו חסירין | ותסיתהו דשפטים = Ri 1,14 | כי יוספנו = 1 Sam 12,19 | ולברכו = 2 Sam 8,10 | ומי יסור = Jer 15,5 | בלבבם = Ps 78,18 | באלה = Hi 31,30	unsicher	Zahl geht auf. Erstes Stichwort eng geschrieben; Westminster hat Ri 1,14 לשאול, dagegen 1 Sam 23,4 לשאל defektiv (dort steht ויסף עוד)
+mm	unten	8:10	15	נלחם	נלחם יב חשבון הטוב אבי בהדד עזר וחבירו וירבעם קדמי יואש יהואש ובמלחמות ויהפך פחד ויחזק		נלחם יב | חשבון = Num 21,26 | הטוב = Ri 11,25 | אבי = Ri 9,17 | בהדדעזר = 2 Sam 8,10 | וחבירו = 1 Chr 18,10 | וירבעם קדמי = 1 Kön 14,19 | יואש = 2 Kön 13,12 | יהואש = 2 Kön 14,15 | ובמלחמות = Jes 30,32 | ויהפך = Jes 63,10 | פחד = 2 Chr 20,29 | ויחזק = 2 Chr 27,5	sicher	Beginnt am Ende der ersten Zeile und läuft in der zweiten weiter; Zahl geht auf
