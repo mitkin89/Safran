@@ -1,6 +1,7 @@
 'use strict';
 // Erweiterte Suche: mehrere Wörter in der Nähe, Platzhalter (* und ?), Fuzzy
 const R = require('./reader');
+const { varianten } = require('./namen-varianten');
 
 const TOK = /[\p{L}\p{N}]+/gu;
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss');
@@ -46,11 +47,11 @@ function wildcardMatcher(pattern) {
   };
 }
 
-function compileTerm(raw, { fuzzy = false, prefix = false, partial = false } = {}) {
+function compileTerm(raw, { fuzzy = false, prefix = false, partial = false, names = false } = {}) {
   const t = fold(R.normalize(raw)).trim();
   if (!t) return null;
   const wild = /[*?]/.test(t);
-  let test, literal = '';
+  let test, literal = ''; const auch = names && !wild && !fuzzy ? varianten(t) : []; // andere Schreibweisen des Namens gelten als dasselbe Wort
   if (wild) {
     test = wildcardMatcher(t);
     literal = t.split(/[*?]+/).sort((a, b) => b.length - a.length)[0];
@@ -58,10 +59,10 @@ function compileTerm(raw, { fuzzy = false, prefix = false, partial = false } = {
     const m = maxDist([...t].length);
     test = w => w === t || (m > 0 && lev(w, t, m) <= m);
   } else if (partial) { // „Auch Wortteile“: das Suchwort darf mitten in einem Wort stehen
-    test = w => w.includes(t);
+    test = auch.length ? w => w.includes(t) || auch.includes(w) : w => w.includes(t);
     literal = t;
   } else {
-    test = w => w === t;
+    test = auch.length ? w => w === t || auch.includes(w) : w => w === t;
     literal = t;
   }
   const cands = w => {
@@ -69,7 +70,7 @@ function compileTerm(raw, { fuzzy = false, prefix = false, partial = false } = {
     if (prefix) for (let i = 1; i <= 3 && i < w.length - 1 && HE_PRE.includes(w[i - 1]); i++) out.push(w.slice(i));
     return out;
   };
-  return { raw, test: w => cands(w).some(test), literal: fuzzy && !wild ? '' : literal };
+  return { raw, test: w => cands(w).some(test), literal: fuzzy && !wild ? '' : literal, auch };
 }
 
 // Suchfeld zerlegen: mehrere Wörter = alle müssen (in der Nähe) vorkommen; "…" = genau diese Wortfolge.
@@ -99,7 +100,7 @@ function parseQuery(str) {
 function makeMatcher({ terms, fuzzy = false, prefix = false, distance = -1, ordered = false }) {
   const us = terms.map(t => {
     const o = typeof t === 'string' ? { seq: [t] } : Array.isArray(t) ? { seq: t } : t;
-    const cs = (o.seq || []).map(x => compileTerm(x, { fuzzy, prefix: o.prefix == null ? prefix : !!o.prefix, partial: !!o.partial })).filter(Boolean);
+    const cs = (o.seq || []).map(x => compileTerm(x, { fuzzy, prefix: o.prefix == null ? prefix : !!o.prefix, partial: !!o.partial, names: !!o.names })).filter(Boolean);
     return cs.length ? cs : null;
   }).filter(Boolean);
   if (!us.length) return null;
@@ -108,7 +109,7 @@ function makeMatcher({ terms, fuzzy = false, prefix = false, distance = -1, orde
   const k = us.length;
   const span = (p, len) => Array.from({ length: len }, (_, j) => p + j);
   return function match(n) {
-    if (all.some(c => c.literal)) { const f = fold(n); if (!all.every(c => !c.literal || f.includes(c.literal))) return null; }
+    if (all.some(c => c.literal)) { const f = fold(n); if (!all.every(c => !c.literal || f.includes(c.literal) || c.auch.some(x => f.includes(x)))) return null; }
     const toks = [];
     for (const m of n.matchAll(TOK)) toks.push({ w: fold(m[0]), s: m.index, e: m.index + m[0].length });
     // Startpositionen je Einheit (bei einer Wortfolge: alle Wörter stehen ab dort direkt hintereinander)

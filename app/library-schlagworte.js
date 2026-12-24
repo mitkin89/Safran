@@ -74,7 +74,7 @@ function create(host) {
     const m = String(label ?? '').match(/(\d+)$/), v = m ? +m[1] : 0;
     host.$$('#vfBody .vfVerse').forEach(el => el.classList.toggle('cur', !!v && v >= +el.dataset.v1 && v <= +el.dataset.v2));
   }
-  function syncButton() { const b = $('#vfBtn'); if (b) b.hidden = !available(); }
+  function syncButton() { const b = $('#vfBtn'); if (b) b.hidden = true; } // kein Eintrag in der Leiste; der Weg führt über den Kommentar „Vers für Vers“
   function open() { syncButton(); $('#vfvPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#vfvPanel').hidden) render(); }
   const toggle = k => { if (f.tags.has(k)) f.tags.delete(k); else f.tags.add(k); render(); };

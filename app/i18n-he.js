@@ -1058,6 +1058,8 @@ window.I18N_HE = {
 "{#} Treffer in {#} {} ({#} von {#} Dateien durchsucht)": "{} תוצאות ב-{} {} ({} מתוך {} קבצים נחפשו)",
 "Buch": "ספר",
 "Büchern": "ספרים",
+"Auch gesucht: {}": "חופש גם: {}",
+"Nur eingegebene Schreibweise": "רק הכתיב שהוקלד",
 "– abgebrochen": "– בוטל",
 "– bei 1000 angezeigten Treffern gestoppt, bitte genauer suchen": "– נעצר ב-1000 תוצאות מוצגות, צמצם את החיפוש",
 "– je Buch werden die ersten 25 gezeigt; ein Klick auf den Buchnamen oben zeigt alle": "– מוצגות 25 הראשונות בכל ספר; לחץ על שם ספר למעלה להצגת הכול",

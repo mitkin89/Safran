@@ -3548,7 +3548,7 @@
   }
   let cmtOpen = false, cmtRow = null;
   var cmtWhole = false; // Kommentare zum ganzen Kapitel bzw. zur ganzen Seite (über den Knopf), sonst zum gewählten Vers
-  const dispName = n => String(n).replace(/, [^,]+$/, ''); // „Bekhor Shor, Genesis“ → „Bekhor Shor“
+  const dispName = n => n === 'German Commentary' && I18N.lang === 'de' ? 'Berliner Mischna-Kommentar' : String(n).replace(/, [^,]+$/, ''); // „Bekhor Shor, Genesis“ → „Bekhor Shor“
   const CMT_PRIO = ['Rashi', 'Ibn Ezra', 'Ramban', 'Rashbam', 'Sforno', 'Or HaChaim', 'Chizkuni', 'Radak', 'Kli Yakar', 'Bekhor Shor', 'Onkelos'];
   const commentSelection = window.LibraryCommentSelection.create({ $, $$, CMT_PRIO, renderCmt });
   const commentaryUI = window.LibraryCommentary.create({
@@ -3675,7 +3675,7 @@
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
-  const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb','vfv'];
+  const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   // Karte nach vorn holen (auch wenn sie offen, aber hinter einem anderen Reiter liegt), dann den Ort wählen
   window.__mapShowPlace=i=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__mapQGo(i);};
@@ -4123,7 +4123,12 @@
     return items.slice(0, cap).join('') + `<div class="apMore" hidden>${rest.join('')}${items.length > 200 ? `<div class="muted ent">… ${esc(I18N.t('{} weitere (alle anzeigen)', (items.length - 200).toLocaleString(I18N.loc)))}</div>` : ''}</div><button type="button" class="apMoreB" data-n="${items.length - cap}">${esc(I18N.t('+ {} weitere', (items.length - cap).toLocaleString(I18N.loc)))}</button>`;
   };
   // Fach mit Werkgruppen: je Gruppe eine Überschrift mit Zähler, die ersten zwei Einträge sichtbar, der Rest klappt mit „weitere“ auf
-  const apGrouped = items => (items.grpOrder || window.Passage.RGROUPS).map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` : ''; }).join('');
+  // (max: nur so viele Gruppen zeigen, die übrigen gemeinsam zuklappen – Bacher hat zu manchen Versen Dutzende)
+  const apGrouped = (items, max = Infinity) => {
+    const gs = (items.grpOrder || window.Passage.RGROUPS).map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? { n: xs.length, html: `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` } : null; }).filter(Boolean);
+    const rest = gs.slice(max), n = rest.reduce((a, g) => a + g.n, 0), html = l => l.map(g => g.html).join('');
+    return rest.length < 2 ? html(gs) : html(gs.slice(0, max)) + `<div class="apMore" hidden>${html(rest)}</div><button type="button" class="apMoreB" data-n="${n}">${esc(I18N.t('+ {} weitere', n.toLocaleString(I18N.loc)))}</button>`;
+  };
   // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
   const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+(?:[ab]|:\d+)?$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => { const tan = [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]); if (tan.length) return tan; // Mischna (Kaufmann) und Tosefta (Wien): Wörter in Reihenfolge der Handschrift
     const tal = [...row.querySelectorAll('.cell')].filter(c => c.querySelector('.rabbah-word[data-ti]')).map(c => { const a = []; for (const w of c.querySelectorAll('.rabbah-word[data-ti]')) a[+w.dataset.ti] = w; return a; }); if (tal.length) return tal; // Talmud: Ma'agarim-Wörter nach Tokennummer
@@ -4512,7 +4517,7 @@
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
-      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : b === 'loew' && apPic('Löw, Die Flora') ? apPic('Löw, Die Flora') : b === 'bacher' && apPic('Bacher, Die Agada') ? apPic('Bacher, Die Agada') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : b === 'inscr' ? 'Reiter „Inschriften“ öffnen' : b === 'abarb' ? 'Reiter „Abarbanel“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items) : apList(items)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
+      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : b === 'loew' && apPic('Löw, Die Flora') ? apPic('Löw, Die Flora') : b === 'bacher' && apPic('Bacher, Die Agada') ? apPic('Bacher, Die Agada') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : b === 'inscr' ? 'Reiter „Inschriften“ öffnen' : b === 'abarb' ? 'Reiter „Abarbanel“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items, b === 'bacher' ? 2 : undefined) : apList(items, b === 'bacher' ? 3 : undefined)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
     }).join('') + (whole ? `<p class="muted apMode">${esc(I18N.t(page ? 'Ganze Seite – ein Klick auf eine Segmentnummer zeigt nur dieses Segment.' : 'Ganzes Kapitel – ein Klick auf eine Versnummer zeigt nur diesen Vers.'))}</p>` : '') + `<p id="apNone" class="muted" hidden>${esc(I18N.t('Zu dieser Stelle ist nichts verzeichnet.'))}</p>`
       + (linksUI.linksReady ? '' : `<p class="muted apHint">${esc(I18N.t('Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.'))}</p>`);
     $('#apNone').hidden = $$('#apBody .apBox').some(x => !x.hidden);
@@ -4588,8 +4593,8 @@
         for (const x of list) { if (!by.has(x.dictId)) by.set(x.dictId, { name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
         const CAP = 24;
         const block = d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" data-dn="${esc(d.name)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`;
-        // Wörterbücher als ein gemeinsamer, aufklappbarer Block; Hamburgers Real-Encyclopädie und Löws Flora bleiben immer sichtbar
-        const ds = [...by.values()], keep = ds.filter(d => /^(Hamburger|Löw)\b/i.test(d.name)), fold = ds.filter(d => !keep.includes(d));
+        // Wörterbücher als ein gemeinsamer, aufklappbarer Block; die Sachlexika (Judaica, Jüdisches Lexikon, Hamburger) und Löws Flora bleiben immer sichtbar
+        const ds = [...by.values()], KEEP = [/^Encyclopaedia Judaica/, /^Jüdisches Lexikon/, /^Hamburger/, /^Löw/], kept = d => KEEP.findIndex(r => r.test(d.name)), keep = ds.filter(d => kept(d) >= 0).sort((a, b) => kept(a) - kept(b)), fold = ds.filter(d => !keep.includes(d));
         let open = false; try { open = localStorage.getItem('apDictsOpen') === '1'; } catch { /* egal */ }
         const nFold = fold.reduce((n, d) => n + d.xs.length, 0);
         const html = keep.map(block).join('') + (fold.length ? `<details class="apDicAll"${open ? ' open' : ''}><summary>${esc(I18N.t('Wörterbücher'))} <small>${esc(I18N.t('{} Stichwörter in {} Wörterbüchern', nFold.toLocaleString(I18N.loc), fold.length))}</small></summary>${fold.map(block).join('')}</details>` : '');
