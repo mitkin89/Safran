@@ -15,6 +15,8 @@ b48adbe040
 0efbacb0b4	ethik
 dbc4066087	ethik,midrasch
 51f6d3a8af	
+47d7c1f53c	ethik
+bfec4f064b	aufbau,sprache
 f2cf6656c2	aufbau
 25a03afc4d	
 23a2fa37b1	
@@ -27,10 +29,13 @@ ce2539a727
 3c22a9c0dd	
 cffecaa380	sprache
 1828c46b0c	aufbau
+9ae83dd33e	sprache
 534d3f03ab	sprache
 3c3c656ec0	sprache,midrasch
 024c76f4de	text
+3e5fe1acaa	text
 accaad7841	
+716a7f8cb2	orient
 8e8a134c29	ethik,orient
 d62f29ba2f	halacha
 ade9ec96d0	ethik
@@ -46,23 +51,32 @@ ad682e89f8	orient
 3bde66649a	sprache
 e9d5f57ce6	antwort,midrasch
 0c30d7828e	midrasch
+6b7aa61bfc	ethik
+672de95057	aufbau
 6a4dd48d19	
 0ebe106211	aufbau
 2c5cb517f2	sprache
 076b1d1a1d	tradition,aufbau
 1d4d7a1d73	ethik
 6e73d616ce	sprache,ethik
+9599058e42	sprache
+6f272e77b3	halacha,hist
+b6900ade20	sprache
 ce0f94b0d6	
 0b2da12155	tradition
 ab7026a826	midrasch
 9ea6c1d54a	aufbau
 fc4a8fca10	
 1a8d15c38f	ethik
+293ba4f7d5	orient,aufbau
+9973ee54f4	aufbau
 220aca04a2	sprache
 3cf747b564	sprache,orient
 d7d3fa7275	sprache
 d05e167331	
 53a07e3f77	ethik
+83cab22f9c	orient,sprache
+3c3827dd1a	aufbau
 ea30c7a397	sprache
 067391dbfc	sprache
 34dee58113	orient,ethik
@@ -70,6 +84,10 @@ c223bcc00b	orient,arch
 bb9d58fce3	orient
 d31b13941e	ethik
 d8583bfd77	midrasch
+715eda7a97	sprache
+06da5c6440	ethik
+075f01a79d	orient
+bffb69b9b6	sprache
 de43ace5fa	sprache,ort
 84d4cc2e7b	sprache
 0990a15e04	
@@ -82,12 +100,17 @@ cebfb3eaca	orient
 cbf565c39c	orient,ethik
 064f674f25	sprache
 fdbba28423	sprache
+8753155693	sprache,arch
+f6785fb009	orient
+05d867f647	orient,sprache
+ddbdfa1555	orient,ort
 c2fa56d58a	ethik
 bb4e61a067	tradition
 d279015c4b	
 718f9afef2	orient
 cf0e439afa	orient
 faa868fb1d	ethik
+857f571e84	orient
 fcd11efe63	ethik
 7c03778c7b	
 cef293d1bf	
@@ -97,11 +120,17 @@ c84492593f
 b7b30adae2	
 8073788f59	midrasch
 a9b87b5bc9	
+55b60896f0	sprache
+542a9119f3	
+d41c33db18	
+8f1d60e09a	
 277374bb9e	
 9167a37dca	sprache
 ca7fc51469	aufbau,tradition
 bf754416e7	aufbau,prophetie
 27292e974f	arch,kult
+23e3540dcc	
+c041c32eb5	orient
 f2b7f07d04	
 e089ea15c8	
 718a848760	sprache,ort
@@ -109,10 +138,14 @@ e089ea15c8
 f65a8d7b0d	sprache
 e931c94a1d	ort
 c137dc38b3	ort
+bcf109be84	aufbau
+a73c928573	ort
 c2bd36b43e	sprache,ort
 e070ad03d8	ort
 2d3bedf64f	ort
 3d07734d4e	ort
+a2e29f501f	ort,midrasch
+e56d2849d8	ort,kult
 bd0d48bea6	ort
 bc24f1c1ac	sprache
 f4b083640e	ort
@@ -121,6 +154,7 @@ f4b083640e	ort
 a0b6668535	ethik
 2f1469937d	orient
 ddb445f726	midrasch,ethik
+062e2bd261	orient
 a89e045b43	
 09d1d9d0bb	ethik
 c2b5b2fab5	ethik
@@ -131,6 +165,7 @@ b2ba934067
 ed203880a4	ethik
 84c9063c7c	
 bb9aa20083	ethik,frage
+8a7327b87b	
 8d2810ad53	ethik
 6f91e3e18d	sprache
 2f2fc58d2f	ethik
@@ -144,13 +179,19 @@ d41a4c588c	tradition
 f0216ea740	midrasch
 da14635520	midrasch
 36ddc1a74f	sprache,orient
+5d3c8595c7	sprache,ethik
+1a3686549a	
 50bb9da3d4	aufbau
 da0835a3f2	sprache
 ef1b886203	sprache
 bfe8bc8d3b	midrasch,sprache
+0208b19b9b	aufbau
 a332a58de1	
 2842faf46d	ethik,frage
 856fd525ec	ethik
 1406c75436	halacha
+9d2e4b9a14	hist
+c61874c0b5	sprache
 e4f3acdff6	aufbau
 cc88a4f63d	ethik
+c20aa1aa2b	

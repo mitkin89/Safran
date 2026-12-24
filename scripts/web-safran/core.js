@@ -201,7 +201,7 @@ function webDicts(D, norm) {
 // ---------- Start ----------
 const stage = s => { if (!wt.workerData && self.postMessage) self.postMessage({ stufe: s }); }; // für den Ladebalken
 async function boot(base) {
-  BASE = base; stage('kern'); const tabUrl = BASE + '__TAB__'; let t = await fetch(tabUrl); if (!t.ok) t = await fetch(tabUrl, { cache: 'reload' }); if (!t.ok) throw new Error('HTTP ' + t.status); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text()); stage('verzeichnis');
+  BASE = base; process.env.SAFRAN_AUDIO = BASE + 'audio/'; stage('kern'); const tabUrl = BASE + '__TAB__'; let t = await fetch(tabUrl); if (!t.ok) t = await fetch(tabUrl, { cache: 'reload' }); if (!t.ok) throw new Error('HTTP ' + t.status); TAB = JSON.parse(await new Response(t.body.pipeThrough(new DecompressionStream('gzip'))).text()); stage('verzeichnis');
   db = await openDb(); for (const [p, s] of Object.entries(TAB.lib)) if (typeof s === 'string') TAB.lib[p] = { inline: s };
   if (db) for (const p of await user.keys('/data/')) if (/^\/data\/[^/]+$/.test(p)) mem.set(p, await user.get(p));
   try { for (const p of JSON.parse(new TextDecoder().decode(mem.get('/data/.entfernt').d))) gone.add(p); } catch { /* nichts entfernt */ }

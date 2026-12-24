@@ -1950,6 +1950,7 @@
   const auKey = (book, ch, v) => `${String(book).replace(/ /g, '_')}_${String(ch).padStart(3, '0')}_${String(v).padStart(3, '0')}`;
   // file-URL aus Ordner + Datei; Windows-Pfade („C:\\Users\\…“) haben Rückwärtsstriche und ein Laufwerk, das nicht kodiert werden darf
   const auSrc = rel => {
+    if (/^https?:/.test(AU.dir)) return AU.dir + encodeURIComponent(rel); // Safran im Browser
     const d = AU.dir.replace(/\\/g, '/'), unc = d.startsWith('//');
     const segs = d.replace(/^\/\//, '').split('/').filter((s, i) => s !== '' || (i === 0 && !unc)).map((s, i) => (i === 0 && /^[A-Za-z]:$/.test(s)) ? s : encodeURIComponent(s));
     const head = unc ? 'file://' + segs.join('/') : 'file://' + (/^[A-Za-z]:$/.test(segs[0] || '') ? '/' : '') + segs.join('/');

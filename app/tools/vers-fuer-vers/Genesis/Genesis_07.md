@@ -1,6 +1,6 @@
 # Genesis 7 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Arche ist fertig. Noach geht mit seiner Familie und den Tieren hinein, dann beginnt die Flut, und alles Leben auf dem Land geht zugrunde. Alter, Sarna und Daʿat Mikra lesen das Geschehen als Umkehrung der Schöpfung: Was in Kapitel 1 getrennt wurde, fließt wieder zusammen. Einwände gegen die Einheit der Erzählung und Cassutos Antworten stehen am Anfang von Kapitel 6; zu einzelnen Versen folgt hier das Nähere.
 
@@ -8,6 +8,8 @@ Die Arche ist fertig. Noach geht mit seiner Familie und den Tieren hinein, dann 
 Was der Erzähler in 6,9 über Noach gesagt hat, bestätigt Gott nun selbst (Alter). Dass Noach der ersten Anweisung ohne Zögern gefolgt ist, zeugt ebenfalls von seiner Gerechtigkeit (Cassuto). Daʿat Mikra hört im Wort auch ein Urteil vor Gericht: Noach wird freigesprochen, seine Zeitgenossen werden schuldig gesprochen. In 6,9 heißt er „gerecht und untadelig“, hier nur „gerecht“. Die Weisen lernten daraus, dass man einem Menschen ins Gesicht nur einen Teil seines Lobes sagt (Cassuto zu 6,9).
 - *Wird die Familie um Noachs willen gerettet?* Ramban bejaht es, wie Daʿat Mikra anführt. Sarna findet im Text keine klare Antwort. Jecheskels strenge Lehre, dass jeder nur sich selbst rettet, gehöre zu den Fragen einer anderen Zeit.
 - *Warum spricht jetzt „der Ewige“, zuvor „Gott“?* Weil es nun um die opferfähigen Tiere geht und bei Opfern immer dieser Name steht (Cassuto). Dasselbe sagt der von Daʿat Mikra angeführte Kommentar Meschech Chochma. Ramban hört in dem Namen das Erbarmen, mit dem Gott Noach rettet (Daʿat Mikra).
+- *Was heißt „dich habe ich als gerecht gesehen“?* Gott hat das Böse im Herzen der Menschen „gesehen“ (6,5), jetzt „sieht“ er den einen Gerechten. „Dich“ steht im Hebräischen betont voran. Manche Weise meinten, Noach sei nur im Vergleich mit seiner Zeit gut gewesen (siehe zu 6,9). Hendel findet dafür im Wortlaut keinen Hinweis.
+- *Wer gehört zu „deinem ganzen Haus“?* Noachs Frau, seine Söhne und deren Frauen. „Haus des Vaters“ hieß im alten Israel die Familie, die unter der Leitung des Vaters stand. Seine Ehre oder Schande fiel auf alle, und seine Verdienste kamen den Kindern zugute, wie Ex 20,5–6 zeigt (Hendel).
 
 **2 Von den reinen Tieren soll er je sieben Paare nehmen, von den anderen je eines.**
 „Rein“ bedeutet hier: als Opfer geeignet. Darin sind sich alle fünf Kommentare einig. Um Speisegesetze geht es nicht, denn Fleisch wird erst in 9,3 erlaubt (Sarna, ähnlich Cassuto). Wozu die zusätzlichen Tiere dienen, zeigt sich nach der Flut, wenn Noach opfert (8,20). Gesagt wird es ihm nicht. So bleibt sein Opfer ein freier Dank (Cassuto).
@@ -17,6 +19,7 @@ Was der Erzähler in 6,9 über Noach gesagt hat, bestätigt Gott nun selbst (Alt
 - *Nimmt auch der babylonische Held reine Tiere mit?* Im Atrahasis-Epos ist von „reinen“ und von „fetten“ Tieren die Rede, die er an Bord bringt. Wahrscheinlich waren auch sie als Opfer nach der Flut bestimmt (Olam ha-Tanach).
 - *Warum steht hier „ein Mann und seine Frau“ statt „männlich und weiblich“?* Das gilt oft als Zeichen eines anderen Verfassers. Cassuto erklärt es aus der Sache: Im Hebräischen steht nur „sieben, sieben“. Mit „männlich und weiblich“ wäre unklar, ob sieben Tiere oder sieben Paare gemeint sind. Sobald das geklärt ist, kehrt V. 3 zum üblichen Ausdruck zurück. Grumet vermutet einen Hinweis auf die Treue der Paare, die vor der Flut verloren gegangen war. Er sieht aber auch, dass der Ausdruck die Grenze zwischen Mensch und Tier verwischt, die der Erzählung sonst wichtig ist.
 - *Warum heißt es umständlich „die nicht rein sind“?* Die Weisen lernen daraus, sich gewählt auszudrücken. Cassuto hält etwas anderes für den einfachen Sinn: Wichtig ist hier nur, welche Tiere rein sind, denn sie bilden die Ausnahme. Nach Daʿat Mikra gelten die eigentlichen Unreinheitsgesetze erst für Israel.
+- *Könnten auch sieben einzelne Tiere gemeint sein?* So lesen es manche: drei Paare und dazu ein überzähliges Tier. Hendel hält die Lesart für möglich, der Zusammenhang spricht für ihn aber eher für sieben Männchen und sieben Weibchen.
 
 **3 Auch von den Vögeln sollen es sieben Paare sein.**
 Sie sollen „Samen“ am Leben erhalten. Das hebräische Wort meint den Samen und zugleich die Nachkommen (Alter). Kriechtiere werden hier nicht erwähnt, weil es unter ihnen keine reine Art gibt (Luzzattos Schüler Jizchak Pardo).
@@ -27,6 +30,7 @@ Die Woche ist zum Einzug und zum Unterbringen der Tiere da (Sarna, Cassuto). Sie
 - *Welche Zahlen bestimmen die mesopotamischen Fassungen?* Fast immer die Sieben. Atrahasis erhält den Befehl zum Schiffsbau genau sieben Tage vor der Flut, und der Sturm dauert sieben Tage und sieben Nächte. Im Gilgamesch-Epos tobt er sechs Tage und legt sich am siebten. Die Tora verbindet die Sieben mit der Vierzig und nennt daneben genaue Kalendertage (Olam ha-Tanach).
 - *Warum heißt es „regnen lassen“ und nicht „Flut“?* Daʿat Mikra hält es für möglich, dass damit noch ein Ausweg offensteht: Kehren die Menschen um, kann der Regen zum Segen werden.
 - *„Jekum“:* Das seltene Wort für alles, was vertilgt wird, kommt von „stehen“. Luzzatto versteht darunter die Lebewesen, die sich aus eigener Kraft aufrecht halten. Es steht nur noch in Dtn 11,6, wieder bei einem Untergang, der nicht auf natürlichem Weg kommt (Daʿat Mikra). Zur alten Flutdichtung, der Cassuto das Wort zurechnet, siehe 6,14.
+- *Was drücken sieben und vierzig aus?* Etwas Ganzes und Vollständiges. Manche mesopotamischen Wörterlisten übersetzen beide Zahlen sogar mit „Gesamtheit“. Auch das akkadische Wort für 600, die Zahl von Noachs Jahren (V. 6), kann „alles“ bedeuten (Hendel).
 
 **5 Noach tut alles, was ihm geboten wurde.**
 Gemeint ist der Einzug in die Arche (Luzzatto nach Raschi, Sarna) samt den Vorbereitungen dafür (Daʿat Mikra). In 6,22 schloss ein ähnlicher Satz den ersten Auftrag ab. Auch V. 9 und V. 16 enden so; der Kehrvers gliedert die erste Hälfte der Erzählung (Cassuto).
@@ -54,6 +58,10 @@ Das Wasser kommt von unten und von oben. Damit fällt die Trennung der Wasser vo
 - *Zum Hintergrund:* Für Sumerer und Babylonier trennte die Flut zwei Abschnitte ihrer Königsgeschichte. Kitchen vermutet dahinter die Erinnerung an eine wirkliche, besonders schwere Überschwemmung; der Assyriologe W. W. Hallo setzt eine solche um 2900 v. an.
 - *Was bedeutete die Flut für die Könige Mesopotamiens?* Sie galt als Wende, mit der eine neue Zeit begann. Ischme-Dagan von Isin (20. Jh. v.) rühmt sich, er sei gleich nach der Flut zum König erwählt worden. Auch die Könige von Lagasch zählte man „seit der Flut“. Und der Assyrer Assurbanipal (7. Jh. v.) prahlt, er könne Inschriften aus der Zeit vor der Flut lesen (Olam ha-Tanach).
 - *Warum so viele genaue Daten?* Nur in der Fluterzählung nennt die Genesis Tag und Monat. Grumet erklärt es damit, dass die Menschen in der Arche die Zeit nicht mehr messen konnten. An ihrer Stelle zählt Gott die Tage (vgl. zu 8,22).
+- *Wie ist der dichterische Satz gebaut?* Über Kreuz: „Es brachen auf alle Quellen der großen Tiefe, und die Fenster des Himmels öffneten sich.“ Außen stehen die beiden ähnlich klingenden Verben, *nivkeu* und *niftachu*, innen die beiden Enden der Welt, Tiefe und Himmel. Auch die Nahtstelle klingt, *rabba* und *wa-arubbot* (Hendel).
+- *Wo spricht man sonst von Fenstern im Himmel?* In der Bibel in 2 Kön 7,2.19, Jes 24,18 und Mal 3,10. Hendel vermutet eine alte feste Wendung. Das Fenster in Baals Palast trägt in Ugarit zwei Namen, und beide kommen in der Fluterzählung vor: *arubba* wie hier und *challon* wie an der Arche (8,6).
+- *Stürzt die Welt völlig ins Chaos zurück?* Nicht ganz, bemerkt Hendel. Das Himmelsgewölbe bekommt offene Fenster, bricht aber nicht ein. Zwischen ihm und dem Wasser bleibt Luft, sodass die Arche schwimmen und alles in ihr atmen kann. Der Grundbau der Schöpfung steht noch, und auf ihm kann das Leben neu beginnen.
+- *Kannte man auch in Babylonien einen Tag für den Beginn?* Bei Berossus fängt die Flut am fünfzehnten Tag des zweiten Monats an, zwei Tage vor dem Datum der Tora. Hendel hält einen Zusammenhang für möglich.
 
 **12 Vierzig Tage und vierzig Nächte fällt Regen.**
 Die mesopotamische Überlieferung kennt eine Flut von nur sieben Tagen; die lange Dauer macht die Folgen begreiflicher (Cassuto).
@@ -62,6 +70,7 @@ Die mesopotamische Überlieferung kennt eine Flut von nur sieben Tagen; die lang
 
 **13 An eben diesem Tag gehen Noach, seine Söhne und die Frauen in die Arche.**
 Bevor sich die Arche schließt, werden alle Geretteten noch einmal einzeln aufgeführt, damit ihr Wert deutlich wird (Cassuto). Die Söhne stehen mit Namen da, denn von ihnen stammt die künftige Menschheit ab (Daʿat Mikra). Die Angabe „drei Frauen“ zeigt, dass jeder von ihnen nur eine Frau hatte, anders als die Männer in 6,2 (Daʿat Mikra). „An eben diesem Tag“ kennzeichnet einen von Gott vorherbestimmten Tag, wie bei Awrahams Beschneidung (17,26) und beim Auszug aus Ägypten (Ex 12,41; Cassuto, Daʿat Mikra).
+- *Bei welchem Abschied steht „an eben diesem Tag“ noch?* Bei Mosche: An eben dem Tag, an dem er zu Israel gesprochen hat, soll er auf den Berg steigen, auf dem er stirbt (Dtn 32,48). Hendel zählt auch diese Stelle zu den Wendepunkten, die so hervorgehoben werden.
 
 **14 Mit ihnen gehen alle Arten von Tieren.**
 Wild, Vieh, Kriechtiere und Vögel werden getrennt genannt, jede Gruppe „nach ihrer Art“. Mit 6,20 zusammen steht diese Wendung siebenmal. Grumet vermutet deshalb, dass die Vermischung der Arten zu den Übeln vor der Flut gehörte und die Ordnung der Schöpfung geschützt werden soll.
@@ -72,15 +81,18 @@ Die Tiere sind schon im Lauf der Woche eingetroffen, nicht alle an einem Tag (Da
 - *Was heißt „zuschließen“?* Luzzatto erklärt mit Raschi: Gott hält das Wasser ab. Cassuto denkt an die Abdichtung von außen, die Noach von innen nicht prüfen konnte. Daʿat Mikra versteht das Wort zuerst als Schutz vor den Gewalten draußen und vor den wilden Tieren drinnen, lässt aber auch das wirkliche Verschließen gelten.
 - *Wer dichtet das Schiff in der Sage ab?* Utnapischtim schließt die Tür von innen, von außen muss ein Schiffer sie abdichten. Als Lohn erhält dieser den Palast mit allem, was darin ist (Olam ha-Tanach).
 - *Soll man „Noach schloss zu“ lesen?* Manche schlagen das vor, weil man eine Tür von innen schließt. Cassuto lehnt ab: Das versteht sich von selbst. Gerade in der Abweichung von den fremden Sagen liegt die Aussage, dass Gott wie ein Vater für Noach sorgt.
+- *Warum heißt es von den Tieren, dass „Lebensgeist in ihnen ist“?* Mit denselben Worten hat Gott in 6,17 die Geschöpfe genannt, die er vernichten wird. Hendel findet das bewegend: Wer die Geretteten einziehen sieht, denkt an die, die draußen bald sterben.
 
 **17–18 Das Wasser steigt, hebt die Arche und trägt sie fort.**
 Die Verse steigern sich: Erst wird das Wasser mehr, dann gewinnt es Macht. Erst löst sich die Arche vom Boden, dann treibt sie (Cassuto, Daʿat Mikra). Sie hat kein Steuer und ist dem Wasser ausgeliefert (Sarna). Alter erinnert an den Segen „mehret euch“ aus Kapitel 1. Dasselbe Verb beschreibt jetzt die tödliche Flut.
 - *Sind das unnötige Wiederholungen?* Nein, sagt Cassuto, jeder Satz führt weiter: Das Wasser hebt die Arche, trägt sie, bedeckt die Berge und steht endlich fünfzehn Ellen darüber. V. 17 wiederholt auch nicht V. 12, sondern nennt die Folge der vierzig Tage. Der Absatz bis V. 24 ist streng gebaut. Siebenmal endet ein Satzglied mit „auf der Erde“, und „Flut“ und „Wasser“ stehen zusammen siebenmal.
+- *Womit misst V. 17 die Gewalt der Flut?* Allein mit der Höhe: Die Arche ist „hoch über der Erde“. Hendel findet, dass dieser enge Blick drei Dinge zugleich zeigt, die zerbrechliche Arche, das aufgetürmte Wasser und die versunkene Erde.
 
 **19–20 Selbst die hohen Berge verschwinden, fünfzehn Ellen tief.**
 Fünfzehn Ellen sind die halbe Höhe der Arche (6,15). So wird verständlich, warum sie an keinem Gipfel hängen blieb (Cassuto). Damit ist auch die Scheidung von Wasser und Land aus dem dritten Schöpfungstag aufgehoben (Grumet).
 - *Wirklich „alle“ Berge?* Daʿat Mikra hält es für möglich, dass „alle“ nicht wörtlich gemeint ist und der Vers nur von der damals bewohnten Gegend spricht. Ähnlich urteilt Cassuto (siehe zu 6,17).
 - *Warum werden die Berge zweimal bedeckt?* V. 19 sagt, dass es geschah, V. 20, wie hoch (Cassuto).
+- *Kann man das Steigen hören?* Im Hebräischen klingen drei wichtige Wörter aneinander an: *gavru* (das Wasser wurde stark), *gevohim* (die hohen Berge) und *wajigwa* (alles Fleisch starb). Dazu kommen dreimal „sehr“ in V. 18–19 und fünfmal „alle“ in V. 19–21. „Das Wasser wurde stark“ rahmt den Abschnitt in V. 18 und V. 24 (Hendel).
 
 **21–22 Alles, was auf dem Land atmet, stirbt.**
 Der Mensch steht am Ende der Aufzählung, als das wichtigste Geschöpf (Cassuto, Daʿat Mikra). Zu „allem Fleisch, das sich regt“ wird er nicht gerechnet, er bildet eine eigene Gruppe (Luzzatto). Was Gott in 6,17 angekündigt hat, erfüllt sich fast mit denselben Worten (Cassuto). Elihus Rede in Ijob 34,14–15 klingt wie ein Nachhall: Nähme Gott seinen Atem zurück, stürbe alles Fleisch (Daʿat Mikra). Die Wassertiere sind ausgenommen (Sarna, Cassuto, Daʿat Mikra).
@@ -93,4 +105,5 @@ Damit ist eingetreten, was Gott beschlossen (6,7) und Noach mitgeteilt hatte (Ve
 
 **24 Hundertfünfzig Tage lang beherrscht das Wasser die Erde.**
 Sarna rechnet fünf Monate zu je dreißig Tagen. Cassuto zählt nach Mondmonaten, kommt auf 147 Tage und hält 150 für eine runde Zahl. Dass der Pegel schon vorher sinkt, bleibt unbemerkt (Sarna, Cassuto). Am Ende des Kapitels sieht die Welt aus wie vor der Schöpfung: überall Wasser. Nur in der Arche ist noch Leben (Cassuto).
+- *Welcher Kalender steckt hinter der Zahl 150?* Vom 17. des zweiten bis zum 17. des siebten Monats (8,4) sind es fünf Monate, also je dreißig Tage. Fünf Mondmonate hätten ungefähr 148 Tage, fünf Monate des Sonnenjahres ungefähr 152. Hendel denkt deshalb an ein vereinfachtes Jahr von 360 Tagen, mit dem man in Mesopotamien in der Verwaltung und in der Sternkunde rechnete. Cassuto erklärt die Zahl anders (siehe oben).
 - *Sind die vierzig Regentage eingerechnet?* Ja, sagen Luzzatto und Daʿat Mikra mit Ramban, ebenso Cassuto. Raschi und Radak zählen sie gesondert, wie Daʿat Mikra vermerkt. Nach Luzzatto regnet es vom 17. Ijar bis zum 27. Siwan, und die höchsten Berge bleiben bis zum 17. Tischri bedeckt.

@@ -5,9 +5,11 @@ a7fa16eacf	aufbau
 34b132c1fb	ethik
 f755b04d99	aufbau
 5e33151c7d	arch
+11be27f1a7	orient
 c5d0f06e23	
 412442526b	halacha,ethik,frage
 0846609019	
+643f3eabf3	orient
 e0101b0ac2	halacha
 ae10d473fa	halacha
 445c71d5f3	halacha
@@ -18,12 +20,16 @@ daa452fedb	ethik,antwort,midrasch
 4b4314940e	halacha
 989769553f	sprache
 6768e128f9	halacha
+a422a489c8	sprache
 784611c93c	halacha,aufbau
 98ff32694d	orient,halacha
 d9ad81cd91	ethik
 15b15e5451	sprache
 a52e6255a2	sprache
 93f69928d5	ethik
+768ab709bb	aufbau
+b68b9956e3	sprache,halacha
+26046f8e38	halacha
 2ef59657c9	
 e5305bdf76	text,aufbau
 eae62b498a	halacha
@@ -32,11 +38,16 @@ dc1b398796	ethik
 3d7623c735	ethik
 878ad74fcc	sprache
 11eb433abd	sprache
+21096dc64d	aufbau
+5121efe9d1	ethik
+e2b5431e2b	sprache
 4879b7846c	
 e0bcb006c6	
 d529acee41	text
+c462dc34a8	midrasch
 73f9273130	
 90aa85d48e	midrasch,ethik
+30dbeab69e	aufbau,sprache
 7f9690fb5a	aufbau
 5c2a3bf253	sprache
 fb73d83caf	person
@@ -50,33 +61,52 @@ fb264802fe	aufbau
 64253c62ef	ethik
 e019773b96	orient
 8b4208c1a8	orient
+b10d60baaa	ethik
+3e6fcea286	
+c841c6f2ae	orient
 56f571b8c4	
 6c46fd7500	ethik
 7614703609	
 f8252e51ee	
 f097a3451f	aufbau
+59e520746b	aufbau
 be447977d9	orient
 f1152b3299	tradition
 ceae8f6a54	aufbau,tradition
+05e4e9a745	aufbau,ethik
 cabe8b62f1	orient,ort
 df49ed2dd0	orient,arch
 101e310571	sprache
 4b1310a4ee	orient
+4ee35b683c	sprache
+fe1b86fc8c	aufbau
+993c38e02a	ethik
+fadad16c21	orient
 bce18f8086	
 b81cfaee11	person,ethik,frage
 3a094e7cbe	aufbau,midrasch
 effd4250a1	sprache,text
+26dd01a715	text,tradition
+d2458841a8	hist
+34fe0ca16d	ethik
+f5d01d6a50	
 2f4ddbab1e	midrasch
 21683ca89c	
 6f09d33b50	
 da2b52fbec	orient
 f267f8ddac	
+328e9c8c08	sprache
+cbd01520fd	ethik
+9e483156e7	ethik
 427bee9e34	aufbau
 b0c18cfca6	sprache,midrasch
 92667f3df8	orient
+25da168cf7	aufbau
 99fc0e4dc9	
 44ac1f3196	
 04a1d05d03	sprache
+c52f1394de	
+2c371bed87	aufbau
 a6bd5b45cb	sprache
 d9da04236c	ethik
 10b55a2309	text
@@ -87,14 +117,21 @@ e92126d5de	ethik
 bb73e15a83	wunder,ethik
 b9b2a33ebc	ethik
 a2c7b6fe53	aufbau
+abbde9c031	aufbau
+802c14e6a6	sprache
+4de4d96c1e	ethik
+d226eed823	krieg
 63e6e146b5	ethik
 8f177606d2	
 37a66a208c	midrasch
+c3412bc993	aufbau
+07ab9b967e	sprache,aufbau
 b5a7dbfb14	sprache
 dddab7796f	midrasch
 b0cb281813	aufbau
 80080de34a	aufbau
 877750529c	hist
+7122713bf6	hist
 3c31503dc4	aufbau
 fbc4b29789	hist
 201725cfd5	person,midrasch

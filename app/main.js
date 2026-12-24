@@ -1028,6 +1028,15 @@ ipcMain.handle('outline:get', (_e, book) => getOutline(outlineDirs(), book));
 // Audio: eigener Ordner mit Versdateien „Genesis_001_001.mp3“ (Buch_Kapitel_Vers)
 const audioFile = () => path.join(app.getPath('userData'), 'audio-dir.txt');
 async function audioIndex() {
+  if (process.env.SAFRAN_AUDIO) { // Safran im Browser: Kapiteldateien liegen beim Server (functions/safran/audio), die Versmarken in einer Datei; ohne Aufnahme bleibt alles leer
+    const none = { dir: '', std: '', files: [], chapters: [], books: [], markers: [] };
+    try {
+      const r = await fetch(process.env.SAFRAN_AUDIO + 'index.json'); if (!r.ok) return none; const chapters = await r.json(); if (!Array.isArray(chapters) || !chapters.length) return none;
+      const all = JSON.parse(await fs.readFile(path.join(__dirname, 'audio-marken.json'), 'utf8')), markers = [];
+      for (const n of chapters) for (const [v, ms] of all[n] || []) markers.push([n, '', 0, v, ms]);
+      return { ...none, dir: process.env.SAFRAN_AUDIO, chapters, markers };
+    } catch { return none; }
+  }
   const std = path.join(app.getPath('userData'), 'audio'); // fester Ordner: hierhin lädt der Download, hier liegen auch eigene Dateien
   let dir = ''; try { dir = (await fs.readFile(audioFile(), 'utf8')).trim(); } catch { /* noch keiner gewählt (frühere Versionen: eigener Ordner) */ }
   if (!dir) { try { if ((await fs.readdir(std)).length) dir = std; } catch { /* Ordner gibt es noch nicht */ } }

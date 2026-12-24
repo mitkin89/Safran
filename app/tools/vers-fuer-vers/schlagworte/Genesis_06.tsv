@@ -4,6 +4,10 @@ f01485640c	orient
 062391eac8	tradition,orient
 a378ad71b3	orient
 1e83826935	arch
+fa7d11e4bf	orient
+5c97589749	orient,aufbau
+e6668998b2	orient
+a6ba11818b	arch,orient
 ff1bb0a080	arch,hist
 89ad1b2ce0	hist
 b27228be9f	tradition
@@ -16,49 +20,79 @@ c2b3be291c
 517ab3f8b1	aufbau,ethik
 6df8e73fc1	aufbau
 55d1589df6	orient
+f3dbc00615	sprache
+c0d4a71d4b	aufbau
 08bc6f7d8a	sprache
 c22347ec84	orient
 6b864db115	
 5be6b1c10c	
 ded1e6012e	
+52c6778eff	
+a09712c628	
+e54934cf5b	orient,sprache
+5c2bba1e66	ethik
 26d1a13ba7	
 2f7053be2c	orient,midrasch
 3dd10b11be	aufbau,ethik
+44d971abac	ethik,aufbau
 50ea7e6f0b	sprache
 121000b58d	
 4732dfddd6	sprache,ethik
+9d7fbfe1a2	sprache
+6c3ed166cb	midrasch,sprache
+c9df57e563	sprache,text
+ff37d1a0cd	aufbau,ethik
+d14d618607	ethik
 3ee39bb9c8	ethik
+b9f9376b91	midrasch
+eb88bafe7f	orient
+3f2d887e55	orient
 040eb881d0	
 165bb9da3b	sprache
 e9fc572664	aufbau
 47e922a507	midrasch
 3677bf0051	
 348e0a0056	
+426276bb19	aufbau
+a79ace3a7f	aufbau
+3d9db082b7	orient
+ce4e67590c	orient
+da28659006	midrasch
+9f29579e62	arch
 e096553560	orient
 607b292e40	tradition
 c56fe87f13	ethik
 7b620fefef	orient
+febd1fd441	ethik
 2f8008f72f	ethik,aufbau
 e29885cc19	ethik,frage
 a02b819700	antwort,midrasch,ethik
 8402107601	
+6fa9efbcea	ethik,prophetie
 6671759c92	sprache,aufbau
 370e63acc3	tradition
 895d88b976	
+37a314908f	aufbau,sprache
 d7800b7cea	aufbau
+05a8a16cec	orient,ethik
 c5a7a5663e	ethik
 770730aaf2	sprache
 353d31a08c	midrasch,person,frage
 7615d75568	tradition
 9a2b17ff71	
 5f9b455dfa	
+7028b0ab9e	aufbau
+833c488952	aufbau,person
+8d7952cc9f	orient
 5543999f1c	ethik
 5fdf5783b4	aufbau
 9810c5af65	sprache
 67c54dc32e	midrasch,ethik
 295096f5da	
+b5ea716b4b	sprache,ethik
 600ff48d76	aufbau
 df0caf9b91	
+51fb530ac3	ethik
 41177c706a	ethik
 8ee6fa707f	
 c81684ef9d	ethik
@@ -68,13 +102,25 @@ c1232226d5	sprache,aufbau
 6a7fe91789	sprache,midrasch
 5e53b39a97	sprache
 151abe2565	sprache
+dd19308aa6	sprache
+abfe837f28	aufbau
+fc5598ba68	sprache,orient
 963a6d5526	orient
 1d93aebc5d	hist
 6c25096e75	orient,tradition
+4d4fe3c285	orient
+33c1a28b54	orient
+b9d275d621	orient
+2dc23996d7	orient
+de27e3e195	orient
+db4f5f61f2	orient
+e541ea8624	kult
 3cbefcfc52	sprache
 3d2c577c7d	sprache
 7e091035da	
 d2ee36d27d	orient
+e38033dc28	sprache
+d5bfd2098c	orient,aufbau
 8d60b7b8b5	wunder
 3121d80126	sprache
 c5677d6b66	
@@ -82,8 +128,12 @@ d399751688	sprache,tradition
 8778d1b816	
 2b95e53d39	
 4dd3f3f592	
+fce43189ba	orient
+d26bc7bd1d	sprache
 1aef8cb1d8	
 56f4b2e9a6	aufbau
 095558410b	
 d1e95b7ce5	midrasch,orient
 cee110da1f	person,ethik
+0eda4c394c	person,ethik
+09a264dbb6	aufbau

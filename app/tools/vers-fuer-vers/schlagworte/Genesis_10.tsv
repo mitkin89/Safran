@@ -3,6 +3,10 @@
 e74b713446	arch,ort
 fb610bf3ce	ethik
 aecef85607	aufbau,orient
+af3ed7a03c	aufbau
+75cc31099d	hist
+670e00608c	orient
+0ad5129bc7	aufbau
 8be0c5234a	orient
 5e67cfac09	tradition,aufbau
 60f31188e3	hist,tradition
@@ -13,58 +17,87 @@ ea1550d5e5	hist
 afe2be4efc	sprache
 a1cf0e794f	ort,hist
 fd204250be	ort
+c8c75ad942	orient
+a629e2dfea	sprache,hist
+65ab447ad5	hist
+a684da2888	ort
 10d2ca9200	ort
 2c84ffb70f	ort,hist
+015f4fd00f	hist
+6de177a9df	sprache
 227239538a	ort
 bade71525c	ort
 7660d239db	ort,arch
 4784a44f61	ort
 612d7ba1e9	ort
+ad0c6cb28f	arch,ort
+00bfd1d624	ort,arch
+aac4ebfdd8	ort,text
 3189f09921	
 e58a1fa914	
 d446bf45df	ort
 7cc223ad8d	arch
 843edb1faa	ort
 dff2a45612	
+4441bd4518	sprache
+6b2c0693c1	sprache
 a8a1c63f42	ort
 c6ada2212b	ort
 561c32cfc4	
 e754910186	ort,hist
+508edf9cf1	arch,hist
+c3802ea705	ort
+d19dd7ff1b	sprache,ort
 bccf2aaed9	aufbau
 293d10f5b8	person,ethik,midrasch
 95e8fad61d	hist,orient
 916f1b02b7	orient,sprache
 16a28290b7	hist
 5a0f061df2	
+c4735eae30	orient,sprache
+a1e4f11b83	sprache
 b5a36bcdf0	orient
 4c820d9e48	arch
 6c6764a516	sprache
+e32ca9ead8	orient
 c75d026909	ort
 4430ff93e5	hist
 476c9819cb	tradition,hist
 928ecc8923	sprache
 2e146df898	ort
+b3edfdbf5b	sprache,hist
 9211df1532	ort,arch
 b8dc900c5d	
 b0718d15c8	ort
 981e0cb2ad	ort
 270897988d	hist
+baf331e0c1	sprache,ort
+0a7e3a0f37	hist
+6246372575	sprache,ort
+33495cf492	ort
 595a16132a	ort
 5b4229963c	hist
 8af872eed3	arch
 8236c084cd	hist
 cde2f1c749	tradition,hist
+19f4a213e4	ort,sprache
+40d9f0f040	hist
+f983b2fb37	hist,sprache
 2c78a1544e	hist
 20fa61810e	hist
 1b1715e446	
 53bd3a4711	aufbau
+8bd031610b	sprache
 4b0833361e	ort
 0119e9e1a3	aufbau
 438d968fb6	midrasch,arch
 9de8110446	
+5a0e783a05	sprache
+5beb2db6a0	hist
 e49779eee7	ort
 189600ab1b	ort
 f17a5e51d7	ort,hist
+acfd774565	aufbau
 0ea0adb2a5	sprache
 f9a6dc31b3	
 67c6a7fc26	sprache
@@ -72,12 +105,17 @@ f9a6dc31b3
 5053960364	sprache
 6075731a85	
 db77856db9	
+27c579dbdd	sprache,aufbau
+6458a80819	
+17150315a1	sprache
 74d1aef261	ort
 8104620bf0	
 1846829373	hist
 f15720516d	
 c1c0ac1f9b	ort,text
 2adb98907f	
+ac8b6209bd	ort
+a673bde8b3	ort,sprache
 803a6ae1bd	text
 372a7f39df	sprache
 fcc1c35b12	
@@ -86,7 +124,12 @@ fcc1c35b12
 9abf1c99e2	arch,ort
 8921463ec5	ort
 e0e1418752	
+88a580c3b6	ort,arch
+45cb852a6b	arch,hist
 c7858b1baa	
 e674578841	ort
+0fbbe50573	ort
 b1ae072d97	ethik,midrasch
 c1e2607b1b	aufbau
+a8b48845f0	aufbau
+29bd29452b	aufbau

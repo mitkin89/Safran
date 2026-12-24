@@ -4,6 +4,8 @@ f06b4497e4	ethik
 ac18b5ff63	orient
 f26e0b20ef	ethik
 e8cf9d4b48	tradition
+0d39b2792a	orient,ethik
+182b4ebdb4	ethik
 4a54d3a09c	aufbau
 713d68507e	ethik,midrasch
 70d3b4d693	
@@ -14,6 +16,10 @@ f3b2a11205	arch,orient
 f5ca6d55cd	midrasch,hist
 710d3ff390	
 401496e443	
+6e649712df	sprache
+3e5d681a0a	orient
+0e1d68f898	sprache,wunder
+8d3b54dcd9	aufbau
 333de30ac8	
 c887b77644	
 464b0fad54	midrasch
@@ -21,38 +27,53 @@ c887b77644
 fb25ee01ec	sprache
 806dab8f9a	ethik
 84e33de047	person
+3197931344	ethik
+ae71d73163	sprache
 866a9ee2e7	aufbau
 14a2130332	sprache
 46ae7af126	person
 e9db3cef5f	person,frage
 432b25f9f2	midrasch
 8718da4259	
+3918286617	person,aufbau
+01394e43ca	sprache
+2da1dbef12	person,aufbau
 fffd62d537	ethik
 186c6be216	ort
 83e9d0a92a	ort
 1cdc6006fc	text
+46956ec84d	orient
+844f90e765	ethik
 524757a314	
 30dcb2428f	sprache
 e5bc4faddd	
+e69591b074	sprache,aufbau
 696d7a6cd7	ethik
 3ed81f295d	person
 750025851b	orient,kult
+6ecf062dec	person,sprache
 7e1acea5c3	
 1bf0aab216	ethik
 d874c12077	person
 3996683030	aufbau
 dd7468b509	
+dce92b5ce3	person
+d1e5585fd8	
 f3719ef30d	aufbau
 707169ef12	
 a9235c8c8e	sprache
 bbcdc81397	orient
 ab9d87542d	arch,midrasch
 0101d2615f	
+b3f987d0e7	orient
+4b9e7a3a85	
+f0499dae1b	prophetie
 648a5e0304	
 83501831e5	ethik
 fc11269051	orient
 8ad4250004	sprache
 10bbbbea1b	sprache
+4e34b93857	sprache,aufbau
 041f0a0489	
 2f35d8ab5f	
 125f114768	aufbau
@@ -62,36 +83,54 @@ fc11269051	orient
 cf9f3d8db1	sprache
 957665dbba	ethik
 96067ea4e4	arch,ethik
+48dfbd480b	aufbau
+fa98c17117	
 a446e11b9c	ethik
 a7694db4bf	ethik
 244c1ebcd4	aufbau
 0829bf96d6	sprache
+4ac56f9532	ethik
 42f8b51492	aufbau
 cbbfee7d45	sprache
 4a0226a83d	ort,sprache
 8c6aac63d0	
 396ed728ae	ethik
 d0b9a5fe9c	midrasch,ethik
+f68fca9e62	midrasch
+e97759ba57	ethik
+de31f95fc3	orient
+179e3f1b36	arch,orient
 d6679600c7	sprache,orient
 6b14ef468a	sprache
 0787aedd86	sprache
 ad6daf9705	
 c0a65cf433	aufbau
+148ed081d5	sprache
+85bbe33715	arch
 083ce361f7	ethik,midrasch
 e33cd6187d	
 69f7e2579d	ethik
+8494f943bc	
 7ae5081da2	ethik
 7c86837c4d	antwort
 7d0bd3992b	ethik,frage
 33cc2ec7c5	orient
+8b06aed31c	orient
+1fbe38a1ab	orient
+f7f3e04e73	aufbau
 38b73e3f02	aufbau
+f3e17cf22c	
 648188336a	
 773d225d1c	aufbau
 7d489c00f6	orient
+e28b21dd10	orient,arch
+37a87a1e13	
 651fdff4ce	
 1fd83ca0dd	arch
 092f803618	orient,arch
+74b755ed63	orient
 05676792d9	aufbau
 0013595c6c	kult
 a64fecb851	ethik
+f13b95e6a2	aufbau,orient
 e40a2b88ed	ethik

@@ -1,0 +1,39 @@
+name: Audio nach R2
+# Kopiert die Aufnahme aus dem Release „audio“ (Zip je Buch) in den Cloudflare-Speicher safran-audio, für Safran im Browser.
+# Einmal von Hand starten: Actions → Audio nach R2 → Run workflow. Nötig sind die Secrets R2_ACCESS_KEY_ID und R2_SECRET_ACCESS_KEY
+# (Cloudflare: R2 → API-Token mit „Object Read & Write“ nur für safran-audio) und R2_ACCOUNT_ID.
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency: audio-r2
+jobs:
+  kopieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Zugang prüfen
+        env:
+          A: ${{ secrets.R2_ACCOUNT_ID }}
+          K: ${{ secrets.R2_ACCESS_KEY_ID }}
+          S: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          for v in A K S; do [ -n "${!v}" ] || { echo "::error::Es fehlt ein Secret (R2_ACCOUNT_ID, R2_ACCESS_KEY_ID oder R2_SECRET_ACCESS_KEY)"; exit 1; }; done
+      - name: Aufnahme laden und entpacken
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir zip mp3
+          gh release download audio -R "$GITHUB_REPOSITORY" -p 'Audio_*.zip' -D zip
+          for z in zip/*.zip; do unzip -q -j "$z" '*.mp3' -d mp3 && rm "$z"; done
+          n=$(ls mp3 | wc -l); echo "$n Kapitel"; [ "$n" -eq 929 ]
+      - name: Nach R2 kopieren
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+        run: |
+          aws s3 sync mp3 s3://safran-audio --endpoint-url "$ENDPOINT" --size-only --no-progress --content-type audio/mpeg | tail -3
+          aws s3 ls s3://safran-audio --endpoint-url "$ENDPOINT" | wc -l

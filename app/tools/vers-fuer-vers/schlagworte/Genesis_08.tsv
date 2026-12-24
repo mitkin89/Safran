@@ -4,10 +4,15 @@
 82c26f7110	aufbau
 5fd408a8ca	
 dcb0b3eb20	text
+5ac91f7d97	ethik
+2fd34d4c8e	midrasch,ethik
+e6b63ec0f0	orient,wunder
 3666a0c977	orient,aufbau
 ac0153be5b	orient
 2d7af0ebcd	
 6687fb29da	orient
+c51fc1398a	aufbau
+7d2ed81784	
 094a579fd2	wunder
 f38344b247	
 6957848b0b	aufbau
@@ -18,6 +23,14 @@ c0fa809c20	ort,hist
 fd6cce9940	
 7a4f7e4886	
 d591b347a2	
+3dbb3b7798	ort,sprache
+e769df11b8	ort
+da12d7b702	ort,orient
+bb363b2d06	arch,ort
+aa6fe04222	ort
+4e5cacfbdc	ort
+17c72677a5	hist
+944baf335f	aufbau
 9e42481fef	
 d043a08877	hist,tradition
 9d3943adb7	
@@ -30,41 +43,62 @@ a1e44953dc	tradition
 978ada6794	sprache
 819e9749fc	aufbau
 91261daf23	orient
+b91891550d	aufbau
 239ccc2ede	orient,tradition
 8d916e8f73	text
 2b026d752f	orient
 433509140e	text
 3a80d9407d	ort,orient
 6df7d23acb	ort
+39e03bea87	sprache
+6cda761dd4	aufbau
+cfcabf4005	orient
+2664e0ed67	orient
+58f2437df4	aufbau
 ef9c545174	person
 08b3adefba	ort
 566bf80dc2	tradition
+955a330117	
 891b7fcef6	ethik
 931cc6f5ae	ort
 0673fbb786	tradition,orient
+c73c78b313	aufbau
 937da89d6a	ort
 98345890ed	sprache
 3db9d5f127	midrasch
 e5c2a66871	ort
 8bbebe3462	arch
 7c13196cd0	
+0601695098	aufbau
+84160492ec	
 6a1b1f86ab	
 263e93e9c2	
 2ae98c7b51	hist
 bd3b41cc2f	
+9b20f77dd7	kult,hist
 71e26bf046	sprache,hist,text
 bc03fe3a5f	ethik,person
+0b151c4883	hist
+5707606b69	hist,midrasch
+fd25020216	hist
+c1387ecf6a	orient
 b774ec3ddd	orient
 74a6dd36ad	midrasch
 ef83226bad	tradition
+c47ad1a6a8	orient
 fe88972a84	aufbau
 ba9ff2f534	aufbau
 b85dcbee6f	person
+294cc87595	aufbau
 3c625f7e41	kult
 618c873834	kult,orient
 c4e20473b7	orient,kult
 2d9a1a492b	person,ethik
 e7ef47724c	tradition
+721e9fd3fc	aufbau,kult
+9e5c6b8894	kult,sprache
+1e6e08d2e4	orient,kult
+0134ad69a4	person
 e61552a4f7	aufbau
 7502ef979d	ethik,orient
 0c3b8f2a95	tradition
@@ -72,6 +106,12 @@ fdb1a9176c	ethik,frage
 01eb498507	ethik
 155c5318ef	
 c3720312c2	aufbau
+2a7c6c6499	sprache,ethik
+20ee355359	aufbau,sprache
+1682fdc202	orient,ethik
+e240c5bfa8	ethik
 599b6dfe88	wunder
 f6c03ad1bf	ort
+04b77e32af	aufbau
+24c1553a40	orient
 a82d6e0330	midrasch
