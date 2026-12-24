@@ -1,11 +1,12 @@
 # Schemot 39 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Als Letztes entstehen die Gewänder der Priester (V. 1–31). Damit ist alles fertig, und das Volk bringt die Teile zu Mose, der sie prüft und die Menschen segnet (V. 32–43). Die Beschreibung der Kleider folgt Kap. 28, ist aber kürzer: Was die Gewänder bedeuten und wie der Hohepriester sie im Dienst trägt, bleibt weg, weil es hier nur um die Herstellung geht (Cassuto). Dafür kommt ein Satz hinzu, der wie ein Kehrreim wirkt: „wie der Ewige Mose geboten hatte“. Er schließt in V. 1–31 siebenmal einen Abschnitt ab (V. 1, 5, 7, 21, 26, 29, 31) und kehrt am Ende in feierlicherer Form wieder (V. 32, 42, 43).
 - *Warum siebenmal „wie der Ewige Mose geboten hatte“?* Beim Bau des Zeltes in Kap. 36–38 schließt kein Abschnitt so; nur 38,22 sagt etwas Ähnliches über Bezalels ganze Arbeit.
   - Daʿat Mikra: Er betont, dass diese Kleider keine gewöhnlichen sind, sondern allein für den heiligen Dienst gemacht wurden. Möglich ist auch, dass er die Abrechnung ersetzt. Für das Metall nennt Kap. 38 Mengen, für Wolle und Byssus nicht, weil man Stoffe nicht zu wiegen pflegte. Stattdessen wird versichert, dass alles richtig verwendet wurde.
   - Leibtag: Nach dem Goldenen Kalb zeigt das Volk, dass es Anweisungen genau befolgen kann. Damals hatte es sich ein eigenes Zeichen für Gott gemacht, nun baut es das, das Gott will.
+  - Grumet: Hinter der Genauigkeit stehen zwei Sorgen Moses. Nichts soll wie beim Kalb vom Auftrag abweichen, und noch ist offen, ob Gottes Gegenwart, die sich danach entfernt hatte, wiederkommt. Das erklärt für ihn, warum der Satz bis zur Aufrichtung des Zeltes in Kap. 40 so beharrlich wiederkehrt.
   - Propp mit B. Jacob: Die Zahl ist vermutlich Absicht. Auch bei der Aufrichtung des Zeltes steht der Satz siebenmal (40,19–32). Bei der Weihe der Priester kehrt er wieder: im gleichen Wortlaut fünfmal in Lev 8 und einmal in Lev 9,10. Zählt man die leicht abweichenden Sätze in Lev 8,4 und 8,36 mit, sind es auch in Lev 8 sieben.
 
 **1 Aus blauer, purpurner und karmesinroter Wolle macht man die „bigde serad“ und Aarons heilige Gewänder.**

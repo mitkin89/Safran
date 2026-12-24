@@ -15,6 +15,7 @@ f0398d9c65
 33069cbd64	hist
 76f4a49334	sprache,arch
 c566ccb4da	aufbau
+8e4ecdd20e	person
 cacf5fcceb	tradition
 614c57849b	sprache
 75378b901b	
@@ -32,6 +33,7 @@ c0aec10647	text
 6c8a282a72	halacha
 acb03f9aa7	ethik,frage
 fb3fec5daf	ethik
+e798117605	sprache,ethik
 10bea05838	sprache
 c160c6bf28	
 d2e01d078e	sprache
@@ -85,6 +87,7 @@ d64cb67540	halacha
 68b0a44f53	halacha
 38e7f7f097	
 5262e2923f	midrasch
+18cf34c2c5	aufbau,halacha
 26f82c033b	sprache
 2301657811	aufbau
 1e16fba75c	sprache
@@ -104,6 +107,7 @@ aa0d2e7af4
 fad0b2a3e3	ethik
 0015a637bd	
 0cf9504745	sprache
+fe85cfa635	aufbau
 8d4d0c2e19	hist,tradition
 90de920629	aufbau,tradition
 d50ccc2752	
@@ -126,7 +130,9 @@ a195af65f3	ort,sprache
 bf07ea5e71	ethik
 ed4b4932d9	aufbau
 79d07bfff8	person
+9a319dc494	person,aufbau
 c42247c7fa	
+ffbe2e2120	person,orient
 3d99b3098e	midrasch
 4eb18589bf	ort
 d6f38004b9	ort,orient
@@ -137,5 +143,6 @@ d6f38004b9	ort,orient
 99594da739	
 9640952e6c	wunder
 c9a9e16cb2	ethik
+a53ec9bb39	aufbau
 095a60c054	
 bc3ea5ec0f	

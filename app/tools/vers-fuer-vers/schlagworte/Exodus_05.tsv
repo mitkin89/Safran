@@ -8,6 +8,7 @@ dd7c58f380	person
 be0a19e6be	person
 2dc1d1ce84	
 5bef1c2537	person
+b5c49ea6c5	person
 925532f366	orient,aufbau
 83e79b6e15	person
 478e544e3e	person
@@ -18,6 +19,7 @@ ad564621eb	aufbau
 9474fc2277	
 70f0a09642	
 091fa9022c	
+2c63de436b	sprache
 5bc42d4b8b	orient,arch
 ea5db5efbb	person
 5d75be7e6f	
@@ -41,12 +43,14 @@ b8882e952e	orient
 42092d54ce	hist
 1dad090f77	person
 7a5e66a653	arch,orient
+0fd1f374d9	aufbau
 335bf26fda	aufbau
 62c1db39d7	ethik,person
 7ebee1a9a1	person
 2488c0a1b7	sprache,aufbau
 caf7fb18a3	aufbau
 93c81750d0	
+ee5f7ea0f7	aufbau
 8421b71142	
 3ef44f33e0	
 d9554dc302	midrasch
@@ -63,10 +67,12 @@ a63d36d8c4
 c8816d8a4b	aufbau
 1dc887b840	aufbau,sprache
 ee8b4b3956	ethik
+7747852684	person,aufbau
 4df2b9cec1	ethik
 c66fb8f851	midrasch
 d1fd24b59a	person
 bfcb87de54	
+f40aa7cbac	person,ethik
 24eb550321	person
 46e5895922	person
 5939a26209	

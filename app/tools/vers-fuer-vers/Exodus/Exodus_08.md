@@ -1,6 +1,6 @@
 # Schemot 8 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt die Froschplage zu Ende (V. 1–11) und erzählt von zwei weiteren: den *kinnim*, Läusen oder Mücken (V. 12–15), und dem *arow*, wilden Tieren oder Fliegen (V. 16–28). Vieles geschieht hier zum ersten Mal. Der Pharao bittet Mose um Fürsprache und nennt dabei den Ewigen (V. 4). Seine Zauberer versagen und sprechen vom „Finger Gottes“ (V. 14–15). Israel wird ausdrücklich verschont (V. 18). Und der König beginnt zu verhandeln (V. 21–24), bricht aber zweimal sein Wort. Wie die Plagen aufgebaut sind und wie sich Natur und Wunder in ihnen verhalten, steht zu 7,14 und 7,17. In vielen Ausgaben beginnt das Kapitel vier Verse früher. Hier gilt die hebräische Zählung.
 
@@ -56,6 +56,7 @@ Wer eben erst sein Wort gebrochen hat, verdient keine Warnung (Cassuto). Dass �
   - Sandflöhe, die aus dem Boden kommen: So B. Jacob (bei Propp).
   - Vermittlung: Nach Luzzatto meinte das Wort zuerst ein ägyptisches Insekt. In Kanaan gab es dieses nicht, und so ging der Name auf die Laus über.
 - *Wurde der Staub wirklich zu Tieren?* So klingt der Text. Daʿat Mikra bietet daneben an, dass der Schlag Eier und Tiere im Boden weckte, die sich dann rasend vermehrten. Hoffmann denkt an etwas, das in Ägypten nicht üblich war, sonst hätten die Zauberer nicht so gestaunt.
+- *Klingt die Schöpfung an?* Grumet bejaht das auch hier (zum Grundgedanken siehe 7,5, zu den Fröschen 7,28). In Gen 1 entstehen Tiere nur auf Gottes Wort, und bei den ersten steht eigens *bara*, „erschaffen“ (Gen 1,21). Die Plage führt vor, welches Durcheinander herrschte, wenn Leben einfach von selbst aus dem Staub käme. Propp ist gegenüber solchen Bezügen zurückhaltend (siehe 7,28).
 
 **14 Die Zauberer versuchen, die *kinnim* „hinauszubringen“, und können es nicht.**
 Der Satz überrascht: Erst heißt es wie bisher, dass sie ebenso taten, dann, dass es misslang.
@@ -75,6 +76,7 @@ Sie bezeugen selbst, dass hier kein Zauber am Werk ist (Hoffmann). Damit scheide
   - Bewunderung: Daʿat Mikra denkt an feine Arbeit, wie auch der Himmel das Werk von Gottes Fingern heißt (Ps 8,4). Den Gott Israels bekennen sie noch nicht, aber es ist ein erster Schritt.
   - Eine Anspielung auf den Stab: Aarons Stab vertritt Gottes Hand (7,4–5.17). Propp führt das neben der Grundbedeutung an, dass eine übernatürliche Macht wirkt.
 - *Warum überzeugt das den Pharao nicht?* Daʿat Mikra vermutet, er habe das Wort auf ägyptische Götter bezogen. Nach Luzzatto glaubte er seinen Leuten nicht, oder er handelte gegen die eigene Einsicht. Ebenso bleibt er in 9,7 stur, obwohl er sich vom Wunder überzeugt hat.
+- *Warum verschwindet Aarons Stab nach dieser Plage?* Nach Grumet war er für die Zauberer da: Weil sie selbst mit Stäben auftraten (7,12), ließen sie sich auf den Wettstreit ein. Nun haben sie zugegeben, dass Aaron keiner von ihnen ist, und der Stab hat seinen Dienst getan. Bei den späteren Plagen sprechen Gottes Befehle an Mose nur noch von seinen Händen (9,8.22; 10,12.21); bei Hagel und Heuschrecken greift er dennoch zum Stab (9,23; 10,13).
 - *Zum Hintergrund:* In einem Brief aus Taanach las man früher „Finger der Aschera“ und hielt das für eine Parallele. Cassuto berichtet, dass die Lesung inzwischen aufgegeben ist.
 
 **16 Mose soll dem Pharao früh am Morgen am Wasser entgegentreten und die Forderung wiederholen.**
@@ -93,6 +95,7 @@ Die beiden Verben lauten im Hebräischen fast gleich, und die Strafe entspricht 
   - „Nicht einer blieb“ (V. 27) passt zu winzigen Tieren (Alter).
   - In Ps 78,45 „verderben“ auch die Frösche das Land. Der Psalm übertreibt (Luzzatto).
   - Die Plage bildet dann ein Paar mit den *kinnim* (Cassuto, Alter, Daʿat Mikra). Daʿat Mikra stellt beide Deutungen vor und merkt an, dass die zweite zu dieser Einteilung passt.
+- *Was hat diese Plage mit der Schöpfung zu tun?* Grumet denkt an Landtiere und achtet auf eine Lücke in Gen 1: Fische, Vögel und Menschen erhalten den Segen „seid fruchtbar und mehrt euch“ (1,22.28), die Landtiere nicht. Den Grund sieht er darin, dass sonst für den Menschen kein Platz bliebe. Der *arow* führt vor, was geschieht, wenn diese Grenze fällt.
 
 **18 An diesem Tag nimmt Gott das Land Goschen aus, „damit du erkennst, dass ich der Ewige bin inmitten des Landes“.**
 Eine Plage, die an einer Grenze haltmacht, kann kein Zufall sein. Gerade Fliegen waren in Ägypten alltäglich; erst die Ausnahme Goschens beweist, wer sie schickt (Hoffmann). Sarna nimmt den angesagten Zeitpunkt (V. 19) hinzu. Beides zeige, dass nicht irgendein Gott handelt, wie die Zauberer es noch offenließen, sondern der Gott Israels. „Inmitten des Landes“ heißt: Gott kümmert sich um das, was auf der Erde geschieht, und lenkt es (Luzzatto, ähnlich Cassuto und Daʿat Mikra). Hoffmann hört auch, dass er selbst in Ägypten ist, um zu strafen. Dass Israel in Goschen „steht“ und nicht „wohnt“, könnte andeuten, dass es dort nur auf den Aufbruch wartet (Daʿat Mikra).
@@ -100,6 +103,7 @@ Eine Plage, die an einer Grenze haltmacht, kann kein Zufall sein. Gerade Fliegen
   - Ja: So Ibn Esra (bei Luzzatto und Hoffmann). Verschont wurde Israel nur dort, wo es dasteht.
   - Nein: So die Rabbinen. Jakob ben Ascher (bei Luzzatto) hält Ibn Esra entgegen, dass Gott treffen und retten kann, wen er will. Nach Hoffmann verstand es sich bei Plagen, die Mose und Aaron selbst auslösten, von selbst: Sie wollten nicht die eigenen Leute schlagen. Der *arow* und die Viehseuche kommen ohne ihr Zutun, also muss es gesagt werden. Daʿat Mikra erinnert daran, dass der Bericht nicht bei jeder Plage alles wiederholt.
   - Der Text schweigt: Sarna stellt fest, dass Israels Verschonung nur bei fünf der zehn Plagen erwähnt wird, nämlich bei *arow*, Viehpest, Hagel, Finsternis und dem Tod der Erstgeborenen (8,18; 9,4.6; 9,26; 10,23; 11,7).
+  - Die Trennung gehört erst jetzt zum Plan: So Grumet. Als Absicht angekündigt wird sie nur bei den drei Plagen, die Gott ohne Mose und Aaron bringt, und jedes Mal mit demselben Verb: beim *arow* (8,18), bei der Viehpest (9,4) und beim Tod der Erstgeborenen (11,7). Israels Licht während der Finsternis (10,23) wird dagegen nur im Nachhinein berichtet. Ebenso steht es beim Hagel (9,26), den Grumet nicht nennt.
   - Kaum, wegen der Lage: Goschen lag nach Luzzatto am Rand Ägyptens und trank kein Nilwasser. Israeliten, die anderswo lebten, können Blut und Frösche aber miterlebt haben. Kitchen erklärt mit Hort auch die Ausnahme bei den Fliegen geographisch. Goschen lag im Wadi Tumilat, abseits der Bedingungen, unter denen sie sich im Niltal vermehrten. Ähnlich Sarna, der auf das Mittelmeerklima Goschens verweist.
 - *Was verrät der Name Goschen?* Ägyptisch ist er nach Sarna nicht nachgewiesen, sehr wahrscheinlich ist er semitisch. Er hänge wohl mit *gusch*, „Erdklumpen“, zusammen (Ijob 7,5), wie der Ortsname Gusch Chalaw in Galiläa. Ein Land Goschen gab es auch südlich von Hebron (Jos 10,41; 11,16) und eine Stadt dieses Namens in Juda (Jos 15,51). Zusammen mit Sukkot, Migdol und Baal-Zefon in derselben Gegend (12,37; 14,2) spreche das dafür, dass dort früh Semiten lebten. Ägyptische Texte bezeugen Semiten und andere Asiaten im Nordosten des Landes um 2250 und um 1700 v. Genau beschreibt keine Quelle, wo Goschen lag; die Hinweise zusammen führen Sarna wie Kitchen ins Wadi Tumilat.
 

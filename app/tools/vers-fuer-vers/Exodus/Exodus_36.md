@@ -1,6 +1,6 @@
 # Schemot 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mose übergibt den Handwerkern die Spenden, und das Volk bringt so viel, dass er es zurückhalten muss (V. 1–7). Dann beginnt die Arbeit. Zuerst entsteht das Zelt selbst: die Stoffbahnen und Decken (V. 8–19), das Gerüst aus Holz (V. 20–34), der Vorhang und der Türbehang (V. 35–38). Ab V. 8 folgt der Text eng Kap. 26. Was Maße und Wörter bedeuten, ist dort erklärt; hier geht es vor allem um die Unterschiede. Ein Merkmal des ganzen Berichts ist für Sarna die wiederkehrende Versicherung, dass alles genau nach Gottes Auftrag an Mose geschah (36,1; 38,22; oft in Kap. 39 und 40). Warum der Bau überhaupt zweimal beschrieben wird, steht in der Einleitung zu Kap. 35.
 
@@ -23,6 +23,7 @@ Erst ein ausdrückliches Verbot hält das Volk zurück, beinahe gegen seinen Wil
   - Die Tora schont das Vermögen Israels, und in der Wüste wäre ein nutzloser Schatz nur eine Last (Daʿat Mikra).
   - Wer in seinem Eifer weit über das Gebotene hinausgeht, kann das Gute in ein Vergehen verkehren (Daʿat Mikra).
   - Ein Tyrann bekommt nie genug, Gott dagegen setzt eine Grenze (Ramban bei Propp).
+  - Ungebremster Eifer hatte schon zum Kalb geführt. Deshalb gehört für Grumet auch der Spendenstopp zu den Grenzen, die Mose diesem Bau setzt (zu 35,2).
 - *Warum legte Gott nicht von Anfang an eine Menge fest?* Beim Manna hatte am Ende jeder genau genug (16,18). Hier sollte das Volk zeigen können, wie großzügig es ist. Vielleicht nennen die Anweisungen deshalb für die Cherubim oder die silbernen Sockel kein Gewicht, wohl aber für den Leuchter (25,39; Propp).
 - *Was geschah mit dem Rest?* Die Tora sagt es nicht. Bechor Schor vermutet, er sei in den Schatz des Heiligtums gekommen; Propp hält das für einleuchtend.
 - *Was lernt der Midrasch daraus?* Auf „keine Arbeit mehr“ folgt „das Volk hörte auf zu bringen“. Also gilt auch das Tragen von einem Bereich in den anderen als Arbeit und ist am Schabbat verboten (Daʿat Mikra).
@@ -32,6 +33,7 @@ Das entspricht 26,1–6. Jede Bahn misst 28 mal 4 Ellen. Je fünf werden zusamme
 - *Warum kommt das Zelt jetzt vor seinen Geräten?* In Kap. 25 standen Lade, Tisch und Leuchter am Anfang.
   - Der Befehl ordnet nach der Bedeutung, der Bau nach der Praxis: So Daʿat Mikra, Propp, Sarna und Leibtag. Die Lade ist die Hauptsache, weil Gott dort gegenwärtig ist. Sie ist zugleich das Zeichen des Bundes, auf den nach Sarna das ganze Vorhaben ausgerichtet ist. Beim Bauen braucht man aber erst den Raum und dann, was hineingehört. Leibtag verweist auf den bekannten Midrasch, nach dem Bezalel diese Reihenfolge einsah. Im Talmud (Berachot 55a, bei Sarna) fragt er Mose, wohin er die Geräte denn stellen solle, wenn noch kein Haus da ist. Mose staunt: Warst du vielleicht im Schatten Gottes, dass du das wusstest? Das spielt mit dem Namen Bezalel, *be-zel El*, „im Schatten Gottes“ (Raschis Fassung steht zu 38,22). Propp führt eine Parallele an: In Dtn 10,1–5 befiehlt Gott zuerst die Tafeln und dann die Lade, Mose aber macht zuerst die Lade. Auch der Bericht über Salomos Tempel (1 Kön 6) geht von außen nach innen.
   - Der Wechsel ist eine Frage des Stils: So Cassuto. Die Handwerker arbeiteten gleichzeitig, und aufgestellt wurde alles erst in Kap. 40. Die Tora liebt die gekreuzte Ordnung: erst Geräte und Zelt, dann Zelt und Geräte. Auch Propp sieht diese Spiegelung.
+  - In der Reihenfolge zeigt sich auch Moses Ungewissheit: So Grumet. Gott beginnt mit der Lade, von der aus er mit Israel in Verbindung bleiben will (25,22). Mose weiß noch nicht, ob es dazu kommt. Er hält sich an das, was praktisch zu tun ist, und führt genau aus, was ihm gesagt wurde.
 - *Warum heißt es erst „sie machten“ und dann „er machte“?* Gemeint ist jeder kundige Handwerker oder einfach „man machte“ (Alter, Daʿat Mikra, Propp). Dass Bezalel alles allein herstellte, folgt daraus nicht.
 - *Waren so kunstvolle Stoffe damals möglich?* Ja, sagt Kitchen. Schon das Schiff des ägyptischen Königs Sahure (Mitte des 3. Jahrtausends v.) trägt auf einer Darstellung ein Segel, das ganz mit Sternen und Rosetten bestickt ist. Weitere Beispiele stehen zu 35,23 und Kap. 26.
 

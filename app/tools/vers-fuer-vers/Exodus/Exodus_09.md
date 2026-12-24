@@ -1,6 +1,6 @@
 # Schemot 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt die fünfte bis siebte Plage: Viehpest (V. 1–7), Geschwüre (V. 8–12) und Hagel (V. 13–35). Wie die Plagen insgesamt geordnet sind, wird zu Kap. 7 besprochen. Hier wendet sich vieles. Zum ersten Mal sterben Tiere, dann auch Menschen. Die Zauberer verschwinden aus der Geschichte. Einige Ägypter nehmen Gottes Wort ernst, und der Pharao sagt erstmals: „Ich habe gesündigt.“ Zugleich heißt es nun, dass Gott selbst sein Herz festmacht. Schwierig sind vor allem drei Punkte: was sich ändert, wenn Gott selbst das Herz des Pharao festmacht, woher nach dem Tod „allen Viehs“ wieder Vieh kommt und warum die Tora mitten im Gespräch von Flachs und Gerste spricht.
 
@@ -34,6 +34,7 @@ Im Hebräischen klingen *dewer*, „Pest“, und *dawar*, „Sache“, zusammen:
   - Die Krankheit ist hitzig, darum stammt auch ihr Stoff aus dem heißen Ofen: So Hoffmann, ähnlich Alter.
   - Asche gleicht der kranken Haut: Propp verweist auf ein akkadisches Wort, das sowohl Asche als auch ein schuppiges Hautleiden bezeichnet.
   - Der Stoff bewirkt nichts: Luzzatto betont, dass der Wurf nur ein Zeichen ist. Durch die Handlung des Propheten wird sichtbar, dass Gott das Wunder will.
+  - Der gewöhnliche Lauf kehrt sich um: So Grumet. Ruß ist, was vom Verbrannten bleibt, und kann selbst nicht mehr brennen. Auf der Haut der Ägypter aber brennt er. Der Schöpfer gebietet also auch über die Richtung, in der die Dinge verlaufen.
   - Der Sinn bleibt offen: So Sarna, für den Stoff wie für die Handlung. Klar sei nur, warum der Pharao zusehen soll: Er soll merken, dass dies nicht die übliche Krankheit ist.
 - *Warum nehmen beide den Ruß, wirft ihn aber nur Mose?* Cassuto stellt sich vor, dass sie ihn in ein Gefäß taten, weil man nicht mit schwarzen Händen vor den König tritt. Hoffmann folgt Philo: Was auf der Erde beginnt, bewirkt Aaron, was vom Himmel kommt, Mose. Luzzatto vermutet, dass Mose von nun an selbst handelt, weil die Plagen Leib, Leben und Nahrung bedrohen. Propp denkt an Aarons künftiges Priesteramt, zu dem es schlecht passen würde, eine verunreinigende Hautkrankheit auszulösen.
 
@@ -53,6 +54,8 @@ Bisher hieß es, das Herz sei fest geworden oder der Pharao habe es schwer gemac
   - Gott nimmt ihm nur die Furcht: So Hoffmann. Wenn nicht einmal die Zauberer sich schützen können, hätte der Pharao aus bloßer Angst nachgeben müssen. Das wäre Zwang gewesen und keine Entscheidung. Gott lässt ihn darum die Folgen nicht sehen, und er kann weiter tun, was er ohnehin will. Gerade so bleibt seine Freiheit gewahrt.
   - Er deutet die Lage falsch: Das vermutet Daʿat Mikra. Der Ausschlag konnte ihm als natürliche Folge der Viehpest und der verwesenden Kadaver erscheinen. Nach dem gewöhnlichen Lauf der Dinge wäre er jetzt eingeknickt; dass er es nicht tut, ist Gottes Eingriff.
 - *Ändert sich hier wirklich etwas?* Daʿat Mikra sieht im Wortlaut eine Stütze für Maimonides: Erst sündigt der König aus eigenem Willen, dann wird ihm zur Strafe die Umkehr versagt. Propp bestreitet den Einschnitt. Gott hatte sein Eingreifen schon in 4,21 und 7,3 angekündigt und kann also von Anfang an beteiligt gewesen sein; neu ist nur, dass der Leser es erfährt. Auch nach Alter muss kein Gegensatz bestehen, denn Gott gilt der Bibel als letzte Ursache auch dessen, was Menschen aus eigenem Hochmut tun.
+- *Wie viel tut Gott überhaupt dazu?* Wenig, meint Grumet. Viermal ist das Herz des Pharao von selbst fest geworden (7,13.22; 8,15; 9,35), und viermal wird erzählt, dass Gott es festmacht (9,12; 10,20.27; 14,8; der Rückblick 11,10 zählt nicht mit). Er verstärkt also, was im König schon angelegt ist (vgl. 7,3).
+- *Warum trifft es gerade seinen freien Willen?* So wenig Gott nach Grumet eingreift, so bedeutsam ist es ihm: Er erkennt darin ein Maß für Maß. Entscheiden zu können, zeichnet den Menschen als Gottes Ebenbild aus. Der Pharao gebrauchte diese Gabe, um sie anderen zu nehmen. Nun wird sie ihm selbst genommen, und er wird zum Werkzeug, an dem andere lernen.
 
 **13 Mose soll dem Pharao früh am Morgen entgegentreten und wieder die Freilassung fordern.**
 Die Zauberer konnten nicht stehen, Mose stellt sich aufrecht vor den König (Cassuto). Anders als bei Blut und Ungeziefer heißt es nicht, dass der Pharao zum Wasser geht. Vielleicht ist das nur verkürzt, vielleicht hielten ihn die Folgen der Geschwüre im Haus (Daʿat Mikra).
@@ -98,6 +101,7 @@ Befohlen war die Hand, ausgestreckt wird der Stab: Gemeint ist die Hand, die ihn
 **24–25 Feuer lodert mitten im Hagel. Er erschlägt Mensch und Vieh auf dem Feld, trifft alles Kraut und zerbricht die Bäume.**
 Dreimal steht in V. 25 „Feld“, jedes Mal mit „alles“. Cassuto hört darin drei wuchtige Schläge. In V. 13–35 kommt „Hagel“ vierzehnmal und „Feld“ siebenmal vor.
 - *Feuer im Eis?* Cassuto denkt an gezackte Blitze. Naftali Herz Wessely, dem Luzzatto zustimmt, versteht ein Feuer, das von selbst brannte, ohne an etwas zu haften. So erklärt auch Sarna das Verb, das sonst nur in Ez 1,4 vorkommt: ein Feuer, das sich selbst nährt. Geschildert werde ein langes, wildes Unwetter mit ununterbrochenen Blitzen. Propp hält es für am wahrscheinlichsten, dass die Hagelstücke selbst brannten, will das aber nicht entscheiden. Hagel und Feuer gehören auch sonst zu Gottes Waffen, etwa in Jes 30,30. An einen Vulkanausbruch denkt Propp nicht.
+- *Was bedeutet die Verbindung von Feuer und Wasser?* Durch beides greift Gott schon in der Genesis ein, bei der Flut und in Sodom; hier kommt es zusammen (Grumet). Er verweist auf den Midrasch, in dem Rav das Wort *schamajim*, „Himmel“, aus *esch*, „Feuer“, und *majim*, „Wasser“, erklärt (Bereschit Rabba 4). So gelesen, stürzt der Himmel selbst in Stücken herab, als hielte niemand mehr die oberen Wasser von den unteren getrennt (Gen 1,6–7). Vielleicht bringt gerade das den Pharao zu seinem Geständnis in V. 27.
 - *Wieder „alles“?* Einiges bleibt für die Heuschrecken übrig (V. 32; 10,5). Cassuto versteht das Wort auch hier als Steigerung.
 
 **26 Nur in Goschen, wo Israel wohnt, fällt kein Hagel.**

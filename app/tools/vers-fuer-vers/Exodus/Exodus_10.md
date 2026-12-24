@@ -1,6 +1,6 @@
 # Schemot 10 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Es folgen die achte und die neunte Plage: Heuschrecken (V. 1–20) und Finsternis (V. 21–29). Der Aufbau der ganzen Reihe ist zu Kap. 7 beschrieben. In diesem Kapitel wird vor allem verhandelt. Die eigenen Höflinge drängen den Pharao zum Nachgeben, und er bietet zweimal etwas an: erst nur die Männer, dann alle Menschen ohne das Vieh. Mose geht auf keinen Handel ein. Nach Daʿat Mikra verlaufen dabei zwei Bewegungen gegeneinander: Das Herz des Königs wird immer härter, seine Zugeständnisse aber werden immer größer. Am Ende droht er Mose mit dem Tod, und das Gespräch scheint abgebrochen.
 
@@ -11,6 +11,8 @@ Zum ersten Mal erfährt Mose das unmittelbar vor einer Begegnung (Alter). Gott w
   - Der König glaubt nur, frei zu entscheiden: So Daʿat Mikra. In Wahrheit lenkt ihn hier die Vorsehung.
   - Die Härte schafft Raum für die Zeichen, von denen Israel noch seinen Kindern erzählen soll: So Hoffmann. Die Deutungen der Verstockung insgesamt stehen zu 4,21 und 7,3.
 - *Warum geben die Diener dann in V. 7 nach?* Propp bemerkt eine kleine Unstimmigkeit. Hoffmann löst sie: Ihr Herz ist schwer, denn an das gebrochene Versprechen erinnert keiner von ihnen. Furchtlos wie der König sind sie aber nicht.
+- *Warum will Gott nicht, dass der König rasch nachgibt?* Grumet unterscheidet zwei Ziele. Um Israel freizubekommen, brauchte Gott die Plagen nicht; den Zeitpunkt der Befreiung bestimmt er selbst. Sie sollen vielmehr alle Welt lehren, wer der Ewige ist (9,16; 10,2; siehe 7,5). Hätte der Pharao früh aufgegeben, wäre diese Lehre abgebrochen.
+- *Warum „Komm“ und nicht „Geh“?* Siehe zu 7,26.
 
 **2 Israel soll Kindern und Enkeln davon erzählen und erkennen, „dass ich der Ewige bin“.**
 In 9,16 sollte die ganze Erde von Gott hören. Jetzt geht es um die Erziehung des eigenen Volkes, dessen Ursprungsgeschichte der Auszug ist (Alter, ähnlich Sarna). Die Anrede geht von Mose auf ganz Israel über (Cassuto, Daʿat Mikra). Sarna zeigt es an den Verben: „Erzähle“ steht in der Einzahl, „ihr sollt erkennen“ in der Mehrzahl. Mose vertritt das Volk, dem die Worte eigentlich gelten. Propp meint, sie erreiche damit auch die späteren Leser.
@@ -62,6 +64,7 @@ Gott treibt den Wind; Moses Stab hat keine eigene Kraft (Daʿat Mikra, Propp). D
 **14–15 Die Heuschrecken bedecken ganz Ägypten, das Land wird dunkel, und nichts Grünes bleibt.**
 „Ganz“ und „alles“ stehen in diesen beiden Versen siebenmal. Ein alter Hörer musste das nicht für übertrieben halten, denn er wusste, was ein großer Schwarm anrichtet (Alter). Sarna spricht von kühner Übertreibung, die das Ausmaß fühlbar macht. „Das Land wurde dunkel“ leitet zur nächsten Plage über (Cassuto, Daʿat Mikra, Alter). Luzzatto zitiert den Reisenden Forskål, der 1761 in Ägypten einen Schwarm sah, der von fern wie Rauch wirkte.
 - *Nie zuvor und nie wieder?* Auch Joel 2,2 spricht so von einer Heuschreckenplage. Luzzatto und Cassuto verstehen deshalb eine übliche Steigerung; dass die Tora hier die Zukunft vorhersagen will, hält Luzzatto für unwahrscheinlich. Hoffmann folgt Ramban: An der ungewöhnlichen Größe sollte man Gottes Hand erkennen, und auch Joels Schwarm kam von Gott.
+- *Klingt die Schöpfung an?* In Gen 1,29–30 teilt Gott das Grün der Erde Menschen und Tieren gemeinsam als Nahrung zu. Die Heuschrecken lassen den anderen nichts übrig. Für Grumet zeigt das, wie sehr das Zusammenleben der Geschöpfe davon abhängt, dass der Schöpfer ihnen Grenzen setzt.
 
 **16–17 Eilig ruft der Pharao Mose und Aaron: „Ich habe gegen den Ewigen, euren Gott, und gegen euch gesündigt. Vergib nur dieses Mal und nehmt diesen Tod von mir!“**
 Sein Bekenntnis geht weiter als in 9,27, denn er gibt auch das Unrecht an Mose und Aaron zu, die er hatte hinauswerfen lassen (Cassuto, Hoffmann, Daʿat Mikra). Vom befehlsgewohnten Ton ist nichts geblieben, er bittet hastig und in knappen Worten (Alter). Ein Versprechen, Israel ziehen zu lassen, fehlt diesmal (Daʿat Mikra).
@@ -91,6 +94,7 @@ Dass der Stab hier fehlt, kann eine Verkürzung sein (Hoffmann). Daʿat Mikra er
 - *Trifft die Plage einen Gott Ägyptens?* Cassuto bejaht das: Der höchste Gott, die Sonne, kann seinen Verehrern nicht leuchten. Sarna erklärt, was das für Ägypter bedeutete. Jeder Sonnenaufgang galt als Sieg über Apophis, den Dämon der Finsternis. Blieb er drei Tage aus, musste das Schlimmste ahnen lassen. Auch Ezechiel droht einem Pharao damit, dass Sonne und Mond über seinem Land dunkel werden (Ez 32,7–8; bei Sarna). Kitchen erinnert daran, dass der Pharao „Sohn des Re“ hieß. Er mahnt aber zur Vorsicht, denn die Erzählung selbst betont solche Polemik nicht. Propp ergänzt, dass Fürsten in Kanaan den Pharao in ihren Briefen „meine Sonne“ nannten.
 - *Zum Hintergrund:* Eine ägyptische Erzählung aus späterer Zeit lässt den Himmel beim Wettstreit von Zauberern drei Tage dunkel werden. Schon die „Prophezeiung des Neferti“ kündigt an, dass Re sich den Menschen entzieht. Und im Gilgamesch-Epos steht über die Flut fast wörtlich derselbe Satz wie hier: Keiner sah seinen Bruder (Propp).
 - *Was bedeutet das Dunkel?* Es bereitet auf die letzte Plage vor. Dort trennt der Tod Ägypten von Israel, hier das Licht (Alter, ähnlich Daʿat Mikra). Finsternis ist in der Bibel auch das Los der Toten und der Gefangenen (Propp).
+  - Die Welt fällt hinter den ersten Schöpfungstag zurück: So Grumet. Damals schied Gott Licht und Finsternis (Gen 1,4); hier ist zu sehen, was ohne diese Scheidung wäre. Ähnlich Alter (zu 7,28).
 - *Warum drei Tage?* Sarna sieht eine Entsprechung zu den drei Tagen Weg, die der Pharao Israel für den Gottesdienst immer wieder verweigert hat.
 
 **24 Der Pharao bietet an: „Geht, auch eure Kinder dürfen mit. Nur Schafe und Rinder bleiben hier.“**

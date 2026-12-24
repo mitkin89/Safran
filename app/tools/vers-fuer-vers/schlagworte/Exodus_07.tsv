@@ -13,6 +13,7 @@ e7565895ee
 24a4b0cce0	ethik
 9037614b17	ethik
 5f6e6f1ff7	ethik
+5852e18d0d	ethik
 a7bb4a5374	sprache,wunder
 457933bd4d	
 17ee2b868e	
@@ -24,6 +25,7 @@ af80578055	ethik
 a4f69f2a59	
 bcf1367ace	ethik
 c8580be9fc	ethik
+3023aa216c	ethik,aufbau
 463c0f69d3	orient
 b216721091	aufbau
 16a883393e	hist
@@ -33,6 +35,7 @@ eeb02d88c3	sprache
 5b6db7e05c	sprache
 ee817c776d	sprache,orient
 79b16c93e7	
+623780447e	orient,aufbau
 8194d5ed77	
 74e14ba2bc	
 698d9550b8	
@@ -49,6 +52,7 @@ c0ad2894b3	orient,midrasch,wunder
 2881b09ba4	
 68aa97829b	hist
 760cc93383	sprache
+a336326396	orient
 628e879d38	aufbau
 99ff7a73b1	aufbau
 ca026db162	aufbau
@@ -57,12 +61,14 @@ ca026db162	aufbau
 33d2a642b8	aufbau
 cdf13cc83b	aufbau
 1a0b67d80e	aufbau
+cad4c6ac90	aufbau
 bd9f1a5732	aufbau
 f4f21857bd	aufbau
 9511b67fcc	aufbau
 468f4eb2b2	aufbau
 6a42d00141	aufbau
 5375d57669	aufbau
+bff9a4e3d5	aufbau
 db8dc138cb	tradition
 8ec268ca1a	tradition,aufbau
 c8d991fc10	tradition
@@ -75,9 +81,11 @@ ea714aea61
 1b7c43f448	
 b0040d88bb	orient
 2d31fe8032	
+80bc58c51b	aufbau
 dd92679867	aufbau
 1972bcc8dc	
 119264805d	midrasch,ethik
+7cd7bd609b	aufbau
 65c1e3c234	
 7164b0dd7d	wunder
 19b6de8a58	wunder
@@ -103,6 +111,7 @@ de1dfb2fbc	sprache
 43f848c915	
 b58eea54c1	
 2fc79e9340	orient
+c93187f347	ethik
 ac3baa0287	aufbau
 bf67203279	
 d2504c194b	
@@ -119,6 +128,7 @@ a7dab918ca	aufbau
 5e6f2a8d81	
 8d6d839125	
 c1114a77ac	
+2b9bd30135	sprache
 7155aedd85	
 9c89b7bc9a	orient
 96909fb406	wunder
@@ -126,5 +136,6 @@ c1114a77ac
 172f42827a	
 69688221f0	aufbau
 043a2684c8	aufbau
+7bef94601a	aufbau
 54ad0730e6	aufbau
 32e8987343	midrasch

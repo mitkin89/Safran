@@ -17,6 +17,7 @@ a2627ab998
 32964ff4ae	
 0980b7f18f	
 d466f7a11e	
+ecdd22ead6	ethik
 d81c08150a	ethik,frage
 2705c69de2	sprache,ethik
 517a632966	ethik,frage
@@ -25,6 +26,7 @@ a1dfd75db0	ethik
 e8065ece1b	ethik
 033a4d067f	ethik
 822f446110	ethik
+9e6d9e37d7	sprache,ethik
 2ca1ef5e13	sprache
 b745808c1c	wunder
 a4c271d893	ethik
@@ -39,6 +41,7 @@ c110df84fa	aufbau
 0b63148825	
 1b9d025c54	
 7cc62a281b	
+733e35a798	person
 d88b5defb0	ethik
 047521d860	
 21da1d2aa6	kult
@@ -48,6 +51,7 @@ ab3025f5eb	kult
 ac849b28c2	aufbau
 ebb6a0a47f	aufbau
 af452a0319	
+afefd4faa7	person
 ab182c92af	
 d72042c0a8	aufbau
 859d11a334	kult,aufbau
@@ -75,6 +79,8 @@ c12ef8b184
 21b62bb259	wunder
 0cc42b5f4f	ethik
 436af44e14	wunder,ethik
+fe04bf0d6a	person
+a82ba5b30c	ethik
 208d3434bd	ethik
 ae3720d4e6	
 f684fc2f7f	
@@ -97,11 +103,14 @@ c5654c9e22	halacha
 c60f000681	ethik
 1b69ed6216	
 73351553f9	
+38ec55028d	halacha
 71edf92a9f	ethik,aufbau
 3107418dd2	halacha
+9528d4ae9e	ethik,halacha
 0716150260	sprache
 03d6074922	
 a43511aa0c	sprache
+e8e1a55617	aufbau
 4b2eb2af34	kult
 8b752408ff	aufbau
 f9124beda6	
@@ -109,6 +118,7 @@ f9124beda6
 c8bfbca70a	hist
 20b53e74d9	wunder
 96e693e42f	sprache
+4b8debdc8e	kult
 55263d3ab9	
 9ee5d010b9	ethik
 6453f6a14b	tradition

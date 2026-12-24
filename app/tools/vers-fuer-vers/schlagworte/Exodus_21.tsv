@@ -1,4 +1,15 @@
 90836a67fb	aufbau
+39650bbf88	aufbau
+6a703f9be2	aufbau
+70cf809304	aufbau
+00aae7b8b3	
+9915de7d83	
+2ab0c70406	
+457a0449a1	
+bc5b6b6f0d	
+5fe3b26228	ethik
+04df5f1681	aufbau
+a2fddb8c91	aufbau
 4bf3c9e881	sprache
 cc90402c12	ethik
 0b99c44596	
@@ -17,8 +28,10 @@ fe5bd1b4e3	aufbau,orient
 56ae1b01ce	ethik,orient
 1053019364	orient,ethik
 1c464c2a46	halacha,orient
+9af421ca83	ethik,halacha,frage
 486ed68140	ethik
 60183f9f47	ethik,orient
+a08770e972	ethik,halacha
 e132765225	sprache
 adb407c66c	
 3491f3bf4d	orient
@@ -63,6 +76,7 @@ f400141804
 660a03cc33	
 37ca4ef541	
 e26a6ecd46	halacha
+67ae9510d3	hist,ethik
 1b64609803	arch,orient
 6557f2091e	ethik
 2efcb04d92	text
@@ -171,6 +185,7 @@ b59c1eb31e	ethik,frage
 ef997f2a94	
 7d39b7addb	
 ccfd19f0ff	
+b56c2552e9	ethik
 7488a9f276	halacha
 1fdb989523	orient
 4881b3e991	halacha
