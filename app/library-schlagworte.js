@@ -74,6 +74,48 @@ function create(host) {
   function open() { syncButton(); $('#vfvPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#vfvPanel').hidden) render(); }
   const toggle = k => { if (f.tags.has(k)) f.tags.delete(k); else f.tags.add(k); render(); };
+  // ---------- Im Kommentar „Vers für Vers“ selbst: Schlagworte an jedem Absatz, darüber eine Leiste zum Eingrenzen ----------
+  const inCmt = new Set(), norm = s => s.replace(/^[\s•◦–·]+/, '').replace(/\s+/g, ' ').trim();
+  function split(ct) { // Absätze sind durch <br> getrennt; je Absatz ein eigenes Element, damit man ihn ausblenden kann
+    if (ct.querySelector('.vfSeg')) return [...ct.querySelectorAll('.vfSeg')];
+    const segs = []; let cur = null, ended = false;
+    for (const n of [...ct.childNodes]) {
+      const br = n.nodeName === 'BR';
+      if (!cur || (ended && !br)) { cur = document.createElement('span'); cur.className = 'vfSeg'; ct.insertBefore(cur, n); segs.push(cur); ended = false; }
+      if (br) ended = true; cur.appendChild(n);
+    }
+    return segs;
+  }
+  function decorate() {
+    const box = host.$$('#cmtBody .cmt').find(x => x.dataset.n.startsWith('Vers für Vers')); if (!box || !available()) return;
+    if (!data()) { load().then(decorate).catch(() => {}); return; }
+    const D = data(), vs = (D.books[title()] || {})[chapOf()]; if (!vs) return;
+    const by = new Map(vs.flatMap(x => x[4]).map(u => [norm(plain(u[1])), u])), cts = [...box.querySelectorAll('.ct')].map(ct => {
+      const segs = split(ct).map(el => { if (el.vfUnit === undefined) { el.vfUnit = by.get(norm(el.textContent)) || null; if (el.vfUnit) { const at = el.querySelector('br'), g = document.createElement('span'); g.innerHTML = el.vfUnit[2].map(k => ` <button type="button" class="vfTag" data-k="${k}" title="${esc(t('Nach diesem Schlagwort filtern'))}">${esc(t(D.tags[k][1]))}</button>`).join(''); el.insertBefore(g, at); } } return el; });
+      return { ct, segs };
+    });
+    const units = cts.flatMap(c => c.segs.map(s => s.vfUnit).filter(Boolean)), cnt = D.tags.map((_, k) => units.filter(u => u[2].includes(k)).length);
+    if (!units.length) return;
+    let bar = box.querySelector('.vfCmtBar'); if (!bar) { bar = document.createElement('div'); bar.className = 'vfCmtBar'; box.querySelector('h4').after(bar); }
+    // Gilt ein Schlagwort im neuen Vers nicht, steht dort alles; die Wahl bleibt für die folgenden Verse erhalten
+    const on = new Set([...inCmt].filter(k => cnt[k])), flt = { tags: on, name: -1, q: '' };
+    bar.innerHTML = D.tags.map((g, k) => cnt[k] ? `<button type="button" class="vfTag" data-k="${k}" aria-pressed="${on.has(k)}">${esc(t(g[1]))} ${cnt[k]}</button>` : '').join(' ')
+      + (on.size ? ` <button type="button" class="vfTag" data-act="off">${esc(t('Alles zeigen'))}</button>` : '') + ` <button type="button" class="vfTag" data-act="all">${esc(t('In allen Kapiteln suchen'))}</button>`;
+    for (const { ct, segs } of cts) {
+      const us = segs.map(s => s.vfUnit).filter(Boolean), got = on.size ? pick(us, flt) : null, keep = got && new Set(got.out.map(x => x[0]));
+      for (const s of segs) s.hidden = !!got && !(s.vfUnit ? keep.has(s.vfUnit) : got.n && s.querySelector('b'));
+      const seg = ct.closest('.cmtSegment') || ct; seg.hidden = !!got && !got.n;
+      const vh = seg.previousElementSibling; if (vh && vh.classList.contains('cvn')) vh.hidden = seg.hidden;
+    }
+  }
+  document.addEventListener('safran:commentary', decorate);
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('#cmtBody .vfTag'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    if (b.dataset.act === 'all') { f.tags = new Set(inCmt); f.name = -1; f.q = ''; $('#vfFilter').value = ''; all = true; open(); return; }
+    if (b.dataset.act === 'off') inCmt.clear(); else { const k = +b.dataset.k; if (inCmt.has(k)) inCmt.delete(k); else inCmt.add(k); }
+    decorate();
+  }, true);
   if ($('#vfvPanel')) {
     const close = () => { $('#vfvPanel').hidden = true; };
     $('#vfBtn').onclick = () => { if ($('#vfvPanel').hidden) open(); else close(); };

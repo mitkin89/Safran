@@ -2490,6 +2490,8 @@
     "Schlagworte · alle Kapitel": "Subjects · all chapters",
     "Alle Kapitel": "All chapters",
     "Alle Ausleger": "All commentators",
+    "In allen Kapiteln suchen": "Search all chapters",
+    "Alles zeigen": "Show everything",
     "Ausleger": "Commentator",
     "Zum Vers": "Go to the verse",
     "Nach diesem Schlagwort filtern": "Filter by this subject",

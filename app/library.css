@@ -3840,8 +3840,11 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #vfBody .vfU.l1::before { content: "•"; position: absolute; inset-inline-start: 0; }
 #vfBody .vfU.l2::before { content: "◦"; position: absolute; inset-inline-start: 1.2em; }
 #vfBody .vfU.ctx { color: var(--muted); }
-#vfBody .vfTag { font-size: 11px; padding: 0 6px; border: 1px solid var(--line); border-radius: 9px; background: none; color: var(--muted); cursor: pointer; }
-#vfBody .vfTag:hover { color: var(--accent, #6aa0ff); border-color: currentColor; }
+#vfBody .vfTag, #cmtBody .vfTag { font-size: 11px; padding: 0 6px; border: 1px solid var(--line); border-radius: 9px; background: none; color: var(--muted); cursor: pointer; }
+#cmtBody .vfCmtBar { margin: 2px 0 10px; line-height: 1.9; }
+#cmtBody .vfTag[aria-pressed="true"] { color: var(--accent, #6aa0ff); border-color: currentColor; font-weight: 600; }
+#cmtBody [hidden] { display: none; }
+#vfBody .vfTag:hover, #cmtBody .vfTag:hover { color: var(--accent, #6aa0ff); border-color: currentColor; }
 #apBody .abGoOv { cursor: pointer; color: var(--accent, #6aa0ff); }
 #wcBody .dahpnSec .dahpnKom { margin: 4px 0 2px; }
 #wcBody .dahpnSec .dahpnKom > summary { cursor: pointer; font-size: 13px; color: var(--muted); }
