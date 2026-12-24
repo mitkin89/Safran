@@ -1,0 +1,30 @@
+mp	1	13:2	7	חטאת	ו חס		Num 5,6; 2 Kön 13,2; Jer 50,20; Ez 18,14	sicher	suche.py findet חַטֹּאת nur 4mal; Zahl deutlich ו
+mp	1	13:4	1	ויחל	ד		Ex 32,11; 1 Kön 13,6; 2 Kön 13,4; Jer 26,19	sicher	וַיְחַל „besänftigte“
+mp	1	13:5	13,14	כתמול שלשום	ג בנבי		Jos 4,18; 1 Sam 21,6; 2 Kön 13,5	sicher	mm unten
+mp	1	13:6	1	אך	יב			unsicher	Kringel nur über אך; suche.py: 15 in Könige, אך לא 8
+mp	1	13:6	8,9	החטי	ב חס		2 Kön 13,6; Jer 32,35	sicher	rechts am Rand
+mp	1	13:6	8,9	החטי	החטיא ק			sicher	links; Kringel gemeinsam mit der vorigen Note
+mp	1	13:6	16	עמדה	ד		Gen 30,9; 2 Kön 13,6; Ps 26,12; Koh 2,9	sicher	
+mp	1	13:7	5	עם	יז		Num 23,9; Num 23,24; Dtn 4,33; Ri 9,36; Ri 9,37; 2 Kön 13,7; 2 Kön 15,10; Jes 42,6; Ez 33,31; Joel 2,16; Ps 18,44; Ps 62,9; Ps 72,4; Spr 14,28; Ijob 34,20; Est 3,8; 1 Chr 17,21	sicher	mit Qamets; mm unten
+mp	1	13:7	21	לדש	ב חד חס וחד מל		2 Kön 13,7; Hos 10,11	sicher	„וח מל“ geschrieben; Hos 10,11 לדוש
+mp	2	13:8	8	הלוא	יז מל בסיפ			sicher	suche.py: 20 plene in Könige; Note im Zwischenraum
+mp	2	13:9	5,6	ויקברהו בשמרון	ל			sicher	
+mp	2	13:10	8,9	מלך יהואש	ל			unsicher	Kringel über מלך und vor יהואש; suche.py: auch 2 Kön 12,2
+mp	2	13:11	1,2	ויעשה הרע	ג		1 Kön 16,25; 2 Kön 3,2; 2 Kön 13,11	sicher	ויעשה plene in Könige 3mal; die Verbindung mit הרע unmittelbar nur 3,2 und 13,11
+mp	2	13:11	17	הלך	ל בסו פס	einmal so am Versende		sicher	
+mp	2	13:13	2	יואש	יו			sicher	wie 12,20
+mp	2	13:13	6	ישב	יה	15mal	Gen 13,12 (2mal); Gen 19,29; Ri 5,17; 1 Sam 27,7; 1 Sam 27,11; 2 Sam 7,1; 1 Kön 1,46; 1 Kön 2,12; 1 Kön 11,16; 2 Kön 13,13; Jer 2,6; Ps 47,9; 1 Chr 5,9; 1 Chr 17,1	sicher	ה wie ח; verkleckst; יָשַׁב zählt 15
+mp	2	13:14	10	יואש	יו			unsicher	Punkte blaß, kein deutlicher Kringel
+mp	3	13:15	7,8	ויקח אליו	ל			sicher	Kringel tief zwischen den Wörtern
+mp	3	13:17	2	פתח	ד		Sach 11,1; Spr 31,8; Spr 31,9; 2 Kön 13,17	sicher	Imperativ פְּתַח; mm oben
+mp	3	13:17	5	ויפתח	ל	einmal mit Qamets		sicher	unter dem ל ein Qamets
+mp	3	13:17	8	ירה	ל			sicher	
+mp	3	13:17	9	ויור	ל			unsicher	kein sicherer Kringel in der Zeile (Tintenrest über ויור); ebenso einmalig wäre חץ תשועה
+mp	3	13:17	17	והכית	ה בטע		Ex 17,6; Dtn 20,13; Ri 6,16; 1 Sam 23,2; 2 Kön 13,17	sicher	Kringel über dem Wort
+mp	3	13:17	22	כלה	ט כת ה		1 Sam 3,12; 2 Kön 13,17; 2 Kön 13,19; Ps 59,14 (2mal); Ps 74,11; Esra 9,14; 2 Chr 24,10; 2 Chr 31,1	sicher	im Zwischenraum rechts; ה wie ח; mm oben
+mp	3	13:19	16	כלה	ט כת ה		1 Sam 3,12; 2 Kön 13,17; 2 Kön 13,19; Ps 59,14 (2mal); Ps 74,11; Esra 9,14; 2 Chr 24,10; 2 Chr 31,1	sicher	links; ה wie ח
+mp	3	13:21	1	ויהי	ט בטע בסיפ	9mal mit diesem Akzent (Gerschajim) im Buch	1 Kön 3,18; 1 Kön 5,21; 1 Kön 12,2; 1 Kön 12,20; 1 Kön 16,18; 2 Kön 5,8; 2 Kön 10,25; 2 Kön 13,21; 2 Kön 18,9	sicher	
+mm	oben	13:17	22	כלה	כלה ט כת ה וסימנהון אקים אל עלי באפק עד כלה או הכית את ארם את אפרים ומנשה כלה בחמה שנים בפסוקה מקרב חיקך הלוא תאנף בנו וישליכו לארון לכלא הפשע		כלה ט כת ה | אקים אל עלי = 1 Sam 3,12 | באפק עד כלה = 2 Kön 13,17 | או הכית את ארם = 2 Kön 13,19 | את אפרים ומנשה = 2 Chr 31,1 | כלה בחמה שנים בפסוקה = Ps 59,14; Ps 59,14 | מקרב חיקך = Ps 74,11 | הלוא תאנף בנו = Esra 9,14 | וישליכו לארון = 2 Chr 24,10 | לכלא הפשע = Dan 9,24	sicher	Tintenflecke bei עד כלה und תאנף; אדם statt ארם und עלו statt עלי möglich; nach לכלא הפשע evtl. noch „בו“; ohne Dan 9,24 (mit א) neun
+mm	oben	13:17	2	פתח	פתח ד וסימנהון פתח החלון קדמה פתח לבנון דלתיך פתח פיך לאלם שפט צדק		פתח ד | פתח החלון קדמה = 2 Kön 13,17 | פתח לבנון דלתיך = Sach 11,1 | פתח פיך לאלם = Spr 31,8 | שפט צדק = Spr 31,9	sicher	
+mm	unten	13:5	13,14	כתמול שלשום	כתמול שלשום ג בנביא וסימנהון וישבו מי הירדן כי אם אשה עצורה ויתן יהוה		כתמול שלשום ג בנביא | וישבו מי הירדן = Jos 4,18 | כי אם אשה עצורה = 1 Sam 21,6 | ויתן יהוה = 2 Kön 13,5	sicher	מי הירדן zusammengeschrieben
+mm	unten	13:7	5	עם	עם יז הן הן השמע יורד ויורדים ליהואחז לפדות כד דברי ימים ודתיהם אספו תפלטני ואצרך בטחו בו אליך ויכהו ישפט עמך יגעשו הדרת מלך וכל אתנח וסוף פסוק דכותהון		עם יז | הן הן = Num 23,9; Num 23,24 | השמע = Dtn 4,33 | יורד ויורדים = Ri 9,36; Ri 9,37 | ליהואחז = 2 Kön 13,7 | לפדות דברי ימים = 1 Chr 17,21 | ודתיהם = Est 3,8 | אספו = Joel 2,16 | תפלטני = Ps 18,44 | ואצרך = Jes 42,6 | בטחו בו = Ps 62,9 | אליך = Ez 33,31 | ויכהו = 2 Kön 15,10 | ישפט עמך = Ps 72,4 | יגעשו = Ijob 34,20 | הדרת מלך = Spr 14,28	unsicher	unsicher nur: „לפדות כד“ (blaß; Buchstaben nach לפדו) und ודתיהם (geschrieben eher ודייכיהם); ואצרך steht auch Jes 49,8 (dort Zaqef)

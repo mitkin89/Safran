@@ -1,47 +1,776 @@
-{"mp":[
-{"stelle": "40:41", "woerter": [12], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Einmalig ist die Form mit Qamets."},
-{"stelle": "40:42", "woerter": [3], "note": "ה", "de": "Fünfmal.", "belege": ["Lev 7:37", "Num 7:87", "2Sam 24:22", "Ezek 40:42", "2Chr 29:35"], "bemerkung": "Gezählt ist die Form mit Qamets; die Stellen nennt die Masora magna auf der vorigen Seite."},
-{"stelle": "40:42", "woerter": [18], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Einmalig ist das Wort in dieser Punktierung."},
-{"stelle": "40:42", "woerter": [26], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:43", "woerter": [1], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:43", "woerter": [4], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:43", "woerter": [11], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:44", "woerter": [1], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:44", "woerter": [5], "note": "ה", "de": "Fünfmal.", "belege": ["2Sam 19:36", "Ezek 40:44", "Ps 68:26", "Ps 87:7", "Eccl 2:8"], "bemerkung": "Gezählt ist das Wort in der Bedeutung „Sänger“, mit und ohne Waw davor."},
-{"stelle": "40:44", "woerter": [8, 9], "note": "ח", "de": "Achtmal.", "belege": ["Exod 28:26", "Exod 39:19", "Jer 36:23", "Ezek 8:14", "Ezek 40:44", "Ezek 41:12", "Ezek 42:13", "Ezek 47:16"]},
-{"stelle": "40:44", "woerter": [13], "note": "ט", "de": "Neunmal.", "belege": ["Gen 9:23", "Exod 25:20", "Exod 37:9", "2Chr 3:13", "Ezek 1:8", "Ezek 1:11", "Ezek 8:16", "Ezek 40:44", "Ps 34:6"]},
-{"stelle": "40:44", "woerter": [23], "note": "ל חס", "de": "Einmalig, und defektiv geschrieben.", "belege": []},
-{"stelle": "40:45", "woerter": [1], "note": "ס כד", "de": "Seder 24: Hier beginnt ein Leseabschnitt.", "belege": []},
-{"stelle": "40:45", "woerter": [7, 8], "note": "ז", "de": "Siebenmal.", "belege": ["Ezek 40:24", "Ezek 40:27", "Ezek 40:44", "Ezek 40:45", "Ezek 42:12"]},
-{"stelle": "40:46", "woerter": [4, 5], "note": "ו", "de": "Sechsmal.", "belege": ["Ezek 40:20", "Ezek 40:44", "Ezek 40:46", "Ezek 41:11", "Ezek 42:1", "Ezek 42:11"], "bemerkung": "In Ez 40,44 ist das zweite Wort defektiv geschrieben."},
-{"stelle": "40:46", "woerter": [13], "note": "ג", "de": "Dreimal.", "belege": [], "bemerkung": "Gezählt ist die Form mit Tsere, mit und ohne Artikel (Dtn 20,3; Ez 40,46; 45,4); siehe die Masora magna auf der vorigen Seite."},
-{"stelle": "40:47", "woerter": [10], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "40:47", "woerter": [11], "note": "ב", "de": "Zweimal.", "belege": ["1Kgs 13:5", "Ezek 40:47"]},
-{"stelle": "40:48", "woerter": [1], "note": "ב חס", "de": "Zweimal defektiv.", "belege": ["Ezek 40:48", "Ezek 42:1"]},
-{"stelle": "40:48", "woerter": [6], "note": "ל חס באלמ", "de": "Einmalig, und defektiv geschrieben [ … ].", "belege": [], "unsicher": true, "bemerkung": "Das letzte Wort ist abgekürzt und nicht sicher aufzulösen. Gemeint ist die Schreibung von איל (Pfeiler) ohne Jod.", "status": "partial"},
-{"stelle": "40:49", "woerter": [9], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Einmalig ist die Form mit Patach unter dem Bet; mit Schwa steht sie in Ez 40,22."},
-{"stelle": "40:49", "woerter": [13], "note": "יא חס", "de": "Elfmal defektiv.", "belege": [], "unsicher": true, "bemerkung": "Die Zahl passt nicht: Im Bibeltext finden sich 13 defektive Schreibungen von עמודים (Säulen)."},
-{"stelle": "41:1", "woerter": [15, 16], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:3", "woerter": [4, 5], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:4", "woerter": [9, 10, 11], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:6", "woerter": [1, 2, 3, 4], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:6", "woerter": [5], "note": "ח מל", "de": "Achtmal plene.", "belege": ["Num 22:32", "Deut 16:16", "Deut 19:2", "Ezek 41:6", "Ezek 41:22", "Prov 30:15", "Prov 30:21", "Job 33:29"], "bemerkung": "Acht Stellen sind es ohne die Chronik, Ester und Daniel, wo das Wort stets plene steht. Das Zahlzeichen kann auch He sein: Fünf Stellen stehen in Tora und Propheten."},
-{"stelle": "41:6", "woerter": [16], "note": "ב", "de": "Zweimal.", "belege": ["Ezek 41:6"], "bemerkung": "Beide Stellen stehen in diesem Vers."},
-{"stelle": "41:7", "woerter": [1], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:7", "woerter": [2], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:7", "woerter": [7, 8], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:7", "woerter": [24], "note": "ב מל", "de": "Zweimal plene.", "belege": [], "bemerkung": "Gezählt ist das Wort mit verschiedenen Vorsilben (Ri 7,19; Ez 41,7)."},
-{"stelle": "41:8", "woerter": [6], "note": "מוסדות ק", "de": "Zu lesen (Qere): „מוסדות“.", "belege": []},
-{"stelle": "41:8", "woerter": [13], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:9", "woerter": [10], "note": "ל", "de": "Einmalig.", "belege": []},
-{"stelle": "41:11", "woerter": [1], "note": "ה", "de": "Fünfmal.", "belege": ["Gen 6:16", "Lev 8:35", "Ezek 41:11", "2Chr 4:22"], "bemerkung": "In Ez 41,11 steht das Wort zweimal; siehe die Masora magna."},
-{"stelle": "41:11", "woerter": [3], "note": "ל", "de": "Einmalig.", "belege": [], "bemerkung": "Einmalig ist das Wort in dieser Punktierung."},
-{"stelle": "41:11", "woerter": [6, 7], "note": "ו", "de": "Sechsmal.", "belege": ["Ezek 40:20", "Ezek 40:44", "Ezek 40:46", "Ezek 41:11", "Ezek 42:1", "Ezek 42:11"], "bemerkung": "In Ez 40,44 ist das zweite Wort defektiv geschrieben."},
-{"stelle": "41:11", "woerter": [13], "note": "ל", "de": "Einmalig.", "belege": []}],
-"mm":[
-{"stelle": "40:44", "woerter": [8, 9], "unsicher": true, "bemerkung": "Das letzte Wort ist unter einem Fleck stark verblasst. Das Stichwort והמלך steht im Vers davor (Jer 36,22).", "teile": [["אשר אל ח וסימנהון", [], "Achtmal, und dies sind ihre Merkworte:"], ["ועשית", ["Exod 28:26"]], ["וחבירו ויעשו", ["Exod 39:19"], "… und die Parallelstelle."], ["והמלך", ["Jer 36:23"]], ["ויבא אתי", ["Ezek 8:14"]], ["ומחוצה", ["Ezek 40:44"]], ["הגזרה", ["Ezek 41:12", "Ezek 42:13"]], ["חמת ברותה", ["Ezek 47:16"]]]},
-{"stelle": "40:45", "woerter": [3], "unsicher": true, "bemerkung": "Die zehn Stellen gehen auf; in Hos 7,16 und Ps 132,12 steht im heutigen Text זו. Der Schluss der Note ist nicht sicher zu lesen.", "teile": [["זה י וסימנהון", [], "Zehnmal, und dies sind ihre Merkworte:"], ["העיר", ["2Kgs 6:19"]], ["והלשכות", ["Ezek 40:45"]], ["לשחק", ["Eccl 2:2"]], ["והראה", ["Eccl 2:24"]], ["כל עמת", ["Eccl 5:15"]], ["ולשמוח", ["Eccl 5:18"]], ["נסיתי", ["Eccl 7:23"]], ["וגדולה", ["Eccl 9:13"]], ["זה לעגם", ["Hos 7:16"]], ["ועדותי זה", ["Ps 132:12"]], ["[…]", [], "[ … ]", "partial"]]},
-{"stelle": "40:48", "woerter": [6], "unsicher": true, "bemerkung": "Eine Regel ohne Stellenangaben und ohne Stichwort. Gemeint ist vermutlich אל/איל: In den Bedeutungen Widder, Bauteil und Mächtige ist das Wort profan, sonst heilig.", "teile": [["כל דכרייא דבהמתא", [], "Alle, die männliche Tiere bezeichnen,"], ["וכל בנינא", [], "und alle, die Bauteile bezeichnen,"], ["וכל רברבניא", [], "und alle, die Mächtige bezeichnen,"], ["וכל מלא דחס חול", [], "[ … ] sind profan;", "partial"], ["וכל עלוותא קודש", [], "[ … ] sind heilig.", "partial"]]},
-{"stelle": "41:8", "woerter": [1], "teile": [["וראיתי יב", [], "Zwölfmal."], ["את הדם", ["Exod 12:13"]], ["וראיתי מה והגדתי לך", ["1Sam 19:3"]], ["וראיתי והנה עליהם גדים", ["Ezek 37:8"]], ["וראיתי לבית", ["Ezek 41:8"]], ["וראיתי אני שיש יתרון", ["Eccl 2:13"]], ["וראיתי כי אין טוב", ["Eccl 3:22"]], ["וראיתי אני את כל עמל", ["Eccl 4:4"]], ["ואת כל מעשה האלהים", ["Eccl 8:17"]], ["כי איככה אוכל ב בו", ["Esth 8:6"], "Zweimal im Vers."], ["וראיתי אני דניאל וחבירו", ["Dan 10:7", "Dan 12:5"], "… und die Parallelstelle."]]},
-{"stelle": "41:11", "woerter": [1], "teile": [["ופתח ה", [], "Fünfmal."], ["ופתח התבה", ["Gen 6:16"]], ["ופתח אהל מועד", ["Lev 8:35"]], ["ופתח הצלע", ["Ezek 41:11"]], ["ופתח הבית דלתותיו הפנימיות", ["2Chr 4:22"]]]},
-{"stelle": "41:12", "woerter": [7, 8], "teile": [["דרך הים ב", [], "Zweimal."], ["פאת", ["Ezek 41:12"]], ["עבר הירדן", ["Isa 8:23"]]]}]}
+{
+ "mp": [
+  {
+   "stelle": "40:41",
+   "woerter": [
+    12
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Form mit Qamets."
+  },
+  {
+   "stelle": "40:42",
+   "woerter": [
+    3
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Lev 7:37",
+    "Num 7:87",
+    "2Sam 24:22",
+    "Ezek 40:42",
+    "2Chr 29:35"
+   ],
+   "bemerkung": "Gezählt ist die Form mit Qamets; die Stellen nennt die Masora magna auf der vorigen Seite."
+  },
+  {
+   "stelle": "40:42",
+   "woerter": [
+    18
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist das Wort in dieser Punktierung."
+  },
+  {
+   "stelle": "40:42",
+   "woerter": [
+    26
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:43",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:43",
+   "woerter": [
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:43",
+   "woerter": [
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:44",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:44",
+   "woerter": [
+    5
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "2Sam 19:36",
+    "Ezek 40:44",
+    "Ps 68:26",
+    "Ps 87:7",
+    "Eccl 2:8"
+   ],
+   "bemerkung": "Gezählt ist das Wort in der Bedeutung „Sänger“, mit und ohne Waw davor."
+  },
+  {
+   "stelle": "40:44",
+   "woerter": [
+    8,
+    9
+   ],
+   "note": "ח",
+   "de": "Achtmal.",
+   "belege": [
+    "Exod 28:26",
+    "Exod 39:19",
+    "Jer 36:23",
+    "Ezek 8:14",
+    "Ezek 40:44",
+    "Ezek 41:12",
+    "Ezek 42:13",
+    "Ezek 47:16"
+   ]
+  },
+  {
+   "stelle": "40:44",
+   "woerter": [
+    13
+   ],
+   "note": "ט",
+   "de": "Neunmal.",
+   "belege": [
+    "Gen 9:23",
+    "Exod 25:20",
+    "Exod 37:9",
+    "2Chr 3:13",
+    "Ezek 1:8",
+    "Ezek 1:11",
+    "Ezek 8:16",
+    "Ezek 40:44",
+    "Ps 34:6"
+   ]
+  },
+  {
+   "stelle": "40:44",
+   "woerter": [
+    23
+   ],
+   "note": "ל חס",
+   "de": "Einmalig, und defektiv geschrieben.",
+   "belege": []
+  },
+  {
+   "stelle": "40:45",
+   "woerter": [
+    1
+   ],
+   "note": "ס כד",
+   "de": "Seder 24: Hier beginnt ein Leseabschnitt.",
+   "belege": []
+  },
+  {
+   "stelle": "40:45",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ז",
+   "de": "Siebenmal.",
+   "belege": [
+    "Ezek 40:24",
+    "Ezek 40:27",
+    "Ezek 40:44",
+    "Ezek 40:45",
+    "Ezek 42:12"
+   ]
+  },
+  {
+   "stelle": "40:46",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Ezek 40:20",
+    "Ezek 40:44",
+    "Ezek 40:46",
+    "Ezek 41:11",
+    "Ezek 42:1",
+    "Ezek 42:11"
+   ],
+   "bemerkung": "In Ez 40,44 ist das zweite Wort defektiv geschrieben."
+  },
+  {
+   "stelle": "40:46",
+   "woerter": [
+    13
+   ],
+   "note": "ג",
+   "de": "Dreimal.",
+   "belege": [],
+   "bemerkung": "Gezählt ist die Form mit Tsere, mit und ohne Artikel (Dtn 20,3; Ez 40,46; 45,4); siehe die Masora magna auf der vorigen Seite."
+  },
+  {
+   "stelle": "40:47",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "40:47",
+   "woerter": [
+    11
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "1Kgs 13:5",
+    "Ezek 40:47"
+   ]
+  },
+  {
+   "stelle": "40:48",
+   "woerter": [
+    1
+   ],
+   "note": "ב חס",
+   "de": "Zweimal defektiv.",
+   "belege": [
+    "Ezek 40:48",
+    "Ezek 42:1"
+   ]
+  },
+  {
+   "stelle": "40:48",
+   "woerter": [
+    6
+   ],
+   "note": "ל חס באלמ",
+   "de": "Einmalig, und defektiv geschrieben [ … ].",
+   "belege": [],
+   "unsicher": true,
+   "bemerkung": "Das letzte Wort ist abgekürzt und nicht sicher aufzulösen. Gemeint ist die Schreibung von איל (Pfeiler) ohne Jod.",
+   "status": "partial"
+  },
+  {
+   "stelle": "40:49",
+   "woerter": [
+    9
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist die Form mit Patach unter dem Bet; mit Schwa steht sie in Ez 40,22."
+  },
+  {
+   "stelle": "40:49",
+   "woerter": [
+    13
+   ],
+   "note": "יא חס",
+   "de": "Elfmal defektiv.",
+   "belege": [],
+   "bemerkung": "Die elf Stellen, mit und ohne Vorsilben, nennt die Masora magna zu 1 Kön 7,6."
+  },
+  {
+   "stelle": "41:1",
+   "woerter": [
+    15,
+    16
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:3",
+   "woerter": [
+    4,
+    5
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:4",
+   "woerter": [
+    9,
+    10,
+    11
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:6",
+   "woerter": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:6",
+   "woerter": [
+    5
+   ],
+   "note": "ח מל",
+   "de": "Achtmal plene.",
+   "belege": [
+    "Num 22:32",
+    "Deut 16:16",
+    "Deut 19:2",
+    "Ezek 41:6",
+    "Ezek 41:22",
+    "Prov 30:15",
+    "Prov 30:21",
+    "Job 33:29"
+   ],
+   "bemerkung": "Acht Stellen sind es ohne die Chronik, Ester und Daniel, wo das Wort stets plene steht. Das Zahlzeichen kann auch He sein: Fünf Stellen stehen in Tora und Propheten."
+  },
+  {
+   "stelle": "41:6",
+   "woerter": [
+    16
+   ],
+   "note": "ב",
+   "de": "Zweimal.",
+   "belege": [
+    "Ezek 41:6"
+   ],
+   "bemerkung": "Beide Stellen stehen in diesem Vers."
+  },
+  {
+   "stelle": "41:7",
+   "woerter": [
+    1
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:7",
+   "woerter": [
+    2
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:7",
+   "woerter": [
+    7,
+    8
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:7",
+   "woerter": [
+    24
+   ],
+   "note": "ב מל",
+   "de": "Zweimal plene.",
+   "belege": [],
+   "bemerkung": "Gezählt ist das Wort mit verschiedenen Vorsilben (Ri 7,19; Ez 41,7)."
+  },
+  {
+   "stelle": "41:8",
+   "woerter": [
+    6
+   ],
+   "note": "מוסדות ק",
+   "de": "Zu lesen (Qere): „מוסדות“.",
+   "belege": []
+  },
+  {
+   "stelle": "41:8",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:9",
+   "woerter": [
+    10
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    1
+   ],
+   "note": "ה",
+   "de": "Fünfmal.",
+   "belege": [
+    "Gen 6:16",
+    "Lev 8:35",
+    "Ezek 41:11",
+    "2Chr 4:22"
+   ],
+   "bemerkung": "In Ez 41,11 steht das Wort zweimal; siehe die Masora magna."
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    3
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": [],
+   "bemerkung": "Einmalig ist das Wort in dieser Punktierung."
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    6,
+    7
+   ],
+   "note": "ו",
+   "de": "Sechsmal.",
+   "belege": [
+    "Ezek 40:20",
+    "Ezek 40:44",
+    "Ezek 40:46",
+    "Ezek 41:11",
+    "Ezek 42:1",
+    "Ezek 42:11"
+   ],
+   "bemerkung": "In Ez 40,44 ist das zweite Wort defektiv geschrieben."
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    13
+   ],
+   "note": "ל",
+   "de": "Einmalig.",
+   "belege": []
+  }
+ ],
+ "mm": [
+  {
+   "stelle": "40:44",
+   "woerter": [
+    8,
+    9
+   ],
+   "unsicher": true,
+   "bemerkung": "Das letzte Wort ist unter einem Fleck stark verblasst. Das Stichwort והמלך steht im Vers davor (Jer 36,22).",
+   "teile": [
+    [
+     "אשר אל ח וסימנהון",
+     [],
+     "Achtmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "ועשית",
+     [
+      "Exod 28:26"
+     ]
+    ],
+    [
+     "וחבירו ויעשו",
+     [
+      "Exod 39:19"
+     ],
+     "… und die Parallelstelle."
+    ],
+    [
+     "והמלך",
+     [
+      "Jer 36:23"
+     ]
+    ],
+    [
+     "ויבא אתי",
+     [
+      "Ezek 8:14"
+     ]
+    ],
+    [
+     "ומחוצה",
+     [
+      "Ezek 40:44"
+     ]
+    ],
+    [
+     "הגזרה",
+     [
+      "Ezek 41:12",
+      "Ezek 42:13"
+     ]
+    ],
+    [
+     "חמת ברותה",
+     [
+      "Ezek 47:16"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "40:45",
+   "woerter": [
+    3
+   ],
+   "unsicher": true,
+   "bemerkung": "Die zehn Stellen gehen auf; in Hos 7,16 und Ps 132,12 steht im heutigen Text זו. Der Schluss der Note ist nicht sicher zu lesen.",
+   "teile": [
+    [
+     "זה י וסימנהון",
+     [],
+     "Zehnmal, und dies sind ihre Merkworte:"
+    ],
+    [
+     "העיר",
+     [
+      "2Kgs 6:19"
+     ]
+    ],
+    [
+     "והלשכות",
+     [
+      "Ezek 40:45"
+     ]
+    ],
+    [
+     "לשחק",
+     [
+      "Eccl 2:2"
+     ]
+    ],
+    [
+     "והראה",
+     [
+      "Eccl 2:24"
+     ]
+    ],
+    [
+     "כל עמת",
+     [
+      "Eccl 5:15"
+     ]
+    ],
+    [
+     "ולשמוח",
+     [
+      "Eccl 5:18"
+     ]
+    ],
+    [
+     "נסיתי",
+     [
+      "Eccl 7:23"
+     ]
+    ],
+    [
+     "וגדולה",
+     [
+      "Eccl 9:13"
+     ]
+    ],
+    [
+     "זה לעגם",
+     [
+      "Hos 7:16"
+     ]
+    ],
+    [
+     "ועדותי זה",
+     [
+      "Ps 132:12"
+     ]
+    ],
+    [
+     "[…]",
+     [],
+     "[ … ]",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "40:48",
+   "woerter": [
+    6
+   ],
+   "unsicher": true,
+   "bemerkung": "Eine Regel ohne Stellenangaben und ohne Stichwort. Gemeint ist vermutlich אל/איל: In den Bedeutungen Widder, Bauteil und Mächtige ist das Wort profan, sonst heilig.",
+   "teile": [
+    [
+     "כל דכרייא דבהמתא",
+     [],
+     "Alle, die männliche Tiere bezeichnen,"
+    ],
+    [
+     "וכל בנינא",
+     [],
+     "und alle, die Bauteile bezeichnen,"
+    ],
+    [
+     "וכל רברבניא",
+     [],
+     "und alle, die Mächtige bezeichnen,"
+    ],
+    [
+     "וכל מלא דחס חול",
+     [],
+     "[ … ] sind profan;",
+     "partial"
+    ],
+    [
+     "וכל עלוותא קודש",
+     [],
+     "[ … ] sind heilig.",
+     "partial"
+    ]
+   ]
+  },
+  {
+   "stelle": "41:8",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "וראיתי יב",
+     [],
+     "Zwölfmal."
+    ],
+    [
+     "את הדם",
+     [
+      "Exod 12:13"
+     ]
+    ],
+    [
+     "וראיתי מה והגדתי לך",
+     [
+      "1Sam 19:3"
+     ]
+    ],
+    [
+     "וראיתי והנה עליהם גדים",
+     [
+      "Ezek 37:8"
+     ]
+    ],
+    [
+     "וראיתי לבית",
+     [
+      "Ezek 41:8"
+     ]
+    ],
+    [
+     "וראיתי אני שיש יתרון",
+     [
+      "Eccl 2:13"
+     ]
+    ],
+    [
+     "וראיתי כי אין טוב",
+     [
+      "Eccl 3:22"
+     ]
+    ],
+    [
+     "וראיתי אני את כל עמל",
+     [
+      "Eccl 4:4"
+     ]
+    ],
+    [
+     "ואת כל מעשה האלהים",
+     [
+      "Eccl 8:17"
+     ]
+    ],
+    [
+     "כי איככה אוכל ב בו",
+     [
+      "Esth 8:6"
+     ],
+     "Zweimal im Vers."
+    ],
+    [
+     "וראיתי אני דניאל וחבירו",
+     [
+      "Dan 10:7",
+      "Dan 12:5"
+     ],
+     "… und die Parallelstelle."
+    ]
+   ]
+  },
+  {
+   "stelle": "41:11",
+   "woerter": [
+    1
+   ],
+   "teile": [
+    [
+     "ופתח ה",
+     [],
+     "Fünfmal."
+    ],
+    [
+     "ופתח התבה",
+     [
+      "Gen 6:16"
+     ]
+    ],
+    [
+     "ופתח אהל מועד",
+     [
+      "Lev 8:35"
+     ]
+    ],
+    [
+     "ופתח הצלע",
+     [
+      "Ezek 41:11"
+     ]
+    ],
+    [
+     "ופתח הבית דלתותיו הפנימיות",
+     [
+      "2Chr 4:22"
+     ]
+    ]
+   ]
+  },
+  {
+   "stelle": "41:12",
+   "woerter": [
+    7,
+    8
+   ],
+   "teile": [
+    [
+     "דרך הים ב",
+     [],
+     "Zweimal."
+    ],
+    [
+     "פאת",
+     [
+      "Ezek 41:12"
+     ]
+    ],
+    [
+     "עבר הירדן",
+     [
+      "Isa 8:23"
+     ]
+    ]
+   ]
+  }
+ ]
+}

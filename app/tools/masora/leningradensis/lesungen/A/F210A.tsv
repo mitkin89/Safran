@@ -1,0 +1,37 @@
+mp	1	11:5	1	ויצום	ד		Ex 6,13; Ex 34,32; 2 Kön 11,5; 2 Kön 17,35	unsicher	am rechten Rand stark verblaßt (Punkt und Rest eines ד); suche.py findet 5 (dazu 1 Kön 21,27: gehört zu Achab-Vers, andere Form ויצום = fastete); mm unten ebenfalls ד
+mp	1	11:5	6	תעשון	יד		Ex 4,15; Ex 20,23; Num 32,20; Num 32,23; Dtn 1,18; Dtn 12,4; Dtn 12,8; Dtn 29,8; Ri 7,17; Ri 15,7; 1 Sam 2,23; 2 Kön 11,5; 2 Chr 19,9; 2 Chr 19,10	sicher	
+mp	1	11:6	2,3	בשער סור	ל			sicher	Kringel tief zwischen beiden Wörtern
+mp	1	11:6	12	מסח	ל			sicher	
+mp	1	11:9	3,4	המאיות	המאות ק			sicher	
+mp	1	11:10	1,2	ויתן הכהן	ל			sicher	
+mp	1	11:10	4,5	המאיות	המאות ק			unsicher	rechter Rand, stark verblaßt; ה und Schluß-ת kaum lesbar
+mp	1	11:10	14,15	בבית יהוה	לט	39mal		sicher	suche.py: 39
+mp	2	11:12	1	ויוצא	ד	4mal defektiv	Dtn 4,20; 2 Kön 11,12; Ps 78,16; Ps 105,43	sicher	Note im Zwischenraum Spalte 1/2; paßt zur Schreibung ohne zweites Jod
+mp	2	11:12	9,10	ואת העדות	ב		2 Kön 11,12; 2 Chr 23,11	sicher	
+mp	2	11:12	13	וימשחהו	ב		2 Kön 11,12; 2 Chr 23,11	sicher	
+mp	2	11:12	15	כף	ל זק קמ	einmal mit Zaqef und Qamets		sicher	
+mp	2	11:14	9	והחצצרות	ד		2 Kön 11,14; 2 Chr 23,13; 2 Chr 29,27; 2 Chr 29,28	sicher	
+mp	2	11:14	16	ותקע	ב		2 Kön 11,14; 2 Chr 23,13	sicher	2 Chr 23,13 plene ותוקע; vgl. mm oben
+mp	2	11:14	19	עתליה	ז		2 Kön 11,1; 2 Kön 11,3; 2 Kön 11,13; 2 Kön 11,14; Esra 8,7; 1 Chr 8,26; 2 Chr 22,12	sicher	Zahl geht auf, wenn ועתליה mitgezählt wird
+mp	2	11:15	6,7	המיאות	המאות ק			sicher	
+mp	2	11:15	16	לשדרת	ב חס		1 Kön 6,9; 2 Kön 11,15	sicher	1 Kön 6,9 ושדרת
+mp	2	11:16	1	וישמו	ד חס		Jos 10,27; 1 Sam 6,11; 1 Sam 6,15; 1 Sam 31,10; 2 Kön 11,16	unsicher	Zahlbuchstabe klein, ד (kaum ו); suche.py findet 5 defektive
+mp	2	11:16	10	ותומת	ל			sicher	
+mp	3	11:18	7	ויתצהו	ב		2 Kön 11,18; 2 Chr 23,17	sicher	
+mp	3	11:18	9,10	מזבחתו	מזבחתיו ק			sicher	
+mp	3	11:19	5,6	ואת הכרי	ל			sicher	
+mp	3	11:19	18	ויבואו	ג מל		2 Kön 11,19; Jer 8,16; 2 Chr 29,18	sicher	
+mp	3	11:20	6	שקטה	ב		2 Kön 11,20; 2 Chr 23,21	sicher	mit Qamets (Pausa)
+mp	3	11:20	12,13	מלך	המלך ק			sicher	
+mp	3	12:1	4	יהואש	ד			unsicher	steht unmittelbar unter dem ק; Zahl nicht erklärbar (suche.py: יהואש 17mal)
+mp	3	12:2	12	צביה	ג		2 Kön 12,2; 2 Chr 24,1; 1 Chr 8,9	sicher	1 Chr 8,9 צביא geschrieben; Eigenname nur 2mal mit ה
+mp	3	12:3	1	ויעש	ס כה	Seder 25		sicher	ס mit Strich darüber zwischen Spalte 2 und 3, Zahl blaß darunter; Höhe des Versanfangs 12,3 in Spalte 3
+mp	3	12:3	9	הורהו	ל			sicher	
+mp	3	12:5	9	יובא	ה		Lev 6,23; Lev 11,32; 2 Kön 12,5; 2 Kön 12,17; Jer 10,9	sicher	ה wie ח geschrieben
+mp	3	12:5	13	עובר	ח מל		2 Kön 12,5; Jes 60,15; Jer 13,24; Jer 18,16; Zef 2,15; Zef 3,6; Ps 144,4; Est 3,3	sicher	suche.py: 14 plene, davon 6 in Ezechiel (5,14; 14,15; 16,15.25; 33,28; 36,34); ohne diese 8
+mm	oben	11:8	2,3	על המלך	על המלך ח וסימנהון ויך עם הארץ ויכו עם הארץ ויעמדו הרצים ויעמד את כל העם ואת יתר העם והקפתם ותרא וחסר דדברי הימים ויאמר ממוכן וכל על המלך טוב דכות ב מ ב והמלך ותבוא בת שבע		על המלך ח | ויך עם הארץ = 2 Kön 21,24 | ויכו עם הארץ = 2 Chr 33,25 | ויעמדו הרצים = 2 Kön 11,11 | ויעמד את כל העם = 2 Chr 23,10 | ואת יתר העם = 2 Kön 25,11 | והקפתם = 2 Kön 11,8 | ותרא דדברי הימים = 2 Chr 23,13 | ויאמר ממוכן = Est 1,16 | וכל על המלך טוב דכות = Est 1,19; Est 3,9; Est 5,4; Est 5,8; Est 7,3; Est 8,5; Est 9,13; Neh 2,5; Neh 2,7 | והמלך ותבוא בת שבע = 1 Kön 1,15	unsicher	Wort nach ותרא: וחסר oder והסד, nicht sicher; Schluß „ב מ ב והמלך ותבוא בת שבע“ gut lesbar, Sinn unklar (Ausnahme?). Auch 11,11 Wörter 15,16 auf dem Blatt; keine mp
+mm	oben	11:14	16	ותקע	ותקע ב חד חס וחד מל ותקע בחצצרות דמלכי ותקע בחצצרות דדברי ימים וחד ובתקע שופר השמיע		ותקע ב | ותקע בחצצרות דמלכים = 2 Kön 11,14 | ותקע בחצצרות דדברי ימים = 2 Chr 23,13 | ובתקע שופר = Jes 18,3	unsicher	letztes Wort השמיע oder תשמיע; der Vers Jes 18,3 hat וכתקע שופר תשמעו
+mm	unten	11:5	1	ויצום	ויצום ד וסימנהון ויצום אל בני ישראל ואחרי כן ויצום לאמר ויכרת יהוה		ויצום ד | ויצום אל בני ישראל = Ex 6,13 | ואחרי כן = Ex 34,32 | ויצום לאמר = 2 Kön 11,5 | ויכרת יהוה = 2 Kön 17,35	sicher	
+mm	unten	11:14	12,13	וכל עם	וכל עם ז ויבא יהושע ויקם ויעל יהושע וכמהן עבור עמו ותרא וחבירו שרי יהודה		וכל עם ז | ויבא יהושע = Jos 11,7 | ויקם = Jos 8,3 | ויעל יהושע = Jos 10,7 | וכמהן עבור עמו = 2 Sam 19,41 | ותרא וחבירו = 2 Kön 11,14; 2 Chr 23,13 | שרי יהודה = Jer 34,19	sicher	עבור עמו verblaßt; ohne mp auf dem Blatt
+mm	unten	11:14	9	והחצצרות	והחצצרות ד ותרא וחבירו להמזבח והשיר משורר		והחצצרות ד | ותרא וחבירו = 2 Kön 11,14; 2 Chr 23,13 | להמזבח = 2 Chr 29,27 | והשיר משורר = 2 Chr 29,28	sicher	läuft vom Ende der ersten in den Anfang der zweiten Zeile
+mm	unten	11:12	13	וימשחהו	וימשחהו ב וחסירין וסימנהון ויוצאו את בן ויוצא את בן המלך		וימשחהו ב וחסירין | ויוצאו את בן = 2 Chr 23,11 | ויוצא את בן המלך = 2 Kön 11,12	sicher	
