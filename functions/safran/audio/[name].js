@@ -8,7 +8,7 @@ export async function onRequest({ request, env, params }) {
   if (params.name === 'index.json') {
     const names = []; let cursor;
     do { const l = await env.AUDIO.list({ cursor, limit: 1000 }); for (const o of l.objects) if (NAME.test(o.key)) names.push(o.key); cursor = l.truncated ? l.cursor : null; } while (cursor);
-    return new Response(JSON.stringify(names), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=3600' } });
+    return new Response(JSON.stringify(names), { headers: { 'Content-Type': 'application/json', 'Cache-Control': names.length ? 'public, max-age=3600' : 'no-store' } });
   }
   if (!NAME.test(params.name)) return no(404);
   const h = new Headers({ 'Content-Type': 'audio/mpeg', 'Accept-Ranges': 'bytes', 'Cache-Control': 'public, max-age=2592000' });
