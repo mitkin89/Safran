@@ -3,7 +3,7 @@
 (() => {
 'use strict';
 const JS = __JS__, MODS = __MODS__, V = '__V__', top0 = (() => { try { return window.parent !== window && window.parent.__safranKern ? window.parent : window; } catch { return window; } })();
-document.documentElement.classList.add('web'); window.__safranMB = __MB__;
+document.documentElement.classList.add('web');
 { const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1, viewport-fit=cover'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
 // ---------- Verbindung zum Kern ----------
 if (top0 === window) {

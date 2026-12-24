@@ -173,6 +173,10 @@ const cleanGram = g => { const o = {}; if (g && typeof g === 'object') for (cons
 
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+// Safran im Browser setzt hier ein Wortverzeichnis ein (scripts/web-safran/suchindex.js): es liefert je Text nur die Zeilen, die passen können, und zählt den Rest
+let source = null;
+const useSource = f => { source = f; };
+
 async function searchFiles({ dir, entries, params, cacheDir = null, onProgress = () => {}, isCancelled = () => false }) {
   if (params.concordance) return require('./concordance').search({ dir, entries, params, cacheDir, onProgress, isCancelled });
   const { extra = [], fuzzy = false, distance = -1, ordered = false, prefix = false, exact = false, limit = 1000, perFile = 25, wlc = false, lemma = false, countAll = false, partial = false } = params;
@@ -204,6 +208,14 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
   const lemMatcher = lemma && !exact ? S.makeMatcher({ terms: words, fuzzy, prefix, distance, ordered }) : null;
   const list = SefOrder.sortTitles(entries.filter(e => (syntaxOn ? TanakhSyntax.supports(e) : gramOn ? TanakhSyntax.supports(e) : !skip(e))), e => e.title); // Treffer in der Reihenfolge wie auf Sefaria
 
+  const need = e => !!(lemMatcher && (isMorph(e) || isLxx(e))), pair = w => w.seq?.length === 2 && !fuzzy && !w.partial && /^[\u05d0-\u05ea]$/.test(S.fold(w.seq[1])) && !/[*?]/.test(w.seq[0]),
+    atoms = matcher ? words.flatMap(w => typeof w === 'string' ? [{ w, partial: false }] : pair(w) ? [{ w: w.seq.join('~'), paar: w.seq }] : w.seq.map(x => ({ w: x, partial: !!w.partial }))) : [{ w: q }];
+  const pre = !source || gramOn ? null : await source({
+    list, perFile, limit, countAll, onProgress, isCancelled, allein: atoms.length === 1 && !/[^\p{L}\p{N}*?~]/u.test(atoms[0].w) && (!!matcher || S.fold(q) === q),
+    // Lemma-Suche: Texte mit Wortbestimmung ganz lesen – außer das Suchwort hat eine andere Schrift, dann gibt es dort keinen Treffer
+    ganz: e => need(e) && (isLxx(e) ? /[\u0370-\u03ff\u1f00-\u1fff*?]/.test(query) : /[\u05d0-\u05ea*?]/.test(query)), nie: need,
+    teile: atoms.map(a => { if (a.paar) { const [m1, m2] = a.paar.map(x => S.makeMatcher({ terms: [x], prefix: exact ? false : prefix })); return { w: a.w, paar: true, test: v => { const [x, y] = v.split('~'); return !!m1(x) && !!m2(y); } }; } const m = matcher && S.makeMatcher({ terms: [{ seq: [a.w], partial: a.partial }], fuzzy, prefix: exact ? false : prefix }), lit = S.fold(a.w); return { w: a.w, fuzzy: !!matcher && fuzzy, test: m ? v => !!m(v) : preRe ? v => lit !== a.w || preRe.test(v) : () => true }; }),
+  });
   const results = [];
   const syntaxCoverage=syntax?{books:[],unreadable:[],advanced:!!syntax.pattern,readings:{macula:'qere',bhsa:usesBhsa?'ketiv':null},alignmentIssues:(bhsaIndex?.alignment?.rejected||[]).filter(r=>list.some(e=>e.title===r.book))}:null;
   const dist = new Map(); // Titel \u0000 Version -> { h: Verse mit Treffer, o: Vorkommen } (für die Verteilung auf die Bücher)
@@ -282,8 +294,8 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
       if (truncated) break;
       await new Promise(r => setImmediate(r)); continue;
     }
-    const needW = !!(lemMatcher && (isMorph(e) || isLxx(e)));
-    try { src = await loadSource(dir, e, cacheDir, needW); } catch { /* Datei überspringen */ }
+    const part = pre && pre(e), needW = !part && need(e);
+    if (part) src = part.src; else try { src = await loadSource(dir, e, cacheDir, needW); } catch { /* Datei überspringen */ }
     if (src && !(!matcher && !needW && !src.n.includes(q))) { // einfache Suche: Datei ohne den Suchtext sofort überspringen
       let locator = null, shown = 0, hits = 0, occ = 0;
       const N = src.n.split('\n'), WN = needW ? src.wn.split('\n') : null, WL = needW ? src.wl.split('\n') : null;
@@ -310,8 +322,8 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
         if (shown >= perFile) { capped = true; continue; }
         ensure();
         const p = src.paths[i];
-        locator = locator || R.makeLocator(src.d.text, src.d.sectionNames);
-        const loc = locator(p);
+        if (!src.locs) locator = locator || R.makeLocator(src.d.text, src.d.sectionNames);
+        const loc = src.locs ? src.locs[i] : locator(p);
         const r = {
           rel: e.rel, title: e.title, heTitle: e.heTitle, versionTitle: e.versionTitle, kind: e.kind, path: p,
           loc: loc ? { path: loc.path, label: loc.label } : null,
@@ -324,8 +336,9 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
         results.push(r); shown++;
         if (results.length >= limit) truncated = true;
       }
+      if (part?.h) { hits += part.h; occ += part.o; capped = true; }
       if (hits) { stats.set(e.title, (stats.get(e.title) || 0) + hits); dist.set(e.title + '\u0000' + (e.versionTitle || '') + '\u0000' + e.kind, { t: e.title, v: e.versionTitle || '', k: e.kind, h: hits, o: occ }); }
-    }
+    } else if (part?.h) { capped = true; stats.set(e.title, (stats.get(e.title) || 0) + part.h); dist.set(e.title + '\u0000' + (e.versionTitle || '') + '\u0000' + e.kind, { t: e.title, v: e.versionTitle || '', k: e.kind, h: part.h, o: part.o }); }
     scanned++;
     const now = Date.now();
     if (now - lastProg > 150 || scanned === list.length) { lastProg = now; onProgress({ scanned, total: list.length, found: results.length }); }
@@ -333,11 +346,11 @@ async function searchFiles({ dir, entries, params, cacheDir = null, onProgress =
     await new Promise(r => setImmediate(r)); // andere Aufgaben (z. B. Abbrechen) dürfen dazwischen
   }
   return {
-    results, scanned, total: list.length, truncated, capped, cancelled: isCancelled(),
+    ...(pre?.rund ? { approx: true } : {}), results, scanned, total: list.length, truncated, capped, cancelled: isCancelled(),
     ...(syntaxCoverage?{syntaxCoverage:{...syntaxCoverage,incomplete:truncated||isCancelled()||syntaxCoverage.unreadable.length>0}}:{}),
     dist: [...dist.values()],
     stats: SefOrder.sortTitles([...stats.entries()].map(([title, n]) => ({ title, n })), x => x.title),
   };
 }
 
-module.exports = { searchFiles, buildCache };
+module.exports = { searchFiles, buildCache, useSource };

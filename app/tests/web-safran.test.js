@@ -83,3 +83,17 @@ test('Schneller Start: kein CSP-<meta> (hielte das Vorausladen der Skripte an), 
   assert.ok(!/http-equiv="Content-Security-Policy"/.test(html)); assert.match(head, /\n\/safran\/\n  Content-Security-Policy: default-src 'self';.*object-src 'none'/); assert.ok(!/\/safran\/(\*|j\/\*)\n  Content-Security/.test(head));
   const GK = require('../goldschmidt-korrektur.js'), E = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(GK.applies); assert.ok(E.length > 30 && E.every(e => e.corrected === require('../goldschmidt-korrekturen.json').stand));
 });
+
+test('Wortverzeichnis der Suche: gleiche Treffer wie ohne, lädt aber nur einen Bruchteil', async () => {
+  const SC = require('../searchcore.js'), SI = require(path.join(ROOT, 'scripts/web-safran/suchindex.js')), R = require('../reader.js'), S = require('../search.js'), zlib = require('node:zlib');
+  assert.match(TAB.suche, /^[0-9a-f]{16}$/); const all = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /^(Mishnah |Ruth$|Jonah$|Bartenura on Mishnah (Peah|Berakhot)$|Tosefta (Peah|Demai))/.test(e.title)).slice(0, 90), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'safran-suche-'));
+  for (const e of all) { const s = TAB.lib[e.rel] || TAB.f['bundled/' + e.rel], p = path.join(dir, e.rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, zlib.gunzipSync(fs.readFileSync(path.join(OUT, 's', s[0] + '.gz')))); }
+  let n = 0; const index = SI.quelle({ kopf: TAB.suche, S, holen: async id => { n++; return zlib.gunzipSync(fs.readFileSync(path.join(OUT, 's', id + '.gz'))); } }), key = r => JSON.stringify([r.rel, r.path, r.where, r.loc, r.words, r.parts || r.snippet]);
+  try {
+    for (const [query, more] of [['Hillel', { prefix: true }], ['רש"י', { prefix: true }], ['הלל', { prefix: true, lemma: true }], ['"Rabbi Akiba"', {}], ['Schab*', {}], ['außer', { prefix: true }], ['Weinbreg', { fuzzy: true }], ['erg', { partial: true }], ['nirgendsda', {}]]) {
+      const go = async s => { SC.useSource(s); return SC.searchFiles({ dir, entries: all, params: { parse: true, distance: -1, limit: 1000, perFile: 25, countAll: true, wlc: true, query, ...more } }); }, a = await go(null), b = await go(index);
+      assert.deepEqual(b.results.map(key), a.results.map(key), query); const sum = r => r.dist.reduce((x, y) => x + y.o, 0); assert.equal(sum(b), sum(a), query);
+    }
+  } finally { SC.useSource(null); fs.rmSync(dir, { recursive: true, force: true }); }
+  assert.ok(n > 0);
+});

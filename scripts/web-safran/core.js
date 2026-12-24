@@ -153,6 +153,7 @@ const requireFrom = from => Object.assign(id => {
   if (f.endsWith('.json')) { m.exports = JSON.parse(new TextDecoder().decode(loadSync(TAB.f[f.slice(5)]))); return m.exports; }
   const fn = MODULES[f.slice(5)] || new Function('module', 'exports', 'require', '__dirname', '__filename', new TextDecoder().decode(loadSync(TAB.f[f.slice(5)])) + '\n//# sourceURL=' + f);
   try { fn.call(m.exports, m, m.exports, requireFrom(f), path.dirname(f), f); } catch (e) { loaded.delete(f); throw e; }
+  if (f === '/app/searchcore.js' && TAB.suche) m.exports.useSource(VENDOR.suchindex.quelle({ kopf: TAB.suche, holen: id => load([id, 0, 1]), fremd: rel => mem.has(LIB + rel) || gone.has(LIB + rel) || !shipped(LIB + rel), S: requireFrom(f)('./search') }));
   if (f === '/app/dsl.js') webDicts(m.exports.Dictionaries, m.exports.norm);
   return m.exports;
 }, { resolve: id => resolve(from, id) });
