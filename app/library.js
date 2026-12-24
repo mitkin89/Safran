@@ -916,7 +916,7 @@
     navigationUI.saveSession();
     notesUI.markNotes();
     inscrUI.markRows();
-    abarbUI.markRows();
+    abarbUI.markRows(); vfvUI.refresh();
     anetUI.markRows();
     window.dispatchEvent(new CustomEvent('safran:rendered', { detail: { title: view && view.group && view.group.title } })); // Abschnitt steht (Sprünge warten darauf statt zu pollen)
     markAudio();
@@ -1924,7 +1924,7 @@
     get loadTgIL() { return loadTgIL; },
     get loadTopics() { return outlineUI.loadTopics; },
     get mapRefresh() { return mapUI.mapRefresh; },
-    get anetRefresh() { return () => { anetUI.refresh(); inscrUI.refresh(); abarbUI.refresh(); }; },
+    get anetRefresh() { return () => { anetUI.refresh(); inscrUI.refresh(); abarbUI.refresh(); vfvUI.refresh(); }; },
     get O() { return O; },
     get olOwn() { return outlineUI.olOwn; },
     get pvVer() { return pvVer; },
@@ -2180,6 +2180,7 @@
   const inscrUI = window.LibraryInscr.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), verseOf: l => linksUI.verseOf(l), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt), gotoVerse: v => anetUI.gotoVerse(v) });
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.anMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="anet"]')?.scrollIntoView({ block: 'start' }), 120); });
   const abarbUI = window.LibraryAbarbanel.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt) });
+  const vfvUI = window.LibrarySchlagworte.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt) });
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.abMk'); if (!b) return; e.stopPropagation(); e.preventDefault(); dockTabs.activate('abarb'); abarbUI.open(+b.dataset.ab); });
   $('#apBody').addEventListener('click', e => { const a = e.target.closest('.abGoOv[data-i]'); if (!a) return; e.preventDefault(); e.stopImmediatePropagation(); dockTabs.activate('abarb'); abarbUI.open(+a.dataset.i); });
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.inMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="inscr"]')?.scrollIntoView({ block: 'start' }), 120); });
@@ -3571,7 +3572,7 @@
     textcritUI.select(label);
     anetUI.select(label);
     inscrUI.select(label);
-    abarbUI.select(label);
+    abarbUI.select(label); vfvUI.select(label);
     masoraUI.refresh();
     if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
   }
@@ -3634,8 +3635,8 @@
       return true;
     },
   });
-  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], inscr: ['#inscrPanel', '#inClose'], abarb: ['#abarbPanel', '#abClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
-  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, inscr: false, abarb: false, cmt: true, dict: true };
+  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], inscr: ['#inscrPanel', '#inClose'], abarb: ['#abarbPanel', '#abClose'], vfv: ['#vfvPanel', '#vfClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
+  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, inscr: false, abarb: false, vfv: false, cmt: true, dict: true };
   try { const o = JSON.parse(localStorage.getItem('pins') || '{}'); for (const k in pins) if (typeof o[k] === 'boolean') pins[k] = o[k]; } catch { /* egal */ }
   const panelSide=k=>$(PINS[k][0]).dataset.studySide==='left'?'left':'right';
   let savedSides={};try{savedSides=JSON.parse(localStorage.getItem('studySides')||'{}')||{};}catch{}
@@ -3664,22 +3665,22 @@
     $,panels:PINS,pins,automatic:()=>pinBusy,afterOpen:key=>pinSync(undefined,key),
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
-    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn'}[key]).hidden),
+    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]).hidden),
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
       link:()=>linksUI.renderLinkPanel(),topic:()=>{if($('#topicPanel').hidden)$('#tpBtn').click();},
-      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open(),inscr:()=>inscrUI.open(),abarb:()=>abarbUI.open()}
+      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open(),inscr:()=>inscrUI.open(),abarb:()=>abarbUI.open(),vfv:()=>vfvUI.open()}
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
-  const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb'];
+  const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb','vfv'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   // Karte nach vorn holen (auch wenn sie offen, aber hinter einem anderen Reiter liegt), dann den Ort wählen
   window.__mapShowPlace=i=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__mapQGo(i);};
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};
-  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn','inBtn','abBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn','inBtn','abBtn','vfBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
   { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
