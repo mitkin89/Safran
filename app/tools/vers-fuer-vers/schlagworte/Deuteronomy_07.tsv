@@ -1,10 +1,10 @@
-26d11c4443	aufbau,krieg
-a5ba0da7c4	aufbau
+f9dd60599f	aufbau,krieg
+a3aae022ef	aufbau
 e13360b49d	sprache
 28d11bd74e	hist
 1350c6f505	hist
 1b50e72596	ort
-b92c79d13f	ort
+44d5e3f93e	ort
 c7227ecf55	hist
 58b5b4d7f6	midrasch
 21d31eeea5	ethik
@@ -16,20 +16,20 @@ bb66f491d1
 26d0a39299	ethik
 15a8d2b859	krieg
 169ba20656	
-b44f248307	midrasch,ethik
+c7877419e5	midrasch,ethik
 e7788480ac	halacha
-63437ae7be	midrasch
+2069d5190c	midrasch
 05cdc4b2d5	
 790f7c1e8c	midrasch,ethik
-068cac6de4	krieg
+55b0fbed7d	krieg
 3719d7e6e3	sprache,krieg
-67c89b7f2a	krieg,arch,hist
+6394ea5fc6	krieg,arch,hist
 1c30a9c3ce	orient,krieg
 1a67acde22	halacha,krieg
 2b5c98c6cb	sprache
 68b0ae344a	
 2f7f545df7	midrasch,halacha
-41b49e8601	aufbau
+49aa58c994	aufbau
 1617efde1f	halacha
 00212cfe9d	
 a6fb73a048	
@@ -37,12 +37,12 @@ a6fb73a048
 b84b0ce312	halacha
 d84531bd67	halacha,midrasch
 baa96e05b4	
-c03ad49110	aufbau
+a4ae3e353a	aufbau
 ac227266e3	
 b94df5d5c5	
 a27d6bf0f9	
 618539e0bc	
-5bb9f6f32b	halacha,midrasch
+a1120cf8c9	halacha,midrasch
 3c2c71c5cd	
 e4d49f2ba1	sprache
 c22362be90	orient,kult
@@ -54,15 +54,15 @@ f87088deba	sprache,ethik
 7976d8d0dd	sprache,ethik
 0fbd3359d3	ethik
 ca46de42da	ethik,krieg
-ec7c574d87	ethik
-39c80867e2	ethik
-190cb66d65	
+de98ababd1	ethik
+6ebbd35d2a	ethik
+c8da79b414	
 9afd7ee46d	
-5e32e0f960	
+54ec1f87fc	
 17f0f43cb0	
 83853d3f15	
-861f17b3aa	midrasch,ethik
-45dbf83848	ethik
+ab8b37e606	midrasch,ethik
+d619d2208a	ethik
 a2128d97b1	ethik,frage
 97086d2de0	
 e015d084fd	ethik
@@ -79,11 +79,11 @@ e015d084fd	ethik
 7b059f8517	ethik
 71a8147bf2	
 c8f0adb809	
-c6eff03a3b	ethik
+5b83849cd1	ethik
 9201c73665	ethik,frage
 6cce191101	midrasch
 425e45db3c	
-b069c443e3	midrasch
+f5ccfc22ca	midrasch
 3eb2399c0c	
 68937a223e	aufbau,ethik
 35674ac146	midrasch,ethik
@@ -106,39 +106,39 @@ bbeef8017c	aufbau
 c867dce3ce	orient
 756c834585	sprache
 5a263b6e8b	orient
-6582e3336a	arch
+d6f0b24830	arch
 6e32baa626	ethik
 5a6b4db8d9	midrasch
 6ca6dcd00c	midrasch,ethik
-f0f0efee5c	midrasch,antwort
+6e1c45aaee	midrasch,antwort
 7659fb69af	
 463f88bb93	
 3447293edd	
 a6e05087c4	hist
 47de8fd1a9	
-a06f45171c	
+162e2096eb	
 74480dd659	krieg
 8bf527fb55	
 02892f2990	ethik,halacha
-32154015c2	ethik
+58a06c3903	ethik
 0877da0b55	ethik
 7c057734c9	krieg
-df58bbec39	aufbau,ethik
+2c5638b592	aufbau,ethik
 d6255c91e4	krieg,ethik
 5f17722857	wunder
 1ac1e2d176	sprache
-20b660a084	wunder,midrasch
+e36c6e1a65	wunder,midrasch
 490460ffc0	ethik
 694e64c7fd	krieg
 821489b178	krieg
 42e9b81151	krieg
 fc47ceb864	sprache
-ffd1307bb4	ethik
+b97753d352	ethik
 4e586c3bd6	hist
 6f23725502	sprache,krieg
 e0b6443801	hist
 6772c7a96d	krieg
-eaa062ce4b	
+e93025b4c3	
 549c8716c6	
 bc4f62f110	
 a05eb7cd25	
@@ -146,7 +146,7 @@ cd44405531	ethik
 508b8d692c	
 4a7480690f	
 31a452033c	
-cfb8929a62	halacha
+286de0d823	halacha
 7e8881c196	aufbau,krieg,ethik
 4eadb8e3d3	halacha
 cda43e197c	

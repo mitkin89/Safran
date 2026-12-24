@@ -1,12 +1,12 @@
-dcd43d44e0	aufbau
-1a1e316d01	ort
+31d00c1275	aufbau
+e1030df0f6	ort
 4593dfcd21	ort
 2a6ef99c0c	sprache
 734bc147f7	
-8e4b87d878	
-5932a2e95a	
-deea440adc	person
-553015d247	aufbau
+a710781d31	
+bef302c5ea	
+f6a4a785ad	person
+e49854489f	aufbau
 4f489fdb87	
 317b9c993a	
 47f0f50578	sprache
@@ -19,34 +19,34 @@ cbff0b8d9e
 fec9bb68e9	ethik
 d18c463c4e	
 85dde1b9f3	ethik
-e7d1add251	ethik,text
-7a07073292	ethik,midrasch
+b7ea60eef0	ethik,text
+e295a2168e	ethik,midrasch
 5efb8c9d0d	ethik,frage
-df7e6d48e6	sprache,halacha
-637ab67f9d	orient,halacha
+ad433a9b43	sprache,halacha
+e561876017	orient,halacha
 52b6c2e320	ethik
-cad7eed708	
+e623b5abe9	
 47711bc1b6	ethik
 40fc6e0c30	ethik
-f42ecbf4fb	halacha
-d7cea90cfc	ethik,person
+e374ca3204	halacha
+929b0a7671	ethik,person
 07a03a29a3	
 d6fd1766b0	
 69d00a78ec	
 543d238283	midrasch,halacha
-a20f09d7f2	tradition,aufbau
-ab39f38d54	aufbau
+51e4650610	tradition,aufbau
+67c794c58d	aufbau
 b29e759e1b	person
 c4d43b4983	
 c169afac71	
 8cb866293e	
 493b74430f	midrasch
 e5e3ddaa72	
-630daa5a28	midrasch
-37787c4575	person,midrasch
+bddf566274	midrasch
+08c16584e2	person,midrasch
 51ea7ca471	sprache,aufbau
-36b6d3403f	kult
-0939924e6a	person
+5e2e07a0ed	kult
+bc50ed2a98	person
 5ccda48493	arch,krieg
 252597c13e	
 74657e16c1	sprache,orient
@@ -61,30 +61,30 @@ aeb46d5224	halacha
 30f6e4f509	
 e2570a7d99	
 a7fbb3d5a6	
-695151160c	
+72ceb1ae26	
 c49badbe36	midrasch
 81a872e8ee	ethik
-7329f4bc30	midrasch
-d34fade00e	
+eeee38c874	midrasch
+80d4befb68	
 9e0126e232	ethik
 d1284b59a4	
 b6fcbcae02	ethik
 de8fcbbeff	
 0f312c5c8d	sprache
 85497b6f70	orient,sprache
-6a43993d53	midrasch
-429101988a	person
+fe8187c9b3	midrasch
+429439fbc1	person
 0981ee2dfb	text,midrasch,halacha
-7ddfcea0c5	kult
-7c67b31da8	kult
-d28e836315	midrasch
-0d418c3043	
-65af948357	
-2279412645	hist,kult
+48af3aee10	kult
+b4437b1c2f	kult
+7f18b80a03	midrasch
+68a971649f	
+3e1c24ec95	
+b8ade602e3	hist,kult
 81676be8ba	sprache
 7ee4705fe4	arch,sprache
 579c9dc586	person
-60c0a99568	orient,sprache
+ad49dd862d	orient,sprache
 2db6ef08e7	sprache
 c21ba952bb	
 d431b2b621	
@@ -92,10 +92,10 @@ d431b2b621
 ea1a9787bb	krieg
 243cd69803	
 07ed53f5d3	midrasch
-15101ea37a	midrasch,krieg
+b6ff209f5b	midrasch,krieg
 a4bee110d3	
-d2ec0a04b6	hist
+bb8c66c183	hist
 3c6604cb71	aufbau
 a2fb8583ce	
-48440d30f7	person
+0a66501e19	person
 29707087b1	aufbau,text

@@ -1,7 +1,7 @@
 e88753025c	aufbau
-c60660c35d	tradition,aufbau
+189881cfe6	tradition,aufbau
 c5603f6e75	tradition,hist
-031db4a083	hist
+9c91182f9f	hist
 951eb6c1fb	
 6777a63404	orient
 619b730f62	hist
@@ -9,7 +9,7 @@ a7aa0b9e90	orient
 255c3f0b87	ethik,frage
 82ab8666a6	ethik
 142e8b1d82	
-9573ebfc77	midrasch,orient
+93cd24954d	midrasch,orient
 c9306ac106	aufbau
 9b1e85bec2	halacha
 a78cf75283	ethik,frage,krieg
@@ -22,7 +22,7 @@ e5e9c1d936	arch
 e2faba562d	arch
 4b3c233929	arch
 b5bba1f03c	aufbau
-7c5a2d1a79	halacha
+0a7d1a870a	halacha
 6f118eb80c	halacha,ort
 495a4ef7c6	halacha
 de5cd6ae73	
@@ -61,10 +61,10 @@ e396a8ceb3	orient
 52f401fc23	orient
 2813a11dc7	orient,ethik
 fbce7f3d5c	hist
-6b4234ff01	
-8ba041ec21	
+6d4a937da7	
+58295fabc6	
 86263e50e4	
-b0d5970fd9	hist
+e0d536eb4f	hist
 37a084d039	halacha
 e90bb26a48	halacha
 56e7bba57c	
@@ -72,7 +72,7 @@ acd36d85b8
 f12a3a8769	halacha
 f252486ad4	aufbau
 362d6ed921	sprache,tradition,krieg
-0c98c912e7	krieg
+251d1cf9a1	krieg
 3e587813e8	
 010037b90b	halacha
 04a33e88dd	halacha
@@ -104,15 +104,15 @@ a312f81d34
 e778350bd3	sprache,halacha
 7596825119	orient
 7909ad933a	arch
-8d410ef3de	halacha
+e3383ae2bc	halacha
 25768f7eb1	halacha
 77f9a8d11b	ethik
 af1f04955d	orient
 22031cc710	halacha
 d23ec9c54e	halacha
-4c5cce555d	orient
+11d290af7e	orient
 c134754853	tradition
-9aa0705b3a	halacha
+c8847f1599	halacha
 b31f6a2d7c	halacha
 bd010a722c	tradition
 b90307b039	halacha
@@ -121,13 +121,13 @@ b90307b039	halacha
 33f299b5ff	
 baaa058fb9	arch
 d311cfc0d6	
-4a51a895fd	tradition
+4852cb3386	tradition
 9a6bb2934f	
-2743b44881	text
+8df8db373f	text
 b51ba81dd0	
 9d6dc7f286	halacha
 0bb6f16d9f	halacha
-ce906a6bcf	ethik
+874bffe568	ethik
 4bf61fdf6f	sprache
 d952ec1af7	
 553704c1ab	halacha,ethik
@@ -135,10 +135,10 @@ d952ec1af7
 d2b66211e8	halacha,ethik
 9bbe33866f	orient
 7702849552	sprache,tradition
-886f6bf341	ethik,midrasch
+31a0d1dd74	ethik,midrasch
 3473174c82	halacha,ethik
 eae81eaab2	halacha
-81172f7ea2	hist
+6201fb6891	hist
 b7b5f7138f	
 f6f3874736	halacha
 d501c8b652	ethik
@@ -149,20 +149,20 @@ b952788abf
 9caa42a68e	ethik
 53512a821e	midrasch,ethik
 db3f7f95c8	orient,ethik
-24c730e34e	ethik
+99626f9038	ethik
 8569db32f6	sprache,ethik
 11452568df	halacha
 7ca4075cd7	
 90fdd863b8	arch
 c417372653	
-77708c2c00	halacha
+c548d798c4	halacha
 87fd0ea201	ethik
 32c92f6547	ethik
 4096dc1a4e	
 5f4c98cb8a	sprache
 d2fbcf2ade	tradition
 b6bed0844c	
-31d6c7db02	ethik
+f92b26ef41	ethik
 a3780246f2	orient
 b605a6c836	halacha
 f20b7e0e02	tradition

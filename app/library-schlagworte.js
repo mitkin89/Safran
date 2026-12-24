@@ -10,6 +10,8 @@ const data = () => window.VFV_TAGS || null;
 const has = b => !!(data() && data().books[b]), loading = {};
 const loadBook = b => has(b) ? Promise.resolve() : loading[b] ||= window.loadScript(`schlagworte-${b}.js`, () => has(b)).catch(e => { delete loading[b]; throw e; });
 const load = bs => Promise.all(bs.map(loadBook));
+// Der Kommentar nennt biblische Personen mit hebräischem Namen; wer „Mose“ oder „Abraham“ eintippt, findet sie trotzdem
+const NAMEN = new Map('mose:mosche aaron:aharon abraham:awraham abram:awram isaak:jizchak rebekka:riwka jakob:jaakow esau:esaw rahel:rachel ruben:reuwen simeon:schimon juda:jehuda issachar:jissachar sebulon:sewulun benjamin:binjamin ephraim:efrajim efraim:efrajim manasse:menasche ismael:jischmael laban:lawan nahor:nachor noah:noach sem:schem ham:cham jafet:jefet eva:chawa kain:kajin abel:hewel set:schet henoch:chanoch lamech:lemech eleasar:elasar nadab:nadaw nadav:nadaw abihu:awihu avihu:awihu josua:jehoschua kaleb:kalew abiram:awiram bileam:bilam hur:chur oholiab:oholiaw jochebed:jochewed sihon:sichon samuel:schmuel saul:schaul salomo:schlomo jerobeam:jerowam rehabeam:rechawam elija:elijahu jesaja:jeschajahu jeremia:jirmejahu ezechiel:jecheskel hosea:hoschea hiskija:chiskija josia:joschija nehemia:nechemja gideon:gidon simson:schimschon debora:dewora abimelech:awimelech melchisedek:malkizedek hamor:chamor ahab:achaw isebel:isewel hanna:channa batseba:batschewa absalom:awschalom abner:awner joab:joaw sacharja:secharja haggai:chagai maleachi:malachi rahab:rachaw'.split(' ').map(x => x.split(':'))), query = v => { const q = v.trim().toLowerCase(); return NAMEN.get(q) || q; };
 const low = new WeakMap(), lower = u => { let s = low.get(u); if (s === undefined) low.set(u, s = plain(u[1]).toLowerCase()); return s; };
 // Einheit: [Ebene, HTML, Schlagworte, Ausleger]; f = { tags: Set, name: Nummer | -1, q: Kleinbuchstaben }
 const hit = (u, f) => [...f.tags].every(k => u[2].includes(k)) && (f.name < 0 || u[3].includes(f.name)) && (!f.q || lower(u).includes(f.q));
@@ -125,7 +127,7 @@ function create(host) {
     $('#vfClose').onclick = close;
     $('#vfAll').onclick = () => { all = !all; render(); $('#vfvPanel').scrollTop = 0; };
     $('#vfReset').onclick = () => { f.tags.clear(); f.name = -1; f.q = ''; $('#vfFilter').value = ''; render(); };
-    $('#vfFilter').addEventListener('input', () => { f.q = $('#vfFilter').value.trim().toLowerCase(); render(); });
+    $('#vfFilter').addEventListener('input', () => { f.q = query($('#vfFilter').value); render(); });
     $('#vfBook').addEventListener('change', () => { book = $('#vfBook').value; render(); });
     $('#vfName').addEventListener('change', () => { f.name = +$('#vfName').value; render(); });
     $('#vfvPanel').addEventListener('click', e => {
@@ -139,5 +141,5 @@ function create(host) {
   }
   return { open, refresh, select, render, available, load };
 }
-return { create, pick, hit, BOOKS };
+return { query, create, pick, hit, BOOKS };
 })();
