@@ -27,10 +27,12 @@ f5f00d10d1	aufbau
 86f4685918	
 120e61f70e	
 4f7dd82ed4	
+4bba4561bd	orient,kult
+ae4ed013db	tradition,orient,kult
 ef07db571d	kult,aufbau
 ee969c8e4a	orient,aufbau
 8fa8e7131d	ethik,kult,frage
-79548ea107	orient,sprache
+db79ca9439	orient,sprache
 150e479aca	
 c48b2073f1	sprache
 eb4e09077b	midrasch,ethik,antwort
@@ -90,4 +92,5 @@ a9f3c7d7ad
 ee13b7f3c6	ethik
 5bb6774043	hist
 f3bd82b7c5	midrasch
+4d172d8ff2	arch
 32a9c4bf64	text

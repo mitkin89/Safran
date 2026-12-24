@@ -1,6 +1,6 @@
 # Bamidbar 19 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Wer einen Toten berührt, ist sieben Tage unrein. Rein wird er nur durch Wasser, in das Asche einer roten Kuh gemischt ist. Zuerst wird erklärt, wie man diese Asche gewinnt (V. 1–10), dann, wer sie braucht und wie man sie anwendet (V. 11–22). Milgrom sieht in dem Kapitel eine Einheit aus zwei gleich gebauten Hälften. Beide beginnen mit „Dies ist …“ (V. 2 und 14), und beide führen über die Reinigung zur Warnung vor dem, der sie versäumt (V. 13 und 20). Auch die Überschrift hält sie für ihn zusammen. In V. 2 heißt es „Satzung der Tora“, in V. 14 nur noch „die Tora“. Das fehlende Wort „Satzung“ kommt in V. 21 nach und schließt den Rahmen. V. 17 verbindet schließlich zwei Ausdrücke der ersten Hälfte: Aus der „Verbrennung der Kuh“ (V. 6) und dem „Sündopfer“ (V. 9) wird dort die „Verbrennung des Sündopfers“. Schon die Weisen zählten sieben Dinge, die hier je siebenmal vorkommen, etwa die Kuh mit ihrer Asche und die Priester (bei Milgrom). Kein Gesetz galt ihnen als rätselhafter. Dieselbe Asche macht Unreine rein und Reine unrein, und selbst König Salomo soll daran gescheitert sein. Umstritten sind vor allem fünf Fragen: warum das Gesetz hier steht, ob die Kuh ein Opfer ist, wie der Widerspruch ihrer Wirkung zu verstehen ist, was ein Unreiner dem Heiligtum antut, ohne es zu betreten, und wozu das Ganze dient.
 
@@ -14,6 +14,10 @@ Den Auftrag, mit dem Volk zu reden, erhält Mose allein, denn in V. 2 stehen „
   - Es antwortet auf Korachs Anhänger: So der Netziv. Die zweihundertfünfzig Männer wollten heiliger sein, als die Tora ihnen erlaubte, und zerstörten damit mehr, als sie gewannen. Bei der Kuh geht es allein um Reinheit und nicht um Heiligkeit. Auch hier darf niemand eigenmächtig mehr verlangen.
   - Es bereitet auf die Kriege vor: So Daʿat Mikra an zweiter Stelle. Bald wird Israel im Ostjordanland kämpfen und viele müssen sich danach reinigen (31,19–24).
   - Weitere Gründe, besonders das Sterben der Wüstengeneration und Mirjams Tod, stehen zu 20,1.
+- *Welche sieben Dinge kommen je siebenmal vor?* Olam ha-Tanach führt die Zählung der Weisen aus. Drei Beispiele:
+  - Verbrannt werden Haut, Fleisch, Blut und Mist, dazu Zedernholz, Ysop und rote Wolle.
+  - Unrein werden im Zelt die Bewohner, die Eintretenden und die offenen Gefäße, im Freien jeder, der einen Erschlagenen, einen anderen Toten, einen Knochen oder ein Grab berührt.
+  - Priester zählt man ebenfalls sieben, Mose und Aaron eingeschlossen.
 
 **2 „Dies ist die Satzung der Tora: Die Israeliten sollen dir eine rote Kuh bringen, makellos, ohne Fehler, auf die noch kein Joch gekommen ist.“**
 Es ist eine ausgewachsene Kuh und kein Kalb (Alter, ähnlich Ibn Esra). „Satzung der Tora“ steht nur noch einmal in der Bibel, wenn Eleasar nach dem Krieg gegen Midian dasselbe Gesetz anwendet (31,21; Daʿat Mikra, Milgrom).
@@ -31,6 +35,8 @@ Es ist eine ausgewachsene Kuh und kein Kalb (Alter, ähnlich Ibn Esra). „Satzu
 - *Warum „makellos“ und dazu „ohne Fehler“?* Für Luzzatto verstärkt ein Ausdruck den anderen, wie in Lev 22,21. Die Weisen beziehen „makellos“ auf die Farbe: vollkommen rot. Daʿat Mikra folgt ihnen, und auch Milgrom zieht ihre Deutung am Ende vor, weil sie erklärt, warum die Kuh so selten ist.
 - *Warum eine Kuh?* Milgrom sucht den Grund in Lev 4. Ein einzelner Israelit bringt als Sündopfer immer ein weibliches Tier. Diese Asche ist für viele Einzelne da, und die Kuh ist das größte weibliche Opfertier und gibt am meisten Asche. Ein Stier hätte für den Hohepriester oder die ganze Gemeinde gestanden.
 - *Warum kein Joch?* Sie soll noch nie dem Alltag gedient haben (Milgrom, Alter). Dasselbe gilt für das Kalb, dem man nach einem ungeklärten Mord das Genick bricht (Dtn 21,3), und für die Kühe, die die Bundeslade zurückbrachten (1 Sam 6,7). Keines dieser Tiere war als Opfer ausgesucht, auch wenn man die Kühe vor der Lade am Ende doch darbrachte (1 Sam 6,14). Bei gewöhnlichen Opfern schadet frühere Arbeit nach den Weisen nicht (Milgrom). Daʿat Mikra stellt das Kalb und die rote Kuh nebeneinander: Beide kommen nicht auf den Altar und sind keine Opfer im üblichen Sinn (mehr zu V. 9).
+- *Galt das Joch auch bei anderen Völkern als Hindernis?* Bei den Hethitern war es ein schweres Vergehen, mit einem Tier zu arbeiten, das den Göttern geopfert werden sollte (Olam ha-Tanach). In Israel verbietet die Tora diese Arbeit bei der Erstgeburt des Rindes (Dtn 15,19).
+- *Wie malte man sie später?* Olam ha-Tanach zeigt eine Seite aus einem italienisch-aschkenasischen Festgebetbuch in der Schocken-Bibliothek in Jerusalem. Mosche ben Avraham hat es 1441 abgeschrieben. Zum Schabbat Para, dem „Schabbat der Kuh“, ist dort die rote Kuh gemalt.
 
 **3 „Gebt sie dem Priester Eleasar. Man führt sie vor das Lager hinaus und schlachtet sie vor seinen Augen.“**
 In der Zeit des Tempels führte man sie auf den Ölberg (Milgrom, Daʿat Mikra).
@@ -56,6 +62,8 @@ Dieselben drei Dinge braucht man bei der Reinigung des Aussätzigen (Lev 14,4; s
   - Sie verstärken die Reinigung: So Milgrom. Zeder und Wolle fügen weiteres Rot hinzu, der Ysop hält Flüssigkeit und eignet sich zum Sprengen (V. 18). Ähnliche Stoffe kennt ein babylonisches Ritual zum Bespannen einer Tempelpauke: Der Stier wurde mit Zedernbalsam besprengt, mit Zedernholz verbrannt und in einem roten Tuch begraben.
   - Sie mahnen zur Demut: So Mosche ha-Darschan (bei Raschi). Wer sich hoch erhoben hat wie eine Zeder, soll klein werden wie Ysop und Wurm.
   - Sie warnen vor beiden Extremen: So Sforno. Die Zeder steht für Hochmut, der Ysop für das Gegenteil, und das Rot der Sünde gehört zu beiden. Wer ein Volk führt, darf auch nicht zu klein von sich denken; Saul wurde das zum Vorwurf gemacht (1 Sam 15,17).
+- *Was nützt der Ysop in der Asche, wenn er nicht rot ist?* Rabbi Jehuda sagt in der Tosefta (Para 4,10): Wollte man mehr Brennstoff, so nahm man nur Bündel von Ysop, denn seine Asche ist schön und reichlich (Olam ha-Tanach).
+- *Zeder oder Wacholder?* Die Zeder wächst im Libanon und nicht im Land Israel. Darum dachten schon einige der frühen Weisen an den Wacholder, und auch neuere Ausleger folgen ihnen (Olam ha-Tanach).
 - *Was verbindet die Kuh mit Lev 14 und Lev 16?* Milgrom stellt drei Reinigungen nebeneinander.
   - Beim Aussätzigen dient das Blut eines Vogels zum Sprengen auf den Menschen, mit denselben Zutaten. Der Vogel heißt aber nicht Sündopfer, und ein zweiter trägt die Unreinheit lebend davon.
   - Am Versöhnungstag reinigt das Blut von Sündopfern das Heiligtum. Auch dort trägt ein lebendes Tier etwas fort, der Bock für Asasel.
@@ -70,6 +78,7 @@ Erst die Kleider, dann der Körper, denn sonst würde das ungewaschene Gewand ih
 **9 Ein Reiner sammelt die Asche und legt sie außerhalb des Lagers an einen reinen Ort. Dort wird sie für das „Wasser der Reinigung“ aufbewahrt. „Ein Sündopfer ist es.“**
 Die Asche einer einzigen Kuh reicht für sehr viele Menschen. Seit Mose hat es nach Rabbi Meir nur sieben rote Kühe gegeben, nach den anderen Weisen neun (Mischna, bei Daʿat Mikra). Die Asche der ersten hob man nach der Mischna auf und mischte etwas davon unter jede spätere (Netziv). In der Zeit des Tempels teilte man die Asche in drei Teile: einen für das Volk, einen für die Zubereitung weiterer Kühe und einen zur Aufbewahrung.
 - *Was heißt *me nidda*?* „Wasser zum Sprengen“, sagen Luzzatto und Daʿat Mikra wie Raschi und die Septuaginta; sie leiten das Wort von „werfen“ ab. Ibn Esra denkt an „fernhalten“. Milgrom versteht „Wasser, das Unreinheit entfernt“, und verweist auf Sach 13,1, wo es neben dem Wort für Entsündigung steht.
+- *Was spricht für „Wasser zum Sprengen“?* Ein verwandtes Wort im Akkadischen, *nadu*, bedeutet nach Olam ha-Tanach „sprengen“. Auch die aramäischen Übersetzungen verstehen den Ausdruck so.
 - *Ist die Kuh ein Sündopfer?*
   - Nein, sagt der Netziv. Sie hat keine Heiligkeit wie ein Altaropfer, sondern gehört zum Besitz des Heiligtums. Darum darf bei ihr sogar ein Priester mitwirken, der gerade trauert. Auch Daʿat Mikra zählt sie nicht zu den Opfern.
   - Nur dem Namen nach: So Raschi, dem Daʿat Mikra folgt. *Chattat* heißt hier „Entsündigung“. Außerdem lehrt das Wort, dass man die Kuh wie Heiliges zu nichts anderem gebrauchen darf. Alter spricht von einer Art Erklärung: Auf den Altar kommt sie nicht, aber die Asche leistet Ähnliches wie ein solches Opfer.
@@ -118,6 +127,7 @@ Neu ist, dass man nichts berühren muss. Es genügt, unter demselben Dach zu sei
 **15 Jedes offene Gefäß, auf dem kein festgebundener Deckel sitzt, ist unrein.**
 Gemeint sind Gefäße aus Ton, das übliche Geschirr jener Zeit. Unreinheit dringt bei ihnen nur durch die Öffnung ein, und ein dichter Verschluss schützt den Inhalt (Daʿat Mikra, Milgrom).
 - *Wie sah der Verschluss aus?* Nach Funden band man den Deckel mit Schnüren fest, die durch Löcher im Deckel und durch die Henkel liefen (Milgrom, Daʿat Mikra). Es kommt aber nicht auf die Schnur an, sondern darauf, dass der Deckel das Gefäß ganz schließt (Daʿat Mikra).
+- *Warum heißt der Deckel* zamid*?* Sonst ist *zamid* in der Bibel ein Armreif. Nur hier bezeichnet das Wort den Deckel eines Gefäßes. Im Akkadischen gibt es dieselbe Bedeutung, und auch die aramäischen Übersetzungen verstehen es so (Olam ha-Tanach).
 - *Wird ein solches Gefäß wieder rein?* Milgrom versteht „unrein“ hier als endgültig, weil bei den anderen Fällen „sieben Tage“ dabeisteht. Unrein gewordene Tongefäße muss man zerbrechen; so steht es auch in der Tempelrolle aus Qumran.
 
 **16 Unter freiem Himmel wird sieben Tage unrein, wer einen Erschlagenen, einen Toten, einen Menschenknochen oder ein Grab berührt.**
@@ -130,6 +140,7 @@ Ohne Dach überträgt sich die Unreinheit nur durch Berührung (Raschbam, Ramban
 - *Was kommt zuerst, Asche oder Wasser?* Der Wortlaut klingt, als gieße man Wasser auf die Asche. Nach den Weisen ist es umgekehrt: Erst schöpft man Wasser, dann streut man Asche darauf, so dass sie sichtbar bleibt. Ramban liest es im Vers selbst: Das Wasser soll frisch in das Gefäß kommen und danach mit der Asche verrührt werden. Daʿat Mikra erinnert daran, dass Mose auch den Staub des Goldenen Kalbs auf Wasser streute (Ex 32,20) und der Priester Staub in das Wasser für die verdächtigte Frau gibt (5,17). Milgrom überlegt, ob man das Wasser durch ein Tuch mit Asche seihte.
 - *Muss der „Reine“ ein Priester sein?* Ibn Esra vermutet es. Milgrom betont das Gegenteil: Jeder darf es tun. In der Umwelt war das Sache eines Beschwörers, hier braucht es niemanden mit besonderer Macht.
 - *Warum ist die Reihenfolge anders als in V. 16?* Nach Daʿat Mikra kehrt die Bibel Aufzählungen beim zweiten Mal gern um. Der Netziv findet einen Grund. Hier genügt schon ein kleines Stück Knochen, sofern man weiß, dass es von einem Menschen stammt. Das erkennt man daran, dass es bei einem Toten oder in einem Grab lag.
+- *Womit reinigte man anderswo?* In Mesopotamien wechselte oder wusch der Unreine seine Kleider und badete. Man besprengte ihn mit Wasser, in dem Tamariske und eine Pflanze namens *tullal* waren, räucherte und bestrich ihn mit reinigenden Stoffen. Hatte jemand Angst, ein Dämon aus dem Staub eines Trauerortes habe ihn gepackt, so kam eine Beschwörung hinzu (Olam ha-Tanach).
 
 **19 Der Reine besprengt den Unreinen am dritten und am siebten Tag. Am siebten Tag wäscht dieser seine Kleider, badet und ist am Abend rein.**
 Drei Dinge kommen am letzten Tag zusammen: die zweite Besprengung, das Bad und der Sonnenuntergang (Daʿat Mikra).

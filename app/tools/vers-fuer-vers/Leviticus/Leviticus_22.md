@@ -1,6 +1,6 @@
 # Wajikra 22 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Kapitel 21 schloss Priester mit einem Leibesfehler vom Altardienst aus, ließ sie aber von den heiligen Gaben essen. Kapitel 22 zieht hier eine Grenze: Wer unrein ist, darf auch nicht essen (Daʿat Mikra, Milgrom). Der erste Teil (V. 1–16) regelt, welche Priester und welche Angehörigen ihres Hauses heilige Speise genießen dürfen. Der zweite (V. 17–30) richtet sich an ganz Israel und beschreibt, welche Tiere als Opfer taugen. Leibtag ordnet das Kapitel nach drei Fragen: Ist der Mensch geeignet, ist das Tier geeignet, und stimmen die Umstände? Mit V. 31–33 endet für ihn die Reihe der Gesetze über die Heiligkeit des Menschen, die in Kap. 18 begann; ab Kap. 23 geht es um die Heiligkeit der Zeit. Milgrom macht auf den kunstvollen Aufbau aufmerksam. V. 1–16 sind spiegelbildlich um die Priestertochter (V. 12–13) gebaut. Das Wort für „Wohlgefallen“ oder „annehmen“ steht in V. 19–29 siebenmal, und „ich, der Ewige, heilige“ kehrt von 20,8 bis 22,32 ebenfalls siebenmal wieder.
 
@@ -46,12 +46,14 @@ Gemeint ist ein Tod durch Gottes Hand, nicht durch ein Gericht (Hoffmann, Daʿat
 **11 Der gekaufte und der im Haus geborene Sklave des Priesters dürfen mitessen.**
 Entscheidend ist die dauerhafte Zugehörigkeit zum Haus. Der hebräische Knecht ist ausgeschlossen, weil er nicht Eigentum seines Herrn ist (Hoffmann, nach den Weisen). Philo (bei Milgrom) nennt praktische Gründe: Der Sklave hat niemanden außer seinem Herrn, und was man ihm verweigert, nähme er heimlich.
 - *Und die Frau des Priesters?* Sie darf essen, obwohl der Text sie nicht nennt. Die Weisen leiten es aus „Erwerb seines Geldes“ ab; Daʿat Mikra hält für möglich, dass dies nur eine Anlehnung für mündlich Überliefertes ist. Nach Luzzatto schließt die männliche Form sie ein. Hoffmann verweist auf Num 18,13, wo jeder Reine im Haus des Priesters essen darf.
+- *Wer gehört zu einem Haus?* Olam ha-Tanach erklärt es vom „Vaterhaus“ her. Das ist die kleinste Einheit der Gesellschaft: Menschen, die beisammen wohnen, ihren Besitz gemeinsam verwalten und dem Vater unterstehen. Die Söhne wohnten wohl in Häusern, die dicht beieinanderstanden. Wer fest dazugehört, isst mit. Der Gast und der Lohnarbeiter bleiben nur eine Zeit lang.
 
 **12 Heiratet die Tochter eines Priesters einen Nichtpriester, verliert sie das Recht auf die heiligen Gaben.**
 Der Vers betont den Gegensatz: Sklaven des Hauses essen mit, die verheiratete Tochter nicht mehr (Milgrom, ähnlich Daʿat Mikra). Die Weisen finden im Vers auch die Frau, die mit einem ihr verbotenen Mann verkehrt hat; sie verliert das Recht für immer (Hoffmann).
 
 **13 Ist sie verwitwet oder geschieden, kinderlos und ins Vaterhaus zurückgekehrt, darf sie wieder essen.**
 Daʿat Mikra vermutet einen alten Brauch: Bei den Eltern fand die kinderlose Witwe Unterhalt und Schutz. Milgrom nennt Beispiele: Tamar kehrt zu ihrem Vater zurück (Gen 38,11), und Noomi schickt ihre Schwiegertöchter heim (Rut 1,8). Eine Witwe mit Kindern versorgte nach Milgrom die Familie des Mannes. Zu den Kindern zählen auch Enkel (Hoffmann, Daʿat Mikra). Nach den Weisen erhält sie nur das Recht auf die Hebe zurück, nicht auf Brust und Schenkel der Friedensopfer. Umgekehrt isst eine Israelitin, die Witwe eines Priesters ist und von ihm ein Kind hat, weiter von den Gaben (Hoffmann, Daʿat Mikra, Milgrom).
+- *Warum kommt es auf Kinder an?* Olam ha-Tanach erklärt es aus dem Unterhalt. Hat die Frau Kinder, so lebt sie von dem Land, das diese von ihrem Vater erben. Ohne Kinder steht sie mittellos da. Dann muss ihr Vater sie aufnehmen, und nach seinem Tod ist es Aufgabe ihrer Brüder.
 - *Warum wird das Verbot für Fremde wiederholt?* Es leitet zu V. 14 über (Hoffmann, Milgrom). Nach Daʿat Mikra bekräftigt es nach der Ausnahme die Grundregel.
 
 **14 Wer versehentlich Heiliges isst, ersetzt es dem Priester und gibt ein Fünftel dazu.**
@@ -92,6 +94,7 @@ Die Liste entspricht weitgehend den Fehlern der Priester in 21,18–20 (Alter, M
 
 **24 Tiere mit verletzten oder entfernten Hoden dürfen nicht geopfert werden, „und in eurem Land sollt ihr es nicht tun“.**
 Die vier Ausdrücke bezeichnen Arten der Kastration, nach Schwere geordnet (Alter, Milgrom).
+- *Warum stehen diese vier Fehler für sich?* Olam ha-Tanach vergleicht die Listen. Die acht Fehler in V. 22–23 versteht es als natürliche. Die vier in V. 24 kommen von einer Verletzung. Der Vers verbietet außerdem, Tiere zu kastrieren. Vielleicht steht er deshalb getrennt von V. 22.
 - *Was ist im Land verboten?* Nach den Weisen das Kastrieren überhaupt, bei allen Tieren und auch außerhalb des Landes. Dem folgen Hoffmann und Daʿat Mikra: Auch für bessere Arbeitskraft oder Mast darf man Tiere nicht unfruchtbar machen. Milgrom bezieht den Satz mit Vorbehalt auf Opfer an anderen Heiligtümern des Landes; Alter folgt ihm vorsichtig.
 - *Was spricht für das allgemeine Verbot?*
   - Diese Fehler stehen getrennt von den übrigen, also wird etwas Neues verboten (Hoffmann).

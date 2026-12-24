@@ -1,6 +1,6 @@
 # Genesis 38 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel unterbricht die Josefsgeschichte und erzählt von Juda und seiner Schwiegertochter Tamar. Alter und Sarna zeigen, dass es durch viele Stichworte mit seiner Umgebung verbunden ist: hinabsteigen, erkennen, trösten, Pfand, Ziegenböckchen, Gewand. Zugleich beginnt hier die Linie, aus der König David hervorgeht. Daʿat Mikra stellt das Kapitel darum unter das Thema der Anfänge von Judas Königtum.
 
@@ -15,6 +15,7 @@ Das Kapitel unterbricht die Josefsgeschichte und erzählt von Juda und seiner Sc
 
 **1 Juda trennt sich von den Brüdern und zieht nach Adullam.**
 Er steigt vom Bergland in das westliche Hügelland hinab. Dasselbe Verb beschreibt vorher und nachher den Weg nach Ägypten (Alter, Daʿat Mikra). Adullam spielt später in Davids Leben eine Rolle (Sarna, Daʿat Mikra). „Ein Mann aus Adullam“ meint nach Daʿat Mikra einen Großen des Ortes, so wie Briefe der Amarna-Zeit den König von Hazor „Mann von Hazor“ nennen. Der Name Chira gleiche dem des tyrischen Königs Hiram.
+- *Wo lag Adullam?* Man setzt die Stadt mit der Ruine Chirbet esch-Scheich Madkur gleich, südlich des Terebinthentals (Emek ha-Ela) und etwa elf Kilometer südlich von Bet-Schemesch. Der alte Name klingt in der Ruine Id el-Ma nebenan nach. Vor der Landnahme hatte die Stadt einen kanaanäischen König (Jos 12,15). In ihren Höhlen sammelte David seine Männer (1 Sam 22,1–2), und Rehabeam baute sie zur Festung aus (2 Chr 11,7; Olam ha-Tanach).
 - *Wann geschieht das?* Vom Verkauf Josefs bis zum Umzug nach Ägypten vergehen nur zweiundzwanzig Jahre, und nach 46,12 hat Perez dann schon Söhne. Eine alte jüdische Zeitrechnung lässt Judas Söhne darum schon mit sieben oder acht Jahren Väter werden, was Luzzatto für unmöglich hält. Luzzatto (mit Ibn Esra und Gersonides) und Daʿat Mikra setzen Judas Heirat vor den Verkauf, auch Alter und Grumet rechnen damit. Seit Jakobs Rückkehr waren bis dahin elf Jahre vergangen (Luzzatto zu 37,2). Dass Juda beim Verkauf dennoch bei den Brüdern ist, erklärt Gersonides so: Er ging hin und her. Sarna widerspricht: „Um jene Zeit“ knüpfe an den Verkauf an, wie der Ausdruck auch in 21,22 zeige. Die Jahre reichten knapp, wenn die drei Söhne Jahr für Jahr geboren wurden, Er mit etwa achtzehn heiratete und die Zwillinge beim Umzug erst etwa ein Jahr alt waren. Zu 46,12 passt das nicht. Sarna nennt dafür unter anderem die Erklärung, dass die Liste auch später geborene Enkel mitzählt.
 - *Warum steht es dann hier?* Luzzatto (nach seinem Schüler Ehud Lolli): Was die ganze Familie betrifft, geht Judas eigener Geschichte vor. Nach einem Midrasch, den Sarna erwähnt, trennte sich Juda im Unfrieden, denn die Brüder verübelten ihm nun seinen Rat. Sarna hört zudem die Abgeschiedenheit des Stammes in der Zeit vor den Königen heraus, auf die auch Dtn 33,7 anspiele.
 - *Nur ein Ortswechsel?* Grumet sieht einen Bruch mit Jakob und dem Bund. Die älteren Brüder griffen nach der Führung in der Familie. Juda dagegen will eine eigene gründen, und seine Heirat mit einer Kanaaniterin (V. 2) passt dazu.
@@ -26,6 +27,7 @@ Ihr Name bleibt ungenannt. Sie heißt nur „Tochter Schuas“, hebräisch *bat 
 **3–5 Drei Söhne werden geboren: Er, Onan und Schela.**
 Den ersten benennt der Vater, die anderen die Mutter. Alter liest mit einigen Textzeugen auch beim ersten „sie nannte“. „Er“ klingt nach „wach“ (Sarna) oder „eifrig“ (Daʿat Mikra), „Onan“ nach „Kraft“ (Sarna, Daʿat Mikra).
 - *Schela und Kesib:* Der Ort heißt sonst Achsib und liegt in Juda. Dort saß später eine Sippe Schelas (1 Chr 4,22); darum wird der Ort gerade bei ihm genannt (Sarna). Beide Namen erinnern an hebräische Wörter für „täuschen“. Luzzatto erklärt den Namen des Kindes daraus, im Anschluss an Ramban. Daʿat Mikra leitet ihn von „Ruhe“ ab, hört aber ebenfalls den Hinweis darauf, dass Juda Tamar mit Schela hinhalten wird. Vielleicht stammte von hier auch Bar Kochba, der seinen Namen „Ben Kosiba“ schrieb (Daʿat Mikra).
+- *Ein Fund zu Achsib:* 1968 kam in Lachisch eine beschriftete Scherbe zutage, die ein „Haus Achsib“ zu nennen scheint. Vielleicht gehörte es zu den Werkstätten, die nach 1 Chr 4,21–23 in Schelas Sippe für den König arbeiteten. Wo Achsib genau lag, ist unsicher. Der Name selbst kommt wohl von einer semitischen Wurzel für „fruchtbar, reichlich“ (Olam ha-Tanach). Der Anklang an das Täuschen wäre dann ein Wortspiel.
 
 **6 Juda wählt für Er eine Frau namens Tamar.**
 Dass der Vater die Ehe stiftet, war üblich (Sarna, Daʿat Mikra). Der Name bedeutet „Dattelpalme“ und kommt in der Bibel sonst nur in Davids Familie vor (Sarna). Ihre Herkunft verschweigt der Text; eine verbreitete Überlieferung zählt sie zu den Nachkommen Sems (Daʿat Mikra).
@@ -59,6 +61,7 @@ Wörtlich heißt es, Juda „ließ sich trösten“. Jakob hatte das in 37,35 ve
 **13–14 Tamar legt die Witwenkleider ab, verhüllt sich und setzt sich an den Weg.**
 Sie hat verstanden, dass man sie hinhält: Schela ist erwachsen, und nichts geschieht. Die vielen Verben hintereinander zeigen, wie rasch sie handelt (Daʿat Mikra). Wie in Josefs Geschichte dient ein Kleidungsstück der Täuschung (Alter, Sarna). Die Witwenkleider trug sie vielleicht länger als üblich, als Zeichen des uneingelösten Anspruchs (Sarna).
 - *Wo sitzt sie?* „Petach Enajim“ lässt sich als „Eingang von Enajim“ verstehen, eines Ortes bei Adullam und Timna, der in Jos 15,34 Enam heißt (Luzzatto, Sarna, Daʿat Mikra). Der Name bedeutet vielleicht „zwei Quellen“ (Luzzatto, Alter). Alter erinnert das an die Brautwerbung am Brunnen, nur dass hier ein Geschäft daraus wird.
+- *An welcher Straße?* Von Adullam nach Timna gab es mehrere Wege. Olam ha-Tanach vermutet Enajim an dem, der über Socho und Jarmut nach Bet-Schemesch führt. Etwa drei Kilometer südlich von Bet-Schemesch liegen dort die reichen Quellen von En Bulus. Auf der Ruine daneben, Chirbet el-Alja, fand man Scherben aus der Eisenzeit.
 - *Warum richtet sie sich an Juda?* Nach altem Brauch, der auch in hethitischen Gesetzen steht, war der Schwiegervater für die Schwagerehe verantwortlich (Sarna). Daʿat Mikra nimmt an, dass diese Pflicht auch ihn selbst treffen konnte. Es beruft sich auf Rabbi Maimon, den Vater des Maimonides: Vor der Tora ging sie vom Bruder auf den Vater oder andere Verwandte über.
 - *Was wurde aus Schela?* Erzählt wird nichts mehr von ihm. Seine Sippe steht aber in Num 26,20, und einen Sohn nannte er Er, wie den verstorbenen Bruder (1 Chr 4,21; Sarna).
 
@@ -77,6 +80,7 @@ Juda hat nichts zum Bezahlen bei sich, er handelt also aus einem plötzlichen An
 
 **18 Sie erhält Siegel, Schnur und Stab und wird schwanger.**
 Das Siegel, meist eine kleine Rolle an einer Schnur, vertrat die Unterschrift und war etwas sehr Persönliches (Alter, Sarna). Herodot berichtet, dass jeder Babylonier Siegel und Stab bei sich trug (Luzzatto, Sarna). Auch der Stab trug wohl ein persönliches Zeichen. Aus Syrien kennt man Bronzestäbe mit kleinen Löwenköpfen, allerdings erst aus dem 8.–7. Jahrhundert v., aus anderen Gegenden Stabköpfe mit eingeritzten Namen (Sarna). Juda gibt also viel aus der Hand.
+- *Wie sahen solche Siegel aus?* In Tel Bira südöstlich von Akko fand man ein mit Gold verziertes Rollsiegel aus dem 14. bis 12. Jahrhundert v. In Ägypten trug man ein solches Siegel an einer Kette aus langen bunten Fayenceperlen und kleinen Goldperlen. Andere Siegel hingen noch an der Nadel, mit der man sie am Gewand feststeckte (Olam ha-Tanach).
 - *Warum lässt er sich darauf ein?* Daʿat Mikra meint, die Leidenschaft habe ihn die Folgen nicht bedenken lassen. Nach Sarna rechnet der wohlhabende Mann damit, das Pfand schnell und ohne Mühe auszulösen.
 - *Zeichen des Königtums?* Siegel und Stab gehören in der Bibel auch zu Herrschern (1 Kön 21,8; Ez 19,11). Daʿat Mikra sieht darin einen Hinweis: Ohne es zu wissen, macht Juda Tamar zur Mutter der Könige.
 
@@ -94,6 +98,7 @@ Er hat seine Schuldigkeit getan, denn er hat den Lohn geschickt (Luzzatto, Daʿa
 **24 Juda erfährt von Tamars Schwangerschaft und verurteilt sie zum Feuertod.**
 Tamar gilt als an Schela gebunden, darum wird ihr Verhalten wie Ehebruch behandelt (Luzzatto nach Raschbam, Sarna, Daʿat Mikra). Als Familienoberhaupt entscheidet Juda über Leben und Tod (Luzzatto, Sarna), und zwar ohne jede Prüfung (Alter).
 - *Warum Feuer?* Luzzatto erklärt die Härte aus der verletzten Familienehre, die Jakobs Söhnen viel galt. Sarna erwägt kanaanäischen Brauch, mit Ramban Judas hohen Rang oder eine Verbrennung erst nach der Steinigung. Das Letzte lehnt Luzzatto ab: Dann stünde hier „sie soll gesteinigt werden“. Die Tora kennt die Feuerstrafe nur in zwei Fällen (Lev 20,14; 21,9; Sarna).
+- *Feuer bei Hammurabi:* Auch seine Gesetze (§ 110) kennen den Feuertod für eine Frau, die eine besondere Würde verletzt: für die Priesterin, die eine Schenke eröffnet oder betritt. Olam ha-Tanach vergleicht die Tochter des Priesters in Lev 21,9. So habe hier Judas Rang die Strafe verschärft.
 - *Warum schweigt Tamars Vater?* Luzzatto vermutet, dass er von dem Pfand wusste und auf dessen Wirkung vertraute.
 
 **25 Tamar schickt Juda das Pfand: „Erkenne doch, wem das gehört.“**
@@ -119,4 +124,5 @@ Perez wird Stammvater Davids, der von ihm an gezählt die zehnte Generation bild
 
 **30 Danach kommt der Bruder mit dem roten Faden, Serach.**
 Der Name bedeutet „Aufleuchten“ und passt zur roten Farbe des Fadens (Alter, Sarna, Daʿat Mikra). Luzzatto denkt an die Sonne, die sich verbirgt und wieder hervortritt. Alter erinnert das Rot an Esau, der ebenfalls den ersten Platz verlor. Indem Juda die Namen gibt, bekennt er sich öffentlich als Vater (Daʿat Mikra).
+- *Kann Sonnenaufgang „rot“ bedeuten?* Raschbam belegt es aus 2 Kön 3,22: Die Sonne ging über dem Wasser auf, und die Moabiter sahen es rot wie Blut. Auch dort steht das Verb, von dem der Name Serach kommt (Olam ha-Tanach).
 - *Ein Makel in Davids Stammbaum?* Daʿat Mikra führt dazu den Talmud an: Wer ein Volk leitet, soll dunkle Stellen in seiner Herkunft haben, damit er nicht überheblich wird.

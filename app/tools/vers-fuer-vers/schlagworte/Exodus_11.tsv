@@ -21,12 +21,16 @@ ef01d800e6	ethik,frage
 ff00a0b359	ethik
 9a911d1520	person
 b75cf0d95c	person
+7eec223e3e	orient
+2876990b8e	aufbau
 1f201b2f83	
 4fc12b1522	
 7dbc0b6171	hist
 87936c7644	midrasch
+447f561c89	sprache
 7568f42b6b	orient,tradition
 7d3de378a9	
+8f097ae72d	arch
 bfc41718b3	
 5690edff5c	midrasch,ethik
 e2bf79ac99	ethik
@@ -40,6 +44,7 @@ b441e07a68
 8e3b9fe23a	
 62db6cc7b9	orient
 49524d7992	sprache,arch
+929a93039d	sprache
 2e8e6d838f	
 27a3c97f69	
 8041b893c2	person
@@ -51,3 +56,4 @@ c0df2bea3f	aufbau
 0ee6ab6385	aufbau
 09cf31c67d	ethik
 f33b715774	aufbau
+962cd60ae7	aufbau

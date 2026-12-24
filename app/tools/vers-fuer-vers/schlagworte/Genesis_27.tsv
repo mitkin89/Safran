@@ -5,7 +5,7 @@ cf6c7b7f06	aufbau,person
 3764f3a972	person,midrasch
 4140c9a26e	midrasch
 a9e1772dd7	person
-8b130c1efb	sprache
+a6f2552e4b	sprache
 269f06d69f	orient
 6333c14332	
 62b931c9b8	
@@ -24,7 +24,7 @@ cc7d1f0fdc	aufbau
 c7b0854176	aufbau
 0bbccb80ee	ethik
 05b928bb14	sprache
-3c9e970613	midrasch
+fdcd8ce6d4	midrasch
 50caa8b673	
 75cfd49582	person,midrasch
 bb7b844056	midrasch,ethik
@@ -47,7 +47,7 @@ e653003ece
 f18ae63a0a	
 0788ad17eb	
 91a18a71f3	person
-a69cdc5d95	midrasch
+135403b163	midrasch
 f54a424150	ort,halacha
 d54e3d77b3	
 50b99d4be0	person
@@ -64,7 +64,8 @@ efdc6f04d0
 6e1461a101	person
 7f21bccfc6	ethik
 a7fc208b97	person
-1a5e1e7704	sprache,midrasch
+5f6f1ad5e1	aufbau
+ed20ed0471	sprache,midrasch
 75da3a01d9	ethik,frage
 e4a432a1b3	ethik,aufbau
 665c46555c	ethik
@@ -79,6 +80,7 @@ abe33c115c
 2d66553ceb	
 d9438911ae	sprache
 3ecf923301	
+b0c9c312d7	arch
 b98110aa49	sprache
 ae8f20057c	ethik
 81487ef2f5	hist

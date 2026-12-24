@@ -1,6 +1,6 @@
 # Genesis 47 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jakobs Familie erhält vom Pharao die Erlaubnis, in Goschen zu wohnen. Dann folgt ein Bericht über Josefs Maßnahmen in der Hungersnot: Geld, Vieh, Land und Arbeitskraft der Ägypter gehen an die Krone über. Am Ende steht Jakob, der seinen Tod nahen fühlt und nicht in Ägypten begraben werden will.
 
@@ -28,6 +28,8 @@ Ohne Weide können sie von ihrem Beruf nicht leben. Deshalb suchen sie in Ägypt
 - *Hat Josef die Brüder ernannt?* Daʿat Mikra bemerkt, dass davon nichts berichtet wird. Josef übergeht den Wunsch, der Grund bleibt offen.
 - *Warum besitzt der König Vieh, wenn Hirten verachtet sind?* Luzzatto führt Ibn Esra an, der an Pferde und Maultiere denkt. Falls der König aber, wie der Historiker Jost annahm, zu den aus Asien eingedrungenen Hirtenkönigen gehörte, kann er nach Luzzatto auch Schafe und Rinder besessen haben.
 - *Zum Hintergrund:* König Kamose von Theben erwähnt, dass seine Leute ihr Vieh im Norden weiden lassen konnten. Der Text entstand nach Kitchen kaum ein Jahrhundert nach der Zeit, in die er Josef und Jakob setzt. Er bestätigt das östliche Delta als Weideland.
+- *Eine Formel der Gastfreundschaft:* „Das Land liegt vor dir, lass sie am besten Ort wohnen.“ Fast so sprach Abimelech zu Abraham (20,15) und Hamor zu Jakob (34,10). In Dtn 23,17 gebietet die Tora Israel dasselbe gegenüber einem entlaufenen Sklaven: Er darf wohnen, wo es ihm gefällt (Olam ha-Tanach).
+- *Wie arbeiteten die Aufseher über das Vieh?* Das zeigt ein Modell aus dem Grab des Meketre in Theben, etwa um 2000 v. Es stellt lebendig dar, wie eine Rinderherde geprüft wird (Olam ha-Tanach).
 
 **7 Josef bringt seinen Vater zum Pharao, und Jakob segnet ihn.**
 Er kommt getrennt von den Brüdern, wohl um nicht als Bittsteller aufzutreten (Sarna). Daʿat Mikra fällt auf, dass Jakob sich weder verneigt noch „dein Knecht“ sagt. Auch Abraham tat das vor keinem König. Beide stehen für das Werk höher als die Herrscher ihrer Zeit.
@@ -52,6 +54,7 @@ Das hebräische Verb ist dasselbe wie in Vers 7. Daʿat Mikra sieht darin eine E
 Er handelt erst auf ausdrücklichen Befehl des Königs, aus Anstand, wie Daʿat Mikra nach Radak bemerkt.
 - *Was ist das „Land Ramses“?* Sarna und Alter halten es für einen anderen Namen von Goschen, Luzzatto und Daʿat Mikra für einen Teil davon. Die überlieferte Aussprache unterscheidet die Gegend leicht von der Stadt gleichen Namens (Daʿat Mikra). Der Name gehört nach Sarna erst in die Zeit Ramses’ II. (13. Jahrhundert v.). Alter vermutet einen Hinweis auf die spätere Knechtschaft, in der Israeliten eine Stadt dieses Namens bauen (Ex 1,11). Luzzatto nennt zwei Herleitungen: aus ägyptischen Wörtern für „Mensch“ und „Hirte“, also nach den Israeliten selbst, oder nach einem König, „Sohn der Sonne“. Im zweiten Fall hieß das Gebiet zur Zeit Moses so, noch nicht zur Zeit Josefs.
 - *Spricht der Name gegen das Alter der Überlieferung?* Kitchen verneint das. Auch er setzt den Namen frühestens unter Ramses II. an, doch keine der handelnden Personen spricht ihn aus. Er gehört für ihn zur Sprache des Erzählers oder zu einer jüngeren Form des Ortsnamens. Andere Züge der Josefsgeschichte weisen für Kitchen ins 18. und 17. Jahrhundert v.
+- *War die Gegend wirklich „das Beste“?* Ein ägyptischer Schreiber schwärmt im Papyrus Anastasi III von der Ramsesstadt: Kein Landstrich komme ihr gleich, und der Gott selbst habe sie gegründet. Die Gärten seien grün und die Speicher voll, es gebe Oliven, Feigen und Honig. Die Stadt war außerdem ein wichtiger Hafen am östlichen Nilarm, und von ihr gingen die Straßen zum Sinai und nach Kanaan aus (Olam ha-Tanach). Zu ihrer Lage siehe zu Ex 1,11.
 
 **12 Josef versorgt alle mit Brot, bis zu den Kindern.**
 „Nach dem Mund der Kinder“ meint: nach ihrer Zahl (Luzzatto) oder nach ihrem Bedarf (Daʿat Mikra). Sarna führt auch die Deutung Chiskunis an, es sei reichlich gewesen. Daʿat Mikra nennt dagegen Sforno: Josef gab nur das Nötige, weil das ganze Land Mangel litt.
@@ -82,6 +85,7 @@ Das Wort, das sie für ihre Körper verwenden, bezeichnet oft einen Leichnam. Al
 **19 Sie bieten sich und ihr Land dem Pharao an.**
 Den Vorschlag machen die Ägypter selbst, nicht Josef (Sarna). Auch der Boden „stirbt“, wenn niemand ihn besät (Luzzatto). Dass der Staat Saatgut gegen Rückgabe bei der Ernte verlieh, ist aus Ägypten bekannt (Sarna). So reden Bauern, die mit ihrem Boden fühlen. Daʿat Mikra vergleicht Ijob 31,38, wo der Acker schreit und seine Furchen weinen.
 - *Wie ist das zu beurteilen?* Der Erzähler will nach Alter wohl nicht Härte zeigen, sondern Josefs Können als Verwalter. Daʿat Mikra stellt das Gesetz der Tora daneben: Das Land gehört Gott und darf nicht für immer verkauft werden (Lev 25,23).
+- *Was verbindet Mensch und Acker?* Das Saatgut, sagt Olam ha-Tanach. Ohne Boden kann der Mensch nicht leben, und ohne Saat wird der Boden zur Wüste. Beide geraten hier gemeinsam in Knechtschaft. Im Jowel, dem Jahr der Freilassung, werden in Israel auch beide gemeinsam frei: Der Mensch kehrt zu seiner Familie zurück und das Land zu seinem Besitzer (Lev 25,10).
 
 **20 Das Ackerland geht an den Pharao über.**
 In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna). Dass jemand das Erbe der Väter hergibt, ist in Israel nicht selbstverständlich. Daʿat Mikra erinnert an Nabot, der seinen Weinberg selbst dem König verweigert (1 Kön 21,3).
@@ -95,10 +99,12 @@ In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch
 
 **22 Nur das Land der Priester bleibt ausgenommen.**
 Die Priester lebten von einer festen Zuteilung des Königs und mussten nichts verkaufen. Luzzatto verweist auf Herodot und Diodor, nach denen Priesterland steuerfrei war. Daʿat Mikra sieht einen stillen Gegensatz zu Israel: Dort erhalten gerade die Priester keinen eigenen Landbesitz (Num 18,20). Diese Zuteilung war wohl schon älter als Josefs Amt (Daʿat Mikra).
+- *Wozu brauchten reiche Tempel eine Zuteilung?* Sie besaßen große Güter mit vielen Arbeitssklaven, darunter Kriegsgefangene, die ihnen der König schenkte. Stieg der Nil aber nicht hoch genug, war auch dort die Ernte schlecht. Olam ha-Tanach erklärt damit, dass der Pharao die Priester versorgte.
 
 **23–24 Josef gibt Saatgut und verlangt ein Fünftel der Ernte.**
 Die Ägypter hatten sich als Sklaven angeboten. Josef macht sie eher zu Pächtern auf königlichem Boden (Daʿat Mikra). Vier Fünftel bleiben ihnen für Saat und Nahrung.
 - *Ist ein Fünftel viel?* Nach damaligen Maßstäben nicht, sagt Sarna. In Babylonien nahm der Staat unter Hammurabi von seinen Feldern die Hälfte bis zwei Drittel, nach Abzug der Kosten. Für geliehenes Geld waren dort zwanzig Prozent Zins üblich, für geliehene Feldfrüchte meist ein Drittel. Daʿat Mikra rechnet das Fünftel als zwei Zehnte und vergleicht es mit den Abgaben in Israel: einem Zehnten für die Leviten, weiteren Zehnten für eigene Festzwecke und die Armen, unter den Königen dazu dem Zehnten für den Hof (1 Sam 8,15).
+- *Woher wusste man, was ein Fünftel ist?* Dazu mussten die Felder genau vermessen werden. Feldmesser war in Ägypten ein hoch angesehener Beruf, sein Zeichen das Messseil. Olam ha-Tanach zeigt einen Seilgriff in Form eines Menschenkopfes. In älterer Zeit gestaltete man ihn als Widderkopf.
 
 **25 Die Ägypter danken Josef für ihr Leben.**
 „Mögen wir Gunst finden“ ist hier eine Form des Dankes (Luzzatto). Mit „du hast uns am Leben erhalten“ antworten sie auf ihre eigene Angst vor dem Tod (V. 15.19; Sarna, Daʿat Mikra). Knechte wollen sie dem Pharao sein. Josef nennen sie dabei nicht, wie das Werk „Orach Chajim“ bei Daʿat Mikra bemerkt.
@@ -108,6 +114,8 @@ Die Ägypter hatten sich als Sklaven angeboten. Josef macht sie eher zu Pächter
 
 **26 Die Abgabe wird dauerhaftes Gesetz.**
 „Bis auf diesen Tag“ bezeugt, dass die Regel zur Zeit des Erzählers noch galt (Sarna). Die Ausnahme für die Priester wird wiederholt, vielleicht damit Israel die Gaben an die eigenen Priester nicht für zu hoch hält (Luzzatto). Auch die Steuerfreiheit einzelner Tempelgüter ist aus verschiedenen Zeiten der ägyptischen Geschichte bekannt (Sarna).
+- *Gab es auch in Israel ein „Fünftel“?* Vielleicht. In Eschtemoa fand man Krüge mit Silber (siehe zu 20,16), auf denen *chamesch* steht. Die Schicht wird ins 11. oder 10. Jh. v. datiert. Olam ha-Tanach erwägt, das Wort wie hier als „Fünftel“ zu lesen. Dann wäre das Silber eine Abgabe gewesen.
+- *Wie wird aus einer Maßnahme ein Gesetz?* Olam ha-Tanach vergleicht David. Nach dem Sieg über Amalek entscheidet er, dass auch die Wachen beim Gepäck ihren Anteil an der Beute bekommen. Wie hier heißt es dann, dies sei Satzung „bis auf diesen Tag“ (1 Sam 30,25).
 
 **27 Israel wohnt in Goschen und vermehrt sich.**
 Die Erzählung kehrt zu Vers 11 zurück. Das erste Verb steht in der Einzahl, die folgenden in der Mehrzahl. So geht der Mann Israel in das Volk Israel über, und der Segen aus 35,11 beginnt sich zu erfüllen (Sarna). Der Satz bildet ein Gegenstück zu 37,1, wo Jakob „im Land Kanaan“ wohnte (Daʿat Mikra).
@@ -138,3 +146,4 @@ Der Eid ist kein Zeichen von Misstrauen. Er soll Josef gegenüber dem Pharao hel
 - *Doch ein Zeichen von Misstrauen?* So sieht es Grumet. Ramban sagt ausdrücklich das Gegenteil: Jakob verdächtigte seinen gerechten und geliebten Sohn nicht. Grumet stützt sich auf den Vergleich mit Kapitel 24. Abrahams Knecht wurde Geste und Schwur in einem Zug auferlegt, Jakob dagegen verlangt den Eid erst, nachdem Josef schon zugesagt hat. Das Wort des Sohnes genüge ihm also nicht. Auch verneige er sich erst, als der Eid geleistet ist.
 - *Vor wem verneigt er sich?* Luzzatto denkt zuerst an Josef, dem er dankt, lässt aber auch Gott gelten. Sarna entscheidet nicht. Daʿat Mikra führt für Josef Raschbam an, für Gott Ibn Esra, und legt sich nicht fest. So oder so sieht es Josefs zweiten Traum erfüllt (37,9). Ähnlich verneigt sich der alte David auf seinem Lager (1 Kön 1,47; Luzzatto, Daʿat Mikra).
 - *„Am Kopfende des Bettes“:* Der Kranke kann nur vom Bett aus eine Geste machen (Sarna). Die griechische Übersetzung liest „Stab“ statt „Bett“. Luzzatto widerspricht: Wer sich auf einen Stab stützt, verneigt sich nicht. Auch die Ansicht, der erschöpfte Jakob habe sich nur zurückgelegt, lehnt er ab, denn verneigen kann man sich nur nach vorn.
+- *Was für ein Bett war das?* Im Grab des Ramose in Theben (14. Jh. v.) ist ein Trauerzug gemalt, der dem Toten seinen Hausrat bringt, darunter ein Bett. So schliefen vornehme Ägypter, und Olam ha-Tanach hält es für wahrscheinlich, dass Jakobs Bett ähnlich aussah.

@@ -1,6 +1,6 @@
 # Genesis 34 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel erzählt von der Vergewaltigung Dinas durch Sichem und von der Rache ihrer Brüder an der ganzen Stadt. Dina selbst kommt nicht zu Wort, ihr Vater schweigt lange, und am Ende stehen zwei Urteile unversöhnt nebeneinander. Luzzatto führt die Erklärung M. Ehrenreichs an, die Erzählung stehe hier, damit man Jakobs Worte über Simeon und Levi in 49,5–7 versteht. Seit der Ankunft in Sichem müssen Jahre vergangen sein, denn Dina und ihre Brüder sind herangewachsen (Sarna).
 
@@ -21,6 +21,9 @@ Sie will die Frauen und ihre Kleidung ansehen (Luzzatto). Daʿat Mikra denkt an 
 
 **2 Sichem, der Sohn des Landesfürsten, ergreift und vergewaltigt sie.**
 Die Verben folgen dicht aufeinander. Für Sarna steigern sie die Härte der Tat, für Alter und Daʿat Mikra zeigen sie, wie schnell alles geschieht. Es geschah gegen ihren Willen (Luzzatto). Auch die ungewöhnliche Form, in der vom Beischlaf gesprochen wird, kann auf Gewalt deuten (Alter); Daʿat Mikra verbindet sie vor allem mit verbotenem Verkehr. „Er sah und nahm“ hieß es ähnlich von den Gottessöhnen (6,2) und bei Sara in Ägypten (12,15; Daʿat Mikra).
+- *Wer waren die Hiwiter?* Sie gehören zu den Völkern Kanaans. Die Bibel findet sie in drei Gegenden: bei Sichem, nordwestlich von Jerusalem in Gibeon, Kefira, Beerot und Kirjat-Jearim (Jos 9,17) und im Norden am Fuß des Hermon (Jos 11,3). Woher sie kamen, ist unklar (Olam ha-Tanach):
+  - Manche halten sie für Choriter. Die Septuaginta liest hier „der Choriter“. Und Schobal, der in 36,20 ein Sohn des Choriters Seïr ist, heißt in 1 Chr 2,50 Vater von Kirjat-Jearim, einer Stadt der Hiwiter.
+  - Andere denken an die Achäer, einen frühen griechischen Stamm.
 - *Warum heißt Hamor „Fürst“ und nicht „König“?* Nach Sarna regierte er über Stadt und Umland und war auf Zustimmung angewiesen. Für Daʿat Mikra meint der Titel an dieser Stelle einen König.
 - *Zum Hintergrund:* „Fürst des Landes“ passt zu Sichem. Der Stadtstaat beherrschte zeitweise das Bergland von der Gegend um Jerusalem und Geser bis Megiddo. Eine ägyptische Inschrift aus der Zeit Sesostris’ III. nennt ihn ein fremdes Land, und ein Amarna-Brief spricht vom „Land Sichem“ (Sarna).
 - *Was bedeutet „Hamor“?* Das Wort heißt „Esel“. In Texten aus Mari besiegelt man einen Bund, indem man ein Eselsfohlen tötet. „Söhne Hamors“ könnten also Verbündete sein, und Sichem ein Zusammenschluss mehrerer Sippen (Sarna).
@@ -50,6 +53,7 @@ Das Verbrechen erwähnt er mit keinem Wort (Sarna, Daʿat Mikra). „Eure Tochte
 **9–10 Er bietet Heiraten zwischen beiden Gruppen, Wohnrecht und Landbesitz an.**
 Sarna hält das Angebot für berechnend: Der Vorteil soll die Familie besänftigen. Zugleich erinnert es Jakob daran, dass er ein Fremder ohne Bodenrecht ist. Zum ersten Mal bietet hier ein kanaanäisches Volk den Nachkommen Abrahams ausdrücklich an, Land zu erwerben (Daʿat Mikra). Heiraten mit den Bewohnern des Landes hatte Abraham aber gerade vermeiden wollen (24,3), und die Tora verbietet sie später (Dtn 7,3; Daʿat Mikra).
 - *Umherziehen oder Handel treiben?* Das Verb kann beides heißen. Alter schließt den Handel eher aus, weil Jakobs Familie von Herden lebt. Sarna hält das Umherziehen für die Grundbedeutung und denkt an Weiderechte, lässt den Handel aber als ebenso möglich gelten. Daʿat Mikra verbindet beides: freie Bewegung für ihre Geschäfte.
+- *Warum wirbt eine Stadt um Hirten?* Olam ha-Tanach erklärt es aus der Lage Sichems. Die Stadt beherrschte das mittlere Bergland, und dort zogen viele Gruppen mit ihren Herden umher, für die in den Ebenen kein Platz war. Um ihre Macht zu halten, musste sie sich mit ihnen verbünden. So war es im 14. Jh. v. unter Labaja, dem Fürsten von Sichem, und noch zur Zeit Abimelechs (Ri 9). Hamors Angebot passt in diese Welt.
 - *Wer bestimmt in diesem Angebot?* Dem Wortlaut nach Jakobs Familie (siehe zu V. 20–21). Grumet achtet dabei auf das Fürwort: Es heißt nicht „mit uns“, sondern „uns“, als würde die Stadt geheiratet. Zugleich lasse das Reden vom Nehmen der Töchter Sichems Tat beinahe normal erscheinen.
 
 **11–12 Sichem verspricht jeden Brautpreis.**
@@ -81,6 +85,7 @@ Sein Verlangen treibt ihn. Weil er in der Familie das höchste Ansehen hat, hör
 
 **20–21 Am Stadttor werben sie um Zustimmung.**
 Dort werden öffentliche Angelegenheiten entschieden. Jakobs Leute seien friedlich, und Platz sei genug. Sarna denkt bei „friedlich“ an einen möglichen Vertrag zwischen Stadt und Sippe. Eine Versammlung freier Bürger, die über solche Fragen entscheidet, kennen auch Amarna-Briefe aus mehreren Städten der Gegend, unter demselben Namen „Männer der Stadt“ (Sarna). Auch die Heiratsfrage klingt nun anders: Vor Jakobs Söhnen lag die Wahl bei diesen, vor den Bürgern liegt sie bei der Stadt. So wird jede Seite gewonnen (Luzzatto, nach Raschi und Raschbam).
+- *Das Tor von Sichem:* In den Ruinen von Sichem sind zwei Stadttore aus der Mittleren Bronzezeit bekannt, die Olam ha-Tanach mit der Zeit der Erzväter gleichsetzt. An einem solchen Platz verhandelte man über alles, was die Gemeinschaft und den Handel betraf.
 
 **22–23 Sie nennen die Bedingung und locken mit Gewinn.**
 Die Herden der Fremden würden bald der Stadt gehören. Das hatten sie Jakob nicht gesagt. Umgekehrt verschweigen sie den Bürgern das Versprechen von Landbesitz (Daʿat Mikra, Sarna) und ihr eigenes Interesse an der Sache (Sarna).
@@ -88,6 +93,7 @@ Die Herden der Fremden würden bald der Stadt gehören. Das hatten sie Jakob nic
 
 **24 Die Männer stimmen zu und lassen sich beschneiden.**
 - *Wer sind „alle, die zum Tor hinausgehen“?* Alter und Sarna denken eher an die waffenfähigen Männer. Das passt zur Lage, denn gerade sie werden nun wehrlos (Alter). Daʿat Mikra versteht darunter die führenden Männer, die im Tor Recht sprechen; die Beschnittenen seien aber die Krieger. „Hinausgehen“ setzt die Kette fort, die mit Dinas Ausgang begann (Sarna).
+- *Eine Beschneidung im Bild:* Das Relief aus dem Grab des Ägypters Anchmahor (etwa 22. Jh. v.) zeigt zwei Szenen mit kurzen Gesprächen. In der einen kniet ein Priester vor einem jungen Mann und mahnt den Helfer: „Halte ihn fest, lass ihn nicht ohnmächtig werden!“ In der anderen arbeitet er mit einem Steinmesser, wie es auch Josua benutzt (Jos 5,2–3). Der junge Mann bittet um Vorsicht, und der Priester verspricht, behutsam zu sein. Beschnitten wird hier also kein Säugling, sondern ein junger Mann, ähnlich wie in Sichem (Olam ha-Tanach).
 
 **25 Am dritten Tag töten Simeon und Levi die Männer der Stadt.**
 Die Männer sind noch wund. Beide „nehmen“ ihr Schwert, wie Sichem Dina „nahm“ (V. 2; Sarna). „Dinas Brüder“ heißen die beiden, weil sie für die Schwester ihr Leben einsetzen (Daʿat Mikra). Als Söhne derselben Mutter trifft sie ihr Leid besonders (Sarna).

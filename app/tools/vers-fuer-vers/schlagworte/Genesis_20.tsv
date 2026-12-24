@@ -6,11 +6,13 @@ bd1fa618f9
 c4037c007e	person
 7c9c862371	arch,ort,orient
 dda8b0652b	tradition
+f0717087e2	arch,ort
 e27710fb4b	
 b6aa38c3bd	
 928e31c573	hist
 605b6341d7	orient,prophetie
 7925d088da	
+326b95f8cc	prophetie,midrasch
 a9409cc4db	ethik
 421cf25e8e	ethik
 afe119e1df	
@@ -21,6 +23,7 @@ afe119e1df
 bafb552b3a	orient,prophetie
 d923ecd081	midrasch
 73da17269e	orient,ethik
+449f4307c0	orient
 d8a45a1fbd	
 3d6b74f963	
 ef883994b0	ethik
@@ -40,6 +43,9 @@ caf82aa961
 ad49201df9	
 b8112f88d6	
 71d22a5c21	sprache
+4799c4cc9b	orient
+723a273df7	arch,hist
+ec20073fac	sprache
 c5bc82252f	ethik,prophetie
 a936eb14dc	aufbau
 87371f1406	

@@ -10,6 +10,9 @@ f63a5e15a8
 711e63293e	ethik
 549c1e8ff7	text,midrasch
 d7cee1841d	sprache
+d2275bd7e7	hist,ort
+bd28d34666	text
+5701811e98	
 e50271c972	
 a5aa85d997	arch
 aec917ee16	orient,sprache
@@ -25,6 +28,7 @@ ab1a6552b2	tradition
 7ae6b112a8	
 3411dccb83	
 367f388636	sprache
+1401c65a4c	hist
 5667691c91	
 0582a9ba0a	halacha
 fb0a600ebd	orient
@@ -42,9 +46,11 @@ ae58db0133
 71722afb8d	
 8979e3fdce	
 e10c59a674	orient
+3ba8485a4a	arch
 fee473fa4d	
 aee6e9e93a	person
 4ae860b6fc	sprache
+b63d99a927	arch,orient
 8f98c7172d	aufbau
 eb6ec2b603	
 fe1ae92022	

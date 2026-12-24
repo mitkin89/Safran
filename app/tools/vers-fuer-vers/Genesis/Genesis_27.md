@@ -1,6 +1,6 @@
 # Genesis 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Isaak will Esau segnen, doch durch Rebekkas List erhält Jakob den Segen. Die Erzählung läuft bis 28,5 in sieben Szenen ab, in denen immer nur zwei Personen auftreten. Die beiden Brüder begegnen sich dabei nie, ebenso wenig Rebekka und Esau (Alter, Sarna). Das Kapitel zeigt den Schmerz des Betrogenen und lässt die Frage nach dem Recht des Betrugs zunächst offen. Bis 28,4 steht „Segen“ siebenmal, das Verb „segnen“ bis 28,6 einundzwanzigmal (Sarna, Daʿat Mikra).
 
@@ -16,7 +16,7 @@ Der Satz klingt nach nahem Tod, doch Isaak lebt noch viele Jahre (35,28; Sarna).
 
 **3 Esau soll mit seinen Waffen auf die Jagd gehen.**
 Waffen, Bogen, Feld und zweimal die Jagd: Isaak zählt auf, was ihn an Esau anzieht. Nach Grumet geht es ihm weniger um das Fleisch als um die Jagd, denn sie verkörpert die Kraft, die ihm selbst fehlt.
-- *Welches Gerät ist neben dem Bogen gemeint?* Luzzatto und Sarna verstehen den Köcher für die Pfeile. Daʿat Mikra denkt an eine Waffe am Gürtel und verweist auf den Targum, der „Schwert“ übersetzt.
+- *Welches Gerät ist neben dem Bogen gemeint?* Luzzatto und Sarna verstehen den Köcher für die Pfeile. Daʿat Mikra denkt an eine Waffe am Gürtel und verweist auf das Targum, das „Schwert“ übersetzt.
 - *Zum Hintergrund:* Wild war in Kanaan zur Mittleren Bronzezeit eine übliche Ergänzung der Mahlzeiten. Der Ägypter Sinuhe, der im 20. Jahrhundert v. dort lebte, ließ wie Isaak andere für sich jagen (Kitchen).
 
 **4 Nach dem Essen will Isaak ihn „mit seiner Seele“ segnen.**
@@ -49,7 +49,7 @@ Er fürchtet die Entdeckung und den Fluch. Bedenken gegen die Tat selbst äußer
 - *„Wie einer, der irreführt“:* Das seltene Verb steht sonst nur noch in 2 Chr 36,16. Ibn Esra und Radak leiten es von „umherirren“ ab. Neuere Wörterbücher nehmen eine eigene Wurzel mit der Bedeutung „spotten“ an, die in der Chronikstelle gut passt; dann fürchtet Jakob, als Spötter dazustehen. Grumet folgt der ersten Ableitung und denkt an das Umherirren, das von Abraham, Hagar und Josef erzählt wird (20,13; 21,14; 37,15), von Isaak aber nie. Ihn in die Irre zu führen hieße demnach, ihm das zu nehmen, was ihn ausmacht.
 
 **13 Rebekka nimmt den möglichen Fluch auf sich.**
-Ihre Zuversicht stützt sich auf das Gotteswort aus der Schwangerschaft (Sarna; ebenso Raschbam bei Daʿat Mikra). Der Targum lässt sie ausdrücklich sagen, eine Prophezeiung schließe den Fluch aus.
+Ihre Zuversicht stützt sich auf das Gotteswort aus der Schwangerschaft (Sarna; ebenso Raschbam bei Daʿat Mikra). Das Targum lässt sie ausdrücklich sagen, eine Prophezeiung schließe den Fluch aus.
 
 **14 Jakob holt die Tiere, und sie kocht.**
 Drei kurze Verben folgen dicht aufeinander.
@@ -98,7 +98,7 @@ Für Sarna ist auch das eine Prüfung, denn er kennt den Geschmack von Esaus Ger
 
 **27 Der Geruch der Kleider überzeugt ihn, und er segnet.**
 Jetzt wird klar, wozu die Kleider nötig waren: Rebekka hat auch mit dem Geruchssinn gerechnet (Alter). Der Jäger riecht nach Feld, der Hirte nach Vieh (Sarna). Vom Duft des Feldes geht Isaak zum Wunsch nach fruchtbarem Land über (Luzzatto). Grumet versteht den Augenblick anders als eine Beweisführung: Die Tatsachen widersprechen einander, da gibt der Geruch, der starke Gefühle weckt, den Ausschlag.
-- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Der Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Morija. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (Mi 3,12).
+- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Das Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Morija. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (Mi 3,12).
 
 **28 Er wünscht Tau, fruchtbaren Boden, Korn und Wein.**
 Im Sommer fällt kein Regen, daher ist der Tau für die Pflanzen lebenswichtig (Sarna, ähnlich Luzzatto). Das gilt besonders im Negev, wo Isaak lebt (Daʿat Mikra). Der jüdische Gottesdienst hat diese Bitte bewahrt: Zu Beginn der trockenen Zeit, am ersten Tag von Pessach, betet man um Tau (Sarna).
@@ -129,9 +129,10 @@ Diesmal fehlt in der Frage „mein Sohn“. Esau stellt gerade dieses Wort an de
 
 **34 Esau schreit laut und bitter: „Segne auch mich, mein Vater!“**
 Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto nach seinem Schüler J. Jare). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). „Laut und bitter“ schreit in der Bibel sonst nur noch Mordechai (Est 4,1; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esau (Sarna).
+- *Was verbindet Vater und Sohn in diesem Augenblick?* Olam ha-Tanach achtet auf den Satzbau: Isaak „erschrak einen sehr großen Schrecken“ (V. 33), Esau „schrie einen sehr großen und bitteren Schrei“. Beide Sätze sind im Hebräischen fast gleich gebaut. So rückt der Erzähler die beiden Betrogenen wieder zusammen.
 
 **35 „Dein Bruder kam mit List und nahm deinen Segen.“**
-Isaak spricht den Betrug aus. Der Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.
+Isaak spricht den Betrug aus. Das Targum schreibt dafür „mit Klugheit“, nach Luzzatto aus Rücksicht auf Jakobs Ehre. Daʿat Mikra hält für möglich, dass das Wort früher auch einen guten Sinn hatte.
 - *Wie urteilt die Tora über die Täuschung?* Sie sagt es hier nicht. Die Ausleger lesen das Urteil aus dem, was folgt.
   - Sarna: Der Segen gilt rechtlich, die Tat bleibt verwerflich. Was er dem blinden Vater antat, widerfährt ihm selbst im Dunkel der Hochzeitsnacht durch Laban. Seine Klage „Warum hast du mich betrogen?“ (29,25) hat dieselbe Wurzel wie hier „List“. Seine Söhne täuschen ihn mit Josefs Kleid. Am Ende nennt er seine Jahre „wenig und böse“ (47,9), während Abraham und Isaak alt und satt an Tagen sterben. Erwählt ist er durch das Gotteswort (25,23), nicht durch die List.
   - Daʿat Mikra ergänzt Labans Antwort: Bei uns gibt man nicht die Jüngere vor der Erstgeborenen (29,26). Auch Rebekka zahlt einen Preis, denn sie sieht den Sohn wohl nie wieder. Durch die Leiden in der Fremde wird Jakob geläutert. Die List selbst steht in einer Reihe mit denen Abrahams und Isaaks in Gerar, ist ihnen aber nicht gleichzusetzen: Daʿat Mikra erinnert an das Verbot, einem Blinden ein Hindernis hinzulegen (Lev 19,14), das die Weisen auf jeden Ahnungslosen beziehen.
@@ -156,6 +157,7 @@ Das Wort „Segen“ fällt nicht, und Gott wird nicht genannt (Daʿat Mikra). D
 
 **40 Er wird vom Schwert leben und dem Bruder dienen, bis er das Joch abwirft.**
 Sarna denkt an Raubzüge gegen Nachbarn und Karawanen. Luzzatto nennt Beutezüge neben dem fruchtbaren Land. Daʿat Mikra denkt an Kriegserfolg. Nach Grumet gibt Isaak hier den Gedanken auf, aus Esau einen sesshaften Mann zu machen. Er sieht nun ein, dass der Jäger nicht zum Haupt der Familie taugt.
+- *Schwerter aus Kanaan:* In Gräbern bei Akko fand man Schwerter der Späten Bronzezeit (14. Jh. v.). Mit ihnen veranschaulicht Olam ha-Tanach das Leben „vom Schwert“.
 - *Wann fällt das Joch?* Das hebräische Verb ist unklar. Luzzatto: wenn Esau unter dem Druck stöhnt. Alter: wenn er sich auflehnt. Daʿat Mikra: wenn er fortzieht. Isaak rate ihm damit, Kanaan zu verlassen, was Esau später tut (36,6–8).
 - *Steht Esaus Schicksal fest?* Nein, sagt Grumet: Ob er dient, hängt auch von ihm selbst ab. Offen war schon das Gotteswort an Rebekka (25,23), nur hatte sie das nicht bemerkt. Isaak spricht es aus.
 - *Hat sich das erfüllt?* Sarna verweist auf die Geschichte: David unterwarf Edom (2 Sam 8,14), unter König Joram von Juda wurde es im 9. Jahrhundert v. wieder frei (2 Kön 8,20–22). Unter Ahas verlor Juda auch die Hafenstadt Elat an Edom.
@@ -176,6 +178,6 @@ Von dem, „was du ihm getan hast“, spricht sie, als wäre es allein Jakobs Ta
 - *Wie könnte sie „beide“ verlieren?* Der Mörder würde von Richtern oder Verwandten getötet (Luzzatto, ähnlich Sarna) oder müsste fliehen (Luzzatto). Luzzatto vergleicht die Frau aus Tekoa, deren einem Sohn nach dem Tod des anderen die Blutrache droht (2 Sam 14,7). Alter denkt daran, dass die Brüder einander umbringen. Sarna nennt daneben eine andere Lösung: „Beide“ sind Isaak und Jakob, weil Esau zuschlagen will, sobald der Vater tot ist.
 - *Was verrät das Wort „verwaist“?* Das hebräische Verb meint vor allem den Verlust eigener Kinder (vgl. 42,36; 43,14). Bezieht man „beide“ auf die Söhne, so träfe Rebekka der Verlust Esaus ebenso wie der Jakobs. Sie bevorzugt den einen und bleibt doch die Mutter beider (Grumet).
 
-**46 Vor Isaak klagt sie nur über die hetitischen Frauen.**
+**46 Vor Isaak klagt sie nur über die hethitischen Frauen.**
 Jakob muss fort, und dafür braucht sie Isaaks Einverständnis. Von Esaus Mordplan sagt sie nichts. Sarna nennt zwei Gründe: Rücksicht auf Isaak und die Sorge, ihre Rolle bei der Täuschung könnte bekannt werden. Das Argument trifft, weil Isaak unter Esaus Ehen ebenso leidet (26,35). Zugleich setzt sie Esau herab, ohne ihn zu nennen (Alter). Sarna hört auch einen leisen Vorwurf an Isaak, der diesen Sohn bevorzugt hat. Die Frage, was ihr das Leben noch soll, erinnert an ihre Klage in der Schwangerschaft (25,22; Alter, Daʿat Mikra). Grumet betont, dass sie auch jetzt nicht ganz aufrichtig ist, denn von der Täuschung sagt sie ebenfalls nichts. Zugleich bringt sie Isaak zu der Einsicht, dass Jakob der rechte Nachfolger ist, und übernimmt damit die Rolle, die Sara gegenüber Ismael hatte.
 - *Warum ist ein Buchstabe klein geschrieben?* Im hebräischen Text ist das Kof am Anfang von „ich bin überdrüssig“ klein. Luzzatto vermutet einen alten Schreiberbrauch: Endete ein Wort mit demselben Buchstaben, mit dem das nächste begann, so schrieb man ihn nur einmal. Als man ihn später ergänzte, war nur wenig Platz. Ebenso erklärt er das kleine Alef in Lev 1,1.

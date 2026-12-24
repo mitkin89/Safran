@@ -12,6 +12,8 @@ f568a8326a
 a96964cc83	midrasch
 647da94707	tradition
 bb8eb76614	hist
+b85ef106b6	ort
+3d818d5ef0	hist,orient
 7e9118e7ae	
 ac3b1db5a9	sprache
 57bf8d455f	person
@@ -51,6 +53,7 @@ ca0db6eb8a	person,text
 b40f16f9c6	person
 133288ea1e	sprache,midrasch
 40b84df71f	person,aufbau
+e0d940fc75	sprache
 0fed69343a	
 78373143f9	ethik
 3c05e4da04	
@@ -71,6 +74,7 @@ b60a6942af	kult
 3177151e63	
 156e8dc452	kult
 b71ea9acfa	orient
+4bc8f045d2	sprache
 bb839a4460	kult,aufbau
 62451ac975	
 f7a4e7b650	person
@@ -99,6 +103,7 @@ c102491122
 0d69221084	
 4208e6bf3c	hist
 0ec495bf74	halacha
+b52623f2cb	orient
 6fd92404cb	ethik
 a4d55de703	sprache
 85e43b772e	ethik,person
@@ -112,6 +117,7 @@ dd4ffd5dd3	person
 3c0a6a1a5d	
 817d33867b	
 f836fabddd	
+179ee60aaa	
 3009f43529	text
 b9751d2fba	
 9f542cd6d2	ethik

@@ -9,7 +9,7 @@ const D = ctx.window.VFV_TAGS, S = ctx.window.LibrarySchlagworte, F = o => ({ ta
 test('Datei ist aus den aktuellen Kapiteln gebaut, jeder Absatz hat einen Eintrag', () => {
   const r = T.build(); assert.deepEqual(r.missing, []);
   for (const b of T.BOOKS) assert.ok(fs.readFileSync(path.join(root, `schlagworte-${b}.js`), 'utf8') === r.files[`schlagworte-${b}.js`], 'node tools/vers-fuer-vers/schlagworte.cjs ausführen');
-  assert.deepEqual(T.BOOKS.map(b => Object.keys(D.books[b]).length), [50, 40, 27, 36]);
+  assert.deepEqual(T.BOOKS.map(b => Object.keys(D.books[b]).length), [50, 40, 27, 36, 34]);
 });
 test('höchstens drei bis vier Schlagworte je Einheit, höchstens drei Diskussionsfragen je Kapitel', () => {
   for (const [b, cs] of Object.entries(D.books)) for (const [c, vs] of Object.entries(cs)) {

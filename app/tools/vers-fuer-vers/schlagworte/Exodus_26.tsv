@@ -1,6 +1,7 @@
 5b915b9835	kult
 cc289e6482	sprache
 20c3a1194d	kult
+7f3e81f74a	sprache
 d487a93cb8	sprache
 276f73431e	kult
 0fc6690a6d	arch
@@ -11,6 +12,7 @@ d487a93cb8	sprache
 e24e8228a1	sprache
 644b0abe2f	midrasch,kult
 a1acaf78e4	kult
+c354af7041	sprache
 ed9b12f0da	ethik
 206d4fd708	kult
 884681c70f	
@@ -40,7 +42,7 @@ a0b5fa6cab	midrasch
 066e3dbbea	sprache
 fa34d41855	hist
 11fe6423fc	ort,midrasch
-b0c30c5ef5	orient
+69695cbb63	orient
 6b77269636	sprache
 209b9c8e0e	
 0e09f2f5f2	
@@ -80,6 +82,7 @@ cd58b63ffb	kult
 dc050c7206	aufbau
 7d08503176	sprache
 8b53b377ea	sprache
+c2a2e56545	arch,sprache
 67f7b575bf	
 8a7142b925	halacha
 3efdb09503	

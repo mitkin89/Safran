@@ -1,6 +1,6 @@
 # Wajikra 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel regelt, was Menschen dem Heiligtum geloben oder weihen und was sie davon wieder auslösen, also zurückkaufen dürfen. Milgrom findet darin eine einfache Regel: Opfertiere sind unauslösbar, weil sie auf den Altar gehören; unreine Tiere, Häuser, Felder und Feldfrüchte sind auslösbar, sofern sie nicht als „Bann“ geweiht wurden (V. 28). Weil Segen und Fluch in Kap. 26 mit ihrer Unterschrift (26,46) schon wie ein Schluss wirken, sehen Hoffmann, Alter und Milgrom in Kap. 27 einen Anhang.
 - *Warum steht das Kapitel am Ende?* Mehrere Gründe werden genannt:
@@ -21,6 +21,7 @@ Das Kapitel regelt, was Menschen dem Heiligtum geloben oder weihen und was sie d
 Männer und Frauen können den eigenen Wert geloben oder den eines anderen (Daʿat Mikra, Milgrom). Der Mensch selbst lässt sich nicht weihen, darum tritt eine Summe an seine Stelle (Hoffmann). Das schützt vor Gelübden wie dem Jiftachs (Ri 11; Milgrom). Alter hört darin auch einen Gedanken: Wer seinen Wert gibt, gibt gleichsam sich selbst. Solche Gelder bezeugt 2 Kön 12,5.
 - *Was heißt „jafli“?* Daʿat Mikra versteht das Aussprechen des Gelübdes, Milgrom mit Wessely ein außergewöhnliches Gelübde. Milgrom vermutet darin eine Erinnerung an ältere Zeiten, in denen man wirklich Menschen weihte, etwa Samuel zum Dienst im Heiligtum (1 Sam 1,11).
 - *Warum „erkecha“, wörtlich „dein Wert“?* Luzzatto und Milgrom erkennen darin keine Endung „dein“, sondern einen verdoppelten letzten Buchstaben. Nach Luzzatto unterscheidet er den festgelegten Wert von anderen Werten. Alter vermutet eine erstarrte Wendung der Umgangssprache.
+- *Gibt es ein ähnlich erstarrtes „du“?* Vielleicht in *boʾacha*, wörtlich „dein Kommen“, das in Ortsangaben einfach „bis nach“ heißt (Gen 10,19). So wäre *erkecha* zu einem festen Wort für „Satz, Tarif“ geworden (Olam ha-Tanach).
 - *Warum gelobt man so etwas?* Daʿat Mikra hält für möglich, dass die Tora darin eine Art Gebet um das Wohl eines Menschen sieht, etwa wenn der Vater krank oder sein Schiff auf See ist. Die festen Sätze schonen dabei das Vermögen, denn der Marktpreis läge meist viel höher.
 - *Zum Hintergrund:* Anderswo bemaß man solche Gelübde nach Gewicht. König Keret gelobt in einer Dichtung aus Ugarit für seine Braut das Doppelte in Silber und das Dreifache in Gold; in einem hethitischen Text wird eine silberne Statue in der Größe Hattusilis versprochen. Noch die Mischna erzählt von einer Mutter, die das Gewicht ihrer Tochter in Gold nach Jerusalem brachte (Milgrom).
 
@@ -62,6 +63,8 @@ Aus „sein Haus“ lernen die Weisen, dass man nur eigenen Besitz weihen kann (
 **16 Ein Feld aus dem Familienerbe wird nach der Aussaat berechnet: 50 Schekel für jeden Chomer Gerste.**
 Der Chomer ist ein großes Hohlmaß, ursprünglich wohl eine Eselslast (Alter, Milgrom). Gemeint ist die Fläche, die man damit besäen kann, nach den Weisen 75 000 Quadratellen (Hoffmann, Daʿat Mikra). Es zählt die Größe, nicht die Güte des Feldes (Daʿat Mikra, Milgrom). Der Betrag gilt für die ganze Zeit zwischen zwei Jobeljahren. Geweiht wird nach Milgrom nur die Nutzung, nicht das Erbland selbst.
 - *Warum misst man Land nach Saatgut?* Das war einfacher als Vermessen und zuverlässiger als eine Schätzung der Ernte; auch mesopotamische Urkunden rechnen so. Dort kostete ein Chomer Gerste gewöhnlich einen Schekel, was zu 50 Schekeln für rund fünfzig Jahre passt (Milgrom).
+- *Wie groß ist ein Chomer?* Zehn Efa, nach Olam ha-Tanach rund 220 Liter.
+- *Warum ein fester Satz?* Getreide war vor der Ernte teurer oder billiger als danach, je nachdem, wie viel vom Vorjahr noch da war. Ein Durchschnitt ersparte es, jedes Mal neu zu rechnen (Olam ha-Tanach).
 - *Warum gerade 50 Schekel?* So viel gilt auch ein Mann in seinen besten Jahren (V. 3). Hirsch vermutet, dass ein solches Feld gerade einen Menschen ernährte. Hoffmann hält das für möglich, versteht den Satz aber mit Ibn Esra als Anordnung, deren Grund wir nicht kennen.
 
 **17–18 Der volle Preis gilt gleich nach dem Jobeljahr; später wird er nach den verbleibenden Jahren gekürzt.**
@@ -88,6 +91,10 @@ Er hat es nicht geweiht, darum heben Verkauf und Weihung durch andere sein Recht
 
 **25 Alle Schätzungen gelten nach dem Schekel des Heiligtums zu 20 Gera.**
 Der Schekel ist ein Silbergewicht, die Gera seine kleinste Einheit; ihr Name hängt wohl mit „Korn“ zusammen. Die Angabe war wohl nötig, weil es andere Gewichte gab, etwa das königliche (2 Sam 14,26; Hoffmann, Milgrom). Die Gera steht auch in einer hebräischen Gewichtsliste des 6. Jh. v. aus Kadesch-Barnea (Milgrom).
+- *Hat man Gera-Gewichte gefunden?* Wahrscheinlich ja. Mehr als sechzig winzige Kuppeln aus Kalkstein kennt man, nur 10 bis 12 mm hoch. Sie stammen unter anderem aus Jerusalem, Geser, Lachisch und Tel Malchata bei Arad, aus der Zeit zwischen dem 7. und dem frühen 6. Jh. v. Eingeritzt sind Zahlen von 3 bis 11 in ägyptischer Schreibweise; nur die 9 fehlt. Das Wort „Gera“ steht auf keinem (Olam ha-Tanach).
+  - Passt das zu unserem Vers? Ja, meint Olam ha-Tanach: Viele dieser Steine wiegen ein Vielfaches von rund 0,569 Gramm. Das ist ein Zwanzigstel des Schekels, der nach den Gewichten aus Juda etwa 11,4 Gramm wog. Andere Forscher nehmen an, nur der Schekel des Heiligtums habe 20 Gera gehabt, der gewöhnliche aber 24, wie in Mesopotamien.
+- *Woher könnte der Name „Korn“ kommen?* Olam ha-Tanach vermutet, dass man beim Wiegen von Silber und Gold ein Getreidekorn oder einen Johannisbrotkern auf die andere Waagschale legte. Auch das „Karat“ der Juweliere geht auf ein Wort für „Korn“ zurück.
+- *Wer schrieb die Liste aus Kadesch-Barnea?* Wohl jemand, der das Schreiben und die Zahlzeichen übte. Auf der Tonscherbe, etwa 15 cm lang, steigen die Zahlen von 100 bis 800, und neben jeder steht „Gera“. Sie lag in der obersten von drei israelitischen Festungen (Olam ha-Tanach, das sie ins 7. oder 6. Jh. v. setzt).
 
 **26 Ein erstgeborenes Opfertier kann niemand weihen, denn es gehört schon dem Ewigen.**
 Man kann mit ihm kein Gelübde erfüllen (Alter, Milgrom) und es nicht zu einem anderen Opfer bestimmen (Hoffmann, Daʿat Mikra). Die Weisen folgern daraus, dass man überhaupt keine Weihung in eine andere umwandeln darf (Hoffmann, Daʿat Mikra).
@@ -99,6 +106,7 @@ Man kann mit ihm kein Gelübde erfüllen (Alter, Milgrom) und es nicht zu einem 
 **28 Was jemand als Bann weiht, kann weder verkauft noch ausgelöst werden.**
 *Cherem*, der Bann, ist strenger als die gewöhnliche Weihung: Die Sache ist dem Eigentümer endgültig entzogen (Hoffmann, Daʿat Mikra, Milgrom). Bannen kann man nur, was einem gehört: Vieh, Erbland und nichtisraelitische Sklaven. Diese werden nicht getötet, sondern gehen an das Heiligtum über (Alter, Milgrom). Kinder, hebräische Knechte oder ein nur gekauftes Feld kann niemand bannen, sagt die Mischna (Milgrom). „Hochheilig“ heißt der Bann nach Milgrom nur, weil er unauslösbar ist.
 - *Ist der Bann ein Eid?* So versteht ihn Rabbi Akiba in einem Midrasch, den Hoffmann nach Ramban anführt. Dann erklärt sich, warum die Männer von Jabesch (Ri 21) und Jonatan als todeswürdig galten: Sie hatten einen Schwur verletzt.
+- *Kannte man anderswo etwas Ähnliches wie den Bann?* Ja, in Mari am Eufrat (18. Jh. v.). *Asakku* hieß dort, was nur einem Gott oder dem König gehörte und niemand anrühren durfte. Wer sich daran vergriff, hatte „den *asakku* gegessen“. So erklärte man auch Kriegsbeute, damit keiner plünderte. Olam ha-Tanach vergleicht Jericho, wo Josua die Beute vorher bannt und Achan dennoch zugreift (Jos 6–7). Ein Unterschied: In Mari konnte die Beute dem König, Beamten oder Soldaten zufallen, in der Bibel gewöhnlich Gott und manchmal den Priestern.
 - *Wem fällt er zu?* Nach der geltenden Lehre den Priestern, wenn der Weihende nichts anderes bestimmt hat (Hoffmann, Daʿat Mikra).
 
 **29 Ein Mensch, über den der Bann verhängt wurde, kann nicht freigekauft werden; er muss sterben.**
@@ -109,6 +117,7 @@ Hier geht es um ein Todesurteil. Kein Einzelner verhängt es, sondern das Volk, 
 
 **30 Der Zehnte von Feld und Baum gehört dem Ewigen.**
 - *Welcher Zehnte ist das?* Hoffmann und Daʿat Mikra folgen den Weisen: der „zweite Zehnte“, den der Eigentümer selbst in Jerusalem verzehrt (Dtn 14,22–27). Der Zehnte der Leviten (Num 18,21–24) ist dagegen nach Daʿat Mikra nicht heilig. Milgrom versteht eine Abgabe an das Heiligtum, vermutlich auch zugunsten der Leviten.
+- *Ist die Unterscheidung zweier Zehnten alt?* Ja. Schon die Tempelrolle aus Qumran trennt den Zehnten der Leviten von dem, der im äußeren Hof des Tempels gegessen wird (Olam ha-Tanach).
 - *Ist der Zehnte eine späte Einrichtung?* Nein, sagen Hoffmann und Milgrom. Hoffmann bemerkt, dass der Vers ihn als längst bekannt voraussetzt; es gab ihn schon vor der Gesetzgebung. Milgrom belegt ihn in Ugarit im 14. Jh. v., dort auch als Abgabe an den König, und als Pflichtabgabe an einen babylonischen Tempel schon im 17. Jh. v. Priester nach dem Exil hätten ihn also nicht erst erfunden. Auch dass er hier Pflicht ist, spricht nach Milgrom nicht für eine späte Zeit: In Babylonien wurde aus der Pflicht später eine freiwillige Gabe, nicht umgekehrt.
 
 **31 Wer seinen Zehnten auslöst, zahlt ein Fünftel mehr.**

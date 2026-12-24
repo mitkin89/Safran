@@ -1,6 +1,6 @@
 # Schemot 29 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Kleider allein machen noch keinen Priester. Gott beschreibt Mose nun die Feier, in der Aaron und seine Söhne ihr Amt erhalten: Waschen, Einkleiden, Salben und drei Opfer, sieben Tage lang (V. 1–37). Es folgt das Opfer, das von da an jeden Tag gebracht wird (V. 38–42). Am Ende sagt Gott, wozu das alles dient: Er will unter den Israeliten wohnen (V. 42–46). Hier steht der Auftrag; ausgeführt wird er erst, wenn die Wohnung steht. Davon erzählt Lev 8, und dort sind viele Einzelheiten der Feier ausführlicher erklärt. Cassuto hat die Opfer für seinen geplanten Levitikus-Kommentar zurückgestellt und äußert sich deshalb hier fast nur zum Schluss.
 - *Wo steht das Kapitel im Aufbau?* Leibtag sieht hier den Abschluss des großen Abschnitts, der in Kap. 25 beginnt. Dort heißt es: „Sie sollen mir ein Heiligtum machen, und ich will unter ihnen wohnen“ (25,8). Hier kehrt der Satz als Zusage wieder (V. 45). V. 44 zählt noch einmal alles auf: das Zelt (Kap. 25–26), den Altar (Kap. 27), Aaron und seine Söhne (Kap. 28–29). Was in Kap. 30 folgt, beginnend mit dem Räucheraltar, ist für ihn eine eigene Gruppe. Auch Daʿat Mikra und Cassuto sehen am Ende des Kapitels den Anfang der Bauvorschriften aufgenommen.
@@ -42,11 +42,15 @@ Jeder Nachkomme Aarons hat es ohne weiteres Zutun, und niemand kann es ihm nehme
   - Es überträgt Schuld und Unreinheit auf das Tier. So deutet es Propp am liebsten; auch Alter führt es an.
   - Es zeigt, wem das Tier gehört und für wen es dargebracht wird. So Milgrom (bei Propp), ähnlich eine von Alter genannte Erklärung. Propp meint, dass die Deutungen einander nicht ausschließen.
   - Es überträgt Amt und Vollmacht: So wohl dort, wo Menschen die Hände aufgelegt werden, den Leviten (Num 8,10) und Josua (Num 27,18.23; Dtn 34,9). Daher heißt die Einsetzung eines Rabbiners *semicha*, „Auflegen“. Eine einzige Erklärung, die auf alle Fälle passt, gibt es für Sarna nicht.
+- *Was bewirkte eine Berührung mit der Hand bei anderen Völkern?* Olam ha-Tanach nennt zwei Beispiele.
+  - Im Recht: In vielen Kulturen legte man die Hand auf eine Sache, um sie als Eigentum zu beanspruchen. Wer verzichtete, zog die Hand zurück; auch die Weisen nennen den Verzicht *silluk*, „Wegnehmen“.
+  - In der Sage: Am Ende der Flut im Gilgamesch-Epos lässt der Gott Enlil den geretteten Utnapischtim und dessen Frau niederknien. Er berührt beide an der Stirn und segnet sie, und von da an sind sie unsterblich wie die Götter.
 - *Wer legt die Hände auf, und wie?* Nach den Weisen (bei Sarna) tut es der Eigentümer des Tieres, mit bloßen Händen und mit Druck, und von wenigen Ausnahmen abgesehen nur bei Opfern Einzelner. Dass immer beide Hände nötig sind, leiten sie aus Lev 16,21 ab.
 
 **11–12 Mose schlachtet den Stier, streicht Blut an die Hörner des Altars und gießt den Rest an seinen Sockel.**
 Zum ersten Mal erfährt man hier, wozu der Altar Hörner hat (Daʿat Mikra). Warum das Blut gerade an sie kommt, ist nach Sarna nicht bekannt.
 - *Schlachtet Mose selbst?* Schlachten darf auch, wer kein Priester ist. Mose soll es nach Daʿat Mikra dennoch selbst tun, weil diese Feier so bedeutend ist. Propp hält es nicht für wahrscheinlich, eher habe Aaron geschlachtet.
+- *Gibt es alte Bilder von solchen Opfern?* Olam ha-Tanach zeigt drei. Ein Schmuckfries aus dem Tempel des Sonnengottes in Mari am Eufrat (26.–25. Jh. v.) stellt Priester dar, die Widder opfern. Auf einem bemalten Relief aus einem Grab in Sakkara in Ägypten (24. Jh. v.) wird ein Rind geopfert. Und in Luxor (14. Jh. v.) sieht man, wie ein Stier zum Opfer geführt wird.
 
 **13–14 Fett und Nieren werden auf dem Altar verbrannt, alles Übrige außerhalb des Lagers.**
 - *Warum gehören Fett und Blut Gott?* Einen Grund nennt die Bibel nicht. „Fett“ kann im Hebräischen auch „das Beste“ heißen (Propp). Daʿat Mikra stellt fest, dass gerade diese beiden Stücke jedes Opfer kennzeichnen.
@@ -112,7 +116,7 @@ Altar und Priester werden in derselben Woche mit denselben Mitteln geweiht, mit 
   - Es ist eine Wirkung: Heiligkeit überträgt sich, wie Unreinheit es tut. Milgrom (bei Propp) denkt an Gegenstände, nicht an Menschen. Propp folgt ihm. Auch Sarna versteht die Heiligkeit als übertragbar. In einer Anmerkung nennt er einen Einwand B. A. Levines: Hag 2,11–12 scheint dem zu widersprechen. C. L. und E. M. Meyers antworten, dort gehe es um mittelbare Berührung. Sarna überzeugt das nicht ganz, denn nach dieser Vorstellung hätte das Gewand selbst heilig werden und die Heiligkeit weitergeben müssen.
   - Es ist eine Forderung: Wer den Altar berühren will, muss vorher rein und geheiligt sein. So Ibn Esra (bei Daʿat Mikra) und Raschbam (bei Propp), ähnlich zu Lev 6,11 B. A. Levine (bei Sarna). Alter hält beide Lesarten für möglich und die zweite für besser begründet.
   - Es gilt nur für Opfer: Nach den Weisen heiligt der Altar, was grundsätzlich für ihn bestimmt ist. Ein fehlerhaftes Opfer, das schon auf ihm liegt, nimmt man deshalb nicht mehr herunter (Daʿat Mikra). Luzzatto ergänzt, dass auch Ungeeignetes durch die Berührung den Nichtpriestern zum Genuss verboten wird.
-  - Es richtet sich gegen das Asyl am Altar: Diesen Gedanken Ehrlichs findet Propp reizvoll. Wer getötet hat, soll nicht mehr die Hörner des Altars ergreifen (21,14), sondern in eine Zufluchtsstadt gehen.
+  - Es richtet sich gegen das Asyl am Altar: Diesen Gedanken Ehrlichs findet Propp reizvoll. Wer getötet hat, soll nicht mehr die Hörner des Altars ergreifen (21,14), sondern in eine Asylstadt gehen.
 
 **38–39 Von nun an wird täglich ein Lamm am Morgen und eines am Abend dargebracht.**
 Nach der einmaligen Weihe folgt der Alltag des Altars. „Beständig“, *tamid*, gilt für jeden Tag ohne Ausnahme, auch für den Schabbat. Andere Opfer kommen nur zu bestimmten Zeiten hinzu (Daʿat Mikra). Den Übergang bereiten V. 36–37 vor, die viermal vom Altar sprechen: Nun folgt, wozu er vor allem da ist (Sarna).
@@ -125,6 +129,7 @@ Nach der einmaligen Weihe folgt der Alltag des Altars. „Beständig“, *tamid*
 **40–41 Zu jedem Lamm gehören Grieß mit Öl und Wein.**
 Ein Zehntel Efa sind gut 1,2 Liter Grieß, ein Viertel Hin etwa 0,9 Liter Öl und ebenso viel Wein (nach Propps Maßen). Das Wort *hin* ist ägyptisch, wie schon Ibn Esra bemerkte; es bezeichnete wohl zuerst ein Gefäß (Sarna). Eine israelitische Inschrift lautet „Wein für das Trankopfer, ein Viertel“; Propp ergänzt „Hin“. Bei einem Versuch ergab die Mischung aus Grieß und Öl eine Paste, die leicht Feuer fing und fast zehn Minuten hell brannte (bei Propp).
 - *Was geschah mit dem Wein?* Nach Maimonides goss man ihn an den Sockel des Altars (Daʿat Mikra). Propp liest 2 Kön 16 so, dass er im Feuer verdampfte, und nennt das Ausgießen am Sockel als Brauch des Zweiten Tempels.
+- *Ist das biblische Hin so groß wie das ägyptische?* Nein. In Ägypten fasste es nur etwa 0,45 Liter. Man maß damit Bier, Milch und Fett ab, und Ärzte gaben danach die Menge einer Arznei an. Für das Hin der Bibel nennt Olam ha-Tanach zwei Berechnungen, rund 6 oder 3,6 Liter. Ein Viertel davon wären etwa 1,5 oder 0,9 Liter.
 - *Was heißt mincha?* Außerhalb des Kultes ist es ein Geschenk, mit dem man einen Höheren ehrt oder ihm seine Treue zeigt. Dass gerade das Getreideopfer so heißt, versteht Propp sozial: Diese Gabe konnte sich fast jeder leisten.
 
 **42 Dieses Opfer gilt für alle Generationen, am Eingang des Zeltes, wo Gott euch begegnen und zu Mose reden will.**

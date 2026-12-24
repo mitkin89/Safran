@@ -2,7 +2,7 @@
 e8918d8378	person,midrasch
 36afb95a98	sprache
 92acff8d18	midrasch
-4a494cc14d	midrasch
+acd79bc21d	midrasch
 89ba537fa0	
 43008bee9e	
 0f93ffa394	sprache
@@ -35,7 +35,7 @@ c93343aa08
 d3c9771d09	tradition,aufbau
 cf25825b09	aufbau
 8dea8431f0	tradition
-c246e508fa	
+63d7847df1	
 762621e346	person
 3e3cd12045	
 eb9c2d97db	tradition
@@ -90,6 +90,7 @@ d8d76c1732
 ebf83850ab	sprache
 3158747f3c	
 ac910e56e5	orient
+9e0600c947	orient
 2dc1da15de	aufbau
 9b9e2db50e	aufbau
 9be67b38ba	person,orient,text
@@ -98,6 +99,7 @@ ac910e56e5	orient
 9385d88a9e	
 166ce06101	
 6691adf294	ethik
+4c8c1427c3	orient
 64b8644ed1	aufbau
 cbed8d9b04	
 f0e71a40ec	person
@@ -139,12 +141,16 @@ a9604f646e	wunder,sprache
 27cf41dbaa	wunder
 78aae69449	
 91ef9b7673	sprache
-8410b45396	midrasch,wunder
+8b168fe570	midrasch,wunder
 11eb6e17de	ethik,orient
+1de062edcd	ethik
+3b3852a319	orient
+f9f369b400	orient
 73c887d0da	person,ethik,frage
 1d387b8c4c	wunder
 e5956ea0ff	
 8aaa50bcb0	person
+2aa0dd7d96	arch
 1b00bb8455	
 7b2f7002c1	wunder,ort,tradition
 cc7d5dc76b	aufbau

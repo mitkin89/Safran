@@ -7,8 +7,9 @@ a281181930
 fc3c95eb68	aufbau
 7970e1dab4	
 8c9f620979	
-9eefeb4616	orient
+ee3c2c230f	orient
 580a1997d8	person
+b9cd50d48c	halacha
 2e2572e4b3	halacha
 1bc09171c8	orient
 169b7308d0	person
@@ -38,6 +39,8 @@ d2e3b388a5	ethik
 18881aee9c	ethik,frage
 b5277aaa34	text
 980dfed3cb	
+056b4f24e1	orient
+dd1cacaa02	ethik
 55dbe5d6a0	sprache
 963e0a5f13	
 16bbd847df	
@@ -54,5 +57,6 @@ e825818d94	halacha
 98f0d4dfab	sprache
 8f4e251726	sprache,ort
 56ee29b17b	hist,krieg
+d2530302c4	hist,ort
 076ee5a369	
 8852fd7ab6	midrasch

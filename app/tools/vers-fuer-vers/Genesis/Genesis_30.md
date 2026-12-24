@@ -1,6 +1,6 @@
 # Genesis 30 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der erste Teil erzählt vom Wettstreit der Schwestern Rahel und Lea und von der Geburt weiterer acht Kinder Jakobs. Er endet mit Josef, dem lange ersehnten Sohn Rahels. Im zweiten Teil handelt Jakob mit Laban einen neuen Lohn aus und wird reich. Beide Teile führen zu derselben Frage: Was bewirken menschliche Mittel, und was kommt von Gott?
 
@@ -28,6 +28,7 @@ Der Name kommt vom Verb für „richten“. Rahel sieht in der Geburt ein Urteil
 Bilha heißt auch jetzt noch „Magd Rahels“. Anders als Hagar überhebt sie sich nach der Geburt nicht über ihre Herrin (Daʿat Mikra).
 Rahel beschreibt ihr Verhältnis zu Lea als ein Ringen. Darin gleicht sie Jakob, der seit der Geburt mit dem älteren Bruder kämpft (Alter).
 - *Was bedeutet „naftule Elohim“?* Luzzatto versteht einen gewaltigen Ringkampf, bei dem „Gott“ nur der Steigerung dient. So auch Daʿat Mikra. Sarna lässt daneben die Deutung „Kampf um Gottes Gunst“ zu. Daʿat Mikra erwägt für das seltene Wort noch einen anderen Sinn: verschlungene Gedanken, mit denen Rahel innerlich gerungen hat.
+- *Ein Ringkampf als Urteil?* Im Alten Orient kam es vor, dass zwei Gegner vor den Göttern miteinander rangen; wer siegte, hatte den Prozess gewonnen. Eine Urkunde aus Nuzi beschreibt es: Beide packen einander am Saum des Gewandes, und einer „setzt sich durch“. Auch Briefe aus Mari kennen den Ringkampf und vergleichen Kriegslist mit Ringern, die einander mit Kniffen zu besiegen suchen. So versteht Olam ha-Tanach Rahels Worte: Sie vergleicht den Wettstreit mit der Schwester mit einem solchen Kampf vor Gott. Sie hat ihn mit List geführt und gewonnen.
 
 **9 Auch Lea gibt Jakob ihre Magd.**
 Sie hat bereits vier Söhne. Ihr Grund wird nicht genannt.
@@ -45,6 +46,7 @@ Der Name gehört zu einem hebräischen Wort für „glücklich“. Lea erwartet,
 **14 Ruben findet Dudaim auf dem Feld, und Rahel bittet darum.**
 Die Weizenernte liegt etwa im Mai (Sarna). Ruben ist vermutlich erst vier oder fünf Jahre alt (Daʿat Mikra). Dass er den Fund seiner Mutter bringt, werten die Weisen als Zeichen von Achtung (Daʿat Mikra). Die Szene unterbricht die Reihe der Geburten und hält so die Aufmerksamkeit wach (Sarna). Dass Hirten auch bei der Feldarbeit halfen, ist aus Mari bekannt (Sarna).
 - *Welche Pflanze ist es?* Alter, Sarna und Daʿat Mikra nennen die Alraune. Sie trägt duftende gelbe Früchte, und ihre Wurzel erinnert an einen menschlichen Körper. Die Pflanze enthält betäubende Stoffe und diente im Altertum als Arznei (Sarna). Luzzatto lässt die Pflanze unbestimmt.
+- *Wie sieht die Alraune aus?* Sie wächst in den meisten Gegenden des Landes Israel wild. Große Blätter liegen wie ein Trichter dicht am Boden, in der Mitte sprießen violette Blüten, die an Glocken erinnern. Die Blüte beginnt im Monat Schwat, mitten im Winter. Zur Zeit der Weizenernte sind die Früchte reif, gelb und wie kleine Tomaten; das passt genau zu diesem Vers. Schon Onkelos dachte an diese Pflanze. Im Talmud wird daneben der Jasmin genannt (Sanhedrin 99b; Olam ha-Tanach).
 - *Was will Rahel damit?* Man schrieb der Alraune zu, dass sie Liebe weckt und fruchtbar macht. Schon der hebräische Name klingt an ein Wort für „Liebe“ an, und im Hohelied stehen beide nebeneinander (7,13–14; Alter, Sarna). Aphrodite trug bei den Griechen einen Beinamen nach dieser Pflanze (Sarna). Alter und Daʿat Mikra nehmen an, dass Rahel auf ein Kind hofft. Luzzatto lehnt einen Liebeszauber ab, denn geliebt wurde sie ja schon, und dass Jakob etwas davon trinken musste, steht nirgends. Er neigt zu Ramban, nach dem es um den Duft ging. Als fruchtbar machend galt die Wurzel, Ruben aber brachte nach Ramban nur die oberen Teile mit.
 - *Hilft die Pflanze?* Der Fortgang spricht dagegen. Lea gibt sie weg und bekommt drei Kinder, Rahel behält sie und muss weiter warten (Sarna, ähnlich Daʿat Mikra). Zudem wird Gott in den Versen bis zur Geburt Josefs siebenmal genannt. Sarna hält das kaum für Zufall: Der Text weist den Aberglauben stillschweigend zurück.
 
@@ -109,9 +111,11 @@ Dann nennt er doch eine Bedingung.
 Schafe sind dort meist weiß, Ziegen dunkel. Jakob verlangt die Ausnahmen, also gefleckte Ziegen und dunkle oder gefleckte Schafe (Alter, Sarna).
 - *Welche Tiere genau?* Nur die künftig geborenen (Luzzatto, Sarna, Daʿat Mikra). Die schon vorhandenen werden vorher entfernt, damit kein Verdacht auf ihn fällt (Luzzatto). Luzzatto stützt das auch auf die Grammatik: „Das sei mein Lohn“ steht in der Einzahl und meint die Abmachung, nicht die gerade ausgesonderten Tiere.
 - *Zum Hintergrund:* Nach altbabylonischem Brauch (frühes 2. Jahrtausend v.) bekam der Hirte von hundert Jungtieren zwanzig, der Besitzer achtzig. Jakob verlangt grundsätzlich weniger, denn gemusterte Tiere kamen seltener zur Welt (Kitchen).
+- *Gefleckte Ziegen im Bild:* Eine Wandmalerei aus dem Grab des Ipi in Theben (13. Jh. v.) zeigt gepunktete, gescheckte und verschiedenfarbige Ziegen, wie Jakob sie sich ausbedingt (Olam ha-Tanach).
 
 **33 Seine Ehrlichkeit soll für ihn aussagen.**
 Laban kann jederzeit nachsehen. „Morgen“ bedeutet hier irgendwann in der Zukunft (Luzzatto, Daʿat Mikra). Findet er bei Jakob ein einfarbiges Tier, gilt es als gestohlen. Luzzatto bemerkt, dass der hebräische Ausdruck sonst eine Aussage gegen jemanden bezeichnet. Jakob beginnt also, als spräche er von einem möglichen Vergehen, setzt dann aber „meine Ehrlichkeit“ ein, weil er an Diebstahl gar nicht denkt.
+- *Warum misstrauten Besitzer ihren Hirten?* Der Hirte war mit den Tieren allein. Er konnte eines verkaufen und sagen, es sei verloren gegangen. Oder er vertauschte ein totgeborenes Lamm aus der eigenen Herde gegen ein lebendes seines Herrn. Darum haftete er für Schäden, allerdings nicht, wenn Raubtiere oder Krankheiten schuld waren und er das beschwor (siehe zu 31,39). Seinen Lohn bekam er meist als Anteil an den Jungtieren, etwa zehn bis zwanzig von hundert, dazu einen Teil des Ertrags (Olam ha-Tanach).
 
 **34 Laban stimmt sofort zu.**
 Er glaubt, ein gutes Geschäft zu machen, weil solche Tiere selten sind (Sarna). Nach Daʿat Mikra beeilt er sich, damit Jakob es sich nicht anders überlegt.
@@ -123,6 +127,10 @@ Er gibt sie seinen Söhnen und bringt sie drei Tagereisen weit weg. So sollen si
 
 **37 Jakob schält helle Streifen in frische Zweige.**
 Daʿat Mikra bestimmt die Bäume als Pappel, Mandelbaum und Platane. Wieder klingt im Wort für „weiß“ Labans Name an (Daʿat Mikra, Sarna). Das Verb bedeutet nach Luzzatto nicht „schälen“, sondern „teilen“: Durch das Abschälen ist der Stab in helle und dunkle Stellen gegliedert.
+- *Was sind das für Bäume?* Olam ha-Tanach beschreibt sie so:
+  - *Liwne:* entweder die Silberpappel oder der Storaxbaum. Beide passen zum Namen, der an „weiß“ erinnert. Die Pappel hat eine weiße Rinde und silbrige Blattunterseiten und ist in Mesopotamien, wo Laban wohnt, häufig. Der Storax hat weiße Blüten und wächst in den Bergen Israels. Ihn meint nach Olam ha-Tanach Hos 4,13.
+  - *Lus:* der Mandelbaum; so heißt er auch auf Aramäisch und Arabisch. Er blüht früh, aber seine süßen Früchte brauchen etwa ein halbes Jahr. Darum mahnt der weise Achikar: Sei nicht hastig wie die Mandel, die zuerst blüht und zuletzt gegessen wird.
+  - *Armon:* die Platane, die an Bächen wächst. Jedes Jahr löst sich ihre Rinde, und der helle Stamm wird sichtbar. Vielleicht kommt daher ihr Name, denn *arom* heißt „nackt“. Mit der Kastanie, die im heutigen Hebräisch so heißt, hat sie nichts zu tun.
 
 **38–39 Er stellt die Stäbe an die Tränken, und die Tiere werfen gefleckte Junge.**
 An der Tränke kamen die Tiere zusammen und paarten sich (Luzzatto). Es ist ein öffentlicher Platz, Jakob tut also nichts im Verborgenen (Daʿat Mikra).
@@ -137,6 +145,7 @@ Der Satz ist dunkel, wie Daʿat Mikra einräumt.
 
 **41–42 Die Stäbe legt er nur für die kräftigen Tiere aus.**
 So bekommt Laban die schwachen und Jakob die starken. Gerade die kräftigen trugen eher die verborgene Anlage (Feliks bei Alter, ähnlich Sarna). Luzzatto denkt an die Zeit des Wurfs: kräftige Tiere werfen im Frühjahr, schwache Junge kommen im Herbst. Daʿat Mikra meint, die schwachen würden später brünstig.
+- *Wie viel gehörte am Ende Jakob?* Olam ha-Tanach rechnet nach den Vererbungsregeln: Mit jeder Wurfzeit wurde die gemeinsame Herde kleiner, weil die gefleckten Tiere an Jakob und die reinfarbigen an Laban gingen. Nach sechs Jahren gehörte Jakob fast die Hälfte der Tiere, die er hütete. Das war ungefähr ein Viertel von Labans ganzer Herde.
 - *Ist das redlich?* Luzzatto verteidigt Jakob. Laban hatte ihn mit Lea betrogen und zu sieben weiteren Jahren gezwungen. Auch Gottes Hilfe steht für ihn fest. Alter spricht dagegen von einem Täuschungsplan und erinnert daran, dass auch beim erschlichenen Segen Ziegen im Spiel waren (27,9). Daʿat Mikra nennt mehrere Gründe für Jakob. Gegen einen Betrüger darf man sich mit List wehren (vgl. 2 Sam 22,27). Er arbeitete offen vor aller Augen. Und weder Laban noch seine Söhne, die ihm sonst vieles vorwerfen, beschweren sich je über die Stäbe. Grumet urteilt streng, gleich ob Jakob mit Volksglauben oder mit Zucht arbeitet: Statt offen sein Recht zu verlangen, handelt er wieder hinter dem Rücken des anderen, wie einst beim Vater. Und wie damals den Bruder entfremdet er sich nun die Schwäger (31,1).
 - *Wozu überhaupt Stäbe, wenn Gott hilft?* Reggio antwortet: Der Mensch soll das Seine tun und danach auf Gott vertrauen (bei Daʿat Mikra).
 

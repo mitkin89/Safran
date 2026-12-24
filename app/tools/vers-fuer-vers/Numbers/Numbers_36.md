@@ -1,6 +1,6 @@
 # Bamidbar 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Töchter Zelofchads sollen das Land ihres Vaters erben (27,1–11). Nun melden sich die Häupter ihrer eigenen Sippe. Heiraten die Schwestern in einen anderen Stamm, so geht dieses Land dem Stamm Manasse verloren. Gott gibt auch ihnen recht: Eine Erbin soll innerhalb ihres Stammes heiraten (V. 1–9). Die fünf Schwestern halten sich daran (V. 10–12), und mit einer Unterschrift unter die Gebote aus Moab endet das Buch (V. 13). Daʿat Mikra stellt beide Kapitel nebeneinander. In beiden tritt jemand mit einer Bitte vor Mose, bekommt mit demselben Wort recht, und der Einzelfall wird zum Gesetz für alle. Es fehlen hier aber der Priester Eleasar, die Vorlage vor Gott und der Ausdruck „Rechtssatzung“. Das Wort für Erbe steht in den dreizehn Versen siebzehnmal. Umstritten ist vor allem, ob die Vorschrift für immer gilt und ob sie für die Schwestern Gesetz war oder nur ein Rat.
 - *Warum steht das am Ende des Buches und nicht gleich nach Kap. 27?*
@@ -8,6 +8,7 @@ Die Töchter Zelofchads sollen das Land ihres Vaters erben (27,1–11). Nun meld
   - Die beiden Berichte bilden einen Rahmen: Mit ihnen beginnt und endet, was nach der zweiten Zählung über die neue Generation gesagt wird. So eine Deutung, die Milgrom anführt.
   - Der Schluss antwortet auf den Anfang der Tora: Von Adam bis Noah zählt man zehn Generationen, von Noah bis Terach, dem Vater Abrahams, wieder zehn, und noch einmal zehn von Abraham bis zu den Töchtern Zelofchads (ebenfalls bei Milgrom).
   - Viele Forscher halten das Kapitel für einen späteren Anhang, und Milgrom neigt dazu. Die beiden vorigen Erklärungen, die er selbst anführt, kommen ohne diese Annahme aus. Alter nennt es zwar die übliche Einordnung, betont aber, wie gut der Schluss passt: Das Volk wartet auf den Einzug, und alles kreist um das Erbe.
+- *Wie verteilt sich das Wort „Erbe“?* Olam ha-Tanach zählt es zehnmal in der Bitte der Sippenhäupter (V. 2–4) und siebenmal in der Antwort und ihrer Ausführung (V. 5–12). Beide Zahlen stehen für Vollständigkeit. Das Werk hält sie für beabsichtigt: Sie heben hervor, worum es geht.
 
 **1 Die Häupter der Sippe Gileads aus dem Stamm Manasse treten vor Mose und die Stammesfürsten.**
 Es sind die Verwandten der Schwestern. Zelofchads Vater Hefer war ein Sohn Gileads (26,30–33). Ob nur Hefers Sippe klagt oder alle Sippen Gileads, ist nicht sicher. Der Plural „Häupter“ spricht nach Milgrom dafür, dass mehrere beteiligt sind.
@@ -17,6 +18,7 @@ Es sind die Verwandten der Schwestern. Zelofchads Vater Hefer war ein Sohn Gilea
 Mit „mein Herr“ reden auch Josua, Aaron und die Stämme Gad und Ruben Mose an (11,28; 12,11; 32,25; Milgrom). Die Redner stellen zwei Befehle Gottes nebeneinander, die einander in die Quere kommen können. Sie bestreiten den zweiten nicht. Sie suchen einen Weg, auf dem beide gelten (Daʿat Mikra). Denn was das Los einem Stamm zuspricht, stimmt nicht mehr, wenn ein Teil davon einem anderen gehört (Sforno, ähnlich Daʿat Mikra).
 - *Warum sind die beiden Sätze verschieden gebaut?* Einmal ist Gott Subjekt, einmal Mose. Daʿat Mikra hört darin, dass es wirklich zwei Befehle sind. Der Netziv unterscheidet den Empfänger. Das Land verlosen werden erst Josua und Eleasar. Den Anteil der Schwestern aber hat Mose schon selbst vergeben, denn zu ihm hieß es: „Gib ihnen.“
 - *Warum betonen sie das Los?* Brüder können ein Erbe teilen, wie sie wollen. Beim Land Israel muss das Los fallen. Der Netziv schließt daraus, dass die Verteilung etwas Heiliges hat, und darauf stützt sich ihr Einwand (V. 3).
+- *Womit loste man?* Wahrscheinlich mit einem Gegenstand, den man warf. Olam ha-Tanach verweist auf einen Brauch, der sich im Land lange hielt. Noch vor wenigen Generationen verteilten Araber dort Felder mithilfe eines Steins. Ihr Name für ihn klingt ähnlich wie das hebräische *goral*, „Los“.
 
 **3 „Heiraten sie Männer aus anderen Stämmen Israels, so wird ihr Erbe vom Erbe unserer Väter abgezogen und dem Stamm hinzugefügt, zu dem sie dann gehören. Unser Losanteil wird kleiner.“**
 Stirbt eine Erbin, so erben ihr Mann oder ihr Sohn, und beide zählen zum Stamm des Mannes (Daʿat Mikra). Wenn das gleich nach der Verteilung geschieht, ist das Ergebnis des Loses schon wieder hinfällig. Die Schwestern sind demnach unverheiratet. Hätten sie bereits Männer aus einem anderen Stamm, so hätte sich der Wechsel von selbst ergeben (Milgrom).
@@ -24,6 +26,7 @@ Stirbt eine Erbin, so erben ihr Mann oder ihr Sohn, und beide zählen zum Stamm 
 - *Warum sagen sie alles doppelt?*
   - Aus Unruhe: Alter hört in den vielen Wiederholungen, wie besorgt sie sind. Mose antwortet ebenso ausführlich, damit keine Unklarheit bleibt (V. 7 und 9).
   - Es sind zwei Einwände: So der Netziv. Dass ein anderer Stamm Land gewinnt, brauchte sie sonst nicht zu kümmern. Der erste Schaden trifft ihren Besitz, der zweite ganz Israel. Das Land ist nur dann im vollen Sinn heilig, wenn jeder Stamm dort wohnt, wohin ihn das Los gestellt hat. Darum gilt auch das Jowel (Jobeljahr) nicht mehr, seit die Stämme im Osten verschleppt sind (siehe Lev 25,10).
+- *Kam es wirklich vor, dass Land so den Stamm wechselte?* Olam ha-Tanach findet vielleicht eine Spur. In der Zählung von Kap. 26 tragen Sippen aus verschiedenen Stämmen denselben Namen (26,13.23–24.35.44). Das könnte daher kommen, dass Erbinnen in einen anderen Stamm geheiratet hatten und ihr Land mit ihnen überging.
 
 **4 „Auch wenn für Israel das Jowel kommt, bleibt ihr Erbe beim Stamm ihrer Männer und fehlt dem Stamm unserer Väter.“**
 Im Jowel, dem fünfzigsten Jahr, kehrt verkaufter Boden zu seinem Eigentümer zurück (Lev 25,10). Diese Regel hilft hier nicht: Das Land wurde nicht verkauft, sondern vererbt (Daʿat Mikra, Milgrom, Alter, ebenso Raschi). Auch Ibn Esra versteht: Selbst das Jowel macht der Sippe keine Hoffnung.
@@ -69,6 +72,7 @@ Sonst wird meist erst die Tat berichtet und dann der Befehl, dem sie folgt. Hier
 **11–12 Machla, Tirza, Chogla, Milka und Noa heiraten Söhne ihrer Onkel, aus Sippen Manasses. So bleibt ihr Erbe beim Stamm ihres Vaters.**
 Sie hätten im ganzen Stamm wählen können und nahmen Vettern. Zur Reihenfolge der Namen siehe 27,1.
 - *Warum Vettern?* Weil sie ihnen am nächsten standen; so wechselte das Land nicht einmal die Sippe (Sforno). Der Talmud lobt sie: Sie nahmen nur Männer, die zu ihnen passten (Bava Batra 119b, beim Netziv).
+- *Taten das auch andere?* Ja. Der Levit Eleasar, nicht der Sohn Aarons, hinterließ nur Töchter. Auch sie heirateten ihre Vettern (1 Chr 23,22; Olam ha-Tanach).
 - *Was bedeutet das für das Erbe?* Hätte Zelofchad keine Töchter gehabt, so wäre das Land seinen Brüdern zugefallen (27,9). Durch die Heirat kommt es nun an deren Söhne. Am Ende steht es also bei denen, die ohnehin die Nächsten gewesen wären. Die Männer bleiben namenlos, denn wichtig sind sie nur als Väter der Kinder, die das Erbe weitertragen (Milgrom).
 - *Waren es Brüder?* Nein, sagen Ibn Esra und Daʿat Mikra, denn der Text spricht von mehreren Sippen. Milgrom liest mit der Septuaginta und einer hebräischen Handschrift „Sippe“ in der Einzahl: Als Vettern gehörten sie zur eigenen Sippe.
 - *Warum steht wörtlich, das Erbe sei „auf den Stamm“ gekommen?* Luzzatto denkt an einen Zuwachs. Der Stamm bekam nichts dazu, wohl aber die Familien, in die sie heirateten.
@@ -76,7 +80,7 @@ Sie hätten im ganzen Stamm wählen können und nahmen Vettern. Zur Reihenfolge 
 **13 „Das sind die Gebote und Rechtssatzungen, die der Ewige den Israeliten durch Mose befohlen hat, in den Steppen Moabs am Jordan bei Jericho.“**
 Ein ähnlicher Satz schließt das dritte Buch, dort mit dem Sinai als Ort (Lev 27,34). So hat jeder der beiden großen Lagerplätze seine Unterschrift.
 - *Welche Gebote sind gemeint?*
-  - Alles seit der Ankunft in den Steppen Moabs (22,1): So Daʿat Mikra und an erster Stelle Milgrom. Dazu gehören die Verteilung des Landes, das Erbrecht, die Einsetzung Josuas, die täglichen Opfer und die Festopfer, die Gelübde, die Reinigung der Beute, die Zufluchtsstädte und die Gesetze über das Töten.
+  - Alles seit der Ankunft in den Steppen Moabs (22,1): So Daʿat Mikra und an erster Stelle Milgrom. Dazu gehören die Verteilung des Landes, das Erbrecht, die Einsetzung Josuas, die täglichen Opfer und die Festopfer, die Gelübde, die Reinigung der Beute, die Asylstädte und die Gesetze über das Töten.
   - Nur Kap. 35–36: Das erwägt Milgrom, weil 35,1 denselben Ort nennt und dazwischen auch viel erzählt wird.
   - Ibn Esra zählt die Gesetze über Erbe, Gelübde, Erbtöchter und Bluttaten auf.
   - Für das ganze Buch mit seinen Aufständen und Kriegen passt der Satz nach Alter weniger.

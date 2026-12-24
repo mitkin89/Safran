@@ -15038,7 +15038,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "1a7b388421b1bc08c27c7d57f4e66189ecd12fe9"
+   "hash": "d952464471e521a7d543b599dc684ac5676a87c1"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
@@ -15051,7 +15051,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "ade0ebad77875718a6012d9ec761a50a09d9be2f"
+   "hash": "fb2f562d5695a4836f4a2b78d83bf7ee174c664d"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
@@ -15064,7 +15064,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "3628be159a51f2523f5f03d265ba60f3c00783b8"
+   "hash": "3b2861cdadb4235d747db9658cc5ae0f5ab583e2"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15077,7 +15077,20 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "e997f0f059a2a063593fa6f3130f0a4d1a87d482"
+   "hash": "bf338e244d1a72d1a36e4872e4d8fd87334c40b7"
+  },
+  {
+   "rel": "own/Vers für Vers (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
+   "title": "Vers für Vers (KI-Entwurf) on Deuteronomy",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "5125d6e5587eb8d3682a2681aa874a37f1e6f9d3"
   }
  ]
 }

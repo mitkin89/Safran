@@ -44,12 +44,13 @@ de9982d701
 e85e4c6c79	aufbau
 2baf33eac0	
 74630408fd	orient,sprache
-3de13ee7dd	sprache
+29bf481f93	sprache
 be83ececa7	sprache
+b2569d92ca	sprache
 00f473ab5f	arch,tradition
 3e1cdbfc30	tradition
 ae41a8d8a1	
-f9afec1df4	
+9bd45185b2	
 e110d40cb0	
 9a8d945050	hist
 9a66baa036	krieg
@@ -99,6 +100,7 @@ bcc504566a
 9393b5fc5a	kult
 f84ccc1466	kult
 e707cfee68	
+070717a3ab	sprache
 fd663f47b3	hist
 55b4cd1b73	hist
 ee9bb6c4b3	hist
@@ -106,16 +108,21 @@ d5305a79d2	hist
 b479297ce9	
 05588314c3	orient
 1d4abda3c9	orient
+78f880c80d	sprache
 455a9aad3c	text
 8240adc99a	halacha,tradition
 f41a6edc0c	sprache
 5cc3892242	midrasch
+f03c9c5164	aufbau
 fb0b1cde8c	aufbau
+9753cc3163	sprache
 ec1eff7da6	kult
 7b19f90044	
 253aeca398	
+2c940dda1a	sprache
 a77216ecad	person
 a5621411ea	arch
+4bd3e1ffd6	sprache
 dc2e37b71b	
 63555a840e	sprache,midrasch
 0678845344	sprache,tradition

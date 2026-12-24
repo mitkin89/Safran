@@ -1,6 +1,6 @@
 # Genesis 45 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Judas Rede hat Josef erreicht. Er gibt sich seinen Brüdern zu erkennen, nimmt ihnen die Angst und deutet ihre Tat als Teil eines göttlichen Plans. Er und der Pharao laden die ganze Familie nach Ägypten ein. Am Ende erfährt Jakob, dass sein Sohn lebt.
 
@@ -38,6 +38,8 @@ Josef wiederholt den Gedanken und führt ihn weiter: Es geht um den Fortbestand 
 **8 „Nicht ihr habt mich hergeschickt, sondern Gott.“**
 Aus „verkauft“ ist „geschickt“ geworden. Josef betont damit das gute Ergebnis statt der bösen Absicht (Sarna). Daʿat Mikra folgert, dass Menschen an Gottes Plan mitwirken können, ohne es zu wissen. Das Wort für „Herrscher“ erinnert an die spöttische Frage der Brüder in 37,8 (Sarna). Mit jedem der drei Titel wächst der Bereich seiner Macht: Pharao, der Hof, ganz Ägypten (Alter).
 - *„Vater des Pharao“:* Gemeint ist ein Lehrer und Ratgeber (Daʿat Mikra) oder allgemein eine Autorität (Alter). Ob ein ägyptischer Titel dahintersteht, ist umstritten. Sarna kennt keinen genau entsprechenden, nur den ähnlichen „Vater des Gottes“. Dieser wurde auf Priester, auf den Schwiegervater des Königs oder auf den Erzieher des Thronfolgers bezogen. In der Bibel ist „Vater“ auch sonst ein Ehrentitel, etwa für den Propheten Elischa (2 Kön 13,14; Daʿat Mikra, ähnlich Sarna).
+- *Wer hieß noch „Vater“ eines Landes?* In einem aramäischen Text aus Elephantine in Ägypten wird der weise Achikar „Vater von ganz Assyrien“ genannt. Wie Josef trug er das Siegel seines Königs, Sanherib. In Jerusalem soll Eljakim, „der über dem Haus“, ein Vater für die Bewohner der Stadt sein (Jes 22,21; Olam ha-Tanach).
+- *Zwei Ursachen für ein Ereignis:* Olam ha-Tanach findet diese Sicht auch in den Königsgeschichten. Abschalom wählt selbst den schlechteren Rat, und doch hatte Gott es so gefügt (2 Sam 17,14). Rehabeam hört auf die falschen Berater, und dadurch trifft ein, was ein Prophet angekündigt hatte (1 Kön 12,15). Dort erklärt es der Erzähler. Hier erkennt es der Betroffene selbst.
 
 **9 Die Brüder sollen eilen und dem Vater Josefs Botschaft bringen.**
 „So spricht“ ist die übliche Einleitung einer Botschaft (Alter). Daʿat Mikra hört darin einen königlichen Ton. Das Werk hebt auch hervor, dass Josef seinen Aufstieg Gott zuschreibt, nicht dem Pharao. Dass er nicht selbst zum Vater reist, erklärt es mit Reggio aus seinen Regierungspflichten.
@@ -46,6 +48,8 @@ Aus „verkauft“ ist „geschickt“ geworden. Josef betont damit das gute Erg
 Gemeint ist ein Landstrich im östlichen Nildelta mit guten Weiden, nicht weit von der Grenze (Alter, Sarna). Ägyptische Quellen bezeugen dort Zuwanderer aus Asien, um 2250 v. und wieder um 1700 v. (Sarna). Der Name selbst ist wohl semitisch und gehört vielleicht zu „Gusch“, „Erdscholle“. Goschen heißen auch ein Landstrich südlich von Hebron (Jos 10,41; 11,16) und eine Stadt im Süden Judas (Jos 15,51). Auch Sukkot, Migdol und Baal-Zefon in derselben Gegend tragen semitische Namen. Sarna schließt daraus auf eine frühe semitische Besiedlung. Josef denkt an eine Übersiedlung auf lange Zeit (Sarna).
 - *Warum gerade Goschen?* Daʿat Mikra führt Ramban an: Jakob würde nicht in der Gegend der Hauptstadt leben wollen. Das Werk selbst nennt Jakobs Wunsch, dass seine Familie für sich bleibt.
 - *Wie weit reichte Goschen?* Kitchen vermutet gutes Weideland südlich von Awaris, der späteren Hauptstadt der Hyksos. Spätestens zur Zeit des Auszugs habe auch ein Teil des Wadi Tumilat, eines Tals im östlichen Delta, dazugehört.
+- *Wo lag Goschen auf der Karte?* Olam ha-Tanach zeichnet es zwischen dem Manzala-See im Norden, dem Wadi Tumilat im Süden, den Bitterseen im Osten und dem Nil im Westen. Die Septuaginta schreibt „Gesem in Arabien“ und meint den zwanzigsten Gau Unterägyptens, der „Arabien“ hieß. Im Namen seiner Hauptstadt, dem heutigen Faqus, hört Olam ha-Tanach noch eine Kurzform von „Gesem“.
+- *War es wirklich gutes Weideland?* Ja. Der Papyrus Harris aus der Zeit Ramses’ III. erwähnt Rinder des Gottes Amun, die dort an den „Wassern des Re“ weideten. So hieß der östliche Nilarm (Olam ha-Tanach). Zu Hirten, die Ägyptens Grenzbeamte einließen, siehe zu 12,10.
 - *Was verrät die Nähe zum Hof?* Goschen liegt nahe bei Josef und beim Palast. Das setzt eine Hauptstadt im Delta voraus (Sarna). Kitchen findet dort Königsresidenzen etwa von 1970 bis 1540 v. und danach erst wieder kurz nach 1300 v. Darum passt Josef für ihn in die frühere Zeit, am besten zwischen 1860 und 1540 v.
 
 **11 Josef will alle versorgen, solange der Hunger dauert.**
@@ -72,10 +76,12 @@ Der Faden aus Vers 2 wird wieder aufgenommen (Daʿat Mikra, Sarna).
 Damit erhält Josefs Einladung die Zustimmung des Königs (Sarna). Die Brüder sollen ihre Tiere beladen und mit dem Vater und ihren Familien zurückkehren.
 - *„Das Beste des Landes“:* Nach Daʿat Mikra sind Ernte und Vieh gemeint. Manche Forscher sehen einen Widerspruch zu Josefs Plan, der nur Goschen nennt. Alter hält dagegen, dass „das Beste des Landes“ gerade diese fruchtbare Gegend meinen kann, wie 47,11 nahelegt.
 - *„Das Fett des Landes“:* Luzzatto denkt an den fruchtbarsten Landesteil, Sarna an die besten Erzeugnisse des Bodens. Er erwägt auch, dass der Satz mit Ackerbau der Familie rechnet, denn Halbnomaden bestellten oft Felder (vgl. 26,12).
+- *Ein seltenes Wort für „beladen“:* Nur hier steht in der Bibel *taʿan* in diesem Sinn. Im Aramäischen ist es geläufig. Der weise Achikar sagt etwa, er habe Sand getragen und Salz geladen, aber nichts sei schwerer als Kummer (das letzte Wort ist ergänzt). Mit dem verwandten akkadischen Verb belädt im Gilgamesch-Epos der Held der Flut sein Schiff (Olam ha-Tanach).
 
 **19 Josef soll Wagen für die Kinder, die Frauen und den Vater mitgeben.**
 Die Formulierung wechselt: Hier wird Josef persönlich beauftragt. Tiere beladen konnten die Brüder allein, für die Wagen brauchten sie eine Anordnung von oben (Luzzatto, Sarna). Die Familie steht damit unter dem besonderen Schutz des Königs (Sarna). Daʿat Mikra folgert, dass solche Wagen nur mit Erlaubnis des Pharao ausgeführt werden durften.
 - *„Dir ist befohlen“:* Alter findet den hebräischen Wortlaut schwierig und folgt alten Übersetzungen: „Befiehl ihnen.“ Luzzatto und Daʿat Mikra erklären den überlieferten Text.
+- *Wie sahen solche Wagen aus?* Es waren Karren für Lasten und Reisen, meist von Rindern gezogen, nicht von Pferden (vgl. Num 7,3–8; 1 Sam 6,7). Ein Wandbild im Grab des Hui in Theben (14. Jh. v.) zeigt eine nubische Prinzessin in einem ägyptischen Wagen dieser Art (Olam ha-Tanach).
 
 **20 Um ihren Hausrat sollen sie sich nicht sorgen.**
 Was den Umzug erschwert, dürfen sie zurücklassen. Es soll sie nicht aufhalten (Sarna). In Ägypten steht ihnen das Beste offen. Den Ausdruck vom „Auge“ führt Luzzatto auf ein Wort für Schmerz zurück: Der Verlust soll ihnen nicht wehtun.

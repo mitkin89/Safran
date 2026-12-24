@@ -15,10 +15,15 @@ c9306ac106	aufbau
 a78cf75283	ethik,frage,krieg
 4d6b4dbfba	ethik
 289ad72bbc	
+5077d896b8	ethik,aufbau
 1727ed4bfd	
 0968e0001d	ort
+e5e9c1d936	arch
+e2faba562d	arch
+4b3c233929	arch
 b5bba1f03c	aufbau
 7c5a2d1a79	halacha
+6f118eb80c	halacha,ort
 495a4ef7c6	halacha
 de5cd6ae73	
 d3be127c45	
@@ -26,12 +31,14 @@ d3be127c45
 b6c6e77744	
 9b2750e2be	sprache
 67f79139fe	halacha
+60626794bf	sprache
 24a9909e3d	halacha
 59e59c5132	
 7493cd8424	halacha
 881ea1b22b	halacha,ethik
 570271125c	halacha
 e92adc8b09	hist
+26710e9d82	hist
 8cc67459fb	ethik,midrasch
 19e6674487	aufbau
 6fbdee777b	aufbau
@@ -41,11 +48,18 @@ f81b122b76	orient
 a2d433568b	halacha
 3f9ac75228	tradition
 ec6abe8d5a	orient
+c94b60fac1	arch
 da731562ba	halacha
 bc2f315e20	sprache,orient
 759248b8fc	halacha
 8a0e535929	sprache
+adf51df649	sprache
 e396a8ceb3	orient
+146b693c2f	orient
+33bc1446b8	orient
+90c7d65ad8	orient
+52f401fc23	orient
+2813a11dc7	orient,ethik
 fbce7f3d5c	hist
 6b4234ff01	
 8ba041ec21	
@@ -76,9 +90,11 @@ d36481784a	ethik
 a8f81a434b	wunder
 e5f30a1ebb	
 921a488654	
+d097c3568a	arch,hist
 3301e106ec	ethik,krieg
 4b70ce684a	halacha
 57963174e7	sprache,orient
+55f9c72ec0	sprache,orient
 5139e43fe6	tradition,krieg
 54c0abb7f4	ethik,krieg
 b7afc49130	halacha
@@ -103,6 +119,7 @@ b90307b039	halacha
 5a9ab61214	
 9cafb5524a	text
 33f299b5ff	
+baaa058fb9	arch
 d311cfc0d6	
 4a51a895fd	tradition
 9a6bb2934f	
@@ -121,6 +138,7 @@ d2b66211e8	halacha,ethik
 886f6bf341	ethik,midrasch
 3473174c82	halacha,ethik
 eae81eaab2	halacha
+81172f7ea2	hist
 b7b5f7138f	
 f6f3874736	halacha
 d501c8b652	ethik
@@ -132,20 +150,24 @@ b952788abf
 53512a821e	midrasch,ethik
 db3f7f95c8	orient,ethik
 24c730e34e	ethik
+8569db32f6	sprache,ethik
 11452568df	halacha
 7ca4075cd7	
+90fdd863b8	arch
 c417372653	
 77708c2c00	halacha
 87fd0ea201	ethik
 32c92f6547	ethik
 4096dc1a4e	
 5f4c98cb8a	sprache
-05eae6480d	tradition
+d2fbcf2ade	tradition
 b6bed0844c	
 31d6c7db02	ethik
 a3780246f2	orient
 b605a6c836	halacha
 f20b7e0e02	tradition
+da408b8ee7	aufbau,halacha
+bef67caa53	orient
 956d770336	ethik
 a0629078dd	halacha
 60049c16e4	halacha

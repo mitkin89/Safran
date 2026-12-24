@@ -6,6 +6,10 @@ f221d01a72
 70c250242f	midrasch
 bf2a216439	midrasch
 61eb428bf7	ort,sprache
+ccb44adf58	ort
+5ad4a790e4	sprache,ort
+5098c66c8f	ort
+2177d3cd70	ort
 c050b42458	ort
 053c57ff0a	ort
 b0a3e80e27	person
@@ -19,6 +23,9 @@ ccd1f897c9	midrasch
 fcfd023c20	sprache,orient,krieg
 8673c5580b	krieg
 9211773d07	ethik,krieg
+fab83dfb4b	krieg
+aa8c4a9e8c	krieg,aufbau
+a10de22cff	orient
 e827e094f4	sprache
 683c4d42b8	hist
 81a19efefd	hist
@@ -29,6 +36,7 @@ c8da7a5888	ort
 710a006a37	aufbau
 da030be370	
 3ab18a9cd1	sprache
+940c183d1d	orient,sprache
 2b36aa1c3d	ethik
 e16090832b	sprache,ort
 f11fc007b4	wunder
@@ -36,7 +44,7 @@ f11fc007b4	wunder
 b887dee358	ethik
 1609adcf1f	
 bebd6a8bae	ethik,frage,wunder
-fa8c2966b3	midrasch,ethik
+0ede03574e	midrasch,ethik
 ecd9c8b44b	wunder
 2b410c84cb	wunder
 3d8948244b	wunder,midrasch
@@ -47,13 +55,21 @@ c9cfbafbf4	aufbau,midrasch
 81e425be9b	
 963c90db85	ethik
 116a151111	
+e22d3befc0	sprache,aufbau
 a4ef8c5e31	tradition,kult,hist
 850320a6c3	arch
 3aff7dc89a	orient,wunder
 5769976461	orient,wunder
+f547e1da02	arch
+e28dcbdf9b	arch,kult
+dd684c188c	arch
+c5bf1224e9	arch
+9b0122e5b1	arch
+aec1830a50	arch
 5e6f382b03	orient
 5977d3224d	orient,arch
 f328253935	arch
+1041a462bf	arch
 214aebb706	orient
 624151e376	ort
 b0a5bea3a5	ort
@@ -66,6 +82,9 @@ c132ef7c0f	aufbau
 48baf54c6e	ort
 7180522984	ort
 534db7cc24	hist
+598b881559	ort
+61212c8063	ort
+e7f3752a2f	ort
 cb91322255	
 d9889ab851	aufbau
 2509ab7230	aufbau
@@ -77,13 +96,22 @@ eacc8f4ab0
 7e9935761a	sprache,midrasch
 d016104c2d	sprache,ort
 767e9534e2	aufbau
+024ec1b91c	sprache,text
 da496f72af	ethik
 477f463862	
 1a9891cc36	wunder
 e62e0122a6	midrasch
-afabec5beb	aufbau
+4bbfe3b73d	midrasch,wunder
+7b74ae8108	aufbau
 7ace1015ae	orient
 9f31557eb3	
+8d234feabc	aufbau
+1a950ce6ca	orient
+8c8d2211eb	orient
+ef89f8fb6d	orient
+88f77fbe32	aufbau
+3148015423	sprache
+cd339af14f	midrasch,halacha
 65c92fd148	midrasch
 8012b3b0f2	
 9a68de0604	
@@ -93,31 +121,38 @@ fe7eb8f6e0	text
 d0d3340401	midrasch
 5ff9996c64	midrasch
 758f0c61e8	
-acfa1d4047	arch,midrasch
+e139dde92d	arch,midrasch
 48e37b3bed	sprache,ort
 5510c31e6b	ort
 1ec54411c8	midrasch
 991e74d884	ort
+8885311a7b	arch,ort
+ad2a4f3ec4	ort,sprache
 5635afb6fd	aufbau
 2f9c16322f	ethik,frage,krieg
 c7cb0e0fc0	person,krieg
 e64729c48d	midrasch,halacha,krieg
 6dd0c9aea6	aufbau
+509cced310	arch,orient
 153981324d	krieg
 77a33db13c	
 918f1abc47	ort
+5e2df13fae	ort
 a75bf7e60a	ort
 4510897f0f	
 d6c0f6b896	
 ad47afe441	
 159613cd4d	text
 76e9bdef44	
-4d82e3ed10	ort
+a8dcc5c6a3	ort
+86e0732be0	hist
 087599283c	sprache
 8af5bc94dd	ethik,midrasch,frage,krieg
 bbf41113db	sprache
+05384c4ad4	hist,arch
 578e39ba3d	hist,arch
 280ba219c2	arch,hist,ort
+672aa1b6fe	arch,ort
 4826b6abbe	aufbau
 8dff8ac2ba	aufbau
 dec8ae2b95	aufbau
@@ -127,19 +162,24 @@ c898d23788	midrasch
 bcca84e6cb	ethik
 13f8c7a727	orient
 659fa1c6af	aufbau
+8e52534de5	sprache,aufbau
+6fc1726082	orient
 d15c427f70	ort
 48d2849688	
 4ef3df044c	
 678b4543c6	
 49d2ed5bb4	sprache,text
+89e3440799	orient,sprache
 182f89fa80	text
 d75a8b8001	aufbau
 a775ff49d0	
 63eec07ca6	ort
 09d0ce417b	midrasch
 c298e58a32	krieg
-5052319d2f	ort
+6cc4507afd	ort,hist
+c86e2bacd8	ort
 228806eb93	krieg
+e1fcf14e41	ort,orient
 121b7be997	krieg
 4003f91f3a	person
 d3cf34236e	midrasch,ethik

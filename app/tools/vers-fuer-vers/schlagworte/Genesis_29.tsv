@@ -14,6 +14,7 @@ b332016a4d
 8275f4db8d	
 6d83a0fc18	
 0b20074cce	aufbau,person
+8a2ada9ac1	person
 118acaf216	aufbau
 1a28f53afb	
 f848cbb195	person
@@ -40,11 +41,13 @@ b73b7d3fcb
 9900ea35fa	aufbau,midrasch
 68b10739a9	person
 14a24becad	orient
+ef5f58a6ee	orient,halacha
 fb90271ac3	
 577bce5272	aufbau
 34cf539e8e	orient
 b55ac20b7a	sprache,midrasch
 7c7ee67030	orient
+5eee91f764	orient
 07048abb36	aufbau
 ee33f193f9	ethik
 83a28e77bd	midrasch,person
@@ -59,8 +62,10 @@ ae3e69e613
 b52db81113	person
 afb9b832ea	aufbau
 172bf7a391	ethik
+91d7cd9f45	orient,arch,ethik
 10d19ac9e8	sprache
 72de40e07d	tradition,hist
+002101cbe6	hist,tradition
 c207b4015c	sprache
 19c78a5fae	person
 60aafbee60	midrasch
