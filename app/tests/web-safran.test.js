@@ -97,3 +97,10 @@ test('Wortverzeichnis der Suche: gleiche Treffer wie ohne, lädt aber nur einen 
   } finally { SC.useSource(null); fs.rmSync(dir, { recursive: true, force: true }); }
   assert.ok(n > 0);
 });
+
+test('Rundgang: im Bau enthalten, jede Station in drei Sprachen, Einstieg im Menü und unter „Mehr“', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/tour.js'), 'utf8'), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8'), handy = fs.readFileSync(path.join(OUT, /j\/handy-\w+\.js/.exec(html)[0]), 'utf8');
+  assert.ok(handy.includes('window.__tour = ')); assert.match(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8'), /#tourKarte/); assert.match(handy, /row\('tour'/); assert.match(fs.readFileSync(path.join(OUT, /j\/page-\w+\.js/.exec(html)[0]), 'utf8'), /tourStart/);
+  const at = src.indexOf('const STEPS = ['), steps = vm.runInNewContext('(' + src.slice(at + 14, src.indexOf('\n];', at) + 2) + ')', { $: () => null, word: () => null, verse: () => null, num: () => null, vis: () => null, phone: () => true, until: () => null, wait: () => null });
+  assert.equal(steps.length, 7); for (const s of steps) for (const a of [s.t, s.p]) { assert.equal(a.length, 3); for (const x of a) for (const f of [true, false]) assert.ok((typeof x === 'function' ? x(f) : x).length > 5); assert.match(typeof a[2] === 'function' ? a[2](true) : a[2], /[א-ת]/); }
+});
