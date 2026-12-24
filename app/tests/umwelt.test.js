@@ -21,6 +21,7 @@ test('Namen in „Vers für Vers“: vorhandene COS-Nummern, je Absatz einmal, n
   assert.deepEqual(run('Nach § 142 bei Hammurabi, so auch Hammurabi später.'), ['2.131']);
   assert.deepEqual(run('Hammurabi eroberte Mari.'), []); assert.deepEqual(run('von Mescha bis Sefar'), []);
   assert.deepEqual(run('König Mescha von Moab'), ['2.23']);
+  assert.deepEqual(run('in den Ächtungstexten (Kitchen)'), ['1.32']); assert.deepEqual(run('eine Festung bei Jawne-Jam'), ['3.41']); assert.deepEqual(run('Papyrus Anastasi III und VI'), ['3.3']); assert.deepEqual(run('Achiram, Sohn Binjamins'), []);
 });
 test('Bilder: Datei, Quelle und Absatz vorhanden, jede fremde Lizenz mit Link', () => {
   for (const [b, chs] of Object.entries(window.VFV_BILDER)) for (const [c, ps] of Object.entries(chs)) {
