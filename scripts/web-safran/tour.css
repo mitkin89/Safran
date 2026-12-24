@@ -1,0 +1,8 @@
+
+/* ---------- Rundgang (tour.js) ---------- */
+#tourSchleier { position: fixed; inset: 0; z-index: 9000; } #tourSchleier svg { display: block; } #tourSchleier .dunkel { fill: #000; fill-opacity: .5; } #tourSchleier .rand { fill: none; stroke: #e0a83c; stroke-width: 2.5; }
+#tourKarte, #tourAngebot { position: fixed; z-index: 9001; box-sizing: border-box; width: min(340px, calc(100vw - 20px)); padding: 14px 16px; border-radius: 12px; background: var(--bg, Canvas); color: var(--text, CanvasText); border: 1px solid var(--line, #8886); box-shadow: 0 8px 30px #0005; font-size: 15px; line-height: 1.45; }
+#tourKarte h3 { margin: 0 34px 4px 0; font-size: 16px; } #tourKarte[dir=rtl] h3 { margin: 0 0 4px 34px; } #tourKarte p, #tourAngebot p { margin: 0 0 12px; }
+#tourKarte .tZu { position: absolute; top: 4px; inset-inline-end: 4px; width: 40px; height: 40px; border: 0; background: none; color: inherit; font-size: 15px; }
+#tourKarte .tFuss, #tourAngebot div { display: flex; align-items: center; gap: 8px; } #tourKarte .tFuss .muted { margin-inline-end: auto; font-size: 13px; } #tourKarte .tFuss button, #tourAngebot button { min-height: 40px; padding: 0 14px; font-size: 15px; }
+#tourAngebot { z-index: 40; right: 18px; bottom: 18px; } .handy #tourAngebot { left: 10px; right: 10px; bottom: calc(var(--hUnten) + 10px); width: auto; }

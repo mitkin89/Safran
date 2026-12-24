@@ -453,7 +453,7 @@ window.LibrarySearch = (() => {
       $('#sSyntaxCoverage').innerHTML=window.SyntaxCoverage.render(res.syntaxCoverage,{esc,t:(...args)=>I18N.t(...args)});
       const wordCount = (res.dist || []).reduce((n, x) => n + x.o, 0);
       const passageCount = (res.dist || []).reduce((n, x) => n + x.h, 0);
-      const summary = I18N.t('{} Wortvorkommen in {} Versen/Absätzen · {} Werke', searchCount(wordCount), searchCount(passageCount), searchCount(res.stats.length));
+      const summary = I18N.t('{} Wortvorkommen in {} Versen/Absätzen · {} Werke', searchCount(wordCount), (res.approx ? '≈ ' : '') + searchCount(passageCount), searchCount(res.stats.length));
       $('#sInfo').textContent = summary + ' · ' + I18N.t('{} von {} Dateien durchsucht', res.scanned, res.total)
         + (res.cancelled ? ' · ' + I18N.t('– abgebrochen') : '')
         + (res.capped && !onlyTitle ? ' · ' + I18N.t('– je Buch werden die ersten 25 gezeigt; ein Klick auf den Buchnamen oben zeigt alle') : '')

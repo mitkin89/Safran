@@ -3,7 +3,7 @@
 (() => {
 'use strict';
 const JS = __JS__, MODS = __MODS__, V = '__V__', top0 = (() => { try { return window.parent !== window && window.parent.__safranKern ? window.parent : window; } catch { return window; } })();
-document.documentElement.classList.add('web'); window.__safranMB = __MB__;
+document.documentElement.classList.add('web');
 { const m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1, viewport-fit=cover'; if (!document.querySelector('meta[name=viewport]')) document.head.append(m); }
 // ---------- Verbindung zum Kern ----------
 if (top0 === window) {
@@ -44,7 +44,8 @@ const src = Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'src'),
 const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(r => r.ok ? r : fetch(`s/${id}.gz`, { cache: 'reload' })).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).blob(); }).then(b => URL.createObjectURL(new Blob([b], { type: 'text/javascript' }))).catch(e => { made.delete(id); throw e; })); return made.get(id); };
 Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { const id = JS[String(v).replace(/^\.\//, '').replace(/\?.*$/, '')]; if (!id) return src.set.call(this, v); this.dataset.src = v; unpack(id).then(u => src.set.call(this, u), () => this.dispatchEvent(new Event('error'))); } });
 // ---------- Vorstellungsseite: im Menü ⋯ (am Handy unter „Mehr“, handy.js) ----------
-document.addEventListener('DOMContentLoaded', () => { const at = document.getElementById('addOwn'); if (!at) return; const b = document.createElement('button'); b.id = 'ueberSafran'; b.textContent = L('Über Safran und Download', 'About Safran and download', 'על Safran והורדה'); b.onclick = () => window.open('../ueber/' + L('', 'en/', 'en/'), '_blank', 'noopener'); at.after(b); });
+document.addEventListener('DOMContentLoaded', () => { const at = document.getElementById('addOwn'); if (!at) return; const b = document.createElement('button'); b.id = 'ueberSafran'; b.textContent = L('Über Safran und Download', 'About Safran and download', 'על Safran והורדה'); b.onclick = () => window.open('../ueber/' + L('', 'en/', 'en/'), '_blank', 'noopener'); at.after(b); const r = document.createElement('button'); r.id = 'tourStart'; r.textContent = L('Rundgang starten', 'Take the tour', 'סיור היכרות'); r.onclick = () => window.__tour?.start(); at.after(r); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && window.__tour?.esc()) { e.preventDefault(); e.stopImmediatePropagation(); } }, true); // Rundgang beenden (tour.js)
 // ---------- Tasten, die am Rechner das Menü auslöst ----------
 addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });
 // ---------- Handy: Klasse „handy“ (und „quer“) am Wurzelelement; alles Weitere in handy.css und handy.js ----------
