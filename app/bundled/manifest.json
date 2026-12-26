@@ -15091,6 +15091,32 @@
    ],
    "kind": "de",
    "hash": "4577bcbcaa83e3cb7a11ccb6e60832f23927d073"
+  },
+  {
+   "rel": "own/Wort für Wort (KI-Entwurf) on Genesis/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Wort für Wort (KI-Entwurf) on Genesis",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "aee4e30a4667ccef64c5947ecc5610d1b5330acd"
+  },
+  {
+   "rel": "own/Wort für Wort – Themenkarten (KI-Entwurf)/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Wort für Wort – Themenkarten (KI-Entwurf)",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "32ae3a3e3ce4ee0b26d4a266610ee0834314e8cc"
   }
  ]
 }
