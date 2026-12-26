@@ -64,7 +64,7 @@ Schlagworte: Nifal · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Die Seele“** (ha-nefesch, הַנֶּפֶשׁ): Einzahl für viele: „die Menschen“ (Waltke S. 114, Merwe S. 311).
-- **„Die sie *gemacht* hatten“** (assu, עָשׂוּ): „Machen“ kann „erwerben“ heißen. Das Gesenius-Wörterbuch denkt an Sklaven. Der Midrasch nimmt das Wort wörtlich: Menschen, die Awram und Saraj zum Glauben an Gott geführt haben.
+- **„Die sie *gemacht* hatten“** (assu, עָשׂוּ): „Machen“ kann „erwerben“ heißen. Das Gesenius-Wörterbuch denkt an Sklaven. Raschi zur Stelle bringt beides: Menschen, die Awram und Saraj zum Glauben an Gott geführt haben, und dem einfachen Sinn nach erworbene Knechte und Mägde.
 
 Schlagworte: Kollektiver Singular · Übersetzungsfrage
 
@@ -224,7 +224,7 @@ Schlagworte: Aufzählung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Und sein Haus“** (we'et beto, וְאֶת־בֵּיתוֹ): Steht erst nach den „großen Plagen“, wie ein Nachtrag: „samt seinem Haus“.
-- **„Wegen Saraj“** (al dewar, עַל־דְּבַר): Wörtlich „auf das *Wort*“ oder „die *Sache*“ Sarajs. Gewöhnlich heißt es einfach „wegen“. Der Midrasch hört das „Wort“ heraus: Saraj sprach, und der Schlag traf.
+- **„Wegen Saraj“** (al dewar, עַל־דְּבַר): Wörtlich „auf das *Wort*“ oder „die *Sache*“ Sarajs. Gewöhnlich heißt es einfach „wegen“. Raschi zur Stelle hört das „Wort“ heraus: Saraj sprach, und der Schlag traf.
 
 ## Genesis 12,18
 

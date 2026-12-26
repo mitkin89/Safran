@@ -76,7 +76,7 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
 - **Nicht die gewohnte Erzählform:** Zu erwarten wäre *wajaamen*. Es steht aber *we-* mit Perfekt (Joüon S. 376). Manche hören darin eine bleibende Haltung: „Er vertraute die ganze Zeit.“
 - **„Er rechnete *es* ihm an“** (wajachscheweha, וַיַּחְשְׁבֶהָ): Das weibliche „sie“ meint keine Person, sondern die Sache, das Vertrauen (Waltke S. 305).
-- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. **Meist versteht man: Gott rechnete Awram das Vertrauen an. Sprachlich geht auch: Awram rechnete Gott die Zusage als Gerechtigkeit an.**
+- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
 
 Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 

@@ -217,7 +217,7 @@ Schlagworte: Hitpael · et
 
 **Für Fortgeschrittene**
 
-- **„Gott hat ihn genommen“** (lakach, לָקַח): Das Gesenius-Wörterbuch versteht darunter eine Entrückung aus dem Diesseits, wie bei Elija (2. Könige 2,3). Das Verb selbst heißt nur „nehmen“. Es kann auch schonend vom Sterben reden. **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
+- **„Gott hat ihn genommen“** (lakach, לָקַח): Das Gesenius-Wörterbuch versteht darunter eine Entrückung aus dem Diesseits, wie bei Elija (2 Könige 2,3). Das Verb selbst heißt nur „nehmen“. Es kann auch schonend vom Sterben reden. **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
 - **„Der Gott“ und „Gott“:** Erst steht *ha-elohim* mit Artikel, dann *elohim* ohne. Beides meint denselben (siehe Karte „Mehrzahlform für einen“).
 
 Schlagworte: Übersetzungsfrage · Verneinung

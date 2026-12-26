@@ -281,7 +281,7 @@ Schlagworte: Status constructus · ki
 
 - **„Awraham aber, *noch er* stehend“** (odennu omed, עוֹדֶנּוּ עֹמֵד): „Noch“ mit der Endung „er“. Der Name steht voran und wird so noch einmal aufgenommen.
 - **Zwei Bewegungen:** Die Männer gehen, Awraham bleibt. Der Gegensatz liegt in der Wortstellung: erst Verb und Subjekt, dann Subjekt und Partizip.
-- **„Schreiberkorrektur“:** Nach alter Überlieferung (Tikkun Soferim) stand hier zuerst: „Der EWIGE aber stand noch vor Awraham.“ Aus Ehrfurcht habe man es umgestellt. Der Midrasch Bereschit Rabba (49,7) erwähnt es.
+- **„Schreiberkorrektur“:** Nach alter Überlieferung (Tikkun Soferim) stand hier zuerst: „Der EWIGE aber stand noch vor Awraham.“ Aus Ehrfurcht habe man es umgestellt. Das sagen Bereschit Rabba (49,7) und Raschi zur Stelle.
 - **„Vor dem EWIGEN stehen“:** So steht man vor einem Höheren, zum Dienst oder zur Bitte.
 
 ## Genesis 18,23

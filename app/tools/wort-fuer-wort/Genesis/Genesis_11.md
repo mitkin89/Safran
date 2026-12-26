@@ -277,7 +277,7 @@ Schlagworte: Toledot
 **Für Fortgeschrittene**
 
 - **„Der Vater der Milka und der Vater der Jiska“:** Haran wird nach seinen Töchtern bestimmt. Waltke hält „Vater der Milka“ für einen Beinamen, nicht für einen zweiten Namen Harans (S. 134).
-- **„Jiska“** (יִסְכָּה): Kommt im Tanach nur hier vor. Der Vers sagt nicht, warum sie genannt wird. Die jüdische Auslegung setzt sie mit Saraj gleich.
+- **„Jiska“** (יִסְכָּה): Kommt im Tanach nur hier vor. Der Vers sagt nicht, warum sie genannt wird. Raschi zur Stelle setzt sie mit Saraj gleich.
 
 Schlagworte: Namen
 
@@ -290,7 +290,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Walad“ statt „jeled“:** Wörter, die mit Waw beginnen, sind im Hebräischen sehr selten, meist steht dort Jod (Gesenius § 24g). Die Form gibt es sonst nur als Schreibung in 2. Samuel 6,23, wo man *jeled* liest. Auch der samaritanische Text schreibt hier *jeled*.
+- **„Walad“ statt „jeled“:** Wörter, die mit Waw beginnen, sind im Hebräischen sehr selten, meist steht dort Jod (Gesenius § 24g). Die Form gibt es sonst nur als Schreibung in 2 Samuel 6,23, wo man *jeled* liest. Auch der samaritanische Text schreibt hier *jeled*.
 - **Zweimal gesagt:** Nach lauter „er zeugte“ hält der Text an und sagt dasselbe in zwei Sätzen. Damit ist die Frage gestellt, um die es ab Kapitel 12 geht.
 
 Schlagworte: Seltene Wörter · Textvarianten

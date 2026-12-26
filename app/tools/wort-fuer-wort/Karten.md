@@ -110,3 +110,17 @@
 - **Worum es geht:** Am Versende und an starken Einschnitten im Vers verändert sich oft der betonte Vokal, meist wird er länger.
 - **Bei Namen:** *Jared* und *Jered* (Gen. 5,15 und 5,16) oder *Lamech* und *Lemech* (Gen. 5,25 und 5,26) sind dieselben Personen.
 - **Bei „dir“:** *Lecha* wird zu *lach* (Gen. 14,21), *ittecha* zu *ittach* (Gen. 6,18). Das sieht weiblich aus, meint aber einen Mann.
+
+## „Als er kam“: be- und ke- mit Infinitiv
+
+- **Worum es geht:** Wo das Deutsche einen Nebensatz mit „als“ bildet, setzt das Hebräische oft eine Präposition vor den Infinitiv: *be-zeto* (בְּצֵאתוֹ), „bei seinem Ausziehen“, also „als er auszog“ (Gen. 12,4).
+- **Wer handelt:** Das sagt die Endung am Infinitiv oder das Nomen danach: *ke-wo awram*, „als Awram kam“ (Gen. 12,14).
+- **Der Unterschied:** *Be-* heißt eher „während“, *ke-* eher „sobald“. Streng getrennt wird das nicht.
+- **Verneint** wird der Infinitiv mit *bilti*, meist als *lewilti*: „nicht zu zerstören“ (Gen. 19,21).
+
+## Geschrieben und gelesen (Ketiv und Qere)
+
+- **Worum es geht:** An manchen Stellen liest die Überlieferung ein Wort anders, als es geschrieben steht. Die Buchstaben im Text bleiben unverändert. Die Lesung steht am Rand oder in den Vokalen.
+- **Oft nur Schreibung:** „Sein Zelt“ ist mit He am Ende geschrieben und wird doch *oholo* gelesen (Gen. 13,3).
+- **Manchmal eine andere Form:** Geschrieben sind die Buchstaben הוצא, gelesen wird *hajze*, „lass hinausgehen“ (Gen. 8,17).
+- **Regelmäßig in der Tora:** „Das Mädchen“ (naara) steht meist ohne He, sodass es wie „der Junge“ aussieht (Gen. 34,3).

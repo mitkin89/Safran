@@ -22,7 +22,7 @@ Schlagworte: Kollektiver Singular
 
 **Für Fortgeschrittene**
 
-- **Wer sind die „Söhne der *elohim*“?** (bene ha-elohim, בְנֵי הָאֱלֹהִים): „Sohn von“ kann heißen: „zu dieser Gattung gehörig“. Dann sind es göttliche Wesen (Joüon S. 440), Engel wie in Ijob 1,6 (Gesenius-Wörterbuch). Eine alte jüdische Auslegung denkt an die Söhne der Mächtigen, denn *elohim* kann auch Richter bezeichnen. **Davon hängt ab, ob der Vers von Engeln oder von Menschen erzählt.**
+- **Wer sind die „Söhne der *elohim*“?** (bene ha-elohim, בְנֵי הָאֱלֹהִים): „Sohn von“ kann heißen: „zu dieser Gattung gehörig“. Dann sind es göttliche Wesen (Joüon S. 440), Engel wie in Ijob 1,6 (Gesenius-Wörterbuch). Raschi zur Stelle denkt zuerst an die Söhne der Fürsten und Richter, denn *elohim* bezeichnet auch menschliche Macht. Als zweite Deutung nennt er Engel. **Davon hängt ab, ob der Vers von Engeln oder von Menschen erzählt.**
 - **„Von allen“ oder „alle“?** (mi-kol, מִכֹּל): *Min* erklärt hier: „Frauen, nämlich *alle*, die sie wollten“ (Joüon S. 460).
 - **Sehen, gut, nehmen:** Dieselben drei Wörter wie bei der Frucht in 3,6.
 
@@ -121,7 +121,7 @@ Schlagworte: Wortstellung · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„In seinen Geschlechtern“** (be-dorotaw, בְּדֹרֹתָיו): Gemeint sind die Generationen, die mit ihm lebten (Gesenius-Wörterbuch). Der Zusatz kann steigern: gerecht *sogar* in dieser Zeit. Er kann auch einschränken: gerecht *nur* im Vergleich zu ihr. Schon die Rabbinen stritten darüber. **Davon hängt ab, ob der Satz ein hohes oder ein begrenztes Lob ist.**
+- **„In seinen Geschlechtern“** (be-dorotaw, בְּדֹרֹתָיו): Gemeint sind die Generationen, die mit ihm lebten (Gesenius-Wörterbuch). Der Zusatz kann steigern: gerecht *sogar* in dieser Zeit. Er kann auch einschränken: gerecht *nur* im Vergleich zu ihr. Raschi zur Stelle bringt beide Deutungen (nach Sanhedrin 108a). **Davon hängt ab, ob der Satz ein hohes oder ein begrenztes Lob ist.**
 - **„*Mit Gott* wandelte Noach“:** „Mit Gott“ steht betont am Anfang (Merwe S. 287). Von Chanoch hieß es dasselbe (5,22), dort in gewöhnlicher Wortstellung.
 - **Noach, Noach, Noach:** Der Name steht dreimal im Vers. Er umrahmt die Beschreibung.
 
