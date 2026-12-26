@@ -5,7 +5,7 @@ const hosts=new Set(['cal.huc.edu','www.onomasticon.net','onomasticon.net','www.
  // Frei lesbare Ausgaben (anet-reads.js), geprüft 2026-12-03
  'sites.cs.st-andrews.ac.uk','oi-idb-static.uchicago.edu','isac-idb-static.uchicago.edu','isac-assets.s3.amazonaws.com','lrc.la.utexas.edu','d-nb.info','www.die-bibel.de','www.degruyterbrill.com','mnamon.sns.it','deaps.osu.edu','edoc.hu-berlin.de','www.kchanson.com','avalon.law.yale.edu','www.diva-portal.org','www.sbl-site.org','mc.dlib.nyu.edu','epub.ub.uni-muenchen.de','www.cambridge.org','titus.uni-frankfurt.de','archiv.ub.uni-heidelberg.de','www.assyriologie.uni-muenchen.de',
  // Quellen und Lizenzen der Bilder zu „Vers für Vers“ (vfv-bilder.js)
- 'commons.wikimedia.org','creativecommons.org','www.loc.gov']);
+ 'commons.wikimedia.org','creativecommons.org','www.loc.gov','openn.library.upenn.edu']);
 function allowed(value){try{const u=new URL(value);return u.protocol==='https:'&&hosts.has(u.hostname)&&!u.username&&!u.password;}catch{return false;}}
 // Explicit text-to-project routes: parent-project shortcuts can return “unknown project”.
 // ORACC's project list and indexed editions checked 2026-12-02.
