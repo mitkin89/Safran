@@ -70,3 +70,43 @@
 - **Worum es geht:** „Grün grünen“, „Samen samen“, „Gewimmel wimmeln“ (Gen. 1,11 und Gen. 1,20).
 - **Was es leistet:** Das Nomen ist kein vorhandener Gegenstand. Es entsteht erst durch die Handlung (Joüon § 125p, vgl. Gesenius § 117r).
 - **Wie übersetzen:** Das Deutsche weicht meist aus: „hervorbringen“, „wimmeln von“.
+
+## Die Richtungsendung -a
+
+- **Worum es geht:** Ein unbetontes *-a* am Ende eines Ortswortes heißt „nach, hin zu“: *arza* (אַרְצָה), „zur Erde, ins Land“ (Gen. 18,2; vgl. Gesenius § 90c).
+- **Wo man es findet:** Bei Orten, Himmelsrichtungen und kleinen Ortswörtern: *sedoma*, „nach Sedom“ (Gen. 19,1), *negba*, „nach Süden“ (Gen. 13,14), *schamma*, „dorthin“ (Gen. 19,20).
+- **Verwechslungsgefahr:** Auch viele weibliche Wörter enden auf *-a*. Dort ist die Endung meist betont.
+
+## Partizip für die nahe Zukunft
+
+- **Worum es geht:** Das Partizip schildert, was gerade geschieht: *borachat*, „ich bin auf der Flucht“ (Gen. 16,8).
+- **Oft steht etwas kurz bevor:** „Wir sind dabei, den Ort zu zerstören“ (Gen. 19,13; Joüon S. 381).
+- **Mit „siehe“:** *Hineni* mit Partizip kündigt an, was gleich kommt: „Siehe, ich bringe die Flut“ (Gen. 6,17; Joüon S. 372).
+- **Wie erkennen:** Das Partizip nennt keine Person. Deshalb steht meist ein Fürwort oder ein Nomen dabei.
+
+## Das Subjekt vor dem Verb
+
+- **Der gewöhnliche Erzählsatz** beginnt mit dem Verb (siehe Karte „Wajjiqtol, die Erzählform“).
+- **Hintergrund:** Steht das Subjekt vorn, hält die Erzählung oft inne: „Saraj aber hatte nicht geboren“ (Gen. 16,1; Merwe S. 507).
+- **Gegensatz:** „*Awram* wohnte im Land Kenaan, und *Lot* wohnte in den Städten der Ebene“ (Gen. 13,12; Waltke S. 129).
+- **Gleichzeitigkeit:** „Die Sonne ging auf, und Lot kam nach Zoar“ (Gen. 19,23; Gesenius § 164b).
+- **Welcher Fall vorliegt,** sagt nur der Zusammenhang.
+
+## Zahlen und Alter
+
+- **Alter:** „Ein *Sohn* von hundert Jahr“ heißt „hundert Jahre alt“ (Gen. 21,5; Gesenius § 128v).
+- **„Jahre“ oder „Jahr“:** Nach drei bis zehn steht die Mehrzahl, nach großen Zahlen meist die Einzahl. Darum heißt es „fünf *Jahre* und siebzig *Jahr*“ (Gen. 12,4; Gesenius § 134h).
+- **Vertauschtes Geschlecht:** Von drei bis zehn steht bei männlichen Wörtern die Form auf *-a*: *schloscha wanim*, „drei Söhne“ (Gen. 6,10).
+- **Ordnungszahlen** gibt es nur bis zehn. „Siebzehn Tag“ heißt dann „der siebzehnte Tag“ (Gen. 7,11; Gesenius § 134o).
+
+## Schwören mit „wenn“
+
+- **Worum es geht:** Im Schwur bleibt die Folge oft ungesagt: „Wenn ich das tue, soll mir Schlimmes geschehen.“
+- **Die Wirkung:** Aus *im* (אִם), „wenn“, wird dadurch ein starkes „nicht“: „*Wenn* ich vom Faden bis zum Schuhriemen nehme“ heißt „Ich nehme nichts“ (Gen. 14,23; Joüon S. 584).
+- **Weiteres Beispiel:** „*Wenn* du mich täuschst“ heißt „dass du mich nicht täuschst“ (Gen. 21,23; Joüon S. 583).
+
+## Pausa: der gedehnte Vokal am Einschnitt
+
+- **Worum es geht:** Am Versende und an starken Einschnitten im Vers verändert sich oft der betonte Vokal, meist wird er länger.
+- **Bei Namen:** *Jared* und *Jered* (Gen. 5,15 und 5,16) oder *Lamech* und *Lemech* (Gen. 5,25 und 5,26) sind dieselben Personen.
+- **Bei „dir“:** *Lecha* wird zu *lach* (Gen. 14,21), *ittecha* zu *ittach* (Gen. 6,18). Das sieht weiblich aus, meint aber einen Mann.

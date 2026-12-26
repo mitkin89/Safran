@@ -1,0 +1,304 @@
+## Genesis 5,1
+
+**Für Anfänger**
+
+- **„Buch“** (sefer, סֵפֶר): Hier zum ersten Mal in der Tora. Gemeint ist jedes Schriftstück, auch eine Liste.
+- **„Geschlechterfolge“** (toledot, תּוֹלְדֹת): Von „gebären, zeugen“ (jalad, ילד), wie in 2,4. „Buch der *toledot*“ steht nur hier.
+- **„In der Ähnlichkeit“** (bi-demut, בִּדְמוּת): Das Wort aus 1,26.
+
+**Für Fortgeschrittene**
+
+- **„Adam“ zweimal, mit zwei Bedeutungen:** Am Anfang ist es der Name des Mannes, denn seine Nachkommen folgen. Bei der Erschaffung kann es auch „Mensch“ heißen, so wie in Vers 2.
+- **„Am Tag, da Gott erschuf“** (be-jom bero, בְּיוֹם בְּרֹא): „Tag“ mit einem Infinitiv, wörtlich „am Tag des Erschaffens Gottes“. Oft heißt das einfach „als“. Ebenso in 2,4.
+
+Schlagworte: Namen · Infinitiv
+
+## Genesis 5,2
+
+**Für Anfänger**
+
+- **„Männlich und weiblich“** (sachar unekewa, זָכָר וּנְקֵבָה): Wörtlich aus 1,27.
+- **„Als sie erschaffen wurden“** (be-jom hibbare'am, בְּיוֹם הִבָּרְאָם): Nifal, das Passiv von „erschaffen“, mit der Endung „ihr“: „am Tag ihres Erschaffenwerdens“.
+
+**Für Fortgeschrittene**
+
+- **„Er nannte *ihren* Namen Adam“** (schemam, שְׁמָם): Die Endung ist Mehrzahl. Mann und Frau heißen gemeinsam *adam*. **Das Wort ist hier also kein Männername, sondern bedeutet „Mensch“.**
+
+## Genesis 5,3
+
+**Für Anfänger**
+
+- **„Er zeugte“** (wajoled, וַיּוֹלֶד): Hifil von „gebären“, wörtlich „er ließ gebären“. So heißt in diesem Kapitel der Beitrag des Vaters.
+- **„130 Jahre“:** „Jahr“ steht nach „dreißig“ und nach „hundert“ in der Einzahl (schana, שָׁנָה). So ist es bei großen Zahlen üblich. Nach drei bis zehn steht die Mehrzahl, zum Beispiel „fünf Jahre“ in Vers 6.
+
+**Für Fortgeschrittene**
+
+- **Ein Objekt fehlt:** „Er zeugte in seiner Ähnlichkeit“. Wen, sagt erst die Namensgebung.
+- **Bild und Ähnlichkeit vertauscht:** In 1,26 hieß es „*in* unserem Bild, *wie* unsere Ähnlichkeit“. Hier steht „*in* seiner Ähnlichkeit, *wie* sein Bild“ (bi-demuto ke-zalmo, בִּדְמוּתוֹ כְּצַלְמוֹ). Die Wörter und ihre Präpositionen lassen sich offenbar austauschen.
+- **Wessen Bild?** „*Sein*“ meint Adam. In Vers 1 ging es um die Ähnlichkeit mit Gott, hier um die des Sohnes mit dem Vater.
+
+Schlagworte: Zahlen · Hifil · Präpositionen
+
+## Genesis 5,4
+
+**Für Anfänger**
+
+- **„Nachdem er Schet gezeugt hatte“** (achare holido et schet, אַחֲרֵי הוֹלִידוֹ אֶת שֵׁת): Infinitiv mit der Endung „sein“: „nach seinem Zeugen den Schet“.
+- **„Söhne und Töchter“** (banim uwanot, בָּנִים וּבָנוֹת): Sie bleiben ohne Namen.
+
+**Für Fortgeschrittene**
+
+- **Die Formel des Kapitels:** Drei Schritte kehren bei jedem Vater wieder. „Er lebte … und zeugte X. Er lebte nach X … und zeugte Söhne und Töchter. Alle seine Tage waren … und er starb.“ Wo der Text davon abweicht, lohnt der zweite Blick.
+- **Hifil als „verursachen“:** Der Vater bewirkt, dass Kinder geboren werden (Waltke S. 447). In 4,18 stand für den Vater noch die einfache Form *jalad*.
+
+## Genesis 5,5
+
+**Für Anfänger**
+
+- **„Und er starb“** (wajamot, וַיָּמֹת): Dieses eine Wort schließt die Formel ab. Es steht achtmal im Kapitel.
+
+**Für Fortgeschrittene**
+
+- **„Es *waren* alle Tage“** (wajihju, וַיִּהְיוּ): Das Verb richtet sich nach „Tage“, nicht nach „alle“ (kol). *Kol* wirkt wie ein Beiwort (Gesenius § 146c).
+- **„Die er lebte“** (chaj, חַי): Das Perfekt fasst ein ganzes Leben als eine Einheit zusammen (Waltke S. 482). Nur bei Adam steht dieser Zusatz im Kapitel.
+
+## Genesis 5,6
+
+**Für Anfänger**
+
+- **„Fünf Jahre und hundert Jahr“** (chamesch schanim um'at schana, חָמֵשׁ שָׁנִים וּמְאַת שָׁנָה): Nach „fünf“ steht die Mehrzahl, nach „hundert“ die Einzahl. „Jahr“ wird bei jedem Teil der Zahl wiederholt.
+
+**Für Fortgeschrittene**
+
+- **Reihenfolge der Zahl:** Die kleine Zahl steht vor der großen. In diesem Kapitel ist das die Regel. Nur in Vers 5 bei Adam kommt die große zuerst: „neunhundert Jahr und dreißig Jahr“.
+
+Schlagworte: Zahlen
+
+## Genesis 5,7
+
+**Für Anfänger**
+
+- **„Er lebte“** (wajechi, וַיְחִי): Vom Verb „leben“ (חיה). Es sieht *wajehi* („und es war“) sehr ähnlich. Nur ein Buchstabe ist anders: Chet statt He.
+
+## Genesis 5,8
+
+**Für Anfänger**
+
+- **„Zwölf“** (schtem esre, שְׁתֵּים עֶשְׂרֵה): „Zwei-zehn“. Die Form ist weiblich, weil „Jahr“ (schana) weiblich ist.
+
+## Genesis 5,9
+
+**Für Anfänger**
+
+- **„Kenan“** (קֵינָן): Der Name klingt an *Kajin* (קַיִן) an. Das Gesenius-Wörterbuch vergleicht beide.
+
+**Für Fortgeschrittene**
+
+- **Zwei Listen mit ähnlichen Namen:** Chanoch und Lemech gab es schon unter Kajins Nachkommen (4,17–18). Andere Namen klingen ähnlich: Irad und Jered, Metuschael und Metuschelach. Der Text behandelt sie als verschiedene Personen.
+
+Schlagworte: Namen
+
+## Genesis 5,10
+
+**Für Anfänger**
+
+- **„Fünfzehn“** (chamesch esre, חֲמֵשׁ עֶשְׂרֵה): „Fünf-zehn“, wie im Deutschen. Nach den Zahlen ab elf steht „Jahr“ in der Einzahl.
+
+## Genesis 5,11
+
+**Für Anfänger**
+
+- **„Alle Tage von“** (kol jeme, כָּל יְמֵי): „Tage“ heißt hier „Lebenszeit“. *Jeme* ist die verbundene Form von *jamim* (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
+
+## Genesis 5,12
+
+**Für Anfänger**
+
+- **„Mahalalel“** (מַהֲלַלְאֵל): Der Name enthält „loben“ (הלל) und „Gott“ (El). Man kann ihn „Lob Gottes“ übersetzen.
+
+## Genesis 5,13
+
+**Für Anfänger**
+
+- **„Achthundert“** (schmone me'ot, שְׁמֹנֶה מֵאוֹת): „Acht Hunderte“. „Hundert“ steht hier in der Mehrzahl, anders als im Deutschen.
+
+## Genesis 5,14
+
+**Für Anfänger**
+
+- **„Zehn Jahre“** (esser schanim, עֶשֶׂר שָׁנִים): Nach „zehn“ steht noch die Mehrzahl, nach „fünfzehn“ (Vers 10) die Einzahl.
+
+## Genesis 5,15
+
+**Für Anfänger**
+
+- **„Jared“ oder „Jered“?** (יָרֶד): Derselbe Name. Am Versende wird der Vokal gedehnt: *Jared*. In Vers 16 steht die gewöhnliche Form *Jered* (Pausa, die Form vor einem Einschnitt).
+
+**Für Fortgeschrittene**
+
+- **Klang:** Der Name klingt wie „hinabsteigen“ (ירד). Der Text selbst erklärt ihn nicht.
+
+## Genesis 5,16
+
+**Für Anfänger**
+
+- **„Dreißig Jahr“** (schloschim schana, שְׁלֹשִׁים שָׁנָה): „Dreißig“ ist die Mehrzahl von „drei“. So werden alle Zehner von dreißig bis neunzig gebildet.
+
+## Genesis 5,17
+
+**Für Anfänger**
+
+- **„Fünfundneunzig“** (chamesch wetisch'im, חָמֵשׁ וְתִשְׁעִים): „Fünf und neunzig“, dieselbe Folge wie im Deutschen.
+
+## Genesis 5,18
+
+**Für Anfänger**
+
+- **„Chanoch“** (חֲנוֹךְ): Henoch. Er trägt denselben Namen wie Kajins Sohn in 4,17.
+
+**Für Fortgeschrittene**
+
+- **„Zweiundsechzig Jahr und hundert Jahr“:** Das gezählte Wort wird in längeren Zahlen oft wiederholt (Merwe S. 319).
+
+## Genesis 5,19
+
+**Für Fortgeschrittene**
+
+- **Andere Zahlen im samaritanischen Text:** Hier 785 statt 800 Jahre. Bei Jered, Metuschelach und Lemech weichen die Zahlen ab. Die Lebenszeiten werden dort kürzer.
+
+Schlagworte: Textvarianten · Zahlen
+
+## Genesis 5,20
+
+**Für Anfänger**
+
+- **„Zweiundsechzig“** (schtajim weschischim, שְׁתַּיִם וְשִׁשִּׁים): Die Einer stehen vor den Zehnern (Waltke S. 280).
+
+**Für Fortgeschrittene**
+
+- **Variante:** Samaritanisch lebt Jered 847 Jahre, nicht 962.
+
+## Genesis 5,21
+
+**Für Anfänger**
+
+- **„Metuschelach“** (מְתוּשָׁלַח): Methusalem. Am Versende steht die gedehnte Form *Metuschalach*, in Vers 22 *Metuschelach*. Es ist derselbe Wechsel wie bei Jared und Jered.
+
+## Genesis 5,22
+
+**Für Anfänger**
+
+- **„Er wandelte“** (wajithallech, וַיִּתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, umhergehen. Derselbe Verbstamm beschreibt in 3,8, wie sich Gott im Garten bewegt.
+- **„Mit Gott“** (et ha-elohim, אֶת הָאֱלֹהִים): *Et* ist hier nicht das Objektzeichen, sondern „mit“ (Merwe S. 336).
+
+**Für Fortgeschrittene**
+
+- **Die Formel bricht:** Bei allen anderen heißt es nach der Geburt des Sohnes „er *lebte*“. Hier steht an derselben Stelle „er *wandelte mit Gott*“. Das dauert 300 Jahre.
+- **Umgang mit Gott:** Das Gehen meint hier einen vertrauten Umgang (Waltke S. 427, Gesenius-Wörterbuch).
+
+Schlagworte: Hitpael · et
+
+## Genesis 5,23
+
+**Für Anfänger**
+
+- **365 Jahre:** Die kürzeste Lebenszeit der Liste. Die Zahl entspricht den Tagen eines Sonnenjahres. Der Text sagt dazu nichts.
+
+**Für Fortgeschrittene**
+
+- **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Der samaritanische Text hat auch hier die Mehrzahl (Gesenius § 146c).
+
+## Genesis 5,24
+
+**Für Anfänger**
+
+- **„Er war nicht mehr da“** (we'enennu, וְאֵינֶנּוּ): *En* („es gibt nicht“) mit der Endung „er“. Ein Satz ohne Verb.
+- **„Und er starb“ fehlt:** Von allen Vätern, deren Lebenszeit hier abgeschlossen wird, nur bei Chanoch.
+
+**Für Fortgeschrittene**
+
+- **„Gott hat ihn genommen“** (lakach, לָקַח): Das Gesenius-Wörterbuch versteht darunter eine Entrückung aus dem Diesseits, wie bei Elija (2. Könige 2,3). Das Verb selbst heißt nur „nehmen“. Es kann auch schonend vom Sterben reden. **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
+- **„Der Gott“ und „Gott“:** Erst steht *ha-elohim* mit Artikel, dann *elohim* ohne. Beides meint denselben (siehe Karte „Mehrzahlform für einen“).
+
+Schlagworte: Übersetzungsfrage · Verneinung
+
+## Genesis 5,25
+
+**Für Anfänger**
+
+- **„Siebenundachtzig Jahr und hundert Jahr“:** 187 Jahre. Bei keinem Vater vorher ist die Zahl bis zur Geburt des Sohnes so hoch.
+
+**Für Fortgeschrittene**
+
+- **Variante:** Samaritanisch sind es 67 Jahre.
+
+## Genesis 5,26
+
+**Für Anfänger**
+
+- **„Lemech“** (לֶמֶךְ): In Vers 25 stand am Versende *Lamech* (לָמֶךְ), wieder die gedehnte Form. Deshalb kennt man den Namen in beiden Gestalten.
+
+## Genesis 5,27
+
+**Für Anfänger**
+
+- **„Neunundsechzig Jahr und neunhundert Jahr“:** 969 Jahre, die längste Lebenszeit im Tanach.
+
+**Für Fortgeschrittene**
+
+- **Nachgerechnet:** Zählt man die Zahlen des masoretischen Textes zusammen, stirbt Metuschelach im Jahr der Flut. Im samaritanischen Text lebt er 720 Jahre. Auch dort fällt sein Tod in dieses Jahr.
+
+## Genesis 5,28
+
+**Für Anfänger**
+
+- **„Er zeugte *einen Sohn*“** (ben, בֵּן): Bisher folgte hier sofort der Name. Jetzt wird er zurückgehalten, denn er bekommt im nächsten Vers eine eigene Erklärung.
+
+## Genesis 5,29
+
+**Für Anfänger**
+
+- **„Noach“ und „er wird uns trösten“** (נֹחַ, jenachamenu, יְנַחֲמֵנוּ): „Trösten“ ist die Wurzel *n-ch-m*. Der Name klingt nur ähnlich. Genauer passt „ruhen“ (נוח).
+- **„Mühe“** (izzawon, עִצְּבוֹן): Das Wort steht im Tanach nur noch in 3,16 und 3,17.
+
+**Für Fortgeschrittene**
+
+- **Rückgriff auf 3,17:** Mühe, Erdboden, verfluchen: Lemech nimmt Wort für Wort das Urteil über Adam auf.
+- **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta liest wohl „er wird uns *Ruhe* geben“, passend zum Namen (Gesenius-Wörterbuch).
+- **Der Gottesname:** „Der EWIGE“ steht in diesem Kapitel nur hier.
+
+Schlagworte: Namen · Wortspiel · Textvarianten
+
+## Genesis 5,30
+
+**Für Anfänger**
+
+- **„Fünfhundert“** (chamesch me'ot, חֲמֵשׁ מֵאֹת): Das erste Wort steht in der verbundenen Form *chamesch* mit kurzem ersten Vokal: „eine Fünfzahl von Hunderten“.
+
+**Für Fortgeschrittene**
+
+- **Variante:** Samaritanisch lebt Lemech nach Noachs Geburt 600 Jahre, nicht 595.
+
+## Genesis 5,31
+
+**Für Anfänger**
+
+- **„777 Jahre“:** „Sieben und siebzig Jahr und siebenhundert Jahr“. In 4,24 sprach der andere Lemech von „siebenundsiebzig“.
+
+**Für Fortgeschrittene**
+
+- **„Es *war*“** (wajehi, וַיְהִי): Einzahl wie bei Chanoch in Vers 23.
+
+## Genesis 5,32
+
+**Für Anfänger**
+
+- **„Fünfhundert Jahre alt“** (ben chamesch me'ot schana, בֶּן חֲמֵשׁ מֵאוֹת שָׁנָה): Wörtlich „ein *Sohn* von fünfhundert Jahren“. So gibt das Hebräische das Alter an.
+- **„Jafet“** (יָפֶת): Die gedehnte Form am Versende. In 7,13 steht *Jefet*.
+
+**Für Fortgeschrittene**
+
+- **Neue Form der Formel:** Nicht „er lebte“, sondern „er war … alt“. Und drei Söhne statt eines. Ein Schluss fehlt. Er folgt erst in 9,29.
+- **Reihenfolge:** Schem, Cham, Jefet muss nicht das Alter angeben. Das Gesenius-Wörterbuch hält Cham für den jüngsten und verweist auf 9,24.
+
+Schlagworte: Namen · Zahlen
