@@ -3,6 +3,7 @@
 window.VFV_BILDER = {
   Genesis: {
     1: [
+      { a: 'Kannte man die babylonische Sage auch im Land Kanaan?', f: 'gen-01-06-becher.jpg', t: 'Der Silberbecher aus Ein Samija von zwei Seiten, nur etwa 8 cm hoch, Israel-Museum. Links hält die Gestalt mit den Stierbeinen eine Pflanze gegen die Riesenschlange. Rechts steht eine Gestalt neben dem runden Gesicht, darunter windet sich eine Schlange.', q: 'Fotos: פעמי-עליון, Wikimedia Commons, CC BY-SA 4.0, zwei Aufnahmen, zugeschnitten und nebeneinandergestellt', u: 'https://commons.wikimedia.org/wiki/File:%D7%94%D7%92%D7%91%D7%99%D7%A2_%D7%9E%D7%A2%D7%99%D7%9F_%D7%A1%D7%9E%D7%99%D7%94_-_%D7%A9%D7%9E%D7%90%D7%9C.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
       { a: 'Wie verehrte man den Mond in Ägypten?', f: 'gen-01-16-pavian.jpg', t: 'Der Gott Thot als Pavian, auf dem Kopf trägt er den Mond. Kleine Figur aus rotem Jaspis, Ägypten, 13.–11. Jh. v.', q: 'The Metropolitan Museum of Art, 10.130.1933, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/549266' },
     ],
     2: [
