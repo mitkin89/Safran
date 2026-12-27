@@ -381,7 +381,7 @@ window.LibraryWordCards = (() => {
     const mdl = D && (family ? window.Forms.familyModel(D, family.ids, s => I18N.t(s))
       : window.Forms.model(D, lemma, s => I18N.t(s)));
     if (!mdl) { body.innerHTML = card.innerHTML = `<p class="muted">${host.esc(I18N.t('Zu diesem Wort sind keine Formen verzeichnet.'))}</p>`; return; }
-    fmCur = { D, mdl, lemma, lem, family, F: window.Forms };
+    fmCur = { D, mdl, lemma, lem, family, F: window.Forms, place: info?.place };
     if (family) host.$('#fmHead').innerHTML = `<span class="fmLem" dir="rtl" lang="he">${host.esc(family.root)}</span><span class="fmGloss">${host.esc(I18N.t('Wurzel'))}</span>`;
     corpora.attach({D,mdl,F:window.Forms,head:lem?.[0]||lemma,heads:family?mdl.members.map(m=>(window.OSHB_LEMMAS[m.lemma]||[])[0]).filter(Boolean):null,greek:false,restore:rest?.corpus},()=>token===wcToken);
     fmShowTab();
@@ -658,6 +658,7 @@ window.LibraryWordCards = (() => {
         <div class="wcRefs" id="wcBookRefs"></div></section>
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
+      <section class="wcSec" id="wcTummim" hidden></section>
       <section class="wcSec" id="wcColl" hidden></section>
       <section class="wcSec" id="wcSyn" hidden></section>
       <section class="wcSec" id="wcTr" hidden></section>
@@ -699,6 +700,7 @@ window.LibraryWordCards = (() => {
       }, () => {});
     }
     wcDicts(token);
+    if (!greek && !targum) wcTummim(token);
     if (!greek && !targum && !family) { wcColl(token); wcSynonyms(token); }
     if (greek) wcHeb(token);
     else if (!targum) {
@@ -1069,6 +1071,36 @@ window.LibraryWordCards = (() => {
   // Nr. 4: Wortverbindungen im Status constructus (Nomen + folgendes Nomen) aus dem Westminster-Text (Index tools/oshb/build_colloc.py)
   const loadColloc = () => collocP || (collocP = lazyScript('oshb-colloc.js', () => window.OSHB_COLLOC).catch(() => { collocP = null; return null; }));
   let collocP = null;
+  // „In Tummim erklärt“: Verse, in denen Safrans Wortkommentar dieses Wort bespricht – die Stelle, von der man kommt, zuerst, dann Deutungsfragen,
+  // seltene Wörter und Herkunft. Reine Formangaben stehen nicht im Index. Der Kommentar ist deutsch, der Abschnitt deshalb nur in der deutschen Oberfläche.
+  let tummimP = null; const tummimText = new Map();
+  const loadTummim = () => tummimP || (tummimP = Promise.all([lazyScript('tummim-index.js', () => window.TUMMIM_INDEX), lazyScript('tummim-karten.js', () => window.TummimKarten)]).catch(() => { tummimP = null; return null; }));
+  const tummimBook = rel => { if (!tummimText.has(rel)) tummimText.set(rel, Promise.resolve(host.O.read(rel)).then(d => d && d.text).catch(() => { tummimText.delete(rel); return null; })); return tummimText.get(rel); };
+  async function wcTummim(token) {
+    if (I18N.lang !== 'de') return;
+    const { lemma, family } = fmCur, pl = fmCur.place, here = pl ? `${pl.book} ${pl.chap}:${pl.verse}` : '', got = await loadTummim(); if (token !== wcToken || !got) return;
+    const [X, TK] = got, rows = [], seen = new Set();
+    for (const id of family ? family.ids : [lemma]) {
+      const a = X.lem[id] || [];
+      for (let i = 0; i < a.length; i += 3) { const key = a[i] + ':' + a[i + 1]; if (!seen.has(key)) { seen.add(key); rows.push({ r: a[i], n: a[i + 1], k: a[i + 2] }); } }
+    }
+    if (!rows.length) return;
+    for (const x of rows) { const [book, rel] = X.books[Math.floor(x.r / 1e6)]; Object.assign(x, { book, rel, c: Math.floor(x.r / 1000) % 1000, v: x.r % 1000 }); x.ref = `${book} ${x.c}:${x.v}`; }
+    const books = [...new Set(rows.map(x => x.rel))], texts = new Map(await Promise.all(books.map(async rel => [rel, await tummimBook(rel)])));
+    const box = host.$('#wcTummim'); if (token !== wcToken || !box) return;
+    const list = rows.map(x => ({ ...x, b: TK.split(texts.get(x.rel)?.[x.c - 1]?.[x.v - 1])[x.n] })).filter(x => x.b)
+      .sort((p, q) => (q.ref === here) - (p.ref === here) || p.k - q.k || p.r - q.r || p.n - q.n);
+    if (!list.length) return;
+    const e = host.esc, link = (h, x) => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '', home: `${x.book} ${x.c}` }) : h; } catch { return h; } };
+    const row = x => {
+      const text = TK.plain([x.b.tail, ...x.b.subs].join(' ')).trim(), cut = text.length > 150 ? text.slice(0, 150).replace(/\s+\S*$/, '') + ' …' : text;
+      return `<details class="wcDE wcTm"${x.ref === here ? ' open' : ''}><summary><span class="fmRL"><a data-ref="${e(x.ref)}">${e(fmBook(x.book))} ${x.c},${x.v}</a></span> ${TK.plain(x.b.head).startsWith(TK.KINDS[x.k]) ? '' : `<small class="wcTmK">${e(TK.KINDS[x.k])}</small> `}<span class="wcTmH">${host.heFix(x.b.head)}</span> <span class="snip">${host.heFix(e(cut))}</span></summary><div class="dbody" dir="ltr">${host.heFix(link(x.b.tail, x))}${x.b.subs.length ? `<ul>${x.b.subs.map(s => `<li>${host.heFix(link(s, x))}</li>`).join('')}</ul>` : ''}</div></details>`;
+    };
+    const N = 5, more = list.length - N;
+    box.hidden = false;
+    box.innerHTML = `<h4>In Tummim erklärt <small>${list.length === 1 ? '1 Erklärung' : wcNum(list.length) + ' Erklärungen'} · ${e(books.map(rel => fmBook(rows.find(x => x.rel === rel).book)).join(', '))}</small></h4>${list.slice(0, N).map(row).join('')}`
+      + (more > 0 ? `<div class="wcDMore" hidden>${list.slice(N).map(row).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${more}">${e(I18N.t('+ {} weitere', more))}</button>` : '');
+  }
   async function wcColl(token) {
     const box = host.$('#wcColl'); if (!box) return;
     const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;

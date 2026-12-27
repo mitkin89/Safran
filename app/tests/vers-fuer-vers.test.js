@@ -1,9 +1,9 @@
 'use strict';
-// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge
+// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings, Isaiah): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const root = path.join(__dirname, '..', 'bundled'), manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8')).items;
 const shapes = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
-for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings']) {
+for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah']) {
 const items = manifest.filter(x => x.title === 'Urim (KI-Entwurf) on ' + name);
 assert.equal(items.length, 1);
 const buf = fs.readFileSync(path.join(root, items[0].rel)), book = JSON.parse(buf);

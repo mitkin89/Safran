@@ -66,3 +66,7 @@ for book in BOOKS:
             text[c - 1][int(v) - 1] = body(lines)
     write(f'Tummim (KI-Entwurf) on {book}', VERSION, text, ['Chapter', 'Verse'])
 write('Tummim – Themenkarten (KI-Entwurf)', VERSION, [[f'<b>{inline(n)}</b><br>' + body(l)] for n, l in cards], ['Karte', 'Absatz'])
+
+# Wortkarte „In Tummim erklärt“: Index neu bauen, sonst zeigt sie auf alte Erklärungen
+import subprocess
+subprocess.run(['node', str(__import__('pathlib').Path(__file__).resolve().parent / 'karten-index.js')], check=True)

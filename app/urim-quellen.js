@@ -39,9 +39,9 @@ const Q = [
   ['helfgot', '(?:N\\. )?Helfgot', 'Nathaniel Helfgot: Vorträge (Torah in Motion)', { 'I Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', 'II Kings': 'Nathaniel Helfgot: Vorträge zu Könige (Torah in Motion)', Isaiah: 'Nathaniel Helfgot: Vorträge zu Jeschajahu 40–66 (Torah in Motion)' }],
   ['mckenzie', 'McKenzie', 'Steven L. McKenzie: 1 Kings 16 – 2 Kings 16 (International Exegetical Commentary on the Old Testament)'],
   ['beuken', 'Beuken', 'Willem A. M. Beuken: Jesaja 1–12 (Herders Theologischer Kommentar); Isaiah 28–39 (Historical Commentary on the Old Testament)'],
-  ['berges', '(?<!\\b(?:[Dd]es|[Ee]ines|[Dd]ieses|[Jj]enes|[Ss]eines|\\p{Ll}+en) )Berges', 'Ulrich Berges: Jesaja 49–54 und Jesaja 55–66 (Herders Theologischer Kommentar)', null, ['Isaiah']],
+  ['berges', '(?<!\\b(?:[Dd]es|[Ee]ines|[Dd]ieses|[Jj]enes|[Ss]eines|\\p{Ll}+en) )Berges', 'Ulrich Berges: Jesaja 40–48, Jesaja 49–54 und Jesaja 55–66 (Herders Theologischer Kommentar)', null, ['Isaiah']],
   ['blenkinsopp', 'Blenkinsopp', 'Joseph Blenkinsopp: Isaiah 1–39 (2000) und Isaiah 40–55 (2002), Anchor Bible'],
-  ['binnun', 'Lau und Bin-Nun', 'Binyamin Lau und Yoel Bin-Nun: Isaiah. Prophet of Righteousness and Justice (Maggid, 2020)'],
+  ['binnun', '(?:B\\. )?Lau und (?:Y\\. )?Bin-Nun|Bin-Nun', 'Binyamin Lau und Yoel Bin-Nun: Isaiah. Prophet of Righteousness and Justice (Maggid, 2020)'],
   // Klassische jüdische Ausleger
   ['raschi', 'Raschi', 'Raschi: Rabbi Schlomo Jizchaki (1040–1105), Troyes; Kommentar zum Tanach'],
   ['raschbam', 'Raschbam', 'Raschbam: Rabbi Schmuel ben Meir (um 1085–1158), Enkel Raschis; Kommentar zur Tora'],
