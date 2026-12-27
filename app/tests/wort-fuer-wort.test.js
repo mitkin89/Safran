@@ -16,11 +16,11 @@ const load = title => {
   }
   return book;
 };
-for (const name of ['Genesis']) {
+for (const name of ['Genesis', 'Exodus']) {
   const book = load(`Tummim (KI-Entwurf) on ${name}`);
   assert.deepEqual(book.text.map(c => c.length), shapes[name]);
   for (const ch of book.text) assert.ok(ch.every(t => t) || ch.every(t => !t)); // Kapitel ganz oder noch gar nicht
-  assert.ok(book.text[0][0] && book.text[21][0]);
+  assert.ok(book.text[0][0] && (name !== 'Genesis' || book.text[21][0]));
 }
 assert.ok(load('Tummim – Themenkarten (KI-Entwurf)').text.length >= 11);
 console.log('wort-fuer-wort: ok');

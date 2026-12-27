@@ -15116,7 +15116,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "1cde981750620cc6cb1c6aee3a3a4471def62fcd"
+   "hash": "1356cbf4f9725e7df4996a5febbcae86522e4c4a"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Joshua/de/KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert).json",
@@ -15130,6 +15130,19 @@
    ],
    "kind": "de",
    "hash": "3886e6965d705385e8145c98a714756aa37603d1"
+  },
+  {
+   "rel": "own/Tummim (KI-Entwurf) on Exodus/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Tummim (KI-Entwurf) on Exodus",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "953336f647539c49b97e3f0a7a8baf3501677393"
   }
  ]
 }

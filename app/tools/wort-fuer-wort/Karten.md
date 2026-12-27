@@ -164,3 +164,11 @@
 - **Hendel** (Ronald Hendel): Er erklärt die Kapitel 1 bis 11 und achtet auf Textgeschichte und Sprachvergleich.
 - **Daʿat Mikra:** Eine hebräische Kommentarreihe aus Jeruschalajim. Sie bleibt beim einfachen Wortsinn und stützt sich auf die Überlieferung.
 - **Aus dem Mittelalter** kommen neben Raschi vor allem Raschbam, Ibn Esra, Radak und Ramban vor. Sie fragen besonders nach dem einfachen Wortsinn und der Grammatik.
+
+## Herkunft der Wörter
+
+- **Worum es geht:** Die Zeile „Herkunft“ fragt, woher ein Wort kommt. Sie steht nur dort, wo die Antwort beim Verstehen hilft.
+- **Lehnwörter:** Manche Wörter hat das Hebräische aus einer anderen Sprache übernommen. „Pharao“ ist ägyptisch und heißt „das große Haus“ (Ex. 1,11).
+- **Verwandte Wörter:** Akkadisch, Ugaritisch, Aramäisch und Arabisch sind mit dem Hebräischen verwandt. Bei einem seltenen Wort zeigen sie, was es bedeuten kann.
+- **Namen:** Die Erklärung im Vers beruht oft auf dem Klang. Sie sagt, was man im Namen *hören* soll. Die sprachliche Herkunft kann eine andere sein, etwa bei „Mosche“ (Ex. 2,10).
+- **Vorsicht:** Was ein Wort bedeutet, zeigt sein Gebrauch, nicht seine Wurzel. Auch Sprecher denken bei einem Wort selten an seine Herkunft.
