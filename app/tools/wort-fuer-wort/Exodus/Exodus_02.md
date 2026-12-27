@@ -46,7 +46,14 @@ Schlagworte: Wortwahl
 - **Ein stummes „es“** (wattachmera, וַתַּחְמְרָה): Das He am Ende heißt „es“ oder „sie“ und trägt sonst einen Punkt (Mappik). Hier fehlt er (Joüon S. 161). Die Masora zählt das Wort zu den Formen, deren He man nicht hört (Valmadonna, Hs. 1).
 - **„*Das* Erdpech, *das* Pech“:** Stoffe stehen gern mit Artikel, auch wenn sie neu sind (Waltke S. 245).
 
-Schlagworte: Seltene Wörter
+**Für Profis**
+
+- **Setzte die Mutter das Kind selbst aus?**
+  - *Lesarten:* In 4QExodᵇ sagt sie nach den Worten vom Kästchen zu ihrer Magd: „Geh!“ (ותואמר לשפחתה לכי). Dann erst wird das Kind ins Schilf gesetzt. Alle anderen Zeugen kennen den Satz nicht.
+  - *Wie kam es dazu?* Propp hört darin einen kleinen Midrasch: Der Schreiber konnte sich nicht vorstellen, dass eine Mutter das selbst über sich bringt. So bekommt sie eine Magd, wie Pharaos Tochter in Vers 5. F. M. Cross denkt eher an eine Variante von Vers 5, die an die falsche Stelle geriet.
+  - *Urteil:* Ein Zusatz. Propp lässt eine kleine Möglichkeit offen: „Sie sagte“ und „sie setzte“ beginnen beide mit denselben Buchstaben, und dabei kann ein Satz ausfallen.
+
+Schlagworte: Seltene Wörter · Textvarianten
 
 ## Exodus 2,4
 
@@ -201,7 +208,14 @@ Schlagworte: Recht
 - **„Wahrlich“** (achen, אָכֵן): Das Wort zeigt eine plötzliche Einsicht: „also doch!“ Jaakow sagt es in Genesis 28,16. Raschbam erklärt: nicht so, wie ich dachte, als ich ihn verscharrte. „Er sagte“ heißt hier „er dachte“ (Merwe S. 390).
 - **„Gestern“:** Septuaginta und Peschitta ergänzen: „wie du *gestern* den Ägypter getötet hast“.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **„Wie du *gestern* den Ägypter getötet hast“**
+  - *Lesarten:* „Gestern“ haben die Septuaginta und die Peschitta. Im hebräischen Text und beim Samaritaner fehlt es.
+  - *Wie kam es dazu?* Entweder ergänzte jemand das Wort, denn Vers 13 spielt „am zweiten Tag“. Oder es fiel aus: „Gestern“ (אתמול) und „den Ägypter“ (את המצרי) beginnen beide mit את (D. N. Freedman, bei Propp).
+  - *Urteil:* Offen. Propp neigt vorsichtig zum Zusatz. Am Sinn ändert sich nichts.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Exodus 2,15
 
@@ -216,7 +230,14 @@ Schlagworte: Übersetzungsfrage
 - **Übersetzungen:** Zwei Verben: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt. Beide Male dasselbe Verb: Philippson („rastete“), Buber-Rosenzweig („verweilte“).
 - **„*Der* Brunnen“** (ha-beer, הַבְּאֵר): Er wurde noch nicht genannt und hat doch den Artikel. Gemeint ist ein bestimmter, dem Leser unbekannter Brunnen, „ein Brunnen“ (Joüon S. 479).
 
-Schlagworte: Wortwahl · Artikel
+**Für Profis**
+
+- **Zweimal „er ließ sich nieder“**
+  - *Lesarten:* Der hebräische Text hat zweimal dasselbe Verb, im Land Midjan und am Brunnen. Die Peschitta sagt zuerst „er *ging* in das Land Midjan“. Die Septuaginta hat beides: Er wohnt im Land, und dann kommt er ins Land.
+  - *Wie kam es dazu?* Propp erklärt es so: Es gab zwei hebräische Fassungen, „er wohnte“ und „er ging“. Die Septuaginta kannte beide und stellte sie nebeneinander.
+  - *Urteil:* Propp folgt dem hebräischen Text, weil „er ging“ in keiner hebräischen Handschrift steht. Die Wiederholung hat außerdem einen Sinn: Sie verbindet zwei Szenen, so wie „er wurde groß“ in den Versen 10 und 11.
+
+Schlagworte: Wortwahl · Artikel · Textvarianten
 
 ## Exodus 2,16
 
@@ -229,6 +250,15 @@ Schlagworte: Wortwahl · Artikel
 
 - **„Die Rinnen“** (ha-rehatim, הָרְהָטִים): Ein Wort aus dem Aramäischen, verwandt mit „laufen“. HALOT übersetzt „Tränktröge“. Es steht nur noch in Genesis 30,38 und 30,41, bei Jaakow und Lawan.
 - **Drei Verben auf *-na*:** „Sie kamen, schöpften, füllten.“ Die Endung ist die weibliche Mehrzahl. Bei „schöpfen“ ist ein Jod nicht geschrieben (Gesenius § 75w).
+
+**Für Profis**
+
+- **Woher weiß die Septuaginta schon den Namen Jitro?**
+  - *Lesarten:* Sie fügt hinzu, dass die Töchter „die Schafe ihres Vaters Jitro weideten“. In 4QExodᵇ steht noch ein Rest des Wortes „weidend“, dann bricht das Stück ab.
+  - *Wie kam es dazu?* Der Name kommt im hebräischen Text erst in Exodus 3,1 vor. Dort weidet Mosche „die Schafe Jitros“. Von dort ist der Satz wohl hierher gewandert.
+  - *Urteil:* Der Name ist wohl ein Zusatz. Der Rest aus Qumran zeigt aber, dass zumindest das „Weiden“ schon in einem hebräischen Text stand.
+
+Schlagworte: Textvarianten
 
 ## Exodus 2,17
 
@@ -295,7 +325,14 @@ Schlagworte: Verdoppeltes Verb
 - **Übersetzungen:** Er *stimmt zu*: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. Er *entschließt sich* selbst: Zunz-Bibel, Hirsch.
 - **„Zur Frau“:** Das steht nicht im hebräischen Text, aber im samaritanischen, in der Septuaginta und in der Peschitta.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **Fiel „zur Frau“ aus?**
+  - *Lesarten:* „Zur Frau“ (לאשה) haben der Samaritaner, die Septuaginta, die Peschitta und eine mittelalterliche hebräische Handschrift. Im hebräischen Text gibt der Vater seine Tochter „dem Mosche“, mehr nicht.
+  - *Wie kam es dazu?* Der Zusatz läge nahe, denn so heißt es meistens. Das Wort kann aber auch ausgefallen sein: „Dem Mosche“ (למשה) und „zur Frau“ (לאשה) sehen fast gleich aus.
+  - *Urteil:* Offen. Propp hält hier für möglich, dass die längere Lesart die ältere ist. Die Regel „kürzer ist älter“ gilt also nicht immer.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Exodus 2,22
 
@@ -310,7 +347,14 @@ Schlagworte: Übersetzungsfrage
 - **Übersetzungen:** „Ich *bin*“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig (mit „geworden“). „Ich *war*“: Hirsch.
 - **Ein zweiter Klang:** Cassuto und Alter verbinden den Namen eher mit „vertreiben“ (גרש). Dieses Verb steht in Vers 17.
 
-Schlagworte: Namen · Übersetzungsfrage
+**Für Profis**
+
+- **Der zweite Sohn**
+  - *Lesarten:* Die Peschitta und einige griechische Handschriften erzählen hier auch von Elieser. Der hebräische Text nennt ihn erst in Exodus 18,4.
+  - *Wie kam es dazu?* In Exodus 4,20 nimmt Mosche „seine Söhne“ mit. Bis dahin war nur einer geboren. Wer das bemerkte, trug den zweiten hier nach, mit den Worten von dort.
+  - *Urteil:* Ein Zusatz, der eine Frage des Lesers beantwortet (Propp).
+
+Schlagworte: Namen · Übersetzungsfrage · Textvarianten
 
 ## Exodus 2,23
 
@@ -353,4 +397,12 @@ Schlagworte: Bund · Wortwahl
 - **Übersetzungen:** Gott *nahm wahr*, ohne Objekt: Zunz-Bibel („merkte“), Hirsch, Goldschmidt, Buber-Rosenzweig. Er *beschloss* zu helfen: Mendelssohn, Philippson, ähnlich Targum Onkelos.
 - **„Er wurde ihnen bekannt“:** So die Septuaginta. Sie las dieselben Buchstaben וידע als Nifal, „er gab sich zu erkennen“, und statt „Gott“ (אלהים) wohl „ihnen“ (אליהם). HALOT hält diese Lesung für erwägenswert und verweist auf 6,3. **Davon hängt ab, ob der Satz von Gottes Anteilnahme spricht oder schon von seiner Offenbarung.**
 
+**Für Profis**
+
+- **Dieselben Buchstaben, ein anderer Satz**
+  - *Lesarten:* „Und Gott wusste“ (וידע אלהים) hat der hebräische Text. Die Septuaginta sagt: „und er gab sich ihnen zu erkennen“. Dahinter steht wohl וידע אליהם. Eine mittelalterliche hebräische Handschrift hat ebenfalls „ihnen“.
+  - *Wie kam es dazu?* „Gott“ (אלהים) und „ihnen“ (אליהם) bestehen aus denselben fünf Buchstaben, nur die Reihenfolge ist anders. Das Verb bleibt gleich, man spricht es nur anders aus.
+  - *Urteil:* Umstritten. Propp hält hier die Septuaginta für älter. Er vergleicht Jecheskel 20,5: Gott gab sich ihnen in Mizrajim zu erkennen. M. Greenberg und andere verteidigen den hebräischen Text. Für ihn spricht, dass der schwebende Schluss schwieriger ist und kaum aus einem glatten Satz entstand.
+
 Schlagworte: Übersetzungsfrage · Textvarianten
+

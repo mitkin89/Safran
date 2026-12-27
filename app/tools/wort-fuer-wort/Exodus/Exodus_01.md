@@ -55,7 +55,18 @@
 - **Übersetzungen:** „*Mit* Josef“, er ist mitgezählt: Mendelssohn, Zunz-Bibel, Buber-Rosenzweig. Ein eigener Satz, er war schon dort: Philippson, Hirsch, Goldschmidt.
 - **Siebzig oder fünfundsiebzig?** Die Septuaginta zählt fünfundsiebzig, ebenso eine hebräische Handschrift aus Qumran. Genesis 46,27 nennt im hebräischen Text siebzig.
 
-Schlagworte: Zahlen · Wortstellung
+**Für Profis**
+
+- **Wie viele kamen nach Mizrajim, siebzig oder fünfundsiebzig?**
+  - *Lesarten:* „Siebzig“ haben der hebräische Text und der Samaritaner. „Fünfundsiebzig“ haben die Septuaginta und zwei Rollen aus Qumran (4QExodᵇ, 4QGen-Exodᵃ). Die Zahl war also schon auf Hebräisch im Umlauf und stammt nicht vom griechischen Übersetzer.
+  - *Wie kam es dazu?* Die Septuaginta nennt in Genesis 46,20 fünf Nachkommen von Menasche und Efrajim mehr. Wer sie mitzählt, kommt auf fünfundsiebzig.
+  - *Urteil:* Propp hält „siebzig“ für wahrscheinlicher. Es ist eine runde, überlieferte Zahl, und Schreiber ergänzen eher, als dass sie streichen. Ganz sicher ist er nicht, denn gerade die ungewöhnliche Zahl könnte auch die ältere sein.
+- **Fehlte „Josef war in Mizrajim“?**
+  - *Lesarten:* In 4QExodᵇ steht der Satz nicht. Dafür nennt die Rolle Josef in Vers 3 neben Binjamin, als wäre er mit Jaakow gekommen. In der Septuaginta steht der Satz an anderer Stelle, vor der Zahl.
+  - *Wie kam es dazu?* Ein Satz, der wandert, wurde oft nachgetragen. Vielleicht ist er einmal ausgefallen: „Siebzig“ und „Mizrajim“ enden beide auf *-im*, und das Auge des Schreibers springt leicht vom einen zum anderen (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Offen. Propp hält auch für möglich, dass der Satz anfangs fehlte.
+
+Schlagworte: Zahlen · Wortstellung · Textvarianten
 
 ## Exodus 1,6
 
@@ -125,7 +136,14 @@ Schlagworte: Vergleich · Übersetzungsfrage
 - **„Und zieht hinauf aus dem Land“** (we-ala min ha-arez, וְעָלָה מִן־הָאָרֶץ): *Ala*, „hinaufziehen“, ist das übliche Verb für den Weg von Mizrajim nach Kenaan. Es steht auch in 3,8. Dann fürchtet Pharao, Arbeiter zu verlieren. So erklärt es Raschbam. Der Satz klingt aber seltsam: Will er ein gefährliches Volk behalten? Raschi nennt daneben einen Midrasch: Pharao meint „*wir* müssen fort“, spricht das Unheil aber nicht über sich selbst aus. Sarna hält eine verlorene Redewendung für möglich, „die Oberhand gewinnen“. Der Ausdruck steht für ein Volk nur noch in Hosea 2,2. Alter findet solche Lösungen weit hergeholt. **Davon hängt ab, ob Pharao Jisraels *Auszug* fürchtet oder Jisraels *Herrschaft*.**
 - **Übersetzungen:** Alle sechs deutschen Übersetzungen lassen Jisrael wegziehen, ebenso HALOT und Targum Onkelos. „Sie werden *uns* hinauftreiben“: wohl die Peschitta.
 
-Schlagworte: Übersetzungsfrage · Seltene Formen
+**Für Profis**
+
+- **„Wenn Krieg eintritt“ oder „wenn Krieg *uns* trifft“?**
+  - *Lesarten:* Der hebräische Text hat *tikrena* (תִקְרֶאנָה). „Uns trifft“ sagen der Samaritaner (תקראנו), die Septuaginta, die Peschitta und Targum Onkelos.
+  - *Wie kam es dazu?* Viele Ausleger ändern den hebräischen Text nach diesen Zeugen. Propp widerspricht: Ein Waw wird kaum mit einem He verwechselt. Eher hörten die Übersetzer in *-na* das aramäische „uns“, denn Aramäisch war ihre Alltagssprache.
+  - *Urteil:* Propp bleibt beim hebräischen Text. Die vielen Zeugen zählen hier wenig, wenn alle dieselbe schwierige Form auf dieselbe Weise geglättet haben.
+
+Schlagworte: Übersetzungsfrage · Seltene Formen · Textvarianten
 
 ## Exodus 1,11
 
@@ -143,7 +161,14 @@ Schlagworte: Übersetzungsfrage · Seltene Formen
 - **Herkunft von „Pharao“** (par'o, פַּרְעֹה): Ägyptisch „das große Haus“, also der Palast. Seit der 18. Dynastie heißt so der König selbst (HALOT). Ähnlich sagen wir „das Weiße Haus“ und meinen den Präsidenten.
 - **„Pitom und Ramses“** (פִּתֹם; רַעַמְסֵס): Pitom ist ägyptisch „Haus des Atum“, eines Gottes (HALOT). Ramses heißt in Genesis 47,11 eine Gegend, hier die Stadt.
 
-Schlagworte: Ägypten · Ortsnamen
+**Für Profis**
+
+- **Eine dritte Stadt?**
+  - *Lesarten:* Die Septuaginta fügt hinzu: „und On, das ist Heliopolis“. In den hebräischen Texten steht das nicht.
+  - *Wie kam es dazu?* Die Septuaginta entstand in Ägypten. Propp vermutet einen Schreiber in Alexandria, der die Leistung seiner Vorfahren vergrößern wollte. Josephus geht noch weiter und lässt sie sogar an den Pyramiden bauen.
+  - *Urteil:* Ein Zusatz. Pitom und Ramses sind echte ägyptische Ortsnamen, darum hält Propp den hebräischen Text für den besten.
+
+Schlagworte: Ägypten · Ortsnamen · Textvarianten
 
 ## Exodus 1,12
 
@@ -158,7 +183,14 @@ Schlagworte: Ägypten · Ortsnamen
 - **„Es graute ihnen“** (wajakuzu, וַיָּקֻצוּ): *Kuz* heißt „Überdruss haben, sich ekeln“, mit *mipne* „sich grauen vor“ (HALOT). In Numeri 22,3 empfindet Moab dasselbe vor Jisrael. Raschi und Raschbam ergänzen „ihr Leben“, wie in Genesis 27,46: Sie waren des Lebens überdrüssig.
 - **Übersetzungen:** Grauen oder Angst *vor Jisrael*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Überdruss *an allem*, wegen Jisrael: Hirsch.
 
-Schlagworte: Wortspiel · Klang
+**Für Profis**
+
+- **Drei Verben für das Wachsen**
+  - *Lesarten:* „So mehrte es sich“ (*jirbe*, ירבה) hat der hebräische Text. Der Samaritaner liest „so war es fruchtbar“ (*jifre*, יפרה). Statt „so breitete es sich aus“ hat eine Rolle aus Qumran (2QExodᵃ) „so wimmelten sie“ (ישרצו).
+  - *Wie kam es dazu?* Beide Abweichungen holen ein Verb aus Vers 7 herüber. Beim Samaritaner half, dass *jirbe* und *jifre* ähnlich aussehen und klingen.
+  - *Urteil:* Der hebräische Text ist besser. Nur mit *jirbe* antwortet der Satz auf Pharaos *pen jirbe* in Vers 10. Darauf verweist Propp mit Cassuto.
+
+Schlagworte: Wortspiel · Klang · Textvarianten
 
 ## Exodus 1,13
 
@@ -217,7 +249,14 @@ Schlagworte: Namen · Übersetzungsfrage
 - **Zwei Stellen, zwei Bedeutungen:** So kennzeichnet auch die Masora das Wort: „zweimal in zwei Bedeutungen“ (Vatikan, Urb. hebr. 1). Von der Töpferscheibe her lässt sich unsere Stelle also nicht einfach erklären.
 - **„Lebt sie“ oder „lasst sie leben“?** Die Peschitta und die Septuaginta sprechen wohl auch hier die Hebammen an: „so lasst sie am Leben“.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **„So soll sie leben“ oder „so lasst sie leben“?**
+  - *Lesarten:* Im hebräischen Text ist die Tochter das Subjekt: „sie lebt“. Septuaginta und Peschitta wenden sich an die Hebammen: „lasst sie leben“. In 4QExodᵇ sind nur die letzten Buchstaben erhalten. Sie passen zu einer Form wie „ihr sollt sie leben lassen“ (F. M. Cross, bei Propp).
+  - *Wie kam es dazu?* Vielleicht haben die Übersetzer nur frei formuliert. Vers 17 und Vers 22 sagen es ebenso. Der Rest aus Qumran macht aber denkbar, dass sie einen anderen hebräischen Text hatten.
+  - *Urteil:* Offen. Der Sinn des Befehls bleibt gleich. **Es ändert sich nur, ob Pharao die Hebammen auch hier handeln lässt.**
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 1,17
 
@@ -285,7 +324,14 @@ Schlagworte: Kongruenz
 - **Übersetzungen:** Häuser *für die Hebammen*: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Neue Häuser *im Volk*: Mendelssohn („in der Nation“).
 - **Ein halber Satz?** (wajehi ki, וַיְהִי כִּי) „Und es geschah, weil …“ kann in diesem Vers enden oder erst in Vers 22: „*Als* die Hebammen Gott fürchteten …, *da* befahl Pharao.“ So bauen Mendelssohn, Hirsch und Buber-Rosenzweig den Satz.
 
-Schlagworte: Übersetzungsfrage · Bildsprache
+**Für Profis**
+
+- **Wer baute die Häuser?**
+  - *Lesarten:* Im hebräischen Text „machte *er* ihnen Häuser“. In der Septuaginta machen die Hebammen sich selbst Häuser.
+  - *Wie kam es dazu?* Zwischen „er machte“ (ויעש) und „sie machten“ (ויעשו) liegt nur ein Buchstabe. Vielleicht stand die Mehrzahl schon in der hebräischen Vorlage. Vielleicht hat der Übersetzer auch nur frei formuliert.
+  - *Urteil:* Propp entscheidet nicht ausdrücklich. Für den hebräischen Text spricht der Zusammenhang: In Vers 20 tut Gott den Hebammen Gutes, und hier folgt der Lohn.
+
+Schlagworte: Übersetzungsfrage · Bildsprache · Textvarianten
 
 ## Exodus 1,22
 
@@ -301,4 +347,12 @@ Schlagworte: Übersetzungsfrage · Bildsprache
 - **Ergänzung:** Der samaritanische Text und die Septuaginta fügen „den Hebräern“ hinzu, Targum Onkelos „den Juden“. **Davon hängt ab, ob Pharao nur Jisrael trifft oder auch sein eigenes Volk.**
 - **Zwei Objekte vorn:** „Jeden Sohn … jede Tochter“ steht jeweils vor dem Verb. So prallen „werft“ und „lasst leben“ aufeinander. Beim Sohn nimmt „ihn“ das Objekt noch einmal auf (taschlichuhu, תַּשְׁלִיכֻהוּ).
 
+**Für Profis**
+
+- **Welche Söhne?**
+  - *Lesarten:* „Jeder Sohn, der geboren wird“ hat der hebräische Text. „*Den Hebräern* geboren wird“ sagen der Samaritaner, die Septuaginta und die Targume.
+  - *Wie kam es dazu?* Dafür, dass ein Schreiber „den Hebräern“ weggelassen hätte, sieht Propp keinen Grund. Leicht erklärt sich das Umgekehrte: Jemand wollte die Frage beantworten, ob der Befehl auch ägyptische Kinder traf.
+  - *Urteil:* Die kürzere Lesart ist wohl älter. Der Zusatz ist eine frühe Auslegung.
+
 Schlagworte: Textvarianten · Wortstellung
+

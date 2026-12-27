@@ -23,7 +23,7 @@ def body(lines):
     for l in lines:
         if not l.strip(): continue
         m = re.match(r'^(\s*)[-*] (.+)$', l)
-        h = re.match(r'^\*\*(Für Anfänger|Für Fortgeschrittene)\*\*\s*$', l)
+        h = re.match(r'^\*\*(Für Anfänger|Für Fortgeschrittene|Für Profis)\*\*\s*$', l)
         if h: out.append(('<br>' if out else '') + f'<b>{h[1]}</b>')
         elif l.startswith('Schlagworte: '): out.append(f'<br><i>{inline(l.strip())}</i>')
         else: out.append(('\u2003◦ ' if m and m[1] else '• ' if m else '') + inline(m[2] if m else l.strip()))

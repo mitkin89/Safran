@@ -172,3 +172,15 @@
 - **Verwandte Wörter:** Akkadisch, Ugaritisch, Aramäisch und Arabisch sind mit dem Hebräischen verwandt. Bei einem seltenen Wort zeigen sie, was es bedeuten kann.
 - **Namen:** Die Erklärung im Vers beruht oft auf dem Klang. Sie sagt, was man im Namen *hören* soll. Die sprachliche Herkunft kann eine andere sein, etwa bei „Mosche“ (Ex. 2,10).
 - **Vorsicht:** Was ein Wort bedeutet, zeigt sein Gebrauch, nicht seine Wurzel. Auch Sprecher denken bei einem Wort selten an seine Herkunft.
+
+## Textzeugen und Abschreibfehler
+
+- **Worum es geht:** Der Abschnitt „Für Profis“ vergleicht den hebräischen Text mit anderen alten Zeugen. Er steht nur dort, wo eine Abweichung den Sinn berührt oder zeigt, wie Schreiber arbeiteten. Alle Lesarten stehen im Apparat von Safran.
+- **Der hebräische Text** ist der masoretische Text, nach dem wir lesen.
+- **Der Samaritaner** ist die Tora der Samaritaner, auf Hebräisch. Er gleicht oft an und ergänzt.
+- **Qumran:** Rollen vom Toten Meer. *4QExodᵇ* heißt: Höhle 4, Qumran, die zweite Rolle zu Exodus. Oft sind nur Stücke erhalten.
+- **Übersetzungen:** Septuaginta (griechisch), Peschitta (syrisch), Targume (aramäisch). Manchmal verraten sie einen anderen hebräischen Text, manchmal haben sie nur frei übersetzt.
+- **Das Auge springt:** Zwei Wörter enden oder beginnen gleich, und der Schreiber lässt aus, was dazwischensteht. Die Fachwörter sind *Homoioteleuton* (gleiches Ende) und *Homoioarkton* (gleicher Anfang).
+- **Angleichung:** Ein Satz wird nach einer ähnlichen Stelle ergänzt oder verändert.
+- **Zwei Faustregeln:** Die schwierigere Lesart ist oft die ältere, denn Schreiber glätten eher. Die kürzere ist oft die ältere, denn Schreiber ergänzen eher. Beide Regeln haben Ausnahmen, zum Beispiel vielleicht in Exodus 2,21.
+- **Urteile** sind Meinungen von Forschern und stehen mit Namen da. Am überlieferten Text ändern sie nichts.
