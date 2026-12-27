@@ -8,6 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Man sagte zu Josef“** (wajomer, וַיֹּאמֶר): Der Form nach „er sagte“, aber es wird niemand genannt. So drückt das Hebräische „man“ aus (Joüon S. 544, Merwe S. 312).
+- **Übersetzungen:** „Man“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „*Er ließ* Josef sagen“: Hirsch. **Davon hängt ab, ob Jaakow selbst nach Josef schickt oder ob andere die Nachricht bringen.**
 - **Menasche vor Efrajim:** Hier noch nach dem Alter. In Vers 5 dreht Jaakow die Reihenfolge um.
 - **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vat. ebr. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
 
@@ -72,8 +73,9 @@ Schlagworte: Wortstellung · Familienrecht
 
 **Für Fortgeschrittene**
 
-- **Einzahl mit Mehrzahl:** *Moledet* ist ein Sammelwort, das Verb „sie werden sein“ (jihju, יִהְיוּ) steht in der Mehrzahl (Gesenius-Wörterbuch).
+- **Einzahl mit Mehrzahl:** *Moledet* ist ein Sammelwort, das Verb „sie werden sein“ (jihju, יִהְיוּ) steht in der Mehrzahl.
 - **„Gezeugt hast“ oder „zeugen wirst“?** (holadta, הוֹלַדְתָּ): Perfekt. Waltke übersetzt es als Vergangenheit (S. 109). Raschi zur Stelle versteht: „falls du noch zeugen wirst“. **Davon hängt ab, ob es weitere Kinder Josefs schon gibt.** Genannt werden keine.
+- **Übersetzungen:** Vergangenheit: Zunz-Bibel, Goldschmidt. Zukunft oder offen: Mendelssohn, Philippson. Bei Hirsch („erzeugt“) ist beides möglich.
 - **„Nach dem Namen ihrer Brüder“:** Sie erben unter Efrajim und Menasche und bilden keinen eigenen Stamm.
 
 Schlagworte: Übersetzungsfrage
@@ -83,7 +85,7 @@ Schlagworte: Übersetzungsfrage
 **Für Anfänger**
 
 - **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“), die Peschitta ein Wegmaß („etwa eine Parasange“).
-- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“ (Gesenius-Wörterbuch). Der samaritanische Text, die Septuaginta und die Peschitta ergänzen es.
+- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“. Der samaritanische Text, die Septuaginta und die Peschitta ergänzen es.
 
 **Für Fortgeschrittene**
 
@@ -155,6 +157,7 @@ Schlagworte: Infinitiv · Seltene Formen
 
 - **Wessen Knie?** „*Seine*“ meint nach dem Zusammenhang die Knie Jaakows, der die beiden eben umarmt hat.
 - **Wer verneigt sich?** Im masoretischen Text Josef allein. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl: „*Sie* verneigten sich“. Dann sind es die beiden Söhne. **Davon hängt ab, wer hier Jaakow ehrt: der Vater oder die Enkel.**
+- **Übersetzungen zu „sein Gesicht“** (le-appaw, לְאַפָּיו): Alle fünf deutschen Übersetzungen lassen Josef sich verneigen. *Jaakows* Gesicht, also „vor ihm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. *Josefs* eigenes Gesicht, „er warf sich auf sein Angesicht“: Hirsch.
 
 Schlagworte: Textvarianten
 
@@ -179,7 +182,8 @@ Schlagworte: Stil
 
 **Für Fortgeschrittene**
 
-- **„Er kreuzte seine Hände“** (sikkel, שִׂכֵּל): In diesem Sinn nur hier. Das Gesenius-Wörterbuch versteht „kreuzweise legen“. Raschi zur Stelle leitet es von שׂכל, „klug sein“, ab: Er lenkte seine Hände mit Einsicht. **Davon hängt ab, ob das Wort die Bewegung beschreibt oder die Absicht dahinter.**
+- **„Er kreuzte seine Hände“** (sikkel, שִׂכֵּל): In diesem Sinn nur hier. Raschi zur Stelle leitet es von שׂכל, „klug sein“, ab: Er lenkte seine Hände mit Einsicht. **Davon hängt ab, ob das Wort die Bewegung beschreibt oder die Absicht dahinter.**
+- **Übersetzungen:** „Kreuzen“: Septuaginta, Goldschmidt, dazu die Wörterbücher von Gesenius und Brown-Driver-Briggs. „Mit Bedacht“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
 - **„Denn“ oder „obwohl“?** (ki, כִּי): „*Denn* Menasche war der Erstgeborene“ begründet, warum er die Hände kreuzen musste. „*Obwohl*“ betont den Gegensatz.
 
 Schlagworte: Nur hier im Tanach · Übersetzungsfrage
@@ -189,7 +193,7 @@ Schlagworte: Nur hier im Tanach · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Der mich weidet“** (ha-ro'e oti, הָרֹעֶה אֹתִי): Partizip von „weiden“. Der Hirte Jaakow nennt Gott seinen Hirten.
-- **„Seit ich da bin“** (me-odi, מֵעוֹדִי): „Von meinem Noch an“. Diese Form steht nur hier. In Numeri 22,30 steht sie mit „du“ (Gesenius-Wörterbuch).
+- **„Seit ich da bin“** (me-odi, מֵעוֹדִי): „Von meinem Noch an“. Diese Form steht nur hier. In Numeri 22,30 steht sie mit „du“.
 
 **Für Fortgeschrittene**
 
@@ -210,6 +214,7 @@ Schlagworte: Segen · Bildsprache
 
 - **„Der Bote“** (ha-malach, הַמַּלְאָךְ): Das dritte Glied nach zweimal „der Gott“. „Er segne“ (jewarech, יְבָרֵךְ) steht in der Einzahl. **Davon hängt ab, ob mit dem Boten Gott selbst gemeint ist oder ein Engel, durch den er handelt.** Der samaritanische Text hat „der *König*“, ohne Alef.
 - **„Sie sollen wimmeln“** (wejidgu, וְיִדְגּוּ): Nur hier im Tanach. Das Verb gehört vielleicht zu „Fisch“ (dag, דָּג): zahlreich wie die Fische. So auch Raschi zur Stelle.
+- **Übersetzungen:** „Den Fischen ähnlich“: Hirsch, er hört das Wort „Fisch“ (dag, דָּג). Nur „sich mehren“ oder „wachsen“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
 
 Schlagworte: Nur hier im Tanach · Textvarianten · Segen
 
@@ -248,7 +253,8 @@ Schlagworte: Verbformen
 
 - **„Ich weiß, mein Sohn, ich weiß“** (jadati, יָדַעְתִּי): Perfekt mit Gegenwartssinn. Die Wiederholung zeigt: Er hat sich nicht geirrt.
 - **„Er … sein jüngerer Bruder aber“** (we-ulam, וְאוּלָם): *Ulam* ist ein starkes „aber, jedoch“ (Joüon S. 603). In beiden Sätzen steht das Subjekt vorn, um die Brüder gegenüberzustellen (Joüon S. 546).
-- **„Die Fülle der Völker“** (melo ha-gojim, מְלֹא־הַגּוֹיִם): Hier „eine Menge von Völkern“ (Gesenius-Wörterbuch).
+- **„Die Fülle der Völker“** (melo ha-gojim, מְלֹא־הַגּוֹיִם): Hier „eine Menge von Völkern“.
+- **Übersetzungen:** „Eine Fülle von Völkern“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Mendelssohn. „Die Ergänzung der *Stämme*“: Hirsch. Er denkt an die Stämme Jisraels, nicht an die Völker der Welt.
 
 Schlagworte: Gegensatz · Vergleich
 
@@ -256,7 +262,7 @@ Schlagworte: Gegensatz · Vergleich
 
 **Für Anfänger**
 
-- **„Mit dir wird Jisrael segnen“** (becha, בְּךָ): *Be-* nennt hier das Vorbild: Man wünscht jemandem das Glück, das dieser hatte (Gesenius-Wörterbuch).
+- **„Mit dir wird Jisrael segnen“** (becha, בְּךָ): *Be-* nennt hier das Vorbild: Man wünscht jemandem das Glück, das dieser hatte.
 - **„Gott mache dich wie Efrajim und wie Menasche“** (jesimcha, יְשִׂמְךָ): Mit diesen Worten segnen Eltern bis heute am Freitagabend ihre Söhne.
 
 **Für Fortgeschrittene**
@@ -291,6 +297,7 @@ Schlagworte: Partizip
 **Für Fortgeschrittene**
 
 - **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken, Landstrich“ (Gesenius-Wörterbuch). Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
+- **Übersetzungen:** „Ein Teil mehr“: Mendelssohn, Philippson, Goldschmidt. „Einmütig“: Zunz-Bibel, nach dem Bild „mit *einer* Schulter“ wie in Zefanja 3,9. „Die Würde des *einen*“ über den Brüdern: Hirsch. An die Stadt denkt keine der fünf.
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.
 - **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“. Die Peschitta versteht „einen Teil mehr“.

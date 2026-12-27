@@ -140,3 +140,15 @@
 - **Ähnliche Buchstaben:** Resch und Dalet werden leicht verwechselt. So wird aus „Esel“ „begehren“ (Gen. 49,14).
 - **Vorsicht:** Eine andere Übersetzung beweist noch keinen anderen hebräischen Text. Übersetzer deuten, glätten und raten auch. Darum steht hier oft „wohl“.
 - **Der samaritanische Text** ist keine Übersetzung, sondern eine eigene hebräische Fassung der Tora.
+
+## Übersetzungen im Vergleich
+
+- **Worum es geht:** Eine Übersetzung muss sich entscheiden. Wo die Übersetzer verschieden entscheiden, ist das hebräische Wort meist schwer oder mehrdeutig. Die Zeile „Übersetzungen“ ordnet sie nach ihrer Deutung.
+- **Targum Onkelos:** Die alte aramäische Übersetzung der Tora. In der Dichtung erklärt sie oft mehr, als sie übersetzt.
+- **Mendelssohn** (18. Jahrhundert): Er übersetzt frei und in flüssigem Deutsch.
+- **Zunz-Bibel** (19. Jahrhundert): Von mehreren Übersetzern unter der Leitung von Leopold Zunz. Sie bleibt nah am Wortlaut.
+- **Philippson** (19. Jahrhundert): Er übersetzt nah am Text und in gehobener Sprache.
+- **Samson Raphael Hirsch** (1867 bis 1878): Er sucht in jedem Wort die Wurzel und geht deshalb oft eigene Wege.
+- **Lazarus Goldschmidt** (1921): Er steht oft den Wörterbüchern seiner Zeit nahe.
+- **Wörterbücher:** Gesenius (Ausgabe von 1915) und Brown-Driver-Briggs (1906) sind über hundert Jahre alt. Sie sind Stimmen in diesem Gespräch, nicht der Schiedsrichter.
+- **Die Mehrheit entscheidet nicht.** Übersetzer kannten einander und folgten einander.

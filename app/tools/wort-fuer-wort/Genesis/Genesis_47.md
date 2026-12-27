@@ -17,7 +17,8 @@
 
 **Für Fortgeschrittene**
 
-- **„Aus der Gesamtheit seiner Brüder“** (mi-kze, מִקְצֵה): *Kaze* heißt „Ende, Rand“. Das Gesenius-Wörterbuch versteht hier „aus dem Ganzen“. Raschi zur Stelle hört „vom Rand“ und denkt an die Schwächsten. **Davon hängt ab, ob Josef einfach fünf Brüder nahm oder sie gezielt aussuchte.**
+- **„Aus der Gesamtheit seiner Brüder“** (mi-kze, מִקְצֵה): *Kaze* heißt „Ende, Rand“. Hier kann es „aus dem Ganzen“ heißen. Raschi zur Stelle hört „vom Rand“ und denkt an die Schwächsten. **Davon hängt ab, ob Josef einfach fünf Brüder nahm oder sie gezielt aussuchte.**
+- **Übersetzungen:** „Ein Teil“ oder „einige“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Von den jüngsten“: Mendelssohn.
 - **Samaritanisch** steht zusätzlich „er nahm *mit sich*“.
 
 Schlagworte: Übersetzungsfrage
@@ -83,7 +84,8 @@ Schlagworte: Waw · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Er segnete“ oder „er grüßte“?** (wajewarech, וַיְבָרֶךְ): *Berech* heißt beides, denn man grüßte mit einem Segenswunsch. Das Gesenius-Wörterbuch wählt hier „begrüßen“. **Davon hängt ab, ob Jaakow vor Pharao nur höflich ist oder ihn segnet.**
+- **„Er segnete“ oder „er grüßte“?** (wajewarech, וַיְבָרֶךְ): *Berech* heißt beides, denn man grüßte mit einem Segenswunsch. **Davon hängt ab, ob Jaakow vor Pharao nur höflich ist oder ihn segnet.**
+- **Übersetzungen:** „Segnete“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Grüßte“: Mendelssohn, das Gesenius-Wörterbuch.
 
 Schlagworte: Übersetzungsfrage · Segen
 
@@ -95,7 +97,7 @@ Schlagworte: Übersetzungsfrage · Segen
 
 **Für Fortgeschrittene**
 
-- **„Die Tage der Jahre deines Lebens“** (jeme schene chajjecha, יְמֵי שְׁנֵי חַיֶּיךָ): Eine feierliche Art zu fragen, wie alt jemand ist (Waltke S. 325). „Tage“ heißt hier „Zeit“ (Gesenius-Wörterbuch). Dieselbe Wendung nennt in 25,7 Awrahams Alter.
+- **„Die Tage der Jahre deines Lebens“** (jeme schene chajjecha, יְמֵי שְׁנֵי חַיֶּיךָ): Eine feierliche Art zu fragen, wie alt jemand ist (Waltke S. 325). „Tage“ heißt hier „Zeit“. Dieselbe Wendung nennt in 25,7 Awrahams Alter.
 
 ## Genesis 47,9
 
@@ -109,6 +111,7 @@ Schlagworte: Übersetzungsfrage · Segen
 - **Vier Nomen in einer Kette:** „Die Tage der Jahre des Lebens meiner Väter“. Jedes hängt am nächsten (Gesenius § 128a, Joüon S. 436).
 - **Zwei verschiedene Antworten:** Pharao fragt nach „deinem Leben“. Jaakow nennt zuerst die Jahre „meiner Fremdlingschaft“. Danach sagt auch er „mein Leben“.
 - **„Sie haben nicht erreicht“** (hissigu, הִשִּׂיגוּ): Subjekt sind die Tage: Sie holen die der Väter nicht ein.
+- **Übersetzungen zu „Tage meiner Fremdlingschaft“** (meguraj, מְגוּרַי): „Pilgern“ oder „Wallfahrt“, also ein frommer Weg: Mendelssohn, Zunz-Bibel, Goldschmidt. „Wandern“: Philippson, Hirsch. Die Wurzel גור heißt „als Fremder wohnen“.
 
 Schlagworte: Wortwahl · Status constructus
 
@@ -120,7 +123,7 @@ Schlagworte: Wortwahl · Status constructus
 
 **Für Fortgeschrittene**
 
-- **Rahmen:** „Jaakow segnete den Pharao“ steht wörtlich gleich in Vers 7. Dort ist es der Gruß beim Eintreten, hier der Abschied (Gesenius-Wörterbuch).
+- **Rahmen:** „Jaakow segnete den Pharao“ steht wörtlich gleich in Vers 7. Wer dort „grüßen“ versteht, hört hier den Abschiedsgruß. Mendelssohn übersetzt: „grüßte abermals“. Die Zunz-Bibel, Philippson, Hirsch und Goldschmidt haben auch hier „segnete“.
 
 ## Genesis 47,11
 
@@ -144,7 +147,7 @@ Schlagworte: Ägypten · Ortsnamen
 **Für Fortgeschrittene**
 
 - **Zwei Objekte:** Wen er versorgt und womit („Brot“, lechem, לֶחֶם). Beides steht ohne Präposition (Joüon S. 423).
-- **„Nach dem Mund der Kinder“** (le-fi ha-taf, לְפִי הַטָּף): *Le-fi* heißt „nach dem Maß von“. Gemeint ist: nach der Zahl der Kinder oder der Familienmitglieder (Gesenius-Wörterbuch).
+- **„Nach dem Mund der Kinder“** (le-fi ha-taf, לְפִי הַטָּף): *Le-fi* heißt „nach dem Maß von“. Gemeint ist: nach der Zahl der Kinder oder der Familienmitglieder.
 
 ## Genesis 47,13
 
@@ -154,7 +157,7 @@ Schlagworte: Ägypten · Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Es verschmachtete“** (wattelah, וַתֵּלַהּ): Dieses Verb steht nur hier im Tanach. Das Gesenius-Wörterbuch erklärt es als Nebenform von לאה, „müde sein“.
+- **„Es verschmachtete“** (wattelah, וַתֵּלַהּ): Dieses Verb steht nur hier im Tanach. Die Wörterbücher von Gesenius und Brown-Driver-Briggs erklären es als Nebenform von לאה, „müde sein“.
 - **„Denn“** (ki, כִּי): Nennt den Grund für das fehlende Brot (Merwe S. 434).
 - **Ein He, das man hört:** Das letzte He von *wattelah* trägt einen Punkt (Mappik). Es wird also gesprochen und gehört zur Wurzel. In 40,19 steht mit denselben Buchstaben „und er wird aufhängen“, dort ohne diesen Punkt. Die Masora vermerkt zu unserem Wort: „einmalig, mit Mappik“ (London, Add. Ms. 21160).
 
@@ -207,7 +210,7 @@ Schlagworte: Textvarianten · Präpositionen
 
 **Für Fortgeschrittene**
 
-- **„Er brachte sie durch“** (wajenahalem, וַיְנַהֲלֵם): *Nihel* heißt sonst „behutsam führen“, etwa eine Herde zum Wasser (Psalm 23,2). Hier heißt es „versorgen“ (Gesenius-Wörterbuch). In 33,14 sagt Jaakow das Verb vom langsamen Ziehen mit Kindern und Vieh.
+- **„Er brachte sie durch“** (wajenahalem, וַיְנַהֲלֵם): *Nihel* heißt sonst „behutsam führen“, etwa eine Herde zum Wasser (Psalm 23,2). Hier heißt es „versorgen“. In 33,14 sagt Jaakow das Verb vom langsamen Ziehen mit Kindern und Vieh.
 - **Eine Liste mit fünfmal *be-*:** Pferde, Schafe, Rinder, Esel, dann „für all ihre Herden“. Auch „mit Brot“ (ba-lechem, בַּלֶּחֶם) hat dieselbe Präposition, aber in anderem Sinn.
 
 Schlagworte: Bildsprache · Präpositionen
@@ -222,7 +225,7 @@ Schlagworte: Bildsprache · Präpositionen
 **Für Fortgeschrittene**
 
 - **„Im zweiten Jahr“** (ha-schenit, הַשֵּׁנִית): Das Jahr nach „jenem Jahr“. Es muss nicht das zweite Jahr der Hungersnot sein.
-- **„Wir verhehlen nicht, dass“** (ki im, כִּי אִם): Meist heißt *ki im* „außer“ oder „sondern“. Hier hat jedes Wort seinen eigenen Sinn, „dass, da“ (Gesenius-Wörterbuch).
+- **„Wir verhehlen nicht, dass“** (ki im, כִּי אִם): Meist heißt *ki im* „außer“ oder „sondern“. Hier hat jedes Wort seinen eigenen Sinn, „dass, da“.
 - **„Außer“** (bilti im, בִּלְתִּי אִם): Hier ist *im* überflüssig (Gesenius-Wörterbuch).
 
 ## Genesis 47,19
@@ -234,7 +237,7 @@ Schlagworte: Bildsprache · Präpositionen
 
 **Für Fortgeschrittene**
 
-- **„Sterben, auch wir, auch unser Boden“:** Das Verb gilt eigentlich nur für Menschen. Beim Boden heißt es „verkommen“ (Gesenius-Wörterbuch). Ebenso werden Menschen *und* Boden „Knechte“.
+- **„Sterben, auch wir, auch unser Boden“:** Das Verb gilt eigentlich nur für Menschen. Beim Boden heißt es „verkommen“. Ebenso werden Menschen *und* Boden „Knechte“.
 - **„Es wird nicht veröden“** (tescham, תֵשָׁם): Von שׁמם. Der lange Vokal entsteht am Versende (Gesenius § 67p).
 
 Schlagworte: Wortspiel · Klang
@@ -262,6 +265,7 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las auch die Septuaginta. Die Peschitta stützt den masoretischen Text: „von Stadt zu Stadt“. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
+- **Übersetzungen:** Alle fünf deutschen Übersetzungen siedeln um. „In die Städte“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Städteweise“, also jede Stadt zusammen: Hirsch.
 - **Warum in Städte?** Raschi zur Stelle versteht: von einer Stadt in die andere, als Zeichen, dass das Land ihnen nicht mehr gehört.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
@@ -343,7 +347,7 @@ Schlagworte: Nur hier im Tanach
 **Für Fortgeschrittene**
 
 - **Von einem zu vielen:** „Jisrael *wohnte*“ steht in der Einzahl, danach folgen Mehrzahlen. Aus dem Namen des Mannes wird im selben Satz der Name eines Volkes.
-- **„Sie wurden ansässig“** (wajeachasu, וַיֵּאָחֲזוּ): Nifal von „ergreifen“, dieselbe Wurzel wie „Grundbesitz“ in Vers 11. Es heißt „sich in Besitz setzen“ (Gesenius-Wörterbuch). Der Form nach könnte man auch „sie wurden festgehalten“ hören.
+- **„Sie wurden ansässig“** (wajeachasu, וַיֵּאָחֲזוּ): Nifal von „ergreifen“, dieselbe Wurzel wie „Grundbesitz“ in Vers 11. Es heißt „sich in Besitz setzen“. Der Form nach könnte man auch „sie wurden festgehalten“ hören.
 
 Schlagworte: Kongruenz · Segen
 
@@ -379,7 +383,8 @@ Schlagworte: Schwur · Höflichkeit
 
 **Für Anfänger**
 
-- **„Ich werde bei meinen Vätern liegen“** (we-schachawti im awotaj, וְשָׁכַבְתִּי עִם־אֲבֹתַי): Ein Bild für den Tod, das später oft bei Königen steht (Gesenius-Wörterbuch).
+- **„Ich werde bei meinen Vätern liegen“** (we-schachawti im awotaj, וְשָׁכַבְתִּי עִם־אֲבֹתַי): Ein Bild für den Tod, das später oft bei Königen steht.
+- **Übersetzungen zum Satzbau:** „*Wenn* ich liege, trage mich weg“: Mendelssohn, Zunz-Bibel, Goldschmidt. „*Damit* ich liege“: Philippson. Zwei eigene Sätze: Hirsch.
 
 **Für Fortgeschrittene**
 
@@ -398,5 +403,6 @@ Schlagworte: Schwur · Höflichkeit
 - **„Er verneigte sich“** (wajischtachu, וַיִּשְׁתַּחוּ): Vor wem, sagt der Text nicht. Es kann ein Dank an Gott sein oder eine Verbeugung vor Josef. In 37,7 verneigten sich im Traum die Garben vor ihm.
 - **„Am Kopfende des Bettes“** (al rosch ha-mitta, עַל־רֹאשׁ הַמִּטָּה): *Al* heißt hier „auf“: Er verneigt sich im Liegen, wie König David in 1 Könige 1,47. „*Das* Bett“ meint „*sein* Bett“ (Waltke S. 243).
 - **„Bett“ oder „Stab“?** Die Buchstaben המטה lassen zwei Lesungen zu: *ha-mitta*, „das Bett“, und *ha-matte*, „der Stab“. Die Masoreten lesen „Bett“. Septuaginta und Peschitta verstanden „Stab“. Für „Bett“ spricht 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. **Davon hängt ab, ob Jaakow sich im Liegen verneigt oder auf seinen Stab gestützt.**
+- **Übersetzungen:** Alle fünf deutschen Übersetzungen haben „Bett“. „*Zum* Kopfende hin“, also eine Richtung: Mendelssohn, Hirsch. „*Am* Kopfende“, also der Ort: Zunz-Bibel, Philippson, Goldschmidt.
 
 Schlagworte: Schwur · Übersetzungsfrage
