@@ -2,7 +2,8 @@
 
 ### Unreleased
 
-- **“Urim” and the map (Genesis to Kings, without Leviticus):** a 🗺 on about 1,580 paragraphs opens the map with exactly the places the paragraph is about, labelled as in the text; uncertain locations are marked.
+- **Pictures for “Urim” on Isaiah:** 87 freely licensed photographs and drawings of finds, places, plants and animals.
+- **“Urim” and the map (Genesis to Kings and Isaiah, without Leviticus):** a 🗺 on about 1,680 paragraphs opens the map with exactly the places the paragraph is about, labelled as in the text; uncertain locations are marked.
 - **Jumping to a verse with interlinear on:** a tiny trackpad movement after the click no longer leaves the view above the verse (e.g. from the outline).
 - **“Urim (KI-Entwurf)” on Isaiah:** all 66 chapters, verse by verse and with subject tags, after Daʿat Mikra, Alter, Olam ha-Tanakh, Beuken, Berges, Blenkinsopp, Lau and Bin-Nun, Luzzatto, Helfgot and the classical commentators, in our own words and by name.
 - **Word cards for Targum Jonathan:** the full word card (distribution, all forms, dictionaries) now covers the Prophets as well as the Torah targums, with German glosses. Targum words in the interlinear lines can be clicked, in the Torah too.
