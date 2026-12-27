@@ -100,7 +100,7 @@ window.I18N_HE = {
 "Aramäische Wortkarte": "כרטיס מילה בארמית",
 "Verteilung in den Targumim": "התפלגות בתרגומים",
 "{} Belege in den Targumim · {} verschiedene Formen": "{} מופעים בתרגומים · {} צורות שונות",
-"Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.": "צורות מתועדות וניתוח דקדוקי מתוך קורפוס התרגומים של ETCBC (CC BY-NC 4.0): אונקלוס, נאופיטי 1 ותרגום המיוחס ליונתן על התורה. הנוסחים נספרים בנפרד; לקסמות בעלות כתיב זהה נשארות נפרדות.",
+"Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.": "צורות מתועדות וניתוח דקדוקי מתוך קורפוס התרגומים של ETCBC (CC BY-NC 4.0): אונקלוס, נאופיטי 1 ותרגום המיוחס ליונתן על התורה; וכן תרגום יונתן לנביאים לפי הניתוח של ספרן (נקרא עם Claude, 2026). הנוסחים נספרים בנפרד; לקסמות בעלות כתיב זהה נשארות נפרדות.",
 "Schriftgröße": "גודל גופן",
 "Hebräischer Text": "הטקסט העברי",
 "Lesetext": "טקסט הקריאה",

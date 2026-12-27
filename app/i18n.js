@@ -1418,7 +1418,7 @@
     "Aramäische Wortkarte": "Aramaic word card",
     "Verteilung in den Targumim": "Distribution in the Targumim",
     "{} Belege in den Targumim · {} verschiedene Formen": "{} occurrences in the Targumim · {} different forms",
-    "Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.": "Attested forms and parsing from the ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 and Pseudo-Jonathan on the Pentateuch. Versions are counted separately; lexemes with identical spellings remain separate.",
+    "Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.": "Attested forms and parsing from the ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 and Pseudo-Jonathan on the Pentateuch; also Targum Jonathan on the Prophets, parsed for Safran (read with Claude, 2026). Versions are counted separately; lexemes with identical spellings remain separate.",
     "Interlinear-Zuordnung importieren …": "Import interlinear alignment …",
     "Private JSON-Wortzuordnung lokal einbinden": "Import a private JSON word alignment locally",
     "Private Interlinear-Zuordnung nicht geladen: {}": "Private interlinear alignment was not loaded: {}",

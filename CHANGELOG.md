@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word cards for Targum Jonathan:** the full word card (distribution, all forms, dictionaries) now covers the Prophets as well as the Torah targums, with German glosses. Targum words in the interlinear lines can be clicked, in the Torah too.
 - **Search finds other spellings of names:** *Kain* also finds *Kajin*, *Hiob* finds *Ijob*, *Mose* finds *Mosche* and *Moscheh* (about 210 names, read off the German Bible editions). The spellings searched are shown; quotation marks search only the one entered.
 - **Jerusalem Talmud word by word (Seder Zeraim):** Guggenheimer’s English translation under the Hebrew text in all eleven tractates. All eleven tractates have been read segment by segment and corrected.
 - **Goldschmidt’s Talmud corrected from the printed book:** 18,180 segments of the Sefaria text in all 37 tractates (misread, missing and split words, spacing, broken markup), both in the normal view and in the word-by-word view. Tractates already downloaded are corrected at the next start.

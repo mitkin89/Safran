@@ -615,6 +615,12 @@ window.LibraryLinks = (() => {
         if (pick && pick.lem) pvMark(hov, ref, pick.lem, pick);
         if (pick && pick.greek) pvMarkGreek(hov, ref, pick.greek);
         if (pick && pick.targum) hov.querySelectorAll('.wt[data-l]').forEach(w => { if (w.dataset.l === pick.targum) w.classList.add('pvhl'); });
+        if (pick && pick.targum) for (const part of hov.querySelectorAll('.pvp[data-vt^="Targum Jonathan"]')) { // Targum Jonathan: Wortteile aus der Wortbestimmung
+          const m = /^(.*) (\d+):(\d+)$/.exec(ref), child = part.firstElementChild, verse = m && child && part.children.length === 1 && !child.children.length ? await host.tjVerse(m[1], +m[2], +m[3]) : null; if (!verse) continue;
+          const text = child.textContent, words = [...text.matchAll(/\S+/g)].filter(x => /[א-ת]/.test(x[0])), fr = document.createDocumentFragment(); if (words.length !== verse.length) continue; let end = 0;
+          words.forEach((w, i) => { let at = w.index; for (const [len, id] of verse[i]) { if (id === pick.targum) { const s = document.createElement('span'); s.className = 'pvhl'; s.textContent = text.slice(at, at + len); fr.append(text.slice(end, at), s); end = at + len; } at += len; } });
+          fr.append(text.slice(end)); child.replaceChildren(fr);
+        }
         hov.scrollTop = 0; hov.classList.toggle('scroll', hov.scrollHeight > hov.clientHeight + 2); // länger als die Blase: mit der Maus erreichbar und scrollbar
         const rc = a.getBoundingClientRect(), w = hov.offsetWidth, h = hov.offsetHeight;
         if (below) { // Wörterbuch-Leiste: unter dem Link, sonst darüber
