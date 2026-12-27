@@ -209,8 +209,8 @@ Schlagworte: Plural · Gottesname · Textvarianten
 
 - **„Decke der Augen“** (kesut enajim, כְּסוּת עֵינַיִם): Ein Bild, das nicht erklärt wird. Raschi zur Stelle versteht: Das Geschenk verdeckt den *anderen* die Augen, damit sie Sara nicht verachten. HALOT deutet ähnlich: Es bestätigt, dass ihr guter Ruf unversehrt ist. Als Gegenmeinung nennt HALOT einen wirklichen Schleier.
 - **Übersetzungen:** Ein Schutz vor den Leuten: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Augenschleier“: Buber-Rosenzweig. Eine Ehrung: Mendelssohn („Ehrenerklärung“), Targum Onkelos und die Septuaginta („zur Ehre deines Angesichts“).
-- **„Es“ oder „er“?** (hu, הוּא): Die Decke kann das Silber sein oder Awraham selbst. Die Grammatik lässt beides zu.
-- **„Und bei allen bist du gerechtfertigt“** (we-nochachat, וְנֹכָחַת): Eine schwierige Form. So wie sie dasteht, ist sie ein Partizip ohne „du“. Gesenius liest stattdessen ein Perfekt, „du bist gerechtfertigt“ (§ 116s). Die Masora schützt die seltene Form mit dem Vermerk „einmalig“ (Vatikan, hebr. Hs. 14).
+- **„Es“ oder „er“?** (hu, הוּא): Die Decke kann das Silber sein oder Awraham selbst. Beides ist möglich.
+- **„Und bei allen bist du gerechtfertigt“** (we-nochachat, וְנֹכָחַת): Eine schwierige Form. So wie sie dasteht, ist sie ein Partizip ohne „du“. Gesenius liest stattdessen ein Perfekt, „du bist gerechtfertigt“ (§ 116s). Ibn Esra versteht „belehrt“. Ramban hört, dass Sara weiter mit dem König streitet. Die Masora schützt die seltene Form mit dem Vermerk „einmalig“ (Vatikan, hebr. Hs. 14).
 - **Übersetzungen:** „Gerechtfertigt“: Philippson, Goldschmidt, ähnlich Mendelssohn („vertheidigt“) und HALOT. „Entgegentreten“, also anderen offen begegnen: Zunz-Bibel, ähnlich Hirsch. Als Mahnung an Sara hört es wohl die Septuaginta: „*Sei* in allem wahrhaftig!“
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Masora

@@ -76,7 +76,7 @@ Schlagworte: Plural · Waw
 
 - **„Ihrem Mann, der *bei ihr war*“:** „Bei ihr“ gehört zu „Mann“, nicht zu „sie gab“ (Joüon § 132a, Gesenius § 131t, Waltke S. 74). Er kommt also nicht erst später dazu.
 - **Kurze Schritte:** sehen, nehmen, essen, geben, essen. Nach drei langen Begründungen geht alles sehr schnell. Der samaritanische Text und die Septuaginta enden mit „und *sie* aßen“.
-- **„Um klug zu werden“** (lehaskil, לְהַשְׂכִּיל): Hifil. Es kann auch heißen „anzusehen“. Dann stünde zweimal dasselbe da.
+- **„Um klug zu werden“** (lehaskil, לְהַשְׂכִּיל): Hifil. Es kann auch heißen „anzusehen“. Dann stünde zweimal dasselbe da. Gerade darauf stützt sich Alter: „Lust für die Augen“ und „lieblich anzusehen“ sind gleich gebaut. Er vergleicht Psalm 41,2. Hendel hört beide Bedeutungen zugleich: Der Baum lockt den Blick, weil er Einsicht verheißt.
 - **Übersetzungen:** Klug werden, begreifen: Philippson, Buber-Rosenzweig, HALOT. Betrachten: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, ebenso Septuaginta und Peschitta. **Davon hängt ab, ob die Frau Klugheit sucht oder nur etwas Schönes sieht.**
 
 ## Genesis 3,7
@@ -102,7 +102,7 @@ Schlagworte: Plural · Waw
 
 - **„Umhergehend“** (mithallech, מִתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, ohne Ziel (Waltke S. 427). Ohne Artikel, also kein Beiwort, sondern ein Zustand: „*wie er* umherging“ (Joüon § 127a, Gesenius § 118p).
 - **„Es versteckte sich der Mensch und seine Frau“:** Das Verb steht in der Einzahl, obwohl zwei handeln. Es kommt vor dem Subjekt und richtet sich nach dem ersten.
-- **„Zum Wind des Tages“** (le-ruach, לְרוּחַ): *Ruach* kann auch die Himmelsrichtung sein. Raschi zur Stelle denkt an den Westen, wo die Sonne am Abend steht. Die samaritanische Aussprache setzt nach HALOT ein anderes Wort voraus, *rewach*, „Erleichterung“. Dazu passt Targum Onkelos: „zur *Ruhe* des Tages“.
+- **„Zum Wind des Tages“** (le-ruach, לְרוּחַ): *Ruach* kann auch die Himmelsrichtung sein. Raschi zur Stelle denkt an den Westen, wo die Sonne am Abend steht. Die samaritanische Aussprache setzt nach HALOT ein anderes Wort voraus, *rewach*, „Erleichterung“. Dazu passt Targum Onkelos: „zur *Ruhe* des Tages“. Cassuto übersetzt „am Nachmittag“, nach einem verwandten Verb im Arabischen und Ugaritischen. Dann fällt das Urteil noch am Tag der Tat, wie in 2,17 angekündigt.
 - **Übersetzungen:** „Kühlung“, „Kühle“: Zunz-Bibel, Philippson, Goldschmidt. „Tageswind“: Buber-Rosenzweig. „*Seite* des Tages“: Mendelssohn, Hirsch. „Wende des Tages“, also Abend: Peschitta, ähnlich die Septuaginta.
 
 ## Genesis 3,9
@@ -189,7 +189,7 @@ Schlagworte: Wortstellung · Stil
 - **„*Er* … und *du*“** (hu … we-atta, הוּא … וְאַתָּה): Die Fürwörter stellen beide einander gegenüber (Joüon § 146a, Merwe S. 295, Waltke S. 295).
 - **Wer ist „er“?** Das Wort bezieht sich auf „Same“, und das ist im Hebräischen männlich. Die Einzahl folgt also aus der Grammatik und meint die Nachkommen insgesamt.
 - **„Am Kopf, an der Ferse“:** Beide Wörter stehen ohne Präposition. Sie sagen, *wo* es trifft (Joüon § 126g, Waltke S. 172).
-- **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. Im Hebräischen tun beide mit demselben Verb dasselbe. HALOT nimmt deshalb *eine* Wurzel an, etwa „hart packen“. Andere sehen zwei Verben, die gleich klingen: „zermalmen“ und „schnappen“. So auch Raschi zur Stelle: zermalmen und, bei der Schlange, zischen.
+- **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. Im Hebräischen tun beide mit demselben Verb dasselbe. HALOT nimmt deshalb *eine* Wurzel an, etwa „hart packen“. Andere sehen zwei Verben, die gleich klingen: „zermalmen“ und „schnappen“. So auch Raschi zur Stelle: zermalmen und, bei der Schlange, zischen. Hendel hört im Verb die Giftschlange *schefifon* aus 49,17 mit. Ihren Namen deutet er als „Zischerin“.
 - **Übersetzungen:** *Ein* Verb für beide: Mendelssohn („verwunden“), Philippson („trachten“), Hirsch („treffen“), Goldschmidt („schnappen“), Buber-Rosenzweig („stößt“). *Zwei* Verben: Zunz-Bibel („zermalmen“ und „stechen“), ebenso die Peschitta. Die Septuaginta sagt wohl beide Male „auflauern“.
 
 Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
@@ -213,11 +213,12 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
 **Für Anfänger**
 
-- **„Um deinetwillen“** (baawurecha, בַּעֲבוּרֶךָ): Gibt den Grund an.
+- **„Um deinetwillen“** (baawurecha, בַּעֲבוּרֶךָ): Gibt den Grund an. Nach Daʿat Mikra kann es auch ein Ziel nennen: Der Mensch soll sich bessern.
 - **„Verflucht“** (arura, אֲרוּרָה): Weiblich, denn verflucht ist der Erdboden, nicht der Mensch.
 
 **Für Fortgeschrittene**
 
+- **„Zu Adam“** (ule-adam, וּלְאָדָם): Ohne Artikel, wie in 2,20. Alter möchte den Artikel einsetzen, denn sonst heißt es im Abschnitt „*der* Mensch“. Cassuto verteidigt die Vokale: Auch „Gott“ verliert als Eigenname nach kurzen Vorsilben den Artikel.
 - **„Auf die Stimme hören“** mit *le-* (לְקוֹל), nicht mit *be-* wie in 22,18. Vgl. Waltke S. 207.
 - **„Du wirst ihn essen“** (tochalenna, תֹּאכֲלֶנָּה): Wörtlich „du wirst den *Erdboden* essen“, gemeint ist, was er trägt. Fünfmal steht in den Versen 17 bis 19 „essen“.
 - **Mensch und Erdboden:** Das Wortpaar aus 2,5 und 2,7 kehrt als Strafe wieder.
@@ -232,6 +233,7 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Sie lässt dir sprießen“** (tazmiach, תַּצְמִיחַ): Dasselbe Verb wie in 2,9, wo Gott die Bäume sprießen ließ.
+- **„Das Kraut des Feldes“** (essew ha-sade, עֵשֶׂב הַשָּׂדֶה): Angebaut oder wild? Cassuto denkt an Getreide, das der Mensch nun anbauen muss. Luzzatto versteht gerade das, was ohne Pflügen und Säen wächst.
 
 ## Genesis 3,19
 
@@ -254,7 +256,7 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung. HALOT nennt die Herkunft ungeklärt und zählt mehrere Vorschläge auf.
+- **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung. Hendel hält sie auch sprachlich für richtig: Der Name ist gebaut wie *dajan*, „Richter“. So nennt das Hebräische Menschen nach dem, was sie regelmäßig tun. Chawa ist dann „die, die Leben gibt“. HALOT nennt die Herkunft ungeklärt und zählt mehrere Vorschläge auf.
 - **Chawa und die Schlange:** Auf Aramäisch heißt die Schlange *chiwja*. So steht es bei Targum Onkelos in Vers 1. Bereschit Rabba 20,11 spielt damit. Auch HALOT führt „Schlange“ unter den Vorschlägen an.
 - **Name oder Wort?** Die Septuaginta übersetzt den Namen hier: *Zoe*, „Leben“. Erst in 4,1 schreibt sie „Eua“. Buber-Rosenzweig setzen „Leben“ neben den Namen.
 - **„Sie *war* Mutter“** (hajta, הָיְתָה): Das Perfekt sieht vom Ende her: Sie ist es geworden.

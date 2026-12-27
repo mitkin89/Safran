@@ -409,7 +409,7 @@ Schlagworte: Wortspiel · Partizip
 
 **Für Fortgeschrittene**
 
-- **„Er nehme den Fünften“** (we-chimmesch, וְחִמֵּשׁ): Dieses Verb steht im Tanach nur hier. Vom Wort „fünf“ abgeleitet heißt es: ein Fünftel als Abgabe erheben (Waltke S. 414). So auch HALOT. Dazu passt das „Fünftel“ für Pharao in 47,24. Raschi zur Stelle folgt dem Targum: „er rüste aus“, wie *chamuschim* in Exodus 13,18. **Davon hängt ab, ob Josef hier eine Steuer nennt oder nur allgemein Vorsorge.**
+- **„Er nehme den Fünften“** (we-chimmesch, וְחִמֵּשׁ): Dieses Verb steht im Tanach nur hier. Vom Wort „fünf“ abgeleitet heißt es: ein Fünftel als Abgabe erheben (Waltke S. 414). So auch HALOT. Dazu passt das „Fünftel“ für Pharao in 47,24. Raschi zur Stelle folgt dem Targum: „er rüste aus“, wie *chamuschim* in Exodus 13,18. Luzzatto wendet gegen das Fünftel ein: Diese Abgabe entsteht erst, als der Boden Pharao gehört. Für das Fünftel spricht nach Sarna die Wortbildung, denn auch von „drei“ und „zehn“ gibt es solche Verben. **Davon hängt ab, ob Josef hier eine Steuer nennt oder nur allgemein Vorsorge.**
 - **Übersetzungen:** „Ein Fünftel“: Mendelssohn, Zunz-Bibel, Philippson („befünfte“), Hirsch. „Rüsten“: Targum Onkelos, Goldschmidt, Buber-Rosenzweig („wappne“).
 - **„Er tue“** (ja'asse, יַעֲשֶׂה): Die lange Form steht hier für den Wunsch (Joüon S. 193). Der samaritanische Text hat die kurze.
 
@@ -483,7 +483,7 @@ Schlagworte: Fragesatz · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Ein schwieriges Verb** (jischak, יִשַּׁק): Von נשׁק, „küssen“: „Auf deinen Mund wird mein ganzes Volk küssen“. HALOT führt die Stelle an zwei Orten an und setzt am zweiten ein Fragezeichen. Entweder ist es „küssen“ im Sinn von „gehorchen“. Oder es ist ein zweites Verb, das „sich einordnen, sich fügen“ heißt. Raschi zur Stelle versteht „versorgt werden“. **Davon hängt ab, ob das Volk Josef gehorchen oder von ihm ernährt werden soll.**
+- **Ein schwieriges Verb** (jischak, יִשַּׁק): Von נשׁק, „küssen“: „Auf deinen Mund wird mein ganzes Volk küssen“. HALOT führt die Stelle an zwei Orten an und setzt am zweiten ein Fragezeichen. Entweder ist es „küssen“ im Sinn von „gehorchen“. Oder es ist ein zweites Verb, das „sich einordnen, sich fügen“ heißt. Raschi zur Stelle versteht „versorgt werden“. Den Kuss hält Alter für sehr unwahrscheinlich, und nach Sarna kennt ihn keine alte Übersetzung. Alter denkt an ein Wort für Wirtschaftsverwaltung. **Davon hängt ab, ob das Volk Josef gehorchen oder von ihm ernährt werden soll.**
 - **Übersetzungen:** „Versorgt werden“: Targum Onkelos, Mendelssohn, Zunz-Bibel („gepflegt“), Philippson. „Sich fügen“: Goldschmidt. „Sich *rüsten*“: Hirsch, Buber-Rosenzweig. Sie hören wohl das Nomen *neschek*, „Waffen, Rüstung“.
 - **„Nur *um den Thron*“** (ha-kisse, הַכִּסֵּא): Ohne Präposition. Das Wort gibt an, worin Pharao größer bleibt (Joüon S. 428).
 
@@ -518,11 +518,11 @@ Schlagworte: Akkusativ
 **Für Anfänger**
 
 - **„Er ließ ihn fahren“** (wajarkew, וַיַּרְכֵּב): Hifil von „reiten, fahren“. „Wagen“ (merkawa) hat dieselbe Wurzel.
-- **„Der zweite Wagen“** (mirkewet ha-mischne, מִרְכֶּבֶת הַמִּשְׁנֶה): Der Wagen, der im Rang auf den ersten folgt. Hirsch versteht *mischne* als Person: „Wagen des *Zweiten*“ nach dem König.
+- **„Der zweite Wagen“** (mirkewet ha-mischne, מִרְכֶּבֶת הַמִּשְׁנֶה): Der Wagen, der im Rang auf den ersten folgt. Hirsch versteht *mischne* als Person: „Wagen des *Zweiten*“ nach dem König. So auch Luzzatto und Sarna.
 
 **Für Fortgeschrittene**
 
-- **„Awrech!“** (אַבְרֵךְ): Dieses Wort steht im Tanach nur hier, und seine Bedeutung ist unsicher. HALOT erwägt ein ägyptisches Wort mit dem Sinn „Pass auf!“. Im Hebräischen habe man darin die Wurzel ברך gehört: „Knie nieder!“ Raschi zur Stelle bringt auch die Zerlegung *aw*, „Vater“ an Weisheit, und *rach*, „zart“ an Jahren.
+- **„Awrech!“** (אַבְרֵךְ): Dieses Wort steht im Tanach nur hier, und seine Bedeutung ist unsicher. HALOT erwägt ein ägyptisches Wort mit dem Sinn „Pass auf!“. Im Hebräischen habe man darin die Wurzel ברך gehört: „Knie nieder!“ Raschi zur Stelle bringt auch die Zerlegung *aw*, „Vater“ an Weisheit, und *rach*, „zart“ an Jahren. Sarna erwägt auch einen akkadischen Titel für einen Verwalter.
 - **Übersetzungen:** „Kniet!“: Mendelssohn, Hirsch. „Achtung!“: Buber-Rosenzweig. Das Wort bleibt stehen: Zunz-Bibel, Philippson, Goldschmidt. „Vater des Königs“: Targum Onkelos, ähnlich die Peschitta („Vater und Herrscher“). Beide teilen das Wort in *aw* und *rech*.
 - **„Und ihn setzen“** (we-naton, וְנָתוֹן): Eine Grundform führt die Erzählform weiter (Gesenius § 113z, Joüon S. 401). Der samaritanische Text hat die gebeugte Form.
 
@@ -675,11 +675,11 @@ Schlagworte: Gegenüberstellung
 
 **Für Anfänger**
 
-- **„Er verkaufte Getreide“** (wajischbor, וַיִּשְׁבֹּר): Ein eigenes Verb für den Getreidehandel. Es sieht genauso aus wie „zerbrechen“ (שׁבר). Ob beide zusammenhängen, ist umstritten. Eine Vermutung bei HALOT: Wer kaufte, brach ein Stück Silber ab.
+- **„Er verkaufte Getreide“** (wajischbor, וַיִּשְׁבֹּר): Ein eigenes Verb für den Getreidehandel. Es sieht genauso aus wie „zerbrechen“ (שׁבר). Ob beide zusammenhängen, ist umstritten. Eine Vermutung bei HALOT: Wer kaufte, brach ein Stück Silber ab. Luzzatto denkt an das Brechen des *Hungers*.
 
 **Für Fortgeschrittene**
 
-- **„Er öffnete alles, worin …“** (ascher bahem, אֲשֶׁר בָּהֶם): Der Satz nennt nicht, was darin war. Der samaritanische Text ergänzt „Getreide“, ebenso versteht es Raschi zur Stelle nach dem Targum. Gemeint sind die Speicher. So übersetzen Septuaginta und Peschitta.
+- **„Er öffnete alles, worin …“** (ascher bahem, אֲשֶׁר בָּהֶם): Der Satz nennt nicht, was darin war. Der samaritanische Text ergänzt „Getreide“, ebenso versteht es Raschi zur Stelle nach dem Targum. Gemeint sind die Speicher. So übersetzen Septuaginta und Peschitta. Luzzatto kommt ohne Ergänzung aus: Das Korn lag wegen der Menge in allen möglichen Räumen.
 - **Kaufen oder verkaufen?** Im Kal heißt das Verb sonst „kaufen“, so gleich in Vers 57. „Verkaufen“ ist Hifil wie in 42,6. Auch hier hat der samaritanische Text den Hifil. Raschi zur Stelle dagegen sagt: Das Verb kann beides heißen.
 
 Schlagworte: Textvarianten

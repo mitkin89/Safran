@@ -131,7 +131,7 @@ Schlagworte: Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Die Septuaginta hat „Früchte“.
+- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Sarna stützt das mit Exodus 15,2 und mit Namen wie Simri. Die Septuaginta hat „Früchte“.
 - **Übersetzungen:** Was *gepriesen* wird: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („Preis des Landes“). Die *besten Früchte*: Mendelssohn, ähnlich HALOT.
 - **Balsam, *nechot* und *lot*:** Dieselben drei Waren trugen in 37,25 die Kamele der Händler, die Josef mitnahmen. *Nechot* und *lot* stehen nur an diesen beiden Stellen. Beides sind duftende Pflanzenharze. Welche Pflanzen gemeint sind, ist unsicher. *Lot* gibt man oft mit „Ladanum“ wieder.
 - **„Honig“** (dewasch, דְּבַשׁ): Das Wort meint Bienenhonig, wohl aber auch eingekochten Sirup aus Datteln oder Trauben (HALOT).
@@ -147,7 +147,7 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Doppeltes Geld“ oder „Geld zum zweiten Mal“?** (kesef mischne, כֶסֶף מִשְׁנֶה): Waltke versteht die doppelte Menge (S. 286), Raschi zur Stelle ebenso: zweimal so viel wie zuerst. Dann kommt das zurückgelegte Geld noch dazu. Man kann auch hören: Geld *zum zweiten Mal*, also das alte und dazu das neue. **Davon hängt ab, ob sie insgesamt das Dreifache oder das Doppelte mitnehmen.**
+- **„Doppeltes Geld“ oder „Geld zum zweiten Mal“?** (kesef mischne, כֶסֶף מִשְׁנֶה): Waltke versteht die doppelte Menge (S. 286), Raschi zur Stelle ebenso: zweimal so viel wie zuerst. Dann kommt das zurückgelegte Geld noch dazu. Man kann auch hören: Geld *zum zweiten Mal*, also das alte und dazu das neue. Luzzatto achtet auf die Vokale: *Mischne* mit Segol am Ende heißt „das Doppelte“, wie beim Brot in Exodus 16,22. Mit Zere, eng an ein folgendes Wort gebunden, heißt es „das Zweite, Entsprechende“. Hier steht Segol. **Davon hängt ab, ob sie insgesamt das Dreifache oder das Doppelte mitnehmen.**
 - **Übersetzungen:** Das zurückgelegte Geld ist schon *im* Doppelten enthalten: Mendelssohn („nämlich auch das Geld“), wohl auch Buber-Rosenzweig, die nach „zwiefältig nehmt“ einen Doppelpunkt setzen. Es kommt *dazu*: Zunz-Bibel („auch das Silber“), Goldschmidt („auch das Geld“). Offen: Philippson, Hirsch.
 - **„Ihr sollt zurückbringen“** (taschiwu, תָּשִׁיבוּ): Ein Imperfekt mitten unter Befehlen, mit demselben Sinn (vgl. Joüon S. 344).
 
@@ -397,7 +397,7 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 - **„Sie *konnten* nicht“ oder „sie *durften* nicht“?** (lo juchlun, לֹא יוּכְלוּן): Das Verb kann beides heißen. „Du darfst nicht“ heißt es zum Beispiel in Deuteronomium 12,17. Hier verbietet es eine Sitte. So Goldschmidt: „dürfen“. Mendelssohn, Zunz-Bibel, Philippson, Hirsch und Buber-Rosenzweig bleiben bei „können“.
 - **„Ein *Gräuel* ist das“** (to'ewa hi, תוֹעֵבָה הִוא): Die Aussage steht vor dem Subjekt und bekommt so das Gewicht (Joüon S. 537). Dasselbe Wort steht in 46,34 von den Hirten.
-- **Was ist der Gräuel?** Das kleine „das“ nennt es nicht. Entweder das gemeinsame Essen: Hirsch, Goldschmidt, Buber-Rosenzweig. Oder die *Speise* der Hebräer: Zunz-Bibel, Philippson. Targum Onkelos gibt einen Grund an: Die Hebräer essen das Vieh, das die Ägypter verehren.
+- **Was ist der Gräuel?** Das kleine „das“ nennt es nicht. Entweder das gemeinsame Essen: Hirsch, Goldschmidt, Buber-Rosenzweig. Oder die *Speise* der Hebräer: Zunz-Bibel, Philippson. Targum Onkelos gibt einen Grund an: Die Hebräer essen das Vieh, das die Ägypter verehren. Sarna und Daʿat Mikra beziehen das Wort auch auf die *Menschen*. Luzzatto wendet gegen die Speise ein: In Josefs Haus kochte man sicher nur Erlaubtes.
 
 ## Genesis 43,33
 

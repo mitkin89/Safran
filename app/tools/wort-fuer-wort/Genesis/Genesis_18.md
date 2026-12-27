@@ -126,7 +126,7 @@ Schlagworte: Masora · Auslassung
 **Für Fortgeschrittene**
 
 - **Von „sie“ zu „er“:** In Vers 9 fragen alle, hier spricht einer. Vers 13 nennt ihn mit Namen.
-- **„Um die lebende Zeit“** (ka'et chajja, כָּעֵת חַיָּה): Die Wendung steht nur hier, in Vers 14 und in 2 Könige 4,16 und 17. Joüon übersetzt „um dieselbe Zeit im nächsten Jahr“ (S. 431). HALOT versteht sie ebenso und vergleicht einen akkadischen Ausdruck mit dem Wort „Leben“.
+- **„Um die lebende Zeit“** (ka'et chajja, כָּעֵת חַיָּה): Die Wendung steht nur hier, in Vers 14 und in 2 Könige 4,16 und 17. Joüon übersetzt „um dieselbe Zeit im nächsten Jahr“ (S. 431). HALOT versteht sie ebenso und vergleicht einen akkadischen Ausdruck mit dem Wort „Leben“. Raschbam und Radak denken an die Monate der Schwangerschaft (angeführt bei Sarna).
 - **Übersetzungen:** „Übers Jahr“: Mendelssohn, Goldschmidt („Jährig um diese Zeit“). Die *Zeit* lebt: Zunz-Bibel, Hirsch („lebendige Zeit“), Buber-Rosenzweig („lebenspendende Zeit“). Die *Menschen* leben: Targum Onkelos („wenn ihr am Leben seid“), Peschitta („während *sie* lebt“, also Sara). „Im Laufe der Zeit“: Philippson.
 - **„Und *er* war hinter ihm“** (wehu, וְהוּא): Im masoretischen Text ist wohl der Eingang gemeint, der hinter dem Sprecher lag. Der samaritanische Text und die Septuaginta haben „und *sie*“, also Sara. Die Peschitta kehrt es um: „*er* war hinter *ihr*“.
 
@@ -154,7 +154,7 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Nachdem ich verbraucht bin“** (beloti, בְלֹתִי): Das Verb gilt sonst auch für abgetragene Kleider.
-- **„Lust“** (edna, עֶדְנָה): Das Wort steht nur hier. Es gehört zur Wurzel „angenehm leben“. HALOT übersetzt „Lust“.
+- **„Lust“** (edna, עֶדְנָה): Das Wort steht nur hier. Es gehört zur Wurzel „angenehm leben“. HALOT übersetzt „Lust“. Luzzatto lehnt das ab: Gemeint sei, dass die Haut wieder weich und zart wird. Sarna versteht „Feuchtigkeit“, denn das ist der Gegensatz zu „verbraucht“.
 - **Übersetzungen:** „Wollust“ oder „Liebeslust“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Befriedigung“: Hirsch. „Üppigkeit“: Buber-Rosenzweig. „Jugend“: Targum Onkelos, ebenso die Peschitta.
 - **Ein anderer Satz in der Septuaginta:** Sara sagt dort, es sei ihr „noch nicht“ geschehen „bis jetzt“. Der Übersetzer las wohl עד הנה, „bis hierher“, statt עדנה.
 - **Frage ohne Fragewort:** „Mir wurde Lust zuteil“ steht im Perfekt. Joüon hört eine erstaunte Frage: „*Sollte* ich noch Lust erlebt haben?“ (S. 336).
@@ -244,7 +244,7 @@ Schlagworte: Nifal · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Ich habe ihn erkannt“** (jeda'tiw, יְדַעְתִּיו): „Kennen“ heißt hier „sich um jemanden kümmern“, also fast „erwählen“.
-- **„Gerechtigkeit und Recht“** (zedaka umischpat, צְדָקָה וּמִשְׁפָּט): Ein festes Wortpaar, meist in umgekehrter Reihenfolge.
+- **„Gerechtigkeit und Recht“** (zedaka umischpat, צְדָקָה וּמִשְׁפָּט): Ein festes Wortpaar, meist in umgekehrter Reihenfolge. Luzzatto unterscheidet: *Zedaka* ist Gutes, das man anderen tut. *Mischpat* ist der Verzicht auf jedes Unrecht.
 
 **Für Fortgeschrittene**
 
@@ -280,7 +280,7 @@ Schlagworte: Status constructus · ki
 
 - **„*Ihr* Geschrei“** (hakeza'akatah, הַכְּצַעֲקָתָהּ): Weiblich, Einzahl. Gemeint ist die Stadt.
 - **„Das gekommen *ist*“** (habba'a, הַבָּאָה): Der Betonung nach ist es ein Perfekt. Der Artikel vertritt dann „welches“. Ohne die Akzente könnte es ein Partizip sein, „das kommende“ (Joüon S. 504).
-- **„Haben sie es gänzlich getan?“** (assu kala, עָשׂוּ כָּלָה): *Kala* bedeutet „Vollendung“, oft „Vernichtung“. Zwischen den beiden Wörtern steht im hebräischen Text ein Trennstrich (Pasek). Raschi zur Stelle liest darum zwei Sätze: „Haben sie so getan? *Dann* Vernichtung!“ **Davon hängt ab, ob *kala* die Schuld der Stadt beschreibt oder Gottes Strafe.**
+- **„Haben sie es gänzlich getan?“** (assu kala, עָשׂוּ כָּלָה): *Kala* bedeutet „Vollendung“, oft „Vernichtung“. Zwischen den beiden Wörtern steht im hebräischen Text ein Trennstrich (Pasek). Raschi zur Stelle liest darum zwei Sätze: „Haben sie so getan? *Dann* Vernichtung!“ Luzzatto widerspricht: Dieser Strich sagt auch an vielen anderen Stellen nichts über den Satzbau. Er übersetzt „ganz und gar“. **Davon hängt ab, ob *kala* die Schuld der Stadt beschreibt oder Gottes Strafe.**
 - **Übersetzungen:** Die Strafe, als eigener Ausruf: Mendelssohn („Verderben über sie“), Zunz-Bibel, Philippson, Goldschmidt („Vernichtung“), Buber-Rosenzweig („Vertilgung“). Die *Leute* führen sie herbei: Hirsch. Targum Onkelos fügt an: „wenn sie nicht umkehren“.
 
 ## Genesis 18,22

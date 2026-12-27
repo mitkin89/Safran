@@ -140,13 +140,13 @@ Schlagworte: Leitwort · Artikel · Talmud
 
 **Für Anfänger**
 
-- **„Leiter“** (sullam, סֻלָּם): Nur hier im Tanach. Auch „Treppe“ ist möglich. HALOT denkt an eine Rampe mit Stufen und vergleicht, mit Vorbehalt, ein akkadisches Wort.
+- **„Leiter“** (sullam, סֻלָּם): Nur hier im Tanach. Auch „Treppe“ ist möglich. HALOT denkt an eine Rampe mit Stufen und vergleicht, mit Vorbehalt, ein akkadisches Wort. Sarna erwägt daneben das Verb „aufschütten“ (סלל).
 - **„Zur Erde“, „zum Himmel“** (arza, ha-schamajema; אַרְצָה, הַשָּׁמָיְמָה): Beide mit der Richtungsendung *-a*.
 
 **Für Fortgeschrittene**
 
 - **„Und siehe“, dreimal in den Versen 12 und 13** (we-hinne, וְהִנֵּה): Es lässt mit den Augen des Träumenden sehen. Danach stehen Partizipien: „aufgestellt, reichend, hinaufsteigend, hinabsteigend“. Das Bild bewegt sich, aber nichts wird abgeschlossen (vgl. Merwe S. 417).
-- **Erst hinauf, dann hinab** (olim we-jordim, עֹלִים וְיֹרְדִים): Von Engeln erwartet man die umgekehrte Folge. Raschi zur Stelle erklärt: Die Engel des Landes steigen hinauf, die Engel für die Fremde kommen herab.
+- **Erst hinauf, dann hinab** (olim we-jordim, עֹלִים וְיֹרְדִים): Von Engeln erwartet man die umgekehrte Folge. Raschi zur Stelle erklärt: Die Engel des Landes steigen hinauf, die Engel für die Fremde kommen herab. Raschbam (bei Daʿat Mikra) sieht darin nichts Besonderes: So sagt man eben.
 - **„An ihr“ oder „an ihm“?** (bo, בּוֹ): *Sullam* ist männlich. Darum kann *bo* die Leiter meinen oder Jaakow. Hirsch übersetzt „wider ihn“, die anderen fünf beziehen es auf die Leiter.
 
 Schlagworte: Seltene Wörter · Partizip · Raschi
@@ -262,7 +262,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Wenn“** (im, אִם): Nach „wenn“ steht das Imperfekt, danach laufen Perfekte mit Waw weiter: behüten, geben, in Vers 21 zurückkehren. Alle hängen noch am „wenn“ (Waltke S. 527).
+- **„Wenn“** (im, אִם): Nach „wenn“ steht das Imperfekt, danach laufen Perfekte mit Waw weiter: behüten, geben, in Vers 21 zurückkehren. Alle hängen noch am „wenn“ (Waltke S. 527). Daʿat Mikra hört mit den Tosafisten keine Bedingung, sondern Gewissheit, ähnlich einem Schwur. Sarna führt aus dem Midrasch an: Das „wenn“ nennt nur den Zeitpunkt.
 - **Antwort auf Vers 15:** „Mit mir sein“, „behüten“ und „zurückkehren“ sind Gottes eigene Worte. Brot und Kleidung fügt Jaakow hinzu.
 
 Schlagworte: Bedingungssatz · Gleiche Wurzel

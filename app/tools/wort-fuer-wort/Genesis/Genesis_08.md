@@ -82,7 +82,7 @@ Schlagworte: Namen · Wortspiel · Zahlen
 **Für Anfänger**
 
 - **„Er schickte fort“** (wajeschallach, וַיְשַׁלַּח): Piel von „schicken“, hier „fliegen lassen“.
-- **„Der Rabe“** (ha-orew, הָעֹרֵב): Mit Artikel, obwohl er noch nicht erwähnt war. Gemeint ist der eine, um den es jetzt geht (Gesenius § 126t).
+- **„Der Rabe“** (ha-orew, הָעֹרֵב): Mit Artikel, obwohl er noch nicht erwähnt war. Gemeint ist der eine, um den es jetzt geht (Gesenius § 126t). Hendel erklärt es anders: Tiernamen haben oft den Artikel, auch wenn kein bestimmtes Tier gemeint ist, so „der Löwe“ in 1 Samuel 17,34.
 
 **Für Fortgeschrittene**
 

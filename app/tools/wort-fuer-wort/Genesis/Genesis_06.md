@@ -22,7 +22,7 @@ Schlagworte: Kollektiver Singular
 
 **Für Fortgeschrittene**
 
-- **Wer sind die „Söhne der *elohim*“?** (bene ha-elohim, בְנֵי הָאֱלֹהִים): „Sohn von“ kann heißen: „zu dieser Gattung gehörig“. Dann sind es göttliche Wesen (Joüon S. 440), wie in Ijob 1,6. So versteht es auch HALOT. Raschi zur Stelle denkt zuerst an die Söhne der Fürsten und Richter, denn *elohim* bezeichnet auch menschliche Macht. Als zweite Deutung nennt er Engel. **Davon hängt ab, ob der Vers von Engeln oder von Menschen erzählt.**
+- **Wer sind die „Söhne der *elohim*“?** (bene ha-elohim, בְנֵי הָאֱלֹהִים): „Sohn von“ kann heißen: „zu dieser Gattung gehörig“. Dann sind es göttliche Wesen (Joüon S. 440), wie in Ijob 1,6. So versteht es auch HALOT. Raschi zur Stelle denkt zuerst an die Söhne der Fürsten und Richter, denn *elohim* bezeichnet auch menschliche Macht. Als zweite Deutung nennt er Engel. Cassuto und Hendel sehen in Vers 1 einen Grund gegen die Menschen: Dort meint „der Mensch“ die ganze Menschheit. Also gehören auch die „Töchter des Menschen“ zu allen, und die „Söhne“ stehen außerhalb. Für Menschen spricht nach Daʿat Mikra: Nur sie werden bestraft. **Davon hängt ab, ob der Vers von Engeln oder von Menschen erzählt.**
 - **Übersetzungen:** Vornehme Menschen: Targum Onkelos („Söhne der Großen“), Mendelssohn („göttlichen Menschen“), Philippson („der Höheren“), wohl auch Hirsch („göttlichen Geschlechtes“). „Söhne Gottes“ oder „Gottessöhne“, ohne Erklärung: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. Die Peschitta lässt das Wort *elohim* unübersetzt stehen.
 - **„Von allen“ oder „alle“?** (mi-kol, מִכֹּל): *Min* erklärt hier: „Frauen, nämlich *alle*, die sie wollten“ (Joüon S. 460).
 - **Sehen, gut, nehmen:** Dieselben drei Wörter wie bei der Frucht in 3,6.
@@ -37,9 +37,9 @@ Schlagworte: Übersetzungsfrage · min
 
 **Für Fortgeschrittene**
 
-- **Ein ungeklärtes Verb** (jadon, יָדוֹן): Die Form steht nur hier. Die Septuaginta übersetzt „bleiben“, die Peschitta „wohnen“. Sie lasen wohl *jadur* (ידור) statt *jadon* (ידון), mit Resch statt Nun. HALOT nennt das Verb unerklärt und erschließt „bleiben“ aus dem Zusammenhang. Viele denken an „richten, streiten“ (דין).
+- **Ein ungeklärtes Verb** (jadon, יָדוֹן): Die Form steht nur hier. Die Septuaginta übersetzt „bleiben“, die Peschitta „wohnen“. Sie lasen wohl *jadur* (ידור) statt *jadon* (ידון), mit Resch statt Nun. HALOT nennt das Verb unerklärt und erschließt „bleiben“ aus dem Zusammenhang. Viele denken an „richten, streiten“ (דין). Dazu passt nach Hendel die Form nicht. Er vergleicht ein akkadisches Verb für „stark sein“.
 - **Übersetzungen:** „Streiten“: Mendelssohn. „Richter bleiben“: Hirsch. „Walten“: Zunz-Bibel, Goldschmidt. „Unterliegen“: Philippson. „Sich niedern“, also herabkommen: Buber-Rosenzweig. Raschi zur Stelle denkt an einen Streit *in Gott*, ob er strafen oder schonen soll.
-- **„Weil auch“ oder „in ihrem Irren“?** (beschaggam, בְּשַׁגַּם): Man kann das Wort zerlegen in „in“, „dass“, „auch“: „weil auch er Fleisch ist“. Eine andere Lesart hat ein langes *a* am Ende und bedeutet „in ihrem Irren“ (Gesenius § 67p).
+- **„Weil auch“ oder „in ihrem Irren“?** (beschaggam, בְּשַׁגַּם): Man kann das Wort zerlegen in „in“, „dass“, „auch“: „weil auch er Fleisch ist“. Eine andere Lesart hat ein langes *a* am Ende und bedeutet „in ihrem Irren“ (Gesenius § 67p). Hendel wendet ein: „Ihrem“ wäre Mehrzahl, „*er* ist Fleisch“ ist Einzahl.
 - **Übersetzungen:** „Weil auch“: Targum Onkelos, Mendelssohn, Philippson, Hirsch, Buber-Rosenzweig. „In ihrem Wahn“ oder „bei ihrer Verirrung“: Zunz-Bibel, Goldschmidt.
 - **„Seine Tage“** (jamaw, יָמָיו): Entweder die Lebenszeit eines Menschen oder eine Frist für die Menschheit. **Davon hängt ab, ob der Mensch höchstens 120 Jahre alt wird oder ob die Flut in 120 Jahren kommt.** Für die Frist entscheiden sich Targum Onkelos, Raschi zur Stelle und Mendelssohn („Fristtage“).
 
@@ -225,7 +225,7 @@ Schlagworte: Seltene Wörter · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Dach“ oder „Lichtöffnung“?** (zohar, צֹהַר): In dieser Form nur hier. Viele verbinden es mit „Mittag“ (zohorajim) und verstehen eine Öffnung für das Licht. So Targum Onkelos und alle sechs verglichenen deutschen Übersetzungen. HALOT stellt „Dach“ daneben und vergleicht Wörter für „Rücken“ im Akkadischen, Ugaritischen und Arabischen. Raschi zur Stelle nennt ein Fenster oder einen leuchtenden Edelstein. **Davon hängt ab, ob Gott hier an Licht oder an Schutz von oben denkt.**
+- **„Dach“ oder „Lichtöffnung“?** (zohar, צֹהַר): In dieser Form nur hier. Viele verbinden es mit „Mittag“ (zohorajim) und verstehen eine Öffnung für das Licht. So Targum Onkelos und alle sechs verglichenen deutschen Übersetzungen. HALOT stellt „Dach“ daneben und vergleicht Wörter für „Rücken“ im Akkadischen, Ugaritischen und Arabischen. Raschi zur Stelle nennt ein Fenster oder einen leuchtenden Edelstein. Cassuto begründet das Fenster mit 8,6: Dort öffnet Noach das Fenster, „das er gemacht hatte“. Also war es ihm geboten. Hendel denkt an ein schräges Dach, denn das flache heißt *gag*. **Davon hängt ab, ob Gott hier an Licht oder an Schutz von oben denkt.**
 - **„Bis auf eine Elle“** (el amma, אֶל אַמָּה): Was eine Elle misst, ist unklar. HALOT denkt an die Höhe. Raschi zur Stelle beschreibt ein schräges Dach: Es wird nach oben schmaler, bis es nur noch eine Elle breit ist. So läuft das Wasser ab.
 - **Übersetzungen:** Die Arche wird oben *schmaler*: Mendelssohn, Hirsch („abnehmen“). Die *Luke* misst eine Elle: Goldschmidt.
 - **„Vollende *sie*“** (techallenna, תְּכַלֶנָּה): Die Endung ist weiblich. Sie kann die Arche meinen oder den *zohar*. Dessen Geschlecht kennt man nicht, denn das Wort steht nur hier.
@@ -258,7 +258,7 @@ Schlagworte: Seltene Wörter · Partizip · Apposition
 
 **Für Fortgeschrittene**
 
-- **„Aufrichten“** (hakimoti, הֲקִמֹתִי): Hifil von „aufstehen“. Häufiger ist „einen Bund *schneiden*“, wie in 15,18.
+- **„Aufrichten“** (hakimoti, הֲקִמֹתִי): Hifil von „aufstehen“. Häufiger ist „einen Bund *schneiden*“, wie in 15,18. Cassuto unterscheidet: „Schneiden“ heißt einen Bund schließen, „aufrichten“ heißt ihn erfüllen, wie in 17,21. Nach Luzzatto kann „aufrichten“ beides sein, schließen (9,17) und halten (Deuteronomium 8,18).
 - **Übersetzungen:** Einen Bund „errichten“ oder „stiften“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Einen Bund „aufrecht halten“, als bestünde er schon: Hirsch.
 - **„Du, *du* und deine Söhne“** (atta, אַתָּה): „Du“ steckt schon im Verb. Es wird wiederholt, weil weitere Personen dazukommen (Joüon S. 508).
 - **Reihenfolge:** Erst Noach und die Söhne, dann die Frauen. Beim Auszug (8,16) steht Noachs Frau direkt neben ihm.

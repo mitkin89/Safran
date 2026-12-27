@@ -88,6 +88,12 @@ function create(host) {
       if (!cur || (ended && !br)) { cur = document.createElement('span'); cur.className = 'vfSeg'; ct.insertBefore(cur, n); segs.push(cur); ended = false; }
       if (br) ended = true; cur.appendChild(n);
     }
+    // Ebene sichtbar machen: Punkt (l1) und Unterpunkt (l2) rücken als Block ein, das Zeichen steht in einem eigenen Element davor
+    for (const el of segs) {
+      const n = el.firstChild, m = n && n.nodeType === 3 && /^\s*([•◦])\s*/.exec(n.nodeValue); if (!m) continue;
+      const pt = document.createElement('span'); pt.className = 'vfPt'; pt.textContent = m[0]; n.nodeValue = n.nodeValue.slice(m[0].length);
+      el.insertBefore(pt, n); el.classList.add(m[1] === '•' ? 'l1' : 'l2');
+    }
     return segs;
   }
   function decorate() {

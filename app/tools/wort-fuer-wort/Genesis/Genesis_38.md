@@ -17,7 +17,7 @@ Schlagworte: Leitwort
 
 **Für Anfänger**
 
-- **„Ein kenaanitischer Mann“** (isch kenaani, אִישׁ כְּנַעֲנִי): „Mann“ steht oft vor dem Namen eines Volkes. Im Deutschen genügt „ein Kenaaniter“. *Kenaani* kann aber auch „Händler“ heißen, so in Sprüche 31,24. Das nimmt Raschi zur Stelle hier an. **Davon hängt ab, ob Jehuda eine Kenaaniterin heiratet.**
+- **„Ein kenaanitischer Mann“** (isch kenaani, אִישׁ כְּנַעֲנִי): „Mann“ steht oft vor dem Namen eines Volkes. Im Deutschen genügt „ein Kenaaniter“. *Kenaani* kann aber auch „Händler“ heißen, so in Sprüche 31,24. Das nimmt Raschi zur Stelle hier an. Luzzatto widerspricht: Für „Kaufmann“ stehe in Hosea 12,8 und Jesaja 23,8 *kenaan*, nicht *kenaani*. **Davon hängt ab, ob Jehuda eine Kenaaniterin heiratet.**
 - **Übersetzungen:** „Kaufmann“: Mendelssohn, Hirsch. „Kenaanitisch“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, Targum Onkelos. So auch HALOT.
 
 **Für Fortgeschrittene**
@@ -52,7 +52,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Und *er* war in Kesiw“** (wehaja, וְהָיָה): Das Verb ist männlich, also ist wohl Jehuda gemeint. Die Septuaginta hat „*sie*“, und so übersetzt auch Merwe (S. 297). Die sechs deutschen Übersetzer bleiben bei „er“. Auch die Form fällt auf: Für ein einmaliges Ereignis erwartet man *wajehi*. So steht es im samaritanischen Text.
-- **Warum wird der Ort genannt?** Raschi zur Stelle hört in *Kesiw* die Wurzel כזב, „ausbleiben, versiegen“: Hier hörte sie auf zu gebären. Die Peschitta übersetzt sogar so: „und sie hörte auf“.
+- **Warum wird der Ort genannt?** Raschi zur Stelle hört in *Kesiw* die Wurzel כזב, „ausbleiben, versiegen“: Hier hörte sie auf zu gebären. Die Peschitta übersetzt sogar so: „und sie hörte auf“. Den Namen Schela (שֵׁלָה) erklärt Luzzatto aus einem Wort für „täuschen“. Daʿat Mikra leitet ihn von „Ruhe“ ab.
 - **„Als sie ihn gebar“** (be-lidtah oto, בְּלִדְתָּהּ אֹתוֹ): Die Endung am Infinitiv nennt, wer handelt. Das eigene Wort *oto* nennt das Kind.
 
 Schlagworte: Textvarianten · Infinitiv
@@ -331,6 +331,7 @@ Schlagworte: Leitwort · Partizip
 - **Übersetzungen:** „Gerechter als ich“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ähnlich Buber-Rosenzweig („mehr als ich“) und HALOT. „Im Rechte gegen mich“: Goldschmidt.
 - **Eine dritte Lesung:** Raschi zur Stelle trennt die Wörter: „Sie hat Recht. Von mir“, nämlich von mir ist sie schwanger. So übersetzt auch Targum Onkelos.
 - **„Denn darum“** (ki al ken, כִּי־עַל־כֵּן): Jehuda nennt seinen eigenen Fehler als Grund.
+- **„Er fuhr nicht fort“ oder „er hörte nicht auf“?** (we-lo jasaf, וְלֹא־יָסַף): Meist versteht man: Er schlief nicht mehr mit ihr. Daʿat Mikra nennt auch die Gegenmeinung: Er hörte nicht mehr damit auf. **Davon hängt ab, ob die beiden danach als Paar lebten.**
 
 Schlagworte: Übersetzungsfrage · Leitwort
 
@@ -365,7 +366,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Was hast du *für dich* einen Riss gerissen!“** (ma parazta alecha parez, מַה־פָּרַצְתָּ עָלֶיךָ פָּרֶץ): Verb und Nomen haben dieselbe Wurzel. *Ma* kann fragen („warum?“) oder staunen („wie!“). Schwierig ist „*auf dir*“ (alecha). Es kann heißen: „für dich“ oder „auf dich komme es“. Der samaritanische Text hat „auf *uns*“.
-- **Übersetzungen:** *Auf dich* komme es: Mendelssohn („Auf dich kommt die Schuld“), Philippson („Ueber dich der Riß“). *Für dich*: Buber-Rosenzweig, ähnlich Hirsch („deinetwegen“). *Um dich herum*: Zunz-Bibel. **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
+- **Übersetzungen:** *Auf dich* komme es: Mendelssohn („Auf dich kommt die Schuld“), Philippson („Ueber dich der Riß“). *Für dich*: Buber-Rosenzweig, ähnlich Hirsch („deinetwegen“). *Um dich herum*: Zunz-Bibel. Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
 - **„Als er seine Hand zurückzog“** (ke-meschiw, כְּמֵשִׁיב): *Ke-* steht sonst vor einem Infinitiv, hier vor einem Partizip (Gesenius § 164g). Das Partizip passt zu einer Bewegung, die noch im Gang ist. So Hirsch: „Kaum aber wollte er seine Hand zurückziehen“. Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage

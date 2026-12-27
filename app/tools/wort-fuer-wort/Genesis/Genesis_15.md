@@ -26,7 +26,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 - **„Ich gehe dahin“** (holech, הוֹלֵךְ): „Ich lebe so dahin“ oder „ich gehe aus der Welt“. HALOT rechnet mit beidem, auch mit „sterben“. Mendelssohn übersetzt „ich gehe herum“, die anderen „hingehen, dahingehen“. „Und ich“ meint hier „wo ich doch“.
 - **„Sohn des *meschek*“** (uwen meschek, וּבֶן־מֶשֶׁק): *Meschek* steht nur hier. HALOT nennt es ungeklärt. Manche denken an „Besitz“. Dann ist der *Erbe* des Hauses gemeint. Raschi zur Stelle vergleicht „versorgen“ in 41,40. Dann ist es der *Verwalter*. Hörbar ist der Gleichklang *meschek* und *Dammesek* (Damaskus).
 - **Übersetzungen:** Der Verwalter: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, ähnlich Buber-Rosenzweig („Wirtschaftssohn“). Der künftige Erbe: Hirsch („sehnsüchtige Erbe“), Goldschmidt („Anwärter“), ebenso die Peschitta.
-- **„Damaskus Elieser“** (דַּמֶּשֶׂק אֱלִיעֶזֶר): Zwei Namen ohne Verbindung. Gemeint ist wohl „Elieser aus Damaskus“.
+- **„Damaskus Elieser“** (דַּמֶּשֶׂק אֱלִיעֶזֶר): Zwei Namen ohne Verbindung. Gemeint ist wohl „Elieser aus Damaskus“. Luzzatto widerspricht wegen der Wortstellung: Er hält es für einen Doppelnamen.
 - **Übersetzungen:** Elieser *aus Damaskus*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. „Eliesers *Damaskus*“: Hirsch. Dann wäre die Stadt der Erbe.
 
 Schlagworte: Gottesname · Seltene Wörter · Wortspiel
@@ -79,7 +79,7 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
 - **Nicht die gewohnte Erzählform:** Zu erwarten wäre *wajaamen*. Es steht aber *we-* mit Perfekt (Joüon S. 376). Manche hören darin eine bleibende Haltung: „Er vertraute die ganze Zeit.“
 - **„Er rechnete *es* ihm an“** (wajachscheweha, וַיַּחְשְׁבֶהָ): Das weibliche „sie“ meint keine Person, sondern die Sache, das Vertrauen (Waltke S. 305).
-- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
+- **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. Sarna vergleicht für das Erste Psalm 106,31 über Pinchas. Daʿat Mikra verweist für das Zweite auf Nechemja 9,8, wo *Gott* „gerecht“ heißt. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
 - **Übersetzungen:** *Gott* rechnet an: Zunz-Bibel, Philippson, Hirsch. Offen, nur „er“: Mendelssohn, Goldschmidt, Buber-Rosenzweig. Septuaginta und Peschitta umgehen die Frage wohl mit dem Passiv: „es *wurde* ihm angerechnet“.
 - **Übersetzungen zu „Gerechtigkeit“** (zedaka, צְדָקָה): „Gerechtigkeit“: Philippson. „Pflichtgerechtigkeit“: Hirsch. „Tugend“: Mendelssohn. „Frömmigkeit“: Zunz-Bibel, Goldschmidt. „Bewährung“: Buber-Rosenzweig. „Verdienst“: Targum Onkelos.
 
@@ -120,7 +120,7 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 **Für Fortgeschrittene**
 
 - **„Dreijährig“** (meschulleschet, מְשֻׁלֶּשֶׁת): Pual-Partizip von „drei“, wörtlich „verdreifacht“. Gewöhnlich versteht man „drei Jahre alt“ (Waltke S. 422). HALOT stützt das mit einem akkadischen Wort für dreijährige Tiere. An anderen Stellen heißt es „dreifach“, zum Beispiel vom Faden in Kohelet 4,12. Raschi zur Stelle versteht deshalb: *drei* Kälber. **Davon hängt ab, ob Awram drei große Tiere holt oder neun.**
-- **Übersetzungen:** „Dreijährig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“).
+- **Übersetzungen:** „Dreijährig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“). So auch Luzzatto: Das drittgeborene Junge galt als das beste.
 - **Awram bekommt keine Erklärung:** Gott nennt nur die Tiere. Awram weiß in Vers 10 schon, was zu tun ist.
 
 ## Genesis 15,10
@@ -218,7 +218,7 @@ Schlagworte: Zahlen · Kollektiver Singular
 **Für Fortgeschrittene**
 
 - **„Viertes Geschlecht, sie werden zurückkehren“** (dor rewii, דוֹר רְבִיעִי): Einzahl mit Verb in der Mehrzahl. Man versteht „ein viertes Geschlecht“ oder „*im* vierten Geschlecht“. Der samaritanische Text glättet: „*das* vierte Geschlecht, *es* wird zurückkehren“. „*Im* vierten Geschlecht“ übersetzen Buber-Rosenzweig, die anderen „*das* vierte Geschlecht“.
-- **400 Jahre und vier Geschlechter:** *Dor* meint die Menschen einer Zeit und auch die Zeitspanne.
+- **400 Jahre und vier Geschlechter:** *Dor* meint die Menschen einer Zeit und auch die Zeitspanne. Sarna versteht hier eine Lebensspanne ohne feste Zahl von Jahren. Raschbam und Ramban zählen vier Geschlechter der *Emoriter*, ebenso Daʿat Mikra: Von ihrer Schuld ist im Vers die Rede.
 - **„Der Emoriter“:** Hier ein Name für alle Bewohner Kenaans, nicht nur für eines der Völker aus Vers 21.
 
 Schlagworte: Kongruenz · Textvarianten

@@ -420,7 +420,7 @@ Schlagworte: Kongruenz
 **Für Fortgeschrittene**
 
 - **„Gott der Ewigkeit“** (el olam, אֵל עוֹלָם): Zwei Nomen in einer Kette, also „der ewige Gott“. *Olam* meint eine Zeit, deren Ende man nicht sieht. Dieser Gottesname steht nur hier. Die Masora vermerkt ihn als „einmalig“ (Codex Parma 3289).
-- **„Er rief den Namen des EWIGEN an“** (wajikra … be-schem, וַיִּקְרָא … בְּשֵׁם): Mit *be-* heißt „rufen“ hier „anrufen“, wie in 12,8. In Vers 31 heißt dasselbe Verb „nennen“.
+- **„Er rief den Namen des EWIGEN an“** (wajikra … be-schem, וַיִּקְרָא … בְּשֵׁם): Mit *be-* heißt „rufen“ hier „anrufen“, wie in 12,8. In Vers 31 heißt dasselbe Verb „nennen“. Ein Midrasch liest *wajakri* (וַיַּקְרִיא), „er ließ rufen“: Awraham brachte andere dazu. Daʿat Mikra hält das für nahe am einfachen Sinn.
 - **Übersetzungen:** Gebet („rief an“, „betete“): Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson. Verkündigung vor anderen („verkündete“, „rief aus“): Hirsch, Goldschmidt, Buber-Rosenzweig. **Davon hängt ab, ob Awraham hier zu Gott spricht oder zu den Menschen.**
 
 Schlagworte: Gottesname · Übersetzungsfrage

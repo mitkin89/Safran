@@ -252,13 +252,14 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Gefängnis“** (bet ha-sohar, בֵּית הַסֹּהַר): *Sohar* bedeutet wohl „Umschließung“. Das Wort steht nur in den Kapiteln 39 und 40.
+- **„Gefängnis“** (bet ha-sohar, בֵּית הַסֹּהַר): *Sohar* bedeutet wohl „Umschließung“. Das Wort steht nur in den Kapiteln 39 und 40. Luzzatto hält es mit Ibn Esra für ägyptisch. Er begründet das so: Der Text erklärt das Wort sofort selbst. Sarna denkt an einen runden, umschlossenen Bau.
 - **„Josefs Herr“** (adone josef, אֲדֹנֵי יוֹסֵף): Der Form nach Mehrzahl, gemeint ist einer (siehe Karte „Mehrzahlform für einen“).
 
 **Für Fortgeschrittene**
 
 - **„Der Ort, *wo*“** (mekom ascher, מְקוֹם אֲשֶׁר): „Ort“ steht in der verbundenen Form, obwohl ein ganzer Satz folgt (Gesenius § 130c, Joüon S. 443, Waltke S. 156).
 - **Geschrieben und gelesen:** Geschrieben steht *asure*, „die Gefesselten“. Gelesen wird *asire* (אֲסִירֵי), „die Gefangenen“. Beides kommt von „binden“ (אסר). Danach folgt noch *asurim* (אֲסוּרִים).
+- **„Und er war dort im Gefängnis“** (wajehi scham, וַיְהִי־שָׁם): Luzzatto, Alter und Sarna ziehen den Satz zu Vers 21: *Während* Josef dort war, stand der EWIGE ihm bei.
 
 Schlagworte: Ketiw und Qere · Status constructus
 

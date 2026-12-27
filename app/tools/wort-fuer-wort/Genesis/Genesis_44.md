@@ -14,7 +14,7 @@
 
 **Für Anfänger**
 
-- **„Kelch“** (gawia, גָּבִיעַ): Ein größeres Trinkgefäß. In Exodus 25,31 heißen so auch die Blütenkelche am Leuchter.
+- **„Kelch“** (gawia, גָּבִיעַ): Ein größeres Trinkgefäß. In Exodus 25,31 heißen so auch die Blütenkelche am Leuchter. Sarna vermutet ein ägyptisches Wort für ein Gefäß, aus dem man Trankopfer goss.
 - **„Der Kleine“** (ha-katon, הַקָּטֹן): Mit Artikel heißt das hier „der Jüngste“.
 
 **Für Fortgeschrittene**
@@ -57,7 +57,7 @@
 **Für Fortgeschrittene**
 
 - **„Dieser“** (se, זֶה): Der Verwalter soll vom Kelch reden, ohne ihn zu nennen. Er tut so, als wüssten die Brüder Bescheid. Die Septuaginta füllt die Lücke. Sie stellt eine Frage voran: „Warum habt ihr meinen silbernen Becher gestohlen?“
-- **„*Mit* ihm“ oder „*über* ihn“?** (bo, בּוֹ): Entweder wahrsagt er *mit Hilfe* des Kelches. Das zweite *bo* gleicht dann dem ersten. HALOT versteht es so und verweist auf das Wahrsagen aus Bechern in Babylonien. Sprachlich möglich ist auch „er würde *seinetwegen* Zeichen deuten“, also den Diebstahl herausfinden. **Davon hängt ab, ob der Kelch als Werkzeug des Wahrsagens gilt.**
+- **„*Mit* ihm“ oder „*über* ihn“?** (bo, בּוֹ): Entweder wahrsagt er *mit Hilfe* des Kelches. Das zweite *bo* gleicht dann dem ersten. HALOT versteht es so und verweist auf das Wahrsagen aus Bechern in Babylonien. Sprachlich möglich ist auch „er würde *seinetwegen* Zeichen deuten“, also den Diebstahl herausfinden. Luzzatto sagt: Das Verb meint immer, ein *Ereignis* als Vorzeichen zu nehmen. Der Verlust des Kelches wäre also ein böses Zeichen. **Davon hängt ab, ob der Kelch als Werkzeug des Wahrsagens gilt.**
 - **Übersetzungen:** Der Kelch dient dem *Wahrsagen*: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig („Ahnung zu erahnen pflegt“), ähnlich Hirsch („Ahnungsglauben an ihn“). Er *findet* den Diebstahl *heraus*: Mendelssohn („die Wahrheit schon herausbringen“), ähnlich Philippson.
 - **„Ihr habt schlecht gemacht, was ihr getan habt“** (hare'otem, הֲרֵעֹתֶם): Dieselbe Form wie Jaakows Vorwurf in 43,6.
 

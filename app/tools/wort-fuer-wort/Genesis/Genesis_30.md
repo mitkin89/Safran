@@ -214,7 +214,7 @@ Schlagworte: Namen · Ketiv und Kere
 
 **Für Anfänger**
 
-- **„Geschenk“** (sewed, זֵבֶד): „Beschenkt hat mich Gott mit einem guten Geschenk.“ Verb und Nomen haben dieselbe Wurzel זבד.
+- **„Geschenk“** (sewed, זֵבֶד): „Beschenkt hat mich Gott mit einem guten Geschenk.“ Verb und Nomen haben dieselbe Wurzel זבד. Luzzatto zieht mit Ramban „Versorgung, Wegzehrung“ vor.
 - **„Sewulun“** (זְבֻלוּן): Sebulon.
 
 **Für Fortgeschrittene**
@@ -306,7 +306,7 @@ Schlagworte: Leitwort dienen
 **Für Fortgeschrittene**
 
 - **Der Satz bricht ab:** Nach „wenn“ fehlt die Fortsetzung, etwa „so bleibe doch“. Man muss sie heraushören.
-- **„Ich habe es durch Zeichen erkannt“** (nichaschti, נִחַשְׁתִּי): Das Verb meint Wahrsagen, wie in 44,15. Auch HALOT versteht hier ein Vorzeichen, ebenso Raschi zur Stelle. HALOT nennt eine Gegenmeinung nach einem akkadischen Verb: „Ich bin reich geworden.“ **Davon hängt ab, ob Lawan sich auf Wahrsagerei beruft oder nur auf seinen Wohlstand.**
+- **„Ich habe es durch Zeichen erkannt“** (nichaschti, נִחַשְׁתִּי): Das Verb meint Wahrsagen, wie in 44,15. Auch HALOT versteht hier ein Vorzeichen, ebenso Raschi zur Stelle. HALOT nennt eine Gegenmeinung nach einem akkadischen Verb: „Ich bin reich geworden.“ Alter und Sarna ziehen das vor, denn Wahrsagen passe hier nicht. Daʿat Mikra bleibt beim Wahrsagen und denkt an die Terafim in 31,19. **Davon hängt ab, ob Lawan sich auf Wahrsagerei beruft oder nur auf seinen Wohlstand.**
 - **Übersetzungen:** „Zeichen gedeutet“: Goldschmidt. Nur ein *Ahnen*: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Ich habe *erprobt*“: Targum Onkelos, ebenso die Peschitta. Diese beiden vermeiden die Wahrsagerei.
 - **„Deinetwegen“** (bi-glalecha, בִּגְלָלֶךָ): Ein seltenes Wort für „wegen“, zehnmal im Tanach (vgl. Joüon S. 601).
 
@@ -368,7 +368,7 @@ Schlagworte: Übersetzungsfrage
 
 - **„Aussondernd“ oder „Sondere aus!“?** (hasser, הָסֵר): Die Form kann Infinitiv oder Befehl sein. Joüon versteht den Infinitiv: Jaakow geht hindurch und sondert dabei aus (S. 397). **Davon hängt ab, wer auswählt, Jaakow oder Lawan.** In Vers 35 tut es Lawan.
 - **Übersetzungen:** Ein Befehl an Lawan: Hirsch („sondere aus“), Buber-Rosenzweig („entferne“). Jaakow tut es: Mendelssohn, Targum Onkelos, ebenso die Peschitta. Ohne Angabe, wer es tut: Zunz-Bibel, Philippson, Goldschmidt.
-- **„Das sei mein Lohn“:** Was genau? Die Tiere, die es schon gibt, oder erst die künftig so geborenen? Der Satz sagt es nicht. Die Fortsetzung in den Versen 35 bis 39 spricht für die künftigen. So erklärt es auch Raschi zur Stelle.
+- **„Das sei mein Lohn“:** Was genau? Die Tiere, die es schon gibt, oder erst die künftig so geborenen? Der Satz sagt es nicht. Die Fortsetzung in den Versen 35 bis 39 spricht für die künftigen. So erklärt es auch Raschi zur Stelle. Luzzatto stützt das auf die Grammatik: „Das sei“ (we-haja, וְהָיָה) ist Einzahl und meint die *Abmachung*, nicht die ausgesonderten Tiere.
 
 Schlagworte: Übersetzungsfrage
 
@@ -381,7 +381,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Meine Redlichkeit wird für mich aussagen“** (weaneta bi zidkati, וְעָנְתָה בִּי צִדְקָתִי): „Antworten“ mit *be-* ist ein Wort aus dem Gericht: „Zeugnis ablegen“. Meist heißt es „gegen jemanden“, hier „für“. So auch HALOT, Zunz-Bibel und Philippson. Hirsch bleibt bei „wider mich“.
+- **„Meine Redlichkeit wird für mich aussagen“** (weaneta bi zidkati, וְעָנְתָה בִּי צִדְקָתִי): „Antworten“ mit *be-* ist ein Wort aus dem Gericht: „Zeugnis ablegen“. Meist heißt es „gegen jemanden“, hier „für“. So auch HALOT, Zunz-Bibel und Philippson. Hirsch bleibt bei „wider mich“. Luzzatto hört beides: Jaakow beginnt, als ginge es um ein Vergehen, und setzt dann „meine Redlichkeit“ ein.
 - **„Wenn *du* kommst“ oder „wenn *sie* kommt“?** (tawo, תָבוֹא): Die Form passt zu Lawan, der den Lohn prüft. Sie passt auch zur „Redlichkeit“, die im Hebräischen weiblich ist. So liest Raschi zur Stelle: „Meine Redlichkeit wird kommen und aussagen.“ Alle sechs deutschen Übersetzungen haben „wenn *du* kommst“.
 
 ## Genesis 30,34
@@ -429,7 +429,7 @@ Schlagworte: Textvarianten
 
 - **Drei Hölzer:** *Liwne* (לִבְנֶה), Styrax oder Weißpappel, die Bedeutung ist unsicher. *Lus* (לוּז), Mandelbaum. *Armon* (עֶרְמוֹן), Platane.
 - **Übersetzungen zu „liwne“:** „Weißpappel“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Espe“: Mendelssohn, Hirsch. Styrax: HALOT mit der Septuaginta. Raschi zur Stelle hat bei den beiden anderen Bäumen Hasel und Kastanie, ebenso Hirsch.
-- **„Er schälte Streifen“** (wajefazel pezalot, וַיְפַצֵּל פְּצָלוֹת): Verb und Nomen von einer Wurzel (Joüon S. 420).
+- **„Er schälte Streifen“** (wajefazel pezalot, וַיְפַצֵּל פְּצָלוֹת): Verb und Nomen von einer Wurzel (Joüon S. 420). Luzzatto übersetzt nicht „schälen“, sondern „teilen“: Der Stab ist danach in helle und dunkle Stellen gegliedert.
 
 **Für Fortgeschrittene**
 

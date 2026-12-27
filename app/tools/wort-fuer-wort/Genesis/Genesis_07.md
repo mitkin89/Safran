@@ -22,7 +22,7 @@ Schlagworte: Wortstellung · Doppelter Akkusativ
 
 **Für Fortgeschrittene**
 
-- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare. HALOT sagt nur: „in Siebenergruppen“. **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.** Für Paare spricht der Zusatz „ein Mann und seine Frau“. Mendelssohn schreibt es aus: „sieben Paar“. Die anderen deutschen Übersetzer lassen es offen.
+- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare. HALOT sagt nur: „in Siebenergruppen“. **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.** Für Paare spricht der Zusatz „ein Mann und seine Frau“. Cassuto erklärt damit die Wortwahl: Bei „männlich und weiblich“ bliebe unklar, ob Tiere oder Paare gezählt werden. Mendelssohn schreibt es aus: „sieben Paar“. Die anderen deutschen Übersetzer lassen es offen.
 - **„Das nicht rein ist“** (lo tehora hi, לֹא טְהֹרָה הִוא): Kein eigenes Wort für „unrein“. Joüon hört in der Wortwahl eine Betonung, weil die reinen Tiere gegenüberstehen (S. 567).
 
 Schlagworte: Zahlen · Übersetzungsfrage
@@ -290,7 +290,7 @@ Schlagworte: Präpositionen · Kollektiver Singular
 
 **Für Fortgeschrittene**
 
-- **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). Raschi zur Stelle besteht auf der aktiven Form. Auch der samaritanische Text hat ein aktives Verb. **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ).
+- **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). Raschi zur Stelle besteht auf der aktiven Form. Auch der samaritanische Text hat ein aktives Verb. **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ). Cassuto erkennt darin eine alte Stilform: ein Verb erst aktiv, dann passiv. So auch Jeremia 17,14: „Heile mich, so werde ich geheilt.“
 - **Übersetzungen:** Aktiv: Targum Onkelos, Hirsch, Buber-Rosenzweig („Er wischte“), auch Mendelssohn, der aber „die Ueberschwemmung“ zum Subjekt macht. Passiv: Zunz-Bibel, Philippson, Goldschmidt.
 - **„Und was bei ihm war“** (wa'ascher itto, וַאֲשֶׁר אִתּוֹ): *Ascher* steht ohne Nomen: „die, welche“ (Waltke S. 334).
 - **Betonung:** In *wajischa'er* ist der Ton nach vorn gerückt (Gesenius § 51n). Auch der Masora fiel das auf: „einmalig mit diesem Akzent“ (Berlin, Ms. or. quart. 9).

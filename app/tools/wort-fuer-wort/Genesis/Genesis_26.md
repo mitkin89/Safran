@@ -57,7 +57,7 @@ Schlagworte: Segen · Hitpael und Nifal
 
 **Für Fortgeschrittene**
 
-- **Vier Wörter für Gottes Weisung:** *Mischmeret* (Aufgabe, Dienst), *mizwot* (Gebote), *chukkot* (Satzungen), *torot* (Weisungen). In Genesis steht jedes davon nur hier.
+- **Vier Wörter für Gottes Weisung:** *Mischmeret* (Aufgabe, Dienst), *mizwot* (Gebote), *chukkot* (Satzungen), *torot* (Weisungen). In Genesis steht jedes davon nur hier. Luzzatto unterscheidet: *Mizwa* ist jede Anordnung, auch eine einmalige. *Chukka* gilt auf Dauer. *Tora* regelt, was in einem bestimmten Fall zu tun ist.
 - **„Meine *Torot*“** (torotaj, תוֹרֹתָי): Mehrzahl. *Tora* heißt zuerst „Weisung, Unterricht“. Der Talmud (Joma 28b) hört in der Mehrzahl zwei Lehren, die schriftliche und die mündliche. Awraham habe also die ganze Tora schon gehalten.
 
 Schlagworte: Tora · Gleiche Wurzel
@@ -180,7 +180,7 @@ Schlagworte: Infinitivus absolutus · Stil
 
 - **„Viel Gesinde“** (awudda rabba, עֲבֻדָּה רַבָּה): Von „dienen, arbeiten“ (awad). Das Wort steht nur hier und in Ijob 1,3, beide Male in einer Liste von Reichtum. HALOT versteht „Dienerschaft, Sklaven“. Die Wurzel lässt auch an die *Arbeit* denken. Raschi zur Stelle: „viel Betrieb“.
 - **Übersetzungen:** „Gesinde“: Zunz-Bibel, Goldschmidt. „Ackerbau“: Mendelssohn, Hirsch. „Gewerke“: Philippson. Arbeitstiere, „Werkvieh“: Buber-Rosenzweig.
-- **„Sie beneideten ihn“** (wajekan'u, וַיְקַנְאוּ): Hier mit direktem Objekt. In 30,1 und 37,11 steht *be-*.
+- **„Sie beneideten ihn“** (wajekan'u, וַיְקַנְאוּ): Hier mit direktem Objekt. In 30,1 und 37,11 steht *be-*. I. S. Reggio (bei Daʿat Mikra) unterscheidet: Mit *be-* eifert man jemandem nach, ohne ihm Böses zu wünschen. Mit direktem Objekt ist der Neid feindselig. Zu Josefs Brüdern in 37,11 passt das schlecht.
 
 Schlagworte: Seltene Wörter
 

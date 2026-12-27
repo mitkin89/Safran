@@ -138,7 +138,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Ein Volk und eine Versammlung von Völkern“** (goj u-kehal gojim, גּוֹי וּקְהַל גּוֹיִם): Zwei Subjekte, aber das Verb steht in der Einzahl. *Kahal* ist eine versammelte Menge. **Gemeint sind entweder ein Volk *und* weitere Völker oder ein einziges Volk aus vielen Teilen.** Viele denken an die Stämme Jisraels.
+- **„Ein Volk und eine Versammlung von Völkern“** (goj u-kehal gojim, גּוֹי וּקְהַל גּוֹיִם): Zwei Subjekte, aber das Verb steht in der Einzahl. *Kahal* ist eine versammelte Menge. **Gemeint sind entweder ein Volk *und* weitere Völker oder ein einziges Volk aus vielen Teilen.** Viele denken an die Stämme Jisraels. Luzzatto begründet das: Ein Stamm heißt *goj*, weil er in eigenem Gebiet lebt.
 - **Übersetzungen:** Ein Volk, *das* eine Versammlung ist: Hirsch („und zwar eine Versammlung von Völkern“), ähnlich Buber-Rosenzweig („Stamm, Versammlung von Stämmen“). Volk und Völker nebeneinander: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Versammlung von *Stämmen*“ hat auch Targum Onkelos.
 - **„Aus deinen Lenden“** (me-chalazecha, מֵחֲלָצֶיךָ): Eine Zweizahl, denn es sind zwei Hüften. Das Bild steht für leibliche Nachkommen. In 17,6 hieß es nur „aus dir“.
 
@@ -199,7 +199,7 @@ Schlagworte: Raschi
 
 **Für Fortgeschrittene**
 
-- **„Eine Strecke Land“** (kiwrat ha-arez, כִּבְרַת־הָאָרֶץ): Das Wort steht nur noch in 48,7 und 2 Könige 5,19. Wie lang die Strecke war, weiß man nicht. Raschi zur Stelle hält das Wort für ein festes Wegmaß, etwa eine Parasange (gut fünf Kilometer) oder mehr. Eine Parasange nennt auch die Peschitta. HALOT versteht nur „eine gute Strecke“.
+- **„Eine Strecke Land“** (kiwrat ha-arez, כִּבְרַת־הָאָרֶץ): Das Wort steht nur noch in 48,7 und 2 Könige 5,19. Wie lang die Strecke war, weiß man nicht. Raschi zur Stelle hält das Wort für ein festes Wegmaß, etwa eine Parasange (gut fünf Kilometer) oder mehr. Eine Parasange nennt auch die Peschitta. HALOT versteht nur „eine gute Strecke“. Luzzatto und Sarna schließen aus 2 Könige 5,19 auf einen kurzen Weg: So weit eilt Gechasi dort dem Naaman nach.
 - **„Rachel gebar“ vor der Geburt:** „Und sie gebar“ (watteled, וַתֵּלֶד) meint hier das Einsetzen der Wehen. Das Kind kommt erst in den nächsten Versen.
 
 Schlagworte: Seltene Wörter

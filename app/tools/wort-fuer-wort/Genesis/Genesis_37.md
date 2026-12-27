@@ -145,7 +145,7 @@ Schlagworte: Frage · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ meint hier „im Gedächtnis behalten“.
+- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ meint hier „im Gedächtnis behalten“. Luzzatto versteht: Er wartete ab.
 - **„Die Sache“ oder „das Wort“** (ha-dawar, הַדָּבָר): Beides ist möglich. Merkt sich Jaakow den Traum oder das, was gesagt wurde?
 - **Übersetzungen:** „Die Sache“: Zunz-Bibel, Hirsch, Goldschmidt. „Das Wort“: Philippson, ähnlich Buber-Rosenzweig („die Rede“).
 
@@ -373,7 +373,7 @@ Schlagworte: Jussiv · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Wer verkaufte Josef?** Zuletzt genannt sind „midjanitische Männer, Händler“ (אֲנָשִׁים מִדְיָנִים סֹחֲרִים). Danach steht nur „sie zogen“ und „sie verkauften“. Nach der Wortfolge waren es die Midjaniter. So versteht es Raschbam zur Stelle. Nach dem Plan in Vers 27 waren es die Brüder, und so sagt es Josef in 45,4. Der Satz selbst nennt das Subjekt nicht neu. **Davon hängt ab, ob die Brüder den Verkauf ausführten oder ihnen andere zuvorkamen.**
+- **Wer verkaufte Josef?** Zuletzt genannt sind „midjanitische Männer, Händler“ (אֲנָשִׁים מִדְיָנִים סֹחֲרִים). Danach steht nur „sie zogen“ und „sie verkauften“. Nach der Wortfolge waren es die Midjaniter. So versteht es Raschbam zur Stelle. Nach dem Plan in Vers 27 waren es die Brüder, und so sagt es Josef in 45,4. Der Satz selbst nennt das Subjekt nicht neu. Schon Ibn Esra hielt Midjaniter und Jischmaeliten für dieselben Leute, denn Richter 8,24 nennt Midjaniter „Jischmaeliten“. Sarna folgert: Das eine ist der Name des Volkes, das andere eher der Beruf des wandernden Händlers. **Davon hängt ab, ob die Brüder den Verkauf ausführten oder ihnen andere zuvorkamen.**
 - **Übersetzungen:** Die Midjaniter: Hirsch, Goldschmidt, wohl auch Buber-Rosenzweig („Derweil schritten Männer vorbei“). Offen wie im Hebräischen: Mendelssohn, Zunz-Bibel, Philippson. Nach Raschi zur Stelle zogen Jaakows Söhne ihn heraus.
 
 Schlagworte: Übersetzungsfrage · Subjekt

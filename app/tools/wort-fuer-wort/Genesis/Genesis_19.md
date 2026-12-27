@@ -136,7 +136,7 @@ Schlagworte: Vergleich · Wiederaufnahme
 
 **Für Fortgeschrittene**
 
-- **Volle Blindheit oder Blendung?** HALOT leitet das Wort von „Licht“ (נור) ab. Eigentlich hieße es „Erhellung“, als beschönigender Ausdruck. Hier versteht HALOT „Blendung, Täuschung“. Waltke denkt an getrübtes Sehen (S. 121), Joüon an eine Art Blindheit mit falschem Sehen (S. 471). Dazu passt, dass die Männer weiter nach dem Eingang suchen.
+- **Volle Blindheit oder Blendung?** HALOT leitet das Wort von „Licht“ (נור) ab. Eigentlich hieße es „Erhellung“, als beschönigender Ausdruck. Hier versteht HALOT „Blendung, Täuschung“. Waltke denkt an getrübtes Sehen (S. 121), Joüon an eine Art Blindheit mit falschem Sehen (S. 471). Sarna denkt an einen plötzlichen grellen Lichtblitz, Luzzatto versuchsweise an eine Augenkrankheit, bei der man kein Licht erträgt. Zur Blendung passt, dass die Männer weiter nach dem Eingang suchen.
 - **Übersetzungen:** „Blindheit“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Blendung“: Goldschmidt, Buber-Rosenzweig.
 - **„Mit *der* Blindheit“:** Der Artikel steht auch bei Zuständen und Gebrechen (Gesenius § 126n, Merwe S. 219).
 - **„Sie mühten sich ab“** (wajil'u, וַיִּלְאוּ): Sie wurden müde und fanden ihn doch nicht.
@@ -190,7 +190,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt. Targum Onkelos hört ein Lob: die Töchter, die sich als *treu* erwiesen haben.
+- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt. Luzzatto verneint das: Nach den Akzenten gehört der Zusatz auch zur *Frau*, nicht nur zu den Töchtern. Targum Onkelos hört ein Lob: die Töchter, die sich als *treu* erwiesen haben.
 - **„Durch die Schuld“ oder „durch die Strafe der Stadt“** (awon, עֲוֹן): Das Wort meint beides, wie bei Kajin in 4,13.
 - **Übersetzungen:** Die Tat („Sünde“, „Schuld“, „Verfehlung“): Mendelssohn, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Folge („Strafe“): Zunz-Bibel.
 

@@ -155,7 +155,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Und Dina, seine Tochter“** (we-et dina, וְאֵת דִּינָה): Das Objektzeichen *et* zeigt, dass sie noch zu „sie gebar“ gehört.
-- **Die Summe 33:** Die Verse 9 bis 14 nennen mit Er und Onan genau 33 Namen, ohne Dina. Lässt man die beiden Toten weg und zählt Dina mit, sind es 32. Raschi zur Stelle ergänzt dann Jochewed, die Tochter Lewis, die beim Einzug nach Ägypten geboren wurde. **Davon hängt ab, wen die Zahl meint: alle Genannten oder nur die, die wirklich ankamen.**
+- **Die Summe 33:** Die Verse 9 bis 14 nennen mit Er und Onan genau 33 Namen, ohne Dina. Lässt man die beiden Toten weg und zählt Dina mit, sind es 32. Raschi zur Stelle ergänzt dann Jochewed, die Tochter Lewis, die beim Einzug nach Ägypten geboren wurde. Ibn Esra, Luzzatto und Daʿat Mikra zählen Jaakow mit. Sarna wendet ein: Der Satz spricht von *Leas* Kindern. **Davon hängt ab, wen die Zahl meint: alle Genannten oder nur die, die wirklich ankamen.**
 
 Schlagworte: Zahlen
 

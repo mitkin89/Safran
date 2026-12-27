@@ -119,7 +119,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Fortgeschrittene**
 
 - **„Die ihm gehört“** (ascher lo, אֲשֶׁר־לוֹ): Nach einem Ortsnamen steht der Besitzer gern nicht direkt daneben. Dafür dient dieser Nebensatz (Joüon S. 446).
-- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“. HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
+- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“. Luzzatto und Daʿat Mikra verstehen einen Namen, und zwar den der *Gegend* (siehe Vers 17). HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
 - **Nur die Höhle:** Awraham bittet um die Höhle „am *Rand* seines Feldes“. Vom Feld selbst spricht erst Efron.
 
 Schlagworte: Namen · Preis

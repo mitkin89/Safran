@@ -122,7 +122,7 @@ Schlagworte: Wortstellung · Zitat
 **Für Fortgeschrittene**
 
 - **Zwei Flüsse?** Die Endung *-ajim* sieht wie eine Zweizahl aus. HALOT versteht das Land im großen Bogen des Eufrat, bis zum Fluss Chabur. Targum Onkelos sagt „Aram am Eufrat“. Buber-Rosenzweig bleiben bei zwei Strömen: „Zwiestromland“. „Aram“ braucht den Zusatz, weil es mehrere Gebiete dieses Namens gibt (Joüon S. 451).
-- **„Allerlei Gut“** (kol tuw, כָל־טוּב): „Alles Gut seines Herrn“ oder „allerlei Kostbarkeiten“. HALOT wählt das Zweite.
+- **„Allerlei Gut“** (kol tuw, כָל־טוּב): „Alles Gut seines Herrn“ oder „allerlei Kostbarkeiten“. HALOT wählt das Zweite. Luzzatto begründet es: *Tuw* ist nicht der Besitz überhaupt, sondern das Erlesene.
 - **Übersetzungen:** „*Allerlei*“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („allerart Gut“). „*Von allen* Gütern“: Mendelssohn. „*Alles beste*“: Hirsch.
 
 ## Genesis 24,11
@@ -469,7 +469,7 @@ Schlagworte: Ketiv und Qere · Passiv
 
 **Für Fortgeschrittene**
 
-- **„Vielleicht“ ohne Waw** (ulaj, אֻלַי): In Vers 5 steht das Wort mit Waw. So kurz geschrieben ist es nur hier im ganzen Tanach, das vermerkt auch die Masora (Vatikan, hebr. Hs. 14). Ohne Waw könnte man auch *elaj* lesen, „zu mir“. Raschi zur Stelle (nach Bereschit Rabba) hört darin einen stillen Wunsch des Knechts: Jizchak möge *seine* Tochter nehmen.
+- **„Vielleicht“ ohne Waw** (ulaj, אֻלַי): In Vers 5 steht das Wort mit Waw. So kurz geschrieben ist es nur hier im ganzen Tanach, das vermerkt auch die Masora (Vatikan, hebr. Hs. 14). Ohne Waw könnte man auch *elaj* lesen, „zu mir“. Raschi zur Stelle (nach Bereschit Rabba) hört darin einen stillen Wunsch des Knechts: Jizchak möge *seine* Tochter nehmen. Der Gaon von Wilna (bei Daʿat Mikra) stützt das: Wer etwas fürchtet, sagt *pen*, „damit nicht“. *Ulaj* sagt, wer es wünscht, wie in 16,2. In 27,12 steht *ulaj* aber auch bei einer Sorge.
 - **Was der Knecht verschweigt:** Seine Frage, ob er Jizchak zurückbringen solle, und Awrahams zweimaliges Verbot fehlen im ganzen Bericht.
 
 Schlagworte: Schreibung · Nacherzählung
@@ -654,7 +654,7 @@ Schlagworte: Nacherzählung · Reihenfolge
 
 **Für Fortgeschrittene**
 
-- **„Einige Tage oder zehn“** (jamim o assor, יָמִים אוֹ עָשׂוֹר): Die bloße Mehrzahl kann „ein paar“ heißen (Gesenius § 139h, Joüon S. 512, Waltke S. 654). Raschi zur Stelle versteht *jamim* als „ein Jahr“ und *assor* als zehn Monate. **Davon hängt ab, ob die Familie um ein paar Tage bittet oder um eine lange Frist.** Der samaritanische Text hat „Tage oder einen Monat“, ähnlich wohl die Peschitta.
+- **„Einige Tage oder zehn“** (jamim o assor, יָמִים אוֹ עָשׂוֹר): Die bloße Mehrzahl kann „ein paar“ heißen (Gesenius § 139h, Joüon S. 512, Waltke S. 654). Raschi zur Stelle versteht *jamim* als „ein Jahr“ und *assor* als zehn Monate. Für „ein Jahr“ verweisen Luzzatto und Daʿat Mikra auf Levitikus 25,29, wo „Tage“ dasselbe heißt. **Davon hängt ab, ob die Familie um ein paar Tage bittet oder um eine lange Frist.** Der samaritanische Text hat „Tage oder einen Monat“, ähnlich wohl die Peschitta.
 - **Übersetzungen:** „Ein *Jahr* oder zehn *Monate*“: Targum Onkelos, Mendelssohn, Philippson, Hirsch, ähnlich Zunz-Bibel. „Ein *Jahr* oder ein Zehend“: Goldschmidt. „Ein paar *Tage*“: Buber-Rosenzweig. HALOT schwankt zwischen „mindestens zehn Tagen“ und einer längeren Frist.
 - **„Dann mag sie gehen“ oder „dann magst du gehen“** (telech, תֵּלֵךְ): Beide Formen lauten gleich. Die sechs deutschen Übersetzer verstehen alle „sie“.
 
@@ -751,7 +751,7 @@ Schlagworte: Segen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta. Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. **Davon hängt ab, ob Jizchak spazieren geht, nachdenkt oder betet.**
+- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta. Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. Raschbam denkt ans Pflanzen: Jizchak suchte seine Arbeiter auf (angeführt bei Daʿat Mikra). **Davon hängt ab, ob Jizchak spazieren geht, nach der Arbeit sieht, nachdenkt oder betet.**
 - **Übersetzungen:** „Umhergehen“: Mendelssohn („sich erging“), Peschitta, HALOT. „Sinnen“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig, ähnlich Zunz-Bibel („seinen Gedanken nachzuhangen“). „Beten“: Targum Onkelos, ebenso Raschi zur Stelle.
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Wir sehen mit Jizchaks Augen (vgl. Joüon S. 427).
 

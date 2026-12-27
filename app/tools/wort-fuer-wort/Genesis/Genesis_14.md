@@ -162,7 +162,7 @@ Schlagworte: Verdopplung · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“. Auch Raschi zur Stelle erklärt: Er kam von jenseits des Stromes.
+- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“. Auch Raschi zur Stelle erklärt: Er kam von jenseits des Stromes. Daʿat Mikra versteht „Nachkomme Ewers“ (10,21).
 - **„Bundesgenossen“** (baale werit, בַּעֲלֵי בְרִית): „Herren, Besitzer eines Bundes“ (Gesenius § 128u, Waltke S. 150).
 
 **Für Fortgeschrittene**
@@ -266,7 +266,7 @@ Schlagworte: Übersetzungsfrage · Artikel
 **Für Fortgeschrittene**
 
 - **„Er hat ausgeliefert“** (miggen, מִגֵּן): Ein seltenes Verb, nur dreimal im Tanach. Es klingt wie „Schild“ (magen), das Wort aus 15,1.
-- **Wer gab wem?** (wajitten lo, וַיִּתֶּן־לוֹ): „Er gab ihm“ nennt keinen Namen. Bis dahin war Malki-Zedek das Subjekt. Meist versteht man Awram als Geber, denn der Zehnte geht an einen Priester. So Raschi zur Stelle. Mendelssohn setzt den Namen ein: „Da gab ihm Abram“. Die anderen lassen es bei „er“. **Davon hängt ab, wer hier wen anerkennt. Die Grammatik allein entscheidet es nicht.**
+- **Wer gab wem?** (wajitten lo, וַיִּתֶּן־לוֹ): „Er gab ihm“ nennt keinen Namen. Bis dahin war Malki-Zedek das Subjekt. Meist versteht man Awram als Geber, denn der Zehnte geht an einen Priester. So Raschi zur Stelle. Josef Kimchi versteht es umgekehrt, und sein Sohn Radak stimmt ihm zu: Malki-Zedek gibt. Awram könne nicht verschenken, was er selbst nicht nehmen will (Vers 23). Mendelssohn setzt den Namen ein: „Da gab ihm Abram“. Die anderen lassen es bei „er“. **Davon hängt ab, wer hier wen anerkennt. Die Grammatik allein entscheidet es nicht.**
 
 Schlagworte: Übersetzungsfrage · Seltene Wörter
 

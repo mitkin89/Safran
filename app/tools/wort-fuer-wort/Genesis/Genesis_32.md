@@ -60,7 +60,7 @@ Schlagworte: Namen · Leitwort
 **Für Fortgeschrittene**
 
 - **„Ich blieb bis jetzt“** (wa'echar, וָאֵחַר): Zusammengezogen aus einer längeren Form mit zwei Alef (Gesenius § 68f, Joüon S. 176).
-- **„Meinem Herrn, Esaw“:** Gehören diese Worte zum Auftrag oder schon zur Botschaft? **Davon hängt ab, ob Jaakow nur vor seinen Boten so spricht oder ob Esaw die Anrede hören soll.** In Vers 6 steht „mein Herr“ sicher in der Botschaft. Alle sechs deutschen Übersetzungen ziehen die Worte zum Auftrag, ebenso der Targum Onkelos.
+- **„Meinem Herrn, Esaw“:** Gehören diese Worte zum Auftrag oder schon zur Botschaft? Alter und Sarna ziehen sie zur Botschaft, denn so beginnen altorientalische Briefe. **Davon hängt ab, ob Jaakow nur vor seinen Boten so spricht oder ob Esaw die Anrede hören soll.** In Vers 6 steht „mein Herr“ sicher in der Botschaft. Alle sechs deutschen Übersetzungen ziehen die Worte zum Auftrag, ebenso der Targum Onkelos.
 - **Was Raschi in *garti* hört:** Jaakow sagt damit: Ich bin nur ein Fremder geblieben. Der Segen „Sei Herr über deine Brüder“ (27,29) hat sich nicht erfüllt, du musst mich nicht hassen. Daneben liest Raschi das Wort als Zahl 613, die Zahl der Gebote.
 
 Schlagworte: Höflichkeit · Übersetzungsfrage
@@ -317,8 +317,9 @@ Schlagworte: Wortspiel · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er rang“** (waje'awek, וַיֵּאָבֵק): Dieses Verb steht im Tanach nur hier und in Vers 26. Die Herkunft ist umstritten. Raschi zur Stelle nennt „Staub“ (awak), der beim Kampf aufwirbelt, und zieht selbst „sich verknoten, umschlingen“ vor. Zu Raschi passt HALOT: Es vergleicht vorsichtig ein aramäisches Verb für „verflechten“.
+- **„Er rang“** (waje'awek, וַיֵּאָבֵק): Dieses Verb steht im Tanach nur hier und in Vers 26. Die Herkunft ist umstritten. Raschi zur Stelle nennt „Staub“ (awak), der beim Kampf aufwirbelt, und zieht selbst „sich verknoten, umschlingen“ vor. Zu Raschi passt HALOT: Es vergleicht vorsichtig ein aramäisches Verb für „verflechten“. Luzzatto neigt zu „umfassen“ (chawak, חבק).
 - **Das Subjekt kommt spät:** „Es rang *ein Mann* mit ihm“: Der Fremde beginnt. Woher er kommt, bleibt offen.
+- **„Bis zum Aufgang der Morgenröte“** (ad alot, עַד עֲלוֹת): Luzzatto versteht *ad* hier nicht als „bis“. Der Kampf beginne erst kurz vor Tagesanbruch.
 
 Schlagworte: Seltene Wörter · Wortspiel
 
@@ -332,8 +333,8 @@ Schlagworte: Seltene Wörter · Wortspiel
 **Für Fortgeschrittene**
 
 - **Wer ist „er“?** Bis zur Mitte des Verses stehen nur Fürwörter. Erst „die Hüftpfanne *Jaakows*“ macht klar, dass der Mann nicht siegte und deshalb an die Hüfte griff.
-- **Übersetzungen zu „er berührte“** (wajigga, וַיִּגַּע): Das Verb reicht von „berühren“ bis „schlagen“. „Er griff“ oder „rührte an“: Mendelssohn, Hirsch, Buber-Rosenzweig, ähnlich Targum Onkelos. „Er stieß“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich HALOT. **Davon hängt ab, ob ihn ein Schlag verletzt oder eine bloße Berührung.**
-- **„Sie verrenkte sich“** (watteka, וַתֵּקַע): Von יקע, „sich ausrenken, sich lösen“. In Jeremia 6,8 heißt dasselbe Verb „sich innerlich abwenden“.
+- **Übersetzungen zu „er berührte“** (wajigga, וַיִּגַּע): Das Verb reicht von „berühren“ bis „schlagen“. „Er griff“ oder „rührte an“: Mendelssohn, Hirsch, Buber-Rosenzweig, ähnlich Targum Onkelos. „Er stieß“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich HALOT. Alter und Luzzatto bestehen auf der bloßen Berührung. Sarna denkt an einen kräftigen Hieb. **Davon hängt ab, ob ihn ein Schlag verletzt oder eine bloße Berührung.**
+- **„Sie verrenkte sich“** (watteka, וַתֵּקַע): Von יקע, „sich ausrenken, sich lösen“. In Jeremia 6,8 heißt dasselbe Verb „sich innerlich abwenden“. Sarna denkt nur an eine Zerrung: Mit ausgerenkter Hüfte könnte Jaakow nicht einmal hinken.
 
 ## Genesis 32,27
 
@@ -366,7 +367,7 @@ Schlagworte: Seltene Wörter · Wortspiel
 **Für Fortgeschrittene**
 
 - **Ein seltenes Verb** (sara, שׂרה): Es steht nur hier und in Hosea 12,4, wieder von Jaakow.
-- **Wer streitet?** Nach dem Vers ist es Jaakow. In Namen dieser Art kann aber *El* das Subjekt sein: „Gott streitet“. HALOT nennt auch diese Erklärung und dazu eine Ableitung von „herrschen“.
+- **Wer streitet?** Nach dem Vers ist es Jaakow. In Namen dieser Art kann aber *El* das Subjekt sein: „Gott streitet“. HALOT nennt auch diese Erklärung und dazu eine Ableitung von „herrschen“. Sarna lässt den Ursprung offen, denn kein anderer biblischer Name ist genau so gebaut.
 - **Übersetzungen zu „sarita“:** „Gerungen“ oder „gekämpft“: Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Um den *Vorrang*“ gestritten: Mendelssohn, Zunz-Bibel. „Der *Überragende* geworden“: Hirsch, ähnlich Targum Onkelos und die Peschitta. Sie denken wohl an eine Wurzel für „herrschen, Fürst sein“.
 - **„Mit Gott“ oder „mit göttlichen Wesen“?** (elohim, אֱלֹהִים): Die Form erlaubt beides. **Davon hängt ab, ob der Vers den „Mann“ mit Gott gleichsetzt oder in ihm einen Engel sieht.** Hosea 12,5 spricht von einem „Boten“.
 - **Übersetzungen:** „Mit Gott“: Philippson, Goldschmidt. „Mit göttlichen Wesen“: Mendelssohn, Zunz-Bibel. „Mit Gottheit“: Buber-Rosenzweig. „Mit einem *Engel*“: Peschitta.
@@ -417,7 +418,7 @@ Schlagworte: Leitwort · Namen
 
 **Für Anfänger**
 
-- **„Sehne der Hüfte“** (gid ha-nasche, גִּיד הַנָּשֶׁה): Meist versteht man den Ischiasnerv, so auch HALOT. Raschi zur Stelle erklärt *nasche* als „herausgesprungen“: Die Sehne sprang von ihrem Platz. *Nasche* steht im Tanach nur in diesem Vers.
+- **„Sehne der Hüfte“** (gid ha-nasche, גִּיד הַנָּשֶׁה): Meist versteht man den Ischiasnerv, so auch HALOT. Raschi zur Stelle erklärt *nasche* als „herausgesprungen“: Die Sehne sprang von ihrem Platz. *Nasche* steht im Tanach nur in diesem Vers. Luzzatto erklärt es mit dem Verlust der Kraft.
 - **„Söhne Jisraels“** (wene jisrael, בְנֵי־יִשְׂרָאֵל): Hier zum ersten Mal in der Tora. Der neue Name wird gleich der Name des Volkes.
 
 **Für Fortgeschrittene**

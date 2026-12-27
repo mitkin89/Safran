@@ -377,7 +377,7 @@ Schlagworte: Jussiv · min
 - **Viele Fluchende, *ein* Verfluchter:** „Die dir fluchen“ (orerecha, אֹרְרֶיךָ) ist Mehrzahl, „verflucht“ (arur, אָרוּר) Einzahl: „*jeder*, der dir flucht, sei verflucht“. Ebenso beim Segen.
 - **Ungewohnte Reihenfolge:** Solche Wünsche beginnen meist mit „verflucht“ oder „gesegnet“. Hier steht die Person voran (Joüon S. 530, vgl. Waltke S. 134).
 - **Anklänge:** „Völker“ und „Nationen“ (le'ummim, לְאֻמִּים) nehmen 25,23 auf, der Schluss erinnert an 12,3.
-- **„Söhne deiner Mutter“:** Die Septuaginta hat „deines *Vaters*“, wie in 49,8 im Segen für Jehuda.
+- **„Söhne deiner Mutter“:** Die Septuaginta hat „deines *Vaters*“, wie in 49,8 im Segen für Jehuda. „Brüder“ und „Söhne der Mutter“ sind nach Sarna auch in Ugarit ein festes Paar. So erklärt er die Mehrzahl „Brüder“: Sie ist Dichtersprache.
 - **Übersetzungen zu „Herr“** (gewir, גְבִיר): Ein Herrscher: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch hört *gewer*, „Mann“: „werde aber ein Mann deinen Brüdern“.
 
 Schlagworte: Ketib und Qere · Kongruenz
@@ -515,7 +515,7 @@ Schlagworte: Wortstellung · Doppeltes Objekt
 
 **Für Fortgeschrittene**
 
-- **„*Von* den fetten Böden“ oder „*fern von* ihnen“?** (mischmanne, מִשְׁמַנֵּי): *Min* kann einen Teil nennen, wie in Vers 28, oder eine Trennung. HALOT lässt beides offen. **Davon hängt ab, ob Esaw einen Segen bekommt oder das Gegenteil.** Der Satz sagt nur „wird sein“. Ein „Gott gebe dir“ wie in Vers 28 fehlt.
+- **„*Von* den fetten Böden“ oder „*fern von* ihnen“?** (mischmanne, מִשְׁמַנֵּי): *Min* kann einen Teil nennen, wie in Vers 28, oder eine Trennung. HALOT lässt beides offen. Alter hört eine gute Zusage: Nach Vers 37 ist die Herrschaft vergeben, und das schließt fruchtbares Land nicht aus. Sarna hält den Spruch für bewusst doppeldeutig. **Davon hängt ab, ob Esaw einen Segen bekommt oder das Gegenteil.** Der Satz sagt nur „wird sein“. Ein „Gott gebe dir“ wie in Vers 28 fehlt.
 - **Übersetzungen:** Ein Segen, *mit* Fett und Tau: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Ein karges Land, *fern* davon: Goldschmidt („hinweg“), Buber-Rosenzweig („abseits“).
 - **„Von oben“** (me'al, מֵעָל): HALOT erkennt darin nicht die Präposition *al*, „auf“, sondern ein seltenes Nomen *al*, „Höhe“. So steht es auch in 49,25. Der samaritanische Text hat das gewöhnliche *mimma'al*.
 
@@ -530,7 +530,7 @@ Schlagworte: min · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Wenn du …“** (tarid, תָּרִיד): Ein seltenes, unsicheres Verb. HALOT versteht „sich losreißen“. Raschi zur Stelle versteht „klagen“ und vergleicht Psalm 55,3: Wenn Jisrael die Tora übertritt, hat Esaw Grund zur Klage. Der samaritanische Text hat ein anderes Verb, etwa „mächtig werden“. **Davon hängt ab, wodurch Esaw frei wird: durch eigene Kraft oder durch berechtigte Klage.**
+- **„Wenn du …“** (tarid, תָּרִיד): Ein seltenes, unsicheres Verb. HALOT versteht „sich losreißen“. Raschi zur Stelle versteht „klagen“ und vergleicht Psalm 55,3: Wenn Jisrael die Tora übertritt, hat Esaw Grund zur Klage. Der samaritanische Text hat ein anderes Verb, etwa „mächtig werden“. Daʿat Mikra versteht „fortziehen“ und verweist auf 36,6: Esaw verlässt Kenaan. **Davon hängt ab, wodurch Esaw frei wird: durch eigene Kraft, durch berechtigte Klage oder durch seinen Wegzug.**
 - **Übersetzungen:** Esaw wird *stark* oder wehrt sich: Zunz-Bibel („dich ausbreitest“), Philippson („empor dich wiegelst“), Goldschmidt („strebst du an“), Buber-Rosenzweig („dich schüttelst“). Er *leidet* genug: Mendelssohn. Er *ändert* sich: Hirsch („dich demütigest“), Peschitta („umkehrst“). *Jaakows Nachkommen* übertreten die Tora: Targum Onkelos.
 - **„Deinem Bruder wirst du dienen“:** Das Objekt steht vorn. Der Satz nimmt 25,23 auf: „Der Ältere wird dem Jüngeren dienen“.
 

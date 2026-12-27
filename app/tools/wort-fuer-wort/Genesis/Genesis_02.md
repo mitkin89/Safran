@@ -79,7 +79,7 @@ Schlagworte: Infinitiv · Schreibung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Von oben oder von unten?** HALOT leitet *ed* von einem akkadischen Wort für „Überschwemmung“ ab. Gemeint wäre hier ein Strom von Grundwasser. Septuaginta und Peschitta sagen „Quelle“. **Davon hängt ab, ob ein Nebel aufsteigt oder Wasser aus der Tiefe quillt.**
+- **Von oben oder von unten?** HALOT leitet *ed* von einem akkadischen Wort für „Überschwemmung“ ab. Gemeint wäre hier ein Strom von Grundwasser. Cassuto und Hendel denken an *Id*, in Mesopotamien der Name des göttlichen Stroms in der Tiefe. Septuaginta und Peschitta sagen „Quelle“. **Davon hängt ab, ob ein Nebel aufsteigt oder Wasser aus der Tiefe quillt.**
 - **Übersetzungen:** „Dunst“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Nebel“: Philippson. „Wolke“: Targum Onkelos.
 - **„Er *stieg auf*“, immer wieder** (jaale, יַעֲלֶה): Das Imperfekt schildert hier etwas Andauerndes in der Vergangenheit (Joüon § 113f, Gesenius § 107b, Waltke S. 503).
 - **„Und *tränkte*“** (wehischka, וְהִשְׁקָה): Perfekt mit „und“ setzt diese Dauer fort (Joüon S. 373, Waltke S. 527).
@@ -209,7 +209,7 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 **Für Fortgeschrittene**
 
 - **Dasselbe Muster, anderer Sinn:** In Vers 16 „dürfen“, hier „gewiss“ (Gesenius § 113n, Joüon § 123e). Was der Infinitiv betont, zeigt erst der Zusammenhang.
-- **„Am Tag, da du isst“** (be-jom acholcha, בְּיוֹם אֲכָלְךָ): Kann auch einfach „sobald“ oder „wenn“ heißen, wie in 2,4. Vgl. Waltke S. 511. **Davon hängt ab, wie wörtlich man „am selben Tag sterben“ nimmt.** HALOT erwähnt daneben den Vorschlag, „sterben“ hier als „*sterblich* werden“ zu verstehen.
+- **„Am Tag, da du isst“** (be-jom acholcha, בְּיוֹם אֲכָלְךָ): Kann auch einfach „sobald“ oder „wenn“ heißen, wie in 2,4. Vgl. Waltke S. 511. Hendel vergleicht 1 Könige 2,37: Mit denselben Worten droht dort König Schlomo. Eine solche Warnung habe nur Sinn, wenn die Strafe schnell folgt. **Davon hängt ab, wie wörtlich man „am selben Tag sterben“ nimmt.** HALOT erwähnt daneben den Vorschlag, „sterben“ hier als „*sterblich* werden“ zu verstehen.
 - **Übersetzungen:** „Sobald“: Mendelssohn. „Wenn“: Philippson („dafern“). „An dem *Tag*“: Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig.
 - **„Von ihm“ doppelt:** Der Baum steht vorn, und „von ihm“ nimmt ihn noch einmal auf. So bekommt er Gewicht.
 - **„Du“ oder „ihr“?** Im Hebräischen ergeht das Verbot an *einen*. Die Frau gibt es noch nicht. Die Septuaginta sagt hier „*ihr* sollt nicht essen“. In 3,3 gibt die Frau das Verbot ebenfalls mit „ihr“ wieder.
@@ -238,7 +238,7 @@ Schlagworte: Infinitivus absolutus · Verbot
 
 **Für Fortgeschrittene**
 
-- **„Er formte“ oder „er *hatte* geformt“?** Nach der Reihenfolge entstehen die Tiere erst nach dem Menschen, in Kapitel 1 davor. Manche übersetzen deshalb „er hatte geformt“. Joüon hält das für diese Verbform grammatisch sehr unregelmäßig (S. 362 Anm.). Der samaritanische Text hat „er formte *noch*“, wohl auch die Septuaginta. Das betont, dass die Tiere danach kommen.
+- **„Er formte“ oder „er *hatte* geformt“?** Nach der Reihenfolge entstehen die Tiere erst nach dem Menschen, in Kapitel 1 davor. Manche übersetzen deshalb „er hatte geformt“. Joüon hält das für diese Verbform grammatisch sehr unregelmäßig (S. 362 Anm.). Der samaritanische Text hat „er formte *noch*“, wohl auch die Septuaginta. Das betont, dass die Tiere danach kommen. Cassuto denkt an einzelne Tiere, die eigens für diese Begegnung geformt werden. Er stützt sich auf das Vieh: In Vers 19 fehlt es, in Vers 20 steht es an erster Stelle. Es lebte also schon beim Menschen.
 - **Übersetzungen:** „Er *hatte* gebildet“: Zunz-Bibel, Philippson. „Er bildete“: Mendelssohn, Goldschmidt, Buber-Rosenzweig. „Er trieb zusammen“: Hirsch. Ähnlich ein Midrasch, den Raschi zur Stelle anführt. Er verbindet *wajizer* mit einem Verb für „belagern“: Gott unterstellte die Tiere dem Menschen.
 - **„Er brachte“, aber wen?** „Sie“ fehlt im Hebräischen. Ein Objekt, das schon genannt ist, kann wegfallen (Joüon § 146i).
 - **„Ihm“ für viele Tiere:** Die Einzahl meint jedes einzelne (Gesenius § 145m).
@@ -281,7 +281,7 @@ Schlagworte: Infinitivus absolutus · Verbot
 
 **Für Anfänger**
 
-- **„Frau … Mann“** (ischa, אִשָּׁה; isch, אִישׁ): Ein Klangspiel. „Männin“ ist der Versuch, es im Deutschen nachzuahmen.
+- **„Frau … Mann“** (ischa, אִשָּׁה; isch, אִישׁ): Ein Klangspiel. „Männin“ ist der Versuch, es im Deutschen nachzuahmen. Verwandt sind die beiden Wörter nicht: Luzzatto, Cassuto und Sarna leiten sie von verschiedenen Wurzeln ab.
 - **„Diesmal“** (ha-paam, הַפַּעַם): Mit Artikel, wie „heute“ (ha-jom, „*der* Tag“).
 
 **Für Fortgeschrittene**

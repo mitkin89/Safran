@@ -254,7 +254,7 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
+- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Maultiere heißen sonst aber *peradim*. Luzzatto antwortet: *Jemim* seien die selteneren Maulesel aus Eselin und Pferdehengst. Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
 - **Übersetzungen:** „Maultiere“: Goldschmidt. „Sprudel“, also Quellen: Buber-Rosenzweig. Die Peschitta las „Wasser“ (המים). Das sind dieselben Buchstaben in anderer Folge. „Riesen“: Targum Onkelos, nah am samaritanischen Text. Unübersetzt bleibt das Wort bei Mendelssohn, Zunz-Bibel, Philippson und Hirsch.
 - **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen. So Hirsch und Buber-Rosenzweig. Raschi zur Stelle hält das „und“ für überzählig und nennt ähnliche Stellen. Im samaritanischen Text fehlt dieses erste „und“.
 
@@ -311,7 +311,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
-- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
+- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. Raschbam und Ibn Esra denken an Mosche als den König und vergleichen Deuteronomium 33,5. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
 - **Übersetzungen:** Ein König *über* Jisrael: Zunz-Bibel, Philippson, Hirsch. Ein König *unter* den Kindern Jisraels: Goldschmidt. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“).
 
 Schlagworte: Übersetzungsfrage · Infinitiv

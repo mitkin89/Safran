@@ -236,7 +236,7 @@ Schlagworte: Toledot
 
 **Für Anfänger**
 
-- **„Er betete“ und „er ließ sich erbitten“** (wajetar, וַיֶּעְתַּר; wajeater, וַיֵּעָתֶר): Dieselbe Wurzel עתר, einmal im Kal von Jizchak, einmal im Nifal vom EWIGEN. Bitte und Erhörung sind fast ein Wort.
+- **„Er betete“ und „er ließ sich erbitten“** (wajetar, וַיֶּעְתַּר; wajeater, וַיֵּעָתֶר): Dieselbe Wurzel עתר, einmal im Kal von Jizchak, einmal im Nifal vom EWIGEN. Bitte und Erhörung sind fast ein Wort. Luzzatto leitet das Verb vom aufsteigenden Rauch ab und vergleicht Psalm 141,2. Daʿat Mikra hört darin die Fülle: langes, dringendes Bitten.
 - **„Unfruchtbar“** (akara, עֲקָרָה): So hieß es in 11,30 auch von Sara.
 
 **Für Fortgeschrittene**
@@ -329,7 +329,7 @@ Schlagworte: Namen · Wortspiel · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Was heißt „tam“?** (תָּם): Die Wurzel meint „ganz, vollständig“. Von Menschen heißt es oft „redlich“, so bei Ijob (Ijob 1,1). Hier versteht HALOT „gesittet“, als Gegensatz zu Esaw, dem Mann der Wildnis. Raschi zur Stelle: einer, der sich nicht aufs Täuschen versteht. **Davon hängt ab, ob das Wort Jaakows Charakter lobt oder nur seine Lebensart beschreibt.**
+- **Was heißt „tam“?** (תָּם): Die Wurzel meint „ganz, vollständig“. Von Menschen heißt es oft „redlich“, so bei Ijob (Ijob 1,1). Hier versteht HALOT „gesittet“, als Gegensatz zu Esaw, dem Mann der Wildnis. Raschi zur Stelle: einer, der sich nicht aufs Täuschen versteht. Alter hört Ironie: *Akow* (עָקֹב), „krumm“, in Jeremia 17,9 klingt wie Jaakows Name und ist geradezu das Gegenteil von *tam*. **Davon hängt ab, ob das Wort Jaakows Charakter lobt oder nur seine Lebensart beschreibt.**
 - **Übersetzungen:** Ein Lob: Mendelssohn („frommer“), Targum Onkelos („vollkommen“), Hirsch („sich ganz hingebender“). Eine Lebensart: Zunz-Bibel, Philippson, Buber-Rosenzweig („schlichter“), Goldschmidt („friedlicher“).
 - **Dreimal „Mann“** (isch): Zweimal bei Esaw, einmal bei Jaakow. Beide werden mit derselben Art von Wendung vorgestellt, damit man sie vergleicht.
 
@@ -367,13 +367,13 @@ Schlagworte: Seltene Wörter
 
 **Für Anfänger**
 
-- **„Lass mich schlingen“** (hal'iteni, הַלְעִיטֵנִי): Das Verb steht im Tanach nur hier. Es ist derber als „gib mir zu essen“.
+- **„Lass mich schlingen“** (hal'iteni, הַלְעִיטֵנִי): Das Verb steht im Tanach nur hier. Es ist derber als „gib mir zu essen“. Sonst reden die Personen im Tanach gepflegt. Alter vermutet hier ein Wort der Umgangssprache.
 - **Übersetzungen:** „Schlingen“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Nur „kosten“: Mendelssohn, Targum Onkelos.
 - **„Edom“** (אֱדוֹם): Der Name wird mit „rot“ (adom, אָדֹם) erklärt.
 
 **Für Fortgeschrittene**
 
-- **„Das Rote, das Rote da“** (ha-adom ha-adom ha-se, הָאָדֹם הָאָדֹם הַזֶּה): Joüon versteht die Verdopplung als Steigerung: „dies sehr Rote“ (S. 491). Man kann auch Hast darin hören. Esaw nennt das Gericht nicht beim Namen, nur bei der Farbe.
+- **„Das Rote, das Rote da“** (ha-adom ha-adom ha-se, הָאָדֹם הָאָדֹם הַזֶּה): Joüon versteht die Verdopplung als Steigerung: „dies sehr Rote“ (S. 491). Man kann auch Hast darin hören. Esaw nennt das Gericht nicht beim Namen, nur bei der Farbe. Daʿat Mikra erwägt, in *na* (נָא) „halb roh“ mitzuhören wie in Exodus 12,9: Esaw will nicht warten, bis es gar ist.
 - **„Darum nannte man“** (kara, קָרָא): Ohne genanntes Subjekt, wie in 21,31. Hirsch versteht Esaw selbst als Subjekt: „nannte *er sich* Edom“.
 
 Schlagworte: Namen · Wortspiel · Seltene Wörter

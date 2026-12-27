@@ -10,8 +10,8 @@
 **Für Fortgeschrittene**
 
 - **„Im Anfang“ oder „Am Anfang, als …“?** Das Wort steht ohne Artikel: *be-*, nicht *ba-*.
-  - *Als ganzer Satz:* „Im Anfang schuf Gott …“. Feste Zeitangaben kommen oft ohne Artikel aus (Joüon § 137k).
-  - *Als Verbindung:* „Am Anfang von Gottes Schaffen …“. Dann hängt der Satz an „Anfang“ und die Hauptaussage kommt später (Joüon § 129p). Joüon weist darauf hin, dass schon Raschi so liest und Hosea 1,2 vergleicht.
+  - *Als ganzer Satz:* „Im Anfang schuf Gott …“. Feste Zeitangaben kommen oft ohne Artikel aus (Joüon § 137k). Cassuto stützt das mit der Wortstellung: Wäre Vers 1 nur ein Nebensatz, müsste „war“ in Vers 2 vor „die Erde“ stehen oder fehlen.
+  - *Als Verbindung:* „Am Anfang von Gottes Schaffen …“. Dann hängt der Satz an „Anfang“ und die Hauptaussage kommt später (Joüon § 129p). Joüon weist darauf hin, dass schon Raschi so liest und Hosea 1,2 vergleicht. Hendel nennt dazu Jesaja 29,1: „Stadt von: David lagerte“.
   - *Was die Form entscheidet:* Beide Lesungen sind möglich. **Davon hängt ab, ob Vers 1 ein eigener Satz ist oder zu Vers 2 oder 3 hinführt.**
 - **Übersetzungen:** Alle sechs deutschen Übersetzer machen einen eigenen Satz daraus. HALOT nennt beide Lesungen.
 - **Fünfmal im Tanach:** So oft zählt die Masora *bereschit* (London, Add. Ms. 15282). Die vier anderen Stellen stehen in Jeremia, zum Beispiel 27,1. Immer folgt dort ein Nomen: „am Anfang *der Regierung* des …“. Damit begründet Raschi seine Lesung: *Reschit* sei stets mit dem nächsten Wort verbunden.
@@ -33,7 +33,7 @@ Schlagworte: Artikel · Satzbau · Raschi
 
 - **Der Satz erzählt nicht, er beschreibt:** Zuerst kommt „die Erde“, dann das Verb. So führt das Hebräische einen Zustand ein (Waltke S. 129). „War“ (הָיְתָה) legt nur fest, dass es um die Vergangenheit geht (Gesenius § 141i, Joüon § 154m).
 - **„Schwebend“** (merachefet, מְרַחֶפֶת): Partizip, also ein andauerndes Geschehen. Im Piel gibt es das Verb nur noch in Deuteronomium 32,11, vom Adler über seinen Jungen. Danach verstehen viele „schweben“, andere nach dem Syrischen „brüten“. HALOT zieht hier „schweben“ vor. Raschi zur Stelle denkt an eine Taube über dem Nest.
-- **„Ruach“** (רוּחַ): Heißt „Wind“ und „Geist“. Die Grammatik lässt beides zu. HALOT führt „Geist Gottes“ an, erwägt aber auch „ein gewaltiger Wind“. „Gott“ würde dann nur steigern.
+- **„Ruach“** (רוּחַ): Heißt „Wind“ und „Geist“. Die Grammatik lässt beides zu. HALOT führt „Geist Gottes“ an, erwägt aber auch „ein gewaltiger Wind“. „Gott“ würde dann nur steigern. Sarna erinnert an den Wind, der in Exodus 14,21 das Wasser zurückdrängt. Cassuto wendet ein: Geschieden wird das Wasser erst später, allein durch Gottes Wort.
 - **Übersetzungen:** „Geist“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Odem“: Hirsch. „Braus“: Buber-Rosenzweig. Targum Onkelos sagt „*wehend*“ und denkt so eher an einen Wind, der von Gott kommt.
 - **„Tehom“ ohne Artikel:** Gesenius zählt das Wort zu den alten Ausdrücken, die wie Eigennamen behandelt werden (§ 125g). Verwandt ist akkadisch *tiamtu*, „Meer“. Die Masora zählt „Fläche der *tehom*“ zweimal (Vatikan, Urb. hebr. 1). Die zweite Stelle, Sprüche 8,27, erzählt ebenfalls von der Schöpfung.
 - **„Und“ mit langem a** (wa-wohu, וָבֹהוּ): So klingt „und“ gern bei Wortpaaren, wenn die Betonung direkt folgt (Gesenius § 104g, Joüon § 104d).
@@ -309,12 +309,12 @@ Schlagworte: Alte Formen · Stil
 **Für Fortgeschrittene**
 
 - **„*Lasst uns* einen Menschen machen“** (naase, נַעֲשֶׂה): Wer ist „uns“?
-  - Joüon und Gesenius: Gott berät sich mit sich selbst (Joüon § 114e, Gesenius § 124g Anm.).
-  - Gesenius nennt daneben die Deutung, dass die Engel eingeschlossen sind. So Raschi zur Stelle: Gott berät sich mit ihnen aus Bescheidenheit.
+  - Joüon und Gesenius: Gott berät sich mit sich selbst (Joüon § 114e, Gesenius § 124g Anm.). So auch Cassuto. Er vergleicht 2 Samuel 24,14, wo David erst „lasst uns fallen“ sagt und dann „ich“.
+  - Gesenius nennt daneben die Deutung, dass die Engel eingeschlossen sind. So Raschi zur Stelle: Gott berät sich mit ihnen aus Bescheidenheit. Hendel verweist auf Jesaja 6,8: „Wer wird für *uns* gehen?“
   - Ein „Wir“ der Majestät wie bei Königen kennt das Hebräische nach Joüon nicht (§ 114e Anm.).
-  - **In Vers 27 steht die Einzahl:** „*er* schuf … in *seinem* Bild“. Mehrere Schöpfer lassen sich aus der Form nicht ablesen. Darauf weist auch Raschi hin.
-- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h). Alle sechs deutschen Übersetzer sagen „in“. Hirsch versteht *zelem* dabei als „Hülle“ (siehe auch V. 27).
-- **„Und sie sollen herrschen“** (we-jirdu, וְיִרְדּוּ): Ein Wunsch nach einem Wunsch. Waltke übersetzt „und sie sollen herrschen“ (S. 654). Nach einer Absicht kann eine solche Form auch den Zweck angeben: „*damit* sie herrschen“.
+  - **In Vers 27 steht die Einzahl:** „*er* schuf … in *seinem* Bild“. Mehrere Schöpfer lassen sich aus der Form nicht ablesen.
+- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h). Alle sechs deutschen Übersetzer sagen „in“. Hirsch versteht *zelem* dabei als „Hülle“.
+- **„Und sie sollen herrschen“** (we-jirdu, וְיִרְדּוּ): Nach einer Absicht kann eine solche Form auch den Zweck angeben: „*damit* sie herrschen“.
 - **Übersetzungen:** „*Damit* sie herrschen“: Mendelssohn, Goldschmidt. „Sie *sollen* herrschen“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig.
 - **„Über die ganze Erde“** mitten unter den Tieren fällt auf. Die Peschitta hat dafür „über alle *Tiere* der Erde“.
 

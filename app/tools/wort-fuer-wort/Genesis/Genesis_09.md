@@ -83,7 +83,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Spiegelbild:** Vergießen, Blut, Mensch, dann Mensch, Blut, vergießen. Der zweite Teil dreht den ersten um. „Mensch“ steht zweimal in der Mitte.
-- **„*Durch* den Menschen“ oder „*für* den Menschen“?** (ba'adam, בָּאָדָם): Die Grammatiken verstehen „durch“ (Gesenius § 121f, Waltke S. 197, Merwe S. 340). *Be-* kann aber auch den Preis angeben: „um des Menschen willen“. **Davon hängt ab, ob der Vers Menschen das Richten überträgt oder nur den Wert des getöteten Menschen nennt.**
+- **„*Durch* den Menschen“ oder „*für* den Menschen“?** (ba'adam, בָּאָדָם): Die Grammatiken verstehen „durch“ (Gesenius § 121f, Waltke S. 197, Merwe S. 340). *Be-* kann aber auch den Preis angeben: „um des Menschen willen“. Hendel zieht das vor und vergleicht „Leben *für* Leben“ (Deuteronomium 19,21). Sein Grund: In Vers 5 fordert Gott selbst das Blut. **Davon hängt ab, ob der Vers Menschen das Richten überträgt oder nur den Wert des getöteten Menschen nennt.**
 - **Übersetzungen:** Alle sechs verglichenen deutschen Übersetzungen haben „durch“. Targum Onkelos denkt an ein Gericht: „mit Zeugen, nach dem Spruch der Richter“. Der Septuaginta fehlt das Wort. Dort heißt es: „Sein Blut wird *für sein Blut* vergossen“.
 - **„Denn im Bild Gottes“** (bezelem, בְּצֶלֶם): Der Satz begründet mit 1,27. Gott spricht dabei von sich in der dritten Person. Die Septuaginta gleicht wohl an: „*ich* habe den Menschen gemacht“.
 
@@ -263,7 +263,7 @@ Schlagworte: Nominalsatz · Namen
 
 **Für Fortgeschrittene**
 
-- **Was begann Noach?** (wajachel, וַיָּחֶל): Wörtlich „Noach begann, der Mann des Ackers, und pflanzte“. Entweder heißt das: Er begann, Landmann zu sein. Oder: Er, der Landmann, pflanzte als Erster einen Weinberg. **Davon hängt ab, ob der Ackerbau oder nur der Weinbau das Neue ist.** Nach 4,2 gab es Ackerbau schon vor der Flut.
+- **Was begann Noach?** (wajachel, וַיָּחֶל): Wörtlich „Noach begann, der Mann des Ackers, und pflanzte“. Entweder heißt das: Er begann, Landmann zu sein. Oder: Er, der Landmann, pflanzte als Erster einen Weinberg. Nach 4,2 gab es Ackerbau schon vor der Flut. Auch der Artikel spricht nach Hendel dagegen, dass Noach erst Landmann *wurde*. Cassuto bestreitet, dass „Mann des Ackers“ allein „Bauer“ heißen kann. Er versteht wie Raschi „Herr der Erde“. **Davon hängt ab, ob der Ackerbau oder nur der Weinbau das Neue ist.**
 - **Übersetzungen:** Er begann, Landmann zu sein: Philippson, Hirsch, Buber-Rosenzweig. Der Landmann begann zu pflanzen: Zunz-Bibel, Goldschmidt. Er war „der Erste, der einen Weinberg pflanzte“: Mendelssohn. Raschi zur Stelle hört in *wajachel* eine andere Bedeutung derselben Buchstaben, „entweihen“: Noach machte sich gemein, weil er zuerst Wein pflanzte.
 
 Schlagworte: Übersetzungsfrage
@@ -317,7 +317,7 @@ Schlagworte: Wortstellung · Stil
 **Für Fortgeschrittene**
 
 - **„Das, *was* ihm getan hatte“** (et ascher, אֵת אֲשֶׁר): Ein ganzer Nebensatz ist das Objekt (Waltke S. 180, Joüon S. 415).
-- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491). Alle sechs verglichenen deutschen Übersetzungen bleiben bei „jüngster“, ebenso HALOT. Raschi zur Stelle löst es anders: „klein“ heiße hier „untauglich, verachtet“. Er vergleicht Jeremia 49,15.
+- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491). Alle sechs verglichenen deutschen Übersetzungen bleiben bei „jüngster“, ebenso HALOT. Raschi zur Stelle löst es anders: „klein“ heiße hier „untauglich, verachtet“. Er vergleicht Jeremia 49,15. Cassuto hält Cham wirklich für den Jüngsten. Die übliche Reihe folge dem Klang, denn das Hebräische stellt gern kurze Wörter vor lange. Auch in 25,9 steht Jizchak vor dem älteren Jischmael.
 
 Schlagworte: Steigerung
 
@@ -359,7 +359,7 @@ Schlagworte: Segen · Dichtung
 **Für Fortgeschrittene**
 
 - **Kurzform ohne Hilfsvokal:** *Jaft* ist ein verkürztes Hifil, daher die harte Endung mit zwei Konsonanten (Gesenius § 75gg).
-- **Wer wohnt in den Zelten Schems?** (wejischkon, וְיִשְׁכֹּן): „*Er* wohne“ kann Jefet meinen, so übersetzt Waltke (S. 654). Es kann auch Gott meinen, das Subjekt davor. **Davon hängt ab, ob der Satz Jefet Gastrecht bei Schem gibt oder Gottes Gegenwart bei Schem ansagt.** Von derselben Wurzel kommt *mischkan*, das Wüstenheiligtum.
+- **Wer wohnt in den Zelten Schems?** (wejischkon, וְיִשְׁכֹּן): „*Er* wohne“ kann Jefet meinen, so übersetzt Waltke (S. 654). Es kann auch Gott meinen, das Subjekt davor. Ist Jefet gemeint, muss es nicht freundlich klingen: Hendel verweist auf Psalm 78,55, wo Jisrael in den Zelten vertriebener Völker wohnt. **Davon hängt ab, ob der Satz Jefet Gastrecht bei Schem gibt oder Gottes Gegenwart bei Schem ansagt.** Von derselben Wurzel kommt *mischkan*, das Wüstenheiligtum.
 - **Übersetzungen:** *Gott* wohnt bei Schem: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, ebenso Raschi zur Stelle. „*Er* wohne“, wohl Jefet: Philippson, Goldschmidt, Buber-Rosenzweig.
 
 Schlagworte: Wortspiel · Übersetzungsfrage

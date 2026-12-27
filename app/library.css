@@ -289,6 +289,8 @@ body.dock-open #tab-search { margin-right: calc(var(--dock-w, var(--cmt-w, 400px
 #cmtChips .chip { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: transparent; cursor: pointer; color: inherit; }
 #cmtChips .chip.on { background: color-mix(in srgb, var(--accent) 22%, transparent); border-color: var(--accent); font-weight: 600; }
 #cmtChips .chip.off { opacity: .45; cursor: default; }
+#cmtChips .chip.haspic { padding-inline-start: 3px; }
+#cmtChips .chip img.vpic { display: inline-block; width: 24px; height: 24px; max-width: none; border-radius: 50%; object-fit: cover; vertical-align: middle; margin: 1px 6px 1px 0; }
 .cmt { margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .cmt h4 { margin: 0 0 4px; font-size: 13px; color: var(--accent); cursor: pointer; }
 .cmt .ct { font-size: var(--cmt-fs, 14px); line-height: 1.55; margin: 3px 0; }
@@ -3837,13 +3839,21 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #vfBody .vfGo, #vfBody a.aref { cursor: pointer; color: var(--accent, #6aa0ff); }
 #vfBody .vfU { margin: 0 0 8px; line-height: 1.5; position: relative; }
 #vfBody .vfU.l1 { padding-inline-start: 1em; }
-#vfBody .vfU.l2 { padding-inline-start: 2.2em; }
+#vfBody .vfU.l2 { margin-inline-start: 1.1em; padding-inline-start: 1.4em; border-inline-start: 2px solid color-mix(in srgb, var(--accent, #6aa0ff) 35%, transparent); font-size: .94em; }
 #vfBody .vfU.l1::before { content: "•"; position: absolute; inset-inline-start: 0; }
-#vfBody .vfU.l2::before { content: "◦"; position: absolute; inset-inline-start: 1.2em; }
+#vfBody .vfU.l1::before, #vfBody .vfU.l2::before { color: var(--accent, #6aa0ff); }
+#vfBody .vfU.l2::before { content: "◦"; position: absolute; inset-inline-start: .45em; }
 #vfBody .vfU.ctx { color: var(--muted); }
 #vfBody .vfTag, #cmtBody .vfTag { font-size: 11px; padding: 0 6px; border: 1px solid var(--line); border-radius: 9px; background: none; color: var(--muted); cursor: pointer; }
 #cmtBody .vfCmtBar { margin: 2px 0 10px; line-height: 1.9; }
 #cmtBody .vfTag[aria-pressed="true"] { color: var(--accent, #6aa0ff); border-color: currentColor; font-weight: 600; }
+/* Punkt und Unterpunkt: hängender Einzug, gefüllter Punkt und Kreis; Unterpunkte kleiner und an einer Linie aufgereiht (Linie ohne Lücke, deshalb padding statt margin) */
+#cmtBody .vfSeg { display: block; }
+#cmtBody .vfSeg.l1 { padding: 5px 0 2px; padding-inline-start: 1.15em; }
+#cmtBody .vfSeg.l2 { margin-inline-start: 1.6em; padding: 3px 0; padding-inline-start: 1.35em; border-inline-start: 2px solid color-mix(in srgb, var(--accent, #6aa0ff) 35%, transparent); font-size: .94em; }
+#cmtBody .vfPt { position: relative; display: inline-block; width: 1.15em; margin-inline-start: -1.15em; text-indent: 0; white-space: pre; overflow: hidden; vertical-align: top; color: transparent; }
+#cmtBody .vfPt::before { content: ""; position: absolute; inset-inline-start: .15em; top: .55em; width: .42em; height: .42em; border-radius: 50%; background: var(--accent, #6aa0ff); }
+#cmtBody .l2 > .vfPt::before { box-sizing: border-box; background: none; border: 1.5px solid var(--accent, #6aa0ff); }
 #cmtBody [hidden] { display: none; }
 #vfBody .vfTag:hover, #cmtBody .vfTag:hover { color: var(--accent, #6aa0ff); border-color: currentColor; }
 /* Verweise auf altorientalische Texte und Bilder in Kommentaren (library-umwelt.js) */
@@ -3852,7 +3862,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #cmtBody a.umMore { text-decoration: none; }
 #cmtBody a.umMore::before { content: " " attr(data-l); font-size: .72em; vertical-align: super; color: var(--accent, #6aa0ff); }
 #cmtBody figure.vfBild { margin: 10px 0 14px; }
-#cmtBody figure.vfBild img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+#cmtBody figure.vfBild img { display: block; max-width: 100%; max-height: 480px; width: auto; height: auto; border-radius: 6px; }
 #cmtBody figure.vfBild figcaption { font-size: .88em; margin-top: 5px; }
 #cmtBody figure.vfBild small { display: block; color: var(--muted); }
 #cmtBody figure.vfBild a.anExt { color: inherit; text-decoration: underline; cursor: pointer; }

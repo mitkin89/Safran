@@ -85,7 +85,7 @@ Schlagworte: Seltene Wörter · Status constructus
 
 **Für Anfänger**
 
-- **„Einen Deuter“** (poter, פֹתֵר): Partizip von פתר. Das Verb steht nur in den Kapiteln 40 und 41, immer von Träumen.
+- **„Einen Deuter“** (poter, פֹתֵר): Partizip von פתר. Das Verb steht nur in den Kapiteln 40 und 41, immer von Träumen. Alter übersetzt lieber „lösen“: Das Verb meine das Entschlüsseln.
 - **„Erzählt doch“** (sapperu na, סַפְּרוּ־נָא): Piel von „zählen“ (ספר).
 
 **Für Fortgeschrittene**
@@ -198,13 +198,13 @@ Schlagworte: Infinitivus absolutus · Leitwort
 
 **Für Anfänger**
 
-- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen. Für „günstig“ sind HALOT und Buber-Rosenzweig („zum Guten“). Der Bäcker hofft auf eine ebenso günstige Deutung.
+- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen. Für „günstig“ sind HALOT und Buber-Rosenzweig („zum Guten“). Der Bäcker hofft auf eine ebenso günstige Deutung. „Günstig“ versteht auch Luzzatto. Raschbam denkt an „zutreffend“: Wahre Worte erkennt man als solche.
 - **„Körbe“** (salle, סַלֵּי): Mehrzahl von *sal*.
 
 **Für Fortgeschrittene**
 
 - **„Auch *ich*, in meinem Traum“** (af ani, אַף־אֲנִי): „Ich“ steht frei am Anfang, und der Satz geht mit „und siehe“ anders weiter (Joüon S. 552, Waltke S. 301). Der Bäcker schließt sich eilig an.
-- **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. HALOT vergleicht ein arabisches Wort für weißes Mehl. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
+- **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. HALOT vergleicht ein arabisches Wort für weißes Mehl. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. Luzzatto und Sarna nennen noch eine dritte Ableitung: Kuchen, auf Kohlen gebacken. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
 - **Übersetzungen:** Der Inhalt, weißes Brot: Zunz-Bibel, Philippson („Semmelkörbe“), Goldschmidt, Buber-Rosenzweig. Der Korb: Mendelssohn („geflochtene“), Hirsch („von vornehmem Ansehen“).
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage

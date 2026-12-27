@@ -2,14 +2,14 @@
 
 **Für Anfänger**
 
-- **„Geh dir!“** (lech lecha, לֶךְ־לְךָ): Befehl von „gehen“ mit einem kleinen „dir“. Dieselbe Wendung steht in 22,2, dort mit „und“ davor. Darauf weist auch die Masora hin (Vatikan, hebr. Hs. 14; siehe Karte „Das Lamed bei „geh dir““).
+- **„Geh dir!“** (lech lecha, לֶךְ־לְךָ): Befehl von „gehen“ mit einem kleinen „dir“. Dieselbe Wendung steht in 22,2, dort mit „und“ davor. Darauf weist auch die Masora hin (Vatikan, hebr. Hs. 14; siehe Karte „Das Lamed bei „geh dir““). Raschi zur Stelle hört „zu deinem Nutzen“. Cassuto lehnt das ab. Er vergleicht 21,16 und Exodus 18,27: Jemand löst sich von einer Gemeinschaft und geht allein.
 - **Übersetzungen:** Das „dir“ bleibt unübersetzt: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Für dich allein“: Hirsch. „Vor dich hin“: Buber-Rosenzweig.
 - **„Das ich dir zeigen werde“** (ar'ekka, אַרְאֶךָּ): Hifil von „sehen“: „sehen lassen“. Das „dir“ steckt in der Endung.
 
 **Für Fortgeschrittene**
 
 - **Dreimal „weg von“** (me-, mi-, מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ): Die Präposition wird vor jedem Glied wiederholt (Joüon S. 455). Der Kreis wird dabei enger: Land, Verwandtschaft, Vaterhaus.
-- **„Verwandtschaft“ oder „Geburtsort“?** (moledet): In 11,28 bedeutet „Land der *moledet*“ die Heimat. Hier steht das Wort allein neben „Land“. **Davon hängt ab, ob Awram einen Ort oder Menschen verlässt.**
+- **„Verwandtschaft“ oder „Geburtsort“?** (moledet): In 11,28 bedeutet „Land der *moledet*“ die Heimat. Hier steht das Wort allein neben „Land“. Alter versteht den Ort. Luzzatto belegt „Verwandtschaft“ mit Ester 2,10 und 8,6. **Davon hängt ab, ob Awram einen Ort oder Menschen verlässt.**
 - **Übersetzungen:** „Geburtsort“ oder „Geburtsstätte“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Verwandtschaft“: Buber-Rosenzweig, ebenso HALOT.
 - **„*Das* Land“:** Bestimmt, obwohl Awram es nicht kennt. Erst der Nebensatz sagt, welches gemeint ist, und auch er nennt keinen Namen.
 
@@ -27,7 +27,7 @@ Schlagworte: Lamed · Übersetzungsfrage
 - **Befehl und Folge:** Nach „Geh!“ schließen sich die Absichtsformen mit „und“ an. Sie sagen, was aus dem Gehen folgt (Joüon S. 353).
 - **„Und *sei* ein Segen!“** (wehje beracha, וֶהְיֵה בְּרָכָה): Der Form nach ein Befehl. Nach den Zusagen davor kann er deren Ergebnis nennen: „so dass du ein Segen wirst“ (Joüon S. 356). **Davon hängt ab, ob der Satz ein Auftrag oder ein Versprechen ist.**
 - **Übersetzungen:** Ein Befehl: Philippson, Hirsch, Buber-Rosenzweig („Werde ein Segen“). „Du *sollst* ein Segen sein“: Mendelssohn, Zunz-Bibel, Goldschmidt. Eine Folge, „so dass du ein Segen bist“: HALOT. „Du wirst gesegnet sein“: Targum Onkelos.
-- **Was heißt „ein Segen sein“?** HALOT versteht das Wort hier als Segensformel: Wer andere segnet, nennt dabei Awram. Septuaginta und Peschitta sagen einfach: „Du wirst *gesegnet* sein.“
+- **Was heißt „ein Segen sein“?** HALOT versteht das Wort hier als Segensformel: Wer andere segnet, nennt dabei Awram. So schon Ramban, dem Luzzatto und Cassuto folgen. Cassuto verweist auf Secharja 8,13, wo „ein Fluch sein“ und „ein Segen sein“ einander gegenüberstehen. Septuaginta und Peschitta sagen einfach: „Du wirst *gesegnet* sein.“
 
 Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
@@ -42,7 +42,7 @@ Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
 - **Viele und einer:** „Die dich segnen“ steht in der Mehrzahl, „wer dir flucht“ (mekallelcha, מְקַלֶּלְךָ) in der Einzahl. Der samaritanische Text hat beide Male die Mehrzahl.
 - **Zwei Wörter für „fluchen“:** Beim Menschen steht *killel*, von „leicht sein“, also auch „geringschätzen“. Bei Gott steht *arar* (אָאֹר), das Wort des Fluchs aus 3,14.
-- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta. HALOT versteht: Sie wünschen sich einen Segen, wie Awram ihn hat. Als Beleg dient 48,20: „Gott mache dich wie Efrajim und Menasche.“ Mit demselben Vers begründet es schon Raschi zur Stelle. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
+- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta. HALOT versteht: Sie wünschen sich einen Segen, wie Awram ihn hat. Als Beleg dient 48,20: „Gott mache dich wie Efrajim und Menasche.“ Mit demselben Vers begründet es schon Raschi zur Stelle. Luzzatto fügt einen Grund aus der Grammatik hinzu: Der Nifal habe ursprünglich „sich segnen“ bedeutet. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
 - **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Gesegnet werden“: Philippson, Hirsch.
 - **„In dir“** (becha, בְךָ): *Be-* kann „mit“, „durch“ oder „in“ heißen. Targum Onkelos sagt „um deinetwillen“.
 
@@ -85,7 +85,7 @@ Schlagworte: Kollektiver Singular · Übersetzungsfrage
 
 - **„Elon More“** (אֵלוֹן מוֹרֶה): *Elon* ist ein großer Baum. Manche übersetzen „Eiche“, andere „Terebinthe“. *More* ist hier ein Name. Das gleiche Wort heißt „Lehrer“, nach HALOT eigentlich „einer, der Orakel gibt“. Die Septuaginta hörte wohl „hoch sein“ (רום) heraus: „die hohe Eiche“.
 - **Übersetzungen:** Ein *Hain* More: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Ein *Baum* mit sprechendem Namen: Buber-Rosenzweig („Steineiche des Rechtweisers“). Die *Ebenen* von More: Targum Onkelos.
-- **„Und der Kenaani war *damals* im Land“** (as, אָז): Ein Satz ohne Verb, der den Hintergrund nennt. Das kleine Wort lässt zwei Deutungen zu: „damals schon“ oder „damals noch“. Raschi zur Stelle denkt an einen Vorgang: Die Kenaaniter waren gerade dabei, das Land zu erobern. **Davon hängt ab, ob der Satz sagt, dass das Land bereits bewohnt war, oder ob er auf eine spätere Zeit blickt, in der es anders ist.**
+- **„Und der Kenaani war *damals* im Land“** (as, אָז): Ein Satz ohne Verb, der den Hintergrund nennt. Das kleine Wort lässt zwei Deutungen zu: „damals schon“ oder „damals noch“. Raschi zur Stelle denkt an einen Vorgang: Die Kenaaniter waren gerade dabei, das Land zu erobern. Cassuto hört weder „schon“ noch „noch“: *As* heiße nur „zu jener Zeit“, wie in 2 Samuel 23,14. **Davon hängt ab, ob der Satz sagt, dass das Land bereits bewohnt war, oder ob er auf eine spätere Zeit blickt, in der es anders ist.**
 - **Übersetzungen:** „Damals *schon*“: Mendelssohn, Hirsch. „*Noch*“: Peschitta. Nur „damals“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Siehe auch 13,7.
 
 Schlagworte: Nominalsatz · Übersetzungsfrage
@@ -115,7 +115,7 @@ Schlagworte: Nifal · Partizip
 
 - **„Bet-El im Westen und Ai im Osten“:** Zwei kurze Sätze ohne Verb und ohne „und“ am Anfang. Sie beschreiben die Lage des Zeltes (Gesenius § 156c, Joüon S. 565).
 - **„Er brach auf“** (waja'tek, וַיַּעְתֵּק): Hifil von עתק. Als „aufbrechen, weiterziehen“ nur hier und in 26,22.
-- **„Er rief den Namen des EWIGEN an“** (wajikra beschem, וַיִּקְרָא בְּשֵׁם): Wie in 4,26. Wörtlich „er rief *mit* dem Namen“. Betet Awram, oder macht er den Namen anderen bekannt? **Davon hängt ab, ob er zu Gott spricht oder zu den Menschen.**
+- **„Er rief den Namen des EWIGEN an“** (wajikra beschem, וַיִּקְרָא בְּשֵׁם): Wie in 4,26. Wörtlich „er rief *mit* dem Namen“. Betet Awram, oder macht er den Namen anderen bekannt? Cassuto entscheidet sich für das Bekanntmachen. In Exodus 34,5 meint derselbe Ausdruck, dass Gottes Eigenschaften ausgerufen werden. **Davon hängt ab, ob er zu Gott spricht oder zu den Menschen.**
 - **Übersetzungen:** „Anrufen“ oder „beten“: Targum Onkelos, Zunz-Bibel, Philippson, ebenso HALOT. „Verkünden“ oder „ausrufen“: Goldschmidt, Buber-Rosenzweig („rief den NAMEN aus“). „Lehren“: Mendelssohn. „Im Namen“: Hirsch.
 
 ## Genesis 12,9

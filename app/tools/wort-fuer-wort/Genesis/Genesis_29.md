@@ -174,7 +174,7 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Was wird gefragt?** Wörtlich: „Bist du etwa mein Bruder und dienst mir umsonst?“ Die Frage betrifft nur den zweiten Teil: „Sollst du mir umsonst dienen, *weil* du mein Verwandter bist?“ (Joüon S. 576, Waltke S. 534, Gesenius § 112cc).
+- **Was wird gefragt?** Wörtlich: „Bist du etwa mein Bruder und dienst mir umsonst?“ Die Frage betrifft nur den zweiten Teil: „Sollst du mir umsonst dienen, *weil* du mein Verwandter bist?“ (Joüon S. 576, Waltke S. 534, Gesenius § 112cc). Sarna erwägt noch: „Bist du *denn* mein Verwandter, dass du umsonst dienst?“ Dann stuft Lawan ihn zum Lohnarbeiter herab.
 - **Übersetzungen:** Eine einzige Frage mit „weil“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Wenn auch“: Hirsch. Erst eine Feststellung, „Wirklich du bist mein Bruder“, dann die Frage: Philippson. Auch die Peschitta beginnt mit „wahrhaftig“.
 - **„Dienen“** (awad, עבד): Hier beginnt das Leitwort. In den Versen 15 bis 30 steht das Verb sechsmal.
 
@@ -199,7 +199,7 @@ Schlagworte: Leitwort dienen · Frage
 
 **Für Fortgeschrittene**
 
-- **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13. Gesenius versteht „matt“ (§ 145n). **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.** Raschi zur Stelle erklärt sie als weich vom Weinen: Lea fürchtete, Esaw heiraten zu müssen.
+- **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13. Gesenius versteht „matt“ (§ 145n). Sarna denkt an fehlenden Glanz, nicht an schlechtes Sehen. Alter hält „glanzlos“ für geraten, da der Tanach das Wort sonst nie so gebraucht. **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.** Raschi zur Stelle erklärt sie als weich vom Weinen: Lea fürchtete, Esaw heiraten zu müssen.
 - **Übersetzungen:** „Schwach“ oder „matt“: Mendelssohn („blöde“, damals für schwachsichtig), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT, ebenso die Septuaginta. „Zart“: Hirsch. „Schön“: Targum Onkelos.
 - **Die andere Stelle:** *Rakkot* steht nur zweimal im Tanach, so auch die Masora (Berlin, Ms. or. quart. 9). In Ijow (Hiob) 40,27 sind es „sanfte“ Worte. Das Wort selbst ist also kein Tadel.
 - **„Rachel *aber*“:** Der Name steht vor dem Verb. Das stellt die Schwestern einander gegenüber.
@@ -307,7 +307,7 @@ Schlagworte: Leitwort Betrug · Betonung
 
 **Für Fortgeschrittene**
 
-- **„Nicht üblich“ oder „nicht erlaubt“?** Das Imperfekt kann beides ausdrücken. Hier beruft sich Lawan auf den Brauch „an unserem Ort“. In 34,7 steht dieselbe Wendung über ein Verbrechen. Dort heißt sie klar: So etwas *darf* nicht geschehen.
+- **„Nicht üblich“ oder „nicht erlaubt“?** Das Imperfekt kann beides ausdrücken. Hier beruft sich Lawan auf den Brauch „an unserem Ort“. In 34,7 steht dieselbe Wendung über ein Verbrechen. Dort heißt sie klar: So etwas *darf* nicht geschehen. Nach Sarna steht die Wendung sonst nur bei schweren sittlichen Vergehen. Lawan redet also, als wäre *Jaakow* der Schuldige.
 - **Andere Wörter als zuvor:** Lawan sagt nicht „die Große und die Kleine“ wie der Erzähler in Vers 16, sondern „die Erstgeborene“ (ha-bechira, הַבְּכִירָה) und „die Junge“ (ha-ze'ira, הַצְּעִירָה). „Erstgeboren“ und „jung“ (*za'ir*) sind auch Schlüsselwörter bei Jaakow und Esaw (25,23 und 27,19).
 
 ## Genesis 29,27
@@ -350,7 +350,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Mehr als“ oder „statt“?** *Min* kann beides heißen. Joüon versteht „mehr als“ (S. 490), Waltke übersetzt „rather than“, „lieber als, statt“ (S. 265). **Davon hängt ab, ob Jaakow Lea weniger oder gar nicht liebt.** Vers 31 nennt sie „gehasst“.
-- **Zweimal „auch“** (gam, גַּם): „*Auch* zu Rachel“ ist klar. „Er liebte *auch* Rachel mehr als Lea“ ist schwierig. Man kann es so verstehen: Er kam zu ihr und liebte sie auch, und zwar mehr als Lea.
+- **Zweimal „auch“** (gam, גַּם): „*Auch* zu Rachel“ ist klar. „Er liebte *auch* Rachel mehr als Lea“ ist schwierig. Man kann es so verstehen: Er kam zu ihr und liebte sie auch, und zwar mehr als Lea. Luzzatto löst es anders: *Auch* nach der Ehe mit beiden blieb die Liebe zu Rachel unvermindert.
 - **Übersetzungen:** So verstehen es Hirsch („liebte auch Rachel, mehr als Lea“) und Buber-Rosenzweig. „*Noch* mehr“: Zunz-Bibel. Mendelssohn und Goldschmidt lassen das zweite „auch“ weg.
 
 Schlagworte: Vergleich · Übersetzungsfrage

@@ -255,6 +255,7 @@ Schlagworte: Artikel · Status constructus
 **Für Fortgeschrittene**
 
 - **„Fürwahr“** (awal, אֲבָל): Später heißt das Wort „aber“. Hier bekräftigt es: „wahrhaftig“. So hat es auch Targum Onkelos. Buber-Rosenzweig bleiben nah am späteren Sinn: „Dennoch“.
+- **„Schuldig“ oder „strafbar“?** (aschemim, אֲשֵׁמִים): Luzzatto hört nur: Wir verdienen Strafe. Für Reue stünde „wir haben gesündigt“. Nach Sarna umfasst das Wort beides, Schuld und Strafe.
 - **„Die wir sahen“ oder „weil wir sahen“?** (ascher, אֲשֶׁר): Das Bezugswort bekommt hier einen begründenden Klang (Joüon S. 599).
 - **Übersetzungen:** „*Dessen* Seelenangst wir sahen“: Zunz-Bibel, Philippson, Goldschmidt („Seelenleid“). „*Dass* wir die Not sahen“: Mendelssohn, Hirsch. **Davon hängt ab, ob der Satz den Bruder beschreibt oder die Schuld nennt: das Zusehen.**
 - **„Not“ gegen „Not“** (ha-zara, הַצָּרָה): Die Not seiner Seele sahen sie, darum kam „*diese* Not“ über sie. Dasselbe Wort benennt Schuld und Folge. Von Josefs Flehen hatte Kapitel 37 nichts erzählt.

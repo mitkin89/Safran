@@ -134,7 +134,7 @@ Schlagworte: Übersetzungsfrage · Sprichwort
 
 **Für Fortgeschrittene**
 
-- **Wer zog aus?** (jaza aschur, יָצָא אַשּׁוּר): „Aus jenem Land zog *Aschur* aus“ oder „zog er *nach Aschur*“. Ein Ziel kann im Hebräischen ohne „nach“ stehen. Merwe versteht es so (S. 508). Aschur ist in Vers 22 aber auch ein Sohn Schems. **Davon hängt ab, ob Nimrod oder Aschur die Stadt Ninwe (Ninive) gründet.**
+- **Wer zog aus?** (jaza aschur, יָצָא אַשּׁוּר): „Aus jenem Land zog *Aschur* aus“ oder „zog er *nach Aschur*“. Ein Ziel kann im Hebräischen ohne „nach“ stehen. Merwe versteht es so (S. 508). Aschur ist in Vers 22 aber auch ein Sohn Schems. Für Nimrod entscheiden sich Luzzatto, Cassuto und Sarna. Dazu passt Micha 5,5: Dort steht das „Land Nimrods“ neben dem „Land Aschur“. **Davon hängt ab, ob Nimrod oder Aschur die Stadt Ninwe (Ninive) gründet.**
 - **Übersetzungen:** *Nimrod* ging nach Aschur: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. *Aschur* zog aus: Targum Onkelos, Philippson, Hirsch, ebenso die Peschitta. Raschi zur Stelle nennt einen Grund: Aschur trennte sich von Nimrod, als seine Söhne auf diesen hörten.
 - **„Rechowot Ir“** (רְחֹבֹת עִיר): Wörtlich „Plätze der Stadt“. Es kann ein Ortsname sein oder eine Beschreibung von Ninwe. HALOT vergleicht einen akkadischen Namen für einen Vorort von Ninwe.
 
@@ -244,12 +244,12 @@ Schlagworte: Textvarianten · Ortsangaben
 **Für Anfänger**
 
 - **„Auch ihm“** (gam hu, גַּם הוּא): Wörtlich „auch er“, nach „dem Schem wurde geboren“.
-- **„Ewer“** (עֵבֶר): An diesen Namen klingt „Iwri“, „Hebräer“, an. Vielleicht wird er deshalb schon hier hervorgehoben.
+- **„Ewer“** (עֵבֶר): An diesen Namen klingt „Iwri“, „Hebräer“, an. Vielleicht wird er deshalb schon hier hervorgehoben. Luzzatto versteht das Wort hier nicht als Namen, sondern als „jenseits“: die Bewohner jenseits des Eufrat.
 
 **Für Fortgeschrittene**
 
 - **„Es wurde geboren“ ohne Subjekt** (jullad, יֻלַּד): Was geboren wurde, sagt erst Vers 22.
-- **Wer ist der Ältere?** (achi jefet ha-gadol, אֲחִי יֶפֶת הַגָּדוֹל): „Der ältere Bruder Jefets“ oder „der Bruder des älteren Jefet“. Das Beiwort kann zu beiden gehören. „Der große“ heißt unter zweien „der ältere“ (Waltke S. 269). **Davon hängt ab, ob Schem oder Jefet der ältere Sohn Noachs ist.** Die Reihe „Schem, Cham, Jefet“ spricht für Schem, die Akzente verbinden „der ältere“ mit Jefet.
+- **Wer ist der Ältere?** (achi jefet ha-gadol, אֲחִי יֶפֶת הַגָּדוֹל): „Der ältere Bruder Jefets“ oder „der Bruder des älteren Jefet“. Das Beiwort kann zu beiden gehören. „Der große“ heißt unter zweien „der ältere“ (Waltke S. 269). Die Reihe „Schem, Cham, Jefet“ spricht für Schem, die Akzente verbinden „der ältere“ mit Jefet. Cassuto erklärt „Bruder Jefets“ aus einem alten Brauch: Man benennt jemanden nach dem ältesten Bruder, wie Mirjam in Exodus 15,20. **Davon hängt ab, ob Schem oder Jefet der ältere Sohn Noachs ist.**
 - **Übersetzungen:** *Schem* ist der ältere: Philippson, Goldschmidt. *Jefet* ist der ältere: Mendelssohn, Zunz-Bibel, Hirsch, Buber-Rosenzweig. Ebenso Raschi zur Stelle. Er rechnet: Noach war 500, als er zu zeugen begann (5,32), und 600 bei der Flut. Schem wurde aber erst zwei Jahre nach der Flut hundert (11,10). Also kam ein anderer Sohn vor ihm.
 
 Schlagworte: Übersetzungsfrage · Steigerung
@@ -350,7 +350,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Bis du kommst“** (bo'acha, בֹּאֲכָה): Die lange Schreibung mit He am Ende ist im Tanach selten, in den Handschriften von Qumran aber regelmäßig (Waltke S. 302).
-- **Mescha und Sefar:** Beide Orte sind unsicher. HALOT sucht Mescha in Nordarabien. Für Sefar nennt es mehrere Orte im Süden der Halbinsel, darunter eine Hafenstadt im heutigen Oman.
+- **Mescha und Sefar:** Beide Orte sind unsicher. HALOT sucht Mescha in Nordarabien. Dazu passt, was Hendel erwägt: Mescha hat dieselben Konsonanten (משא) wie Massa, ein Sohn Jischmaels in 25,14. Für Sefar nennt HALOT mehrere Orte im Süden der Halbinsel, darunter eine Hafenstadt im heutigen Oman.
 
 ## Genesis 10,31
 

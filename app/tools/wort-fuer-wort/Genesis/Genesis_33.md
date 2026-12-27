@@ -230,7 +230,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Die Überlieferung ist geteilt. Raschi zur Stelle erklärt „unversehrt“ dreifach: am Körper, am Besitz und in der Tora. Raschbam zur Stelle liest einen Ortsnamen. HALOT stellt beides nebeneinander und verweist auf einen Ort Salim nahe dem alten Schechem. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
+- **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Die Überlieferung ist geteilt. Raschi zur Stelle erklärt „unversehrt“ dreifach: am Körper, am Besitz und in der Tora. Raschbam zur Stelle liest einen Ortsnamen. HALOT stellt beides nebeneinander und verweist auf einen Ort Salim nahe dem alten Schechem. Alter versteht „in friedlicher Absicht“, wie *schelemim* in 34,21. Gegen den Ortsnamen wendet er ein: Dann müsste der Text erklären, dass Schalem und Schechem derselbe Ort sind. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
 - **Übersetzungen:** „Wohlbehalten“, „gesund“ oder „befriedet“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Ein *Ort*, „nach Salem“: Septuaginta und Peschitta.
 - **Samaritanischer Text:** Er hat *schalom*, „in Frieden“. Das erinnert an Jaakows Wunsch in 28,21, „in Frieden“ zurückzukehren.
 - **„Stadt Schechem“** (ir schechem, עִיר שְׁכֶם): Der Name der Stadt oder „die Stadt *des* Schechem“. So heißt auch der Mann aus Vers 19.
@@ -246,7 +246,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“. Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“.
+- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“. Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“. Luzzatto verweist auf S. Bochart, der die „Lämmer“ widerlegt und an eine Münze denkt. Sarna widerspricht: Geprägte Münzen nennt die Bibel erst nach der Königszeit.
 - **Josua 24,32** nimmt den Vers fast wörtlich auf: Auf diesem Feld wird Josef begraben.
 
 Schlagworte: Seltene Wörter

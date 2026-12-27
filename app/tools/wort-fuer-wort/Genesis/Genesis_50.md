@@ -56,7 +56,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Das ich mir gegraben habe“** (kariti, כָּרִיתִי): *Kara* heißt „graben“. In Deuteronomium 2,6 heißt ein gleich geschriebenes Verb „kaufen“. Raschi zur Stelle nennt „graben“ als einfachen Sinn und „kaufen“ als Midrasch. **Davon hängt ab, ob Jaakow sein Grab *aushob* oder *erwarb*.** Vom Graben erzählt die Tora vorher nichts. Gekauft hatte die Höhle schon Awraham.
+- **„Das ich mir gegraben habe“** (kariti, כָּרִיתִי): *Kara* heißt „graben“. In Deuteronomium 2,6 heißt ein gleich geschriebenes Verb „kaufen“. Raschi zur Stelle nennt „graben“ als einfachen Sinn und „kaufen“ als Midrasch. Alter und Sarna verstehen allgemeiner „vorbereiten“. Sarna verweist auf 2 Chronik 16,14: Dort steht dasselbe Verb für ein Grab, das jemand im Voraus herrichtet. **Davon hängt ab, ob Jaakow sein Grab *aushob* oder *erwarb*.** Vom Graben erzählt die Tora vorher nichts. Gekauft hatte die Höhle schon Awraham.
 - **Übersetzungen:** *Graben*: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig („aushob“), HALOT. *Erwerben*: Philippson, auch die Peschitta. Allgemein „*bereiten*“: Targum Onkelos, Hirsch.
 - **„Ich möchte hinaufziehen“** (e'ele na, אֶעֱלֶה־נָּא): Eine Bitte um Erlaubnis: „Lass mich hinaufziehen“ (Joüon S. 347).
 - **„Ich will zurückkommen“** (we-aschuwa, וְאָשׁוּבָה): Josef sagt es, ohne gefragt zu sein.
@@ -284,8 +284,8 @@ Schlagworte: Wortwahl · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Enkel oder Urenkel?** Zählt man Efrajim mit, oder beginnt man nach ihm? HALOT versteht hier Enkel, Mendelssohn „Urenkel“. Der samaritanische Text hat „Söhne, dritte“ statt „Söhne *von* Dritten“. **Davon hängt ab, ob Josef drei oder vier Generationen sah.**
-- **„Auf Josefs Knien geboren“** (al birke, עַל־בִּרְכֵּי): Eine Wendung wie in 30,3. Dort nimmt Rachel das Kind Bilhas als ihr eigenes an. Hier versteht Targum Onkelos: Josef zog sie groß. Ihm folgt Raschi zur Stelle, ähnlich Mendelssohn („und erzogen“). Der samaritanische Text hat „in den *Tagen* Josefs“.
+- **Enkel oder Urenkel?** Zählt man Efrajim mit, oder beginnt man nach ihm? HALOT versteht hier Enkel, Mendelssohn „Urenkel“. Der samaritanische Text hat „Söhne, dritte“ statt „Söhne *von* Dritten“. Luzzatto zählt bei Efrajim eine Generation mehr als bei Menasche. Das passt zu 48,19. **Davon hängt ab, ob Josef drei oder vier Generationen sah.**
+- **„Auf Josefs Knien geboren“** (al birke, עַל־בִּרְכֵּי): Eine Wendung wie in 30,3. Dort nimmt Rachel das Kind Bilhas als ihr eigenes an. An eine solche Anerkennung denkt auch Alter. Luzzatto versteht: Josef nahm die Neugeborenen in Empfang. Sarna hört nur ein Bild. Hier versteht Targum Onkelos: Josef zog sie groß. Ihm folgt Raschi zur Stelle, ähnlich Mendelssohn („und erzogen“). Der samaritanische Text hat „in den *Tagen* Josefs“.
 
 Schlagworte: Textvarianten · Redewendung
 

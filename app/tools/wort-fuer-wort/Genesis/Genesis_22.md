@@ -130,7 +130,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 **Für Fortgeschrittene**
 
 - **Tempo:** Fünf Erzählformen folgen aufeinander. Kein Nebensatz unterbricht die Handlungen am Altar, keiner sagt etwas über Gefühle.
-- **„Den Altar“:** Auch er wird zum ersten Mal genannt und hat doch den Artikel (nach Waltke S. 243, siehe V. 6).
+- **„Den Altar“:** Auch er wird zum ersten Mal genannt und hat doch den Artikel (nach Waltke S. 243, siehe V. 6). Sarna schließt aus dem Artikel eher auf einen alten Altar, den Awraham wiederherstellt.
 - **„Jizchak, seinen Sohn“:** Der Zusatz ist zum Verständnis nicht nötig. Er steht auch in V. 3 und 6.
 
 ## Genesis 22,10
@@ -186,8 +186,8 @@ Schlagworte: Verneinung · Status constructus · Waw
 **Für Fortgeschrittene**
 
 - **Das schwierige „achar“** (אַחַר): Gewöhnlich „nach“ oder „danach“. Joüon und HALOT verstehen es hier als Ortsangabe: „hinten, dahinter“. Das passt zur Herkunft des Wortes, denn es war einmal ein Nomen für den Rücken (§ 103a).
-- **Übersetzungen:** „Danach“: Mendelssohn („hernach“), Zunz-Bibel, Philippson, Hirsch. „Hinten“: Goldschmidt, ähnlich Buber-Rosenzweig („dahinter“). Targum Onkelos zieht das Wort zu Awraham: „*Nach* diesen Worten“ blickte er auf. Ihm folgt Raschi zur Stelle.
-- **Andere Lesart „ein Widder“** (achad, אֶחָד): Statt *achar* haben der samaritanische Text, einige hebräische Handschriften, die Septuaginta und die Peschitta „*ein* Widder“. Resch und Dalet sehen sich sehr ähnlich. Der masoretische Text hat *achar*.
+- **Übersetzungen:** „Danach“: Mendelssohn („hernach“), Zunz-Bibel, Philippson, Hirsch. Luzzatto bezieht das auf den Widder, der sich *dann* im Dickicht verfing. „Hinten“: Goldschmidt, ähnlich Buber-Rosenzweig („dahinter“). Targum Onkelos zieht das Wort zu Awraham: „*Nach* diesen Worten“ blickte er auf. Ihm folgt Raschi zur Stelle.
+- **Andere Lesart „ein Widder“** (achad, אֶחָד): Statt *achar* haben der samaritanische Text, einige hebräische Handschriften, die Septuaginta und die Peschitta „*ein* Widder“. Resch und Dalet sehen sich sehr ähnlich.
 - **„Er brachte ihn dar“** (wajaalehu, וַיַּעֲלֵהוּ): Bei zwei Verben mit demselben Objekt lässt das Hebräische das zweite oft weg. Hier steht es (Joüon § 125x, § 146i). Das Verb ist dasselbe wie im Befehl von V. 2 (וְהַעֲלֵהוּ), das „ihn“ ist jetzt der Widder.
 - **„Er hob seine Augen auf“:** Gleiche Wendung wie in V. 4, wieder mit „et“ (Joüon § 125ia).
 

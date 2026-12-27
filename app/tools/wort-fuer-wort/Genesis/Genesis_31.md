@@ -74,7 +74,7 @@ Schlagworte: Redewendung · Textvarianten
 **Für Anfänger**
 
 - **„Er hat mich betrogen“** (hetel bi, הֵתֶל בִּי): Ein seltenes Verb. Die betrogene Person steht mit *be-*.
-- **„Zehnmal“** (asseret monim, עֲשֶׂרֶת מֹנִים): *Monim* heißt „Male“ und steht nur hier und in Vers 41. Die Zehn kann eine runde Zahl sein. Raschi zur Stelle versteht *moneh* als „Summe“ von zehn und kommt auf hundert Änderungen.
+- **„Zehnmal“** (asseret monim, עֲשֶׂרֶת מֹנִים): *Monim* heißt „Male“ und steht nur hier und in Vers 41. Die Zehn kann eine runde Zahl sein. Raschi zur Stelle versteht *moneh* als „Summe“ von zehn und kommt auf hundert Änderungen. Sarna erwägt einen Anklang an ein Verb für „bedrücken“.
 
 **Für Fortgeschrittene**
 
@@ -99,7 +99,7 @@ Schlagworte: Seltene Wörter · Textvarianten
 
 **Für Anfänger**
 
-- **„Er entriss“** (wajazzel, וַיַּצֵּל): Hifil von נצל. Dasselbe Verb heißt oft „retten“: jemanden aus einer Gewalt herausreißen.
+- **„Er entriss“** (wajazzel, וַיַּצֵּל): Hifil von נצל. Dasselbe Verb heißt oft „retten“: jemanden aus einer Gewalt herausreißen. Sarna hört hier die Sprache der Verträge: Das Vieh geht rechtsgültig an Jaakow über. Im Hebräischen hat das Verb diesen Sinn sonst nicht, wohl aber in aramäischen Urkunden.
 - **Übersetzungen:** „Gott *rettete*“ das Vieh: Hirsch, Buber-Rosenzweig. „Er *entwandte*“ es: Goldschmidt. „Er sonderte ab“: Targum Onkelos, Mendelssohn. HALOT versteht einfach „wegnehmen“ und zeigt, dass das Paar „wegnehmen und geben“ auch im Aramäischen und Akkadischen vorkommt.
 
 **Für Fortgeschrittene**
@@ -520,7 +520,7 @@ Schlagworte: Rechtssprache · Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Ja, dann“** (ki atta, כִּי עַתָּה): Leitet nach „wenn nicht“ den Hauptsatz ein (Joüon S. 594). Das Perfekt heißt hier „du *hättest* mich weggeschickt“ (Gesenius § 106p, Waltke S. 638).
-- **„Der Schrecken Jizchaks“** (pachad jizchak, פַחַד יִצְחָק): Ein Name für Gott. In Vers 53 kehrt er in der Form „der Schrecken seines Vaters Jizchak“ wieder. Die Bedeutung ist umstritten. HALOT nennt unter anderem zwei Wege: „der, den Jizchak fürchtet und verehrt“, oder „der Verwandte Jizchaks“, nach Wörtern für „Sippe“ in verwandten Sprachen. Raschi zur Stelle fragt, warum Jaakow nicht „der Gott Jizchaks“ sagt: Jizchak lebt noch, und Gott verbindet seinen Namen nicht mit Gerechten zu ihren Lebzeiten.
+- **„Der Schrecken Jizchaks“** (pachad jizchak, פַחַד יִצְחָק): Ein Name für Gott. In Vers 53 kehrt er in der Form „der Schrecken seines Vaters Jizchak“ wieder. Die Bedeutung ist umstritten. HALOT nennt unter anderem zwei Wege: „der, den Jizchak fürchtet und verehrt“, oder „der Verwandte Jizchaks“, nach Wörtern für „Sippe“ in verwandten Sprachen. Daʿat Mikra nennt auch „Jizchaks *Lende*“, als Hinweis auf den Bund der Beschneidung. Raschi zur Stelle fragt, warum Jaakow nicht „der Gott Jizchaks“ sagt: Jizchak lebt noch, und Gott verbindet seinen Namen nicht mit Gerechten zu ihren Lebzeiten.
 - **Übersetzungen:** „Der, den Jizchak fürchtet“: Targum Onkelos, Zunz-Bibel. „Ehrfurcht“ oder „Furcht“ Jizchaks: Mendelssohn, Philippson. „Scheuwesen“: Goldschmidt. „Schrecken“: Buber-Rosenzweig. „Opferungsschauer“: Hirsch. Er denkt wohl an die Bindung Jizchaks in Kapitel 22.
 - **„Er hat entschieden“** (wajochach, וַיּוֹכַח): Das Verb aus Vers 37. Raschi zur Stelle hört hier „zurechtweisen“. Das Urteil, das die Verwandten sprechen sollten, ist in der Nacht schon gefallen.
 
@@ -546,7 +546,7 @@ Schlagworte: Gottesnamen · Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich. Das Verb passt also nicht zum Bund. Joüon übersetzt „es“ und fragt, ob „Er“, also Gott, gemeint ist (S. 370). **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott. Auch Raschi zur Stelle sagt: Gott. Die Septuaginta fügt hier einen Satz an: „Siehe, niemand ist bei uns; sieh, Gott ist Zeuge.“ Im hebräischen Text steht er ähnlich in Vers 50.
+- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich. Das Verb passt also nicht zum Bund. Joüon übersetzt „es“ und fragt, ob „Er“, also Gott, gemeint ist (S. 370). Sarna erwägt, dass *ed* (עֵד) hier selbst „Abkommen“ heißt. So steht das Wort in aramäischen Verträgen aus Sfire. In der „Lade des Zeugnisses“ (aron ha-edut) lebe es fort. **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott. Auch Raschi zur Stelle sagt: Gott. Die Septuaginta fügt hier einen Satz an: „Siehe, niemand ist bei uns; sieh, Gott ist Zeuge.“ Im hebräischen Text steht er ähnlich in Vers 50.
 - **Übersetzungen:** Der *Bund*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „*Er*“ mit großem Anfang, also Gott: Hirsch. „Etwas“, noch offen: Buber-Rosenzweig.
 
 Schlagworte: Kongruenz · Übersetzungsfrage
@@ -658,8 +658,8 @@ Schlagworte: Schwur · Verneinung
 
 **Für Fortgeschrittene**
 
-- **Ein Gott oder zwei?** Lawan nennt „den Gott Awrahams und den Gott Nachors“ und setzt die Mehrzahl. Der samaritanische Text, die Septuaginta und die Peschitta haben die Einzahl. Die Mehrzahl allein beweist noch nichts: In 20,13 und 35,7 steht sie auch, wo der eine Gott gemeint ist. **Davon hängt ab, ob Lawan zwei Götter anruft oder einen Gott, den beide Familien verehren.**
-- **„Der Gott *ihres* Vaters“** (awihem, אֲבִיהֶם): Damit ist wohl Terach gemeint, der Vater von Awraham und Nachor. In der Septuaginta fehlen die Worte. Der samaritanische Text hat dafür „der Gott *Awrahams*“.
+- **Ein Gott oder zwei?** Lawan nennt „den Gott Awrahams und den Gott Nachors“ und setzt die Mehrzahl. Der samaritanische Text, die Septuaginta und die Peschitta haben die Einzahl. Die Mehrzahl allein beweist noch nichts: In 20,13 und 35,7 steht sie auch, wo der eine Gott gemeint ist. Sarna schließt aus ihr dennoch auf zwei Gottheiten. Daʿat Mikra hört in ihr nur Ehrerbietung. **Davon hängt ab, ob Lawan zwei Götter anruft oder einen Gott, den beide Familien verehren.**
+- **„Der Gott *ihres* Vaters“** (awihem, אֲבִיהֶם): Damit ist wohl Terach gemeint, der Vater von Awraham und Nachor. Luzzatto und Sarna hören hier dagegen den Erzähler. Nach Luzzatto sagt er: Jeder schwor beim Gott *seines* Vaters. In der Septuaginta fehlen die Worte. Der samaritanische Text hat dafür „der Gott *Awrahams*“.
 - **Übersetzungen:** „Der *Gott* ihres Vaters“: Targum Onkelos, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Die *Götter*“: Mendelssohn, Philippson. Raschi zur Stelle trennt: Der „Gott Awrahams“ ist heilig, der „Gott Nachors“ und der „Gott ihres Vaters“ nicht.
 - **Jaakow schwört anders:** Er übernimmt Lawans Formel nicht. Er schwört nur beim „Schrecken seines Vaters Jizchak“.
 

@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Und der Mensch hatte erkannt“:** Subjekt vor dem Verb. So beginnt ein neuer Abschnitt mit einem Hintergrund (Waltke S. 129, Merwe S. 190). Mendelssohn und Hirsch übersetzen deshalb mit „hatte“. Raschi zur Stelle folgert: Kajin wurde noch vor der Vertreibung aus dem Garten gezeugt.
-- **„Einen Mann *mit* dem EWIGEN“** (et, אֶת־יְהוָה): *Et* ist hier nicht das Objektzeichen, sondern „mit“: „mit Hilfe des EWIGEN“ (Waltke S. 195). HALOT nennt die Stelle unsicher und stellt zwei Deutungen vor: mit Gottes Hilfe einen Mann „bekommen“ oder zusammen mit Gott einen Mann „hervorgebracht“. Für die erste sprechen auch die alten Übersetzungen.
+- **„Einen Mann *mit* dem EWIGEN“** (et, אֶת־יְהוָה): *Et* ist hier nicht das Objektzeichen, sondern „mit“: „mit Hilfe des EWIGEN“ (Waltke S. 195). HALOT nennt die Stelle unsicher und stellt zwei Deutungen vor: mit Gottes Hilfe einen Mann „bekommen“ oder zusammen mit Gott einen Mann „hervorgebracht“. Für die erste sprechen auch die alten Übersetzungen. Für die zweite verweist Cassuto auf 14,19, wo dasselbe Verb vom Schöpfer steht. Hendel nennt den Namen Elkana, „Gott hat hervorgebracht“.
 - **Übersetzungen:** „*Mit* dem Ewigen“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „*Von* dem Ewigen“: Mendelssohn, Zunz-Bibel, ähnlich Targum Onkelos. *Für* den Ewigen, also als Gabe an ihn: Peschitta. **Davon hängt ab, ob Gott hier Helfer, Geber oder Empfänger ist.**
 
 Schlagworte: Namen · Wortspiel · et
@@ -79,11 +79,11 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? So versteht es HALOT. Oder die Schuld, also „Vergebung“? Beides ist sprachlich möglich.
+- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? So versteht es HALOT. Oder die Schuld, also „Vergebung“?
 - **Übersetzungen:** Den Blick heben: Mendelssohn. „Vergebung“: Goldschmidt, ebenso Targum Onkelos. Eine Gabe darbringen: Zunz-Bibel. Den eigenen „Vorzug“ gebrauchen: Hirsch.
 - **Ein anderer Satz in der Septuaginta:** „Wenn du richtig darbringst, aber nicht richtig teilst, hast du nicht gesündigt? Sei ruhig!“ Sie deutet dieselben Buchstaben anders: *petach*, „Tür“, als „zerteilen“, „Sünde“ als „du hast gesündigt“, „lagernd“ als Befehl.
-- **„Sünde“ weiblich, „lagernd“ männlich** (rowez, רֹבֵץ): Das passt nicht zusammen. Gesenius versteht *rowez* als Nomen, „ein Lauerer“, wie ein Raubtier an der Tür (§ 145u, § 132h). Dann passen auch die männlichen Formen danach: „*sein* Verlangen“, „über *ihn* herrschen“.
-- **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin. Das Wort „Verlangen“ (teschuka) steht sonst nur noch in Hoheslied 7,11. Die Masora verbindet beide Stellen: „sein Verlangen“ gibt es zweimal, hier und dort (Vatikan, hebr. Hs. 14). Dort verlangt der Geliebte, hier die Sünde.
+- **„Sünde“ weiblich, „lagernd“ männlich** (rowez, רֹבֵץ): Gesenius versteht *rowez* als Nomen, „ein Lauerer“, wie ein Raubtier an der Tür (§ 145u, § 132h). Dann passen auch die männlichen Formen danach: „*sein* Verlangen“, „über *ihn* herrschen“. Cassuto vergleicht ein akkadisches Wort für einen Dämon. Hendel wendet ein: Das Hebräische kennt keinen solchen Dämon. Er vergleicht den Löwen in 49,9.
+- **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin. Das Wort „Verlangen“ (teschuka) steht sonst nur noch in Hoheslied 7,11. Die Masora verbindet beide Stellen: „sein Verlangen“ gibt es zweimal, hier und dort (Vatikan, hebr. Hs. 14).
 - **„Du wirst“, „du sollst“ oder „du kannst“ herrschen** (timschol, תִּמְשָׁל): Die Form lässt alle drei zu. **Davon hängt ab, ob der Satz Vorhersage, Gebot oder Ermutigung ist.**
 - **Übersetzungen:** „Du *kannst*“: Mendelssohn, Zunz-Bibel, ähnlich Philippson („könntest“). „Du *sollst*“: Goldschmidt, ähnlich Buber-Rosenzweig („walte ihm ob“). Raschi zur Stelle: „Wenn du willst, wirst du sie überwinden.“
 
@@ -138,7 +138,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **„*Vom* Erdboden“** (min, מִן): „Weg vom Erdboden“ oder „vom Erdboden her“? Beides ist möglich.
+- **„*Vom* Erdboden“** (min, מִן): „Weg vom Erdboden“ oder „vom Erdboden her“? Beides ist möglich. Cassuto hört Vers 10 als Spiegelbild: Vom Erdboden *her* kam die Klage, von dort kommt nun der Fluch. Raschi zur Stelle versteht einen Vergleich: „*mehr* als der Erdboden“.
 - **Übersetzungen:** *Weg* vom Boden, also eine Verbannung: Mendelssohn, Philippson, Buber-Rosenzweig, ebenso HALOT. Vom Boden *her*: Goldschmidt. *Durch* den Boden: Zunz-Bibel.
 - **„Der seinen Mund aufgetan hat“:** Ein Nebensatz, der nichts unterscheidet, sondern nur hinzufügt (Joüon S. 558).
 
@@ -161,7 +161,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“, ebenso HALOT an dieser Stelle. *Nasa* heißt „tragen“ und auch „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
+- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“, ebenso HALOT an dieser Stelle. *Nasa* heißt „tragen“ und auch „vergeben“. Für „Strafe“ spricht nach Hendel Vers 14: Dort klagt Kajin nur über die Folgen. Für „Schuld“ spricht nach Cassuto der Sprachgebrauch: „Schuld tragen“, von Gott gesagt, heißt „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
 - **Übersetzungen:** „Strafe“: Mendelssohn, Zunz-Bibel. „Schuld“ oder „Sünde“: Philippson, Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („Verfehlung“). Sie alle bleiben bei „tragen“. „Vergeben“: Targum Onkelos, Septuaginta, Peschitta. Raschi zur Stelle liest den Satz als Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
 
 Schlagworte: Übersetzungsfrage · Vergleich

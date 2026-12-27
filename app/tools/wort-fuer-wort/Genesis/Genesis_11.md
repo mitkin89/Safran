@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Die ganze Erde war *eine Lippe*“:** Das Nomen steht als Aussage, ohne „mit“ oder „von“. Gemeint ist: Sie hatte eine Sprache (Joüon S. 529).
-- **„Eins“ in der Mehrzahl:** Die Form *achadim* gibt es im Tanach fünfmal. In 27,44 und 29,20 heißt sie „einige wenige“ (Tage). Hier passt „dieselben“: dieselben Worte (Joüon S. 492). Raschi zur Stelle hört darin unter anderem einen gemeinsamen Plan.
+- **„Eins“ in der Mehrzahl:** Die Form *achadim* gibt es im Tanach fünfmal. In 27,44 und 29,20 heißt sie „einige wenige“ (Tage). Hier passt „dieselben“: dieselben Worte (Joüon S. 492). Raschi zur Stelle hört darin unter anderem einen gemeinsamen Plan. Luzzatto lehnt das als Erklärung des Verses ab, weil Vers 7 klar vom Verstehen der Sprache handelt. Er unterscheidet: „Lippe“ meint Wörter und Formen, „Worte“ die Redewendungen. Für Cassuto sagen beide Ausdrücke dasselbe.
 
 Schlagworte: Zahlwort · Kongruenz
 
@@ -271,6 +271,7 @@ Schlagworte: Toledot
 
 - **„Vor dem Angesicht seines Vaters“** (al penej, עַל־פְּנֵי): Der Ausdruck kann „in Gegenwart von“ bedeuten oder „zu Lebzeiten von“. So verstehen ihn hier die Peschitta, Raschi zur Stelle und HALOT. Der Sohn stirbt vor dem Vater.
 - **„Ur“ oder „Land“?** Die Septuaginta sagt: „im *Land* der Chaldäer“. Vielleicht las sie „Land“ (ארץ) statt „Ur“ (אור). HALOT setzt Ur mit der bekannten Stadt im Süden Babyloniens gleich. Andere suchen es im Norden.
+- **„Kasdim“ und „Chaldäer“:** Es ist derselbe Name. Akkadisch heißt das Volk *Kaldu*. Hendel erklärt den Wechsel von s und l aus einem alten Laut, der zwischen beiden lag.
 
 ## Genesis 11,29
 
@@ -282,7 +283,8 @@ Schlagworte: Toledot
 **Für Fortgeschrittene**
 
 - **„Der Vater der Milka und der Vater der Jiska“:** Haran wird nach seinen Töchtern bestimmt. Waltke hält „Vater der Milka“ für einen Beinamen, nicht für einen zweiten Namen Harans (S. 134).
-- **„Jiska“** (יִסְכָּה): Kommt im Tanach nur hier vor. Der Vers sagt nicht, warum sie genannt wird. Raschi zur Stelle setzt sie mit Saraj gleich.
+- **„Jiska“** (יִסְכָּה): Kommt im Tanach nur hier vor. Der Vers sagt nicht, warum sie genannt wird. Raschi zur Stelle setzt sie mit Saraj gleich. Meist hört man in dem Namen „schauen“. Sarna vermutet „Gott möge das Kind ansehen“, Cassuto einen Anklang an duftendes Salböl.
+- **„Saraj“ und „Milka“** (שָׂרָי, מִלְכָּה): „Fürstin“ und „Königin“, so Cassuto und Sarna.
 
 Schlagworte: Namen
 

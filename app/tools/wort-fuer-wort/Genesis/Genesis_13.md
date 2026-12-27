@@ -27,7 +27,7 @@
 
 **Für Anfänger**
 
-- **„Nach seinen Aufbrüchen“** (lemassa'aw, לְמַסָּעָיו): Von נסע, „die Zeltpflöcke herausziehen, aufbrechen“. Gemeint ist: von Lagerplatz zu Lagerplatz. Raschi zur Stelle hört in „*seinen*“ mehr: Awram übernachtete dort, wo er schon auf dem Hinweg übernachtet hatte.
+- **„Nach seinen Aufbrüchen“** (lemassa'aw, לְמַסָּעָיו): Von נסע, „die Zeltpflöcke herausziehen, aufbrechen“. Gemeint ist: von Lagerplatz zu Lagerplatz. Raschi zur Stelle hört in „*seinen*“ mehr: Awram übernachtete dort, wo er schon auf dem Hinweg übernachtet hatte. Luzzatto widerspricht: Dasselbe Wort steht in Exodus 17,1, und dort war Jisrael zum ersten Mal unterwegs.
 - **Übersetzungen:** Der *frühere* Weg zurück: Mendelssohn, Hirsch. Einfach „in Zügen“: Philippson, Goldschmidt („in Wandermärschen“).
 - **„Am Anfang“** (batechilla, בַּתְּחִלָּה): Das weist auf 12,8 zurück.
 

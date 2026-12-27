@@ -84,7 +84,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Schandtat“** (newala, נְבָלָה): Hier zum ersten Mal im Tanach. „Eine Schandtat in Jisrael tun“ ist eine feste Wendung, zum Beispiel in Deuteronomium 22,21. „Jisrael“ steht hier schon für eine Gemeinschaft, nicht nur für Jaakow.
+- **„Schandtat“** (newala, נְבָלָה): Hier zum ersten Mal im Tanach. „Eine Schandtat in Jisrael tun“ ist eine feste Wendung, zum Beispiel in Deuteronomium 22,21. „Jisrael“ steht hier schon für eine Gemeinschaft, nicht nur für Jaakow. Meist entehrt eine *newala* den, der sie tut. Luzzatto versteht das Wort hier als Schmach, die der Familie *angetan* wurde.
 - **Wann erfuhren sie es?** „Als sie es hörten“ (keschom'am, כְּשָׁמְעָם) kann zu „sie kamen“ gehören oder zu „sie waren bekümmert“. Die Akzente verbinden es mit dem Kommen.
 - **Übersetzungen:** Sie *kamen*, als sie es hörten: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Sie waren *betrübt*, als sie es hörten: Goldschmidt.
 - **„Zu liegen“** (lischkaw, לִשְׁכַּב): Das Kaf hat einen Punkt, weil *le-* und Infinitiv zu einem Wort verschmolzen sind (Gesenius § 45g, Joüon S. 135).
