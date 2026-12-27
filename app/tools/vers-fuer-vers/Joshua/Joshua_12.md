@@ -104,7 +104,7 @@ Das sind die Verbündeten aus 11,1. Dort steht auch, wo ihre Städte lagen.
 Vier Städte im Norden, mindestens drei davon am Rand der Jesreelebene. Wer sie hielt, beherrschte die Wege durch das Land.
 - *Warum war Megiddo so wichtig?* Es bewachte den Ausgang des Passes, durch den die Straße von Ägypten nach Syrien führte (Daʿat Mikra, Dozeman).
   - Hier siegte Pharao Thutmosis III. im 15. Jh. v. über ein Bündnis kanaanäischer Könige (Dozeman).
-  - „An den Wassern von Megiddo“ singt Dewora vom Sieg über Kanaan (Ri 5,19). Jahrhunderte später fiel dort König Joschija (2 Kön 23,29; Dozeman).
+  - „An den Wassern von Megiddo“ singt Dewora vom Sieg über Kanaan (Ri 5,19). Jahrhunderte später fiel dort König Joschijahu (2 Kön 23,29; Dozeman).
   - Eine Platte aus Elfenbein aus Megiddo zeigt, wie ein kanaanäischer König auf seinem Thron sitzt und Gefangene vorgeführt werden (Olam ha-Tanach).
 - *Wurden Taanach und Megiddo eingenommen?* Zunächst nicht. Menasche konnte sie nicht vertreiben (17,11–12; Ri 1,27). Olam ha-Tanach nimmt an, dass sie erst unter David israelitisch wurden.
 - *Was weiß man über Taanach?* Im Palast des Fürsten lagen zwölf Tontafeln, darunter Briefe eines ägyptischen Beamten (Daʿat Mikra). Nach Kitchen war der Ort nach der Mitte des 15. Jh. v. lange kaum bewohnt und lebte erst im späten 13. Jh. wieder auf.

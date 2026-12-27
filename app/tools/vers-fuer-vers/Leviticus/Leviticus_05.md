@@ -83,7 +83,7 @@ Er isst etwa Geweihtes, ohne es zu wissen (Alter). Das Wort für die Tat, *maal*
 
 **16 Er ersetzt den Schaden und legt ein Fünftel dazu.**
 Erst nach dem Ersatz kann der Widder Sühne bewirken (Hoffmann, Daʿat Mikra, Milgrom).
-- *Wie viel ist ein Fünftel?* Bei 20 Schekeln Schaden nach Rabbi Jonatan 4, zusammen 24. Nach Rabbi Joschija ist es ein Fünftel der Gesamtsumme, also 5 und zusammen 25; so wurde entschieden (Hoffmann, im Ergebnis auch Daʿat Mikra). Der eine bezieht „sein Fünftel“ (חֲמִישִׁתוֹ) auf den Schaden, der andere auf das, was bezahlt wird.
+- *Wie viel ist ein Fünftel?* Bei 20 Schekeln Schaden nach Rabbi Jonatan 4, zusammen 24. Nach Rabbi Joschijahu ist es ein Fünftel der Gesamtsumme, also 5 und zusammen 25; so wurde entschieden (Hoffmann, im Ergebnis auch Daʿat Mikra). Der eine bezieht „sein Fünftel“ (חֲמִישִׁתוֹ) auf den Schaden, der andere auf das, was bezahlt wird.
 - *Warum so wenig?* Der Schuldige meldet sich selbst. Eine hohe Strafe würde davon abschrecken (Milgrom). Wird ein Dieb gefasst, zahlt er das Doppelte, für ein geschlachtetes oder verkauftes Tier das Vier- oder Fünffache (Ex 21,37; 22,3).
 
 **17 Wer ein Verbot übertritt, ohne es zu wissen, trägt seine Schuld.**

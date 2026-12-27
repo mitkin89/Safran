@@ -6,7 +6,7 @@
 // Ändert sich ein Absatz, passt seine Kennung nicht mehr; der Aufruf nennt solche Einheiten, sie müssen neu verschlagwortet werden.
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const HERE = __dirname, ROOT = path.join(HERE, '..', '..'), DIR = path.join(HERE, 'schlagworte');
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings'];
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings'];
 const TAGS = [['arch', 'Archäologie'], ['hist', 'Geschichte und Datierung'], ['orient', 'Alter Orient'], ['ort', 'Orte und Geografie'], ['sprache', 'Sprache und Wortsinn'],
   ['aufbau', 'Aufbau und Stil'], ['halacha', 'Halacha'], ['midrasch', 'Midrasch und frühe Auslegung'], ['ethik', 'Glaube und Ethik'], ['wunder', 'Wunder, Magie und Natur'],
   ['prophetie', 'Prophetie und Zukunft'], ['krieg', 'Land, Krieg und Frieden'], ['kult', 'Heiligtum und Opfer'], ['person', 'Personen'], ['text', 'Textvarianten und Schreibweise'], ['tradition', 'Verteidigung der Tradition'],

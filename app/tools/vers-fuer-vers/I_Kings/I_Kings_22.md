@@ -53,11 +53,12 @@ König Achaw will Ramot-Gilead von den Aramäern zurückholen. Jehoschafat, der 
 
 **6 Der König Israels versammelt die Propheten, etwa vierhundert Mann, und fragt sie: „Soll ich gegen Ramot-Gilead in den Krieg ziehen, oder soll ich es lassen?“ Sie sagen: „Zieh hinauf! Der Herr gibt es in die Hand des Königs.“**
 - *Wer sind diese vierhundert?*
-  - Propheten des Baal oder der Aschera: So Radak (bei Daʿat Mikra). Vierhundert von ihnen aßen an Isewels Tisch (18,19), und auf dem Karmel wird ihr Ende nicht erzählt. Jetzt reden sie, wie es verlangt wird.
+  - Propheten des Baal oder der Aschera: So Radak (bei Daʿat Mikra). M. Seidel (bei Daʿat Mikra) denkt an die vierhundert Propheten der Aschera, die an Isewels Tisch aßen (18,19). Auf dem Karmel wird ihr Ende nicht erzählt. Wer auf beiden Seiten hinkt, kann auch im Namen des Ewigen reden.
   - Propheten des Ewigen, die dem König nach dem Mund reden: So Daʿat Mikra zum einfachen Sinn, Alex Israel, Cogan, Helfgot. Olam ha-Tanach vermutet, dass sie Isewels Verfolgung überlebten, weil sie sich mit dem Hof gut stellten.
   - Echte Propheten, die dieses Mal getäuscht wurden: So ein alter Kommentar zur Chronik (bei Daʿat Mikra). Wären sie Betrüger, müsste sie kein Geist verführen (V. 22).
   - Alter lässt mehrere Möglichkeiten offen.
 - *Wen meinen sie mit „der Herr“?* Sie sagen *Adonai* (אֲדֹנָי), „mein Herr“, und nicht den Gottesnamen. Das macht misstrauisch. Erst später, als nachgefragt wurde, sagen sie „der Ewige“ (V. 12). Viele Handschriften und das Targum, die alte aramäische Übersetzung, lesen ihn schon hier.
+  - Vielleicht nicht einmal Gott: So Ramban zu Dtn 18,20 (bei Daʿat Mikra). Auch *Baal* heißt „Herr“. Für ihn sind es Baalspropheten, und sie meinten ihren eigenen Gott.
 - *Eine Antwort mit Hintertür:* Sie nennen keinen Namen: „in die Hand *des Königs*“, *be-jad ha-melech* (בְּיַד הַמֶּלֶךְ). Welches Königs? McKenzie erinnert an ein griechisches Orakel. Es sagte dem reichen König Krösus, er werde ein großes Reich zerstören. Er zog in den Krieg und zerstörte sein eigenes.
 
 **7–8 Jehoschafat sagt: „Ist hier nicht noch ein Prophet des Ewigen, den wir fragen können?“ Der König Israels sagt zu Jehoschafat: „Einen gibt es noch, durch den man den Ewigen fragen kann. Aber ich hasse ihn, denn er weissagt mir nie etwas Gutes, nur Böses: Michajehu, der Sohn Jimlas.“ Jehoschafat sagt: „So soll der König nicht reden!“**
@@ -65,21 +66,21 @@ König Achaw will Ramot-Gilead von den Aramäern zurückholen. Jehoschafat, der 
   - Weil alle dasselbe sagen: So der Talmud (Sanhedrin 89a). Jehoschafat habe von seinen Vorfahren gelernt: Eine Botschaft kann zu mehreren Propheten kommen, aber keine zwei sagen sie mit denselben Worten.
   - Alex Israel erklärt das mit Maimonides: Ein Prophet sieht meist ein Bild und muss es selbst in Worte fassen. Jeder Mensch redet anders. Darum klingen Jeschajahu und Amos nicht gleich. Vierhundert Stimmen im Chor sind auswendig gelernt.
   - Er spürt, dass sie am Hof satt werden: So McKenzie und Olam ha-Tanach.
-- *Was für ein Satz: „Ich hasse ihn“!* *Seneʾtiw* (שְׂנֵאתִיו). Achaw gibt zu, dass Michajehu ein echter Prophet ist, und genau darum mag er ihn nicht. Aus der Botschaft macht er eine persönliche Feindschaft, wie bei Elijahu (21,20; Alex Israel). Den Namen nennt er erst ganz zuletzt, als brächte er ihn kaum über die Lippen (Alter).
+- *Was für ein Satz: „Ich hasse ihn“!* *Seneʾtiw* (שְׂנֵאתִיו). Achaw gibt zu, dass Michajehu ein echter Prophet ist, und genau darum mag er ihn nicht. Aus der Botschaft macht er eine persönliche Feindschaft, wie bei Elijahu (21,20; Alex Israel). „Prophet“ nennt er ihn nicht. Er sagt nur „*ein Mann*“, *isch echad* (אִישׁ־אֶחָד), und das klingt abschätzig (Daʿat Mikra). Den Namen nennt er erst ganz zuletzt, als brächte er ihn kaum über die Lippen (Alter).
 - *Was hatte Michajehu ihm denn getan?* Nach den Rabbinen und Josephus war er der Prophet aus Kap. 20 (siehe zu 20,13). Er hatte zweimal den Sieg angesagt und danach den Tod. Behalten hat Achaw nur das Letzte (Radak bei Daʿat Mikra).
 - *Was heißt sein Name?* *Michajehu* (מִיכָיְהוּ) bedeutet „Wer ist wie der Ewige?“. Zwölf Menschen in der Bibel heißen so oder ähnlich (Olam ha-Tanach).
 - *„So soll der König nicht reden“:* Ein höflicher, aber klarer Widerspruch. Der Prophet sucht sich nicht aus, was er sagt (Daʿat Mikra).
 
 **9–10 Der König Israels ruft einen Beamten und sagt: „Hol schnell Michajehu, den Sohn Jimlas!“ Der König Israels und Jehoschafat, der König von Jehuda, sitzen jeder auf seinem Thron, in festlichen Gewändern, auf der Tenne am Eingang des Tores von Schomron. Alle Propheten weissagen vor ihnen.**
 - *Zwei Könige auf einer Tenne?* *Goren* (גֹּרֶן), „Tenne“, ist der flache Platz, auf dem man Getreide drischt. In der engen Stadt gab es keinen Raum für so viele Menschen. Außerhalb der Erntezeit war hier Platz für Versammlungen. Auch in einer Dichtung aus Ugarit sitzt ein Held am Tor bei der Tenne und spricht Recht (Cogan). Die Rabbinen erinnert der Halbkreis der Tenne an die Sitzordnung ihres höchsten Gerichts (Chullin 5a; bei Daʿat Mikra).
-- *Wozu die Prachtgewänder?* Alter sieht darin eine Vorbereitung. Jetzt sitzt Achaw im Königsgewand da. In der Schlacht wird er es ablegen. Die Septuaginta, die alte griechische Übersetzung, sagt sogar „in Waffen“ und lässt die Tenne weg.
+- *Wozu die Prachtgewänder?* Alter sieht darin eine Vorbereitung. Jetzt sitzt Achaw im Königsgewand da. In der Schlacht wird er es ablegen. Die Septuaginta, die alte griechische Übersetzung, sagt sogar „in Waffen“ und lässt die Tenne weg. Auch Josef Kara (bei Daʿat Mikra) denkt an Kriegskleidung.
 - *„Sie weissagten“:* *Mitnabbeim* (מִתְנַבְּאִים). Die Form kann bedeuten, dass sie in Erregung geraten, rufen und tanzen, wie die Gruppe, der Schaul begegnete (1 Sam 10,5; Daʿat Mikra, Olam ha-Tanach).
 
 **11–12 Zidkija, der Sohn Kenaanas, hat sich eiserne Hörner gemacht und sagt: „So spricht der Ewige: Damit stößt du Aram nieder, bis nichts mehr von ihnen übrig ist!“ Und alle Propheten weissagen ebenso: „Zieh hinauf nach Ramot-Gilead, du wirst Erfolg haben! Der Ewige gibt es in die Hand des Königs.“**
 - *Warum Hörner?* *Karne warsel* (קַרְנֵי בַרְזֶל), „Hörner aus Eisen“. Hörner stehen überall im Alten Orient für Kraft. Götter wurden mit Hörnerkronen dargestellt (Cogan, Olam ha-Tanach).
   - Ein Anklang an die Tora: Mosche segnete Josef mit den Hörnern eines Wildstiers, mit denen er Völker „stößt“, *jenaggach* (יְנַגַּח, Dtn 33,17). Zidkija sagt *tenaggach* (תְּנַגַּח), „du stößt“. Efrajim, Josefs Sohn, steht für das Nordreich. Zidkija beruft sich also vor aller Augen auf ein Versprechen aus der Tora (Daʿat Mikra, Alex Israel).
 - *Tun wahre Propheten so etwas nicht auch?* Doch. Jirmejahu trug ein Joch auf den Schultern (Jer 27,2), Jeschajahu ging wie ein Gefangener (Jes 20). Die Form beweist also nichts. Michajehu kommt ohne Requisiten aus. Er sagt nur, was er gesehen hat (Alter).
-- *Was für einen Vater hatte er?* *Kenaana* (כְּנַעֲנָה) klingt nach „Kanaan“. Olam ha-Tanach und McKenzie hören einen Hinweis. Daʿat Mikra bemerkt nur, dass der Name auch in Binjamin vorkommt (1 Chr 7,10).
+- *Was für einen Vater hatte er?* *Kenaana* (כְּנַעֲנָה) klingt nach „Kanaan“. Olam ha-Tanach und McKenzie hören einen Hinweis. Daʿat Mikra bemerkt nur, dass der Name auch in Binjamin vorkommt (1 Chr 7,10). Und Zidkijahu heißt auch ein falscher Prophet zur Zeit Jirmejahus (Jer 29,21; Daʿat Mikra).
 
 **13–14 Der Bote, der Michajehu holen sollte, redet auf ihn ein: „Sieh doch, die Propheten sagen dem König einstimmig Gutes. Rede doch wie einer von ihnen und sag etwas Gutes!“ Michajehu sagt: „So wahr der Ewige lebt: Was der Ewige mir sagt, das werde ich reden.“**
 Während auf der Tenne das Schauspiel läuft, geschieht anderswo diese leise Szene (Cogan).
@@ -102,6 +103,7 @@ Während auf der Tenne das Schauspiel läuft, geschieht anderswo diese leise Sze
   - Ein Vorwurf steckt auch darin: So Daʿat Mikra (Einleitung) und Cogan. Ein guter Hirt hätte seine Herde nicht in Gefahr gebracht.
 - *Und die Schafe?* Ihnen geschieht nichts. „In Frieden“, *be-schalom* (בְּשָׁלוֹם), kommen sie heim. Leibtag erklärt es so: Es war nur der Krieg des Königs. Ohne ihn gibt es keinen Grund mehr zu kämpfen.
 - *Hört Achaw zu?* Er dreht sich zu Jehoschafat und will recht behalten. Statt über die Botschaft redet er über den Boten.
+- *Ein Seitenhieb?* „Sie haben keinen Herrn“, *lo adonim* (לֹא־אֲדֹנִים). „Der Herr gibt es in die Hand des Königs“, *Adonai* (אֲדֹנָי), hatten die vierhundert gesagt (V. 6). Daʿat Mikra fragt, ob Michajehu ihr Wort absichtlich aufgreift.
 
 **19–20 Michajehu sagt: „Darum höre das Wort des Ewigen! Ich sah den Ewigen auf seinem Thron sitzen. Das ganze Heer des Himmels stand bei ihm, zu seiner Rechten und zu seiner Linken. Der Ewige sagte: ‚Wer verlockt Achaw, dass er hinaufzieht und in Ramot-Gilead fällt?‘ Und der eine sagte dies, der andere das.“**
 Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst kaum.
@@ -140,11 +142,12 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
 **26–28 Der König Israels sagt: „Nimm Michajehu und bring ihn zurück zu Amon, dem Stadtobersten, und zu Joasch, dem Königssohn! Sag: So spricht der König: Werft den da ins Gefängnis und gebt ihm nur wenig Brot und wenig Wasser, bis ich in Frieden heimkomme.“ Michajehu sagt: „Kommst du wirklich in Frieden zurück, dann hat der Ewige nicht durch mich gesprochen.“ Und er sagt: „Hört es, ihr Völker alle!“**
 - *Warum „zurück“?* *Wa-haschiwehu* (וַהֲשִׁיבֵהוּ). Offenbar saß er schon vorher fest, vielleicht seit dem Tadel in Kap. 20 (Daʿat Mikra mit Josephus).
 - *„So spricht der König“:* *Ko amar ha-melech* (כֹּה אָמַר הַמֶּלֶךְ). Es klingt wie *ko amar Adonai* (כֹּה־אָמַר יְהוָה), „So spricht der Ewige“ (V. 11). Hier steht Wort gegen Wort.
+- *Gab es das Amt wirklich?* Ja. „Stadtoberster“, *sar ha-ir* (שַׂר־הָעִיר), steht auch auf einem alten Siegel. Zwei Männer stehen darauf einander gegenüber, der eine mit Bogen und Pfeilen (N. Avigad, abgebildet bei Daʿat Mikra).
 - *Warum tötet er ihn nicht?* Gefängnis war meist keine Strafe. Man hielt jemanden fest, bis die Sache geklärt war (Cogan). Achaw will abwarten, wer recht behält. Ganz sicher ist er sich also nicht.
   - Karge Kost: *Lechem lachaz* (לֶחֶם לַחַץ), „Brot der Bedrängnis“. So wenig, dass man gerade nicht verhungert (Daʿat Mikra).
 - *Ein Satz gegen den anderen:* Der König sagt „bis ich heimkomme“, *boʾi* (בֹּאִי). Der Prophet sagt „*wenn* du heimkommst“, *im schow taschuw* (אִם־שׁוֹב תָּשׁוּב). Er setzt seine ganze Glaubwürdigkeit ein. So hatte auch Mosche gegen Korach geredet (Num 16,29; Daʿat Mikra).
 - *„Hört es, ihr Völker alle“:* *Schimu ammim kullam* (שִׁמְעוּ עַמִּים כֻּלָּם). Mit diesen drei Wörtern beginnt das Buch eines anderen Propheten, Micha aus Moreschet, der über hundert Jahre später lebte (Mi 1,2).
-  - Er ruft alle als Zeugen an: So Daʿat Mikra. „Völker“ kann auch die Stämme Israels meinen. Vielleicht nahm Micha den Ruf später bewusst auf.
+  - Er ruft alle als Zeugen an: So Daʿat Mikra. „Völker“ kann auch die Stämme Israels meinen. F. Melzer (bei Daʿat Mikra) hört darin einen Anklang an Jehoschafat, der gesagt hatte: „Mein *Volk* ist wie dein *Volk*“ (V. 4).
   - Jemand hat die beiden verbunden: So Cogan, Alter und Olam ha-Tanach als eine Möglichkeit. In der Septuaginta fehlt der Satz. Ein Abschreiber könnte ihn an den Rand geschrieben haben, weil die Propheten fast gleich heißen.
 - *Was wurde aus ihm?* Wir erfahren es nicht. Kein Wort davon, dass man ihn freiließ, als er recht behalten hatte (McKenzie).
 
@@ -166,9 +169,11 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
 - *Ist das der Dank?* Drei Jahre zuvor hatte Achaw diesen Mann verschont und „mein Bruder“ genannt (20,32). Jetzt will der nur ihn treffen. „Dein Leben für seines“, hatte der Prophet gesagt (20,42; Helfgot, Alex Israel).
 - *Warum nur den König?* Fällt der Anführer, ist der Krieg zu Ende, und es sterben weniger Menschen (Daʿat Mikra, Leibtag). Cogan findet den Befehl militärisch seltsam. Er zeige dem Leser, dass sich hier Gottes Wort erfüllt.
 - *Zweiunddreißig:* So viele Könige zogen einst mit Ben-Hadad (20,1). Inzwischen stehen Offiziere an ihrer Stelle (20,24).
+- *Wusste er von der Prophezeiung?* Einige (bei Daʿat Mikra) vermuten es. Michajehu hatte vor vielen Menschen gesprochen, und Kundschafter konnten es weitermelden.
 - *Was schreit Jehoschafat?* *Wa-jisak* (וַיִּזְעַק).
   - Er betet: So die Chronik (2 Chr 18,31) und Raschi.
-  - Er ruft seine Leute, oder man erkennt ihn an der Stimme: So Radak (bei Daʿat Mikra). Heutige denken an seinen Schlachtruf oder seinen Dialekt aus dem Süden (Cogan, McKenzie).
+  - Er ruft den Aramäern etwas zu, und sie erkennen ihn an der Stimme: So Radak (bei Daʿat Mikra).
+  - Er ruft seine Leute zu Hilfe: Eine andere Erklärung bei Daʿat Mikra. Heutige denken an seinen Schlachtruf oder seinen Dialekt aus dem Süden (Cogan, McKenzie).
 
 **34 Ein Mann aber spannt den Bogen, ohne etwas zu ahnen, und trifft den König Israels zwischen den Gurten und dem Panzer. Da sagt er zu seinem Wagenlenker: „Wende um und bring mich aus dem Kampf, ich bin verwundet!“**
 - *Zufall?* *Le-tummo* (לְתֻמּוֹ) heißt „in seiner Arglosigkeit“. Der Schütze zielte wohl auf irgendeinen Kämpfer und wusste nicht, wen er vor sich hatte. So waren auch die Gäste Awschaloms arglos, *le-tummam* (לְתֻמָּם, 2 Sam 15,11; Cogan, Daʿat Mikra). Für die Menschen ist es Zufall. Für die Erzählung ist es Gottes Hand. Alle Wagenführer suchen den König vergeblich, und einer, der ihn nicht sucht, trifft ihn (Alex Israel).
@@ -193,7 +198,7 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
 
 **38 Man spült den Wagen am Teich von Schomron ab. Die Hunde lecken sein Blut, und die Dirnen baden dort, nach dem Wort, das der Ewige gesprochen hat.**
 - *Welches Wort?* Elijahu hatte es Achaw in Nawots Weinberg gesagt (21,19). Allerdings hieß es dort: an dem Ort, wo Nawots Blut geleckt wurde. Das war bei Jesreel und nicht in Schomron.
-  - Der Teich lag bei Jesreel: So Daʿat Mikra mit Raschi und Josephus. „Teich von Schomron“ heiße er, weil die Straße dorthin führte.
+  - Der Teich lag bei Jesreel: So Daʿat Mikra mit Raschi und Josephus. „Teich von Schomron“ heiße er, weil die Straße dorthin führte. Oder der König von Schomron habe ihn selbst angelegt, um seinen Gemüsegarten zu bewässern (21,2).
   - Es geht um die Art des Todes, oder der genaue Ort traf erst den Sohn: So Ralbag (siehe zu 21,19).
   - Es war das andere Wort: So Abarbanel (bei Olam ha-Tanach). „Dein Leben für seines“ (20,42).
   - Der Unterschied bleibt stehen: So Cogan und Alter. In Schomron fand man bei Grabungen ein kleines Becken von etwa fünf mal zehn Metern. Ob es dieser Teich ist, ist unsicher.
@@ -202,6 +207,7 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
   - Die Waffen wurden abgewaschen: So das Targum und die Peschitta, die alte syrische Übersetzung. Sie hören ein aramäisches Wort für „Rüstung“ heraus.
   - Bilder am Wagen: So Rava im Talmud. Isewel habe Bilder solcher Frauen an seinem Wagen anbringen lassen, und die wurden nun abgespült (Sanhedrin 39b).
   - Ein Bild für die Untreue: So McKenzie. „Dirne“ nennt die Bibel auch ein Volk, das anderen Göttern nachläuft.
+  - Ein Wink auf Isewel: So vermutet Daʿat Mikra. Jehu wird von ihren „Hurereien“ reden (2 Kön 9,22), und sie hatte Achaw verleitet (21,25).
   - Die Septuaginta fügt Schweine hinzu, die neben den Hunden lecken.
 
 **39–40 Was sonst noch von Achaw zu sagen ist, alles, was er tat, das Elfenbeinhaus, das er baute, und alle Städte, die er baute, das steht im Buch der Geschichte der Könige Israels. Achaw legt sich zu seinen Vätern, und Achasja, sein Sohn, wird König an seiner Stelle.**

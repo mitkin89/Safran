@@ -76,7 +76,7 @@ Wieder ist es ein Überraschungsangriff wie bei Gibeon (10,9). Das feindliche He
   - David verfolgt seine Feinde und schlägt sie selbst (Ps 18,38; 1 Sam 30,17). Im Midrasch leuchtet Gott ihm dabei nachts mit Blitzen.
   - Asa hat noch die Kraft, sie zu verfolgen. Schlagen muss sie Gott (2 Chr 14,10–12).
   - Joschafat kann nur noch singen (2 Chr 20,21–22).
-  - Chiskija kann nicht einmal das. Er liegt im Bett, und ein Engel schlägt das Heer Assyriens (2 Kön 19,35).
+  - Chiskijahu kann nicht einmal das. Er liegt im Bett, und ein Engel schlägt das Heer Assyriens (2 Kön 19,35).
   - Die Folgerung: Je größer das offene Wunder, desto schwächer war Israel. Im Buch Jehoschua läuft die Reihe umgekehrt, und Israel wird erwachsen.
 - *Wie kam das Heer so schnell nach Galiläa?* Das Lager stand in Gilgal bei Jericho (10,43). Bis nach Galiläa ist es viel weiter als bis Gibeon. Dozeman nennt die Frage ungelöst und schließt daraus, dass es der Erzählung nicht auf solche Einzelheiten ankommt. Shulman denkt an einen heimlichen Marsch, der vielleicht mehrere Nächte dauerte. Wer das annimmt, muss „morgen um diese Zeit“ (V. 6) wohl auf den letzten Abend vor dem Ziel beziehen.
 - *„Sie fielen über sie her“:* *Wajippelu* (וַיִּפְּלוּ) heißt wörtlich nur „sie fielen“. Gemeint ist, dass sie sich auf den Feind stürzten, wie die Räuber in Ijob 1,15 (Daʿat Mikra).

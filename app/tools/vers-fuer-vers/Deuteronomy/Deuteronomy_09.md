@@ -143,7 +143,7 @@ Mosche nennt das Kalb einfach „eure Sünde“ (חַטַּאתְכֶם). Auch s
   - Er übergeht die Strafen: So Hoffmann (siehe Einleitung).
   - Es würde abstoßen: So Alter. Den Rest eines Götzen im Leib zu haben, wäre für Dewarim unerträglich.
   - Er sagt es mittelbar: Für Daʿat Mikra meinen beide Bücher dasselbe. Aus diesem Bach, in dem der Staub lag, tranken die Israeliten (Ex 32,20).
-- *Was bedeutet der Bach?* So wird man Unreines los. König Joschija warf den Staub fremder Altäre in den Kidron (2 Kön 23,12). Auch die Bitte, Gott möge unsere Sünden „in die Tiefen des Meeres“ werfen (Mi 7,19), nimmt diesen Brauch als Bild (Tigay).
+- *Was bedeutet der Bach?* So wird man Unreines los. König Joschijahu warf den Staub fremder Altäre in den Kidron (2 Kön 23,12). Auch die Bitte, Gott möge unsere Sünden „in die Tiefen des Meeres“ werfen (Mi 7,19), nimmt diesen Brauch als Bild (Tigay).
 
 **22 „Auch in Tavera, in Massa und in Kibrot-Hattaawa habt ihr den Ewigen erzürnt.“**
 Drei Ortsnamen genügen, denn die Hörer kennen die Geschichten: das Feuer am Rand des Lagers (Num 11,1–3), den Streit um das Wasser (Ex 17,1–7), die Gier nach Fleisch (Num 11,4–34). Das Kalb war also kein einmaliger Ausrutscher (Tigay). Sforno verschärft es. Ihr hattet die zerbrochenen Tafeln gesehen und mein langes Fasten, und trotzdem ging es weiter. Massa, „Erprobung“ (מַסָּה), bezieht er dabei auf das Weinen, mit dem sie Gott später auf die Probe stellten. Das Massa aus Ex 17 lag ja vor dem Horeb.

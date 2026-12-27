@@ -222,7 +222,7 @@ Zum dritten Mal verspricht das Volk, Gott zu dienen (V. 18, 21 und 24; Dozeman).
 - *Und die umgekehrte Reihenfolge?* Am Sinai las Mosche erst das Buch des Bundes vor, dann stimmte das Volk zu. In Sichem stimmt es zuerst zu, und danach schließt Jehoschua den Bund (Olam ha-Tanach).
 
 **25 So schließt Jehoschua an jenem Tag einen Bund für das Volk und gibt ihm in Sichem Satzung und Recht.**
-- *Ist das ein neuer Bund?* Nein, der Bund vom Sinai wird erneuert, sagt Daʿat Mikra. So taten es später auch der Priester Jehojada (2 Kön 11,17) und König Joschija (2 Kön 23,3). Jehoschua vermittelt dabei zwischen Gott und dem Volk.
+- *Ist das ein neuer Bund?* Nein, der Bund vom Sinai wird erneuert, sagt Daʿat Mikra. So taten es später auch der Priester Jehojada (2 Kön 11,17) und König Joschijahu (2 Kön 23,3). Jehoschua vermittelt dabei zwischen Gott und dem Volk.
 - *Wozu noch einmal ein Bund, wenn der vom Sinai schon gilt?* An sich wäre er nicht nötig gewesen, sagt Ralbag, denn der Bund vom Sinai band schon alle späteren Generationen. Aber Jehoschua wusste als Prophet, dass Israel einmal fremden Göttern verfallen würde. Wer selbst zugesagt hat, hält sich eher daran.
 - *Was ist mit „Satzung und Recht“ gemeint?* *Chok umischpat* (חֹק וּמִשְׁפָּט) gab Gott dem Volk schon in Mara, bald nach dem Auszug (Ex 15,25; Alter, Olam ha-Tanach). Den Inhalt verrät der Text nicht.
   - Die Verpflichtung dieses Tages, allein Gott zu dienen: So Dozeman. Mosches Tora wird dadurch nicht ersetzt.

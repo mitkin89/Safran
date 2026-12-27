@@ -134,7 +134,7 @@ Gold trägt man nicht, weil es im Kampf schützt. Es zeigt, wie reich und mächt
 
 **9–10 Toi, der König von Hamat, hört, dass David das ganze Heer Hadadesers geschlagen hat. Er schickt seinen Sohn Joram zu König David, um ihn zu grüßen und ihm Glück zu wünschen. Denn Hadadeser hatte immer wieder gegen Toi Krieg geführt. Joram bringt Geräte aus Silber, Gold und Kupfer mit.**
 Bisher war nur von Besiegten die Rede. Hier kommt zum ersten Mal ein König freiwillig auf David zu.
-- *Wo lag Hamat?* *Chamat* (חֲמָת) war ein Königreich am Orontes in Syrien, nördlich von Zowa. Die Stadt heißt heute noch Hama (Daʿat Mikra). Alter und Kitchen rechnen es zur Welt der Hethiter, deren Kultur dort nach dem Ende ihres Großreichs weiterlebte. In der Tora zählt Hamat zu Kanaan (Gen 10,18; Daʿat Mikra).
+- *Wo lag Hamat?* *Hamat* (חֲמָת) war ein Königreich am Orontes in Syrien, nördlich von Zowa. Die Stadt heißt heute noch Hama (Daʿat Mikra). Alter und Kitchen rechnen es zur Welt der Hethiter, deren Kultur dort nach dem Ende ihres Großreichs weiterlebte. In der Tora zählt Hamat zu Kanaan (Gen 10,18; Daʿat Mikra).
   - Der Name des Königs, *To'i* (תֹּעִי), könnte hurritisch sein, also aus der Sprache eines alten Volkes in Nordsyrien stammen (eine Meinung bei Daʿat Mikra). Auch das passt in das bunte Völkergemisch im Norden Syriens.
 - *Warum schickt der König seinen Sohn?* Das zeigt, wie wichtig ihm der Besuch ist (Alter). Mehrere Gründe kommen zusammen.
   - Dankbarkeit: Hadadeser war ein „Mann der Kriege Tois“, *isch milchamot To'i* (אִישׁ מִלְחֲמוֹת תֹּעִי). So nennt der Text seinen ständigen Gegner. Daʿat Mikra denkt an ein Sprichwort: Der Feind meines Feindes ist mein Freund.

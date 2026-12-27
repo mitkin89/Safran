@@ -89,7 +89,7 @@ Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R.
 - *Worin unterscheidet sich die Chronik?* Sie erzählt dieselbe Zeit für andere Leser.
   - Wer fragt was? Das Königebuch spricht nach der Zerstörung und fragt: Warum? Die Chronik spricht zu Heimkehrern, die neu anfangen wollen, und zeigt: Umkehr ist möglich (Alex Israel, Helfgot).
   - Was fehlt dort? Vom Nordreich erzählt sie fast nichts, und von den großen Fehlern Davids und Schlomos schweigt sie (Alex Israel).
-  - Auch unser Kapitel fehlt: Dort heißt es nur, dass David alt war und Schlomo zum König machte (1 Chr 23,1). Von Adonija, Awischag und Batscheva kein Wort. Dafür wird Schlomo vor ganz Israel „ein zweites Mal“, *schenit* (שֵׁנִית), zum König gemacht (1 Chr 29,22).
+  - Auch unser Kapitel fehlt: Dort heißt es nur, dass David alt war und Schlomo zum König machte (1 Chr 23,1). Von Adonija, Awischag und Batscheva kein Wort. Dafür wird Schlomo vor ganz Israel „ein zweites Mal“, *schenit* (שֵׁנִית), zum König gemacht (1 Chr 29,22). Daʿat Mikra erklärt: Beim ersten Mal war alles in Eile geschehen, vor den Leuten aus Jerusalem und der Umgebung. Beim zweiten Mal kamen die Großen aus ganz Israel.
   - Zwei verschiedene Schlüsse: Das Königebuch endet mit Jehojachin, dem letzten Rest des Königshauses. Die Chronik endet mit Koresch, der den Bau des Tempels erlaubt (Leibtag).
 - *Wo begegnet man dem Buch in der Synagoge?* An dreizehn Schabbatot im Jahr stammt die Prophetenlesung aus dem Königebuch, dazu an einigen Festtagen. Aus keinem anderen der Früheren Propheten wird so oft gelesen (Daʿat Mikra).
 
@@ -120,11 +120,12 @@ Der Mann, der Goliat besiegte, liegt im Bett und zittert. Alter sieht darin eine
 - *Haben die Decken eine Bedeutung?* *Begadim* (hier בַּבְּגָדִים, „mit den Decken“) heißt auch „Kleider“.
   - Eine späte Strafe: So der Talmud. David hatte Schaul einen Zipfel vom Mantel geschnitten (1 Sam 24,5). Wer Kleider geringachtet, dem nützen sie am Ende nichts mehr (Berachot 62b). Alex Israel fragt, warum die Rabbinen am Anfang eines neuen Buches an diese alte Sache erinnern. Seine Antwort: Sie spüren, dass Davids Schwäche mit seiner Vergangenheit zu tun hat.
   - Ein Bild für die Herrschaft: Das überlegt Helfgot. Als Schauls Mantel riss, war das ein Zeichen für das verlorene Königtum (1 Sam 15,27–28). Vielleicht sitzt auch David das Königtum nicht mehr fest auf den Schultern. Von einem Königsmantel ist hier freilich keine Rede.
-- *Was ist am ersten Wort besonders?* Das Buch beginnt mit „und“: *we-ha-melech Dawid* (וְהַמֶּלֶךְ דָּוִד), „Und der König David“. Das passt zu einer Geschichte, die schon läuft. Daʿat Mikra sieht darin eine Form der Eröffnung, die es sonst so in keinem Buch gibt. Esra beginnt ähnlich, nimmt dort aber den Schluss der Chronik auf.
+- *Was ist am ersten Wort besonders?* Das Buch beginnt mit „und“: *we-ha-melech Dawid* (וְהַמֶּלֶךְ דָּוִד), „Und der König David“. Das passt zu einer Geschichte, die schon läuft. Auch andere Bücher beginnen mit „und“, aber dort folgt ein Verb: „Und es geschah“. Ein „und“ vor einem Hauptwort eröffnet sonst kein Buch (Daʿat Mikra). Esra beginnt ähnlich, nimmt dort aber den Schluss der Chronik auf.
 
 **2 Seine Diener sagen zu ihm: „Man suche für meinen Herrn, den König, ein unberührtes Mädchen. Sie soll dem König zu Diensten stehen und ihn pflegen. Sie soll in deinem Schoß liegen, dann wird meinem Herrn, dem König, warm.“**
 - *Wer sind diese Diener?* Hohe Beamte seines Hofes. Josephus macht aus ihnen Ärzte (bei Daʿat Mikra, Cogan, Olam ha-Tanach).
 - *War das damals eine Behandlung?* Ja. Ein kranker, kalter Körper sollte sich an einem gesunden wärmen. Alte ärztliche Texte kennen den Rat (Cogan). Koh 4,11 sagt: Wenn zwei beieinanderliegen, wird ihnen warm (Daʿat Mikra). Ralbag erklärt es genau: Decken wärmen nicht, sie halten nur die Wärme fest. Wer selbst keine mehr hat, braucht eine Wärmequelle.
+  - Sogar ein Fachwort kommt von hier: Nach Awischags Heimatort Schunem nannten Ärzte diese Behandlung „Schunamitismus“ (Daʿat Mikra).
 - *David hatte doch Frauen. Warum eine Fremde?* Das fragt man sich seit langem.
   - Ein junger Körper wärme besser: So Raschi (bei Daʿat Mikra).
   - Dahinter steckt Politik: So Alex Israel und Helfgot nach Leibtag. Man hätte still jemanden suchen können. Stattdessen lässt man im ganzen Land nach dem schönsten Mädchen suchen. Danach weiß jeder, wie schlecht es um den König steht. In V. 9 heißen Adonijas Gäste ebenfalls „Diener des Königs“, *awde ha-melech* (עַבְדֵי הַמֶּלֶךְ). Vielleicht waren es dieselben Leute, die einen Thronwechsel vorbereiten wollten.
@@ -141,15 +142,15 @@ Der Mann, der Goliat besiegte, liegt im Bett und zittert. Alter sieht darin eine
 - *Ist Awischag die Schulammit aus dem Hohelied?* Manche haben das vermutet, weil *Schunammit* (הַשּׁוּנַמִּית, „die Schunemiterin“) ähnlich klingt. Cogan hält es für eine Romanze ohne Grundlage. Daʿat Mikra erwähnt es als Vermutung anderer.
 - *„Er erkannte sie nicht“:* *Lo jedaʿah* (לֹא יְדָעָהּ) heißt: Er schlief nicht mit ihr. Warum steht das da?
   - Weil er alt war: So Alter, Cogan und Alex Israel. Der Leser denkt an den Mann, der einst nach Batscheva schicken ließ. Von dem ist nichts mehr übrig.
-  - Weil er sich beherrschte: So Daʿat Mikra. Es war eine Probe, und diesmal bestand er sie. Auch Ralbag sieht hier Davids Umkehr: So hoch sei er am Ende gestiegen, dass er die Schönste des Landes vor Augen hatte und sie nicht berührte.
+  - Weil er sich beherrschte: So Daʿat Mikra. Es war eine Probe, und diesmal bestand er sie. Auch Ralbag sieht hier Davids Umkehr: So hoch sei er am Ende gestiegen, dass er die Schönste des Landes vor Augen hatte und sie nicht berührte. Rabbi Jonatan Eybeschütz (bei Daʿat Mikra) sagt, warum es gerade diese Probe sein musste: Umkehr ist erst vollständig, wenn man in derselben Lage anders handelt.
   - Weil er es nicht durfte: So der Talmud (Sanhedrin 22a). Ein König dürfe höchstens achtzehn Frauen haben, und so viele hatte David.
   - Weil es später wichtig wird: Adonija wird genau diese Frau verlangen, und es kostet ihn das Leben (2,13–25). Der Leser muss wissen, wie sie zum König stand (Olam ha-Tanach, Daʿat Mikra).
 - *Achte auf „wissen“:* Im Hebräischen ist es dasselbe Verb. Der König „erkannte sie nicht“, *lo jedaʿah* (לֹא יְדָעָהּ). Bald heißt es von Adonijas Plan: „David weiß es nicht“, *lo jada* (לֹא יָדָע, V. 11), „du weißt es nicht“, *lo jadata* (לֹא יָדָעְתָּ, V. 18). Sein Körper und seine Herrschaft gleiten ihm zusammen aus den Händen (Alter, Cogan, Helfgot).
 - *Und was dachte Awischag?* Niemand fragt sie. Der Text sagt nur, wie schön sie war und dass sie diente.
 
 **5 Adonija, der Sohn der Chaggit, überhebt sich und sagt: „Ich werde König!“ Er schafft sich Wagen und Pferde an und fünfzig Mann, die vor ihm herlaufen.**
-- *Wer ist Adonija?* Davids vierter Sohn, geboren in Hebron (2 Sam 3,4). Er war jetzt zwischen fünfunddreißig und vierzig (Cogan, Daʿat Mikra). Sein Name *Adonija* (אֲדֹנִיָּה) bedeutet: „Mein Herr ist der Ewige.“
-- *Hatte er nicht recht?* Seine Rechnung war nicht dumm. Amnon und Awschalom waren tot, und vom zweiten Sohn, Kilaw, hört man nichts mehr. Er war der Älteste (Cogan, Alex Israel, Olam ha-Tanach). Auch in den Nachbarländern erbte meist der Älteste, wenn auch nicht immer (Cogan). Leibtag bemerkt: Gerade weil so viel für ihn spricht, muss das Buch erklären, warum Schlomo König wurde.
+- *Wer ist Adonija?* Davids vierter Sohn, geboren in Hebron (2 Sam 3,4). Er war jetzt zwischen fünfunddreißig und vierzig (Cogan, Daʿat Mikra). Sein Name *Adonija* (אֲדֹנִיָּה) bedeutet: „Mein Herr ist der Ewige.“ Auf einem Siegelabdruck vom Ende der Königszeit steht ein anderer Mann mit diesem Namen: „Adonijahu, der über das Haus gesetzt ist“ (Bild bei Daʿat Mikra).
+- *Hatte er nicht recht?* Seine Rechnung war nicht dumm. Amnon und Awschalom waren tot, und vom zweiten Sohn, Kilaw, hört man nichts mehr. Er war der Älteste (Cogan, Alex Israel, Olam ha-Tanach). Auch in den Nachbarländern erbte meist der Älteste, wenn auch nicht immer (Cogan). Zwingend war es auch in Israel nicht: David selbst war der jüngste Sohn (Daʿat Mikra). Leibtag bemerkt: Gerade weil so viel für ihn spricht, muss das Buch erklären, warum Schlomo König wurde.
 - *Was ist dann falsch?* Das Wort *mitnasse* (מִתְנַשֵּׂא), „er erhebt sich“.
   - Er macht sich selbst zum König: So Daʿat Mikra. Mit diesem Verb warf Korach Mosche vor, er erhebe sich über die Gemeinde (Num 16,3). Von einem König verlangt die Tora das Gegenteil: Sein Herz soll sich nicht über seine Brüder erheben (Dtn 17,20).
   - Er wartet nicht: So Helfgot. Der Vater lebt noch.
@@ -234,11 +235,11 @@ Zwei der ältesten Gefährten Davids sind dabei. Joaw führte sein Heer, seit er
 **14 „Sieh, während du dort noch mit dem König sprichst, komme ich nach dir herein und mache deine Worte voll.“**
 - *Was heißt „voll machen“?* *U-milleti et dewarajich* (וּמִלֵּאתִי אֶת־דְּבָרָיִךְ).
   - Ergänzen: So Ralbag, Alter und Daʿat Mikra. Natan sagt, was bei ihr fehlt.
-  - Bestätigen: So Cogan. Zwei Zeugen überzeugen mehr als einer.
+  - Bestätigen: So Cogan, und auch Daʿat Mikra hört das mit. Zwei Zeugen überzeugen mehr als einer.
 - *Darf ein Prophet so einen Plan schmieden?* Der Jerusalemer Talmud lernt aus unserem Vers, dass man auch Schlechtes über Menschen sagen darf, die einen Streit anzetteln. Denn Natan wollte ein Unglück verhindern (Pea 1,1; bei Daʿat Mikra).
 - *Warum sagt er nicht einfach: „Gott will Schlomo“?* Er hätte es gekonnt. Er selbst hatte dem Kind den Namen Jedidja gebracht, „weil der Ewige ihn liebte“ (2 Sam 12,24–25).
   - Menschen müssen das Ihre tun: So Abarbanel (bei Daʿat Mikra). Auch eine Zusage Gottes erfüllt sich nicht, wenn alle die Hände in den Schoß legen.
-  - David soll frei entscheiden: So Daʿat Mikra. Mit einem Gotteswort hätte Natan ihn gezwungen. So aber stellt er ihn auf die Probe: Hält der alte König ein Versprechen, an das ihn außer Batscheva niemand erinnern kann?
+  - David soll frei entscheiden: So vermutet Daʿat Mikra. Mit einem Gotteswort hätte Natan ihn gezwungen. So aber stellt er ihn auf die Probe: Hält der alte König ein Versprechen, an das ihn außer Batscheva niemand erinnern kann?
   - Hier zeigt sich, wie ein Königtum funktioniert: So Alex Israel. Die Entscheidung fällt im Palast, durch das Wort des Königs.
   - Er verhält sich eben anders als früher: Olam ha-Tanach sieht hier eher einen erfahrenen Mann des Hofes, der hinter den Kulissen handelt.
 
@@ -249,7 +250,7 @@ Zwei der ältesten Gefährten Davids sind dabei. Joaw führte sein Heer, seit er
   - Vielleicht war Batscheva eifersüchtig: Das überlegt Daʿat Mikra. Dann verstünde man auch, warum sie später gern bereit ist, Awischag an Adonija abzugeben (2,18).
 - *Durfte sie einfach hineingehen?* Radak (bei Daʿat Mikra und Cogan) erklärt: Das innere Zimmer, *ha-chadra* (הַחַדְרָה), war allen verschlossen, nur nicht der Ehefrau. Natan dagegen wird angemeldet (V. 23).
 - *Warum so förmlich?* Sie verneigt sich, *wa-tikkod* (וַתִּקֹּד), und wirft sich nieder, *wa-tischtachu* (וַתִּשְׁתַּחוּ). Alter hat den Eindruck, dass zwischen beiden nur noch das Hofzeremoniell übrig ist.
-- *Zwei Wörter vom König:* *Ma lach* (מַה־לָּךְ), „Was hast du?“ So fragte David auch die kluge Frau aus Tekoa (2 Sam 14,5). Er merkt, dass sie nicht ohne Grund kommt (Radak und Malbim bei Daʿat Mikra).
+- *Zwei Wörter vom König:* *Ma lach* (מַה־לָּךְ), „Was hast du?“ So fragte David auch die kluge Frau aus Tekoa (2 Sam 14,5). Er merkt, dass sie nicht ohne Grund kommt (Radak; Malbim bei Daʿat Mikra).
 
 **17–18 Sie sagt zu ihm: „Mein Herr, du selbst hast deiner Magd beim Ewigen, deinem Gott, geschworen: ‚Schlomo, dein Sohn, wird nach mir König sein, und er wird auf meinem Thron sitzen.‘ Und nun, sieh, Adonija ist König geworden, und du, mein Herr und König, weißt es nicht!“**
 Batscheva spricht nicht einfach nach, was Natan ihr vorgesagt hat. Sie macht es besser.
@@ -285,6 +286,7 @@ Auch die Gästeliste hat sie verändert.
   - Aus Anstand: So Rabbi Josef Kara (bei Daʿat Mikra). Man hört nicht zu, wenn ein anderer beim König vorspricht.
   - Aus Vorsicht: So derselbe und Ralbag. Hätte sie dabeigestanden, hätte David gemerkt, dass alles abgesprochen war.
 - *Ein Prophet auf den Knien:* Der Mann, der einst rief „Du bist der Mann!“ (2 Sam 12,7), liegt mit dem Gesicht am Boden. Daraus lernte man die Regel, dass auch ein Prophet sich vor dem König niederwirft (Maimonides, bei Daʿat Mikra).
+- *Warum fragt David ihn nicht „Was hast du?“* Batscheva hatte er so gefragt (V. 16). Abarbanel (bei Daʿat Mikra) antwortet: Einen Propheten fragt man nicht, warum er kommt.
 - *„Und siehe“:* *We-hinne* (וְהִנֵּה) macht den Augenblick lebendig. Für David kommt der Besuch überraschend, der Leser weiß Bescheid.
 
 **24–25 Natan sagt: „Mein Herr und König, hast du gesagt: ‚Adonija wird nach mir König sein, und er wird auf meinem Thron sitzen‘? Denn heute ist er hinabgegangen und hat Rinder, Mastvieh und Schafe in Menge geschlachtet. Er hat alle Söhne des Königs eingeladen, die Obersten des Heeres und den Priester Ewjatar. Jetzt essen und trinken sie vor ihm und rufen: ‚Es lebe der König Adonija!‘“**
@@ -295,7 +297,7 @@ Natan tut, als wisse er von Batscheva nichts.
 - *Was ist neu in seinem Bericht?*
   - „Heute“, *ha-jom* (הַיּוֹם), und „jetzt sitzen sie da“, *we-hinnam ochlim we-schotim* (וְהִנָּם אֹכְלִים וְשֹׁתִים): Es geschieht in diesem Augenblick.
   - „Es lebe der König Adonija!“, *jechi ha-melech Adonijahu* (יְחִי הַמֶּלֶךְ אֲדֹנִיָּהוּ): Diesen Ruf hat der Erzähler nicht erwähnt. Vielleicht rief es wirklich jemand, vielleicht spitzt Natan zu (Helfgot, Alter).
-  - „Die Obersten des Heeres“, *sare ha-zawa* (שָׂרֵי הַצָּבָא), in der Mehrzahl: Das klingt nach dem ganzen Offizierskorps (Alter). Joaws Namen lässt er weg. Daʿat Mikra vermutet, dass er den alten König nicht reizen wollte. Einige Septuaginta-Handschriften setzen hier „Joaw, den Obersten des Heeres“ ein und gleichen den Vers an V. 19 an (Cogan).
+  - „Die Obersten des Heeres“, *sare ha-zawa* (שָׂרֵי הַצָּבָא), in der Mehrzahl: Das klingt nach dem ganzen Offizierskorps (Alter). Joaws Namen lässt er weg. M. Seidel (bei Daʿat Mikra) vermutet, dass er den alten König nicht reizen wollte. Einige Septuaginta-Handschriften setzen hier „Joaw, den Obersten des Heeres“ ein und gleichen den Vers an V. 19 an (Cogan).
 
 **26–27 „Mich aber, deinen Diener, den Priester Zadok, Benajahu, den Sohn Jehojadas, und deinen Diener Schlomo hat er nicht eingeladen. Ist das von meinem Herrn, dem König, ausgegangen? Und du hast deinen Diener nicht wissen lassen, wer nach meinem Herrn, dem König, auf seinem Thron sitzen wird?“**
 - *Warum redet er von sich?* *We-li ani awdecha* (וְלִי אֲנִי־עַבְדֶּךָ), „mich, ja mich, deinen Diener“. Er spielt den Gekränkten: Nach so vielen Jahren hätte ich doch als Erster davon erfahren müssen (Cogan, Alter).
@@ -310,6 +312,7 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 
 **29–30 Der König schwört: „So wahr der Ewige lebt, der mich aus aller Not befreit hat: Wie ich dir beim Ewigen, dem Gott Israels, geschworen habe: ‚Schlomo, dein Sohn, wird nach mir König sein, und er wird auf meinem Thron sitzen an meiner Stelle‘, so mache ich es heute!“**
 - *Woher kommt diese Schwurformel?* „Der mich aus aller Not befreit hat“, *ascher pada et nafschi mi-kol zara* (אֲשֶׁר־פָּדָה אֶת־נַפְשִׁי מִכָּל־צָרָה). Mit denselben Worten schwor David als junger König in Hebron (2 Sam 4,9; Daʿat Mikra). In einem einzigen Satz klingt sein ganzes Leben nach.
+  - Zugleich ist es eine Antwort an Natan: Der hatte Batscheva geraten, „dein Leben“ zu retten, *nafschech* (נַפְשֵׁךְ, V. 12). David sagt nun, wer „mein Leben“ gerettet hat, *nafschi* (נַפְשִׁי): Gott (Daʿat Mikra).
 - *Er schwört noch einmal, diesmal laut:* Damit ist das geheime Versprechen öffentlich.
 - *Welches Wort ist neu?* *Tachtai* (תַּחְתָּי), „an meiner Stelle“. Bisher hieß es nur „nach mir“, *acharai* (אַחֲרַי). David versteht, dass ein Versprechen für die Zukunft nicht mehr genügt. Schlomo soll jetzt gleich König werden, solange der Vater lebt (Alter nach Fokkelman, Daʿat Mikra). Und er setzt hinzu: „heute“, *ha-jom ha-se* (הַיּוֹם הַזֶּה).
 - *Wie wächst Gottes Name mit?* Natan hatte nur „geschworen“ gesagt, Batscheva „beim Ewigen, *deinem* Gott“. David sagt: „beim Ewigen, dem Gott *Israels*“, *elohe Jisrael* (אֱלֹהֵי יִשְׂרָאֵל). Aus einer Sache zwischen Mann und Frau wird eine Sache des ganzen Volkes (Alter).
@@ -325,6 +328,7 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 **32 König David sagt: „Ruft mir den Priester Zadok, den Propheten Natan und Benajahu, den Sohn Jehojadas!“ Sie kommen vor den König.**
 - *Warum diese drei?* Ein Priester salbt, ein Prophet bezeugt Gottes Wahl, ein Offizier sorgt für Sicherheit. Damit steht das ganze Reich hinter Schlomo.
 - *Warum steht Zadok jetzt vorn?* Er wird salben. Natan hatte bei den Ausgeschlossenen zuerst sich genannt, der König ordnet nach der Aufgabe (Daʿat Mikra).
+  - Eine Rangordnung: Der Talmud liest aus unseren Versen ab, wer wem vorgeht. Der König steht über dem Hohenpriester, denn David nennt sich vor Zadok „euren Herrn“ (V. 33). Der Hohepriester steht über dem Propheten, denn Zadok wird vor Natan genannt (V. 34; Horajot 13a; bei Daʿat Mikra).
 
 **33 Der König sagt zu ihnen: „Nehmt die Diener eures Herrn mit. Setzt meinen Sohn Schlomo auf mein eigenes Maultier und führt ihn hinab zum Gichon.“**
 - *Warum gerade das Maultier?* *Ha-pirda ascher li* (הַפִּרְדָּה אֲשֶׁר־לִי), „die Mauleselin, die mir gehört“. Auf dem Tier des Königs darf niemand sonst reiten. Die Mischna macht daraus eine Regel (Mischna Sanhedrin 2,5; bei Daʿat Mikra). Jeder am Straßenrand versteht sofort, was er sieht. Als später Mordechai geehrt wird, setzt man ihn auf das Pferd des Königs (Est 6,8; Cogan).
@@ -344,7 +348,7 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 - *Welche Stufen hat die Krönung?* Olam ha-Tanach setzt sie aus den drei Berichten (V. 33–35.38–40.43–48) zusammen: Der König bestimmt den Erben, der reitet auf dem Königstier zur Quelle, wird gesalbt, das Schofar ertönt, alle rufen, der Zug kehrt zurück, und er setzt sich auf den Thron.
 
 **35 „Dann zieht hinter ihm her hinauf. Er soll kommen und sich auf meinen Thron setzen. Er wird an meiner Stelle König sein, denn ihn habe ich bestimmt, Fürst über Israel und über Jehuda zu sein.“**
-- *Was heißt „Nagid“?* *Nagid* (נָגִיד), „Fürst“, heißt in Schmuel und Könige einer, den Gott zum Herrscher bestimmt hat: Schaul (1 Sam 9,16), David (2 Sam 5,2), später Jerowam (14,7), Bascha (16,2) und Chiskijahu (2 Kön 20,5). Hier ist es der Vater, der ihn einsetzt.
+- *Was heißt „Nagid“?* *Nagid* (נָגִיד), „Fürst“, heißt in Schmuel und Könige einer, den Gott zum Herrscher bestimmt hat: Schaul (1 Sam 9,16), David (2 Sam 5,2), später Jerowam (14,7), Bascha (16,2) und Chiskijahu (2 Kön 20,5). Hier ist es der Vater, der ihn einsetzt. Daʿat Mikra erwägt, dass das Wort ursprünglich „Hirte“ bedeutete. Als Hirten Israels bezeichnet Gott auch David (2 Sam 5,2).
 - *Warum „über Israel und über Jehuda“?* Das Reich bestand aus zwei Teilen. Nach den Aufständen Awschaloms und Schewas hörte man das besonders deutlich (Olam ha-Tanach). Adonija hatte vor allem Jehuda umworben. David will den ganzen Verband (Alter). In V. 34 heißt es nur „König über Israel“: Dort geht es um die Salbung, und die gilt dem ganzen Volk (Cogan).
 - *„Hinter ihm her“:* Ein König Israels geht seinem Volk voran (Daʿat Mikra).
 - *Wie viele Befehle gibt David?* Alex Israel zählt von V. 32 an neun. So redet kein Verwirrter.
@@ -369,11 +373,13 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 **39 Der Priester Zadok nimmt das Ölhorn aus dem Zelt und salbt Schlomo. Sie blasen das Schofar, und das ganze Volk ruft: „Es lebe der König Schlomo!“**
 - *Aus welchem Zelt?* *Ha-ohel* (הָאֹהֶל) ist wohl das Zelt in der Davidsstadt, in dem die Lade stand (2 Sam 6,17; Daʿat Mikra, Cogan, Olam ha-Tanach). Radak (bei Daʿat Mikra) hält auch das alte Zelt in Gibeon für möglich.
 - *Was für ein Öl war das?* Nach der Überlieferung das Salböl, das Mosche in der Wüste bereitet hatte (Ex 30,22–33; bei Daʿat Mikra).
-- *Warum ein Horn?* *Keren ha-schemen* (קֶרֶן הַשֶּׁמֶן), „das Horn mit dem Öl“. Ein Horn steht für Kraft. Channa hatte gesungen, Gott werde „das Horn seines Gesalbten“ erheben, *keren meschicho* (קֶרֶן מְשִׁיחוֹ, 1 Sam 2,10; Daʿat Mikra). Der Talmud achtet auf den Unterschied: Schaul und Jehu wurden aus einem Krug gesalbt, und ihre Herrschaft endete. David und Schlomo wurden aus einem Horn gesalbt, und ihre blieb (Megilla 14a).
+- *Warum ein Horn?* *Keren ha-schemen* (קֶרֶן הַשֶּׁמֶן), „das Horn mit dem Öl“. Vielleicht, weil ein Horn für Kraft steht. Channa hatte gesungen, Gott werde „das Horn seines Gesalbten“ erheben, *keren meschicho* (קֶרֶן מְשִׁיחוֹ, 1 Sam 2,10; Daʿat Mikra). Der Talmud achtet auf den Unterschied: Schaul und Jehu wurden aus einem Krug gesalbt, und ihre Herrschaft endete. David und Schlomo wurden aus einem Horn gesalbt, und ihre blieb (Megilla 14a).
+- *Wie salbte man einen König?* „Wie einen Kranz“, *kemin neser* (כְּמִין נֵזֶר), sagt der Talmud (Horajot 12a). Raschi (bei Daʿat Mikra) beschreibt, dass man ihm Öl zwischen die Augenlider strich.
 - *Priester, Prophet und Volk:* Jetzt hat Schlomo alles, was Adonija fehlte (Helfgot).
 
 **40 Das ganze Volk zieht hinter ihm hinauf. Die Leute spielen auf Flöten und freuen sich so sehr, dass die Erde von ihrem Lärm zerspringt.**
 - *Wie kann die Erde zerspringen?* *Wa-tibbaka ha-arez be-kolam* (וַתִּבָּקַע הָאָרֶץ בְּקוֹלָם). Es ist eine Übertreibung, wie man sie auch heute gebraucht. Mit demselben Verb öffnete sich der Boden unter Korachs Leuten (Num 16,31; Daʿat Mikra, Cogan).
+- *Wer hat die Musik bestellt?* Niemand. Salbung, Schofar und Ruf hatte David befohlen (V. 34), von Flöten sagte er nichts. Das Volk kam selbst darauf (Daʿat Mikra). Eine Flöte aus Knochen aus der Zeit des Ersten Tempels ist erhalten (Bild bei Daʿat Mikra).
 - *Wozu erzählt der Vers das?* Für die Handlung: So laut ist es, dass man es bis zur Rogelquelle hört. Und für die Politik: Das Volk steht hinter Schlomo (Alter).
 - *Lesart:* Statt „Sie spielten auf Flöten“, *mechallelim ba-chalilim* (מְחַלְּלִים בַּחֲלִלִים), sagt die Septuaginta: „Sie tanzten Reigen“. Im Hebräischen sehen beide Sätze fast gleich aus. Musik oder Tanz, die Freude ist dieselbe. Cogan bleibt bei den Flöten, weil es hier auf den Lärm ankommt.
 - *Freude als roter Faden:* Vom Jubel des Volkes ist im Buch fast nur bei Schlomo die Rede (4,20; 8,66), einmal bei König Chiram, der sich über Schlomo freut (5,21), und dann erst wieder, als der kleine Joasch gerettet auf dem Thron steht (2 Kön 11,14.20; Daʿat Mikra).
@@ -386,6 +392,7 @@ Genau in dem Augenblick, in dem der Tisch leer ist, kippt die Geschichte.
 **42 Er redet noch, da kommt Jonatan, der Sohn des Priesters Ewjatar. Adonija sagt: „Komm! Du bist ein tüchtiger Mann und bringst gewiss gute Nachricht.“**
 - *Woher kennt man Jonatan?* Beim Aufstand Awschaloms brachte er David heimlich Nachrichten (2 Sam 15,27; 17,17–21). Damals wartete er an derselben Quelle, der Rogelquelle.
 - *Was ist so traurig an Adonijas Satz?* Er schließt vom Boten auf die Botschaft. Genauso sprach David, als er auf Nachricht von Awschalom wartete: „Das ist ein guter Mann, er kommt mit guter Botschaft“, *isch tow se* (אִישׁ־טוֹב זֶה, 2 Sam 18,27). Auch David irrte sich (Alter, Daʿat Mikra).
+  - Wie konnte er sich so täuschen? Malbim (bei Daʿat Mikra) vermutet: Adonija hielt den Jubel aus der Stadt für seinen eigenen. Er glaubte, nun riefen auch die Jerusalemer „Es lebe der König Adonija!“
 - *Ein Wort zum Merken:* „Ein tüchtiger Mann“, *isch chajil* (אִישׁ חַיִל). In V. 52 wird Schlomo dasselbe Wort über Adonija gebrauchen.
 
 **43–45 Jonatan antwortet: „Im Gegenteil! Unser Herr, der König David, hat Schlomo zum König gemacht. Der König hat den Priester Zadok, den Propheten Natan, Benajahu, den Sohn Jehojadas, und die Kreti und Pleti mit ihm geschickt. Sie haben ihn auf das Maultier des Königs gesetzt, und der Priester Zadok und der Prophet Natan haben ihn am Gichon zum König gesalbt. Voll Freude sind sie von dort hinaufgezogen, und die Stadt ist in Aufruhr. Das ist der Lärm, den ihr gehört habt.“**
@@ -408,7 +415,7 @@ Drei Verben, und das Fest ist vorbei: Sie erschraken, *wa-jecherdu* (וַיֶּ�
 - *Ein Echo:* So stoben die Königssöhne schon einmal von einem Fest auseinander, als Awschalom Amnon töten ließ (2 Sam 13,29; Alter).
 
 **50 Adonija aber fürchtet sich vor Schlomo. Er steht auf, geht und fasst die Hörner des Altars.**
-Eben noch hieß es: „Ich werde König!“ Jetzt klammert er sich an einen Stein.
+Eben noch hieß es: „Ich werde König!“ Jetzt klammert er sich an einen Stein. Daʿat Mikra hört darin ein Urteil: Wer sich so von der Angst treiben lässt, taugt nicht zum König. Auch Schaul musste zugeben: „Ich fürchtete das Volk“ (1 Sam 15,24).
 - *Was sind die Hörner des Altars?* *Karnot ha-misbeach* (קַרְנוֹת הַמִּזְבֵּחַ) sind vier Zacken an den oberen Ecken (Ex 27,2). In Megiddo, Beerscheba, Arad und anderen Orten hat man solche Altäre gefunden (Olam ha-Tanach, Cogan). An die Hörner strich man das Blut der Opfer. Vielleicht galten sie deshalb als der heiligste Teil (Cogan).
 - *Warum hilft das?* Wer sich an den Altar flüchtete, stand unter Gottes Schutz. Einen Mörder schützt der Altar nach der Tora nicht: „Von meinem Altar weg sollst du ihn holen“, *me-im misbechi* (מֵעִם מִזְבְּחִי, Ex 21,14).
   - Vor dem König schützt er doch: Maimonides unterscheidet. Wer vor einem Gericht wegen Mordes verurteilt ist, den holt man weg. Wem aber nur der König den Tod androht, der ist am Altar sicher (Hilchot Rozeach 5,14). So passt Adonija dorthin und Joaw später nicht (2,28–34; Daʿat Mikra, Alex Israel, Helfgot).
@@ -420,7 +427,7 @@ Eben noch hieß es: „Ich werde König!“ Jetzt klammert er sich an einen Stei
 
 **52 Schlomo sagt: „Wenn er sich als tüchtiger Mann erweist, fällt kein Haar von ihm auf die Erde. Wird aber Böses an ihm gefunden, dann stirbt er.“**
 Schlomos erste Worte im ganzen Buch.
-- *Schwört er?* Nein. Adonija hatte einen Schwur verlangt. Er bekommt eine Bedingung (Alter).
+- *Schwört er?* Nein. Adonija hatte einen Schwur verlangt. Er bekommt eine Bedingung (Alter). Daʿat Mikra ist vorsichtiger: Ob Schlomo auch noch schwor, sagt der Text nicht.
 - *Was heißt „ein tüchtiger Mann“?* *Ben chajil* (בֶן־חַיִל): einer, der anständig ist und nichts gegen den König plant (Olam ha-Tanach). Eben hatte Adonija seinen Boten so genannt, *isch chajil* (אִישׁ חַיִל, V. 42). Nun muss er sich das Lob selbst verdienen (Alter, Helfgot).
 - *Und „Böses“?* *Raa* (רָעָה). Schlomo sagt nicht, was er damit meint. Darin hören die einen Weisheit und die anderen eine Drohung.
   - Milde mit klarer Grenze: So Daʿat Mikra. Er vergibt, und zugleich zeigt er, dass er König ist. Malbim (bei Daʿat Mikra) fügt hinzu: Am Tag der Krönung vergab ein König gern.

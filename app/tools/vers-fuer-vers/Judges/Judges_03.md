@@ -28,7 +28,7 @@ Die Liste folgt dem Rand des Landes: von der Küste im Südwesten nach Norden bi
 - *Welche Kanaaniter sind gemeint?* Daʿat Mikra denkt an die Bewohner der nördlichen Küste, bei Akko, und der Ebenen. Hattin erinnert daran, dass *Kenaani* (הַכְּנַעֲנִי) auch „Händler“ bedeuten kann. Dann wären hier die Kaufleute gemeint, die den Seehandel beherrschten.
 - *Wer sind die Sidonier?* Die Bewohner der Küste mit Tyrus, Sidon und Byblos, also die Phönizier (Daʿat Mikra). Israel hat sie nie unterworfen. Später holten Schlomo und Achaw sich von dort Frauen (1 Kön 11,1; 16,31; Sasson).
 - *Lebten die Hiwiter nicht in Gibeon?* Auch dort (Jos 9,7). Der Hauptteil dieses Volkes saß aber nach Daʿat Mikra im Norden, im Tal zwischen den beiden Gebirgszügen des Libanon (vgl. Jos 11,3).
-- *Wo liegen Baal-Hermon und Lebo-Hamat?* *Baal Chermon* (בַּעַל חֶרְמוֹן) ist wohl derselbe Ort, der in Jos 13,5 Baal-Gad heißt. Daʿat Mikra sucht ihn bei Baalbek. *Lewo Chamat* (לְבוֹא חֲמָת) versteht der Kommentar als die Straße, die von der Küste zur Stadt Hamat in Syrien führt (zu beiden Namen siehe zu Jos 11,17 und 13,5).
+- *Wo liegen Baal-Hermon und Lebo-Hamat?* *Baal Chermon* (בַּעַל חֶרְמוֹן) ist wohl derselbe Ort, der in Jos 13,5 Baal-Gad heißt. Daʿat Mikra sucht ihn bei Baalbek. *Lewo Hamat* (לְבוֹא חֲמָת) versteht der Kommentar als die Straße, die von der Küste zur Stadt Hamat in Syrien führt (zu beiden Namen siehe zu Jos 11,17 und 13,5).
 
 **4 Durch sie wird Israel geprüft: Wird es auf die Gebote hören, die der Ewige ihren Vätern durch Mosche gegeben hat?**
 Der Satz kehrt zu 2,22 zurück und schließt den Gedanken ab. Nach Daʿat Mikra ist dies der eigentliche Zweck. Nur deswegen blieben die Völker, und nur deswegen hatte Jehoschua sie nicht alle besiegt.

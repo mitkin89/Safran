@@ -52,7 +52,7 @@ Bevor David über Menschen redet, redet er über Gott.
 **5 „Du weißt auch, was mir Joaw, der Sohn der Zeruja, angetan hat, was er den beiden Heerführern Israels tat, Awner, dem Sohn Ners, und Amasa, dem Sohn Jeters: Er hat sie umgebracht. Mitten im Frieden hat er Kriegsblut vergossen. Kriegsblut klebt an dem Gürtel um seine Hüften und an den Schuhen an seinen Füßen.“**
 - *Was hatte Joaw getan?* Awner wollte mit David Frieden schließen und das Reich einen. Joaw rief ihn heimlich zurück und erstach ihn (2 Sam 3,27). Amasa sollte an Joaws Stelle Heerführer werden. Joaw griff ihm zum Kuss an den Bart und erstach ihn (2 Sam 20,9–10).
 - *Was heißt „mir“?* „Was Joaw *mir* angetan hat“, *ascher asa li* (אֲשֶׁר־עָשָׂה לִי).
-  - Awschaloms Tod: So Ralbag. David hatte befohlen, seinen Sohn zu schonen, und Joaw tötete ihn trotzdem (2 Sam 18,14). Warum sagt David es nicht offen? Alter vermutet: Dieser Tod nützte dem Reich, darum lässt er sich nicht als Verbrechen nennen. Verzeihen konnte er ihn nicht.
+  - Awschaloms Tod: So Ralbag. David hatte befohlen, seinen Sohn zu schonen, und Joaw tötete ihn trotzdem (2 Sam 18,14). Warum sagt David es nicht offen? Alter vermutet: Dieser Tod nützte dem Reich, darum lässt er sich nicht als Verbrechen nennen. Daʿat Mikra erinnert daran, dass Awschalom ein Aufrührer war und nach dem Recht den Tod verdient hatte. Verzeihen konnte er ihn nicht.
   - Die Morde fielen auf ihn zurück: So Daʿat Mikra. Wenn der König einen Mörder in seinem Dienst nicht bestraft, trägt er die Schuld mit. Im Norden glaubten wohl manche, David habe es so gewollt (Helfgot).
   - Der Brief über Urija: So ein Midrasch, den Raschi anführt (bei Daʿat Mikra und Alex Israel). Joaw habe Davids Brief herumgezeigt.
 - *Was ist „Kriegsblut im Frieden“?* *Deme milchama be-schalom* (דְּמֵי־מִלְחָמָה בְּשָׁלֹם).
@@ -60,6 +60,7 @@ Bevor David über Menschen redet, redet er über Gott.
   - Das Wort erinnert an den Tatort: Dreimal hieß es von Awner, er sei „in Frieden“ gegangen, *be-schalom* (בְּשָׁלוֹם, 2 Sam 3,21–23). Und zu Amasa sagte Joaw, bevor er zustach: „Geht es dir gut, mein Bruder?“, *ha-schalom atta achi* (הֲשָׁלוֹם אַתָּה אָחִי, 2 Sam 20,9; Alter).
   - Er konnte mit dem Krieg nicht aufhören: So Alex Israel. Joaw traute keinem Frieden, und wo einer entstand, zerstörte er ihn.
 - *Warum Gürtel und Schuhe?* Sie gehören zur Ausrüstung eines Soldaten (Jes 5,27; Daʿat Mikra, Alex Israel). Man sieht einen Mann vor sich, der von oben bis unten bespritzt ist (Alter). Am Gürtel hing auch das Schwert, mit dem er Amasa täuschte (2 Sam 20,8; Ralbag).
+  - Oder tat er es mit Absicht? Manche verstehen: Joaw strich sich das Blut selbst an Gürtel und Schuhe, um sich als Rächer seines Bruders zu rühmen. Dann käme zur Tat noch der Hohn, sagt Abarbanel (beide bei Daʿat Mikra).
 - *Lesart:* Zwei andere Fassungen verschieben den Sinn.
   - „*Unschuldiges* Blut“ statt des zweiten „Kriegsblut“: So die Septuaginta. Sie sagt gleich, worum es geht: Die beiden waren unschuldig.
   - „An *meinem* Gürtel … an *meinen* Schuhen“: So eine Gruppe von Septuaginta-Handschriften und eine altlateinische Übersetzung (bei Cogan). Dann klebt das Blut an *David*. Er will sich davon befreien, bevor er stirbt.
@@ -79,6 +80,7 @@ Mitten zwischen zwei düsteren Aufträgen steht ein heller. Auch das soll ein K�
 - *Warum gerade der Tisch?* Olam ha-Tanach entdeckt ein Muster: Jeder bekommt zurück, was er gegeben hat. Barsillai brachte Essen, seine Söhne sollen essen, *be-ochle schulchanecha* (בְּאֹכְלֵי שֻׁלְחָנֶךָ). Joaw vergoss Blut im Frieden, er soll nicht in Frieden sterben. Schimi nannte David „Mann des Blutes“, er soll mit Blut enden.
 - *Was bedeutete es, am Königstisch zu essen?* Es war Ehre und zugleich Versorgung auf Lebenszeit (Cogan, Olam ha-Tanach). So hatte David Jonatans Sohn Mefiboschet behandelt (2 Sam 9,7).
 - *Was ist „Güte“?* *Chessed* (חֶסֶד) ist mehr als Dankbarkeit. Es ist Treue zu einem, der auch treu war (Cogan, Daʿat Mikra). Barsillai hatte viel gewagt: Hätte Awschalom gesiegt, wäre er verloren gewesen.
+- *Haben nicht auch andere geholfen?* Doch. Schowi aus dem Königshaus von Ammon und Machir, der Sohn Ammiels, brachten ebenfalls Vorräte (2 Sam 17,27). David erwähnt sie nicht. Daʿat Mikra hält es für möglich, dass Schowi seinen Lohn schon hatte: Schlomo war mit der Ammoniterin Naama verheiratet (14,21). Und Ammiel war wohl der Vater Batschevas (1 Chr 3,5).
 - *Hat man später noch von der Familie gehört?* Vielleicht. Zur Zeit Jirmejahus gab es bei Betlehem einen Ort „Gerut Kimham“ (Jer 41,17). Und unter den Heimkehrern aus Babylon waren „Söhne Barsillais“ (Esr 2,61; Daʿat Mikra, Olam ha-Tanach).
 
 **8 „Bei dir ist auch Schimi, der Sohn des Gera, der Binjaminiter aus Bachurim. Er hat mich mit einem schlimmen Fluch verflucht an dem Tag, als ich nach Machanajim ging. Dann kam er mir an den Jordan entgegen, und ich schwor ihm beim Ewigen: ‚Ich töte dich nicht mit dem Schwert.‘“**
@@ -100,6 +102,7 @@ Davids letzte Worte in dieser Erzählung lauten *be-dam scheol* (בְּדָם ש
 - *Warum lässt es David keine Ruhe?*
   - Ein Fluch war gefährlich: So Olam ha-Tanach als Vermutung. Man glaubte, ein Fluch wirke, solange der lebt, der ihn ausgesprochen hat.
   - Die Milde war politisch: So Alter und Cogan. Damals brauchte David Binjamin. Den Schmerz über die Demütigung hatte er nie verloren.
+  - Die Milde war ein Fehler: So Daʿat Mikra, vorsichtig formuliert. Im Talmud heißt es: Verzichtet ein König auf die Ehre, die ihm zusteht, so gilt der Verzicht nicht (Ketubbot 17a). Und gleich nachdem David Schimi verziehen hatte, brach der nächste Aufstand los, der Schewas, wieder unter einem Mann aus Binjamin (2 Sam 20,1).
 - *Ein Gegenbild:* Auf der Flucht hatte David gesagt: Lasst ihn fluchen, vielleicht hat Gott es ihm aufgetragen (2 Sam 16,10–12). Derselbe Mensch konnte beides sagen. Das Buch lässt beide Sätze stehen.
 
 **10–11 David legt sich zu seinen Vätern und wird in der Davidsstadt begraben. Vierzig Jahre war David König über Israel: Sieben Jahre regierte er in Hebron, und in Jerusalem regierte er dreiunddreißig Jahre.**
@@ -107,7 +110,7 @@ Davids letzte Worte in dieser Erzählung lauten *be-dam scheol* (בְּדָם ש
 - *Wo liegt sein Grab?* In der Davidsstadt, dem schmalen Hügel südlich des späteren Tempels. Noch zur Zeit Nechemjas kannte man die Stelle (Neh 3,16).
   - Hat man es gefunden? Am Südende des Hügels wurden große, in den Fels gehauene Gänge entdeckt, einer davon gut sechzehn Meter lang. Vielleicht waren es die Königsgräber, aber sie sind ausgeraubt und nicht sicher zu datieren (Olam ha-Tanach). Cogan bleibt vorsichtiger: Die Suche habe zu keinem Ergebnis geführt.
   - Das „Davidsgrab“ auf dem Zionsberg ist ein Bau aus dem Mittelalter und liegt an einer anderen Stelle (Cogan).
-- *Waren es genau vierzig Jahre?* In Hebron waren es siebeneinhalb (2 Sam 5,5). Hier wird gerundet (Cogan, Daʿat Mikra). Für Alter ist „vierzig“ ohnehin eine Zahl für eine volle Regierungszeit. Mit dreißig wurde David König, also starb er mit siebzig (2 Sam 5,4).
+- *Waren es genau vierzig Jahre?* In Hebron waren es siebeneinhalb (2 Sam 5,5). Hier wird gerundet (Cogan, Daʿat Mikra). Für Alter ist „vierzig“ ohnehin eine Zahl für eine volle Regierungszeit. Mit dreißig wurde David König, also starb er mit siebzig (2 Sam 5,4). Älter ist nach Daʿat Mikra kein König Israels geworden.
 - *Wann starb er?* Eine alte Überlieferung sagt: am Wochenfest (Jerusalemer Talmud Chagiga 2,3; bei Daʿat Mikra).
 
 **12 Schlomo sitzt auf dem Thron seines Vaters David, und seine Herrschaft steht sehr fest.**
@@ -126,6 +129,7 @@ Davids letzte Worte in dieser Erzählung lauten *be-dam scheol* (בְּדָם ש
 - *Hat er sich abgefunden?* Er sagt beides in einem Atemzug.
   - Es war Gottes Wille: *me-Adonai hajeta lo* (מֵיְהוָה הָיְתָה לּוֹ). Das ist erstaunlich fromm. Olam ha-Tanach entnimmt daraus, wie wichtig man diese Seite nahm: Wen Gott wählt, der ist König.
   - Aber eigentlich gehörte es mir: *li hajeta ha-melucha* (לִי הָיְתָה הַמְּלוּכָה). Alter hört einen gekränkten Mann, der einen Trostpreis verlangt. Alex Israel meint: Damit verrät er sich. Er denkt immer noch an die Krone.
+- *Darf man ihm glauben?* S. Zalewski (bei Daʿat Mikra) vergleicht Chuschai, der sich bei Awschalom einschlich: „Wen der Ewige erwählt hat, bei dem bleibe ich“ (2 Sam 16,18). Beide reden fromm vom Willen Gottes, und beide warten in Wahrheit darauf, dass der neue König stürzt.
 - *„Ganz Israel“?* Das ist übertrieben. Zadok, Natan, Benajahu und die Helden waren nicht dabei (Daʿat Mikra).
 - *Klug war das nicht:* So redet man nicht mit der Mutter des Mannes, dem man den Thron wegnehmen wollte (Alter).
 
@@ -135,9 +139,10 @@ Davids letzte Worte in dieser Erzählung lauten *be-dam scheol* (בְּדָם ש
   - Er war verliebt: Das halten Cogan und Daʿat Mikra für möglich. Malbim (bei Daʿat Mikra) ist davon überzeugt: Adonija habe sie schon im Haus seines Vaters gesehen und begehrt, und dafür setzte er sein Leben aufs Spiel. Auch Ralbag spricht von seinem Begehren.
   - Er war politisch blind: So Alter. Wollte er wirklich den Thron, dann war diese Bitte Selbstmord. Vielleicht dachte er, es sei harmlos, weil David sie nicht berührt hatte (1,4). Einen halbbewussten Hintergedanken schließt Alter nicht aus.
 - *Darf man die Witwe eines Königs heiraten?* Das Recht sagt nein. Niemand darf benutzen, was einem König gehörte, nur der nächste König. Darum war Awischag „Schlomo erlaubt und Adonija verboten“ (Sanhedrin 22a; Daʿat Mikra).
+  - Und wenn sie gar nicht Davids Frau war? Abarbanel (bei Daʿat Mikra) gibt zu bedenken: Sie blieb im Palast und kehrte nicht zu ihrem Vater zurück. Für das Volk war sie eine der Frauen des Königs. Dass David sie nicht berührt hatte, wusste nur Gott.
 - *Durchschaut Batscheva ihn?* Der Text schweigt.
   - Ja: So Alter, und dazu neigen Alex Israel und Helfgot. Die Frau, die in Kap. 1 so geschickt war, sagt sofort „Gut“, *tow* (טוֹב). Sie weiß, was Schlomo daraus machen wird, und dass ihr Sohn dann sicher ist.
-  - Nein: So Daʿat Mikra und Malbim (bei Daʿat Mikra). Sie hält es für eine gute Lösung. Adonija bekommt seine Frau und gibt Ruhe. Vielleicht ist sie auch froh, wenn Awischag das Haus verlässt.
+  - Nein: So Radak, Malbim (beide bei Daʿat Mikra) und Daʿat Mikra. Sie hält es für eine gute Lösung. Adonija bekommt seine Frau und gibt Ruhe. Vielleicht ist sie auch froh, wenn Awischag das Haus verlässt.
   - Cogan: Der Erzähler hat es mit Absicht offengelassen, so wie schon ihre Rolle in Kap. 1.
 - *Wieder fragt niemand Awischag.* Mit ihr begann das Buch, und mit der Bitte um sie endet Adonijas Traum (Leibtag).
 
@@ -173,6 +178,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 **25 Der König Schlomo schickt Benajahu, den Sohn Jehojadas. Der schlägt ihn nieder, und er stirbt.**
 - *Warum so wenige Worte?* Nicht einmal, wo es geschah, steht da. Daʿat Mikra sieht darin Rücksicht: Bei einem Sohn Davids wollte der Erzähler Schmach und Schmerz nicht ausbreiten.
 - *Ein hartes Verb:* *Wa-jifga bo* (וַיִּפְגַּע־בּוֹ), wörtlich „er traf auf ihn“. Es kann eine Begegnung bedeuten oder einen Angriff. In diesem Kapitel steht es sechsmal, immer für eine Tötung (V. 25.29.31.32.34.46; Cogan).
+- *Durfte Benajahu das?* Sein Vater war Priester (1 Chr 27,5), und Priester müssen sich von Toten fernhalten. Radak (bei Daʿat Mikra) sucht zwei Auswege: Er schlug zu und ging weg, bevor Adonija starb. Oder der Befehl des Königs ging hier vor.
 - *Der vierte Sohn:* David hatte einst über den reichen Mann mit dem Lamm geurteilt, er solle „vierfach“ bezahlen (2 Sam 12,6). Rabbi Josef Kara (bei Daʿat Mikra) und Ralbag zählen: das erste Kind Batschevas, Amnon, Awschalom und nun Adonija. Auch für Alex Israel ist hier der letzte Teil von Davids Strafe.
 - *Eine Lehre:* Ralbag sagt nüchtern: Adonija hatte alles, Schönheit, Freunde und Einfluss. Gegen Gottes Plan half es nicht. Jeder seiner Schritte machte Schlomos Thron nur fester.
 
@@ -182,7 +188,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
   - Weil David ihm etwas versprochen hatte: Schaul ließ Ewjatars ganze Familie töten, und David fühlte sich schuldig. Er sagte: „Bleib bei mir, hab keine Angst. Bei mir bist du in Sicherheit“ (1 Sam 22,23; Alex Israel, Helfgot). Vielleicht fehlt sein Name deshalb in Davids Auftrag.
   - Um nicht wie Schaul zu sein: So Abarbanel (bei Alex Israel und Daʿat Mikra). Der hatte Priester umbringen lassen. Auch Alter hebt diesen Unterschied hervor.
 - *Ist er damit sicher?* „An *diesem* Tag“, *u-wa-jom ha-se* (וּבַיּוֹם הַזֶּה), töte ich dich nicht. Das ist auch eine Drohung (Alter, Olam ha-Tanach, Daʿat Mikra).
-- *Wo liegt Anatot?* *Anatot* (עֲנָתֹת), eine Priesterstadt in Binjamin (Jos 21,18), nur einige Kilometer nordöstlich von Jerusalem. Der Name lebt im Dorf Anata weiter. Der Ort aus Schlomos Zeit ist noch nicht gefunden (Cogan). Rund dreihundertfünfzig Jahre später kommt von dort der Prophet Jirmejahu, „einer von den Priestern in Anatot“ (Jer 1,1). Vielleicht stammte er von Ewjatar ab (bei Daʿat Mikra).
+- *Wo liegt Anatot?* *Anatot* (עֲנָתֹת), eine Priesterstadt in Binjamin (Jos 21,18), nur einige Kilometer nordöstlich von Jerusalem. Der Name lebt im Dorf Anata weiter. Den Ort aus Schlomos Zeit suchen viele auf dem Hügel Ras el-Charruba neben dem Dorf (Daʿat Mikra). Cogan hält ihn für noch nicht gefunden. Rund dreihundertfünfzig Jahre später kommt von dort der Prophet Jirmejahu, „einer von den Priestern in Anatot“ (Jer 1,1). Vielleicht stammte er von Ewjatar ab (bei Daʿat Mikra).
 - *Wann hat Ewjatar die Lade getragen?*
   - Bei der Flucht vor Awschalom: So Raschi, Radak (bei Daʿat Mikra) und Ralbag (2 Sam 15,24–29). Dagegen spricht, dass David die Lade damals gleich zurückschickte (Alex Israel, Cogan).
   - Gemeint ist der Efod, mit dem er für David Gott befragte: So Alex Israel, und Daʿat Mikra hält es für möglich (1 Sam 23,6). „Lade“ und Efod gehören in Schmuel eng zusammen (1 Sam 14,18). Manche wollten deshalb im Text „Efod“ lesen. Cogan lehnt das ab, denn alle alten Zeugen haben „Lade“.
@@ -204,7 +210,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 - *Warum an den Altar?* Einmal hatte es geholfen, bei Adonija (1,50–53). Für Mörder gilt der Schutz aber nicht (Ex 21,14). Was wollte Joaw also?
   - Er behauptet: Ich habe nur gegen den *König* gefehlt. So Alex Israel nach Maimonides (siehe zu 1,50). Wen nur der König töten will, der ist am Altar sicher. Schlomo antwortet: Du bist ein Mörder, und da hilft kein Altar.
   - Er irrte sich gleich zweimal: So der Talmud (Makkot 12a). Schutz bietet nur das Dach des Altars, nicht seine Hörner, und nur der Altar des Tempels, der noch gar nicht stand.
-  - Er wollte vor ein richtiges Gericht: So Rabbi Tanchuma im Jerusalemer Talmud (Makkot 2,6; bei Daʿat Mikra). Der Besitz eines Mannes, den ein Gericht verurteilt, bleibt seinen Kindern. Was einem gehörte, den der König töten lässt, fällt an den König.
+  - Er wollte vor ein richtiges Gericht: So Rabbi Tanchuma im Jerusalemer Talmud (Makkot 2,6; bei Daʿat Mikra). Der Besitz eines Mannes, den ein Gericht verurteilt, bleibt seinen Kindern. Was einem gehörte, den der König töten lässt, fällt an den König. Schlomo antwortet dort: Brauche ich etwa sein Geld?
 
 **29–30 Man meldet dem König Schlomo: „Joaw ist in das Zelt des Ewigen geflohen, er steht beim Altar.“ Schlomo schickt Benajahu, den Sohn Jehojadas: „Geh, schlag ihn nieder!“ Benajahu kommt in das Zelt des Ewigen und sagt zu ihm: „So spricht der König: Komm heraus!“ Er sagt: „Nein, hier will ich sterben!“ Benajahu bringt dem König Bescheid: „So hat Joaw gesprochen, und so hat er mir geantwortet.“**
 - *Benajahu tut nicht, was ihm befohlen ist:* Der Befehl hieß „Schlag ihn nieder“, *pega bo* (פְּגַע־בּוֹ). Er sagt aber „Komm heraus!“, *ze* (צֵא). Er scheut sich, einen Mann am Altar zu töten (Alter). Abarbanel (bei Daʿat Mikra) versteht „Komm heraus“ als letztes Angebot: Joaw hätte vor Schlomo um Gnade bitten können und wäre vielleicht nur verbannt worden wie Ewjatar.
@@ -216,6 +222,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 
 **31 Der König sagt zu ihm: „Tu, wie er gesagt hat! Schlag ihn nieder und begrabe ihn. So nimmst du das Blut, das Joaw ohne Grund vergossen hat, von mir und vom Haus meines Vaters.“**
 - *Wie kann das Blut auf Schlomo liegen?* Er war damals noch nicht geboren oder ein Kind. Aber wer einen Mord bestrafen könnte und es nicht tut, trägt daran mit (Daʿat Mikra). Man glaubte auch, dass ungesühntes Blut auf einem Haus lastet, bis jemand es fortnimmt (Alter, Olam ha-Tanach).
+- *Warum begründet er den Befehl jetzt so ausführlich?* Beim ersten Mal hatte er nur gesagt: „Schlag ihn nieder“ (V. 29). Daʿat Mikra vermutet, dass Schlomo Benajahus Zögern spürte. Der sollte den Heerführer töten, den ganz Israel brauchte.
 - *Was ist „Blut ohne Grund“?* *Deme chinnam* (דְּמֵי חִנָּם): Blut von Menschen, die nichts getan hatten, was den Tod verdient (Daʿat Mikra, Cogan).
 - *Warum soll er ihn begraben?* Auch ein Verurteilter behält ein Stück Würde. Joaw war Davids Neffe und hatte seine Kriege geführt (Olam ha-Tanach, Alter, Radak bei Daʿat Mikra). Unbegraben liegen zu bleiben galt als schlimmste Schande.
 - *War es rechtens?* Joaw war ja nicht vor Zeugen gewarnt worden, wie es ein Gericht verlangt. Ralbag antwortet: Ein König darf in der Not strenger strafen als das Gesetz. Das zeige gerade dieses Kapitel.
@@ -234,16 +241,18 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
   - Ein Lob: So der Talmud. Sein Haus stand offen wie die Wüste, jeder Arme konnte kommen. Und es war frei von Raub (Sanhedrin 49a).
   - Ein Urteil: So Ralbag. Wer Menschen heimtückisch tötet, gehört nicht in eine Stadt.
   - Ein Verlust: So ein Midrasch (bei Daʿat Mikra). Als Joaw tot war, war Israel wie eine Wüste. Denn er hatte sich auch um das Wohl der Leute gekümmert.
+- *Begrub man ihn wirklich im eigenen Haus?* „In seinem Haus“, *be-weto* (בְּבֵיתוֹ), meint nach Daʿat Mikra das Grab, das er sich zu Lebzeiten hatte aushauen lassen. So heißt auch bei Jeschajahu das Grab eines Königs „sein Haus“ (Jes 14,18), und Schmuel wurde „in seinem Haus in Rama“ begraben (1 Sam 25,1).
 - *Benajahu bekommt das Amt des Mannes, den er getötet hat:* Cogan merkt an, dass er am meisten gewann. Der Text sagt es ohne Kommentar.
 - *Was bedeutet Zadoks Aufstieg?* Das Priesteramt geht ganz an seine Familie. So hatte es der Gottesmann Eli gesagt: „Ich lasse mir einen treuen Priester aufstehen“, *kohen neeman* (כֹּהֵן נֶאֱמָן, 1 Sam 2,35).
 - *Lesart:* Nach V. 35 folgt in der Septuaginta ein langer Einschub über Schlomos Weisheit und seine Bauten, nach V. 46 noch einer über Tisch und Hofbeamte. Das meiste davon steht im hebräischen Text an anderen Stellen. Die einen halten es für einen Versuch, verstreute Nachrichten zu ordnen, die anderen für eine frühe Auslegung (Cogan).
 
 **36–38 Der König lässt Schimi rufen und sagt zu ihm: „Bau dir ein Haus in Jerusalem und wohne dort. Geh von dort nirgendwohin hinaus! An dem Tag, an dem du hinausgehst und das Kidrontal überschreitest, musst du wissen, dass du sterben wirst. Dein Blut kommt dann auf deinen eigenen Kopf.“ Schimi sagt zum König: „Das ist gut. Wie mein Herr, der König, gesprochen hat, so wird dein Diener es machen.“ Und Schimi wohnt lange Zeit in Jerusalem.**
 - *Warum holt Schlomo ihn in die Stadt?* Um ihn zu trennen von seinem Dorf, seinem Besitz und seinem Stamm, und um ihn im Auge zu behalten (Daʿat Mikra, Olam ha-Tanach).
+- *Wann war das?* Vielleicht schon vor der Sache mit Adonija und Awischag. Das hält Daʿat Mikra für wahrscheinlich, der Text sagt es nicht.
 - *Warum nennt er den Kidron?* *Nachal Kidron* (נַחַל קִדְרוֹן), das Tal im Osten. Dahinter lag Bachurim, Schimis Heimat. Dort hatte er David verflucht, kurz nachdem der den Kidron überquert hatte (2 Sam 15,23; 16,5; Daʿat Mikra).
   - Eine unklare Regel: Zuerst heißt es „nirgendwohin“, *ane wa-ana* (אָנֶה וָאָנָה), dann wird nur der Kidron genannt. War der Weg nach Westen erlaubt? Malbim (bei Daʿat Mikra), Alter und Olam ha-Tanach halten es für möglich, dass Schimi es so verstand und dass ihn das ins Verderben führte. Cogan meint: Verboten war jeder Weg.
 - *„Dein Blut auf deinen Kopf“:* *Damcha jihje we-roschecha* (דָּמְךָ יִהְיֶה בְרֹאשֶׁךָ). Wenn du stirbst, bist du selbst schuld. Einst hatte Schimi David zugerufen, das Blut des Hauses Schaul komme auf ihn zurück (2 Sam 16,8). Nun hört er seine eigenen Worte (Alter, Daʿat Mikra).
-- *Lesart:* Die Septuaginta fügt hinzu: „Und der König ließ ihn an jenem Tag schwören.“ Das erklärt V. 42, wo Schlomo von einem Schwur spricht. Der hebräische Text erwähnt ihn hier nicht. Daʿat Mikra kennt das als Gewohnheit der Bibel, Einzelheiten nachzureichen.
+- *Lesart:* Die Septuaginta fügt hinzu: „Und der König ließ ihn an jenem Tag schwören.“ Das erklärt V. 42, wo Schlomo von einem Schwur spricht. Der hebräische Text erwähnt ihn hier nicht. Daʿat Mikra kennt das als Gewohnheit der Bibel, Einzelheiten nachzureichen. Radaks Vater, Josef Kimchi (bei Daʿat Mikra), braucht gar keinen eigenen Schwur: Der Befehl eines Königs bindet so fest wie ein Eid (Koh 8,2).
 - *War das eine Falle?* Abarbanel (bei Daʿat Mikra) sagt: Nein. Wäre Schimi sein Leben lang geblieben, hätte Schlomo ihm nichts getan. Alter ist anderer Meinung: Schlomo stellte die Falle auf und wartete.
 
 **39–40 Nach drei Jahren laufen zwei Sklaven Schimis davon, zu Achisch, dem Sohn Maachas, dem König von Gat. Man sagt Schimi: „Deine Sklaven sind in Gat.“ Schimi steht auf, sattelt seinen Esel und reitet nach Gat zu Achisch, um seine Sklaven zu suchen. Schimi geht hin und bringt seine Sklaven aus Gat zurück.**
@@ -253,6 +262,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
   - Gott hat ihm den Verstand genommen: So Abarbanel und Daʿat Mikra. So holt einen die Schuld ein.
 - *Oder steckte mehr dahinter?* Er geht nicht irgendwohin, sondern zu einem fremden König. Alex Israel glaubt, dass Schlomo darin politische Verhandlungen sah, und hält den Verdacht für begründet. Helfgot fragt vorsichtiger: Suchte er dort Verbündete? Auch für Daʿat Mikra riecht ein Besuch bei einem fremden Herrscher ohne Erlaubnis nach Verrat. Der Text selbst sagt nur, dass er seine Sklaven holte und zurückkam.
 - *Ist das derselbe Achisch, bei dem David Zuflucht fand?* Der hieß „Sohn Maochs“ (1 Sam 27,2) und müsste nun sehr alt sein. Vielleicht ist es sein Enkel (Daʿat Mikra, Cogan). Der Name *Achisch* (אָכִישׁ) steht auch in einer Inschrift aus der Philisterstadt Ekron aus dem 7. Jh. v. (Cogan).
+- *Wo lag Gat?* Daʿat Mikra nennt zwei Vorschläge: Tel Erani beim heutigen Kirjat Gat oder Tell es-Safi beim Kibbuz Kfar Menachem. Heute gilt meist Tell es-Safi als das alte Gat (siehe zu 1 Sam 5,8). Beide liegen westlich von Jerusalem, also nicht jenseits des Kidron.
 - *Durfte man Sklaven zurückholen?* In der Umwelt ja. Könige schlossen Verträge, in denen sie sich verpflichteten, entlaufene Sklaven auszuliefern. Bekannt ist der Vertrag zwischen Ägypten und den Hethitern um 1270 v. (Olam ha-Tanach). Die Tora befiehlt das Gegenteil: „Liefere einen Sklaven nicht an seinen Herrn aus, der sich zu dir rettet“ (Dtn 23,16; Cogan, Olam ha-Tanach). Warum die beiden wegliefen und was sie nach ihrer Rückkehr erwartete, sagt der Vers nicht.
 - *Drei Jahre:* Drei ist in Erzählungen oft eine runde Zahl (Cogan). Die Septuaginta hat sie auch in V. 38 statt „lange Zeit“.
 
@@ -263,11 +273,13 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 
 **44–45 Und der König sagt zu Schimi: „Du kennst all das Böse, dein Herz weiß es, das du meinem Vater David angetan hast. Der Ewige lässt deine Bosheit auf deinen eigenen Kopf zurückkommen. Der König Schlomo aber wird gesegnet sein, und Davids Thron wird vor dem Ewigen feststehen für immer.“**
 - *Was ist der wirkliche Grund?* Hier wird er ausgesprochen: der Fluch gegen David (Olam ha-Tanach). Ralbag erklärt, warum Schlomo es sagt. Die Leute hätten sonst gefragt: Der Tod, nur weil einer seine Sklaven holt? Ohne die alte Schuld, gibt Ralbag zu, hätte er ihn dafür nicht getötet.
+  - Abarbanel widerspricht (bei Daʿat Mikra): Schlomo tötet ihn nicht für das Alte. Er erklärt ihm nur, warum ein kluger Mann so töricht sein konnte. Die alte Schuld hat ihn stolpern lassen.
 - *Die Worte kehren zurück:* Schimi rief: „Der Ewige lässt auf dich zurückkommen …, und nun steckst du in deinem Bösen“, *be-raatecha* (בְּרָעָתֶךָ, 2 Sam 16,8). Schlomo sagt: „Der Ewige lässt *deine* Bosheit zurückkommen“, *raatecha* (רָעָתְךָ; Daʿat Mikra, Olam ha-Tanach).
 - *Warum segnet er sich selbst?* Ein Fluch wird durch einen Segen aufgehoben (Cogan, Olam ha-Tanach). So machte es die Mutter Michas: Sie hatte einen Dieb verflucht, und als es ihr Sohn war, rief sie schnell: „Gesegnet!“ (Ri 17,2; Daʿat Mikra). Auch in einem ägyptischen Text aus der Zeit Ramses III. steht beides nebeneinander: Die Schuld komme über die Täter, und der König bleibe geschützt (Cogan).
+- *Klingt das nicht wie ein Gerichtsurteil?* A. Mirsky (bei Daʿat Mikra) findet bei Joaw (V. 31–33) und bei Schimi dieselben vier Teile: das Urteil, die Begründung, den Fluch über den Verurteilten und den Segen für den König.
 
 **46 Der König gibt Benajahu, dem Sohn Jehojadas, den Befehl. Der geht hinaus und schlägt ihn nieder, und er stirbt. Und das Königtum ist fest in Schlomos Hand.**
-- *Was heißt „fest“?* *Nachona* (נָכוֹנָה). Schon in V. 12 stand die Herrschaft fest. Ralbag bemerkt den Unterschied: Erst jetzt muss Schlomo niemanden mehr fürchten.
+- *Was heißt „fest“?* *Nachona* (נָכוֹנָה). Schon in V. 12 stand die Herrschaft fest. Ralbag bemerkt den Unterschied: Erst jetzt muss Schlomo niemanden mehr fürchten. Raschi (bei Daʿat Mikra) hört etwas anderes: Schlomo wurde für all das nicht bestraft. Daʿat Mikra folgert daraus, dass es offenbar Leute gab, die sein Vorgehen bezweifelten.
 - *Wie soll man diesen letzten Satz lesen?*
   - Als Erfolg: So Alex Israel und Daʿat Mikra. Der junge König hat schnell und klug gehandelt. Jetzt kann er sich dem zuwenden, was ihm wirklich am Herzen liegt.
   - Mit Schaudern: So Alter. Gott hat das Königshaus gesegnet, und doch ruht der Thron auf den Klingen der Leibwächter. Der Erzähler sagt beides, ohne es aufzulösen.

@@ -121,7 +121,7 @@ Nach vierzig Jahren und dem Tod einer ganzen Generation fehlen nur 1.820 Mann. F
 **52–54 „An diese soll das Land als Erbe verteilt werden nach der Zahl der Namen. Dem Großen gib viel, dem Kleinen wenig, jedem nach seinen Gemusterten.“**
 „Diese“ (לָאֵלֶּה) sind die eben Gezählten. Wer erst während der Eroberung zwanzig wird, erhält nach Raschi (bei Milgrom) keinen eigenen Teil.
 - *Zählt die alte oder die neue Generation?* V. 53 nennt „diese“ (לָאֵלֶּה), V. 55 aber die „Stämme ihrer Väter“ (מַטּוֹת־אֲבֹתָם). Daʿat Mikra stellt drei Ansichten der Weisen dar (Bava Batra 117).
-  - Rabbi Joschija: Das Land gehört denen, die aus Ägypten zogen. Die Lebenden erhalten es als ihre Erben.
+  - Rabbi Joschijahu: Das Land gehört denen, die aus Ägypten zogen. Die Lebenden erhalten es als ihre Erben.
   - Rabbi Jonatan: Es gehört denen, die einziehen. Ihre Anteile fallen aber noch einmal an die Väter zurück, die in der Wüste starben, und werden von ihnen neu vererbt. Hatte ein Bruder einen Sohn und der andere zehn, so entstehen elf Teile, und jede der beiden Familien bekommt fünfeinhalb.
   - Rabbi Schimon ben Elasar: Beide Generationen haben Anspruch; mancher bekommt einen Teil für sich und einen als Erbe seines Vaters.
   - Milgrom schließt aus Jos 17,5–6, dass die zweite Zählung maßgebend war, denn Zelofchads Töchter erhielten ebenso große Anteile wie ihre Onkel.

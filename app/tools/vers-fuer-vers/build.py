@@ -19,6 +19,7 @@ BOOKS = {
     'I Samuel': 'KI-Zusammenfassung aus Daʿat Mikra, Bazak, Alter, Olam ha-Tanach und Leibtag (Entwurf, noch nicht redigiert)',
     'II Samuel': 'KI-Zusammenfassung aus Daʿat Mikra, Bazak, Alter, Olam ha-Tanach und Leibtag (Entwurf, noch nicht redigiert)',
     'I Kings': 'KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan, Helfgot und Leibtag (Entwurf, noch nicht redigiert)',
+    'II Kings': 'KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan und Tadmor, Helfgot und Leibtag (Entwurf, noch nicht redigiert)',
 }
 
 

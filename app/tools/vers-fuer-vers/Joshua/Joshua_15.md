@@ -58,7 +58,7 @@ Der Weg führt aus der Jordansenke ins Gebirge. Vom Toten Meer bis Jerusalem sin
 **8 Die Grenze steigt durch das Tal Ben-Hinnom zur Südflanke des Jebusiters, das ist Jerusalem. Dann geht sie auf den Gipfel westlich des Hinnomtals, am nördlichen Ende der Ebene Refaïm.**
 Die Linie läuft unten um die Stadt herum. Die Jebusiterstadt selbst bleibt nördlich davon und fällt an Binjamin (18,28).
 - *Was heißt „Schulter des Jebusiters“?* *Katef* (כָּתֵף), „Schulter“, nennt man einen steilen Berghang (Daʿat Mikra). „Der Jebusiter“ steht für die Stadt, in der dieses Volk wohnte.
-- *Was hat es mit dem Hinnomtal auf sich?* Hier ist es nur ein Grenzpunkt. Später verbrannte man dort Kinder für Götzen. König Joschija machte die Stätte unbrauchbar (2 Kön 23,10), und Jirmejahu drohte, man werde das Tal einmal „Tal des Tötens“ nennen (Jer 7,31–32). Aus *ge Hinnom* (גֵי־הִנֹּם) wurde *Gehinnom*, bei den Weisen der Name für den Ort, an dem Frevler nach dem Tod bestraft werden (Daʿat Mikra).
+- *Was hat es mit dem Hinnomtal auf sich?* Hier ist es nur ein Grenzpunkt. Später verbrannte man dort Kinder für Götzen. König Joschijahu machte die Stätte unbrauchbar (2 Kön 23,10), und Jirmejahu drohte, man werde das Tal einmal „Tal des Tötens“ nennen (Jer 7,31–32). Aus *ge Hinnom* (גֵי־הִנֹּם) wurde *Gehinnom*, bei den Weisen der Name für den Ort, an dem Frevler nach dem Tod bestraft werden (Daʿat Mikra).
 - *Wer waren die Refaïm?* Ein Volk, das als riesenhaft galt. Nach ihm heißt die Ebene südwestlich der Stadt (Daʿat Mikra). Dort griffen die Philister David an, kaum dass er König über ganz Israel war (2 Sam 5,18).
 - *Warum hier „das ist Jerusalem“?* Der Schreiber hilft dem Leser, der die Stadt nicht mehr als Ort der Jebusiter kennt. Solche Hinweise stehen in diesem Kapitel öfter: „das ist Kirjat-Jearim“ (V. 9), „das ist Hebron“ (V. 13), „das ist Debir“ (V. 49).
 
@@ -175,7 +175,7 @@ Die wichtigste Stadt dieser Gruppe ist Lachisch. Sie, Eglon und Makkeda kennt de
 - *Warum tragen Orte Namen fremder Götter?* Man übernahm die Namen, die man vorfand.
   - *Migdal-Gad* (מִגְדַּל־גָּד) heißt „Turm des Gad“. Gad war ein Glücksgott (Jes 65,11; Daʿat Mikra).
   - *Bet-Dagon* (בֵּית־דָּגוֹן) heißt „Haus Dagons“. Diesen Gott verehrten Kanaaniter und Philister (Daʿat Mikra).
-- *Wer kam aus Bozkat?* Jedida, die Mutter des Königs Joschija (2 Kön 22,1).
+- *Wer kam aus Bozkat?* Jedida, die Mutter des Königs Joschijahu (2 Kön 22,1).
 - *Wie klein durfte eine Stadt sein?* Chadascha dient den Weisen als Beispiel für einen winzigen Ort. Er hatte nur fünfzig Bewohner (Mischna Eruvin 5,6, bei Daʿat Mikra).
 
 **42–44 Die dritte Gruppe im Hügelland: Libna, Eter, Aschan, Jiftach, Aschna, Nezib, Keïla, Achsib und Marescha. „Neun Städte mit ihren Gehöften.“**

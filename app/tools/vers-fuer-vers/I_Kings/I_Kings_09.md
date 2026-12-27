@@ -176,7 +176,7 @@ Der Vers erklärt nebenbei, wie Geser zu Schlomos Reich kam.
   - Verträge schützten ihr Leben: So Daʿat Mikra. „Sie konnten sie nicht bannen“, *lo jachelu* (לֹא־יָכְלוּ), heiße „sie durften nicht“. Mit den Gibeonitern und anderen hatte man Frieden geschlossen. Wer Frieden annimmt, wird nicht getötet, leistet aber Arbeit (Dtn 20,11; Mischne Tora, Gesetze der Könige 6,1).
   - Gegen den Buchstaben der Tora: So Cogan. Dtn 20 lasse das nur für ferne Städte zu. Ihn wundert, dass das Buch es nicht tadelt.
   - Israel als Sklavenhalter: Alex Israel stellt das Bild Ägyptens daneben. Das Volk, das einmal selbst Fron leistete, lässt nun andere fronen.
-- *Was wurde aus ihnen?* Daʿat Mikra verweist auf „die Nachkommen der Knechte Schlomos“. Sie kehrten Jahrhunderte später mit den Verbannten aus Babel heim (Esr 2,55–58). Sie waren also beim Volk geblieben.
+- *Was wurde aus ihnen?* Daʿat Mikra verweist auf „die Nachkommen der Knechte Schlomos“. Sie kehrten Jahrhunderte später mit den Verbannten aus Babylon heim (Esr 2,55–58). Sie waren also beim Volk geblieben.
 - *„Diener“ und doch nicht Sklaven?* Im Hebräischen steht zweimal derselbe Wortstamm, *awed* (עָבֶד) und „seine Diener“, *awadaw* (עֲבָדָיו). Der „Diener des Königs“ ist ein hoher Beamter (Cogan, Daʿat Mikra).
 - *„Seine Hauptleute“:* *Schalischaw* (שָׁלִשָׁיו) hängt mit „drei“ zusammen. Vielleicht war der dritte Mann im Streitwagen gemeint, neben dem Lenker und dem Kämpfer (Daʿat Mikra nennt die Vermutung).
 

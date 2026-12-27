@@ -39,6 +39,7 @@ Im dritten Jahr der Dürre schickt Gott Elijahu zurück zu König Achaw. Unterwe
   - Er nützt drinnen mehr als draußen: So Leibtag. Nur wer die Vorräte verwaltet, kann hundert Menschen heimlich ernähren. Helfgot erinnert an Josef.
   - Der Riss des Volkes geht auch durch ihn: So Alex Israel und Helfgot. Er dient zwei Herren und muss sich gleich entscheiden, welchem er gehorcht. So geht es kurz darauf dem ganzen Volk.
   - Der Text lobt ihn trotzdem: „Er fürchtete den Ewigen sehr“, *jare et Adonai meod* (יָרֵא אֶת־יְהוָה מְאֹד). Von keinem anderen einzelnen Menschen wird das in der Bibel mit diesem „sehr“ gesagt (Daʿat Mikra). Schon Rabbi Abba fiel auf: Nicht einmal bei Awraham steht es (Sanhedrin 39b).
+- *Wer waren die hundert?* Wahrscheinlich Schüler Elijahus, meint Daʿat Mikra. Das würde erklären, warum Owadjahu ihn gleich „mein Herr“ nennt (V. 7) und ihm von ihnen erzählt (V. 13).
 - *Warum zwei Höhlen?* Falls die eine entdeckt wird, soll die andere überleben. So hatte auch Jaakow sein Lager geteilt (Gen 32,8–9; so schon Sanhedrin 39b, ähnlich Ralbag und Daʿat Mikra). Ein anderer Rabbi antwortet dort schlicht: Mehr als fünfzig passen nicht in eine Höhle.
 - *Brot und Wasser, ist das nicht wenig?* In diesen Jahren war beides kostbar (Radak bei Daʿat Mikra). Olam ha-Tanach stellt es neben Elijahu, der am Bach zweimal täglich Fleisch bekam (17,6). Der eine war fort und wurde versorgt. Der andere blieb und versorgte.
 - *Warum verfolgt Isewel die Propheten?* *Be-hachrit* (בְּהַכְרִית), „als sie ausrottete“. Daʿat Mikra betont, dass es die Königin ist und nicht der König.
@@ -50,7 +51,7 @@ Im dritten Jahr der Dürre schickt Gott Elijahu zurück zu König Achaw. Unterwe
 - *Der König sucht selbst Gras?* Das zeigt, wie verzweifelt die Lage ist. Cogan findet das Bild fast rührend.
 - *Warum denkt er an die Pferde?* Sie zogen seine Streitwagen. Ohne sie war das Land wehrlos (McKenzie, Cogan). Achaw hatte eine große Wagentruppe (siehe zu 22,1). Daʿat Mikra erwägt noch einen düsteren Grund: Rinder und Schafe waren vielleicht längst aufgegessen.
   - Und die Menschen? Von ihnen redet er nicht. Daʿat Mikra macht auf ein Wort aufmerksam: Isewel „rottet“ die Propheten „aus“, *be-hachrit* (בְּהַכְרִית, V. 4), und Achaw unternimmt nichts. Damit das Vieh nicht „ausgerottet“ wird, *nachrit* (נַכְרִית), läuft er selbst durchs Land.
-- *Warum geht jeder allein?* *Lewaddo* (לְבַדּוֹ), „für sich allein“, steht zweimal da. Daʿat Mikra vermutet, Achaw wollte kein Aufsehen. Alter sieht, wozu die Erzählung es braucht: Nur so kann Elijahu mit Owadjahu sprechen, ohne dass der König dabei ist. McKenzie hört auch ein Bild: Die beiden gehen schon längst verschiedene Wege.
+- *Warum geht jeder allein?* *Lewaddo* (לְבַדּוֹ), „für sich allein“, steht zweimal da. Daʿat Mikra vermutet, Achaw wollte kein Aufsehen. Der Kommentar Keli Jakar (bei Daʿat Mikra) denkt an Demut: Auch der König verzichtet in der Not auf sein Gefolge. Oder es fehlte einfach das Futter für mehr Pferde. Alter sieht, wozu die Erzählung es braucht: Nur so kann Elijahu mit Owadjahu sprechen, ohne dass der König dabei ist. McKenzie hört auch ein Bild: Die beiden gehen schon längst verschiedene Wege.
 - *Was steht in der Septuaginta?* In dieser alten griechischen Übersetzung sagt Achaw: „Komm, *lass uns* durch das Land gehen.“ Das passt gut zu V. 6, wo ja beide gehen (Cogan, Olam ha-Tanach).
 
 **7–8 Owadjahu ist unterwegs, da kommt ihm Elijahu entgegen. Er erkennt ihn, wirft sich auf sein Gesicht und sagt: „Bist du es, mein Herr Elijahu?“ Er antwortet: „Ich bin es. Geh und sag deinem Herrn: Elijahu ist da!“**
@@ -85,7 +86,7 @@ Elijahu redet in kurzen Sätzen, aus Owadjahu sprudelt es heraus. Alter findet d
   - Für die Leute damals lag die Antwort nahe: So Leibtag. Unter Achaw ging es allen gut. Dann kam Elijahu, und seitdem sterben Menschen. Wer ein Übel beim Namen nennt, gilt schnell als sein Urheber.
   - Achaw gibt ungewollt etwas zu: So McKenzie. Wenn der Prophet den Regen aufhalten konnte, dann ist es eben nicht der Baal, der regnen lässt.
   - Elijahu dreht die Anklage um: Der König hat Ursache und Folge verwechselt (Olam ha-Tanach).
-- *Warum „Baale“ in der Mehrzahl?* *Ha-Bealim* (הַבְּעָלִים). Den Baal verehrte man an vielen Orten unter vielen Namen, etwa als Baal Peor (Num 25,3). Es kann auch Spott sein (Daʿat Mikra, Cogan).
+- *Warum „Baale“ in der Mehrzahl?* *Ha-Bealim* (הַבְּעָלִים). Den Baal verehrte man an vielen Orten unter vielen Namen, etwa als Baal Peor (Num 25,3; Daʿat Mikra, Cogan). Es kann auch einfach abfällig gemeint sein (Cogan).
 
 **19–20 „Und jetzt schick aus und versammle ganz Israel zu mir auf den Berg Karmel, dazu die vierhundertfünfzig Propheten des Baal und die vierhundert Propheten der Aschera, die an Isewels Tisch essen!“ Achaw schickt zu allen Israeliten und versammelt die Propheten auf dem Karmel.**
 - *Warum gehorcht der König?* Eben noch hat er Elijahu im ganzen Land suchen lassen.
@@ -118,15 +119,15 @@ Das ist die eigentliche Frage des Kapitels. Elijahu greift nicht zuerst die Baal
 - *Was war so schlimm daran, beiden zu dienen?* Ringsum war das normal. Wer mehrere Götter hatte, war doppelt gesichert. In der Tora geht das nicht: Gott verlangt Treue wie in einer Ehe (Alex Israel mit N. Sarna).
   - Warum taten sie es trotzdem? Daʿat Mikra zieht den Propheten Hoschea heran. Dort sagt Israel von seinen Liebhabern, sie gäben ihm Brot, Wasser und Wolle (Hos 2,7). Man dankte dem Baal für die gute Ernte und Gott für alles andere.
   - Leibtag sieht darin das Wesen des Baalsdienstes: Man dient, um etwas dafür zu bekommen. So kann man auch zum Gott Israels beten. Dann hat man aus ihm einen Baal gemacht.
-- *Stellt Elijahu wirklich beides zur Wahl?* Er sagt: Wenn der Baal Gott ist, dann folgt ihm. Ebenso hatte Jehoschua in Sichem gesprochen: „Wählt heute, wem ihr dienen wollt!“ (Jos 24,15; Daʿat Mikra). Eine klare Entscheidung ist ihm lieber als ein Glaube, der niemanden verpflichtet.
+- *Stellt Elijahu wirklich beides zur Wahl?* Er sagt: Wenn es der Baal ist, dann folgt ihm. Das Wort „Gott“ lässt er dabei weg. Nicht einmal zum Schein will er den Baal so nennen (Daʿat Mikra). Ebenso hatte Jehoschua in Sichem gesprochen: „Wählt heute, wem ihr dienen wollt!“ (Jos 24,15; Daʿat Mikra). Eine klare Entscheidung ist ihm lieber als ein Glaube, der niemanden verpflichtet.
 - *Warum schweigen die Leute?*
   - Sie wissen es nicht: So Raschi (bei Daʿat Mikra). Ralbag erklärt, wieso: Die Dürre sprach für Gott, die Baalspropheten sprachen für den Baal.
-  - Sie schämen sich: So der Kommentar Hoʾil Mosche (bei Daʿat Mikra). Ganz hatten sie die Achtung vor Gott nie verloren.
+  - Sie scheuen sich: So der Kommentar Hoʾil Mosche (bei Daʿat Mikra). Ganz hatten sie die Achtung vor Gott nie verloren.
   - Sie haben keine eigene Stimme: So Alex Israel. Elijahus Aufgabe an diesem Tag wird sein, sie zum Reden zu bringen.
 
 **22 Elijahu sagt zum Volk: „Ich allein bin als Prophet des Ewigen übrig geblieben, die Propheten des Baal aber sind vierhundertfünfzig Mann.“**
 - *Und die hundert in den Höhlen?* Gerade erst hat Owadjahu ihm von ihnen erzählt (V. 13).
-  - Elijahu will sie nicht verraten: So Zuhörer in Helfgots Vortrag und McKenzie. Der König und Isewels Leute hören zu.
+  - Elijahu will sie nicht verraten: So Zuhörer in Helfgots Vortrag und McKenzie. Der König und Isewels Leute hören zu. Ähnlich Daʿat Mikra: Weder der König noch das Volk wusste von ihnen.
   - Sie zählen in diesem Augenblick nicht: So Olam ha-Tanach, ähnlich Alter und Helfgot. Er ist der Einzige, der offen auftritt.
   - Sie waren nur Prophetenschüler, oder man hatte sie inzwischen entdeckt und getötet: Auch diese beiden Erklärungen führt Daʿat Mikra an.
   - Es ist zugespitzt: So Cogan. Auch andere Propheten treten in dieser Zeit auf (20,13; 22,8).
@@ -161,7 +162,7 @@ Das ist die eigentliche Frage des Kapitels. Elijahu greift nicht zuerst die Baal
 Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
 - *Was wirft er dem Baal vor?* Dass er wie ein Mensch gedacht ist: Er redet, arbeitet, verreist und schläft (Daʿat Mikra).
   - „In Gedanken“, *siach* (שִׂיחַ), kann auch heißen: Er hat gerade eine Besprechung (Cogan mit Raschi).
-  - „Beschäftigt“, *sig* (שִׂיג), kommt nur hier vor. Vielleicht heißt es „er ist beiseitegegangen“. Manche verstehen: Er muss mal austreten (Cogan mit Ibn Dschanach, McKenzie). So derb kann Spott in der Bibel sein.
+  - „Beschäftigt“, *sig* (שִׂיג), kommt nur hier vor. Vielleicht heißt es „er ist beiseitegegangen“ (Daʿat Mikra). Raschi (bei Daʿat Mikra) denkt an Krieg: Er jagt gerade Feinden nach. Manche verstehen: Er muss mal austreten (Cogan mit Ibn Dschanach, McKenzie). So derb kann Spott in der Bibel sein.
   - „Auf Reisen“, *derech* (דֶּרֶךְ), wörtlich „er hat einen Weg“. Raschi versteht auch das derb: Er ist auf dem Weg zum Abort (bei Daʿat Mikra).
 - *Hat er sich das ausgedacht?* Zum Teil wohl nicht. In einem Gedicht aus Ugarit will die Göttin Anat den Baal besuchen und hört von seinen Dienern: Er ist nicht zu Hause, er ist mit Pfeil und Bogen auf der Jagd (Daʿat Mikra, Cogan). In Tyrus, Isewels Heimat, gab es Feiern, bei denen der Stadtgott geweckt wurde (Daʿat Mikra; vorsichtiger Cogan). Die Baalspropheten nehmen den Rat darum ernst und rufen lauter (V. 28).
 - *„Denn er ist ein Gott“:* *Ki elohim hu* (כִּי־אֱלֹהִים הוּא). Elijahu sagt das zum Hohn. Am Ende ruft das Volk fast dieselben Worte im Ernst, und dann meint es den Ewigen: *Adonai hu ha-Elohim* (יְהוָה הוּא הָאֱלֹהִים, V. 39; Helfgot).
@@ -180,11 +181,12 @@ Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
   - Es hat auch einen praktischen Grund: Aus der Nähe kann jeder sehen, dass nicht betrogen wird (Abarbanel bei Cogan).
 - *Er „heilt“ den Altar:* *Wa-jerappe* (וַיְרַפֵּא). Das Wort sagt man sonst von Kranken. Mit den Steinen soll auch etwas anderes heil werden, nämlich das Verhältnis Israels zu Gott (Olam ha-Tanach). Alex Israel fügt hinzu: Elijahu baut nichts Neues. Er richtet auf, was da war. So ist es auch mit der Umkehr.
 - *Woher kam der Altar?* Auf den Höhen des Landes dienten viele Israeliten Gott, auch wenn der Tempel in Jerusalem stand. Leute, die dem Baal anhingen, hatten ihn eingerissen (Leibtag, Helfgot, Daʿat Mikra). Elijahu klagt später: „Deine Altäre haben sie niedergerissen“ (19,10).
-- *War ein Opfer außerhalb Jerusalems nicht verboten?* Doch (Dtn 12,13–14). Der Talmud nimmt gerade Elijahu als Beispiel dafür, dass ein Prophet ein Gebot für eine einzige Stunde aussetzen darf, wenn er das Volk so vom Götzendienst abbringt (Jevamot 90b; bei Cogan und Helfgot).
+- *War ein Opfer außerhalb Jerusalems nicht verboten?* Doch (Dtn 12,13–14). Der Talmud nimmt gerade Elijahu als Beispiel dafür, dass ein Prophet ein Gebot für eine einzige Stunde aussetzen darf, wenn er das Volk so vom Götzendienst abbringt (Jevamot 90b; bei Cogan und Helfgot). Von allen Propheten erzählt die Bibel nur bei Mosche, Schmuel und Elijahu, dass sie Altäre bauten und für das ganze Volk opferten (Daʿat Mikra).
 
 **31–32 Elijahu nimmt zwölf Steine, nach der Zahl der Stämme der Söhne Jaakows, zu dem das Wort des Ewigen gekommen war: „Israel soll dein Name sein.“ Aus den Steinen baut er einen Altar im Namen des Ewigen. Rings um den Altar macht er einen Graben, so groß wie eine Fläche für zwei Maß Saatgut.**
 - *Warum zwölf?* Das Land ist seit Generationen geteilt. Im Norden leben zehn Stämme, im Süden zwei. Elijahu baut für alle.
   - Ihr seid ein Volk: So Alex Israel, Helfgot, Leibtag und Daʿat Mikra. Radak (bei Daʿat Mikra) sagt es schärfer: Alle zwölf Stämme sollen gemeinsam auf *einem* Altar opfern und nicht die einen hier und die anderen beim Baal.
+  - Zwei Namen für zwei Reiche: So M. Seidel (bei Daʿat Mikra). Der Vers nennt Jaakow und Israel. In Ps 114,1–2 steht „Haus Jaakows“ neben „Jehuda“. Wer beide Namen zusammen nennt, sagt: Nord und Süd sind eins.
   - Es erinnert an andere zwölf Steine: Mosche stellte sie am Sinai auf (Ex 24,4), Jehoschua nahm sie aus dem Jordan (Jos 4,3–9).
 - *Warum erinnert der Vers an Jaakows neuen Namen?* „Israel soll dein Name sein“, *Jisrael jihje schemecha* (יִשְׂרָאֵל יִהְיֶה שְׁמֶךָ). So steht es in Gen 35,10, als Jaakow in Bet-El einen Altar baute. In Bet-El steht jetzt Jerowams goldenes Kalb (12,28–29). Radak sieht den Gegensatz. Helfgot denkt an den nächtlichen Kampf, nach dem Jaakow den Namen zuerst bekam (Gen 32,29): Auch Elijahu ringt und besteht.
 - *Wie groß war der Graben?* „Eine Fläche für zwei Sea Saat“, *ke-wet satajim sera* (כְּבֵית סָאתַיִם זֶרַע).
@@ -195,6 +197,7 @@ Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
 - *Warum macht er das Holz nass?* Es macht das Wunder größer und jeden Verdacht unmöglich. Nasses Holz brennt nicht von selbst (Radak bei Daʿat Mikra und Cogan). Daʿat Mikra ergänzt mit M. Z. Segal: Niemand sollte sagen, nach der langen Hitze habe sich das trockene Holz selbst entzündet.
 - *Wieder zwölf:* Vier Krüge, dreimal, das macht zwölf. Der Text überlässt das Rechnen dem Leser (Daʿat Mikra, Helfgot, Alex Israel).
 - *Woher kommt das viele Wasser, mitten in der Dürre?* Vielleicht hatten die Leute Trinkwasser dabei, oder eine Quelle am Karmel floss noch (Daʿat Mikra). Es ist jedenfalls kostbar. Helfgot hört darin einen Hinweis: Elijahu gießt aus, worauf alle warten. Bald wird es genug davon geben.
+  - Eine Legende weiß mehr: Elischa goss Elijahu Wasser über die Hände. Da wurden seine Finger zu Quellen, bis der Graben voll war. Sie stützt sich auf 2 Kön 3,11, wo Elischa der heißt, „der Wasser auf Elijahus Hände goss“ (Raschi; bei Daʿat Mikra).
 - *Ein Regenzauber?* Manche Forscher denken daran. Olam ha-Tanach widerspricht: Das Wasser soll zeigen, wie stark das Feuer ist. Auch lässt Elijahu andere gießen. Er selbst hat keine Zauberkraft.
 - *Warum lässt er das Volk mithelfen?* Bisher haben die Leute nur zugesehen. Jetzt tun sie selbst etwas (Alex Israel). Das wiederholte „und sie taten es“ zeigt, dass sie ihm schon folgen.
 - *Was ist hier umgekehrt?* Bei den Baalspropheten erzählt der Text knapp von der Vorbereitung und lang vom Rufen. Bei Elijahu ist es andersherum: Er bereitet lange vor und betet kurz (Helfgot).
@@ -202,7 +205,7 @@ Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
 **36 Zur Zeit des Speiseopfers tritt der Prophet Elijahu heran und sagt: „Ewiger, Gott Awrahams, Jizchaks und Israels! Heute soll man erkennen, dass du Gott in Israel bist und ich dein Diener bin und dass ich all das auf dein Wort getan habe.“**
 Kein Tanz, kein Geschrei, kein Blut. Elijahu tritt einfach vor und spricht (Olam ha-Tanach).
 - *Warum gerade zu dieser Stunde?* Weil in Jerusalem jetzt das Abendopfer dargebracht wird. So bleibt der Altar auf dem Karmel mit dem Tempel verbunden (Leibtag, Daʿat Mikra). Der Talmud schließt daraus, man solle das Nachmittagsgebet besonders achten: Elijahu wurde um diese Zeit erhört (Berachot 6b).
-- *„Der Prophet“:* Nur an dieser Stelle nennt der Erzähler ihn in den Königsbüchern so, *ha-nawi* (הַנָּבִיא). Daʿat Mikra denkt, dass gerade das Gebet für das Volk die Aufgabe eines Propheten ist, wie bei Schmuel (1 Sam 12,23).
+- *„Der Prophet“:* Nur an dieser Stelle nennt der Erzähler ihn in den Königsbüchern so, *ha-nawi* (הַנָּבִיא). Daʿat Mikra vermutet den Grund darin, dass gerade das Gebet für das Volk die Aufgabe eines Propheten ist, wie bei Schmuel (1 Sam 12,23).
 - *Warum „Israel“ statt „Jaakow“?* Gewöhnlich heißt es Awraham, Jizchak und Jaakow. So wie hier betete Mosche nach dem Goldenen Kalb: Gedenke deiner Diener Awraham, Jizchak und *Israel*! (Ex 32,13; Daʿat Mikra). Auch der neue Name aus V. 31 klingt nach (Cogan).
 - *Was gibt Elijahu hier zu?* Zu Beginn hatte er gesagt, es regne nur „auf *mein* Wort“ (17,1). Jetzt sagt er: Ich habe alles „auf *dein* Wort“ getan, *u-wi-dewarecha* (וּבִדְבָרְךָ). Wer meint, die Dürre sei von Gott gekommen, sieht hier den Beweis (Simon bei Alex Israel). Daʿat Mikra hört auch eine Antwort an Achaw: Nicht ich habe Israel ins Unglück gestürzt.
   - Es erinnert an Mosche vor Korach: „Daran sollt ihr erkennen, dass der Ewige mich gesandt hat und dass es nicht aus meinem Herzen kommt“ (Num 16,28; Daʿat Mikra).
@@ -211,7 +214,7 @@ Kein Tanz, kein Geschrei, kein Blut. Elijahu tritt einfach vor und spricht (Olam
 - *Warum zweimal „antworte mir“?* *Aneni Adonai aneni* (עֲנֵנִי יְהוָה עֲנֵנִי).
   - Einmal für das Feuer, einmal für den Regen: So das Targum (bei Daʿat Mikra).
   - Einmal für das Feuer und einmal dafür, dass niemand es für Zauberei hält: So der Talmud (Berachot 6b; 9b).
-  - Weil er aufgewühlt ist: Auch das hält Daʿat Mikra für richtig. Wer aus tiefstem Herzen bittet, wiederholt sich.
+  - Weil er aufgewühlt ist: Auch das hält Daʿat Mikra für richtig. Wer aus tiefstem Herzen bittet, wiederholt sich. Ein altes Bußgebet nimmt den Ruf auf: „Antworte uns, Ewiger, antworte uns!“
   - Die Baalspropheten hatten gerufen: „Baal, antworte uns!“, *ha-Baal anenu* (הַבַּעַל עֲנֵנוּ, V. 26). Elijahu bittet mit demselben Wort (Cogan, Daʿat Mikra).
 - *„Du hast ihr Herz rückwärts gewandt“, was soll das heißen?* *Hasibbota et libbam achorannit* (הֲסִבֹּתָ אֶת־לִבָּם אֲחֹרַנִּית). Über diesen Satz wird seit der Zeit des Talmud gestritten. Gibt Elijahu Gott die Schuld daran, dass Israel ihn verlassen hat?
   - Ja, und das ist kühn: Der Talmud sagt, Elijahu habe Gott Vorwürfe gemacht, und Gott habe ihm am Ende recht gegeben (Berachot 31b). Ähnlich klagt Jeschajahu: „Warum lässt du uns abirren von deinen Wegen?“ (Jes 63,17; Daʿat Mikra, Cogan).
@@ -219,6 +222,7 @@ Kein Tanz, kein Geschrei, kein Blut. Elijahu tritt einfach vor und spricht (Olam
   - Es war schon Strafe: So Maimonides (Hilchot Teschuva 6,3; bei Daʿat Mikra). Wer zu lange Unrecht tut, dem wird der Weg zurück verschlossen, wie dem Pharao.
   - Es ist eine Bitte: So das Targum, Rav Saadja und Uriel Simon (bei Daʿat Mikra und Helfgot): Du wirst ihr Herz, das sich abgewandt hatte, wieder zu dir *zurück*wenden. Helfgot findet das überzeugender, weil es zu einem Gebet besser passt. Cogan und McKenzie wenden ein, dass das Hebräische eher nach Vergangenheit klingt.
   - Er redet gar nicht zu Gott: So ein einzelner Ausleger (bei Daʿat Mikra). „Du“ sei Achaw: Du, König, hast ihr Herz verdreht!
+  - Er droht sogar: So eine Legende, die Raschi anführt (bei Daʿat Mikra). Wenn du mir nicht antwortest, sagt Elijahu, dann verleugne auch ich dich.
   - Er nimmt das Volk in Schutz: Darin sieht Daʿat Mikra (Einleitung) den Kern. Elijahu schiebt einen Teil der Schuld auf Gott, um Israel zu entlasten. Das tut nur, wer sein Volk liebt.
 
 **38 Da fällt Feuer des Ewigen herab. Es verzehrt das Opfer, das Holz, die Steine und die Erde, und das Wasser im Graben leckt es auf.**
@@ -241,7 +245,7 @@ Elijahu braucht wenige Sätze. Die anderen hatten einen ganzen Tag gerufen.
 Der Tag, der mit einer Frage begann, endet mit dem Tod von Hunderten. Der Text erzählt es in einem Satz und sagt nicht, wie er darüber denkt. Von einem Befehl Gottes steht hier nichts.
 - *Wie begründen die Ausleger, was geschah?*
   - Nach dem Gesetz der Tora: So Daʿat Mikra und Olam ha-Tanach. Auf Verführung zum Götzendienst stand in Israel der Tod (Dtn 13). Daʿat Mikra fügt hinzu: Diese Männer hatten vermutlich dazu beigetragen, dass Isewel Gottes Propheten töten ließ (V. 4).
-  - Eine Ausnahme in höchster Gefahr: So Ramban zu Ex 32,27, wo Mosche nach dem Goldenen Kalb ebenso handeln ließ. Simon überträgt es auf den Karmel (bei Helfgot). Es ging darum, ob Israel als Gottes Volk überhaupt bestehen bleibt. Eine Regel für später ist das ausdrücklich nicht.
+  - Eine Ausnahme in höchster Gefahr: So Ramban zu Ex 32,27, wo Mosche nach dem Goldenen Kalb ebenso handeln ließ. Simon überträgt es auf den Karmel (bei Helfgot). Es ging darum, ob Israel als Gottes Volk überhaupt bestehen bleibt. Eine Regel für später ist das ausdrücklich nicht. Daʿat Mikra verbindet beides und stellt Elijahu neben Mosche beim Goldenen Kalb und Schmuel vor Agag (1 Sam 15,33). Bei keinem von ihnen steht, dass Gott es befohlen hatte.
 - *Wer sieht es kritisch?*
   - Jizchak Arama (15. Jahrhundert, bei Daʿat Mikra) hielt Elijahus Tat für falsch. Weder ein König noch ein Prophet solle mit eigener Hand töten. Auch Mosche habe das beim Abfall zu Baal Peor nicht getan. Elijahu hätte die Strafe Gott überlassen sollen. Genau das habe Gott ihm am Horeb gesagt: nicht im Sturm, nicht im Feuer, sondern in der leisen Stimme (19,11–12).
   - Abarbanel widerspricht ihm (bei Daʿat Mikra): Gott tadelt Elijahu später für manches, für diese Tat nicht.
@@ -250,7 +254,7 @@ Der Tag, der mit einer Frage begann, endet mit dem Tod von Hunderten. Der Text e
 - *Tat er es mit eigener Hand?* *Wa-jischchatem* (וַיִּשְׁחָטֵם), „er tötete sie“, steht in der Einzahl.
   - Er ließ es tun: So Daʿat Mikra. Auch der Altar war nicht allein sein Werk. Schon Josephus schreibt, das Volk habe die Männer auf Elijahus Befehl getötet (Altertümer 8,343).
   - Er selbst: So Ralbag, der an Pinchas und Schmuel denkt, und Alter.
-- *Warum unten am Bach?* Der Berg, auf dem Gott sich gezeigt hatte, sollte nicht entweiht werden (Helfgot als Vermutung, ähnlich Olam ha-Tanach). Ralbag denkt an das Land: Das Wasser sollte das Blut forttragen. Am Kischon war schon Siseras Heer untergegangen (Ri 5,21; Daʿat Mikra).
+- *Warum unten am Bach?* Der Berg, auf dem Gott sich gezeigt hatte, sollte nicht entweiht werden (Helfgot als Vermutung, ähnlich Olam ha-Tanach). Ralbag denkt an das Land: Das Wasser sollte das Blut forttragen. Daʿat Mikra stellt sich vor, wie der Bach nach dem großen Regen anschwoll und die Toten ins Meer spülte. Am Kischon war schon Siseras Heer untergegangen (Ri 5,21; Daʿat Mikra).
 - *Und Achaw?* Er steht dabei und verhindert es nicht. Seit V. 20 war von ihm keine Rede mehr. Alex Israel und Helfgot finden sein Schweigen auffällig: Entweder ist er überwältigt, oder er stimmt zu.
 
 **41 Elijahu sagt zu Achaw: „Geh hinauf, iss und trink! Denn man hört schon das Rauschen des Regens.“**

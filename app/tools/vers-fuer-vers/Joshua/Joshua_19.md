@@ -45,7 +45,7 @@ Die zweite Gruppe liegt halb im Negev, halb im Hügelland davor (Daʿat Mikra).
 So endet der Abschnitt, wie er begonnen hat. Schimon wohnt mitten in Jehuda, und jetzt erfährt man den Grund. Kurz zuvor hatten sich die Josefstämme beklagt, ihr Land sei zu klein (17,14). Hier gibt ein Stamm etwas ab, weil er zu viel hat.
 - *Was heißt „Anteil“?* Das hebräische *chewel* (חֶבֶל) ist eigentlich ein Strick, wie man ihn zum Vermessen nahm. Daraus wurde das Wort für ein zugemessenes Stück Land (Daʿat Mikra; siehe 17,5–6).
 - *Zog das die beiden Stämme zusammen?* Ja. Als der Kampf um das Land weitergeht, bittet Jehuda seinen Bruder Schimon um Hilfe und bietet ihm die gleiche Hilfe an (Ri 1,3; Daʿat Mikra).
-- *Was wurde aus Schimon?* Seine Städte blieben ihm bis zu David (1 Chr 4,31). Unter König Chiskija suchten Sippen des Stammes neue Weiden und zogen bis zum Gebirge Seïr (1 Chr 4,39–43; Daʿat Mikra). Mehr zu Gen 49,7.
+- *Was wurde aus Schimon?* Seine Städte blieben ihm bis zu David (1 Chr 4,31). Unter König Chiskijahu suchten Sippen des Stammes neue Weiden und zogen bis zum Gebirge Seïr (1 Chr 4,39–43; Daʿat Mikra). Mehr zu Gen 49,7.
 
 **10–16 Das dritte Los fällt auf Sewulun. Von Sarid aus läuft die Grenze nach Westen bis zum Bach bei Jokneam und nach Osten am Tabor vorbei, dann über Gat-Hefer und Rimmon nach Norden bis Channaton und zum Tal Jiftach-El. Dazu kommen Städte wie Nahalal, Schimron und Betlehem, zusammen zwölf.**
 Sewuluns Land liegt im südlichen Galiläa, etwa um das spätere Nazareth. Die Beschreibung setzt bei *Sarid* (שָׂרִיד) in der Mitte der Südgrenze an, geht erst in die eine, dann in die andere Richtung (Olam ha-Tanach). Man sucht den Ort meist auf dem Tel Schadud am Nordrand der Jesreelebene.

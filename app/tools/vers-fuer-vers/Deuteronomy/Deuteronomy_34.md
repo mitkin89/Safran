@@ -92,7 +92,7 @@ Der Vers schränkt ein, was eben über Jehoschua gesagt war: Das Amt geht weiter
   - Maimonides zählt es zu den Grundsätzen des Glaubens. Er und andere Gelehrte des Mittelalters begegneten damit Andersgläubigen, die lehrten, eine spätere Offenbarung habe die Tora abgelöst (Tigay).
   - Auch zu biblischer Zeit wurde das gebraucht. Mancher berief sich auf Gott für Bräuche, die das Buch verbietet, bis hin zum Opfern von Kindern (Tigay; siehe 13,2–6, zum Kinderopfer 12,31). Alter hört hier das Buch und die ganze Tora ihre eigene Gültigkeit erklären.
 - *Wie passt das zu 18,15?* Dort verspricht Mosche einen Propheten „wie mich“ (כָּמֹנִי). Gemeint ist dort das Amt: Es wird immer jemanden geben, der Gottes Wort weitergibt. Hier geht es um den Rang (siehe 18,15, auch zu anderen Lösungen).
-- *Sagt die Bibel so etwas auch von anderen?* Olam ha-Tanach vergleicht drei Könige: Schlomo (1 Kön 3,12), Chiskija (2 Kön 18,5) und Joschija (2 Kön 23,25). Auch von ihnen heißt es, keiner sei ihnen gleich gewesen. Dort geht es um Weisheit, Vertrauen und Umkehr, hier um die Nähe zu Gott.
+- *Sagt die Bibel so etwas auch von anderen?* Olam ha-Tanach vergleicht drei Könige: Schlomo (1 Kön 3,12), Chiskijahu (2 Kön 18,5) und Joschijahu (2 Kön 23,25). Auch von ihnen heißt es, keiner sei ihnen gleich gewesen. Dort geht es um Weisheit, Vertrauen und Umkehr, hier um die Nähe zu Gott.
 - *Warum „in Israel“?*
   - Der Sifre hört heraus: In Israel nicht, unter den Völkern aber doch, nämlich Bilam. Daʿat Mikra erklärt das so: Bilam „stand auf“ (קָם), er überhob sich und rühmte sich, Gottes Wissen zu besitzen. Zu Bilam siehe Num 22,8.
   - Bei den Völkern versteht es sich von selbst: So Daʿat Mikra. Mosche hatte gebeten, dass Gottes Gegenwart allein mit Israel geht (Ex 33,16).

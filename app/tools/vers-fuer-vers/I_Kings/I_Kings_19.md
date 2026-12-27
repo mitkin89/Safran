@@ -40,10 +40,12 @@ Gestern hat das ganze Volk gerufen, dass der Ewige Gott ist. Heute lässt Isewel
 **3 Als er das sieht, macht er sich auf und geht, um sein Leben zu retten. Er kommt nach Beerscheba, das zu Jehuda gehört, und lässt seinen Diener dort.**
 - *„Er sah“ oder „er fürchtete sich“?* Im überlieferten Text steht *wa-jar* (וַיַּרְא), „er sah“. Die Septuaginta, die Peschitta (die alte syrische Übersetzung) und einige hebräische Handschriften lesen „er fürchtete sich“. Im Hebräischen sind es dieselben Buchstaben, nur anders ausgesprochen.
   - Er hatte Angst: So Alter, Cogan und McKenzie. Alter vermutet, man habe die Furcht später überdeckt, weil sie nicht zum unerschrockenen Elijahu passte. Für ihn ist sie völlig glaubhaft. Cogan hält diese Erklärung für falsch, denn die Angst bleibt im ganzen Kapitel sichtbar.
-  - Er begriff: So Leibtag, Helfgot und Daʿat Mikra. „Sehen“ heißt hier verstehen. Elijahu erkannte, dass er gescheitert war. Keiner von denen, die gestern gerufen hatten, stellt sich heute vor ihn. Ralbag denkt nüchterner: Er erkannte die Gefahr und wollte sich nicht auf ein Wunder verlassen.
+  - Er begriff, dass er gescheitert war: So Leibtag und Helfgot. „Sehen“ heißt hier verstehen. Keiner von denen, die gestern gerufen hatten, stellt sich heute vor ihn.
+  - Er begriff, wie gefährlich es war: So nüchtern Ralbag, und Daʿat Mikra folgt ihm. Elijahu wollte sich nicht auf ein Wunder verlassen.
 - *Darf ein Prophet fliehen?* Der Midrasch sagt ja: Auch Jaakow, Mosche und David flohen und wurden dadurch gerettet (Pirke de-Rabbi Elieser 29).
 - *Was fehlt in diesem Vers?* Ein Befehl. Nach Kerit und nach Zarfat hatte Gott ihn geschickt (17,3.9). Diesmal geht er von sich aus (Helfgot, Olam ha-Tanach). Abarbanel (auch bei Daʿat Mikra) macht daraus einen Grund für die Reise: Seit dem Karmel hat Gott nicht mehr zu ihm gesprochen. Elijahu geht in die Einsamkeit und zum Berg der Offenbarung, um Gottes Wort wieder zu hören.
 - *Warum so weit?* Beerscheba lag im Süden des anderen Königreichs. Bis dorthin reichte das Land Israel, danach kam die Wüste (Cogan, Alex Israel).
+- *Warum heißt es „das zu Jehuda gehört“?* Vielleicht, weil es noch ein zweites Beerscheba gab. Es lag in Galiläa, und Josephus hat es später befestigt (Daʿat Mikra).
   - Dort war er doch sicher? Vielleicht nicht. Achaw und der König von Jehuda waren inzwischen Verbündete (22,4). Man hätte ihn ausliefern können (Olam ha-Tanach, auch bei Daʿat Mikra).
   - Oder er flieht nicht nur vor Isewel: So Alex Israel. Wäre es nur um sein Leben gegangen, hätte er in Jehuda bleiben können.
 - *Warum lässt er den Diener zurück?* Daʿat Mikra: Er will ihm Hunger und Durst ersparen. Cogan vergleicht Awraham, der seine Diener warten ließ (Gen 22,5): Was nun kommt, geht nur Elijahu und Gott etwas an. Helfgot sieht, wie Elijahu einen nach dem anderen loslässt, erst das Reich, dann den letzten Menschen.
@@ -62,14 +64,15 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 - *Was ist mit den Vätern noch gemeint?* Vielleicht einfach: Auch ich muss einmal sterben wie alle vor mir. Radak (bei Daʿat Mikra) schloss daraus, Elijahu habe schon ungewöhnlich lange gelebt. Das stützt die alte Ansicht, er sei Pinchas gewesen (siehe zu 17,1). B. Oppenheimer (bei Daʿat Mikra) denkt an die Generation des Auszugs, die in eben dieser Wüste starb.
 - *Was für ein Strauch war das?* *Rotem* (רֹתֶם), der weiße Ginster (Retama raetam). Er wächst in der Wüste, hat kaum Blätter und gibt nur wenig Schatten (Daʿat Mikra).
   - Ein Bild für Elijahu selbst: So Olam ha-Tanach. Der Strauch steht so allein wie er. Und Ginsterkohle war berühmt dafür, dass sie innen noch glüht, wenn sie außen längst erloschen ist (Bereschit Rabba 98,19). Vielleicht ist auch in Elijahu noch Glut.
+  - Holz für ein Feuer: Mit Ginster heizte man (Ps 120,4). Daʿat Mikra überlegt, ob auch der Fladen in V. 6 auf solcher Ginsterglut gebacken war.
 
 **5–6 Er legt sich hin und schläft unter einem Ginsterstrauch ein. Da berührt ihn ein Bote und sagt zu ihm: „Steh auf, iss!“ Er blickt auf, und an seinem Kopfende liegt ein Fladen, auf heißen Steinen gebacken, und eine Flasche Wasser. Er isst und trinkt und legt sich wieder hin.**
 - *Zwei Boten:* „Bote“, *malach* (מַלְאָךְ), hieß auch der Mann, den Isewel schickte (V. 2). Der eine bringt eine Todesdrohung, der andere bringt Brot (Y. Zakovitch bei Alex Israel, Daʿat Mikra, McKenzie).
 - *Wer war es?* Zuerst heißt er nur „ein Bote“, in der Septuaginta sogar nur „jemand“. Erst beim zweiten Mal steht „ein Bote des Ewigen“ da (V. 7). Helfgot und Cogan verstehen: Elijahu merkt erst nach und nach, wer ihm hilft.
 - *Warum berührt er ihn?* Er weckt ihn. Mehr steht nicht da. Aber zuvor hat Elijahu alle Menschen hinter sich gelassen, und nun rührt ihn wieder jemand an.
 - *Warum nur „iss“?* Der Bote redet nicht von der Aufgabe und nicht vom Glauben. Er sorgt erst für den Körper. Abarbanel (bei Cogan) sagt: Die erste Mahlzeit war für das, was hinter ihm lag, die zweite für das, was noch kam.
-- *Woran erinnert das Essen?* Der „Fladen“, *uga* (hier עֻגַת), und die „Flasche“, *zappachat* (צַפַּחַת), kamen beide bei der Witwe in Zarfat vor (17,12–13).
-  - Eine gute Erinnerung: Damals hat er einer Familie geholfen (Daʿat Mikra, Helfgot). Olam ha-Tanach hört einen Rat heraus: Mit Brot und Fürsorge hast du mehr erreicht als mit Feuer. Elijahu aber merkt es nicht und schläft weiter.
+- *Woran erinnert das Essen?* Der „Fladen“, *uga* (hier עֻגַת), und die „Flasche“, *zappachat* (צַפַּחַת), kamen beide bei der Witwe in Zarfat vor (17,12–13; vgl. Daʿat Mikra).
+  - Eine gute Erinnerung: Damals hat er einer Familie geholfen (Helfgot). Olam ha-Tanach hört einen Rat heraus: Mit Brot und Fürsorge hast du mehr erreicht als mit Feuer. Elijahu aber merkt es nicht und schläft weiter.
 - *„Auf heißen Steinen gebacken“:* *Rezafim* (רְצָפִים). Bei Jeschajahu kommt fast dasselbe Wort vor, *rizpa* (רִצְפָּה): Ein Engel berührt mit einer glühenden Kohle seine Lippen, und danach sagt er: „Hier bin ich, schick mich!“ (Jes 6,6–8).
   - Er wird neu gesandt: So Simon (bei Helfgot). Die Berührung macht den Propheten bereit.
   - Er sagt es gerade nicht: So Alex Israel. Jeschajahu bietet sich an, Elijahu will seinen Auftrag zurückgeben.
@@ -88,7 +91,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 - *Welche Höhle?* Im Hebräischen steht „*die* Höhle“, *ha-meara* (הַמְּעָרָה), als müsste man sie kennen. Daʿat Mikra und Alex Israel denken an den Felsspalt, in dem Mosche stand, als Gott an ihm vorüberzog (Ex 33,22). Cogan ist vorsichtiger: Auch bei Owadjahu steht „die Höhle“ (18,4), das ist im Hebräischen üblich. Den Anklang an Mosche hört er trotzdem.
 - *Weiß Gott nicht, warum er da ist?* Doch. So fragte er auch Kajin: „Wo ist dein Bruder?“ (Gen 4,9). Die Frage öffnet ein Gespräch, damit der Mensch redet (Ralbag; Radak bei Alex Israel).
 - *Wie klingt die Frage?* *Ma lecha fo Elijahu* (מַה־לְּךָ פֹה אֵלִיָּהוּ).
-  - Als leiser Vorwurf: So Malbim (bei Alex Israel), Daʿat Mikra und Olam ha-Tanach. Der Platz eines Propheten ist bei den Menschen und nicht in der Wüste.
+  - Als leiser Vorwurf: So Malbim (bei Alex Israel), Daʿat Mikra und Olam ha-Tanach. Der Platz eines Propheten ist bei den Menschen und nicht in der Wüste. Daʿat Mikra vergleicht Jirmejahu. Auch er wünschte sich einmal eine Herberge in der Wüste, weit weg von seinem Volk (Jer 9,1). Aber er ging nicht hin, er blieb und redete weiter.
   - Als Vergleich mit Mosche: So ein Midrasch (Pesikta Rabbati 4; bei Daʿat Mikra). Zu Mosche hatte Gott an diesem Berg gesagt: „Bleib *hier* bei mir stehen“, *po* (פֹּה, Dtn 5,28). Elijahu wird gefragt: Was willst du *hier*? Auch Alter hält es für möglich, dass Gott fragt, warum er in Mosches Spuren geht.
   - Als offene Frage: Elijahu darf aussprechen, was ihn bedrückt. Er bekommt zweimal Gelegenheit dazu (V. 13).
 
@@ -160,7 +163,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 
 **17 „Und so wird es sein: Wer dem Schwert Hasaels entkommt, den wird Jehu töten. Und wer dem Schwert Jehus entkommt, den wird Elischa töten.“**
 - *Passt das zur leisen Stimme?* Viele Leser stutzen hier. Daʿat Mikra (Einleitung) zieht eine Linie zurück: Hasael, Jehu und Elischa entsprechen Sturm, Beben und Feuer. Und so wie nach dem Feuer die Stille kam, kommt nach den dreien der Satz: „Ich lasse übrig“ (V. 18). Darauf läuft alles zu.
-- *Ging es in dieser Reihenfolge?* Nein. Am schlimmsten litt Israel unter Hasael erst nach Jehus Umsturz (2 Kön 13,3.22). Ralbag erklärt: Gemeint ist keine zeitliche Folge, sondern dass keiner entkommt.
+- *Ging es in dieser Reihenfolge?* Nein. Am schlimmsten litt Israel unter Hasael erst nach Jehus Umsturz (2 Kön 13,3.22). Ralbag erklärt: Gemeint ist keine zeitliche Folge, sondern dass keiner entkommt. Andere (bei Daʿat Mikra) vermuten, Hasael habe Israel schon als Feldherr Ben-Hadads geschlagen, also noch zur Zeit Achaws (Kap. 20).
 - *Hat Elischa Menschen getötet?* Mit dem Schwert nie. Er ist der Prophet, der heilt und hilft.
   - Durch seinen Fluch: So Raschi und Ralbag. Sie denken an die Kinder von Bet-El (2 Kön 2,23–24). Ralbag nennt auch die Hungersnot in Schomron, für die der König Elischa die Schuld gab (2 Kön 6,31).
   - In den Worten der Propheten: Hoschea sagt im Namen Gottes, er habe sie „durch die Worte meines Mundes“ geschlagen (Hos 6,5; bei Daʿat Mikra).
@@ -174,12 +177,13 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 - *„Ich lasse übrig“ oder „du lässt übrig“?* Im hebräischen Text spricht Gott: *we-hischarti* (וְהִשְׁאַרְתִּי). In der Septuaginta heißt es „*du* wirst übrig lassen“. Dann läge es in Elijahus Hand.
 
 **19 Er geht von dort weg und findet Elischa, den Sohn Schafats. Der pflügt gerade. Zwölf Gespanne sind vor ihm, und er selbst ist beim zwölften. Elijahu geht zu ihm hinüber und wirft ihm seinen Mantel über.**
-- *Warum fängt er mit dem Letzten an?* Zuerst war Hasael genannt, zuletzt Elischa. Elijahu macht es umgekehrt. Radak und Ralbag (bei Alex Israel) sagen: Er traf ihn eben unterwegs. Daʿat Mikra hält es für mehr als Zufall: Er hatte den Wink verstanden. Wichtiger als die Könige war es, einen Schüler zu haben.
+- *Warum fängt er mit dem Letzten an?* Zuerst war Hasael genannt, zuletzt Elischa. Elijahu macht es umgekehrt. Radak und Ralbag (bei Alex Israel) sagen: Er traf ihn eben unterwegs. Daʿat Mikra hält es für mehr als Zufall: Vielleicht waren die unerwartete Begegnung und die Zahl zwölf für ihn ein Zeichen, mit Elischa zu beginnen.
 - *Es wird wieder gepflügt!* Drei Jahre lang war der Boden zu trocken. Der Regen hat das Land also verändert (Daʿat Mikra, Einleitung, sieht Dürre und Pflügen als Rahmen der drei Kapitel).
 - *Was heißt „zwölf Gespanne“?* *Schenem-asar zemadim* (שְׁנֵים־עָשָׂר צְמָדִים). Elf Pflüger mit je zwei Rindern gehen vor ihm, er selbst geht hinter dem letzten Paar. Die Familie muss viel Land besessen haben (Cogan, Daʿat Mikra, Olam ha-Tanach). Elischa hat also etwas aufzugeben. Trotzdem arbeitet er selbst mit (Alex Israel).
+  - Eine Familie von Rinderzüchtern? Bei David beaufsichtigte ein Schafat, der Sohn Adlais, die Rinder in den Tälern (1 Chr 27,29). Daʿat Mikra fragt, ob Elischa, Schafats Sohn aus dem Jordantal, von ihm abstammt.
   - Noch einmal zwölf: Wie bei den Steinen auf dem Karmel (18,31) denken Alter und Daʿat Mikra an die zwölf Stämme.
 - *Was bedeutet der Mantel?* *Addarto* (אַדַּרְתּוֹ), „sein Mantel“. Kleidung zeigte im Altertum, wer man war und welches Amt man hatte. So gingen Aharons Gewänder auf seinen Sohn über (Num 20,25–28; Cogan). Elijahu sagt kein Wort, doch Elischa versteht sofort.
-  - Er nimmt ihn unter seinen Schutz: So Ralbag (bei Daʿat Mikra). Dann nahm er den Mantel wieder an sich. Erst wenn Elijahu zum Himmel fährt, bleibt der Mantel bei Elischa (2 Kön 2,13).
+  - Er nimmt ihn unter seinen Schutz: So Ralbag (bei Daʿat Mikra). Danach nahm er den Mantel wohl wieder an sich, meint Daʿat Mikra. Erst wenn Elijahu zum Himmel fährt, bleibt der Mantel bei Elischa (2 Kön 2,13).
 
 **20 Er lässt die Rinder stehen, läuft Elijahu nach und sagt: „Ich möchte meinem Vater und meiner Mutter noch einen Kuss geben, dann will ich dir folgen.“ Er sagt zu ihm: „Geh, kehr um! Was habe ich dir denn getan?“**
 - *Was erfahren wir über Elischa?* Er läuft sofort los, und er vergisst seine Eltern nicht. Leibtag und Alex Israel erkennen darin schon den Unterschied zwischen den beiden. Elijahu lebt allein und reißt sich von allem los. Elischa wird sein Leben mitten unter den Menschen verbringen. Auch die größte Aufgabe macht die Nächsten nicht unwichtig.

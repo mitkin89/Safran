@@ -133,7 +133,7 @@ Aus der fremden Festung wird die Stadt des Königs.
 - *Was ist der Millo?* *Ha-millo* (הַמִּלּוֹא) kommt wohl von „füllen“.
   - Aufgefüllter Boden: So viele (bei Daʿat Mikra und Olam ha-Tanach). Man glich eine Senke mit Erde und Steinen aus, um darauf bauen zu können. Einige suchen sie zwischen der Davidsstadt und dem Tempelberg.
   - Terrassen: So die Ausgräberin Kathleen Kenyon, die am steilen Osthang Stützmauern mit Füllungen aus Stein und Erde fand (bei Daʿat Mikra). Auch Kitchen denkt an Terrassen.
-  - Eine Festung auf einem solchen Unterbau: Das zieht Olam ha-Tanach vor. In Sichem gab es ein „Haus Millo“, *bet Millo* (בֵּית מִלּוֹא, Ri 9,6), und Chiskija verstärkte den Millo gegen eine Belagerung (2 Chr 32,5). Die Septuaginta schreibt „die Burg“. Vielleicht ist es die Steinfläche, die man oben am Hang ausgegraben hat (siehe zu V. 7).
+  - Eine Festung auf einem solchen Unterbau: Das zieht Olam ha-Tanach vor. In Sichem gab es ein „Haus Millo“, *bet Millo* (בֵּית מִלּוֹא, Ri 9,6), und Chiskijahu verstärkte den Millo gegen eine Belagerung (2 Chr 32,5). Die Septuaginta schreibt „die Burg“. Vielleicht ist es die Steinfläche, die man oben am Hang ausgegraben hat (siehe zu V. 7).
   - Ein Haus für die Offiziere: Daʿat Mikra führt auch diese Meinung an.
   - Ein Wassergraben: So Ralbag, weil man ihn „füllt“. Er dachte an die Burgen seiner Zeit.
 - *Gab es den Millo schon vor Schlomo?* In 1 Kön 9,15 baut Schlomo ihn. Entweder nennt unser Vers den Ort mit dem Namen, den die Leser kannten, oder Schlomo baute aus, was schon stand. Für ein altes Bauwerk spricht nach Olam ha-Tanach, dass die Funde am Hang älter sind als David.

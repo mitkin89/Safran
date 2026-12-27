@@ -117,7 +117,7 @@ Sie baut eine Puppe. Wer hineinschaut, soll glauben, dass David im Bett liegt.
   - Man wollte damit Verborgenes erfahren: So Bazak nach Ramban, der sie nicht für gewöhnliche Götzen hält. Der Prophet Secharja sagt: „Die Terafim reden Trug“, *ha-terafim dibberu awen* (הַתְּרָפִים דִּבְּרוּ־אָוֶן, Sach 10,2).
   - Kleine Ahnenfiguren: So Kitchen für die Zeit der Väter. Diese hier muss größer gewesen sein, oder das Tuch verbarg, wie klein sie war.
   - Eine oder mehrere? Das Wort hat immer die Form der Mehrzahl. Daʿat Mikra denkt trotzdem an eine einzige Figur.
-- *Wie kommen solche Figuren in Davids Haus?* Schmuel hatte die Terafim doch in einem Atemzug mit schwerer Schuld genannt (15,23), und König Joschija ließ sie später beseitigen (2 Kön 23,24).
+- *Wie kommen solche Figuren in Davids Haus?* Schmuel hatte die Terafim doch in einem Atemzug mit schwerer Schuld genannt (15,23), und König Joschijahu ließ sie später beseitigen (2 Kön 23,24).
   - Es war ein Bild Davids: So Abarbanel (bei Daʿat Mikra). Manche Frauen ließen eine Figur ihres Mannes machen, weil sie ihn immer vor Augen haben wollten. Michal liebte David sehr. Mit Götzendienst hatte das nichts zu tun.
   - Sie galten ihr nicht als heilig: So Daʿat Mikra. Michal benutzt sie wie einen gewöhnlichen Gegenstand, so wie Rachel sich einfach daraufsetzte (Gen 31,34).
   - Solche Figuren waren verbreitet: Das schließt Daʿat Mikra (zu 15,23) aus dem Artikel: „*die* Terafim“, *ha-terafim* (הַתְּרָפִים). Vielleicht befragten vor allem Frauen sie.

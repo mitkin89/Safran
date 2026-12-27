@@ -45,8 +45,9 @@ Damit ist die junge Hauptstadt zum ersten Mal in Gefahr. Der Streit mit Aram ist
 - *Wie viele Frauen und Kinder hatte Achaw?* Neben Isewel offenbar noch andere Frauen. Später ist von siebzig Söhnen die Rede (2 Kön 10,1; Daʿat Mikra).
 
 **5–6 Die Boten kommen wieder und sagen: „So spricht Ben-Hadad: Ich habe dir ausrichten lassen, dass du mir dein Silber und dein Gold, deine Frauen und deine Söhne geben sollst. Morgen um diese Zeit schicke ich meine Diener zu dir. Sie durchsuchen dein Haus und die Häuser deiner Diener. Alles, woran deine Augen hängen, nehmen sie mit.“**
-- *Was ist neu?* Drei Dinge (nach Daʿat Mikra).
+- *Was ist neu?* Vier Dinge (nach Daʿat Mikra).
   - Aus „gehört mir“ wird „gib her“: Beim ersten Mal hieß es „mir gehören sie“, *li hem* (לִי־הֵם). Jetzt heißt es „mir sollst du geben“, *li titten* (לִי תִתֵּן).
+  - Es geht um alle: Zuerst wollte er nur die „schönsten“, *ha-towim* (הַטּוֹבִים, V. 3). Jetzt fehlt dieses Wort.
   - Fremde sollen suchen: „Sie durchsuchen“, *we-chippesu* (וְחִפְּשׂוּ). Achaw darf nicht einmal selbst entscheiden, was er abliefert.
   - Auch die Häuser der Beamten sind dran, nicht nur der Palast.
 - *Warum so grob?* Er sucht einen Vorwand für den Krieg. McKenzie nennt das Einschüchterung. Wer sich fügt, bekommt gleich die nächste Forderung.
@@ -61,7 +62,7 @@ Damit ist die junge Hauptstadt zum ersten Mal in Gefahr. Der Streit mit Aram ist
 - *Warum fragt er erst jetzt?* Solange es um ihn ging, entschied er allein. Jetzt geht es um alle.
   - Seine Beamten wären betroffen: So Alter. Sein eigenes Gut konnte er opfern. Hätte er auch ihres preisgegeben, hätten sie ihn vielleicht gestürzt.
   - Es ginge um das ganze Reich: So Josef Kara (bei Alex Israel). Wer fremde Soldaten in die Stadt lässt, liefert sie aus.
-- *Eine kleine Umstellung:* Ben-Hadad nannte erst Silber und Gold, dann Frauen und Kinder. Achaw nennt zuerst seine Frauen, *le-naschai* (לְנָשַׁי), und seine Söhne, *u-le-wanai* (וּלְבָנַי). Man sieht, was für jeden das Wichtigste ist (Daʿat Mikra).
+- *Eine kleine Umstellung:* Ben-Hadad nannte erst Silber und Gold, dann Frauen und Kinder. Achaw nennt zuerst seine Frauen, *le-naschai* (לְנָשַׁי), und seine Söhne, *u-le-wanai* (וּלְבָנַי). Man sieht, was für jeden das Wichtigste ist (Daʿat Mikra). Auf eine solche Reihenfolge achtete schon Mosche: Zwei Stämme nannten erst ihr Vieh und dann ihre Kinder, und er drehte es in seiner Antwort um (Num 32,16.24; Raschi bei Daʿat Mikra).
 - *„Dieser“:* Achaw sagt nur *se* (זֶה), „der da“, und nennt keinen Namen. Das klingt verächtlich. So redete man auch über Schaul: „Was kann *der* uns helfen?“ (1 Sam 10,27; Daʿat Mikra).
 - *„Er sucht Böses“:* *Raa* (רָעָה) heißt „Böses“ und auch „Unheil“. Alex Israel hört darin die Vernichtung: Er will uns zerstören. Für Olam ha-Tanach rahmt dieser Gedanke das ganze Kapitel. Die Gefahr vom Anfang scheint nach zwei Siegen vorbei, und am Ende ist sie wieder da (V. 42).
 
@@ -135,7 +136,7 @@ Achaw zweifelt nicht. Er fragt nur, wie es gehen soll.
   - Den, der ihn fangen wollte: So Ralbag und Daʿat Mikra.
   - Ein Kampf der Besten: So J. Jadin (bei Olam ha-Tanach). Ausgewählte Krieger traten gegeneinander an, bevor die Heere zusammenstießen, wie in 2 Sam 2,14–16. Als Arams Kämpfer fielen, lief das Heer davon.
 - *Warum kommt Achaw erst zuletzt?* Radak (bei Daʿat Mikra) meint, er war sich noch nicht sicher und wartete, bis der Sieg begann. Daʿat Mikra betont, dass er überhaupt mitzieht. Das ist die Aufgabe eines Königs.
-- *„Er schlug“ oder „er nahm“?* Hebräisch *wa-jach* (וַיַּךְ), „er schlug“. Die Septuaginta las „er nahm“ Pferde und Wagen. Dann hätte Achaw die Kriegswagen erbeutet. Das nimmt McKenzie an, Cogan hält es für einen Schreibfehler in der griechischen Überlieferung. Dass Achaw später sehr viele Wagen besaß, wissen wir aus Assyrien (siehe zu 22,1).
+- *„Er schlug“ oder „er nahm“?* Hebräisch *wa-jach* (וַיַּךְ), „er schlug“. Die Septuaginta las „er nahm“ Pferde und Wagen. Dann hätte Achaw die Kriegswagen erbeutet. Das nimmt McKenzie an, und Daʿat Mikra hält es auch beim hebräischen Text für wahrscheinlich. Cogan hält „er nahm“ für einen Schreibfehler in der griechischen Überlieferung. Dass Achaw später sehr viele Wagen besaß, wissen wir aus Assyrien (siehe zu 22,1).
 - *Wie der Große klein wird:* Am Anfang kam „Ben-Hadad, der König von Aram“, mit Pferden und Wagen. Jetzt heißt er noch einmal so und braucht nur noch ein einziges Pferd, um wegzukommen (Daʿat Mikra).
 
 **22 Der Prophet tritt zum König Israels und sagt: „Geh, werde stark und überlege gut, was du tust! Denn im nächsten Jahr zieht der König von Aram wieder gegen dich.“**
@@ -165,9 +166,10 @@ Der Sieg soll Achaw nicht übermütig machen. *Hitchassak* (הִתְחַזַּק
 - *Warum standen sich so ungleiche Heere sieben Tage lang gegenüber?* J. Jadin (bei Daʿat Mikra) hat eine Erklärung. Der Durchgang zur Hochebene war eng. Die Wagen hätten nur einer hinter dem anderen fahren können. Wer zuerst angriff, war im Nachteil.
 
 **28 Da tritt der Gottesmann heran und sagt zum König Israels: „So spricht der Ewige: Weil Aram gesagt hat: ‚Der Ewige ist ein Gott der Berge und kein Gott der Täler‘, gebe ich diese ganze große Menge in deine Hand. Ihr werdet erkennen, dass ich der Ewige bin.“**
-- *Zweimal dasselbe Versprechen, zwei kleine Unterschiede:*
+- *Zweimal dasselbe Versprechen, drei kleine Unterschiede:*
   - Der Grund: Radak (bei Daʿat Mikra) hört heraus: Nicht um deinetwillen. Du hast den ersten Sieg erlebt und den Baal trotzdem nicht verlassen. Es geht um Gottes Namen.
   - Aus „du“ wird „ihr“: Beim ersten Mal hieß es „du wirst erkennen“, *we-jadata* (וְיָדַעְתָּ, V. 13). Jetzt steht *wi-jdatem* (וִידַעְתֶּם), „ihr werdet erkennen“. Das ganze Volk soll verstehen, dass der erste Sieg kein Zufall war (Daʿat Mikra). Die Septuaginta hat auch hier die Einzahl.
+  - „Heute“ fehlt: Beim ersten Mal kam der Sieg am selben Tag, *ha-jom* (הַיּוֹם, V. 13). Diesmal müssen sie warten, bis zum siebten Tag (V. 29; Daʿat Mikra).
 - *Was steckt hinter „ein Gott der Berge“?* Für Helfgot die Frage vom Karmel in neuer Form. Gott gehört nicht zu einer Landschaft. Er ist überall.
 - *Warum steht zweimal „und er sagte“ da?* *Wa-jomer … wa-jomer* (וַיֹּאמֶר … וַיֹּאמֶר).
   - Er sagte es mehrmals, um den König zu stärken: So Radak (bei Daʿat Mikra).
@@ -203,6 +205,7 @@ Der Sieg soll Achaw nicht übermütig machen. *Hitchassak* (הִתְחַזַּק
 - *Was erfahren wir nebenbei?* Auch Omri, Achaws Vater, hatte gegen Aram verloren und fremde Händler in seiner neuen Hauptstadt dulden müssen. In Kap. 16 steht davon nichts (Daʿat Mikra).
 - *Warum lässt Achaw ihn laufen?* Der Text nennt keinen Grund.
   - Gewinn: Städte und Handel. So die einfachste Erklärung (bei Alex Israel und Helfgot).
+  - Vertrauen: So Daʿat Mikra. Achaw glaubte einem Mann, der ihn zweimal angegriffen hatte. Dabei hatte schon dessen Vater einen Vertrag gebrochen, den mit König Bascha (15,18–20). Darin zeigte Achaw wirklich etwas von der Güte, auf die Ben-Hadads Leute gehofft hatten (V. 31).
   - Assyrien: So viele heutige Forscher. Im Norden wuchs eine Macht, gegen die keiner allein bestehen konnte. 853 v. standen Achaw und der König von Damaskus tatsächlich Seite an Seite gegen Salmanassar III. (siehe zu 22,1). In unserem Kapitel wird Assyrien allerdings nicht erwähnt.
   - Das Land ist zu groß: So Alter. Achaw konnte Aram gar nicht dauerhaft besetzen. Also versuchte er es mit Großzügigkeit und verrechnete sich.
   - Könige halten zusammen: So Nechama Leibowitz (bei Alex Israel und Helfgot). Auch Schaul verschonte von ganz Amalek ausgerechnet den König (1 Sam 15,9). Dann wäre es kein Mitleid. Es wäre der Dünkel eines Standes, der nur seinesgleichen schont.
@@ -210,13 +213,13 @@ Der Sieg soll Achaw nicht übermütig machen. *Hitchassak* (הִתְחַזַּק
 - *Hat Ben-Hadad Wort gehalten?* Olam ha-Tanach verteidigt Achaw ein Stück weit. Offenbar gab Ben-Hadad fast alle Städte zurück, nur Ramot-Gilead nicht (22,3), und drei Jahre lang war Ruhe. Den nächsten Krieg begann Achaw. Alex Israel sieht es strenger: Ben-Hadad brach seine Zusagen, und später befahl er, nur auf Achaw zu zielen (22,31).
 
 **35–36 Ein Mann von den Prophetenschülern sagt zu seinem Gefährten im Auftrag des Ewigen: „Schlag mich!“ Aber der Mann weigert sich, ihn zu schlagen. Da sagt er zu ihm: „Weil du nicht auf die Stimme des Ewigen gehört hast, wird dich ein Löwe schlagen, sobald du von mir weggehst.“ Er geht von ihm weg, da trifft ihn der Löwe und tötet ihn.**
-Zum ersten Mal hören wir hier von den *bene ha-newiim* (בְּנֵי הַנְּבִיאִים), den „Söhnen der Propheten“. Das sind Schüler, die in Gruppen um einen Propheten lebten. Bei Elischa kommen sie oft vor.
+Zum ersten Mal hören wir hier von den *bene ha-newiim* (בְּנֵי הַנְּבִיאִים), den „Söhnen der Propheten“. Das sind Schüler, die in Gruppen um einen Propheten lebten. Bei Elischa kommen sie oft vor. Daʿat Mikra schließt daraus, dass sich nach dem Tag auf dem Karmel etwas geändert hat: Die Schüler kamen aus ihren Verstecken, und ihre Lehrhäuser öffneten wieder.
 - *Warum soll er ihn schlagen?* Der Prophet will wie ein verwundeter Soldat aussehen. Das versteht man aber erst drei Verse später. Der Gefährte konnte es nicht wissen.
 - *Er wollte niemandem wehtun. Warum stirbt er dafür?* Viele Leser finden das ungerecht, und die Ausleger spüren es auch.
-  - Er wusste, dass es Gottes Wort war: So Daʿat Mikra nach dem Talmud. *Bi-dewar Adonai* (בִּדְבַר יְהוָה), „im Auftrag des Ewigen“, war es ihm gesagt worden. Wer das Wort eines bekannten Propheten in den Wind schlägt, den richtet der Himmel (Sanhedrin 89a–b). Daʿat Mikra vermutet, dass er die Tat für verboten hielt.
+  - Er wusste, dass es Gottes Wort war: So Daʿat Mikra nach dem Talmud. *Bi-dewar Adonai* (בִּדְבַר יְהוָה), „im Auftrag des Ewigen“, war es ihm gesagt worden. Wer das Wort eines bekannten Propheten in den Wind schlägt, den richtet der Himmel (Sanhedrin 89a–b). Manche (bei Daʿat Mikra) vermuten, dass er die Tat für verboten hielt.
   - Es ist ein Zeichen für Achaw: So Raschi und Radak (bei Daʿat Mikra). Hier weigert sich einer zu schlagen, wo Gott es sagt, und stirbt. Genauso hat Achaw Ben-Hadad nicht geschlagen.
   - Der Vergleich hinkt: So Olam ha-Tanach. Der Schüler bekam einen klaren Befehl, Achaw nicht. Der Schüler handelte aus Gewissen, Achaw aus Berechnung. Und niemand erzählt dem König davon. Die Szene zeigt darum eher, was von Prophetenschülern verlangt wurde: Vertrauen, auch wenn sie den Sinn noch nicht sehen.
-- *Wer wurde schon einmal so bestraft?* Der Gottesmann aus Jehuda (13,24). Auch ihn tötete ein Löwe, *arje* (אַרְיֵה), auch er meinte es gut. „*Der* Löwe“ steht hier, *ha-arje* (הָאַרְיֵה), als sei er schon bestellt (Daʿat Mikra).
+- *Wer wurde schon einmal so bestraft?* Der Gottesmann aus Jehuda (13,24). Auch ihn tötete ein Löwe, *arje* (אַרְיֵה), auch er meinte es gut. „*Der* Löwe“ steht hier, *ha-arje* (הָאַרְיֵה), mit „der“. Daʿat Mikra hört heraus: Gott hat viele Boten, und dieser Löwe ist einer davon. Vielleicht soll man auch an den Löwen von damals denken.
 
 **37–38 Er findet einen anderen Mann und sagt: „Schlag mich!“ Der schlägt ihn und verwundet ihn. Der Prophet geht hin, stellt sich dem König an den Weg und macht sich mit einer Binde über den Augen unkenntlich.**
 - *Warum die Verkleidung?* „Er machte sich unkenntlich“, *wa-jitchappes* (וַיִּתְחַפֵּשׂ).
@@ -254,6 +257,7 @@ Zum ersten Mal hören wir hier von den *bene ha-newiim* (בְּנֵי הַנְּ
 - *War es denn falsch, barmherzig zu sein?* Ein Midrasch sagt: Wer barmherzig ist, wo er streng sein müsste, wird am Ende hart sein, wo er barmherzig sein müsste (Kohelet Rabba 7,16; bei Daʿat Mikra, Einleitung). Schaul schonte Agag und ließ dann die Priester von Now umbringen (1 Sam 22,19). Achaw schont Ben-Hadad, und im nächsten Kapitel stirbt Nawot.
   - Ein anderes Mal ist Schonung genau richtig: Elischa verbietet dem König Israels, gefangene Aramäer zu töten, und lässt ihnen ein Essen geben (2 Kön 6,21–23). Olam ha-Tanach erklärt es so: Auch dort hatte Gott die Gefangenen gemacht, und darum bestimmte sein Prophet, was mit ihnen geschah.
 - *Hat sich das Urteil erfüllt?* Ja, in 22,34–37. Und „dein Volk für sein Volk“? Der Jerusalemer Talmud sagt, damals sei nur Achaw gefallen. Das Blut, das der geschlagene Prophet verlor (V. 37), habe für ganz Israel gesühnt.
+- *Warum wird auch das Volk verurteilt?* Es hat nicht widersprochen, meint Daʿat Mikra. Der Vertrag wurde sicher vor den Augen der hohen Beamten geschlossen, und sie waren einverstanden.
 - *Eine Lesart:* „Aus der Hand“, *mi-jad* (מִיָּד). In der Septuaginta steht „aus *deiner* Hand“ (Cogan nennt auch die Lesart „aus *meiner* Hand“, die Alter bevorzugt).
 
 **43 Der König Israels geht nach Hause, missmutig und zornig, und kommt nach Schomron.**

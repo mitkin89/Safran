@@ -8,6 +8,7 @@ König Achaw hätte gern den Weinberg neben seinem Palast in Jesreel. Nawot, der
   - Daran entscheidet sich Achaws Schicksal: So Leibtag. Die Ehe mit Isewel konnte man noch mit Politik erklären. Ein Mord für einen Gemüsegarten lässt sich nicht erklären. Wenn später Achaw, sein Sohn und Isewel sterben, erinnert das Buch jedes Mal an dieses Verbrechen (22,38; 2 Kön 9,25–26.36).
   - Eine Ausnahme im Buch: Helfgot beobachtet, dass die Könige sonst fast immer danach beurteilt werden, wem sie dienen, Gott oder den Götzen. Hier geht es um das, was ein König einem Menschen antut.
 - *Welche Gebote brechen sie?* Mehrere aus der zweiten Hälfte der Zehn Gebote (Ex 20,13–14): Man begehrt, man sagt falsch aus, man mordet, man raubt. Cogan hört in Elijahus Satz (V. 19) diese Gebote mitklingen.
+  - Die andere Hälfte: Auf dem Karmel kämpfte Elijahu für die ersten Gebote, für den einen Gott. Hier kämpft er für die letzten, von „Du sollst nicht morden“ bis „Du sollst nicht begehren“ (Daʿat Mikra).
   - Eins führt zum anderen: So Maimonides. Aus dem Wunsch wird Begehren. Aus dem Begehren wird Raub. Und wenn der Besitzer sich wehrt, wird aus dem Raub Mord. „Geh und lerne es an Achaw und Nawot“ (Hilchot Gesela 1,11; bei Alex Israel).
 - *Warum steht das Kapitel zwischen zwei Aramkriegen?* In der Septuaginta, der alten griechischen Übersetzung, kommt es vor Kap. 20. Dort folgt es direkt auf die anderen Elijahu-Geschichten. Im hebräischen Text unterbricht es die Kriege. Das hat einen Sinn (Daʿat Mikra, Alex Israel, Helfgot).
   - Zwei Urteile nebeneinander: In Kap. 20 lässt Achaw einen Feind am Leben, der sterben sollte. In Kap. 21 stirbt seinetwegen ein Unschuldiger, der leben sollte.
@@ -51,6 +52,7 @@ Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründ
 - *Benimmt sich so ein König?* Wie ein trotziges Kind, sagt McKenzie, wie ein beleidigter Jugendlicher, sagt Alter. Eben noch hatte er sich mutig gegen Ben-Hadad gestellt.
   - Es spricht auch für ihn: So Alter und Daʿat Mikra. Auf Gewalt kommt er nicht. Ein Rest von Achtung vor dem Recht ist noch da. Vielleicht meinten die Aramäer genau das, als sie von „gütigen Königen“ sprachen (20,31).
 - *Was hat Achaw behalten, und was hat er vergessen?* Nawot hatte gesagt: *Der Ewige bewahre mich davor.* In Achaws Kopf bleibt nur: *lo etten lecha* (לֹא־אֶתֵּן לְךָ), „ich gebe dir nicht“. Gott ist aus dem Satz verschwunden (Zakovitch bei Alex Israel und Helfgot; Olam ha-Tanach). Wie es damit weitergeht, zeigt V. 6.
+- *Was ist das für ein Bett?* *Mitta* (hier מִטָּתוֹ) kann auch die Liege sein, auf der man beim Essen lag. So versteht es M. Z. Segal (bei Daʿat Mikra): Dann liegt Achaw da, als wollte er essen, und rührt nichts an.
 - *Wer drehte noch das Gesicht zur Wand?* Chiskijahu, als er todkrank war. Er tat es, um zu beten (2 Kön 20,2). Achaw will nur niemanden sehen (Cogan, Daʿat Mikra).
 - *In der Septuaginta* fehlt der Satz mit Nawots Worten. Dort heißt es nur, Achaws Geist sei verstört gewesen, und er habe sein Gesicht zugedeckt.
 
@@ -71,7 +73,7 @@ Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründ
   - Spott: Du willst ein König sein? So Daʿat Mikra und mehrere mittelalterliche Ausleger, auch Ralbag: Ein König darf sich so nicht gehen lassen.
   - Aufforderung: Zeig endlich, dass du König bist! So Alter und Alex Israel.
 - *Wer ist hier König?* „Du“, *atta* (אַתָּה), sagt sie, und dann „ich“, *ani* (אֲנִי). Du heißt König, ich handle (Daʿat Mikra, McKenzie).
-- *Warum versteht sie Nawot nicht?* Sie kommt aus Sidon. Alex Israel und McKenzie nehmen an, dass ein König dort viel mehr durfte. Cogan ist vorsichtig: Über die Könige Phöniziens wissen wir fast nichts. Und Mithelfer fand Isewel in Israel genug.
+- *Warum versteht sie Nawot nicht?* Sie kommt aus Sidon. Alex Israel und McKenzie nehmen an, dass ein König dort viel mehr durfte. Daʿat Mikra erinnert an Jecheskel. Der wirft dem Fürsten von Tyrus vor, er halte sich für einen Gott (Ez 28,2). In Israel stand auch der König unter dem Gesetz. Cogan ist vorsichtig: Über die Könige Phöniziens wissen wir fast nichts. Und Mithelfer fand Isewel in Israel genug.
 - *Fragt Achaw, wie sie das machen will?* Nein. Er will es nicht wissen. Helfgot und Alex Israel sehen darin den Anfang seiner Schuld. „Geben“, *natan* (hier אֶתֵּן), hieß bisher „verkaufen“. Bei Isewel heißt es wirklich: Es kostet dich nichts (Cogan).
 
 **8 Sie schreibt Briefe in Achaws Namen, versiegelt sie mit seinem Siegel und schickt sie an die Ältesten und Vornehmen in seiner Stadt, die mit Nawot zusammen wohnen.**
@@ -80,7 +82,7 @@ Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründ
 - *Wer sind die Empfänger?* Die Ältesten, *sekenim* (hier הַזְּקֵנִים), waren die Richter der Stadt. Die *chorim* (hier הַחֹרִים) waren die Vornehmen, vielleicht Familien, die von Steuern befreit waren (Daʿat Mikra).
 - *„Die mit Nawot zusammen wohnen“:* *Ha-joschewim et Nawot* (הַיֹּשְׁבִים אֶת־נָבוֹת). Das wirkt überflüssig. Es ist eine stille Anklage: Seine Nachbarn verraten ihn (Alter, Olam ha-Tanach). Das Verb heißt auch „sitzen“. Vielleicht saßen sie sonst mit ihm zusammen zu Gericht (Daʿat Mikra).
 - *Wusste es das Volk?* Nein, meint Ralbag. Nur die Oberen kannten den Plan. Hätten die Leute ihn durchschaut, hätten sie Nawots Hinrichtung nicht zugelassen.
-- *Welcher Brief war genauso tödlich?* Der, den David Urija mitgab (2 Sam 11,14). Daʿat Mikra sieht auch den Unterschied. Dort bekam ein General einen Befehl. Hier gehorchen Richter, die von niemandem Befehle annehmen dürften.
+- *Welcher Brief war genauso tödlich?* Der, den David Urija mitgab (2 Sam 11,14). B. Oppenheimer (bei Daʿat Mikra) sieht auch den Unterschied. Dort bekam ein General einen Befehl. Hier gehorchen Richter, die von niemandem Befehle annehmen dürften.
 
 **9–10 In den Briefen schreibt sie: „Ruft ein Fasten aus und setzt Nawot vorn vor das Volk. Setzt ihm zwei gewissenlose Männer gegenüber, die gegen ihn aussagen: ‚Du hast Gott und den König gelästert!‘ Dann führt ihn hinaus und steinigt ihn, bis er tot ist.“**
 - *Wozu ein Fasttag?* Man rief ihn aus, wenn ein Unglück drohte, bei Dürre, Krieg oder Seuche. Alle fragten dann, wer schuld sei (Alter, Cogan).
@@ -88,9 +90,11 @@ Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründ
   - Alle sind da: So Ralbag. Das Urteil soll öffentlich sein.
   - Es ist zynisch: So Alex Israel. Die Frau, die Gottes Propheten töten ließ, sorgt sich auf einmal um Gottes Ehre.
 - *Warum ein Ehrenplatz für Nawot?* *Be-rosch ha-am* (בְּרֹאשׁ הָעָם), „an der Spitze des Volkes“. Er soll nichts ahnen. Je höher er sitzt, desto tiefer fällt er. Daraus sieht man, dass Nawot ein angesehener Mann war. Josephus erzählt, er stamme aus einer berühmten Familie (Cogan, Daʿat Mikra).
+  - Oder schon ein Platz vor Gericht: So Daʿat Mikra. „Das Volk“ meint hier die Versammlung, die Recht spricht, und „sitzen“ sagt man auch von Richtern.
 - *„Gewissenlose Männer“:* *Bene welijaal* (בְּנֵי־בְלִיַּעַל). Schreibt man so etwas in einen amtlichen Brief?
   - Der Erzähler nennt sie so: So Cogan, Olam ha-Tanach und als eine Möglichkeit Daʿat Mikra. Im Brief stand wohl nur „zwei Männer“.
   - Sie schreibt es offen: So Alter und McKenzie. Sie braucht Leute, die für Geld alles sagen. Auch Ralbag meint: Andere hätten sich nicht hergegeben.
+  - Keine stadtbekannten Gauner: So eine andere Erklärung bei Daʿat Mikra. Es waren angesehene Leute, die für den Hof auch lügen würden. Solchen Zeugen glaubt man.
   - Was heißt *belijaal* (בְלִיַּעַל)? Das ist ungeklärt. Man erklärt es als „ohne Nutzen“ oder „ohne Joch“, also ohne Bindung an Gott.
 - *Warum gerade zwei?* So verlangt es die Tora. Niemand darf auf das Wort eines einzelnen Zeugen verurteilt werden (Dtn 17,6; 19,15). Isewel hält jede Vorschrift ein. Sie benutzt das Gesetz als Waffe (McKenzie, Olam ha-Tanach).
 - *„Du hast Gott gesegnet“?* Wörtlich steht da *berachta* (בֵּרַכְתָּ), „du hast gesegnet“. Aus Ehrfurcht schrieb man das Gegenteil von dem, was gemeint ist. Genauso ist es bei Ijob (Ijob 1,5; Cogan, Daʿat Mikra).
@@ -124,11 +128,13 @@ Der Bericht wiederholt den Brief fast Wort für Wort. Nichts wird weggelassen, u
   - Nur als Erbe: So Rabbi Jehuda dort. Sonst erben immer die Kinder. Achaw sei Nawots Vetter gewesen, und Nawots Söhne habe man auch umgebracht.
   - Die Tora kennt kein solches Recht: So Cogan. Belegt ist eine solche Beschlagnahme auf einer Tontafel aus Alalach in Syrien, aber die ist viele Jahrhunderte älter.
 - *„Er geht hinunter“:* Von Schomron im Bergland nach Jesreel geht es rund vierhundert Meter bergab (Daʿat Mikra). Ein Grundstück nahm man in Besitz, indem man es betrat und abschritt (Cogan). In dem Moment, in dem er hinuntergeht, wird Achaw zum Mittäter, sagt Daʿat Mikra.
+- *Hat ein Prophet daran gedacht?* Jecheskel schreibt später: „Der Fürst soll nichts vom Erbe des Volkes nehmen“ (Ez 46,18). Daʿat Mikra hält für möglich, dass er dabei Nawot vor Augen hatte.
 
 **17–18 Da kommt das Wort des Ewigen zu Elijahu aus Tischbe: „Steh auf, geh hinunter, Achaw entgegen, dem König Israels, der in Schomron wohnt! Er ist jetzt in Nawots Weinberg. Dorthin ist er gegangen, um ihn in Besitz zu nehmen.“**
 Zuletzt hörten wir von Elijahu, als er Elischa berief (19,19–21).
 - *Warum gerade jetzt und gerade dort?* Er soll Achaw auf frischer Tat antreffen (Alex Israel). Der König steht zwischen den fremden Weinstöcken und kann nichts leugnen.
 - *Zwei steigen hinab:* Isewel sagte *kum resch* (קוּם רֵשׁ), „steh auf, nimm in Besitz!“ Gott sagt *kum red* (קוּם רֵד), „steh auf, geh hinunter!“ Im Hebräischen unterscheidet sich das zweite Wort nur in einem einzigen Buchstaben (Daʿat Mikra, McKenzie).
+- *Woher kommt Elijahu?* Er soll „hinuntergehen“, also war er im Bergland. Daʿat Mikra denkt an den Karmel, wo später auch Elischa zu finden ist (2 Kön 4,25). Verstecken muss Elijahu sich offenbar nicht mehr.
 - *Und Achaws Sohn?* Auch zu ihm wird Elijahu mit „Steh auf!“ geschickt. Dann heißt es *kum ale* (קוּם עֲלֵה), „steh auf, geh hinauf!“ (2 Kön 1,3). Hier streitet er für Recht unter den Menschen, dort dafür, dass man in Israel Gottes Propheten fragt und keinen Götzen (Daʿat Mikra, Einleitung).
 - *Ein Prophet, der spät kommt:* Erst nach der Tat greift Gott ein. Warum nicht vorher? Der Text sagt es nicht. Auch bei David kam Natan erst, als alles geschehen war (2 Sam 12,1; Cogan vergleicht den Aufbau).
 

@@ -154,7 +154,7 @@ Inzwischen hat sich herumgesprochen, was die Lade bringt.
 - *Wo lag Ekron?* Ganz am Rand des Philisterlandes, dem Gebiet Jehudas am nächsten. In den Listen des Buches Jehoschua kommt es bei Jehuda und bei Dan vor (Jos 15,45; 19,43). Jehuda nahm die Stadt einmal ein, konnte sie aber nicht halten (Ri 1,18; Daʿat Mikra).
   - Der Ort: Eine Inschrift sichert, dass es der Hügel Tel Miqne ist (siehe zu Jos 13,3).
   - Die Stadt: Im 12. Jh. v. ließen sich hier die Philister nieder und bauten einen großen Ort von etwa sechzehn Hektar mit einer Mauer aus Lehmziegeln (Olam ha-Tanach). Zur Zeit unserer Erzählung war Ekron eines ihrer Zentren. Um 1000 v. wurde es zerstört (Kitchen).
-  - Was später geschah: Um 701 v. hatte Ekron einen König Padi. Er wollte sich nicht am Aufstand gegen Assyrien beteiligen und wurde abgesetzt. Chiskija, der König von Jehuda, hielt ihn in Jerusalem gefangen (Olam ha-Tanach).
+  - Was später geschah: Um 701 v. hatte Ekron einen König Padi. Er wollte sich nicht am Aufstand gegen Assyrien beteiligen und wurde abgesetzt. Chiskijahu, der König von Jehuda, hielt ihn in Jerusalem gefangen (Olam ha-Tanach).
 - *Ekron oder Aschkelon?* Die Septuaginta nennt hier Aschkelon. Die viel ältere Handschrift 4Q51 aus Qumran hat wie der hebräische Text Ekron.
 - *Eine Frage statt einer Klage:* In 4Q51 rufen die Leute: „Warum habt ihr die Lade zu mir gebracht?“ Ähnlich hat es die Septuaginta. Dann machen sie den anderen Städten offen Vorwürfe.
 

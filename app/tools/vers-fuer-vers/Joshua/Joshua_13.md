@@ -64,7 +64,7 @@ Der Blick springt an die nördliche Küste, in das Land, das später Phönizien 
 **5 „und das Land der Gebaliter und der ganze Libanon nach Osten hin, von Baal-Gad am Fuß des Hermon bis dort, wo es nach Hamat geht.“**
 Hier ist die Nordgrenze erreicht. „Lebo-Hamat“ nennt auch Num 34,8 als äußersten Punkt.
 - *Wer sind die Gebaliter?* Die Leute von Gebal, einer der wichtigsten Hafenstädte Phöniziens. Die Griechen nannten sie Byblos, heute heißt sie Dschubeil und liegt etwa dreißig Kilometer nördlich von Beirut (Olam ha-Tanach). Ihre Handwerker waren berühmt. Sie halfen später beim Bau des Tempels (1 Kön 5,32) und dichteten Schiffe ab (Ez 27,9; Daʿat Mikra, Dozeman).
-- *Wo lag Lebo-Hamat?* *Lewo Chamat* (לְבוֹא חֲמָת) lässt sich als „der Zugang nach Hamat“ übersetzen oder als Name einer Stadt.
+- *Wo lag Lebo-Hamat?* *Lewo Hamat* (לְבוֹא חֲמָת) lässt sich als „der Zugang nach Hamat“ übersetzen oder als Name einer Stadt.
   - Eine Stadt: So Olam ha-Tanach. Es ist Lebwe in der Libanonebene, etwa 75 Kilometer nördlich von Damaskus. Ägyptische Inschriften kennen dort einen Ort Lebo (Dozeman).
   - Ein Gebirgspass weit im Norden: So die aramäischen Übersetzungen, die bei Hamat an Antiochia denken (bei Daʿat Mikra).
   - Siehe auch zu Num 13,21.

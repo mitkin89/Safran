@@ -30,6 +30,7 @@ da92d39bd1	person,ethik,frage
 b2fff3ab63	ethik
 86935d49b4	person
 fde17c3468	person
+235af2e5fb	person,prophetie
 1dde994f2c	aufbau
 578d014499	aufbau
 5c6e9a4388	person
@@ -39,7 +40,7 @@ bfc9ca98af	hist
 070b147fce	person
 e4585dcbec	krieg
 2f71e131f8	ethik,aufbau
-ff4fec99f6	aufbau
+82164883a4	aufbau
 1eda6c1a6a	text
 9cc36c4fd1	person
 d454e55fd6	aufbau,sprache
@@ -64,7 +65,7 @@ ef72921bca	sprache,aufbau
 3246904038	ethik
 a0f952887d	
 8a1b80aa73	ethik
-f6519def19	sprache,kult
+23fc352e46	sprache,kult
 ba7a22b6b6	person
 1077f95b6c	person
 0725e8fe37	
@@ -93,13 +94,13 @@ e2c2e9d88c	sprache
 cc88df49b3	ethik
 be19cbfc4c	ethik
 a4e644c3e0	ethik
-b936c42914	ethik,frage
+c08076fca1	ethik,frage
 91a4da2fc1	person
 716071c9b5	
-ee8a99271b	person
+b9a0119fd1	
 76c23efab5	
 387ba3bf38	prophetie
-5e4d11ef63	
+5e64e2dcd5	
 3ec3ff8d80	
 56e841a084	
 b0f2b13175	prophetie
@@ -126,7 +127,7 @@ f3ef0bce6d	text
 d230d816f7	aufbau
 5c56073361	ethik
 59ee192c17	sprache
-907254f1f2	sprache
+3af5c4796f	sprache
 9cf8f3a178	sprache
 87dfa4244d	orient
 292a16b244	aufbau
@@ -141,9 +142,10 @@ f247378ec9	aufbau
 ac478abf99	
 f525a549d3	sprache,ethik
 0ab5ddc042	kult
-261108aafe	halacha,kult
+f95f21cb0c	halacha,kult
 61b498c04e	ethik
 fc29f9b2cf	ethik
+e9e7a144c3	sprache
 a73520dcf6	aufbau
 376c22040d	aufbau
 e4fa342d18	sprache
@@ -152,19 +154,20 @@ c26cc78826	hist
 47a7a11ad9	wunder
 391ef79617	aufbau
 a39502cc22	
+4dce4558a3	midrasch,wunder
 6c61d7256b	wunder
 cfb3f56e40	
 b4e6719c29	aufbau
 e96702f218	ethik
 0e5fc8ddb6	kult,halacha
-021bcfd800	prophetie
+14ee0f7263	prophetie
 fb048f796c	aufbau
 58fd509df2	prophetie,aufbau
 5303248a36	aufbau
 9b3274905d	ethik
 0bed20c7f1	midrasch
 e117677846	midrasch
-c2bb382293	ethik
+be0815bd94	ethik,tradition
 fd9802b75c	aufbau
 174d94b21d	ethik,sprache
 01c0c86fbd	ethik,midrasch
@@ -172,6 +175,7 @@ e55d5c3c38	ethik
 d9766d5c4b	ethik
 3d63509421	ethik,sprache
 3fb770506c	
+68d153af2e	midrasch
 dee57a2e87	ethik,person
 367dd4d95b	
 6b53a8f463	wunder,aufbau
@@ -188,7 +192,7 @@ b516946770	ethik,wunder
 099e0dce5a	ethik
 e2dac91778	ethik
 c8d1e4230d	halacha,ethik
-3020bcb08a	halacha,ethik
+285273ec60	halacha,ethik
 36c2bfff79	ethik
 ccb00c685b	ethik
 e8bb29ed0b	ethik
@@ -197,7 +201,7 @@ e00b8cf3cb	ethik
 23dab3f321	sprache
 f6b096e0d0	
 d7e435bc09	
-a49ab574a2	ort
+afbc0fcb2f	ort
 bce4fe0890	person
 b70bc5a67e	aufbau
 5b3f8c557b	

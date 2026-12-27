@@ -275,7 +275,7 @@ Ramses ist nach Kitchen die Stadt Pi-Ramesse, die Ramses II. ausbaute. Sukkot en
   - Ägypter, die sich nach den Wundern Israel anschlossen: So die Rabbinen (bei Luzzatto und Daʿat Mikra).
   - Angeheiratete: So Luzzatto. Israel sprach doch nur von einem kurzen Fest, also gab es noch keinen Anlass, mit ihm auszuwandern. In Neh 13,3 meint *erew* (עֵרֶב) solche Familien. Propp hält Ähnliches für denkbar.
   - Leidensgenossen: Daʿat Mikra vermutet andere versklavte Völker, die in der Verwirrung mitkamen. Der Gefangene in V. 29 deute darauf hin. Auch Sarna denkt an verschiedene Gruppen von Zwangsarbeitern, die das Durcheinander zur Flucht nutzten.
-  - Verbündete: Vielleicht bezeichnete der Ausdruck zuerst Bundesgenossen. Olam ha-Tanach verweist auf 2 Kön 18,23, wo der assyrische Gesandte Chiskija mit einem verwandten Verb (הִתְעָרֶב) eine Abmachung anbietet. Verächtlich klingt es erst, wenn man an das „Gesindel“ (הָאסַפְסֻף) aus Num 11,4 denkt.
+  - Verbündete: Vielleicht bezeichnete der Ausdruck zuerst Bundesgenossen. Olam ha-Tanach verweist auf 2 Kön 18,23, wo der assyrische Gesandte Chiskijahu mit einem verwandten Verb (הִתְעָרֶב) eine Abmachung anbietet. Verächtlich klingt es erst, wenn man an das „Gesindel“ (הָאסַפְסֻף) aus Num 11,4 denkt.
 - *Ein Wort oder zwei (עֵרֶב רַב)?* Cassuto und Alter lesen ein einziges Wort mit verdoppelter Endung, etwa „bunt zusammengewürfeltes Volk“, wie *asafsuf* (אֲסַפְסֻף) in Num 11,4. Luzzatto hält das nicht für nötig.
 
 **39 Unterwegs backen sie aus dem Teig Mazzot. Er war nicht aufgegangen, denn man hatte sie hinausgetrieben.**
