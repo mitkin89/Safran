@@ -25,7 +25,7 @@ test('Namen in „Urim“: vorhandene COS-Nummern, je Absatz einmal, nur mit pas
 });
 test('Bilder: Datei, Quelle und Absatz vorhanden, jede fremde Lizenz mit Link', () => {
   for (const [b, chs] of Object.entries(window.VFV_BILDER)) for (const [c, ps] of Object.entries(chs)) {
-    const md = fs.readFileSync(path.join(root, `tools/vers-fuer-vers/${b}/${b}_${String(c).padStart(2, '0')}.md`), 'utf8').replace(/\*/g, '');
+    const md = fs.readFileSync(path.join(root, `tools/vers-fuer-vers/${b.replace(/ /g, '_')}/${b.replace(/ /g, '_')}_${String(c).padStart(2, '0')}.md`), 'utf8').replace(/\*/g, '');
     for (const p of ps) { assert.ok(fs.statSync(path.join(root, 'vfv-bilder', p.f)).size < 400000, p.f); assert.ok(md.split('\n').some(l => l.replace(/^\s*- /, '').startsWith(p.a)), p.a); assert.ok(E.allowed(p.u), p.u); assert.ok(p.q && p.t); assert.equal(/CC BY/.test(p.q), !!p.l, p.f); if (p.l) assert.ok(E.allowed(p.l)); }
   }
 });
