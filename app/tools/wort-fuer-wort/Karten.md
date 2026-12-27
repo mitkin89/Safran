@@ -175,7 +175,7 @@
 
 ## Textzeugen und Abschreibfehler
 
-- **Worum es geht:** Der Abschnitt „Für Profis“ vergleicht den hebräischen Text mit anderen alten Zeugen. Er steht nur dort, wo eine Abweichung den Sinn berührt oder zeigt, wie Schreiber arbeiteten. Alle Lesarten stehen im Apparat von Safran.
+- **Worum es geht:** Der Abschnitt „Für Profis“ vergleicht den hebräischen Text mit anderen alten Zeugen. Er steht nur dort, wo eine Abweichung den Sinn berührt oder zeigt, wie Schreiber arbeiteten. Die meisten Lesarten stehen auch im Apparat von Safran.
 - **Der hebräische Text** ist der masoretische Text, nach dem wir lesen.
 - **Der Samaritaner** ist die Tora der Samaritaner, auf Hebräisch. Er gleicht oft an und ergänzt.
 - **Qumran:** Rollen vom Toten Meer. *4QExodᵇ* heißt: Höhle 4, Qumran, die zweite Rolle zu Exodus. Oft sind nur Stücke erhalten.
