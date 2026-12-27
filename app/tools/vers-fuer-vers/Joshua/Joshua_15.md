@@ -205,11 +205,11 @@ Hebron ist die wichtigste Stadt im Gebirge Jehuda. Die Orte dieser Gruppe liegen
 - *Was erzählen die Namen?* *Bet-Tappuach* (וּבֵית־תַּפּוּחַ) ist das „Haus des Apfelbaums“ (Dozeman). *Afeka* (אֲפֵקָה) heißt nach den Wasserläufen in der Nähe (Daʿat Mikra).
 - *Gehörte Hebron nun Kalew oder Jehuda?* Beiden. Kalew bekam seinen Anteil „mitten unter den Söhnen Jehudas“ (V. 13). Nach 21,11–13 gehörte die Stadt selbst den Priestern, Kalew behielt Felder und Gehöfte.
 
-**55–57 Östlich davon: Maon, Karmel, Sif, Jutta, Jesreel, Jokdeam, Sanoach, Kajin, Gibea und Timna. „Zehn Städte mit ihren Gehöften.“**
+**55–57 Östlich davon: Maon, Karmel, Sif, Jutta, Jesreel, Jokdeam, Sanoach, Kajin, Giwa und Timna. „Zehn Städte mit ihren Gehöften.“**
 Diese Orte liegen dort, wo das Gebirge zur Wüste abfällt. Es ist die Gegend, in der sich David vor Schaul versteckte (Daʿat Mikra).
 - *Welche Geschichten aus Davids Leben spielen hier?*
   - Sif: Seine Bewohner verrieten David an Schaul (1 Sam 23,19).
-  - Maon und Karmel: Hier lebte der reiche, grobe Nabal mit seiner klugen Frau Abigajil (1 Sam 25,2–3). Karmel ist nicht der Berg am Meer. In diesem Karmel hatte Schaul nach dem Sieg über Amalek ein Denkmal für sich aufgestellt (1 Sam 15,12; Daʿat Mikra).
+  - Maon und Karmel: Hier lebte der reiche, grobe Nawal mit seiner klugen Frau Awigajil (1 Sam 25,2–3). Karmel ist nicht der Berg am Meer. In diesem Karmel hatte Schaul nach dem Sieg über Amalek ein Denkmal für sich aufgestellt (1 Sam 15,12; Daʿat Mikra).
   - Jesreel: Daher kam Davids Frau Achinoam (1 Sam 25,43). Auch dieser Ort ist nicht das bekannte Jesreel im Norden.
 - *Sif auf Krughenkeln:* In Jehuda fand man viele Krüge mit dem Stempel „dem König gehörig“ und einem von wenigen Ortsnamen. Einer davon ist *Sif* (זִיף; Daʿat Mikra).
 - *Welches Timna ist das?* Wahrscheinlich das Timna, zu dem Jehuda zur Schafschur hinaufzog (Gen 38,12; Daʿat Mikra). Das Timna Schimschons lag tiefer (V. 10).

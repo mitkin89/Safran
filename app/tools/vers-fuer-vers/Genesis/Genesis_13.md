@@ -77,7 +77,7 @@ Daʿat Mikra führt Malbims Erklärung an, dass Gott einer Frage zuvorkommt: Wie
   - Könige in Ägypten und bei den Hethitern erneuerten ihre Herrschaft durch einen feierlichen Rundgang.
   - In Nuzi hob der Verkäufer seinen Fuß vom Grundstück und setzte den des Käufers darauf.
   - Ein Nachklang findet sich vielleicht in Rut 4,7 und in Jos 1,3, wonach Israel gehört, was sein Fuß betritt.
-- *Ein Nachklang bei Achaw?* Als Nabot tot ist, geht König Achaw zu dessen Weinberg „hinab, um ihn in Besitz zu nehmen“ (1 Kön 21,16). Olam ha-Tanach hält es für möglich, dass man in Israel noch in der frühen Königszeit Boden erwarb, indem man ihn betrat und abschritt, neben anderen Formen des Kaufs.
+- *Ein Nachklang bei Achaw?* Als Nawot tot ist, geht König Achaw zu dessen Weinberg „hinab, um ihn in Besitz zu nehmen“ (1 Kön 21,16). Olam ha-Tanach hält es für möglich, dass man in Israel noch in der frühen Königszeit Boden erwarb, indem man ihn betrat und abschritt, neben anderen Formen des Kaufs.
 - *Auf Schritt und Tritt Herrscher:* Auf den Prunksandalen Tutanchamuns (14. Jahrhundert v.) sind Asiaten, Nubier und Libyer abgebildet, die Nachbarvölker Ägyptens. Mit jedem Schritt bekräftigte der Pharao so seinen Anspruch, über sie zu herrschen. Wer umgekehrt auf sein Recht verzichtete, zog den Schuh aus (Rut 4,7; Olam ha-Tanach).
 - *Reicht das Abschreiten nach jüdischem Recht?* Daʿat Mikra vergleicht Awram mit einem Eigentümer, der seine Felder besichtigt, und erwähnt, dass die Weisen über die rechtliche Wirkung des Abschreitens stritten: Rabbi Elieser hielt es für gültig, die Mehrheit verlangte eine wirkliche Besitzhandlung.
 - *Mosche und Awram:* Luzzatto stellt Mosche daneben, dem nur der Blick vom Berg blieb (Dtn 34), während Awram sein künftiges Land betreten darf.

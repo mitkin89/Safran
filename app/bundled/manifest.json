@@ -15038,7 +15038,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "1f6e9a17a76b36ce719c0886624492be6b5cec45"
+   "hash": "fcba625785bb752ff4ce07f679fcab32dc45e78c"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
@@ -15051,7 +15051,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "477a68004a0a7cbb8ba4eafc4c6e70d1f6cbab48"
+   "hash": "734c86407116a975b589633063be79db80ebf26e"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
@@ -15064,7 +15064,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "614be5134eac15b040a7b6bc955c425e66189e1c"
+   "hash": "a4cc4f43008e15723fe8a1d3cf148413a4df85b8"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15077,7 +15077,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "22657dbcd63a8af574e23b22f3385f68e4e2794f"
+   "hash": "bf90a300d2c4cadca448235f7f779ab737f6e2da"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15090,7 +15090,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "f13ff78dc1d5e100248a4fa757dd217402332e7e"
+   "hash": "c72f445cde62acf2e3bedd88b301b3b49509cb80"
   },
   {
    "rel": "own/Tummim (KI-Entwurf) on Genesis/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15129,7 +15129,20 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "3886e6965d705385e8145c98a714756aa37603d1"
+   "hash": "8593b6cbf3d5bbccf4d65fc00dce8eceb0d8cc8d"
+  },
+  {
+   "rel": "own/Urim (KI-Entwurf) on Judges/de/KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Sasson, Shulman und Leibtag (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Judges",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Sasson, Shulman und Leibtag (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "b2f2784abf4f3fe7ddc47a9ad0fc048453e2743d"
   }
  ]
 }

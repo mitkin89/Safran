@@ -3,7 +3,7 @@
 window.LibrarySchlagworte = (() => {
 'use strict';
 const LIMIT = 100;
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos' };
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos', Judges: 'Ri' };
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const data = () => window.VFV_TAGS || null;
