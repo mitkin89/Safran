@@ -125,7 +125,7 @@ Jehoschua bestätigt den Anspruch, ohne zu zögern.
 
 **14 Darum gehört Hebron Kalew, dem Sohn Jefunnes, dem Kenasiter, als Erbe bis auf diesen Tag, weil er dem Ewigen, dem Gott Israels, ganz nachgefolgt ist.**
 Jetzt spricht der Erzähler selbst. Er übernimmt die Worte (מִלֵּא אַחֲרֵי), mit denen Kalew sich beschrieben hatte, und macht sie zum Urteil (V. 8).
-- *Was erklärt der Satz?* Warum in Hebron noch zur Zeit des Erzählers die Nachkommen Kalews saßen (Alter). In der Geschichte Davids begegnet man ihnen dort. Nabal, der reiche Mann aus der Gegend, stammte von Kalew ab (1 Sam 25,3; Dozeman).
+- *Was erklärt der Satz?* Warum in Hebron noch zur Zeit des Erzählers die Nachkommen Kalews saßen (Alter). In der Geschichte Davids begegnet man ihnen dort. Nawal, der reiche Mann aus der Gegend, stammte von Kalew ab (1 Sam 25,3; Dozeman).
 - *Gab ihm nun Jehoschua die Stadt oder der Stamm Jehuda?* In Ri 1,20 heißt es: „Sie gaben Kalew Hebron, wie Mosche gesagt hatte.“ Hier entscheidet Jehoschua. Olam ha-Tanach legt darauf Gewicht: Sogar ein Führer aus dem Stamm Efrajim erkannte Kalews Recht an, darum konnte es niemand bestreiten.
 
 **15 Hebron hieß früher Kirjat-Arba. Er war der größte Mann unter den Riesen. Und das Land hatte Ruhe vom Krieg.**

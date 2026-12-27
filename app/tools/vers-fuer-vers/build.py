@@ -15,6 +15,7 @@ BOOKS = {
     'Numbers': 'KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert)',
     'Deuteronomy': 'KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)',
     'Joshua': 'KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert)',
+    'Judges': 'KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Sasson, Shulman und Leibtag (Entwurf, noch nicht redigiert)',
 }
 
 

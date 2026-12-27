@@ -217,7 +217,7 @@ Der Mantel ist ein viereckiges Tuch, das man am Tag umlegte und in das man sich 
 **27 *Elohim* sollst du nicht lästern und den Fürsten in deinem Volk nicht verfluchen.**
 - *Wer ist „elohim“ (אֱלֹהִים)?*
   - Richter: So Onkelos, Luzzatto und Hoffmann. Ihre Würde kommt daher, dass sie Gottes Recht sprechen. Dass man Gott nicht lästern darf, folgt daraus erst recht.
-  - Gott: So Cassuto und Propp, auch Sarna. Gott und König gehören auch sonst zusammen (Spr 24,21), und Nabot wird angeklagt, beide verflucht zu haben (1 Kön 21,10). Die Deutung auf Richter, die Sarna bis zu Rabbi Jischmael zurückverfolgt, erklärt er sich am ehesten aus der Nähe zum „Fürsten“ und daraus, dass Gott hier nicht „mich“ sagt.
+  - Gott: So Cassuto und Propp, auch Sarna. Gott und König gehören auch sonst zusammen (Spr 24,21), und Nawot wird angeklagt, beide verflucht zu haben (1 Kön 21,10). Die Deutung auf Richter, die Sarna bis zu Rabbi Jischmael zurückverfolgt, erklärt er sich am ehesten aus der Nähe zum „Fürsten“ und daraus, dass Gott hier nicht „mich“ sagt.
   - Beide: Nach Daʿat Mikra gelten beide Deutungen in der Halacha.
   - Götter anderer Völker: So die Septuaginta, Philo und Josephus. Hoffmann und Luzzatto erklären das aus Rücksicht auf die nichtjüdische Umgebung, Propp ähnlich.
 - *Wer ist der Fürst (נָשִׂיא)?* Propp und Daʿat Mikra denken an den König, Daʿat Mikra auch an das Haupt des obersten Gerichts. Luzzatto schließt Stammesfürsten ein, Hoffmann schließt sie aus. Für Sarna ist gerade das Haupt einer Sippe oder eines Stammes gemeint, denn so hieß es vor der Königszeit. Die Weisen grenzen ein: Geschützt ist, wer so handelt, wie es sich in Israel gehört (Hoffmann, Daʿat Mikra).

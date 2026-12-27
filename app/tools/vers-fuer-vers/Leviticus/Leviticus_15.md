@@ -86,7 +86,7 @@ Die sieben Tage gelten, auch wenn die Blutung kürzer dauert (Hoffmann, Daʿat M
 - *Muss, wer sie berührt, die Kleider waschen?* Ja, sagen Hoffmann und Daʿat Mikra, denn schon das Berühren ihres Lagers verlangt es (V. 21; Hoffmann). Milgrom nimmt den Wortlaut genau: Lager und Sitz kommen mit dem Blut in Kontakt, die Haut, die ein anderer berührt, gewöhnlich nicht.
 
 **20–22 Lager und Sitz der Frau werden unrein; wer sie berührt, wäscht die Kleider, badet und ist bis zum Abend unrein.**
-Die Regeln entsprechen V. 4–6 (Hoffmann, Daʿat Mikra). Nach Milgrom verlangt hier aber auch das Berühren des Sitzes, die Kleider zu waschen: Blut wiege schwerer als der Ausfluss des Mannes. Das Reitzeug zählt er wohl zu den Sitzen. Dass Frauen ritten, zeigen Riwka, Rachel und Abigajil. Rachel setzt sich auf die Götterbilder ihres Vaters und sagt, sie habe ihre Blutung (Gen 31,34–35). Milgrom hält hier eine verborgene Kritik am Götzendienst für möglich: Nach unserem Gesetz hätte sie die Götzen unrein gemacht.
+Die Regeln entsprechen V. 4–6 (Hoffmann, Daʿat Mikra). Nach Milgrom verlangt hier aber auch das Berühren des Sitzes, die Kleider zu waschen: Blut wiege schwerer als der Ausfluss des Mannes. Das Reitzeug zählt er wohl zu den Sitzen. Dass Frauen ritten, zeigen Riwka, Rachel und Awigajil. Rachel setzt sich auf die Götterbilder ihres Vaters und sagt, sie habe ihre Blutung (Gen 31,34–35). Milgrom hält hier eine verborgene Kritik am Götzendienst für möglich: Nach unserem Gesetz hätte sie die Götzen unrein gemacht.
 
 **23 Auch wer mit Lager oder Sitz der Frau in Berührung kommt, während sie darauf ist, bleibt nur bis zum Abend unrein.**
 Der Vers ist schwierig, denn das hebräische *hu* (הוּא) kann „er“ oder „es“ heißen.

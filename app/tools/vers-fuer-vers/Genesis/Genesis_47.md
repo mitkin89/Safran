@@ -88,7 +88,7 @@ Den Vorschlag machen die Ägypter selbst, nicht Josef (Sarna). Auch der Boden �
 - *Was verbindet Mensch und Acker?* Das Saatgut, sagt Olam ha-Tanach. Ohne Boden kann der Mensch nicht leben, und ohne Saat wird der Boden zur Wüste. Beide geraten hier gemeinsam in Knechtschaft. Im Jowel, dem Jahr der Freilassung, werden in Israel auch beide gemeinsam frei: Der Mensch kehrt zu seiner Familie zurück und das Land zu seinem Besitzer (Lev 25,10).
 
 **20 Das Ackerland geht an den Pharao über.**
-In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna). Dass jemand das Erbe der Väter hergibt, ist in Israel nicht selbstverständlich. Daʿat Mikra erinnert an Nabot, der seinen Weinberg selbst dem König verweigert (1 Kön 21,3).
+In der Theorie gehörte dem König ohnehin alles, tatsächlich gab es immer auch privaten Boden. Erst nach der Vertreibung der Hyksos, der fremden Herrscher aus Asien, wurde Mitte des 16. Jahrhunderts v. das meiste Land staatlich. Welche Zeit die Erzählung meint, bleibt offen (Sarna). Dass jemand das Erbe der Väter hergibt, ist in Israel nicht selbstverständlich. Daʿat Mikra erinnert an Nawot, der seinen Weinberg selbst dem König verweigert (1 Kön 21,3).
 - *Welche Zeit ist gemeint?* Anders als Sarna legt Kitchen sich fest: Aus den 400 bis 430 Jahren in Ägypten (15,13; Ex 12,40) und einem Auszug um 1260/1250 v. errechnet er Jaakows Ankunft um 1690/1680 v.
 
 **21 Josef siedelt die Bevölkerung um.**

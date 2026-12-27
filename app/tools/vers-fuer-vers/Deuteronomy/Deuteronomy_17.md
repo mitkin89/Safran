@@ -45,7 +45,7 @@ Die Tora verlangt für diese Tat den Tod, und die Ausleger schwächen das nicht 
   - Vielleicht einfach der Platz vor der Stadt: Auch sonst wird außerhalb des Lagers oder der Stadt hingerichtet (Lev 24,14; Num 15,35; 1 Kön 21,13; so Tigay und Hoffmann). Vielleicht zeigt das, dass der Verurteilte nicht mehr zur Gemeinde gehört. Hoffmann gibt das als Vermutung anderer wieder.
 
 **6 „Auf die Aussage von zwei oder drei Zeugen soll getötet werden, wer sterben muss.“ Auf die Aussage eines einzigen nicht.**
-Alles hängt an den Zeugen. Ein einzelner genügt nie, auch in anderen Fällen nicht (19,15). Dass die Regel allein nicht schützt, zeigt der Prozess gegen Nabot: Dort waren zwei Zeugen da, und beide logen (1 Kön 21; Tigay).
+Alles hängt an den Zeugen. Ein einzelner genügt nie, auch in anderen Fällen nicht (19,15). Dass die Regel allein nicht schützt, zeigt der Prozess gegen Nawot: Dort waren zwei Zeugen da, und beide logen (1 Kön 21; Tigay).
 - *Wenn zwei genügen, wozu „oder drei“?*
   - Man soll alle holen, die etwas gesehen haben: So Ramban, dem Luzzatto, Daʿat Mikra und Tigay folgen. Sind es hundert, hört man hundert an, denn so klärt sich die Wahrheit. Zwei genügen nur, wenn keine weiteren zu finden sind.
   - Eine Gruppe steht und fällt gemeinsam: So die Weisen (Makkot 5b). Auch drei Zeugen gelten als ein einziges Zeugnis. Ist einer von ihnen untauglich, so ist alles ungültig. Das gilt nach Sforno sogar bei Götzendienst.
@@ -192,7 +192,7 @@ Viele Frauen bedeuteten im Altertum auch viele Bündnisse, denn Könige heiratet
   - Zu fremden Göttern: So geschah es Schlomo (1 Kön 11,4) und Achaw mit Isewel (Alter, Tigay).
   - Von der Arbeit: Der Text spricht nicht nur von Ausländerinnen und nicht nur von Götzen, bemerkt Tigay. Er kennt einen alten Fall. Schamschi-Adad I. von Assyrien tadelte im 18. Jh. v. seinen Sohn, den König von Mari, weil er bei Frauen lag und das Heer vernachlässigte. Auch S. R. Hirsch (bei Daʿat Mikra) denkt an die Pflichten des Königs.
   - Vom Verstand: So Luzzatto nach einer ähnlichen Wendung (וְסָרַת טָעַם) in Spr 11,22.
-- *Wie viele sind zu viele?* Achtzehn sind erlaubt, sagt die Mischna (Sanhedrin 2,4). Rabbi Jehuda erlaubt mehr, solange sie ihn nicht verführen. Rabbi Schimon verbietet schon eine einzige, die ihn verführt, und viele selbst dann, wenn jede so klug und fromm ist wie Abigajil. Die Tempelrolle aus Qumran lässt nur eine zu (Tigay).
+- *Wie viele sind zu viele?* Achtzehn sind erlaubt, sagt die Mischna (Sanhedrin 2,4). Rabbi Jehuda erlaubt mehr, solange sie ihn nicht verführen. Rabbi Schimon verbietet schon eine einzige, die ihn verführt, und viele selbst dann, wenn jede so klug und fromm ist wie Awigajil. Die Tempelrolle aus Qumran lässt nur eine zu (Tigay).
 - *Warum begrenzt die Tora das Geld?*
   - Reichtum macht vergesslich: So Tigay mit 8,13–14, „Silber und Gold mehren sich, und dein Herz überhebt sich“.
   - Das Volk muss es bezahlen: So Ibn Esra. Schlomo machte Silber in Jerusalem so gewöhnlich wie Steine, und nach seinem Tod klagte Israel über das schwere Joch (1 Kön 12,4).

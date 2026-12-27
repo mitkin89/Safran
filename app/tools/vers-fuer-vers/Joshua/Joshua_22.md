@@ -170,7 +170,7 @@ Jetzt ist das Motiv heraus. Die Ankläger fürchten zu viel Eigenständigkeit im
   - Deworas Lied tadelt Reuwen und Gilead, weil sie in der Not fernbleiben (Ri 5,15–17).
   - Gidon jagt Feinde über den Fluss. Die israelitischen Städte Sukkot und Penuel verweigern ihm Brot, und er rächt sich (Ri 8,4–17).
   - Jiftach aus Gilead kämpft gegen Efrajim. An den Furten des Jordan sterben zweiundvierzigtausend Mann (Ri 12,1–6).
-  - Zum Krieg gegen Binjamin kommt aus Jabesch in Gilead niemand. Zur Strafe wird die Stadt überfallen (Ri 21,8–12).
+  - Zum Krieg gegen Binjamin kommt aus Jawesch in Gilead niemand. Zur Strafe wird die Stadt überfallen (Ri 21,8–12).
   - Nach Schauls Tod regiert David in Hebron, Schauls Sohn aber wird in Machanajim im Osten König (2 Sam 2,1–9).
   - Jehu wird in Ramot in Gilead zum König gesalbt. Von dort zieht er über den Fluss und stürzt das Königshaus (2 Kön 9,1–24).
   - Hattin fügt das Ende hinzu: Die Oststämme wurden als Erste nach Assyrien verschleppt (1 Chr 5,25–26). Entfernung bleibt eben nicht ohne Folgen.

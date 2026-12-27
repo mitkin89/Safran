@@ -15,11 +15,11 @@ Der Vers blickt zuerst nach Osten. Dort hatte Mosche der Sippe Machirs schon Lan
 - *Warum bekam Machir so viel?* Der Vers nennt einen zweiten Grund: Machir war „ein Mann des Krieges“, *isch milchama* (אִישׁ מִלְחָמָה). Seine Sippe hatte das Gebiet selbst erobert (Alter, Daʿat Mikra). Hattin stellt ihn neben Otniel, der in Jehuda eine Stadt einnahm (15,17). In beiden großen Stämmen tritt neben den Kämpfer eine weibliche Stimme, die etwas für ihr Erbe fordert: dort Achsa, hier die Töchter Zelofchads.
 - *Was heißt „Vater Gileads“?* Wahrscheinlich, dass er das Land Gilead ausbaute und besiedelte. Ähnlich heißt in 1 Chr 2 mancher der „Vater“ einer Stadt. Machir hatte auch einen Sohn namens Gilead (Daʿat Mikra).
 
-**2 Auch die übrigen Söhne Menasches erhalten ihr Los: Abieser, Helek, Asriel, Schechem, Hefer und Schemida. Das sind die männlichen Nachkommen Menasches nach ihren Sippen.**
+**2 Auch die übrigen Söhne Menasches erhalten ihr Los: Awieser, Helek, Asriel, Schechem, Hefer und Schemida. Das sind die männlichen Nachkommen Menasches nach ihren Sippen.**
 Diese sechs Sippen wohnen westlich des Jordan. Es sind dieselben wie in Num 26,30–32.
 - *Menschen oder Orte?* Beides. Schechem (שֶׁכֶם) ist auch der hebräische Name der Stadt Sichem (שְׁכֶם). Hefer war eine kanaanäische Königsstadt (12,17). Shulman hält das für keinen Zufall. Ob die Orte nach den Familien hießen oder umgekehrt, lässt er offen. Daʿat Mikra vermutet, dass sich die Sippen im Umland der gleichnamigen Städte niederließen.
 - *Gab es diese Sippen wirklich?* In Samaria fand man beschriftete Tonscherben aus dem frühen 8. Jh. v. Sie sind Lieferscheine für Wein und Öl an den Königshof. Als Namen von Bezirken stehen dort die Sippen Menasches (Dozeman, Daʿat Mikra). Nach Daʿat Mikra fehlt nur Hefer, nach Dozeman kommt auch dieser Name vor. Mehr dazu bei Num 26,28–34.
-- *Wer kommt aus Abieser?* Der Richter Gidon (Ri 6,11.34). *Awieser* (אֲבִיעֶזֶר) bedeutet „mein Vater ist Hilfe“ (Dozeman). Daʿat Mikra bezieht „Vater“ auf Gott und vergleicht, wie Mosche den Namen seines Sohnes Elieser erklärt (Ex 18,4).
+- *Wer kommt aus Awieser?* Der Richter Gidon (Ri 6,11.34). *Awieser* (אֲבִיעֶזֶר) bedeutet „mein Vater ist Hilfe“ (Dozeman). Daʿat Mikra bezieht „Vater“ auf Gott und vergleicht, wie Mosche den Namen seines Sohnes Elieser erklärt (Ex 18,4).
 - *Warum steht „die männlichen“ da?* Das Wort *ha-secharim* (הַזְּכָרִים) bereitet den nächsten Vers vor. Auch Frauen aus Menasche bekommen Anteile (Daʿat Mikra mit dem Gaon von Wilna).
 - *Eine andere Reihenfolge:* In der Septuaginta steht Hefer am Schluss, wie in Num 26. Damit leitet er unmittelbar zu seinem Sohn Zelofchad über (Dozeman).
 
