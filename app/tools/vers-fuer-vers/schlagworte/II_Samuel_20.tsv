@@ -72,6 +72,7 @@ bdc8a04658
 d28eca69dc	person
 10640ff07d	krieg
 2aed0650bb	hist
+fbcf15d5f2	arch
 552985db11	sprache
 1b4ceb7512	
 8ad5f2dd9f	text
@@ -134,15 +135,20 @@ f192ba8547	sprache
 2869ff52db	aufbau
 0a8c272289	ort
 e11d81fc47	sprache,ort
+71a1167d76	ort
 5cc630cf18	hist,arch
+39b1499c15	orient,ort
 f03f5e49ba	hist
+370841ecd5	orient,hist
 0c32d5c435	hist
 a6aa00a5d6	
+3cf52195ff	hist,ort
 fa1149ff53	
 90134bfe32	
 8ed5a27b1d	sprache
 46b0137bd9	
 0256853cf9	
+5ba20483bc	ort
 4f1b49b9b1	text
 b1a5fd025a	arch,krieg
 b131538ed7	sprache,krieg
@@ -164,6 +170,7 @@ ef019879d4	midrasch
 f13f6f91d4	
 2a737a0202	sprache
 1fdefd720a	
+07c72500e8	tradition
 b85d79f49d	
 bf2577a831	halacha,krieg
 b08fa4697e	
@@ -226,6 +233,7 @@ db4607b2dc
 61ed899cf3	person
 35308440b8	person
 87512e82d9	hist,text
+fc9276e97d	person
 b3f61339e7	hist,sprache
 99a6887a2d	hist
 d7ab497f1e	

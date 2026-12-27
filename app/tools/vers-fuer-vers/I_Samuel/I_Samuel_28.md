@@ -1,6 +1,6 @@
 # 1 Schmuel 28 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); Ralbag; Josephus. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Philister rüsten zum Krieg, und Achisch will David dabeihaben (V. 1–2). Dann wechselt die Erzählung zu Schaul. Er sieht das feindliche Heer, bekommt Angst und fragt Gott, aber Gott antwortet nicht (V. 3–6). In der Nacht geht er verkleidet zu einer Frau in En-Dor, die Tote befragt. Dabei hatte er selbst das im ganzen Land verboten (V. 7–14). Er hört die Stimme des toten Schmuel. Sie sagt ihm, dass sein Königtum morgen endet (V. 15–19). Schaul bricht zusammen. Die Frau richtet ihn auf und gibt ihm zu essen, dann geht er zurück zu seinem Heer (V. 20–25).
 
@@ -45,11 +45,13 @@ Der Schauplatz wechselt. Zwei Sätze liefern, was man für die folgende Geschich
   - Ein Loch in der Erde: So führt es Daʿat Mikra an. Bei den Hethitern gab es ein ähnliches Wort für eine Grube, aus der die Geister der Toten heraufkommen sollten.
   - Der Wiederkehrende: So Olam ha-Tanach, nach einem arabischen Wort. *Ow* wäre dann der Tote, der ins Leben zurückkehrt.
   - Eine Stimme aus dem Körper: So die Mischna. Beim *ow* kommt die Stimme aus der Achsel, beim *jidoni* aus dem Mund (Mischna Sanhedrin 7,7, bei Daʿat Mikra). Die Septuaginta übersetzt *ow* mit „Bauchredner“. Mehr dazu zu Lev 19,31 und Dtn 18,11.
+  - Ein griechischer Verwandter: Die Mischna erklärt den *ow* mit dem Wort *pitom*. Daʿat Mikra verbindet es mit dem griechischen *python*. So habe man einen Zauberer genannt und auch die berühmte Wahrsagerin von Delphi in Griechenland.
 - *Gab es solche Verbote auch anderswo?* Ja. König Gudea von Lagasch in Mesopotamien berichtet, dass er beim Bau eines Tempels eine Frau aus der Stadt wies, die Zauberei trieb. Auch die Gesetze Ur-Nammus und Hammurabis und die der Hethiter schränken Zauberei ein (Olam ha-Tanach). Die Tora verbietet sie ganz.
 - *„In Rama und in seiner Stadt“?* So steht es wörtlich da, *ba-Rama u-we-iro* (בָרָמָה וּבְעִירוֹ).
   - In Rama, also in seiner Stadt: So Daʿat Mikra. Das „und“ erklärt nur. In der Septuaginta fehlt es: „in Armatajim, in seiner Stadt“. Armatajim ist der griechische Name für Rama.
   - Innerhalb der Stadt: So eine der Erklärungen Radaks (bei Bazak). Man begrub ihn nicht draußen auf dem Feld. Auch Daʿat Mikra hört das in dem Wort „seine Stadt“ mit.
   - Jeder in seiner Stadt: So Raschi (bei Daʿat Mikra und Bazak). Man trauerte in Rama am Grab, und zugleich trauerte jeder in seinem eigenen Ort.
+- *Schmuel liegt in Rama. Wie kann ihn eine Frau in En-Dor rufen?* Wer an solche Künste glaubte, meinte offenbar, dass der Geist eines Toten nicht an sein Grab gebunden ist. Er kann überall umherziehen (Daʿat Mikra).
 
 **4 Die Philister sammeln sich, kommen und schlagen ihr Lager in Schunem auf. Schaul sammelt ganz Israel, und sie lagern am Gilboa.**
 Zwei Heere stehen einander gegenüber, dazwischen liegt die Ebene.
@@ -91,6 +93,7 @@ Eben noch hat er sie aus dem Land vertrieben, nun braucht er selbst eine.
 - *Woher wissen die Diener das so schnell?* Sie nennen sofort einen Ort. Das Verbot hatte die Sache also nicht ausgerottet. Bei Josephus weiß nur einer der Diener davon, und im Lager kennt die Frau sonst keiner (Altertümer 6,14,2).
 - *Das Wort, das sein Leben umspannt:* „Sucht“, *bakkeschu* (בַּקְּשׁוּ). „Such die Eselinnen“, *bakkesch* (בַּקֵּשׁ), war das Erste, was sein Vater in der Bibel zu ihm sagt (9,3). Damals ging er suchen und fand ein Königtum. Jetzt lässt er suchen und erfährt dessen Ende (Daʿat Mikra, Einleitung). Die Tora verbietet dieses Suchen mit demselben Wort: „Sucht sie nicht auf“, *al tewakschu* (אַל־תְּבַקְשׁוּ, Lev 19,31; Daʿat Mikra).
 - *Was heißt „baalat ow“?* *Eschet baalat ow* (אֵשֶׁת בַּעֲלַת־אוֹב) ist eine Frau, die sich auf den *ow* versteht. Manche übersetzen wörtlicher: Ihr gehört ein *ow*, also die Grube in ihrem Haus, aus der die Geister kommen sollten (beides bei Daʿat Mikra).
+- *Warum steht da „eschet“ und nicht „ischa“?* Man würde „eine Frau“ erwarten, *ischa*. *Eschet* (אֵשֶׁת) klingt nach „Frau von …“. Bazak hält es für eine sehr alte Form: Früher endeten weibliche Wörter öfter auf T. Genauso heißt es „eine schöne Frau“, *eschet jefat toar* (אֵשֶׁת יְפַת־תֹּאַר, Dtn 21,11). In Gedichten hat sich diese Endung länger gehalten.
 - *Hat Schauls Familie so etwas schon einmal getan?* Bazak erinnert an Rachel, die Stammmutter Binjamins. Sie nahm ihrem Vater die Terafim weg, *ha-terafim* (הַתְּרָפִים, Gen 31,19). Bazak versteht das so: Sie glaubte, damit die Zukunft erfahren zu können. Schaul, ihr Nachkomme, wiederholt in gewissem Maß ihren Fehler.
 - *Wer war die Frau?* Ein später Midrasch macht sie zur Frau Zefanjas und Mutter von Schauls Feldherrn Awner (Pirke de-Rabbi Elieser 33). Abarbanel widerspricht: Dann hätte sie Schaul doch sofort erkannt. Auch Daʿat Mikra lässt die Sache offen. Der Bibeltext nennt keinen Namen.
 - *Wo lag En-Dor?* *En-Dor* (עֵין דּוֹר) kennt man auch aus Jos 17,11 und Ps 83,11.
@@ -108,12 +111,14 @@ Aus dem König wird ein Unbekannter in der Dunkelheit.
   - Weil es in ihm dunkel war: So der Midrasch. „War es denn Nacht? Nein, jene Stunde war für sie finster wie die Nacht“ (Wajikra Rabba 26,7, bei Bazak).
 - *Wer waren die zwei Männer?* Nach dem Midrasch Awner und Amasa (Wajikra Rabba 26,7, bei Daʿat Mikra). Abarbanel hält das für unwahrscheinlich: Der König und sein Feldherr hätten das Lager kaum gleichzeitig verlassen.
 - *Hat Schaul Schmuels Warnung vergessen?* „Wahrsag mir“ heißt *kossomi* (קָסֳמִי). In Kap. 15 hatte Schmuel gesagt: Ungehorsam ist so schlimm wie die „Sünde der Wahrsagerei“, *chattat kessem* (חַטַּאת־קֶסֶם, 15,23). Nun tut Schaul auch noch das (Daʿat Mikra).
+- *Warum schreibt man das Wort anders, als man es liest?* Geschrieben hat „wahrsag mir“ nach dem S ein Waw, gelesen wird es ohne. Daʿat Mikra erklärt: Es sind zwei Formen derselben Aufforderung. Der Sinn bleibt gleich.
 - *Warum nennt er den Namen nicht gleich?* Erst will er wissen, ob sie überhaupt bereit ist (Daʿat Mikra).
 
 **9 Die Frau sagt zu ihm: „Du weißt doch, was Schaul getan hat! Er hat die Totenbefrager und Wahrsager im Land ausgerottet. Warum stellst du mir eine Falle, um mich zu töten?“**
 Sie spricht zu Schaul über Schaul und weiß es nicht.
 - *Wovor hat sie Angst?* Vor einem Spitzel. Sie hält den Fremden für einen Mann des Königs, der sie auf die Probe stellen soll (Daʿat Mikra, Alter). *Mitnakkesch* (מִתְנַקֵּשׁ) gehört zu dem Wort für die Schlinge, mit der man Tiere und Vögel fängt (Olam ha-Tanach).
 - *Wie klingt es aus ihrem Mund?* Der Erzähler sagte: Schaul „entfernte“ sie, *hessir* (הֵסִיר, V. 3). Sie sagt: Er „rottete aus“, *hichrit* (הִכְרִית). So redet jemand, der selbst in Gefahr ist (Alter, Daʿat Mikra). „Schaul“ sagt sie, ohne „König“. Daʿat Mikra hört darin ihren Groll.
+- *Einer oder viele?* In V. 3 stand „die Wahrsager“, *ha-jidonim* (הַיִּדְּעֹנִים), hier steht die Einzahl, *ha-jidoni* (הַיִּדְּעֹנִי). Sie kann eine ganze Gruppe meinen. Oder ein M ist beim Abschreiben verloren gegangen, weil auch das nächste Wort mit M beginnt (Bazak, Olam ha-Tanach). Einige Handschriften und viele alte Übersetzungen haben die Mehrzahl (Olam ha-Tanach).
 - *„Du weißt“:* Betont steht da *atta jadata* (אַתָּה יָדַעְתָּ). Alter findet das bitter. Schaul ist der Mann, der nie erfährt, was er wissen muss.
 - *Die Frage, die Schaul verfolgt:* „Warum“, *lama* (לָמָּה), fragt die Frau hier und in V. 12, Schmuel fragt es in V. 15 und 16. Bazak zählt im ganzen Buch neun solche Fragen an Schaul oder über ihn. Es stellen sie auch Jonatan (19,5; 20,32), David (24,10; 26,18) und Schmuel zu Lebzeiten (15,19). Für Bazak fragt durch sie die Bibel selbst: Warum hast du aus deinen Gaben nicht mehr gemacht? Einzelne Fragen könnten sogar auf bestimmte Taten anspielen, meint er. „Warum stellst du mir eine Falle?“ passt zu Schauls Jagd auf David.
 
@@ -125,11 +130,14 @@ Er schwört bei Gott, um etwas zu bekommen, das Gott verboten hat.
   - Bazak trennt zwei Dinge: Schaul übertritt ein klares Verbot der Tora. Einem anderen Gott dient er aber nicht. An den Gott Israels glaubt er noch immer.
 - *Warum sagt er nicht: „Ich bin der König, dir geschieht nichts“?* Das hätte sie erst recht erschreckt. Er will sie beruhigen und trotzdem unerkannt bleiben (Olam ha-Tanach).
 - *Hält er sich an den Schwur?* Ja. Bei anderen Schwüren war das anders. Leibtag stellt fest, dass Schaul mit Schwüren immer wieder in Schwierigkeiten kommt: Er schwört, David nicht zu töten, und verfolgt ihn doch (19,6). Er bindet das ganze Heer durch einen Schwur und bringt damit seinen eigenen Sohn in Todesgefahr (14,24–45). Dieser Frau aber geschieht nichts.
+- *Was macht der Punkt im Wort „dich treffen“?* In *jikkerech* (יִקְּרֵךְ) hat das Q einen Punkt, den die Grammatik nicht verlangt. Radak hält ihn für reinen Wohlklang (bei Daʿat Mikra).
 
 **11 Die Frau fragt: „Wen soll ich dir heraufholen?“ Er sagt: „Hol mir Schmuel herauf!“**
 Im Leben hatten die beiden sich getrennt (15,34–35). Jetzt will Schaul keinen anderen als ihn.
 - *Warum gerade Schmuel?* Mit ihm hatte alles angefangen. Schmuel hatte ihn gesalbt und fühlte sich für ihn verantwortlich. Schaul meint, wenn Gott sich abgewandt hat, könne wenigstens Schmuel noch zu ihm halten. Darin irrt er sich, sagt Bazak: Den Propheten gibt es nicht ohne Gott.
 - *Warum „herauf“?* Man stellte sich vor, dass die Toten unter der Erde wohnen, in der Scheol. „Heraufkommen“, *ala* (עָלָה), steht in verschiedenen Formen sechsmal im Kapitel (V. 8.11.13.14.15, in V. 11 zweimal; Daʿat Mikra). Channa hatte im Gebet gesagt, Gott führe in die Scheol hinab „und wieder herauf“, *wa-jaal* (וַיָּעַל, 2,6). Daʿat Mikra hält es für möglich, dass das schon auf ihren Sohn vorausweist.
+- *Wie stellte man sich die Toten vor?* Die Bibel kennt nach Alter zwei Bilder. Oft sind die Toten in der Scheol einfach stumm und ausgelöscht. Manchmal führen sie ein Schattenleben, ähnlich wie im 11. Gesang der Odyssee, wo Odysseus mit Verstorbenen spricht. Unsere Erzählung folgt dem zweiten Bild.
+- *Wer erzählte noch von Gesprächen mit Toten?* Im Epos von Gilgamesch redet der Held mit dem Geist seines toten Freundes Enkidu. Ähnliches gibt es aus Ägypten, Persien, Griechenland und Rom (J. Kaufmann, bei Olam ha-Tanach).
 - *Was tut die Frau nun?* Kein Wort davon. Der Erzähler übergeht die Handlungen mit Absicht. So zeigt er, was er von Zauberei hält (Bazak, ähnlich Alter). Und niemand soll daraus lernen, wie man es macht. Man legt einem Blinden kein Hindernis in den Weg (Lev 19,14; Daʿat Mikra).
 
 **12 Als die Frau Schmuel sieht, schreit sie laut auf und sagt zu Schaul: „Warum hast du mich betrogen? Du bist ja Schaul!“**
@@ -152,6 +160,7 @@ Sie sieht Schmuel und erkennt Schaul. Warum das eine aus dem anderen folgt, sagt
 - *Wirkt Zauberei also oder nicht?*
   - Nein: So Maimonides und Ibn Esra. Maimonides nennt alle diese Künste leer und nichtig (Götzendienst 11,16, bei Daʿat Mikra). Ibn Esra sagt: Die Tora verbietet nicht die Wahrheit, sondern die Lüge. Auch Götterbilder verbietet sie ja, und auch die sind nichts (zu Lev 19,31, bei Bazak).
   - Doch: So Ramban. Zu viele Zeugen berichten davon. Verboten ist es, weil Israel sich an Gott und seine Propheten halten soll (zu Dtn 18,9, bei Bazak und Daʿat Mikra). Auch Daʿat Mikra findet: Nach dem einfachen Wortlaut der meisten Bibelstellen ist Zauberei nicht völlig leer. Mehr dazu zu Dtn 18,10–11.
+  - Worin die Gefahr liegt: J. Kaufmann (bei Daʿat Mikra) sieht in der Zauberei eine Form heidnischer „Weisheit“. Sie verführt den Menschen, auf seine eigene Macht zu bauen und sich von Gott loszusagen.
 - *Wie passt das zum Glauben, dass die Seelen der Gerechten bei Gott sind?* Das wurde schon Rabbi Abbahu gefragt. Wenn Schmuels Seele unter Gottes Thron ruht, wie konnte die Frau ihn holen? Er antwortete: Schmuel war noch kein Jahr tot. In den ersten zwölf Monaten steigt die Seele auf und wieder herab. Erst danach kehrt sie nicht mehr zurück (Schabbat 152b; Abarbanel führt es an, überzeugt ist er davon nicht).
 - *Woran erkennt sie, dass der Fremde Schaul ist?*
   - Am Aufsteigen: So der Midrasch. Tote steigen sonst mit den Füßen nach oben auf. Kommt aber ein König und fragt, dann steigen sie aufrecht auf, ihm zur Ehre (Wajikra Rabba 26,7, bei Bazak, Daʿat Mikra und Olam ha-Tanach).
@@ -178,6 +187,7 @@ Jetzt nennt der Text ihn „der König“, *ha-melech* (הַמֶּלֶךְ). Als
 **14 Er sagt zu ihr: „Wie sieht er aus?“ Sie sagt: „Ein alter Mann steigt herauf, in einen Mantel gehüllt.“ Da weiß Schaul, dass es Schmuel ist. Er verneigt sich mit dem Gesicht zur Erde und wirft sich nieder.**
 Zwei Dinge genügen, das Alter und der Mantel.
 - *Warum erkennt er ihn am Mantel?* Der *meʿil* (מְעִיל) gehört zu Schmuel, seit er ein Kind war. Jedes Jahr nähte ihm seine Mutter einen kleinen (2,19). Und an einem Mantel hatte Schaul gezerrt, bis er riss. „So reißt Gott das Königtum von dir“, hatte Schmuel gesagt (15,27–28; Daʿat Mikra, Bazak, Alter). Vielleicht war es sogar der Riss, an dem er ihn erkannte. Das hält Bazak für möglich, wenn der zerrissene Mantel Schmuel gehörte (zu dieser Frage siehe zu 15,27).
+- *Wer trägt in diesem Buch sonst einen „meʿil“?* Nur Leute von Rang. Bazak nennt außer Schmuel allein Schaul (24,5) und Jonatan (18,4). Bei den Frauen sind es die Töchter des Königs, *meʿilim* (מְעִילִים, 2 Sam 13,18).
 - *Verkehrte Kleider:* Der Prophet kommt aus dem Tod in seinem eigenen Mantel. Der lebende König kommt in fremden Kleidern (Daʿat Mikra).
 - *Ein Prophet, den man am Gewand erkennt:* So geht es auch mit Elijahu. Der König Achasja hört von einem Mann mit einem Ledergürtel, *esor or* (אֵזוֹר עוֹר), und weiß sofort, wer das ist (2 Kön 1,8; Olam ha-Tanach).
 - *Warum sieht nur die Frau etwas?* Die Rabbinen beschreiben es so: Wer den Toten ruft, sieht ihn, hört ihn aber nicht. Wer ihn braucht, hört ihn, sieht ihn aber nicht. Wer nur dabeisteht, sieht und hört nichts (Wajikra Rabba 26,7, bei Daʿat Mikra). Für Ralbag passt das zu seiner Deutung: Jeder nahm wahr, worauf er seine Gedanken gerichtet hatte. Olam ha-Tanach erklärt es einfacher: Schaul stand in einer anderen Ecke oder in einem anderen Raum.
@@ -187,6 +197,7 @@ Zwei Dinge genügen, das Alter und der Mantel.
 **15 Schmuel sagt zu Schaul: „Warum hast du mich aufgestört und heraufgeholt?“ Schaul sagt: „Mir ist sehr eng! Die Philister kämpfen gegen mich, und Gott ist von mir gewichen. Er antwortet mir nicht mehr, weder durch Propheten noch durch Träume. Da habe ich dich gerufen, damit du mir sagst, was ich tun soll.“**
 Alles, was Schaul bedrückt, bricht in einem einzigen atemlosen Satz aus ihm heraus (Alter).
 - *Was heißt „aufgestört“?* *Hirgastani* (הִרְגַּזְתַּנִי): Du hast mir meine Ruhe genommen. Das Wort sagt man gerade von der Ruhe der Toten (Jes 14,9; Bazak, Daʿat Mikra). In der Grabinschrift des Königs Tabnit von Sidon steht dasselbe Wort als Warnung: Öffne mein Grab nicht und störe mich nicht auf! (Olam ha-Tanach, ähnlich Daʿat Mikra).
+- *Hat je ein anderer Prophet nach seinem Tod gesprochen?* Nein, sagt Rabbi Jochanan: Alle Propheten redeten zu ihren Lebzeiten, Schmuel auch danach (Pirke de-Rabbi Elieser 33, bei Daʿat Mikra). Daʿat Mikra verweist zum Vergleich auf 2 Chr 21,12. Dort bekommt König Jehoram einen Brief von Elijahu. Nach der Zeitrechnung der Rabbinen war Elijahu da schon entrückt (Seder Olam Rabba 17).
 - *Warum weinte Rabbi Elasar bei diesem Satz?* Er verstand ihn so: Schmuel erschrak, weil er dachte, er werde vor Gericht gerufen. Wenn sogar der gerechte Schmuel sich davor fürchtete, sagte Rabbi Elasar, was sollen dann wir sagen? (Chagiga 4b, bei Daʿat Mikra).
 - *Wer spricht noch so wie Schaul?* „Mir ist sehr eng“, *zar li meod* (צַר־לִי מְאֹד), sagt in der Bibel sonst nur David, als Gott ihn wegen der Volkszählung straft (2 Sam 24,14 und in der Parallele 1 Chr 21,13). Den ersten beiden großen Königen kommt derselbe Satz über die Lippen, als sie spüren, dass Gott ihnen zürnt (Daʿat Mikra, Einleitung).
 - *Was verschweigt er?* Die Urim. In V. 6 standen drei Wege, hier nennt er nur zwei. Nach dem Talmud schämt er sich, denn er hat die Priester von Nov töten lassen (Berachot 12b). Dasselbe erwägen Olam ha-Tanach und Alter. Der Midrasch malt aus, was Schmuel ihm sonst geantwortet hätte: Bist nicht du es, der Nov zerstört hat? (Wajikra Rabba 26,7). Daʿat Mikra findet einen versteckten Hinweis: „Gott ist von mir gewichen“ könne die Urim meinen, denn „Gott befragen“ heißt gewöhnlich: durch die Urim.
@@ -203,6 +214,7 @@ Schmuel nimmt Schauls eigene Worte auf. „Gott ist von mir gewichen“, *sar me
 - *Wortspiel mit dem Namen:* „Du fragst mich“, *tischaleni* (תִּשְׁאָלֵנִי), klingt nach *Schaul* (שָׁאוּל), dem „Erbetenen“. Hier klingt es bitter (Alter).
 - *Was heißt „arecha“?* Das seltene *arecha* (עָרֶךָ) ist umstritten.
   - Dein Feind: So die meisten, auch Raschi, Radak und Ralbag (bei Bazak). In Dan 4,16 steht ein verwandtes aramäisches Wort neben „deine Hasser“.
+  - Wie aus „zar“ „ar“ wird: Der gewöhnliche Feind heißt *zar* (צַר). Das Aramäische hat oft ein Ajin, wo im Hebräischen ein Zade steht. „Erde“ heißt hier *erez* (אֶרֶץ), dort *ara*. So kann *arecha* (עָרֶךָ) „dein Feind“ heißen (Daʿat Mikra, Bazak).
   - Wer ist dieser Feind? Nach Ralbag Gott selbst, der Schaul nun entgegensteht. Das Targum versteht: Gott hilft jetzt dem Mann, dessen Feind du bist, nämlich David (bei Daʿat Mikra).
   - Dein Nächster: So erwägt es Bazak. *Arecha* (עָרֶךָ) und *reacha* (רֵעֲךָ), „dein Nächster“, haben dieselben Buchstaben in anderer Folge, und „dein Nächster“ steht gleich in V. 17. So liest auch die Septuaginta: „Gott ist mit deinem Nächsten“, ebenso die Peschitta, die alte syrische Übersetzung. Gott wäre dann nicht Schauls Feind geworden. Er stünde an Davids Seite.
 
@@ -229,6 +241,7 @@ Zum ersten Mal nennt Schmuel vor Schaul den Namen.
   - Hier geht es um das Königtum: So Abarbanel. Das hatte Schaul schon vorher verloren. Die Schuld an den Priestern aber höre man in den Worten „Gott ist dein Gegner geworden“ (V. 16).
   - Er litt: So Daʿat Mikra (Einleitung). Die Bibel deutet Nov nur an, weil man einen Menschen nicht für das haftbar macht, was er in seiner Qual tut (Bava Batra 16b).
   - Die Rabbinen zählen es mit: Sie nennen fünf Gründe für Schauls Tod. Nov gehört dazu, ebenso Agag, Gilgal und En-Dor (Wajikra Rabba 26,7).
+  - Ein altes Urteil erfüllte sich: So Ralbag (in seinen Lehren zu 2 Sam 1). Gott hatte dem Haus Elis den Untergang angekündigt (2,31–33), und durch Schaul trat er ein. Darum werde die Tat unter Schauls Sünden nicht genannt. Unschuldig waren die Priester trotzdem. Auch Ralbag sagt, dass sie Schaul nichts getan hatten.
 - *Eine schwierige Frage:* Warum der Befehl gegen Amalek so hart war und wie die Ausleger damit ringen, steht zu 15,3.
 
 **19 „Der Ewige gibt auch Israel mit dir in die Hand der Philister. Morgen seid ihr bei mir, du und deine Söhne. Auch das Lager Israels gibt der Ewige in die Hand der Philister.“**
@@ -243,6 +256,7 @@ Das ist die Antwort, um die Schaul gebeten hatte. Einen Ausweg nennt sie nicht.
   - Schmuel legt noch einmal nach: So Alter. Es passt zu seiner strengen Art.
 - *Wie oft fällt Gottes Name?* Siebenmal in Schmuels kurzer Rede (V. 16–19). Schaul soll verstehen: Nicht Schmuel entscheidet das (Bazak).
 - *Was steht in der Septuaginta?* Dort fehlt „bei mir“. Es heißt: „Morgen werden du und deine Söhne mit dir fallen.“ Damit entfällt auch der Gedanke, dass Schaul zu Schmuel kommt.
+- *Hat die Szene weitergewirkt?* Alter hält es für denkbar, dass Shakespeare an sie dachte, als er Macbeth zu den drei Hexen schickte. In der Bibel steht die Begegnung allerdings kurz vor dem Ende des Königs.
 
 **20 Da stürzt Schaul der Länge nach zu Boden. Er fürchtet sich sehr wegen der Worte Schmuels. Auch hat er keine Kraft mehr, denn er hat den ganzen Tag und die ganze Nacht nichts gegessen.**
 Der Mann, der alle um Haupteslänge überragte (9,2), liegt am Boden. „In seiner ganzen Größe“, *melo komato* (מְלֹא־קוֹמָתוֹ), sagt der Text und erinnert damit an seinen stattlichen Wuchs (Alter, Bazak).

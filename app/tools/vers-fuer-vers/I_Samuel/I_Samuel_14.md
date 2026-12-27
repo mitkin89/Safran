@@ -6,6 +6,7 @@ Kap. 13 endete hoffnungslos: Schaul hat sechshundert Mann, fast keine Waffen und
 
 - *Wer hat diesen Sieg errungen?* Dreimal wird darauf geantwortet. Jonatan sagt, Gott könne „retten“, *le-hoschia* (לְהוֹשִׁיעַ, V. 6), auch durch wenige. Der Erzähler sagt: „Der Ewige rettete Israel“, *wa-joscha* (וַיּוֹשַׁע, V. 23). Und das Volk sagt, Jonatan habe die „Rettung“, *ha-jeschua* (הַיְשׁוּעָה, V. 45), „mit Gott“ gebracht. Ein viertes Mal steht das Wort in Schauls eigenem Schwur: Gott ist der „Retter“, *ha-moschia* (הַמּוֹשִׁיעַ, V. 39). Daʿat Mikra zählt diese vier Stellen und hält sie für Absicht. Von Schaul selbst wird dieses Wort im ganzen Buch nicht gesagt (Bazak, Olam ha-Tanach; siehe zu V. 47).
 - *Was unterscheidet Vater und Sohn?* Der Vater sitzt, der Sohn geht (Bazak, Alter, Olam ha-Tanach). Danach dreht es sich um. Nun ist Schaul voller Eifer, aber sein Eifer schadet: Er schwört, er drängt, er verurteilt. Bazak findet ihn erst zu zaghaft und dann zu streng. Für Leibtag soll der Leser sehen, wer von beiden besser führt.
+- *Welche Wörter halten die Erzählung zusammen?* Daʿat Mikra hat gezählt: In Kap. 13–14 steht siebenmal der Ortsname *Michmas* (מִכְמָשׂ). Ebenfalls siebenmal steht das Wort für den Posten der Philister, *mazzaw* (מַצַּב), einmal davon in der Form *ha-mazzawa* (הַמַּצָּבָה, V. 12). Um diese eine Stelle an der Schlucht dreht sich der ganze Krieg.
 - *Warum wird dann nicht Jonatan König?* Die Frage stellt sich jedem Leser, und auch Leibtag stellt sie. Er lässt sie hier offen. Das Buch gibt keine einfache Antwort. Eines aber zeigt es später: Jonatan selbst verzichtet zugunsten Davids auf den Thron (23,17).
 - *Woran erinnert Jonatan?* An Gidon. Bis Kap. 13 glich Schaul dem Richter Gidon in vielem (siehe die Einleitung zu Kap. 13). Bazak zeigt, dass von jetzt an der Sohn seinen Platz einnimmt.
   - Beide gehen mit nur einem Diener an das Lager der Feinde heran (Ri 7,10–11).
@@ -22,6 +23,7 @@ Der „Tag“ am Anfang ist nicht irgendeiner. „An diesem Tag“, *ha-jom ha-s
   - Der Satz deutet schon mehr an: So Bazak. Zwischen Vater und Sohn öffnet sich ein Riss, der bis zum Ende der Schlacht immer breiter wird.
 - *Warum heißt er ausdrücklich „Sohn Schauls“?* Wegen der großen Tat, die nun kommt (Daʿat Mikra). Ähnlich nennt die Tora bei Pinchas Vater und Großvater, als sie sein mutiges Eingreifen würdigt (Num 25,11).
 - *Was tat ein Waffenträger?* Er trug einen Teil der Waffen, half im Kampf und deckte seinem Herrn den Rücken (Olam ha-Tanach). Einen solchen Begleiter hatte schon Awimelech (Ri 9,54). Später wird David der Waffenträger Schauls (16,21; Daʿat Mikra).
+  - Ein assyrisches Relief aus dem 7. Jh. v. zeigt so ein Paar mitten im Kampf: Der Bogenschütze schießt. Hinter ihm hält sein Begleiter den Köcher und reicht ihm zwei neue Pfeile (Olam ha-Tanach).
 - *Ein Wort zieht sich durch die Szene:* Es geht ums Hinübergehen. *We-naʿberra* (וְנַעְבְּרָה) sagt Jonatan, „wir wollen hinübergehen“. Der Posten steht am „Übergang“, *maawar* (מַעֲבַר, 13,23), und „drüben“, *me-ewer* (מֵעֵבֶר; Daʿat Mikra).
 
 **2 Schaul sitzt am Rand von Giwa unter dem Granatapfelbaum, der in Migron steht. Bei ihm sind etwa sechshundert Mann.**
@@ -57,6 +59,7 @@ Für Olam ha-Tanach ist das der wichtigste Satz der ganzen Erzählung.
 - *Hat er das nicht schon in V. 1 gesagt?* Doch, das ist dasselbe Gespräch. Der Erzähler hat es unterbrochen, um Schaul, den Priester und die Felsen vorzustellen. Jetzt nimmt er den Faden wieder auf (Bazak, Daʿat Mikra).
   - Beim zweiten Mal klingt es anders. Aus dem „Posten der Philister“, *mazzaw Pelischtim* (מַצַּב פְּלִשְׁתִּים, V. 1), wird der „Posten dieser Unbeschnittenen“, *mazzaw ha-arelim ha-elle* (מַצַּב הָעֲרֵלִים הָאֵלֶּה). Erst ging es um den Plan. Nun, kurz vor der Tat, kommen Verachtung und Gottvertrauen dazu (Daʿat Mikra, Einleitung).
 - *Warum „Unbeschnittene“?* So nannte man in Israel die Philister, wenn man sie herabsetzen wollte (17,26; Ri 14,3). Jonatan macht sich und seinem Begleiter damit Mut (Olam ha-Tanach). Ralbag hört noch etwas anderes: Diese Menschen stehen Gott fern. Gerade darum darf Jonatan hoffen, dass Gott ihm gegen sie hilft.
+  - Alter erinnert an das Gegenstück bei Shakespeare: Othello rühmt sich, einen „beschnittenen Hund“ getötet zu haben. Auch dort wird aus einem Zeichen am Körper ein Schimpfwort für den Fremden.
 - *„Vielleicht“, ist das nicht zu wenig?* *Ulai* (אוּלַי) zeigt, was Jonatan weiß und was nicht. Dass Gott helfen *kann*, steht für ihn fest. Ob er heute helfen *will*, weiß er nicht. Genau das will er herausfinden (V. 8–10).
 - *„Durch viele oder durch wenige“:* *Be-raw o wi-meat* (בְּרַב אוֹ בִמְעָט).
   - Das hatte Israel bei Gidon gelernt. Dort machte Gott das Heer absichtlich klein, damit niemand sagt: „Meine eigene Hand hat mich gerettet“ (Ri 7,2; Daʿat Mikra, Bazak).
@@ -76,6 +79,7 @@ Für Olam ha-Tanach ist das der wichtigste Satz der ganzen Erzählung.
   - „Halt!“ zeigt, dass sie wachsam sind. „Kommt herauf!“ zeigt, dass sie sich sicher fühlen und nicht aufpassen: So Bazak als zweite Möglichkeit, ähnlich Daʿat Mikra. Bazak vergleicht einen Soldaten von heute. Auch er ruft zuerst „Halt!“, wenn ihm jemand verdächtig ist.
   - Jonatan rechnet mit einer Verwechslung: So Daʿat Mikra. Auf diesem Weg kam sonst kein Angreifer. Die Wächter würden glauben, zwei Überläufer wollten sich ergeben.
   - „Hinauf“ ist ein gutes Wort: So Radak (bei Bazak). Sie sagen damit unbewusst voraus, dass wir steigen und sie fallen.
+- *„Halt!“ oder „Still!“?* *Dommu* (דֹּמּוּ) kann beides heißen: stehen bleiben und schweigen. Vielleicht sollen wir beides hören (Daʿat Mikra). Dasselbe Verb steht in Jehoschuas Ruf an die Sonne, *dom* (דּוֹם, Jos 10,12). Das war bei Gibeon, nicht weit von hier.
 - *Ist das Glaube oder kluge Berechnung?*
   - Berechnung: So Alter. Jonatan denkt wie ein Soldat. Von allein kommen die beiden nicht hinauf, also brauchen sie eine günstige Gelegenheit.
   - Beides: So Bazak. Je vernünftiger man das Zeichen erklärt, desto weniger versteht man, warum Jonatan sagt, *Gott* habe sie ihnen gegeben. Er überlegt klug und sucht zugleich Gottes Ja.
@@ -237,6 +241,7 @@ Er erschrickt nicht und entschuldigt sich nicht. Er sagt, was er denkt.
 **31 An jenem Tag schlagen sie die Philister von Michmas bis Ajalon. Das Volk ist völlig erschöpft.**
 Der Vers fasst den Tag zusammen (Alter).
 - *Wie weit ist das?* Aus dem Bergland bis an den Rand der Ebene, in der Luftlinie mehr als zwanzig Kilometer (Daʿat Mikra rechnet mit etwa dreißig). Ajalon, *Ajalona* (אַיָּלֹנָה), „nach Ajalon“, sucht man in Jalo bei Latrun (Daʿat Mikra, Olam ha-Tanach). Und das alles mit leerem Magen.
+  - Wem gehörte Ajalon? Bei der Verteilung des Landes kam es an Dan (Jos 19,42). Später wohnten Binjaminiter dort. Sie vertrieben sogar die Bewohner der Philisterstadt Gat (1 Chr 8,13; Daʿat Mikra).
 - *Wer floh dort schon einmal?* Die Könige der Amoriter vor Jehoschua, den Abstieg von Bet-Horon hinunter (Jos 10,10–12; Daʿat Mikra). Im Tal von Ajalon stand damals der Mond still.
 - *Was war erreicht?* Die Philister sind aus dem Gebirge vertrieben. Sie sitzen wieder an der Küste (Leibtag).
 
@@ -246,10 +251,12 @@ Der Abend ist da, und der Schwur gilt nicht mehr. Nun halten sie sich nicht mehr
 - *Geschrieben und gelesen:* Im Text steht *ויעש*, „das Volk machte sich daran“, gelesen wird *wa-jaʿat* (וַיַּעַט), „es stürzte sich“. Daʿat Mikra erklärt den Unterschied so: Das Geschriebene drückt es höflich aus, das Gelesene nennt die Gier beim Namen.
 - *Was war daran verboten?* „Esst nichts über dem Blut“, *al ha-dam* (עַל־הַדָּם), steht in Lev 19,26. Was das genau heißt, ist umstritten.
   - Es war ein heidnischer Brauch: So Ramban, dem Daʿat Mikra folgt, und Ralbag. Götzendiener ließen das Blut auf die Erde laufen, aßen daneben und wollten von Geistern die Zukunft erfahren. Dazu passt, dass die Tora im selben Vers das Wahrsagen verbietet. Olam ha-Tanach ergänzt: Bei Griechen und Römern fastete man, bevor man ein Orakel befragte. Auch hier ging ein Fasten voraus.
+  - Maimonides beschreibt den Brauch genauer (Führer der Unschlüssigen 3,46; bei Daʿat Mikra). Man fing das Blut auf, setzte sich darum und aß das Fleisch. Die Geister, so glaubte man, tranken unterdessen das Blut. Wer mit ihnen am selben Tisch saß, dem würden sie als Freunde im Traum die Zukunft verraten.
   - Es war Blut im Fleisch: So Radak (bei Bazak). Sie schlachteten hastig auf dem flachen Boden, und das Blut lief nicht ab. Blut aber ist verboten, denn es gilt als Sitz des Lebens (Lev 17,10–14; vgl. Alter).
   - Sie aßen neben dem Blut: So ein eigener Vorschlag von Bazak. Man soll das Fleisch eines Tieres nicht essen, solange sein Blut noch vor einem liegt. Das wäre ein Gebot der Rücksicht auf das Tier. Bazak vergleicht das Verbot, ein Tier und sein Junges am selben Tag zu schlachten (Lev 22,28).
   - Sie schlachteten Mutter und Junges am selben Tag: So Raschi (bei Daʿat Mikra). Er schließt es daraus, dass „Rinder und Kälber“ zusammen genannt sind.
   - Es waren Opfer, und sie aßen, bevor das Blut dargebracht war: So eine Deutung der Rabbinen. Ob es überhaupt um Opferfleisch ging, ist unter den Gelehrten des Talmud umstritten (Sevachim 120a; Daʿat Mikra).
+  - Ein kurzer Satz, viele Verbote: Der Talmud leitet aus „nicht über dem Blut“ fünf Regeln ab (Sanhedrin 63a, bei Bazak). Zwei Beispiele: Man isst nicht von einem Tier, solange noch Leben in ihm ist. Und Richter, die einen Menschen zum Tod verurteilt haben, essen an diesem Tag nichts, sagt Rabbi Akiba.
 - *Wer ist schuld?* Das Volk, aber nicht allein. Schaul hat seine Männer so lange hungern lassen, bis sie sich nicht mehr beherrschen konnten (Alter, Daʿat Mikra, Olam ha-Tanach). Eine Strenge, die niemand verlangt hatte, führt dazu, dass ein wirkliches Gebot gebrochen wird.
 
 **33–34 Man meldet Schaul: „Das Volk sündigt gegen den Ewigen, es isst über dem Blut!“ Er sagt: „Ihr habt treulos gehandelt! Wälzt mir jetzt einen großen Stein her!“ Dann sagt er: „Geht unter das Volk und sagt: Jeder soll mir sein Rind und sein Schaf herbringen. Schlachtet sie hier und esst und sündigt nicht gegen den Ewigen!“ Da bringt jeder in dieser Nacht sein Rind, und sie schlachten dort.**
@@ -387,6 +394,10 @@ Nach dem langen Bericht über Schauls Schwächen folgt in wenigen Zeilen sein Er
   - Er zeigt es auf der Landkarte. Im Osten liegen Moab und Ammon, im Südosten Edom, im Norden Zowa, im Westen die Philister, dazu im Süden Amalek (V. 48). Schaul hat das Land nach allen Seiten verteidigt. Das Volk hatte einen König verlangt, der vor ihm herzieht und seine Kriege führt (8,20). Genau den hat es bekommen.
   - Olam ha-Tanach denkt ähnlich. Durch alle Kritik hindurch erkenne man einen König, der Israel von der Herrschaft der Philister befreite.
 - *Warum steht das dann nur in zwei Versen?* Weil das Buch keine Geschichte der Kriege Schauls sein will. So erklärt es Leibtag. Seine Leser wussten, wie groß dieser König war. Ihnen musste man etwas anderes erklären: warum er das Königtum trotzdem verlor und David es bekam. Darum bekommen seine Fehler ganze Kapitel und seine Siege wenige Zeilen.
+  - Der Verfasser hat Schauls Ruhm verkleinert: So Olam ha-Tanach. Seine Siege stünden im Schatten seiner Fehler. Ganz verschwiegen hat das Buch sie aber nicht, wie gerade diese Verse zeigen.
+- *Hat Schaul wirklich gegen so viele Völker gekämpft?* Von einem Krieg mit Moab oder Edom erzählt das Buch bei ihm sonst nichts.
+  - Es gibt keinen Grund, das auszuschließen: So Olam ha-Tanach. Die Liste gehe auf eine alte Überlieferung zurück. Nach Edom könnte Schaul auf dem Zug gegen Amalek gekommen sein, der mit Edom verwandt ist (Gen 36,12).
+  - Endgültig waren die Siege nicht: David musste gegen dieselben Nachbarn noch einmal kämpfen (2 Sam 8; 2 Sam 10).
 - *Warum gerade hier?* Hier endet der Abschnitt über Schauls Königtum.
   - Es ist eine feste Form: Am Anfang stehen Alter und Regierungsjahre (13,1), am Ende stehen Taten, Familie und hohe Beamte (Leibtag, Daʿat Mikra in der Einleitung). Auch bei David gibt es eine solche Liste der Kriege und Beamten (2 Sam 8; Olam ha-Tanach).
   - Es ist der Höhepunkt vor dem Absturz: So Olam ha-Tanach. Nach Davids großer Kriegsliste folgt die Geschichte mit Batscheva. Nach Schauls Liste folgt Kap. 15, in dem er verworfen wird (ähnlich Alter).
@@ -399,6 +410,8 @@ Nach dem langen Bericht über Schauls Schwächen folgt in wenigen Zeilen sein Er
 - *Wer sind die Könige von Zowa?* *Zowa* (צוֹבָה) war ein Land der Aramäer nordwestlich von Damaskus, in der Bekaa-Ebene zwischen Libanon und Antilibanon (Daʿat Mikra, Kitchen).
   - Warum die Mehrzahl? Damals gab es dort noch mehrere kleine Häuptlinge. Erst zur Zeit Davids regierte ein einziger König, Hadadeser (2 Sam 8,3; Olam ha-Tanach, ähnlich Daʿat Mikra). Die Mehrzahl passt also gut in Schauls Zeit. In 4Q51 aus Qumran und in der Septuaginta steht die Einzahl, „der König von Zowa“.
   - Kitchen nennt dies den ersten bezeugten Angriff von Aramäern auf israelitisches Gebiet. Getroffen wurde wohl Gilead oder Galiläa.
+  - Machte Schaul diesen Gegner erst groß? Olam ha-Tanach hält es für möglich. Nach den Niederlagen gegen ihn hätten sich die kleinen aramäischen Fürsten zusammengeschlossen. David stand dann einem starken Zowa gegenüber.
+  - Die Septuaginta nennt neben Zowa noch ein weiteres Land, wohl Bet-Rechow. Beide stehen auch in Davids Aramäerkrieg nebeneinander (2 Sam 10,6). Olam ha-Tanach vermutet, dass die Übersetzer von dort ergänzten.
 - *„Er sprach schuldig“, was soll das heißen?* *Jarschia* (יַרְשִׁיעַ) ist ein Wort aus dem Gericht. So sprechen Richter den Schuldigen schuldig, *we-hirschiu* (וְהִרְשִׁיעוּ, Dtn 25,1). Für einen Krieg ist es ungewöhnlich.
   - Der König ist auch Richter der Völker: So Daʿat Mikra und Olam ha-Tanach. Er bestraft die, die Israel Unrecht tun. Alter denkt an Strafzüge: Schaul schlug die Feinde, eroberte ihre Länder aber nicht.
   - Er brachte sie durcheinander und erschreckte sie: So Radak (bei Bazak).
@@ -439,11 +452,15 @@ Erst hier wird die Familie vorgestellt. Bei anderen Königen geschieht das am An
 **51 Kisch, der Vater Schauls, und Ner, der Vater Awners, waren Söhne Awiels.**
 - *Eine Kleinigkeit im Text:* Wörtlich steht „Sohn Awiels“, *ben Awiel* (בֶּן־אֲבִיאֵל), in der Einzahl. Es gilt für beide. Dass Kisch der Sohn Awiels ist, wusste man schon aus 9,1 (Daʿat Mikra).
 - *Warum so viele Namen?* Aus Achtung vor Schaul, sagt Ralbag, und weil man sie für das Weitere braucht. Mit Schaul selbst sind es in V. 49–51 zwölf Personen (vgl. Daʿat Mikra).
+- *Warum steht Awner in V. 50 noch vor Schauls Vater?* Für Ralbag zeigt das den Rang. Awner war ein bedeutender Mann, Kisch galt wenig. Schon in 10,11 hieß es ja abschätzig: „Was ist denn mit dem Sohn des Kisch geschehen?“
+- *Wie passt das zur Chronik?* Dort lebt der Ahnherr der Familie in Gibeon und heißt *Jeiel* (יְעִיאֵל). Kisch steht einmal neben Ner und ist einmal dessen Sohn (1 Chr 9,35–39). Daʿat Mikra löst es so: Awiel, Jeiel und „Ner“ seien Namen desselben Mannes. Auch sein Sohn hieß Ner, und im Namen des Enkels, *Awner* (אַבְנֵר), klingt das Wort noch einmal an. Warum der Großvater „Lampe“ hieß, erzählt der Midrasch zu 9,1.
 
 **52 Der Krieg gegen die Philister war hart, solange Schaul lebte. Und wo Schaul einen starken oder tüchtigen Mann sah, holte er ihn zu sich.**
 - *Warum noch einmal die Philister?* Die anderen Feinde konnte er zurückschlagen. Mit den Philistern wurde er nie fertig, und sie werden ihn am Ende besiegen (Alter, Olam ha-Tanach). Dabei war er gerade ihretwegen König geworden (9,16).
 - *Was erfährt man über das neue Heer?* Aus den dreitausend Ausgewählten (13,2) wird eine feste Einrichtung.
   - Ein Staat entsteht: So Daʿat Mikra. Schaul legte den Grund, auf dem David und Schlomo ihr Reich bauten. Auch Kitchen findet bei ihm schon alles, was ein Königtum braucht: ein Heer mit Feldherrn und Offizieren, einen kleinen Hof und wohl auch Abgaben.
   - Der Preis wird bezahlt: So Alter. Schmuel hatte gewarnt: „Eure Söhne wird er nehmen“ (8,11).
+- *„Stark“ oder „tüchtig“, ist das nicht dasselbe?* Ralbag unterscheidet. Der *gibbor* (גִּבּוֹר) ist kräftig, mutig und kennt sich im Krieg aus. Der *ben chajil* (בֶּן־חַיִל) ist einer, dem im Krieg gelingt, was er anfängt.
+  - Zusammen ergeben sie eine Redewendung: Daʿat Mikra hört hier *gibbor chajil* (גִּבּוֹר חָיִל), auf zwei Satzhälften verteilt. So hieß Schauls Vater im ersten Vers der ganzen Geschichte (9,1).
 - *Wie schließt sich der Kreis?* Daʿat Mikra vergleicht den letzten Vers mit dem Anfang von Kap. 13. Dort standen Schauls Regierungsjahre (13,1), hier „alle Tage Schauls“, *kol jeme Schaul* (כֹּל יְמֵי שָׁאוּל). Dort erwählte er sich Soldaten (13,2), hier holt er sie zu sich. Dort begann der Krieg gegen die Philister (13,3), hier hört er nicht auf.
 - *Was kommt danach?* Einer dieser tüchtigen Männer, die Schaul zu sich holt, wird David sein (16,18–22; 18,2).

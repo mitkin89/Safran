@@ -6,6 +6,7 @@ c69f57d6e3	person
 6fe62183b9	hist
 0759986523	hist,tradition
 8b9cc51268	aufbau,tradition
+3fb6d1cfd0	hist,tradition
 8b5d01010e	aufbau
 b06b1f0ae9	aufbau
 9f3ddfb8eb	aufbau
@@ -32,6 +33,8 @@ d6c2be1f63	person
 f6908d2402	krieg
 db4bd9201d	sprache
 31604607a3	ort
+1f4430099b	ort
+c0f0671e08	ort,person
 6bb13f15bd	text
 9c6d3451aa	text
 1d509da869	text
@@ -71,10 +74,12 @@ c424fb056d
 65cf29a685	
 3e74b69ce7	
 e482251856	hist
+6a13da79a4	hist
 77b528095e	
 48689a6859	aufbau
 b3862ee36f	ort
 a00261b950	arch,hist
+9b346f4dba	arch,ort
 5342018402	
 67d1e00dae	person
 de243a9bd4	person
@@ -124,6 +129,7 @@ d3bbb5686b	hist
 9ed2a01e75	ethik
 815a1a27df	text
 78ce6ab89a	text,sprache
+c1569d4a4a	text
 5b2e4cf67b	krieg
 bdf1a410a3	krieg,ethik
 de77ddbe00	sprache

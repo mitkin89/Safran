@@ -1,17 +1,23 @@
 817b311886	
 1b19929ae6	
 97d5acc48e	aufbau,ethik
+219d094a61	aufbau
 b7c2d04cda	
 cc73038f87	
 dfa862b078	ethik
 02430976c0	
-a65a192fff	aufbau
+fed2b385dd	aufbau,antwort
 d389fa96c9	ethik,person,frage
 2c230199fa	midrasch,ethik
 1a4fdf4726	ethik
 ffbb4991c9	ethik
 9963a0e270	person,ethik
 79793c12f3	aufbau
+50582dbea7	aufbau
+76a10f8822	aufbau
+d6eb527ce6	aufbau
+5c677832ac	prophetie
+5449f03aeb	prophetie
 1cba84fac5	
 ce8d5870ac	
 509bd33ecd	halacha,krieg
@@ -45,11 +51,13 @@ bd06fa7b00	midrasch,ethik
 f6fd32e811	krieg,halacha
 6cc9eadef0	sprache
 32e9eeede3	sprache
+9ee2341bf2	sprache
 10c2a368e2	aufbau
 aa910bdaa6	
 a892a5dbfc	ort
 0e39642bc0	midrasch
 0975c67d68	midrasch
+b37619c700	ort,text
 19e3051725	
 f83a337462	
 64a251aca5	krieg
@@ -59,6 +67,7 @@ ed25c9fb79	sprache
 ed56f2082c	krieg
 7fe104b378	
 403582cf5f	midrasch
+685419bea4	sprache
 a08fcafe5a	ort
 304593599a	ethik
 0e43d47100	hist
@@ -67,6 +76,8 @@ e340a554d8	aufbau
 cb194391a3	ethik,aufbau
 e01ee207fa	sprache
 fc9470274e	hist,sprache
+735b535421	orient,hist
+fee74b701d	hist
 952a21736f	ort
 6c954a6939	ort
 ad278e8557	ort,arch
@@ -74,6 +85,7 @@ ad278e8557	ort,arch
 0a13226acf	hist,arch
 229c0deeb1	
 65116de775	person,sprache
+653185655d	orient
 4833bd16e0	midrasch,aufbau
 840cf80a85	
 6c2db91b2c	
@@ -91,6 +103,7 @@ ae15fe98c8	aufbau
 47e039529e	person
 3da6c483b8	aufbau
 980a272a5c	ethik
+69581cca34	sprache
 0b23db3766	
 0f57f35d9c	sprache
 8761fc6f86	sprache,text
@@ -102,12 +115,14 @@ cb23866a62
 91514233a6	midrasch
 a8a35c1fba	person
 62f6fa8a33	prophetie
+9d55a8287e	aufbau
 3418d4c9b1	aufbau
 9a02170cbd	
 89ea290416	sprache
 b5e66c2744	
 a3a7b371f3	midrasch
 a9c1035273	midrasch
+62482e8551	antwort
 67e1fd37c2	aufbau,person
 f82cbd0990	ort
 ee04e4a9fe	aufbau
@@ -159,7 +174,9 @@ f6dde3fa85
 f37aed3368	ethik,kult
 371674eb51	ethik,kult
 a30b7773da	ethik,kult
+a5c6f384d1	kult
 3c89c3d286	aufbau,prophetie
+90780e101b	sprache
 ff65ece928	ethik
 487d9104da	orient,ethik
 6cb32b4c60	ethik,wunder
@@ -208,7 +225,7 @@ d1ae25faa9	ethik
 28881cce81	ethik
 3d4a7ea9b5	ethik
 a06732191d	ethik,prophetie
-0cf377ec70	prophetie
+c423413d7b	antwort
 ef868cbd3e	aufbau
 f99aa350ca	sprache
 2e55a37705	
@@ -232,6 +249,7 @@ d3e7a089a8	midrasch,sprache
 ac611a1067	
 c5e854b84f	
 f0f94594df	text
+78c6acab29	person
 59d7402dd3	sprache
 3cb1638a5c	
 5453b3b520	
@@ -243,6 +261,7 @@ d2d2253263	ethik
 34080342b0	ethik,person
 58d75e7a64	ethik
 d1dff27fde	sprache
+a3cd93dd7c	krieg
 604540d1bd	aufbau
 5e6ba3eabd	aufbau,person
 2a504812b6	

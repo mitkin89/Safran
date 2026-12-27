@@ -69,7 +69,9 @@ Dreitausend Mann liegen dort unten. David braucht einen Freiwilligen.
 - *Warum schweigt Achimelech?* Der Text sagt es nicht. Vielleicht war Awischai nur schneller, denn David suchte bloß einen Begleiter.
 - *Wer ist Awischai?* Der Sohn von Davids Schwester Zeruja (1 Chr 2,16), also sein Neffe. Seine Brüder sind Joaw und Asael. Im Heer des Königs David wird er zu den Tapfersten gehören (2 Sam 23,18). Rabbi Elasar im Talmud schätzt ihn auch als Gelehrten: Awischai habe so viel gegolten wie die Mehrheit des Hohen Gerichts, des Sanhedrin (Berachot 62b, bei Daʿat Mikra).
 - *Warum heißt er nach der Mutter?* Üblich ist der Name des Vaters. Vielleicht war Zeruja als Davids Schwester bekannter als ihr Mann (Radak bei Daʿat Mikra, Olam ha-Tanach). Vielleicht wurde sie früh Witwe und zog die Kinder allein groß, oder sie war selbst eine bedeutende Frau (weitere Vorschläge bei Daʿat Mikra).
+  - War sie wirklich Davids Schwester? Ausdrücklich steht das nur in der Chronik. Bazak vermutet, dass das Buch Schmuel die Verwandtschaft bewusst übergeht, denn die Söhne der Zeruja machten David später viel Kummer (zu 2 Sam 17,25 siehe dort).
 - *Warum steht „Bruder Joaws“ da?* Von Joaw war noch nie die Rede. Er ist aber der berühmteste der Brüder (Daʿat Mikra). Bazak hört eine Vorwarnung: Beide sind mutig, treu und schnell mit der Waffe. David wird sein Leben lang Mühe haben, sie zu bremsen.
+  - Schrieb hier jemand aus späterer Sicht? Olam ha-Tanach hält das für möglich. Wahrscheinlicher findet es, dass Joaw sich schon auf der Flucht einen Namen gemacht hatte. Sonst stünde er in Hebron nicht so schnell an der Spitze von Davids Leuten (2 Sam 2,13).
 - *Warum „hinunter“?* David steht auf einer Höhe und schaut auf das Lager. *Jered* (יֵרֵד) sagt die Bibel auch, als Gidon mit nur einem Begleiter nachts in das Lager der Midianiter geht (Ri 7,9–11; Daʿat Mikra).
 
 **7 David und Awischai kommen nachts zum Heer. Schaul liegt da und schläft in der Mitte des Lagers. Sein Speer steckt neben seinem Kopf in der Erde. Awner und das Heer liegen um ihn herum.**
@@ -89,6 +91,7 @@ In der Höhle hatten die Männer noch vorsichtig geredet: „Tu mit ihm, was dir
 - *Welche Worte kennen wir schon?* „Gott hat ihn dir ausgeliefert“, *siggar Elohim* (סִגַּר אֱלֹהִים). Dasselbe Verb brauchte Schaul nach der Höhle: „Der Ewige hatte mich dir ausgeliefert“, *siggerani* (סִגְּרַנִי, 24,19; Daʿat Mikra). Früher hatte er selbst gejubelt, Gott habe David in seine Hand gegeben (23,7).
 - *Warum gerade mit diesem Speer?* Schaul hatte David damit an die Wand spießen wollen: „David und die Wand“, *be-Dawid u-wa-kir* (בְדָוִד וּבַקִּיר, 18,11). Awischai sagt fast genauso: „mit dem Speer und in die Erde“, *ba-chanit u-wa-arez* (בַּחֲנִית וּבָאָרֶץ). Es wäre Gleiches mit Gleichem gewesen (Leibtag; den Anklang sehen auch Daʿat Mikra und Bazak). Außerdem galt es als besondere Schande, durch die eigene Waffe zu fallen, wie Goliat (17,51) und ein ägyptischer Krieger, den Benajahu besiegte (2 Sam 23,21; Bazak, Daʿat Mikra).
 - *Warum „ein einziges Mal“?* Awischai prahlt. Schaul hat zweimal geworfen und nicht getroffen. Ich, sagt Awischai, brauche nur einen Stoß, *paam achat* (פַּעַם אַחַת; Alter nach J. P. Fokkelman).
+- *Soll Awischais Angebot David entlasten?* Man könnte es so lesen, sagt Olam ha-Tanach: Der Erzähler wolle jede Verantwortung von David fernhalten. In Wahrheit werde die Versuchung dadurch aber größer. Schaul wäre tot, und David könnte sagen, seine Hände seien sauber. So ähnlich redet er nach dem Mord an Awner (2 Sam 3,39). Hier nimmt er den bequemen Ausweg nicht.
 - *Wo kehrt der Satz wieder?* „Ich wiederhole es nicht“, *lo eschne* (לֹא אֶשְׁנֶה). Von Joaw heißt es später, als er Amasa tötet: „Er schlug kein zweites Mal zu“, *we-lo schana lo* (וְלֹא־שָׁנָה לוֹ, 2 Sam 20,10). Was der eine Bruder hier nur anbietet, tut der andere dort (Bazak).
 
 **9 David sagt zu Awischai: „Tu ihm nichts an! Wer hat je seine Hand gegen den Gesalbten des Ewigen erhoben und blieb ohne Strafe?“**
@@ -99,6 +102,7 @@ Schaul ist sein Verfolger und hat ihm fast alles genommen. David redet trotzdem 
   - Weil sie heilig macht: So Daʿat Mikra. Wer den Gesalbten angreift, entweiht etwas Heiliges (zu V. 16).
   - Weil sie das Recht auf den Thron gibt: So Olam ha-Tanach. Heilig werde der König im Buch Schmuel dadurch nicht. Die Salbung zeigt aber, dass Gott seiner Wahl zustimmt. Auch David ist kein Königssohn und wird sich nur auf seine Erwählung und Salbung berufen können. Darum ist ihm die Salbung auch bei Schaul so wichtig.
   - Mehr dazu, auch zur Frage, ob David sich hätte wehren dürfen, zu 24,7.
+- *Wer heißt in der Bibel so?* „Gesalbter des Ewigen“ nennt das Buch Schmuel nur Schaul und David. Außerhalb des Buches steht der Ausdruck nur in Klgl 4,20. Vermutlich salbte man auch in anderen Ländern Könige. Doch kein König dort trug nach heutiger Kenntnis den Titel „Gesalbter“ (Olam ha-Tanach).
 - *Was bedeutet das Verb?* *Al taschchitehu* (אַל־תַּשְׁחִיתֵהוּ) meint hier „töte ihn nicht“ (Daʿat Mikra). Es heißt eigentlich „verderben, zerstören“. Alter hört nach K. McCarter noch mehr: Auch verletzen oder verstümmeln darf man den König nicht.
 - *Wo stehen diese Worte noch?* Über den Psalmen 57, 58 und 59 steht *al taschchet* (אַל־תַּשְׁחֵת), „verdirb nicht“. Der Midrasch hört darin Davids Verbot an Awischai (Midrasch Tehillim 58). Ps 57 und Ps 59 nennen in der Überschrift auch Davids Flucht vor Schaul.
 - *Hat Awischai das je vergessen?* Nein. Als Schimi den König David verflucht, verlangt Awischai seinen Tod, „denn er hat den Gesalbten des Ewigen verflucht“, *meschiach Adonai* (מְשִׁיחַ יְהוָה, 2 Sam 19,22). Bazak hört darin einen Vorwurf: Bei Schaul hast du es mir mit diesem Wort verboten. Dann muss es doch auch für dich gelten! David lehnt wieder ab.
@@ -111,6 +115,7 @@ Schaul wird sterben. Aber wann und wie, ist nicht Davids Sache.
   - „Sein Tag kommt“, *jomo jawo* (יוֹמוֹ יָבוֹא): Er stirbt, wie jeder Mensch einmal stirbt.
   - „Er kommt im Krieg um“, *we-nispa* (וְנִסְפָּה): Der dritte Weg wird es sein. Bald fällt Schaul im Kampf gegen die Philister (Kap. 31).
 - *Kann man vor seiner Zeit sterben?* Ja, meint Ralbag. Wer sich in Gefahr begibt, kann umkommen, obwohl seine Zeit noch nicht da war. Darum verlangt die Tora ein Geländer um das Dach, damit niemand herunterfällt (Dtn 22,8).
+- *Ist David so sicher, wie er klingt?* Von Schaul sagt er hier: „Er kommt um“, *we-nispa* (וְנִסְפָּה). Nur wenige Verse später sagt er mit demselben Verb von sich selbst, er werde durch Schauls Hand umkommen, *essafe* (אֶסָּפֶה, 27,1).
 - *Warum erklärt er Awischai das alles?* Um ihn zu beruhigen: Du musst nicht nachhelfen, Schaul lebt nicht mehr lange (Radak, bei Daʿat Mikra).
 - *Wem schwört David hier?* Darüber stritten zwei Rabbinen (Wajikra Rabba 23,11; bei Daʿat Mikra).
   - Sich selbst: So Rabbi Jochanan. David kämpfte mit seinem eigenen bösen Trieb und band sich durch den Schwur. Dann wäre die Versuchung auch für ihn groß gewesen.
@@ -126,6 +131,7 @@ Schaul wird sterben. Aber wann und wie, ist nicht Davids Sache.
   - Der Speer, *chanit* (חֲנִית), steht für Schauls Macht. Alter findet das Zeichen stärker als den Mantelzipfel: David nimmt dem König die Kraft zu kämpfen aus der Hand. Olam ha-Tanach sieht schon angedeutet, dass David einmal die Herrschaft übernimmt. Nach Bazak kann es auch leise sagen: Diese Waffe brauchen wir beide nicht.
   - Der Wasserkrug, *zappachat ha-majim* (צַפַּחַת הַמַּיִם), steht für das Leben. In der Wüste kommt niemand ohne Wasser aus. Wer ihn hat, hat Schauls Leben in der Hand (Bazak, ähnlich Alter).
 - *Wie sah so ein Krug aus?* Es war eine flache, runde Feldflasche aus Ton. Solche Flaschen hat man in Lachisch und in Kedum in Samarien gefunden. Durch zwei Henkel zog man einen Riemen, um sie zu tragen (Daʿat Mikra, Olam ha-Tanach). Eine *zappachat* (צַפַּחַת) steht auch neben Elijahus Kopf, als er in der Wüste schläft (1 Kön 19,6).
+  - Woher kommt der Name? Daʿat Mikra vergleicht ein arabisches Wort für „breit, flach“. Auch der flache Kuchen, nach dem das Manna schmeckte, heißt ähnlich, *zappichit* (כְּצַפִּיחִת, Ex 16,31).
 - *Was steht in Qumran?* In der Rolle 4Q51 ist zu lesen „seinen Speer“, *chanito* (חֲנִיתוֹ), statt „den Speer“, *ha-chanit* (הַחֲנִית). Am Sinn ändert das nichts.
 
 **12 David nimmt den Speer und den Wasserkrug neben Schauls Kopf weg, und sie gehen. Niemand sieht es, niemand merkt es, niemand wacht auf. Alle schlafen, denn ein tiefer Schlaf vom Ewigen ist auf sie gefallen.**
@@ -170,6 +176,7 @@ Halb ist das ernst und halb Spott (Bazak).
 - *Steht darauf wirklich der Tod?* Alter hält das Urteil über alle für überzogen, erinnert aber daran, dass wenigstens Awner gewaltsam sterben wird. Daʿat Mikra verweist darauf, dass Wächter für das Leben ihres Königs einstehen mussten. „Kinder des Todes“, *bene mawet* (בְנֵי־מָוֶת), heißen Menschen, die sterben müssen. So hatte Schaul auch David genannt: *wen mawet* (בֶן־מָוֶת, 20,31).
 - *Wer schützt hier den König?* Seine Wachen haben versagt. Beschützt hat ihn der Mann, den er jagt. David ist auch deshalb so streng, weil er selbst einmal König sein wird und will, dass man Gesalbte achtet (so sieht es Alter zu V. 14).
 - *Warum „ihr“, wenn David Awner meint?* *Attem* (אַתֶּם), „ihr“, gilt dem ganzen Heer. Die Mezudot (bei Daʿat Mikra) meinen, David wolle Awner nicht allein bloßstellen.
+- *Ein kleines Wort, das stört:* Vor dem Krug steht *we-et* (וְאֶת), sonst das Zeichen für ein Objekt. Gemeint ist wohl: „und wo ist der Krug?“ (so Raschi, bei Bazak). Oder das Wort heißt einfach „und dazu“, wie beim Löwen und beim Bären in 17,34 (Daʿat Mikra, Mezudot bei Bazak).
 - *Wurden die Wachen bestraft?* Davon steht nichts da.
   - Schaul war innerlich zu schwach geworden, um noch durchzugreifen (Daʿat Mikra).
   - Oder er dachte, der Schlaf sei vom Himmel gekommen, und dafür kann niemand etwas (ebenfalls Daʿat Mikra).
@@ -207,6 +214,7 @@ Hier spricht einer, der weiß, dass er bald fort muss. Im nächsten Kapitel geht
   - Außerhalb des Landes kann man manche Gebote nicht erfüllen (Daʿat Mikra).
 - *Glaubte David, dass Gott nur in Israel herrscht?* Bei den Völkern dachte man so: Jedes Land hat seinen Gott (2 Kön 17,26; Bazak). Alter erklärt auch Davids Worte aus dieser Vorstellung. Bazak und Olam ha-Tanach widersprechen: Die Bibel begrenzt Gottes Macht nicht. David fragt auch bei den Philistern den Ewigen und findet bei ihm Kraft (30,6–8). Dass ein anderes Land ihn von der Gemeinschaft trennt, bleibt trotzdem wahr.
 - *Was lernten die Rabbinen daraus?* „Wer außerhalb des Landes wohnt, ist, als diente er Götzen“ (Ketubot 110b, bei Bazak und Daʿat Mikra). Sie fragen selbst: Wer hat David denn so etwas gesagt? Niemand. Es zeigt nur, wie schwer ihm das Weggehen wog. Schon die Stämme östlich des Jordans hatten Angst, ihre Kinder könnten einmal hören, sie gehörten nicht dazu (Jos 22,24–25; Bazak).
+- *Rechtfertigt sich David hier schon im Voraus?* Olam ha-Tanach meint, das Buch stelle diese Worte bewusst heraus. Bald wird David bei den Philistern leben, und der Leser soll wissen, dass ihm keine andere Wahl blieb. Erfunden sei die Szene deshalb nicht. Vom „Erbe des Ewigen“ sprechen auch andere Teile des Buches (2 Sam 20,19; 2 Sam 21,3), und die Grenze zum Philisterland passt in Schauls letzte Jahre.
 
 **20 „Mein Blut soll nicht zur Erde fallen, fern vom Angesicht des Ewigen! Denn der König von Israel ist ausgezogen, um einen einzigen Floh zu suchen, wie man in den Bergen einem Rebhuhn nachjagt.“**
 - *Was heißt „fern vom Angesicht des Ewigen“?* *Mi-neged pene Adonai* (מִנֶּגֶד פְּנֵי יְהוָה) kann zweierlei bedeuten (beides bei Daʿat Mikra).
@@ -215,6 +223,7 @@ Hier spricht einer, der weiß, dass er bald fort muss. Im nächsten Kapitel geht
   - Alter hört die Angst heraus, im fremden Land umzukommen.
 - *Woher kennen wir den Floh?* Aus der Rede nach der Höhle, *parosch echad* (פַּרְעֹשׁ אֶחָד, 24,15). Den toten Hund lässt David diesmal weg, dafür kommt ein Vogel dazu.
 - *Was ist das für ein Vogel?* *Ha-kore* (הַקֹּרֵא) ist ein kleines Wüstenhuhn, etwa 28 Zentimeter lang (Olam ha-Tanach). Es lebt auch bei En-Gedi und wird wegen seines Fleisches gejagt (Daʿat Mikra). Scheucht man es auf, dann rennt es ein paar Schritte, fliegt kurz auf und landet nicht weit entfernt. Der Jäger meint jedes Mal, er habe es gleich (Olam ha-Tanach). Genau so geht es Schaul mit David.
+  - Ein altes Bild: Auf dem Mosaikboden der Synagoge von Maon bei Nirim sind zwei solche Vögel zu sehen (Abbildung bei Daʿat Mikra). Dieses Maon liegt im Negev und ist nicht der Ort Nawals.
 - *Wer jagt und wer wird gejagt?*
   - David ist der Vogel: So Rabbi Jeschaja di Trani, ähnlich Radak (beide bei Daʿat Mikra). „Wie man ein Rebhuhn jagt.“
   - Schaul ist der Vogel: So Raschi (bei Daʿat Mikra). Der *kore* (הַקֹּרֵא) verjage andere Vögel und setze sich auf ihre Eier. Dann hieße das: Schaul verjagt David wie dieser Vogel die anderen. Auch bei Jirmejahu steht er für einen, der sich nimmt, was ihm nicht zusteht (Jer 17,11).
@@ -254,6 +263,7 @@ Es sind die letzten Worte, die Schaul zu David sagt. Ein Vater könnte seinen So
   - Schaul drückt sich davor: So kann man Alter verstehen. Ihm fällt auf, dass Schaul damals offen vom Königtum sprach und jetzt nur ganz allgemein redet.
 - *Ist „Gesegnet seist du“ etwas Besonderes?* *Baruch atta* (בָּרוּךְ אַתָּה), gefolgt vom Namen, kommt in der Bibel nur dreimal vor. Zweimal ist Gott gemeint (Ps 119,12; 1 Chr 29,10) und einmal ein Mensch: David, an dieser Stelle. Ähnlich hatte schon Boas zu Davids Urgroßmutter Rut gesagt: „Gesegnet bist du dem Ewigen, meine Tochter“, *berucha at* (בְּרוּכָה אַתְּ, Rut 3,10; beides bei Daʿat Mikra).
 - *Haben sie sich versöhnt?* Nicht wirklich. Kein Bund und kein Schwur beschließt das Gespräch, nicht einmal wie in 24,23. Olam ha-Tanach nennt es einen traurigen Abschied, bei dem niemand einen Ausweg weiß. Nur einer hat einen Ort, zu dem er zurückkehrt, *li-mkomo* (לִמְקוֹמוֹ). Der andere hat nur einen Weg, *le-darko* (לְדַרְכּוֹ; Alter, ähnlich Daʿat Mikra).
+- *Warum steht der Vers für sich?* In der überlieferten Schreibweise ist V. 25 ein eigener Absatz, und mit ihm beginnt sogar ein neuer Leseabschnitt. Daʿat Mikra erklärt es damit, dass der Vers Schauls Segen enthält.
 - *Woran erinnert der letzte Satz?* An den Abschied Gottes von Awraham nach dem Gespräch über Sodom: Gott ging fort, und Awraham kehrte zurück an seinen Ort, *schaw li-mkomo* (שָׁב לִמְקֹמוֹ, Gen 18,33; Daʿat Mikra).
 - *War David hier ohne Fehler?*
   - Ja: So sieht es Daʿat Mikra. Er bestand eine seiner schwersten Prüfungen, und den Segen hat er verdient. Politisch klug war sein Verhalten auch. Seine Größe wird dadurch aber nicht kleiner.

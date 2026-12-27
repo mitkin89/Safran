@@ -5,6 +5,7 @@ bbcad8decc	hist
 65613f73db	hist
 6b89742370	hist
 cd0ccd33e7	person
+7e36c07ad8	aufbau,person
 e9bc439875	aufbau
 1e1834408c	aufbau
 7cd4de3cc6	person,ethik
@@ -28,6 +29,10 @@ bb0d6e517a	hist
 afc6902f2b	hist
 63400d7f61	hist
 ebaab16c05	hist
+bf66b91249	aufbau,hist
+35c9ce03fe	person,hist
+f5fe2dad06	person
+d6cb1fa928	antwort
 2bb8771a34	
 b0e290da95	
 ff443904a6	
@@ -36,6 +41,7 @@ ce5f492a5f	person
 4db167bf2f	person,frage
 73e2321d03	person
 909296e571	ethik,person
+6b976f1cb7	ethik,person
 f181f54113	sprache,ethik
 a4e76fc1bb	aufbau
 8a735f0886	text
@@ -64,8 +70,11 @@ fb98f00610	ort
 08e53234a1	ort
 fd11901c74	ort
 b02ad1731b	aufbau
+1030d54ef5	ort,hist
 4fbccf333a	hist
 599ded63c4	hist
+6b45e48e9d	hist,person
+39c3d10a59	sprache
 ab386f33ae	sprache,ort
 c06f95642c	ort
 8d2d70de82	ort
@@ -77,6 +86,7 @@ bbc38556f4	hist
 70f4f3fba8	hist
 11fb3d66b8	hist
 b15f9c1213	aufbau
+6f5000b258	aufbau,hist
 55084daacf	hist
 6e4ee30c5c	ort
 2ddf53792e	ort
@@ -97,6 +107,7 @@ ff51a0ac5c	text
 f988e4e603	arch,ort
 86e1e0a2da	arch
 2882c85764	arch
+7de5dcb43d	arch
 16bb353518	sprache
 239a950645	krieg
 82efd77db7	krieg
@@ -142,16 +153,19 @@ ad5846fdcf	person
 7f9dbb5df2	arch,krieg
 ce4fea07aa	krieg
 c8f46c03e1	sprache
+92536066ee	sprache
 07b763919d	halacha,ethik,frage
 88b72d431a	midrasch,halacha
 74337fdeae	midrasch,halacha
 3e2327f526	
+f9252a1a98	person
 26a10d6ea5	ethik
 f48a3f25a9	
 b7bb10504b	
 621c6df2d3	aufbau
 aecb0f4929	
 474d776efe	ort
+e065504eac	ort
 3b0a907efb	ort,sprache
 7dc2d2cf77	krieg
 ae758add08	sprache

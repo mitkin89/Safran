@@ -34,6 +34,7 @@ Bisher hat Schaul seine Mordpläne verborgen. Jetzt spricht er sie offen aus. Vi
   - Er soll schnell fliehen können: So Rabbi Jeschaja di Trani (bei Bazak). Lässt Schaul sich nicht umstimmen, bekommt David sofort Bescheid.
   - Er soll sofort vor den König treten können: So eine Ansicht in Olam ha-Tanach. Gelingt das Gespräch, will Jonatan die Versöhnung ohne Aufschub zu Ende bringen.
   - Er soll Jonatan vertrauen: So eine andere Ansicht in Olam ha-Tanach. David sieht mit eigenen Augen, dass sein Freund sich für ihn einsetzt.
+  - Ist es dasselbe Versteck wie in Kap. 20? Manche Forscher (bei Olam ha-Tanach) halten die Szene für eine zweite Fassung der Geschichte vom Feld. Das Mithören und die schnelle Nachricht sind die Antworten darauf: Hier hat das Versteck einen eigenen Zweck. In Kap. 20 redet Jonatan mit seinem Vater außerdem nicht auf dem Feld, sondern bei Tisch.
 - *Was heißt „neben meinen Vater“?* *Le-jad awi* (לְיַד־אָבִי). *Jad* bedeutet „Hand“, kann aber auch einen Platz bezeichnen (Dtn 23,13). Dann meint Jonatan die Stelle, an der sein Vater gewöhnlich spazieren geht (Daʿat Mikra).
 
 **4–5 Jonatan spricht gut über David zu seinem Vater Schaul: „Der König versündige sich nicht an seinem Diener David! Er hat sich ja nicht an dir versündigt, und was er tut, ist sehr gut für dich. Er hat sein Leben aufs Spiel gesetzt und den Philister erschlagen, und der Ewige hat ganz Israel eine große Rettung geschenkt. Du hast es gesehen und dich gefreut. Warum willst du dich an unschuldigem Blut versündigen und David ohne Grund töten?“**
@@ -89,13 +90,14 @@ Zum bösen Geist siehe zu 16,14.
 - *Ein seltenes Wort:* „Er wich aus“, *wa-jiftar* (וַיִּפְטַר), kommt von einem Verb, das „spalten, trennen“ bedeutet. Nur hier heißt es in dieser Form „sich davonmachen“ und nicht „etwas öffnen“ oder „jemanden entlassen“. Davon stammt auch der Name des Erstgeborenen, *peter rechem* (פֶּטֶר רֶחֶם), „der den Mutterschoß öffnet“ (Ex 13,2; Daʿat Mikra).
 - *Warum war die Flucht gefährlich, auch wenn sie nötig war?* Jetzt hat Schaul einen Vorwand. Wer ohne Erlaubnis vom Hof wegläuft, kann als Rebell gelten (Bazak, Daʿat Mikra). Schaul könnte sogar behaupten, David habe ihn töten wollen und sei darum geflohen. Daʿat Mikra erinnert an Josef: Auch gegen ihn wurde seine Flucht als Beweis verwendet (Gen 39,15–18).
 - *Zu welchem Satz gehört „in jener Nacht“?* *Ba-lajla hu* (בַּלַּיְלָה הוּא) steht im hebräischen Text bei der Flucht. Die Septuaginta zieht die Worte zum Folgenden: „Und in jener Nacht schickte Schaul Boten.“ Der Ablauf bleibt derselbe: Wurf, Flucht nach Hause und Belagerung geschehen in einer einzigen Nacht.
+  - Zur Grammatik: Eigentlich müsste es *ba-lajla ha-hu* heißen. Der Artikel vor „jener“ fehlt, wie in Gen 19,33 und 30,16. Vielleicht gilt der von „Nacht“ für beide Wörter. Oder es ist eine alte Form, denn ähnlich steht es auf der Stele des Königs Mescha von Moab (9. Jh. v.; Daʿat Mikra).
 
 **11 Schaul schickt Boten zu Davids Haus. Sie sollen ihn bewachen und am Morgen töten. Aber seine Frau Michal warnt David: „Wenn du dich nicht heute Nacht rettest, bist du morgen tot!“**
 - *Warum warten die Männer bis zum Morgen?*
   - Aus Rücksicht auf die Tochter: Schaul wollte David nicht vor Michals Augen umbringen lassen (Daʿat Mikra).
   - Weil man nachts nicht in ein Haus eindringt: So Bazak. Wenn ein Mann dort mit seiner Frau war, galt das offenbar als unschicklich. Auch die Philister lauerten Schimschon in Gasa am Stadttor auf und wollten warten, bis es hell wurde (Ri 16,2; auch Daʿat Mikra).
   - Weil morgens Gericht gehalten wurde: So Olam ha-Tanach, ähnlich Daʿat Mikra. „Haltet am Morgen gerechtes Gericht“, *dinu la-boker mischpat* (דִּינוּ לַבֹּקֶר מִשְׁפָּט), sagt Jirmejahu zum Königshaus (Jer 21,12). Schaul wollte den Mord wie ein Urteil aussehen lassen. Auch Josephus erzählt von einem geplanten Gericht (bei Daʿat Mikra).
-  - Weil er sichergehen wollte: So Ralbag. Schaul traute den Boten nicht zu, mit dem klugen David fertigzuwerden. Er wollte ihn vor sich haben und mit eigenen Augen sehen, dass er tot ist.
+  - Weil er sichergehen wollte: So Ralbag. Schaul traute den Boten nicht zu, mit dem klugen David fertigzuwerden. Er wollte ihn vor sich haben und mit eigenen Augen sehen, dass er tot ist. Außerdem sollte es heimlich geschehen, denn David hatte nichts verbrochen.
 - *Woher wusste Michal davon?* Der Text sagt es nicht. Vermutlich bemerkte sie die Wachen vor dem Haus (Daʿat Mikra).
 - *Warum „seine Frau“?* Sonst heißt sie meist „Schauls Tochter“, *bat Schaul* (בַּת־שָׁאוּל, 18,20.28). Hier steht *ischto* (אִשְׁתּוֹ), „seine Frau“. Zwischen Vater und Ehemann hat sie sich entschieden (Bazak, Olam ha-Tanach, Daʿat Mikra). Später, als die Ehe zerbricht, nennt das Buch sie wieder „Schauls Tochter“ (2 Sam 6,16.20.23; Bazak).
 - *Was sagt David dazu?* Nichts. Alter fällt auf, dass man nur Michals drängende Worte hört. Vielleicht war einfach keine Zeit. Es passt aber zu Kap. 18: Immer erfährt man, wer David liebt, und nie, was er selbst fühlt. Michal wagt viel für ihn, und wir wissen nicht, ob er ihre Liebe erwidert.
@@ -123,7 +125,7 @@ Sie baut eine Puppe. Wer hineinschaut, soll glauben, dass David im Bett liegt.
 - *Was ist das „aus Ziegenhaar“?* Das Wort *kewir* (כְּבִיר) steht nur in diesem Kapitel. *Kewir ha-issim* (כְּבִיר הָעִזִּים) gehört jedenfalls zu Ziegen und sollte wie ein Kopf mit Haaren aussehen.
   - Ein Fell: So das Targum und Raschi. Man zog es dem Tier im Ganzen ab wie für einen Lederschlauch. Terafim hatten ja keine Haare.
   - Ein Kissen: So Radak. Daʿat Mikra denkt an ein Netz, durch dessen Löcher die Ziegenhaare herausschauten.
-  - Eine Decke: So Tanchum Jeruschalmi (bei Daʿat Mikra).
+  - Eine Decke: So Tanchum Jeruschalmi (bei Daʿat Mikra). Er vergleicht das ähnliche Wort *machber*, hier *ha-machber* (הַמַּכְבֵּר, 2 Kön 8,15). Das ist ein Tuch, das man nass machen und über ein Gesicht legen konnte. Das Targum übersetzt es dort mit demselben Wort wie die Decke, mit der Jael Sisera zudeckt (Ri 4,18).
   - Dunkles Geflecht: So Alter. Ziegenhaar war schwarz oder dunkelbraun wie das Haar eines Mannes.
 - *Oder war es eine Leber?* Die Septuaginta las offenbar *kawed* (כבד), „Leber“. Die Buchstaben R (ר) und D (ד) sehen fast gleich aus und werden in der Bibel öfter vertauscht (Bazak).
   - Josephus malt es aus (bei Bazak): Die frische Ziegenleber zuckte noch unter der Decke, und es sah aus, als atme ein Kranker schwer. Bazak wendet ein, dass sie dann bei der Brust liegen müsste und nicht am Kopf.
@@ -179,6 +181,7 @@ Das Versteck hat nicht lange gehalten. Wer es verraten hat, erfahren wir nicht.
 
 **20 Schaul schickt Boten, um David zu holen. Sie sehen die Schar der Propheten in prophetischer Begeisterung und Schmuel, der vor ihnen steht und sie leitet. Da kommt der Geist Gottes über Schauls Boten, und auch sie prophezeien.**
 - *Was ist das für eine Schar?* *Lahakat ha-newiim* (לַהֲקַת הַנְּבִיאִים). Das Wort *lahaka* steht in der Bibel nur hier. Vielleicht ist es dasselbe wie *kehilla* (קְהִלָּה), „Gemeinde“, mit vertauschten Buchstaben (Daʿat Mikra, Bazak). Es sind Schüler Schmuels, die sich auf Prophetie vorbereiten, wie die Gruppe in 10,5 (Daʿat Mikra).
+  - Propheten oder Schreiber? Das Targum sagt hier „Schreiber“, also Gelehrte. Bei Propheten mit einem Auftrag Gottes bleibt es beim Wort „Prophet“. So unterscheidet es Menschen, auf denen Gottes Geist ruht, von solchen, die er mit einer Botschaft schickt (Daʿat Mikra).
 - *Was tut Schmuel dabei?* Er „steht, über sie gestellt“, *omed nizzaw alehem* (עֹמֵד נִצָּב עֲלֵיהֶם).
   - Er unterrichtet: So das Targum. *Nizzaw* (נִצָּב) heißt auch der Aufseher über die Schnitter bei Boas (Rut 2,5; Daʿat Mikra).
   - Er bleibt aufrecht: So eine Vermutung in Daʿat Mikra. Andere Propheten empfingen Gottes Wort im Liegen oder im Traum. Schmuel konnte dabei stehen wie Mosche.
@@ -191,6 +194,7 @@ Das Versteck hat nicht lange gehalten. Wer es verraten hat, erfahren wir nicht.
   - Der Geist lässt sie nicht sündigen: So eine Erklärung bei Daʿat Mikra.
   - Sie werden mitgerissen: Leibtag vergleicht es mit Polizisten, die jemanden aus einer Synagoge holen sollen. Alle stehen gerade im Gebet. Da stellen sie sich dazu, statt zu stören.
 - *Wo sprang der Geist schon einmal über?* In der Wüste. Gott nahm vom Geist, der auf Mosche lag, und gab ihn siebzig Ältesten. Auch Eldad und Medad, die gar nicht dabeistanden, begannen zu prophezeien (Num 11,24–27; Daʿat Mikra). Mosche wünschte sich, das ganze Volk bestünde aus Propheten (Num 11,29). Bei Schmuel wird ein Stück davon wahr. Bazak und Daʿat Mikra denken auch an den Propheten Joel. Er kündigt an, dass Gottes Geist einmal über alle Menschen kommt (Joel 3,1).
+  - Joel, Schmuels Sohn? Ein Midrasch macht aus dem Propheten Joel und dem gleichnamigen Sohn Schmuels (8,2) denselben Menschen (Bamidbar Rabba 10,5). Bazak vermutet den Anlass dafür in unserer Szene: Was Joel verheißt, hat bei Schmuel schon angefangen.
 - *Wie besiegt man einen Gegner?* Bazak vergleicht Schmuel mit Elijahu. Auch zu ihm schickt ein König dreimal Leute. Elijahu lässt auf die ersten beiden Gruppen Feuer vom Himmel fallen (2 Kön 1,9–14). Schmuel vernichtet niemanden. Er hebt seine Gegner zu sich empor. Als er jung war, war ein Wort Gottes selten (3,1). Jetzt prophezeien sogar die Häscher des Königs.
 - *Eine Kleinigkeit im Satz:* „Er sah“, *wa-jar* (וַיַּרְא), steht in der Einzahl. Gemeint ist jeder einzelne der Boten oder ihr Anführer (Radak; Daʿat Mikra nimmt das erste an). Septuaginta, Targum und Peschitta schreiben „sie sahen“.
 
@@ -229,6 +233,7 @@ Der König liegt am Boden, und David kann weiterfliehen.
 - *Wer wird zugedeckt und wer entblößt?* Alter gibt eine Beobachtung von Robert Polzin weiter. Michal deckt Davids Bett mit einem Tuch zu, *ba-baged* (בַּבָּגֶד, V. 13). Schaul zieht seine Kleider aus, *begadaw* (בְּגָדָיו). So hält es der Erzähler auch sonst: Davids Inneres verbirgt er, Schauls Inneres legt er offen.
 - *Was prophezeit Schaul?* Der Text schweigt. Nach Daʿat Mikra waren es wohl schwere Worte über ihn selbst und sein Königtum. Das Targum benutzt für seinen Zustand ein dunkles Wort, *birschan* (בִּרְשָׁן). Raschi führt eine Erklärung aus dem Arabischen an: „verrückt“ (bei Bazak).
 - *Wozu das alles?* Damit David Zeit zur Flucht bekommt. So erklären Ralbag und Daʿat Mikra, warum es einen ganzen Tag und eine ganze Nacht dauert.
+  - Länger als bei den Boten: So Malbim (bei Daʿat Mikra). Über sie kam der Geist nur für kurze Zeit. Schaul hielt er ohne Pause fest.
 - *Schmuel sollte Schaul doch nie wiedersehen?* In 15,35 heißt es: „Schmuel sah Schaul nicht mehr bis zum Tag seines Todes.“ Daʿat Mikra (dort) löst es mehrfach.
   - Schmuel besuchte ihn nicht mehr. Hier kommt Schaul, und zwar nicht seinetwegen, sondern um David zu fassen.
   - Er sah ihn nicht mehr als König. Vor ihm liegt einer ohne königliche Kleider, wie einer der Schüler.

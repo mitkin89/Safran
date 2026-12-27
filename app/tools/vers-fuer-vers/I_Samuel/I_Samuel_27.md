@@ -1,6 +1,6 @@
 # 1 Schmuel 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); Ralbag; dazu Radak, Abarbanel und Malbim zum Streit über Davids Verhalten; Josephus. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); Ralbag; K. A. Kitchen; dazu Radak, Abarbanel und Malbim zum Streit über Davids Verhalten; Josephus. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 David glaubt Schauls Versprechen nicht mehr und geht zum Feind. Mit sechshundert Männern und ihren Familien zieht er zu Achisch, dem Philisterkönig von Gat (V. 1–4). Achisch überlässt ihm die Stadt Ziklag (V. 5–7). Von dort überfällt David die Stämme der südlichen Wüste und tötet alle, die er antrifft. Achisch erzählt er, er habe Jehuda angegriffen, und der König glaubt ihm (V. 8–12).
 
@@ -19,7 +19,7 @@ Eben hatte Schaul versprochen, ihm nichts mehr zu tun, und ihn gesegnet (26,21.2
 - *Warum fürchtet er Schaul gerade jetzt?* Er hat ihn zweimal verschont, und Schaul hat sich entschuldigt.
   - Er kennt Schaul: So Daʿat Mikra und Bazak. Nach allem, was geschehen ist, kann David auf solche Versprechen nicht mehr bauen.
   - Gerade der Erfolg macht ihn verdächtig: So Abarbanel. Schaul hat gesehen, dass Gott mit David ist, und ihm sogar gesagt, dass ihm alles gelingen wird (26,25). Das werde seine Eifersucht nur steigern.
-  - Auf Wunder soll man sich nicht verlassen: Auch das sagt Abarbanel, ähnlich Malbim. David glaubte an Gottes Zusage. Zweimal war er gerettet worden, aber mit einem dritten Mal wollte er nicht rechnen.
+  - Auf Wunder soll man sich nicht verlassen: Auch das sagt Abarbanel, ähnlich Ralbag (in seinen Lehren zu 2 Sam 1) und Malbim. David glaubte an Gottes Zusage. Zweimal war er gerettet worden, aber mit einem dritten Mal wollte er nicht rechnen.
 - *Hatte er nicht selbst gesagt, das Ausland sei wie Götzendienst?* Ja, gerade erst in 26,19: Wer ihn aus dem Erbteil des Ewigen vertreibe, sage damit: „Geh, diene fremden Göttern!“ Bazak sieht daran, wie ausweglos die Lage war. David wusste, was er aufgab, und fand im Land keine Ruhe. Daʿat Mikra hört in jener Klage schon, dass er lange mit diesem Schritt gerungen hatte.
 - *Welche Wörter tragen den Vers?* Zwei stehen einander gegenüber.
   - Umkommen: *essafe* (אֶסָּפֶה), „ich werde hinweggerafft“. In 26,10 hatte David dasselbe Verb von Schaul gesagt: Vielleicht zieht er in den Krieg und kommt um, *we-nispa* (וְנִסְפָּה; Daʿat Mikra). Hier fürchtet er es für sich selbst.
@@ -40,7 +40,9 @@ Zum zweiten Mal sucht David Schutz bei Achisch. Beim ersten Mal musste er sich w
   - Nein: So Josef ibn Kaspi (bei Bazak und Daʿat Mikra). Dann hätten mehrere Könige von Gat so geheißen.
   - Und der Achisch in 1 Kön 2,39? Er lebt zur Zeit Schlomos und heißt „Sohn Maachas“. Daʿat Mikra hält Maoch und Maacha für denselben Namen und Achisch für denselben Mann. Er hätte dann mehr als fünfundvierzig Jahre regiert. Möglich ist das, aber es kann auch sein Sohn oder Enkel gemeint sein (Olam ha-Tanach).
 - *Was für ein Name ist Achisch?* *Achisch* (אָכִישׁ) klingt nicht semitisch. In der Septuaginta heißt er Anchus. Das erinnert an Ikausu, einen König der Philisterstadt Ekron, den assyrische Texte aus dem 7. Jh. v. nennen, und an Anchises, den Vater des Aeneas in Homers Ilias. Vielleicht stammt der Name aus der Gegend, aus der die Philister kamen. Das ist eine Vermutung (Olam ha-Tanach).
+- *Und der Name seines Vaters?* Was *Maoch* (מָעוֹךְ) bedeutet, ist nicht geklärt. Daʿat Mikra findet einen ähnlichen Namen schon in der ägyptischen Erzählung von Sinuhe, die in der Zeit der Erzväter spielt.
 - *Herrschte Achisch über alle Philister?* Nein. Gat war mächtig, und mehrere kleinere Städte gehörten dazu. In Kap. 29 muss Achisch sich aber den anderen Fürsten beugen (Olam ha-Tanach).
+- *Warum heißt er dann „König“?* Die Herren der fünf Philisterstädte nennt das Buch sonst *sarne Pelischtim* (סַרְנֵי פְלִשְׁתִּים, 29,2), „Fürsten der Philister“. *Seren* ist ein Wort aus ihrer eigenen Sprache. Olam ha-Tanach überlegt, ob *melech* (מֶלֶךְ), „König“, nur die Übersetzung für israelitische Leser ist. Ein großes Philisterreich unter einem einzigen König muss man aus dem Titel also nicht erschließen.
 
 **3 David wohnt bei Achisch in Gat, er und seine Männer, jeder mit seiner Familie. David hat seine zwei Frauen bei sich, Achinoam aus Jesreel und Awigajil, die Frau Nawals aus Karmel.**
 Jetzt erfahren wir, dass zu der Truppe Frauen und Kinder gehören.
@@ -79,7 +81,11 @@ Ein Flüchtling bekommt eine Stadt geschenkt, und sie bleibt im Besitz seiner Fa
   - Als kleiner Nachtrag: Das hält Daʿat Mikra für möglich, denn sonst klinge das Buch, als hätten Augenzeugen erzählt. Der Satz könne nach der Teilung des Reiches dazugekommen sein oder schon, als David in Hebron nur über Jehuda regierte. Auch Bazak denkt an einen Nachtrag, aber aus viel späterer Zeit.
 - *Wo lag Ziklag?* Darüber waren die Forscher uneins. Manche suchten es an einem anderen Hügel, 18 Kilometer östlich von Gasa (bei Daʿat Mikra). Seit den Ausgrabungen gibt Daʿat Mikra dem Tell esch-Scharia den Vorzug, ebenso Olam ha-Tanach. Er liegt etwa zwanzig Kilometer nordwestlich von Beerscheba. Alter nennt dieselbe Gegend.
 - *Was fand man dort?* Aus dem 12. und 11. Jh. v. kam auffallend viel Philisterkeramik zum Vorschein. Viele Orte des Landes gingen in jener Zeit in Flammen auf, hier fehlt bis ins 10. Jh. v. jede Spur einer gewaltsamen Zerstörung. Für Olam ha-Tanach passt das: Ziklag wechselte durch ein Abkommen den Besitzer und nicht durch Krieg. Allerdings erzählt 30,1, dass Amalekiter die Stadt wenig später niederbrannten. Auch dieses Feuer hat man dort nicht gefunden. Olam ha-Tanach geht darauf nicht ein. Ganz sicher ist die Gleichsetzung also nicht.
+  - Die Schichten: Auf dem Tell esch-Scharia liegen Reste von mindestens fünfzehn Siedlungen übereinander, von der Kupfersteinzeit bis ins Mittelalter. Die Philisterkeramik gehört zu Schicht VIII (Olam ha-Tanach).
+  - Die Zeit davor: In Schicht IX wohnten Kanaaniter, die dem Pharao Abgaben zahlten. Man fand Scherben, auf denen in ägyptischer Schrift die Steuer von der Ernte festgehalten ist. Eine nennt das 22. Regierungsjahr. Kitchen bezieht es auf Ramses III. und kommt auf die Zeit um 1160 v.
+  - Kam der Ort friedlich an die Philister? Olam ha-Tanach meint ja, denn zwischen den Schichten fehle eine Brandspur. Kitchen vermutet eher, dass die Philister die kanaanäischen Nachbarn um 1170 bis 1160 v. ausschalteten.
 - *Was wurde aus Ziklag, als David dort wohnte?* Ein Sammelpunkt. Kämpfer liefen zu ihm über, sogar aus Schauls eigenem Stamm Binjamin (1 Chr 12,1–7; Daʿat Mikra, Bazak, Olam ha-Tanach). Daʿat Mikra erklärt sich das so: Bis zu ihnen war gedrungen, dass David in Wahrheit gegen Israels Feinde kämpfte.
+- *Wem nützte Schauls Jagd am Ende?* David, sagt Ralbag (in seinen Lehren zu 2 Sam 1). Weil David fliehen musste, bekam er Ziklag. Von dort besiegte er Israels Feinde und schickte Beute nach Jehuda. So sahen alle, wem Gott beistand. Ebenso war es mit dem Mord an den Priestern von Nov: Ewjatar entkam und brachte David die Urim, und Schaul hatte keinen Priester mehr. Was ein Mensch gegen Gottes Plan unternimmt, wird für Ralbag zu dessen Werkzeug.
 
 **7 Die Zeit, die David im Land der Philister wohnt, beträgt ein Jahr und vier Monate.**
 - *Steht „ein Jahr“ da?* Wörtlich heißt es *jamim we-arbaa chodaschim* (יָמִים וְאַרְבָּעָה חֳדָשִׁים), „Tage und vier Monate“. Darüber wird gestritten.
@@ -97,6 +103,7 @@ Gemeint ist kein einzelner Zug. Er tat das immer wieder (Raschi, Daʿat Mikra).
   - Die Geschuriter: *Ha-Geschuri* (הַגְּשׁוּרִי) stehen auch in Jos 13,2 im Süden neben den Philistern. Mit dem Königreich Geschur im Norden, aus dem später eine Frau Davids kommt (2 Sam 3,3), sind sie nicht zu verwechseln (Bazak, Daʿat Mikra).
   - Die Girsiter: Geschrieben ist *we-ha-Girsi* (והגרזי), gelesen *we-ha-Gisri* (וְהַגִּזְרִי). Sonst kommt der Name nirgends vor. Daʿat Mikra denkt bei der ersten Form an den Berg Garizim und bei der zweiten an einen unbekannten Ort im Süden. In der Septuaginta fehlt der Name.
   - Die Amalekiter: Es sind Überlebende von Schauls Feldzug (Kap. 15; Daʿat Mikra, Olam ha-Tanach). Bilam nennt Amalek den Anfang der Völker (Num 24,20), also ein sehr altes Volk.
+  - Vermutungen zu den Namen: Manche setzen die Geschuriter mit einem Stamm namens Aschur im Süden gleich (vgl. Gen 25,18). Die alten Übersetzungen stützen das nicht (Olam ha-Tanach). Daʿat Mikra denkt an einen Rest der alten Horiter (Gen 36,20). „Girsiter“ halten einige für ein versehentlich doppelt geschriebenes „Geschuriter“. Olam ha-Tanach nimmt an, dass sich diese kleinen Stämme den Amalekitern angeschlossen hatten.
 - *Warum gerade sie?* Der Satz mit „denn“, *ki* (כִּי), gibt den Grund an. Er lässt sich verschieden verstehen.
   - Sie plündern seit jeher: So Olam ha-Tanach und Daʿat Mikra. Von der Wüste aus fielen sie über Dörfer und Felder her. David schützt also den Süden Jehudas, auch wenn er nicht dort wohnen darf. Nebenbei schützt er auch die Philister.
   - Sie fühlten sich sicher: So Radak. Sie wohnten schon immer dort, niemand führte Krieg gegen sie, und darum stellten sie keine Wachen auf.
@@ -125,6 +132,10 @@ David nennt Gegenden, in denen Israeliten und ihre Freunde leben. Alter nennt da
   - Negev der Jerachmeeliter: *Ha-Jerachmeeli* (הַיַּרְחְמְאֵלִי) sind Nachkommen von Jerachmeel, einem Urenkel Jehudas (1 Chr 2,9).
   - Negev der Keniter: *Ha-Keni* (הַקֵּינִי) sind Verwandte Mosches, die bei Arad wohnten (Ri 1,16) und zu Israel hielten. In der Septuaginta steht hier „der Kenisiter“. Zu dieser Gruppe gehörte Kalew (Jos 14,6). Dieselbe Lesart kehrt in 30,29 wieder, dort auch in Qumran.
 - *Gibt es Spuren dieser Namen?* Pharao Schischak zählte im 10. Jh. v. Orte auf, die er erobert haben will. Darunter sind zwei namens Arad, eines davon mit dem Zusatz „Haus Jerocham“. Olam ha-Tanach und Daʿat Mikra bringen das mit den Jerachmeelitern zusammen. Sicher ist es nicht.
+- *Wo lagen die Gegenden genauer?* Olam ha-Tanach versucht, sie auf der Karte zu finden.
+  - Die Keniter: bei Arad, am Ostrand des Tals von Beerscheba. Dort lag wohl auch ihre Stadt Kina (Jos 15,22). Man sucht sie in Churbat Usa, achteinhalb Kilometer südöstlich von Arad. Das Wadi daneben heißt el-Qeni.
+  - Die Jerachmeeliter: vermutlich ein Stück westlich davon, um den Tel Malchata. Erschlossen ist das nur aus der eben genannten Liste des Schischak.
+  - Ein neuer Name für ein altes Volk: Das Targum schreibt statt „Keniter“ immer „Schalmaa“. Daʿat Mikra erkennt darin einen arabischen Stamm, der gegen Ende der Zeit des Zweiten Tempels und danach im Norden der syrisch-arabischen Wüste lebte.
 - *Was fragt Achisch eigentlich?* *Al peschattem ha-jom* (אַל־פְּשַׁטְתֶּם הַיּוֹם) ist schwer. *Al* (אַל) heißt sonst „nicht“.
   - „Wohin?“: So das Targum, Raschi und Daʿat Mikra. *Al* (אַל) stehe für *an* (אָן), „wohin“. L und N wechseln im Hebräischen manchmal.
   - „Gegen wen?“: So Jona ibn Dschanach (bei Radak) und Ralbag. Genau das steht in Qumran (4Q51), wo „gegen“ und der erste Buchstabe von „wen“ erhalten sind, und in der Septuaginta. Dazu passt Davids Antwort: „*Gegen* …“, *al* (עַל).

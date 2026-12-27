@@ -5,6 +5,7 @@ Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (V
 David dankt Gott für alles, was er überlebt hat. Zuerst nennt er ihn mit vielen Namen: Fels, Burg, Schild (V. 1–3). Dann erinnert er sich, wie er fast unterging und um Hilfe rief (V. 4–7). Gott kommt im Gewittersturm vom Himmel herab (V. 8–16) und zieht ihn aus dem Wasser (V. 17–20). In der Mitte denkt David darüber nach, wem Gott hilft (V. 21–32). Danach singt er von seinen Siegen (V. 33–43), von den Völkern, die ihm dienen (V. 44–46), und vom Dank, der bleibt (V. 47–51).
 
 - *Wie liest man so ein Lied?* Fast jeder Vers hat zwei Hälften, und die zweite sagt dasselbe noch einmal anders oder führt es weiter. „Er rettet mich vor meinem starken Feind“, dann: „vor meinen Hassern, die stärker sind als ich“ (V. 18). Wer die eine Hälfte nicht versteht, findet oft in der anderen Hilfe. Olam ha-Tanach zählt vierzig solcher zweiteiligen Verse. Dichtung erzählt in Bildern: Das Wasser, in dem David versinkt, ist seine Todesangst.
+- *Hat das Lied einen Rhythmus?* Ja, aber keinen starren. Man zählt die betonten Wörter. Am häufigsten stehen drei gegen drei, manchmal vier gegen drei oder zwei gegen drei (Olam ha-Tanach). In V. 14 hört man vier gegen drei: *jarʿem min schamajim Adonai* – *we-eljon jitten kolo*.
 - *Warum steht das Lied fast am Ende des Buches?*
   - Es schließt einen Rahmen: Channas Lied steht am Anfang (1 Sam 2), Davids Klage um Schaul und Jonatan in der Mitte (Kap. 1), dieses Lied am Schluss (Daʿat Mikra, Bazak, Olam ha-Tanach). Channa bittet um Kraft für den kommenden König, David dankt für sie.
   - So war es Brauch: Das zeigt Alter an zwei Beispielen. Auch das erste Buch der Tora hat kurz vor dem Ende ein langes Gedicht, Jaakows Segen (Gen 49), und das letzte hat Mosches Lied (Dtn 32).
@@ -27,6 +28,8 @@ David dankt Gott für alles, was er überlebt hat. Zuerst nennt er ihn mit viele
   - David hat es selbst bearbeitet: So Abarbanel. Zuerst war es sein eigenes Gebet, und Gott verstand ihn auch so. Als er es in die Psalmen aufnahm, damit andere es beten können, machte er manches deutlicher.
   - Es wurde für die Psalmen geglättet: So Bazak. Dort stehen Ergänzungen, volle statt verkürzter Verbformen und ein zweites Wort, wo hier zweimal dasselbe steht. Auch Olam ha-Tanach hält unsere Fassung für die ältere und Alter die in den Psalmen für überarbeitet. Er mahnt aber bei beiden zur Vorsicht.
   - Aus dem Rückblick wird ein Gebet: Olam ha-Tanach bemerkt, dass einige Verben im Psalm aus der Vergangenheit herausgenommen sind. Hier „und er hörte“, *wa-jischma* (וַיִּשְׁמַע, V. 7), dort „er hört“, *jischma* (יִשְׁמַע, Ps 18,7). So passt es für jeden, der gerade in Not ist.
+  - An fünf Stellen hilft der Vergleich beim Lesen: In V. 8, 15, 23, 33 und 34 weichen hier geschriebenes und gelesenes Wort voneinander ab. Bazak hat nachgesehen: Der Psalm hat jedes Mal schon die Form, die besser passt, bald die geschriebene, bald die gelesene.
+  - Der König betete öffentlich: Darauf weist Olam ha-Tanach hin. David brachte die Lade nach Jerusalem, Schlomo sprach das Gebet zur Weihe des Tempels. So konnte aus dem Danklied eines Königs ein Lied für den Gottesdienst werden.
 - *Wann hat David es gedichtet?*
   - Am Lebensende: So Raschi und Radak (bei Daʿat Mikra) und Olam ha-Tanach. Er blickt auf alles zurück.
   - In jungen Jahren: So Abarbanel (bei Daʿat Mikra). Mitten in der Gefahr dichtete er ein Lied, das auf jede Rettung passte, und sang es danach jedes Mal wieder.
@@ -56,6 +59,8 @@ David häuft Namen für Gott. Alle sagen: Bei ihm bin ich sicher.
 - *Wie viele Namen sind es?* Daʿat Mikra zählt sieben Bezeichnungen für einen Schutz oder Zufluchtsort: *sali* (סַלְעִי), „mein Fels“, *u-mezudati* (וּמְצֻדָתִי), „und meine Burg“, *zuri* (צוּרִי), „mein Felsblock“, *maginni* (מָגִנִּי), „mein Schild“, *keren jischi* (קֶרֶן יִשְׁעִי), „Horn meiner Rettung“, *misgabbi* (מִשְׂגַּבִּי), „meine Höhe“, und *u-menusi* (וּמְנוּסִי), „und mein Fluchtort“. Dazu kommen „mein Retter“, *u-mefalti* (וּמְפַלְטִי), und „mein Helfer“, *moschii* (מֹשִׁעִי).
 - *Woran erinnert das Wort* zur *(צוּר)?* Mosche nennt Gott in seinem Lied so: „Der Fels, vollkommen ist sein Tun“ (Dtn 32,4; Daʿat Mikra, Leibtag). Leibtag hört das mit: Wenn etwas schiefgeht, soll man den Fehler nicht bei Gott suchen.
 - *Und der Schild?* Leibtag denkt an Gottes Wort zu Awraham: „Ich bin dir ein Schild“, *magen* (מָגֵן, Gen 15,1). Denselben Schutz nimmt David für sich in Anspruch.
+- *Wie zeigten andere Völker, dass ein Gott den König schützt?* Olam ha-Tanach bildet eine ägyptische Statue aus dem 13. Jh. v. ab. Ramses II., ein gefürchteter Eroberer, hockt dort als kleines Kind vor einem riesigen Falken, dem Gott Horus. David braucht kein Standbild. Bei ihm sind es Felsen und Höhlen, die von Gottes Schutz reden.
+- *Nannte man auch anderswo Götter „Fels“?* Einige Götter der Nachbarvölker dachte man sich als vergöttlichte Berge (Albright, bei Alter). Der hebräische Dichter kennt solche Bilder. Bei ihm ist der Berg aber kein Gott, sondern ein Vergleich.
 - *Was ist ein „Horn der Rettung“?*
   - Ein Bild für Kraft: So Daʿat Mikra und Alter. Stier und Widder siegen mit ihren Hörnern.
   - Ein Kraftwort mit Einschränkung: So Ralbag. Mit dem Horn kann ein Tier verteidigen und verletzen. David sagt darum genau „Horn meiner *Rettung*“. Gott will nicht schaden, sondern helfen.
@@ -74,6 +79,7 @@ Das ist die Erfahrung in einem Satz: rufen und gerettet werden.
 David erzählt nicht, was geschah. Er sagt, wie es sich anfühlte: als ginge er unter und als säße er zugleich in einer Falle.
 - *Woher kommen die Bilder vom Wasser?* *Mischbere* (מִשְׁבְּרֵי) sind Wellen, die an der Küste brechen. *Nachale* (נַחֲלֵי) sind Bäche. In der Wüste Juda und im Negev liegen sie fast das ganze Jahr trocken. Nach einem Regen reißen sie plötzlich alles mit. Genau dort hatte David sich versteckt (Daʿat Mikra).
 - *Und die Stricke und Fallen?* Das ist die Sprache der Jäger. *Chewle* (חֶבְלֵי) sind Stricke, *mokesche* (מֹקְשֵׁי) sind Fallen. Der Tod stellt dem Menschen nach wie einem Tier (Daʿat Mikra). *Chewle* erinnert auch an das Wort für Schmerzen. So verstehen es Ralbag und die Septuaginta, die „Wehen des Todes“ schreibt.
+- *Warum beginnt der Vers mit „denn“?* *Ki* (כִּי) begründet hier nichts. Es leitet die Schilderung ein (Daʿat Mikra) oder verstärkt sie: „Ja, wirklich!“ So wurde das Wort auch in der Sprache von Ugarit gebraucht (Olam ha-Tanach). Im Psalm fehlt es (Ps 18,5).
 - *Wer oder was ist* Belijaal (בְלִיַּעַל)*?*
   - Ein Name für den Tod oder einen seiner Helfer: So Daʿat Mikra zu dieser Stelle.
   - Der Ort, von dem niemand heraufkommt: So die Weisen, die den Namen in *beli jaal* zerlegen, „steigt nicht auf“ (bei Olam ha-Tanach).
@@ -110,6 +116,7 @@ Der stärkste Satz des ganzen Bildes: Gott schnaubt vor Zorn.
 Gott bleibt nicht oben. Er kommt zu dem, der ruft.
 - *Wie neigt man den Himmel?* *Wa-jet* (וַיֵּט) heißt „er bog, er neigte“. Der Himmel ist wie ein Dach gedacht, das sich senkt, bis es eine Rampe zur Erde bildet (Daʿat Mikra). Ralbag nimmt das Bild zurück: Gott verlässt keinen Ort, sondern wendet seine Fürsorge der Welt hier unten zu.
 - *Warum im Dunkeln?* *Arafel* (עֲרָפֶל) ist das dichte Gewölk. In solches Dunkel ging Mosche am Sinai hinein, „wo Gott war“ (Ex 20,18; Daʿat Mikra). Man merkt, dass Gott da ist, aber man sieht ihn nicht.
+- *Wie ist das Wort* arafel *gebaut?* In Ugarit hieß eine Wolke ähnlich, nur ohne das *l* am Ende. Olam ha-Tanach vermutet, dass das Hebräische manche Wörter mit einem solchen *l* verlängert. Weitere Beispiele wären *Karmel*, von *kerem* (כֶּרֶם), „Weinberg“, und *belijaal* in V. 5.
 - *Was heißt „er kam herab“ noch?* *Wa-jered* (וַיֵּרַד) steht auch dort, wo Gott kommt, um zu richten, so beim Turm von Babel (Gen 11,5). Beides gehört hier zusammen: Er rettet David und richtet dessen Feinde (Daʿat Mikra).
 
 **11 „Er bestieg einen Cherub und flog, er erschien auf den Flügeln des Windes.“**
@@ -143,6 +150,7 @@ Die Pfeile sind Blitze. Jetzt erst treffen Sturm und Donner jemanden.
 **16 „Da wurden die Betten des Meeres sichtbar, die Grundfesten der Welt entblößt, durch das Schelten des Ewigen, durch den Atemsturm seiner Nase.“**
 Der Sturm fegt das Wasser weg. Man sieht bis auf den Grund.
 - *Wieso gerade das Meer?* David war in den Fluten am Ertrinken (V. 5). Also muss zuerst das Wasser weichen (Daʿat Mikra).
+- *Was sind „die Betten des Meeres“?* *Afike jam* (אֲפִקֵי יָם) ist alte Dichtersprache. In Ugarit nennt man so die Stelle, an der die Wasser der Tiefe entspringen (Olam ha-Tanach).
 - *Woran soll man denken?* An das Schilfmeer. Dort türmte sich das Wasser „durch den Hauch deiner Nase“, *u-we-ruach appecha* (וּבְרוּחַ אַפֶּיךָ, Ex 15,8). Hier steht *ruach appo* (רוּחַ אַפּוֹ), „der Hauch seiner Nase“. Was Gott damals für ein ganzes Volk tat, tut er jetzt für einen (vgl. Daʿat Mikra).
 - *Was heißt „schelten“?* *Gaara* (hier *be-gaarat*, בְּגַעֲרַת) ist ein lautes Anfahren. Das Meer gehorcht aufs Wort (vgl. Ps 104,7; 106,9). In den Mythen von Ugarit muss Baal gegen den Meergott kämpfen, und auch dort kommt dieses Wort vor (Olam ha-Tanach). In der Bibel hat das Meer keine eigene Macht.
 - *Wie bezieht Ralbag das auf Davids Leben?* Was auf dem Meeresgrund liegt, sieht sonst niemand. So konnte niemand vorhersehen, auf welchen Wegen David König werden würde: dass Schaul und seine Söhne am selben Tag auf dem Gilboa fallen und dass Isch-Boschet sich mit Awner überwirft.
@@ -155,6 +163,7 @@ Nach dem gewaltigen Sturm kommt eine einzige, fast zarte Bewegung: Eine Hand gre
 **18 „Er rettet mich vor meinem starken Feind, vor meinen Hassern, denn sie waren stärker als ich.“**
 David gibt zu, dass er es allein nicht geschafft hätte.
 - *Wer ist der „starke Feind“?* Erst steht die Einzahl, *ojewi* (אֹיְבִי), dann die Mehrzahl, *sonai* (hier *mi-sonai*, מִשֹּׂנְאַי), „meine Hasser“. Vielleicht denkt David bei dem einen an Schaul oder an Goliat (Daʿat Mikra). Das bleibt eine Vermutung.
+- *Ein uraltes Wortpaar:* „Mein Feind“ in der einen Hälfte, „meine Hasser“ in der anderen: So paart auch die Dichtung von Ugarit diese Wörter. Sie ist mindestens zweihundert Jahre älter als David (Olam ha-Tanach). Hebräische Dichter schöpften aus einem gemeinsamen Vorrat.
 - *Wo hört man Channa?* Sie hatte gesagt: „Nicht durch Kraft ist ein Mensch stark“ (1 Sam 2,9). David ist das beste Beispiel (Daʿat Mikra).
 
 **19 „Sie kamen mir entgegen am Tag meines Unglücks, aber der Ewige wurde mir zur Stütze.“**
@@ -212,6 +221,7 @@ Der Satz wiederholt fast wörtlich V. 21. So bekommt der Abschnitt über Davids 
 Aus Davids eigener Erfahrung wird eine Regel: Wie der Mensch, so begegnet ihm Gott. Die Weisen nennen das „Maß für Maß“ (Daʿat Mikra).
 - *Wie klingt das im Hebräischen?* Jedes Mal antwortet Gott mit demselben Wort: *chassid* (חָסִיד) und *titchassad* (תִּתְחַסָּד) für die Treue, *tamim* (תָּמִים) und *tittammam* (תִּתַּמָּם) für das Ungeteilte, *nawar* (נָבָר) und *tittawar* (תִּתָּבָר) für das Reine.
 - *Und beim Verdrehten?* Da bricht das Muster. Der Mensch heißt *ikkesch* (עִקֵּשׁ), „krumm“, bei Gott steht ein anderes Wort, *tittappal* (תִּתַּפָּל), „du windest dich“. Gutes ahmt Gott nach, das Böse nicht. Darum wird er auch nicht „krumm“ genannt (Amos Chacham bei Daʿat Mikra). Alter hält den Wechsel einfach für einen schönen Abschluss der Reihe. In Mosches Lied stehen beide Wörter nebeneinander, *ikkesch u-ftaltol* (עִקֵּשׁ וּפְתַלְתֹּל, Dtn 32,5).
+  - Ein Reim durch Umstellen: Eigentlich müsste das Verb „du windest dich“ *titpattal* (תִּתְפַּתָּל) heißen, und so steht es im Psalm (Ps 18,27). Hier sind die Laute umgestellt, damit es klingt wie *tittammam* und *tittawar* davor (Daʿat Mikra).
 - *Betrügt Gott also die Betrüger?* Gemeint ist: Wer andere mit Tricks hereinlegt, fällt am Ende selbst hinein (vgl. Daʿat Mikra).
 - *Warum ein „Held“?* *Gibbor tamim* (גִּבּוֹר תָּמִים) ist ungewöhnlich. Im Psalm steht nur „Mann“, *gewar* (גְּבַר), und auch die Septuaginta liest hier so. Daʿat Mikra erklärt unseren Text: David meint Krieger, die auch im Kampf aufrichtig bleiben.
 - *Warum verzieh Gott David, aber nicht Schaul?* Diese Frage stellt Ralbag zu „dem Treuen zeigst du dich treu“. Davids Schuld sei größer gewesen. Aber David war im Ganzen aufrichtig, erlag einmal seinem Trieb und sagte sofort: „Ich habe gesündigt“ (12,13). Schaul widersprach dem Propheten erst (1 Sam 15,20). Nicht die Größe der Sünde entscheidet für Ralbag, sondern was ein Mensch danach tut.
@@ -227,6 +237,7 @@ Bisher sprach David von einzelnen Menschen, jetzt vom Volk.
 **29 „Denn du bist meine Leuchte, Ewiger. Der Ewige macht meine Finsternis hell.“**
 Eine kleine Öllampe aus Ton in einer dunklen Nacht: Das ist Gott für David.
 - *Wer ist hier eigentlich die Lampe?* Kurz zuvor hatten Davids Männer *ihn* so genannt. Er soll nicht mehr in den Kampf ziehen, damit „die Leuchte Israels“, *ner Jisrael* (נֵר יִשְׂרָאֵל), nicht erlischt (21,17). David gibt das Wort weiter: „*Du* bist meine Leuchte“, *neri* (נֵירִי). Für Daʿat Mikra spannt sich hier ein Bogen über das ganze Buch: Am Anfang brennt in Schilo „die Leuchte Gottes“, *ner Elohim* (נֵר אֱלֹהִים, 1 Sam 3,3). Von ihr hat die Leuchte Israels ihr Licht.
+- *Warum die ungewöhnliche Form* neri *(נֵירִי)?* E. Z. Melamed (bei Daʿat Mikra) hört darin „mein Lämpchen“. David habe die kleine Form aus Bescheidenheit gewählt.
 - *Welche Finsternis?* Die Not. Der Midrasch denkt an eine bestimmte Nacht: David verfolgte die Amalekiter, die Ziklag überfallen hatten, zwei Nächte und einen Tag lang, und Gott leuchtete ihm mit Blitzen (Wajikra Rabba 21,3 zu 1 Sam 30,17).
 - *Was ist im Psalm anders?* Dort ist Gott nicht selbst die Lampe, sondern er zündet sie an: „Du lässt meine Leuchte strahlen“, *tair* (תָּאִיר, Ps 18,29). Für Bazak ist das eine Ergänzung, die den Satz klarer macht.
 
@@ -259,6 +270,7 @@ Nun kommen die Siege. Zuerst sagt David, wer ihn dafür ausgerüstet hat.
 Schnelle Beine waren im Krieg lebenswichtig, zum Angreifen und zum Fliehen.
 - *Warum Hirschkühe?* *Ajjalot* (hier *ka-ajjalot*, כָּאַיָּלוֹת) laufen leicht und finden auch auf Felsen Halt. Von Asael heißt es, er war „schnell wie eine Gazelle auf dem Feld“ (2,18; Daʿat Mikra).
 - *Welche Höhen?* *Bamotai* (בָּמוֹתַי).
+  - „Meine“ Höhen? Die Endung *-ai* bedeutet sonst „meine“. Alter hält sie hier für eine alte Mehrzahlform der Dichter. Dann heißt es einfach „auf die Höhen“.
   - Die Hügel, von denen aus man eine Schlacht beherrscht: So Daʿat Mikra.
   - Die eroberte Mauer: So Alter. In V. 30 rannte David gegen sie an, jetzt steht er oben.
   - Vorbild ist Mosches Lied: Gott lässt Israel „über die Höhen der Erde“ fahren (Dtn 32,13; Daʿat Mikra).
@@ -273,6 +285,7 @@ Gott als Trainer: David musste üben und kämpfen. Dass er es konnte, nennt er e
 
 **36 „Du gabst mir den Schild deiner Rettung, und dein Zuruf macht mich groß.“**
 Mitten im Kampf ist Gott so nah, dass David ihn wieder mit „du“ anredet.
+- *Wer hält diesen Schild?* Neben einem Bogenschützen stand gewöhnlich ein Mann, der ihn mit dem Schild deckte. Daʿat Mikra hört das hier mit: Eben spannte David den Bogen (V. 35), und nun steht Gott gleichsam als Schildträger neben ihm. Aus Ehrfurcht spricht David es nicht aus. Er sagt nur, von wem er den Schild hat.
 - *Was heißt* wa-anotcha (וַעֲנֹתְךָ)*?* Auch darüber rätseln die Ausleger.
   - Dein Zuruf: So Daʿat Mikra und als Möglichkeit Bazak. In Ex 32,18 ist *anot* (עֲנוֹת) das Geschrei der Sieger. Gott feuert David an, wie Kämpfer einander Mut machen.
   - Dein Schlachtruf: So Alter, ausdrücklich als Vermutung. David ruft Gottes Namen, und das macht seine kleine Schar so stark wie eine große.
@@ -296,6 +309,7 @@ Die Sprache wird hart. Es ist ein altes Kriegslied, und es verschweigt nicht, wa
 David wechselt ständig zwischen „ich“ und „du“. *Ich* jagte ihnen nach, aber *du* hast mich gegürtet.
 - *Was hat ein Gürtel mit Kraft zu tun?* Der Krieger band sein Gewand hoch und steckte die Waffen in den Gürtel (Daʿat Mikra). „Mit Kraft gegürtet“ hatte schon Channa gesagt, aber von den Schwachen: *aseru chajil* (אָזְרוּ חָיִל, 1 Sam 2,4). David zählt sich zu ihnen. Die Form *wa-tasreni* (וַתַּזְרֵנִי) ist verkürzt. Der Psalm und die Qumran-Rolle 4Q51 schreiben das Wort aus.
 - *Was heißt „den Nacken geben“?* Die Feinde drehen sich um und fliehen, man sieht nur noch ihren Nacken, *oref* (עֹרֶף). Jaakow hatte es Davids Stammvater versprochen: „Deine Hand liegt am Nacken deiner Feinde“ (Gen 49,8; Daʿat Mikra).
+- *Fehlen hier Buchstaben?* „Du gabst“ heißt sonst *natatta* (נָתַתָּה), so auch im Psalm (Ps 18,41). Hier steht nur *tatta* (תַּתָּה), eine seltene Kurzform (Olam ha-Tanach). In *wa-tasreni*, „du gürtest mich“, fehlt ein stummes *Alef*. Das kommt im Buch Schmuel öfter vor, etwa in 19,14 und 20,9 (Daʿat Mikra mit E. Z. Melamed).
 - *Redeten nicht alle Könige so?* Alle Könige des alten Orients schrieben ihre Siege einem Gott zu (Olam ha-Tanach). Ägyptische Bilder zeigen, wie Pharao Ramses II. selbst eine Gruppe Gefangener niederschlägt. Er galt als Gott auf Erden. In Davids Lied ist der König ein Mensch, der Kraft bekommt. Vom Heer spricht das Lied allerdings nicht, der König scheint ganz allein zu kämpfen. Auch das ist die Sprache solcher Königslieder (Olam ha-Tanach).
 
 **42 „Sie blicken umher, aber keiner hilft, zum Ewigen, aber er antwortet ihnen nicht.“**

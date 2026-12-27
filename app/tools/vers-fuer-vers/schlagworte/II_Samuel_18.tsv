@@ -39,6 +39,7 @@ ac8404898d	text
 3c8c305898	
 e445c4de8b	aufbau
 7f63164d92	ethik
+ffe65494d1	
 5a348a8d0e	
 3137bd1032	sprache
 f6078b3a55	sprache
@@ -58,6 +59,7 @@ b49f66de39	aufbau,sprache
 6de10a964a	ort,halacha
 73d877adb2	sprache
 7a0cb26d43	ort
+8b22a64bde	ort
 94f2d42d2a	krieg,ort
 a84f0f661b	aufbau
 017da9089c	krieg
@@ -66,8 +68,10 @@ b4868de821	sprache
 37f1c1ca70	sprache,ort
 78ceb82bf9	ort
 96efe88d9f	midrasch,ort
+9382bbeb68	ort
 f0b6f047d2	wunder,aufbau
 8ad6e96fb4	aufbau
+9fbcc7f6b9	text,sprache
 583ab52f28	
 a128188610	
 71270c0977	sprache,ethik
@@ -88,6 +92,10 @@ a68be2e15a	krieg
 45d2db143c	hist,sprache,text
 ff853e014a	
 954beea5b3	person,ethik
+b80392c4ea	aufbau
+63a94817ab	text
+ac98763d64	
+10eb3fb329	
 90aeec55f6	aufbau,ethik
 0212797752	text
 b534a12775	
@@ -99,6 +107,7 @@ b5660ef328	ethik,person
 ef5898dfde	sprache
 4f4b9ee5da	sprache
 7999f7b93b	sprache
+344e038e0e	sprache
 67101da8a6	text
 768036a103	sprache
 35d8e44d8c	sprache
@@ -130,7 +139,9 @@ b2bc65732c	aufbau
 f30e3a4bbb	tradition,midrasch
 af79221d17	sprache,arch
 f184d39375	ort
+7153b83dc0	ort
 7f26c22442	arch,hist
+68da98c6c2	arch
 9dbee4792c	aufbau
 82bc0ab538	
 b28d42d366	person
@@ -164,6 +175,7 @@ d01e5fa9a3	person
 66084f69ff	arch
 f9c3e717a9	person,aufbau
 176f6a06ad	aufbau,ethik
+020fd7e0d4	person
 8e985c5090	aufbau
 0f9cceaf23	
 a2cea8d62f	krieg
@@ -172,6 +184,7 @@ a2cea8d62f	krieg
 59713b9c64	
 98c24d2802	person
 7bd54e3145	aufbau
+e37cd8a395	aufbau
 496f05edd7	sprache
 cb9b564470	
 c334661ab0	aufbau,sprache
@@ -182,6 +195,8 @@ e665a9303f
 8bfc2c4832	sprache
 3f4fb433ee	sprache,aufbau
 ae43ab6ebb	person
+7782d6a17b	
+efc03e2112	arch,orient
 68206d0147	person,ethik
 8525c74123	
 f142068bd8	

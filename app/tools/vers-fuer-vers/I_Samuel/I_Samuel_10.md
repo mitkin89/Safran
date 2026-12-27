@@ -42,6 +42,7 @@ Das ist das erste Zeichen.
   - Damit er es glauben kann: So Ralbag. Am stärksten wirkt das dritte Zeichen. Schaul, der nie mit Prophetie zu tun hatte, wird selbst zum Propheten.
   - Als Unterricht: So Bazak. Die Zeichen sollen ihn stärken, aber vor allem etwas lehren. Kein Naturgesetz wird dabei verletzt. Wunderbar ist nur, dass Schmuel alles vorher weiß.
   - Damit klar ist, wer führt: So Alter nach Robert Polzin. Schmuel kennt jeden Schritt im Voraus und schreibt jeden Schritt vor. Damit hält er den neuen König fest an der Hand, ja, er macht ihn zu seiner Marionette.
+- *Ist ein Zeichen ohne Wunder weniger wert?* Bazak verweist auf einen Streit im Talmud (Schabbat 53b). Einem armen Witwer wuchsen Brüste, so dass er sein Kind selbst stillen konnte. Rav Josef staunte: Was für ein großer Mann, für den so ein Wunder geschieht! Abaje hielt dagegen: Wie gering muss einer sein, dass für ihn die Ordnung der Schöpfung geändert werden musste! Für Abaje ist es also gerade kein Mangel, wenn alles auf natürlichem Weg geschieht.
 - *Wie steigern sich die drei Zeichen?*
   - In der Zahl: erst zwei Männer, dann drei, dann eine ganze Gruppe mit vier Instrumenten (Daʿat Mikra, Bazak).
   - Im Rang: erst einfache Leute, dann Pilger mit Opfergaben, dann Propheten (Bazak).
@@ -104,6 +105,7 @@ Das dritte Zeichen ist das wichtigste. Nur bei ihm erzählt das Buch später, wi
   - Freude öffnet: Gottes Gegenwart ruht nicht auf einem traurigen Menschen, sagt der Talmud, sondern auf einem, der sich an einem Gebot freut (Schabbat 30b, bei Daʿat Mikra). Als Beleg nennt er Elischa. Der ließ einen Musiker spielen, und dann kam Gottes Hand über ihn (2 Kön 3,15).
   - Musik hebt die Seele: So Bazak. Prophetie fällt nicht vom Himmel, man bereitet sich vor.
   - Musik kann aufwühlen oder beruhigen: So Olam ha-Tanach. Pauke und Flöte treiben die Gruppe an. Davids Leier wird Schaul später beruhigen (16,16.23).
+  - Ein Weg für spätere Mystiker: Im 13. Jh. lehrte Awraham Abulafia, wie man sich auf prophetische Erfahrung vorbereitet. Musik gehörte für ihn und seine Schule fest zu diesen Übungen. Als Beleg führten sie unseren Vers und Elischa an (Olam ha-Tanach).
 - *Welche Instrumente sind es?*
   - *Newel* (נֵבֶל): ein Saiteninstrument, größer und lauter als die Leier. Dasselbe Wort bedeutet in V. 3 einen Weinschlauch. Alter hört darin eine Brücke: Das eine Zeichen führt klanglich zum nächsten.
   - *Tof* (תֹּף): eine Handpauke. Sie gibt den Takt.
@@ -130,6 +132,9 @@ Das dritte Zeichen ist das wichtigste. Nur bei ihm erzählt das Buch später, wi
   - Kämpfen: So Olam ha-Tanach. Der Ausdruck passt zu Kraft und Krieg. Radak denkt an den Krieg gegen Nachasch (bei Daʿat Mikra). Dort handelt Schaul wirklich, ohne erst zu fragen (11,6–7).
   - Sich als König ausstatten: So das Targum, „bereite dir königliche Geräte“ (bei Daʿat Mikra).
 - *Was heißt „Gott ist mit dir“?* *Ha-Elohim immach* (הָאֱלֹהִים עִמָּךְ): Das ist eine der größten Zusagen der Bibel. Jizchak, Jaakow, Mosche, Jehoschua und Gidon bekamen sie (Gen 26,3; 28,15; Ex 3,12; Jos 1,5; Ri 6,16; Daʿat Mikra).
+- *Läuft eine Berufung immer gleich ab?* Forscher vergleichen Mosche (Ex 3,10–12), Gidon (Ri 6,14–17), Schaul und Jirmejahu (Jer 1,5–10). Jedes Mal folgen aufeinander: der Auftrag, der Einwand („Ich bin zu gering“), die Ermutigung und meist ein Zeichen.
+  - Kein starres Schema: Das betont Olam ha-Tanach. Der Erzähler könnte Schaul bewusst neben Mosche und Gidon gestellt haben, damit wir ihn mit Sympathie sehen.
+  - Ein Unterschied bleibt: Zu Mosche und Gidon spricht Gott selbst. Schaul erfährt alles nur durch Schmuel (Olam ha-Tanach).
 - *Wo steht der Satz noch einmal?* Bei David. Er will Gott ein Haus bauen, und der Prophet Natan antwortet: Tu alles, was in deinem Herzen ist, „denn der Ewige ist mit dir“, *ki Adonai immach* (כִּי יְהוָה עִמָּךְ, 2 Sam 7,3). Leibtag sieht darin die Regel für jeden König Israels: Er soll selbst handeln, solange Gott mit ihm ist. In derselben Nacht muss Natan sich korrigieren. Auch ein Prophet weiß nicht von allein, was Gott will.
 
 **8 „Und geh vor mir hinunter nach Gilgal. Ich komme zu dir hinab, um Brandopfer darzubringen und Friedensopfer zu schlachten. Sieben Tage sollst du warten, bis ich zu dir komme und dir mitteile, was du tun sollst.“**
@@ -139,6 +144,7 @@ Der Vers wirkt hier wie ein Fremdkörper. Man versteht ihn erst in Kap. 13. Dort
   - Es ist Teil eines geheimen Plans: So Olam ha-Tanach und ähnlich Bazak (zu Kap. 13). Schmuel hatte Schaul auf dem Dach den Aufstand gegen die Philister erklärt. In Gilgal, unten im Jordantal, sollte er beginnen.
   - Die sieben Tage zählen erst ab der Feier in Gilgal: So Radak. Nach der Erneuerung des Königtums (11,14–15) sei Schmuel weggegangen, und von da an sollte Schaul sieben Tage warten.
   - Es bleibt eine Spannung: Alter hält zwei Erklärungen für möglich. Entweder ging es um ein späteres Treffen ohne festes Datum, oder andere Ereignisse haben sich dazwischengeschoben.
+  - Hat Schmuel sich geirrt? Polzin (bei Alter) sieht in dem Satz auch ein Versagen des Propheten, weil lange nicht eintritt, was er ankündigt. Dagegen spricht: V. 8 ist ein Auftrag und keine Vorhersage. Von den Zeichen selbst sagt V. 9, dass sie alle eintrafen.
 - *Warum sagt Schmuel das so früh?* Weil daran alles hängt. Radak nennt es das erste Gebot, das Schaul bekommt. Hält er es, bleibt ihm das Königtum. Hält er es nicht, verliert er es (bei Bazak und Daʿat Mikra). Schaul war also gewarnt, lange bevor es schwierig wurde.
 - *Widerspricht das nicht V. 7?* Eben noch hieß es: Tu, was du willst. Nun heißt es: Warte, bis ich dir sage, was du tun sollst.
   - Regel und Ausnahme: So Leibtag. Ein König entscheidet selbst, und das soll er auch. Nur ein einziges Mal soll er die Hände stillhalten.
@@ -156,6 +162,7 @@ Der Vers wirkt hier wie ein Fremdkörper. Man versteht ihn erst in Kap. 13. Dort
 - *Was ist ein „anderes Herz“?* *Lew acher* (לֵב אַחֵר). Das Herz steht in der Bibel für den ganzen inneren Menschen. Raschi denkt an den Mut eines Königs (bei Daʿat Mikra).
 - *Warum „die Schulter wenden“?* Diese Wendung, *ke-hafnoto schichmo* (כְּהַפְנֹתוֹ שִׁכְמוֹ), gibt es nur hier. Das Wort „Schulter“, *schechem* (שְׁכֶם), erinnert an Schauls Größe. „Von der Schulter an“, *mi-schichmo* (מִשִּׁכְמוֹ), überragt er alle (9,2; 10,23; Daʿat Mikra, Alter).
 - *Warum hört man nichts mehr von den ersten beiden Zeichen?* Der Vers sagt nur, dass alles eintraf. Ausführlich wird bloß das dritte erzählt, weil es Schaul im Innersten verändert (Bazak). Außerdem erklärt es, woher das Sprichwort in V. 12 kommt (Daʿat Mikra).
+  - Traf wirklich alles ein? Alter lässt es offen: Der Erzähler könne abkürzen, oder es blieb doch etwas aus. Der Wortlaut spricht für das Erste. Es kamen „alle diese Zeichen“, *kol ha-otot ha-elle* (כָּל־הָאֹתוֹת הָאֵלֶּה).
 
 **10 Als sie nach Giwa kommen, kommt ihm eine Gruppe von Propheten entgegen. Der Geist Gottes ergreift ihn, und mitten unter ihnen gerät er in prophetische Begeisterung.**
 - *Gab es so etwas auch anderswo?* Olam ha-Tanach nennt zwei Beispiele.
@@ -178,6 +185,7 @@ Der Vers wirkt hier wie ein Fremdkörper. Man versteht ihn erst in Kap. 13. Dort
   - Leute ohne Namen: So Alter. Schaul stammt aus einem angesehenen Haus. Von diesen Verzückten weiß man nicht einmal, wer der Vater ist. Was sucht einer wie er bei ihnen?
   - Eine Lesart: Septuaginta und Peschitta haben „Wer ist *sein* Vater?“. Dann bezieht sich die Frage auf Schaul selbst.
 - *Wann benutzte man das Sprichwort?* Wenn jemand plötzlich aufsteigt, den man gering geschätzt hat (Radak, bei Daʿat Mikra). Oder allgemeiner, wenn jemand auftaucht, wo er gar nicht hinpasst. Alter vergleicht den Elefanten im Porzellanladen (im Englischen ist es ein Stier).
+- *Eine Kleinigkeit zur Grammatik:* Wörtlich heißt es: „darum wurde *sie* zum Sprichwort“, *hajeta le-maschal* (הָיְתָה לְמָשָׁל). Das Hebräische hat kein „es“ und nimmt dafür gern die weibliche Form. S. D. Luzzatto (bei Daʿat Mikra) sieht darin aramäischen Einfluss, denn dort ist das Wort für „Sache“ weiblich. Genauso sagt Nachasch „unter *dieser* Bedingung“, *be-sot* (בְּזֹאת, 11,2).
 - *Warum erzählt das Buch später eine zweite Herkunft?* In 19,23–24 gerät Schaul noch einmal unter Propheten. Er verfolgt David und liegt am Ende einen Tag und eine Nacht entkleidet am Boden. Wieder heißt es: „Ist auch Schaul unter den Propheten?“, *ha-gam Schaul ba-newiim* (הֲגַם שָׁאוּל בַּנְּבִיאִים).
   - Zweimal derselbe Satz, zweimal ein anderer Sinn: So Bazak. Am Anfang heißt er: Sogar Schaul hat es geschafft! Am Ende heißt er: Ist der König jetzt einer von denen, die toben und doch nichts empfangen?
   - Ein Rahmen um sein Leben: So Alter. Hier kommt mit dem Geist das Königtum, dort zieht ihn der Geist aus. Die Wiederholung ist kein Versehen, sie ist gewollt.
@@ -212,6 +220,10 @@ Jetzt wird öffentlich, was bisher geheim war.
   - Zum Beten und Opfern: Dort war damals ein Altar (Radak bei Bazak; Daʿat Mikra).
   - Damit sie sich erinnern: So Bazak. In Mizpa war das Volk umgekehrt, und Gott hatte ohne jeden König die Philister geschlagen (7,5–11). Vielleicht wollte Schmuel sagen: Nicht ein König entscheidet über euer Schicksal.
   - Damit etwas heilt: So Leibtag. In Mizpa hatte sich Israel gegen Binjamin versammelt und den Stamm beinahe ausgelöscht (Ri 20–21). Nun bekommt am selben Ort ein Mann aus Binjamin die Krone.
+- *Wie konnte man unter den Augen der Philister einen König wählen?* Ihre Posten standen mitten in Binjamin (V. 5), und bisher war alles streng geheim.
+  - Mit ihrer Erlaubnis: Das ist eine Vermutung, die Olam ha-Tanach erwähnt. Die Philister hätten einen König geduldet, der ihnen untersteht.
+  - Als Kopf eines Aufstands im Verborgenen: Diese zweite Möglichkeit nennt M. Garsiel neben der ersten (bei Alter zu 12,12).
+  - Der Text selbst schweigt dazu. Ausdrücklich horchen die Philister erst auf, als Jonatan ihren Statthalter erschlägt (13,3).
 
 **18 Er sagt zu den Israeliten: „So spricht der Ewige, der Gott Israels: Ich habe Israel aus Ägypten heraufgeführt und euch aus der Hand Ägyptens gerettet und aus der Hand aller Königreiche, die euch bedrängten.“**
 - *Woher kennt man diese Worte?* Fast genauso sprach ein Prophet zur Zeit Gidons (Ri 6,8–10). Dort ging es um Götzendienst.

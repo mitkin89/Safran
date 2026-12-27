@@ -34,6 +34,8 @@ David war zuletzt im Wald von Cheret in Jehuda (22,5; Daʿat Mikra). Die Nachric
 - *Ist nicht klar, dass man Bedrängten hilft?* Das fragt auch der Talmud (Eruvin 45a). Ob es erlaubt sei, hätte David beim Gericht Schmuels in Rama erfahren. Er wollte wissen, ob es gelingt. Darum lautet die Antwort: „Schlag sie und rette!“
 - *Hat Schaul auch gefragt?* In der Schlacht bei Michmas rief er den Priester, brach die Befragung aber ab, als es eilte (14,18–19). David fragt wieder und wieder. Auch darin unterscheiden sich für Bazak die beiden Männer (ähnlich Olam ha-Tanach zu V. 9–12). Weitere Fragen Davids stehen in 30,8; 2 Sam 2,1; 2 Sam 5,19.23.
 - *Klingt „diese Philister“ abfällig?* Ja, *ha-pelischtim ha-elle* (הַפְּלִשְׁתִּים הָאֵלֶּה) hören Daʿat Mikra und Olam ha-Tanach so. Ebenso spotteten einst einige über Schaul: „Was wird *der da* uns helfen?“, *se* (זֶה, 10,27).
+- *Zwei Arten zu schlagen?* Im Hebräischen steht „schlagen“ hier mit *ba-*, *we-hikketi ba-pelischtim* (וְהִכֵּיתִי בַּפְּלִשְׁתִּים). Manche unterscheiden: Mit *ba-* heiße es, dem Gegner schwere Verluste zuzufügen, mit *et* (אֶת), ihn zu besiegen. Daʿat Mikra führt das an, versteht *ba-* aber selbst nur als Zeichen dafür, wer geschlagen wird.
+- *Wozu die Lücken im Text?* In V. 2 und V. 11 lässt die überlieferte Schreibweise mitten im Vers einen freien Raum. Er trennt Davids Frage von Gottes Antwort (Daʿat Mikra zu V. 11).
 - *Welches Wort zählt am meisten?* „Rette“, *we-hoschata* (וְהוֹשַׁעְתָּ). In V. 5 ist es geschehen: *wa-joscha* (וַיֹּשַׁע). Dazu war Schaul gesalbt worden, *we-hoschia* (וְהוֹשִׁיעַ, 9,16). Bazak betont: Dass Schaul gerettet habe, sagt der Bericht selbst nirgends, auch nicht nach seinen Siegen (siehe zu 14,47).
 
 **3 Davids Männer sagen zu ihm: „Sieh, wir haben schon hier in Jehuda Angst. Und da sollen wir nach Keïla gehen, gegen die Schlachtreihen der Philister?“**
@@ -86,6 +88,7 @@ Schaul hört nicht, dass eine Stadt gerettet wurde. Er hört nur, dass David in 
   - Gott hat ihm die Einsicht genommen: So Ralbag. Wäre David klug gewesen, dann wäre er nicht in eine Stadt mit Mauern gegangen.
   - In der Septuaginta steht einfach: Gott hat ihn in meine Hände „verkauft“. Targum und Peschitta sagen „übergeben“.
 - *Was ist an den Toren so schlimm?* *Delatajim u-wariach* (דְּלָתַיִם וּבְרִיחַ) sind zwei Torflügel und ein Balken, der sie von innen sperrt. Das schützt gegen Feinde. Bei einer Belagerung kommt aber auch niemand hinaus (Daʿat Mikra). Vielleicht fürchtete Schaul zugleich, David könne Keïla zu seiner Hauptstadt machen (Daʿat Mikra).
+- *Wollte David in Keïla bleiben?* Olam ha-Tanach nimmt es an. Er war die Verstecke in den Höhlen leid, und eine feste Stadt hätte der Mittelpunkt seiner Macht werden können. Außerdem gewann er die Menschen der Gegend für sich, wenn er sie vor den Philistern schützte. Die Antwort in V. 12 machte diesen Plan zunichte.
 
 **8 Schaul ruft das ganze Volk zum Krieg auf: Sie sollen nach Keïla hinabziehen und David und seine Männer belagern.**
 Das ganze Volk zieht aus, und der Gegner sind etwa sechshundert Israeliten (V. 13).
@@ -134,13 +137,18 @@ David kämpft nicht gegen Schaul und straft auch die Stadt nicht. Er geht.
 Hier steht die Antwort auf Schauls Jubel in V. 7. „Gott hat ihn mir in die Hand gegeben“, hatte er gesagt, *be-jadi* (בְּיָדִי). Der Erzähler sagt: Gott gab ihn nicht in seine Hand, *be-jado* (בְּיָדוֹ).
 - *Wer schützt hier wen?* Daʿat Mikra erinnert an Jaakow. Er sagt von Lawan, der ihn betrog: „Gott ließ nicht zu, dass er mir Böses tat“, *we-lo netano Elohim* (וְלֹא־נְתָנוֹ אֱלֹהִים, Gen 31,7). Bei David stehen fast dieselben Worte.
 - *Was sind Bergfesten?* *Mezadot* (מְצָדוֹת) sind meist keine gebauten Burgen, sondern steile Felsen, die von Natur aus schützen (Daʿat Mikra, Alter). Olam ha-Tanach beschreibt die Tafelberge der Wüste Juda, oben flach und ringsum schroff. Von ihnen überblickten Hirten Wege und Wasserstellen. Der bekannteste ist Masada.
+- *Mezad oder Mezuda?* Olam ha-Tanach vermutet einen Unterschied: *mezad* (בַּמְצָד, 1 Chr 11,7) sei die kleinere Anlage, *mezuda* (בַּמְּצוּדָה, 22,4) der große Stützpunkt. Streng gilt das nicht, denn die Burg in Jerusalem heißt einmal so und einmal so (1 Chr 11,7; 2 Sam 5,9).
+  - Wo lag Davids Hauptstützpunkt (24,23)? Ein Autor in Olam ha-Tanach schlägt Masada vor: Der Fels ist steil und einsam, am Weg nach Moab gelegen und hat Wasser. Auch einige Scherben aus der Eisenzeit fand man dort.
+  - Was spricht dagegen? In 22,5 wird David aus der Bergfestung „in das Land Jehuda“ geschickt. Masada liegt aber schon in Jehuda. So ein anderer Autor desselben Werkes (siehe zu 22,4).
 - *War David dort allein?* Nein. Nach 1 Chr 12,9 stießen Krieger aus dem Stamm Gad in der Wüste zu ihm, nach 1 Chr 12,17 auch Männer aus Binjamin und Jehuda (Daʿat Mikra, Olam ha-Tanach). Sogar aus Schauls eigenem Stamm kamen also Leute.
 - *Wo war David nun: hier oder dort?* Er wechselte zwischen den Orten. Oder er teilte seine Männer auf mehrere Plätze auf (beides Daʿat Mikra).
 - *Was für eine Wüste ist das?* *Midbar* (מִדְבָּר) meint Weideland, auf dem man nicht säen kann. Nach dem Regen finden Schafe dort Futter. Die „Wüste Sif“ ist also das Weidegebiet der Stadt Sif, und die lag etwa sechs Kilometer südöstlich von Hebron (Daʿat Mikra). Zu ihrem Namen auf Krughenkeln siehe zu Jos 15,55.
+  - Rechawam baute Sif später zu einer Festung im Süden seines Reiches aus (2 Chr 11,8; Daʿat Mikra).
 
 **15 David sieht, dass Schaul ausgezogen ist, um ihm das Leben zu nehmen. David ist in der Wüste Sif, in Chorscha.**
 - *Ein Wald in der Wüste?* Was *chorscha* bedeutet, ist umstritten. Das Wort steht viermal in diesem Kapitel (V. 15.16.18.19), hier als *ba-chorscha* (בַּחֹרְשָׁה).
   - Ein Wald: So Alter und Ralbag, auch Radak hält es für möglich. Man vergleicht *choresch* (וְחֹרֶשׁ, Ez 31,3). Ralbag fragt, warum David sich noch verstecken musste, wo doch niemand durch diese Wüste zog. Er wollte ganz sichergehen.
+  - Ein Vergleich: König Jotam baute „in den Wäldern“, *u-we-choraschim* (וּבֶחֳרָשִׁים), Burgen und Türme (2 Chr 27,4; bei Daʿat Mikra und Olam ha-Tanach).
   - Ein Ortsname: So Olam ha-Tanach, und Daʿat Mikra hält es für möglich. Der Artikel spricht nicht dagegen, denn auch Ortsnamen können ihn haben. Vielleicht ist es der Wald von Cheret (22,5) in anderer Aussprache (Olam ha-Tanach; Daʿat Mikra führt es als Meinung anderer an).
   - Ein Versteck: So eine weitere Deutung bei Daʿat Mikra, gestützt auf das Arabische.
   - Ein bewaldeter Berg: Das führt Olam ha-Tanach als Meinung anderer an. Sie vergleichen ein ähnliches Wort im Akkadischen, der Sprache Babyloniens.
@@ -164,6 +172,7 @@ Schaul sucht David die ganze Zeit und findet ihn nicht. Sein Sohn weiß, wohin e
 Der Thronerbe sagt zum Flüchtling: Du wirst König. So offen hat es Jonatan noch nie ausgesprochen (Daʿat Mikra).
 - *Welches Wort greift er auf?* Jonatan hat David die Hand gestärkt, *jado* (יָדוֹ, V. 16). Nun sagt er: Die Hand meines Vaters, *jad Schaul* (יַד שָׁאוּל), findet dich nicht (Alter, Daʿat Mikra).
 - *Was ist ein „Zweiter“?* *Mischne* (לְמִשְׁנֶה) ist der höchste Mann nach dem König. Dieses Amt gab es später in Jehuda (2 Chr 28,7), und Mordechai hatte es in Persien (Est 10,3; Daʿat Mikra). Nach Radak, dem Daʿat Mikra folgt, ist der Satz eine Bitte: Lass mich dann der Zweite sein.
+  - Dasselbe Wort bei Josef und im Tempel: Josef fährt im „zweiten Wagen“, *mirkewet ha-mischne* (בְּמִרְכֶּבֶת הַמִּשְׁנֶה, Gen 41,43). Der Stellvertreter des obersten Priesters heißt *kohen mischne* (כֹּהֵן מִשְׁנֶה, 2 Kön 25,18; beides bei Daʿat Mikra).
 - *Ist das edel oder blauäugig?*
   - Beides: So Alter. Jonatan ist treu und wagt viel. Er stellt sich aber vor, er könne friedlich neben dem Mann regieren, der seine Familie ablöst.
   - Es wäre die beste Lösung gewesen: So Bazak und Leibtag. Die Häuser Schauls und Davids hätten zusammen regiert, Binjamin und Jehuda, Rachels und Leas Nachkommen. Leibtag sieht diese Möglichkeit mehrmals aufscheinen und jedes Mal verloren gehen, auch bei Michal, die kinderlos blieb (2 Sam 6,23).
@@ -175,6 +184,7 @@ Der Thronerbe sagt zum Flüchtling: Du wirst König. So offen hat es Jonatan noc
 **18 Die beiden schließen einen Bund vor dem Ewigen. David bleibt in Chorscha, und Jonatan geht nach Hause.**
 Es ist ihr letztes Treffen.
 - *Schon wieder ein Bund?* Es ist der dritte (nach 18,3 und 20,16). Der erste galt der Freundschaft, der zweite ihren Familien. Jetzt führt David einige hundert Mann, und Jonatan erkennt ihn als künftigen König an (Daʿat Mikra). Zu dieser Steigerung siehe zu 20,16.
+  - Nur eine Doppelung? Manche halten den Besuch für eine zweite Fassung der früheren Abschiede. Alter findet ihn an dieser Stelle einleuchtend. Damals warnte Jonatan den Freund vor dem Vater. Jetzt sucht er den Gejagten auf, bringt sich selbst in Gefahr und sagt zum ersten Mal, dass er der Zweite nach ihm sein will.
 - *Was heißt „vor dem Ewigen“?* Gott ist Zeuge zwischen ihnen. Oder sie schlossen den Bund vor dem Efod, den Ewjatar bei sich hatte (Radak, bei Daʿat Mikra).
 - *Warum geht Jonatan nicht mit?* „David blieb“, *wa-jeschew* (וַיֵּשֶׁב), und Jonatan „ging“, *halach* (הָלַךְ). Auch in 20,42–21,1 endete ihr Abschied so. Bazak sieht darin Jonatans Tragik. Er liebt David und verlässt doch den Vater nicht. Vorwerfen könne man ihm das nicht. Es kostet ihn aber die Zukunft, von der er spricht. Er fällt neben Schaul auf dem Gilboa (31,2).
 - *Wie sehr vertraut David ihm?* Ganz: So Ralbag. Der Sohn seines Verfolgers kennt nun das Versteck, und David bleibt trotzdem dort.
@@ -187,6 +197,7 @@ Eben hat Schauls Sohn zu David gehalten. Nun verraten ihn Männer aus Davids eig
   - Wegen einer Belohnung: Auch das hält Alter für möglich.
   - Aus Dankbarkeit: So Olam ha-Tanach. Schaul hatte den Süden von den Amalekitern befreit.
   - Weil David ihnen lästig war: So ebenfalls Olam ha-Tanach. Um seine Männer zu ernähren, ließ er sich von den Bewohnern dafür bezahlen, dass er ihre Herden schützte. Wie das ankam, zeigt die Geschichte von Nawal (Kap. 25).
+  - Weil sie selbst das Sagen haben wollten: Auch das vermutet Olam ha-Tanach. Sif gehörte zu den Nachkommen Kalews (1 Chr 2,42), der führenden Sippe in Jehuda. Und nun machte sich in ihrem Gebiet eine fremde Truppe breit.
   - Weil sie dem König treu waren: So Daʿat Mikra. Die Stämme waren eben nicht säuberlich geteilt: Auch aus Binjamin hielten manche zu David. In seiner Einleitung zählt er die Sifiter allerdings zu denen, die andere mit böser Zunge verraten.
 - *Hat man die beiden Verratsgeschichten schon früher nebeneinandergestellt?* Ja, ein Midrasch findet Keïla und Sif in einem einzigen Psalmvers wieder. Dort ist von Menschen die Rede, deren Zähne Spieß und Pfeile sind und deren Zunge ein scharfes Schwert ist (Ps 57,5). Die einen seien die Leute von Keïla, die anderen die Sifiter (Midrasch Tehillim zu Ps 7, bei Daʿat Mikra).
 - *Waren es alle aus Sif?* Im Hebräischen steht *Sifim* (זִפִים) ohne Artikel, also „Leute aus Sif“. Alter und Bazak schließen daraus, dass es nur eine Gruppe war. Andere waren vielleicht nicht einverstanden (Bazak). Daʿat Mikra versteht das Wort trotzdem als „die Sifiter“. In 26,1 steht der Artikel, *ha-Sifim* (הַזִּפִים).
@@ -219,6 +230,7 @@ Schaul redet wie jemand, der oft genug zu spät gekommen ist.
   - David selbst: So Radak (bei Bazak und Daʿat Mikra). Als David noch am Hof war, hatte Schaul ihn gefragt, wie er die Philister immer wieder besiege. Mit List, war die Antwort.
   - Schauls eigenes Herz: So eine Deutung Ralbags. Er meint: „Mein Gefühl sagt mir, dass er listig ist.“
 - *Ist „listig“ ein Lob oder ein Tadel?* *Arom jaarim* (עָרוֹם יַעְרִם) kann „schlau“ und „umsichtig“ heißen. In den Sprüchen ist es oft ein Lob (Spr 14,8). Heute hier, morgen dort: So blieb David am Leben (Daʿat Mikra).
+- *Warum zweimal dasselbe Wort?* In *arom jaarim* (עָרוֹם יַעְרִם) steht die Wurzel für „listig“ in zwei verschiedenen Verbformen nebeneinander. Vielleicht ist *jaarim* aber gar keine andere Form, sondern nur eine alte Aussprache (beides bei Daʿat Mikra).
 - *Was steht in der Septuaginta?* Ein eiliger Schaul. Statt „wer ihn dort gesehen hat“ heißt es, sein Fuß sei „in Eile dort“. „Wer sah ihn“, *mi raahu* (מִי רָאָהוּ), und „eilig“, *mehera* (מְהֵרָה), klingen im Hebräischen ähnlich.
 
 **23 „Seht euch alle Verstecke an, in denen er sich verbirgt, und kommt mit sicherer Nachricht zu mir zurück. Dann gehe ich mit euch. Und wenn er im Land ist, werde ich ihn suchen unter allen Tausendschaften Jehudas.“**

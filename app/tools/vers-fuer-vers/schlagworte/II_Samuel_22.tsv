@@ -1,5 +1,6 @@
 bbd6e0f495	
 71be400cce	aufbau
+b5945433a7	aufbau
 01e4bdbdb3	aufbau
 e14e2b0464	aufbau
 fbbb38f769	
@@ -22,6 +23,8 @@ cf44bf6ff8	aufbau
 c4586e52f8	
 70ef11f025	text
 12b75acdb7	
+0cfd616116	text
+25a82cb4e8	kult
 efd63a004a	hist
 fba3683336	
 1f34701558	
@@ -47,6 +50,8 @@ ebfd72ed48
 dadd9a53ff	sprache
 e9646648b9	aufbau
 674a86e53e	aufbau
+051b1aeb72	arch,orient
+ea06e74579	orient
 845630c47d	sprache
 997cba0fa0	sprache
 f7b688ec42	ethik
@@ -61,6 +66,7 @@ b58a933e1d	ethik
 2427c7c4b2	
 ff706e75f4	sprache,ort
 9bdff79eee	sprache
+06e4e7a459	sprache
 96ec30189c	sprache
 0584e87d4b	
 cc5270c2c4	midrasch
@@ -89,6 +95,7 @@ aaeadf069d	aufbau
 cd5aa39409	
 8254d95d46	ethik
 752dbf6ba4	sprache
+86df9a1a48	sprache
 9ec83a5006	sprache
 06e01464f3	
 35f32a61da	sprache
@@ -112,6 +119,7 @@ addde43e9a	aufbau
 6e912cc873	aufbau
 d60805de0e	
 697e6ac4ad	
+c60749f69b	sprache,orient
 5b77556bf6	aufbau
 f018820fe9	sprache,orient
 1ea25db4c7	ethik
@@ -120,6 +128,7 @@ e9d4fb8658
 dca5d32a2c	aufbau
 29d58e2543	
 00daf907b9	person
+012c87f6ce	orient,aufbau
 1adb1aadcf	aufbau
 0d0369f236	
 e0430d945e	person
@@ -161,6 +170,7 @@ bf473617ee	text
 3cd8d93353	ethik
 d5b2deb43e	aufbau
 7019adb783	aufbau,ethik
+4597c702f5	sprache
 c340e3f186	ethik
 a7dc6ff589	text
 cf30e8ce47	person,ethik,frage
@@ -172,6 +182,7 @@ bc0b9a3d32	sprache
 2a57956a57	ethik
 3981fa2407	
 fdd4841dcd	aufbau
+443dec5e96	sprache
 c000e50748	midrasch
 bcacb5c1ed	text
 a21b336fd8	
@@ -196,6 +207,7 @@ aa94dc5b82
 725f5941b7	
 611146116f	ort
 57fd9c8238	sprache
+7c0aa01f5f	sprache
 9db5b6f278	
 23796a0c9e	
 f7704af7b0	
@@ -206,6 +218,7 @@ f7070007b6
 dcbbc7318d	text
 b89ca37711	
 e7c86d7f70	
+7bc06cea60	krieg
 206a45dd8e	sprache
 4f1956a1d3	sprache
 7370a9b23e	
@@ -223,6 +236,7 @@ e36f42197b	text
 9129e6fff5	aufbau
 48c97fd765	sprache
 6796eb29ff	sprache
+bbb48563be	sprache
 0e220c5057	orient,arch
 a52d1f1541	
 cd4449ecd7	ethik

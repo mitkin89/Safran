@@ -6,17 +6,23 @@ Schmuel überbringt Schaul einen Befehl Gottes: Er soll Amalek vernichten und ni
 
 - *Wie kann Gott so etwas befehlen?* Das ist für viele Leser die schwerste Frage des Kapitels. Schon der Talmud lässt Schaul selbst sie stellen. Was die Ausleger dazu sagen, steht bei V. 3.
 - *Worum geht es in der Erzählung selbst?* Um das Hören auf Gottes Wort. Das Verb *schama* (שָׁמַע), „hören“, kommt mit der Einberufung in V. 4 achtmal vor, ebenso oft wie das Wort für „bannen“, *cherem* (חֵרֶם). „Stimme“, *kol* (קוֹל), steht siebenmal: viermal Gottes Stimme, zweimal die Laute der Tiere und einmal die Stimme des Volkes (Daʿat Mikra, Einleitung). Damit ist der ganze Streit umrissen: Auf welche Stimme hört ein König?
+  - Noch zwei Siebenerreihen: So Daʿat Mikra. Auch Agags Name steht siebenmal da (V. 8.9.20.33 und dreimal in V. 32), und siebenmal heißt es, dass Gott spricht oder etwas zu sagen hat (V. 1.10.11.13.16.23.26). Der Feind, der am Leben blieb, und das Wort, das nicht befolgt wurde, begleiten den Leser bis zum Schluss.
 - *Hatte Schaul das Königtum nicht schon verloren?* Schon in 13,13–14 hieß es, sein Königtum werde nicht bestehen. Trotzdem beginnt unser Kapitel, als sei nichts gewesen.
   - Das Urteil kommt in Stufen: So Daʿat Mikra, ähnlich Ralbag. In Gilgal verlor Schaul die Zukunft seines Hauses. Jetzt wird er selbst als König verworfen.
   - Er bekam eine zweite Gelegenheit: So die eine Erklärung Radaks (bei Bazak). Durch Umkehr hätte er das erste Urteil noch abwenden können. Auch Daʿat Mikra hält das für möglich (siehe zu V. 1).
   - Gerade umgekehrt: Die Tosafot Jeschanim, eine mittelalterliche Erklärung zum Talmud (bei Bazak zu Joma 22b), meinen, zuerst habe Gott nur Schaul das Königtum nehmen wollen, nach der Sache mit Agag auch seinen Söhnen.
-  - Zwei Blickwinkel: So Bazak, dem die anderen Antworten gezwungen vorkommen. Das Buch erzählt vom Königtum doppelt. Einmal ist es ein Geschenk, das Israel von den Philistern befreien soll. An diesem Auftrag scheitert Schaul in Kap. 13, weil ihm das Vertrauen fehlt. Das andere Mal ist es ein Wunsch des Volkes, der Gott zurücksetzt. Dazu gehört Kap. 15: Der König hört auf das Volk statt auf Gott. Als Beleg dient Bazak das Verb „verwerfen“, *maas* (מָאַס). In 8,7 hat das Volk Gott „verworfen“, in V. 23 und 26 verwirft Gott den König.
+  - Zwei Blickwinkel: So Bazak, dem die anderen Antworten gezwungen vorkommen. Das Buch erzählt vom Königtum doppelt. Einmal ist es ein Geschenk, das Israel von den Philistern befreien soll. An diesem Auftrag scheitert Schaul in Kap. 13, weil ihm das Vertrauen fehlt. Das andere Mal ist es ein Wunsch des Volkes, der Gott zurücksetzt. Dazu gehört Kap. 15: Der König hört auf das Volk statt auf Gott. Als Beleg dient Bazak das Verb „verwerfen“, *maas* (מָאַס). In 8,7 hat das Volk Gott „verworfen“, in V. 23 und 26 verwirft Gott den König. Auch der Titel wechselt, bemerkt er: In 13,14 spricht Schmuel von einem „Fürsten“, *nagid* (נָגִיד), hier immer vom „König“, *melech* (מֶלֶךְ).
 - *Warum verliert Schaul alles und David nicht?* David wird schwere Schuld auf sich laden (2 Sam 11), und doch bleibt sein Haus auf dem Thron.
   - Der Talmud staunt darüber: Schaul verfehlte sich einmal, und es wurde ihm angerechnet, David zweimal, und es kostete ihn das Königtum nicht (Rav Huna, Joma 22b).
   - Abarbanel (bei Daʿat Mikra) fragt noch schärfer: Schauls Vergehen sei doch sehr klein gewesen. Bevorzugt Gott hier etwa jemanden?
   - Schaul sündigte als König: So Josef Albo, ein Denker des 15. Jh. (bei Daʿat Mikra, Einleitung). Er versagte in dem Beruf, der ihm anvertraut war, und darum verliert er diesen Beruf.
   - Schaul hält sein Unrecht für richtig: So Leibtag. Er meint es nicht böse. Er glaubt nur, besser zu wissen, was Gott will. David weiß, dass er schuldig ist, und kehrt um. Wer im Recht zu sein glaubt, lernt nichts dazu.
 - *Wie ist das Kapitel gebaut?* Olam ha-Tanach sieht fünf Teile, die sich um eine Mitte legen. Außen stehen der Auftrag (V. 1–3) und die Trennung (V. 34–35), weiter innen Schauls Krieg (V. 4–9) und Agags Ende (V. 32–33). In der Mitte und mit Abstand am längsten steht das Gespräch (V. 10–31). Der Krieg ist also nur der Anlass. Wichtig ist, was danach gesagt wird.
+- *Warum klingt so vieles nach Bilam?* Daʿat Mikra stellt am Ende der Auslegung Anklänge zusammen. Bilam sollte Israel verfluchen und musste es segnen (Num 22–24).
+  - Agag: Bilam sah voraus, dass Israels König höher stehen wird als Agag (Num 24,7). Hier nimmt Schaul einen König dieses Namens gefangen (V. 8).
+  - Amalek und die Keniter: Bei Bilam stehen sie nebeneinander (Num 24,20–21), und hier trennt Schaul sie (V. 6; Daʿat Mikra dort).
+  - Wahrsagerei: „Keine Wahrsagerei in Israel“, *kesem* (קֶסֶם), sagt Bilam (Num 23,23). Schmuel wirft Schaul vor, sein Ungehorsam sei genauso schlimm (V. 23).
+  - „Gott ist kein Mensch, dass er bereut“: Diesen Satz sagen beide fast gleich (Num 23,19; V. 29).
 
 **1 Schmuel sagt zu Schaul: „Mich hat der Ewige gesandt, dich zum König über sein Volk, über Israel, zu salben. Nun höre auf die Stimme der Worte des Ewigen!“**
 Bevor der Befehl kommt, erinnert Schmuel den König daran, wem er sein Amt verdankt.
@@ -56,6 +62,7 @@ Der Satz ist hart, und die Ausleger sagen das auch. Leibtag fragt offen, wie man
 - *Was ist der Bann?* *Cherem* (חֵרֶם) bedeutet: Etwas wird dem Gebrauch der Menschen ganz entzogen. Ausführlich zu Jos 6,17. Der Bann über Amalek war so streng wie der über eine Stadt, die sich ganz dem Götzendienst ergab (Dtn 13,16–18; Daʿat Mikra). Niemand durfte etwas behalten. Ralbag nennt den Grund: Alle sollten sehen, dass es nicht um Beute ging. Aus demselben Grund heißt es im Buch Ester dreimal, dass die Juden die Beute nicht anrührten (Est 9,10.15.16; Ralbag, Bazak).
 - *Warum wechselt die Anrede?* „Du sollst schlagen“, *we-hikkita* (וְהִכִּיתָה), steht in der Einzahl, „ihr sollt bannen“, *we-hacharamtem* (וְהַחֲרַמְתֶּם), in der Mehrzahl. Den Krieg führt der König, an den Bann ist jeder gebunden. Daʿat Mikra räumt ein, dass die Bibel oft ohne besonderen Grund so wechselt.
 - *„Verschone nicht“:* *Lo tachmol* (לֹא תַחְמֹל). Das Verb *chamal* hat zwei Seiten: Mitleid haben oder etwas nicht hergeben wollen. Das Kapitel spielt damit (Alter; siehe zu V. 9).
+- *Warum wird das Kamel genannt?* *Gamal* (גָּמָל). In den Listen zu Jericho (Jos 6,21) und zu Nov (22,19) fehlt es. Kamele gehören zu Menschen, die in Zelten leben und durch die Wüste ziehen. Die Liste passt also genau zu Amalek (Daʿat Mikra).
 
 **4 Schaul ruft das Volk zusammen und mustert es in Telaim: zweihunderttausend Mann zu Fuß und zehntausend Mann aus Jehuda.**
 Schaul beginnt genau so, wie es ihm gesagt wurde. Der Erzähler nimmt dafür Schmuels Wörter auf. „Höre“, *schema* (שְׁמַע), hatte Schmuel gesagt, und Schaul lässt das Volk „hören“, *wa-jeschamma* (וַיְשַׁמַּע). „Ich habe bedacht“, *pakadti* (פָּקַדְתִּי), hatte Gott gesagt, und Schaul „mustert“, *wa-jifkedem* (וַיִּפְקְדֵם; Olam ha-Tanach, Daʿat Mikra).
@@ -63,6 +70,7 @@ Schaul beginnt genau so, wie es ihm gesagt wurde. Der Erzähler nimmt dafür Sch
   - Es ist ein Ort: So Daʿat Mikra und Olam ha-Tanach. Gemeint ist vielleicht Telem im Süden Jehudas (Jos 15,24). Wo genau es lag, weiß man nicht.
   - Schaul zählte mit Lämmern: So der Talmud (Joma 22b). Israel soll man nicht Kopf für Kopf zählen. Darum nahm jeder ein Lamm aus der Herde des Königs, und gezählt wurden die Lämmer. Früher hatte Schaul Scherben genommen (11,8). Der Talmud scherzt: Wer ein Amt bekommt, wird reich.
   - Es waren Pessachlämmer: So das Targum. Jeder brachte zum Fest sein Lamm, und so kannte man die Zahl.
+  - Brach David später vom selben Ort auf? In 27,8 nennen einige Handschriften der Septuaginta ebenfalls Telem. Dann begannen beide Könige ihre Züge gegen Amalek am Rand des bewohnten Landes (Olam ha-Tanach; mehr zu 27,8).
 - *Warum so wenige aus Jehuda?* Gegen Ammon waren es dreißigtausend gewesen (11,8). Dabei lag Jehuda am nächsten bei Amalek.
   - Jehuda war eifersüchtig, weil der König nicht aus diesem Stamm kam: So Jeschaja von Trani (bei Daʿat Mikra).
   - Es war eine besondere Truppe: So überlegt Daʿat Mikra. Von den anderen heißt es „zu Fuß“, *ragli* (רַגְלִי), von Jehuda nicht. Vielleicht waren es Kämpfer aus dem Negev, die auf Kamelen oder Eseln ritten und die Wüste kannten.
@@ -74,6 +82,7 @@ Schaul beginnt genau so, wie es ihm gesagt wurde. Der Erzähler nimmt dafür Sch
   - Er legte einen Hinterhalt: So Radak (bei Daʿat Mikra), Olam ha-Tanach und Alter. Schon die Septuaginta übersetzt so. Auch Jehoschua siegte in Ai durch einen Hinterhalt (Jos 8).
   - Er kämpfte dort: So Daʿat Mikra zuerst, ebenso Ralbag. Dann kommt das Wort von „streiten“.
   - Er stritt mit sich selbst: So Rabbi Mani im Talmud (Joma 22b). Am „Bach“, *nachal* (נַחַל), wird das Kalb zur Sühne für einen Erschlagenen getötet. An dieses Gebot dachte Schaul, bevor er losschlug (siehe zu V. 3).
+  - Zur Grammatik: „Auflauern“ kommt von *araw* (וְאָרַב, „und er lauert auf“, Dtn 19,11). In *wa-jarew* fehlt der erste Buchstabe dieses Verbs, das Alef. Radak nimmt an, dass er ausgefallen ist (Daʿat Mikra).
 - *Welches Tal ist es?* Wahrscheinlich der „Bach Ägyptens“, der die Südgrenze des Landes bildete (Num 34,5). Daʿat Mikra hält auch einen Ortsnamen für möglich. Im Arabischen bedeutet das Wort „Palmen“, und im Sinai gibt es einen Platz mit ähnlichem Namen.
 
 **6 Schaul sagt zu den Kenitern: „Geht, weicht, zieht weg aus der Mitte der Amalekiter, damit ich euch nicht mit ihnen vernichte! Ihr habt doch allen Israeliten Gutes getan, als sie aus Ägypten heraufzogen.“ Da ziehen die Keniter weg.**
@@ -84,6 +93,8 @@ Nicht jeder, der bei Amalek wohnt, ist Amalek. Schaul warnt die Keniter, obwohl 
   - Als Lehre über die Völker: So Bazak. Schon in der Tora steht Jitro gleich hinter Amalek (Ex 17–18). Nach Ibn Esra ist das Absicht: Auf das Böse folgt das Gute. Es kommt darauf an, welchen Weg ein Volk wählt. Gerade nach dem Befehl gegen Amalek muss das gesagt werden.
 - *Drei Worte für dasselbe:* „Geht“, *lechu* (לְכוּ), „weicht“, *suru* (סֻּרוּ), „steigt hinab“, *redu* (רְדוּ). Das klingt nach Eile und zugleich nach einer Bitte. So rief Mosche einst dem Volk zu: „Weicht doch von den Zelten dieser Frevler“, *suru na* (סוּרוּ נָא, Num 16,26; Daʿat Mikra).
 - *Wer waren die Keniter?* Hirten in Sinai, Negev und Midian. Der Name *Keni* (קֵינִי) hängt vielleicht mit einem Wort für „Schmied“ zusammen. Manche Sippen könnten als wandernde Metallarbeiter gelebt haben (Alter, Olam ha-Tanach). Beweisen lässt es sich nicht. Nach diesem Krieg gingen sie wohl immer mehr in Jehuda auf (Olam ha-Tanach). Ihr Gebiet hieß „Negev der Keniter“ (27,10). Bilam hatte beide Völker nebeneinander gesehen: Amalek geht unter, der Keniter wohnt fest auf dem Felsen (Num 24,20–21).
+  - Spuren außerhalb der Bibel: Eine ägyptische Inschrift aus dem Sinai enthält den Namen „Keni“. Sie stammt vom Anfang des 2. Jahrtausends v. und ist damit viele Jahrhunderte älter als Schaul. Berichte des Pharaos Thutmose III. (15. Jh. v.) nennen einen „Bach Kina“ im Norden des Landes. Vielleicht zogen Keniter also schon früh bis dorthin, wo später Jael lebte. Ob wirklich diese Sippen gemeint sind, ist nicht sicher (Olam ha-Tanach).
+  - Keniter oder Midianiter? Die Tora nennt Jitros Familie Midianiter, das Buch Schoftim nennt sie Keniter (Ri 1,16; 4,11). Olam ha-Tanach versteht „Midian“ als Namen für viele Stämme und „Keniter“ als eine Gruppe, die unter ihnen lebte.
 
 **7 Schaul schlägt Amalek von Hawila bis nach Schur, das vor Ägypten liegt.**
 - *Wo sind Hawila und Schur?*
@@ -95,6 +106,7 @@ Nicht jeder, der bei Amalek wohnt, ist Amalek. Schaul warnt die Keniter, obwohl 
 **8 Er nimmt Agag, den König von Amalek, lebend gefangen. Am ganzen Volk vollstreckt er den Bann mit der Schärfe des Schwertes.**
 - *Ist es schon falsch, dass Agag lebt?* Noch nicht, meint Bazak. Auch Jehoschua ließ gefangene Könige zuerst vor sich bringen und tötete sie später (Jos 8,23; 10,22–27). Bis hierher könnte alles richtig sein. Erst der nächste Vers zeigt, dass es anders gemeint ist.
 - *Wer war Agag?* *Agag* (אֲגַג) hieß vielleicht mehr als ein König Amaleks. Schon Bilam sagt über Israels König: „Er ragt höher als Agag“, *me-Agag* (מֵאֲגַג, Num 24,7). Daʿat Mikra hält es für möglich, dass er damit Schauls Zeit meint, für Olam ha-Tanach ist es sogar sicher. Der Name selbst kommt auch in akkadischen Urkunden und einmal in einer phönizischen Inschrift vor (Daʿat Mikra).
+  - König eines Nomadenvolks? Auch andere Anführer aus der Wüste heißen so. Dieselben fünf Männer aus Midian nennt die Tora „Könige“ (Num 31,8) und das Buch Jehoschua „Fürsten“ (Jos 13,21; Olam ha-Tanach). Man muss sich also keinen Palast vorstellen.
 - *Was hat Agag mit Purim zu tun?* Haman heißt im Buch Ester „der Agagiter“, *ha-Agagi* (הָאֲגָגִי, Est 3,1). Die Rabbinen und Josephus halten ihn für einen Nachkommen Agags. Sein Gegner Mordechai stammt von einem Mann namens Kisch aus Binjamin ab (Est 2,5), und so hieß auch Schauls Vater. Olam ha-Tanach liest das als Fortsetzung: Was Schaul nicht zu Ende brachte, holt später seine Familie ein.
 - *Wurde wirklich „das ganze Volk“ getötet?* Nein. Später überfallen Amalekiter Davids Stadt Ziklag (30,1). „Das ganze“ heißt hier „die meisten“ (Daʿat Mikra). Schmuels Auftrag blieb also auch in dieser Hinsicht unerfüllt. Daʿat Mikra vermutet (zu V. 18): Das Heer kümmerte sich um die Beute, und währenddessen konnten manche entkommen.
 
@@ -114,6 +126,7 @@ Mit diesem Vers kippt die Geschichte.
 - *Woher kommt so etwas?* Bazak vermutet, vorsichtig, dass Schaul zu wenig Selbstvertrauen hatte. Er suchte die Eselinnen und wusste nicht weiter (Kap. 9), er versteckte sich beim Gepäck (Kap. 10), er wurde nervös, als das Volk weglief (Kap. 13). Wer unsicher ist, braucht sichtbare Beweise für seinen Erfolg.
 - *Wer ist schuld, Schaul oder das Volk?* Zwei werden genannt, aber das Verb steht in der Einzahl: „er verschonte“ (וַיַּחְמֹל). So zeigt das Hebräische, wer die Hauptperson ist. Das Volk macht nur mit (Alter, Olam ha-Tanach). Wenn Schaul später alles auf das Volk schiebt, weiß der Leser es schon besser.
 - *Ein seltsames Gehorchen:* Weggegeben wird, was „wertlos“, *nemiwsa* (נְמִבְזָה), und „schwach“, *names* (נָמֵס), ist. Den Befehl befolgt man dort, wo er nichts kostet (Bazak). Alter findet die Auswahl moralisch empörend: Menschen starben alle, vom Vieh aber nur das schlechte, und dazu blieb der König am Leben.
+  - Zur Grammatik: „Sache“, *melacha* (מְלָאכָה), meint hier den Besitz an Vieh, wie in Gen 33,14. Das Wort ist weiblich. *Nemiwsa* passt dazu, ist aber eine ungewöhnliche Mischform. *Names* ist männlich. Daʿat Mikra vermutet, dass die beiden Wörter auch wegen ihres ähnlichen Klangs zusammenstehen.
 - *Welche Tiere sind gemeint?*
   - *Ha-mischnim* (הַמִּשְׁנִים) könnte „die Zweitgeborenen“ heißen, die als besonders kräftig galten. Das Targum und die Peschitta übersetzen „die fetten“. Dafür müsste man zwei Buchstaben vertauschen, und so versteht es auch Alter.
   - *Ha-karim* (הַכָּרִים) sind gemästete Lämmer. Die Septuaginta las offenbar ein ähnliches Wort und spricht von „Weinbergen“.
@@ -127,6 +140,7 @@ Mit diesem Vers kippt die Geschichte.
   - Die Rabbinen legen ihm eine Bitte in den Mund: Mosche und Aharon mussten nicht erleben, dass ihr Werk zerbricht. „Lass auch mein Werk nicht zu meinen Lebzeiten vergehen!“ (Taanit 5b).
 - *Ist das nicht erstaunlich?* Schmuel wollte nie einen König (8,6). Nun schreit er eine Nacht lang für den, den er selbst gesalbt hat (Leibtag). In Kap. 13 hatte er Schaul das Ende seines Königtums angekündigt, ohne dass der Text vorher einen Auftrag Gottes erwähnt, und von Trauer stand dort nichts (vgl. Bazak).
 - *Was heißt „ganze Nacht“?* Das Wort kam in der Nacht zu ihm, wie schon das erste in seiner Kindheit (Kap. 3). Daʿat Mikra sieht hier vielleicht das älteste Beispiel dafür, dass Fromme nachts aufstehen, um zu beten.
+  - Eine Nacht am Anfang, eine am Ende: Hier ringt Schmuel nachts um Schaul. In Schauls letzter Nacht redet er noch einmal, und das Urteil ist dasselbe (28,8–19; Daʿat Mikra).
 - *„Er hat sich von mir abgewandt“:* *Schaw me-acharai* (שָׁב מֵאַחֲרַי). Mit fast denselben Worten hatte Mosche das Volk gewarnt, als es ohne Gott gegen Amalek und Kanaan ziehen wollte (Num 14,43; Daʿat Mikra).
 
 **12 Früh am Morgen macht sich Schmuel auf, Schaul zu treffen. Man meldet ihm: „Schaul ist nach Karmel gekommen und hat sich dort ein Denkmal errichtet. Dann ist er weitergezogen, hinab nach Gilgal.“**
@@ -135,6 +149,7 @@ Der eine hat die ganze Nacht zu Gott geschrien, der andere hat sich ein Denkmal 
   - Ein Siegesstein: So die meisten, auch Daʿat Mikra zuerst, Bazak, Alter und Olam ha-Tanach.
   - Ein Platz, an dem die Beute verteilt wird: So das Targum.
   - Ein Altar: So der Midrasch (bei Daʿat Mikra).
+  - Ein Platz, um Gott zu danken: So Ralbag. *Jad* heißt für ihn „Ort“, und er sucht ihn in Gilgal, wo sich Israel bei großen Anlässen versammelte. Damit steht Schaul viel besser da als bei den anderen.
 - *Warum ist das ein Zeichen?* Das Wort „sich“, *lo* (לוֹ), verrät es. Auch nach dem ersten Krieg gegen Amalek stand etwas zur Erinnerung da: Mosche baute einen Altar und sprach von einer „Hand“, *jad* (יָד), am Thron Gottes und von einem Krieg „für den Ewigen“ (Ex 17,15–16). Schaul stellt die „Hand“ für sich selbst auf (Leibtag). Daʿat Mikra hält denselben Anklang für möglich, versteht ihn aber anders: Schaul glaubte vielleicht, er habe den Auftrag vollkommen erfüllt.
 - *Welches Karmel?* Nicht der Berg am Meer, sondern ein Ort in Jehuda, etwa zwölf Kilometer südöstlich von Hebron (Daʿat Mikra). Dort wohnt später Nawal (25,2). Die Gegend gehörte den Nachkommen Kalews, der wohl mächtigsten Sippe in Jehuda. Olam ha-Tanach meint, Schaul habe den Platz mit Bedacht gewählt.
 - *Warum Gilgal?* Dort war Schauls Königtum gefeiert worden (11,14–15), und dort hatte er zum ersten Mal versagt (13,8–14; Daʿat Mikra).
@@ -204,7 +219,9 @@ Hier wechselt Schmuel in Verse (Daʿat Mikra, Alter). Der Satz wurde berühmt.
   - Das Opfer drückt den Gehorsam aus: So Malbim (bei Daʿat Mikra, Einleitung). Gott hat Freude daran, dass der Mensch tut, was er ihm gesagt hat. Ohne das Hören bleibt nur geschlachtetes Vieh.
   - Das Opfer macht einen Fehler wieder gut: So Ralbag. Besser ist es, den Fehler gar nicht erst zu begehen.
   - Das Opfer ist kein Schutzmittel: So Daʿat Mikra. Wer ungehorsam ist und glaubt, ein Opfer werde ihn schon schützen, denkt wie ein Zauberer (siehe zu V. 23).
+  - Das Opfer hilft nur bei einem Versehen: Daʿat Mikra gibt den Hinweis von Amos Chacham weiter, dass Schmuel vielleicht an Num 15,22–31 anknüpft. Dort sühnt ein Opfer, was aus Irrtum geschah. Für den, der „mit erhobener Hand“, *be-jad rama* (בְּיָד רָמָה), also mit Absicht sündigt, gibt es keines. Dort steht auch, dass so einer das Wort des Ewigen verachtet hat.
 - *Wer greift den Gedanken auf?* Spätere Propheten. Hoschea sagt: „An Güte habe ich Gefallen und nicht am Opfer“ (Hos 6,6; auch Jes 1,11–17; Jer 7,21–23; Am 5,21–24; Daʿat Mikra). Das Wort für „Gefallen“ ist verwandt, bei Schmuel *chefez* (חֵפֶץ), bei Hoschea *chafazti* (חָפַצְתִּי).
+- *Woran merkt man, dass es Verse sind?* Jede Aussage kommt doppelt, mit anderen Worten: „Hören“ neben „Hinhören“, „Opfer“ neben „Fett von Widdern“. In V. 23 geht es so weiter: „Widerspenstigkeit“ neben „Eigensinn“, „Wahrsagerei“ neben „Götzenbilder“. Daʿat Mikra schreibt die Sätze deshalb wie ein Gedicht untereinander. So sprechen oft die Propheten.
 - *Ein Unterschied, der zu denken gibt:* Bei den späteren Propheten heißt auf Gott hören, dass man aufhört, Schwache auszubeuten. Hier heißt es, einen Vernichtungsbefehl auszuführen. Alter spricht das offen aus.
 - *Was bedeutet das für einen König?* Bei anderen Völkern stand der Herrscher oft über dem Gesetz und galt manchmal selbst als Gott. In Israel ist er der Erste, der gehorchen muss. Er soll die Tora abschreiben und täglich darin lesen, damit sein Herz sich nicht über seine Brüder erhebt (Dtn 17,18–20; Daʿat Mikra).
 
@@ -265,7 +282,7 @@ Aus dem Missgeschick wird ein Zeichen. „Es riss“, *wa-jikkara* (וַיִּק
   - Das Urteil steht fest: So Bazak. Schaul soll nicht denken, er müsse Schmuel nur zum Bleiben bewegen, dann sei alles vergeben. Dass Gott anders handelt, wenn Menschen sich ändern, steht oft in der Bibel, am deutlichsten in Jer 18,7–10: Kehrt ein Volk um, reut Gott das Unheil. Wird es böse, reut ihn das Gute.
   - Es geht um verschiedene Zusagen: So Daʿat Mikra. Über den einzelnen König kann Gott anders entscheiden. Was er dem ganzen Volk zugesagt hat, nimmt er nicht zurück: Israel soll aus der Hand seiner Feinde gerettet werden (9,16).
   - Es geht um David: So Raschi mit dem Targum (bei Daʿat Mikra). Das Königtum ist dem Nächsten versprochen, und dieses Versprechen bricht Gott nicht. Radak erläutert den Unterschied: Schaul hatte nie die Zusage, für immer König zu sein. David bekommt sie (2 Sam 7,14–16). Seine Nachkommen können bestraft werden, aber das Königtum bleibt ihnen.
-  - Gott ändert nicht noch einmal seine Meinung: So Alter. Er findet das Wort an dieser Stelle trotzdem merkwürdig. Für ihn bleibt sogar ein Zweifel, ob Schmuel immer zuverlässig sagt, was Gott will.
+  - Gott ändert nicht noch einmal seine Meinung: So Alter. Er findet das Wort an dieser Stelle trotzdem merkwürdig. Für ihn bleibt sogar ein Zweifel, ob Schmuel immer zuverlässig sagt, was Gott will. Er fragt sogar, ob schon Schauls Wahl ein Irrtum des Propheten war. Dagegen steht, dass in 9,15–17 der Erzähler selbst berichtet, wie Gott Schaul bestimmt.
 - *Woher kennt man den Satz?* Fast so sprach Bilam: „Gott ist kein Mensch, dass er lüge, kein Menschenkind, dass er bereue“, *we-jitnecham* (וְיִתְנֶחָם, Num 23,19). Auch dort geht es um das, was Israel zugesagt ist (Daʿat Mikra).
 - *Wer ist der „Nezach Israels“?* *Nezach Jisrael* (נֵצַח יִשְׂרָאֵל) kommt als Name Gottes nur hier vor.
   - Der Ewige, der immer lebt und sein Volk nie verlässt (Daʿat Mikra).
@@ -295,6 +312,7 @@ Zwei Ausdrücke in diesem Vers sind schwer zu verstehen. Davon hängt ab, wie wi
   - Freudig, weil er lieber sterben als so weiterleben will: So eine Erklärung Radaks (bei Daʿat Mikra).
   - Mit zierlichen Schritten: So Alter. Agag bildet sich ein, er werde zu einem wichtigen Gespräch geführt.
   - Zitternd: So die Septuaginta.
+  - Aufrecht und stolz: Olam ha-Tanach erinnert an Sewach und Zalmunna, zwei gefangene Könige aus Midian. Sie forderten Gidon selbst auf, sie zu töten: „Wie der Mann, so seine Kraft“ (Ri 8,21).
 - *Was meint er mit dem Tod?* *Achen sar mar ha-mawet* (אָכֵן סָר מַר־הַמָּוֶת).
   - Er hofft: So Ralbag und Alter. Er sieht den frommen Mann, der so gütig wirkt, und denkt: Der tut mir nichts.
   - Er hat abgeschlossen: So Jeschaja von Trani (bei Daʿat Mikra). Der Tod schreckt mich nicht mehr, ich zähle mich schon zu den Toten.
@@ -308,6 +326,7 @@ Was der König unterlassen hat, führt der alte Prophet zu Ende.
 - *Ist Schmuel grausamer als Schaul?* Manche sehen es so: hier der menschliche König, dort der finstere Prophet. Bazak widerspricht. Schaul hatte ein ganzes Volk getötet und nur den König leben lassen. Menschlichkeit war das nicht. Schmuel wiederum handelt nicht aus Grausamkeit, sondern weil ihm Gottes Auftrag als unbedingt wahr gilt. Alter bleibt bei seinem Unbehagen: Für ihn ist es eine schauerliche, beinahe kultische Tötung. Olam ha-Tanach versteht „vor dem Ewigen“, *lifne Adonai* (לִפְנֵי יְהוָה), als Hinweis, dass damit der Bann vollzogen wird.
 - *Warum denkt Schmuel an die Mütter?* Kinderlos, *tischkal* (תִּשְׁכַּל), wird auch Agags eigene Mutter. Sie lebte also noch. Daʿat Mikra erinnert an Siseras Mutter, die vergeblich am Fenster wartet (Ri 5,28). Der Krieg bringt auf beiden Seiten Mütter um ihre Kinder.
 - *Ein Wort, das es nur einmal gibt:* *Wa-jeschassef* (וַיְשַׁסֵּף). Den Sinn erschließt man aus dem Zusammenhang und aus dem Targum. Gemeint ist die Hinrichtung mit dem Schwert (Daʿat Mikra).
+  - Wozu diese Härte? Ralbag nennt einen Zweck: Wer von Amalek noch übrig war, sollte Angst bekommen und Israel nicht mehr angreifen.
 
 **34 Schmuel geht nach Rama, und Schaul zieht hinauf in sein Haus nach Giwa Schauls.**
 Jeder geht in seine Stadt. So beendet das Buch oft Geschichten, nach denen zwei Menschen getrennte Wege gehen, etwa in 24,23 und 26,25 bei David und Schaul (Daʿat Mikra). Rama und Giwa liegen nicht weit voneinander. Was die beiden jetzt trennt, ist keine Entfernung.

@@ -31,6 +31,7 @@ Der Vers nimmt den Faden wieder auf, der am Ende von 1 Sam 30 liegen geblieben w
 - *Was weiß der Leser, was David nicht weiß?* „Nach dem Tod Schauls“, *achare mot Schaul* (אַחֲרֵי מוֹת שָׁאוּל), heißt es gleich zu Anfang. Wir wissen es also. David sitzt zwei Tage lang ahnungslos in Ziklag.
 - *Wo war David während der Schlacht?* Weit weg im Süden. Olam ha-Tanach rechnet nach: Der Sieg über Amalek dauerte von einem Abend bis zum nächsten (1 Sam 30,17), und das soll genau der Tag gewesen sein, an dem Schaul fiel. So beantwortet das Buch nebenbei eine heikle Frage. David war mit den Philistern ausgezogen, aber gekämpft hat er gegen sein Volk nicht.
 - *Konnte man in Ziklag überhaupt wohnen?* Die Amalekiter hatten es niedergebrannt (1 Sam 30,1). David hält sich trotzdem dort auf. Zur Lage der Stadt siehe zu 1 Sam 27,6.
+- *Warum „der Amalek“ mit Artikel?* *Ha-Amalek* (הָעֲמָלֵק) ist selten, so wie „der Menasche“, *ha-Menasche* (הַמְנַשֶּׁה, Dtn 3,13). Manche hören darin einen Fingerzeig: jenes Amalek, dessentwegen Schaul fallen musste (bei Daʿat Mikra).
 
 **2 Am dritten Tag kommt ein Mann aus dem Lager, von Schaul, mit zerrissenen Kleidern und Erde auf dem Kopf. Er kommt zu David, fällt zu Boden und verneigt sich.**
 Im Hebräischen steht „und siehe“, *we-hinne* (וְהִנֵּה). Wir sehen den Mann mit den Augen Davids und seiner Leute (Alter).
@@ -102,6 +103,7 @@ Erst hier, mitten in der Geschichte, erfährt man, wer der Bote ist (Alter).
   - Aus der Umwelt bekannt: Auf assyrischen Steinbildern sieht man solche Reife am Arm des Königs Assurbanipal und einmal auch bei einem Mann, der den Thronsessel des Königs trägt. In Tell el-Addschul bei Gasa fand man goldene Reife, die vielleicht so gebraucht wurden (Olam ha-Tanach).
   - Zum ersten Mal in der Geschichte: Von einer Krone Schauls war bisher nie die Rede. Man hört von ihr erst, als er sie verliert (Daʿat Mikra).
   - Kopf und Arm: Das Targum übersetzt den Reif mit *totafta*. Daʿat Mikra denkt dabei an die Tefillin, die Gebetsriemen an Kopf und Arm. Wie der König Krone und Reif trägt, so trägt ganz Israel diese Zeichen und bezeugt damit, dass Gott König ist.
+- *Geht ein König mit der Krone in die Schlacht?* Ja, das kennt man aus Assyrien. Dort zogen Könige und hohe Beamte so geschmückt in den Kampf (Daʿat Mikra).
 - *Was hätte er lieber tun sollen?* Fokkelman (bei Alter) fragt trocken, warum er nicht den Toten in Sicherheit brachte statt des Schmucks. Dann hätten die Philister ihn nicht schänden können.
 - *Wo wird es gefährlich für ihn?* Bei der Krone, sagt Bazak. Bis dahin konnte man ihn für einen halten, der mit einem Sterbenden Mitleid hatte. Wer aber die Krone bringt, sagt damit: Jetzt bist du dran. Er macht aus einem Unglück ein Geschäft und erwartet, dass David sich freut. Mit einer Krone macht man jemanden zum König (2 Kön 11,12).
 - *Hat David diese Krone je getragen?* Davon steht nirgends etwas. Erst viel später heißt es, dass eine Krone auf seinen Kopf kommt, und die stammt aus der Beute von Ammon (12,30; Daʿat Mikra, Einleitung).
@@ -117,6 +119,7 @@ Der Amalekiter hatte Freude erwartet. Das Gegenteil geschieht.
 **12 Sie klagen und weinen und fasten bis zum Abend, um Schaul und um seinen Sohn Jonatan, um das Volk des Ewigen und um das Haus Israel. Denn sie sind durch das Schwert gefallen.**
 Drei Verben hintereinander: sie klagten, *wa-jispedu* (וַיִּסְפְּדוּ), sie weinten, *wa-jiwku* (וַיִּבְכּוּ), sie fasteten, *wa-jazumu* (וַיָּצֻמוּ).
 - *Warum steht Schaul an erster Stelle?* Man hätte Jonatan erwartet, den Freund. Der Erzähler hält sich bewusst an eine andere Reihenfolge: zuerst der König (Olam ha-Tanach). Er war Gottes Gesalbter und fiel, als er sein Volk verteidigte (Daʿat Mikra).
+- *Darf man sich freuen, wenn ein Gegner fällt?* Nein, lernt Ralbag aus Davids Trauer. Stürzt ein Großer, soll man erschrecken und daran denken, dass es einem selbst einmal so gehen kann.
 - *„Volk des Ewigen“ und „Haus Israel“: Ist das nicht dasselbe?*
   - Zwei Gruppen: „Das Volk“, *am* (עַם), sind die Kämpfer, „das Haus Israel“, *bet Jisrael* (בֵּית יִשְׂרָאֵל), die übrigen Opfer dieses Krieges (Daʿat Mikra). Olam ha-Tanach denkt an die Städte, die geplündert wurden.
   - Eine Gruppe, zweimal genannt: So Daʿat Mikra als andere Möglichkeit, ebenso Radak. Das doppelte Wort drückt den großen Schmerz aus.
@@ -194,6 +197,7 @@ Der Vers ist noch nicht das Lied. Darin sind sich Radak, Ralbag, Bazak, Daʿat M
   - In der Mitte, V. 22–23: beide zusammen, ihr Mut und ihre Verbundenheit.
   - Ein Einwand: Olam ha-Tanach findet eine so genaue Spiegelung gezwungen. Den Rahmen durch den Refrain erkennt es an. Sonst halte vor allem die Wiederholung einzelner Wörter das Lied zusammen.
 - *Werden beide gleich geehrt?* Ja. Schauls Name fällt viermal (V. 21.22.23.24) und Jonatans Name viermal (V. 22.23.25.26). Bazak sieht darin Davids Größe. Der eine hat ihn geliebt, der andere wollte ihn töten.
+- *Was zählt man im Lied?* Fünfmal das Wort „Helden“ (V. 19.21.22.25.27) und dreimal „erschlagen“ (V. 19.22.25). Daʿat Mikra zählt Gruppen von drei: drei Orte (Gat, Aschkelon, Gilboa), drei Tiere (Gazelle, Adler, Löwe), drei Waffen (Schild, Bogen, Schwert), dreimal „Töchter“ und dreimal ein Wort für Liebe. Die Gazelle zählt nur mit, wenn man V. 19 so versteht. Heldentum und Tod stehen also dicht beieinander, und beides umgibt die Liebe.
 - *Mit wem spricht David?* Mit immer anderen, und keiner von ihnen ist da: mit Israel (V. 19), mit denen, die Nachrichten weitertragen (V. 20), mit den Bergen (V. 21), mit den Töchtern Israels (V. 24) und mit Jonatan (V. 26). S. Bar-Efrat (bei Alter) hebt das hervor. Wer jemanden anredet, der nicht antworten kann, macht spürbar, dass er fehlt.
 - *Was fehlt?* Zweierlei fällt auf.
   - Gott kommt in dem ganzen Lied nicht vor. Daʿat Mikra vermutet einen Grund: David empfand die Niederlage so, als habe Gott sein Gesicht vor dem Volk verborgen.
@@ -207,6 +211,7 @@ Der Vers ist noch nicht das Lied. Darin sind sich Radak, Ralbag, Bazak, Daʿat M
   - Das Land Israel: So Radak und Ralbag (bei Daʿat Mikra). Das Land heißt in der Bibel „Zierde“ (Ez 20,6). Dann klagt David: Du schönes Land, auf deinen Bergen liegen sie.
 - *Was lasen die alten Übersetzer?* Etwas ganz anderes. „Stell ein Denkmal auf, Israel, für die Toten auf deinen Höhen“, sagt die Septuaginta. Sie leitete das Wort *ha-zewi* (הַצְּבִי) von „hinstellen“ ab. Ähnlich taten es das Targum und Raschi: Israel, du standest fest auf deinen Höhen und bist gefallen.
 - *Welche „Höhen“?* *Bamotecha* (בָּמוֹתֶיךָ) sind hier Berge, also der Gilboa. Daʿat Mikra hört ein Gegenstück zu Mosches letzten Worten. Dort sagt er zu Israel, es werde auf die „Höhen“ der Feinde treten, *bamotemo* (בָּמוֹתֵימוֹ, Dtn 33,29). Jetzt liegen Israels eigene Helden auf Israels Höhen.
+- *Wer spricht sonst so von den Höhen?* Sieger. Assyrische Könige rühmen sich, das Blut ihrer Feinde über die Höhen von Feld und Berg vergossen zu haben (Daʿat Mikra). Hier klagt der Besiegte: Die Toten auf diesen Höhen sind unsere.
 - *Ist „Wie?“ eine Frage?* Nein. *Ech* (אֵיךְ) ist hier ein Ausruf, wie man ihn aus Klagen kennt. Die längere Form *echa* (אֵיכָה) eröffnet die Klagelieder (Klgl 1,1; Daʿat Mikra).
 
 **20 „Erzählt es nicht in Gat, verkündet es nicht in den Straßen von Aschkelon! Sonst freuen sich die Töchter der Philister, sonst jubeln die Töchter der Unbeschnittenen.“**
@@ -273,6 +278,7 @@ Der Refrain kommt wieder. Aber jetzt gilt er einem Einzigen.
 - *Wessen „Höhen“ sind es diesmal?* In V. 19 war Israel angesprochen. Hier könnte es Jonatan sein.
   - Die Berge: Dann ist es einfach der Refrain.
   - Die Rücken der Feinde: So Daʿat Mikra. *Bama* kann auch „Rücken“ heißen, und Sieger traten den Besiegten auf den Nacken (Jos 10,24). Jonatan fiel dann erst, nachdem er selbst viele besiegt hatte.
+  - Bilder und Texte dazu: Auf ägyptischen Siegesbildern tritt der Pharao seinen Feinden auf den Rücken. In der Kriegsrolle aus Qumran heißt es: „dein Fuß auf den Höhen der Erschlagenen“ (Daʿat Mikra).
 - *Was betont „mitten in der Schlacht“?* *Be-toch ha-milchama* (בְּתוֹךְ הַמִּלְחָמָה): Jonatan fiel nicht wie viele andere beim Weglaufen (Daʿat Mikra).
 
 **26 „Es ist mir eng ums Herz um dich, mein Bruder Jonatan! Du warst mir so lieb. Wunderbar war mir deine Liebe, mehr als die Liebe von Frauen.“**
@@ -280,11 +286,14 @@ Zum ersten Mal sagt David „mir“. Bisher sprach er für das Volk. Jetzt spric
 - *Hat David das Jonatan je gesagt?* Wir hören nichts davon. Immer wieder heißt es, dass Jonatan David liebte (1 Sam 18,1.3; 20,17). Was David empfand, blieb offen. Alter merkt an, dass er erst jetzt „mein Bruder“ sagt, *achi* (אָחִי), da Jonatan es nicht mehr hören kann.
   - Auch hier sagt er „*deine* Liebe“, *ahawatcha* (אַהֲבָתְךָ). Er staunt darüber, wie sehr er geliebt wurde.
 - *Was war an dieser Liebe „wunderbar“?* *Nifleata* (נִפְלְאַתָה) heißt: Sie übersteigt das Gewöhnliche. Jonatan hätte selbst König werden sollen. Trotzdem sagte er zu David: „Du wirst König sein über Israel, und ich werde dein Zweiter sein“ (1 Sam 23,17; Daʿat Mikra). Im Hebräischen klingt das Wort ähnlich wie „sie sind gefallen“, *naflu* (נָפְלוּ).
+- *Warum klingt „nifleata“ so ungewöhnlich?* Die Form hat zwei weibliche Endungen auf einmal. Radak findet, dass sie das Staunen verstärkt (bei Daʿat Mikra). Olam ha-Tanach erklärt sie damit, dass sich zwei Arten von Verben vermischt haben. Ebenso gebaut ist „sie versteckte“, *hechbeata* (הֶחְבְּאַתָה, Jos 6,17).
+- *Klingt hier noch ein Name mit?* „Mein Bruder“, *achi* (אָחִי), und „du warst lieb“, *naamta* (נָעַמְתָּ), erinnern zusammen an Achinoam. So hieß Jonatans Mutter (1 Sam 14,50). Daʿat Mikra fragt nur, ob das Absicht ist.
 - *„Mehr als die Liebe von Frauen“: Woran denkt David?* *Me-ahawat naschim* (מֵאַהֲבַת נָשִׁים).
   - An Michal: So vermutet Daʿat Mikra. Sie sei die einzige Frau in der Bibel, von der eigens erzählt wird, dass sie einen Mann liebte (1 Sam 18,20). Auch sie rettete David das Leben (1 Sam 19,11–17). Die Mehrzahl wäre dann Zurückhaltung. Eine andere Erklärung denkt an Michal und ihre Schwester Merav.
   - An seine beiden Frauen Awigajil und Achinoam: So Radak zum Targum, das „zwei Frauen“ sagt.
   - An die Liebe der Frauen zu ihrem Mann und ihren Kindern: So Radaks Vater (bei Daʿat Mikra). Etwas Stärkeres kannte er nicht. Ähnlich Ralbag.
 - *War es mehr als Freundschaft?* Manche haben den Vers so gelesen. Alter findet diese Versuche nicht überzeugend: Unter Kriegern konnte die Bindung zwischen Männern leicht stärker sein als die zwischen Mann und Frau. Die Mischna nennt David und Jonatan als Vorbild einer Liebe, die nichts für sich will (Avot 5,16; mehr zu 1 Sam 18,1).
+  - Was man über David weiß: Seine Verbindungen mit Frauen beruhten nach Alter meist auf Berechnung und einmal auf Begierde, selten auf Gefühl. Daraus lasse sich aber kaum etwas darüber ableiten, zu wem er sich hingezogen fühlte.
 
 **27 „Ach, wie sind die Helden gefallen, verloren die Waffen des Krieges!“**
 Das Lied endet, wie es begonnen hat.
@@ -293,6 +302,7 @@ Das Lied endet, wie es begonnen hat.
   - Schaul und Jonatan selbst: So Raschi, auch Radak hält es für möglich. Sie waren Israels Waffen. Ähnlich ruft Elischa dem Elijahu nach: „Wagen Israels und seine Reiter!“, *rechew Jisrael u-faraschaw* (רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו, 2 Kön 2,12; Daʿat Mikra).
   - Waffen ohne Träger: So Malbim (bei Daʿat Mikra). Fällt sonst ein Held, nimmt ein anderer sein Schwert. Hier ist keiner mehr da, der es aufheben könnte.
 - *Warum endet das Lied ohne Trost?* Weil es eine Klage ist. „Sie sind verloren“, *wa-jowedu* (וַיֹּאבְדוּ), ist ein typisches Wort dafür (vgl. Num 21,29; Daʿat Mikra). Antworten gibt David nicht.
+- *Wo steht dasselbe Verb außerhalb der Bibel?* Auf der Stele des Mescha, des Königs von Moab (9. Jh. v.). Er triumphiert: „Israel ist verloren, für immer verloren“ (bei Daʿat Mikra). „Verloren gehen“ heißt *awad* (אָבַד). Was bei David Klage ist, ist dort Siegesruf.
 
 **Rückblick: Meint David es ernst?** Schauls Tod macht ihm den Weg zum Thron frei. Zugleich weint er und singt das schönste Lob, das Schaul je bekommen hat. Darf man ihm das glauben?
 
@@ -300,6 +310,7 @@ Das Lied endet, wie es begonnen hat.
 - *Was spricht dafür?*
   - Er redet, wie er gehandelt hat: Zweimal hat er Schaul verschont, als niemand es ihm übel genommen hätte (Bazak). Olam ha-Tanach sieht hier Davids Güte und hält seinen Zorn über die Tat für unverdächtig.
   - Er bleibt dabei: Er wird auch den Tod von Schauls Sohn Isch-Boschet bestrafen (Kap. 4) und Jonatans Sohn an seinen Tisch holen (Kap. 9). Das war unter Königen der alten Welt nicht üblich (Daʿat Mikra, Einleitung).
+- *Wirbt die Erzählung für Davids Recht auf den Thron?* So liest sie ein Beitrag in Olam ha-Tanach. Der Bote bringt die Krone zu David, als wüsste jeder, wer der Nächste ist. Und David bestraft den, der den Gesalbten angetastet haben will. So tritt ein rechtmäßiger Erbe auf. Derselbe Beitrag hält Davids Empörung trotzdem für echt. Ob Kap. 1–4 im Ganzen eine Verteidigungsschrift sind, wird zu Kap. 4 besprochen.
 - *Muss man sich entscheiden?* Vielleicht nicht. Etwas kann ehrlich gemeint sein und trotzdem nützen. Der Erzähler sagt nicht, was David denkt. Er zeigt, was David tut.
 - *Was kann man daraus lernen?* David wartet nicht, bis er Schaul alles verziehen hat, und er tut auch nicht, als wäre nichts gewesen. Er sagt von einem Menschen, der ihm Böses wollte, das Gute, das wahr ist. Den Rest lässt er unerwähnt.
 - *Wie geht es weiter?* David fragt Gott, wohin er ziehen soll (2,1). Sein erster Schritt als König wird ein Dank sein, an die Leute von Jawesch-Gilead, die Schaul begraben haben (2,5).

@@ -25,6 +25,8 @@ efb8943914	prophetie
 9c35412f2d	prophetie,midrasch
 8907461815	person,prophetie
 aec0705fe3	sprache
+412bceaded	sprache
+5ea8802159	text
 e1ed0ecbe2	aufbau
 440ba8b9c7	
 1a56065f9e	
@@ -67,6 +69,7 @@ a80c4e1653
 ae016944b4	
 18e37ad6f2	text
 4bf7fd3a82	krieg
+ba29fe4e08	person,krieg
 5aae56e64d	
 7296df177d	aufbau
 c75d8f49dc	sprache
@@ -103,11 +106,16 @@ c6f17d50f8	krieg
 d010d13078	aufbau
 6a11028796	aufbau
 7d5741f0ef	ort
+2cdf312ac5	sprache,ort
+d78a251a02	ort,arch
+7112f21b15	ort
 b0a0214120	
 fd40a7d968	
 853f4412b9	ort,sprache
+99ae6db026	ort
 a1154456d4	sprache
 bdede06688	
+f7cc670d7c	sprache
 051b7d2b5d	ort
 c9479ca1ac	
 282f924c90	
@@ -127,6 +135,7 @@ a5f4287410
 4ab6af86bd	person
 40f8398cfd	aufbau
 989a897dc3	sprache
+830bb88cb1	sprache
 064b832fed	person,frage
 b89f4a414e	person
 4aae3adb62	
@@ -136,6 +145,7 @@ b4519d0adb
 0fa06494ea	person
 76abfca48f	
 ac272c93fb	aufbau
+ec3fa2ba68	tradition,aufbau
 61944bbfb1	sprache
 c13ac296b0	person
 e9e7f73bd9	person
@@ -146,6 +156,7 @@ ff1ee670f9	person
 3ee301f39d	
 763bad7e7d	
 2900a198fb	
+14b3fe05c0	person
 a3e98694db	
 65ca9dde7b	midrasch
 fe90bb8b36	sprache
@@ -172,6 +183,7 @@ f6d160d0ea
 1c7c2cbed8	
 d36c9b31ef	
 d0287147f4	sprache
+19ea53d5da	sprache
 1081a954ef	text
 9edd4438bd	aufbau
 170a9af8ac	sprache

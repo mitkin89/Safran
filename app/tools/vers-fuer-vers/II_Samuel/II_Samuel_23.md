@@ -14,11 +14,14 @@ Das Kapitel hat zwei Teile. Zuerst spricht David seine „letzten Worte“: ein 
   - Die Philister sind noch mächtig, David sitzt in Adullam, und Asael lebt.
 - *Wann ist das alles geschehen?* Meist früh, in Davids Jahren auf der Flucht oder am Beginn seiner Königszeit. Die Philister stehen bei Betlehem, also mitten im Land. In 21,15–22 dagegen kämpft man auf Philisterboden, und David wird schon müde. Der Zeit nach gehören unsere Geschichten also davor (Daʿat Mikra).
 - *Wer waren „die Dreißig“?* *Ha-scheloschim* (הַשְּׁלֹשִׁים) hieß Davids Elitetruppe. Er gründete sie wohl schon als Flüchtling (Daʿat Mikra, Olam ha-Tanach). Zu ihm kamen damals Bedrängte, Verschuldete und Verbitterte (1 Sam 22,2). Aus solchen Männern machte er eine geordnete Truppe, mit deren Hilfe er später regierte (Olam ha-Tanach). Dreißig Begleiter waren auch sonst eine übliche Zahl, bei Schimschon (Ri 14,11) wie bei Schaul (1 Sam 9,22).
+  - Ein eigenes Haus: Noch nach der Rückkehr aus Babylonien kannte man in der Davidsstadt ein „Haus der Helden“, *bet ha-gibborim* (בֵּית הַגִּבֹּרִים, Neh 3,16). Daʿat Mikra vermutet, dass die Truppe sich dort einst versammelte und übte.
 - *Und wer sind „die Drei“?* Das ist die schwierigste Frage der Liste. Sechzehn Wörter in V. 8–39 enthalten „drei“ oder „dreißig“. Von Awischai heißt es, er habe einen Namen „unter den Drei“, und gleich darauf, er reiche an „die Drei“ nicht heran (V. 18–19).
   - Zwei Dreiergruppen: So Radak (bei Bazak und Daʿat Mikra) und Ralbag. Die erste und höchste sind Adino, Elasar und Schamma (V. 8–12). Die zweite sind die drei, die David das Wasser brachten (V. 13–17). Awischai führt die zweite an, zur ersten gehört er nicht. Wer dort der Dritte war, sagt der Text nicht. Bazak vermutet Elasar, der dann in beiden Gruppen stünde.
   - Nur eine Dreiergruppe: Das führt Daʿat Mikra als andere Erklärung an. Awischai war nicht so tapfer wie die Drei, stand aber im Rang über ihnen.
   - Drei Befehlshaber und drei Stellvertreter: So ein Beitrag in Olam ha-Tanach. Aus dreißig Mann seien bald drei Abteilungen zu je dreißig geworden. „Die Drei“ hießen sowohl die Führer der Abteilungen als auch die drei Unterführer der ersten.
+  - Woher kamen die beiden anderen Abteilungen? Derselbe Beitrag vermutet: Die erste bestand meist aus Leuten Jehudas. Die zweite führte Adino, den er mit Adina dem Rubeniter gleichsetzt, „und dreißig waren bei ihm“ (1 Chr 11,42). Sie kam also von jenseits des Jordan. Die dritte unter Schamma habe Männer aus Binjamin und Efrajim gesammelt. So wäre in der kleinen Truppe schon das ganze Israel vertreten gewesen. Der Text selbst sagt das nicht.
 - *Warum steht die Liste noch einmal in der Chronik?* In 1 Chr 11,10–47 steht sie gleich am Anfang von Davids Königszeit und ist länger. Dort soll sie zeigen, wie viele Israeliten aus allen Stämmen David von Beginn an unterstützten. Hier geht es mehr um die Heldentaten (Olam ha-Tanach).
+  - Eine Absicht dahinter: Olam ha-Tanach meint, der Verfasser der Chronik wolle Davids Herrschaft verteidigen. Er erzählt wenig vom Kampf gegen Schauls Haus und viel davon, wie ihm Männer aus allen Stämmen zuliefen, auch „Brüder Schauls aus Binjamin“ (1 Chr 12,1–2). Unser Buch verschweigt den langen Krieg der beiden Häuser nicht (3,1).
 
 **1 Das sind die letzten Worte Davids: „Spruch Davids, des Sohnes Jischais, Spruch des Mannes, der hoch emporgestellt wurde, des Gesalbten des Gottes Jaakows, des Lieblichen in den Liedern Israels.“**
 David stellt sich vor. Er beginnt mit seinem Vater, einem einfachen Mann aus Betlehem, und endet bei Gott und bei ganz Israel.
@@ -38,6 +41,7 @@ David stellt sich vor. Er beginnt mit seinem Vater, einem einfachen Mann aus Bet
 - *Was ist „der Liebliche in den Liedern Israels“?* *U-neim semirot Jisrael* (וּנְעִים זְמִרוֹת יִשְׂרָאֵל) lässt sich verschieden verstehen.
   - Der Dichter: Von allen, die Lieder für Israel schufen, ist er der beste. Er dichtete die Klage um Schaul und Jonatan (1,17–27), spielte schon als junger Mann (1 Sam 16,18), und noch Amos kannte ihn als Musiker (Am 6,5; Olam ha-Tanach, Daʿat Mikra).
   - Der Besungene: Israel sang Lieder *über* ihn, so wie man an Königshöfen den Herrscher pries. Olam ha-Tanach hält beides für passend. Schon die Frauen sangen von David (1 Sam 18,7), und an seinem Hof gab es Sänger und Sängerinnen (19,36). Auch der sumerische König Schulgi aus Ur, tausend Jahre früher, galt als Dichter und wurde selbst besungen.
+  - David mit der Harfe war auch ein beliebtes Bild. Jüdische Künstler malten ihn im 3. Jh. n. an die Wand der Synagoge von Dura Europos. Am Anfang des 6. Jh. n. legten sie ihn in Gasa als Mosaik in den Boden einer Synagoge (Olam ha-Tanach).
   - Der Liebling Gottes: So die erste Erklärung in Daʿat Mikra. *Simra* (hier *semirot*, זְמִרוֹת) kann auch „Kraft“ bedeuten, vielleicht auch am Schilfmeer in dem Satz „meine Kraft und *simrat Jah*“, *we-simrat* (וְזִמְרָת, Ex 15,2). „Die Kraft Israels“ wäre dann ein Name für Gott. Alter wendet ein, dass man dafür keinen sicheren Beleg hat.
 - *Wo hört man das Wort „lieblich“ noch?* David selbst hatte Schaul und Jonatan so genannt, *we-ha-neimim* (וְהַנְּעִימִם, „und die Lieblichen“, 1,23). Es bedeutet „geliebt“ und auch „schön“ (Daʿat Mikra).
 - *Was haben die Rabbinen aus seinen Liedern gemacht?* In einem Midrasch bittet David Gott, seine Lieder mögen für immer in Bethäusern und Lehrhäusern gesprochen werden. So lebe er weiter (Midrasch Tehillim zu Ps 61, bei Daʿat Mikra). Schaul hatte sein Spiel Erleichterung verschafft. Seine Psalmen tun das bis heute für viele Bedrückte (Daʿat Mikra, Einleitung).
@@ -114,6 +118,7 @@ Mit derselben Formel wie sonst bei Stammeslisten, „das sind die Namen“, *ell
   - Ein Held mit zwei Namen: So Daʿat Mikra und Bazak mit Radak. Der erste klingt nach einem Beinamen, der zweite ist Adino, *Adino* (עֲדִינוֹ).
   - Jaschowam: So heißt er in 1 Chr 11,11, *Jaschowam ben Chachmoni* (יָשָׁבְעָם בֶּן־חַכְמוֹנִי). Eine Fassung der Septuaginta nennt ihn Isch-Baal, eine andere *Jebosthe*, das klingt wie Isch-Boschet (Alter). Olam ha-Tanach schließt daraus, dass sein Name ursprünglich „Baal“ enthielt. In solchen Namen steht „Schande“ anstelle des Götzen (siehe zu 4,4).
   - Zwei verschiedene Männer: So schließt Daʿat Mikra aus den Zahlen. Hier sind es achthundert, bei Jaschowam dreihundert.
+  - Woher kam der „Ezni“? Viele denken an Ezem im Süden Jehudas (Jos 15,29). In der Liste der Orte, die Pharao Schischak im 10. Jh. v. angriff, steht ein „Negev“ mit einem ähnlichen Namen (bei Daʿat Mikra).
   - Joaw: Auch das erwägt Daʿat Mikra. Er fehlt nämlich in der Liste, und nach der Chronik wurde er „Haupt“, *rosch* (רֹאשׁ), weil er Jerusalem eroberte (1 Chr 11,6). Vielleicht war Adino sein Ehrenname. Nach Daʿat Mikra deutet schon der Jerusalemer Talmud den Tachkemoni auf Joaw.
 - *Ein Kämpfer, der ein Weiser heißt?* In *Tachkemoni* (תַּחְכְּמֹנִי) steckt *chochma*, „Weisheit“. Daʿat Mikra denkt an Klugheit im Krieg oder an einen Rat, der beim König saß. Ralbag stellt sich einen Mann vor, der jede freie Stunde mit Lernen verbrachte.
 - *Was fehlt in dem Satz?* Das Verb. Was tat er „gegen achthundert“? In 1 Chr 11,11 steht: „Er schwang seine Lanze“, *orer et chanito* (עוֹרֵר אֶת־חֲנִיתוֹ). Dasselbe wird hier in V. 18 von Awischai gesagt. Die Septuaginta ergänzt ähnlich, „er zog sein Schwert“. So verstehen es auch Daʿat Mikra und Alter.
@@ -149,6 +154,7 @@ Ein Mann verteidigt einen Linsenacker.
   - Eine gemeinsame Tat: So Abarbanel und Radak (bei Daʿat Mikra). In der Chronik steht „*sie* stellten sich hin“, *wa-jitjazzewu* (וַיִּתְיַצְּבוּ, 1 Chr 11,14), in der Mehrzahl. Schamma war der wichtigere, darum nennt unser Vers nur ihn: *wa-jitjazzew* (וַיִּתְיַצֵּב), „er stellte sich hin“.
 - *Welcher Streit steckt für den Talmud in diesem Feld?* Er macht daraus eine Rechtsfrage (Bava Kamma 60b). Philister hatten sich in den Garben versteckt, die Garben aber gehörten Israeliten. Darf man sie anzünden, um sich zu retten? Die Antwort lautet: Man darf sich nicht mit fremdem Besitz retten. Ein König allerdings darf sich im Krieg einen Weg bahnen. Schamma „rettete“ dann das Feld davor, verbrannt zu werden. Der einfache Sinn ist das nicht, sagt Radak. Gerettet wurde es vor den Philistern.
 - *Woher kam Schamma?* *Harari* (הָרָרִי) heißt „aus Harar“ oder „vom Gebirge“. Den Ort kennt man nicht. Olam ha-Tanach denkt an einen Ort bei Betlehem.
+  - Weitere Vorschläge: S. Klein dachte an das Bergland von Jehuda, das einfach „der Berg“ hieß. M. Garsiel denkt an das Bergland von Efrajim (bei Daʿat Mikra).
 - *Alte Textzeugen:* Reste der Qumran-Rolle 1Q7 enthalten V. 9–12 fast so, wie wir sie lesen. Auch der Name Schamma, שמא, ist dort geschrieben wie hier (Olam ha-Tanach).
 
 **13–14 Drei von den Dreißig, Führende, gingen hinab und kamen zur Erntezeit zu David in die Höhle von Adullam. Eine Truppe der Philister lagerte in der Ebene Refaïm. David war damals in der Bergfestung, und eine Wache der Philister lag damals in Betlehem.**
@@ -200,6 +206,7 @@ Awischai ist Davids Neffe. Er schlich mit ihm in Schauls Lager (1 Sam 26,6–9) 
 
 **20 Benajahu, der Sohn Jehojadas, Sohn eines tapferen Mannes, reich an Taten, aus Kawzeel. Er erschlug die beiden Ariel von Moab. Er stieg auch hinab und erschlug den Löwen in der Grube, am Tag des Schnees.**
 Sein Name *Benajahu* (hier *u-Wenajahu*, וּבְנָיָהוּ, „und Benajahu“) bedeutet „der Ewige hat gebaut“ (Daʿat Mikra). Von ihm allein erzählt die Liste drei Taten.
+- *War der Name verbreitet?* Ja, er kommt in der Bibel oft vor. Man hat ihn auch auf einem hebräischen Siegel gelesen, das auf Zypern gefunden wurde (Daʿat Mikra).
 - *Was sind die „Ariel“?* Das Wort *ariel* (אֲרִאֵל) ist rätselhaft.
   - Zwei Fürsten oder starke Krieger: So das Targum, Radak (bei Bazak) und Daʿat Mikra. Im Wort steckt *ari* (אֲרִי), „Löwe“. Kämpfer mit solchen Namen gab es auch anderswo. In Jes 33,7 bedeutet ein ähnliches Wort, *erellam* (אֶרְאֶלָּם), wohl „ihre Helden“ (Olam ha-Tanach).
   - Zwei gewaltige Löwen: Das ist Daʿat Mikras andere Erklärung mit dem Gaon von Wilna.
@@ -208,6 +215,7 @@ Sein Name *Benajahu* (hier *u-Wenajahu*, וּבְנָיָהוּ, „und Benajahu
   - Auch der moabitische König Mescha gebraucht das Wort auf seinem Siegesstein aus dem 9. Jh. v. Was es dort heißt, ist ebenfalls umstritten (Daʿat Mikra).
 - *Warum wird der Schnee erwähnt?*
   - Weil Schnee dort selten ist: So Daʿat Mikra. Kawzeel lag im Süden, nahe bei Edom. Ein Schneetag war dort so ungewöhnlich, dass man ihn sich merkte. Vielleicht hatte sich ein Löwe aus dem Jordantal verirrt und in einer Grube Schutz gesucht.
+  - Oder geschah es in Moab? Dort schneit es öfter. Die Mischna erzählt, wie Leute aus Medeba einmal Schnee holten und damit ein Tauchbad füllten (Mikwaot 7,1). Daʿat Mikra bleibt trotzdem beim Süden: Nur wo Schnee selten ist, spricht man vom „Tag des Schnees“.
   - Weil es die Tat noch größer macht: So Ralbag. In der Kälte hat man weniger Kraft, und unten in der Grube, *bor* (hier הַבֹּאר), konnten weder Mann noch Löwe ausweichen.
 - *Wie kam der Löwe in die Grube?* Er fiel hinein, meint Josephus. Vielleicht war es auch eine Fallgrube, die man gegraben hatte, um ihn zu fangen (beides bei Daʿat Mikra).
 - *An wen erinnert das?* An David. Auch er hatte als Hirte einen Löwen erschlagen (1 Sam 17,34–36; Daʿat Mikra).
@@ -227,6 +235,7 @@ Benajahu steht zwischen den Gruppen: über den Dreißig, unter den Drei.
 - *Was ist die* mischmaat *(מִשְׁמַעְתּוֹ, „seine* mischmaat*“)?* In dem Wort steckt „hören, gehorchen“.
   - Die Leibwache: So Alter, Olam ha-Tanach und Daʿat Mikra mit Radak. Das sind die Kreti und Pleti, die Benajahu befehligte (8,18; 20,23). Achimelech gebraucht dasselbe Wort, als er zu Schaul sagt, David gehöre zu den Nächsten des Königs, *mischmaatecha* (מִשְׁמַעְתֶּךָ, 1 Sam 22,14).
   - Der engste Rat: Auch das nennt Radak. Daʿat Mikra denkt dann an einen Kriegsrat.
+  - Das Wort steht auch auf dem Siegesstein des Königs Mescha von Moab, dort für Leute, die ihm gehorchen (Daʿat Mikra).
 - *Wie ging es mit ihm weiter?* Er gehörte zu den Jüngeren der Truppe (Daʿat Mikra) und kam am weitesten. In den Wirren um Davids Nachfolge stand er mit „den Helden“, *ha-gibborim* (וְהַגִּבּוֹרִים, „und die Helden“), auf Schlomos Seite (1 Kön 1,8), und danach wurde er Feldherr anstelle Joaws (1 Kön 2,35; vgl. Olam ha-Tanach).
 - *Wie schließen die Berichte?* „Das taten die drei Helden“, *elle asu* (אֵלֶּה עָשׂוּ, V. 17), und „das tat Benajahu“, *elle asa* (אֵלֶּה עָשָׂה, V. 22). Mit derselben Formel werden beide Male die Taten abgeschlossen (Daʿat Mikra).
 
@@ -241,11 +250,14 @@ Viele dieser Männer tauchen in 1 Chr 27 wieder auf. Dort leitet jeden Monat ein
 - *Wer übernahm welchen Monat?* Daʿat Mikra hat es zusammengestellt. Aus unserer Liste kommen Asael (4. Monat), Chelez (7.), Ira aus Tekoa (6.), Awieser (9.), Mewunnai, der dort Sibbechai heißt (8.), Maharai (10.), Benajahu aus Piraton (11.) und Chelew (12.), dazu Benajahu, der Sohn Jehojadas (3.). Aus den Gefährten in der Wüste wurden die Befehlshaber des Reiches.
 - *Wer ist Mewunnai?* *Mewunnai* (מְבֻנַּי) ist wohl derselbe wie Sibbechai, *Sibbechai* (סִבְּכַי), der einen Riesen besiegte (21,18; 1 Chr 11,29; Daʿat Mikra, Olam ha-Tanach). Die Septuaginta las die Buchstaben als „von den Söhnen“, *mi-bene* (מִבְּנֵי).
 - *Welche Orte kennt man?* Aus Tekoa kam die kluge Frau, die vor David trat (14,2). In Anatot in Binjamin wurde später der Prophet Jirmejahu geboren (Jer 1,1). Zalmon kam aus derselben Familie wie Elasar (V. 9). Netofa lag bei Betlehem (Daʿat Mikra).
+  - Ortslagen: Charod suchen manche statt bei Betlehem im Norden bei der Quelle Charod (Ri 7,1). Chelez kam wohl aus Bet-Pelet im Negev (Jos 15,27). Sein Name steht auch auf beschrifteten Scherben aus Samaria (bei Daʿat Mikra).
 
 **29–32 Chelew, der Sohn Baanas, aus Netofa, Ittai, der Sohn Riwais, aus Giwa in Binjamin, Benajahu aus Piraton, Hiddai aus den Bachtälern von Gaasch, Awi-Alwon aus Arawa, Asmawet aus Barchum, Eljachba aus Schaalbon, die Söhne Jaschens, Jehonatan,**
 Jetzt kommen Männer aus anderen Stämmen dazu.
 - *Kämpfte jemand aus Schauls Heimat für David?* Ja, und das fällt auf. Ittai kam aus Giwa, *mi-Giwat* (מִגִּבְעַת), also aus Schauls eigener Stadt. Asmawet kam nach Daʿat Mikra aus Bachurim: *ha-Barchumi* (הַבַּרְחֻמִי) steht mit vertauschten Buchstaben für *ha-Bacharumi* (הַבַּחֲרוּמִי, 1 Chr 11,33). Dort wohnte Schimi, der David mit Steinen bewarf (16,5–6). Sieben oder acht Helden zählt Daʿat Mikra aus Binjamin. So eindeutig, wie es manchmal scheint, war der Stamm nicht gegen David.
 - *Und aus Efrajim?* Benajahu aus Piraton kam aus der Stadt des Richters Awdon (Ri 12,15). Hiddai kam aus der Gegend des Berges Gaasch, an dem Jehoschua begraben liegt (Jos 24,30; Daʿat Mikra).
+  - Ortslagen: Die „Bachtäler von Gaasch“ setzt F.-M. Abel bei Timna in Efrajim an, im Tal der Quelle En Sarka. Ein Ort Asmawet lag etwa sechs Kilometer nordöstlich von Jerusalem, wo heute Hisme ist (Esr 2,24; bei Daʿat Mikra).
+- *Steckt in „Awi-Alwon“ ein anderer Name?* In 1 Chr 11,32 heißt der Mann *Awiel* (אֲבִיאֵל), „mein Vater ist Gott“. Manche Forscher vermuten, dass er eigentlich Awi-Baal hieß und man das anstößige „Baal“ umschrieb. Auf Scherben aus Samaria kommt der Name so vor (bei Daʿat Mikra; vgl. zu 4,4).
 - *Ist Ittai derselbe wie Ittai aus Gat?* Nein. Jener war ein Philister, der David auf der Flucht begleitete (15,19–22). Dieser hier ist Binjaminiter.
 - *Was sind „die Söhne Jaschens, Jehonatan“?* *Bene Jaschen* (בְּנֵי יָשֵׁן) passt schlecht in die Reihe, denn *jaschen* heißt „schlafend“.
   - Ein einziger Mann: So Daʿat Mikra mit Radak. Auch sonst steht „Söhne“, wo nur einer folgt: „Die Söhne Dans: Chuschim“ (Gen 46,23).
@@ -256,7 +268,7 @@ Jetzt kommen Männer aus anderen Stämmen dazu.
 In dieser Gruppe steht ein Name, der aufhorchen lässt.
 - *Eliam, der Sohn Achitofels?* Achitofel war Davids Berater und ging zu Awschalom über (15,12.31). Sein Sohn *Eliam* (אֱלִיעָם) gehörte zu Davids Elite. Batschevas Vater hieß ebenfalls Eliam (11,3). War es derselbe, dann nahm David einem seiner Helden die Tochter und einem anderen die Frau. Der Talmud nimmt das an, Alter hält es für möglich, Daʿat Mikra führt es an, ohne sich festzulegen (siehe zu 11,3).
 - *Woher kommen die anderen?* Karmel in Jehuda ist der Ort, an dem Nawal seine Schafe schor (1 Sam 25,2). Arab lag südwestlich von Hebron (Jos 15,52; Daʿat Mikra).
-- *Ist „der Sohn des Maachati“ vielleicht ein eigener Mann?* Bei keinem anderen Helden wird ein Großvater genannt. Darum zählt Malbim hier zwei Männer (bei Daʿat Mikra), und auch Bazak erwägt es. In 1 Chr 11,35–36 stehen an dieser Stelle wirklich mehr Namen. Daʿat Mikra selbst denkt an die Familie oder an das kleine Reich Maacha im Norden.
+- *Ist „der Sohn des Maachati“ vielleicht ein eigener Mann?* Bei keinem anderen Helden wird ein Großvater genannt. Darum zählt Malbim hier zwei Männer (bei Daʿat Mikra), und auch Bazak erwägt es. In 1 Chr 11,35–36 stehen an dieser Stelle wirklich mehr Namen. Daʿat Mikra selbst denkt an die Familie oder an das kleine Reich Maacha im Norden. Olam ha-Tanach denkt an eine Sippe im Süden Jehudas, die von Kalews Nebenfrau Maacha abstammte (1 Chr 2,48).
 
 **36–38 Jigal, der Sohn Natans, aus Zowa, Bani, der Gadi, Zelek, der Ammoniter, Nachrai aus Beerot, Waffenträger Joaws, des Sohnes Zerujas, Ira, der Jitri, Garew, der Jitri,**
 Die Truppe reicht über Israel hinaus.
@@ -264,6 +276,8 @@ Die Truppe reicht über Israel hinaus.
   - Ein Fremder: Alter denkt bei solchen Namen an Söldner oder an Leute, die sich Israel angeschlossen hatten. Daʿat Mikra nennt als Möglichkeit einen Ammoniter, der zum Volk Israel übergetreten war.
   - Ein Israelit: So Daʿat Mikras erste Erklärung. Er kam aus einem Ort in Binjamin, der ähnlich heißt (Jos 18,24).
 - *Wer ist Nachrai?* Er kam aus Beerot, einer der alten Städte der Gibeoniter (Jos 9,17). Aus derselben Stadt waren die beiden, die Isch-Boschet ermordeten (4,2). Er trug Joaws Waffen. Geschrieben steht „die Träger“, *noseʾe* (נשאי), gelesen wird „der Träger“, *nose* (נֹשֵׂא). Nach der geschriebenen Form taten beide diesen Dienst, Zelek und Nachrai (Daʿat Mikra).
+  - Vielleicht war er selbst kein Israelit. Sein Name begegnet oft in Urkunden aus Ugarit und aus Nuzi in Mesopotamien. Er klingt auch an Nachor an, den Großvater Awrahams (bei Daʿat Mikra).
+- *Woher kam Bani der Gadi?* Dem Namen nach aus dem Stamm Gad östlich des Jordan. Dazu passt eine Fassung der griechischen Übersetzung, die ihn nach Daʿat Mikra einen Mann aus Gilead nennt. In 1 Chr 11,38 steht dafür „Hagri“. So hieß ein Nachbarvolk Gads. Im Hebräischen sehen *d* und *r* fast gleich aus (Daʿat Mikra).
 - *Warum fehlt Joaw?* Awischai und Asael heißen „Bruder Joaws“, und sogar sein Waffenträger steht hier. Nur er selbst nicht.
   - Er stand über allen: So Radak (bei Bazak). Als Oberbefehlshaber brauchte er nicht mitgezählt zu werden.
   - Man wollte ihn nicht ehren: Bazak hält es für möglich, dass sein Name absichtlich fehlt, weil er und David sich so überworfen hatten. Olam ha-Tanach sagt es noch schärfer: Er galt nicht als Vorbild. Joaw hatte Awner und Amasa im Frieden getötet (3,27; 20,10).
@@ -279,6 +293,7 @@ Der letzte Name der Liste ist der des Mannes, den David in den Tod geschickt hat
 - *Wie konnte David so weit kommen?* Leibtag stellt eine Erklärung von Schmuel David Luzzatto vor: Urija war ein Held und ging vielleicht gern an die gefährlichste Stelle. Leibtag ist nicht überzeugt, denn Davids Absicht war böse. Natan nennt es Töten: „Ihn hast du umgebracht“, *haragta* (הָרַגְתָּ, 12,9).
 - *Siebenunddreißig, stimmt das?* Zählt man nach, kommt man auf sechsunddreißig: fünf mit eigenen Berichten (V. 8–23) und einunddreißig Namen (V. 24–39). Wer ist der siebenunddreißigste?
   - Joaw: So Olam ha-Tanach. Auch Alter bemerkt, dass die Zahl mit ihm aufgeht, und Bazak nennt es als Möglichkeit.
+  - Drei und drei, einer und dreißig: So rechnet Ralbag. Er zählt die ersten Drei, die zweiten Drei, dann Benajahu, der dazwischen stand, und dreißig weitere. Von den zweiten Drei nenne der Text hier nur Awischai. Darum finde man bloß fünfunddreißig Namen.
   - Ein zweiter Sohn Jaschens (V. 32): So Raschi (bei Bazak).
   - „Der Sohn des Maachati“ (V. 34): So Malbim (bei Daʿat Mikra).
   - Der dritte Wasserträger, der ohne Namen blieb: Auch das erwägt Bazak.

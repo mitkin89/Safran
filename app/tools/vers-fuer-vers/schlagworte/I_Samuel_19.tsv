@@ -25,6 +25,7 @@ c44cde5cf3
 a1aba6ded6	
 9d3c4c911c	
 e9a0e0d3f4	
+af25db0ec4	antwort,aufbau
 1f4849c8f3	sprache
 143d4a6d4f	
 50010d7cf3	person
@@ -68,11 +69,12 @@ a7c6fa1191
 b63f83fe5a	sprache
 c8b08d3c13	
 f1d4b37cf1	text
+9c1bff30a2	sprache,orient
 4fd4ecdf59	
 8cf31aae20	
 0b1d06be2c	
 644629f0fc	
-78f343a579	
+c75f04c4a1	antwort
 4285d49931	
 59b77e7c3e	aufbau,person
 0788ae85f8	person
@@ -96,7 +98,7 @@ c473c93320
 669560cb90	sprache
 b3cdee7deb	
 39dc3130e8	
-53dc37f38b	
+1a5f0878a1	sprache
 f1227583dd	
 bd214405b5	text
 564bea0571	
@@ -138,6 +140,7 @@ fbd04df693	ort
 498d10c795	
 56e98a2355	
 b8e40714f5	prophetie,sprache
+26440970d1	tradition,prophetie
 e6c584333e	prophetie
 b6f40f570c	
 36e1eba085	prophetie
@@ -150,6 +153,7 @@ e7405ea3a0	prophetie
 bba78283f8	
 3e2c5ba65e	
 04d899fa0f	prophetie,aufbau
+22d008726e	midrasch,prophetie
 aa0b6cd380	ethik,prophetie,aufbau
 44ee751392	text
 b22c80aeaa	aufbau
@@ -180,6 +184,7 @@ e3193fbc3a	prophetie,person
 df64b30065	aufbau
 287d9a585b	prophetie
 7ac696439a	
+9c893be7f9	prophetie
 b0f3717a64	tradition
 083639ce23	
 9230902faf	

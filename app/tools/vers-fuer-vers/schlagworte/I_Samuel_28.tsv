@@ -34,11 +34,13 @@ ab5ec76c6a	sprache,person
 b814a3efda	sprache,orient
 33674b3cc3	sprache
 b02630a895	midrasch,sprache
+88265e5426	sprache
 6bbd81fa17	orient,wunder
 fe72121535	sprache
 0e3402bb59	text
 34517b97e5	
 b92e994868	
+17a9696b80	kult
 ca8f45ff16	
 0cde0524eb	ort
 d488d85abf	hist,orient
@@ -72,6 +74,7 @@ dc0540d0b2	tradition
 a152f993cf	
 455b24d1bb	aufbau
 c84df7e292	sprache
+ca04d3d5b1	sprache
 e092a6b269	aufbau
 6f1be7daa3	midrasch
 33c2682316	ort
@@ -87,10 +90,12 @@ ca991d402a
 713ce1f38d	midrasch
 16c26d3e27	midrasch
 eeab35ca7a	aufbau,ethik
+e1f875ccd4	text,sprache
 082bd2383d	
 9693650215	
 688b5d6a1c	sprache
 dc8a9715a5	sprache,person
+efd8203f07	text,sprache
 b364571c9f	
 28e40f3ef6	aufbau
 452719bbf3	
@@ -100,9 +105,12 @@ bbd821bdf2	midrasch
 c7f30bfa72	ethik
 b7df5a7b45	
 08a3bd7b34	person
+a113ab13f6	sprache
 043b293ba3	
 5ce6870b2a	person,prophetie
 41be3b8e55	sprache
+24b1611b05	kult,orient
+debee7ae6d	orient
 775ef28995	aufbau,wunder
 e199ac769a	
 7fb8dafb83	wunder,prophetie,frage
@@ -123,6 +131,7 @@ f7faebf358
 77693c1cfb	wunder
 15bd8e1b73	wunder
 919fe4e4d2	wunder
+eab855f627	ethik
 c64f11d0fa	midrasch,ethik
 8342c9b192	
 ad5293261b	midrasch
@@ -145,6 +154,7 @@ aa62b4f05d	sprache
 73cea4f3f2	midrasch
 7ab618d34d	
 7ab71e4ea2	aufbau
+849b60e251	person
 1cdf2eb9b0	aufbau
 59047937e5	aufbau
 8d4bf94138	midrasch,wunder
@@ -152,6 +162,7 @@ e613003217
 3b68ea1c2b	text
 6f4c5047b9	
 551d25d386	sprache,arch
+7de72d1c04	prophetie,midrasch
 8345f95392	midrasch,ethik
 49283b114a	aufbau,person
 e3839f3cc1	midrasch,person
@@ -166,6 +177,7 @@ a1752818e5	aufbau
 9f13e1a6b5	aufbau
 05ee552850	sprache
 04e8654de5	
+e936c44217	sprache
 b1e5ba5765	
 71c69d82fe	text,sprache
 97c2a7240f	
@@ -188,6 +200,7 @@ cf96b90e00
 389514c96e	
 053405b1e9	ethik,midrasch
 5f5764a7d8	midrasch
+8d3ff76a46	ethik,person
 952fd1fbdb	
 79b23222b1	
 f214e07204	midrasch,sprache
@@ -200,6 +213,7 @@ ed31119869	ethik
 846da5242b	
 5163a214e0	aufbau
 e7f6a7959a	text
+91fca78115	tradition
 b64ccc7b60	
 5e360d1262	sprache
 ddcc965f36	

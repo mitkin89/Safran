@@ -19,6 +19,10 @@ Sieben Monate steht die Lade bei den Philistern, und überall, wo sie hinkommt, 
   - Bei den Philistern wurde Gottes Hand schwer, *kaweda* (כָּבְדָה, 5,11).
   - Darum sollen sie Gott Ehre geben, *kawod* (כָּבוֹד). Dann macht er seine Hand vielleicht leicht, *jakel* (יָקֵל, V. 5).
   - Ihr Herz aber sollen sie nicht schwer machen, *techabbedu* (תְכַבְּדוּ, V. 6; so Alter, Bazak, Olam ha-Tanach und Daʿat Mikra).
+- *Welches Verb hält Kap. 5–7 zusammen?* „Zurückkehren, zurückgeben“, *schuw*. Es steht dort dreizehnmal.
+  - Dagon muss an seinen Platz zurückgestellt werden, *wa-jaschiwu* (וַיָּשִׁבוּ, 5,3). Er kann nicht einmal allein aufstehen.
+  - Die Philister geben die Lade zurück und erstatten eine Gabe, *haschew taschiwu* (הָשֵׁב תָּשִׁיבוּ, V. 3). „Sie haben zurückgegeben“, *heschiwu* (הֵשִׁבוּ, V. 21), melden die Boten.
+  - Am Ende kehrt Israel selbst zu Gott um, *schawim* (שָׁבִים, 7,3). Erst dann kommen auch die Städte zurück, *wa-taschowna* (וַתָּשֹׁבְנָה, 7,14).
 - *Warum spricht hier kaum jemand mit Namen?* In den Kapiteln um Channa, Schmuel, Schaul und David stehen einzelne Menschen mit ihrem Charakter vor uns. Hier reden und handeln Gruppen: „die Philister“, „die Priester“, „die Leute von Bet-Schemesch“. Auch Gott sagt kein Wort. Er handelt nur. Alter sieht darin die Eigenart der Erzählung von der Lade.
 - *Wo kehrt die Geschichte wieder?* Als David die Lade nach Jerusalem holt (2 Sam 6). Wieder fährt sie auf einem neuen Wagen, wieder folgt auf den Jubel ein Todesfall, und wieder wagt es jemand nicht, sie bei sich aufzunehmen, diesmal David selbst. Daʿat Mikra hält das für eine bewusste Entsprechung.
 
@@ -98,6 +102,7 @@ Der Rat aus V. 3 genügte den Zweiflern offenbar nicht. Jetzt kommt ein Versuch,
 - *Was bedeutet „Zufall“ in ihrem Mund?* Nicht unbedingt „ohne Ursache“. Ibn Esra meint, sie dächten an ein Unglück vom Himmel oder vom Gott des Landes, nur eben nicht vom Gott Israels (bei Daʿat Mikra).
 - *Wo lag Bet-Schemesch?* Auf einem Hügel am Bach Sorek, etwa zwanzig Kilometer westlich von Jerusalem. Wer aus der Philisterebene ins Bergland wollte, kam dort vorbei. Der Weg führte über Timna. *Bet Schemesch* (בֵּית שֶׁמֶשׁ), „Haus der Sonne“, heißt der Ort wohl nach dem Sonnengott der Kanaaniter (Daʿat Mikra; zu Lage und Weg auch Olam ha-Tanach). In Jos 21,16 gehört die Stadt den Priestern.
 - *Was fand man dort?* Gegen Ende des 13. Jh. v. wurde die kanaanäische Stadt zerstört, nach Olam ha-Tanach anscheinend von Israel. Eine kurze Zeit lebten dort Israeliten halb als Nomaden. Dann entstand eine neue Stadt, die bis gegen die Mitte des 11. Jh. v. blühte und dann verbrannte. In ihr lag viel philistäische Keramik. Entweder wohnten dort auch Philister, oder man benutzte ihre Ware. Zu einem Grenzort passt beides.
+  - Und später? Am Anfang des 10. Jh. v. baute man die Stadt neu auf, und sie bestand rund vierhundert Jahre. Die Ausgräber fanden viele Keltern für Wein. In den Häusern presste man Öl und verarbeitete Kupfer (Olam ha-Tanach).
 
 **10–11 Die Leute machen es so. Sie nehmen zwei säugende Kühe und spannen sie an den Wagen, und die Kälber sperren sie zu Hause ein. Sie stellen die Lade des Ewigen auf den Wagen, dazu den Kasten, die goldenen Mäuse und die Abbilder ihrer Geschwülste.**
 - *Was ist neu gegenüber dem Auftrag?* Die Kälber werden eingesperrt, *kalu* (כָּלוּ). In V. 7 hieß es nur, man solle sie zurückbringen. Kälber laufen ihrer Mutter nach, also muss man sie festhalten (Daʿat Mikra).

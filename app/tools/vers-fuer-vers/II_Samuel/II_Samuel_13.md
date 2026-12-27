@@ -14,6 +14,10 @@ Amnon, Davids ältester Sohn, lockt Tamar, die Schwester Awschaloms, mit einer L
   - Und Tamar? Der Talmud zählt auch ihr Leid zu dem, womit David „vierfach“ bezahlt (Joma 22b, zu 12,6). Der Text gibt ihr aber nirgends eine Schuld. Warum eine Unschuldige leiden muss, sagt er nicht. Daʿat Mikra denkt an einen Satz aus den Sprüchen: Mancher wird weggerafft, ohne dass es dafür ein Recht gibt (Spr 13,23).
 - *Welche Wörter tragen die Erzählung?* „Bruder“, *ach* (אָח), und „Schwester“, *achot* (אָחוֹת), stehen in V. 1–22 zusammen achtzehnmal. Fast jeder Satz erinnert daran, dass diese Menschen einander schützen müssten. Das Verb „liegen“, *schachaw* (שָׁכַב), steht mit seinen Ableitungen sechsmal in Kap. 11 und sechsmal in unserer Geschichte (Bazak zählt jeweils sechs).
 - *Wie ist die Geschichte gebaut?* Als Kette von sieben Begegnungen zu zweit: Jonadaw und Amnon, Amnon und David, David und Tamar, Tamar und Amnon, Amnon und sein Diener, der Diener und Tamar, Tamar und Awschalom. Immer geht eine Person in die nächste Szene mit. Genau in der Mitte steht die Gewalttat (Bar-Efrat und Fokkelman, bei Alter). Olam ha-Tanach sieht einen Rahmen: Am Anfang steht Amnons „Liebe“ (V. 1), am Ende Awschaloms Hass (V. 22).
+  - Ein altes Muster: Auch die Geschichte von Jizchaks Segen besteht aus lauter Szenen zu zweit (Gen 27; Alter).
+  - Josefs Geschichte rückwärts: Alter hört drei Anklänge, aber in umgekehrter Reihenfolge. Zuerst kommt ein Satz aus Josefs Wiedersehen mit den Brüdern (V. 9; Gen 45), dann einer von Potifars Frau (V. 11; Gen 39), zuletzt das besondere Kleid (V. 18; Gen 37). Bei Josef führt der Weg vom Unglück zur Versöhnung, hier geht es andersherum.
+- *Wie sollen wir über Awschalom denken?* In diesem Kapitel tritt er für seine Schwester ein, während der König nichts tut. Das Buch lässt uns das sehen, obwohl derselbe Awschalom bald gegen den Vater aufsteht. Es malt niemanden nur schwarz oder nur weiß (nach Olam ha-Tanach).
+- *Wurde das Kapitel in der Synagoge vorgelesen?* Die Mischna sagt, „die Geschichte von David und Amnon“ lese man nicht vor (Megilla 4,10; bei Daʿat Mikra). Im Talmud steht daneben eine Überlieferung, nach der man die Geschichte von Amnon und Tamar vorliest und übersetzt. Man solle nicht meinen, sie müsse Davids Ehre wegen verschwiegen werden. Die Lösung dort: Weggelassen wird nur, wo ausdrücklich „Amnon, Sohn Davids“ steht (Megilla 25a–b).
 
 **1 Danach geschieht dies: Awschalom, Davids Sohn, hat eine schöne Schwester namens Tamar. In sie verliebt sich Amnon, Davids Sohn.**
 Amnon ist Davids Erstgeborener, sein Sohn von Achinoam (3,2). Er sieht sich als künftigen König (Daʿat Mikra). Awschalom ist der Sohn der Maacha, einer Königstochter aus Geschur (3,3).
@@ -95,6 +99,8 @@ Dreimal sagt Tamar *al* (אַל), „nein, nicht“. Sie weigert sich, sie verbi
   - Giwa: „Nein, meine Brüder … begeht diese Schandtat nicht!“, *al achai* (אַל־אַחַי) und *ha-newala ha-sot* (הַנְּבָלָה הַזֹּאת), rief der alte Mann den Männern der Stadt zu (Ri 19,23). Tamars Worte klingen fast genauso. Damals folgte ein Bürgerkrieg. Hier folgen Brudermord und später ein Aufstand (Polzin, bei Alter).
 - *Gibt es noch mehr Ähnlichkeiten mit Ri 19?* Ja, beide Male „wollen“ die Täter „nicht hören“, *lo awa* (לֹא אָבָה, hier V. 14.16) und *lo awu* (לֹא־אָבוּ, Ri 19,25). Beide Male packt ein Mann zu, und die Frau wird nach draußen gebracht. Dort war es eine Stadt ohne Recht, in einer Zeit ohne König. Hier geschieht es im Haus des Königs.
 - *Warum betont sie „in Israel“?* Bei den Kanaanitern mochte so etwas vorkommen, in Israel soll es anders sein (Daʿat Mikra mit Lev 18,24). Ralbag versteht sie so: In Israel nimmt sich kein Mann eine Frau, ohne dass sie seine Ehefrau ist.
+- *Wer spricht hier zu wem?* Zweimal sagt Tamar „in Israel“, *be-Jisrael* (בְּיִשְׂרָאֵל, V. 12.13), und sie sagt es zum Sohn des Königs. Ihre eigene Mutter kam aus einem anderen Volk. Gerade Tamar hält daran fest, was in Israel gilt (Daʿat Mikra).
+- *Eine alte Verbform:* „Tu nicht“, *al taase* (אַל־תַּעֲשֵׂה), endet auf ein langes *e* (*Zere*) statt auf das übliche kurze (*Segol*). Daʿat Mikra hält das für eine ältere Form. Sie steht auch in Gen 26,29.
 
 **13 „Wohin sollte ich mit meiner Schande? Und du würdest wie einer der Schurken in Israel. Sprich doch mit dem König! Er wird mich dir nicht verweigern.“**
 „Und ich“, *wa-ani* (וַאֲנִי), „und du“, *we-atta* (וְאַתָּה): Tamar versucht, ihm klarzumachen, dass zwei Menschen daran zerbrechen (Daʿat Mikra zum Gegenüber der beiden Wörter).
@@ -111,7 +117,7 @@ Der Text sagt das mit wenigen Worten und malt nichts aus (Olam ha-Tanach). Er h�
 - *Wie ist der Satz im Vergleich zu Dina gebaut?* Bei Dina heißt es *wa-jischkaw otah wa-jeanneha* (וַיִּשְׁכַּב אֹתָהּ וַיְעַנֶּהָ, Gen 34,2). Hier stehen dieselben Verben umgekehrt, die Gewalt zuerst: *wa-jeanneha wa-jischkaw otah* (וַיְעַנֶּהָ וַיִּשְׁכַּב אֹתָהּ; Daʿat Mikra). Auch die ungewöhnliche Form *otah* (אֹתָהּ), „sie“, statt „mit ihr“ deutet auf Gewalt (Alter).
 
 **15 Danach hasst Amnon sie über alles. Sein Hass ist größer als vorher seine Liebe. Er sagt zu ihr: „Steh auf, geh!“**
-Viermal steht in diesem Vers ein Wort für „hassen“ oder „Hass“, *sina* (שִׂנְאָה; Daʿat Mikra).
+Viermal steht in diesem Vers ein Wort für „hassen“ oder „Hass“, *sina* (שִׂנְאָה; Daʿat Mikra). Viermal steht seit V. 1 auch ein Wort für „lieben“ (V. 1, 4 und zweimal hier). In einem einzigen Vers wiegt der Hass also die ganze Liebe auf (Zählung nach Daʿat Mikra).
 - *Warum hasst er sie jetzt?* Der Text nennt keinen Grund (Daʿat Mikra). Die Ausleger versuchen, Amnon zu verstehen. Eine Schuld Tamars suchen sie nicht.
   - Er hasst sich selbst: So Rabbiner J. B. Soloveitchik (bei Bazak). Seine Tat ekelt ihn an, und er überträgt den Ekel auf sie, obwohl sie unschuldig ist.
   - Er erträgt ihren Anblick nicht: So Olam ha-Tanach. Sie hatte ihn gewarnt. Nun ist sie für ihn eine lebende Anklage.
@@ -147,6 +153,7 @@ Der Satz über das Kleid unterbricht die Erzählung. Er bereitet V. 19 vor, wo s
   - Ein langes Kleid mit Ärmeln bis zu den Händen und bis zu den Knöcheln (bei Daʿat Mikra und Olam ha-Tanach).
   - Daʿat Mikra erinnert auch an ein ägyptisches Wandbild in Beni Hassan. Es zeigt Leute aus dem Osten in bunt gemusterten Kleidern.
 - *Was verbindet Josef und Tamar?* Beiden tun die eigenen Brüder Gewalt an, und bei beiden wird das schöne Kleid zerrissen (Alter). Josef wird am Ende der Retter seiner Familie. Für Tamar erzählt der Text kein solches Ende.
+- *Eine Verbform fällt aus der Reihe:* „Er verriegelte“, *we-naal* (וְנָעַל), steht nicht in der gewöhnlichen Erzählform wie „er brachte hinaus“, *wa-joze* (וַיֹּצֵא). Olam ha-Tanach hört darin Hast: Hinausbringen und Verriegeln geschehen fast zugleich. Vielleicht deutet das an, dass Tamar sich gegen das Hinauswerfen wehrte.
 
 **19 Tamar streut Asche auf ihren Kopf und zerreißt ihr langes Kleid. Sie legt die Hand auf den Kopf, geht fort und schreit immer wieder laut.**
 Das sind Zeichen der Trauer: Asche, *efer* (אֵפֶר), zerrissenes Gewand und die Hand auf dem Kopf, die auch Jirmejahu als Zeichen der Not kennt (Jer 2,37; Daʿat Mikra, Alter, Bazak).
@@ -185,6 +192,7 @@ Zum zweiten Mal in dieser Geschichte „hasst“ jemand, *sane* (שָׂנֵא). 
 Die Schafschur war ein Fest mit gutem Essen und viel Wein (siehe zu 1 Sam 25,2). Eine Einladung fällt da nicht auf.
 - *Warum wartet er so lange?* Nach zwei Jahren denkt niemand mehr an Rache, weder der König noch Amnon (Olam ha-Tanach, Bazak). Bazak vergleicht die Brüder: Amnon konnte nicht warten und brauchte einen Ratgeber. Awschalom ist geduldig und plant allein.
 - *Wo liegt Baal-Chazor?* *Baal Chazor* (בַּעַל חָצוֹר) setzen die meisten auf dem Dschebel el-Asur an, einem hohen Berg nördlich von Bet-El (Daʿat Mikra, Olam ha-Tanach). Andere denken an das Chazor in Binjamin (Neh 11,33; bei Daʿat Mikra). „Bei Efrajim“ kann das Stammesgebiet meinen oder eine Stadt, vielleicht Ofra (Jos 18,23; Daʿat Mikra).
+  - Ofra selbst sucht man in et-Tajjiba, nordöstlich von Bet-El. In 2 Chr 13,19 heißt der Ort vielleicht Efron (Daʿat Mikra).
 - *Gab es eine solche Schafschur schon einmal?* Ja, in der Geschichte von Jehuda und der anderen Tamar (Gen 38,12). Bazak findet noch mehr Ähnlichkeiten, etwa den Freund an der Seite des Mannes und die Frau, die allein im Haus zurückbleibt. Jehuda tat Unrecht, gab es am Ende aber zu: „Sie ist gerechter als ich“ (Gen 38,26). Genau das fehlt bei Amnon.
 
 **24–25 Awschalom bittet auch den König und seine Leute zu kommen. David lehnt ab: „Nein, mein Sohn, wir wollen nicht alle kommen und dir zur Last fallen.“ Awschalom drängt ihn. David will nicht, wünscht ihm aber Segen.**
@@ -256,6 +264,7 @@ Talmai ist der Vater seiner Mutter (3,3). Dort, jenseits des Jordan, reicht Davi
   - Um die drei Jahre anzuschließen (ebenfalls Daʿat Mikra).
 - *Warum trauert er hier so lange und um Batschevas Kind nicht?* Damals stand er auf und aß, sobald das Kind gestorben war (12,20–23). Ralbag löst das so: Mit dem Fasten hatte David um das Leben des Kindes gebeten, und das hatte nach dessen Tod keinen Sinn mehr. Trauern aber ist etwas anderes. Es kommt aus der Liebe und braucht keinen Zweck. „Alle Tage“, *kol ha-jamim* (כָּל־הַיָּמִים), heißt nach Ralbag: eine lange Zeit, vielleicht sogar an den Festtagen.
 - *Wo lag Geschur?* Im südlichen Golan, nördlich von Gilead. Awschalom nennt es später „Geschur in Aram“ (15,8). Mit Talmai war David durch die Heirat verbündet, und dieser half Awschalom später auch nicht offen beim Aufstand (Olam ha-Tanach). Schon als Israel ins Land kam, blieben die Geschuriter dort wohnen (Jos 13,13).
+  - Mehr über das kleine Land: Vielleicht ist es schon in den Amarnabriefen gemeint, wo ein Land Garu vorkommt. Später nahm Geschur zusammen mit Aram Israel viele Orte ab (1 Chr 2,23). Spätestens zur Zeit Achaws ging es wohl im Reich von Damaskus auf (Olam ha-Tanach).
 - *Was sind das für Namen?* *Talmai* (תַּלְמַי) kommt aus dem Hurritischen und heißt „groß“. Er steht auch in alten Urkunden aus der Hethiterhauptstadt und aus Ugarit (Olam ha-Tanach). Auch einer der Riesen von Hebron hieß so (Num 13,22). Für seinen Vater gibt es zwei Lesarten: geschrieben *Ammichur* (עמיחור), gelesen *Ammihud* (עַמִּיהוּד). Im einen Namen steckt „edel“, im anderen „Hoheit“ (Daʿat Mikra).
 
 **39 König David sehnt sich danach, zu Awschalom hinauszugehen. Denn über Amnons Tod hat er sich getröstet.**
@@ -266,3 +275,4 @@ So verstehen es die meisten. Der Vers ist aber schwierig. *Wa-techal* (וַתְ�
   - Maacha: Ibn Esra (bei Radak, Daʿat Mikra und Bazak) meint, sie habe David so lange gebeten, bis er nachgab. Bazak überzeugt das nicht, denn Maacha tritt nirgends handelnd auf.
 - *Warum lässt der Text ein Wort weg?* Für Bazak ist das ein leiser Hinweis: Mit Davids Gefühl stimmt etwas nicht. Er sehnt sich nach dem Sohn, der seinen Bruder ermorden ließ.
 - *Ist damit alles gut?* Nein. Der Text erzählt von Davids Zorn, Trauer und Sehnsucht, aber von keinem Gespräch mit einem seiner Kinder über das, was geschehen ist. Auch Tamar erwähnt er hier nicht. Zwei Kapitel später erhebt sich Awschalom gegen seinen Vater (Kap. 15).
+- *Eine einmalige Wortfolge:* Hier heißt er *Dawid ha-melech* (דָּוִד הַמֶּלֶךְ), „David, der König“. Sonst sagt das Buch Schmuel immer „der König David“ (Daʿat Mikra). Der Name steht vorn: Vor dem Amt kommt hier der Mensch, könnte man heraushören.

@@ -52,6 +52,7 @@ d52aa8a5fe	ethik
 9fbf45268d	prophetie
 dd172f5d9a	sprache
 8ff515c260	sprache
+e107084766	sprache
 403d5b443e	
 0837a6567e	
 e3e73fbc11	sprache
@@ -72,6 +73,7 @@ a181aa6fda	aufbau
 b14dd72490	aufbau
 0353f08293	
 3f091c087e	ethik
+493c69ae00	ethik
 788bae7494	ethik,aufbau
 289cb92549	
 a897fd0e40	sprache
@@ -82,6 +84,7 @@ a897fd0e40	sprache
 e24a816dea	hist
 1efbd416e7	
 48345173af	ort
+8ed58f2a55	ort
 313d869e42	
 4af6cfc998	
 43d563ea96	orient,halacha
@@ -117,6 +120,7 @@ dafd1fc136	text
 48870860ae	person
 a107778cbf	midrasch,halacha
 0349a635eb	person,ethik
+e7d7dca352	ethik,person
 d726c7c282	text
 6ae8b85e46	text
 f4bd439727	ethik,frage
@@ -150,6 +154,7 @@ f6dffb9b8b
 d234518bb2	
 217fab03d2	
 4911a5565c	
+33cb4cebd0	person,hist
 992f8a0deb	
 0d786a8f92	sprache,aufbau
 f39c295095	ethik
@@ -160,6 +165,7 @@ f50262d03d	ort,text
 4dd270248d	ort,arch
 200a75e15d	ort
 b4bf8623d9	ort,arch
+0cbf460672	arch,ort
 005f44cd9f	ort
 1a8ef7e6e2	ort,arch
 24582e8cd9	text
@@ -169,7 +175,9 @@ d285f96cfe	sprache
 072d450104	text
 0a0875d3fa	ort
 491cb37296	ort,text
+5884c6a4ee	ort
 2e5791365f	ort
+c19e904027	ort
 a2017ea614	aufbau
 9ae3ab37d2	aufbau
 ca63960501	aufbau

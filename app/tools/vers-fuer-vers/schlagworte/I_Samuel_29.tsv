@@ -6,6 +6,7 @@ b3400174a4
 8f723f1863	ethik,person
 ea0e4d310d	ethik
 d9a46d0d69	
+c5cb5ae39b	ethik
 b0cb01afa7	ethik
 37c0736609	ethik
 488b2d6c56	aufbau
@@ -31,6 +32,7 @@ c8a77ae56a
 bde7d58364	
 af9eb5ebc8	ort
 4a76c83c9c	sprache
+85601b7c6d	ort
 b37ad2d38e	ort,krieg
 2f61f6529b	aufbau
 951ff66450	ort
@@ -74,6 +76,7 @@ a55e1a856d	krieg
 1e10a7a5fe	
 550a272a00	text
 071ff1d096	sprache
+bad9133646	sprache
 05cd3a61ef	person
 6efccbd5df	
 6e487cf54a	
@@ -133,4 +136,7 @@ d6720185f1	krieg,ort
 6d6bbe72a5	krieg,ort
 62ec1ff8ef	arch,krieg
 ad7d8923d8	arch,hist
+2d477e1b3b	arch,hist
+4ff5e4aa38	arch
+d4c42cfc15	arch,orient
 ab5f9fa7bb	

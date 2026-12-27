@@ -60,6 +60,7 @@ Schmuel stellt sich selbst vor Gericht. Wer eine Klage hat, soll jetzt sprechen,
   - Geld und Körper: So Daʿat Mikra und Olam ha-Tanach. Das erste Wort meint fremden Besitz. Das zweite heißt eigentlich „zerbrechen“, also jemanden schinden, bis er nicht mehr kann.
   - Ein Unrecht der Mächtigen: So Olam ha-Tanach zum ersten Wort. Einer nutzt sein Amt aus und nimmt dem Schwächeren etwas weg.
   - Was die Halacha darunter versteht: Maimonides trennt Raub und Übervorteilung (Hilchot Gesela 1,3–4, bei Daʿat Mikra). Der Räuber reißt etwas mit Gewalt an sich. Beim „Übervorteilen“ kam das Geld mit Zustimmung des Besitzers in die fremde Hand, und dann gibt der andere es nicht mehr heraus.
+  - Zur Form: *Razoti* (רַצּוֹתִי) kommt von der Wurzel רצץ, „zerbrechen“. Man würde den Buchstaben Zade (צ) zweimal erwarten. Hier steht er nur einmal und wird verdoppelt gesprochen (Bazak, Olam ha-Tanach).
 - *Was ist mit „Lösegeld“ gemeint?* *Kofer* (כֹפֶר) ist eigentlich die Summe, mit der ein Schuldiger sein Leben freikauft (Ex 21,30). Bei Mördern ist das streng verboten (Num 35,31). Hier ist es Bestechungsgeld für einen Richter, wie in Am 5,12 (Daʿat Mikra, Bazak).
 - *Was heißt „meine Augen damit verschließen“?* *We-alim enai bo* (וְאַעְלִים עֵינַי בּוֹ) ist nicht leicht zu deuten.
   - Wegschauen für Geld: So Raschi (bei Daʿat Mikra). Olam ha-Tanach malt das Bild aus: Das Geld liegt wie eine Decke auf den Augen, und der Richter sieht die Schuld nicht mehr. Bestechung macht blind, sagt auch die Tora (Ex 23,8; Dtn 16,19).
@@ -139,6 +140,7 @@ Jedes Mal genügte es, zu Gott zu rufen. Dann kam Hilfe, ganz ohne König.
   - Awdon: So einige neuere Ausleger (bei Daʿat Mikra, Bazak und Olam ha-Tanach). *Bedan* wäre eine Kurzform von *Awdon* (עַבְדּוֹן, Ri 12,13). Von einem Krieg Awdons ist aber nichts bekannt (Daʿat Mikra), und auch er kam nach Jiftach (Bazak).
   - Barak: So steht es in der Septuaginta. Im Hebräischen sehen die beiden Namen einander ähnlich. Daʿat Mikra zweifelt: Warum sollte jemand aus dem bekannten *Barak* (בָּרָק) einen Namen machen, den niemand kennt? Auch Bazak hält das eher für eine Deutung der Übersetzer.
   - Ein vergessener Richter: So Alter, und Bazak hält es für möglich. Das Buch Schoftim muss nicht alle aufgezählt haben. Den Namen gab es wirklich, ein Bedan steht im Stammbaum Menasches (1 Chr 7,17). Ob beide etwas miteinander zu tun haben, weiß man nicht (Olam ha-Tanach).
+  - Auch hier ein Stolpern? Bazak fragt sich in einer Anmerkung, ob der rätselhafte Name zu den Stellen gehört, an denen man Schmuels Erregung hört (siehe die Einleitung zum Kapitel).
 - *Wie half sich die alte syrische Übersetzung?* Sie zählt fünf Namen auf: Dewora, Barak, Gidon, Jiftach und Schimschon. Alle kennt man aus dem Buch Schoftim. Bedan ist verschwunden, Schmuel aber auch.
 - *Warum sagt er „Schmuel“ und nicht „mich“?*
   - Er stellt sich in die amtliche Liste der Richter: So Alter.
@@ -240,6 +242,7 @@ Er nimmt nichts zurück, und trotzdem tröstet er. Auch Mosche sagte am Sinai: �
 **22 „Denn der Ewige wird sein Volk nicht verstoßen, um seines großen Namens willen. Denn es hat dem Ewigen gefallen, euch zu seinem Volk zu machen.“**
 Nach all den Vorwürfen fällt der stärkste Trost des Kapitels. Er hängt nicht daran, ob das Volk ihn verdient (Daʿat Mikra).
 - *Was hat Gottes Name damit zu tun?* Israel trägt ihn. Ginge es unter, dann würden die Völker sagen, sein Gott sei zu schwach, es zu retten (Daʿat Mikra). So hatte schon Jehoschua gebetet: „Was wirst du für deinen großen Namen tun?“ (Jos 7,9). Schmuel macht aus der Frage eine Gewissheit.
+  - Dahinter steht eine verbreitete Vorstellung: Wenn ein Volk verliert, gilt auch sein Gott als besiegt. So verstanden die Philister ihren Sieg, bis die Lade in ihren Städten sie eines Besseren belehrte (Kap. 5). Mosche beruft sich in seinen Gebeten darauf (Ex 32,12; Num 14,15–16). Bei Jecheskel nennt Gott seinen Namen als den Grund, warum er Israel trotz schwerer Schuld nicht vernichtet (Ez 20,9.22; Olam ha-Tanach).
 - *Welchem Satz der Tora antwortet Schmuel?* Mosche hatte geklagt, dass Israel Gott verstößt, *wa-jittosch* (וַיִּטֹּשׁ, Dtn 32,15). Schmuel gebraucht dasselbe Verb umgekehrt: Gott verstößt Israel nicht, *lo jittosch* (לֹא־יִטֹּשׁ; Daʿat Mikra). Auch Gidon hatte mit diesem Verb geklagt: „Nun hat uns der Ewige verstoßen“, *netaschanu* (נְטָשָׁנוּ, Ri 6,13). Auch ein Psalm wiederholt es: „Der Ewige verstößt sein Volk nicht“ (Ps 94,14).
 - *Was heißt „es hat ihm gefallen“?* *Hoʾil* (הוֹאִיל) kann man verschieden verstehen (alles bei Daʿat Mikra).
   - Er wollte es: So das Targum.

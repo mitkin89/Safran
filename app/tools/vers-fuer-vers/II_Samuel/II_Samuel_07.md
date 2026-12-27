@@ -14,6 +14,7 @@ David wohnt in einem Palast, die Lade steht in einem Zelt. Das will er ändern, 
   - „Für immer“, *ad olam* (עַד־עוֹלָם) oder *le-olam* (לְעוֹלָם), steht achtmal da: dreimal bei Natan, fünfmal bei David.
   - „Knecht“, *ewed* (עֶבֶד), heißt David zwölfmal, zweimal sagt es Gott und zehnmal er selbst. Daʿat Mikra denkt dabei an die zwölf Stämme.
   - Im letzten Vers treffen alle drei Wörter zusammen: das Haus deines Knechts für immer.
+  - „Mein Volk“, *ammi* (עַמִּי), sagt Gott in Natans Rede viermal (V. 7.8.10.11). Auch in der Botschaft an den König geht es um die Menschen, die er führen soll.
 - *Sagt das Kapitel selbst etwas von einem Bund oder einem Schwur?* Nein. Davids letzte Worte nennen die Zusage dann einen „ewigen Bund“, *berit olam* (בְרִית עוֹלָם, 23,5). In den Psalmen hat Gott sie geschworen, *nischba* (נִשְׁבַּע, Ps 132,11; Daʿat Mikra).
 - *Wo steht das alles noch einmal?* In 1 Chr 17, fast wörtlich. Die kleinen Unterschiede sind aufschlussreich, siehe zu V. 5, 14 und 23.
 - *Gehört das alles zusammen?* Manche Forscher halten einzelne Sätze oder das ganze Gebet für später eingefügt. Zwei Beobachtungen sprechen für die Einheit. Olam ha-Tanach zeigt, dass Natans Rede mit den verschiedenen „Häusern“ spielt und ihren Sinn verliert, wenn man den Satz über den Tempelbau (V. 13) streicht. Alter weist darauf hin, dass David in V. 19 ausdrücklich auf Natans Worte antwortet.
@@ -102,6 +103,7 @@ Solange das Volk unterwegs war, war Gott es auch.
 - *Wozu dann überhaupt ein festes Haus?* Leibtag antwortet: Es zeigt den Völkern, wofür Israel steht. Dazu gibt er den Vergleich eines anderen Rabbiners weiter: Ein junges Paar zieht erst von Wohnung zu Wohnung und baut später ein Haus. Beides hat seine Zeit.
 - *Und Schilo? Dort stand doch ein festes Heiligtum.* In 1 Sam 1,9 heißt es sogar „Tempel des Ewigen“, *hechal* (הֵיכַל). Nach der Mischna hatte es Mauern aus Stein, aber statt eines Daches Zeltdecken (Sevachim 14,6, bei Daʿat Mikra). Es war also halb Haus und halb Zelt.
 - *Was ist der Unterschied zwischen Zelt und Wohnstätte?* *Ohel* (אֹהֶל) ist das Zelt aus Stoffbahnen, *mischkan* (מִשְׁכָּן) der Bau aus Brettern, über den es gespannt wurde (Ex 26; 40,18–19). Oft bedeuten beide dasselbe (Daʿat Mikra, Olam ha-Tanach).
+- *Durch wie viele Zelte zog die Lade?* Die Chronik schreibt: „von Zelt zu Zelt“, *me-ohel el ohel* (מֵאֹהֶל אֶל־אֹהֶל, 1 Chr 17,5). Das passt zur Geschichte des Heiligtums. Es stand nach der Wüste in Gilgal, in Schilo, in Nov und in Gibeon (Mischna Sevachim 14).
 - *Braucht Gott ein Haus?* Schlomo sagt es bei der Einweihung selbst: Der Himmel fasst Gott nicht, wie viel weniger dieses Haus (1 Kön 8,27; Daʿat Mikra).
 
 **7 „Habe ich auf allen meinen Wegen unter den Israeliten je einen der Stämme Israels gefragt, denen ich auftrug, mein Volk Israel zu weiden: Warum habt ihr mir kein Haus aus Zedern gebaut?“**
@@ -120,6 +122,7 @@ Gott zählt auf, was er für David getan hat, und beginnt ganz unten.
   - Es zeigt, was David gelernt hat: Olam ha-Tanach erwägt, dass schon in der Berufung der Hirte steckt, der nun Menschen führt. So sagt es auch Ps 78,70–72.
 - *Was ist mit „Weide“ gemeint?* *Nawe* (נָוֶה) ist der Lagerplatz der Hirten mit Zelt, Wasser und Grasland ringsum, oder der Pferch der Schafe (Olam ha-Tanach, Daʿat Mikra). „Hinter der Herde“, *me-achar ha-zon* (מֵאַחַר הַצֹּאן), geht der Hirte.
 - *Warum „Fürst“ und nicht „König“?* *Nagid* (נָגִיד) nannte Gott schon Schaul (1 Sam 9,16; 10,1). Olam ha-Tanach fällt auf, dass Gott hier überhaupt kein Wort über den Streit um das Königtum verliert (1 Sam 8). Die Herrschaft wirkt wie der nächste Schritt auf einem ruhigen Weg: erst die Häupter der Stämme, dann die Richter, dann David.
+- *Erzählen andere die Vergangenheit auch so ruhig?* Nein. Im Buch der Richter und in Schmuels Abschiedsrede geht es im Kreis: Das Volk fällt von Gott ab, Feinde bedrücken es, es schreit um Hilfe, und ein Retter kommt (Ri 2,11–19; 1 Sam 12,8–11). Natan spricht von keiner Schuld. Olam ha-Tanach sieht darin keinen Widerspruch, sondern einen anderen Blick: Hier zählt nur, was Gott aus Güte getan hat.
 - *Warum steht „so spricht“ zweimal da?* *Ko* (כֹּה), „so“, kommt doppelt vor, weil eine Rede in der anderen steckt: Gott sagt zu Natan, was Natan als Gottes Wort zu David sagen soll (Daʿat Mikra, ähnlich Alter zu V. 5).
 
 **9 „Ich war mit dir überall, wohin du gingst, und habe alle deine Feinde vor dir ausgerottet. Ich mache dir einen großen Namen, wie die Großen der Erde ihn haben.“**
@@ -132,6 +135,7 @@ Natan hatte gesagt: Gott ist mit dir. Das bestätigt Gott hier. Falsch war nur d
 **10 „Ich gebe meinem Volk, Israel, einen Ort und pflanze es ein, sodass es an seinem Platz wohnt und nicht mehr zittern muss. Schlechte Menschen sollen es nicht mehr bedrücken wie früher,“**
 David dachte an einen Ort für Gott. Gott denkt zuerst an einen Ort für die Menschen.
 - *Hatte Israel nicht längst einen Ort?* Ja, aber keinen sicheren. Das Targum übersetzt deshalb „einen gut bereiteten Ort“. *Makom* (מָקוֹם) meint hier das Land, in dem man ruhig leben kann, noch nicht den Tempel (Olam ha-Tanach, ähnlich Daʿat Mikra). Mit fast denselben Worten gibt die Tora dem, der ohne Absicht getötet hat, einen Ort, an den er fliehen kann, *we-samti lecha makom* (וְשַׂמְתִּי לְךָ מָקוֹם, Ex 21,13).
+  - Leibtag denkt bei *makom* (מָקוֹם) auch an Jaakow, der in Bet-El auf „den Ort“ traf und dort seinen Traum hatte (Gen 28,11). Er hält den Anklang für Absicht: David steht auf dem Weg der Väter.
 - *Warum „pflanzen“?* *U-netativ* (וּנְטַעְתִּיו), „ich pflanze es ein“, macht aus dem Volk einen Baum mit Wurzeln, den kein Sturm ausreißt (Daʿat Mikra). Das Bild stammt aus dem Lied am Schilfmeer: „Du pflanzt sie ein“, *we-titaemo* (וְתִטָּעֵמוֹ), „auf dem Berg deines Erbes“. Gleich danach ist dort vom Heiligtum die Rede (Ex 15,17). Erst das Volk, dann das Haus Gottes.
 - *Was heißt „nicht mehr zittern“?* *Lo jirgas* (לֹא יִרְגַּז) kann bedeuten: keine Angst mehr vor Feinden, keine Qual mehr oder nicht mehr vertrieben werden (alles bei Daʿat Mikra).
 - *Wer sind die schlechten Menschen?* *Bene awla* (בְנֵי־עַוְלָה), wörtlich „Söhne des Unrechts“, sind die Feinde Israels. „Bedrücken“, *le-annoto* (לְעַנּוֹתוֹ), sagt die Tora von der Sklaverei in Ägypten (Ex 1,11; Daʿat Mikra, Olam ha-Tanach).
@@ -171,7 +175,9 @@ Der Sohn verliert seinen Vater David. Allein bleibt er nicht (Olam ha-Tanach).
   - Er kann sündigen: Der zweite Halbsatz rechnet fest damit und kündigt Strafe an.
   - Er ist ein bestimmter Mensch: Davids leiblicher Sohn, der den Tempel baut. David selbst bezieht den Satz auf Schlomo (1 Chr 22,10; 28,6; Daʿat Mikra).
   - So heißen auch andere: Ganz Israel nennt Gott „meinen erstgeborenen Sohn“, *beni wechori* (בְּנִי בְכֹרִי, Ex 4,22), und die Tora sagt: „Kinder seid ihr dem Ewigen“, *banim atem* (בָּנִים אַתֶּם, Dtn 14,1; Daʿat Mikra). Rabbi Akiba sah darin ein Zeichen, wie sehr Gott Israel liebt (Avot 3,14).
+- *Wer nennt hier wen Vater?* In unserem Vers sagt es Gott, und er sagt es von Davids Sohn. In Ps 89 sagt es David selbst zu Gott: „Mein Vater bist du“, *awi atta* (אָבִי אָתָּה, Ps 89,27). Gott macht ihn dort zu seinem „Erstgeborenen“, *bechor* (בְּכוֹר, 89,28). Das erklärt der Psalm gleich mit: Er soll der höchste unter den Königen der Erde sein. Es geht also um einen Rang und nicht um Abstammung (Olam ha-Tanach).
 - *Wie dachten die Nachbarn?* In Ägypten galt der Pharao als Gott oder als Sohn des Sonnengottes. Olam ha-Tanach hält es für möglich, dass Natans Worte das bewusst abwehren: Israels König steht Gott nahe, aber Göttliches ist nichts an ihm. Er bekommt Schläge „wie Menschen“, *bene adam* (בְּנֵי אָדָם). Auch Daʿat Mikra betont diesen Unterschied.
+  - Auch die Hethiter kannten solche Bilder: Ein goldener Anhänger aus Kleinasien, gut vier Zentimeter hoch, zeigt eine Göttin auf einem Thron. Auf den Knien hält sie eine kleine Gestalt, vielleicht den König. Er stammt aus der Späten Bronzezeit (Olam ha-Tanach).
 - *Was bedeutet die „Rute von Menschen“?* *Schewet anaschim* (שֵׁבֶט אֲנָשִׁים) wird verschieden erklärt.
   - Eine milde Strafe: So Daʿat Mikra. Ein Vater, der sein Kind erzieht, will es nicht vernichten. Das Gegenteil ist der „eiserne Stab“, *schewet barsel* (שֵׁבֶט בַּרְזֶל, Ps 2,9).
   - Strafe, aber keine Auslieferung: So Daʿat Mikra zu den „Schlägen“. Gott selbst straft den König. Feinden fällt er nicht in die Hände. Darum bittet David später auch für sich (24,14).
@@ -186,6 +192,8 @@ Das ist der Unterschied zwischen den beiden ersten Königen, in einem Satz.
 - *Welches Verb kehrt wieder?* „Weichen“. *Lo jasur* (לֹא־יָסוּר), „sie weicht nicht“, und zweimal *hasiroti* (הֲסִרֹתִי), „ich habe entfernt“: erst die Treue von Schaul und dann Schaul selbst (Daʿat Mikra, Alter). Schon bei Davids Salbung hieß es, dass Gottes Geist von Schaul gewichen war, *sara* (סָרָה, 1 Sam 16,14).
 - *Ist das gerecht? Auch David hat schwer gesündigt.* Strafe trifft beide Häuser. Verschieden ist, was danach kommt: Schaul verliert das Königtum, Davids Haus wird bestraft und bleibt. Dass David nach seiner Sünde König bleibt, versteht man nur von diesem Vers her. Leibtag sieht darin eine Grundfrage des Buches, siehe die Einleitung zu 1 Sam 1 und zu 1 Sam 15,29.
 - *Warum wird Schaul erst jetzt erwähnt?* In Gottes Rückblick (V. 7–11) kommen Stämme, Richter und David vor, Schaul nicht. Er erscheint nur als der, den Gott entfernte (Olam ha-Tanach). In der Chronik heißt er bloß „der vor dir war“ (1 Chr 17,13). Auch in der Septuaginta fehlt hier sein Name.
+  - Soll man Schaul vergessen? Olam ha-Tanach vermutet es. Schon zu Davids Zeit oder bald danach habe man begonnen, David wie den ersten König Israels zu behandeln. Auch in Ps 78,70 folgt David, ohne dass Schaul genannt wird.
+  - Was dagegen spricht: Das Buch selbst macht nicht mit. Es erzählt ausführlich, wie Schaul König wurde, und auch, wie sehr man damals darum stritt. Darauf weist derselbe Beitrag hin.
 
 **16 „Dein Haus und dein Königtum sollen vor dir Bestand haben für immer. Dein Thron soll feststehen für immer.“**
 Zweimal „für immer“ in einem Vers. Damit endet Gottes Rede.
@@ -196,6 +204,8 @@ Zweimal „für immer“ in einem Vers. Damit endet Gottes Rede.
   - Kein anderes Haus tritt an seine Stelle: Das ist zugesagt. Dass immer gerade ein König regiert, ist nicht zugesagt.
   - Jirmejahu vergleicht es mit den Priestern: Auch sie sind für immer erwählt, obwohl sie nicht immer im Tempel dienen können. So wenig Tag und Nacht aufhören, so wenig endet der Bund mit David (Jer 33,17–22).
   - Darum betet man bis heute: Im täglichen Gebet bittet Israel, dass der „Spross Davids“ bald aufblüht (Daʿat Mikra).
+- *Darf man so mit Gott reden wie Ps 89?* Der Ausleger Ibn Esra erzählt von einem großen und frommen Gelehrten in Spanien. Dieser Mann las den Psalm nicht und wollte ihn auch nicht hören, so hart fand er die Worte gegen Gott (bei Bazak). Der Psalm steht trotzdem in der Bibel.
+- *Und die Könige aus anderen Familien?* Im 2. und 1. Jh. v. regierten in Jerusalem die Hasmonäer, eine Priesterfamilie. Nachmanides nennt das eine Sünde, obwohl er sie sonst als Fromme achtet: Sie waren nicht aus Davids Haus. Darin sieht er den Grund, warum ihre eigenen Knechte sie am Ende stürzten (zu Gen 49,10, bei Bazak).
 - *Gilt die Zusage ohne Bedingung?* Hier klingt es so: Der Sohn kann bestraft, aber nicht abgesetzt werden. An anderen Stellen steht ein „Wenn“, *im* (אִם): wenn die Söhne Gottes Gebote halten (Ps 132,12; 1 Kön 2,4; 9,4–5).
   - Zwei Blickwinkel: So Bazak. Natan spricht davon, dass kein anderes Königshaus kommt, und das gilt immer. Das Buch der Könige blickt auf den Untergang zurück und fragt, wovon es abhängt, ob gerade ein König auf dem Thron sitzt.
   - Auch hier steckt eine Bedingung: Diese Möglichkeit erwägt Abarbanel. Dann hieße der Vers: Wenn dein Haus treu bleibt, wird dein Thron feststehen.
@@ -204,11 +214,13 @@ Zweimal „für immer“ in einem Vers. Damit endet Gottes Rede.
 **17 Genau diese Worte und genau diese Vision gibt Natan an David weiter.**
 Natan lässt nichts weg, auch nicht, dass er selbst sich geirrt hat.
 - *Warum „Worte“ und „Vision“?* *Ha-dewarim* (הַדְּבָרִים) und *ha-chisajon* (הַחִזָּיוֹן) meinen dasselbe, die eine Botschaft der Nacht (Daʿat Mikra). Abarbanel (bei Daʿat Mikra) trennt sie: Die Worte galten David und seiner Zeit, die Vision den Nachkommen in ferner Zukunft.
+- *Wie viele Namen hat die Prophetie?* Ein Midrasch zählt zehn hebräische Wörter dafür (Bereschit Rabba 44,6). Eines davon ist *chason* (חָזוֹן), „Vision“. Unser Wort *chisajon* (הַחִזָּיוֹן) gehört zur selben Familie.
 
 **18 König David kommt, setzt sich vor den Ewigen und sagt: „Wer bin ich, mein Herr, Ewiger, und was ist mein Haus, dass du mich bis hierher gebracht hast?“**
 David geht in das Zelt, in dem die Lade steht (Alter, Daʿat Mikra). Über den Tempel, den er nicht bauen darf, verliert er kein Wort.
 - *Ist er nicht enttäuscht?* Er zeigt es nicht. Bazak und Leibtag fällt auf, dass er nur dankt. Er redet von dem, was er bekommen hat.
 - *Darf man vor Gott sitzen?* Im Tempelhof standen alle. Der Talmud kennt eine Ausnahme: Nur Könige aus Davids Haus dürfen dort sitzen (Joma 25a, bei Daʿat Mikra). Radak nennt auch eine andere Erklärung: *Wa-jeschew* (וַיֵּשֶׁב) bedeute hier, dass er sich zum Gebet sammelte.
+- *Wie sah ein betender Mensch damals aus?* Olam ha-Tanach zeigt eine kleine Figur aus vergoldeter Bronze aus Larsa in Mesopotamien (18. Jh. v.). Der Mann kniet auf einem Bein und hebt die rechte Hand vor das Gesicht. David dagegen sitzt.
 - *Woran erinnert das Wort „sitzen“?* An den Anfang. In V. 1 „sitzt“ der König in seinem Haus, *jaschaw ha-melech* (יָשַׁב הַמֶּלֶךְ). Jetzt sitzt er vor Gott. Mit demselben Verb beginnen beide Hälften des Kapitels (Alter).
 - *Was meint er mit „mein Haus“?* *Weti* (בֵיתִי) ist hier die Familie, aus der er kommt. So bescheiden sprach er schon, als er Schauls Schwiegersohn werden sollte: „Wer bin ich?“, *mi anochi* (מִי אָנֹכִי, 1 Sam 18,18). Dabei war sein Vater ein angesehener Mann (Daʿat Mikra). Leibtag sieht darin den Unterschied zu Schaul: David wurde groß und hielt sich weiter für klein.
 - *Was steht in der Septuaginta?* Statt „dass du mich bis hierher *gebracht* hast“, *hawiotani* (הֲבִיאֹתַנִי), liest sie: „dass du mich so sehr *geliebt* hast“.
@@ -252,6 +264,7 @@ Kein Gott ist wie du, also ist auch kein Volk wie deines (Radak, bei Daʿat Mikr
   - Die Völker Kanaans und ihre Götzen: So Daʿat Mikra und viele neuere Ausleger (bei Olam ha-Tanach).
   - Ägypten und seine Götter: So Olam ha-Tanach. An ihnen hielt Gott Gericht (Ex 12,12).
   - Israels eigener Gott: So ein Midrasch (bei Daʿat Mikra und Olam ha-Tanach). Als Israel frei wurde, wurde Gott sozusagen mit ihm befreit. Er litt ja auch mit ihm.
+  - Derselbe Gedanke lebt in einem Gebet weiter: Am Laubhüttenfest ging man im Tempel um den Altar und rief nach Rabbi Jehuda *ani waho hoschia na* (Mischna Sukka 4,5). Der Jerusalemer Talmud versteht: „Ich und er, hilf doch!“ Olam ha-Tanach erklärt das so: Wenn Gott Israel rettet, wird sozusagen auch er gerettet.
 - *Warum steht das Verb in der Mehrzahl?* „Gott gingen“, *halchu Elohim* (הָלְכוּ־אֱלֹהִים), ist eine Form der Ehrfurcht wie in Jos 24,19 (Daʿat Mikra, Olam ha-Tanach). Die Chronik hat die Einzahl (1 Chr 17,21). Das Targum denkt an Gottes Boten, Raschi an Mosche und Aharon.
 - *Was heißt „das eine Volk“?* *Goi echad* (גּוֹי אֶחָד) bedeutet: einmalig, so wie Gott einer ist, *echad* (אֶחָד, Dtn 6,4; Daʿat Mikra). Der Talmud macht daraus ein Gespräch, in dem Gott und Israel einander loben (siehe zu Dtn 26,19). In der Septuaginta steht „ein *anderes* Volk“: Welches andere Volk auf der Erde wäre wie Israel? *Echad* (אֶחָד), „eins“, und *acher* (אַחֵר), „ein anderer“, sehen im Hebräischen fast gleich aus.
 

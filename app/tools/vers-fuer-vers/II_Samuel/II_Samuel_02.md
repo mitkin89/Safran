@@ -10,6 +10,7 @@ Schaul ist tot, und Israel hat auf einmal zwei Könige. David fragt Gott, zieht 
   - Der Riss war alt: Auch das sagt Daʿat Mikra. Schon in der Richterzeit gingen Jehuda und die übrigen Stämme oft getrennte Wege (siehe zu 1 Sam 11,8).
 - *Warum hielt das Volk an Schauls Haus fest?* Olam ha-Tanach liest daraus, wie viel Vertrauen Schaul gewonnen hatte. Selbst nach der Niederlage am Gilboa liefen die Stämme nicht von allein zu David über. Ähnlich Leibtag: Dass Awner das Reich noch einmal aufbauen konnte, zeigt, wie fest Schaul es gegründet hatte.
 - *Wo sind die beiden Könige während der Schlacht?* Sie kommen nicht vor. Leibtag nennt es einen Krieg der Generäle. Auch Daʿat Mikra nimmt an, dass die Feldherren auf eigene Faust handelten. Ralbag betont, dass David Schauls Familie nicht verfolgte. Er hielt den Eid, den er Schaul geschworen hatte (1 Sam 24,22–23).
+- *Spielt der Erzähler den Bruderkrieg herunter?* Ein Beitrag in Olam ha-Tanach vermutet es. Der Verfasser stehe auf Davids Seite. Darum erzähle er nur von einer einzigen Schlacht und lasse im Dunkeln, dass auch David für die Spaltung verantwortlich war. Dagegen spricht, dass das Buch offen sagt, der Krieg habe lange gedauert (3,1). Auch dass Jehuda allein handelte, verschweigt es nicht (V. 4).
 - *Welches Wort zieht sich durch die Schlacht?* „Hinter“, *achare* (אַחֲרֵי). In V. 19–30 steht es in verschiedenen Formen dreizehnmal: Einer läuft hinter dem anderen her, und am Schluss lassen sie voneinander ab. Ganz ähnlich klingt „Bruder“, *ach*. Asael ist „dein Bruder“, *achicha* (אָחִיךָ, V. 22), die Gegner sind „ihre Brüder“, *achehem* (אֲחֵיהֶם, V. 26). Man jagt also hinter seinem Bruder her.
 - *Zwei Listen rahmen den Abschnitt:* Am Anfang stehen sechs Namen von Gebieten, über die Isch-Boschet herrscht (V. 9). Am Ende stehen sechs Söhne, die David in Hebron geboren werden (3,2–5; Daʿat Mikra). Das eine Haus zählt Land, das andere hat Zukunft.
 
@@ -39,6 +40,10 @@ Das ist kein Feldzug, sondern ein Umzug. Zu den Frauen siehe zu 1 Sam 25.
 - *Was sagten die Philister dazu?* Der Text schweigt. David war bis eben der Gefolgsmann ihres Königs Achisch.
   - Sie waren einverstanden: So Alter und Olam ha-Tanach. Für die Philister blieb David ihr Mann, der gegen Schauls Haus stand. Zwei schwache Reiche waren ihnen lieber als ein starkes.
   - Sie warteten ab: So Daʿat Mikra (Einleitung). Sie hofften, dass Jehuda und Israel einander schwächen. Erst als David König über alle wurde, griffen sie an (5,17).
+  - Und warum schweigt der Text? Nach Olam ha-Tanach mit Absicht. Eine Abmachung mit den Philistern hätte schlecht zu dem Ruhm gepasst, dass David das Land von ihnen befreite.
+- *Haben die Männer Jehudas ihn freiwillig gewählt?* Ein Beitrag in Olam ha-Tanach (zu 1 Sam 30) bezweifelt es.
+  - Der Verdacht: David kommt mit einer bewaffneten Truppe und siedelt sie rund um Hebron an (V. 3). Der Beitrag vermutet, dass er sich mit Gewalt und im Schutz der Philister durchsetzte. Für seine Leute hätten wohl andere ihr Land verloren.
+  - Was dagegen spricht: Davon steht nichts im Text. Dort kommen die Männer Jehudas von sich aus und salben ihn. Kurz vorher heißen ihre Ältesten seine Freunde (1 Sam 30,26).
 - *Warum erzählt man David von Jawesch-Gilead?* Die Stadt hatte Schauls Leichnam unter Lebensgefahr geholt (1 Sam 31,11–13).
   - David hatte gefragt: Als Nachfolger wollte er wissen, ob Schaul würdig begraben war. Darum steht die Nachricht gleich nach der Salbung (Daʿat Mikra).
   - Jemand wollte die Stadt anschwärzen: So eine zweite Erklärung in Daʿat Mikra. Der Bote meinte: „Das sind Schauls Anhänger.“ David aber hört daraus nur, dass sie Gutes getan haben.
@@ -49,6 +54,7 @@ Das ist die erste Tat des neuen Königs, von der wir hören. Er lobt Menschen, d
 - *Meint David es ehrlich, oder ist es Politik?* Bazak hält beides für möglich, und das eine schließt das andere nicht aus.
   - Politik: Jawesch stand so fest zu Schaul wie kaum eine andere Stadt. Wer sie gewann, konnte auch die übrigen gewinnen. David will das Land mit Worten einigen, nicht mit dem Schwert (Bazak, ähnlich Leibtag). Alter nennt die Botschaft einen klugen Schachzug.
   - Überzeugung: Güte, *chessed* (hier *ha-chessed*, הַחֶסֶד), soll zu diesem Königtum gehören. David erweist sie später auch Jonatans Sohn (9,1), dem König von Ammon (10,2) und den Söhnen Barsillais (1 Kön 2,7). Schon seine Urgroßmutter Rut war dafür bekannt (Bazak). Daʿat Mikra erinnert an Jes 16,5: Der Thron im Zelt Davids wird „durch Güte“ gegründet, *ba-chessed* (בַּחֶסֶד).
+- *Ist Güte weniger wert, wenn man etwas zurückgibt?* Bazak bemerkt, dass David immer Gutes erwidert. Jonatan, der König von Ammon und Barsillai waren zuerst gut zu ihm, und Jawesch dankt Schaul für seine Rettung. Kleiner macht das die Güte nicht. Wer dankt, stellt sich nicht über den anderen. Er weiß, dass er ihm etwas schuldet.
 - *Was bedeutet „Güte“ hier?* Mehr zu tun, als man muss, aus Treue und Liebe. „*Diese* Güte“ heißt es, weil die Männer dafür ihr Leben eingesetzt hatten (Daʿat Mikra).
 - *Wer hat früher so gesprochen?* Schaul selbst. „Gesegnet seid ihr dem Ewigen“, *beruchim atem la-Adonai* (בְּרוּכִים אַתֶּם לַיהוָה), sagte er zu den Leuten von Sif, als sie ihm David verraten wollten (1 Sam 23,21). Jetzt segnet David mit denselben Worten Schauls treueste Freunde. Bazak findet darin eine feine Ironie.
 - *Was steht in der Septuaginta?* Dort ist der Satz länger: „… an Schaul, dem Gesalbten des Ewigen, und habt ihn und seinen Sohn Jonatan begraben.“ David nennt hier also auch seinen toten Freund. Und den Titel „Gesalbter“ gab er Schaul schon damals, als er ihn verschonte (1 Sam 24,7).
@@ -83,10 +89,13 @@ Von nun an gibt es zwei Königreiche. Beim zweiten fällt auf, wer hier handelt:
   - Unter Freunden: In Gilead hatte Schaul seit der Rettung von Jawesch treue Anhänger (Olam ha-Tanach, Bazak).
   - Ein alter heiliger Ort: Hier begegneten Jaakow Engel (Gen 32,2–3). Später gehörte die Stadt den Leviten (Jos 21,36; Bazak, Olam ha-Tanach).
   - Ausgerechnet dorthin flieht später auch David, vor seinem eigenen Sohn (17,24; Daʿat Mikra). Wo die Stadt lag, ist umstritten (siehe zu Jos 13,26).
+  - Auch später noch bedeutend: Unter Schlomo saß hier einer seiner Statthalter (1 Kön 4,14). Pharao Schischak zählt den Ort im 10. Jh. v. zu denen, die er bezwang. Damals wurde er zerstört und kam nie wieder zu solcher Bedeutung (Olam ha-Tanach).
 
 **9 Er machte ihn zum König über Gilead, über die Aschuriter, über Jesreel, über Efrajim, über Binjamin, über ganz Israel.**
 - *Gehörte ihm das alles sofort?* Wohl nicht. Die Liste erzählt nach Alter (mit S. Bar-Efrat), Bazak und Leibtag, wie das Reich Stück für Stück wuchs. Es begann im Osten und griff dann über den Jordan. „Ganz Israel“, *Jisrael kullo* (יִשְׂרָאֵל כֻּלֹּה), kam zuletzt. Auch Daʿat Mikra hält das für möglich. Wenn Awner in Jesreel regierte, muss er die Philister dort vertrieben haben (Daʿat Mikra).
   - Anders Olam ha-Tanach: Die letzten Worte fassen nur zusammen, was vorher aufgezählt wurde. Wie viel Isch-Boschet westlich des Jordan wirklich zu sagen hatte, bleibt dort offen.
+- *Was erfährt man dabei über Schaul?* Mehr, als das Buch sonst sagt. Isch-Boschet erbt den Norden und Osten, David bekommt den Süden. Zusammengenommen ergibt das, was Schaul beherrscht hatte. Olam ha-Tanach schließt daraus: Nicht erst David, sondern schon Schaul hat die Stämme von Dan bis Beerscheba in einem Reich vereint.
+- *Warum wechselt das kleine Wort für „über“?* Vor Gilead, den Aschuritern und Jesreel steht *el* (אֶל), vor Efrajim, Binjamin und Israel *al* (עַל). Daʿat Mikra fällt auf, dass die ersten drei Gegenden sind und die anderen Stämme. Es hält das wohl nur für Abwechslung im Ausdruck.
 - *Wer sind die Aschuriter?* *Ha-aschuri* (הָאֲשׁוּרִי) klingt wie „Assyrer“. Das ferne Assyrien kann aber nicht gemeint sein (Bazak).
   - Der Stamm Ascher in Galiläa: So das Targum, das „Haus Ascher“ übersetzt. Ihm folgen Bazak, Alter und Olam ha-Tanach. Dann läuft die Liste schön von Norden nach Süden: Galiläa, Jesreel, Efrajim, Binjamin.
   - Eine Gegend am Rand der Wüste, östlich von Gilead: So Daʿat Mikra. Dort lebten Nachkommen Awrahams mit diesem Namen, *Aschurim* (אַשּׁוּרִם, Gen 25,3). Zu Schauls Zeit hatte Reuwen dort Land gewonnen (1 Chr 5,10).
@@ -100,6 +109,7 @@ Von nun an gibt es zwei Königreiche. Beim zweiten fällt auf, wer hier handelt:
   - Eine Lücke am Anfang: So Kitchen. Nach der Niederlage lag alles am Boden. Awner brauchte drei bis vier Jahre, bis er einen König einsetzen konnte. Danach berieten die Stämme noch etwa ein Jahr, bevor sie zu David kamen. Isch-Boschets Zeit setzt Kitchen um 1006 bis 1004 v. an.
   - Eine Lücke am Ende: Das bevorzugt ein Beitrag in Olam ha-Tanach. Beide wurden gleich nach Schauls Tod König. Nach Isch-Boschets Tod musste David noch jahrelang warten, bis er stark genug war, sich den Philistern zu widersetzen.
   - Keine Zählung, sondern ein Urteil: So Leibtag. Zwei Jahre, hier *u-schtajim schanim* (וּשְׁתַּיִם שָׁנִים), nennt der Text auch bei Schaul, *u-schete schanim* (וּשְׁתֵּי שָׁנִים, 1 Sam 13,1). Auch dort passt die Zahl nicht. Das Buch meine damit: Dieses Königtum hatte keinen Bestand. Bazak nennt das als zweite Möglichkeit, und ein anderer Beitrag in Olam ha-Tanach denkt ähnlich.
+  - Eine absichtlich kleine Zahl: Das vermutet dieser andere Beitrag. Das Buch wolle Schaul und seinen Sohn wie ein kurzes Zwischenspiel aussehen lassen, David dagegen regiert volle vierzig Jahre (5,4). In Wirklichkeit habe Schaul über zwanzig Jahre regiert und Isch-Boschet mehr als sieben. Verstecken will das Buch die Spannung allerdings nicht, denn die siebeneinhalb Jahre stehen gleich daneben.
 - *War er wirklich schon vierzig?* Manche Forscher bezweifeln es und denken an einen Jugendlichen, der zu jung für den Krieg war. Andere halten vierzig für eine runde Zahl. Olam ha-Tanach findet die Einwände schwach und lässt die Zahl stehen. Dann war Isch-Boschet älter als David, der mit dreißig König wurde (5,4).
 
 **12 Awner zieht mit den Leuten Isch-Boschets von Machanajim nach Gibeon.**
@@ -124,6 +134,7 @@ Das ist ein weiter Weg, vom Osten über den Jordan und hinauf ins Gebirge.
 - *Gibt es den Teich noch?* In el-Dschib, dem alten Gibeon, wurde ein riesiger runder Schacht ausgegraben. Er ist knapp zwölf Meter breit und fast elf Meter tief. An der Wand führt eine Treppe hinunter, von unten geht ein Gang weiter zum Wasser (Olam ha-Tanach). Zum Ort siehe zu Jos 9,3.
   - Das ist unser Teich: So der Ausgräber J. B. Pritchard (bei Olam ha-Tanach) und Daʿat Mikra. Auch „das große Wasser in Gibeon“ in Jer 41,12 meine ihn wohl.
   - Eher nicht: So ein Beitrag in Olam ha-Tanach. Ein Teich, *berecha* (הַבְּרֵכָה), sammelt Quellwasser im Freien. Gekämpft wurde auf einem Feld (V. 16), nicht mitten in der Stadt. Der Schacht könnte auch erst später angelegt worden sein.
+  - Gibeon baute später noch einmal: In der Königszeit reichte das Wasser im Schacht wohl nicht mehr. Man grub von der Stadt aus einen Treppengang zum Quellwasser am Fuß des Hügels. Von außen konnte man die Wasserkammer bei einer Belagerung versperren und tarnen. Ähnliche Anlagen gibt es in Megiddo und Jerusalem (Olam ha-Tanach).
 
 **14 Awner sagt zu Joaw: „Die jungen Männer sollen doch aufstehen und vor uns spielen!“ Joaw sagt: „Sie sollen aufstehen.“**
 - *Was für ein „Spiel“ soll das sein?* *Wisachaku* (וִישַׂחֲקוּ) heißt „sie sollen spielen“ oder „eine Vorführung geben“. Von Schimschon verlangten die Philister dasselbe (Ri 16,25).
@@ -189,10 +200,12 @@ Beim ersten Mal sprach er in Andeutungen, jetzt redet er offen (Bazak).
 - *Wie kann man mit dem hinteren Ende töten?* Auch dort saß eine Metallspitze, damit man den Speer in die Erde stecken konnte. In Bet-Schean fand man eine aus Bronze (Daʿat Mikra). Ralbag erklärt, der Speer habe zwei Spitzen gehabt, eine vorn und eine hinten.
 - *Wie ging das zu?* Awner drehte sich nicht um. Alter spricht vom Trick eines alten Soldaten: plötzlich stehen bleiben und den Speer nach hinten stoßen. Asael lief mit voller Wucht hinein. Bazak betont eher Awners gewaltige Kraft. Asael hatte seinen Gegner völlig unterschätzt.
 - *Wo traf er ihn?* *Ha-chomesch* (הַחֹמֶשׁ) kommt nur in 2 Sam vor. Gemeint ist die weiche Stelle zwischen Rippen und Hüfte (Daʿat Mikra). Der Talmud hört *chamesch*, „fünf“, heraus und denkt an die fünfte Rippe, wo Leber und Galle sitzen (Sanhedrin 49a). Mit demselben Wort endet auch Awners Leben: Joaw trifft ihn „in den Leib“, *ha-chomesch* (3,27).
+  - Oder das Herz: Das erwägt Ralbag. „Bewaffnet“ heißt *chamuschim* (hier *wa-chamuschim*, וַחֲמֻשִׁים, Ex 13,18). Das Herz sei gleichsam die Waffe des Menschen, denn es hält ihn am Leben.
 - *War es Mord oder Notwehr?* Im Talmud streiten darüber Schlomo und Joaw (Sanhedrin 49a).
   - Schlomo: Asael war ein *rodef*, ein Verfolger, der töten will. Awner durfte sich wehren.
   - Joaw: Dann hätte er ihn nur verletzen müssen. Wer genau die fünfte Rippe trifft, der hätte auch einen Arm oder ein Bein treffen können.
   - Bazak hält es für möglich, dass der Talmud damit auch Awner tadelt. Der Text zeigt aber, dass er Asael zweimal gewarnt hat.
+- *Liegt es in der Familie?* Bazak sieht in Asael denselben Zug wie in seinen Brüdern: mutig, aber hitzig. Awischai will Schaul töten (1 Sam 26,8) und später Schimi (16,9). Joaw tötet Awner, Awschalom und Amasa. Asaels Ungestüm kostet ihn selbst das Leben.
 - *Warum bleiben alle stehen?*
   - Aus Achtung: So Daʿat Mikra. Sie wollten ihrem gefallenen Anführer die Ehre erweisen und sich um ihn kümmern.
   - Aus Entsetzen: So Bazak. Der Anblick nahm ihnen den Schwung des Sieges.
@@ -201,6 +214,7 @@ Beim ersten Mal sprach er in Andeutungen, jetzt redet er offen (Bazak).
 **24 Joaw und Awischai jagen Awner weiter nach. Als die Sonne untergeht, kommen sie zum Hügel Amma vor Giach, auf dem Weg zur Wüste von Gibeon.**
 Alle anderen bleiben stehen, nur die beiden Brüder nicht. Sie wollen Asaels Blut rächen (Daʿat Mikra).
 - *Wohin flieht Awner?* Nach Osten, hinab zum Jordan, denn er muss zurück nach Machanajim (Olam ha-Tanach). Die „Wüste von Gibeon“ war wohl das Weideland am Osthang des Gebirges (Daʿat Mikra).
+- *Welchen Weg nahm er?* Vom Gebirge führen hier zwei alte Wege hinunter in Richtung Jericho, einer südlich und einer nördlich der Schlucht Wadi Suwenit (Olam ha-Tanach). Es ist die Schlucht aus der Geschichte von Jonatan und Michmas (1 Sam 14).
 - *Was bedeuten die Namen?* Der Ort ist nicht gefunden. *Amma* (אַמָּה) könnte eine Wasserleitung meinen, *Giach* (גִיחַ) hervorbrechendes Wasser, wie bei der Quelle Gichon in Jerusalem (Daʿat Mikra, Olam ha-Tanach). Alter überlegt, ob beides zu den Wasseranlagen von Gibeon gehörte. Die Septuaginta schreibt statt Giach *Gai*, was an das hebräische Wort für „Tal“ erinnert. Olam ha-Tanach hält das nicht für den ursprünglichen Text: Aus dem bekannten Wort wäre kaum das seltene geworden.
 
 **25 Die Binjaminiter sammeln sich hinter Awner. Sie schließen sich zu einem einzigen Verband zusammen und stellen sich oben auf einen Hügel.**

@@ -95,6 +95,7 @@ Chuschai rechnet nicht mit Zahlen, sondern mit Gerüchten. Eine kleine Schlappe 
   - Der Aufstand lebt von der Stimmung: So Bazak. Bisher läuft alles auf Awschalom zu. Hört man von einer ersten Niederlage, kippt das.
   - In der Nacht sieht keiner etwas: So Radak (bei Daʿat Mikra). Man hört nur Geschrei und weiß nicht, wer schreit. Jeder hält David für stärker und denkt darum, die eigenen Leute seien geschlagen.
 - *Wo soll David stecken?* In einer „Grube“, *pachat* (hier *ha-pechatim*, הַפְּחָתִים). So hießen Fallgruben für Tiere, aber auch Felsspalten und Höhlen (Daʿat Mikra). In der Septuaginta steht „auf einem der Hügel“. Chuschai bleibt absichtlich unbestimmt: „eine der Gruben“, „irgendein Ort“. Es gibt viele davon, und niemand weiß, wo man suchen soll.
+- *Ist die „Grube“ männlich oder weiblich?* Hier steht die weibliche Zahl, *achat ha-pechatim* (אַחַת הַפְּחָתִים), „eine der Gruben“. In 18,17 ist dasselbe Wort männlich. Daʿat Mikra erklärt: Das *t* am Ende gehört zur Wurzel. Weil viele weibliche Wörter auf *t* enden, behandelte man auch dieses manchmal so. Vielleicht gibt es das Wort auch einfach in beiden Geschlechtern, wie „Weg“ oder „Sonne“.
 - *Ein Wort kehrt zurück:* Am Ende liegt nicht David in einer Grube. Awschalom selbst wird in „die große Grube“ gelegt, *ha-pachat ha-gadol* (הַפַּחַת הַגָּדוֹל, 18,17). Daʿat Mikra (Einleitung) sieht darin einen Kreis aus Schuld und Folge.
 - *Wo nennt Chuschai Awschalom beim Namen?* Nur hier. In seiner ganzen Rede fällt *Awschalom* (אַבְשָׁלֹם) ein einziges Mal, und zwar im Satz über die Niederlage. Bazak sieht darin Absicht: Die Schlappe würde Awschaloms Namen tragen.
 
@@ -167,8 +168,10 @@ Eine Nachricht, drei Etappen: von den Priestern zur Dienerin, von ihr zu den jun
   - Am Zusammenfluss zweier Täler: So Daʿat Mikra und Olam ha-Tanach. Südöstlich der Davidsstadt treffen sich das Kidrontal und das Hinnomtal. Dort liegt der Hiobsbrunnen. Alter hält die Lage für nicht gesichert.
   - Ein guter Treffpunkt: Hier liefen Wege nach Jehuda, nach Binjamin und in die Wüste zusammen, wo David war (Olam ha-Tanach).
   - Eine verschwundene Quelle: Heute gibt es dort nur einen tiefen Brunnen. Forscher vermuten, dass ein Erdbeben im 8. Jh. v., zur Zeit des Königs Usija, die Quelle versiegen ließ (vgl. Sach 14,5; Olam ha-Tanach).
+  - Vielleicht hat man ihr das Wasser weggenommen: Olam ha-Tanach denkt daneben an die Könige von Jehuda. Die Quelle Rogel lebte demnach vom Wasser des Gichon, das weiter oben entspringt und ins Kidrontal floss. Als man es in Becken und Kanäle leitete und zuletzt durch Chiskijahus Tunnel, blieb für Rogel nichts übrig. Der Brunnen, den man später grub, ist 38 Meter tief.
 - *Was bedeutet „Rogel“?* Das Targum übersetzt „Quelle des Walkers“. Der *rogel* (רֹגֵל) reinigt Kleider, indem er sie mit dem Fuß tritt, *regel* (רֶגֶל; Radak, bei Daʿat Mikra). Das passt zu einer Dienerin, die waschen geht.
 - *Was geschah an dieser Quelle später?* Dort ließ sich Davids Sohn Adonija als König feiern, als sein Vater noch lebte (1 Kön 1,9; Olam ha-Tanach).
+- *Warum feiert man einen König an einer Quelle?* Olam ha-Tanach denkt an die Art dieser Quellen. Im Kalkstein kann Wasser stoßweise kommen: Es strömt, hört auf und strömt wieder. Das erschien den Menschen wie ein Wunder, und so wurden solche Orte heilig. Auch Schlomo wird an einer Quelle zum König gesalbt, am Gichon (1 Kön 1,38).
 
 **18 Ein junger Mann sieht sie und meldet es Awschalom. Da gehen die beiden eilig fort und kommen in das Haus eines Mannes in Bachurim. Der hat einen Brunnen in seinem Hof, und sie steigen hinein.**
 Die Tarnung ist aufgeflogen.
@@ -186,6 +189,7 @@ Eine Frau denkt schneller als alle Verfolger.
 - *Woran erinnert die Geschichte?* An Rachaw in Jericho (Jos 2). Zwei Männer sind heimlich unterwegs, eine Frau versteckt sie und schickt die Verfolger in die falsche Richtung, und jedes Mal folgt ein Zug über den Jordan (Alter, Bazak, Olam ha-Tanach, Daʿat Mikra).
   - Ein gutes Vorzeichen: So Olam ha-Tanach, der das vorsichtig erwägt, und ähnlich Alter. Damals fiel Jericho, und nun wird Awschaloms Heer fallen.
   - Ein trauriges Spiegelbild: So Bazak. Jehoschua zog von Osten nach Westen *in* das Land. David geht von Westen nach Osten *hinaus*. Selbst die Verstecke sind umgekehrt. Rachaw brachte die Männer hinauf aufs Dach, *heelatam* (הֶעֱלָתַם, Jos 2,6). Hier steigen sie hinunter in den Brunnen, *wa-jeredu* (וַיֵּרְדוּ, V. 18).
+  - Eine Verbündete, mit der niemand rechnet: Auch das haben beide Geschichten nach Bazak gemeinsam. Rachaw gehört zu Jericho, das Israel angreifen will. Die Frau in Bachurim lebt mitten unter Schauls Stamm, aus dem Schimi kam.
 
 **20 Awschaloms Diener kommen zu der Frau ins Haus und fragen: „Wo sind Achimaaz und Jonatan?“ Die Frau sagt zu ihnen: „Sie sind schon über das Wasser.“ Sie suchen, finden nichts und kehren nach Jerusalem zurück.**
 Die Frau streitet gar nicht ab, dass die beiden da waren. Sie schickt die Verfolger nur weiter, so wie Rachaw (Jos 2,4–5; Bazak).
@@ -222,15 +226,18 @@ Beide sind nun östlich des Flusses, David zuerst und Awschalom nach ihm.
 Der Krieg wird in der Familie geführt. Amasa und Joaw sind Vettern: Ihre Mütter Awigajil und Zeruja sind Schwestern, und David ist der Onkel von beiden (1 Chr 2,13–17; Alter, Olam ha-Tanach).
 - *Wer war Amasa?* Vielleicht ist er derselbe wie Amasai, das Haupt der „Dreißig“ (1 Chr 12,19; Daʿat Mikra, Olam ha-Tanach). Dann hätte ausgerechnet er David einst zugerufen: „Dein sind wir, David, und mit dir, Sohn Jischais!“
 - *Warum wechselt er die Seite?* Das steht nicht da. Olam ha-Tanach und Daʿat Mikra (Zusammenfassung) vermuten Ehrgeiz: Er wollte Feldherr sein, und Joaw stand ihm im Weg.
+- *Was bedeutet der Name Amasa?* In *Amasa* (עֲמָשָׂא) steckt wohl ein Verb für „tragen“. Es kommt auch in den Namen Amasja und Amos vor und in Jes 46,3, wo Gott sein Volk „die Getragenen“ nennt, *ha-amussim* (הַעֲמֻסִים). Gemeint wäre: Gott trägt dieses Kind, so wie man einen Säugling auf dem Arm trägt (Daʿat Mikra, Olam ha-Tanach).
 - *Wie geht es mit ihm weiter?* David wird ihm verzeihen und ihm sogar Joaws Amt anbieten (19,14). Das lässt sich Joaw nicht gefallen (20,8–10). Für Leibtag ist das Joaws Art: Er will nie König sein, aber wer ihm das Heer nehmen will, ist in Lebensgefahr.
 - *War der Vater Israelit oder Ismaelit?* Hier heißt er „der Israelit“, *ha-Jisreeli* (הַיִּשְׂרְאֵלִי). In 1 Chr 2,17 heißt er *Jeter* (יֶתֶר), „der Ismaelit“, *ha-Jischmeeli* (הַיִּשְׁמְעֵאלִי).
   - Ismaelit: So Alter, Olam ha-Tanach und Bazak. Bei einem Israeliten wäre es merkwürdig, das eigens zu erwähnen.
   - Beides, weil er übergetreten ist: So Rabbi Schmuel bar Nachmani (Jerusalemer Talmud, Jevamot 8,3; bei Daʿat Mikra).
   - Beides, weil er im Ausland gelebt hatte: So Radaks Vater. In Israel nannte man ihn „den Ismaeliten“ und bei den Ismaeliten „den Israeliten“ (bei Daʿat Mikra und Bazak). Wer zwischen zwei Ländern lebt, gilt leicht in beiden als Fremder.
 - *Waren Itra und Awigajil verheiratet?* „Er war zu ihr gekommen“, *ba el* (בָּא אֶל), sagt es nicht. Alter und Bazak lesen heraus, dass sie es vielleicht nicht waren. Nach Radak heirateten sie später (bei Daʿat Mikra).
+  - Vielleicht hängt das mit seiner Herkunft zusammen: Das überlegt Bazak. War der Mann Ismaelit, wie es in 1 Chr 2,17 heißt, dann erklärt das, warum er Awigajil nicht zur Frau nahm.
 - *Wieso ist Awigajil eine Tochter des Nachasch?* David war ein Sohn Jischais, und seine Schwester müsste es auch sein (1 Chr 2,16).
   - Jischai hatte zwei Namen: So Daʿat Mikra und als Möglichkeit Bazak. Einer seiner Vorfahren hieß Nachschon, *Nachschon* (נַחְשׁוֹן), und daran könnte *Nachasch* (נָחָשׁ) erinnern.
   - Eine Halbschwester: So die Mezudot (bei Bazak). Awigajils Vater Nachasch starb, und ihre Mutter heiratete dann Jischai.
+  - Umgekehrt verwandt: So E. Elinor (bei Daʿat Mikra). Zeruja war mit David über den Vater verwandt, aber nicht über die Mutter. Awigajil hatte mit Zeruja nur die Mutter gemeinsam.
   - Ein Schreibfehler: So Alter und Olam ha-Tanach. Der Name sei aus V. 27 hierhergeraten, wo ein anderer Nachasch vorkommt. Tatsächlich steht in manchen griechischen Handschriften „Tochter Jischais“. Auch in der Qumranhandschrift 4Q51 sind die beiden letzten Buchstaben des Namens Jischai erhalten.
   - Ein Hinweis auf die Schlange: So der Talmud (Schabbat 55b; bei Daʿat Mikra und Bazak). *Nachasch* (נָחָשׁ) heißt „Schlange“. Jischai habe selbst nie gesündigt. Er sei nur gestorben, weil der Tod seit der Schlange im Garten Eden alle Menschen trifft. Das ist Midrasch.
 
@@ -244,17 +251,21 @@ Drei Männer aus drei Orten, und bei keinem von ihnen würde man Hilfe für Davi
 - *Ein Ammoniter hilft David?* Ja. Schowi, *we-Schowi* (וְשֹׁבִי), war wohl ein Sohn des Ammoniterkönigs Nachasch und ein Bruder jenes Chanun, der Davids Boten beschämt hatte (10,1–4). Nach dem Krieg hatte David ihn vermutlich dort eingesetzt (Kitchen, Olam ha-Tanach, Daʿat Mikra).
   - Für Olam ha-Tanach zeigt das, dass Davids Umgang mit Ammon am Ende gelang.
   - Für Bazak ist Schowi das Gegenbild zu Chanun. Der eine deutete Davids Freundlichkeit als Bosheit, der andere vergilt sie.
+  - Die Verbindung hielt über Davids Tod hinaus: Schlomo hatte eine Frau aus Ammon, Naama, und ihr Sohn Rechawam wurde König (siehe zu 10,19). In der Septuaginta heißt Naama eine Tochter Chanuns, des Sohnes des Nachasch. Olam ha-Tanach vermutet darin einen Dank: Weil Ammon in der Not geholfen hatte, durfte der Sohn einer Ammoniterin auf den Thron.
   - Im Midrasch ist es Chanun selbst, der umgekehrt ist (Midrasch Tehillim 3,3, bei Daʿat Mikra). Der Name, *we-Schowi* (וְשֹׁבִי), klingt an *schaw* (שָׁב), „er kehrt um“, an.
 - *Wer ist Machir?* Bei ihm hatte Mefiboschet gewohnt, der gelähmte Enkel Schauls (siehe zu 9,4).
 - *Wer ist Barsillai?* Ein sehr reicher Mann von achtzig Jahren (19,33). *Barsillai* (בַּרְזִלַּי) klingt nach *barsel* (בַּרְזֶל), „Eisen“. Vielleicht war er mit Schaul verwandt, falls er der Vater jenes Adriel war, der Schauls Tochter heiratete (21,8). Daʿat Mikra und Bazak halten das für möglich. Als David heimkehrt, will er ihn mit nach Jerusalem nehmen (19,32–40).
 - *Warum helfen gerade Leute, die Schaul nahestanden?* Bazak antwortet: Weil sie gesehen hatten, wie achtungsvoll David mit Schaul umging, obwohl dieser ihn töten wollte. Schimi gab David die Schuld am Blut von Schauls Haus (16,8). Diese Männer glaubten das nicht.
 - *Warum hielt das Land östlich des Jordan zu David?* Er hatte sich früh um Jawesch-Gilead bemüht (2,5–7; Olam ha-Tanach). Außerdem hatten seine Kriege die Gegend von den Nachbarn befreit, die sie bedrängten (Daʿat Mikra, Zusammenfassung).
+  - Olam ha-Tanach sieht noch eine Spur, vorsichtig: In 1 Chr 2,21–23 gehören die Dörfer Jaïrs in Gilead zur Verwandtschaft Jehudas, denn Jaïr stammt dort von Chezron ab. Vielleicht spiegelt sich darin ein Bündnis, das David mit den Leuten von Gilead geschlossen hatte.
 - *Wo lagen die Orte?* Zu Lo-Debar siehe zu 9,4. Rogelim, *me-Rogelim* (מֵרֹגְלִים), ist nicht gefunden. Man rät nach ähnlich klingenden Namen in der Gegend westlich von Irbid (Olam ha-Tanach).
+  - Ortslagen für Rogelim: Tell Barsina, etwa sieben Kilometer westsüdwestlich von Irbid, liegt an einem Tal mit ähnlichem Namen, Wadi Rudscheili. Scherben aus der Eisenzeit fand man aber nicht dort, sondern auf einem Hügel zwei Kilometer weiter südöstlich, Dhahrat Soqʿa. Bewiesen ist nichts (Olam ha-Tanach).
 
 **28–29 Sie bringen Schlaflager, Schalen und Tongeschirr, Weizen, Gerste, Mehl und geröstete Körner, Bohnen, Linsen und Geröstetes, Honig und Butter, Kleinvieh und Käse von Kühen. Das bringen sie David und den Leuten bei ihm zum Essen. Denn sie sagten sich: Die Leute sind hungrig, erschöpft und durstig in der Wüste.**
 So lange Listen sind in der Bibel selten. Alter hört in jedem Stück die Treue derer, die es bringen. Sie haben sich überlegt, was Menschen fehlt, die in einer Nacht alles zurücklassen mussten.
 - *Woran haben sie gedacht?* An alles:
   - Schlafen: *Mischkaw* (מִשְׁכָּב) meint Betten oder Matten. In der Septuaginta sind es genau zehn, dazu Decken und zehn Kessel.
+  - Oder doch ein Gefäß? Einige leiten *mischkaw* von einem Verb ab, das im Arabischen „ausgießen“ heißt. Dann wäre auch das erste Wort ein Trinkgefäß und passte zu den Schalen, die folgen (bei Daʿat Mikra).
   - Geschirr: *We-sappot* (וְסַפּוֹת) sind wohl Trinkschalen (Daʿat Mikra). *U-chli jozer* (וּכְלִי יוֹצֵר), „Gerät des Töpfers“, sind Tontöpfe zum Kochen.
   - Essen für sofort: *Kali* (קָלִי) sind über dem Feuer geröstete Körner. Man kann sie essen, ohne zu kochen (Ralbag). So etwas hatte einst auch der junge David seinen Brüdern ins Heerlager gebracht (1 Sam 17,17).
   - Vorrat: Weizen, *chittim* (חִטִּים), Gerste, *seorim* (שְׂעֹרִים), Mehl, *kemach* (קֶמַח), Bohnen, *u-fol* (וּפוֹל), und Linsen, *adaschim* (עֲדָשִׁים).

@@ -36,7 +36,8 @@ Damit stirbt auch Jonatan, Davids Freund. Unser Kapitel verliert kein Wort der K
   - Er zog wohl nie mit in den Krieg (Radak).
   - Aus einer Familie gingen nicht mehr als drei Söhne zum Heer. So war es auch bei Jischai (17,13).
   - Er war in der Schlacht und kam davon.
-- *Warum trifft es Jonatan?* Eine Erklärung gibt der Text nicht. Die Söhne sterben, weil sie an der Seite ihres Vaters kämpfen. Jonatan hatte David anerkannt und gehofft, sein zweiter Mann zu werden (23,17). Trotzdem blieb er bis zuletzt bei Schaul.
+- *Warum trifft es Jonatan?* Eine Erklärung gibt der Text nicht. Ralbag sucht eine (siehe den nächsten Punkt). Die Söhne sterben, weil sie an der Seite ihres Vaters kämpfen. Jonatan hatte David anerkannt und gehofft, sein zweiter Mann zu werden (23,17). Trotzdem blieb er bis zuletzt bei Schaul.
+- *Hätte David König werden können, wenn Jonatan lebte?* Ralbag glaubt es nicht (in seinen Lehren zu 2 Sam 1). David liebte Jonatan so sehr, dass er ihm den Thron nie weggenommen hätte. Darum habe Gott es so gefügt, dass Jonatan mit dem Vater starb. Jonatan selbst hatte freilich gesagt, dass er David den Vortritt lässt (23,17).
 
 **3 Der Kampf lastet schwer auf Schaul. Die Bogenschützen finden ihn, und er gerät in große Not durch sie.**
 „Der Kampf wurde schwer“, *wa-tichbad ha-milchama* (וַתִּכְבַּד הַמִּלְחָמָה): Von allen Seiten kommen Schützen auf ihn zu (Daʿat Mikra). Der Bericht wird immer enger. Erst flieht das Heer, dann fallen die Söhne, dann steht Schaul allein da (Bazak).
@@ -44,6 +45,7 @@ Damit stirbt auch Jonatan, Davids Freund. Unser Kapitel verliert kein Wort der K
   - Er zitterte vor Angst: So Radak und das Targum (bei Daʿat Mikra), ebenso Alter. Angst begleitet Schaul in vielen Kapiteln. Dass er schwer verletzt war, steht für Alter nicht fest.
   - Er war verwundet: Das hält Bazak für wahrscheinlicher, und Daʿat Mikra nennt es als zweite Erklärung. Im selben Sinn sagt der getroffene König Achaw *hocholeti* (הָחֳלֵיתִי), „ich bin verwundet“ (1 Kön 22,34), und später Joschijahu (2 Chr 35,23). Schaul weiß dann, dass er nicht mehr entkommt.
   - Beides: Das erwägt Daʿat Mikra. Er wurde schwer getroffen, und darüber erschrak er.
+- *Welchem König geht es ähnlich?* Dem eben genannten Achaw, sagt Bazak. Auch er wird in seiner letzten Schlacht von einem Bogenschützen getroffen, und auch sein Leben kennt große Erfolge und tiefe Abstürze.
 - *Was sagt die Septuaginta?* Sie ist eindeutig: Er wurde am Unterleib verwundet. In der Handschrift 4Q51 aus Qumran ist gerade diese Stelle verloren.
 - *Klingt das Lied am Schilfmeer mit?* Dort heißt es: „Zittern ergriff die Bewohner von Philistäa“, *chil* (חִיל, Ex 15,14). Jetzt zittert der König Israels vor den Philistern. Daʿat Mikra hält das für eine bewusste Umkehrung.
 - *Warum heißt es doppelt „die Schützen, Männer mit dem Bogen“?* *Ha-morim anaschim ba-kaschet* (הַמּוֹרִים אֲנָשִׁים בַּקָּשֶׁת) klingt umständlich.
@@ -58,6 +60,7 @@ Schaul hat seine Söhne verloren, und die Schlacht ist vorbei. Der Vers erzählt
   - Aus Ehrfurcht vor Gott: So Daʿat Mikra. Schaul ist Gottes Gesalbter, und an ihn legt man keine Hand. So hatte auch David gehandelt, zweimal (24,7; 26,9). Und die Diener Schauls wollten einst die Priester von Nov nicht anrühren (22,17).
   - Aus Ehrfurcht vor seinem Herrn: Olam ha-Tanach lässt beides gelten.
   - Dasselbe Wort kommt wieder: „Er fürchtete sich“, *jare* (יָרֵא), heißt es hier. David fragt später den Amalekiter: „Wie hast du dich nicht gefürchtet?“, *ech lo jareta* (אֵיךְ לֹא יָרֵאתָ, 2 Sam 1,14; Olam ha-Tanach).
+- *Wie sah ein Waffenträger aus?* Olam ha-Tanach zeigt ein Steinbild aus Karkemisch am Eufrat (9.–8. Jh. v.). Der Mann ist wohl der Waffenträger des Stadtkönigs. In der einen Hand hält er dessen Speer.
 - *Darf ein Mensch sich das Leben nehmen?* Nein. Das jüdische Recht verbietet es. Der Midrasch stützt das Verbot auf Gen 9,5 (Bereschit Rabba 34,13).
   - Und Schaul? Derselbe Midrasch nennt ihn einen Sonderfall. Radak und Abarbanel erklären, warum: Er war von Feinden umstellt, konnte nicht mehr entkommen und wusste durch Schmuel, dass er diesen Tag nicht überleben werde.
   - Was das Recht daraus lernt: Man soll einen Menschen, der so stirbt, nicht verurteilen. Das Gesetzbuch *Tur* (14. Jh. n.) sagt, wer wie Schaul unter Zwang stand, dem verweigert man bei Begräbnis und Trauer nichts (Jore Dea 345, bei Daʿat Mikra).
@@ -116,11 +119,13 @@ Nach einer Schlacht nahmen die Sieger den Toten Kleidung, Gürtel und Waffen ab 
 
 **10 Seine Rüstung legen sie in das Haus der Aschtarot. Seinen Leichnam hängen sie an die Mauer von Bet-Schean.**
 - *Warum in einen Tempel?* Man dankte damit der Gottheit für den Sieg. So hatten die Philister schon die Lade zu Dagon gebracht (5,2). Auch Goliats Schwert lag später im Heiligtum von Nov (21,10; Olam ha-Tanach). Zu den Aschtarot siehe zu Ri 2,13. In welcher Stadt dieser Tempel stand, wird nicht gesagt (Daʿat Mikra).
+- *Warum „Aschtarot“, in der Mehrzahl?* *Bet Aschtarot* (בֵּית עַשְׁתָּרוֹת) könnte ein Haus mit mehreren Bildern derselben Göttin sein. Vielleicht sieht das Wort aber nur wie eine Mehrzahl aus und meint die eine Göttin (beides Daʿat Mikra).
 - *Warum an die Mauer?* Alle sollten es sehen. Vielleicht hing der Leichnam in der Nähe des Tores, wo jeder vorbeikam (Olam ha-Tanach). Dazu passt 2 Sam 21,12, wo vom „Platz“ der Stadt die Rede ist, *me-rechow Bet-Schan* (מֵרְחֹב בֵּית־שַׁן). Einen Toten nicht zu begraben, galt im ganzen Altertum als furchtbar (Alter). Nach der Tora darf nicht einmal ein Hingerichteter über Nacht hängen bleiben (Dtn 21,22–23).
 - *Warum gerade Bet-Schean?* Die Stadt war nie israelitisch geworden (Ri 1,27). Olam ha-Tanach denkt an eine kanaanäische Stadt, in der die Philister das Sagen hatten. Dort konnten beide den Sieg über den gemeinsamen Feind feiern.
   - Einige Ausleger meinen eine andere Stadt: Im Hebräischen steht *Bet-Schan* (בֵּית שָׁן) ohne Alef. Sie denken an „den Schen“, *ha-Schen* (הַשֵּׁן), aus 7,12, näher am Land der Philister. Daʿat Mikra erwähnt das. Die meisten bleiben beim bekannten Bet-Schean.
 - *Was hat man dort ausgegraben?*
   - Bis ins 12. Jh. v. stand in Bet-Schean eine ägyptische Festung. Sie verbrannte (Olam ha-Tanach, Kitchen).
+  - Danach kampierten eine Zeit lang Nomaden auf den Ruinen. Man erkennt es an Gruben voller Vorratsgefäße, wie sie auch in Hazor, Dan und Lachisch vorkommen. Ägyptisches Geschirr ist nicht mehr dabei (Olam ha-Tanach).
   - Aus Schauls Zeit ist nur wenig erhalten, weil man den Boden bald danach für neue Bauten einebnete (Olam ha-Tanach). Kitchen beschreibt eine Siedlung von Kanaanitern, etwa von 1100 v. bis ins 10. Jh. v. Vielleicht wohnten dort auch einige Leute der Seevölker, zu denen die Philister gehörten. Danach folgen neue Häuser und Gefäße nach israelitischer Art. Kitchen schließt daraus, dass Israel die Stadt nach Schauls Zeit übernahm, wohl unter David oder Schlomo.
   - Zwei Gebäude hielten die ersten Ausgräber für die Tempel von Dagon und Astarte aus unserer Geschichte. Heute weiß man, dass sie jünger sind. Welche Götter man dort verehrte, zeigen die Funde nicht, und selbst dass es Tempel waren, ist unsicher (Olam ha-Tanach).
   - Eine Siedlung der Philister fand man nicht, auch keine Gefäße nach ihrer Art (Olam ha-Tanach). Unser Vers sagt auch nur, dass sie den Leichnam dort aufhängten.
@@ -192,6 +197,10 @@ Das Buch endet nicht mit den Feiern der Philister, sondern mit einem Grab und mi
 - *Ist Schaul eine tragische Gestalt?* Das sagen viele. Alter (Einleitung) meint, niemand in der hebräischen Bibel komme einem tragischen Helden so nahe. Er suchte Eselinnen und fand ein Königtum, das er nicht gewollt hatte.
   - Er will wissen und erfährt nichts: Von der Suche nach den Eselinnen bis nach En-Dor fragt Schaul immer wieder um Rat (Alter). David dagegen bekommt Antwort, wenn er Gott fragt.
   - Amalek verfolgt ihn bis zuletzt: Den Amalekiter Agag verschonte er, und das kostete ihn das Königtum (Kap. 15). Am Ende behauptet ein Amalekiter, ihn getötet zu haben (2 Sam 1,10; Olam ha-Tanach). Derselbe Mann nimmt ihm Krone und Armreif ab (Daʿat Mikra, Einleitung).
+- *War er mehr Prophet als König?* Olam ha-Tanach macht darauf aufmerksam, dass er am Anfang wie ein Prophet auftritt.
+  - Bevor er regiert, gerät er unter Propheten in Begeisterung (10,10). Von keinem anderen König Israels wird das erzählt.
+  - Er versteckt sich vor dem Amt (10,22). Könige laufen in der Bibel sonst nicht vor der Krone davon. Propheten schon: Mosche, Jirmejahu und Jona wehren sich gegen ihren Auftrag.
+- *Wie dachten andere über ihn?* Olam ha-Tanach sammelt Stimmen von außen. Der Koran rühmt ihn als Kämpfer für den wahren Glauben, den sein Volk nicht achtete (Sure 2). Der französische Philosoph Voltaire (18. Jh.) hielt ihn für ein Opfer der Priester und Davids. Der Historiker Leopold von Ranke nannte ihn die erste tragische Gestalt der Weltgeschichte. Gegen Voltaire spricht das Buch selbst: Es nennt Schauls Schuld, aber es lässt David um ihn weinen.
 - *Hat er am Schluss etwas wiedergefunden?* Daʿat Mikra und Bazak meinen ja. In seiner letzten Nacht hört er wieder auf Schmuel und nimmt das Urteil an. Er läuft nicht weg, sondern steht am Morgen bei seinem Volk. Das bleibt von ihm als Vorbild, nicht die Art seines Todes.
   - Als König: Von Schauls Krone hört man erst jetzt, in 2 Sam 1,10. Daʿat Mikra (Einleitung) folgert, der Text wolle zeigen: Er ging als König in seine letzte Schlacht.
   - „Morgen bist du mit deinen Söhnen bei mir“, *immi* (עִמִּי, 28,19), sagte Schmuel zu ihm. Rabbi Jochanan hört darin Vergebung: bei mir, an meinem Platz in der kommenden Welt (Berachot 12b; Eruvin 53b, bei Daʿat Mikra).

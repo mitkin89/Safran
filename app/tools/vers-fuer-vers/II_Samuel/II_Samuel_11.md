@@ -11,10 +11,12 @@ Das Heer belagert Rabba, David bleibt in Jerusalem (V. 1). Er sieht Batscheva, d
   - Weil auch der König unter dem Gesetz steht: So Daʿat Mikra. An Königshöfen kam so etwas immer wieder vor. In Israel wird darüber streng geurteilt. Die Bibel gibt dieser Geschichte viel mehr Raum als der Gründung von Davids großem Reich.
   - Weil ohnehin jeder davon wusste: So Leibtag. Gegner des Königshauses konnten damit gegen David und gegen Schlomo, Batschevas Sohn, reden. Das Buch gibt alles zu und zeigt dann: David wurde bestraft, er kehrte um, und Gott blieb bei seiner Wahl.
   - Die Chronik lässt es weg: In 1 Chr 20,1 steht zwar „David aber blieb in Jerusalem“, doch danach geht es gleich mit der Eroberung Rabbas weiter (Daʿat Mikra). Olam ha-Tanach meint, die Geschichte habe nicht zu Davids Ehre gepasst. Leibtag sieht einen anderen Grund (siehe die Einleitung zu 1 Sam 1).
+  - Um Batscheva zu schützen: Olam ha-Tanach erwägt, dass die Geschichte überall bekannt war und das Buch eine Fassung festhalten wollte, die wenigstens Schlomos Mutter schont. Ihr Anteil bleibt klein, alle Schuld liegt bei David. Als bloße Verteidigung lässt sich das Kapitel aber kaum lesen. Der Erzähler mag David und schont ihn trotzdem nicht. Er zeigt, wie leicht aus Königsmacht Willkür wird, wovor Schmuel gewarnt hatte (1 Sam 8,11–18).
 - *Welches Wort trägt das Kapitel?* „Schicken“, *schalach* (שָׁלַח). Es kommt zwölfmal vor, fünfmal in dem Satz „und David schickte“, *wa-jischlach Dawid* (וַיִּשְׁלַח דָּוִד, V. 1.3.4.6.27).
   - Es zeigt Macht: Ein König muss nichts selbst tun. Er schickt, und andere führen aus. Das kann ihm das Gefühl geben, ihm sei alles möglich (Bazak, Olam ha-Tanach).
   - Es macht die Sache öffentlich: Wer durch Boten sündigt, hat Mitwisser. So wird aus Davids Macht seine Falle (Bazak, ähnlich Alter).
   - Am Ende schickt ein anderer: „Und der Ewige schickte Natan zu David“, *wa-jischlach* (וַיִּשְׁלַח, 12,1). Auch der König hat einen über sich (Daʿat Mikra, Olam ha-Tanach).
+- *Ein zweites Wort, das man mitzählen kann:* „Diener“, *ewed* (עֶבֶד), steht hier neunmal und in Kap. 12 viermal. In Kap. 10 sind es sechs Stellen, wenn man das Verb „dienen“ mitzählt (10,19; Zählung mit Daʿat Mikra). Es geht darum, wer wem dient und was ein Herr seinen Leuten schuldet.
 - *Hat David wirklich gesündigt?* Der Text lässt keinen Zweifel: Gott missfällt die Tat (V. 27), der Prophet klagt David an (12,9), und David selbst sagt: „Ich habe gesündigt“ (12,13). Trotzdem gibt es im Talmud einen berühmten Satz dagegen.
   - „Wer sagt, David habe gesündigt, der irrt“: So Rabbi Schmuel bar Nachmani im Namen von Rabbi Jonatan (Schabbat 56a). Es heiße doch, Gott sei mit David gewesen (1 Sam 18,14). Er habe das Böse tun wollen, es aber nicht getan (wie man das aus Natans Worten herausliest, steht zu 12,9).
   - Batscheva war geschieden: So die Begründung im selben Abschnitt. Wer in Davids Kriege zog, schrieb seiner Frau einen Scheidebrief, damit sie frei war, falls er verschollen blieb. Dann war es kein Ehebruch.
@@ -62,6 +64,7 @@ Das Dach war flach, und der Palast stand oben auf dem Hügel. Von dort sah man a
   - Sie war unvorsichtig: So überlegt Bazak. Vielleicht steht „vom Dach“ gerade deshalb direkt neben „sie wäscht sich“. Er sagt aber selbst, dass der Text ihr keine Absicht zuschreibt. Und wer sich zu Hause wäscht, ist nicht schuld daran, dass ein anderer hinsieht.
   - Sie war hinter einem Schutz verborgen: So erzählt es der Talmud (Sanhedrin 107a). Erst ein Pfeil Davids zerbrach ihn. In dieser Fassung trifft sie gar keine Schuld.
 - *Wozu wäscht sie sich?* Es ist das Tauchbad nach den Tagen der Monatsblutung. Das zeigt V. 4 (Radak, Daʿat Mikra, Alter).
+- *Wie badete man damals?* In Achsiv am Mittelmeer fand man eine etwa acht Zentimeter hohe Tonfigur aus israelitischer Zeit: eine Frau, die in einer runden Schüssel badet. Das Wasser kam aus Zisternen (Olam ha-Tanach).
 - *Was geschieht später auf diesem Dach?* Dort stellt man für Awschalom ein Zelt auf, und er geht vor aller Augen zu den Nebenfrauen seines Vaters (16,22). Was heimlich auf dem Dach begann, kehrt öffentlich dorthin zurück, wie Natan es angekündigt hat (12,12; Daʿat Mikra, Einleitung).
 - *Prüfungen am Abend:* Daʿat Mikra (Einleitung) fällt auf, dass David oft am Abend oder bei Nacht geprüft wird. Zweimal hat er da Leben geschont (1 Sam 25 und 26). Diesmal versagt er.
 
@@ -81,16 +84,19 @@ Jetzt weiß er es: Sie ist verheiratet. Hier hätte die Geschichte enden müssen
 - *Wer war Urija?* Sein Name *Urija* (אוּרִיָּה) heißt „der Ewige ist mein Licht“ (vgl. Ps 27,1). *Ha-Chitti* (הַחִתִּי), „der Hethiter“, weist auf eine fremde Herkunft.
   - Radak lässt offen, ob er sich Israel angeschlossen hatte oder ein Israelit war, der unter Hethitern gewohnt hatte. Olam ha-Tanach denkt an eine Familie, die schon länger zu Israel gehörte.
   - Alter sieht den bitteren Gegensatz: Der Mann mit den fremden Wurzeln ist der treue Soldat, und der König Israels verrät ihn.
+  - Vielleicht war der Name nicht immer hebräisch: Olam ha-Tanach erwähnt das hurritische Wort *ewri*, „Herrscher“, Daʿat Mikra ein ähnliches hethitisches. Die Hurriter waren ein altes Volk in Syrien. Die Assyrer nannten ganz Syrien und Kanaan „Land der Hethiter“, das Wort muss also nicht das Volk in Kleinasien meinen. Manche machten Urija sogar zum Erben des letzten Jebusiterkönigs. Das hält Olam ha-Tanach für Phantasie.
 - *Was steht in Qumran?* 4Q51 fügt hinzu, dass Urija ein „Waffenträger Joaws“ war, *nose kele Joaw* (נושא כלי יואב; der erste Buchstabe ist ergänzt). Auch Josephus nennt ihn so (Altertümer 7,7,1). Dann stand er Joaw besonders nahe. Das passt zu V. 11, wo er ihn „mein Herr“ nennt.
 
 **4 David schickt Boten und lässt sie holen. Sie kommt zu ihm, und er schläft mit ihr. Sie hatte sich gerade von ihrer Unreinheit gereinigt. Dann kehrt sie in ihr Haus zurück.**
 Der Vers ist kurz und kühl. Kein Wort von Liebe, kein Gespräch.
 - *Wie erzählt der Vers?* Mit einer Reihe von Verben: „er schickte“, *wa-jischlach* (וַיִּשְׁלַח), „er nahm sie“, *wa-jikkacheha* (וַיִּקָּחֶהָ), „sie kam“, *wa-tawo* (וַתָּבוֹא), „er lag bei ihr“, *wa-jischkaw* (וַיִּשְׁכַּב), „sie kehrte zurück“, *wa-taschow* (וַתָּשָׁב). So schnell geht alles (Daʿat Mikra, Alter).
+  - Solche Ketten kennt man schon: Riwka eilt, gießt aus, läuft und schöpft (Gen 24,20). Esaw isst, trinkt, steht auf, geht und verachtet sein Erstgeburtsrecht: *wa-jochal wa-jescht wa-jakom wa-jelach wa-jiwes* (וַיֹּאכַל וַיֵּשְׁתְּ וַיָּקָם וַיֵּלַךְ וַיִּבֶז, Gen 25,34). Bei ihr zeigt das Tempo Eifer, bei ihm Gedankenlosigkeit (die Stellen nennt Daʿat Mikra).
 - *Hatte Batscheva eine Wahl?* Was sie dachte und fühlte, sagt der Text nicht. Die Ausleger urteilen verschieden.
   - Nein: So Daʿat Mikra. „Er nahm sie“, *wa-jikkacheha* (וַיִּקָּחֶהָ), heißt gegen ihren Willen. Mit demselben Verb lässt König Awimelech Sara holen, *wa-jikkach* (וַיִּקַּח, Gen 20,2).
   - Sie konnte kaum ablehnen: So erklärt Bazak den Talmud, der von Zwang spricht (Ketubot 9a). Gemeint sei wohl nicht rohe Gewalt. Wenn ein König Boten schickt, muss eine Frau um ihr Leben fürchten, falls sie Nein sagt. Auch in Olam ha-Tanach heißt es, das Buch zeige sie als schuldloses Opfer, das keinen Weg fand, sich dem Willen des Königs zu widersetzen.
   - Sie war nicht ganz unbeteiligt: Dazu neigt Bazak selbst beim einfachen Wortsinn, und Alter hält es für möglich. Der Vers sage eigens „sie kam zu ihm“, und von Widerstand stehe nichts da. Alter denkt auch daran, wie zielstrebig sie später für ihren Sohn eintritt (1 Kön 1).
   - Dagegen steht: Dass von Widerstand nichts gesagt wird, beweist keine Zustimmung. Wer geholt wird, der „kommt“ auch. Olam ha-Tanach zählt die Verben: Was geschieht, geht von David aus, von ihr aus nur, dass sie wieder nach Hause geht. Und Natans Gleichnis wirft allein dem reichen Mann etwas vor. Das Lamm trägt keine Schuld (12,1–4).
+  - Eine Beobachtung zur Sprache: „Zu jemandem kommen“ sagt die Bibel für den Beischlaf sonst vom Mann. Hier ist die Frau das Subjekt, *wa-tawo elaw* (וַתָּבוֹא אֵלָיו). Alter fragt sich, ob der Erzähler damit spielt. Der Satz kann aber auch nur den Weg in den Palast meinen, und auf diesen Weg haben Davids Boten sie gebracht.
 - *Wer trägt die Verantwortung?* In jeder dieser Deutungen hat David die Macht und Batscheva nicht. Gott und der Prophet klagen nur ihn an (V. 27; 12,7–9).
 - *Warum wird die Reinigung erwähnt?* „Sie reinigte sich“, *mitkaddeschet* (מִתְקַדֶּשֶׁת), „von ihrer Unreinheit“, *mi-tumatah* (מִטֻּמְאָתָהּ). Gemeint ist das Bad nach der Monatsblutung (vgl. Lev 15,19).
   - Es beweist, wessen Kind es ist: So Rabbi Josef Kara, Alter und Olam ha-Tanach. Urija war im Krieg, und sie war nach seinem Aufbruch nicht schwanger. Das Kind kann nur von David sein. Darum muss er Urija so dringend nach Hause holen.
@@ -123,6 +129,7 @@ Ein freundlicher Rat, so scheint es. „Geh hinunter“, *red* (רֵד), sagt Da
 - *Was heißt „wasch dir die Füße“?* *U-rchaz raglecha* (וּרְחַץ רַגְלֶיךָ):
   - Ruh dich aus: Das tat jeder, der von einer staubigen Reise kam (Gen 18,4; 19,2; Daʿat Mikra, Alter). Olam ha-Tanach hält es für unwahrscheinlich, dass David mehr sagte. Eine deutliche Aufforderung hätte Urija misstrauisch gemacht.
   - Geh zu deiner Frau: Das hört Daʿat Mikra im ersten Teil mit, in „geh in dein Haus hinunter“, *red le-wetcha* (רֵד לְבֵיתְךָ). In der Sprache der Rabbinen kann „sein Haus“ einfach „seine Frau“ heißen (Mischna Joma 1,1).
+  - Eine verhüllte Sprache? Manche halten „Füße“ für ein Deckwort für die Geschlechtsteile. Alter und Olam ha-Tanach folgen dem nicht, denn das Fußwaschen nach der Reise war etwas ganz Alltägliches.
 - *Was ist das Geschenk?* *Masat* (מַשְׂאַת) kommt von *nasa* (נָשָׂא), „tragen“. So heißen auch die Portionen, die Josef seinen Brüdern vom eigenen Tisch reichen ließ (Gen 43,34).
   - Ein Essen vom Tisch des Königs: So das Targum, Daʿat Mikra, Bazak und Alter. Es sah aus wie eine Ehrung für Tapferkeit und sollte für einen schönen Abend zu Hause sorgen.
   - Eine Fackel als Geleit auf dem Heimweg: Ralbag erwähnt diese Möglichkeit.
@@ -170,7 +177,8 @@ Der letzte Versuch ist auch der plumpste (Alter). Aber selbst betrunken bleibt U
 Urija trägt sein eigenes Todesurteil in der Hand.
 - *Hatte David keine Angst, dass er ihn liest?*
   - Er verließ sich auf ihn: Ein treuer Soldat öffnet keinen Brief des Königs (Alter). Dann baut der Plan gerade auf der Treue auf, die David verrät.
-  - Der Brief war geschützt: Er war gerollt und versiegelt. Wer das Siegel brach, galt als Aufrührer. Vielleicht war er auch in einer Geheimschrift geschrieben, wie Olam ha-Tanach überlegt.
+  - Der Brief war geschützt: Er war gerollt und versiegelt, oder er war in Ton geritzt und steckte in einer Tonhülle, die man zerbrechen musste. Wer das tat, galt als Aufrührer. Vielleicht war er auch in einer Geheimschrift geschrieben. So überlegt Olam ha-Tanach, der annimmt, dass David mit Urijas Wissen rechnen musste.
+  - Und wenn er alles wusste? Dann trug er seinen eigenen Tod vielleicht mit bitterer Ergebung zu Joaw. Wusste er nichts, hatte er keinen Grund, misstrauisch zu sein (Alter).
 - *Welche Königin schreibt ähnlich?* Isewel. Sie schickt „Briefe“, *sefarim* (סְפָרִים), im Namen König Achaws, und Nawot stirbt, damit der König seinen Weinberg bekommt (1 Kön 21,8–14). Auch hier heißt der Brief *sefer* (סֵפֶר). Auf die Stelle verweist Daʿat Mikra nur zur Erklärung des Wortes, aber die Geschichten ähneln sich auch sonst.
 
 **15 In dem Brief schreibt er: „Stellt Urija dorthin, wo der Kampf am härtesten ist. Dann zieht euch hinter ihm zurück, damit er getroffen wird und stirbt.“**
@@ -183,6 +191,7 @@ Hier wird aus dem Ehebruch ein Mord. Alter sieht darin die schwerere der beiden 
   - Eine mildere Stimme: S. D. Luzzatto (bei Leibtag) wendet ein, dass jeder Feldherr Soldaten in Gefahr schickt. Dagegen steht aber der Befehl selbst: Hier *soll* der Mann sterben. Auch Leibtag schließt sich Luzzatto nicht an.
 - *War der Befehl überhaupt ausführbar?* Kaum. Kein Feldherr kann seinen Leuten sagen: „Lauft weg und lasst einen Kameraden sterben!“ Jeder hätte die Verschwörung erkannt (Bazak, Alter). Bazak findet das besonders schlimm: David hätte wissen können, dass so ein Plan noch mehr Menschen das Leben kostet.
   - Ein Ausleger versucht, sich den Plan trotzdem vorzustellen (*Hoʾil Mosche*, bei Daʿat Mikra): Mitten im Kampf bläst man das Horn zum Rückzug. Alle gehorchen, nur der tapfere Urija kämpft weiter und bleibt allein. Dann hätte David wieder mit seiner Treue gerechnet.
+- *Ein Verb, das nur befiehlt:* „Stellt“, *hawu* (הָבוּ), heißt eigentlich „gebt“. Die Wurzel kommt im biblischen Hebräisch nur als Aufforderung vor. Im Aramäischen ist sie das gewöhnliche Wort für „geben“ (Daʿat Mikra).
 
 **16–17 Als Joaw die Stadt belagert, stellt er Urija an die Stelle, von der er weiß, dass dort tüchtige Männer stehen. Die Leute der Stadt machen einen Ausfall und kämpfen gegen Joaw. Einige vom Volk, von Davids Dienern, fallen, und auch Urija der Hethiter stirbt.**
 Das Ziel ist erreicht, aber anders als befohlen.
@@ -207,6 +216,7 @@ Joaw spielt das ganze Gespräch im Voraus durch.
 - *Warum soll der Bote Urija erst am Ende nennen?*
   - Um das Geheimnis zu wahren: So die Mezudot (bei Daʿat Mikra und Bazak). Wäre Urijas Tod gleich gemeldet worden, hätte es wie eine gute Nachricht ausgesehen. So klingt es für den Boten wie: „Und es kommt noch schlimmer.“ Nur David versteht es anders.
   - Um das Geheimnis zu verraten: So Bazak, und auch Alter hält es für möglich. Wie kann ein Toter erklären, warum man einen Fehler gemacht hat? Der Bote muss ins Nachdenken kommen. So erfährt das Heer, dass nicht Joaw schuld ist.
+  - Um den Boten zu schützen: Alter erinnert daran, dass David die Überbringer von Todesnachrichten schon hinrichten ließ (1,15; 4,12). Joaw gibt dem Mann einen Satz mit, der den Zorn des Königs abfängt.
 - *Gibt es dazu einen Midrasch?* Ja, auf ihn beruft sich Bazak. Die Offiziere wollten Joaw wegen Urijas Tod umbringen. Da zeigte er ihnen Davids Brief. Das sei gemeint, wenn David später sagt: „Du weißt, was Joaw *mir* getan hat“ (1 Kön 2,5; Bamidbar Rabba 23,13).
 - *Warum gerade Awimelech?* Er kam in Tewez der Mauer zu nahe, und eine Frau traf ihn mit einem Mühlstein (Ri 9,50–54). Das Wort ist dasselbe, *pelach rechew* (פֶּלַח רֶכֶב).
   - Ein Lehrbeispiel für Soldaten: So Daʿat Mikra und Alter. Offiziere lernten aus alten Kriegen. Vielleicht erzählte David diese Geschichte selbst gern, und Joaw kannte sie von ihm.

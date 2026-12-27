@@ -116,6 +116,7 @@ Die beiden Priester waren in Jerusalem geblieben und hatten David während des A
 
 **13 „Meine Brüder seid ihr, mein Gebein und mein Fleisch. Warum wollt ihr die Letzten sein, die den König zurückholen?“**
 - *Woher kennt man diese Worte?* „Mein Gebein und mein Fleisch“, *azmi u-wesari* (עַצְמִי וּבְשָׂרִי). Mit fast denselben Worten hatten alle Stämme David in Hebron zum König gemacht: „Wir sind dein Bein und dein Fleisch“, *azmecha u-wesarcha* (עַצְמְךָ וּבְשָׂרְךָ, 5,1; Daʿat Mikra). Damals galt das für ganz Israel. Jetzt sagt David es nur zu Jehuda.
+  - Mehr als Gefühl: Mit solchen Worten schließt man in der Bibel auch politische Bündnisse. Awimelech warb damit bei den Leuten von Schechem um die Krone (Ri 9,2; Bazak).
   - Was er damit will: Verwandte sollen vorangehen und nicht warten (Daʿat Mikra).
   - Was er damit auslöst: Genau dieses Argument wird Jehuda in V. 43 den anderen Stämmen entgegenhalten.
 
@@ -189,6 +190,7 @@ Schon bei der Flucht hatte Awischai ihm den Kopf abschlagen wollen (16,9).
 - *Warum will David keine Strafe?*
   - Es ist ein Tag der Versöhnung: So Bazak und Alter. Tötet er Schimi, dann fühlen sich die tausend Mann und halb Israel bedroht.
   - So machte es auch Schaul: Nach seinem ersten Sieg sagte er: „An diesem Tag wird niemand getötet“, *lo jumat isch* (לֹא־יוּמַת אִישׁ, 1 Sam 11,13; Bazak, Daʿat Mikra). Mit fast denselben Worten beginnt nun David neu, *jumat isch* (יוּמַת אִישׁ).
+  - So wurden auch er und Jonatan einst gerettet: Darauf macht Bazak aufmerksam. Am Tag eines Sieges ließ das Volk nicht zu, dass Jonatan stirbt (1 Sam 14,45). Später hielt Jonatan seinen Vater davon ab, David zu töten (1 Sam 19,4–6). Den Grundsatz, der damals ihm das Leben rettete, lässt David jetzt für einen Feind gelten.
   - Er antwortet Joaw: So Alter. Joaw hatte in V. 6–7 mit seinem „heute“ gedrängt. Dreimal sagt David nun selbst *ha-jom* (הַיּוֹם), und er meint etwas anderes damit.
 - *Warum betont er, dass er König ist?* Gemeint ist: ich und nicht Awschalom. Oder: ich und nicht ihr, die Söhne der Zeruja (beides bei Daʿat Mikra). In der Septuaginta ist es eine offene Frage: Er wisse ja nicht, ob er heute König über Israel sei. Dann wäre Milde einfach vernünftig, denn noch ist nichts entschieden.
 - *Warum steht hier „David“ und nicht „der König“?* Vielleicht, weil er auf seine Ehre verzichtet. Oder weil er mit seinem Neffen redet (Daʿat Mikra).
@@ -218,6 +220,8 @@ Bevor Mefiboschet ein Wort sagt, zeigt der Erzähler, wie er aussieht.
 - *Warum heißt er „Sohn Schauls“?* *Ben Schaul* (בֶּן־שָׁאוּל). Er war der Enkel, und auch Enkel nennt die Bibel Söhne (Daʿat Mikra).
   - David sieht in ihm nur noch Schaul: So Abarbanel, den Bazak und Daʿat Mikra anführen. Er behandelt ihn nicht wie das Kind seines geliebten Freundes, sondern wie den Nachkommen seines Verfolgers.
   - Andere Fassungen ergänzen: In der Septuaginta und der syrischen Übersetzung steht „Sohn Jonatans, des Sohnes Schauls“. Dann fällt dieser Hinweis weg.
+  - Der Name soll David als Erben Schauls zeigen: So ein Beitrag in Olam ha-Tanach. Schon in Kap. 9 trete die Freundschaft mit Jonatan zurück, und „das Haus Schauls“ stehe im Vordergrund. Der letzte Nachkomme, der Anspruch auf den Thron hätte, sitzt an Davids Tisch „wie einer der Königssöhne“ (9,11). Und er sagt selbst, dass er kein Recht mehr hat (V. 29). So erkläre das Buch jedem, der Davids Herrschaft bestreitet: Schauls Haus ist in Davids Haus aufgegangen.
+  - Dagegen spricht: Eine reine Verteidigungsschrift hätte wohl verschwiegen, wie ungerecht David den Mann gleich behandelt. Auch Olam ha-Tanach nennt sein Urteil verkehrt.
 
 **26 Als er nach Jerusalem kam, dem König entgegen, sagte der König zu ihm: „Warum bist du nicht mit mir gegangen, Mefiboschet?“**
 - *Wo findet das Gespräch statt?* Der Vers nennt Jerusalem, *Jeruschalajim* (יְרוּשָׁלִַם). Vorher und nachher ist David aber noch am Jordan.
@@ -237,6 +241,7 @@ Seine Verteidigung ist einfach: Ohne Esel kam er nicht fort, und Ziwa ließ ihn 
 **28 „Und er hat deinen Diener bei meinem Herrn, dem König, verleumdet. Aber mein Herr, der König, ist wie ein Engel Gottes. Tu, was in deinen Augen gut ist!“**
 - *Woher weiß Mefiboschet, was Ziwa gesagt hat?* Er schließt es aus Davids Frage. Oder es hatte sich längst herumgesprochen (beides bei Daʿat Mikra).
 - *Was heißt „verleumdet“?* *Wa-jeraggel* (וַיְרַגֵּל) meint jemanden, der mit übler Nachrede herumläuft, so wie in Ps 15,3, *ragal* (רָגַל; Daʿat Mikra, Bazak). Das Wort ist mit *regel*, „Fuß“, verwandt. Vielleicht hört man mit, dass gerade der Mann mit den kranken Füßen, *raglaw* (רַגְלָיו, V. 25), sich gegen einen verteidigen muss, der schneller laufen konnte.
+- *Ein Buchstabe wandert:* Bazak verbindet *wa-jeraggel* (וַיְרַגֵּל) mit *rachil* (רָכִיל), „Verleumder“ (Lev 19,16). *G*, *k* und *ch* werden an derselben Stelle im Mund gebildet und wechseln darum im Hebräischen manchmal. Schon Raschi erklärt das Wort so.
 - *Warum „wie ein Engel“?* *Ke-malach ha-Elohim* (כְּמַלְאַךְ הָאֱלֹהִים). So hatte auch die kluge Frau aus Tekoa David angeredet, weil er Gut und Böse unterscheiden könne (14,17.20). Es war wohl Hofsprache (Daʿat Mikra). Hier liegt eine Bitte darin: Du musst doch sehen, wer lügt.
 - *Welche Wendung kehrt immer wieder?* „Das Gute in deinen Augen“, *ha-tow be-enecha* (הַטּוֹב בְּעֵינֶיךָ). Man tut, was David gefällt (V. 19), Mefiboschet überlässt ihm die Entscheidung (V. 28), und David verspricht Barsillai dasselbe (V. 38–39). Olam ha-Tanach sieht darin eine Absicht: Das Unrecht an Mefiboschet steht mitten zwischen lauter guten Taten.
 
@@ -343,6 +348,7 @@ Eben hat sich das Volk noch um David gefreut. Jetzt streitet es darum, wem diese
 - *Wie verteidigt sich Jehuda?* Mit zwei Sätzen.
   - Er ist unser Verwandter: *Karow ha-melech elai* (קָרוֹב הַמֶּלֶךְ אֵלַי). Das hatte David selbst gesagt (V. 13).
   - Wir haben nichts davon: *He-achol achalnu* (הֶאָכוֹל אָכַלְנוּ), „haben wir etwa gegessen?“, und *nisset nissa lanu* (נִשֵּׂאת נִשָּׂא לָנוּ), „wurde uns etwa ein Geschenk gemacht?“. Wer mit einem König verwandt war, konnte auf einen Platz an seinem Tisch und auf Geschenke hoffen. Beides, sagt Jehuda, haben wir nicht bekommen (vgl. Daʿat Mikra).
+  - Oder ein bitterer Scherz: Daʿat Mikra nennt noch eine andere Lesart. „Haben wir etwa vom König gegessen?“ Es fehlt doch kein Stück an ihm. Er ist noch ganz und auch für euch da.
 - *Was ist dahinter zu hören?* Bazak hört alten Ärger. Seit etwa dreißig Jahren regiert David ganz Israel. In dieser Zeit hat er den eigenen Stamm nie bevorzugt und sogar die Hauptstadt von Hebron weg verlegt. Und nun gönnt man ihnen nicht einmal diesen einen Tag.
 - *Warum „mir“ und „dir“, wenn viele reden?* „Zu mir“, *elai* (אֵלַי), „dir“, *lecha* (לְךָ): Im Hebräischen spricht hier ein ganzer Stamm wie ein einziger Mensch (Alter, Daʿat Mikra).
 

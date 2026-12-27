@@ -19,12 +19,15 @@ a5aa45fa15
 d9ffb31ea9	hist
 7f21a66eca	hist
 c4d6ea61c5	hist
+fa37255de2	krieg,hist
 da44d0b386	ort
 22d14ed5a5	ort,krieg
 2d29cc4e63	ort
 4a8f9cc23b	arch,hist
+a6821f71fe	ort,hist
 02f3d5c95f	ort
 d9254bceba	arch,hist
+3985b5393f	arch,ort
 db60fdda6c	arch
 c9456aa1b4	sprache
 648847003d	ort
@@ -62,6 +65,7 @@ d7f132c47e
 3187523639	aufbau
 62651363f8	
 3692794aba	kult
+c042b10ba3	kult
 e95fe19876	sprache
 1f079b0871	aufbau
 d70872c522	sprache
@@ -158,7 +162,7 @@ b68b4e4bfb	person,ethik,frage
 4ebf79f695	person
 589e9abbee	ethik
 012f6421b9	
-eea44722dd	hist
+0d725e77be	hist
 9c573fa04c	hist
 27aca8bf65	hist
 5e7bbffd9f	hist

@@ -88,6 +88,7 @@ Ein Königssohn bittet seinen Vater um Erlaubnis, wie es sich gehört. Wer ein G
   - Dort war er zu Hause: Awschalom ist in Hebron geboren (3,2–3) und kannte viele Leute (Bazak, Daʿat Mikra).
   - Dort war man unzufrieden: Seit David nach Jerusalem gezogen war, hatte Hebron an Bedeutung verloren. Wahrscheinlich versprach Awschalom, das zu ändern (Bazak).
   - Dort war er weit genug vom Palast entfernt (Alter).
+  - Dort war man David vielleicht nie ganz freundlich gesinnt: Hebron war die Stadt der Kalewiter (Jos 14,13–14). Aus dieser Sippe kam Nawal, der David abwies (1 Sam 25,3), und in derselben Gegend verrieten ihn die Leute von Sif (1 Sam 23,19). Olam ha-Tanach vermutet, dass alte Spannungen Awschalom halfen.
 - *Warum opfert er nicht in Jerusalem, wo die Lade steht?* Der Talmud stellt eine ähnliche Frage und antwortet: Solange es noch keinen Tempel gab, durfte man an vielen Orten opfern (Temura 14b; Leibtag). In Hebron gab es wohl eine Opferstätte, vielleicht dort, wo Awraham einen Altar gebaut hatte (Gen 13,18; Daʿat Mikra). Andere im Talmud meinen, er wollte in Hebron nur gute Schafe kaufen. Der Talmud weist das zurück, denn es heißt „*in* Hebron“, *be-Chewron* (בְּחֶבְרוֹן), und nicht „*aus* Hebron“.
 - *Musste David nicht misstrauisch werden?* Vielleicht klang der Wunsch ganz vernünftig. Chaim Gevaryahu vergleicht griechische Bräuche. Bei Platon darf jemand, der seinen Bruder getötet hat, nicht mehr mit der Familie zusammen opfern. Dann hätte Awschalom sagen können: Bei euch in Jerusalem darf ich nicht, darum gehe ich nach Hebron (in Olam ha-Tanach; auch bei Alter). Zählt man vier Jahre und dazu die drei in Geschur (13,38), so sind es sieben Jahre seit Amnons Tod. Auch das könnte eine Frist der Sühne gewesen sein.
 
@@ -151,7 +152,7 @@ Nach Jahren des Zögerns handelt David plötzlich schnell und klar.
 **15 Die Diener des Königs sagen zum König: „Was auch immer mein Herr, der König, wählt: Hier sind deine Diener!“**
 Dreimal steht in diesem kurzen Vers „der König“, *ha-melech* (הַמֶּלֶךְ). Mag Hebron rufen, was es will: Für diese Männer ist David der König (Daʿat Mikra).
 - *Treue und Verrat nebeneinander:* Von hier an wechseln im ganzen Bericht Menschen, die zu David halten, mit solchen, die ihn verlassen (Alter). Wer jemand wirklich ist, zeigt sich erst jetzt.
-- *Wer blieb bei David?* Vor allem die Leute, die er in Jerusalem um sich hatte: seine Helden, Joaws Männer, die Leibwache, die Truppe aus Gat und die Priester. Jenseits des Jordan kamen später noch Freunde hinzu (17,27; Olam ha-Tanach). Vom Anführer der Leibwache, Benajahu (8,18), hört man im ganzen Aufstand kein Wort. Olam ha-Tanach wundert sich darüber.
+- *Wer blieb bei David?* Vor allem die Leute, die er in Jerusalem um sich hatte: seine Helden, Joaws Männer, die Leibwache, die Truppe aus Gat und die Priester. Jenseits des Jordan kamen später noch Freunde hinzu (17,27). Olam ha-Tanach sieht darin eine neue Schicht: Beamte und Berufssoldaten, die vom König lebten. Ihnen stand das Aufgebot der Stämme gegenüber. Vom Anführer der Leibwache, Benajahu (8,18), hört man im ganzen Aufstand kein Wort. Olam ha-Tanach wundert sich darüber.
 
 **16 Der König zieht aus, und sein ganzes Haus folgt ihm zu Fuß. Zehn Frauen, Nebenfrauen, lässt der König zurück, um das Haus zu bewachen.**
 „Zu Fuß“, *be-raglaw* (בְּרַגְלָיו), kann auch bedeuten: „in seinem Gefolge“ (Daʿat Mikra).
@@ -190,6 +191,7 @@ David hat jeden Mann nötig. Trotzdem will er einen seiner besten fortschicken.
   - Der König von Gat: So liest Daʿat Mikra, und auch Bazak hält es für möglich. Geh nach Hause zu deinem eigenen König! Dann nennt David seinen Sohn hier gar nicht König.
 - *Was heißt „ein Fremder und weggezogen“?* *Nochri* (נָכְרִי) ist einer aus einem anderen Volk, *gole* (גֹּלֶה) einer, der seinen Ort verlassen musste (Daʿat Mikra). David sagt damit: Das ist nicht dein Streit. Du hast schon einmal alles verloren.
 - *Ein schwieriges Wort am Schluss:* Im hebräischen Text steht „*zu* deinem Ort“, *li-mekomecha* (לִמְקוֹמֶךָ). Daʿat Mikra verbindet es mit „kehr um“: Geh zurück an deinen Ort. In der Septuaginta heißt es: „weil du *von* deinem Ort weggezogen bist“. So verstand es auch Rabbi Jeschaja von Trani (bei Daʿat Mikra).
+  - Geht es auch ohne andere Lesart? Vielleicht. Im Ugaritischen, einer Schwestersprache des Hebräischen, kann *l-* auch „von“ heißen. Dann bedeutet schon unser Text „weg von deinem Ort“ (Daʿat Mikra).
 
 **20 „Gestern bist du gekommen, und heute soll ich dich mit uns umherirren lassen? Ich gehe, wohin ich eben gehe. Kehr um und nimm deine Brüder mit dir zurück, in Güte und Treue!“**
 „Gestern“, *temol* (תְּמוֹל), heißt hier „vor kurzer Zeit“ (Daʿat Mikra).
@@ -221,6 +223,7 @@ David redet nicht weiter auf ihn ein. Er nimmt das Geschenk an.
 **23 Das ganze Land weint mit lauter Stimme, während alles Volk vorbeizieht. Der König geht durch den Bach Kidron, und das ganze Volk zieht weiter auf dem Weg zur Wüste.**
 „Das Land“, *ha-arez* (הָאָרֶץ), sind die Menschen in Jerusalem und in den Dörfern am Weg (Daʿat Mikra). Es hatten also nicht alle ihr Herz an Awschalom verloren.
 - *Was ist der Kidron?* *Nachal Kidron* (נַחַל קִדְרוֹן) ist das Tal östlich der Davidsstadt, zwischen der Stadt und dem Ölberg. Der Bach führt nur zeitweise Wasser und zieht sich durch die Wüste Juda bis zum Toten Meer. Nahe der Davidsstadt entsprang an ihm die Gichonquelle (Olam ha-Tanach). Wer den Bach überschreitet, hat Jerusalem verlassen (vgl. 1 Kön 2,37).
+  - Ein Tal der Gräber: An den Hängen des Kidron begrub man die Toten seit der Frühen Bronzezeit bis in die Zeit des Zweiten Tempels. Die bedeutendsten sind am Hang des Ölbergs und beim Dorf Silwan in den Fels gehauen, der Stadt gegenüber (Olam ha-Tanach). Auf seiner Flucht geht David also an Gräbern vorbei.
 - *Wohin führt der Weg?* Nach Osten, über den Ölberg hinunter zum Jordan (Alter).
 - *Warum geht David zuletzt?* Sonst zog er vor dem Volk her (5,2). Diesmal bleibt er hinten. Vielleicht dachte er: Holt Awschalom uns ein, dann soll er zuerst auf mich treffen (Daʿat Mikra).
 
@@ -277,6 +280,7 @@ David flieht nicht blindlings. Er legt einen Treffpunkt fest.
 **30 David steigt den Ölberg hinauf. Er geht und weint, sein Haupt ist verhüllt, und er geht barfuß. Alle, die bei ihm sind, haben das Haupt verhüllt und gehen weinend hinauf.**
 Fünfmal steht in diesem Vers ein Wort für „hinaufsteigen“ (Daʿat Mikra), dreimal *ole* oder *alo* (עֹלֶה, עָלֹה), dazu *maale* (מַעֲלֵה), „Aufstieg“, und *we-alu* (וְעָלוּ), „sie stiegen hinauf“. Man spürt jeden Schritt.
 - *Verhüllt oder entblößt?* *Chafuj* (חָפוּי) heißt sonst „bedeckt“. So geht Haman beschämt nach Hause, „trauernd und mit verhülltem Haupt“, *wa-chafuj rosch* (וַחֲפוּי רֹאשׁ, Est 6,12). Daʿat Mikra und Bazak verstehen es auch hier so. Alter denkt an ein entblößtes Haupt, das ihm für Trauernde natürlicher erscheint. Manchmal könne ein Wort auch sein Gegenteil bedeuten.
+- *Eine Kreuzstellung:* Bei David steht zuerst das Weinen und dann das verhüllte Haupt, beim Volk zuerst das verhüllte Haupt und dann das Weinen (Daʿat Mikra). König und Volk spiegeln einander in ihrem Schmerz.
 - *Um wen trauert David?* Verhülltes Haupt und bloße Füße, *jachef* (יָחֵף), sind Zeichen der Trauer (Daʿat Mikra). Gestorben ist niemand. Er weint wohl um seinen Sohn, um die Stadt und über sich selbst. Der Text sagt es nicht.
 - *Gibt es ein Gebet aus dieser Stunde?* Ps 3 trägt die Überschrift „Ein Lied Davids, als er vor seinem Sohn Awschalom floh“, *be-worcho* (בְּבָרְחוֹ, Ps 3,1). Dort heißt es: „Er antwortet mir von seinem heiligen Berg“, *me-har kodscho* (מֵהַר קָדְשׁוֹ, Ps 3,5). Bazak liest das vor dem Hintergrund von V. 25: David ist fern von der Lade, und doch hört Gott ihn von dort.
 
@@ -297,6 +301,7 @@ Eben hat David gebetet, und schon steht die Antwort vor ihm. *We-hinne* (וְה�
   - David wollte es jetzt tun: So Radak (bei Bazak und Daʿat Mikra). Er wusste nicht, ob er je zurückkommt, und nahm Abschied wie von einem geliebten Menschen.
   - Man tat es allgemein: So Alter. Oben stand ein Altar.
 - *Wer ist Chuschai?* „Freund Davids“ (V. 37), sein Vertrauter. *Ha-Arki* (הָאַרְכִּי) heißt er nach einer Sippe oder einem Ort. Das Gebiet der Arkiter lag im Süden Efrajims, nicht weit von Bet-El (Jos 16,2; Daʿat Mikra, Bazak).
+  - Vielleicht lebt der Name in dem Dorf En-Arik weiter, nordwestlich von Atarot am Nordrand des heutigen Jerusalem (Daʿat Mikra).
 - *Warum sieht er so aus?* Zerrissene Kleider und Erde auf dem Kopf trägt, wer um einen Toten trauert oder ein Unglück meldet (1 Sam 4,12; 2 Sam 1,2). Chuschai teilt Davids Schmerz. Das zerrissene Kleid, *kuttonet* (hier כֻּתָּנְתּוֹ), war ein vornehmes Gewand, wie es Königskinder und Priester trugen (Daʿat Mikra). Auch Tamar zerriss ein solches (13,19).
 
 **33 David sagt zu ihm: „Ziehst du mit mir, so wirst du mir zur Last.“**

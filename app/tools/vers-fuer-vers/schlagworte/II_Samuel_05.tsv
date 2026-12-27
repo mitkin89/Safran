@@ -14,6 +14,9 @@ c80ad73c02
 94751558c2	hist
 46ba819e52	
 0ea2d2cb8b	aufbau
+366bc15a89	text
+836ad9153f	text
+02fdc8f2d8	text
 d23dae1516	sprache
 7a0eaa0a60	sprache
 e615b681df	prophetie
@@ -41,8 +44,10 @@ ce67093965	ort
 c57a43512d	ort
 29cb52e523	ort,kult
 fd0fefd371	kult
+de893ee46d	ort
 1a75c447de	hist,ort
 4975067f6e	hist
+1a74e8b0f3	hist
 37a291f196	krieg
 2c8d260fd3	sprache
 6bfdb55ba3	
@@ -52,6 +57,7 @@ fd0fefd371	kult
 e5f4c12090	
 bfb3a9af50	
 141b0ef3b8	midrasch
+8e47c32005	aufbau
 28a28efe20	sprache
 1d0d7c4512	text
 5a3ec17d0d	text
@@ -60,7 +66,7 @@ bfb3a9af50
 a910b348fa	
 9af2cc1a3c	sprache,ort
 9264552028	sprache
-70780aedb0	sprache,ort
+77da0ef3b7	sprache
 800f762a84	sprache
 908b90e60a	sprache
 dd63ce22fd	ort
@@ -68,11 +74,13 @@ dd63ce22fd	ort
 2416b82296	arch
 684b448f77	arch
 0855dc11af	arch
+b3bd821713	arch
 162bafd628	arch,tradition
 7ff4c6ff92	
 8f8ee56c44	
 b70dc28435	aufbau
 12fb8813c0	sprache
+3e2e45b319	sprache
 ee8e65a568	krieg
 485a1ae83a	krieg,sprache
 099da716f2	sprache
@@ -82,6 +90,7 @@ ee8e65a568	krieg
 558378a92d	arch
 98bf67942c	arch
 2ed69c2263	arch
+31422137c8	arch
 bb78f1ab83	arch
 5edaa7deae	
 f0d457f002	ethik,frage
@@ -99,6 +108,7 @@ aca8a2c068
 45f21931b3	prophetie
 505cc17c46	
 0cc4db883c	orient
+17ed428c2d	orient
 8b06cc55d5	sprache,ort
 0412e29904	ort
 119ca3ee0d	arch
@@ -132,6 +142,11 @@ d314b94d74	hist
 2a599011c4	ort
 643c12036a	aufbau
 38e0728145	sprache
+5b1ead7879	hist
+6939cc693c	hist
+ed82f4b437	hist
+923baacdc9	tradition
+012a6dfcde	midrasch
 1114ffef12	
 654210bd76	person
 84f8a15d11	ethik
@@ -193,6 +208,8 @@ d0581aad67	krieg
 3ed271cb4c	sprache
 b4fa21c8a6	wunder
 dfe154ba5e	ort
+8a3a66e70f	ort
+6da1ae2f77	arch,ort
 1caf5a4fe9	aufbau
 f4e5b9b0a0	
 89b8e3302b	aufbau

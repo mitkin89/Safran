@@ -5,6 +5,9 @@ Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; M. Leibtag
 Zwei Königshäuser kämpfen gegeneinander, und Davids Haus gewinnt langsam die Oberhand (V. 1–5). Da zerstreitet sich Awner, der starke Mann im Norden, mit seinem König Isch-Boschet und bietet David das ganze Land an (V. 6–21). Kaum ist der Friede besprochen, ermordet Joaw den Gast (V. 22–30). David trauert öffentlich um Awner, und das Volk glaubt ihm, dass er nichts damit zu tun hatte (V. 31–39).
 
 - *Warum erzählt das Buch diesen Mord so genau?* Awner kommt zu David, isst mit ihm, geht in Frieden und ist kurz darauf tot. Jeder musste denken, David habe ihn in eine Falle gelockt. Leibtag sieht hier eines der besten Beispiele dafür, wozu das Buch geschrieben ist: Es antwortet auf Vorwürfe gegen David. Darum hält es fest, wer die Boten schickte, was David wusste und wie er trauerte.
+- *Wie überzeugend ist die Verteidigung?* Ein Beitrag in Olam ha-Tanach liest das Kapitel als Verteidigungsschrift für David und nennt ihre schwachen Stellen.
+  - Was David belastet: Awner stirbt in Davids Stadt, und wahrscheinlich hatte David ihm Sicherheit zugesagt. Der Mörder wird nicht bestraft. Dass Joaw nur seinen Bruder rächen wollte, hält der Beitrag für eine zu einfache Erklärung. Auch das feierliche Begräbnis diene dazu, David vor aller Augen reinzuwaschen.
+  - Was dagegen spricht: Dass David Awner in eine Falle lockte, behauptet auch dieser Beitrag nicht. Bazak erinnert daran, dass der Mord Davids eigenen Plan gefährdete. Und eine reine Lobschrift ließe den König kaum zugeben, dass er zu schwach ist (V. 39).
 - *Und wer hat recht?* Das Kapitel spricht David vom Mord frei (V. 26.37). Es macht ihn aber nicht zum Helden.
   - Zur Verteidigung: Abarbanel zeigt, dass David Joaw nach dem Gesetz gar nicht verurteilen konnte (V. 39). Leibtag versteht seine Lage: Ohne Joaw hatte er kein Heer.
   - Zur Kritik: Bazak wirft David vor, dass er schwieg, als Joaw gegen Awner hetzte (V. 25). Auch für Paltiels Tränen gibt er ihm eine Mitschuld (V. 16). Der Talmud tadelt den Fluch über Joaw (V. 29).
@@ -29,6 +32,7 @@ Der Kampf in Gibeon (Kap. 2) war also nur der Anfang. Von den anderen Kämpfen e
 **3 Der zweite ist Kilaw, von Awigajil, der Frau Nawals aus Karmel. Der dritte ist Awschalom, der Sohn der Maacha, der Tochter Talmais, des Königs von Geschur.**
 - *Was wurde aus Kilaw?* Nach Amnons Tod wäre er der Nächste gewesen. Doch wir hören nie wieder von ihm. Olam ha-Tanach überlegt, ob er jung starb oder aus einem anderen Grund keinen Anspruch erhob.
   - Er war ein Gelehrter: So verstehen Bazak und Daʿat Mikra den Talmud (Berachot 4a). Sein Name wird dort als „der den Lehrer beschämt“ gedeutet, weil er sogar Mefiboschet in der Halacha übertraf. Dann ist es kein Wunder, dass er sich aus dem Streit um den Thron heraushielt (Bazak).
+  - Er blieb ohne Schuld: Der Talmud nennt vier Menschen, die nicht wegen eigener Sünden starben, sondern nur, weil alle Menschen sterblich sind. Einer davon ist dieser Sohn Davids (Schabbat 55b, bei Bazak).
   - Er war gar nicht Davids Sohn: Diesen Gedanken von Rabbi Jaakow Medan führt Bazak an. *Kilaw* (כִלְאָב) klingt wie *kalibbi* (כָלִבִּי), das Wort für Nawals Herkunft „aus der Sippe Kalews“ (1 Sam 25,3). Vielleicht war Awigajil schon schwanger, als David sie heiratete.
   - Er war eindeutig Davids Sohn: So der Midrasch. Spötter redeten genau das: Das Kind ist von Nawal! Da machte Gott es dem Vater zum Verwechseln ähnlich. Daher der Name: *kullo aw*, „ganz der Vater“ (Tanchuma, Toldot 6).
 - *Ein Sohn, vier Namen:*
@@ -39,6 +43,7 @@ Der Kampf in Gibeon (Kap. 2) war also nur der Anfang. Von den anderen Kämpfen e
 - *Warum heißt Awigajil immer noch „Frau Nawals“?* *Eschet Nawal* (אֵשֶׁת נָבָל) klingt seltsam, nachdem sie David geheiratet hat. Bazak sieht darin eine mögliche Stütze für Medans Gedanken. In der Septuaginta und wohl auch in 4Q51 fehlt der Zusatz. Dort heißt sie nur „die Karmeliterin“, wie in 1 Chr 3,1.
 - *Warum heiratet David eine Prinzessin aus Geschur?* *Geschur* (גְּשׁוּר) war ein kleines Königreich im Süden des Golan. Die Ehe war ein Bündnis. Isch-Boschet saß in Machanajim und hatte nun Davids Freunde im Rücken (Alter, Olam ha-Tanach). Auch Kitchen rechnet Geschur zu Davids Verbündeten.
 - *Was hat das mit Awschalom zu tun?* Er allein unter den Söhnen war auch mütterlicherseits ein Königsenkel. Vielleicht stieg ihm das zu Kopf (Alter, Olam ha-Tanach). Nach dem Mord an Amnon flieht er zu diesem Großvater (13,37). Sein Name *Awschalom* (אַבְשָׁלוֹם) enthält das Wort „Friede“.
+- *Woher kommt der Name Talmai?* *Talmai* (תַּלְמַי) ist nach Olam ha-Tanach hurritisch und bedeutet „groß“. Die Hurriter waren ein altes Volk in Syrien und im Norden Mesopotamiens. Auch einer der drei Riesen von Hebron hieß so (Num 13,22; Daʿat Mikra).
 - *Ein Midrasch zu Maacha:* Er erzählt, David habe sie im Krieg gefangen genommen. Die Tora behandelt erst die gefangene Frau und kurz danach den widerspenstigen Sohn (Dtn 21,10–21). Der Midrasch liest das als Warnung: Aus der einen Sache kann die andere werden (Tanchuma, bei Radak und Daʿat Mikra).
 
 **4 Der vierte ist Adonija, der Sohn der Chaggit, der fünfte Schefatja, der Sohn der Awital.**
@@ -77,6 +82,7 @@ Von der Sache selbst erzählt das Buch nichts. Wir erfahren davon erst durch den
 - *Hat er es überhaupt getan?* Awner streitet es nicht ab. Daʿat Mikra, Bazak und Abarbanel schließen daraus, dass es stimmte.
 - *Was ist eine Nebenfrau?* *Pilegesch* (פִּלֶגֶשׁ) ist eine Frau, die fest zum Mann gehört, aber mit weniger Rechten. Nach dem Talmud hat sie keinen Ehevertrag und keine förmliche Antrauung (Sanhedrin 21a, bei Daʿat Mikra).
 - *Wer ist Rizpa?* *Rizpa* (רִצְפָּה) heißt „glühende Kohle“ (vgl. Jes 6,6), und ihr Vater *Aja* (אַיָּה) trägt den Namen eines Raubvogels (Daʿat Mikra). Hier wird nur über sie geredet. In 21,10 wird sie zu einer der eindrucksvollsten Gestalten des Buches.
+- *Woher stammte Rizpa?* Vielleicht aus Gibeon. Daʿat Mikra schließt es aus dem Namen ihres Vaters: *Aja* (אַיָּה) kommt auch in der Familie des Hiwiters Ziwon vor (Gen 36,2.24), und die Leute von Gibeon waren Hiwiter (Jos 9,7). Es bleibt eine Vermutung. Träfe sie zu, wäre 21,8–9 noch bitterer: Dort werden Rizpas Söhne den Gibeonitern ausgeliefert.
 
 **8 Awner wird sehr zornig über Isch-Boschets Worte: „Bin ich denn ein Hundekopf, der zu Jehuda gehört? Bis heute halte ich dem Haus deines Vaters Schaul die Treue, seinen Brüdern und seinen Freunden. Ich habe dich nicht in Davids Hand fallen lassen. Und du rechnest mir heute diese Sache mit der Frau als Schuld an!“**
 - *Was ist ein „Hundekopf“?* *Rosch kelew* (רֹאשׁ כֶּלֶב) kommt sonst in der Bibel nicht vor. Hunde galten als verächtliche Tiere (1 Sam 17,43; 24,15).
@@ -87,6 +93,7 @@ Von der Sache selbst erzählt das Buch nichts. Wir erfahren davon erst durch den
   - „Es ist doch nur eine Frau“: So eine Deutung Alters. Wie kannst du mir eine solche Kleinigkeit vorhalten?
   - „Du kennst doch unsere Abmachung“: So Bazak, ähnlich Alters zweite Deutung. Ich habe die Macht, und du hast den Titel. Damit hättest du zufrieden sein sollen.
 - *Spricht hier noch ein treuer Mann?* „Heute“, *ha-jom* (הַיּוֹם), sagt er zweimal. Der Satz lässt sich auch als bittere Frage lesen: Und da soll ich heute noch deinem Haus Treue erweisen? (eine Möglichkeit bei Daʿat Mikra, ebenso Abarbanel).
+- *Eine ungewöhnliche Verbform:* „Ich habe dich nicht in Davids Hand fallen lassen“ heißt *lo himziticha* (לֹא הִמְצִיתִךָ). Das Verb ist *maza*, „finden“, in der Form „finden lassen, ausliefern“. Es ist hier so gebildet, als endete seine Wurzel auf He und nicht auf Alef. Solche Vertauschungen sind nicht selten (Daʿat Mikra mit Radak). Dasselbe Verb steht in Sach 11,6, *mamzi* (מַמְצִיא).
 
 **9 „Gott tue Awner dies und das: Was der Ewige David geschworen hat, genau das werde ich für ihn tun!“**
 „Dies und das“ ist eine Schwurformel. Der Redende wünscht sich selbst Unglück, falls er sein Wort bricht (zu 1 Sam 3,17).
@@ -138,6 +145,7 @@ Awner droht nicht nur, er handelt.
 **15 Isch-Boschet schickt hin und lässt sie ihrem Mann wegnehmen, Paltiel, dem Sohn des Lajisch.**
 Isch-Boschet gehorcht dem Mann, gegen den er Krieg führt. Michal wird wieder nicht gefragt.
 - *Sein Name:* In 1 Sam 25,44 hieß er kurz Palti. *Paltiel* (פַּלְטִיאֵל) heißt etwa „Gott ist meine Rettung“. Der Talmud erklärt den längeren Namen so: Gott rettete ihn vor der Sünde, Michal zu berühren (Sanhedrin 19b).
+- *Und der Name seines Vaters?* *Lajisch* (לָיִשׁ) heißt „Löwe“. Paltiel kam aus Gallim (1 Sam 25,44), und gleich neben Gallim lag ein Ort *Lajscha* (לַיְשָׁה, Jes 10,30). Olam ha-Tanach überlegt deshalb, ob „Sohn des Lajisch“ gar nicht den Vater meint, sondern den Geburtsort.
 - *„Ihrem Mann“ oder „einem Mann“?* Im Hebräischen steht nur *me-im isch* (מֵעִם אִישׁ), „von einem Mann“. Septuaginta, Targum und die syrische Übersetzung sagen „von ihrem Mann“. Olam ha-Tanach hält das für den einfachen Sinn. Andere hören aus dem Wort einen „angesehenen Mann“ heraus (so Abarbanel; bei Daʿat Mikra als Möglichkeit).
 
 **16 Ihr Mann geht mit ihr. Weinend läuft er hinter ihr her bis Bachurim. Da sagt Awner zu ihm: „Geh, kehr um!“ Und er kehrt um.**
@@ -149,6 +157,8 @@ Ein einziger Vers, und man vergisst diesen Mann nicht mehr. Paltiel sagt kein Wo
 - *Weint Michal auch?* Davon steht nichts da. Bazak fragt sich, was sie dachte. Glaubte sie, David liebe sie auf einmal? Wie es zwischen den beiden endet, erzählt Kap. 6.
 - *Kommt Bachurim noch einmal vor?* Ja. Viele Jahre später flieht David vor Awschalom, und genau in *Bachurim* (בַּחֻרִים) kommt ihm Schimi aus Schauls Familie entgegen, flucht und wirft Steine (16,5–13). Paltiel ging „gehend und weinend“, *haloch u-wacho* (הָלוֹךְ וּבָכֹה), Schimi „gehend und fluchend“, *haloch wa-jekallel* (הָלוֹךְ וַיְקַלֵּל). Bazak hält es für möglich, dass David dort für Paltiels Tränen bezahlt. Er hat sich dazu selbst eine Art Midrasch ausgedacht: Jede Träne Paltiels wurde zu einem Stein, und diese Steine hob Schimi auf.
 - *Wo lag der Ort?* In Binjamin, östlich von Jerusalem in der Gegend des Ölbergs, nahe dem Weg zum Jordan. Die genaue Stelle ist unsicher (Daʿat Mikra, Olam ha-Tanach). Daʿat Mikra vermutet den Ort nahe der Grenze zu Jehuda. Dann durfte Paltiel mitgehen, solange er noch im eigenen Stammesgebiet war.
+  - Das Targum übersetzt den Namen mit „Alemet“. Das ist die Levitenstadt, die in Jos 21,18 Almon heißt. Sie lag nordöstlich von Anatot (Daʿat Mikra).
+  - Noch um 570 n. erwähnt ein Reisender eine Station dieses Namens auf dem Weg von Jericho nach Jerusalem (Olam ha-Tanach).
 
 **17 Awner hatte mit den Ältesten Israels geredet: „Schon lange wolltet ihr David zum König über euch haben.“**
 Awner arbeitet schnell. Daʿat Mikra meint, dass diese Gespräche schon stattfanden, bevor Michal zurückkam.
@@ -165,6 +175,7 @@ Awner arbeitet schnell. Daʿat Mikra meint, dass diese Gespräche schon stattfan
 
 **19 Awner redet auch mit Binjamin. Dann geht er selbst nach Hebron, um David zu berichten, was Israel und das ganze Haus Binjamin für gut halten.**
 - *Warum mit Binjamin extra?* Das war Schauls Stamm und Awners eigener. Hier war der Widerstand am größten, und hier hätte David am meisten verloren (Daʿat Mikra, Bazak). In Israel genügten die Ältesten. In Binjamin sprach Awner den ganzen Stamm an (Daʿat Mikra).
+- *Drei Gruppen in einem Land:* Daʿat Mikra liest aus dem Vers, wie gespalten das Volk war. Jehuda stand für sich, Binjamin stand für sich, und die übrigen Stämme bildeten eine dritte Gruppe.
 - *Warum stimmen sie zu?* Radak nennt drei Gründe: Sie sahen, dass David alles gelang und dass Schauls Haus immer kleiner wurde. Und Awner, einer von ihnen, warb für ihn.
 - *Zweimal „auch“:* „Auch Awner redet“, *gam Awner* (גַּם־אַבְנֵר), und „auch Awner geht“. Daʿat Mikra hört daraus seinen Eifer: Er redet nicht nur, er macht sich auch selbst auf den Weg.
 
@@ -177,6 +188,8 @@ Awner arbeitet schnell. Daʿat Mikra meint, dass diese Gespräche schon stattfan
   - Awner nennt David „meinen Herrn, den König“, *adoni ha-melech* (אֲדֹנִי הַמֶּלֶךְ). Schauls Feldherr ist der Erste aus dem Norden, der so mit ihm spricht (nach Daʿat Mikra).
   - Der König soll durch einen Bund, *berit* (בְּרִית), mit dem Volk eingesetzt werden. Das ist die erste Stelle, die es so sagt (Daʿat Mikra). In 5,3 geschieht es dann, ohne Awner.
 - *Warum ein Bund?* David soll Israel nicht erobern. Die Stämme sollen ihn wollen. Davon träumte er seit langem, und hier ist er dem Ziel ganz nahe (Bazak).
+- *Was macht das jüdische Recht daraus?* Auch später genügte es nicht, dass einer sich selbst zum König machte. Nach Maimonides wird der erste König eines Hauses nur durch das Gericht der siebzig Ältesten und durch einen Propheten eingesetzt (Gesetze über die Könige 1,3). Das Gericht handelt dabei für ganz Israel (Daʿat Mikra).
+- *Ein Kreis schließt sich:* Nach dem Sieg über Goliat hatte Awner den jungen David zu Schaul gebracht (1 Sam 17,57). Bei ihrer letzten Begegnung will er ganz Israel zu David bringen (Olam ha-Tanach).
 - *Eine Wendung, die wiederkehrt:* „Du wirst herrschen über alles, was du begehrst“, *u-malachta be-chol ascher teawwe nafschecha* (וּמָלַכְתָּ בְּכֹל אֲשֶׁר־תְּאַוֶּה נַפְשֶׁךָ). Fast ebenso spricht der Prophet Achija zu Jerowam, als er ihm zehn Stämme zusagt (1 Kön 11,37; Olam ha-Tanach). Mit den gleichen Worten wird das Reich zusammengefügt und wieder geteilt.
 - *Und dreimal „Friede“:* „Er ging in Frieden“, *wa-jelech be-schalom* (וַיֵּלֶךְ בְּשָׁלוֹם), steht am Ende von V. 21, V. 22 und V. 23. Jeder Leser soll wissen: Der Krieg ist vorbei, und Awner steht unter Davids Schutz (nach Alter, Bazak, Olam ha-Tanach).
 
@@ -191,6 +204,7 @@ Um Haaresbreite verfehlen sich die beiden. „Und siehe“, *we-hinne* (וְהִ
 **23 Als Joaw mit dem ganzen Heer angekommen ist, meldet man ihm: „Awner, der Sohn Ners, ist zum König gekommen. Er hat ihn entlassen, und er ist in Frieden gegangen.“**
 - *Wer meldet es?* Der Text nennt keine Namen. Die Leute sagen alles, was wichtig ist, auch das Wort „in Frieden“, *be-schalom* (בְּשָׁלוֹם). Joaw kann sich also nicht herausreden, er habe es nicht gewusst (nach Olam ha-Tanach).
 - *„Zum König“ oder „zu David“?* Im hebräischen Text heißt David hier „der König“, *ha-melech* (הַמֶּלֶךְ), und in den folgenden Versen immer wieder. Daʿat Mikra erklärt es damit, dass nun auch Israel ihn anerkennt. In 4Q51 und in der Septuaginta steht an dieser Stelle „zu David“.
+- *Ein Titel häuft sich:* Bis V. 20 nennt niemand im Kapitel David „den König“. Awner tut es in V. 21 als Erster. Von da an bis V. 38 steht *ha-melech* (הַמֶּלֶךְ) in neun Versen, also in jedem zweiten.
 
 **24 Joaw geht zum König und sagt: „Was hast du getan! Awner ist zu dir gekommen, und du hast ihn einfach gehen lassen?“**
 Kein Gruß, keine Bitte. Ein Feldherr stellt seinen König zur Rede, als wäre er sein Vormund (Olam ha-Tanach).
@@ -244,12 +258,14 @@ David verflucht seinen eigenen Neffen. Joaws Mutter Zeruja war Davids Schwester 
   - Spindel, das Gerät zum Garnspinnen: So die syrische Übersetzung und Alter. So wird *pelech* (פֶּלֶךְ) auch in Spr 31,19 gebraucht. Spinnen galt damals als Frauenarbeit. Der Fluch lautet dann: Aus der Familie des Kriegers sollen Männer kommen, die nicht kämpfen.
 - *Warum die ganze Familie?* Radak bezieht es auf alle, die Joaw geholfen haben, und V. 30 nennt tatsächlich Awischai. Abarbanel ergänzt: Der Fluch trifft die Kinder nur, wenn sie selbst schlecht handeln. In 4Q51 ist der Fluch enger gefasst: Statt „das ganze Haus seines Vaters“, *kol bet awiw* (כָּל־בֵּית אָבִיו), steht dort „das ganze Haus Joaws“.
 - *War der Fluch richtig?* Der Talmud hat Zweifel. Alle fünf Flüche, sagt Rav, trafen am Ende Davids eigene Nachkommen: Rechawam, Usijahu, Asa, Joschijahu und Jehojachin. Daraus zieht der Talmud eine Lehre: Lieber sollst du der Verfluchte sein als der, der flucht (Sanhedrin 48b–49a). Bazak findet das streng, aber stimmig: David war durch sein Schweigen mitverantwortlich und traf sich mit dem Fluch selbst. Auch Daʿat Mikra sieht hier angedeutet, dass David eine kleine Mitschuld trug.
+- *Darf man jemanden verfluchen und dann auch noch hinrichten?* Im Talmud beruft sich Joaw darauf. Er lässt König Schlomo sagen: Wenn du mich tötest, musst du die Flüche deines Vaters selbst übernehmen. Sonst lass mich mit ihnen leben. Schlomo wählte die Hinrichtung. Raschi erklärt damit, warum die Flüche Davids Haus trafen (Sanhedrin 48b). Bazak hält das für eine eigene Auslegung neben der von Rav. Aus ihr folgt nämlich nicht, dass Fluchen grundsätzlich schadet.
 - *Wieso Flüche und keine Strafe?* Olam ha-Tanach erinnert an die Verträge jener Zeit: Wer den Bund bricht, den treffen die Flüche, die dazugehören. Der Bund mit Awner war gebrochen. David lenkt die Flüche auf den, der ihn gebrochen hat (ebenso Daʿat Mikra).
 
 **30 Joaw und sein Bruder Awischai aber hatten Awner umgebracht, weil er ihren Bruder Asael bei Gibeon im Kampf getötet hatte.**
 Hier spricht der Erzähler selbst und fällt sein Urteil über Joaw (Bazak).
 - *Das entscheidende Wort steht am Ende:* „im Kampf“, *ba-milchama* (בַּמִּלְחָמָה). Asael fiel im Krieg, Awner wurde mitten im Frieden ermordet. Genau so sagt es David auf dem Sterbebett: Joaw habe „Kriegsblut im Frieden“ vergossen, *deme milchama be-schalom* (דְּמֵי־מִלְחָמָה בְּשָׁלֹם, 1 Kön 2,5; Radak, Daʿat Mikra).
 - *Zwei Wörter fürs Töten:* Bei Awner steht „sie brachten um“, *haregu* (הָרְגוּ), bei Asael „er ließ sterben“, *hemit* (הֵמִית). Daʿat Mikra hält das für stilistische Abwechslung. In einer Fußnote überlegt es, ob das erste Wort eher ein Verbrechen meint.
+- *Ein kleines Wort zu viel?* Wörtlich steht da „sie töteten *zu* Awner“, *haregu le-Awner* (הָרְגוּ לְאַבְנֵר). Man erwartet dafür *et*. Im Aramäischen ist dieser Gebrauch üblich (Alter). Daʿat Mikra zeigt, dass er auch sonst im Buch Schmuel vorkommt: *le-chullechem* (לְכֻלְּכֶם), „euch alle“, in 1 Sam 22,7.
 - *Wieso auf einmal Awischai?* In V. 27 war nur Joaw zu sehen. Awischai war dabei oder wusste davon. Asael war schließlich auch sein Bruder (Radak, Bazak).
 - *Eine andere Lesart:* In der Septuaginta heißt es: Sie „lauerten“ Awner „auf“. Auch 4Q51 hatte hier ein anderes Verb, von dem nur ein Teil erhalten ist. So gelesen wiederholt der Vers nicht einfach V. 27. Er sagt etwas Neues: Der Mord war von beiden geplant (nach Alter).
 - *Ging es nur um den Bruder?* Der Text nennt nur diesen Grund. Alter, Olam ha-Tanach und Daʿat Mikra sehen dahinter noch einen: Awner hätte Joaw den Posten nehmen können. Bazak hält das für möglich, aber für nebensächlich.
@@ -257,6 +273,8 @@ Hier spricht der Erzähler selbst und fällt sein Urteil über Joaw (Bazak).
 **31 David sagt zu Joaw und zu allen, die bei ihm sind: „Zerreißt eure Kleider, zieht Trauergewänder aus Sacktuch an und klagt vor Awner her!“ Der König David geht hinter der Bahre.**
 - *Auch der Mörder muss trauern?* Ja, David nennt Joaw sogar zuerst. Radak erklärt: Er soll um den Mann klagen, den er zu Unrecht getötet hat. Vielleicht bekam er den Befehl auch als Feldherr, um seine Soldaten antreten zu lassen (Daʿat Mikra).
 - *Was tun die Trauernden?* Sie zerreißen die Kleider, *kiru* (קִרְעוּ), binden sich Sacktuch um, *chigru* (חִגְרוּ), und halten die Totenklage, *sifdu* (סִפְדוּ). Das Sacktuch fehlte sogar bei der Trauer um Schaul (1,11–12; Bazak).
+- *Warum klagen sie „vor“ Awner?* *Lifne Awner* (לִפְנֵי אַבְנֵר) kann heißen, dass die Klagenden vor der Bahre gingen. Oder man stellte sie ab und klagte im Kreis. Noch in der Zeit des Talmud war der Brauch verschieden: In Galiläa gingen die Klageredner vor der Bahre, in Judäa dahinter (Schabbat 153a, bei Daʿat Mikra).
+- *Gibt es Bilder von solchen Trauerzügen?* Ja (Olam ha-Tanach). In einem ägyptischen Grab des 14. Jh. v. sieht man die Beerdigung des Wesirs Ramose. Diener tragen sein Bett, seinen Stuhl und seine Sandalen, und eine Gruppe von Frauen klagt mit erhobenen Armen. In Tel Eton im Süden Jehudas fand man die kleine Tonfigur einer Klagefrau aus dem 12. oder 11. Jh. v.
 - *Darf ein König hinter einer Bahre gehen?* Nach der Mischna verlässt ein König nicht einmal bei einem Todesfall in der eigenen Familie den Palast. Rabbi Jehuda erlaubt es und verweist auf David. Die anderen antworten: Das war eine Ausnahme, „nur um das Volk zu beruhigen“ (Sanhedrin 2,3, bei Bazak und Daʿat Mikra).
 - *„Der König David“:* *Ha-melech Dawid* (הַמֶּלֶךְ דָּוִד) heißt er hier mit Titel und Namen. Vielleicht soll man merken, dass er etwas tut, was Könige sonst nicht tun (Daʿat Mikra).
 
@@ -304,6 +322,7 @@ Das Lied ist nur vier Zeilen lang. Nach Daʿat Mikra ist es über Kreuz gebaut: 
 **39 „Ich aber bin heute noch schwach, obwohl ich zum König gesalbt bin. Diese Männer, die Söhne der Zeruja, sind mir zu hart. Der Ewige vergelte dem, der Böses tut, nach seiner Bosheit!“**
 Ein König gibt zu, dass er machtlos ist. „Weich“, *rach* (רַךְ), steht gegen „hart“, *kaschim* (קָשִׁים). Dieser Gegensatz zwischen David und seinen Neffen zieht sich durch das ganze Buch (Alter; vgl. 16,10; 19,23).
 - *Warum „heute“?* Er ist doch schon seit Jahren König in Hebron. Radak erklärt: Erst durch Awner begann sein Königtum über ganz Israel, und das ist noch ganz jung. Alter hält auch eine Übertreibung für möglich.
+- *Eine ganz andere Deutung von „weich“:* Im Talmud wird *rach* (רַךְ) nach dem Aramäischen als Titel eines Herrschers verstanden (Bava Batra 4a, bei Daʿat Mikra). David klagt dann nicht über seine Schwäche. Er stellt fest, dass er seit heute König ist.
 - *Warum bestraft er Joaw nicht?*
   - Er konnte nicht: Das sagt David selbst. Leibtag ergänzt: Joaw hielt treu zu ihm, und ohne ihn hatte er kein Heer.
   - Er durfte nicht: So Abarbanel. Für ein Todesurteil fehlten Zeugen und eine vorherige Warnung. Ein König kann zwar aus eigener Macht strafen, doch David fürchtete, damit sein junges Reich zu zerstören. Darum überließ er das Urteil Gott.

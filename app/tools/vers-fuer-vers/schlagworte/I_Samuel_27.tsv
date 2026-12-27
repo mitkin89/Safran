@@ -12,7 +12,7 @@ c4b9ecc349	tradition,hist
 d3f9c54d5e	person
 d3bc1b585a	
 7842827f95	
-55e8b84daf	ethik
+627c281e8f	wunder,ethik
 28f8498dca	ethik,person
 2faa2e79e3	aufbau,sprache
 a6298cd6ae	
@@ -31,7 +31,9 @@ cf6e43b1a3	person
 e0077f5026	
 72f6cc5eeb	hist
 910c11f6cb	sprache,orient
+401fbfbbb2	sprache,orient
 26cf81a4f7	hist
+00e14cf476	sprache,person
 adc2fa41d7	
 80185d4401	aufbau
 b22fb6b35f	
@@ -62,7 +64,11 @@ d916fdce29	tradition
 b4ce18b394	tradition
 291d46c7bf	ort
 369606068a	arch,hist
+4b807b8263	arch,ort
+62931c745c	arch,hist
+491a5425c4	arch,hist
 4c56ee3890	hist
+6066a0db61	ethik,person
 9b60db70f6	hist,sprache
 ebe11a243e	hist,sprache
 dbba0c7a20	hist
@@ -76,6 +82,7 @@ a1ba4530b0
 22d6028a80	ort
 505a454bfc	text,ort
 169350b33c	hist
+f1589432d4	ort
 b3318c2408	krieg
 71d33942dc	krieg
 d8c2e2bf59	
@@ -100,6 +107,10 @@ fd8e09fe32	ort
 89c4f9ee49	ort
 0655d025fe	ort,text
 c49baa500d	arch,hist
+b54d1259ee	ort
+131edef56c	ort,arch
+38fe57f099	ort
+da010861c6	hist
 5159729fa6	sprache
 c1a8edd749	sprache
 60307a60ee	text

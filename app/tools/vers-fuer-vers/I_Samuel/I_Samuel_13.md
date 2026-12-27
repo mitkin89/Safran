@@ -16,6 +16,7 @@ So steht es wörtlich da, und so kann es nicht gemeint sein. Schaul hat schon ei
   - Es fehlt eine Zahl: So Tanchum Jeruschalmi, ein Ausleger des 13. Jh. Zu lesen sei: „Schaul war … Jahre alt.“ Ihm folgen Daʿat Mikra, Bazak, Leibtag und Olam ha-Tanach.
   - Es ist das erste Jahr seiner Herrschaft: So Raschi (bei Bazak). Nach Ralbag war seit der Salbung ein Jahr vergangen. Bazak wendet ein: In der Formel steht an dieser Stelle sonst immer das Lebensalter.
   - Er war ohne Sünde wie ein einjähriges Kind: So Rav Huna im Talmud (Joma 22b, bei Bazak und Daʿat Mikra). So übersetzt auch das Targum.
+  - Ihm wurde alles vergeben: So der Jerusalemer Talmud (Bikkurim 3,3; bei Bazak). Wer in ein hohes Amt eingesetzt wird, beginnt neu, so unbelastet wie ein Einjähriger. Dasselbe sagt die Stelle vom Bräutigam und vom Gelehrten, der sein Amt antritt.
 - *Durfte man über Rav Hunas Deutung spotten?* Im Talmud fragt Rav Nachman bar Jizchak zurück: Vielleicht war Schaul wie ein Einjähriger, der mit Schmutz beschmiert ist? In der Nacht hat er einen schrecklichen Traum. Er bittet die Gebeine Schauls um Verzeihung. Der Traum kommt wieder. Erst als er sagt „Schaul, Sohn des Kisch, *König von Israel*“, hat er Ruhe (Joma 22b). Auch ein gescheiterter König behält seine Würde.
 - *Warum fehlt die Zahl?*
   - Ein Schreiber konnte sie in seiner Vorlage nicht lesen: So Olam ha-Tanach. Er ließ eine Lücke, um sie später zu füllen. Andere schrieben den Vers ohne Lücke ab.
@@ -41,6 +42,11 @@ Israel hat zum ersten Mal ein stehendes Heer. In der Zeit der Richter kamen Frei
 - *Wo standen die Truppen?*
   - Michmas liegt südöstlich von Bet-El am Rand der Wüste, über einer tiefen Schlucht. Der Name lebt im Dorf Muchmas fort. Der alte Ort lag wohl etwas nördlich davon, denn dort fand man Scherben aus der frühen Eisenzeit (Olam ha-Tanach).
   - Giwa ist Schauls Heimatstadt (11,4). Man setzt es auf den Hügel Tell el-Ful nördlich von Jerusalem. Dort fand man Reste einer Festung. Kitchen hält es für gut möglich, dass Schaul sie erbaute.
+- *Kommt Michmas noch einmal vor?* Ja, der Ort hat eine lange Geschichte (Daʿat Mikra).
+  - Jeschajahu beschreibt, wie das assyrische Heer hier auf dem Weg nach Jerusalem seinen Tross zurücklässt (Jes 10,28).
+  - Nach dem Exil in Babylon kehren Leute aus Michmas heim (Esr 2,27).
+  - In der Makkabäerzeit wohnt hier ein anderer Jonatan, der Bruder Jehudas des Makkabäers, und richtet das Volk (1 Makk 9,73).
+  - Die Mischna rühmt den Weizen: Für das feinste Mehl der Speiseopfer stand Michmas an erster Stelle (Menachot 8,1).
 - *Wer ist Jonatan?* Das müsste der Vers eigentlich sagen, denn der Name kommt hier zum ersten Mal vor. Dass er Schauls Sohn ist, steht erst in V. 16.
   - Alter bemerkt, wie unbekümmert der Erzähler mit der Zeit umgeht. Eben war Schaul noch ein junger Mann, jetzt hat er einen Sohn, der Soldaten führt.
   - Für Bazak ist auch das ein Zeichen. Bei anderen Königen werden die Kinder am Anfang aufgezählt, bei Schaul erst nach dem Krieg (14,49). Wieder fehlt am Beginn etwas.
@@ -56,6 +62,7 @@ Mit einem Schlag beginnt der Aufstand.
 - *Gewa oder Giwa?* Zwei verschiedene Orte mit fast gleichem Namen. Beide Namen bedeuten „Hügel“.
   - *Gewa* (גֶבַע) ist das heutige Dschaba, acht bis zehn Kilometer nordöstlich von Jerusalem. Es liegt Michmas gegenüber, auf der anderen Seite der Schlucht (Daʿat Mikra, Olam ha-Tanach).
   - Das Targum liest hier „Giwa“, und auch die Septuaginta übersetzt „auf dem Hügel“. Alter hält beide Namen für denselben Ort. Daʿat Mikra und Olam ha-Tanach unterscheiden sie.
+  - Gewa gehörte zu den Städten der Priester (Jos 21,17). Auch die Assyrer machen in Jeschajahus Schilderung dort Halt (Jes 10,29; Olam ha-Tanach).
 - *Warum sagt Schaul „Hebräer“ und nicht „Israel“?* *Iwrim* (עִבְרִים) nennen in der Bibel meist Fremde das Volk, oft von oben herab.
   - Er will sie bei der Ehre packen: So Fokkelman (bei Alter), ähnlich eine Deutung in Daʿat Mikra. Er benutzt das Schimpfwort der Feinde, damit sie sich dagegen auflehnen.
   - Er meint eine besondere Gruppe: So Daʿat Mikra zuerst, mit Raschi. Es sind Israeliten, die den Philistern dienen mussten. Schaul will sie warnen. Auch Leibtag denkt an Leute, die unter den Philistern lebten, lässt die Frage aber offen. In 14,21 stehen die „Hebräer“ tatsächlich zuerst im Lager der Philister und gehen dann zu Israel über.
@@ -77,6 +84,7 @@ Sie stehen jetzt dort, wo zuvor Schaul gestanden hatte (V. 2).
   - Eine andere Überlieferung: Die Peschitta und ein Teil der griechischen Handschriften haben dreitausend. Auf Hebräisch lauten dreitausend *scheloschet alafim* (שְׁלֹשֶׁת אֲלָפִים, V. 2) und dreißigtausend *scheloschim elef* (שְׁלֹשִׁים אֶלֶף). Alter hält die große Zahl für übertrieben.
   - Was die Zahl sagen will: Schauls ganzes Heer hatte dreitausend Mann. Allein die Wagen sind zehnmal so viele (Daʿat Mikra).
 - *„Wie der Sand am Meer“:* So wurde Awraham der Segen für seine Nachkommen beschrieben, *we-cha-chol ascher al sefat ha-jam* (וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם, Gen 22,17). Hier trifft das Bild auf den Feind zu, wie schon in Jos 11,4 und Ri 7,12.
+- *Wie kämpften die Philister?* Ein Relief Ramses' III. (12. Jh. v.) in Medinet Habu in Ägypten zeigt Krieger der Seevölker, zu denen sie gehörten. Die Männer tragen Helme mit Federn, links einen runden Schild, rechts ein Schwert. Sie stehen dicht in mehreren Reihen, so dass sich ihre Schilde überschneiden (Olam ha-Tanach).
 - *Warum ist Michmas so wichtig?* Bleiben die Philister dort, ist das Bergland in zwei Hälften zerschnitten, sagt Leibtag. Es ist die Gegend, in der Jehoschua gegen Ai kämpfte (Jos 7–8). Auch Bet-Awen wird dort genannt (Jos 7,2).
 
 **6 Die Männer von Israel sehen, dass sie in Not sind, denn das Volk ist bedrängt. Da versteckt sich das Volk in Höhlen, im Dorngestrüpp, in Felsen, in Gewölben und in Zisternen.**
@@ -184,6 +192,7 @@ Schmuel geht auf keinen von Schauls Gründen ein. Olam ha-Tanach hört in diesem
 
 **16 Schaul, sein Sohn Jonatan und das Volk, das bei ihnen ist, sitzen in Gewa in Binjamin. Die Philister lagern in Michmas.**
 - *Wie stehen sich die Heere gegenüber?* Auf zwei Höhen, dazwischen eine tiefe Schlucht, das Wadi Suwenit (Olam ha-Tanach). Jonatan hielt Gewa, seit er den Statthalter getötet hatte. Nun stößt der Vater zu ihm (Daʿat Mikra).
+  - Warum greifen die Philister nicht an? Olam ha-Tanach findet das bemerkenswert. Schauls kleine Schar in Gewa sperrte ihnen ja den Weg nach Süden zu den Städten Binjamins.
 - *Wie war die Stimmung?* Der hebräische Text sagt nur, dass sie „sitzen“, *joschwim* (יֹשְׁבִים). Die Septuaginta hat ein Wort mehr: „und sie weinten“. Olam ha-Tanach weist auf diesen Zusatz hin.
 - *Was fehlt Schaul?* Der Schwung. Gegen Ammon hatte Gottes Geist ihn ergriffen (11,6). Jetzt unternimmt er nichts, und die Philister bestimmen, was geschieht (Bazak).
 
@@ -210,6 +219,8 @@ Der Erzähler hält an und erklärt, warum die Lage so aussichtslos ist.
   - Im 12. Jh. v. war Eisen im Land noch selten, und man machte vor allem Schmuck daraus. In Megiddo lag ein eiserner Ring mit Goldüberzug in einem Grab.
   - Aus dem 11. Jh. v. kennt man schon Werkzeuge aus Eisen, auch aus Schauls Stadt Giwa. An anderen Orten kamen große Pflugscharen, Hacken und Sicheln ans Licht.
   - Die Philister hatten wohl einen Vorsprung. Olam ha-Tanach vermutet, dass sie die Kunst, Eisen zu härten, im Land verbreiteten und ihr Wissen für sich behielten.
+  - Weitere Fundorte von frühem Eisen: Bet-Schean, Geser, Bet-Schemesch, dazu Tell Dschemme im Süden und Tell Qasile an der Küste (Olam ha-Tanach).
+  - Eine Reihenfolge: In Syrien und Griechenland machte man aus Eisen zuerst Schmuck, dann Waffen, dann Werkzeug. Im Land Israel lässt sich das nicht so sauber trennen. Olam ha-Tanach erklärt es damit, dass damals ganze Völker wanderten. Das Können kam von außen, und man musste nicht erst lange probieren.
 - *Was steht hier zum ersten Mal?* Der Ausdruck „Land Israel“, *erez Jisrael* (אֶרֶץ יִשְׂרָאֵל). Vorher hieß es höchstens „Land der Kinder Israel“ (Jos 11,22). Auch der Speer, *chanit* (חֲנִית), kommt in den Büchern bis hierher noch nicht vor (Daʿat Mikra). Er wird Schaul durch das ganze Buch begleiten (18,10–11; 19,10; 26,7).
 
 **20 So muss ganz Israel zu den Philistern hinabgehen, wenn jemand seine Pflugschar, seine Hacke, seine Axt oder sein Pfluggerät schärfen lassen will.**
@@ -217,8 +228,11 @@ Ein Bauer braucht scharfes Werkzeug, sonst gibt es kein Brot. Jeder Gang zum Sch
 - *Um welche Geräte geht es?* Genau weiß man es nicht. Schon die alten Übersetzer waren unsicher (Olam ha-Tanach).
   - *Macharaschto* (מַחֲרַשְׁתּוֹ): Pflugschar oder ein Sammelname für alles, was der Schmied herstellt (Daʿat Mikra).
   - *Eto* (אֵתוֹ): ein Teil des Pfluges oder eine Hacke. Es ist das Gerät, zu dem man nach Jes 2,4 einmal die Schwerter umschmieden wird, *le-ittim* (לְאִתִּים).
-  - *Kardummo* (קַרְדֻּמּוֹ): die Axt für Holz, zur Not auch zum Graben.
+  - *Kardummo* (קַרְדֻּמּוֹ): die Axt für Holz, zur Not auch zum Graben. In Geser fand man eine steinerne Form, in der man Axtklingen goss (Olam ha-Tanach).
   - *Machareschato* (מַחֲרֵשָׁתוֹ): fast das gleiche Wort wie das erste. Für Daʿat Mikra ist es das wichtigste Gerät des Bauern, mit dem er die Erde vor der Saat lockert. Die Septuaginta hat hier „Sichel“, und Alter folgt ihr.
+- *Fehlt ein „zu“?* Wörtlich steht da: „Ganz Israel ging hinab die Philister“, *wa-jerdu chol Jisrael ha-Pelischtim* (וַיֵּרְדוּ כָל־יִשְׂרָאֵל הַפְּלִשְׁתִּים).
+  - Septuaginta und Targum schreiben „in das Land der Philister“.
+  - Mosche Seidel (bei Daʿat Mikra) liest die beiden letzten Buchstaben von *Jisrael* (יִשְׂרָאֵל) doppelt. Zusammen ergeben sie *el* (אֶל), „zu“. Ähnlich erklärt man in V. 8 das fehlende Verb.
 - *„Ganz Israel“?* Olam ha-Tanach hält das für zugespitzt. Es zeige aber, wie überlegen die Philister in diesem Handwerk waren.
 
 **21 Das Schärfen kostet ein Pim für die Pflugscharen und die Hacken, für die dreizinkige Gabel und die Äxte und für das Einsetzen des Stachels.**

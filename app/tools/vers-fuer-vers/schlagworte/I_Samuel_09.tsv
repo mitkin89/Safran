@@ -20,6 +20,10 @@ edeadab4eb	aufbau
 5cad98325c	aufbau
 20e8d6937a	sprache
 3e0f892af8	sprache
+da3d39b6d2	sprache
+a2818aa746	sprache
+c889ff5434	sprache
+e4ee3b2d54	sprache
 7501d7f38d	person
 c9c7bc2906	midrasch
 c4f4a97f86	
@@ -40,12 +44,15 @@ c7303cdf16	aufbau
 b8f30ac24e	arch
 f36a167f54	aufbau
 7e542b7295	sprache
+4f3ad87905	person
 4d17c343ef	
 b0ca0feda0	aufbau
 c5971dcd7a	ort
 f765f5cc84	ort
 0e3cf0d2d3	ort,sprache
 f41b8ea752	ort
+5ade3a1b69	ort
+97c1b9a42c	sprache,aufbau
 e59a700c88	ort
 ef2a5b606d	ort
 8df01ffacd	ort
@@ -55,6 +62,7 @@ ef2a5b606d	ort
 dc415c3ffd	person
 86b6601a88	person
 0ed958840a	person
+1694be75fd	person
 9ff27a085b	midrasch,person
 bd20266512	aufbau
 15b112eeaa	ort
@@ -64,6 +72,7 @@ d461680309
 e5f8e15d6e	
 11acef579d	aufbau
 e6469e95d8	aufbau
+04cd14a71f	hist,tradition
 979e9688ec	sprache
 6dd93844d1	ort
 136fe5e77b	sprache
@@ -94,6 +103,7 @@ e14c8d0e17	hist,tradition
 96283cf463	
 c3065a2b43	person
 a96d9d0ed5	person
+33af826089	ethik
 74fe49cd2b	person
 45fca0ae87	ort
 099dbeec59	aufbau
@@ -105,6 +115,7 @@ cedcb7ef4c
 96a04fe8bf	midrasch
 8d0049fed1	midrasch
 6961da6d60	
+b5158b46ee	ethik
 131c82ae03	aufbau
 2de38a8f8f	midrasch,ethik
 4f7d3de733	midrasch
@@ -115,8 +126,10 @@ ad2dec8886	arch,kult
 136635c788	halacha,kult
 b49bea8521	kult
 91839d5035	halacha,midrasch
+112d19ccd1	halacha
 7d530baea7	aufbau
 4403ae6803	ethik
+43f191d8ab	person
 b7a01f2942	
 e988365323	ort
 c8a0b2ae59	text
@@ -132,6 +145,9 @@ d230a9c21b	sprache
 c8f85c5cb3	sprache,orient,ethik
 c15cc2137f	sprache
 2e04411106	sprache
+7b00be3e52	sprache
+67fc6b8015	sprache,orient
+e1335609ed	tradition,sprache
 248fe2859b	
 603c42032f	aufbau
 65b5458e94	hist

@@ -14,6 +14,9 @@ Goliat ist tot, und David bleibt am Hof. Jonatan, der Sohn des Königs, schließ
   - Dann ist es Furcht, *wa-jira* (וַיִּרָא, V. 12), und danach Grauen, *wa-jagor* (וַיָּגָר, V. 15).
   - Zuletzt fürchtet er sich „noch mehr“ und ist Davids Feind „alle Tage“, *kol ha-jamim* (כָּל־הַיָּמִים, V. 29).
 - *Warum gelingt Schaul nichts?* Weil David beliebt ist, soll sein Tod wie ein Unglück aussehen, durch einen Speerwurf im Anfall, durch gefährliche Einsätze oder durch den Brautpreis. Nur der Leser weiß, was Schaul vorhat (V. 11.17.21.25). Jedes Mal kommt das Gegenteil heraus: David wird bekannter und beliebter und heiratet am Ende die Königstochter (Leibtag, ähnlich Bazak).
+- *Zwei Gründe für denselben Streit?* Bazak (in einer Anmerkung) bemerkt, dass das Kapitel zwei Fäden aufnimmt.
+  - Der Faden aus Kap. 17: In V. 1–9 ist Schaul neidisch auf den Sieger über Goliat. Dass David Truppen führt, ist hier ein Aufstieg (V. 5).
+  - Der Faden aus Kap. 16: In V. 10–15 geht es um die Leier und den bösen Geist. Schaul leidet, weil Gott jetzt mit David ist. Dass David Truppen führt, ist hier eine Entfernung vom Hof (V. 13).
 - *Ist Schaul einfach böse?* Leibtag verteidigt ihn ein Stück weit. Schaul hat das Land geeint und gesichert. Für ein junges Königtum ist ein beliebter Truppenführer, der nach der Krone greift, die größte Gefahr. Schaul glaubt, dem Land zu dienen, und merkt nicht, wie sehr die Eifersucht sein Urteil trübt. Gerade das macht die Geschichte so traurig.
 - *Warum erinnert das alles an Jaakow und Lawan?* Olam ha-Tanach und Bazak stellen die beiden Geschichten nebeneinander, Alter tut es mit Moshe Garsiel.
   - Was gleich ist: Ein Vater hat zwei Töchter, eine ältere und eine jüngere (Gen 29–31). Er hält sein Wort nicht. Der junge Mann hat kein Vermögen und bezahlt mit Arbeit oder Kampf, und zwar doppelt: Jaakow dient vierzehn Jahre statt sieben, David erfüllt den Preis zweifach (V. 27).
@@ -31,8 +34,10 @@ Der Vers setzt das Gespräch am Ende von Kap. 17 fort. Die Kapitelgrenze ist ers
 - *Warum liebt Jonatan ihn sofort?* Einen Grund nennt der Vers nicht.
   - Sie sind sich ähnlich: So Bazak. Jonatan ging einst fast allein gegen die Philister, weil er auf Gott vertraute und nicht auf Waffen (14,6). Eben hat er einen gesehen, der genauso denkt (17,45–47).
   - David gewinnt die Menschen: So Alter. Jonatan ist von Davids Art eingenommen, vielleicht auch vom Glanz seines Sieges, der sogar den eigenen übertrifft.
+  - Er erfährt, aus welcher Familie David kommt: So die Mezudot (bei Bazak). Eben hat David gesagt, dass er Jischais Sohn ist, also der Sohn eines angesehenen Mannes.
 - *Was heißt „ihre Seelen verbanden sich“?* Dasselbe Bild gebraucht Jehuda für die Liebe seines Vaters zu Binjamin: „Seine Seele ist an die Seele des Jungen gebunden“, *keschura* (קְשׁוּרָה, Gen 44,30). Hier steht *nikschera* (נִקְשְׁרָה). Dreimal steht in diesem Vers das Wort „Seele“, *nefesch* (נֶפֶשׁ). So betont der Text, wie ungewöhnlich diese Liebe ist (Daʿat Mikra).
 - *Was macht diese Freundschaft so besonders?* Jonatan verliert durch David den Thron und liebt ihn trotzdem. Die Mischna nennt die beiden als Beispiel einer Liebe, die „an nichts hängt“ (Avot 5,16). Eine Liebe, die einen Vorteil sucht, endet mit dem Vorteil, diese aber hört nie auf. Nach Jonatans Tod wird David sagen, sie sei ihm wunderbarer gewesen als die Liebe von Frauen (2 Sam 1,26).
+  - War es mehr als Freundschaft? Manche moderne Leser verstehen es so. Alter findet das nicht überzeugend (mehr zu 2 Sam 1,26).
 - *Was ändert sich am Namen?* Bis hierher heißt er im Hebräischen fast immer *Jonatan* (יוֹנָתָן), ab hier *Jehonatan* (יְהוֹנָתָן), in der längeren Form. Schon die Masoreten, die Hüter des Bibeltextes, haben das gezählt und die Ausnahmen notiert: 14,6 und 14,8 auf der einen Seite, 19,1 auf der anderen (Daʿat Mikra). Einen Grund nennen sie nicht.
 
 **2 Schaul holte ihn an jenem Tag zu sich und ließ ihn nicht mehr in das Haus seines Vaters zurückkehren.**
@@ -63,6 +68,7 @@ Fünf Dinge gibt er weg. Dreimal steht davor *we-ad* (וְעַד), hier „sogar
 - *Was heißt jaskil?* *Jaskil* (יַשְׂכִּיל) bedeutet beides: klug handeln und Erfolg haben (Daʿat Mikra; vgl. Jos 1,8). Das Wort kehrt in V. 14, 15 und 30 wieder und begleitet Davids Aufstieg.
 - *Welches Amt bekam David?* Heerführer wurde er nicht, das war Awner (14,50).
   - Eine Elitetruppe: So Olam ha-Tanach. Die „Kriegsleute“, *anschei ha-milchama* (אַנְשֵׁי הַמִּלְחָמָה), seien ausgewählte Kämpfer gewesen, die dem König direkt unterstanden. Vielleicht sei diese Truppe gemeint, wenn der Priester Achimelech Davids Rang mit dem Wort *mischmaat* (מִשְׁמַעְתֶּךָ, 22,14) beschreibt. Auch M. Garsiel (bei Alter) denkt an eine Elite.
+  - Spuren dieser Truppe: Später zieht Schaul mit dreitausend ausgesuchten Männern gegen David (24,3). Vielleicht gehörten sie dazu. In Davids eigener Zeit führt Benajahu eine Einheit, die ebenfalls *mischmaat* heißt (2 Sam 23,23; Olam ha-Tanach).
   - Trupps für besondere Aufträge: So Daʿat Mikra.
 - *Warum heißt es „und auch in den Augen der Diener Schauls“?*
   - Weil man das nicht erwartet: So Daʿat Mikra mit Radak. Wer überholt wird, ist meist neidisch. Diese Männer waren es nicht.
@@ -76,6 +82,7 @@ Frauen empfingen das siegreiche Heer mit Musik. So tat es Mirjam am Schilfmeer (
 - *Tanz oder Instrument?* Beides hat man in dem Wort *we-ha-mecholot* (וְהַמְּחֹלוֹת) gefunden.
   - Ein Instrument: So mittelalterliche Ausleger wie Radak (bei Bazak, Daʿat Mikra und Olam ha-Tanach). In Ps 150,4 steht *machol* (מָחוֹל) in einer Reihe von Instrumenten.
   - Ein Tanz: So versteht es Olam ha-Tanach. Erst später sei das Wort auch auf das Instrument übergegangen, das man dazu spielte. Neun verschiedene Verben für „tanzen“ kennt die Bibel, so wichtig war der Tanz.
+  - Ein ganzes Fest: Olam ha-Tanach vergleicht ein akkadisches und ein griechisches Wort. Beide bezeichnen eine Feier, zu der Tanz, Chorgesang und Musik zusammengehören. Das passt zu unserem Vers, in dem gesungen, getanzt und gespielt wird.
   - Beides zugleich: Das halten Daʿat Mikra und Bazak für möglich. Tänzerinnen hatten oft ein Instrument in der Hand.
 - *Was sind Schalischim?* Das Wort *schalischim* (שָׁלִשִׁים) kommt als Instrument nur hier vor, und sicher weiß es niemand. Es klingt nach „drei“. Man dachte an eine Laute mit drei Saiten, an ein Triangel, an eine Flöte mit drei Löchern oder mit den alten Übersetzungen an Becken (Alter, Daʿat Mikra). Ralbag denkt gar nicht an Musik: Es seien „erhabene Worte“, wie in Spr 22,20.
 - *Kommen sie wirklich gleich vom Kampf mit Goliat?* Leibtag bezweifelt es.
@@ -124,6 +131,7 @@ Zum bösen Geist siehe zu 16,14.
   - Es sollte wie ein Versehen aussehen: So Leibtag und Bazak. Vielleicht merkte David nicht einmal, dass der Wurf ihm galt. So erklärt sich, warum er am Hof blieb.
   - Schaul tat, als übe er: So Malbim (bei Daʿat Mikra). Er zielte scheinbar nur auf etwas an der Wand.
   - Er warf ihn gezielt: So Daʿat Mikra zuerst. David war einfach zu schnell, wie schon gegen Goliat.
+  - Er nutzte den Anfall aus: So Ralbag (zu 19,11). Schaul wusste, dass er Unrecht tat, und wollte nicht, dass man darüber redet. Traf der Speer, während der böse Geist über ihm war, konnte er sich mit seiner Krankheit entschuldigen.
 - *Warum bleibt David danach noch da?* In 19,10 wirft Schaul noch einmal, und David flieht in derselben Nacht. Bazak vergleicht die Worte. Hier „schleudert“ Schaul, *wa-jatel* (וַיָּטֶל), dort „sucht“ er David zu treffen, *wa-jewakkesch* (וַיְבַקֵּשׁ), und der Speer fährt in die Wand. Nun kann sich David nichts mehr vormachen. Inzwischen hat ihn auch Jonatan gewarnt (19,2; Leibtag).
 - *Ist das dieselbe Geschichte, zweimal erzählt?* Das meinen manche Forscher (bei Olam ha-Tanach). Daʿat Mikra widerspricht. Beim zweiten Mal wird anderes erzählt: Der Speer fährt in die Wand, und David flieht. Außerdem liegt zwischen beiden Würfen viel, vor allem Jonatans Fürsprache und Schauls Schwur, David nicht zu töten (19,4–6). Nach Olam ha-Tanach zeigt der überlieferte hebräische Text gerade durch die Wiederholung: Es blieb nicht bei einem Mal.
 - *Schlagen und schlagen:* „Ich schlage“, *akke* (אַכֶּה), denkt Schaul. Dasselbe Verb sangen die Frauen: „Schaul schlug“, *hikka Schaul* (הִכָּה שָׁאוּל, V. 7). Das Wort, das ihn gekränkt hat, kehrt in seinem eigenen Vorsatz wieder (Alter).
@@ -158,6 +166,7 @@ Erfolg, *maskil* (מַשְׂכִּיל), und Gottes Beistand gehören hier zusam
   - Schaul selbst hat nie etwas versprochen: So Abarbanel, und auch Daʿat Mikra führt diese Meinung an. Das hatten nur die Leute im Lager gesagt, und der König hat vor und nach dem Kampf darüber geschwiegen.
 - *Warum die ältere?* Wer die Älteste heiratete, war vermutlich noch angesehener (Daʿat Mikra). Das Angebot klingt also großzügig.
 - *Was sind „Kriege des Ewigen“?* Kriege für das Volk Israel (Daʿat Mikra). Auch Awigajil wird zu David sagen, dass er die „Kriege des Ewigen“ führt, *milchamot* (מִלְחֲמוֹת, 25,28). Schaul nimmt das frommste Wort, das er hat, und verdeckt damit einen Mordplan.
+- *Welches Wort zieht sich durch die nächsten Verse?* „Schwiegersohn“. Sechsmal steht das Wort oder das Verb dazu, *chatan* (חָתָן), in V. 18–27 (V. 18.21.22.23.26.27). Daran merkt man, worum es den Männern hier geht: um den Platz in der Königsfamilie.
 - *Warum nicht mit eigener Hand?* Schaul scheut die Strafe, so Daʿat Mikra mit Raschi. Wer einen Tod nur herbeiführt, wird milder bestraft als der, der selbst zuschlägt. Er redet wie Reuwen bei der Grube: „Legt nicht Hand an ihn“ (Gen 37,22). Nur wollte Reuwen den Bruder retten. Dreimal sagt das Kapitel, dass die Philister die Arbeit tun sollen (V. 17.21.25). „Die Hand der Philister“, *jad Pelischtim* (יַד־פְּלִשְׁתִּים), ist eines seiner Leitworte (Daʿat Mikra).
 - *Wer wird später genauso handeln?* David selbst. Auch er wird einen treuen Mann in die gefährlichste Schlacht schicken, damit der Feind ihn tötet (2 Sam 11,15). Dann gelingt der Plan, und Gott schickt den Propheten Natan zu ihm (2 Sam 12).
 
@@ -182,6 +191,7 @@ Erfolg, *maskil* (מַשְׂכִּיל), und Gottes Beistand gehören hier zusam
 - *Hat man Merav gefragt?* Eher nicht, meint Daʿat Mikra. „Sie wurde gegeben“, *nittena* (נִתְּנָה), klingt nach Zwang, so wie Ester „geholt wurde“ (Est 2,8). Anders als bei ihrer Schwester steht auch nirgends, dass sie David liebte. Ihr Leben geht traurig weiter: Ihre fünf Söhne werden getötet (siehe zu 2 Sam 21,8).
 - *War Merav schon mit David verlobt?* Darüber streitet der Talmud (Sanhedrin 19b). Nach Rabbi Jose war die Verlobung gültig, und David heiratete Michal erst nach Meravs Tod. Nach Rabbi Jehoschua ben Korcha war sie von Anfang an ein Irrtum und zählte nicht. Dahinter steht die Frage, wie David zwei Schwestern heiraten konnte, denn das verbietet Lev 18,18. Ralbag liest aus unserer Stelle, dass es gar keine Verlobung gab.
 - *Woher kam Adriel?* Wohl aus Awel-Mechola, der Heimat des Propheten Elischa (1 Kön 19,16). Man sucht den Ort in der Jordanebene südlich von Bet-Schean. Viele denken an Tel Abu Sus an einer Jordanfurt. Auf welchem Ufer die Stadt damals lag, lässt sich nicht sagen, denn der Fluss hat seinen Lauf oft verändert (Olam ha-Tanach). *Adriel* (hier לְעַדְרִיאֵל) ist vielleicht eine Nebenform von Asriel, „Gott ist meine Hilfe“ (Daʿat Mikra). Tatsächlich liest die Peschitta, die alte syrische Übersetzung, hier „Asriel“.
+  - Zwei andere Hinweise: „Der Mecholati“, *ha-mecholati* (הַמְּחֹלָתִי), könnte auch einen Mann aus der Sippe Machla meinen. Machla war eine der fünf Töchter Zelofchads (Num 26,33). Dann läge seine Heimat eher westlich des Jordan. Für das Ostufer spricht, dass der Talmud Elischas Heimat im Baschan sucht (Pessachim 68a; Daʿat Mikra).
 
 **20 Michal, die Tochter Schauls, aber liebte David. Das meldete man Schaul, und es war ihm recht.**
 - *Was ist daran so besonders?* Michal ist in der ganzen Bibel die einzige Frau, von der die Erzählung ausdrücklich sagt, dass sie einen Mann liebte, *wa-teehaw* (וַתֶּאֱהַב; Daʿat Mikra, Alter, Bazak).
@@ -216,6 +226,7 @@ Vielleicht hatte Schaul damit gerechnet. Der jüngste von acht Brüdern hat kein
 **25 Schaul sagte: „Sagt David: Der König will keinen Brautpreis, nur hundert Vorhäute von Philistern, als Rache an den Feinden des Königs.“ Schaul rechnete aber damit, dass David durch die Philister fällt.**
 - *Was ist ein Brautpreis?* *Mohar* (מֹהַר) ist das, was der Bräutigam dem Vater der Braut gab, Silber oder eine Leistung (Gen 34,12; Ex 22,15–16). Jaakow diente dafür. Otniel eroberte eine Stadt und bekam Kalews Tochter (Jos 15,16–17; Daʿat Mikra).
 - *Warum gerade dieser Preis?* Die Philister waren nicht beschnitten. Es ging also um den Beweis, dass hundert von ihnen gefallen waren. Zugleich sollte es sie demütigen (Daʿat Mikra). Ein solcher Brauch ist in Israel sonst nicht belegt (Alter), wohl aber von den Ägyptern (Segal bei Daʿat Mikra). Josephus nennt lieber sechshundert Köpfe. Er habe wohl Rücksicht auf seine unbeschnittenen Leser genommen (Daʿat Mikra).
+  - Steckt noch mehr darin? J. P. Fokkelman (bei Alter) vermutet es. Der Preis hat mit Sexualität und Unreinheit zu tun, und damit wolle Schaul David beschmutzen. Zugleich benutzt er seine Tochter als Lockmittel. David hat ihn bei den Frauen übertroffen (V. 7), und nun soll eine Frau ihm zur Falle werden.
 - *Warum redet Schaul von Rache?* Er knüpft an die Beschimpfungen Goliats an (17,8–10; Daʿat Mikra). Nach außen klingt es nach der Ehre Israels, und als wäre es eine Kleinigkeit. In Wahrheit ist es fast ein Todesurteil (Alter).
 
 **26 Seine Diener sagten David diese Worte, und es war David recht, der Schwiegersohn des Königs zu werden. Die Zeit war noch nicht um.**
@@ -248,6 +259,7 @@ Bisher hat es der Erzähler gesagt (V. 12.14). Jetzt „erkennt“ es Schaul sel
 **29 Da fürchtete sich Schaul noch mehr vor David. Und Schaul war Davids Feind alle Tage.**
 - *Was ist neu?* Bisher kam die Feindschaft in Schüben. Jetzt ist sie dauerhaft, *kol ha-jamim* (כָּל־הַיָּמִים), „alle Tage“ und nicht nur zeitweise (Daʿat Mikra mit Malbim). Zwei Verse weiter spricht Schaul zum ersten Mal offen aus, dass David sterben soll (19,1).
 - *Wer ist wessen Feind?* Der Satz nennt nur eine Richtung: Schaul ist Davids Feind. Dass David Schaul hasste, steht hier nicht. Zweimal wird er ihn verschonen (Kap. 24 und 26).
+- *Zur Schreibung:* „Und er fuhr fort“, *wa-josef* (וַיֹּאסֶף), ist hier mit einem Alef statt eines Waw geschrieben (Daʿat Mikra). So sieht das Wort aus, als käme es von „sammeln“. Gemeint ist aber „noch mehr“, von demselben Verb wie der Name Josef.
 
 **30 Die Fürsten der Philister zogen aus. Und sooft sie auszogen, hatte David mehr Erfolg als alle Diener Schauls, und sein Name wurde hoch geachtet.**
 - *Wozu zogen sie aus?* Wohl zu Raubzügen, wie später gegen Keïla (23,1; Daʿat Mikra mit Raschi).

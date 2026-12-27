@@ -4,6 +4,10 @@ bf57e191be	aufbau
 fbdd73c354	aufbau,person
 90dca9c79a	aufbau
 622d30f091	hist
+765722aee8	aufbau
+2ca7811177	aufbau
+fdeb408ae4	aufbau
+d3ad7fdb0d	antwort
 09400fbcd3	hist
 12bbffe4c4	hist
 164ab421dc	ort
@@ -24,6 +28,7 @@ f711dd39ea	aufbau
 3a34348143	krieg
 520172a798	sprache
 244a366003	sprache,ort
+41c040de20	arch,sprache
 3a62bad43a	sprache
 160a032dbf	
 06276665d0	ort
@@ -32,6 +37,7 @@ e1f675778f	midrasch
 f60175c324	hist
 656ecfb74f	
 b6f0fbd340	hist
+845478053f	ort
 2946a24ca6	
 e0a8e53197	arch,hist
 16dc485ead	
@@ -49,6 +55,7 @@ cffdf5ef37	krieg
 2c4ae30490	
 f855592870	krieg
 7d3025d3fa	orient,ethik
+daf6095fd7	arch,orient
 22c1355109	ethik
 d08223688e	
 69ac9075ca	ethik
@@ -57,6 +64,7 @@ d5b4599595	sprache,hist
 b56ad58f1a	ort
 352e5d4e1e	sprache
 b180b53b12	sprache,orient
+be8e7ab97c	arch,orient
 9aa6c2c2a4	sprache
 79c9f2f31c	krieg
 3baab6630a	
@@ -73,6 +81,7 @@ e2abf0ae4d	text
 8df20ae29e	
 70e5b75be5	sprache,krieg
 5ab47d56d4	sprache
+d685fb140f	hist
 4170b6cd0d	ethik,krieg,frage
 8c906ed01b	halacha
 490f83c563	ethik
@@ -95,6 +104,7 @@ b83812aae5
 f03e9dd346	
 4937e51870	kult
 0ea31654c3	ort
+2ddb6997b4	text
 f7871a3ad9	ort
 6f8296e705	kult,text
 1ba79627ca	aufbau,kult
@@ -102,6 +112,7 @@ f7871a3ad9	ort
 7e894ac935	
 99058b585b	
 9c2a4a4448	ort,hist
+06fcf11e01	sprache
 3addfaa30c	hist
 844c510557	sprache
 800be07f69	
@@ -136,8 +147,10 @@ d6bf155ea3
 465bb056a8	sprache
 6fbe4c5af4	
 d65eeed1b8	ethik
+fd7cf235ff	sprache
 f4e5e179a4	aufbau,ethik
 011f97551c	aufbau
+836182bd0c	aufbau
 61ee56b171	aufbau
 4a78ad5942	ort
 87bf1350df	hist
@@ -164,6 +177,15 @@ bcba66e821	ethik
 94aec60b88	
 78a4e3767f	aufbau
 664f5efba9	
+12441c7605	orient,hist
+d3834ddaf6	orient
+be8b8da282	person
+f626cc9140	hist
+8d2daab85f	krieg
+e2437d4347	krieg
+efd98c3e28	krieg
+c30cea7ae4	krieg
+b902325b63	krieg
 3fc5c68153	midrasch
 feafd52080	sprache
 31d506374e	sprache
@@ -176,12 +198,14 @@ eb0c15167e	person
 a12030d9dc	text
 b9afc37af4	
 451c1aeff3	kult,hist
+ffb97fb59b	tradition,kult
 be7f3d3f84	kult
 139b688f4a	hist
 8e5749d4c0	text
 7ae7ef7be6	
 7ae33b506e	kult
 c43b5c2377	sprache
+ed284fac90	orient
 265689bf9c	kult
 a9ee107f2d	kult
 b672eed313	orient,kult

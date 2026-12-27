@@ -52,6 +52,7 @@ Die Männer sagen offen, was auf dem Spiel steht: Der Feind will nur einen Einzi
 David gibt nach. Er bleibt am Tor zurück, während das Heer an ihm vorbeizieht.
 - *Wo hat schon einmal jemand am Tor gestanden?* Awschalom. „Neben dem Weg zum Tor“ hatte er gestanden, *al jad derech ha-schaar* (עַל־יַד דֶּרֶךְ הַשָּׁעַר, 15,2), jeden angesprochen und sich so die Herzen gestohlen. Jetzt steht der Vater „neben dem Tor“, *el jad ha-schaar* (אֶל־יַד הַשַּׁעַר), und schickt das Heer gegen diesen Sohn hinaus. Alter verdankt die Beobachtung J. P. Fokkelman.
 - *Darf man einem König widersprechen?* Hier tun es einfache Soldaten, und er hört auf sie. Umso stärker wirkt der nächste Vers: Gleich danach befiehlt er ihnen etwas, und gerade das wird nicht befolgt.
+- *Geschieht noch etwas vor dem Ausmarsch?* Nicht im Bibeltext. Josephus ergänzt es: Bei ihm betet David um den Sieg, bevor er das Heer losschickt (bei Daʿat Mikra).
 
 **5 Der König befiehlt Joaw, Awischai und Ittai: „Geht mir sanft um mit dem Jungen, mit Awschalom!“ Und alle Leute hören, was der König den Anführern über Awschalom befiehlt.**
 Das ist sein einziger Befehl vor der Schlacht. Zum Kampf selbst sagt er kein Wort.
@@ -75,6 +76,7 @@ Das ist sein einziger Befehl vor der Schlacht. Zum Kampf selbst sagt er kein Wor
   - Efrajim weidete dort sein Vieh: So Raschi und Radak nach dem Talmud (bei Daʿat Mikra und Bazak). Jehoschua hatte bei der Verteilung des Landes festgelegt, dass man auch in den Wäldern anderer Stämme weiden darf (Bava Kamma 80b–81a).
   - Es ist ein Tiername: So N. H. Tur-Sinai (bei Daʿat Mikra). Er verglich ein akkadisches Wort für das Wildschwein.
 - *Wo lag er?* Genau weiß es niemand. Daʿat Mikra denkt an die bewaldeten Westhänge des Gilead oder an das Dickicht am Jordan, das sich als grüner Streifen durch die trockene Gegend zieht. Dort fällten später auch Elischas Schüler Bäume (2 Kön 6,4). Olam ha-Tanach sucht das Schlachtfeld südlich von Machanajim, weil so die Wege der beiden Läufer in V. 21–23 verständlich werden.
+  - Ortslage: F.-M. Abel suchte den Wald nordöstlich von Chirbet Machne, das er für Machanajim hielt. In einem Tal in der Nähe meinte er den Namen „Efrajim“ noch zu hören (bei Daʿat Mikra).
 - *Wer hat diesen Ort ausgesucht?* Wohl Davids Seite. In dichtem Wald nützt es wenig, viele zu sein. Ein großes, schwerfälliges Heer verliert dort den Zusammenhalt, eine kleine, geübte Truppe ist im Vorteil (Olam ha-Tanach, Bazak). Ob David Awschalom an den Waldwegen auflauerte oder ob Joaw und Awischai ihn in den Wald hineinlockten, lässt Olam ha-Tanach offen.
 
 **7 Dort wird das Heer Israels von Davids Dienern geschlagen. Die Niederlage ist groß an jenem Tag: zwanzigtausend Mann.**
@@ -87,8 +89,10 @@ Ein Wald, der Menschen „frisst“: Dieses Bild gibt es in der Bibel nur hier (
 - *Wie kann ein Wald Menschen „fressen“?* *Wa-jerew ha-jaar le-echol* (וַיֶּרֶב הַיַּעַר לֶאֱכֹל) heißt: Der Wald fraß noch mehr als das Schwert.
   - Das Gelände: So zuerst Daʿat Mikra, ähnlich Alter. Die Fliehenden verirrten sich, stürzten in Gruben und verletzten sich an den Ästen. Vielleicht schlugen sie im Halbdunkel sogar aufeinander ein (Alter).
   - Wilde Tiere: So das Targum, danach Ralbag, und Bazak hält es mit Raschi für wahrscheinlich. Am Jordan gab es Löwen (Jer 49,19; 50,44).
+  - Auch andere Tiere kommen in Frage: Daʿat Mikra zählt aus der Bibel auf, was in solchen Dickichten lebte. Es waren Wölfe (Zef 3,3), Wildschweine (Ps 80,14) und Bären, die aus dem Wald kommen (2 Kön 2,24).
 - *War das Zufall?* Bazak vergleicht Jehoschuas Schlacht bei Gibeon. Auch dort tötete der Hagel „mehr als die, die Israel mit dem Schwert erschlug“ (Jos 10,11). Wenn die Natur mitkämpft, lenkt sie jemand. Alter ist vorsichtiger: Übernatürlich ist hier nichts. Aber man hat das Gefühl, der Wald habe sich gegen Awschalom verschworen.
 - *Auch bei Schimschon* sterben am Ende mehr Menschen als vorher in seinem ganzen Leben (Ri 16,30). Bazak sieht darin einen Gegensatz: Schimschon gab sein Leben, um Israels Feinde zu treffen. Awschalom führte Israel gegen Israel.
+- *Eine Form mit zwei Lesungen:* „Ausgebreitet“ wird *nafozet* (נָפֹצֶת) gelesen, in der Einzahl. Dann ist der Kampf gemeint. Geschrieben ist das Wort mit anderer Reihenfolge der Buchstaben, *nfzwt*. Daʿat Mikra erklärt das als Mehrzahl: Dann sind es die Kämpfer, die sich über das Land zerstreuen, oder es sind viele einzelne Gefechte.
 
 **9 Awschalom gerät zufällig vor Davids Diener. Er reitet auf seinem Maultier, und das Maultier kommt unter das Astgewirr der großen Terebinthe. Da verfängt sich sein Kopf in dem Baum. Er hängt zwischen Himmel und Erde, und das Maultier unter ihm läuft weiter.**
 Kein Gegner hat ihn besiegt. Ein Baum hält ihn fest.
@@ -117,6 +121,10 @@ Joaw hält sich keinen Augenblick mit der Frage auf, was der König befohlen hat
 **12 Der Mann antwortet: „Und wenn man mir tausend Silberstücke in die Hände zählte, ich streckte meine Hand nicht nach dem Sohn des Königs aus! Vor unseren Ohren hat der König dir und Awischai und Ittai befohlen: ‚Gebt acht, wer es auch sei, auf den Jungen, auf Awschalom!‘“**
 Ein einfacher Soldat widerspricht dem mächtigsten Mann des Heeres.
 - *Warum gerade tausend?* Zehn hatte Joaw geboten, *asara kessef* (עֲשָׂרָה כֶסֶף, V. 11). Der Mann sagt „tausend“, *elef kessef* (אֶלֶף כֶּסֶף), das Hundertfache. Er spürt das Silber geradezu auf den Händen und lehnt es ab. Alter sieht daran, wie heilig ihm das Wort des Königs ist.
+- *Zweimal eine „Handfläche“:* Der Soldat stellt sich vor, das Silber läge schwer „auf meinen Händen“, *al kappaj* (עַל־כַּפַּי). Zwei Verse später nimmt Joaw die Stäbe „in seine Hand“, *be-chappo* (בְּכַפּוֹ). Es ist dasselbe Wort. Alter stellt beide Hände nebeneinander: Die eine lässt sich nicht einmal mit einem Vermögen füllen, die andere greift ohne Zögern zu.
+- *„Und nicht“ oder „und wenn“?* Geschrieben steht *we-lo* (וְלֹא), „und nicht“, gelesen wird *we-lu* (וְלוּא), „und wenn“. Der Sinn verschiebt sich leicht (Daʿat Mikra).
+  - Nach der Schreibung lehnt er das Geld selbst ab: Ich würde es gar nicht erst in die Hand nehmen.
+  - Nach der Lesung setzt er den Fall: Selbst wenn mir jemand so viel hinzählte, täte ich es nicht.
 - *Wer hat schon einmal so gesprochen?* David selbst. Als Schaul wehrlos in der Höhle vor ihm war, sagte er: „Ich strecke meine Hand nicht aus gegen meinen Herrn“, *lo eschlach jadi* (לֹא־אֶשְׁלַח יָדִי, 1 Sam 24,11). Der Soldat sagt dasselbe, *lo eschlach jadi* (לֹא־אֶשְׁלַח יָדִי). Der Mann ohne Namen handelt so, wie es David einst seinen Leuten vorgemacht hat.
 - *„Wer“ oder „mir“?* Im überlieferten Text steht *schimru mi* (שִׁמְרוּ־מִי), wörtlich „hütet, wer“. Daʿat Mikra und Ralbag verstehen: Jeder soll darauf achten, dass niemand ihm etwas tut. Septuaginta, Targum und Peschitta haben „hütet *mir* den Jungen“. Das klingt persönlicher und näher an Davids Bitte in V. 5. So übersetzt auch Alter.
 
@@ -132,6 +140,7 @@ Joaw antwortet nicht auf das, was der Mann gesagt hat. Er beendet das Gespräch.
 - *Was sagt er genau?* *Lo chen ochila lefanecha* (לֹא־כֵן אֹחִילָה לְפָנֶיךָ) lässt sich verschieden verstehen.
   - „Ich stehe hier nicht länger herum“: So Alter und Bazak.
   - „Ich bettle nicht bei dir“: Das nennt Daʿat Mikra an erster Stelle. Tust du es nicht, dann tue ich es. Vielleicht schwingt beides mit, das Warten und das Bitten.
+  - „Ich rede dir nicht länger schön zu“: Das ist ein weiterer Vorschlag bei Daʿat Mikra. Er vergleicht Wörter für „süß, angenehm“ im Aramäischen und Arabischen.
   - „Dann fange ich an“: So die Septuaginta und das Targum. Joaw geht nun selbst voran, vor den Augen des Mannes.
 - *Speere oder Stöcke?* Hier steht *schewatim* (שְׁבָטִים). Das Wort bezeichnet sonst Stäbe.
   - Eiserne Stangen: Das erwägt Daʿat Mikra. Ps 2,9 kennt einen „Stab aus Eisen“, *schewet barsel* (שֵׁבֶט בַּרְזֶל).
@@ -171,7 +180,9 @@ Mitten in die Erzählung ist ein Rückblick eingeschoben. Er steht mit Absicht h
 - *„Ich habe keinen Sohn“?* *En li wen* (אֵין־לִי בֵן), sagt er. In 14,27 aber hatte er drei Söhne. Vielleicht waren sie gestorben (Ralbag und andere). Der Talmud erklärt: Keiner von ihnen taugte zum König (Sota 11a). Josephus erzählt es so: Awschalom sagte, auch wenn alle seine Kinder umkämen, werde sein Name durch diesen Stein bleiben (bei Daʿat Mikra). Mehr zu 14,27.
 - *Warum heißt ein Stein „Hand“?* So lautet *jad* (יָד) wörtlich. Das Wort bezeichnet auch ein Denkmal. Schaul stellte sich nach einem Sieg eines auf (1 Sam 15,12). Und Gott verspricht kinderlosen Menschen „ein Denkmal und einen Namen, besser als Söhne und Töchter“, *jad wa-schem* (יָד וָשֵׁם, Jes 56,5; Bazak). Vielleicht hatte der Stein die Form einer Hand, oder es war eine Hand eingeritzt. In Hazor fand man Steine mit ausgebreiteten Händen (bei Daʿat Mikra).
 - *Wo ist das „Tal des Königs“?* *Emek ha-melech* (עֵמֶק־הַמֶּלֶךְ) kommt schon bei Awraham vor (Gen 14,17). Manche suchen es im Süden Jerusalems, wo das Kidrontal und das Hinnomtal zusammentreffen. Eine Schriftrolle vom Toten Meer, die das Buch Genesis nacherzählt, setzt es dagegen mit dem Tal von Bet-Kerem gleich (beides bei Daʿat Mikra).
+  - Ortslage: Bet-Kerem suchte man lange in En Kerem westlich von Jerusalem, neuerdings eher auf dem Hügel von Ramat Rachel im Süden. Wo die beiden Täler zusammentreffen, lag wohl auch der „Garten des Königs“ (2 Kön 25,4; Daʿat Mikra).
 - *Ist das der „Awschalom-Turm“ im Kidrontal?* Nein. Das bekannte Grabmal mit dem kegelförmigen Dach ist rund neunhundert Jahre jünger und stammt aus der Zeit des Zweiten Tempels (Daʿat Mikra, Olam ha-Tanach, Bazak). Der Volksmund gab ihm den Namen. Einige Forscher vermuteten allerdings, sein ältester Kern könne doch auf Awschalom zurückgehen (bei Daʿat Mikra). Im Mittelalter sollen Juden im Vorübergehen Steine darauf geworfen haben (Bazak). So wuchs auch dort ein Steinhaufen, und an Awschaloms Namen haftete die Schande statt des Ruhms.
+  - Wem gehörte es dann? Daʿat Mikra und Bazak denken an die Priester der Familie Chesir, die nebenan eine Grabhöhle hatten. Olam ha-Tanach verbindet es mit der Höhle gleich dahinter und setzt es ins 1. Jh. v.
 
 **19 Achimaaz, der Sohn Zadoks, sagt: „Lass mich laufen und dem König die gute Nachricht bringen, dass der Ewige ihm Recht verschafft hat gegen seine Feinde!“**
 Die Schlacht ist vorbei, aber der Schwerste muss es noch erfahren. Von hier bis zum Ende des Kapitels gibt es kaum noch Handlung, nur Laufen und Warten.
@@ -217,6 +228,7 @@ Der Schauplatz wechselt. Wir sehen nun mit den Augen des Wächters, der von oben
 - *Was heißt „zwischen den beiden Toren“?* *Ben schene ha-schearim* (בֵּין־שְׁנֵי הַשְּׁעָרִים) ist der Platz zwischen dem äußeren und dem inneren Tor. Solche doppelten Tore hat man in Dan, Megiddo, Geser und Lachisch ausgegraben, zum Teil mit steinernen Bänken. Dort saß man auch zu Gericht (Bazak, Olam ha-Tanach). In Dan stand dort ein Sockel, den der Ausgräber für den Platz eines königlichen Thrones hält (Olam ha-Tanach).
 - *Warum sitzt er gerade dort?* Der Platz liegt zwischen drinnen und draußen, und so geht es auch David. Er wollte mit hinaus, um über Awschalom zu wachen, und musste in der Stadt bleiben. Nun sitzt er dazwischen (M. Garsiel, bei Alter; ähnlich Olam ha-Tanach).
 - *An wen erinnert das?* An Eli. Auch er saß am Weg, wartete auf Nachricht aus der Schlacht und erfuhr, dass seine Söhne tot waren (1 Sam 4,13–18). Beide hatten ihre Söhne nicht rechtzeitig in die Schranken gewiesen (Olam ha-Tanach). Bazak findet den Vergleich scharf: Eli sorgte sich um die Lade und David um den Sohn, und beide verloren das Volk aus dem Blick.
+  - Noch eine Gemeinsamkeit: Beide Männer führten Israel vierzig Jahre lang (1 Sam 4,18; 2 Sam 5,4; Bazak).
 - *Noch ein Dach:* Alter erinnert daran, womit Davids Unglück begann. Damals ging er selbst auf dem Dach umher, *gag* (גַּג, 11,2), und sah eine Frau. Jetzt steht ein anderer auf dem Dach, *gag* (גַּג), und sieht, was daraus geworden ist.
 
 **25 Der Wächter ruft und meldet es dem König. Der König sagt: „Wenn er allein ist, hat er eine gute Nachricht im Mund.“ Und der Mann kommt immer näher.**
@@ -231,6 +243,7 @@ Zwei einzelne Läufer, das wundert den Wächter. Der König beruhigt ihn und sic
 Das Gesicht kann man noch nicht sehen, aber die Art zu laufen (Daʿat Mikra).
 - *Ist das ein vernünftiger Schluss?* Nein, meint Alter. Ein guter Mann kann auch Schlimmes melden. David klammert sich an alles, was ihm Hoffnung macht. Dreimal kommt eine Meldung, und dreimal redet er sich ein, dass alles gut ist (Bazak).
 - *Wer hat sich ebenso getäuscht?* Adonija, ein anderer Sohn Davids. Als er sich zum König machte, kam Jonatan, der Sohn des Priesters Ewjatar, zu ihm. Adonija begrüßte ihn: „Du bist ein tüchtiger Mann und bringst gute Nachricht“, *we-tow tewasser* (וְטוֹב תְּבַשֵּׂר, 1 Kön 1,42). In Wahrheit brachte Jonatan ihm das Ende seines Traums. Achimaaz und Jonatan waren während Awschaloms Aufstand zusammen Davids Kundschafter gewesen (17,17). Bazak stellt die beiden Szenen nebeneinander.
+  - Der Unterschied: Achimaaz ist der Sohn Zadoks, dessen Familie das Priesteramt behält, und er bringt dem rechtmäßigen König den Sieg. Jonatan ist der Sohn Ewjatars, der sein Amt verliert, und er bringt dem Aufrührer die Niederlage (Bazak).
 
 **28 Achimaaz ruft dem König zu: „Schalom!“ Er wirft sich vor ihm auf sein Gesicht zur Erde und sagt: „Gepriesen sei der Ewige, dein Gott, der die Männer ausgeliefert hat, die ihre Hand gegen meinen Herrn, den König, erhoben haben!“**
 „Schalom“, *schalom* (שָׁלוֹם), heißt hier: Alles ist gut.
@@ -245,6 +258,8 @@ Auf den Dank für den Sieg geht David nicht ein. Er hat nur eine Frage.
 - *Frage oder Wunsch?* Im Hebräischen fehlt das Fragewort. Dort steht nur *schalom la-naar* (שָׁלוֹם לַנַּעַר), „Schalom dem Jungen“. Man kann es als Frage hören. Vielleicht verrät David aber damit, welche Antwort er erhofft: Dem Jungen geht es doch gut! (Daʿat Mikra, Bazak)
 - *Ein Name wird zur Frage:* In *Awschalom* (אַבְשָׁלוֹם) steckt *schalom* (שָׁלוֹם). Davids Frage wiederholt den Klang des Namens (Alter, Daʿat Mikra). Das Wort, das Achimaaz eben gerufen hat, *schalom* (שָׁלוֹם, V. 28), stimmt für den Sieg, aber für diesen Namen stimmt es nicht mehr.
 - *Weiß Achimaaz es wirklich nicht?* Er weiß es, Joaw hat es ihm gesagt (V. 20). Aber er bringt es nicht über sich. Seine Antwort ist so verworren, dass man sie kaum übersetzen kann. Alter hält das nicht für einen Fehler im Text. So redet jemand, der sich nicht traut. Auch Ralbag sagt: Achimaaz sah, wie sehr David an Awschalom hing, und wollte ihm das nicht antun.
+  - Ein versteckter Hinweis: Das liest Ralbag aus dem Satz heraus. Achimaaz sagt, dass Joaw noch einen zweiten Boten geschickt hat. David soll daraus schließen: Der andere weiß, was wirklich geschehen ist, sonst hätte Joaw ihn nicht gesandt.
+- *Ist „Diener des Königs“ ein Titel?* Ja. *Ewed ha-melech* (עֶבֶד־הַמֶּלֶךְ) nannte man auch hohe Beamte. Auf einem Siegel aus der Königszeit steht: „Dem Schema gehörig, dem Diener des Königs.“ Wer so siegelte, war ein mächtiger Mann. In unserem Vers ist nach Ralbag und Mezudat David der Kuschiter gemeint. Olam ha-Tanach bezieht den Titel an einer Stelle sogar auf den Feldherrn Joaw.
 - *Ist das Mitgefühl oder Feigheit?* Daʿat Mikra nennt Achimaaz feinfühlig und stellt ihn dem Kuschiter gegenüber, der Davids Herz nicht kennt. Ein wenig ist es wohl beides. Er wollte so gern der Bote sein, und als es darauf ankommt, überlässt er das Schwerste dem anderen.
 
 **30 Der König sagt: „Tritt zur Seite, stell dich hierher!“ Er tritt zur Seite und bleibt stehen.**

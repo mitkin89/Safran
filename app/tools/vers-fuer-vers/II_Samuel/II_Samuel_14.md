@@ -14,6 +14,7 @@ Awschalom hat seinen Bruder Amnon töten lassen und lebt seit drei Jahren im Aus
   - Joaw dachte an das Reich: So Daʿat Mikra. Davids Schweigen zu den Taten seiner Söhne hatte im Land wohl schon viel Unmut geweckt. Joaw wollte den König und den Frieden retten.
   - Halb war schlimmer als ganz: Awschalom kommt heim und wird behandelt wie ein Verbannter. In dieser Lage wächst nach Daʿat Mikra die Saat des Aufstands. Alter sieht das ähnlich: Gerade Davids Zwiespalt macht den Sohn zum Rebellen.
 - *Merkt David, was er anrichtet?* Nach Daʿat Mikra nein. Er selbst schickte Tamar zu Amnon (13,7). Er selbst ließ Amnon mit Awschalom gehen. Nun schickt er selbst Joaw, um Awschalom zu holen, und dieser Joaw wird Awschalom töten (18,14). So trifft die angekündigte Strafe durch lauter gewöhnliche Entscheidungen ein. Schuldlos sind die Söhne deshalb nicht, jeder von ihnen hat seinen Weg selbst gewählt (Daʿat Mikra).
+  - Ein Vorbild in der Tora: Auch Jaakow schickte Josef selbst zu den Brüdern, die ihn dann verkauften (Gen 37,13–14; Daʿat Mikra).
 - *Wo gibt es noch solche erfundenen Rechtsfälle?* Natan erzählt David vom Lamm des Armen (12,1–7), und ein Prophet erzählt König Achaw von einem entlaufenen Gefangenen (1 Kön 20,39–42). Jedes Mal spricht der König ein Urteil und erfährt danach, dass es ihn selbst betrifft. Natans Fall tadelt Davids Sünde, der Fall des Propheten tadelt Achaws Politik. Die Frau aus Tekoa tadelt leiser: Nach Olam ha-Tanach soll David merken, dass er die Frage seines Nachfolgers liegen lässt. Zu Natans Gleichnis siehe Kap. 12.
 - *Ein Name fehlt.* Im ganzen Kapitel steht kein einziges Mal „David“. Vierzigmal steht dafür „der König“, *ha-melech* (הַמֶּלֶךְ). Auch das Wort „Vater“ fällt zwischen ihm und Awschalom nie. Daʿat Mikra bemerkt das am Schluss des Kapitels (V. 32–33): Die Versöhnung ist eine Staatssache.
 - *Wie ist der erste Teil gebaut?* Olam ha-Tanach findet in V. 1–23 einen Rahmen, der sich nach innen spiegelt.
@@ -35,6 +36,7 @@ Der vorige Satz erzählte, dass David über Amnons Tod getröstet war und sich n
 **2 Joaw schickt nach Tekoa und lässt von dort eine kluge Frau holen. Er sagt zu ihr: „Stell dich trauernd, zieh Trauerkleider an und salbe dich nicht mit Öl. Sei wie eine Frau, die schon lange um einen Toten trauert.“**
 Joaw plant einen Auftritt, bei dem alles stimmen muss, auch Kleidung und Aussehen.
 - *Wo liegt Tekoa?* *Tekoa* (תְּקוֹעָה) liegt in Jehuda, etwa 16 Kilometer südlich von Jerusalem und acht südlich von Betlehem, am Rand der Wüste (Olam ha-Tanach, Daʿat Mikra). David und Joaw stammten aus dieser Gegend. Später war Tekoa die Heimat des Propheten Amos (Am 1,1).
+  - Der Ort heute: ein Ruinenhügel, der noch Chirbet Teku heißt. Man fand dort Scherben aus israelitischer und persischer Zeit. Die Chronik verbindet Tekoa mit derselben Großfamilie wie Betlehem (1 Chr 2,24; 4,5), und Rechawam baute es zur Festung aus (2 Chr 11,6; Olam ha-Tanach).
 - *Warum gerade von dort?*
   - Man wusste, dass es dort kluge Leute gab (Daʿat Mikra mit Josef Kara).
   - Das Öl machte klug: So sagt es Rabbi Jochanan (Menachot 85b). Tekoa war berühmt für sein Olivenöl. Manche Rabbinen dachten dabei an einen Ort gleichen Namens in Galiläa (Daʿat Mikra).
@@ -226,6 +228,7 @@ Das sind zwischen zwei und drei Kilogramm (Daʿat Mikra, Bazak).
 - *Warum wiegt jemand seine Haare?*
   - Aus Eitelkeit: Er wollte zeigen, wie viel es war (Ralbag, als eine Möglichkeit). Alter nennt ihn selbstverliebt.
   - Für einen guten Zweck: Vielleicht gab er dem Heiligtum oder den Armen ebenso viel Silber oder Gold, wie das Haar wog (Ralbag, als andere Möglichkeit).
+  - Vielleicht ein Zeichen der Sühne: Olam ha-Tanach erinnert an Bräuche anderer Völker, bei denen sich ein Totschläger nach der Reinigung das Haar schor. Das könnte erklären, warum das Haar gerade zwischen Heimkehr und Empfang beim König erwähnt wird. Der Vers selbst nennt nur das Gewicht des Haares als Grund.
 - *War Awschalom ein Nasiräer?* Ein Nasiräer gelobt, sich Gott zu weihen, und schneidet sein Haar nicht (Num 6,5).
   - Ja, sein Leben lang: So Rabbi Jehuda ha-Nasi im Talmud (Nasir 4b), auch Ralbag. Ein Nasiräer auf Lebenszeit darf sein Haar leichter machen, wenn es ihm zu schwer wird (Mischna Nasir 1,2). Das passt zu „weil es ihm schwer wurde“, *ki chawed alaw* (כִּי־כָבֵד עָלָיו).
   - Ein Gegenbild: Daʿat Mikra verweist auf einen jungen Hirten im Talmud (Nasir 4b). Er sah im Wasser sein schönes Haar, erschrak über seinen Stolz und wurde Nasiräer, um es am Ende für Gott abzuschneiden. Awschalom war auf sein Haar stolz und stellte es zur Schau.
@@ -246,6 +249,7 @@ Die Söhne bleiben ohne Namen. Nur die Tochter wird genannt, und das ist ungewö
 **28 Awschalom wohnt zwei volle Jahre in Jerusalem, und das Gesicht des Königs sieht er nicht.**
 Mit den drei Jahren in Geschur (13,38) sind das zusammen fünf Jahre seit Amnons Tod (Daʿat Mikra).
 - *Warum gerade „zwei volle Jahre“?* *Schenatajim jamim* (שְׁנָתַיִם יָמִים) stand schon einmal bei Awschalom. So lange hatte er gewartet, bis er sich an Amnon rächte (13,23). Er kann lange stillhalten. Aber nach zwei Jahren ist seine Geduld zu Ende (Bazak).
+- *Waren fünf Jahre eine übliche Frist?* Olam ha-Tanach vergleicht einen griechischen Brauch: In Platons Buch „Gesetze“ muss ein Totschläger je nach Schwere der Tat ein, drei oder fünf Jahre in die Verbannung. Awschalom kam nach fünf Jahren wieder zum Vater.
 
 **29 Awschalom schickt zu Joaw, um ihn zum König zu senden. Aber Joaw will nicht zu ihm kommen. Er schickt noch ein zweites Mal, und wieder will er nicht kommen.**
 Der Mann, der ihn heimgeholt hat, lässt sich jetzt verleugnen.
@@ -258,6 +262,8 @@ Wer nicht hören will, soll es am Feuer merken. Alter vergleicht das mit den Met
 - *Was verrät das über Awschalom?* Er ist bereit, Gewalt zu gebrauchen, wenn er etwas haben will (Alter). Für Daʿat Mikra ist es ein schwerer Fehler: Joaw erkannte nun, dass dieser Mann nicht zum König taugt, und unterstützte ihn nicht mehr.
 - *Was kostet es ihn?* Vielleicht das Leben. Joaw war sein wichtigster Fürsprecher. Einen solchen Mann beleidigt man nicht ungestraft. Er wird es sein, der Awschalom tötet (18,14). Bazak denkt an Avot 4,21: Neid, Begierde und Ehrsucht bringen den Menschen aus der Welt.
 - *Wer zündete noch Getreide an?* Schimschon, mit Fackeln an den Schwänzen von Füchsen (Ri 15,4–5; Bazak, Alter, Daʿat Mikra). Bazak stellt die beiden gegeneinander: Schimschon traf damit die Feinde Israels, Awschalom den Feldherrn Israels, und das nur für sich selbst. Für Alter deutet die Ähnlichkeit auf Awschaloms Ende voraus: Auch er ist stark, unbesonnen und stirbt früh.
+- *Was tat ein anderer mit einem Gerstenfeld?* Elasar, einer von Davids Helden, stellte sich mitten in ein Feld voller Gerste und rettete es vor den Philistern (1 Chr 11,12–14). Awschalom brennt das Feld eines Landsmannes nieder (Vergleich nach Bazak).
+- *Geschrieben und gelesen:* Im Text steht והוצתיה, „ich will es anzünden“, gelesen wird *we-hazzituha* (וְהַצִּיתוּהָ), „zündet es an“ (Daʿat Mikra). Einmal übernimmt er die Tat selbst, einmal schiebt er sie den Dienern zu.
 - *Was sagt der Talmud dazu?* Rav Chisda verbindet das Feuer mit Awschaloms fehlenden Söhnen: Wer die Ernte eines anderen verbrennt, hinterlässt keinen Sohn, der ihn beerbt (Sota 11a).
 - *Fehlt hier ein Satz?* In 4Q53 aus Qumran und in der Septuaginta geht es weiter: Joaws Leute kommen mit zerrissenen Kleidern zu ihm und melden, dass Awschaloms Diener das Feld angezündet haben. Im überlieferten hebräischen Text muss man sich das dazudenken, denn schon im nächsten Vers steht Joaw in Awschaloms Haus. Dieses Stück und der vorhergehende Satz enden beide mit „das Feld mit Feuer“, *et ha-chelka ba-esch* (אֶת־הַחֶלְקָה בָּאֵשׁ). Ein Abschreiber kann leicht vom ersten Ende zum zweiten gesprungen sein. Vielleicht ist der Satz so ausgefallen. Es kann aber auch eine spätere Ergänzung sein, die den Ablauf deutlicher macht.
 

@@ -15,12 +15,15 @@ David ist König über ganz Israel und fragt, ob von Schauls Familie noch jemand
   - Beides zugleich: So Alter. David hält sein Versprechen, und alle sollen es sehen. Zugleich wohnt der einzige denkbare Rivale aus Schauls Haus nun unter seinen Augen. Alter spricht von einem unguten Verdacht: Vielleicht war es eine Art Hausarrest in schönen Räumen.
   - Staatskunst: Das vermuten viele Forscher (bei Olam ha-Tanach). Die einen meinen, David wollte Mefiboschet überwachen. Andere meinen, er wollte Schauls Stamm Binjamin versöhnen und zeigen, dass er Schauls Erbe weiterführt.
   - Der Text selbst nennt nur einen Grund: Darauf besteht der Hauptbeitrag in Olam ha-Tanach. Politische Gründe mag es gegeben haben, aber das Buch deutet sie mit keinem Wort an. Auch Mefiboschet selbst versteht den Platz am Tisch später als große Güte und nicht als Haft (19,29).
+- *Verteidigt das Buch hier David?* Ein kurzer Beitrag in Olam ha-Tanach meint es. David lieferte Schauls Söhne und Enkel den Gibeonitern aus (21,8–9), und Schimi nannte ihn einen Mann des Blutes (16,7–8). Dagegen halte der Erzähler dieses Kapitel: Seht, wie gut er zu Schauls Haus war.
+  - Was dagegen spricht: Das Buch versteckt die dunkle Seite nicht. Es erzählt selbst von Schimis Fluch und vom Tod der sieben. Und es zeigt später, wie David Mefiboschet Unrecht tut (16,4; 19,30).
 - *Warum steht das Kapitel gerade hier?*
   - Als Beispiel: Kurz vorher hieß es, David übe „Recht und Gerechtigkeit“, *mischpat u-zedaka* (מִשְׁפָּט וּצְדָקָה, 8,15), für sein ganzes Volk. Jetzt sieht man, wie das aussieht (Daʿat Mikra, Olam ha-Tanach).
   - Weil er nun Zeit hatte: So Radak (bei Daʿat Mikra). Die Kriege waren gewonnen und die Ämter verteilt. Da dachte David an seinen Schwur.
   - Als Vorbereitung: So Bazak, Leibtag und Segal (bei Daʿat Mikra). Wer Mefiboschet, Ziwa und Machir sind, muss man wissen, wenn Awschaloms Aufstand kommt (16,1–4; 17,27; 19,25–31).
   - Als Auftakt zu Davids Fehlern: So andere bei Daʿat Mikra. Denn später behandelt David diesen Mefiboschet nicht, wie er es verdient hätte.
 - *Was gibt David weiter?* Kurz zuvor hat Gott ihm zugesagt, dass sein *chessed* (חֶסֶד) nicht von Davids Sohn weichen wird (7,15). Leibtag verbindet das: David gibt weiter, was er selbst bekommen hat. Auch das nächste Kapitel beginnt mit dem Satz „Ich will *chessed* erweisen“, diesmal dem König von Ammon (10,2). Dort wird die Freundlichkeit missverstanden, und es gibt Krieg.
+- *Welches Verb verbindet Kap. 9 und 10?* „Er schickte“, *wa-jischlach* (וַיִּשְׁלַח). David schickt nach Mefiboschet (V. 5) und schickt Tröster nach Ammon (10,2). Beide Male will er *chessed* (חֶסֶד) erweisen, und beide Male wegen eines Vaters. Mefiboschet fasst Vertrauen, der König von Ammon nicht (vgl. Olam ha-Tanach).
 - *Wann geschah das?* Daʿat Mikra setzt es bald nach dem Beginn von Davids Herrschaft über ganz Israel an, vor dem Krieg gegen Ammon. Sicher geschah es vor der Hungersnot in Kap. 21. Denn dort verschont David Mefiboschet, kennt ihn also schon (21,7).
 
 **1 David fragt: „Gibt es noch jemanden, der vom Haus Schauls übrig ist? Ich will ihm Treue erweisen um Jonatans willen.“**
@@ -32,6 +35,7 @@ Kap. 8 war eine Liste von Siegen und Ämtern. Jetzt wird wieder erzählt, und di
   - Güte, zu der niemand verpflichtet ist: So verstanden es die alten Übersetzer und Ausleger. Sie ist ein Geschenk.
   - Treue zwischen Partnern: So der Forscher Nelson Glueck. *Chessed* (חֶסֶד) schuldet man einander, wenn man durch Bund, Familie oder Freundschaft verbunden ist. Ähnlich erklären es hier Alter und Leibtag.
   - Hier kommt beides zusammen: Daʿat Mikra nennt als Wurzeln die Treue zum Bund und die Liebe. Genau das verband David und Jonatan (1 Sam 18,3; 20,17).
+  - Einer steht dabei höher: Ein anderer Forscher (bei Olam ha-Tanach) wendet gegen Glueck ein, dass meist der Stärkere *chessed* übt. Beim Schwur der Freunde war das Jonatan, der Königssohn, und David war auf ihn angewiesen (1 Sam 20,8). Jetzt sind die Plätze vertauscht.
 - *Warum sagt David „um Jonatans willen“?* *Baawur Jehonatan* (בַּעֲבוּר יְהוֹנָתָן) meint den Schwur der beiden (1 Sam 20,42; 23,18; Daʿat Mikra). Auch Schaul hatte David schwören lassen, seine Nachkommen nicht auszurotten (1 Sam 24,22–23). Ihn erwähnt David hier nicht.
 - *Hat David nicht selbst Nachkommen Schauls ausgeliefert?* Ja, sieben Männer, an die Gibeoniter (Kap. 21).
   - Es geschah vielleicht schon vorher: So viele Forscher (bei Alter). Der Bericht gehöre eigentlich vor unser Kapitel. Dann wäre Davids Frage, ob überhaupt noch jemand übrig ist, bitter ernst.
@@ -48,6 +52,7 @@ Ziwa ist der Mann, den man fragt, wenn es um Schauls Familie geht. Das allein sa
   - So begann man ein Gespräch: Das ist die zweite Möglichkeit bei Daʿat Mikra. Ähnlich fragt Owadjahu den Propheten Elijahu, den er längst erkannt hat: „Bist du es?“, *ha-ata se* (הַאַתָּה זֶה, 1 Kön 18,7).
 - *Warum antwortet Ziwa nur mit einem Wort?* Im Hebräischen steht bloß *awdecha* (עַבְדֶּךָ), „dein Diener“. Vor dem König sagte man aus Höflichkeit nicht „ich“ (Daʿat Mikra). Bisher war Ziwa Diener im Haus Schauls. Jetzt nennt er sich Davids Diener.
 - *Was bedeutet der Name?* *Ziwa* (צִיבָא) ist nicht sicher erklärt. Man dachte an „wollen“ oder an ein aramäisches Wort für „Zweig“. Segal hält ihn für eine Kurzform, so wie Micha aus Michajehu. In der Liste der Binjaminiter steht ein ähnlicher Name, *Ziwja* (צִבְיָא, 1 Chr 8,9; Daʿat Mikra, Olam ha-Tanach).
+- *Wozu braucht die Geschichte Ziwa?* Er ist eine Nebenfigur, sagt Olam ha-Tanach. Neben dem Diener, der rechnet, sieht man deutlicher, wie großzügig David ist.
 - *Warum heißt David jetzt „der König“?* In V. 1 stand nur sein Name, *Dawid* (דָּוִד). Vor Ziwa heißt er *ha-melech* (הַמֶּלֶךְ). Nun spricht er in seinem Amt (Daʿat Mikra).
 
 **3 Der König fragt: „Ist denn niemand mehr da vom Haus Schauls, dem ich Gottes Treue erweisen kann?“ Ziwa sagt zum König: „Es gibt noch einen Sohn Jonatans, an beiden Füßen gelähmt.“**
@@ -75,6 +80,8 @@ Davids Frage ist kurz: „Wo ist er?“, *efo hu* (אֵיפֹה הוּא). Nach 
   - Alter bemerkt, dass Jawesch-Gilead in der Nähe lag, die Stadt, die Schaul am treuesten war.
 - *Warum lebt Schauls Enkel dort?* Er hat Zuflucht gefunden. Zwischen Gilead und Schauls Stamm Binjamin gab es alte Bindungen, und in diese Gegend hatte Awner auch Isch-Boschet gebracht (2,8; Bazak, Olam ha-Tanach).
 - *Wer war Machir?* Ein angesehener Mann östlich des Jordan (Daʿat Mikra). Wahrscheinlich gehörte er zu Schauls Anhängern (Olam ha-Tanach). Später steht er David bei: Als dieser vor Awschalom flieht, bringt Machir ihm Betten und Essen (17,27–29). Derselbe Mann hilft also erst dem Enkel des gestürzten Königs und dann dem König auf der Flucht.
+- *Woher kommt sein Name?* *Machir* (מָכִיר) hieß schon ein Sohn Menasches, der Stammvater der Leute von Gilead (Num 26,29). Kinder bekamen gern den Namen eines Vorfahren (Daʿat Mikra).
+  - Wer hielt noch zu beiden Königshäusern? Barsillai aus Gilead. Ein Sohn von ihm, falls es derselbe Barsillai ist, war mit Schauls Tochter verheiratet (21,8). Auch er versorgt David auf der Flucht (17,27–29; Olam ha-Tanach).
 - *Was verrät Ziwas Antwort?* Für Bazak zeigt sie, wie ungerecht die Lage war. Der Diener lebt gut auf Schauls Land in Binjamin. Der Erbe wohnt als Flüchtling bei einem reichen Mann und isst an dessen Tisch.
 - *Welches Wortspiel hört der Talmud?* Der Ort heißt *Lo dewar* (לוֹ דְבָר), und das klingt wie „kein Wort“ oder „nichts“. Ziwa habe damit sagen wollen: Er weiß nichts von der Tora. In V. 5 holt David ihn „aus Lo-Debar“, *mi-Lo dewar* (מִלּוֹ דְבָר). Das klingt wie *male dawar* (מָלֵא דָבָר), „voll von Worten“. David fand also einen Gelehrten vor. Von da an, sagt Rav, hätte er wissen müssen, dass Ziwa lügt (Schabbat 56a). Das ist ein Midrasch, keine Worterklärung.
 
@@ -111,6 +118,7 @@ Zuerst nimmt David ihm die Angst, dann nennt er zwei Geschenke: das Land und den
   - David als Erbe: So die Mezudot (bei Bazak). Seine Frau Michal war Schauls Tochter, und man kannte keinen näheren Verwandten.
   - David als neuer König: So Daʿat Mikra. Was dem alten König gehörte, fällt an den neuen. Olam ha-Tanach nennt zwei Spielarten: Entweder durfte David Schauls Land wie anderes Kronland verschenken, an wen er wollte. Oder es war ihm nur zugefallen, solange man keinen Erben kannte, und ging nun an die Familie zurück. Denn Familienland sollte in Israel in der Familie bleiben (Num 36; 1 Kön 21,3).
   - Ziwa: So Bazak. Nirgends steht, dass David Schauls Güter übernahm, und es passt nicht zu seiner Achtung vor Schauls Haus. Der Diener hatte sie an sich gebracht, und David nimmt sie ihm wieder ab.
+- *War das Land ganz frei?* Vielleicht nicht. Wer in Israels Umwelt Land vom König bekam, schuldete ihm dafür Dienste. Wenn David Kronland verschenkte, war Mefiboschet nun an ihn gebunden. Bekam er dagegen das Erbe seiner Familie zurück, gehörte es ihm einfach (beides bei Olam ha-Tanach).
 - *Was macht dieser König anders?* Schmuel hatte gewarnt: Ein König nimmt euch die besten Felder und gibt sie seinen Dienern (1 Sam 8,14). Hier gibt ein König einem Wehrlosen die Felder zurück und stellt den Diener in dessen Dienst.
 - *Warum „dein Vater Schaul“?* Schaul war sein Großvater. *Awicha* (אָבִיךָ) kann aber auch den Vorfahren meinen, und Enkel gelten wie Kinder. So heißt auch Lawan „Sohn Nachors“, obwohl er dessen Enkel war (Gen 29,5; Daʿat Mikra). Die Septuaginta sagt es genauer: „Schauls, des Vaters deines Vaters“.
 - *Warum genügt das Land nicht?* Bazak meint, David habe zunächst selbst nicht gewusst, was er tun werde. Dann habe er zweierlei erfahren: Der Diener hat das Erbe, und der Erbe isst am Tisch eines Fremden. Auf jedes der beiden Übel antwortet er mit einem Geschenk.

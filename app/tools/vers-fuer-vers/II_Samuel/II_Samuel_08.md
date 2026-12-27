@@ -9,6 +9,10 @@ David besiegt die Philister, Moab und die Aramäer von Zowa und Damaskus (V. 1�
   - Die Mitte ist das Wichtigste: So Bazak. Außen stehen Davids Macht und Siege (Kap. 5 und 8), innen die Lade und Natans Verheißung (Kap. 6 und 7). Siege sind wichtig, aber nicht das Besondere an David. Das Besondere ist für Bazak seine Liebe zu Gott, und von ihr handeln die beiden inneren Kapitel. Ähnlich Daʿat Mikra.
   - Kap. 8 zeigt, dass Natans Worte wahr werden: So Olam ha-Tanach und Daʿat Mikra. Gott hatte gesagt: „Ich habe alle deine Feinde vor dir ausgerottet“ und „Ich mache dir einen großen Namen“, *schem gadol* (שֵׁם גָּדוֹל, 7,9). Hier werden die Feinde aufgezählt, und in V. 13 heißt es: David machte sich einen Namen, *schem* (שֵׁם).
 - *Ist das ein genauer Kriegsbericht?* Nein, eine knappe Übersicht. Alter rechnet damit, dass die Kriege mehrere Jahre dauerten. Der Krieg gegen Ammon wird erst in Kap. 10–12 erzählt, die Beute aus Ammon steht aber schon in V. 12.
+- *Stellt das Buch David absichtlich über Schaul?* Olam ha-Tanach sieht es so und vergleicht die beiden Kriegslisten.
+  - Bei Schaul endet der Überblick mit einer offenen Rechnung: Der Krieg gegen die Philister blieb schwer, „alle Tage Schauls“, *kol jeme Scha'ul* (כֹּל יְמֵי שָׁאוּל, 1 Sam 14,52). Bei David steht der Sieg über die Philister gleich am Anfang.
+  - Auch die Reihenfolge ist gewollt: Natans Verheißung steht vor den Siegen, damit man sie als deren Erfüllung liest.
+  - Erfunden sein muss deshalb nichts: Der Satz über die Philister übertreibt nicht. Er nennt sie nicht einmal Davids „Knechte“. Olam ha-Tanach hört darin einen Nachklang dessen, was wirklich war.
 - *In welcher Folge könnten die Kriege stattgefunden haben?* Sicher ist das nicht.
   - Nach Olam ha-Tanach: Erst die Philister, dann die Schlachten von Kap. 10 gegen Ammon und dessen aramäische Helfer. Danach fielen Edom, Ammon und Moab. Zuletzt kam der große Schlag gegen Hadadeser, den V. 3 erzählt.
   - Nach Daʿat Mikra: Der Text ordnet zugleich nach der Zeit und nach der Landkarte. Es geht vom Südwesten (Philister) in den Südosten (Moab), dann in den Norden (Aram, Hamat) und zurück in den Südosten (Edom).
@@ -31,6 +35,7 @@ Generationen lang waren die Philister Israels gefährlichster Feind. Von jetzt a
 - *Was ist neu an diesem Krieg?* Bisher kämpfte David im eigenen Land gegen eingedrungene Philister (5,17–25). Jetzt trägt er den Krieg in ihr Land (Daʿat Mikra). Bazak sieht eine Steigerung: Erst schlägt David sie an einem Ort (5,20), dann in einer ganzen Gegend (5,25), und nun demütigt er sie, *wa-jachniem* (וַיַּכְנִיעֵם).
 - *Was ist „Meteg-ha-Amma“?* Niemand weiß es sicher. *Meteg* (מֶתֶג) ist ein Teil vom Zaumzeug, mit dem man ein Tier lenkt. *Amma*, hier *ha-amma* (הָאַמָּה), kann „Elle“ heißen, aber auch anderes.
   - Die Stadt Gat: In der Chronik steht an dieser Stelle „Gat und seine Tochterstädte“, *Gat u-wenoteha* (גַּת וּבְנֹתֶיהָ, 1 Chr 18,1). Daran halten sich die meisten. Raschi erklärt den Namen so: Gat lenkte die Philister wie ein Treiberstock, denn nur dort gab es einen König (bei Bazak und Daʿat Mikra). Andere hören in *amma* das Wort *em*, „Mutter“. Gemeint wäre die Hauptstadt (als Möglichkeit bei Daʿat Mikra und Olam ha-Tanach).
+  - „Mutter“ für eine Hauptstadt gibt es wirklich: Eine phönizische Aufschrift nennt Tyrus „Mutter der Sidonier“ (Daʿat Mikra). In 20,19 heißt eine Stadt in Israel „Stadt und Mutter“, *ir wa-em* (עִיר וְאֵם).
   - Die Herrschaft selbst: David nahm den Philistern die Zügel aus der Hand (bei Daʿat Mikra und Olam ha-Tanach).
   - Eine Wasserleitung: Radak denkt an einen Kanal, der durch die Stadt führte (bei Bazak). Auch das aramäische Targum übersetzt in diese Richtung.
   - Ein Ort oder eine Straße: Manche denken an die große Handelsstraße am Meer, die durch das Land der Philister lief (bei Daʿat Mikra).
@@ -39,6 +44,7 @@ Generationen lang waren die Philister Israels gefährlichster Feind. Von jetzt a
 - *Gehörte das Land der Philister nun David?* Der Text sagt es nicht. Von Moab, Aram und Edom heißt es, dass sie „Knechte“ wurden und Abgaben brachten oder Statthalter bekamen. Bei den Philistern fehlt das.
   - Sie blieben unabhängig: So Kitchen.
   - Sie standen unter Aufsicht, behielten aber ihre Fürsten: So Olam ha-Tanach und Daʿat Mikra. In den Tagen Schlomos ist Achisch noch König von Gat (1 Kön 2,39).
+  - Eine kleine Geschichte als Hinweis: Unter Schlomo reitet Schimi auf seinem Esel nach Gat und holt sich dort zwei entlaufene Sklaven zurück (1 Kön 2,39–40). Olam ha-Tanach schließt daraus, dass die Stadt kein feindliches Land mehr war.
   - Man kann es nicht wissen: So Alter. Fest steht nur, dass die Gefahr vorüber war.
 - *Was sagen Ausgrabungen?* Tell Qasile, eine Philisterstadt am Meer weiter im Norden, wurde Anfang des 10. Jh. v. zerstört, ebenso Megiddo in der Jesreelebene. Olam ha-Tanach hält David für den wahrscheinlichen Eroberer. Auch Kitchen erschließt aus Funden, dass David Megiddo und Bet-Schean in sein Reich einfügte. Die Bibel erzählt davon nichts.
 
@@ -58,6 +64,7 @@ Das ist einer der härtesten Verse über David. Der Text erzählt ihn ohne Lob, 
   - Neue Lage: So Alter als Möglichkeit. Solange Schaul der gemeinsame Gegner war, half Moab David. Als David selbst König war, sah jeder im anderen eine Gefahr.
   - Zorn erklärt nicht alles: So Daʿat Mikra in der Einleitung. Die Kränkung könnte erklären, warum David so streng war. Den Krieg selbst führte er, um die Stämme östlich des Jordan zu befreien und die Straßen zum Schilfmeer zu sichern.
 - *War das damals üblich?* Harte Kriegführung gab es überall. König Mescha von Moab rühmt sich auf seinem Gedenkstein selbst, alle Bewohner israelitischer Städte getötet zu haben (9. Jh. v., Daʿat Mikra). Das erklärt die Tat, macht sie aber nicht gut.
+  - Mescha nennt sogar eine Zahl: siebentausend Menschen in der Stadt Newo, Männer und Frauen. Er habe die Stadt seiner Gottheit Aschtar-Kemosch geweiht (Zeile 14–17 der Inschrift; die Zahl auch bei Daʿat Mikra).
 - *Gibt es im Tanach selbst Unbehagen darüber?* Bazak findet zwei Spuren.
   - Die Chronik lässt das Abmessen weg. Dort steht nur, dass David Moab schlug und es ihm untertan wurde (1 Chr 18,2).
   - David selbst erzählt, warum er den Tempel nicht bauen durfte: „Viel Blut hast du vergossen“ (1 Chr 22,8). Bazak rechnet offenbar auch diesen Tag dazu und nennt Davids Verhalten extrem.
@@ -68,6 +75,7 @@ Hier trifft David auf den stärksten König der Gegend. Hadadeser war gerade dab
 - *Wo lag Zowa?* *Zowa* (צוֹבָה) war das mächtigste Land der Aramäer. Sein Kern lag wohl in der Bekaa-Ebene zwischen Libanon und Antilibanon (Kitchen, Daʿat Mikra). Schon Schaul hatte mit den Königen von Zowa gekämpft (1 Sam 14,47).
 - *Wer war Hadadeser?* Der Name *Hadadeser* (הֲדַדְעֶזֶר) bedeutet: „Der Gott Hadad ist Hilfe.“ Hadad verehrten Kanaaniter und Aramäer. Hebräisch entspricht dem Elieser oder Asarja, „Gott hilft“. In assyrischen Inschriften kommt derselbe Name als „Adad-idri“ vor (Daʿat Mikra, Olam ha-Tanach).
 - *Was heißt „Sohn Rechows“?* *Ben Rechow* (בֶּן־רְחֹב) kann den Vater nennen. Es kann aber auch das Königshaus meinen, denn in 10,6 kommt ein „Aram Bet-Rechow“ vor. Kitchen bringt ein Beispiel aus Assyrien: Dort heißt König Jehu „Sohn Omris“, obwohl er nicht dessen Sohn war. Er regierte nur das Land, das nach Omri benannt war. Olam ha-Tanach denkt sich Hadadeser zuerst als Fürsten von Bet-Rechow, der dann auch Zowa gewann.
+  - Ein ähnlicher Name steht auf einer assyrischen Inschrift: König Schalmaneser III. nennt im 9. Jh. v. einen „Baasa, Sohn Rechows“ (Daʿat Mikra).
 - *Wer ist zum Eufrat unterwegs, Hadadeser oder David?* Der hebräische Satz sagt nur „als er ging“, *be-lechto* (בְּלֶכְתּוֹ).
   - Hadadeser: So die meisten. Im Norden wollten Fürsten nicht mehr gehorchen. Er zog hin, um sie wieder zu unterwerfen, und ließ sein eigenes Land fast ohne Schutz. David nutzte das (Olam ha-Tanach, Kitchen, ähnlich Alter).
   - David: So der Gaon von Wilna, dem Daʿat Mikra in der Einleitung folgt. „Zurückbringen“, *lehaschiw* (לְהָשִׁיב), kann man nur, was einem schon gehört hat. David wollte vielleicht sichern, was Schaul dort gewonnen hatte.
@@ -86,6 +94,7 @@ Streitwagen waren die stärkste Waffe jener Zeit. David könnte sie alle überne
   - Radak lässt beide Zahlen gelten: Hier seien nur die hohen Offiziere gezählt, dort alle (bei Bazak und Daʿat Mikra). Bazak sagt offen, dass man die verschiedenen Zahlen der Bücher nicht immer überzeugend erklären kann.
 - *Was machte David mit den Pferden?* *Wa-jeakker* (וַיְעַקֵּר) heißt nach den meisten: Er ließ ihnen am Hinterbein die Sehnen durchschneiden (Daʿat Mikra, Bazak, Olam ha-Tanach). In den Krieg konnten sie nicht mehr laufen. Ein Beitrag in Olam ha-Tanach sagt, sie hätten noch Lasten tragen können.
   - Eine mildere Deutung: Ein anderer Beitrag in Olam ha-Tanach versteht das Verb *wa-jeakker* (וַיְעַקֵּר) als „aus dem Gebrauch nehmen“. David ließ die Wagen zerlegen und hielt die Pferde getrennt. Pferde waren sehr teuer, man hätte sie verkaufen können.
+  - Was kostete ein Pferd? Olam ha-Tanach nennt bis zu hundert Schekel Silber. Das war mehr als der Preis von drei Sklaven. Unter Schlomo kostete ein Pferd aus Ägypten sogar hundertfünfzig (1 Kön 10,29).
 - *Warum tat er das?*
   - Wegen der Tora: Der König soll „nicht viele Pferde halten“, *lo jarbe lo susim* (לֹא־יַרְבֶּה־לּוֹ סוּסִים, Dtn 17,16). So Ralbag, Daʿat Mikra und Bazak. Wer viele Streitwagen hat, vertraut am Ende ihnen und nicht Gott.
   - Aus eigenem Antrieb: Jehoschua bekam einst von Gott den Befehl, die Pferde zu lähmen, *teakker* (תְּעַקֵּר, Jos 11,6). David brauchte keinen Befehl. Bazak hört darin dasselbe Vertrauen, mit dem er vor Goliat stand: „Nicht durch Schwert und Speer rettet der Ewige“ (1 Sam 17,47).
@@ -116,6 +125,7 @@ Gold trägt man nicht, weil es im Kampf schützt. Es zeigt, wie reich und mächt
 
 **8 Aus Betach und Berotai, zwei Städten Hadadesers, holt König David sehr viel Kupfer.**
 - *Wo lagen die Städte?* Ganz sicher ist es nicht, wohl beide in der Bekaa-Ebene. *Berotai* (hier *u-mi-Berotai*, וּמִבֵּרֹתַי) sucht man in Bereitan südlich von Baalbek (Olam ha-Tanach, als Vorschlag auch bei Daʿat Mikra). *Betach* (hier *u-mi-Betach*, וּמִבֶּטַח) heißt in der Chronik „Tiwchat“. Vermutlich ist es dieselbe Stadt, nur mit vertauschten Buchstaben. Dahinter steckt wohl der Name *Tewach* (טֶבַח). So heißt ein Sohn von Awrahams Bruder Nachor (Gen 22,24). Kitchen vermutet denselben Ort in Briefen an den ägyptischen Hof aus dem 14. Jh. v., dort heißt er Tubichi.
+  - Noch eine Stadt: Die Chronik nennt neben Tiwchat nicht Berotai, sondern *Kun* (hier *u-mi-Kun*, וּמִכּוּן, 1 Chr 18,8). Nach Daʿat Mikra war das wohl eine dritte Stadt, aus der David Kupfer holte.
 - *Woher kam so viel Kupfer?* Daʿat Mikra verweist auf Kupfergruben in der Gegend. Die Städte könnten auch Hadadesers Lager gewesen sein. Aus Kupfer machte man Waffen, darum war es kriegswichtig.
 - *Was geschah damit?* Die Chronik sagt es: Schlomo ließ daraus das große Wasserbecken, die Säulen und die Geräte des Tempels machen (1 Chr 18,8). Die Septuaginta hat diesen Satz auch hier. In unserem hebräischen Text fehlt er.
 - *Warum schweigt das Buch Schmuel davon?* Bazak sieht darin Absicht. Die beiden Bücher begründen verschieden, warum David den Tempel nicht baut.
@@ -125,6 +135,7 @@ Gold trägt man nicht, weil es im Kampf schützt. Es zeigt, wie reich und mächt
 **9–10 Toi, der König von Hamat, hört, dass David das ganze Heer Hadadesers geschlagen hat. Er schickt seinen Sohn Joram zu König David, um ihn zu grüßen und ihm Glück zu wünschen. Denn Hadadeser hatte immer wieder gegen Toi Krieg geführt. Joram bringt Geräte aus Silber, Gold und Kupfer mit.**
 Bisher war nur von Besiegten die Rede. Hier kommt zum ersten Mal ein König freiwillig auf David zu.
 - *Wo lag Hamat?* *Chamat* (חֲמָת) war ein Königreich am Orontes in Syrien, nördlich von Zowa. Die Stadt heißt heute noch Hama (Daʿat Mikra). Alter und Kitchen rechnen es zur Welt der Hethiter, deren Kultur dort nach dem Ende ihres Großreichs weiterlebte. In der Tora zählt Hamat zu Kanaan (Gen 10,18; Daʿat Mikra).
+  - Der Name des Königs, *To'i* (תֹּעִי), könnte hurritisch sein, also aus der Sprache eines alten Volkes in Nordsyrien stammen (eine Meinung bei Daʿat Mikra). Auch das passt in das bunte Völkergemisch im Norden Syriens.
 - *Warum schickt der König seinen Sohn?* Das zeigt, wie wichtig ihm der Besuch ist (Alter). Mehrere Gründe kommen zusammen.
   - Dankbarkeit: Hadadeser war ein „Mann der Kriege Tois“, *isch milchamot To'i* (אִישׁ מִלְחֲמוֹת תֹּעִי). So nennt der Text seinen ständigen Gegner. Daʿat Mikra denkt an ein Sprichwort: Der Feind meines Feindes ist mein Freund.
   - Vorsicht: Vielleicht zieht David als Nächstes nach Hamat. Mit einem Geschenk beugt Toi vor (Alter).
@@ -163,10 +174,12 @@ Der Satz holpert, im Deutschen wie im Hebräischen. Wer liegt im Salztal, Aram o
   - Er stellte ein Siegesdenkmal auf: So Bazak, auch eine Deutung bei Daʿat Mikra. In Jes 56,5 stehen „Denkmal und Name“, *jad wa-schem* (יָד וָשֵׁם), nebeneinander.
   - Er baute eine Festung: Auch das erwägt Daʿat Mikra. In Babel gehören Stadt, Turm und Name zusammen (Gen 11,4).
   - Er begrub die Toten des Feindes: So Raschi (bei Daʿat Mikra). Er stützt sich auf 1 Kön 11,15, wo Joaw nach Edom zieht, „um die Gefallenen zu begraben“. Ein guter Name entsteht hier dadurch, dass man auch dem besiegten Gegner Achtung erweist.
+- *Eine Wendung, die zu diesem Buch gehört:* Vom „Namen“ ist auch bei Davids Helden die Rede: Awischai hat einen „Namen unter den dreien“, *schem ba-scheloscha* (שֵׁם בַּשְּׁלֹשָׁה, 23,18). Und Joaw warnt David, sonst werde *sein* Name über der eroberten Stadt Rabba ausgerufen, *schemi* (שְׁמִי, 12,28). Olam ha-Tanach hält es für möglich, dass man in Davids Tagen so über Kriegsruhm sprach.
 - *Babel und David:* In Babel sagten die Menschen: „Wir machen *uns* einen Namen“, *we-naase lanu schem* (וְנַעֲשֶׂה־לָּנוּ שֵׁם, Gen 11,4). Bei David hatte Gott es zuerst versprochen: „Ich mache *dir* einen Namen“ (7,9). Darum folgt hier gleich der Satz, dass Gott ihm half (V. 14).
 
 **14 Er setzt Statthalter in Edom ein, in ganz Edom setzt er Statthalter ein. Ganz Edom wird David untertan. Und der Ewige hilft David überall, wohin er geht.**
 - *Warum wird alles doppelt gesagt?* „Er setzte in Edom Statthalter ein, in ganz Edom setzte er Statthalter ein“: *neziwim* (נְצִבִים) steht zweimal, Edom dreimal. Daʿat Mikra und Bazak hören darin Verse. Vielleicht zitiert der Text ein Siegeslied, und „der Ewige half David“ war der Kehrvers.
+- *Welches Wort verbindet die besiegten Länder?* „Knechte“, *awadim* (עֲבָדִים). So heißen Moab (V. 2), Aram (V. 6) und Edom (V. 14). In Kap. 7 nannte David sich selbst Gottes „Knecht“. Er herrscht über Knechte und ist doch selbst einer.
 - *Woran erinnert „ganz Edom wurde David zu Knechten“?* An das Wort, das Riwka vor der Geburt ihrer Zwillinge hörte: „Der Ältere wird dem Jüngeren dienen“, *we-raw jaawod za'ir* (וְרַב יַעֲבֹד צָעִיר, Gen 25,23). Esaw ist der Stammvater Edoms. Daʿat Mikra hält die Anspielung für möglich, weil *awadim* (עֲבָדִים), „Knechte“, vom selben Wort kommt.
 - *Warum war Edom so wertvoll?* Durch sein Gebiet liefen die Straßen zum Schilfmeer, und es gab dort Kupfer (Daʿat Mikra).
 - *Wie lange hielt die Herrschaft?* Länger als im Norden. Hadad, ein Prinz aus Edom, entkam nach Ägypten und wurde Schlomos Gegner (1 Kön 11,14–22). Aber noch zur Zeit Jehoschafats hatte Edom keinen eigenen König (1 Kön 22,48). Erst unter dessen Sohn Joram riss es sich los (2 Kön 8,20; Daʿat Mikra).
@@ -197,6 +210,15 @@ Schaul hatte nur wenige Beamte. Davids Reich ist größer und braucht mehr Ordnu
   - Kap. 5–8 erzählen, was gelingt, Kap. 9–20 Davids Schuld und ihre Folgen (Leibtag).
   - Bazak geht noch weiter. Ein Schlusswort mitten in der Geschichte sagt: In gewissem Sinn endet Davids großes Königtum hier. Danach geht es bergab.
   - Daʿat Mikra sieht in Kap. 8 den Abschluss von Davids glänzendster Zeit.
+- *Woher hatte David das Muster für seine Verwaltung?* Früher dachte man an Ägypten. Olam ha-Tanach denkt eher an die Städte Kanaans und Phöniziens. Sie lagen näher und sprachen eine verwandte Sprache, und Ägypten war damals schwach.
+  - Ähnliches ist aus Ugarit und Alalach in Nordsyrien gut bekannt (15.–12. Jh. v.): Auch dort gab der König seinen Leuten Land als Lohn. In Israel besitzt Joaw ein Feld neben dem Awschaloms (14,30), und der Priester Ewjatar hat eines in Anatot (1 Kön 2,26).
+  - Fremde im Dienst des Königs: Nach 1 Chr 27,30–31 betreute *Owil* (אוֹבִיל), ein Ismaeliter, die Kamele, und *Jasis* (יָזִיז), ein Hagriter, die Schafe. Solche Männer hingen an keinem Stamm, nur am König.
+  - Eine Einschränkung: Wie genau die langen Listen der Chronik Davids Zeit wiedergeben, kann man nach Olam ha-Tanach schwer beurteilen. Die Bücher Schmuel und Könige schweigen dazu, und Inschriften fehlen.
+- *Wie war Davids Heer aufgebaut?* Olam ha-Tanach stellt die Angaben des Buches zusammen.
+  - Der Kern: die Männer, die schon mit ihm auf der Flucht waren, und die „Helden“ aus Kap. 23.
+  - Die Fremden: die Kreti und Pleti (V. 18) und die Leute aus Gat unter Ittai (15,18–19).
+  - Die Wagen: hundert Stück aus der Beute (V. 4). Für mehr fehlten David noch Vorräte und ausgebildete Leute.
+  - Das Aufgebot: die wehrfähigen Männer aller Stämme, die nur im Krieg gerufen wurden (10,17). Später dienten sie nach 1 Chr 27 monatsweise. Die Zahl von 24.000 Mann im Monat hält der Beitrag für stark übertrieben.
 - *Wie hängen Joaw und Davids Gerechtigkeit zusammen?* Im Hebräischen stehen V. 15 und V. 16 direkt nebeneinander. Rabbi Abba bar Kahana liest sie als Tausch: Weil Joaw die Kriege führte, hatte David Zeit für Tora und Recht. Und weil David gerecht war, hatte Joaw Erfolg (Sanhedrin 49a; ähnlich Raschi bei Daʿat Mikra).
 - *Was tat ein „Masskir“?* *Maskir* (מַזְכִּיר) heißt „einer, der erinnert“. Genau weiß man es nicht.
   - Er schrieb auf, was geschah: So das Targum. Aus solchen Aufzeichnungen entstanden die Chroniken der Könige (Daʿat Mikra; vgl. Est 6,1).
@@ -211,6 +233,7 @@ Schaul hatte nur wenige Beamte. Davids Reich ist größer und braucht mehr Ordnu
   - Die Namen sind vertauscht: So Alter. Die alte syrische Übersetzung hat tatsächlich „Ewjatar, der Sohn Achimelechs“. Auch in der zweiten Liste stehen Zadok und Ewjatar (20,25).
   - Daʿat Mikra folgt zuerst Radak, gibt aber zu, dass es schwierig bleibt: In den Erzählungen dient immer Ewjatar selbst.
 - *Warum zwei Priester an der Spitze?* Sie kommen aus zwei Familien. Zadok stammt von Aharons Sohn Elasar, Ewjatar über Eli von Aharons Sohn Itamar. Daʿat Mikra führt dazu J. M. Grintz an: David wollte die Priesterfamilien versöhnen und damit das ganze Volk einen. Am Ende misslang es, denn Schlomo schickte Ewjatar fort (1 Kön 2,26–27).
+- *Wann wurde Zadok der erste der beiden?* Nach einer alten jüdischen Zeittafel während Awschaloms Aufstand. Ewjatar befragte Gott und bekam keine Antwort. Darauf trat Zadok an seine Stelle (Seder Olam 14, bei Daʿat Mikra).
 - *Wer ist Zadok?* Er wird hier zum ersten Mal erwähnt. Zuerst diente er wohl am Heiligtum in Gibeon (1 Chr 16,39). In der Chronik kommt ein junger Krieger Zadok zu David nach Hebron, vielleicht derselbe (1 Chr 12,29; Daʿat Mikra). Aus seiner Familie stammen später die Priester des Jerusalemer Tempels.
 - *Was machte der Schreiber?* Der *sofer* (סוֹפֵר) war viel mehr als ein Mann, der abschreibt. Er führte die Post des Königs mit anderen Ländern und formulierte seine Befehle (Daʿat Mikra, Olam ha-Tanach). Vielleicht übersetzte und beriet er auch (Alter).
 - *Ein Mann mit vielen Namen:* Hier heißt er *Seraja* (שְׂרָיָה), in 20,25 Schewa und in 1 Chr 18,16 Schawscha. Vermutlich ist immer derselbe gemeint. Wie die Formen zusammenhängen, ist unbekannt (Daʿat Mikra).
@@ -219,6 +242,7 @@ Schaul hatte nur wenige Beamte. Davids Reich ist größer und braucht mehr Ordnu
 Das Kapitel endet mit einem Rätsel. *Kohanim* (כֹּהֲנִים) heißt sonst „Priester“, und David kommt nicht aus einer Priesterfamilie.
 - *Wie können Davids Söhne Priester sein?* Sie stammen aus Jehuda. Priester konnten nur Nachkommen Aharons sein.
   - Sie waren hohe Beamte: So Leibtag, Ralbag und die Ausleger bei Bazak. Die Chronik sagt an dieser Stelle: „die Ersten an der Seite des Königs“, *ha-rischonim le-jad ha-melech* (הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ, 1 Chr 18,17). Auch das Targum übersetzt „Große“, die Septuaginta „Hofbeamte“. *Kohen* bedeutet dann einfach: einer, der dem König dient.
+  - Auch andere Könige des Alten Orients gaben ihren Söhnen Ämter. „Sohn des Königs“ wurde dabei zu einem Titel (A. F. Rainey, bei Daʿat Mikra).
   - Sie brachten wirklich Opfer dar: So der Kommentar „Ha-Rechassim le-Wik'a“ (bei Daʿat Mikra). Solange es keinen Tempel gab, durfte man auf örtlichen Altären opfern, und dort brauchte man keinen Priester aus Aharons Familie. Am Sinai taten es junge Männer aus Israel (Ex 24,5).
   - Sie waren Priester für den Hof: So Alter. Wie David sich eine Leibwache außerhalb des Volksheeres hielt, so gab er seinen Söhnen einen Dienst außerhalb der alten Priesterfamilien.
   - Der Gottesdienst gehörte zum Staat: Darauf weist Olam ha-Tanach hin. Priester und Königssöhne stehen in derselben Liste wie der Feldherr. In den Städten Kanaans war es ähnlich.

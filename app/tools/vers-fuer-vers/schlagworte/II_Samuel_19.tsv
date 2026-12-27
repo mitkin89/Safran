@@ -85,6 +85,7 @@ a721099d72	person
 ee31f24ef5	aufbau
 7d53342a48	text
 6629af5b8f	aufbau
+c1ce04353f	krieg
 ed72c1dc46	
 d116abb44e	
 ba4edcf758	
@@ -138,6 +139,7 @@ e3c154eb84	sprache
 93f4c57774	ethik
 00d2b2a68d	ethik
 bf87b372b1	aufbau
+f40a38af9f	ethik,person
 2bf9b7fa05	aufbau
 22f972fa16	text
 d6515f312f	aufbau
@@ -163,6 +165,8 @@ fc24472085	hist
 79072f314b	sprache
 a8c3419574	person
 e22d963b58	text
+8418333551	person,aufbau
+391e4132b0	ethik
 83eb63a174	aufbau
 5bba217219	
 4990c2bb89	
@@ -176,6 +180,7 @@ eb70ee7271	person
 bc29039009	aufbau
 6b9701b0ef	
 4b5a8e9007	aufbau,sprache
+a337256d34	sprache
 edc88c253d	aufbau
 7dd7fe75dd	aufbau
 064407efb9	sprache
@@ -252,6 +257,7 @@ c787fe8c72	aufbau
 cc43e09095	
 26151a47d6	
 640f410d52	
+0764e1aa37	
 93dac3a7ad	hist
 1fcf36ccc2	sprache
 2adbc58429	sprache

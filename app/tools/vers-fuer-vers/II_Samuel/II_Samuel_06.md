@@ -8,12 +8,14 @@ David will die Lade Gottes aus Kirjat-Jearim nach Jerusalem holen. Der festliche
   - Israel soll seine Mitte wiederbekommen: So Leibtag. „In den Tagen Schauls haben wir nicht nach ihr gefragt“, sagt David in 1 Chr 13,3. Schaul baute ein Heer und einen Staat auf, und beides wurde gebraucht. David will mehr. In der Mitte sollen die Tafeln des Bundes stehen und nicht der König.
   - Jerusalem soll heilige Stadt werden: So Daʿat Mikra, ähnlich Olam ha-Tanach. Eben erst ist es Davids Hauptstadt geworden (Kap. 5). Mit der Lade kommt der Gottesdienst dazu. Das verbindet auch Davids Königshaus mit dem künftigen Tempel: Wer dorthin pilgert, kommt zugleich in die Stadt des Königs.
   - Er hatte es sich lange vorgenommen: Ps 132 erzählt von einem Schwur Davids, nicht zu ruhen, bis er einen Ort für Gott gefunden habe (Ps 132,2–5). Daʿat Mikra nimmt an, dass er ihn schon in seiner Jugend in Betlehem ablegte.
+  - Er kannte die Lade vielleicht aus seiner Zeit als Flüchtling: Ps 63 trägt die Überschrift „als er in der Wüste Jehuda war“. Dort steht: „So habe ich dich im Heiligtum geschaut, um deine Kraft zu sehen“, *lir'ot usecha* (לִרְאוֹת עֻזְּךָ, Ps 63,3). „Kraft“ ist auch ein Name der Lade (Ps 132,8). Daʿat Mikra denkt deshalb an einen Pilgerweg Davids nach Kirjat-Jearim.
 - *Was hat die Lade bis hierher erlebt?* Sie wurde aus Schilo in den Krieg geholt und ging verloren (1 Sam 4). Sie zog durch die Städte der Philister (1 Sam 5), kam nach Bet-Schemesch zurück (1 Sam 6) und fand in Kirjat-Jearim Unterkunft (1 Sam 7,1). Unser Kapitel erzählt das letzte Stück dieser Reise (Olam ha-Tanach). In den alten Erzählungen fehlt ein Anführer, der sich um sie kümmert. Jetzt gibt es einen: David.
 - *Warum misslingt der erste Versuch, und warum gelingt der zweite?* Das ist die Hauptfrage des Kapitels. Die beiden Bücher, die davon erzählen, betonen Verschiedenes.
   - Die Chronik nennt die Regel: Die Lade fuhr auf einem Wagen. Sie hätte auf den Schultern der Leviten getragen werden müssen. David sagt es dort selbst (1 Chr 15,2.12–15).
   - Unser Buch zeigt die Stimmung: So Bazak. Beim ersten Mal ist es ein lautes Vergnügen mit vielen Instrumenten. Beim zweiten Mal gibt es Opfer, Jubelruf und Schofar, und David trägt ein Gewand wie ein Priester. Freude ist beide Male da. Nun hat sie eine Grenze, nämlich die Ehrfurcht.
 - *Wer steht für welchen Fehler?* Bazak stellt zwei Menschen einander gegenüber. Usa ist der Lade zu nahe: Vor lauter Freude vergisst er den Abstand. Michal ist zu weit weg: Ihr ist die Würde des Königs wichtiger als die Freude an Gott. David lernt, beides zu verbinden.
 - *Welches Wort hält Anfang und Ende der Ladegeschichte zusammen?* „Ehre“. Als die Lade verloren ging, hieß es: „Fortgezogen ist die Ehre aus Israel“, *gala chawod* (גָּלָה כָבוֹד, 1 Sam 4,21). Nun kehrt sie zurück, und Michal spottet: „Wie hat sich heute der König Israels geehrt!“, *nichbad* (נִּכְבַּד), „der sich entblößte“, *nigla* (נִגְלָה, V. 20). Daʿat Mikra hört in den beiden Wörtern den alten Satz mitklingen. Alter findet es typisch für dieses Buch: Selbst der größte Festtag bleibt nicht ungetrübt.
+- *Wie heißt die Lade in diesem Kapitel?* Sie kommt fünfzehnmal vor (Daʿat Mikra). Siebenmal heißt sie „Lade Gottes“, *aron ha-Elohim* (אֲרוֹן הָאֱלֹהִים), siebenmal „Lade des Ewigen“, *aron Adonai* (אֲרוֹן יְהוָה), und einmal nur „die Lade“. Der zweite Name beginnt erst mit Davids Furcht in V. 9. Von da an kommt der erste nur noch in V. 12 vor.
 - *Was macht die Chronik anders?* Sie verteilt die Geschichte auf mehrere Kapitel.
   - Der Anfang: David berät sich zuerst mit den Anführern und fragt dann das Volk (1 Chr 13,1–4). Das Buch Schmuel sagt davon nichts.
   - Die Reihenfolge: In der Chronik liegen die beiden Kriege gegen die Philister zwischen dem ersten und dem zweiten Versuch (1 Chr 14,8–17). In unserem Buch gehen beide Kriege voraus (5,17–25; Daʿat Mikra).
@@ -29,7 +31,10 @@ So viele Menschen ruft er nicht zu einem Krieg zusammen. Sie sollen der Lade Ehr
 - *Warum „noch einmal“?* *Od* (עוֹד) setzt voraus, dass es schon vorher eine Versammlung gab. Raschi denkt an den Tag, an dem sie David in Hebron zum König machten (bei Daʿat Mikra; 5,1–3). Oder der Satz meint, dass zu Davids bisherigem Heer weitere Männer dazukamen.
 - *„Versammeln“ oder „hinzufügen“?* Das Wort *wa-josef* (וַיֹּסֶף) lässt sich von zwei Verben ableiten. Die meisten verstehen „er versammelte“, von *asaf*. Raschi versteht „er tat noch einmal“, von *jasaf*. Olam ha-Tanach hält für möglich, dass beides mitklingen soll.
 - *Was ist ein „bachur“?* *Bachur* (בָּחוּר) kann einen jungen Mann bezeichnen, meist einen unverheirateten. Häufiger meint es einen ausgesuchten Kämpfer, und so ist es hier. Schaul hatte dreitausend solcher Männer (1 Sam 13,2; 24,3). David hat zehnmal so viele. Nach Olam ha-Tanach zeigt das, wie unter den ersten Königen aus einem Aufgebot der Stämme ein festes Heer wurde.
+  - In der Umwelt: Briefe aus Mari am Eufrat (18. Jh. v.) nennen eine ausgesuchte Truppe *bechrum*, mit demselben Wort (Olam ha-Tanach).
+  - Kommt das Wort vom Heer? Olam ha-Tanach vermutet es. Zu anderen Wörtern für Lebensalter gibt es eine weibliche Form, etwa „Knabe“ und „Mädchen“. Zu *bachur* (בָּחוּר) fehlt sie. Vielleicht meinte es also von Anfang an den Kämpfer und erst danach den jungen Mann.
 - *Sind dreißigtausend nicht zu viel?*
+  - Es ist eine Rechnung in Davids alten Einheiten: So eine Erklärung in Daʿat Mikra. Seine erste Schar zählte sechshundert Mann (1 Sam 23,13). Fünfzig solche Scharen sind dreißigtausend.
   - Die Zahl ist sehr hoch: Das sagen Olam ha-Tanach und Alter. Die Schätzungen, wie viele Menschen damals im Land lebten, passen kaum dazu. Alter erinnert daran, dass in diesen Büchern große Zahlen oft gesteigert sind.
   - Sie erinnert an eine andere Zahl: Genau dreißigtausend, *scheloschim elef* (שְׁלֹשִׁים אֶלֶף), fielen, als die Lade verloren ging (1 Sam 4,10). Alter übernimmt diese Beobachtung von R. Polzin.
   - Die Septuaginta liest siebzigtausend.
@@ -62,6 +67,7 @@ Hier beginnt der Fehler, und er sieht zuerst gar nicht wie einer aus.
   - Als Awinadaws Sohn war bisher nur Elasar bekannt, der zum Wächter der Lade bestimmt wurde (1 Sam 7,1). Vielleicht war er inzwischen alt oder tot, und diese beiden sind seine jüngeren Brüder. Vielleicht sind sie auch Enkel. „Söhne“ kann beides heißen (Daʿat Mikra, Olam ha-Tanach).
   - Waren sie befugt? Bazak nimmt an, dass sie keine Leviten waren. Daʿat Mikra hält die Familie für Priester. Nach einem Midrasch, den er anführt, sollten aber auch Priester die Lade nicht tragen, sondern Leviten (Bamidbar Rabba 4,20).
   - Der Name *Usa* (עֻזָּא) ist eine Kurzform von Usija oder Usiel und bedeutet „Kraft“. Man fand ihn auf einer Tonscherbe aus Samaria und auf Siegeln (Daʿat Mikra, Olam ha-Tanach). Auch die Lade heißt in den Psalmen Gottes „Kraft“ (Ps 78,61; 132,8). Daʿat Mikra erwägt deshalb, dass Usa ein Beiname für den Wächter der Lade war.
+  - Auch *Achjo* (hier וְאַחְיוֹ, „und Achjo“) ist außerhalb der Bibel belegt: Der Name steht als Stempel auf dem Henkel eines Kruges aus Ramat Rachel. Wahrscheinlich ist er eine Kurzform von Achija, „mein Bruder ist der Ewige“ (Olam ha-Tanach, Daʿat Mikra).
 - *Wo steckt ein Wortspiel?* „Sie setzten auf den Wagen“ heißt *wa-jarkiwu* (וַיַּרְכִּבוּ). Es klingt an *ha-keruwim* (הַכְּרֻבִים) an, „die Cherubim“, vom Ende des vorigen Verses (Daʿat Mikra).
 - *Wie stellte man sich das Bild später vor?* Auf einem Stein aus der alten Synagoge von Kfar Nachum fährt eine Lade auf Rädern (Olam ha-Tanach; siehe zu 1 Sam 6,10–11).
 
@@ -133,6 +139,7 @@ Zweimal steht „dort“, *scham* (שָׁם). Es geschieht auf der Stelle, neben
   - Dann kippt das Wort, und Gott bricht gegen Usa los. Leibtag sieht darin Davids Art: Er drängt voran, und das bringt ihn weit. Manchmal geht es zu schnell.
 - *Wer gab den Ort seinen Namen?* „Man nannte“, *wa-jikra* (וַיִּקְרָא), kann auch heißen „er nannte“. Dann hätte David ihn so genannt, damit Usa nicht vergessen wird (Daʿat Mikra; Olam ha-Tanach hält das für wahrscheinlich). Vielleicht hieß die Stelle schon vorher Perez, etwa nach einem Spalt in der Erde, und bekam jetzt eine neue Bedeutung (Daʿat Mikra, ähnlich Olam ha-Tanach).
 - *Kennt man die Stelle?* Nein. Manche denken an den „Garten Usas“, in dem später zwei Könige begraben wurden (2 Kön 21,18.26). Olam ha-Tanach ist skeptisch, denn das Unglück geschah wohl vor der Stadt.
+  - Vorschläge gibt es trotzdem: Die einen suchen den Garten beim Dorf Silwan, wo vornehme Jerusalemer der Königszeit ihre Gräber hatten. Der Archäologe Gabriel Barkay sucht ihn auf dem westlichen Hügel (beide bei Daʿat Mikra). S. Ehrlich denkt an Ketef Hinnom, wo man ebenfalls Gräber aus der Zeit des Ersten Tempels fand (bei Bazak).
 
 **9 An jenem Tag fürchtet David den Ewigen und sagt: „Wie soll die Lade des Ewigen zu mir kommen?“**
 - *Warum „an jenem Tag“?* Bazak hört in *ba-jom ha-hu* (בַּיּוֹם הַהוּא) einen Hinweis: Erst jetzt fürchtet David Gott so, wie er es von Anfang an hätte tun sollen. Der Zorn dauert nur kurz. Bazak findet das typisch für David. Schon in der Höhle und bei Nawal hatte er schnell gehandelt und dann innegehalten (1 Sam 24,5–6; 25,32–34).
@@ -169,6 +176,7 @@ Dieselbe Lade, neben der ein Mann starb, bringt einem anderen Glück.
 Mit einem Wort ist alles gesagt: „die Träger“, *nosse* (נֹשְׂאֵי). Kein Wagen mehr.
 - *Wer trägt?* Die Leviten, „auf ihren Schultern, wie Mosche geboten hatte“ (1 Chr 15,15; Daʿat Mikra). Unser Buch erwähnt sie nicht. Bazak erklärt das damit, dass es hier nicht um die Vorschrift geht, sondern um die neue Haltung.
 - *Warum nach sechs Schritten?*
+  - Eine Einzelheit fällt Bazak auf: Nirgends sonst misst die Bibel eine Entfernung in Schritten, *zeadim* (צְעָדִים).
   - So weit war Usa gekommen: So Radak. Als nach sechs Schritten nichts geschah, setzten sie die Lade erleichtert ab und dankten (bei Daʿat Mikra und Bazak). Bazak bleibt eine Frage: Warum starb Usa dann gerade nach sechs Schritten?
   - Der siebte Schritt ist heilig: So Bazak. Sechs gewöhnliche Schritte, und der siebte gehört Gott. Auch in der Chronik geht es um sieben: sieben Stiere und sieben Widder (1 Chr 15,26).
 - *Nur einmal oder immer wieder?*
@@ -223,6 +231,7 @@ Noch bleibt Michals Verachtung ohne Folgen. Alter bemerkt, dass die Erzählung a
 - *Woran erinnern diese Worte?* „Und er vollendete“, *wa-jechal* (וַיְכַל), steht auch am Ende der Schöpfung (Gen 2,2) und als Mosche das Heiligtum fertig hatte (Ex 40,33). Daʿat Mikra hält das für Absicht. Etwas Großes ist zum Abschluss gekommen.
 - *Wer segnete sonst nach einer Einweihung?* Mosche, als das Heiligtum fertig war (Ex 39,43), Mosche und Aharon am Tag des ersten Opferdienstes (Lev 9,23) und später Schlomo im neuen Tempel (1 Kön 8,14; Daʿat Mikra).
 - *Was sagte David?* Unser Buch verrät es nicht. Nach Daʿat Mikra steht es in der Chronik (1 Chr 16,8–36). Dieses Lied besteht aus Stücken, die man auch in Ps 105, 96 und 106 findet.
+  - Ein kleiner Unterschied fällt Leibtag auf. In Ps 105,8 heißt es von Gott: „Er gedenkt für immer seines Bundes“, *sachar* (זָכַר). In 1 Chr 16,15 wird das Volk angesprochen: „Gedenkt für immer seines Bundes“, *sichru* (זִכְרוּ). Der Bund hat zwei Seiten. Gott vergisst ihn nicht, und auch Israel soll ihn nicht vergessen.
 
 **19 Er verteilt an das ganze Volk, an die ganze Menge Israels, Männer wie Frauen, an jeden einen Laib Brot, ein Stück Fleisch und einen Kuchen. Dann geht das ganze Volk nach Hause, jeder in sein Haus.**
 - *Was bekam jeder?* Zwei der drei Wörter sind unsicher.
@@ -240,6 +249,7 @@ David kommt mit einem Segen, und noch vor der Tür trifft ihn der Spott.
 - *Was wirft sie ihm vor?*
   - Er vergisst, wer er ist: So Olam ha-Tanach. Für Michal steht ein König über den Leuten. Wer sich unter sie mischt, versteht nichts vom Herrschen. *Ha-rekim* (הָרֵקִים), „die Leeren“, meint einfache Leute ohne Rang und Besitz. Vielleicht stichelt sie auch gegen die Zeit, in der David eine Bande anführte (1 Sam 22,2).
   - Er hat zu viel von sich gezeigt: So Alter. Der Efod war wohl kurz, und beim Springen konnte er verrutschen. Daʿat Mikra versteht „entblößt“, *nigla* (נִגְלָה), im übertragenen Sinn: Beim Tanzen hat er seine Würde abgelegt.
+  - Es geht auch um Sexuelles: So Alter. „Entblößen“ meint sie körperlich, und das vor Frauen niedrigen Standes. Dahinter vermutet er eine Verletzung. Dass David wieder als Mann mit ihr lebte, seit er sie zurückholen ließ, sagt der Text nirgends.
   - Die Mägde haben zugesehen: Alter und Olam ha-Tanach hören auch Eifersucht. Michal kränkt, dass David mit fremden Frauen feiert und sie selbst allein ist.
 - *Wie redet sie mit ihm?* Sie sagt nicht „du“, sondern „der König Israels“, *melech Jisrael* (מֶלֶךְ יִשְׂרָאֵל). Höflich ist das nicht gemeint (Alter). Auch „geehrt“, *nichbad* (נִּכְבַּד), ist blanker Hohn.
 - *Wie verstanden es die Rabbinen?* Bei ihnen sagt Michal: „Das Königshaus meines Vaters war vornehmer als deines. Dort sah man nie auch nur eine Ferse oder einen Zeh.“ (Jerusalemer Talmud, Sukka 5,4, und Midrasch Schmuel 25, bei Daʿat Mikra und Olam ha-Tanach). Olam ha-Tanach entnimmt daraus: Die Rabbinen gaben ihr nicht recht. Sie zeigten aber, wie man auf ihre Sicht kommen kann.
@@ -254,6 +264,7 @@ David kommt mit einem Segen, und noch vor der Tür trifft ihn der Spott.
   - Er will ihr wehtun, und sie hat es verdient: So Ralbag. Wer den König beleidigt, muss die Antwort aushalten.
   - Er sieht nur noch die Feindestochter: So Daʿat Mikra in der Einleitung, und das ist nicht als Lob gemeint. In diesem Augenblick vergisst David ihre Liebe, und auch, dass sie ihn vor eben diesem Vater gerettet hatte.
 - *Worum geht es im Grunde?* Um zwei Bilder vom König. Bei Michal steht er über dem Volk, und Abstand schützt ihn. Bei David ist er der Erste im Volk Gottes. Wenn er sich unter die Leute mischt, tut er, was Gott will (Olam ha-Tanach).
+- *Ergreift das Buch hier Partei?* Olam ha-Tanach findet, dass es nirgends so offen für David spricht wie in diesem Wortwechsel. David ist nicht bloß Schauls rechtmäßiger Nachfolger, seine Erwählung steht sogar höher als die des ersten Königs. Der Beitrag sieht aber auch, dass Michal zu Wort kommt und dass ihre Sicht verständlich bleibt.
 - *Was fügt die Septuaginta ein?* Sie ist noch lebhafter: „Vor dem Ewigen will ich tanzen! Gepriesen sei der Ewige, der mich erwählt hat.“
 
 **22 „Und noch geringer will ich werden als diesmal und niedrig sein in meinen Augen. Aber bei den Mägden, von denen du sprichst, bei ihnen will ich geehrt sein.“**
@@ -269,6 +280,7 @@ Er nimmt ihr Wort auf und dreht es um.
   - Es ist ihm gleichgültig: Das nennt Daʿat Mikra als andere Deutung. Er tanzt nicht für die Meinung der Leute. Seine Ehre kommt von Gott.
   - Es sind gar keine Mägde: So hört es der Midrasch. Aus *ha-amahot* (הָאֲמָהוֹת), „die Mägde“, macht er *immahot*, „die Mütter“: Du nennst sie Mägde, für mich sind sie Mütter (Bamidbar Rabba 4,20).
   - Vielleicht ist es auch ein Seitenhieb: Alter und Daʿat Mikra hören „bei ihnen“ mit, *immam* (עִמָּם), und nicht bei dir. David kündigt an, dass er sich von ihr zurückzieht.
+  - Alter hört noch eine Spitze heraus: Vor wem ich mich zeige, entscheide ich, und auch, ob das ehrenhaft ist.
 - *Was macht das jüdische Recht daraus?* Maimonides beendet mit David seine Gesetze über den Lulaw, den Feststrauß für Sukkot. Sich über ein Gebot zu freuen, ist für ihn ein großer Gottesdienst. Wer dabei auf seine Würde achtet, ist ein Tor. Wer sie vergisst, ist wahrhaft groß, so wie David (Gesetze über den Lulaw 8,15, bei Bazak und Daʿat Mikra).
 - *Bleibt David so?* Leibtag erinnert an seine Anfänge. Als er Schauls Schwiegersohn werden sollte, nannte er sich „arm und gering“, *nikle* (נִקְלֶה, 1 Sam 18,23). Nun ist er König und denkt noch immer nicht groß von sich. Im nächsten Kapitel fragt er: „Wer bin ich?“ (7,18).
 

@@ -69,6 +69,7 @@ b5ed539591	hist
 fec62b9f63	person
 ccba6aba73	hist
 3de0d3d806	
+d85172ebbc	ort,hist
 1979ec8cd5	kult,midrasch
 f2d71e3eca	orient,ethik
 8cd967be02	
@@ -116,7 +117,7 @@ e0cbae4f6f	person,ethik
 fc19bdab9b	ethik
 adbfcb74a4	aufbau
 8ba8cf5b87	aufbau,ethik
-1496ed4678	person,hist
+70d1e9ddf2	person
 fc84df4cc6	sprache
 22ce842cd6	
 19e6ada4c8	aufbau
@@ -147,6 +148,7 @@ c7d1ce62f1	sprache,aufbau
 bb6c0c9ff3	person
 10e216d9ec	sprache
 e62117f310	sprache,text
+baf9f6a10b	sprache
 68db4da8b6	
 043784e6d4	aufbau
 a99f133055	
@@ -170,6 +172,7 @@ b57bb96188	sprache,ethik
 86b25b8874	aufbau
 af7612634e	sprache
 3a8c1ad2b6	ort
+5b49c22265	arch,ort
 df6d0e3867	ort
 a9bcbd94b4	person
 0c4a2831d8	kult
@@ -212,6 +215,7 @@ b21c3ebc71	ethik
 c0053f08de	kult
 4177d8678f	aufbau,sprache
 93a97ce6bb	sprache
+81fa2e75cf	aufbau
 c7bd6318d1	person
 e91319e0cd	ethik
 f42df3bd8d	
@@ -228,6 +232,7 @@ dda4ac9f32	sprache
 1ebb5cec37	person
 9776780600	kult
 4ee8424c08	person,ort
+5c9650cf00	ort
 1e9855d96f	sprache,aufbau
 322b3a4c93	
 7883d07e48	person

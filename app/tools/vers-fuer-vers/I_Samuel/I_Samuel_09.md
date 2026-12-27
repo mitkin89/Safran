@@ -27,6 +27,10 @@ Schaul aus Binjamin soll die entlaufenen Eselinnen seines Vaters suchen (V. 1–
 „Es war ein Mann aus …, und sein Name war …“, *wa-jehi isch* (וַיְהִי אִישׁ): So beginnt eine neue Geschichte. Auch das Buch selbst hat so angefangen (1,1; Daʿat Mikra, Alter).
 - *Was ist ein „gibbor chajil“?* *Gibbor chajil* (גִּבּוֹר חָיִל) heißt zuerst „tapferer Kämpfer“. Oft meint es auch einen reichen und geachteten Mann, zum Beispiel Boas (Rut 2,1; Daʿat Mikra). Alter übersetzt es hier mit „sehr vermögend“.
 - *Warum ein so langer Stammbaum?* Vier Vorfahren Kischs werden genannt. Der älteste heißt „Sohn eines Binjaminiters“, *ben isch jemini* (בֶּן־אִישׁ יְמִינִי). Daʿat Mikra versteht das als Ehrentitel: Sein Vater war einer der Großen des Stammes. Dazu passt schlecht, was Schaul später sagt: Seine Sippe sei die geringste (V. 21).
+- *Was bedeuten die Namen?* Sicher ist wenig. Daʿat Mikra gibt weiter, was andere vorgeschlagen haben.
+  - *Kisch* (קִישׁ): vielleicht eine Kurzform von *Kuschajahu* (קוּשָׁיָהוּ, 1 Chr 15,17).
+  - *Bechorat* (בְּכוֹרַת): vielleicht verwandt mit einem Wort für „junges Kamel“ (vgl. Jes 60,6).
+  - *Schaul* (שָׁאוּל): So hieß auch ein Enkel Jaakows im Stamm Schimon (Gen 46,10), dazu ein König von Edom (Gen 36,37). Israel und seine Nachbarn sprachen ähnliche Sprachen und benutzten darum manchmal dieselben Namen.
 - *Wer war Schauls Großvater?* Hier ist Kisch der Sohn Awiels, *Awiel* (אֲבִיאֵל). In 1 Chr 8,33 ist er der Sohn Ners, *Ner* (נֵר).
   - Zwei Namen für einen Mann: So Radak, auf den Bazak verweist. Radak führt einen Midrasch an. Awiel zündete in dunklen Gassen Lampen an, damit die Leute den Weg zum Lehrhaus fanden. Darum nannte man ihn *Ner*, „Lampe“. Wegen dieses Verdienstes wurde sein Enkel König (Wajikra Rabba 9,2).
   - Eine Generation ist übersprungen: So die Übersicht in Olam ha-Tanach. Kisch war der Sohn Ners und der Enkel Awiels (vgl. 14,50–51).
@@ -51,6 +55,7 @@ Mit einem alltäglichen Auftrag beginnt der Weg zum Thron.
 - *Sind Eselinnen so wertvoll?* Ja. Man ritt auf ihnen und ließ sie Lasten tragen, Reiche wie Arme (Olam ha-Tanach). Vornehme Leute ritten gern auf Eselinnen, *atonot* (אֲתֹנוֹת; Ri 5,10; Daʿat Mikra). Auf einem Bild in einem ägyptischen Grab aus der Mitte des 3. Jahrtausends v. treibt ein Diener eine Eselin mit Getreide, und ihr Fohlen läuft mit (Olam ha-Tanach).
 - *Warum heißt es „die“ Eselinnen?* Von ihnen war noch gar nicht die Rede. Der Erzähler tut so, als kennten wir sie schon, denn gleich spielen sie eine Rolle (Daʿat Mikra).
 - *Wer ist der Begleiter?* *Naar* (נַעַר) heißt „junger Mann“. Es bezeichnet aber auch jeden, der bei einem anderen im Dienst steht (Daʿat Mikra).
+- *Warum schickt Kisch den eigenen Sohn mit?* Ralbag denkt praktisch: Ein Knecht allein hätte vielleicht nicht gründlich gesucht. Oder er hätte die Tiere gefunden, heimlich verkauft und nichts gesagt.
 - *Warum heißt Kisch hier „Vater Schauls“?* Sonst nennt man den Sohn nach dem Vater. Hier ist es umgekehrt, weil es um den Sohn geht (Daʿat Mikra).
 
 **4 Sie ziehen durch das Bergland Efrajim, durch das Land Schalischa, das Land Schaalim und das Land Jemini. Nirgends finden sie die Tiere.**
@@ -59,6 +64,8 @@ Der Vers ist gebaut wie ein Lied (Daʿat Mikra): „Und er zog durch …, und si
   - Schalischa, *Schalischa* (שָׁלִשָׁה): wohl die Gegend von Baal-Schalischa, aus der ein Mann dem Propheten Elischa Brot vom ersten Korn brachte (2 Kön 4,42). Nirgends im Land, sagt der Talmud, reifen die Früchte so früh (Sanhedrin 12a). Daʿat Mikra denkt darum an den warmen Osten, zum Jordan hin. Der Forscher Z. Kallai schlug Chirbet Mardschame vor, etwa 25 Kilometer nordöstlich von Jerusalem (bei Olam ha-Tanach und Daʿat Mikra).
   - Schaalim, *Schaalim* (שַׁעֲלִים): vielleicht das „Land Schual“ aus 13,17. Es lag bei Ofra, dem heutigen Taijibe (Daʿat Mikra, Olam ha-Tanach). *Schual* (שׁוּעָל) heißt „Fuchs“. Die alte syrische Übersetzung (Peschitta) schreibt tatsächlich „Land der Füchse“.
   - Jemini, *Jemini* (יְמִינִי): Olam ha-Tanach versteht darunter das Gebiet Binjamins. Daʿat Mikra widerspricht: Von dort waren sie ja losgegangen. Gemeint sei ein Landstrich in Efrajim, in dem Leute aus Binjamin wohnten.
+  - Familien geben dem Land den Namen: Unter den Nachkommen Aschers nennt die Chronik einen *Schual* (שׁוּעָל) und einen *Schilscha* (וְשִׁלְשָׁה, „und Schilscha“, 1 Chr 7,36–37). Olam ha-Tanach schließt daraus, dass Familien aus Ascher weit im Süden wohnten, am Rand des Berglands Efrajim.
+  - Dachte Jeschajahu an diesen Vers? In Jes 40,12 misst Gott das Wasser mit der hohlen Hand, *be-schoalo* (בְּשָׁעֳלוֹ), und den Staub der Erde mit einem Maß, *ba-schalisch* (בַּשָּׁלִשׁ). Beide Wörter erinnern an die Landesnamen hier. Daʿat Mikra hält für möglich, dass der Prophet darauf anspielt.
 - *Wie verlief der Weg?*
   - Ein weiter Bogen: So Daʿat Mikra. Von Gibeon nach Norden, bei Bet-El hinunter nach Osten, zurück ins Gebirge und dann nach Westen.
   - Eine Rundreise: So Olam ha-Tanach. Der Text überspringt den Hinweg nach Norden und nennt nur die Orte auf dem Rückweg, von Norden nach Süden. Zuletzt waren sie fast wieder zu Hause.
@@ -70,6 +77,7 @@ Das ist der erste Satz, den wir von Schaul hören. Nach Alter lohnt es sich in d
 - *Was erfahren wir über ihn?*
   - Er liebt seinen Vater: So Alter. Der junge Schaul hat ein feines Gefühl für andere. Das berührt umso mehr, weil später Väter und Söhne in diesem Buch oft gegeneinander stehen. Die Macht wird von dieser Seite wenig übrig lassen.
   - Er gibt schnell auf: So Bazak. Der Auftrag ist noch nicht erfüllt. Der Knecht hält durch, Schaul nicht.
+  - Er weiß, wann es genug ist: So dagegen Ralbag. Verlorenem Besitz soll man nicht länger nachlaufen, als es sich lohnt. Sonst wird der Schaden am Ende größer als der Gewinn.
   - Er zählt den Knecht mit: „Er sorgt sich um *uns*“, sagt er, *lanu* (לָנוּ), nicht „um mich“. Die Rabbinen hören daraus, dass er den Knecht wie seinesgleichen behandelt. Durch diese Demut habe er das Königtum verdient (Tosefta Berachot 4, bei Bazak und Daʿat Mikra).
 - *Hatte er recht mit seiner Sorge?* Ja. Fast mit denselben Worten hört er es am nächsten Tag: Der Vater habe die Eselinnen aufgegeben und sorge sich „um euch“, *we-daag lachem* (וְדָאַג לָכֶם, 10,2; Daʿat Mikra).
 - *Was ist das „Land Zuf“?* *Zuf* (צוּף) hieß ein Vorfahr Schmuels (1,1). Nach ihm wurde wohl die Gegend genannt. Ohne es zu wissen, steht Schaul vor der Heimat des Propheten.
@@ -81,6 +89,7 @@ Das ist der erste Satz, den wir von Schaul hören. Nach Alter lohnt es sich in d
   - Es gab nur ein Gerücht: So Alter. Der junge Mann vom Bauernhof weiß gar nichts. Auch sein Knecht hat nur von einem Gottesmann in der Gegend gehört und kennt den Namen nicht.
   - Das ist kaum möglich: So Olam ha-Tanach. Schauls Heimat lag nur wenige Kilometer von Schmuels Stadt entfernt. Und wer ließe sich von einem Unbekannten zum König salben? Der Erzähler nennt absichtlich keine Namen, auch nicht den der Stadt. So erzählt man in alten Geschichten gern: „der Gottesmann“, „diese Stadt“.
   - Er soll dem Leser fremd vorkommen: So noch einmal Olam ha-Tanach (zu V. 15). Hätte Schaul den Propheten gleich erkannt, dann hätte er nicht nach dem Weg gefragt. Wir sollen sehen, dass Gott ihn blind ans Ziel führt.
+- *Ist die Geschichte dann eine Sage?* Olam ha-Tanach vermutet, dass sie auf einer alten volkstümlichen Erzählung beruht. Erfunden sei die Salbung Schauls deshalb nicht. Dass sie heimlich geschah und das Volk erst danach zustimmte (10,17–27), passe gut in diese Zeit des Umbruchs.
 - *Was ist ein „Gottesmann“?* *Isch Elohim* (אִישׁ אֱלֹהִים) ist ein Ehrenname für einen Propheten. Auch Mosche heißt so (Dtn 33,1; Daʿat Mikra).
 - *Welche Stadt ist es?* Rama, Schmuels Wohnort, meint Daʿat Mikra (V. 10; vgl. 7,17). Alter findet das nicht sicher, denn die Mädchen sagen, der Seher sei heute „in die Stadt gekommen“ (V. 12).
 - *Warum „unser Weg, den wir gegangen sind“?* *Ascher halachnu* (אֲשֶׁר־הָלַכְנוּ) blickt zurück. Erwarten würde man: der Weg, den wir gehen sollen.
@@ -119,6 +128,7 @@ Der Erzähler hält kurz an und erklärt seinen Lesern ein altes Wort. Gleich we
 Er lässt sich überzeugen. „Gut ist dein Wort“, *tow dewarcha* (טוֹב דְּבָרְךָ), sagt der Herr zu seinem Knecht.
 - *Stärke oder Schwäche?* Man kann es verschieden sehen.
   - Er hört auf einen guten Rat, auch wenn er von einem Knecht kommt. Bazak zählt das zu seinen Vorzügen.
+  - Ralbag macht daraus eine Regel: Einen guten Rat nimmt man an, auch wenn der Ratgeber weit unter einem steht.
   - Der künftige Führer folgt einem anderen: Das fällt Alter auf. Und auch Bazak sieht darin den Keim des späteren Scheiterns.
 
 **11 Als sie zur Stadt hinaufsteigen, treffen sie Mädchen, die Wasser holen gehen, und fragen: „Ist der Seher hier?“**
@@ -134,6 +144,7 @@ Auf drei Wörter im Hebräischen folgt eine sehr lange Antwort. Schon die Rabbin
 - *Warum reden die Mädchen so viel?*
   - Sie wollten Schaul länger ansehen: So der talmudische Lehrer Schmuel. Olam ha-Tanach findet, das komme dem einfachen Sinn nahe. Der Erzähler zeige so auf Umwegen, wie Schaul auf andere wirkt.
   - Sie wollten freundlich helfen: So Alter. Sie sahen, wie verwirrt Schaul schaute, und erklärten ihm alles ganz genau.
+  - Sie denken mit: So Ralbag. Gefragt war nur, ob der Seher hier ist. Eine gute Antwort sagt auch, was der Fragende sonst noch wissen muss. Ebenso macht es Schmuel in V. 19. Schaul fragt nach dem Haus des Sehers und erfährt, dass er schon vor ihm steht.
   - Sie redeten alle durcheinander: So Daʿat Mikra. Es heißt „sie sagten“, *wa-tomarna* (וַתֹּאמַרְנָה). Eine sagt: „Ja!“, die nächste: „Er ist vor dir!“, die dritte: „Schnell!“ Der Text hat alle Zurufe aneinandergereiht.
   - Gott hielt sie auf: So Rabbi Jochanan. Sobald Schmuel mit Schaul spricht, geht die Führung auf Schaul über. Dieser Augenblick war noch nicht da. Zwei Herrschaften dürfen sich nicht um Haaresbreite überschneiden. Bazak sieht darin denselben Gedanken wie im ganzen Kapitel: Nichts geschieht zu früh oder zu spät.
   - Frauen reden eben gern: So Rabbi Natan. Alter weist das als plumpes Vorurteil zurück.
@@ -144,10 +155,12 @@ Auf drei Wörter im Hebräischen folgt eine sehr lange Antwort. Schon die Rabbin
 - *War das nicht verboten?* Die Tora will nur einen einzigen Opferort (Dtn 12). Nach der Mischna galt das aber nicht zu jeder Zeit. Seit Schilo zerstört war, durfte man wieder an anderen Orten opfern, bis der Tempel stand (Sevachim 14; Daʿat Mikra).
 - *Was wurde gefeiert?* Bei einem Mahlopfer kam ein Teil auf den Altar, den Rest aßen die Menschen gemeinsam (Alter). Die Mädchen halten es für ein gewöhnliches Fest. Daʿat Mikra vermutet, dass Schmuel es Schaul zu Ehren vorbereitet hatte, was sie nicht wissen konnten. Der Kommentar der Mezudot denkt einfach an ein Fest, das für diesen Tag vorgesehen war.
 - *Woher kommt der Segen vor dem Essen?* „Er segnet das Opfer“, *jewarech ha-sewach* (יְבָרֵךְ הַזֶּבַח). Rabbi Natan nimmt diese Worte als Beleg dafür, dass man vor dem Essen einen Segen spricht (Berachot 48b).
+  - Welcher Segen war es? Daʿat Mikra denkt mit Raschi an den Spruch, den man vor dem Fleisch eines Mahlopfers sagte. Er dankt Gott dafür, dass er geboten hat, „das Opfer zu essen“.
 
 **14 Sie steigen zur Stadt hinauf. Als sie hineinkommen, tritt ihnen Schmuel entgegen, auf dem Weg zur Höhe.**
 „Und siehe, Schmuel“, *we-hinne* (וְהִנֵּה): Das Wort zeigt Überraschung an (Daʿat Mikra). Erst jetzt fällt der Name, und nur der Leser hört ihn.
 - *Ein Augenblick später, und sie hätten ihn verpasst.* Genau das war der Sinn der Eile. Bazak sieht hier am deutlichsten, wie genau alles gefügt ist.
+- *Wer findet hier wen?* Schmuel hatte den Auftrag, einen König einzusetzen (8,22). Seither hören wir von keinem einzigen Schritt in diese Richtung. Nun kommt ihm der künftige König einfach entgegen (Alter nach R. Polzin).
 - *In der Stadt oder im Tor?* Hier treffen sie ihn „mitten in der Stadt“, *be-toch ha-ir* (בְּתוֹךְ הָעִיר). In V. 18 spricht Schaul ihn „mitten im Tor“ an, *be-toch ha-schaar* (בְּתוֹךְ הַשָּׁעַר).
   - Beides ist dasselbe: So Daʿat Mikra. Das Tor war ein großes Gebäude mit Plätzen zum Sitzen und gehörte zur Stadt.
   - Alte Textzeugen sagen auch in V. 18 „Stadt“: So die Septuaginta und die Qumran-Rolle 4Q51, bei der vom Wort die letzten Buchstaben erhalten sind.
@@ -167,6 +180,9 @@ Schaul glaubt, er suche Eselinnen. Gott sagt: *Ich* schicke ihn, *eschlach* (א�
   - Ein *nagid* ist ein Hirte: So Bazak und Daʿat Mikra. Zu David sagt Gott: „Du sollst mein Volk weiden und *nagid* über Israel sein“ (2 Sam 5,2). Auch Könige in Mesopotamien trugen den Titel „Hirte“ (Daʿat Mikra, Einleitung). Im Aramäischen heißt ähnlich das Leittier, das vor der Herde geht. Ein Hirte hütet fremde Schafe, und so gehört auch das Volk Gott und nicht dem König.
   - Ein Retter im Krieg: So Olam ha-Tanach. Der *nagid* zieht vor dem Volk in den Kampf. Der König spricht außerdem Recht und vererbt sein Amt. Das Wort hängt wohl mit *neged* (נֶגֶד), „gegenüber, vor“, zusammen und meint einen, der hervorragt. Beide Namen passen auf Schaul.
   - Ein neues Wort für ein neues Amt: Als Titel für einen Führer kommt es in der Bibel hier zum ersten Mal vor (Olam ha-Tanach, Alter).
+  - Wer heißt später noch so? Weitere Könige: Schlomo (1 Kön 1,35), Jerowam (1 Kön 14,7), Bascha (1 Kön 16,2) und Chiskija (2 Kön 20,5), dazu der Herrscher von Tyrus (Ez 28,2). Aber auch ein Aufseher im Tempel trägt den Titel (Jer 20,1; Daʿat Mikra).
+  - Außerhalb der Bibel: In einem Davidspsalm aus Qumran, der in der hebräischen Bibel fehlt, steht *nagid* (נָגִיד) neben „Herrscher“ (Olam ha-Tanach). Eine aramäische Inschrift aus Sefire in Syrien (8. Jh. v.) kennt ein verwandtes Wort, wohl für einen Befehlshaber (Daʿat Mikra).
+- *Spricht dieses Wort dafür, dass die Erzählung zuverlässig ist?* Ja, meint Olam ha-Tanach. In den Büchern von der Tora bis Schoftim steht *nagid* (נָגִיד) kein einziges Mal. Es taucht genau dort auf, wo in Israel das Königtum beginnt. Der Text spiegle also wider, wie man in jener Zeit wirklich sprach.
 - *Warum nennt Gott keinen Namen?* Er sagt nur: „einen Mann aus dem Land Binjamin“. Daʿat Mikra schließt daraus, dass Schmuel Schaul noch nicht kannte. Erst als er vor ihm steht, erfährt er, wer gemeint ist (V. 17).
 - *Ein verstecktes Wortspiel:* Schaul soll *nagid* (נָגִיד) werden, aber niemand darf es wissen. Dafür steht ständig das ähnlich klingende Verb „mitteilen“, *higgid* (הִגִּיד): viermal in unserem Kapitel (V. 6.8.18.19) und viermal, als Schauls Onkel ihn ausfragt (10,15–16). Dort verschweigt Schaul gerade das Wichtigste, das Königtum (Daʿat Mikra, Einleitung, mit Martin Buber).
 - *Waren die Philister nicht schon besiegt?* In 7,13 hieß es, sie seien nicht mehr nach Israel gekommen.

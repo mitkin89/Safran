@@ -14,12 +14,14 @@ Zwei Heere stehen einander auf zwei Hügeln gegenüber. Ein riesiger Philister f
   - Die kurze Fassung ist älter: So andere (bei Olam ha-Tanach). Ihr stärkstes Argument: Die kurze Erzählung läuft glatt, ohne Lücken und Risse. Wer kürzt, hinterlässt gewöhnlich Spuren.
   - Was andere Zeugen haben: Von der Qumran-Rolle 4Q51 sind zu diesem Kapitel nur Fetzen erhalten. Drei Buchstaben gehören wohl zu V. 41, der in der kurzen Fassung fehlt. Aus Kap. 18 sind in ihr Reste von 18,4–5 erhalten, die dort ebenfalls fehlen (siehe die Einleitung zu Kap. 18). Josephus erzählt den Botengang zu den Brüdern mit. Spätere griechische Handschriften haben den langen Text.
 - *Wer redet hier von Gott?* Vor David niemand. Goliat verhöhnt „die Reihen Israels“ (V. 10), und die Soldaten sagen: „Er verhöhnt Israel“ (V. 25). Erst David spricht von den „Reihen des lebendigen Gottes“ (V. 26). Die Männer fühlen sich selbst beleidigt. David hört, dass Gott beleidigt wird (Daʿat Mikra).
+- *Womit siegt David zuerst?* Mit Worten. „Klug im Reden“ hatte ihn ein Diener genannt (16,18). Hier sieht man es an fünf Gesprächen: mit den Soldaten, mit Eliaw, zweimal mit Schaul und zuletzt mit Goliat (Daʿat Mikra, Schluss der Auslegung). Jedes Mal findet er den passenden Ton.
 
 **1 Die Philister sammeln ihre Lager zum Krieg. Sie versammeln sich in Socho, das zu Jehuda gehört, und lagern zwischen Socho und Aseka, in Efes-Dammim.**
 Es ist der vierte Krieg zwischen Israel und den Philistern, von dem dieses Buch erzählt (Daʿat Mikra, Bazak).
 - *Was hat sich seit dem letzten Krieg geändert?* Damals standen die Philister mitten im Gebirge, in Michmas (13,5). Jetzt kommen sie nur bis an dessen Rand. Ihr Lager liegt bloß etwa zehn Kilometer östlich von Gat (Olam ha-Tanach). Das ist eine Folge von Jonatans Sieg (Bazak). Olam ha-Tanach rechnet es auch Schaul an: Er hat ein stehendes Heer aufgebaut, und der Feind ist vorsichtig geworden.
 - *Was wollten die Philister hier?* Durch das Tal führt eine Straße von der Küstenebene hinauf nach Hebron und Betlehem (Daʿat Mikra). Olam ha-Tanach vermutet, dass sie Schauls Reich im Süden treffen wollten. Daʿat Mikra (Einleitung) sieht es ähnlich: Sie wollten das Bergland von Jehuda besetzen und von Binjamin abschneiden, wo Schauls Königtum begonnen hatte.
 - *Wo liegen Socho und Aseka?* Beide gehören zum Hügelland von Jehuda (Jos 15,35). Socho sucht man auf dem Hügel Chirbet Abbad südlich des Tals, Aseka auf dem Tell Zakariya (Daʿat Mikra, Olam ha-Tanach). „Das zu Jehuda gehört“ steht dabei, weil es noch andere Orte namens Socho gab (Daʿat Mikra).
+  - Was die Namen bedeuten könnten: Bei *Socho* denkt man an „Zweig“, *socha* (שׂוֹכַת, „Zweig von“, Ri 9,48). *Aseka* könnte „befestigter Ort“ heißen oder vom Umgraben eines Weinbergs kommen, *wa-jeaskehu* (וַיְעַזְּקֵהוּ, Jes 5,2). Dann stammten beide Namen aus der Arbeit in Garten und Weinberg (Daʿat Mikra).
 - *Weiß man auch außerhalb der Bibel von diesen Städten?* Ja (Daʿat Mikra).
   - Socho steht auf Siegelabdrücken der Königszeit: „Dem König gehörig, Socho“.
   - Aseka kommt in einem Brief vor, der auf einer Tonscherbe aus Lachisch steht. Er stammt aus den letzten Tagen des Königreichs Jehuda. Der Schreiber meldet, dass man von Aseka nichts mehr sieht.
@@ -62,10 +64,12 @@ Auf den Hügeln hatte jeder den Vorteil der Höhe. Wer zuerst hinabstieg, gab ih
   - Ein langer Speer, den er auf dem Rücken trug.
   - Ein gerades Schwert mit zwei Schneiden, etwa anderthalb Ellen lang. Das folgert man aus der Kriegsrolle von Qumran (beides bei Daʿat Mikra).
   - Ein Schild: So übersetzt die Septuaginta.
+  - Gar keine Waffe: So Ralbag für diesen Vers. Er denkt an einen Halsschutz aus Metallplatten. In V. 45 sei mit demselben Wort aber eine Stoßwaffe gemeint, ähnlich dem Speer.
 
 **7 Der Schaft seines Speers ist wie ein Weberbaum, und die Spitze seines Speers wiegt sechshundert Schekel Eisen. Vor ihm her geht der Schildträger.**
 - *Warum „wie ein Weberbaum“?* *Menor oregim* (hier כִּמְנוֹר אֹרְגִים, „wie ein Weberbaum“) ist ein Holz am Webstuhl, um das Fäden geschlungen sind. Ralbag versteht den Vergleich so: Der Schaft war ungeheuer dick. Oder es geht um die Schlaufen: Am Speer hing eine Schnur, mit der man ihn weiter schleudern konnte. Speere dieser Art sieht man auf Bildern der Seevölker, zu denen die Philister gehörten (bei Daʿat Mikra).
 - *Wie schwer war die Spitze?* Sieben bis acht Kilogramm (Daʿat Mikra). Sie ist als einziges Stück aus Eisen.
+  - Auch das andere Ende war gefährlich: Dort saß oft ein Beschlag aus Metall, mit dem man den Speer in die Erde stecken konnte. Mit dem hinteren Ende seines Speers tötet Awner später Asael (2 Sam 2,23; Daʿat Mikra).
 - *Warum trägt ein anderer den Schild?* *Zinna* (צִנָּה) ist ein großer Schild, der einen Menschen auf drei Seiten deckt. Dafür brauchte man einen eigenen Mann (Daʿat Mikra).
 - *Warum zählt die Bibel all das so genau auf?* Eine solche Beschreibung gibt es in ihr kein zweites Mal (Daʿat Mikra).
   - Damit man Israels Angst versteht (Daʿat Mikra).
@@ -181,6 +185,7 @@ Das sind die ersten Worte, die wir überhaupt von David hören.
   - Er erkennt seine Aufgabe: So Ralbag. David weiß, dass Schmuel ihn zum König bestimmt hat. Als Schwiegersohn Schauls käme er diesem Ziel näher. Vielleicht ist das der Weg, auf dem Gott es erfüllen will.
   - Er sucht nur einen Anfang für das Gespräch: So Mezudot (bei Daʿat Mikra). Eigentlich will er sagen: Ich gehe.
 - *Wie spricht er von Goliat?* Mit Verachtung. „Der da“, *hallas* (הַלָּז), „dieser“, *ha-se* (הַזֶּה), „unbeschnitten“, *ha-arel* (הֶעָרֵל; Daʿat Mikra, ähnlich Alter). Goliat hat Israel klein gemacht. David macht Goliat klein. Unbeschnitten zu sein galt selbst als „Schande“, *cherpa* (חֶרְפָּה, Gen 34,14; Daʿat Mikra). Ausgerechnet so einer will Israel in Schande bringen!
+  - Das kleine Wort „dieser“: Siebenmal wird Goliat im Kapitel mit „dieser“ oder „der da“ bezeichnet (V. 25.32.33.36.37 und zweimal in V. 26). Im ganzen Kapitel sind solche Wörter auffallend häufig. Teils klingen sie verächtlich, teils zeigen sie, wer wo steht (Robert Polzin bei Alter).
 - *„Lebendiger Gott“:* *Elohim chajjim* (אֱלֹהִים חַיִּים). Israels Heer heißt Gottes Heer, weil er in seinem Lager mitgeht (Dtn 23,15; Daʿat Mikra). Wer die Soldaten verspottet, verspottet ihn. Die Götter der Philister dagegen kennt der Leser aus Kap. 5: Dagon lag am Boden und konnte nicht aufstehen.
 
 **27 Die Leute sagen ihm dasselbe: „So wird es dem Mann ergehen, der ihn erschlägt.“**
@@ -233,6 +238,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 
 **34–35 David sagt zu Schaul: „Dein Knecht hat für seinen Vater die Schafe gehütet. Kam ein Löwe oder ein Bär und trug ein Tier aus der Herde fort, dann lief ich ihm nach, schlug ihn und riss es ihm aus dem Maul. Ging er auf mich los, packte ich ihn am Bart, schlug ihn und tötete ihn.“**
 - *Ist das einmal geschehen oder öfter?* Die Verben beschreiben etwas, das sich wiederholte (Daʿat Mikra). Es gehörte zur Arbeit des Hirten. Auch Amos kennt den Hirten, der dem Löwen noch zwei Beine oder ein Stück Ohr aus dem Maul rettet (Am 3,12).
+  - Zur Grammatik: Vor „Bär“ steht ein *et*, *we-et ha-dow* (וְאֶת־הַדּוֹב). Dieses Wörtchen zeigt sonst, wem etwas geschieht, und nicht, wer etwas tut. Hier hebt es nur hervor: „und auch der Bär“, so schon das Targum. Gemeint ist nicht, dass beide Tiere zusammen kamen. Einmal war es der Löwe, ein andermal der Bär (Daʿat Mikra).
 - *Gab es im Land Bären?* Ja, den syrischen Braunbären. Er galt als besonders gefährlich, am schlimmsten war eine Bärin, der man die Jungen genommen hatte (2 Sam 17,8; Daʿat Mikra).
 - *Hat ein Bär einen Bart?* *Bi-skano* (בִּזְקָנוֹ), „an seinem Bart“, passt nur zum Löwen. David erzählt den einen Fall und meint beide (Alter). Gemeint ist das Haar am Unterkiefer (Daʿat Mikra). Die Septuaginta schreibt „an der Kehle“, und bei Josephus packt David den Löwen am Schwanz.
 - *Gibt es Bilder von so einem Kampf?* Ja. Auf einem Relief aus Ninive hält der assyrische König Assurbanipal einen Löwen am Hals und stößt ihm das Schwert in den Leib (7. Jh. v.; Olam ha-Tanach). Auch aus Gosan in Nordsyrien gibt es ein Steinbild von einem Mann, der gegen einen Löwen kämpft (Daʿat Mikra). Mit dem Sieg über einen Löwen schmückte sich ein König. David erzählt davon als Hirte.
@@ -301,6 +307,9 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 - *Wie ist der Satz gebaut?* Drei Waffen auf der einen Seite: Schwert, *cherew* (חֶרֶב), Speer, *chanit* (חֲנִית), und *kidon* (hier וּבְכִידוֹן). Auf der anderen steht etwas, das gar keine Waffe ist: der Name Gottes, *schem* (שֵׁם; Daʿat Mikra, Einleitung).
 - *Meint David, dass man keine Waffen braucht?* Nein, er hält ja selbst eine in der Hand. Er sagt: Wenn Gott es will, reichen auch einfache Mittel gegen die beste Rüstung (Daʿat Mikra). Alter bemerkt die Spannung: David redet, als erwarte er ein Wunder. Und er siegt durch Können und einen guten Einfall. Für Bazak gehört beides zusammen: Gottes Hilfe kommt auf eine Weise, die ganz natürlich aussieht.
 - *Klingt das in den Psalmen wieder?* „Die einen mit Wagen, die anderen mit Pferden, wir aber rufen den Namen des Ewigen an“, *be-schem* (בְּשֵׁם, Ps 20,8; Daʿat Mikra, Olam ha-Tanach).
+- *Hat David das wirklich so gesagt?*
+  - Der Kern ist alt, die Form stammt vom Erzähler: So Olam ha-Tanach. Der Verfasser habe eine alte Überlieferung von Davids Worten gekannt. Er habe sie in seinem Stil gestaltet und so, dass David in gutem Licht steht. Denn überall im Buch hilft Gott David (2 Sam 8,6.14).
+  - Hat er dafür etwas verdreht? Dagegen spricht nach demselben Kommentar die Nachricht, dass Schaul und Jonatan Schwert und Speer besaßen (13,22). Der Verfasser ließ sie so stehen, wie er sie vorfand. Er achtete seine Quellen.
 
 **46 „Heute liefert dich der Ewige in meine Hand. Ich erschlage dich und schlage dir den Kopf ab. Die Leichen des Philisterheeres gebe ich heute den Vögeln des Himmels und den wilden Tieren. Dann wird die ganze Erde erkennen, dass Israel einen Gott hat.“**
 - *Woher weiß er das so genau?* So spricht einer, der auf Gott vertraut und nicht auf seine Kraft. Darum kann er „heute“ sagen, *ha-jom ha-se* (הַיּוֹם הַזֶּה; Daʿat Mikra). Vierzig Tage lang hieß das Wort „heute“ Hohn (V. 10). Jetzt heißt es Rettung.
@@ -310,6 +319,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 
 **47 „Und diese ganze Versammlung soll erkennen, dass der Ewige nicht durch Schwert und Speer hilft. Denn dem Ewigen gehört der Krieg, und er gibt euch in unsere Hand.“**
 - *Wem sagt David das?* Der „Versammlung“, *kahal* (הַקָּהָל), also allen, die zusehen. Die weite Welt wird nur vom Sieg hören. Wer hier steht, sieht, womit er errungen wird, und soll mehr daraus lernen (Daʿat Mikra).
+  - Zur Grammatik: „Er hilft“ heißt hier *jehoschia* (יְהוֹשִׁיעַ) statt des üblichen *joschia*. Das *h* des Verbstamms fällt sonst weg. Die volle Form steht auch in Ps 116,6 (Daʿat Mikra).
 - *Ist auch Schaul gemeint?* Vermutlich. In 13,22 hatten nur er und Jonatan Schwert, *cherew* (חֶרֶב), und Speer, *chanit* (וַחֲנִית). Schaul sitzt später ständig mit dem Speer in der Hand da und wirft ihn sogar nach David (18,10–11; 19,9–10; 22,6; 26,7). Der Bewaffnete bleibt im Lager, der Unbewaffnete geht hinaus (Bazak, Olam ha-Tanach).
 - *Wer hat schon einmal so gesprochen?* Jonatan: „Nichts hindert den Ewigen, durch viele oder durch wenige zu helfen“ (14,6). Bei ihm waren es zu wenige Männer, bei David zu schwache Waffen (Bazak).
 - *Wer braucht ein Zeichen?* Bazak sieht eine Steigerung. Schaul bekam Zeichen, bevor er handeln sollte (10,2–7). Jonatan machte sich selbst eines aus (14,9–10). David braucht keines.
@@ -340,6 +350,8 @@ Nach 48 Versen Vorbereitung geht alles in einem einzigen Satz.
   - Der Stein war tödlich, das Schwert beendete es nur schneller: So Daʿat Mikra. In V. 50 steht *wa-jemitehu* (וַיְמִיתֵהוּ), „er tötete ihn“, hier *wa-jemotetehu* (וַיְמֹתְתֵהוּ). Diese Form bedeutet: ein Ende machen.
   - Er lag da wie tot: So Ralbag. Alter meint, er war betäubt und vielleicht noch am Leben. David schlug ihm den Kopf ab, damit alle sehen, dass er tot ist.
 - *Warum nimmt David Goliats eigenes Schwert?* Er hat ja keines. Das mächtigste Schwert auf dem Feld nützt am Ende nur dazu, seinen Besitzer zu richten (nach Bazak). Bazak zieht eine Linie zu Schaul: Auch er verließ sich auf Schwert und Speer, und auch er stirbt durch das eigene Schwert (31,4).
+  - Die Ähnlichkeit geht weiter: So Bazak in einer Anmerkung. Der Amalekiter erzählt, er sei zu Schaul getreten, habe ihn getötet und ihm Krone und Armreif abgenommen, die er nun David bringt (2 Sam 1,6–10). So trat David zu Goliat, tötete ihn und brachte seinen Kopf fort.
+- *Warum stellt er sich „über“ ihn?* Es ist die Haltung des Siegers. Jehoschuas Hauptleute setzten den besiegten Königen den Fuß auf den Nacken (Jos 10,24), und Mosches Segen verspricht Israel, dass es auf den Höhen seiner Feinde schreitet (Dtn 33,29; Daʿat Mikra).
 - *Warum fliehen die Philister, statt Knechte zu werden?* So war es doch ausgemacht (V. 9). Sie hatten nie an eine Niederlage gedacht und wollten sich nicht unterwerfen. Weil sie ihr Wort brachen, hatte Israel nach Bazak das Recht, sie zu verfolgen.
 - *Hat wirklich David Goliat getötet? Oder war es Elchanan?* In 2 Sam 21,19 heißt es, Elchanan aus Betlehem habe „Goliat aus Gat“ erschlagen, *et Goljat ha-gitti* (אֵת גָּלְיָת הַגִּתִּי). Auch dessen Speerschaft war „wie ein Weberbaum“, *ki-menor oregim* (כִּמְנוֹר אֹרְגִים). So steht es dort auch in der Septuaginta. An anderen Stellen setzt unser Buch voraus, dass es David war (19,5; 21,10; 22,10).
   - Es war Goliats Bruder: So steht es in 1 Chr 20,5. Elchanan erschlug „Lachmi, den Bruder Goliats“, *et Lachmi achi Goljat* (אֶת־לַחְמִי אֲחִי גָּלְיָת). Im Hebräischen liegen die Sätze nahe beieinander: „der Betlehemiter“ heißt *bet ha-lachmi* (בֵּית הַלַּחְמִי), und darin steckt „Lachmi“. Auch Radak versteht den Vers in Schmuel nach der Chronik (bei Bazak).
@@ -347,6 +359,7 @@ Nach 48 Versen Vorbereitung geht alles in einem einzigen Satz.
   - „Goliat“ war ein Titel für besondere Helden der Philister: Das halten Daʿat Mikra und Olam ha-Tanach für möglich. Alter überzeugt es nicht.
   - Elchanan ist David: So der Midrasch und Raschi (bei Bazak). Das Targum setzt in 2 Sam 21,19 sogar „David, Sohn Jischais“ ein. Einige moderne Forscher meinen, Elchanan sei sein Geburtsname gewesen und David sein Name als König (bei Olam ha-Tanach). Bazak wendet ein: Warum sollte die Hauptperson des Buches plötzlich ohne ein Wort der Erklärung anders heißen?
   - Es war zuerst Elchanans Tat: So Alter. Er hält die kurze Notiz für die wahrscheinlichere Nachricht. Später habe man die Tat von David erzählt.
+  - Zwei Taten, ein Name: Diese in der Forschung verbreitete Ansicht nennt Olam ha-Tanach. David erschlug einen Riesen, dessen Namen man nicht kannte. Darum heiße er im Kapitel fast immer nur „der Philister“. Elchanan erschlug einen anderen, der Goliat hieß, und weil die Geschichten sich ähneln, ging der Name über. Dagegen steht, dass auch der Priester in Nov vom „Schwert Goliats“ spricht, den David erschlug (21,10; ebenso 22,10).
   - Offen: Bazak kennt keine Lösung, die ihn ganz überzeugt. Auch Olam ha-Tanach sieht bisher keine sichere Antwort.
 
 **52 Die Männer Israels und Jehudas erheben sich mit Kriegsgeschrei. Sie jagen den Philistern nach bis zum Eingang der Schlucht und bis an die Tore von Ekron. Erschlagene Philister liegen auf dem Weg nach Schaarajim, bis nach Gat und bis nach Ekron.**
@@ -354,6 +367,7 @@ Vierzig Tage lang hatten sie nur geschrien, *we-hereu* (וְהֵרֵעוּ, V. 2
 - *Warum „Israel und Jehuda“?* Jehuda wird wohl eigens genannt, weil in seinem Gebiet gekämpft wurde (Daʿat Mikra).
 - *Wohin fliehen sie?* Nach Westen, dem Bachbett nach, bis es das Hügelland verlässt. Dann teilt sich der Weg nach Gat und nach Ekron (Olam ha-Tanach). Ekron ist nach einer Inschrift Tel Miqne, einige Meilen nördlich von Gat (Kitchen).
 - *Wo lag Schaarajim?* *Schaarajim* (שַׁעֲרַיִם) heißt „zwei Tore“ und steht in Jos 15,36 neben Aseka. Olam ha-Tanach nennt zwei Hügel, einen westlich und einen nordöstlich von Aseka. Sicher ist es nicht (Daʿat Mikra).
+  - Die beiden Vorschläge genauer: Chirbet Zeʿira, etwa fünf Kilometer westlich von Aseka und dreieinhalb östlich von Tell es-Safi, oder Chirbet Schaʿira, etwa zwei Kilometer nordöstlich von Aseka (Olam ha-Tanach). Der zweite Name klingt an *Schaarajim* an.
 - *Eine Lesart:* Statt „Schlucht“, *gai* (גַיְא), hat die Septuaginta „Gat“, und statt der Tore von Ekron nennt sie die von Aschkelon. Olam ha-Tanach und Alter bleiben beim hebräischen Text: Die Philister flohen durch die Schlucht. Daʿat Mikra hält „Gai“ dagegen für den Namen eines Ortes, den man nicht mehr kennt.
 
 **53 Dann kehren die Israeliten von der Verfolgung der Philister zurück und plündern deren Lager.**

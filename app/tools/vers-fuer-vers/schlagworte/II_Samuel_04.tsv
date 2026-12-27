@@ -1,6 +1,10 @@
 9e1831d060	
 ccabc198ed	hist
 0873e84933	person
+b1b89b0410	ethik
+ec26319e79	
+8c9ab4a2d7	
+9594e19973	antwort
 4ea3851488	aufbau
 8eace548fa	aufbau
 f8a512f99c	aufbau
@@ -20,6 +24,7 @@ e4e5795211
 1ff6f9a13a	
 c8bc210965	
 e2b6853a6a	sprache,krieg
+a3108b63cb	arch,orient
 b6a713ab33	text,sprache
 ed07f534ff	hist
 e25a1ba0f8	hist
@@ -31,10 +36,14 @@ d0b1a99a5f	sprache
 7ccd7e2504	sprache
 8ed6136797	sprache
 856640d865	sprache
+553face2c3	orient,sprache
 b3d9904b11	ort
+676ff1189b	arch
+a9b7467c2c	hist
 1d375654e6	hist
 83d3e24370	hist
 9a0dac8c19	ort
+1b340c313d	ort,sprache
 69e42f5af4	
 927c9d8a90	sprache
 17a548b015	aufbau
@@ -75,6 +84,7 @@ b3f14be7d9
 c28727cd1e	aufbau
 f3809cc99b	
 93749c3bae	sprache
+7c6fa01803	sprache
 61b4d2a83b	
 421988ec50	
 de4fc22b69	

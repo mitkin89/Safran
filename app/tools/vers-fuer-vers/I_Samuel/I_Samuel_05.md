@@ -101,6 +101,7 @@ Jetzt trifft es die Menschen.
   - Hämorrhoiden, also schmerzhafte Schwellungen am After: So Daʿat Mikra, Bazak und Ralbag. Ralbag betont die Schmerzen und den Blutverlust.
   - Die Beulenpest: So Alter, und ein Arzt in Olam ha-Tanach hält es für fast sicher. Bei ihr schwellen Drüsen an, meist im unteren Teil des Körpers. Ratten und Flöhe tragen sie weiter. Das würde erklären, warum so viele starben (V. 11–12) und warum in Kap. 6 Mäuse vorkommen. An Hämorrhoiden stirbt man gewöhnlich nicht, und sie stecken nicht an.
   - Eine schwere Ruhr: So Josephus (bei Daʿat Mikra).
+  - Zwei Stufen einer Krankheit: So versteht der Arzt in Olam ha-Tanach die beiden Wörter. *Ofalim* (עפלים) sind die Schwellungen durch die Pest, *techorim* (טְחֹרִים) die schmerzhaften Folgen am After.
   - Ungeziefer: Auch das erwägt Bazak wegen 6,5. Dort sollen Bilder der *techorim* neben Bildern der Mäuse gemacht werden.
 - *Warum liest man ein anderes Wort, als geschrieben steht?* Das alte Wort galt später als unfein. Beim Vorlesen ersetzte man es durch ein milderes (Talmud, Megilla 25b; Bazak, Daʿat Mikra). In 6,11.17 steht das mildere Wort schon im geschriebenen Text.
 - *Gab es auch eine Mäuseplage?* Die Septuaginta sagt es hier: Mitten im Land vermehrten sich Mäuse, und in der Stadt herrschte Todesangst. Auch Josephus erzählt davon: Mäuse fraßen die Ernte. Im hebräischen Text hört man erst in Kap. 6 von ihnen. Haben die Griechen einen alten Satz bewahrt, oder wollten sie die goldenen Mäuse erklären? Olam ha-Tanach lässt beides offen. Mehr zu 6,4–5.
@@ -119,6 +120,7 @@ Sie begreifen, woher der Schlag kommt. Sie fragen aber nicht, was sie falsch gem
 **8 Sie schicken hin, versammeln alle Fürsten der Philister bei sich und fragen: „Was sollen wir mit der Lade des Gottes Israels tun?“ Die sagen: „Nach Gat soll die Lade des Gottes Israels gebracht werden!“ Und sie bringen die Lade des Gottes Israels dorthin.**
 Aus der Sorge einer Stadt wird eine Sache des ganzen Bundes.
 - *Wer sind die Fürsten?* *Sarne Felischtim* (סַרְנֵי פְלִשְׁתִּים), je einer für jede der fünf Städte. Der Titel ist wohl ein Wort der Philister selbst, und die Bibel gebraucht ihn nur für sie. Manche verbinden es mit dem griechischen *tyrannos*, andere mit einem hethitischen Wort für „oben“ (Daʿat Mikra). Mehr zu Jos 13,3.
+- *War das ein richtiger Bund?* Die Fürsten beraten und handeln gemeinsam, hier und in 29,1–7. Olam ha-Tanach nimmt darum irgendeine Art von Bündnis an. Genaueres weiß man nicht, denn einen Vertrag der fünf Städte hat man nie gefunden.
 - *Warum schicken sie die Lade in die nächste Stadt und nicht nach Hause?*
   - Sie glauben nicht an die Botschaft: So Bazak. Zurückgeben hieße zugeben, dass Dagon verloren hat.
   - Sie denken an den Ort: Viele Völker meinten, ein Gott sei nicht überall gleich stark. So reden später auch die Aramäer: Israels Gott sei ein Gott der Berge, in der Ebene werde man siegen (1 Kön 20,23; Bazak). Oder sie dachten, Aschdod habe ihm nicht gefallen, und suchten ihm einen besseren Platz (Daʿat Mikra).
@@ -152,6 +154,7 @@ Inzwischen hat sich herumgesprochen, was die Lade bringt.
 - *Wo lag Ekron?* Ganz am Rand des Philisterlandes, dem Gebiet Jehudas am nächsten. In den Listen des Buches Jehoschua kommt es bei Jehuda und bei Dan vor (Jos 15,45; 19,43). Jehuda nahm die Stadt einmal ein, konnte sie aber nicht halten (Ri 1,18; Daʿat Mikra).
   - Der Ort: Eine Inschrift sichert, dass es der Hügel Tel Miqne ist (siehe zu Jos 13,3).
   - Die Stadt: Im 12. Jh. v. ließen sich hier die Philister nieder und bauten einen großen Ort von etwa sechzehn Hektar mit einer Mauer aus Lehmziegeln (Olam ha-Tanach). Zur Zeit unserer Erzählung war Ekron eines ihrer Zentren. Um 1000 v. wurde es zerstört (Kitchen).
+  - Was später geschah: Um 701 v. hatte Ekron einen König Padi. Er wollte sich nicht am Aufstand gegen Assyrien beteiligen und wurde abgesetzt. Chiskija, der König von Jehuda, hielt ihn in Jerusalem gefangen (Olam ha-Tanach).
 - *Ekron oder Aschkelon?* Die Septuaginta nennt hier Aschkelon. Die viel ältere Handschrift 4Q51 aus Qumran hat wie der hebräische Text Ekron.
 - *Eine Frage statt einer Klage:* In 4Q51 rufen die Leute: „Warum habt ihr die Lade zu mir gebracht?“ Ähnlich hat es die Septuaginta. Dann machen sie den anderen Städten offen Vorwürfe.
 
