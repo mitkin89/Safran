@@ -26,6 +26,9 @@ window.VFV_BILDER = {
     6: [
       { a: 'Wer entdeckte die babylonische Flutsage wieder?', f: 'gen-06-01-fluttafel.jpg', t: 'Die Tafel mit der Flut aus dem Gilgamesch-Epos, 7. Jh. v., aus Ninive, heute im Britischen Museum. Die Keilschrift ist in Spalten geschrieben.', q: 'Foto: Hermann Junghans, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Sintflut_Assyrien.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
     ],
+    7: [
+      { a: 'Welche Zahlen bestimmen die mesopotamischen Fassungen?', f: 'gen-07-04-atrahasis.jpg', t: 'Tontafel mit einem Teil des Atrahasis-Epos, 17. Jh. v., wohl aus Sippar, British Museum. Das Epos erzählt, wie der Gott Enki den Atrahasis vor der Flut warnt und dieser ein Schiff baut.', q: 'Foto: SpeakingArch, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Babylon_Story_of_the_Flood,_Tablet_containing_the_Epic_of_Atrahasis,_1635_BCE,_probably_from_Sipar._Currently_at_the_British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
     8: [
       { a: 'der erloschene Vulkan in der Osttürkei', f: 'gen-08-04-ararat.jpg', t: 'Der Berg, der heute Ararat heißt, bei Doğubayazıt in der Osttürkei. Sein Gipfel ist mit Schnee bedeckt.', q: 'Foto: ender gürel, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ağrı_Dağı_(Mt._Ararat).jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
       { a: 'Was ist das Besondere am Ölbaum?', f: 'gen-08-11-oelbaum.jpg', t: 'Alte Ölbäume bei Miʿilja in Galiläa. Achte auf die knorrigen, zerfurchten Stämme und das silbrige Laub.', q: 'Foto: Roi Porat, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Olive_Groves_in_Ma‘aliya.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
@@ -97,6 +100,12 @@ window.VFV_BILDER = {
     25: [
       { a: 'Was für ein Essen waren Linsen?', f: 'gen-25-34-linsen.jpg', t: 'Linsen gibt es in vielen Farben. Rechts liegen rötliche, wie man sie sich für Jaakows Gericht vorstellen kann.', q: 'Foto: Justinc, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:3_types_of_lentil.jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
     ],
+    26: [
+      { a: 'Jizchak ist ein weiteres Mal ausgewichen. Der Ort', f: 'gen-26-22-rechovot.jpg', t: 'Ein tiefer, mit Steinen ausgekleideter Brunnen in Ruheibe (Rechovot im Negev). Die Mauern der Stadt sind viel jünger als die Zeit der Väter. Meist sucht man hier Jizchaks Rechovot.', q: 'Foto: PikiWiki Israel, Wikimedia Commons, CC BY 2.5, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:146021_rehovot_in_the_negev_-_nabataean_city_PikiWiki_Israel.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
+    ],
+    27: [
+      { a: 'Schwerter aus Kanaan:', f: 'gen-27-40-schwerter.jpg', t: 'Dolche und Schwerter aus Bronze, 15.–14. Jh. v., Israel-Museum. Bei einem hat sich ein heller Griff mit rundem Knauf erhalten.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Swords_%26_Daggers,_15th-14th_Century_BC_(28347697517).jpg' },
+    ],
     28: [
       { a: 'Leiter (סֻלָּם) oder Treppe? Daʿat Mikra beschreibt', f: 'gen-28-12-zikkurat.jpg', t: 'Die große Treppe am Stufenturm von Ur in Mesopotamien (Ende des 3. Jahrtausends v., in neuerer Zeit ausgebessert). An eine solche Rampe denkt Alter bei Jaakows Traum.', q: 'Foto: Kaufingdude, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Zig_close.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
       { a: 'Wo lag Bet-El? Man setzt es', f: 'gen-28-19-betel.jpg', t: 'Das Dorf Beitin im Bergland, um 1890–1900. Hier sucht man das alte Bet-El. Vorn liegen große Steine auf dem Feld, wie sie auch Jaakow fand.', q: 'Photochromdruck, um 1890–1900, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2002724965/' },
@@ -117,6 +126,9 @@ window.VFV_BILDER = {
       { a: 'Mustert Jaakow seine Herden?', f: 'gen-32-22-sanherib.jpg', t: 'Rechts sitzt König Sanherib auf dem hohen Thron, vor ihm knien Gefangene aus Lachisch. Links oben neben seinem Kopf steht die Beischrift. Relief aus Ninive, um 700 v.', q: 'Foto: Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:The_fall_of_Lachish,_King_Sennacherib_reviews_Judaean_prisoners..JPG', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
       { a: 'Der Jabbok, heute Nahr ez-Zarqa', f: 'gen-32-23-jabbok.jpg', t: 'Der Jabbok in einem alten Farbfoto. Im Hintergrund stehen Rinder im flachen Wasser: An solchen Stellen kann man den Fluss durchqueren.', q: 'Matson Photo Service, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019705568/' },
       { a: 'Zum Hintergrund: Die beiden ältesten', f: 'gen-32-29-merenptah.jpg', t: 'Der Name Israel auf der Siegesinschrift des Pharaos Merenptah (um 1207 v.), heute in Kairo. Der Fotograf hat die Schriftzeichen rot nachgezogen.', q: 'Foto: Darer101, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Closeup_of_Merneptah_Stele,_with_%22ysrir%22_reference_in_red.png', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    33: [
+      { a: 'Zum Hintergrund: Sichem ist auch außerhalb der Bibel früh bezeugt', f: 'gen-33-18-chusobek.jpg', t: 'Die Stele des Ägypters Chu-Sobek, 19. Jh. v., heute im Museum in Manchester. In den Zeilen berichtet er von einem Feldzug, der bis nach Sichem führte. Links oben sitzt er vor den Opfergaben.', q: 'Foto aus: T. Eric Peet, The Stela of Sebek-khu, 1914, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Sebek-khu_Stele.png' },
     ],
     35: [
       { a: 'Liegt es dort, wo man es heute zeigt?', f: 'gen-35-20-rachel.jpg', t: 'Der Kuppelbau über dem überlieferten Grab Rachels bei Betlehem, damals noch frei an der Landstraße. Eine Reihe Kamele zieht vorbei.', q: 'American Colony (Jerusalem), zwischen 1898 und 1946, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019700184/' },
@@ -146,6 +158,9 @@ window.VFV_BILDER = {
       { a: 'Haare in Ägypten: König, Hofleute', f: 'gen-41-14-barbier.jpg', t: 'Ein Barbier bei der Arbeit (unten links), andere warten im Schatten, bis sie an der Reihe sind. Wandbild aus dem Grab des Userhat in Theben, etwa 1400 v. (gemalte Kopie).', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 30.4.40, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/557688' },
       { a: 'Zum Hintergrund: Ägypten war in Gaue', f: 'gen-41-48-speicher.jpg', t: 'Modell eines Kornspeichers aus dem Grab des Meketre in Theben, um 1980 v. Rechts tragen Männer Säcke hinein, links schreiben Schreiber alles auf.', q: 'The Metropolitan Museum of Art, 20.3.11, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/545281' },
     ],
+    42: [
+      { a: 'Sack oder Packtasche?', f: 'gen-42-26-esel.jpg', t: 'Esel mit Lasten auf dem Rücken, aus dem Grab des Djar in Theben, etwa 2060–2010 v. (gemalte Kopie, Ausschnitt). Auf ähnlichen Tieren brachten Jaakows Söhne das Getreide heim.', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 31.6.2, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544542' },
+    ],
     43: [
       { a: 'Warum waren Pistazien ein Geschenk für', f: 'gen-43-11-pistazie.jpg', t: 'Die echte Pistazie mit reifenden Früchten. Unter der rötlichen Hülle steckt die Schale mit dem grünlichen Kern. Der Baum steht im Wald von Jatir im Süden Israels.', q: 'Foto: Israel Preker, PikiWiki Israel, Wikimedia Commons, CC BY 2.5, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:96059_pistachio_tree_PikiWiki_Israel.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
       { a: 'Wie sah ein ägyptisches Festmahl aus?', f: 'gen-43-34-festmahl.jpg', t: 'Gäste bei einem Festmahl im Grab des Nacht in Theben, etwa 14. Jh. v. (gemalte Kopie, Ausschnitt). Frauen und Männer sitzen in getrennten Reihen und halten Lotosblüten an die Nase. Rechts oben spielt ein Harfner.', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 15.5.19d, j–k, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548576' },
@@ -160,6 +175,9 @@ window.VFV_BILDER = {
       { a: 'Wie arbeiteten die Aufseher über das Vieh?', f: 'gen-47-06-viehzaehlung.jpg', t: 'Viehzählung als Holzmodell aus dem Grab des Meketre in Theben, etwa um 2000 v. Hirten treiben die gefleckten Rinder vorbei. Unter dem Dach sitzt der Besitzer mit seinen Schreibern und schaut zu.', q: 'Foto: Gérard Ducher (Néfermaât), Wikimedia Commons, CC BY-SA 2.5, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e121.JPG', l: 'https://creativecommons.org/licenses/by-sa/2.5/deed.de' },
       { a: 'Woher wusste man, was ein Fünftel ist?', f: 'gen-47-24-messseil.jpg', t: 'Feldmesser spannen das Messseil über ein reifes Kornfeld. Der Mann links trägt den Rest des Seils aufgerollt in der Hand. Wandbild aus dem Grab des Menna in Theben, 14. Jh. v. (gemalte Kopie, Ausschnitt).', q: 'Charles K. Wilkinson, The Metropolitan Museum of Art, 30.4.44, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Rope_stretching.jpg' },
       { a: 'Was für ein Bett war das?', f: 'gen-47-31-bett.jpg', t: 'Links tragen zwei Männer ein Bett auf den Schultern: Es steht auf Löwenbeinen, rechts ragt die gebogene Kopfstütze auf. Rechts daneben sieht man Truhen und einen Stuhl. Trauerzug im Grab des Ramose in Theben, 14. Jh. v.', q: 'Foto: Chrisdelachal, Wikimedia Commons, CC BY 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Frise_ramose_TT55_medium.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
+    ],
+    48: [
+      { a: 'Hat er die Arme gekreuzt?', f: 'gen-48-14-segen.jpg', t: 'Jaakow sitzt auf dem Bett und segnet Efrajim und Menasche, die vor ihm knien. Neben ihnen steht Josef. Aus der Goldenen Haggada, Katalonien, um 1320.', q: 'British Library, Add. MS 27210, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Golden_Haggadah_Jacob_Blessing_Ephraim_and_Manasseh.jpg' },
     ],
     49: [
       { a: 'Ein Bild dazu?', f: 'gen-49-06-stier.jpg', t: 'Das Gefäß aus Kition auf Zypern, 13. Jh. v. Im unteren Streifen packt eine Gestalt einen Stier am Hinterbein und schwingt ein Messer.', q: 'Foto: פעמי-עליון, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Kition_faience_rython_1.jpg' },
@@ -278,6 +296,12 @@ window.VFV_BILDER = {
     29: [
       { a: 'Gibt es alte Bilder von solchen Opfern?', f: 'ex-29-11-stier.jpg', t: 'Ein geschmückter Stier wird in einem Zug mit Opfergaben geführt. Ägyptisches Wandbild, 14. Jh. v. (gemalte Kopie). Um den Hals trägt das Tier einen Kragen aus Blüten.', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 15.5.2, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/557769' },
     ],
+    30: [
+      { a: 'Was ist „mor deror“', f: 'ex-30-23-myrrhe.jpg', t: 'Myrrhe aus dem Oman: getrocknetes Harz in Klumpen und kleinen Körnern. So konnte man sie wiegen, wie es der Vers verlangt.', q: 'Foto: Gaius Cornelius, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Myrrh.JPG' },
+    ],
+    31: [
+      { a: 'Wie kam Bronze oder Kupfer zum Handwerker?', f: 'ex-31-04-barren.jpg', t: 'Metallbarren aus der Bronzezeit, Israel-Museum. Der große hat vier ausgezogene Ecken, fast wie eine Tierhaut. Daran ließ er sich gut fassen und tragen.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Metal_Ingots,_Middle-Late_Bronze_Age_(41407094460).jpg' },
+    ],
     32: [
       { a: 'Was bewirkte das Zerbrechen einer Tafel', f: 'ex-32-19-tontafel.jpg', t: 'Schuldurkunde auf Ton: Die Tafel hält ein Darlehen in Silber fest. Altassyrisch, 20.–19. Jh. v.', q: 'The Metropolitan Museum of Art, 66.245.17a, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/325858' },
       { a: 'Ägypten: Der Papyrus des Hunefer', f: 'ex-32-32-hunefer.jpg', t: 'Totengericht im Papyrus des Hunefer, 13. Jh. v. In der Mitte die Waage mit Hunefers Herz und einer Feder. Rechts daneben steht Thot mit dem Vogelkopf und schreibt das Ergebnis auf.', q: 'Ägyptischer Papyrus, British Museum, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg' },
@@ -323,6 +347,9 @@ window.VFV_BILDER = {
     4: [
       { a: 'Der kleine goldene Räucheraltar steht im Zelt', f: 'lev-04-07-hoerneraltar.jpg', t: 'Der große Steinaltar aus Beerscheba, 8. Jh. v., wieder zusammengesetzt. An den Ecken ragen die Hörner auf. Die glatten Stellen sind ergänzt.', q: 'Foto: Tamarah, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Altar_from_Tel_Be\'er-Sheva.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
     ],
+    5: [
+      { a: 'Zum Hintergrund: Taubenopfer gab es auch in Ugarit.', f: 'lev-05-07-tarif.jpg', t: 'Bruchstück eines Opfertarifs aus Karthago in punischer Schrift, British Museum. Solche Tafeln legten fest, was den Priestern von jedem Opfer zustand.', q: 'Foto aus: C. J. Ball, Light from the East, 1899, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Carthage_Tariff,_also_known_as_the_David_Phoenician_Inscription.jpg' },
+    ],
     6: [
       { a: 'Wo genau wurde gegessen?', f: 'lev-06-09-arad.jpg', t: 'Das Heiligtum in der Festung von Arad, Zeit des Ersten Tempels. Vorn liegt der offene Hof, rechts darin der gemauerte Altar.', q: 'Foto: Mboesch, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Tel-arad-tempelanlage.JPG', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
@@ -348,6 +375,9 @@ window.VFV_BILDER = {
     17: [
       { a: 'Wie fing man Tiere, die man essen wollte?', f: 'lev-17-13-steinbock.jpg', t: 'Ein Jäger hat einen Steinbock lebend mit dem Seil gefangen. Relief aus der Grabkapelle des Raemkai, Ägypten, um 2400 v.', q: 'The Metropolitan Museum of Art, 08.201.1g, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/577372' },
     ],
+    18: [
+      { a: 'Welchem Gott diente man in Ägypten?', f: 'lev-18-03-widder.jpg', t: 'Ein Widderkopf aus Gold, etwa 721–664 v. Der Widder war das Tier des Gottes Amun. Das kleine Amulett ist jünger als die Statue des Paser.', q: 'The Metropolitan Museum of Art, 1989.281.98, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/547771' },
+    ],
     19: [
       { a: 'Warum fielen bei der Ernte immer Ähren herunter?', f: 'lev-19-09-nachlese.jpg', t: 'Rechts schneiden Männer das Korn mit Sicheln. Hinter ihnen bückt sich eine Frau und sammelt die herabgefallenen Ähren in einen Korb. Links wird das Korn in einen großen Tragkorb gepresst. Wandbild aus dem Grab des Nacht in Theben, um 1400 v. (gemalte Kopie, Ausschnitt).', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 15.5.19b, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/548438' },
       { a: 'Angehende Wahrsager übten an Lebermodellen.', f: 'lev-19-26-leber.jpg', t: 'Schafsleber aus Ton, wohl aus Sippar in Babylonien, 2000–1595 v. In jedem Feld steht, was ein Zeichen an dieser Stelle der Leber bedeutet.', q: 'Foto: Zunkir, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Inscribed_model_of_a_sheep_liver_-_BM.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
@@ -355,6 +385,9 @@ window.VFV_BILDER = {
     ],
     20: [
       { a: 'Was erzählte man von Karthago?', f: 'lev-20-02-karthago.jpg', t: 'Dicht an dicht stehen die Gedenksteine auf dem Gräberfeld von Karthago im heutigen Tunesien. Forscher nennen es nach dem biblischen Wort „Tofet“.', q: 'Foto: Institute for the Study of the Ancient World, Wikimedia Commons, CC BY 2.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Punic_Cemetery_at_Carthage.jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
+    ],
+    21: [
+      { a: 'Woran denkt man bei „pisseach“', f: 'lev-21-18-stele.jpg', t: 'Der Ägypter Roma stützt sich auf einen langen Stab. Sein eines Bein ist dünn, und der Fuß berührt nur mit den Zehen den Boden. Bemalte Stele, 14. Jh. v.', q: 'Foto: Deutsches Grünes Kreuz, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Polio_Egyptian_Stele.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
     ],
     23: [
       { a: 'Gibt es einen Beleg aus dem Land selbst?', f: 'lev-23-24-geser.jpg', t: 'Der Kalender von Geser, 10. Jh. v., heute im Archäologischen Museum Istanbul. In die kleine Kalksteintafel sind die Arbeiten des Bauernjahres in althebräischer Schrift eingeritzt.', q: 'Foto: oncenawhile, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Gezer_calendar_close_up.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
@@ -423,6 +456,9 @@ window.VFV_BILDER = {
     ],
     18: [
       { a: 'Wie sah eine Kelter aus?', f: 'num-18-27-kelter.jpg', t: 'Weinlese in Ägypten: Rechts pflücken zwei Männer Trauben, links treten andere sie mit den Füßen, und der Saft läuft in ein Becken. Aus dem Grab des Nacht in Theben, um 1400 v. (gemalte Kopie).', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 15.5.19e, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548578' },
+    ],
+    19: [
+      { a: 'Wie rot', f: 'num-19-02-kuh.jpg', t: 'Eine junge Kuh mit einfarbig rotbraunem Fell, heute in Belarus. „Rot“ nennt die Tora wohl diese Farbe. Schon zwei schwarze Haare machten die Kuh nach den Weisen unbrauchbar.', q: 'Foto: Homoatrox, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Belarusian_red_cow.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
     ],
     20: [
       { a: 'Was machte Kadesch so wichtig?', f: 'num-20-01-kadesch.jpg', t: 'Die Oase von Kadesch-Barnea mit Palmen und hohen Bäumen, dahinter die kahlen Berge der Wüste. Aufnahme von 1967.', q: 'Foto: Ronnie Kenigsberg, PikiWiki Israel, Wikimedia Commons, CC BY 2.5, zugeschnitten, in Schwarz-Weiß umgewandelt', u: 'https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_75836_the_oasis_of_kadesh_barnea.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
@@ -539,6 +575,9 @@ window.VFV_BILDER = {
     17: [
       { a: 'Was hat Ägypten damit zu tun?', f: 'dtn-17-16-pferde.jpg', t: 'Pferde vor einem Wagen. Eines senkt den Kopf bis zum Bein, rechts sieht man noch ein Stück vom Rad. Ägyptisches Kalksteinrelief, 14. Jh. v.', q: 'The Metropolitan Museum of Art, 1985.328.18, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544062' },
     ],
+    18: [
+      { a: 'Warum erfährt man erst jetzt von der Wolle?', f: 'dtn-18-04-schur.jpg', t: 'Ein Mann schert ein Schaf, das vor ihm auf dem Pflaster liegt. Altes Foto aus der Matson-Sammlung, zwischen 1898 und 1946.', q: 'Matson-Sammlung, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697787/' },
+    ],
     19: [
       { a: 'Der Fall ist ein Beispiel für V. 4', f: 'dtn-19-05-axt.jpg', t: 'Ein Mann schlägt mit der Axt auf einen Baum ein, und ganz in der Nähe arbeitet ein zweiter. Wandbild aus dem Grab des Nacht in Theben, um 1400 v. (gemalte Kopie, Ausschnitt).', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 15.5.19b, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/548438' },
       { a: 'Wie sahen Grenzsteine aus?', f: 'dtn-19-14-kudurru.jpg', t: 'Der schwarze Stein des Königs Melischipak II. aus Babylonien, 12. Jh. v., heute im Louvre. Oben sieht man Mond, Stern und Sonne, darunter in Reihen die Zeichen weiterer Götter.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Limestone_Babylonian_Kudurru_Boundary_Stele,_Kassite_Period,_Reign_of_King_Melisipak,_1186-1172_BC_(28262924306).jpg' },
@@ -546,6 +585,9 @@ window.VFV_BILDER = {
     ],
     20: [
       { a: 'Wer leistete anderswo solche Arbeit?', f: 'dtn-20-11-gefangene.jpg', t: 'Nubische Kriegsgefangene hocken dicht an dicht am Boden, ein Schreiber hält sie in einer Liste fest. Relief aus dem Grab Haremhabs in Sakkara, 14. Jh. v.', q: 'Foto: Khruner, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Horemheb_Saqqara_prisoners.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
+    21: [
+      { a: 'Ein Bach, der das ganze Jahr Wasser führt', f: 'dtn-21-04-nachal.jpg', t: 'Der Bach Ajun im Norden Galiläas im April. An den steilen, bewachsenen Ufern wird nichts gesät. Bäche, die das ganze Jahr fließen, sind im Land selten.', q: 'Foto: דג קטן, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:%D7%A0%D7%97%D7%9C_%D7%A2%D7%99%D7%95%D7%9F_20.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
     22: [
       { a: 'Es geht um einen Zufallsfund bei wilden', f: 'dtn-22-06-nest.jpg', t: 'Ein Vogelnest mit drei Eiern, weich mit Federn ausgelegt (aufgenommen auf Kreta).', q: 'Foto: Petro Stelte, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Bird-nest-with-eggs-Sitia-Crete.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
@@ -763,6 +805,12 @@ window.VFV_BILDER = {
       { a: 'Was hat man in Sichem ausgegraben?', f: 'ri-09-46-sichem.jpg', t: 'Die Ausgrabung des alten Sichem am Rand von Nablus. Auf der freien Fläche steht ein großer Steinblock. Man hat ihn mit dem Stein verbunden, den Jehoschua hier aufstellte; sicher ist das nicht.', q: 'Foto: Yair Dov, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:%D7%94%D7%90%D7%91%D7%9F_%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%94.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
       { a: 'Was für ein Stein war das?', f: 'ri-09-53-reibstein.jpg', t: 'Handmühle aus der Bronzezeit, Israel-Museum. Auf der großen Platte liegt der kleinere obere Stein, mit dem man das Korn zerrieb. Einen solchen oberen Stein, wohl einen größeren, warf die Frau auf Awimelech.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Age_Agricultural_Products,_Stone_Grinder,_%26_Stone_Mortar_%26_Pestle_(42497302054).jpg' },
     ],
+    10: [
+      { a: 'Hat man solche Götterbilder gefunden?', f: 'ri-10-06-bronze.jpg', t: 'Bronzefigur eines kanaanäischen Gottes, 15.–14. Jh. v. Er hebt den Arm zum Schlag, die Waffe ist verloren. Seine hohe Krone ist nach ägyptischem Vorbild gemacht.', q: 'The Metropolitan Museum of Art, 1986.42, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/327231' },
+    ],
+    11: [
+      { a: 'Wer war Sichon?', f: 'ri-11-19-heschbon.jpg', t: 'Ruinen auf dem Tell Hesban in Jordanien. Der Name erinnert an Heschbon, die Stadt Sichons. Die Mauern und die Säule sind viel jünger als die Zeit Jiftachs.', q: 'Foto: Bashar Tabbah, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Tell_Hesban_(Column).jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
     12: [
       { a: 'Was bedeutet das Wort? Schibbolet', f: 'ri-12-06-aehre.jpg', t: 'Hängende Ährchen von wildem Hafer. „Schibbolet“ heißt Ähre, vielleicht ist hier aber auch die Strömung des Jordan gemeint. Auf die Bedeutung kam es nicht an, nur auf das „Sch“ am Anfang.', q: 'Foto: Liliane Roubaudi, Wikimedia Commons, CC BY-SA 2.0 fr', u: 'https://commons.wikimedia.org/wiki/File:Avena_sterilis_(3).jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/fr/deed.de' },
     ],
@@ -842,6 +890,9 @@ window.VFV_BILDER = {
     14: [
       { a: 'Wo war das? Im Wadi Suwenit', f: '1sam-14-04-michmas.jpg', t: 'Steile Felsen im Wadi es-Suwenit bei Michmas. Durch dieses Tal kletterte Jonatan mit seinem Waffenträger. An den Menschen am Fuß der Wand siehst du, wie hoch sie ist.', q: 'Foto: Hussein shejaeya, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AF_%D8%B5%D9%88%D8%A7%D9%86%D9%8A%D8%AA.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
+    15: [
+      { a: 'War es üblich, Beutevieh zu opfern?', f: '1sam-15-21-herde.jpg', t: 'Erbeutete Schafe und Ziegen in drei Reihen. Relief aus dem Palast des assyrischen Königs Tiglat-Pileser III., um 728 v., British Museum. Herden gehörten zur begehrtesten Beute.', q: 'Foto: Tiia Monto, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Captured_Flocks.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
     16: [
       { a: 'Wie stellte man sich die Szene später vor?', f: '1sam-16-13-salbung.jpg', t: 'Schmuel gießt das Öl aus dem Horn auf Davids Kopf. David trägt als Einziger Purpur, hinter ihm stehen seine Brüder. Wandbild der Synagoge von Dura Europos in Syrien, 3. Jh. n.', q: 'Wandbild der Synagoge von Dura Europos, bearbeitet von Marsyas, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Dura_Synagogue_WC3_David_anointed_by_Samuel.jpg' },
       { a: 'Was für ein Instrument ist der kinnor', f: '1sam-16-23-leier.jpg', t: 'Bierkrug aus Megiddo, 11. Jh. v., Israel-Museum. In der Mitte geht ein Mann mit einer Leier, um ihn herum laufen Tiere. Der Krug ist kaum älter als David.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Beer_Jug,_Megiddo,_11th_Century_BC_(43218827241).jpg' },
@@ -856,9 +907,18 @@ window.VFV_BILDER = {
       { a: 'Gab es damals nicht kaum Schwerter?', f: '1sam-18-04-guertel.jpg', t: 'Bronzegürtel aus Tel Eton und zwei Dolche aus Tell el-Fara, 11. Jh. v., Israel-Museum. Sie sind fast so alt wie Jonatan, der David Schwert und Gürtel schenkte.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Belt_and_Iron_%26_Ivory_Daggers,_11th_Century_BC_(29346431948).jpg' },
       { a: 'Frauen empfingen das siegreiche Heer', f: '1sam-18-06-paukerinnen.jpg', t: 'Vier Frauen schlagen die Handpauke. Tonfiguren aus Achsiw an der Küste, 8.–7. Jh. v., Israel-Museum.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Drummer_Figurines,_8th-7th_Century_BC_(29346960908).jpg' },
     ],
+    20: [
+      { a: 'Gibt es Bilder von solchen Übungen?', f: '1sam-20-20-bogen.jpg', t: 'Pharao Amenhotep II. übt das Schießen vom fahrenden Wagen aus, 15. Jh. v. Die Zügel hat er um die Hüften gebunden. Rechts steht die Zielscheibe aus Kupfer, von Pfeilen durchbohrt. Museum in Luxor.', q: 'Foto: Marsupium, Wikimedia Commons, CC BY 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Relief_of_Amenhotep_II_at_target_practice_-_Luxor_Museum.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+    21: [
+      { a: 'Lechem ha-panim', f: '1sam-21-07-schaubrote.jpg', t: 'Der goldene Tisch mit den Schaubroten: zwei Stapel mit je sechs Broten. So stellte man ihn sich in Katalonien im 14. Jh. n. vor. Aus einer hebräischen Bibel.', q: 'British Library, Add. MS 15250, Bl. 4r, gemeinfrei, zugeschnitten', u: 'https://openn.library.upenn.edu/Data/0047/html/add_ms_15250.html' },
+    ],
     22: [
       { a: 'Wo liegt Adullam?', f: '1sam-22-01-adullam.jpg', t: 'Der Hügel von Adullam, heute mit Kiefern bewachsen, am Rand des Hügellands von Jehuda. In der Gegend versteckte sich David in einer Höhle.', q: 'Foto: Davidbena, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Hill_of_Adullam,_Covered_in_Pines.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
       { a: 'Was ist ein eschel', f: '1sam-22-06-tamariske.jpg', t: 'Eine Tamariske, hebräisch Eschel. Unter einem solchen Baum saß Schaul mit dem Speer in der Hand, und unter einem Eschel in Jawesch begrub man ihn. Aufnahme aus Eilat.', q: 'Foto: Krzysztof Ziarnek, Kenraiz, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Tamarix_aphylla_kz04.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    23: [
+      { a: 'Wo liegt Maon?', f: '1sam-23-24-maon.jpg', t: 'Blick auf Tel Maon, den Hügel links hinten, im Süden der Berge von Hebron. Hier beginnt die Wüste: Zwischen kahlen Hängen und Felsplatten wächst fast nichts. In dieser Gegend jagte Schaul David.', q: 'Foto: Bukvoed, Wikimedia Commons, CC BY 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Tel-Maon-183.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
     ],
     24: [
       { a: 'Warum gerade En-Gedi?', f: '1sam-24-01-engedi.jpg', t: 'Wasserfall in En-Gedi am Toten Meer. Mitten in der trockenen Wüste fließt hier das ganze Jahr Wasser.', q: 'Foto: Jan Helebrant, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:2010-06-18_09-24-46_Israel_Ejn_Gedi_JH_(52782662492).jpg' },
@@ -888,12 +948,18 @@ window.VFV_BILDER = {
     ],
   },
   'II Samuel': {
+    1: [
+      { a: 'Was sind „Krone“ und „Reif“?', f: '2sam-01-10-armreif.jpg', t: 'Der assyrische König Assurnasirpal II. (links) und ein Diener, 9. Jh. v. Achte auf die Reife an den Handgelenken und Oberarmen. Um die Mütze des Königs liegt ein Band. Relief aus Nimrud.', q: 'The Metropolitan Museum of Art, 32.143.4, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/322611' },
+    ],
     2: [
       { a: 'Die Größe: Hebron', f: '2sam-02-01-hebron.jpg', t: 'Hebron zwischen Ölbäumen, Foto von 1864. Das große Gebäude steht über der Höhle Machpela. In Hebron wurde David König und regierte hier sieben Jahre.', q: 'Foto: Frank Mason Good, 1864, Rijksmuseum, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Gezicht_op_Hebron_View_of_Hebron,_showing_the_Mosque_covering_the_Cave_of_Machpelah_(titel_op_object),_RP-F-F00217.jpg' },
       { a: 'Gibt es den Teich noch?', f: '2sam-02-13-teich.jpg', t: 'Der runde Schacht von Gibeon, tief in den Fels gehauen, an der Seite eine Treppe. Unten steht ein Mensch. Vielleicht ist das der „Teich von Gibeon“.', q: 'Foto: Ar2332, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Gibeon_well_01.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
     3: [
       { a: 'Darf ein König hinter einer Bahre gehen?', f: '2sam-03-31-trauerzug.jpg', t: 'Trauerzug im alten Ägypten: Der Tote liegt auf einer Bahre unter einem Baldachin, Männer tragen seine Kästen hinterher. Kopie einer Wandmalerei im Grab des Pairi, 14. Jh. v.', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 35.101.3, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/557766' },
+    ],
+    4: [
+      { a: 'Gab es solche Banden auch anderswo?', f: '2sam-04-02-karatepe.jpg', t: 'Ausschnitt aus der Inschrift des Asitawada in Karatepe, heute Türkei, 8. Jh. v. Sie steht dort in zwei Sprachen, phönizisch und luwisch. Dies ist die luwische Fassung. Ihre Schriftzeichen sind Bilder, hier zwei Tierköpfe.', q: 'Foto: Dosseman, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Karatepe_Azatiwada_inscription_Luwian_text_5250.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
     5: [
       { a: 'Kletterte Joaw durch den Warrenschacht?', f: '2sam-05-08-schacht.jpg', t: 'Der Warren-Schacht, ein natürlicher Felsschacht unter der Davidstadt in Jerusalem. Manche sahen in ihm den „Zinnor“, durch den Davids Männer in die Stadt kamen. Das ist umstritten.', q: 'Foto: Ricardo Tulio Gandelman, Wikimedia Commons, CC BY 2.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:P1080410_(5149728426).jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
@@ -908,6 +974,9 @@ window.VFV_BILDER = {
     7: [
       { a: 'Gibt es dazu ein Zeugnis außerhalb der Bibel?', f: '2sam-07-16-haus-david.jpg', t: 'Bruchstücke einer aramäischen Siegesinschrift aus Tel Dan, 9. Jh. v., Israel-Museum. In der Zeile mit den hell nachgezogenen Buchstaben steht „Haus Davids“. Es ist die älteste sichere Erwähnung Davids außerhalb der Bibel.', q: 'Foto: Oren Rozen, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_01.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
+    8: [
+      { a: 'Wo lag Hamat?', f: '2sam-08-09-hama.jpg', t: 'Hama am Orontes in Syrien, das alte Hamat, auf einem Foto von etwa 1900. Das große Wasserrad hob Wasser aus dem Fluss in die Leitung auf den Bögen. Es ist viel jünger als die Zeit Davids.', q: 'Foto: Matson Collection, um 1900, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Hama_(Hamath)._Busy_scene_on_the_Orontes_LOC_matpc.00156.jpg' },
+    ],
     10: [
       { a: 'Der Bart: Er war', f: '2sam-10-04-ammoniter.jpg', t: 'Steinfigur des Ammoniters Jerach-Asar, aus Amman, um 700 v. Achte auf den Bart und das lange Gewand. Beides galt als Zeichen der Würde.', q: 'Foto: Dennis Jarvis, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Jordan-16B-052.jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
     ],
@@ -918,19 +987,34 @@ window.VFV_BILDER = {
     12: [
       { a: 'Wie sah so eine Krone aus?', f: '2sam-12-30-krone.jpg', t: 'Steinkopf aus Ammon mit hoher Krone, um 600 v., Israel-Museum. Er zeigt einen König oder einen Gott. Eine Krone aus Gold und Edelstein nahm David in Rabba mit.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Ammonite_Head,_c._600_BC_(42499764924).jpg' },
     ],
+    13: [
+      { a: 'Warum Maultiere?', f: '2sam-13-29-maultier.jpg', t: 'Ein Maultier trägt Netze für die Jagd des assyrischen Königs Assurbanipal. Die langen Ohren hat es vom Esel, die hohe Gestalt vom Pferd. Relief aus Ninive, 7. Jh. v., British Museum.', q: 'Foto: Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Detail,_king_Ashurbanipal_II\'s_men_going_out_hunting_(part_of_the_royal_lion-hunt),_carrying_nets,_stakes,_and_balls_of_string_for_traps._Alabaster-bas_relief._From_Room_R,_North_Palace_at_Nineveh,_Iraq,_645-635_BCE._British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
     14: [
       { a: 'Was ist der „Stein des Königs“?', f: '2sam-14-26-gewichte.jpg', t: 'Gewichtssteine aus Judäa, 8.–6. Jh. v., Israel-Museum. Der größte wiegt 400 Schekel, die kleinsten nur wenige Gera. Awschaloms Haar wog 200 Schekel, halb so viel wie der größte Stein.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Limestone_Weignts,_8th-6th_C._BC_and_Hoard_of_Silver_Ingots,_8th-7th_C._BC_(28348517957).jpg' },
     ],
+    15: [
+      { a: 'Was ist der Kidron?', f: '2sam-15-23-kidron.jpg', t: 'Gräber im Kidrontal am Fuß des Ölbergs, Foto aus der Zeit zwischen 1860 und 1880. Die beiden großen Grabbauten sind in den Fels gehauen, aber viele Jahrhunderte jünger als David. Davor liegen dicht an dicht spätere Grabsteine.', q: 'Foto: P. Bergheim, zwischen 1860 und 1880, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/92500667/' },
+    ],
     16: [
       { a: 'Wie sah ein Eselgespann aus?', f: '2sam-16-01-esel.jpg', t: 'Kleine Esel aus Ton mit Lastkörben, Bronzezeit, Israel-Museum. Schon lange vor David trug der Esel im Land die Lasten.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Age_Pottery_Donkeys_With_Burdens_(28346246907).jpg' },
+    ],
+    17: [
+      { a: 'Wo war die Quelle Rogel?', f: '2sam-17-17-rogel.jpg', t: 'Der Hiobsbrunnen südlich von Jerusalem, wo das Kidrontal und das Hinnomtal zusammentreffen. Hier sucht man die Quelle Rogel. David Roberts bereiste das Land 1839, das Blatt erschien 1842.', q: 'David Roberts und Louis Haghe, Lithografie, 1842, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Fountain_of_Job_Valley_of_Hinnom_LCCN2002717469.jpg' },
     ],
     18: [
       { a: 'Was für ein Baum?', f: '2sam-18-09-terebinthe.jpg', t: 'Alte Terebinthe im Negev, hebräisch Ela. Achte auf das dichte Gewirr der Äste. In einem solchen Baum blieb Awschalom hängen, während sein Maultier weiterlief.', q: 'Foto: Dror Feitelson, Wikimedia Commons, CC BY 2.5', u: 'https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_47172_Pistacia_atlantica.JPG', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
       { a: 'Ist das der „Awschalom-Turm“ im Kidrontal?', f: '2sam-18-18-jad-awschalom.jpg', t: 'Der „Jad Awschalom“ im Kidrontal bei Jerusalem, Foto aus den 1930er-Jahren. Das Grabmal trägt Awschaloms Namen, wurde aber erst etwa tausend Jahre nach ihm gebaut.', q: 'Matson-Sammlung, 1934–1939, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Absalom\'s_Pillar_LOC_matpc.04231_(cropped).jpg' },
       { a: 'Was heißt „zwischen den beiden Toren“?', f: '2sam-18-24-tor.jpg', t: 'Gepflasterter Weg durch das Stadttor von Dan aus der Zeit der Könige Israels. Zwischen einem äußeren und einem inneren Tor saß David und wartete auf Nachricht von seinem Sohn.', q: 'Foto: Fallaner, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Holy_Land_2022_(1)_P633_Tel_Dan_gate.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
+    19: [
+      { a: 'Wie überquerten Könige einen Fluss?', f: '2sam-19-41-fluss.jpg', t: 'Das Heer des assyrischen Königs Assurnasirpal II. setzt über einen Fluss. Zwei Streitwagen stehen auf einem Boot, man erkennt ihre Räder. Darunter kräuselt sich das Wasser. Relief aus Nimrud, 9. Jh. v., British Museum.', q: 'Foto: Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Assyrian_army_crosses_a_river,_probably_Euphrates._Some_soldiers_are_swimming_while_others_are_loading_chariots_on_to_a_boat._Reign_of_Ashurnasirapl_II,_865-860_BCE,_from_Nimrud,_Iraq,_currently_housed_in_the_British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
     20: [
       { a: 'Wie belagerte man eine Stadt?', f: '2sam-20-15-rampe.jpg', t: 'Sturm auf Lachisch, um 700 v. Auf schrägen Rampen schieben die Assyrer ihre Rammböcke gegen die Mauer. Relief aus dem Palast in Ninive, British Museum.', q: 'Foto: Zunkir, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_ramps_and_battle_engines.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    21: [
+      { a: 'Passt das zu den Gräbern, die man gefunden hat?', f: '2sam-21-14-grab.jpg', t: 'Felsengräber am Hang Ketef Hinnom in Jerusalem, aus der späten Königszeit. Auf die Bänke aus Fels legte man die Toten. Die dunkle Öffnung links führt in den Hohlraum darunter, in dem man später die Gebeine sammelte.', q: 'Foto: McKaby, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Ketef_Hinnom_02.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
     22: [
       { a: 'Diese Zeile ist die Überschrift', f: '2sam-22-01-david-harfe.jpg', t: 'David spielt die Harfe. Darunter steht hebräisch: „Dies ist David, der die Harfe spielt.“ Hebräische Handschrift aus Nordfrankreich, um 1280.', q: 'British Library, Add. MS 11639, Bl. 117v, gemeinfrei, zugeschnitten', u: 'https://openn.library.upenn.edu/Data/0047/html/add_ms_11639.html' },
@@ -945,6 +1029,15 @@ window.VFV_BILDER = {
   'I Kings': {
     1: [
       { a: 'Was ist der Gichon?', f: '1koe-01-38-gichon.jpg', t: 'Diese Felsstufen führen hinab zur Gichonquelle in Jerusalem. Am Gichon wurde Schlomo zum König gesalbt. Unten beginnt auch der Tunnel, der das Wasser durch den Berg leitet.', q: 'Foto: Tamar Hayardeni, Wikimedia Commons, CC BY 3.0', u: 'https://commons.wikimedia.org/wiki/File:Siloam53.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
+    ],
+    2: [
+      { a: 'Wo liegt sein Grab?', f: '1koe-02-10-grab.jpg', t: 'Ein in den Fels gehauener Gang in der Davidsstadt in Jerusalem. Manche hielten ihn für eines der Königsgräber. Er ist leer, und beweisen lässt es sich nicht.', q: 'Foto: Yoav Dothan, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:City_of_davidDSCN4606.JPG' },
+    ],
+    3: [
+      { a: 'Kennt man ihren Namen?', f: '1koe-03-01-silwan.jpg', t: 'Das „Grab der Tochter Pharaos“ in Silwan bei Jerusalem, oben als Würfel aus dem Fels gehauen. Man schrieb es Schlomos ägyptischer Frau zu. Forscher halten das heute nicht mehr für richtig. Der gemauerte Bogen darunter gehört nicht zum Grab.', q: 'Foto: Bukvoed, Wikimedia Commons, CC BY 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Jerusalem-Hinnom-Kidron-Old-City-620.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+    4: [
+      { a: 'Was machte ein Schreiber?', f: '1koe-04-03-schreiber.jpg', t: 'Haremhab, ein hoher Beamter in Ägypten, ließ sich als Schreiber darstellen, 14. Jh. v. Er sitzt mit gekreuzten Beinen, auf den Knien liegt eine Papyrusrolle. Später wurde er selbst Pharao.', q: 'The Metropolitan Museum of Art, 23.10.1, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544692' },
     ],
     5: [
       { a: 'Gänse: So Olam ha-Tanach', f: '1koe-05-03-gans.jpg', t: 'Vogelkopf aus Elfenbein, gefunden in Megiddo, 13. Jh. v. Er wird als Ente oder Gans gedeutet. Auch auf Schlomos Tisch kam gemästetes Geflügel. Welche Vögel gemeint sind, ist umstritten.', q: 'Foto: Sailko, Wikimedia Commons, CC BY 3.0', u: 'https://commons.wikimedia.org/wiki/File:Tardo_bronzo_IIB,_anatre_in_avorio,_da_megiddo,_1300-1200_ac_ca._02.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
@@ -976,6 +1069,9 @@ window.VFV_BILDER = {
       { a: 'Wozu Affen?', f: '1koe-10-22-affen.jpg', t: 'Zwei Nubier bringen dem ägyptischen Hof eine Giraffe, an deren Hals ein Affe klettert. Kopie eines Wandbildes im Grab des Rechmire in Theben, 15. Jh. v., gemalt von Nina de Garis Davies.', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 31.6.40, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/544613' },
       { a: 'Pfauen: So das Targum', f: '1koe-10-22-pfau.jpg', t: 'Ein Pfau in Indien, der Heimat dieser Vögel. Schlomos Schiffe brachten „tukkijim“ mit. Meist übersetzt man das mit Pfauen, ganz sicher ist es nicht.', q: 'Foto: Tisha Mukherjee, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Indian_Peafowl_by_Tisha_Mukherjee_09.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
+    11: [
+      { a: 'Wer war Aschtoret?', f: '1koe-11-05-tabnit.jpg', t: 'Phönizische Inschrift auf dem Steinsarg des Königs Tabnit von Sidon, um 500 v., heute in Istanbul. Er nennt sich darin „Priester der Astarte, König der Sidonier“. Oben sieht man ägyptische Schriftzeichen: Der Sarg gehörte zuerst einem ägyptischen General.', q: 'Foto: oncenawhile, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Tabnit_phoenician.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
     12: [
       { a: 'Ein Thron ohne Bild', f: '1koe-12-28-hadad.jpg', t: 'Der Wettergott Hadad steht auf dem Rücken eines Stiers. Stele aus Arslan Tasch in Nordsyrien, 8. Jh. v., Louvre. Darum fragen sich Forscher, ob auch Jerowams Kälber nur als Sockel gedacht waren.', q: 'Foto: Rama, Wikimedia Commons, CC BY-SA 2.0 fr', u: 'https://commons.wikimedia.org/wiki/File:Stele_of_Adad_0240.jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/fr/deed.de' },
       { a: 'Nur ein Wappen', f: '1koe-12-28-stier.jpg', t: 'Kleine Stierfigur aus Bronze aus dem Bergland von Samaria, 12. Jh. v., Israel-Museum. Der Stier galt in der Umwelt Israels als Zeichen für Kraft. Jerowam ließ zwei goldene Kälber aufstellen.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Israelite_Bronze_Bull_Statuette,_Samaria,_Iron_Age_I,_12th_Century_BC_(43217369651).jpg' },
@@ -1004,6 +1100,9 @@ window.VFV_BILDER = {
     ],
     19: [
       { a: 'Was für ein Strauch war das?', f: '1koe-19-04-ginster.jpg', t: 'Ein blühender Weißer Ginster im März in der Wüste Jehudas, hebräisch „rotem“. Unter einen solchen Strauch legte sich Elijahu, müde und verzweifelt.', q: 'Foto: Yuvalr, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Retama_raetam,_Judean_Desert,_Israel.JPG', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
+    21: [
+      { a: 'Was ist das für ein Bett?', f: '1koe-21-04-liege.jpg', t: 'Der assyrische König Assurbanipal liegt beim Mahl auf einer hohen Liege, vor ihm sitzt die Königin und trinkt. Über ihnen hängen Weinranken. Relief aus Ninive, um 645 v., British Museum.', q: 'Foto: Mary Harrsch, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Assyrian_Relief_of_the_Banquet_of_Ashurbanipal_From_Nineveh_Gypsum_N_Palace_British_Museum_MH_01.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
     22: [
       { a: 'Der Stein von Kurkh', f: '1koe-22-01-achaw.jpg', t: 'Stele des Assyrerkönigs Salmanassar III. aus Kurkh, um 852 v., British Museum. Ihre Keilschrift nennt Achaw von Israel. Er kämpfte mit Aram zusammen gegen Assyrien.', q: 'Foto: SpeakingArch, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:The_Kurkh_Stela_of_Shalmaneser_III,_852_BCE,_Kurkh,_British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
