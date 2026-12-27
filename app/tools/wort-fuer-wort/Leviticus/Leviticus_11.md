@@ -34,7 +34,14 @@ Schlagworte: Wortfeld · Übersetzungsfrage
 - **Übersetzungen:** Schon beim ersten Merkmal *gespalten*: Targum Onkelos. Nur *behuft*: Hirsch („was einen Huf bildet“), Hoffmann, Buber-Rosenzweig („Hufbehufte“), NJPS („echte Hufe“).
 - **Herkunft von „Gekäutes“** (gera, גֵּרָה): HALOT leitet es von „ziehen“ (גרר) ab: Die Nahrung wird wieder heraufgezogen. Ibn Esra denkt an „Kehle“ (garon).
 
-Schlagworte: Übersetzungsfrage · Gleiche Wurzel
+**Für Profis**
+
+- **Ein Spalt durch *zwei* Hufe**
+  - *Lesarten:* „Einen Spalt der Hufe“ (שסע פרסת) hat der hebräische Text. „Einen Spalt *zweier* Hufe“ haben der Samaritaner (שתי פרסות), die Septuaginta (δύο χηλῶν), die Peschitta und nach Milgrom neun hebräische Handschriften.
+  - *Wie kam es dazu?* Die „zwei“ steht auch in Deuteronomium 14,6. Von dort kann sie stammen. Sie kann aber auch hier ausgefallen sein.
+  - *Urteil:* Milgrom möchte „zwei“ hier wieder einsetzen. Mindestens müsse man es mitdenken: Der Spalt macht aus einem Huf zwei. Das stützt für ihn auch, dass *parsa* allein nur „Huf“ heißt und nicht „gespaltener Huf“ (siehe oben).
+
+Schlagworte: Übersetzungsfrage · Gleiche Wurzel · Textvarianten
 
 ## Levitikus 11,4
 
@@ -49,7 +56,14 @@ Schlagworte: Übersetzungsfrage · Gleiche Wurzel
 - **Hat das Kamel keinen Huf?** (enennu mafris, אֵינֶנּוּ מַפְרִיס) Sein Fuß hat vorn zwei Zehen, ruht aber auf einem weichen Ballen. Raschi beschreibt ihn zu Vers 26: oben gespalten, unten verbunden.
 - **„Unrein ist es *für euch*“** (tame hu lachem, טָמֵא הוּא לָכֶם): „Es“ steht zwischen „unrein“ und „für euch“. Das Hebräische kann so trennen, was eng zusammengehört (Joüon S. 543). Zu *tame* siehe 5,2.
 
-Schlagworte: Satzbau · Artikel
+**Für Profis**
+
+- **Eine Ergänzung, die nicht passt**
+  - *Lesarten:* Der hebräische Text nennt Tiere, die wiederkäuen oder „einen Huf haben“. Die Septuaginta fügt hinzu: „*und einen Spalt spalten*“ (καὶ ὀνυχιζόντων ὀνυχιστῆρας).
+  - *Wie kam es dazu?* In Deuteronomium 14,7 steht an dieser Stelle „der gespaltene“ (השסועה). Außerdem gehören Huf und Spalt schon in Vers 3 zusammen.
+  - *Urteil:* Nach Milgrom kann der Zusatz nicht ursprünglich sein. Kamel, *schafan* und Hase haben für ihn gar keinen Huf, also ist ein Spalt hier kein Thema. Erst beim Schwein in Vers 7 wird er wichtig, und erst dort nennt ihn der hebräische Text.
+
+Schlagworte: Satzbau · Artikel · Textvarianten
 
 ## Levitikus 11,5
 
@@ -267,10 +281,17 @@ Schlagworte: Redewendung
 
 **Für Fortgeschrittene**
 
-- **„Nicht“ oder „ihm“?** (lo, לא; lo, לוֹ) Beide Wörter klingen gleich. Geschrieben steht לא, „nicht“: „was *keine* Sprungbeine hat“. Gelesen wird לוֹ, „ihm“: „was Sprungbeine *hat*“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). In der Tora gibt es denselben Fall noch in Exodus 21,8 und Levitikus 25,30. Nur das Gelesene ergibt hier einen klaren Sinn, denn die Beine sollen ja hüpfen. So auch der Samaritaner, Targum Onkelos und Ibn Esra. Die Weisen verbinden beides, wie Hoffmann anführt: Erlaubt ist auch eine Heuschrecke, der die Sprungbeine erst noch wachsen, die sie also *noch nicht* hat.
+- **„Nicht“ oder „ihm“?** (lo, לא; lo, לוֹ) Beide Wörter klingen gleich. Geschrieben steht לא, „nicht“: „was *keine* Sprungbeine hat“. Gelesen wird לוֹ, „ihm“: „was Sprungbeine *hat*“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). In der Tora gibt es denselben Fall noch in Exodus 21,8 und Levitikus 25,30. Nur das Gelesene ergibt hier einen klaren Sinn, denn die Beine sollen ja hüpfen. So auch Targum Onkelos und Ibn Esra. Die Weisen verbinden beides, wie Hoffmann anführt: Erlaubt ist auch eine Heuschrecke, der die Sprungbeine erst noch wachsen, die sie also *noch nicht* hat.
 - **„Oberhalb seiner Füße“** (mi-maal le-raglaw, מִמַּעַל לְרַגְלָיו): Hoffmann sieht hier, wie die Hinterbeine über die übrigen hinausragen. Raschi denkt an ein eigenes Beinpaar nahe am Hals, zusätzlich zu den vier.
 
-Schlagworte: Ketiv und Qere · Tiernamen
+**Für Profis**
+
+- **Ein Buchstabe kehrt den Sinn um**
+  - *Lesarten:* Geschrieben ist im hebräischen Text „die *keine* Sprungbeine haben“ (לא), gelesen wird „die Sprungbeine *haben*“ (לו). So wie gelesen schreibt der Samaritaner (לו), und so übersetzt die Septuaginta (ἃ ἔχει σκέλη).
+  - *Wie kam es dazu?* „Nicht“ und „ihm“ klingen beide *lo*. Wer nach Gehör oder aus dem Gedächtnis schreibt, verwechselt sie leicht.
+  - *Urteil:* Alter hält das Geschriebene fast sicher für einen Schreibfehler. Hoffmann führt die Weisen an, die beide Fassungen gelten lassen (siehe oben).
+
+Schlagworte: Ketiv und Qere · Tiernamen · Textvarianten
 
 ## Levitikus 11,22
 
@@ -325,6 +346,15 @@ Schlagworte: Satzbau
 
 - **Tragen wiegt schwerer als berühren:** Beim Berühren in Vers 24 fehlt das Waschen der Kleider. Raschi leitet daraus die Regel ab, dass das Tragen überall die strengere Form ist. Dass man auch selbst badet, setzt der Vers voraus, ohne es zu sagen (Ibn Esra).
 
+**Für Profis**
+
+- **Muss man auch baden?**
+  - *Lesarten:* Der hebräische Text verlangt nur, die Kleider zu waschen. Der Samaritaner ergänzt „*und er bade in Wasser*“ (ורחץ במים). Die Septuaginta hat diesen Zusatz nicht hier, aber in Vers 40 (καὶ λούσεται ὕδατι).
+  - *Wie kam es dazu?* Kleider waschen, baden, unrein bis zum Abend: Diese Reihe steht vollständig in 15,5 und 17,15. Sie wurde auch hier aufgefüllt.
+  - *Urteil:* Milgrom hält den Zusatz für überflüssig. Dass man badet, stecke schon in „unrein bis zum Abend“. Er verweist auf die Mechilta: Wo die Tora das Waschen der Kleider fordert, gehört das Tauchbad immer dazu. **Der Zusatz ändert also nicht die Vorschrift, sondern spricht sie aus.**
+
+Schlagworte: Textvarianten
+
 ## Levitikus 11,26
 
 **Für Anfänger**
@@ -334,9 +364,16 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„An allem Vieh“** (le-chol ha-behema, לְכָל־הַבְּהֵמָה): Der Satz hat kein eigenes Verb. Luzzatto ergänzt es aus Vers 24: An diesen *werdet ihr unrein*, nämlich an allem Vieh, das … Er denkt mit Raschbam an Pferd und Esel. Raschi nennt das Kamel.
-- **„Wer *sie* berührt“** (ba-hem, בָּהֶם): Beim Wort genommen könnten lebende Tiere gemeint sein. Ibn Esra weist das scharf ab: Gemeint ist das Aas. Auch die Septuaginta schreibt hier „ihr Aas“ (τῶν θνησιμαίων αὐτῶν).
+- **„Wer *sie* berührt“** (ba-hem, בָּהֶם): Beim Wort genommen könnten lebende Tiere gemeint sein. Ibn Esra weist das scharf ab: Gemeint ist das Aas. Zur Septuaginta siehe unten.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **Wer „sie“ berührt oder wer „ihr Aas“ berührt?**
+  - *Lesarten:* „Wer *sie* berührt“ (בהם) hat der hebräische Text, ebenso eine Rolle aus Qumran (2Q5) und die Rolle von Masada (Mas1b). „Wer *ihr Aas* berührt“ haben die Septuaginta (τῶν θνησιμαίων αὐτῶν) und nach Milgrom sechs hebräische Handschriften.
+  - *Wie kam es dazu?* „Ihr Aas“ steht in den Versen 24 und 27. Die Angleichung beseitigt zugleich ein Missverständnis: Mit „sie“ könnten auch lebende Tiere gemeint sein.
+  - *Urteil:* Milgrom bleibt beim hebräischen Text. „Sie“ weise auf „ihr Aas“ in Vers 24 zurück. In der Sache sagen dann beide Fassungen dasselbe.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Levitikus 11,27
 
@@ -476,7 +513,14 @@ Schlagworte: Passiv · Lehnwort
 - **„Wer“ oder „was ihr Aas berührt“?** (nogea, נֹגֵעַ) Das Partizip hat keinen Artikel und kein Nomen bei sich. Luzzatto denkt an den Menschen, der im Wasser steht. Ibn Esra denkt an das *Wasser* selbst, das am Aas liegt.
 - **Übersetzungen:** „*Wer* berührt“: Hoffmann, Buber-Rosenzweig, NJPS. „*Was* berührt“: Hirsch.
 
-Schlagworte: Satzbau · Übersetzungsfrage
+**Für Profis**
+
+- **Zwei Arten von Wasser oder drei?**
+  - *Lesarten:* „Quelle und Zisterne, Ansammlung von Wasser“: Ohne „und“ steht das im hebräischen Text, beim Samaritaner und in der Rolle von Masada (Mas1b). Die Septuaginta sagt „*und* Ansammlung von Wasser“ (καὶ συναγωγῆς ὕδατος).
+  - *Wie kam es dazu?* Eine Reihe aus drei Gliedern, bei der vor dem letzten das „und“ fehlt, wirkt unfertig. Mit einem kleinen Wort ist sie glatt.
+  - *Urteil:* Milgrom widerspricht der Septuaginta. Das fehlende „und“ zeige, dass kein drittes Glied gemeint ist. Der Ausdruck erklärt, was für eine Zisterne gemeint ist, denn *bor* kann auch eine trockene Grube sein. Als drittes Glied versteht ihn nach Milgrom auch Saadja, und Ibn Esra nennt es als zweite Möglichkeit.
+
+Schlagworte: Satzbau · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 11,37
 
@@ -520,6 +564,15 @@ Schlagworte: Passiv
 
 - **„Wer isst“ und „wer trägt“** (ha-ochel, הָאֹכֵל; ha-nosse, הַנֹּשֵׂא): Beide bekommen dieselbe Folge, Wort für Wort. Ibn Esra erklärt es mit einem Bild: Beide *tragen* das Aas, der eine außen, der andere innen. Nach Raschi nennt „wer isst“ nur das Maß: so viel, wie man beim Essen auf einmal nimmt, die Größe einer Olive. Raschbam sagt zum einfachen Wortsinn: Schon das Essen macht unrein, auch wenn die Hände nichts berührt haben.
 
+**Für Profis**
+
+- **Ein halber Vers verschwindet**
+  - *Lesarten:* Der hebräische Text spricht erst vom Essen, dann vom Tragen. In der Peschitta fehlt die ganze erste Hälfte über das Essen. Die Rolle von Masada (Mas1b) hat beide Hälften.
+  - *Wie kam es dazu?* Beide Hälften enden mit denselben Worten: „er wasche seine Kleider und sei unrein bis zum Abend“ (יכבס בגדיו וטמא עד הערב). Das Auge springt vom ersten Ende zum zweiten (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* So erklärt der Apparat von Safran die Lücke. Es geht dann nicht um eine andere Vorschrift, sondern um ein Versehen.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 11,41
 
 **Für Anfänger**
@@ -557,7 +610,18 @@ Schlagworte: Masora · Satzbau
 - **„Und ihr würdet unrein“** (we-nitmetem, וְנִטְמֵתֶם): Von טמא fehlt hier das Alef, das man erwartet. Ibn Esra kennt zwei Erklärungen. Entweder ist es nur nicht geschrieben. Oder es ist ein anderes Verb, wie in Ijob 18,3: „stumpf sein“ wie das Vieh. Luzzatto wählt die zweite: Wer so isst, sinkt vom Menschen zum Tier herab. HALOT, Hoffmann und Milgrom bleiben bei „unrein“. **Davon hängt ab, ob der Vers vor Unreinheit warnt oder vor einem stumpfen Herzen.**
 - **Erst die Tat, dann die Folge:** *Tittamme'u* (תִטַּמְּאוּ) ist Hitpael: *macht* euch nicht unrein. *We-nitmetem* ist Nifal: sonst *werdet* ihr unrein (Merwe S. 85). Die Septuaginta übersetzt den zweiten Satz als weiteres Verbot: „und ihr sollt nicht unrein werden“.
 
-Schlagworte: Verbstämme · Übersetzungsfrage
+**Für Profis**
+
+- **Das fehlende Alef**
+  - *Lesarten:* Der hebräische Text schreibt „ihr würdet unrein“ ohne Alef (ונטמתם). Der Samaritaner hat es nach Milgrom.
+  - *Wie kam es dazu?* Ein Alef, das man nicht mehr hört, fällt beim Schreiben leicht weg. Ohne Alef kann man das Wort aber auch von „stumpf sein“ ableiten (siehe oben).
+  - *Urteil:* Milgrom liest mit Alef „unrein“. Er stützt sich auf den Aufbau: „Verunreinigt euch nicht … und werdet unrein“ steht genau gegenüber von „heiligt euch … und seid heilig“ in Vers 44.
+- **Welches Gewimmel?**
+  - *Lesarten:* Der hebräische Text sagt nur „durch alles Gewimmel, das wimmelt“. Septuaginta (ἐπὶ τῆς γῆς) und Peschitta ergänzen „*auf der Erde*“.
+  - *Wie kam es dazu?* Die Worte stehen in den Versen 42 und 44 und können von dort kommen.
+  - *Urteil:* Milgrom ist trotzdem geneigt, sie aufzunehmen. Auch im Wasser und in der Luft gibt es Gewimmel, und davon ist einiges erlaubt (Verse 9 und 21–22). Ganz verboten ist nur das auf der Erde.
+
+Schlagworte: Verbstämme · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 11,44
 

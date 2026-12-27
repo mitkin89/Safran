@@ -19,7 +19,14 @@
 - **„Sie ist die *ola*“** (hi ha-ola, הִוא הָעֹלָה): Das klingt wie eine Erklärung des Namens. Ibn Esra: Sie heißt so, weil sie ganz *aufsteigt*. Luzzatto hört in der Wurzel das *Brennen*, wie beim Anzünden der Lampen in Numeri 8,2 (be-ha'alotecha, בְּהַעֲלֹתְךָ). **Davon hängt ab, ob der Name die Richtung nach oben meint oder die Flamme.**
 - **„In ihm“ oder „währenddessen“?** (tukad bo, תּוּקַד בּוֹ) *Bo* ist männlich und passt zu „Altar“. Ibn Esra: auf ihm und nirgends sonst. Hoffmann übersetzt „während dessen“ und denkt an die Zeit.
 
-Schlagworte: Opfer · Seltene Wörter · Masora
+**Für Profis**
+
+- **Ein Punkt im letzten Buchstaben**
+  - *Lesarten:* Der masoretische Text hat das Wort ohne Punkt im He (מוקדה), und die Masora hält das ausdrücklich fest (siehe oben). Viele hebräische Handschriften setzen den Punkt (Milgrom). Dann heißt es „*ihr* Brand“. Auch die Septuaginta hat ein Fürwort: „auf ihrem Brand“ (ἐπὶ τῆς καύσεως αὐτῆς).
+  - *Wie kam es dazu?* Die Buchstaben sind gleich. Nur der kleine Punkt zeigt an, ob das He zum Wort gehört oder „ihr“ bedeutet. Nach Milgrom fehlt er im überlieferten Text öfter, auch wo man ihn erwartet, so in 13,4.
+  - *Urteil:* Milgrom liest mit dem Punkt und denkt an die Feuerstelle des *Altars*. Hoffmann sieht in der Endung ebenfalls das Fürwort, bezieht es aber auf das *Ganzopfer*.
+
+Schlagworte: Opfer · Seltene Wörter · Masora · Textvarianten
 
 ## Levitikus 6,3
 
@@ -34,7 +41,14 @@ Schlagworte: Opfer · Seltene Wörter · Masora
 - **Warum „middo“?** (middo, מִדּוֹ) *Mad* ist ein seltenes Wort für ein Gewand. Es gehört zu „messen“ (מדד). Raschi hört das heraus: nach seinem Maß, also passend. Ibn Esra nennt es schlicht ein Hemd und berichtet die Deutung der Weisen.
 - **„Die Asche, die das Feuer das Opfer frisst“** (ha-deschen ascher tochal ha-esch et ha-ola, הַדֶּשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת־הָעֹלָה): Wörtlich klingt es, als fresse das Feuer die Asche. „Fressen“ hat hier zwei Objekte: Das Feuer verzehrt das Opfer *zu* Asche (HALOT). Luzzatto umschreibt es genauso. Hirsch, Hoffmann und die NJPS ergänzen „zu welcher“.
 
-Schlagworte: Kleidung · Satzbau
+**Für Profis**
+
+- **Ein Gewand oder mehrere?**
+  - *Lesarten:* „*Sein* Gewand“ (מדו) hat der hebräische Text. „*Die Gewänder* von Leinen“ (מדי) hat der Samaritaner. Milgrom nennt dafür auch die Targume. Die Septuaginta hat die Einzahl, aber ohne „sein“: „ein leinenes Hemd“ (χιτῶνα λινοῦν).
+  - *Wie kam es dazu?* Waw und Jod sehen sich sehr ähnlich. Ein etwas längerer Strich macht aus „Gewänder von“ „sein Gewand“.
+  - *Urteil:* Umstritten. Milgrom folgt dem Samaritaner. Damit lösen sich für ihn zwei Schwierigkeiten: der harte Satzbau (siehe oben) und die Sache, denn ein Priester trug mehrere Kleidungsstücke. Hoffmann bleibt beim hebräischen Text. Das *-o* ist für ihn kein „sein“, sondern ein Bindevokal: einfach „Gewand von Leinen“. So übersetze auch die Septuaginta.
+
+Schlagworte: Kleidung · Satzbau · Textvarianten
 
 ## Levitikus 6,4
 
@@ -96,7 +110,14 @@ Schlagworte: Wortwiederholung
 - **„Von ihm“, obwohl „mincha“ weiblich ist** (mimmennu, מִמֶּנּוּ): Man erwartet „von *ihr*“ (*mimmenna*). Die Masora warnt davor, das zu „verbessern“: Die Vermutung liegt nahe, ist aber falsch (München, Cod. hebr. 2). Gemeint ist wohl das Opfer als Ganzes.
 - **„Davon, vom Mehl“** (mimmennu … mi-solet, מִמֶּנּוּ … מִסֹּלֶת): Erst steht das Fürwort, dann folgt die Sache mit derselben Präposition: „von ihm, *nämlich* vom Mehl“ (Joüon S. 509).
 
-Schlagworte: Masora · Geschlecht der Wörter
+**Für Profis**
+
+- **Eine Verbesserung, vor der die Masora warnt**
+  - *Lesarten:* „Von *ihm*“ (ממנו) hat der hebräische Text, ebenso die Septuaginta (ἀπ’ αὐτοῦ). „Von *ihr*“ (ממנה) hat der Samaritaner.
+  - *Wie kam es dazu?* *Mincha* ist weiblich, und in Vers 9 heißt es richtig „von ihr“ (ממנה). Der Samaritaner hat die Form, die man nach der Grammatik erwartet.
+  - *Urteil:* Die Masora selbst entscheidet: Man möchte hier „von ihr“ vermuten, aber das ist ein Irrtum (siehe oben). Der Samaritaner zeigt, dass die Warnung einen Grund hatte.
+
+Schlagworte: Masora · Geschlecht der Wörter · Textvarianten
 
 ## Levitikus 6,9
 
@@ -124,7 +145,14 @@ Schlagworte: Satzbau · Wortwiederholung
 - **Wohin gehört „ihr Anteil“?** (chelkam, חֶלְקָם) Die Akzente setzen die Pause *davor*: Erst das Verbot, nicht gesäuert zu backen. Dann neu: „*Ihr Anteil* ist es, den ich gab.“ So lesen auch Hirsch, Hoffmann, Buber-Rosenzweig und die NJPS. Raschi zieht das Wort zum ersten Satz: „Nicht gesäuert gebacken werde *ihr Anteil*“. Er lernt daraus, dass das Verbot auch für den Rest der Priester gilt, nicht nur für den Teil auf dem Altar. **Davon hängt ab, ob „ihr Anteil“ das Geschenk nennt oder das, was nicht gesäuert werden darf.**
 - **Plötzlich „ich“** (natati … me-ischai, נָתַתִּי … מֵאִשָּׁי): „*Ich* habe es gegeben von *meinen* Feueropfern“. Sonst heißt es „die Feueropfer des EWIGEN“, so gleich in Vers 11. Hier spricht Gott selbst als der, der von seinem Tisch abgibt. Die Septuaginta bleibt bei der gewohnten Formel.
 
-Schlagworte: Satzbau · Übersetzungsfrage
+**Für Profis**
+
+- **Spricht hier Gott selbst?**
+  - *Lesarten:* „Von *meinen* Feueropfern“ (מאשי) hat der hebräische Text. „Von den Feueropfern *des EWIGEN*“ haben der Samaritaner (מאשי יהוה) und die Septuaginta (ἀπὸ τῶν καρπωμάτων κυρίου).
+  - *Wie kam es dazu?* Ohne Vokale sehen „meine Feueropfer“ und „die Feueropfer von …“ gleich aus. Mit dem Gottesnamen dahinter wird daraus die gewohnte Wendung, die auch in Vers 11 steht. Der Satz passt dann aber nicht mehr glatt zu „*ich* habe gegeben“, das beide Zeugen behalten.
+  - *Urteil:* Milgrom bleibt bei „meinen“ und hält die Ich-Form für Absicht. Sie begründet, warum der Anteil der Priester nicht gesäuert werden darf: Er kommt von Gott und gehörte eigentlich auf den Altar.
+
+Schlagworte: Satzbau · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 6,11
 
@@ -175,7 +203,14 @@ Schlagworte: Passiv · Zeitangabe
 - **Übersetzungen:** „Vielfältig gebacken“: Hirsch. *Halb gebacken*: Hoffmann, Buber-Rosenzweig („Halbback“). *Gebacken*: NJPS.
 - **„Du“** (tewi'enna … takriw, תְּבִיאֶנָּה … תַּקְרִיב): „*Du* bringst es“. Angeredet ist Aharon (Ibn Esra).
 
-Schlagworte: Seltene Wörter · Speisen
+**Für Profis**
+
+- **Auch die Griechen waren sich nicht einig**
+  - *Lesarten:* Der hebräische Text hat *tufine* (תפיני). Die Septuaginta sagt „gerollt, gewunden“ (ἑλικτά), in anderen Handschriften „zerstoßen“ (ἐρικτά). Die Peschitta hat „brich es in Stücke“.
+  - *Wie kam es dazu?* Die beiden griechischen Wörter unterscheiden sich nur in einem Buchstaben, Lambda oder Rho. „Zerstoßen“ passt zu den „Brocken“, die im Vers folgen. Beim hebräischen Wort half den Übersetzern keine zweite Stelle.
+  - *Urteil:* Offen. Milgrom hält die Bedeutung für so unsicher, dass er das Wort unübersetzt lässt. Hoffmann folgt den Weisen: „halb gebacken“. Für ihn zählt, dass schon Josephus es so verstand, der den Tempel noch kannte.
+
+Schlagworte: Seltene Wörter · Speisen · Textvarianten
 
 ## Levitikus 6,15
 
@@ -239,7 +274,14 @@ Schlagworte: Opfer · Wortbedeutung
 - **Übersetzungen:** „Das, worauf es spritzt“: Hirsch, Hoffmann, ähnlich Buber-Rosenzweig. *Die bespritzte Stelle*: NJPS.
 - **„Alles, was berührt“** (kol ascher jigga, כֹּל אֲשֶׁר־יִגַּע): Siehe Vers 11.
 
-Schlagworte: Verbstämme · Geschlecht der Wörter
+**Für Profis**
+
+- **Das ganze Kleid oder nur der Fleck?**
+  - *Lesarten:* Der hebräische Text sagt „worauf es spritzt, auf *sie*, sollst *du* waschen“ (עליה תכבס). Der Samaritaner sagt „auf *ihn* … soll *er* waschen“ (עליו יכבס). Die Septuaginta hat das Passiv: „es soll gewaschen werden“ (πλυθήσεται).
+  - *Wie kam es dazu?* „Kleid“ ist meist männlich. Darum stört „auf *sie*“ (siehe oben). Mit „auf ihn“ bezieht sich der Satz glatt auf das Kleid. Auch das plötzliche „du“ fällt auf: Im nächsten Vers stehen nur Passivformen.
+  - *Urteil:* Milgrom vermutet beim Samaritaner eine bewusste Glättung und behält „auf sie“. Beim Verb erwägt er mit A. Ehrlich andere Vokale zu denselben Buchstaben: „*sie* soll gewaschen werden“. Dann passen beide weiblichen Formen zusammen. Gewaschen werden nach ihm, wie nach den Weisen, nur die Blutflecken.
+
+Schlagworte: Verbstämme · Geschlecht der Wörter · Textvarianten
 
 ## Levitikus 6,21
 

@@ -17,7 +17,14 @@
 - **Wer ist „das Volk des Landes“?** (am ha-arez, עַם הָאָרֶץ) Raschi: Das Gericht urteilt, und das Volk hilft, wenn das Gericht zu schwach ist. Luzzatto denkt in Vers 4 an die Familie des Täters, denn sie wird in Vers 5 genannt. Der spätere Sinn „ungebildeter Mensch“ liegt hier noch fern.
 - **„Er gibt von seinem Samen“** (jitten mi-sar'o, יִתֵּן מִזַּרְעוֹ): „Geben“ ohne „hinüberführen“. Zu Molech und zu diesem Unterschied siehe 18,21.
 
-Schlagworte: Strafe · Wortstellung
+**Für Profis**
+
+- **„Von den Kindern“ oder „vom Haus Jisrael“?**
+  - *Lesarten:* „Von den *Kindern* Jisrael“ (מבני) hat der hebräische Text, ebenso die Septuaginta (ἀπὸ τῶν υἱῶν). „Vom *Haus* Jisrael“ (מבית) haben der Samaritaner und die Rolle 11Q1 aus Qumran.
+  - *Wie kam es dazu?* Beide Wendungen sind geläufig. „Haus Jisrael“ steht in ganz ähnlichen Sätzen in 17,3, 17,8 und 17,10. Der Sinn bleibt gleich. Die Stelle zeigt aber, dass eine Lesart des Samaritaners auch außerhalb seiner Gemeinschaft umlief.
+  - *Urteil:* Hoffmann erklärt „Haus“ als Änderung nach 17,3. Milgrom zieht „Kinder“ vor, weil es im selben Kapitel vorkommt und auch sonst häufiger ist.
+
+Schlagworte: Strafe · Wortstellung · Textvarianten
 
 ## Levitikus 20,3
 
@@ -79,9 +86,16 @@ Schlagworte: Bildsprache
 **Für Fortgeschrittene**
 
 - **„Heiligt euch und seid heilig“** (we-hitkaddischtem wi-hejitem, וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם): Zwei Schritte oder Tun und Ergebnis? Hirsch und Hoffmann verbinden sie: Heiligt euch, *dann* werdet ihr heilig. Hoffmann erwägt auch: Das erste meint die einzelne Tat, das zweite das Ganze, das daraus entsteht.
-- **„Denn ich bin der EWIGE“** (ki ani jhwh, כִּי אֲנִי יְהוָה): Anders als in 19,2 fehlt „heilig“ in der Begründung. Der samaritanische Text und die Septuaginta ergänzen es.
+- **„Denn ich bin der EWIGE“** (ki ani jhwh, כִּי אֲנִי יְהוָה): Anders als in 19,2 fehlt „heilig“ in der Begründung. Zu anderen Lesarten siehe unten.
 
-Schlagworte: Heiligkeit
+**Für Profis**
+
+- **Wo ist „heiligt euch“ geblieben?**
+  - *Lesarten:* Der hebräische Text hat zwei Aufforderungen: „Heiligt euch und seid heilig“ (והתקדשתם והייתם קדשים). Beim Samaritaner und in der Septuaginta fehlt die erste. Beide beginnen mit „und seid heilig“ (καὶ ἔσεσθε ἅγιοι). Dafür haben beide in der Begründung ein Wort mehr: „denn *heilig* bin ich“ (קדוש, ἅγιος).
+  - *Wie kam es dazu?* Beide Verben beginnen mit „und“ und enden gleich (-תם). Da kann das Auge vom ersten zum zweiten springen. Das zusätzliche „heilig“ entspricht 11,44 und 19,2.
+  - *Urteil:* Zu „heiligt euch“: Offen. Zum fehlenden „heilig“ sagt Milgrom, „denn ich bin der EWIGE, euer Gott“ umschreibe wohl nur den Satz aus 11,44, wenn es nicht zu Vers 8 überleitet. Er bleibt also beim hebräischen Text.
+
+Schlagworte: Heiligkeit · Textvarianten
 
 ## Levitikus 20,8
 
@@ -202,7 +216,14 @@ Schlagworte: Masora · Infinitiv
 - **Übersetzungen:** *Schande*: Targum Onkelos, Hoffmann („Schimpfliches“), NJPS. *Verkehrte Güte*: Hirsch („sündhafte Hingebung“), Buber-Rosenzweig („Unholdschaft“).
 - **„*Er* trägt seine Schuld“** (awono jissa, עֲוֺנוֹ יִשָּׂא): Vorher traf es beide, „*sie* werden ausgerottet“. Am Ende steht die Einzahl. Ibn Esra denkt an einen zweiten Fall: Er hat sie gezwungen. Dann trägt er die Schuld allein.
 
-Schlagworte: Gleich klingende Wörter · Übersetzungsfrage
+**Für Profis**
+
+- **Trägt *er* die Schuld oder tragen sie beide?**
+  - *Lesarten:* „*Er* trägt seine Schuld“ (עונו ישא) haben der hebräische Text und der Samaritaner. „*Sie* tragen“ haben die Septuaginta (κομιοῦνται) und die Peschitta.
+  - *Wie kam es dazu?* Kurz davor heißt es von beiden: „*Sie* werden ausgerottet“. Auch in Vers 19 steht die Mehrzahl. Die Übersetzer gleichen die Einzahl wohl daran an.
+  - *Urteil:* Offen. Milgrom nennt die Einzahl rätselhaft, denn beide sind schuldig. In Vers 10 haben Septuaginta und Peschitta ebenfalls eine Mehrzahl („sie sollen getötet werden“). Dort verwirft er sie als Angleichung. Ibn Esras Erklärung der Einzahl steht oben.
+
+Schlagworte: Gleich klingende Wörter · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 20,18
 
@@ -228,7 +249,14 @@ Schlagworte: Masora · Bildsprache
 - **Plötzlich „du“** (lo tegalle, לֹא תְגַלֵּה): Nur dieser Vers der Reihe ist ein Verbot wie in Kapitel 18. Danach springt er zu „er“: „denn sein Fleisch *hat er* entblößt“. Ibn Esra füllt die Lücke: Ich habe es dir schon verboten, und wer es tut, hat sein Fleisch entblößt. Raschi findet in der Wiederholung eine Ergänzung: Sie gilt der Schwester vom selben Vater und der von derselben Mutter. Luzzatto gibt zu, dass der Wechsel schwer zu erklären ist.
 - **Welche Strafe?** (awonam jissa'u, עֲוֺנָם יִשָּׂאוּ) „Sie tragen ihre Schuld“ sagt es nicht. Luzzatto vermutet: dieselbe wie in Vers 20, kinderlos sterben.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **Welche Tante steht zuerst?**
+  - *Lesarten:* Im hebräischen Text steht die Schwester der *Mutter* vorn. Beim Samaritaner, in der Septuaginta (ἀδελφῆς πατρός σου καὶ ἀδελφῆς μητρός σου) und nach Hoffmann auch in der Peschitta steht die Schwester des *Vaters* vorn.
+  - *Wie kam es dazu?* In 18,12–13 kommt zuerst die Schwester des Vaters. Die Zeugen stellen dieselbe Folge her. Ähnlich ging es „Mutter und Vater“ in 19,3.
+  - *Urteil:* Hoffmann sieht darin eine Vereinheitlichung. Die Folge des hebräischen Textes habe einen Sinn: Die Verbindung mit der Schwester der Mutter sei ebenso strafbar wie die andere. Ähnlich erwägt es Milgrom.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Levitikus 20,20
 
@@ -277,9 +305,16 @@ Schlagworte: Wortbedeutung · Bezug
 **Für Fortgeschrittene**
 
 - **Ekel bei Gott** (wa-akuz, וָאָקֻץ): In Numeri 21,5 ekelt sich das Volk mit diesem Verb vor dem Brot. Raschi hört das Bild vom Essen auch hier. Es passt zum Land, das „ausspeit“. Ibn Esra betont, dass es eine Bildrede ist. Targum Onkelos vermeidet das Gefühl: „mein Wort hielt sie fern“.
-- **„Das Volk“ oder „die Völker“?** (ha-goj, הַגּוֹי) Im Text steht die Einzahl, danach „*sie* taten“. Das Volk gilt als eine Gruppe von vielen. Septuaginta, Peschitta und der samaritanische Text haben gleich die Mehrzahl, ebenso übersetzt Hoffmann.
+- **„Das Volk“ oder „die Völker“?** (ha-goj, הַגּוֹי) Im Text steht die Einzahl, danach „*sie* taten“. Das Volk gilt als eine Gruppe von vielen. Hoffmann übersetzt mit der Mehrzahl. Zu den alten Zeugen siehe unten.
 
-Schlagworte: Bild von Gott
+**Für Profis**
+
+- **„Das Volk“ oder „die Völker“?**
+  - *Lesarten:* Der hebräische Text hat die Einzahl (הגוי). Die Mehrzahl haben der Samaritaner (הגוים), die Septuaginta (τῶν ἐθνῶν), die Peschitta und eine einzelne hebräische Handschrift.
+  - *Wie kam es dazu?* Es geht um einen einzigen Buchstaben am Ende. In 18,24 steht fast derselbe Satz mit „Völker“, in 18,28 steht die Einzahl. Beides konnte also nachwirken.
+  - *Urteil:* Umstritten. Milgrom entscheidet sich für die Mehrzahl: Danach heißt es „*sie* taten“ und „vor *ihnen*“, und 18,24 stützt es. Hoffmann erklärt die Einzahl als Sammelwort wie in 18,28.
+
+Schlagworte: Bild von Gott · Textvarianten
 
 ## Levitikus 20,24
 
@@ -309,7 +344,14 @@ Schlagworte: Leitwort · Wortstellung
 - **„Macht eure Seelen nicht zum Abscheu“** (lo teschakkezu et nafschotechem, לֹא־תְשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם): Dieselbe Wendung wie in 11,43. *Nefesch* ist die ganze Person, „euch selbst“ (Alter, Hoffmann). Milgrom denkt an die „Kehle“, durch die das Essen geht.
 - **Reihenfolge** (ha-tame la-tahor, הַטָּמֵא לַטָּהֹר): Beim Vieh steht erst „rein“, bei den Vögeln erst „unrein“. Dazu passt, was Ibn Esra bemerkt: Beim Vieh nennt die Tora die reinen Arten mit Namen, bei den Vögeln die unreinen.
 
-Schlagworte: Rein und unrein · Verbstamm
+**Für Profis**
+
+- **„Für unrein zu *erklären*“ oder „als *Unreinheit*“?**
+  - *Lesarten:* Der hebräische Text hat ein Verb: „die ich euch geschieden habe, *um sie für unrein zu erklären*“ (לטמא). Der Samaritaner hat einen Buchstaben mehr (לטמאה). So lesen nach Milgrom auch die Septuaginta („in Unreinheit“, ἐν ἀκαθαρσίᾳ) und die Peschitta ein Nomen: „*als Unreinheit*“.
+  - *Wie kam es dazu?* Am Wortende steht ein He mehr oder weniger. Das genügt, um aus dem Verb ein Nomen zu machen.
+  - *Urteil:* Milgrom bleibt beim Verb. Es ist in diesem Sinn gut belegt (siehe 13,3), und an ihm hängt der Gedanke des Verses: Gott hat die Tiere geschieden, aber Jisrael soll diese Scheidung selbst täglich vollziehen.
+
+Schlagworte: Rein und unrein · Verbstamm · Textvarianten
 
 ## Levitikus 20,26
 

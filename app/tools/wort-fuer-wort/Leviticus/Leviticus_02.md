@@ -92,9 +92,20 @@ Schlagworte: Infinitiv · Verbformen
 **Für Fortgeschrittene**
 
 - **Wer ist „er“?** (we-heweta … we-hikriwah, וְהֵבֵאתָ … וְהִקְרִיבָהּ) Der Satz beginnt mit „du bringst“ und geht mit „er“ weiter. Raschi verteilt: Der *Eigentümer* bringt es zum Priester, der *Priester* reicht es an den Altar.
-- **„Das gemacht wird“** (jeasse, יֵעָשֶׂה): Nifal, männlich, obwohl *mincha* weiblich ist. Hoffmann versteht es unpersönlich: „was man daraus macht“. Luzzatto erwägt eine andere Aussprache, *jaasse* (יַעֲשֶׂה): „der es macht“. Dann wäre der, der es zum Priester bringt, schon genannt. Auch die Septuaginta sagt „er macht“ (ποιῇ).
+- **„Das gemacht wird“** (jeasse, יֵעָשֶׂה): Nifal, männlich, obwohl *mincha* weiblich ist. Hoffmann versteht es unpersönlich: „was man daraus macht“. Luzzatto erwägt eine andere Aussprache, *jaasse* (יַעֲשֶׂה): „der es macht“. Dann wäre der, der es zum Priester bringt, schon genannt. So liest auch die Septuaginta (siehe unten).
 
-Schlagworte: Subjekt · Personenwechsel
+**Für Profis**
+
+- **„Du bringst“ oder „er bringt“?**
+  - *Lesarten:* Der hebräische Text hat „*du* bringst“ (והבאת). „*Er* bringt“ haben 4QLevᵇ (והביא) und die Septuaginta (προσοίσει).
+  - *Wie kam es dazu?* Das nächste Wort ist das Objektzeichen *et* (את). Schreibt man es aus Versehen doppelt, endet das Verb davor auf dieselben Buchstaben: Aus „er bringt“ wird fast von selbst „du bringst“. So erklärt Milgrom den hebräischen Text.
+  - *Urteil:* Milgrom sieht den Vorteil von „er“: Es passt zu „*er* bringt es hin“ später im Vers. Ganz glatt wird es auch so nicht. Die Verse 4 bis 7 sagen „du“, und der Wechsel zu „er“ bleibt dann unerklärt.
+- **„Das gemacht wird“ oder „das er macht“?**
+  - *Lesarten:* Dieselben Buchstaben (יעשה) lassen sich auf zwei Arten lesen. Der hebräische Text hat das Passiv, die Septuaginta das Aktiv: „das er macht“ (ποιῇ).
+  - *Wie kam es dazu?* Im Aktiv verschwindet der Anstoß, dass das Verb männlich ist und *mincha* weiblich.
+  - *Urteil:* Milgrom warnt: Die Septuaginta könnte hier geglättet haben. Hoffmann bleibt beim Passiv ohne bestimmtes Subjekt.
+
+Schlagworte: Subjekt · Personenwechsel · Textvarianten
 
 ## Levitikus 2,9
 
@@ -125,7 +136,14 @@ Schlagworte: Subjekt · Personenwechsel
 - **„Aller Sauerteig … nicht“** (chol seor … lo, כָל־שְׂאֹר … לֹא): „Alles nicht“ bedeutet im Hebräischen „gar kein“.
 - **„Ihr dürft davon nicht in Rauch aufgehen lassen“** (lo taktiru mimmennu, לֹא־תַקְטִירוּ מִמֶּנּוּ): Der Vers begründet ein engeres Verbot mit einem weiteren. Das Speiseopfer wird nicht gesäuert, *denn* auf dem Altar darf überhaupt nichts davon brennen. **Verboten ist also das Verbrennen, nicht jede Gabe.** Vers 12 zieht daraus die Folge.
 
-Schlagworte: Verneinung · Wortbedeutung
+**Für Profis**
+
+- **„Nicht verbrennen“ oder „nicht darbringen“?**
+  - *Lesarten:* Der hebräische Text verbietet, Sauerteig und Honig „in Rauch aufgehen zu lassen“ (תקטירו). Der Samaritaner hat „ihr sollt nicht *darbringen*“ (תקריבו), ähnlich die Septuaginta (οὐ προσοίσετε).
+  - *Wie kam es dazu?* Die beiden Wörter sind gleich lang und beginnen und enden gleich. „Ihr bringt dar“ steht schon am Anfang des Verses und wieder in Vers 12. Vielleicht wirkte das nach.
+  - *Urteil:* Offen. Der Unterschied ist aber wichtig: Vers 12 erlaubt, beides als Erstlingsgabe *darzubringen*. Hoffmann stützt sich auf das genaue Verb: Beim Honig ist nur das Verbrennen verboten. Den Rest des Speiseopfers dürfen die Priester mit Honig essen.
+
+Schlagworte: Verneinung · Wortbedeutung · Textvarianten
 
 ## Levitikus 2,12
 
@@ -170,7 +188,14 @@ Schlagworte: Bund · Status constructus
 - **Nicht *geresch*, sondern *geres*** (geres, גֶּרֶשׂ): Die Masora notiert neben dieser Stelle „*geresch* der Monde“ aus Deuteronomium 33,14 (Vatikan, hebr. Hs. 14). Dort haben dieselben Buchstaben ein Schin und eine andere Bedeutung.
 - **„Wenn“ oder „sobald“?** (we-im, וְאִם) *Im* heißt gewöhnlich „falls“. Dann wäre die Gabe freiwillig, so Ibn Esra und Luzzatto. Raschi versteht „wenn die Zeit kommt“, wie in Numeri 36,4. Er sieht hier den *Omer*, die Pflichtgabe des Volkes von der ersten Gerste (23,10). Auch Raschbam denkt an den Omer. **Davon hängt ab, ob ein Einzelner etwas schenken darf oder das Volk etwas bringen muss.**
 
-Schlagworte: Seltene Wörter · Bedingungssätze · Masora
+**Für Profis**
+
+- **„Falls“ oder „wenn“?**
+  - *Lesarten:* Der hebräische Text beginnt mit *im* (ואם). In 4QLevᵇ steht *ki* (וכי), wie in den Versen 1 und 4.
+  - *Wie kam es dazu?* *Ki* kann „wenn“ und „sobald“ heißen, *im* klingt eher nach „falls“. Vielleicht hat ein Schreiber nach den Versen 1 und 4 angeglichen.
+  - *Urteil:* Offen. Milgrom hätte an dieser Stelle selbst eher *ki* erwartet. Hoffmann hält *im* für schwierig, weil er hier eine Pflichtgabe sieht.
+
+Schlagworte: Seltene Wörter · Bedingungssätze · Masora · Textvarianten
 
 ## Levitikus 2,15
 

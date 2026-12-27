@@ -34,6 +34,15 @@ Schlagworte: Opfer · Wortbedeutung
 
 - **Artikel ohne Punkt** (ha-mechasse, הַמְכַסֶּה): Nach dem Artikel erwartet man einen Punkt im Mem, der es verdoppelt. Vor *me-* mit flüchtigem Vokal fällt er oft weg (Joüon S. 103). In Genesis 18,17 sieht das Wort genauso aus. Dort ist *ha-* aber das Fragewort: „Soll ich verbergen?“ (Joüon S. 308).
 
+**Für Profis**
+
+- **Wer bringt das Fett?**
+  - *Lesarten:* Der hebräische Text hat die Einzahl: „*er* bringt dar“ (והקריב), ebenso eine Rolle aus Qumran (4Q26a). Die Septuaginta hat die Mehrzahl: „*sie* bringen“ (προσάξουσιν). In Vers 14 steht bei ihr statt „darbringen“ ein Wort, das sie auch für das Verbrennen auf dem Altar gebraucht (ἀνοίσει).
+  - *Wie kam es dazu?* Am Ende von Vers 2 handeln die Priester. Der Übersetzer ließ sie einfach weiterhandeln.
+  - *Urteil:* Milgrom hält das für klar falsch. Er verweist auf 7,30: Wer das Friedensopfer bringt, trägt das Fett mit *eigenen Händen* herbei. Erst danach übernimmt der Priester.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 3,4
 
 **Für Anfänger**
@@ -60,6 +69,15 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 - **„Auf“, „neben“ oder „zusätzlich zu“?** (al ha-ola, עַל־הָעֹלָה) Wieder geht es um *al*. Welches Ganzopfer liegt schon auf dem Holz? Raschi versteht das tägliche Morgenopfer. „*Außer* dem Ganzopfer“ heißt für ihn: Dieses kommt zuerst, das Fett kommt danach dazu.
 - **Übersetzungen:** „*Auf*“ oder „*über*“: Hirsch, Buber-Rosenzweig. „*Neben*“: Hoffmann. „*Mit*“: NJPS.
+
+**Für Profis**
+
+- **Sprang das Auge des Schreibers?**
+  - *Lesarten:* Der Samaritaner und die Septuaginta haben nach „auf dem Feuer“ noch „das auf dem Altar ist“ (אשר על המזבח, ἐπὶ τοῦ θυσιαστηρίου). Im hebräischen Text fehlt das.
+  - *Wie kam es dazu?* Zwei Erklärungen stehen sich gegenüber. Entweder wurde nach 1,8 und 1,12 ergänzt. Oder die Worte fielen aus: Sie beginnen mit *ascher* (אשר), und das nächste Wort ist *ische* (אשה). Beide fangen mit denselben zwei Buchstaben an, und das Auge springt leicht vom einen zum anderen (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Milgrom hält den Zusatz für überflüssig, denn der Altar ist im Vers schon genannt. Den Augensprung, ein Vorschlag von D. N. Freedman, lässt er als Möglichkeit gelten.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 3,6
 
@@ -92,6 +110,15 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 - **„Vor dem Zelt“** (lifne ohel moed, לִפְנֵי אֹהֶל מוֹעֵד): In Vers 2 stand „am *Eingang* des Zeltes“. Die Weisen achten auf den Wechsel. „Vor dem Zelt“ ist weiter gefasst und schließt die Seiten des Vorhofs ein (Hoffmann).
 
+**Für Profis**
+
+- **„Vor dem Zelt“ oder „am Eingang“?**
+  - *Lesarten:* Der hebräische Text hat „*vor* dem Zelt“ (לפני אהל מועד). Die Septuaginta sagt „*am Eingang* des Zeltes“ (παρὰ τὰς θύρας). Die Peschitta hat beides: „vor *dem EWIGEN am Eingang* des Zeltes“. In Vers 13 steht diese lange Form auch in der Septuaginta.
+  - *Wie kam es dazu?* „Vor dem Zelt“ meint sonst den Platz *außerhalb* des heiligen Bezirks, so in Numeri 3,38. Geschlachtet wird aber im Vorhof. Diesen Anstoß beseitigen beide Übersetzungen mit bekannten Formeln.
+  - *Urteil:* Milgrom gibt der langen Form der Peschitta den Vorzug vor der Septuaginta. Bei derselben Frage in 4,14 hält er den hebräischen Text aber für vertretbar. Hoffmann bleibt bei ihm und erklärt ihn (siehe oben).
+
+Schlagworte: Textvarianten
+
 ## Levitikus 3,9
 
 **Für Anfänger**
@@ -105,7 +132,14 @@ Schlagworte: Opfer · Übersetzungsfrage
 - **„Dicht am Steißbein“** (le-ummat he-aze, לְעֻמַּת הֶעָצֶה): *Aze* steht nur hier. HALOT vergleicht ein arabisches Wort für das Steißbein des Schafes, an dem der Fettschwanz hängt. Luzzatto hört *ez*, „Baum“, weil vom Rückgrat gleichsam Äste ausgehen. Raschi hört *eza*, „Rat“, und denkt an die „ratenden“ Nieren. *Le-ummat* heißt „nahe bei, entlang“.
 - **Übersetzungen:** *Rückgrat*: Hirsch, Hoffmann, NJPS. „*Steißbein*“: Buber-Rosenzweig.
 
-Schlagworte: Seltene Wörter · Satzbau
+**Für Profis**
+
+- **„Sein Fett, der Fettschwanz“ oder „sein Fett *und* der Fettschwanz“?**
+  - *Lesarten:* Im hebräischen Text steht kein „und“ (חלבו האליה). Die Septuaginta hat es, und statt des Fettschwanzes nennt sie die Lende: „das Fett *und* die Lende“ (τὸ στέαρ καὶ τὴν ὀσφύν). Die Tempelrolle aus Qumran geht den umgekehrten Weg. Sie lässt „sein Fett“ weg. Nach Milgrom sagt sie damit klar, dass der Fettschwanz zum Fett gehört.
+  - *Wie kam es dazu?* Hier hängt an einem „und“ eine Speiseregel. Mit „und“ sind Fett und Fettschwanz zweierlei. Dann trifft das Fettverbot den Fettschwanz nicht. So verstand es auch Saadja im Streit mit den Karäern.
+  - *Urteil:* Milgrom und Hoffmann folgen Ibn Esra: Das „und“ passt nicht zur Sprache des Verses. In der Folge trennen sie sich. Für Milgrom zählt der Fettschwanz hier zum *chelew*. Hoffmann verneint das mit Ramban: „Sein Fett“ ist nur die Überschrift für alle Opferstücke.
+
+Schlagworte: Seltene Wörter · Satzbau · Textvarianten
 
 ## Levitikus 3,10
 
@@ -176,6 +210,15 @@ Schlagworte: Bild von Gott · Übersetzungsfrage
 
 - **„Alles Fett dem EWIGEN“** (kol chelew la-, כָּל־חֵלֶב לַיהוָה): Ein Satz ohne Verb. *La-* drückt das Eigentum aus: „gehört dem EWIGEN“. Hirsch und Hoffmann übersetzen „ist Gottes“, „ist des Ewigen“. Der Satz schließt die Reihe der Opfer ab und bereitet das Verbot in Vers 17 vor. Ibn Esra nennt ihn die allgemeine Regel: Weil das Fett Gott gehört, dürfen Menschen es nicht essen.
 - **„Zum wohlgefälligen Duft“** (le-reach nichoach, לְרֵיחַ נִיחֹחַ): Mit *le-*, „zu“. In den Versen 5 und 11 lautet die Formel jedes Mal etwas anders. Diese Fassung verbindet beide: „Speise“ und „Duft“.
+
+**Für Profis**
+
+- **Zweimal „dem EWIGEN“?**
+  - *Lesarten:* Der hebräische Text hat „zum wohlgefälligen Duft. Alles Fett dem EWIGEN“. Der Samaritaner (ליהוה) und die Septuaginta (τῷ κυρίῳ) haben den Namen zweimal: „zum wohlgefälligen Duft *dem EWIGEN*. Alles Fett dem EWIGEN“.
+  - *Wie kam es dazu?* Die volle Formel mit dem Namen ist die gewöhnliche, so in Vers 5 und in 1,9. Schreiber ergänzen sie leicht aus dem Gedächtnis. Die Septuaginta tut es auch in 2,12. Ähnlich steht in 3,1 „sein Opfer *dem EWIGEN*“ in der Septuaginta und in 4QLevᵇ (ליהוה). Diesen Zusatz nennt Milgrom überflüssig.
+  - *Urteil:* Milgrom weist darauf hin, dass die kurze Formel auch sonst vorkommt. Wichtig ist ihm die Pause: Sie gehört nach „Duft“. **Dann ist „alles Fett dem EWIGEN“ ein eigener Satz und schon der Anfang des Verbots in Vers 17.**
+
+Schlagworte: Textvarianten
 
 ## Levitikus 3,17
 

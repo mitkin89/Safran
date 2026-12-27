@@ -7,9 +7,16 @@
 **Für Fortgeschrittene**
 
 - **„Als sie nahe traten“** (be-korwatam, בְּקָרְבָתָם): Infinitiv Qal von „nahe sein“ (קרב) mit der Endung „ihr“. Ibn Esra erklärt die Form: Der Infinitiv hat hier eine weibliche Endung, wie in Exodus 36,2 (*le-korwa*). Vor dem Suffix wird aus ihrem He ein Taw. Ein gewöhnliches Nomen, „ihre Nähe“, sei es nicht. Ebenso steht das Wort in Exodus 40,32. Nach dem Infinitiv geht der Satz in der Erzählform weiter: „und sie starben“ (Waltke S. 562).
-- **Zeitangabe oder Grund?** (achare mot, אַחֲרֵי מוֹת) Der Vers nennt keinen Inhalt der Rede. Raschi hört in der Angabe eine Warnung, wie bei einem Arzt, der sagt: „damit du nicht stirbst wie jener“. Hirsch legt den Grund in den Satzbau: „in ihrem Nahetreten vor Gott *lag es*“. Targum Onkelos, Septuaginta und Peschitta ergänzen das „fremde Feuer“ aus 10,1.
+- **Zeitangabe oder Grund?** (achare mot, אַחֲרֵי מוֹת) Der Vers nennt keinen Inhalt der Rede. Raschi hört in der Angabe eine Warnung, wie bei einem Arzt, der sagt: „damit du nicht stirbst wie jener“. Hirsch legt den Grund in den Satzbau: „in ihrem Nahetreten vor Gott *lag es*“. Targum Onkelos, Septuaginta und Peschitta ergänzen das „fremde Feuer“ aus 10,1 (siehe unten).
 
-Schlagworte: Infinitiv · Satzbau
+**Für Profis**
+
+- **„Als sie nahe traten“ oder „als sie fremdes Feuer darbrachten“?**
+  - *Lesarten:* Der hebräische Text nennt nur das Nahetreten (בקרבתם). Vom „fremden Feuer“ (πῦρ ἀλλότριον) sprechen die Septuaginta, die Peschitta und Targum Onkelos.
+  - *Wie kam es dazu?* So steht es in 10,1. Fast dieselben Worte wie die Übersetzungen hat Numeri 3,4 und 26,61: „als sie fremdes Feuer darbrachten“ (בהקרבם אש זרה). Auf Hebräisch liegen „nahe treten“ und „darbringen“ dicht beieinander, denn beides kommt von קרב.
+  - *Urteil:* Milgrom findet die Lesart der Übersetzungen glatter: „Darbringen“ passt besser zu „vor dem EWIGEN“ (lifne), während nach „nahe treten“ meist „zu“ (el) steht. In seiner Übersetzung bleibt er trotzdem beim hebräischen Text. Das „vor“ erklärt er als Scheu: Man sagt nicht, dass jemand Gott selbst berührt.
+
+Schlagworte: Infinitiv · Satzbau · Textvarianten
 
 ## Levitikus 16,2
 
@@ -52,7 +59,14 @@ Schlagworte: Verneinung · Übersetzungsfrage
 - **Übersetzungen:** „Umwinden“: Hirsch, Buber-Rosenzweig. „Aufsetzen“ oder „tragen“: Targum Onkelos, Hoffmann, NJPS.
 - **Erst baden, dann anziehen** (we-rachaz … u-lewescham, וְרָחַץ … וּלְבֵשָׁם): Der Vers nennt das Anziehen zuerst und das Bad danach. Das letzte Verb stellt die Folge klar: „und *dann erst* zieht er sie an“ (Joüon S. 360). „Sie“ steckt in der Endung -am.
 
-Schlagworte: Kleidung · Reihenfolge
+**Für Profis**
+
+- **„Seinen Leib“ oder „seinen *ganzen* Leib“?**
+  - *Lesarten:* Der hebräische Text sagt „seinen Leib“ (את בשרו). „Seinen ganzen Leib“ haben der Samaritaner (את כל בשרו) und die Septuaginta (πᾶν τὸ σῶμα αὐτοῦ).
+  - *Wie kam es dazu?* Es geht um ein einziges kurzes Wort. In 15,16 steht „ganz“ auch im hebräischen Text.
+  - *Urteil:* Milgrom lässt offen, ob „ganz“ ursprünglich ist. Gemeint sei es auf jeden Fall: Der Hohepriester badet den ganzen Körper und wäscht nicht nur, wie sonst, Hände und Füße.
+
+Schlagworte: Kleidung · Reihenfolge · Textvarianten
 
 ## Levitikus 16,5
 
@@ -103,12 +117,23 @@ Schlagworte: Sühne · Wortbedeutung
   - *Ein Ort:* Raschi versteht einen festen, harten Berg, von *as*, „stark“, und verweist auf Vers 22. Ibn Esra führt dieselbe Ableitung im Namen des Gaon an.
   - *Eine Macht der Wüste:* Ibn Esra deutet ein Geheimnis an, das man „mit dreiunddreißig“ versteht. Ramban löst es auf: 33 Verse weiter stehen die Bocksgeister (17,7). Der Bock sei aber kein Opfer an diese Macht. HALOT und Milgrom denken an einen Dämon.
   - *Ein verblasster Name:* Luzzatto hört *as* und *el*, „starker Gott“, den alten Namen eines bösen Gottes. Wer an den *einen* Gott glaubte, habe damit nur noch das Verderben bezeichnet.
-  - *Der Bock selbst:* Die Septuaginta sagt „dem Wegzuschickenden“ (τῷ ἀποπομπαίῳ). Dahinter steht wohl *es*, „Ziege“, und *asal*, „weggehen“.
+  - *Der Bock selbst:* Die Septuaginta sagt „dem Wegzuschickenden“ (τῷ ἀποπομπαίῳ). Dahinter stehen wohl zwei Wörter (siehe unten).
   - *Das Verschwinden:* Hoffmann geht von „entfernen“ aus und versteht die völlige Vernichtung.
 - **Was sagt der Satzbau?** (la-…, לַיהוָה … לַעֲזָאזֵל) „Für Asasel“ steht genau neben „für den EWIGEN“. Milgrom schließt daraus auf ein Wesen. **Davon hängt ab, ob *la-* einen Empfänger, ein Ziel oder die Bestimmung des Bocks nennt.**
 - **Übersetzungen:** Als Name belassen: Targum Onkelos, Peschitta, Hirsch, Hoffmann, NJPS. Gedeutet: Septuaginta, Buber-Rosenzweig („Räumaus“).
 
-Schlagworte: Seltene Wörter · Namen
+**Für Profis**
+
+- **Asasel oder Asas-El?**
+  - *Lesarten:* Der hebräische Text schreibt עזאזל. Die Peschitta und die Tempelrolle aus Qumran (bei Milgrom) schreiben עזזאל. Das Alef ist um eine Stelle gewandert.
+  - *Wie kam es dazu?* In der zweiten Schreibung erkennt man zwei Wörter: „stark, wild“ (עזז) und „Gott“ (אל). H. Tawil (bei Milgrom) vermutet Absicht: Man habe die Buchstaben umgestellt, um den Namen eines fremden Gottes unkenntlich zu machen.
+  - *Urteil:* Milgrom führt die Umstellung nur mit „vielleicht“ an. Am überzeugendsten findet er, dass Asasel der Name eines Dämons ist. Im Gottesdienst dieses Tages habe er aber keine Macht mehr. Er bezeichne nur noch den Ort, an den die Sünden verbannt werden.
+- **Ein Wort oder zwei?**
+  - *Lesarten:* Die Buchstaben sind gleich, die Aufteilung ist verschieden. Der hebräische Text liest einen Namen. Symmachus übersetzt „ein Bock, der weggeht“ (τράγον ἀπερχόμενον), die Vulgata „ausgesandter Bock“ (caper emissarius).
+  - *Wie kam es dazu?* Teilt man עזאזל in עז und אזל, so entsteht „Ziege“ und „weggehen“. *Asal* ist vor allem ein aramäisches Verb, kommt aber auch in Sprüche 20,14 und Ijob 14,11 vor.
+  - *Urteil:* Milgrom folgt dieser Teilung nicht. Im Vers steht „für Asasel“ genau parallel zu „für den EWIGEN“. Das spricht nach ihm für einen Namen.
+
+Schlagworte: Seltene Wörter · Namen · Textvarianten
 
 ## Levitikus 16,9
 
@@ -134,7 +159,14 @@ Schlagworte: Seltene Wörter · Namen
 - **„Für ihn“, „über ihm“ oder „durch ihn“?** (le-chapper alaw, לְכַפֵּר עָלָיו) Bei Menschen heißt *kipper al* „Sühne schaffen *für*“. Der Bock braucht aber selbst keine Sühne. Raschi versteht das Bekenntnis *über* ihm in Vers 21. Ibn Esra liest „ihn wegzuschicken“ als Erklärung: Eben darin besteht die Sühne. Dazu passt, dass die zwei Infinitive ohne „und“ nebeneinander stehen.
 - **Übersetzungen:** „*Über* ihm“, „*auf* ihm“: Hirsch, Hoffmann, Buber-Rosenzweig. „*Mit* ihm“: NJPS.
 
-Schlagworte: Passiv · Sühne
+**Für Profis**
+
+- **„Er wird hingestellt“ oder „er stellt hin“?**
+  - *Lesarten:* Der hebräische Text hat das Passiv (יעמד, *jo'omad*). Der Samaritaner schreibt ein Jod mehr (יעמיד, *ja'amid*): „er stellt hin“. So übersetzt auch die Septuaginta (στήσει).
+  - *Wie kam es dazu?* Ohne Vokale kann יעמד beides bedeuten. Das Aktiv passt zu Vers 7, wo Aharon die Böcke hinstellt.
+  - *Urteil:* Milgrom übersetzt das Passiv. Er hält aber für möglich, dass ursprünglich das Aktiv dastand. Dann müsste vor „der Bock“ das Objektzeichen את gestanden haben. Es könnte ausgefallen sein, denn das letzte Wort von Vers 9, חטאת, endet auf dieselben zwei Buchstaben (so M. Paran, bei Milgrom).
+
+Schlagworte: Passiv · Sühne · Textvarianten
 
 ## Levitikus 16,11
 
@@ -184,7 +216,14 @@ Schlagworte: Seltene Wörter · Präpositionen
 - **„Auf die Vorderseite“** (al pene, עַל־פְּנֵי) **und „vor“** (li-fne, לִפְנֵי): Beide Ausdrücke enthalten *panim*, „Gesicht“. Der erste nennt die Fläche, der zweite den Boden davor. „Nach Osten“ (kedma, קֵדְמָה) bestimmt die Seite: Der Eingang liegt im Osten, also trifft es die Kante, die dem Priester zugewandt ist.
 - **Wie oft oben?** (we-hissa … jasse, וְהִזָּה … יַזֶּה) „Siebenmal“ steht nur beim zweiten Verb. Raschi schließt daraus: oben einmal, unten siebenmal. Milgrom stimmt zu: Sonst wäre das zweite „er spritzt“ überflüssig. Der Vers ist über Kreuz gebaut: spritzen, Kapporet, Kapporet, spritzen (Olam ha-Tanach).
 
-Schlagworte: Zahlen · Wortstellung
+**Für Profis**
+
+- **Wohin gehört „nach Osten“?**
+  - *Lesarten:* Der hebräische Text sagt: „auf die Vorderseite der Kapporet nach Osten, *und* vor die Kapporet …“. Ein aramäisches Targum aus Qumran (4QtgLev, bei Milgrom) zieht „nach Osten“ zum zweiten Satz: „auf die Kapporet, *und* vor die Kapporet nach Osten …“.
+  - *Wie kam es dazu?* Auf Hebräisch genügt dafür, dass das kleine „und“ (ו) ein Wort früher steht: וקדמה לפני statt קדמה ולפני. Dann nennt „Osten“ nicht mehr die Kante der Kapporet, sondern den Boden davor.
+  - *Urteil:* Milgrom hält das für einen echten Unterschied im Sinn. Auf einen anderen hebräischen Text schließt er trotzdem nicht. Das Targum könne einfach auslegen und zwei Unklarheiten des Verses beseitigen.
+
+Schlagworte: Zahlen · Wortstellung · Textvarianten
 
 ## Levitikus 16,15
 
@@ -195,6 +234,15 @@ Schlagworte: Zahlen · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er tut *mit* seinem Blut“** (we-asa et damo, וְעָשָׂה אֶת־דָּמוֹ): „Machen“ steht zuerst mit *et*, „mit dem Blut verfahren“. Danach steht es mit *le-*: „wie er es *dem* Blut des Stiers tat“ (le-dam, לְדַם). Der Sinn ist gleich. „Wie er tat“ holt nach, was hier fehlt: Raschi versteht wieder einmal oben, siebenmal unten.
+
+**Für Profis**
+
+- **„Sein Blut“ oder „*von* seinem Blut“?**
+  - *Lesarten:* Im hebräischen Text bringt Aharon „sein Blut“ (את דמו) hinein. Die Septuaginta sagt „*von* seinem Blut“ (ἀπὸ τοῦ αἵματος αὐτοῦ).
+  - *Wie kam es dazu?* In Vers 14 heißt es beim Stier „vom Blut“ (מדם). Danach ist der Bock angeglichen.
+  - *Urteil:* Milgrom verwirft die griechische Lesart als Angleichung. Der hebräische Text meint nach ihm das *ganze* Blut: Im innersten Raum wird es heilig, und erst dadurch kann es in Vers 19 den Altar heiligen.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 16,16
 

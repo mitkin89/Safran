@@ -18,7 +18,14 @@
 - **„Wie in den Tagen der Nidda“** (ki-me niddat, כִּימֵי נִדַּת): *Nidda* ist die monatliche Blutung der Frau. Raschbam hört „entfernt sein“ (נדד), die Trennung vom Mann. Milgrom bezieht das „Entfernen“ zuerst auf das Blut. Luzzatto betont: Verglichen wird die *Art* der Unreinheit, nicht die Zahl der Tage. In Vers 5 sind es ja vierzehn.
 - **„Ihres Unwohlseins“** (dewotah, דְּוֺתָהּ): Infinitiv von דוה, nur hier. Verwandte Wörter bedeuten „krank“ und „matt“, so das Herz in Klagelieder 5,17.
 
-Schlagworte: Übersetzungsfrage · Wortfeld
+**Für Profis**
+
+- **„Samen bringen“ oder „schwanger werden“ in den alten Zeugen**
+  - *Lesarten:* Der hebräische Text hat den Hifil *tasria* (תזריע), „sie bringt Samen hervor“. Der Samaritaner hat kein Jod (תזרע). Milgrom liest das als Nifal *tizzara*, „sie wird schwanger“. Ebenso passiv übersetzt die Septuaginta (σπερματισθῇ).
+  - *Wie kam es dazu?* Zwischen beiden Formen steht nur ein Jod. Der Nifal ist von einer Frau auch in Numeri 5,28 gebraucht. Der Hifil steht sonst nur bei Pflanzen und klingt hier fremd.
+  - *Urteil:* Milgrom hält eine Änderung für unnötig. Am wahrscheinlichsten sei der wörtliche Sinn „Samen hervorbringen“. Viele in der Antike nahmen an, dass auch die Frau einen Samen beiträgt.
+
+Schlagworte: Übersetzungsfrage · Wortfeld · Textvarianten
 
 ## Levitikus 12,3
 
@@ -43,12 +50,19 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Blut der Reinheit“** (deme tohora, דְּמֵי טָהֳרָה): Status constructus, und überraschend, denn solches Blut macht sonst unrein. Ibn Esra versteht „*reines* Blut“: Anders als das Blut der Nidda macht es nicht unrein. Ähnlich Raschi. HALOT versteht „Blut der *Reinigung*“, also einen Vorgang. Die Septuaginta sagt das Gegenteil des hebräischen Wortes: „in ihrem *unreinen* Blut“ (ἀκαθάρτῳ). **Davon hängt ab, ob die Frau in dieser Zeit für den Alltag schon rein ist und nur vom Heiligen fernbleibt oder noch nicht.**
+- **„Blut der Reinheit“** (deme tohora, דְּמֵי טָהֳרָה): Status constructus, und überraschend, denn solches Blut macht sonst unrein. Ibn Esra versteht „*reines* Blut“: Anders als das Blut der Nidda macht es nicht unrein. Ähnlich Raschi. HALOT versteht „Blut der *Reinigung*“, also einen Vorgang. Die Septuaginta sagt das Gegenteil, siehe unten. **Davon hängt ab, ob die Frau in dieser Zeit für den Alltag schon rein ist und nur vom Heiligen fernbleibt oder noch nicht.**
 - **Übersetzungen:** *Reinheit*: Hoffmann („Blute der Reinheit“). *Reinigung* als Vorgang: Hirsch („Reinigungsgeblüte“), Buber-Rosenzweig („Geblüt des Reinwerdens“), NJPS.
 - **Ein Punkt im letzten He** (tohora, טָהֳרָה; tohorah, טָהֳרָהּ): Zweimal fast dasselbe Wort. Beim Blut hat das He keinen Punkt: „Reinheit“. Am Versende hat es einen Punkt, den *Mappik*, und heißt „*ihre* Reinheit“: „die Tage *ihrer* Reinheit“. Auf diesen Unterschied weist schon Raschi hin.
 - **„Voll werden“** (melot, מְלֹאת): Eine Frist ist auf Hebräisch nicht „zu Ende“, sondern „voll“.
 
-Schlagworte: Übersetzungsfrage · Status constructus
+**Für Profis**
+
+- **Reines oder unreines Blut?**
+  - *Lesarten:* Der hebräische Text sagt „Blut der *Reinheit*“ (דמי טהרה). Die Septuaginta sagt hier und in Vers 5 „in *ihrem unreinen* Blut“ (ἐν αἵματι ἀκαθάρτῳ αὐτῆς). Einige ihrer Handschriften haben „rein“ (καθαρῷ). Aquila (καθαρίσεως) sowie Symmachus und Theodotion (καθαρισμοῦ) kehren zur „Reinigung“ zurück.
+  - *Wie kam es dazu?* Die Frau darf noch nichts Heiliges berühren, und doch heißt ihr Blut „rein“. Nach Milgrom wollte der Übersetzer diesen Widerspruch auflösen. Das Wort „*ihr*“ erklärt Hoffmann anders: Septuaginta und Samaritaner lasen am Ende des Wortes „ihre Reinheit“, wie am Schluss des Verses.
+  - *Urteil:* Milgrom und Hoffmann bleiben beim hebräischen Text. Für den Alltag ist die Frau in diesen Tagen rein, nur vom Heiligen bleibt sie fern. Daran hängt auch ein alter Streit: Die Karäer hielten sie weiter für unrein. Dass die Lesart „ihre Reinheit“ diese Ansicht belegt, wie A. Geiger meinte, bestreitet Hoffmann.
+
+Schlagworte: Übersetzungsfrage · Status constructus · Textvarianten
 
 ## Levitikus 12,5
 
@@ -102,4 +116,11 @@ Schlagworte: Bildsprache · Masora · Übersetzungsfrage
 - **„Findet“ statt „erreicht“:** In 5,7 heißt es im gleichen Fall „wenn seine Hand nicht *hinreicht*“ (naga), in 5,11 „nicht *erlangt*“ (nassag). Ibn Esra stellt unseren Vers zu diesem zweiten Verb, das auch in 14,21 steht. Der Sinn ist überall derselbe.
 - **Die Reihenfolge** (echad le-ola we-echad le-chattat, אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת): Das Ganzopfer steht zuerst. Raschi sagt, das gelte nur für die *Nennung*. Dargebracht wurde das *chattat* zuerst.
 
-Schlagworte: Redewendung · Opfer
+**Für Profis**
+
+- **Welches Opfer steht zuerst?**
+  - *Lesarten:* Der hebräische Text nennt erst das Ganzopfer, dann das *chattat*. Die Septuaginta folgt ihm. Beim Samaritaner (אחד לחטאת ואחד לעלה) und in der Peschitta ist es umgekehrt.
+  - *Wie kam es dazu?* Dargebracht wurde das *chattat* zuerst. Milgrom vermutet, dass die beiden Zeugen den Satz an diesen Ablauf angepasst haben.
+  - *Urteil:* Milgrom bleibt beim hebräischen Text. Der Vers sagt, was die Frau *mitbringen* soll, wie schon Vers 6. In solchen Listen stehe das Ganzopfer immer vorn.
+
+Schlagworte: Redewendung · Opfer · Textvarianten

@@ -116,7 +116,14 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage
 
 - **„Er nahm“ oder „er hatte genommen“?** (wajikkach, וַיִּקַּח) In Exodus 40 wird die Wohnung gesalbt, *bevor* Aharon seine Kleider bekommt. Hier steht es danach. Ibn Esra versteht darum eine Vorvergangenheit: Mosche *hatte* das Öl schon genommen. Sonst reiht diese Verbform Schritt an Schritt (siehe Karte „Wajjiqtol, die Erzählform“). Daʿat Mikra hält deshalb die Folge hier für den wirklichen Ablauf und Exodus 40 für eine bloße Aufzählung. **Davon hängt ab, ob erst das Heiligtum oder erst der Priester an der Reihe war.**
 
-Schlagworte: Zeitfolge
+**Für Profis**
+
+- **Wann wurde die Wohnung gesalbt?**
+  - *Lesarten:* Im hebräischen Text salbt Mosche zuerst die Wohnung, dann in Vers 11 Altar und Becken. In der Septuaginta steht der Satz über die Wohnung erst am Ende von Vers 11 (καὶ ἔχρισεν τὴν σκηνήν). Andere griechische Handschriften haben die Reihenfolge des hebräischen Textes.
+  - *Wie kam es dazu?* *Mischkan* (משכן) kann das ganze Heiligtum heißen. So verstanden klingt der Satz wie eine Zusammenfassung: „So salbte er das Heiligtum und alles, was darin ist.“ Die gehört ans Ende.
+  - *Urteil:* Milgrom hält die Umstellung für einen Irrtum. *Mischkan* bedeute hier im engen Sinn das Innere des Zeltes mit seinen Teppichen. Mosche beginnt drinnen und geht nach draußen zum Altar, wie der Hohepriester in 16,16–18.
+
+Schlagworte: Zeitfolge · Textvarianten
 
 ## Levitikus 8,11
 
@@ -293,6 +300,15 @@ Schlagworte: Seltene Wörter · Akzente · Übersetzungsfrage
 - **„Das Fett *und* den Fettschwanz“** (et ha-chelew we-et ha-alja, אֶת־הַחֵלֶב וְאֶת־הָאַלְיָה): Hier verbindet sie ein „und“. In 3,9 steht es nicht. Dort folgert Ibn Esra, dass der Fettschwanz selbst „Fett“ heißt. Hier werden beide getrennt aufgezählt. Die NJPS liest trotzdem: „das Fett, *nämlich* den Fettschwanz …“.
 - **„Den rechten Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Er gehört sonst den Priestern (7,32). Hier kommt er mit auf den Altar, siehe Vers 28.
 
+**Für Profis**
+
+- **Ist der Fettschwanz ein Teil des Fettes?**
+  - *Lesarten:* Der hebräische Text und die Septuaginta haben „das Fett *und* den Fettschwanz“ (ואת האליה; καὶ τὴν ὀσφύν). Beim Samaritaner fehlt das „und“ (את האליה): „das Fett: den Fettschwanz …“. Ebenso ist es dort in Exodus 29,22.
+  - *Wie kam es dazu?* Es hängt an einem einzigen Waw. Ohne „und“ ist „das Fett“ die Überschrift, und alles Weitere zählt auf, was dazugehört. So steht es auch im hebräischen Text von 3,9.
+  - *Urteil:* Milgrom gibt dem Samaritaner recht: „Das Fett“ sei der Oberbegriff, wie in 3,9. Hoffmann kommt ohne Änderung aus. Das „und“ könne „und zwar“ heißen, und dann ist der Sinn derselbe.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 8,26
 
 **Für Anfänger**
@@ -350,6 +366,15 @@ Schlagworte: Opfer · Wortbezug
 - **„Er heiligte“** (wajekaddesch, וַיְקַדֵּשׁ): Der Befehl in Exodus 29,21 sagt „er *wird heilig sein*“, im einfachen Stamm. Die Ausführung sagt „er *machte* heilig“, im Piel. Dort steht der Zustand im Blick, hier die Handlung.
 - **„Auf Aharon, *auf* seine Kleider“** (al begadaw, עַל־בְּגָדָיו): Bei den Kleidern fehlt „und“. Kleid und Träger rücken dadurch eng zusammen. Bei den Söhnen und ihren Kleidern steht es wieder.
 
+**Für Profis**
+
+- **Aharon und seine Kleider, oder nur die Kleider?**
+  - *Lesarten:* Im hebräischen Text steht „auf Aharon, auf seine Kleider“ (על בגדיו). Der Samaritaner (ועל בגדיו), die Septuaginta (καὶ τὰς στολὰς αὐτοῦ) und viele hebräische Handschriften haben „*und* auf seine Kleider“. Dasselbe wiederholt sich bei „er heiligte“.
+  - *Wie kam es dazu?* Im Befehl in Exodus 29,21 steht das „und“, und bei den Söhnen steht es auch hier. Leicht setzte es jemand bei Aharon ebenfalls ein.
+  - *Urteil:* Milgrom bleibt mit N. H. Wessely beim hebräischen Text. Die schwierigere Lesart ist die bessere, und sie hat hier einen Sinn: Aharon selbst wurde schon in Vers 12 durch das Öl geheiligt. Jetzt brauchten es nur noch seine Kleider. So erklärt es Wessely (bei Hoffmann).
+
+Schlagworte: Textvarianten
+
 ## Levitikus 8,31
 
 **Für Anfänger**
@@ -361,7 +386,18 @@ Schlagworte: Opfer · Wortbezug
 - **„Wie ich geboten habe“ oder „wie mir geboten wurde“?** (ziwweti, צִוֵּיתִי) So wie das Wort punktiert ist, heißt es „*ich* habe geboten“, Piel. Mit anderen Vokalen und denselben Buchstaben hieße es „*mir* wurde geboten“ (*zuwweti*). Genau diese Form steht in Vers 35. Beides ist sinnvoll: Mosche gibt weiter, was Gott in Exodus 29,32 gesagt hat. **Davon hängt ab, ob Mosche sich auf sein eigenes Wort beruft oder auf das Wort Gottes an ihn.**
 - **Übersetzungen:** „*Ich* habe“: Hoffmann, NJPS, ähnlich Hirsch („das Gebot überbracht“). „*Mir*“: Targum Onkelos, Septuaginta, Peschitta, Buber-Rosenzweig.
 
-Schlagworte: Vokale · Übersetzungsfrage
+**Für Profis**
+
+- **„Am Eingang“ oder „an heiligem Ort“?**
+  - *Lesarten:* Der hebräische Text hat nur „am Eingang des Zeltes der Begegnung“ (פתח אהל מועד). Der Samaritaner fügt hinzu: „am heiligen Ort“ (במקום הקדש). Die Septuaginta hat „im Hof des Zeltes, an heiligem Ort“ (ἐν τῇ αὐλῇ … ἐν τόπῳ ἁγίῳ).
+  - *Wie kam es dazu?* Im Befehl in Exodus 29,31–32 wird das Fleisch „an heiligem Ort“ gekocht und „am Eingang“ gegessen. Wer beides vergleicht, vermisst hier die erste Angabe.
+  - *Urteil:* Milgrom sieht darin einen Zusatz nach Exodus 29. Einen Widerspruch gibt es für ihn nicht: Der heilige Ort ist der Hof, wie 6,9 sagt. Die beiden Angaben ergänzen sich.
+- **Dieselben Buchstaben, zwei Lesungen**
+  - *Lesarten:* Die Masoreten lesen „*ich* habe geboten“ (צִוֵּיתִי). Septuaginta (συντέτακταί μοι), Peschitta und Targum Onkelos lesen „*mir* wurde geboten“, als stünde da צֻוֵּיתִי.
+  - *Wie kam es dazu?* Geschrieben wird beides gleich (צויתי). Erst die Vokale trennen die Lesungen (siehe oben).
+  - *Urteil:* Milgrom liest „mir wurde geboten“, wie in Vers 35 und in 10,13, denn das Gebot steht in Exodus 29. Hoffmann erklärt die überlieferten Vokale: entweder „wie ich hiermit gebiete“, oder Mosche spricht im Namen Gottes.
+
+Schlagworte: Vokale · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 8,32
 

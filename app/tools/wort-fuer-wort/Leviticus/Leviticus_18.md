@@ -109,7 +109,14 @@ Schlagworte: Satzbau · Das kleine „und“
 - **„Im Haus geboren oder draußen geboren“** (moledet bajit o moledet chuz, מוֹלֶדֶת בַּיִת אוֹ מוֹלֶדֶת חוּץ): Die Wendung steht nur hier. Drei Deutungen: Erstens *innerhalb oder außerhalb der Ehe*. Ibn Esra: nach der Ordnung geboren oder außerhalb des Brauchs. Zweitens nimmt sie nur auf, was vorausgeht. „Im Haus“ ist die Tochter des Vaters, „draußen“ die Tochter der Mutter von einem anderen Mann (Daʿat Mikra). Luzzatto erwägt das und fragt dann, was Vers 11 noch hinzufügt. Drittens der *Ort des Aufwachsens*: mit dir im selben Haus oder anderswo (Ibn Esra im Namen anderer). **Davon hängt ab, ob die Worte einen neuen Fall nennen oder die beiden ersten nur erklären.**
 - **Übersetzungen:** „Von *deinem Vater* geboren oder von einem *anderen Mann*“: Peschitta, ähnlich Targum Onkelos. „Im Hause“ und „draußen“ ohne Erklärung: Hirsch, Hoffmann, Buber-Rosenzweig.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **„Ihre Blöße“: eine Schwester oder zwei?**
+  - *Lesarten:* Im hebräischen Text meint „ihre“ mehrere Frauen (ערותן). Eine einzige Frau meinen der Samaritaner (ערותה), die Septuaginta (ἀσχημοσύνην αὐτῆς), die Peschitta und nach Milgrom fünfzehn hebräische Handschriften.
+  - *Wie kam es dazu?* Am Wortende steht ein Nun oder ein He. Der Vers beginnt mit „deine Schwester“ in der Einzahl, dazu passt „ihre“ für eine Frau. In Vers 10 steht „ihre“ für mehrere zu Recht, denn dort sind es zwei Enkelinnen.
+  - *Urteil:* Milgrom übersetzt die Einzahl. Für die Mehrzahl nennt er zwei Erklärungen. Entweder ist sie aus Vers 10 hierher geraten (so Sun). Oder sie meint beide Schwestern, die Tochter des Vaters und die der Mutter. Das zieht er vor.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Levitikus 18,10
 
@@ -133,7 +140,14 @@ Schlagworte: Übersetzungsfrage
 - **„Deinem Vater geboren“** (moledet awicha, מוֹלֶדֶת אָבִיךָ): Die Worte grenzen ein, wer mit „Tochter der Frau deines Vaters“ gemeint ist. Üblich ist: „von deinem Vater *gezeugt*“, also die Halbschwester. Dann wiederholt der Vers einen Teil von Vers 9. Hoffmann sieht einen Nachtrag, der klarstellt: Auch die Tochter des Vaters heißt „Schwester“. Ibn Esra berichtet von einer anderen Deutung, die er den „Zaddukim“ zuschreibt: ein Mädchen, das der Vater nur *großgezogen* hat. Er lehnt sie ab. Milgrom denkt an eine Stiefschwester, deren Vater zur selben Sippe gehört.
 - **Übersetzungen:** „*Von* deinem Vater geboren“: Targum Onkelos, ebenso Hoffmann („Erzeugten“). „In den *Haushalt* deines Vaters geboren“: NJPS.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **Wo endet der Fall, wo beginnt die Begründung?**
+  - *Lesarten:* Die Septuaginta sagt schon nach „der Tochter der Frau deines Vaters“: „du sollst nicht aufdecken“ (οὐκ ἀποκαλύψεις). Am Ende des Verses sagt sie es noch einmal. Der hebräische Text hat es nur am Ende.
+  - *Wie kam es dazu?* Die Verse 7 und 8 stellen das Verbot vor die Begründung. Nach diesem Muster ist Vers 11 ergänzt. Damit rückt „deinem Vater geboren“ in die Begründung: „Vom selben Vater (ὁμοπατρία) ist sie deine Schwester.“
+  - *Urteil:* Milgrom lehnt dieses Verständnis ab: Dann stünde hier nur noch einmal, was schon Vers 9 sagt. Für ihn gehört „deinem Vater geboren“ zur Beschreibung des Falles.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Levitikus 18,12
 
@@ -201,7 +215,14 @@ Schlagworte: Familie · Wortstellung
 - **Woher kommt „simma“?** (simma, זִמָּה) Von „sinnen, planen“ (זמם). Raschi: der Trieb „rät“ zur Sünde. Luzzatto geht vom aramäischen *semam* aus, dem Maulkorb oder Zaum. *Simma* ist dann ein Gedanke, den man verschließt, weil man sich seiner schämt. HALOT hält für möglich, dass im Gesetz ein eigenes Wort mit anderer Wurzel vorliegt.
 - **Übersetzungen:** *Unzucht*: Hoffmann, Buber-Rosenzweig, ähnlich Hirsch („unzüchtige Sinnlichkeit“). *Verdorbenheit*: NJPS. *Böser Rat*: Targum Onkelos.
 
-Schlagworte: Seltene Wörter · Herkunft
+**Für Profis**
+
+- **Wessen Verwandte sind sie?**
+  - *Lesarten:* Der hebräische Text hat „Verwandtschaft sind sie“ (שארה). Die Septuaginta sagt „denn *deine* Verwandten sind sie“ (οἰκεῖαι γάρ σού εἰσιν). Ein ungenannter griechischer Übersetzer schreibt „*ihr* Rest“ (λίμμα αὐτῆς). Er bezieht das Wort also auf die Frau und denkt an „übrig bleiben“ (siehe Vers 6).
+  - *Wie kam es dazu?* Das Wort steht nur hier, und nicht alle deuten das He am Ende gleich. Es kann zur Wortform gehören oder „ihr“ bedeuten. Für „deine“ müsste ein Kaf dastehen (שארך). In den Versen davor ging es stets um die Verwandtschaft mit dem Mann, das legte „deine“ nahe.
+  - *Urteil:* Hoffmann lehnt „deine“ und „ihre“ ab: Solche Verbesserungen machten den Text nur schlechter. Er versteht das Wort als Sammelbegriff, wie „Karawane“ (orcha, אֹרְחָה) in Genesis 37,25. Milgrom stimmt ihm zu: Mit dem Mann sind Tochter und Enkelin seiner Frau ja gerade nicht blutsverwandt.
+
+Schlagworte: Seltene Wörter · Herkunft · Textvarianten
 
 ## Levitikus 18,18
 
@@ -252,10 +273,21 @@ Schlagworte: Seltene Wörter · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **„Hinüberführen“** (le-haawir, לְהַעֲבִיר): Hifil von עבר, „hinübergehen lassen“. „Durchs Feuer“ steht hier nicht, wohl aber in 2 Könige 23,10. Darum gibt es zwei Deutungen. Erstens ein *Vollzug mit Feuer*. Raschi denkt an ein Hindurchführen zwischen zwei Feuern, Ibn Esra zuerst an Verbrennen. Zweitens ein *Übereignen*. So geht in Numeri 27,7 ein Erbe „hinüber“, und in Exodus 13,12 lässt man jede Erstgeburt „zu Gott hinübergehen“. Auch das führt Ibn Esra an: aus Gottes Lehre hinüber zum Molech. **Davon hängt ab, ob der Vers selbst vom Feuer spricht oder von der Übergabe an einen fremden Kult.**
-- **Übersetzungen:** „Zuführen“, „durchführen“, „darführen“: Hoffmann, Hirsch, Buber-Rosenzweig. „*Dienen*“ statt „hinüberführen“: Septuaginta (λατρεύειν), ebenso der samaritanische Text (להעביד).
-- **Name, Titel oder Opferart?** (la-molech, לַמֹּלֶךְ) Meist hört man „König“ mit absichtlich entstellten Vokalen, nach dem Klang von *boschet*, „Schande“. Hoffmann bezweifelt das: Beim Namen Baal änderte man die Vokale nicht. Die Septuaginta sagt „einem Herrscher“ (ἄρχοντι). HALOT nennt auch die Vermutung, *molech* sei eine Opferart, wie ein ähnliches punisches Wort. In 20,2 bis 5 hält es aber am Gottesnamen fest.
+- **Übersetzungen:** „Zuführen“, „durchführen“, „darführen“: Hoffmann, Hirsch, Buber-Rosenzweig. „*Dienen*“: Septuaginta (siehe unten).
+- **Name, Titel oder Opferart?** (la-molech, לַמֹּלֶךְ) Meist hört man „König“ mit absichtlich entstellten Vokalen, nach dem Klang von *boschet*, „Schande“. Hoffmann bezweifelt das: Beim Namen Baal änderte man die Vokale nicht. HALOT nennt auch die Vermutung, *molech* sei eine Opferart, wie ein ähnliches punisches Wort. In 20,2 bis 5 hält es aber am Gottesnamen fest.
 
-Schlagworte: Namen · Übersetzungsfrage
+**Für Profis**
+
+- **„Hinüberführen“ oder „dienen“?**
+  - *Lesarten:* „Hinüberführen“ (להעביר) hat der hebräische Text, ebenso übersetzen Aquila, Symmachus und Theodotion (παραβιβάσαι). Der Samaritaner liest „dienen lassen“ (להעביד), die Septuaginta „dienen“ (λατρεύειν).
+  - *Wie kam es dazu?* Resch (ר) und Dalet (ד) sehen fast gleich aus. „Dienen“ ist leicht verständlich, „hinüberführen“ ohne „durchs Feuer“ ist es nicht.
+  - *Urteil:* Milgrom bleibt bei „hinüberführen“. In der Lesart „dienen“ sieht er eine Stütze für die Deutung, dass man das Kind nur einem fremden Kult übergab. So deutete schon Rabbi Jehuda ben Elai. Milgrom selbst hält das für weniger wahrscheinlich und versteht mit vielen Belegen ein Kinderopfer.
+- **Molech oder ein Herrscher?**
+  - *Lesarten:* Die Buchstaben sind dieselben (למלך). Der hebräische Text liest *la-molech*, Aquila, Symmachus und Theodotion ebenso (Μολόχ). Die Septuaginta liest *melech*, „König“, und schreibt „einem Herrscher“ (ἄρχοντι).
+  - *Wie kam es dazu?* Erst die Vokale entscheiden. Auch der Artikel, der im hebräischen Text zu hören ist, steckt hier nur im Vokal. Die Septuaginta hat keinen.
+  - *Urteil:* Milgrom versteht einen Eigennamen, der wohl „Herrscher“ bedeutet. Den Artikel hätten vielleicht erst die Masoreten gesetzt, damit man nicht an einen bestimmten Gott denkt. Auch Alter hört im Namen „König“.
+
+Schlagworte: Namen · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 18,22
 
@@ -334,7 +366,14 @@ Schlagworte: Zeitform · Bildsprache
 
 - **„Die Leute des Landes, die vor euch waren“** (ansche ha-arez ascher lifnechem, אַנְשֵׁי־הָאָרֶץ אֲשֶׁר לִפְנֵיכֶם): Hier fehlt ein Verb. *Lifne* heißt räumlich und zeitlich „vor“. Gemeint ist hier die Zeit. Das Verb „taten“ (assu, עָשׂוּ) steht wieder in der Vergangenheit, wie in Vers 25.
 
-Schlagworte: Seltene Wörter
+**Für Profis**
+
+- **Ein Satz aus Kapitel 20**
+  - *Lesarten:* In 11QpaleoLevᵃ, einer Rolle aus Qumran in althebräischer Schrift, steht nach „sie haben getan“ ein Stück mehr. Erhalten sind Reste von „*ihr* sollt ihren Boden in Besitz nehmen“ (אתם תירשו את אדמתם). Erst danach folgt „die Leute des Landes“. Der hebräische Text, der Samaritaner und die Septuaginta haben das Stück nicht.
+  - *Wie kam es dazu?* Die Worte stehen in 20,24. Der Satz davor, in 20,23, beginnt fast wie dieser Vers: „denn all dies haben sie getan“ (כי את כל אלה עשו). Offenbar geriet der Schreiber vom einen Satz in den anderen und fand dann zurück. Nun trennt das fremde Stück das Verb „sie haben getan“ von seinem Subjekt „die Leute des Landes“.
+  - *Urteil:* Offen. Milgrom geht auf die Lesart nicht ein.
+
+Schlagworte: Seltene Wörter · Textvarianten
 
 ## Levitikus 18,28
 

@@ -12,7 +12,14 @@
 - **„In sie … auf es“** (ba-hen … aleha, בָהֵן … עָלֶיהָ): Erst Mehrzahl, dann Einzahl. *Ba-hen* meint die Pfannen, *aleha* das Feuer. Beides ist im Hebräischen weiblich.
 - **Übersetzungen:** „*Fremd*“: Targum Onkelos, Hirsch, Hoffmann, NJPS. „*Ungehörig*“: Buber-Rosenzweig.
 
-Schlagworte: Wortbedeutung · Verneinung
+**Für Profis**
+
+- **Fiel der Gottesname aus?**
+  - *Lesarten:* Der hebräische Text sagt „das *er* ihnen nicht geboten hatte“. Die Septuaginta nennt das Subjekt: „das *der Herr* ihnen nicht geboten hatte“ (κύριος). In einer Rolle aus Qumran (11Q2) ist vor „ihnen“ nur ein He erhalten. Es wird zum Gottesnamen ergänzt. Sicher ist das nicht, denn auch „geboten“ endet auf He.
+  - *Wie kam es dazu?* „Geboten“ (צוה) und der Gottesname (יהוה) enden beide auf *-wh*. Stehen sie nebeneinander, springt das Auge leicht vom ersten zum zweiten (siehe Karte „Textzeugen und Abschreibfehler“). Umgekehrt konnte ein Übersetzer das Subjekt zur Verdeutlichung nennen.
+  - *Urteil:* Offen. Milgrom hält für möglich, dass der Name auch auf Hebräisch dastand und so verloren ging. Wer gemeint ist, steht für ihn in jedem Fall fest.
+
+Schlagworte: Wortbedeutung · Verneinung · Textvarianten
 
 ## Levitikus 10,2
 
@@ -83,7 +90,14 @@ Schlagworte: Wortbezug
 - **„Damit ihr nicht sterbt und er zürnt“** (we-lo tamutu … jikzof, וְלֹא תָמֻתוּ … יִקְצֹף): *We-lo* nach einem Verbot heißt „*damit nicht*“ (Joüon S. 357). Vor „er zürnt“ steht keine Verneinung. Wörtlich hieße es: „und über die Gemeinde *wird* er zürnen“. Ibn Esra erklärt: Das „nicht“ wirkt weiter und gilt auch für das zweite Verb.
 - **„Den Brand, den der EWIGE entbrannte“** (ha-serefa ascher saraf, הַשְּׂרֵפָה אֲשֶׁר שָׂרַף): Nomen und Verb von einer Wurzel. Das Volk soll den *Brand* beweinen. Die Toten nennt der Satz nicht.
 
-Schlagworte: Seltene Wörter · Übersetzungsfrage · Verneinung
+**Für Profis**
+
+- **Ein Verbot für heute oder für immer?**
+  - *Lesarten:* Der hebräische Text verneint „lasst nicht hängen“ mit *al* (אל), dem Verbot für den Augenblick. Der Samaritaner hat *lo* (לא), die dauernde Regel. Milgrom findet *lo* auch hinter der Septuaginta (οὐκ).
+  - *Wie kam es dazu?* Gleich danach heißt es „reißt *nicht* ein“, und dort steht auch im hebräischen Text *lo*. Das erste Verbot kann dem zweiten angeglichen sein.
+  - *Urteil:* Milgrom bleibt bei *al*. Mit *lo* dürfte kein Priester im Dienst je trauern. Gemeint seien aber nur Aharon und seine beiden Söhne, denn sie sind eben erst gesalbt worden (Vers 7). Spätere Priester dürfen um nahe Verwandte trauern (21,1–4).
+
+Schlagworte: Seltene Wörter · Übersetzungsfrage · Verneinung · Textvarianten
 
 ## Levitikus 10,7
 
@@ -119,7 +133,14 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage · Verneinung
 - **„Trinke nicht, du“** (al tescht, אַל־תֵּשְׁתְּ): Einzahl. Dann kommen die Söhne hinzu, und die Verben werden Mehrzahl: „ihr hineingeht“, „ihr nicht sterbt“. *Al* ist das Verbot für den Augenblick, *lo* die dauernde Regel. Hier steht *al*, und trotzdem folgt „ewige Satzung“. Die Unterscheidung ist also nicht streng.
 - **„Mit dir“** (ittach, אִתָּךְ): Das sieht aus wie „mit dir“ zu einer Frau. Es ist aber die männliche Form am Einschnitt des Satzes (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Ohne Einschnitt heißt es in Vers 15 *ittecha*.
 
-Schlagworte: Wortbedeutung · Seltene Formen
+**Für Profis**
+
+- **Gilt das Weinverbot auch am Altar?**
+  - *Lesarten:* Der hebräische Text nennt nur das Zelt, ebenso die Rolle von Masada (Mas1b). Die Septuaginta fügt hinzu: „*oder wenn ihr zum Altar tretet*“ (ἢ προσπορευομένων ὑμῶν πρὸς τὸ θυσιαστήριον).
+  - *Wie kam es dazu?* Zelt und Altar stehen in Exodus 28,43 und 30,20 nebeneinander, dort bei der Kleidung und beim Waschen der Priester. Von da kann der Satz ergänzt sein.
+  - *Urteil:* Milgrom nimmt den Satz trotzdem in seinen Text auf. Es sei undenkbar, dass ein Betrunkener das Zelt nicht betreten, am Altar aber dienen dürfe. Auch die Weisen im Sifra beziehen den Altar ein. Sie ändern dafür nicht den Text, sondern schließen es aus Exodus 30,20.
+
+Schlagworte: Wortbedeutung · Seltene Formen · Textvarianten
 
 ## Levitikus 10,10
 
@@ -195,7 +216,14 @@ Schlagworte: Wortwiederholung
 - **„*Auf* den Fettstücken“ oder „*mit* ihnen“?** (al ische ha-chalawim, עַל אִשֵּׁי הַחֲלָבִים) Raschi bleibt beim Raum: Beim Schwingen lag das Fett unten. In 7,30 lag es oben, in 9,20 ebenso. Er löst den Widerspruch, indem er die Stellen auf verschiedene Augenblicke verteilt. Hoffmann und Buber-Rosenzweig verstehen nur „nebst“, „samt“. Dann sagt der Vers nichts über die Lage.
 - **Warum zwei Namen?** (ha-teruma, הַתְּרוּמָה; ha-tenufa, הַתְּנוּפָה) Beide Stücke werden hier „geschwungen“. Raschi sagt offen: „Warum die Schrift sie verteilt, *teruma* auf den Schenkel und *tenufa* auf die Brust, wissen wir nicht.“ Zu den Wörtern siehe 7,14 und 7,30.
 
-Schlagworte: Opfer · Wortwahl
+**Für Profis**
+
+- **Bekommen auch die Töchter einen Anteil?**
+  - *Lesarten:* „Dir und deinen Söhnen“ (ולבניך) hat der hebräische Text. Der Samaritaner (ולבנתיך) und die Septuaginta (καὶ ταῖς θυγατράσιν σου) fügen hinzu: „*und deinen Töchtern*“. In Vers 14 ist es anders: Dort nennt der hebräische Text die Töchter, und die Septuaginta sagt „dein Haus“ (ὁ οἶκός σου).
+  - *Wie kam es dazu?* Vers 14 sagt, dass die Töchter mitessen. Vers 15 wird daran angeglichen. „Deinen Söhnen“ und „deinen Töchtern“ unterscheiden sich im Hebräischen zudem nur um ein Taw.
+  - *Urteil:* Milgrom braucht den Zusatz nicht: *Banim* könne „Kinder“ heißen und die Töchter einschließen. Die Weisen hören dagegen genau auf das Fehlen, nämlich in Vers 14: Der Anspruch gehört den Söhnen, die Töchter essen von deren Teil.
+
+Schlagworte: Opfer · Wortwahl · Textvarianten
 
 ## Levitikus 10,16
 

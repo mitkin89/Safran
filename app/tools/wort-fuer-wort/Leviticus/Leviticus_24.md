@@ -17,7 +17,14 @@
 - **„Ständig“: ununterbrochen oder regelmäßig?** (ner tamid, נֵר תָּמִיד) Raschi versteht „von Nacht zu Nacht“, wie das „ständige“ Opfer von Tag zu Tag. Dafür spricht der nächste Vers: „vom Abend bis zum Morgen“. Anders das *tamid*-Feuer in 6,6: Es darf nie erlöschen. *Tamid* steht in diesem Kapitel viermal, in den Versen 2, 3, 4 und 8. In Vers 8 geschieht etwas jeden Schabbat. **Davon hängt ab, ob das Licht nie ausgeht oder jeden Abend neu angezündet wird.** Der Vers gleicht fast wörtlich Exodus 27,20.
 - **Übersetzungen:** *Beständig aufleuchten lassen*: Hirsch, Hoffmann. *Regelmäßig*: NJPS. „Ein stetes *Licht*“: Buber-Rosenzweig.
 
-Schlagworte: Licht · Übersetzungsfrage
+**Für Profis**
+
+- **„Zu *dir*“ oder „zu *mir*“?**
+  - *Lesarten:* Im hebräischen Text bringt man das Öl zu Mosche: „zu dir“ (אליך). In der Septuaginta sagt Gott „*mir*“ (μοι).
+  - *Wie kam es dazu?* Auf Hebräisch läge dazwischen nur ein Buchstabe, das Kaf am Ende (אליך und אלי).
+  - *Urteil:* Milgrom bleibt bei „zu dir“, denn im ganzen Abschnitt ist von Gott in der dritten Person die Rede. Er verweist auch auf den Talmud (Menachot 86b). Der hört in dem Wort: zu dir und nicht zu mir, denn ich brauche kein Licht.
+
+Schlagworte: Licht · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 24,3
 
@@ -30,7 +37,14 @@ Schlagworte: Licht · Übersetzungsfrage
 - **„Der Vorhang des Zeugnisses“** (parochet ha-edut, פָרֹכֶת הָעֵדֻת): Eine Kurzform. In Exodus 27,21 heißt es ausführlich „der Vorhang, der *vor dem Zeugnis* ist“. *Edut* ist die Lade mit den Tafeln. Raschi nennt daneben die Deutung der Weisen auf das Licht selbst: Es bezeugt, dass Gott in Israel wohnt.
 - **Ein Wort, zwei Aussprachen** (le-farochet, לְפָרֹכֶת): Achtmal steht *la-parochet* mit Artikel und hartem *p* (לַפָּרֹכֶת). Nur hier heißt es *le-farochet*, denn „Vorhang“ hängt eng am folgenden Wort und hat keinen Artikel. Die Masora merkt an: einmalig, ohne Punkt (Vatikan, hebr. Hs. 14).
 
-Schlagworte: Masora · Status constructus
+**Für Profis**
+
+- **Aharon allein oder mit seinen Söhnen?**
+  - *Lesarten:* Der hebräische Text nennt nur Aharon. „Und seine Söhne“ (ובניו) ergänzen der Samaritaner, die Septuaginta (καὶ οἱ υἱοὶ αὐτοῦ) und dreizehn hebräische Handschriften.
+  - *Wie kam es dazu?* In Exodus 27,21 steht fast derselbe Satz, und dort sind die Söhne genannt. Die Ergänzung sieht also nach einer Angleichung aus.
+  - *Urteil:* Umstritten. Hoffmann erklärt den kürzeren Text: Vielleicht steht Aharon allein, weil er die Lampen zum ersten Mal anzünden sollte. Milgrom will die Söhne trotz des Anscheins ergänzen. Das *Anzünden* ist zwar Aharons Aufgabe, beim *Herrichten* aber durften die Priester helfen. In seiner Übersetzung steht trotzdem nur Aharon.
+
+Schlagworte: Masora · Status constructus · Textvarianten
 
 ## Levitikus 24,4
 
@@ -41,6 +55,15 @@ Schlagworte: Masora · Status constructus
 **Für Fortgeschrittene**
 
 - **Was heißt hier „rein“?** (ha-tehora, הַטְּהֹרָה) Raschi und Ibn Esra denken an das Material: reines Gold. Daneben nennt Raschi eine zweite Deutung: Der Leuchter wird vorher von der Asche *gereinigt*. Beim Tisch in Vers 6 kehrt das Wort wieder.
+
+**Für Profis**
+
+- **„Ständig“ oder „bis zum Morgen“?**
+  - *Lesarten:* Der hebräische Text endet mit „ständig“ (תמיד). Der Samaritaner (עד בקר) und die Septuaginta (ἕως τὸ πρωί) haben „bis zum Morgen“.
+  - *Wie kam es dazu?* Die Worte stehen kurz vorher in Vers 3: „vom Abend bis zum Morgen“. Milgrom vermutet, dass die beiden Zeugen an das Brennen während der Nacht dachten.
+  - *Urteil:* Milgrom lehnt die Lesart ab. Mit dem Verb „herrichten“ ergibt „bis zum Morgen“ keinen Sinn.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 24,5
 
@@ -81,7 +104,14 @@ Schlagworte: Brot · Übersetzungsfrage
 - **„Auf“ oder „zu“?** (al ha-ma'arechet, עַל־הַמַּעֲרֶכֶת) *Al* kann beides heißen, siehe 3,4. Raschi versteht für jede der beiden Schichten eine Schale mit Weihrauch.
 - **Übersetzungen:** „*Zu* jeder Schicht“: Hirsch, Hoffmann, NJPS. „*Auf*“: Buber-Rosenzweig.
 
-Schlagworte: Opfer · Subjekt
+**Für Profis**
+
+- **Lag auch Salz dabei?**
+  - *Lesarten:* Der hebräische Text nennt nur Weihrauch. Die Septuaginta ergänzt „und Salz“ (καὶ ἅλα).
+  - *Wie kam es dazu?* Nach 2,13 gehört Salz zu jeder Opfergabe. Von dort stammt der Zusatz wahrscheinlich, sagt Milgrom.
+  - *Urteil:* Hoffmann nennt den Zusatz unrichtig. Zwar wurde der Weihrauch gesalzen, bevor man ihn verbrannte. Aber zum Brot auf den Tisch legte man das Salz nie.
+
+Schlagworte: Opfer · Subjekt · Textvarianten
 
 ## Levitikus 24,8
 
@@ -120,7 +150,14 @@ Schlagworte: Schabbat · Satzbau
 - **Woher „ging er hinaus“?** (wajeze, וַיֵּצֵא) Kein Ort ist genannt. Ibn Esra: aus seinem Zelt. Milgrom: Er trat öffentlich auf. Raschi führt Deutungen der Weisen an, etwa: Er kam verurteilt aus Mosches Gericht. Buber-Rosenzweig hört den Auszug aus Mizrajim: „mitausgefahren“.
 - **„Und *der* israelitische Mann“** (we-isch ha-jisre'eli, וְאִישׁ הַיִּשְׂרְאֵלִי): Nur das zweite Wort hat den Artikel, nicht „Mann“. Ibn Esra vergleicht „der reiche Mann“ in 2 Samuel 12,4. Die Übersetzer sagen „ein“, denn der Mann ist neu in der Erzählung.
 
-Schlagworte: Namen · Der Artikel
+**Für Profis**
+
+- **Ein Artikel, drei Lösungen**
+  - *Lesarten:* Der hebräische Text hat den Artikel nur beim zweiten Wort (ואיש הישראלי). Der Samaritaner lässt ihn ganz weg: „*ein* israelitischer Mann“ (ואיש ישראלי). Zwei Rollen aus Qumran (4QLevᵇ, 11QpaleoLevᵃ) setzen ihn zweimal: „*der* israelitische Mann“ (והאיש הישראלי).
+  - *Wie kam es dazu?* Die ungewöhnliche Form lud zum Glätten ein, und man glättete in beide Richtungen. Milgrom vermutet, dass der Artikel vom Wort „*die* Israelitin“ (הישראלית) kurz davor beeinflusst ist.
+  - *Urteil:* Milgrom und Hoffmann erklären den hebräischen Text, ohne ihn zu ändern. Beide verweisen auf 2 Samuel 12,4. Hoffmann hört im Artikel vielleicht eine Betonung: Dieser Mann war, anders als sein Gegner, von voller israelitischer Abstammung.
+
+Schlagworte: Namen · Der Artikel · Textvarianten
 
 ## Levitikus 24,11
 
@@ -191,9 +228,16 @@ Schlagworte: Gottesname · Recht
 - **„Wer den Namen nennt“ oder „wer ihn schmäht“?** (we-nokew schem, וְנֹקֵב שֵׁם) Das Verb aus Vers 11 als Partizip. Für sich genommen klingt der Satz, als sei schon das *Aussprechen* strafbar. So klar steht es in der Septuaginta: „wer nennt“ (ὀνομάζων). Ibn Esra und Luzzatto ergänzen aus Vers 15: wenn der *Fluchende* dabei den Namen nennt. Raschi hört hier anders als in Vers 11 selbst schon „fluchen“ und verweist auf Numeri 23,8. **Davon hängt ab, ob der Name an sich geschützt ist oder nur vor dem Fluch.** Vers 11 mit seinen zwei Verben spricht für das zweite.
 - **Übersetzungen:** *Nennen, aussprechen*: Targum Onkelos, Septuaginta, Peschitta, Hirsch, NJPS. *Schmähen, antasten*: Hoffmann, Buber-Rosenzweig.
 - **„Wie der Fremdling, so der Einheimische“** (ka-ger ka-esrach, כַּגֵּר כָּאֶזְרָח): Zweimal *ke-*, „wie … wie“, stellt beide gleich (Waltke S. 204). Kein Verb ist nötig.
-- **„Wenn er ihn nennt“** (be-nokwo schem, בְּנָקְבוֹ־שֵׁם): Infinitiv mit *be-* und der Endung „sein“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“). *Schem* steht ohne Artikel. Der samaritanische Text hat „*den* Namen“ wie in Vers 11.
+- **„Wenn er ihn nennt“** (be-nokwo schem, בְּנָקְבוֹ־שֵׁם): Infinitiv mit *be-* und der Endung „sein“ (siehe Karte „„Als er kam“: be- und ke- mit Infinitiv“). *Schem* steht ohne Artikel. Zu anderen Lesarten siehe unten.
 
-Schlagworte: Gottesname · Übersetzungsfrage
+**Für Profis**
+
+- **„Den Namen“ oder „den Namen *des EWIGEN*“?**
+  - *Lesarten:* Am Ende des Verses hat der hebräische Text nur „Namen“ (שם), ohne Artikel. Der Samaritaner hat „*den* Namen“ (השם). Die Septuaginta hat „den Namen des EWIGEN“ (τὸ ὄνομα κυρίου), wie am Anfang des Verses.
+  - *Wie kam es dazu?* Der Gottesname und das folgende „wird getötet“ (יומת) beginnen beide mit Jod. Das Auge kann vom einen Jod zum anderen gesprungen sein (siehe Karte „Textzeugen und Abschreibfehler“). Das würde auch den fehlenden Artikel erklären.
+  - *Urteil:* Milgrom hält diesen Ausfall mit D. N. Freedman für möglich. Hoffmann braucht ihn nicht. „Name“ steht nach ihm ohne Artikel, weil dasselbe gemeint ist wie am Anfang des Verses: der Name des EWIGEN.
+
+Schlagworte: Gottesname · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 24,17
 
@@ -206,7 +250,14 @@ Schlagworte: Gottesname · Übersetzungsfrage
 - **„Irgendein“** (kol nefesch, כָּל־נֶפֶשׁ): *Kol* ohne Artikel schließt jeden ein. Raschi: auch eine Frau oder ein Kind. Luzzatto: auch den Fremden. Das passt zum Anlass der Erzählung.
 - **Ein Aufbau wie ein Spiegel** (we-isch ki, וְאִישׁ כִּי): Die Sätze laufen auf eine Mitte zu und dann rückwärts. Außen steht „Fremdling und Einheimischer“ (16 und 22). Dann folgen Mensch (17), Tier (18) und Verletzung (19). In der Mitte steht „Auge für Auge“ (20). Danach kommen Verletzung (20), Tier (21) und Mensch (21) in umgekehrter Reihe. Darum wirkt manches doppelt.
 
-Schlagworte: Aufbau · Recht
+**Für Profis**
+
+- **Muss man sagen, dass der Mensch starb?**
+  - *Lesarten:* Die Septuaginta fügt hinzu: „und er stirbt“ (καὶ ἀποθάνῃ), ebenso in den Versen 18 und 21. Im hebräischen Text steht das nicht. Die Peschitta ergänzt in Vers 23 ähnlich: „und er starb“.
+  - *Wie kam es dazu?* Das Verb heißt zuerst „schlagen“. Ein Schlag muss nicht töten, also stellt der Zusatz den Ausgang klar. Milgrom erwägt den Einfluss von Exodus 21,12. Dort steht „und er stirbt“ im hebräischen Text.
+  - *Urteil:* Nach Milgrom ist der Zusatz nicht nötig. Schon das Wort *nefesch*, „Leben“, zeigt als Objekt von „schlagen“, dass der Schlag tödlich war.
+
+Schlagworte: Aufbau · Recht · Textvarianten
 
 ## Levitikus 24,18
 
@@ -257,6 +308,15 @@ Schlagworte: Recht · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Nur eine Wiederholung?** (u-makke wehema, וּמַכֵּה בְהֵמָה) Die Reihenfolge ist gegenüber Vers 17 und 18 umgekehrt: erst Tier, dann Mensch. So stehen die beiden Strafen direkt nebeneinander: *erstatten* und *getötet werden*. Der Unterschied ist die Aussage. Raschi achtet darauf, dass *nefesch* fehlt. Er versteht darum hier ein *Verletzen*: beim Tier eine Wunde, beim Menschen den Schlag gegen Vater oder Mutter. Ebenso liest Raschbam beim Tier. Die Übersetzer bleiben bei „erschlagen“.
+
+**Für Profis**
+
+- **Ein halber Vers fehlt**
+  - *Lesarten:* In der Septuaginta fehlt die erste Hälfte, „wer ein Tier erschlägt, soll es erstatten“. Die Hexapla trägt sie nach (καὶ ὁ τύπτων κτῆνος).
+  - *Wie kam es dazu?* Beide Hälften beginnen mit demselben Wort, „und wer erschlägt“ (ומכה). Da springt das Auge leicht zum zweiten (siehe Karte „Textzeugen und Abschreibfehler“). Möglich ist auch, dass jemand den Satz wegließ, weil er schon in Vers 18 steht.
+  - *Urteil:* Zur Lücke selbst: Offen. Für den hebräischen Text ist die Zeile nach Milgrom wichtig. Sie sagt zwar nichts Neues, macht aber den Spiegelbau vollständig (siehe Vers 17).
+
+Schlagworte: Textvarianten
 
 ## Levitikus 24,22
 

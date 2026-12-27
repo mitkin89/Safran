@@ -93,7 +93,14 @@ Schlagworte: Opfer · Wortbedeutung
 
 - **„Das *auf* den Eingeweiden bedeckt“** (ha-mechasse al ha-kerew, הַמְכַסֶּה עַל־הַקֶּרֶב): Sonst heißt es überall „das *die* Eingeweide bedeckt“, mit dem Objektzeichen *et* (אֶת), so in 3,3. Nur hier steht *al*, „auf“. Die Masora hält fest: einmalig, sonst in der Tora immer mit *et* (Vatikan, hebr. Hs. 14). Der Sinn ist derselbe.
 
-Schlagworte: Masora
+**Für Profis**
+
+- **Ein Wort, das niemand so erwartet**
+  - *Lesarten:* „Das *auf* den Eingeweiden bedeckt“ (על) haben der hebräische Text und die Rolle von Masada (Mas1a). Der Samaritaner hat das gewöhnliche *et* (את). Nach Milgrom haben es auch 25 hebräische Handschriften, die Septuaginta und zwei Targume.
+  - *Wie kam es dazu?* *Et* steht in 3,3, 3,9 und 3,14. Wer diese Sätze im Ohr hat, schreibt es auch hier.
+  - *Urteil:* Offen. Milgrom nennt die Zeugen und entscheidet nicht. Am Sinn ändert sich nichts. **Die Stelle zeigt aber, wozu die Masora da ist: Sie hält die ungewöhnliche Form fest, damit niemand sie glättet.**
+
+Schlagworte: Masora · Textvarianten
 
 ## Levitikus 4,9
 
@@ -139,7 +146,14 @@ Schlagworte: Satzbau
 - **Zweimal „verbrennen“** (we-saraf … jissaref, וְשָׂרַף … יִשָּׂרֵף): Erst aktiv, „er verbrennt ihn“, dann passiv, „er soll verbrannt werden“. Raschi findet den Schluss überflüssig und hört darin: Der Ort gilt auch dann, wenn dort gerade keine Asche liegt.
 - **„An einen reinen Ort“** (el makom tahor, אֶל־מָקוֹם טָהוֹר): Draußen vor dem Lager gibt es auch unreine Plätze. Raschi nennt den Platz für die Steine befallener Häuser und das Gräberfeld. Darum muss „rein“ eigens dabeistehen.
 
-Schlagworte: Masora · Wortwiederholung
+**Für Profis**
+
+- **Trägt der Hohepriester den Stier selbst hinaus?**
+  - *Lesarten:* Der hebräische Text hat die Einzahl: „*er* bringt hinaus … *er* verbrennt“ (והוציא … ושרף). Auch in 4QLevᶜ endet „er verbrennt“ auf die Einzahl. Der Samaritaner (והוציאו … ושרפו) und die Septuaginta (ἐξοίσουσιν … κατακαύσουσιν) haben „*sie*“. In Vers 21 hat die Septuaginta wieder die Mehrzahl.
+  - *Wie kam es dazu?* Bisher war „er“ der Hohepriester. Das Verbrennen macht aber unrein, und er muss rein bleiben. Mit „sie“ sind es andere.
+  - *Urteil:* Milgrom teilt die Sorge, hält die Änderung aber für unnötig. Das „er“ kann unbestimmt sein: „*man* bringt hinaus“, also „der Stier wird hinausgebracht“.
+
+Schlagworte: Masora · Wortwiederholung · Textvarianten
 
 ## Levitikus 4,13
 
@@ -169,6 +183,15 @@ Schlagworte: Schuld · Übersetzungsfrage
 - **„Durch die sie gesündigt haben“** (ascher chate'u aleha, אֲשֶׁר חָטְאוּ עָלֶיהָ): Wörtlich „die sie gesündigt haben *auf ihr*“. *Ascher* ist nur ein Bindewort. Das Fürwort am Ende sagt, welche Rolle die Sünde im Nebensatz spielt.
 - **Warum fehlt das beim Hohepriester?** (we-node'a, וְנוֹדְעָה) Ibn Esra: Dem Volk kann der Hohepriester sagen, was es getan hat. Ihm selbst sagt es niemand. Er muss von allein darauf kommen.
 
+**Für Profis**
+
+- **Das Volk nach dem Vorbild des Hohepriesters**
+  - *Lesarten:* Der hebräische Text ist beim Volk kürzer als beim Hohepriester. Septuaginta und Samaritaner füllen auf: Der Stier ist „*ohne Fehler*“ (ἄμωμον, תמים), wie in Vers 3. In Vers 17 heißt der Vorhang „*des Heiligtums*“ (τοῦ ἁγίου, הקדש), wie in Vers 6. In Vers 18 heißt der Altar „Altar *des Räucherwerks*“ (τῶν θυμιαμάτων, קטרת הסמים), wie in Vers 7.
+  - *Wie kam es dazu?* Zwei Abschnitte laufen fast gleich. Wer den ersten kennt, trägt im zweiten nach, was zu fehlen scheint.
+  - *Urteil:* Milgrom zieht bei „ohne Fehler“ und beim Altar den kurzen Text vor. Der ganze Abschnitt kürzt, und der Altar ist durch „im Zelt der Begegnung“ klar genug bestimmt.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 4,15
 
 **Für Anfänger**
@@ -179,7 +202,14 @@ Schlagworte: Schuld · Übersetzungsfrage
 
 - **Mehrzahl, dann Einzahl** (we-samechu … we-schachat, וְסָמְכוּ … וְשָׁחַט): „Sie stützen“, aber „er schlachtet“. Ein „Er“ ist nicht genannt. Das Hebräische setzt so auch ein unbestimmtes „man“: „*man* schlachtet“. So Hirsch, Hoffmann und Buber-Rosenzweig; die NJPS sagt „wird geschlachtet“.
 
-Schlagworte: Subjekt
+**Für Profis**
+
+- **Schlachten die Ältesten selbst?**
+  - *Lesarten:* Der hebräische Text wechselt zur Einzahl: „*er* schlachtet“ (ושחט). Die Septuaginta bleibt in der Mehrzahl: „*sie* schlachten“ (σφάξουσιν). Ebenso macht sie es in den Versen 24, 29 und 33. Der Samaritaner hat dort „wo *sie* das Ganzopfer schlachten“ (ישחטו).
+  - *Wie kam es dazu?* Mit „sie“ läuft der Satz glatt: Die Ältesten stützen die Hände auf, und die Ältesten schlachten. Schon in 1,5 hat die Septuaginta die Mehrzahl.
+  - *Urteil:* Hoffmann sieht keinen Grund zu ändern. Selbst wenn die Ältesten gemeint wären, passt die Einzahl besser, denn schlachten kann nur einer. Milgrom findet gerade im Wechsel den Hinweis, dass *nicht* die Ältesten gemeint sind, sondern irgendjemand.
+
+Schlagworte: Subjekt · Textvarianten
 
 ## Levitikus 4,16
 
@@ -207,7 +237,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Welcher Altar?** (ha-misbeach ascher lifne, הַמִּזְבֵּחַ אֲשֶׁר לִפְנֵי) Der Name fehlt. Nur die Ortsangabe zeigt, dass es der Räucheraltar aus Vers 7 ist. Die Septuaginta ergänzt den Namen.
+- **Welcher Altar?** (ha-misbeach ascher lifne, הַמִּזְבֵּחַ אֲשֶׁר לִפְנֵי) Der Name fehlt. Nur die Ortsangabe zeigt, dass es der Räucheraltar aus Vers 7 ist. Die Septuaginta und der Samaritaner ergänzen den Namen (siehe 4,14).
 
 ## Levitikus 4,19
 
@@ -266,7 +296,14 @@ Schlagworte: Bedingungssatz · Ausleger
 - **Übersetzungen:** „Oder“: Targum Onkelos, Hirsch, NJPS. „Wenn“: Hoffmann, ähnlich Buber-Rosenzweig („macht man ihm nun bewußt“).
 - **Eine seltsame Form** (hoda, הוֹדַע): Im Hofal, dem Passiv zum Hifil, erwartet man *huda*, „es wurde bekannt gemacht“. HALOT ordnet *hoda* trotzdem dort ein, vielleicht aus einem Dialekt. Ibn Esra kennt beide Wege. Entweder ist es ein aktives Verb, und wer es mitteilt, ist weggelassen: „*man* teilte ihm mit“. Oder es ist das Passiv, denn *o* und *u* wechseln. Dazu vergleicht er Genesis 39,1, „wurde hinabgebracht“ (הוּרַד).
 
-Schlagworte: Bedingungssatz · Seltene Formen
+**Für Profis**
+
+- **„Oder“ oder „und“?**
+  - *Lesarten:* Der hebräische Text hat „*oder* ihm wird bekannt“ (או). Die Septuaginta sagt „*und* ihm wird bekannt“ (καὶ γνωσθῇ), ebenso in Vers 28.
+  - *Wie kam es dazu?* Mit „und“ gibt es nur noch *einen* Weg: Er sündigt, wird schuldig, und dann erfährt er es. So steht es auch beim Volk in Vers 14. Die Frage, was das „oder“ bedeutet, stellt sich nicht mehr.
+  - *Urteil:* Milgrom hält den hebräischen Text für ganz genau: *Entweder* entdeckt der Fürst seinen Irrtum selbst, *oder* ein anderer sagt es ihm. Hoffmann behält das Wort ebenfalls, versteht es aber als „wenn“ (siehe oben).
+
+Schlagworte: Bedingungssatz · Seltene Formen · Textvarianten
 
 ## Levitikus 4,24
 
@@ -287,6 +324,15 @@ Schlagworte: Bedingungssatz · Seltene Formen
 **Für Fortgeschrittene**
 
 - **Draußen statt drinnen** (misbach ha-ola, מִזְבַּח הָעֹלָה): Beim Hohepriester und beim ganzen Volk kam das Blut in das Zelt, an den Räucheraltar. Beim Fürsten und beim einfachen Menschen bleibt es im Hof (Raschbam). Der volle Name des Altars steht darum gleich zweimal im Vers.
+
+**Für Profis**
+
+- **„Sein Blut“ oder „sein ganzes Blut“?**
+  - *Lesarten:* Der hebräische Text hat nur „und *sein* Blut“ (ואת דמו), ebenso 4QLevᶜ. Die Septuaginta sagt „sein *ganzes* Blut“ (τὸ πᾶν αἷμα αὐτοῦ).
+  - *Wie kam es dazu?* In den Versen 7, 18, 30 und 34 steht überall „ganz“. Nur hier fehlt es. Die Übersetzung macht die Reihe gleichmäßig.
+  - *Urteil:* Offen. Hoffmann bemerkt die Lücke im hebräischen Text und berichtet, was die Weisen daraus lernen: Manchmal gießt man nicht alles Blut an den Sockel. Das gilt etwa, wenn es in mehreren Gefäßen steht und nur eines für den Altar gebraucht wurde. **Das fehlende Wort trägt für sie also eine Regel.**
+
+Schlagworte: Textvarianten
 
 ## Levitikus 4,26
 
@@ -357,6 +403,15 @@ Schlagworte: Zeitformen · Opfer
 **Für Fortgeschrittene**
 
 - **Zweimal „bringen“** (jawi … jewi'enna, יָבִיא … יְבִיאֶנָּה): Das erste Verb nennt den Fall, das zweite das Gebot: „*Wenn* er ein Schaf bringt, *soll* er ein weibliches bringen.“ Ibn Esra umschreibt es ebenso.
+
+**Für Profis**
+
+- **Ein Schaf, ausdrücklich weiblich**
+  - *Lesarten:* Der hebräische Text hat das männliche *kewes* (כבש), der Samaritaner das weibliche *kisba* (כשבה).
+  - *Wie kam es dazu?* Verlangt ist ein weibliches Tier. Da stört das männliche Wort am Anfang. Der Samaritaner beseitigt den Widerspruch schon dort.
+  - *Urteil:* Milgrom nennt die Änderung unnötig, denn „weiblich“ folgt im selben Vers. Er gibt aber zu, dass *kewes* hier auffällt. Sonst bezeichnet es das junge männliche Schaf.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 4,33
 

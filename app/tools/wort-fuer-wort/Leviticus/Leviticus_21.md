@@ -11,7 +11,14 @@
 - **Übersetzungen:** Das *Volk*: Hirsch („Volksgenossen“), Hoffmann, Buber-Rosenzweig. Die *Verwandten*: NJPS.
 - **Zweimal „sagen“** (emor … we-amarta, אֱמֹר … וְאָמַרְתָּ): Erst Befehl, dann Perfekt mit „und“, das ihn fortsetzt. Raschi hört in der Verdoppelung: Die Großen sollen auf die Kleinen achten.
 
-Schlagworte: Wortbedeutung · Übersetzungsfrage
+**Für Profis**
+
+- **„Seine Verwandten“ oder „sein Volk“?**
+  - *Lesarten:* Der hebräische Text hat die Mehrzahl (בעמיו), die oft „Verwandte“ heißt. Die Einzahl „in seinem *Volk*“ (בעמו) haben der Samaritaner und eine Rolle aus Qumran (4Q26a). Ebenso übersetzen die Targume Onkelos und Pseudo-Jonatan. Die Septuaginta sagt „in *ihrem* Volk“ (ἐν τῷ ἔθνει αὐτῶν).
+  - *Wie kam es dazu?* Beide Formen trennt nur ein Jod, und „Volk“ ist das geläufigere Wort. Der Samaritaner hat die Einzahl auch in den Versen 4, 14 und 15.
+  - *Urteil:* Milgrom bleibt bei der Mehrzahl und übersetzt „unter seinen Verwandten“. Die Einzahl verfälsche, worum es dem Verbot geht. Der Septuaginta wirft er Verwirrung vor: Sie gibt das Wort im Kapitel mit drei verschiedenen Ausdrücken wieder.
+
+Schlagworte: Wortbedeutung · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 21,2
 
@@ -49,7 +56,14 @@ Schlagworte: Familie · Satzbau
 - **Wer ist der „baal“?** (baal be-ammaw, בַּעַל בְּעַמָּיו) Der Vers ist dunkel. *Baal* heißt „Besitzer, Herr“ und auch „Ehemann“. Erstens der *Ehemann*: Er verunreinige sich nicht an seiner Frau. So liest Raschbam für alle Priester. Raschi schränkt ein: nur an einer Frau, die er nicht hätte heiraten dürfen, denn sie „entweiht“ ihn. Zweitens der *Herr*, ein Großer unter seinen Leuten. Diese Deutung führt Ibn Esra für die Überlieferung an. Luzzatto denkt an den Hohepriester. **Davon hängt ab, ob der Vers einen neuen Fall nennt, die Ehefrau, oder das Verbot aus Vers 1 mit seinem Grund wiederholt.**
 - **Übersetzungen:** *Ehemann, angeheiratet*: Hirsch, Buber-Rosenzweig („Gatte“), NJPS. *Herr, Großer*: Targum Onkelos, Peschitta, Hoffmann.
 
-Schlagworte: Übersetzungsfrage · Wortbedeutung
+**Für Profis**
+
+- **Wo ist der „baal“ in der Septuaginta?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben „baal“ (בעל), „Ehemann“ oder „Herr“. Die Septuaginta hat an dieser Stelle „plötzlich“ (ἐξάπινα).
+  - *Wie kam es dazu?* Milgrom vergleicht Numeri 4,20: Dort übersetzt die Septuaginta mit demselben Wort „kewalla“ (כבלע), „im Nu“. Es hat fast dieselben Buchstaben wie „baal“, nur anders geordnet.
+  - *Urteil:* Milgrom folgt der Septuaginta nicht. Er hält mit Paran das Wort „baal“ (בעל) selbst für einen Schreibfehler: Jemand habe den Anfang des folgenden Wortes „unter seinen Leuten“ (בעמיו) versehentlich doppelt geschrieben. Denn „baal“ steht sonst nicht allein, sondern etwa als „Mann einer Frau“. Hoffmann behält das Wort und erklärt es mit Onkelos als „Herr“.
+
+Schlagworte: Übersetzungsfrage · Wortbedeutung · Textvarianten
 
 ## Levitikus 21,5
 
@@ -61,10 +75,17 @@ Schlagworte: Übersetzungsfrage · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **Geschrieben und gelesen** (jikrechu, יִקְרְחוּ): Im Text steht am Ende ein He (יקרחה), gelesen wird *-u*, „sie scheren“ (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). Die Mehrzahl passt zu den beiden folgenden Verben.
-- **Aus Trauer** (korcha be-roscham, קָרְחָה בְּרֹאשָׁם): Der Vers nennt keinen Anlass. Raschi, Raschbam und Ibn Esra ergänzen „wegen eines Toten“, wie es in Deuteronomium 14,1 steht. Auch die Septuaginta schreibt es dazu (ἐπὶ νεκρῷ). In Deuteronomium ist nur die Stelle „zwischen euren Augen“ genannt, hier der ganze Kopf.
+- **Aus Trauer** (korcha be-roscham, קָרְחָה בְּרֹאשָׁם): Der Vers nennt keinen Anlass. Raschi, Raschbam und Ibn Esra ergänzen „wegen eines Toten“, wie es in Deuteronomium 14,1 steht. Zur Septuaginta siehe unten. In Deuteronomium ist nur die Stelle „zwischen euren Augen“ genannt, hier der ganze Kopf.
 - **„Einschnitt“** (saratet, שָׂרָטֶת): Diese Form gibt es nur hier. In 19,28 heißt es *seret* (שֶׂרֶט). Ibn Esra hört die Einzahl: auch nicht *ein* Schnitt.
 
-Schlagworte: Trauer · Ketiv und Qere
+**Für Profis**
+
+- **Ein He zu viel und ein Zusatz**
+  - *Lesarten:* *Geschrieben* steht im hebräischen Text „jkrchh“ (יקרחה), *gelesen* wird die Mehrzahl „sie scheren“ (יקרחו). So schreibt auch der Samaritaner. Die Septuaginta redet die Priester zuerst an, „ihr sollt nicht scheren“ (οὐ ξυρηθήσεσθε), und fügt „wegen eines Toten“ hinzu (ἐπὶ νεκρῷ).
+  - *Wie kam es dazu?* Gleich danach folgt „Glatze“ (קרחה), das auf He endet. Der Schreiber hatte dieses Wort wohl schon vor Augen. Die Septuaginta klingt dagegen wie Deuteronomium 14,1. Dort heißt es „ihr“ und „für einen Toten“.
+  - *Urteil:* Milgrom erklärt mit Hartley das geschriebene He aus dem Nachbarwort. Den Zusatz „wegen eines Toten“ führt er vermutungsweise auf Deuteronomium zurück. Gemeint sind auch nach ihm nur Trauerbräuche.
+
+Schlagworte: Trauer · Ketiv und Qere · Textvarianten
 
 ## Levitikus 21,6
 
@@ -77,6 +98,15 @@ Schlagworte: Trauer · Ketiv und Qere
 
 - **„Sie bringen dar“** (hem makriwim, הֵם מַקְרִיבִם): Das Objekt steht vorn, dann folgt „*sie*“ mit Partizip. Das betont die Personen und beschreibt eine dauernde Aufgabe. Darum folgt noch einmal: Sie sollen heilig sein.
 - **„Heiligkeit“** (kodesch, קֹדֶשׁ): Am Schluss steht nicht das Eigenschaftswort vom Anfang, sondern das Nomen. Wörtlich: „Sie sollen *Heiligkeit* sein.“ Hirsch übersetzt „ein Heiligtum“, Buber-Rosenzweig „Ausheiligung“. Hoffmann und die NJPS sagen beide Male „heilig“.
+
+**Für Profis**
+
+- **„Heilige“ oder „Heiligkeit“?**
+  - *Lesarten:* Am Schluss hat der hebräische Text das Nomen „Heiligkeit“ (קדש). Der Samaritaner wiederholt das Eigenschaftswort vom Anfang, „heilig“ in der Mehrzahl (קדישים), ebenso die Septuaginta (ἅγιοι).
+  - *Wie kam es dazu?* Der Vers beginnt mit „heilig sollen sie sein“. Mit demselben Wort am Ende wird er rund. Außerdem ist es ungewöhnlich, Menschen „Heiligkeit“ zu nennen.
+  - *Urteil:* Milgrom bleibt beim Nomen, weil es die schwierigere Lesart ist. Er kennt es für Priester nur noch in Esra 8,28.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 21,7
 
@@ -103,7 +133,16 @@ Schlagworte: Ehe · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **Wer ist „du“?** (we-kiddaschto, וְקִדַּשְׁתּוֹ) Bisher ging es um die Priester in der dritten Person. „Du“ ist das Volk Israel, vielleicht Mosche als sein Vertreter (Hoffmann). Raschi versteht das Verb schärfer: auch gegen seinen Willen.
-- **„Der *euch* heiligt“** (mekaddischchem, מְקַדִּשְׁכֶם): Partizip Piel mit „euch“. Man erwartet „der *ihn* heiligt“, wie in Vers 15. Ibn Esra: „euch alle“, Priester und Volk. Die Septuaginta und der samaritanische Text haben „der *sie* heiligt“ (ὁ ἁγιάζων αὐτούς). Dann geht es nur um die Priester.
+- **„Der *euch* heiligt“** (mekaddischchem, מְקַדִּשְׁכֶם): Partizip Piel mit „euch“. Man erwartet „der *ihn* heiligt“, wie in Vers 15. Ibn Esra: „euch alle“, Priester und Volk. Andere Zeugen haben „der *sie* heiligt“, dann geht es nur um die Priester (siehe unten).
+
+**Für Profis**
+
+- **Wen heiligt der EWIGE, „euch“ oder „sie“?**
+  - *Lesarten:* „Der *euch* heiligt“ (מקדשכם) hat der hebräische Text. „Der *sie* heiligt“ (מקדשם) haben der Samaritaner, die Rolle 11Q1 aus Qumran und die Septuaginta (ὁ ἁγιάζων αὐτούς).
+  - *Wie kam es dazu?* Nur ein Kaf macht den Unterschied. Der Vers spricht von den Priestern, darum fällt „euch“ auf. In 22,32 steht „der euch heiligt“ ebenfalls am Ende eines Abschnitts. Milgrom fragt, ob das Wort von dort hierher kam, damit es beide Kapitel einrahmt.
+  - *Urteil:* Milgrom neigt zu „sie“, wie in 22,9 und 22,16, auch wenn in seiner Übersetzung „euch“ steht. Erklärungen wie die von Ibn Esra, „euch alle“, hält er für gezwungen.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 21,9
 
@@ -117,7 +156,14 @@ Schlagworte: Ehe · Wortbedeutung
 - **„Sie entweiht sich“ oder „sie beginnt“?** (techel, תֵחֵל) Die Form ist selten. Die Wurzel חלל hat beide Bedeutungen. Ibn Esra berichtet, dass viele „beginnen“ hören, und entscheidet sich für „entweihen“. Gesenius bestimmt die Form als Nifal: „sie entweiht sich“ (Gesenius § 67t). Dafür spricht die Fortsetzung. Dort steht dieselbe Wurzel im Piel: Indem sie *sich* entweiht, entweiht sie *ihn* (Waltke S. 394). Auch Hirsch, Hoffmann, Buber-Rosenzweig und die NJPS hören nicht „beginnen“.
 - **„Die Tochter …, wenn sie“** (u-wat … ki, וּבַת … כִּי): Die Person steht vor dem „wenn“, wie „ein Mensch“ in 1,2.
 
-Schlagworte: Gleiche Wurzel · Verbform
+**Für Profis**
+
+- **Entweiht sie ihren Vater, sein Haus oder seinen Namen?**
+  - *Lesarten:* „Ihren *Vater*“ (את אביה) haben der hebräische Text, der Samaritaner und die Rolle 11Q1 aus Qumran. Eine andere Rolle, 4Q26a, hat das Wort „*Haus*“ (בית): „das Haus ihres Vaters“. So sagt es auch das Targum Pseudo-Jonatan. Die Septuaginta hat „den *Namen* ihres Vaters“ (τὸ ὄνομα τοῦ πατρὸς αὐτῆς).
+  - *Wie kam es dazu?* Kann eine Tochter ihren Vater „entweihen“? Er bleibt ja Priester. „Haus“ und „Name“ machen den Satz vielleicht leichter: Nun leidet die Familie oder ihr Ruf.
+  - *Urteil:* Milgrom übersetzt „ihren Vater“. Schon das ist nach ihm ein Bild: Der Vater darf weiter dienen, aber ein Makel fällt auf ihn. Mit „Haus“ wäre „entweihen“ vollends bildlich gebraucht.
+
+Schlagworte: Gleiche Wurzel · Verbform · Textvarianten
 
 ## Levitikus 21,10
 
@@ -180,12 +226,19 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Eine Entweihte, eine Buhlerin“** (chalala sona, חֲלָלָה זֹנָה): Zwischen den Wörtern fehlt „und“, die Reihenfolge ist gegenüber Vers 7 umgekehrt. Ibn Esra nimmt ein weggelassenes „und“ an. Die NJPS liest wieder nur *eine* Frau.
+- **„Eine Entweihte, eine Buhlerin“** (chalala sona, חֲלָלָה זֹנָה): Zwischen den Wörtern fehlt „und“, die Reihenfolge ist gegenüber Vers 7 umgekehrt. Ibn Esra nimmt ein weggelassenes „und“ an (siehe unten). Die NJPS liest wieder nur *eine* Frau.
 - **„Sondern eine Jungfrau“** (ki im betula, כִּי אִם־בְּתוּלָה): Nach *ki im* rückt das Objekt vor das Verb. Auf ihm liegt der Ton (Merwe S. 505).
 - **Aus wessen „Leuten“?** (me-ammaw, מֵעַמָּיו) Wieder die offene Frage aus Vers 1. Luzzatto und Milgrom verstehen die Priesterfamilien, Hoffmann ganz Israel. **Davon hängt ab, ob der Hohepriester nur die Tochter eines Priesters heiraten darf.**
 - **Übersetzungen:** *Volk*: Hirsch („Volksgenossen“), Hoffmann, Buber-Rosenzweig. *Verwandtschaft*: NJPS.
 
-Schlagworte: Ehe · Satzbau
+**Für Profis**
+
+- **Drei Frauen oder vier? Und schon in Vers 13 ein Zusatz**
+  - *Lesarten:* Im hebräischen Text stehen „Entweihte“ und „Buhlerin“ ohne „und“ nebeneinander (וחללה זנה). „*Und* eine Buhlerin“ haben der Samaritaner (וזונה) und die Septuaginta (καὶ πόρνην). In Vers 13 fügt die Septuaginta hinzu: eine Jungfrau „aus seinem Geschlecht“ (ἐκ τοῦ γένους αὐτοῦ).
+  - *Wie kam es dazu?* Beim „und“ geht es um ein einziges Waw. Ohne das Waw kann man beide Wörter als *eine* Frau verstehen. Der Zusatz in Vers 13 nimmt den Schluss von Vers 14 vorweg, wo die Septuaginta dieselben Worte hat.
+  - *Urteil:* Das „und“ hält Milgrom für richtig: Es sind zwei verschiedene Frauen, denn gegenüber Vers 7 sind die beiden Wörter vertauscht. Den Zusatz in Vers 13 lehnt er entschieden ab. Er würde den Schluss von Vers 14 überflüssig machen.
+
+Schlagworte: Ehe · Satzbau · Textvarianten
 
 ## Levitikus 21,15
 
@@ -287,8 +340,17 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Meine Heiligtümer“** (mikdaschaj, מִקְדָּשַׁי): Mehrzahl, obwohl es nur *ein* Zelt gibt. HALOT denkt an den Vorhang mit dem Raum dahinter. Man kann auch die beiden Orte hören, die der Vers nennt, Vorhang und Altar. So versteht ihn die NJPS. Die Septuaginta hat die Einzahl: „das Heiligtum seines Gottes“ (τὸ ἅγιον τοῦ θεοῦ αὐτοῦ).
+- **„Meine Heiligtümer“** (mikdaschaj, מִקְדָּשַׁי): Mehrzahl, obwohl es nur *ein* Zelt gibt. HALOT denkt an den Vorhang mit dem Raum dahinter. Man kann auch die beiden Orte hören, die der Vers nennt, Vorhang und Altar. So versteht ihn die NJPS. Zur Septuaginta siehe unten.
 - **„Der *sie* heiligt“** (mekaddescham, מְקַדְּשָׁם): Die Endung „sie“ passt auf die Heiligtümer, die gerade genannt sind. HALOT ordnet die Stelle so ein. In Vers 15 bezog sich dieselbe Formel auf Menschen.
+
+**Für Profis**
+
+- **„Meine Heiligtümer“ oder „das Heiligtum seines Gottes“?**
+  - *Lesarten:* „*Meine* Heiligtümer“ (מקדשי) lesen der hebräische Text und der Samaritaner. Die Septuaginta hat „das Heiligtum *seines Gottes*“ (τὸ ἅγιον τοῦ θεοῦ αὐτοῦ).
+  - *Wie kam es dazu?* So steht es in Vers 12 vom Hohepriester: „das Heiligtum seines Gottes“. Milgrom vermutet auch eine Sorge: Die Mehrzahl könnte klingen, als gäbe es mehrere Heiligtümer.
+  - *Urteil:* Milgrom verwirft die Septuaginta. Er versteht die Mehrzahl als die heiligen Dinge, die der Vers eben genannt hat, Vorhang und Altar.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 21,24
 

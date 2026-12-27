@@ -20,7 +20,14 @@
 - **„Heller Fleck“** (baheret, בַהֶרֶת): Raschi und Ibn Esra vergleichen „hell“ (בָּהִיר) in Ijob 37,21. Elf von zwölf Stellen stehen in diesem Kapitel.
 - **„Er wird *gebracht*“ oder „es wird *gemeldet*“?** (we-huwa, וְהוּבָא) Hofal, das Passiv zu „bringen“. Ibn Esra versteht den Menschen selbst, auch gegen seinen Willen. Luzzatto nennt eine andere Deutung: Der *Fall* wird vor den Priester gebracht. So die NJPS („gemeldet“).
 
-Schlagworte: Fachwort · Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Drei Flecken oder nur einer?**
+  - *Lesarten:* Der hebräische Text zählt drei Hautflecken auf, jeweils mit „oder“ (שאת או ספחת או בהרת). Die Septuaginta hat dafür *einen* Ausdruck: „ein hell glänzendes Mal“ (οὐλὴ σημασίας τηλαυγής). Einige ihrer Handschriften setzen vor „glänzend“ ein „oder“ (ἤ).
+  - *Wie kam es dazu?* Die drei Fachwörter sind selten. Milgrom vermutet, dass der Übersetzer sich nicht zu helfen wusste und sie zu einem einzigen Begriff verschmolz.
+  - *Urteil:* Milgrom folgt dem hebräischen Text. Jedes der drei Wörter müsse ein eigenes Merkmal haben.
+
+Schlagworte: Fachwort · Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 13,3
 
@@ -131,6 +138,15 @@ Schlagworte: Übersetzungsfrage · Satzbau
 
 - **„Er schließt ihn nicht ein“** (lo jasgirennu, לֹא יַסְגִּרֶנּוּ): Die Woche der Absonderung soll einen Zweifel klären. Hier ist nichts mehr zu klären, „denn er ist unrein“. Ibn Esra hört im Hifil: Der Priester *befiehlt*, dass man ihn einschließt.
 
+**Für Profis**
+
+- **„Nicht“ einschließen oder einschließen?**
+  - *Lesarten:* „Er schließt ihn *nicht* ein“ (לא יסגרנו) steht im hebräischen Text. In der Septuaginta fehlt das „nicht“: „und er sondert ihn ab“ (καὶ ἀφοριεῖ αὐτόν). Andere griechische Handschriften haben es (καὶ οὐκ ἀφοριεῖ), ebenso Aquila (οὐκ ἀποκλείσει) und Symmachus.
+  - *Wie kam es dazu?* Ohne „nicht“ lautet der griechische Satz genau wie in Vers 5. Ob er von dort stammt, ist offen.
+  - *Urteil:* Milgrom bleibt beim hebräischen Text und hält den Satz für nötig. Nach Vers 4 könnte man sonst meinen, auch dieser Kranke müsse erst eine Woche warten, obwohl die Zeichen schon klar sind.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 13,12
 
 **Für Anfänger**
@@ -195,10 +211,17 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„An ihm, an seiner Haut“** (wo we-oro, בוֹ־בְעֹרוֹ): „Fleisch“ steht als Thema vorn und wird zweimal aufgenommen: zuerst allgemein („an ihm“), dann genau („an seiner Haut“).
+- **„An ihm, an seiner Haut“** (wo we-oro, בוֹ־בְעֹרוֹ): „Fleisch“ steht als Thema vorn und wird zweimal aufgenommen: zuerst allgemein („an ihm“), dann genau („an seiner Haut“). Zu den Textzeugen siehe unten.
 - **„Und es ist geheilt“** (we-nirpa, וְנִרְפָּא): Nifal, „geheilt werden“. Raschi: An der geheilten Stelle kommt ein neuer Fleck.
 
-Schlagworte: Fachwort · Satzbau
+**Für Profis**
+
+- **„An ihm, an seiner Haut“: zweimal dasselbe?**
+  - *Lesarten:* Der hebräische Text hat beides (בו בערו). Der Samaritaner hat nach Milgrom nur „an ihm“ (בו). Septuaginta (ἐν τῷ δέρματι αὐτοῦ) und Peschitta haben nur „an seiner Haut“.
+  - *Wie kam es dazu?* S. R. Driver und H. A. White vermuten einen Schreibfehler: Der Schreiber wollte „an seiner Haut“ (בערו) schreiben, setzte zu früh an und schrieb „an ihm“ (בו). Dann folgte das richtige Wort. Beide beginnen mit Bet.
+  - *Urteil:* Driver und White halten „an ihm“ für verschrieben. Die Doppelung sei eher aramäisch als hebräisch, und in Vers 24 stehe nur „an seiner Haut“. Milgrom führt ihre Ansicht an. Hoffmann behält beides und versteht: „an ihm, *nämlich* an seiner Haut“.
+
+Schlagworte: Fachwort · Satzbau · Textvarianten
 
 ## Levitikus 13,19
 
@@ -286,6 +309,15 @@ Schlagworte: Klang · Übersetzungsfrage
 
 - **„Wenn sie sich wirklich ausbreitet“** (im paso tifse, אִם־פָּשֹׂה תִפְשֶׂה): Vor „wenn“ fehlt hier das „und“, das in den Versen 7, 22 und 35 steht. Der Satz schließt unmittelbar an die Untersuchung an. Das Urteil lautet jetzt voll „ein Befall von *zaraat*“ (nega zaraat, נֶגַע צָרַעַת), in Vers 22 stand nur „ein Befall“.
 
+**Für Profis**
+
+- **Ein Geschwür in der Brandwunde?**
+  - *Lesarten:* Der hebräische Text endet mit „ein Befall von Zaraat ist es“. Die Septuaginta fügt hinzu: „im *Geschwür* ist er ausgebrochen“ (ἐν τῷ ἕλκει ἐξήνθησεν). Hier geht es aber um eine *Brandwunde*. Denselben Zusatz hat sie in Vers 22.
+  - *Wie kam es dazu?* Der Satz stammt aus Vers 20. Dort geht es wirklich um ein Geschwür. In Vers 22 passt er noch, hier nicht mehr. Bei gleich gebauten Abschnitten wandert ein Satz leicht mit. In Vers 25 sagt auch die Septuaginta richtig „in der Brandwunde“ (ἐν τῷ κατακαύματι).
+  - *Urteil:* Schon Origenes, der im 3. Jahrhundert n. die griechischen Fassungen mit dem hebräischen Text verglich, kennzeichnete die Worte in beiden Versen als Überschuss (nach der Ausgabe von F. Field).
+
+Schlagworte: Textvarianten
+
 ## Levitikus 13,28
 
 **Für Fortgeschrittene**
@@ -327,7 +359,16 @@ Schlagworte: Fachwort · Seltenes Wort
 **Für Fortgeschrittene**
 
 - **„Sein Aussehen ist nicht tief“** (en mar'ehu amok, אֵין־מַרְאֵהוּ עָמֹק): *En* verneint hier einen Satz mit bestimmtem Subjekt und bekommt trotzdem keine Endung. Joüon findet das auffällig (S. 570). In Vers 34 steht die gewöhnlichere Form *enennu*.
-- **Übersetzungen:** Kein *schwarzes* Haar: Hirsch, Hoffmann, Buber-Rosenzweig, die NJPS. Kein *gelbes* Haar: Septuaginta (ξανθίζουσα). Sie macht aus dem fehlenden guten Zeichen ein fehlendes schlechtes.
+- **Übersetzungen:** Kein *schwarzes* Haar: Hirsch, Hoffmann, Buber-Rosenzweig, die NJPS. Kein *gelbes* Haar: Septuaginta (siehe unten). Sie macht aus dem fehlenden guten Zeichen ein fehlendes schlechtes.
+
+**Für Profis**
+
+- **Kein schwarzes oder kein gelbes Haar?**
+  - *Lesarten:* „Schwarz“ (שחר) hat der hebräische Text, „gelblich“ (ξανθίζουσα) die Septuaginta.
+  - *Wie kam es dazu?* In den Versen 30 und 32 geht es um *gelbes* Haar, das Zeichen der Krankheit. Knobel und Keil hielten „schwarz“ darum für einen Schreibfehler. Denkbar ist auch der umgekehrte Weg: Die Septuaginta gleicht an die Nachbarverse an.
+  - *Urteil:* Hoffmann und Milgrom bleiben bei „schwarz“, beide wegen Vers 37: Dort ist schwarzes Haar das Zeichen der Heilung. Nur wenn es *fehlt*, muss der Kranke warten, sagt Hoffmann. Dass kein gelbes Haar da ist, stecke für ihn schon in „sein Aussehen ist nicht tief“.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 13,32
 
@@ -557,10 +598,17 @@ Schlagworte: Wortbildung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Stechend“, „fressend“ oder „verflucht“?** (mam'eret, מַמְאֶרֶת) Partizip im Hifil von מאר. Dieselbe Wurzel steht nur noch in Vers 52, in 14,44 und beim „stechenden Dorn“ in Ezechiel 28,24. Ibn Esra schließt von dort auf „schmerzend“, ähnlich HALOT. „Fluch“ (מְאֵרָה) lehnt er ab, weil das zweite Mem zur Wurzel gehöre. Raschbam zieht gerade dieses Wort heran und versteht „Mangel“. Milgrom folgt der Septuaginta: „hartnäckig“ (ἔμμονος).
-- **Übersetzungen:** *Zehrend*: Targum Onkelos, Hirsch („verderblicher“), Buber-Rosenzweig („fressender Aussatz“). *Bösartig*: Hoffmann, die NJPS. *Bitter*: wohl die Peschitta.
+- **„Stechend“, „fressend“ oder „verflucht“?** (mam'eret, מַמְאֶרֶת) Partizip im Hifil von מאר. Dieselbe Wurzel steht nur noch in Vers 52, in 14,44 und beim „stechenden Dorn“ in Ezechiel 28,24. Ibn Esra schließt von dort auf „schmerzend“, ähnlich HALOT. „Fluch“ (מְאֵרָה) lehnt er ab, weil das zweite Mem zur Wurzel gehöre. Raschbam zieht gerade dieses Wort heran und versteht „Mangel“. Milgrom versteht „hartnäckig“ (siehe unten).
+- **Übersetzungen:** *Zehrend*: Targum Onkelos (zu seinen Lesarten siehe unten), Hirsch („verderblicher“), Buber-Rosenzweig („fressender Aussatz“). *Bösartig*: Hoffmann, die NJPS. *Bitter*: wohl die Peschitta.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Onkelos: „stechend“ oder „mangelhaft“?**
+  - *Lesarten:* Die Handschriften des Targum Onkelos gehen auseinander. Die einen haben ein Wort mit Sajin (מחזרא), „stechend“, die anderen eines mit Samech (מחסרא), „mangelhaft“.
+  - *Wie kam es dazu?* Nur ein Buchstabe ist verschieden, und beide klingen fast gleich. Jede Lesart passt zu einer Deutung des hebräischen Wortes: „stechend“ zum Dorn in Ezechiel 28,24, „mangelhaft“ zu „Mangel“ (siehe oben). Ramban las die Form mit Sajin.
+  - *Urteil:* Nach Milgrom haben die besseren Texte „mangelhaft“. Er verweist auf die Ausgabe von A. Sperber. Für das hebräische Wort selbst folgt er der Septuaginta („hartnäckig“, ἔμμονος): Es steht hier an derselben Stelle wie „alt geworden“ in Vers 11.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 13,52
 
@@ -604,7 +652,14 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 - **„In seiner Glatze oder in seiner Stirnglatze“** (be-karachto o we-gabbachto, בְּקָרַחְתּוֹ אוֹ בְגַבַּחְתּוֹ): Die Wörter für den kahlen Kopf (Vers 42) dienen als Bild für den Stoff. Raschi nennt zwei Erklärungen. Mit Onkelos: *abgetragene* oder *neue* Stellen. Nach dem Wortbild: *Hinterseite* und *Vorderseite*. So auch Ibn Esra mit Saadja.
 - **Übersetzungen:** *Alt* und *neu*: Targum Onkelos, Peschitta, ähnlich Hirsch („im Abgetragenen oder Vollwolligen“). *Zwei Seiten*: Hoffmann („Hinterseite“ und „Vorderseite“), Buber-Rosenzweig („Glatzseite“ und „Plattseite“), die NJPS.
 
-Schlagworte: Verbstämme · Einmaliges Wort · Bildsprache
+**Für Profis**
+
+- **„Seine Farbe“ oder „seine Augen“?**
+  - *Lesarten:* Der hebräische Text hat die Einzahl (עינו), der Samaritaner die Mehrzahl (עיניו). Die Septuaginta übersetzt „Aussehen“ (τὴν ὄψιν).
+  - *Wie kam es dazu?* Es geht um ein einziges Jod. In den Versen 5 und 37 steht die Mehrzahl, und dort denken manche an die Augen des Priesters.
+  - *Urteil:* Milgrom nennt die Lesart des Samaritaners eindeutig falsch. Hier hat der Fleck seine Farbe nicht *verändert*, und für „Farbe“ steht im Hebräischen immer die Einzahl.
+
+Schlagworte: Verbstämme · Einmaliges Wort · Bildsprache · Textvarianten
 
 ## Levitikus 13,56
 

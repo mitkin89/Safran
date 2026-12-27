@@ -58,6 +58,15 @@ Schlagworte: Reinheit · Status constructus
 - **Übersetzungen:** Das *Tier ist ihm* unrein: Hirsch. *Er wird dadurch* unrein: Hoffmann, Buber-Rosenzweig, NJPS. In der Sache ist beides dasselbe.
 - **„Nach aller seiner Unreinheit“** (le-chol tum'ato, לְכֹל טֻמְאָתוֹ): Eine Kurzform für „welcher Art sie auch sei“. Raschi hört darin die Fälle aus den Kapiteln 12 bis 15.
 
+**Für Profis**
+
+- **Warum steht hier „*unreines* Kleingetier“?**
+  - *Lesarten:* Der hebräische Text sagt nur „irgendein Kleingetier, das ihm unrein ist“. „*Unreines* Kleingetier“ (שרץ טמא) haben der Samaritaner, eine Rolle aus Qumran (4QLevᵉ) und die Septuaginta (ἀκαθάρτου).
+  - *Wie kam es dazu?* Milgrom vermutet eine Verdeutlichung. Es gibt auch Kleingetier, das rein ist und gegessen werden darf, nämlich die Heuschrecken in 11,21 und 22.
+  - *Urteil:* Milgrom hält das Wort für ganz überflüssig, denn „das ihm unrein ist“ folgt sofort.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 22,6
 
 **Für Anfänger**
@@ -208,6 +217,15 @@ Schlagworte: Übersetzungsfrage · Verbform
 - **Von „er“ zu „sie“** (korbano … jakriwu, קָרְבָּנוֹ … יַקְרִיבוּ): Der Satz beginnt mit „jeder, der *sein* Opfer bringt“ und wechselt zu „*ihre* Gelübde, die *sie* bringen“. *Isch isch* meint jeden einzelnen und damit viele.
 - **Ein Satz ohne Ende** (isch isch, אִישׁ אִישׁ): Der Vers nennt nur den Fall. Der Hauptsatz folgt in Vers 19. Hirsch setzt darum einen Doppelpunkt.
 
+**Für Profis**
+
+- **Zweimal dieselben drei Buchstaben**
+  - *Lesarten:* Der hebräische Text hat „vom Fremdling in Israel“. „Vom Fremdling, *der* in Israel *wohnt*“ (הגר הגר) haben der Samaritaner, eine Rolle aus Qumran (4QLevᵇ) und vierzehn hebräische Handschriften. Die alten Übersetzungen gehen in dieselbe Richtung, zum Beispiel die Septuaginta: „die sich ihnen angeschlossen haben“ (τῶν προσκειμένων πρὸς αὐτούς).
+  - *Wie kam es dazu?* *Ha-ger*, „der Fremdling“, und *ha-gar*, „der wohnt“, schreibt man ohne Vokale genau gleich. Ein Schreiber kann das zweite Wort für eine Verdoppelung gehalten und ausgelassen haben. Er kann es ebenso gut zugesetzt haben.
+  - *Urteil:* Offen. Der alte Midrasch Sifra deutet beide Wörter. Ob er sie auch so *gelesen* hat, ist nach Hoffmann nicht sicher.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 22,19
 
 **Für Anfänger**
@@ -240,7 +258,14 @@ Schlagworte: Übersetzungsfrage · Verbform
 - **Was heißt „lefalle neder“?** (le-falle neder, לְפַלֵּא־נֶדֶר) Die Wurzel פלא kennt man von *pele*, „Wunder“. Der Grundgedanke ist: Etwas hebt sich vom Gewöhnlichen ab. Im Piel steht das Verb nur dreimal, immer mit „Gelübde“ (noch in Numeri 15,3 und 15,8). Ibn Esra: *aussprechen*, deutlich erklären. Raschi: *absondern* durch sein Wort. HALOT: ein besonderes Gelübde *erfüllen*. **Davon hängt ab, ob das Opfer beim Ablegen des Gelübdes gebracht wird oder zu seiner Erfüllung.** In der Sache passt das zweite, denn das Opfer folgt dem Versprechen.
 - **Übersetzungen:** *Aussprechen, deutlich machen*: Hoffmann („Gelübdeausspruchs“), NJPS. *Besondern*: Buber-Rosenzweig. *Vorsatz*: Hirsch („Gelobungsvorsatz“).
 
-Schlagworte: Gelübde · Wortbedeutung
+**Für Profis**
+
+- **Gehört die freiwillige Gabe zum Gelübde?**
+  - *Lesarten:* Der hebräische Text trennt: „um ein Gelübde auszusprechen, oder *als* freiwillige Gabe“ (לנדבה). Dem Samaritaner fehlt das „als“ (נדבה). Dann hängen beide Wörter am selben Verb: „um ein Gelübde oder eine Gabe auszusprechen“. Die Septuaginta fügt noch hinzu: „oder an euren Festen“ (ἢ ἐν ταῖς ἑορταῖς ὑμῶν).
+  - *Wie kam es dazu?* Beim Samaritaner geht es um einen einzigen Buchstaben, das Lamed. Die Worte über die Feste stehen in Numeri 15,3 in einer sehr ähnlichen Reihe. Von dort sind sie wohl herübergekommen.
+  - *Urteil:* Milgrom hält den hebräischen Text für richtig. Auch in Numeri 15,3 hat „Gabe“ eine eigene Präposition und steht damit für sich.
+
+Schlagworte: Gelübde · Wortbedeutung · Textvarianten
 
 ## Levitikus 22,22
 
@@ -256,7 +281,14 @@ Schlagworte: Gelübde · Wortbedeutung
 - **Was ist „jabbelet“?** (jabbelet, יַבֶּלֶת) Auch dieses Wort steht nur hier. *Warze*: Septuaginta (μυρμηκιῶντα), Raschi, Hirsch, HALOT. *Geschwür*: Hoffmann („Blatter“), Milgrom. *Eiterauswuchs*: Buber-Rosenzweig. Ibn Esra setzt es mit *teballul* aus 21,20 gleich und räumt ein: Hier müsse man sich auf die Überlieferung stützen.
 - **„Ein Feueropfer … davon“** (we-ische … mehem, וְאִשֶּׁה … מֵהֶם): Vom Friedensopfer kommen nur Stücke auf den Altar. Auch sie dürfen nicht von einem fehlerhaften Tier sein (Luzzatto).
 
-Schlagworte: Seltene Wörter · Opfer
+**Für Profis**
+
+- **Ein Fehler mehr in der Liste**
+  - *Lesarten:* Der hebräische Text nennt sechs Fehler. Eine Rolle aus Qumran (4QLevᵇ) hat nach der Flechte noch „oder mit zerdrückten Hoden“ (או מרוח אשך). In einer anderen Rolle (11QpaleoLevᵃ) haben „Warze“ und „Flechte“ die Plätze getauscht.
+  - *Wie kam es dazu?* In 21,20 steht dieselbe Reihe für die Priester: Krätze, Flechte, zerdrückte Hoden. Wer sie im Ohr hatte, schrieb leicht auch hier weiter.
+  - *Urteil:* Offen. Milgrom stellt nur die beiden überlieferten Listen nebeneinander. Dem Ausdruck aus 21,20 entsprechen nach ihm in unserem Kapitel die vier Wörter in Vers 24.
+
+Schlagworte: Seltene Wörter · Opfer · Textvarianten
 
 ## Levitikus 22,23
 
@@ -298,7 +330,14 @@ Schlagworte: Opfer · Übersetzungsfrage
 - **„Ihr Verderbnis“** (moschchatam, מָשְׁחָתָם): Von „verderben“ (שׁחת), mit vorangestelltem Mem und der Endung „ihr“ (Ibn Esra). Genau so geschrieben heißt das Wort in Exodus 40,15 „ihre *Salbung*“. Dort gehört das Mem zur Wurzel (משׁח) und das Taw zur Endung. Die Masora stellt beide Stellen zusammen: zweimal, in zwei Bedeutungen (Vatikan, hebr. Hs. 14).
 - **Wer opfert?** (mi-jad ben nechar, מִיַּד בֶּן־נֵכָר) Erstens der Fremde selbst. Er schickt ein Tier, und der Priester soll es nicht nehmen. So Raschi und Hoffmann. Zweitens ein Israelit, der das Tier vom Fremden *gekauft* hat. So Luzzatto. Sein Grund ist das letzte Wort: „*euch*“ (לָכֶם) wird es nicht angenommen. Diese Wendung meint nach ihm immer den Eigentümer des Opfers. **Davon hängt ab, ob der Vers von Opfern der Völker handelt oder vom Kauf der Tiere.**
 
-Schlagworte: Masora · Gleichklang
+**Für Profis**
+
+- **„Ihr Verderbnis ist an ihnen“ oder „verdorben sind sie“?**
+  - *Lesarten:* Der hebräische Text hat „ihr Verderbnis ist an ihnen“ (משחתם בהם). In einer Rolle aus Qumran (11QpaleoLevᵃ) steht „verdorben sind sie“ (משחתים הם). Der Samaritaner hat eine Mischung (משחיתים בהם).
+  - *Wie kam es dazu?* Schreibt man die Wörter ohne Abstand, unterscheiden sie sich kaum: ein Jod mehr, ein Bet weniger. Aus dem Nomen mit „ihr“ wird so eine Mehrzahl.
+  - *Urteil:* Milgrom übersetzt den hebräischen Text. Zur Rolle nennt er nach Freedman und Mathews zwei Möglichkeiten, ein Partizip („Beschädigte“) oder ein Nomen („Verdorbene“). Der Sinn bleibt nahe beieinander.
+
+Schlagworte: Masora · Gleichklang · Textvarianten
 
 ## Levitikus 22,26
 
@@ -342,6 +381,15 @@ Schlagworte: Tiere · Subjekt
 
 - **„Zu eurem Wohlgefallen“** (li-rzonchem, לִרְצֹנְכֶם): Raschi verbindet es mit Vers 30: Schon beim Schlachten soll man vorhaben, das Fleisch rechtzeitig zu essen. Dann findet es Gefallen. Daneben nennt er die Deutung „mit eurem Willen, bewusst“. Luzzatto: Es gefällt, wenn ihr auch andere davon essen lasst.
 
+**Für Profis**
+
+- **Ein He zu wenig?**
+  - *Lesarten:* Der hebräische Text endet „zu eurem Wohlgefallen schlachtet“ (תזבחו), ohne Objekt. „Schlachtet *es*“ (תזבחהו) haben der Samaritaner, die Septuaginta (θύσετε αὐτό), die Peschitta und fünf hebräische Handschriften.
+  - *Wie kam es dazu?* Beide Formen trennt nur ein He. In 19,5 steht derselbe Satz mit „es“. Entweder ging hier das He verloren, oder andere haben nach 19,5 ergänzt.
+  - *Urteil:* Milgrom hält mit D. N. Freedman für möglich, dass das He aus Versehen ausgefallen ist.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 22,30
 
 **Für Anfänger**
@@ -362,6 +410,15 @@ Schlagworte: Tiere · Subjekt
 
 - **Sind das zwei Dinge?** (u-schemartem … wa-asitem, וּשְׁמַרְתֶּם … וַעֲשִׂיתֶם) Raschi: Das erste ist das Lernen, das zweite das Tun. Ibn Esra: das erste im Herzen, das zweite in der Tat. Die NJPS fasst beide zusammen: „treu befolgen“.
 
+**Für Profis**
+
+- **Fehlte „Ich bin der EWIGE“?**
+  - *Lesarten:* Der hebräische Text schließt den Vers mit diesen Worten. Sie fehlen beim Samaritaner und in wichtigen Handschriften der Septuaginta. Auch in einer Rolle aus Qumran (4QLevᵇ) endet der Vers schon mit „tut sie“.
+  - *Wie kam es dazu?* Dieselbe Formel steht auch in den Versen 30, 32 und 33. Wo sie so oft kommt, kann sie leicht hinzuwachsen oder verloren gehen.
+  - *Urteil:* Umstritten. Hartley will sie wegen der Häufung streichen. Milgrom behält sie: Mit denselben Worten endet Vers 33, und so rahmen sie den Schluss des Kapitels.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 22,32
 
 **Für Anfänger**
@@ -373,7 +430,14 @@ Schlagworte: Tiere · Subjekt
 - **Durch wen geheiligt?** (we-nikdaschti, וְנִקְדַּשְׁתִּי) Der Nifal nennt keinen, der es tut. Hirsch hört eine Bitte: „*laßt* mich geheiligt werden“. Hoffmann hört einen Willen: „vielmehr *will* ich“. Die NJPS liest eine Absicht: „*damit* ich geheiligt werde“. Gemeint ist in jedem Fall das Verhalten der Menschen.
 - **„Inmitten der Kinder Israels“** (be-toch bene Jisrael, בְּתוֹךְ בְּנֵי יִשְׂרָאֵל): Raschi betont die Öffentlichkeit und denkt an den, der für Gottes Namen sein Leben einsetzt. Auf diesem Vers beruht der Ausdruck *Kiddusch ha-Schem*, „Heiligung des Namens“. Ibn Esra hört eine andere Anrede: „Ihr“ sind die *Priester*, denn von den Israeliten ist in der dritten Person die Rede.
 
-Schlagworte: Gottesname · Gleiche Wurzel
+**Für Profis**
+
+- **„Der *euch* heiligt“ oder „der *sie* heiligt“?**
+  - *Lesarten:* Der hebräische Text und die Septuaginta haben „euch“ (ὁ ἁγιάζων ὑμᾶς). Der Samaritaner hat „sie“ (מקדשם). Damit wären die Priester gemeint.
+  - *Wie kam es dazu?* Beide Wörter unterscheidet nur ein Kaf: מקדשכם und מקדשם. „Der sie heiligt“ steht im selben Kapitel in den Versen 9 und 16.
+  - *Urteil:* Milgrom bleibt bei „euch“. Seit Vers 18 sind auch die Israeliten angeredet. Also heiligt Gott hier das ganze Volk.
+
+Schlagworte: Gottesname · Gleiche Wurzel · Textvarianten
 
 ## Levitikus 22,33
 

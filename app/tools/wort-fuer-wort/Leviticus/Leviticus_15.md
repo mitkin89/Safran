@@ -31,7 +31,14 @@ Schlagworte: Fachwort · Bezugswort · Übersetzungsfrage
 - **Zwei Fälle, ein Urteil** (rar … o hechtim, רָר … אוֹ־הֶחְתִּים): In beiden ist „sein Fleisch“ das Subjekt. Im ersten fließt es, mit dem Ausfluss als Objekt. Im zweiten ist es verstopft. Raschi: Der Ausfluss ist dick und verschließt den Weg. Raschbam: Er ist fest geworden und klebt an. Beides ist „seine Unreinheit“. Das Wort *tum'ato* (טֻמְאָתוֹ) rahmt den Satz.
 - **„*Von* seinem Ausfluss“** (mi-sowo, מִזּוֹבוֹ): *Min* nennt hier die Ursache, „wegen“. Hirsch: „*durch* seinen Ausfluß“. Die NJPS versteht dagegen eine Trennung: verstopft, „so dass kein Ausfluss da ist“.
 
-Schlagworte: Einmaliges Wort · Verbstämme
+**Für Profis**
+
+- **Übersprang ein Schreiber einen Satzteil?**
+  - *Lesarten:* Drei Zeugen haben einen längeren Text. Der Samaritaner: „… verschlossen von seinem Ausfluss, *unrein ist er, alle Tage, da sein Fleisch fließt oder* sein Fleisch verschlossen ist von seinem Ausfluss“ (טמא הוא כל ימי זוב בשרו או החתים בשרו מזובו). Die Septuaginta: „dies ist seine Unreinheit *an ihm*, alle Tage …“ (ἐν αὐτῷ πᾶσαι αἱ ἡμέραι ῥύσεως σώματος αὐτοῦ). Von einer Rolle aus Qumran (11QpaleoLev) sind nur die Worte „an ihm alle Tage“ (בו כל ימי) und ein weiterer Buchstabe erhalten. Das „an ihm“ teilt sie mit der Septuaginta.
+  - *Wie kam es dazu?* „Von seinem Ausfluss“ (מזובו) steht im langen Text zweimal. Springt das Auge vom ersten zum zweiten, fällt alles dazwischen aus (siehe Karte „Textzeugen und Abschreibfehler“). Hoffmann erklärt es umgekehrt: Man habe den Vers erweitert, um ihn an Vers 25 anzugleichen. Dort steht bei der Frau „alle Tage“ (כל ימי).
+  - *Urteil:* Milgrom hält mit D. N. Freedman und E. Tov den längeren Text für den ursprünglichen. Welche der drei Fassungen die beste ist, lässt er offen. Hoffmann sieht nur eine vermeintliche Verbesserung und bleibt beim kurzen Text. **Der lange Text sagt eigens, dass die Unreinheit so lange dauert wie der Ausfluss.**
+
+Schlagworte: Einmaliges Wort · Verbstämme · Textvarianten
 
 ## Levitikus 15,4
 
@@ -124,7 +131,14 @@ Schlagworte: Bezugswort
 - **Ein Nebenumstand** (we-jadaw lo schataf, וְיָדָיו לֹא־שָׁטַף): Das Objekt steht vor dem Verb und das Perfekt danach. So unterbricht der Satz die Handlung: „*ohne* seine Hände gespült zu haben“ (Hoffmann).
 - **Nur die Hände?** (we-jadaw, וְיָדָיו) Wörtlich ja. Ibn Esra gibt zu, dass der einfache Wortlaut so klingt, folgt aber der Überlieferung: „Hände“ steht für den ganzen Körper. Gemeint ist der *saw*, der noch nicht gebadet hat. So erklärt auch Raschi. Raschbam hält „Hände“ für ein verhüllendes Wort wie „Fleisch“ in Vers 2. Hoffmann findet dafür keinen Beleg. **Davon hängt ab, ob gespülte Hände schon genügen oder erst das Bad.**
 
-Schlagworte: Wortwahl · Satzbau
+**Für Profis**
+
+- **„Seine Hände“ oder „seine Hand“?**
+  - *Lesarten:* Der hebräische Text und die Septuaginta (τὰς χεῖρας) haben „seine Hände“ (וידיו). Der Samaritaner und nach Milgrom auch vier hebräische Handschriften haben „seine Hand“ (וידו).
+  - *Wie kam es dazu?* Es geht um ein einziges Jod, das man nicht hört.
+  - *Urteil:* Milgrom hält „seine Hand“ für vielleicht richtig: Nur die Hand, die berührt, muss gespült sein.
+
+Schlagworte: Wortwahl · Satzbau · Textvarianten
 
 ## Levitikus 15,12
 
@@ -162,6 +176,15 @@ Schlagworte: Wortbedeutung · Akzente · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Er kommt vor den EWIGEN“** (u-wa lifne, וּבָא לִפְנֵי): Beim geheilten Kranken in 14,11 stellt der Priester den Mann auf. Der *saw* kommt selbst. Zum Opfer aus zwei Tauben siehe 1,14 und 12,8.
+
+**Für Profis**
+
+- **„Er kommt“ oder „er bringt“?**
+  - *Lesarten:* Der hebräische Text sagt „und er *kommt* vor den EWIGEN“ (ובא). Die Septuaginta sagt „und er *bringt* sie“ (καὶ οἴσει αὐτά).
+  - *Wie kam es dazu?* In Vers 29 bringt die Frau ihre Tauben (והביאה). Daran gleicht die Septuaginta den Mann an.
+  - *Urteil:* Milgrom sieht darin klar eine Angleichung. In Vers 29 passe „bringen“. Hier folgt aber noch „und er gibt sie“, darum genügt „er kommt“.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 15,15
 
@@ -210,11 +233,18 @@ Schlagworte: Fachwort · Wortfeld
 
 **Für Fortgeschrittene**
 
-- **„Eine Frau, die ein Mann beschläft“** (jischkaw isch otah, יִשְׁכַּב אִישׁ אֹתָהּ): „Frau“ steht als Thema voran und wird mit *otah* aufgenommen. Punktiert ist *otah*, „sie“ als Objekt. HALOT vermutet hier und an ähnlichen Stellen ein ursprüngliches „*mit* ihr“ (itta), das ohne Vokale gleich geschrieben wird. In Vers 33 steht dafür *im*, „mit“. Der samaritanische Text liest statt „ein Mann“ hier „*ihr* Mann“.
+- **„Eine Frau, die ein Mann beschläft“** (jischkaw isch otah, יִשְׁכַּב אִישׁ אֹתָהּ): „Frau“ steht als Thema voran und wird mit *otah* aufgenommen. Punktiert ist *otah*, „sie“ als Objekt. HALOT vermutet hier und an ähnlichen Stellen ein ursprüngliches „*mit* ihr“ (itta), das ohne Vokale gleich geschrieben wird. In Vers 33 steht dafür *im*, „mit“.
 - **Zwei Bedeutungen von „schichwat sera“?** (schichwat sara, שִׁכְבַת־זָרַע) Luzzatto achtet auf das Verb. Nach „ausgehen“ und „sein“ (Verse 16 und 17) meint *schichwa* die Schicht. Nach „liegen“ wie hier meint es das *Beiliegen*. Dann ist es kein zweites Objekt, sondern die Art des Liegens. HALOT hält für alle drei Verse am „Samenerguss“ fest.
 - **Übersetzungen:** *Mit Samenerguss*: Hirsch, Hoffmann. *Mit Ablagerung*: Buber-Rosenzweig („mit Samenablagerung beiliegt“). Nur der *Beischlaf*: NJPS.
 
-Schlagworte: Wortbedeutung · Satzbau
+**Für Profis**
+
+- **„Ein Mann“ oder „ihr Mann“?**
+  - *Lesarten:* „Ein Mann“ (איש) haben der hebräische Text und die Septuaginta (ἀνήρ). Der Samaritaner hat „ihr Mann“ (אישה), hier und in Vers 24.
+  - *Wie kam es dazu?* Am Wortende kommt nur ein He hinzu. So klingt das Gesetz, als spreche es allein von Eheleuten.
+  - *Urteil:* Milgrom bleibt bei „ein Mann“. Das Gesetz frage hier nicht, ob die Verbindung erlaubt ist. Es regelt nur die Reinheit.
+
+Schlagworte: Wortbedeutung · Satzbau · Textvarianten
 
 ## Levitikus 15,19
 
@@ -265,9 +295,16 @@ Schlagworte: Fachwort · Herkunft · Übersetzungsfrage
   - **„Er“, der Mensch:** Er befindet sich auf dem Lager. Raschi und Raschbam: Wer darauf liegt oder sitzt, wird unrein, auch wenn er es nicht direkt anfasst. Luzzatto: selbst wenn sie zur gleichen Zeit darauf sitzt.
   - **„Es“, ein Gegenstand:** Ibn Esra bezieht *hu* auf das „Gerät“. Es liegt auf dem Lager oder auf einem anderen Gerät. Wer es berührt, hat das Lager nur mittelbar berührt. Darum ist diese Unreinheit leichter, und das Waschen der Kleider fehlt. **Davon hängt ab, ob ein Mensch auf dem Lager ist oder ein Gegenstand darauf liegt.**
 - **Übersetzungen:** „*Er*“: Hirsch, Hoffmann. „*Es*“: Buber-Rosenzweig („nur auf dem Lager“), NJPS.
-- **Wen berührt er?** (bo, בוֹ) „Es“ oder „ihn“, also Lager oder Gerät. Die Septuaginta sagt „*sie*“ (αὐτῆς) und meint wohl die Frau.
+- **Wen berührt er?** (bo, בוֹ) „Es“ oder „ihn“, also Lager oder Gerät. Die Septuaginta denkt an die Frau (siehe unten).
 
-Schlagworte: Bezugswort · Übersetzungsfrage
+**Für Profis**
+
+- **„Es“, „er“ oder „sie“ auf dem Lager?**
+  - *Lesarten:* Der hebräische Text hat *hu* (הוא), „er“ oder „es“. Der Samaritaner hat „sie“ (היא), also die Frau. Auch die Septuaginta denkt an die Frau: „wenn *sie* auf dem Lager ist“ (αὐτῆς οὔσης). Am Ende sagt sie „wenn er *sie* berührt“ (αὐτῆς), wo der hebräische Text „es“ (בו) hat.
+  - *Wie kam es dazu?* *Hu* und *hi* unterscheiden sich nur durch Waw oder Jod. In der Tora steht zudem oft הוא, wo man *hi* liest. Milgrom vermutet, dass die Septuaginta einen Gegensatz zu Vers 24 sucht: hier das bloße Berühren, dort das Beiliegen.
+  - *Urteil:* Milgrom lehnt „sie“ ab. Dass es unrein macht, die Frau zu berühren, steht schon in Vers 19. Er versteht „es“ als einen Gegenstand, der auf ihrem Lager oder Sitz liegt. Hoffmann versteht „er“, den Menschen, und beruft sich auf die Akzente.
+
+Schlagworte: Bezugswort · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 15,24
 
@@ -312,10 +349,17 @@ Schlagworte: Masora
 
 **Für Fortgeschrittene**
 
-- **„Wer *sie* berührt“: wen?** (bam, בָּם) *Bam* ist männliche Mehrzahl: Lager und Gerät. Die Septuaginta liest „an *ihr*“ (αὐτῆς), also die Frau. Milgrom zieht das vor. Sonst sage der Text nirgends, was für den gilt, der diese Frau selbst berührt.
+- **„Wer *sie* berührt“: wen?** (bam, בָּם) *Bam* ist männliche Mehrzahl: Lager und Gerät. Eine andere Lesart meint die Frau selbst (siehe unten).
 - **„Er wird unrein … und ist unrein“** (jitma … we-tame, יִטְמָא … וְטָמֵא): Zweimal dieselbe Wurzel. Zuerst wird festgestellt, *dass* er unrein wird. Dann folgt, was zu tun ist und bis *wann* es dauert.
 
-Schlagworte: Bezugswort
+**Für Profis**
+
+- **„Sie“ in der Mehrzahl oder „sie“, die Frau?**
+  - *Lesarten:* Der hebräische Text hat „an *ihnen*“ (בם), also Lager und Sitz. „An *ihr*“ (בה) haben nach Milgrom zwei hebräische Handschriften, ebenso die Septuaginta (αὐτῆς).
+  - *Wie kam es dazu?* Im Hebräischen ist nur der letzte Buchstabe verschieden, Mem oder He. Vers 26 sprach zuletzt von Lager und Sitz, Vers 25 von der Frau.
+  - *Urteil:* Milgrom zieht „an ihr“ vor. Dann folgt der Abschnitt dem Aufbau beim Mann: erst das Lager (Verse 4 und 26), dann der Körper (Verse 7 und 27). Mit „an ihnen“ müsste man aus Vers 19 schließen, dass nach einer Berührung dieser Frau die Kleider *nicht* zu waschen sind. Das hält er für unmöglich, denn beim Mann verlangt Vers 7 es.
+
+Schlagworte: Bezugswort · Textvarianten
 
 ## Levitikus 15,28
 
@@ -357,11 +401,18 @@ Schlagworte: Betonung · Masora
 
 **Für Fortgeschrittene**
 
-- **„Fernhalten“ oder „warnen“?** (we-hissartem, וְהִזַּרְתֶּם) Die Form ist Hifil von נזר, „absondern“. Das Nun steckt im verdoppelten Sajin. Dazu gehört *nasir*, der Nasiräer, der sich vom Wein fernhält. Raschi vergleicht Jesaja 1,4, wo das Volk „zurückweicht“. Fast gleich klingt „warnen“ (זהר), nur mit He. So liest der samaritanische Text, ähnlich die Septuaginta (εὐλαβεῖς ποιήσετε) und wohl die Peschitta. Manche sahen in unserem Wort dieses Verb mit ausgefallenem He. Ibn Esra widerspricht: Ein He fällt mitten im Wort nicht aus. Milgrom nennt einen sachlichen Grund: Vor Vorgängen, die meist unvermeidbar sind, kann man nicht warnen. **Davon hängt ab, ob Mosche und Aharon das Volk von der Unreinheit *trennen* oder davor *warnen* sollen.**
+- **„Fernhalten“ oder „warnen“?** (we-hissartem, וְהִזַּרְתֶּם) Die Form ist Hifil von נזר, „absondern“. Das Nun steckt im verdoppelten Sajin. Dazu gehört *nasir*, der Nasiräer, der sich vom Wein fernhält. Raschi vergleicht Jesaja 1,4, wo das Volk „zurückweicht“. Fast gleich klingt „warnen“ (זהר), nur mit He. So lesen es alte Textzeugen (siehe unten). **Davon hängt ab, ob Mosche und Aharon das Volk von der Unreinheit *trennen* oder davor *warnen* sollen.**
 - **Übersetzungen:** *Trennen, fernhalten*: Targum Onkelos, Hoffmann. Beides verbunden: Hirsch (sie „lehren“, sich fernzuhalten). *Warnen*: NJPS. *Weihen*: Buber-Rosenzweig, wohl nach *nasir*, „dem Geweihten“.
 - **Woran könnten sie sterben?** (be-tum'atam be-tamme'am, בְּטֻמְאָתָם בְּטַמְּאָם) Zweimal *be-*: „*wegen* ihrer Unreinheit, *indem* sie verunreinigen“. Ibn Esra: Das zweite erklärt das erste. Nicht das Unreinsein ist gefährlich. Gefährlich ist, damit das Heiligtum unrein zu machen.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **„Fernhalten“ oder „warnen“?**
+  - *Lesarten:* „Haltet fern“ (והזרתם) hat der hebräische Text, „warnt“ (והזהרתם) der Samaritaner. Die Septuaginta sagt „macht … vorsichtig“ (εὐλαβεῖς ποιήσετε). Auch die Peschitta hat wohl „warnt“.
+  - *Wie kam es dazu?* Es geht um ein He in der Wortmitte, das man kaum hört. Manche halten „warnen“ auch im hebräischen Text für möglich, mit ausgefallenem He (M. Görg, bei Milgrom). Ibn Esra widerspricht: Ein He falle mitten im Wort nicht aus.
+  - *Urteil:* Milgrom und Hoffmann bleiben bei „fernhalten“. Vor Vorgängen, die meist unvermeidbar sind, könne man nicht warnen, sagt Milgrom. Außerdem *warne* in der Bibel der Prophet (Ezechiel 33,7–9), der Priester *lehre*.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 15,32
 

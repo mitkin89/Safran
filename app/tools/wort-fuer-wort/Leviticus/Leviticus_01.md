@@ -10,7 +10,14 @@
 - **Wer ruft?** (wajikra … wajedabber, וַיִּקְרָא … וַיְדַבֵּר) Der erste Satz nennt den Rufenden nicht. Erst beim zweiten Verb steht der Name: „und der EWIGE redete“. Hoffmann und die NJPS ziehen ihn nach vorn, Buber-Rosenzweig lässt ihn an seinem Platz. Raschbam erklärt das Rufen aus dem Ende des vorigen Buches: Mosche konnte nicht ins Zelt kommen (Exodus 40,35). Darum bezieht er „aus dem Zelt“ schon auf „er rief“. Die Akzentzeichen verbinden es mit „er redete“.
 - **Das kleine Alef** (wajikra, וַיִּקְרָא): Den letzten Buchstaben schreibt man in der Torarolle klein. Die Masora merkt es eigens an (Vatikan, Urb. hebr. 1). Ein Grund ist nicht überliefert (Daʿat Mikra). Hoffmann erwägt einen Gegensatz zu Bilam: In Numeri 23,4 steht *wajikar* (וַיִּקָּר) ohne Alef, „er traf auf ihn“, wie zufällig. Luzzatto denkt an die Schreiber: Auch das nächste Wort beginnt mit Alef. Man habe den Buchstaben zuerst nur einmal geschrieben und später klein ergänzt.
 
-Schlagworte: Masora · Subjekt
+**Für Profis**
+
+- **Wer rief? Die Peschitta antwortet sofort**
+  - *Lesarten:* Im hebräischen Text und in der Septuaginta steht der Gottesname erst beim zweiten Verb. Die Peschitta setzt ihn schon hinter das erste: „Und *der EWIGE* rief“ (bei Milgrom).
+  - *Wie kam es dazu?* Der Satz lässt den Leser kurz warten. Die Peschitta nimmt ihm das ab.
+  - *Urteil:* Milgrom sieht darin eine Deutung, keinen anderen hebräischen Text. In seiner Übersetzung macht er es genauso.
+
+Schlagworte: Masora · Subjekt · Textvarianten
 
 ## Levitikus 1,2
 
@@ -70,10 +77,17 @@ Schlagworte: Sühne · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **Wer schlachtet?** (we-schachat, וְשָׁחַט) Die Einzahl „er schlachtet“ führt die Sätze aus Vers 4 fort. Gemeint ist also der, der das Opfer bringt. Erst beim Blut nennt der Vers die Priester, und das Verb wechselt in die Mehrzahl. Raschi und Luzzatto schließen daraus: Bis hierher darf es jeder tun. Ibn Esra denkt dagegen schon beim Schlachten an einen Priester.
-- **Übersetzungen:** „*Er*“ schlachtet: Hirsch, Hoffmann. „*Man*“ oder unpersönlich: Buber-Rosenzweig, NJPS. „*Sie*“: Septuaginta (σφάξουσι).
+- **Übersetzungen:** „*Er*“ schlachtet: Hirsch, Hoffmann. „*Man*“ oder unpersönlich: Buber-Rosenzweig, NJPS. „*Sie*“: Septuaginta (siehe unten).
 - **„Sie bringen das Blut nahe“** (we-hikriwu, וְהִקְרִיבוּ): Dasselbe Verb wie „darbringen“ in Vers 2. Hier meint es das Auffangen und Hintragen des Blutes zum Altar (Raschbam).
 
-Schlagworte: Subjekt · Opfer
+**Für Profis**
+
+- **„Er schlachtet“ oder „sie schlachten“?**
+  - *Lesarten:* Der hebräische Text hat die Einzahl (ושחט). Die Septuaginta hat die Mehrzahl (σφάξουσι). In Vers 6 geht es ebenso weiter: „er zieht ab“ und „er zerlegt“ im hebräischen Text, „*sie* ziehen ab“ (והפשיטו) und „*sie* zerlegen“ (ונתחו, μελιοῦσιν) beim Samaritaner und in der Septuaginta.
+  - *Wie kam es dazu?* Hoffmann erklärt es aus der späteren Praxis: Damals schlachteten zunächst die Lewiten (Ezechiel 44,10–11; 2 Chronik 30,17). Wer das vor Augen hatte, erwartete nicht mehr den, der das Opfer bringt.
+  - *Urteil:* Hoffmann hält die Mehrzahl für eine Verbesserung und bleibt bei „er“. Milgrom versteht ebenso den Opfernden, fügt aber hinzu: Schlachten durfte jeder. **Es geht also darum, wie viel der einfache Mensch an seinem Opfer selbst tut.**
+
+Schlagworte: Subjekt · Opfer · Textvarianten
 
 ## Levitikus 1,6
 
@@ -94,7 +108,16 @@ Schlagworte: Subjekt · Opfer
 
 **Für Fortgeschrittene**
 
-- **„Die Söhne Aharons, *des Priesters*“** (bene Aharon ha-kohen, בְּנֵי אַהֲרֹן הַכֹּהֵן): In den Versen 5, 8 und 11 steht „die Priester“ (הַכֹּהֲנִים) und meint die Söhne. Hier steht die Einzahl und meint Aharon. Die Septuaginta, die Peschitta und der samaritanische Text haben auch hier die Mehrzahl. Hoffmann hält das für eine Angleichung. Er findet im hebräischen Text einen eigenen Sinn: Der Dienst kommt eigentlich Aharon zu, die Söhne vertreten ihn.
+- **„Die Söhne Aharons, *des Priesters*“** (bene Aharon ha-kohen, בְּנֵי אַהֲרֹן הַכֹּהֵן): In den Versen 5, 8 und 11 steht „die Priester“ (הַכֹּהֲנִים) und meint die Söhne. Hier steht die Einzahl und meint Aharon. Andere alte Zeugen haben auch hier die Mehrzahl (siehe unten). Hoffmann findet in der Einzahl einen eigenen Sinn: Der Dienst kommt eigentlich Aharon zu, die Söhne vertreten ihn.
+
+**Für Profis**
+
+- **„Des Priesters“ oder „die Priester“?**
+  - *Lesarten:* „Aharon, *der Priester*“ (הכהן) hat der hebräische Text. „*Die Priester*“ haben der Samaritaner (הכהנים), die Septuaginta (οἱ ἱερεῖς), die Peschitta und nach Milgrom auch eine Rolle aus Qumran (4QLevᵇ).
+  - *Wie kam es dazu?* Beide Richtungen sind denkbar. Vielleicht glich jemand den Vers an die Verse 5, 8 und 11 an. Vielleicht rutschte umgekehrt die Einzahl herein, weil „Aharon“ oft „der Priester“ heißt und die Verben davor in der Einzahl stehen.
+  - *Urteil:* Umstritten. Hoffmann hält die Mehrzahl für eine Angleichung. Milgrom hält sie für möglicherweise ursprünglich. Er nennt aber auch den Vorschlag von R. Rendtorff, dass hier zuerst nur „der Priester“ stand.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 1,8
 
@@ -134,6 +157,15 @@ Schlagworte: Opfer · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **„Und wenn vom Kleinvieh“** (we-im min ha-zon, וְאִם־מִן־הַצֹּאן): Der zweite Fall nach „wenn … vom Rind“ in Vers 3. Die Reihenfolge ist umgestellt. Dort steht „Ganzopfer“ vorn, hier das Tier, denn das ist jetzt das Neue. Die Sorten folgen dem Oberbegriff wie in Vers 2: erst *zon*, dann „Schafe oder Ziegen“.
+
+**Für Profis**
+
+- **Das Schaf nach dem Vorbild von Rind und Vogel**
+  - *Lesarten:* Der hebräische Text ist knapp: „vom Kleinvieh sein Opfer … zum Ganzopfer“. Der Samaritaner stellt „Ganzopfer“ nach vorn und ergänzt „dem EWIGEN“ (עלה קרבנו ליהוה). Am Ende fügt er an: „zum Eingang des Zeltes der Begegnung soll er es bringen“. Die Septuaginta ergänzt das Aufstützen der Hand (ἐπιθήσει τὴν χεῖρα).
+  - *Wie kam es dazu?* Die Zusätze stammen aus den Nachbarabschnitten: der Anfang aus Vers 14, der Eingang aus Vers 3, die Hand aus Vers 4. So soll jeder Fall gleich vollständig sein.
+  - *Urteil:* Hoffmann nennt den Umbau am Anfang ein Missverständnis. Vom Kleinvieh kann auch ein Friedensopfer kommen, darum steht „zum Ganzopfer“ als zweite Bedingung dahinter. Vögel gibt es als freiwillige Gabe nur beim Ganzopfer. Zur Hand erklärt Milgrom mit Abarbanel, warum sie hier fehlen darf: Vers 4 spricht vom „Kopf des *Ganzopfers*“ und gilt damit für alle Tiere.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 1,11
 
@@ -195,7 +227,14 @@ Schlagworte: Tiere · Herkunft
 - **Nicht „gefunden“** (we-nimza, וְנִמְצָה): Mit Alef am Ende hieße das gleich klingende Wort „es wird gefunden“ (נִמְצָא). Deshalb hält die Masora fest: einmalig, mit He geschrieben (London, Add. Ms. 15282).
 - **Stimmt die Reihenfolge?** (we-hiktir … we-nimza, וְהִקְטִיר … וְנִמְצָה) Erst wird der Kopf verbrannt, dann das Blut ausgedrückt? Nach dem einfachen Sinn, sagt Raschi, ist die Folge umgestellt: Das Blut ist vorher schon ausgepresst. Luzzatto erklärt es ähnlich. Der Vers nennt zuerst das Wichtigste und trägt dann nach, was beim Abkneifen zu beachten ist.
 
-Schlagworte: Seltene Wörter · Masora
+**Für Profis**
+
+- **An die Wand oder an den Sockel?**
+  - *Lesarten:* Der hebräische Text sagt „an die *Wand* des Altars“ (קיר). Die Septuaginta sagt „zum *Sockel*“ (πρὸς τὴν βάσιν).
+  - *Wie kam es dazu?* Milgrom vermutet hinter der Übersetzung eine Regel der Weisen: Blut, das man an die Seite des Altars wirft, könnte die Rampe treffen, und das Opfer wäre ungültig. Auch in Deuteronomium 12,27 spricht die Septuaginta vom Sockel, ebenso die Tempelrolle aus Qumran.
+  - *Urteil:* Milgrom bleibt bei der Wand. Ein Vogel hat so wenig Blut, dass man es gleich am Altar ausdrückt. **Nach dieser Erklärung zeigt der Sockel, wie man das Opfer später verstand, und keinen anderen hebräischen Text.**
+
+Schlagworte: Seltene Wörter · Masora · Textvarianten
 
 ## Levitikus 1,16
 
@@ -211,7 +250,18 @@ Schlagworte: Seltene Wörter · Masora
 - **Übersetzungen:** *Federn, Gefieder*: Hirsch, Buber-Rosenzweig. *Inhalt, Unrat, Speise*: Targum Onkelos, Peschitta, Hoffmann, NJPS.
 - **Kropf oder Hinterteil?** (mur'ato, מֻרְאָתוֹ) Raschi, Luzzatto, Hoffmann und HALOT verstehen den Kropf, Milgrom das Hinterteil, mit dem sich der Darm herausziehen lässt.
 
-Schlagworte: Seltene Wörter · Übersetzungsfrage
+**Für Profis**
+
+- **Ein kleiner Buchstabe und die Federn**
+  - *Lesarten:* Der hebräische Text hat „mit *ihrer* noza“ (בנצתה), ebenso 4QLevᵇ. Der Samaritaner hat „mit *seiner* noza“ (בנצתו). Die Septuaginta sagt nur „mit den Federn“ (σὺν τοῖς πτεροῖς).
+  - *Wie kam es dazu?* „Ihre“ gehört zum Kropf, „seine“ zum Vogel. Am Ende des Wortes steht dafür nur He oder Waw. Hoffmann vermutet, dass auch der griechische Übersetzer „seine“ las und an *alle* Federn des Vogels dachte.
+  - *Urteil:* Hoffmann nennt „seine“ eine falsche Lesart. Für ihn verliert damit auch die Deutung „Federn“ ihre Stütze. Milgrom bleibt ebenfalls bei „ihre“, versteht aber trotzdem Federn: die an diesem Körperteil.
+- **Kropf oder Galle?**
+  - *Lesarten:* Der hebräische Text schreibt *mur'ato* mit Alef (מראתו), der Samaritaner ohne (מרתו). Milgrom versteht das samaritanische Wort als „seine Gallenblase“.
+  - *Wie kam es dazu?* Das Wort ist selten, und ein Alef in der Wortmitte hört man kaum. Ohne Alef sieht es aus wie ein Wort von „bitter“ (מרר).
+  - *Urteil:* Milgrom verzeichnet die Lesart, übernimmt sie aber nicht. Er denkt an das Hinterteil (siehe oben). Alter findet das nicht sicher genug und bleibt beim Kropf.
+
+Schlagworte: Seltene Wörter · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 1,17
 

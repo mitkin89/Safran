@@ -18,7 +18,14 @@
 - **Übersetzungen:** „Ihr sollt heilig *werden*“: Buber-Rosenzweig. „Heilig sollt ihr *sein*“: Hirsch, Hoffmann, NJPS.
 - **„Denn heilig bin ich“** (ki kadosch ani, כִּי קָדוֹשׁ אֲנִי): Die Begründung sagt nicht „so heilig *wie* ich“. Sie nennt den Grund, kein Maß.
 
-Schlagworte: Heiligkeit · Wortbedeutung
+**Für Profis**
+
+- **„Die *ganze* Gemeinde“ oder nur „die Gemeinde“?**
+  - *Lesarten:* „Zu der *ganzen* Gemeinde“ (אל כל עדת) haben der hebräische Text und der Samaritaner. In der Septuaginta fehlt „ganz“ (τῇ συναγωγῇ). Auch in der Rolle 11Q1 aus Qumran stand es vielleicht nicht, doch ist sie gerade hier beschädigt.
+  - *Wie kam es dazu?* Die beiden kurzen Wörter „zu“ (אל) und „ganz“ (כל) enden mit demselben Buchstaben. Das Auge springt leicht vom ersten Lamed zum zweiten, und „ganz“ ist verloren (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Milgrom bleibt mit D. N. Freedman beim längeren Text. Für ihn passt „ganz“ auch zur Sache: Dieses Kapitel ist so wichtig, dass Mosche es allen vortragen soll.
+
+Schlagworte: Heiligkeit · Wortbedeutung · Textvarianten
 
 ## Levitikus 19,3
 
@@ -29,9 +36,16 @@ Schlagworte: Heiligkeit · Wortbedeutung
 **Für Fortgeschrittene**
 
 - **„Jeder … ihr“** (isch … tira'u, אִישׁ … תִּירָאוּ): „Ein Mann“ steht für „jeder“, das Verb wechselt in die Mehrzahl. Raschi nennt das den einfachen Sinn: jeder von euch.
-- **Die Mutter zuerst** (immo we-awiw, אִמּוֹ וְאָבִיו): In den Zehn Geboten steht der Vater vorn. Raschi: Ein Kind fürchtet eher den Vater und ehrt eher die Mutter. Die Tora nennt jeweils den zuerst, der zu kurz käme. Ibn Esra: Ein kleines Kind kennt zuerst nur die Mutter. Septuaginta und Peschitta stellen die gewohnte Folge her.
+- **Die Mutter zuerst** (immo we-awiw, אִמּוֹ וְאָבִיו): In den Zehn Geboten steht der Vater vorn. Raschi: Ein Kind fürchtet eher den Vater und ehrt eher die Mutter. Die Tora nennt jeweils den zuerst, der zu kurz käme. Ibn Esra: Ein kleines Kind kennt zuerst nur die Mutter. Zu den alten Übersetzungen siehe „Für Profis“.
 
-Schlagworte: Wortstellung
+**Für Profis**
+
+- **Wer steht zuerst, Mutter oder Vater?**
+  - *Lesarten:* „Seine Mutter und seinen Vater“ haben der hebräische Text und der Samaritaner. „Seinen Vater und seine Mutter“ haben die Septuaginta (πατέρα αὐτοῦ καὶ μητέρα αὐτοῦ), die Peschitta und ein palästinisches Targum (Neofiti).
+  - *Wie kam es dazu?* In den Zehn Worten steht der Vater vorn (Exodus 20,12). Wer diese Folge im Ohr hat, stellt sie leicht auch hier her. In 21,2 geschieht dasselbe: Dort steht der Vater in der Septuaginta, in der Peschitta und beim Samaritaner vorn.
+  - *Urteil:* Milgrom hält die Umstellung für eine mögliche Angleichung an die Zehn Worte und folgt dem hebräischen Text. Auch Hoffmann legt die Folge mit der Mutter zugrunde.
+
+Schlagworte: Wortstellung · Textvarianten
 
 ## Levitikus 19,4
 
@@ -247,7 +261,14 @@ Schlagworte: Das kleine „le-“ · Übersetzungsfrage
 - **Übersetzungen:** *Unecht*: Septuaginta („verfälscht“, κίβδηλον), Hoffmann („falsches Gewand“). *Gemischt*: Buber-Rosenzweig („Mengstoff“), NJPS. Unübersetzt: Targum Onkelos, Hirsch.
 - **„Meine Satzungen“** (et chukkotai, אֶת־חֻקֹּתַי): Raschi: Erlasse des Königs ohne genannten Grund. Ibn Esra verbindet die Satzung mit der Schöpfung: Jede Art soll für sich bleiben.
 
-Schlagworte: Herkunft · Seltene Wörter
+**Für Profis**
+
+- **Feld oder Weinberg?**
+  - *Lesarten:* „Dein *Feld*“ (שדך) hat der hebräische Text, ebenso der Samaritaner. Die Septuaginta sagt „deinen *Weinberg*“ (τὸν ἀμπελῶνά σου).
+  - *Wie kam es dazu?* Deuteronomium 22,9 verbietet zweierlei Saat im Weinberg. Von dort kam das Wort hierher.
+  - *Urteil:* Milgrom sieht eine Angleichung an Deuteronomium. Sie ändert das Gebot: Es gälte dann nur noch für den Weinberg und nicht mehr für jedes Feld.
+
+Schlagworte: Herkunft · Seltene Wörter · Textvarianten
 
 ## Levitikus 19,20
 
@@ -263,7 +284,14 @@ Schlagworte: Herkunft · Seltene Wörter
 - **Übersetzungen:** *Züchtigung*: Hoffmann, Hirsch („Disziplinarstrafe“). *Unterscheidung*: Buber-Rosenzweig. *Entschädigung*: NJPS.
 - **„Losgekauft, nicht losgekauft“** (we-hofde lo nifdata, וְהָפְדֵּה לֹא נִפְדָּתָה): Das doppelte Verb mischt zwei Stämme, Hofal und Nifal. Das ist sehr selten (Joüon S. 396).
 
-Schlagworte: Seltene Wörter · Übersetzungsfrage
+**Für Profis**
+
+- **Wer soll nicht getötet werden, beide oder nur er?**
+  - *Lesarten:* „*Sie* sollen nicht getötet werden“ (יומתו) hat der hebräische Text, ebenso in der Mehrzahl die Septuaginta (οὐκ ἀποθανοῦνται). Der Samaritaner hat die Einzahl: Die Untersuchung gilt „*ihm*“ (לו), und „*er* soll nicht getötet werden“ (יומת).
+  - *Wie kam es dazu?* Der Satz beginnt mit einem Mann, und auch die Verben ringsum stehen in der Einzahl. Der Samaritaner macht alles gleich. Dabei verschwindet die Frau aus dem Urteil.
+  - *Urteil:* Milgrom hält die Einzahl für eine Angleichung und bleibt bei „sie“. Die Mehrzahl sagt ausdrücklich, dass auch die Frau nicht getötet wird.
+
+Schlagworte: Seltene Wörter · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 19,21
 
@@ -299,7 +327,14 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 - **Übersetzungen:** *Vorhaut*: Hoffmann, Buber-Rosenzweig. *Gehemmt, verboten*: Hirsch, NJPS, ähnlich Targum Onkelos („entfernt halten“). *Unreinheit*: Septuaginta (ἀκαθαρσίαν).
 - **Einzahl und Mehrzahl** (jihje … arelim, יִהְיֶה … עֲרֵלִים): „Es soll euch *Unbeschnittene* sein“. *Pri*, „Frucht“, ist ein Sammelwort. Darum kann das Adjektiv in der Mehrzahl stehen, während das Verb in der Einzahl bleibt (Luzzatto).
 
-Schlagworte: Bildsprache · Gleiche Wurzel
+**Für Profis**
+
+- **Fehlt hier „das der EWIGE, euer Gott, euch gibt“?**
+  - *Lesarten:* Nur „in das Land“ haben der hebräische Text und der Samaritaner. Die Septuaginta fährt fort: „das der EWIGE, euer Gott, euch gibt“ (ἣν κύριος ὁ θεὸς ὑμῶν δίδωσιν ὑμῖν).
+  - *Wie kam es dazu?* Ähnliche Sätze mit „wenn ihr in das Land kommt“ nennen die Gabe des Landes, so 14,34, 23,10 und 25,2. Entweder ergänzte jemand den Satz nach diesem Muster, oder er fiel im hebräischen Text aus.
+  - *Urteil:* Umstritten. Elliger und Zakovitch halten den Zusatz für echt. Zakovitch begründet es so: Sonst fehlt die Gabe des Landes in solchen Sätzen nie. Schwartz verteidigt den kürzeren Text: Hier gehe es nur um die Bäume. Milgrom weist dieses Argument zurück und neigt zum längeren Text. Eines bleibt für ihn auffällig: In den ähnlichen Geboten sagt Gott „ich“, hier stünde „der EWIGE“.
+
+Schlagworte: Bildsprache · Gleiche Wurzel · Textvarianten
 
 ## Levitikus 19,24
 
@@ -309,9 +344,16 @@ Schlagworte: Bildsprache · Gleiche Wurzel
 
 **Für Fortgeschrittene**
 
-- **„Heiliges, Lobpreis“** (kodesch hillulim, קֹדֶשׁ הִלּוּלִים): Zwei Nomen stehen nebeneinander. Raschi: Die Frucht ist heilig, und man bringt sie nach Jeruschalajim, um dort zu loben. Der samaritanische Text hat ein Chet statt des He (חלולים). Das ist die Wurzel für „zum gewöhnlichen Gebrauch freigeben“, also „Auslösung“. Milgrom hält „Jubel“ für ursprünglich.
+- **„Heiliges, Lobpreis“** (kodesch hillulim, קֹדֶשׁ הִלּוּלִים): Zwei Nomen stehen nebeneinander. Raschi: Die Frucht ist heilig, und man bringt sie nach Jeruschalajim, um dort zu loben. Eine andere Lesart steht unten.
 
-Schlagworte: Seltene Wörter · Masora
+**Für Profis**
+
+- **Lobpreis oder Auslösung?**
+  - *Lesarten:* „Lobpreis“ (הלולים) mit He hat der hebräische Text. Auch die Septuaginta hört das Loben (αἰνετός, „lobenswert“). Der Samaritaner schreibt ein Chet (חלולים). Das ist die Wurzel für „zum gewöhnlichen Gebrauch freigeben“, also „Auslösung“.
+  - *Wie kam es dazu?* He und Chet sehen ähnlich aus und klingen verwandt. Dazu kommt Deuteronomium 20,6: Dort steht die Wurzel mit Chet für den Weinberg, dessen Früchte man zum ersten Mal genießt. Ein palästinisches Targum (Pseudo-Jonatan) sagt hier ebenfalls „ausgelöst“. Auch die Weisen kannten das Spiel mit den beiden Buchstaben.
+  - *Urteil:* Milgrom hält „Lobpreis“ für ursprünglich. Bei „Auslösung“ müsste es heißen „*vom* EWIGEN“, nicht „*für* den EWIGEN“. Hoffmann lehnt die Ansicht der Samaritaner ab, die Frucht gehöre dem Priester und werde von ihm ausgelöst.
+
+Schlagworte: Seltene Wörter · Masora · Textvarianten
 
 ## Levitikus 19,25
 
@@ -325,7 +367,14 @@ Schlagworte: Seltene Wörter · Masora
 - **Wer vermehrt?** (le-hosif lachem, לְהוֹסִיף לָכֶם) Der Infinitiv nennt kein Subjekt. Raschi: *Gott* vermehrt den Ertrag, zum Lohn für das Warten. Ibn Esra bezieht den Satz zurück auf den Lobpreis in Vers 24. Hirsch und Buber-Rosenzweig setzen den *Baum* ein. **Davon hängt ab, ob der Vers einen Segen verspricht oder beschreibt, wie der Baum trägt.**
 - **Eine Regel für „Ich bin der EWIGE, euer Gott“** (ani jhwh elohechem, אֲנִי יְהוָה אֱלֹהֵיכֶם): Luzzatto: Ohne „denn“ gehört der Name zu „euer Gott“. Steht „denn“ (ki) davor, gehört er zu „ich“. Zur Frage siehe 18,2.
 
-Schlagworte: Subjekt
+**Für Profis**
+
+- **Vermehren oder einsammeln?**
+  - *Lesarten:* „Um euch seinen Ertrag zu *vermehren*“ (להוסיף) hat der hebräische Text. Dazu passt die Septuaginta („Zugabe“, πρόσθεμα). Der Samaritaner hat „um seinen Ertrag *einzusammeln*“ (להאסיף).
+  - *Wie kam es dazu?* Die Wörter unterscheiden sich vor allem durch einen Buchstaben, Waw oder Alef. „Hinzufügen“ (יסף) und „sammeln“ (אסף) klingen ähnlich, und beides passt zu einer Ernte.
+  - *Urteil:* Elliger folgt dem Samaritaner. Milgrom widerspricht: „Sammeln“ kommt im Hifil sonst nicht vor. Außerdem wäre der Segen dann auf die Ernte des fünften Jahres beschränkt. Gemeint sei aber reicher Ertrag über viele Jahre.
+
+Schlagworte: Subjekt · Textvarianten
 
 ## Levitikus 19,26
 
@@ -340,7 +389,14 @@ Schlagworte: Subjekt
 - **Übersetzungen:** *Beim, über dem Blut*: Hirsch, Hoffmann, Buber-Rosenzweig. *Mit* seinem Blut: NJPS.
 - **Woher kommt „onen“?** (teonenu, תְעוֹנֵנוּ) Raschi: von *ona*, „Zeit“, also günstige Tage und Stunden wählen. Ihm folgen Hirsch („Zeitenwahl“) und Buber-Rosenzweig („tagwählet“). Ibn Esra: von *anan*, „Wolke“, also Wolken deuten. HALOT nennt dazu noch „plötzlich erscheinen“ und „summen“ nach arabischen Wörtern und lässt die Herkunft offen.
 
-Schlagworte: Zauberei · Herkunft
+**Für Profis**
+
+- **Auf dem Blut oder auf den Bergen?**
+  - *Lesarten:* „Über dem *Blut*“ (על הדם) haben der hebräische Text und der Samaritaner. Die Septuaginta verbietet, „auf den *Bergen*“ zu essen (ἐπὶ τῶν ὀρέων).
+  - *Wie kam es dazu?* Der Übersetzer las wohl „auf den Bergen“ (על הרים). Dalet und Resch sehen fast gleich aus, und der Rest sind wenige Buchstaben. „Auf den Bergen essen“ kennt man aus Ezechiel 18,6, als Mahl für Götzen.
+  - *Urteil:* Hoffmann nennt es falsch gelesen, nach Ezechiel. Auch Milgrom findet keinen Grund für „Berge“, weder in anderen Zeugen noch im Sinn. In 1 Samuel 14 habe die Septuaginta bei derselben Wendung das Blut stehen lassen.
+
+Schlagworte: Zauberei · Herkunft · Textvarianten
 
 ## Levitikus 19,27
 

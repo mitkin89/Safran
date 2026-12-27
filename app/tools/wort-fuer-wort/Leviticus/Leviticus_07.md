@@ -31,6 +31,15 @@
 - **„All sein Fett: den Fettschwanz und …“** (et ha-alja, אֵת הָאַלְיָה): Vor „den Fettschwanz“ steht kein „und“. Mit ihm beginnt die Aufzählung, die „all sein Fett“ erklärt. Die Wörter für die Fettstücke sind in 3,3, 3,4 und 3,9 erklärt.
 - **Warum erst hier?** (chelbo, חֶלְבּוֹ) Raschi bemerkt, dass die Fettstücke des Schuldopfers bisher nicht genannt waren. Beim Sündopfer stehen sie schon in Kapitel 4. Der Fettschwanz gehört dazu, weil das Schuldopfer ein Widder oder Lamm ist.
 
+**Für Profis**
+
+- **Ein Augensprung wie aus dem Lehrbuch**
+  - *Lesarten:* Der hebräische Text nennt „das Fett, das die Eingeweide bedeckt“, und geht dann zu den Nieren über. Samaritaner und Septuaginta haben noch ein Stück mehr: „und alles Fett, das an den Eingeweiden ist“ (ואת כל החלב אשר על הקרב; καὶ πᾶν τὸ στέαρ τὸ ἐπὶ τῶν ἐνδοσθίων).
+  - *Wie kam es dazu?* Beide Glieder enden auf „die Eingeweide“ (הקרב). Wer das erste geschrieben hatte und wieder auf die Vorlage sah, konnte beim zweiten weitermachen. Was dazwischenstand, fiel aus (siehe Karte „Textzeugen und Abschreibfehler“). In 3,9 steht die Liste vollständig.
+  - *Urteil:* Milgrom entscheidet hier gegen den hebräischen Text. Er nennt die Stelle ein Musterbeispiel für einen solchen Ausfall.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 7,4
 
 **Für Anfänger**
@@ -88,7 +97,14 @@ Schlagworte: Satzbau
 - **„Dem Priester, *ihm*“** (la-kohen lo, לַכֹּהֵן לוֹ): Eins von beiden würde genügen. Ibn Esra erklärt das zweite: Die Haut gehört *diesem* Priester und keinem anderen.
 - **Die Betonung** (olat isch, עֹלַת אִישׁ): Hier wird *ólat* auf der ersten Silbe betont, sonst *olát*. Der Ton weicht zurück, damit nicht zwei betonte Silben zusammenstoßen. Ibn Esra weist darauf hin.
 
-Schlagworte: Satzbau · Betonung
+**Für Profis**
+
+- **Wer hat dargebracht, der Priester oder die Leute?**
+  - *Lesarten:* „Das *er* dargebracht hat“ (הקריב), also der Priester: so der hebräische Text. Auch die Septuaginta denkt an ihn (ἧς αὐτὸς προσφέρει). „Das *sie* darbringen“ (יקריבו) hat der Samaritaner.
+  - *Wie kam es dazu?* Das Verb kann beides meinen: Der Priester bringt das Opfer *auf den Altar*, die Leute bringen es *herbei*. In Vers 2 steht ebenfalls eine Mehrzahl ohne Namen, „sie schlachten“.
+  - *Urteil:* Milgrom zieht den hebräischen Text vor. Nur wenn der Priester das Subjekt ist, versteht man, warum es so betont heißt: „*ihm* soll sie gehören“.
+
+Schlagworte: Satzbau · Betonung · Textvarianten
 
 ## Levitikus 7,9
 
@@ -187,7 +203,14 @@ Schlagworte: Opfer · Herkunft
 - **„Und am nächsten Tag, *und* das Übrige“** (u-mi-mochorat we-ha-notar, וּמִמָּחֳרָת וְהַנּוֹתָר): Das zweite „und“ stört. Raschi nennt es überzählig und vergleicht Genesis 36,24: „*und* Aja und Ana“. Ibn Esra erkennt darin ein „und“, das die Fortsetzung einleitet. Das Arabische hat dafür ein eigenes Wort (*fa*). Deutsch: „am nächsten Tag, *da* wird das Übrige gegessen“.
 - **Was wird wann gegessen?** (we-ha-notar mimmennu, וְהַנּוֹתָר מִמֶּנּוּ) Hirsch hört eine Erlaubnis: Auch am zweiten Tag *darf* man essen, nämlich das Übriggebliebene. Gedacht ist also nicht an zwei Portionen, sondern an einen Rest.
 
-Schlagworte: Satzbau · Opfer
+**Für Profis**
+
+- **Brauchte der Vers den letzten Satz?**
+  - *Lesarten:* Der hebräische Text sagt: „und am nächsten Tag, und das Übrige davon wird gegessen“. Die Septuaginta endet schon nach „und am nächsten Tag“ (καὶ τῇ αὔριον).
+  - *Wie kam es dazu?* Das überzählige „und“ macht den Satz schwer (siehe oben). Vielleicht wurde er deshalb gekürzt. Vielleicht stand in der hebräischen Vorlage auch weniger. Der kurze Text sagt dasselbe wie 19,6: Gegessen wird am Tag des Opfers und am nächsten.
+  - *Urteil:* Offen. Milgrom hält für möglich, dass die drei Wörter „und das Übrige davon wird gegessen“ (והנותר ממנו יאכל) nicht dazugehören. Einfacher findet er aber eine andere Lösung: Das störende Waw gehöre als Endung zum Wort davor, „am Tag *danach*“. Dann bleibt der Satz stehen.
+
+Schlagworte: Satzbau · Opfer · Textvarianten
 
 ## Levitikus 7,17
 
@@ -255,7 +278,14 @@ Schlagworte: Wortbedeutung · Subjekt
 
 - **„Unreiner Gräuel“** (schekez tame, שֶׁקֶץ טָמֵא): Luzzatto unterscheidet. *Schekez* ist jedes Kriechtier, jeder Fisch und jeder Vogel, der zum Essen verboten ist. Erst „unrein“ grenzt es ein auf die Kriechtiere, die tot unrein *machen*. Dazu passt, dass Peschitta und samaritanischer Text „Gewimmel“ (*scherez*) lesen, wie in 5,2.
 
-Schlagworte: Wortbedeutung
+**Für Profis**
+
+- **„Gräuel“ oder „Gewimmel“?**
+  - *Lesarten:* „Gräuel“ (שקץ) hat der hebräische Text. In einer Rolle aus Qumran (4Q26b) sind die ersten beiden Buchstaben erhalten (שק), und das genügt: Auch sie las „Gräuel“. Ebenso die Septuaginta (βδελύγματος). „Gewimmel, Kleintier“ (שרץ) haben der Samaritaner, die Peschitta, Targum Onkelos und einige hebräische Handschriften.
+  - *Wie kam es dazu?* Die beiden Wörter unterscheiden sich nur im mittleren Buchstaben, und beide kommen in Kapitel 11 für dieselben Tiere vor. In 5,2 steht in einer ganz ähnlichen Reihe „Gewimmel“.
+  - *Urteil:* Milgrom neigt zu „Gewimmel“. Es entspricht 5,2, und „*unreiner* Gräuel“ sagt für ihn zweimal dasselbe. Für das Gesetz mache es aber keinen Unterschied. Gemeint seien so oder so die acht Kleintiere aus 11,29–31, deren Aas durch Berührung unrein macht.
+
+Schlagworte: Wortbedeutung · Textvarianten
 
 ## Levitikus 7,22
 
@@ -413,6 +443,15 @@ Schlagworte: Wortbedeutung · Übersetzungsfrage · Herkunft
 
 - **Hilft der Vers bei der Frage aus Vers 35?** (moschcho, מָשְׁחוֹ) Hier heißt die Wurzel sicher „salben“. Wer dort „Salbung“ versteht, findet das hier bestätigt. Wer „Anteil“ versteht, kann ein Spiel mit zwei gleich klingenden Wörtern hören.
 - **„Am Tag“** (be-jom, בְּיוֹם): Ibn Esra umschreibt: „*von* dem Tag *an*“. Das passt zu „ewige Satzung für ihre Geschlechter“.
+
+**Für Profis**
+
+- **„Ewige Satzung“ oder „ewiger Anteil“?**
+  - *Lesarten:* Der hebräische Text hat hier *chukkat olam* (חקת עולם), „ewige Satzung“. Der Samaritaner hat *chok olam* (חק עולם), wie es in Vers 34 steht. Die Septuaginta hilft nicht weiter: Sie sagt in beiden Versen dasselbe (νόμιμον αἰώνιον).
+  - *Wie kam es dazu?* Es geht nur um ein Taw. Die eine Form ist weiblich, die andere männlich. *Chukka* ist die Satzung. *Chok* kann auch der Anteil sein, der jemandem zusteht (siehe Vers 34).
+  - *Urteil:* Milgrom folgt dem Samaritaner. Brust und Schenkel hießen eben noch „ewiger Anteil“, darum erwartet er dasselbe Wort auch hier. Er räumt ein, dass „Satzung“ möglich ist, denn auch Gottes Gebot, den Priestern diese Stücke zu geben, gilt für immer.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 7,37
 

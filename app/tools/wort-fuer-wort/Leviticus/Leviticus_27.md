@@ -100,6 +100,15 @@ Schlagworte: Subjekt · Gleiche Wurzel
 - **Das ganze Tier oder ein Teil?** (kol ascher jitten mimmennu, כֹּל אֲשֶׁר יִתֵּן מִמֶּנּוּ) Wörtlich „alles, was er *davon* gibt“. Raschi hört einen Teil: Wer sagt, das Bein dieses Tieres sei ein Ganzopfer, dessen Wort gilt. Luzzatto hält dagegen: Nach dem einfachen Sinn ist von der Weihe eines Teils keine Rede. Gemeint ist das einzelne Stück Vieh, das er gibt.
 - **Weiblich, dann männlich** (mimmenna … mimmennu, מִמֶּנָּה … מִמֶּנּוּ): Zuerst bezieht sich „davon“ auf das weibliche *behema*, „Vieh“. Danach steht die männliche Form.
 
+**Für Profis**
+
+- **„Von *ihr*“ oder „von *ihm*“?**
+  - *Lesarten:* Beim zweiten Mal hat der hebräische Text die männliche Form (ממנו). Die weibliche (ממנה) haben nach Milgrom einige hebräische und samaritanische Handschriften und die Peschitta. Die Septuaginta sagt „von diesen“ (ἀπὸ τούτων).
+  - *Wie kam es dazu?* Beide Formen unterscheidet nur der letzte Buchstabe, Waw oder He. Kurz vorher steht die weibliche, und „Vieh“ ist weiblich. Da schreibt man leicht zweimal dasselbe. Die Masora kannte die Gefahr: Nach Milgrom zählt sie sechs Stellen auf, an denen man *mimmenna* erwartet und *mimmennu* steht.
+  - *Urteil:* Milgrom ändert nichts. „Von ihm“ bezieht sich auf die *Gabe* (korban), und die ist männlich. Außerdem wechselt das Kapitel auch sonst zwischen männlich und weiblich.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 27,10
 
 **Für Anfänger**
@@ -113,7 +122,14 @@ Schlagworte: Subjekt · Gleiche Wurzel
 - **„Wenn er aber doch tauscht“** (hamer jamir, הָמֵר יָמִיר): Das doppelte Verb gibt Nachdruck (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Der Tausch ist verboten. Geschieht er trotzdem, wirkt er anders als gewollt: Beide Tiere sind heilig.
 - **„Gut“ und „schlecht“** (tow be-ra, טוֹב בְּרָע): Raschi: ohne Fehler und mit Fehler. Alter und Milgrom denken eher an kräftige und magere Tiere.
 
-Schlagworte: Wortfeld · Infinitivus absolutus
+**Für Profis**
+
+- **Ein Verb oder zwei?**
+  - *Lesarten:* Der hebräische Text hat zwei Verbote: nicht auswechseln und nicht tauschen. Das zweite Verb ist auch in einer Rolle aus Qumran erhalten (4QLev-Numᵃ: ימיר אתו). Septuaginta und Peschitta haben nur *ein* Verbot, griechisch „er soll es nicht tauschen“ (οὐκ ἀλλάξει αὐτό).
+  - *Wie kam es dazu?* Die Übersetzer hielten beide Verben wohl für gleichbedeutend und sagten es nur einmal.
+  - *Urteil:* Milgrom hält beide für nötig. Ein Gesetz sage nicht zweimal dasselbe. Das erste Verb verbiete den Wechsel zu einer anderen Tierart, das zweite den Tausch innerhalb derselben.
+
+Schlagworte: Wortfeld · Infinitivus absolutus · Textvarianten
 
 ## Levitikus 27,11
 

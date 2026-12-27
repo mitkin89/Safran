@@ -32,7 +32,14 @@ Schlagworte: Feste · Übersetzungsfrage
 - **„Keinerlei Arbeit“** (kol melacha, כָּל־מְלָאכָה): Bei den Festen heißt es enger „Dienstarbeit“ (siehe Vers 7). Ohne diesen Zusatz steht das Verbot in diesem Kapitel nur beim Schabbat und beim Versöhnungstag.
 - **Herkunft von „Schabbat“** (schabbat, שַׁבָּת): HALOT vergleicht das akkadische *schapattu*, den Tag des Vollmonds. Milgrom lässt eine gemeinsame Wurzel offen. Die Sache ist nach ihm verschieden, denn der Schabbat richtet sich nicht nach dem Mond.
 
-Schlagworte: Schabbat · Herkunft
+**Für Profis**
+
+- **„Wird Arbeit getan“ oder „sollst *du* Arbeit tun“?**
+  - *Lesarten:* Der hebräische Text liest passiv „wird getan“ (*te'asse*). Die Septuaginta liest „sollst du tun“ (ποιήσεις). Der Samaritaner hat eine dritte Form, mit Jod (יעשה).
+  - *Wie kam es dazu?* Die Buchstaben תעשה sind für beide Lesungen gleich, nur die Vokale wechseln (*te'asse* oder *ta'asse*). Die Anrede mit „du“ kennt man aus den Zehn Worten (Exodus 20,9 und 10).
+  - *Urteil:* Milgrom lehnt das „du“ ab. Das Passiv steht in derselben Wendung auch in Exodus 31,15 und 35,2.
+
+Schlagworte: Schabbat · Herkunft · Textvarianten
 
 ## Levitikus 23,4
 
@@ -126,7 +133,14 @@ Schlagworte: Zahlen und Maße · Übersetzungsfrage
 - **Was macht den Ausdruck schwierig?** (ha-schabbat, הַשַּׁבָּת) Gewöhnlich heißt *schabbat* der siebte Wochentag. Milgrom bemerkt, dass die gewöhnlichen Festtage hier nur *schabbaton* heißen. Ibn Esra berichtet, dass die Gegner der Überlieferung den Wochenschabbat verstehen. Er selbst stützt sich auf die Überlieferung der Weisen. Ramban findet noch einen Weg: *Schabbat* könne im ganzen Abschnitt „Woche“ heißen. Mit dem Omer beginnt dann eine neue Zählung von Wochen. **Davon hängt ab, ob das Wochenfest an ein Datum gebunden ist oder an einen Wochentag.**
 - **Übersetzungen:** *Festtag*: Targum Onkelos. „Nach dem *ersten*“ Tag: Septuaginta (τῇ ἐπαύριον τῆς πρώτης). „Ruhe-Feier“: Hoffmann. „*Dieser* Schabbat“: Hirsch. Einfach „der Schabbat“: NJPS.
 
-Schlagworte: Schabbat · Übersetzungsfrage · Omer
+**Für Profis**
+
+- **Zwei alte Übersetzungen legen sich fest**
+  - *Lesarten:* Der hebräische Text sagt „am Tag nach dem Schabbat“. Die Septuaginta sagt „am Tag nach dem *ersten*“ (τῇ ἐπαύριον τῆς πρώτης). Die Peschitta sagt „nach dem *anderen* Tag“. Das Wort „Schabbat“ meiden beide.
+  - *Wie kam es dazu?* Ein anderer hebräischer Wortlaut ist nicht bezeugt, auch der Samaritaner hat „Schabbat“. Die Übersetzer entscheiden den Streit, *welcher* Schabbat gemeint ist. Die Septuaginta denkt an den ersten Tag des Festes. Die Peschitta denkt nach Hoffmann und Milgrom an den letzten, den siebten.
+  - *Urteil:* Hoffmann findet in der Septuaginta die Überlieferung der Weisen wieder. Er stützt das mit Vers 16: Dort übersetzt sie „Schabbat“ mit „Woche“ (ἑβδομάδος). Die Deutung der Peschitta lehnt er ab.
+
+Schlagworte: Schabbat · Übersetzungsfrage · Omer · Textvarianten
 
 ## Levitikus 23,12
 
@@ -206,10 +220,21 @@ Schlagworte: Satzbau · Omer
 **Für Fortgeschrittene**
 
 - **Ein Punkt im Alef** (tawi'u, תָּבִיאּוּ): Im Alef steht sonst kein Punkt. Ibn Esra nennt die Form fremd und kennt keinen Grund. Es gibt vier solche Stellen. Der Punkt verdoppelt hier nicht. Er zeigt an, dass man das Alef als Konsonanten spricht (Joüon S. 77).
-- **„Brot der Schwingung, zwei“** (lechem tenufa schetajim, לֶחֶם תְּנוּפָה שְׁתַּיִם): „Zwei“ ist weiblich, *lechem* meist männlich. Gedacht ist an „zwei *Kuchen*“ (challot). Der samaritanische Text schreibt das Wort hinzu. Gleich danach folgt eine zweite „Zwei“, die zu „Zehntel“ gehört.
+- **„Brot der Schwingung, zwei“** (lechem tenufa schetajim, לֶחֶם תְּנוּפָה שְׁתַּיִם): „Zwei“ ist weiblich, *lechem* meist männlich. Gedacht ist an „zwei *Kuchen*“ (challot). Manche alten Zeugen schreiben das Wort hinzu, siehe unten. Gleich danach folgt eine zweite „Zwei“, die zu „Zehntel“ gehört.
 - **„Aus euren Wohnsitzen“** (mi-moschewotechem, מִמּוֹשְׁבֹתֵיכֶם): Raschi: aus dem Land, nicht von außerhalb. Luzzatto: von dem Ort, an dem es zuerst reift.
 
-Schlagworte: Seltene Formen
+**Für Profis**
+
+- **„Zwei“ oder „zwei Kuchen“?**
+  - *Lesarten:* Der hebräische Text sagt nur „Brot der Schwingung, zwei“. „Zwei *Kuchen*“ (שתים חלות) hat der Samaritaner. Auch die Septuaginta (δύο ἄρτους), die Peschitta und die Targume nennen das Gezählte.
+  - *Wie kam es dazu?* Das Wort *challot* kennt man von den Broten in 24,5. Es füllt eine spürbare Lücke, denn der Satz zählt etwas Weibliches, ohne es zu nennen.
+  - *Urteil:* Milgrom sieht die Ergänzung durch die weiblichen Verben gestützt („sie sollen sein, sie sollen gebacken werden“). In seiner Übersetzung setzt er das Wort in Klammern. Ob es einmal im Text stand, entscheidet er nicht.
+- **Zwei Zehntel für jedes Brot oder für beide?**
+  - *Lesarten:* Der hebräische Text reiht nur auf: „zwei, zwei Zehntel“. Die Septuaginta sagt „*aus* zwei Zehnteln“ (ἐκ δύο δεκάτων).
+  - *Wie kam es dazu?* Mit „aus“ wird die Menge zur Summe: Aus zwei Zehnteln entstehen zwei Brote, aus jedem Zehntel eines. So rechnet nach Milgrom auch die Mischna. Die Tempelrolle aus Qumran rechnet zwei Zehntel für jedes Brot.
+  - *Urteil:* Offen. Milgrom nennt beide Deutungen möglich.
+
+Schlagworte: Seltene Formen · Textvarianten
 
 ## Levitikus 23,18
 
@@ -243,7 +268,14 @@ Schlagworte: Seltene Formen
 - **Zweimal „al“, und wer ist „sie“?** (otam al lechem … al schene kewasim, אֹתָם עַל לֶחֶם … עַל־שְׁנֵי כְּבָשִׂים) Der Satz sagt erst „sie samt dem Brot“ und nennt danach noch einmal „samt zwei Lämmern“. Hoffmann und die NJPS lösen das auf: „Sie“ *sind* die zwei Lämmer, der zweite Ausdruck erklärt den ersten. Raschi hört eine Grenze: Man könnte an *alle* Tiere denken, geschwungen werden aber nur die zwei.
 - **„Heilig dem EWIGEN, für den Priester“** (la-kohen, לַכֹּהֵן): Zwei Empfänger mit *le-*. Hirsch verdeutlicht: Gott gehört es, und „von Ihm“ erhält es der Priester.
 
-Schlagworte: Satzbau · Subjekt
+**Für Profis**
+
+- **Welchem Priester gehört es?**
+  - *Lesarten:* Der hebräische Text sagt „für den Priester“. Die Septuaginta fügt hinzu: „der sie darbringt, ihm soll es gehören“ (τῷ προσφέροντι αὐτὰ αὐτῷ ἔσται). Schon in Vers 19 hat sie einen Zusatz: „mit den Broten der Erstlinge“ (μετὰ τῶν ἄρτων τοῦ πρωτογενήματος).
+  - *Wie kam es dazu?* Beide Zusätze sind Angleichungen. Der erste folgt der Regel in 7,8 und 9: Dort bekommt der Priester seinen Teil, der das Opfer darbringt. Der zweite nimmt die Worte aus Vers 20 vorweg.
+  - *Urteil:* Milgrom weist beide zurück. Die Regel aus Kapitel 7 gilt für Opfer eines Einzelnen, diese Lämmer aber gehören der Gemeinde. Und die Brote stehen ohnehin gleich in Vers 20.
+
+Schlagworte: Satzbau · Subjekt · Textvarianten
 
 ## Levitikus 23,21
 
@@ -256,7 +288,14 @@ Schlagworte: Satzbau · Subjekt
 - **Ruft aus, aber was?** (u-keratem, וּקְרָאתֶם) Dem Verb fehlt ein Objekt. HALOT versteht: „einen Aufruf erlassen“. Hoffmann und Hirsch beginnen danach neu: „heilige Ausrufung *soll* euch sein“. Die NJPS denkt an eine Feier, die man abhält.
 - **Ein Fest ohne Namen** (be-ezem ha-jom ha-se, בְּעֶצֶם הַיּוֹם הַזֶּה): Weder Name noch Datum stehen da, nur „an eben diesem Tag“. Der Tag ergibt sich aus der Zählung. *Schawuot* heißt das Fest in Exodus 34,22 und Deuteronomium 16,10.
 
-Schlagworte: Feste · Zeitangabe
+**Für Profis**
+
+- **Stört „soll euch sein“?**
+  - *Lesarten:* Der hebräische Text hat „ruft aus an eben diesem Tag, heilige Ausrufung soll euch sein“. In der Peschitta fehlt „soll euch sein“. Milgrom nennt dafür auch den Samaritaner, doch im samaritanischen Text, den Safran benutzt, steht es. Die Septuaginta formt um: „Ihr sollt diesen Tag berufen nennen, heilig soll er euch sein“ (κλητήν ἁγία ἔσται ὑμῖν).
+  - *Wie kam es dazu?* Ohne die beiden Wörter ist der Satz glatt: „Ruft eine heilige Ausrufung aus.“ Mit ihnen steht „ruft aus“ ohne Objekt da. Die volle Wendung „heilige Ausrufung soll euch sein“ kommt im Kapitel öfter vor, etwa in Vers 7.
+  - *Urteil:* Alter hält für denkbar, dass ein Schreiber die bekannte Wendung eingefügt hat. Milgrom findet den Satz auch unbeholfen, nimmt ihn aber hin. Er lässt mit „heilige Ausrufung“ den Wortlaut des Ausrufs beginnen. Hoffmann denkt sich das Objekt hinzu.
+
+Schlagworte: Feste · Zeitangabe · Textvarianten
 
 ## Levitikus 23,22
 
@@ -423,6 +462,15 @@ Schlagworte: Feste · Übersetzungsfrage
 
 - **Zwei Paare** (ola u-mincha sewach u-nesachim, עֹלָה וּמִנְחָה זֶבַח וּנְסָכִים): „Und“ steht nur innerhalb der Paare. Ibn Esra: Bisher hieß es allein „Feueropfer“. Das konnte ein einzelnes Ganzopfer sein. Nun sagt der Text, dass zu jedem Fest alle vier Arten gehören.
 
+**Für Profis**
+
+- **Wo ist das Speiseopfer geblieben?**
+  - *Lesarten:* Der hebräische Text zählt vier Opfer auf: Ganzopfer, Speiseopfer, Schlachtopfer, Gussopfer. In der Septuaginta sind es nur drei (ὁλοκαυτώματα, θυσίας, σπονδάς). Nach Milgrom fehlt dort das Speiseopfer (ומנחה).
+  - *Wie kam es dazu?* Die Reihenfolge fällt auf. Knohl (bei Milgrom) erwartet erst die beiden Tieropfer und dann, was dazugehört, Mehl und Wein. Ohne das Speiseopfer an zweiter Stelle verschwindet die Schwierigkeit.
+  - *Urteil:* Milgrom verteidigt den hebräischen Text. Die Reihe folgt den Kapiteln 1 bis 3: erst Ganzopfer und Speiseopfer, dann das Schlachtopfer, das weniger streng heilig ist.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 23,38
 
 **Für Anfänger**
@@ -462,7 +510,14 @@ Schlagworte: Feste
 - **„Palmwedel“** (kappot temarim, כַּפֹּת תְּמָרִים): Das klingt wie „Hände der Palmen“, von *kaf*. HALOT leitet es von „sich biegen“ ab. Raschi betont die Schreibung ohne Waw: Nur *ein* Wedel ist nötig.
 - **„Zweig eines dichten Baumes“** (anaf ez awot, עֲנַף עֵץ־עָבֹת): Raschi hört *awot*, „Stricke“: Das Laub ist wie geflochten, also Myrte. Raschbam erkennt an den Vokalen ein Eigenschaftswort wie *kadosch*: ein sehr dichter Baum. Die Masora stellt zwei Formen gegenüber (Vatikan, hebr. Hs. 14): *anaf* mit kurzem *a* nur hier, vor einem zweiten Nomen. In Maleachi 3,19 steht „Zweig“ für sich mit langem *a* (עָנָף).
 
-Schlagworte: Pflanzen · Feststrauß · Übersetzungsfrage
+**Für Profis**
+
+- **Eine Weide oder zwei?**
+  - *Lesarten:* Der hebräische Text nennt „Bachweiden“. Die Septuaginta hat zwei Pflanzen: „und Weiden (ἰτέας) und Zweige vom Agnos am Bach“ (ἄγνου κλάδους ἐκ χειμάρρου). *Agnos* ist nach Hoffmann eine Weidenart. Die späteren Übersetzer Aquila und Symmachus haben wieder nur eine.
+  - *Wie kam es dazu?* Hier stehen wohl zwei Übersetzungen derselben hebräischen Wörter nebeneinander. Jemand kannte beide und wollte keine verlieren.
+  - *Urteil:* So versteht es Hoffmann. Er hört darin zwei Ansichten. Nach der einen genügt jede Weide, auch wenn sie nicht am Bach wächst. Nach der anderen muss es eine bestimmte Art vom Bach sein.
+
+Schlagworte: Pflanzen · Feststrauß · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 23,41
 
@@ -473,6 +528,15 @@ Schlagworte: Pflanzen · Feststrauß · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Zweimal „es“** (oto, אֹתוֹ): Der Vers rahmt sich selbst: „ihr feiert es … ihr feiert es“. Das erste „es“ greift „das Fest“ aus Vers 39 auf. Neu sind „im Jahr“ und „ewige Satzung“.
+
+**Für Profis**
+
+- **Von „sieben Tage“ zu „sieben Tage“**
+  - *Lesarten:* Im hebräischen Text beginnt der Vers „ihr feiert es als Fest dem EWIGEN, sieben Tage im Jahr“. In der Septuaginta fehlt der Anfang. An „sieben Tage“ aus Vers 40 schließt dort gleich „des Jahres“ (τοῦ ἐνιαυτοῦ) an. Aquila, Symmachus und Theodotion haben den ganzen Satz.
+  - *Wie kam es dazu?* Vers 40 endet mit „sieben Tage“, und kurz danach steht in Vers 41 wieder „sieben Tage“. Springt das Auge vom ersten zum zweiten, fällt genau das weg, was in der Septuaginta fehlt (siehe Karte „Textzeugen und Abschreibfehler“). Es kann auch schon in ihrer hebräischen Vorlage gefehlt haben.
+  - *Urteil:* Offen.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 23,42
 

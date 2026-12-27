@@ -77,6 +77,15 @@ Schlagworte: Seltene Wörter · Satzbau
 - **„Ohne dass jemand aufschreckt“** (we-en machrid, וְאֵין מַחֲרִיד): Der kleine Satz beschreibt die Umstände des Liegens. Im Deutschen passt „ohne dass“ (Gesenius § 152l, Joüon S. 566, Waltke S. 661).
 - **Verschwinden die Tiere oder ihre Gefahr?** (we-hischbatti chaja raa, וְהִשְׁבַּתִּי חַיָּה רָעָה) Ramban nennt beide Meinungen der Weisen. Nach Rabbi Jehuda kommen keine Raubtiere mehr. Nach Rabbi Schimon bleiben sie, schaden aber nicht. Ramban zieht das Zweite vor.
 
+**Für Profis**
+
+- **Wo steht das Schwert?**
+  - *Lesarten:* Im hebräischen Text schließt der Vers mit dem Schwert, das nicht durchs Land zieht. So auch ein Stück aus Qumran (4Q26c). In der Septuaginta steht dieser Satz ganz vorn, noch vor „ich gebe Frieden“ (καὶ πόλεμος οὐ διελεύσεται, „und Krieg wird nicht hindurchziehen“).
+  - *Wie kam es dazu?* Nach vorn gerückt, erklärt der Satz das Wort „Frieden“ (schalom): Gemeint ist, dass kein Krieg herrscht.
+  - *Urteil:* Milgrom vermutet genau diese Absicht. Die Umstellung wäre dann eine Deutung und kein Versehen. Er selbst folgt der hebräischen Reihenfolge.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 26,7
 
 **Für Anfänger**
@@ -227,6 +236,15 @@ Schlagworte: Seltene Wörter · Satzbau
 - **„Herrschen“, nicht „verfolgen“** (we-radu, וְרָדוּ): Von רדה, „herrschen“, wie in Genesis 1,28 über die Tiere. In 25,43 ist diese Härte gegen den Bruder verboten. Ähnlich klingt *rodef* (רֹדֵף), „Verfolger“, von רדף. Gerade der fehlt hier.
 - **„Mein Gesicht“** (fanai, פָנַי): Raschi hört ein Wortspiel mit *pnai*, „freie Zeit“: Ich lasse alles andere liegen und wende mich euch zu. Der Targum Onkelos sagt „mein Zorn“.
 
+**Für Profis**
+
+- **„Herrschen“ oder „verfolgen“?**
+  - *Lesarten:* Der hebräische Text hat „sie herrschen“ (ורדו). Die Septuaginta sagt „sie verfolgen“ (διώξονται). Das entspräche ורדפו. Symmachus bleibt beim Herrschen: „sie unterwerfen“ (καταδουλώσονται).
+  - *Wie kam es dazu?* Beide Wörter trennt nur ein Pe. „Verfolgen“ steht schon in den Versen 7 und 8 und gleich noch einmal am Ende dieses Verses.
+  - *Urteil:* Milgrom lehnt „verfolgen“ ab. Erstens passt das folgende „über euch“ (בכם) nicht zu diesem Verb. Zweitens widerspräche es dem Schluss: Ihr flieht, und *niemand* verfolgt euch.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 26,18
 
 **Für Anfänger**
@@ -263,8 +281,17 @@ Schlagworte: Bild
 
 **Für Fortgeschrittene**
 
-- **Vers 4 mit „nicht“** (we-lo titten … lo jitten, וְלֹא־תִתֵּן … לֹא יִתֵּן): Dieselben Wörter für Ertrag, Baum und Frucht. Nur heißt es dort „Baum des *Feldes*“, hier „Baum des *Landes*“ (ez ha-arez, עֵץ הָאָרֶץ). Der samaritanische Text hat beide Male „Feld“, ebenso Buber-Rosenzweig.
+- **Vers 4 mit „nicht“** (we-lo titten … lo jitten, וְלֹא־תִתֵּן … לֹא יִתֵּן): Dieselben Wörter für Ertrag, Baum und Frucht. Nur heißt es dort „Baum des *Feldes*“, hier „Baum des *Landes*“ (ez ha-arez, עֵץ הָאָרֶץ). Buber-Rosenzweig sagt beide Male „Feld“. Zu den alten Zeugen siehe unten.
 - **Wohin geht die Kraft?** (la-rik, לָרִיק) Ibn Esra: in die Arbeit am Boden. Raschbam erinnert an Kajin, dem die Erde ihre Kraft nicht mehr gibt (Genesis 4,12).
+
+**Für Profis**
+
+- **Baum des Landes oder Baum des Feldes?**
+  - *Lesarten:* „Des Landes“ (הארץ) haben der hebräische Text und die Rolle 11QpaleoLevᵃ. „Des Feldes“ haben der Samaritaner (השדה) und die Septuaginta (τοῦ ἀγροῦ).
+  - *Wie kam es dazu?* In Vers 4 heißt es „Baum des Feldes“. Weil dieser Vers den Segen von dort umkehrt, lag es nahe, auch das Wort anzugleichen.
+  - *Urteil:* Hoffmann sieht beim Samaritaner eine Korrektur nach Vers 4, wie er sie auch sonst gern vornimmt. Beide Ausdrücke wechseln im Hebräischen, so wie „Tier des Landes“ und „Tier des Feldes“.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 26,21
 
@@ -318,6 +345,15 @@ Schlagworte: Schlüsselwort
 
 - **Wort gegen Wort** (we-halachti … be-keri, וְהָלַכְתִּי … בְּקֶרִי): Was Jisrael in Vers 23 tut, tut nun Gott, mit demselben Verb und demselben Nomen. Wer *keri* als Zufall versteht, hört: Gott überlässt euch dem Zufall. Wer Gegnerschaft versteht, hört: Gott stellt sich euch entgegen.
 - **„Wegen eurer Sünden“** (al chattotechem, עַל־חַטֹּאתֵיכֶם): Ibn Esra verbindet die Worte mit „ich schlage euch“, nicht mit „sieben“.
+
+**Für Profis**
+
+- **Kommt der Zorn schon hier?**
+  - *Lesarten:* Der hebräische Text hat: „Auch ich gehe mit euch in *keri*“ (בקרי). Die Rolle 11QpaleoLevᵃ liest „im *Zorn* von *keri*“ (בחמת קרי) und hat kein „auch ich“ davor. Auch die Septuaginta spricht vom Zorn (θυμῷ πλαγίῳ).
+  - *Wie kam es dazu?* So lautet der Satz in Vers 28. Die beiden Verse sind fast gleich gebaut, und die spätere Fassung drang in die frühere ein. In Vers 41 hat die Septuaginta den Zorn noch einmal (ἐν θυμῷ πλαγίῳ), der hebräische Text nicht.
+  - *Urteil:* Milgrom geht vom hebräischen Text aus. Bis hierher halten sich Jisraels *keri* und Gottes *keri* die Waage. Erst Vers 28 steigert mit dem Wort „Zorn“.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 26,25
 
@@ -402,10 +438,17 @@ Schlagworte: Seltene Wörter · Spott
 
 **Für Fortgeschrittene**
 
-- **„Eure Heiligtümer“, Mehrzahl** (mikdeschechem, מִקְדְּשֵׁיכֶם): In Vers 2 hieß es „*mein* Heiligtum“. Ibn Esra: Zuerst war es meines, nun ist es nur noch eures. Die Mehrzahl erklärt Hoffmann mit den Räumen des einen Tempels. Alter und Milgrom denken an mehrere Heiligtümer. Der samaritanische Text hat die Einzahl.
+- **„Eure Heiligtümer“, Mehrzahl** (mikdeschechem, מִקְדְּשֵׁיכֶם): In Vers 2 hieß es „*mein* Heiligtum“. Ibn Esra: Zuerst war es meines, nun ist es nur noch eures. Die Mehrzahl erklärt Hoffmann mit den Räumen des einen Tempels. Alter und Milgrom denken an mehrere Heiligtümer (siehe unten).
 - **„An eurem Duft riechen“** (be-reach nichochachem, בְּרֵיחַ נִיחֹחֲכֶם): In Genesis 8,21 riecht Gott „den Duft“ mit *et*, hier steht *be-*. Der Satz sagt das Ende der Opfer aus.
 
-Schlagworte: Opfer
+**Für Profis**
+
+- **Ein Heiligtum oder mehrere?**
+  - *Lesarten:* „Eure Heiligtümer“ (מקדשיכם) hat der hebräische Text. „Euer Heiligtum“ haben der Samaritaner (מקדשכם), die Peschitta und nach Milgrom 53 hebräische Handschriften. Die Septuaginta hat die Mehrzahl (τὰ ἅγια ὑμῶν).
+  - *Wie kam es dazu?* Der Unterschied ist ein einziges Jod. Die Mehrzahl stört jeden, der nur an das eine Heiligtum denkt.
+  - *Urteil:* Milgrom bleibt bei der Mehrzahl: Der Vers rechne mit mehreren rechtmäßigen Heiligtümern im Land. Ähnlich Alter. Auch Hoffmann behält sie, denkt aber an die heiligen Räume des einen Tempels.
+
+Schlagworte: Opfer · Textvarianten
 
 ## Levitikus 26,32
 
@@ -516,7 +559,18 @@ Schlagworte: Übersetzungsfrage
 - **Übersetzungen:** *Verfall des Körpers*: Hirsch, Hoffmann („verwesen“), Buber-Rosenzweig („modern“). *Zerfließen*: Targum Onkelos. *Seelisch*: NJPS („das Herz ist ihnen schwer“).
 - **Wer ist „mit ihnen“?** (ittam, אִתָּם) Raschi: Die Söhne halten die Taten der Väter noch in der Hand, sie tun also dasselbe. Ebenso Targum Onkelos und Hirsch. Luzzatto: die Schuld der Väter *zusammen mit der eigenen*. Hoffmann: Die Väter selbst werden im Untergang der Kinder mitbestraft. **Davon hängt ab, ob die Kinder für die Väter büßen oder für das, was sie von ihnen übernommen haben.**
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **„Ihre“ oder „eure“?**
+  - *Lesarten:* Der hebräische Text hat „wegen *ihrer* Schuld in den Ländern *eurer* Feinde“ (בעונם … איביכם). Die Septuaginta hat es umgekehrt: „wegen *eurer* Sünden im Land *ihrer* Feinde“ (διὰ τὰς ἁμαρτίας ὑμῶν ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν). „Ihrer Feinde“ hat auch der Samaritaner (איביהם).
+  - *Wie kam es dazu?* Der Vers wechselt mitten im Satz von „ihr“ zu „sie“. Das reizt zum Glätten. Milgrom erklärt „eure Sünden“ als Angleichung an „eure Feinde“.
+  - *Urteil:* Milgrom hält „eure Sünden“ für falsch, denn die Übriggebliebenen leiden für ihre eigene Schuld. Auch „ihrer Feinde“ überzeugt ihn nicht. „Eure“ meine alle Verbannten, auch die, die nicht überleben.
+- **Fehlte die Schuld der Väter?**
+  - *Lesarten:* In der Septuaginta fehlen die Worte „und auch wegen der Schuld ihrer Väter mit ihnen“ (ואף בעונת אבתם אתם). Aquila, Symmachus und Theodotion haben sie.
+  - *Wie kam es dazu?* Vielleicht ein Augensprung. Kurz nacheinander enden mehrere Wörter auf Mem, und „wegen der Schuld“ kommt zweimal.
+  - *Urteil:* Offen. Milgrom liest den ganzen Vers und findet ihn wie einen Spiegel gebaut: zergehen, Schuld, Land der Feinde, Schuld der Väter, zergehen.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Levitikus 26,40
 
@@ -546,7 +600,18 @@ Schlagworte: Satzbau
 - **„Ich gehe … und bringe sie“** (elech … we-heweti, אֵלֵךְ … וְהֵבֵאתִי): Sie sind doch schon im Exil. Ibn Esra liest es als Teil des Bekenntnisses und als Rückblick: So *habe* ich an ihnen gehandelt. So auch Hoffmann, Buber-Rosenzweig und die NJPS. Raschi liest Zukunft und hört einen Trost: Ich *selbst* bringe sie hin und lasse sie nicht in den Völkern aufgehen. Hirsch: „heimbringen“.
 - **„Sie tragen ihre Schuld ab“** (jirzu et awonam, יִרְצוּ אֶת־עֲוֺנָם): Dasselbe Verb wie beim Land in Vers 34. Luzzatto: Wenn das Herz sich beugt, ist die Schuld bezahlt. In Jesaja 40,2 steht das Verb im Passiv: „Ihre Schuld *ist abgetragen*.“
 
-Schlagworte: Bild · Satzbau
+**Für Profis**
+
+- **„Ich bringe sie“ oder „ich vernichte sie“?**
+  - *Lesarten:* Der hebräische Text hat „ich bringe sie“ (והבאתי) in das Land ihrer Feinde. Die Septuaginta sagt „ich werde sie vernichten“ (ἀπολῶ). Hoffmann und Milgrom erschließen dahinter ein hebräisches והאבדתי.
+  - *Wie kam es dazu?* Die beiden Wörter sehen einander sehr ähnlich. Dazu kommt eine Schwierigkeit im Sinn: Jisrael ist nach Vers 38 längst im Exil und muss nicht mehr hingebracht werden.
+  - *Urteil:* Unentschieden bei Hoffmann: Er fragt, ob „bringen“ hier ein milderes Wort für „vernichten“ sei. Milgrom kann den hebräischen Text erklären, zieht aber mit Levine das andere Verb vor. Es bedeute hier „zerstreuen“, und der griechische Übersetzer habe es missverstanden.
+- **„Oder dann“ oder einfach „dann“?**
+  - *Lesarten:* Der hebräische Text hat „oder dann“ (או אז). Die Septuaginta sagt nur „dann“ (τότε), nach Milgrom ähnlich auch die Peschitta.
+  - *Wie kam es dazu?* Das „oder“ ist schwierig, siehe oben. Ohne es beginnt ein neuer Hauptsatz: *Dann* beugt sich ihr Herz.
+  - *Urteil:* Milgrom hört hier noch die Bedingung: *wenn* sich ihr Herz beugt. Ein Bekenntnis nur mit den Lippen genügt nicht.
+
+Schlagworte: Bild · Satzbau · Textvarianten
 
 ## Levitikus 26,42
 
@@ -562,7 +627,14 @@ Schlagworte: Bild · Satzbau
 - **Bei Jizchak kein „Gedenken“** (eskor, אֶזְכֹּר): Das Verb steht bei Jaakow, bei Awraham und beim Land. Bei Jizchak fehlt es. Nötig ist es nicht, denn „ich denke an“ gilt weiter. Raschi hört aber darin die Asche Jizchaks, die Gott immer vor sich sieht.
 - **Übersetzungen:** „Bund *mit* Jacob“: Targum Onkelos, Hoffmann, NJPS. Der Name als *Titel* des Bundes: Hirsch (Bund „Jaakob“), Buber-Rosenzweig („Jaakobbund“).
 
-Schlagworte: Bund · Schreibung · Satzbau
+**Für Profis**
+
+- **Ein Jod zu viel?**
+  - *Lesarten:* Der hebräische Text hat „*mein* Bund Jaakow“ (בריתי יעקוב). Die Septuaginta sagt „der Bund Jaakows“ (τῆς διαθήκης), ohne „mein“.
+  - *Wie kam es dazu?* „Bund“ (ברית) und „Jaakow“ stoßen mit einem Jod aneinander. Ein Schreiber könnte es doppelt gesetzt haben. Aus „Bund Jaakows“ wurde dann „mein Bund Jaakow“. Diese Erklärung führt Milgrom aus der Grammatik von Gesenius an.
+  - *Urteil:* Milgrom braucht keinen Schreibfehler. Er hält das *-i* für den Rest einer alten Endung, die zwei Nomen verbindet, wie in *rabbati am* (רבתי עם) in Klagelieder 1,1. Ähnlich gebaut ist „mein Bund, der Tag“ in Jeremia 33,20.
+
+Schlagworte: Bund · Schreibung · Satzbau · Textvarianten
 
 ## Levitikus 26,43
 

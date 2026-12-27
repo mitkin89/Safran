@@ -367,12 +367,19 @@ Schlagworte: Zeitangabe
 
 **Für Fortgeschrittene**
 
-- **Mit Mauer oder ohne?** (lo, לֹא; lo, לוֹ) Geschrieben steht לא, „nicht“: die Stadt, „die *keine* Mauer hat“. Gelesen wird לוֹ, „ihm“: „die eine Mauer *hat*“. Beides klingt gleich (siehe Karte „Geschrieben und gelesen (Ketiv und Qere)“). Der Zusammenhang verlangt „hat“, denn Vers 29 spricht von der ummauerten Stadt und Vers 31 vom Gegenteil. Raschi verbindet beide mit den Weisen: Heute hat die Stadt *keine* Mauer, aber früher *hatte* sie eine. Auch das genügt. **Davon hängt ab, ob der Vers nur Städte meint, deren Mauer noch steht.**
+- **Mit Mauer oder ohne?** (lo, לֹא; lo, לוֹ) Geschrieben steht לא, „nicht“: die Stadt, „die *keine* Mauer hat“. Gelesen wird לוֹ, „ihm“: „die eine Mauer *hat*“. Beides klingt gleich (siehe unten und Karte „Geschrieben und gelesen (Ketiv und Qere)“). Der Zusammenhang verlangt „hat“, denn Vers 29 spricht von der ummauerten Stadt und Vers 31 vom Gegenteil. Raschi verbindet beide mit den Weisen: Heute hat die Stadt *keine* Mauer, aber früher *hatte* sie eine. Auch das genügt. **Davon hängt ab, ob der Vers nur Städte meint, deren Mauer noch steht.**
 - **„Ihm“ für eine Stadt?** (lo, לוֹ) *Ir* ist weiblich. Man erwartet *lah*, „ihr“. Raschi und Luzzatto erklären es aus der Schreibung: Zu לא passte im Klang nur *lo*.
 - **Übersetzungen:** Dem *Gelesenen* folgen: Targum Onkelos, Peschitta, Hirsch, Hoffmann, Buber-Rosenzweig, NJPS. Hirsch hört beides mit: „mauer*berechtigt*“.
 - **„Auf immer“** (la-zemitut, לַצְּמִיתֻת): Das Wort aus Vers 23. Beim Land war es verboten, beim Stadthaus gilt es.
 
-Schlagworte: Geschrieben und gelesen · Rechtssprache
+**Für Profis**
+
+- **„Eine Mauer“ oder „keine Mauer“?**
+  - *Lesarten:* Geschrieben steht „nicht“ (לא), gelesen wird „ihm“ (לו), also „die eine Mauer *hat*“. Die Lesung steht auch in alten Texten selbst: beim Samaritaner und in einer Rolle aus Qumran in althebräischer Schrift (11QpaleoLevᵃ). Ebenso übersetzt die Septuaginta (τῇ ἐχούσῃ τεῖχος, „die eine Mauer hat“).
+  - *Wie kam es dazu?* *Lo* „nicht“ und *lo* „ihm“ klingen gleich. Wer nach dem Gehör schreibt, verwechselt sie leicht.
+  - *Urteil:* Milgrom hält „ihm“ eindeutig für besser. Auch die männliche Form stört ihn nicht: „Stadt“ wird im Tanach öfter männlich behandelt. Hoffmann bezieht „ihm“ lieber auf das Haus.
+
+Schlagworte: Geschrieben und gelesen · Rechtssprache · Textvarianten
 
 ## Levitikus 25,31
 
@@ -403,11 +410,18 @@ Schlagworte: Geschrieben und gelesen · Rechtssprache
 
 **Für Fortgeschrittene**
 
-- **Wer löst was von wem?** (wa-ascher jig'al min ha-lewijim, וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם) Der Satz ist dunkel. Erstens: *Ein Lewit* löst das Haus eines anderen Lewiten aus. Im Jowel gibt er es dem ersten Besitzer zurück. So Luzzatto, Hoffmann und Milgrom. *Min* heißt dann „einer von“. Zweitens: „Lösen“ meint hier „kaufen“. *Wer bei Lewiten kauft*, muss im Jowel zurückgeben. So Raschi und Ibn Esra. *Min* heißt dann „von … her“. Raschbam versteht: Der Lewit *möchte* auslösen und kann nicht. Luzzatto erwähnt, dass die lateinische Übersetzung sogar „wenn *nicht* gelöst wird“ hat. Der hebräische Text stützt das nicht. **Davon hängt ab, ob der Vers einen Fall unter Lewiten regelt oder jeden Kauf in ihren Städten.**
+- **Wer löst was von wem?** (wa-ascher jig'al min ha-lewijim, וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם) Der Satz ist dunkel. Erstens: *Ein Lewit* löst das Haus eines anderen Lewiten aus. Im Jowel gibt er es dem ersten Besitzer zurück. So Luzzatto, Hoffmann und Milgrom. *Min* heißt dann „einer von“. Zweitens: „Lösen“ meint hier „kaufen“. *Wer bei Lewiten kauft*, muss im Jowel zurückgeben. So Raschi und Ibn Esra. *Min* heißt dann „von … her“. Raschbam versteht: Der Lewit *möchte* auslösen und kann nicht. Zur lateinischen Übersetzung siehe unten. **Davon hängt ab, ob der Vers einen Fall unter Lewiten regelt oder jeden Kauf in ihren Städten.**
 - **Übersetzungen:** *Ein Lewit* löst: Hoffmann, Buber-Rosenzweig. *Von* Lewiten wird gelöst: Hirsch, NJPS.
 - **„Haus *und* Stadt“?** (mimkar bajit we-ir achussato, מִמְכַּר־בַּיִת וְעִיר אֲחֻזָּתוֹ) Eine ganze Stadt verkauft niemand. Luzzatto und Hoffmann hören im „und“ eine Erläuterung: das Haus, „*und zwar* das der Stadt seines Besitzes“.
 
-Schlagworte: Satzbau · Subjekt · Übersetzungsfrage
+**Für Profis**
+
+- **„Wer löst“ oder „was *nicht* gelöst wird“?**
+  - *Lesarten:* „Wer löst“ (יגאל) haben der hebräische Text, die Rolle 11QpaleoLevᵃ und die Septuaginta (λυτρωσάμενος). Die lateinische Vulgata hat ein „nicht“: Was nicht ausgelöst wird, kommt im Jowel frei.
+  - *Wie kam es dazu?* Der Satz ist schwer. Mit „nicht“ wird er glatt: Ohne Auslösung kehrt das Haus im Jowel zurück. Dafür muss man ein Wort ergänzen und das Verb passiv lesen.
+  - *Urteil:* Milgrom lehnt ab und nennt es eine Lösung aus Verzweiflung. Keine hebräische Handschrift stütze sie. Nach ihm haben mehrere neuere Ausleger das „nicht“ übernommen; Luzzatto nennt es als zweite Erklärung.
+
+Schlagworte: Satzbau · Subjekt · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 25,34
 
@@ -584,7 +598,14 @@ Schlagworte: Verbalstämme · Satzbau
 - **Was heißt „eker“?** (eker mischpachat ger, עֵקֶר מִשְׁפַּחַת גֵּר) Das Wort steht nur hier. Im Aramäischen ist es die „Wurzel“ (HALOT), hier also der Spross einer fremden Familie. Luzzatto denkt an einen, der schon im Land geboren ist. Ibn Esra hört auch „Wurzel“, versteht aber einen Mann aus fremder Familie, der zu Jisrael übergetreten ist. Raschbam geht vom Verb „ausreißen“ aus: einer, der von weither entwurzelt ist. Raschi folgt den Weisen: der Götzendienst selbst, für den der Verkaufte Holz und Wasser trägt. **Davon hängt ab, ob der Käufer ein Mensch ist oder ein fremdes Heiligtum.**
 - **Übersetzungen:** „Sprössling“, „Wurzelschoß“: Hoffmann, Buber-Rosenzweig, ähnlich NJPS. „Halt“ der Familie: Hirsch.
 
-Schlagworte: Seltene Wörter · Herkunft · Fremder
+**Für Profis**
+
+- **Ein Käufer oder zwei?**
+  - *Lesarten:* An der zweiten Stelle hat der hebräische Text „einem Fremden-Beisassen“ (לגר תושב), ohne „und“. So auch eine Rolle aus Qumran (4QLevᵇ). Der Samaritaner liest „dem Fremden *und* dem Beisassen“ (לגר ולתושב). Die Septuaginta sagt beide Male „oder“ (τῷ προσηλύτῳ ἢ τῷ παροίκῳ).
+  - *Wie kam es dazu?* Am Anfang des Verses stehen die zwei Wörter mit „und“. Der Samaritaner gleicht die zweite Stelle daran an. Die Septuaginta macht aus dem Wortpaar zwei verschiedene Leute.
+  - *Urteil:* Hoffmann und Milgrom sehen an beiden Stellen *eine* Person: einen Fremden, der sich im Land niedergelassen hat. Für Milgrom ist „Fremder und Beisasse“ ein festes Paar für einen einzigen Begriff.
+
+Schlagworte: Seltene Wörter · Herkunft · Fremder · Textvarianten
 
 ## Levitikus 25,48
 

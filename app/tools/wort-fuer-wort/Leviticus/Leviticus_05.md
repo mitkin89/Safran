@@ -26,7 +26,14 @@ Schlagworte: Eid · Schuld
 - **Wild, Vieh, Kleintier** (chaja … behema … scherez, חַיָּה … בְּהֵמָה … שֶׁרֶץ): *Chaja* ist das freie Tier, *behema* das Haustier, *scherez* das wimmelnde Kleintier. Die drei Fälle führen „irgendetwas Unreines“ aus.
 - **Worin liegt die Schuld?** (we-nelam mimmennu, וְנֶעְלַם מִמֶּנּוּ) Unrein zu werden ist nicht verboten. Raschi und Raschbam ergänzen: Er hat seine Unreinheit vergessen und so Heiliges gegessen oder das Heiligtum betreten. Dafür steht „und schuldig ist“ (we-aschem, וְאָשֵׁם). Zum Streit um dieses Verb siehe 4,13.
 
-Schlagworte: Reinheit · Wortbedeutung
+**Für Profis**
+
+- **Macht jedes Aas unrein oder nur das unreiner Tiere?**
+  - *Lesarten:* Der hebräische Text nennt „das Aas eines unreinen Wildtiers“ (בנבלת חיה טמאה). Die Septuaginta macht daraus zwei Dinge: „Aas *oder* ein gerissenes unreines Tier“ (θνησιμαίου ἢ θηριαλώτου ἀκαθάρτου).
+  - *Wie kam es dazu?* Steht „Aas“ für sich allein, ist auch das Aas eines *reinen* Tieres gemeint, etwa das eines Schafes. Nach dem hebräischen Wortlaut geht es hier nur um unreine Tiere. Den weiten Sinn finden auch die Weisen im Vers, aber ohne den Text zu ändern.
+  - *Urteil:* Milgrom sieht hier eine Auslegung und keinen anderen hebräischen Text. Trennt man auf Hebräisch die beiden Wörter, dann würde schon das Berühren eines *lebenden* unreinen Tieres schuldig machen. Das ist nirgends verboten.
+
+Schlagworte: Reinheit · Wortbedeutung · Textvarianten
 
 ## Levitikus 5,3
 
@@ -71,7 +78,14 @@ Schlagworte: Eid · Seltene Wörter
 - **Was wird bekannt?** (ascher chata aleha, אֲשֶׁר חָטָא עָלֶיהָ) Das Verb verlangt eine bestimmte Tat: „das, worin er gesündigt hat“. Milgrom beobachtet, dass in der Tora immer dabeisteht, *was* bekannt wird. In späten Büchern kann „bekennen“ allein stehen.
 - **Wann?** (we-hitwadda, וְהִתְוַדָּה) Luzzatto: beim Aufstützen der Hand auf das Tier. Weil das bei Vögeln und Mehl wegfällt, steht das Bekennen hier vorweg. Milgrom liest die Reihenfolge wörtlich: erst bekennen, dann opfern.
 
-Schlagworte: Schuld · Satzbau
+**Für Profis**
+
+- **Ein Satz, der zweimal dasteht**
+  - *Lesarten:* Im hebräischen Text endet Vers 4 mit „und schuldig ist an einem von diesen“ (ואשם לאחת מאלה). Vers 5 beginnt fast ebenso: „Und es soll sein, wenn er schuldig ist an einem von diesen“ (כי יאשם לאחת מאלה). Die Septuaginta hat die Worte nur einmal, am Ende von Vers 4 (ἕν τι τούτων). Dann folgt sofort „und er bekenne“. Der Samaritaner hat beide Sätze, sagt in Vers 5 aber „wenn er *sündigt*“ (יחטא).
+  - *Wie kam es dazu?* Zwei Wege sind denkbar. Das Auge sprang vom ersten „von diesen“ zum zweiten, und der Satz dazwischen fiel aus (siehe Karte „Textzeugen und Abschreibfehler“). Oder ein Schreiber hat umgekehrt etwas doppelt geschrieben.
+  - *Urteil:* Milgrom hält den Satz in Vers 5 für unentbehrlich, denn er fasst alle vier Fälle zusammen. Überzählig findet er „an einem von diesen“ in Vers 4: Dort habe ein Schreiber die Worte aus Vers 5 vorweggenommen. Hoffmann erklärt den Text, wie er ist: Vers 5 nimmt alle Bedingungen noch einmal in einer auf.
+
+Schlagworte: Schuld · Satzbau · Textvarianten
 
 ## Levitikus 5,6
 
@@ -85,7 +99,14 @@ Schlagworte: Schuld · Satzbau
 - **„Ascham“ und „chattat“ in einem Vers** (aschamo … le-chattat, אֲשָׁמוֹ … לְחַטָּאת): Er bringt seinen *ascham* als *chattat*. Kann ein Opfer beides sein? Ramban und Hoffmann: Nein, *ascham* heißt hier noch nicht das Schuldopfer. Hoffmann versteht die Schuld, die er abträgt, Milgrom die Buße. Luzzatto sieht es anders (zu 4,3): Die beiden Opfer sind im Grunde eins. *Chattat* heiße es dort, wo Blut gesprengt wird.
 - **Übersetzungen:** „Ausdruck seiner Verschuldung“: Hirsch. „Als seine Schuld“: Hoffmann. „Abschuldung“: Buber-Rosenzweig. „Als seine Buße“: NJPS.
 
-Schlagworte: Opfer · Schuld
+**Für Profis**
+
+- **Fehlt hier die Vergebung?**
+  - *Lesarten:* Der hebräische Text schließt mit „und der Priester schafft ihm Sühne von seiner Sünde“. Samaritaner und Septuaginta gehen weiter: „die er gesündigt hat, und es wird ihm vergeben“ (אשר חטא ונסלח לו; ἧς ἥμαρτεν καὶ ἀφεθήσεται αὐτῷ ἡ ἁμαρτία).
+  - *Wie kam es dazu?* Beim Vogelopfer in Vers 10 und beim Mehl in Vers 13 steht dieser Schluss, ebenso in 4,35. Beim Schaf vermisst man ihn. Der längere Text stimmt mit diesen Stellen überein.
+  - *Urteil:* Milgrom nennt die Worte einen Zusatz. Nötig sind sie nach ihm nicht: Das „es wird ihm vergeben“ in Vers 13 gilt für alle drei Opfer, auch für das Schaf.
+
+Schlagworte: Opfer · Schuld · Textvarianten
 
 ## Levitikus 5,7
 
@@ -311,7 +332,18 @@ Schlagworte: Schuld · Wortwiederholung
 - **„Am Tag seiner Schuld“: welcher Tag?** (be-jom aschmato, בְּיוֹם אַשְׁמָתוֹ) Der Tag der Tat kann es nicht sein. Raschbam: der Tag, an dem er bekennt. Ibn Esra: an dem er umkehrt. Milgrom: an dem er seine Schuld fühlt. Die Septuaginta: an dem er überführt wird (ᾗ ἡμέρᾳ ἐλεγχθῇ).
 - **Übersetzungen:** „Da er seine Schuld gesteht“: Hirsch. „Schuldbezahlung“: Hoffmann. „Abschuldung“: Buber-Rosenzweig. *Wenn er sie erkennt*: NJPS.
 
-Schlagworte: Geld · Übersetzungsfrage
+**Für Profis**
+
+- **„Seine Fünftel“ oder „sein Fünftel“?**
+  - *Lesarten:* Der hebräische Text hat die Mehrzahl (וחמשתיו). Der Samaritaner hat die Einzahl (וחמשיתו), ebenso die Septuaginta („das Fünftel“, τὸ πέμπτον) und die Peschitta. Milgrom nennt dazu viele hebräische Handschriften.
+  - *Wie kam es dazu?* Beide Formen haben dieselben Buchstaben. Nur Jod und Taw haben den Platz getauscht. Die Einzahl steht auch im verwandten Gesetz in Numeri 5,7.
+  - *Urteil:* Milgrom liest die Einzahl. Hoffmann braucht dafür keinen anderen Text: Auch die überlieferte Form lasse sich als Einzahl verstehen. Die Deutung der Weisen auf mehrere Fünftel (siehe oben) lehne sich vielleicht nur an die ungewöhnliche Form an.
+- **Wer überführt den Schuldigen?**
+  - *Lesarten:* Der hebräische Text sagt „am Tag seiner Schuld“ (ביום אשמתו). Die Septuaginta sagt „an dem Tag, an dem er überführt wird“ (ᾗ ἡμέρᾳ ἐλεγχθῇ). Ein palästinisches Targum (Pseudo-Jonathan) hat „am Tag, da er seine Sünde bereut“.
+  - *Wie kam es dazu?* Der hebräische Ausdruck ist knapp, und die Übersetzer mussten ihn füllen. Das griechische Verb gebraucht die Septuaginta sonst meist für „zurechtweisen, überführen“.
+  - *Urteil:* Milgrom versteht die Septuaginta so: Kein Richter überführt hier den Menschen, sondern sein eigenes Gewissen. So verstanden, passen Septuaginta und Targum zusammen. Milgrom zieht von hier eine Linie zu Philo, der in diesem Fall das Gewissen den „Ankläger“ des Menschen nennt. Er nennt das selbst eine Vermutung.
+
+Schlagworte: Geld · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 5,25
 

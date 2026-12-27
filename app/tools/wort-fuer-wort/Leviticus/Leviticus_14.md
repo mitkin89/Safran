@@ -86,11 +86,18 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Er reinigt ihn“ oder „er erklärt ihn für rein“?** (we-tiharo, וְטִהֲרוֹ) Dasselbe Piel wie in Kapitel 13. Dort sprach der Priester ein *Urteil*. Hier hat er vorher etwas *getan*. HALOT bleibt bei „für rein erklären“. Hoffmann und Buber-Rosenzweig sagen „reinigen“. **Davon hängt ab, ob das Wort die Wirkung des Sprengens nennt oder den Spruch danach.**
-- **Übersetzungen:** *Reinigen*: Targum Onkelos, Hoffmann („nachdem er ihn so gereinigt hat“), Buber-Rosenzweig („so reinige er ihn“), NJPS. Er *wird* rein: wohl die Peschitta.
+- **Übersetzungen:** *Reinigen*: Targum Onkelos, Hoffmann („nachdem er ihn so gereinigt hat“), Buber-Rosenzweig („so reinige er ihn“), NJPS. Er *wird* rein: Septuaginta, wohl auch die Peschitta (siehe unten).
 - **Zu welchem Satz gehört es?** (we-tiharo we-schillach, וְטִהֲרוֹ וְשִׁלַּח) Die Akzente setzen die große Pause nach „siebenmal“. „Er reinigt ihn“ beginnt also die zweite Hälfte und gehört zum Freilassen. So übersetzt Hoffmann.
 - **„Aufs offene Feld“** (al pene ha-sade, עַל־פְּנֵי הַשָּׂדֶה): Wörtlich „auf das *Gesicht* des Feldes“. Ibn Esra: ein Ort, an dem niemand wohnt.
 
-Schlagworte: Verbstämme · Akzente · Übersetzungsfrage
+**Für Profis**
+
+- **„Er reinigt ihn“ oder „er ist rein“?**
+  - *Lesarten:* Der hebräische Text hat „und er reinigt ihn“ (וטהרו). Die Septuaginta sagt „und er wird rein sein“ (καὶ καθαρὸς ἔσται), ähnlich wohl die Peschitta. Dahinter stünde ein hebräisches וטהר, ohne das letzte Waw.
+  - *Wie kam es dazu?* So endet der Satz in den Versen 8 und 9. Von dort ist die Septuaginta nach Milgrom wahrscheinlich beeinflusst.
+  - *Urteil:* Milgrom lehnt die Lesart ab. Der Geheilte *ist* hier noch nicht rein, denn er muss erst Kleider waschen und baden (Vers 8). Er stützt sich auch auf die Akzente: Das Wort schließt den Satz nicht ab, es eröffnet den nächsten.
+
+Schlagworte: Verbstämme · Akzente · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 14,8
 
@@ -221,9 +228,15 @@ Schlagworte: Bezugswort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Auf das Blut des Schuldopfers“** (al dam ha-ascham, עַל דַּם הָאָשָׁם): Viermal steht in diesem Vers „auf“ (al). Die ersten drei nennen Ohr, Daumen und Zehe. Das vierte zählt keine neue Stelle auf, denn vor ihm fehlt das „und“. Es fasst zusammen: Ibn Esra erklärt „auf das Blut“ als eben diese drei Stellen. Das Öl kommt also dorthin, wo seit Vers 14 das Blut ist.
-- **Auf das Blut oder auf seine *Stelle*?** (al dam, עַל דַּם) Vers 28 sagt genauer „auf die *Stelle* des Blutes“. Septuaginta und Peschitta lesen es so schon hier.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **„Auf das Blut“ oder „auf die *Stelle* des Blutes“?**
+  - *Lesarten:* „Auf das Blut“ (על דם) haben der hebräische Text und eine Rolle aus Qumran in althebräischer Schrift (11QpaleoLev). „Auf die Stelle des Blutes“ haben die Septuaginta (ἐπὶ τὸν τόπον τοῦ αἵματος), die Peschitta und das Targum Jonatan.
+  - *Wie kam es dazu?* In Vers 28 steht „Stelle“ (מקום) auch im hebräischen Text. Die Übersetzungen ergänzen es hier ebenso.
+  - *Urteil:* Milgrom versteht das Wort als Zusatz, der den Satz genauer macht. Hoffmann braucht ihn nicht: Vers 28 zeige ohnehin, dass das Blut nicht mehr dort sein muss.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Levitikus 14,18
 
@@ -354,19 +367,33 @@ Schlagworte: Subjekt
 
 **Für Fortgeschrittene**
 
-- **Zweimal „wozu seine Hand hinreicht“** (et ascher tassig jado, אֵת אֲשֶׁר־תַּשִּׂיג יָדוֹ): Vers 30 endet fast mit denselben Worten. Septuaginta und wohl auch die Peschitta lassen sie hier weg. Hoffmann nennt die Wiederholung schwer erklärbar. Er erwägt: Beide Opfer sollen von einer Art sein, nicht ein Schaf und eine Taube.
+- **Zweimal „wozu seine Hand hinreicht“** (et ascher tassig jado, אֵת אֲשֶׁר־תַּשִּׂיג יָדוֹ): Vers 30 endet fast mit denselben Worten. Alte Übersetzungen haben sie nur einmal (siehe unten).
 
-Schlagworte: Wiederholung
+**Für Profis**
+
+- **Ein Satzteil zu viel?**
+  - *Lesarten:* „Wozu seine Hand hinreicht“ (את אשר תשיג ידו) steht im hebräischen Text am Ende von Vers 30 und noch einmal am Anfang von Vers 31. In der Septuaginta, der Peschitta und der Vulgata steht es nur einmal.
+  - *Wie kam es dazu?* S. R. Driver und H. A. White sehen zwei Fassungen desselben Satzteils, die beide in den Text kamen. Sie unterscheiden sich nur am Anfang: „von dem, wozu“ (מאשר) und „das, wozu“ (את אשר).
+  - *Urteil:* Driver, White und Milgrom streichen die Worte hier. Hoffmann behält sie, nennt sie aber überflüssig und schwer zu erklären. Vielleicht lehren sie, dass beide Opfer von *einer* Art sein müssen, nicht ein Schaf und eine Taube.
+
+Schlagworte: Wiederholung · Textvarianten
 
 ## Levitikus 14,32
 
 **Für Fortgeschrittene**
 
 - **Einer oder zwei?** (ascher bo … ascher lo tassig, אֲשֶׁר־בּוֹ … אֲשֶׁר לֹא־תַשִּׂיג) Zwei Sätze mit „der“ stehen ohne „und“ nebeneinander. Sie können *eine* Person beschreiben: den Kranken, der arm ist. Dann schließt der Vers nur den Abschnitt ab Vers 21 ab. Oder es sind zwei: der Kranke überhaupt *und* der Arme. Dann schließt er alles ab Vers 2 ab.
-- **Übersetzungen:** *Eine* Person: Hirsch, Buber-Rosenzweig, NJPS. *Zwei*: Hoffmann, der „und“ in Klammern ergänzt.
+- **Übersetzungen:** *Eine* Person: Hirsch, Buber-Rosenzweig, NJPS. *Zwei*: Hoffmann, der „und“ in Klammern ergänzt (siehe unten).
 - **„Bei seiner Reinigung“** (be-tohorato, בְּטָהֳרָתוֹ): Das Wort nimmt den Anfang auf, „am Tag seiner Reinigung“ in Vers 2.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **Fehlt ein „und“?**
+  - *Lesarten:* Im hebräischen Text steht vor „dessen Hand nicht hinreicht“ kein „und“ (אשר לא תשיג). Die Septuaginta hat es: „*und* dessen, der … nicht aufbringt“ (καὶ τοῦ μὴ εὑρίσκοντος).
+  - *Wie kam es dazu?* Es geht um ein einzelnes Waw. Mit ihm nennt der Vers *zwei* Menschen, den Kranken überhaupt und den Armen. Ohne es kann er auch nur den *armen* Kranken meinen.
+  - *Urteil:* Milgrom liest mit der Septuaginta „und“. So schließt der Vers beide Abschnitte ab, den ab Vers 2 und den ab Vers 21. Auch Hoffmann denkt sich ein „und“ hinzu.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Levitikus 14,33
 
@@ -484,7 +511,14 @@ Schlagworte: Seltenes Wort · Satzbau
 - **„*Sie* nehmen … *er* nimmt“** (we-lakechu … jikkach, וְלָקְחוּ … יִקַּח): Mitten im Vers wechselt die Zahl. Ibn Esra: Bei den Steinen helfen viele, damit es schnell geht. Verputzen lässt der Besitzer, der darin wohnen will. Die Mischna erklärt es ähnlich mit einer gemeinsamen Wand: Der Nachbar hilft bei den Steinen, nicht beim Putz (Milgrom).
 - **Langes oder kurzes a?** (we-tach, וְטָח) Die Masora hält fest: hier mit langem *a* (Kamez), in Jesaja 44,18 mit kurzem, *tach* (טַח): „verklebt“ sind dort die Augen (Vatikan, hebr. Hs. 14).
 
-Schlagworte: Subjekt · Masora
+**Für Profis**
+
+- **„Er“ oder „sie“: Wer verputzt das Haus?**
+  - *Lesarten:* „Er nimmt und verputzt“ (יקח וטח) hat der hebräische Text. „Sie nehmen und verputzen“ haben eine Rolle aus Qumran (4QLev-Numᵃ, יקחו וטחו), der Samaritaner, die Septuaginta (λήμψονται … ἐξαλείψουσιν) und die Peschitta. Ähnlich ist es beim Abreißen in Vers 45.
+  - *Wie kam es dazu?* Vorn im Vers steht schon die Mehrzahl, und die Zeugen führen sie weiter. In den Versen 4 und 5 nennt Milgrom für denselben Wechsel einen weiteren Grund: Man sollte nicht denken, der Priester müsse es selbst tun.
+  - *Urteil:* Milgrom bleibt beim hebräischen Text. Der Wechsel zwischen „er“ und „sie“ gehöre zum Stil des Kapitels. Auch die Mischna setzt ihn voraus, wenn sie den Nachbarn vom Verputzen ausnimmt (siehe oben).
+
+Schlagworte: Subjekt · Masora · Textvarianten
 
 ## Levitikus 14,43
 
@@ -510,7 +544,14 @@ Schlagworte: Infinitiv · Seltene Form
 - **Warum „ausgebreitet“, wenn er doch *zurückgekehrt* ist?** (pasa, פָּשָׂה) Vers 43 sprach vom neuen Ausbruch. Luzzatto löst es einfach: Wenn der Fleck an *neuen* Steinen erscheint, ist das schon ein Ausbreiten. Raschi findet den Vers hier am falschen Platz. Er bezieht ihn auf einen anderen Fall: Der Fleck blieb eine Woche gleich und wuchs erst in der zweiten.
 - **„Fressend“ oder „bösartig“** (mam'eret, מַמְאֶרֶת): Das seltene Wort ist in 13,51 erklärt.
 
-Schlagworte: Bezugswort
+**Für Profis**
+
+- **„Ausgebreitet“ oder „ausgebrochen“?**
+  - *Lesarten:* „Ausgebreitet“ (פשה) haben der hebräische Text, eine Rolle aus Qumran (4QLev-Numᵃ) und die Septuaginta (διακέχυται). Der Samaritaner hat „ausgebrochen“ (פרח), ebenso in Vers 48.
+  - *Wie kam es dazu?* „Ausgebrochen“ steht in Vers 43, gleich davor. Die beiden Wörter beginnen im Hebräischen mit Pe und sind gleich lang.
+  - *Urteil:* Milgrom gibt dem Samaritaner in der Sache recht: Die alten Steine sind fort, also kann sich nichts *weiter* ausbreiten. Trotzdem zieht er „ausgebreitet“ vor. Der Text wolle die Häuser mit den Menschen gleichstellen, und dort steht regelmäßig dieses Wort. Auch Hoffmann behält es und versteht es hier wie „ausbrechen“.
+
+Schlagworte: Bezugswort · Textvarianten
 
 ## Levitikus 14,45
 
@@ -571,7 +612,18 @@ Schlagworte: Verbstämme
 
 - **Kann ein Haus gesündigt haben?** (le-chatte et ha-bajit, לְחַטֵּא אֶת־הַבַּיִת) Es geht nicht um Schuld. Hoffmann und Milgrom verstehen: einen Makel beseitigen. Targum Onkelos sagt einfach „reinigen“. Dasselbe gilt für den Namen des Opfers *chattat*. Beim Menschen in Vers 4 steht dieses Verb nicht. Für das Haus ist die Handlung schon alles, für den Menschen nur der Anfang (Milgrom).
 
-Schlagworte: Verbstämme · Wortbedeutung
+**Für Profis**
+
+- **„Entsündigen“ oder „reinigen“?**
+  - *Lesarten:* „Zu entsündigen“ (לחטא) hat der hebräische Text. Eine Rolle aus Qumran (4QLev-Numᵃ) hat „zu reinigen“ (לטהר).
+  - *Wie kam es dazu?* „Reinigen“ ist das geläufige Wort des Kapitels und steht in Vers 48 vom Haus. Es ist auch leichter zu verstehen, denn ein Haus sündigt nicht.
+  - *Urteil:* Milgrom hält das Verb „entsündigen“ hier für bewusst gewählt. Es steht beim Haus, beim Menschen in den Versen 4 bis 7 aber nicht. Denn das Haus ist mit dem Sprengen ganz rein. Für den Menschen beginnt damit erst eine Reinigung von sieben Tagen.
+- **„Lebendige, reine“ Vögel**
+  - *Lesarten:* Der hebräische Text sagt nur „zwei Vögel“. Septuaginta (ζῶντα καθαρά) und Peschitta fügen „lebendige, reine“ hinzu.
+  - *Wie kam es dazu?* Die Worte stehen beim Menschen in Vers 4 (חיות טהרות).
+  - *Urteil:* Milgrom hält den kurzen Text für gewollt: Der Abschnitt über das Haus kürzt ab, was vorher ausführlich gesagt war.
+
+Schlagworte: Verbstämme · Wortbedeutung · Textvarianten
 
 ## Levitikus 14,50
 
@@ -585,6 +637,15 @@ Schlagworte: Verbstämme · Wortbedeutung
 
 - **„In das Blut … *und* in das Wasser“** (be-dam … u-wa-majim, בְּדַם … וּבַמַּיִם): Vers 6 sagte: in das Blut des Vogels, der *über* dem Wasser geschlachtet ist. Hier stehen Blut und Wasser gleich nebeneinander. Für Luzzatto beweist das: Sie sind vermischt, und beides gehört zur Reinigung.
 - **„Zum Haus hin“** (el ha-bajit, אֶל־הַבַּיִת): Beim Menschen hieß es „*auf*“ ihn (al, Vers 7). Hirsch und Hoffmann übersetzen genau: „zum Hause hin“.
+
+**Für Profis**
+
+- **„Zum Haus hin“ oder „auf das Haus“?**
+  - *Lesarten:* „Zu“ (אל) hat der hebräische Text. „Auf“ (על) haben eine Rolle aus Qumran (4QLev-Numᵃ) und der Samaritaner, ebenso die Septuaginta (ἐπὶ τὴν οἰκίαν).
+  - *Wie kam es dazu?* Die beiden Wörter unterscheiden sich nur im ersten Buchstaben, Alef oder Ajin, und werden oft vertauscht. In Vers 7, beim Menschen, steht „auf“.
+  - *Urteil:* Milgrom hält „zu“ nicht für einen Fehler. Es könne ausdrücken, dass *jeder* Teil des Hauses genügt. Schon die Weisen sind sich uneinig: Nach der einen Ansicht besprengt man das ganze Haus, nach der anderen nur den Türsturz.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 14,52
 

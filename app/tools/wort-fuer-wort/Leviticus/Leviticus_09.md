@@ -35,7 +35,16 @@ Schlagworte: Tiere
 
 **Für Fortgeschrittene**
 
-- **„Sollst *du* reden“** (tedabber, תְּדַבֵּר): Jetzt gibt Aharon den Auftrag weiter, nicht Mosche. „Zu den Söhnen Jisraels“ steht betont voran. Die Septuaginta und der samaritanische Text haben „zu den *Ältesten*“, wie in Vers 1.
+- **„Sollst *du* reden“** (tedabber, תְּדַבֵּר): Jetzt gibt Aharon den Auftrag weiter, nicht Mosche. „Zu den Söhnen Jisraels“ steht betont voran. Andere Textzeugen haben „zu den *Ältesten*“, siehe unten.
+
+**Für Profis**
+
+- **Zu den Söhnen oder zu den Ältesten?**
+  - *Lesarten:* „Zu den *Söhnen* Jisraels“ (בני) hat der hebräische Text. „Zu den *Ältesten* Jisraels“ haben der Samaritaner (זקני) und die Septuaginta (τῇ γερουσίᾳ).
+  - *Wie kam es dazu?* In Vers 1 ruft Mosche die Ältesten. Von dort kann das Wort herübergekommen sein. Für die „Ältesten“ spricht aber auch etwas: Aharon ist selbst ein Sohn Jisraels. Sonst nennt die Tora die übrigen anders, wenn sie den Priestern gegenüberstehen.
+  - *Urteil:* Hoffmann hält „Älteste“ für einen Irrtum aus Vers 1. Milgrom sieht die Schwierigkeit mit den „Söhnen“, bleibt aber auch dabei. Denn die Ältesten standen schon vor Mosche. Ihnen hätte er es selbst sagen können.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 9,4
 
@@ -86,9 +95,16 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Mache dein Sündopfer“** (asse, עֲשֵׂה): Das einfache Verb „tun“ umfasst hier alle Handlungen von der Schlachtung bis zum Altar.
-- **Warum zweimal für das Volk?** (u-we'ad ha-am … ba'adam, וּבְעַד הָעָם … בַּעֲדָם) Schon Aharons *eigenes* Opfer sühnt „für dich *und für das Volk*“. Danach kommt das Opfer des Volkes und sühnt „für sie“. Ibn Esra ordnet: Erst sühnt er für sich. Denn niemand kann für einen anderen Sühne schaffen, solange er selbst nicht rein ist. Hoffmann denkt, dass die Sühne des Hohepriesters auch dem Volk hilft. Die Septuaginta liest an der ersten Stelle „für dein *Haus*“ (τοῦ οἴκου σου).
+- **Warum zweimal für das Volk?** (u-we'ad ha-am … ba'adam, וּבְעַד הָעָם … בַּעֲדָם) Schon Aharons *eigenes* Opfer sühnt „für dich *und für das Volk*“. Danach kommt das Opfer des Volkes und sühnt „für sie“. Ibn Esra ordnet: Erst sühnt er für sich. Denn niemand kann für einen anderen Sühne schaffen, solange er selbst nicht rein ist. Hoffmann denkt, dass die Sühne des Hohepriesters auch dem Volk hilft. Zu einer anderen Lesart siehe unten.
 
-Schlagworte: Sühne
+**Für Profis**
+
+- **Das Volk oder das Haus?**
+  - *Lesarten:* „Für dich und für das *Volk*“ (העם) hat der hebräische Text. In der Rolle von Masada (Mas1b) ist „das Volk“ an dieser Stelle erhalten. Die Septuaginta liest „für dich und dein *Haus*“ (τοῦ οἴκου σου).
+  - *Wie kam es dazu?* Vier Wörter weiter steht im Hebräischen wieder „das Volk“. Milgrom vermutet, dass ein Schreiber es von dort zu früh gesetzt hat. Umgekehrt kann „dein Haus“ aus Kapitel 16 stammen, wo der Hohepriester erst für sich und sein Haus sühnt (16,6).
+  - *Urteil:* Umstritten. Milgrom folgt der Septuaginta: Das eigene Opfer gilt dem Haus des Priesters, das andere dem Volk. Hoffmann erklärt den hebräischen Text: Wird für den Hohepriester gesühnt, hilft das zugleich dem Volk.
+
+Schlagworte: Sühne · Textvarianten
 
 ## Levitikus 9,8
 
@@ -154,6 +170,15 @@ Schlagworte: Wortwahl
 
 - **„Sie reichten ihm“** (himzi'u, הִמְצִיאוּ): Das Perfekt steht hier, weil „das Ganzopfer“ vorangeht. Hirsch versteht wieder „sie *hatten* gereicht“. Ob das Opfer sofort brannte, ist dieselbe Frage wie in Vers 10.
 
+**Für Profis**
+
+- **Ging es in Rauch auf, oder lag es nur da?**
+  - *Lesarten:* Der hebräische Text sagt „er ließ in Rauch aufgehen“ (ויקטר). Die Septuaginta schreibt hier und in Vers 14 nur „er legte darauf“ (ἐπέθηκεν). Ein palästinisches Targum (Neofiti) hat „er ordnete an“, und das auch in den Versen 10 und 20.
+  - *Wie kam es dazu?* Die Übersetzer dachten wohl an Vers 24: Was sollte das Feuer Gottes noch verzehren, wenn schon alles verbrannt war? Mit „legen“ verschwindet der Widerspruch.
+  - *Urteil:* So erklärt Milgrom die beiden Übersetzungen. Raschbam versteht das Verb ebenso (siehe Vers 10). Hoffmann neigt zu einer anderen Lösung: Es brannte schon gewöhnliches Feuer. Das Feuer Gottes verzehrte dann in einem Augenblick, was sonst viele Stunden gebraucht hätte.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 9,14
 
 **Für Anfänger**
@@ -218,7 +243,14 @@ Schlagworte: Wortbedeutung · Masora
 - **Wohin gehört „und vom Widder“?** (min ha-schor u-min ha-ajil, מִן־הַשּׁוֹר וּמִן־הָאַיִל) Man kann „die Fettstücke vom Rind *und vom Widder*“ zusammennehmen. Dann folgt die Liste für beide. Oder man setzt nach „Rind“ ab: „und *vom Widder* den Fettschwanz …“. Dafür spricht die Sache: Nur der Widder hat einen Fettschwanz.
 - **Übersetzungen:** Trennung nach „Rind“: Hirsch, Hoffmann, Buber-Rosenzweig. Beide zusammen: NJPS.
 
-Schlagworte: Satzbau · Übersetzungsfrage
+**Für Profis**
+
+- **Fehlt das Wort „Fett“?**
+  - *Lesarten:* Der hebräische Text sagt kurz „und das Bedeckende und die Nieren“ (והמכסה והכלית). Die Septuaginta hat die volle Liste: „das Fett, das den Bauch bedeckt“ (τὸ στέαρ τὸ κατακαλύπτον ἐπὶ τῆς κοιλίας), „die *zwei* Nieren und das Fett an ihnen“.
+  - *Wie kam es dazu?* Die volle Liste steht in 3,3–4. Wer sie im Ohr hatte, füllte die kurze Fassung leicht auf. Dabei entstand eine Unstimmigkeit: Hier geht es um zwei Tiere, also um *vier* Nieren. Darum fehlt im Hebräischen die Zahl, erklärt Milgrom.
+  - *Urteil:* Milgrom hält die Ergänzung für überflüssig, denn die kurze Form meine alle Fettstücke. Auch Alter denkt an eine Abkürzung. Er lässt aber offen, ob „Fett“ beim Abschreiben ausgefallen ist.
+
+Schlagworte: Satzbau · Übersetzungsfrage · Textvarianten
 
 ## Levitikus 9,20
 
@@ -230,6 +262,15 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 - **„Sie legten … er ließ aufgehen“** (wajassimu … wajakter, וַיָּשִׂימוּ … וַיַּקְטֵר): Der Wechsel zeigt die Aufgaben: Die Söhne reichen und legen, Aharon bedient den Altar. Raschi beachtet auch, was oben liegt. Beim Weitergeben von Hand zu Hand kehrt sich der Stapel um. Darum liegt das Fett einmal oben und einmal unten.
 
+**Für Profis**
+
+- **Wer legte das Fett auf?**
+  - *Lesarten:* Im hebräischen Text „legten *sie*“ (וישימו), also Aharons Söhne. „Legte *er*“, also Aharon selbst, haben der Samaritaner (וישם) und die Septuaginta (ἐπέθηκεν), nach Milgrom auch die Peschitta.
+  - *Wie kam es dazu?* Das Verb danach steht im Hebräischen in der Einzahl: „er ließ in Rauch aufgehen“. Leicht wurde das erste Verb dem zweiten angepasst. Die Septuaginta macht dafür das zweite zur Mehrzahl (ἀνήνεγκαν).
+  - *Urteil:* Milgrom verwirft die Einzahl, denn mit ihr hätte Aharon die Stücke selbst aufgelegt. Hoffmann erklärt den Handgriff: Die Söhne reichen Aharon die Stücke so, dass das Fett auf der Brust liegt.
+
+Schlagworte: Textvarianten
+
 ## Levitikus 9,21
 
 **Für Anfänger**
@@ -240,9 +281,16 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 - **„*Hatte* er geschwungen“** (henif, הֵנִיף): Das Objekt steht voran, das Verb im Perfekt. Hirsch, Hoffmann und Buber-Rosenzweig lesen eine Vorvergangenheit. Dann geschah das Schwingen *vor* dem Verbrennen in Vers 20, wie es 7,30 und 7,31 verlangen. Der Satz trägt es nach.
 - **„Den rechten Schenkel“** (schok ha-jamin, שׁוֹק הַיָּמִין): Einzahl neben „die Bruststücke“. Ibn Esra: je einer von beiden Tieren. Nach 7,32 ist der Schenkel „Abgabe“, hier wird er mitgeschwungen.
-- **„Wie *Mosche* geboten hatte“** (ka'ascher ziwwa Mosche, כַּאֲשֶׁר צִוָּה מֹשֶׁה): Sonst heißt es „wie der EWIGE Mosche geboten hatte“. So lesen auch hier die Septuaginta und der samaritanische Text. Milgrom hält die kurze Fassung für möglich: Dann hätte Mosche selbst angeordnet, den Schenkel mitzuschwingen.
+- **„Wie *Mosche* geboten hatte“** (ka'ascher ziwwa Mosche, כַּאֲשֶׁר צִוָּה מֹשֶׁה): Sonst heißt es „wie der EWIGE Mosche geboten hatte“. Zu den alten Textzeugen siehe unten.
 
-Schlagworte: Zeitfolge
+**Für Profis**
+
+- **Wer hat das geboten?**
+  - *Lesarten:* „Wie *Mosche* geboten hatte“ (צוה משה) hat der hebräische Text. „Wie *der EWIGE dem Mosche* geboten hatte“ haben der Samaritaner (צוה יהוה את משה), die Septuaginta (συνέταξεν κύριος τῷ Μωυσῇ) und 34 hebräische Handschriften, die Milgrom zählt. Die Peschitta liest dieselben Buchstaben passiv: „wie Mosche *geboten worden war*“.
+  - *Wie kam es dazu?* Die längere Fassung ist die gewohnte Formel, wie in Vers 10. Schreiber setzen leicht das Gewohnte ein.
+  - *Urteil:* Milgrom hält den hebräischen Text vorsichtig für richtig. Die Abweichung könne Absicht sein: Mosche ordnete von sich aus an, auch den Schenkel zu schwingen, obwohl 7,32–33 es anders vorsieht. Das Passiv der Peschitta passt nach ihm nur, wenn Mosche selbst spricht.
+
+Schlagworte: Zeitfolge · Textvarianten
 
 ## Levitikus 9,22
 

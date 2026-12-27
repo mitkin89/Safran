@@ -26,7 +26,14 @@
 - **Jedes Schlachten oder nur Opfer?** (jischchat, יִשְׁחַט) Das Verb nennt nur die Art, ein Tier zu töten. Ob ein Opfer gemeint ist, sagt es nicht. Raschi schränkt ein: Es geht um geweihte Tiere, denn Vers 4 spricht vom „Opfer“. Luzzatto versteht mit Rabbi Jischmael *jedes* Schlachten: In der Wüste war Fleisch ohne Opfer verboten. Von Opfern ist erst in den Versen 8 und 9 die Rede. Hoffmann und Milgrom stimmen ihm zu. **Davon hängt ab, ob man in der Wüste ein Tier nur zum Essen schlachten durfte.**
 - **„Im Lager … außerhalb des Lagers“** (ba-machane … mi-chuz la-machane, בַּמַּחֲנֶה … מִחוּץ לַמַּחֲנֶה): Der zweite Fall wirkt überflüssig. Ibn Esra: Stünde nur „im Lager“ da, könnte man das Schlachten draußen für erlaubt halten.
 
-Schlagworte: Wortbedeutung · Opfer
+**Für Profis**
+
+- **Gilt das Gesetz auch für den Fremden?**
+  - *Lesarten:* Der hebräische Text nennt nur „das Haus Jisrael“, ebenso der Samaritaner und eine Rolle aus Qumran in althebräischer Schrift (11QpaleoLevᵃ). Die Septuaginta fügt hinzu: „oder von den Fremden, die bei euch wohnen“ (ἢ τῶν προσηλύτων τῶν προσκειμένων ἐν ὑμῖν). Auch in 4QLevᵈ sind Reste eines solchen Zusatzes erhalten: „… wohnt in Jisrael“ (גר בישראל).
+  - *Wie kam es dazu?* Die Verse 8, 10 und 13 nennen den Fremden neben Jisrael. Von dort kam er leicht auch in das erste Gesetz.
+  - *Urteil:* Milgrom lehnt den Zusatz mit A. Dillmann und B. Baentsch ab. Auch der Sache nach passe er nicht: Nur Jisrael muss das Blut an den Altar bringen, denn in Vers 11 heißt es „ich habe es *euch* gegeben“. Dazu führt er den Sifra an: Für Nichtjuden gilt das Verbot, außerhalb des Heiligtums zu opfern, nicht. Die Rolle 4QLevᵈ erwähnt er dabei nicht.
+
+Schlagworte: Wortbedeutung · Opfer · Textvarianten
 
 ## Levitikus 17,4
 
@@ -41,7 +48,14 @@ Schlagworte: Wortbedeutung · Opfer
 - **Übersetzungen:** „Blutschuld“: Hoffmann, NJPS. Wörtlich „Blut“: Targum Onkelos, Hirsch, Buber-Rosenzweig.
 - **„Blut hat er vergossen“** (dam schafach, דָּם שָׁפָךְ): Ein kurzer Satz ohne „und“, das Objekt voran. Er liefert die Begründung. Mit denselben Wörtern spricht Genesis 9,6 vom Mord. Das lange *a* in *schafach* steht wegen der Pause.
 
-Schlagworte: Blut · Wortbedeutung
+**Für Profis**
+
+- **Übersprang ein Schreiber einen ganzen Satz?**
+  - *Lesarten:* Nach „er hat es nicht gebracht“ haben der Samaritaner und die Septuaginta ein langes Stück mehr. Beim Samaritaner lautet es: „… um es als Ganzopfer oder Friedensopfer für den EWIGEN zu bereiten, zu eurem Wohlgefallen, als wohlgefälligen Duft, und er schlachtet es draußen und hat es nicht zum Eingang des Zeltes der Begegnung gebracht“. Reste davon stehen auch in 4QLevᵈ, etwa „oder Friedensopfer für den EWIGEN zu eurem Wohlgefallen“ (או שלמים ליהוה לרצונכם). Die Rolle 11QpaleoLevᵃ hat den kurzen Text.
+  - *Wie kam es dazu?* Das Stück endet mit denselben Wörtern, die schon davor stehen: „hat er nicht gebracht“ (לא הביאו). Das Auge kann vom ersten Mal zum zweiten gesprungen sein (siehe Karte „Textzeugen und Abschreibfehler“). Oder jemand hat den Satz eingefügt, um das erste Gesetz mit dem zweiten in den Versen 8 und 9 auszugleichen.
+  - *Urteil:* Milgrom sieht, wie gut der Augensprung passt, und verwirft das Stück dennoch als geschickte Angleichung. Er nennt drei Gründe: Es machte die Verse 8 und 9 überflüssig. Es nennt das Ganzopfer, während Vers 5 nur vom Friedensopfer spricht. Und es sagt plötzlich „euer“, obwohl der Satz von einem Einzelnen handelt. Für die Frage aus Vers 3 ist der Zusatz trotzdem wertvoll: Milgrom sieht darin den ältesten Beleg dafür, dass man das Gesetz nur auf Opfer bezog.
+
+Schlagworte: Blut · Wortbedeutung · Textvarianten
 
 ## Levitikus 17,5
 
@@ -96,6 +110,15 @@ Schlagworte: Seltene Wörter · Bild von Gott
 
 - **Ein Verb für zwei Opfer** (ja'ale, יַעֲלֶה): Zum Ganzopfer passt „aufsteigen lassen“ genau, zum Schlachtopfer (sawach, זָבַח) nur zum Teil, denn davon wird gegessen. Das Verb heißt hier allgemein „auf dem Altar darbringen“. Raschi achtet auf den Unterschied zu Vers 3: Dort geht es um das Schlachten, hier um das Verbrennen.
 - **Ein neuer Abschnitt** (wa-alehem tomar, וַאֲלֵהֶם תֹּאמַר): „Und *zu ihnen* sage“, das Ziel voran. Neu ist auch „der Fremde“ (ha-ger, הַגֵּר), der in Vers 3 fehlte. Zu diesem Wort siehe 16,29.
+
+**Für Profis**
+
+- **„Er lässt aufsteigen“ oder „er bereitet“?**
+  - *Lesarten:* Der hebräische Text hat „er lässt aufsteigen“ (יעלה). Der Samaritaner liest „er macht, bereitet“ (יעשה), ebenso die Septuaginta (ποιήσῃ).
+  - *Wie kam es dazu?* Beide Wörter unterscheiden sich nur in einem Buchstaben. „Machen“ ist das übliche Verb für den ganzen Ablauf eines Opfers und steht auch in Vers 9. „Aufsteigen lassen“ passt dagegen schlecht zum Schlachtopfer, von dem gegessen wird.
+  - *Urteil:* Milgrom wundert sich nicht über die Änderung, denn nur hier hat das Verb ein Schlachtopfer (sewach) als Objekt. Er bleibt aber bei „aufsteigen lassen“. Das Verb könne hier wie „machen“ das ganze Opfer bezeichnen. Der Sinn sei also derselbe.
+
+Schlagworte: Textvarianten
 
 ## Levitikus 17,9
 
@@ -178,10 +201,17 @@ Schlagworte: Blut · Passiv
 
 **Für Fortgeschrittene**
 
-- **„Sein Blut ist in seiner *nefesch*“** (damo we-nafscho, דָּמוֹ בְנַפְשׁוֹ): In Vers 11 war das Leben im Blut, hier ist das Blut im Leben. Ibn Esra versteht: Es ist mit dem Leben *verbunden*. Ähnlich Hoffmann: „*mit* seiner Seele“. Raschi: Das Blut steht an der Stelle des Lebens, weil das Leben an ihm hängt. Luzzatto verweist auf eine andere Deutung: *Nefesch* meine hier den Körper, „das Blut in seinem *Leib*“. **Davon hängt ab, ob der Satz Blut und Leben gleichsetzt oder nur sagt, wo das Blut ist.** Die Septuaginta lässt „in seiner *nefesch*“ weg.
+- **„Sein Blut ist in seiner *nefesch*“** (damo we-nafscho, דָּמוֹ בְנַפְשׁוֹ): In Vers 11 war das Leben im Blut, hier ist das Blut im Leben. Ibn Esra versteht: Es ist mit dem Leben *verbunden*. Ähnlich Hoffmann: „*mit* seiner Seele“. Raschi: Das Blut steht an der Stelle des Lebens, weil das Leben an ihm hängt. Luzzatto verweist auf eine andere Deutung: *Nefesch* meine hier den Körper, „das Blut in seinem *Leib*“. **Davon hängt ab, ob der Satz Blut und Leben gleichsetzt oder nur sagt, wo das Blut ist.** In der Septuaginta fehlt „in seiner *nefesch*“ (siehe unten).
 - **„Es“ oder „sie“?** (hu … hi, הוּא … הִוא) Erst steht das männliche, dann das weibliche Fürwort. Raschi hilft: *Dam* und *basar* sind männlich, *nefesch* ist weiblich. Im zweiten Satz ist also das Leben das Subjekt: „*es* ist sein Blut“.
 
-Schlagworte: Blut · Fürwörter
+**Für Profis**
+
+- **Fehlte „in seiner *nefesch*“?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben „sein Blut ist in seiner *nefesch*“ (דמו בנפשו הוא). In der Septuaginta fehlt „in seiner *nefesch*“: „Das Leben allen Fleisches ist sein Blut“ (αἷμα αὐτοῦ ἐστιν). Ebenso kürzer sind Peschitta und Vulgata.
+  - *Wie kam es dazu?* Der Satz ist schwierig gebaut. Lässt man das Wort weg, so sagt er dasselbe wie die zweite Hälfte des Verses. Die Übersetzer können ihn geglättet haben. Es gibt auch die umgekehrte Vermutung: Ein Schreiber habe das Wort versehentlich aus dem Schluss von Vers 11 geholt (E. Gerstenberger, bei Milgrom).
+  - *Urteil:* A. Ehrlich und K. Elliger streichen das Wort (bei Milgrom). Milgrom selbst behält es und übersetzt „sein Blut ist *mit* seinem Leben“. So versteht es auch Hoffmann.
+
+Schlagworte: Blut · Fürwörter · Textvarianten
 
 ## Levitikus 17,15
 
