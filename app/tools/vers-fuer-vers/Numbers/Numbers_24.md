@@ -63,7 +63,7 @@ Das Bild vom Baum geht unmerklich in die Sache über: Aus dem Wachstum wird ein 
   - Ein vorausgesagter Name: So Raschi. Auch andere Namen nennt die Bibel, bevor ihr Träger geboren ist.
   - Ein Titel: So Raschbam und als eigene Erwägung Ramban; auch Daʿat Mikra hält es für möglich. Alle Könige Amaleks hießen Agag, wie die Ägyptens Pharao. Darum heißt noch Haman „der Agagiter“ (Est 3,1). Ramban lässt Raschis Erklärung gelten, findet es aber unwahrscheinlich, dass ein Prophet den Namen eines Frevlers vor dessen Geburt nennt.
   - Ein Hinweis auf die Zeit: Milgrom versteht den Vers als Anspielung auf die Zeit Schauls und Davids. Was das für das Alter der Sprüche bedeutet, siehe 23,7. Vielleicht wählte der Dichter den Namen auch, weil *gag* „Dach“ (גָּג) heißt und damit zum „hoch sein“ (וְיָרֹם) passt.
-  - Ein anderer Name: Die griechische Übersetzung und der Samaritanus lesen „Gog“ (גּוֹג), den Gegner der Endzeit aus Ez 38–39.
+  - Ein anderer Name: Die griechische Übersetzung und der Samaritanus lesen „Gog“ (Γώγ, גּוֹג), den Gegner der Endzeit aus Ez 38–39.
 - *Wessen Königreich steigt auf?* Nicht das Schauls, denn nach dem Krieg gegen Amalek verwarf ihn Gott. Ein Schüler Luzzattos, David Chasak, bezieht den Satz auf das Königtum Israels als Ganzes, Raschi und Daʿat Mikra auf David und Schlomo. Das Targum Jonatan versteht das Verb (וְתִנַּשֵּׂא) anders: Seine Herrschaft wird „weggenommen“, nämlich von Schaul auf David. Der Netziv folgt ihm und sieht darin keinen Fluch, weil es Israel zugutekam.
 
 **8 „Gott, der es aus Ägypten führt, ist ihm wie die Hörner des Wildstiers. Es verzehrt die Völker, die es bedrängen, zermalmt ihre Knochen und zerschmettert ihre Pfeile.“**
@@ -71,7 +71,7 @@ Die erste Zeile wiederholt 23,22; zum Wildstier siehe dort. Neu ist, was die Kra
 - *Wie werden die Knochen „zermalmt“ (יְגָרֵם)?* Im Verb steckt *gerem* (גֶּרֶם), ein Wort für „Knochen“. Olam ha-Tanach denkt an eine Mahlzeit, bei der nichts übrig bleibt: Ist das Fleisch verzehrt, wird auch noch der Knochen abgenagt und zerbrochen. So vollständig ist die Niederlage der Feinde.
 - *Was geschieht mit den Pfeilen?* Das Verb (יִמְחָץ) passt sonst zu Kopf, Schläfen oder Hüften.
   - Die Pfeile des Feindes zerbrechen: So der Netziv, und Daʿat Mikra hält es für möglich. David machte die Besiegten zu Untertanen und musste nicht immer von neuem kämpfen. Schaul hatte seine Gegner nur geschwächt.
-  - Israels Pfeile treffen: So Ibn Esra und die griechische Übersetzung. Daʿat Mikra stellt diese Deutung voran.
+  - Israels Pfeile (βολίσιν) treffen: So Ibn Esra und die griechische Übersetzung. Daʿat Mikra stellt diese Deutung voran.
   - Israels Pfeile färben sich im Blut: So Luzzatto im Anschluss an Raschi. Eigentlich müsste folgen „und sein Blut trinkt es“, wie beim Löwen in 23,24. Aber dort ist von einem Tier die Rede, hier von Menschen. Bluttrinken wäre für Israel abscheulich, darum trinken nur die Pfeile (wie in Dtn 32,42).
   - Alter und Milgrom vermuten ein verlorenes Zeichen: „ihre Hüften“ (חֲלָצָיו) statt „ihre Pfeile“ (חִצָּיו). Das passt zu den Knochen davor.
 
@@ -163,7 +163,7 @@ Es ist der letzte der sieben Sprüche, und er beginnt anders: Kein Volk wird ang
 
 **24 „Schiffe kommen von der Küste der Kittäer. Sie beugen Assur und beugen Ewer, und auch er endet im Untergang.“**
 Ein Reich wirft das andere nieder, und am Ende fällt auch der Sieger. So viel lässt sich verstehen, meint Alter, und dazu die unausgesprochene Folge: Israel überdauert sie.
-- *Wer sind die Kittäer (כִּתִּים)?* Nach Gen 10,4 stammen sie von Jawan ab, dem Vater der Griechen. Der Name kommt von der Stadt Kition auf Zypern, dem heutigen Larnaka (Josephus, Milgrom, Daʿat Mikra). Die Stadt ist durch Funde seit dem späten 2. Jahrtausend v. gut bezeugt, einzelne Spuren sind noch älter; später nannte man die Griechen allgemein so (Kitchen).
+- *Wer sind die Kittäer (כִּתִּים)?* Nach Gen 10,4 stammen sie von Jawan ab, dem Vater der Griechen. Der Name kommt von der Stadt Kition (Κίτιον) auf Zypern, dem heutigen Larnaka (Josephus, Milgrom, Daʿat Mikra). Die Stadt ist durch Funde seit dem späten 2. Jahrtausend v. gut bezeugt, einzelne Spuren sind noch älter; später nannte man die Griechen allgemein so (Kitchen).
   - Zypern und die Seevölker: So Milgrom. Zu Bilams Zeit wären ihre Überfälle ein aktuelles Ereignis gewesen.
   - Griechen und Alexander der Große: So versteht Luzzatto Ibn Esra, und er stimmt zu. Ibn Esra selbst denkt vorsichtig an das griechische Reich.
   - Rom: So Raschi, Ramban und der Netziv, nach dem Buch Daniel (Dan 7; 11,30). Ramban sieht hier das vierte der vier Weltreiche. Es unterwirft Assur und auch die Verbannten Israels, bis der Erlöser es beendet. Dass die Kittäer von Jawan abstammen, stört ihn nicht. Ein Zweig kann zu einem eigenen Volk werden, so wie die Kinder Kanaans. Milgrom wendet ein, dass die Bibel die Kittäer als Inselbewohner kennt (Jer 2,10; Ez 27,6).

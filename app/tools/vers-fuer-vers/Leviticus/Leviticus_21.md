@@ -62,7 +62,7 @@ Eine Witwe ist nur dem Hohepriester verboten (V. 14).
 
 **8 Israel soll den Priester heilig halten.**
 Das „du“ (וְקִדַּשְׁתּוֹ) gilt ganz Israel; nach Hoffmann ist vielleicht Mosche als dessen Vertreter angesprochen. Die Weisen hören zweierlei heraus: Das Gericht wacht darüber, dass die Priester ihre Vorschriften halten, und man gibt ihnen bei heiligen Handlungen den Vortritt (Hoffmann, Daʿat Mikra). So macht der Priester den Anfang, spricht als Erster den Segen und wählt als Erster seinen Anteil (Daʿat Mikra).
-- *„Der euch heiligt“ (מְקַדִּשְׁכֶם) oder „der sie heiligt“ (מְקַדְּשָׁם)?* Eine Qumran-Handschrift, der Samaritanus und die Septuaginta lesen „der sie heiligt“, also die Priester; das passt nach Milgrom besser in den Zusammenhang. Für „euch“ gibt es ältere Erklärungen: Priester und Volk seien gemeinsam gemeint (Ibn Esra), oder Israel werde durch die Priester geheiligt (Ramban). Milgrom findet sie gezwungen.
+- *„Der euch heiligt“ (מְקַדִּשְׁכֶם) oder „der sie heiligt“ (מְקַדְּשָׁם)?* Eine Qumran-Handschrift, der Samaritanus und die Septuaginta lesen „der sie heiligt“ (ὁ ἁγιάζων αὐτούς), also die Priester; das passt nach Milgrom besser in den Zusammenhang. Für „euch“ gibt es ältere Erklärungen: Priester und Volk seien gemeinsam gemeint (Ibn Esra), oder Israel werde durch die Priester geheiligt (Ramban). Milgrom findet sie gezwungen.
 
 **9 Die Tochter eines Priesters, die sich durch Unzucht entweiht, wird mit dem Feuertod bestraft.**
 Sie entweiht zugleich ihren Vater: Die Schande fällt auf ihn, doch dienstfähig bleibt er (Daʿat Mikra, Milgrom). Nach dem Talmud verflucht man nun den, der sie gezeugt und aufgezogen hat (Milgrom).

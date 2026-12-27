@@ -57,7 +57,7 @@ Das ist die erste Tat des neuen Königs, von der wir hören. Er lobt Menschen, d
 - *Ist Güte weniger wert, wenn man etwas zurückgibt?* Bazak bemerkt, dass David immer Gutes erwidert. Jonatan, der König von Ammon und Barsillai waren zuerst gut zu ihm, und Jawesch dankt Schaul für seine Rettung. Kleiner macht das die Güte nicht. Wer dankt, stellt sich nicht über den anderen. Er weiß, dass er ihm etwas schuldet.
 - *Was bedeutet „Güte“ hier?* Mehr zu tun, als man muss, aus Treue und Liebe. „*Diese* Güte“ heißt es, weil die Männer dafür ihr Leben eingesetzt hatten (Daʿat Mikra).
 - *Wer hat früher so gesprochen?* Schaul selbst. „Gesegnet seid ihr dem Ewigen“, *beruchim atem la-Adonai* (בְּרוּכִים אַתֶּם לַיהוָה), sagte er zu den Leuten von Sif, als sie ihm David verraten wollten (1 Sam 23,21). Jetzt segnet David mit denselben Worten Schauls treueste Freunde. Bazak findet darin eine feine Ironie.
-- *Was steht in der Septuaginta?* Dort ist der Satz länger: „… an Schaul, dem Gesalbten des Ewigen, und habt ihn und seinen Sohn Jonatan begraben.“ David nennt hier also auch seinen toten Freund. Und den Titel „Gesalbter“ gab er Schaul schon damals, als er ihn verschonte (1 Sam 24,7).
+- *Was steht in der Septuaginta?* Dort ist der Satz länger: „… an Schaul, dem Gesalbten des Ewigen, und habt ihn und seinen Sohn Jonatan begraben (ἐθάψατε).“ David nennt hier also auch seinen toten Freund. Und den Titel „Gesalbter“ gab er Schaul schon damals, als er ihn verschonte (1 Sam 24,7).
 
 **6 „Nun erweise der Ewige euch Güte und Treue! Auch ich will euch dieses Gute tun, weil ihr das getan habt.“**
 - *Woher kennt man diesen Segen?* Noomi sagt fast dasselbe zu ihren Schwiegertöchtern: Der Ewige erweise euch Güte, *chessed* (חֶסֶד), wie ihr sie den Toten erwiesen habt (Rut 1,8). Beide Male geht es um Güte an Toten (Bazak, Daʿat Mikra). Der Midrasch fragt, wozu das Buch Rut geschrieben wurde, und antwortet: um zu lehren, welchen guten Lohn die Güte bringt (Rut Rabba 2,14, bei Bazak).
@@ -129,7 +129,7 @@ Das ist ein weiter Weg, vom Osten über den Jordan und hinauf ins Gebirge.
 - *Wer war zuerst da?* Bei Awner steht das Verb vorn: „und es zog aus Awner“, *wa-jeze* (וַיֵּצֵא). Bei Joaw steht es hinten, *jazeu* (יָצְאוּ). So drückt das Hebräische oft aus, dass etwas schon vorher geschehen war.
   - Joaw war zuerst da: So Bazak. Gibeon gehört zu Binjamin, Joaw hatte dort nichts zu suchen. Er wollte Stärke zeigen und reizte die Gegner. David wusste vermutlich nichts davon.
   - Beide kamen zur gleichen Zeit: So hält es Daʿat Mikra für möglich, die einen von hier, die anderen von dort. Für Awner sei die Begegnung überraschend gewesen.
-- *Woher kam Joaw?* Aus Hebron. Die Septuaginta schreibt es ausdrücklich hin.
+- *Woher kam Joaw?* Aus Hebron (ἐκ Χεβρων). Die Septuaginta schreibt es ausdrücklich hin.
 - *Warum heißen sie jetzt „Davids Knechte“?* Bisher waren es „Davids Männer“. *Awde Dawid* (עַבְדֵי דָוִד) nennt man sie erst, seit er König ist (Daʿat Mikra). Aus einer Bande ist das Heer eines Königs geworden.
 - *Gibt es den Teich noch?* In el-Dschib, dem alten Gibeon, wurde ein riesiger runder Schacht ausgegraben. Er ist knapp zwölf Meter breit und fast elf Meter tief. An der Wand führt eine Treppe hinunter, von unten geht ein Gang weiter zum Wasser (Olam ha-Tanach). Zum Ort siehe zu Jos 9,3.
   - Das ist unser Teich: So der Ausgräber J. B. Pritchard (bei Olam ha-Tanach) und Daʿat Mikra. Auch „das große Wasser in Gibeon“ in Jer 41,12 meine ihn wohl.
@@ -158,7 +158,7 @@ Das „Spiel“ ist nach einem Augenblick vorbei. Alle vierundzwanzig sind tot (
   - Feld der Klingen: *Zurim* (צֻרִים) hießen die Steinmesser Jehoschuas (Jos 5,2). So Daʿat Mikra. Alter überlegt, ob man mit altertümlichen Waffen aus Feuerstein kämpfte oder das Wort einfach jedes Schwert meint.
   - Feld der Starken: *Zur* heißt auch „Fels“. Die Kämpfer waren hart wie Felsen, und keiner besiegte den anderen (Radak, bei Daʿat Mikra und Bazak).
   - Feld der Feuersteine: Vielleicht lagen dort viele, und der Name bekam erst durch den Kampf seinen neuen Sinn (Daʿat Mikra).
-  - Alte Übersetzer: Das Targum sagt „Erbteil der Getöteten“, die Septuaginta „Anteil der Hinterhältigen“. Sie haben den Namen also ganz anders verstanden oder ein ähnliches Wort gelesen.
+  - Alte Übersetzer: Das Targum sagt „Erbteil der Getöteten“, die Septuaginta „Anteil der Hinterhältigen“ (μερὶς τῶν ἐπιβούλων). Sie haben den Namen also ganz anders verstanden oder ein ähnliches Wort gelesen.
 
 **17 Der Kampf an diesem Tag wird überaus hart. Awner und die Männer Israels werden von Davids Leuten geschlagen.**
 Das Kampfspiel sollte eine Schlacht vermeiden. Nun hat es eine ausgelöst.
@@ -194,7 +194,7 @@ Beim ersten Mal sprach er in Andeutungen, jetzt redet er offen (Bazak).
 - *Wovor hat Awner Angst?* Nicht vor Asael. Der alte Kämpfer weiß genau, dass er stärker ist (Alter, Bazak). Er denkt an Joaw.
   - Vor der Blutrache: So Alter. Wer Joaws Bruder tötet, den muss Joaw verfolgen. Genau so kommt es (3,27.30).
   - Vor der Scham: So Radak (bei Daʿat Mikra). Es gab zwischen den beiden offenbar noch eine persönliche Verbindung (Bazak). Daʿat Mikra schließt daraus sogar, dass die Reiche damals nicht im offenen Krieg standen.
-- *Was fügt die Septuaginta hinzu?* „Und wo gibt es so etwas? Kehr um zu deinem Bruder Joaw!“ Awner bittet den Jungen dort also noch dringlicher.
+- *Was fügt die Septuaginta hinzu?* „Und wo gibt es so etwas (ποῦ ἐστιν ταῦτα)? Kehr um zu deinem Bruder Joaw!“ Awner bittet den Jungen dort also noch dringlicher.
 
 **23 Er weigert sich. Da stößt ihm Awner das hintere Ende des Speers in den Leib, dass es am Rücken herauskommt. Asael fällt und stirbt auf der Stelle. Wer dorthin kommt, wo er liegt, bleibt stehen.**
 - *Wie kann man mit dem hinteren Ende töten?* Auch dort saß eine Metallspitze, damit man den Speer in die Erde stecken konnte. In Bet-Schean fand man eine aus Bronze (Daʿat Mikra). Ralbag erklärt, der Speer habe zwei Spitzen gehabt, eine vorn und eine hinten.
@@ -215,7 +215,7 @@ Beim ersten Mal sprach er in Andeutungen, jetzt redet er offen (Bazak).
 Alle anderen bleiben stehen, nur die beiden Brüder nicht. Sie wollen Asaels Blut rächen (Daʿat Mikra).
 - *Wohin flieht Awner?* Nach Osten, hinab zum Jordan, denn er muss zurück nach Machanajim (Olam ha-Tanach). Die „Wüste von Gibeon“ war wohl das Weideland am Osthang des Gebirges (Daʿat Mikra).
 - *Welchen Weg nahm er?* Vom Gebirge führen hier zwei alte Wege hinunter in Richtung Jericho, einer südlich und einer nördlich der Schlucht Wadi Suwenit (Olam ha-Tanach). Es ist die Schlucht aus der Geschichte von Jonatan und Michmas (1 Sam 14).
-- *Was bedeuten die Namen?* Der Ort ist nicht gefunden. *Amma* (אַמָּה) könnte eine Wasserleitung meinen, *Giach* (גִיחַ) hervorbrechendes Wasser, wie bei der Quelle Gichon in Jerusalem (Daʿat Mikra, Olam ha-Tanach). Alter überlegt, ob beides zu den Wasseranlagen von Gibeon gehörte. Die Septuaginta schreibt statt Giach *Gai*, was an das hebräische Wort für „Tal“ erinnert. Olam ha-Tanach hält das nicht für den ursprünglichen Text: Aus dem bekannten Wort wäre kaum das seltene geworden.
+- *Was bedeuten die Namen?* Der Ort ist nicht gefunden. *Amma* (אַמָּה) könnte eine Wasserleitung meinen, *Giach* (גִיחַ) hervorbrechendes Wasser, wie bei der Quelle Gichon in Jerusalem (Daʿat Mikra, Olam ha-Tanach). Alter überlegt, ob beides zu den Wasseranlagen von Gibeon gehörte. Die Septuaginta schreibt statt Giach *Gai* (Γαι), was an das hebräische Wort für „Tal“ erinnert. Olam ha-Tanach hält das nicht für den ursprünglichen Text: Aus dem bekannten Wort wäre kaum das seltene geworden.
 
 **25 Die Binjaminiter sammeln sich hinter Awner. Sie schließen sich zu einem einzigen Verband zusammen und stellen sich oben auf einen Hügel.**
 - *Was ändert sich dadurch?* Alles. Aus Fliehenden ist wieder eine Truppe geworden, und sie steht oben. Joaw müsste jetzt bergauf angreifen und viele Leute verlieren (Alter, ähnlich Ralbag).
@@ -230,7 +230,7 @@ Am Morgen sprach Awner vom „Spiel“. Am Abend spricht er von Bitterkeit und v
   - Für beide: Gleich, wer siegt, es wird bitter. Das lehrte schon der Krieg gegen Binjamin (Ri 20–21; Ralbag, als Möglichkeit auch Daʿat Mikra). Damals fragten die Israeliten: „Soll ich noch einmal gegen meinen Bruder Binjamin kämpfen?“ (Ri 20,23).
   - Für ihn selbst: Alter hört in dem Satz eine dunkle Vorahnung, die über der ganzen Geschichte Davids liegt.
 - *Warum „frisst“ das Schwert?* So redet die Bibel oft, etwa in Dtn 32,42. David gebraucht das Bild, als er Urijas Tod abtut: Das Schwert frisst mal so, mal so (11,25). „Fressen“ heißt an beiden Stellen *tochal* (תֹּאכַל).
-- *Wessen Brüder?* „Ihre Brüder“, *achehem* (אֲחֵיהֶם), sagt Awner. In der Septuaginta sagt er „*unsere* Brüder“ und schließt sich selbst mit ein.
+- *Wessen Brüder?* „Ihre Brüder“, *achehem* (אֲחֵיהֶם), sagt Awner. In der Septuaginta sagt er „*unsere* Brüder“ (τῶν ἀδελφῶν ἡμῶν) und schließt sich selbst mit ein.
 
 **27 Joaw sagt: „So wahr Gott lebt: Hättest du nicht geredet, dann hätte das Volk schon seit dem Morgen voneinander abgelassen.“**
 - *Was meint Joaw?* Der Satz ist schwierig. Es kommt darauf an, *welches* Reden er meint.
@@ -238,7 +238,7 @@ Am Morgen sprach Awner vom „Spiel“. Am Abend spricht er von Bitterkeit und v
   - Warum erst jetzt? „Hättest du *doch* geredet!“ Dann wäre schon am Morgen Schluss gewesen. So Raschi zuerst, und Alter schließt sich ihm an. Beide verstehen *lule* (לוּלֵא), sonst „wenn nicht“, hier als „wenn doch“.
   - Gerade noch rechtzeitig: „Hättest du jetzt nicht geredet“, dann hätten wir euch bis morgen früh gejagt. Alter führt das an und hält es für gezwungen. „Vom Morgen an“, *me-ha-boker* (מֵהַבֹּקֶר), meine den Morgen desselben Tages.
 - *Gibt Joaw also nach?* Ja, und zwar sofort. So hart er ist, auf einen vernünftigen Vorschlag hört er. Ebenso bricht er später die Belagerung von Awel ab, als eine kluge Frau mit ihm redet (20,16–22; Daʿat Mikra, Einleitung). Auch er spricht vom „Bruder“, *achiw* (אָחִיו). Den Tod seines eigenen Bruders vergisst er deswegen nicht (Alter; siehe zu 3,27).
-- *Eine seltene Schwurformel:* „So wahr *Gott* lebt“, *chai ha-Elohim* (חַי הָאֱלֹהִים), steht so nur hier. Üblich ist der Name des Ewigen, und so hat es die Septuaginta. Vielleicht redete man im Alltag so. Oder Joaw denkt an Gott als strengen Richter (Daʿat Mikra).
+- *Eine seltene Schwurformel:* „So wahr *Gott* lebt“, *chai ha-Elohim* (חַי הָאֱלֹהִים), steht so nur hier. Üblich ist der Name des Ewigen, und so hat es die Septuaginta (ζῇ κύριος). Vielleicht redete man im Alltag so. Oder Joaw denkt an Gott als strengen Richter (Daʿat Mikra).
 
 **28 Joaw bläst ins Schofar. Da bleibt das ganze Volk stehen. Sie jagen Israel nicht mehr nach und kämpfen nicht weiter.**
 - *Wozu das Schofar?* Es kann zum Krieg rufen, hier beendet es ihn. Joaw bläst später noch zweimal so, nach Awschaloms Tod (18,16) und vor Awel (20,22; Daʿat Mikra). Jedes Mal endet damit ein Kampf unter Israeliten.

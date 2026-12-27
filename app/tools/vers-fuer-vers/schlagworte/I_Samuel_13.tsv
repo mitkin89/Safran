@@ -50,12 +50,12 @@ f5e48ef7f2	krieg
 9066e5b4a3	krieg
 66a032cedc	ort
 da7f4de31c	ort
-6e135f6fe3	ort,text
+adb5e4b755	ort,text
 3f8a17b683	ort
 e8b6db93ab	sprache
 5b808c935f	sprache
 8034dd046b	
-8542dc01d5	text
+8db4b163e0	text
 46f8722083	
 9e0d4c0274	
 59acbc8758	
@@ -66,7 +66,7 @@ da25b90867
 77eb48f1ee	krieg,ethik
 62d7791eff	
 e998788403	hist,krieg
-2853f25ec7	text
+c7b19a27bb	text
 6cb88daa24	
 c1b1d239e4	aufbau
 ab09e94d71	arch,krieg
@@ -75,7 +75,7 @@ ab09e94d71	arch,krieg
 f92a06d421	sprache
 f718617e19	
 b94b5a4198	
-d689a347d7	sprache
+a5fef3b1ad	sprache
 28861e99be	
 96d29680a4	sprache
 74d15f61c0	
@@ -86,14 +86,14 @@ b9b2afe9e3
 1bfef9cde5	sprache
 991d7cf719	
 5fcb556302	
-9ae8ec94c9	text
+f2d59a3aca	text
 ec4093d7b7	aufbau
 f5514ecdca	
 4a2f447bf6	hist
 f13417baac	
 de9f2b1874	midrasch,hist
 e354caec0c	
-6f371f5745	text
+a6960e5d19	text
 495fc2f148	
 e377b214f8	
 9d51736293	ethik
@@ -133,7 +133,7 @@ bec2bb9422	person
 d268dc2be2	prophetie
 db44debab9	prophetie
 a891b9488a	prophetie
-560f3d198a	text
+33caf98495	text
 9605a1e5fa	sprache
 834de53a6a	ethik
 ffe23eae25	prophetie
@@ -143,20 +143,20 @@ a66b1f6820	ethik
 698bb00415	
 322f10fa2d	ethik,person
 88ca1f15dc	
-97b02d5cd3	sprache
+0c8839e6cd	sprache
 14cd044579	
 4ed4544363	person
 5bcb09e029	sprache
 e945b301d1	aufbau
 534dd48a8a	
-1810bdc1e1	text
+dd4ddf3375	text
 cda62288ba	text
 9ba4e42c79	
 1cb4df6273	krieg
 51325379e6	
 31cee7d179	ort
 2fcffec6e3	krieg,ort
-678bbcb8eb	text
+a41cb2d826	text
 c61c3ab012	person
 ac937c6e53	
 3b5f5191b5	krieg,sprache
@@ -173,7 +173,7 @@ a3d5260950
 d433b0e51b	krieg
 b281d0280b	krieg,hist
 243b5a0126	
-14b95610f8	text
+ef8d508625	text
 1d00753134	arch,hist
 df2b672a30	arch,hist
 9b9eb6c80a	arch,hist
@@ -186,15 +186,15 @@ ddc0a50272
 468220772a	sprache
 88f49b44f5	sprache
 deb28eefe0	sprache,arch
-e9477da72f	sprache
+715f96b70b	sprache
 9889ae715d	sprache
-5a5d51363c	text
+cf47376b26	text
 286c76b08b	sprache,tradition
 c992f6a03e	
 50e2a24601	arch,sprache
 c0d662048a	arch
 93cd568fab	hist
-b6ba20e30f	text
+9bab2d2b1e	text
 39e9aee303	arch,sprache
 836c78b4ce	sprache
 eef78a8323	
@@ -204,7 +204,7 @@ fa20d413b1
 32aa205632	
 d0f50da8d5	midrasch,wunder
 56144d5d29	ethik
-6e7eb4005d	text
+3abb2d917c	text
 aa6d6a6771	
 d01fea214c	krieg,ort
 68a0ac2526	

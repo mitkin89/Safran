@@ -10,7 +10,7 @@
 - **„Damals *wird* Mosche singen“?** (as jaschir, אָז יָשִׁיר) *Jaschir* ist Imperfekt, die Form, die sonst oft die Zukunft meint. Nach *as*, „damals“, steht sie aber häufig für Vergangenes, so auch in Josua 10,12 (Gesenius § 107c, Waltke S. 513). Joüon hört darin den Beginn: Da hob Mosche an zu singen (S. 341). Raschi zur Stelle findet das Imperfekt bei einem einmaligen Ereignis auffällig. Er erklärt: Als Mosche das Wunder sah, *kam ihm in den Sinn*, zu singen, und dann tat er es. Ein Midrasch, den er daneben nennt, nimmt die Zukunft wörtlich und findet hier die Auferstehung der Toten angedeutet. Die Masora notiert, dass *as jaschir* zweimal vorkommt (London, Add. Ms. 21160). Die andere Stelle ist das Brunnenlied in Numeri 21,17.
 - **„Ross und seinen *Reiter*“** (we-rochewo, וְרֹכְבוֹ): *Rachaw* heißt „reiten“ und „im Wagen fahren“. Sarna denkt an den Mann im Wagen. Philippson übersetzt gleich „Wagen“.
 - **„Er warf“** (rama, רָמָה): Ein seltenes Wort. Raschbam erklärt es aus dem Aramäischen. In Jeremia 4,29 bezeichnet es das Schießen mit dem Bogen.
-- **„Ich“ oder „wir“?** Septuaginta und Peschitta haben „lasst uns singen“, auch der samaritanische Text hat die Mehrzahl.
+- **„Ich“ oder „wir“?** Septuaginta und Peschitta haben „lasst uns singen“ (ᾄσωμεν), auch der samaritanische Text hat die Mehrzahl.
 
 Schlagworte: Dichtung · Zeitformen
 
@@ -38,7 +38,7 @@ Schlagworte: Übersetzungsfrage · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Mann“ für Gott?** Raschi zur Stelle erklärt *isch* als „Herr über etwas“: Er ist Meister des Krieges. Andere Fassungen meiden das Wort. Der samaritanische Text hat „ein *Held* im Krieg“, die Peschitta ähnlich. Die Septuaginta kehrt den Sinn um: Er „zerschlägt Kriege“.
+- **„Mann“ für Gott?** Raschi zur Stelle erklärt *isch* als „Herr über etwas“: Er ist Meister des Krieges. Andere Fassungen meiden das Wort. Der samaritanische Text hat „ein *Held* im Krieg“, die Peschitta ähnlich. Die Septuaginta kehrt den Sinn um: Er „zerschlägt Kriege“ (συντρίβων πολέμους).
 - **„Der EWIGE ist sein Name“** (schemo, שְׁמוֹ): Der zweite Satz nennt keinen neuen Titel. Raschi hört: Er kämpft nicht mit Waffen, sondern mit seinem Namen.
 
 Schlagworte: Bildsprache · Textvarianten
@@ -160,7 +160,7 @@ Schlagworte: Seltenes Wort · Wortspiel
 - **Einmal *chamocha*, einmal *kamocha*** (כָמֹכָה, כָּמֹכָה): Nach dem Vokal von *mi* wird das Kaf gewöhnlich weich, wie beim ersten Mal. Beim zweiten Mal steht trotzdem ein hartes k. Gesenius verzeichnet das als Ausnahme (§ 20e). In der Synagoge hört man den Unterschied noch täglich.
 - **„Unter den Göttern“?** (ba-elim, בָּאֵלִם) *El* heißt „Gott“, nach Luzzatto eigentlich „Starker“. Raschi zur Stelle umgeht die Götter: „unter den *Starken*“. Sarna denkt an die Engel um Gottes Thron. Cassuto meint die Götter Mizrajims, die ihren Verehrern nicht halfen. Die Peschitta lässt das Wort aus. **Davon hängt ab, mit wem Gott verglichen wird.** Dass keiner ihm gleicht, sagt der Vers in jedem Fall.
 - **Übersetzungen:** „Mächte“: Mendelssohn, Zunz-Bibel. „Götzen“: Philippson. „Götter“: Hirsch, Goldschmidt. „Schutzgötter“: Buber-Rosenzweig.
-- **„In Heiligkeit“** (ba-kodesch, בַּקֹּדֶשׁ): HALOT erwägt mit der Septuaginta „unter den Heiligen“. Das ergäbe ein genaues Gegenstück zu „unter den *elim*“.
+- **„In Heiligkeit“** (ba-kodesch, בַּקֹּדֶשׁ): HALOT erwägt mit der Septuaginta „unter den Heiligen“ (ἐν ἁγίοις). Das ergäbe ein genaues Gegenstück zu „unter den *elim*“.
 - **„Furchtbar an Lobliedern“** (nora tehillot, נוֹרָא תְהִלֹּת): Zwei Begriffe, die sich zu stoßen scheinen. Raschi erklärt: Man scheut sich, Gottes Lob aufzuzählen, weil es immer zu wenig wäre.
 
 Schlagworte: Übersetzungsfrage · Parallelismus

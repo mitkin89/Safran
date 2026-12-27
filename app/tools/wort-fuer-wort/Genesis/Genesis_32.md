@@ -336,7 +336,7 @@ Schlagworte: Wortspiel · Textvarianten
 - **„Er rang“** (waje'awek, וַיֵּאָבֵק): Dieses Verb steht im Tanach nur hier und in Vers 26. Die Herkunft ist umstritten. Raschi zur Stelle nennt „Staub“ (awak), der beim Kampf aufwirbelt, und zieht selbst „sich verknoten, umschlingen“ vor. Zu Raschi passt HALOT: Es vergleicht vorsichtig ein aramäisches Verb für „verflechten“. Luzzatto neigt zu „umfassen“ (chawak, חבק).
 - **Das Subjekt kommt spät:** „Es rang *ein Mann* mit ihm“: Der Fremde beginnt. Woher er kommt, bleibt offen.
 - **„Bis zum Aufgang der Morgenröte“** (ad alot, עַד עֲלוֹת): Luzzatto versteht *ad* hier nicht als „bis“. Der Kampf beginne erst kurz vor Tagesanbruch.
-- **Übersetzungen:** „Er rang“: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Wenham sagt allgemeiner „er kämpfte“. Zwei jüngere Griechen malen es aus: Bei Aquila wird gerungen, dass es *staubt*, bei Symmachus *wälzt* man sich. Targum Onkelos wählt ein Wort, das auch einen Streit mit Worten meinen kann. Hamilton nennt den Grund: Ein Mensch soll nicht mit einem Engel ringen.
+- **Übersetzungen:** „Er rang“: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Wenham sagt allgemeiner „er kämpfte“. Zwei jüngere Griechen malen es aus: Bei Aquila wird gerungen, dass es *staubt* (ἐκονίετο), bei Symmachus *wälzt* man sich (ἐκυλίετο). Targum Onkelos wählt ein Wort, das auch einen Streit mit Worten meinen kann. Hamilton nennt den Grund: Ein Mensch soll nicht mit einem Engel ringen.
 
 Schlagworte: Seltene Wörter · Wortspiel
 
@@ -385,14 +385,14 @@ Schlagworte: Seltene Wörter · Wortspiel
 
 - **Ein seltenes Verb** (sara, שׂרה): Es steht nur hier und in Hosea 12,4, wieder von Jaakow.
 - **Wer streitet?** Nach dem Vers ist es Jaakow. In Namen dieser Art kann aber *El* das Subjekt sein: „Gott streitet“. HALOT nennt auch diese Erklärung und dazu eine Ableitung von „herrschen“. Sarna lässt den Ursprung offen, denn kein anderer biblischer Name ist genau so gebaut.
-- **Übersetzungen zu „sarita“:** „Gekämpft“ oder „gerungen“: Buber-Rosenzweig, Alter, Wenham, Hamilton, die NJPS, HALOT. „Der *Überragende* geworden“: Hirsch, ähnlich Targum Onkelos. „Stark gewesen“: die Septuaginta und die Peschitta. Sie denken an Wurzeln für „herrschen“ oder „stark sein“.
+- **Übersetzungen zu „sarita“:** „Gekämpft“ oder „gerungen“: Buber-Rosenzweig, Alter, Wenham, Hamilton, die NJPS, HALOT. „Der *Überragende* geworden“: Hirsch, ähnlich Targum Onkelos. „Stark gewesen“ (ἐνίσχυσας): die Septuaginta und die Peschitta. Sie denken an Wurzeln für „herrschen“ oder „stark sein“.
 - **„Mit Gott“ oder „mit göttlichen Wesen“?** (elohim, אֱלֹהִים): Die Form erlaubt beides. **Davon hängt ab, ob der Vers den „Mann“ mit Gott gleichsetzt oder in ihm einen Engel sieht.** Hosea 12,5 spricht von einem „Boten“.
 - **Übersetzungen zu „elohim“:** „Mit Gott“: Alter, Wenham, Hamilton. „*Bei* Gott“: Hirsch. „Mit Gottheit“: Buber-Rosenzweig. „Mit göttlichen Wesen“: die NJPS. „Mit einem *Engel*“: die Peschitta.
 
 **Für Profis**
 
 - **Ein Kampf oder zwei?**
-  - *Lesarten:* Im hebräischen Text stehen „mit Gott und mit Menschen“ (עם אלהים ועם אנשים) nebeneinander, dann folgt „und du hast gesiegt“ (ותוכל). Die Septuaginta trennt: „Du warst stark mit Gott, und mit Menschen *wirst* du mächtig sein.“ Ähnlich die Vulgata: Warst du gegen Gott stark, wie viel mehr gegen Menschen!
+  - *Lesarten:* Im hebräischen Text stehen „mit Gott und mit Menschen“ (עם אלהים ועם אנשים) nebeneinander, dann folgt „und du hast gesiegt“ (ותוכל). Die Septuaginta trennt: „Du warst stark (ἐνίσχυσας) mit Gott, und mit Menschen *wirst* du mächtig sein.“ (δυνατός) Ähnlich die Vulgata: Warst du gegen Gott stark, wie viel mehr gegen Menschen!
   - *Wie kam es dazu?* Die Übersetzer zogen „mit Menschen“ zum zweiten Verb. So wird aus dem Rückblick eine Zusage für die Begegnung mit Esaw.
   - *Urteil:* Hamilton teilt den Satz ähnlich, bleibt aber bei der Vergangenheit: „*Mit Gott* hast du gekämpft, und *mit Menschen* hast du gesiegt.“ Er weist auf den Bau über Kreuz hin: Verb, Gott, Menschen, Verb. Wenham lässt beide Verben für Gott und Menschen gelten.
 
@@ -428,7 +428,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Peniel oder Penuel?**
-  - *Lesarten:* In diesem Vers heißt der Ort im hebräischen Text *Peniel* (פניאל), im nächsten *Penuel* (פנואל). Der Samaritaner, die Peschitta, Symmachus und die Vulgata haben schon hier „Penuel“. Die Septuaginta übersetzt: „Gestalt Gottes“.
+  - *Lesarten:* In diesem Vers heißt der Ort im hebräischen Text *Peniel* (פניאל), im nächsten *Penuel* (פנואל). Der Samaritaner, die Peschitta, Symmachus (Φανουήλ) und die Vulgata haben schon hier „Penuel“. Die Septuaginta übersetzt: „Gestalt Gottes“ (εἶδος θεοῦ).
   - *Wie kam es dazu?* Jod und Waw sahen sich in alten Handschriften ähnlich. Oder man glich den Namen an Vers 32 und an die übrigen Stellen an.
   - *Urteil:* Wenham, Mathews und Hamilton bleiben bei „Peniel“. Die Form klingt näher an *panim*, „Gesicht“, und macht das Wortspiel erst hörbar.
 

@@ -105,7 +105,7 @@ Schlomo fängt nicht mit seinem Wunsch an. Er bedankt sich zuerst (Daʿat Mikra)
 - *Warum „schwer“?* *Kawed* (hier הַכָּבֵד) heißt wörtlich „schwer“.
   - Zahlreich: So Daʿat Mikra, Cogan und Alter.
   - Schwer zu richten: So ein Midrasch (bei Daʿat Mikra). Auch Mosche seufzte, das Volk sei ihm „zu schwer“, *kawed mimmenni* (כָבֵד מִמֶּנִּי, Num 11,14).
-- *Was sagt die Septuaginta?* Dort bittet Schlomo, das Volk „in Gerechtigkeit“ zu richten.
+- *Was sagt die Septuaginta?* Dort bittet Schlomo, das Volk „in Gerechtigkeit“ (ἐν δικαιοσύνῃ) zu richten.
 
 **10 Es gefällt dem Herrn, dass Schlomo gerade darum gebeten hat.**
 - *Was gefällt Gott daran?* Seine Bescheidenheit, sagt Cogan. Josef Kara (bei Daʿat Mikra) schreibt: Um so etwas bittet nur, wer Ehrfurcht vor dem Himmel hat.
@@ -144,7 +144,7 @@ Schlomo fängt nicht mit seinem Wunsch an. Er bedankt sich zuerst (Daʿat Mikra)
   - Er merkte erst jetzt, dass er geträumt hatte: So die Mezudot (bei Daʿat Mikra) und Cogan. *We-hinne* (וְהִנֵּה), „und siehe“, zeigt, was der Aufwachende sieht. Genauso erwacht Pharao (Gen 41,7).
 - *Warum geht er zur Lade?* Um zu beten und zu danken (Ralbag, Daʿat Mikra).
   - Der Kreis schließt sich: In Gibeon hat das Opfern begonnen, in Jerusalem endet es (Daʿat Mikra). Lade und Altar gehören künftig zusammen. Von Gibeon als Opferstätte hört man danach nichts mehr (Alex Israel, Helfgot). Ganz neu war das Opfern in Jerusalem allerdings nicht, denn auch David hatte vor der Lade geopfert (2 Sam 6,17).
-  - Die Septuaginta sagt es deutlicher: Dort stellt sich Schlomo vor den *Altar*, der vor der Lade steht, „in Zion“.
+  - Die Septuaginta sagt es deutlicher: Dort stellt sich Schlomo vor den *Altar* (θυσιαστηρίου), der vor der Lade steht, „in Zion“ (ἐν Σιών).
 - *Wozu ein Fest?* Jetzt weiß auch der Hof, dass Gott diesen König bestätigt hat. Der Streit um Davids Thron ist damit endgültig vorbei (Olam ha-Tanach). Vom Friedensopfer, *schelamim* (שְׁלָמִים), essen die Gäste mit.
 - *Wer vor wem steht:* Schlomo „stellt sich“ vor die Lade, *wa-jaamod* (וַיַּעֲמֹד). Im nächsten Vers „stellen sich“ die Frauen vor ihn, *wa-taamodna* (וַתַּעֲמֹדְנָה). Helfgot folgert: Er kann über andere richten, weil er zuerst selbst vor Gott gestanden hat. Auch Daʿat Mikra bemerkt die gleichen Verben.
 - *Ein Vers für den Schabbat:* 3,15–4,1 ist die Prophetenlesung zum Wochenabschnitt Mikez (Gen 41–44), der mit den Träumen Pharaos und der Weisheit Josefs beginnt (Daʿat Mikra).
@@ -198,7 +198,7 @@ Wer die Geschichte zum ersten Mal hört, erschrickt genauso wie die Mutter (Alex
 
 **26 Da sagt die Frau, deren Sohn der lebende ist, zum König, denn ihr Mitgefühl für ihren Sohn glüht auf: „Bitte, mein Herr! Gebt ihr das lebende Kind, nur tötet es nicht!“ Die andere sagt: „Weder mir noch dir soll es gehören. Teilt!“**
 Zum ersten Mal verrät der Erzähler etwas: Hier spricht die Mutter (Cogan).
-- *Was geht in ihr vor?* *Nichmeru rachameha* (נִכְמְרוּ רַחֲמֶיהָ): Ihr Erbarmen „wurde heiß“ (Daʿat Mikra). Dasselbe geschah Josef, als er seinen Bruder Binjamin wiedersah (Gen 43,30). In *rachamim* (רַחֲמִים), „Erbarmen“, klingt *rechem* (רֶחֶם) an, der Mutterleib. So hat es auch die Septuaginta verstanden: Ihr *Mutterleib* geriet in Aufruhr.
+- *Was geht in ihr vor?* *Nichmeru rachameha* (נִכְמְרוּ רַחֲמֶיהָ): Ihr Erbarmen „wurde heiß“ (Daʿat Mikra). Dasselbe geschah Josef, als er seinen Bruder Binjamin wiedersah (Gen 43,30). In *rachamim* (רַחֲמִים), „Erbarmen“, klingt *rechem* (רֶחֶם) an, der Mutterleib. So hat es auch die Septuaginta verstanden: Ihr *Mutterleib* (μήτρα) geriet in Aufruhr.
 - *Warum steht zweimal „sie sagte“?* *Wa-tomer* (וַתֹּאמֶר). Daʿat Mikra erklärt: Zuerst sprach sie nur in ihrem Herzen, dann laut.
 - *Ein kleines Wort:* Sie sagt nicht mehr „mein Sohn“. Sie sagt „das Kind“, *ha-jalud* (הַיָּלוּד), wörtlich „das Geborene“. Sie ist bereit, ihn loszulassen, damit er lebt (Daʿat Mikra). Daʿat Mikra vergleicht Mefiboschet. David wollte sein Land teilen, und er sagte: Soll der andere doch alles nehmen (2 Sam 19,30–31).
 - *Was will die andere?* Ein halbes Kind nützt niemandem.

@@ -45,7 +45,7 @@ Sie sagt, was geschehen ist, und bittet um nichts. Rofé (bei Alex Israel) hört
   - Er ist bescheiden: So Daʿat Mikra.
   - Er weiß nicht alles: Helfgot sieht hier zum ersten Mal, was im Kapitel wiederkehrt. Auch dass die Schunemiterin kein Kind hat, muss man ihm sagen (V. 14), und dass ihres gestorben ist, ahnt er nicht (V. 27).
 - *Warum fragt er, was sie im Haus hat?* Er hätte ihr auch Gold aus dem Nichts verschaffen können. Abarbanel (bei Alex Israel und Daʿat Mikra) antwortet: Propheten knüpfen ein Wunder an etwas, das schon da ist. Nachmanides (zu Gen 6,19; bei Alex Israel) sagt es so: Der Mensch tut, was er kann, und den Rest überlässt er Gott.
-- *Was ist ein „asuch“?* Das Wort *asuch* (אָסוּךְ) kommt nur hier vor. Es gehört zu *such*, „einreiben“. Gemeint ist ein kleiner Tonkrug für Salböl, also kein Vorrat zum Kochen (Daʿat Mikra, Olam ha-Tanach). Andere denken an die Menge: gerade genug, um sich einmal einzureiben (bei Daʿat Mikra und Cogan/Tadmor). Die Septuaginta liest ein Verb: „nur Öl, mit dem ich mich salbe“.
+- *Was ist ein „asuch“?* Das Wort *asuch* (אָסוּךְ) kommt nur hier vor. Es gehört zu *such*, „einreiben“. Gemeint ist ein kleiner Tonkrug für Salböl, also kein Vorrat zum Kochen (Daʿat Mikra, Olam ha-Tanach). Andere denken an die Menge: gerade genug, um sich einmal einzureiben (bei Daʿat Mikra und Cogan/Tadmor). Die Septuaginta liest ein Verb: „nur Öl, mit dem ich mich salbe“ (ἀλείψομαι).
 - *Die Sprache des Nordens:* Geschrieben steht hier *lechi* (לכי), gelesen wird *lach* (לָךְ), „dir“. Solche alten Formen kommen im Kapitel mehrmals vor (V. 3.7.16.23). Cogan/Tadmor erkennen darin die Mundart des Nordreichs. Olam ha-Tanach denkt auch an aramäischen Einfluss.
 
 **3–4 Er sagt: „Geh, erbitte dir draußen Gefäße von allen deinen Nachbarinnen, leere Gefäße, und nicht zu wenige! Dann geh hinein, schließ die Tür hinter dir und deinen Söhnen und gieß in alle diese Gefäße. Was voll ist, stell beiseite.“**
@@ -61,7 +61,7 @@ Sie sagt, was geschehen ist, und bittet um nichts. Rofé (bei Alex Israel) hört
 
 **5 Sie geht von ihm weg und schließt die Tür hinter sich und ihren Söhnen. Sie reichen ihr die Gefäße, und sie gießt.**
 - *Tut sie alles, was er gesagt hat?* Elischa hatte gesagt: Geh, erbitte, geh hinein, schließ zu, gieß. Der Bericht sagt: Sie ging, sie schloss zu, sie goss. Vom Erbitten steht nichts da.
-  - Das versteht sich von selbst: So Daʿat Mikra, ähnlich Cogan/Tadmor. Die Bibel erzählt oft verkürzt. In einem Teil der griechischen Handschriften steht zusätzlich: „und sie tat so“.
+  - Das versteht sich von selbst: So Daʿat Mikra, ähnlich Cogan/Tadmor. Die Bibel erzählt oft verkürzt. In einem Teil der griechischen Handschriften steht zusätzlich: „und sie tat so“ (καὶ ἐποίησεν οὕτως).
   - Sie hat zu wenige geholt: So Malbim, und Alex Israel führt es aus. Sie muss ja nachfragen, ob noch ein Gefäß da ist (V. 6). Vielleicht glaubte sie nicht ganz daran. Vielleicht schämte sie sich vor den Nachbarn oder hatte es zu eilig. Dann wäre das Wunder genau so groß geworden wie ihr Vertrauen. Alex Israel sieht darin eine Lehre: Die Gefäße muss der Mensch bringen.
   - Dagegen McKenzie: Sie fragt nichts und zögert nicht. Gerade ihr Gehorsam rettet die Familie.
 - *„Sie gießt und gießt“:* *Mozaket* (מוֹצָקֶת) bezeichnet etwas, das andauert (Daʿat Mikra). Mit demselben Verb wurde Elischa im vorigen Kapitel vorgestellt: der Mann, der Wasser auf Elijahus Hände „goss“, *jazak* (יָצַק, 3,11). Dort half er drei Heeren mit Wasser, hier einer einzigen Familie mit Öl (Daʿat Mikra).
@@ -74,7 +74,7 @@ Das Öl hört auf, als niemand mehr etwas hinhält. *Wa-jaamod ha-schamen* (וַ
 **7 Sie kommt und berichtet es dem Mann Gottes. Er sagt: „Geh, verkauf das Öl und bezahl deine Schuld. Du und deine Söhne, ihr könnt von dem leben, was übrig bleibt.“**
 - *Warum fragt sie noch einmal?* Das Öl steht in ihrem Haus, sie könnte es einfach verkaufen. Aber sie weiß nicht, was der Prophet damit vorhat (Ralbag). McKenzie erkennt daran, wie ehrlich sie ist. So arm sie ist, sie bedient sich nicht selbst.
 - *Was ist das letzte Wort?* „Leben von dem, was übrig bleibt“: *tichji ba-notar* (תִחְיִי בַּנּוֹתָר). Elischa denkt weiter als nur bis zur Schuld. Er sorgt auch für die Zeit danach. Das Wort „leben“ führt zur nächsten Geschichte hinüber (Daʿat Mikra).
-- *„Deine Schuld“:* *Nischjech* (נִשְׁיֵךְ) kommt nur hier vor und gehört zu *nosche*, „Gläubiger“ (hier וְהַנֹּשֶׁה, V. 1). Die Septuaginta sagt „deine Zinsen“.
+- *„Deine Schuld“:* *Nischjech* (נִשְׁיֵךְ) kommt nur hier vor und gehört zu *nosche*, „Gläubiger“ (hier וְהַנֹּשֶׁה, V. 1). Die Septuaginta sagt „deine Zinsen“ (τοὺς τόκους σου).
 - *Wer hat dieses Wunder getan?* Der Text sagt es nicht, und auch Elischa nennt Gott nicht. Daʿat Mikra meint: Das musste man nicht mehr sagen, seit Gott das Wasser von Jericho „nach dem Wort Elischas“ geheilt hatte (2,21–22).
 
 **8 Eines Tages kommt Elischa durch Schunem. Dort lebt eine wohlhabende Frau, die ihn drängt, bei ihr zu essen. Sooft er nun vorbeikommt, kehrt er zum Essen bei ihr ein.**
@@ -231,7 +231,7 @@ Zwei Fragen, sonst nichts. Dass das Kind tot ist, sagt sie auch jetzt nicht. Eli
 - *Warum geht er auf und ab?* Beim ersten Mal wird das Kind nur warm. Das Wunder kommt nicht auf einen Schlag. Ralbag beobachtet, dass Menschen hin und her gehen, wenn sie angestrengt denken. So sammelte sich Elischa für ein neues Gebet. Olam ha-Tanach überlegt, ob er neue Kraft schöpfen musste.
 - *„Er beugte sich“:* *Wa-jighar* (וַיִּגְהַר). Dieses Verb steht nur hier und bei Elijahu, der sich auf dem Karmel niederkauert und um Regen betet (1 Kön 18,42).
 - *Warum niest das Kind?* *Wa-jesorer* (וַיְזוֹרֵר) kommt nur hier vor. Dass es „niesen“ heißt, weiß man aus dem Aramäischen (Daʿat Mikra, Cogan/Tadmor). Wer niest, atmet.
-  - In der Septuaginta niest niemand. Dort beugt sich *Elischa* bis zu siebenmal über das Kind. In einer anderen griechischen Fassung (Lukian) haucht er es an und beugt sich dann siebenmal darüber, und das Kind regt sich. Auch Ralbag versteht den hebräischen Text so, dass Elischa siebenmal betete und sich über das Kind legte.
+  - In der Septuaginta niest niemand. Dort beugt sich (συνέκαμψεν) *Elischa* bis zu siebenmal über das Kind. In einer anderen griechischen Fassung (Lukian) haucht er es an (ἐνέπνευσεν) und beugt sich dann siebenmal darüber, und das Kind regt sich (διεκινήθη). Auch Ralbag versteht den hebräischen Text so, dass Elischa siebenmal betete und sich über das Kind legte.
 - *Warum sieben?* Sieben steht oft für etwas Vollständiges. Daʿat Mikra zählt nach: Es ist auch das siebte Wunder, das von Elischa erzählt wird.
 - *Kind oder Junge?* Der Text wechselt zwischen *ha-jeled* (הַיֶּלֶד), „das Kind“, und *ha-naar* (הַנַּעַר), „der Junge“. Daʿat Mikra erklärt: „Kind“ steht, wo es um die Liebe derer geht, zu denen es gehört. Als Elischa sich zu ihm legt, heißt es nun auch für ihn so.
 
@@ -274,7 +274,7 @@ Er sagt zwei Wörter, *sei wenech* (שְׂאִי בְנֵךְ). Sie sagt keines.
 - *Gehören die ersten Früchte nicht den Priestern?* *Lechem bikkurim* (לֶחֶם בִּכּוּרִים). Der Talmud fragt das auch: Elischa war kein Priester. Er antwortet: Wer einem Gelehrten etwas bringt, für den ist es, als hätte er Erstlinge dargebracht (Ketubbot 105b).
   - Es ist gar nicht das Opfer gemeint: So Raschi und Daʿat Mikra. Es war einfach Brot vom frühesten Getreide, der Gerste, um die Pessachzeit.
   - Den Menschen im Norden war der Weg nach Jerusalem versperrt. Daʿat Mikra (Einleitung) vermutet, der Mann habe im Lehrhaus des Propheten eine Art kleines Heiligtum gesehen.
-- *Was ist „karmel be-ziklono“?* Früher übersetzte man „frisches Korn in seinem Beutel“. *Be-ziklono* (בְּצִקְלֹנוֹ) kommt nur hier vor. Dann fand man in Ugarit das Wort *bsql*, und dort bedeutet es „Ähre“. M. D. Cassuto erkannte den Zusammenhang: Das *b* gehört zum Wort und heißt nicht „in“. Gemeint sind frische Körner in der Ähre (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach). In der Septuaginta stehen stattdessen Feigenkuchen.
+- *Was ist „karmel be-ziklono“?* Früher übersetzte man „frisches Korn in seinem Beutel“. *Be-ziklono* (בְּצִקְלֹנוֹ) kommt nur hier vor. Dann fand man in Ugarit das Wort *bsql*, und dort bedeutet es „Ähre“. M. D. Cassuto erkannte den Zusammenhang: Das *b* gehört zum Wort und heißt nicht „in“. Gemeint sind frische Körner in der Ähre (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach). In der Septuaginta stehen stattdessen Feigenkuchen (παλάθας).
 - *Elischa behält nichts für sich:* Mitten in der Hungersnot bekommt er ein kostbares Geschenk, und sein erster Satz ist: „Gib es den Leuten“, *ten la-am* (תֵּן לָעָם).
 
 **43–44 Sein Diener sagt: „Wie soll ich das hundert Männern vorsetzen?“ Er sagt: „Gib es den Leuten, sie sollen essen! Denn so spricht der Ewige: Man wird essen und übrig lassen.“ Da setzt er es ihnen vor. Sie essen und lassen übrig, nach dem Wort des Ewigen.**

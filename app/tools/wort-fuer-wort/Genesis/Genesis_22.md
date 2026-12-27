@@ -16,7 +16,7 @@
 **Für Profis**
 
 - **Einmal gerufen oder zweimal?**
-  - *Lesarten:* Im hebräischen Text ruft Gott „Awraham!“ (אברהם). In der Septuaginta ruft er „Awraham, Awraham!“.
+  - *Lesarten:* Im hebräischen Text ruft Gott „Awraham!“ (אברהם). In der Septuaginta ruft er „Awraham, Awraham!“ (Ἀβραάμ, Ἀβραάμ).
   - *Wie kam es dazu?* In Vers 11 ruft der Engel den Namen zweimal. Das wurde hier nachgeahmt.
   - *Urteil:* Wenham findet die Angleichung verfehlt: Hier wird Awraham nur angesprochen, dort wird er dringend gerufen.
 
@@ -28,7 +28,7 @@ Schlagworte: Textvarianten
 
 - **„Geh“** (lech-lecha, לֶךְ־לְךָ): Wörtlich „geh dir“. Das zweite Wort meint dieselbe Person wie der Befehl. In der Tora steht diese Wendung nur hier und in 12,1, beide Male zu Awraham.
 - **„Du liebst“** (ahawta, אָהַבְתָּ): Die Form sieht aus wie Vergangenheit. Bei Verben des Zustands steht sie oft für die Gegenwart. Es ist die erste Stelle der Tora, an der „lieben“ vorkommt.
-- **„Deinen einzigen“** (jechidecha, יְחִידְךָ): Von „eins“. Das Wort steht nur zwölfmal im Tanach, dreimal davon in diesem Kapitel (V. 2, 12, 16). Die Septuaginta sagt jedes Mal „den geliebten“.
+- **„Deinen einzigen“** (jechidecha, יְחִידְךָ): Von „eins“. Das Wort steht nur zwölfmal im Tanach, dreimal davon in diesem Kapitel (V. 2, 12, 16). Die Septuaginta sagt jedes Mal „den geliebten“ (τὸν ἀγαπητόν).
 - **„Ein Berg“** (achad he-harim, אַחַד הֶהָרִים): Wörtlich „einer der Berge“.
 
 **Für Fortgeschrittene**
@@ -37,18 +37,18 @@ Schlagworte: Textvarianten
 - **Zu „Geh“:** Gesenius spricht von *dativus ethicus* (§ 119s). Joüon lehnt den Begriff für diese Wendung ab: Das Lamed lenke den Blick auf den Handelnden und löse ihn aus seiner Umgebung (§ 133d mit Anm.). Nach Merwe § 39.11 (zu 12,1) fordert es auf, den jetzigen Ort zu verlassen.
 - **Zu „Du liebst“:** Joüon führt die Form als Gegenwart an (§ 112a) und stellt sie dem Imperfekt gegenüber, das „solltest du lieben?“ hieße (§ 113l).
 - **Dreimal „et“** (אֶת): Das Objektzeichen steht vor „deinen Sohn“, „deinen einzigen“ und „Jizchak“, der Name kommt zuletzt. Joüon vermutet, dass gerade das Raschi zum bekannten Gespräch zwischen Gott und Awraham geführt hat (§ 132g Anm.).
-- **„Das Land Morija“** (ha-morija, הַמֹּרִיָּה): Die Bedeutung des Namens ist unsicher. Die alten Übersetzungen deuten ihn verschieden (siehe auch unten). Septuaginta: „das hohe Land“, wohl von „hoch sein“ (רום). Peschitta: „Land der Amoriter“. Targum Onkelos: „Land des Gottesdienstes“. HALOT verweist auf eine Erklärung aus „sehen“ (ראה), dem Leitwort von V. 8 und 14. Der Name kommt nur noch in 2 Chronik 3,1 vor, dort für den Berg des Tempels. Die Masora stellt beide Stellen zusammen: hier ohne Waw geschrieben, dort mit Waw (Vatikan, hebr. Hs. 14).
+- **„Das Land Morija“** (ha-morija, הַמֹּרִיָּה): Die Bedeutung des Namens ist unsicher. Die alten Übersetzungen deuten ihn verschieden (siehe auch unten). Septuaginta: „das hohe Land“ (τὴν γῆν τὴν ὑψηλήν), wohl von „hoch sein“ (רום). Peschitta: „Land der Amoriter“. Targum Onkelos: „Land des Gottesdienstes“. HALOT verweist auf eine Erklärung aus „sehen“ (ראה), dem Leitwort von V. 8 und 14. Der Name kommt nur noch in 2 Chronik 3,1 vor, dort für den Berg des Tempels. Die Masora stellt beide Stellen zusammen: hier ohne Waw geschrieben, dort mit Waw (Vatikan, hebr. Hs. 14).
 - **Zu „Ein Berg“:** Joüon versteht „einer der“ hier als unbestimmten Artikel (§ 137v). Merwe übersetzt „one of the mountains“ (§ 37.2.2.1). Waltke hat an zwei Stellen beides (S. 252 und S. 275).
-- **Übersetzungen:** „Deinen *einzigen*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Deinen *kostbaren*“: Hamilton, ähnlich die NJPS („bevorzugten“) und die Septuaginta. Dass Awraham zwei Söhne hat, stört Alter nicht: Für sein Gefühl ist der Sohn seiner Frau der einzige.
+- **Übersetzungen:** „Deinen *einzigen*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Deinen *kostbaren*“: Hamilton, ähnlich die NJPS („bevorzugten“) und die Septuaginta (τὸν ἀγαπητόν). Dass Awraham zwei Söhne hat, stört Alter nicht: Für sein Gefühl ist der Sohn seiner Frau der einzige.
 
 **Für Profis**
 
 - **Ein Name, den schon die Alten nicht verstanden**
-  - *Lesarten:* Der hebräische Text hat „Morija“ (המריה), der Samaritaner schreibt das Wort ohne Jod und mit Waw (המורה). Zu Septuaginta und Peschitta siehe oben. Symmachus und die Vulgata übersetzen „Land der *Erscheinung*“.
+  - *Lesarten:* Der hebräische Text hat „Morija“ (המריה), der Samaritaner schreibt das Wort ohne Jod und mit Waw (המורה). Zu Septuaginta und Peschitta siehe oben. Symmachus und die Vulgata übersetzen „Land der *Erscheinung*“ (τῆς ὀπτασίας).
   - *Wie kam es dazu?* Die Übersetzer schrieben den Namen nicht ab, sondern suchten seinen Sinn. „Erscheinung“ kommt von „sehen“ (ראה), „hoch“ wohl von einer anderen Wurzel (רום). Mathews nennt einen Anlass: „Morija“ hat den Artikel, und das ist bei einem Namen ungewöhnlich.
   - *Urteil:* Manche Forscher bezweifeln, dass „Morija“ hier ursprünglich ist. Wenham widerspricht: Der Name ist in die Erzählung verwoben und weist auf das „Sehen“ in Vers 14 voraus. Auch Mathews verteidigt ihn.
 - **„Einziger“ oder „Geliebter“?**
-  - *Lesarten:* Der hebräische Text hat *jachid* (יחיד), „einzig“. So verstehen es auch Aquila und Symmachus. Die Septuaginta sagt „den geliebten“, ebenso in den Versen 12 und 16.
+  - *Lesarten:* Der hebräische Text hat *jachid* (יחיד), „einzig“. So verstehen es auch Aquila (τὸν μονογενῆ) und Symmachus (τὸν μόνον). Die Septuaginta sagt „den geliebten“ (τὸν ἀγαπητόν), ebenso in den Versen 12 und 16.
   - *Wie kam es dazu?* Zwei Wege sind möglich. Der Übersetzer las *jadid* (ידיד), „Liebling“, mit nur einem anderen Buchstaben. Oder er gab *jachid* frei wieder.
   - *Urteil:* Alter weist die Lesung *jadid* zurück, sie verfehle den Sinn. Hamilton übersetzt schon *jachid* mit „kostbar“. Dann braucht man keinen anderen Text.
 
@@ -149,7 +149,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 
 **Für Anfänger**
 
-- **„Er band“** (wajaakod, וַיַּעֲקֹד): Dieses Verb kommt im ganzen Tanach nur hier vor. Von ihm hat die Erzählung ihren Namen: *Akeda*. Nach HALOT heißt es: einem Opfertier die Beine zusammenbinden. So verstand es schon die Septuaginta.
+- **„Er band“** (wajaakod, וַיַּעֲקֹד): Dieses Verb kommt im ganzen Tanach nur hier vor. Von ihm hat die Erzählung ihren Namen: *Akeda*. Nach HALOT heißt es: einem Opfertier die Beine zusammenbinden. So verstand es schon die Septuaginta (συμποδίσας).
 - **„Oben auf“** (mimmaal le-, מִמַּעַל לְ): Zusammengesetzt aus „von“ und „oben“.
 
 **Für Fortgeschrittene**
@@ -178,7 +178,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 
 **Für Fortgeschrittene**
 
-- **„Ein“ oder „der“ Engel?** Vor einem Eigennamen gilt die Verbindung normalerweise als bestimmt, also „der Engel des EWIGEN“. Joüon hält hier „ein Engel“ für wahrscheinlich und verweist auf die Septuaginta, die keinen Artikel hat (§ 139c).
+- **„Ein“ oder „der“ Engel?** Vor einem Eigennamen gilt die Verbindung normalerweise als bestimmt, also „der Engel des EWIGEN“. Joüon hält hier „ein Engel“ für wahrscheinlich und verweist auf die Septuaginta (ἄγγελος κυρίου), die keinen Artikel hat (§ 139c).
 - **Übersetzungen:** „*Ein* Engel“: Hirsch, NJPS. „*Der* Engel“: Wenham, NIV. „Sein *Bote*“, also ebenfalls bestimmt: Buber-Rosenzweig, Alter, Hamilton.
 - **„Vom Himmel“:** Merwe führt den Vers für „min“ als Ausgangspunkt einer Wahrnehmung oder Äußerung an (S. 361).
 
@@ -206,7 +206,7 @@ Schlagworte: Verneinung · Status constructus · Waw
 
 - **„Und da“** (we-hinne, וְהִנֵּה): Der Leser sieht mit Awrahams Augen.
 - **„Statt“** (tachat, תַּחַת): Bedeutet zuerst „unter“, dann „an der Stelle von“.
-- **„Dickicht“** (sewach, סְבַךְ): Selten, nur viermal im Tanach. Die Septuaginta übersetzt „Gewächs“ und lässt das hebräische Wort daneben stehen: *sabek*. So klingt es wie der Name einer Pflanze.
+- **„Dickicht“** (sewach, סְבַךְ): Selten, nur viermal im Tanach. Die Septuaginta übersetzt „Gewächs“ (φυτῷ) und lässt das hebräische Wort daneben stehen: *sabek* (σαβέκ). So klingt es wie der Name einer Pflanze.
 
 **Für Fortgeschrittene**
 
@@ -218,7 +218,7 @@ Schlagworte: Verneinung · Status constructus · Waw
 **Für Profis**
 
 - **„Dahinter“ oder „ein Widder“?**
-  - *Lesarten:* Der hebräische Text hat *achar* (אחר). „*Ein* Widder“ (אחד) haben der Samaritaner, einige hebräische Handschriften, die Septuaginta, die Peschitta und die Targume Pseudo-Jonathan und Neofiti. Symmachus stützt mit „danach“ den hebräischen Text. In der Rolle 1Q1 aus Qumran ist das Wort nicht erhalten.
+  - *Lesarten:* Der hebräische Text hat *achar* (אחר). „*Ein* Widder“ (κριὸς εἷς, אחד) haben der Samaritaner, einige hebräische Handschriften, die Septuaginta, die Peschitta und die Targume Pseudo-Jonathan und Neofiti. Symmachus stützt mit „danach“ (μετὰ τοῦτο) den hebräischen Text. In der Rolle 1Q1 aus Qumran ist das Wort nicht erhalten.
   - *Wie kam es dazu?* Resch (ר) und Dalet (ד) sehen sich sehr ähnlich. Ein Schreiber konnte sie leicht verwechseln, in beide Richtungen.
   - *Urteil:* Die meisten lesen „ein Widder“, so auch Alter. Wenham und Mathews kommen ohne Änderung aus: *Achar* könne „gerade eben“ heißen. Wenham verweist auf das Ugaritische. Mathews sieht das Wunder dann im Zeitpunkt. Auch Hamilton bleibt beim hebräischen Text und übersetzt „ein *anderer* Widder“. Der erste, der geopfert werden sollte, war Jizchak.
 
@@ -244,7 +244,7 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 **Für Profis**
 
 - **„Auf dem Berg des EWIGEN“ oder „auf dem Berg der EWIGE“?**
-  - *Lesarten:* Nach den hebräischen Vokalen heißt es „auf dem Berg des EWIGEN wird gesehen“ (בהר יהוה יראה). Die Septuaginta trennt anders: „Auf dem Berg erschien der Herr.“ Die Vulgata versteht wie die Peschitta aktiv: „Auf dem Berg wird der Herr *sehen*.“
+  - *Lesarten:* Nach den hebräischen Vokalen heißt es „auf dem Berg des EWIGEN wird gesehen“ (בהר יהוה יראה). Die Septuaginta trennt anders: „Auf dem Berg erschien der Herr.“ (ἐν τῷ ὄρει κύριος ὤφθη) Die Vulgata versteht wie die Peschitta aktiv: „Auf dem Berg wird der Herr *sehen*.“
   - *Wie kam es dazu?* Alle Fassungen lassen sich aus denselben Buchstaben erklären, denn Vokale schrieb man früher nicht. Jeder Übersetzer musste entscheiden, ob „Berg“ für sich steht und ob das Verb „sehen“ oder „gesehen werden“ heißt.
   - *Urteil:* Hamilton hält für möglich, dass der Wechsel zwischen „sieht“ und „wird gesehen“ gewollt ist: Gott sorgt für die Seinen, und er zeigt sich ihnen. Auch Wenham bleibt beim Passiv, weil diese Form sonst Gottes Erscheinen beschreibt, etwa in 12,7 und 18,1.
 - **Ein anderer Gottesname in Qumran**
@@ -282,7 +282,7 @@ Schlagworte: Wortspiel · Akzente · Ortsnamen · Textvarianten
 **Für Profis**
 
 - **Wem nicht vorenthalten?**
-  - *Lesarten:* Der hebräische Text sagt nur „du hast deinen Sohn nicht vorenthalten“. Der Samaritaner und die Peschitta fügen „mir“ hinzu (ממני, wörtlich „von mir“), die Septuaginta „um meinetwillen“.
+  - *Lesarten:* Der hebräische Text sagt nur „du hast deinen Sohn nicht vorenthalten“. Der Samaritaner und die Peschitta fügen „mir“ hinzu (ממני, wörtlich „von mir“), die Septuaginta „um meinetwillen“ (δι’ ἐμέ).
   - *Wie kam es dazu?* In Vers 12 steht derselbe Satz mit „mir“. Hier wurde er ergänzt.
   - *Urteil:* Für Wenham ist es eine Angleichung an Vers 12.
 
@@ -300,7 +300,7 @@ Schlagworte: Textvarianten
 - **Gleicher Stamm in beiden Verben:** Der Infinitivus absolutus steht hier im Piel wie das Hauptverb (Joüon § 123p). Zur Bedeutung vgl. Waltke § 35.3.1 und Gesenius § 113n.
 - **„Vermehren“** (harba arbe, הַרְבָּה אַרְבֶּה): Die gewöhnliche Form *harbe* (הַרְבֵּה) war schon zum Wort für „viel“ geworden. Für den eigentlichen Infinitiv steht deshalb *harba* (Gesenius § 75ff). Die Masora zählt: mit „und“ nur hier, ohne „und“ noch zweimal (London, Add. Ms. 15282). Diese zwei Stellen sind 3,16 an Chawa und 16,10 an Hagar.
 - **„Ihrer Feinde“** (ojewaw, אֹיְבָיו): Wörtlich „seiner Feinde“, weil „Same“ Einzahl ist.
-- **„Das Tor“** (schaar, שַׁעַר): Wer das Tor hat, hat die Stadt. So übersetzen die Septuaginta und Targum Onkelos gleich „die Städte“. Die Peschitta geht weiter: „die Länder“.
+- **„Das Tor“** (schaar, שַׁעַר): Wer das Tor hat, hat die Stadt. So übersetzen die Septuaginta und Targum Onkelos gleich „die Städte“ (τὰς πόλεις). Die Peschitta geht weiter: „die Länder“.
 
 ## Genesis 22,18
 

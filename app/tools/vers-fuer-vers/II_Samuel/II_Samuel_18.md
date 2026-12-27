@@ -43,7 +43,7 @@ Die Männer sagen offen, was auf dem Spiel steht: Der Feind will nur einen Einzi
 - *Woher wissen sie das?* Genau das hatte Achitofel geraten: nur den König töten, dann läuft das Volk über (17,2–3; Daʿat Mikra mit Radak). Die Soldaten sehen die Lage also wie er, ziehen aber einen anderen Schluss (Alter). David soll hinter sicheren Mauern bleiben, und sie kämpfen geordnet statt in Panik.
 - *Ist das auch taktisch klug?* Ralbag meint ja. Wenn Awschaloms Leute David nirgends sehen, kämpfen sie weniger verbissen, denn auf seine Soldaten kommt es ihnen nicht an.
 - *„Du“ oder „jetzt“?* Im überlieferten Text steht *ki ata* mit Ajin (כִּי־עַתָּה), „denn *jetzt* sind wie wir zehntausend“. Das ist schwer zu verstehen.
-  - „Du“: So liest die Septuaginta, und nach Alter tun es auch viele hebräische Handschriften. Im Hebräischen unterscheidet sich das Wort nur durch einen Buchstaben, ein Alef statt des Ajin. Dann ist der Satz klar: Du wiegst zehntausend von uns auf. So lautet auch die Übersetzung oben.
+  - „Du“ (σύ): So liest die Septuaginta, und nach Alter tun es auch viele hebräische Handschriften. Im Hebräischen unterscheidet sich das Wort nur durch einen Buchstaben, ein Alef statt des Ajin. Dann ist der Satz klar: Du wiegst zehntausend von uns auf. So lautet auch die Übersetzung oben.
   - „Jetzt“: So liest auch die Rolle 4Q51 aus Qumran. Daʿat Mikra erklärt: Leute wie uns gibt es zu Zehntausenden, und der Tod eines Einzelnen entscheidet nichts. Fällst aber du, ist der Krieg verloren.
 - *Wie viele waren es wirklich?* Bazak nimmt die Zahl ernst. Wenn die Hälfte sterben kann und der König zehntausend aufwiegt, dann bestand Davids Heer aus etwa zwanzigtausend Mann. Daʿat Mikra hält „zehntausend“, *asara alafim* (עֲשָׂרָה אֲלָפִים), für eine runde Zahl wie bei Elkana, der mehr wert sein will als „zehn Söhne“ (1 Sam 1,8).
 - *Wie soll David „von der Stadt aus“ helfen?* Mit Leuten und gutem Rat, sagt Daʿat Mikra. Oder er befehligt dort die Reserve. Das Targum versteht es anders: Er soll für sie beten. Auch Ralbag denkt an das Gebet.
@@ -104,7 +104,7 @@ Kein Gegner hat ihn besiegt. Ein Baum hält ihn fest.
   - Der Kopf ist das Bindeglied: „Sein Kopf“, *roscho* (רֹאשׁוֹ), hatte ihn im ganzen Land berühmt gemacht (14,26). Jetzt bringt ihm „sein Kopf“ den Tod (Daʿat Mikra).
 - *Warum wird das Maultier so oft genannt?* Dreimal steht hier *ha-pered* (הַפֶּרֶד). Auf Maultieren ritten Könige und Königssöhne (13,29; 1 Kön 1,33). Läuft es ihm davon, dann verliert er mit dem Reittier auch das Königtum (Bazak, Alter).
 - *Ein Wort aus der Flucht:* Das Maultier „ging weiter“, *awar* (עָבָר). Dasselbe Verb begleitete Davids Flucht. Dort bedeutete es, dass er den Bach und den Jordan überquerte (R. Polzin, bei Alter). David kam hinüber. Awschalom bleibt in der Luft hängen.
-- *„Er wurde gegeben“ oder „er hing“?* Im überlieferten Text steht *wa-juttan* (וַיֻּתַּן), „er wurde gegeben, gesetzt“. Die Septuaginta, das Targum, die Peschitta und auch die Rolle 4Q51 aus Qumran haben „er hing“. Im Hebräischen macht das nur einen Buchstaben aus. Das passt genau zu V. 10, wo der Mann sagt, er habe Awschalom „hängen“ sehen, *talui* (תָּלוּי). Alter folgt dieser Lesart. Am Ablauf ändert sie nichts.
+- *„Er wurde gegeben“ oder „er hing“?* Im überlieferten Text steht *wa-juttan* (וַיֻּתַּן), „er wurde gegeben, gesetzt“. Die Septuaginta, das Targum, die Peschitta und auch die Rolle 4Q51 aus Qumran haben „er hing“ (ἐκρεμάσθη). Im Hebräischen macht das nur einen Buchstaben aus. Das passt genau zu V. 10, wo der Mann sagt, er habe Awschalom „hängen“ sehen, *talui* (תָּלוּי). Alter folgt dieser Lesart. Am Ablauf ändert sie nichts.
 - *Was für ein Baum?* *Ela* (אֵלָה) ist die Terebinthe, die mit der Pistazie verwandt ist. Manche denken an eine Eiche (bei Daʿat Mikra). Olam ha-Tanach denkt an eine besonders mächtige Art, die viele hundert Jahre alt wird und deren Reste noch heute im Ostjordanland stehen. „Die große“ heißt sie wohl, weil jeder in der Gegend sie kannte (Daʿat Mikra).
 
 **10 Ein Mann sieht es und berichtet Joaw: „Ich habe Awschalom in der Terebinthe hängen sehen!“**
@@ -126,14 +126,14 @@ Ein einfacher Soldat widerspricht dem mächtigsten Mann des Heeres.
   - Nach der Schreibung lehnt er das Geld selbst ab: Ich würde es gar nicht erst in die Hand nehmen.
   - Nach der Lesung setzt er den Fall: Selbst wenn mir jemand so viel hinzählte, täte ich es nicht.
 - *Wer hat schon einmal so gesprochen?* David selbst. Als Schaul wehrlos in der Höhle vor ihm war, sagte er: „Ich strecke meine Hand nicht aus gegen meinen Herrn“, *lo eschlach jadi* (לֹא־אֶשְׁלַח יָדִי, 1 Sam 24,11). Der Soldat sagt dasselbe, *lo eschlach jadi* (לֹא־אֶשְׁלַח יָדִי). Der Mann ohne Namen handelt so, wie es David einst seinen Leuten vorgemacht hat.
-- *„Wer“ oder „mir“?* Im überlieferten Text steht *schimru mi* (שִׁמְרוּ־מִי), wörtlich „hütet, wer“. Daʿat Mikra und Ralbag verstehen: Jeder soll darauf achten, dass niemand ihm etwas tut. Septuaginta, Targum und Peschitta haben „hütet *mir* den Jungen“. Das klingt persönlicher und näher an Davids Bitte in V. 5. So übersetzt auch Alter.
+- *„Wer“ oder „mir“?* Im überlieferten Text steht *schimru mi* (שִׁמְרוּ־מִי), wörtlich „hütet, wer“. Daʿat Mikra und Ralbag verstehen: Jeder soll darauf achten, dass niemand ihm etwas tut. Septuaginta, Targum und Peschitta haben „hütet *mir* den Jungen“ (φυλάξατέ μοι τὸ παιδάριον). Das klingt persönlicher und näher an Davids Bitte in V. 5. So übersetzt auch Alter.
 
 **13 „Oder hätte ich falsch gehandelt und mein Leben aufs Spiel gesetzt? Vor dem König bleibt nichts verborgen. Und du würdest dich abseits stellen!“**
 Der Satz ist holprig, wie es bei einem aufgeregten Menschen vorkommt (Bazak). Klar ist, was er meint.
 - *Was wirft er Joaw vor?* Zuerst drängst du mich, den Befehl zu brechen. Kommt es dann heraus, kennst du mich nicht. „Du würdest dich abseits stellen“, *titjazzew mi-neged* (תִּתְיַצֵּב מִנֶּגֶד). Die Schuld bliebe am kleinen Mann hängen. Daʿat Mikra lobt den Soldaten dafür, dass er einen unrechten Befehl verweigert. Bazak hört noch etwas mit: Wenn du dem König trotzen willst, dann tu es selbst!
 - *Hat er nur Angst?* Zwei Gründe stehen nebeneinander. Es wäre „Falsches“, *scheker* (שֶׁקֶר), also unrecht, auch wenn es keiner sähe. Und es würde bekannt. So liest es auch Abarbanel: Selbst wenn niemand davon erführe, bliebe es verboten.
 - *Woher weiß der König alles?* Schon die Frau aus Tekoa sagte, David wisse alles, was im Land geschieht (14,20; Daʿat Mikra). Bitter ist nur: Von den langen Vorbereitungen seines eigenen Sohnes hatte er nichts gemerkt (Daʿat Mikra).
-- *„Mein Leben“ oder „sein Leben“?* Geschrieben steht *be-nafscho* (בנפשו), „gegen sein Leben“, gelesen wird *be-nafschi* (בְנַפְשִׁי), „gegen mein Leben“. Beim geschriebenen Wort denkt Daʿat Mikra an David, dessen Vertrauen getäuscht würde, oder an Awschalom. Auch die Septuaginta liest „sein“.
+- *„Mein Leben“ oder „sein Leben“?* Geschrieben steht *be-nafscho* (בנפשו), „gegen sein Leben“, gelesen wird *be-nafschi* (בְנַפְשִׁי), „gegen mein Leben“. Beim geschriebenen Wort denkt Daʿat Mikra an David, dessen Vertrauen getäuscht würde, oder an Awschalom. Auch die Septuaginta liest „sein“ (αὐτοῦ).
 
 **14 Joaw sagt: „So lange warte ich nicht vor dir!“ Er nimmt drei Stäbe in die Hand und stößt sie Awschalom ins Herz, während er noch lebend mitten in der Terebinthe hängt.**
 Joaw antwortet nicht auf das, was der Mann gesagt hat. Er beendet das Gespräch.
@@ -141,10 +141,10 @@ Joaw antwortet nicht auf das, was der Mann gesagt hat. Er beendet das Gespräch.
   - „Ich stehe hier nicht länger herum“: So Alter und Bazak.
   - „Ich bettle nicht bei dir“: Das nennt Daʿat Mikra an erster Stelle. Tust du es nicht, dann tue ich es. Vielleicht schwingt beides mit, das Warten und das Bitten.
   - „Ich rede dir nicht länger schön zu“: Das ist ein weiterer Vorschlag bei Daʿat Mikra. Er vergleicht Wörter für „süß, angenehm“ im Aramäischen und Arabischen.
-  - „Dann fange ich an“: So die Septuaginta und das Targum. Joaw geht nun selbst voran, vor den Augen des Mannes.
+  - „Dann fange ich an“ (ἐγὼ ἄρξομαι): So die Septuaginta und das Targum. Joaw geht nun selbst voran, vor den Augen des Mannes.
 - *Speere oder Stöcke?* Hier steht *schewatim* (שְׁבָטִים). Das Wort bezeichnet sonst Stäbe.
   - Eiserne Stangen: Das erwägt Daʿat Mikra. Ps 2,9 kennt einen „Stab aus Eisen“, *schewet barsel* (שֵׁבֶט בַּרְזֶל).
-  - Zugespitzte Stäbe: So Ralbag. Joaw habe wohl kein Schwert nehmen wollen. Die Septuaginta denkt an Geschosse.
+  - Zugespitzte Stäbe: So Ralbag. Joaw habe wohl kein Schwert nehmen wollen. Die Septuaginta denkt an Geschosse (βέλη).
   - Stöcke: So Alter. Joaw war ein geübter Kämpfer. Hätte er töten wollen, wäre es mit einem Mal geschehen. Er habe Awschalom schwer verletzt und den Rest anderen überlassen.
 - *Warum tötet er ihn nicht ganz?* Auch Bazak meint, Joaw sei mit Bedacht vorgegangen. So konnte er später sagen, der Königssohn sei nicht durch ihn gestorben. Und seine Männer wussten: Der Feldherr war dabei, er deckt uns.
 - *Warum gerade drei?*
@@ -163,7 +163,7 @@ Zehn gegen einen, der sich nicht wehren kann. Der Vers sagt es ohne jeden Kommen
 **16 Joaw bläst ins Schofar. Da kehren die Leute um und verfolgen Israel nicht weiter, denn Joaw hält sie zurück.**
 Mit Awschaloms Tod ist der Grund für den Krieg weggefallen.
 - *Warum hört Joaw sofort auf?* Er will verhindern, dass weiter sinnlos Blut fließt (Daʿat Mikra). Die Geschlagenen sind ja Israeliten. Ralbag sagt es ähnlich: Joaw wollte sie nicht vernichten.
-- *„Er hielt zurück“ oder „er schonte“?* *Chasach* (חָשַׂךְ) heißt „zurückhalten“. Die Septuaginta übersetzt: „denn Joaw *schonte* das Volk“. Dann geht es weniger um die eigenen Männer als um die Fliehenden.
+- *„Er hielt zurück“ oder „er schonte“?* *Chasach* (חָשַׂךְ) heißt „zurückhalten“. Die Septuaginta übersetzt: „denn Joaw *schonte* (ἐφείδετο) das Volk“. Dann geht es weniger um die eigenen Männer als um die Fliehenden.
 - *Hat Joaw etwas gelernt?* Bei Gibeon hatte er schon einmal so ins Schofar geblasen (2,28). Aber damals musste erst Awner rufen: Wie lange willst du warten? Hier braucht ihn niemand zu mahnen. Für Bazak schließt sich damit ein Kreis. David verhält sich in dieser Stunde falsch, und Joaw rettet Leben.
 - *Zweimal dasselbe Wort:* Joaw „stieß“ die Stäbe, *wa-jitkaem* (וַיִּתְקָעֵם, V. 14), und er „stieß“ ins Schofar, *wa-jitka* (וַיִּתְקַע). Im Hebräischen ist es dasselbe Verb. Der eine Stoß tötet, der andere beendet das Töten. Auf das Wortspiel weist Alter hin.
 
@@ -211,7 +211,7 @@ Kusch ist das Land südlich von Ägypten.
 **22 Achimaaz, der Sohn Zadoks, sagt noch einmal zu Joaw: „Was auch geschieht, lass auch mich laufen, hinter dem Kuschiter her!“ Joaw sagt: „Wozu willst du laufen, mein Sohn? Diese Nachricht bringt dir nichts ein.“**
 Joaw spricht jetzt wärmer. „Mein Sohn“, *beni* (בְּנִי), sagt der alte Krieger zu dem Jüngeren.
 - *Was heißt die Antwort genau?* *En besora mozet* (אֵין־בְּשׂוֹרָה מֹצֵאת), wörtlich „keine findende Botschaft“, kommt sonst nirgends vor.
-  - Sie bringt keinen Lohn: So Raschi (bei Bazak). Der Bote einer Freudennachricht bekam ein Geschenk (vgl. 4,10). Hier gibt es keines zu holen. In diese Richtung geht auch die Septuaginta: Die Botschaft bringe ihm keinen Nutzen.
+  - Sie bringt keinen Lohn: So Raschi (bei Bazak). Der Bote einer Freudennachricht bekam ein Geschenk (vgl. 4,10). Hier gibt es keines zu holen. In diese Richtung geht auch die Septuaginta: Die Botschaft bringe ihm keinen Nutzen (ὠφέλειαν).
   - Sie findet keine Gunst: So Alter. Er hält den Ausdruck für eine Kurzform von „Gunst finden“.
   - Sie reicht nicht aus, um den König zu erfreuen, oder sie passt nicht zu dir: Beides bei Daʿat Mikra.
 - *„Mein Sohn“ in diesem Augenblick:* Joaw hat eben den Sohn des Königs getötet. Wenig später wird David dasselbe Wort immer wieder rufen, *beni* (בְּנִי, 19,1).
@@ -237,7 +237,7 @@ David deutet schon, bevor er etwas weiß.
 
 **26 Da sieht der Wächter noch einen Mann laufen. Er ruft dem Torhüter zu: „Da läuft noch einer, ganz allein.“ Der König sagt: „Auch der bringt gute Nachricht.“**
 Zwei einzelne Läufer, das wundert den Wächter. Der König beruhigt ihn und sich selbst (Bazak).
-- *Warum ruft er dem Torhüter zu?* Der gab die Meldung wohl an den König weiter (Daʿat Mikra). Die Septuaginta und die Peschitta lesen „er rief zum *Tor* hin“. Die Buchstaben sind im Hebräischen dieselben, nur die Vokale sind verschieden: *ha-schoer* (הַשֹּׁעֵר), „der Torhüter“, oder *ha-schaar* (הַשַּׁעַר), „das Tor“. Dann ruft er gleich zu David hinunter.
+- *Warum ruft er dem Torhüter zu?* Der gab die Meldung wohl an den König weiter (Daʿat Mikra). Die Septuaginta und die Peschitta lesen „er rief zum *Tor* hin“ (πρὸς τῇ πύλῃ). Die Buchstaben sind im Hebräischen dieselben, nur die Vokale sind verschieden: *ha-schoer* (הַשֹּׁעֵר), „der Torhüter“, oder *ha-schaar* (הַשַּׁעַר), „das Tor“. Dann ruft er gleich zu David hinunter.
 
 **27 Der Wächter sagt: „Am Laufen des Ersten erkenne ich Achimaaz, den Sohn Zadoks.“ Der König sagt: „Das ist ein guter Mann, und er kommt mit guter Nachricht.“**
 Das Gesicht kann man noch nicht sehen, aber die Art zu laufen (Daʿat Mikra).

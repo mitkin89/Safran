@@ -61,12 +61,12 @@ Mit einem Schlag beginnt der Aufstand.
   - Alter spricht von einem gezielten Anschlag, der eine allgemeine Erhebung auslösen sollte. Olam ha-Tanach vergleicht Ehud, der den König von Moab mit eigener Hand tötete. Auch er blies danach das Schofar (Ri 3,27; Daʿat Mikra).
 - *Gewa oder Giwa?* Zwei verschiedene Orte mit fast gleichem Namen. Beide Namen bedeuten „Hügel“.
   - *Gewa* (גֶבַע) ist das heutige Dschaba, acht bis zehn Kilometer nordöstlich von Jerusalem. Es liegt Michmas gegenüber, auf der anderen Seite der Schlucht (Daʿat Mikra, Olam ha-Tanach).
-  - Das Targum liest hier „Giwa“, und auch die Septuaginta übersetzt „auf dem Hügel“. Alter hält beide Namen für denselben Ort. Daʿat Mikra und Olam ha-Tanach unterscheiden sie.
+  - Das Targum liest hier „Giwa“, und auch die Septuaginta übersetzt „auf dem Hügel“ (ἐν τῷ βουνῷ). Alter hält beide Namen für denselben Ort. Daʿat Mikra und Olam ha-Tanach unterscheiden sie.
   - Gewa gehörte zu den Städten der Priester (Jos 21,17). Auch die Assyrer machen in Jeschajahus Schilderung dort Halt (Jes 10,29; Olam ha-Tanach).
 - *Warum sagt Schaul „Hebräer“ und nicht „Israel“?* *Iwrim* (עִבְרִים) nennen in der Bibel meist Fremde das Volk, oft von oben herab.
   - Er will sie bei der Ehre packen: So Fokkelman (bei Alter), ähnlich eine Deutung in Daʿat Mikra. Er benutzt das Schimpfwort der Feinde, damit sie sich dagegen auflehnen.
   - Er meint eine besondere Gruppe: So Daʿat Mikra zuerst, mit Raschi. Es sind Israeliten, die den Philistern dienen mussten. Schaul will sie warnen. Auch Leibtag denkt an Leute, die unter den Philistern lebten, lässt die Frage aber offen. In 14,21 stehen die „Hebräer“ tatsächlich zuerst im Lager der Philister und gehen dann zu Israel über.
-- *Was steht in der Septuaginta?* Dort ruft Schaul: „Die Knechte haben sich losgesagt!“ Das hebräische Wort für „Knechte“, *awadim* (עֲבָדִים, 8,14), sieht dem für „Hebräer“, *iwrim* (עִבְרִים), sehr ähnlich, nur ein Buchstabe ist anders. Der Satz klingt dann wie die Nachricht vom Aufstand selbst.
+- *Was steht in der Septuaginta?* Dort ruft Schaul: „Die Knechte (οἱ δοῦλοι) haben sich losgesagt!“ Das hebräische Wort für „Knechte“, *awadim* (עֲבָדִים, 8,14), sieht dem für „Hebräer“, *iwrim* (עִבְרִים), sehr ähnlich, nur ein Buchstabe ist anders. Der Satz klingt dann wie die Nachricht vom Aufstand selbst.
 
 **4 Ganz Israel hört: „Schaul hat den Statthalter der Philister erschlagen, und Israel hat sich bei den Philistern verhasst gemacht!“ Das Volk wird hinter Schaul her nach Gilgal gerufen.**
 - *War es nicht Jonatan?* Doch. Die Nachricht nennt aber Schaul.
@@ -81,7 +81,7 @@ Mit einem Schlag beginnt der Aufstand.
 **5 Die Philister sammeln sich zum Krieg gegen Israel: dreißigtausend Wagen, sechstausend Reiter und Fußvolk wie der Sand am Ufer des Meeres. Sie ziehen herauf und lagern in Michmas, östlich von Bet-Awen.**
 Sie stehen jetzt dort, wo zuvor Schaul gestanden hatte (V. 2).
 - *Dreißigtausend Wagen?* Das wäre ungeheuer viel. Zum Vergleich: Der Pharao verfolgte Israel mit sechshundert ausgewählten Wagen (Ex 14,7), Sisera hatte neunhundert (Ri 4,3), König Schlomo vierzehnhundert (1 Kön 10,26). Auf den Vergleich kommen Bazak und, bei Sisera, auch Daʿat Mikra.
-  - Eine andere Überlieferung: Die Peschitta und ein Teil der griechischen Handschriften haben dreitausend. Auf Hebräisch lauten dreitausend *scheloschet alafim* (שְׁלֹשֶׁת אֲלָפִים, V. 2) und dreißigtausend *scheloschim elef* (שְׁלֹשִׁים אֶלֶף). Alter hält die große Zahl für übertrieben.
+  - Eine andere Überlieferung: Die Peschitta und ein Teil der griechischen Handschriften haben dreitausend (τρεῖς). Auf Hebräisch lauten dreitausend *scheloschet alafim* (שְׁלֹשֶׁת אֲלָפִים, V. 2) und dreißigtausend *scheloschim elef* (שְׁלֹשִׁים אֶלֶף). Alter hält die große Zahl für übertrieben.
   - Was die Zahl sagen will: Schauls ganzes Heer hatte dreitausend Mann. Allein die Wagen sind zehnmal so viele (Daʿat Mikra).
 - *„Wie der Sand am Meer“:* So wurde Awraham der Segen für seine Nachkommen beschrieben, *we-cha-chol ascher al sefat ha-jam* (וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם, Gen 22,17). Hier trifft das Bild auf den Feind zu, wie schon in Jos 11,4 und Ri 7,12.
 - *Wie kämpften die Philister?* Ein Relief Ramses' III. (12. Jh. v.) in Medinet Habu in Ägypten zeigt Krieger der Seevölker, zu denen sie gehörten. Die Männer tragen Helme mit Federn, links einen runden Schild, rechts ein Schwert. Sie stehen dicht in mehreren Reihen, so dass sich ihre Schilde überschneiden (Olam ha-Tanach).
@@ -92,7 +92,7 @@ Der Aufstand hat kaum begonnen, und schon verschwindet das Volk von der Bildflä
 - *Wer sind „die Männer von Israel“?* *Isch Jisrael* (אִישׁ יִשְׂרָאֵל) steht neben „dem Volk“, *ha-am* (הָעָם). Daʿat Mikra denkt zuerst an die führenden Männer. Dann sähen die Anführer die Gefahr, und das Volk versteckte sich. Oder es sind die Bewohner rund um die Lager der Philister.
 - *Wo überall verkriechen sie sich?* Der Vers zählt fünf Verstecke auf:
   - Höhlen, *ba-mearot* (בַּמְּעָרוֹת).
-  - Dornen, *u-wa-chawachim* (וּבַחֲוָחִים): Vielleicht waren es Viehpferche mit einem Zaun aus Dornen, denn so übersetzt die Septuaginta. Oder es sind Felsspalten: Im Arabischen gibt es ein ähnliches Wort für „Loch“ (Daʿat Mikra). Dazu passt 14,11. Dort kommen Hebräer aus den „Löchern“, *ha-chorim* (הַחֹרִים).
+  - Dornen, *u-wa-chawachim* (וּבַחֲוָחִים): Vielleicht waren es Viehpferche mit einem Zaun aus Dornen, denn die Septuaginta übersetzt „Pferche“ (μάνδραις). Oder es sind Felsspalten: Im Arabischen gibt es ein ähnliches Wort für „Loch“ (Daʿat Mikra). Dazu passt 14,11. Dort kommen Hebräer aus den „Löchern“, *ha-chorim* (הַחֹרִים).
   - Felsen, *u-wa-selaim* (וּבַסְּלָעִים): steile Klippen, auf die man wie in eine Burg hinaufsteigt (Daʿat Mikra).
   - *U-wa-zerichim* (וּבַצְּרִחִים): Das seltene Wort steht noch einmal in Ri 9,46. Alter und andere denken an Kammern oder Gräber im Felsen, Olam ha-Tanach an hoch gelegene Stellen. Daʿat Mikra nennt zuerst hohe Türme und kennt aus dem Arabischen auch den Sinn „Grabhöhle“ (siehe zu Ri 9,46).
   - Zisternen, *u-wa-borot* (וּבַבֹּרוֹת): Gruben, in denen man Wasser sammelte.
@@ -105,7 +105,7 @@ Der Aufstand hat kaum begonnen, und schon verschwindet das Volk von der Bildflä
 - *Was heißt „sie zitterten hinter ihm her“?* *Chardu acharaw* (חָרְדוּ אַחֲרָיו):
   - Sie folgten ihm schnell und voller Angst (Daʿat Mikra).
   - Sie warteten gespannt darauf, dass er etwas Kühnes tut wie beim Kampf um Jawesch-Gilead. Er aber wartete auf Schmuel (ebenfalls bei Daʿat Mikra).
-  - Sie liefen zitternd *von ihm weg*: Diese Lesart führt Daʿat Mikra aus dem Griechischen an. Der verbreitete Text der Septuaginta hat allerdings wie der hebräische „hinter ihm“.
+  - Sie liefen zitternd *von ihm weg*: Diese Lesart führt Daʿat Mikra aus dem Griechischen an. Der verbreitete Text der Septuaginta hat allerdings wie der hebräische „hinter ihm“ (ὀπίσω αὐτοῦ).
 - *Wer zittert später?* Dasselbe Verb steht in 14,15. Dort zittern die Philister, *chardu* (חָרְדוּ).
 
 **8 Er wartet sieben Tage bis zu der Zeit, die Schmuel bestimmt hatte. Aber Schmuel kommt nicht nach Gilgal, und das Volk läuft ihm davon.**
@@ -114,7 +114,7 @@ Der Aufstand hat kaum begonnen, und schon verschwindet das Volk von der Bildflä
   - Schmuel meinte von Anfang an diesen Krieg: So Bazak. Schaul sollte die Philister schlagen, und für diesen Tag war das Treffen verabredet.
   - Seder Olam erklärt: Im ersten Jahr zog Schaul nach Gilgal und siegte über Ammon. Im zweiten Jahr kam er wieder und hielt die Verabredung nicht ein.
   - Alter meint, man müsse an ein späteres Treffen ohne festes Datum denken.
-- *Was fehlt in dem Satz?* Wörtlich steht da: „bis zu der Zeit, die Schmuel“. Das Verb fehlt, *ascher Schmuel* (אֲשֶׁר שְׁמוּאֵל). Septuaginta und Targum haben „die Schmuel gesagt hatte“. Raschi ergänzt „setzte“, *sam* (שָׂם). Dieses kleine Wort besteht aus denselben zwei Buchstaben, mit denen Schmuels Name beginnt, *Schmuel* (שְׁמוּאֵל). Es kann beim Schreiben im Namen verschwunden sein (Bazak, Alter), oder die beiden Buchstaben sollen doppelt gelesen werden (Daʿat Mikra).
+- *Was fehlt in dem Satz?* Wörtlich steht da: „bis zu der Zeit, die Schmuel“. Das Verb fehlt, *ascher Schmuel* (אֲשֶׁר שְׁמוּאֵל). Der Targum hat „die Schmuel gesagt hatte“, die Septuaginta ähnlich „wie Schmuel gesagt hatte“ (ὡς εἶπεν Σαμουηλ). Raschi ergänzt „setzte“, *sam* (שָׂם). Dieses kleine Wort besteht aus denselben zwei Buchstaben, mit denen Schmuels Name beginnt, *Schmuel* (שְׁמוּאֵל). Es kann beim Schreiben im Namen verschwunden sein (Bazak, Alter), oder die beiden Buchstaben sollen doppelt gelesen werden (Daʿat Mikra).
 - *Warum läuft das Volk weg?* Aus Angst vor den Philistern. Oder weil der König nur wartet und nicht in den Kampf zieht (beides Daʿat Mikra).
 - *Warum kommt Schmuel so spät?*
   - Um Schaul zu prüfen: So Bazak. Er wartete bis zum letzten Augenblick, damit die Probe wirklich schwer wird.
@@ -164,7 +164,7 @@ Schmuel geht auf keinen von Schauls Gründen ein. Olam ha-Tanach hört in diesem
 - *Ist Schmuels Anordnung ein Gebot Gottes?* Daran hängt alles.
   - Ja: So Daʿat Mikra. Gott gebietet durch den Mund seines Propheten.
   - Das setzt Schmuel einfach voraus: So Alter. In 10,8 hatte er selbst gesprochen und Gott nicht genannt. Viermal klingt in den beiden Versen das Wort „gebieten“ (Daʿat Mikra, ähnlich Alter): „Gebot“, *mizwat* (מִצְוַת), „er gebot dir“, *ziwwach* (צִוָּךְ), „er bestellte ihn“ (wörtlich „er gebot ihn“), *wa-jezawwehu* (וַיְצַוֵּהוּ), und wieder „was er dir gebot“, *ziwwecha* (צִוְּךָ).
-  - In der Septuaginta steht beides nebeneinander: „*mein* Gebot, das der Ewige dir geboten hat“.
+  - In der Septuaginta steht beides nebeneinander: „*mein* Gebot (τὴν ἐντολήν μου), das der Ewige dir geboten hat“.
 - *„Du hast nicht gehalten“ oder „hättest du doch gehalten“?* Im Hebräischen steht *lo* (לֹא), „nicht“. Fast genauso klingt *lu* (לוּ), „wenn doch“. Dann heißt der Satz: „Hättest du das Gebot gehalten, dann hätte Gott dein Königtum gefestigt.“ So lesen Daʿat Mikra, Bazak und Alter, weil sonst der zweite Satz in der Luft hängt. Man kann die Worte auch zweimal lesen, erst als Vorwurf und dann als Bedingung (Mosche Seidel bei Daʿat Mikra, ähnlich Bazak).
 - *Was wäre geschehen, wenn er gewartet hätte?* Er hätte die Philister besiegt, sagt Daʿat Mikra, so wie später David. Dem wurde befohlen, still zu warten, bis er in den Baumwipfeln ein Geräusch von Schritten hört. David wartete und siegte (2 Sam 5,24–25).
 - *Sollte das Königtum nicht aus Jehuda kommen?* Jaakow hatte es diesem Stamm zugesagt (Gen 49,10). Wie konnte Schaul aus Binjamin dann „für immer“ König sein? Ralbag antwortet: *Ad olam* (עַד־עוֹלָם) heißt oft nur „für lange Zeit“. Auch Channa sagt, ihr Sohn werde „für immer“ in Schilo bleiben (1,22), und meint nach Ralbag etwa fünfzig Jahre.
@@ -176,7 +176,7 @@ Schmuel geht auf keinen von Schauls Gründen ein. Olam ha-Tanach hört in diesem
   - Schaul bleibt König: Er verliert nur, dass sein Haus nach ihm weiterregiert (Daʿat Mikra). Leibtag gibt zu, dass die Strafe hart wirkt. Man verstehe sie erst vom Ziel des Buches her. Es will zeigen, worauf es bei einem König Israels ankommt.
   - Der Fehler geht tiefer, als es scheint: Leibtag nennt Schauls Fehler einen Irrtum, der dem Vorsatz nahekommt. Schaul will nichts Böses. Aber er meint, Gottes Auftrag besser zu verstehen als der Prophet. Darum lernt er nichts daraus und macht in Kap. 15 denselben Fehler noch einmal. Bazak sieht es ähnlich: Wieder schiebt er alles auf das Volk, und wieder beruft er sich auf Opfer (15,15.21).
 - *Hatte Gott David schon ausgesucht?* „Er hat gesucht“, *bikkesch* (בִּקֵּשׁ), steht in der Vergangenheit.
-  - Es ist so gut wie geschehen: So Daʿat Mikra. Die Vergangenheit meint hier die Zukunft. Die Septuaginta übersetzt sogar „er wird suchen“. Wer es sein wird, wusste Schmuel selbst noch nicht (Daʿat Mikra, Einleitung).
+  - Es ist so gut wie geschehen: So Daʿat Mikra. Die Vergangenheit meint hier die Zukunft. Die Septuaginta übersetzt sogar „er wird suchen“ (ζητήσει). Wer es sein wird, wusste Schmuel selbst noch nicht (Daʿat Mikra, Einleitung).
   - Es könnte Schaul selbst gemeint sein: Diese überraschende Möglichkeit erwägt Bazak. Gott hatte sich einen Mann nach seinem Herzen gesucht und ihn zum Fürsten gemacht, nämlich dich, und du hast ihn enttäuscht.
   - Schmuel sagt mehr, als er weiß: So Alter. Im Zorn verkünde er einen Nachfolger, von dem Gott ihm noch gar nichts gesagt habe.
 - *Was ist ein „Mann nach seinem Herzen“?* *Isch kilwawo* (אִישׁ כִּלְבָבוֹ) heißt: einer, der tut, was Gott will. Ähnlich verspricht Gott „Hirten nach meinem Herzen“, *ke-libbi* (כְּלִבִּי, Jer 3,15; Daʿat Mikra). Dass David keine Fehler macht, ist damit nicht gesagt.
@@ -184,7 +184,7 @@ Schmuel geht auf keinen von Schauls Gründen ein. Olam ha-Tanach hört in diesem
 
 **15 Schmuel macht sich auf und geht von Gilgal hinauf nach Giwa in Binjamin. Schaul mustert das Volk, das noch bei ihm ist: etwa sechshundert Mann.**
 - *Ging Schaul mit?* Der Vers sagt es nicht, aber in V. 16 ist er oben im Gebirge. Nach Daʿat Mikra zogen er und seine Leute hinter Schmuel her.
-- *Warum geht Schmuel gerade in Schauls Stadt?* Alter findet das nach diesem Streit unwahrscheinlich. In der Septuaginta ist der Vers länger: Schmuel geht „seines Weges“. Der Rest des Volkes zieht hinter Schaul her, dem Kriegsvolk entgegen, und kommt von Gilgal nach Giwa. Schmuel hätte Schaul also verlassen.
+- *Warum geht Schmuel gerade in Schauls Stadt?* Alter findet das nach diesem Streit unwahrscheinlich. In der Septuaginta ist der Vers länger: Schmuel geht „seines Weges“ (εἰς ὁδὸν αὐτοῦ). Der Rest des Volkes zieht hinter Schaul her, dem Kriegsvolk entgegen, und kommt von Gilgal nach Giwa. Schmuel hätte Schaul also verlassen.
   - Olam ha-Tanach hält das für den ursprünglichen Text. „Von Gilgal“ stand dann zweimal da. Ein Schreiber sprang mit den Augen vom ersten zum zweiten Mal, und das Stück dazwischen fiel aus.
 - *Wie viele sind fort?* Zweitausend waren bei Schaul gewesen (V. 2), also sind vierzehnhundert gegangen (Alter). Ausgerechnet das, was Schaul mit dem Opfer verhindern wollte, ist eingetreten.
 - *Eine runde Zahl?* Sechshundert Mann bilden in der Bibel öfter eine Truppe, auch bei David (23,13; Olam ha-Tanach, Bazak; siehe zu Ri 18,11).
@@ -193,7 +193,7 @@ Schmuel geht auf keinen von Schauls Gründen ein. Olam ha-Tanach hört in diesem
 **16 Schaul, sein Sohn Jonatan und das Volk, das bei ihnen ist, sitzen in Gewa in Binjamin. Die Philister lagern in Michmas.**
 - *Wie stehen sich die Heere gegenüber?* Auf zwei Höhen, dazwischen eine tiefe Schlucht, das Wadi Suwenit (Olam ha-Tanach). Jonatan hielt Gewa, seit er den Statthalter getötet hatte. Nun stößt der Vater zu ihm (Daʿat Mikra).
   - Warum greifen die Philister nicht an? Olam ha-Tanach findet das bemerkenswert. Schauls kleine Schar in Gewa sperrte ihnen ja den Weg nach Süden zu den Städten Binjamins.
-- *Wie war die Stimmung?* Der hebräische Text sagt nur, dass sie „sitzen“, *joschwim* (יֹשְׁבִים). Die Septuaginta hat ein Wort mehr: „und sie weinten“. Olam ha-Tanach weist auf diesen Zusatz hin.
+- *Wie war die Stimmung?* Der hebräische Text sagt nur, dass sie „sitzen“, *joschwim* (יֹשְׁבִים). Die Septuaginta hat ein Wort mehr: „und sie weinten“ (καὶ ἔκλαιον). Olam ha-Tanach weist auf diesen Zusatz hin.
 - *Was fehlt Schaul?* Der Schwung. Gegen Ammon hatte Gottes Geist ihn ergriffen (11,6). Jetzt unternimmt er nichts, und die Philister bestimmen, was geschieht (Bazak).
 
 **17–18 Aus dem Lager der Philister zieht der Verwüstertrupp in drei Abteilungen aus. Eine wendet sich auf den Weg nach Ofra, ins Land Schual. Eine wendet sich auf den Weg nach Bet-Horon. Und eine wendet sich auf den Weg zur Grenze, die über das Tal der Hyänen hinausblickt, zur Wüste hin.**
@@ -214,7 +214,7 @@ Der Erzähler hält an und erklärt, warum die Lage so aussichtslos ist.
 - *Wie verhindert man, dass ein Volk Waffen hat?* Man nimmt ihm die Schmiede.
   - Die Philister verboten das Handwerk: So Daʿat Mikra mit Raschi. Nach Radak (bei Daʿat Mikra) brachten sie die Schmiede in ihr eigenes Land. So machten es später auch die Babylonier. Sie verschleppten aus Jerusalem die Krieger und mit ihnen „den Schmied“, *he-charasch* (הֶחָרָשׁ, 2 Kön 24,14.16; Daʿat Mikra).
   - Es gab in Israel kaum Eisen und darum keine eigenen Schmiede: So Ralbag. Die Philister ließen auch keinen ihrer Schmiede dort wohnen.
-- *Geht es nur um Eisen?* Der hebräische Text sagt nur „Schmied“, *charasch* (חָרָשׁ). In der Septuaginta steht „Eisenschmied“. Olam ha-Tanach denkt an jede Arbeit mit Metall, also auch mit Bronze.
+- *Geht es nur um Eisen?* Der hebräische Text sagt nur „Schmied“, *charasch* (חָרָשׁ). In der Septuaginta steht „Eisenschmied“ (τέκτων σιδήρου). Olam ha-Tanach denkt an jede Arbeit mit Metall, also auch mit Bronze.
 - *Was zeigen die Ausgrabungen?* Schauls Zeit liegt am Übergang von der Bronze zum Eisen (Olam ha-Tanach).
   - Im 12. Jh. v. war Eisen im Land noch selten, und man machte vor allem Schmuck daraus. In Megiddo lag ein eiserner Ring mit Goldüberzug in einem Grab.
   - Aus dem 11. Jh. v. kennt man schon Werkzeuge aus Eisen, auch aus Schauls Stadt Giwa. An anderen Orten kamen große Pflugscharen, Hacken und Sicheln ans Licht.
@@ -229,9 +229,9 @@ Ein Bauer braucht scharfes Werkzeug, sonst gibt es kein Brot. Jeder Gang zum Sch
   - *Macharaschto* (מַחֲרַשְׁתּוֹ): Pflugschar oder ein Sammelname für alles, was der Schmied herstellt (Daʿat Mikra).
   - *Eto* (אֵתוֹ): ein Teil des Pfluges oder eine Hacke. Es ist das Gerät, zu dem man nach Jes 2,4 einmal die Schwerter umschmieden wird, *le-ittim* (לְאִתִּים).
   - *Kardummo* (קַרְדֻּמּוֹ): die Axt für Holz, zur Not auch zum Graben. In Geser fand man eine steinerne Form, in der man Axtklingen goss (Olam ha-Tanach).
-  - *Machareschato* (מַחֲרֵשָׁתוֹ): fast das gleiche Wort wie das erste. Für Daʿat Mikra ist es das wichtigste Gerät des Bauern, mit dem er die Erde vor der Saat lockert. Die Septuaginta hat hier „Sichel“, und Alter folgt ihr.
+  - *Machareschato* (מַחֲרֵשָׁתוֹ): fast das gleiche Wort wie das erste. Für Daʿat Mikra ist es das wichtigste Gerät des Bauern, mit dem er die Erde vor der Saat lockert. Die Septuaginta hat hier „Sichel“ (τὸ δρέπανον), und Alter folgt ihr.
 - *Fehlt ein „zu“?* Wörtlich steht da: „Ganz Israel ging hinab die Philister“, *wa-jerdu chol Jisrael ha-Pelischtim* (וַיֵּרְדוּ כָל־יִשְׂרָאֵל הַפְּלִשְׁתִּים).
-  - Septuaginta und Targum schreiben „in das Land der Philister“.
+  - Septuaginta und Targum schreiben „in das Land der Philister“ (εἰς γῆν ἀλλοφύλων).
   - Mosche Seidel (bei Daʿat Mikra) liest die beiden letzten Buchstaben von *Jisrael* (יִשְׂרָאֵל) doppelt. Zusammen ergeben sie *el* (אֶל), „zu“. Ähnlich erklärt man in V. 8 das fehlende Verb.
 - *„Ganz Israel“?* Olam ha-Tanach hält das für zugespitzt. Es zeige aber, wie überlegen die Philister in diesem Handwerk waren.
 
@@ -239,7 +239,7 @@ Ein Bauer braucht scharfes Werkzeug, sonst gibt es kein Brot. Jeder Gang zum Sch
 - *Was ist ein Pim?* Lange war das ein Rätsel. *Pim* (פִים) steht in der Bibel nur hier. Raschi dachte an *pe* (פֶּה), „Mund, Schneide“, und verstand eine Feile mit vielen Schneiden. Dann fand man in Ausgrabungen kleine Gewichtssteine mit genau diesen drei Buchstaben, zum Beispiel in Lachisch.
   - Es ist also ein Gewicht, knapp acht Gramm. Das sind etwa zwei Drittel eines Schekels (Daʿat Mikra, Olam ha-Tanach, Alter). Bezahlt wurde mit abgewogenem Silber.
   - Aus dem Rätsel wird eine Preisliste. Bazak und Daʿat Mikra finden den Preis hoch. Die Philister nahmen Israel nicht nur die Waffen, sie verdienten auch noch daran (Alter).
-- *Was steht in der Septuaginta?* Etwas ganz anderes: Die Ernte war reif zum Schneiden, und die Geräte kosteten „drei Schekel für den Zahn“. Olam ha-Tanach berichtet, was man daraus geschlossen hat: Auch in der zweiten Hälfte des Verses könnte ein Preis gestanden haben, ein Drittel Schekel für das Schärfen der kleineren Geräte.
+- *Was steht in der Septuaginta?* Etwas ganz anderes: Die Ernte war reif zum Schneiden, und die Geräte kosteten „drei Schekel für den Zahn“ (τρεῖς σίκλοι εἰς τὸν ὀδόντα). Olam ha-Tanach berichtet, was man daraus geschlossen hat: Auch in der zweiten Hälfte des Verses könnte ein Preis gestanden haben, ein Drittel Schekel für das Schärfen der kleineren Geräte.
 - *Was ist die „dreizinkige Gabel“?* *Schelosch killeschon* (שְׁלֹשׁ קִלְּשׁוֹן) war ein Eisengerät mit drei Zähnen, mit dem man Mist und Stroh wegschaffte (Daʿat Mikra). Solche Gabeln hat man gefunden. Vielleicht dienten sie auch dazu, Fleisch aus dem Kessel zu ziehen, wie es Elis Diener taten (2,13; Olam ha-Tanach).
 - *Und der „Stachel“?* *Ha-dorwan* (הַדָּרְבָן) ist die Eisenspitze an der langen Stange, mit der man die Ochsen antreibt. Beim Einsetzen und durch den Gebrauch wurde sie stumpf (Daʿat Mikra). Zur Not war die Stange auch eine Waffe: Schamgar hatte mit ihr sechshundert Philister erschlagen (Ri 3,31; Daʿat Mikra).
 
@@ -251,7 +251,7 @@ Sechshundert Mann und zwei Bewaffnete.
   - Sie hatten sie für den Notfall aufgehoben: So Josef Kara (bei Daʿat Mikra).
   - Durch ein Wunder: So Raschi (bei Daʿat Mikra). Ein Midrasch erzählt, Schaul habe sein Schwert als Lohn dafür bekommen, dass er so streng auf ein Gebot achtete (siehe zu 14,34).
 - *Warum erzählt die Bibel das so genau?* Radak antwortet: damit man sieht, dass Gott nicht durch Schwert und Speer hilft. Denselben Gedanken ruft David dem bewaffneten Goliat zu (17,47).
-- *Eine Lesart:* Statt „am Tag der Schlacht“ hat die Septuaginta „in den Tagen des Krieges von Michmas“.
+- *Eine Lesart:* Statt „am Tag der Schlacht“ hat die Septuaginta „in den Tagen (ἐν ταῖς ἡμέραις) des Krieges von Michmas“.
 
 **23 Ein Posten der Philister rückt vor bis zum Übergang von Michmas.**
 Mit diesem kurzen Satz wird alles für Kap. 14 bereitgestellt.

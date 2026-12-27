@@ -87,10 +87,10 @@ Zum ersten Mal im Buch ist davon die Rede, dass der Tempel fallen kann (Olam ha-
 - *Warum „mein Bruder“?* *Achi* (אָחִי) sagten verbündete Könige zueinander, die sich als gleichrangig ansahen. Das belegen viele Briefe des Alten Orients (Cogan). Chiram ärgert sich und bleibt trotzdem höflich (Alter). An den „Bruderbund“ mit Tyrus erinnert noch der Prophet Amos (Am 1,9; Daʿat Mikra).
 - *Was gefällt ihm nicht?* Das sagt der Text nicht. Es wundert auch, denn die Gegend ist nicht arm. Olam ha-Tanach vermutet, Chiram habe das Angebot schlechtgeredet, um mehr herauszuholen.
 - *Was bedeutet Kabul?* Sicher weiß es niemand. *Kawul* (כָּבוּל) klingt nach „gefesselt“.
-  - „Es gefällt nicht“: So erklärt Josephus das Wort aus dem Phönizischen (bei Daʿat Mikra, Alex Israel und Cogan).
+  - „Es gefällt nicht“ (οὐκ ἀρέσκον): So erklärt Josephus das Wort aus dem Phönizischen (bei Daʿat Mikra, Alex Israel und Cogan).
   - Sandiger Boden: So Rav Nachman bar Jizchak im Talmud (Schabbat 54a). Man sinkt bis zu den Knöcheln ein, als wären die Füße gefesselt.
   - Zu reiche Leute: So Rav Huna an derselben Stelle. Die Bewohner waren mit Silber und Gold „gefesselt“ und wollten nicht arbeiten. Alex Israel sieht darin ein Bild für ganz Israel zu dieser Zeit: Wer im Überfluss lebt, macht sich auf dem Feld nicht mehr die Hände schmutzig.
-  - „Grenze“: So die Septuaginta. Sie dachte wohl an *gewul* (גְּבוּל).
+  - „Grenze“ (ὅριον): So die Septuaginta. Sie dachte wohl an *gewul* (גְּבוּל).
   - Einfach ein Ortsname: Eine Stadt Kabul gab es im Gebiet Aschers (Jos 19,27). Ein Dorf südöstlich von Akko heißt noch so (Cogan, Daʿat Mikra).
 - *Hat man das Kabul der Bibel gefunden?* Vielleicht. Dicht beim heutigen Dorf wurde in Chorvat Rosch Sajit eine Festung aus dem 10. bis 9. Jh. v. ausgegraben, phönizisch geprägt (Olam ha-Tanach). Kitchen hält diesen Ort für das Kabul Schlomos und Chirams.
 
@@ -203,7 +203,7 @@ Der Vers erklärt nebenbei, wie Geser zu Schlomos Reich kam.
 - *Opferte der König selbst?* Eher bezahlte er es: So Daʿat Mikra und Ralbag. „Er brachte dar“, *we-heela* (וְהֶעֱלָה), heißt dann „auf seine Kosten“. So hielten es später auch Chiskijahu (2 Chr 31,3) und der Fürst bei Jecheskel (Ez 45,17). Olam ha-Tanach denkt, dass Schlomo an den Festen selbst den Gottesdienst leitete.
 - *Welche Worte sind dunkel?* „Und er räucherte mit ihm, der vor dem Ewigen“, *we-hakter itto* (וְהַקְטֵיר אִתּוֹ). Womit?
   - Der goldene Altar: So Raschi und Radak (bei Cogan). Er stand „vor dem Ewigen“ im Haus, und auf ihm verbrannte man das Räucherwerk. Ähnlich das Targum.
-  - Alter hält den Satz für beschädigt. In der Septuaginta steht einfach: „und er räucherte vor dem Ewigen“.
+  - Alter hält den Satz für beschädigt. In der Septuaginta steht einfach: „und er räucherte vor dem Ewigen“ (ἐθυμία ἐνώπιον κυρίου).
 - *„Er hält das Haus in Ordnung“:* *We-schillam* (וְשִׁלַּם) heißt wörtlich „und er machte ganz“.
   - Alles war, wie es sein soll: So Daʿat Mikra. Wie bei der Frage: „Ist alles gut?“, *ha-schalom* (הֲשָׁלוֹם, 2 Kön 4,26). Daʿat Mikra hört auch den Namen Schlomo mit.
   - Er sorgte für alles, was man brauchte: So Ralbag und Olam ha-Tanach, etwa Öl und Brot.

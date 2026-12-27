@@ -50,7 +50,7 @@ Der Erzähler nimmt den Faden von 28,1 wieder auf, den er für die Geschichte vo
   - Die Quelle Harod am Fuß des Gilboa: Daʿat Mikra hält das für möglich, Olam ha-Tanach nennt es als eine von zwei Deutungen. Dort hatte Gidon seine Männer am Wasser geprüft (Ri 7,1). Dann passt es auch zu 28,4: Schaul lagert am und auf dem Gilboa.
   - Eine Quelle direkt unter der Stadt Jesreel: Viele denken an En el-Meta (bei Olam ha-Tanach). Daʿat Mikra zeigt ein Bild der Quelle bei Sarʿin.
   - Ein Ort mit dem Namen „Ajin“: Auch das erwägt Daʿat Mikra.
-  - Die Septuaginta schreibt hier „in Aendor“, also En-Dor. Dann hätte Israel an dem Ort gelagert, zu dem Schaul in der Nacht heimlich geht. Das passt schlecht zu 28,7–8.
+  - Die Septuaginta schreibt hier „in Aendor“ (ἐν Αενδωρ), also En-Dor. Dann hätte Israel an dem Ort gelagert, zu dem Schaul in der Nacht heimlich geht. Das passt schlecht zu 28,7–8.
 - *Und wenn alles im Süden lag?* Einige Forscher suchen Schunem, En-Dor, Jesreel und Gilboa in der Küstenebene und im Hügelland nahe bei Afek (Ch. Bar-Droma und ähnlich B. Z. Luria, bei Daʿat Mikra zu 28,4). Dann lägen die Orte dichter beisammen. Olam ha-Tanach bleibt mit den meisten bei der Jesreelebene im Norden.
 
 **2 Die Fürsten der Philister ziehen vorüber, nach Hunderten und nach Tausenden. David und seine Männer ziehen ganz hinten mit Achisch.**
@@ -66,7 +66,7 @@ Die Frage ist kurz und barsch, wie Soldaten reden: *ma ha-iwrim ha-elle* (מָה
   - Ja: So Daʿat Mikra, Olam ha-Tanach und Bazak. Achisch erzählt David nämlich, er missfalle den „Fürsten“ (V. 6–7). Der Erzähler wechselt nur den Ausdruck.
   - Nein: So Alter. Die einen regieren die fünf Städte, die anderen führen die Truppen. Es sind die Soldaten, die die Gefahr sehen. Auch das Targum übersetzt mit zwei verschiedenen Wörtern (bei Daʿat Mikra und Bazak).
 - *Klingt „Hebräer“ abfällig?* *Iwrim* (הָעִבְרִים) sagen in der Bibel meist Fremde zu den Israeliten (siehe zu 4,6). Für Bazak klingt es hier nach Verachtung. Olam ha-Tanach widerspricht: In 13,7 und 14,21 gebraucht der Erzähler das Wort selbst, ohne jemanden herabzusetzen. Es sei einfach ein seltener Name des Volkes, gewählt wegen des Wortspiels.
-- *Welches Wortspiel?* Eben noch „zogen“ die Truppen „vorüber“, *owrim* (עֹבְרִים, V. 2). Nun heißt es „Hebräer“, *iwrim* (הָעִבְרִים). Ohne Vokale sehen beide Wörter gleich aus (Bazak, Olam ha-Tanach, als Vermutung Daʿat Mikra). Die Septuaginta hat es hier wirklich anders gelesen. Dort fragen sie: „Wer sind diese, die da vorüberziehen?“
+- *Welches Wortspiel?* Eben noch „zogen“ die Truppen „vorüber“, *owrim* (עֹבְרִים, V. 2). Nun heißt es „Hebräer“, *iwrim* (הָעִבְרִים). Ohne Vokale sehen beide Wörter gleich aus (Bazak, Olam ha-Tanach, als Vermutung Daʿat Mikra). Die Septuaginta hat es hier wirklich anders gelesen. Dort fragen sie: „Wer sind diese, die da vorüberziehen (οἱ διαπορευόμενοι)?“
 - *Warum nennt Achisch ihn „Diener Schauls“?* *Ewed Schaul* (עֶבֶד שָׁאוּל) soll David empfehlen. Es bewirkt aber das Gegenteil.
   - Ein hoher Rang: „Diener“ eines Königs hieß ein Minister. Auf einem Siegel, das man in Megiddo fand, steht „Schemaʿ, Diener des Jerowam“. Mit „König von Israel“ zeigt Achisch, wie viel es politisch wert ist, dass so ein Mann übergelaufen ist (Daʿat Mikra).
   - Ein Seitenhieb: Auch das erwägt Daʿat Mikra. David sei eben zum Dienen geboren, erst bei Schaul und nun bei mir. So hatte Achisch schon früher gedacht: „Er wird für immer mein Diener sein“ (27,12).
@@ -75,7 +75,7 @@ Die Frage ist kurz und barsch, wie Soldaten reden: *ma ha-iwrim ha-elle* (מָה
   - Er übertreibt mit Absicht: So Alter. Je länger es klingt, desto treuer wirkt David.
   - Es kommt ihm so vor: So Radak, der nur mit vier Monaten rechnet. Achisch kenne David so gut, als wären es Jahre.
   - Er meint einfach „lange“: So Daʿat Mikra.
-  - Die Septuaginta ist genauer: „Er ist seit einiger Zeit bei uns, es ist das zweite Jahr.“ Das passt zu „einem Jahr und vier Monaten“. In 27,7 nennt sie selbst aber nur vier Monate.
+  - Die Septuaginta ist genauer: „Er ist seit einiger Zeit bei uns, es ist das zweite Jahr (δεύτερον ἔτος).“ Das passt zu „einem Jahr und vier Monaten“. In 27,7 nennt sie selbst aber nur vier Monate.
 - *Was heißt „seit er fiel“?* *Miom noflo* (מִיּוֹם נָפְלוֹ) steht im Hebräischen da.
   - Seit er überlief: So Daʿat Mikra, Bazak und Alter (dieser mit K. McCarter). Dem Propheten Jirmejahu wirft man vor: „Zu den Kasdäern läufst du über“, *nofel* (נֹפֵל, Jer 37,13). In 1 Chr 12,20 fürchten die Philister selbst, David werde zu Schaul „überlaufen“, *jippol* (יִפּוֹל).
   - Seit er sich niederließ: So Raschi und Radak (bei Bazak), nach Gen 25,18.
@@ -87,7 +87,7 @@ Die Offiziere sehen klarer als ihr König. David müsste nur mitten im Kampf die
 - *Was bedeutet hier „Satan“?* *Satan* (לְשָׂטָן) ist hier kein Name und kein böses Wesen. Das Wort heißt „Gegner“.
   - Einer, der sich in den Weg stellt: So sagt Schlomo, er habe keinen Gegner mehr, *en satan* (אֵין שָׂטָן, 1 Kön 5,18). Auch der Engel, der Bilam den Weg versperrt, steht da „als Gegner“, *le-satan* (לְשָׂטָן, Num 22,22; Daʿat Mikra).
   - Einer, der sich als Feind erhebt: So wie der Edomiter Hadad gegen Schlomo (1 Kön 11,14; Daʿat Mikra).
-  - Die Septuaginta schreibt: „damit er nicht gegen das Lager Ränke schmiedet“. Sie denkt also an Verrat von innen.
+  - Die Septuaginta schreibt: „damit er nicht gegen das Lager Ränke schmiedet“ (ἐπίβουλος). Sie denkt also an Verrat von innen.
 - *„Die Köpfe dieser Männer“, welcher Männer?* Sie meinen ihre eigenen. Etwas so Schlimmes wollten sie nicht von sich selbst sagen, darum reden sie wie von anderen: *be-rasche ha-anaschim ha-hem* (בְּרָאשֵׁי הָאֲנָשִׁים הָהֵם; Daʿat Mikra, Bazak, Alter). Genauso reden Datan und Awiram: „Willst du *diesen Männern* die Augen ausstechen?“ (Num 16,14). In der Chronik steht es offen: „Um den Preis unserer Köpfe“, *be-raschenu* (בְּרָאשֵׁינוּ, 1 Chr 12,20). Auch die Peschitta schreibt an unserer Stelle „mit unseren Köpfen“.
 - *Meinen sie wirklich die Köpfe?* Alter überlegt, ob sie sich noch in einem zweiten Punkt verhüllend ausdrücken. David hatte Schaul als Brautpreis die Vorhäute getöteter Philister gebracht (18,25–27). Vielleicht denken die Offiziere daran und nennen lieber einen anderen Körperteil. Nötig ist diese Deutung nicht.
 - *Wie reden sie von David?* Seinen Namen nennen sie zuerst nicht. Sie sagen „den Mann“, *ha-isch* (הָאִישׁ), und „der da“, *se* (זֶה).
@@ -149,13 +149,13 @@ Höher kann man niemanden loben. An der Entscheidung ändert es nichts.
 - *Warum erst, wenn es hell ist?* „Es wird euch hell, dann geht“, *we-or lachem wa-lechu* (וְאוֹר לָכֶם וָלֵכוּ).
   - Der Ehre wegen: So Daʿat Mikra. Sie sollen sich nicht im Dunkeln davonstehlen wie Leute, die etwas zu verbergen haben. Ähnlich werden Josefs Brüder entlassen: „Der Morgen wurde hell, *or* (אוֹר), und die Männer wurden fortgeschickt“ (Gen 44,3). „Am Morgen“, *ba-boker* (בַּבֹּקֶר), allein hätte nicht genügt, denn so kann auch die Zeit heißen, in der es noch dunkel ist (Rut 3,14).
   - Der Sicherheit wegen: So Ralbag. Sie sollen gleich beim ersten Licht gehen, damit ihnen von den Kriegern nichts geschieht.
-- *Fehlt da ein Wort?* Im Hebräischen heißt es „steh früh auf, und die Diener deines Herrn“. Ein „du“ muss man sich dazudenken (Daʿat Mikra). In der Septuaginta steht es: „du und die Diener deines Herrn“. Ihr folgt Alter.
-- *Was hat die Septuaginta noch?* Achisch sagt dort außerdem: „Geht an den Ort, den ich euch zugewiesen habe. Nimm dir kein böses Wort zu Herzen, denn du bist gut in meinen Augen.“ Dann spricht er zum zweiten Mal vom frühen Aufstehen. Im hebräischen Text stehen die beiden Aufforderungen direkt hintereinander. Im griechischen liegt Trost dazwischen, und Achisch wirkt noch freundlicher.
+- *Fehlt da ein Wort?* Im Hebräischen heißt es „steh früh auf, und die Diener deines Herrn“. Ein „du“ muss man sich dazudenken (Daʿat Mikra). In der Septuaginta steht es: „du und die Diener deines Herrn“ (σὺ καὶ οἱ παῖδες τοῦ κυρίου σου). Ihr folgt Alter.
+- *Was hat die Septuaginta noch?* Achisch sagt dort außerdem: „Geht an den Ort, den ich euch zugewiesen habe. Nimm dir kein böses Wort (λόγον λοιμόν) zu Herzen, denn du bist gut in meinen Augen.“ Dann spricht er zum zweiten Mal vom frühen Aufstehen. Im hebräischen Text stehen die beiden Aufforderungen direkt hintereinander. Im griechischen liegt Trost dazwischen, und Achisch wirkt noch freundlicher.
 
 **11 David steht früh auf, er und seine Männer, und am Morgen machen sie sich auf den Weg zurück ins Land der Philister. Die Philister aber ziehen hinauf nach Jesreel.**
 Ein Satz, zwei Richtungen. So oder ähnlich enden im Buch viele Begegnungen: Der eine geht hierhin, der andere dorthin.
 - *Warum zum dritten Mal „am Morgen“?* Weil David offen und erhobenen Hauptes geht, nicht wie ein Verjagter. Und weil für ihn ein neuer Tag beginnt (Daʿat Mikra). Bazak sieht es ebenso: Davids Plan ist gescheitert, aber das Kapitel endet hell.
-- *Wohin geht David?* Nach Ziklag am Rand des Philisterlands. Was ihn dort erwartet, weiß er noch nicht (30,1; Alter). Die Septuaginta sagt hier nicht „um zurückzukehren“, *la-schuw* (לָשׁוּב), sondern „um das Land der Philister zu bewachen“. Dann hätte er sogar einen Auftrag bekommen, solange das Heer fort war.
+- *Wohin geht David?* Nach Ziklag am Rand des Philisterlands. Was ihn dort erwartet, weiß er noch nicht (30,1; Alter). Die Septuaginta sagt hier nicht „um zurückzukehren“, *la-schuw* (לָשׁוּב), sondern „um das Land der Philister zu bewachen“ (φυλάσσειν τὴν γῆν τῶν ἀλλοφύλων). Dann hätte er sogar einen Auftrag bekommen, solange das Heer fort war.
 - *Ging er allein mit seinen Leuten zurück?* Nein, es wurden mehr. Als er mit den Philistern unterwegs war und auf dem Rückweg nach Ziklag schlossen sich ihm Anführer aus dem Stamm Menasche an. Sie halfen ihm dann gegen die Räuberschar (1 Chr 12,20–22).
 - *Warum ziehen die Philister so weit nach Norden?* In den früheren Kriegen Schauls versuchten sie, auf kürzeren Wegen ins Bergland zu kommen. Vor der Schlacht bei Michmas (Kap. 13–14) kamen sie wohl über Bet-Choron, im Krieg mit Goliat (Kap. 17) durch das Hügelland westlich von Jehuda (Daʿat Mikra, Einleitung). Olam ha-Tanach nennt mehrere mögliche Gründe für den neuen Weg (zu Kap. 31).
   - Die Wagen: In der flachen Jesreelebene war ihr schweres Heer überlegen. Schaul hatte nur Fußsoldaten. In den Bergen nützten Wagen wenig. Ähnlich sieht es Alter (zu 31,1).

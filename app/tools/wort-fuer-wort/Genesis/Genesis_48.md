@@ -84,7 +84,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“), die Peschitta ein Wegmaß („etwa eine Parasange“).
+- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“, ἱππόδρομον Χαβραθά), die Peschitta ein Wegmaß („etwa eine Parasange“).
 - **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“ (siehe unten). Buber-Rosenzweig hören gar keinen Namen: „aus der Flur“.
 
 **Für Fortgeschrittene**
@@ -96,7 +96,7 @@ Schlagworte: Übersetzungsfrage
 **Für Profis**
 
 - **„Paddan-Aram“ und „deine Mutter“**
-  - *Lesarten:* „Paddan“ allein (פדן) haben der hebräische Text und eine Rolle aus Qumran (4QGenᶠ). „Paddan-Aram“ (פדן ארם) sagen der Samaritaner, die Septuaginta und die Peschitta. Der Samaritaner und die Septuaginta nennen Rachel dazu „deine Mutter“ (אמך). Auch das fehlt in der Rolle.
+  - *Lesarten:* „Paddan“ allein (פדן) haben der hebräische Text und eine Rolle aus Qumran (4QGenᶠ). „Paddan-Aram“ (פדן ארם) sagen der Samaritaner, die Septuaginta (Μεσοποταμίας τῆς Συρίας) und die Peschitta. Der Samaritaner und die Septuaginta nennen Rachel dazu „deine Mutter“ (ἡ μήτηρ σου, אמך). Auch das fehlt in der Rolle.
   - *Wie kam es dazu?* Sonst heißt der Ort in der Genesis immer Paddan-Aram. Hamilton erklärt den Zusatz als Angleichung an diese Stellen.
   - *Urteil:* Hamilton hält beide Zusätze für unnötig. Auch Wenham übersetzt ohne sie.
 - **Eine Zeile verloren**
@@ -161,7 +161,7 @@ Schlagworte: Nur hier im Tanach · Rückbezug · Textvarianten
 - **„Ich hatte nicht gedacht“** (lo fillalti, לֹא פִלָּלְתִּי): Von פלל. Die Wurzel kennt man aus „beten“ (hitpallel). Hier heißt sie „annehmen, vermuten“ (HALOT). „Vermuten“ ist vielleicht sogar die Grundbedeutung.
 - **„Zu sehen“** (re'o, רְאֹה): Eine seltene Nebenform. Der gewöhnliche Infinitiv *re'ot* steht in Vers 10. „Dein Gesicht“ ist hier Objekt: „*dein Gesicht* zu sehen“ (Gesenius § 115b).
 - **Mit He geschrieben:** Die Masora merkt zu *re'o* an: „einmalig, mit He geschrieben“ (Berlin, Ms. or. quart. 9). Die ungewöhnliche Form ist also kein Versehen des Schreibers.
-- **Übersetzungen:** Nicht *erwartet* oder nicht für möglich gehalten: Hirsch, Buber-Rosenzweig („vermeint“), Alter, Wenham. Nicht *mein Verdienst*: Hamilton. Er versteht das Verb vom Recht her, als „Verantwortung tragen“: Jaakow rechnet sich das Wiedersehen nicht selbst an. Die Septuaginta sagt: Dein Gesicht wurde mir nicht *geraubt*.
+- **Übersetzungen:** Nicht *erwartet* oder nicht für möglich gehalten: Hirsch, Buber-Rosenzweig („vermeint“), Alter, Wenham. Nicht *mein Verdienst*: Hamilton. Er versteht das Verb vom Recht her, als „Verantwortung tragen“: Jaakow rechnet sich das Wiedersehen nicht selbst an. Die Septuaginta sagt: Dein Gesicht wurde mir nicht *geraubt* (ἐστερήθην).
 
 Schlagworte: Infinitiv · Seltene Formen
 
@@ -180,7 +180,7 @@ Schlagworte: Infinitiv · Seltene Formen
 **Für Profis**
 
 - **Josef oder seine Söhne?**
-  - *Lesarten:* „*Er* verneigte sich“ (וישתחו) hat der hebräische Text. „*Sie* verneigten sich“ (וישתחוו) haben der Samaritaner, die Septuaginta und die Peschitta. Die Septuaginta und die Peschitta sagen dazu „vor *ihm*“, also vor Jaakow.
+  - *Lesarten:* „*Er* verneigte sich“ (וישתחו) hat der hebräische Text. „*Sie* verneigten sich“ (προσεκύνησαν, וישתחוו) haben der Samaritaner, die Septuaginta und die Peschitta. Die Septuaginta und die Peschitta sagen dazu „vor *ihm*“ (αὐτῷ), also vor Jaakow.
   - *Wie kam es dazu?* Der Unterschied ist ein einziges Waw am Ende. Zwei gleiche Buchstaben nebeneinander konnte man leicht einfach oder doppelt schreiben.
   - *Urteil:* Hamilton und Wenham bleiben beim hebräischen Text. Die Wendung „mit seinem Gesicht zur Erde“ muss man nach Wenham nicht ändern, denn sie kommt auch in Numeri 22,31 vor. Für Mathews passt gerade Josef: Früher hatte er geträumt, dass die Familie sich vor ihm verneigt (37,10).
 
@@ -208,7 +208,7 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„Er kreuzte seine Hände“** (sikkel, שִׂכֵּל): In diesem Sinn nur hier. Raschi zur Stelle leitet es von שׂכל, „klug sein“, ab: Er lenkte seine Hände mit Einsicht. **Davon hängt ab, ob das Wort die Bewegung beschreibt oder die Absicht dahinter.**
-- **Übersetzungen:** „Kreuzen“: Septuaginta, Buber-Rosenzweig („querte“), Alter, Wenham, Hamilton, HALOT. „Mit Bedacht“: Targum Onkelos, Hirsch. Hamilton verweist auf ein arabisches Wort für das Zusammenbinden der Beine eines Tieres und für das Flechten von Haaren.
+- **Übersetzungen:** „Kreuzen“ (ἐναλλάξ): Septuaginta, Buber-Rosenzweig („querte“), Alter, Wenham, Hamilton, HALOT. „Mit Bedacht“: Targum Onkelos, Hirsch. Hamilton verweist auf ein arabisches Wort für das Zusammenbinden der Beine eines Tieres und für das Flechten von Haaren.
 - **„Denn“ oder „obwohl“?** (ki, כִּי): „*Denn* Menasche war der Erstgeborene“ begründet, warum er die Hände kreuzen musste. „*Obwohl*“ betont den Gegensatz.
 
 Schlagworte: Nur hier im Tanach · Übersetzungsfrage
@@ -230,7 +230,7 @@ Schlagworte: Nur hier im Tanach · Übersetzungsfrage
 **Für Profis**
 
 - **„Josef“ oder „sie“?**
-  - *Lesarten:* „Er segnete den Josef“ (את יוסף) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt „er segnete *sie*“ (Alter nennt dafür auch die Peschitta und die Vulgata).
+  - *Lesarten:* „Er segnete den Josef“ (את יוסף) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt „er segnete *sie*“ (ηὐλόγησεν αὐτούς) (Alter nennt dafür auch die Peschitta und die Vulgata).
   - *Wie kam es dazu?* Gleich danach heißt es „er segne die Knaben“. Dazu passt „sie“ besser. Entweder stand es so in der Vorlage, oder jemand hat den Sprung geglättet.
   - *Urteil:* Alter und Hamilton ziehen „sie“ vor, weil Vers 16 von den Knaben spricht. Mathews hält „Josef“ für ursprünglich: Die Söhne werden gesegnet, weil sie *seine* Söhne sind. Wenham liest daraus, dass beide denselben Segen bekommen.
 
@@ -315,7 +315,7 @@ Schlagworte: Gegensatz · Vergleich
 **Für Profis**
 
 - **Wird Jisrael segnen oder gesegnet werden?**
-  - *Lesarten:* „Mit *dir* wird Jisrael *segnen*“ (בך יברך) hat der hebräische Text. Die Septuaginta sagt: „In *euch* wird Jisrael *gesegnet werden*“.
+  - *Lesarten:* „Mit *dir* wird Jisrael *segnen*“ (בך יברך) hat der hebräische Text. Die Septuaginta sagt: „In *euch* wird Jisrael *gesegnet werden*“ (ἐν ὑμῖν εὐλογηθήσεται).
   - *Wie kam es dazu?* „Er segnet“ (jewarech) und „er wird gesegnet“ haben dieselben Buchstaben, nur andere Vokale. „Euch“ statt „dir“ passt zu den zwei Knaben.
   - *Urteil:* Hamilton und Wenham bleiben beim hebräischen Text. „Dir“ meint nach Hamilton jeden der beiden einzeln. **Es geht darum, ob die Namen eine Segensformel werden oder ob ganz Jisrael durch die beiden Segen bekommt.**
 
@@ -349,7 +349,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 - **Übersetzungen:** „Ein Anteil mehr“: NRSV, NJPS. „Ein Bergrücken“: Hamilton, NIV, REB. Die *Stadt* Schechem: NAB. Beides zugleich: die NJB mit „*ein* Schechem“ und Buber-Rosenzweig mit „schulterhoch, ein Teil“. Kein Ort, sondern „mit *einem* festen Entschluss“: Alter, nach Zefanja 3,9. „Die Würde des … *einen*“ über den Brüdern: Hirsch.
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.
-- **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“. Die Peschitta versteht „einen Teil mehr“.
+- **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“ (Σίκιμα). Die Peschitta versteht „einen Teil mehr“.
 - **„Genommen habe“ oder „nehmen muss“?** (lakachti, לָקַחְתִּי): Perfekt. Die meisten hören einen früheren Kampf. Buber-Rosenzweig denken an die Zukunft: „was ich dem Amoriter abnehmen *muß*“.
 
 Schlagworte: Wortspiel · Übersetzungsfrage

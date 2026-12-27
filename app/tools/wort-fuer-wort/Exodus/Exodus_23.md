@@ -90,7 +90,7 @@ Schlagworte: Wortherkunft · Recht
 
 - **„Wort“ oder „Sache“?** (dewar, דְּבַר) *Dawar* heißt beides. Raschbam denkt an einen Prozess: Riecht er nach Betrug, dann richte nicht mit.
 - **Übersetzungen:** „Ausspruch“, „Urtheil“, „Wort“: Zunz-Bibel, Philippson, Hirsch. „Sache“: Mendelssohn, Goldschmidt, Buber-Rosenzweig.
-- **„Ich spreche den Schuldigen nicht gerecht“** (lo azdik rascha, לֹא־אַצְדִּיק רָשָׁע): Hifil von „gerecht sein“, aber nicht „gerecht machen“, sondern „für gerecht erklären“ (Waltke S. 439). Die Septuaginta las wohl „*du* sollst nicht“. Dann ist es ein weiteres Verbot. Im hebräischen Text ist es eine Begründung: Gott selbst wird richten.
+- **„Ich spreche den Schuldigen nicht gerecht“** (lo azdik rascha, לֹא־אַצְדִּיק רָשָׁע): Hifil von „gerecht sein“, aber nicht „gerecht machen“, sondern „für gerecht erklären“ (Waltke S. 439). Die Septuaginta las wohl „*du* sollst nicht“ (οὐ δικαιώσεις). Dann ist es ein weiteres Verbot. Im hebräischen Text ist es eine Begründung: Gott selbst wird richten.
 
 Schlagworte: Recht · Textvarianten
 
@@ -267,7 +267,7 @@ Schlagworte: Übersetzungsfrage
 
 - **„Engel“ oder „Bote“?** (mal'ach, מַלְאָךְ) Das Wort nennt nur eine Aufgabe: „der Gesandte“. Ob ein Mensch oder ein himmlisches Wesen gemeint ist, zeigt erst der Zusammenhang. Raschbam verweist auf Josua 5,14. Dort stellt sich der „Fürst des Heeres des EWIGEN“ vor. Der samaritanische Text sagt „*meinen* Boten“, wie der hebräische in Vers 23.
 - **Übersetzungen:** „Engel“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Bote“: Hirsch, Buber-Rosenzweig.
-- **„Der Ort, den ich bereitet habe“** (ha-makom, הַמָּקוֹם): Raschi: das Land, das Gott ihnen bestimmt hat. Septuaginta und Peschitta schreiben „das Land“. Raschi nennt daneben einen Midrasch, der an den Ort des Heiligtums denkt.
+- **„Der Ort, den ich bereitet habe“** (ha-makom, הַמָּקוֹם): Raschi: das Land, das Gott ihnen bestimmt hat. Septuaginta und Peschitta schreiben „das Land“ (τὴν γῆν). Raschi nennt daneben einen Midrasch, der an den Ort des Heiligtums denkt.
 
 Schlagworte: Engel · Übersetzungsfrage
 
@@ -309,7 +309,7 @@ Schlagworte: Wortspiel · Klang
 
 - **„Wenn“ oder „denn“?** (ki, כִּי) Als „wenn“ macht *ki* diesen Vers zum Vordersatz. Der Hauptsatz folgt erst in Vers 24: „… dann sollst du dich nicht niederwerfen“. Raschbam versteht „denn“, also eine Begründung von Vers 22.
 - **Übersetzungen:** „Wenn“: Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Denn“: Philippson.
-- **Sechs Völker:** Dieselben sechs stehen in 3,8 in anderer Reihe. Der samaritanische Text und die Septuaginta ergänzen den Girgaschi. Dann sind es sieben, wie in Deuteronomium 7,1.
+- **Sechs Völker:** Dieselben sechs stehen in 3,8 in anderer Reihe. Der samaritanische Text und die Septuaginta ergänzen den Girgaschi (Γεργεσαῖον). Dann sind es sieben, wie in Deuteronomium 7,1.
 
 Schlagworte: Völkernamen · Satzbau
 
@@ -335,7 +335,7 @@ Schlagworte: Schreibung · Schwierige Form
 
 **Für Fortgeschrittene**
 
-- **Wer spricht?** „*Er* segnet“ (u-werach, וּבֵרַךְ), dann „*ich* entferne“ (wa-hasiroti, וַהֲסִרֹתִי). Mitten im Vers geht die Rede *über* Gott in seine eigene Rede über. Die Septuaginta hat von Anfang an „ich werde segnen“. Auch die Angeredeten wechseln: „*ihr* sollt dienen“, dann „*dein* Brot“. Die Aufgabe hat das Volk, den Segen spürt der Einzelne.
+- **Wer spricht?** „*Er* segnet“ (u-werach, וּבֵרַךְ), dann „*ich* entferne“ (wa-hasiroti, וַהֲסִרֹתִי). Mitten im Vers geht die Rede *über* Gott in seine eigene Rede über. Die Septuaginta hat von Anfang an „ich werde segnen“ (εὐλογήσω). Auch die Angeredeten wechseln: „*ihr* sollt dienen“, dann „*dein* Brot“. Die Aufgabe hat das Volk, den Segen spürt der Einzelne.
 
 Schlagworte: Wechsel der Person
 
@@ -407,7 +407,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Vier Richtungen:** Raschbam verteilt sie: Schilfmeer im Osten, Meer der Philister, also das Mittelmeer, im Westen, Wüste im Süden, Strom im Norden.
-- **„Du vertreibst sie“** (we-geraschtamo, וְגֵרַשְׁתָּמוֹ): Die Endung *-mo* für „sie“ ist alt und dichterisch. So steht sie im Lied am Meer in 15,17. Der samaritanische Text hat die gewöhnliche Form. Die Septuaginta liest wohl „und *ich* vertreibe sie“, wie in den Versen davor.
+- **„Du vertreibst sie“** (we-geraschtamo, וְגֵרַשְׁתָּמוֹ): Die Endung *-mo* für „sie“ ist alt und dichterisch. So steht sie im Lied am Meer in 15,17. Der samaritanische Text hat die gewöhnliche Form. Die Septuaginta liest wohl „und *ich* vertreibe sie“ (καὶ ἐκβαλῶ αὐτούς), wie in den Versen davor.
 
 Schlagworte: Grenzen · Alte Formen
 

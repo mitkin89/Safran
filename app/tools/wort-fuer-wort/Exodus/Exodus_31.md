@@ -105,7 +105,7 @@ Schlagworte: Stiftszelt
 **Für Fortgeschrittene**
 
 - **„Die Serad-Kleider“** (bigde ha-serad, בִּגְדֵי הַשְּׂרָד): Der Ausdruck steht viermal, nur in Exodus, und seine Bedeutung ist unsicher. Erste Deutung: *Hüllen* für die Geräte auf der Wanderung. Raschi zur Stelle vergleicht ein aramäisches Wort für „Netzgewebe“ und verweist auf die farbigen Tücher in Numeri 4. Nach 39,1 bestehen sie nur aus gefärbter Wolle. Bei den Priesterkleidern kommt immer Leinen dazu. Raschbam denkt ebenso an Hüllen. Zweite Deutung: *Kleider für den Dienst*, von שרת, „dienen“. Dafür spricht der Zusatz in 35,19 „um im Heiligtum zu dienen“. Das aramäische Wort bezeichnet auch ein Sieb. HALOT erwägt daher „gewebte“ oder „bestickte“ Kleider. **Davon hängt ab, ob Geräte oder Menschen diese Stoffe tragen.**
-- **Übersetzungen:** Hüllen: Mendelssohn („zum Einpacken“), Philippson, Buber-Rosenzweig („Schongewänder“). Dienst: Targum Onkelos, Zunz-Bibel („Amtskleider“), ebenso Septuaginta und Peschitta. „Gewänder der Auszeichnung“: Hirsch. „Umhängekleider“: Goldschmidt.
+- **Übersetzungen:** Hüllen: Mendelssohn („zum Einpacken“), Philippson, Buber-Rosenzweig („Schongewänder“). Dienst: Targum Onkelos, Zunz-Bibel („Amtskleider“), ebenso Septuaginta (λειτουργικάς) und Peschitta. „Gewänder der Auszeichnung“: Hirsch. „Umhängekleider“: Goldschmidt.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 

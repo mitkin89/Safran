@@ -102,7 +102,7 @@ Das ist der Wendepunkt. Vier Menschen, die niemand haben wollte, denken an alle.
 - *Einer oder viele?* Sie rufen „den Torwächter“, *schoer* (שֹׁעֵר), und berichten „ihnen“, *lahem* (לָהֶם).
   - Es war eine ganze Wache: So Radak. Man rief einen, und alle liefen zusammen.
   - Es war ein hoher Beamter: So Olam ha-Tanach. In Mesopotamien war der Aufseher des Tores für Ordnung, Handel und die Kontrolle aller Reisenden zuständig. Nur so jemand konnte mitten in der Nacht den Palast wecken.
-  - Die Septuaginta liest das Wort als „Tor“: Sie riefen zum Tor hin.
+  - Die Septuaginta liest das Wort als „Tor“ (πύλην): Sie riefen zum Tor hin.
 - *Eine Kette:* „Melden“ steht jetzt in jedem Vers. Die vier wollen es melden, *we-naggida* (וְנַגִּידָה, V. 9), sie melden es, *wa-jaggidu* (וַיַּגִּידוּ, V. 10), und die Wächter melden es weiter, *wa-jaggidu* (וַיַּגִּידוּ, V. 11). Die gute Nachricht wandert von ganz außen nach ganz innen (McKenzie).
 
 **12 Der König steht in der Nacht auf und sagt zu seinen Dienern: „Ich will euch sagen, was die Aramäer mit uns vorhaben. Sie wissen, dass wir hungern. Darum haben sie das Lager verlassen und sich auf dem Feld versteckt. Sie denken: Wenn sie aus der Stadt kommen, fangen wir sie lebendig und dringen in die Stadt ein.“**
@@ -125,7 +125,7 @@ Wieder hat ein Diener den besten Gedanken (vgl. 5,13; 6,12).
 - *Warum nur zwei?* *Schne rechew susim* (שְׁנֵי רֶכֶב סוּסִים) heißt wörtlich „zwei Wagen Pferde“.
   - Man wollte nicht mehr aufs Spiel setzen, als nötig war: So Ralbag.
   - Man nahm die besten: So Radak. Von den fünf Tieren taugten nur noch zwei.
-  - Zwei Reiter: So versteht es die Septuaginta. Kundschafter kommen auf Pferden schneller voran als mit Wagen (Cogan/Tadmor).
+  - Zwei Reiter (δύο ἐπιβάτας ἵππων): So versteht es die Septuaginta. Kundschafter kommen auf Pferden schneller voran als mit Wagen (Cogan/Tadmor).
 - *Eine Spur aus Kleidern:* So weit sind sie gerannt, vom Bergland hinunter bis an den Fluss. In der Hast, *be-chofsam* (בְּחָפְזָם), warfen sie auch das weg, was sie noch hatten retten wollen (Daʿat Mikra). Jetzt ist alles bewiesen.
 
 **16 Das Volk zieht hinaus und plündert das Lager Arams. Da kostet ein Sea feines Mehl einen Schekel, und zwei Sea Gerste kosten einen Schekel, nach dem Wort des Ewigen.**

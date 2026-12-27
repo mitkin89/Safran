@@ -28,7 +28,7 @@ Nur männliche Priester dürfen davon essen, ungesäuert, im Heiligtum und in re
 - *Wurde sie früher ganz verbrannt?* Hoffmann hält es für wahrscheinlich, dass es vor dem Bau des Zeltes so war. Er schließt es aus der Sprache: Der Anteil „von den Feueropfern des Ewigen“ (מֵאִשֵּׁי יְהוָה) heißt nur bei Speise- und Friedensopfer so, nie bei Sünd- und Schuldopfer. Wo ein Priester ihn nicht essen soll, nämlich bei seiner eigenen Mincha, geht er wieder ganz ins Feuer (6,16). Auch Milgrom nimmt einen solchen älteren Brauch an und verweist auf Gidon und Manoach (Ri 6,19–21; 13,19–20).
 
 **4 Im Ofen Gebackenes besteht aus Kuchen, die mit Öl vermengt sind, oder aus dünnen Fladen, die mit Öl bestrichen werden, beides ungesäuert.**
-Der Ofen war ein oben offenes Tongefäß, wie es wohl jede Familie besaß (Milgrom); den Teig klebte man an die Innenwand (Hoffmann). Im Tempel stand nach der Überlieferung ein Ofen aus Metall (Daʿat Mikra). Das Mehl der Kuchen wird vor dem Backen mit Öl gemischt, die Fladen werden danach bestrichen (Hoffmann, Daʿat Mikra), nach der Mischna nur in Form des griechischen Buchstabens Chi. Das „du“ spricht hier jeden persönlich an (Daʿat Mikra).
+Der Ofen war ein oben offenes Tongefäß, wie es wohl jede Familie besaß (Milgrom); den Teig klebte man an die Innenwand (Hoffmann). Im Tempel stand nach der Überlieferung ein Ofen aus Metall (Daʿat Mikra). Das Mehl der Kuchen wird vor dem Backen mit Öl gemischt, die Fladen werden danach bestrichen (Hoffmann, Daʿat Mikra), nach der Mischna nur in Form des griechischen Buchstabens Chi (Χ). Das „du“ spricht hier jeden persönlich an (Daʿat Mikra).
 - *Was heißt challa (חַלָּה)?* Hoffmann und Daʿat Mikra denken an „kreisen“, also an runde Kuchen, andere an durchstochene (bei Milgrom). Dicke und dünne Brote unterschieden schon Sumerer und Hethiter (Milgrom).
 - *Was verrät das Wort über das Alter?* Außerhalb der Priestergesetze kommt *challa* (חַלָּה) als Brotkuchen nur 2 Sam 6,19 vor. Wo die Chronik diesen Vers wiedergibt, ersetzt sie es durch *kikkar* (כִּכָּר, 1 Chr 16,3). In diesem Sinn war es also offenbar nicht mehr gebräuchlich; Milgrom sieht darin ein Zeichen für das Alter des Gesetzes.
 - *Darf man beide Arten mischen?* Rabbi Schimon erlaubt es (Hoffmann, Daʿat Mikra); die geltende Lehre verbietet es (Daʿat Mikra).
@@ -45,7 +45,7 @@ Die *marcheschet* (מַרְחֶשֶׁת) ist tief. Das zeigt auch 7,9: Dort lieg
 
 **8 Der Opfernde übergibt das Speiseopfer dem Priester, und dieser bringt es an den Altar.**
 Gemeint ist die südwestliche Ecke (Hoffmann, Daʿat Mikra). Das ganze Opfer kommt dorthin, obwohl nur ein Teil verbrannt wird: Alles gehört Gott (Milgrom).
-- *Wer „macht“ das Opfer?* Der überlieferte Text sagt etwa „das aus diesen gemacht wird“ (יֵעָשֶׂה); Hoffmann versteht das unpersönlich. Luzzatto erwägt die Aussprache „der es macht“ (יַעֲשֶׂה), also der Opfernde. So liest die Septuaginta; Milgrom hält es für möglich, dass sie nur glättet.
+- *Wer „macht“ das Opfer?* Der überlieferte Text sagt etwa „das aus diesen gemacht wird“ (יֵעָשֶׂה); Hoffmann versteht das unpersönlich. Luzzatto erwägt die Aussprache „der es macht“ (יַעֲשֶׂה), also der Opfernde. So liest die Septuaginta (ποιῇ); Milgrom hält es für möglich, dass sie nur glättet.
 
 **9–10 Der Priester hebt den Teil für den Altar ab und verbrennt ihn; der Rest gehört den Priestern.**
 Das gilt für alle gebackenen Arten. Auch dieses schlichte Opfer heißt „angenehmer Duft“ (רֵיחַ נִיחֹחַ): Ob viel oder wenig, es zählt das auf Gott gerichtete Herz (Milgrom, nach der Mischna).

@@ -25,7 +25,7 @@ Schlagworte: Namen · Toledot
 **Für Profis**
 
 - **War Ana Ziwons Tochter oder Sohn?**
-  - *Lesarten:* „Tochter Ziwons“ (בת) haben der hebräische Text, Targum Onkelos und die Vulgata. „*Sohn* Ziwons“ (בן) haben der Samaritaner, die Septuaginta und die Peschitta. Dasselbe wiederholt sich in Vers 14.
+  - *Lesarten:* „Tochter Ziwons“ (בת) haben der hebräische Text, Targum Onkelos und die Vulgata. „*Sohn* Ziwons“ (υἱοῦ Σεβεγών, בן) haben der Samaritaner, die Septuaginta und die Peschitta. Dasselbe wiederholt sich in Vers 14.
   - *Wie kam es dazu?* Nur ein Buchstabe ist anders, Taw oder Nun. In Vers 24 ist Ana ein Mann und Ziwons Sohn. Dazu passt „Sohn“ glatt. „Tochter“ steht direkt davor schon einmal.
   - *Urteil:* Hamilton und Alter lesen „Sohn“, weil Ana ein Mann ist. Wenham behält „Tochter“. Das Wort meine hier die Enkelin, also Oholiwama selbst.
 
@@ -44,7 +44,7 @@ Schlagworte: Textvarianten · Namen
 **Für Profis**
 
 - **Basmat oder Machalat?**
-  - *Lesarten:* *Basmat* (בשמת) haben der hebräische Text, die Septuaginta, die Peschitta und Targum Onkelos. Der Samaritaner schreibt *Machalat* (מחלת), hier und in den Versen 4, 10, 13 und 17.
+  - *Lesarten:* *Basmat* (Βασεμμάθ, בשמת) haben der hebräische Text, die Septuaginta, die Peschitta und Targum Onkelos. Der Samaritaner schreibt *Machalat* (מחלת), hier und in den Versen 4, 10, 13 und 17.
   - *Wie kam es dazu?* In 28,9 heißt die Tochter Jischmaels Machalat. Wer beide Stellen kennt, stolpert hier.
   - *Urteil:* Für Wenham ist die samaritanische Lesart eine Angleichung an 28,9. Er bleibt bei Basmat.
 
@@ -88,7 +88,7 @@ Schlagworte: Ketiv und Kere
 **Für Profis**
 
 - **Wohin ging Esaw?**
-  - *Lesarten:* „In ein Land“ (אל ארץ) haben der hebräische Text und ein Stück aus der Wüste Juda (Sdeir). „*Aus dem* Land Kenaan“ (מארץ כנען) haben der Samaritaner und die Septuaginta. „In das Land Seir“ hat die Peschitta.
+  - *Lesarten:* „In ein Land“ (אל ארץ) haben der hebräische Text und ein Stück aus der Wüste Juda (Sdeir). „*Aus dem* Land Kenaan“ (ἐκ γῆς Χαναάν, מארץ כנען) haben der Samaritaner und die Septuaginta. „In das Land Seir“ hat die Peschitta.
   - *Wie kam es dazu?* Im hebräischen Text scheint etwas zu fehlen. Jeder Zeuge füllt die Lücke anders.
   - *Urteil:* Wenham hält „in das Land Seir“ und „in ein anderes Land“ für Glättungen. „Aus dem Land Kenaan“ könne auch eine sein. Doch diese Lesart sei so alt, dass viel für sie spricht. Hamilton sieht in allen nur Versuche, einen lückenhaften Text zu füllen.
 
@@ -211,7 +211,7 @@ Schlagworte: Titel
 **Für Profis**
 
 - **Gehört Korach in diese Liste?**
-  - *Lesarten:* „Stammhaupt Korach“ (אלוף קרח) steht im hebräischen Text, in der Septuaginta, in der Peschitta und bei Onkelos. Auch in einem Stück aus der Wüste Juda (Sdeir) ist der Name erhalten. Beim Samaritaner fehlt er.
+  - *Lesarten:* „Stammhaupt Korach“ (ἡγεμὼν Κορέ, אלוף קרח) steht im hebräischen Text, in der Septuaginta, in der Peschitta und bei Onkelos. Auch in einem Stück aus der Wüste Juda (Sdeir) ist der Name erhalten. Beim Samaritaner fehlt er.
   - *Wie kam es dazu?* Entweder rutschte der Name aus Vers 18 hierher. Oder der Samaritaner ließ ihn weg, vielleicht weil Korach in Vers 11 nicht unter den Söhnen des Elifas steht.
   - *Urteil:* Wenham rechnet mit einem Schreibfehler oder mit einer Randbemerkung: Korach aus Vers 18 zähle eigentlich zu Elifas. Hamilton hält beide Stellen für richtig. Ein Teil der Sippe Korach habe sich später Elifas angeschlossen.
 
@@ -295,7 +295,7 @@ Schlagworte: Namen · Textvarianten
 **Für Profis**
 
 - **Maultiere, Wasser oder Riesen?**
-  - *Lesarten:* „Die *Jemim*“ (הימם) hat der hebräische Text. Der Samaritaner hat „die *Emim*“ (האימים), das Volk aus Deuteronomium 2,10. Dazu passen die „Riesen“ bei Onkelos. Die Peschitta übersetzt „Wasser“ (המים). Die Septuaginta kannte das Wort nicht und schrieb es nur ab: *Jamin*.
+  - *Lesarten:* „Die *Jemim*“ (הימם) hat der hebräische Text. Der Samaritaner hat „die *Emim*“ (האימים), das Volk aus Deuteronomium 2,10. Dazu passen die „Riesen“ bei Onkelos. Die Peschitta übersetzt „Wasser“ (המים). Die Septuaginta kannte das Wort nicht und schrieb es nur ab: *Jamin* (Ἰαμίν).
   - *Wie kam es dazu?* „Die Jemim“ und „das Wasser“ haben dieselben Buchstaben. Nur Jod und Mem haben den Platz getauscht.
   - *Urteil:* Alter folgt E. A. Speiser und liest „Wasser“. Eine Quelle in der Wüste zu finden, war der Erinnerung wert. Wenham hält die Vertauschung für möglich. Hamilton nennt die beste Übersetzung weiterhin unsicher.
 
@@ -316,7 +316,7 @@ Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 **Für Profis**
 
 - **Dischan oder Dischon?**
-  - *Lesarten:* *Dischan* (דישן) haben der hebräische Text und Targum Onkelos. *Dischon* (דישון) haben der Samaritaner, die Septuaginta, die Peschitta und 1 Chronik 1,41.
+  - *Lesarten:* *Dischan* (דישן) haben der hebräische Text und Targum Onkelos. *Dischon* (Δησών, דישון) haben der Samaritaner, die Septuaginta, die Peschitta und 1 Chronik 1,41.
   - *Wie kam es dazu?* Beide Namen klingen fast gleich, und zwei Verse später steht wirklich *Dischan*. Auch der erste Sohn schwankt: *Chemdan* heißt in 1 Chronik 1,41 und in der Peschitta *Chamran*. Dalet und Resch sehen einander ähnlich.
   - *Urteil:* Hamilton nennt „Dischan“ hier einen Fehler. Auch Wenham und Alter übersetzen „Dischon“, ebenso Buber-Rosenzweig. Hirsch bleibt bei „Dischan“.
 
@@ -360,7 +360,7 @@ Schlagworte: Namen
 
 - **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
 - **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. Raschbam und Ibn Esra denken an Mosche als den König und vergleichen Deuteronomium 33,5. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
-- **Übersetzungen:** Ein König *über* Jisrael: Hirsch, Alter. Alter begründet es mit dem *le-*; für „aus“ stünde *min*. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“), ähnlich Hamilton in einer Anmerkung: „ein König *der* Israeliten herrschte (über Edom)“. Ein König *in* Jisrael: Septuaginta.
+- **Übersetzungen:** Ein König *über* Jisrael: Hirsch, Alter. Alter begründet es mit dem *le-*; für „aus“ stünde *min*. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“), ähnlich Hamilton in einer Anmerkung: „ein König *der* Israeliten herrschte (über Edom)“. Ein König *in* Jisrael (ἐν Ἰσραήλ): Septuaginta.
 
 Schlagworte: Übersetzungsfrage · Infinitiv
 
@@ -377,7 +377,7 @@ Schlagworte: Übersetzungsfrage · Infinitiv
 **Für Profis**
 
 - **Bela oder Balak?**
-  - *Lesarten:* *Bela* (בלע) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. Die Septuaginta sagt *Balak*.
+  - *Lesarten:* *Bela* (בלע) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. Die Septuaginta sagt *Balak* (Βαλάκ).
   - *Wie kam es dazu?* Der Vater heißt Beor, genau wie der Vater Bileams in Numeri 22,5. Dort steht neben Bileam der König Balak.
   - *Urteil:* Hamilton hält „Balak“ für einen Irrtum. Die Septuaginta gibt den Buchstaben Ajin in der Genesis nie mit *k* wieder. Der Name kam also nicht aus dem hebräischen Text, sondern aus der Bileam-Geschichte. Ähnlich urteilt Mathews.
 
@@ -454,11 +454,11 @@ Schlagworte: Namen
 **Für Profis**
 
 - **Hadar oder Hadad?**
-  - *Lesarten:* *Hadar* (הדר) haben der hebräische Text und Targum Onkelos. *Hadad* (הדד) haben der Samaritaner, die Peschitta und 1 Chronik 1,50. Die Septuaginta schreibt *Arad*.
+  - *Lesarten:* *Hadar* (הדר) haben der hebräische Text und Targum Onkelos. *Hadad* (הדד) haben der Samaritaner, die Peschitta und 1 Chronik 1,50. Die Septuaginta schreibt *Arad* (Ἀράδ).
   - *Wie kam es dazu?* Resch und Dalet sehen einander sehr ähnlich.
   - *Urteil:* Hamilton, Wenham und Alter lesen *Hadad*. Der Name ist gut bezeugt. Luzzatto entscheidet umgekehrt: Hadar sei echt, und man habe den bekannteren Namen eingesetzt.
 - **Matred, „Tochter“ oder „Sohn“ Me-Sahaws?**
-  - *Lesarten:* „Tochter“ (בת) haben der hebräische Text, der Samaritaner und Targum Onkelos. „Sohn“ (בן) haben die Septuaginta und die Peschitta.
+  - *Lesarten:* „Tochter“ (בת) haben der hebräische Text, der Samaritaner und Targum Onkelos. „Sohn“ (υἱοῦ, בן) haben die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Mathews vermutet: Zwei Frauen hintereinander in einem Stammbaum waren ungewöhnlich. Darum machte der Übersetzer aus der zweiten einen Mann.
   - *Urteil:* Umstritten. Hamilton liest „Sohn“, wie in Vers 2. Wenham, Alter und Mathews bleiben bei der „Tochter“.
 

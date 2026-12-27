@@ -33,7 +33,7 @@ Nach langer Belagerung fällt Jerusalem. König Zidkijahu wird gefangen (V. 1–
 - *Neunter oder siebzehnter Tammus?* Heute fastet man am 17. Nach dem Talmud fiel die Mauer beim ersten Mal am 9. und beim zweiten Mal, gegen die Römer, am 17. (Taanit 28b). Der Fasttag erinnert seitdem an den späteren Tag (Daʿat Mikra).
 
 **4 Da wird die Stadt aufgebrochen. Alle Krieger fliehen in der Nacht durch das Tor zwischen den beiden Mauern, das am Garten des Königs liegt, während die Chaldäer rings um die Stadt lagern. Und er geht in Richtung der Araba.**
-- *Wo ist das Verb?* Im Hebräischen steht nur: „und alle Krieger in der Nacht, durch das Tor“. Dass sie flohen, muss man ergänzen. Jer 39,4 und 52,7 sagen es ausdrücklich, ebenso die Septuaginta und die syrische Übersetzung.
+- *Wo ist das Verb?* Im Hebräischen steht nur: „und alle Krieger in der Nacht, durch das Tor“. Dass sie flohen, muss man ergänzen. Jer 39,4 und 52,7 sagen es ausdrücklich, ebenso die Septuaginta (ἐξῆλθον) und die syrische Übersetzung.
 - *Wer ist „er“?* Der König. Der Text nennt ihn an dieser Stelle nicht einmal.
 - *Wo brach die Mauer?* Wahrscheinlich im Norden. Dort ist das Gelände flach, und dort fand man Pfeilspitzen der Angreifer (Olam ha-Tanach). Der König floh am anderen Ende hinaus, im Südosten, wo beim Siloahteich der Königsgarten lag (Neh 3,15; Daʿat Mikra).
 - *Ein Name aus Jer 39 auf einer Tontafel:* Nach dem Durchbruch setzten sich babylonische Offiziere ins „Mitteltor“. Einer heißt in Jer 39,3 *Sar-Sechim* (שַׂר־סְכִים), davor steht Nebo. Man liest heute meist beides zusammen: Nebo-Sarsechim, Oberster der Eunuchen. Auf einer Tafel im Britischen Museum aus dem Jahr 595 v. schickt ein Mann mit genau diesem Titel und dem Namen Nabu-scharrussu-ukin Gold an den Marduktempel in Babylon. M. Jursa hat sie 2007 erkannt. Das Museum hält beide für dieselbe Person.
@@ -84,7 +84,7 @@ Nach langer Belagerung fällt Jerusalem. König Zidkijahu wird gefangen (V. 1–
 - *Wer sind die Überläufer?* *Ha-nofelim* (הַנֹּפְלִים), wörtlich „die Fallenden“. Sie hatten getan, was Jirmejahu riet (Jer 21,9; 38,2). Sie wurden zwar weggeführt, aber sie lebten (Daʿat Mikra).
 - *„Der Rest der Menge“:* Hier *he-hamon* (הֶהָמוֹן), in Jer 52,15 mit einem anderen ersten Buchstaben *ha-amon* (הָאָמוֹן). Das kann „Handwerker“ heißen (Cogan/Tadmor, Daʿat Mikra).
 - *Wie viele waren es?* Hier steht keine Zahl. Jer 52,28–30 nennt drei Züge: 3023, dann 832, später noch 745, zusammen 4600. Das ist wenig. Vermutlich sind nur Männer oder nur bestimmte Gruppen gezählt. Viele waren vorher gestorben oder geflohen.
-- *Was sollten die Armen tun?* Als „Winzer und Ackerbauern“ bleiben, *le-choremim u-le-jogewim* (לְכֹרְמִים וּלְיֹגְבִים). Das zweite Wort ist selten und nicht ganz sicher. Schon die Septuaginta übersetzte es nicht, sondern schrieb es nur ab.
+- *Was sollten die Armen tun?* Als „Winzer und Ackerbauern“ bleiben, *le-choremim u-le-jogewim* (לְכֹרְמִים וּלְיֹגְבִים). Das zweite Wort ist selten und nicht ganz sicher. Schon die Septuaginta übersetzte es nicht, sondern schrieb es nur ab (γαβίν).
   - Nebusaradan gab ihnen Weinberge und Felder (Jer 39,10). Wer nie Land besaß, hatte nun welches.
   - Den Babyloniern nützte das auch. Das Land sollte Steuern bringen (Kitchen) und die Besatzung ernähren (Daʿat Mikra).
   - Der Talmud denkt an besondere Berufe: Leute, die Balsam ernteten, und Leute, die an der Küste Purpurschnecken fingen (Schabbat 26a).

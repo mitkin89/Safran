@@ -36,7 +36,7 @@ Schlagworte: Leitwort · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Von „uns“ zu „mich“:** „Warum hast du *uns* heraufgeführt, *mich* sterben zu lassen, *meine* Kinder und *mein* Vieh?“ (oti, אֹתִי; banaj, בָּנַי; miknaj, מִקְנַי) Das Volk redet plötzlich wie ein einzelner Mensch. Alter hört darin die Stimme eines Vaters. Cassuto bemerkt: Bei „uns“ wären die Kinder schon mitgemeint, so aber tritt ihr Leid hervor. Septuaginta und Peschitta gleichen aus: „uns, unsere Kinder“.
+- **Von „uns“ zu „mich“:** „Warum hast du *uns* heraufgeführt, *mich* sterben zu lassen, *meine* Kinder und *mein* Vieh?“ (oti, אֹתִי; banaj, בָּנַי; miknaj, מִקְנַי) Das Volk redet plötzlich wie ein einzelner Mensch. Alter hört darin die Stimme eines Vaters. Cassuto bemerkt: Bei „uns“ wären die Kinder schon mitgemeint, so aber tritt ihr Leid hervor. Septuaginta und Peschitta gleichen aus: „uns, unsere Kinder“ (ἡμᾶς καὶ τὰ τέκνα ἡμῶν).
 - **„Heraufführen“** (heʿelitanu, הֶעֱלִיתָנוּ): Hifil von „hinaufgehen“. In 3,17 war dieses Verb Gottes Versprechen. Jetzt wird es zum Vorwurf. Das bemerkt Daʿat Mikra.
 
 Schlagworte: Redewechsel
@@ -119,7 +119,7 @@ Schlagworte: Ortsnamen · Wortspiel
 **Für Fortgeschrittene**
 
 - **Wohin gehört „morgen“?** (machar, מָחָר) Man kann lesen: „Kämpfe gegen Amalek *morgen*!“ Oder: „*Morgen* stehe ich auf dem Hügel.“ Die Akzente trennen vor „morgen“ und ziehen es zu Mosche. So auch Raschi, Luzzatto und alle sechs deutschen Übersetzungen. Alter verbindet es lieber mit dem Kampf. Daʿat Mikra zieht es zu beidem. **Davon hängt ab, ob Jehoschua sofort aufbricht oder erst am nächsten Tag kämpfen soll.**
-- **„Uns“** (lanu, לָנוּ): Septuaginta und Peschitta sagen „wähle *dir*“. Raschi legt Gewicht auf „uns“: Mosche stellt den Schüler neben sich.
+- **„Uns“** (lanu, לָנוּ): Septuaginta und Peschitta sagen „wähle *dir*“ (ἐπίλεξον σεαυτῷ). Raschi legt Gewicht auf „uns“: Mosche stellt den Schüler neben sich.
 - **„Der Stab Gottes“** (matte ha-elohim, מַטֵּה הָאֱלֹהִים): So hieß er schon in 4,20.
 
 Schlagworte: Akzente · Textvarianten
@@ -147,7 +147,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er ließ ruhen“** (janiach, יָנִיחַ): Hifil von „ruhen“ (נוח), „zur Ruhe kommen lassen“. In 16,24 hatte dasselbe Verb ein verdoppeltes Nun und hieß „hinlegen“. Der Punkt im Nun unterscheidet beide Bedeutungen.
-- **„Seine Hand“** (jado, יָדוֹ): Hier Einzahl, in Vers 12 „Hände“. Der samaritanische Text, die Septuaginta und die Peschitta haben schon hier die Mehrzahl. Raschbam erklärt die Einzahl aus der Sache: die Hand *mit dem Stab*. Er wirkte wie ein Feldzeichen. Solange Kämpfer es oben sehen, halten sie stand.
+- **„Seine Hand“** (jado, יָדוֹ): Hier Einzahl, in Vers 12 „Hände“. Der samaritanische Text, die Septuaginta und die Peschitta haben schon hier die Mehrzahl (τὰς χεῖρας). Raschbam erklärt die Einzahl aus der Sache: die Hand *mit dem Stab*. Er wirkte wie ein Feldzeichen. Solange Kämpfer es oben sehen, halten sie stand.
 
 Schlagworte: Tempus · Textvarianten
 
@@ -206,7 +206,7 @@ Schlagworte: Verdoppeltes Verb · Artikel
 
 - **„Feldzeichen“ oder „Wunder“?** (nissi, נִסִּי) Im späteren Hebräisch heißt *nes* „Wunder“. So hört es Raschi zur Stelle: Wer den Altar nennt, denkt an das Wunder. Im Tanach ist *nes* aber ein sichtbares Zeichen. Daʿat Mikra und HALOT verstehen es hier so. Raschbam verbindet den Namen mit der Erzählung: Gottes Stab war auf dem Hügel das Feldzeichen. **Davon hängt ab, ob der Name für die Rettung dankt oder sagt, unter wessen Zeichen Jisrael kämpft.**
 - **Übersetzungen:** „Panier“ oder „Banner“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Wunder“: Targum Onkelos.
-- **Andere Wurzeln:** Die Septuaginta übersetzt „meine *Zuflucht*“. Sie dachte wohl an *nus*, „fliehen“. Die Peschitta hört *nissa*, „er hat geprüft“, das Verb aus Vers 2.
+- **Andere Wurzeln:** Die Septuaginta übersetzt „meine *Zuflucht*“ (μου καταφυγή). Sie dachte wohl an *nus*, „fliehen“. Die Peschitta hört *nissa*, „er hat geprüft“, das Verb aus Vers 2.
 - **Zwei Stellen:** Die Masora notiert, dass *nissi* zweimal steht, in zwei Bedeutungen (München, Cod. hebr. 2). In Jesaja 49,22 hebt Gott selbst „mein Feldzeichen“ für die Völker.
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -222,7 +222,7 @@ Schlagworte: Namen · Übersetzungsfrage
 
 - **Zwei verkürzte Wörter** (kes jah, כֵּס יָהּ): *Jah* ist die Kurzform des Gottesnamens, wie in 15,2. *Kes* steht nur hier. Meist versteht man es als *kisse*, „Thron“. Der samaritanische Text schreibt das volle Wort. Raschi zur Stelle hört in der Kürzung eine Aussage: Thron und Name sind nicht ganz, bis Amaleks Name ausgelöscht ist.
 - **Wessen Hand?** (jad, יָד) Der Satz lautet nur: „Denn Hand auf Thron Jahs.“ Raschi und Raschbam ergänzen *Gottes* Hand. Er erhebt sie zum Schwur, wie in Deuteronomium 32,40. Dann folgt der Inhalt: ewiger Krieg gegen Amalek. Raschbam verwirft eine andere Deutung: Erst *wenn* Jisraels König auf dem „Thron Jahs“ sitzt, beginnt der Krieg. Cassuto versteht *jad* als „Denkmal“, wie in 1 Samuel 15,12. Dann spricht der Satz vom Altar. **Davon hängt ab, ob hier Gott schwört, Jisrael einen Auftrag erhält oder Mosche den Altar erklärt.**
-- **Übersetzungen:** Ein Schwur: Targum Onkelos, Mendelssohn. „Hand an“ oder „zum“ Thron, ohne Erklärung: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („Hochsitz“). Gottes „Waltung“: Hirsch. „Mit verborgener Hand“, wohl von *kasa*, „bedecken“: Septuaginta.
+- **Übersetzungen:** Ein Schwur: Targum Onkelos, Mendelssohn. „Hand an“ oder „zum“ Thron, ohne Erklärung: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („Hochsitz“). Gottes „Waltung“: Hirsch. „Mit verborgener Hand“ (ἐν χειρὶ κρυφαίᾳ), wohl von *kasa*, „bedecken“: Septuaginta.
 - **Oder „Feldzeichen“?** HALOT und viele Forscher lesen *nes* statt *kes*, passend zu Vers 15. Luzzatto lehnt das ab. Alle alten Übersetzungen setzen nach Sarna ein K voraus.
 
 Schlagworte: Schwur · Seltenes Wort · Übersetzungsfrage

@@ -92,7 +92,7 @@ David muss Schaul nicht nur vor sich selbst schützen, sondern auch vor den eige
 - *Was tat David mit seinen Männern?* Das Verb *wa-jeschassa* (וַיְשַׁסַּע) ist stark und schwer zu übersetzen. Vom selben Wort heißt es bei Schimschon, dass er den Löwen „zerriss“ (Ri 14,6).
   - Er trennte: So Alter. David schob seine Worte wie eine Wand zwischen die Männer und den König.
   - Er spaltete die Gruppe: So Ralbag. Alle waren sich einig, dass Schaul sterben müsse. David brachte diese Einigkeit durcheinander.
-  - Er beruhigte sie: So das Targum. Auch die Septuaginta schreibt „er überredete“.
+  - Er beruhigte sie: So das Targum. Auch die Septuaginta schreibt „er überredete“ (ἔπεισεν).
   - Er wies sie zurecht: Auch das wird vorgeschlagen (bei Daʿat Mikra).
   - Allen Deutungen gemeinsam ist: Die Männer waren aufgebracht, und David musste sich gegen sie durchsetzen (Daʿat Mikra).
 - *Warum waren sie so wütend?* Sie wurden seit langem gejagt und verstanden nicht, warum ihr Anführer die Gelegenheit nicht nutzte (Daʿat Mikra). Es waren Männer in Not und mit verbittertem Herzen (22,2). Bazak sieht hier, wie gefährlich eine solche Schar sein kann. Er meint, dass sie es nun selbst tun wollten. Darum heißt es „aufstehen gegen Schaul“, *lakum el Schaul* (לָקוּם אֶל־שָׁאוּל).
@@ -107,7 +107,7 @@ Er hätte warten können, bis der König fort ist. Stattdessen verrät er sein V
 Kein Vorwurf an Schaul selbst. Schuld sind die anderen.
 - *Warum sagt er nicht: „Du verfolgst mich“?* Aus Höflichkeit, meinen Bazak und Olam ha-Tanach. David tut so, als hätten Verleumder den König verführt. So kann Schaul einlenken, ohne das Gesicht zu verlieren. Auch dass es in Wahrheit um den Thron geht, spricht David nicht aus.
 - *Wer sind „die Leute“?* Im Hebräischen steht nur *adam* (אָדָם), „Mensch“ oder „jemand“.
-  - Allgemein die Leute: So Daʿat Mikra. Die Septuaginta schreibt „die Worte des Volkes“.
+  - Allgemein die Leute: So Daʿat Mikra. Die Septuaginta schreibt „die Worte des Volkes“ (τῶν λόγων τοῦ λαοῦ).
   - Doeg: So Raschi (bei Daʿat Mikra). Er hatte die Priester von Nov angezeigt (22,9). Olam ha-Tanach überlegt, ob ein Wortspiel mitklingt: *Adam* (אָדָם) klingt wie *ha-Adomi* (הָאֲדֹמִי, 22,18), „der Edomiter“.
   - Vielleicht auch Schaul: So Bazak. Schon vor dem Kampf mit Goliat hatte David gesagt: „Kein Mensch, *adam* (אָדָם), soll den Mut verlieren“ (17,32). Auch damals konnte sich der König gemeint fühlen.
 
@@ -118,7 +118,7 @@ Bis zu diesem Augenblick ahnte Schaul nicht, wie nah er dem Tod gewesen war.
   - Einer der Männer: So Radak (bei Daʿat Mikra), ähnlich Alter. Alte Übersetzungen verstehen es auch so: das Targum „andere sagten“, die Peschitta „die Männer bei mir sagten“.
   - Davids eigenes Herz: Das hält Ralbag für richtiger. David gibt zu, dass er selbst daran gedacht hatte. Vielleicht sagt er darum „er“ und nicht „ich“, so wie man etwas Peinliches lieber auf einen anderen schiebt (Daʿat Mikra).
   - Gott: Er hatte Schaul in die Höhle geführt. Das war, als hätte er gesagt: Du darfst (weitere Deutung bei Daʿat Mikra).
-  - In der Septuaginta steht das Gegenteil: „Und ich wollte dich nicht töten.“ Von den Männern und von einer Versuchung erfährt Schaul dort nichts.
+  - In der Septuaginta steht das Gegenteil: „Und ich wollte dich nicht töten (οὐκ ἠβουλήθην ἀποκτεῖναί σε).“ Von den Männern und von einer Versuchung erfährt Schaul dort nichts.
 - *Wer hatte Mitleid?* *Wa-tachos* (וַתָּחָס) heißt wörtlich „und sie hatte Mitleid“. Ergänzen muss man „mein Auge“, das im Hebräischen weiblich ist. So heißt die Wendung meistens (Daʿat Mikra). Rabbi Elasar im Talmud ergänzt anders: *Deine* Schamhaftigkeit hat dich gerettet (Berachot 62b). Der Jerusalemer Talmud malt es aus: David sah, wie sorgsam Schaul sich bedeckt hielt, und dachte: Wie könnte man einem so frommen Mann etwas antun? (Jerusalemer Talmud Sukka 5,4; bei Daʿat Mikra).
 
 **12 „Mein Vater, sieh doch, sieh den Zipfel deines Mantels in meiner Hand! Ich habe ihn abgeschnitten und dich nicht getötet. Daran erkenne: An meiner Hand ist nichts Böses und kein Verbrechen, und ich habe mich nicht gegen dich vergangen. Du aber lauerst mir auf, um mir das Leben zu nehmen.“**
@@ -195,7 +195,7 @@ Schaul deutet den Tag genauso wie Davids Männer: Gott hatte ihn in Davids Hand 
 
 **20 „Wer trifft schon seinen Feind und lässt ihn friedlich ziehen? Der Ewige vergelte dir mit Gutem, was du heute für mich getan hast.“**
 So etwas tut sonst niemand, sagt Schaul. Und er nennt sich selbst dabei Davids Feind.
-- *Ist das eine Frage?* Ja, eine erstaunte (Daʿat Mikra). Man kann den Satz auch als Aussage lesen: Wer seinem Feind so begegnet, hat Lohn verdient, und darum wird Gott dich belohnen (in einer Fußnote bei Daʿat Mikra, ähnlich Ralbag). So hat ihn die Septuaginta verstanden: „Wenn jemand seinen Feind in Not findet und ihn auf gutem Weg ziehen lässt, dann vergilt es ihm der Ewige mit Gutem.“
+- *Ist das eine Frage?* Ja, eine erstaunte (Daʿat Mikra). Man kann den Satz auch als Aussage lesen: Wer seinem Feind so begegnet, hat Lohn verdient, und darum wird Gott dich belohnen (in einer Fußnote bei Daʿat Mikra, ähnlich Ralbag). So hat ihn die Septuaginta verstanden: „Wenn jemand seinen Feind in Not (ἐν θλίψει) findet und ihn auf gutem Weg ziehen lässt, dann vergilt es ihm der Ewige mit Gutem.“
 - *Warum soll Gott es vergelten und nicht Schaul selbst?* David hatte sein Recht Gott übergeben (V. 13.16), und Schaul tut dasselbe mit seinem Dank. Daʿat Mikra vermutet etwas Trauriges dahinter: Schaul spürt, dass er es selbst nicht kann. Er wird David weiter verfolgen, auch gegen die eigene Einsicht. Auch Bazak fällt auf: Dass er damit aufhört, verspricht Schaul nicht.
 
 **21 „Jetzt weiß ich: Du wirst wirklich König werden, und das Königtum über Israel wird in deiner Hand Bestand haben.“**

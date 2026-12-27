@@ -38,7 +38,7 @@ Schlagworte: Satz ohne Verb · Übersetzungsfrage · Zehn Worte
 **Für Fortgeschrittene**
 
 - **„Götter“ oder „ein anderer Gott“?** Das Verb „sei“ steht in der Einzahl. Auch Gesenius (§ 132h) und Joüon (S. 515) erwägen darum „*ein* anderer Gott“. Cassuto hört das Gleiche: Schon ein einziger ist verboten. Raschi zur Stelle betont, dass der Ausdruck sie nicht anerkennt: Es sind keine Götter, *andere* haben sie dazu gemacht.
-- **„Auf meinem Angesicht“** (al panaj, עַל־פָּנָיַ): So wörtlich. Der genaue Sinn ist umstritten (HALOT). Vier Deutungen: „*außer* mir“, so Targum Onkelos und die Septuaginta. „*Vor* mir“, in meiner Gegenwart. „Mir *zum Trotz*“, so Luzzatto, weil die Wendung oft Kränkung ausdrückt. „*Solange* ich bin“, so Raschi und Ibn Esra. Denn in Genesis 11,28 stirbt Haran *al pene* seines Vaters, also zu dessen Lebzeiten. **Davon hängt ab, ob das Verbot den Vorrang schützt, den Ort oder die Zeit.**
+- **„Auf meinem Angesicht“** (al panaj, עַל־פָּנָיַ): So wörtlich. Der genaue Sinn ist umstritten (HALOT). Vier Deutungen: „*außer* mir“, so Targum Onkelos und die Septuaginta (πλὴν ἐμοῦ). „*Vor* mir“, in meiner Gegenwart. „Mir *zum Trotz*“, so Luzzatto, weil die Wendung oft Kränkung ausdrückt. „*Solange* ich bin“, so Raschi und Ibn Esra. Denn in Genesis 11,28 stirbt Haran *al pene* seines Vaters, also zu dessen Lebzeiten. **Davon hängt ab, ob das Verbot den Vorrang schützt, den Ort oder die Zeit.**
 - **Übersetzungen:** „*Vor* mir“ oder „vor meinem Angesicht“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „*Mir ins* Angesicht“: Buber-Rosenzweig. „Außer mir“: Targum Onkelos.
 - **Ein Wort mit zwei Vokalen:** Das letzte Wort trägt ein Kamez und ein Patach. Das eine passt ans Satzende, das andere mitten in den Satz. Der Grund sind die zwei Reihen von Akzenten (siehe zu Vers 13).
 
@@ -143,7 +143,7 @@ Schlagworte: Übersetzungsfrage · Zehn Worte
 **Für Fortgeschrittene**
 
 - **„Du“ und sechs andere:** Mit „du“ sind es sieben, für den siebten Tag. „Du“ (atta, אַתָּה) steht ausdrücklich da, obwohl das Verb es schon enthält. An dieses Wort lassen sich die anderen anhängen. Die Ehefrau fehlt. Luzzatto schließt daraus, dass sie im „du“ enthalten ist und wie der Mann selbst verantwortlich.
-- **„Dein Vieh“** (behemtecha, בְהֶמְתֶּךָ): Die Septuaginta zählt auf: „dein Rind, dein Lasttier und all dein Vieh“, ähnlich wie Deuteronomium 5,14.
+- **„Dein Vieh“** (behemtecha, בְהֶמְתֶּךָ): Die Septuaginta zählt auf: „dein Rind, dein Lasttier und all dein Vieh“ (ὁ βοῦς … τὸ ὑποζύγιον … πᾶν κτῆνος), ähnlich wie Deuteronomium 5,14.
 
 Schlagworte: Aufzählung · Zehn Worte
 
@@ -156,7 +156,7 @@ Schlagworte: Aufzählung · Zehn Worte
 
 **Für Fortgeschrittene**
 
-- **Zwei Verben aus der Schöpfung** (berach, בֵּרַךְ; wajekaddeschehu, וַיְקַדְּשֵׁהוּ): „Segnen“ und „heiligen“ stehen schon in Genesis 2,3. Dort gelten sie dem „siebten Tag“, hier dem „Tag des Schabbat“. Die Septuaginta und die Peschitta gleichen an und schreiben auch hier „den siebten Tag“.
+- **Zwei Verben aus der Schöpfung** (berach, בֵּרַךְ; wajekaddeschehu, וַיְקַדְּשֵׁהוּ): „Segnen“ und „heiligen“ stehen schon in Genesis 2,3. Dort gelten sie dem „siebten Tag“, hier dem „Tag des Schabbat“. Die Septuaginta und die Peschitta gleichen an und schreiben auch hier „den siebten Tag“ (τὴν ἡμέραν τὴν ἑβδόμην).
 - **Der Kreis schließt sich:** „Heiligen“ stand als Auftrag in Vers 8. Am Ende heiligt Gott selbst den Tag. Der Mensch tut also nach, was schon geschehen ist.
 
 Schlagworte: Leitwort · Textvarianten · Zehn Worte
@@ -172,7 +172,7 @@ Schlagworte: Leitwort · Textvarianten · Zehn Worte
 
 - **Befehl oder Infinitiv?** Die Form *kabbed* kann beides sein. Joüon hält sie für einen Infinitivus absolutus wie „gedenke“ in Vers 8 (S. 399). Damit wären die beiden einzigen Gebote ohne „nicht“ gleich gebaut.
 - **Ein Wort, das sonst Gott gilt:** Raschbam zählt das Gebot noch zu Gottes Ehre. Er vergleicht Sprüche 3,9: „Ehre den EWIGEN“, mit demselben Verb.
-- **Zusatz der Septuaginta:** „damit es dir gut gehe“, wie in Deuteronomium 5,16.
+- **Zusatz der Septuaginta:** „damit es dir gut gehe“ (ἵνα εὖ σοι γένηται), wie in Deuteronomium 5,16.
 
 Schlagworte: Infinitiv · Wortwahl · Zehn Worte
 
@@ -224,7 +224,7 @@ Schlagworte: Wortwahl · Recht · Textvarianten · Zehn Worte
 
 - **Stimmen sehen?** (et ha-kolot, אֶת־הַקּוֹלֹת) Vier Dinge hängen an *einem* Verb: Stimmen, Fackeln, Schofarschall und Berg. Zwei davon kann man nur hören. Drei Erklärungen gibt es. Erstens: „Sehen“ heißt auch „wahrnehmen“. In Genesis 27,27 sagt Jizchak: „*Sieh*, der Duft meines Sohnes.“ So Cassuto und HALOT. Zweitens: ein Wunder. Raschi zur Stelle: Sie sahen, was man sonst nur hört. Drittens: Die *kolot* waren sichtbar. Raschbam denkt an Hagel und Steine und vergleicht den Hagel in Mizrajim. **Davon hängt ab, ob der Vers eine Redeweise gebraucht oder etwas Unerhörtes berichtet.** Der samaritanische Text beseitigt die Frage: Das Volk „*hörte*“ die Stimmen und den Schofar und „*sah*“ die Fackeln.
 - **Übersetzungen:** „*Sah* die Stimmen“, „sahn das Donnerschallen“: Hirsch, Buber-Rosenzweig, ebenso Targum Onkelos. „*Gewahrte*“, „wahrnahm“, „empfand“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
-- **„Es sah, und sie wankten“** (wajar, וַיַּרְא; wajanu'u, וַיָּנֻעוּ): Die Septuaginta las wohl „sie *fürchteten* sich“, eine Form mit fast denselben Buchstaben. *Nua* heißt „schwanken“. Es kann Zittern sein, so Raschi und Merwe (S. 363), oder Zurückweichen, so Cassuto und Alter.
+- **„Es sah, und sie wankten“** (wajar, וַיַּרְא; wajanu'u, וַיָּנֻעוּ): Die Septuaginta (φοβηθέντες) las wohl „sie *fürchteten* sich“, eine Form mit fast denselben Buchstaben. *Nua* heißt „schwanken“. Es kann Zittern sein, so Raschi und Merwe (S. 363), oder Zurückweichen, so Cassuto und Alter.
 - **Übersetzungen:** Zittern: Mendelssohn, Hirsch, Goldschmidt. Zurückweichen: Zunz-Bibel („bebten zurück“), Philippson („wankten zurück“).
 
 Schlagworte: Übersetzungsfrage · Textvarianten · Bildsprache

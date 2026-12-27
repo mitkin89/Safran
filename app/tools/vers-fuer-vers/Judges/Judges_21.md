@@ -84,7 +84,7 @@ Eine ganze Stadt Israels wird ausgelöscht, weil sie bei einem Krieg nicht mitge
   - Schon Josephus erklärt es mit blinder Wut: So weit habe ihr Zorn sie getrieben (Altertümer 5,2,11, bei Sasson).
 - *Gab es nicht schon einmal so einen Krieg?* Ja, gegen Midian (Num 31). Hattin, Olam ha-Tanach und Sasson legen die beiden Kapitel nebeneinander.
   - Die Zahl: Beide Male ziehen zwölftausend aus, *schnem asar elef* (שְׁנֵים־עָשָׂר אֶלֶף, Num 31,5). Tausend aus jedem Stamm sollen es damals gewesen sein. Hier ist die Zahl nur ein Zeichen für „ganz Israel“, denn Binjamin fehlt ja (Olam ha-Tanach, Sasson).
-  - Der Befehl: Beide Male wird getötet, wer „das Lager mit einem Mann“ kennt, *mischkaw sachar* (מִשְׁכַּב זָכָר, V. 11; Num 31,17). Verschont werden die Mädchen. In einer wichtigen Handschrift der Septuaginta, der alten griechischen Übersetzung, steht es auch hier ausdrücklich: „Die Jungfrauen aber sollt ihr am Leben lassen“ (Sasson).
+  - Der Befehl: Beide Male wird getötet, wer „das Lager mit einem Mann“ kennt, *mischkaw sachar* (מִשְׁכַּב זָכָר, V. 11; Num 31,17). Verschont werden die Mädchen. In einer wichtigen Handschrift der Septuaginta, der alten griechischen Übersetzung, steht es auch hier ausdrücklich: „Die Jungfrauen aber (τὰς δὲ παρθένους) sollt ihr am Leben lassen“ (Sasson).
   - Der Anlass: Beide Male steht eine sexuelle Verfehlung am Anfang (Hattin).
   - Der Unterschied: Midian war ein fremdes Volk und hatte Israel mit Absicht geschadet. Diesmal trifft es Israeliten. Hattin meint, der Text stelle die Ähnlichkeit bewusst her, um das zu zeigen: Israel behandelt die eigenen Leute wie einst seine Feinde.
   - Noch ein Unterschied: Den Krieg gegen Midian hatte Gott befohlen (Num 31,1–2). Hier hören wir nur Menschen. Wie die Ausleger mit dem schweren Befehl in Num 31 umgehen, steht zu Num 31,14–18.
@@ -109,7 +109,7 @@ Vier Monate hatten sich die sechshundert dort versteckt (20,47). Nun endet der K
 **14 Binjamin kehrt damals zurück. Man gibt ihnen die Frauen aus Jawesch-Gilead, die man am Leben gelassen hatte. Doch sie reichen nicht für alle.**
 Sechshundert Männer und vierhundert Frauen: Zweihundert gehen leer aus.
 - *Was heißt „sie fanden nicht genug“?* Das Verb *maza* (מָצָא), hier *mazeu* (מָצְאוּ), heißt nicht nur „finden“, sondern auch „ausreichen“. So fragt Mosche: „Würden alle Fische des Meeres für sie reichen?“, *u-maza lahem* (וּמָצָא לָהֶם, Num 11,22). Und *ken* (כֵּן) heißt hier „richtig, genau passend“ (Daʿat Mikra).
-- *Eine andere Lesart:* In griechischen Übersetzungen steht das Gegenteil: So waren sie zufrieden. Dann wäre die Sache mit Jawesch erledigt. Andere griechische Handschriften haben die Verneinung wie der hebräische Text (Sasson). Nur mit ihr versteht man, warum die Geschichte weitergeht.
+- *Eine andere Lesart:* In griechischen Übersetzungen steht das Gegenteil: So waren sie zufrieden (ἤρεσεν αὐτοῖς οὕτως). Dann wäre die Sache mit Jawesch erledigt. Andere griechische Handschriften haben die Verneinung wie der hebräische Text (Sasson). Nur mit ihr versteht man, warum die Geschichte weitergeht.
 - *Wohin kehrten sie zurück?* In die Städte ihres Landes (Daʿat Mikra). Sasson überlegt, ob sie zuerst mit den Boten nach Schilo gingen, wo Israel lagerte. V. 20 spreche aber eher für ihr eigenes Gebiet.
 
 **15 Das Volk hatte Mitleid mit Binjamin. Denn der Ewige hatte einen Riss in die Stämme Israels gemacht.**

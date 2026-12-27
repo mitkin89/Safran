@@ -220,7 +220,7 @@ Schlagworte: Bedingungssatz · Textvarianten
 **Für Profis**
 
 - **Schickten sie jemanden, oder kamen sie selbst?**
-  - *Lesarten:* „Sie *befahlen* zu Josef“ (ויצוו) hat der hebräische Text, ebenso der Samaritaner. „Sie *kamen* zu Josef“ sagt die Septuaginta, ähnlich die Peschitta.
+  - *Lesarten:* „Sie *befahlen* zu Josef“ (ויצוו) hat der hebräische Text, ebenso der Samaritaner. „Sie *kamen* zu Josef“ (παρεγένοντο) sagt die Septuaginta, ähnlich die Peschitta.
   - *Wie kam es dazu?* „Befehlen“ klingt seltsam, denn Josef ist der Mächtigere. „Kommen“ macht den Satz glatt.
   - *Urteil:* Hamilton behält den hebräischen Text: Das Verb kann heißen, dass man jemandem etwas ausrichten lässt, so in Exodus 6,13 und Ester 3,12. Wenham stützt das mit Vers 18. Erst dort kommen die Brüder selbst.
 
@@ -262,7 +262,7 @@ Schlagworte: Infinitiv · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Bin ich denn an Gottes Stelle?“** (ha-tachat elohim, הֲתַחַת אֱלֹהִים): Eine Frage, die „nein“ erwartet. Richten steht nur Gott zu. Fast denselben Satz sagt Jaakow in 30,2 zu Rachel, dort im Zorn. Hier ist er ein Trost.
-- **Frage oder Aussage?** Einige alte Übersetzungen hören keine Frage. Josef sagt dann, wem er selbst untersteht. Targum Onkelos: „denn ich *fürchte* Gott“. Septuaginta: „denn ich *gehöre* Gott“. Peschitta: „denn ich stehe *unter* Gott“. Die Peschitta nimmt *tachat* also als „unter“, nicht als „anstelle von“.
+- **Frage oder Aussage?** Einige alte Übersetzungen hören keine Frage. Josef sagt dann, wem er selbst untersteht. Targum Onkelos: „denn ich *fürchte* Gott“. Septuaginta: „denn ich *gehöre* Gott“ (τοῦ γὰρ θεοῦ εἰμι ἐγώ). Peschitta: „denn ich stehe *unter* Gott“. Die Peschitta nimmt *tachat* also als „unter“, nicht als „anstelle von“.
 
 Schlagworte: Rhetorische Frage
 
@@ -318,7 +318,7 @@ Schlagworte: Wortwahl · Infinitiv · Übersetzungsfrage
 **Für Profis**
 
 - **Eine Generation mehr oder weniger**
-  - *Lesarten:* „Söhne *von* Dritten“ (בני שלשים) hat der hebräische Text. „Söhne, *dritte*“ (בנים) hat der Samaritaner. So verstehen es nach Mathews auch die Septuaginta, die Peschitta und Targum Onkelos.
+  - *Lesarten:* „Söhne *von* Dritten“ (בני שלשים) hat der hebräische Text. „Söhne, *dritte*“ (בנים) hat der Samaritaner. So verstehen es nach Mathews auch die Septuaginta (τρίτης γενεᾶς), die Peschitta und Targum Onkelos.
   - *Wie kam es dazu?* Der Unterschied ist ein Mem am Ende. Mit Mem sind es Kinder der dritten Generation. Ohne Mem kann man noch eine Generation dazuzählen.
   - *Urteil:* Offen. Mathews nennt beide Möglichkeiten, Urenkel und Ururenkel. Wenham und Gesenius meinen: Auch der hebräische Text spricht nur von der dritten Generation.
 - **„Auf den Knien“ oder „in den Tagen“?**
@@ -358,7 +358,7 @@ Schlagworte: Leitwort · Infinitivus absolutus · Übersetzungsfrage
 **Für Profis**
 
 - **„Meine Gebeine“ oder „meine Gebeine *mit euch*“?**
-  - *Lesarten:* Der hebräische Text endet mit „von hier“ (מזה). „*Mit euch*“ (אתכם) fügen einige hebräische Handschriften, der Samaritaner, die Septuaginta und die Peschitta hinzu.
+  - *Lesarten:* Der hebräische Text endet mit „von hier“ (מזה). „*Mit euch*“ (אתכם) fügen einige hebräische Handschriften, der Samaritaner, die Septuaginta (μεθ’ ὑμῶν) und die Peschitta hinzu.
   - *Wie kam es dazu?* In Exodus 13,19 wiederholt Mosche diesen Schwur, und dort steht „mit euch“. Wer die Stelle im Ohr hatte, konnte es hier ergänzen.
   - *Urteil:* Offen. Wenham verzeichnet den Zusatz nur und übersetzt ohne ihn, ebenso Hamilton und Mathews.
 

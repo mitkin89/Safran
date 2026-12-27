@@ -225,7 +225,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Tenuch“ am Ohr** (tenuch osen, תְּנוּךְ אֹזֶן): Die Herkunft ist unklar. Das Wort steht nur in Levitikus und hier, immer mit „Ohr“. Raschi erklärt es als den Knorpel in der Mitte. HALOT entscheidet sich mit der Septuaginta für das Ohrläppchen.
+- **„Tenuch“ am Ohr** (tenuch osen, תְּנוּךְ אֹזֶן): Die Herkunft ist unklar. Das Wort steht nur in Levitikus und hier, immer mit „Ohr“. Raschi erklärt es als den Knorpel in der Mitte. HALOT entscheidet sich mit der Septuaginta für das Ohrläppchen (λοβόν).
 - **Übersetzungen:** „Knorpel“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Ohrläppchen“ oder „Ohrlappen“: Goldschmidt, Buber-Rosenzweig. „Das *Obere* des Ohrs“: Targum Onkelos.
 - **Ohr, Hand, Fuß bei wem?** Bei Aharon nennt der Vers nur das Ohr. „Ihre Hand“ und „ihr Fuß“ schließen ihn aber ein. Die Septuaginta sagt es für ihn eigens. So berichtet es auch Levitikus 8,23.
 
@@ -454,7 +454,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Fortgeschrittene**
 
 - **„Und dies“** (we-se, וְזֶה): Das Fürwort weist ohne Nomen voraus: „Dies ist es, was …“ (Joüon S. 498). Vers 1 begann ähnlich. Dort ging es um sieben Tage, hier um jeden Tag.
-- **„Tamid“** (תָּמִיד): Hier noch ein Umstandswort. In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Der samaritanische Text und die Septuaginta fügen hinzu: „ein beständiges Ganzopfer“.
+- **„Tamid“** (תָּמִיד): Hier noch ein Umstandswort. In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Der samaritanische Text und die Septuaginta fügen hinzu: „ein beständiges Ganzopfer“ (κάρπωμα ἐνδελεχισμοῦ).
 
 ## Exodus 29,39
 
@@ -504,7 +504,7 @@ Schlagworte: Satzbau
 
 - **„*Euch* … zu *dir*“** (lachem, לָכֶם; elecha, אֵלֶיךָ): Gott begegnet allen, aber er spricht mit Mosche. Der samaritanische Text gleicht an und hat beide Male „dir“, die Peschitta wohl beide Male „euch“.
 - **„Wo“** (ascher … schamma, אֲשֶׁר … שָׁמָּה): Worauf bezieht es sich? Raschi nennt zwei Meinungen: auf den Altar, von dem aus Gott dann spräche, oder auf das Zelt. Für das zweite führt er 25,22 an, wo Gott von der Kapporet her spricht.
-- **Begegnen oder erkennen?** Die Septuaginta übersetzt: „ich werde mich *zu erkennen geben*“. Sie las wohl אודע statt אועד, dieselben Buchstaben in anderer Folge.
+- **Begegnen oder erkennen?** Die Septuaginta übersetzt: „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Sie las wohl אודע statt אועד, dieselben Buchstaben in anderer Folge.
 - **Übersetzungen:** „Zusammenkommen“: Philippson. „Begegnen“: Buber-Rosenzweig. Den *Termin* hören: Mendelssohn („zu bestimmten Zeiten“), Hirsch („zur Zusammenkunft bestimme“). „Sich verfügen“: Zunz-Bibel. „Sich einstellen“: Goldschmidt.
 
 Schlagworte: Namen · Textvarianten
@@ -559,7 +559,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Um in ihrer Mitte zu wohnen“** (le-schochni we-tocham, לְשָׁכְנִי בְתוֹכָם): Infinitiv mit der Endung „ich“, wörtlich „zu meinem Wohnen“. Meist versteht man den Zweck: Gott führte sie heraus, *damit* er unter ihnen wohnt. So Raschbam ausdrücklich. Raschi sagt: „*in der Absicht*, unter ihnen zu wohnen“. Ehrlich und Propp verstehen das Mittel: Sie erkennen ihn, *indem* er unter ihnen wohnt. Das *le-* lässt beides zu. **Davon hängt ab, ob das Wohnen das Ziel des Auszugs ist oder der Weg zur Erkenntnis.**
-- **Übersetzungen:** Den Zweck („damit“, „auf daß“, „um“) nennen alle sechs: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“.
+- **Übersetzungen:** Den Zweck („damit“, „auf daß“, „um“) nennen alle sechs: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“ (ἐπικληθῆναι αὐτοῖς).
 - **Rahmen:** „Ich bin der EWIGE, ihr Gott“ steht am Anfang und am Ende des Verses. Mit „der ich sie herausgeführt habe“ klingt der erste Satz der Zehn Worte an (20,2). Cassuto und Alter weisen darauf hin.
 
 Schlagworte: Übersetzungsfrage · Gottesname

@@ -15,7 +15,7 @@
 **Für Profis**
 
 - **Ansehen, fürchten oder zögern?**
-  - *Lesarten:* „Warum *seht* ihr einander an?“ (תתראו) hat der hebräische Text. „Warum *fürchtet* ihr euch?“ (תתיראו) hat der Samaritaner, und die Peschitta sagt „Fürchtet euch nicht!“ Die Septuaginta fragt, warum die Söhne *untätig* sind.
+  - *Lesarten:* „Warum *seht* ihr einander an?“ (תתראו) hat der hebräische Text. „Warum *fürchtet* ihr euch?“ (תתיראו) hat der Samaritaner, und die Peschitta sagt „Fürchtet euch nicht!“ Die Septuaginta fragt, warum die Söhne *untätig* sind (ῥᾳθυμεῖτε).
   - *Wie kam es dazu?* Zwischen „sehen“ und „fürchten“ liegt nur ein Jod. Bei der Septuaginta denkt Hamilton an ein Verb für „zögern“: Entweder stand es in ihrer Vorlage, oder sie verstand das Wort so.
   - *Urteil:* Hamilton bleibt bei „einander ansehen“. Anderswo heißt die Form, dass sich zwei im Kampf gegenüberstehen; daraus erklärt er auch das bloße Ansehen. Alter entscheidet sich für „fürchten“, ohne einen Buchstaben zu ändern. Das Jod könne beim Schreiben wegfallen.
 
@@ -379,7 +379,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **Erzählen die Brüder doch von der Haft?**
-  - *Lesarten:* Im hebräischen Text heißt es nur: „Er gab uns wie Kundschafter“. Die Septuaginta hat: „Er setzte uns *in Gewahrsam* wie Kundschafter“.
+  - *Lesarten:* Im hebräischen Text heißt es nur: „Er gab uns wie Kundschafter“. Die Septuaginta hat: „Er setzte uns *in Gewahrsam* (ἐν φυλακῇ) wie Kundschafter“.
   - *Wie kam es dazu?* Entweder fiel „in Gewahrsam“ (במשמר) aus. Oder jemand ergänzte es, denn in 40,3 steht „geben“ wirklich so zusammen mit „in Gewahrsam“, und in Vers 17 waren die Brüder in Haft.
   - *Urteil:* Hamilton übersetzt mit der Septuaginta. Er räumt aber ein, dass man den hebräischen Text auch ohne Zusatz verstehen kann. Wenham und Alter folgen dem hebräischen Text. **Nach dem hebräischen Text verschweigen die Brüder dem Vater die Haft.**
 
@@ -419,7 +419,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Fehlt das Wort „Getreide“?**
-  - *Lesarten:* „Und den Hunger eurer Häuser nehmt“ steht im hebräischen Text und beim Samaritaner. Septuaginta und Peschitta haben auch hier „*Getreide* für den Hunger“.
+  - *Lesarten:* „Und den Hunger eurer Häuser nehmt“ steht im hebräischen Text und beim Samaritaner. Septuaginta und Peschitta haben auch hier „*Getreide* für den Hunger“ (τὸν ἀγορασμὸν τῆς σιτοδοσίας).
   - *Wie kam es dazu?* Das Wort (שבר) kann ausgefallen sein. Oder die Übersetzer glichen den Satz an Vers 19 an, wo es steht.
   - *Urteil:* Hamilton übersetzt mit den beiden alten Übersetzungen. Alter behält den hebräischen Text und sieht darin eine verkürzte Redeweise.
 

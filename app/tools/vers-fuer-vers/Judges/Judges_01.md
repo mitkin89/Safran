@@ -112,7 +112,7 @@ Der Vers fasst zusammen, was V. 5–7 im Einzelnen erzählen (Daʿat Mikra).
 - *Name oder Titel?* *Adoni-Besek* (אֲדֹנִי בֶזֶק) heißt „Herr von Besek“.
   - Ein Titel: So Daʿat Mikra und Alter. Auch die Könige von Jerusalem trugen ähnliche Namen, nämlich Adoni-Zedek (Jos 10,1) und Malki-Zedek (Gen 14,18).
   - Eher ein Name: So Sasson, auch wenn es zunächst wie ein Titel aussieht. Die alten Übersetzungen fassen es so auf.
-- *Ist er derselbe wie Adoni-Zedek in Jos 10?* In der Septuaginta, der alten griechischen Übersetzung, heißt auch jener Adoni-Besek. Manche halten beide deshalb für eine Person. Sasson widerspricht: Außer dem Sieg Israels haben die Geschichten wenig gemeinsam (siehe zu Jos 10,1).
+- *Ist er derselbe wie Adoni-Zedek in Jos 10?* In der Septuaginta, der alten griechischen Übersetzung, heißt auch jener Adoni-Besek (Ἀδωνιβεζέκ). Manche halten beide deshalb für eine Person. Sasson widerspricht: Außer dem Sieg Israels haben die Geschichten wenig gemeinsam (siehe zu Jos 10,1).
 - *Wie „fanden“ sie ihn?* *Wa-jimzeu* (וַיִּמְצְאוּ) heißt wörtlich „sie fanden“, hier „sie trafen auf ihn“ (Daʿat Mikra). Sasson hört Überraschung mit: Der König hatte nicht erwartet, in der eigenen Stadt kämpfen zu müssen.
 
 **6 Adoni-Besek flieht. Sie jagen ihm nach, ergreifen ihn und hauen ihm die Daumen und die großen Zehen ab.**
@@ -209,7 +209,7 @@ Jetzt löst Jehuda sein Versprechen aus V. 3 ein (Daʿat Mikra).
 **18 Jehuda nimmt Gasa, Aschkelon und Ekron ein, jede Stadt mit ihrem Gebiet.**
 - *Widerspricht das nicht dem nächsten Vers?* Dort kann Jehuda die Bewohner der Ebene nicht vertreiben. Und nach 3,3 gehören die Städte der Philister zu den Völkern, die übrig blieben.
   - Einnehmen ist nicht vertreiben: So Daʿat Mikra. Hier steht *wa-jilkod* (וַיִּלְכֹּד), „er nahm ein“, und nicht „er vertrieb“. Jehudas Heer drang ein, konnte sich aber nicht festsetzen. Die Bewohner flohen wohl in die Städte dazwischen und kamen zurück. Ähnlich spricht Kitchen von einem bloßen Überfall.
-  - In der Septuaginta steht das Gegenteil: Jehuda nahm die Städte *nicht* ein. Olam ha-Tanach hält das für den Versuch, den Widerspruch zu glätten.
+  - In der Septuaginta steht das Gegenteil: Jehuda nahm die Städte *nicht* ein (οὐκ ἐκληρονόμησεν). Olam ha-Tanach hält das für den Versuch, den Widerspruch zu glätten.
   - Es ist mehr Wunsch als Bericht: So Olam ha-Tanach und ähnlich Alter. Bis in Davids Zeit sind die Philister stark, und Gasa ist in Kap. 16 fest in ihrer Hand.
 - *Warum ist hier von Philistern keine Rede?* Vielleicht, weil sie noch gar nicht da waren. Nach Kitchen kamen sie um 1180 v. an diese Küste, der Zug Jehudas lag etwas davor. Auch Daʿat Mikra betont, dass hier noch Kanaaniter gemeint sind. Mehr zu den Philistern in Kap. 13.
 - *Was fand man dort?* Ekron ist durch eine Inschrift gesichert, es ist der Hügel Tel Miqne. Vor den Philistern war das ein kleiner Ort, wohl ohne Mauer, erst sie machten daraus eine große Stadt. Das alte Gasa liegt unter der heutigen Stadt und ist kaum erforscht. In keiner der drei Städte kennt man eine Zerstörung aus dieser Zeit, die man Israel zuschreibt (Smith/Bloch-Smith). Kurze Überfälle hinterlassen allerdings kaum Spuren (Kitchen).
@@ -224,7 +224,7 @@ Jetzt löst Jehuda sein Versprechen aus V. 3 ein (Daʿat Mikra).
   - „Es war nicht möglich“: So verstehen es Daʿat Mikra und Smith/Bloch-Smith. Das Targum, die alte aramäische Übersetzung, schreibt „sie konnten nicht“ (Alter). Daʿat Mikra vermutet, dass der Text das Wort mit Absicht vermeidet. In Jehoschuas Tagen konnte man manches wirklich nicht. In den Tagen der Richter war es meist eine Frage des Wollens.
   - „Es sollte nicht sein“: So Sasson. Dann hätte Gott selbst Jehuda eine Grenze gesetzt.
 - *Was waren „eiserne Wagen“?* *Rechew barsel* (רֶכֶב בַּרְזֶל) sind Holzwagen mit Teilen aus Eisen (mehr zu Jos 17,16). In der Ebene war man mit ihnen kaum zu schlagen, in den Bergen halfen sie nichts. Israel besaß noch keine (Daʿat Mikra).
-- *Eine andere Lesart:* In der Septuaginta fehlen die Wagen. Dort heißt es, „Rechab“ habe sich widersetzt. Offenbar lasen die Übersetzer das Wort *rechew* (רֶכֶב), „Wagen“, als Namen (Sasson).
+- *Eine andere Lesart:* In der Septuaginta fehlen die Wagen. Dort heißt es, „Rechab“ (Ῥηχάβ) habe sich widersetzt. Offenbar lasen die Übersetzer das Wort *rechew* (רֶכֶב), „Wagen“, als Namen (Sasson).
 
 **20 Kalew bekommt Hebron, wie Mosche es gesagt hat, und vertreibt von dort die drei Anakiter.**
 Mosche hatte ihm das Land versprochen, weil er als Kundschafter nicht verzagte (Num 14,24; Dtn 1,36). Wie Kalew das Versprechen einforderte, steht in Jos 14,6–15.
@@ -243,7 +243,7 @@ Mosche hatte ihm das Land versprochen, weil er als Kundschafter nicht verzagte (
 - *War Bet-El nicht längst besiegt?* Die Männer der Stadt hatten Ai geholfen (Jos 8,17). Nach Daʿat Mikra zogen sie sich nach der Niederlage hinter ihre Mauern zurück, und deshalb blieb der Ort übrig.
 - *Was fand man in Bet-El?* Man sucht die Stadt in Betin, etwa 17 Kilometer nördlich von Jerusalem. Die befestigte kanaanäische Stadt ging gegen Ende des 13. oder am Anfang des 12. Jh. v. in einem großen Brand unter. Danach baute man einfacher und anders, und kleine Figuren einer Göttin, vorher häufig, wurden selten. Olam ha-Tanach findet, dass das zu unserem Bericht passt. Vorsichtiger sind andere: Die Grabung wurde schlecht dokumentiert, und von einem Brand sagt der Text nichts (Smith/Bloch-Smith, Sasson).
 - *Oder ist Schilo gemeint?* *Bet-El* (בֵּית־אֵל) heißt „Haus Gottes“, und so konnte jeder Ort mit einem Heiligtum heißen. Shulman hält es darum für möglich, dass hier Schilo gemeint ist. „Der Ewige war mit ihnen“ hieße dann: Sie brachten die Lade dorthin (Jos 18,1). Er nennt das selbst eine Vermutung.
-- *Eine andere Lesart:* In einigen griechischen Handschriften steht „*Jehuda* war mit ihnen“. Im Hebräischen sehen der Gottesname und „Jehuda“ einander sehr ähnlich (Sasson, Smith/Bloch-Smith).
+- *Eine andere Lesart:* In einigen griechischen Handschriften steht „*Jehuda* war mit ihnen“ (Ἰούδας μετ’ αὐτῶν). Im Hebräischen sehen der Gottesname und „Jehuda“ einander sehr ähnlich (Sasson, Smith/Bloch-Smith).
 
 **23 Das Haus Josef lässt Bet-El auskundschaften. Früher hieß die Stadt Lus.**
 - *Was taten sie genau?* *Wa-jatiru* (וַיָּתִירוּ) kommt von dem Verb, das auch die Kundschafter Mosches beschreibt, *la-tur* (לָתוּר, Num 13,16). Das Heer blieb in einiger Entfernung. Einige Männer beobachteten die Stadt und warteten auf eine Gelegenheit (Daʿat Mikra, Olam ha-Tanach).
@@ -254,7 +254,7 @@ Mosche hatte ihm das Land versprochen, weil er als Kundschafter nicht verzagte (
   - Ein geheimer Weg: So Alter und Daʿat Mikra. In manchen kanaanäischen Städten führte ein verborgener Gang nach draußen. Daʿat Mikra meint, die Späher hätten den Mann erst bemerkt, als er schon draußen war, und so gemerkt, dass es einen solchen Weg gab.
   - Ein Wasserschacht oder eine Nebenpforte: Daran denken Sasson und Smith/Bloch-Smith. Auf ähnliche Weise kam vielleicht später David nach Jerusalem hinein (2 Sam 5,8).
 - *Was versprechen sie ihm?* *Chesed* (חֶסֶד), Güte und Treue. Dasselbe Wort steht zwischen Rachaw und den Kundschaftern in Jericho (Jos 2,12.14). Gemeint ist: Du und deine Familie bleibt am Leben (Daʿat Mikra).
-- *War er ein Verräter?* Aus der Sicht seiner Stadt ja (Sasson mit Josephus). Der hebräische Text urteilt nicht und sagt auch nicht, ob der Mann eine Wahl hatte. In der Septuaginta heißt es, die Späher hätten ihn ergriffen (Sasson), und so stellt es sich auch Daʿat Mikra vor.
+- *War er ein Verräter?* Aus der Sicht seiner Stadt ja (Sasson mit Josephus). Der hebräische Text urteilt nicht und sagt auch nicht, ob der Mann eine Wahl hatte. In der Septuaginta heißt es, die Späher hätten ihn ergriffen (ἔλαβον) (Sasson), und so stellt es sich auch Daʿat Mikra vor.
 - *Fürchtete man solche Leute auch anderswo?* Ja. Aus Babylon ist eine Anfrage an die Götter Schamasch und Adad erhalten, aus der Zeit des Königs Samsu-ditana, eines Nachfolgers Hammurapis. Man wollte wissen, ob ein angesehener Bürger heimlich mit dem Feind verhandeln und ihm das Stadttor öffnen werde (Sasson).
 
 **25 Er zeigt ihnen den Zugang zur Stadt. Sie schlagen die Stadt mit dem Schwert, den Mann aber und seine ganze Familie lassen sie gehen.**
@@ -294,7 +294,7 @@ Der Schlüsselsatz des Kapitels. Jetzt wäre es möglich gewesen (Daʿat Mikra).
 **29 Efrajim vertreibt die Kanaaniter in Geser nicht. So wohnen die Kanaaniter mitten unter ihnen in Geser.**
 - *Warum war Geser so begehrt?* Die Stadt bewachte die Straße von der Küste hinauf nach Jerusalem und weiter zum Jordan (Daʿat Mikra, Olam ha-Tanach). Ihr König war unter Jehoschua gefallen, die Stadt selbst nicht (Jos 10,33).
 - *Wie lange blieb es so?* Bis zu Schlomo. Da eroberte der Pharao Geser und gab es seiner Tochter zur Hochzeit mit (1 Kön 9,16; mehr zu Jos 16,10).
-- *Was fehlt hier?* In Jos 16,10 müssen die Kanaaniter von Geser Fron leisten, in unserem Vers steht davon nichts. Die Septuaginta ergänzt es (Smith/Bloch-Smith). Nach Daʿat Mikra kam es dazu erst später.
+- *Was fehlt hier?* In Jos 16,10 müssen die Kanaaniter von Geser Fron leisten, in unserem Vers steht davon nichts. Die Septuaginta ergänzt es (ἐγένετο εἰς φόρον) (Smith/Bloch-Smith). Nach Daʿat Mikra kam es dazu erst später.
 - *Was fand man in Geser?* Um 1200 v. war der Ort eine Weile fast leer, vielleicht nach dem Feldzug des Pharaos Merenptah. Danach stand dort wieder eine ummauerte Stadt, in der man auch Geschirr der Philister benutzte. Ein großes Tor und ein Palast aus dem 10. Jh. v. werden mit Schlomo verbunden (1 Kön 9,15–17). Zerstört wurde Geser mehrmals, aber keine dieser Zerstörungen schreibt unser Buch Israel zu (Smith/Bloch-Smith).
 
 **30 Sewulun vertreibt die Bewohner von Kitron und Nahalol nicht. So wohnen die Kanaaniter mitten unter ihnen und müssen Fronarbeit leisten.**
@@ -335,7 +335,7 @@ Der Tiefpunkt der Liste. Hier vertreibt nicht Israel, hier wird Israel vertriebe
 Was Dan nicht schaffte, gelang später dem stärkeren Nachbarn (Daʿat Mikra).
 - *Wo ist das?* Rund um das Tal von Ajalon westlich von Jerusalem, wo Jehoschua einst den Mond stillstehen ließ (Jos 10,12). Schaalwim setzt Olam ha-Tanach mit Selbit am Rand dieses Tals gleich, denn der Name klingt noch nach. Gegraben hat man dort 1949 und nur eine Synagoge der Samaritaner aus dem 4. oder 5. Jh. n. gefunden (Smith/Bloch-Smith).
   - Ajalon und Har-Cheres: Der Name Ajalon lebte im Dorf Jalo fort (Daʿat Mikra, Olam ha-Tanach). Schon ein Amarnabrief aus dem 14. Jh. v. nennt die Stadt „Ajjaluna“. An Har-Cheres könnten zwei Ruinen in den Bergen am Rand des Tals erinnern, Chirbet Hirscha und Chirbet Harsis. Gesichert ist keiner der Orte (Smith/Bloch-Smith).
-- *Was bedeuten die Namen?* In *Schaalwim* (וּבְשַׁעַלְבִים) hört man „Fuchs“, in *Ajalon* (אַיָּלוֹן) „Hirsch“. Die griechischen Übersetzer machten daraus in einigen Handschriften eine Gegend mit Bären und Füchsen (Sasson).
+- *Was bedeuten die Namen?* In *Schaalwim* (וּבְשַׁעַלְבִים) hört man „Fuchs“, in *Ajalon* (אַיָּלוֹן) „Hirsch“. Die griechischen Übersetzer machten daraus in einigen Handschriften eine Gegend mit Bären (ἄρκοι) und Füchsen (ἀλώπεκες) (Sasson).
 - *Ist Har-Cheres der „Sonnenberg“?* *Cheres* (חֶרֶס) ist ein seltenes Wort für „Sonne“ (vgl. 14,18).
   - Bet-Schemesch: So Daʿat Mikra, denn *Schemesch* (שֶׁמֶשׁ) heißt ebenfalls „Sonne“.
   - Ein anderer Ort: So Olam ha-Tanach. Gemeint sei der Rand des Gebirges Efrajim, wo auch Timnat-Cheres liegt, die Grabstätte Jehoschuas (2,9).
@@ -346,5 +346,5 @@ Mit diesem rätselhaften Satz endet das Kapitel.
 - *Wozu steht das hier?*
   - Noch eine Gegend, die übrig blieb: So vorsichtig Daʿat Mikra. Auch im Negev und in der Wüste Juda saßen noch Amoriter.
   - Eine Erinnerung an das Ganze: So Olam ha-Tanach. Die kurze Angabe steht für die Grenze des verheißenen Landes. Am Ende der langen Liste sieht man, wie weit Zusage und Wirklichkeit auseinanderliegen.
-  - Es geht um Edom: Einige griechische Handschriften nennen an dieser Stelle die Edomiter. Zur Gegend würde das passen (Sasson, Smith/Bloch-Smith).
+  - Es geht um Edom: Einige griechische Handschriften nennen an dieser Stelle die Edomiter (ὁ Ἰδουμαῖος). Zur Gegend würde das passen (Sasson, Smith/Bloch-Smith).
 - *Wie geht es weiter?* Kein Wort des Tadels fällt in diesem Kapitel. Es zählt nur auf. Das Urteil spricht gleich danach der Bote Gottes: „Was habt ihr da getan?“ (2,2). Erst dadurch wird aus der Liste eine Anklage (Hattin, ähnlich Olam ha-Tanach).

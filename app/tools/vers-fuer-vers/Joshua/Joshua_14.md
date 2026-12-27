@@ -24,10 +24,10 @@ Den Befehl enthält Num 34,13. „Los“, hebräisch *goral* (בְּגוֹרַל
 - *Wenn Elasar das Ergebnis schon kannte, wozu dann noch losen?* So fragt der Talmud selbst. Raschi antwortet, dass die Leute ruhig werden sollten. Sie hörten zuerst die Ansage und sahen dann, wie das Los sie bestätigte. Daʿat Mikra vergleicht Schaul: Auch er war schon heimlich gesalbt, als ihn vor allen Stämmen das Los traf (1 Sam 10,1.20–21).
 - *Verteilte man auch anderswo Land durch das Los?* Ja.
   - In Babylonien teilten Erben einen gemeinsamen Besitz auf, indem sie losten (Dozeman mit A. M. Kitz).
-  - Bei den Griechen teilte man so die Äcker einer neuen Stadt auf. Olam ha-Tanach nennt den 6. Gesang der Odyssee und Platons „Gesetze“ (745). Sogar das griechische Wort für „Erbe“ hängt mit dem Wort für „Los“ zusammen (Dozeman mit Kitz).
+  - Bei den Griechen teilte man so die Äcker einer neuen Stadt auf. Olam ha-Tanach nennt den 6. Gesang der Odyssee und Platons „Gesetze“ (745). Sogar das griechische Wort für „Erbe“ (κληρονομία) hängt mit dem Wort für „Los“ (κλῆρος) zusammen (Dozeman mit Kitz).
 - *Zählten auch die Größe und die Wünsche der Stämme?* Nach Num 26,54 soll ein großer Stamm viel erhalten. Unser Vers spricht nur vom Los. Dass jemand sein Gebiet zu klein findet, kommt in 17,14–18 vor. Wie Zahl und Los zusammenpassen, steht zu Num 26,55–56.
 - *War das Ergebnis ganz offen?* Shulman meint: nicht ganz. Schon Jaakow habe mit seinem Segen ungefähr angedeutet, welcher Stamm wo wohnen wird (Gen 49). Auch deshalb habe später kaum jemand die Zuteilung angefochten.
-- *Eine andere Lesart:* In der Septuaginta gibt Gott den Befehl „durch Jehoschua“ und nicht durch Mosche (Dozeman).
+- *Eine andere Lesart:* In der Septuaginta gibt Gott den Befehl „durch Jehoschua“ (ἐν χειρὶ Ἰησοῦ) und nicht durch Mosche (Dozeman).
 
 **3–4 Denn den zweieinhalb Stämmen hatte Mosche ihr Erbe jenseits des Jordan gegeben, den Leviten aber gab er kein Erbe unter ihnen. Die Söhne Josefs waren nämlich zwei Stämme, Menasche und Efrajim. Den Leviten gab man keinen Teil am Land, nur Städte zum Wohnen und die Weideflächen darum für ihr Vieh und ihren Besitz.**
 Die beiden Verse rechnen vor, wie man auf neuneinhalb kommt.
@@ -65,7 +65,7 @@ Es ist das erste Gespräch der beiden, das die Bibel überliefert (Shulman). Kal
 
 **7 „Vierzig Jahre war ich alt, als mich Mosche, der Diener des Ewigen, von Kadesch-Barnea aussandte, das Land auszukundschaften. Ich brachte ihm Antwort, so wie es mir ums Herz war.“**
 Wie alt Kalew damals war, erfährt man nur hier.
-- *Was heißt „wie es mir ums Herz war“?* Wörtlich: *kaascher im lewawi* (כַּאֲשֶׁר עִם־לְבָבִי), „wie es mit meinem Herzen war“. Er redete ehrlich (Alter). Er lief nicht den anderen nach und fürchtete auch nicht die Wut des Volkes, das ihn steinigen wollte (Num 14,10; Daʿat Mikra). Die Septuaginta schreibt: „nach *seinem* Sinn“, also so, wie Mosche oder Gott es wollte (Dozeman).
+- *Was heißt „wie es mir ums Herz war“?* Wörtlich: *kaascher im lewawi* (כַּאֲשֶׁר עִם־לְבָבִי), „wie es mit meinem Herzen war“. Er redete ehrlich (Alter). Er lief nicht den anderen nach und fürchtete auch nicht die Wut des Volkes, das ihn steinigen wollte (Num 14,10; Daʿat Mikra). Die Septuaginta schreibt: „nach *seinem* Sinn“ (κατὰ τὸν νοῦν αὐτοῦ), also so, wie Mosche oder Gott es wollte (Dozeman).
 - *Warum sagt er „mich“ und nicht „uns“?* Jehoschua war doch auch dabei.
   - Er will nicht die ganze Geschichte erzählen: So Daʿat Mikra. Er will seinen Anspruch begründen, und der betrifft nur ihn.
   - Kalew steht für sich: Olam ha-Tanach bemerkt, dass Jehoschua in dieser Rede nirgends als Kundschafter vorkommt. Ähnlich erzählt Mosche in Dtn 1,22–36.
@@ -110,7 +110,7 @@ Kalew wiederholt fast wörtlich, womit die anderen Kundschafter das Volk erschre
 - *Riesen oder ein Volk?* Alter übersetzt *anakim* (עֲנָקִים) hier mit „Riesen“ und nicht als Volksnamen. Es geht um die übergroßen Gegner, vor denen sich die Kundschafter wie Heuschrecken fühlten (Num 13,33). Zu den Anakitern siehe Num 13,22 und Jos 11,21–22.
 - *Warum „vielleicht“?* Gott hatte es ihm doch versprochen.
   - Aus Demut: So Daʿat Mikra mit dem Midrasch Tanchuma. *Ulai* (אוּלַי), „vielleicht“, klingt hier wie ein Gebet. Gerechte halten eine Zusage nicht für einen Besitz. Auch wenn Gott ihnen etwas versprochen hat, bleiben sie ehrfürchtig.
-  - Als Hoffnung: So Dozeman. Kalew rechnet mit Gottes Beistand, aber er verfügt nicht über ihn. Die Septuaginta formuliert bestimmter: „Wenn der Ewige mit mir ist, werde ich sie vernichten.“
+  - Als Hoffnung: So Dozeman. Kalew rechnet mit Gottes Beistand, aber er verfügt nicht über ihn. Die Septuaginta formuliert bestimmter: „Wenn der Ewige mit mir ist, werde ich sie vernichten (ἐξολεθρεύσω).“
 - *„Obwohl“ statt „dass“:* Olam ha-Tanach versteht das Wort *ki* (כִּי) hier als „auch wenn“: Gib mir das Bergland, auch wenn dort Riesen wohnen! So steht es auch in 17,18, wo Jehoschua von den eisernen Wagen spricht.
 
 **13 Da segnet ihn Jehoschua und gibt Kalew, dem Sohn Jefunnes, Hebron als Erbe.**
@@ -138,7 +138,7 @@ Zum Schluss kommt der alte Name der Stadt, der schon in der Geschichte Saras ste
   - Stadt eines Mannes namens Arba: So erklärt es unser Vers. Nach 15,13 war er der Vater Enaks. Damit niemand an die Zahl Vier denkt, steht ausdrücklich *ha-adam* (הָאָדָם) dabei, „der Mann“ (Daʿat Mikra).
   - Stadt der vier Viertel: So viele Forscher (bei Alter und Olam ha-Tanach). Vielleicht wohnten dort auch vier Familien. Daʿat Mikra erwähnt, dass sich Hebron über vier Hügel erstreckt und dass der Name „Hebron“ (חֶבְרוֹן) an „verbinden“ anklingt. Dann hätten sich mehrere Siedlungen zusammengeschlossen.
   - Stadt der vier Paare: So Rabbi Jizchak im Talmud (Eruvin 53a). Begraben sind dort Adam und Chawa, Awraham und Sara, Jizchak und Riwka, Jaakow und Lea. Shulman erinnert daran, dass der Bibeltext selbst den Namen anders erklärt, nämlich mit dem Mann Arba.
-  - Die Septuaginta nennt die Stadt „Stadt des Arbok“ (Dozeman).
+  - Die Septuaginta nennt die Stadt „Stadt des Arbok“ (πόλις Ἀρβόκ) (Dozeman).
 - *Wie passen Arba und die drei Riesen zusammen?* In Num 13,22 leben in Hebron Achiman, Scheschai und Talmai. Nach Ramban ist Arba ihr Stammvater (bei Shulman).
 - *Warum steht hier noch einmal „das Land hatte Ruhe“?* Genau so endete schon 11,23. Im ganzen Buch steht *schaketa* (שָׁקְטָה), „es hatte Ruhe“, nur an diesen beiden Stellen.
   - Ein Hinweis auf die Zeit: So Daʿat Mikra. Kalews Kampf um Hebron gehört noch zu den Kriegen, die Kap. 11 zusammenfasst. Dort war für Einzelheiten kein Platz.

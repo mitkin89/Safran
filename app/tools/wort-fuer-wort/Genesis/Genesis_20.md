@@ -28,7 +28,7 @@ Schlagworte: Wortspiel
 **Für Profis**
 
 - **Ein Satz aus der Geschichte Jizchaks?**
-  - *Lesarten:* Nach „Meine Schwester ist sie“ geht es in der Septuaginta weiter: „Denn er fürchtete sich zu sagen: Sie ist meine Frau, damit die Männer der Stadt ihn nicht ihretwegen töteten.“ Im hebräischen Text und beim Samaritaner fehlt das. Origenes versah die Worte mit dem Zeichen für Zusätze (bei Field).
+  - *Lesarten:* Nach „Meine Schwester ist sie“ geht es in der Septuaginta weiter: „Denn er fürchtete sich (ἐφοβήθη) zu sagen: Sie ist meine Frau, damit die Männer der Stadt ihn nicht ihretwegen töteten.“ Im hebräischen Text und beim Samaritaner fehlt das. Origenes versah die Worte mit dem Zeichen für Zusätze (bei Field).
   - *Wie kam es dazu?* Fast dasselbe steht in 26,7 über Jizchak, der seine Frau ebenfalls als Schwester ausgibt. Wer beide Geschichten kannte, konnte die Lücke hier leicht füllen.
   - *Urteil:* Wenham sieht eine Angleichung an 26,7.
 
@@ -62,7 +62,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **„Ein *unwissendes* Volk“**
-  - *Lesarten:* Der hebräische Text und der Samaritaner haben „ein Volk, auch wenn es gerecht ist“ (גוי גם צדיק). In der Septuaginta steht wohl „ein unwissendes und gerechtes Volk“, ebenso in der Vulgata. Origenes kennzeichnete „unwissend“ als Zusatz (bei Field).
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben „ein Volk, auch wenn es gerecht ist“ (גוי גם צדיק). In der Septuaginta steht wohl „ein unwissendes und gerechtes Volk“ (ἔθνος ἀγνοοῦν καὶ δίκαιον), ebenso in der Vulgata. Origenes kennzeichnete „unwissend“ (ἀγνοοῦν) als Zusatz (bei Field).
   - *Wie kam es dazu?* Das Wort passt zu Vers 5: Dort erklärt Awimelech, dass man ihn getäuscht hat.
   - *Urteil:* Offen. Hamilton führt die Lesart an, ohne über sie zu entscheiden. Umstritten ist etwas anderes: Manche möchten „Volk“ ganz streichen und lesen „Willst du auch einen Gerechten töten?“ Dafür gibt es keinen Zeugen. Wenham hält die Änderung für unnötig, Alter lehnt sie ab.
 
@@ -189,7 +189,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Als Gott mich umherirren *ließen*“** (hit'u, הִתְעוּ): Das Verb steht in der Mehrzahl. Gewöhnlich steht bei dem einen Gott die Einzahl (siehe Karte „Mehrzahlform für einen“). HALOT nennt weitere Stellen dieser Art, darunter 35,7. Raschi zur Stelle erklärt: Wörter für Gott und für Herrschaft stehen oft in der Mehrzahl. Er verweist auf 2 Samuel 7,23. Möglich ist auch, dass Awraham sich dem fremden König anpasst, für den es viele Götter gibt. Zum samaritanischen Text siehe unten.
-- **Übersetzungen:** Der eine Gott: Hirsch, Wenham, Hamilton, NJPS. „Gottesmächte“: Buber-Rosenzweig. „Die *Götter*“: Alter, weil Awraham zu einem König spricht, der vom einen Gott nichts weiß. Targum Onkelos trennt die Mehrzahl ganz von Gott: Die *Völker* irrten ihren Machwerken nach, mich aber brachte Gott sich nahe. Septuaginta und Peschitta meiden das „Irren“: Gott „führte mich heraus“.
+- **Übersetzungen:** Der eine Gott: Hirsch, Wenham, Hamilton, NJPS. „Gottesmächte“: Buber-Rosenzweig. „Die *Götter*“: Alter, weil Awraham zu einem König spricht, der vom einen Gott nichts weiß. Targum Onkelos trennt die Mehrzahl ganz von Gott: Die *Völker* irrten ihren Machwerken nach, mich aber brachte Gott sich nahe. Septuaginta und Peschitta meiden das „Irren“: Gott „führte mich heraus“ (ἐξήγαγέν με).
 - **„An *den* ganzen Ort“** (kol ha-makom, כָּל־הַמָּקוֹם): „Jeder Ort“ hat sonst keinen Artikel (Gesenius § 127e). Joüon erklärt ihn durch den folgenden Nebensatz, der den Ort näher bestimmt (S. 563).
 - **Übersetzungen:** *Chessed* ist „Güte“ oder „Huld“: Hirsch, Alter, Buber-Rosenzweig. Ein „Gefallen“: Wenham. Eine „Abmachung“: Hamilton. In dem Wort stecke hier die Treue, zu der Sara sich verpflichtet.
 
@@ -220,7 +220,7 @@ Schlagworte: Plural · Gottesname · Textvarianten
 **Für Profis**
 
 - **Tausend Silberstücke, zu früh genannt**
-  - *Lesarten:* Der Samaritaner beginnt die Liste der Geschenke mit „tausend Silber“ (אלף כסף). Auch die Septuaginta nennt hier schon tausend Doppeldrachmen. Im hebräischen Text kommt das Silber erst in Vers 16 vor.
+  - *Lesarten:* Der Samaritaner beginnt die Liste der Geschenke mit „tausend Silber“ (אלף כסף). Auch die Septuaginta nennt hier schon tausend Doppeldrachmen (χίλια δίδραχμα). Im hebräischen Text kommt das Silber erst in Vers 16 vor.
   - *Wie kam es dazu?* Der Betrag wurde aus Vers 16 vorgezogen, damit die Liste vollständig ist.
   - *Urteil:* Für Wenham ist es eine Angleichung an Vers 16.
 
@@ -248,10 +248,10 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Decke der Augen“** (kesut enajim, כְּסוּת עֵינַיִם): Ein Bild, das nicht erklärt wird. Raschi zur Stelle versteht: Das Geschenk verdeckt den *anderen* die Augen, damit sie Sara nicht verachten. HALOT deutet ähnlich: Es bestätigt, dass ihr guter Ruf unversehrt ist. Als Gegenmeinung nennt HALOT einen wirklichen Schleier.
-- **Übersetzungen:** Ein Schutz vor den Leuten: Hirsch („Augenschutz“), Alter (ein Schild gegen tadelnde Blicke). Ein Zeichen, dass Sara entlastet ist: NJPS. Eine Entschädigung: Wenham. „Augenschleier“: Buber-Rosenzweig. Eine Ehrung: Targum Onkelos und die Septuaginta („zur Ehre deines Angesichts“).
+- **Übersetzungen:** Ein Schutz vor den Leuten: Hirsch („Augenschutz“), Alter (ein Schild gegen tadelnde Blicke). Ein Zeichen, dass Sara entlastet ist: NJPS. Eine Entschädigung: Wenham. „Augenschleier“: Buber-Rosenzweig. Eine Ehrung: Targum Onkelos und die Septuaginta („zur Ehre deines Angesichts“, εἰς τιμὴν τοῦ προσώπου σου).
 - **„Es“ oder „er“?** (hu, הוּא): Die Decke kann das Silber sein oder Awraham selbst. Beides ist möglich.
 - **„Und bei allen bist du gerechtfertigt“** (we-nochachat, וְנֹכָחַת): Eine schwierige Form. So wie sie dasteht, ist sie ein Partizip ohne „du“. Gesenius liest stattdessen ein Perfekt, „du bist gerechtfertigt“ (§ 116s). Ibn Esra versteht „belehrt“. Ramban hört, dass Sara weiter mit dem König streitet. Die Masora schützt die seltene Form mit dem Vermerk „einmalig“ (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „Gerechtfertigt“: Wenham, Hamilton, Alter, ähnlich HALOT. Anderen offen begegnen: Hirsch. Als Mahnung hört es wohl die Septuaginta: „*Sei* in allem wahrhaftig!“ Auch das *kol* (כֹּל) davor ist strittig. „Vor *allen Leuten*“ verstehen Hirsch, Alter und die NJPS, „in *allem*, was geschehen ist“ Wenham und Hamilton. Hamiltons Grund: Die Leute um Sara hat der Vers schon genannt.
+- **Übersetzungen:** „Gerechtfertigt“: Wenham, Hamilton, Alter, ähnlich HALOT. Anderen offen begegnen: Hirsch. Als Mahnung hört es wohl die Septuaginta: „*Sei* in allem wahrhaftig!“ (πάντα ἀλήθευσον) Auch das *kol* (כֹּל) davor ist strittig. „Vor *allen Leuten*“ verstehen Hirsch, Alter und die NJPS, „in *allem*, was geschehen ist“ Wenham und Hamilton. Hamiltons Grund: Die Leute um Sara hat der Vers schon genannt.
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Masora
 

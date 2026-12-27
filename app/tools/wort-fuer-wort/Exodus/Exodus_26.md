@@ -324,7 +324,7 @@ Schlagworte: Stiftszelt · Klang
 
 **Für Fortgeschrittene**
 
-- **Haken oder Kapitelle?** Die Peschitta und die Septuaginta verstehen *wawim* als den Kopf der Säule. Raschi zur Stelle beschreibt oben gekrümmte Haken, auf denen eine Stange liegt. Um sie ist der Vorhang gewickelt.
+- **Haken oder Kapitelle?** Die Peschitta und die Septuaginta verstehen *wawim* als den Kopf der Säule (κεφαλίδες). Raschi zur Stelle beschreibt oben gekrümmte Haken, auf denen eine Stange liegt. Um sie ist der Vorhang gewickelt.
 - **Übersetzungen:** „Haken“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Stifte“: Buber-Rosenzweig.
 
 ## Exodus 26,33
@@ -337,7 +337,7 @@ Schlagworte: Stiftszelt · Klang
 **Für Fortgeschrittene**
 
 - **„Er soll scheiden“** (we-hiwdila, וְהִבְדִּילָה): Hifil von בדל. Mit „zwischen … und zwischen“ (ben … u-wen) steht es auch in Genesis 1,4, wo Gott Licht und Dunkel trennt. Alter weist auf diesen Anklang hin.
-- **„Unter die Haken“** (tachat ha-kerasim, תַּחַת הַקְּרָסִים): *Kerasim* mit Samech sind die Haken der Decke aus Vers 6. Fast gleich klingt das Wort für „Bretter“ mit Schin (קרשים). Die Septuaginta und die Peschitta lasen wohl dieses Wort. Mit den Haken lässt sich rechnen: Fünf Bahnen zu vier Ellen ergeben zwanzig Ellen bis zum Vorhang. So Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, wie weit innen der Vorhang hängt.**
+- **„Unter die Haken“** (tachat ha-kerasim, תַּחַת הַקְּרָסִים): *Kerasim* mit Samech sind die Haken der Decke aus Vers 6. Fast gleich klingt das Wort für „Bretter“ mit Schin (קרשים). Die Septuaginta (στύλους) und die Peschitta lasen wohl dieses Wort. Mit den Haken lässt sich rechnen: Fünf Bahnen zu vier Ellen ergeben zwanzig Ellen bis zum Vorhang. So Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, wie weit innen der Vorhang hängt.**
 
 Schlagworte: Steigerung · Textvarianten
 
@@ -349,7 +349,7 @@ Schlagworte: Steigerung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- ***Kapporet* oder *parochet*?** Die Septuaginta übersetzt: „Du sollst die Lade *mit dem Vorhang* verhüllen.“ Sie las wohl הפרכת statt הכפרת. Nur die Folge der Buchstaben ist anders. Der hebräische Text passt zu 25,21: Die Platte liegt auf der Lade.
+- ***Kapporet* oder *parochet*?** Die Septuaginta (τῷ καταπετάσματι) übersetzt: „Du sollst die Lade *mit dem Vorhang* verhüllen.“ Sie las wohl הפרכת statt הכפרת. Nur die Folge der Buchstaben ist anders. Der hebräische Text passt zu 25,21: Die Platte liegt auf der Lade.
 
 Schlagworte: Textvarianten
 

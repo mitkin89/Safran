@@ -26,7 +26,7 @@ Schlagworte: Übersetzungsfrage
 - **Was heißt „gut“?** HALOT versteht hier „schön“. Raschbam wendet ein: Jede Mutter versteckt ihr Kind, ob schön oder nicht. „Gut“ heiße hier „lebensfähig“, denn das Kind kam zu früh. Raschi zur Stelle: Das Haus füllte sich mit Licht.
 - **Übersetzungen:** „Schön, wohlgebildet“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt („stattlich“), Buber-Rosenzweig („wohlbeschaffen“). „Gut“: Hirsch.
 - **Ein großer Buchstabe:** Die Masora verlangt für *tow* ein großes Tet (Berlin, Ms. or. quart. 9; London, Add. Ms. 21160). So fällt das Wort auch dem Auge auf.
-- **„Sie sahen“:** In der Septuaginta handeln beide Eltern.
+- **„Sie sahen“:** In der Septuaginta handeln beide Eltern (ἰδόντες).
 
 Schlagworte: Wortwahl
 
@@ -161,7 +161,7 @@ Schlagworte: Namen · Ägypten
 **Für Fortgeschrittene**
 
 - **„Er sah auf ihre Lasten“** (wajar be-siwlotam, וַיַּרְא בְּסִבְלֹתָם): „Sehen“ mit *be-* heißt hier „mit Anteilnahme ansehen“. Raschi zur Stelle: Er richtete Augen und Herz darauf. Danach steht „sehen“ noch einmal, nun einfach mit Objekt.
-- **„Seine Brüder“** (echaw, אֶחָיו): Zweimal im Vers. Am Ende sind es sicher Hebräer. Für den Anfang ist das umstritten: Ibn Esra denkt an die Ägypter, unter denen Mosche aufwuchs. Sarna versteht beide Male die Hebräer. Die Septuaginta fügt beide Male „die Söhne Jisraels“ hinzu. **Davon hängt ab, ob Mosche schon als Bruder hinausgeht oder erst durch das, was er sieht, zum Bruder wird.**
+- **„Seine Brüder“** (echaw, אֶחָיו): Zweimal im Vers. Am Ende sind es sicher Hebräer. Für den Anfang ist das umstritten: Ibn Esra denkt an die Ägypter, unter denen Mosche aufwuchs. Sarna versteht beide Male die Hebräer. Die Septuaginta fügt beide Male „die Söhne Jisraels“ (οἱ υἱοὶ Ἰσραήλ) hinzu. **Davon hängt ab, ob Mosche schon als Bruder hinausgeht oder erst durch das, was er sieht, zum Bruder wird.**
 
 Schlagworte: Leitwort
 
@@ -206,12 +206,12 @@ Schlagworte: Recht
 - **Übersetzungen:** „Oberhaupt“ oder „Oberer“, ohne „Mann“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Zu einem *Manne* …, zu einem Fürsten und Richter“: Hirsch.
 - **„Sagst du?“:** Raschi nimmt *omer* auch wörtlich: Mosche habe den Ägypter mit einem *Wort* getötet, mit dem Gottesnamen.
 - **„Wahrlich“** (achen, אָכֵן): Das Wort zeigt eine plötzliche Einsicht: „also doch!“ Jaakow sagt es in Genesis 28,16. Raschbam erklärt: nicht so, wie ich dachte, als ich ihn verscharrte. „Er sagte“ heißt hier „er dachte“ (Merwe S. 390).
-- **„Gestern“:** Septuaginta und Peschitta ergänzen: „wie du *gestern* den Ägypter getötet hast“.
+- **„Gestern“:** Septuaginta und Peschitta ergänzen: „wie du *gestern* den Ägypter getötet hast“ (ἐχθές).
 
 **Für Profis**
 
 - **„Wie du *gestern* den Ägypter getötet hast“**
-  - *Lesarten:* „Gestern“ haben die Septuaginta und die Peschitta. Im hebräischen Text und beim Samaritaner fehlt es.
+  - *Lesarten:* „Gestern“ (ἐχθές) haben die Septuaginta und die Peschitta. Im hebräischen Text und beim Samaritaner fehlt es.
   - *Wie kam es dazu?* Entweder ergänzte jemand das Wort, denn Vers 13 spielt „am zweiten Tag“. Oder es fiel aus: „Gestern“ (אתמול) und „den Ägypter“ (את המצרי) beginnen beide mit את (D. N. Freedman, bei Propp).
   - *Urteil:* Offen. Propp neigt vorsichtig zum Zusatz. Am Sinn ändert sich nichts.
 
@@ -226,14 +226,14 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zweimal *wajeschew*** (וַיֵּשֶׁב): Das Verb heißt „wohnen“ und „sitzen“. Raschi zur Stelle trennt: Erst blieb er *im Land*, dann setzte er sich *an den Brunnen*. Raschbam versteht den ersten Satz als Überschrift, die der zweite ausführt. Septuaginta und Peschitta glätten: Er „kam“ oder „ging“ in das Land.
+- **Zweimal *wajeschew*** (וַיֵּשֶׁב): Das Verb heißt „wohnen“ und „sitzen“. Raschi zur Stelle trennt: Erst blieb er *im Land*, dann setzte er sich *an den Brunnen*. Raschbam versteht den ersten Satz als Überschrift, die der zweite ausführt. Septuaginta und Peschitta glätten: Er „kam“ (ἐλθών) oder „ging“ in das Land.
 - **Übersetzungen:** Zwei Verben: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt. Beide Male dasselbe Verb: Philippson („rastete“), Buber-Rosenzweig („verweilte“).
 - **„*Der* Brunnen“** (ha-beer, הַבְּאֵר): Er wurde noch nicht genannt und hat doch den Artikel. Gemeint ist ein bestimmter, dem Leser unbekannter Brunnen, „ein Brunnen“ (Joüon S. 479).
 
 **Für Profis**
 
 - **Zweimal „er ließ sich nieder“**
-  - *Lesarten:* Der hebräische Text hat zweimal dasselbe Verb, im Land Midjan und am Brunnen. Die Peschitta sagt zuerst „er *ging* in das Land Midjan“. Die Septuaginta hat beides: Er wohnt im Land, und dann kommt er ins Land.
+  - *Lesarten:* Der hebräische Text hat zweimal dasselbe Verb, im Land Midjan und am Brunnen. Die Peschitta sagt zuerst „er *ging* in das Land Midjan“. Die Septuaginta hat beides: Er wohnt (ᾤκησεν) im Land, und dann kommt er (ἐλθών) ins Land.
   - *Wie kam es dazu?* Propp erklärt es so: Es gab zwei hebräische Fassungen, „er wohnte“ und „er ging“. Die Septuaginta kannte beide und stellte sie nebeneinander.
   - *Urteil:* Propp folgt dem hebräischen Text, weil „er ging“ in keiner hebräischen Handschrift steht. Die Wiederholung hat außerdem einen Sinn: Sie verbindet zwei Szenen, so wie „er wurde groß“ in den Versen 10 und 11.
 
@@ -253,7 +253,7 @@ Schlagworte: Wortwahl · Artikel · Textvarianten
 
 **Für Profis**
 
-- **Woher weiß die Septuaginta schon den Namen Jitro?**
+- **Woher weiß die Septuaginta schon den Namen Jitro (Ἰοθόρ)?**
   - *Lesarten:* Sie fügt hinzu, dass die Töchter „die Schafe ihres Vaters Jitro weideten“. In 4QExodᵇ steht noch ein Rest des Wortes „weidend“, dann bricht das Stück ab.
   - *Wie kam es dazu?* Der Name kommt im hebräischen Text erst in Exodus 3,1 vor. Dort weidet Mosche „die Schafe Jitros“. Von dort ist der Satz wohl hierher gewandert.
   - *Urteil:* Der Name ist wohl ein Zusatz. Der Rest aus Qumran zeigt aber, dass zumindest das „Weiden“ schon in einem hebräischen Text stand.
@@ -323,12 +323,12 @@ Schlagworte: Verdoppeltes Verb
 
 - **„Er willigte ein“** (wajoel, וַיּוֹאֶל): Hifil von יאל, „sich entschließen, bereit sein“. Raschi zur Stelle belegt den Sinn und nennt daneben einen Midrasch: Das Wort klinge wie *ala*, „Schwur“. Mosche schwor, Midjan nur mit Erlaubnis zu verlassen.
 - **Übersetzungen:** Er *stimmt zu*: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. Er *entschließt sich* selbst: Zunz-Bibel, Hirsch.
-- **„Zur Frau“:** Das steht nicht im hebräischen Text, aber im samaritanischen, in der Septuaginta und in der Peschitta.
+- **„Zur Frau“:** Das steht nicht im hebräischen Text, aber im samaritanischen, in der Septuaginta (γυναῖκα) und in der Peschitta.
 
 **Für Profis**
 
 - **Fiel „zur Frau“ aus?**
-  - *Lesarten:* „Zur Frau“ (לאשה) haben der Samaritaner, die Septuaginta, die Peschitta und eine mittelalterliche hebräische Handschrift. Im hebräischen Text gibt der Vater seine Tochter „dem Mosche“, mehr nicht.
+  - *Lesarten:* „Zur Frau“ (γυναῖκα, לאשה) haben der Samaritaner, die Septuaginta, die Peschitta und eine mittelalterliche hebräische Handschrift. Im hebräischen Text gibt der Vater seine Tochter „dem Mosche“, mehr nicht.
   - *Wie kam es dazu?* Der Zusatz läge nahe, denn so heißt es meistens. Das Wort kann aber auch ausgefallen sein: „Dem Mosche“ (למשה) und „zur Frau“ (לאשה) sehen fast gleich aus.
   - *Urteil:* Offen. Propp hält hier für möglich, dass die längere Lesart die ältere ist. Die Regel „kürzer ist älter“ gilt also nicht immer.
 
@@ -395,12 +395,12 @@ Schlagworte: Bund · Wortwahl
 
 - **„Und Gott wusste“** (wajeda elohim, וַיֵּדַע אֱלֹהִים): Was er wusste, sagt der Satz nicht. *Jada* braucht sonst meist ein Objekt. Raschi zur Stelle erklärt: Er richtete sein Herz auf sie und wandte die Augen nicht ab. In 3,7 sagt Gott selbst, was er kennt: „seine Schmerzen“. Alter hört im offenen Ende beides, das Leiden und den Plan zur Befreiung.
 - **Übersetzungen:** Gott *nahm wahr*, ohne Objekt: Zunz-Bibel („merkte“), Hirsch, Goldschmidt, Buber-Rosenzweig. Er *beschloss* zu helfen: Mendelssohn, Philippson, ähnlich Targum Onkelos.
-- **„Er wurde ihnen bekannt“:** So die Septuaginta. Sie las dieselben Buchstaben וידע als Nifal, „er gab sich zu erkennen“, und statt „Gott“ (אלהים) wohl „ihnen“ (אליהם). HALOT hält diese Lesung für erwägenswert und verweist auf 6,3. **Davon hängt ab, ob der Satz von Gottes Anteilnahme spricht oder schon von seiner Offenbarung.**
+- **„Er wurde ihnen bekannt“:** So die Septuaginta (ἐγνώσθη αὐτοῖς). Sie las dieselben Buchstaben וידע als Nifal, „er gab sich zu erkennen“, und statt „Gott“ (אלהים) wohl „ihnen“ (אליהם). HALOT hält diese Lesung für erwägenswert und verweist auf 6,3. **Davon hängt ab, ob der Satz von Gottes Anteilnahme spricht oder schon von seiner Offenbarung.**
 
 **Für Profis**
 
 - **Dieselben Buchstaben, ein anderer Satz**
-  - *Lesarten:* „Und Gott wusste“ (וידע אלהים) hat der hebräische Text. Die Septuaginta sagt: „und er gab sich ihnen zu erkennen“. Dahinter steht wohl וידע אליהם. Eine mittelalterliche hebräische Handschrift hat ebenfalls „ihnen“.
+  - *Lesarten:* „Und Gott wusste“ (וידע אלהים) hat der hebräische Text. Die Septuaginta sagt: „und er gab sich ihnen zu erkennen“ (καὶ ἐγνώσθη αὐτοῖς). Dahinter steht wohl וידע אליהם. Eine mittelalterliche hebräische Handschrift hat ebenfalls „ihnen“.
   - *Wie kam es dazu?* „Gott“ (אלהים) und „ihnen“ (אליהם) bestehen aus denselben fünf Buchstaben, nur die Reihenfolge ist anders. Das Verb bleibt gleich, man spricht es nur anders aus.
   - *Urteil:* Umstritten. Propp hält hier die Septuaginta für älter. Er vergleicht Jecheskel 20,5: Gott gab sich ihnen in Mizrajim zu erkennen. M. Greenberg und andere verteidigen den hebräischen Text.
 

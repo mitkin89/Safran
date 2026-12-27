@@ -64,7 +64,7 @@
 **Für Profis**
 
 - **Fehlt ein Satz über den Becher?**
-  - *Lesarten:* Der hebräische Text sagt nur „*dieser*“ und nennt den Kelch nicht. In der Septuaginta geht eine Frage voraus: „Warum habt ihr meinen silbernen Becher gestohlen?“ Die Peschitta schreibt: „Dies ist *der Becher*“.
+  - *Lesarten:* Der hebräische Text sagt nur „*dieser*“ und nennt den Kelch nicht. In der Septuaginta geht eine Frage voraus: „Warum habt ihr meinen silbernen Becher (τὸ κόνδυ τὸ ἀργυροῦν) gestohlen?“ Die Peschitta schreibt: „Dies ist *der Becher*“.
   - *Wie kam es dazu?* Das „dieser“ hängt in der Luft. Entweder fiel ein Satz aus, oder die Übersetzer halfen ihren Lesern.
   - *Urteil:* C. Westermann und J. Barr halten die Frage für ursprünglich, Hamilton eher nicht. Alter erklärt den hebräischen Text: Der Verwalter tut so, als wüsste jeder, worum es geht. **Ohne den Satz erfahren die Brüder zuerst nicht, was man ihnen vorwirft.**
 
@@ -274,7 +274,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Ich will mein Auge auf ihn richten“** (we-asima eni alaw, וְאָשִׂימָה עֵינִי עָלָיו): HALOT versteht nur: den Blick auf ihn richten. In Jeremia 39,12 steht fast dieselbe Wendung für „sich um jemanden kümmern“. Hört man das hier mit, dann erinnert Jehuda Josef an ein Versprechen.
-- **Übersetzungen:** Den *Blick* auf ihn richten: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Sich um ihn *kümmern*: Wenham, wie schon die Septuaginta. Sein Grund: Die Wendung drückt sonst meist Wohlwollen aus.
+- **Übersetzungen:** Den *Blick* auf ihn richten: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Sich um ihn *kümmern* (ἐπιμελοῦμαι): Wenham, wie schon die Septuaginta. Sein Grund: Die Wendung drückt sonst meist Wohlwollen aus.
 
 ## Genesis 44,22
 
@@ -354,7 +354,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Gewiss*“** (ach, אַךְ): Dieses Wort fehlte in 37,33. Zusammen mit dem doppelten Verb macht es die Aussage noch sicherer (Joüon S. 393). Trotzdem klingt sie offen: „Ich habe ihn bis jetzt nicht gesehen.“
-- **„Und *ich* sagte“** (wa-omar, וָאֹמַר): Der samaritanische Text hat „und er sagte“. Die Septuaginta hat wohl „und *ihr* sagtet“ gelesen. Dann schiebt Jaakow das Urteil den Söhnen zu. In 37,33 spricht er es selbst aus.
+- **„Und *ich* sagte“** (wa-omar, וָאֹמַר): Der samaritanische Text hat „und er sagte“. Die Septuaginta hat wohl „und *ihr* sagtet“ (καὶ εἴπατε) gelesen. Dann schiebt Jaakow das Urteil den Söhnen zu. In 37,33 spricht er es selbst aus.
 
 Schlagworte: Infinitiv · Textvarianten
 
@@ -403,7 +403,7 @@ Schlagworte: Bildsprache
 **Für Profis**
 
 - **„Nicht da“ oder „nicht *bei uns*“?**
-  - *Lesarten:* „Dass der Junge nicht da ist“ steht im hebräischen Text. „Nicht *bei uns*“ (אתנו) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* „Dass der Junge nicht da ist“ steht im hebräischen Text. „Nicht *bei uns*“ (אתנו) haben der Samaritaner, die Septuaginta (μεθ’ ἡμῶν) und die Peschitta.
   - *Wie kam es dazu?* Entweder fiel das kurze Wort aus. Oder es wurde aus Vers 30 ergänzt, wo es im selben Zusammenhang steht.
   - *Urteil:* Alter übersetzt „nicht bei uns“. Wenham bleibt beim hebräischen Text: Schon die Wortstellung sagt, dass der Junge *fehlt*, und nicht, dass es ihn nicht mehr gibt.
 

@@ -30,7 +30,7 @@ Schlagworte: Wortstellung · Doppelter Akkusativ · Übersetzungsfrage
 **Für Profis**
 
 - **„Zwei“ oder „je zwei“?**
-  - *Lesarten:* Bei den nicht reinen Tieren steht im hebräischen Text nur „zwei“ (שנים). Der Samaritaner, die Septuaginta und die Peschitta haben „zwei zwei“ (שנים שנים). Dieselben Zeugen sagen statt „ein Mann und seine Frau“ beide Male „männlich und weiblich“ (זכר ונקבה).
+  - *Lesarten:* Bei den nicht reinen Tieren steht im hebräischen Text nur „zwei“ (שנים). Der Samaritaner, die Septuaginta und die Peschitta haben „zwei zwei“ (δύο δύο, שנים שנים). Dieselben Zeugen sagen statt „ein Mann und seine Frau“ beide Male „männlich und weiblich“ (ἄρσεν καὶ θῆλυ, זכר ונקבה).
   - *Wie kam es dazu?* Entweder sprang ein Schreiber über das doppelte Wort hinweg. Oder jemand glich an: „zwei zwei“ steht auch in Vers 9, „männlich und weiblich“ gleich in Vers 3.
   - *Urteil:* Wenham hält „je zwei“ für möglicherweise ursprünglich. Dagegen ist „ein Mann und seine Frau“ für Cassuto mit Bedacht gewählt (siehe oben).
 
@@ -51,7 +51,7 @@ Schlagworte: Zahlen · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Wie wächst ein Vers?**
-  - *Lesarten:* „Von den Vögeln des Himmels“ hat der hebräische Text. Der Samaritaner fügt hinzu: „den *reinen*“ (הטהור). Die Septuaginta geht noch weiter: von den reinen Vögeln je sieben, „und von den *nicht* reinen je zwei, männlich und weiblich“.
+  - *Lesarten:* „Von den Vögeln des Himmels“ hat der hebräische Text. Der Samaritaner fügt hinzu: „den *reinen*“ (הטהור). Die Septuaginta geht noch weiter: von den reinen Vögeln je sieben, „und von den *nicht* reinen (μὴ καθαρῶν) je zwei, männlich und weiblich“.
   - *Wie kam es dazu?* Vers 2 unterscheidet reine und nicht reine Tiere. Bei den Vögeln vermisste man diese Unterscheidung und trug sie nach demselben Muster ein.
   - *Urteil:* Wenham, Hendel und Cassuto sind sich einig: Die längeren Fassungen gleichen den Vers an Vers 2 an. Der kurze hebräische Text ist der ältere.
 
@@ -292,7 +292,7 @@ Schlagworte: Leitwort · Bildsprache
 **Für Profis**
 
 - **War das Wasser „stark“ oder „hoch“?**
-  - *Lesarten:* „Fünfzehn Ellen darüber wurde das Wasser *stark*“ (גברו) sagen der hebräische Text und der Samaritaner. Die Septuaginta sagt: Es „wurde *hoch*“. Das gäbe *gawhu* (גבהו). Allerdings steht dasselbe griechische Wort auch in Vers 24, wo im Hebräischen „stark werden“ steht.
+  - *Lesarten:* „Fünfzehn Ellen darüber wurde das Wasser *stark*“ (גברו) sagen der hebräische Text und der Samaritaner. Die Septuaginta sagt: Es „wurde *hoch*“ (ὑψώθη). Das gäbe *gawhu* (גבהו). Allerdings steht dasselbe griechische Wort auch in Vers 24, wo im Hebräischen „stark werden“ steht.
   - *Wie kam es dazu?* Die beiden Wörter trennt ein Buchstabe, Resch oder He. „Stark“ steht schon in Vers 19 und konnte einem Schreiber noch im Ohr sein.
   - *Urteil:* Hendel liest „es wurde hoch“, passend zur Angabe in Ellen. Wenham und Hamilton bleiben beim hebräischen Text.
 
@@ -328,7 +328,7 @@ Schlagworte: Präpositionen · Kollektiver Singular
 **Für Profis**
 
 - **„Atem“ oder „Atem des Geistes“?**
-  - *Lesarten:* Der hebräische Text hat drei Wörter: „Atem des *Geistes* des Lebens“ (נשמת רוח חיים). So auch der Samaritaner, Targum Onkelos und die Peschitta. Die Septuaginta sagt nur „Atem des Lebens“, wie in 2,7.
+  - *Lesarten:* Der hebräische Text hat drei Wörter: „Atem des *Geistes* des Lebens“ (נשמת רוח חיים). So auch der Samaritaner, Targum Onkelos und die Peschitta. Die Septuaginta sagt nur „Atem des Lebens“ (πνοὴν ζωῆς), wie in 2,7.
   - *Wie kam es dazu?* „Atem des Lebens“ (2,7) und „Geist des Lebens“ (6,17 und 7,15) bedeuten fast dasselbe. Hier könnten beide zusammengeflossen sein. Oder die Septuaginta kürzte die Doppelung.
   - *Urteil:* Hendel hält „Geist“ für einen Zusatz nach 6,17. Alter verteidigt die Häufung: Auch 2 Samuel 22,16 stellt die beiden Wörter zusammen, um den Ausdruck zu verstärken.
 
@@ -344,7 +344,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). Raschi zur Stelle besteht auf der aktiven Form. Auch der samaritanische Text hat ein aktives Verb. **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ). Cassuto erkennt darin eine alte Stilform: ein Verb erst aktiv, dann passiv. So auch Jeremia 17,14: „Heile mich, so werde ich geheilt.“
-- **Übersetzungen:** Aktiv, „*er* löschte aus“: Septuaginta, Targum Onkelos, Buber-Rosenzweig, Alter, Wenham, Hamilton. Hirsch bleibt unbestimmt: „*es* löste … auf“. Passiv, „es *wurde* ausgelöscht“: die NJPS und die NIV. Wenham findet es unnötig, die Vokale dafür zu ändern.
+- **Übersetzungen:** Aktiv, „*er* löschte aus“ (ἐξήλειψεν): Septuaginta, Targum Onkelos, Buber-Rosenzweig, Alter, Wenham, Hamilton. Hirsch bleibt unbestimmt: „*es* löste … auf“. Passiv, „es *wurde* ausgelöscht“: die NJPS und die NIV. Wenham findet es unnötig, die Vokale dafür zu ändern.
 - **„Und was bei ihm war“** (wa'ascher itto, וַאֲשֶׁר אִתּוֹ): *Ascher* steht ohne Nomen: „die, welche“ (Waltke S. 334).
 - **Betonung:** In *wajischa'er* ist der Ton nach vorn gerückt (Gesenius § 51n). Auch der Masora fiel das auf: „einmalig mit diesem Akzent“ (Berlin, Ms. or. quart. 9).
 

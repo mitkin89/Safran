@@ -29,7 +29,7 @@ Der Bote sagt „ich“ und meint Gott, für den er spricht (Alter).
   - Es war wohl sein Wohnort: So Daʿat Mikra.
   - Der Name weckt Erinnerungen: So Hattin, Sasson und Shulman. In *Gilgal* (הַגִּלְגָּל) hatte Israel zuerst gelagert und im Land zum ersten Mal Pessach gefeiert. Von dort brach Jehoschua zu seinen Siegen auf. Damals war man mit Gott einig. Der Bote kommt also von dem Ort, an dem alles gut begann, und meldet, dass es so nicht weitergeht. Zur Lage des Ortes siehe zu Jos 4,19.
 - *Wo lag Bochim?* Der Name, *ha-Bochim* (הַבֹּכִים), heißt „die Weinenden“ und wird erst in V. 5 erklärt. Sonst kommt er nirgends vor.
-  - Bei Bet-El: So Daʿat Mikra. Die Septuaginta ergänzt „und nach Bet-El und zum Haus Israel“. In Bet-El weint Israel auch in 20,26 und 21,2, beide Male wegen des Krieges gegen Binjamin. Olam ha-Tanach meint deshalb, dass der Beiname von Anfang an Bet-El galt. In der Nähe stand außerdem die „Eiche des Weinens“, *Allon Bachut* (אַלּוֹן בָּכוּת), unter der Riwkas Amme liegt (Gen 35,8; bei Sasson und Smith/Bloch-Smith).
+  - Bei Bet-El: So Daʿat Mikra. Die Septuaginta ergänzt „und nach Bet-El (ἐπὶ Βαιθήλ) und zum Haus Israel“. In Bet-El weint Israel auch in 20,26 und 21,2, beide Male wegen des Krieges gegen Binjamin. Olam ha-Tanach meint deshalb, dass der Beiname von Anfang an Bet-El galt. In der Nähe stand außerdem die „Eiche des Weinens“, *Allon Bachut* (אַלּוֹן בָּכוּת), unter der Riwkas Amme liegt (Gen 35,8; bei Sasson und Smith/Bloch-Smith).
   - In Schilo: Diese Möglichkeit nennt Shulman. Dort stand das Heiligtum, und in V. 5 werden Opfer gebracht.
   - Absichtlich ungenau: So Sasson. Die griechische Fassung bindet die Szene an einen Ort. Die hebräische erzählt sie fast wie ein Gleichnis, das ganz Israel betrifft.
 - *Wann war das?* Im Buch steht die Szene vor Jehoschuas Tod in V. 8. Dort blickt der Text aber zurück. Daʿat Mikra vermutet, dass sie viel später spielt, nach Deworas Sieg am Kischon (Kap. 4–5).
@@ -61,7 +61,7 @@ Vor diesen Folgen hatte Mosche gewarnt (Num 33,55) und ebenso Jehoschua (Jos 23,
   - „Ich dachte“: Das hebräische Verb kann auch ein stilles Denken meinen. Alter lässt offen, ob Israel diese Worte je zu hören bekam.
 - *Was heißt „zu Seiten“?* So steht es wörtlich da: *le-ziddim* (לְצִדִּים). Das klingt unvollständig.
   - Eine Kurzform: So Daʿat Mikra, ähnlich Olam ha-Tanach. Gemeint sind „Dornen in euren Seiten“, *we-li-zninim be-ziddechem* (וְלִצְנִינִם בְּצִדֵּיכֶם, Num 33,55). Man soll an verwilderte Felder denken, auf denen im Sommer hohes Dorngestrüpp steht. Wer sich hindurchzwängt, wird von beiden Seiten gestochen. Möglich sei auch das Bild vom Stachel, mit dem man ein störrisches Tier antreibt.
-  - Feinde: So das Targum und die lateinische Übersetzung. Die Septuaginta sagt „Bedrängnisse“ (Olam ha-Tanach, Sasson, Smith/Bloch-Smith).
+  - Feinde: So das Targum und die lateinische Übersetzung. Die Septuaginta sagt „Bedrängnisse“ (συνοχάς) (Olam ha-Tanach, Sasson, Smith/Bloch-Smith).
   - Fallen oder Fangstricke: Diese Deutung aus verwandten Sprachen bevorzugen Smith/Bloch-Smith. Sie passt gut zu dem Wort für „Falle“ im nächsten Satz, *mokesch* (מוֹקֵשׁ).
 - *Warum ist ein Gott eine Falle?* *Mokesch* (מוֹקֵשׁ) ist die Falle des Vogelfängers. Der Vogel sieht das Futter und glaubt, etwas zu gewinnen. So gewöhnt man sich an die Götter der Nachbarn und merkt zu spät, dass man ihnen dient (Daʿat Mikra).
 - *Wie ist die Warnung in Erfüllung gegangen?* Daʿat Mikra verfolgt es durch die ganze Richterzeit.
@@ -160,7 +160,7 @@ Zum zweiten Mal steht hier: „Sie verließen den Ewigen“, *wa-jaaswu et adona
 - *Gehörte Unzucht zu diesem Kult?* Daʿat Mikra und Hattin sagen Ja, Olam ha-Tanach nennt es eine Vermutung. Sasson gibt zu bedenken, dass solche Vorwürfe zwar in der Bibel stehen, durch Texte aus jener Zeit aber nicht sicher bestätigt sind.
 - *Warum dachten mittelalterliche Ausleger an Schafe?* In Dtn 7,13 heißen die Lämmer der Herde *we-aschterot zonecha* (וְעַשְׁתְּרֹת צֹאנֶךָ). Radak schloss daraus, die Götzen hätten wie weibliche Schafe ausgesehen. Mehr als die Bibel selbst stand ihm nicht zur Verfügung. Erst durch Ausgrabungen weiß man mehr. Das Wort für den Zuwachs der Herde und der Name der Göttin hängen aber wirklich zusammen, denn beide haben mit Fruchtbarkeit zu tun (Hattin).
 - *Und die Ascherot in 3,7?* *Ascherot* (אֲשֵׁרוֹת) klingt ähnlich, meint aber eine andere Göttin. Aschera war in Ugarit die Frau des Gottes El. Kein Kanaaniter hätte die beiden verwechselt. Dem Erzähler kommt es darauf nicht an, er lehnt beide ab (Sasson).
-- *„Die“ Baal:* Eine griechische Fassung (Codex Alexandrinus) setzt hier vor „Baal“ den weiblichen Artikel. Vielleicht dachte man dabei an das Wort „Schande“, hebräisch *boschet* (בֹּשֶׁת), das auch im Griechischen weiblich ist (bei Smith/Bloch-Smith). Vielleicht drückt der falsche Artikel auch einfach Verachtung aus (bei Sasson).
+- *„Die“ Baal:* Eine griechische Fassung (Codex Alexandrinus) setzt hier vor „Baal“ den weiblichen Artikel (τῇ Βάαλ). Vielleicht dachte man dabei an das Wort „Schande“, hebräisch *boschet* (בֹּשֶׁת), das auch im Griechischen (αἰσχύνη) weiblich ist (bei Smith/Bloch-Smith). Vielleicht drückt der falsche Artikel auch einfach Verachtung aus (bei Sasson).
 
 **14 Da entbrennt der Zorn des Ewigen gegen Israel. Er gibt sie in die Hand von Räubern, die sie ausrauben. Er verkauft sie in die Hand ihrer Feinde ringsum, und sie können ihnen nicht mehr standhalten.**
 Alles, was nun geschieht, geht auf Gott zurück: *Er* gibt, *wa-jittnem* (וַיִּתְּנֵם), und *er* verkauft, *wa-jimkerem* (וַיִּמְכְּרֵם; Sasson).
@@ -195,7 +195,7 @@ Hier fällt das Wort, nach dem das Buch heißt: *schoftim* (שֹׁפְטִים).
 - *Wie wird man Richter?* Gott „lässt aufstehen“, *wa-jakem* (וַיָּקֶם).
   - Man erbt es nicht: So Alter. Ein Mensch wird plötzlich vom Geist Gottes ergriffen, und andere folgen ihm. Der Soziologe Max Weber hat für diese Art von Macht den Ausdruck „Charisma“ geprägt, und er dachte dabei auch an die Richter der Bibel.
   - Zwei Arten von Anführern: So Shulman. Jehoschua lernte ein Leben lang neben Mosche. Pinchas dagegen stand in einem gefährlichen Augenblick aus der Menge auf, *wa-jakom* (וַיָּקָם, Num 25,7). Die Richter sind wie Pinchas. Das hat Stärken und Schwächen: Im rechten Moment ist jemand da, aber niemand sorgt für die Zeit danach.
-- *Wer rettet, der Richter oder Gott?* Im Hebräischen steht die Mehrzahl, „*sie* retteten“ (וַיּוֹשִׁיעוּם). Eine griechische Fassung (Codex Vaticanus) sagt: „Der Ewige rettete sie.“ Sie will die Ehre Gott geben (Sasson, Smith/Bloch-Smith). V. 18 verbindet beides.
+- *Wer rettet, der Richter oder Gott?* Im Hebräischen steht die Mehrzahl, „*sie* retteten“ (וַיּוֹשִׁיעוּם). Eine griechische Fassung (Codex Vaticanus) sagt: „Der Ewige rettete sie.“ (ἔσωσεν αὐτοὺς κύριος) Sie will die Ehre Gott geben (Sasson, Smith/Bloch-Smith). V. 18 verbindet beides.
 
 **17 Aber auch auf ihre Richter hören sie nicht. Sie laufen anderen Göttern nach und werfen sich vor ihnen nieder. Schnell sind sie von dem Weg abgewichen, den ihre Väter gegangen waren, als sie auf die Gebote des Ewigen hörten. So handeln sie nicht.**
 Der Retter ist da, und trotzdem ändert sich im Innern wenig.
@@ -251,7 +251,7 @@ Neben die Strafe tritt nun ein zweiter Gedanke: eine Prüfung.
 - *Wozu muss Gott prüfen, was er ohnehin weiß?* Ralbag antwortet: Durch die Prüfung wird sichtbar, wie es um Israel steht. Sein Glaube war noch schwach. Darum hatte es schon zu Jehoschuas Zeit nicht verdient, dass alle Völker verschwinden. Auch in der Wüste prüfte Gott Israel, etwa mit dem Manna (Ex 16,4; Shulman).
 - *Worin besteht die Prüfung?* Ohne Nachbarn mit anderen Göttern wäre Treue leicht. Erst wo es Verlockung gibt, zeigt sich, woran man hängt (Shulman). Bestand Israel, dann wollte Gott die Völker vertreiben, wie er es zugesagt hatte (Daʿat Mikra).
 - *Wer spricht hier, Gott oder der Erzähler?* Das Hebräische lässt es offen. Die Rede Gottes kann mit V. 21 enden oder den Vers noch einschließen (Sasson).
-- *Eine kleine Unebenheit:* „Den *Weg* des Ewigen, um auf *ihnen* zu gehen“, steht wörtlich da: *derech* (דֶּרֶךְ) ist Einzahl, *bam* (בָּם) Mehrzahl. Daʿat Mikra denkt sich dazu: in Gottes Gesetzen. Die Septuaginta schreibt beide Male die Einzahl.
+- *Eine kleine Unebenheit:* „Den *Weg* des Ewigen, um auf *ihnen* zu gehen“, steht wörtlich da: *derech* (דֶּרֶךְ) ist Einzahl, *bam* (בָּם) Mehrzahl. Daʿat Mikra denkt sich dazu: in Gottes Gesetzen. Die Septuaginta schreibt beide Male die Einzahl (τὴν ὁδόν, ἐν αὐτῇ).
 
 **23 So ließ der Ewige diese Völker bleiben und vertrieb sie nicht schnell, und er gab sie nicht in Jehoschuas Hand.**
 Der letzte Satz gibt Jehoschua recht. Dass Völker übrig blieben, war nicht sein Versagen, sondern Gottes Entscheidung (Daʿat Mikra, Alter).

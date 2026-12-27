@@ -116,7 +116,7 @@ Beim Engel schwieg sie. Erst jetzt hören wir ihre Stimme und merken, wie sehr d
 - *Für wen hält sie den Fremden?* Für einen Propheten. *Isch ha-elohim* (אִישׁ הָאֱלֹהִים), „Mann Gottes“, heißt in der Bibel zum Beispiel Mosche (Dtn 33,1; Sasson). Er sah wie ein Mensch aus, so wie die Boten bei Awraham, Lot und Gidon (Daʿat Mikra). Nach Olam ha-Tanach ahnt sie aber von Anfang an, was Manoach erst am Schluss begreift.
 - *Wie sieht ein Engel aus?* *Nora* (נוֹרָא), „furchtbar, ehrfurchtgebietend“, sagt die Bibel fast nur von Gott und seinen Taten. An niedliche Figuren mit Flügeln darf man also nicht denken. Flügel haben in der Bibel nur andere Wesen wie Cherubim und Serafim. Engel sehen wie Menschen aus und tragen manchmal ein Schwert (Num 22,31; Jos 5,13; Sasson).
 - *Warum hat sie nicht nachgefragt?* Aus Scheu (Olam ha-Tanach). Einen Fremden fragte man ohnehin nicht zuerst nach dem Namen. Höflicher war die Frage nach dem Weg oder dem Auftrag (Sasson).
-- *Eine andere Lesart:* In einer Fassung der Septuaginta, der alten griechischen Übersetzung, fehlt das „nicht“. Dort sagt sie: „Ich fragte ihn, woher er komme“, und seinen Namen nannte er ihr trotzdem nicht (Sasson).
+- *Eine andere Lesart:* In einer Fassung der Septuaginta, der alten griechischen Übersetzung, fehlt das „nicht“. Dort sagt sie: „Ich fragte ihn, woher er komme“ (ἠρώτων πόθεν ἐστίν), und seinen Namen nannte er ihr trotzdem nicht (Sasson).
 - *Was machten spätere Erzähler daraus?* Bei Josephus ist der Fremde groß und schön und Manoach eifersüchtig. Davon steht in der Bibel nichts. Sasson findet aber, dass die Frau in einer heiklen Lage war. Sie musste ihrem Mann erklären, dass ein Unbekannter ihr ein Kind angekündigt hatte.
   - Bei Josephus erbittet die Frau selbst den zweiten Besuch des Engels, um ihren eifersüchtigen Mann zu beruhigen. Manoach bleibt misstrauisch und lässt sich alles noch einmal sagen (bei Sasson).
   - Pseudo-Philo, eine jüdische Nacherzählung der Bibel aus dem 1. Jh. n., füllt die Lücken: Die Frau heißt Eluma, der Engel Fadahel, und Manoach bekommt sieben Generationen Vorfahren. Vor der Ankündigung streiten die Eheleute darüber, an wem die Kinderlosigkeit liegt (bei Sasson).
@@ -231,7 +231,7 @@ Ein *zur* (צוּר), ein Felsblock, dient als Altar.
 - *Kennt man den Felsen?* Daʿat Mikra schließt aus dem Wort „der Fels“, *ha-zur* (הַצּוּר), dass er zur Zeit des Erzählers bekannt war. Bei Zora steht ein großer alter Felsaltar, den man im Volk „Altar Manoachs“ nennt. Er ist etwa anderthalb Meter hoch, mit Stufen und elf ausgehauenen Vertiefungen (Beschreibung bei Sasson). Ob es wirklich dieser Stein war, weiß niemand.
 - *Wer tut das Wunder?* Die Worte *u-mafli laasot* (וּמַפְלִא לַעֲשׂוֹת), „und er tut Wunderbares“, nennen keinen, der handelt.
   - Der Engel: So Daʿat Mikra und Alter. Was er tat, sagt der nächste Vers.
-  - Gott: So eine Fassung der Septuaginta: „dem Ewigen, der Wunder tut“ (bei Sasson).
+  - Gott: So eine Fassung der Septuaginta: „dem Ewigen, der Wunder tut“ (τῷ κυρίῳ τῷ θαυμαστὰ ποιοῦντι) (bei Sasson).
   - Manoach mit seinem Opfer: So übersetzt es Sasson. Sein Opfer löst aus, was dann geschieht. Alter und Olam ha-Tanach halten das für falsch, denn Wunder zu tun ist Gottes Sache.
 
 **20 Als die Flamme vom Altar zum Himmel steigt, steigt der Engel des Ewigen in der Flamme des Altars mit empor. Manoach und seine Frau sehen es und fallen auf ihr Angesicht zur Erde.**

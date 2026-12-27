@@ -37,7 +37,7 @@ Sein Vater ging „den ganzen Weg, den sein Vater gegangen war“ (21,21). Der S
 - *Was heißt das, wie David zu leben?* Nicht nur Gottesdienst. Von David heißt es, er übte „Recht und Gerechtigkeit“ (2 Sam 8,15). Dasselbe sagt Jirmejahu von Joschijahu: „Er verhalf dem Armen und Bedürftigen zum Recht. Heißt das nicht, mich zu kennen?“ (Jer 22,15–16; Daʿat Mikra)
 
 **3 Im achtzehnten Jahr des Königs Joschijahu schickt der König den Schreiber Schafan, den Sohn Azaljahus, des Sohnes Meschullams, in das Haus des Ewigen und sagt:**
-Das war 622 v. Der König ist sechsundzwanzig. Die Septuaginta fügt hinzu: „im achten Monat“.
+Das war 622 v. Der König ist sechsundzwanzig. Die Septuaginta fügt hinzu: „im achten Monat“ (ἐν τῷ μηνὶ τῷ ὀγδόῳ).
 - *Was ist ein „Schreiber“?* *Ha-sofer* (הַסֹּפֵר) ist kein Abschreiber, sondern einer der höchsten Beamten des Königs (Daʿat Mikra, Alter; siehe zu 1 Kön 4,3).
 - *Eine Familie, die man sich merken sollte:* Schafans Nachkommen stehen in den letzten Jahrzehnten Jerusalems immer wieder auf der Seite der Propheten (Daʿat Mikra).
   - Sein Sohn Achikam rettet Jirmejahu das Leben (Jer 26,24).
@@ -50,7 +50,7 @@ Das war 622 v. Der König ist sechsundzwanzig. Die Septuaginta fügt hinzu: „i
 - *Was soll er mit dem Silber tun?* *We-jattem* (וְיַתֵּם) kommt von *tam*, „vollständig“. An dieser Stelle verstehen es die Übersetzer verschieden.
   - Zusammenzählen: Er soll die Sammlung abschließen und die Summe feststellen (Radak, Ralbag, Cogan/Tadmor).
   - Einschmelzen: So Daʿat Mikra und Alter. Man brachte Schmuck und Bruchsilber, das musste erst reines Metall werden. In V. 9 heißt es „sie haben ausgeschüttet“ oder „eingeschmolzen“.
-  - Versiegeln: So die Septuaginta. Sie las offenbar einen anderen Buchstaben am Wortanfang, *chatom*.
+  - Versiegeln (σφράγισον): So die Septuaginta. Sie las offenbar einen anderen Buchstaben am Wortanfang, *chatom*.
 - *Wer hatte gespendet?* Auch Menschen aus Menasche, Efrajim und „dem ganzen Rest Israels“ (2 Chr 34,9). Nord und Süd erneuern den Tempel also gemeinsam.
 - *Wer war Chilkijahu?* Der Hohepriester aus der Familie Zadoks (1 Chr 5,39). Auch Jirmejahus Vater hieß so (Jer 1,1), und Radak setzt die beiden gleich. Belegen lässt sich das nicht (Cogan/Tadmor, Olam ha-Tanach).
 

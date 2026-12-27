@@ -21,7 +21,7 @@ Gemeint ist der Gipfel des Ölbergs (Daʿat Mikra, Alter). Eben erst hat David h
   - Ein Vergleich, der Ziwa schlecht aussehen lässt: So Olam ha-Tanach. Awigajil wollte mit ihrem Geschenk ihren Mann und ihr ganzes Haus retten. Ziwa will mit seinem den eigenen Herrn zugrunde richten.
   - Ein Hinweis darauf, was David fühlt: So Bazak. Damals hatte Nawal ihm „Böses für Gutes“ vergolten, *raa tachat towa* (רָעָה תַּחַת טוֹבָה, 1 Sam 25,21). Jetzt glaubt er, Mefiboschet tue dasselbe.
 - *Was sind „Sommerfrüchte“?* *Kajiz* (קַיִץ) heißt „Sommer“ und auch das Obst, das im Sommer reif wird. Daʿat Mikra und Bazak denken an Feigen, die man getrocknet und zu Kuchen gepresst hat.
-- *Andere Fassungen:* In der Schriftrolle 4Q51 aus Qumran steht vor den Sommerfrüchten nicht „hundert“, sondern „ein Efa“, also ein Hohlmaß. Die Septuaginta spricht von hundert Datteln, die syrische Peschitta von hundert Käsen. Offenbar war schon in alter Zeit nicht klar, was man sich vorstellen sollte.
+- *Andere Fassungen:* In der Schriftrolle 4Q51 aus Qumran steht vor den Sommerfrüchten nicht „hundert“, sondern „ein Efa“, also ein Hohlmaß. Die Septuaginta spricht von hundert Datteln (φοίνικες), die syrische Peschitta von hundert Käsen. Offenbar war schon in alter Zeit nicht klar, was man sich vorstellen sollte.
 - *Wie sah ein Eselgespann aus?* Olam ha-Tanach zeigt eine kleine Tonfigur aus der israelitischen Zeit: einen Reiter mit zwei Eseln.
 
 **2 Der König fragt Ziwa: „Was hast du damit vor?“ Ziwa sagt: „Die Esel sind für das Haus des Königs zum Reiten. Brot und Sommerfrüchte sollen die jungen Männer essen, und den Wein soll trinken, wer in der Wüste erschöpft ist.“**
@@ -126,7 +126,7 @@ Kaum eine Wendung in diesem Buch überrascht so sehr. Der stolze, oft unerbittli
 - *Heißt das, man soll sich alles gefallen lassen?* Das sagt der Text nicht. David spricht nur über sich selbst und über seine eigene Schuld. Einem anderen, der beleidigt wird, dürfte man nicht sagen: Gott hat es so gewollt.
 - *Warum „Söhne der Zeruja“?* Awischai allein hat gesprochen, aber David meint Joaw gleich mit. Er ruft sie nicht beim Namen, und das klingt abweisend (Daʿat Mikra). Zeruja war Davids Schwester. „Diese Männer, die Söhne der Zeruja, sind mir zu hart“, hatte er schon nach Awners Ermordung geklagt (3,39). Leibtag sieht das Dilemma: Ohne solche Kämpfer hätte er kein Reich, und ständig muss er sie bremsen. In 19,23 sagt er denselben Satz noch einmal, *ma li we-lachem* (מַה־לִּי וְלָכֶם).
 - *Wen darf niemand fragen, „warum hast du das getan“?* Gott oder Schimi, beides ist möglich (Daʿat Mikra).
-- *Warum gibt es zwei Lesungen?* Geschrieben steht *ki … we-chi* (כִּי … וְכִי): „Wenn er flucht, dann deshalb, weil der Ewige es ihm gesagt hat.“ Vorgelesen wird *ko … ki* (כֹּה … כִּי): „So soll er fluchen, denn der Ewige hat es ihm gesagt“ (Daʿat Mikra). Die Septuaginta fügt hinzu: „Lasst ihn!“, ähnlich wie in V. 11.
+- *Warum gibt es zwei Lesungen?* Geschrieben steht *ki … we-chi* (כִּי … וְכִי): „Wenn er flucht, dann deshalb, weil der Ewige es ihm gesagt hat.“ Vorgelesen wird *ko … ki* (כֹּה … כִּי): „So soll er fluchen, denn der Ewige hat es ihm gesagt“ (Daʿat Mikra). Die Septuaginta fügt hinzu: „Lasst ihn!“ (ἄφετε αὐτόν), ähnlich wie in V. 11.
 
 **11 David sagt zu Awischai und zu allen seinen Dienern: „Seht, mein eigener Sohn, der aus meinem Leib gekommen ist, trachtet mir nach dem Leben. Wie viel mehr jetzt dieser Binjaminiter! Lasst ihn fluchen, denn der Ewige hat es ihm gesagt.“**
 Jetzt spricht er zu allen, damit keiner auf eigene Faust handelt.
@@ -141,7 +141,7 @@ Jetzt spricht er zu allen, damit keiner auf eigene Faust handelt.
 David hofft, aber er fordert nichts. „Vielleicht“, *ulai* (אוּלַי), sagt er. Als er die Lade zurückschickte, sprach er ähnlich vorsichtig (15,25–26).
 - *Was soll Gott ansehen?* Das Wort wird anders geschrieben als gelesen, und die Ausleger haben beides erklärt.
   - Geschrieben *baawoni* (בעוני), „meine Schuld“: David meint die Strafe, die er für seine Schuld trägt (Daʿat Mikra).
-  - „Mein Elend“: So versteht Radak dasselbe geschriebene Wort. Daʿat Mikra gibt dieser Deutung den Vorzug. So sagte auch Lea bei Reuwens Geburt: Gott „hat mein Elend gesehen“, *raʾa … be-onji* (רָאָה … בְּעָנְיִי, Gen 29,32; Bazak). Septuaginta und Peschitta verstehen es ebenfalls so.
+  - „Mein Elend“: So versteht Radak dasselbe geschriebene Wort. Daʿat Mikra gibt dieser Deutung den Vorzug. So sagte auch Lea bei Reuwens Geburt: Gott „hat mein Elend gesehen“, *raʾa … be-onji* (רָאָה … בְּעָנְיִי, Gen 29,32; Bazak). Septuaginta und Peschitta verstehen es ebenfalls so (ἐν τῇ ταπεινώσει μου).
   - Gelesen *be-eni* (בְּעֵינִי), „mein Auge“: „die Tränen meines Auges“, so das Targum. Ralbag erklärt: Gott sehe an, was meine Augen hier mitansehen müssen.
   - „Mit seinem Auge“: Nach einer alten Überlieferung stand hier einmal „Gottes Auge“, und die Schreiber drückten es aus Ehrfurcht anders aus (bei Daʿat Mikra).
 - *Worauf hofft David?* Darauf, dass das ertragene Unrecht zählt. Ralbag betont, dass er sich hätte rächen können. Gerade weil er darauf verzichtet und die Schmach Gott zuliebe trägt, darf er auf Gutes hoffen.
@@ -186,7 +186,7 @@ Das ist sein erster Grund: Meine Treue gilt dem König, und wer König ist, das 
 - *Verrät sogar die Schreibung etwas?* Geschrieben steht *lo* mit Alef (לֹא), „nicht“: „Nicht werde ich sein!“ Gelesen wird *lo* mit Waw (לוֹ), „ihm“: „Ihm werde ich gehören.“
   - Was er sagt und was er denkt: So Bazak und eine Erklärung bei Daʿat Mikra. Mit dem Mund sagt er „ihm“, im Herzen denkt er „nicht“. Ein ähnliches Paar gibt es bei Elischa in 2 Kön 8,10.
   - Eine Frage: So Radak (bei Bazak) und eine andere Erklärung bei Daʿat Mikra: „Sollte ich ihm etwa nicht gehören?“
-  - Die alten Übersetzungen, Septuaginta und Targum, haben „ihm“.
+  - Die alten Übersetzungen, Septuaginta und Targum, haben „ihm“ (αὐτῷ).
 - *Hatte Gott Awschalom erwählt?* Davon erzählt das Buch nichts. Olam ha-Tanach vermutet, dass Awschalom Priester oder Propheten hatte, die so etwas verkündeten. Bazak sieht Schmeichelei: Chuschai hat Awschaloms Schwäche erkannt. Er will geehrt werden, und wer ihm schmeichelt, den prüft er nicht so genau.
 
 **19 „Und zweitens: Wem diene ich denn? Doch seinem Sohn! Wie ich vor deinem Vater gedient habe, so will ich vor dir stehen.“**
@@ -231,7 +231,7 @@ Der Satz unterbricht die Erzählung und erklärt, warum alle auf diesen Mann hö
   - So sicher traf er ein: So Daʿat Mikra. Man hörte auf ihn wie auf das Orakel des Priesters oder das Wort eines Propheten.
   - Der Satz hat einen Stachel: Für Alter ist es bittere Ironie, dass ausgerechnet ein so schmutziger Rat mit Gottes Wort verglichen wird. Auch Olam ha-Tanach hört Spott: über Achitofel und über Könige, die sich blind auf ihn verlassen.
   - Er sagt mehr, als Achitofel ahnt: So Bazak und Olam ha-Tanach. Achitofel hält sich für den klügsten Mann im Land. Dabei erfüllt er nur, was Gott durch Natan angekündigt hatte.
-- *Ein Wort, das man liest, aber nicht schreibt:* „Man“, wörtlich „ein Mann“, *isch* (אִישׁ), steht nicht im geschriebenen Text und wird nur vorgelesen. Die Septuaginta kommt ohne das Wort aus, das Targum hat es. Am Sinn ändert es nichts (vgl. Olam ha-Tanach). Statt „in jenen Tagen“ heißt es in der Septuaginta „in den ersten Tagen“, also in seiner früheren Zeit.
+- *Ein Wort, das man liest, aber nicht schreibt:* „Man“, wörtlich „ein Mann“, *isch* (אִישׁ), steht nicht im geschriebenen Text und wird nur vorgelesen. Die Septuaginta kommt ohne das Wort aus, das Targum hat es. Am Sinn ändert es nichts (vgl. Olam ha-Tanach). Statt „in jenen Tagen“ heißt es in der Septuaginta „in den ersten Tagen“ (ἐν ταῖς ἡμέραις ταῖς πρώταις), also in seiner früheren Zeit.
 - *Warum hat Achitofel David verraten?* Das Buch verrät es nicht. Man hat viel vermutet.
   - Rache für Batscheva: Ihr Vater hieß Eliam (11,3). Einen Eliam, Sohn Achitofels, gibt es auch unter Davids Helden (23,34). Ist es derselbe, dann war Batscheva seine Enkelin. So nehmen es der Talmud (Sanhedrin 69b und 101b) und Ralbag an. Achitofel hätte dann rächen wollen, was David ihr angetan hatte. Diese Erklärung erwähnt Leibtag.
   - Dagegen spricht einiges: Der Name kann zwei Männern gehört haben, und Batschevas Familie wird nirgends mit Achitofel verbunden. Außerdem hätte er seiner eigenen Enkelin geschadet und ihrem Sohn Schlomo, der einmal König werden sollte (Daʿat Mikra). Olam ha-Tanach fügt hinzu: Die Enkelin war nun die Frau des Königs, und über diesen Aufstieg hätte sich der Großvater auch freuen können.

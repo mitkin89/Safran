@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Siehe“ oder „wenn“?** (we-hen, וְהֵן) *Hen* kann hinweisen („siehe“) oder eine Bedingung einleiten („wenn“). Mit „und“ davor steht es im hebräischen Teil des Tanach nur noch in 2 Chronik 7,13 (Merwe S. 405). **Davon hängt ab, ob Mosche behauptet, dass sie nicht glauben, oder ob er fragt, was dann geschehen soll.** Als Behauptung widerspricht der Satz Gottes Zusage in 3,18.
-- **Übersetzungen:** „*Siehe*, sie werden nicht glauben“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch. „*Gewiss* nicht“: Mendelssohn. „*Wenn* sie nicht glauben?“: Goldschmidt, ebenso HALOT. Die Septuaginta ergänzt die Frage: „Was soll ich ihnen sagen?“
+- **Übersetzungen:** „*Siehe*, sie werden nicht glauben“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch. „*Gewiss* nicht“: Mendelssohn. „*Wenn* sie nicht glauben?“: Goldschmidt, ebenso HALOT. Die Septuaginta ergänzt die Frage (τί ἐρῶ πρὸς αὐτούς;): „Was soll ich ihnen sagen?“
 - **„Auf meine Stimme hören“** (jischme'u be-koli, יִשְׁמְעוּ בְּקֹלִי): Gott sagt in 3,18 und 4,8 „hören“ mit *le-*. Mosche nimmt *be-*, wie Pharao in 5,2. Dort heißt es „gehorchen“.
 
 Schlagworte: Übersetzungsfrage · Leitwort
@@ -73,7 +73,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Aussätzig“** (mezoraat, מְצֹרַעַת): Partizip Pual von צרע. HALOT versteht darunter einen Hautausschlag, nicht die heutige Lepra. In der Septuaginta fehlt das Wort hier. Dort ist die Hand nur „wie Schnee“.
+- **„Aussätzig“** (mezoraat, מְצֹרַעַת): Partizip Pual von צרע. HALOT versteht darunter einen Hautausschlag, nicht die heutige Lepra. In der Septuaginta fehlt das Wort hier. Dort ist die Hand nur „wie Schnee“ (ὡσεὶ χιών).
 - **„Wie der Schnee“** (ka-schaleg, כַּשָּׁלֶג): Der Vergleich nennt nicht, worin die Ähnlichkeit liegt. Raschi zur Stelle versteht die Farbe: Solcher Ausschlag ist weiß. Er verweist auf Levitikus 13. So auch Alter und Daʿat Mikra. Sarna und HALOT denken an das Flockige der Haut. Mendelssohn legt sich fest: „weiß wie Schnee“.
 
 Schlagworte: Vergleich
@@ -87,7 +87,7 @@ Schlagworte: Vergleich
 
 **Für Fortgeschrittene**
 
-- **„Aus seinem Busen“** (me-cheko, מֵחֵיקוֹ): In Vers 6 fehlt diese Angabe. Raschi zur Stelle folgert daraus: Diesmal war die Hand schon heil, als er sie noch im Gewand hatte. Das Gute kommt schneller als die Strafe. Der samaritanische Text und die Septuaginta haben „aus seinem Busen“ auch in Vers 6. Dort verschwindet der Unterschied.
+- **„Aus seinem Busen“** (me-cheko, מֵחֵיקוֹ): In Vers 6 fehlt diese Angabe. Raschi zur Stelle folgert daraus: Diesmal war die Hand schon heil, als er sie noch im Gewand hatte. Das Gute kommt schneller als die Strafe. Der samaritanische Text und die Septuaginta haben „aus seinem Busen“ (ἐκ τοῦ κόλπου αὐτοῦ) auch in Vers 6. Dort verschwindet der Unterschied.
 
 Schlagworte: Gleiche Wurzel · Textvarianten
 
@@ -168,7 +168,7 @@ Schlagworte: Gottesname
 **Für Fortgeschrittene**
 
 - **„Sende, durch wen du sendest“** (schelach na be-jad tischlach, שְׁלַח־נָא בְּיַד־תִּשְׁלָח): „Hand“ steht im Status constructus, und dahinter folgt gleich ein ganzer Satz: „durch die Hand *von: du wirst senden*“. „Dessen, den“ ist nicht ausgesprochen (Gesenius § 130d und § 155n, Joüon S. 443, Waltke S. 156).
-- **Absage oder Einwilligung?** Das Verb wiederholt sich und lässt die Person offen. Die Wendung heißt: „sende, wen du willst“ (Joüon S. 564). Raschbam ergänzt: „und nicht mich“. Raschi zur Stelle nennt zwei Deutungen: Sende den, den du sonst sendest, nämlich Aharon. Oder: irgendeinen anderen. Nach Cassuto könnte der Wortlaut sogar Gehorsam ausdrücken: Wenn du *mich* willst, gehe ich. Gottes Zorn im nächsten Vers spricht für die Absage. Die Septuaginta schreibt sie in den Text: „Bestimme einen *anderen*, der es kann.“
+- **Absage oder Einwilligung?** Das Verb wiederholt sich und lässt die Person offen. Die Wendung heißt: „sende, wen du willst“ (Joüon S. 564). Raschbam ergänzt: „und nicht mich“. Raschi zur Stelle nennt zwei Deutungen: Sende den, den du sonst sendest, nämlich Aharon. Oder: irgendeinen anderen. Nach Cassuto könnte der Wortlaut sogar Gehorsam ausdrücken: Wenn du *mich* willst, gehe ich. Gottes Zorn im nächsten Vers spricht für die Absage. Die Septuaginta schreibt sie in den Text (δυνάμενον ἄλλον): „Bestimme einen *anderen*, der es kann.“
 - **Übersetzungen:** „Durch wen du senden *magst*“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Durch den, den du doch wirst schicken *müssen*“: Hirsch. „Durch den, der *geeignet* ist“: Targum Onkelos.
 
 Schlagworte: Satzbau · Übersetzungsfrage
@@ -212,7 +212,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Zum Gott“** (l-elohim, לֵאלֹהִים): *Elohim* hat eine Mehrzahlform, ohne dass viele gemeint sind (siehe Karte „Mehrzahlform für einen“). Wie kann ein Mensch so heißen? Eine Deutung sieht ein *Amt*: Raschi zur Stelle sagt „Lehrer und Vorgesetzter“, Raschbam „Fürst und Richter“. Daʿat Mikra vergleicht 22,8, wo das Wort die Richter meinen kann. Die andere Deutung sieht ein *Verhältnis*: Mosche steht für Aharon an Gottes Stelle (HALOT). Wie Gott dem Propheten das Wort gibt, so Mosche seinem Bruder. Dazu passt 7,1. Dort heißt Aharon Mosches „Prophet“. **Davon hängt ab, ob Mosche einen Titel erhält oder ob ein Vergleich gezogen wird.**
-- **Übersetzungen:** Alle sechs deutschen Übersetzungen sagen „Gott“. Mendelssohn fügt hinzu: Er soll ihm „Gedanken eingeben“. „Zum *Lehrer*“: Targum Onkelos. „In dem, was Gott betrifft“: Septuaginta. Für „Mund“ sagen Targum Onkelos und Peschitta „Dolmetscher“.
+- **Übersetzungen:** Alle sechs deutschen Übersetzungen sagen „Gott“. Mendelssohn fügt hinzu: Er soll ihm „Gedanken eingeben“. „Zum *Lehrer*“: Targum Onkelos. „In dem, was Gott betrifft“ (τὰ πρὸς τὸν θεόν): Septuaginta. Für „Mund“ sagen Targum Onkelos und Peschitta „Dolmetscher“.
 
 Schlagworte: Übersetzungsfrage · Leitwort
 
@@ -225,7 +225,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„*Die* Zeichen“** (ha-otot, הָאֹתֹת): Mit dem Stab hat Mosche bisher nur ein Zeichen gesehen. Der Artikel und die Mehrzahl schließen darum wohl die Plagen ein. Daʿat Mikra hält das für möglich. Die Septuaginta bindet den Vers dagegen an Vers 3 zurück: der Stab, „der sich in eine Schlange verwandelt hat“.
+- **„*Die* Zeichen“** (ha-otot, הָאֹתֹת): Mit dem Stab hat Mosche bisher nur ein Zeichen gesehen. Der Artikel und die Mehrzahl schließen darum wohl die Plagen ein. Daʿat Mikra hält das für möglich. Die Septuaginta bindet den Vers dagegen an Vers 3 zurück: der Stab, „der sich in eine Schlange verwandelt hat“ (τὴν στραφεῖσαν εἰς ὄφιν).
 
 Schlagworte: Wortstellung
 
@@ -323,7 +323,7 @@ Schlagworte: Erzählzeit · Übersetzungsfrage
 
 - **Wer ist „ihn“?** In den Versen 24 bis 26 fällt der Name Mosche kein einziges Mal. Zuletzt war in Vers 23 von einem *Sohn* die Rede, dem der Tod droht. Der Form nach kann „ihn“ Mosche meinen oder seinen Sohn. Raschi zur Stelle: Mosche, weil er seinen Sohn Elieser nicht beschnitten hatte. Raschbam: Mosche, weil er seine Reise verzögerte. Die Peschitta schreibt den Namen Mosche in den Text. Sarna hält eher den Sohn für den Bedrohten. **Davon hängt ab, wen Zippora mit der Beschneidung rettet.**
 - **„Er begegnete ihm“** (wajifgeschehu, וַיִּפְגְּשֵׁהוּ): Die Masora zählt die Form zweimal: hier feindlich, in Vers 27 friedlich (Vatikan, hebr. Hs. 14). Dort küsst Aharon seinen Bruder.
-- **Übersetzungen:** „Fiel ihn an“: Zunz-Bibel, Goldschmidt. „Traf“ oder „stieß auf ihn“: Philippson, Buber-Rosenzweig. „Trat ihm entgegen“: Hirsch. „*Ein Engel* des EWIGEN“: Targum Onkelos, Septuaginta, ebenso Raschi und Raschbam. Mendelssohn erklärt: Mosche geriet plötzlich in Lebensgefahr.
+- **Übersetzungen:** „Fiel ihn an“: Zunz-Bibel, Goldschmidt. „Traf“ oder „stieß auf ihn“: Philippson, Buber-Rosenzweig. „Trat ihm entgegen“: Hirsch. „*Ein Engel* des EWIGEN“ (ἄγγελος κυρίου): Targum Onkelos, Septuaginta, ebenso Raschi und Raschbam. Mendelssohn erklärt: Mosche geriet plötzlich in Lebensgefahr.
 
 Schlagworte: Übersetzungsfrage · Leitwort
 
@@ -415,7 +415,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **Erst glauben, dann hören?** (wajischme'u, וַיִּשְׁמְעוּ) Man erwartet die andere Reihenfolge. „Hören“ kann heißen „vernehmen, *dass*“, denn es folgt *ki* (Joüon S. 555). Dann eröffnet es einen neuen Gedanken: *Als* sie hörten, dass Gott sie bedacht hat, verneigten sie sich. Die Septuaginta sagt: „Sie *freuten sich*.“ Sie las wohl *wajismechu* (וישמחו). Dieses Wort sieht fast gleich aus.
+- **Erst glauben, dann hören?** (wajischme'u, וַיִּשְׁמְעוּ) Man erwartet die andere Reihenfolge. „Hören“ kann heißen „vernehmen, *dass*“, denn es folgt *ki* (Joüon S. 555). Dann eröffnet es einen neuen Gedanken: *Als* sie hörten, dass Gott sie bedacht hat, verneigten sie sich. Die Septuaginta (ἐχάρη) sagt: „Sie *freuten sich*.“ Sie las wohl *wajismechu* (וישמחו). Dieses Wort sieht fast gleich aus.
 - **Übersetzungen:** „*Als* sie hörten …, da verneigten sie sich“: Zunz-Bibel, Philippson, Goldschmidt. „Sie hörten“ als eigener Schritt: Hirsch, Buber-Rosenzweig. „Sie verstanden *daraus*“: Mendelssohn.
 
 Schlagworte: Textvarianten · Leitwort

@@ -36,7 +36,7 @@ Schlagworte: Frage · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Begegnet“, mit Alef geschrieben** (nikra, נִקְרָא): In 3,18 stand das Wort mit He. Mit Alef kann man auch „gerufen“ lesen. So die Septuaginta: „Er hat uns gerufen.“ Die Masora sichert die Schreibung: „einmalig, mit Alef“ (Vatikan, hebr. Hs. 14). HALOT versteht: Gott hat sich finden lassen.
+- **„Begegnet“, mit Alef geschrieben** (nikra, נִקְרָא): In 3,18 stand das Wort mit He. Mit Alef kann man auch „gerufen“ lesen. So die Septuaginta (προσκέκληται ἡμᾶς): „Er hat uns gerufen.“ Die Masora sichert die Schreibung: „einmalig, mit Alef“ (Vatikan, hebr. Hs. 14). HALOT versteht: Gott hat sich finden lassen.
 - **Übersetzungen:** Er ist uns *begegnet* oder hat sich „gefügt“: Goldschmidt, Buber-Rosenzweig. Er *zeigte sich* („verspüren lassen“, „gegenwärtig“, „bemerkbar“): Mendelssohn, Zunz-Bibel, Philippson. „Über uns hin*gerufen* worden“: Hirsch.
 - **Wen soll die Pest treffen?** Mosche sagt „*uns*“. Raschi zur Stelle meint: Eigentlich müsste es „*dich*“ heißen. Aus Achtung vor dem König sagen sie es nicht. Daʿat Mikra nimmt den Wortlaut ernst: Sie fürchten wirklich für sich selbst. **Davon hängt ab, ob der Satz eine verhüllte Drohung ist oder eine Bitte aus Angst.**
 
@@ -122,7 +122,7 @@ Schlagworte: Übersetzungsfrage · Zitat
 
 **Für Fortgeschrittene**
 
-- **Zwei Verben, die sich im Klang spiegeln** (jaasu, יַעֲשׂוּ; jisch'u, יִשְׁעוּ): „Sie sollen daran *arbeiten* und nicht auf Lügen *achten*.“ Dieselben Konsonanten sind nur umgestellt. Im samaritanischen Text steht beide Male „achten“, ebenso in der Peschitta und wohl in der Septuaginta. Das Wortspiel fällt dort weg.
+- **Zwei Verben, die sich im Klang spiegeln** (jaasu, יַעֲשׂוּ; jisch'u, יִשְׁעוּ): „Sie sollen daran *arbeiten* und nicht auf Lügen *achten*.“ Dieselben Konsonanten sind nur umgestellt. Im samaritanischen Text steht beide Male „achten“, ebenso in der Peschitta und wohl in der Septuaginta (μεριμνάτωσαν). Das Wortspiel fällt dort weg.
 - **„Nicht achten auf“** (al jisch'u be-, אַל־יִשְׁעוּ בְּ): *Scha'a* heißt „blicken, beachten“, wie in Genesis 4,5. Raschi zur Stelle wendet ein: Dort folgt *el*, hier *be-*. Darum vergleicht er Verben des Redens: Sie sollen nicht dauernd Leeres *schwatzen*.
 - **Übersetzungen:** „*Achten*“, „aufmerken“ oder „schauen“: Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Sich *unterhalten*“, nahe bei Raschi: Mendelssohn, Zunz-Bibel. „Sich herumbewegen“: Hirsch.
 
@@ -137,7 +137,7 @@ Schlagworte: Wortspiel · Textvarianten
 **Für Fortgeschrittene**
 
 - **„So spricht Pharao“** (ko amar, כֹּה אָמַר): Dieselbe Formel, mit der Mosche in Vers 1 Gottes Wort brachte. Zwei Herren senden ihre Boten zum selben Volk. Cassuto und Daʿat Mikra heben das hervor.
-- **„Sie gingen hinaus“ oder „sie drängten“?** (wajez'u, וַיֵּצְאוּ) Die Septuaginta sagt „sie drängten“. Sie las wohl *wajaizu* (ויאצו), vom Verb in Vers 13. Es sind dieselben Buchstaben in anderer Folge.
+- **„Sie gingen hinaus“ oder „sie drängten“?** (wajez'u, וַיֵּצְאוּ) Die Septuaginta sagt „sie drängten“ (κατέσπευδον). Sie las wohl *wajaizu* (ויאצו), vom Verb in Vers 13. Es sind dieselben Buchstaben in anderer Folge.
 
 Schlagworte: Textvarianten
 
@@ -177,7 +177,7 @@ Schlagworte: Klang
 
 **Für Fortgeschrittene**
 
-- **„Wie als das Stroh da war“** (ka-ascher bihjot ha-tewen, כַּאֲשֶׁר בִּהְיוֹת הַתֶּבֶן): Hier ist etwas ausgelassen. Gemeint ist: „wie *ihr fertig wurdet*, als das Stroh da war“ (HALOT). Der samaritanische Text ergänzt am Ende: „*das euch gegeben wurde*“. Ähnlich die Peschitta und die Septuaginta.
+- **„Wie als das Stroh da war“** (ka-ascher bihjot ha-tewen, כַּאֲשֶׁר בִּהְיוֹת הַתֶּבֶן): Hier ist etwas ausgelassen. Gemeint ist: „wie *ihr fertig wurdet*, als das Stroh da war“ (HALOT). Der samaritanische Text ergänzt am Ende: „*das euch gegeben wurde*“. Ähnlich die Peschitta und die Septuaginta (ἐδίδοτο ὑμῖν).
 
 Schlagworte: Ellipse · Textvarianten
 
@@ -217,7 +217,7 @@ Schlagworte: Höflichkeit · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Der schwierige Schluss** (we-chatat ammecha, וְחָטָאת עַמֶּךָ): Von „sündigen“ (חטא). Drei Lesungen gibt es. Erstens: „*dein Volk sündigt*“. So Raschbam: Wir werden geschlagen, und dein Volk begeht damit eine Sünde. *Chatat* müsste dann eine seltene weibliche Form sein, obwohl *am* sonst männlich ist. Zweitens: „*du sündigst* an deinem Volk“. Nur diese Form hält Gesenius (§ 74g) für möglich, doch „an“ fehlt. So verstehen Septuaginta und Peschitta, ebenso HALOT. Drittens ein Nomen: „und *Sünde* für dein Volk“. So Raschi zur Stelle. „Für“ könne fehlen wie in Rut 1,19.
+- **Der schwierige Schluss** (we-chatat ammecha, וְחָטָאת עַמֶּךָ): Von „sündigen“ (חטא). Drei Lesungen gibt es. Erstens: „*dein Volk sündigt*“. So Raschbam: Wir werden geschlagen, und dein Volk begeht damit eine Sünde. *Chatat* müsste dann eine seltene weibliche Form sein, obwohl *am* sonst männlich ist. Zweitens: „*du sündigst* an deinem Volk“. Nur diese Form hält Gesenius (§ 74g) für möglich, doch „an“ fehlt. So verstehen Septuaginta (ἀδικήσεις) und Peschitta, ebenso HALOT. Drittens ein Nomen: „und *Sünde* für dein Volk“. So Raschi zur Stelle. „Für“ könne fehlen wie in Rut 1,19.
 - **Wer ist „dein Volk“?** In der ersten Lesung sind es die Ägypter, in der zweiten eher die Jisraeliten. Sarna hält das dort für offen. Ibn Esra und Cassuto meinen: Sie wollen „*du* sündigst“ sagen und schieben es aus Höflichkeit auf das Volk. **Davon hängt ab, ob die Aufseher den König selbst anklagen oder nur seine Leute.**
 - **Übersetzungen:** „Dein Volk hat Schuld“ oder „wird schuldig“: Philippson, Goldschmidt, Buber-Rosenzweig. „Dein Volk muss sich *an uns* versündigen“: Hirsch, ähnlich Targum Onkelos. „Dein Volk wird *wie Missetäter behandelt*“: Mendelssohn. „Es *mangelt* deinem Volke“: Zunz-Bibel.
 

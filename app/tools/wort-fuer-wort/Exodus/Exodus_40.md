@@ -129,7 +129,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Wurde aufgerichtet“** (hukam, הוּקַם): Hofal, das Passiv zum Hifil „aufrichten“ in Vers 2. Der Vers nennt kein „von wem“.
-- **„Im zweiten Jahr“** (ba-schana ha-schenit, בַּשָּׁנָה הַשֵּׁנִית): Gezählt wird ab dem Auszug. Der samaritanische Text und die Septuaginta sagen es ausdrücklich: „nach ihrem Auszug aus Mizrajim“.
+- **„Im zweiten Jahr“** (ba-schana ha-schenit, בַּשָּׁנָה הַשֵּׁנִית): Gezählt wird ab dem Auszug. Der samaritanische Text und die Septuaginta sagen es ausdrücklich: „nach ihrem Auszug aus Mizrajim“ (ἐκπορευομένων αὐτῶν ἐξ Αἰγύπτου).
 
 **Für Fortgeschrittene**
 

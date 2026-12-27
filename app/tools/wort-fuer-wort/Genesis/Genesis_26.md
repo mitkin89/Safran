@@ -30,7 +30,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Diese Länder“** (ha-arazot ha-el, הָאֲרָצֹת הָאֵל): *Ha-el* ist eine kurze Form von *ha-elle*, „diese“, und hat nichts mit *El*, „Gott“, zu tun. Der samaritanische Text hat die gewöhnliche Form. Die Masora zählt die kurze achtmal (Vatikan, hebr. Hs. 14), alle in der Tora. „Länder“ steht in der Mehrzahl, in 12,7 hieß es „dieses *Land*“. Die Septuaginta bleibt auch hier bei der Einzahl.
+- **„Diese Länder“** (ha-arazot ha-el, הָאֲרָצֹת הָאֵל): *Ha-el* ist eine kurze Form von *ha-elle*, „diese“, und hat nichts mit *El*, „Gott“, zu tun. Der samaritanische Text hat die gewöhnliche Form. Die Masora zählt die kurze achtmal (Vatikan, hebr. Hs. 14), alle in der Tora. „Länder“ steht in der Mehrzahl, in 12,7 hieß es „dieses *Land*“. Die Septuaginta bleibt auch hier bei der Einzahl (πᾶσαν τὴν γῆν ταύτην).
 - **„Ich werde den Schwur aufrichten“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. Bei einem Eid heißt das „halten, erfüllen“. Der Schwur ist schon gegeben, er wird nicht neu geschlossen.
 
 Schlagworte: Schwur · Seltene Formen
@@ -119,7 +119,7 @@ Schlagworte: Fragen
 **Für Anfänger**
 
 - **„Was hast du uns da getan?“** (ma sot asita lanu, מַה־זֹּאת עָשִׂיתָ לָּנוּ): Fast wörtlich die Frage Pharaos an Awram in 12,18.
-- **„Schuld“** (ascham, אָשָׁם): Das Wort meint die Schuld, die man auf sich lädt. Später heißt so auch ein Opfer. Die Septuaginta denkt an eine Tat aus „Unwissenheit“.
+- **„Schuld“** (ascham, אָשָׁם): Das Wort meint die Schuld, die man auf sich lädt. Später heißt so auch ein Opfer. Die Septuaginta denkt an eine Tat aus „Unwissenheit“ (ἄγνοιαν).
 
 **Für Fortgeschrittene**
 
@@ -154,14 +154,14 @@ Schlagworte: Infinitivus absolutus · Rechtssprache
 
 **Für Fortgeschrittene**
 
-- **Ein Wort nur für diesen Vers:** *Scha'ar* heißt sonst „Tor“. Das gleich klingende Wort für ein Kornmaß steht nur hier. Es gehört zu einem Verb für „berechnen, schätzen“. Raschi zur Stelle und Targum Onkelos erklären deshalb: hundertmal so viel, wie man geschätzt hatte. Septuaginta und Peschitta hörten „Gerste“ (siehe unten).
+- **Ein Wort nur für diesen Vers:** *Scha'ar* heißt sonst „Tor“. Das gleich klingende Wort für ein Kornmaß steht nur hier. Es gehört zu einem Verb für „berechnen, schätzen“. Raschi zur Stelle und Targum Onkelos erklären deshalb: hundertmal so viel, wie man geschätzt hatte. Septuaginta und Peschitta hörten „Gerste“ (κριθήν) (siehe unten).
 - **Übersetzungen:** Der *Ertrag*, „hundertfach“: Alter, Wenham, Hamilton. Das Hundertfache des *Geschätzten*: Targum Onkelos. Eine *Menge*, „hundert Maße“: Buber-Rosenzweig. Der *Verkauf*, „hundert Märkte“: Hirsch.
 - **Mehrzahl nach „hundert“:** Oft steht nach dieser Zahl die Einzahl, hier nicht (Gesenius § 134g).
 
 **Für Profis**
 
 - **Hundert Maße oder hundertfache Gerste?**
-  - *Lesarten:* Der hebräische Text hat *schearim* (שערים), „Maße“. Septuaginta und Peschitta verstanden „Gerste“ (שערים, *seorim*). Aquila übersetzte „hundert *Schätzungen*“.
+  - *Lesarten:* Der hebräische Text hat *schearim* (שערים), „Maße“. Septuaginta und Peschitta verstanden „Gerste“ (κριθήν, שערים, *seorim*). Aquila übersetzte „hundert *Schätzungen*“ (ἑκατὸν εἰκασμούς).
   - *Wie kam es dazu?* Ohne Vokale sehen beide Wörter gleich aus. Nur der Punkt über dem ersten Buchstaben und die Vokale unterscheiden sie. Und Gerste passt gut zum Säen und Ernten.
   - *Urteil:* Wenham vermerkt die Gerste, übersetzt aber „hundertfach“, ebenso Hamilton. Mathews hält Gerste der Sache nach für möglich, weil sie Trockenheit besser verträgt.
 
@@ -247,7 +247,7 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Profis**
 
 - **„In den Tagen Awrahams“ oder „die Knechte Awrahams“?**
-  - *Lesarten:* „In den Tagen“ (בימי) hat der hebräische Text. „Die *Knechte*“ (עבדי) haben der Samaritaner und die Septuaginta. Die Peschitta hat beides: „die Knechte seines Vaters in den Tagen Awrahams“.
+  - *Lesarten:* „In den Tagen“ (בימי) hat der hebräische Text. „Die *Knechte*“ (οἱ παῖδες, עבדי) haben der Samaritaner und die Septuaginta. Die Peschitta hat beides: „die Knechte seines Vaters in den Tagen Awrahams“.
   - *Wie kam es dazu?* In Vers 15 stehen die Knechte und die Tage nebeneinander. Von dort konnte das Wort leicht herüberkommen. Die Peschitta verband wohl beide Lesarten.
   - *Urteil:* Wenham nennt die Fassung mit den Knechten glatter, aber deshalb nicht unbedingt besser. Hamilton übersetzt mit „Knechten“.
 
@@ -326,7 +326,7 @@ Schlagworte: Namen · Wortspiel
 
 - **„*Ich* bin … mit dir bin *ich*“** (anochi, אָנֹכִי): „Ich“ steht am Anfang des ersten Satzes und am Ende des Trostes. Dazwischen steht „mit dir“ betont vor dem Fürwort. So steht die Wendung nur hier, sagt die Masora. Bei den Propheten heißt es „denn ich bin mit dir“ mit dem kürzeren *ani*, zum Beispiel in Jesaja 43,5 (Berlin, Ms. or. quart. 9).
 - **„In *jener* Nacht“** (ba-lajla ha-hu, בַּלַּיְלָה הַהוּא): Joüon versteht die Wendung als eigene Zeitangabe neben „diese Nacht“, also „heute Nacht“ (S. 429).
-- **Der ganze Segen hängt an Awraham:** „Dein Vater“, „mein Knecht“. In Vers 5 wurde der Grund ausgeführt, hier genügt der Name. Die Septuaginta wiederholt am Ende „dein Vater“.
+- **Der ganze Segen hängt an Awraham:** „Dein Vater“, „mein Knecht“. In Vers 5 wurde der Grund ausgeführt, hier genügt der Name. Die Septuaginta wiederholt am Ende „dein Vater“ (τὸν πατέρα σου).
 
 ## Genesis 26,25
 
@@ -352,8 +352,8 @@ Schlagworte: Wortwahl
 
 - **„Awimelech aber ging“:** Das Subjekt steht vor dem Verb. Eine andere Person tritt auf, eine neue Szene beginnt (siehe Karte „Das Subjekt vor dem Verb“).
 - **„Achusat“: Name oder Gruppe?** (אֲחֻזַּת): Gewöhnlich ein Eigenname. Raschi zur Stelle folgt dem Targum: „eine *Schar* seiner Freunde“. Das Mem heißt für ihn „von“. Die Endung -at brauche hier nicht das Zeichen der verbundenen Form zu sein. So stehe sie auch in *esrat* in Psalm 60,13. Die Masora hält fest: „einmalig als Name eines Mannes“ (Berlin, Ms. or. quart. 9). In Ezechiel 45,6 heißt dieselbe Form „und als Grundbesitz“.
-- **Übersetzungen:** Ein Name: Buber-Rosenzweig, Alter, Wenham, Hamilton, ebenso HALOT und die Septuaginta. Eine Gruppe: Targum Onkelos, Hirsch.
-- **Freund, Ratgeber oder Polizeichef?** (mere'ehu, מֵרֵעֵהוּ) „Ratgeber“: Alter, Hamilton, NJPS. „Tischgenosse“: Buber-Rosenzweig. „*Polizeichef*“: Wenham. Er hält mit J. Safren ein akkadisches Wort für verwandt. In Mari hieß so der Beamte, der die Weiden beaufsichtigte. Die Septuaginta denkt an eine Hochzeit: „Brautführer“.
+- **Übersetzungen:** Ein Name: Buber-Rosenzweig, Alter, Wenham, Hamilton, ebenso HALOT und die Septuaginta (Ὀχοζάθ). Eine Gruppe: Targum Onkelos, Hirsch.
+- **Freund, Ratgeber oder Polizeichef?** (mere'ehu, מֵרֵעֵהוּ) „Ratgeber“: Alter, Hamilton, NJPS. „Tischgenosse“: Buber-Rosenzweig. „*Polizeichef*“: Wenham. Er hält mit J. Safren ein akkadisches Wort für verwandt. In Mari hieß so der Beamte, der die Weiden beaufsichtigte. Die Septuaginta denkt an eine Hochzeit: „Brautführer“ (νυμφαγωγός).
 - **Dieselben Männer wie in 21,22:** Awimelech und Pichol kamen schon zu Awraham. Ob es dieselben Personen sind oder erbliche Namen, sagt der Text nicht.
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -442,7 +442,7 @@ Schlagworte: Schwur · Leitwort
 **Für Profis**
 
 - **„Wir haben Wasser gefunden“ oder „kein Wasser“?**
-  - *Lesarten:* Der hebräische Text: „Sie sagten *zu ihm* (לו): Wir haben Wasser gefunden.“ Die Septuaginta sagt das Gegenteil: „Wir haben *kein* Wasser gefunden.“ Die anderen griechischen Übersetzer lassen die Verneinung weg.
+  - *Lesarten:* Der hebräische Text: „Sie sagten *zu ihm* (לו): Wir haben Wasser gefunden.“ Die Septuaginta sagt das Gegenteil: „Wir haben *kein* Wasser gefunden.“ (οὐχ εὕρομεν ὕδωρ) Die anderen griechischen Übersetzer lassen die Verneinung weg (εὕρομεν).
   - *Wie kam es dazu?* *Lo* mit Waw heißt „zu ihm“, *lo* mit Alef (לא) „nicht“. Beide klingen gleich. Wer „nicht“ hörte, zog das Wort zum nächsten Satz.
   - *Urteil:* So erklärt Wenham die griechische Fassung und bleibt beim hebräischen Text. Der Fund gehört für ihn zum guten Ende des Kapitels: Hunger trieb Jizchak fort, das Wasser verspricht ihm nun ein sicheres Bleiben.
 
@@ -462,7 +462,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Sieben, Schwur oder Sättigung?**
-  - *Lesarten:* „Sieben“ (שִׁבְעָה) lesen die Masoreten. „Schwur“ (שְׁבֻעָה) übersetzt die Septuaginta. „Fülle, Sättigung“ (שִׂבְעָה) hörten die Peschitta, Aquila und Symmachus.
+  - *Lesarten:* „Sieben“ (שִׁבְעָה) lesen die Masoreten. „Schwur“ (ὅρκος, שְׁבֻעָה) übersetzt die Septuaginta. „Fülle, Sättigung“ (πλησμονή, שִׂבְעָה) hörten die Peschitta, Aquila und Symmachus.
   - *Wie kam es dazu?* Die Buchstaben sind dieselben: שבעה. Nur Vokale und der Punkt über dem ersten Buchstaben ändern sich.
   - *Urteil:* Hamilton hält „sieben“ für das Wahrscheinlichste: Jizchak erneuert einfach den Namen, den Awraham gab. HALOT erwägt, dass „Sättigung“ der ältere Sinn des Brunnennamens ist.
 
@@ -482,7 +482,7 @@ Schlagworte: Namen · Wortspiel · Textvarianten
 **Für Profis**
 
 - **Chittiter oder Chiwwiter?**
-  - *Lesarten:* Elon heißt im hebräischen Text wie Beeri „der Chittiter“ (החתי). Der Samaritaner, die Septuaginta und die Peschitta nennen ihn „der *Chiwwiter*“ (החוי).
+  - *Lesarten:* Elon heißt im hebräischen Text wie Beeri „der Chittiter“ (החתי). Der Samaritaner, die Septuaginta und die Peschitta nennen ihn „der *Chiwwiter*“ (τοῦ Εὐαίου, החוי).
   - *Wie kam es dazu?* Die Wörter unterscheiden sich nur in einem Buchstaben. Außerdem nennt 36,2 in Esaws Familie wirklich einen Chiwwiter, nämlich Ziwon.
   - *Urteil:* Offen. Wenham vermerkt die andere Lesart ohne Urteil. Er, Hamilton und Alter übersetzen den hebräischen Text.
 
@@ -498,7 +498,7 @@ Schlagworte: Namen · Textvarianten
 
 - **„*Sie* waren“** (wattihjena, וַתִּהְיֶיןָ): Weibliche Mehrzahl: die beiden Frauen. Was sie taten, sagt der Vers nicht. In 27,46 kommt Riwka darauf zurück.
 - **„Bitter“ oder „widerspenstig“?** (mora, מֹרָה): HALOT versteht „Bitterkeit, Kummer“ und nennt nur eine weitere Stelle: „die Bitterkeit seiner Seele“ in Sprüche 14,10. Auf sie verweist auch die Masora (Vatikan, hebr. Hs. 14). Raschi zur Stelle hört „sich auflehnen“ (מרה). **Davon hängt ab, ob der Vers den Kummer der Eltern nennt oder den Trotz der Frauen.**
-- **Übersetzungen:** Kummer: Wenham, Hamilton, Buber-Rosenzweig („Geistesverbittrung“). Trotz: Hirsch („Geistestrutz“), Alter, Targum Onkelos. Alter begründet es mit der Wortform: Sie passe besser zu „sich auflehnen“ als zu „bitter“. Die Septuaginta sagt: „sie stritten“.
+- **Übersetzungen:** Kummer: Wenham, Hamilton, Buber-Rosenzweig („Geistesverbittrung“). Trotz: Hirsch („Geistestrutz“), Alter, Targum Onkelos. Alter begründet es mit der Wortform: Sie passe besser zu „sich auflehnen“ als zu „bitter“. Die Septuaginta sagt: „sie stritten“ (ἦσαν ἐρίζουσαι).
 - **„Für Jizchak *und für* Riwka“:** Das *le-* steht vor beiden Namen. In 25,28 waren die Eltern geteilt, hier leiden beide.
 
 Schlagworte: Seltene Wörter

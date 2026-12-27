@@ -38,7 +38,7 @@ Schlagworte: Verbstämme · Wortstellung
 
 - **„Worte“ und „Rechtssätze“** (dewarim, דְּבָרִים; ha-mischpatim, הַמִּשְׁפָּטִים): *Mischpatim* heißt die Überschrift in 21,1. Darum denken Alter und Hoffmann an die Gesetze ab Kapitel 21. Die „Worte“ sind für Alter die Zehn Worte. Raschi zur Stelle setzt das Kapitel früher an. Er versteht unter den „Worten“ die Vorschriften am Berg und unter den „Rechtssätzen“ Gebote, die schon vor dem Sinai galten. **Davon hängt ab, wozu das Volk hier Ja sagt.**
 - **„Erzählen“, nicht „befehlen“:** Hoffmann achtet auf das Verb. Mosche legt erst einmal dar, was auf das Volk zukommt.
-- **„Wir wollen tun“:** Wie in 19,8, noch ohne „und hören“. Die Septuaginta ergänzt es nach Vers 7.
+- **„Wir wollen tun“:** Wie in 19,8, noch ohne „und hören“ (καὶ ἀκουσόμεθα). Die Septuaginta ergänzt es nach Vers 7.
 
 Schlagworte: Wortwahl · Recht
 
@@ -52,7 +52,7 @@ Schlagworte: Wortwahl · Recht
 **Für Fortgeschrittene**
 
 - **„Unten am Berg“** (tachat ha-har, תַּחַת הָהָר): Wörtlich „unter dem Berg“. Dieselbe Wurzel wie in 19,17.
-- **Darf es Steinmale geben?** Eben erst hat 23,24 befohlen, die *mazzewot* der Völker zu zerschlagen. Der Text sagt sofort, wofür diese hier stehen: für die zwölf Stämme. Raschbam nennt sie Zeugen, dass alle zustimmen. Die Septuaginta und der samaritanische Text vermeiden das heikle Wort und sagen „Steine“.
+- **Darf es Steinmale geben?** Eben erst hat 23,24 befohlen, die *mazzewot* der Völker zu zerschlagen. Der Text sagt sofort, wofür diese hier stehen: für die zwölf Stämme. Raschbam nennt sie Zeugen, dass alle zustimmen. Die Septuaginta und der samaritanische Text vermeiden das heikle Wort und sagen „Steine“ (λίθους).
 
 Schlagworte: Zahlen · Textvarianten
 
@@ -138,10 +138,10 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Gott sehen?** Nach 33,20 kann kein Mensch Gott sehen und leben. Die Septuaginta weicht aus: Sie sahen „den *Ort*, wo der Gott Jisraels stand“. Targum Onkelos: „die *Herrlichkeit*“. Raschbam vergleicht 33,23, wo Mosche Gott nur von hinten sieht. Cassuto bemerkt, wie vorsichtig der Text selbst ist: Er beschreibt nur, was *unter den Füßen* lag, und auch das nur mit „wie“. Raschi zur Stelle urteilt streng: Sie schauten zu dreist hin.
+- **Gott sehen?** Nach 33,20 kann kein Mensch Gott sehen und leben. Die Septuaginta weicht aus: Sie sahen „den *Ort*, wo der Gott Jisraels stand“ (τὸν τόπον). Targum Onkelos: „die *Herrlichkeit*“. Raschbam vergleicht 33,23, wo Mosche Gott nur von hinten sieht. Cassuto bemerkt, wie vorsichtig der Text selbst ist: Er beschreibt nur, was *unter den Füßen* lag, und auch das nur mit „wie“. Raschi zur Stelle urteilt streng: Sie schauten zu dreist hin.
 - **„Ziegel“ oder „Glanz“?** (liwnat ha-sappir, לִבְנַת הַסַּפִּיר) Die Form steht nur hier. Sie kann zu *lewena* gehören, „Ziegel, Platte“. So HALOT und Raschi. Er denkt an die Lehmziegel der Knechtschaft: Gott hatte das Leid Jisraels immer vor sich. Oder sie gehört zu *lawan*, „weiß“. Dann ist es das „Leuchten“. So Raschbam und Luzzatto. **Davon hängt ab, ob man einen gebauten Boden sieht oder nur Licht.**
 - **Übersetzungen:** Ziegel oder Fliesen: Hirsch („saphirenen Ziegels“), Goldschmidt, Buber-Rosenzweig. Leuchten oder Glanz: Mendelssohn, Zunz-Bibel, Philippson.
-- **Herkunft von „sappir“** (סַפִּיר): Aus dem Hebräischen führt der Weg über das Griechische zu unserem „Saphir“. Gemeint ist aber wohl der tiefblaue Lapislazuli (HALOT). Ezechiel 1,26 beschreibt Gottes Thron mit demselben Stein.
+- **Herkunft von „sappir“** (סַפִּיר): Aus dem Hebräischen führt der Weg über das Griechische (σάπφειρος) zu unserem „Saphir“. Gemeint ist aber wohl der tiefblaue Lapislazuli (HALOT). Ezechiel 1,26 beschreibt Gottes Thron mit demselben Stein.
 
 Schlagworte: Übersetzungsfrage · Edelsteine · Gottesschau
 
@@ -185,7 +185,7 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Zwei gehen los, einer kommt an:** „Es stand auf Mosche *und* Jehoschua“, dann aber „*Mosche* stieg hinauf“. Raschi zur Stelle gibt zu: „Ich weiß nicht, was Jehoschua hier tut.“ Er vermutet: Der Schüler begleitete den Lehrer bis zur Grenze und wartete dort. In 32,17 ist er nämlich nicht im Lager. Die Septuaginta sagt: „*sie* stiegen hinauf“.
+- **Zwei gehen los, einer kommt an:** „Es stand auf Mosche *und* Jehoschua“, dann aber „*Mosche* stieg hinauf“. Raschi zur Stelle gibt zu: „Ich weiß nicht, was Jehoschua hier tut.“ Er vermutet: Der Schüler begleitete den Lehrer bis zur Grenze und wartete dort. In 32,17 ist er nämlich nicht im Lager. Die Septuaginta sagt: „*sie* stiegen hinauf“ (ἀνέβησαν).
 - **„Der Berg Gottes“** (har ha-elohim, הַר הָאֱלֹהִים): So hieß er schon in 3,1, bei Mosches erster Begegnung.
 
 Schlagworte: Einzahl und Mehrzahl

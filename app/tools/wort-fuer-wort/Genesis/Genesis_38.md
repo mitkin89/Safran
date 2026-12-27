@@ -28,7 +28,7 @@ Schlagworte: Leitwort
 **Für Profis**
 
 - **Heißt der Vater Schua oder die Tochter?**
-  - *Lesarten:* „*Sein* Name“ (ושמו) steht im hebräischen Text und beim Samaritaner. „*Ihr* Name“ haben die Septuaginta und die Peschitta. Dann ist Schua die Frau. In Vers 12 sagt die Septuaginta folgerichtig nicht „die Tochter Schuas“, sondern „Schua, die Frau Jehudas“ (Mathews).
+  - *Lesarten:* „*Sein* Name“ (ושמו) steht im hebräischen Text und beim Samaritaner. „*Ihr* Name“ (ᾗ ὄνομα) haben die Septuaginta und die Peschitta. Dann ist Schua die Frau. In Vers 12 sagt die Septuaginta folgerichtig nicht „die Tochter Schuas“, sondern „Schua, die Frau Jehudas“ (Σαυὰ ἡ γυνὴ Ἰούδα) (Mathews).
   - *Wie kam es dazu?* „Sein Name“ und „ihr Name“ unterscheiden sich im Hebräischen nur im letzten Buchstaben: Waw oder He. Dass eine Ehefrau ohne Namen bleibt, konnte außerdem wie eine Lücke wirken.
   - *Urteil:* Wenham und Mathews bleiben beim Vater. Mathews nennt dazu 1 Chronik 2,3. Dort heißt sie wieder „Tochter Schuas“.
 
@@ -77,7 +77,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Wer war in Kesiw?**
-  - *Lesarten:* „Und *er* war“ (והיה) steht im hebräischen Text, „und es geschah“ (ויהי) beim Samaritaner. Die Septuaginta sagt: „*Sie* war in Kesiw, als sie *sie* gebar“, also alle drei Söhne. Aquila hört im Ortsnamen das Verb für „lügen, trügen“ (כזב).
+  - *Lesarten:* „Und *er* war“ (והיה) steht im hebräischen Text, „und es geschah“ (ויהי) beim Samaritaner. Die Septuaginta sagt: „*Sie* (αὐτή) war in Kesiw, als sie *sie* (αὐτούς) gebar“, also alle drei Söhne. Aquila (ἐψεύσατο) hört im Ortsnamen das Verb für „lügen, trügen“ (כזב).
   - *Wie kam es dazu?* Die hebräische Verbform ist ungewöhnlich. Jeder half sich anders: mit der üblichen Form, mit einem neuen Subjekt oder mit einem neuen Sinn für „Kesiw“.
   - *Urteil:* Gesenius (§ 112uu) und andere wollen „und sie“ (והיא) lesen. Hamilton kommt auch ohne Änderung der Buchstaben zu „sie“: Er folgt J. Huesman, der das Wort als Infinitiv liest. Wenham bleibt bei „er“.
 
@@ -177,7 +177,7 @@ Schlagworte: Ortsangabe · Innere Rede
 **Für Profis**
 
 - **Ist Chira Jehudas Freund oder sein Hirte?**
-  - *Lesarten:* Der hebräische Text meint „sein *Freund*“ (רעהו). Die Septuaginta übersetzt „sein *Hirte*“.
+  - *Lesarten:* Der hebräische Text meint „sein *Freund*“ (רעהו). Die Septuaginta übersetzt „sein *Hirte*“ (ὁ ποιμὴν αὐτοῦ).
   - *Wie kam es dazu?* Im Hebräischen sind es dieselben Buchstaben. Mit anderen Vokalen heißt das Wort „Hirte“, und bei einer Schafschur liegt das nahe.
   - *Urteil:* Hamilton erklärt die griechische Übersetzung so und bleibt selbst bei „Freund“. Auch Wenham und Alter übersetzen „Freund“.
 
@@ -206,7 +206,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Sie bedeckte *sich*“** (wattechas, וַתְּכַס): Piel ohne Objekt. Es ist hier rückbezüglich (Joüon S. 159). Der samaritanische Text hat dafür das Hitpael.
-- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Hitpael eines seltenen Verbs. Septuaginta und Peschitta verstehen: „Sie machte sich schön.“ An ein Einhüllen denken wie HALOT auch Hirsch, Buber-Rosenzweig, Alter und Wenham. Hamilton und die NEB übersetzen: „Sie *parfümierte* sich.“ Hamilton stützt sich auf ähnliche Wörter im Ugaritischen und Arabischen. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
+- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Hitpael eines seltenen Verbs. Septuaginta und Peschitta verstehen: „Sie machte sich schön.“ (ἐκαλλωπίσατο) An ein Einhüllen denken wie HALOT auch Hirsch, Buber-Rosenzweig, Alter und Wenham. Hamilton und die NEB übersetzen: „Sie *parfümierte* sich.“ Hamilton stützt sich auf ähnliche Wörter im Ugaritischen und Arabischen. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
 - **„Am Eingang von Enajim“** (petach enajim, פֶתַח עֵינַיִם): *Enajim* ist ein Ort. Das Wort heißt aber auch „Augen“, also „Öffnung der Augen“. Raschi zur Stelle denkt an eine Wegscheide, an der man die Augen aufmacht, um den Weg zu finden.
 - **Übersetzungen:** Ein *Ort*: Buber-Rosenzweig („Zweibrunn“, denn *ajin* heißt auch „Quelle“), Alter, Wenham, NIV, NRSV, NJPS. Eine Stelle mit *freiem Blick*: Hirsch („offene Aussicht“). Eine *Wegscheide*: Targum Onkelos, Peschitta, NEB und REB. Hamilton hört zweierlei zugleich: den Ort und eine Einladung, die Augen aufzumachen. HALOT lässt offen, ob es ein Ortsname ist.
 - **„Sie war ihm nicht gegeben worden“** (nittena, נִתְּנָה): Nifal. Das Passiv nennt den Verantwortlichen nicht. Jehuda nennt ihn in Vers 26 selbst.
@@ -222,7 +222,7 @@ Schlagworte: Wortspiel · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„*Denn* sie hatte ihr Gesicht bedeckt“** (ki chisseta, כִּי כִסְּתָה): Der Satz kann erklären, warum er sie für eine Prostituierte hielt. Er kann auch erklären, warum er sie nicht erkannte. **Davon hängt ab, ob der Schleier ein Zeichen des Gewerbes ist oder nur eine Verhüllung.** Vers 16 stützt die zweite Deutung: „denn er wusste nicht, dass …“. Auch die Septuaginta ergänzt hier: „und er erkannte sie nicht“. Raschi zur Stelle erklärt so: Für eine Prostituierte hielt Jehuda sie, weil sie an der Wegscheide *saß*.
+- **„*Denn* sie hatte ihr Gesicht bedeckt“** (ki chisseta, כִּי כִסְּתָה): Der Satz kann erklären, warum er sie für eine Prostituierte hielt. Er kann auch erklären, warum er sie nicht erkannte. **Davon hängt ab, ob der Schleier ein Zeichen des Gewerbes ist oder nur eine Verhüllung.** Vers 16 stützt die zweite Deutung: „denn er wusste nicht, dass …“. Auch die Septuaginta ergänzt hier: „und er erkannte sie nicht“ (καὶ οὐκ ἐπέγνω αὐτήν). Raschi zur Stelle erklärt so: Für eine Prostituierte hielt Jehuda sie, weil sie an der Wegscheide *saß*.
 - **Übersetzungen:** „*Denn* sie hatte ihr Gesicht bedeckt“: Hirsch, Buber-Rosenzweig, Alter, Wenham, NIV. „*Obwohl* sie ihr Gesicht bedeckt hatte“: Hamilton, NEB. *Ki* kann beides heißen. Hamiltons Grund: Dass Prostituierte in Kenaan Schleier trugen, ist kaum zu belegen. Assyrische Gesetze verboten es ihnen sogar.
 
 Schlagworte: Übersetzungsfrage
@@ -296,14 +296,14 @@ Schlagworte: Seltene Wörter · Ellipse
 
 **Für Fortgeschrittene**
 
-- **Ein anderes Wort** (kedescha, קְדֵשָׁה): Jehuda hielt sie in Vers 15 für eine *sona*. Der Freund fragt nach einer *kedescha*. Das Wort kommt von „heilig“ (קדשׁ) und bedeutet eigentlich „Geweihte“. HALOT und viele andere denken an Prostitution im Dienst eines Heiligtums. Septuaginta und Peschitta sagen einfach „Hure“. In Hosea 4,14 stehen beide Wörter nebeneinander. Ob der Freund nur vornehmer spricht oder etwas anderes meint, sagt der Text nicht.
+- **Ein anderes Wort** (kedescha, קְדֵשָׁה): Jehuda hielt sie in Vers 15 für eine *sona*. Der Freund fragt nach einer *kedescha*. Das Wort kommt von „heilig“ (קדשׁ) und bedeutet eigentlich „Geweihte“. HALOT und viele andere denken an Prostitution im Dienst eines Heiligtums. Septuaginta und Peschitta sagen einfach „Hure“ (πόρνη). In Hosea 4,14 stehen beide Wörter nebeneinander. Ob der Freund nur vornehmer spricht oder etwas anderes meint, sagt der Text nicht.
 - **Übersetzungen:** „*Buhlerin*“: Hirsch. Einfach „*Prostituierte*“: JB. „*Weihdirne*“, damit das „heilig“ hörbar bleibt: Buber-Rosenzweig. „*Heilige Frau*“, in Anführungszeichen: Wenham. „*Kultdirne*“: Alter, Hamilton, NJPS. Hamilton meint trotzdem, dass der Freund nur höflich redet. Mathews hält den Tempeldienst für möglich, aber nicht für erwiesen.
 - **„Enajim“** (עֵינַיִם): Die Endung sieht wie eine Zweizahl aus. Bei Ortsnamen ist sie nach Joüon eine Ortsendung (S. 253).
 
 **Für Profis**
 
 - **Die Leute *ihres* Ortes oder *des* Ortes?**
-  - *Lesarten:* „Die Leute *ihres* Ortes“ (מקמה) steht im hebräischen Text. „Die Leute *des* Ortes“ (המקום) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* „Die Leute *ihres* Ortes“ (מקמה) steht im hebräischen Text. „Die Leute *des* Ortes“ (τοὺς ἐκ τοῦ τόπου, המקום) haben der Samaritaner, die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* In Vers 22 steht im hebräischen Text selbst „die Leute *des* Ortes“. Vers 21 kann daran angeglichen worden sein.
   - *Urteil:* Alter und Hamilton ziehen „des Ortes“ vor. Hamilton erwähnt Speiser, für den der Unterschied kleiner ist, als er aussieht: Der hebräische Artikel kann manchmal für „ihr“ stehen und umgekehrt.
 
@@ -362,7 +362,7 @@ Schlagworte: Zahlen · Textvarianten
 **Für Profis**
 
 - **Eine Schnur oder mehrere?**
-  - *Lesarten:* In Vers 18 gibt Jehuda *eine* Schnur (פתילך). Hier hat der hebräische Text die Mehrzahl, „die Schnüre“ (הפתילים). Der Samaritaner und die Septuaginta haben auch hier die Einzahl.
+  - *Lesarten:* In Vers 18 gibt Jehuda *eine* Schnur (פתילך). Hier hat der hebräische Text die Mehrzahl, „die Schnüre“ (הפתילים). Der Samaritaner und die Septuaginta (ὁ ὁρμίσκος) haben auch hier die Einzahl.
   - *Wie kam es dazu?* Die Einzahl gleicht den Vers an Vers 18 an.
   - *Urteil:* Wenham übersetzt die Mehrzahl. Hamilton erklärt sie: Vielleicht war die eine Schnur aus zwei Fäden gedreht. Das Wort kommt ja von „drehen“ (פתל).
 
@@ -416,7 +416,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Was hast du *für dich* einen Riss gerissen!“** (ma parazta alecha parez, מַה־פָּרַצְתָּ עָלֶיךָ פָּרֶץ): Verb und Nomen haben dieselbe Wurzel. *Ma* kann fragen („warum?“) oder staunen („wie!“). Schwierig ist „*auf dir*“ (alecha). Es kann heißen: „für dich“ oder „auf dich komme es“. Der samaritanische Text hat „auf *uns*“.
-- **Übersetzungen:** *Für dich*: Buber-Rosenzweig, Alter, Hamilton, ähnlich Hirsch („deinetwegen“). *Auf dich*: Wenham und der griechische Übersetzer Aquila. Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
+- **Übersetzungen:** *Für dich*: Buber-Rosenzweig, Alter, Hamilton, ähnlich Hirsch („deinetwegen“). *Auf dich*: Wenham und der griechische Übersetzer Aquila (ἐπὶ σέ). Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
 - **„Als er seine Hand zurückzog“** (ke-meschiw, כְּמֵשִׁיב): *Ke-* steht sonst vor einem Infinitiv, hier vor einem Partizip (Gesenius § 164g). Das Partizip passt zu einer Bewegung, die noch im Gang ist. So Hirsch: „Kaum aber wollte er seine Hand zurückziehen“. Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage

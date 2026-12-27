@@ -119,7 +119,7 @@ In 11,26 hatte Mosche fast ebenso begonnen, aber dort mit „Segen und Fluch“ 
 
 **16 „Was ich dir heute gebiete, ist: den Ewigen, deinen Gott, zu lieben, auf seinen Wegen zu gehen und seine Gebote zu halten. Dann wirst du leben und zahlreich werden“, und er segnet dich im Land.**
 Hier steht noch einmal in einem Satz, was das ganze Buch verlangt (vgl. 10,12–13; 11,1.22). Woran erkennt man Liebe? Der Vers gibt selbst Auskunft: Man geht auf seinen Wegen (Daʿat Mikra). Zur Frage, ob man Liebe gebieten kann, siehe 6,5.
-- *Warum fehlt das „Wenn“ (אִם)?* In V. 17 steht es, hier nicht. Die Septuaginta ergänzt: „Wenn du auf die Gebote hörst“. Hoffmann findet das Fehlen absichtlich. Auch in 11,27 vermeidet Mosche beim Segen das „Wenn“. So klingt durch, welche Möglichkeit er sich wünscht.
+- *Warum fehlt das „Wenn“ (אִם)?* In V. 17 steht es, hier nicht. Die Septuaginta ergänzt: „Wenn du auf die Gebote hörst“ (ἐὰν εἰσακούσῃς τὰς ἐντολάς). Hoffmann findet das Fehlen absichtlich. Auch in 11,27 vermeidet Mosche beim Segen das „Wenn“. So klingt durch, welche Möglichkeit er sich wünscht.
 - *Wozu Liebe, wenn doch Gehorsam genügt?* In Kap. 28 war von Liebe keine Rede. Der Netziv fragt, warum hier nur die beiden Enden stehen, Liebe zu Gott und Götzendienst, und nichts dazwischen. Seine Antwort: Die Mitte hält auf die Dauer nicht. Wer Gott nicht liebt, sondern nur nichts Verbotenes tut, wird der Versuchung irgendwann nachgeben. Das habe die Zeit nach Jehoschua gezeigt.
 
 **17–18 „Wendet sich aber dein Herz ab, sodass du nicht hörst und dich verleiten lässt, dich vor anderen Göttern niederzuwerfen, so sage ich euch heute: Ihr werdet zugrunde gehen.“ Ihr werdet nicht lange auf dem Boden bleiben, für den du den Jordan überschreitest.**

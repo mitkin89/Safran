@@ -115,7 +115,7 @@ Schlagworte: Verdoppeltes Verb · Kongruenz
 
 - **Die Bauart von „fließend von Milch“:** „Fließend“ steht im Status constructus. Was fließt, folgt direkt (Joüon S. 386, vgl. Karte „Status constructus: zwei Nomen in einem Zug“).
 - **„Honig“** (dewasch, דְבָשׁ): Nicht nur von Bienen. Sarna denkt vor allem an Sirup aus Datteln, denn Deuteronomium 8,8 zählt den Honig unter den Früchten des Bodens auf. Daʿat Mikra schließt Bienenhonig ein.
-- **Die Völker in der Einzahl:** „Der Kenaani, der Chiti …“. Ein Name mit Artikel steht für das ganze Volk. Der hebräische Text nennt sechs Völker. Der samaritanische Text und die Septuaginta ergänzen als siebtes die Girgaschi.
+- **Die Völker in der Einzahl:** „Der Kenaani, der Chiti …“. Ein Name mit Artikel steht für das ganze Volk. Der hebräische Text nennt sechs Völker. Der samaritanische Text und die Septuaginta ergänzen als siebtes die Girgaschi (Γεργεσαίων).
 
 Schlagworte: Status constructus · Textvarianten
 
@@ -256,7 +256,7 @@ Schlagworte: Verdoppeltes Verb
 **Für Fortgeschrittene**
 
 - **„Er ist uns begegnet“** (nikra alenu, נִקְרָה עָלֵינוּ): Nifal von קרה, „zustoßen, begegnen“. Raschi zur Stelle hört „wie zufällig“ und vergleicht Bilam in Numeri 23. Dort steht dasselbe Verb. Sarna betont das Plötzliche: So sei erklärt, warum das Volk erst jetzt bittet. Luzzatto hört dagegen etwas Ersehntes.
-- **Mit He oder mit Alef?** In 5,3 steht derselbe Satz mit Alef: נִקְרָא. Mit Alef schreibt man auch „rufen“. Der samaritanische Text hat schon hier das Alef. Die Septuaginta übersetzt: „er *hat uns gerufen*“. Die Masora sichert die Schreibung: „einmalig, mit He“ (London, Add. Ms. 15282). **Davon hängt ab, ob Gott dem Volk begegnet ist oder es zu sich ruft.**
+- **Mit He oder mit Alef?** In 5,3 steht derselbe Satz mit Alef: נִקְרָא. Mit Alef schreibt man auch „rufen“. Der samaritanische Text hat schon hier das Alef. Die Septuaginta übersetzt: „er *hat uns gerufen*“ (προσκέκληται ἡμᾶς). Die Masora sichert die Schreibung: „einmalig, mit He“ (London, Add. Ms. 15282). **Davon hängt ab, ob Gott dem Volk begegnet ist oder es zu sich ruft.**
 - **Übersetzungen:** „Begegnet“: Goldschmidt. „Über uns gefügt“: Hirsch, Buber-Rosenzweig. „Bemerklich“, „gegenwärtig geworden“ und Ähnliches: Mendelssohn, Zunz-Bibel, Philippson. „Offenbart“: Peschitta.
 
 Schlagworte: Textvarianten · Schreibung
@@ -270,7 +270,7 @@ Schlagworte: Textvarianten · Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Und nicht durch starke Hand“** (we-lo be-jad chasaka, וְלֹא בְּיָד חֲזָקָה): Drei Deutungen stehen nebeneinander. Erstens: „*auch nicht* durch starke Hand“, also nicht einmal unter Zwang. Dagegen spricht 6,1: Durch eine starke Hand *wird* er sie ziehen lassen. Zweitens: „*außer* durch starke Hand“. So die Septuaginta, der HALOT folgt. Ähnlich erklärt Raschi zur Stelle zuerst: solange ich ihm nicht *meine* starke Hand zeige. Dazu passt der samaritanische Text: „Nicht wahr, durch eine starke Hand!“ Drittens: „und zwar nicht, *weil seine Hand stark wäre*“. So Raschbam und eine zweite Erklärung bei Raschi: Pharao hat keine Macht gegen Gott.
+- **„Und nicht durch starke Hand“** (we-lo be-jad chasaka, וְלֹא בְּיָד חֲזָקָה): Drei Deutungen stehen nebeneinander. Erstens: „*auch nicht* durch starke Hand“, also nicht einmal unter Zwang. Dagegen spricht 6,1: Durch eine starke Hand *wird* er sie ziehen lassen. Zweitens: „*außer* durch starke Hand“ (ἐὰν μὴ μετὰ χειρὸς κραταιᾶς). So die Septuaginta, der HALOT folgt. Ähnlich erklärt Raschi zur Stelle zuerst: solange ich ihm nicht *meine* starke Hand zeige. Dazu passt der samaritanische Text: „Nicht wahr, durch eine starke Hand!“ Drittens: „und zwar nicht, *weil seine Hand stark wäre*“. So Raschbam und eine zweite Erklärung bei Raschi: Pharao hat keine Macht gegen Gott.
 - **Übersetzungen:** „*Auch nicht*“ oder „*selbst nicht*“: Mendelssohn, Zunz-Bibel, Philippson („noch“), Hirsch. „*Wenn nicht*“: Goldschmidt, Buber-Rosenzweig, HALOT. „Nicht, *weil* er stark und gefürchtet wäre“: Targum Onkelos.
 - **Wessen Hand?** Der Satz sagt es nicht. Cassuto denkt an die Hand Jisraels, Sarna an die Hand Gottes, als Gegenstück zur „Hand Mizrajims“ in Vers 8. **Davon hängt ab, ob der Vers sagt, dass Zwang nichts nützt, oder dass nur Zwang hilft.**
 

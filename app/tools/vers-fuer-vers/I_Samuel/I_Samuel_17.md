@@ -63,7 +63,7 @@ Auf den Hügeln hatte jeder den Vorteil der Höhe. Wer zuerst hinabstieg, gab ih
 - *Was für eine Waffe ist der* kidon*?* Beim *kidon* (hier וְכִידוֹן, „und ein *kidon*“) ist man sich uneinig (mehr zu Jos 8,18).
   - Ein langer Speer, den er auf dem Rücken trug.
   - Ein gerades Schwert mit zwei Schneiden, etwa anderthalb Ellen lang. Das folgert man aus der Kriegsrolle von Qumran (beides bei Daʿat Mikra).
-  - Ein Schild: So übersetzt die Septuaginta.
+  - Ein Schild (ἀσπίς): So übersetzt die Septuaginta.
   - Gar keine Waffe: So Ralbag für diesen Vers. Er denkt an einen Halsschutz aus Metallplatten. In V. 45 sei mit demselben Wort aber eine Stoßwaffe gemeint, ähnlich dem Speer.
 
 **7 Der Schaft seines Speers ist wie ein Weberbaum, und die Spitze seines Speers wiegt sechshundert Schekel Eisen. Vor ihm her geht der Schildträger.**
@@ -84,7 +84,7 @@ Auf den Hügeln hatte jeder den Vorteil der Höhe. Wer zuerst hinabstieg, gab ih
   - Er macht sich groß: So Mezudot. Ich bin *der* Philister, der Beste von allen.
 - *Wen meint er mit „einem Mann“?* Eigentlich Schaul selbst. So versteht Raschi das Wort *isch* (אִישׁ), und Bazak und Daʿat Mikra folgen ihm. Es kann einen Mann von Rang bezeichnen. Manchmal meint es auch einen freien Mann, der eben kein Knecht ist (Daʿat Mikra). Und weil Schaul sich nicht rührt, steht er schon vor dem Kampf als Verlierer da.
 - *Womit prahlt er noch?* Das Targum legt ihm eine lange Rede in den Mund. Er habe Elis Söhne getötet und die Lade zu Dagon gebracht. Trotzdem hätten ihn die Philister nicht einmal zum Hauptmann gemacht. Was aber habe Schaul geleistet, dass man ihn zum König nahm? Wenn er ein Held sei, solle er herunterkommen!
-- *Was steht in der Septuaginta?* Statt „Knechte Schauls“ hat sie „Hebräer Schauls“. Im Hebräischen sehen die beiden Wörter einander sehr ähnlich. In 13,3 ist es genau umgekehrt.
+- *Was steht in der Septuaginta?* Statt „Knechte Schauls“ hat sie „Hebräer Schauls“ (Εβραῖοι τοῦ Σαουλ). Im Hebräischen sehen die beiden Wörter einander sehr ähnlich. In 13,3 ist es genau umgekehrt.
 
 **9 „Kann er mit mir kämpfen und erschlägt mich, dann werden wir eure Knechte. Bin aber ich ihm überlegen und erschlage ihn, dann werdet ihr unsere Knechte und dient uns.“**
 - *Ist das ein faires Angebot?* Es klingt vernünftig: Einer stirbt statt Tausender (Bazak). Aber Goliat rechnet nicht mit einer Niederlage. Sein Sieg klingt doppelt: „ihr werdet Knechte“, *la-awadim* (לַעֲבָדִים), „und ihr dient uns“, *wa-awadtem* (וַעֲבַדְתֶּם; Daʿat Mikra). Dahinter steckt noch eine Bosheit: Ihr verliert nichts. Knechte seid ihr ja schon, ihr wechselt nur den Herrn (Bazak, Daʿat Mikra).
@@ -223,7 +223,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 
 **32 David sagt zu Schaul: „Niemand soll seinetwegen den Mut verlieren! Dein Knecht wird gehen und mit diesem Philister kämpfen.“**
 - *Wem fällt hier das Herz?* Wörtlich: „Das Herz eines Menschen soll nicht fallen“, *al jippol lew adam* (אַל־יִפֹּל לֵב־אָדָם). Alle sehen, dass der König Angst hat. David sagt „ein Mensch“, damit er ihn nicht beschämt (Daʿat Mikra, Alter, Olam ha-Tanach).
-- *Was steht in der Septuaginta?* „Das Herz *meines Herrn* soll nicht fallen.“ Dort sagt David es offen. Alter und Olam ha-Tanach halten den hebräischen Text für besser: Er ist höflicher und feiner.
+- *Was steht in der Septuaginta?* „Das Herz *meines Herrn* (τοῦ κυρίου μου) soll nicht fallen.“ Dort sagt David es offen. Alter und Olam ha-Tanach halten den hebräischen Text für besser: Er ist höflicher und feiner.
 - *Verkehrte Rollen:* Der Junge macht dem König Mut. Eigentlich müsste es umgekehrt sein.
 
 **33 Schaul sagt zu David: „Du kannst nicht gegen diesen Philister gehen und mit ihm kämpfen. Du bist ein Junge, und er ist ein Kriegsmann von Jugend an.“**
@@ -240,7 +240,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 - *Ist das einmal geschehen oder öfter?* Die Verben beschreiben etwas, das sich wiederholte (Daʿat Mikra). Es gehörte zur Arbeit des Hirten. Auch Amos kennt den Hirten, der dem Löwen noch zwei Beine oder ein Stück Ohr aus dem Maul rettet (Am 3,12).
   - Zur Grammatik: Vor „Bär“ steht ein *et*, *we-et ha-dow* (וְאֶת־הַדּוֹב). Dieses Wörtchen zeigt sonst, wem etwas geschieht, und nicht, wer etwas tut. Hier hebt es nur hervor: „und auch der Bär“, so schon das Targum. Gemeint ist nicht, dass beide Tiere zusammen kamen. Einmal war es der Löwe, ein andermal der Bär (Daʿat Mikra).
 - *Gab es im Land Bären?* Ja, den syrischen Braunbären. Er galt als besonders gefährlich, am schlimmsten war eine Bärin, der man die Jungen genommen hatte (2 Sam 17,8; Daʿat Mikra).
-- *Hat ein Bär einen Bart?* *Bi-skano* (בִּזְקָנוֹ), „an seinem Bart“, passt nur zum Löwen. David erzählt den einen Fall und meint beide (Alter). Gemeint ist das Haar am Unterkiefer (Daʿat Mikra). Die Septuaginta schreibt „an der Kehle“, und bei Josephus packt David den Löwen am Schwanz.
+- *Hat ein Bär einen Bart?* *Bi-skano* (בִּזְקָנוֹ), „an seinem Bart“, passt nur zum Löwen. David erzählt den einen Fall und meint beide (Alter). Gemeint ist das Haar am Unterkiefer (Daʿat Mikra). Die Septuaginta schreibt „an der Kehle“ (τοῦ φάρυγγος), und bei Josephus packt David den Löwen am Schwanz.
 - *Gibt es Bilder von so einem Kampf?* Ja. Auf einem Relief aus Ninive hält der assyrische König Assurbanipal einen Löwen am Hals und stößt ihm das Schwert in den Leib (7. Jh. v.; Olam ha-Tanach). Auch aus Gosan in Nordsyrien gibt es ein Steinbild von einem Mann, der gegen einen Löwen kämpft (Daʿat Mikra). Mit dem Sieg über einen Löwen schmückte sich ein König. David erzählt davon als Hirte.
 - *Was sagt David damit über Schaul?* Vielleicht mehr, als er ausspricht. Der König Israels soll ein Hirt sein: „Du sollst mein Volk weiden“, *atta tire* (אַתָּה תִרְעֶה, 2 Sam 5,2). David hat für ein einziges Lamm sein Leben gewagt. Und Schaul bleibt im Lager, während seine Herde verhöhnt wird (Bazak).
 - *Was verschweigt er?* Die Schleuder. Er rühmt seinen Mut und seine Kraft. Dass er mit einer Waffe aus der Ferne siegen will, sagt er nicht (Alter).
@@ -248,7 +248,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 **36 „Den Löwen und auch den Bären hat dein Knecht erschlagen. Und diesem unbeschnittenen Philister wird es gehen wie einem von ihnen, denn er hat die Reihen des lebendigen Gottes verhöhnt.“**
 - *Was hat das eine mit dem anderen zu tun?* David stellt Goliat zu den Raubtieren (Daʿat Mikra). Der Löwe raubt aus der Herde des Vaters, der Philister bedroht Gottes Herde.
 - *Woher nimmt er die Sicherheit?* Ein alter Midrasch lässt David nachdenken: Wer bin ich, dass ich solche Tiere erschlagen konnte? Vielleicht soll Israel etwas zustoßen, und ich soll es retten (Mechilta, bei Daʿat Mikra).
-- *Was steht in der Septuaginta?* Dort sagt David noch: „Soll ich nicht gehen und ihn schlagen und heute die Schmach von Israel nehmen? Denn wer ist dieser Unbeschnittene …?“ Im hebräischen Text steht ein solcher Satz in V. 26, mit demselben Wort *ha-arel* (הֶעָרֵל), „der Unbeschnittene“. Olam ha-Tanach erwägt, dass er auch hier einmal stand. Ein Schreiber wäre dann vom ersten „Unbeschnittenen“ zum zweiten gesprungen und hätte das Stück dazwischen ausgelassen.
+- *Was steht in der Septuaginta?* Dort sagt David noch: „Soll ich nicht gehen und ihn schlagen und heute die Schmach (ὄνειδος) von Israel nehmen? Denn wer ist dieser Unbeschnittene (ὁ ἀπερίτμητος) …?“ Im hebräischen Text steht ein solcher Satz in V. 26, mit demselben Wort *ha-arel* (הֶעָרֵל), „der Unbeschnittene“. Olam ha-Tanach erwägt, dass er auch hier einmal stand. Ein Schreiber wäre dann vom ersten „Unbeschnittenen“ zum zweiten gesprungen und hätte das Stück dazwischen ausgelassen.
 
 **37 David sagt: „Der Ewige hat mich aus der Pranke des Löwen und aus der Pranke des Bären gerettet. Er wird mich auch aus der Hand dieses Philisters retten.“ Da sagt Schaul zu David: „Geh, und der Ewige sei mit dir!“**
 - *Warum steht noch einmal „David sagte“, obwohl er schon redet?* Dazwischen liegt eine Pause. Die Bibel erzählt oft so: Einer redet, der andere schweigt, und der erste setzt neu an (Alter, Olam ha-Tanach). Schaul ist nicht überzeugt. Wer Tiere erschlägt, besiegt noch keinen gepanzerten Krieger.
@@ -263,13 +263,13 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
   - Man konnte sie enger machen (Daʿat Mikra).
   - Sie waren viel zu groß: So Alter. David sagt es nur nicht.
   - Sie passten wie nach Maß: So die Rabbinen (Jevamot 76b). *Maddaw* (מַדָּיו), „seine Kleider“, klingt an „Maß“ an. Dabei war David viel kleiner. Das fiel Schaul auf.
-- *Eine Lesart:* In der Septuaginta fehlt der Panzer. Dort bekommt David nur einen Mantel und den Helm.
+- *Eine Lesart:* In der Septuaginta fehlt der Panzer. Dort bekommt David nur einen Mantel (μανδύαν) und den Helm (περικεφαλαίαν).
 
 **39 David gürtet Schauls Schwert über die Kleider und versucht zu gehen, denn er ist es nicht gewohnt. Da sagt er zu Schaul: „Ich kann darin nicht gehen, ich habe es nie geübt.“ Und David legt alles wieder ab.**
 - *Woran scheitert es?* David nennt einen einfachen Grund: „Ich habe es nie erprobt“, *lo nissiti* (לֹא נִסִּיתִי). Leibtag nimmt ihn beim Wort. Die Größe ist nicht das Problem, die fehlende Übung ist es. David kennt Tiere und Schleuder. Er weiß, was er kann und was nicht. Ein Midrasch erzählt es anders: Die Kleider saßen, und Schaul wurde blass. David sah es und zog sie seinetwegen wieder aus (Midrasch Schmuel 21, bei Daʿat Mikra).
 - *„Er versuchte zu gehen“:* Das Verb *wa-joel* (וַיֹּאֶל) ist hier schwierig.
   - Er wollte es, und es ging nicht: So Raschi (bei Daʿat Mikra).
-  - Er mühte sich vergeblich: So die Septuaginta. Sie schreibt sogar: „Er mühte sich, ein- und zweimal zu gehen.“ Dahinter steht vielleicht ein hebräisches Wort mit denselben Buchstaben in anderer Folge. Dem folgt Alter, und auch Daʿat Mikra hält es für möglich.
+  - Er mühte sich (ἐκοπίασεν) vergeblich: So die Septuaginta. Sie schreibt sogar: „Er mühte sich, ein- und zweimal (ἅπαξ καὶ δίς) zu gehen.“ Dahinter steht vielleicht ein hebräisches Wort mit denselben Buchstaben in anderer Folge. Dem folgt Alter, und auch Daʿat Mikra hält es für möglich.
 - *Ein Wortspiel im Targum:* Statt „ich habe es nicht geübt“ übersetzt es: „In ihnen ist kein Wunder.“ Es hört in *nissiti* (נִסִּיתִי) das Wort *nes* (נֵס), „Wunder“. Radak erklärt den Gedanken: Siegt David in der Rüstung eines Königs, wird niemand erkennen, dass Gott geholfen hat.
 - *Drei und eins:* Drei Stücke legt Schaul ihm an: Kleider, *maddaw* (מַדָּיו), Helm, *kowa* (קוֹבַע), und Panzer, *schirjon* (שִׁרְיוֹן). Das vierte, das Schwert, *charbo* (חַרְבּוֹ), gürtet David sich selbst um. Gerade da merkt er, dass es nicht geht (Daʿat Mikra, Einleitung). In der Septuaginta legt Schaul ihm auch das Schwert selbst um.
 - *Warum nimmt er später Jonatans Waffen an?* Auch Jonatan schenkt ihm seine Kleider und sein Schwert, *u-maddaw* (וּמַדָּיו, 18,4). Dort lehnt David nicht ab. Jonatan gab sie aus Liebe (Daʿat Mikra).
@@ -293,7 +293,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 **43 Der Philister sagt zu David: „Bin ich ein Hund, dass du mit Stöcken zu mir kommst?“ Und der Philister verflucht David bei seinen Göttern.**
 - *Warum „mit Stöcken“, wo David doch nur einen hat?* Aus Wut und Verachtung übertreibt er: *ba-maklot* (בַּמַּקְלוֹת; Daʿat Mikra). Die Schleuder beachtet er nicht. Damit sitzt er in der Falle (Bazak, Olam ha-Tanach).
 - *Warum gerade ein Hund?* „Hund“, *kelew* (כֶּלֶב), war ein Schimpfwort (2 Sam 3,8; 2 Sam 16,9). Rabbi Meir sagt im Talmud, dass Goliats eigener Mund ihn zu Fall brachte: Er nennt sich selbst einen Hund (Sota 42b).
-- *Was steht in der Septuaginta?* Dort kommt David „mit Stock und Steinen“ und antwortet: „Nein, schlimmer als ein Hund!“ Auch Josephus erzählt es so.
+- *Was steht in der Septuaginta?* Dort kommt David „mit Stock und Steinen“ (ἐν ῥάβδῳ καὶ λίθοις) und antwortet: „Nein, schlimmer als ein Hund (χείρω κυνός)!“ Auch Josephus erzählt es so.
 - *Bei wessen Göttern flucht er?* *Be-elohaw* (בֵּאלֹהָיו) kann „bei seinen Göttern“ oder „bei seinem Gott“ heißen.
   - Bei den Göttern der Philister: So das Targum und Mezudot (bei Bazak).
   - Bei dem Gott Davids: So die Rabbinen (bei Daʿat Mikra). Auch Bazak hält es für möglich. Dann ist es eine Lästerung.
@@ -315,7 +315,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 - *Woher weiß er das so genau?* So spricht einer, der auf Gott vertraut und nicht auf seine Kraft. Darum kann er „heute“ sagen, *ha-jom ha-se* (הַיּוֹם הַזֶּה; Daʿat Mikra). Vierzig Tage lang hieß das Wort „heute“ Hohn (V. 10). Jetzt heißt es Rettung.
 - *Ist die Sprache nicht grausam?* Sie ist hart. David gibt Goliats Drohung aus V. 44 fast wörtlich zurück. Solche Reden gehörten damals zum Zweikampf. Daʿat Mikra vermutet, dass beide Gegner zuerst an ihrem Platz standen und redeten und erst danach aufeinander zugingen.
 - *Was will David erreichen?* Nicht, dass man *seinen* Namen kennt. Die Welt soll erkennen, dass es in Israel einen Gott gibt, *ki jesch Elohim le-Jisrael* (כִּי יֵשׁ אֱלֹהִים לְיִשְׂרָאֵל).
-- *Was steht in der Septuaginta?* „*Deine* Leiche und die Leichen des Heeres.“ Im hebräischen Text ist nur vom Heer die Rede, *peger machane Pelischtim* (פֶּגֶר מַחֲנֵה פְלִשְׁתִּים). Alter folgt hier der Septuaginta.
+- *Was steht in der Septuaginta?* „*Deine* Leiche (τὰ κῶλά σου) und die Leichen des Heeres.“ Im hebräischen Text ist nur vom Heer die Rede, *peger machane Pelischtim* (פֶּגֶר מַחֲנֵה פְלִשְׁתִּים). Alter folgt hier der Septuaginta.
 
 **47 „Und diese ganze Versammlung soll erkennen, dass der Ewige nicht durch Schwert und Speer hilft. Denn dem Ewigen gehört der Krieg, und er gibt euch in unsere Hand.“**
 - *Wem sagt David das?* Der „Versammlung“, *kahal* (הַקָּהָל), also allen, die zusehen. Die weite Welt wird nur vom Sieg hören. Wer hier steht, sieht, womit er errungen wird, und soll mehr daraus lernen (Daʿat Mikra).
@@ -331,7 +331,7 @@ Bisher war nur zu hören, dass David fragt. Dass er selbst kämpfen will, hat er
 
 **49 David greift in die Tasche, holt einen Stein heraus und schleudert ihn. Er trifft den Philister an der Stirn. Der Stein dringt in die Stirn ein, und er fällt auf sein Gesicht zu Boden.**
 Nach 48 Versen Vorbereitung geht alles in einem einzigen Satz.
-- *Trug er nicht einen Helm?* Doch (V. 5). Der Stein traf wohl unten an der Stirn, *mizcho* (מִצְחוֹ), dicht über den Augen, wo der Helm nichts deckte (Daʿat Mikra, ähnlich Ralbag). Nach der Septuaginta drang er *durch* den Helm.
+- *Trug er nicht einen Helm?* Doch (V. 5). Der Stein traf wohl unten an der Stirn, *mizcho* (מִצְחוֹ), dicht über den Augen, wo der Helm nichts deckte (Daʿat Mikra, ähnlich Ralbag). Nach der Septuaginta drang er *durch* den Helm (διὰ τῆς περικεφαλαίας).
 - *Warum fällt er nach vorn?* Wer von vorn getroffen wird, müsste doch nach hinten kippen.
   - Er war ohnmächtig: So der Mediziner Zwi Rosen (bei Daʿat Mikra). Wer beim Gehen das Bewusstsein verliert, fällt in die Richtung, in die er geht.
   - Der Stein traf gar nicht die Stirn: Das ist ein Einfall Leibtags. Stirn heißt *mezach*, hier *mizcho* (מִצְחוֹ), und die Beinschiene in V. 6 *mizchat* (וּמִצְחַת). Die Wörter klingen fast gleich. Vielleicht traf David die Schiene, und Goliat stolperte. Dagegen spricht viel: Das Wort hier ist das gewöhnliche für „Stirn“. An der Schiene könnte ein Stein kaum „eindringen“, *wa-titba* (וַתִּטְבַּע). Und nach V. 50 hat der Stein ihn getötet. Leibtag selbst nennt es nur eine hübsche Kleinigkeit.
@@ -353,7 +353,7 @@ Nach 48 Versen Vorbereitung geht alles in einem einzigen Satz.
   - Die Ähnlichkeit geht weiter: So Bazak in einer Anmerkung. Der Amalekiter erzählt, er sei zu Schaul getreten, habe ihn getötet und ihm Krone und Armreif abgenommen, die er nun David bringt (2 Sam 1,6–10). So trat David zu Goliat, tötete ihn und brachte seinen Kopf fort.
 - *Warum stellt er sich „über“ ihn?* Es ist die Haltung des Siegers. Jehoschuas Hauptleute setzten den besiegten Königen den Fuß auf den Nacken (Jos 10,24), und Mosches Segen verspricht Israel, dass es auf den Höhen seiner Feinde schreitet (Dtn 33,29; Daʿat Mikra).
 - *Warum fliehen die Philister, statt Knechte zu werden?* So war es doch ausgemacht (V. 9). Sie hatten nie an eine Niederlage gedacht und wollten sich nicht unterwerfen. Weil sie ihr Wort brachen, hatte Israel nach Bazak das Recht, sie zu verfolgen.
-- *Hat wirklich David Goliat getötet? Oder war es Elchanan?* In 2 Sam 21,19 heißt es, Elchanan aus Betlehem habe „Goliat aus Gat“ erschlagen, *et Goljat ha-gitti* (אֵת גָּלְיָת הַגִּתִּי). Auch dessen Speerschaft war „wie ein Weberbaum“, *ki-menor oregim* (כִּמְנוֹר אֹרְגִים). So steht es dort auch in der Septuaginta. An anderen Stellen setzt unser Buch voraus, dass es David war (19,5; 21,10; 22,10).
+- *Hat wirklich David Goliat getötet? Oder war es Elchanan?* In 2 Sam 21,19 heißt es, Elchanan aus Betlehem habe „Goliat aus Gat“ erschlagen, *et Goljat ha-gitti* (אֵת גָּלְיָת הַגִּתִּי). Auch dessen Speerschaft war „wie ein Weberbaum“, *ki-menor oregim* (כִּמְנוֹר אֹרְגִים). So steht es dort auch in der Septuaginta (ὡς ἀντίον ὑφαινόντων). An anderen Stellen setzt unser Buch voraus, dass es David war (19,5; 21,10; 22,10).
   - Es war Goliats Bruder: So steht es in 1 Chr 20,5. Elchanan erschlug „Lachmi, den Bruder Goliats“, *et Lachmi achi Goljat* (אֶת־לַחְמִי אֲחִי גָּלְיָת). Im Hebräischen liegen die Sätze nahe beieinander: „der Betlehemiter“ heißt *bet ha-lachmi* (בֵּית הַלַּחְמִי), und darin steckt „Lachmi“. Auch Radak versteht den Vers in Schmuel nach der Chronik (bei Bazak).
   - Es gab zwei Männer namens Goliat: So Jeschaja di Trani (bei Bazak und Daʿat Mikra). Daʿat Mikra entscheidet sich in der Zusammenfassung zu 2 Sam 21 dafür, dass es zwei verschiedene Kämpfe waren. Der eine geschah im Tal der Terebinthe, als David jung war. Der andere geschah in Gow, Jahrzehnte später, als er nicht mehr selbst in den Krieg zog.
   - „Goliat“ war ein Titel für besondere Helden der Philister: Das halten Daʿat Mikra und Olam ha-Tanach für möglich. Alter überzeugt es nicht.
@@ -368,7 +368,7 @@ Vierzig Tage lang hatten sie nur geschrien, *we-hereu* (וְהֵרֵעוּ, V. 2
 - *Wohin fliehen sie?* Nach Westen, dem Bachbett nach, bis es das Hügelland verlässt. Dann teilt sich der Weg nach Gat und nach Ekron (Olam ha-Tanach). Ekron ist nach einer Inschrift Tel Miqne, einige Meilen nördlich von Gat (Kitchen).
 - *Wo lag Schaarajim?* *Schaarajim* (שַׁעֲרַיִם) heißt „zwei Tore“ und steht in Jos 15,36 neben Aseka. Olam ha-Tanach nennt zwei Hügel, einen westlich und einen nordöstlich von Aseka. Sicher ist es nicht (Daʿat Mikra).
   - Die beiden Vorschläge genauer: Chirbet Zeʿira, etwa fünf Kilometer westlich von Aseka und dreieinhalb östlich von Tell es-Safi, oder Chirbet Schaʿira, etwa zwei Kilometer nordöstlich von Aseka (Olam ha-Tanach). Der zweite Name klingt an *Schaarajim* an.
-- *Eine Lesart:* Statt „Schlucht“, *gai* (גַיְא), hat die Septuaginta „Gat“, und statt der Tore von Ekron nennt sie die von Aschkelon. Olam ha-Tanach und Alter bleiben beim hebräischen Text: Die Philister flohen durch die Schlucht. Daʿat Mikra hält „Gai“ dagegen für den Namen eines Ortes, den man nicht mehr kennt.
+- *Eine Lesart:* Statt „Schlucht“, *gai* (גַיְא), hat die Septuaginta „Gat“ (Γεθ), und statt der Tore von Ekron nennt sie die von Aschkelon (Ἀσκαλῶνος). Olam ha-Tanach und Alter bleiben beim hebräischen Text: Die Philister flohen durch die Schlucht. Daʿat Mikra hält „Gai“ dagegen für den Namen eines Ortes, den man nicht mehr kennt.
 
 **53 Dann kehren die Israeliten von der Verfolgung der Philister zurück und plündern deren Lager.**
 „Verfolgen“ heißt hier *dalak*, in der Form *mi-delok* (מִדְּלֹק). Eigentlich bedeutet das Wort „brennen“. Es war eine hitzige Jagd (Daʿat Mikra). Geplündert wird erst, als der Feind fort ist.

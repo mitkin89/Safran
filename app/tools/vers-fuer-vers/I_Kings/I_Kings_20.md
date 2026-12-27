@@ -55,7 +55,7 @@ Damit ist die junge Hauptstadt zum ersten Mal in Gefahr. Der Streit mit Aram ist
   - Alles, was ihm lieb ist: So Daʿat Mikra. Frauen und Kinder gehören dazu.
   - Noch etwas anderes: So Radak (bei Daʿat Mikra). Silber, Gold, Frauen und Kinder waren ja schon genannt.
   - Eine Torarolle: So der Talmud (Sanhedrin 102b). Bei Silber und Familie hatte Achaw noch Ja gesagt. Was gab er nicht her? Die Tora, die „begehrenswerter als Gold“ ist, *ha-nechemadim mi-sahaw* (הַנֶּחֱמָדִים מִזָּהָב, Ps 19,11). Zweiundzwanzig Jahre durfte er regieren, sagt der Talmud, weil er die Tora ehrte, die mit zweiundzwanzig Buchstaben geschrieben ist. Alex Israel findet darin eine Wahrheit über Menschen: Mancher merkt erst in der Gefahr, was ihm wirklich heilig ist.
-- *Eine andere Lesart:* In der Septuaginta und der Peschitta, der alten syrischen Übersetzung, heißt es „was *ihren* Augen gefällt“. Dann dürfen die Soldaten mitnehmen, was sie wollen. Alter zieht das vor. Im hebräischen Text klingt es gemeiner: Sie suchen gerade das, was Achaw am meisten liebt (Cogan).
+- *Eine andere Lesart:* In der Septuaginta und der Peschitta, der alten syrischen Übersetzung, heißt es „was *ihren* Augen gefällt“ (τὰ ἐπιθυμήματα ὀφθαλμῶν αὐτῶν). Dann dürfen die Soldaten mitnehmen, was sie wollen. Alter zieht das vor. Im hebräischen Text klingt es gemeiner: Sie suchen gerade das, was Achaw am meisten liebt (Cogan).
 
 **7–8 Da ruft der König Israels alle Ältesten des Landes und sagt: „Seht doch, wie dieser Mensch Böses will! Er schickte zu mir wegen meiner Frauen und Söhne, meines Silbers und Goldes, und ich habe es ihm nicht verweigert.“ Alle Ältesten und das ganze Volk sagen zu ihm: „Hör nicht auf ihn und willige nicht ein!“**
 - *Wer sind die Ältesten des Landes?* Die Vertreter der Familien und Städte. Ein ständiges Parlament waren sie nicht (Cogan). In dieser Not fragt der König sie, weil alle die Folgen tragen müssen. Für Daʿat Mikra könnte es ein fester Rat gewesen sein, wie einst die siebzig Ältesten bei Mosche (Num 11,16–17).
@@ -82,15 +82,15 @@ Im Hebräischen sind es nur vier Wörter: *al jithallel choger ki-mefatteach* (�
 - *Was sagt er damit?* Prahle nicht zu früh. Man weiß nie, wie eine Schlacht ausgeht. Manchmal siegt ein kleines Heer über ein großes (Ralbag). Im heutigen Hebräisch ist der Satz eine Redensart geworden (Helfgot).
 - *Ein anderer Achaw:* Auf ein großes Maul antwortet er mit einem kurzen, klugen Satz. Alter bewundert, wie kühl er bleibt.
 - *Wer gürtet sich am Ende?* Ben-Hadads eigene Leute. „Sie gürteten sich“, *wa-jachgeru* (וַיַּחְגְּרוּ), dasselbe Verb wie *choger* (חֹגֵר), aber mit Säcken statt mit Schwertern (V. 32; Olam ha-Tanach).
-- *Und in der Septuaginta?* Dort steht etwas Rätselhaftes: „Der Bucklige soll sich nicht rühmen wie der Aufrechte.“ Wie es dazu kam, kann auch McKenzie nicht erklären.
+- *Und in der Septuaginta?* Dort steht etwas Rätselhaftes: „Der Bucklige (ὁ κυρτός) soll sich nicht rühmen wie der Aufrechte (ὁ ὀρθός).“ Wie es dazu kam, kann auch McKenzie nicht erklären.
 
 **12 Als Ben-Hadad das hört, trinkt er gerade mit den Königen in den Hütten. Er sagt zu seinen Dienern: „Aufstellen!“ Und sie stellen sich gegen die Stadt auf.**
 - *Hütten oder die Stadt Sukkot?* *Ba-sukkot* (בַּסֻּכּוֹת) kann beides heißen.
   - Laubhütten im Feldlager: So zuerst Daʿat Mikra, dazu Olam ha-Tanach.
   - Der Ort Sukkot im Jordantal: So J. Jadin, Cogan und Alter. Dort lief die Straße nach Schomron vorbei. Auch Daʿat Mikra hält es für möglich. McKenzie widerspricht: Dort war man rund sechzig Kilometer entfernt. So schnell wären Meldung und Befehl nie hin und her gegangen (V. 17–18).
-  - Die Septuaginta hat beides: hier „in Zelten“, in V. 16 aber den Ortsnamen.
+  - Die Septuaginta hat beides: hier „in Zelten“ (ἐν σκηναῖς), in V. 16 aber den Ortsnamen (ἐν Σοκχώθ).
 - *Ein Befehl aus einem Wort:* *Simu* (שִׂימוּ), „Setzt!“ oder „Stellt!“ Was denn? Das bleibt offen.
-  - So redet das Militär: So Daʿat Mikra. Gemeint sind Belagerungsgeräte. Die Septuaginta ergänzt einen Wall.
+  - So redet das Militär: So Daʿat Mikra. Gemeint sind Belagerungsgeräte. Die Septuaginta ergänzt einen Wall (χάρακα).
   - So redet ein Betrunkener: Das halten Olam ha-Tanach und McKenzie für möglich. Der Erzähler macht sich vielleicht über ihn lustig.
 - *Warum trinkt er?* Er rechnet nicht mit einem Kampf. Eine Belagerung konnte Monate dauern. Dieses kleine Detail wird die Schlacht entscheiden (Alex Israel, Alter).
 
@@ -136,7 +136,7 @@ Achaw zweifelt nicht. Er fragt nur, wie es gehen soll.
   - Den, der ihn fangen wollte: So Ralbag und Daʿat Mikra.
   - Ein Kampf der Besten: So J. Jadin (bei Olam ha-Tanach). Ausgewählte Krieger traten gegeneinander an, bevor die Heere zusammenstießen, wie in 2 Sam 2,14–16. Als Arams Kämpfer fielen, lief das Heer davon.
 - *Warum kommt Achaw erst zuletzt?* Radak (bei Daʿat Mikra) meint, er war sich noch nicht sicher und wartete, bis der Sieg begann. Daʿat Mikra betont, dass er überhaupt mitzieht. Das ist die Aufgabe eines Königs.
-- *„Er schlug“ oder „er nahm“?* Hebräisch *wa-jach* (וַיַּךְ), „er schlug“. Die Septuaginta las „er nahm“ Pferde und Wagen. Dann hätte Achaw die Kriegswagen erbeutet. Das nimmt McKenzie an, und Daʿat Mikra hält es auch beim hebräischen Text für wahrscheinlich. Cogan hält „er nahm“ für einen Schreibfehler in der griechischen Überlieferung. Dass Achaw später sehr viele Wagen besaß, wissen wir aus Assyrien (siehe zu 22,1).
+- *„Er schlug“ oder „er nahm“?* Hebräisch *wa-jach* (וַיַּךְ), „er schlug“. Die Septuaginta las „er nahm“ (ἔλαβεν) Pferde und Wagen. Dann hätte Achaw die Kriegswagen erbeutet. Das nimmt McKenzie an, und Daʿat Mikra hält es auch beim hebräischen Text für wahrscheinlich. Cogan hält „er nahm“ für einen Schreibfehler in der griechischen Überlieferung. Dass Achaw später sehr viele Wagen besaß, wissen wir aus Assyrien (siehe zu 22,1).
 - *Wie der Große klein wird:* Am Anfang kam „Ben-Hadad, der König von Aram“, mit Pferden und Wagen. Jetzt heißt er noch einmal so und braucht nur noch ein einziges Pferd, um wegzukommen (Daʿat Mikra).
 
 **22 Der Prophet tritt zum König Israels und sagt: „Geh, werde stark und überlege gut, was du tust! Denn im nächsten Jahr zieht der König von Aram wieder gegen dich.“**
@@ -168,7 +168,7 @@ Der Sieg soll Achaw nicht übermütig machen. *Hitchassak* (הִתְחַזַּק
 **28 Da tritt der Gottesmann heran und sagt zum König Israels: „So spricht der Ewige: Weil Aram gesagt hat: ‚Der Ewige ist ein Gott der Berge und kein Gott der Täler‘, gebe ich diese ganze große Menge in deine Hand. Ihr werdet erkennen, dass ich der Ewige bin.“**
 - *Zweimal dasselbe Versprechen, drei kleine Unterschiede:*
   - Der Grund: Radak (bei Daʿat Mikra) hört heraus: Nicht um deinetwillen. Du hast den ersten Sieg erlebt und den Baal trotzdem nicht verlassen. Es geht um Gottes Namen.
-  - Aus „du“ wird „ihr“: Beim ersten Mal hieß es „du wirst erkennen“, *we-jadata* (וְיָדַעְתָּ, V. 13). Jetzt steht *wi-jdatem* (וִידַעְתֶּם), „ihr werdet erkennen“. Das ganze Volk soll verstehen, dass der erste Sieg kein Zufall war (Daʿat Mikra). Die Septuaginta hat auch hier die Einzahl.
+  - Aus „du“ wird „ihr“: Beim ersten Mal hieß es „du wirst erkennen“, *we-jadata* (וְיָדַעְתָּ, V. 13). Jetzt steht *wi-jdatem* (וִידַעְתֶּם), „ihr werdet erkennen“. Das ganze Volk soll verstehen, dass der erste Sieg kein Zufall war (Daʿat Mikra). Die Septuaginta hat auch hier die Einzahl (γνώσῃ).
   - „Heute“ fehlt: Beim ersten Mal kam der Sieg am selben Tag, *ha-jom* (הַיּוֹם, V. 13). Diesmal müssen sie warten, bis zum siebten Tag (V. 29; Daʿat Mikra).
 - *Was steckt hinter „ein Gott der Berge“?* Für Helfgot die Frage vom Karmel in neuer Form. Gott gehört nicht zu einer Landschaft. Er ist überall.
 - *Warum steht zweimal „und er sagte“ da?* *Wa-jomer … wa-jomer* (וַיֹּאמֶר … וַיֹּאמֶר).
@@ -258,7 +258,7 @@ Zum ersten Mal hören wir hier von den *bene ha-newiim* (בְּנֵי הַנְּ
   - Ein anderes Mal ist Schonung genau richtig: Elischa verbietet dem König Israels, gefangene Aramäer zu töten, und lässt ihnen ein Essen geben (2 Kön 6,21–23). Olam ha-Tanach erklärt es so: Auch dort hatte Gott die Gefangenen gemacht, und darum bestimmte sein Prophet, was mit ihnen geschah.
 - *Hat sich das Urteil erfüllt?* Ja, in 22,34–37. Und „dein Volk für sein Volk“? Der Jerusalemer Talmud sagt, damals sei nur Achaw gefallen. Das Blut, das der geschlagene Prophet verlor (V. 37), habe für ganz Israel gesühnt.
 - *Warum wird auch das Volk verurteilt?* Es hat nicht widersprochen, meint Daʿat Mikra. Der Vertrag wurde sicher vor den Augen der hohen Beamten geschlossen, und sie waren einverstanden.
-- *Eine Lesart:* „Aus der Hand“, *mi-jad* (מִיָּד). In der Septuaginta steht „aus *deiner* Hand“ (Cogan nennt auch die Lesart „aus *meiner* Hand“, die Alter bevorzugt).
+- *Eine Lesart:* „Aus der Hand“, *mi-jad* (מִיָּד). In der Septuaginta steht „aus *deiner* Hand“ (ἐκ χειρός σου) (Cogan nennt auch die Lesart „aus *meiner* Hand“, die Alter bevorzugt).
 
 **43 Der König Israels geht nach Hause, missmutig und zornig, und kommt nach Schomron.**
 Er hat zweimal gesiegt, Aram gibt Städte zurück und öffnet seine Märkte. Trotzdem kommt er mit schlechter Laune heim (Daʿat Mikra).

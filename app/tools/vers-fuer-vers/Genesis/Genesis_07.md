@@ -25,7 +25,7 @@ Was der Erzähler in 6,9 über Noach gesagt hat, bestätigt Gott nun selbst (Alt
 
 **3 Auch von den Vögeln sollen es sieben Paare sein.**
 Sie sollen „Samen“ (זֶרַע) am Leben erhalten. Das hebräische Wort meint den Samen und zugleich die Nachkommen (Alter). Kriechtiere werden hier nicht erwähnt, weil es unter ihnen keine reine Art gibt (Luzzattos Schüler Jizchak Pardo).
-- *Gilt das für alle Vögel?* Nur für die reinen, sagen Luzzatto und Daʿat Mikra mit Raschi, denn der Vers ist nach dem vorigen zu verstehen. Cassuto widerspricht: Noach braucht auch unreine Vögel in größerer Zahl, um später den Wasserstand zu erkunden, etwa den Raben. Stieße einem einzelnen Paar dabei etwas zu, wäre die Art verloren. Die griechische und die samaritanische Fassung ergänzen „rein“; Cassuto sieht darin nur ihre Neigung, Verse einander anzugleichen.
+- *Gilt das für alle Vögel?* Nur für die reinen, sagen Luzzatto und Daʿat Mikra mit Raschi, denn der Vers ist nach dem vorigen zu verstehen. Cassuto widerspricht: Noach braucht auch unreine Vögel in größerer Zahl, um später den Wasserstand zu erkunden, etwa den Raben. Stieße einem einzelnen Paar dabei etwas zu, wäre die Art verloren. Die griechische und die samaritanische Fassung ergänzen „rein“ (καθαρῶν); Cassuto sieht darin nur ihre Neigung, Verse einander anzugleichen.
 - *Warum „Samen“ (זֶרַע) und nicht „Art“ (מִין)?* Bei Tieren spricht die Tora sonst von ihrer „Art“. „Same“ ist das Wort für menschliche Nachkommen, so bei Schet (4,25) und in den Zusagen an Awraham (13,16). Mathews hört darin einen Hinweis: Gott will den Tieren ebenso eine Zukunft geben wie den Menschen.
 
 **4 In sieben Tagen wird der Regen beginnen und vierzig Tage dauern.**

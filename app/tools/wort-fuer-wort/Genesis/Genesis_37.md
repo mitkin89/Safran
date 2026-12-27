@@ -39,14 +39,14 @@ Schlagworte: Partizip · et · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Und Jisrael liebte“** (we-jisrael ahaw, וְיִשְׂרָאֵל אָהַב): Das Subjekt steht vorn. Der Satz gibt den Hintergrund, noch keine neue Handlung (Joüon S. 363, S. 547 und S. 566).
-- **„Rock von *passim*“** (ketonet passim, כְּתֹנֶת פַּסִּים): Was *passim* heißt, ist unsicher. HALOT nennt drei Möglichkeiten: ein buntes Kleid, wie die Septuaginta sagt, ein langes Kleid bis zu Handgelenken und Knöcheln oder ein Wickelgewand. In 2 Samuel 13,18 tragen es Königstöchter. **Davon hängt ab, ob das Kleid durch Farbe oder durch Schnitt auffällt.**
-- **Übersetzungen:** *Bunt*: NASB, wie die Septuaginta. *Lang*: Buber-Rosenzweig („knöchellang“) und die NRSV, die auch Ärmel nennt. Lang *und* bunt: Hamilton. *Verziert*: Hirsch („verbrämt“, also mit geschmücktem Rand), Alter, NIV und NJPS. Alter verweist auf einen Keilschrifttext, der wohl ein Gewand mit aufgesetztem Schmuck nennt. Wenham legt sich nicht fest und sagt nur „ein *besonderes* Gewand“. Targum Onkelos lässt das hebräische Wort stehen.
+- **„Rock von *passim*“** (ketonet passim, כְּתֹנֶת פַּסִּים): Was *passim* heißt, ist unsicher. HALOT nennt drei Möglichkeiten: ein buntes Kleid (χιτῶνα ποικίλον), wie die Septuaginta sagt, ein langes Kleid bis zu Handgelenken und Knöcheln oder ein Wickelgewand. In 2 Samuel 13,18 tragen es Königstöchter. **Davon hängt ab, ob das Kleid durch Farbe oder durch Schnitt auffällt.**
+- **Übersetzungen:** *Bunt* (ποικίλον): NASB, wie die Septuaginta. *Lang*: Buber-Rosenzweig („knöchellang“) und die NRSV, die auch Ärmel nennt. Lang *und* bunt: Hamilton. *Verziert*: Hirsch („verbrämt“, also mit geschmücktem Rand), Alter, NIV und NJPS. Alter verweist auf einen Keilschrifttext, der wohl ein Gewand mit aufgesetztem Schmuck nennt. Wenham legt sich nicht fest und sagt nur „ein *besonderes* Gewand“. Targum Onkelos lässt das hebräische Wort stehen.
 - **„Er machte ihm“** (we-asa, וְעָשָׂה): Nicht die Erzählform. Gesenius versteht: sooft er ein neues Kleid brauchte (§ 112h). Ähnlich Hirsch: „er pflegte“ es zu tun. Zur anderen Lesart siehe unten.
 
 **Für Profis**
 
 - **Ein Kleid oder immer wieder eines?**
-  - *Lesarten:* Der hebräische Text hat eine Form, die nach Wiederholung klingt (ועשה). Der Samaritaner hat die gewöhnliche Erzählform, „und er machte“ (ויעש). Wenham führt auch die Septuaginta dafür an.
+  - *Lesarten:* Der hebräische Text hat eine Form, die nach Wiederholung klingt (ועשה). Der Samaritaner hat die gewöhnliche Erzählform, „und er machte“ (ויעש). Wenham führt auch die Septuaginta (ἐποίησεν δέ) dafür an.
   - *Wie kam es dazu?* Die Erzählform ist hier das Übliche. Die ungewöhnliche Form konnte leicht an sie angeglichen werden.
   - *Urteil:* Wenham hält den hebräischen Text für gut möglich: Der Satz erzähle keinen neuen Schritt, sondern gebe den Hintergrund für den Zorn der Brüder. Er übersetzt „er *hatte* gemacht“. Auch Hamilton sieht keinen Grund zu ändern.
 
@@ -68,7 +68,7 @@ Schlagworte: Übersetzungsfrage · Vergleich · Textvarianten
 **Für Profis**
 
 - **Mehr als seine Brüder oder mehr als die Söhne?**
-  - *Lesarten:* „Mehr als alle seine *Brüder*“ (אחיו) steht im hebräischen Text. „Mehr als alle seine *Söhne*“ (בניו) haben der Samaritaner und die Septuaginta. Die Peschitta sagt kurz „mehr als sie alle“.
+  - *Lesarten:* „Mehr als alle seine *Brüder*“ (אחיו) steht im hebräischen Text. „Mehr als alle seine *Söhne*“ (ἐκ πάντων τῶν υἱῶν αὐτοῦ, בניו) haben der Samaritaner und die Septuaginta. Die Peschitta sagt kurz „mehr als sie alle“.
   - *Wie kam es dazu?* In Vers 3 heißt es „mehr als alle seine Söhne“. Diese Worte lagen einem Abschreiber noch im Ohr.
   - *Urteil:* Speiser zieht „Söhne“ vor. Hamilton bleibt beim hebräischen Text, ebenso Wenham: „Seine Brüder“ stelle Josef in die Mitte.
 
@@ -160,7 +160,7 @@ Schlagworte: Partizip
 **Für Profis**
 
 - **Wie oft erzählt Josef den zweiten Traum?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner erzählt er ihn erst den Brüdern (Vers 9), dann dem Vater und den Brüdern (Vers 10). In der Septuaginta hören ihn Vater und Brüder schon in Vers 9 zusammen („seinem Vater und seinen Brüdern“). Dafür fehlt der Satz am Anfang von Vers 10.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner erzählt er ihn erst den Brüdern (Vers 9), dann dem Vater und den Brüdern (Vers 10). In der Septuaginta hören ihn Vater und Brüder schon in Vers 9 zusammen („seinem Vater und seinen Brüdern“, τῷ πατρὶ αὐτοῦ καὶ τοῖς ἀδελφοῖς αὐτοῦ). Dafür fehlt der Satz am Anfang von Vers 10.
   - *Wie kam es dazu?* Beide Unterschiede gehören zusammen: Aus zwei Berichten wird einer.
   - *Urteil:* Speiser streicht den Satz mit der Septuaginta. Hamilton hält das für möglich, nennt aber auch einen einfachen Ausweg: Josef erzählte zuerst den Brüdern und danach dem Vater. Mathews nennt einen Grund dafür: Im zweiten Traum ist der Vater selbst gemeint, als „Sonne“.
 
@@ -266,7 +266,7 @@ Schlagworte: Wortstellung · Partizip
 **Für Profis**
 
 - **Wen hörte der Mann?**
-  - *Lesarten:* „Ich hörte“ (שמעתי) steht im hebräischen Text, „ich hörte *sie*“ (שמעתים) beim Samaritaner. So übersetzt nach Hamilton auch die Septuaginta.
+  - *Lesarten:* „Ich hörte“ (שמעתי) steht im hebräischen Text, „ich hörte *sie*“ (שמעתים) beim Samaritaner. So übersetzt nach Hamilton auch die Septuaginta (ἤκουσα γὰρ αὐτῶν).
   - *Wie kam es dazu?* Es geht um einen einzigen Buchstaben, das Mem am Ende. Es kann ausgefallen sein. Oder jemand ergänzte es, damit der Satz glatter wird.
   - *Urteil:* Wenham erwägt, „sie“ zu lesen. Gesenius denkt ebenso daran (§ 117f). Hamilton verteidigt den hebräischen Text mit G. R. Driver: Das Partizip kann unbestimmt gemeint sein, „ich hörte *welche* sagen“. Er vergleicht Ezechiel 8,12.
 
@@ -400,7 +400,7 @@ Schlagworte: Frage
 
 - **„Unsere Hand sei nicht an ihm“** (al tehi, אַל־תְּהִי): *Al* mit der kurzen Form von „sein“ (siehe Karte „Jussiv: „es werde““).
 - **„Sie hörten“** (wajischme'u, וַיִּשְׁמְעוּ): Hier wohl „sie stimmten zu“. Raschi zur Stelle und Targum Onkelos sagen: „Sie nahmen es von ihm an.“
-- **Übersetzungen:** „Sie *gehorchten*“: Hirsch. „Sie *stimmten zu*“: Alter, Wenham, Hamilton, NJPS. Sie „ließen sich *überzeugen*“: der griechische Übersetzer Symmachus. Nur „hörten zu“: Buber-Rosenzweig. Dann bleibt offen, ob die Brüder einverstanden waren. Hamilton bemerkt: In Vers 21 „hörte“ Reuwen auch, war aber gerade *nicht* einverstanden.
+- **Übersetzungen:** „Sie *gehorchten*“: Hirsch. „Sie *stimmten zu*“: Alter, Wenham, Hamilton, NJPS. Sie „ließen sich *überzeugen*“ (ἐπείσθησαν): der griechische Übersetzer Symmachus. Nur „hörten zu“: Buber-Rosenzweig. Dann bleibt offen, ob die Brüder einverstanden waren. Hamilton bemerkt: In Vers 21 „hörte“ Reuwen auch, war aber gerade *nicht* einverstanden.
 
 **Für Fortgeschrittene**
 
@@ -423,7 +423,7 @@ Schlagworte: Jussiv · Textvarianten
 **Für Profis**
 
 - **Zwanzig Silber oder zwanzig Goldstücke?**
-  - *Lesarten:* Der hebräische Text sagt „für zwanzig *Silber*“ (בעשרים כסף). Die Septuaginta sagt „für zwanzig *Goldstücke*“.
+  - *Lesarten:* Der hebräische Text sagt „für zwanzig *Silber*“ (בעשרים כסף). Die Septuaginta sagt „für zwanzig *Goldstücke*“ (εἴκοσι χρυσῶν).
   - *Wie kam es dazu?* Hamilton gibt eine Erklärung von J. A. L. Lee wieder. Im 3. Jahrhundert v. rechnete man mit einem „Goldstück“, das zwanzig Silberdrachmen wert war. Zwanzig Drachmen wären für einen Sklaven auffallend wenig gewesen: Für ein Mädchen zahlte man damals dreihundert.
   - *Urteil:* Hamilton sieht darin keine andere Vorlage, sondern einen Übersetzer, der den Preis für seine Leser glaubhaft machen wollte.
 
@@ -501,7 +501,7 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 
 **Für Anfänger**
 
-- **„Sack“** (sak, שַׂק): Grober Stoff als Trauerkleid. Unser Wort „Sack“ geht über Griechisch und Latein auf dieses semitische Wort zurück.
+- **„Sack“** (sak, שַׂק): Grober Stoff als Trauerkleid. Unser Wort „Sack“ geht über Griechisch (σάκκος) und Latein auf dieses semitische Wort zurück.
 - **„Er trauerte“** (wajit'abbel, וַיִּתְאַבֵּל): Hitpael von אבל.
 
 **Für Fortgeschrittene**
@@ -530,7 +530,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Hofbeamter des Pharao“** (seris par'o, סְרִיס פַּרְעֹה): *Saris* heißt „Eunuch“ und allgemeiner „Hofbeamter“. Potifar hat in 39,7 eine Frau.
-- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“ und auch „Koch“. Die Septuaginta macht Potifar deshalb zum „Oberkoch“.
+- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“ und auch „Koch“. Die Septuaginta macht Potifar deshalb zum „Oberkoch“ (ἀρχιμαγείρῳ).
 - **Übersetzungen:** Oberster der *Leibwache*: Buber-Rosenzweig („Palastwache“), Wenham, NIV. Der *Köche*: Hirsch. Der *Henker*: Targum Onkelos. Ein hoher *Verwalter*: Alter, Hamilton. Alter sagt offen, dass man die Aufgaben dieses Amtes nicht genau kennt.
 
 **Für Fortgeschrittene**
@@ -542,7 +542,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Medaniter oder Midjaniter?**
-  - *Lesarten:* „Medaniter“ (המדנים) hat nur der hebräische Text. „Midjaniter“ (המדינים) haben der Samaritaner, die Septuaginta, die Peschitta und Targum Onkelos. Einige griechische Handschriften schreiben „jischmaelitische Händler“ (bei Field).
+  - *Lesarten:* „Medaniter“ (המדנים) hat nur der hebräische Text. „Midjaniter“ (οἱ Μαδιηναῖοι, המדינים) haben der Samaritaner, die Septuaginta, die Peschitta und Targum Onkelos. Einige griechische Handschriften schreiben „jischmaelitische Händler“ (Ἰσμαηλῖται ἔμποροι) (bei Field).
   - *Wie kam es dazu?* Der Unterschied ist ein einziges Jod. Es konnte beim Abschreiben ausfallen. Umgekehrt konnte man den seltenen Namen an Vers 28 angleichen. Die griechischen „Jischmaeliten“ passen zu 39,1.
   - *Urteil:* Hamilton und Speiser halten „Medaniter“ für eine bloße Nebenform desselben Namens. Mathews spricht von einer „Verbesserung“ nach Vers 28 und erinnert daran, dass Medan ein Bruder Midjans war (25,2).
 

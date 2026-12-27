@@ -162,7 +162,7 @@ Damit schließt sich der Rahmen, der in V. 7 begann.
   - Seit er für sie verantwortlich ist: So Hoffmann. „Kennen“ (דַּעְתִּי) heißt hier „sich kümmern“ wie in Spr 27,23.
   - Eine Übertreibung: So versteht es die Übersetzung, die Tigay zugrunde legt: solange ich euch kenne.
   - Schon in Ägypten: So der Netziv. Damals hatten sie sich vor Gott verneigt (Ex 4,31), und auch dieser gute Anfang hielt nicht. Ramban hört eine Anspielung auf das Murren vor der Gabe der Tora.
-  - „Seit *er* euch kennt“ (דַּעְתּוֹ): So lesen Samaritanus und Septuaginta. Dann ist Gott gemeint, der Israel in der Wüste „kannte“ (Hos 13,5). Hoffmann findet das weniger passend, denn um der Väter willen hatte Gott schon immer für Israel gesorgt.
+  - „Seit *er* euch kennt“ (ἐγνώσθη ὑμῖν, דַּעְתּוֹ): So lesen Samaritanus und Septuaginta. Dann ist Gott gemeint, der Israel in der Wüste „kannte“ (Hos 13,5). Hoffmann findet das weniger passend, denn um der Väter willen hatte Gott schon immer für Israel gesorgt.
 
 **25 „Ich warf mich also vor dem Ewigen nieder, die vierzig Tage und die vierzig Nächte“, denn er hatte gesagt, er wolle euch vernichten.**
 Der Faden aus V. 18 wird wieder aufgenommen. So macht es die Bibel oft nach einem Einschub: Sie wiederholt den Satz, bei dem sie stehen geblieben war (Daʿat Mikra).
@@ -186,7 +186,7 @@ Mosche bestreitet nichts. In Schemot stehen diese Worte nicht. Hier sind sie wic
 - *Sind das drei verschiedene Dinge?* Nach dem Netziv ja. Die Härte (קְשִׁי) ist die Anlage des Volkes. Die Bosheit (רִשְׁעוֹ) begingen die, die das Kalb wirklich anbeteten. Die Sünde (חַטָּאתוֹ) trifft auch die vielen, die nur ihren Schmuck gaben und nichts Böses im Sinn hatten.
 
 **28 „Damit das Land, aus dem du uns geführt hast, nicht sagt: Weil der Ewige sie nicht in das Land bringen konnte und weil er sie hasste, hat er sie herausgeführt, um sie in der Wüste zu töten.“**
-„Das Land“ (הָאָרֶץ) sind seine Bewohner. Samaritanus und Septuaginta schreiben das aus (Alter). Es ist Mosches kühnster Grund. Gott hatte mit dem Auszug der Welt zeigen wollen, wer er ist. Nun hängt sein Ruf daran, dass dieses Volk lebt (Tigay).
+„Das Land“ (הָאָרֶץ) sind seine Bewohner. Samaritanus und Septuaginta schreiben das aus (οἱ κατοικοῦντες τὴν γῆν) (Alter). Es ist Mosches kühnster Grund. Gott hatte mit dem Auszug der Welt zeigen wollen, wer er ist. Nun hängt sein Ruf daran, dass dieses Volk lebt (Tigay).
 - *Zu schwach oder voller Hass?*
   - Entweder das eine oder das andere: So Alter und Chiskuni (bei Daʿat Mikra). Beides zugleich schließt sich für Alter aus.
   - Beides gehört zusammen: Diese Möglichkeit nennt Tigay daneben. Er wusste von Anfang an, dass er es nicht schafft. Aus Hass führte er sie trotzdem hinaus. Ähnlich Ramban: Damit niemand sein Scheitern sieht, ließ er sie dort sterben, wo keiner hinkommt.

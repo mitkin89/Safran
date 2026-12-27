@@ -31,13 +31,13 @@ Sieben Monate steht die Lade bei den Philistern, und überall, wo sie hinkommt, 
 - *Stand die Lade im Freien?*
   - Nein, „Feld“ heißt hier „Land“: So Daʿat Mikra. Auch das „Feld Moabs“ in Rut 1,1 ist einfach Moab. Das Targum sagt „in den Städten der Philister“.
   - Wahrscheinlich ja: So Bazak. Nach dem Unglück in drei Städten brachte man sie wohl aufs offene Land. Aber auch dort hörten die Schläge nicht auf, wie V. 3 und V. 5 zeigen.
-- *Warum handeln die Philister erst jetzt?* Der hebräische Text sagt es nicht. Die Septuaginta fügt an, dass ihr Land von Mäusen wimmelte. Olam ha-Tanach vermutet, dass die Übersetzer damit die Frage beantworten wollten: Auch auf dem Land ging es weiter, nun mit einer Mäuseplage. Ob der Satz alt ist, bleibt offen.
+- *Warum handeln die Philister erst jetzt?* Der hebräische Text sagt es nicht. Die Septuaginta fügt an, dass ihr Land von Mäusen wimmelte (ἐξέζεσεν ἡ γῆ αὐτῶν μύας). Olam ha-Tanach vermutet, dass die Übersetzer damit die Frage beantworten wollten: Auch auf dem Land ging es weiter, nun mit einer Mäuseplage. Ob der Satz alt ist, bleibt offen.
 - *Kam die Lade auch nach Gasa und Aschkelon?* Kap. 5 nennt nur Aschdod, Gat und Ekron. Josephus erzählt, sie sei durch alle fünf Städte gezogen. Daʿat Mikra meint dagegen, die drei seien damals vermutlich die wichtigsten gewesen, darum würden nur sie erwähnt.
 - *Und was tat Israel in dieser Zeit?* Davon schweigt der Text. Ein Midrasch lässt Gott darüber klagen: Fehlt einem von euch ein Huhn, dann sucht er es von Tür zu Tür. Meine Lade ist sieben Monate fort, und keiner fragt nach ihr. Dann hole ich sie eben selbst (Bereschit Rabba 54; auch Daʿat Mikra führt ihn an).
 
 **2 Die Philister rufen die Priester und die Wahrsager: „Was sollen wir mit der Lade des Ewigen machen? Lasst uns wissen, womit wir sie an ihren Ort zurückschicken.“**
 Gemeint sind wohl die Fürsten der Philister. Sie wenden sich an die Fachleute aus ihren Tempeln (Daʿat Mikra).
-- *Warum zwei Arten von Fachleuten?* Nach Daʿat Mikra haben sie verschiedene Aufgaben. Die Priester, *kohanim* (כֹּהֲנִים), kennen sich mit heiligen Dingen aus. Die Wahrsager, *kosemim* (קֹסְמִים), sollen herausfinden, ob Gottes Hand im Spiel ist oder nur der Zufall. Es könnten aber auch dieselben Leute sein, die beide Titel tragen. Die Handschrift 4Q51 aus Qumran nennt dazu noch Zeichendeuter, die Septuaginta Beschwörer.
+- *Warum zwei Arten von Fachleuten?* Nach Daʿat Mikra haben sie verschiedene Aufgaben. Die Priester, *kohanim* (כֹּהֲנִים), kennen sich mit heiligen Dingen aus. Die Wahrsager, *kosemim* (קֹסְמִים), sollen herausfinden, ob Gottes Hand im Spiel ist oder nur der Zufall. Es könnten aber auch dieselben Leute sein, die beide Titel tragen. Die Handschrift 4Q51 aus Qumran nennt dazu noch Zeichendeuter, die Septuaginta Beschwörer (ἐπαοιδούς).
 - *Eine Frage oder zwei?* Bazak hält es für möglich, dass hier zwei Lager sprechen. Die einen fragen noch, *was* mit der Lade geschehen soll, *ma naase* (מַה־נַּעֲשֶׂה). Die anderen sind weiter. Für sie steht die Rückgabe fest, und sie wollen nur wissen, *womit* man sie schickt, *ba-me* (בַּמֶּה). Auch Josephus erzählt von einem solchen Streit: Manche hielten alles für natürliche Ursachen. Wäre die Lade so mächtig, sagten sie, hätte sie sich gar nicht gefangen nehmen lassen (bei Daʿat Mikra).
 - *Was bedeutet „womit“?* Entweder: mit welchem Geschenk? Oder: auf welche Weise, damit Gott nicht weiter zürnt? So versteht es Daʿat Mikra mit Raschi. Die Antwort der Priester behandelt beides.
 
@@ -47,7 +47,7 @@ Nur zurückgeben genügt nicht. Wer Gottes Ehre verletzt hat, muss das auch aner
 - *Woran erinnert „nicht leer“?* An Israels Auszug aus Ägypten (Ex 3,21). Auch einen hebräischen Sklaven soll man bei der Freilassung nicht mit leeren Händen, *rekam* (רֵיקָם), gehen lassen (Dtn 15,13; Daʿat Mikra, Olam ha-Tanach). Die Lade wird also behandelt wie jemand, der aus der Knechtschaft freikommt. Dazu passt das Verb „fortschicken“, *schalach*, hier *meschallechim* (מְשַׁלְּחִים). Es ist das Leitwort der Auszugsgeschichte (Alter, Bazak).
 - *Was werden sie „erfahren“?*
   - Den Grund ihrer Leiden: So Daʿat Mikra. Hört die Plage nach der Rückgabe auf, dann ist klar, wer sie geschickt hat. Ralbag erklärt es so: Gott verlangt, dass sie ihm die Ehre geben, nachdem sie seinen Namen entweihen wollten.
-  - Eine andere Lesart: In der Handschrift 4Q51 aus Qumran und in der Septuaginta steht statt „es wird euch bekannt“, *we-noda lachem* (וְנוֹדַע לָכֶם), „es wird euch Sühne geschaffen“, *we-nikkaper* (ונכפר). Dann verspricht der Satz Heilung und Vergebung und fragt: Warum sollte seine Hand dann nicht von euch weichen? Alter findet das viel verständlicher.
+  - Eine andere Lesart: In der Handschrift 4Q51 aus Qumran und in der Septuaginta steht statt „es wird euch bekannt“, *we-noda lachem* (וְנוֹדַע לָכֶם), „es wird euch Sühne geschaffen“ (ἐξιλασθήσεται ὑμῖν), *we-nikkaper* (ונכפר). Dann verspricht der Satz Heilung und Vergebung und fragt: Warum sollte seine Hand dann nicht von euch weichen? Alter findet das viel verständlicher.
   - Versöhnung auch im überlieferten Text: M. Seidel versteht *we-noda* (וְנוֹדַע) als „er wird sich mit euch versöhnen“. Er verweist auf Jes 19,21–22, wo Gott sich den Ägyptern „kundtut“, *we-noda* (וְנוֹדַע), und sie heilt (bei Daʿat Mikra). Dann lägen beide Fassungen nahe beieinander.
 
 **4 Sie fragen: „Welche Schuldgabe sollen wir ihm erstatten?“ Die Antwort: „Nach der Zahl der Fürsten der Philister fünf goldene Geschwülste und fünf goldene Mäuse. Denn eine einzige Plage traf euch alle, auch eure Fürsten.“**
@@ -58,7 +58,7 @@ Nur zurückgeben genügt nicht. Wer Gottes Ehre verletzt hat, muss das auch aner
 - *Woher kommen auf einmal die Mäuse?* In Kap. 5 war von ihnen keine Rede, jedenfalls nicht im hebräischen Text.
   - Es gab zwei Plagen: Die Krankheit traf die Menschen, die Mäuse trafen die Felder (Daʿat Mikra). So erzählt es auch die Septuaginta schon in 5,6, und ebenso Josephus.
   - Die Mäuse gehörten zur Krankheit: Das nennt Daʿat Mikra als andere Meinung. Sie hätten das Leiden gebracht.
-- *Was sagt der Text aus Qumran?* In 4Q51 und in der Septuaginta ist an dieser Stelle nur von den goldenen Geschwülsten die Rede, die Mäuse kommen erst in V. 5 dazu. Dann wäre für die Mäuse keine Zahl festgelegt, und V. 18 passte besser dazu. Olam ha-Tanach wagt nicht zu entscheiden, welche Fassung älter ist. Jemand könnte den schwierigen Text auch geglättet haben.
+- *Was sagt der Text aus Qumran?* In 4Q51 und in der Septuaginta ist an dieser Stelle nur von den goldenen Geschwülsten (ἕδρας χρυσᾶς) die Rede, die Mäuse kommen erst in V. 5 dazu. Dann wäre für die Mäuse keine Zahl festgelegt, und V. 18 passte besser dazu. Olam ha-Tanach wagt nicht zu entscheiden, welche Fassung älter ist. Jemand könnte den schwierigen Text auch geglättet haben.
 
 **5 „Macht Abbilder eurer Geschwülste und Abbilder eurer Mäuse, die das Land verderben, und gebt dem Gott Israels Ehre! Vielleicht macht er seine Hand leichter über euch, über eurem Gott und eurem Land.“**
 - *Warum bildet man eine Plage in Gold nach?* Der Gedanke ist, dass die Gabe dem Schlag entsprechen soll (Olam ha-Tanach). Daʿat Mikra erwähnt einen Fund aus Ägypten: eine kleine Maus aus Metall. Ihre Aufschrift weiht sie dem, der die Mäuse vernichtet. So etwas war also auch anderswo Brauch.
@@ -92,7 +92,7 @@ Der Rat aus V. 3 genügte den Zweiflern offenbar nicht. Jetzt kommt ein Versuch,
 
 **8 „Nehmt die Lade des Ewigen und stellt sie auf den Wagen. Die goldenen Sachen, die ihr ihm als Schuldgabe erstattet, legt in den Kasten daneben. Dann schickt sie los, und sie soll gehen.“**
 „Sie soll gehen“, *we-halach* (וְהָלָךְ), heißt: von allein. Kein Mensch lenkt den Wagen (Daʿat Mikra).
-- *Was ist ein „argas“?* Das Wort *ha-argas* (הָאַרְגַּז) steht in der ganzen Bibel nur in diesem Kapitel (V. 8.11.15). Das Targum übersetzt „Kiste“, und so versteht es das spätere Hebräisch. Manche Forscher denken nach verwandten Sprachen an einen Beutel. Alter hält eine Kiste für wahrscheinlicher, denn darin liegen kostbare Dinge geordnet. Die Übersetzer der Septuaginta kannten das Wort anscheinend nicht mehr. In V. 11 und 15 schreiben sie nur etwas Ähnliches mit griechischen Buchstaben, *ergab*.
+- *Was ist ein „argas“?* Das Wort *ha-argas* (הָאַרְגַּז) steht in der ganzen Bibel nur in diesem Kapitel (V. 8.11.15). Das Targum übersetzt „Kiste“, und so versteht es das spätere Hebräisch. Manche Forscher denken nach verwandten Sprachen an einen Beutel. Alter hält eine Kiste für wahrscheinlicher, denn darin liegen kostbare Dinge geordnet. Die Übersetzer der Septuaginta kannten das Wort anscheinend nicht mehr. In V. 11 und 15 schreiben sie nur etwas Ähnliches mit griechischen Buchstaben, *ergab* (εργαβ).
 - *Was wurde aus dem Kasten?* Nach dem Talmud blieb er bei der Lade. Als König Joschijahu sie verbarg, wurde auch der Kasten verborgen, den die Philister Gott geschenkt hatten (Joma 52b, bei Daʿat Mikra).
 
 **9 „Dann passt auf: Geht sie den Weg in ihr eigenes Gebiet hinauf, nach Bet-Schemesch, dann hat er uns dieses große Unheil angetan. Wenn nicht, dann wissen wir, dass uns nicht seine Hand getroffen hat. Es war ein Zufall, der uns passiert ist.“**
@@ -127,7 +127,7 @@ Das Wunder geschieht ohne Donner und Blitz. Zwei Kühe laufen geradeaus.
 - *Ist an der Freude etwas falsch?* Der Vers klingt ungetrübt. Von V. 19 her haben Ausleger ihn anders gelesen.
   - Zu leicht genommen: So Raschi, dem Bazak folgt. Vor lauter Freude vergaßen sie die Ehrfurcht.
   - Sie arbeiteten weiter: So eine Meinung im Talmud (Sota 35a). Sie verneigten sich und ernteten dabei. Die Lade war zurück, und sie legten nicht einmal die Sichel weg.
-- *Und die Septuaginta?* Sie liest nicht „sie freuten sich, sie zu sehen“, *lirʾot* (לִרְאוֹת), sondern „sie freuten sich ihr entgegen“. Auf Hebräisch wäre das *likrat* (לִקְרַאת). Dann gehen die Schnitter der Lade entgegen.
+- *Und die Septuaginta?* Sie liest nicht „sie freuten sich, sie zu sehen“, *lirʾot* (לִרְאוֹת), sondern „sie freuten sich ihr entgegen“ (εἰς ἀπάντησιν αὐτῆς). Auf Hebräisch wäre das *likrat* (לִקְרַאת). Dann gehen die Schnitter der Lade entgegen.
 
 **14 Der Wagen kommt auf das Feld Jehoschuas aus Bet-Schemesch und bleibt dort stehen. Dort liegt ein großer Stein. Sie spalten das Holz des Wagens, und die Kühe bringen sie dem Ewigen als Brandopfer dar.**
 Die Kühe bleiben von selbst stehen (Daʿat Mikra). Von diesem Jehoschua weiß man sonst nichts.
@@ -145,7 +145,7 @@ Die Kühe bleiben von selbst stehen (Daʿat Mikra). Von diesem Jehoschua weiß m
 Damit ist der Versuch entschieden.
 - *Was sehen sie?* Dass die Lade angekommen ist und wie sie empfangen wird. Zweimal steht dasselbe Verb: Die einen sahen, *wa-jiru* (וַיִּרְאוּ), und freuten sich (V. 13), die anderen sahen, *rau* (רָאוּ), und gingen (Daʿat Mikra).
 - *Warum steht der Satz gerade hier?* Er unterbricht das Fest. Bazak und Olam ha-Tanach sehen darin Absicht. Die Fürsten sind schon fort, bevor in Bet-Schemesch das Unglück geschieht. Hätten sie es miterlebt, wäre die Lehre für sie dahin gewesen: Offenbar trifft es jeden, der die Lade hat, also war es doch keine Strafe.
-- *Warum Ekron?* Von dort waren sie aufgebrochen (5,10–11; Daʿat Mikra). In der Septuaginta kehren sie nach Aschkelon zurück.
+- *Warum Ekron?* Von dort waren sie aufgebrochen (5,10–11; Daʿat Mikra). In der Septuaginta kehren sie nach Aschkelon (Ἀσκαλῶνα) zurück.
 
 **17 Das sind die goldenen Geschwülste, die die Philister dem Ewigen als Schuldgabe erstatteten: für Aschdod eine, für Gasa eine, für Aschkelon eine, für Gat eine, für Ekron eine.**
 - *Warum so ausführlich?* Der Vers klingt wie eine Quittung: Jede der fünf Städte hat bezahlt, genau wie in V. 4 verlangt. Alter hört die feierliche Form einer Liste. In mehreren alten Handschriften ist sie auch so geschrieben. Nach jedem „eine“, *echad* (אֶחָד), bleibt eine Lücke, ähnlich wie bei der Liste der besiegten Könige in Jos 12. Das Wort kehrt wieder wie ein Refrain (Daʿat Mikra).
@@ -157,7 +157,7 @@ Der Satz ist im Hebräischen schwer zu verstehen, und beide Hälften haben die A
   - Viel mehr: So Radak. Die Leute hatten solche Angst, dass sie über den Auftrag hinausgingen. Jede Stadt und jedes Dorf schickte eigene Bilder (bei Alter, Daʿat Mikra und Olam ha-Tanach).
   - Fünf Geschwülste, aber viele Mäuse: Das erwägt Daʿat Mikra als dritten Weg. Die Mäuse hatten ja jedes Feld verwüstet.
 - *Was ist „awel ha-gedola“?* Wörtlich steht da *awel ha-gedola* (אָבֵל הַגְּדוֹלָה) und nicht *ewen* (אֶבֶן), „Stein“.
-  - Es ist derselbe Stein: So Targum und Septuaginta, Alter, Daʿat Mikra und Olam ha-Tanach. Im Hebräischen wechseln *l* und *n* manchmal, so wie die Kammer einmal *lischka* (לִשְׁכָּה, Neh 13,5) und einmal *nischka* (נִשְׁכָּה, Neh 13,7) heißt.
+  - Es ist derselbe Stein (λίθου): So Targum und Septuaginta, Alter, Daʿat Mikra und Olam ha-Tanach. Im Hebräischen wechseln *l* und *n* manchmal, so wie die Kammer einmal *lischka* (לִשְׁכָּה, Neh 13,5) und einmal *nischka* (נִשְׁכָּה, Neh 13,7) heißt.
   - Es klingt „Trauer“ an: So Raschi (bei Daʿat Mikra und Olam ha-Tanach). *Ewel* (אֵבֶל) heißt Trauer, und im nächsten Vers trauert das Volk, *wa-jitabbelu* (וַיִּתְאַבְּלוּ). Der Stein der Freude bekam einen Namen, der an das Unglück erinnert.
   - Es ist eine Ebene: Das nennt Daʿat Mikra als weitere Ansicht. *Awel* steckt in manchen Ortsnamen, zum Beispiel in Awel-Mechola (Ri 7,22).
 - *„Bis heute“:* *Ad ha-jom ha-se* (עַד הַיּוֹם הַזֶּה) meint die Zeit, in der das Buch geschrieben wurde. Damals konnte man den Stein noch besuchen, so wie Gidons Altar (Ri 6,24; Daʿat Mikra).
@@ -169,7 +169,7 @@ Mitten im Fest kippt die Stimmung. Der Vers ist einer der schwierigsten des Buch
   - Sie öffneten sie: So Radak, und auch Daʿat Mikra hält es für möglich. Vor Freude und Neugier wollten sie wissen, was darin ist. Schon die Leviten dürfen nicht zusehen, wenn das Heilige eingepackt wird, „sonst sterben sie“ (Num 4,20; bei Daʿat Mikra, Olam ha-Tanach und Bazak). Auch Alter übersetzt „hinein“.
   - Es fehlte der Respekt: So der Talmud (Sota 35a–b). Der eine Lehrer sagt, sie hätten beim Verneigen weitergeerntet. Der andere sagt, sie hätten die Lade verspottet: Wer hat dich denn geärgert, dass du fortgingst, und wer hat dich versöhnt, dass du nun kommst? (bei Bazak und Daʿat Mikra).
   - Sie waren nicht befugt: So Josephus. Sie seien der Lade zu nahe gekommen, ohne Priester zu sein (bei Daʿat Mikra).
-  - Einige freuten sich nicht: So die Septuaginta. In ihr beginnt der Vers ganz anders: „Die Söhne Jechonjas freuten sich nicht mit den Leuten von Bet-Schemesch, als sie die Lade sahen.“ Dann wäre nicht zu viel Neugier das Vergehen, sondern Gleichgültigkeit, und getroffen hätte es eine einzige Familie (Olam ha-Tanach).
+  - Einige freuten sich nicht: So die Septuaginta. In ihr beginnt der Vers ganz anders: „Die Söhne Jechonjas freuten sich nicht (οὐκ ἠσμένισαν) mit den Leuten von Bet-Schemesch, als sie die Lade sahen.“ Dann wäre nicht zu viel Neugier das Vergehen, sondern Gleichgültigkeit, und getroffen hätte es eine einzige Familie (Olam ha-Tanach).
 - *Starben wirklich fünfzigtausend?* So viele Menschen lebten in Bet-Schemesch auf keinen Fall. Auch der hebräische Satz ist merkwürdig: „siebzig Mann, fünfzigtausend Mann“, *schiwim isch chamischim elef isch* (שִׁבְעִים אִישׁ חֲמִשִּׁים אֶלֶף אִישׁ), ohne „und“ dazwischen.
   - Es waren siebzig: Josephus nennt nur diese Zahl. Alter hält sie für die einzig glaubwürdige. Die zweite Zahl sei in den Text geraten, das fehlende „und“ verrate es. Nach Olam ha-Tanach denken viele neuere Ausleger so.
   - Was sagen die alten Übersetzungen? Die Septuaginta hat beide Zahlen, mit „und“. Die syrische Peschitta hat fünftausend und siebzig. Man rang also schon früh mit der Stelle.
@@ -193,7 +193,7 @@ Die Freude ist in Angst umgeschlagen.
 - *Reden sie nicht genauso wie die Philister?* Auch die wollten die Lade nur loswerden (5,7–11).
   - Ein Unterschied im Denken: So Daʿat Mikra. Die Leute von Bet-Schemesch wissen, wer ihr Herr ist. Sie trauen nur sich selbst nicht zu, vor ihm zu stehen. So fragt später auch David: „Wie soll die Lade des Ewigen zu mir kommen?“ (2 Sam 6,9).
   - Ein Unterschied im Tempo: So Bazak. „Wer rettet uns?“, riefen die Philister (4,8) und brauchten danach sieben Monate. Israel versteht sofort.
-- *Wer soll „hinaufziehen“, Gott oder die Lade?* *Jaale* (יַעֲלֶה) lässt beides zu. Für die erschrockenen Menschen war es wohl das Gleiche (Alter). Die Septuaginta schreibt ausdrücklich „die Lade“.
+- *Wer soll „hinaufziehen“, Gott oder die Lade?* *Jaale* (יַעֲלֶה) lässt beides zu. Für die erschrockenen Menschen war es wohl das Gleiche (Alter). Die Septuaginta schreibt ausdrücklich „die Lade“ (κιβωτός).
 - *Was bedeutet hier „heilig“?* *Kadosch* (קָדוֹשׁ) nennt das, was abgesondert und ganz anders ist. Wer zu diesem Gott gehört, muss sich selbst darauf einstellen (Daʿat Mikra mit Lev 11,44–45). Diese Lehre zieht die nächste Stadt. Dort bestimmt man eigens jemanden für den Dienst an der Lade (7,1).
 
 **21 Sie schicken Boten zu den Bewohnern von Kirjat-Jearim: „Die Philister haben die Lade des Ewigen zurückgebracht. Kommt herunter und holt sie zu euch hinauf!“**

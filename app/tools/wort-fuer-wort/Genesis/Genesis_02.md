@@ -26,7 +26,7 @@
 **Für Profis**
 
 - **Am sechsten oder am siebten Tag?**
-  - *Lesarten:* „Am siebten Tag“ (ביום השביעי) hat der hebräische Text, „am sechsten Tag“ (ביום הששי) haben der Samaritaner, die Septuaginta und die Peschitta. In der Rolle 4QGenᵏ aus Qumran ist die Stelle mit der Zahl verloren.
+  - *Lesarten:* „Am siebten Tag“ (ביום השביעי) hat der hebräische Text, „am sechsten Tag“ (ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ, ביום הששי) haben der Samaritaner, die Septuaginta und die Peschitta. In der Rolle 4QGenᵏ aus Qumran ist die Stelle mit der Zahl verloren.
   - *Wie kam es dazu?* Entweder hat jemand geglättet, damit niemand denkt, Gott habe am siebten Tag gearbeitet. Oder ein Schreiber hat „am siebten Tag“ aus dem nächsten Satz vorweggenommen. In beiden Sätzen folgt fast dasselbe: „sein Werk, das er gemacht hatte“.
   - *Urteil:* Für „am siebten“ sind Cassuto, Wenham und Hamilton. Wenham und Hamilton halten „am sechsten“ für eine absichtliche Änderung. Wenham und Cassuto fügen hinzu: Sie zerstört die dreimalige Nennung des siebten Tages. Hendel entscheidet sich für „am sechsten“. „Er *hatte* vollendet“ müsste nach ihm im Hebräischen anders gebaut sein.
 
@@ -64,11 +64,11 @@ Schlagworte: Textvarianten · Schabbat
 **Für Profis**
 
 - **Himmel und Erde oder Erde und Himmel?**
-  - *Lesarten:* Am Ende des Verses hat der hebräische Text „Erde und Himmel“ (ארץ ושמים). Der Samaritaner und die Peschitta haben die gewohnte Folge „Himmel und Erde“ (שמים וארץ), wohl auch die Septuaginta.
+  - *Lesarten:* Am Ende des Verses hat der hebräische Text „Erde und Himmel“ (ארץ ושמים). Der Samaritaner und die Peschitta haben die gewohnte Folge „Himmel und Erde“ (שמים וארץ), wohl auch die Septuaginta (τὸν οὐρανὸν καὶ τὴν γῆν).
   - *Wie kam es dazu?* „Himmel und Erde“ ist ein festes Paar und steht kurz vorher im selben Vers. Eine Angleichung liegt nahe.
   - *Urteil:* Wenham zieht den hebräischen Text vor. Der Vers ist wie ein Spiegel gebaut: Himmel, Erde, erschaffen, machen, Erde, Himmel. Die Umstellung zerstört den Spiegel.
 - **„Dies ist das Buch“**
-  - *Lesarten:* Der hebräische Text beginnt „Dies sind die Toledot“ (אלה תולדות). Die Septuaginta sagt „Dies ist das *Buch* der Entstehung“.
+  - *Lesarten:* Der hebräische Text beginnt „Dies sind die Toledot“ (אלה תולדות). Die Septuaginta sagt „Dies ist das *Buch* der Entstehung“ (αὕτη ἡ βίβλος γενέσεως).
   - *Wie kam es dazu?* So beginnt 5,1: „Dies ist das Buch der Toledot Adams“ (זה ספר).
   - *Urteil:* Wenham sieht eine Angleichung an 5,1 und hält den hebräischen Text für besser.
 
@@ -97,7 +97,7 @@ Schlagworte: Infinitiv · Schreibung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Von oben oder von unten?** HALOT leitet *ed* von einem akkadischen Wort für „Überschwemmung“ ab. Gemeint wäre hier ein Strom von Grundwasser. Cassuto und Hendel denken an *Id*, in Mesopotamien der Name des göttlichen Stroms in der Tiefe. Septuaginta und Peschitta sagen „Quelle“. **Davon hängt ab, ob ein Nebel aufsteigt oder Wasser aus der Tiefe quillt.**
+- **Von oben oder von unten?** HALOT leitet *ed* von einem akkadischen Wort für „Überschwemmung“ ab. Gemeint wäre hier ein Strom von Grundwasser. Cassuto und Hendel denken an *Id*, in Mesopotamien der Name des göttlichen Stroms in der Tiefe. Septuaginta und Peschitta sagen „Quelle“ (πηγή). **Davon hängt ab, ob ein Nebel aufsteigt oder Wasser aus der Tiefe quillt.**
 - **Übersetzungen:** „Dunst“: Hirsch, Buber-Rosenzweig. „Wolke“: Targum Onkelos. Wasser *aus der Tiefe*: Wenham („der Süßwasser-Ozean“), Hamilton („Grundwasser aus der Unterwelt“), Hendel („ein Strom“), die NJPS (*flow*, „ein Fließen“). Hamilton stützt sich darauf, dass *erez*, „Erde“, auch die Unterwelt meinen kann. Alter legt sich nicht fest: „Feuchtigkeit“. M. Dahood (bei Hamilton) denkt an eine Regenwolke, nach einem Wort aus dem alten Ebla.
 - **„Er *stieg auf*“, immer wieder** (jaale, יַעֲלֶה): Das Imperfekt schildert hier etwas Andauerndes in der Vergangenheit (Joüon § 113f, Gesenius § 107b, Waltke S. 503).
 - **„Und *tränkte*“** (wehischka, וְהִשְׁקָה): Perfekt mit „und“ setzt diese Dauer fort (Joüon S. 373, Waltke S. 527).
@@ -130,8 +130,8 @@ Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
 **Für Fortgeschrittene**
 
 - **„Von“ als Ortsangabe:** *Min* bezeichnet hier nicht die Herkunft, sondern die Seite: „im Osten“ (Merwe S. 363).
-- **Übersetzungen:** Ein *Ort*, „im Osten“: Septuaginta, Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. Eine *Zeit*, „von früher her“: Targum Onkelos, Peschitta und die griechischen Übersetzer Aquila, Symmachus und Theodotion. *Kedem* heißt nämlich auch „Vorzeit“. Für den Ort spricht nach Wenham 11,2, wo dasselbe Wort steht.
-- **„Eden“** (עֵדֶן): Hier noch eine Gegend, in der der Garten liegt. HALOT versteht den Namen wahrscheinlich als „Land der Wonne“. So übersetzt ihn die Septuaginta in 3,23. Buber-Rosenzweig setzen „Üppigland“ hinzu.
+- **Übersetzungen:** Ein *Ort*, „im Osten“ (κατὰ ἀνατολάς): Septuaginta, Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. Eine *Zeit*, „von früher her“: Targum Onkelos, Peschitta und die griechischen Übersetzer Aquila (ἀπὸ ἀρχῆθεν), Symmachus (ἐκ πρώτης) und Theodotion (ἐν πρώτοις). *Kedem* heißt nämlich auch „Vorzeit“. Für den Ort spricht nach Wenham 11,2, wo dasselbe Wort steht.
+- **„Eden“** (עֵדֶן): Hier noch eine Gegend, in der der Garten liegt. HALOT versteht den Namen wahrscheinlich als „Land der Wonne“. So übersetzt ihn die Septuaginta in 3,23 (τῆς τρυφῆς). Buber-Rosenzweig setzen „Üppigland“ hinzu.
 
 ## Genesis 2,9
 
@@ -244,7 +244,7 @@ Schlagworte: Textvarianten
 - **Übersetzungen:** „An dem *Tag*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. Wenham hört darin eine schnelle Folge. „*Sobald*“: die NJPS. „*So gewiss*“: Hamilton. Sein Grund ist 1 Könige 2,37.42: Schimi konnte gar nicht am selben Tag hingerichtet werden. Dem Satz gehe es um Gewissheit, nicht um den Zeitpunkt.
 - **„Du wirst sterben“ oder „du bist dem Tod *geweiht*“?** Das Zweite sagen Alter und E. A. Speiser. Alter erklärt: So spricht die Bibel Todesurteile aus. Wenham und Hamilton halten das für zu frei.
 - **„Von ihm“ doppelt:** Der Baum steht vorn, und „von ihm“ nimmt ihn noch einmal auf. So bekommt er Gewicht.
-- **„Du“ oder „ihr“?** Im Hebräischen ergeht das Verbot an *einen*. Die Frau gibt es noch nicht. Die Septuaginta sagt hier „*ihr* sollt nicht essen“. In 3,3 gibt die Frau das Verbot ebenfalls mit „ihr“ wieder.
+- **„Du“ oder „ihr“?** Im Hebräischen ergeht das Verbot an *einen*. Die Frau gibt es noch nicht. Die Septuaginta sagt hier „*ihr* sollt nicht essen“ (οὐ φάγεσθε). In 3,3 gibt die Frau das Verbot ebenfalls mit „ihr“ wieder.
 
 Schlagworte: Infinitivus absolutus · Verbot
 
@@ -265,7 +265,7 @@ Schlagworte: Infinitivus absolutus · Verbot
 **Für Profis**
 
 - **„Ich will machen“ oder „lasst uns machen“?**
-  - *Lesarten:* Der hebräische Text hat „ich will ihm machen“ (אעשה). So steht es auch in 4QGenᵇ und auf einem kleinen Bruchstück aus Qumran (4Q8b). Die Septuaginta sagt „*lasst uns* machen“, das wäre נעשה.
+  - *Lesarten:* Der hebräische Text hat „ich will ihm machen“ (אעשה). So steht es auch in 4QGenᵇ und auf einem kleinen Bruchstück aus Qumran (4Q8b). Die Septuaginta sagt „*lasst uns* machen“ (ποιήσωμεν), das wäre נעשה.
   - *Wie kam es dazu?* Vor der Erschaffung des Menschen steht in 1,26 „Lasst uns machen“. Nur ein Buchstabe ist anders.
   - *Urteil:* Wenham erklärt die Mehrzahl als Angleichung an 1,26. Hamilton vergleicht ebenfalls 1,26 und erinnert daran, dass die Septuaginta Einzahl und Mehrzahl auch sonst wechselt.
 
@@ -287,7 +287,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Formte Gott „noch“ Tiere?**
-  - *Lesarten:* Der Samaritaner hat „er formte *noch*“ (עוד), wohl auch die Septuaginta. Im hebräischen Text und in 4QGenᵇ fehlt das Wort.
+  - *Lesarten:* Der Samaritaner hat „er formte *noch*“ (עוד), wohl auch die Septuaginta (ἔτι). Im hebräischen Text und in 4QGenᵇ fehlt das Wort.
   - *Wie kam es dazu?* Wer Kapitel 1 kennt, weiß, dass es schon Tiere gab. Ein „noch“ oder „wieder“ gleicht das aus.
   - *Urteil:* Wenham vermutet einen Ausgleich mit 1,21 und 1,25. Er übersetzt ohne „noch“.
 
@@ -297,7 +297,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Er fand nicht“** (lo maza, לֹא־מָצָא): Für den Menschen fand sich keine Hilfe. So passivisch verstehen es wohl auch die Septuaginta und die Peschitta.
+- **„Er fand nicht“** (lo maza, לֹא־מָצָא): Für den Menschen fand sich keine Hilfe. So passivisch verstehen es wohl auch die Septuaginta (οὐχ εὑρέθη) und die Peschitta.
 
 **Für Fortgeschrittene**
 
@@ -308,7 +308,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **„Den Vögeln“ oder „*allen* Vögeln“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner sagen „allem Vieh und den Vögeln (ולעוף) und allen Tieren“. „Und *allen* Vögeln“ (ולכל עוף) haben die Septuaginta, die Peschitta, Targume und einige hebräische Handschriften.
+  - *Lesarten:* Der hebräische Text und der Samaritaner sagen „allem Vieh und den Vögeln (ולעוף) und allen Tieren“. „Und *allen* Vögeln“ (καὶ πᾶσι τοῖς πετεινοῖς, ולכל עוף) haben die Septuaginta, die Peschitta, Targume und einige hebräische Handschriften.
   - *Wie kam es dazu?* Entweder sprang das Auge in ולכל vom ersten Lamed zum zweiten, und „alle“ (כל) fiel aus. Oder ein Schreiber ergänzte „alle“, weil es davor und danach auch steht.
   - *Urteil:* Hendel nimmt den Augensprung an und liest „allen Vögeln“. Wenham hält gerade die ungleiche Reihe für älter: Sie ist schwieriger, und Schreiber glätten eher.
 
@@ -354,11 +354,11 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **„Vom Mann“ oder „von *ihrem* Mann“?**
-  - *Lesarten:* Der hebräische Text hat „vom Mann“ (מאיש). „Von ihrem Mann“ (מאישה) haben der Samaritaner, die Septuaginta und Targum Onkelos.
+  - *Lesarten:* Der hebräische Text hat „vom Mann“ (מאיש). „Von ihrem Mann“ (ἐκ τοῦ ἀνδρὸς αὐτῆς, מאישה) haben der Samaritaner, die Septuaginta und Targum Onkelos.
   - *Wie kam es dazu?* Zwischen beiden liegt nur ein He am Wortende. „Ihr Mann“ (ischah) klingt fast wie „Frau“ (ischa).
   - *Urteil:* Wenham bleibt beim hebräischen Text. Alter, Hamilton und Hendel übersetzen ebenfalls „vom Mann“.
 - **Endete das Gedicht mit „diese“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „diese“ (זאת). In der Septuaginta fehlt das Wort. Einige ihrer Handschriften haben es.
+  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „diese“ (זאת). In einem Teil der Septuaginta-Handschriften fehlt das Wort, andere haben es (αὕτη).
   - *Wie kam es dazu?* Ein Schreiber kann es zur Verdeutlichung ergänzt haben: *Wer* wurde genommen?
   - *Urteil:* Hendel hält es für einen solchen Zusatz, der auch den Rhythmus stört. Wenham und Alter bauen dagegen auf das Wort: Mit „diese“ beginnt das Gedicht, und mit „diese“ endet es.
 
@@ -379,7 +379,7 @@ Schlagworte: Wortspiel · Dichtung · Textvarianten
 **Für Profis**
 
 - **„Sie“ oder „die zwei“ werden ein Fleisch?**
-  - *Lesarten:* Der hebräische Text sagt „und sie werden ein Fleisch“ (והיו). Die Septuaginta und die Peschitta haben „und *die zwei* werden“, der Samaritaner „und es wird *von ihnen beiden*“ (והיה משניהם).
+  - *Lesarten:* Der hebräische Text sagt „und sie werden ein Fleisch“ (והיו). Die Septuaginta und die Peschitta haben „und *die zwei* werden“ (καὶ ἔσονται οἱ δύο), der Samaritaner „und es wird *von ihnen beiden*“ (והיה משניהם).
   - *Wie kam es dazu?* „Die beiden“ (שניהם) steht gleich im nächsten Vers. Mit dem Zusatz ist auch klar, wer „sie“ sind: Mann und Frau, nicht Vater und Mutter.
   - *Urteil:* Wenham hält „die zwei“ für eine wahrscheinliche Angleichung an Vers 25.
 

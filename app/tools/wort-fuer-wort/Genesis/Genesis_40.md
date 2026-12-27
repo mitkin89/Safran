@@ -260,7 +260,7 @@ Schlagworte: Wortspiel · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Den Pharao“ nach einem Passiv** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): *Hulledet* ist ein Infinitiv Hofal von „gebären“ (Gesenius § 69w, Waltke S. 448). Der Geborene steht trotzdem mit dem Objektzeichen *et*. Die Masora zählt die Form dreimal (London, Add. Ms. 15282). Die beiden anderen Stellen sind Ezechiel 16,4 und 16,5. Dort ist es der „Tag der Geburt“ Jeruschalajims.
-- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
+- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* (ἐμνήσθη) ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
 
 Schlagworte: Wortspiel · Passiv
 

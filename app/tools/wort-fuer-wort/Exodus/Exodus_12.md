@@ -239,7 +239,7 @@ Schlagworte: Fest · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Mazzot oder Mizwot?** (ha-mazzot, הַמַּצּוֹת) Ohne Vokale sind „ungesäuerte Brote“ und „Gebote“ fast gleich. Der samaritanische Text hat „das Gebot“, die Septuaginta „dieses Gebot“. Rabbi Joschija spielt bei Raschi damit: Lies nicht *mazzot*, sondern *mizwot*! Wie man den Teig nicht säuern lässt, so lasse man ein Gebot nicht alt werden.
+- **Mazzot oder Mizwot?** (ha-mazzot, הַמַּצּוֹת) Ohne Vokale sind „ungesäuerte Brote“ und „Gebote“ fast gleich. Der samaritanische Text hat „das Gebot“, die Septuaginta „dieses Gebot“ (τὴν ἐντολὴν ταύτην). Rabbi Joschija spielt bei Raschi damit: Lies nicht *mazzot*, sondern *mizwot*! Wie man den Teig nicht säuern lässt, so lasse man ein Gebot nicht alt werden.
 - **„Hüten“** (u-schemartem, וּשְׁמַרְתֶּם): Raschi: den Teig so bewachen, dass er nicht gärt. Alter und Sarna denken an das *Fest* der Mazzot, das man einhält. Das Verb kehrt im Vers wieder: „hütet diesen Tag“.
 - **„Ich *habe* herausgeführt“** (hozeti, הוֹצֵאתִי): Der Auszug steht noch bevor. Ibn Esra und Sarna verstehen: So gewiss, als wäre es geschehen.
 
@@ -308,7 +308,7 @@ Schlagworte: Übersetzungsfrage · Pessach
 **Für Fortgeschrittene**
 
 - **„Im Becken“ oder „auf der Schwelle“?** (ba-saf, בַּסַּף) Es gibt zwei gleich lautende Wörter: *saf*, „Schale“, und *saf*, „Türschwelle“. Rabbi Akiwa las das erste, Rabbi Jischmael das zweite. Raschi, Raschbam und HALOT entscheiden sich hier für das Gefäß. Luzzatto begründet: Das Blut ist *in* dem *saf*. Außerdem nennen die Verse 7 und 23 keine Schwelle, wie Sarna anmerkt. **Davon hängt ab, ob das Tier irgendwo geschlachtet wurde oder direkt am Eingang.** Die sechs deutschen Übersetzungen sagen „Becken“ oder „Schale“.
-- **Herkunft von „Ysop“** (esow, אֵזוֹב): Das Wort wanderte über das Griechische ins Deutsche. Die heutige Pflanze Ysop wächst aber nicht im Land Jisrael. HALOT denkt an eine Art Majoran.
+- **Herkunft von „Ysop“** (esow, אֵזוֹב): Das Wort wanderte über das Griechische (ὕσσωπος) ins Deutsche. Die heutige Pflanze Ysop wächst aber nicht im Land Jisrael. HALOT denkt an eine Art Majoran.
 - **„Ihr sollt nicht hinausgehen, jeder“** (lo teze'u isch, לֹא תֵצְאוּ אִישׁ): „Ein Mann“ mit Verneinung heißt „keiner von euch“ (Joüon S. 512).
 
 Schlagworte: Seltene Wörter · Haus
@@ -376,7 +376,7 @@ Schlagworte: Kinderfragen
 **Für Fortgeschrittene**
 
 - **„*Unsere* Häuser“** (battenu, בָּתֵּינוּ): Erst „die Häuser der Söhne Jisraels“, dann „unsere“. Der Vater, der Generationen später antwortet, zählt sich selbst zu den Geretteten. So hört es Daʿat Mikra.
-- **Übersetzungen zu „passach“** (פָּסַח): „Hinwegschreiten“: Mendelssohn, Zunz-Bibel, Philippson. „Zögernd hinschreiten“: Hirsch. „Überspringen“: Goldschmidt, Buber-Rosenzweig. „Schonen“: Targum Onkelos. „Beschirmen“: wohl die Septuaginta. Mehr dazu bei Vers 13.
+- **Übersetzungen zu „passach“** (פָּסַח): „Hinwegschreiten“: Mendelssohn, Zunz-Bibel, Philippson. „Zögernd hinschreiten“: Hirsch. „Überspringen“: Goldschmidt, Buber-Rosenzweig. „Schonen“: Targum Onkelos. „Beschirmen“: wohl die Septuaginta (ἐσκέπασεν). Mehr dazu bei Vers 13.
 
 Schlagworte: Pessach · Wortspiel
 
@@ -533,7 +533,7 @@ Schlagworte: Seltenes Wort · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Sie wurden verjagt“** (goreschu, גֹרְשׁוּ): Pual, das Passiv zu „verjagen“. In 11,1 war es vorausgesagt. Der samaritanische Text hat das Aktiv: „*Mizrajim* verjagte sie.“ So wohl auch die Septuaginta. Der Unterschied liegt vor allem darin, zu welchem Wort man das Mem zieht.
+- **„Sie wurden verjagt“** (goreschu, גֹרְשׁוּ): Pual, das Passiv zu „verjagen“. In 11,1 war es vorausgesagt. Der samaritanische Text hat das Aktiv: „*Mizrajim* verjagte sie.“ So wohl auch die Septuaginta (ἐξέβαλον). Der Unterschied liegt vor allem darin, zu welchem Wort man das Mem zieht.
 - **Zweimal „denn“** (ki, כִּי): Der Teig war nicht gesäuert, *denn* sie wurden verjagt. Hier hat die Mazza einen anderen Grund als in Vers 8. Dort war sie schon vorher geboten.
 
 Schlagworte: Speisen · Textvarianten
@@ -548,7 +548,7 @@ Schlagworte: Speisen · Textvarianten
 **Für Fortgeschrittene**
 
 - **430 Jahre in Mizrajim?** Der hebräische Satz sagt es so. Raschi rechnet nach: Kehat kam schon mit Jaakow nach Mizrajim. Nach 6,18 und 6,20 lebte er 133 Jahre, sein Sohn Amram 137. Mosche war 80. Selbst zusammengezählt ergibt das keine 400. Raschi beginnt deshalb früher: 400 Jahre seit Jizchaks Geburt, dazu 30 seit dem Bund mit Awraham in Genesis 15. In Mizrajim blieben 210. So auch Raschbam.
-- **Andere Textzeugen:** Der samaritanische Text sagt: „der Aufenthalt der Söhne Jisraels *und ihrer Väter*, im Land *Kenaan* und im Land Mizrajim“. Auch die Septuaginta nennt Kenaan. Raschi erwähnt nach dem Talmud (Megilla 9), dass die Weisen diese Stelle für König Ptolemäus änderten. **Davon hängt ab, ob Jisrael 430 Jahre in Mizrajim war oder nur etwa die Hälfte.**
+- **Andere Textzeugen:** Der samaritanische Text sagt: „der Aufenthalt der Söhne Jisraels *und ihrer Väter*, im Land *Kenaan* und im Land Mizrajim“. Auch die Septuaginta nennt Kenaan (ἐν γῇ Χαναάν). Raschi erwähnt nach dem Talmud (Megilla 9), dass die Weisen diese Stelle für König Ptolemäus änderten. **Davon hängt ab, ob Jisrael 430 Jahre in Mizrajim war oder nur etwa die Hälfte.**
 - **Dauer oder Lebensweise?** *Moschaw* verstehen die meisten als „Wohnzeit“. Hirsch liest: „die *Art und Weise*“, wie Jisrael wohnte. Hoffmann erwägt: das Leben als Fremde (toschaw). Das begann schon in Kenaan.
 
 Schlagworte: Zahlen · Textvarianten

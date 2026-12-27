@@ -13,7 +13,7 @@
 **Für Profis**
 
 - **Zweimal „Saras Leben“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „die Jahre des Lebens Saras“ (שני חיי שרה). In der Septuaginta fehlen die Worte; nur manche griechische Handschriften haben sie. Auch die Vulgata lässt sie weg.
+  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „die Jahre des Lebens Saras“ (שני חיי שרה). In der Septuaginta fehlen die Worte; nur manche griechische Handschriften haben sie (ἔτη ζωῆς Σάρρας). Auch die Vulgata lässt sie weg.
   - *Wie kam es dazu?* Am Anfang des Verses steht schon „das Leben Saras“. Die Wiederholung wirkte überflüssig.
   - *Urteil:* Mathews nimmt an, dass man die Worte für versehentlich doppelt geschrieben hielt. Wenham vergleicht 47,28: Dort ist die Angabe über Jaakows Leben ähnlich doppelt gebaut.
 
@@ -33,7 +33,7 @@ Schlagworte: Zahlen · Wiederholung · Textvarianten
 - **Übersetzungen:** Awraham *ging hinein*, also zu der Toten: Buber-Rosenzweig, Hamilton, Wenham. Wenham stützt sich auf Vers 3, wo Awraham „vom Angesicht“ der Toten aufsteht. Er *kam*: Alter. Er *zog sich zurück*, um zu trauern: Hirsch.
 - **Ein kleines Kaf** (we-liwkota, וְלִבְכֹּתָהּ): In vielen Handschriften und Drucken ist das Kaf in „sie zu beweinen“ kleiner geschrieben. Die Masora nennt es einen der „kleinen Buchstaben“ (Vatikan, hebr. Hs. 14). Einen Grund nennt sie nicht.
 - **„Vier“ oder ein Mann namens Arba?** Josua 14,15 versteht *Arba* als Namen: der größte Mann unter den Anakim, einem Volk von Riesen. Die Peschitta übersetzt hier „Stadt der Riesen“. Raschi zur Stelle bleibt bei der Zahl: vier Riesen oder vier Paare, die dort begraben sind.
-- **Variante:** Der samaritanische Text hat beim Ortsnamen zusätzlich das Wort *emek*, „Tal“. Auch die Septuaginta ergänzt: „die im Tal liegt“.
+- **Variante:** Der samaritanische Text hat beim Ortsnamen zusätzlich das Wort *emek*, „Tal“. Auch die Septuaginta ergänzt: „die im Tal liegt“ (ἥ ἐστιν ἐν τῷ κοιλώματι).
 
 ## Genesis 23,3
 
@@ -78,7 +78,7 @@ Schlagworte: Recht · Zwei Wörter, ein Begriff
 **Für Profis**
 
 - **„Zu ihm“, „nein“ oder „bitte“?**
-  - *Lesarten:* Der hebräische Text hat in den Versen 5 und 14 „zu ihm“ (לו). Der Samaritaner hat an beiden Stellen „nein“ (לא), ebenso las die Septuaginta. In Vers 11 beginnt auch im hebräischen Text Efrons Rede mit „nein“ (לא).
+  - *Lesarten:* Der hebräische Text hat in den Versen 5 und 14 „zu ihm“ (לו). Der Samaritaner hat an beiden Stellen „nein“ (לא), ebenso las die Septuaginta (μή). In Vers 11 beginnt auch im hebräischen Text Efrons Rede mit „nein“ (לא).
   - *Wie kam es dazu?* Beide Wörter klingen gleich: *lo*. Mit anderem Vokal wird aus לו das Wunschwort *lu*, „bitte, ach doch“, das in Vers 13 steht.
   - *Urteil:* Alter liest mit Speiser und einem alten Targum *lu*, „bitte“, und zieht das Wort zur Rede. Sein Grund: Nach *lemor* folgt sonst sofort, was gesagt wird. Wenham neigt zu C. Rabin: Die verschiedenen Formen geben eine fremde Silbe wieder, mit der die Hethiter ihre Bitten verstärkten. M. Sternberg verteidigt den überlieferten Text (bei Alter). Auch Mathews hält „nein“ und „bitte“ für spätere Erleichterungen: Sie beseitigen das überflüssige „zu ihm“.
 
@@ -94,7 +94,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Fürst Gottes“ oder „mächtiger Fürst“?** (nesi elohim, נְשִׂיא אֱלֹהִים): „Gott“ kann ein Wort steigern. So verstehen es Waltke (S. 268) und Merwe (S. 271). Wörtlich bleibt „ein Fürst Gottes“ möglich. **Davon hängt ab, ob die Hethiter Awrahams Rang loben oder seine Nähe zu Gott.**
-- **Übersetzungen:** „Fürst *Gottes*“: Buber-Rosenzweig, Alter, NJB. Von Gott *erwählt* oder *erhoben*: Hirsch („von Gott Geadelter“), Hamilton, NAB, NJPS. Speiser leitet *nasi* dafür von *nasa*, „erheben“, ab. „König von Gott“: Septuaginta. „Groß vor dem EWIGEN“: Targum Onkelos. Nur eine Steigerung, „mächtiger Fürst“: Wenham, NIV, NRSV, REB, mit Fragezeichen auch HALOT.
+- **Übersetzungen:** „Fürst *Gottes*“: Buber-Rosenzweig, Alter, NJB. Von Gott *erwählt* oder *erhoben*: Hirsch („von Gott Geadelter“), Hamilton, NAB, NJPS. Speiser leitet *nasi* dafür von *nasa*, „erheben“, ab. „König von Gott“ (βασιλεὺς παρὰ θεοῦ): Septuaginta. „Groß vor dem EWIGEN“: Targum Onkelos. Nur eine Steigerung, „mächtiger Fürst“: Wenham, NIV, NRSV, REB, mit Fragezeichen auch HALOT.
 - **„Niemand“** (isch … lo, אִישׁ … לֹא): „Ein Mann … nicht“ (Gesenius § 139d, § 152b).
 - **„Er wird verweigern“** (jichle, יִכְלֶה): Von *kala* mit Alef, „zurückhalten“. Die Form ist gebaut, als endete die Wurzel auf He (Gesenius § 75qq).
 
@@ -133,7 +133,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Fortgeschrittene**
 
 - **„Die ihm gehört“** (ascher lo, אֲשֶׁר־לוֹ): Nach einem Ortsnamen steht der Besitzer gern nicht direkt daneben. Dafür dient dieser Nebensatz (Joüon S. 446).
-- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“. Luzzatto und Daʿat Mikra verstehen einen Namen, und zwar den der *Gegend* (siehe Vers 17). HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
+- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“ (τὸ σπήλαιον τὸ διπλοῦν). Luzzatto und Daʿat Mikra verstehen einen Namen, und zwar den der *Gegend* (siehe Vers 17). HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
 - **Nur die Höhle:** Awraham bittet um die Höhle „am *Rand* seines Feldes“. Vom Feld selbst spricht erst Efron.
 
 Schlagworte: Namen · Preis
@@ -188,7 +188,7 @@ Schlagworte: Sprechen als Handeln · Übersetzungsfrage
 **Für Profis**
 
 - **„Wenn du doch“ oder „wenn du für mich bist“?**
-  - *Lesarten:* Der hebräische Text hat *lu* (לו), „ach doch“. Der Samaritaner hat *li* (לי), „mir“. Die Septuaginta sagt: „weil du auf meiner Seite stehst“; wahrscheinlich las auch sie *li*.
+  - *Lesarten:* Der hebräische Text hat *lu* (לו), „ach doch“. Der Samaritaner hat *li* (לי), „mir“. Die Septuaginta sagt: „weil du auf meiner Seite stehst“ (ἐπειδὴ πρὸς ἐμοῦ εἶ); wahrscheinlich las auch sie *li*.
   - *Wie kam es dazu?* Waw und Jod sehen sich sehr ähnlich. Dazu kommt der holprige Satz: Nach „wenn du“ fehlt das Verb. Mit „mir“ wird er glatter.
   - *Urteil:* Wenham bleibt beim hebräischen Text. Er folgt C. Rabin: Awraham bricht seinen Satz ab und wechselt in die höfliche Redeweise der Hethiter.
 

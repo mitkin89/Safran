@@ -45,13 +45,13 @@
 
 - **„Er vergrub sie“** (wajitmon, וַיִּטְמֹן): *Taman* heißt „verstecken, vergraben“. Dass Jaakow die Dinge zerstört, steht nicht da. Die Septuaginta ergänzt es (siehe unten).
 - **„Unter *der* Terebinthe“** (ha-ela, הָאֵלָה): Der Artikel weist auf einen bestimmten Baum. HALOT denkt an einen mächtigen Baum, der als heilig galt. In Vers 8 folgt ein ähnliches Wort: *allon*.
-- **Übersetzungen:** „*Terebinthe*“: Targum Onkelos, Septuaginta, Alter, Wenham, Hamilton. „*Eiche*“: Hirsch, ebenso die griechischen Übersetzer Aquila, Symmachus und Theodotion. Buber-Rosenzweig hören *el*, „Gott“, in dem Wort: „Gotteiche“.
+- **Übersetzungen:** „*Terebinthe*“ (τερέμινθον): Targum Onkelos, Septuaginta, Alter, Wenham, Hamilton. „*Eiche*“: Hirsch, ebenso die griechischen Übersetzer Aquila, Symmachus und Theodotion (δρῦν). Buber-Rosenzweig hören *el*, „Gott“, in dem Wort: „Gotteiche“.
 - **„Bei Schechem“** (im, עִם): Sonst „mit“, hier „in der Nähe von“.
 
 **Für Profis**
 
 - **Vergraben oder vernichtet?**
-  - *Lesarten:* „Er vergrub sie“ (ויטמן) steht überall. Nur die Septuaginta fährt am Ende des Verses fort: „und er vernichtete sie bis auf den heutigen Tag“.
+  - *Lesarten:* „Er vergrub sie“ (ויטמן) steht überall. Nur die Septuaginta fährt am Ende des Verses fort: „und er vernichtete sie bis auf den heutigen Tag“ (καὶ ἀπώλεσεν αὐτά).
   - *Wie kam es dazu?* Vergrabene Götter kann man wieder ausgraben. Das Gesetz verlangt später, sie zu vernichten (Deuteronomium 7,5). Der Zusatz räumt den Anstoß aus.
   - *Urteil:* Für Hamilton will die Septuaginta etwas klarstellen: Jaakow hat die Götter nicht nur versteckt, wie Rachel die ihres Vaters, sondern unbrauchbar gemacht. Schon in alten Ausgaben der Septuaginta trägt der Satz ein Zeichen: Er fehlt im Hebräischen (bei Field).
 
@@ -98,11 +98,11 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Profis**
 
 - **„El-Bet-El“ oder nur „Bet-El“?**
-  - *Lesarten:* „El-Bet-El“ (אל בית אל) haben der hebräische Text, der Samaritaner und Targum Onkelos. „Bet-El“ ohne das erste „El“ steht in der Septuaginta, der Peschitta und der Vulgata.
+  - *Lesarten:* „El-Bet-El“ (אל בית אל) haben der hebräische Text, der Samaritaner und Targum Onkelos. „Bet-El“ (Βαιθήλ) ohne das erste „El“ steht in der Septuaginta, der Peschitta und der Vulgata.
   - *Wie kam es dazu?* „Gott von Haus Gottes“ klingt sonderbar. Der kürzere Name ist der vertraute, so heißt der Ort auch in Vers 15.
   - *Urteil:* Wenham gibt zu, dass „Bet-El“ leichter wäre. Er bleibt trotzdem beim hebräischen Text: Ein ganz ähnlicher Gottesname, *Ilu-bayt-ili*, steht in einem assyrischen Vertrag mit Tyrus.
 - **Offenbarte*n* sich oder offenbarte sich?**
-  - *Lesarten:* Mehrzahl (נגלו) nur im hebräischen Text. Einzahl (נגלה) beim Samaritaner. Auch die Septuaginta, die Peschitta und Targum Onkelos übersetzen in der Einzahl.
+  - *Lesarten:* Mehrzahl (נגלו) nur im hebräischen Text. Einzahl (נגלה) beim Samaritaner. Auch die Septuaginta (ἐπεφάνη), die Peschitta und Targum Onkelos übersetzen in der Einzahl.
   - *Wie kam es dazu?* Nur der letzte Buchstabe ist anders, Waw oder He. Wo von dem einen Gott die Rede ist, erwartet man die Einzahl (Hamilton).
   - *Urteil:* Wenham warnt: Ob die Übersetzungen wirklich eine Einzahl *vor sich* hatten, ist unsicher. Für die Mehrzahl verweist er auf 20,13. Er bleibt beim hebräischen Text und übersetzt „Gott hatte sich offenbart“.
 
@@ -120,7 +120,7 @@ Schlagworte: Plural · Textvarianten
 - **„Er nannte“ oder „man nannte“** (wajikra, וַיִּקְרָא): Ein Subjekt ist nicht genannt. Joüon versteht „man“ (S. 544).
 - **Übersetzungen:** „*Man* nannte“: Buber-Rosenzweig, ähnlich Wenham, Hamilton und Alter. „*Er*“, also Jaakow: Hirsch. Die Septuaginta setzt den Namen Jaakow ein.
 - **„Unterhalb von Bet-El“** (mi-tachat le-, מִתַּחַת לְ): Hier eine Ortslage, nicht „unter“ einem Gegenstand. Gleich danach heißt *tachat* wirklich „unter“ der Eiche.
-- **Riwkas Tod** wird in der Tora nicht erzählt. Raschi zur Stelle bringt einen Midrasch, der ihn hier angedeutet findet: *Allon* klinge wie das griechische Wort für „ein anderer“. Jaakow habe hier also von einem *anderen* Trauerfall erfahren, dem Tod seiner Mutter.
+- **Riwkas Tod** wird in der Tora nicht erzählt. Raschi zur Stelle bringt einen Midrasch, der ihn hier angedeutet findet: *Allon* klinge wie das griechische Wort für „ein anderer“ (ἄλλον). Jaakow habe hier also von einem *anderen* Trauerfall erfahren, dem Tod seiner Mutter.
 
 Schlagworte: Namen · Seltene Wörter · Raschi
 
@@ -249,7 +249,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Ben-Oni“** (בֶּן־אוֹנִי): Meist „Sohn meines Schmerzes“. So übersetzen auch Targum Onkelos, Septuaginta und Peschitta. HALOT geht von einem Wort für „Trauer, Klage“ aus. *On* kann aber auch „Kraft“ heißen, wie in 49,3. Ramban zur Stelle verbindet beides: Der Vater deutet den Namen der Mutter zum Guten, von „Kraft“ zu „rechter Hand“.
+- **„Ben-Oni“** (בֶּן־אוֹנִי): Meist „Sohn meines Schmerzes“ (υἱὸς ὀδύνης μου). So übersetzen auch Targum Onkelos, Septuaginta und Peschitta. HALOT geht von einem Wort für „Trauer, Klage“ aus. *On* kann aber auch „Kraft“ heißen, wie in 49,3. Ramban zur Stelle verbindet beides: Der Vater deutet den Namen der Mutter zum Guten, von „Kraft“ zu „rechter Hand“.
 - **Übersetzungen:** Ben-Oni ist der „Sohn meines *Kummers*“: Wenham, Mathews. „Meines *Unheils*“: Buber-Rosenzweig. „Der *Klage* um Tote“: Hamilton. „Meiner *Kraft*“: Alter, der aber beide Bedeutungen mithört. Hamilton fragt dagegen: Wenn Rachel „Kraft“ meinte, warum gab Jaakow dem Kind dann einen anderen Namen?
 - **„*Sein Vater aber* nannte ihn“:** Das Subjekt steht vor dem Verb. So treten die zwei Namen einander gegenüber.
 - **„Denn sie starb“** (ki meta, כִּי מֵתָה): Der kurze Einschub erklärt das Bild vom Hinausgehen der Seele. Der Ton liegt auf der ersten Silbe, also Perfekt: „sie starb“. Mit dem Ton auf der letzten Silbe wäre es ein Partizip. So sagt es Rachel selbst in 30,1: Ohne Kinder „*sterbe* ich“. Jetzt stirbt sie bei der Geburt eines Kindes. Buber-Rosenzweig übersetzen auch hier „war im Sterben“.
@@ -257,7 +257,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **„Sohn der Rechten“ oder „Sohn der Tage“?**
-  - *Lesarten:* *Binjamin* (בנימין) haben der hebräische Text, die Septuaginta, die Peschitta und Targum Onkelos. Der Samaritaner schreibt *Binjamim* (בנימים), ebenso in Vers 24.
+  - *Lesarten:* *Binjamin* (Βενιαμίν, בנימין) haben der hebräische Text, die Septuaginta, die Peschitta und Targum Onkelos. Der Samaritaner schreibt *Binjamim* (בנימים), ebenso in Vers 24.
   - *Wie kam es dazu?* Nur der letzte Buchstabe ist anders, Nun oder Mem. Mit Mem hört man *jamim*, „Tage“.
   - *Urteil:* J. Shaanan (bei Hamilton) bevorzugt „Sohn der Tage“: Jaakow wünscht dem Kind ein langes Leben, weil die Mutter so früh stirbt. Hamilton widerspricht. Rachel war keine junge Braut mehr. Er bleibt bei *Binjamin*, denn die rechte Seite steht für Glück und Stärke. Auch Alter nennt „Sohn der Tage“, also des Alters, nur als Möglichkeit.
 
@@ -314,7 +314,7 @@ Schlagworte: Namen · Schreibung
 **Für Profis**
 
 - **Was dachte Jisrael?**
-  - *Lesarten:* „Und Jisrael hörte es“ (וישמע ישראל), dann eine Lücke: so der hebräische Text. Auch der Samaritaner und die Peschitta sagen nicht mehr. Die Septuaginta fährt fort: „und es erschien böse vor ihm“.
+  - *Lesarten:* „Und Jisrael hörte es“ (וישמע ישראל), dann eine Lücke: so der hebräische Text. Auch der Samaritaner und die Peschitta sagen nicht mehr. Die Septuaginta fährt fort: „und es erschien böse vor ihm“ (καὶ πονηρὸν ἐφάνη ἐναντίον αὐτοῦ).
   - *Wie kam es dazu?* Der Zusatz steht genau dort, wo der hebräische Text die Lücke lässt. Er beantwortet die Frage, die jeder Leser stellt.
   - *Urteil:* Olam ha-Tanach hält ihn für unnötig: Das bloße „er hörte es“ drücke schon Missfallen aus, wie in Numeri 12,2. Auch Wenham braucht ihn nicht. Der Erzähler schweige mit Absicht, und niemand könne das Schweigen übersehen.
 
@@ -365,7 +365,7 @@ Schlagworte: Kongruenz · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Kirjat *ha*-Arba“** (קִרְיַת הָאַרְבַּע): Hier mit Artikel, in 23,2 ohne. *Arba* heißt „vier“, man kann also „Stadt der Vier“ hören. In Josua 14,15 gilt Arba dagegen als Name eines Mannes.
-- **Übersetzungen:** Nach dem Mann Arba: Buber-Rosenzweig („Burg Arbas“), wohl auch die Peschitta („Stadt der Riesen“), denn Josua 14,15 nennt Arba den Größten unter den Anakitern. „Stadt der *Ebene*“: Septuaginta. Sie las wohl *arawa*, „Steppe, Ebene“ (ערבה).
+- **Übersetzungen:** Nach dem Mann Arba: Buber-Rosenzweig („Burg Arbas“), wohl auch die Peschitta („Stadt der Riesen“), denn Josua 14,15 nennt Arba den Größten unter den Anakitern. „Stadt der *Ebene*“ (πόλιν τοῦ πεδίου): Septuaginta. Sie las wohl *arawa*, „Steppe, Ebene“ (ערבה).
 - **Einzahl für zwei:** „Es wohnte dort Awraham und Jizchak“. Das Verb steht vorn und richtet sich nach dem ersten Namen.
 
 Schlagworte: Namen

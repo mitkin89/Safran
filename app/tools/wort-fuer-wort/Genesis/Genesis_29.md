@@ -12,7 +12,7 @@
 **Für Profis**
 
 - **Ein Zusatz: zu wem Jaakow geht**
-  - *Lesarten:* Der hebräische Text nennt nur das Land. Die Septuaginta ergänzt: „zu Lawan, dem Sohn Betuels, dem Aramäer, dem Bruder Riwkas, der Mutter Jaakows und Esaws“.
+  - *Lesarten:* Der hebräische Text nennt nur das Land. Die Septuaginta ergänzt: „zu Lawan, dem Sohn Betuels, dem Aramäer (τοῦ Σύρου), dem Bruder Riwkas, der Mutter Jaakows und Esaws“.
   - *Wie kam es dazu?* Die Worte stehen fast genauso in 28,5. Von dort wurde der Satz aufgefüllt. So weiß der Leser von Anfang an, wohin die Reise führt.
   - *Urteil:* Wenham hört in dem Zusatz ein Echo von 28,5 und bleibt beim kurzen hebräischen Text.
 
@@ -46,7 +46,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Herden oder Hirten?**
-  - *Lesarten:* „Alle *Herden*“ (העדרים) hat der hebräische Text hier und in Vers 8. „Alle *Hirten*“ (הרעים) hat der Samaritaner an beiden Stellen, die Septuaginta nur in Vers 8.
+  - *Lesarten:* „Alle *Herden*“ (העדרים) hat der hebräische Text hier und in Vers 8. „Alle *Hirten*“ (הרעים) hat der Samaritaner an beiden Stellen, die Septuaginta nur in Vers 8 (πάντας τοὺς ποιμένας).
   - *Wie kam es dazu?* Die beiden Wörter sehen sich ähnlich. Außerdem glättet „Hirten“ den Satz: Herden können keinen Stein wälzen.
   - *Urteil:* Hamilton übersetzt „Hirten“. Dann ist auch klar, wen Jaakow in Vers 4 mit „zu ihnen“ anspricht. Den hebräischen Text hält er aber für möglich, wenn man „man wälzte“ versteht. So übersetzt Wenham und bleibt bei „Herden“.
 
@@ -161,7 +161,7 @@ Schlagworte: Wortspiel
 
 **Für Anfänger**
 
-- **„Die Kunde von Jaakow“** (schema, שֵׁמַע): Nomen von „hören“, neben dem Verb: „als er das Gehörte hörte“. Die Septuaginta las wohl *schem*, „den *Namen* Jaakows“.
+- **„Die Kunde von Jaakow“** (schema, שֵׁמַע): Nomen von „hören“, neben dem Verb: „als er das Gehörte hörte“. Die Septuaginta las wohl *schem*, „den *Namen* Jaakows“ (τὸ ὄνομα Ἰακώβ).
 - **„Er umarmte ihn“** (wajechabbek lo, וַיְחַבֶּק לוֹ): Wörtlich „umarmte *zu* ihm“, mit *le-*.
 
 **Für Fortgeschrittene**
@@ -216,7 +216,7 @@ Schlagworte: Leitwort dienen · Frage
 **Für Fortgeschrittene**
 
 - **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13. Gesenius versteht „matt“ (§ 145n). Sarna denkt an fehlenden Glanz, nicht an schlechtes Sehen. Alter hält „glanzlos“ für geraten, da der Tanach das Wort sonst nie so gebraucht. **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.** Raschi zur Stelle erklärt sie als weich vom Weinen: Lea fürchtete, Esaw heiraten zu müssen.
-- **Übersetzungen:** „Schwach“ oder „matt“: Buber-Rosenzweig, die NJPS, die NIV, die REB, HALOT, ebenso die Septuaginta. „Zart“ oder „sanft“: Hirsch, Alter, Wenham, Hamilton, so schon die griechischen Übersetzer Aquila und Symmachus. „Schön“: Targum Onkelos, die NRSV und die NAB. Hamilton begründet „zart“ damit, dass *rach* nur selten „schwach“ heißt: Lea habe die Augen einer viel jüngeren Frau. Mathews bleibt beim Makel, weil der Satz die Schwestern einander gegenüberstellt.
+- **Übersetzungen:** „Schwach“ oder „matt“: Buber-Rosenzweig, die NJPS, die NIV, die REB, HALOT, ebenso die Septuaginta (ἀσθενεῖς). „Zart“ oder „sanft“: Hirsch, Alter, Wenham, Hamilton, so schon die griechischen Übersetzer Aquila und Symmachus (ἁπαλοί). „Schön“: Targum Onkelos, die NRSV und die NAB. Hamilton begründet „zart“ damit, dass *rach* nur selten „schwach“ heißt: Lea habe die Augen einer viel jüngeren Frau. Mathews bleibt beim Makel, weil der Satz die Schwestern einander gegenüberstellt.
 - **Die andere Stelle:** *Rakkot* steht nur zweimal im Tanach, so auch die Masora (Berlin, Ms. or. quart. 9). In Ijow (Hiob) 40,27 sind es „sanfte“ Worte. Das Wort selbst ist also kein Tadel.
 - **„Rachel *aber*“:** Der Name steht vor dem Verb. Das stellt die Schwestern einander gegenüber.
 
@@ -342,7 +342,7 @@ Schlagworte: Leitwort Betrug · Betonung
 **Für Profis**
 
 - **„Wir geben“ oder „ich gebe“?**
-  - *Lesarten:* Der hebräische Text (ונתנה) lässt „wir wollen geben“ oder „wird gegeben“ zu, Onkelos hat „wir“. „*Ich* werde geben“ (ואתן) haben der Samaritaner, die Septuaginta, die Peschitta und die Vulgata.
+  - *Lesarten:* Der hebräische Text (ונתנה) lässt „wir wollen geben“ oder „wird gegeben“ zu, Onkelos hat „wir“. „*Ich* werde geben“ (δώσω, ואתן) haben der Samaritaner, die Septuaginta, die Peschitta und die Vulgata.
   - *Wie kam es dazu?* Lawan spricht allein, und in Vers 28 gibt auch er allein. Die Einzahl passt dazu besser. Wahrscheinlich wurde das auffällige „wir“ geglättet.
   - *Urteil:* Wenham und Hamilton behalten den hebräischen Text. Für Wenham stützen die anderen Zeugen aber das tätige „geben“ gegen das passive „wird gegeben“. Mathews zeigt, was am „wir“ hängt: Lawan versteckt sich hinter der Gemeinschaft und macht seine eigene Schuld kleiner.
 
@@ -407,7 +407,7 @@ Schlagworte: Vergleich · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Gleichklang, keine Ableitung:** Lea greift nur „sehen“ auf. Vom „Sohn“ sagt sie nichts. Der Rest des Namens klingt höchstens an „mein Elend“ an (be-onji, בְּעָנְיִי). HALOT hört im ganzen Namen einen Ruf zur Begrüßung: „Seht, ein Sohn!“ Sicher ist das nicht. Josephus und die Peschitta haben am Ende ein *l* statt des *n*.
+- **Gleichklang, keine Ableitung:** Lea greift nur „sehen“ auf. Vom „Sohn“ sagt sie nichts. Der Rest des Namens klingt höchstens an „mein Elend“ an (be-onji, בְּעָנְיִי). HALOT hört im ganzen Namen einen Ruf zur Begrüßung: „Seht, ein Sohn!“ Sicher ist das nicht. Josephus (Ῥουβῆλος) und die Peschitta haben am Ende ein *l* statt des *n*.
 - **„Er hat *auf* mein Elend gesehen“:** „Sehen“ mit *be-* heißt „mit Anteilnahme ansehen“. So bittet auch Channa in 1 Samuel 1,11.
 - **„Jetzt wird er mich lieben“** (jeehawani, יֶאֱהָבַנִי): Der Name redet von Gott, Leas Hoffnung gilt dem Mann.
 

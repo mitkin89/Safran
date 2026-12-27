@@ -94,7 +94,7 @@ Schlagworte: Masora
 **Für Profis**
 
 - **„Zu großer Rettung“ oder „viele Gerettete“?**
-  - *Lesarten:* „*Zu* einer großen Rettung“ (לפליטה) steht im hebräischen Text. Beim Samaritaner fehlt der Buchstabe Lamed (פליטה). Dann heißt es: „euch *eine große Schar von Geretteten* am Leben zu erhalten“. Ähnlich übersetzt die Septuaginta.
+  - *Lesarten:* „*Zu* einer großen Rettung“ (לפליטה) steht im hebräischen Text. Beim Samaritaner fehlt der Buchstabe Lamed (פליטה). Dann heißt es: „euch *eine große Schar von Geretteten* am Leben zu erhalten“. Ähnlich übersetzt die Septuaginta (κατάλειψιν μεγάλην).
   - *Wie kam es dazu?* Es geht um einen einzigen Buchstaben. Ohne ihn liest sich der Satz glatter, denn „am Leben erhalten“ bekommt dann ein klares Objekt.
   - *Urteil:* Ein Urteil über den Buchstaben fällen Wenham und Hamilton nicht. Beide übersetzen aber „viele Überlebende“. Luzzatto versteht auch den hebräischen Text so: „Peleta“ meine Menschen, nicht die Rettung.
 
@@ -251,7 +251,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **Wer befiehlt wem?**
-  - *Lesarten:* „Und du, *dir ist befohlen*“ (צויתה) steht im hebräischen Text. „*Ich habe* befohlen“ (צויתי) hat der Samaritaner. „Du aber *befiehl ihnen*“ sagen die Septuaginta und die Vulgata. Die Peschitta deutet „du bist bevollmächtigt“ und ergänzt „sage deinen Brüdern“.
+  - *Lesarten:* „Und du, *dir ist befohlen*“ (צויתה) steht im hebräischen Text. „*Ich habe* befohlen“ (צויתי) hat der Samaritaner. „Du aber *befiehl*“ (σὺ δὲ ἔντειλαι) sagen die Septuaginta und ähnlich die Vulgata. Die Peschitta deutet „du bist bevollmächtigt“ und ergänzt „sage deinen Brüdern“.
   - *Wie kam es dazu?* Der Satz springt von „du“ zu „ihr“. Das störte schon früh, und jeder Zeuge löst es anders.
   - *Urteil:* Alter und E. A. Speiser neigen zur Septuaginta, weil der hebräische Satz sonst schlecht weitergeht. Hamilton und D. B. Redford behalten den hebräischen Text. Man müsse nur „zu sagen“ mitdenken: „Dir ist befohlen, ihnen zu sagen: Tut dies!“
 
@@ -294,7 +294,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Silber oder Gold für Binjamin?**
-  - *Lesarten:* „Dreihundert *Silber*“ steht im hebräischen Text und beim Samaritaner. Die Septuaginta gibt ihm „dreihundert *Goldstücke*“.
+  - *Lesarten:* „Dreihundert *Silber*“ steht im hebräischen Text und beim Samaritaner. Die Septuaginta gibt ihm „dreihundert *Goldstücke*“ (τριακοσίους χρυσοῦς).
   - *Wie kam es dazu?* Im Hebräischen sehen sich „Silber“ (כסף) und „Gold“ (זהב) nicht ähnlich. Ein Lesefehler ist das also nicht.
   - *Urteil:* J. A. L. Lee (bei Hamilton) vermutet Absicht: Der Übersetzer wollte das Geschenk vielleicht noch wertvoller machen. **Mit „Silber“ erinnert der Satz an das Silber, für das Josef verkauft wurde (37,28). Bei „Gold“ geht das verloren.**
 
@@ -376,7 +376,7 @@ Schlagworte: Wortspiel
 
 - **„Ich will gehen und ihn sehen“** (elecha we-er'ennu, אֵלְכָה וְאֶרְאֶנּוּ): Die Wunschform der ersten Person drückt den Entschluss aus (Joüon S. 346, Waltke S. 573).
 - **„Josef, *mein Sohn*, lebt noch“:** Die Söhne hatten in Vers 26 auch von Macht über Ägypten gesprochen. Jaakow nimmt nur das eine auf und setzt „mein Sohn“ dazu.
-- **Übersetzungen:** „*Genug*“, mehr braucht er nicht: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Zuviel*“, er fasst es kaum: Hirsch. „*Ich bin überzeugt*“: NIV. „*Groß* ist mir die Freude“: Targum Onkelos. Ähnlich Septuaginta und Peschitta: „Groß ist das für mich.“
+- **Übersetzungen:** „*Genug*“, mehr braucht er nicht: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Zuviel*“, er fasst es kaum: Hirsch. „*Ich bin überzeugt*“: NIV. „*Groß* ist mir die Freude“: Targum Onkelos. Ähnlich Septuaginta und Peschitta: „Groß ist das für mich.“ (μέγα μοί ἐστιν)
 - **Der Name wechselt:** In Vers 27 lebte „Jaakow“ auf, hier spricht „Jisrael“.
 
 Schlagworte: Namen

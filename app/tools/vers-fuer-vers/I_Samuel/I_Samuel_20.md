@@ -55,9 +55,9 @@ David hat einen Plan. Ein leerer Platz am Tisch soll Schaul zum Reden bringen.
 - *Wurde David nach allem noch bei Tisch erwartet?* Schaul hatte ihn eben erst töten wollen.
   - Jonatan hatte ihn zurückgebracht: So Radak (bei Bazak). David saß wieder täglich am Tisch des Königs. Bazak hält das für gezwungen, denn davon steht nichts da.
   - Es ist sein fester Platz an Feiertagen: So versteht Daʿat Mikra die doppelte Verbform *jaschow eschew* (יָשֹׁב־אֵשֵׁב), „sitzen, ja sitzen würde ich“. Eine andere Deutung dort lautet: Es ist meine Pflicht.
-  - Das Gegenteil: In der Septuaginta sagt David, er werde sich *nicht* zu Tisch setzen.
+  - Das Gegenteil: In der Septuaginta sagt David, er werde sich *nicht* zu Tisch setzen (οὐ καθήσομαι).
 - *Warum bittet er um Erlaubnis?* „Lass mich gehen“, *we-schillachtani* (וְשִׁלַּחְתַּנִי). David betrachtet sich als jemanden, der Jonatan untersteht (Daʿat Mikra).
-- *Bis zu welchem Tag?* Bis zum Abend des dritten Tages (Targum, bei Daʿat Mikra). Mitgezählt wird der Tag, an dem sie sprechen. Es sind also dieser Tag, der Neumond und der Tag danach. In der Septuaginta steht nur „bis zum Abend“.
+- *Bis zu welchem Tag?* Bis zum Abend des dritten Tages (Targum, bei Daʿat Mikra). Mitgezählt wird der Tag, an dem sie sprechen. Es sind also dieser Tag, der Neumond und der Tag danach. In der Septuaginta steht nur „bis zum Abend“ (ἕως δείλης).
   - Zur Grammatik: „Abend“, *erew*, ist männlich, „die dritte“, *ha-schlischit* (הַשְּׁלִשִׁית), aber weiblich. Entweder ist „Abend“ hier ausnahmsweise weiblich. Oder man denkt das weibliche Wort „Zeit“ mit, *et* (עֵת): So Radak (beides bei Daʿat Mikra).
 
 **6 „Wenn dein Vater mich vermisst, sag: ‚David hat mich dringend gebeten, schnell nach Betlehem laufen zu dürfen, in seine Stadt. Dort ist das jährliche Opfer für die ganze Familie.‘“**
@@ -97,7 +97,7 @@ Was jetzt kommt, darf niemand hören.
 
 **12 Jonatan sagt: „Der Ewige, der Gott Israels! Morgen oder übermorgen um diese Zeit forsche ich meinen Vater aus. Steht es gut für David, würde ich dann nicht zu dir schicken und es dir sagen?“**
 Jonatan bricht in einen Schwur aus. Ab hier sind seine Sätze schwer zu übersetzen. In V. 14–15 brechen sie sogar ab. Daʿat Mikra erklärt das mit seiner Aufregung: Er stammelt fast.
-- *Wo ist der Schwur?* Der hebräische Satz beginnt nur mit dem Namen Gottes, ohne Verb. Als Eid verstehen das schon Raschi und Radak. Ähnlich rufen die Stämme jenseits des Jordan Gott an (Jos 22,22; Daʿat Mikra). In der Peschitta, der alten syrischen Übersetzung, heißt es: „Der Ewige sei Zeuge“, in der Septuaginta: „Der Ewige weiß.“ Alter übersetzt nach der Peschitta.
+- *Wo ist der Schwur?* Der hebräische Satz beginnt nur mit dem Namen Gottes, ohne Verb. Als Eid verstehen das schon Raschi und Radak. Ähnlich rufen die Stämme jenseits des Jordan Gott an (Jos 22,22; Daʿat Mikra). In der Peschitta, der alten syrischen Übersetzung, heißt es: „Der Ewige sei Zeuge“, in der Septuaginta: „Der Ewige weiß (οἶδεν).“ Alter übersetzt nach der Peschitta.
 - *Was heißt „morgen der dritte“?* Im Hebräischen steht nur *machar ha-schlischit* (מָחָר הַשְּׁלִשִׁית). Gemeint ist: morgen und auch noch am Tag danach (Daʿat Mikra). David hatte vom „dritten Abend“ gesprochen (V. 5).
 
 **13 „So tue der Ewige Jonatan an und noch mehr: Gefällt es meinem Vater, Böses über dich zu bringen, dann sage ich es dir und schicke dich fort, und du gehst in Frieden. Und der Ewige sei mit dir, wie er mit meinem Vater war.“**
@@ -111,7 +111,7 @@ Im letzten Satz gibt der Kronprinz seinen Thron weg.
 Eben hat Jonatan David geholfen. Jetzt bittet er selbst um Schutz.
 - *Wovor hat Jonatan Angst?* Wer damals einen Thron übernahm, brachte oft die ganze Familie des Vorgängers um. So tat es Awimelech (Ri 9,5), so taten es später mehrere Könige im Nordreich (1 Kön 15,29; 1 Kön 16,11; 2 Kön 10,6–7; Bazak, Daʿat Mikra). Jonatan weiß, dass David König wird. Er bittet für seine Kinder.
 - *Wer sind „die Feinde Davids“?* Vor allem Schaul, sein eigener Vater, der David „Feind“, *ojew* (אֹיֵב), geworden war (18,29). Jonatan spricht den Namen nicht aus (Daʿat Mikra).
-- *Warum ist der Text so holprig?* Fünfmal steht in diesen beiden Versen *we-lo* (וְלֹא), „und nicht“. Bazak hört darin Jonatans Sorge, Daʿat Mikra Bitte und Erregung zugleich. Die Septuaginta hat in V. 14 keine Verneinung: „Und wenn ich noch lebe, erweise mir Güte.“ Nach Daʿat Mikra verstand der Übersetzer das Wort als „und wenn doch“, das im Hebräischen fast gleich klingt. Auch Alter übersetzt so: „Ach, dass du doch …“
+- *Warum ist der Text so holprig?* Fünfmal steht in diesen beiden Versen *we-lo* (וְלֹא), „und nicht“. Bazak hört darin Jonatans Sorge, Daʿat Mikra Bitte und Erregung zugleich. Die Septuaginta hat in V. 14 keine Verneinung: „Und wenn ich noch lebe (ἔτι μου ζῶντος), erweise mir Güte.“ Nach Daʿat Mikra verstand der Übersetzer das Wort als „und wenn doch“, das im Hebräischen fast gleich klingt. Auch Alter übersetzt so: „Ach, dass du doch …“
 - *Was bedeutet der Satz „damit ich nicht sterbe“?* Jonatan rechnet damit, Davids Königtum zu erleben (vgl. 23,17). Daʿat Mikra sieht in „solange ich noch lebe“, *im odenni chai* (אִם־עוֹדֶנִּי חָי), eine Ahnung, von der er selbst nichts weiß: Er wird es nicht erleben (31,2).
 - *Hat David das Versprechen gehalten?* Ja. Als König fragt er, ob noch jemand vom Haus Schauls da ist, damit er ihm „Gottes Treue“ erweisen kann, *chessed Elohim* (חֶסֶד אֱלֹהִים, 2 Sam 9,3). Jonatans Sohn Mefiboschet isst von da an am Königstisch. Auch später verschont David ihn wegen dieses Schwurs (2 Sam 21,7). Jonatans Familie blieb über viele Generationen bestehen (1 Chr 8,34–40; Olam ha-Tanach), nach Daʿat Mikra bis in die Zeit der Rückkehr aus dem babylonischen Exil. Unter den Königen des alten Orients stehe David damit einzig da, meint Daʿat Mikra. Ganz ohne Schatten bleibt es nicht: Als der Diener Ziwa Mefiboschet verleumdet, lässt David die Felder zwischen beiden teilen (2 Sam 16,3–4; 2 Sam 19,30).
 
@@ -127,14 +127,14 @@ Aus der Freundschaft zweier Männer wird ein Bund zweier Familien.
   - Der erste ist ein Bund der Freundschaft (18,3). Von Schauls Eifersucht wissen die beiden noch nichts.
   - Der zweite, unserer, gilt den beiden Häusern und hat mit der Königsfrage zu tun. Noch hofft Jonatan, David und den Vater zu versöhnen.
   - Der dritte wird „vor dem Ewigen“ in der Wüste geschlossen (23,16–18). Da sagt Jonatan offen: Du wirst König, und ich werde der Zweite nach dir.
-- *Was steht in der Septuaginta?* Statt vom Bund redet sie vom *Namen* Jonatans: Es geht darum, ob er vom Haus Davids „weggenommen“ wird. Auch das ist die Sorge, dass Jonatans Familie verschwindet.
+- *Was steht in der Septuaginta?* Statt vom Bund redet sie vom *Namen* (τὸ ὄνομα) Jonatans: Es geht darum, ob er vom Haus Davids „weggenommen“ (ἐξαρθῆναι) wird. Auch das ist die Sorge, dass Jonatans Familie verschwindet.
 
 **17 Und Jonatan lässt David noch einmal schwören bei seiner Liebe zu ihm. Denn er liebte ihn wie sich selbst.**
 Nach all den Sorgen um die Zukunft steht hier der einfachste Grund: Er liebte ihn.
 - *War es Liebe oder Berechnung?* Die Mischna nennt die beiden als Beispiel für eine Liebe, „die von nichts abhängt“ und darum nie endet (Avot 5,16). Bazak stimmt zu, hält das aber nicht für das ganze Bild. Zwei Seiten stehen nebeneinander. Der *Bund* (V. 14–16) kommt auch aus Vorsicht und Sorge. Der *Eid* (V. 17) kommt allein aus Liebe.
 - *Wer liebt hier wen?* Der Vers spricht nur von Jonatan. Dreimal steht darin das Wort „lieben“: *be-ahawato* (בְּאַהֲבָתוֹ), *ahawat* (אַהֲבַת) und *ahewo* (אֲהֵבוֹ).
 - *Warum sagt David dazu nichts?* Von V. 12 bis V. 23 redet nur Jonatan. Daʿat Mikra vermutet mit Segal, dass David schwieg, weil er feinfühlig war. Er wollte auf Worte nicht eingehen, nach denen er und nicht Jonatan der nächste König wird.
-- *Wer schwört?* Nach dem hebräischen Text lässt Jonatan *David* schwören, *le-haschbia et Dawid* (לְהַשְׁבִּיעַ אֶת־דָּוִד). In der Septuaginta schwört Jonatan selbst David etwas zu.
+- *Wer schwört?* Nach dem hebräischen Text lässt Jonatan *David* schwören, *le-haschbia et Dawid* (לְהַשְׁבִּיעַ אֶת־דָּוִד). In der Septuaginta schwört (ὀμόσαι) Jonatan selbst David etwas zu.
 
 **18 Jonatan sagt zu ihm: „Morgen ist Neumond. Man wird dich vermissen, denn dein Platz wird leer sein.“**
 Jonatan kommt von der fernen Zukunft zur Gegenwart zurück und macht aus Davids Vorschlag einen genauen Plan (Daʿat Mikra).
@@ -151,7 +151,7 @@ Der Treffpunkt ist ein Platz, den beide kennen.
   - Ein Wegzeichen: So das Targum und Raschi (bei Daʿat Mikra). Bazak und Daʿat Mikra vergleichen die Meilensteine an den Straßen der Römer.
   - Ein sprechender Name: Man kann ein altes Verb für „weggehen“ heraushören. Olam ha-Tanach findet das passend: Genau hier wird David hören, dass er gehen muss.
   - Ein Ortsname: M. Zer-Kavod (bei Daʿat Mikra) denkt an den Ort Azal, *azal* (אָצַל), den Secharja erwähnt (Sach 14,5). Er sucht ihn zwischen Jerusalem und Gewa in Binjamin.
-  - „Jener dort“: Mit vertauschten Buchstaben hieße es „neben jenem Stein“ (bei Daʿat Mikra und Olam ha-Tanach). Die Septuaginta hat „neben jenem Ergab“. Das griechische Wort *ergab* gibt offenbar ein hebräisches wieder, das Alter in V. 41 mit „Erdhügel“ übersetzt.
+  - „Jener dort“: Mit vertauschten Buchstaben hieße es „neben jenem Stein“ (bei Daʿat Mikra und Olam ha-Tanach). Die Septuaginta hat „neben jenem Ergab“ (παρὰ τὸ εργαβ ἐκεῖνο). Das griechische Wort *ergab* gibt offenbar ein hebräisches wieder, das Alter in V. 41 mit „Erdhügel“ übersetzt.
 
 **20 „Ich aber schieße drei Pfeile seitlich davon ab, als zielte ich auf eine Scheibe.“**
 Wer zufällig zusieht, soll nur einen Schützen beim Üben sehen.
@@ -173,7 +173,7 @@ Zwei kleine Wörter entscheiden über Davids Leben: „hierher“, *wa-henna* (�
 
 **23 „Und die Sache, über die wir geredet haben, ich und du: Der Ewige ist zwischen mir und dir für immer.“**
 Das Zeichen gilt für einen Morgen, der Bund für alle Zeit. Gemeint ist das Versprechen aus V. 14–16 (Daʿat Mikra).
-- *Was heißt „zwischen mir und dir“?* Gott ist Zeuge und Richter darüber, ob beide ihr Wort halten. So redeten schon Lawan und Jaakow beim Abschied: „ein Zeuge zwischen mir und dir“, *le-ed beni u-wenecha* (לְעֵד בֵּינִי וּבֵינֶךָ, Gen 31,44; Daʿat Mikra). In der Septuaginta steht das Wort „Zeuge“ auch hier.
+- *Was heißt „zwischen mir und dir“?* Gott ist Zeuge und Richter darüber, ob beide ihr Wort halten. So redeten schon Lawan und Jaakow beim Abschied: „ein Zeuge zwischen mir und dir“, *le-ed beni u-wenecha* (לְעֵד בֵּינִי וּבֵינֶךָ, Gen 31,44; Daʿat Mikra). In der Septuaginta steht das Wort „Zeuge“ (μάρτυς) auch hier.
 - *Ein versteckter Doppelsinn:* Daʿat Mikra hört das Wort „Zeuge“, *ed* (עֵד), in „für immer“ mit: *ad olam* (עַד־עוֹלָם). Beide schreibt man mit denselben Buchstaben.
 
 **24 David versteckt sich auf dem Feld. Es wird Neumond, und der König setzt sich zu Tisch, um zu essen.**
@@ -189,20 +189,20 @@ An diesem Tisch hat jeder seinen festen Platz. Darum sieht man sofort, wer fehlt
   - Aus Angst: So Radak (bei Daʿat Mikra und Bazak). Wenn der Vater zornig würde, wollte er nicht in Reichweite sitzen.
   - Um den Vater zu beobachten: So Olam ha-Tanach. Von gegenüber konnte er in Schauls Gesicht lesen, wenn die Rede auf David kam.
   - Um Awner zu ehren: Diese Deutung führt Daʿat Mikra ebenfalls an. Jonatan überließ ihm den Platz neben dem König.
-  - Er kam zuerst herein: So Alter. Er liest ein ähnliches Verb, „er ging voran“. Auch in der Septuaginta steht hier „zuvorkommen“ statt „aufstehen“.
+  - Er kam zuerst herein: So Alter. Er liest ein ähnliches Verb, „er ging voran“. Auch in der Septuaginta steht hier „zuvorkommen“ (προέφθασεν) statt „aufstehen“.
 
 **26 An diesem Tag sagt Schaul nichts. Er denkt: Es ist ein Zufall. Er ist nicht rein, sicher ist er nicht rein.**
 Schaul sucht eine harmlose Erklärung, und noch findet er eine.
 - *Was hat Reinheit mit dem Essen zu tun?* Am Neumond aß man Fleisch von Opfern. Das durfte nur, wer rein war (Daʿat Mikra, Alter, Olam ha-Tanach). Unrein wurde man schon durch alltägliche Vorgänge des Körpers. Dann musste man sich waschen und bis zum Abend warten. Am nächsten Tag galt der Grund also nicht mehr. Nach einer anderen Ansicht gab es gewöhnliches Fleisch, und Schaul achtete selbst dabei auf Reinheit (Midrasch, bei Daʿat Mikra). *Mikre* (מִקְרֶה), „Zufall“, erinnert an das Gesetz über den „nächtlichen Vorfall“, *mikre lajla* (מִקְּרֵה־לָיְלָה, Dtn 23,11; Bazak, Daʿat Mikra).
   - Woran dachte Schaul? Ralbag meint: vielleicht an ehelichen Verkehr. Danach war man bis zum Abend unrein (Lev 15,16–18). „Er ist nicht rein“ heiße dann: David hält sich darin nicht zurück. Seine Natur neigte dazu, sagt Ralbag.
 - *Warum sagt er es so umständlich?* „Nicht rein“, *bilti tahor* (בִּלְתִּי טָהוֹר), statt einfach „unrein“. Der Talmud lernt aus dem Vers, dass man auch über Unangenehmes mit sauberen Worten spricht (Pessachim 3a, bei Daʿat Mikra).
-- *Warum zweimal?* „Nicht rein ist er, denn er ist nicht rein.“ Der Satz dreht sich im Kreis. Raschi (bei Daʿat Mikra) hört im zweiten Teil die Begründung: Weil David unrein ist, bleibt er weg, um das Mahl nicht zu verunreinigen. Abarbanel (bei Daʿat Mikra) liest den zweiten Teil als Bosheit: So einer ist David eben, er achtet nicht auf Reinheit. In der Septuaginta ist es ein zweiter Gedanke: „denn er hat sich nicht gereinigt“.
+- *Warum zweimal?* „Nicht rein ist er, denn er ist nicht rein.“ Der Satz dreht sich im Kreis. Raschi (bei Daʿat Mikra) hört im zweiten Teil die Begründung: Weil David unrein ist, bleibt er weg, um das Mahl nicht zu verunreinigen. Abarbanel (bei Daʿat Mikra) liest den zweiten Teil als Bosheit: So einer ist David eben, er achtet nicht auf Reinheit. In der Septuaginta ist es ein zweiter Gedanke: „denn er hat sich nicht gereinigt“ (ὅτι οὐ κεκαθάρισται).
 
 **27 Am Tag darauf, dem zweiten Tag des Neumonds, ist Davids Platz wieder leer. Schaul sagt zu seinem Sohn Jonatan: „Warum ist der Sohn Jischais nicht zu Tisch gekommen, weder gestern noch heute?“**
 Jetzt reicht die harmlose Erklärung nicht mehr.
 - *Was für ein „zweiter“ Tag?*
   - Der zweite Tag des Festes: So Jeschaja di Trani, dem Daʿat Mikra und Bazak folgen, ebenso Olam ha-Tanach. Der Neumond wurde manchmal zwei Tage gefeiert (siehe zu V. 5). An einem gewöhnlichen Tag hätte es kein Festmahl gegeben.
-  - Der zweite Tag des Monats: So Raschi und Radak (bei Bazak und Daʿat Mikra), ebenso die Septuaginta.
+  - Der zweite Tag des Monats (τοῦ μηνὸς τῇ ἡμέρᾳ τῇ δευτέρᾳ): So Raschi und Radak (bei Bazak und Daʿat Mikra), ebenso die Septuaginta.
 - *Was hört man an den Namen?* Schaul sagt nicht „David“, sondern „der Sohn Jischais“, *wen Jischai* (בֶן־יִשַׁי). Das ist abfällig (Daʿat Mikra, Bazak, Alter). So wird er auch in 22,7–8 reden und Nawal in 25,10. Nach Goliats Tod hatte Schaul noch gefragt, wessen Sohn David sei (17,58). Jetzt weiß er es, und der Name des Vaters ist zum Schimpfwort geworden (Alter). Jonatan antwortet mit „David“, *Dawid* (דָּוִד).
 - *Warum steht „zu seinem Sohn“ da?* Das weiß doch jeder. Das Wort *beno* (בְּנוֹ) bildet einen Gegensatz zum „Sohn Jischais“ (Daʿat Mikra). Schaul will Jonatan auf seiner Seite haben (Olam ha-Tanach).
 
@@ -212,7 +212,7 @@ Jonatan hält sich an die Abmachung. Aber er schmückt sie aus, und das macht al
   - Er will entschuldigen: So Alter. David *musste* gehen, die Familie verlangte es. Für Schaul klingt es anders: Davids Sippe ist ihm wichtiger als der König. Vielleicht sammelt er dort schon Anhänger.
   - Welcher Bruder? Wohl Eliaw, der älteste. Der Vater war alt (17,12), da hatte der älteste Bruder in der Familie das Sagen (Daʿat Mikra).
   - „Mein Bruder“ ist Jonatan: So eine Möglichkeit bei Bazak. Dann hätte David den Freund „mein Bruder“, *achi* (אָחִי), genannt.
-  - Ein Stocken: Wörtlich steht da: „und er hat mir befohlen, mein Bruder“, *we-hu ziwwa li achi* (וְהוּא צִוָּה־לִי אָחִי). Vielleicht stammelt Jonatan aus Angst (Daʿat Mikra). In der Septuaginta und in 4Q52, einer sehr alten Handschrift aus Qumran, sind es mehrere Brüder.
+  - Ein Stocken: Wörtlich steht da: „und er hat mir befohlen, mein Bruder“, *we-hu ziwwa li achi* (וְהוּא צִוָּה־לִי אָחִי). Vielleicht stammelt Jonatan aus Angst (Daʿat Mikra). In der Septuaginta und in 4Q52, einer sehr alten Handschrift aus Qumran, sind es mehrere Brüder (οἱ ἀδελφοί μου).
 - *Welches Wort verrät ihn?* David hatte vorgeschlagen, vom „Laufen“ zu reden, *laruz* (לָרוּץ, V. 6). Jonatan sagt „entkommen“, *immaleta* (אִמָּלְטָה). Genau dieses Wort steht in Kap. 19 fünfmal für Davids Flucht (19,10.11.12.17.18). Es ist ihm wohl herausgerutscht (Alter, Daʿat Mikra). Schaul hört heraus: David will ihm entfliehen (Daʿat Mikra).
 - *Woran erinnert die Szene?* An Michal. Beide Kinder Schauls retten David und müssen sich dafür vor dem Vater rechtfertigen (19,17). Michal behauptet, David habe sie bedroht. Jonatan nimmt es auf sich: Ich habe ihn gehen lassen (Olam ha-Tanach).
 - *Ein Wortspiel mit Schauls Namen:* „Jonatan antwortete *Schaul* (שָׁאוּל): Erbeten, ja erbeten, *nischol nischal* (נִשְׁאֹל נִשְׁאַל), hat sich David …“ Der Name Schaul bedeutet „der Erbetene“. Olam ha-Tanach sieht darin Ironie: Schaul kann David nicht fassen, weil Jonatan eine *Bitte* Davids erfüllt hat.
@@ -224,10 +224,10 @@ Schaul wird zornig, *wa-jichar af* (וַיִּחַר־אַף). Das war das Zeich
   - Von „Zucht“ statt von „Aufruhr“: So Alter und Ralbag. Meist leitet man *mardut* von „rebellieren“ ab, *marad*. Der Form nach passt aber besser *rada*, „streng leiten“, „herrschen“. Die Rabbinen nennen *mardut* auch die Schläge, mit denen ein Gericht Gehorsam erzwingt. Dann hieße es: Sohn einer Frau, die sich gegen jede Zucht sperrt.
   - Was Ralbag daraus macht: Entweder hat die Mutter ihn nicht streng genug erzogen. Oder es geht um das Herrschen: Schaul wirft ihm vor, nicht zum König zu taugen, denn er wählt gerade den, der ihm den Thron nimmt. Das zweite hält Ralbag für richtiger.
   - Es trifft Jonatan: So eine zweite Deutung bei Daʿat Mikra, ähnlich Bazak. „Sohn von …“ kann auch „ein Mensch, der so ist“ bedeuten. Jonatan wäre dann ein verdrehter, aufsässiger Sohn, wie der in Dtn 21,18.
-  - „Sohn davongelaufener Mädchen“: So die Septuaginta. In 4Q52 steht ebenfalls „Mädchen“ statt „verkehrt“. Im Hebräischen unterscheidet beides vor allem ein einziger Buchstabe.
-  - Eine alte Erzählung über die Mutter: Raschi (bei Daʿat Mikra) bringt sie. Als sich die Männer Binjamins unter den tanzenden Mädchen von Schilo Frauen holten (Ri 21,21–23), war Schaul zu schüchtern. Da lief eines der Mädchen von sich aus ihm nach. Daʿat Mikra sieht darin eine Nähe zur griechischen Lesart „Mädchen“.
+  - „Sohn davongelaufener Mädchen“ (υἱὲ κορασίων αὐτομολούντων): So die Septuaginta. In 4Q52 steht ebenfalls „Mädchen“ statt „verkehrt“. Im Hebräischen unterscheidet beides vor allem ein einziger Buchstabe.
+  - Eine alte Erzählung über die Mutter: Raschi (bei Daʿat Mikra) bringt sie. Als sich die Männer Binjamins unter den tanzenden Mädchen von Schilo Frauen holten (Ri 21,21–23), war Schaul zu schüchtern. Da lief eines der Mädchen von sich aus ihm nach. Daʿat Mikra sieht darin eine Nähe zur griechischen Lesart „Mädchen“ (κορασίων).
 - *Was hat die Mutter damit zu tun?* Verbündet sich ein Sohn mit den Feinden seines Vaters, dann reden die Leute schlecht über ihn und auch über die Frau, die ihn geboren hat (Daʿat Mikra). Die Wendung *erwat immecha* (עֶרְוַת אִמֶּךָ), „die Blöße deiner Mutter“, ist grob. Olam ha-Tanach schließt daraus: Schaul hat sich nicht mehr in der Gewalt. Das Wort *erwa*, „Blöße“, meint die Geschlechtsteile. Alter hält den Satz darum für sehr verletzend, auch wenn das Wort selbst nicht unanständig ist.
-- *Hat Schaul in der Sache recht?* Ja: „Du hast ihn erwählt“, *wocher atta* (בֹחֵר אַתָּה). Jonatan hat sich wirklich für David entschieden, und Schaul hat es längst gemerkt. In der Septuaginta heißt es: „Du bist sein Teilhaber.“
+- *Hat Schaul in der Sache recht?* Ja: „Du hast ihn erwählt“, *wocher atta* (בֹחֵר אַתָּה). Jonatan hat sich wirklich für David entschieden, und Schaul hat es längst gemerkt. In der Septuaginta heißt es: „Du bist sein Teilhaber (μέτοχος).“
 
 **31 „Denn solange der Sohn Jischais auf der Erde lebt, hast weder du Bestand noch dein Königtum. Und jetzt schick hin und hol ihn mir, denn er ist ein Kind des Todes!“**
 Jetzt spricht Schaul offen aus, worum es ihm geht: um den Thron, und zwar um den Thron Jonatans.
@@ -243,7 +243,7 @@ Es sind im Hebräischen nur vier Wörter: *lama jumat me asa* (לָמָּה יו
 **33 Da schleudert Schaul den Speer gegen ihn, um ihn zu treffen. Nun weiß Jonatan, dass sein Vater beschlossen hat, David zu töten.**
 Mit dem Speer war Schaul schon auf David losgegangen (18,11; 19,10). Jetzt richtet er ihn gegen den eigenen Sohn.
 - *Wollte Schaul seinen Sohn töten?*
-  - Nein, er drohte nur: So Daʿat Mikra. Er hob den Speer, als wollte er zustoßen. Auch die Septuaginta, das Targum und die Peschitta übersetzen „er hob“ statt „er warf“. Die Septuaginta fügt aber hinzu: „um ihn zu töten“. Bei Josephus fallen ihm die Freunde in den Arm (bei Daʿat Mikra).
+  - Nein, er drohte nur: So Daʿat Mikra. Er hob den Speer, als wollte er zustoßen. Auch die Septuaginta, das Targum und die Peschitta übersetzen „er hob“ (ἐπῆρεν) statt „er warf“. Die Septuaginta fügt aber hinzu: „um ihn zu töten“ (τοῦ θανατῶσαι αὐτόν). Bei Josephus fallen ihm die Freunde in den Arm (bei Daʿat Mikra).
   - Ja, in blinder Wut: So Alter. Eben noch sorgt Schaul sich um Jonatans Thron, und im nächsten Augenblick greift er den Erben an. In seinem Wahn zerstört er selbst, was er retten will.
 - *Was hat Jonatan begriffen?* Seine Erklärung vom Anfang trägt nicht mehr. Dies war kein Anfall, der vorübergeht. Schaul hat klar gesagt, was er will und warum. Zu versöhnen gibt es hier nichts mehr (Olam ha-Tanach).
 
@@ -253,7 +253,7 @@ Zum ersten Mal ist auch Jonatan zornig. Auf den Zorn des Vaters folgt der Zorn d
   - Jonatan: So Radak und Ralbag, ebenso Daʿat Mikra und Alter. Dann hat er zwei Gründe, die Sorge um David und die eigene Kränkung. Olam ha-Tanach nennt als zweiten Grund den Bruch mit dem Vater. Ralbag bemerkt, dass David zuerst genannt wird. Er war ihm wichtiger.
   - David: Das hält Bazak ebenfalls für möglich. Jonatan schmerzt, dass der Freund vor allen beleidigt wurde.
   - Jonatan, aber er grämt sich nur um David: So S. D. Luzzatto (bei Daʿat Mikra). Schaul hat den eigenen Sohn vor den Gästen beschämt. Daran erkennt Jonatan, wie groß der Hass auf David ist.
-- *Was erzählt der griechische Text?* Dort „springt“ Jonatan vom Tisch auf, und auch die Qumran-Rolle 4Q52 hat ein heftigeres Verb als „aufstehen“. Am Ende heißt es im Griechischen: „weil sein Vater es gegen ihn beschlossen hatte“. Von einer Beleidigung ist dort keine Rede.
+- *Was erzählt der griechische Text?* Dort „springt“ (ἀνεπήδησεν) Jonatan vom Tisch auf, und auch die Qumran-Rolle 4Q52 hat ein heftigeres Verb als „aufstehen“. Am Ende heißt es im Griechischen: „weil sein Vater es gegen ihn beschlossen hatte“ (συνετέλεσεν). Von einer Beleidigung ist dort keine Rede.
 - *Wer steht sonst „in glühendem Zorn“ auf und geht?* Mosche, als er den Pharao zum letzten Mal warnt, *ba-chori af* (בָּחֳרִי־אָף, Ex 11,8). Er geht ohne Abschied und ohne Erlaubnis (Daʿat Mikra). Der leere Platz Davids hatte den Streit ausgelöst. Nun ist auch Jonatans Platz leer.
 
 **35 Am Morgen geht Jonatan hinaus aufs Feld, wie mit David verabredet. Ein kleiner Junge ist bei ihm.**
@@ -291,11 +291,11 @@ Bisher haben die beiden geplant und geschworen. Jetzt fehlen ihnen die Worte.
   - Er weinte mehr: So Radak, Ralbag, Daʿat Mikra und Alter. Ralbag nennt als Grund seine Angst vor Schaul. Bazak überlegt, ob ihm auch Jonatans Zwiespalt wehtat.
   - Er fasste sich: So eine andere Deutung bei Daʿat Mikra. David wurde Herr über seinen Schmerz.
 - *Liebt David seinen Freund auch?* Bisher hieß es immer nur, dass Jonatan David liebt (18,1.3; 20,17). Hier sieht man zum ersten Mal, was der Freund David bedeutet.
-- *Wo kam David heraus?* *Me-ezel ha-negew* (מֵאֵצֶל הַנֶּגֶב), „von der Südseite“, nämlich des Steins (Targum, bei Daʿat Mikra). Daʿat Mikra erwägt eine Andeutung: Nach Süden führt nun auch Davids Weg als Flüchtling. In der Septuaginta steht statt „Süden“ wieder „Ergab“ wie in V. 19. Danach übersetzt Alter: vom Erdhügel.
+- *Wo kam David heraus?* *Me-ezel ha-negew* (מֵאֵצֶל הַנֶּגֶב), „von der Südseite“, nämlich des Steins (Targum, bei Daʿat Mikra). Daʿat Mikra erwägt eine Andeutung: Nach Süden führt nun auch Davids Weg als Flüchtling. In der Septuaginta steht statt „Süden“ wieder „Ergab“ (εργαβ) wie in V. 19. Danach übersetzt Alter: vom Erdhügel.
 
 **42 Jonatan sagt zu David: „Geh in Frieden! Was wir beide im Namen des Ewigen geschworen haben, gilt: Der Ewige sei zwischen mir und dir und zwischen meinen und deinen Nachkommen für immer.“**
 „Geh in Frieden“, *lech le-schalom* (לֵךְ לְשָׁלוֹם), sagt Jonatan zu einem Mann, der nirgends mehr Frieden hat. Was bleibt, ist der Schwur.
-- *Was meint „der Ewige zwischen mir und dir“?* Gott ist Zeuge des Eides (Targum und Raschi, bei Daʿat Mikra). In der Septuaginta steht das Wort „Zeuge“ ausdrücklich da. In der Qumran-Rolle 4Q52 fehlt es an dieser Stelle, genau wie in unserem Text. Alter führt Polzin an, der einen Doppelsinn heraushört: Gott tritt auch *zwischen* die beiden und trennt sie. Alter findet das etwas gezwungen.
+- *Was meint „der Ewige zwischen mir und dir“?* Gott ist Zeuge des Eides (Targum und Raschi, bei Daʿat Mikra). In der Septuaginta steht das Wort „Zeuge“ (μάρτυς) ausdrücklich da. In der Qumran-Rolle 4Q52 fehlt es an dieser Stelle, genau wie in unserem Text. Alter führt Polzin an, der einen Doppelsinn heraushört: Gott tritt auch *zwischen* die beiden und trennt sie. Alter findet das etwas gezwungen.
 - *Sehen sie sich wieder?* Nur noch einmal erzählt das Buch davon (23,16–18). Danach geht Jonatan nach Hause und David bleibt in der Wüste.
 - *Warum geht Jonatan nicht mit?* Der nächste Vers sagt nur: David ging, „und Jonatan kam in die Stadt“, *wi-Jhonatan ba ha-ir* (וִיהוֹנָתָן בָּא הָעִיר, 21,1). Einen Grund nennt der Text nicht.
   - Es war der tragischste Augenblick seines Lebens: So Bazak. Vielleicht konnte er gar nicht anders, und man darf es ihm nicht vorwerfen. Aber mit diesem Schritt band er sein Schicksal an das des Vaters. Er wird mit ihm am Gilboa fallen. David klagt über beide: „auch im Tod nicht getrennt“ (2 Sam 1,23).

@@ -28,7 +28,7 @@ Der Mann, der zwei Könige gesalbt hat, geht mit einem einzigen Satz aus dem Buc
 - *War David bei der Beerdigung?* Der Text sagt es nicht. Ein Midrasch erzählt, er sei trotz der Lebensgefahr gekommen, um dem Toten die letzte Ehre zu erweisen (Midrasch Schmuel 23; Daʿat Mikra). Leibtag stellt sich vor, dass Schaul und David beide am Grab standen und für diesen Tag Frieden hielten.
 - *Was sucht David in der Wüste Paran?* *Paran* (פָּארָן) liegt eigentlich weit im Süden, auf der Halbinsel Sinai (Num 10,12). Nawal aber wohnt bei Hebron.
   - Ein weiter Name: Gemeint sind alle Wüsten südlich des bewohnten Landes (Daʿat Mikra als eine Möglichkeit, ähnlich Olam ha-Tanach). David verlässt also Schauls Reich.
-  - Ein anderer Ort: Die Septuaginta liest „Wüste Maon“. Das passt gut zu V. 2, denn Nawal wohnt in Maon. Dort hatte David sich schon früher versteckt (23,24).
+  - Ein anderer Ort: Die Septuaginta liest „Wüste Maon“ (τὴν ἔρημον Μααν). Das passt gut zu V. 2, denn Nawal wohnt in Maon. Dort hatte David sich schon früher versteckt (23,24).
 
 **2 In Maon lebt ein Mann, der seinen Besitz in Karmel hat. Er ist sehr reich, er hat dreitausend Schafe und tausend Ziegen. Gerade ist er in Karmel und lässt seine Schafe scheren.**
 Erst kommt der Besitz, dann der Name (V. 3). Das passt zu einem Mann, für den vor allem zählt, was er hat.
@@ -45,7 +45,7 @@ Der Vers ist kreuzweise gebaut: Mann, Frau, dann wieder Frau, Mann (Daʿat Mikra
 - *Was bedeutet Awigajil?* *Awigajil* (אֲבִגָיִל) verbindet „Vater“ und „Freude“: „Mein Vater, nämlich Gott, ist Freude“ oder „Ihr Vater freute sich, als sie geboren wurde“ (Daʿat Mikra). Der Name war beliebt. Auch eine Schwester Davids heißt so (1 Chr 2,16). Auf einem Siegel aus dem 8. oder 7. Jh. v. steht: „Der Awigajil, der Frau Asajahus, gehörig“ (Olam ha-Tanach).
 - *Aus Kalews Sippe oder „wie ein Hund“?* Gelesen wird *kalibbi* (כָלִבִּי).
   - Eine Herkunft: Nawal stammt von Kalew ab, wie das Targum sagt. In Maon wohnten Familien aus dieser Sippe (1 Chr 2,42–45; Olam ha-Tanach). Daʿat Mikra denkt an Kelubai, den Bruder von Davids Ahnherrn Ram (1 Chr 2,9). Dann beschimpft Nawal in V. 10 einen entfernten Verwandten.
-  - Ein Schimpfwort: Das Wort klingt nach *kelew* (כֶּלֶב), „Hund“. Schon die Septuaginta übersetzt „ein hündischer Mensch“. Ralbag malt es aus: Ein Hund bellt andere Hunde vom Futter weg, auch wenn ihm selbst gar nichts fehlen würde. So ist der Geizige.
+  - Ein Schimpfwort: Das Wort klingt nach *kelew* (כֶּלֶב), „Hund“. Schon die Septuaginta übersetzt „ein hündischer Mensch“ (κυνικός). Ralbag malt es aus: Ein Hund bellt andere Hunde vom Futter weg, auch wenn ihm selbst gar nichts fehlen würde. So ist der Geizige.
   - Beides: Olam ha-Tanach hält die Herkunft für die eigentliche Bedeutung und hört den Hund als versteckten Spott mit.
   - Geschrieben und gelesen: Im Text steht כלבו. Radak hält es für möglich, darin „wie sein Herz“ zu hören, mit *libbo* (לִבּוֹ), „sein Herz“: So böse, wie er innen war, handelte er auch (bei Olam ha-Tanach).
   - Ein Zeugnis von außen: Josephus nennt Nawal einen Sifiter aus Maon (Altertümer 6,13,6). Sif gehörte ebenfalls zu Kalews Nachkommen (1 Chr 2,42). Falls Josephus einer alten Überlieferung folgt, stützt das die Herkunft (Olam ha-Tanach).
@@ -86,7 +86,7 @@ David nennt keine Menge und keine Forderung. Nawal soll selbst entscheiden (Olam
   - Sie hörten auf zu reden und warteten auf Antwort: So Daʿat Mikra mit Maimonides, ähnlich Radak.
   - Sie ruhten sich aus: So Raschi. Zuerst richteten sie den Auftrag aus, dann erst ruhten sie sich vom Weg aus.
   - Sie hatten vorher gewartet: So Ralbag. Weil sie Nawal kannten, suchten sie einen günstigen Augenblick, bevor sie redeten. Bazak wendet ein, dass das Wort dafür an der falschen Stelle steht.
-- *Eine Lesart:* In der Septuaginta geht es an dieser Stelle schon um Nawal: „und er sprang auf“. Auch die Rolle 4Q51 aus Qumran, von der hier nur einzelne Buchstaben erhalten sind, nannte am Ende des Verses Nawal. Man ergänzt dort „und Nawal brauste auf“. Nach diesen Zeugen fährt er hoch, noch bevor er ein Wort sagt.
+- *Eine Lesart:* In der Septuaginta geht es an dieser Stelle schon um Nawal: „und er sprang auf“ (καὶ ἀνεπήδησεν). Auch die Rolle 4Q51 aus Qumran, von der hier nur einzelne Buchstaben erhalten sind, nannte am Ende des Verses Nawal. Man ergänzt dort „und Nawal brauste auf“. Nach diesen Zeugen fährt er hoch, noch bevor er ein Wort sagt.
 
 **10 Nawal antwortet: „Wer ist David, wer ist der Sohn Jischais? Heutzutage laufen viele Knechte ihren Herren davon.“**
 Der Mann, der Goliat besiegt hat, wird behandelt wie ein Landstreicher.
@@ -101,7 +101,7 @@ Der Mann, der Goliat besiegt hat, wird behandelt wie ein Landstreicher.
 
 **11 „Und da soll ich mein Brot nehmen und mein Wasser und mein Fleisch, das ich für meine Scherer geschlachtet habe, und es Leuten geben, von denen ich nicht weiß, woher sie sind?“**
 - *Wie oft sagt er „ich“ und „mein“?* Alter zählt mit Bar-Efrat acht Formen in diesem einen Satz. „Mein Brot“, *lachmi* (לַחְמִי), „mein Wasser“, *memai* (מֵימַי), „mein Geschlachtetes“, *tiwchati* (טִבְחָתִי), „meine Scherer“, *le-gosesai* (לְגֹזְזָי), dazu viermal „ich“ in den Verben: „ich soll nehmen“, *we-lakachti* (וְלָקַחְתִּי), „ich habe geschlachtet“, *tawachti* (טָבַחְתִּי), „ich soll geben“, *we-natatti* (וְנָתַתִּי), „ich weiß nicht“, *lo jadati* (לֹא יָדַעְתִּי). Die Sprache zeigt, was in ihm vorgeht.
-- *Warum Wasser und nicht Wein?* „Brot und Wasser“ steht in der Bibel oft für Essen und Trinken überhaupt (Daʿat Mikra). Die Septuaginta liest „Wein“. Mit dem Wasser klingt er noch geiziger: Nicht einmal das gibt er her.
+- *Warum Wasser und nicht Wein?* „Brot und Wasser“ steht in der Bibel oft für Essen und Trinken überhaupt (Daʿat Mikra). Die Septuaginta liest „Wein“ (τὸν οἶνόν μου). Mit dem Wasser klingt er noch geiziger: Nicht einmal das gibt er her.
 - *Was ist daran so verletzend?* „Von denen ich nicht weiß, woher sie sind“ heißt damals: Leute ohne Familie und ohne Land. In einer Gesellschaft, die nach Stämmen lebt, ist das tiefste Verachtung (Olam ha-Tanach).
 
 **12–13 Davids Männer kehren um und berichten alles. Da sagt David: „Jeder gürte sein Schwert um!“ Alle tun es, auch David. Etwa vierhundert Mann ziehen mit ihm hinauf, zweihundert bleiben beim Gepäck.**
@@ -154,7 +154,7 @@ Mitten in die Begegnung blendet der Erzähler zurück. So weiß der Leser, wie g
 - *Warum schwört er „den Feinden Davids“?* Sonst sagt man: Gott tue *mir* dies und das, wenn ich es nicht halte.
   - Der Erzähler schont ihn: So Bazak mit den Mezudot. David hat den Schwur am Ende nicht gehalten. Damit der Fluch nicht an ihm hängen bleibt, stehen hier „die Feinde Davids“, *le-ojewe Dawid* (לְאֹיְבֵי דָוִד).
   - David redet selbst so: Daʿat Mikra führt auch den Gedanken an, dass man einen Fluch gegen sich selbst lieber auf andere lenkt.
-  - Eine Lesart: In der Septuaginta steht einfach „dem David“.
+  - Eine Lesart: In der Septuaginta steht einfach „dem David“ (τῷ Δαυιδ).
 - *Wie redet David hier wirklich?* Derber, als unsere Übersetzung zeigt. Er benutzt einen groben Kraftausdruck, den die Bibel nur sechsmal hat: hier, in V. 34 und viermal in den Königsbüchern, immer wenn ein ganzes Haus ausgelöscht werden soll (1 Kön 14,10; 1 Kön 16,11; 1 Kön 21,21; 2 Kön 9,8).
   - Wer gemeint ist: alle männlichen Bewohner (Ralbag, Alter), nach anderen sogar die kleinen Jungen oder die Hunde (bei Daʿat Mikra). Olam ha-Tanach hört im Hund wieder eine Spitze gegen den „Kalibbiter“ aus V. 3.
   - Warum es dasteht: Alter findet die Grobheit gut gewählt. So klingt ein Mann, der vor Wut nicht mehr auf seine Worte achtet.
@@ -180,7 +180,7 @@ Sie macht Nawal klein. So einer ist deinen Zorn gar nicht wert.
 - *Zwei Schwurwörter:* Bei Gott heißt es *chai Adonai* (חַי־יְהוָה), „der Ewige lebt“. Bei Menschen heißt es *che nafschecha* (וְחֵי־נַפְשְׁךָ), „beim Leben deiner Seele“, und ebenso *che Faro* (חֵי פַרְעֹה, Gen 42,15), „beim Leben des Pharao“. Die Buchstaben sind gleich, nur der Vokal unterscheidet sie: Beim Menschen schwört man auf sein Leben, bei Gott darauf, dass er lebt (Bazak).
 - *Warum so viele Anläufe?* Dreimal beginnt sie in V. 26–27 mit „und nun“, *we-atta* (וְעַתָּה), und die Sätze sind kurz und wenig geordnet. Olam ha-Tanach hört daran, wie aufgeregt sie ist. So klug die Rede ist, sie wird unter Todesangst gehalten.
 - *Was heißt „mit eigener Hand helfen“?* *We-hoschea jadcha lach* (וְהוֹשֵׁעַ יָדְךָ לָךְ) bedeutet: sich selbst Recht verschaffen, ohne Gericht und ohne auf Gott zu warten (Daʿat Mikra). Das ist die zweite Gefahr neben dem Blutvergießen, *wo we-damim* (בוֹא בְדָמִים). David wird später beides wiederholen (V. 33).
-- *Wessen Blut?* Die Septuaginta sagt „unschuldiges Blut“, ähnlich das Targum. Nawal war schuldig, geizig und grob zu sein, aber den Tod hatte er damit nicht verdient, und seine Leute hatten gar nichts getan.
+- *Wessen Blut?* Die Septuaginta sagt „unschuldiges Blut“ (αἷμα ἀθῷον), ähnlich das Targum. Nawal war schuldig, geizig und grob zu sein, aber den Tod hatte er damit nicht verdient, und seine Leute hatten gar nichts getan.
 - *Wie sollen die Feinde „wie Nawal“ sein, wo er doch gesund zu Hause sitzt?*
   - So machtlos wie er: So Radak (bei Bazak). Nawal kann David nicht schaden.
   - Sie ahnt schon sein Ende: So Raschi, der hier Prophetie hört (bei Bazak).
@@ -208,7 +208,7 @@ Zwei Bilder, die jeder Hirte verstand: Das eine wird sorgfältig verwahrt, das a
   - Das Leben nach dem Tod: So versteht es der Talmud (Schabbat 152b), und Ralbag folgt ihm. Die Seelen der Gerechten sind bei Gott geborgen. Darum stehen diese Worte bis heute abgekürzt auf jüdischen Grabsteinen. Im Kapitel selbst geht es zunächst um Schutz in *diesem* Leben (Bazak).
 - *Warum gerade eine Schleuder?* Weil David mit ihr Goliat besiegt hat (17,49; Alter, Bazak, Olam ha-Tanach). Awigajil erinnert ihn an seinen größten Tag. Damals half ihm Gott gegen einen echten Feind.
 - *Was ist die „Pfanne“?* *Kaf ha-kala* (כַּף הַקָּלַע) ist das Stück Leder oder Stoff in der Mitte der Schleuder, in dem der Stein liegt (Daʿat Mikra, Olam ha-Tanach). Eine Steinplatte aus Gosan in Syrien, 10. bis 9. Jh. v., zeigt einen solchen Schleuderer (Olam ha-Tanach).
-- *Eine Lesart:* In der Septuaginta wirft David selbst: „Das Leben deiner Feinde wirst du fortschleudern.“ Im hebräischen Text tut es Gott. Das passt besser zu Awigajils Rat, David solle die Strafe nicht selbst in die Hand nehmen.
+- *Eine Lesart:* In der Septuaginta wirft David selbst: „Das Leben deiner Feinde wirst du fortschleudern (σφενδονήσεις).“ Im hebräischen Text tut es Gott. Das passt besser zu Awigajils Rat, David solle die Strafe nicht selbst in die Hand nehmen.
 
 **30–31 „Wenn der Ewige dann meinem Herrn all das Gute tut, das er dir versprochen hat, und dich zum Fürsten über Israel bestellt, dann soll dir das nicht zum Straucheln werden und meinem Herrn nicht auf dem Gewissen liegen: dass er ohne Grund Blut vergossen und sich selbst geholfen hat. Und wenn der Ewige meinem Herrn Gutes tut, dann denk an deine Magd.“**
 Jetzt nennt sie ihren wichtigsten Grund: Denk daran, was du später über diesen Tag denken wirst.

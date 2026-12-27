@@ -19,7 +19,7 @@ Es ist das letzte Mal im Buch, dass Gott sich an Jehoschua wendet (Dozeman).
   - Weil es Jehoschua ehrt: So Daʿat Mikra. Gott spricht mit ihm in derselben Form wie mit Mosche.
 - *Warum erst jetzt?* Beide Fassungen des Gesetzes setzen voraus, dass Israel im Land wohnt (Num 35,10–11; Dtn 19,1–2). Auch in der Tora folgt es auf die Grenzen und die Verteiler des Landes (Num 34; Daʿat Mikra). Olam ha-Tanach findet unser Kapitel hier näher bei Dtn 19: Die Städte werden nicht gleich nach dem Übergang über den Jordan bestimmt, sondern nach Eroberung und Verteilung.
 - *„Gebt euch“ die Städte:* Num 35,11 verlangt, sie auszuwählen (וְהִקְרִיתֶם). Hier heißt es *tenu* (תְּנוּ), „gebt“. Das ist ebenfalls die Sprache von Num 35,13–14 (תִּתְּנוּ; Daʿat Mikra). Dozeman hört mit, dass die Städte aus dem Besitz der Stämme in einen neuen Dienst übergehen.
-- *Was heißt „Asylstadt“?* Das Wort *miklat* (מִקְלָט) kommt von einer Wurzel, die „aufnehmen“ bedeutet (Dozeman). Die Septuaginta übersetzt „Städte der Verbannten“ oder „Städte der Flüchtlinge“. Zu weiteren Deutungen siehe Num 35,9–11.
+- *Was heißt „Asylstadt“?* Das Wort *miklat* (מִקְלָט) kommt von einer Wurzel, die „aufnehmen“ bedeutet (Dozeman). Die Septuaginta übersetzt „Städte der Verbannten“ oder „Städte der Flüchtlinge“ (πόλεις τῶν φυγαδευτηρίων). Zu weiteren Deutungen siehe Num 35,9–11.
 - *Gab es solche Städte auch bei anderen Völkern?* Olam ha-Tanach kennt im Alten Orient keine Einrichtung, die den Asylstädten der Tora wirklich gleicht. Entfernt verwandt seien heilige Städte in Mesopotamien. Ihren Bewohnern gab der König eine Sonderstellung mit eigenen Vorrechten, auf Akkadisch *kidinnutu*. Andere Ausleger sehen mehr Ähnlichkeit. Ihre Vergleiche stehen bei Num 35,9–11.
 
 **3 „Dorthin soll fliehen, wer einen Menschen aus Versehen, ohne Wissen erschlagen hat. Sie sollen euch Zuflucht vor dem Bluträcher sein.“**
@@ -71,7 +71,7 @@ Wer jemanden aufnimmt, übernimmt Verantwortung. Von nun an schützen ihn nicht 
 **7 Sie weihen Kedesch in Galiläa im Bergland Naftali, Sichem im Bergland Efrajim und Kirjat-Arba, das ist Hebron, im Bergland Jehuda.**
 - *Warum „weihen“?* Die Tora sagt „auswählen“ (וְהִקְרִיתֶם, Num 35,11) oder „aussondern“ (תַּבְדִּיל, Dtn 19,2). Nur hier steht *wajakdischu* (וַיַּקְדִּשׁוּ), „sie heiligten“.
   - Ein Wortspiel: So Daʿat Mikra. Gemeint ist „festlegen“, und das Wort klingt an den Namen der ersten Stadt an, *Kedesch* (קֶדֶשׁ).
-  - Vielleicht mehr: Dozeman erwägt, dass die Städte damit etwas von der Heiligkeit bekommen, die am Altar Schutz gab (Ex 21,14). Sicher ist er nicht, denn die Septuaginta hat nur „er sonderte aus“.
+  - Vielleicht mehr: Dozeman erwägt, dass die Städte damit etwas von der Heiligkeit bekommen, die am Altar Schutz gab (Ex 21,14). Sicher ist er nicht, denn die Septuaginta hat nur „er sonderte aus“ (διέστειλεν).
 - *Wer sind „sie“?* Wohl die Männer, die auch das Land verteilten: Elasar, Jehoschua und die Häupter der Stämme (19,51; Daʿat Mikra).
 - *Warum gerade diese drei?* Sie liegen im Norden, in der Mitte und im Süden. So wird erfüllt, was Dtn 19,3 verlangt: das Land in drei Teile zu gliedern (Daʿat Mikra).
   - Alle drei liegen im Bergland. „Bergland“ steht dreimal im Vers, jedes Mal als *be-har* (בְּהַר). Shulman erklärt es damit, dass die Israeliten vor allem auf dem Bergrücken wohnten, während an der Küste lange Kanaaniter saßen.

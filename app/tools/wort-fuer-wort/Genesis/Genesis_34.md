@@ -15,7 +15,7 @@
 **Für Profis**
 
 - **Wollte Dina sehen oder gesehen werden?**
-  - *Lesarten:* „Um zu *sehen*“ (לראות) steht im hebräischen Text. Mit „sehen“ übersetzen auch Targum Onkelos und die Peschitta. Die Septuaginta sagt „um kennenzulernen“. Der Samaritaner hat: „um sich zu zeigen“ oder „um sich mit ihnen zu treffen“ (להראות).
+  - *Lesarten:* „Um zu *sehen*“ (לראות) steht im hebräischen Text. Mit „sehen“ übersetzen auch Targum Onkelos und die Peschitta. Die Septuaginta sagt „um kennenzulernen“ (καταμαθεῖν). Der Samaritaner hat: „um sich zu zeigen“ oder „um sich mit ihnen zu treffen“ (להראות).
   - *Wie kam es dazu?* Ein zusätzliches He macht aus „sehen“ (Kal) „sich sehen lassen, einander sehen“ (Nifal). Tal und Florentin, die Herausgeber des samaritanischen Textes, weisen auf eine Schwierigkeit im hebräischen Text hin: Nach „sehen“ fehlt das direkte Objekt.
   - *Urteil:* Offen. Tal und Florentin verstehen die samaritanische Lesart harmlos: Dina wollte die Mädchen treffen. Hamilton kommt schon mit dem hebräischen Text zu „gesehen werden“.
 
@@ -39,11 +39,11 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Chiwiter oder Choriter?**
-  - *Lesarten:* „Der Chiwiter“ (החוי) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos, ebenso die griechischen Übersetzer Aquila und Symmachus. In der Septuaginta schwanken die Handschriften zwischen „Chiwiter“ und „Choriter“ (החרי).
+  - *Lesarten:* „Der Chiwiter“ (החוי) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos, ebenso die griechischen Übersetzer Aquila und Symmachus. In der Septuaginta schwanken die Handschriften zwischen „Chiwiter“ (Εὐαῖος) und „Choriter“ (Χορραῖος, החרי).
   - *Wie kam es dazu?* Der Unterschied ist ein einziger Buchstabe, Waw oder Resch. Dasselbe Schwanken gibt es in Josua 9,7.
   - *Urteil:* Hamilton bleibt mit den meisten beim Chiwiter: Das Volk lebte eben in mehreren getrennten Gegenden. W. F. Albright (bei Hamilton) zieht den Choriter vor. Er beruft sich auf eine Überlieferung, nach der ein choritischer Eseltreiber Schechem gründete.
 - **„Er lag *sie*“ oder „er lag bei ihr“?**
-  - *Lesarten:* Die Buchstaben (אתה) sind im hebräischen und im samaritanischen Text gleich. Die Masoreten lesen *otah*, „sie“, als Objekt. Die Samaritaner sprechen *itta*, „mit ihr“. So übersetzen auch die Septuaginta und die Peschitta.
+  - *Lesarten:* Die Buchstaben (אתה) sind im hebräischen und im samaritanischen Text gleich. Die Masoreten lesen *otah*, „sie“, als Objekt. Die Samaritaner sprechen *itta*, „mit ihr“. So übersetzen auch die Septuaginta (μετ’ αὐτῆς) und die Peschitta.
   - *Wie kam es dazu?* Alte Handschriften hatten keine Vokale. Erst die Aussprache legt fest, welches Wort gemeint ist.
   - *Urteil:* Wenham verteidigt *otah*: Mit direktem Objekt meint das Verb oft einen erzwungenen oder verbotenen Beischlaf, zum Beispiel in Numeri 5,13. Auch Hamilton will nichts ändern. *Ot-* kann nach ihm selbst „mit“ heißen.
 
@@ -85,7 +85,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„*Jaakow aber* hatte gehört“:** Zweimal steht das Subjekt vor dem Verb: „Jaakow hörte“, „seine Söhne waren“. Die Sätze schildern die Lage, sie erzählen keinen neuen Schritt.
-- **Wer hatte sie unrein gemacht?** Der Satz nennt kein Subjekt. Die Septuaginta ergänzt „der Sohn Chamors“. Siehe auch Vers 27.
+- **Wer hatte sie unrein gemacht?** Der Satz nennt kein Subjekt. Die Septuaginta ergänzt „der Sohn Chamors“ (ὁ υἱὸς Ἐμμώρ). Siehe auch Vers 27.
 - **Übersetzungen:** „*Er*“, also Schechem: Hirsch, Alter, Hamilton. „*Man*“: Buber-Rosenzweig, ähnlich Wenham („sie war unrein gemacht worden“). „*Sie* hatten“, also die Leute der Stadt: Peschitta.
 - **„Und er schwieg“** (we-hecherisch, וְהֶחֱרִשׁ): Perfekt mit Waw statt der Erzählform. Das passt zu einem Zustand, der anhält: Er schwieg die ganze Zeit, „bis sie kamen“.
 
@@ -110,7 +110,7 @@ Schlagworte: Seltene Wörter
 
 - **„Schandtat“** (newala, נְבָלָה): Hier zum ersten Mal im Tanach. „Eine Schandtat in Jisrael tun“ ist eine feste Wendung, zum Beispiel in Deuteronomium 22,21. „Jisrael“ steht hier schon für eine Gemeinschaft, nicht nur für Jaakow. Meist entehrt eine *newala* den, der sie tut. Luzzatto versteht das Wort hier als Schmach, die der Familie *angetan* wurde.
 - **Wann erfuhren sie es?** „Als sie es hörten“ (keschom'am, כְּשָׁמְעָם) kann zu „sie kamen“ gehören oder zu „sie waren bekümmert“. Die Akzente verbinden es mit dem Kommen.
-- **Übersetzungen:** Sie *kamen*, als sie es hörten: Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham, Alter, die NJPS. Sie waren *betrübt*, als sie es hörten: Septuaginta, Peschitta, Hamilton, die NRSV. Hamilton folgert daraus: Der Vater hatte ihnen keine Nachricht geschickt, sie erfuhren es erst zu Hause.
+- **Übersetzungen:** Sie *kamen*, als sie es hörten: Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham, Alter, die NJPS. Sie waren *betrübt* (κατενύχθησαν), als sie es hörten: Septuaginta, Peschitta, Hamilton, die NRSV. Hamilton folgert daraus: Der Vater hatte ihnen keine Nachricht geschickt, sie erfuhren es erst zu Hause.
 - **„Zu liegen“** (lischkaw, לִשְׁכַּב): Das Kaf hat einen Punkt, weil *le-* und Infinitiv zu einem Wort verschmolzen sind (Gesenius § 45g, Joüon S. 135).
 
 ## Genesis 34,8
@@ -147,7 +147,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Durchzieht es“** (secharuha, סְחָרוּהָ): Von סחר, „umherziehen“. „Es“ ist das Land. Das Partizip desselben Verbs heißt „Händler“, so in 23,16. HALOT denkt hier dagegen an Hirten, die mit ihren Herden durchs Land ziehen.
-- **Übersetzungen:** „*Umherziehen*, bereisen“: Hirsch, Buber-Rosenzweig, Wenham, Alter. Alters Grund: Jaakows Söhne sind Hirten, keine Kaufleute. „*Handel treiben*“: Targum Onkelos, Septuaginta, Peschitta, Hamilton, die NIV. Hamiltons Grund: Das Verb steht zwischen „sich niederlassen“ und „Besitz erwerben“.
+- **Übersetzungen:** „*Umherziehen*, bereisen“: Hirsch, Buber-Rosenzweig, Wenham, Alter. Alters Grund: Jaakows Söhne sind Hirten, keine Kaufleute. „*Handel treiben*“ (ἐμπορεύεσθε): Targum Onkelos, Septuaginta, Peschitta, Hamilton, die NIV. Hamiltons Grund: Das Verb steht zwischen „sich niederlassen“ und „Besitz erwerben“.
 - **„Setzt euch darin fest“** (heachasu, הֵאָחֲזוּ): Nifal von „ergreifen“ (אחז), hier „ansässig werden“. Verwandt ist *achussa*, „Grundbesitz“. Die drei Befehle steigern sich: wohnen, umherziehen, besitzen.
 
 ## Genesis 34,11
@@ -209,7 +209,7 @@ Schlagworte: Übersetzungsfrage · Raschi
 **Für Profis**
 
 - **Führen nur Schimon und Lewi das Wort?**
-  - *Lesarten:* „Sie sagten zu ihnen“ haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. In der Septuaginta sprechen „Schimon und Lewi, die Brüder Dinas, die Söhne Leas“.
+  - *Lesarten:* „Sie sagten zu ihnen“ haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. In der Septuaginta sprechen „Schimon und Lewi (Συμεὼν καὶ Λευί), die Brüder Dinas, die Söhne Leas“.
   - *Wie kam es dazu?* Der Zusatz nimmt Vers 25 vorweg. Dort greifen nur diese beiden zum Schwert.
   - *Urteil:* Offen. Hamilton rechnet damit, dass die Septuaginta das Ursprüngliche bewahrt. Dann stammte der Plan von Anfang an von den beiden, die ihn auch ausführen. In seiner Übersetzung bleibt er beim hebräischen Text.
 
@@ -244,7 +244,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **„Ein Volk“ oder „*wie* ein Volk“?**
-  - *Lesarten:* „*Zu* einem Volk“ (לעם) haben der hebräische Text und Targum Onkelos, ähnlich die Peschitta. „*Wie* ein Volk“ (כעם) hat der Samaritaner, ebenso die Septuaginta.
+  - *Lesarten:* „*Zu* einem Volk“ (לעם) haben der hebräische Text und Targum Onkelos, ähnlich die Peschitta. „*Wie* ein Volk“ (ὡς γένος ἕν, כעם) hat der Samaritaner, ebenso die Septuaginta.
   - *Wie kam es dazu?* Es geht um einen Buchstaben, Lamed oder Kaf.
   - *Urteil:* Tal und Florentin sehen im samaritanischen Text eine bewusste Einschränkung: Die Beschneidung allein macht aus beiden noch kein einziges Volk.
 
@@ -348,7 +348,7 @@ Schlagworte: Wortstellung · Seltene Wörter
 **Für Profis**
 
 - **Warum steht derselbe Satz zweimal?**
-  - *Lesarten:* Der hebräische Text sagt zweimal „alle, die zum Tor seiner Stadt hinausgehen“ (כל יצאי שער עירו), ebenso der Samaritaner, die Peschitta und Targum Onkelos. In der Septuaginta fehlt das zweite Mal. Dafür heißt es dort, sie beschnitten „das Fleisch ihrer Vorhaut“.
+  - *Lesarten:* Der hebräische Text sagt zweimal „alle, die zum Tor seiner Stadt hinausgehen“ (כל יצאי שער עירו), ebenso der Samaritaner, die Peschitta und Targum Onkelos. In der Septuaginta fehlt das zweite Mal. Dafür heißt es dort, sie beschnitten „das Fleisch ihrer Vorhaut“ (τὴν σάρκα τῆς ἀκροβυστίας αὐτῶν).
   - *Wie kam es dazu?* Ein Schreiber kann den Satz versehentlich doppelt geschrieben haben. Oder der griechische Übersetzer störte sich an der Wiederholung.
   - *Urteil:* Für Wenham hat die Septuaginta umformuliert, um die Wiederholung zu vermeiden. Hamilton vermutet, dass sie das zweite Mal für einen Schreibfehler hielt. Er selbst übersetzt beide.
 
@@ -390,9 +390,9 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Weil *sie* unrein gemacht hatten“** (timme'u, טִמְּאוּ): Jetzt Mehrzahl. In den Versen 5 und 13 war es nur einer. Hier wird die ganze Stadt verantwortlich gemacht. *Ascher* bedeutet „weil“. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl schon in Vers 13.
+- **„Weil *sie* unrein gemacht hatten“** (timme'u, טִמְּאוּ): Jetzt Mehrzahl. In den Versen 5 und 13 war es nur einer. Hier wird die ganze Stadt verantwortlich gemacht. *Ascher* bedeutet „weil“. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl schon in Vers 13 (ἐμίαναν).
 - **„Die Söhne Jaakows“ ohne „und“:** Der Satz setzt neu ein. Sind alle Söhne gemeint oder wieder Schimon und Lewi? Der samaritanische Text hat „*und* die Söhne Jaakows“, was leichter als neue Gruppe zu verstehen ist.
-- **Übersetzungen:** „Weil *sie* ihre Schwester entehrt hatten“, also die Stadt: Hirsch, Buber-Rosenzweig, Hamilton, Alter. Alter hört darin die Übertreibung der Brüder, denn schuldig war einer. „Weil ihre Schwester entehrt *worden war*“: Wenham, die NRSV. Dann wird niemand beschuldigt. „Die Stadt, *in der* …“: Septuaginta, die NIV.
+- **Übersetzungen:** „Weil *sie* ihre Schwester entehrt hatten“, also die Stadt: Hirsch, Buber-Rosenzweig, Hamilton, Alter. Alter hört darin die Übertreibung der Brüder, denn schuldig war einer. „Weil ihre Schwester entehrt *worden war*“: Wenham, die NRSV. Dann wird niemand beschuldigt. „Die Stadt, *in der* …“ (ἐν ᾗ): Septuaginta, die NIV.
 - **Übersetzungen:** „Die *anderen* Söhne Jaakows“: Hamilton, die NJPS, die NRSV. Das „andere“ steht nicht im hebräischen Text.
 
 Schlagworte: Textvarianten
@@ -452,7 +452,7 @@ Schlagworte: Betonung · Textvarianten
 **Für Profis**
 
 - **Frage oder Anklage?**
-  - *Lesarten:* Der hebräische Text fragt: „Soll er unsere Schwester *wie* eine Hure behandeln?“ (הכזונה יעשה). Der Samaritaner stellt fest: „Wie eine Hure haben *sie* unsere Schwester behandelt!“ (הך זונה יעשו). Auch die Septuaginta hat die Mehrzahl.
+  - *Lesarten:* Der hebräische Text fragt: „Soll er unsere Schwester *wie* eine Hure behandeln?“ (הכזונה יעשה). Der Samaritaner stellt fest: „Wie eine Hure haben *sie* unsere Schwester behandelt!“ (הך זונה יעשו). Auch die Septuaginta hat die Mehrzahl (χρήσωνται).
   - *Wie kam es dazu?* Im samaritanischen Text ist aus dem Fragewort und dem „wie“ ein eigenes kleines Wort geworden, das nur noch „wie“ bedeutet (הך). Damit fällt die Frage weg. Ein Waw am Verb macht aus „er“ die Mehrzahl „sie“.
   - *Urteil:* Tal und Florentin erklären die samaritanische Mehrzahl so: Sie macht alle Männer der Stadt schuldig und soll das Töten rechtfertigen. Wenham, Hamilton und Alter bleiben bei der Frage.
 

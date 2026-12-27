@@ -59,7 +59,7 @@ Schlagworte: Namen
 **Für Profis**
 
 - **„Jizchak“ oder „Jizchak, *seinem Sohn*“?**
-  - *Lesarten:* Der hebräische Text sagt nur „dem Jizchak“. „Seinem Sohn“ (בנו) haben zusätzlich der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* Der hebräische Text sagt nur „dem Jizchak“. „Seinem Sohn“ (τῷ υἱῷ αὐτοῦ, בנו) haben zusätzlich der Samaritaner, die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Im nächsten Vers steht „Jizchak, sein Sohn“ auch im hebräischen Text. Von dort kann das Wort herübergekommen sein.
   - *Urteil:* Mathews hält den Zusatz nicht unbedingt für ursprünglich. Er zeigt aber, wie man den Vers verstand: **Alle bekommen etwas, aber nur einer ist der Erbe.**
 
@@ -106,7 +106,7 @@ Schlagworte: Seltene Wörter · Präpositionen
 **Für Profis**
 
 - **„Satt“ oder „satt an Tagen“?**
-  - *Lesarten:* „Alt und satt“ (ושבע) hat der hebräische Text. „Satt *an Tagen*“ (ושבע ימים) haben der Samaritaner und die Septuaginta, ähnlich die Peschitta.
+  - *Lesarten:* „Alt und satt“ (ושבע) hat der hebräische Text. „Satt *an Tagen*“ (πλήρης ἡμερῶν, ושבע ימים) haben der Samaritaner und die Septuaginta, ähnlich die Peschitta.
   - *Wie kam es dazu?* In 35,29 steht bei Jizchak die volle Wendung. Entweder fiel „Tage“ hier aus, oder jemand ergänzte die bekannte Formel.
   - *Urteil:* Alter und Wenham folgen den Zeugen mit „Tagen“. Alter meint, der Zusammenhang verlange das Wort. Mathews sieht darin eine Auffüllung nach der üblichen Formel. **Ohne das Wort ist Awraham nicht nur satt an Jahren, sondern überhaupt zufrieden.** So könnte man es nach Wenham auch verstehen.
 
@@ -278,7 +278,7 @@ Schlagworte: Nifal · Wortspiel · Übersetzungsfrage
 **Für Profis**
 
 - **Fehlt das Wort „leben“?**
-  - *Lesarten:* Der hebräische Text hat nur „wozu dies ich?“ (למה זה אנכי). Die Peschitta sagt: „Wozu *lebe* ich?“ Die Septuaginta sagt: „Wozu mir *das*?“
+  - *Lesarten:* Der hebräische Text hat nur „wozu dies ich?“ (למה זה אנכי). Die Peschitta sagt: „Wozu *lebe* ich?“ Die Septuaginta sagt: „Wozu mir *das*?“ (ἵνα τί μοι τοῦτο)
   - *Wie kam es dazu?* Der Satz ist sehr knapp. Beide Übersetzer machen ihn verständlich. Ähnlich klagt Riwka in 27,46: „Wozu mir das Leben?“
   - *Urteil:* Manche wollen nach der Peschitta „lebend“ in den hebräischen Text einfügen. Wenham hält das für unnötig.
 
@@ -344,7 +344,7 @@ Schlagworte: Namen · Wortspiel
 **Für Profis**
 
 - **Wer gab die Namen?**
-  - *Lesarten:* Im hebräischen Text heißt es bei Esaw „*sie* nannten“ (ויקראו), bei Jaakow „*er* nannte“ (ויקרא). Der Samaritaner hat beide Male die Mehrzahl. Die Septuaginta und die Peschitta haben auch bei Esaw die Einzahl.
+  - *Lesarten:* Im hebräischen Text heißt es bei Esaw „*sie* nannten“ (ויקראו), bei Jaakow „*er* nannte“ (ויקרא). Der Samaritaner hat beide Male die Mehrzahl. Die Septuaginta und die Peschitta haben auch bei Esaw die Einzahl (ἐπωνόμασεν).
   - *Wie kam es dazu?* Die Zeugen machen die beiden Sätze gleich, jeder in seiner Richtung. Der Unterschied ist ein Waw am Ende.
   - *Urteil:* Für Wenham ändert sich der Sinn nicht. Auch „er nannte“ kann unpersönlich sein und „man nannte“ heißen. Alter übersetzt beide Male „sie“ und verweist auf die Zeugen mit der Mehrzahl.
 
@@ -380,7 +380,7 @@ Schlagworte: Übersetzungsfrage · Gegenüberstellung
 **Für Profis**
 
 - **„Wild“ oder „*sein* Wild“?**
-  - *Lesarten:* „Wild war in seinem Mund“ (ציד) hat der hebräische Text. „*Sein* Wild“ (צידו), also Esaws, hat der Samaritaner. Ähnlich verstanden es die Septuaginta und die Vulgata.
+  - *Lesarten:* „Wild war in seinem Mund“ (ציד) hat der hebräische Text. „*Sein* Wild“ (צידו), also Esaws, hat der Samaritaner. Ähnlich verstanden es die Septuaginta (ἡ θήρα αὐτοῦ) und die Vulgata.
   - *Wie kam es dazu?* Ein einziges Waw am Wortende macht den Unterschied. Es stellt klar, wessen Beute gemeint ist.
   - *Urteil:* Wenham hält den hebräischen Text für ausreichend.
 

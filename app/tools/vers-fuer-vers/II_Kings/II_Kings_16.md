@@ -27,7 +27,7 @@ An König Achas findet das Buch nichts Gutes. Er lässt seinen Sohn „durchs Fe
 - *„Seines Gottes“:* Gott bleibt der Gott des Achas, auch wenn dieser sich von ihm abwendet. Daʿat Mikra hört darin einen Vorwurf. Achas kannte ihn und lehnte sich trotzdem auf.
 
 **3 Er geht auf dem Weg der Könige Israels. Sogar seinen Sohn lässt er durchs Feuer gehen, nach den Gräueln der Völker, die der Ewige vor den Israeliten vertrieben hatte.**
-- *Welcher Weg?* Götzendienst und Unrecht (Daʿat Mikra). Der Prophet Micha klagt zur selben Zeit: „Man hält sich an die Gesetze Omris und an alles Tun des Hauses Achaw“ (Mi 6,16). Die Septuaginta nennt statt der Könige Israels nur einen: Jerowam, den Sohn Newats. Merkwürdig ist, dass von keinem König des Nordens erzählt wird, er habe sein Kind so geopfert (Daʿat Mikra). Achas geht weiter als sie alle.
+- *Welcher Weg?* Götzendienst und Unrecht (Daʿat Mikra). Der Prophet Micha klagt zur selben Zeit: „Man hält sich an die Gesetze Omris und an alles Tun des Hauses Achaw“ (Mi 6,16). Die Septuaginta nennt statt der Könige Israels nur einen: Jerowam (Ἱεροβοάμ), den Sohn Newats. Merkwürdig ist, dass von keinem König des Nordens erzählt wird, er habe sein Kind so geopfert (Daʿat Mikra). Achas geht weiter als sie alle.
 - *Was heißt „durchs Feuer gehen lassen“?* *Heewir ba-esch* (הֶעֱבִיר בָּאֵשׁ) heißt wörtlich „er ließ durchs Feuer hindurchgehen“. Darüber streiten die Ausleger bis heute.
   - Das Kind überlebte: So Raschi, Maimonides und ein Teil der Forscher. Man führte es zwischen zwei Feuern hindurch und weihte es so einem Gott.
   - Das Kind starb: So Nachmanides, Josephus und McKenzie. Die Chronik stellt nur zwei Buchstaben um und schreibt *wa-jawer* (וַיַּבְעֵר), „er verbrannte“ (2 Chr 28,3). Jirmejahu sagt dasselbe über das Tal Ben-Hinnom (Jer 7,31).
@@ -66,7 +66,7 @@ An König Achas findet das Buch nichts Gutes. Er lässt seinen Sohn „durchs Fe
 Achas verliert, was sein Großvater Usija gewonnen hatte (14,22).
 - *Wieso gehörte Eilat zu Aram?* Damaskus liegt weit im Norden, und Eilat hatte ihm nie gehört. „Zurückbringen“ passt darum nicht. Im Hebräischen sehen *Aram* (אֲרָם) und *Edom* (אֱדֹם) fast gleich aus. Die Buchstaben Resch und Dalet unterscheiden sich nur an einer Ecke.
   - Gemeint ist überall Edom: So Cogan/Tadmor, Alter, McKenzie und die meisten Forscher. Der König von Edom nutzte die Not Jehudas und nahm sich seinen Hafen zurück. Die Chronik nennt an dieser Stelle nur die Edomiter (2 Chr 28,17).
-  - Am Ende des Verses ist der Unterschied sogar überliefert: Geschrieben steht „Aramäer“, *wa-arammim* (וארמים), gelesen wird „Edomiter“, *wa-adomim* (וַאֲדוֹמִים). Die Septuaginta folgt der gelesenen Form. Targum und Peschitta sagen „Aramäer“.
+  - Am Ende des Verses ist der Unterschied sogar überliefert: Geschrieben steht „Aramäer“, *wa-arammim* (וארמים), gelesen wird „Edomiter“, *wa-adomim* (וַאֲדוֹמִים). Die Septuaginta folgt der gelesenen Form (Ἰδουμαῖοι). Targum und Peschitta sagen „Aramäer“.
   - Rezin half Edom: So viele Ausleger, die den Text behalten. Radak erklärt beide Lesungen: Der König von Aram eroberte die Stadt, und deshalb konnten Edomiter dort wohnen.
   - Ein anderes Aram: So Daʿat Mikra. Etwa vierzig Kilometer östlich von Akaba liegt eine Gegend, die auf einer nabatäischen Inschrift „Aram“ heißt. Dorthin habe Rezin die Stadt zurückgegeben.
 - *Woher das Wort „Jude“?* *Ha-jehudim* (הַיְהוּדִים) steht hier zum ersten Mal in der Bibel für die Leute aus Jehuda (nach Cogan/Tadmor und Olam ha-Tanach sonst erst ab der Zeit Jirmejahus). Von diesem Wort kommt „Juden“. Es erscheint in einem Augenblick der Vertreibung.
@@ -135,7 +135,7 @@ Der alte Altar muss dem neuen Platz machen.
 - *Was hatte Achas mit dem alten vor?* *Lewakker* (לְבַקֵּר) ist nicht eindeutig.
   - Zum Besuchen: So Raschi, Ralbag, Cogan/Tadmor und Olam ha-Tanach. Ab und zu, wenn er Lust hatte, wollte er dort für sich opfern. So wünscht sich ein Psalm, Gottes Tempel zu „besuchen“, *u-lewakker be-hechalo* (וּלְבַקֵּר בְּהֵיכָלוֹ, Ps 27,4). Der Altar des Ewigen wird zur Nebensache.
   - Zum Nachdenken: So an erster Stelle Daʿat Mikra. Achas wollte dort allein nachsinnen und prüfen. Das verwandte Wort *bikkoret* (בִּקֹּרֶת) heißt in Lev 19,20 „Untersuchung“.
-  - Jeden Morgen: *Boker* (בֹּקֶר) heißt „Morgen“. So versteht es die Septuaginta, und Daʿat Mikra nennt es als Möglichkeit.
+  - Jeden Morgen: *Boker* (בֹּקֶר) heißt „Morgen“. So versteht es die Septuaginta (εἰς τὸ πρωί), und Daʿat Mikra nennt es als Möglichkeit.
   - Zum Anschauen: So Alter. Er bleibt stehen wie ein Museumsstück.
   - Um Zeichen zu lesen: So einige Forscher (bei Olam ha-Tanach). In Babylon und Assyrien untersuchte man die Leber von Opfertieren, um die Zukunft zu erfahren. Cogan/Tadmor und Olam ha-Tanach finden dafür hier keinen Anhalt.
 - *„Alles, was König Achas befohlen hat“:* Bei Mosche heißt es so oft: „wie der Ewige befohlen hatte“. Hier befiehlt ein König, und der Priester gehorcht ihm. Chiskijahu wird den Priestern später sagen: „Unsere Väter haben treulos gehandelt“ (2 Chr 29,6; Daʿat Mikra).
@@ -154,7 +154,7 @@ Schlomos Handwerker hatten zehn fahrbare Gestelle mit Wasserbecken gebaut und ei
 - *Was war das für ein Bau?* *Musach ha-schabbat* (מוּסַךְ הַשַּׁבָּת) kommt nur hier vor. Geschrieben wird das Wort sogar anders, als man es liest.
   - Ein Schutzdach: So Raschi, Radak, Ralbag, Daʿat Mikra und Cogan/Tadmor. Das Wort hängt mit „bedecken“ zusammen. Darunter saß man am Schabbat im Schatten, oder die Wache, die an diesem Tag Dienstschluss hatte, ruhte sich dort aus (vgl. 11,7).
   - Ein überdachter Gang: So Olam ha-Tanach und Alter. Er führte den König vom Palast in den Tempel.
-  - Das Fundament eines Sitzes: So die Septuaginta. Sie las offenbar nicht *schabbat* (שַׁבָּת), sondern *schewet* (שֶׁבֶת), „Sitz“, also etwas wie ein Podest für den Thron.
+  - Das Fundament eines Sitzes (τὸν θεμέλιον τῆς καθέδρας): So die Septuaginta. Sie las offenbar nicht *schabbat* (שַׁבָּת), sondern *schewet* (שֶׁבֶת), „Sitz“, also etwas wie ein Podest für den Thron.
 - *„Wegen des Königs von Assyrien“:* *Mippene melech Aschur* (מִפְּנֵי מֶלֶךְ אַשּׁוּר) sind die letzten Worte über seine Taten. Was heißt „wegen“?
   - Für die Abgaben: So Cogan/Tadmor, Alter und Olam ha-Tanach. Alles, was Metall hatte, musste weg.
   - Aus Angst: So Raschi, Radak und Daʿat Mikra. Achas versteckte, was die Gier des Assyrers wecken konnte. Den Eingang verlegte er, um notfalls heimlich in den Tempel zu fliehen.

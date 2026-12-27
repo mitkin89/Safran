@@ -62,7 +62,7 @@ Er tötet sie nicht. Er macht sie lächerlich, und das vor aller Augen.
   - Halb ist schlimmer als ganz: Ein glattes Gesicht könnte Mode sein, ein halber Bart ist nur Spott. Welche Hälfte es war, ist nicht gesagt. Daʿat Mikra denkt an eine Seite des Gesichts, Bazak an die halbe Länge und dazu eine Seite.
   - Das ganze Kapitel teilt in zwei: Bärte, Kleider, das Heer der Feinde und Israels Heer (V. 8–10). R. Polzin ist das aufgefallen, ohne dass er es erklären konnte. Alter überlegt, ob es auf die Risse vorausweist, die bald durch Davids eigene Familie gehen.
 - *An wen erinnert das?* An Chanuns Vater. Nachasch wollte jedem Mann in Jawesch eines von zwei Augen nehmen, um ganz Israel zu beschämen (1 Sam 11,2). Der Sohn nimmt die Hälfte von Bart und Kleid (Bazak, ähnlich Daʿat Mikra). Alter denkt auch an David selbst, der Schaul einen Zipfel vom Mantel schnitt (1 Sam 24,5). Damals schlug ihm danach das Herz. Chanun kennt kein Bedauern.
-- *Steht „halb“ in allen Texten?* Beim Bart nicht. Die Septuaginta sagt einfach: Er schor ihre Bärte. Auch 1 Chr 19,4 hat nur „er schor sie“, *wa-jegallechem* (וַיְגַלְּחֵם). Der Spott mit dem halben Bart fehlt dort.
+- *Steht „halb“ in allen Texten?* Beim Bart nicht. Die Septuaginta sagt einfach: Er schor ihre Bärte (ἐξύρησεν τοὺς πώγωνας αὐτῶν). Auch 1 Chr 19,4 hat nur „er schor sie“, *wa-jegallechem* (וַיְגַלְּחֵם). Der Spott mit dem halben Bart fehlt dort.
 
 **5 Man meldet es David, und er schickt ihnen Leute entgegen, denn die Männer sind tief beschämt. Der König lässt ihnen sagen: „Bleibt in Jericho, bis euer Bart nachgewachsen ist, dann kommt zurück!“**
 David denkt zuerst an seine Leute und nicht an Rache. Er lässt sie nicht so vor den Hof treten.
@@ -80,7 +80,7 @@ Statt sich zu entschuldigen, rüsten sie auf. David hat bis dahin noch nichts ge
 - *Was heißt „verhasst gemacht“?* *Niwaschu* (נִבְאֲשׁוּ) heißt wörtlich „sie stanken“. So stand auch Israel einmal bei den Philistern in schlechtem Geruch, *niwasch* (נִבְאַשׁ, 1 Sam 13,4).
   - Sie merken, dass sie sich geirrt haben: So Bazak. David hatte es ehrlich gemeint, und sie hatten ihn ohne Grund gekränkt. Jetzt ist es zu spät.
   - Es klingt nach Aufstand: So Daʿat Mikra in der Einleitung. Beim Wort „stinken“ geht es auch in 1 Sam 13,4 um Auflehnung gegen einen Stärkeren. Vielleicht war Ammon schon vorher ein wenig von David abhängig und wollte sich nun losmachen.
-  - Die Septuaginta liest anders: Die Ammoniter sahen, dass „Davids Volk beschämt war“. Dort geht es um die Kränkung Israels, im hebräischen Text um den schlechten Ruf Ammons.
+  - Die Septuaginta liest anders: Die Ammoniter sahen, dass „Davids Volk beschämt war“ (κατῃσχύνθησαν ὁ λαὸς Δαυιδ). Dort geht es um die Kränkung Israels, im hebräischen Text um den schlechten Ruf Ammons.
 - *Wer kommt da alles?*
   - Zowa, *Zowa* (צוֹבָא), war das stärkste Reich der Aramäer. Sein König war Hadadeser (V. 16). Kitchen sucht es in der Bekaa-Ebene zwischen Libanon und Antilibanon.
   - Bet-Rechow, *Bet-Rechow* (בֵּית־רְחוֹב), lag nach Daʿat Mikra am Nordrand des Landes, vielleicht in der Nähe von Dan (vgl. Ri 18,28). Kitchen erklärt den Namen anders: „Haus Rechow“ sei die Herrscherfamilie, so wie man „Haus David“ sagte. Dazu passt, dass Hadadeser „Sohn Rechows“ heißt (8,3). Dann gehören beide Namen zu einem Reich.
@@ -163,7 +163,7 @@ Jetzt geht es kaum noch um Ammon. Die stärkste Macht im Norden will ihre Nieder
   - Aleppo in Nordsyrien: So eine andere Ansicht in Daʿat Mikra, denn Josephus schreibt den Namen ähnlich wie die alte Bezeichnung dieser Stadt. Dass David nur den Jordan überquert (V. 17), passt besser zu einem näheren Ort.
   - Gar kein Ort? Alter übersetzt *chelam* (חֵילָם) in V. 16 mit „ihr Heer“, denn *chajil* (חַיִל) heißt „Heer“. Erst in V. 17 hat er den Ortsnamen.
   - Genauer: Alma liegt etwa 19 Kilometer Luftlinie nordöstlich von Edreï (Olam ha-Tanach). Andere suchen Chelam nördlich des Jabbok oder zwischen Damaskus und Hamat (bei Daʿat Mikra).
-  - In der Septuaginta steht in V. 16 zweimal ein ähnlicher Name: Chalamak beim Strom und Ailam als Ort des Treffens.
+  - In der Septuaginta steht in V. 16 zweimal ein ähnlicher Name: Chalamak (Χαλαμακ) beim Strom und Ailam (Αιλαμ) als Ort des Treffens.
 - *Wer war Schowach?* *Schowach* (שׁוֹבַךְ) heißt in 1 Chr 19,16 *Schofach* (שׁוֹפַךְ). Die Laute *b* und *p* wechseln leicht (Radak bei Daʿat Mikra).
   - Ein berühmter Kämpfer: Darum steht sein Name da, meint Raschi (bei Daʿat Mikra).
   - Wortspiele im Talmud (Sota 42b): Er war so groß wie ein Taubenschlag, *schowach* (שׁוֹבָךְ). Oder: Wer ihn sah, zerfloss vor Angst wie Wasser aus einem Krug, denn *schafach* (שָׁפַךְ) heißt „ausgießen“.

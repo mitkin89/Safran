@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Er brach auf“** (wajisa, וַיִּסַּע): Von *nasa* (נסע), „weiterziehen“. Das Wort gehört zum Leben mit Zelten.
-- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“.
+- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“ (φρέαρ τοῦ ὅρκου).
 
 **Für Fortgeschrittene**
 
@@ -19,7 +19,7 @@
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl.
+- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl (ἐν ὁράματι).
 - **„Jaakow, Jaakow“:** Der doppelte Anruf wie bei Awraham in 22,11 und bei Mosche in Exodus 3,4. Der Erzähler sagt im selben Satz „Jisrael“, Gott ruft den alten Namen.
 
 Schlagworte: Namen · Mehrzahl
@@ -58,7 +58,7 @@ Schlagworte: Infinitiv · Gegensatz
 
 **Für Anfänger**
 
-- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“.
+- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“ (Ἰωσήφ).
 - **„Ihre Kleinen“** (tappam, טַפָּם): *Taf* ist Einzahl und meint alle kleinen Kinder zusammen.
 
 **Für Fortgeschrittene**
@@ -142,7 +142,7 @@ Schlagworte: Namen · Listen
 **Für Profis**
 
 - **Jow oder Jaschuw?**
-  - *Lesarten:* „Jow“ (יוב) hat der hebräische Text, ähnlich wohl die Peschitta. „Jaschuw“ (ישוב) haben der Samaritaner und die Septuaginta.
+  - *Lesarten:* „Jow“ (יוב) hat der hebräische Text, ähnlich wohl die Peschitta. „Jaschuw“ (Ἰασούβ, ישוב) haben der Samaritaner und die Septuaginta.
   - *Wie kam es dazu?* Der Unterschied ist ein einziges Schin. Entweder fiel es hier aus, oder die anderen Zeugen glichen den Namen an Numeri 26,24 an.
   - *Urteil:* Wenham und Hamilton folgen dem Samaritaner und der Septuaginta. Beide verweisen auf Numeri 26,24 und 1 Chronik 7,1. Wenham deutet den Namen als „Möge (Gott) sich wieder zuwenden“.
 
@@ -221,7 +221,7 @@ Schlagworte: Passiv
 **Für Profis**
 
 - **Söhne oder Enkel Binjamins?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner sind alle zehn Söhne Binjamins. Die Septuaginta schiebt nach den ersten drei Namen ein: „Und die Söhne *Belas* waren …“ Gera, Naaman und die folgenden sind dort also Enkel. Ard ist ein Sohn Geras und damit Urenkel.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner sind alle zehn Söhne Binjamins. Die Septuaginta schiebt nach den ersten drei Namen ein: „Und die Söhne *Belas* waren …“ (υἱοὶ Βαλά) Gera, Naaman und die folgenden sind dort also Enkel. Ard ist ein Sohn Geras und damit Urenkel.
   - *Wie kam es dazu?* Entweder ging im Hebräischen eine kleine Überschrift verloren, oder die Septuaginta passte den Vers an andere Listen an. In 1 Chronik 8,3 ist Gera ein Sohn Belas, in Numeri 26,40 sind es Naaman und Ard.
   - *Urteil:* Wenham möchte die Worte „und die Söhne Belas waren“ wahrscheinlich ergänzen. Mathews kommt ohne Änderung aus: „Söhne“ kann auch allgemein „Nachkommen“ heißen. Ob *Echi*, *Muppim* und *Chuppim* andere Namen für Achiram, Schefufam und Chufam sind oder Schreibfehler, lässt er offen.
 
@@ -314,7 +314,7 @@ Schlagworte: Zahlen · Betonung · Textvarianten
 **Für Profis**
 
 - **„Weisen“, „erscheinen“ oder „begegnen“?**
-  - *Lesarten:* „Um zu weisen“ (להורת) hat der hebräische Text. Dasselbe Verb setzen Aquila („erleuchten“) und Symmachus („deutlich machen“) wohl voraus. „Um vor ihm zu *erscheinen*“ (להראות) haben der Samaritaner und die Peschitta. Die Septuaginta sagt: „um ihm zu *begegnen*“.
+  - *Lesarten:* „Um zu weisen“ (להורת) hat der hebräische Text. Dasselbe Verb setzen Aquila („erleuchten“, φωτίζειν) und Symmachus („deutlich machen“, δηλῶσαι) wohl voraus. „Um vor ihm zu *erscheinen*“ (להראות) haben der Samaritaner und die Peschitta. Die Septuaginta sagt: „um ihm zu *begegnen*“ (συναντῆσαι αὐτῷ).
   - *Wie kam es dazu?* „Weisen“ steht hier ohne Objekt, und das stört. Die anderen Lesarten erleichtern den Satz. Mathews sieht den Einfluss von Vers 29: „er erschien ihm“.
   - *Urteil:* Umstritten. Wenham hält „erscheinen“ für vielleicht besser. Speiser und Westermann bevorzugen die Septuaginta, und Hamilton sieht in Vers 29 die stärkste Stütze dafür. Er übersetzt aber den hebräischen Text. Auch Mathews behält ihn: Er sei ungewöhnlich, aber nicht zu schwierig.
 

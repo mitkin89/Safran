@@ -9,7 +9,7 @@
 
 - **Reihenfolge der Namen:** Awrams spätere Gegner stehen hier in der Folge des Alefbets: Alef, Alef, Kaf, Taw. In Vers 9 steht der Anführer Kedorlaomer vorn. Der Name kommt vor dem Titel, wie bei „König von“ üblich (Joüon S. 450).
 - **„König von *Gojim*“** (גּוֹיִם): Das kann „Völker“ heißen oder ein Name sein. HALOT nennt es unsicher und denkt eher an einen Ortsnamen. Auch Raschi zur Stelle sagt: Es ist ein Ort. Er heiße so, weil sich dort Menschen aus vielen Völkern sammelten.
-- **Übersetzungen:** Ein Name: Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. „Völker“: Targum Onkelos, Septuaginta. „Pamphylien“, eine Landschaft in Kleinasien: der Grieche Symmachus. Auch in diesem Namen steckt „Völker“ (P. R. Berger bei Wenham).
+- **Übersetzungen:** Ein Name: Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. „Völker“ (ἐθνῶν): Targum Onkelos, Septuaginta. „Pamphylien“ (Παμφυλίας), eine Landschaft in Kleinasien: der Grieche Symmachus. Auch in diesem Namen steckt „Völker“ (P. R. Berger bei Wenham).
 - **Übersetzungen:** „In den Tagen von“: Hirsch, Buber-Rosenzweig, Alter, Wenham. Nur „als“: Hamilton. Auch Speiser vermutet hinter den Worten ein akkadisches „als“. Alter lehnt das ab: Dann ginge verloren, dass hier ein Geschichtsbericht beginnt.
 - **Wer sind die Könige?** Den Namen *Tidal* (תִדְעָל) vergleicht HALOT mit dem hethitischen Königsnamen Tudchalija. *Amrafel* setzte man früher mit Hammurabi von Babylon gleich. Zu einer anderen Form von *Tidal* siehe unten.
 - **Ein Wort oder zwei?** Der samaritanische Text schreibt „Kedor Laomer“ getrennt. Die Masora verlangt *ein* Wort, das nicht auf zwei Zeilen verteilt werden darf (Codex Parma 3289).
@@ -17,7 +17,7 @@
 **Für Profis**
 
 - **Tidal oder Targal?**
-  - *Lesarten:* Der hebräische Text hat *Tidal* (תדעל). Die Septuaginta schreibt „Thargal“, die Peschitta „Tar‘il“. Beide lasen also ein Resch (תרעל).
+  - *Lesarten:* Der hebräische Text hat *Tidal* (תדעל). Die Septuaginta schreibt „Thargal“ (Θαργάλ), die Peschitta „Tar‘il“. Beide lasen also ein Resch (תרעל).
   - *Wie kam es dazu?* Dalet und Resch sehen fast gleich aus.
   - *Urteil:* Hamilton stützt das Dalet mit einem Fund. In Texten aus Ugarit wird der hethitische Königsname Tudchalija mit den Buchstaben t-d-ġ-l geschrieben, fast wie *Tidal*. Auch Wenham und Mathews erkennen in *Tidal* diesen Namen.
 
@@ -55,7 +55,7 @@ Schlagworte: Textvarianten
 
 - **„Sie verbündeten sich *hin zu*“** (chaweru el, חָבְרוּ אֶל): Das Verb heißt „sich verbinden“. Die Präposition „hin zu“ passt eher zu einer Bewegung. HALOT fasst beides zusammen: Sie zogen vereint dorthin.
 - **Übersetzungen:** *Nach* dem Tal hin: Hirsch, Wenham. *Im* Tal: Buber-Rosenzweig, Alter, Hamilton.
-- **„Tal Siddim“** (emek ha-siddim, עֵמֶק הַשִּׂדִּים): Buber-Rosenzweig, Alter, Wenham und Hamilton lassen den Namen stehen. Targum Onkelos und Hirsch hören „Feld“ (sade): „Ackertal“. So erklärt ihn auch Raschi zur Stelle. Die Septuaginta sagt „Salztal“, die Peschitta „Tal der Sodomiter“.
+- **„Tal Siddim“** (emek ha-siddim, עֵמֶק הַשִּׂדִּים): Buber-Rosenzweig, Alter, Wenham und Hamilton lassen den Namen stehen. Targum Onkelos und Hirsch hören „Feld“ (sade): „Ackertal“. So erklärt ihn auch Raschi zur Stelle. Die Septuaginta sagt „Salztal“ (τὴν φάραγγα τὴν ἁλυκήν), die Peschitta „Tal der Sodomiter“.
 - **Früher Tal, jetzt Meer:** „Das ist das Salzmeer“ spricht aus späterer Zeit. Der Satz setzt voraus, dass sich die Landschaft verändert hat. Raschi zur Stelle: Erst später floss das Meer in das Tal.
 
 ## Genesis 14,4
@@ -92,12 +92,12 @@ Schlagworte: Zahlen · Textvarianten
 - **„Er kam und die Könige“** (ba, בָּא): Das Verb steht in der Einzahl. Es richtet sich nach Kedorlaomer, der zuerst genannt ist.
 - **„In Ham“** (be-ham, בְּהָם): Ein Ort, der nur hier vorkommt. Mit He geschrieben ist er nicht Cham, Noachs Sohn. Andere alte Zeugen lasen anders (siehe unten). Die Masora hält die Vokale fest: *be-ham* ist einmalig (Vatikan, hebr. Hs. 14).
 - **Ortsnamen in der Zweizahl:** *Karnajim* klingt nach „zwei Hörner“, *Kirjatajim* nach „zwei Städte“. *Schawe* heißt „Ebene“. Buber-Rosenzweig übersetzen es, die anderen lassen es als Namen stehen.
-- **Völkernamen mit Bedeutung:** Aus *Susim* machen Targum Onkelos, Septuaginta und Peschitta „die Starken“, wohl von עזז. Raschi zur Stelle setzt sie mit den Samsummim aus Deuteronomium 2,20 gleich, ebenso HALOT. In *Emim* hört Targum Onkelos „Schrecken“ (ema).
+- **Völkernamen mit Bedeutung:** Aus *Susim* machen Targum Onkelos, Septuaginta und Peschitta „die Starken“ (ἔθνη ἰσχυρά), wohl von עזז. Raschi zur Stelle setzt sie mit den Samsummim aus Deuteronomium 2,20 gleich, ebenso HALOT. In *Emim* hört Targum Onkelos „Schrecken“ (ema).
 
 **Für Profis**
 
 - **In Ham, mit ihnen oder in Ammon?**
-  - *Lesarten:* „In *Ham*“ (בהם) lesen die Masoreten. „*Mit ihnen*“ sagt die Septuaginta, „*unter ihnen*“ die Peschitta. Der Samaritaner hat ein Chet (בחם). Das Genesis-Apokryphon aus Qumran sagt nach Wenham „in *Ammon*“.
+  - *Lesarten:* „In *Ham*“ (בהם) lesen die Masoreten. „*Mit ihnen*“ (ἅμα αὐτοῖς) sagt die Septuaginta, „*unter ihnen*“ die Peschitta. Der Samaritaner hat ein Chet (בחם). Das Genesis-Apokryphon aus Qumran sagt nach Wenham „in *Ammon*“.
   - *Wie kam es dazu?* „In Ham“ und „in ihnen“ haben dieselben Buchstaben, nur die Vokale sind andere. He und Chet ähneln sich in Form und Laut.
   - *Urteil:* Wenham und Mathews bleiben beim Ortsnamen. Wenham findet ihn heute noch in einem Ort südwestlich von Irbid in Jordanien.
 
@@ -113,7 +113,7 @@ Schlagworte: Textvarianten
 
 - **„Auf ihrem Gebirge Seir“** (be-hareram, בְּהַרְרָם): Wörtlich „auf ihrem Berg, Seir“. Der Name steht als Beifügung (Joüon S. 450). Der samaritanische Text hat „auf den Bergen von Seir“ (Waltke S. 159). Joüon erwägt auch, dass das Schluss-Mem gar nicht „ihr“ bedeutet, sondern eine alte Endung ist, deren Aufgabe unklar bleibt (S. 444).
 - **„An der Wüste“** (al ha-midbar, עַל־הַמִּדְבָּר): *Al* heißt hier „bei, am Rand von“, nicht „auf“.
-- **Übersetzungen:** „El-Paran“ (el paran, אֵיל פָּארָן) ist ein Name: Buber-Rosenzweig, Alter, Wenham, Hamilton. „Ebene“: Targum Onkelos, Hirsch. „Terebinthe“, also ein großer Baum wie in 12,6: Septuaginta, Peschitta. Raschi zur Stelle widerspricht dem Targum: *El* heißt nicht „Ebene“. Es ist der Name dieser Ebene.
+- **Übersetzungen:** „El-Paran“ (el paran, אֵיל פָּארָן) ist ein Name: Buber-Rosenzweig, Alter, Wenham, Hamilton. „Ebene“: Targum Onkelos, Hirsch. „Terebinthe“ (τερεμίνθου), also ein großer Baum wie in 12,6: Septuaginta, Peschitta. Raschi zur Stelle widerspricht dem Targum: *El* heißt nicht „Ebene“. Es ist der Name dieser Ebene.
 
 Schlagworte: Textvarianten · Apposition
 
@@ -126,14 +126,14 @@ Schlagworte: Textvarianten · Apposition
 
 **Für Fortgeschrittene**
 
-- **„Das ganze *Feld* des Amalekiters“** (sede, שְׂדֵה): Hier das Gebiet eines Volkes. Septuaginta und Peschitta haben „alle *Fürsten* Amaleks“ (siehe unten).
+- **„Das ganze *Feld* des Amalekiters“** (sede, שְׂדֵה): Hier das Gebiet eines Volkes. Septuaginta und Peschitta haben „alle *Fürsten* Amaleks“ (πάντας τοὺς ἄρχοντας Ἀμαλήκ) (siehe unten).
 - **Amalek vor Amalek:** Der Ahnherr wird erst in 36,12 geboren. Geschlagen wird also das Land, das später so heißt. So erklärt es schon Raschi zur Stelle.
 - **„Chazezon Tamar“** (חַצְצֹן תָּמָר): Der Name steht nur noch in 2 Chronik 20,2. Auf dieses zweite Vorkommen weist auch die Masora hin (Vatikan, hebr. Hs. 14). Dort wird der Ort erklärt: „das ist En-Gedi“. Targum Onkelos und Peschitta schreiben deshalb gleich „En-Gedi“. *Tamar* ist die Dattelpalme.
 
 **Für Profis**
 
 - **Das Gebiet oder die Fürsten?**
-  - *Lesarten:* „Das ganze *Gebiet* des Amalekiters“ (שדה) hat der hebräische Text. „Alle *Fürsten* der Amalekiter“ (שרי) lasen die Septuaginta und die Peschitta.
+  - *Lesarten:* „Das ganze *Gebiet* des Amalekiters“ (שדה) hat der hebräische Text. „Alle *Fürsten* der Amalekiter“ (πάντας τοὺς ἄρχοντας Ἀμαλήκ, שרי) lasen die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Dalet und Resch sehen sich ähnlich. Am Ende steht außerdem Jod statt He.
   - *Urteil:* Wenham übersetzt „Gebiet“. **Mit den „Fürsten“ werden Menschen geschlagen, mit dem „Gebiet“ zuerst ein Land.** Zu Raschis Erklärung des „Gebiets“ siehe oben.
 
@@ -173,7 +173,7 @@ Schlagworte: Textvarianten
 - **„Ins Gebirge“** (hera, הֶרָה): „Berg“ mit der Endung *-a*, die eine Richtung angibt. Ohne Artikel kommt diese Form nur hier vor (Joüon S. 257, vgl. Gesenius § 90i). Auch die Masora nennt sie einmalig (Vatikan, hebr. Hs. 14).
 - **„Sie *fielen* dorthin“** (wajippelu, וַיִּפְּלוּ): Kamen sie um oder ließen sie sich in die Gruben fallen? Der König von Sedom lebt in Vers 17 noch. Das spricht für ein Versteck, wenn er mitgemeint ist. „Fallen“ kann aber auch vom übrigen Heer gesagt sein. Raschi zur Stelle führt einen Midrasch an: Der König fiel hinein und kam durch ein Wunder heraus.
 - **Übersetzungen:** „Sie fielen hinein“: Hirsch, Wenham. Nur einige ihrer *Männer* fielen hinein: die NIV. Mit Absicht: Buber-Rosenzweig („warfen sie sich hinein“), Alter („sprangen“), Hamilton („versteckten sich“). Hamilton verweist auf 24,64. Dort „fällt“ Riwka vom Kamel, sie lässt sich also hinuntergleiten.
-- **„Der König von Sedom und Amora“:** Das klingt nach einem einzigen König. In Vers 2 und 8 sind es zwei. Der samaritanische Text, Septuaginta und Peschitta wiederholen deshalb: „und *der König von* Amora“.
+- **„Der König von Sedom und Amora“:** Das klingt nach einem einzigen König. In Vers 2 und 8 sind es zwei. Der samaritanische Text, Septuaginta und Peschitta wiederholen deshalb: „und *der König von* Amora“ (καὶ βασιλεὺς Γομόρρας).
 
 Schlagworte: Verdopplung · Übersetzungsfrage
 
@@ -187,7 +187,7 @@ Schlagworte: Verdopplung · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Wer nahm?** Zuletzt war von den Fliehenden die Rede. Das neue „sie“ sind ohne Ankündigung die Sieger.
-- **Habe oder Pferde?** Die Septuaginta übersetzt „die Reiterei“, ebenso in Vers 16. *Rechusch* ist hier ohne Waw geschrieben (רכש). Dieselben Buchstaben ergeben *rechesch*, „Reitpferde“, wie in 1 Könige 5,8.
+- **Habe oder Pferde?** Die Septuaginta übersetzt „die Reiterei“ (τὴν ἵππον), ebenso in Vers 16. *Rechusch* ist hier ohne Waw geschrieben (רכש). Dieselben Buchstaben ergeben *rechesch*, „Reitpferde“, wie in 1 Könige 5,8.
 - **Übersetzungen:** „Pferde“, wie die Septuaginta: Hamilton, auch in den Versen 16 und 21. „Habe, Besitz“: Hirsch, Buber-Rosenzweig, Alter, Wenham.
 
 ## Genesis 14,12
@@ -205,7 +205,7 @@ Schlagworte: Verdopplung · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“. Auch Raschi zur Stelle erklärt: Er kam von jenseits des Stromes. Daʿat Mikra versteht „Nachkomme Ewers“ (10,21).
+- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“ (τῷ περάτῃ). Auch Raschi zur Stelle erklärt: Er kam von jenseits des Stromes. Daʿat Mikra versteht „Nachkomme Ewers“ (10,21).
 - **„Bundesgenossen“** (baale werit, בַּעֲלֵי בְרִית): „Herren, Besitzer eines Bundes“ (Gesenius § 128u, Waltke S. 150).
 
 **Für Fortgeschrittene**
@@ -233,7 +233,7 @@ Schlagworte: Artikel · Namen
 **Für Profis**
 
 - **Leerte er aus, oder musterte er?**
-  - *Lesarten:* Der hebräische Text hat ein Verb mit Resch (וירק), eigentlich „er leerte aus“. Der Samaritaner hat Dalet (וידק). Die Septuaginta sagt „er zählte“ und las wohl ebenso.
+  - *Lesarten:* Der hebräische Text hat ein Verb mit Resch (וירק), eigentlich „er leerte aus“. Der Samaritaner hat Dalet (וידק). Die Septuaginta sagt „er zählte“ (ἠρίθμησεν) und las wohl ebenso.
   - *Wie kam es dazu?* Wieder wurden Dalet und Resch verwechselt. Beide Verben sind in dieser Bedeutung selten.
   - *Urteil:* Umstritten. Wenham hält die Lesart mit Dalet für möglich und vielleicht für besser. Er vergleicht ein akkadisches Verb für „Truppen aufbieten“. HALOT hält sie für wahrscheinlich. Hamilton kommt ohne Änderung aus: Ein ähnliches Verb in Psalm 2,1 könne „Truppen zusammenrufen“ heißen.
 
@@ -301,7 +301,7 @@ Schlagworte: Namen · Lamed
 **Für Fortgeschrittene**
 
 - **„Schöpfer“ oder „Eigentümer“?** (kone, קֹנֵה): Die Wurzel heißt meist „erwerben, besitzen“. HALOT und Joüon (S. 476) verstehen hier „Schöpfer“. HALOT verweist auf eine ganz ähnliche Wendung in phönizischen Inschriften. Chawa gebraucht dasselbe Verb in 4,1.
-- **Übersetzungen:** „Schöpfer“: Septuaginta, Wenham, Hamilton, die NJB. Hamilton verweist auf ugaritische Texte und auf Deuteronomium 32,6, wo das Verb neben „machen“ steht. „Eigner“ oder „Besitzer“: Targum Onkelos, Hirsch, Alter. Alters Grund: In der Bibel heißt das Verb fast immer „erwerben“. „Stifter“: Buber-Rosenzweig.
+- **Übersetzungen:** „Schöpfer“ (ὃς ἔκτισεν): Septuaginta, Wenham, Hamilton, die NJB. Hamilton verweist auf ugaritische Texte und auf Deuteronomium 32,6, wo das Verb neben „machen“ steht. „Eigner“ oder „Besitzer“: Targum Onkelos, Hirsch, Alter. Alters Grund: In der Bibel heißt das Verb fast immer „erwerben“. „Stifter“: Buber-Rosenzweig.
 - **„Himmel und Erde“ ohne Artikel:** In 1,1 stehen beide mit Artikel. Ohne ihn klingt der Segen altertümlich und feierlich (Waltke S. 250, Joüon S. 476).
 
 Schlagworte: Übersetzungsfrage · Artikel
@@ -347,7 +347,7 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter
 **Für Profis**
 
 - **Sprach Awram den Gottesnamen aus?**
-  - *Lesarten:* „Zum *EWIGEN*, dem höchsten Gott“ (אל יהוה אל עליון) hat der hebräische Text. Der Samaritaner hat „zu *Gott*, dem höchsten Gott“ (האלהים). In der Septuaginta, der Peschitta und nach Wenham auch im Genesis-Apokryphon steht nur „der höchste Gott“.
+  - *Lesarten:* „Zum *EWIGEN*, dem höchsten Gott“ (אל יהוה אל עליון) hat der hebräische Text. Der Samaritaner hat „zu *Gott*, dem höchsten Gott“ (האלהים). In der Septuaginta, der Peschitta und nach Wenham auch im Genesis-Apokryphon steht nur „der höchste Gott“ (τὸν θεὸν τὸν ὕψιστον).
   - *Wie kam es dazu?* Entweder kam der Name später dazu, oder er fiel weg, weil Malki-Zedek in Vers 19 ohne ihn spricht.
   - *Urteil:* Wenham hält den Namen eher für einen erklärenden Zusatz: Er sagt, dass Awram denselben Gott verehrte wie später Jisrael. Hamilton und Mathews legen den hebräischen Text aus, wie er steht. **Mit dem Namen sagt Awram selbst, wer der höchste Gott ist.**
 

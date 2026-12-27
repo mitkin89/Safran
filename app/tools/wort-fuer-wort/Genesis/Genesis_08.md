@@ -95,7 +95,7 @@ Schlagworte: Namen · Wortspiel · Zahlen
 **Für Profis**
 
 - **Kam der Rabe zurück?**
-  - *Lesarten:* Der hebräische Text sagt „hinausgehend und zurückkehrend“ (יצוא ושוב). Der Samaritaner und Targum Onkelos stimmen zu. Septuaginta und Peschitta sagen das Gegenteil: „und er kehrte *nicht* zurück“. Die Septuaginta nennt außerdem den Zweck: „um zu sehen, ob das Wasser nachgelassen hatte“.
+  - *Lesarten:* Der hebräische Text sagt „hinausgehend und zurückkehrend“ (יצוא ושוב). Der Samaritaner und Targum Onkelos stimmen zu. Septuaginta und Peschitta sagen das Gegenteil: „und er kehrte *nicht* zurück“ (οὐχ ὑπέστρεψεν). Die Septuaginta nennt außerdem den Zweck: „um zu sehen, ob das Wasser nachgelassen hatte“ (τοῦ ἰδεῖν εἰ κεκόπακεν τὸ ὕδωρ).
   - *Wie kam es dazu?* Der Zweck stammt aus Vers 8, wo er bei der Taube steht. Das „nicht“ gäbe hebräisch *welo schaw* (ולא שב) statt *waschow*. Vielleicht wollten die Übersetzer auch nur klären, dass der Rabe nicht wieder in die Arche kam.
   - *Urteil:* Mathews: Die Septuaginta hat das Hebräische missverstanden und verdeutlicht. Auch Cassuto findet das „nicht“ im Satz unpassend. Den Zweck beim Raben hält Wenham für eine Angleichung an Vers 8. **Im einen Fall kreist der Rabe, bis das Land trocken ist. Im anderen ist er sofort verschwunden.**
 
@@ -172,7 +172,7 @@ Schlagworte: Seltene Wörter
 
 **Für Anfänger**
 
-- **„Im 601. Jahr“** (be'achat wescheschmeot schana, בְּאַחַת וְשֵׁשׁ מֵאוֹת שָׁנָה): Gemeint ist Noachs Lebensjahr, siehe 7,11. Der Vers sagt es nicht eigens. Die Septuaginta ergänzt es: „im Leben Noachs“.
+- **„Im 601. Jahr“** (be'achat wescheschmeot schana, בְּאַחַת וְשֵׁשׁ מֵאוֹת שָׁנָה): Gemeint ist Noachs Lebensjahr, siehe 7,11. Der Vers sagt es nicht eigens. Die Septuaginta ergänzt es: „im Leben Noachs“ (ἐν τῇ ζωῇ τοῦ Νῶε).
 - **„Im ersten“** (barischon, בָּרִאשׁוֹן): Das Wort „Monat“ ist weggelassen.
 
 **Für Fortgeschrittene**
@@ -252,7 +252,7 @@ Schlagworte: Ketiv und Qere · Wortstellung
 **Für Profis**
 
 - **Vieh oder Kriechtiere?**
-  - *Lesarten:* Der hebräische Text zählt auf: „alles Wild, alles *Kriechende* (הרמש) und alle Vögel, alles, was sich regt“. An zweiter Stelle steht in der Septuaginta und der Peschitta „alles *Vieh*“ (הבהמה). Der Samaritaner ordnet um: Wild, Vögel, dann „alles Kriechende, das sich regt“.
+  - *Lesarten:* Der hebräische Text zählt auf: „alles Wild, alles *Kriechende* (הרמש) und alle Vögel, alles, was sich regt“. An zweiter Stelle steht in der Septuaginta und der Peschitta „alles *Vieh*“ (πάντα τὰ κτήνη, הבהמה). Der Samaritaner ordnet um: Wild, Vögel, dann „alles Kriechende, das sich regt“.
   - *Wie kam es dazu?* Drei ähnliche Glieder mit „alles“ geraten leicht durcheinander. Hendel vermutet, dass zwei Wörter die Plätze tauschten und die Reihe dann geflickt wurde. „Vieh“ kann aus den anderen Listen der Fluterzählung stammen.
   - *Urteil:* Hendel liest etwa wie der Samaritaner. Wenham neigt zum hebräischen Text und nennt einen Grund aus der Erzählung: Hätte Noach *alles* Vieh freigelassen, so hätte er in Vers 20 nichts zu opfern gehabt.
 
@@ -292,7 +292,7 @@ Schlagworte: Opfer · Gleiche Wurzel
 **Für Profis**
 
 - **Wegen des Menschen oder wegen seiner Werke?**
-  - *Lesarten:* „*Wegen* des Menschen“ (בעבור האדם) hat der hebräische Text, ebenso der Samaritaner. In der Septuaginta heißt es: „wegen der *Werke* der Menschen“. Ebenso übersetzt sie in 3,17.
+  - *Lesarten:* „*Wegen* des Menschen“ (בעבור האדם) hat der hebräische Text, ebenso der Samaritaner. In der Septuaginta heißt es: „wegen der *Werke* der Menschen“ (διὰ τὰ ἔργα τῶν ἀνθρώπων). Ebenso übersetzt sie in 3,17.
   - *Wie kam es dazu?* Vielleicht sah der Übersetzer in *ba'awur* die Wurzel „arbeiten, tun“ (עבד). Dalet und Resch sind leicht zu verwechseln. Oder er wollte nur verdeutlichen, was an dem Menschen den Fluch verdient. Sicher ist es nicht.
   - *Urteil:* Mathews nimmt es als Erklärung der Septuaginta. Wenham, Hamilton und Hendel übersetzen den hebräischen Text.
 
@@ -316,7 +316,7 @@ Schlagworte: Übersetzungsfrage · Wortspiel · Opfer · Textvarianten
 **Für Profis**
 
 - **Gehört „noch“ in den Vers?**
-  - *Lesarten:* Der hebräische Vers beginnt mit „*noch* alle Tage der Erde“ (עד כל ימי הארץ). In der Septuaginta fehlt „noch“: „Alle Tage der Erde sollen Saat und Ernte … nicht aufhören.“ Einige ihrer Handschriften haben es (bei Field).
+  - *Lesarten:* Der hebräische Vers beginnt mit „*noch* alle Tage der Erde“ (עד כל ימי הארץ). In der Septuaginta fehlt „noch“: „Alle Tage der Erde sollen Saat und Ernte … nicht aufhören.“ Einige ihrer Handschriften haben es (ἔτι) (bei Field).
   - *Wie kam es dazu?* In Vers 21 steht „noch“ (עוד) zweimal, jedes Mal mit „nicht“ zusammen: „nicht mehr“. Das Wort könnte von dort herüberklingen.
   - *Urteil:* Hendel hält das für möglich und lässt „noch“ weg. Alter, Wenham und Hamilton behalten es und hören darin das „solange“.
 

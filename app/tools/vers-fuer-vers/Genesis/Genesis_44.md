@@ -118,7 +118,7 @@ Jehuda gibt Jaakows Worte aus 42,38 wieder. Daʿat Mikra verweist auf Raschi, de
 - *Ein Spiel mit dem „Gesicht“ (פָּנִים)?* Josef hatte gedroht, sie würden ohne Binjamin sein Gesicht nicht sehen (V. 23). Der Vater klagt, sie nähmen ihm den Sohn „von meinem Gesicht weg“ (מֵעִם פָּנַי). Um vor das eine Gesicht zu kommen, muss Binjamin von dem anderen fort (nach Mathews).
 
 **30–31 Sieht der Vater, dass der Knabe fehlt, so stirbt er.**
-Beider Leben ist miteinander verbunden. Daʿat Mikra vergleicht die Liebe zwischen Jonatan und David (1 Sam 18,1). „Mit uns“ (אִתָּנוּ) fehlt in Vers 31 im hebräischen Text, die Septuaginta, die samaritanische Überlieferung und die Peschitta haben es (Sarna, ähnlich Alter).
+Beider Leben ist miteinander verbunden. Daʿat Mikra vergleicht die Liebe zwischen Jonatan und David (1 Sam 18,1). „Mit uns“ (אִתָּנוּ) fehlt in Vers 31 im hebräischen Text, die Septuaginta (μεθ’ ἡμῶν), die samaritanische Überlieferung und die Peschitta haben es (Sarna, ähnlich Alter).
 - *Wer trägt die Schuld am Tod des Vaters?* Jehuda sagt „deine Knechte“ (עֲבָדֶיךָ), also die Brüder. So versteht es auch Daʿat Mikra. Sarna hört dahinter den Vorwurf an Josef, er sei verantwortlich.
 
 **32 Jehuda erklärt, dass er für Binjamin gebürgt hat.**

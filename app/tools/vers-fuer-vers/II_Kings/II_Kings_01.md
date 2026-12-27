@@ -39,7 +39,7 @@ Der König von Israel sucht Rat bei einem Gott der Philister. Einen Propheten im
 - *Wer war Baal-Sewuw?* *Baal Sewuw* (hier בְּבַעַל זְבוּב) heißt „Herr der Fliegen“. Außerhalb der Bibel hat man diesen Namen bisher nicht gefunden (Cogan/Tadmor).
   - Ein Gott gegen Fliegen: Er sollte sie vertreiben und damit die Krankheiten, die sie bringen. Daʿat Mikra nennt diese Erklärung. McKenzie wendet ein, dass der König gestürzt ist und an keiner Seuche leidet.
   - Ein verdrehter Name: Das halten Alter und McKenzie für wahrscheinlich, auch Alex Israel und Daʿat Mikra führen es an. In den Texten aus Ugarit trägt Baal den Titel *zbl*, „Fürst“. Aus „Baal, der Fürst“ hätte man spöttisch „Baal, die Fliege“ gemacht. Ähnlich wurde in anderen Namen aus *Baal* das Wort *boschet* (בֹּשֶׁת), „Schande“. Und Schlomo nennt den Tempel *bet sewul* (בֵּית זְבֻל), ein erhabenes Haus (1 Kön 8,13).
-  - Was spricht dagegen? Schon die Septuaginta übersetzt „Baal Fliege“, der Name ist also alt. Und dass in Ekron gerade der „Fürst Baal“ verehrt wurde, ist nach Cogan/Tadmor noch nicht erwiesen.
+  - Was spricht dagegen? Schon die Septuaginta übersetzt „Baal Fliege“ (Βάαλ μυῖαν), der Name ist also alt. Und dass in Ekron gerade der „Fürst Baal“ verehrt wurde, ist nach Cogan/Tadmor noch nicht erwiesen.
 - *Wo lag Ekron?* Es war die nördlichste der fünf Philisterstädte (Jos 13,3). Heute ist es der Hügel Tel Mikne. Ausgräber fanden dort eine Weihinschrift, in der ein „Fürst von Ekron“ genannt wird. Seitdem ist die Lage gesichert (McKenzie).
 - *Warum ist das so schlimm? Götzendienst gab es doch schon vorher.* Alex Israel sieht darin einen Schritt über Achaw hinaus. Eine Gesandtschaft zu einem fremden Heiligtum blieb nicht geheim. Die Nachbarn erfuhren: Israels König traut seinem eigenen Gott nichts zu. Sogar Jerowam und Achaw hatten in der Not Gottes Propheten befragt (1 Kön 14,1–3; 20,13–14).
 - *Das Gegenstück in Kap. 8:* Dort liegt der König von Aram krank. Auch er schickt einen Boten, und zwar zu Elischa, um „den Ewigen zu befragen“. Er gebraucht fast dieselben Worte: „Werde ich mich von dieser Krankheit erholen?“ (8,8). Der Fremde sucht den Gott Israels, der König Israels sucht einen fremden Gott (Alex Israel, Helfgot, Daʿat Mikra).
@@ -61,7 +61,7 @@ Während die Boten des Königs losgehen, ist Gottes Bote schon unterwegs.
 
 **4 Darum spricht der Ewige so: ‚Von dem Bett, auf das du gestiegen bist, kommst du nicht mehr herunter. Du musst sterben.‘“ Und Elijahu geht.**
 Achasja wollte wissen, ob er leben wird. Hier ist die Antwort.
-- *Hat Elijahu den Auftrag ausgeführt?* Das wird nicht erzählt. Es heißt nur „und Elijahu ging“, *wa-jelech Elijja* (וַיֵּלֶךְ אֵלִיָּה). Die Septuaginta ergänzt: „und er sprach zu ihnen“. McKenzie hält das für ursprünglich. Im hebräischen Text erfahren wir es erst aus dem Bericht der Boten (V. 6). Das ist kein Versehen: Die wichtigste Szene wird aufgehoben, bis der König sie zu hören bekommt. Das steigert die Spannung (Cogan/Tadmor, ähnlich Alex Israel).
+- *Hat Elijahu den Auftrag ausgeführt?* Das wird nicht erzählt. Es heißt nur „und Elijahu ging“, *wa-jelech Elijja* (וַיֵּלֶךְ אֵלִיָּה). Die Septuaginta ergänzt: „und er sprach zu ihnen“ (καὶ εἶπεν πρὸς αὐτούς). McKenzie hält das für ursprünglich. Im hebräischen Text erfahren wir es erst aus dem Bericht der Boten (V. 6). Das ist kein Versehen: Die wichtigste Szene wird aufgehoben, bis der König sie zu hören bekommt. Das steigert die Spannung (Cogan/Tadmor, ähnlich Alex Israel).
 
 **5 Die Boten kommen zu ihm zurück. Er fragt sie: „Warum seid ihr schon zurück?“**
 Bis Ekron und wieder nach Hause hätten sie Tage gebraucht. Der König merkt sofort, dass etwas nicht stimmt.
@@ -113,12 +113,12 @@ Einundfünfzig Menschen sind tot, und Achasja schickt die nächsten. Um seine ei
 - *Was ist jetzt anders?* Ein Wort kommt hinzu: *mehera* (מְהֵרָה), „schnell“. Und der Hauptmann sagt „so spricht der König“, *ko amar ha-melech* (כֹּה־אָמַר הַמֶּלֶךְ). Genauso klingt der Prophet, wenn er sagt: „So spricht der Ewige“, wieder mit *ko amar* (V. 4). Zwei Herren sprechen durch ihre Boten.
 - *Mutig oder ängstlich?* Beim ersten hieß es „er stieg hinauf“, *wa-jaal* (וַיַּעַל), hier steht „er hob an“, *wa-jaan* (וַיַּעַן).
   - Er bleibt unten stehen und schreit: So Malbim und Daʿat Mikra. Hinter dem forschen Befehl könnte Angst stecken (Alex Israel).
-  - Ein anderer Wortlaut: In der Septuaginta heißt es auch hier „er stieg hinauf und sprach“. Dann verhält sich der zweite wie der erste. Cogan/Tadmor ziehen das vor. Die beiden hebräischen Wörter unterscheiden sich nur in einem Buchstaben.
+  - Ein anderer Wortlaut: In der Septuaginta heißt es auch hier „er stieg hinauf und sprach“ (ἀνέβη καὶ ἐλάλησεν). Dann verhält sich der zweite wie der erste. Cogan/Tadmor ziehen das vor. Die beiden hebräischen Wörter unterscheiden sich nur in einem Buchstaben.
 
 **12 Elijahu antwortet ihnen: „Wenn ich der Mann Gottes bin, dann soll Feuer vom Himmel herabkommen und dich und deine Fünfzig verzehren!“ Da kommt Gottesfeuer vom Himmel herab und verzehrt ihn und seine Fünfzig.**
 Wort für Wort dasselbe, mit kleinen Abweichungen.
 - *Ein Wortspiel:* Der Hauptmann sagt „*Mann* Gottes“, *isch ha-elohim* (אִישׁ הָאֱלֹהִים). Es kommt „*Feuer* Gottes“, *esch elohim* (אֵשׁ־אֱלֹהִים). Beides klingt fast gleich (Daʿat Mikra, Cogan/Tadmor). „Feuer Gottes“ kann auch einfach „gewaltiges Feuer“ bedeuten (Cogan/Tadmor, Olam ha-Tanach) oder einen Blitz (Daʿat Mikra). In der Septuaginta fehlt „Gottes“ an dieser Stelle.
-- *Zu wem spricht er?* „Zu ihnen“, *alehem* (אֲלֵיהֶם). Diesmal stehen alle unten am Berg, darum hören es auch die Soldaten (Daʿat Mikra). Die Septuaginta liest „zu ihm“.
+- *Zu wem spricht er?* „Zu ihnen“, *alehem* (אֲלֵיהֶם). Diesmal stehen alle unten am Berg, darum hören es auch die Soldaten (Daʿat Mikra). Die Septuaginta liest „zu ihm“ (πρὸς αὐτόν).
 
 **13–14 Der König schickt einen dritten Hauptmann mit seinen Fünfzig. Der steigt hinauf, kommt heran, fällt vor Elijahu auf die Knie und fleht ihn an: „Mann Gottes, lass doch mein Leben und das Leben dieser fünfzig, deiner Knechte, kostbar sein in deinen Augen! Feuer ist vom Himmel herabgekommen und hat die beiden ersten Hauptleute mit ihren Fünfzig verzehrt. Nun lass mein Leben kostbar sein in deinen Augen!“**
 Zum ersten Mal in diesem Kapitel spricht jemand über Menschenleben.

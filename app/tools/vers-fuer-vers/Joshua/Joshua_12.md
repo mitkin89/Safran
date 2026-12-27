@@ -36,7 +36,7 @@ Ogs Reich schließt im Norden an. Der Baschan ist das fruchtbare Hochland nördl
   - Alter führt die Vermutung an, *Refaïm* (רְפָאִים) habe zuerst eine Truppe besonderer Kämpfer bezeichnet.
   - In Ugarit heißen so die toten Könige, die man zu Festmählern ruft. Auch Jeschajahu kennt die „Refaïm“ als tote Herrscher in der Unterwelt (Jes 14,9). Dozeman folgert: Mit Og stirbt auch die Vorstellung, dass Könige ihre Macht von göttlichen Ahnen haben. Mehr zu Dtn 2,10–11 und 3,11.
 - *Wer waren Geschur und Maacha?* Zwei kleine Völker auf dem Golan. Israel vertrieb sie nicht (13,13). Zur Zeit Davids hatten beide eigene Könige (Olam ha-Tanach). Mehr dazu zu 13,13 und Dtn 3,14.
-- *Eine andere Lesart:* Im Hebräischen beginnt V. 4 etwas holprig mit „und das Gebiet“, *ugewul* (וּגְבוּל). Daʿat Mikra zieht das Wort eher zum Vers davor. Die Septuaginta sagt einfach „und Og“ (Olam ha-Tanach, Dozeman).
+- *Eine andere Lesart:* Im Hebräischen beginnt V. 4 etwas holprig mit „und das Gebiet“, *ugewul* (וּגְבוּל). Daʿat Mikra zieht das Wort eher zum Vers davor. Die Septuaginta sagt einfach „und Og“ (καὶ Ὤγ) (Olam ha-Tanach, Dozeman).
 
 **6 Mosche, der Diener des Ewigen, und die Israeliten haben sie geschlagen. Mosche, der Diener des Ewigen, gab das Land den Stämmen Reuwen und Gad und dem halben Stamm Menasche zum Besitz.**
 Der Vers fasst zusammen, was Num 21 und 32 erzählen.
@@ -92,13 +92,13 @@ Von Kämpfen um diese vier Orte erzählt das Buch nichts (Daʿat Mikra).
 - *Was fand man in Afek?* Fünf Paläste aus rund fünfhundert Jahren, einer über dem anderen. Im 13. Jh. v. saß hier offenbar ein ägyptischer Statthalter. Im Schutt lag ein Brief aus der syrischen Handelsstadt Ugarit an einen hohen ägyptischen Beamten. Noch im selben Jahrhundert wurde der Palast zerstört (Olam ha-Tanach, ähnlich Kitchen).
 - *Ein König „von Scharon“?* Eine Stadt dieses Namens kennt man nicht. Scharon heißt die Ebene an der Küste zwischen Jarkon und Karmel. *Laschscharon* (לַשָּׁרוֹן) kann auch heißen „der zum Scharon gehört“.
   - Zwei Könige: So steht es im hebräischen Text. Daʿat Mikra versteht darunter einen König, der über eine Gegend herrschte.
-  - Einer: Die Septuaginta liest „der König von Afek im Scharon“. Der Zusatz würde dieses Afek von anderen unterscheiden (Dozeman, Olam ha-Tanach). Ähnlich heißt es in V. 22 „Jokneam am Karmel“.
+  - Einer: Die Septuaginta liest „der König von Afek im Scharon“ (βασιλέα Ἀφὲκ τῆς Σαρών). Der Zusatz würde dieses Afek von anderen unterscheiden (Dozeman, Olam ha-Tanach). Ähnlich heißt es in V. 22 „Jokneam am Karmel“.
 
 **19–20 Der König von Madon: einer. Der König von Hazor: einer. Der König von Schimron-Meron: einer. Der König von Achschaf: einer.**
 Das sind die Verbündeten aus 11,1. Dort steht auch, wo ihre Städte lagen.
 - *Was ist Schimron-Meron?* Im Hebräischen steht *Schimron Meron* (שִׁמְרוֹן מְראוֹן). In 11,1 hieß es nur Schimron.
   - Eine Stadt mit Doppelnamen: So versteht es Dozeman als Möglichkeit. Der Zusatz könnte sie von einem anderen Schimron unterscheiden (bei Daʿat Mikra).
-  - Zwei Städte: So die Septuaginta, die zwei Könige zählt. Auch Daʿat Mikra neigt dazu. Meron wäre dann Merom, an dessen Wassern die Schlacht stattfand (11,5).
+  - Zwei Städte: So die Septuaginta, die zwei Könige (βασιλέα Συμοών, βασιλέα Μαρρών) zählt. Auch Daʿat Mikra neigt dazu. Meron wäre dann Merom, an dessen Wassern die Schlacht stattfand (11,5).
 
 **21–22 Der König von Taanach: einer. Der König von Megiddo: einer. Der König von Kedesch: einer. Der König von Jokneam am Karmel: einer.**
 Vier Städte im Norden, mindestens drei davon am Rand der Jesreelebene. Wer sie hielt, beherrschte die Wege durch das Land.
@@ -117,7 +117,7 @@ Mit der Summe schließt das Lied und mit ihm der erste große Teil des Buches.
 - *Wer ist der „König von Gojim“?* Olam ha-Tanach nennt es ein Rätsel. *Gojim* (גּוֹיִם) heißt einfach „Völker“.
   - Ein Volk dieses Namens: So Daʿat Mikra. Schon Awraham bekam es mit einem „König von Gojim“ zu tun (Gen 14,1). Ein Teil davon könnte in Galiläa gewohnt haben, wo es später den Ort Charoschet ha-Gojim gab (Ri 4,2).
   - Ein Gemisch verschiedener Völker: So andere (bei Daʿat Mikra).
-- *Und welches Gilgal?* Wohl nicht das Lager bei Jericho, denn die Liste ist hier schon im Norden. Manche denken an ein Gilgal am See Kinneret (bei Daʿat Mikra). Die Septuaginta hat stattdessen „Galiläa“. Dann dächte man an das „Galiläa der Völker“ in Jes 8,23 (Olam ha-Tanach, Dozeman; auch Daʿat Mikra hält es für möglich).
+- *Und welches Gilgal?* Wohl nicht das Lager bei Jericho, denn die Liste ist hier schon im Norden. Manche denken an ein Gilgal am See Kinneret (bei Daʿat Mikra). Die Septuaginta hat stattdessen „Galiläa“ (τῆς Γαλιλαίας). Dann dächte man an das „Galiläa der Völker“ in Jes 8,23 (Olam ha-Tanach, Dozeman; auch Daʿat Mikra hält es für möglich).
 - *Was geschah mit Dor?* Der Hafen blieb noch lange in fremder Hand (17,11–12). Um 1100 v. saßen dort die Tjeker, eines der Seevölker. Das weiß man aus der Reiseerzählung des Ägypters Wenamun. Israel herrschte dort wohl erst unter David und Schlomo (Olam ha-Tanach).
 - *Warum endet die Liste mit Tirza?* Weil sie wieder in der Mitte des Landes ankommen soll, wo sie angefangen hat. So liest es Olam ha-Tanach.
   - Die Stadt: Meist setzt man sie mit dem Tell el-Fara gleich, etwa neun Kilometer nordöstlich von Sichem (Olam ha-Tanach). Sie war einmal die Hauptstadt des Nordreichs (1 Kön 15,21; 16,23).

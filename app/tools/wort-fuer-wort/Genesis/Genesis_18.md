@@ -140,7 +140,7 @@ Schlagworte: Masora · Auslassung
 **Für Profis**
 
 - **Wer war hinter wem?**
-  - *Lesarten:* „Und *er* war hinter ihm“ (והוא אחריו) hat der hebräische Text. „Und *sie* war hinter ihm“ (והיא אחריו), also Sara, haben der Samaritaner und die Septuaginta. In der Peschitta steht: „und er war hinter *ihr*“.
+  - *Lesarten:* „Und *er* war hinter ihm“ (והוא אחריו) hat der hebräische Text. „Und *sie* war hinter ihm“ (οὖσα ὄπισθεν αὐτοῦ, והיא אחריו), also Sara, haben der Samaritaner und die Septuaginta. In der Peschitta steht: „und er war hinter *ihr*“.
   - *Wie kam es dazu?* „Er“ und „sie“ unterscheiden sich nur in einem Buchstaben, Waw oder Jod. Beide sahen in alten Handschriften fast gleich aus. Außerdem ist gerade von Sara die Rede. Da liegt „sie“ nahe.
   - *Urteil:* Wenham übersetzt den hebräischen Text, lässt die Frage aber offen. Wichtig ist ihm, was beide Lesarten sagen: Der Sprecher kann Sara nicht sehen. **Trotzdem weiß er, dass sie lacht.**
 
@@ -170,7 +170,7 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 - **„Nachdem ich verbraucht bin“** (beloti, בְלֹתִי): Das Verb gilt sonst auch für abgetragene Kleider.
 - **„Lust“** (edna, עֶדְנָה): Das Wort steht nur hier. Es gehört zur Wurzel „angenehm leben“. HALOT übersetzt „Lust“. Luzzatto lehnt das ab: Gemeint sei, dass die Haut wieder weich und zart wird. Sarna versteht „Feuchtigkeit“, denn das ist der Gegensatz zu „verbraucht“.
 - **Übersetzungen:** „*Lust*“ oder „Genuss“: Alter, Wenham, Hamilton, NJPS. Hamilton denkt an die Liebe von Mann und Frau, Wenham auch an die Freude, Mutter zu sein. Hamilton und Alter hören dazu den Namen *Eden*. „*Befriedigung*“: Hirsch. „*Üppigkeit*“: Buber-Rosenzweig. „*Jugend*“: Targum Onkelos, ebenso die Peschitta.
-- **Ein anderer Satz in der Septuaginta:** Sara sagt dort, es sei ihr „noch nicht“ geschehen „bis jetzt“. Der Übersetzer las wohl עד הנה, „bis hierher“, statt עדנה.
+- **Ein anderer Satz in der Septuaginta:** Sara sagt dort, es sei ihr „noch nicht“ (οὔπω) geschehen „bis jetzt“ (ἕως τοῦ νῦν). Der Übersetzer las wohl עד הנה, „bis hierher“, statt עדנה.
 - **Frage ohne Fragewort:** „Mir wurde Lust zuteil“ steht im Perfekt. Joüon hört eine erstaunte Frage: „*Sollte* ich noch Lust erlebt haben?“ (S. 336).
 
 Schlagworte: Seltene Wörter · Frage
@@ -256,7 +256,7 @@ Schlagworte: Wortspiel · Namen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wo doch Awraham …“:** Das „und“ knüpft an die Frage davor an. Es nennt, was gegen das Verbergen spricht (Joüon S. 602).
-- **„Gesegnet werden“ oder „sich segnen“?** (weniwrechu, וְנִבְרְכוּ): Der Nifal lässt beides zu. Die Septuaginta übersetzt passiv. HALOT versteht: Die Völker wünschen sich einen Segen, wie Awraham ihn hat. **Davon hängt ab, ob Awraham den Völkern Segen bringt oder ihnen als Vorbild des Segens gilt.** Dieselbe Form steht in 12,3 und 28,14.
+- **„Gesegnet werden“ oder „sich segnen“?** (weniwrechu, וְנִבְרְכוּ): Der Nifal lässt beides zu. Die Septuaginta übersetzt passiv (ἐνευλογηθήσονται). HALOT versteht: Die Völker wünschen sich einen Segen, wie Awraham ihn hat. **Davon hängt ab, ob Awraham den Völkern Segen bringt oder ihnen als Vorbild des Segens gilt.** Dieselbe Form steht in 12,3 und 28,14.
 - **Übersetzungen:** „*Sich* segnen“: Buber-Rosenzweig, NJPS. „Segen *finden*“: Wenham. „Gesegnet *werden*“: Hirsch, Alter, Hamilton. Targum Onkelos: „um seinetwillen gesegnet“.
 
 Schlagworte: Nifal · Übersetzungsfrage
@@ -271,14 +271,14 @@ Schlagworte: Nifal · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Damit“ oder „dass“?** (lema'an ascher, לְמַעַן אֲשֶׁר): Der Ausdruck nennt ein Ziel (Waltke S. 639): Gott hat Awraham erwählt, *damit* er seine Kinder anweist. Raschi zur Stelle lehnt „ich weiß, dass er …“ ab: Dazu passe das Wort *lema'an* nicht.
-- **Übersetzungen:** „Erkannt, *damit* er“: Buber-Rosenzweig. Andere sagen, was „erkennen“ hier meint: „*erwählt*“ (Wenham, NIV), „*herausgehoben*“ (NJPS, NJB, NAB), „in die Arme geschlossen“ (Alter), „mein besonderes Augenmerk auf ihn gerichtet“ (Hirsch), „einen *Bund* mit ihm geschlossen“ (Hamilton). Hamilton verweist auf alte Verträge: Dort „kennt“ ein Großkönig den, den er als seinen Diener anerkennt. „Ich weiß, *dass* er“: Targum Onkelos, dazu Septuaginta und Peschitta. **Davon hängt ab, ob Awrahams Erziehung das *Ziel* der Erwählung ist oder ob Gott sie nur voraussieht.**
+- **Übersetzungen:** „Erkannt, *damit* er“: Buber-Rosenzweig. Andere sagen, was „erkennen“ hier meint: „*erwählt*“ (Wenham, NIV), „*herausgehoben*“ (NJPS, NJB, NAB), „in die Arme geschlossen“ (Alter), „mein besonderes Augenmerk auf ihn gerichtet“ (Hirsch), „einen *Bund* mit ihm geschlossen“ (Hamilton). Hamilton verweist auf alte Verträge: Dort „kennt“ ein Großkönig den, den er als seinen Diener anerkennt. „Ich weiß, *dass* er“: Targum Onkelos, dazu Septuaginta (ᾔδειν γὰρ ὅτι) und Peschitta. **Davon hängt ab, ob Awrahams Erziehung das *Ziel* der Erwählung ist oder ob Gott sie nur voraussieht.**
 - **„Den Weg bewahren, *indem* sie Recht tun“** (la'assot, לַעֲשׂוֹת): Der Infinitiv sagt nicht, wozu, sondern wie (Joüon S. 407).
 - **Zweimal „damit“:** Das erste gilt Awrahams Aufgabe, das zweite Gottes Zusage.
 
 **Für Profis**
 
 - **„Ihn erkannt“ oder „gewusst“?**
-  - *Lesarten:* „Ich habe *ihn* erkannt“ (ידעתיו) hat der hebräische Text. Nur „ich habe erkannt“ (ידעתי) hat der Samaritaner. Auch Septuaginta und Vulgata haben kein „ihn“; die Septuaginta sagt: „Ich wusste, dass er gebieten wird.“ Die Peschitta sagt: „Ich weiß *von ihm*, dass er gebieten wird.“
+  - *Lesarten:* „Ich habe *ihn* erkannt“ (ידעתיו) hat der hebräische Text. Nur „ich habe erkannt“ (ידעתי) hat der Samaritaner. Auch Septuaginta und Vulgata haben kein „ihn“; die Septuaginta sagt: „Ich wusste, dass er gebieten wird.“ (ᾔδειν γὰρ ὅτι συντάξει) Die Peschitta sagt: „Ich weiß *von ihm*, dass er gebieten wird.“
   - *Wie kam es dazu?* Der Unterschied ist ein Waw am Wortende. Ohne „ihn“ wird aus dem Erwählen ein bloßes Wissen, und der Satz wird leichter.
   - *Urteil:* Wenham übersetzt nach dem hebräischen Text: „Ich habe ihn erwählt.“ Er vergleicht Amos 3,2, wo „erkennen“ ebenfalls „erwählen“ heißt. **Es geht darum, ob Gott Awraham eine Aufgabe gibt oder nur sein Verhalten kennt.**
 
@@ -435,7 +435,7 @@ Schlagworte: Zahlen · Bedingungssatz
 **Für Profis**
 
 - **„Nicht tun“ oder „nicht vernichten“?**
-  - *Lesarten:* „Ich werde es nicht *tun*“ (אעשה) hat der hebräische Text hier und in Vers 30. „Ich werde nicht *vernichten*“ (אשחית) hat der Samaritaner an beiden Stellen, ebenso Septuaginta und Peschitta.
+  - *Lesarten:* „Ich werde es nicht *tun*“ (אעשה) hat der hebräische Text hier und in Vers 30. „Ich werde nicht *vernichten*“ (οὐ μὴ ἀπολέσω, אשחית) hat der Samaritaner an beiden Stellen, ebenso Septuaginta und Peschitta.
   - *Wie kam es dazu?* In den Versen 28, 31 und 32 steht „vernichten“. Die anderen Zeugen gleichen die beiden abweichenden Antworten an.
   - *Urteil:* Wenham hält „vernichten“ für eine solche Angleichung. Den Wechsel im hebräischen Text findet er sinnvoll: Erst sagt Gott das blasse „tun“, in Vers 31 kehrt das harte „vernichten“ zurück. Awraham merkt daran, dass er nicht mehr viel weiter bitten kann.
 

@@ -67,7 +67,7 @@ Daʿat Mikra nennt den Vers dunkel und voller Schwierigkeiten.
 - *Warum wird die Lade erwähnt?* Als Hinweis, woher die Stimme kommt. Auch zu Mosche sprach Gott von dort, zwischen den beiden Cherubim über der Lade (Ex 25,22; Num 7,89; Daʿat Mikra). Im nächsten Kapitel wird die Lade geraubt.
 - *Wie sah eine Lampe damals aus?* Im Haushalt nahm man eine flache Tonschale von zehn bis fünfzehn Zentimetern Breite. Der Rand war an einer Stelle zu einer Rinne zusammengedrückt, darin lag der Docht, meist aus Flachs. Gebrannt wurde am liebsten Olivenöl. In Dan fand man auch eine Lampe mit sieben Schnäbeln auf einem Fuß. Die Leuchten im Heiligtum fassten viel mehr Öl und wurden täglich versorgt (Olam ha-Tanach).
 - *Klingt das Bild noch einmal an?* Ja, bei David. Seine Männer lassen ihn nicht mehr in den Kampf, damit er „die Leuchte Israels nicht auslöscht“, *ner Jisrael* (נֵר יִשְׂרָאֵל, 2 Sam 21,17). David selbst singt: „Du bist meine Leuchte, Ewiger“, *neri* (נֵירִי, 2 Sam 22,29). Daʿat Mikra (Einleitung) zieht eine Linie durch das ganze Buch: Israels Leuchte brennt, weil sie an Gottes Leuchte entzündet ist.
-- *Alte Textzeugen:* Die Septuaginta sagt „bevor die Leuchte Gottes hergerichtet wurde“. Auch das meint wohl den frühen Morgen, denn dann versorgte man den Leuchter (Ex 30,7).
+- *Alte Textzeugen:* Die Septuaginta sagt „bevor die Leuchte Gottes hergerichtet wurde“ (ἐπισκευασθῆναι). Auch das meint wohl den frühen Morgen, denn dann versorgte man den Leuchter (Ex 30,7).
 
 **4–5 Der Ewige rief Schmuel. Er sagte: „Hier bin ich!“ und lief zu Eli: „Hier bin ich, du hast mich gerufen.“ Der sagte: „Ich habe nicht gerufen. Leg dich wieder hin.“ Da ging er und legte sich hin.**
 Zum ersten Mal in diesem Buch hören wir Gott selbst rufen. Der Gerufene antwortet sofort, nur dem Falschen.
@@ -115,7 +115,7 @@ Bis jetzt war nur eine Stimme da. Nun „kommt“ Gott, *wa-jawo* (וַיָּב�
   - Er ist noch nicht sicher: So Raschi (bei Daʿat Mikra). Vielleicht ist es doch eine andere Stimme. Auch Olam ha-Tanach meint, dass er es kaum fassen kann.
 - *Warum kommt Gott zu ihm, während Mosche zu Gott gehen musste?* Ein Midrasch antwortet mit Schmuels späterem Leben. Mosche saß an einem Ort, und die Leute kamen zu ihm (Ex 18,13). Schmuel aber zog selbst von Stadt zu Stadt, um Recht zu sprechen (7,16). Wer zu den Menschen geht, zu dem kommt Gott (Schemot Rabba 16,4).
 - *Welche Wörter tragen diese Szene?* In V. 1–10 kommt „rufen“, *kara*, elfmal vor, etwa in *wa-jikra* (וַיִּקְרָא), und „liegen“, *schachaw*, siebenmal, etwa in *schochew* (שֹׁכֵב; Daʿat Mikra). Rufen und Liegen, Rufen und Liegen: So hört man, wie sich die Nacht hinzieht.
-- *Alte Textzeugen:* Die Septuaginta wiederholt den Namen hier nicht, denn sie hatte ihn schon in V. 4 und 6 doppelt. Gott „rief ihn wie die anderen Male“. In der syrischen Peschitta sagt Schmuel doch „Rede, *Ewiger*“, genau wie Eli es ihm beigebracht hatte.
+- *Alte Textzeugen:* Die Septuaginta wiederholt den Namen hier nicht, denn sie hatte ihn schon in V. 4 und 6 doppelt. Gott „rief ihn wie die anderen Male“ (ὡς ἅπαξ καὶ ἅπαξ). In der syrischen Peschitta sagt Schmuel doch „Rede, *Ewiger*“, genau wie Eli es ihm beigebracht hatte.
 
 **11 Der Ewige sagte zu Schmuel: „Sieh, ich tue etwas in Israel. Jedem, der davon hört, werden beide Ohren gellen.“**
 Die erste Botschaft, die Schmuel empfängt, ist eine schlimme. Alter sieht darin einen Vorgeschmack: Schmuel wird Israel und Schaul noch oft Hartes sagen müssen.
@@ -151,7 +151,7 @@ Hier steht, was Eli vorgeworfen wird: Er wusste davon, *jada* (יָדַע), und 
   - Israel: So Ibn Esra (bei Bazak). Auch Daʿat Mikra nennt zuerst das Volk, danach die Deutung der Weisen. Wer so liest, braucht keine Änderung. Die Söhne behandelten das Volk verächtlich. Bazak gefällt daran, dass es wieder um das Unrecht an Menschen geht.
   - Die Söhne selbst: So Ralbag. Das Volk verfluchte Elis Söhne, weil es von ihnen beraubt wurde, und Eli wusste davon.
 - *Haben die Schreiber den Text wirklich geändert?* Darüber denkt schon die Tradition verschieden (bei Bazak). Ältere Midraschim sagen, die Schrift selbst habe sich schonend ausgedrückt. Andere sprechen von einer späteren Verbesserung durch die Männer der Großen Versammlung. Der Kommentar Minchat Schai lehnt das zweite entschieden ab.
-- *Alte Textzeugen:* Die Septuaginta sagt offen: Seine Söhne redeten schlecht über *Gott*. Die syrische Peschitta nennt dagegen das *Volk*. Beide Deutungen sind also sehr alt. In der Septuaginta fehlt außerdem, dass Eli davon *wusste*. Dort heißt es nur „wegen der Schuld seiner Söhne“. Der hebräische Text klagt also Eli selbst deutlicher an.
+- *Alte Textzeugen:* Die Septuaginta sagt offen: Seine Söhne redeten schlecht über *Gott* (κακολογοῦντες θεόν). Die syrische Peschitta nennt dagegen das *Volk*. Beide Deutungen sind also sehr alt. In der Septuaginta fehlt außerdem, dass Eli davon *wusste*. Dort heißt es nur „wegen der Schuld seiner Söhne“ (ἐν ἀδικίαις υἱῶν αὐτοῦ). Der hebräische Text klagt also Eli selbst deutlicher an.
 - *Welches Wort kehrt wieder?* Der Gottesmann hatte gesagt: „Wer mich verachtet, wird gering“, *jekallu* (יֵקָלּוּ, 2,30). „Sie verachten“, *mekalelim* (מְקַלְלִים), kommt von derselben Wurzel (Bazak, Daʿat Mikra).
 
 **14 „Darum habe ich dem Haus Eli geschworen: Die Schuld des Hauses Eli wird durch kein Schlachtopfer und keine Speisegabe gesühnt, für immer.“**
@@ -174,7 +174,7 @@ Nach dieser Nacht tut er, was er jeden Morgen tut.
 - *Wovor hat er Angst?* Der Mann, der ihn erzogen hat, wird gerichtet, und er soll es ihm sagen. Er schweigt aus Achtung vor seinem Lehrer (Daʿat Mikra, Einleitung).
 - *War Schmuel später mutiger?* Ja. Seine erste Botschaft galt dem Richter Eli, seine letzte an einen Führer dem König Schaul. Dem sagt er die Wahrheit ins Gesicht. Aber auch da betet er vorher die ganze Nacht (15,11). Er wurde damit zum Vorbild der Propheten, die Königen widersprachen (Daʿat Mikra, Einleitung).
 - *Was ist eine* mara*?* So heißt hier die nächtliche Botschaft, *ha-mara* (הַמַּרְאָה): eine prophetische Erscheinung. Das Wort kommt von „sehen“, obwohl Schmuel vor allem etwas gehört hat (Alter). Daʿat Mikra unterscheidet es von dem ähnlichen Wort *marʾe* (מַרְאֶה): So klar habe nur Mosche Gott wahrgenommen (Num 12,6–8).
-- *Alte Textzeugen:* Die Septuaginta fügt ein: Er stand am Morgen früh auf. Bei uns folgt das Öffnen der Türen direkt auf das Liegen.
+- *Alte Textzeugen:* Die Septuaginta fügt ein: Er stand am Morgen früh auf (ὤρθρισεν). Bei uns folgt das Öffnen der Türen direkt auf das Liegen.
 
 **16 Eli rief Schmuel und sagte: „Schmuel, mein Sohn!“ Er sagte: „Hier bin ich.“**
 Diesmal ruft wirklich Eli.
@@ -202,7 +202,7 @@ Eli hört das Urteil und nimmt es an. In diesem Satz steckt eine der schwersten 
   - Der junge Schmuel wächst heran und ist „gut“ angesehen bei Gott und den Menschen, *wa-tow* (וָטוֹב, 2,26).
   - Gott will Israel „Gutes tun“, *jetiw* (יֵיטִיב, 2,32).
   - Jetzt überlässt Eli es Gott, was „gut“ ist, *ha-tow* (הַטּוֹב).
-- *Alte Textzeugen:* Die Septuaginta und die Peschitta schreiben deutlicher: „Und *Eli* sagte“.
+- *Alte Textzeugen:* Die Septuaginta und die Peschitta schreiben deutlicher: „Und *Eli* sagte“ (καὶ εἶπεν Ηλι).
 
 **19 Schmuel wuchs heran, und der Ewige war mit ihm. Keines von seinen Worten ließ er zur Erde fallen.**
 Ab hier heißt Schmuel nicht mehr „der Junge“, *ha-naar* (הַנַּעַר). Er ist erwachsen (Daʿat Mikra).
@@ -230,4 +230,4 @@ Die Stille aus V. 1 ist vorbei. Was in jener Nacht geschah, war kein einmaliges 
 - *Eine seltene Form:* Gewöhnlich heißt „erscheinen“ *le-heraot* (לְהֵרָאוֹת, 1 Kön 18,2). Hier steht *le-heraoh* (לְהֵרָאֹה), ebenso in Ri 13,21. Daʿat Mikra erklärt die Endung mit dem Klang: Sie reimt sich fast auf „in Schilo“, *be-Schilo* (בְשִׁלֹה), das gleich danach kommt.
 - *Wie lange ging das so?* Bis Schilo fiel. Das geschah nach der Schlacht in Kap. 4 (Olam ha-Tanach). Für Daʿat Mikra sind es die letzten Tage dieses Heiligtums. Es sollte ein Ort sein, an dem Gott mit Menschen spricht. Kurz vor dem Ende wird es das noch einmal, durch einen Jungen und nicht durch die Priester.
 - *Gehört der nächste Satz noch dazu?* „Schmuels Wort erging an ganz Israel“ (4,1) kann der Schluss dieser Geschichte sein. So liest es Alter (mehr zu 4,1).
-- *Alte Textzeugen:* Die Septuaginta ist hier länger. Sie sagt noch einmal, dass man Schmuel von einem Ende des Landes bis zum anderen als Propheten anerkannte. Dann folgt: „Eli war sehr alt, und seine Söhne gingen immer weiter, und ihr Weg war böse vor dem Ewigen.“ Damit steht der gute Schüler ein letztes Mal neben den schlechten Söhnen (Daʿat Mikra, Olam ha-Tanach). Olam ha-Tanach hält den Satz für eine Zutat. Nach V. 20 brauche es diesen Vergleich nicht mehr, denn Schmuel stehe längst über Elis Haus.
+- *Alte Textzeugen:* Die Septuaginta ist hier länger. Sie sagt noch einmal, dass man Schmuel von einem Ende des Landes bis zum anderen (ἀπ’ ἄκρων τῆς γῆς καὶ ἕως ἄκρων) als Propheten anerkannte. Dann folgt: „Eli war sehr alt, und seine Söhne gingen immer weiter, und ihr Weg war böse vor dem Ewigen.“ Damit steht der gute Schüler ein letztes Mal neben den schlechten Söhnen (Daʿat Mikra, Olam ha-Tanach). Olam ha-Tanach hält den Satz für eine Zutat. Nach V. 20 brauche es diesen Vergleich nicht mehr, denn Schmuel stehe längst über Elis Haus.

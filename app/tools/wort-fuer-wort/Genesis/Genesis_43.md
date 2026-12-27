@@ -131,7 +131,7 @@ Schlagworte: Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Sarna stützt das mit Exodus 15,2 und mit Namen wie Simri. Die Septuaginta hat „Früchte“.
+- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Sarna stützt das mit Exodus 15,2 und mit Namen wie Simri. Die Septuaginta hat „Früchte“ (καρπῶν).
 - **Übersetzungen:** Was *gepriesen* wird: Targum Onkelos, Hirsch, Buber-Rosenzweig („Preis des Landes“). Die *besten Erzeugnisse*: Alter, Wenham, Hamilton, HALOT. Alter hält auch ein Wort für „Zweig, Trieb“ für möglich. Die *Düfte* des Landes: Y. Avishur (bei Hamilton).
 - **Balsam, *nechot* und *lot*:** Dieselben drei Waren trugen in 37,25 die Kamele der Händler, die Josef mitnahmen. *Nechot* und *lot* stehen nur an diesen beiden Stellen. Beides sind duftende Pflanzenharze. Welche Pflanzen gemeint sind, ist unsicher. *Lot* gibt man oft mit „Ladanum“ wieder.
 - **„Honig“** (dewasch, דְּבַשׁ): Das Wort meint Bienenhonig, wohl aber auch eingekochten Sirup aus Datteln oder Trauben (HALOT).
@@ -178,7 +178,7 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter
 **Für Profis**
 
 - **Der „andere“ oder der „eine“ Bruder?**
-  - *Lesarten:* „Euren *anderen* Bruder“ (אחר) steht im hebräischen Text. Der Samaritaner und die Septuaginta haben „euren *einen* Bruder“ (האחד), also Schimon.
+  - *Lesarten:* „Euren *anderen* Bruder“ (אחר) steht im hebräischen Text. Der Samaritaner und die Septuaginta haben „euren *einen* Bruder“ (τὸν ἀδελφὸν ὑμῶν τὸν ἕνα, האחד), also Schimon.
   - *Wie kam es dazu?* Resch und Dalet sehen sich sehr ähnlich. „Der eine“ klingt außerdem an 42,19 und 42,33 an, wo „einer“ als Pfand dableibt.
   - *Urteil:* Hamilton hält „der eine“ für eine Glättung, weil bei „anderen“ der Artikel fehlt. Nötig sei sie nicht, denn „anderer“ ist schon von sich aus bestimmt. Er nennt auch M. Margalit: Man sagte „anderer“, wenn man einen bekannten Namen nicht aussprechen wollte. **Mit „anderer“ bleibt offen, wen Jaakow meint. So konnte der Midrasch an Josef denken.**
 
@@ -231,12 +231,12 @@ Schlagworte: Infinitiv · Wortspiel
 - **„Um sich auf uns zu wälzen“** (lehitgolel, לְהִתְגֹּלֵל): Bild für „überfallen“. Danach folgt gleich „sich auf uns werfen“ (lehitnappel, לְהִתְנַפֵּל). Beide Verben zeigen, wie die Angst wächst. Targum Onkelos hört in „wälzen“ das *Herrschen*: „um sich über uns zum Herrn zu machen“.
 - **„Das Geld, das *zurückkam*“** (ha-schaw, הַשָּׁב): Eine Kal-Form, als wäre das Geld von selbst zurückgekehrt. In Vers 12 hieß es „das zurück*gebrachte*“. So liest der samaritanische Text auch hier.
 - **„Und unsere Esel“:** Sie stehen ganz am Schluss, nach der Versklavung.
-- **Übersetzungen:** *Überfallen*, mit Gewalt: Alter, Wenham, Hamilton. Einen *Vorwand* gegen uns suchen: mehrere englische Übersetzungen (bei Alter), ähnlich die Septuaginta („falsch anklagen“). Alter hält auch das für möglich. Weil danach „sich auf uns werfen“ folgt, übersetzt er aber mit „überfallen“.
+- **Übersetzungen:** *Überfallen*, mit Gewalt: Alter, Wenham, Hamilton. Einen *Vorwand* gegen uns suchen: mehrere englische Übersetzungen (bei Alter), ähnlich die Septuaginta („falsch anklagen“, συκοφαντῆσαι). Alter hält auch das für möglich. Weil danach „sich auf uns werfen“ folgt, übersetzt er aber mit „überfallen“.
 
 **Für Profis**
 
 - **„Sie fürchteten sich“ oder „sie sahen“?**
-  - *Lesarten:* „Die Männer *fürchteten* sich“ (וייראו) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „Als die Männer *sahen*“.
+  - *Lesarten:* „Die Männer *fürchteten* sich“ (וייראו) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „Als die Männer *sahen*“ (ἰδόντες).
   - *Wie kam es dazu?* Die beiden Verben unterscheiden sich fast nur durch ein Jod. In 42,35 stehen sie nebeneinander.
   - *Urteil:* Alter und Hamilton bleiben bei der Furcht. A. Sperber (bei Hamilton) versteht auch den hebräischen Text als „sehen“, das zweite Jod sei nur eine Lesehilfe. Wenham übersetzt ebenfalls „als sie sahen“.
 
@@ -304,7 +304,7 @@ Schlagworte: Passiv · Textvarianten
 **Für Profis**
 
 - **„Gott eures Vaters“ oder „eurer Väter“?**
-  - *Lesarten:* „Eures *Vaters*“ (אביכם) steht im hebräischen Text, „eurer *Väter*“ (אבותיכם) beim Samaritaner und in der Septuaginta.
+  - *Lesarten:* „Eures *Vaters*“ (אביכם) steht im hebräischen Text, „eurer *Väter*“ (τῶν πατέρων ὑμῶν, אבותיכם) beim Samaritaner und in der Septuaginta.
   - *Wie kam es dazu?* Es geht nur um wenige Buchstaben in der Wortmitte. G. R. Driver (bei Hamilton) vermutet, dass die Schreiber solche Buchstaben manchmal wegließen, um abzukürzen.
   - *Urteil:* Offen. Alter und Hamilton übersetzen „eures Vaters“, Wenham „eurer Väter“, ohne es zu begründen. **Entweder meint der Verwalter Jaakow oder alle Vorfahren.**
 
@@ -383,7 +383,7 @@ Schlagworte: Masora
 **Für Profis**
 
 - **Segnet Josef den Vater?**
-  - *Lesarten:* Nach „er lebt noch“ haben der Samaritaner und die Septuaginta: „Und er sagte: Gesegnet sei jener Mann von Gott“ (ברוך האיש ההוא לאלהים). Im hebräischen Text fehlt das.
+  - *Lesarten:* Nach „er lebt noch“ haben der Samaritaner und die Septuaginta: „Und er sagte: Gesegnet sei jener Mann von Gott“ (εὐλογητὸς ὁ ἄνθρωπος ἐκεῖνος τῷ θεῷ, ברוך האיש ההוא לאלהים). Im hebräischen Text fehlt das.
   - *Wie kam es dazu?* Mit dem Zusatz hat die Verneigung einen klaren Anlass: Die Brüder danken für den Segen. Und Josef übergeht den Vater nicht, während er gleich danach Binjamin segnet.
   - *Urteil:* Luzzatto hält den Satz für eine Ergänzung von Lesern, denen Josefs Schweigen unhöflich schien. Wenham und Hamilton erwähnen ihn nur in den Anmerkungen und übersetzen ohne ihn.
 
@@ -414,7 +414,7 @@ Schlagworte: Ketiv und Qere · Textvarianten
 - **„Sein Erbarmen glühte“** (nichmeru rachamaw, נִכְמְרוּ רַחֲמָיו): Ein seltenes Verb, viermal im Tanach. Raschi zur Stelle erklärt es mit „heiß werden“. Mit „Erbarmen“ steht es wieder in 1 Könige 3,26, bei der Mutter vor Schelomo (Salomo).
 - **Dasselbe Wort wie in Jaakows Gebet:** „Erbarmen“ hatte er in Vers 14 für seine Söhne erbeten.
 - **„Er beeilte sich“** (wajemaher, וַיְמַהֵר): Sonst folgt oft, *was* jemand eilig tut. Hier steht das Verb allein. Josef bricht ab.
-- **Übersetzungen:** Sein *Eingeweide* glühte: Buber-Rosenzweig, wie schon die griechischen Übersetzungen. Seine *Gefühle*: Hirsch, Alter. Seine *Zuneigung* kochte hoch: Wenham.
+- **Übersetzungen:** Sein *Eingeweide* glühte: Buber-Rosenzweig, wie schon die griechischen Übersetzungen (ἔντερα, σπλάγχνα). Seine *Gefühle*: Hirsch, Alter. Seine *Zuneigung* kochte hoch: Wenham.
 
 Schlagworte: Seltene Wörter · Bildsprache
 
@@ -463,7 +463,7 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“. Septuaginta und Peschitta haben wohl die Mehrzahl gelesen: „*sie* trugen auf“.
+- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“. Septuaginta und Peschitta haben wohl die Mehrzahl gelesen: „*sie* trugen auf“ (ἦραν).
 - **„Größer *als*“** (watterew … mi-, וַתֵּרֶב … מִ): Ein Verb „groß sein“ mit *min* ergibt den Vergleich (Joüon S. 490).
 - **„Sie wurden trunken“** (wajischkeru, וַיִּשְׁכְּרוּ): Dasselbe Verb wie bei Noach in 9,21. HALOT schwankt: Unter „trinken“ heißt es dort von dieser Stelle, dass sie fröhlich zechten, unter dem Verb selbst, dass sie betrunken wurden.
 - **Übersetzungen:** Sie wurden *betrunken*: Hirsch, Buber-Rosenzweig, Alter. Milder: Wenham („sie waren fröhlich“), Hamilton („sie feierten“). E. A. Speiser (bei Hamilton) denkt an ein heiteres, aber nicht unbedingt unanständiges Trinken.

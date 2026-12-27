@@ -152,7 +152,7 @@ Schlagworte: Gebet · Leitwort
 
 - **„Im Bösen“** (be-raa, בְּרָעָה): *Raa* ist „Übel, Unheil“ und „Bosheit“. Entweder reden die Ägypter vom *Ergebnis*, „zum Unglück“, oder von der *Absicht*, „in böser Absicht“. **Davon hängt ab, ob sie Gott Misslingen vorwerfen oder Tücke.** Am Versende heißt *raa* sicher „Unheil“.
 - **Übersetzungen:** „Zum Unglück“ oder „Unheil“: Mendelssohn, Zunz-Bibel, Goldschmidt. „In böser Absicht“ oder „im Bösen“: Philippson, Hirsch, Buber-Rosenzweig, HALOT.
-- **Vermiedene Reue:** Die Septuaginta sagt statt „lass es dir leid sein“ nur „sei gnädig“, die Peschitta „lass dich versöhnen“.
+- **Vermiedene Reue:** Die Septuaginta sagt statt „lass es dir leid sein“ nur „sei gnädig“ (ἵλεως γενοῦ), die Peschitta „lass dich versöhnen“.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
 
@@ -166,7 +166,7 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Schwur bei sich selbst:** In Genesis 22,16 sagt Gott: „*Bei mir* habe ich geschworen.“ Raschi zur Stelle erklärt, was Mosche daraus macht: Himmel und Erde vergehen, du nicht, also besteht auch der Schwur.
-- **„Jisrael“ statt „Jaakow“:** Sonst nennt die Väterreihe im Exodus Jaakow, so in 3,6. Der samaritanische Text und wohl auch die Septuaginta haben ihn hier ebenfalls.
+- **„Jisrael“ statt „Jaakow“:** Sonst nennt die Väterreihe im Exodus Jaakow, so in 3,6. Der samaritanische Text und wohl auch die Septuaginta (Ἰακώβ) haben ihn hier ebenfalls.
 
 Schlagworte: Schwur · Pausa · Namen
 
@@ -316,7 +316,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - ***Parua*:** Das Verb steht sonst für das aufgelöste Haar, so in Numeri 5,18 bei der Frau, die der Untreue verdächtigt wird. Pharao warf Mosche und Aharon in 5,4 mit derselben Wurzel vor, das Volk von der Arbeit *loszumachen*. Raschi zur Stelle hört „*entblößt*“: Die Schande des Volkes liegt offen.
-- **„Zur Schmach“** (le-schimza, לְשִׁמְצָה): Das Wort steht nur hier. Drei Wege: Erstens *Hohn, Schadenfreude*, so wohl die Septuaginta und eher auch HALOT. Zweitens *schlechter Ruf*, so Onkelos und die Peschitta. Dazu passt das nachbiblische *schemez*. Drittens *Geflüster*, nach *schemez* in Ijob 4,12. In jedem Fall haben die Gegner etwas zu reden.
+- **„Zur Schmach“** (le-schimza, לְשִׁמְצָה): Das Wort steht nur hier. Drei Wege: Erstens *Hohn, Schadenfreude*, so wohl die Septuaginta (ἐπίχαρμα) und eher auch HALOT. Zweitens *schlechter Ruf*, so Onkelos und die Peschitta. Dazu passt das nachbiblische *schemez*. Drittens *Geflüster*, nach *schemez* in Ijob 4,12. In jedem Fall haben die Gegner etwas zu reden.
 - **Übersetzungen:** „Schmach“: Mendelssohn, Philippson. „Verruf“: Zunz-Bibel. „Höhnung“: Goldschmidt. „Gezischel“: Buber-Rosenzweig. „Sittliche Schwäche“: Hirsch.
 - **„Bei ihren Gegnern“** (be-kamehem, בְּקָמֵיהֶם): Von „aufstehen“ (קום): „die gegen sie Aufstehenden“. Das Kof wird in diesem Wort nach alter Überlieferung in besonderer Gestalt geschrieben (Gesenius § 5n).
 
@@ -362,7 +362,7 @@ Schlagworte: Recht
 
 **Für Fortgeschrittene**
 
-- **Befehl oder Rückblick?** Die Form ist doppeldeutig. Als Kal ist sie ein Befehl: „Füllt eure Hand!“, so auch in 1 Könige 18,34. Als Piel wäre sie Perfekt: „*Man hat* eure Hand gefüllt“. So steht sie in Numeri 32,11. Raschi zur Stelle spricht die Lewiten an: Durch diese Tat werdet ihr eingesetzt. Raschbam entscheidet sich für die Vergangenheit, ebenso Luzzatto: Niemand setzt sich selbst in ein Amt ein. Die Septuaginta sagt wohl „ihr habt gefüllt“. Targum Onkelos und alle sechs deutschen Übersetzungen haben den Befehl. **Davon hängt ab, ob das Amt der Lewiten hier erst gefordert wird oder schon verdient ist.**
+- **Befehl oder Rückblick?** Die Form ist doppeldeutig. Als Kal ist sie ein Befehl: „Füllt eure Hand!“, so auch in 1 Könige 18,34. Als Piel wäre sie Perfekt: „*Man hat* eure Hand gefüllt“. So steht sie in Numeri 32,11. Raschi zur Stelle spricht die Lewiten an: Durch diese Tat werdet ihr eingesetzt. Raschbam entscheidet sich für die Vergangenheit, ebenso Luzzatto: Niemand setzt sich selbst in ein Amt ein. Die Septuaginta sagt wohl „ihr habt gefüllt“ (ἐπληρώσατε). Targum Onkelos und alle sechs deutschen Übersetzungen haben den Befehl. **Davon hängt ab, ob das Amt der Lewiten hier erst gefordert wird oder schon verdient ist.**
 - **„Gegen seinen Sohn“** (bi-wno, בִּבְנוֹ): *Be-* heißt oft „in, mit“, bei Feindschaft „gegen“. Buber-Rosenzweig bleiben beim „mit“.
 
 Schlagworte: Übersetzungsfrage · Priester
@@ -396,7 +396,7 @@ Schlagworte: Sühne · Gebet
 
 **Für Fortgeschrittene**
 
-- **Der abgebrochene Satz:** Auf „wenn du vergibst“ folgt kein „dann“. Man denkt sich „so ist es gut“ dazu (Joüon S. 594). So erklärt es schon Raschi zur Stelle. Der samaritanische Text ergänzt „so vergib!“, wohl auch die Septuaginta. Oder *im* leitet einen Wunsch ein: „*Wenn du doch* vergäbst!“ Dann fehlt nichts. **Davon hängt ab, ob Mosche verstummt oder bittet.**
+- **Der abgebrochene Satz:** Auf „wenn du vergibst“ folgt kein „dann“. Man denkt sich „so ist es gut“ dazu (Joüon S. 594). So erklärt es schon Raschi zur Stelle. Der samaritanische Text ergänzt „so vergib!“, wohl auch die Septuaginta (ἄφες). Oder *im* leitet einen Wunsch ein: „*Wenn du doch* vergäbst!“ Dann fehlt nichts. **Davon hängt ab, ob Mosche verstummt oder bittet.**
 - **Übersetzungen:** Ein Wunsch: Mendelssohn („Wenn du doch …“), Zunz-Bibel, Goldschmidt. Ein Satz, der abbricht: Hirsch, Buber-Rosenzweig.
 - **Welches Buch?** (sifrecha, סִפְרְךָ) Raschi: die Tora, in der Mosches Name dann nicht stehen soll. Raschbam: das Buch des Lebens, nach Jesaja 4,3. In Psalm 69,29 steht dabei dasselbe Verb „auslöschen“. **Davon hängt ab, ob Mosche seinen Namen anbietet oder sein Leben.**
 

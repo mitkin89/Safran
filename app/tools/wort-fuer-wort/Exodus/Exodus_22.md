@@ -92,7 +92,7 @@ Schlagworte: Recht
 
 - **„Vor Gott“ oder „vor die Richter“?** (el ha-elohim, אֶל־הָאֱלֹהִים) Dieselbe Frage wie in 21,6. Raschi zur Stelle: vor die Richter, um zu schwören. Cassuto: Es ist ein alter Ausdruck für das Gericht, das in Gottes Namen urteilt. HALOT bleibt bei der Bedeutung „Gott“. **Davon hängt ab, ob ein Gericht prüft oder ob der Mann vor Gott für sich einsteht.**
 - **Übersetzungen:** „Richter“: Targum Onkelos, Mendelssohn („göttlichen Richter“), Zunz-Bibel, ebenso die Peschitta. „Gott“ oder „Gottschaft“: Philippson, Hirsch, Goldschmidt. „Gottgericht“: Buber-Rosenzweig.
-- **„Ob nicht“ oder „dass nicht“?** (im lo, אִם־לֹא) Nach einem Schwur bedeutet *im lo* gerade „gewiss ja“ (siehe Karte „Schwören mit „wenn““). Das passt hier nicht. Luzzatto versteht darum: Man untersucht, *ob* er zugegriffen hat. Auch Joüon sieht keine Schwurformel (S. 575). Die Septuaginta ergänzt „und er soll schwören“.
+- **„Ob nicht“ oder „dass nicht“?** (im lo, אִם־לֹא) Nach einem Schwur bedeutet *im lo* gerade „gewiss ja“ (siehe Karte „Schwören mit „wenn““). Das passt hier nicht. Luzzatto versteht darum: Man untersucht, *ob* er zugegriffen hat. Auch Joüon sieht keine Schwurformel (S. 575). Die Septuaginta ergänzt „und er soll schwören“ (καὶ ὀμεῖται).
 - **Übersetzungen:** „*Dass* er nicht“: Mendelssohn, Zunz-Bibel, Philippson. „*Ob* er nicht“: Goldschmidt, Buber-Rosenzweig.
 
 Schlagworte: Übersetzungsfrage · Recht
@@ -161,7 +161,7 @@ Schlagworte: Verdoppeltes Verb
 
 **Für Fortgeschrittene**
 
-- **„Als Zeugen“ oder „bis zu“?** (ed, עֵד) Mit langem e heißt das Wort „Zeuge, Zeugnis“. Raschbam: Er bringt ein Stück des Tieres als Beweis. So rettet der Hirt in Amos 3,12 zwei Beine und ein Stück vom Ohr. Raschi zur Stelle denkt an menschliche Zeugen. Die Septuaginta las dieselben Buchstaben als *ad*, „bis“: Er führt ihn „*bis zum* Gerissenen“.
+- **„Als Zeugen“ oder „bis zu“?** (ed, עֵד) Mit langem e heißt das Wort „Zeuge, Zeugnis“. Raschbam: Er bringt ein Stück des Tieres als Beweis. So rettet der Hirt in Amos 3,12 zwei Beine und ein Stück vom Ohr. Raschi zur Stelle denkt an menschliche Zeugen. Die Septuaginta las dieselben Buchstaben als *ad*, „bis“: Er führt ihn „*bis zum* Gerissenen“ (ἐπὶ τὴν θήραν).
 - **Übersetzungen:** Das Tier selbst als „Zeugnis“, „Zeuge“ oder „Beweis“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Menschliche Zeugen: Targum Onkelos. Offen, „durch Zeugnis“ oder „einen Beweis“: Mendelssohn, Hirsch.
 
 Schlagworte: Vokale entscheiden · Übersetzungsfrage

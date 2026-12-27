@@ -30,7 +30,7 @@ König Achaw hätte gern den Weinberg neben seinem Palast in Jesreel. Nawot, der
 - *Wo liegt Jesreel?* Auf einem Hügel am Rand der großen Ebene, etwa fünfzehn Kilometer östlich von Megiddo. Man blickt weit nach Osten, woher die Aramäer kamen. Ausgrabungen fanden eine große befestigte Anlage mit Türmen und Tor aus dem 9. Jh. v., also aus Achaws Zeit (Cogan), und einen etwa sechs Meter breiten Graben um die Stadt (Olam ha-Tanach).
 - *Was für ein Name ist Nawot?* *Nawot* (נָבוֹת) heißt in der Bibel sonst niemand. Einige denken an „sprießen“ (Olam ha-Tanach). Helfgot hört ein Wortspiel mit *nachalat awotai* (נַחֲלַת אֲבֹתַי), „Erbe meiner Väter“ (V. 3): Der Mann heißt fast so wie das, wofür er stirbt.
 - *Ein Weinberg beginnt manche Geschichte:* Mit denselben Worten *kerem haja* (כֶּרֶם הָיָה), „ein Weinberg gehörte …“, beginnt Jeschajahus Lied (Jes 5,1). Auch dort geht es darum, dass aus Recht Unrecht wird (Daʿat Mikra zur Sprache).
-- *Eine andere Lesart:* Die Septuaginta sagt „neben der *Tenne* Achaws“ statt „neben dem Palast“. Olam ha-Tanach hält das für einen Versuch, den Vers an 2 Kön 9 anzugleichen. In V. 2 sagt Achaw ja selbst: „neben meinem Haus“.
+- *Eine andere Lesart:* Die Septuaginta sagt „neben der *Tenne* Achaws“ (παρὰ τῷ ἅλῳ) statt „neben dem Palast“. Olam ha-Tanach hält das für einen Versuch, den Vers an 2 Kön 9 anzugleichen. In V. 2 sagt Achaw ja selbst: „neben meinem Haus“.
 
 **2 Achaw sagt zu Nawot: „Gib mir deinen Weinberg, ich möchte einen Gemüsegarten daraus machen, denn er liegt gleich neben meinem Haus. Ich gebe dir dafür einen besseren Weinberg. Oder wenn es dir lieber ist, zahle ich dir, was er wert ist.“**
 Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründe. Er bietet sogar mehr, als das Land wert ist (Olam ha-Tanach, Alex Israel, Alter).
@@ -54,7 +54,7 @@ Das klingt freundlich und fair. Achaw befiehlt nicht, er bittet und nennt Gründ
 - *Was hat Achaw behalten, und was hat er vergessen?* Nawot hatte gesagt: *Der Ewige bewahre mich davor.* In Achaws Kopf bleibt nur: *lo etten lecha* (לֹא־אֶתֵּן לְךָ), „ich gebe dir nicht“. Gott ist aus dem Satz verschwunden (Zakovitch bei Alex Israel und Helfgot; Olam ha-Tanach). Wie es damit weitergeht, zeigt V. 6.
 - *Was ist das für ein Bett?* *Mitta* (hier מִטָּתוֹ) kann auch die Liege sein, auf der man beim Essen lag. So versteht es M. Z. Segal (bei Daʿat Mikra): Dann liegt Achaw da, als wollte er essen, und rührt nichts an.
 - *Wer drehte noch das Gesicht zur Wand?* Chiskijahu, als er todkrank war. Er tat es, um zu beten (2 Kön 20,2). Achaw will nur niemanden sehen (Cogan, Daʿat Mikra).
-- *In der Septuaginta* fehlt der Satz mit Nawots Worten. Dort heißt es nur, Achaws Geist sei verstört gewesen, und er habe sein Gesicht zugedeckt.
+- *In der Septuaginta* fehlt der Satz mit Nawots Worten. Dort heißt es nur, Achaws Geist sei verstört (τεταραγμένον) gewesen, und er habe sein Gesicht zugedeckt (συνεκάλυψεν).
 
 **5–6 Isewel, seine Frau, kommt zu ihm und fragt: „Warum bist du so missmutig und isst nichts?“ Er sagt zu ihr: „Ich habe mit Nawot aus Jesreel geredet und zu ihm gesagt: ‚Gib mir deinen Weinberg für Geld, oder wenn du willst, gebe ich dir einen anderen dafür.‘ Aber er sagte: ‚Ich gebe dir meinen Weinberg nicht.‘“**
 - *Erzählt Achaw die Wahrheit?* Nicht gelogen, aber verdreht. Zakovitch verfolgt den Satz durch das Kapitel (bei Alex Israel und Helfgot; ähnlich Olam ha-Tanach und Alter).
@@ -109,7 +109,7 @@ Der Bericht wiederholt den Brief fast Wort für Wort. Nichts wird weggelassen, u
   - Man hatte sie beruhigt: So Malbim (bei Daʿat Mikra). In einem Brief habe gestanden, der König selbst bezeuge Nawots Schuld. So konnten die Zeugen sich einreden, sie sagten im Grunde die Wahrheit.
   - Sie redeten es sich ein: Daʿat Mikra kann sich auch Richter vorstellen, die in Nawots Nein wirklich einen Ungehorsam gegen das Recht des Königs sahen.
 - *Achte auf ein Wort:* „Sitzen“, *jaschaw* (יָשַׁב), steht in V. 8–13 sechsmal. So sitzt man im Tor, wenn Gericht gehalten wird. Das Wort für das Recht begleitet hier ein Verbrechen (Olam ha-Tanach).
-- *Ein kleiner Unterschied:* Isewel hatte geschrieben, die Zeugen sollten sagen: „*Du* hast gelästert“, *berachta* (בֵּרַכְתָּ). In Wirklichkeit sagen sie: „*Nawot* hat gelästert“, *berach Nawot* (בֵּרַךְ נָבוֹת), und wenden sich an das Volk. A. Rofé (bei Daʿat Mikra) erklärt es so: Selbst diese Männer brachten es nicht fertig, ihm in die Augen zu sehen und dabei zu lügen. Auch Helfgot liest es so. In der Septuaginta sind die beiden Formen allerdings vertauscht.
+- *Ein kleiner Unterschied:* Isewel hatte geschrieben, die Zeugen sollten sagen: „*Du* hast gelästert“, *berachta* (בֵּרַכְתָּ). In Wirklichkeit sagen sie: „*Nawot* hat gelästert“, *berach Nawot* (בֵּרַךְ נָבוֹת), und wenden sich an das Volk. A. Rofé (bei Daʿat Mikra) erklärt es so: Selbst diese Männer brachten es nicht fertig, ihm in die Augen zu sehen und dabei zu lügen. Auch Helfgot liest es so. In der Septuaginta sind die beiden Formen allerdings vertauscht (ηὐλόγησεν, ηὐλόγηκας).
 - *Warum vor der Stadt?* So will es Lev 24,14. Die Leute halten sich streng an die Form, während sie einen Unschuldigen töten.
 - *Und seine Kinder?* Hier steht nichts von ihnen. In 2 Kön 9,26 erinnert Jehu an „das Blut Nawots und das Blut seiner Söhne“, *deme wanaw* (דְּמֵי בָנָיו). Auch die Erben mussten also verschwinden. Einige Rabbinen verstehen darunter die Kinder, die er noch bekommen hätte (Sanhedrin 48b).
 
@@ -120,7 +120,7 @@ Der Bericht wiederholt den Brief fast Wort für Wort. Nichts wird weggelassen, u
 **15–16 Als Isewel hört, dass Nawot gesteinigt wurde und tot ist, sagt sie zu Achaw: „Steh auf, nimm den Weinberg Nawots aus Jesreel in Besitz! Er hat sich geweigert, ihn dir für Geld zu geben. Nawot lebt nicht mehr, er ist tot.“ Als Achaw hört, dass Nawot tot ist, steht er auf und geht hinunter zum Weinberg Nawots, um ihn in Besitz zu nehmen.**
 - *Was verschweigt sie?* Das Wort „gesteinigt“. *Sie* hatte gehört, *dass* er gesteinigt wurde. Zu Achaw sagt sie nur: *en Nawot chai ki met* (אֵין נָבוֹת חַי כִּי־מֵת), „Nawot lebt nicht, er ist tot“ (Alter).
 - *Was fragt Achaw nicht?* Wie starb er? Er war doch gesund. Was ist mit seinen Kindern? Der König fragt nichts und geht los (Alex Israel, Helfgot, Olam ha-Tanach). Einen Lügendetektor hätte er bestanden, meint Alex Israel. Gerade das macht die Sache so schlimm.
-  - *Ein anderer Text:* In der Septuaginta zerreißt Achaw bei der Nachricht zuerst seine Kleider und zieht Sacktuch an. *Danach* geht er hinunter und nimmt sich den Weinberg. Er trauert also öffentlich und greift trotzdem zu.
+  - *Ein anderer Text:* In der Septuaginta zerreißt Achaw bei der Nachricht zuerst seine Kleider und zieht Sacktuch (σάκκον) an. *Danach* (μετὰ ταῦτα) geht er hinunter und nimmt sich den Weinberg. Er trauert also öffentlich und greift trotzdem zu.
 - *„Steh auf“:* *Kum* (קוּם) sagt Isewel zweimal: „Steh auf, iss!“ (V. 7) und „Steh auf, nimm!“ (V. 15). Zum dritten Mal sagt es Gott, und zwar zu Elijahu (V. 18; Helfgot, McKenzie, Daʿat Mikra).
 - *„In Besitz nehmen“:* *Jarasch* (יָרַשׁ, hier רֵשׁ und לְרִשְׁתּוֹ) heißt „erben“ und „in Besitz nehmen“. So redet die Tora davon, wie Israel das Land bekam. Alex Israel empfindet das als bitteren Spott: Aus der großen Verheißung wird der Diebstahl eines Gartens.
 - *Hatte der König ein Recht darauf?*
@@ -152,7 +152,7 @@ Drei hebräische Wörter genügen: *ha-razachta we-gam jaraschta* (הֲרָצַ�
   - Es geht um die Art, nicht um den Ort: So Ralbag. „Wo“, *bi-mekom* (בִּמְקוֹם), heißt hier: So wie Nawot einen gewaltsamen Tod starb, so auch du.
   - Es wurde aufgeschoben: So Ralbag als zweite Erklärung. Weil Achaw sich demütigte (V. 29), traf es am genauen Ort erst seinen Sohn Jehoram. Den warf man auf Nawots Feld (2 Kön 9,25–26).
   - Zwei Überlieferungen: So Cogan. Der Erzähler hat den Unterschied stehen lassen.
-  - Die Septuaginta macht den Satz weiter: „An *jedem* Ort, wo Schweine und Hunde Nawots Blut leckten …“, und sie fügt schon hier die Frauen aus 22,38 an.
+  - Die Septuaginta macht den Satz weiter: „An *jedem* Ort (ἐν παντὶ τόπῳ), wo Schweine und Hunde Nawots Blut leckten …“, und sie fügt schon hier die Frauen aus 22,38 an.
 
 **20 Achaw sagt zu Elijahu: „Hast du mich gefunden, mein Feind?“ Er sagt: „Ja, ich habe dich gefunden. Weil du dich verkauft hast, zu tun, was in den Augen des Ewigen böse ist.“**
 Die Erzählung springt mitten in die Begegnung. Wie die beiden aufeinandertrafen, müssen wir uns denken (Cogan).
@@ -198,7 +198,7 @@ Hier spricht der Erzähler selbst (Daʿat Mikra). Ralbag hält auch das noch fü
 - *Am Anfang und am Ende liegt er da:* In V. 4 legte er sich hin, „und er lag“, *wa-jischkaw* (וַיִּשְׁכַּב), und aß nicht, weil er etwas *haben* wollte. Jetzt liegt er wieder, *wa-jischkaw* (וַיִּשְׁכַּב), und fastet, *wa-jazom* (וַיָּצוֹם), weil er etwas *getan* hat. Isewel wollte ihn aufheitern. Nun geht es ihm schlechter als vorher (Zakovitch bei Alex Israel).
 - *Ein Fasten gegen ein anderes:* Isewel ließ ein falsches Fasten ausrufen, *zom* (צוֹם, V. 9). Nun fastet der, für den sie es tat (Daʿat Mikra, Einleitung).
 - *„Still umhergehen“:* *Wa-jehallech at* (וַיְהַלֵּךְ אַט), langsam und leise wie ein Trauernder. Das Targum und die Peschitta sagen „barfuß“, und so auch Josephus.
-- *Die Septuaginta* erzählt es länger: Achaw weinte. Und sie erinnert daran, dass er schon an dem Tag, als Nawot starb, Sacktuch getragen hatte (siehe zu V. 16).
+- *Die Septuaginta* erzählt es länger: Achaw weinte (κλαίων). Und sie erinnert daran, dass er schon an dem Tag, als Nawot starb, Sacktuch getragen hatte (siehe zu V. 16).
 
 **28–29 Da kommt das Wort des Ewigen zu Elijahu aus Tischbe: „Hast du gesehen, dass Achaw sich vor mir gedemütigt hat? Weil er sich vor mir gedemütigt hat, bringe ich das Unheil nicht in seinen Tagen. In den Tagen seines Sohnes bringe ich das Unheil über sein Haus.“**
 - *Hört man Freude heraus?* Daʿat Mikra hört sie. „Hast du gesehen?“, *ha-raita* (הֲרָאִיתָ), sagt Gott, fast stolz, zu dem Propheten, der sonst nur über Achaw klagen konnte. Selbst für den schlimmsten König ist der Weg zurück offen.

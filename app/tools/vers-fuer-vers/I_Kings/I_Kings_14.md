@@ -152,7 +152,7 @@ Bis hierher ging es um eine Familie. Jetzt geht es um das ganze Volk (Cogan, Hel
 - *Warum heißt es „Jehuda“ und nicht „Rechawam“?* In den anderen Königsberichten steht an dieser Stelle der König.
   - Er hat es zugelassen: So Alter. Er selbst wird nicht angeklagt, nur sein Land. Auch Cogan findet das Urteil auffallend milde.
   - Er gehört dazu: So Daʿat Mikra. Entweder sündigte er selbst, oder er sah weg. In 15,3 ist jedenfalls von „den Sünden seines Vaters“ die Rede.
-  - Andere Texte nennen ihn: In der Septuaginta heißt es „Rechawam tat“, und die Chronik sagt: „*Er* tat das Böse, denn er richtete sein Herz nicht darauf, den Ewigen zu suchen“ (2 Chr 12,14).
+  - Andere Texte nennen ihn: In der Septuaginta heißt es „Rechawam tat“ (ἐποίησεν Ῥοβοάμ), und die Chronik sagt: „*Er* tat das Böse, denn er richtete sein Herz nicht darauf, den Ewigen zu suchen“ (2 Chr 12,14).
 - *„Auch sie“:* *Gam hemma* (גַם־הֵמָּה). Jehuda hatte den Tempel und dazu das Beispiel des Nordens vor Augen und macht trotzdem dasselbe (Raschi bei Alex Israel, Cogan). In der Chronik beginnt Rechawam gut. Drei Jahre lang geht es auf Davids Weg, dann verlässt er die Tora (2 Chr 11,17; 12,1; Daʿat Mikra).
 - *Kann Gott eifersüchtig sein?* *Wa-jekanʾu* (וַיְקַנְאוּ) sagt die Tora vom Ehemann, dessen Frau einen anderen liebt (Num 5,14). Das Verhältnis zwischen Gott und Israel gleicht einer Ehe (Daʿat Mikra). Cogan übersetzt lieber mit „zornig machen“.
 - *Was ist an Hügeln und Bäumen verboten?* „Auf jedem hohen Hügel und unter jedem grünen Baum“, *gewoha* (גְבֹהָה) und *raanan* (רַעֲנָן), so beschreibt die Tora die Kultorte der Kanaaniter (Dtn 12,2–3). Im gleichen Kapitel verlangt sie den *einen* Ort (Alex Israel).
@@ -192,7 +192,7 @@ Selten steht ein Ereignis aus diesem Buch auch in einem Dokument aus derselben Z
 - *War es eine Strafe?* Unser Buch stellt nur nebeneinander: erst die Sünde, dann der Feind (Helfgot, Cogan). Die Chronik sagt es offen: „denn sie waren dem Ewigen untreu geworden“ (2 Chr 12,2).
 - *„Alles nimmt er“:* *We-et ha-kol* (וְאֶת־הַכֹּל). Gemeint ist „das meiste“, sagt Daʿat Mikra. Denn später findet König Asa im Tempel noch Silber und Gold (15,18).
 - *Wem hatte das Gold vorher gehört?* Der Talmud verfolgt den Schatz. Beim Auszug brachte Israel ihn aus Ägypten mit (Ex 12,35–36). Nun holt Ägypten ihn zurück, und auch dort bleibt er nicht (Pessachim 119a; bei Daʿat Mikra). Ein Midrasch (Abba Gurion) erzählt, auch Schlomos Thron sei mitgegangen (bei Daʿat Mikra, ähnlich Alex Israel).
-- *Lesart:* In der Septuaginta raubt Schischak außerdem die goldenen Waffen, die David von den Leuten Hadadesers erbeutet hatte (siehe zu 2 Sam 8,7).
+- *Lesart:* In der Septuaginta raubt Schischak außerdem die goldenen Waffen (τὰ δόρατα τὰ χρυσᾶ), die David von den Leuten Hadadesers erbeutet hatte (siehe zu 2 Sam 8,7).
 
 **27–28 König Rechawam lässt an ihrer Stelle Schilde aus Bronze machen und übergibt sie den Obersten der Läufer, die den Eingang zum Haus des Königs bewachen. Sooft der König ins Haus des Ewigen geht, tragen die Läufer sie und bringen sie dann in die Wachstube der Läufer zurück.**
 - *Warum erzählt das Buch ausgerechnet das?* Von allen Folgen des Krieges wählt es diese kleine Szene. Man sieht den König zum Tempel gehen, mit derselben Garde und demselben Aufzug wie früher. Nur ist alles aus Bronze (Alex Israel, Helfgot).

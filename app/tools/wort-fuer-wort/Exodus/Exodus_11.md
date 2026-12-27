@@ -24,7 +24,7 @@ Schlagworte: Übersetzungsfrage · Verdoppeltes Verb
 
 - **Warum bittet Gott?** Raschi zur Stelle: Gott hatte Awraham in Genesis 15,14 „große Habe“ zugesagt. Awraham soll nicht sagen können, nur die Knechtschaft sei eingetroffen, die Habe aber nicht.
 - **„Sie sollen erbitten“** (we-jisch'alu, וְיִשְׁאֲלוּ): Zu „erbitten“ und „leihen“ siehe schon 3,22. Raschbam wiederholt hier: ein *volles Geschenk*.
-- **Männer und Frauen:** In 3,22 baten nur die Frauen, hier beide. Der samaritanische Text und die Septuaginta nennen neben Silber und Gold auch Kleider.
+- **Männer und Frauen:** In 3,22 baten nur die Frauen, hier beide. Der samaritanische Text und die Septuaginta nennen neben Silber und Gold auch Kleider (ἱματισμόν).
 
 Schlagworte: Bitte
 

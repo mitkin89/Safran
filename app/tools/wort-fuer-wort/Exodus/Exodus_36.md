@@ -332,7 +332,7 @@ Schlagworte: Klang
 
 **Für Fortgeschrittene**
 
-- **Kruwim auch am Eingang?** Die Septuaginta sagt hier „Webarbeit, Kruwim“. Sie gleicht an den inneren Vorhang in Vers 35 an.
+- **Kruwim auch am Eingang?** Die Septuaginta sagt hier „Webarbeit, Kruwim“ (ἔργον ὑφάντου Χερουβίμ). Sie gleicht an den inneren Vorhang in Vers 35 an.
 
 ## Exodus 36,38
 

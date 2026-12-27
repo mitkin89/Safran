@@ -86,7 +86,7 @@ Schlagworte: Namen
 
 - **Wort und Name:** Im Namen stecken alle Buchstaben des Verbs samt dem Nun des Nifal. Das Nomen *naftule* (נַפְתּוּלֵי), „Kämpfe von“, steht nur hier im Tanach. Es ist wohl für dieses Wortspiel gewählt.
 - **„Kämpfe *Gottes*“:** Entweder „gewaltige Kämpfe“, denn „Gott“ kann etwas ins Höchste steigern. Oder „Kämpfe um Gott“, um seine Gunst. **Davon hängt ab, ob Rachel nur mit der Schwester ringt oder auch im Gebet.** Raschi zur Stelle nennt Menachems Deutung „Verbindungen“, wie *patil*, „Schnur“. Er selbst versteht: Ich habe mich gewunden und Gott hartnäckig gebeten.
-- **Übersetzungen:** Ein besonders harter Kampf mit der *Schwester*: Hamilton, Alter, die NIV, die NJPS („schicksalhaft“). Ein *göttlicher* Kampf: Hirsch, Buber-Rosenzweig („Gotteswettkampf“), Wenham. Er will „Gott“ nicht zur bloßen Steigerung machen, denn Gott hatte Leas Schoß geöffnet und Rachels nicht. Ein *Gebet*: Targum Onkelos, ebenso die Peschitta. „Gott hat mir *beigestanden*“: Septuaginta. HALOT versteht „ringen“, nennt aber eine Gegenmeinung: „einen klugen Streich spielen“. So übersetzt die NEB. In Ijow (Hiob) 5,13 beschreibt dasselbe Verb die Verschlagenen.
+- **Übersetzungen:** Ein besonders harter Kampf mit der *Schwester*: Hamilton, Alter, die NIV, die NJPS („schicksalhaft“). Ein *göttlicher* Kampf: Hirsch, Buber-Rosenzweig („Gotteswettkampf“), Wenham. Er will „Gott“ nicht zur bloßen Steigerung machen, denn Gott hatte Leas Schoß geöffnet und Rachels nicht. Ein *Gebet*: Targum Onkelos, ebenso die Peschitta. „Gott hat mir *beigestanden*“ (συνελάβετό μοι): Septuaginta. HALOT versteht „ringen“, nennt aber eine Gegenmeinung: „einen klugen Streich spielen“. So übersetzt die NEB. In Ijow (Hiob) 5,13 beschreibt dasselbe Verb die Verschlagenen.
 - **„Ich habe gesiegt“** (jacholti, יָכֹלְתִּי): „Können“ heißt gegenüber einem Gegner „siegen“. So auch bei Jaakows Kampf in 32,29.
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -110,7 +110,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 **Für Profis**
 
 - **Fehlt hier etwas?**
-  - *Lesarten:* Im hebräischen Text steht nur: „Silpa, die Magd Leas, gebar.“ Die Septuaginta erzählt mehr: „Jaakow ging zu ihr ein, und sie wurde schwanger.“
+  - *Lesarten:* Im hebräischen Text steht nur: „Silpa, die Magd Leas, gebar.“ Die Septuaginta erzählt mehr: „Jaakow ging zu ihr ein (εἰσῆλθεν), und sie wurde schwanger.“ (συνέλαβεν)
   - *Wie kam es dazu?* Der Zusatz macht den Bericht über Silpa so vollständig wie den über Bilha in den Versen 4 und 5.
   - *Urteil:* Wenham hält eine Angleichung an diese Verse für möglich, Mathews ist sich darin sicher.
 
@@ -125,14 +125,14 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Geschrieben und gelesen:** Im Text steht ein einziges Wort: בגד, *be-gad*, „mit Glück!“ Gelesen werden zwei: *ba gad* (בָּא גָד), „Glück ist gekommen“. Der Unterschied ist ein stummes Alef.
-- **Übersetzungen:** Wie das Gelesene, „Glück ist gekommen“: Targum Onkelos, die Peschitta, Hirsch, Alter, Wenham, Hamilton. Wie das Geschriebene, „mit Glück“: die Septuaginta, ähnlich Buber-Rosenzweig („Glück zu!“) und als Ausruf die NJPS und die NIV („Welch ein Glück!“). Die alte englische King-James-Bibel hört *gedud*, „Schar“, wie in 49,19: „Eine *Schar* kommt.“
+- **Übersetzungen:** Wie das Gelesene, „Glück ist gekommen“: Targum Onkelos, die Peschitta, Hirsch, Alter, Wenham, Hamilton. Wie das Geschriebene, „mit Glück“ (ἐν τύχῃ): die Septuaginta, ähnlich Buber-Rosenzweig („Glück zu!“) und als Ausruf die NJPS und die NIV („Welch ein Glück!“). Die alte englische King-James-Bibel hört *gedud*, „Schar“, wie in 49,19: „Eine *Schar* kommt.“
 - **Eine dritte Lesung:** Raschi zur Stelle führt auch *bagad* an, „er war treulos“. Dann klagt Lea, weil Jaakow zu ihrer Magd ging.
 - **Gleichklang oder Herkunft?** Name und Wort sind gleich, eine Umformung ist nicht nötig. *Gad*, „Glück“, kennen auch das Syrische und das Arabische. Der Segen in 49,19 spielt mit einem anderen Wort: *gedud*, „Schar“.
 
 **Für Profis**
 
 - **Ein Wort oder zwei?**
-  - *Lesarten:* Geschrieben steht ein Wort (בגד), so auch beim Samaritaner. Ihm folgen die Septuaginta und die Vulgata: „mit Glück“. Zwei Wörter (בא גד) liest man nach der Masora, ebenso Onkelos, die Peschitta und die griechischen Übersetzer Aquila und Symmachus.
+  - *Lesarten:* Geschrieben steht ein Wort (בגד), so auch beim Samaritaner. Ihm folgen die Septuaginta und die Vulgata: „mit Glück“ (ἐν τύχῃ). Zwei Wörter (בא גד) liest man nach der Masora, ebenso Onkelos, die Peschitta und die griechischen Übersetzer Aquila (ἦλθεν εὐζωνία) und Symmachus (ἦλθεν Γάδ).
   - *Wie kam es dazu?* Das Alef in „ist gekommen“ hört man nicht. Darum konnte es in der Schrift leicht wegfallen. Umgekehrt konnte man es auch beim Vorlesen hineinhören.
   - *Urteil:* Hamilton und Wenham übersetzen nach den zwei Wörtern. Hamilton verweist darauf, dass diese Lesung schon früh anerkannt war. Alter folgt ihr als altem Brauch und nennt das eine Wort rätselhaft.
 
@@ -185,7 +185,7 @@ Schlagworte: Namen · Perfekt
 - **„Dein Nehmen meines Mannes“** (kachtech, קַחְתֵּךְ): Der Infinitiv mit der Endung „dein“ ist das Subjekt (Joüon S. 401, Waltke S. 610). „Und auch noch nehmen“ (welakachat, וְלָקַחַת) setzt ihn fort.
 - **„*Meinen* Mann“:** Beide sind mit Jaakow verheiratet. Lea spricht, als habe Rachel ihn ihr genommen.
 - **„Im Tausch für“** (tachat, תַּחַת): Sonst „unter, anstelle von“, hier beim Handel (Merwe S. 442).
-- **„Darum“ oder „Nein“?** (lachen, לָכֵן): Rachel antwortet mit „darum, dafür“. Die Septuaginta teilte das Wort in *lo chen*, „nicht so!“. Dann weist Rachel den Vorwurf zuerst zurück und macht danach ihr Angebot.
+- **„Darum“ oder „Nein“?** (lachen, לָכֵן): Rachel antwortet mit „darum, dafür“. Die Septuaginta teilte das Wort in *lo chen*, „nicht so!“ (οὐχ οὕτως). Dann weist Rachel den Vorwurf zuerst zurück und macht danach ihr Angebot.
 - **Übersetzungen:** Eine Folgerung, „drum“ oder „dafür“: Buber-Rosenzweig, Wenham. Eine Zustimmung, „nun gut“: Hamilton, die NIV. Ein Versprechen, „ich *verspreche* es“: die NJPS.
 
 ## Genesis 30,16
@@ -250,7 +250,7 @@ Schlagworte: Namen · Ketiv und Kere
 
 - **Zwei Anklänge:** *Sawad*, „schenken“, teilt mit dem Namen nur Sajin und Bet, das ist reiner Gleichklang. *Sawal* (יִזְבְּלֵנִי) hat alle drei Buchstaben des Namens, dort kann auch die Herkunft liegen.
 - **Was heißt *sawal*?** Das Verb steht nur hier. Meist versteht man „wohnen“. Raschi zur Stelle vergleicht *bet sewul*, „Wohnhaus“, in 1 Könige 8,13. HALOT stellt „erheben“ voran, hier: „als rechtmäßige Ehefrau anerkennen“. **Davon hängt ab, ob Lea auf Jaakows Nähe oder auf ihren Rang hofft.**
-- **Übersetzungen:** „Wohnen“: Targum Onkelos, Hirsch, so auch die alte King-James-Bibel. „Ehren“, „erheben“ oder „aufrichten“: Alter, Wenham, Hamilton, Buber-Rosenzweig, die NIV. Hamilton begründet das mit dem Ugaritischen, wo die Wurzel „Fürst“ bedeutet, und mit Bibelstellen über eine *erhabene* Wohnung. Alter gibt offen zu, dass es nur eine Vermutung ist. „Erwählen“: Septuaginta. „Mir anhangen“: Peschitta.
+- **Übersetzungen:** „Wohnen“: Targum Onkelos, Hirsch, so auch die alte King-James-Bibel. „Ehren“, „erheben“ oder „aufrichten“: Alter, Wenham, Hamilton, Buber-Rosenzweig, die NIV. Hamilton begründet das mit dem Ugaritischen, wo die Wurzel „Fürst“ bedeutet, und mit Bibelstellen über eine *erhabene* Wohnung. Alter gibt offen zu, dass es nur eine Vermutung ist. „Erwählen“ (αἱρετιεῖ): Septuaginta. „Mir anhangen“: Peschitta.
 - **Zweimal „mich“:** Einmal als Endung am Verb, einmal als eigenes Wort (oti, אֹתִי). Dazu kommt „ein Geschenk“ als zweites Objekt (Gesenius § 117ff, Waltke S. 174).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -303,7 +303,7 @@ Schlagworte: Namen
 **Für Profis**
 
 - **„Der EWIGE“ oder „Gott“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner haben den Namen (יהוה), „der EWIGE“. Die Septuaginta und die Peschitta sagen „Gott“, wie in Vers 23.
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben den Namen (יהוה), „der EWIGE“. Die Septuaginta und die Peschitta sagen „Gott“ (ὁ θεός), wie in Vers 23.
   - *Wie kam es dazu?* In diesem Kapitel steht seit Vers 2 immer „Gott“. Wahrscheinlich wurde die eine Ausnahme angeglichen.
   - *Urteil:* Wenham behält den Namen und findet ihn hier passend. Die Genesis setzt ihn gern an Anfang und Ende eines Abschnitts, und der Bericht über die Geburten begann in 29,31 mit ihm. Außerdem kehrt nach langem Streit die Nähe zu Gott zurück.
 
@@ -403,7 +403,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Aussondernd“ oder „Sondere aus!“?** (hasser, הָסֵר): Die Form kann Infinitiv oder Befehl sein. Joüon versteht den Infinitiv: Jaakow geht hindurch und sondert dabei aus (S. 397). **Davon hängt ab, wer auswählt, Jaakow oder Lawan.** In Vers 35 tut es Lawan.
-- **Übersetzungen:** Ein Befehl an Lawan: Hirsch („sondere aus“), Buber-Rosenzweig („entferne“), die Septuaginta. Jaakow tut es: Targum Onkelos, ebenso die Peschitta, Alter, Wenham, die NIV. So versteht es auch Hamilton: Der Infinitiv übernimmt die Person des Verbs davor, also „*ich* will hindurchgehen und aussondern“.
+- **Übersetzungen:** Ein Befehl an Lawan: Hirsch („sondere aus“), Buber-Rosenzweig („entferne“), die Septuaginta (διαχώρισον). Jaakow tut es: Targum Onkelos, ebenso die Peschitta, Alter, Wenham, die NIV. So versteht es auch Hamilton: Der Infinitiv übernimmt die Person des Verbs davor, also „*ich* will hindurchgehen und aussondern“.
 - **„Das sei mein Lohn“:** Was genau? Die Tiere, die es schon gibt, oder erst die künftig so geborenen? Der Satz sagt es nicht. Die Fortsetzung in den Versen 35 bis 39 spricht für die künftigen. So erklärt es auch Raschi zur Stelle. Luzzatto stützt das auf die Grammatik: „Das sei“ (we-haja, וְהָיָה) ist Einzahl und meint die *Abmachung*, nicht die ausgesonderten Tiere.
 
 Schlagworte: Übersetzungsfrage
@@ -445,7 +445,7 @@ Schlagworte: Textvarianten
 
 - **„Er sonderte aus“** (wajassar, וַיָּסַר): Hifil von „weichen“: „weichen lassen“. Subjekt ist Lawan.
 - **„Gestreift“** (akuddim, עֲקֻדִּים): Von עקד, „binden“: wohl wie mit Bändern umwickelt.
-- **Übersetzungen:** „Gestreift“: Buber-Rosenzweig, Wenham, Hamilton, die NJPS, HALOT. Gezeichnet an den *Füßen*, wo man Tiere bindet: Targum Onkelos, Hirsch, der Grieche Symmachus („weißfüßig“), so auch Raschi zu Vers 39. Nur „gesprenkelt“: Septuaginta.
+- **Übersetzungen:** „Gestreift“: Buber-Rosenzweig, Wenham, Hamilton, die NJPS, HALOT. Gezeichnet an den *Füßen*, wo man Tiere bindet: Targum Onkelos, Hirsch, der Grieche Symmachus („weißfüßig“, λευκόποδας), so auch Raschi zu Vers 39. Nur „gesprenkelt“ (ῥαντούς): Septuaginta.
 
 **Für Fortgeschrittene**
 
@@ -480,7 +480,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **Drei Hölzer:** *Liwne* (לִבְנֶה), Styrax oder Weißpappel, die Bedeutung ist unsicher. *Lus* (לוּז), Mandelbaum. *Armon* (עֶרְמוֹן), Platane.
-- **Übersetzungen:** *Liwne* als „Pappel“ oder „Weißpappel“: Buber-Rosenzweig, Alter, Wenham, Hamilton, die NJPS. „Espe“: Hirsch. Styrax: HALOT mit der Septuaginta. Bei den beiden anderen Bäumen denken Raschi zur Stelle und Hirsch an Hasel und Kastanie.
+- **Übersetzungen:** *Liwne* als „Pappel“ oder „Weißpappel“: Buber-Rosenzweig, Alter, Wenham, Hamilton, die NJPS. „Espe“: Hirsch. Styrax (στυρακίνην): HALOT mit der Septuaginta. Bei den beiden anderen Bäumen denken Raschi zur Stelle und Hirsch an Hasel und Kastanie.
 - **„Er schälte Streifen“** (wajefazel pezalot, וַיְפַצֵּל פְּצָלוֹת): Verb und Nomen von einer Wurzel (Joüon S. 420). Luzzatto übersetzt nicht „schälen“, sondern „teilen“: Der Stab ist danach in helle und dunkle Stellen gegliedert.
 
 **Für Fortgeschrittene**
@@ -530,7 +530,7 @@ Schlagworte: Wortspiel · Seltene Wörter
 **Für Profis**
 
 - **„Auf“ oder „Widder“?**
-  - *Lesarten:* Der hebräische Text hat *el* (אל), „auf … hin“. Der Samaritaner hat *ajil* (איל), „Widder“, ebenso die Septuaginta. Dann stellt Jaakow einen gestreiften *Widder* vor die Herde. Die Peschitta lässt das Wort unübersetzt.
+  - *Lesarten:* Der hebräische Text hat *el* (אל), „auf … hin“. Der Samaritaner hat *ajil* (איל), „Widder“, ebenso die Septuaginta (κριόν). Dann stellt Jaakow einen gestreiften *Widder* vor die Herde. Die Peschitta lässt das Wort unübersetzt.
   - *Wie kam es dazu?* Der Unterschied ist ein einziges Jod. Es kann verloren gegangen sein, oder jemand setzte es ein, um den schwierigen Satz verständlich zu machen.
   - *Urteil:* Offen. Wenham nennt den Satz sperrig und führt B. Jacob an, der keine befriedigende Erklärung kennt. Er bleibt beim hebräischen Text und versteht mit Raschbam: Die weißen Schafe blickten auf Lawans dunkle Ziegen und warfen dunkle Lämmer.
 
@@ -552,7 +552,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Die schwachen“ und „die starken“** (ha-atufim, הָעֲטֻפִים; ha-keschurim, הַקְּשֻׁרִים): Zwei passive Partizipien als Gegensatzpaar.
-- **Übersetzungen:** „Schwach“ und „stark“: Buber-Rosenzweig, Alter, Wenham, Hamilton, HALOT. „Spät“ und „früh“ trächtig oder geboren: Targum Onkelos, die Peschitta, für „spät“ auch Symmachus. Hirsch hält sich an die Wurzeln „bedecken“ und „binden“: „bedeckt“ und „aufgebunden“.
+- **Übersetzungen:** „Schwach“ und „stark“: Buber-Rosenzweig, Alter, Wenham, Hamilton, HALOT. „Spät“ und „früh“ trächtig oder geboren: Targum Onkelos, die Peschitta, für „spät“ auch Symmachus (ὄψιμα). Hirsch hält sich an die Wurzeln „bedecken“ und „binden“: „bedeckt“ und „aufgebunden“.
 
 **Für Fortgeschrittene**
 

@@ -52,7 +52,7 @@ Ein einziger Satz für ein ganzes Unglück. Das Mädchen ist fort von zu Hause, 
 - *„Befreien“:* *Jeesof* (יֶאֱסֹף) heißt eigentlich „sammeln, hereinholen“. Wer Aussatz hatte, musste draußen bleiben. Heilung heißt: Man wird wieder zu den anderen geholt. So steht es auch von Mirjam, als sie nach sieben Tagen ins Lager zurückdurfte, *teasef* (תֵּאָסֵף, Num 12,14; Daʿat Mikra, Cogan/Tadmor).
 
 **4 Er kommt und berichtet es seinem Herrn: „So und so hat das Mädchen aus dem Land Israel gesprochen.“**
-- *Wer kommt zu wem?* Naaman zum König (Daʿat Mikra, Cogan/Tadmor). In der Septuaginta geht erst die *Frau* zu Naaman und sagt es ihm. Auch drei mittelalterliche hebräische Handschriften schreiben „*sie* kam und berichtete“ (Sammlung Kennicott). So schließt sich die Lücke, die der übliche Text lässt.
+- *Wer kommt zu wem?* Naaman zum König (Daʿat Mikra, Cogan/Tadmor). In der Septuaginta geht erst die *Frau* zu Naaman und sagt es ihm (ἀπήγγειλεν τῷ κυρίῳ ἑαυτῆς). Auch drei mittelalterliche hebräische Handschriften schreiben „*sie* kam und berichtete“ (Sammlung Kennicott). So schließt sich die Lücke, die der übliche Text lässt.
 - *Eine Heilung hängt an einer langen Kette:* Das Mädchen redet mit der Frau, die Frau mit Naaman, Naaman mit dem König. Daʿat Mikra staunt: Keiner von ihnen lacht über den Rat eines Kindes. Vermutlich hatte Naaman schon alles andere versucht.
 - *Was lässt Naaman weg?* Dass sie „klein“ ist. Er sagt nur „das Mädchen aus dem Land Israel“. So klingt ihr Wort gewichtiger (Daʿat Mikra).
 
@@ -84,7 +84,7 @@ Ein einziger Satz für ein ganzes Unglück. Das Mädchen ist fort von zu Hause, 
   - Naaman: Auch die Völker sollen es wissen. Dafür hatte Schlomo gebetet (1 Kön 8,43; Daʿat Mikra).
   - Dem König: Er hätte selbst an den Propheten denken müssen. Ist es Jehoram, dann traf schon seinen Bruder Achasja ein ähnlicher Vorwurf: „Gibt es denn keinen Gott in Israel?“ (1,3; Daʿat Mikra).
   - Hintergedanke: Helfgot vermutet, dass Elischa damit auch den Streit zwischen Aram und Israel dämpfen wollte.
-- *Warum sagt er „Prophet“ und nicht „Gott“?* Eine mittelalterliche hebräische Handschrift (Nr. 125 der Sammlung Kennicott) hat tatsächlich: „dass es einen *Gott* in Israel gibt“ (Olam ha-Tanach erwähnt sie). Septuaginta, Targum und Peschitta lesen aber alle „Prophet“. Wollte Elischa also berühmt werden?
+- *Warum sagt er „Prophet“ und nicht „Gott“?* Eine mittelalterliche hebräische Handschrift (Nr. 125 der Sammlung Kennicott) hat tatsächlich: „dass es einen *Gott* in Israel gibt“ (Olam ha-Tanach erwähnt sie). Septuaginta, Targum und Peschitta lesen aber alle „Prophet“ (προφήτης). Wollte Elischa also berühmt werden?
   - Er hat noch nicht alles gelernt: Olam ha-Tanach erwägt es, nach seinem Fehler in Schunem (4,16).
   - Der Erzähler spart sich das Wort auf: Das zieht Olam ha-Tanach vor. Wer Gott ist, soll Naaman selbst aussprechen (V. 15).
   - Es ist kein Eigenlob: So Abarbanel (bei Olam ha-Tanach). Elischa will Gottes Macht bekannt machen.
@@ -120,7 +120,7 @@ Für einen solchen Gast ist das eine Zumutung. Elischa sitzt im Haus und kommt n
 
 **12 „Sind nicht Amana und Parpar, die Flüsse von Damaskus, besser als alle Gewässer Israels? Kann ich nicht in ihnen baden und rein werden?“ Er wendet sich um und geht voller Wut davon.**
 - *Hat er nicht recht?* Was die Flüsse angeht, schon. Damaskus liegt in einer grünen Oase, die von klarem Bergwasser lebt. Der Jordan ist schmal und führt oft viel Schlamm (Alter, Daʿat Mikra).
-- *Welche Flüsse sind das?* Der *Amana* (אֲמָנָה) ist der heutige Barada. Er kommt aus dem Antilibanon und fließt durch Damaskus. Geschrieben steht *Awana* (אבנה), und so hat es auch die Septuaginta. Der *Parpar* (hier וּפַרְפַּר) ist vielleicht der Awadsch südlich der Stadt. Ein Bach in der Nähe heißt noch Barbar (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach). In der Septuaginta sagt Naaman ausdrücklich „besser als der Jordan“.
+- *Welche Flüsse sind das?* Der *Amana* (אֲמָנָה) ist der heutige Barada. Er kommt aus dem Antilibanon und fließt durch Damaskus. Geschrieben steht *Awana* (אבנה), und so hat es auch die Septuaginta (Ἀβανά). Der *Parpar* (hier וּפַרְפַּר) ist vielleicht der Awadsch südlich der Stadt. Ein Bach in der Nähe heißt noch Barbar (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach). In der Septuaginta sagt Naaman ausdrücklich „besser als der Jordan“ (ὑπὲρ Ἰορδάνην).
 - *Wie ist seine Frage gemeint?*
   - Wenn Baden hilft, dann kann ich das auch zu Hause: So Radak und Alter.
   - Ich bade doch ständig in ihnen, und bin ich etwa rein geworden? So Jona Ibn Dschanach und Ralbag. Dann verspottet er den Rat: Hat schon das gute Wasser nichts genützt, was soll dann das schlechte? Diese Erklärung zieht Daʿat Mikra vor.
@@ -131,7 +131,7 @@ Wieder sind es die Geringen, die klüger sind als der Große (Helfgot, Alex Isra
 - *Warum „mein Vater“?* *Awi* (אָבִי). Diener sagen sonst „mein Herr“. Cogan/Tadmor und Olam ha-Tanach hören darin Sorge und Zuneigung. Im Akkadischen gab es „Vater“ auch als Titel für einen Heerführer (Daʿat Mikra).
 - *Wie überzeugen sie ihn?* Sie widersprechen ihm nicht. Sie fragen nur: Eine schwere Aufgabe hättest du übernommen, warum nicht eine leichte? Damit treffen sie seinen Stolz und lenken ihn zugleich um.
 - *Fehlt ein „wenn“?* Im Hebräischen steht wörtlich: „Eine große Sache hat der Prophet zu dir geredet“, *dawar gadol* (דָּבָר גָּדוֹל).
-  - „Wenn“ ist mitgemeint: So die meisten. Targum und Peschitta schreiben es hin, ebenso einige griechische Handschriften.
+  - „Wenn“ ist mitgemeint: So die meisten. Targum und Peschitta schreiben es hin, ebenso einige griechische Handschriften (εἰ).
   - Es ist kein Wenn: So Alter. Der Prophet hat dir tatsächlich etwas Großes versprochen, und es ist so leicht zu haben!
 - *Groß und klein:* Der „große Mann“ (V. 1) wartet auf eine „große Sache“. Gesund wird er durch eine kleine (Alex Israel, McKenzie). McKenzie rechnet es ihm hoch an, dass er auf Menschen hört, die unter ihm stehen. Er tut es hier schon zum zweiten Mal.
 
@@ -172,12 +172,12 @@ Er hätte vom Jordan aus einfach nach Hause fahren können. Er macht den Weg zur
   - Es soll kein Raub sein: So Radak. Ein Altar für Gott darf nicht aus gestohlener Erde bestehen.
   - Er möchte sie von Elischas Hof: So Ralbag. Sie soll aus dem Haus des Mannes kommen, durch den er Gott gefunden hat.
   - Er möchte Elischas Zustimmung: So Olam ha-Tanach. Darf man Gott so weit weg von seinem Land überhaupt opfern?
-- *Rote Erde:* In vielen Handschriften der Septuaginta bittet er um „rote Erde“. Der Übersetzer hat offenbar in *adama* (אֲדָמָה), „Erde“, das Wort *adom* (אָדֹם), „rot“, gelesen.
+- *Rote Erde:* In vielen Handschriften der Septuaginta bittet er um „rote Erde“ (τῆς γῆς τῆς πυρρᾶς). Der Übersetzer hat offenbar in *adama* (אֲדָמָה), „Erde“, das Wort *adom* (אָדֹם), „rot“, gelesen.
 
 **18 „Nur dies eine möge der Ewige deinem Knecht verzeihen: Wenn mein Herr in das Haus Rimmons geht, um sich dort niederzuwerfen, und er stützt sich auf meinen Arm, und ich werfe mich im Haus Rimmons nieder: Wenn ich mich im Haus Rimmons niederwerfe, möge der Ewige deinem Knecht dies eine verzeihen.“**
 - *Warum redet er so umständlich?* Er sagt fast alles zweimal. Cogan/Tadmor und Daʿat Mikra (Einleitung) hören ihn stammeln. Es ist ihm peinlich. Der stolze Mann aus V. 11 sucht nach Worten.
 - *Was ist sein Problem?* Er ist der Mann, auf dessen Arm sich der König stützt. Bückt sich der König, muss er sich mitbücken. Er kann das Amt nicht behalten und dem Tempel fernbleiben.
-  - Er tut es nicht für den Gott: Dreimal sagt er „im *Haus* Rimmons“, und nie „vor Rimmon“. Es ist eine Bewegung ohne Bedeutung (Daʿat Mikra). Eine griechische Fassung (Lukian) spricht es offen aus: Wenn der König sich im Haus Rimmons niederwirft, „werde ich mich mit ihm niederwerfen vor dem Ewigen, meinem Gott“. McKenzie hält das für eine spätere, fromme Verdeutlichung.
+  - Er tut es nicht für den Gott: Dreimal sagt er „im *Haus* Rimmons“, und nie „vor Rimmon“. Es ist eine Bewegung ohne Bedeutung (Daʿat Mikra). Eine griechische Fassung (Lukian) spricht es offen aus: Wenn der König sich im Haus Rimmons niederwirft, „werde ich mich mit ihm niederwerfen (προσκυνήσω ἅμα αὐτῷ) vor dem Ewigen, meinem Gott“. McKenzie hält das für eine spätere, fromme Verdeutlichung.
   - Trotzdem bittet er um Vergebung. Er spürt, dass es nicht richtig ist.
 - *Wer war Rimmon?* Der Sturmgott der Aramäer, den man auch Hadad nannte. Er hieß eigentlich Ramman, „der Donnerer“. *Rimmon* (רִמּוֹן) bedeutet im Hebräischen „Granatapfel“. McKenzie hält das für Spott: Aus dem Donnerer wird ein Stück Obst. Olam ha-Tanach erklärt es einfach mit der hebräischen Aussprache. Der Name steckt auch in dem des Königs Tawrimmon (1 Kön 15,18).
   - Der Tempel in Damaskus: Später verehrte man dort Zeus, dann Jupiter. An seiner Stelle steht heute die Omajjaden-Moschee (Olam ha-Tanach).
@@ -220,7 +220,7 @@ Er hätte vom Jordan aus einfach nach Hause fahren können. Er macht den Weg zur
 
 **24 Als er zum Hügel kommt, nimmt er es ihnen ab und legt es in das Haus. Er schickt die Männer fort, und sie gehen.**
 - *Was ist der „Hügel“?* *Ha-ofel* (הָעֹפֶל) heißt der hohe, befestigte Teil einer Stadt, die Burg. Auch in Jerusalem gab es einen Ofel (Neh 3,26–27), und König Mescha von Moab rühmt sich in seiner Inschrift, die Mauer des seinen gebaut zu haben. Hier ist es die Burg von Schomron (Cogan/Tadmor, Daʿat Mikra). Vielleicht hatte Elischa dort eine Wohnung (Daʿat Mikra).
-  - Die Septuaginta schreibt „ins Dunkle“, das Targum „an einen verborgenen Ort“. Die griechischen Übersetzer dachten wohl an *ofel* mit Alef (אֹפֶל), „Finsternis“. Es passt zu dem, was Gechasi tut.
+  - Die Septuaginta schreibt „ins Dunkle“ (εἰς τὸ σκοτεινόν), das Targum „an einen verborgenen Ort“. Die griechischen Übersetzer dachten wohl an *ofel* mit Alef (אֹפֶל), „Finsternis“. Es passt zu dem, was Gechasi tut.
 - *Warum schickt er die Träger weg?* Elischa soll sie nicht sehen (Raschi bei Daʿat Mikra).
 
 **25 Er selbst geht hinein und tritt zu seinem Herrn. Elischa sagt zu ihm: „Woher kommst du, Gechasi?“ Er sagt: „Dein Knecht ist nirgendwohin gegangen.“**
@@ -233,7 +233,7 @@ Er hätte vom Jordan aus einfach nach Hause fahren können. Er macht den Weg zur
 - *„Mein Herz“:* *Libbi* (לִבִּי). In der Bibel denkt man mit dem Herzen. Elischa war in Gedanken dabei. Als das Kind in Schunem starb, wusste er von nichts (4,27). Diesmal sieht er alles (McKenzie). Das Targum: „Im Geist der Prophetie wurde es mir gezeigt.“
 - *„Ein Mann“:* *Isch* (אִישׁ). Gechasi sagte „dieser Aramäer“, Elischa sagt mit Achtung „ein Mann“ (Alex Israel).
 - *Woher kommen die Ölbäume und Schafe?* Gechasi hatte nur Silber und Kleider bekommen. Elischa zählt auf, was er sich davon kaufen will. Er sieht nicht nur, was Gechasi getan hat, er sieht auch, wovon er träumt (Targum, Daʿat Mikra, Alter).
-  - In der Septuaginta steht es ausdrücklich: „Nun hast du das Silber genommen … und wirst dir dafür Gärten nehmen und Ölbäume.“
+  - In der Septuaginta steht es ausdrücklich: „Nun hast du das Silber genommen … und wirst dir dafür Gärten (κήπους) nehmen und Ölbäume (ἐλαιῶνας).“
   - Der Talmud zählt acht Dinge. Sie sollen den acht unreinen Kriechtieren entsprechen, die Elischa an diesem Tag gerade mit seinen Schülern durchnahm (Sota 47a).
 - *„Ist jetzt die Zeit?“:* *Ha-et* (הַעֵת). Darf ein Prophet also nie etwas annehmen? Doch, er hatte ja Brot bekommen (4,42). Aber jetzt nicht. Ein Fremder hat eben gelernt, dass Gottes Hilfe nicht käuflich ist (Helfgot, Daʿat Mikra). Gechasi macht daraus ein Geschäft. Er denkt wie Naaman am Anfang (Alex Israel).
 

@@ -32,7 +32,7 @@ Früh am Morgen, vor der Stadt, ohne Zeugen (9,26–27): So beginnt das Königtu
   - Ein Vorbild: Daʿat Mikra denkt an Mosche. Auch er gab die Führung ohne Neid an einen anderen ab. Gott hatte ihm befohlen, Jehoschua eine Hand aufzulegen, und er legte ihm beide auf (Num 27,18.23, nach Raschi).
 - *Was ist Gottes „Erbe“?* „Sein Erbe“, *nachalato* (נַחֲלָתוֹ), ist das Volk Israel (Dtn 32,9), aber auch das Land (Ex 15,17; Daʿat Mikra). Das Wort sagt dem neuen Mann gleich im ersten Satz: Dieses Volk gehört nicht dir.
 - *Warum „Fürst“ und nicht „König“?* Schmuel sagt *nagid* (נָגִיד), so wie Gott es ihm gesagt hatte (9,16; Alter). „König“, *melech* (מֶלֶךְ), ruft erst das Volk (V. 24).
-- *Eine Lesart:* In der Septuaginta sagt Schmuel viel mehr. Schaul werde über das Volk herrschen und es aus der Hand der Feinde ringsum retten. Dann folgt: „Und dies ist dir das Zeichen, dass dich der Ewige gesalbt hat.“
+- *Eine Lesart:* In der Septuaginta sagt Schmuel viel mehr. Schaul werde über das Volk herrschen (ἄρξεις) und es aus der Hand der Feinde ringsum retten (σώσεις). Dann folgt: „Und dies ist dir das Zeichen, dass dich der Ewige gesalbt hat.“
   - Was das ändert: Die Salbung nennt gleich die Aufgabe, nämlich Rettung vor den Feinden (Olam ha-Tanach). Auch die „Zeichen“ von V. 7 sind damit schon angekündigt.
   - Ist das der ältere Text? Daʿat Mikra hält den Zusatz für eine Erklärung des Übersetzers.
 
@@ -59,7 +59,7 @@ Das ist das erste Zeichen.
   - Mehr dazu steht zu Gen 35,16–20.
 - *Wo liegt Zelzach?* Niemand weiß es. *Zelzach* (צֶלְצַח) steht nur hier.
   - Die Rabbinen hören darin „Schatten“, *zel* (צֵל), und „der Strahlende“, *zach* (צַח), einen Namen für Gott (Hld 5,10). Der Ort „in Gottes Schatten“ sei Jerusalem, an der Grenze zwischen Jehuda und Binjamin (bei Daʿat Mikra).
-  - Die Septuaginta kennt gar keinen Ort. Bei ihr machen die zwei Männer „große Sprünge“. Alter hält es für möglich, dass im hebräischen Text ein Schreibfehler steckt.
+  - Die Septuaginta kennt gar keinen Ort. Bei ihr machen die zwei Männer „große Sprünge“ (ἁλλομένους μεγάλα). Alter hält es für möglich, dass im hebräischen Text ein Schreibfehler steckt.
 - *Was lernt Schaul aus der Nachricht?*
   - Schmuel hat recht: Schon am Vortag hatte er gesagt, dass die Tiere gefunden sind (9,20). Das bestätigt sich jetzt (Bazak).
   - Schaul kennt seinen Vater: Er hatte vorausgesagt, der Vater werde sich bald mehr um sie sorgen als um die Tiere (9,5). Er sagte aber „um uns“, *lanu* (לָנוּ), und stellte seinen Knecht neben sich. Der Vater sorgt sich in Wahrheit um „meinen Sohn“, *beni* (בְּנִי). Bazak sieht darin Schauls feine Bescheidenheit.
@@ -79,7 +79,7 @@ Das zweite Zeichen: Pilger auf dem Weg zum Opfer.
   - Das Gegenbild steht am Ende des Kapitels: Dort kennen die Spötter den neuen König sehr wohl und bringen ihm nichts (V. 27; Bazak, Alter).
   - Es hilft auch ganz praktisch: Schauls Vorrat war aufgebraucht, das Brot war „aus unseren Beuteln verschwunden“, *asal mi-kelenu* (אָזַל מִכֵּלֵינוּ, 9,7). Zwei Brote, vermutlich eins für ihn und eins für den Knecht (Daʿat Mikra).
 - *Darf man Brot annehmen, das für Gott bestimmt ist?* Daʿat Mikra meint, es sei noch nicht geweiht gewesen.
-  - Eine andere Lesart: Die alten Zeugen lassen das Brot heiliger klingen. Die Septuaginta hat „zwei Erstlingsgaben von Broten“. In der Schmuelrolle aus Qumran (4Q51) ist vor „Brot“ der Rest eines Wortes erhalten, das man als *tenufot* (תנופות) liest, „Weihegaben“. So nennt die Tora Gaben, die man vor Gott hebt und die dann der Priester essen darf (Lev 23,17.20).
+  - Eine andere Lesart: Die alten Zeugen lassen das Brot heiliger klingen. Die Septuaginta hat „zwei Erstlingsgaben von Broten“ (δύο ἀπαρχὰς ἄρτων). In der Schmuelrolle aus Qumran (4Q51) ist vor „Brot“ der Rest eines Wortes erhalten, das man als *tenufot* (תנופות) liest, „Weihegaben“. So nennt die Tora Gaben, die man vor Gott hebt und die dann der Priester essen darf (Lev 23,17.20).
   - Was das ändert: Schaul bekäme etwas, das sonst Priestern zusteht. Das passt zu einem Mann, der eben wie Aharon gesalbt wurde.
 
 **5 „Danach kommst du zum Hügel Gottes, wo die Posten der Philister sind. Wenn du dort in die Stadt kommst, triffst du auf eine Gruppe von Propheten. Sie kommen von der Opferhöhe herab, vor ihnen Harfe, Pauke, Flöte und Leier, und sie sind im prophetischen Rausch.“**
@@ -92,7 +92,7 @@ Das dritte Zeichen ist das wichtigste. Nur bei ihm erzählt das Buch später, wi
 - *Was sind die „Posten der Philister“?* *Nezive Felischtim* (נְצִבֵי פְלִשְׁתִּים) lässt sich verschieden verstehen.
   - Beamte oder Besatzer, die für die Philister herrschen und Abgaben eintreiben, wie später Davids Statthalter in Edom (2 Sam 8,14): So eine Erklärung bei Daʿat Mikra, ebenso Alter und Olam ha-Tanach.
   - Säulen, die an einen Sieg der Philister erinnern oder ihre Macht zeigen: So eine zweite Erklärung bei Daʿat Mikra. Auch Lots Frau wurde zu einer „Säule“ aus Salz, *neziw melach* (נְצִיב מֶלַח, Gen 19,26). Dafür spricht: Ein Statthalter hätte wohl gemerkt, was sich hier anbahnte.
-  - Eine Lesart: Die Septuaginta hat die Einzahl. Sie übersetzt das Wort sogar zweimal. Einmal steht da „die Aufstellung der Philister“, einmal „Nasiw der Philister“, als wäre es ein Name. Auch in 13,3 ist es nur ein einziger *neziw* (נְצִיב).
+  - Eine Lesart: Die Septuaginta hat die Einzahl. Sie übersetzt das Wort sogar zweimal. Einmal steht da „die Aufstellung der Philister“ (τὸ ἀνάστημα τῶν ἀλλοφύλων), einmal „Nasiw der Philister“ (Νασιβ ὁ ἀλλόφυλος), als wäre es ein Name. Auch in 13,3 ist es nur ein einziger *neziw* (נְצִיב).
 - *Warum erwähnt Schmuel die Philister?* Schaul wohnt dort und weiß es längst.
   - Als Auftrag: So Daʿat Mikra. Dazu hatte Gott ihn ja bestimmt: Er soll Israel aus der Hand der Philister retten (9,16).
   - Als Geheimzeichen: So Olam ha-Tanach. Schmuel und Schaul hatten auf dem Dach allein geredet (9,25). Olam ha-Tanach vermutet, dass es um einen Aufstand ging. Offen konnte Schmuel das nicht sagen.
@@ -183,7 +183,7 @@ Der Vers wirkt hier wie ein Fremdkörper. Man versteht ihn erst in Kap. 13. Dort
   - Prophetie erbt man nicht: So Ralbag, Bazak, Olam ha-Tanach und Raschi (bei Daʿat Mikra). Ihr wundert euch, weil sein Vater nur Kisch ist? Und wer sind die Väter der anderen? Auch die haben ihre Gabe nicht von zu Hause. Bei Priestern und Königen zählt die Familie, bei Propheten nicht.
   - Wer ist ihr Lehrer? So das Targum. „Vater“ kann den Meister einer Prophetengruppe meinen (vgl. 2 Kön 2,12). Radak führt es weiter: Gott selbst lehrt sie, also kann er auch Schaul lehren.
   - Leute ohne Namen: So Alter. Schaul stammt aus einem angesehenen Haus. Von diesen Verzückten weiß man nicht einmal, wer der Vater ist. Was sucht einer wie er bei ihnen?
-  - Eine Lesart: Septuaginta und Peschitta haben „Wer ist *sein* Vater?“. Dann bezieht sich die Frage auf Schaul selbst.
+  - Eine Lesart: Septuaginta und Peschitta haben „Wer ist *sein* Vater?“ (τίς πατὴρ αὐτοῦ). Dann bezieht sich die Frage auf Schaul selbst.
 - *Wann benutzte man das Sprichwort?* Wenn jemand plötzlich aufsteigt, den man gering geschätzt hat (Radak, bei Daʿat Mikra). Oder allgemeiner, wenn jemand auftaucht, wo er gar nicht hinpasst. Alter vergleicht den Elefanten im Porzellanladen (im Englischen ist es ein Stier).
 - *Eine Kleinigkeit zur Grammatik:* Wörtlich heißt es: „darum wurde *sie* zum Sprichwort“, *hajeta le-maschal* (הָיְתָה לְמָשָׁל). Das Hebräische hat kein „es“ und nimmt dafür gern die weibliche Form. S. D. Luzzatto (bei Daʿat Mikra) sieht darin aramäischen Einfluss, denn dort ist das Wort für „Sache“ weiblich. Genauso sagt Nachasch „unter *dieser* Bedingung“, *be-sot* (בְּזֹאת, 11,2).
 - *Warum erzählt das Buch später eine zweite Herkunft?* In 19,23–24 gerät Schaul noch einmal unter Propheten. Er verfolgt David und liegt am Ende einen Tag und eine Nacht entkleidet am Boden. Wieder heißt es: „Ist auch Schaul unter den Propheten?“, *ha-gam Schaul ba-newiim* (הֲגַם שָׁאוּל בַּנְּבִיאִים).
@@ -233,7 +233,7 @@ Jetzt wird öffentlich, was bisher geheim war.
 **19 „Ihr aber habt heute euren Gott verworfen, der euch aus allen Übeln und Nöten rettet. Ihr habt zu ihm gesagt: ‚Setze einen König über uns!‘ Und nun stellt euch vor dem Ewigen auf, nach euren Stämmen und Tausendschaften.“**
 - *Erst die Anklage und dann die Königswahl?* Das ist seltsam, aber so steht es da. Schmuel hält an seinem Urteil fest und gehorcht zugleich (vgl. 8,7.22). Alter sieht darin die Rede aus Kap. 8 noch einmal.
 - *Sagten sie „zu ihm“ oder „nein“?* Der hebräische Text hat „und ihr sagtet *zu ihm*“, *lo* (לוֹ). Das klingt genauso wie „nein“, *lo* (לֹא), und so hatte das Volk in 8,19 wirklich geantwortet.
-  - Die Lesart: Septuaginta und Peschitta übersetzen „Nein, sondern einen König …“. Auch das Targum hat ein Nein.
+  - Die Lesart: Septuaginta und Peschitta übersetzen „Nein, sondern (οὐχί, ἀλλ’ ἤ) einen König …“. Auch das Targum hat ein Nein.
   - Was das ändert: Einmal richtet sich die Bitte ganz offen an Gott. Einmal hört man den Trotz des Volkes. Bazak hält es für möglich, dass das Targum einen Text mit beiden Wörtern vor sich hatte.
 - *Was sind „Tausendschaften“?* Mit „Tausend“, *elef* (אֶלֶף), ist hier die Sippe gemeint. Auch Gidon nennt seine Sippe so (Ri 6,15; Daʿat Mikra).
 
@@ -249,7 +249,7 @@ Das Wort „Los“ fällt nicht. Wörtlich wird Binjamin „gefangen“, *wa-jil
 **21 Er lässt den Stamm Binjamin nach seinen Sippen vortreten, und getroffen wird die Sippe Matri. Dann wird Schaul getroffen, der Sohn des Kisch. Man sucht ihn, aber er ist nicht zu finden.**
 - *Wer ist die Sippe Matri?* *Ha-Matri* (הַמַּטְרִי) kommt sonst nirgends vor, auch nicht in den Listen Binjamins (Gen 46,21; Num 26,38–40). Schaul hatte also recht, als er seine Sippe die kleinste nannte (9,21; Daʿat Mikra). Der Name hängt vielleicht mit „Regen“ zusammen, *matar* (מָטָר).
 - *Fehlt da nicht ein Schritt?* Von der Sippe springt das Los gleich zu Schaul. Bei Achan kamen dazwischen die einzelnen Häuser an die Reihe (Jos 7,17–18).
-  - Die Lesart: Die Septuaginta ergänzt, dass die Sippe Matri Mann für Mann vortrat.
+  - Die Lesart: Die Septuaginta ergänzt, dass die Sippe Matri Mann für Mann (εἰς ἄνδρας) vortrat.
   - Nur abgekürzt: So erklärt es Radak (bei Bazak).
   - Mit Absicht: Vielleicht spielt das Oberhaupt der Familie hier keine Rolle, überlegt Bazak. Gerade eben hieß es ja: „Und wer ist ihr Vater?“ (V. 12).
 - *Suchen und nicht finden:* Am Anfang suchte Schaul die Eselinnen und fand sie nicht. Jetzt sucht das Volk den König und findet ihn nicht, *we-lo nimza* (וְלֹא נִמְצָא; Daʿat Mikra).
@@ -264,7 +264,7 @@ Das Wort „Los“ fällt nicht. Wörtlich wird Binjamin „gefangen“, *wa-jil
 - *Ist das komisch?* Alter findet: ja. Auch Mosche und Gidon wollten ihr Amt erst nicht. Aber dass einer deswegen zwischen die Packsättel kriecht, macht aus dem alten Motiv beinahe einen Witz.
 - *Kann man Gott so etwas fragen?* Leibtag beobachtet, dass man Gott durch den Priester meist Fragen stellt, auf die Ja oder Nein passt. Hier sagt die Antwort sogar, wo der Gesuchte ist.
 - *Wieder ein Viererschritt:* Dreimal führt das Los näher heran: zum Stamm, zur Sippe, zum einzelnen Mann. Aber der Mann ist nicht da. Erst die vierte Frage an Gott bringt ihn ans Licht. Daʿat Mikra (Einleitung) erkennt darin die Ordnung „drei und dann das Vierte“ (siehe zu V. 2).
-- *Eine Lesart:* In der Septuaginta fragt Schmuel, und zwar: „Kommt *der Mann* hierher?“ Im hebräischen Text klingt es, als frage man nach irgendeinem weiteren Mann, *isch* (אִישׁ), der noch nicht zu sehen ist.
+- *Eine Lesart:* In der Septuaginta fragt Schmuel, und zwar: „Kommt *der Mann* (ὁ ἀνήρ) hierher?“ Im hebräischen Text klingt es, als frage man nach irgendeinem weiteren Mann, *isch* (אִישׁ), der noch nicht zu sehen ist.
 
 **23 Sie laufen und holen ihn von dort. Er stellt sich mitten unter das Volk und überragt alle um Haupteslänge.**
 Aus dem Versteck kommt der größte Mann im Land. Schon bei seinem ersten Auftritt hieß es so (9,2). Mit Schauls schöner Gestalt beginnt und endet die ganze Erzählung (Daʿat Mikra). Sogar ein Wortklang kehrt wieder: Am Anfang hieß Schaul *bachur* (בָּחוּר, 9,2), ein „junger Mann“. Am Ende hat Gott ihn „erwählt“, *bachar* (בָּחַר, V. 24).
@@ -276,12 +276,12 @@ Aus dem Versteck kommt der größte Mann im Land. Schon bei seinem ersten Auftri
   - Werbung: So nennt es Alter. Schmuel zeigt auf den stattlichen Mann und lässt das Gepäck vergessen.
 - *Hat Schmuel sich vom Aussehen täuschen lassen?* Als er später Davids ältesten Bruder sieht, denkt er wieder: Das ist er! Gott antwortet: „Schau nicht auf sein Aussehen und seinen hohen Wuchs“, *gewoah komato* (גְּבֹהַּ קוֹמָתוֹ, 16,7). Leibtag sieht die beiden Szenen aufeinander bezogen. Alter fragt sogar, ob Schmuel seine eigene Wahl für Gottes Wahl hielt. Der Text sagt allerdings mehrmals, dass Gott Schaul bestimmte (9,16–17; 10,22).
 - *„Es lebe der König“:* *Jechi ha-melech* (יְחִי הַמֶּלֶךְ) steht hier zum ersten Mal. So ruft man später auch bei Schlomo (1 Kön 1,39; Daʿat Mikra). Und zum ersten Mal in dieser Geschichte heißt Schaul offen *melech* (מֶלֶךְ), „König“.
-- *Eine Lesart:* Statt „sie jubelten“, *wa-jariu* (וַיָּרִעוּ), hat die Septuaginta „sie erkannten“, etwa *wa-jedeu* (וַיֵּדְעוּ, wie in 4,6). Im Hebräischen unterscheiden sich die beiden Verben kaum, denn die Buchstaben R (ר) und D (ד) sehen fast gleich aus. Demnach hätten die Leute eingesehen, dass Schmuel recht hat.
+- *Eine Lesart:* Statt „sie jubelten“, *wa-jariu* (וַיָּרִעוּ), hat die Septuaginta „sie erkannten“ (ἔγνωσαν), etwa *wa-jedeu* (וַיֵּדְעוּ, wie in 4,6). Im Hebräischen unterscheiden sich die beiden Verben kaum, denn die Buchstaben R (ר) und D (ד) sehen fast gleich aus. Demnach hätten die Leute eingesehen, dass Schmuel recht hat.
 
 **25 Schmuel verkündet dem Volk das Recht des Königtums, schreibt es in ein Buch und legt es vor dem Ewigen nieder. Dann schickt Schmuel das ganze Volk nach Hause.**
 - *Was stand in dem Buch?* Das „Recht des Königtums“, *mischpat ha-melucha* (מִשְׁפַּט הַמְּלֻכָה), klingt fast wie das „Recht des Königs“, *mischpat ha-melech* (מִשְׁפַּט הַמֶּלֶךְ, 8,9.11).
   - Etwas anderes als in Kap. 8: So Daʿat Mikra. Dort ging es darum, was ein König nehmen wird. Hier stehen die Pflichten beider Seiten: was der König dem Volk schuldet und was das Volk dem König. In der Einleitung vergleicht Daʿat Mikra den Bund, den David in Hebron mit den Ältesten schließt (2 Sam 5,3). Weil auch das Volk gebunden ist, trägt es mit an der Verantwortung für das, was der König tut.
-  - Dasselbe noch einmal: So Alter. Schmuel wiederholt seine Warnung, nun schriftlich. Auch die Septuaginta schreibt hier „Recht des Königs“.
+  - Dasselbe noch einmal: So Alter. Schmuel wiederholt seine Warnung, nun schriftlich. Auch die Septuaginta schreibt hier „Recht des Königs“ (τὸ δικαίωμα τοῦ βασιλέως).
   - Die Macht des Königs: So Ralbag. Es legt fest, was er verlangen darf und welche Strafe dem droht, der ihm nicht gehorcht.
 - *Ist das eine Verfassung?* Olam ha-Tanach spricht vom „Bund von Mizpa“ und hält ihn für einen Wendepunkt.
   - Die Teile eines Bundes sind alle da: Ein Führer liest dem versammelten Volk einen Text vor, schreibt ihn auf und legt ihn vor Gott nieder. Nur das Wort „Bund“, *berit* (בְּרִית), fehlt.
@@ -297,7 +297,7 @@ Aus dem Versteck kommt der größte Mann im Land. Schon bei seinem ersten Auftri
 Kein Palast, kein Hofstaat: Der erste König Israels geht heim und arbeitet weiter auf dem Feld (11,5).
 - *Warum fängt er nicht an zu regieren?* Radak meint (bei Bazak zu Kap. 11): Er sah, dass ihn nicht alle wollten. Daʿat Mikra (Einleitung) denkt ähnlich. Der Streit um ihn machte ihn unsicher, und er kehrte zu seinen Rindern zurück.
 - *Wer geht mit ihm?* *Ha-chajil* (הַחַיִל) kann „das Heer“ heißen oder „die tüchtigen Leute“.
-  - Die Lesart: 4Q51 und die Septuaginta haben „die Söhne der Tüchtigkeit“, hebräisch *bene ha-chajil* (בני החיל). Damit stehen sie genau gegen die „Söhne der Niedertracht“ in V. 27, *bene belijaal* (בְּנֵי בְלִיַּעַל). Zwei Gruppen, zwei Haltungen.
+  - Die Lesart: 4Q51 und die Septuaginta haben „die Söhne der Tüchtigkeit“ (υἱοὶ δυνάμεων), hebräisch *bene ha-chajil* (בני החיל). Damit stehen sie genau gegen die „Söhne der Niedertracht“ in V. 27, *bene belijaal* (בְּנֵי בְלִיַּעַל). Zwei Gruppen, zwei Haltungen.
 - *Was heißt „Gott hat ihr Herz berührt“?* „Berührt“, *naga* (נָגַע): Gott gab ihnen Ehrfurcht ins Herz, so das Targum. Oder er ließ sie spüren, was sie dem Gesalbten schulden, so die Mezudot (beides bei Daʿat Mikra).
 
 **27 Aber niederträchtige Leute sagen: „Was kann uns der schon helfen?“ Sie verachten ihn und bringen ihm keine Gabe. Doch er tut, als hörte er es nicht.**
@@ -310,6 +310,6 @@ Kein Palast, kein Hofstaat: Der erste König Israels geht heim und arbeitet weit
   - Beides stimmt: So Bazak. Beim einzelnen Menschen ist Bescheidenheit schön. Ein König muss sich Respekt verschaffen, sonst kann er nicht regieren.
   - Klugheit: So eine Erklärung bei Daʿat Mikra. Er schwieg und wartete auf die passende Gelegenheit. Alter sieht hier den Anfang der Hofpolitik: Schaul merkt sich, wer gegen ihn ist, und zeigt es nicht.
   - Großmut: Nach dem Sieg wollen seine Anhänger die Spötter töten, und Schaul verbietet es (11,12–13).
-- *Eine Lesart, die den Satz ganz verändert:* Statt „wie einer, der schweigt“ lesen 4Q51 und die Septuaginta „nach etwa einem Monat“, hebräisch *kemo chodesch* (כמו חדש). Auch hier liegt der Unterschied vor allem an den ähnlichen Buchstaben R (ר) und D (ד).
+- *Eine Lesart, die den Satz ganz verändert:* Statt „wie einer, der schweigt“ lesen 4Q51 und die Septuaginta „nach etwa einem Monat“ (ὡς μετὰ μῆνα), hebräisch *kemo chodesch* (כמו חדש). Auch hier liegt der Unterschied vor allem an den ähnlichen Buchstaben R (ר) und D (ד).
   - Was das ändert: Dann steht von Schauls Schweigen nichts da. Der Satz gehört schon zur nächsten Geschichte: Einen Monat später greift Nachasch an (Alter).
   - In 4Q51 steht davor noch ein ganzer Absatz über Nachasch. Er wird zu 11,1 besprochen.

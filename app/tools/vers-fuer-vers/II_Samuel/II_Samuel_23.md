@@ -37,7 +37,7 @@ David stellt sich vor. Er beginnt mit seinem Vater, einem einfachen Mann aus Bet
   - Er wurde zu einer hohen Stellung erhoben: So Raschi, Ralbag und Daʿat Mikra. Gemeint ist der Thron.
   - Er wurde vom Höchsten eingesetzt: Das ist Daʿat Mikras zweite Erklärung. *Al* (עָל) wäre dann ein kurzer Name für Gott, den Höchsten.
   - Er richtete das Joch der Umkehr auf: So der Talmud (Moed Katan 16b). Er hört in *al* (עָל) das Wort *ol*, „Joch“. An David lernt man, dass auch ein schwer schuldig gewordener Mensch umkehren kann.
-- *Alte Textzeugen:* Die Qumran-Rolle 4Q51 und die Septuaginta lesen einfacher, dass Gott den Mann aufgestellt hat. In der Rolle liest man הקים אל, „Gott stellte auf“, und das Griechische nennt ebenfalls Gott. Dort ist also ausgesprochen, was im hebräischen Text offenbleibt: wer David erhob. Für „Spruch“ schreibt die Septuaginta „treu“: „Treu ist David, der Sohn Jischais.“ Sie las offenbar ein ähnliches hebräisches Wort.
+- *Alte Textzeugen:* Die Qumran-Rolle 4Q51 und die Septuaginta lesen einfacher, dass Gott den Mann aufgestellt hat (ἀνέστησεν κύριος). In der Rolle liest man הקים אל, „Gott stellte auf“, und das Griechische nennt ebenfalls Gott. Dort ist also ausgesprochen, was im hebräischen Text offenbleibt: wer David erhob. Für „Spruch“ schreibt die Septuaginta „treu“ (πιστός): „Treu ist David, der Sohn Jischais.“ Sie las offenbar ein ähnliches hebräisches Wort.
 - *Was ist „der Liebliche in den Liedern Israels“?* *U-neim semirot Jisrael* (וּנְעִים זְמִרוֹת יִשְׂרָאֵל) lässt sich verschieden verstehen.
   - Der Dichter: Von allen, die Lieder für Israel schufen, ist er der beste. Er dichtete die Klage um Schaul und Jonatan (1,17–27), spielte schon als junger Mann (1 Sam 16,18), und noch Amos kannte ihn als Musiker (Am 6,5; Olam ha-Tanach, Daʿat Mikra).
   - Der Besungene: Israel sang Lieder *über* ihn, so wie man an Königshöfen den Herrscher pries. Olam ha-Tanach hält beides für passend. Schon die Frauen sangen von David (1 Sam 18,7), und an seinem Hof gab es Sänger und Sängerinnen (19,36). Auch der sumerische König Schulgi aus Ur, tausend Jahre früher, galt als Dichter und wurde selbst besungen.
@@ -66,7 +66,7 @@ Das ist der Kern der letzten Worte. Kein Wort über Siege, Land oder Reichtum. E
 - *Warum „Herrscher“ und nicht „König“?* *Moschel* (מוֹשֵׁל): So nennt das Buch David nur hier. Olam ha-Tanach hält das Wort für älter als das Königtum in Israel: „Herrsche über uns!“, *meschol banu* (מְשָׁל־בָּנוּ), sagten die Israeliten zu Gidon (Ri 8,22). Daʿat Mikra fragt, ob David an Josef dachte. Auch der war ein Herrscher, *moschel* (וּמֹשֵׁל, „und Herrscher“, Gen 45,8), und sagte von sich, dass er Gott fürchtet (Gen 42,18).
 - *Wer herrscht über Gott?* Der Talmud liest den Vers ganz anders. Gott sagt: „Ich herrsche über den Menschen. Wer herrscht über mich? Der Gerechte. Denn ich beschließe etwas, und er hebt es auf“ (Moed Katan 16b). Das Gebet eines gerechten Menschen kann ein böses Urteil abwenden.
 - *Woran erinnert „Fels Israels“?* *Zur* (צוּר) ist ein Leitwort des Liedes davor (22,3.32.47) und stammt aus Mosches Lied (Dtn 32,4; Daʿat Mikra).
-- *Alte Textzeugen:* Die Septuaginta versteht *moschel* (מוֹשֵׁל) nicht als „Herrscher“, sondern von *maschal*, „Gleichnis“: „Ein Gleichnis sagte ich.“ Die Buchstaben sind fast dieselben. Der Satz über den gerechten König geht dabei verloren.
+- *Alte Textzeugen:* Die Septuaginta versteht *moschel* (מוֹשֵׁל) nicht als „Herrscher“, sondern von *maschal*, „Gleichnis“: „Ein Gleichnis (παραβολήν) sage!“ (εἰπόν). Die Buchstaben sind fast dieselben. Der Satz über den gerechten König geht dabei verloren.
 
 **4 „Er ist wie das Licht am Morgen, wenn die Sonne aufgeht, ein Morgen ohne Wolken. Vom Glanz, vom Regen sprießt Grün aus der Erde.“**
 Unter einem gerechten Herrscher wird es hell. David sagt es mit einem Bild, das jeder kennt: ein klarer Morgen, und auf dem nassen Boden kommt das erste Gras.
@@ -90,7 +90,7 @@ David wendet das Bild auf seine Familie an. „Mein Haus“, *beti* (בֵּית�
 - *Was heißt „geordnet und bewahrt“?* *Arucha* (עֲרוּכָה) und *schemura* (וּשְׁמֻרָה, „und bewahrt“) klingen nach Vertrag. Alles ist einzeln festgelegt, auch die Strafen. Und wie Könige ihre Verträge in der Schatzkammer verwahrten, liegt dieser gleichsam im Himmel (Daʿat Mikra). Ralbag hört in „bewahrt“ einen Trost für schlechte Zeiten: Auch wenn das Königtum eine Weile unterbrochen ist, bleibt es für Davids Nachkommen aufgehoben.
 - *Was sprießt am Ende nicht?* Der letzte Satz, *ki lo jazmiach* (כִּי־לֹא יַצְמִיחַ), wörtlich „denn er lässt nicht sprießen“, ist dunkel.
   - Kein fremdes Königshaus: So Raschi (bei Daʿat Mikra). Gott lässt keinen anderen neben Davids Haus aufkommen.
-  - Keine Nichtsnutze: So verbindet die Septuaginta den Satz mit V. 6: „Der Gesetzlose wird nicht sprießen.“ Auch Daʿat Mikra kennt diese Lesung: David wünscht sich, dass in seinem Haus keine solchen Menschen heranwachsen.
+  - Keine Nichtsnutze: So verbindet die Septuaginta den Satz mit V. 6: „Der Gesetzlose (ὁ παράνομος) wird nicht sprießen (οὐ μὴ βλαστήσῃ).“ Auch Daʿat Mikra kennt diese Lesung: David wünscht sich, dass in seinem Haus keine solchen Menschen heranwachsen.
   - Mein Glück ist kein Gras: So Olam ha-Tanach und Radak. Was Gott mir gibt, sprießt nicht und welkt nicht, es bleibt.
   - Mein Glück sprießt doch: So Alter. Er liest den Satz als Frage, auf die man mit Ja antwortet: „Lässt er es nicht sprießen?“ Aus diesem Bild wurde später ein Name für den künftigen König aus Davids Haus, „Spross“, *zemach* (צֶמַח, Jer 33,15; Daʿat Mikra).
 - *Wie ist der Vers gebaut?* Viermal beginnt ein Satzteil mit *ki* (כִּי), „denn“, und zweimal davon folgt „nicht“, *lo* (לֹא). In V. 6 kommt noch ein drittes „denn nicht“ dazu. So setzt das Gedicht Davids Haus Schlag auf Schlag gegen alles, was vergeht (Olam ha-Tanach).
@@ -108,7 +108,7 @@ Zum Licht gehört in dem Gedicht der Schatten. Dem weichen Gras stehen die Dorne
   - „An ihrem Ort“, dort, wo sie gewachsen sind: So Radak (bei Bazak und Daʿat Mikra).
   - „Beim Sitzen“ am Feuer, an dem man sich wärmt: So verstehen es andere mit Jes 47,14 (bei Daʿat Mikra).
   - „Wenn es aufhört“, nämlich ihre Herrschaft: So Ralbag, von demselben Wortstamm wie „Schabbat“.
-  - „Zu ihrer Schande“: So die Septuaginta. Sie las die Buchstaben in anderer Reihenfolge, wie in *boschet* (בֹּשֶׁת), „Schande“.
+  - „Zu ihrer Schande“ (αἰσχύνῃ αὐτῶν): So die Septuaginta. Sie las die Buchstaben in anderer Reihenfolge, wie in *boschet* (בֹּשֶׁת), „Schande“.
   - Das Wort steht in V. 8 fast gleich noch einmal, *ba-schewet* (בַּשֶּׁבֶת). Alter und Olam ha-Tanach halten für möglich, dass ein Abschreiber es von dort versehentlich hierher setzte. Daʿat Mikra sieht darin ein Band zwischen den beiden Teilen des Kapitels.
 - *Ein Fund aus Qumran:* Der letzte Vers des Gedichts ist auch in der großen Psalmenrolle 11Q5 erhalten. Gleich danach steht dort eine Liste, nach der David 4050 Lieder verfasst hat. Für die Schreiber dieser Rolle gehörten seine letzten Worte also zu den Psalmen.
 
@@ -116,12 +116,12 @@ Zum Licht gehört in dem Gedicht der Schatten. Dem weichen Gras stehen die Dorne
 Mit derselben Formel wie sonst bei Stammeslisten, „das sind die Namen“, *elle schemot* (אֵלֶּה שְׁמוֹת), beginnt das Ehrenbuch der Truppe. Gleich der erste Eintrag ist der schwierigste.
 - *Wie heißt der Mann eigentlich?* *Joschew ba-Schewet Tachkemoni* (יֹשֵׁב בַּשֶּׁבֶת תַּחְכְּמֹנִי) heißt wörtlich etwa „der im Sitz sitzt, ein Weiser“.
   - Ein Held mit zwei Namen: So Daʿat Mikra und Bazak mit Radak. Der erste klingt nach einem Beinamen, der zweite ist Adino, *Adino* (עֲדִינוֹ).
-  - Jaschowam: So heißt er in 1 Chr 11,11, *Jaschowam ben Chachmoni* (יָשָׁבְעָם בֶּן־חַכְמוֹנִי). Eine Fassung der Septuaginta nennt ihn Isch-Baal, eine andere *Jebosthe*, das klingt wie Isch-Boschet (Alter). Olam ha-Tanach schließt daraus, dass sein Name ursprünglich „Baal“ enthielt. In solchen Namen steht „Schande“ anstelle des Götzen (siehe zu 4,4).
+  - Jaschowam: So heißt er in 1 Chr 11,11, *Jaschowam ben Chachmoni* (יָשָׁבְעָם בֶּן־חַכְמוֹנִי). Eine Fassung der Septuaginta nennt ihn Isch-Baal (Ιεσβααλ), eine andere *Jebosthe* (Ιεβοσθε), das klingt wie Isch-Boschet (Alter). Olam ha-Tanach schließt daraus, dass sein Name ursprünglich „Baal“ enthielt. In solchen Namen steht „Schande“ anstelle des Götzen (siehe zu 4,4).
   - Zwei verschiedene Männer: So schließt Daʿat Mikra aus den Zahlen. Hier sind es achthundert, bei Jaschowam dreihundert.
   - Woher kam der „Ezni“? Viele denken an Ezem im Süden Jehudas (Jos 15,29). In der Liste der Orte, die Pharao Schischak im 10. Jh. v. angriff, steht ein „Negev“ mit einem ähnlichen Namen (bei Daʿat Mikra).
   - Joaw: Auch das erwägt Daʿat Mikra. Er fehlt nämlich in der Liste, und nach der Chronik wurde er „Haupt“, *rosch* (רֹאשׁ), weil er Jerusalem eroberte (1 Chr 11,6). Vielleicht war Adino sein Ehrenname. Nach Daʿat Mikra deutet schon der Jerusalemer Talmud den Tachkemoni auf Joaw.
 - *Ein Kämpfer, der ein Weiser heißt?* In *Tachkemoni* (תַּחְכְּמֹנִי) steckt *chochma*, „Weisheit“. Daʿat Mikra denkt an Klugheit im Krieg oder an einen Rat, der beim König saß. Ralbag stellt sich einen Mann vor, der jede freie Stunde mit Lernen verbrachte.
-- *Was fehlt in dem Satz?* Das Verb. Was tat er „gegen achthundert“? In 1 Chr 11,11 steht: „Er schwang seine Lanze“, *orer et chanito* (עוֹרֵר אֶת־חֲנִיתוֹ). Dasselbe wird hier in V. 18 von Awischai gesagt. Die Septuaginta ergänzt ähnlich, „er zog sein Schwert“. So verstehen es auch Daʿat Mikra und Alter.
+- *Was fehlt in dem Satz?* Das Verb. Was tat er „gegen achthundert“? In 1 Chr 11,11 steht: „Er schwang seine Lanze“, *orer et chanito* (עוֹרֵר אֶת־חֲנִיתוֹ). Dasselbe wird hier in V. 18 von Awischai gesagt. Die Septuaginta ergänzt ähnlich, „er zog sein Schwert“ (ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ). So verstehen es auch Daʿat Mikra und Alter.
 - *Achthundert auf einmal, ist das möglich?* „Auf einmal“, *be-faam echat* (בְּפַעַם אֶחָת), heißt: in einer einzigen Schlacht (Daʿat Mikra). Der Text zählt auf, was man sich in der Truppe erzählte. Wie man gerechnet hat, wissen wir nicht.
 - *Was macht der Talmud daraus?* Er liest den ganzen Vers als Bild von David selbst (Moed Katan 16b).
   - „Der im Sitz sitzt“: Nach dem Tod seines Lehrers wollte David beim Unterrichten nicht auf Kissen sitzen, sondern auf dem Boden.
@@ -136,7 +136,7 @@ Alle weichen, einer bleibt.
 - *„Verhöhnten“ oder „ihr Leben wagten“?* *Be-chorfam* (בְּחָרְפָם) kommt von einem Wort, das beides bedeuten kann.
   - Sie verspotteten die Philister vor dem Kampf, so wie einst Goliat Israel verspottete: So Ralbag und Alter.
   - Sie setzten ihr Leben aufs Spiel: So Radak (bei Bazak) und Daʿat Mikra. Ebenso singt Dewora von Sewulun, dessen Leute ihr Leben wagten, *cheref nafscho* (חֵרֵף נַפְשׁוֹ, Ri 5,18).
-- *Wo war das?* Hier steht nur „dort“, *scham* (שָׁם). Nach 1 Chr 11,13 war es Pas-Dammim. Das ist Efes-Dammim, wo David gegen Goliat gekämpft hatte (1 Sam 17,1; Daʿat Mikra, Olam ha-Tanach). Die Septuaginta nennt hier einen Ortsnamen, *Serran*.
+- *Wo war das?* Hier steht nur „dort“, *scham* (שָׁם). Nach 1 Chr 11,13 war es Pas-Dammim. Das ist Efes-Dammim, wo David gegen Goliat gekämpft hatte (1 Sam 17,1; Daʿat Mikra, Olam ha-Tanach). Die Septuaginta nennt hier einen Ortsnamen, *Serran* (ἐν Σερραν).
 - *Wer hat gesiegt, Elasar oder Gott?* Der Text sagt beides in einem Atemzug. Elasar schlug zu, *wa-jach* (וַיַּךְ), und „der Ewige schaffte Rettung“, *wa-jaas Adonai teschua* (וַיַּעַשׂ יְהוָה תְּשׁוּעָה). Der Mensch tut, was er kann, und das Gelingen kommt von Gott. Genau so sang David in Kap. 22 (Daʿat Mikra).
 - *Und die anderen?* Sie waren „hinaufgezogen“, *wa-jaalu* (וַיַּעֲלוּ). So sagt man vornehm, dass jemand abzieht. In der Chronik steht es offen: Sie flohen (1 Chr 11,13). Jetzt kommen sie wieder, „nur zum Ausziehen“, *ach le-faschet* (אַךְ־לְפַשֵּׁט). Zu kämpfen gab es nichts mehr, sie nahmen den Gefallenen Waffen und Kleider ab (Daʿat Mikra mit Raschi).
 - *Wer war Elasar?* Er kam aus der Familie Achoach und damit aus Binjamin, dem Stamm Schauls (1 Chr 8,4; Daʿat Mikra). Der Name seines Vaters, *Dodo* (דֹּדוֹ), hat mit „lieben“ zu tun, ebenso wie der Name David (Daʿat Mikra).
@@ -146,7 +146,7 @@ Ein Mann verteidigt einen Linsenacker.
 - *Lohnt es sich, für Linsen zu sterben?* Es ging um das Essen für den Winter. Die Philister kamen nicht zur Schlacht, sondern um die Ernte zu rauben, wie in Keïla (1 Sam 23,1; Daʿat Mikra). Auch Ralbag erklärt *la-chajja* (לַחַיָּה) so: Sie sammelten sich, um Lebensmittel zu holen, *michja*. Wer das Feld rettet, *wa-jazzileha* (וַיַּצִּילֶהָ), rettet die Bauern vor dem Hunger.
 - *Was heißt* la-chajja *(לַחַיָּה) sonst noch?*
   - Eine Truppe: So Daʿat Mikra, denn in V. 13 bedeutet „die *chajja* der Philister“, *chajjat* (וְחַיַּת), sicher ein Heerlager.
-  - Wilde Tiere: So die Septuaginta. *Chajja* heißt nämlich auch „Tier“. Raschi verbindet beides: Sie kamen wie Wild, das die Felder verwüstet (bei Daʿat Mikra).
+  - Wilde Tiere (εἰς θηρία): So die Septuaginta. *Chajja* heißt nämlich auch „Tier“. Raschi verbindet beides: Sie kamen wie Wild, das die Felder verwüstet (bei Daʿat Mikra).
   - Ein Ort: Alter liest „nach Lechi“, den Ort, an dem Schimschon kämpfte (Ri 15,9). Der überlieferte hebräische Text hat andere Vokale.
 - *Linsen oder Gerste?* Hier sind es Linsen, *adaschim* (עֲדָשִׁים). In 1 Chr 11,13 ist es Gerste, *seorim* (שְׂעוֹרִים), und der Kämpfer dort ist Elasar.
   - Beides lag dort: So Radak (bei Daʿat Mikra). Auf dem abgeernteten Feld standen Garben von verschiedenen Äckern.
@@ -167,7 +167,7 @@ Zwei kurze Sätze zeigen die Lage. David sitzt in einem Versteck, und in seiner 
   - Adino, Elasar und Schamma: Auch das hält Daʿat Mikra für möglich. Dagegen spricht nach Alter, dass sie hier „von den Dreißig“ sind.
   - Awischai, Benajahu und vielleicht Asael, die gleich danach genannt werden: Diese dritte Möglichkeit nennt Daʿat Mikra im Namen Ralbags.
 - *Höhle oder Festung?* Adullam lag im Hügelland zwischen Gebirge und Küste. Die Bergfestung, *mezuda* (בַּמְּצוּדָה, „in der Bergfestung“), war dicht dabei (Daʿat Mikra). In 1 Chr 11,15 kommen die drei „auf den Felsen“, *al ha-zur* (עַל־הַצֻּר). Radak denkt an einen hohen, starken Felsen bei der Höhle (mehr zu 1 Sam 22,1.4).
-- *Was hat es mit der Ernte auf sich?* *El kazir* (אֶל־קָצִיר), „zur Ernte“, meint die Zeit. Es war heiß, und zu dieser Zeit kamen die Philister, um die Tennen zu plündern (Daʿat Mikra). Die Septuaginta verstand das Wort nicht und machte daraus einen Ortsnamen.
+- *Was hat es mit der Ernte auf sich?* *El kazir* (אֶל־קָצִיר), „zur Ernte“, meint die Zeit. Es war heiß, und zu dieser Zeit kamen die Philister, um die Tennen zu plündern (Daʿat Mikra). Die Septuaginta verstand das Wort nicht und machte daraus einen Ortsnamen (Κασων).
 - *Wo ist die Ebene Refaïm?* Ein breites Tal südwestlich von Jerusalem, das fast bis Betlehem reicht. Durch das Tal führte ein wichtiger Weg aus dem Hügelland nach Jerusalem hinauf (Daʿat Mikra). Zu den Refaïm siehe zu 21,16.
 
 **15 Da überkam David ein Verlangen, und er sagte: „Wer gibt mir Wasser zu trinken aus dem Brunnen von Betlehem, der am Tor ist?“**
@@ -194,7 +194,7 @@ David spricht aus, was er in dem Becher sieht.
 - *Wieso Blut?* „Das Blut, *dam* (הַדָּם), ist das Leben, *nefesch* (הַנָּפֶשׁ)“, sagt die Tora, und darum darf niemand Blut trinken (Dtn 12,23). Die Männer hatten ihr Leben eingesetzt, *be-nafschotam* (בְּנַפְשׁוֹתָם). Wer dieses Wasser trinkt, trinkt gleichsam ihr Leben (Bazak, Daʿat Mikra).
 - *Was lernt man über David?* Er hat Macht über Menschen, die alles für ihn tun. Und er erschrickt darüber. Hier zählt für ihn das Leben seiner Kämpfer mehr als sein Durst. Wer die Liste zu Ende liest, stößt auf den Namen eines Helden, bei dem er nicht so dachte (V. 39).
 - *Warum steht zweimal, dass er nicht trinken wollte?* *We-lo awa* (וְלֹא אָבָה) steht in V. 16 und hier. Beim ersten Mal könnte man noch denken, er habe einen Teil ausgegossen und den Rest getrunken. Nun ist klar: Er trank gar nichts (Daʿat Mikra).
-- *Fehlt ein Wort?* Im Hebräischen steht nur: „Das Blut der Männer …?“ In 1 Chr 11,19 und in der Septuaginta steht „soll ich trinken?“ ausdrücklich da, *eschte* (אֶשְׁתֶּה). Alter überlegt, ob ein Schreiber davor zurückschreckte, David auch nur in einer Frage Blut trinken zu lassen.
+- *Fehlt ein Wort?* Im Hebräischen steht nur: „Das Blut der Männer …?“ In 1 Chr 11,19 und in der Septuaginta steht „soll ich trinken?“ (πίομαι) ausdrücklich da, *eschte* (אֶשְׁתֶּה). Alter überlegt, ob ein Schreiber davor zurückschreckte, David auch nur in einer Frage Blut trinken zu lassen.
 - *Was macht der Talmud daraus?* „Er wollte nicht trinken“ heißt dort: David gab die Antwort aus Betlehem weiter, aber nicht im Namen der drei. Er hatte aus Schmuels Lehrhaus gehört: Wer für ein Wort der Tora sein Leben aufs Spiel setzt, in dessen Namen sagt man die Lehre nicht weiter (Bava Kamma 61a). Selbst für das Lernen soll man sich nicht leichtfertig in Lebensgefahr bringen.
 
 **18–19 Awischai, der Bruder Joaws, der Sohn Zerujas, war das Haupt der Drei. Er schwang seine Lanze gegen dreihundert Erschlagene und hatte einen Namen unter den Drei. Unter den Drei war er hoch geehrt und wurde ihr Anführer. Aber an die Drei reichte er nicht heran.**
@@ -210,7 +210,7 @@ Sein Name *Benajahu* (hier *u-Wenajahu*, וּבְנָיָהוּ, „und Benajahu
 - *Was sind die „Ariel“?* Das Wort *ariel* (אֲרִאֵל) ist rätselhaft.
   - Zwei Fürsten oder starke Krieger: So das Targum, Radak (bei Bazak) und Daʿat Mikra. Im Wort steckt *ari* (אֲרִי), „Löwe“. Kämpfer mit solchen Namen gab es auch anderswo. In Jes 33,7 bedeutet ein ähnliches Wort, *erellam* (אֶרְאֶלָּם), wohl „ihre Helden“ (Olam ha-Tanach).
   - Zwei gewaltige Löwen: Das ist Daʿat Mikras andere Erklärung mit dem Gaon von Wilna.
-  - Zwei Brüder: So Josephus (bei Daʿat Mikra). Ähnlich liest die Septuaginta: „die beiden Söhne des Ariel von Moab“. Alter folgt ihr und denkt bei Ariel an ein Heiligtum.
+  - Zwei Brüder: So Josephus (bei Daʿat Mikra). Ähnlich liest die Septuaginta: „die beiden Söhne des Ariel von Moab“ (τοὺς δύο υἱοὺς Αριηλ τοῦ Μωαβ). Alter folgt ihr und denkt bei Ariel an ein Heiligtum.
   - Die Männer starker Türme: So Ralbag. „Ariel“ nenne man eine Festung.
   - Auch der moabitische König Mescha gebraucht das Wort auf seinem Siegesstein aus dem 9. Jh. v. Was es dort heißt, ist ebenfalls umstritten (Daʿat Mikra).
 - *Warum wird der Schnee erwähnt?*
@@ -227,7 +227,7 @@ Sein Name *Benajahu* (hier *u-Wenajahu*, וּבְנָיָהוּ, „und Benajahu
 Das ist beinahe die Geschichte von David und Goliat noch einmal: der eine schwer bewaffnet, der andere fast mit leeren Händen.
 - *Was ist gleich?* David kam mit seinem Stock und tötete den Philister mit dessen eigenem Schwert (1 Sam 17,40.51). Benajahu kommt mit einem Stab, *schewet* (בַּשָּׁבֶט, „mit dem Stab“), und siegt mit der Lanze seines Gegners, *ba-chanito* (בַּחֲנִיתוֹ; Daʿat Mikra).
 - *Was war an dem Ägypter besonders?* *Isch mare* (אִישׁ מַרְאֶה) heißt „ein Mann, der etwas hermacht“: Man erschrak schon bei seinem Anblick. In 1 Chr 11,23 steht genauer *isch midda* (אִישׁ מִדָּה), „ein Mann von großem Maß“, fünf Ellen hoch. Dort ist seine Lanze dick wie ein Weberbaum. Goliat maß nach 1 Sam 17,4 sechs Ellen und eine Spanne.
-- *Alte Textzeugen:* Auch die Septuaginta beschreibt hier die Waffe. Sie sei wie der Balken einer Leiter gewesen.
+- *Alte Textzeugen:* Auch die Septuaginta beschreibt hier die Waffe. Sie sei wie der Balken einer Leiter (ξύλον διαβάθρας) gewesen.
 - *Was war das für ein Stock?* Ein Hirtenstab oder Wanderstock, so das Targum und Josephus. Es könnte aber auch ein eiserner Stab gemeint sein (Daʿat Mikra; vgl. Ps 2,9).
 
 **22–23 Das tat Benajahu, der Sohn Jehojadas. Er hatte einen Namen unter den drei Helden. Mehr als die Dreißig war er geehrt, aber an die Drei reichte er nicht heran. David setzte ihn über seine Leibwache.**
@@ -248,7 +248,7 @@ Von jetzt an nur noch Namen, meist mit dem Ort oder dem Vater. Für die Familien
 **26–28 Chelez, der Palti, Ira, der Sohn des Ikkesch, aus Tekoa, Awieser aus Anatot, Mewunnai aus Chuscha, Zalmon, der Achochi, Maharai aus Netofa,**
 Viele dieser Männer tauchen in 1 Chr 27 wieder auf. Dort leitet jeden Monat ein anderer eine Abteilung des Heeres.
 - *Wer übernahm welchen Monat?* Daʿat Mikra hat es zusammengestellt. Aus unserer Liste kommen Asael (4. Monat), Chelez (7.), Ira aus Tekoa (6.), Awieser (9.), Mewunnai, der dort Sibbechai heißt (8.), Maharai (10.), Benajahu aus Piraton (11.) und Chelew (12.), dazu Benajahu, der Sohn Jehojadas (3.). Aus den Gefährten in der Wüste wurden die Befehlshaber des Reiches.
-- *Wer ist Mewunnai?* *Mewunnai* (מְבֻנַּי) ist wohl derselbe wie Sibbechai, *Sibbechai* (סִבְּכַי), der einen Riesen besiegte (21,18; 1 Chr 11,29; Daʿat Mikra, Olam ha-Tanach). Die Septuaginta las die Buchstaben als „von den Söhnen“, *mi-bene* (מִבְּנֵי).
+- *Wer ist Mewunnai?* *Mewunnai* (מְבֻנַּי) ist wohl derselbe wie Sibbechai, *Sibbechai* (סִבְּכַי), der einen Riesen besiegte (21,18; 1 Chr 11,29; Daʿat Mikra, Olam ha-Tanach). Die Septuaginta las die Buchstaben als „von den Söhnen“ (ἐκ τῶν υἱῶν), *mi-bene* (מִבְּנֵי).
 - *Welche Orte kennt man?* Aus Tekoa kam die kluge Frau, die vor David trat (14,2). In Anatot in Binjamin wurde später der Prophet Jirmejahu geboren (Jer 1,1). Zalmon kam aus derselben Familie wie Elasar (V. 9). Netofa lag bei Betlehem (Daʿat Mikra).
   - Ortslagen: Charod suchen manche statt bei Betlehem im Norden bei der Quelle Charod (Ri 7,1). Chelez kam wohl aus Bet-Pelet im Negev (Jos 15,27). Sein Name steht auch auf beschrifteten Scherben aus Samaria (bei Daʿat Mikra).
 

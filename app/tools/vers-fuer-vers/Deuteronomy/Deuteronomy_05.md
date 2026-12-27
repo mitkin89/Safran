@@ -194,7 +194,7 @@ Die Verbote sind bei Ex 20,13 erklärt.
 
 **19 „Diese Worte redete der Ewige zu eurer ganzen Versammlung auf dem Berg, mitten aus dem Feuer, der Wolke und dem Wolkendunkel, mit gewaltiger Stimme, und fügte nichts hinzu. Er schrieb sie auf zwei Steintafeln und gab sie mir.“**
 Im Rahmen um die Zehn Worte fallen zwei Wörter je siebenmal: das Feuer (אֵשׁ; V. 4–5 und 19–23) und die Stimme (קוֹל; V. 19–25). Die Tafeln erhielt Mosche erst vierzig Tage später. Er erwähnt sie schon hier, um die Geschichte abzuschließen (Hoffmann, Tigay, Daʿat Mikra).
-- *Eine andere Lesart:* In Tefillin aus Qumran stehen hier „Finsternis, Wolke und Wolkendunkel“ (חֹשֶׁךְ עָנָן וַעֲרָפֶל) beisammen wie in 4,11. Ähnlich lesen die Septuaginta und der Samaritanus (Olam ha-Tanach).
+- *Eine andere Lesart:* In Tefillin aus Qumran stehen hier „Finsternis, Wolke und Wolkendunkel“ (חֹשֶׁךְ עָנָן וַעֲרָפֶל) beisammen wie in 4,11. Ähnlich lesen die Septuaginta (σκότος γνόφος θύελλα) und der Samaritanus (Olam ha-Tanach).
 - *Was heißt „und fügte nichts hinzu“ (*welo jasaf*, וְלֹא יָסָף)?*
   - Mehr sagte Gott dem Volk nicht (וְלֹא יָסָף): So Hoffmann, Daʿat Mikra an erster Stelle, Alter und Tigay. Nur diese Worte hörten alle, alles Weitere kam durch Mosche.
   - Es geschah nie wieder: So Ibn Esra, Raschbam und Ramban als einfachen Sinn. Eine so gewaltige Stimme hat die Welt kein zweites Mal gehört. Nah bei Raschbam ist Luzzatto. Er versteht die Wendung als Ausdruck für etwas Unvergleichliches, wie bei den Ältesten, die „weissagten und nicht wieder“ (וְלֹא יָסָפוּ; Num 11,25).
@@ -207,7 +207,7 @@ Im Rahmen um die Zehn Worte fallen zwei Wörter je siebenmal: das Feuer (אֵש�
   - Zur Meinung, dass beide Fassungen auf zwei Tafeln verteilt waren, siehe Ex 20,1.
 
 **20 „Als ihr die Stimme aus der Finsternis hörtet, während der Berg im Feuer brannte, kamt ihr zu mir, alle Häupter eurer Stämme und eure Ältesten.“**
-Diesmal kommen die Ältesten geordnet und sprechen für alle. Als das Volk Kundschafter verlangte, drängten dagegen alle durcheinander heran (1,22; Hoffmann, Daʿat Mikra). Die Finsternis ist die dunkle Wolke. Sie umgab wohl das Feuer, darum kam die Stimme zugleich aus Feuer und Dunkel (Daʿat Mikra). In der Septuaginta steht auch hier „aus dem Feuer“. Hoffmann hält das für eine glättende Korrektur.
+Diesmal kommen die Ältesten geordnet und sprechen für alle. Als das Volk Kundschafter verlangte, drängten dagegen alle durcheinander heran (1,22; Hoffmann, Daʿat Mikra). Die Finsternis ist die dunkle Wolke. Sie umgab wohl das Feuer, darum kam die Stimme zugleich aus Feuer und Dunkel (Daʿat Mikra). In der Septuaginta steht auch hier „aus dem Feuer“ (ἐκ μέσου τοῦ πυρός). Hoffmann hält das für eine glättende Korrektur.
 - *Ist das dieselbe Bitte wie in Ex 20,16?*
   - Ja, hier nur ausführlicher: So Ibn Esra (bei Leibtag), Hoffmann und Daʿat Mikra.
   - Nein: So Ramban (zu Ex 20,15). Dort erschrecken sie vor Donner, Fackeln und Rauch, bevor Gott spricht, und Mosche beruhigt sie: „Fürchtet euch nicht.“ Hier haben sie die Zehn Worte gehört und fürchten das Reden selbst. Sie sagen „noch weiter“ (עוֹד; V. 22), und Gott gibt ihnen recht. Leibtag schließt sich dem an und nennt noch einen Unterschied: Dort bleiben sie in der Ferne stehen, hier schickt Gott sie in ihre Zelte.

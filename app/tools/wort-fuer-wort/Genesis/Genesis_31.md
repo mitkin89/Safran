@@ -166,7 +166,7 @@ Schlagworte: Kongruenz · Textvarianten
 **Für Profis**
 
 - **„Der Gott von Bet-El“ oder „der Gott, der dir erschienen ist“?**
-  - *Lesarten:* „Ich bin der Gott Bet-El“ haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „der Gott, der dir *erschienen* ist am Ort Gottes“. Ähnlich Targum Onkelos: „der sich dir *in* Bet-El offenbarte“.
+  - *Lesarten:* „Ich bin der Gott Bet-El“ haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „der Gott, der dir *erschienen* ist am Ort Gottes“ (ὁ ὀφθείς σοι ἐν τόπῳ θεοῦ). Ähnlich Targum Onkelos: „der sich dir *in* Bet-El offenbarte“.
   - *Wie kam es dazu?* Entweder fielen im Hebräischen Wörter aus. Oder die Übersetzer wollten nicht von einem Gott sprechen, der an einen Ort gebunden ist.
   - *Urteil:* Alter hält Wörter für ausgefallen, weil der hebräische Satz holpert. Er übersetzt den längeren Text. Wenham sieht darin nur eine Auslegung. Er bleibt beim hebräischen Text und beruft sich auf den Samaritaner.
 
@@ -234,7 +234,7 @@ Schlagworte: Artikel · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Vier Wörter weniger**
-  - *Lesarten:* Im hebräischen Text steht zweimal „das er erworben hatte“ (אשר רכש). Dazwischen liegt „das Vieh seines Erwerbs“. In der Septuaginta und der Peschitta fehlt der zweite Teil. Die Septuaginta hat etwas später dafür „und alles, was ihm gehörte“.
+  - *Lesarten:* Im hebräischen Text steht zweimal „das er erworben hatte“ (אשר רכש). Dazwischen liegt „das Vieh seines Erwerbs“. In der Septuaginta und der Peschitta fehlt der zweite Teil. Die Septuaginta hat etwas später dafür „und alles, was ihm gehörte“ (καὶ πάντα τὰ αὐτοῦ).
   - *Wie kam es dazu?* Das Auge sprang vom ersten „das er erworben hatte“ zum zweiten. So fielen die Wörter dazwischen aus (Hamilton, Mathews).
   - *Urteil:* Hamilton und Mathews erklären die kürzere Fassung als Versehen. Wenham zweifelt, ob die Septuaginta wirklich etwas ausließ, denn sie hat ja einen Ersatz. Den hebräischen Text ändert keiner von ihnen.
 
@@ -251,7 +251,7 @@ Schlagworte: Wiederholung · Leitwort · Textvarianten
 
 - **„Lawan aber *war gegangen*“:** Das Subjekt steht vor dem Verb. Der Satz gibt den Hintergrund: Lawan war schon fort (Joüon S. 405).
 - **Woher kommt das Wort „Terafim“?** HALOT lässt es offen. Es nennt die Wurzel „heilen“ (רפא) und ein hethitisch-hurritisches Wort für „Geist, Dämon“. Als Gestalt kommen eine Figur oder eine Maske in Frage. Für unser Kapitel zieht HALOT die Figur vor, weil Lawan in Vers 30 „meine Götter“ sagt.
-- **Übersetzungen:** „*Götzen*“: Hirsch, ähnlich die Septuaginta, die Peschitta und die NJPS („Hausgötzen“). „*Bilder*“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig. „*Hausgötter*“: Alter, Hamilton, die NRSV und die REB. Wenham lässt das hebräische Wort stehen.
+- **Übersetzungen:** „*Götzen*“: Hirsch, ähnlich die Septuaginta (τὰ εἴδωλα), die Peschitta und die NJPS („Hausgötzen“). „*Bilder*“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig. „*Hausgötter*“: Alter, Hamilton, die NRSV und die REB. Wenham lässt das hebräische Wort stehen.
 - **„Scheren“** (ligsos, לִגְזֹז): Die beiden gleichen Buchstaben bleiben getrennt. In 38,13 steht die kürzere Form *lagos* (Gesenius § 67cc).
 - **Onkelos schont Rachel:** Er schreibt nicht „sie stahl“, sondern „sie *nahm*“. Hamilton erklärt das mit der Achtung vor der Stammmutter.
 
@@ -314,7 +314,7 @@ Schlagworte: Wortspiel · Verneinung
 **Für Fortgeschrittene**
 
 - **„Vom Guten bis zum Bösen“** (mi-tow ad ra, מִטּוֹב עַד־רָע): Oft stehen zwei Gegensätze für das Ganze, hier also „gar nichts“. Ähnlich sprach Lawan selbst in 24,50: „weder Böses noch Gutes“. Man kann aber auch eine Richtung hören: *vom* Guten *zum* Bösen übergehen.
-- **Übersetzungen:** „Weder Gutes noch Böses“ reden: Alter, HALOT, ähnlich Hirsch. „Vom Guten weg *zum* Bösen hin“: Buber-Rosenzweig. Nichts gegen ihn *unternehmen*: die NJPS. Ihm nichts Böses *androhen*: Hamilton. Seine Begründung: Schweigen muss Lawan nicht, er darf nur nicht gegen Jaakow vorgehen. Die Septuaginta lässt das Gute weg und sagt nur „Böses“. **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
+- **Übersetzungen:** „Weder Gutes noch Böses“ reden: Alter, HALOT, ähnlich Hirsch. „Vom Guten weg *zum* Bösen hin“: Buber-Rosenzweig. Nichts gegen ihn *unternehmen*: die NJPS. Ihm nichts Böses *androhen*: Hamilton. Seine Begründung: Schweigen muss Lawan nicht, er darf nur nicht gegen Jaakow vorgehen. Die Septuaginta lässt das Gute weg und sagt nur „Böses“ (πονηρά). **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
 - **Wie wörtlich ist das gemeint?** Lawan redet danach sehr viel. Er versteht das Verbot offenbar so, dass er Jaakow nichts antun darf (Vers 29).
 
 Schlagworte: Redewendung · Gegensatzpaar
@@ -534,7 +534,7 @@ Schlagworte: Rechtssprache · Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Dies *mir* zwanzig Jahre“** (se li, זֶה־לִּי): Eine knappe Wendung: „Das macht für mich nun zwanzig Jahre“ (Gesenius § 136d, Joüon S. 498).
-- **Die Rechnung:** Vierzehn und sechs ergeben zwanzig. Das „zehnmal“ aus Vers 7 sagt er jetzt Lawan ins Gesicht. Die Septuaginta verstand das seltene Wort *monim* nicht als „Male“, sondern als „Lämmer“: „für zehn Lämmer“.
+- **Die Rechnung:** Vierzehn und sechs ergeben zwanzig. Das „zehnmal“ aus Vers 7 sagt er jetzt Lawan ins Gesicht. Die Septuaginta verstand das seltene Wort *monim* nicht als „Male“, sondern als „Lämmer“: „für zehn Lämmer“ (δέκα ἀμνάσιν).
 
 ## Genesis 31,42
 
@@ -578,7 +578,7 @@ Schlagworte: Gottesnamen · Bedingungssatz
 **Für Profis**
 
 - **Ein Satz am falschen Platz?**
-  - *Lesarten:* Die Septuaginta fügt an: „Und er sagte zu ihm: Siehe, niemand ist bei uns. Sieh, *Gott* ist Zeuge zwischen mir und dir.“ Im hebräischen Text steht das ähnlich erst in Vers 50. Dort fehlt es in der Septuaginta. Auch die Verse 48 bis 52 sind bei ihr anders geordnet.
+  - *Lesarten:* Die Septuaginta fügt an: „Und er sagte zu ihm: Siehe, niemand ist bei uns. Sieh, *Gott* ist Zeuge (ὁ θεὸς μάρτυς) zwischen mir und dir.“ Im hebräischen Text steht das ähnlich erst in Vers 50. Dort steht in der Septuaginta nur „Sieh, niemand ist bei uns“. Auch die Verse 48 bis 52 sind bei ihr anders geordnet.
   - *Wie kam es dazu?* Zwei Wege nennt Hamilton. Jemand glich Vers 44 an Vers 50 an. Oder der Satz stand hier von Anfang an und fiel im Hebräischen versehentlich aus. Mathews denkt an Übersetzer, die einen schwierigen Text glätten wollten.
   - *Urteil:* Umstritten. Hamilton rechnet damit, dass die Septuaginta einen anderen hebräischen Text vor sich hatte. Mathews hält sie für geglättet. Manche ergänzen ohne Zeugen „wir wollen einen Steinhaufen machen“, damit das männliche „er sei Zeuge“ ein Bezugswort hat (bei Wenham).
 
@@ -648,7 +648,7 @@ Schlagworte: Aramäisch · Namen · Wortspiel
 - **„Die Warte“ oder „das Steinmal“?**
   - *Lesarten:* „Die Mizpa“, also „die Warte“ (והמצפה), hat der hebräische Text. Der Samaritaner hat „das Steinmal“ (והמצבה), wie in Vers 45.
   - *Wie kam es dazu?* Pe und Bet klingen ähnlich, und vom Steinmal war gerade die Rede. Mathews erwägt eine absichtliche Änderung. Denn der Artikel vor einem Ortsnamen fällt auf: „*die* Mizpa“.
-  - *Urteil:* Wenham bleibt beim hebräischen Text. Beim Samaritaner geht das Wortspiel mit „er spähe“ (jizef) verloren. Die Sache treffe er aber: Lawan spricht vom aufgerichteten Stein. Auch die Septuaginta setzt das Spiel mit dem Sehen voraus (Mathews).
+  - *Urteil:* Wenham bleibt beim hebräischen Text. Beim Samaritaner geht das Wortspiel mit „er spähe“ (jizef) verloren. Die Sache treffe er aber: Lawan spricht vom aufgerichteten Stein. Auch die Septuaginta setzt das Spiel mit dem Sehen (ὅρασις, ἐπίδοι) voraus (Mathews).
 
 Schlagworte: Namen · Textvarianten
 
@@ -678,7 +678,7 @@ Schlagworte: Namen · Textvarianten
 **Für Profis**
 
 - **Wer hat das Mal errichtet?**
-  - *Lesarten:* „Das *ich* aufgeworfen habe“ (יריתי) sagt Lawan im hebräischen Text. Der Samaritaner hat eine Form ohne die Endung für „ich“ (יראת), wohl „das *du* aufgestellt hast“. In der Septuaginta fehlt der Vers. „Das ich aufgestellt habe“ steht bei ihr schon in Vers 48.
+  - *Lesarten:* „Das *ich* aufgeworfen habe“ (יריתי) sagt Lawan im hebräischen Text. Der Samaritaner hat eine Form ohne die Endung für „ich“ (יראת), wohl „das *du* aufgestellt hast“. In der Septuaginta fehlt der Vers. „Das ich aufgestellt habe“ (ἣν ἔστησα) steht bei ihr schon in Vers 48.
   - *Wie kam es dazu?* Nach Vers 45 stellte Jaakow den Stein auf. Das „du“ räumt den Widerspruch aus.
   - *Urteil:* Wenham und Hamilton bleiben beim „ich“. Für Wenham zeigt Lawan damit, dass er Jaakows Tun zustimmt. Nach Hamilton nimmt er sich, was Jaakow gehört, wie schon in Vers 43.
 
@@ -714,7 +714,7 @@ Schlagworte: Schwur · Verneinung
 **Für Profis**
 
 - **„*Sie* sollen richten“ oder „*er* soll richten“?**
-  - *Lesarten:* Die Mehrzahl (ישפטו) hat der hebräische Text. Die Einzahl (ישפט) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* Die Mehrzahl (ישפטו) hat der hebräische Text. Die Einzahl (κρινεῖ, ישפט) haben der Samaritaner, die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Die Mehrzahl klingt nach mehreren Göttern. Wer den Vers abschrieb oder übersetzte, konnte daran Anstoß nehmen.
   - *Urteil:* Wenham bleibt bei der Mehrzahl. Die anderen Zeugen wählten „aus naheliegenden Gründen“ die Einzahl. Er merkt aber an, dass die Mehrzahl in Gesprächen mit Fremden auch sonst vorkommt, so in 20,13.
 - **Gehört „der Gott ihres Vaters“ in den Text?**

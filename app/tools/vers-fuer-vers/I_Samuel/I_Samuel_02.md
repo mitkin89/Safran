@@ -34,7 +34,7 @@ In Kap. 1 weinte Channa und betete ohne Stimme. Jetzt spricht sie laut und volle
   - Lachen über den Sturz der Gegner: So Daʿat Mikra mit Ps 35,21.
   - Endlich reden können: So Olam ha-Tanach. Wer beschämt ist, schließt den Mund (Jes 52,15). Früher hatte Channa auf Peninnas Sticheleien keine Antwort.
   - Verschlingen: So Alter. Er hört das Bild eines Raubtiers, das seine Feinde frisst, und findet die üblichen Übersetzungen zu zahm.
-- *Alte Textzeugen:* Die Septuaginta liest „mein Herz ist stark geworden“ statt „mein Herz jubelt“, *alaz* (עָלַץ).
+- *Alte Textzeugen:* Die Septuaginta liest „mein Herz ist stark geworden“ (ἐστερεώθη ἡ καρδία μου) statt „mein Herz jubelt“, *alaz* (עָלַץ).
 
 **2 „Niemand ist heilig wie der Ewige, denn es gibt keinen außer dir, und kein Fels ist wie unser Gott.“**
 Ab hier lobt Channa Gott selbst. Drei kurze Sätze sagen dreimal „keiner“, *en* (אֵין).
@@ -43,7 +43,7 @@ Ab hier lobt Channa Gott selbst. Drei kurze Sätze sagen dreimal „keiner“, *
 - *Warum wechselt sie von „er“ zu „du“?* Erst spricht sie *über* Gott, dann mitten im Satz *zu* ihm: „außer dir“, *biltecha* (בִּלְתֶּךָ). „Er“ klingt nach Abstand, „du“ nach Nähe. Channa hält beides zugleich fest. Auch Ps 23 wechselt so (Daʿat Mikra).
 - *Warum „unser“ Gott?* Bis hierher sprach sie nur von sich. Mit *Elohenu* (אֱלֹהֵינוּ) spricht sie für ganz Israel. Das Gebet eines Einzelnen kann so zum Gebet aller werden (Daʿat Mikra).
 - *Wo klingt der Vers wieder?* In Davids Lied: „Wer ist ein Fels außer unserem Gott?“ (2 Sam 22,32).
-- *Alte Textzeugen:* Die Septuaginta spricht hier nicht von einem Fels, sondern sagt: „Keiner ist gerecht wie unser Gott.“ In der Qumran-Rolle 4Q51 ist der „Fels“ erhalten. Weil dort davor viel Platz ist, ergänzen die Herausgeber zusätzlich die Zeile vom Gerechten. Lesen kann man sie nicht mehr.
+- *Alte Textzeugen:* Die Septuaginta spricht hier nicht von einem Fels, sondern sagt: „Keiner ist gerecht (δίκαιος) wie unser Gott.“ In der Qumran-Rolle 4Q51 ist der „Fels“ erhalten. Weil dort davor viel Platz ist, ergänzen die Herausgeber zusätzlich die Zeile vom Gerechten. Lesen kann man sie nicht mehr.
 
 **3 „Redet nicht immerzu so hoch, so hoch! Nichts Freches komme aus eurem Mund. Denn ein wissender Gott ist der Ewige, und von ihm werden die Taten gewogen.“**
 Das ist für Bazak die Hauptaussage des Liedes: Prahlt nicht, denn alles liegt in Gottes Hand. Die folgenden Verse belegen sie mit Beispielen.
@@ -112,7 +112,7 @@ Bisher ging es um die ganze Welt, jetzt um den einzelnen Menschen (Daʿat Mikra)
 - *Warum sagt sie nicht, dass Gott die Frevler bestraft?* Die Frevler gehen wie jemand, der nachts über einen Weg voller Fallen läuft. Sie stürzen durch ihre eigene Bosheit. Vom Guten sagt Channa: Gott tut es. Beim Bösen lässt sie Gott ungenannt. Das tut die Bibel oft (Daʿat Mikra; siehe auch zu V. 30).
 - *Was heißt „verstummen“?* *Jiddammu* (יִדָּמּוּ) meint den Tod (Daʿat Mikra, Olam ha-Tanach, Alter). Alter sieht darin einen Gegensatz zu V. 3: Wer vorher so laut redete, schweigt für immer. „Dunkel“, *choschech* (חֹשֶׁךְ), ist für Olam ha-Tanach hier ein anderer Name der Unterwelt.
 - *Ist Kraft dann wertlos?* Der letzte Satz sagt, dass sie nicht entscheidet. In 2 Sam 21 und 23 stehen lange Listen von Heldentaten. Aber genau dazwischen singt David, wer ihm die Kraft gab (2 Sam 22,33.35; Daʿat Mikra). Der Mensch soll trotzdem alles tun, was er kann. Joaw stellt seine Truppen klug auf und überlässt dann Gott den Ausgang (2 Sam 10,11–12; Daʿat Mikra).
-- *Alte Textzeugen:* Die Septuaginta hat statt der ersten Vershälfte einen anderen Satz: „Er gibt dem Betenden, was er erbittet, und segnet die Jahre des Gerechten.“ In der Qumran-Rolle 4Q51 stehen anscheinend beide Fassungen: Reste eines Satzes über den „Weg“ seiner Getreuen (דרך, statt „Füße“) und dazu Worte vom Gelübde, *neder* (נדר). Der Satz vom Gebet passt gut zu Channa, die selbst ein Gelübde abgelegt hatte (1,11).
+- *Alte Textzeugen:* Die Septuaginta hat statt der ersten Vershälfte einen anderen Satz: „Er gibt dem Betenden, was er erbittet (διδοὺς εὐχὴν τῷ εὐχομένῳ), und segnet die Jahre des Gerechten.“ In der Qumran-Rolle 4Q51 stehen anscheinend beide Fassungen: Reste eines Satzes über den „Weg“ seiner Getreuen (דרך, statt „Füße“) und dazu Worte vom Gelübde, *neder* (נדר). Der Satz vom Gebet passt gut zu Channa, die selbst ein Gelübde abgelegt hatte (1,11).
 
 **10 „Der Ewige – seine Gegner werden zerbrechen, über ihnen donnert er im Himmel. Der Ewige richtet die Enden der Erde. Er gebe seinem König Kraft und erhebe das Horn seines Gesalbten.“**
 Aus dem Dank einer Mutter wird ein Blick auf die ganze Welt und auf die Zukunft Israels.
@@ -125,13 +125,13 @@ Aus dem Dank einer Mutter wird ein Blick auf die ganze Welt und auf die Zukunft 
 - *Wo donnert Gott?* In 7,10 donnert er über den Philistern, während Schmuel betet. Dort steht dasselbe Verb, *wa-jarʿem* (וַיַּרְעֵם), hier *jarʿem* (יַרְעֵם; Ralbag, Olam ha-Tanach). Auch in Davids Lied donnert Gott vom Himmel (2 Sam 22,14).
 - *Was heißt* alaw (עָלָיו)*?* Üblich ist „über ihm“, also über jedem einzelnen Gegner. Andere (bei Daʿat Mikra) lesen einen Namen Gottes heraus, „der Höchste“: Der Höchste donnert im Himmel. Olam ha-Tanach denkt an ein seltenes Wort für „Übeltäter“ (vgl. Hos 10,9).
 - *Was bedeutet „Gesalbter“?* *Meschicho* (מְשִׁיחוֹ) heißt: von Gott eingesetzt, durch einen Propheten mit Öl gesalbt (Daʿat Mikra). Es ist zunächst ein Titel des Königs. Daʿat Mikra sieht aber zugleich ein Ziel der Geschichte darin: ein Königtum, durch das Gottes Herrschaft auf der Erde sichtbar wird.
-- *Alte Textzeugen:* In der Septuaginta und in der Qumran-Rolle 4Q51 ist der Vers viel länger, in 4Q51 allerdings nur in Resten erhalten. Dort steht: Der Weise rühme sich nicht seiner Weisheit, der Starke nicht seiner Stärke, der Reiche nicht seines Reichtums, sondern dass er Gott erkennt und Recht und Gerechtigkeit übt. Fast dieselben Worte sagt Jirmejahu (Jer 9,22–23). Daʿat Mikra vermutet, dass die griechische Übersetzung sie anfügte, weil sie so gut zu Channas Gedanken passen. Außerdem liest 4Q51 am Anfang „der Ewige zerbricht seine Gegner“. Alter folgt dieser Lesart, weil auch in der zweiten Hälfte Gott handelt.
+- *Alte Textzeugen:* In der Septuaginta und in der Qumran-Rolle 4Q51 ist der Vers viel länger, in 4Q51 allerdings nur in Resten erhalten. Dort steht: Der Weise rühme sich nicht seiner Weisheit, der Starke nicht seiner Stärke, der Reiche nicht seines Reichtums, sondern dass er Gott erkennt (γινώσκειν τὸν κύριον) und Recht und Gerechtigkeit übt. Fast dieselben Worte sagt Jirmejahu (Jer 9,22–23). Daʿat Mikra vermutet, dass die griechische Übersetzung sie anfügte, weil sie so gut zu Channas Gedanken passen. Außerdem liest 4Q51 am Anfang „der Ewige zerbricht seine Gegner“. Alter folgt dieser Lesart, weil auch in der zweiten Hälfte Gott handelt.
 
 **11 Elkana geht nach Rama in sein Haus. Der Junge aber dient dem Ewigen unter den Augen Elis, des Priesters.**
 Ein kurzer Satz trennt die Familie. Die Eltern gehen heim, das Kind bleibt.
 - *Wo ist Channa?* Der Vers nennt nur Elkana.
   - Sie ist mitgemeint: So eine Stimme in Olam ha-Tanach. Der Vater steht für die ganze Familie, wie schon in 1,3.
-  - Die Septuaginta erzählt es anders: Dort lassen sie das Kind vor dem Ewigen zurück und gehen fort. Eine griechische Fassung hat sogar „*sie* ging“, also Channa (Daʿat Mikra, Olam ha-Tanach). Das würde zu ihrer Hauptrolle passen. Die syrische Übersetzung nennt beide: „er und seine Frau Channa“.
+  - Die Septuaginta erzählt es anders: Dort lassen sie das Kind vor dem Ewigen zurück (κατέλιπον) und gehen fort. Eine griechische Fassung hat sogar „*sie* ging“ (ἀπῆλθεν), also Channa (Daʿat Mikra, Olam ha-Tanach). Das würde zu ihrer Hauptrolle passen. Die syrische Übersetzung nennt beide: „er und seine Frau Channa“.
 - *Was tut ein kleines Kind im Heiligtum?* „Dienen“, *mescharet* (מְשָׁרֵת), nennt die Tora auch die Arbeit der Leviten: Tore bewachen und öffnen. In 3,15 öffnet Schmuel die Türen (Daʿat Mikra).
 - *Wem dient er, Gott oder Eli?* Wörtlich dient er „dem Ewigen, beim Angesicht Elis“, *et pene Eli* (אֶת־פְּנֵי עֵלִי). Er arbeitet unter Elis Aufsicht. Oder: Er dient Gott gerade dadurch, dass er Eli hilft und von ihm lernt (beides bei Daʿat Mikra).
 
@@ -183,7 +183,7 @@ Das ist das Urteil des Erzählers. Schlimm ist nicht der Hunger auf Fleisch, son
 **18 Schmuel aber diente vor dem Ewigen, ein Junge, umgürtet mit einem Efod aus Leinen.**
 Eben hießen Elis Söhne „junge Männer“, jetzt heißt Schmuel „ein Junge“, *naar* (נַעַר). Dasselbe Wort, aber der eine dient Gott, die anderen bedienen sich (vgl. Daʿat Mikra).
 - *Was ist ein Efod?* Der Hohepriester trug einen prächtigen Efod aus Gold und farbiger Wolle (Ex 28,6). Daneben gab es einen einfachen aus Leinen, *efod bad* (אֵפוֹד בָּד). Ihn trugen die Priester in Nov (22,18) und David, als er die Lade nach Jerusalem brachte (2 Sam 6,14; Daʿat Mikra, Bazak).
-  - Kennt man das Wort auch anderswo? Vielleicht. Olam ha-Tanach nennt drei ähnlich klingende Wörter: für ein Gewand in assyrischen Texten aus Kleinasien, für etwas in Texten aus Ugarit und, in griechischer Zeit, *ependytes* für das Gewand mancher Götterbilder. Sicher ist keiner dieser Vergleiche.
+  - Kennt man das Wort auch anderswo? Vielleicht. Olam ha-Tanach nennt drei ähnlich klingende Wörter: für ein Gewand in assyrischen Texten aus Kleinasien, für etwas in Texten aus Ugarit und, in griechischer Zeit, *ependytes* (ἐπενδύτης) für das Gewand mancher Götterbilder. Sicher ist keiner dieser Vergleiche.
 - *War Schmuel denn Priester?* Nein. Die Chronik zählt ihn zu den Leviten (1 Chr 6,13.18–19).
   - Auch andere durften ihn beim Dienst tragen: So Olam ha-Tanach. Das Buch unterscheide zwischen Priestern, die den Efod „tragen“, *nose* (נֹשֵׂא, 22,18), und anderen, die mit ihm nur „umgürtet“ sind, *chagur* (חָגוּר).
   - Er zeigt, dass Schmuel ganz Gott gehört: So Ralbag.
@@ -204,13 +204,13 @@ Eli, der Channa einst angefahren hatte, segnet sie nun, wohl bei jedem Besuch (D
   - Elkana ist gemeint: Das hält Daʿat Mikra für möglich. Ohne sein Einverständnis hätte ihr Gelübde nicht gegolten (Num 30,14). Also hat auch er gebeten.
   - Alle beide: So Ralbag. Jeder von ihnen hatte gebetet.
   - Schmuel ist gemeint: Auch das erwägt Daʿat Mikra. „Das Geliehene, das Gott geliehen wurde.“
-- *Alte Textzeugen:* Statt „er gebe“, *jasem* (יָשֵׂם), lesen Qumran (4Q51) und Septuaginta „er *erstatte* dir“ (ישלם). In der Septuaginta heißt es weiter: „für das Geliehene, das *du* dem Ewigen geliehen hast“. Dann klingt der Segen wie ein Geschäft unter Freunden: Du hast Gott etwas geliehen, er zahlt es zurück.
+- *Alte Textzeugen:* Statt „er gebe“, *jasem* (יָשֵׂם), lesen Qumran (4Q51) und Septuaginta „er *erstatte* dir“ (ἀποτείσαι σοι, ישלם). In der Septuaginta heißt es weiter: „für das Geliehene (ἀντὶ τοῦ χρέους), das *du* dem Ewigen geliehen hast“. Dann klingt der Segen wie ein Geschäft unter Freunden: Du hast Gott etwas geliehen, er zahlt es zurück.
 
 **21 Und wirklich: Der Ewige dachte an Channa. Sie wurde schwanger und bekam drei Söhne und zwei Töchter. Der Junge Schmuel aber wuchs heran beim Ewigen.**
 Auch Elis zweiter Segen erfüllt sich (Daʿat Mikra).
 - *Warum erfahren wir das?* Channa hatte um *einen* Sohn gebeten und ihn weggegeben. Damit wäre die Sache eigentlich ausgeglichen. Gott rechnet aber nicht so genau ab, sondern schenkt ihr noch fünf Kinder (Bazak).
 - *Was heißt „er dachte an sie“?* *Pakad* (פָקַד), „er nahm sich ihrer an“, steht auch bei Sara (Gen 21,1; Daʿat Mikra).
-- *„Beim Ewigen“:* Schmuel wächst am Heiligtum auf und lernt dort Gottes Wege (Daʿat Mikra). Bei Mosche auf dem Sinai steht dieselbe Wendung (עִם־יְהוָה, Ex 34,28). Qumran (4Q51) und die Septuaginta lesen „*vor* dem Ewigen“.
+- *„Beim Ewigen“:* Schmuel wächst am Heiligtum auf und lernt dort Gottes Wege (Daʿat Mikra). Bei Mosche auf dem Sinai steht dieselbe Wendung (עִם־יְהוָה, Ex 34,28). Qumran (4Q51) und die Septuaginta lesen „*vor* dem Ewigen“ (ἐνώπιον κυρίου).
 - *Alte Textzeugen:* Beide haben auch das Wörtchen „noch“ (עוד): „sie gebar *noch* drei Söhne“. So wird deutlich, dass Schmuel nicht mitgezählt ist.
 
 **22 Eli war sehr alt. Und er hörte alles, was seine Söhne ganz Israel antaten, und dass sie mit den Frauen schliefen, die am Eingang des Zeltes der Begegnung dienten.**
@@ -222,7 +222,7 @@ Das hatte der Erzähler bisher nicht gesagt. Er bringt es nebenbei, als etwas, d
 - *Wer waren die Frauen?* Dieselben Worte stehen in Ex 38,8. *Ha-zoweot* (הַצֹּבְאוֹת) kann „die sich versammeln“ oder „die Dienst tun“ heißen. Man denkt an Beterinnen, an Mütter, die nach einer Geburt ihr Opfer brachten, oder an Frauen, die für das Heiligtum arbeiteten, etwa webten (alle bei Daʿat Mikra; mehr zu Ex 38,8). Olam ha-Tanach hält Frauen im Dienst des Heiligtums für am wahrscheinlichsten.
   - Reinigen und Ausbessern: Das war nach einem Vorschlag in Olam ha-Tanach ihre Arbeit. Das Wort für ihren Dienst, *ha-zoweot* (הַצֹּבְאוֹת), hat dieselbe Wurzel wie das für den Dienst der Leviten.
   - Eine Art Priesterinnen: Auch das hält Olam ha-Tanach für möglich, weil es sie im alten Mesopotamien gab. Dagegen spricht, dass die Bibel ein solches Amt in Israel sonst nirgends erwähnt.
-  - Was die Übersetzer verstanden: Das Targum denkt an Frauen, die zum Beten kamen. Die Septuaginta sagt in Ex 38,8 „die fasteten“ (Olam ha-Tanach).
+  - Was die Übersetzer verstanden: Das Targum denkt an Frauen, die zum Beten kamen. Die Septuaginta sagt in Ex 38,8 „die fasteten“ (αἳ ἐνήστευσαν) (Olam ha-Tanach).
 - *Haben die Söhne das wirklich getan?*
   - Ja: So Olam ha-Tanach und Bazak nach dem einfachen Wortsinn. Sie hatten Macht über Menschen, die ihnen vertrauten, und missbrauchten sie. Im Talmud nennt Rabbi Jochanan ben Torta zwei Gründe, warum Schilo unterging: verbotene Beziehungen und Verachtung der Opfer (Joma 9a).
   - Nein: So Rabbi Jonatan im Talmud (Schabbat 55b). Mütter brachten nach der Geburt Vögel als Opfer. Die Priester ließen sie so lange warten, dass sie nicht nach Hause zu ihren Männern konnten. Das rechne die Schrift so an, als ob sie mit ihnen geschlafen hätten. Rav nimmt dort nur Pinchas aus: Er habe es nicht getan, aber seinem Bruder nicht widersprochen (Bazak).
@@ -249,7 +249,7 @@ Man merkt, wie schwer Eli das Reden fällt. Im Hebräischen klingt der Satz abge
   - Die Leute verbreiten das Gerücht: So die aramäische Übersetzung und Raschi.
   - Ihr vertreibt das Volk: So Radak. Wer im Heiligtum beraubt wird, kommt nicht wieder.
   - Ihr bringt das Volk zum Sündigen: Vom selben Verb kommt *awera*, später das übliche Wort für „Übertretung“.
-  - Ein alter Textzeuge: In der Septuaginta sagt Eli, es sei so weit gekommen, „dass das Volk Gott nicht dient“. Das steht Radaks Deutung nahe.
+  - Ein alter Textzeuge: In der Septuaginta sagt Eli, es sei so weit gekommen, „dass das Volk Gott nicht dient“ (τοῦ μὴ δουλεύειν λαὸν θεῷ). Das steht Radaks Deutung nahe.
 - *Was lernt man daraus?* Jeder soll schon den bösen Schein meiden (Daʿat Mikra). Im Talmud leitet Rav aus „kein gutes Gerücht“ sogar ab, dass ein Gericht jemanden bestrafen kann, der sich in einen solchen Ruf bringt (Kidduschin 81a).
 
 **25 „Sündigt ein Mensch gegen einen anderen, dann entscheidet ein Richter über ihn. Aber wenn jemand gegen den Ewigen sündigt, wer kann dann für ihn eintreten?“ Doch sie hörten nicht auf ihren Vater, denn der Ewige wollte sie sterben lassen.**
@@ -282,13 +282,13 @@ Schmuel ist noch zu jung. Darum schickt Gott einen anderen. Er sagt „so sprich
 - *Wer ist „das Haus deines Vaters“?* Aharon, der Stammvater aller Priester. Zu ihm sprach Gott schon in Ägypten (Ex 4,27; Daʿat Mikra). Was er dort sagte, steht hier nicht. Die Weisen (bei Daʿat Mikra) und Ralbag finden es bei Jecheskel: Israel sollte in Ägypten die Götzen wegwerfen (Ez 20,5–8), und Aharon habe das dem Volk ausgerichtet. Bazak fällt auf, dass die Priester nach der Tora erst in der Wüste erwählt werden, und lässt die Frage offen.
 - *Welches Wort zieht sich durch die Rede?* „Haus“, *bajit* (בַּיִת). Der Gottesmann beginnt mit dem „Haus deines Vaters“, *bet awicha* (בֵּית אָבִיךָ), und endet mit dem, der „in deinem Haus“ übrig bleibt, *be-wetecha* (בְּבֵיתְךָ, V. 36; Daʿat Mikra). Elfmal steht das Wort in V. 27–36. Es geht nicht nur um drei Männer, sondern um eine ganze Familie und ihr Amt.
 - *Elis Familie:* Nach 1 Chr 24,3 stammt Achimelech von Itamar ab, Aharons jüngstem Sohn, und Achimelech gehört zum Haus Eli. Zadok stammt von Aharons Sohn Elasar ab. Das wird in V. 35 wichtig.
-- *Alte Textzeugen:* Qumran (4Q51), Septuaginta und die aramäische Übersetzung haben ein Wort mehr: Sie waren „*Sklaven*“ (עבדים) des Pharao. Das ist auch ohne dieses Wort gemeint (Daʿat Mikra). Olam ha-Tanach erwägt daneben, dass an Mosche und Aharon gedacht ist, die am Hof des Pharao aus und ein gingen. Dann wäre es ein Ehrentitel.
+- *Alte Textzeugen:* Qumran (4Q51), Septuaginta und die aramäische Übersetzung haben ein Wort mehr: Sie waren „*Sklaven*“ (δούλων, עבדים) des Pharao. Das ist auch ohne dieses Wort gemeint (Daʿat Mikra). Olam ha-Tanach erwägt daneben, dass an Mosche und Aharon gedacht ist, die am Hof des Pharao aus und ein gingen. Dann wäre es ein Ehrentitel.
 
 **28 „Ich habe ihn aus allen Stämmen Israels zu meinem Priester erwählt. Er sollte auf meinen Altar steigen, Räucherwerk verbrennen und vor mir den Efod tragen. Und ich gab dem Haus deines Vaters alle Feueropfer der Israeliten.“**
 Bevor der Tadel kommt, zählt Gott auf, was er dieser Familie geschenkt hat.
 - *Worauf liegt der Ton?* Auf „mein“ und „mir“. Der Priester ist *für mich* da, *li* (לִי), steigt auf *meinen* Altar, *misbechi* (מִזְבְּחִי), und trägt den Efod *vor mir*, *lefanai* (לְפָנָי). Seinen Anteil am Fleisch bekommt er nur, weil er Gott dient (Bazak). Elis Söhne wollten den Lohn ohne den Dienst.
 - *Welche drei Aufgaben sind es?* Opfer darbringen; Räucherwerk verbrennen, *ketoret* (קְטֹרֶת); den Efod tragen. Mit dem Efod ist hier das Brustschild mit den Urim und Tummim gemeint, durch das man Gott befragte (Daʿat Mikra, Ralbag).
-- *Was sind „die Feueropfer“?* *Ische* (אִשֵּׁי) meint hier die Anteile, die der Priester von den Opfern bekommt (Daʿat Mikra). Die Septuaginta fügt deshalb am Ende „zum Essen“ hinzu, und in 4Q51 stand es wohl ebenso.
+- *Was sind „die Feueropfer“?* *Ische* (אִשֵּׁי) meint hier die Anteile, die der Priester von den Opfern bekommt (Daʿat Mikra). Die Septuaginta fügt deshalb am Ende „zum Essen“ (εἰς βρῶσιν) hinzu, und in 4Q51 stand es wohl ebenso.
 
 **29 „Warum tretet ihr mein Opfer und meine Gabe mit Füßen, die ich in meiner Wohnung geboten habe? Und du ehrst deine Söhne mehr als mich! Ihr mästet euch mit dem Besten von jeder Gabe Israels, meines Volkes.“**
 Mit „ihr“ ist auch Eli gemeint. Er hat nicht selbst gestohlen, aber er hat es geschehen lassen.
@@ -296,7 +296,7 @@ Mit „ihr“ ist auch Eli gemeint. Er hat nicht selbst gestohlen, aber er hat e
 - *Was hat Eli falsch gemacht?* „Du ehrst deine Söhne mehr als mich“, *wa-techabbed* (וַתְּכַבֵּד). Er schonte ihre Gefühle und ließ es zu, dass Gott missachtet wurde.
 - *Warum schweigt der Gottesmann von den Frauen?* Er nennt nur die Opfer. Bazak schließt daraus, dass für Gott der Missbrauch des Heiligtums und das Unrecht an den Besuchern im Mittelpunkt stehen, nicht das, was Eli zum Tadel brachte. Für Ralbag spricht es dafür, dass es die andere Sünde so gar nicht gab (siehe zu V. 22). Daʿat Mikra erwägt noch etwas: Das Unrecht an den Opfern sah jeder. Was mit den Frauen geschah, wenn es geschah, blieb verborgen.
 - *Was heißt* maon (מָעוֹן)*?* „Wohnung“, also Gottes Haus. Im Hebräischen steht das Wort ohne „in“, darum ist der Satz schwer. Daʿat Mikra kennt weitere Stellen, an denen dieses kleine Wort fehlt.
-- *Alte Textzeugen:* Die Septuaginta liest: „Warum *blickst* du auf mein Opfer mit schamlosem Auge?“ Auch in 4Q51 steht „du blickst“ (תביט) statt „ihr tretet“. Dann geht es nicht um Verachtung, sondern um Gier: Eli und die Seinen schielen nach dem, was Gott gehört. Alter hält den überlieferten Wortlaut an dieser und an anderen Stellen der Rede für beschädigt.
+- *Alte Textzeugen:* Die Septuaginta liest: „Warum *blickst* du (ἐπέβλεψας) auf mein Opfer mit schamlosem Auge (ἀναιδεῖ ὀφθαλμῷ)?“ Auch in 4Q51 steht „du blickst“ (תביט) statt „ihr tretet“. Dann geht es nicht um Verachtung, sondern um Gier: Eli und die Seinen schielen nach dem, was Gott gehört. Alter hält den überlieferten Wortlaut an dieser und an anderen Stellen der Rede für beschädigt.
 - *Wem hätte das Opfer nützen sollen?* Nach Ralbag dem Volk. Vom Fleisch leben die Priester, damit sie Israel Gottes Gesetze lehren können. Elis Söhne nahmen das Fleisch und gaben nichts dafür.
 
 **30 „Darum spricht der Ewige, der Gott Israels: Wohl habe ich gesagt, dein Haus und das Haus deines Vaters sollen für immer vor mir gehen. Nun aber spricht der Ewige: Das sei fern von mir! Denn wer mich ehrt, den ehre ich, und wer mich verachtet, der wird gering.“**
@@ -320,7 +320,7 @@ Der Arm, *seroa* (זְרֹעַ), steht für Kraft. Sie hatten mit Gewalt genomme
   - Keiner aus der Familie wird mehr Richter oder Führer sein: So deutet Daʿat Mikra das Wort hier, mit Abarbanel und einem Lehrer des Talmuds (Sanhedrin 14a).
   - Sie sterben jung: So Ralbag. Daʿat Mikra findet das im nächsten Vers, wo der Satz noch einmal steht.
 - *Warum gerade diese Strafe?* Olam ha-Tanach und Bazak weisen auf V. 22 zurück: „Eli war sehr alt“, *saken* (זָקֵן). Von einem alten Menschen erwartet man Rat und Führung. Eli hat beides seinen Söhnen nicht gegeben. Darum soll es in seinem Haus keine Alten mehr geben (Bazak). Raschi (bei Daʿat Mikra) erklärt es anders: Sie aßen das Fleisch vor der Zeit, also sterben sie vor der Zeit.
-- *Alte Textzeugen:* Die Septuaginta liest „ich vernichte deine *Nachkommen*“. „Arm“, *seroa* (זְרֹעַ), und „Same, Nachkommen“, *sera* (זֶרַע, V. 20), haben im Hebräischen dieselben Buchstaben. Alter übersetzt ebenso.
+- *Alte Textzeugen:* Die Septuaginta liest „ich vernichte deine *Nachkommen*“ (τὸ σπέρμα σου). „Arm“, *seroa* (זְרֹעַ), und „Same, Nachkommen“, *sera* (זֶרַע, V. 20), haben im Hebräischen dieselben Buchstaben. Alter übersetzt ebenso.
 
 **32 „Du wirst einen Rivalen in der Wohnung sehen, bei allem Guten, das er Israel tut. Und nie mehr wird es einen Alten in deinem Haus geben.“**
 Der Satz ist dunkel, und die Ausleger sind sich nicht einig.
@@ -329,19 +329,19 @@ Der Satz ist dunkel, und die Ausleger sind sich nicht einig.
   - Enge statt Weite: So Ralbag. Alle in Israel haben es gut, nur für euch bleibt kein Platz an der Freude.
 - *Warum noch einmal „kein Alter“?* Der Satz steht fast gleich in V. 31. Daʿat Mikra trennt beide: Dort verlieren sie Rang und Führung, hier das lange Leben. Ralbag trennt sie anders: Dort sterben sie jung, hier fehlt ihnen künftig ein weiser Mann, wie Eli einer war.
 - *Wann geschah das?* In Schlomos Tagen. Israel ging es so gut wie nie, der Tempel wurde gebaut, und Ewjatar aus Elis Haus wurde fortgeschickt (1 Kön 2,26–27; Daʿat Mikra mit Raschi).
-- *Alte Textzeugen:* In Qumran (4Q51) und in der Septuaginta fehlt der dunkle Satz. Dort heißt es nur, dass Eli niemals mehr einen Alten „in *meinem* Haus“ haben wird, also im Heiligtum. Dann geht es um das Amt, nicht um das Lebensalter.
+- *Alte Textzeugen:* In Qumran (4Q51) und in der Septuaginta fehlt der dunkle Satz. Dort heißt es nur, dass Eli niemals mehr einen Alten „in *meinem* Haus“ (ἐν οἴκῳ μου) haben wird, also im Heiligtum. Dann geht es um das Amt, nicht um das Lebensalter.
 
 **33 „Einen aber lasse ich dir nicht von meinem Altar weg, damit deine Augen sich verzehren und deine Seele vergeht. Alle anderen aus deinem Haus sterben als Männer.“**
 Ein Rest bleibt. Das klingt zuerst nach Gnade.
 - *Trost oder Strafe?*
   - Ein Rest von Trost: So versteht es zunächst Daʿat Mikra. Die Nachkommen dürfen weiter Priester sein, nur nicht Hohepriester.
   - Eine Strafe: So Ralbag. Sie sollen miterleben, wie ein anderer über sie bestimmt.
-- *Eli stirbt doch bald. Warum „deine Augen“?* Gemeint ist seine Familie (Daʿat Mikra). In 4Q51 und in der Septuaginta stellt sich die Frage nicht: Dort sind es „*seine* Augen“ (עיניו), also die des Nachkommen, der übrig bleibt.
+- *Eli stirbt doch bald. Warum „deine Augen“?* Gemeint ist seine Familie (Daʿat Mikra). In 4Q51 und in der Septuaginta stellt sich die Frage nicht: Dort sind es „*seine* Augen“ (τοὺς ὀφθαλμοὺς αὐτοῦ, עיניו), also die des Nachkommen, der übrig bleibt.
 - *Woran erinnern die Worte?* An die Warnungen der Tora für den Fall, dass Israel den Bund bricht: Augen, die sich verzehren, *enajim* (עֵינַיִם), und eine Seele, *nafesch* (נָפֶשׁ), die vergeht (Lev 26,16; Daʿat Mikra, Bazak).
 - *Was heißt „sterben als Männer“?* *Jamutu anaschim* (יָמוּתוּ אֲנָשִׁים).
   - In jungen Jahren: So die aramäische Übersetzung und Raschi (bei Daʿat Mikra).
   - Als Erwachsene: So Ralbag. Sie werden alt genug, um ihren Abstieg zu begreifen, aber nicht älter.
-  - Durch Gewalt: Qumran (4Q51) und die Septuaginta lesen „sie fallen durch das *Schwert* von Männern“ (בחרב). Alter hält das für den besseren Text. So geschah es in Nov, wo Schaul die Priester aus Elis Familie töten ließ (22,18–19).
+  - Durch Gewalt: Qumran (4Q51) und die Septuaginta lesen „sie fallen durch das *Schwert* von Männern“ (ἐν ῥομφαίᾳ, בחרב). Alter hält das für den besseren Text. So geschah es in Nov, wo Schaul die Priester aus Elis Familie töten ließ (22,18–19).
 
 **34 „Und das ist das Zeichen für dich, das deine beiden Söhne trifft, Chofni und Pinchas: An einem Tag werden sie beide sterben.“**
 Die übrigen Ankündigungen liegen weit in der Zukunft. Damit Eli weiß, dass sie wahr werden, bekommt er ein Zeichen, *ot* (אוֹת), das er selbst erlebt (Daʿat Mikra).

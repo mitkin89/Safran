@@ -154,7 +154,7 @@ Schlagworte: Infinitiv · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Läuse oder Mücken?** (kinnim, כִּנִּם) Das Wort steht im Tanach fast nur bei dieser Plage und in Psalm 105,31. Alte Zeugen gehen auseinander. Für *Läuse* stehen die Targume, die Peschitta und Josephus. Raschbam denkt an Läuse und Flöhe. Auch im späteren Hebräisch ist die *kinna* eine Laus. Für *Mücken* stehen Septuaginta und Philo, und so entscheidet HALOT. Vers 13 sagt nur, dass sie „an Mensch und Vieh“ sitzen. Das passt auf beide. Luzzatto vermittelt: Zuerst meinte das Wort ein ägyptisches Insekt, später ging es auf die Laus über. **Davon hängt ab, ob sich die Plage an den Körper heftet oder durch die Luft kommt.**
+- **Läuse oder Mücken?** (kinnim, כִּנִּם) Das Wort steht im Tanach fast nur bei dieser Plage und in Psalm 105,31. Alte Zeugen gehen auseinander. Für *Läuse* stehen die Targume, die Peschitta und Josephus (φθεῖρες). Raschbam denkt an Läuse und Flöhe. Auch im späteren Hebräisch ist die *kinna* eine Laus. Für *Mücken* (σκνῖφες) stehen Septuaginta und Philo, und so entscheidet HALOT. Vers 13 sagt nur, dass sie „an Mensch und Vieh“ sitzen. Das passt auf beide. Luzzatto vermittelt: Zuerst meinte das Wort ein ägyptisches Insekt, später ging es auf die Laus über. **Davon hängt ab, ob sich die Plage an den Körper heftet oder durch die Luft kommt.**
 - **Übersetzungen:** „Laus“: Targum Onkelos. „Mücken“ oder „Stechmücken“: Goldschmidt, Buber-Rosenzweig, HALOT. „Ungeziefer“, „Geschmeiß“: Mendelssohn, Zunz-Bibel, Hirsch. „Ameise“: Philippson.
 - **Herkunft von „kinnim“** (כִּנִּם): Unsicher. HALOT erwägt ein arabisches Wort für „summen“.
 
@@ -221,7 +221,7 @@ Schlagworte: Übersetzungsfrage
 
 - **Was ist der *arow*?** (ha-arow, הֶעָרֹב) Das Wort steht nur bei dieser Plage, hier und in zwei Psalmen, immer in der Einzahl. Meist leitet man es von ערב, „mischen“, ab: ein „Gemisch“, aber wovon?
 - **Wilde Tiere:** Raschi: Raubtiere, Schlangen und Skorpione durcheinander. Dafür spricht Psalm 78,45: Der *arow* „fraß sie“.
-- **Stechende Fliegen:** So die Septuaginta („Hundsfliege“). Dafür spricht, dass er in die Häuser dringt und in Vers 27 „nicht eines“ übrig bleibt. HALOT nennt die Grundbedeutung unsicher und schwankt zwischen Ungeziefer und einer Fliegenart.
+- **Stechende Fliegen:** So die Septuaginta („Hundsfliege“ (κυνόμυιαν)). Dafür spricht, dass er in die Häuser dringt und in Vers 27 „nicht eines“ übrig bleibt. HALOT nennt die Grundbedeutung unsicher und schwankt zwischen Ungeziefer und einer Fliegenart.
 - **Wölfe:** Raschbam denkt an *erew*, „Abend“, die Zeit, in der sie jagen. **Davon hängt ab, ob die Plage lästig ist oder tödlich.**
 - **Übersetzungen:** „Allerlei Gewild“: Mendelssohn. „Wilde Brut“: Zunz-Bibel. „Wüstentier“: Hirsch. „Hundsfliegen“: Goldschmidt. „Geziefer“: Buber-Rosenzweig. „Käfer“: Philippson. „Gemisch von allerlei Art“: Peschitta.
 
@@ -250,7 +250,7 @@ Schlagworte: Übersetzungsfrage · Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Erlösung“ oder „Unterschied“?** (fedut, פְדֻת) *Pedut* kommt von „auslösen, freikaufen“ (פדה). An den drei anderen Stellen, Jesaja 50,2, Psalm 111,9 und 130,7, heißt es „Erlösung“. Der Zusammenhang verlangt aber „Trennung“, wie „ich werde aussondern“ in Vers 18. So geben es die Septuaginta und die Peschitta wieder. Sie hatten vielleicht ein anderes Wort vor sich. HALOT nennt den Text unsicher.
+- **„Erlösung“ oder „Unterschied“?** (fedut, פְדֻת) *Pedut* kommt von „auslösen, freikaufen“ (פדה). An den drei anderen Stellen, Jesaja 50,2, Psalm 111,9 und 130,7, heißt es „Erlösung“. Der Zusammenhang verlangt aber „Trennung“, wie „ich werde aussondern“ in Vers 18. So geben es die Septuaginta (διαστολήν) und die Peschitta wieder. Sie hatten vielleicht ein anderes Wort vor sich. HALOT nennt den Text unsicher.
 - **Wie man das Wort retten kann:** Raschbam erklärt: Jede Rettung ist eine Trennung des einen vom anderen. Alter und Propp gehen den umgekehrten Weg: Das „zwischen“ sagt schon, dass getrennt wird. *Pedut* fügt hinzu, *wodurch*, nämlich durch Jisraels Verschonung. Sarna lässt die Frage ungelöst. **Davon hängt ab, ob der Vers nur eine Grenze zieht oder schon von der Erlösung spricht.**
 - **Übersetzungen:** „Unterschied“, „Abscheid“, „Sonderung“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Erlösung“: Targum Onkelos, Hirsch. „Abgeltung“: Buber-Rosenzweig.
 

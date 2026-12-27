@@ -47,7 +47,7 @@ Schlagworte: Übersetzungsfrage · Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Leibrock mit Muster“** (ketonet taschbez, כְתֹנֶת תַּשְׁבֵּץ): *Taschbez* steht nur hier im Tanach. In Vers 39 folgt das Verb dazu. HALOT hält den genauen Sinn für unsicher und nennt zwei Möglichkeiten: ein Rock mit besonderem Rand, so die Septuaginta, oder ein Gewebe mit Wabenmuster. Raschbam denkt an ein Muster aus lauter kleinen Vertiefungen.
+- **„Leibrock mit Muster“** (ketonet taschbez, כְתֹנֶת תַּשְׁבֵּץ): *Taschbez* steht nur hier im Tanach. In Vers 39 folgt das Verb dazu. HALOT hält den genauen Sinn für unsicher und nennt zwei Möglichkeiten: ein Rock mit besonderem Rand, so die Septuaginta (κοσυμβωτόν), oder ein Gewebe mit Wabenmuster. Raschbam denkt an ein Muster aus lauter kleinen Vertiefungen.
 - **Übersetzungen:** „Gewürfelt“: Mendelssohn, Philippson, Goldschmidt. „Durchsteppt“: Zunz-Bibel. „Kassettenarbeit“: Hirsch. „Flechtmusterwerk“: Buber-Rosenzweig.
 - **Herkunft von „awnet“** (אַבְנֵט): Ein Lehnwort aus dem Ägyptischen, von „umwickeln“ (HALOT). Außerhalb des Priesterdienstes steht es nur in Jesaja 22,21, bei einem hohen Beamten.
 
@@ -73,7 +73,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Was ist ein Efod?** (ha-efod, הָאֵפֹד) Der Artikel klingt so, als kennten die Hörer das Stück schon (Sarna). Seine Form wird nicht beschrieben. Raschi zu Vers 4 gibt offen zu, dass er keine Überlieferung darüber gefunden hat. Er denkt an eine Art Schürze, wie sie vornehme Frauen beim Reiten hinten umbinden. Raschbam zu Vers 7 stellt sich ein halbes Gewand vor: Es umschließt den Leib von den Hüften abwärts, die Schulterstücke bedecken den Rücken. Die Septuaginta denkt eher an ein Schulterkleid (HALOT).
+- **Was ist ein Efod?** (ha-efod, הָאֵפֹד) Der Artikel klingt so, als kennten die Hörer das Stück schon (Sarna). Seine Form wird nicht beschrieben. Raschi zu Vers 4 gibt offen zu, dass er keine Überlieferung darüber gefunden hat. Er denkt an eine Art Schürze, wie sie vornehme Frauen beim Reiten hinten umbinden. Raschbam zu Vers 7 stellt sich ein halbes Gewand vor: Es umschließt den Leib von den Hüften abwärts, die Schulterstücke bedecken den Rücken. Die Septuaginta denkt eher an ein Schulterkleid (ἐπωμίς) (HALOT).
 - **Übersetzungen:** Unübersetzt: Targum Onkelos, Zunz-Bibel, Hirsch. „Mantel“: Mendelssohn. „Brustkleid“: Philippson. „Schulterlatz“: Goldschmidt. „Umschurz“: Buber-Rosenzweig.
 - **Dasselbe Wort an anderen Stellen:** In 1 Samuel 2,18 trägt der junge Schmuel einen Efod aus Leinen. HALOT stellt das Wort zu einem assyrischen Namen für ein kostbares Gewand. Das Verb „umbinden“ in 29,5 ist erst vom Nomen gebildet.
 
@@ -116,7 +116,7 @@ Schlagworte: Klang · Seltenes Wort
 **Für Fortgeschrittene**
 
 - **Ein *et* ohne Artikel** (et schte awne schoham, אֶת־שְׁתֵּי אַבְנֵי־שֹׁהַם): Das Objektzeichen steht sonst vor etwas Bestimmtem. Vor einer Zahl kann es auch bei Unbestimmtem stehen (Joüon S. 416). Der samaritanische Text setzt den Artikel.
-- **„Schoham“** (שֹׁהַם): Der Name bleibt bei den meisten Übersetzern stehen. Zur Deutung siehe 25,7. Wie unsicher er ist, zeigt die Septuaginta. Sie schwankt: hier „Smaragd“, in Vers 20 „Beryll“, in 25,7 ein roter Stein (HALOT).
+- **„Schoham“** (שֹׁהַם): Der Name bleibt bei den meisten Übersetzern stehen. Zur Deutung siehe 25,7. Wie unsicher er ist, zeigt die Septuaginta. Sie schwankt: hier „Smaragd“ (σμαράγδου), in Vers 20 „Beryll“ (βηρύλλιον), in 25,7 ein roter Stein (σαρδίου) (HALOT).
 
 Schlagworte: Edelsteine
 
@@ -216,7 +216,7 @@ Schlagworte: Übersetzungsfrage · Recht
 
 - **Zwölf Namen, kaum einer sicher:** Manche Namen richten sich nach Farbe oder Glanz, nicht nach dem Mineral. Wohl darum lassen Mendelssohn, Zunz-Bibel, Philippson und Hirsch fast alle Namen stehen. Nur Goldschmidt und Buber-Rosenzweig übersetzen, oft verschieden. Neun der zwölf Namen kehren in Ezechiel 28,13 wieder.
 - **„Odem“** (אֹדֶם): Von „rot sein“ (אדם). „Karneol“: Goldschmidt. „Rubin“: Buber-Rosenzweig. HALOT lässt beides zu. Propp wendet ein: Rubine kannte man noch nicht.
-- **„Pitda“** (פִּטְדָה): In Ijob 28,19 kommt sie aus Kusch. „Topas“: Septuaginta, Goldschmidt, HALOT. „Chrysolith“: Buber-Rosenzweig.
+- **„Pitda“** (פִּטְדָה): In Ijob 28,19 kommt sie aus Kusch. „Topas“ (τοπάζιον): Septuaginta, Goldschmidt, HALOT. „Chrysolith“: Buber-Rosenzweig.
 - **„Bareket“** (בָרֶקֶת): Der Klang erinnert an „Blitz“ (barak). HALOT denkt an ein Fremdwort. „Smaragd“: Goldschmidt. „Beryll“: Buber-Rosenzweig. HALOT nennt beide.
 
 Schlagworte: Edelsteine · Übersetzungsfrage
@@ -226,7 +226,7 @@ Schlagworte: Edelsteine · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Nofech“** (נֹפֶךְ): Vielleicht ägyptisch. HALOT erwägt Türkis, Malachit oder Granat. „Rubin“: Goldschmidt. „Türkis“: Buber-Rosenzweig. Die Vorschläge reichen also von Rot bis Blaugrün.
-- **„Sappir“** (סַפִּיר): Unser Wort „Saphir“ kommt über das Griechische daher. Gemeint ist trotzdem wohl der blaue Lapislazuli (HALOT). Er lässt sich leichter schneiden als der Saphir. Das Wort steht auch in 24,10, wo der Boden unter Gottes Füßen damit verglichen wird.
+- **„Sappir“** (סַפִּיר): Unser Wort „Saphir“ kommt über das Griechische (σάπφειρος) daher. Gemeint ist trotzdem wohl der blaue Lapislazuli (HALOT). Er lässt sich leichter schneiden als der Saphir. Das Wort steht auch in 24,10, wo der Boden unter Gottes Füßen damit verglichen wird.
 - **„Jahalom“** (יָהֲלֹם): Bedeutung und Herkunft sind unbekannt (HALOT). „Jaspis“: Goldschmidt. „Onyx“: Buber-Rosenzweig. Im heutigen Hebräisch heißt so der Diamant. Den kann die Tora kaum meinen.
 
 Schlagworte: Edelsteine
@@ -237,8 +237,8 @@ Schlagworte: Edelsteine
 
 - **Die seltenste Reihe:** Alle drei Steine kommen nur hier und in 39,12 vor. In Ezechiel 28,13 fehlen sie.
 - **„Leschem“** (לֶשֶׁם): Unsicher. HALOT zählt vier Vorschläge auf, vom Karneol bis zum bläulichen Feldspat. „Hyacinth“: Goldschmidt. „Opal“: Buber-Rosenzweig.
-- **„Schewo“** (שְׁבוֹ): Aus dem Akkadischen, wohl Achat (HALOT). „Achat“ sagen auch die Septuaginta, Goldschmidt und Buber-Rosenzweig. Das ist die einzige Übereinstimmung der beiden Übersetzer in dieser Reihe.
-- **„Achlama“** (אַחְלָמָה): „Amethyst“: Septuaginta, Goldschmidt. „Jaspis“: Buber-Rosenzweig, ähnlich HALOT, nach dem ägyptischen Namen eines roten oder braunen Steins. Alte Ausleger hörten *chalom*, „Traum“ (bei Daʿat Mikra).
+- **„Schewo“** (שְׁבוֹ): Aus dem Akkadischen, wohl Achat (HALOT). „Achat“ (ἀχάτης) sagen auch die Septuaginta, Goldschmidt und Buber-Rosenzweig. Das ist die einzige Übereinstimmung der beiden Übersetzer in dieser Reihe.
+- **„Achlama“** (אַחְלָמָה): „Amethyst“ (ἀμέθυστος): Septuaginta, Goldschmidt. „Jaspis“: Buber-Rosenzweig, ähnlich HALOT, nach dem ägyptischen Namen eines roten oder braunen Steins. Alte Ausleger hörten *chalom*, „Traum“ (bei Daʿat Mikra).
 
 Schlagworte: Edelsteine · Seltenes Wort
 
@@ -250,9 +250,9 @@ Schlagworte: Edelsteine · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Tarschisch“** (תַּרְשִׁישׁ): So heißt auch ein fernes Land am Meer. Vielleicht kam der Stein von dort. HALOT denkt an Topas aus Spanien. „Chrysolith“, also „Goldstein“: Septuaginta, Goldschmidt. „Chalzedon“: Buber-Rosenzweig.
+- **„Tarschisch“** (תַּרְשִׁישׁ): So heißt auch ein fernes Land am Meer. Vielleicht kam der Stein von dort. HALOT denkt an Topas aus Spanien. „Chrysolith“, also „Goldstein“ (χρυσόλιθος): Septuaginta, Goldschmidt. „Chalzedon“: Buber-Rosenzweig.
 - **„Schoham“** (שֹׁהַם): Derselbe Stein wie in Vers 9. Hier übersetzen Buber-Rosenzweig „Karneol“, dort „Beryll“. So unsicher sind diese Namen.
-- **„Jaschfe“** (יָשְׁפֵה): Der Name wanderte durch viele Sprachen. Über das Griechische ist er unser „Jaspis“ (HALOT). „Onyx“: Goldschmidt. „Nephrit“: Buber-Rosenzweig.
+- **„Jaschfe“** (יָשְׁפֵה): Der Name wanderte durch viele Sprachen. Über das Griechische (ἴασπις) ist er unser „Jaspis“ (HALOT). „Onyx“: Goldschmidt. „Nephrit“: Buber-Rosenzweig.
 
 Schlagworte: Edelsteine
 
@@ -366,7 +366,7 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **Was heißen die Namen?** Man hört *or*, „Licht“, und *tam*, „vollkommen“. So erklärt der Talmud (Joma 73b): Sie erhellen ihre Worte, und sie führen sie vollständig aus. Ähnlich übersetzt die Peschitta: „Licht und Vollkommenheit“. Die Septuaginta sagt frei „Offenbarung und Wahrheit“. Sprachlich gesichert ist das nicht. HALOT nennt zwei andere Vermutungen: „verflucht“ und „unschuldig“ als Gegensatz, oder nur Zeichen für Alef und Taw, den ersten und den letzten Buchstaben. Cassuto hält alle Ableitungen für Vermutung.
+- **Was heißen die Namen?** Man hört *or*, „Licht“, und *tam*, „vollkommen“. So erklärt der Talmud (Joma 73b): Sie erhellen ihre Worte, und sie führen sie vollständig aus. Ähnlich übersetzt die Peschitta: „Licht und Vollkommenheit“. Die Septuaginta sagt frei „Offenbarung und Wahrheit“ (δήλωσιν … ἀλήθειαν). Sprachlich gesichert ist das nicht. HALOT nennt zwei andere Vermutungen: „verflucht“ und „unschuldig“ als Gegensatz, oder nur Zeichen für Alef und Taw, den ersten und den letzten Buchstaben. Cassuto hält alle Ableitungen für Vermutung.
 - **Was war es?** Raschi zur Stelle: der geschriebene Gottesname, in die Falten des Brustschilds gelegt. Raschbam: Beschwörungen mit Gottes Namen. Cassuto, Sarna und HALOT denken an zwei Lose. Sie stützen sich auf 1 Samuel 14, wo gelost wird. **Davon hängt ab, ob die Antwort aus Worten kam oder aus einem Ja und Nein.**
 - **Übersetzungen:** Nur Buber-Rosenzweig übersetzen: „die Lichtenden und die Schlichtenden“. Die anderen fünf lassen die Namen stehen.
 - **Der *mischpat* der Söhne Jisraels:** Der Bescheid, den sie *bekommen*: Mendelssohn, Zunz-Bibel („an die Kinder“). Ihr „Recht“: Philippson, Hirsch.
@@ -412,7 +412,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Zwischen ihnen“ oder „in ihnen“?** (be-tocham, בְּתוֹכָם) Wörtlich „in ihrer Mitte“. Raschi: Zwischen je zwei Granatäpfeln hängt ein Glöckchen. Raschbam ebenso: „nicht im Granatapfel“. Ramban setzt dagegen die Glöckchen in hohle Granatäpfel. Die sechs deutschen Übersetzungen haben „zwischen“. Dafür spricht auch Vers 34, der beide abwechselnd aufzählt.
-- **Mit Leinen:** Der samaritanische Text und die Septuaginta fügen nach den drei Farben „und gezwirntes feines Leinen“ hinzu, wie in Vers 6.
+- **Mit Leinen:** Der samaritanische Text und die Septuaginta fügen nach den drei Farben „und gezwirntes feines Leinen“ (καὶ βύσσου κεκλωσμένης) hinzu, wie in Vers 6.
 
 Schlagworte: Übersetzungsfrage
 

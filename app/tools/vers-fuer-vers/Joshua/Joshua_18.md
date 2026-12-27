@@ -43,7 +43,7 @@ Fünf sind versorgt: Reuwen, Gad, Jehuda, Efrajim und Menasche, das auf beiden S
 
 **3 Jehoschua sagt: „Wie lange seid ihr noch zu träge, hinzugehen und das Land in Besitz zu nehmen, das euch der Ewige, der Gott eurer Väter, gegeben hat?“**
 Gegeben ist das Land schon. Genommen haben sie es noch nicht. Beides gehört zusammen: Gott hat es ihnen bestimmt, und darum ist es ihre Pflicht, es zu besiedeln (Daʿat Mikra).
-- *Wie hart ist der Vorwurf?* Das Wort *mitrapim* (מִתְרַפִּים) beschreibt jemanden, der die Hände sinken lässt. In Spr 18,9 heißt so, wer bei seiner Arbeit nachlässig ist (Dozeman). In Spr 24,10 geht es eher um fehlenden Mut. Die Septuaginta denkt an Erschöpfung (Dozeman).
+- *Wie hart ist der Vorwurf?* Das Wort *mitrapim* (מִתְרַפִּים) beschreibt jemanden, der die Hände sinken lässt. In Spr 18,9 heißt so, wer bei seiner Arbeit nachlässig ist (Dozeman). In Spr 24,10 geht es eher um fehlenden Mut. Die Septuaginta denkt an Erschöpfung (ἐκλυθήσεσθε) (Dozeman).
 - *Warum zögerten sie?* Der Text nennt keinen Grund.
   - Das Lagerleben gefiel ihnen: Sie kannten es seit Ägypten, und die Beute war reich (22,8; Daʿat Mikra).
   - Sie scheuten neue Kämpfe: Wer sein Land wollte, musste sich mit starken fremden Städten auseinandersetzen, die noch darin lagen (Daʿat Mikra).
@@ -137,4 +137,4 @@ Diese Städte liegen im Westen und Süden. Hier spielt später ein großer Teil 
 - *Giwat:* Wahrscheinlich ist das Giwa gemeint, die Stadt Schauls (1 Sam 11,4), auf dem Tell el-Ful wenige Kilometer nördlich von Jerusalem (Daʿat Mikra, ähnlich Kitchen zu Schauls Giwa).
 - *Zwei Orte oder einer am Schluss?* Im Hebräischen steht *giwat kirjat arim* (גִּבְעַת קִרְיַת עָרִים), ohne „und“.
   - Zwei Orte: So Daʿat Mikra. *Kirjat* (קִרְיַת) sei verkürzt aus „Hügel von Kirjat-Jearim“. Die Stadt gehörte Jehuda, der Hügel daneben Binjamin. Auf diesen Hügel brachte man später die Lade, in das Haus Awinadaws (1 Sam 7,1). Vielleicht wählte man ihn gerade, weil er in Binjamin lag, wo nach dem Talmud Gottes Gegenwart wohnen soll (Sevachim 118b). Man sucht ihn bei Abu Gosch, westlich von Jerusalem.
-  - Ein fehlendes Stück: Alter nimmt an, dass ein Abschreiber von zwei ähnlichen Wörtern eines übersprang. Er stützt sich zum Teil auf die Septuaginta und liest „Kirjat-Jearim, vierzehn Städte“. Die griechischen Handschriften haben hier ein „und“, aber an verschiedener Stelle: „Giwat und Kirjat-Jearim“ oder „Kirjat und Giwat-Jearim“ (Olam ha-Tanach).
+  - Ein fehlendes Stück: Alter nimmt an, dass ein Abschreiber von zwei ähnlichen Wörtern eines übersprang. Er stützt sich zum Teil auf die Septuaginta und liest „Kirjat-Jearim, vierzehn Städte“. Die griechischen Handschriften haben hier ein „und“, aber an verschiedener Stelle: „Giwat und Kirjat-Jearim“ (Γαβαὼθ καὶ πόλις Ἰαρείμ) oder „Kirjat und Giwat-Jearim“ (πόλεις καὶ Γαβαωθιαρίμ) (Olam ha-Tanach).

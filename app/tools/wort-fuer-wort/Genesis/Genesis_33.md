@@ -24,7 +24,7 @@
 **Für Profis**
 
 - **Zweimal „hintere“?**
-  - *Lesarten:* Der hebräische Text sagt von Lea und von Rachel dasselbe Wort, „hintere“ (אחרנים). Die Septuaginta unterscheidet: Lea „dahinter“, Rachel „zuletzt“.
+  - *Lesarten:* Der hebräische Text sagt von Lea und von Rachel dasselbe Wort, „hintere“ (אחרנים). Die Septuaginta unterscheidet: Lea „dahinter“ (ὀπίσω), Rachel „zuletzt“ (ἐσχάτους).
   - *Wie kam es dazu?* Vielleicht schrieb jemand das zweite „hintere“ versehentlich schon beim ersten Mal. Ursprünglich hieße es dann „hinter *ihnen*“ (אחריהם). Oder die Übersetzer glätteten nur.
   - *Urteil:* Alter liest „hinter ihnen“, weil der Zusammenhang es verlangt. Wenham führt den Vorschlag nur als Vermutung an und bleibt beim hebräischen Text.
 
@@ -53,12 +53,12 @@ Schlagworte: Textvarianten
 
 - **Punkte über „er küsste ihn“** (wajischakehu, וַיִּשָּׁקֵהוּ): In der Tora steht über jedem Buchstaben dieses Wortes ein Punkt. Solche Punkte sollten wohl einmal Buchstaben zum Streichen kennzeichnen (Joüon S. 67). Raschi zur Stelle bringt zwei Deutungen: Der Kuss kam nicht von ganzem Herzen, oder gerade in dieser Stunde doch.
 - **„Küssen“ mit direktem Objekt:** Meist steht das Verb mit *le-*. Hier hängt das „ihn“ unmittelbar am Verb (Joüon S. 411).
-- **Übersetzungen:** „*Sie* weinten“: Hirsch, Buber-Rosenzweig, Alter, Wenham, ebenso die Septuaginta („beide“) und Targum Onkelos. „*Er* weinte“, nur Esaw: Hamilton, wie schon Speiser. Er hält das Waw am Wortende für verdoppelt, weil auch das nächste Wort mit Waw beginnt. Einen Textzeugen dafür gibt es nicht. Wenham nennt die Änderung grundlos.
+- **Übersetzungen:** „*Sie* weinten“: Hirsch, Buber-Rosenzweig, Alter, Wenham, ebenso die Septuaginta („beide“, ἀμφότεροι) und Targum Onkelos. „*Er* weinte“, nur Esaw: Hamilton, wie schon Speiser. Er hält das Waw am Wortende für verdoppelt, weil auch das nächste Wort mit Waw beginnt. Einen Textzeugen dafür gibt es nicht. Wenham nennt die Änderung grundlos.
 
 **Für Profis**
 
 - **Was sagen die Punkte über dem Kuss?**
-  - *Lesarten:* In den Handschriften der Masoreten trägt jeder Buchstabe von „er küsste ihn“ (וישקהו) einen Punkt. Der Samaritaner und die Septuaginta haben den Kuss auch. In der Septuaginta steht er aber *vor* „er fiel ihm um den Hals“.
+  - *Lesarten:* In den Handschriften der Masoreten trägt jeder Buchstabe von „er küsste ihn“ (וישקהו) einen Punkt. Der Samaritaner und die Septuaginta haben den Kuss auch (ἐφίλησεν). In der Septuaginta steht er aber *vor* „er fiel ihm um den Hals“.
   - *Wie kam es dazu?* Hamilton zählt die Möglichkeiten auf. Die Punkte könnten sagen: Dieses Wort ist zu streichen. Oder: Hier gibt es einen Zweifel. Oder gerade umgekehrt: Lass das Wort nicht weg!
   - *Urteil:* E. Tov (bei Hamilton) hält die Punkte für Zeichen der Streichung. Hamilton entscheidet sich nicht. Die alten Rabbinen hörten eine Aufforderung zum Auslegen (siehe oben).
 
@@ -175,7 +175,7 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 **Für Fortgeschrittene**
 
 - **„Dir gegenüber“** (le-negdecha, לְנֶגְדֶּךָ): Raschi zur Stelle erklärt: „dir gleich“, also in deinem langsamen Tempo. Dazu passt Jaakows Antwort: Er bittet Esaw, *vorauszugehen*, und will selbst langsam folgen.
-- **Übersetzungen:** „Neben dir“: Buber-Rosenzweig, Alter. „Mit dir *Schritt halten*“: Hirsch und die NJPS, wie Raschi. „*Vor* dir her“: Wenham. Dann will Esaw den Zug anführen. Die Septuaginta hört nur eine Richtung: „geradeaus“.
+- **Übersetzungen:** „Neben dir“: Buber-Rosenzweig, Alter. „Mit dir *Schritt halten*“: Hirsch und die NJPS, wie Raschi. „*Vor* dir her“: Wenham. Dann will Esaw den Zug anführen. Die Septuaginta hört nur eine Richtung: „geradeaus“ (ἐπ’ εὐθεῖαν).
 - **Vom „wir“ zum „ich“:** Zwei Formen in der Mehrzahl, dann „ich will gehen“. So bietet Esaw seine Begleitung an.
 
 ## Genesis 33,13
@@ -194,7 +194,7 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 **Für Profis**
 
 - **Wer treibt die Herde zu Tode?**
-  - *Lesarten:* „Man treibt sie“, wörtlich „*sie* treiben sie“ (ודפקום), hat der hebräische Text. „Treibe *ich* sie“ (ודפקתם) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* „Man treibt sie“, wörtlich „*sie* treiben sie“ (ודפקום), hat der hebräische Text. „Treibe *ich* sie“ (καταδιώξω αὐτούς, ודפקתם) haben der Samaritaner, die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Das unbestimmte „sie“ ist schwerer zu verstehen. Das „ich“ passt dagegen leicht zum Hirten Jaakow.
   - *Urteil:* Wenham bleibt beim hebräischen Text und versteht „man“. Die anderen Zeugen hätten den Satz umformuliert. Hamilton berichtet, dass manche Forscher nach diesen Zeugen „ich“ lesen. Er selbst übersetzt ohne Person: „wenn sie getrieben *werden*“.
 
@@ -263,13 +263,13 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Die Überlieferung ist geteilt. Raschi zur Stelle erklärt „unversehrt“ dreifach: am Körper, am Besitz und in der Tora. Raschbam zur Stelle liest einen Ortsnamen. HALOT stellt beides nebeneinander und verweist auf einen Ort Salim nahe dem alten Schechem. Alter versteht „in friedlicher Absicht“, wie *schelemim* in 34,21. Gegen den Ortsnamen wendet er ein: Dann müsste der Text erklären, dass Schalem und Schechem derselbe Ort sind. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
-- **Übersetzungen:** „Wohlbehalten“: Targum Onkelos, Hirsch, Hamilton, die NJPS. „*Befriedet*“: Buber-Rosenzweig. „*In Frieden*“: Alter. Ein *Ort*, „nach Salem“: Wenham, wie die Septuaginta und die Peschitta.
+- **Übersetzungen:** „Wohlbehalten“: Targum Onkelos, Hirsch, Hamilton, die NJPS. „*Befriedet*“: Buber-Rosenzweig. „*In Frieden*“: Alter. Ein *Ort*, „nach Salem“ (εἰς Σαλήμ): Wenham, wie die Septuaginta und die Peschitta.
 - **„Stadt Schechem“** (ir schechem, עִיר שְׁכֶם): Der Name der Stadt oder „die Stadt *des* Schechem“. So heißt auch der Mann aus Vers 19.
 
 **Für Profis**
 
 - **Kam er heil an, oder kam er nach Salem?**
-  - *Lesarten:* Der hebräische Text hat *schalem* (שלם). Der Samaritaner hat *schalom* (שלום), „in Frieden“. Die Septuaginta, die Peschitta und die Vulgata verstehen einen Ort: „nach Salem“.
+  - *Lesarten:* Der hebräische Text hat *schalem* (שלם). Der Samaritaner hat *schalom* (שלום), „in Frieden“. Die Septuaginta, die Peschitta und die Vulgata verstehen einen Ort: „nach Salem“ (εἰς Σαλήμ).
   - *Wie kam es dazu?* Hebräisch und Samaritaner trennt nur ein Waw. *Schalom* erinnert an Jaakows Wunsch in 28,21, „in Frieden“ heimzukehren. Die Übersetzer hatten dieselben Buchstaben vor sich wie wir und hielten sie für einen Namen.
   - *Urteil:* Umstritten. Wenham liest einen Ort, wohl das heutige Salim. Denn *schalem* beschreibt sonst nie, wie jemand etwas tut. Und „die Stadt des X“ nennt meist einen Menschen, hier also Schechem, den Sohn Chamors. Hamilton liest „wohlbehalten“ und verweist auf einen Brief aus Lachisch, der das Wort so gebraucht. Auch Mathews zieht „wohlbehalten“ vor, weil so der Wunsch aus 28,21 in Erfüllung geht.
 
@@ -284,7 +284,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“. Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“. Luzzatto verweist auf S. Bochart, der die „Lämmer“ widerlegt und an eine Münze denkt. Sarna widerspricht: Geprägte Münzen nennt die Bibel erst nach der Königszeit.
+- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“ (ἀμνῶν). Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“. Luzzatto verweist auf S. Bochart, der die „Lämmer“ widerlegt und an eine Münze denkt. Sarna widerspricht: Geprägte Münzen nennt die Bibel erst nach der Königszeit.
 - **Josua 24,32** nimmt den Vers fast wörtlich auf: Auf diesem Feld wird Josef begraben.
 
 Schlagworte: Seltene Wörter
@@ -298,7 +298,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Wer oder was heißt so?** „Er nannte *ihn*“ (lo, לוֹ) bezieht sich am ehesten auf den Altar. Der Name ist dann ein kleiner Satz: „El *ist* der Gott Jisraels“ (el elohe jisrael, אֵל אֱלֹהֵי יִשְׂרָאֵל). Man kann ihn auch als Anrede verstehen: „El, Gott Jisraels“.
-- **Übersetzungen:** Der *Altar* heißt so: Alter, Wenham, Hamilton, die NJPS. Jaakow *ruft* oder verkündet diese Worte dort: Hirsch, Buber-Rosenzweig. Die Septuaginta sagt: Er „rief den Gott Jisraels *an*“. Targum Onkelos: Er diente Gott auf dem Altar.
+- **Übersetzungen:** Der *Altar* heißt so: Alter, Wenham, Hamilton, die NJPS. Jaakow *ruft* oder verkündet diese Worte dort: Hirsch, Buber-Rosenzweig. Die Septuaginta sagt: Er „rief den Gott Jisraels *an*“ (ἐπεκαλέσατο). Targum Onkelos: Er diente Gott auf dem Altar.
 - **„Jisrael“:** Der neue Name aus 32,29. Jaakow gebraucht ihn hier zum ersten Mal selbst.
 - **Raschi zur Stelle** betont, dass der Altar nicht selbst „Gott“ heißt. Der Name erinnert an das, was Gott dort getan hat.
 - **Altar oder Steinmal?** Weil „aufstellen“ besser zu einem Steinmal passt, wollen manche Forscher „Steinmal“ lesen. Einen Textzeugen gibt es nicht. Wenham lehnt es ab: Das Verb steht auch bei einem Steinhaufen (2 Samuel 18,17).

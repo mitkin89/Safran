@@ -54,7 +54,7 @@ Eine kurze Rede, die sehr genau überlegt ist.
 - *Hatte Schaul sich wirklich gefreut?* In Kap. 17 steht davon nichts.
   - Ja: So Bazak. Die Bibel trägt Einzelheiten öfter erst später nach, wie bei Josefs Flehen in der Grube (Gen 42,21).
   - Nur halb: So Daʿat Mikra. Der Neid saß schon in ihm, deshalb schweigt Kap. 17 darüber. Jonatan holt die Freude jetzt ans Licht.
-  - Eine Lesart: In der Septuaginta heißt es „ganz Israel sah es und freute sich“. Dann erinnert Jonatan den Vater nicht an seine eigene Freude, sondern an die des Volkes.
+  - Eine Lesart: In der Septuaginta heißt es „ganz Israel sah es und freute sich“ (εἶδον καὶ ἐχάρησαν). Dann erinnert Jonatan den Vater nicht an seine eigene Freude, sondern an die des Volkes.
 - *Wer warnt später vor demselben Fehler?* Awigajil hält David davon ab, „ohne Grund Blut zu vergießen“, *li-schpoch dam chinnam* (לִשְׁפָּךְ־דָּם חִנָּם, 25,31). Auch Jonatan sagt *chinnam* (חִנָּם), „ohne Grund“ (Daʿat Mikra). David hört auf die Warnung (25,32–33). Schaul hört nur für kurze Zeit.
 
 **6 Schaul hört auf Jonatan und schwört: „So wahr der Ewige lebt, er wird nicht getötet!“**
@@ -79,7 +79,7 @@ Zum bösen Geist siehe zu 16,14.
 - *Was sagen die beiden Hände?* Schaul hält den Speer „in seiner Hand“, *be-jado* (בְּיָדוֹ). David spielt „mit der Hand“, *be-jad* (בְּיָד). Alter bemerkt den Gegensatz: eine Hand zum Töten und eine zum Heilen.
 - *Warum hat ein König zu Hause einen Speer?* Er ist das Zeichen seiner Macht, wie anderswo ein Zepter (Daʿat Mikra; mehr zu 18,10). Diesmal ist er mehr als das, wie die Reihenfolge der Worte vielleicht andeutet. In 18,10 spielt David zuerst, und dann wird der Speer erwähnt. Hier kommt der Speer zuerst. Schaul hielt ihn von Anfang an bereit, um David zu treffen (so vermutet Daʿat Mikra).
 - *Wie sah Musik am Königshof aus?* Eine Elfenbeinplatte aus Megiddo (13. Jh. v.) zeigt es. Ein kanaanäischer König sitzt auf dem Thron, vor ihm steht eine Frau und spielt ein Saiteninstrument (Olam ha-Tanach).
-- *Eine Lesart:* In der Septuaginta „sitzt“ Schaul nicht, *joschew* (יוֹשֵׁב), sondern er schläft, mit dem Speer in der Hand. Das Bild wird dadurch noch unheimlicher: Der König legt die Waffe selbst im Schlaf nicht weg.
+- *Eine Lesart:* In der Septuaginta „sitzt“ Schaul nicht, *joschew* (יוֹשֵׁב), sondern er schläft (καθεύδων), mit dem Speer in der Hand. Das Bild wird dadurch noch unheimlicher: Der König legt die Waffe selbst im Schlaf nicht weg.
 
 **10 Schaul versucht, David mit dem Speer an die Wand zu spießen. Doch David weicht ihm aus, und der Speer fährt in die Wand. David flieht und entkommt in jener Nacht.**
 - *Was ist anders als in 18,10–11?*
@@ -127,7 +127,7 @@ Sie baut eine Puppe. Wer hineinschaut, soll glauben, dass David im Bett liegt.
   - Ein Kissen: So Radak. Daʿat Mikra denkt an ein Netz, durch dessen Löcher die Ziegenhaare herausschauten.
   - Eine Decke: So Tanchum Jeruschalmi (bei Daʿat Mikra). Er vergleicht das ähnliche Wort *machber*, hier *ha-machber* (הַמַּכְבֵּר, 2 Kön 8,15). Das ist ein Tuch, das man nass machen und über ein Gesicht legen konnte. Das Targum übersetzt es dort mit demselben Wort wie die Decke, mit der Jael Sisera zudeckt (Ri 4,18).
   - Dunkles Geflecht: So Alter. Ziegenhaar war schwarz oder dunkelbraun wie das Haar eines Mannes.
-- *Oder war es eine Leber?* Die Septuaginta las offenbar *kawed* (כבד), „Leber“. Die Buchstaben R (ר) und D (ד) sehen fast gleich aus und werden in der Bibel öfter vertauscht (Bazak).
+- *Oder war es eine Leber?* Die Septuaginta las offenbar *kawed* (כבד), „Leber“ (ἧπαρ). Die Buchstaben R (ר) und D (ד) sehen fast gleich aus und werden in der Bibel öfter vertauscht (Bazak).
   - Josephus malt es aus (bei Bazak): Die frische Ziegenleber zuckte noch unter der Decke, und es sah aus, als atme ein Kranker schwer. Bazak wendet ein, dass sie dann bei der Brust liegen müsste und nicht am Kopf.
   - Bazak findet die Lesart trotzdem wichtig. In Ez 21,26 befragt der König von Babel drei Dinge: die Pfeile, *chizzim* (בַּחִצִּים), die Terafim, *terafim* (בַּתְּרָפִים), und die Leber, *kawed* (בַּכָּבֵד). Michal rettet David mit Terafim und vielleicht mit einer Leber, Jonatan in Kap. 20 mit Pfeilen.
   - Was wäre der Sinn? Schaul ließ später Totenbeschwörer und Wahrsager aus dem Land entfernen (28,3). Auf Gottes Propheten hörte er aber nicht. Bei seinen Kindern ist es umgekehrt. In ihren Händen helfen Werkzeuge der Wahrsager, Gottes Plan mit David zu verwirklichen. Auf das Hören kommt es an, nicht auf die äußere Säuberung (Bazak).
@@ -196,7 +196,7 @@ Das Versteck hat nicht lange gehalten. Wer es verraten hat, erfahren wir nicht.
 - *Wo sprang der Geist schon einmal über?* In der Wüste. Gott nahm vom Geist, der auf Mosche lag, und gab ihn siebzig Ältesten. Auch Eldad und Medad, die gar nicht dabeistanden, begannen zu prophezeien (Num 11,24–27; Daʿat Mikra). Mosche wünschte sich, das ganze Volk bestünde aus Propheten (Num 11,29). Bei Schmuel wird ein Stück davon wahr. Bazak und Daʿat Mikra denken auch an den Propheten Joel. Er kündigt an, dass Gottes Geist einmal über alle Menschen kommt (Joel 3,1).
   - Joel, Schmuels Sohn? Ein Midrasch macht aus dem Propheten Joel und dem gleichnamigen Sohn Schmuels (8,2) denselben Menschen (Bamidbar Rabba 10,5). Bazak vermutet den Anlass dafür in unserer Szene: Was Joel verheißt, hat bei Schmuel schon angefangen.
 - *Wie besiegt man einen Gegner?* Bazak vergleicht Schmuel mit Elijahu. Auch zu ihm schickt ein König dreimal Leute. Elijahu lässt auf die ersten beiden Gruppen Feuer vom Himmel fallen (2 Kön 1,9–14). Schmuel vernichtet niemanden. Er hebt seine Gegner zu sich empor. Als er jung war, war ein Wort Gottes selten (3,1). Jetzt prophezeien sogar die Häscher des Königs.
-- *Eine Kleinigkeit im Satz:* „Er sah“, *wa-jar* (וַיַּרְא), steht in der Einzahl. Gemeint ist jeder einzelne der Boten oder ihr Anführer (Radak; Daʿat Mikra nimmt das erste an). Septuaginta, Targum und Peschitta schreiben „sie sahen“.
+- *Eine Kleinigkeit im Satz:* „Er sah“, *wa-jar* (וַיַּרְא), steht in der Einzahl. Gemeint ist jeder einzelne der Boten oder ihr Anführer (Radak; Daʿat Mikra nimmt das erste an). Septuaginta, Targum und Peschitta schreiben „sie sahen“ (εἶδαν).
 
 **21 Man berichtet es Schaul. Er schickt andere Boten, und auch sie prophezeien. Er schickt noch einmal Boten, eine dritte Gruppe, und auch sie prophezeien.**
 - *Ist das komisch?* Auf den ersten Blick schon, sagt Bazak. Jede Gruppe zieht aus, um David zu verhaften, und macht am Ende selbst mit. Dreimal endet der Satz auf „auch sie“, *gam hemma* (גַּם־הֵמָּה, V. 20–21), wie ein Kehrreim. Dazu passt eine Lücke, die in der überlieferten Schreibung mitten in V. 21 steht (Daʿat Mikra, Bazak).
@@ -214,7 +214,7 @@ Drei Versuche mit demselben Ausgang, und beim vierten wird alles anders. So erz�
 - *Bedeutet die Zisterne etwas?* *Bor ha-gadol* (בּוֹר הַגָּדוֹל) heißt „die große Grube“. *Rama* (רָמָה) heißt „die Höhe“.
   - Drei düstere Bilder: Daʿat Mikra (Einleitung) stellt die große Grube, die Nacht und die abgelegten Kleider (V. 24) zusammen. Sie begleiten Schauls Absturz.
   - Von der Höhe in die Tiefe: So erwägt es Bazak in einer Anmerkung. Er denkt an eine aramäische Redensart: vom hohen Dach in die tiefe Grube.
-- *Zwei Lesarten der Septuaginta:* Sie beginnt den Vers mit „Schaul entbrannte vor Zorn“. Damit nennt sie den Grund, warum er nun selbst losgeht. Und statt der „großen“ Zisterne hat sie die „Zisterne der Tenne“.
+- *Zwei Lesarten der Septuaginta:* Sie beginnt den Vers mit „Schaul entbrannte vor Zorn“ (ἐθυμώθη ὀργῇ). Damit nennt sie den Grund, warum er nun selbst losgeht. Und statt der „großen“ Zisterne hat sie die „Zisterne der Tenne“ (τοῦ φρέατος τοῦ ἅλω).
 
 **23 Er geht dorthin, nach Najot bei Rama. Auch über ihn kommt der Geist Gottes, und er prophezeit im Gehen, bis er in Najot bei Rama ankommt.**
 - *Warum trifft es ihn schon unterwegs?* Die Boten ergriff der Geist erst, als sie vor den Propheten standen. Schaul hatte das schon einmal erlebt und war dafür empfänglicher (10,10; Bazak, ähnlich Daʿat Mikra). Darin gleicht er Eldad und Medad, die weitab vom Zelt prophezeiten (Num 11,26; Bazak).
@@ -238,7 +238,7 @@ Der König liegt am Boden, und David kann weiterfliehen.
   - Schmuel besuchte ihn nicht mehr. Hier kommt Schaul, und zwar nicht seinetwegen, sondern um David zu fassen.
   - Er sah ihn nicht mehr als König. Vor ihm liegt einer ohne königliche Kleider, wie einer der Schüler.
   - Vermutlich wandte Schmuel sich ab und sprach kein Wort mit ihm. Der Vers berichtet auch wirklich von keinem.
-  - Eine Lesart: In der Septuaginta prophezeit Schaul nicht „vor Schmuel“, *lifne Schmuel* (לִפְנֵי שְׁמוּאֵל), sondern „vor ihnen“, also vor der ganzen Gruppe. Dann ist von einer Begegnung mit Schmuel gar nicht die Rede.
+  - Eine Lesart: In der Septuaginta prophezeit Schaul nicht „vor Schmuel“, *lifne Schmuel* (לִפְנֵי שְׁמוּאֵל), sondern „vor ihnen“ (ἐνώπιον αὐτῶν), also vor der ganzen Gruppe. Dann ist von einer Begegnung mit Schmuel gar nicht die Rede.
 - *Was bedeutet das Sprichwort diesmal?* „Ist auch Schaul unter den Propheten?“, *ha-gam Schaul ba-newiim* (הֲגַם שָׁאוּל בַּנְּבִיאִם), kennt man aus 10,11–12. Schon dort wird erzählt, wie es entstand.
   - Der Ton hat sich umgekehrt: So Bazak, Daʿat Mikra und Olam ha-Tanach. Damals staunte man, dass ein Unbekannter so hoch aufsteigt. Jetzt erschrickt man, wie tief ein König sinkt.
   - Aufgang und Untergang: So Daʿat Mikra. Damals wurde Schaul allein ausgezeichnet, jetzt erleben drei Gruppen von Boten dasselbe. Beim ersten Mal empfingen ihn Propheten mit vier Instrumenten, und Gott gab ihm ein anderes Herz (10,5.9). Jetzt hört man keine Musik, niemand beachtet ihn, und anders werden nur seine Kleider.

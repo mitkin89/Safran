@@ -33,7 +33,7 @@ Schlomo liebt viele fremde Frauen, und als er alt ist, ziehen sie sein Herz zu i
 - *Warum wird die Tochter Pharaos eigens genannt?* Sie kommt nun schon zum fünften Mal vor (3,1; 7,8; 9,16.24). Mit ihr beginnt Schlomos Geschichte, und mit ihr geht sie zu Ende (Alex Israel).
   - Zwei Feste in einer Nacht: Ein Midrasch verlegt die Hochzeit auf den Tag der Tempelweihe. Die beiden Feiern übertönen einander, und Gott fragt: Welche soll ich annehmen? Am Morgen verschläft Schlomo, die Schlüssel des Tempels unter dem Kopfkissen, und das tägliche Opfer kommt zu spät (Wajikra Rabba 12,5). Geschehen ist das kaum so. Nach Alex Israel zeigt der Midrasch in einem Bild, dass Schlomo zwei Lieben hatte und sich nicht entscheiden konnte.
   - Tausend Lieder: Nach dem Talmud brachte sie tausend Arten von Musik mit in die Ehe und erklärte ihm zu jeder, für welchen Götzen man sie spielt. Er wehrte ihr nicht (Schabbat 56b; ähnlich ein Midrasch bei Alex Israel). Alex Israel sieht in ihr darum das Bild aller tausend Frauen. Zur Legende, dass mit dieser Hochzeit Rom entstand, siehe zu 3,1.
-- *Nach welcher Ordnung stehen die Völker da?* Es ist ein Rundgang um das Land: Ägypten im Südwesten, dann der Südosten, zuletzt Sidonier und Hethiter im Norden (Daʿat Mikra). Die Septuaginta, die alte griechische Übersetzung, nennt auch Aramäerinnen und Amoriterinnen, dafür fehlen die Sidonierinnen.
+- *Nach welcher Ordnung stehen die Völker da?* Es ist ein Rundgang um das Land: Ägypten im Südwesten, dann der Südosten, zuletzt Sidonier und Hethiter im Norden (Daʿat Mikra). Die Septuaginta, die alte griechische Übersetzung, nennt auch Aramäerinnen (Σύρας) und Amoriterinnen (Ἀμορραίας), dafür fehlen die Sidonierinnen.
 
 **3 Er hat siebenhundert fürstliche Frauen und dreihundert Nebenfrauen, und seine Frauen ziehen sein Herz ab.**
 - *Tausend Frauen, ist das wörtlich gemeint?*
@@ -53,7 +53,7 @@ Schlomo liebt viele fremde Frauen, und als er alt ist, ziehen sie sein Herz zu i
 - *Wie streng urteilten die Rabbinen?* Einige wollten Schlomo zu den Königen zählen, die keinen Anteil an der kommenden Welt haben. Da erschien das Bild seines Vaters David und warf sich vor ihnen nieder. Sie achteten nicht darauf. Feuer fiel vom Himmel, und sie achteten nicht darauf. Eine Stimme erinnerte sie daran, dass Schlomo Gottes Haus vor seinem eigenen gebaut hatte. Auch das half nicht. Da wies die Stimme sie zurecht: Darüber entscheidet Gott und nicht ihr (Sanhedrin 104b; bei Alex Israel). Daʿat Mikra führt eine kürzere Fassung an. In ihr werden die Gebete eines Gelehrten, der mit abgestimmt hatte, danach nicht mehr erhört (Jerusalemer Talmud, Sanhedrin 10,2).
 - *„Als Schlomo alt ist“:* Das ist auch ein wenig Lob. Solange er bei Kräften war, gelang es ihnen nicht (Daʿat Mikra).
 - *Wieso ist David das Vorbild?* Auch David hat schwer gesündigt. Den Göttern anderer Völker ist er aber nie gefolgt. Er bereute und blieb bei seinem Gott. Das Buch selbst nennt später beides: Er tat, was recht war, außer in der Sache mit Urija (15,5; Daʿat Mikra).
-- *Lesart:* In der Septuaginta ziehen die Frauen sein Herz nicht zu „anderen“, sondern zu „ihren“ Göttern.
+- *Lesart:* In der Septuaginta ziehen die Frauen sein Herz nicht zu „anderen“, sondern zu „ihren“ Göttern (θεῶν αὐτῶν).
 
 **5–6 Schlomo geht Aschtoret nach, der Gottheit der Sidonier, und Milkom, dem Scheusal der Ammoniter. Schlomo tut, was in den Augen des Ewigen böse ist, und folgt dem Ewigen nicht ganz wie sein Vater David.**
 - *Wer war Aschtoret?* *Aschtoret* (עַשְׁתֹּרֶת) war die große Göttin von Sidon. In den Texten aus Ugarit, einer alten Hafenstadt in Syrien, und in phönizischen Inschriften heißt sie ähnlich. Einige Könige von Sidon waren zugleich ihre Priester (Olam ha-Tanach). Man bat sie um Fruchtbarkeit (Daʿat Mikra).
@@ -117,7 +117,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
 - *Wurden wirklich alle getötet?* Schon Hadad und seine Begleiter zeigen, dass es nicht so war.
   - Gemeint sind die Krieger: So Daʿat Mikra und als Möglichkeit Olam ha-Tanach.
   - Eine Übertreibung: So Cogan. In Kriegsberichten sprach man gern so, auf der Seite der Sieger wie auf der Seite der Opfer.
-- *„Als David mit Edom war“:* *Bi-hjot Dawid et Edom* (בִּהְיוֹת דָּוִד אֶת־אֱדוֹם) klingt seltsam. In der Septuaginta steht: „als David Edom vernichtete“.
+- *„Als David mit Edom war“:* *Bi-hjot Dawid et Edom* (בִּהְיוֹת דָּוִד אֶת־אֱדוֹם) klingt seltsam. In der Septuaginta steht: „als David Edom vernichtete“ (ἐν τῷ ἐξολεθρεῦσαι).
 - *War Edom schon ein Königreich?* In der Bibel ja (Gen 36,31–39). Die Ausgrabungen zeigen für diese Zeit vor allem verstreute Dörfer (Cogan). Olam ha-Tanach verweist auf Kupferbergwerke, Festungen und Handelswege. Um diesen Reichtum ging es wohl auch David.
 
 **17–18 Hadad floh mit einigen Edomitern, Dienern seines Vaters, nach Ägypten. Hadad war damals noch ein kleiner Junge. Sie brachen aus Midjan auf und kamen nach Paran, nahmen Leute aus Paran mit und kamen nach Ägypten zum Pharao, dem König von Ägypten. Der gab ihm ein Haus, wies ihm Nahrung zu und gab ihm Land.**
@@ -139,7 +139,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
 - *Warum gerade jetzt?* Die beiden, die er fürchtete, sind tot, und der neue König ist jung und kein Krieger (Radak bei Daʿat Mikra). Von David heißt es, er habe sich „zu seinen Vätern gelegt“, *schachaw* (שָׁכַב), von Joaw nur, er sei „gestorben“, *met* (מֵת). Joaw war gewaltsam umgekommen (2,34).
 - *Warum sagt Hadad nicht, was er vorhat?* Er antwortet ausweichend. Vielleicht wollte er den Pharao nicht reizen, der mit Schlomo verschwägert war oder es bald wurde (Daʿat Mikra).
 - *Woran erinnert „Lass mich gehen“?* *Schallecheni* (שַׁלְּחֵנִי) kommt von demselben Verb, mit dem Mosche vom Pharao verlangt: „Lass mein Volk ziehen!“, *schallach* (שַׁלַּח, Ex 5,1). Das gehört zum Vergleich mit Mosche (siehe zu V. 19–20; Helfgot, Leibtag).
-- *Ist er zurückgekehrt?* Im hebräischen Text bleibt es offen. In der Septuaginta steht der Schluss: „Und Ader [so heißt er dort] kehrte in sein Land zurück.“
+- *Ist er zurückgekehrt?* Im hebräischen Text bleibt es offen. In der Septuaginta steht der Schluss: „Und Ader (Ἄδερ) [so heißt er dort] kehrte in sein Land zurück (ἀνέστρεψεν).“
   - Viel Macht gewann er wohl nicht. Schlomo behielt seinen Hafen am Roten Meer (9,26), und noch unter Jehoschafat hatte Edom keinen König (22,48; Alex Israel, Cogan, Olam ha-Tanach). Vielleicht beherrschte er nur einen Teil des Landes (bei Olam ha-Tanach).
 
 **23–24 Gott lässt ihm noch einen Widersacher aufstehen, Reson, den Sohn Eljadas. Der war vor seinem Herrn Hadadeser, dem König von Zowa, geflohen. Er sammelte Männer um sich und wurde Anführer einer Bande, als David sie erschlug. Sie zogen nach Damaskus, ließen sich dort nieder und wurden Könige in Damaskus.**
@@ -152,7 +152,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
 - *Von wem ist die Rede, von Reson oder von Hadad?* Der Satz ist verkürzt und springt.
   - Von Reson: So Daʿat Mikra, ähnlich Cogan. Er tut Böses *zusätzlich* zu dem, was Hadad tat, und er regiert Aram.
   - Von Hadad: So Ralbag. Hadad habe schließlich sogar über Aram geherrscht. Daher heißen die Könige von Aram später Ben-Hadad, „Sohn des Hadad“.
-  - Hadad, aber in Edom: So die Septuaginta. In ihr steht der Satz gleich nach Hadads Rückkehr und lautet: „Er wurde König im Land Edom.“ Auch die Peschitta, die alte syrische Übersetzung, hat hier „Edom“. „Aram“, *Aram* (אֲרָם), und „Edom“, *Edom* (אֱדוֹם), verwechselte man beim Abschreiben leicht, weil *r* (ר) und *d* (ד) sich ähnlich sehen (Olam ha-Tanach).
+  - Hadad, aber in Edom: So die Septuaginta. In ihr steht der Satz gleich nach Hadads Rückkehr und lautet: „Er wurde König im Land Edom (ἐβασίλευσεν ἐν γῇ Ἐδώμ).“ Auch die Peschitta, die alte syrische Übersetzung, hat hier „Edom“. „Aram“, *Aram* (אֲרָם), und „Edom“, *Edom* (אֱדוֹם), verwechselte man beim Abschreiben leicht, weil *r* (ר) und *d* (ד) sich ähnlich sehen (Olam ha-Tanach).
 - *Wie schlimm war das für Schlomo?* Der Verlust von Damaskus war ernster als der Ärger mit Edom, sagt Kitchen. Damit war der Weg nach Norden abgeschnitten. Cogan bringt damit in Verbindung, dass Schlomo Hazor befestigte (9,15). In Damaskus entstand das Königreich, das Israel noch viele Generationen lang bedrängte (Daʿat Mikra).
 - *Welche Weissagung erfüllt sich?* Gott hatte zu David über seinen Sohn gesagt: Wenn er sich verfehlt, strafe ich ihn „mit der Rute von Menschen“, *be-schewet anaschim* (בְּשֵׁבֶט אֲנָשִׁים, 2 Sam 7,14). Hadad und Reson sind diese Rute (Raschi bei Daʿat Mikra; Ralbag, Alex Israel).
 
@@ -166,7 +166,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
   - Er kannte das Leben der Schwachen: So Helfgot und Alex Israel. Ein Kind ohne Vater wusste, was Abgaben und Fronarbeit für einfache Leute bedeuten.
   - Sie war angesehen: So Daʿat Mikra. Obwohl sie Witwe war, galt sie als bedeutende Frau.
   - Eine Redensart: In babylonischen Texten heißt einer, der unberechtigt auf den Thron kommt, „Sohn einer Witwe“ (I. Ephʿal bei Cogan). Dann sagt der Vers vielleicht gar nichts über seine Familie.
-  - Ein Spottname? *Zerua* (צְרוּעָה) klingt nach *zaraat*, einem Hautausschlag. Daʿat Mikra überlegt, ob man ihren richtigen Namen später aus Abneigung so verdreht hat. Cogan glaubt das nicht, denn solche Namen gab es wirklich. Die Septuaginta erzählt in einem Zusatz, sie sei eine Prostituierte gewesen (dort 12,24b). Damit wollte man Jerowam wohl schlechtmachen (Cogan, Olam ha-Tanach).
+  - Ein Spottname? *Zerua* (צְרוּעָה) klingt nach *zaraat*, einem Hautausschlag. Daʿat Mikra überlegt, ob man ihren richtigen Namen später aus Abneigung so verdreht hat. Cogan glaubt das nicht, denn solche Namen gab es wirklich. Die Septuaginta erzählt in einem Zusatz, sie sei eine Prostituierte (πόρνη) gewesen (dort 12,24b). Damit wollte man Jerowam wohl schlechtmachen (Cogan, Olam ha-Tanach).
 
 **27–28 Und so kam es, dass er die Hand gegen den König erhob: Schlomo baute den Millo und schloss die Lücke in der Stadt seines Vaters David. Jerowam war ein tüchtiger Mann. Schlomo sah, dass der junge Mann gute Arbeit leistete, und setzte ihn über die ganze Lastarbeit des Hauses Josef.**
 - *Was war so schlimm daran, eine Lücke zu schließen?* Der Text erzählt nicht, was genau geschah. *Perez* (פֶּרֶץ) heißt „Lücke, Durchbruch“.
@@ -203,7 +203,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
   - Schimon ist in Jehuda aufgegangen: So Cogan. Dann zählt Binjamin hier noch zu den zehn. Auch Helfgot nennt diese Möglichkeit.
   - Levi zählt nicht, weil er kein eigenes Gebiet hat: Das nennt Helfgot als weitere Möglichkeit. Er legt sich nicht fest.
   - „Einer“ soll zeigen, wie wenig übrig bleibt: So eine Erklärung bei Alter.
-  - Die Septuaginta rechnet glatt und schreibt „zwei Stämme“ (auch in V. 36).
+  - Die Septuaginta rechnet glatt und schreibt „zwei Stämme“ (δύο σκῆπτρα) (auch in V. 36).
 - *„Zehn Stämme“:* Der bekannte Ausdruck *asara ha-schewatim* (עֲשָׂרָה הַשְּׁבָטִים) steht in der Bibel nur in diesem Kapitel (V. 31.35; Cogan).
 - *Zweimal ein Gewand:* Die Geschichte Schlomos beginnt mit Decken, die den alten David nicht wärmen (1,1), und endet mit einem zerrissenen Mantel. Darauf macht Daʿat Mikra (Einleitung) aufmerksam.
 
@@ -212,7 +212,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
   - Schlomo und sein Haus: So Radak (bei Daʿat Mikra).
   - Auch das Volk: So Daʿat Mikra als Möglichkeit. Wer dem König nicht widerspricht, trägt mit an der Verantwortung.
   - Aus Achtung vor Schlomo: Auch das erwägt Daʿat Mikra. Er selbst habe ja keinen Götzen angebetet.
-  - Die Septuaginta und die alte syrische Übersetzung haben die Einzahl: „Er hat mich verlassen.“ Nach Olam ha-Tanach sollte die Mehrzahl die Schuld nicht allein auf Schlomo legen. Cogan nennt Ähnliches als eine von mehreren Möglichkeiten.
+  - Die Septuaginta und die alte syrische Übersetzung haben die Einzahl: „Er hat mich verlassen (κατέλιπέν με).“ Nach Olam ha-Tanach sollte die Mehrzahl die Schuld nicht allein auf Schlomo legen. Cogan nennt Ähnliches als eine von mehreren Möglichkeiten.
 - *Was steht hier nicht?* Von der Fronarbeit sagt Achija nichts, obwohl er mit dem Aufseher der Fronarbeiter spricht (Olam ha-Tanach). In Kap. 12 wird das Volk umgekehrt nur über das schwere Joch klagen und von Götzen schweigen.
 
 **34–35 „Aber nicht das ganze Königtum nehme ich aus seiner Hand. Ich lasse ihn Fürst sein, solange er lebt, um meines Knechtes David willen, den ich erwählt habe, der meine Gebote und Gesetze gehalten hat. Aus der Hand seines Sohnes nehme ich das Königtum und gebe es dir, die zehn Stämme.“**
@@ -220,7 +220,7 @@ Der Erzähler geht eine Generation zurück. Von dem Krieg steht in 2 Sam 8,13–
   - Es klingt nach weniger: So Alter, ähnlich Olam ha-Tanach und Daʿat Mikra. Wer am Ende nur noch einen Stamm hat, ist kaum mehr als ein Stammesfürst.
   - Es kann auch ein Ehrentitel sein: Jecheskel nennt den künftigen König aus Davids Haus so (Ez 34,24; 37,25; Daʿat Mikra). Vielleicht liegt darin ein Rat: Ein König soll schlicht und demütig bleiben.
   - Zwei Ämter: Leibtag entwickelt daraus einen größeren Gedanken. Davids Haus sollte über Tempel und Werte wachen und Jerowam über Wirtschaft und Heer. Gott habe eine *geteilte* Führung gewollt und keine Spaltung. Er sagt selbst, dass er nicht sicher ist. Gegen ihn spricht, dass der Vers von Schlomo handelt und nur „solange er lebt“ gilt.
-- *Lesart:* In der Septuaginta steht etwas ganz anderes: „Ich werde mich ihm entgegenstellen, solange er lebt.“ Das passt zu den Widersachern, die Gott aufstehen lässt.
+- *Lesart:* In der Septuaginta steht etwas ganz anderes: „Ich werde mich ihm entgegenstellen (ἀντιτάξομαι), solange er lebt.“ Das passt zu den Widersachern, die Gott aufstehen lässt.
 
 **36 „Seinem Sohn gebe ich einen Stamm, damit mein Knecht David alle Tage eine Leuchte vor mir hat in Jerusalem, der Stadt, die ich mir erwählt habe, um meinen Namen dorthin zu legen.“**
 - *Was ist mit der „Leuchte“ gemeint?* *Nir* (נִיר).

@@ -175,7 +175,7 @@ Siehe Ex 22,18 und Lev 18,23. Ein Tier kann nicht schreien und nicht klagen (Ibn
 Auch die Halbschwester ist verboten (Lev 18,9; 20,17). Das war nicht überall so. In Ägypten und Phönizien heirateten Geschwister, vor allem in Königshäusern. Awraham nannte Sara seine Halbschwester (Gen 20,12). Und Tamar sagt zu ihrem Halbbruder Amnon, der König werde ihm die Ehe nicht verweigern (2 Sam 13,13). Tigay schließt daraus, dass eine solche Ehe in Israel einmal erlaubt war. Alter lässt offen, ob Tamar nur verzweifelt Zeit gewinnen wollte. Ihre Geschichte zeigt auch, warum solche Taten verborgen bleiben: Ihr Bruder Abschalom riet ihr zu schweigen (2 Sam 13,20; Tigay).
 
 **23 „Verflucht, wer bei seiner Schwiegermutter liegt.“**
-Siehe Lev 18,17 und 20,14. Die Mutter ist oft im Haus ihrer Tochter, keiner denkt sich etwas dabei (Raschbam, Daʿat Mikra). Zwei Fassungen der Septuaginta fügen hier noch einen Fluch über den hinzu, der bei der Schwester seiner Frau liegt (Tigay).
+Siehe Lev 18,17 und 20,14. Die Mutter ist oft im Haus ihrer Tochter, keiner denkt sich etwas dabei (Raschbam, Daʿat Mikra). Zwei Fassungen der Septuaginta fügen hier noch einen Fluch über den hinzu, der bei der Schwester seiner Frau (ἀδελφῆς γυναικὸς αὐτοῦ) liegt (Tigay).
 
 **24 „Verflucht, wer seinen Nächsten im Verborgenen erschlägt.“**
 Totschlag vor Zeugen kommt vor Gericht, dieser nicht (Daʿat Mikra, Raschbam).

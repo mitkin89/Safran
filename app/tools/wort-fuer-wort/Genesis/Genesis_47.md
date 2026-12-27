@@ -37,7 +37,7 @@ Schlagworte: Übersetzungsfrage
 **Für Profis**
 
 - **„Seine Brüder“ oder „die Brüder Josefs“?**
-  - *Lesarten:* „Zu *seinen* Brüdern“ (אחיו) hat der hebräische Text. „Zu den Brüdern *Josefs*“ (אחי יוסף) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Lesarten:* „Zu *seinen* Brüdern“ (אחיו) hat der hebräische Text. „Zu den Brüdern *Josefs*“ (τοῖς ἀδελφοῖς Ἰωσήφ, אחי יוסף) haben der Samaritaner, die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* G. R. Driver (bei Hamilton) denkt an eine Abkürzung. Häufige Namen kürzten die Schreiber gern ab. Stand da nur „die Brüder J.“ (אחי י׳), so las der eine „seine Brüder“ und der andere „die Brüder Josefs“.
   - *Urteil:* Hamilton und Wenham übersetzen „seine Brüder“ und nennen die andere Lesart nur in der Anmerkung. Gemeint sind in jedem Fall Josefs Brüder, nicht die des Pharao.
 
@@ -164,7 +164,7 @@ Schlagworte: Ägypten · Ortsnamen
 
 - **Zwei Objekte:** Wen er versorgt und womit („Brot“, lechem, לֶחֶם). Beides steht ohne Präposition (Joüon S. 423).
 - **„Nach dem Mund der Kinder“** (le-fi ha-taf, לְפִי הַטָּף): *Le-fi* heißt „nach dem Maß von“. Gemeint ist: nach der Zahl der Kinder oder der Familienmitglieder.
-- **Übersetzungen:** Nach der *Zahl* der Kinder: Hamilton. Nach ihrem *Bedarf*: Hirsch, Wenham. *Bis hinab* zu den Kleinsten: Alter, die NJPS. Nach der Zahl der *Angehörigen*: die NRSV, ähnlich die Septuaginta („pro Person“). *Taf* kann auch Frauen einschließen. „Mit *aller* Nahrung, die sie brauchten“: die NEB. Sie folgt G. R. Driver, der *taf* von einem aramäischen Wort für „Tröpfchen“ ableitet: genau bemessen, bis auf den Tropfen.
+- **Übersetzungen:** Nach der *Zahl* der Kinder: Hamilton. Nach ihrem *Bedarf*: Hirsch, Wenham. *Bis hinab* zu den Kleinsten: Alter, die NJPS. Nach der Zahl der *Angehörigen*: die NRSV, ähnlich die Septuaginta („pro Person“, κατὰ σῶμα). *Taf* kann auch Frauen einschließen. „Mit *aller* Nahrung, die sie brauchten“: die NEB. Sie folgt G. R. Driver, der *taf* von einem aramäischen Wort für „Tröpfchen“ ableitet: genau bemessen, bis auf den Tropfen.
 
 Schlagworte: Übersetzungsfrage
 
@@ -222,7 +222,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **Fehlt das Wort „Brot“?**
-  - *Lesarten:* „Ich will euch geben für eure Herden“ hat der hebräische Text. „Ich will euch *Brot* geben“ (לחם) haben der Samaritaner und die Septuaginta.
+  - *Lesarten:* „Ich will euch geben für eure Herden“ hat der hebräische Text. „Ich will euch *Brot* geben“ (ἄρτους, לחם) haben der Samaritaner und die Septuaginta.
   - *Wie kam es dazu?* Entweder fiel das kurze Wort aus, oder jemand ergänzte es nach Vers 17: „Josef gab ihnen Brot“.
   - *Urteil:* Wenham nimmt „Brot“ in den Text auf. Sarna braucht das nicht: Das Wort ist aus Vers 15 mitzudenken. Speiser versteht das Verb allein als „ich will austeilen“. Hamilton hält das für möglich, vermisst aber einen Beleg.
 
@@ -273,7 +273,7 @@ Schlagworte: Übersetzungsfrage
 **Für Profis**
 
 - **Kann ein Acker sterben?**
-  - *Lesarten:* „Warum sollen wir sterben vor deinen Augen, auch wir, auch unser Boden?“ So der hebräische Text und der Samaritaner. Die Septuaginta sagt: „damit wir nicht sterben und das Land nicht *verödet*“.
+  - *Lesarten:* „Warum sollen wir sterben vor deinen Augen, auch wir, auch unser Boden?“ So der hebräische Text und der Samaritaner. Die Septuaginta sagt: „damit wir nicht sterben und das Land nicht *verödet*“ (ἐρημωθῇ).
   - *Wie kam es dazu?* „Veröden“ steht auch im Hebräischen, aber erst am Ende des Verses. Die Septuaginta nimmt es vorweg.
   - *Urteil:* Hamilton erklärt es als Ausweichen vor einem seltsamen Satz: „Sterben“ passt nur zu den Menschen, nicht zum Boden. Er und Wenham bleiben beim hebräischen Text.
 
@@ -308,7 +308,7 @@ Schlagworte: Wortwahl
 **Für Profis**
 
 - **Umgesiedelt oder versklavt?**
-  - *Lesarten:* „Er führte es hinüber in die Städte“ (העביר … לערים) hat der hebräische Text. „Er machte es dienstbar zu Knechten“ (העביד … לעבדים) hat der Samaritaner, und so las auch die Septuaginta. Die Peschitta stützt den hebräischen Text: „von Stadt zu Stadt“.
+  - *Lesarten:* „Er führte es hinüber in die Städte“ (העביר … לערים) hat der hebräische Text. „Er machte es dienstbar zu Knechten“ (העביד … לעבדים) hat der Samaritaner, und so las auch die Septuaginta (κατεδουλώσατο). Die Peschitta stützt den hebräischen Text: „von Stadt zu Stadt“.
   - *Wie kam es dazu?* Resch (ר) und Dalet (ד) sehen einander sehr ähnlich. Hier wurden sie gleich zweimal vertauscht, im Verb und im Nomen. Beim Nomen kommt noch ein Bet hinzu. Hamilton nennt denselben Wechsel in Jeremia 15,14.
   - *Urteil:* Umstritten. Wenham und Hamilton lesen „Knechte“. Das passt zu Vers 19, wo das Volk sich als Knechte anbietet, und die Bauern mussten bei ihren Feldern bleiben. Luzzatto verteidigt den hebräischen Text: „Zu Knechten knechten“ sagt das Hebräische sonst nie. Mathews findet beides sinnvoll. Für „umsiedeln“ spricht nach ihm, dass die Verse 20 und 22 vom Land handeln.
 
@@ -456,7 +456,7 @@ Schlagworte: Schwur · Höflichkeit · Übersetzungsfrage
 **Für Profis**
 
 - **Bett oder Stab?**
-  - *Lesarten:* „Stab“ verstanden die Septuaginta, die Peschitta und Theodotion. „Bett“ haben die Masoreten, Aquila und Symmachus.
+  - *Lesarten:* „Stab“ (ῥάβδου) verstanden die Septuaginta, die Peschitta und Theodotion. „Bett“ (κλίνης) haben die Masoreten, Aquila und Symmachus.
   - *Wie kam es dazu?* Die Konsonanten sind dieselben, nur die Vokale unterscheiden sich. Hamilton vermutet: *Matte*, „Stab“, ist das häufigere Wort und kam in Kapitel 38 schon vor. Darum dachten die Übersetzer zuerst daran.
   - *Urteil:* Wenham, Hamilton und Alter lesen „Bett“. Mathews stützt das mit 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. Luzzatto wendet gegen den Stab ein: Wer sich aufstützt, verneigt sich nicht.
 

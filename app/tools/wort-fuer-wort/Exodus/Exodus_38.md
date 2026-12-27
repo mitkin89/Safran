@@ -7,7 +7,7 @@
 **Für Fortgeschrittene**
 
 - **„Altar des Brandopfers“** (misbach ha-ola, מִזְבַּח הָעֹלָה): In 27,1 hieß er nur „der Altar“. Inzwischen gibt es auch den Räucheraltar, darum braucht er einen Zusatz.
-- **Die Septuaginta** hat hier eine andere Überlieferung: Der Altar sei aus den kupfernen Pfannen der Leute Korachs gemacht. Von diesen Pfannen erzählt erst Numeri 17.
+- **Die Septuaginta** hat hier eine andere Überlieferung: Der Altar sei aus den kupfernen Pfannen (πυρείων) der Leute Korachs gemacht. Von diesen Pfannen erzählt erst Numeri 17.
 
 ## Exodus 38,2
 
@@ -69,7 +69,7 @@
 
 **Für Fortgeschrittene**
 
-- **Was tun die Frauen am Eingang?** Erstens: Sie *versammeln* sich in Scharen. Zweitens: Sie *tun Dienst*, wie die Leviten. HALOT denkt daran, dass sie den Eingang sauber hielten. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten. Drittens: Sie kommen zum *Gebet*, so Targum Onkelos und Peschitta. Die Septuaginta sagt „die *fasteten*“ und las wohl eine Form von צום. Raschi hört *zewa'ot*, „Scharen“ von Kindern, die diese Frauen in Mizrajim zur Welt brachten. Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo. **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
+- **Was tun die Frauen am Eingang?** Erstens: Sie *versammeln* sich in Scharen. Zweitens: Sie *tun Dienst*, wie die Leviten. HALOT denkt daran, dass sie den Eingang sauber hielten. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten. Drittens: Sie kommen zum *Gebet*, so Targum Onkelos und Peschitta. Die Septuaginta sagt „die *fasteten*“ (αἳ ἐνήστευσαν) und las wohl eine Form von צום. Raschi hört *zewa'ot*, „Scharen“ von Kindern, die diese Frauen in Mizrajim zur Welt brachten. Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo. **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
 - **Übersetzungen:** „Sich versammeln, sich scharen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Dienst tun“: Goldschmidt, HALOT.
 - **Welches Zelt?** Die Wohnung steht noch nicht. Luzzatto und Cassuto denken an das Zelt, das Mosche in 33,7 außerhalb des Lagers aufschlug. Es hieß auch „Zelt der Begegnung“.
 

@@ -65,7 +65,7 @@ Schlagworte: Wortspiel · Steigerung · Verneinung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Erkennend Gut und Böse“** (jod'e, יֹדְעֵי): Mehrzahl. Es kann zu „ihr“ gehören („ihr werdet … Erkennende“) oder zu „elohim“, dann wären „göttliche Wesen“ gemeint. So übersetzt Waltke (S. 203).
-- **Übersetzungen zu „wie Gott“** (ke-elohim, כֵּאלֹהִים): „Gott“: Hirsch, Buber-Rosenzweig, Wenham. „Götter“ oder „göttliche Wesen“: Septuaginta, Alter, Hendel, die NJPS. Ihr Grund ist die Mehrzahl „erkennende“ und das „einer von *uns*“ in Vers 22. „Große, Mächtige“: Targum Onkelos.
+- **Übersetzungen zu „wie Gott“** (ke-elohim, כֵּאלֹהִים): „Gott“: Hirsch, Buber-Rosenzweig, Wenham. „Götter“ (θεοί) oder „göttliche Wesen“: Septuaginta, Alter, Hendel, die NJPS. Ihr Grund ist die Mehrzahl „erkennende“ und das „einer von *uns*“ in Vers 22. „Große, Mächtige“: Targum Onkelos.
 - **Dreimal im Tanach:** So zählt die Masora „wie Gott“ (Berlin, Ms. or. quart. 9). In Psalm 77,14 ist sicher Gott selbst gemeint. In Sacharja 12,8 steht „wie der Engel des EWIGEN“ gleich daneben. So belegen die beiden anderen Stellen beide Deutungen.
 - **„Und“ nach der Zeitangabe:** „Am Tag, da ihr davon esst, *und* es öffnen sich …“. Das Waw leitet hier den Hauptsatz ein (Waltke S. 537, vgl. Merwe S. 185).
 
@@ -83,12 +83,12 @@ Schlagworte: Plural · Waw
 - **„Ihrem Mann, der *bei ihr war*“:** „Bei ihr“ gehört zu „Mann“, nicht zu „sie gab“ (Joüon § 132a, Gesenius § 131t, Waltke S. 74). Er kommt also nicht erst später dazu.
 - **Kurze Schritte:** sehen, nehmen, essen, geben, essen. Nach drei langen Begründungen geht alles sehr schnell.
 - **„Um klug zu werden“** (lehaskil, לְהַשְׂכִּיל): Hifil. Es kann auch heißen „anzusehen“. Dann stünde zweimal dasselbe da. Gerade darauf stützt sich Alter: „Lust für die Augen“ und „lieblich anzusehen“ sind gleich gebaut. Er vergleicht Psalm 41,2. Hendel hört beide Bedeutungen zugleich: Der Baum lockt den Blick, weil er Einsicht verheißt.
-- **Übersetzungen:** Klug werden, begreifen: Buber-Rosenzweig, HALOT, Wenham, Hamilton, die NJPS. Wenham begründet es damit, dass das Verb sonst mit Verstehen zu tun hat. Betrachten: Septuaginta, Targum Onkelos, Peschitta, Hirsch, Alter. **Davon hängt ab, ob die Frau Klugheit sucht oder nur etwas Schönes sieht.**
+- **Übersetzungen:** Klug werden, begreifen: Buber-Rosenzweig, HALOT, Wenham, Hamilton, die NJPS. Wenham begründet es damit, dass das Verb sonst mit Verstehen zu tun hat. Betrachten (κατανοῆσαι): Septuaginta, Targum Onkelos, Peschitta, Hirsch, Alter. **Davon hängt ab, ob die Frau Klugheit sucht oder nur etwas Schönes sieht.**
 
 **Für Profis**
 
 - **„Er aß“ oder „sie aßen“?**
-  - *Lesarten:* Der hebräische Text endet mit „und *er* aß“ (ויאכל). Der Samaritaner und die Septuaginta haben „und *sie* aßen“ (ויאכלו).
+  - *Lesarten:* Der hebräische Text endet mit „und *er* aß“ (ויאכל). Der Samaritaner und die Septuaginta haben „und *sie* aßen“ (καὶ ἔφαγον, ויאכלו).
   - *Wie kam es dazu?* Es geht um ein einziges Waw am Ende. Gleich danach heißt es „die Augen von *beiden*“. Dazu passt die Mehrzahl.
   - *Urteil:* Wenham verzeichnet die Lesart, bleibt aber beim hebräischen Text. „Und er aß“ ist für ihn die Mitte der ganzen Gartenerzählung und der letzte, entscheidende Schritt.
 
@@ -118,7 +118,7 @@ Schlagworte: Textvarianten
 - **„Umhergehend“** (mithallech, מִתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, ohne Ziel (Waltke S. 427). Ohne Artikel, also kein Beiwort, sondern ein Zustand: „*wie er* umherging“ (Joüon § 127a, Gesenius § 118p).
 - **„Es versteckte sich der Mensch und seine Frau“:** Das Verb steht in der Einzahl, obwohl zwei handeln. Es kommt vor dem Subjekt und richtet sich nach dem ersten.
 - **„Zum Wind des Tages“** (le-ruach, לְרוּחַ): *Ruach* kann auch die Himmelsrichtung sein. Raschi zur Stelle denkt an den Westen, wo die Sonne am Abend steht. Die samaritanische Aussprache setzt nach HALOT ein anderes Wort voraus, *rewach*, „Erleichterung“. Dazu passt Targum Onkelos: „zur *Ruhe* des Tages“. Cassuto übersetzt „am Nachmittag“, nach einem verwandten Verb im Arabischen und Ugaritischen. Dann fällt das Urteil noch am Tag der Tat, wie in 2,17 angekündigt.
-- **Übersetzungen:** Der *Wind*: Buber-Rosenzweig („Tageswind“), Alter und die NRSV („Abendbrise“), die NJPS („die windige Zeit“). Die *Kühle*: die NIV, ähnlich Hamilton. Speiser wandte dagegen ein: *Le-* steht bei Zeiten, nicht bei Temperaturen. „*Seite* des Tages“: Hirsch. „Wende des Tages“, also Abend: Peschitta, ähnlich die Septuaginta. J. Niehaus wagt „im Wind des *Sturms*“, nach einem akkadischen Wort: Gott kommt furchtbar im Gewitter. Mathews hält das für schlecht belegt.
+- **Übersetzungen:** Der *Wind*: Buber-Rosenzweig („Tageswind“), Alter und die NRSV („Abendbrise“), die NJPS („die windige Zeit“). Die *Kühle*: die NIV, ähnlich Hamilton. Speiser wandte dagegen ein: *Le-* steht bei Zeiten, nicht bei Temperaturen. „*Seite* des Tages“: Hirsch. „Wende des Tages“, also Abend: Peschitta, ähnlich die Septuaginta (τὸ δειλινόν). J. Niehaus wagt „im Wind des *Sturms*“, nach einem akkadischen Wort: Gott kommt furchtbar im Gewitter. Mathews hält das für schlecht belegt.
 
 ## Genesis 3,9
 
@@ -214,7 +214,7 @@ Schlagworte: Wortstellung · Stil
 - **Wer ist „er“?** Das Wort bezieht sich auf „Same“, und das ist im Hebräischen männlich. Die Einzahl folgt also aus der Grammatik und meint die Nachkommen insgesamt. Die NJPS, die REB und Hendel übersetzen darum „*sie* werden“, Hamilton „*es*“.
 - **„Am Kopf, an der Ferse“:** Beide Wörter stehen ohne Präposition. Sie sagen, *wo* es trifft (Joüon § 126g, Waltke S. 172).
 - **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. Im Hebräischen tun beide mit demselben Verb dasselbe. HALOT nimmt deshalb *eine* Wurzel an, etwa „hart packen“. Andere sehen zwei Verben, die gleich klingen: „zermalmen“ und „schnappen“. So auch Raschi zur Stelle: zermalmen und, bei der Schlange, zischen. Hendel hört im Verb die Giftschlange *schefifon* aus 49,17 mit. Ihren Namen deutet er als „Zischerin“.
-- **Übersetzungen:** *Ein* Verb für beide: Hirsch („treffen“), Buber-Rosenzweig („stößt“), Wenham („zerschlagen“), Hamilton und die NJPS („schlagen nach“). Die Septuaginta sagt wohl beide Male „auflauern“. *Zwei* Verben: Peschitta, die NIV („zermalmen“ und „treffen“). Hamilton widerspricht: Dann klingt nur der eine Schlag tödlich, und das sagt der Text nicht. Alter nimmt zwei Verben, die fast gleich klingen (*bite*, *boot*). So bleibt das Klangspiel hörbar.
+- **Übersetzungen:** *Ein* Verb für beide: Hirsch („treffen“), Buber-Rosenzweig („stößt“), Wenham („zerschlagen“), Hamilton und die NJPS („schlagen nach“). Die Septuaginta sagt wohl beide Male „auflauern“ (τηρήσει, τηρήσεις). *Zwei* Verben: Peschitta, die NIV („zermalmen“ und „treffen“). Hamilton widerspricht: Dann klingt nur der eine Schlag tödlich, und das sagt der Text nicht. Alter nimmt zwei Verben, die fast gleich klingen (*bite*, *boot*). So bleibt das Klangspiel hörbar.
 
 Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
@@ -236,7 +236,7 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 **Für Profis**
 
 - **„Verlangen“ oder „Rückkehr“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner haben *teschuka* (תשוקה), „Verlangen“. Septuaginta und Peschitta sagen „Hinwendung“, als stünde *teschuwa* (תשובה) da. Auch Targum Onkelos hat ein Wort von „zurückkehren“. Die griechischen Übersetzer Aquila („Verbindung“) und Symmachus („Drang“) stützen „Verlangen“.
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben *teschuka* (תשוקה), „Verlangen“. Septuaginta und Peschitta sagen „Hinwendung“ (ἀποστροφή), als stünde *teschuwa* (תשובה) da. Auch Targum Onkelos hat ein Wort von „zurückkehren“. Die griechischen Übersetzer Aquila („Verbindung“, συνάφεια) und Symmachus („Drang“, ὁρμή) stützen „Verlangen“.
   - *Wie kam es dazu?* Ein seltenes Wort wird leicht als ein häufiges gelesen. Nur Kof und Bet sind verschieden.
   - *Urteil:* Cassuto hält am hebräischen Text fest. Hamilton erwägt, dass die Septuaginta das seltene Wort nicht richtig verstand. Er bemerkt, dass sie an allen drei Stellen ähnlich übersetzt (3,16; 4,7; Hoheslied 7,11).
 
@@ -260,7 +260,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **„Um deinetwillen“ oder „bei deiner Arbeit“?**
-  - *Lesarten:* Der hebräische Text hat „um deinetwillen“ (בעבורך), so auch Aquila. Die Septuaginta sagt „in deinen *Werken*“, ähnlich Symmachus. Sie las wohl בעבדך. Theodotion hat „in deiner *Übertretung*“.
+  - *Lesarten:* Der hebräische Text hat „um deinetwillen“ (בעבורך), so auch Aquila (ἕνεκέν σου). Die Septuaginta sagt „in deinen *Werken*“ (ἐν τοῖς ἔργοις σου), ähnlich Symmachus (ἐν τῇ ἐργασίᾳ σου). Sie las wohl בעבדך. Theodotion hat „in deiner *Übertretung*“ (ἐν τῇ παραβάσει σου).
   - *Wie kam es dazu?* Resch und Dalet sehen fast gleich aus, und das Waw fehlt (siehe Karte „Alte Übersetzungen als Zeugen“). Theodotion dachte wohl an das Verb *awar* (עבר), „übertreten“, das in denselben Buchstaben steckt.
   - *Urteil:* Alter, Wenham, Hamilton und Hendel übersetzen den hebräischen Text. Keiner von ihnen folgt der Septuaginta.
 
@@ -300,7 +300,7 @@ Schlagworte: Textvarianten
 
 - **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung. Hendel hält sie auch sprachlich für richtig: Der Name ist gebaut wie *dajan*, „Richter“. So nennt das Hebräische Menschen nach dem, was sie regelmäßig tun. Chawa ist dann „die, die Leben gibt“. HALOT nennt die Herkunft ungeklärt und zählt mehrere Vorschläge auf.
 - **Chawa und die Schlange:** Auf Aramäisch heißt die Schlange *chiwja*. So steht es bei Targum Onkelos in Vers 1. Bereschit Rabba 20,11 spielt damit. Auch HALOT führt „Schlange“ unter den Vorschlägen an.
-- **Name oder Wort?** Die Septuaginta übersetzt den Namen hier: *Zoe*, „Leben“. Erst in 4,1 schreibt sie „Eua“. Buber-Rosenzweig setzen „Leben“ neben den Namen.
+- **Name oder Wort?** Die Septuaginta übersetzt den Namen hier: *Zoe* (ζωή), „Leben“. Erst in 4,1 schreibt sie „Eua“ (Εὔα). Buber-Rosenzweig setzen „Leben“ neben den Namen.
 - **„Sie *war* Mutter“** (hajta, הָיְתָה): Das Perfekt sieht vom Ende her: Sie ist es geworden.
 - **Übersetzungen:** Noch hat sie kein Kind. „Sie *war*“: Alter, Wenham, Hendel. „Sie *wurde*“: Buber-Rosenzweig, ähnlich Hirsch. „Sie *sollte* es werden“: Hamilton, die NIV. Hamilton erklärt es so: Das Hebräische kann Künftiges ins Perfekt setzen, wenn es ganz gewiss ist.
 
@@ -326,7 +326,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wie *einer von uns*“** (ke-achad mimmennu, כְּאַחַד מִמֶּנּוּ): „Einer“ steht in der verbundenen Form, obwohl eine Präposition folgt (Joüon § 129o, Waltke S. 139). Zum „uns“ siehe 1,26. Dasselbe *mimmennu* heißt auch „von *ihm*“. So hört es Targum Onkelos: Der Mensch ist „einzig in der Welt, *von sich aus* Gut und Böse zu wissen“. Raschi zur Stelle vergleicht dagegen mit Gott: Der Mensch ist auf der Erde so einzig wie Gott im Himmel. **Davon hängt ab, ob der Mensch Gott ähnlich geworden ist oder selbständig.**
-- **Übersetzungen:** „Einer von uns“: Buber-Rosenzweig („unser einer“), HALOT, Alter, Wenham, Hamilton. Der Mensch erkennt *von sich aus*: der griechische Übersetzer Symmachus und Hirsch („seiner Wahl überlassene“), beide nah am Targum Onkelos.
+- **Übersetzungen:** „Einer von uns“: Buber-Rosenzweig („unser einer“), HALOT, Alter, Wenham, Hamilton. Der Mensch erkennt *von sich aus*: der griechische Übersetzer Symmachus (ἀφ’ ἑαυτοῦ) und Hirsch („seiner Wahl überlassene“), beide nah am Targum Onkelos.
 - **Der Satz bricht ab:** „Und nun, dass er nur nicht seine Hand ausstreckt …“. Ein Hauptsatz folgt nicht. Vers 23 antwortet mit einer Handlung.
 - **„Und leben“** (wachaj, וָחַי): Eine alte, kurze Form von „leben“ (Gesenius § 76i).
 
@@ -368,7 +368,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Wer wohnt östlich des Gartens?**
-  - *Lesarten:* Im hebräischen Text lässt Gott östlich des Gartens *die Keruwim* lagern (וישכן). Die Septuaginta hat zwei Zusätze: Gott ließ *ihn*, den Menschen, gegenüber dem Garten wohnen *und stellte* die Keruwim auf.
+  - *Lesarten:* Im hebräischen Text lässt Gott östlich des Gartens *die Keruwim* lagern (וישכן). Die Septuaginta hat zwei Zusätze: Gott ließ *ihn*, den Menschen, gegenüber dem Garten wohnen (κατῴκισεν) *und stellte* (ἔταξεν) die Keruwim auf.
   - *Wie kam es dazu?* Der hebräische Text sagt nicht, wo der Mensch bleibt. Die Zusätze füllen diese Lücke. Vielleicht standen sie schon in einer hebräischen Vorlage, das ist unsicher.
   - *Urteil:* Offen. Wenham beschreibt die Zusätze nur und verweist auf 4,16, wo Kajin östlich von Eden wohnt. Er übersetzt den hebräischen Text.
 

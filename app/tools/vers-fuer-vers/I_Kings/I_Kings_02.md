@@ -62,7 +62,7 @@ Bevor David über Menschen redet, redet er über Gott.
 - *Warum Gürtel und Schuhe?* Sie gehören zur Ausrüstung eines Soldaten (Jes 5,27; Daʿat Mikra, Alex Israel). Man sieht einen Mann vor sich, der von oben bis unten bespritzt ist (Alter). Am Gürtel hing auch das Schwert, mit dem er Amasa täuschte (2 Sam 20,8; Ralbag).
   - Oder tat er es mit Absicht? Manche verstehen: Joaw strich sich das Blut selbst an Gürtel und Schuhe, um sich als Rächer seines Bruders zu rühmen. Dann käme zur Tat noch der Hohn, sagt Abarbanel (beide bei Daʿat Mikra).
 - *Lesart:* Zwei andere Fassungen verschieben den Sinn.
-  - „*Unschuldiges* Blut“ statt des zweiten „Kriegsblut“: So die Septuaginta. Sie sagt gleich, worum es geht: Die beiden waren unschuldig.
+  - „*Unschuldiges* Blut“ (αἷμα ἀθῷον) statt des zweiten „Kriegsblut“: So die Septuaginta. Sie sagt gleich, worum es geht: Die beiden waren unschuldig.
   - „An *meinem* Gürtel … an *meinen* Schuhen“: So eine Gruppe von Septuaginta-Handschriften und eine altlateinische Übersetzung (bei Cogan). Dann klebt das Blut an *David*. Er will sich davon befreien, bevor er stirbt.
 
 **6 „Handle nach deiner Weisheit, und lass sein graues Haar nicht in Frieden ins Totenreich hinabgehen.“**
@@ -150,7 +150,7 @@ Davids letzte Worte in dieser Erzählung lauten *be-dam scheol* (בְּדָם ש
 In Kap. 1 verneigte sie sich vor einem König. Jetzt verneigt sich ein König vor ihr.
 - *Warum ehrt er sie so?* Weil sie seine Mutter ist (Daʿat Mikra). Der Platz zur Rechten, *limino* (לִימִינוֹ), ist der Ehrenplatz (Ps 45,10; 110,1; Cogan).
 - *Hatte sie ein Amt?* Die Mutter des Königs war später eine mächtige Frau am Hof, die *gewira* (הַגְּבִירָה, 2 Kön 10,13; Olam ha-Tanach, Daʿat Mikra). Auch in Assyrien und im Hethiterreich kannte man solche Königsmütter. Cogan bemerkt: Dieser Titel steht hier nicht. Der Erzähler zeigt Mutter und Sohn.
-- *Lesart:* Statt „er verneigte sich vor ihr“, *wa-jischtachu lah* (וַיִּשְׁתַּחוּ לָהּ), hat die Septuaginta: „er küsste sie“. Vielleicht störte es die Übersetzer, dass ein König sich verbeugt (Alter). Cogan hält es für schwer zu entscheiden, welcher Text älter ist.
+- *Lesart:* Statt „er verneigte sich vor ihr“, *wa-jischtachu lah* (וַיִּשְׁתַּחוּ לָהּ), hat die Septuaginta: „er küsste sie“ (κατεφίλησεν αὐτήν). Vielleicht störte es die Übersetzer, dass ein König sich verbeugt (Alter). Cogan hält es für schwer zu entscheiden, welcher Text älter ist.
 - *Der Talmud denkt an eine andere Mutter:* Rabbi Elasar deutet „die Mutter des Königs“ auf Rut, die Stammmutter des Königshauses. Sie habe Schlomo noch erlebt (Bava Batra 91b).
 
 **20–21 Sie sagt: „Eine einzige kleine Bitte habe ich an dich. Weise mich nicht ab!“ Der König sagt zu ihr: „Bitte nur, meine Mutter, denn dich weise ich nicht ab.“ Sie sagt: „Man gebe Awischag aus Schunem deinem Bruder Adonija zur Frau.“**
@@ -166,7 +166,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 - *„Mein älterer Bruder“:* *Achi ha-gadol mimmenni* (אָחִי הַגָּדוֹל מִמֶּנִּי). Er gibt zu, was für Adonija spricht (Cogan). Auch unter den in Jerusalem geborenen Söhnen war Schlomo wohl nicht der erste (2 Sam 5,14).
 - *Was heißt „für ihn und für Ewjatar und für Joaw“?*
   - Bitte dann auch gleich für die beiden: So der hebräische Wortlaut. Sie würden mit ihm herrschen (Daʿat Mikra). Ralbag erklärt: Alle drei konnten sagen, sie seien zuerst dagewesen, der Älteste unter den Söhnen, der frühere Oberpriester, der alte General.
-  - Auf seiner Seite *stehen* Ewjatar und Joaw: So lesen die alten Übersetzungen (Cogan). Die Septuaginta fügt hinzu, Joaw sei „der Heerführer, ein Freund“. Das Targum sagt offen: „Waren sie nicht alle in einem Plan?“
+  - Auf seiner Seite *stehen* Ewjatar und Joaw: So lesen die alten Übersetzungen (Cogan). Die Septuaginta fügt hinzu, Joaw sei „der Heerführer, ein Freund“ (ὁ ἀρχιστράτηγος ἑταῖρος). Das Targum sagt offen: „Waren sie nicht alle in einem Plan?“
 - *Wissen Ewjatar und Joaw davon?* Der Text sagt es nicht. Daʿat Mikra schließt es daraus, dass Joaw gleich flieht, als er die Nachricht hört.
 
 **23–24 Der König Schlomo schwört beim Ewigen: „Gott tue mir dies und das an! Um den Preis seines Lebens hat Adonija das gesagt! Und nun, so wahr der Ewige lebt, der mich eingesetzt hat und mich auf den Thron meines Vaters David setzte und der mir ein Haus gemacht hat, wie er versprach: Heute noch wird Adonija getötet!“**
@@ -206,7 +206,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
   - Es entlastet ihn: So Cogan. Beim größten Aufstand war er David treu. Das könnte für ihn sprechen.
   - Es belastet ihn: So Malbim (bei Daʿat Mikra). Hätte er geglaubt, dem Ältesten stehe der Thron zu, hätte er auch Awschalom unterstützen müssen. Den aber hat er getötet. Er wusste also, dass Adonijas Tat Aufruhr war.
   - Fast hätte er es getan: So der Talmud. Er wollte sich Awschalom anschließen, aber David war damals noch stark (Sanhedrin 49a).
-- *Lesart:* Die Septuaginta und die Peschitta lesen „zu *Schlomo* hatte er nicht gehalten“. Das klingt glatter. Schwer zu erklären wäre dann, wie jemand daraus „Awschalom“ gemacht haben soll. Cogan bleibt beim hebräischen Text.
+- *Lesart:* Die Septuaginta und die Peschitta lesen „zu *Schlomo* hatte er nicht gehalten“ (ὀπίσω Σαλωμὼν οὐκ ἔκλινεν). Das klingt glatter. Schwer zu erklären wäre dann, wie jemand daraus „Awschalom“ gemacht haben soll. Cogan bleibt beim hebräischen Text.
 - *Warum an den Altar?* Einmal hatte es geholfen, bei Adonija (1,50–53). Für Mörder gilt der Schutz aber nicht (Ex 21,14). Was wollte Joaw also?
   - Er behauptet: Ich habe nur gegen den *König* gefehlt. So Alex Israel nach Maimonides (siehe zu 1,50). Wen nur der König töten will, der ist am Altar sicher. Schlomo antwortet: Du bist ein Mörder, und da hilft kein Altar.
   - Er irrte sich gleich zweimal: So der Talmud (Makkot 12a). Schutz bietet nur das Dach des Altars, nicht seine Hörner, und nur der Altar des Tempels, der noch gar nicht stand.
@@ -218,7 +218,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 - *Haben sie noch mehr geredet?* „So hat er gesprochen, und so hat er mir geantwortet“ klingt nach einem längeren Gespräch.
   - Der Talmud erzählt: Joaw ließ ausrichten: Zweimal könnt ihr mich nicht bestrafen. Tötest du mich, dann nimm die Flüche auf dich, mit denen dein Vater mich verflucht hat (2 Sam 3,29). Schlomo sagte Ja. Und alle diese Flüche seien später an Nachkommen Davids in Erfüllung gegangen (Sanhedrin 48b).
   - Der Talmud lässt ihn sogar vor Schlomo stehen: Awner habe ich als Bluträcher getötet, sagt Joaw, wegen meines Bruders Asael. Dieses Argument lässt Schlomo gelten. Für Amasa hat Joaw keine Antwort, die trägt (Sanhedrin 49a).
-- *Lesart:* In der Septuaginta steht hier ein Stück mehr. Schlomo lässt Joaw fragen: „Was ist dir geschehen, dass du zum Altar geflohen bist?“ Joaw antwortet: „Ich fürchtete mich vor dir und floh zum Ewigen.“ Erst dann kommt der Befehl. So wirkt Schlomo weniger hastig. Vielleicht ist der Satz im hebräischen Text verlorengegangen, weil zwei Sätze gleich begannen: „Da schickte Schlomo“. Cogan hält das für möglich, findet aber, dass er zur Geschichte nichts beiträgt.
+- *Lesart:* In der Septuaginta steht hier ein Stück mehr. Schlomo lässt Joaw fragen: „Was ist dir geschehen (τί γέγονέν σοι), dass du zum Altar geflohen bist?“ Joaw antwortet: „Ich fürchtete mich vor dir und floh zum Ewigen.“ Erst dann kommt der Befehl. So wirkt Schlomo weniger hastig. Vielleicht ist der Satz im hebräischen Text verlorengegangen, weil zwei Sätze gleich begannen: „Da schickte Schlomo“. Cogan hält das für möglich, findet aber, dass er zur Geschichte nichts beiträgt.
 
 **31 Der König sagt zu ihm: „Tu, wie er gesagt hat! Schlag ihn nieder und begrabe ihn. So nimmst du das Blut, das Joaw ohne Grund vergossen hat, von mir und vom Haus meines Vaters.“**
 - *Wie kann das Blut auf Schlomo liegen?* Er war damals noch nicht geboren oder ein Kind. Aber wer einen Mord bestrafen könnte und es nicht tut, trägt daran mit (Daʿat Mikra). Man glaubte auch, dass ungesühntes Blut auf einem Haus lastet, bis jemand es fortnimmt (Alter, Olam ha-Tanach).
@@ -252,7 +252,7 @@ Es ist bitterer Spott. Das Wort „zur Frau“, mit dem Adonija und Batscheva sc
 - *Warum nennt er den Kidron?* *Nachal Kidron* (נַחַל קִדְרוֹן), das Tal im Osten. Dahinter lag Bachurim, Schimis Heimat. Dort hatte er David verflucht, kurz nachdem der den Kidron überquert hatte (2 Sam 15,23; 16,5; Daʿat Mikra).
   - Eine unklare Regel: Zuerst heißt es „nirgendwohin“, *ane wa-ana* (אָנֶה וָאָנָה), dann wird nur der Kidron genannt. War der Weg nach Westen erlaubt? Malbim (bei Daʿat Mikra), Alter und Olam ha-Tanach halten es für möglich, dass Schimi es so verstand und dass ihn das ins Verderben führte. Cogan meint: Verboten war jeder Weg.
 - *„Dein Blut auf deinen Kopf“:* *Damcha jihje we-roschecha* (דָּמְךָ יִהְיֶה בְרֹאשֶׁךָ). Wenn du stirbst, bist du selbst schuld. Einst hatte Schimi David zugerufen, das Blut des Hauses Schaul komme auf ihn zurück (2 Sam 16,8). Nun hört er seine eigenen Worte (Alter, Daʿat Mikra).
-- *Lesart:* Die Septuaginta fügt hinzu: „Und der König ließ ihn an jenem Tag schwören.“ Das erklärt V. 42, wo Schlomo von einem Schwur spricht. Der hebräische Text erwähnt ihn hier nicht. Daʿat Mikra kennt das als Gewohnheit der Bibel, Einzelheiten nachzureichen. Radaks Vater, Josef Kimchi (bei Daʿat Mikra), braucht gar keinen eigenen Schwur: Der Befehl eines Königs bindet so fest wie ein Eid (Koh 8,2).
+- *Lesart:* Die Septuaginta fügt hinzu: „Und der König ließ ihn an jenem Tag schwören (ὥρκισεν).“ Das erklärt V. 42, wo Schlomo von einem Schwur spricht. Der hebräische Text erwähnt ihn hier nicht. Daʿat Mikra kennt das als Gewohnheit der Bibel, Einzelheiten nachzureichen. Radaks Vater, Josef Kimchi (bei Daʿat Mikra), braucht gar keinen eigenen Schwur: Der Befehl eines Königs bindet so fest wie ein Eid (Koh 8,2).
 - *War das eine Falle?* Abarbanel (bei Daʿat Mikra) sagt: Nein. Wäre Schimi sein Leben lang geblieben, hätte Schlomo ihm nichts getan. Alter ist anderer Meinung: Schlomo stellte die Falle auf und wartete.
 
 **39–40 Nach drei Jahren laufen zwei Sklaven Schimis davon, zu Achisch, dem Sohn Maachas, dem König von Gat. Man sagt Schimi: „Deine Sklaven sind in Gat.“ Schimi steht auf, sattelt seinen Esel und reitet nach Gat zu Achisch, um seine Sklaven zu suchen. Schimi geht hin und bringt seine Sklaven aus Gat zurück.**

@@ -99,7 +99,7 @@ Daʿat Mikra erklärt aus der Lage, warum Mosche in Dewarim so oft einfach „de
   - Ein Verweilen vor Gott: So Ramban. Man bleibt noch einen Tag bei ihm. Damit niemand denkt, es gehe nur um die Mazza, wird die Arbeit eigens verboten. Der Netziv ergänzt den Zweck: Man hält inne, um über die Woche nachzudenken.
   - Eine Erinnerung an das Meer: So Sforno. An diesem Tag stand ganz Israel zusammen und sang (Ex 15), und deshalb ist er heilig. Der siebte Tag von Sukkot ist es nicht.
 - *Warum ist die Arbeit nur hier verboten?* Auch das Wochenfest und die übrigen Festtage kennen das Verbot (Lev 23). Aber nur den siebten Pessachtag verbringt man zu Hause, mitten in der Ernte. Da liegt es nahe, doch aufs Feld zu gehen (Hoffmann, Tigay). Zur Vermutung, die Festruhe sei erst nach und nach entstanden, siehe Lev 23,7–8.
-- *„Arbeit“ (מְלָאכָה) oder „alle Arbeit“ (כָּל־מְלָאכָה)?* Samaritanus, Septuaginta und die syrische Übersetzung lesen „alle Arbeit“. Hoffmann hält das für einen alten Zusatz im Streit um die erste Garbe. Wer diesen Tag zum vollen Schabbat machte, konnte „den Tag nach dem Schabbat“ (Lev 23,11) auf ihn beziehen.
+- *„Arbeit“ (מְלָאכָה) oder „alle Arbeit“ (כָּל־מְלָאכָה)?* Samaritanus, Septuaginta und die syrische Übersetzung lesen „alle Arbeit“ (πᾶν ἔργον). Hoffmann hält das für einen alten Zusatz im Streit um die erste Garbe. Wer diesen Tag zum vollen Schabbat machte, konnte „den Tag nach dem Schabbat“ (Lev 23,11) auf ihn beziehen.
 
 **9 „Sieben Wochen sollst du dir zählen. Von da an, wo die Sichel an das stehende Korn kommt, beginne sieben Wochen zu zählen.“**
 Sieben Wochen dauert ungefähr die Getreideernte. Ein hebräischer Kalender aus Geser, etwa aus dem 10. Jh. v., nennt einen Monat für die Gerste und einen weiteren für Ernte und Messen (Tigay).
@@ -171,7 +171,7 @@ Hier beginnt der zweite große Teil der Gesetze (16,18–18,22). Er handelt von 
   - Weil Segen dort ist, wo man Richter ehrt: So der Netziv nach dem Schluss von V. 17.
 - *Wer sind die „Beamten“ (*schoterim*, שֹׁטְרִים)?*
   - Sie setzen das Urteil durch: So Ibn Esra, Raschbam, Ramban und, als wahrscheinlich, Hoffmann. Der Richter spricht Recht, der Beamte zwingt den, der sich weigert.
-  - Sie schreiben: So die Septuaginta. Die Wurzel (שׁטר) hängt mit „schreiben“ zusammen. Alter denkt an einen Sekretär oder Verwalter neben dem Richter.
+  - Sie schreiben (γραμματοεισαγωγεῖς): So die Septuaginta. Die Wurzel (שׁטר) hängt mit „schreiben“ zusammen. Alter denkt an einen Sekretär oder Verwalter neben dem Richter.
   - Sie regieren: So Luzzatto. Leute mit dem Stock waren sie nicht, denn in Ägypten hießen die Schläger „Treiber“ (נֹגְשִׂים), nicht *schoterim* (שֹׁטְרִים, Ex 5). Die Richter schlichten Streit, die *schoterim* sorgen für Ordnung im Land und erlassen Vorschriften. Später ergänzte er: Die Richter saßen fest in ihrer Stadt, die Beamten zogen im Auftrag der Regierung durch das Stammesgebiet und beaufsichtigten Volk und Richter. So erklärt er auch die Leviten, die König Joschafat dem Gericht zur Seite stellte (2 Chr 19,11).
   - Ein Gericht braucht mehrere Helfer: So Olam ha-Tanach. Einer schreibt Verlauf und Urteil auf, einer lädt vor und überbringt Botschaften, einer nimmt fest und straft. Genau diese drei Aufgaben sind in Ägypten bezeugt, in Urkunden des 14.–13. Jh. v. vor allem aus Deir el-Medina, der Siedlung der Arbeiter an den Königsgräbern. In Mesopotamien hatte das Gericht einen Verwaltungsbeamten (*rabisum*), einen Gerichtsdiener und Boten (*redum*) und einen Schreiber (*tupscharrum*). Beide Deutungen, Schreiben und Durchsetzen, könnten danach nebeneinander bestehen.
 - *Wie hängt „für deine Stämme“ (לִשְׁבָטֶיךָ) im Satz?*
@@ -194,7 +194,7 @@ Hier beginnt der zweite große Teil der Gesetze (16,18–18,22). Er handelt von 
 
 **19 „Beuge das Recht nicht. Sieh nicht auf die Person. Nimm kein Geschenk, denn das Geschenk blendet die Augen der Weisen und verdreht die Worte der Gerechten.“**
 Drei kurze Verbote, dann eine Begründung, die wie ein Sprichwort klingt (Tigay, Alter). Alles stand schon in früheren Büchern (Ex 23,3.6.8; Lev 19,15).
-- *Wen spricht Mosche an?* Die Richter, sagen Ibn Esra und Daʿat Mikra. Tigay bemerkt, dass 1,16–17 sich an die Richter wandte, hier aber ganz Israel angeredet ist. Alle sind dafür verantwortlich, wie im Land geurteilt wird, und jeder kann selbst einmal Richter werden. Die Septuaginta löst das auf und schreibt „sie sollen nicht“.
+- *Wen spricht Mosche an?* Die Richter, sagen Ibn Esra und Daʿat Mikra. Tigay bemerkt, dass 1,16–17 sich an die Richter wandte, hier aber ganz Israel angeredet ist. Alle sind dafür verantwortlich, wie im Land geurteilt wird, und jeder kann selbst einmal Richter werden. Die Septuaginta löst das auf und schreibt „sie sollen nicht“ (οὐκ ἐκκλινοῦσιν).
 - *Woher kennt man den Ausdruck „auf die Person sehen“ (תַכִּיר פָּנִים)?* In dieser Form, wörtlich „das Gesicht erkennen“, steht er sonst nur in 1,17 und zweimal in den Sprüchen (24,23; 28,21). Auch ägyptische Weisheitslehren kennen den Gedanken (Olam ha-Tanach). Die Mahnung an den Richter war also zugleich ein Stück allgemeiner Lebensweisheit.
 - *Sagen die ersten beiden Verbote nicht dasselbe?*
   - Nein: Auch wer am Ende richtig urteilt, darf im Verfahren niemanden bevorzugen. Er soll nicht zu dem einen freundlich und zu dem anderen schroff sein, nicht den einen sitzen und den anderen stehen lassen. Das schüchtert ein, und der Benachteiligte findet seine Worte nicht mehr (Raschi, dem Hoffmann folgt; ähnlich Sforno).
@@ -235,7 +235,7 @@ Eine Aschera (אֲשֵׁרָה) war ein hölzernes Kultzeichen, ein Baum oder ei
 **22 „Und errichte dir kein Steinmal, das der Ewige, dein Gott, hasst.“**
 Eine *mazzewa* (מַצֵּבָה) ist ein einzelner aufgerichteter Stein. Ein Altar dagegen ist gebaut (Ramban).
 - *Was tat man an einem solchen Stein?* Er stand im Tempel oder am Rand eines heiligen Bezirks (2 Kön 10,26–27). Die Phönizier begossen ihn mit Öl, Milch oder Honig (Olam ha-Tanach). Auch Jaakow goss Öl auf seinen Stein (Gen 28,18).
-- *Störte Mosches Vorbild schon alte Übersetzer?* In Ex 24,4 stellt Mosche zwölf Steinmale auf. Die Septuaginta und die samaritanische Übersetzung schreiben dort nur „Steine“. Olam ha-Tanach vermutet, dass sie den Vers mit unserem Verbot in Einklang bringen wollten.
+- *Störte Mosches Vorbild schon alte Übersetzer?* In Ex 24,4 stellt Mosche zwölf Steinmale auf. Die Septuaginta und die samaritanische Übersetzung schreiben dort nur „Steine“ (λίθους). Olam ha-Tanach vermutet, dass sie den Vers mit unserem Verbot in Einklang bringen wollten.
 - *Hat nicht Jaakow selbst Steinmale errichtet?* Er tat es in Bet-El (Gen 28,18), Mosche stellte am Sinai zwölf auf (Ex 24,4), und Jehoschua richtete in Sichem einen Stein auf (Jos 24,26).
   - Was früher recht war, wurde verboten: So Raschi. Den Vätern war das Steinmal erlaubt und Gott lieb. Seit die Kanaaniter es zur festen Form ihres Götzendienstes machten, hasst er es. Tigay, Alter, Hoffmann, der Netziv und Daʿat Mikra folgen ihm.
   - Verboten sind nur Steine für Götzen: So Ibn Esra. „Das er hasst“ (אֲשֶׁר שָׂנֵא) schränkt ein, *welche* Steinmale gemeint sind, und Jaakow ist der Zeuge.

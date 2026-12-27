@@ -106,7 +106,7 @@ Der strenge Ton des ersten Verhörs ist verschwunden. Josef gibt sich vertraut u
 - *Was hat sich seit Kapitel 37 geändert?* Damals konnten die Brüder mit Josef nicht „in Frieden“ (לְשָׁלֹם) reden (37,4). Jetzt fällt das Wort „Schalom“ in zwei Versen dreimal, zwischen denselben Menschen. Nur wissen sie noch nicht, mit wem sie sprechen (Hamilton).
 - *Warum erst „Geht es ihm gut?“ (הֲשָׁלוֹם) und dann „Lebt er noch?“ (הַעוֹדֶנּוּ חָי)* Luzzatto: Volles Wohlergehen ist bei einem Greis kaum zu erwarten. Darum begnügt sich Josef mit der Frage, ob er lebt. Sarna erwägt eine umgekehrte Reihenfolge oder eine Selbstkorrektur. Daʿat Mikra versteht „leben“ hier als „gesund sein“.
 - *Wem gilt die Verneigung?* Sarna nennt zwei Möglichkeiten: Dank an Josef für seine Anteilnahme oder Dank an Gott.
-- *Warum segnet Josef den Vater nicht?* Der samaritanische Text und die griechische Übersetzung haben hier zusätzlich einen Segen für Jaakow. Luzzatto hält ihn für eine Ergänzung von Lesern, denen Josefs Schweigen unpassend schien. Josef segnet Binjamin, weil er ihn vor sich sieht. Einen Unbekannten in der Ferne zu segnen, stünde dem Herrn des Landes nicht an.
+- *Warum segnet Josef den Vater nicht?* Der samaritanische Text und die griechische Übersetzung haben hier zusätzlich einen Segen (εὐλογητός) für Jaakow. Luzzatto hält ihn für eine Ergänzung von Lesern, denen Josefs Schweigen unpassend schien. Josef segnet Binjamin, weil er ihn vor sich sieht. Einen Unbekannten in der Ferne zu segnen, stünde dem Herrn des Landes nicht an.
 
 **29 Josef erblickt Binjamin und segnet ihn.**
 Der Text nennt ihn „den Sohn seiner Mutter“ (בֶּן־אִמּוֹ) und bereitet damit die Anrede „mein Sohn“ (בְּנִי) vor (Daʿat Mikra).

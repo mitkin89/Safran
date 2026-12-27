@@ -74,12 +74,12 @@ Schaul beginnt genau so, wie es ihm gesagt wurde. Der Erzähler nimmt dafür Sch
 - *Warum so wenige aus Jehuda?* Gegen Ammon waren es dreißigtausend gewesen (11,8). Dabei lag Jehuda am nächsten bei Amalek.
   - Jehuda war eifersüchtig, weil der König nicht aus diesem Stamm kam: So Jeschaja von Trani (bei Daʿat Mikra).
   - Es war eine besondere Truppe: So überlegt Daʿat Mikra. Von den anderen heißt es „zu Fuß“, *ragli* (רַגְלִי), von Jehuda nicht. Vielleicht waren es Kämpfer aus dem Negev, die auf Kamelen oder Eseln ritten und die Wüste kannten.
-- *Andere Zahlen:* In der Septuaginta sind es vierhunderttausend und dreißigtausend, und das Heer sammelt sich in Gilgal.
+- *Andere Zahlen:* In der Septuaginta sind es vierhunderttausend und dreißigtausend, und das Heer sammelt sich in Gilgal (ἐν Γαλγαλοις).
 
 **5 Schaul kommt bis zur Stadt Amaleks und legt im Bachtal einen Hinterhalt.**
-- *Hatten Nomaden eine Stadt?* Wohl keine mit Mauern und Häusern. *Ir* (עִיר) kann auch ein großes Zeltlager bezeichnen, vielleicht den Hauptplatz, an dem Agag saß (Daʿat Mikra, Olam ha-Tanach). In der Septuaginta steht „die Städte Amaleks“.
+- *Hatten Nomaden eine Stadt?* Wohl keine mit Mauern und Häusern. *Ir* (עִיר) kann auch ein großes Zeltlager bezeichnen, vielleicht den Hauptplatz, an dem Agag saß (Daʿat Mikra, Olam ha-Tanach). In der Septuaginta steht „die Städte Amaleks“ (τῶν πόλεων Αμαληκ).
 - *Was tut Schaul im Bachtal?* *Wa-jarew* (וַיָּרֶב) lässt sich verschieden ableiten.
-  - Er legte einen Hinterhalt: So Radak (bei Daʿat Mikra), Olam ha-Tanach und Alter. Schon die Septuaginta übersetzt so. Auch Jehoschua siegte in Ai durch einen Hinterhalt (Jos 8).
+  - Er legte einen Hinterhalt (ἐνήδρευσεν): So Radak (bei Daʿat Mikra), Olam ha-Tanach und Alter. Schon die Septuaginta übersetzt so. Auch Jehoschua siegte in Ai durch einen Hinterhalt (Jos 8).
   - Er kämpfte dort: So Daʿat Mikra zuerst, ebenso Ralbag. Dann kommt das Wort von „streiten“.
   - Er stritt mit sich selbst: So Rabbi Mani im Talmud (Joma 22b). Am „Bach“, *nachal* (נַחַל), wird das Kalb zur Sühne für einen Erschlagenen getötet. An dieses Gebot dachte Schaul, bevor er losschlug (siehe zu V. 3).
   - Zur Grammatik: „Auflauern“ kommt von *araw* (וְאָרַב, „und er lauert auf“, Dtn 19,11). In *wa-jarew* fehlt der erste Buchstabe dieses Verbs, das Alef. Radak nimmt an, dass er ausgefallen ist (Daʿat Mikra).
@@ -129,7 +129,7 @@ Mit diesem Vers kippt die Geschichte.
   - Zur Grammatik: „Sache“, *melacha* (מְלָאכָה), meint hier den Besitz an Vieh, wie in Gen 33,14. Das Wort ist weiblich. *Nemiwsa* passt dazu, ist aber eine ungewöhnliche Mischform. *Names* ist männlich. Daʿat Mikra vermutet, dass die beiden Wörter auch wegen ihres ähnlichen Klangs zusammenstehen.
 - *Welche Tiere sind gemeint?*
   - *Ha-mischnim* (הַמִּשְׁנִים) könnte „die Zweitgeborenen“ heißen, die als besonders kräftig galten. Das Targum und die Peschitta übersetzen „die fetten“. Dafür müsste man zwei Buchstaben vertauschen, und so versteht es auch Alter.
-  - *Ha-karim* (הַכָּרִים) sind gemästete Lämmer. Die Septuaginta las offenbar ein ähnliches Wort und spricht von „Weinbergen“.
+  - *Ha-karim* (הַכָּרִים) sind gemästete Lämmer. Die Septuaginta las offenbar ein ähnliches Wort und spricht von „Weinbergen“ (τῶν ἀμπελώνων).
 
 **10–11 Da ergeht das Wort des Ewigen an Schmuel: „Ich bereue, dass ich Schaul zum König gemacht habe. Er hat sich von mir abgewandt und meine Worte nicht erfüllt.“ Das trifft Schmuel schwer. Er schreit die ganze Nacht zum Ewigen.**
 - *Kann Gott etwas bereuen?* *Nichamti* (נִחַמְתִּי), „ich bereue“, steht hier und noch einmal in V. 35. Dazwischen sagt Schmuel: „Er ist kein Mensch, dass er bereuen müsste“ (V. 29). Die Antworten stehen dort. Für unseren Vers erklärt Daʿat Mikra: Die Bibel spricht von Gott, wie Menschen voneinander sprechen, damit wir es verstehen (Berachot 31b).
@@ -153,7 +153,7 @@ Der eine hat die ganze Nacht zu Gott geschrien, der andere hat sich ein Denkmal 
 - *Warum ist das ein Zeichen?* Das Wort „sich“, *lo* (לוֹ), verrät es. Auch nach dem ersten Krieg gegen Amalek stand etwas zur Erinnerung da: Mosche baute einen Altar und sprach von einer „Hand“, *jad* (יָד), am Thron Gottes und von einem Krieg „für den Ewigen“ (Ex 17,15–16). Schaul stellt die „Hand“ für sich selbst auf (Leibtag). Daʿat Mikra hält denselben Anklang für möglich, versteht ihn aber anders: Schaul glaubte vielleicht, er habe den Auftrag vollkommen erfüllt.
 - *Welches Karmel?* Nicht der Berg am Meer, sondern ein Ort in Jehuda, etwa zwölf Kilometer südöstlich von Hebron (Daʿat Mikra). Dort wohnt später Nawal (25,2). Die Gegend gehörte den Nachkommen Kalews, der wohl mächtigsten Sippe in Jehuda. Olam ha-Tanach meint, Schaul habe den Platz mit Bedacht gewählt.
 - *Warum Gilgal?* Dort war Schauls Königtum gefeiert worden (11,14–15), und dort hatte er zum ersten Mal versagt (13,8–14; Daʿat Mikra).
-- *Was erzählt die Septuaginta?* Dort fährt Schaul im Wagen. Und als Schmuel in Gilgal ankommt, bringt Schaul gerade die ersten Tiere aus der Beute als Brandopfer dar. Damit stünde er genau dort, wo er in 13,10 gestanden hatte.
+- *Was erzählt die Septuaginta?* Dort fährt Schaul im Wagen (τὸ ἅρμα). Und als Schmuel in Gilgal ankommt, bringt Schaul gerade die ersten Tiere aus der Beute (τὰ πρῶτα τῶν σκύλων) als Brandopfer dar. Damit stünde er genau dort, wo er in 13,10 gestanden hatte.
 
 **13 Schmuel kommt zu Schaul. Schaul sagt: „Gesegnet seist du dem Ewigen! Ich habe das Wort des Ewigen erfüllt.“**
 - *Lügt Schaul?*
@@ -176,7 +176,7 @@ Achte darauf, wer in diesem Satz etwas tut.
 - *Warum „dein Gott“?* *Elohecha* (אֱלֹהֶיךָ) sagt Schaul dreimal (V. 15.21.30).
   - Aus Höflichkeit gegenüber dem Propheten: So Radak (bei Daʿat Mikra). Auch das Volk redete Schmuel so an (12,19).
   - Es verrät Abstand: So Alter. Schaul spricht, als sei Gott Schmuels Sache.
-  - Eine Lesart: Die Septuaginta hat in V. 21 „unser Gott“. Dort fehlt der Abstand.
+  - Eine Lesart: Die Septuaginta hat in V. 21 „unser Gott“ (θεοῦ ἡμῶν). Dort fehlt der Abstand.
 - *Wo hat er schon einmal so geredet?* In Gilgal, als er ohne Schmuel opferte: „Das Volk lief mir davon“ (13,11; Bazak). Daʿat Mikra denkt noch weiter zurück, an Adam: „Die Frau, die du mir gegeben hast, sie gab mir von dem Baum“ (Gen 3,12).
 
 **16 Schmuel sagt zu Schaul: „Hör auf! Ich will dir sagen, was der Ewige in dieser Nacht zu mir gesprochen hat.“ Er sagt: „Rede!“**
@@ -190,8 +190,8 @@ Schmuel erinnert an die erste Begegnung. Damals hatte Schaul gesagt, er komme au
 - *Meint Schmuel es freundlich?* Bei Alter klingt es spöttisch: Viel bist du vielleicht nicht, das hast du selbst gesagt. Aber du hast das Amt angenommen.
 
 **18 „Der Ewige hat dich auf den Weg geschickt und gesagt: Geh und vollstrecke den Bann an den Sündern, an Amalek! Kämpfe gegen sie, bis du sie vernichtet hast.“**
-- *Was ist neu gegenüber V. 3?* Amalek heißt jetzt „die Sünder“, *ha-chattaim* (הַחַטָּאִים). Gemeint ist mehr als die alte Tat aus der Wüstenzeit. Sie tun immer noch Unrecht (Daʿat Mikra, Leibtag). Dasselbe Wort sagt die Tora über die Leute von Sodom, *we-chattaim* (וְחַטָּאִים, Gen 13,13): Menschen, für die das Böse Gewohnheit ist (Daʿat Mikra). In der Septuaginta steht: „die gegen mich sündigen“.
-- *„Bis du sie vernichtet hast“:* Im Hebräischen steht eigentlich „bis sie sie vernichten“, *ad kallotam otam* (עַד כַּלּוֹתָם אֹתָם). „Sie“ wären dann Schauls Männer (Raschi bei Daʿat Mikra). Septuaginta, Targum und Peschitta haben „bis *du* …“, und so übersetzt auch Alter.
+- *Was ist neu gegenüber V. 3?* Amalek heißt jetzt „die Sünder“, *ha-chattaim* (הַחַטָּאִים). Gemeint ist mehr als die alte Tat aus der Wüstenzeit. Sie tun immer noch Unrecht (Daʿat Mikra, Leibtag). Dasselbe Wort sagt die Tora über die Leute von Sodom, *we-chattaim* (וְחַטָּאִים, Gen 13,13): Menschen, für die das Böse Gewohnheit ist (Daʿat Mikra). In der Septuaginta steht: „die gegen mich sündigen“ (τοὺς ἁμαρτάνοντας εἰς ἐμέ).
+- *„Bis du sie vernichtet hast“:* Im Hebräischen steht eigentlich „bis sie sie vernichten“, *ad kallotam otam* (עַד כַּלּוֹתָם אֹתָם). „Sie“ wären dann Schauls Männer (Raschi bei Daʿat Mikra). Septuaginta, Targum und Peschitta haben „bis *du* …“ (ἕως συντελέσῃς), und so übersetzt auch Alter.
 
 **19 „Warum hast du nicht auf die Stimme des Ewigen gehört? Du hast dich auf die Beute gestürzt und getan, was in den Augen des Ewigen böse ist.“**
 - *Welches Bild steckt in „gestürzt“?* *Wa-taʿat* (וַתַּעַט) erinnert an *ajit* (עַיִט), den Raubvogel, der auf seine Beute niederstößt (Daʿat Mikra mit Raschi).
@@ -210,7 +210,7 @@ Schaul gibt nicht nach. Er fällt Schmuel ins Wort (Radak bei Bazak und Daʿat M
   - Der erste Anteil: Vielleicht dachte das Volk, auch vom Bann stehe Gott eine Abgabe zu, wie von der Beute aus Midian (Num 31,28) oder vom Metall aus Jericho (Jos 6,24; Daʿat Mikra).
   - Bevor es gebannt war: So das Targum. Sie nahmen die Tiere, ehe der Bann über sie ausgesprochen wurde.
 - *War es üblich, Beutevieh zu opfern?* Ja. In den Ländern ringsum ging manchmal ein Teil der Beute an die Götter der Sieger und ihre Tempel. Auf einem Relief aus Sanheribs Palast in Ninive führt ein assyrischer Soldat erbeutete Rinder weg (Olam ha-Tanach). Schaul tat also etwas, das damals niemanden wunderte. Nur sein Auftrag lautete anders.
-- *Eine auffällige Lesart:* In der Septuaginta sagt Schaul: „Weil ich auf die Stimme *des Volkes* gehört habe“. Dann gibt er schon hier zu, was im hebräischen Text erst in V. 24 kommt.
+- *Eine auffällige Lesart:* In der Septuaginta sagt Schaul: „Weil ich auf die Stimme *des Volkes* (τοῦ λαοῦ) gehört habe“. Dann gibt er schon hier zu, was im hebräischen Text erst in V. 24 kommt.
 
 **22 Schmuel sagt: „Hat der Ewige so viel Gefallen an Brandopfern und Schlachtopfern wie am Hören auf die Stimme des Ewigen? Sieh, Hören ist besser als Opfer, Hinhören besser als das Fett von Widdern.“**
 Hier wechselt Schmuel in Verse (Daʿat Mikra, Alter). Der Satz wurde berühmt.
@@ -264,7 +264,7 @@ Schmuel wiederholt das Urteil fast Wort für Wort (V. 23), nur ausführlicher. S
   - Schaul reißt Schmuels Mantel ein: So Daʿat Mikra mit Raschi und Radak, auch Alter und Olam ha-Tanach. Er hält Schmuel fest, weil er ihn nicht gehen lassen will. In der Qumran-Rolle 4Q51 und in der Septuaginta steht Schauls Name ausdrücklich da.
   - Schmuel zerreißt Schauls Mantel: So einer der Rabbinen im Midrasch (Midrasch Schmuel 18). Dort streiten Rav und Levi darüber. Der Midrasch zieht die erste Lösung vor, denn Gerechten geht es nahe, wenn das, was sie gepflanzt haben, nicht gedeiht. Schmuel hatte Schaul gleichsam gepflanzt.
   - Beides soll mitklingen: So Bazak. Der Vers hätte sich leicht deutlicher ausdrücken können. In Wirklichkeit riss Schmuels Mantel, aber das Zeichen gilt Schaul.
-- *Zufall oder Absicht?* *Wa-jikkara* (וַיִּקָּרַע) heißt „er riss“, wie von selbst. In der Septuaginta steht „und er zerriss ihn“. Wer „er“ ist, bleibt offen. Da der Satz mit Schaul beginnt, liegt Schaul am nächsten. Olam ha-Tanach denkt dagegen an Schmuel, der es mit Absicht tat. So zerriss später der Prophet Achija ein Gewand vor Jerowam (1 Kön 11,30).
+- *Zufall oder Absicht?* *Wa-jikkara* (וַיִּקָּרַע) heißt „er riss“, wie von selbst. In der Septuaginta steht „und er zerriss ihn“ (διέρρηξεν). Wer „er“ ist, bleibt offen. Da der Satz mit Schaul beginnt, liegt Schaul am nächsten. Olam ha-Tanach denkt dagegen an Schmuel, der es mit Absicht tat. So zerriss später der Prophet Achija ein Gewand vor Jerowam (1 Kön 11,30).
 - *Welche Mäntel gibt es noch in dieser Geschichte?*
   - Als Kind bekam Schmuel jedes Jahr von seiner Mutter einen kleinen Mantel, *meʿil katon* (מְעִיל קָטֹן, 2,19). Der Mantel begleitet ihn durch das ganze Leben und noch darüber hinaus (Alter, Daʿat Mikra, Einleitung).
   - In der Höhle schneidet David heimlich einen Zipfel von Schauls Mantel ab, *kenaf ha-meʿil* (כְּנַף־הַמְּעִיל, 24,5). Da sagt Schaul: „Jetzt weiß ich, dass du König wirst“ (24,21). Damit schließt sich für Bazak der Kreis: erst Schmuels Mantel, dann der Schauls. Eine alte Deutung (bei Raschi) sagt, Schmuel habe ihm dieses Zeichen genannt: Wer dir den Mantel abschneidet, wird an deiner Stelle König.
@@ -288,7 +288,7 @@ Aus dem Missgeschick wird ein Zeichen. „Es riss“, *wa-jikkara* (וַיִּק
   - Der Ewige, der immer lebt und sein Volk nie verlässt (Daʿat Mikra).
   - Israels Sieg: So das Targum und Raschi (bei Daʿat Mikra).
   - Israels Leben: So Ralbag. Das Wort kann auch „Blut“ bedeuten (Jes 63,3), und vom Blut lebt der Körper.
-- *Was stand in anderen alten Texten?* Die Septuaginta übersetzt: „Und Israel wird in zwei Teile geteilt werden, und er kehrt nicht um und bereut nicht.“ Das klingt wie eine Ankündigung der späteren Teilung des Reiches (1 Kön 12). In der Qumran-Rolle 4Q51 ist nur ein Teil des Verses erhalten. Auch dort steht „er kehrt nicht um“, *jaschuw* (יָשׁוּב), und nicht „er lügt nicht“.
+- *Was stand in anderen alten Texten?* Die Septuaginta übersetzt: „Und Israel wird in zwei Teile geteilt werden (διαιρεθήσεται Ισραηλ εἰς δύο), und er kehrt nicht um und bereut nicht.“ Das klingt wie eine Ankündigung der späteren Teilung des Reiches (1 Kön 12). In der Qumran-Rolle 4Q51 ist nur ein Teil des Verses erhalten. Auch dort steht „er kehrt nicht um“, *jaschuw* (יָשׁוּב), und nicht „er lügt nicht“.
 
 **30 Er sagt: „Ich habe gesündigt. Ehre mich jetzt doch vor den Ältesten meines Volkes und vor Israel! Kehr mit mir um, damit ich mich vor dem Ewigen, deinem Gott, niederwerfe.“**
 - *Was ist anders als beim ersten Mal?* Dasselbe Wort, *chatati* (חָטָאתִי), aber ohne „das Volk war schuld“. Diesmal gesteht er ganz (Daʿat Mikra, Olam ha-Tanach, Bazak).
@@ -311,13 +311,13 @@ Zwei Ausdrücke in diesem Vers sind schwer zu verstehen. Davon hängt ab, wie wi
   - Vornehm, wie ein verwöhnter Herr: So das Targum. *Eden* (עֵדֶן) bedeutet „Wonne“.
   - Freudig, weil er lieber sterben als so weiterleben will: So eine Erklärung Radaks (bei Daʿat Mikra).
   - Mit zierlichen Schritten: So Alter. Agag bildet sich ein, er werde zu einem wichtigen Gespräch geführt.
-  - Zitternd: So die Septuaginta.
+  - Zitternd (τρέμων): So die Septuaginta.
   - Aufrecht und stolz: Olam ha-Tanach erinnert an Sewach und Zalmunna, zwei gefangene Könige aus Midian. Sie forderten Gidon selbst auf, sie zu töten: „Wie der Mann, so seine Kraft“ (Ri 8,21).
 - *Was meint er mit dem Tod?* *Achen sar mar ha-mawet* (אָכֵן סָר מַר־הַמָּוֶת).
   - Er hofft: So Ralbag und Alter. Er sieht den frommen Mann, der so gütig wirkt, und denkt: Der tut mir nichts.
   - Er hat abgeschlossen: So Jeschaja von Trani (bei Daʿat Mikra). Der Tod schreckt mich nicht mehr, ich zähle mich schon zu den Toten.
   - Er weiß, dass es so weit ist: So Raschi und Radak, denen Olam ha-Tanach folgt. Dann heißt *sar* (סָר) nicht „gewichen“, sondern „herangekommen“.
-  - Er klagt: „Ach, Herr, wie bitter ist der Tod!“ So das Targum, ähnlich Septuaginta und Peschitta. Darauf passt Schmuels Antwort besonders gut (Bazak).
+  - Er klagt: „Ach, Herr, wie bitter ist der Tod!“ So das Targum, ähnlich Septuaginta (πικρὸς ὁ θάνατος) und Peschitta. Darauf passt Schmuels Antwort besonders gut (Bazak).
   - Er ist erleichtert, dass es nicht Schaul ist: So Leibtag. Vom Sieger zur Schau gestellt zu werden, wäre die größte Schande gewesen.
 
 **33 Schmuel sagt: „Wie dein Schwert Frauen kinderlos gemacht hat, so sei deine Mutter kinderlos unter den Frauen!“ Und Schmuel tötet Agag vor dem Ewigen in Gilgal.**
@@ -334,7 +334,7 @@ Jeder geht in seine Stadt. So beendet das Buch oft Geschichten, nach denen zwei 
 
 **35 Schmuel sieht Schaul nicht mehr bis zum Tag seines Todes. Denn Schmuel trauert um Schaul, und den Ewigen reut es, dass er Schaul zum König über Israel gemacht hat.**
 - *Haben sie sich wirklich nie wieder gesehen?* In 19,24 liegt Schaul vor Schmuel auf dem Boden, und in Kap. 28 begegnen sie sich in En-Dor.
-  - Schmuel hat ihn nicht mehr aufgesucht: So Daʿat Mikra. In Kap. 19 kommt Schaul zu ihm, um David zu fangen. Er hat dort seine Kleider abgelegt und steht nicht mehr als König vor ihm. In der Septuaginta zu 19,24 prophezeit er nicht einmal „vor Schmuel“, sondern nur „vor ihnen“, der ganzen Gruppe (mehr dort).
+  - Schmuel hat ihn nicht mehr aufgesucht: So Daʿat Mikra. In Kap. 19 kommt Schaul zu ihm, um David zu fangen. Er hat dort seine Kleider abgelegt und steht nicht mehr als König vor ihm. In der Septuaginta zu 19,24 prophezeit er nicht einmal „vor Schmuel“, sondern nur „vor ihnen“ (ἐνώπιον αὐτῶν), der ganzen Gruppe (mehr dort).
   - Der Satz ist bitter gemeint: So Leibtag. „Bis zum Tod“ klingt nach „nie mehr“. Aber nach Schmuels Tod sehen sie sich noch einmal, und dort kommt alles aus unserem Kapitel zurück: der Mantel, das zerrissene Königtum, Amalek (28,14–18).
 - *Warum geht Schmuel nicht mehr hin?* Aus Trauer, nicht aus Zorn (Daʿat Mikra). Ihn zu sehen, hätte den Schmerz noch größer gemacht. Schmuel betete wohl weiter für ihn, bis Gott fragte: „Wie lange trauerst du noch um Schaul?“, *ad matai atta mitabbel* (עַד־מָתַי אַתָּה מִתְאַבֵּל, 16,1).
 - *Trauert man um einen Lebenden?* *Hitabbel* (הִתְאַבֵּל) sagt man sonst von der Trauer um Tote. J. P. Fokkelman (bei Alter) bemerkt, dass im selben Satz auch das Wort „Tod“ steht, *moto* (מוֹתוֹ). Als König ist Schaul schon gestorben.

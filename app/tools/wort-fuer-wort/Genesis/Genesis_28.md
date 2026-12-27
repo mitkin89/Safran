@@ -171,14 +171,14 @@ Schlagworte: Seltene Wörter · Partizip · Raschi
 **Für Fortgeschrittene**
 
 - **„Auf ihr“ oder „bei ihm“?** (alaw, עָלָיו): „Leiter“ und „Jaakow“ sind beide männlich. HALOT versteht „vor jemandem stehen“, wie in 18,2. Schon in Bereschit Rabba 69,3 stehen beide Deutungen. **Davon hängt ab, ob der EWIGE oben auf der Leiter steht oder unten bei Jaakow.**
-- **Übersetzungen:** *Auf* der Leiter: Septuaginta, Wenham, NIV. *Bei* Jaakow: Hirsch („bei ihm“), Hamilton („neben ihm“), NJPS, ähnlich Buber-Rosenzweig und Alter („über ihm“). Wenham: In Vers 12 meint „ihr“ zweimal die Leiter, also auch hier. Hamilton: Gott „spricht“ zu Jaakow und ruft nicht vom Himmel. Und Jaakow sagt in Vers 16, der EWIGE sei „an *diesem* Ort“.
+- **Übersetzungen:** *Auf* der Leiter (ἐπ’ αὐτῆς): Septuaginta, Wenham, NIV. *Bei* Jaakow: Hirsch („bei ihm“), Hamilton („neben ihm“), NJPS, ähnlich Buber-Rosenzweig und Alter („über ihm“). Wenham: In Vers 12 meint „ihr“ zweimal die Leiter, also auch hier. Hamilton: Gott „spricht“ zu Jaakow und ruft nicht vom Himmel. Und Jaakow sagt in Vers 16, der EWIGE sei „an *diesem* Ort“.
 - **„Das Land, … dir gebe ich *es*“:** Das Land steht vorn und wird am Verb wieder aufgenommen (ettenenna, אֶתְּנֶנָּה; Joüon S. 552).
 - **„Auf dem du liegst“:** Wörtlich „welches du liegst auf ihm“ (Waltke S. 333, Merwe S. 304).
 
 **Für Profis**
 
 - **„Fürchte dich nicht“**
-  - *Lesarten:* Nach den Worten „der Gott Awrahams, deines Vaters, und der Gott Jizchaks“ hat die Septuaginta zusätzlich: „Fürchte dich nicht“. Im Hebräischen wäre das אל תירא. Im hebräischen Text und beim Samaritaner fehlt es.
+  - *Lesarten:* Nach den Worten „der Gott Awrahams, deines Vaters, und der Gott Jizchaks“ hat die Septuaginta zusätzlich: „Fürchte dich nicht“ (μὴ φοβοῦ). Im Hebräischen wäre das אל תירא. Im hebräischen Text und beim Samaritaner fehlt es.
   - *Wie kam es dazu?* In 26,24 stellt Gott sich Jizchak fast genauso vor, und dort folgt „fürchte dich nicht“. Die Worte sind wohl aus der einen Erscheinung in die andere gewandert.
   - *Urteil:* Offen. Wenham vermerkt den Zusatz, nimmt ihn aber nicht in seine Übersetzung auf.
 
@@ -264,7 +264,7 @@ Schlagworte: Doppeltes Objekt · Talmud
 
 **Für Fortgeschrittene**
 
-- **„Dagegen aber“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“. Es stellt den alten Namen gegen den neuen (Waltke S. 673, Merwe S. 386). Die Septuaginta erkannte das seltene Wort nicht und las mit „Lus“ zusammen einen einzigen Stadtnamen: „Ulamlus“.
+- **„Dagegen aber“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“. Es stellt den alten Namen gegen den neuen (Waltke S. 673, Merwe S. 386). Die Septuaginta erkannte das seltene Wort nicht und las mit „Lus“ zusammen einen einzigen Stadtnamen: „Ulamlus“ (Οὐλαμλούς).
 - **„Ort“ und „Stadt“:** Jaakow benennt den *Ort*. Lus heißt die *Stadt*. Ob beides genau dasselbe ist, sagt der Satz nicht. HALOT nimmt an: Lus lag nahe bei Bet-El, und der Name des Heiligtums ging später auf die Siedlung über.
 - **Derselbe Satz über eine andere Stadt:** Die Masora zählt *la-rischona* zweimal (Berlin, Ms. or. quart. 9). Die zweite Stelle ist Richter 18,29, über Dan: „Lajisch aber war früher der Name der Stadt“. Auch dort steht *we-ulam*.
 
@@ -299,7 +299,7 @@ Schlagworte: Bedingungssatz · Gleiche Wurzel
 **Für Profis**
 
 - **„Ich kehre zurück“ oder „du bringst mich zurück“?**
-  - *Lesarten:* Der hebräische Text hat „und *ich kehre* in Frieden *zurück*“ (ושבתי). Die Septuaginta hat „und er *bringt mich* in Frieden zurück“. Dahinter könnte eine Form wie והשיבני stehen.
+  - *Lesarten:* Der hebräische Text hat „und *ich kehre* in Frieden *zurück*“ (ושבתי). Die Septuaginta hat „und er *bringt mich* in Frieden zurück“ (ἀποστρέψῃ με μετὰ σωτηρίας). Dahinter könnte eine Form wie והשיבני stehen.
   - *Wie kam es dazu?* In Vers 15 sagt Gott: „Ich *bringe dich* zurück“. Jaakows Gelübde nimmt diese Zusage auf. Leicht konnte man auch das Verb angleichen. Dann handelt in allen Bedingungen Gott.
   - *Urteil:* Hamilton kennt die griechische Fassung und zählt nach ihr Gott fünfmal als Subjekt statt viermal. Er übersetzt aber wie Wenham den hebräischen Text.
 

@@ -27,7 +27,7 @@ Erst ein ausdrückliches Verbot hält das Volk zurück, beinahe gegen seinen Wil
   - Ungebremster Eifer hatte schon zum Kalb geführt. Deshalb gehört für Grumet auch der Spendenstopp zu den Grenzen, die Mosche diesem Bau setzt (zu 35,2).
 - *Warum legte Gott nicht von Anfang an eine Menge fest?* Beim Manna hatte am Ende jeder genau genug (16,18). Hier sollte das Volk zeigen können, wie großzügig es ist. Vielleicht nennen die Anweisungen deshalb für die Cherubim oder die silbernen Sockel kein Gewicht, wohl aber für den Leuchter (25,39; Propp).
 - *Was geschah mit dem Rest?* Die Tora sagt es nicht. Bechor Schor vermutet, er sei in den Schatz des Heiligtums gekommen; Propp hält das für einleuchtend.
-- *Eine andere Lesart:* „Und es blieb übrig“ (וְהוֹתֵר) steht am Ende von V. 7 als bloßer Infinitiv. Der Samaritanus und die Septuaginta lesen „und sie ließen übrig“ (Olam ha-Tanach).
+- *Eine andere Lesart:* „Und es blieb übrig“ (וְהוֹתֵר) steht am Ende von V. 7 als bloßer Infinitiv. Der Samaritanus und die Septuaginta lesen „und sie ließen übrig“ (καὶ προσκατέλιπον) (Olam ha-Tanach).
 - *Was lernt der Midrasch daraus?* Auf „keine Arbeit mehr“ folgt „das Volk hörte auf zu bringen“. Also gilt auch das Tragen von einem Bereich in den anderen als Arbeit und ist am Schabbat verboten (Daʿat Mikra).
 
 **8–13 Die Kundigen fertigen das innere Zelt: zehn bunte Bahnen mit Cherubim, verbunden durch Schleifen und goldene Haken.**

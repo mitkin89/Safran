@@ -69,7 +69,7 @@ Schlagworte: Passiv · et
 **Für Fortgeschrittene**
 
 - **„Wird *mit* mir lachen“ oder „*über* mich“?** (jizchak li, יִצְחַק־לִי): Das *le-* sagt nur, dass das Lachen Sara gilt. HALOT versteht „über jemanden lachen“. Der Anfang des Verses lässt eher an Mitfreude denken. **Davon hängt ab, ob Sara von Freude spricht oder von Spott.**
-- **Übersetzungen:** „*Über* mich“: Hirsch („lachet mein“), Buber-Rosenzweig, Alter, Hamilton. Hamilton versteht schon den Anfang so: Gott hat einen *Scherz* mit mir gemacht. „*Mit* mir“ oder „für mich“: NJPS, Wenham, Peschitta, wohl auch die Septuaginta, ähnlich Targum Onkelos und Raschi zur Stelle. Wenhams Grund: Alles ringsum ist voll Freude, Spott passt nicht hinein.
+- **Übersetzungen:** „*Über* mich“: Hirsch („lachet mein“), Buber-Rosenzweig, Alter, Hamilton. Hamilton versteht schon den Anfang so: Gott hat einen *Scherz* mit mir gemacht. „*Mit* mir“ oder „für mich“: NJPS, Wenham, Peschitta, wohl auch die Septuaginta (συγχαρεῖταί μοι), ähnlich Targum Onkelos und Raschi zur Stelle. Wenhams Grund: Alles ringsum ist voll Freude, Spott passt nicht hinein.
 - **„Er wird lachen“** klingt fast genau wie der Name ihres Sohnes. Nur ein Vokal ist anders: Der Name hat ein langes a, das Verb hier ein kurzes. Die Masora vermerkt die Form mit kurzem a als „einmalig“ (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Wortspiel · Namen · Übersetzungsfrage · Masora
@@ -117,7 +117,7 @@ Schlagworte: Plural · Seltene Wörter
 **Für Profis**
 
 - **Spielte er mit Jizchak?**
-  - *Lesarten:* Die Septuaginta ergänzt „mit Jizchak, ihrem Sohn“, ebenso die Vulgata. Im hebräischen Text, beim Samaritaner, bei Onkelos und in der Peschitta steht nur „lachend“ (מצחק).
+  - *Lesarten:* Die Septuaginta ergänzt „mit Jizchak, ihrem Sohn“ (μετὰ Ἰσαὰκ τοῦ υἱοῦ αὐτῆς), ebenso die Vulgata. Im hebräischen Text, beim Samaritaner, bei Onkelos und in der Peschitta steht nur „lachend“ (מצחק).
   - *Wie kam es dazu?* Der Satz ist auffallend kurz. Der Zusatz beantwortet die Frage, die jeder Leser stellt: mit wem?
   - *Urteil:* Hamilton hält die Ergänzung für unnötig. S. McEvenue, den er anführt, zieht den kürzeren Text vor, weil er schwieriger ist; der Zusatz zerstöre das feine Wortspiel. RSV und JB nehmen ihn dagegen auf. Nach Wenham ändert er wenig: Auch mit einer Ergänzung klingt das Verb sonst nach Tadel.
 
@@ -175,7 +175,7 @@ Schlagworte: Stil · Wortspiel
 **Für Profis**
 
 - **„Volk“ oder „großes Volk“?**
-  - *Lesarten:* Der hebräische Text hat nur „zu einem Volk“ (לגוי). „Groß“ (גדול) steht beim Samaritaner, in der Septuaginta, der Peschitta und der Vulgata.
+  - *Lesarten:* Der hebräische Text hat nur „zu einem Volk“ (לגוי). „Groß“ (μέγα, גדול) steht beim Samaritaner, in der Septuaginta, der Peschitta und der Vulgata.
   - *Wie kam es dazu?* In Vers 18 und in 17,20 heißt es von Jischmael „ein großes Volk“. Das Wort drang von dort hier ein.
   - *Urteil:* Wenham hält das für wahrscheinlich. Auch Hamilton denkt an eine künstliche Glättung, obwohl so viele Zeugen übereinstimmen. So bleibt ein feiner Unterschied: Hagar hört in Vers 18 mehr, als Awraham hier gehört hat.
 
@@ -226,7 +226,7 @@ Schlagworte: Übersetzungsfrage · Wortstellung
 **Für Profis**
 
 - **Wer weint, die Mutter oder das Kind?**
-  - *Lesarten:* Im hebräischen Text weint Hagar: „*sie* erhob ihre Stimme und weinte“ (ותשא את קלה ותבך). Ebenso haben es der Samaritaner, die Peschitta und die Vulgata. In der Septuaginta schreit und weint das *Kind*.
+  - *Lesarten:* Im hebräischen Text weint Hagar: „*sie* erhob ihre Stimme und weinte“ (ותשא את קלה ותבך). Ebenso haben es der Samaritaner, die Peschitta und die Vulgata. In der Septuaginta schreit und weint das *Kind* (τὸ παιδίον ἔκλαυσεν).
   - *Wie kam es dazu?* In Vers 17 hört Gott die Stimme des Jungen, von der vorher nichts gesagt war. Die griechische Fassung lässt beides zusammenpassen.
   - *Urteil:* Viele Ausleger folgen der Septuaginta. Wenham findet das schlecht begründet: Zu viele Zeugen stehen dagegen, und das Kind finge erst an zu weinen, als die Mutter sich setzt. Auch Hamilton will nichts ändern, die Formen seien eindeutig weiblich. Mathews räumt ein, dass die griechische Fassung gut zu Vers 17 passt. Die Verse 14 bis 16 blicken aber auf Hagar.
 
@@ -311,7 +311,7 @@ Schlagworte: Seltene Wörter
 **Für Profis**
 
 - **Ein dritter Mann kommt dazu**
-  - *Lesarten:* In der Septuaginta begleitet noch jemand den König: Ochosat, sein Freund oder Brautführer. In Vers 32 nennt sie ihn wieder. Im hebräischen Text und beim Samaritaner kommen nur Awimelech und Pichol. Origenes kennzeichnete den Namen als Zusatz (bei Field).
+  - *Lesarten:* In der Septuaginta begleitet noch jemand den König: Ochosat (Ὀχοζάθ), sein Freund oder Brautführer (νυμφαγωγός). In Vers 32 nennt sie ihn wieder. Im hebräischen Text und beim Samaritaner kommen nur Awimelech und Pichol. Origenes kennzeichnete den Namen als Zusatz (bei Field).
   - *Wie kam es dazu?* In 26,26 besucht Awimelech Jizchak, und dort sind es drei: der König, sein Freund Achusat und Pichol. Der Name wanderte aus der jüngeren Geschichte in die ältere.
   - *Urteil:* Wenham sieht eine Angleichung an 26,26.
 
@@ -449,7 +449,7 @@ Schlagworte: Kongruenz
 **Für Anfänger**
 
 - **„Tamariske“** (eschel, אֶשֶׁל): Ein Baum der trockenen Gegend. Das Wort steht sonst nur noch zweimal, beide Male bei Schaul (1 Samuel 22,6 und 31,13).
-- **Übersetzungen:** „Tamariske“: Buber-Rosenzweig, Alter, Wenham, NJPS, ebenso HALOT. Ein „Baum“: Targum Onkelos, Hirsch. Ein Stück „Ackerland“: wohl die Septuaginta, ähnlich die NEB. J. Barr (bei Mathews) vermutet, dass alte Übersetzer den „Baum“ mieden, weil *eschel* an die verbotene *Aschera* anklingt. Raschi zur Stelle nennt zwei Meinungen aus dem Talmud (Sota 10a): ein Obstgarten für Gäste oder ein Gasthaus.
+- **Übersetzungen:** „Tamariske“: Buber-Rosenzweig, Alter, Wenham, NJPS, ebenso HALOT. Ein „Baum“: Targum Onkelos, Hirsch. Ein Stück „Ackerland“ (ἄρουραν): wohl die Septuaginta, ähnlich die NEB. J. Barr (bei Mathews) vermutet, dass alte Übersetzer den „Baum“ mieden, weil *eschel* an die verbotene *Aschera* anklingt. Raschi zur Stelle nennt zwei Meinungen aus dem Talmud (Sota 10a): ein Obstgarten für Gäste oder ein Gasthaus.
 - **„Er pflanzte“** (wajita, וַיִּטַּע): Wer, sagt der hebräische Satz nicht. Gemeint ist Awraham (siehe unten).
 
 **Für Fortgeschrittene**
@@ -461,7 +461,7 @@ Schlagworte: Kongruenz
 **Für Profis**
 
 - **Warum fehlt der Name Awraham?**
-  - *Lesarten:* Der hebräische Text sagt nur „er pflanzte“ (ויטע). Den Namen „Awraham“ (אברהם) nennen der Samaritaner, die Septuaginta, die Peschitta, die Vulgata und das Targum Neofiti.
+  - *Lesarten:* Der hebräische Text sagt nur „er pflanzte“ (ויטע). Den Namen „Awraham“ (Ἀβραάμ, אברהם) nennen der Samaritaner, die Septuaginta, die Peschitta, die Vulgata und das Targum Neofiti.
   - *Wie kam es dazu?* Zuletzt war von Awimelech und Pichol die Rede. Ein ausdrücklicher Name verhindert, dass man den Falschen für den Pflanzer hält.
   - *Urteil:* Wenham führt den Namen als Einfügung. Mathews sieht im Fehlen eine Absicht: „Awraham“ und „Awimelech“ stehen in diesem Abschnitt je siebenmal, passend zur Sieben in Beer-Schewa. Ein achtes „Awraham“ hätte die Zahl zerstört.
 

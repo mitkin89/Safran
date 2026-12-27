@@ -27,7 +27,7 @@ Schlagworte: Lamed · Übersetzungsfrage
 - **Befehl und Folge:** Nach „Geh!“ schließen sich die Absichtsformen mit „und“ an. Sie sagen, was aus dem Gehen folgt (Joüon S. 353).
 - **„Und *sei* ein Segen!“** (wehje beracha, וֶהְיֵה בְּרָכָה): Der Form nach ein Befehl. Nach den Zusagen davor kann er deren Ergebnis nennen: „so dass du ein Segen wirst“ (Joüon S. 356). **Davon hängt ab, ob der Satz ein Auftrag oder ein Versprechen ist.**
 - **Übersetzungen:** Ein Befehl: Hirsch, Buber-Rosenzweig („Werde ein Segen“), Hamilton. Hamilton verbindet ihn mit „Geh!“: Nur wenn Awram geht, kann er ein Segen sein. Eine Zusage oder Folge, „du wirst ein Segen sein“: Alter, Wenham, die NIV, ebenso HALOT. „Du wirst *gesegnet* sein“: Targum Onkelos. „*Er*“, nämlich der Name, „wird ein Segen sein“: Speiser und die NEB. Dafür ändern sie die Vokale.
-- **Was heißt „ein Segen sein“?** HALOT versteht das Wort hier als Segensformel: Wer andere segnet, nennt dabei Awram. So schon Ramban, dem Luzzatto und Cassuto folgen. Cassuto verweist auf Secharja 8,13, wo „ein Fluch sein“ und „ein Segen sein“ einander gegenüberstehen. Septuaginta und Peschitta sagen einfach: „Du wirst *gesegnet* sein.“
+- **Was heißt „ein Segen sein“?** HALOT versteht das Wort hier als Segensformel: Wer andere segnet, nennt dabei Awram. So schon Ramban, dem Luzzatto und Cassuto folgen. Cassuto verweist auf Secharja 8,13, wo „ein Fluch sein“ und „ein Segen sein“ einander gegenüberstehen. Septuaginta und Peschitta sagen einfach: „Du wirst *gesegnet* sein.“ (ἔσῃ εὐλογητός)
 
 Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
@@ -42,14 +42,14 @@ Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
 - **Viele und einer:** „Die dich segnen“ steht in der Mehrzahl, „wer dir flucht“ (mekallelcha, מְקַלֶּלְךָ) in der Einzahl. Andere alte Zeugen haben beide Male die Mehrzahl (siehe unten).
 - **Zwei Wörter für „fluchen“:** Beim Menschen steht *killel*, von „leicht sein“, also auch „geringschätzen“. Bei Gott steht *arar* (אָאֹר), das Wort des Fluchs aus 3,14. Wenham übersetzt das erste deshalb nur mit „verachten“.
-- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta. HALOT versteht: Sie wünschen sich einen Segen, wie Awram ihn hat. Als Beleg dient 48,20: „Gott mache dich wie Efrajim und Menasche.“ Mit demselben Vers begründet es schon Raschi zur Stelle. Luzzatto fügt einen Grund aus der Grammatik hinzu: Der Nifal habe ursprünglich „sich segnen“ bedeutet. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
+- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta (ἐνευλογηθήσονται). HALOT versteht: Sie wünschen sich einen Segen, wie Awram ihn hat. Als Beleg dient 48,20: „Gott mache dich wie Efrajim und Menasche.“ Mit demselben Vers begründet es schon Raschi zur Stelle. Luzzatto fügt einen Grund aus der Grammatik hinzu: Der Nifal habe ursprünglich „sich segnen“ bedeutet. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
 - **Übersetzungen:** „Sich segnen“: Buber-Rosenzweig, die NJPS, die NEB. „Gesegnet werden“: Hirsch, Alter, Hamilton, die NIV. Hamilton fragt, wie jemand überhaupt sich *selbst* segnen könne. „Segen *finden*“: Wenham und die NAB. Wenham sieht den Nifal zwischen beidem. Für das reine Passiv nehme das Hebräische bei diesem Verb meist eine andere Form.
 - **„In dir“** (becha, בְךָ): *Be-* kann „mit“, „durch“ oder „in“ heißen. Targum Onkelos sagt „um deinetwillen“.
 
 **Für Profis**
 
 - **Einer, der verachtet, oder viele?**
-  - *Lesarten:* „*Wer* dich geringschätzt“ steht im hebräischen Text in der Einzahl (מקללך). „*Die* dich geringschätzen“ haben der Samaritaner (מקלליך), die Septuaginta, die Peschitta und einige hebräische Handschriften.
+  - *Lesarten:* „*Wer* dich geringschätzt“ steht im hebräischen Text in der Einzahl (מקללך). „*Die* dich geringschätzen“ haben der Samaritaner (מקלליך), die Septuaginta (τοὺς καταρωμένους σε), die Peschitta und einige hebräische Handschriften.
   - *Wie kam es dazu?* Der Unterschied ist ein einziges Jod. Ohne Vokalpunkte könnte man nach Wenham sogar die kurze Schreibung als Mehrzahl lesen. Die Mehrzahl passt außerdem genau zu „die dich segnen“ davor.
   - *Urteil:* Umstritten. Alter zieht die Mehrzahl vor, weil die beiden Satzhälften dann besser zusammenpassen. Wenham bleibt bei der Einzahl und findet darin einen Sinn: Nur wenige werden Awram verachten. Auch Mathews behält sie, hält den Wechsel aber nur für dichterischen Stil.
 
@@ -98,11 +98,11 @@ Schlagworte: Kollektiver Singular · Übersetzungsfrage
 **Für Profis**
 
 - **More, Mamre oder „hoch“?**
-  - *Lesarten:* „Der Baum *More*“ (מורה) hat der hebräische Text. „Die Eiche von *Mamre*“ sagen die Peschitta und der griechische Übersetzer Symmachus. „Die *hohe* Eiche“ sagt die Septuaginta.
+  - *Lesarten:* „Der Baum *More*“ (מורה) hat der hebräische Text. „Die Eiche von *Mamre*“ sagen die Peschitta und der griechische Übersetzer Symmachus (τῆς δρυὸς Μαμβρῆ). „Die *hohe* Eiche“ (τὴν δρῦν τὴν ὑψηλήν) sagt die Septuaginta.
   - *Wie kam es dazu?* „Mamre“ kommt wohl von den bekannten Bäumen in 13,18. Die Septuaginta leitete *More* wohl von „hoch sein“ (רום) ab.
   - *Urteil:* Wenham bleibt bei „More“. Er versteht den Namen als „Lehrer“, also als Ort, an dem man Auskunft von Gott suchte. Zugleich hört er darin schon das Wort „erscheinen“ aus Vers 7.
 - **Ein Zusatz aus dem nächsten Kapitel**
-  - *Lesarten:* Die Septuaginta sagt: Awram durchzog das Land „*der Länge nach*“. Im hebräischen Text steht das nicht.
+  - *Lesarten:* Die Septuaginta sagt: Awram durchzog das Land „*der Länge nach*“ (εἰς τὸ μῆκος αὐτῆς). Im hebräischen Text steht das nicht.
   - *Wie kam es dazu?* In 13,17 bekommt Awram den Auftrag, das Land in Länge und Breite zu durchziehen. Von dort stammen die Worte.
   - *Urteil:* Wenham hält sie für eine Nachahmung von 13,17.
 
@@ -304,7 +304,7 @@ Schlagworte: Wajjiqtol · Folge
 **Für Profis**
 
 - **War Lot in Ägypten dabei?**
-  - *Lesarten:* Der Samaritaner (ולוט עמו) und die Septuaginta fügen am Ende an: „und Lot mit ihm“. Im hebräischen Text fehlt das.
+  - *Lesarten:* Der Samaritaner (ולוט עמו) und die Septuaginta fügen am Ende an: „und Lot mit ihm“ (καὶ Λὼτ μετ’ αὐτοῦ). Im hebräischen Text fehlt das.
   - *Wie kam es dazu?* Der nächste Vers, 13,1, zählt fast dieselben Reisenden auf und nennt Lot am Schluss.
   - *Urteil:* Wenham erklärt den Zusatz als Angleichung an 13,1. An der Sache ändert er nichts, denn auch dort zieht Lot mit aus Ägypten hinauf.
 

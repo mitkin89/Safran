@@ -54,7 +54,7 @@ Schlagworte: Kalender
 **Für Fortgeschrittene**
 
 - **„Du sollst diesen Dienst dienen“** (we-awadta et ha-awoda, וְעָבַדְתָּ אֶת־הָעֲבֹדָה): Verb und Nomen haben eine Wurzel. In 1,14 war „Dienst“ (awoda) die Zwangsarbeit für Pharao. Jetzt ist es der Dienst für Gott. Darauf achten Cassuto, Alter und Sarna.
-- **Fünf Völker statt sieben:** Der samaritanische Text und die Septuaginta ergänzen Perisi und Girgaschi. Raschi zur Stelle braucht die Ergänzung nicht: Alle sieben heißen auch „Kenaani“.
+- **Fünf Völker statt sieben:** Der samaritanische Text und die Septuaginta ergänzen Perisi (Φερεζαίων) und Girgaschi (Γεργεσαίων). Raschi zur Stelle braucht die Ergänzung nicht: Alle sieben heißen auch „Kenaani“.
 
 Schlagworte: Wortwahl · Textvarianten
 
@@ -198,7 +198,7 @@ Schlagworte: Satzbau
 
 - **„Totafot“** (טוֹטָפֹת): Das Wort steht nur dreimal im Tanach: hier und in Deuteronomium 6,8 und 11,18. Es vertritt das „Andenken“ aus Vers 9. Raschi zur Stelle nennt zwei Erklärungen. Der Talmud zerlegt es in zwei fremde Wörter für „zwei“, das ergibt die vier Kammern der Tefillin. Menachem hört ein Verb für „reden“: Wer sie sieht, spricht vom Wunder.
 - **Herkunft von „totafot“** (טוֹטָפֹת): Unsicher. HALOT vermutet ein verdoppeltes *taf-taf* und vergleicht ein arabisches Wort für „Besatz, Saum“. Daneben stehen „tropfen“, also ein hängender Schmuck, und „rund sein“. Im späteren Hebräisch ist *totefet* ein Kopfschmuck der Frauen.
-- **Übersetzungen:** Stirnbinde oder Stirnband: Mendelssohn, Philippson, Goldschmidt. „Stirnschmuck“: Hirsch. „Denkband“: Zunz-Bibel. „Gebind“: Buber-Rosenzweig. „Tefillin“: Targum Onkelos. „Gedächtnis“, wie in Vers 9: Peschitta. Die Septuaginta sagt wohl „etwas Unbewegliches“.
+- **Übersetzungen:** Stirnbinde oder Stirnband: Mendelssohn, Philippson, Goldschmidt. „Stirnschmuck“: Hirsch. „Denkband“: Zunz-Bibel. „Gebind“: Buber-Rosenzweig. „Tefillin“: Targum Onkelos. „Gedächtnis“, wie in Vers 9: Peschitta. Die Septuaginta sagt wohl „etwas Unbewegliches“ (ἀσάλευτον).
 - **„Er führte *uns* heraus“** (hozi'anu, הוֹצִיאָנוּ): In Vers 9 hieß es „dich“. Hier spricht also noch der Vater zum Kind (Raschbam, Daʿat Mikra). Der samaritanische Text hat auch hier „dich“.
 
 Schlagworte: Tefillin · Seltenes Wort · Übersetzungsfrage
@@ -223,13 +223,13 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er ließ einen Umweg machen“** (wajassew, וַיַּסֵּב): Hifil von סבב, „herumgehen“. Das doppelte Samech gleicht aramäischen Formen, kommt bei diesem Verb aber häufig vor (Gesenius § 67y, Joüon S. 211).
-- **„Schilfmeer“** (jam suf, יַם־סוּף): *Suf* ist das Schilf aus 2,3, ein ägyptisches Lehnwort. „Rotes Meer“ stammt aus der Septuaginta.
+- **„Schilfmeer“** (jam suf, יַם־סוּף): *Suf* ist das Schilf aus 2,3, ein ägyptisches Lehnwort. „Rotes Meer“ (ἐρυθρὰ θάλασσα) stammt aus der Septuaginta.
 
 **Für Fortgeschrittene**
 
 - **„Weg der Wüste, Schilfmeer“** (derech ha-midbar jam suf, דֶּרֶךְ הַמִּדְבָּר יַם־סוּף): Das Meer steht ohne Verbindung da. Raschi zur Stelle ergänzt „zum“: Es ist das Ziel. Man kann es auch als nähere Bestimmung der Wüste verstehen. Dazu passt der samaritanische Text, in dem „Wüste“ keinen Artikel hat: „Wüste *des* Schilfmeers“.
 - **Übersetzungen:** *Zum* Schilfmeer: Targum Onkelos, Mendelssohn, Hirsch, Goldschmidt. Die Wüste *des* oder *am* Schilfmeer: Zunz-Bibel, Philippson, Buber-Rosenzweig.
-- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Ein passives Partizip, das der Zahl „fünf“ (chamesch) gleicht. Es steht viermal im Tanach. In Josua 1,14 und 4,12 sind es Krieger, die den anderen voranziehen. HALOT denkt an Abteilungen zu fünfzig, zum Kampf geordnet. Raschi und Raschbam verstehen „bewaffnet“. Radak leitet es vom Körperteil *chomesch* ab, der Stelle unter den Rippen, wo das Schwert hängt. Raschi nennt auch einen Midrasch: Nur *einer von fünf* zog aus. Ebenfalls von der Zahl her versteht die Septuaginta: „im fünften Geschlecht“. **Davon hängt ab, ob das Wort die Ausrüstung meint oder eine Zahl.** Die Stellen in Josua sprechen für die Ausrüstung. So auch alle sechs deutschen Übersetzungen und Targum Onkelos.
+- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Ein passives Partizip, das der Zahl „fünf“ (chamesch) gleicht. Es steht viermal im Tanach. In Josua 1,14 und 4,12 sind es Krieger, die den anderen voranziehen. HALOT denkt an Abteilungen zu fünfzig, zum Kampf geordnet. Raschi und Raschbam verstehen „bewaffnet“. Radak leitet es vom Körperteil *chomesch* ab, der Stelle unter den Rippen, wo das Schwert hängt. Raschi nennt auch einen Midrasch: Nur *einer von fünf* zog aus. Ebenfalls von der Zahl her versteht die Septuaginta: „im fünften Geschlecht“ (πέμπτη γενεά). **Davon hängt ab, ob das Wort die Ausrüstung meint oder eine Zahl.** Die Stellen in Josua sprechen für die Ausrüstung. So auch alle sechs deutschen Übersetzungen und Targum Onkelos.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage · Ortsnamen
 

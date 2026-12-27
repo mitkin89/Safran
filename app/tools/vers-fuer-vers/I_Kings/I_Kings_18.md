@@ -52,7 +52,7 @@ Im dritten Jahr der Dürre schickt Gott Elijahu zurück zu König Achaw. Unterwe
 - *Warum denkt er an die Pferde?* Sie zogen seine Streitwagen. Ohne sie war das Land wehrlos (McKenzie, Cogan). Achaw hatte eine große Wagentruppe (siehe zu 22,1). Daʿat Mikra erwägt noch einen düsteren Grund: Rinder und Schafe waren vielleicht längst aufgegessen.
   - Und die Menschen? Von ihnen redet er nicht. Daʿat Mikra macht auf ein Wort aufmerksam: Isewel „rottet“ die Propheten „aus“, *be-hachrit* (בְּהַכְרִית, V. 4), und Achaw unternimmt nichts. Damit das Vieh nicht „ausgerottet“ wird, *nachrit* (נַכְרִית), läuft er selbst durchs Land.
 - *Warum geht jeder allein?* *Lewaddo* (לְבַדּוֹ), „für sich allein“, steht zweimal da. Daʿat Mikra vermutet, Achaw wollte kein Aufsehen. Der Kommentar Keli Jakar (bei Daʿat Mikra) denkt an Demut: Auch der König verzichtet in der Not auf sein Gefolge. Oder es fehlte einfach das Futter für mehr Pferde. Alter sieht, wozu die Erzählung es braucht: Nur so kann Elijahu mit Owadjahu sprechen, ohne dass der König dabei ist. McKenzie hört auch ein Bild: Die beiden gehen schon längst verschiedene Wege.
-- *Was steht in der Septuaginta?* In dieser alten griechischen Übersetzung sagt Achaw: „Komm, *lass uns* durch das Land gehen.“ Das passt gut zu V. 6, wo ja beide gehen (Cogan, Olam ha-Tanach).
+- *Was steht in der Septuaginta?* In dieser alten griechischen Übersetzung sagt Achaw: „Komm, *lass uns* durch das Land gehen (διέλθωμεν).“ Das passt gut zu V. 6, wo ja beide gehen (Cogan, Olam ha-Tanach).
 
 **7–8 Owadjahu ist unterwegs, da kommt ihm Elijahu entgegen. Er erkennt ihn, wirft sich auf sein Gesicht und sagt: „Bist du es, mein Herr Elijahu?“ Er antwortet: „Ich bin es. Geh und sag deinem Herrn: Elijahu ist da!“**
 - *Warum fragt er, wenn er ihn erkennt?* Es ist ein Ausruf: Bist du es wirklich? (Cogan). Drei Jahre lang hat ihn keiner gesehen. Elijahu fiel auf, er trug ein Fellgewand und einen Ledergürtel (2 Kön 1,8; Daʿat Mikra).
@@ -156,7 +156,7 @@ Das ist die eigentliche Frage des Kapitels. Elijahu greift nicht zuerst die Baal
   - Sie konnten nicht mehr zurück: So McKenzie. Ganz Israel sah zu.
 - *Warum hüpfen sie?* *Wa-jefassechu* (וַיְפַסְּחוּ) ist dasselbe Wort wie in Elijahus Frage: „Wie lange *hinkt* ihr?“, *posechim* (פֹּסְחִים, V. 21). Gemeint ist ein Tanz um den Altar. Der Erzähler wählt das Wort mit Bedacht: So wie diese Tänzer sieht Israel aus, wenn es sich nicht entscheidet (Helfgot, Alex Israel, Daʿat Mikra).
   - Ein Regentanz? Das wurde vorgeschlagen. Cogan widerspricht, denn es ging um Feuer.
-- *„Den er gemacht hatte“:* So steht es wörtlich im Hebräischen, *ascher asa* (אֲשֶׁר עָשָׂה), ohne zu sagen, wer. Viele Handschriften und alte Übersetzungen haben „den *sie* gemacht hatten“ (Cogan, Olam ha-Tanach).
+- *„Den er gemacht hatte“:* So steht es wörtlich im Hebräischen, *ascher asa* (אֲשֶׁר עָשָׂה), ohne zu sagen, wer. Viele Handschriften und alte Übersetzungen haben „den *sie* gemacht hatten“ (οὗ ἐποίησαν) (Cogan, Olam ha-Tanach).
 
 **27 Um die Mittagszeit verspottet Elijahu sie: „Ruft lauter! Er ist doch ein Gott! Vielleicht ist er in Gedanken oder gerade beschäftigt oder auf Reisen. Vielleicht schläft er und wacht noch auf.“**
 Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
@@ -174,7 +174,7 @@ Der Satz klingt wie ein guter Rat. Genau das macht den Spott so scharf.
 - *„Sie geraten außer sich“:* *Wa-jitnabbeu* (וַיִּתְנַבְּאוּ) heißt wörtlich: Sie benahmen sich wie Propheten. Das Targum, die alte aramäische Übersetzung, sagt: Sie wurden wie wahnsinnig. In Byblos, einer Stadt an derselben Küste, geriet nach einem ägyptischen Reisebericht ein junger Mann beim Opfer in Verzückung und redete im Namen eines Gottes. Der Bericht spielt um 1100 v. und handelt von dem Ägypter Wenamun (Daʿat Mikra, Cogan).
 - *Das Schweigen wird größer:* Am Mittag hieß es: „keine Stimme, keiner antwortet“ (V. 26). Jetzt kommt ein drittes „kein“ dazu: „kein Hinhören“, *en kaschew* (אֵין קָשֶׁב). Sie rufen immer lauter, und es wird immer stiller (Alex Israel, Daʿat Mikra).
 - *Wann war das?* Die Zeit des Speiseopfers, *ha-mincha* (הַמִּנְחָה), war der späte Nachmittag. Dann wurde im Tempel in Jerusalem das tägliche Abendopfer dargebracht (Daʿat Mikra). Der Baal hatte fast den ganzen Tag. Für Elijahu bleibt nur wenig Zeit.
-- *Ein Satz mehr in der Septuaginta:* Dort sagt Elijahu zu den Baalspropheten: „Tretet jetzt beiseite, ich will mein Opfer bereiten.“ Und sie gehen. Ähnlich steht es in der Peschitta, der alten syrischen Übersetzung. Im hebräischen Text wendet sich Elijahu ohne ein weiteres Wort dem Volk zu.
+- *Ein Satz mehr in der Septuaginta:* Dort sagt Elijahu zu den Baalspropheten: „Tretet jetzt beiseite (μετάστητε), ich will mein Opfer bereiten.“ Und sie gehen. Ähnlich steht es in der Peschitta, der alten syrischen Übersetzung. Im hebräischen Text wendet sich Elijahu ohne ein weiteres Wort dem Volk zu.
 
 **30 Elijahu sagt zum ganzen Volk: „Kommt her zu mir!“ Und das ganze Volk kommt zu ihm. Er stellt den zerstörten Altar des Ewigen wieder her.**
 - *Wer geht auf wen zu?* Am Morgen war Elijahu an das Volk herangetreten, *wa-jiggasch* (וַיִּגַּשׁ, V. 21). Jetzt kommt das Volk zu ihm, *wa-jiggeschu* (וַיִּגְּשׁוּ). Und gleich tritt er vor Gott, wieder *wa-jiggasch* (V. 36; Alex Israel, Helfgot, McKenzie).
@@ -285,7 +285,7 @@ Der Tag, der mit einer Frage begann, endet mit dem Tod von Hunderten. Der Text e
 **45 Unterdessen wird der Himmel schwarz von Wolken und Wind, und ein großer Regen kommt. Achaw steigt auf den Wagen und fährt nach Jesreel.**
 - *„Unterdessen“:* *Ad ko we-ad ko* (עַד־כֹּה וְעַד־כֹּה) heißt wörtlich „bis hierher und bis dahin“. Es kann die kurze Zeit meinen, in der Achaw anspannen lässt (Cogan, Olam ha-Tanach).
 - *Wer regiert den Sturm?* Wind, schwarze Wolken und Regen, all das galt als das Werk des Baal. Jetzt weiß jeder auf dem Karmel, wer es schickt.
-- *Was macht Achaw?* Im hebräischen Text „steigt er auf“, *wa-jirkaw* (וַיִּרְכַּב). In der Septuaginta steht: „Achaw *weinte* und ging nach Jesreel.“ Nach dieser Fassung hat ihn der Tag erschüttert. McKenzie hält das für einen Lesefehler, denn „er stieg auf“ und „er weinte“ sehen im Hebräischen ähnlich aus. Der hebräische Text sagt über seine Gefühle nichts.
+- *Was macht Achaw?* Im hebräischen Text „steigt er auf“, *wa-jirkaw* (וַיִּרְכַּב). In der Septuaginta steht: „Achaw *weinte* (ἔκλαιεν) und ging nach Jesreel.“ Nach dieser Fassung hat ihn der Tag erschüttert. McKenzie hält das für einen Lesefehler, denn „er stieg auf“ und „er weinte“ sehen im Hebräischen ähnlich aus. Der hebräische Text sagt über seine Gefühle nichts.
 - *Warum nach Jesreel?* Dort hatte er neben der Hauptstadt einen zweiten Palast, in der fruchtbaren Ebene (21,1; Daʿat Mikra). Dort wartet auch Isewel.
 
 **46 Die Hand des Ewigen ist über Elijahu. Er gürtet sich und läuft vor Achaw her, bis man nach Jesreel kommt.**

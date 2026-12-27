@@ -59,7 +59,7 @@ König Achaw will Ramot-Gilead von den Aramäern zurückholen. Jehoschafat, der 
   - Alter lässt mehrere Möglichkeiten offen.
 - *Wen meinen sie mit „der Herr“?* Sie sagen *Adonai* (אֲדֹנָי), „mein Herr“, und nicht den Gottesnamen. Das macht misstrauisch. Erst später, als nachgefragt wurde, sagen sie „der Ewige“ (V. 12). Viele Handschriften und das Targum, die alte aramäische Übersetzung, lesen ihn schon hier.
   - Vielleicht nicht einmal Gott: So Ramban zu Dtn 18,20 (bei Daʿat Mikra). Auch *Baal* heißt „Herr“. Für ihn sind es Baalspropheten, und sie meinten ihren eigenen Gott.
-- *Eine Antwort mit Hintertür:* Sie nennen keinen Namen: „in die Hand *des Königs*“, *be-jad ha-melech* (בְּיַד הַמֶּלֶךְ). Welches Königs? McKenzie erinnert an ein griechisches Orakel. Es sagte dem reichen König Krösus, er werde ein großes Reich zerstören. Er zog in den Krieg und zerstörte sein eigenes.
+- *Eine Antwort mit Hintertür:* Sie nennen keinen Namen: „in die Hand *des Königs*“, *be-jad ha-melech* (בְּיַד הַמֶּלֶךְ). Welches Königs? McKenzie erinnert an ein griechisches Orakel. Es sagte dem reichen König Krösus, er werde ein großes Reich (μεγάλην ἀρχήν) zerstören. Er zog in den Krieg und zerstörte sein eigenes.
 
 **7–8 Jehoschafat sagt: „Ist hier nicht noch ein Prophet des Ewigen, den wir fragen können?“ Der König Israels sagt zu Jehoschafat: „Einen gibt es noch, durch den man den Ewigen fragen kann. Aber ich hasse ihn, denn er weissagt mir nie etwas Gutes, nur Böses: Michajehu, der Sohn Jimlas.“ Jehoschafat sagt: „So soll der König nicht reden!“**
 - *Vierhundert sagen Ja. Warum reicht das nicht?*
@@ -73,7 +73,7 @@ König Achaw will Ramot-Gilead von den Aramäern zurückholen. Jehoschafat, der 
 
 **9–10 Der König Israels ruft einen Beamten und sagt: „Hol schnell Michajehu, den Sohn Jimlas!“ Der König Israels und Jehoschafat, der König von Jehuda, sitzen jeder auf seinem Thron, in festlichen Gewändern, auf der Tenne am Eingang des Tores von Schomron. Alle Propheten weissagen vor ihnen.**
 - *Zwei Könige auf einer Tenne?* *Goren* (גֹּרֶן), „Tenne“, ist der flache Platz, auf dem man Getreide drischt. In der engen Stadt gab es keinen Raum für so viele Menschen. Außerhalb der Erntezeit war hier Platz für Versammlungen. Auch in einer Dichtung aus Ugarit sitzt ein Held am Tor bei der Tenne und spricht Recht (Cogan). Die Rabbinen erinnert der Halbkreis der Tenne an die Sitzordnung ihres höchsten Gerichts (Chullin 5a; bei Daʿat Mikra).
-- *Wozu die Prachtgewänder?* Alter sieht darin eine Vorbereitung. Jetzt sitzt Achaw im Königsgewand da. In der Schlacht wird er es ablegen. Die Septuaginta, die alte griechische Übersetzung, sagt sogar „in Waffen“ und lässt die Tenne weg. Auch Josef Kara (bei Daʿat Mikra) denkt an Kriegskleidung.
+- *Wozu die Prachtgewänder?* Alter sieht darin eine Vorbereitung. Jetzt sitzt Achaw im Königsgewand da. In der Schlacht wird er es ablegen. Die Septuaginta, die alte griechische Übersetzung, sagt sogar „in Waffen“ (ἔνοπλοι) und lässt die Tenne weg. Auch Josef Kara (bei Daʿat Mikra) denkt an Kriegskleidung.
 - *„Sie weissagten“:* *Mitnabbeim* (מִתְנַבְּאִים). Die Form kann bedeuten, dass sie in Erregung geraten, rufen und tanzen, wie die Gruppe, der Schaul begegnete (1 Sam 10,5; Daʿat Mikra, Olam ha-Tanach).
 
 **11–12 Zidkija, der Sohn Kenaanas, hat sich eiserne Hörner gemacht und sagt: „So spricht der Ewige: Damit stößt du Aram nieder, bis nichts mehr von ihnen übrig ist!“ Und alle Propheten weissagen ebenso: „Zieh hinauf nach Ramot-Gilead, du wirst Erfolg haben! Der Ewige gibt es in die Hand des Königs.“**
@@ -158,11 +158,11 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
   - Es war falsch: So der Prophet Jehu ben Chanani in der Chronik (2 Chr 19,2). Mehr dazu zu V. 45.
 
 **30 Der König Israels sagt zu Jehoschafat: „Ich will mich verkleiden und so in den Kampf gehen. Du aber zieh deine Gewänder an!“ Der König Israels verkleidet sich und geht in den Kampf.**
-- *Wer verkleidet sich?* Achaw. Im Hebräischen steht zwar nur *hitchappes* (הִתְחַפֵּשׂ), was auch „verkleide dich!“ heißen könnte. Gemeint ist aber „ich verkleide mich“. So sagen es die Septuaginta und das Targum, und so geht der Vers weiter.
+- *Wer verkleidet sich?* Achaw. Im Hebräischen steht zwar nur *hitchappes* (הִתְחַפֵּשׂ), was auch „verkleide dich!“ heißen könnte. Gemeint ist aber „ich verkleide mich“ (συγκαλύψομαι). So sagen es die Septuaginta und das Targum, und so geht der Vers weiter.
 - *Glaubt er dem Propheten oder nicht?* Beides ein bisschen. Er glaubt genug, um sich zu verstecken, und zu wenig, um umzukehren (Leibtag, ähnlich Helfgot, McKenzie). Hinkt er immer noch auf beiden Seiten (18,21)?
   - Vergleich mit Schaul: Auch er verkleidete sich, *wa-jitchappes* (וַיִּתְחַפֵּשׂ, 1 Sam 28,8). Auch er hörte, dass er sterben wird. Daʿat Mikra sieht den Unterschied: Schaul zog offen in die Schlacht, um sein Volk zu verteidigen. Achaw versucht, dem Urteil auszuweichen.
 - *Und Jehoschafat?* Er ist nun der einzige, der wie ein König aussieht.
-  - Eine gemeine Idee: Will Achaw ihn als Zielscheibe benutzen? In der Septuaginta sagt er sogar: „Zieh *mein* Gewand an!“ So erzählt es auch Josephus. Cogan fragt, ob Jehoschafat sich darauf eingelassen hätte.
+  - Eine gemeine Idee: Will Achaw ihn als Zielscheibe benutzen? In der Septuaginta sagt er sogar: „Zieh *mein* Gewand (τὸν ἱματισμόν μου) an!“ So erzählt es auch Josephus. Cogan fragt, ob Jehoschafat sich darauf eingelassen hätte.
   - Kein böser Plan: So Ralbag. Unheil war nur Achaw angesagt. Jehoschafat hatte nichts zu fürchten. Olam ha-Tanach meint: Einer musste als König sichtbar sein, damit die Soldaten nicht den Mut verlieren.
 
 **31–33 Der König von Aram hatte seinen zweiunddreißig Wagenführern befohlen: „Kämpft gegen niemanden, weder klein noch groß, nur gegen den König Israels!“ Als die Wagenführer Jehoschafat sehen, sagen sie: „Das ist bestimmt der König Israels!“ Sie wenden sich gegen ihn, um zu kämpfen. Da schreit Jehoschafat. Als die Wagenführer erkennen, dass er nicht der König Israels ist, lassen sie von ihm ab.**
@@ -194,7 +194,7 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
 - *Wer hat gewonnen?* Der Text sagt es nicht. Daʿat Mikra hält den Ausgang für unentschieden. McKenzie glaubt an einen Sieg Israels. Cogan sieht das Ziel verfehlt: Ramot-Gilead ist nicht zurückgeholt.
 - *Was für ein Ruf ist das?* *Rinna* (hier הָרִנָּה) kann ein lauter Ruf sein, oft ist es ein Jubel. Der Talmud liest es so: „Gehen Böse zugrunde, ist Jubel“ (Spr 11,10; Sanhedrin 39b). An anderer Stelle erzählt er dagegen von großer Trauer um ihn (Bava Kamma 17a; Moed Katan 28b).
 - *„Er kam nach Schomron“:* *Wa-jawo* (וַיָּבוֹא). Der König hatte gesagt: „bis ich in Frieden heimkomme.“ Er kam. Aber nicht in Frieden (Daʿat Mikra).
-- *Die Septuaginta* nimmt den Tod in den Ruf hinein: „Jeder in seine Stadt, … *denn der König ist tot*!“
+- *Die Septuaginta* nimmt den Tod in den Ruf hinein: „Jeder in seine Stadt, … *denn der König ist tot* (ὅτι τέθνηκεν ὁ βασιλεύς)!“
 
 **38 Man spült den Wagen am Teich von Schomron ab. Die Hunde lecken sein Blut, und die Dirnen baden dort, nach dem Wort, das der Ewige gesprochen hat.**
 - *Welches Wort?* Elijahu hatte es Achaw in Nawots Weinberg gesagt (21,19). Allerdings hieß es dort: an dem Ort, wo Nawots Blut geleckt wurde. Das war bei Jesreel und nicht in Schomron.
@@ -208,7 +208,7 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
   - Bilder am Wagen: So Rava im Talmud. Isewel habe Bilder solcher Frauen an seinem Wagen anbringen lassen, und die wurden nun abgespült (Sanhedrin 39b).
   - Ein Bild für die Untreue: So McKenzie. „Dirne“ nennt die Bibel auch ein Volk, das anderen Göttern nachläuft.
   - Ein Wink auf Isewel: So vermutet Daʿat Mikra. Jehu wird von ihren „Hurereien“ reden (2 Kön 9,22), und sie hatte Achaw verleitet (21,25).
-  - Die Septuaginta fügt Schweine hinzu, die neben den Hunden lecken.
+  - Die Septuaginta fügt Schweine (αἱ ὕες) hinzu, die neben den Hunden lecken.
 
 **39–40 Was sonst noch von Achaw zu sagen ist, alles, was er tat, das Elfenbeinhaus, das er baute, und alle Städte, die er baute, das steht im Buch der Geschichte der Könige Israels. Achaw legt sich zu seinen Vätern, und Achasja, sein Sohn, wird König an seiner Stelle.**
 - *Ein Haus aus Elfenbein?* *Bet ha-schen* (hier וּבֵית הַשֵּׁן), „Haus des Zahns“. Aus Elfenbein kann man kein Haus bauen. Wände und Möbel waren mit geschnitzten Täfelchen geschmückt. In Schomron fand man über fünfhundert Stücke im phönizischen Stil, mit Sphingen, Palmen und ägyptischen Göttern. Ob alle aus Achaws Zeit stammen, ist umstritten (Olam ha-Tanach, Cogan).

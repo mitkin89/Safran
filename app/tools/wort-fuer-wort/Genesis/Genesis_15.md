@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Fürchte dich nicht“** (al tira, אַל־תִּירָא): Zum ersten Mal in der Tora. *Al* verneint einen Wunsch oder Befehl (siehe Karte „Jussiv: „es werde““).
-- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an. Septuaginta und Peschitta übersetzen hier ein Verb: „ich beschirme dich“, „ich helfe dir“.
+- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an. Septuaginta und Peschitta übersetzen hier ein Verb: „ich beschirme dich“ (ὑπερασπίζω σου), „ich helfe dir“.
 - **„Im Gesicht“** (ba-machase, בַּמַּחֲזֶה): „Vision“, von „schauen“ (chasa). Das Wort steht nur viermal im Tanach, zweimal davon bei Bilam (Numeri 24,4 und 24,16).
 
 **Für Fortgeschrittene**
@@ -40,7 +40,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Ist „das ist Damaskus“ ein Zusatz?**
-  - *Lesarten:* Der hebräische Text hat *meschek* und *Dammesek* (משק, דמשק). Nach Wenham setzen auch die alten Übersetzungen diesen Text voraus, aber sie raten. Die Septuaginta macht aus *Meschek* eine Mutter: „der Sohn der Masek, meiner Haussklavin“. Aquila hört „zu trinken geben“. Theodotion denkt an den, der über das Haus gesetzt ist.
+  - *Lesarten:* Der hebräische Text hat *meschek* und *Dammesek* (משק, דמשק). Nach Wenham setzen auch die alten Übersetzungen diesen Text voraus, aber sie raten. Die Septuaginta macht aus *Meschek* eine Mutter: „der Sohn der Masek, meiner Haussklavin“ (υἱὸς Μασὲκ τῆς οἰκογενοῦς μου). Aquila hört „zu trinken geben“ (ποτίζοντος). Theodotion denkt an den, der über das Haus gesetzt ist (τοῦ ἐπὶ τῆς οἰκίας μου).
   - *Wie kam es dazu?* Wenham vermutet eine Randbemerkung zu Eliesers Herkunft, die in den Text geriet. Solche Erklärungen findet er auch in 14,2.7.8. Alter erwägt etwas anderes: Ein Schreiber könnte die letzten drei Buchstaben von *Dammesek* versehentlich doppelt geschrieben haben. So wäre *meschek* entstanden.
   - *Urteil:* Wenham und Hamilton halten „das ist Damaskus“ für eine Erklärung von späterer Hand. Bei Wenham erklärt sie den Namen Elieser, bei Hamilton das Wort *Meschek*. Alter lässt offen, ob nicht doch ein gewolltes Wortspiel vorliegt. Einen Zeugen ohne diese Wörter nennt keiner von ihnen.
 
@@ -95,7 +95,7 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel · Textvarianten
 - **Nicht die gewohnte Erzählform:** Zu erwarten wäre *wajaamen*. Es steht aber *we-* mit Perfekt (Joüon S. 376). Manche hören darin eine bleibende Haltung: „Er vertraute die ganze Zeit.“
 - **„Er rechnete *es* ihm an“** (wajachscheweha, וַיַּחְשְׁבֶהָ): Das weibliche „sie“ meint keine Person, sondern die Sache, das Vertrauen (Waltke S. 305).
 - **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. Sarna vergleicht für das Erste Psalm 106,31 über Pinchas. Daʿat Mikra verweist für das Zweite auf Nechemja 9,8, wo *Gott* „gerecht“ heißt. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
-- **Übersetzungen:** *Gott* rechnet an: Hirsch, Alter, die NJPS. Offen, nur „er“: Buber-Rosenzweig, Hamilton. Passiv, „es *wurde* ihm angerechnet“: Septuaginta, Peschitta, Wenham. Das Passiv umgeht wohl die Frage, wer anrechnet.
+- **Übersetzungen:** *Gott* rechnet an: Hirsch, Alter, die NJPS. Offen, nur „er“: Buber-Rosenzweig, Hamilton. Passiv, „es *wurde* ihm angerechnet“ (ἐλογίσθη αὐτῷ): Septuaginta, Peschitta, Wenham. Das Passiv umgeht wohl die Frage, wer anrechnet.
 - **Übersetzungen zu „Gerechtigkeit“** (zedaka, צְדָקָה): „Gerechtigkeit“: Wenham, Hamilton, die NIV. „Pflichtgerechtigkeit“: Hirsch. „Bewährung“: Buber-Rosenzweig. „Verdienst“: Targum Onkelos, Alter, die NJPS.
 
 Schlagworte: Übersetzungsfrage · Perfekt mit Waw
@@ -111,7 +111,7 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
 - **„Ich bin der EWIGE, der *ich* dich herausgeführt habe“:** Das Hebräische behält im Nebensatz die erste Person bei (Gesenius § 138d, Joüon S. 563).
 - **Wie am Sinai:** Fast so beginnen die Zehn Gebote (Exodus 20,2). Dort steht „Land Mizrajim“ statt „Ur Kasdim“.
-- **Ur, eine Stadt?** Die Septuaginta sagt „aus dem *Land* der Chaldäer“, ohne den Namen Ur, wie schon in 11,28.
+- **Ur, eine Stadt?** Die Septuaginta sagt „aus dem *Land* der Chaldäer“ (ἐκ χώρας Χαλδαίων), ohne den Namen Ur, wie schon in 11,28.
 
 ## Genesis 15,8
 
@@ -135,7 +135,7 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 **Für Fortgeschrittene**
 
 - **„Dreijährig“** (meschulleschet, מְשֻׁלֶּשֶׁת): Pual-Partizip von „drei“, wörtlich „verdreifacht“. Gewöhnlich versteht man „drei Jahre alt“ (Waltke S. 422). HALOT stützt das mit einem akkadischen Wort für dreijährige Tiere. An anderen Stellen heißt es „dreifach“, zum Beispiel vom Faden in Kohelet 4,12. Raschi zur Stelle versteht deshalb: *drei* Kälber. **Davon hängt ab, ob Awram drei große Tiere holt oder neun.**
-- **Übersetzungen:** „Dreijährig“: Alter, Wenham, Hamilton, die NJPS, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“). So auch Luzzatto: Das drittgeborene Junge galt als das beste.
+- **Übersetzungen:** „Dreijährig“ (τριετίζουσαν): Alter, Wenham, Hamilton, die NJPS, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“). So auch Luzzatto: Das drittgeborene Junge galt als das beste.
 - **Awram bekommt keine Erklärung:** Gott nennt nur die Tiere. Awram weiß in Vers 10 schon, was zu tun ist.
 
 ## Genesis 15,10
@@ -170,14 +170,14 @@ Schlagworte: Piel und Kal · Seltene Wörter · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er verscheuchte sie“** (wajaschew, וַיַּשֵּׁב): Von נשׁב, „wehen, blasen“: Er blies sie gleichsam fort. Es sieht aus wie „er brachte zurück“ (וַיָּשֶׁב) in 14,16. Der Punkt im Schin zeigt, dass davor ein Nun ausgefallen ist. Auf ihn achtet auch die Masora: „einmalig, mit Dagesch“ (Vatikan, hebr. Hs. 14).
-- **Drei Wurzeln in denselben Buchstaben** (וישב): „Wegblasen“ (נשׁב) wie in Psalm 147,18: so Raschi zur Stelle und HALOT. „Zurückkehren lassen“ (שׁוב): so Targum Onkelos. „Sitzen“ (ישׁב): so die Septuaginta, „er *setzte sich* zu ihnen“. **Davon hängt ab, ob Awram die Vögel vertreibt oder bei den Stücken sitzt.**
+- **Drei Wurzeln in denselben Buchstaben** (וישב): „Wegblasen“ (נשׁב) wie in Psalm 147,18: so Raschi zur Stelle und HALOT. „Zurückkehren lassen“ (שׁוב): so Targum Onkelos. „Sitzen“ (ישׁב): so die Septuaginta, „er *setzte sich* zu ihnen“ (συνεκάθισεν αὐτοῖς). **Davon hängt ab, ob Awram die Vögel vertreibt oder bei den Stücken sitzt.**
 - **Übersetzungen:** „Verscheuchen, vertreiben“: Hirsch, Alter, Wenham, Hamilton, die NJPS. Buber-Rosenzweig hören das „Umkehren“ mit: „von dannen kehren“.
 - **„Leichen“** (pegarim, פְּגָרִים): Sonst steht das Wort fast immer für tote Menschen. Für Tiere allein nennt HALOT nur diese Stelle.
 
 **Für Profis**
 
 - **Saß Awram bei den toten Tieren?**
-  - *Lesarten:* Alle Zeugen gehen von denselben Buchstaben aus (וישב אתם). Der hebräische Text liest „er scheuchte sie fort“, ebenso Aquila. Die Septuaginta liest „er setzte sich zu ihnen“ (siehe oben). Außerdem hat sie für „die Leichen“ zwei Ausdrücke nebeneinander: „die Leiber, ihre Hälften“.
+  - *Lesarten:* Alle Zeugen gehen von denselben Buchstaben aus (וישב אתם). Der hebräische Text liest „er scheuchte sie fort“, ebenso Aquila (ἀπεσόβησεν). Die Septuaginta liest „er setzte sich zu ihnen“ (συνεκάθισεν αὐτοῖς) (siehe oben). Außerdem hat sie für „die Leichen“ zwei Ausdrücke nebeneinander: „die Leiber, ihre Hälften“ (τὰ σώματα, τὰ διχοτομήματα αὐτῶν).
   - *Wie kam es dazu?* Ohne Vokale sind zwei Wörter doppeldeutig. Das zweite kann *otam*, „sie“, oder *ittam*, „mit ihnen“, heißen. Bei den „Hälften“ wirkt wohl Vers 10 nach.
   - *Urteil:* Hamilton nennt die griechische Fassung einen Lesefehler, der kaum Sinn ergibt. Auch Wenham bleibt beim Verscheuchen.
 
@@ -188,7 +188,7 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Tiefschlaf“** (tardema, תַרְדֵּמָה): Wie bei Adam in 2,21.
-- **Übersetzungen:** Ein tiefer *Schlaf*: Alter, Wenham, Hamilton, die NJPS. Eine *Betäubung*: Hirsch, Buber-Rosenzweig. Eine *Entrückung*: Septuaginta.
+- **Übersetzungen:** Ein tiefer *Schlaf*: Alter, Wenham, Hamilton, die NJPS. Eine *Betäubung*: Hirsch, Buber-Rosenzweig. Eine *Entrückung* (ἔκστασις): Septuaginta.
 - **„Als die Sonne untergehen wollte“** (lawo, לָבוֹא): „Kommen“ heißt bei der Sonne „untergehen“.
 
 **Für Fortgeschrittene**
@@ -211,7 +211,7 @@ Schlagworte: Infinitiv · Partizip
 
 - **„In einem Land, nicht ihnen“** (lo lahem, לֹא לָהֶם): Ein Nebensatz ohne „das“ und ohne Verb (Gesenius § 155e). „Same“ ist Einzahl, „ihnen“ Mehrzahl, denn viele sind gemeint (Joüon S. 515, Waltke S. 303).
 - **Wechsel der Handelnden:** „Sie werden ihnen dienen, und *die* werden sie bedrücken.“ Das Hebräische zeigt den Wechsel nicht an. „Bedrücken“ (וְעִנּוּ) sagt später Exodus 1,11 von Mizrajim und schon 16,6 von Saraj.
-- **Übersetzungen:** „Sie werden ihnen *dienen*“: Hirsch, Wenham. „Man wird sie *knechten*“: Buber-Rosenzweig, Alter, Hamilton, die NJPS. So schon Targum Onkelos, Septuaginta und Peschitta. Dann handelt in beiden Sätzen das fremde Volk, und der Wechsel fällt weg.
+- **Übersetzungen:** „Sie werden ihnen *dienen*“: Hirsch, Wenham. „Man wird sie *knechten*“: Buber-Rosenzweig, Alter, Hamilton, die NJPS. So schon Targum Onkelos, Septuaginta (δουλώσουσιν αὐτούς) und Peschitta. Dann handelt in beiden Sätzen das fremde Volk, und der Wechsel fällt weg.
 - **Wozu gehören die 400 Jahre?** Der stärkste Trenner im Vers steht nach „bedrücken“. Die Zahl gilt so der ganzen Zeit der Fremde, nicht nur der Bedrückung. Raschi zur Stelle zählt deshalb ab der Geburt Jizchaks. Exodus 12,40 nennt 430 Jahre.
 
 Schlagworte: Zahlen · Kollektiver Singular
@@ -265,7 +265,7 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Die Septuaginta hat „Flamme“. Sie las wohl להט statt עלטה. Das Nomen ist weiblich, „war“ (haja, הָיָה) männlich. So etwas kommt bei „sein“ öfter vor (Joüon S. 520).
+- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Die Septuaginta hat „Flamme“ (φλόξ). Sie las wohl להט statt עלטה. Das Nomen ist weiblich, „war“ (haja, הָיָה) männlich. So etwas kommt bei „sein“ öfter vor (Joüon S. 520).
 - **„Der hindurchging“** (awar, עָבַר): Einzahl, obwohl Ofen und Fackel genannt sind. Beide erscheinen als eine Gestalt.
 - **Zwischen den Stücken:** In Jeremia 34,18 gehen die Menschen hindurch, die den Bund schließen. Hier geht Awram nicht. Nur das Feuer zieht hindurch. „Stücke“ heißt hier *geserim* (גְּזָרִים). Das Wort steht nur noch in Psalm 136,13, dort für die Teile des Schilfmeers.
 
@@ -280,7 +280,7 @@ Schlagworte: Bund · Kongruenz
 **Für Fortgeschrittene**
 
 - **„Ich gebe“** (natatti, נָתַתִּי): Der Form nach „ich habe gegeben“. Durch das Aussprechen ist es geschehen, auch wenn die Nachkommen erst viel später einziehen (Joüon S. 335). In 12,7 hieß es noch „ich *werde* geben“.
-- **Übersetzungen:** „Ich *habe* gegeben“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Ich *gebe*“: Hamilton, die NIV, die NJPS. „Ich *werde* geben“: Septuaginta, Peschitta. Raschi zur Stelle: Was Gott sagt, ist so gut wie getan. Ähnlich Wenham: Die Gabe liegt in der Zukunft, ist aber verbürgt.
+- **Übersetzungen:** „Ich *habe* gegeben“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Ich *gebe*“: Hamilton, die NIV, die NJPS. „Ich *werde* geben“ (δώσω): Septuaginta, Peschitta. Raschi zur Stelle: Was Gott sagt, ist so gut wie getan. Ähnlich Wenham: Die Gabe liegt in der Zukunft, ist aber verbürgt.
 - **„Strom Mizrajims“** (nehar mizrajim, נְהַר מִצְרַיִם): Diese Verbindung steht nur hier. Auch die Masora merkt das an (Vatikan, hebr. Hs. 14). Gemeint ist der Nil oder das Grenzbachtal, das sonst *nachal* heißt. HALOT denkt eher an den Nil. Targum Onkelos übersetzt „Bach“. Manche wollen auch im Hebräischen *nachal* lesen. Dafür gibt es nach Wenham keine Handschrift. **Davon hängt ab, wie weit das Land nach Südwesten reicht.**
 
 Schlagworte: Bund · Perfekt · Übersetzungsfrage
@@ -312,7 +312,7 @@ Schlagworte: Bund · Perfekt · Übersetzungsfrage
 **Für Profis**
 
 - **Fehlen die Chiwiter?**
-  - *Lesarten:* Der hebräische Text zählt zehn Völker, ohne die Chiwiter. Der Samaritaner fügt sie vor den Jewusitern ein (ואת החוי). Auch die Septuaginta nennt sie.
+  - *Lesarten:* Der hebräische Text zählt zehn Völker, ohne die Chiwiter. Der Samaritaner fügt sie vor den Jewusitern ein (ואת החוי). Auch die Septuaginta nennt sie (τοὺς Εὐαίους).
   - *Wie kam es dazu?* Die Chiwiter stehen sonst regelmäßig in solchen Listen, etwa in Exodus 3,8. Wer diese Listen im Ohr hatte, ergänzte leicht den fehlenden Namen.
   - *Urteil:* Wenham hält das für eine Ergänzung. Nach B. Waltke füllt der Samaritaner Listen gern aus ähnlichen Stellen auf.
 

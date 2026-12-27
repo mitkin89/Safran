@@ -70,7 +70,7 @@ So hart redet im ganzen Buch kaum jemand mit David.
   - Beide haben recht: So Leibtag zum ganzen Streit um Awschalom. Der Vater darf seinen Sohn beweinen, und der Feldherr muss an die Männer denken. Das Buch erzählt es, ohne einen von beiden zu verurteilen.
   - Joaw spricht auch für sich: So Alter. Wenn Awschaloms Tod ein Glück war, dann hat der recht gehandelt, der den Befehl missachtete, also er selbst.
 - *„Du hast gezeigt“:* *Higgadta* (הִגַּדְתָּ) heißt eigentlich „du hast gesagt“. David hat aber nichts dergleichen gesagt. Man kann auch durch sein Verhalten etwas mitteilen (Radak). So „erzählt“ der Himmel, *maggid* (מַגִּיד), von Gottes Werk, ganz ohne Worte (Ps 19,2; Bazak).
-- *Eine Besonderheit in der Schreibung:* „Wenn“ heißt hier *lu* (לוּ). Geschrieben steht aber *lo* (לא), „nicht“. Gelesen wird seit alters „wenn“ (Daʿat Mikra). Auch die Septuaginta hat „wenn“. In der Schmuelrolle 4Q51 aus Qumran steht *lu* (לו).
+- *Eine Besonderheit in der Schreibung:* „Wenn“ heißt hier *lu* (לוּ). Geschrieben steht aber *lo* (לא), „nicht“. Gelesen wird seit alters „wenn“ (Daʿat Mikra). Auch die Septuaginta hat „wenn“ (εἰ). In der Schmuelrolle 4Q51 aus Qumran steht *lu* (לו).
 
 **8 „Nun steh auf, geh hinaus und rede deinen Dienern zu Herzen! Denn beim Ewigen schwöre ich: Gehst du nicht hinaus, dann bleibt heute Nacht kein einziger Mann bei dir. Und das wäre schlimmer für dich als alles Unglück, das seit deiner Jugend über dich gekommen ist.“**
 Auf den Vorwurf folgt ein Auftrag mit einer Frist: noch vor dieser Nacht.
@@ -95,7 +95,7 @@ Der Krieg ist aus, aber das Land hat keinen König. David wartet jenseits des Jo
   - Sie denken nach: So Alter. Was sie sagen, klingt nicht nach Streit.
   - Zwei Lager in einem Satz: Das hält Bazak für möglich. Die einen rufen: „Er hat uns gerettet!“ Die anderen spotten: „Und jetzt ist er vor Awschalom davongelaufen.“
 - *Woran erinnern sie sich?* An die Philister, *Pelischtim* (פְּלִשְׁתִּים), Israels schlimmste Feinde (Daʿat Mikra). Aufstand und Gerichtsprozesse sind vergessen. Übrig bleibt, was David für alle getan hat.
-- *Was steht in anderen Handschriften?* In 4Q51 und in der Septuaginta heißt es „der König David“. Die Septuaginta sagt außerdem, er sei „aus dem Land und von seinem Königtum“ geflohen.
+- *Was steht in anderen Handschriften?* In 4Q51 und in der Septuaginta heißt es „der König David“ (ὁ βασιλεὺς Δαυιδ). Die Septuaginta sagt außerdem, er sei „aus dem Land und von seinem Königtum“ (ἀπὸ τῆς βασιλείας αὐτοῦ) geflohen.
 
 **11 „Awschalom aber, den wir über uns gesalbt hatten, ist im Krieg gestorben. Warum schweigt ihr also und holt den König nicht zurück?“**
 Sie geben offen zu, dass sie auf der falschen Seite standen.
@@ -159,7 +159,7 @@ Er ist der Mann, der dem fliehenden David Steine nachwarf und ihn „Mann des Bl
 
 **19 Die Fähre geht hin und her, um das Haus des Königs hinüberzubringen und zu tun, was ihm gefällt. Schimi, der Sohn Geras, wirft sich vor dem König nieder, als er über den Jordan geht.**
 - *Was ist die „awara“?* *Ha-awara* (הָעֲבָרָה) ist ein Boot oder Floß für die Überfahrt (Bazak und Daʿat Mikra mit Raschi). Es fährt mehrmals und bringt Frauen und Kinder hinüber. Vielleicht gehörte es Ziwa (Daʿat Mikra).
-  - Andere Berichte: Bei Josephus bauen Schimis, Ziwas und Jehudas Leute eine Brücke über den Fluss (Altertümer 7,11,2). Die Septuaginta sagt: „Sie leisteten den Dienst, den König hinüberzubringen.“
+  - Andere Berichte: Bei Josephus bauen Schimis, Ziwas und Jehudas Leute eine Brücke über den Fluss (Altertümer 7,11,2). Die Septuaginta sagt: „Sie leisteten den Dienst (ἐλειτούργησαν τὴν λειτουργίαν), den König hinüberzubringen.“
   - Ein Wortspiel: Dreimal hintereinander kommt dieselbe Wurzel, *we-awera ha-awara laawir* (וְעָבְרָה הָעֲבָרָה לַעֲבִיר), „hinüber geht die Überfahrt, um hinüberzubringen“ (Daʿat Mikra).
 - *Wo fällt Schimi vor David nieder?* *Be-owro ba-Jarden* (בְּעָבְרוֹ בַּיַּרְדֵּן) kann heißen: als David gerade hinübergehen wollte. Oder wörtlich: mitten im Jordan, auf der Fähre (beides bei Daʿat Mikra).
 
@@ -192,7 +192,7 @@ Schon bei der Flucht hatte Awischai ihm den Kopf abschlagen wollen (16,9).
   - So machte es auch Schaul: Nach seinem ersten Sieg sagte er: „An diesem Tag wird niemand getötet“, *lo jumat isch* (לֹא־יוּמַת אִישׁ, 1 Sam 11,13; Bazak, Daʿat Mikra). Mit fast denselben Worten beginnt nun David neu, *jumat isch* (יוּמַת אִישׁ).
   - So wurden auch er und Jonatan einst gerettet: Darauf macht Bazak aufmerksam. Am Tag eines Sieges ließ das Volk nicht zu, dass Jonatan stirbt (1 Sam 14,45). Später hielt Jonatan seinen Vater davon ab, David zu töten (1 Sam 19,4–6). Den Grundsatz, der damals ihm das Leben rettete, lässt David jetzt für einen Feind gelten.
   - Er antwortet Joaw: So Alter. Joaw hatte in V. 6–7 mit seinem „heute“ gedrängt. Dreimal sagt David nun selbst *ha-jom* (הַיּוֹם), und er meint etwas anderes damit.
-- *Warum betont er, dass er König ist?* Gemeint ist: ich und nicht Awschalom. Oder: ich und nicht ihr, die Söhne der Zeruja (beides bei Daʿat Mikra). In der Septuaginta ist es eine offene Frage: Er wisse ja nicht, ob er heute König über Israel sei. Dann wäre Milde einfach vernünftig, denn noch ist nichts entschieden.
+- *Warum betont er, dass er König ist?* Gemeint ist: ich und nicht Awschalom. Oder: ich und nicht ihr, die Söhne der Zeruja (beides bei Daʿat Mikra). In der Septuaginta ist es eine offene Frage: Er wisse ja nicht (οὐκ οἶδα), ob er heute König über Israel sei. Dann wäre Milde einfach vernünftig, denn noch ist nichts entschieden.
 - *Warum steht hier „David“ und nicht „der König“?* Vielleicht, weil er auf seine Ehre verzichtet. Oder weil er mit seinem Neffen redet (Daʿat Mikra).
 
 **24 Der König sagt zu Schimi: „Du wirst nicht sterben.“ Und der König schwört es ihm.**
@@ -214,12 +214,12 @@ Bevor Mefiboschet ein Wort sagt, zeigt der Erzähler, wie er aussieht.
   - Etwas Wahres könnte dahinterstecken: So Olam ha-Tanach. Mefiboschet selbst plante nichts. Es gab in Binjamin aber wirklich Leute, die auf einen König aus Schauls Haus hofften. Das zeigen Schimi (16,5–8) und bald auch Schewa (20,1). Darauf konnte Ziwa seine Lüge bauen.
   - Leibtag lässt es offen: David konnte nicht herausfinden, wer log, und teilte darum das Feld.
 - *Was hatte er genau unterlassen?*
-  - Die Füße: *Lo asa raglaw* (לֹא־עָשָׂה רַגְלָיו), wörtlich „er machte seine Füße nicht“. Er wusch und pflegte sie nicht oder schnitt die Nägel nicht. „Machen“ steht auch in Dtn 21,12 für das Zurechtmachen der Nägel, *we-aseta* (וְעָשְׂתָה; Ralbag, Bazak, Daʿat Mikra). Die Septuaginta nennt beides, die Füße und die Nägel.
+  - Die Füße: *Lo asa raglaw* (לֹא־עָשָׂה רַגְלָיו), wörtlich „er machte seine Füße nicht“. Er wusch und pflegte sie nicht oder schnitt die Nägel nicht. „Machen“ steht auch in Dtn 21,12 für das Zurechtmachen der Nägel, *we-aseta* (וְעָשְׂתָה; Ralbag, Bazak, Daʿat Mikra). Die Septuaginta nennt beides, die Füße (τοὺς πόδας) und die Nägel (ὠνυχίσατο).
   - Der Bart: *Sefamo* (שְׂפָמוֹ) ist der Bart über der Oberlippe.
   - Die Kleider: *Begadaw lo chibbes* (בְּגָדָיו לֹא כִבֵּס). Auch das jüdische Trauerrecht verbietet in den ersten Tagen, die Kleider zu waschen (Daʿat Mikra mit Maimonides).
 - *Warum heißt er „Sohn Schauls“?* *Ben Schaul* (בֶּן־שָׁאוּל). Er war der Enkel, und auch Enkel nennt die Bibel Söhne (Daʿat Mikra).
   - David sieht in ihm nur noch Schaul: So Abarbanel, den Bazak und Daʿat Mikra anführen. Er behandelt ihn nicht wie das Kind seines geliebten Freundes, sondern wie den Nachkommen seines Verfolgers.
-  - Andere Fassungen ergänzen: In der Septuaginta und der syrischen Übersetzung steht „Sohn Jonatans, des Sohnes Schauls“. Dann fällt dieser Hinweis weg.
+  - Andere Fassungen ergänzen: In der Septuaginta und der syrischen Übersetzung steht „Sohn Jonatans, des Sohnes Schauls“ (υἱὸς Ιωναθαν υἱοῦ Σαουλ). Dann fällt dieser Hinweis weg.
   - Der Name soll David als Erben Schauls zeigen: So ein Beitrag in Olam ha-Tanach. Schon in Kap. 9 trete die Freundschaft mit Jonatan zurück, und „das Haus Schauls“ stehe im Vordergrund. Der letzte Nachkomme, der Anspruch auf den Thron hätte, sitzt an Davids Tisch „wie einer der Königssöhne“ (9,11). Und er sagt selbst, dass er kein Recht mehr hat (V. 29). So erkläre das Buch jedem, der Davids Herrschaft bestreitet: Schauls Haus ist in Davids Haus aufgegangen.
   - Dagegen spricht: Eine reine Verteidigungsschrift hätte wohl verschwiegen, wie ungerecht David den Mann gleich behandelt. Auch Olam ha-Tanach nennt sein Urteil verkehrt.
 
@@ -235,7 +235,7 @@ Bevor Mefiboschet ein Wort sagt, zeigt der Erzähler, wie er aussieht.
 **27 Er sagt: „Mein Herr und König! Mein Diener hat mich betrogen. Denn dein Diener hatte gesagt: Ich will mir den Esel satteln, auf ihm reiten und mit dem König gehen. Dein Diener ist ja gelähmt.“**
 Seine Verteidigung ist einfach: Ohne Esel kam er nicht fort, und Ziwa ließ ihn sitzen.
 - *Was genau hat Ziwa getan?* „Er hat mich betrogen“, *rimmani* (רִמָּנִי). Ziwa ging heimlich los, ohne seinem Herrn den Esel zu satteln (Daʿat Mikra). Alter stellt es sich so vor: Mefiboschet wartete noch auf Hilfe, da war der Diener schon unterwegs, um ihn anzuklagen.
-- *Wollte er selbst satteln oder satteln lassen?* „Ich will mir satteln“, *echbescha li* (אֶחְבְּשָׁה־לִּי). Daʿat Mikra versteht: durch meinen Diener. Die Septuaginta sagt es ausdrücklich: Er befahl ihm: „Sattle mir die Eselin!“
+- *Wollte er selbst satteln oder satteln lassen?* „Ich will mir satteln“, *echbescha li* (אֶחְבְּשָׁה־לִּי). Daʿat Mikra versteht: durch meinen Diener. Die Septuaginta sagt es ausdrücklich: Er befahl ihm: „Sattle mir die Eselin!“ (ἐπίσαξόν μοι τὴν ὄνον)
 - *Eine Spur in Kap. 16:* Ziwa kam David mit „gesattelten Eseln“ entgegen, *chawuschim* (חֲבֻשִׁים, 16,1). Es ist dasselbe Verb wie hier, *echbescha* (אֶחְבְּשָׁה). Esel gab es also, und gesattelt waren sie auch. Nur Mefiboschet saß nicht darauf.
 
 **28 „Und er hat deinen Diener bei meinem Herrn, dem König, verleumdet. Aber mein Herr, der König, ist wie ein Engel Gottes. Tu, was in deinen Augen gut ist!“**
@@ -291,7 +291,7 @@ Die Erzählung kehrt an den Fluss zurück. Nach Schimi, dem Feind von gestern, u
 
 **34 Der König sagt zu Barsillai: „Komm du mit mir hinüber! Ich will dich bei mir in Jerusalem versorgen.“**
 - *Warum lädt David ihn ein?* Er will zurückgeben, was er bekommen hat. „Er hatte versorgt“, *chilkal* (כִלְכַּל), hieß es in V. 33, und jetzt sagt David dasselbe Verb: „Ich will versorgen“, *we-chilkalti* (וְכִלְכַּלְתִּי). Dankbarkeit gehört für Bazak zu Davids schönsten Eigenschaften.
-- *Was steht in der Septuaginta?* „Ich will dein Alter bei mir versorgen.“ Das nimmt schon auf, worum es im ganzen Gespräch geht.
+- *Was steht in der Septuaginta?* „Ich will dein Alter bei mir versorgen (διαθρέψω).“ Das nimmt schon auf, worum es im ganzen Gespräch geht.
 
 **35 Barsillai sagt zum König: „Wie viele Lebensjahre habe ich noch, dass ich mit dem König nach Jerusalem hinaufziehen sollte?“**
 - *Wo gibt es diese Frage noch einmal?* Pharao fragte den alten Jaakow: „Wie viele sind die Tage deiner Lebensjahre?“, *kamma jeme schene chajjecha* (כַּמָּה יְמֵי שְׁנֵי חַיֶּיךָ, Gen 47,8; Daʿat Mikra, Alter). Barsillai sagt fast dasselbe, *kamma jeme schene chajjai* (כַּמָּה יְמֵי שְׁנֵי חַיַּי). Pharao wollte wissen, wie lange Jaakow schon lebt. Barsillai meint: Wie lange bleibt mir noch?
@@ -357,7 +357,7 @@ Eben hat sich das Volk noch um David gefreut. Jetzt streitet es darum, wem diese
 - *Was heißt „auch an David“?* *We-gam be-Dawid* (וְגַם־בְּדָוִד).
   - Selbst an diesem König: So Ralbag und Daʿat Mikra. Zehn Teile haben wir an jedem König. Und auch bei David, obwohl er aus deinem Stamm kommt, zählen wir mehr.
   - Zwei Rufe durcheinander: So eine andere Erklärung bei Daʿat Mikra. Die einen schrien: „Zehn Teile am König!“, die anderen: „Auch an David!“
-  - Die Septuaginta hat noch einen Satz mehr: „Ich bin der Erstgeborene, eher als du.“ Dann beruft sich Israel auch auf sein Alter. Reuwen war Jaakows ältester Sohn, Jehuda erst der vierte.
+  - Die Septuaginta hat noch einen Satz mehr: „Ich bin der Erstgeborene (πρωτότοκος), eher als du.“ Dann beruft sich Israel auch auf sein Alter. Reuwen war Jaakows ältester Sohn, Jehuda erst der vierte.
 - *Haben sie recht, dass sie die Ersten waren?* Ja. Schon in V. 10–12 redeten die Stämme davon, während Jehuda noch schwieg. *Rischon* (רִאשׁוֹן), „das erste“, trifft also zu. „Meinen König“, *malki* (מַלְכִּי), sagen sie sogar. Daʿat Mikra hört darin Zuneigung.
 - *Was war an Jehudas Antwort so hart?* „Es war hart“, *wa-jikesch* (וַיִּקֶשׁ).
   - Der Text verrät es nicht: Daʿat Mikra vermutet, dass Israels Ehre geschont werden soll.

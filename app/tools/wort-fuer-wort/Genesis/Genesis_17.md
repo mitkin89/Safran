@@ -3,11 +3,11 @@
 **Für Anfänger**
 
 - **„Neunundneunzig Jahre alt“** (ben tisch'im schana, בֶּן תִּשְׁעִים שָׁנָה): Wörtlich „ein Sohn von neunzig Jahren und neun Jahren“. So gibt das Hebräische das Alter an.
-- **„El Schaddaj“** (אֵל שַׁדַּי): Dieser Gottesname steht hier zum ersten Mal. Woher *Schaddaj* kommt, ist umstritten. Üblich ist „der Allmächtige“. HALOT hält die Herkunft für ungeklärt und nennt als einen Vorschlag das akkadische Wort für „Berg“. Die Septuaginta umgeht den Namen: „*dein* Gott“.
+- **„El Schaddaj“** (אֵל שַׁדַּי): Dieser Gottesname steht hier zum ersten Mal. Woher *Schaddaj* kommt, ist umstritten. Üblich ist „der Allmächtige“. HALOT hält die Herkunft für ungeklärt und nennt als einen Vorschlag das akkadische Wort für „Berg“. Die Septuaginta umgeht den Namen: „*dein* Gott“ (ὁ θεός σου).
 
 **Für Fortgeschrittene**
 
-- **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt. So verstanden es die Septuaginta und die Peschitta: „Sei wohlgefällig vor mir“. Targum Onkelos sagt: „*Diene* vor mir“.
+- **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt. So verstanden es die Septuaginta und die Peschitta: „Sei wohlgefällig vor mir“ (εὐαρέστει ἐναντίον ἐμοῦ). Targum Onkelos sagt: „*Diene* vor mir“.
 - **„Und sei ganz“** (wehje tamim, וֶהְיֵה תָמִים): *Tamim* heißt „ganz, ohne Fehler“, wie bei Noach in 6,9. Der zweite Befehl kann neben dem ersten stehen oder sein Ergebnis nennen: „dann wirst du ganz sein“.
 - **Übersetzungen:** Awram *soll* so *sein*: Buber-Rosenzweig („ganz“), Alter, Wenham, Hamilton, die NIV („untadelig“). Er soll es erst *werden*: Hirsch („werde vollendet“). Auch Mathews hält für möglich, dass der zweite Befehl die Folge des ersten nennt.
 - **Übersetzungen des Gottesnamens:** „Der *Allmächtige*“: die NIV, ähnlich Buber-Rosenzweig („der Gewaltige Gott“). *Unübersetzt*: Hirsch, Alter, Wenham, Hamilton, die NJPS. Alter sagt, warum: Sicher ist nur, dass der Name den biblischen Erzählern als sehr alt galt.
@@ -183,7 +183,7 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Profis**
 
 - **Gilt die Drohung schon am achten Tag?**
-  - *Lesarten:* Der Samaritaner und die Septuaginta fügen „am achten Tag“ ein (ביום השמיני). Der hebräische Text hat die Worte nicht. Das Bruchstück 8Q1 aus Qumran hilft nicht weiter, denn von diesem Vers ist dort nichts erhalten.
+  - *Lesarten:* Der Samaritaner und die Septuaginta fügen „am achten Tag“ ein (τῇ ἡμέρᾳ τῇ ὀγδόῃ, ביום השמיני). Der hebräische Text hat die Worte nicht. Das Bruchstück 8Q1 aus Qumran hilft nicht weiter, denn von diesem Vers ist dort nichts erhalten.
   - *Wie kam es dazu?* Der achte Tag steht in Vers 12 und wieder in Levitikus 12,3. Von dort kann er leicht hierher gelangt sein.
   - *Urteil:* Wenham vermerkt den Zusatz, übersetzt aber den hebräischen Text. Zur Sache fragt Hamilton: Kann man ein Kind von acht Tagen ausschließen? Er erwägt, dass die Pflicht den Vater trifft oder erst den Erwachsenen. Sarna sagt: Hat der Vater es versäumt, muss der Sohn es selbst nachholen, sobald er erwachsen ist.
 
@@ -216,7 +216,7 @@ Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 **Für Profis**
 
 - **Wer wird gesegnet, Sara oder ihr Sohn?**
-  - *Lesarten:* Der hebräische Text bleibt bei Sara: „ich segne *sie*, *sie* wird zu Völkern, Könige kommen aus *ihr*“. Der Samaritaner hat zuerst „ich segne *ihn*“ (וברכתיו), fährt dann aber mit „*sie*“ fort. Bei der Peschitta geht alles auf den Sohn: „*ihn*“, „*er*“, „aus *ihm*“. So wird meist auch die Septuaginta gelesen. Nach Wenham steht in ihrer kritischen Ausgabe aber „*sie*“.
+  - *Lesarten:* Der hebräische Text bleibt bei Sara: „ich segne *sie*, *sie* wird zu Völkern, Könige kommen aus *ihr*“. Der Samaritaner hat zuerst „ich segne *ihn*“ (וברכתיו), fährt dann aber mit „*sie*“ fort. Bei der Peschitta geht alles auf den Sohn: „*ihn*“, „*er*“, „aus *ihm*“. So wird meist auch die Septuaginta gelesen (αὐτόν, ἐξ αὐτοῦ). Nach Wenham steht in ihrer kritischen Ausgabe aber „*sie*“.
   - *Wie kam es dazu?* „Sie“ und „ihn“ unterscheiden sich am Wortende nur durch He oder Waw. Alter vermutet, dass „sie“ an das folgende „sie wird zu Völkern“ angeglichen wurde.
   - *Urteil:* Umstritten. E. A. Speiser, N. Lohfink und Alter lesen „ihn“. Alter begründet es damit, dass der Segen für Sara schon am Anfang des Verses steht. Hamilton zieht „sie“ vor: Um Sara geht es hier, Jizchak kommt erst später. Auch Wenham hält den hebräischen Text für haltbar. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
 
@@ -286,7 +286,7 @@ Schlagworte: Namen · Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Jischmael“ und „ich habe dich erhört“** (schema'ticha, שְׁמַעְתִּיךָ): Im Namen steckt dasselbe Verb, „hören“. Er bedeutet „Gott hört“.
-- **„Fürsten“** (nessi'im, נְשִׂיאִם): Von „erheben“. Die zwölf Namen folgen in 25,13 bis 15. Die Septuaginta hat hier zwölf „*Völker*“.
+- **„Fürsten“** (nessi'im, נְשִׂיאִם): Von „erheben“. Die zwölf Namen folgen in 25,13 bis 15. Die Septuaginta hat hier zwölf „*Völker*“ (ἔθνη).
 
 **Für Fortgeschrittene**
 
@@ -371,4 +371,4 @@ Schlagworte: Gegenüberstellung · et
 **Für Fortgeschrittene**
 
 - **„Mit ihm“** (itto, אִתּוֹ): Das letzte Wort des Kapitels. Zuletzt stand es in Vers 23, dort redete Gott „mit ihm“. Hier ist es Awrahams ganzes Haus, das „mit ihm“ beschnitten wird.
-- **Wer beschneidet?** „Sie wurden beschnitten“ (nimmolu, נִמֹּלוּ) nennt niemanden. Septuaginta und Peschitta machen Awraham zum Handelnden: „*Er* beschnitt sie.“ So steht es im Hebräischen in Vers 23.
+- **Wer beschneidet?** „Sie wurden beschnitten“ (nimmolu, נִמֹּלוּ) nennt niemanden. Septuaginta und Peschitta machen Awraham zum Handelnden: „*Er* beschnitt sie.“ (περιέτεμεν αὐτούς) So steht es im Hebräischen in Vers 23.

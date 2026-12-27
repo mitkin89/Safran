@@ -22,7 +22,7 @@ Schlagworte: Befehl
 **Für Fortgeschrittene**
 
 - **„Ein Bote“ oder „mein Bote“?** (mal'ach, מַלְאָךְ) In 23,23 und 32,34 sagte Gott „*mein* Bote“, hier nur „ein Bote“. Sarna hört darin Abstand. Allerdings steht auch in 23,20 schon „ein Bote“.
-- **Wer vertreibt?** Das Verb steht in der ersten Person: Gott selbst handelt, der Bote geht nur voraus. Septuaginta und Peschitta lasen wohl „*er* wird vertreiben“, also der Bote.
+- **Wer vertreibt?** Das Verb steht in der ersten Person: Gott selbst handelt, der Bote geht nur voraus. Septuaginta und Peschitta lasen wohl „*er* wird vertreiben“ (ἐκβαλεῖ), also der Bote.
 
 Schlagworte: Textvarianten
 
@@ -65,7 +65,7 @@ Schlagworte: Einzahl und Mehrzahl
 
 - **Kommt der Befehl zu spät?** (wajomer, וַיֹּאמֶר) In Vers 4 legt schon niemand mehr Schmuck an, und jetzt erst soll er abgelegt werden. Einige Übersetzer verstehen darum: „Er *hatte* gesagt.“ Das Hebräische hat dafür keine eigene Form. Dann erklärt Vers 5, woher die „böse Rede“ kam.
 - **Übersetzungen:** „Hatte gesagt“ oder „gesprochen“: Mendelssohn, Goldschmidt, Buber-Rosenzweig, ähnlich Zunz-Bibel. Einfach „sprach“ oder „sagte“: Philippson, Hirsch.
-- **„Einen Augenblick“ oder „eine andere Plage“?** Die Septuaginta las wohl נגע אחר, „eine andere Plage“, statt רגע אחד. Nur der erste und der letzte Buchstabe sind verschieden.
+- **„Einen Augenblick“ oder „eine andere Plage“?** Die Septuaginta las wohl נגע אחר, „eine andere Plage“ (πληγὴν ἄλλην), statt רגע אחד. Nur der erste und der letzte Buchstabe sind verschieden.
 - **„Ich will erkennen“** (we-ede'a, וְאֵדְעָה): Die Endung -a drückt einen Willen aus. Was geschieht, bleibt offen.
 
 Schlagworte: Zeitfolge · Textvarianten
@@ -170,7 +170,7 @@ Schlagworte: Redewendung · Übersetzungsfrage
 
 - **Dreimal „du“** (atta, אַתָּה): Das Fürwort wäre nicht nötig. „*Du* sagst …, *du* hast mich nicht wissen lassen …, *du* hast doch gesagt …“ Joüon hört darin, wie Mosche dem EWIGEN gegenübertritt (S. 534).
 - **„Wen du mit mir schicken wirst“** (et ascher tischlach, אֵת אֲשֶׁר־תִּשְׁלַח): *Ascher* sagt nur „den“ oder „das“. „Wen“ verstehen Zunz-Bibel, Philippson und Goldschmidt, „*was*“ Hirsch. Raschi zur Stelle: Den Boten kennt Mosche schon aus Vers 2, aber er will ihn nicht.
-- **„Ich kenne dich beim Namen“** (jedaticha we-schem, יְדַעְתִּיךָ בְשֵׁם): Eine Auszeichnung. Raschi umschreibt: „Ich habe dich vor den übrigen Menschen erkannt.“ Ebenso die Septuaginta: „vor allen“. Von keinem anderen Menschen sagt der Tanach es so (Sarna).
+- **„Ich kenne dich beim Namen“** (jedaticha we-schem, יְדַעְתִּיךָ בְשֵׁם): Eine Auszeichnung. Raschi umschreibt: „Ich habe dich vor den übrigen Menschen erkannt.“ Ebenso die Septuaginta: „vor allen“ (παρὰ πάντας). Von keinem anderen Menschen sagt der Tanach es so (Sarna).
 
 Schlagworte: Betonung · Leitwort
 
@@ -229,7 +229,7 @@ Schlagworte: Verneinung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Wir werden ausgesondert sein“** (we-niflinu, וְנִפְלֵינוּ): Nifal von פלה, „unterscheiden“. Mit diesem Verb unterschied Gott bei den Plagen Jisrael von Mizrajim, so in 8,18, 9,4 und 11,7. Der samaritanische Text schreibt mit Alef, von פלא, „wunderbar sein“. So las wohl auch die Septuaginta. Hirsch verbindet beides: „wunderbar … ausgezeichnet“.
+- **„Wir werden ausgesondert sein“** (we-niflinu, וְנִפְלֵינוּ): Nifal von פלה, „unterscheiden“. Mit diesem Verb unterschied Gott bei den Plagen Jisrael von Mizrajim, so in 8,18, 9,4 und 11,7. Der samaritanische Text schreibt mit Alef, von פלא, „wunderbar sein“. So las wohl auch die Septuaginta (ἐνδοξασθήσομαι). Hirsch verbindet beides: „wunderbar … ausgezeichnet“.
 - **Eine Bitte oder zwei?** Raschi zur Stelle hört eine neue Bitte: Gott soll nicht auch bei anderen Völkern wohnen. Raschbam teilt anders auf: Mosche will *für sich* vor Jisrael ausgezeichnet sein, damit man ihm glaubt, und *das Volk* soll es vor den Völkern sein.
 - **„Ich und dein Volk“** (ani we-ammecha, אֲנִי וְעַמֶּךָ): Die Worte kommen zweimal vor. Mosche lässt sich nicht vom Volk trennen.
 

@@ -187,7 +187,7 @@ Mit den drei Tagen ist die Entfernung gemeint, nicht die Dauer (Propp, Leibtag),
 **19 Gott weiß, dass der König sie nicht ziehen lassen wird, „we-lo be-jad chasaka“.**
 Sein Nein gehört von Anfang an zum Plan (Leibtag). Gefragt werden muss er trotzdem: Alle sollen seine Härte sehen und Gottes Urteil als gerecht erkennen (Cassuto).
 - *Was heißen die letzten Worte, wörtlich „und nicht durch eine starke Hand“ (וְלֹא בְּיָד חֲזָקָה)?*
-  - „Außer durch eine starke Hand“: Der Pharao gibt nur dem Zwang nach. So Luzzatto und Hoffmann mit Raschi, Propp und an erster Stelle Daʿat Mikra. Eine Qumran-Handschrift und die Septuaginta stützen das (Propp). Luzzatto verweist auf 6,1, wo die starke Hand den Auszug erzwingt.
+  - „Außer durch eine starke Hand“ (ἐὰν μὴ μετὰ χειρὸς κραταιᾶς): Der Pharao gibt nur dem Zwang nach. So Luzzatto und Hoffmann mit Raschi, Propp und an erster Stelle Daʿat Mikra. Eine Qumran-Handschrift und die Septuaginta stützen das (Propp). Luzzatto verweist auf 6,1, wo die starke Hand den Auszug erzwingt.
   - „Auch nicht durch eine starke Hand“: So Ramban (bei Daʿat Mikra, Luzzatto und Hoffmann). Erst viele Schläge brechen ihn. Luzzatto wendet ein, eben diese seien die starke Hand.
   - „Auch nicht, wenn ihr mit Nachdruck fordert“: So Cassuto. Er beruft sich auf Ramban, denkt aber an Israels Hand.
   - „Nicht wegen einer starken Hand“: So Raschbam und Ibn Esra (bei Luzzatto) und Onkelos nach den meisten Textzeugen (bei Luzzatto und Hoffmann). Der Pharao weigert sich, aber nicht, weil er Gott gewachsen wäre. Luzzatto hält bei Onkelos eine andere Lesart für ursprünglich, die „außer“ bedeutet.

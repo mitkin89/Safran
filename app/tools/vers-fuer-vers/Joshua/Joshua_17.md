@@ -51,8 +51,8 @@ In Num 27 mussten sie noch begründen, warum ihnen etwas zusteht. Jetzt gibt es 
 **7 Die Grenze Menasches reicht von Ascher bis zum Michmetat gegenüber von Sichem. Von dort geht sie nach Süden zu den Bewohnern von En-Tappuach.**
 Die Beschreibung ergänzt 16,6–8. Hier steht das Stück zwischen dem Michmetat und Tappuach, das dort fehlte (Daʿat Mikra).
 - *Welches Ascher ist gemeint?* Entweder der Stamm, der im Nordwesten an Menasche grenzt, oder ein Ort dieses Namens in der Nähe von Sichem. Die Forscher sind uneins (Daʿat Mikra).
-- *Warum heißt „rechts“ hier Süden?* Wer sich nach Osten ausrichtet, hat den Süden zur Rechten. Darum kann *ha-jamin* (הַיָּמִין) beides bedeuten. So verstehen es hier Daʿat Mikra und Shulman. Andere halten Jamin für einen Ortsnamen, so auch die Septuaginta (Daʿat Mikra, Dozeman).
-- *Wer sind die „Bewohner von En-Tappuach“?* *En* (עֵין) heißt „Quelle“, der Ort heißt also „Apfelquelle“ (עֵין תַּפּוּחַ; Dozeman). Vielleicht war es nur eine kleine Siedlung am Wasser, die noch keinen eigenen Namen trug (bei Daʿat Mikra). Die Septuaginta liest für *joschwe* (יֹשְׁבֵי), „Bewohner“, einen Ortsnamen, „Jassib“. Olam ha-Tanach gibt ihr recht und denkt an das heutige Dorf Jasuf.
+- *Warum heißt „rechts“ hier Süden?* Wer sich nach Osten ausrichtet, hat den Süden zur Rechten. Darum kann *ha-jamin* (הַיָּמִין) beides bedeuten. So verstehen es hier Daʿat Mikra und Shulman. Andere halten Jamin für einen Ortsnamen, so auch die Septuaginta (Ἰαμίν) (Daʿat Mikra, Dozeman).
+- *Wer sind die „Bewohner von En-Tappuach“?* *En* (עֵין) heißt „Quelle“, der Ort heißt also „Apfelquelle“ (עֵין תַּפּוּחַ; Dozeman). Vielleicht war es nur eine kleine Siedlung am Wasser, die noch keinen eigenen Namen trug (bei Daʿat Mikra). Die Septuaginta liest für *joschwe* (יֹשְׁבֵי), „Bewohner“, einen Ortsnamen, „Jassib“ (Ἰασσίβ). Olam ha-Tanach gibt ihr recht und denkt an das heutige Dorf Jasuf.
 - *Was macht Sichem so wichtig?* Die Stadt liegt an einer Straßenkreuzung zwischen Garizim und Ebal. Hier machte Awraham im Land zum ersten Mal halt (Gen 12,6), und Jaakow kaufte dort ein Feld (Gen 33,19). Die alte Stadt liegt unter dem Hügel Tell Balata (Daʿat Mikra).
   - Zu welchem Stamm gehörte sie? In 21,21 wird Sichem im Bergland Efrajim genannt. Unser Kapitel rechnet eine Sippe Schechem zu Menasche. Daʿat Mikra löst es so: Die Stadt gehörte Efrajim und ihr Umland Menasche.
   - Von einer Eroberung Sichems erzählt das Buch nichts (siehe Kap. 24 und Gen 48,22).
@@ -64,7 +64,7 @@ Die Stadt kommt zum einen Stamm, ihre Felder zum anderen. Ebenso teilte man nach
 - *Ein verwirrender Satz?* Der Bach trennt die beiden Stämme, aber nicht ganz sauber. Menasche reicht an einer Stelle über ihn hinaus nach Süden, und eben dort besitzt Efrajim einzelne Städte. Es sind die „abgesonderten“ aus 16,9 (Daʿat Mikra).
 - *Wo bleibt die Nordgrenze?* Sie wird nicht beschrieben. Der Text nennt nur die Nachbarn und in V. 11 die Städte entlang der Grenze. Sewulun fehlt, obwohl er ebenfalls an Menasche stieß. Daʿat Mikra schließt daraus, dass nur die Ecken angegeben werden. Olam ha-Tanach erklärt es mit der Kürze. Dozeman fragt, ob die Lücke Raum für eine spätere Ausdehnung lässt.
 - *Wieder ringsum Wasser:* Wie bei Jehuda und Efrajim liegt auf jeder Seite Wasser (Daʿat Mikra). Im Osten ist es der Jordan, im Westen das Meer, im Süden der Bach Kana und die Quelle von Tappuach. Im Norden liegt En-Dor, dessen Name mit „Quelle“ beginnt.
-- *Eine andere Lesart in V. 9:* „Diese Städte“ heißt hebräisch *arim ha-elle* (עָרִים הָאֵלֶּה). In der Septuaginta steht dort ein Baum, eine Terebinthe, die Efrajim gehört. Der Übersetzer las das zweite Wort vielleicht wie *ela* (אֵלָה), „Terebinthe“ (Dozeman).
+- *Eine andere Lesart in V. 9:* „Diese Städte“ heißt hebräisch *arim ha-elle* (עָרִים הָאֵלֶּה). In der Septuaginta steht dort ein Baum, eine Terebinthe (τερέμινθος), die Efrajim gehört. Der Übersetzer las das zweite Wort vielleicht wie *ela* (אֵלָה), „Terebinthe“ (Dozeman).
 
 **11 In Jissachar und Ascher gehören Menasche Bet-Schean, Jibleam, Dor, En-Dor, Taanach und Megiddo mit ihren Tochterorten, die drei Bezirke.**
 Es sind die Städte der fruchtbaren Ebenen und der Küste. Wer sie besaß, beherrschte die großen Straßen.
@@ -79,7 +79,7 @@ Es sind die Städte der fruchtbaren Ebenen und der Küste. Wer sie besaß, beher
 - *Was sind die „drei Bezirke“?* Der Ausdruck *scheloschet ha-nafet* (שְׁלֹשֶׁת הַנָּפֶת) ist dunkel.
   - Drei Landstriche: So Olam ha-Tanach. Das Gebiet von Bet-Schean und Jibleam, das von Dor und das von Taanach und Megiddo.
   - Drei verbündete Nachbarstädte, nämlich En-Dor, Taanach und Megiddo: So erwägt es Daʿat Mikra.
-  - Die Septuaginta versteht „ein Drittel von Nafeta“. In der Handschrift aus Qumran (4Q48) steht das Wort (הַנָּפֶת) in der Mehrzahl (Dozeman).
+  - Die Septuaginta versteht „ein Drittel von Nafeta“ (τὸ τρίτον τῆς Ναφετά). In der Handschrift aus Qumran (4Q48) steht das Wort (הַנָּפֶת) in der Mehrzahl (Dozeman).
 
 **12–13 Die Söhne Menasches können diese Städte nicht in Besitz nehmen, und die Kanaaniter bleiben. Als Israel stark wird, legt es ihnen Frondienst auf, vertreibt sie aber nicht.**
 - *Konnten sie nicht oder wollten sie nicht?* V. 12 spricht von Menasche: Der einzelne Stamm war zu schwach. V. 13 spricht von den „Söhnen Israels“: Gemeinsam war das Volk stark genug, um den Kanaanitern Pflichtarbeit aufzuerlegen. Vertrieben hat es sie trotzdem nicht (Daʿat Mikra). Im Hebräischen steht das Verb doppelt: *we-horesch lo horischo* (וְהוֹרֵשׁ לֹא הוֹרִישׁוֹ), „vertreiben, das tat es nicht“. Fast derselbe Bericht steht in Ri 1,27–28.
@@ -115,7 +115,7 @@ Jetzt rücken sie mit ihrer eigentlichen Sorge heraus. Oben ist es zu eng, unten
 - *Waren die Wagen aus Eisen?* Nicht ganz. Ein Wagen aus massivem Eisen wäre kaum zu gebrauchen. „Eiserner Wagen“, *rechew barsel* (רֶכֶב בַּרְזֶל), nennt ihn der Text wohl nach seinen Eisenteilen.
   - Holz mit Eisen: Der Wagen war aus Holz, einzelne Teile oder Beschläge waren aus Eisen (Kitchen, Daʿat Mikra, ähnlich Olam ha-Tanach).
   - Vielleicht übertrieben: So Alter. Die Funde sprechen für Wagen, die überwiegend aus Holz waren.
-  - Die Septuaginta sagt etwas anderes: Die Kanaaniter haben ausgewählte Pferde und Eisen (Dozeman).
+  - Die Septuaginta sagt etwas anderes: Die Kanaaniter haben ausgewählte Pferde (ἵππος ἐπίλεκτος) und Eisen (Dozeman).
   - Der Vergleich: Ein „Elfenbeinhaus“ (1 Kön 22,39) war auch nicht aus Elfenbein gebaut, sondern damit verziert. Als Pharao Thutmosis III. im 15. Jh. v. bei Megiddo kämpfte, fuhren seine Gegner nach seinem Bericht in Wagen aus Gold und Silber. Eisen war in der Späten Bronzezeit selten, aber bekannt. Im Grab Tutanchamuns lag ein eiserner Dolch (Kitchen).
 - *Warum waren Wagen so gefährlich?* In der Ebene konnten sie schnell heranfahren, im Gebirge nützten sie nichts (Alter). Israel kämpfte zu Fuß (Daʿat Mikra). Erst seit Davids Zeit besaß es selbst Streitwagen (Olam ha-Tanach). Am selben Hindernis scheiterte Jehuda (Ri 1,19).
 - *Ist das eine Ausrede?* Olam ha-Tanach hört die Kundschafter aus der Wüste wieder: Das Land ist schön, aber die Bewohner sind zu stark (Num 13,28.31). Das Gegenbild ist Kalew. Er bekommt es mit Riesen und festen Städten zu tun und bittet gerade um dieses Gebiet (14,12). Milder urteilt Hattin: Beide Hindernisse, der Wald und die Wagen, waren wirklich gewaltig.
@@ -127,7 +127,7 @@ Er wiederholt ihre Worte „großes Volk“, *am raw* (עַם־רַב), und füg
 - *Fünfmal „ki“:* In V. 18 steht das Wörtchen *ki* (כִּי) fünfmal. Es kann „ja“, „denn“ oder „obwohl“ heißen. Darum lässt sich der Schluss verschieden lesen:
   - „Du wirst sie vertreiben, *obwohl* sie stark sind“: So Alter und Dozeman, ähnlich Daʿat Mikra und Olam ha-Tanach. Jehoschua macht Mut.
   - „Du wirst sie vertreiben, *denn* sie sind stark“: So Ralbag. Kein anderer Stamm ist einem solchen Gegner gewachsen. Gerade deshalb fällt die Aufgabe euch zu.
-  - Die Septuaginta endet anders: „denn du bist stärker als er“.
+  - Die Septuaginta endet anders: „denn du bist stärker als er“ (σὺ γὰρ ὑπερισχύεις αὐτοῦ).
   - Viele Bedeutungen kannte schon der Talmud: Resch Lakisch zählt für *ki* (כִּי) vier auf, nämlich „wenn“, „vielleicht“, „sondern“ und „denn“ (Rosch Haschana 3a). Daʿat Mikra kennt noch weitere, darunter „gewiss“, und liest den Vers so: *Gewiss* wird das Bergland dir gehören, *obwohl* es Wald ist. *Gewiss* wirst du die Kanaaniter vertreiben, *obwohl* sie eiserne Wagen haben, *obwohl* sie stark sind.
 - *Woran erinnert die Antwort?* An Kalew, sagt Hattin. Auch er stellte seine Leute vor eine schwere Aufgabe und traute sie ihnen zu (15,16). Hattin denkt außerdem an den bisherigen Feldzug: Auch gegen die großen Bündnisse der Könige hatte kaum jemand mit einem Sieg rechnen können.
 - *Gelang es?* Zum Teil. Nach Kitchen rückten die Josefstämme wohl bald nach dieser Verteilung über Bet-El ins Bergland vor, so dass man das Zelt in Schilo aufstellen konnte (18,1). Die Städte der Ebene blieben kanaanäisch (V. 12; Ri 1,27). Noch Dewora und Barak stehen vor eisernen Wagen (Ri 4,3), und gekämpft wird „in Taanach, am Wasser von Megiddo“ (Ri 5,19).

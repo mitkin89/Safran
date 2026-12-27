@@ -39,7 +39,7 @@ Schlagworte: Stiftszelt · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Karmesin“** (tola'at schani, תוֹלַעַת שָׁנִי): *Tola'at* heißt eigentlich „Wurm“, so in Jona 4,7. Der Farbstoff stammt von Schildläusen, die an Eichen leben. *Schani* ist die Farbe selbst. Die Septuaginta hörte darin „zwei“ (שנים) und übersetzte „doppelt“.
+- **„Karmesin“** (tola'at schani, תוֹלַעַת שָׁנִי): *Tola'at* heißt eigentlich „Wurm“, so in Jona 4,7. Der Farbstoff stammt von Schildläusen, die an Eichen leben. *Schani* ist die Farbe selbst. Die Septuaginta hörte darin „zwei“ (שנים) und übersetzte „doppelt“ (διπλοῦν).
 - **Herkunft von „argaman“** (אַרְגָּמָן): Ein Lehnwort. HALOT vergleicht ein hethitisches Wort für „Tribut“. Olam ha-Tanach erklärt: Zum Tribut Ugarits an die Hethiter gehörte rote Wolle, und so ging der Name auf die Wolle über. Sicher ist das nicht.
 - **Herkunft von „schesch“** (שֵׁשׁ): Ägyptisch, „feines Leinen“ (HALOT). Es klingt wie „sechs“, hat damit aber nichts zu tun. In solches Leinen kleidet Pharao Josef in Genesis 41,42. Später sagte man *buz*.
 
@@ -96,7 +96,7 @@ Schlagworte: Edelsteine
 
 - ***Schachan*, nicht *jaschaw*:** Das gewöhnliche Wort für „wohnen, sitzen“ wäre *jaschaw*. *Schachan* bezeichnet eher das Lagern im Zelt, auf Zeit. So Cassuto und Sarna. Sarna hört darin eine Absicht: Gott hat hier kein Haus wie ein Mensch, der Ort macht seine Nähe spürbar.
 - **„Damit“ oder „dann“?** Das Hebräische reiht nur mit „und“. **Davon hängt ab, ob das Wohnen der Zweck des Baus ist oder eine Zusage, die auf ihn folgt.**
-- **Übersetzungen:** „*Daß* ich wohne“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*So* werde ich wohnen“: Mendelssohn, Hirsch. Onkelos umschreibt: „Ich werde meine Schechina unter ihnen wohnen lassen.“ Die Septuaginta: „Ich werde unter ihnen *erscheinen*.“
+- **Übersetzungen:** „*Daß* ich wohne“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*So* werde ich wohnen“: Mendelssohn, Hirsch. Onkelos umschreibt: „Ich werde meine Schechina unter ihnen wohnen lassen.“ Die Septuaginta (ὀφθήσομαι): „Ich werde unter euch *erscheinen*.“
 
 Schlagworte: Leitwort · Stiftszelt
 
@@ -112,7 +112,7 @@ Schlagworte: Leitwort · Stiftszelt
 - **„Bauplan, Bild, Modell“** (tawnit, תַּבְנִית): Von „bauen“ (בנה). In 2 Könige 16,10 schickt König Achas eine *tawnit* des Altars von Damaskus nach Hause, damit man ihn nachbaut. In Deuteronomium 4,16 ist es das verbotene Abbild. Das Wort kann also Vorlage oder Nachbildung sein, nach Sarna meist die Nachbildung von etwas, das schon da ist. **Davon hängt ab, ob Mosche einen Plan sah, ein Modell oder ein himmlisches Urbild.** Raschbam zur Stelle betont nur: Er *sah* die Formen wirklich.
 - **„Und so sollt ihr es machen“** (we-chen taasu, וְכֵן תַּעֲשׂוּ): Raschi zur Stelle verbindet den Versanfang mit Vers 8: „Macht ein Heiligtum, ganz wie ich dir zeige.“ Dann ist der Schluss ein neuer Satz: Auch *in Zukunft* sollt ihr es so machen. Sonst ist er nur der Nachsatz: „ganz wie …, *so* macht es“.
 - **Übersetzungen:** Auch künftig: Hirsch. Nachsatz „also“ oder „so“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig.
-- **„Auf dem Berg“:** So ergänzen der samaritanische Text und die Septuaginta, wie in Vers 40.
+- **„Auf dem Berg“:** So ergänzen der samaritanische Text und die Septuaginta (ἐν τῷ ὄρει), wie in Vers 40.
 
 Schlagworte: Stiftszelt · Satzbau
 
@@ -204,7 +204,7 @@ Schlagworte: Bund · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Deckel oder Ort der Sühne?** Die Wurzel כפר heißt im Piel „sühnen“, wie in *Jom Kippur*. Ihre Grundbedeutung ist umstritten: HALOT nennt „bedecken“ und „abwischen“. Raschi und Raschbam erklären schlicht: „Bedeckung“. Dafür spricht die Lage auf der Lade. Für „Sühne“ spricht der Gebrauch: Nach Levitikus 16,14 sprengt der Hohepriester am Versöhnungstag Blut auf die Kapporet und vor sie hin. Cassuto verbindet beides, denn auch Schuld wird „bedeckt“. Er rät aber, den Gegenstand aus dem Text zu verstehen, nicht aus der Wortherkunft. Schon die Septuaginta übersetzt doppelt: „Sühnmittel“ und „Deckel“. **Davon hängt ab, ob der Name sagt, wo das Gerät liegt, oder was dort geschieht.**
+- **Deckel oder Ort der Sühne?** Die Wurzel כפר heißt im Piel „sühnen“, wie in *Jom Kippur*. Ihre Grundbedeutung ist umstritten: HALOT nennt „bedecken“ und „abwischen“. Raschi und Raschbam erklären schlicht: „Bedeckung“. Dafür spricht die Lage auf der Lade. Für „Sühne“ spricht der Gebrauch: Nach Levitikus 16,14 sprengt der Hohepriester am Versöhnungstag Blut auf die Kapporet und vor sie hin. Cassuto verbindet beides, denn auch Schuld wird „bedeckt“. Er rät aber, den Gegenstand aus dem Text zu verstehen, nicht aus der Wortherkunft. Schon die Septuaginta übersetzt doppelt: „Sühnmittel“ (ἱλαστήριον) und „Deckel“ (ἐπίθεμα). **Davon hängt ab, ob der Name sagt, wo das Gerät liegt, oder was dort geschieht.**
 - **Übersetzungen:** „Deckel“, „Verdeck“ oder „Aufsatz“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Sühnplatte“: Philippson. Onkelos behält das hebräische Wort bei.
 
 Schlagworte: Stiftszelt · Sühne · Übersetzungsfrage
@@ -268,7 +268,7 @@ Schlagworte: Kruwim · Handwerk
 **Für Fortgeschrittene**
 
 - **Zeit oder Ort?** *Moed* kann beides sein. Luzzatto betont: Hier geht es um den *Ort*, wegen „dort“. Mendelssohn übersetzt nach der Zeit.
-- **Übersetzungen:** „Zu bestimmten *Zeiten* erscheinen“: Mendelssohn. Sich dort treffen oder einfinden, ohne Zeitangabe: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Ich werde mich dir *zu erkennen geben*“: Septuaginta. Sie las wohl נודעתי, mit vertauschten Buchstaben.
+- **Übersetzungen:** „Zu bestimmten *Zeiten* erscheinen“: Mendelssohn. Sich dort treffen oder einfinden, ohne Zeitangabe: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Ich werde mich dir *zu erkennen geben*“ (γνωσθήσομαί σοι): Septuaginta. Sie las wohl נודעתי, mit vertauschten Buchstaben.
 - **„Alles, was ich dir gebiete“** (et kol, אֵת כָּל): Das hängt von „ich werde reden“ ab. Raschi zur Stelle erklärt ein „und“ davor, das er für überzählig hält. In unserem Text steht es nicht.
 
 Schlagworte: Zelt der Begegnung · Textvarianten
@@ -282,7 +282,7 @@ Schlagworte: Zelt der Begegnung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Holz oder Gold?** Die Septuaginta hat „aus reinem Gold“ statt „aus Akazienholz“. Folgerichtig fehlt dort in Vers 24 der Goldüberzug.
+- **Holz oder Gold?** Die Septuaginta hat „aus reinem Gold“ (χρυσίου καθαροῦ) statt „aus Akazienholz“. Folgerichtig fehlt dort in Vers 24 der Goldüberzug.
 
 ## Exodus 25,24
 

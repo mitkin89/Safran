@@ -12,7 +12,7 @@
 **Für Profis**
 
 - **Soll der Mensch noch herrschen?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „füllt die Erde“. Die Septuaginta fährt fort: „und herrscht über sie“.
+  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „füllt die Erde“. Die Septuaginta fährt fort: „und herrscht über sie“ (καὶ κατακυριεύσατε αὐτῆς).
   - *Wie kam es dazu?* Der Zusatz kommt aus 1,28. Wer den ersten Segen im Ohr hatte, hörte hier eine Lücke und füllte sie.
   - *Urteil:* Wenham und Mathews halten den Zusatz für eine spätere Angleichung. **Damit bleibt eine Frage, die der Zusatz verdeckt: Warum fehlt das Herrschen nach der Flut?** Siehe auch Vers 7.
 
@@ -30,7 +30,7 @@ Schlagworte: Segen · Textvarianten
 - **„Wovon der Erdboden sich regt“** (tirmos, תִּרְמֹשׂ): Subjekt ist der Erdboden. Er „wimmelt“ von Tieren. So versteht es auch HALOT. Hirsch und Buber-Rosenzweig machen die Tiere zum Subjekt: „was auf dem Boden sich regt“.
 - **Wechsel der Präposition:** Erst zweimal „auf“ (al), dann zweimal „in, mit“ (be-). Man kann verstehen: „samt allem, was sich regt“, oder: „alles, was sich regt, ist in eure Hand gegeben“.
 - **Übersetzungen:** Die Furcht liegt auch auf Kriechtieren und Fischen: Buber-Rosenzweig, Alter, Wenham, Hamilton. Mit ihnen beginnt ein neuer Gedanke, und nur sie sind „in eure Hand gegeben“: Hirsch.
-- **„Sie sind gegeben“** (nittanu, נִתָּנוּ): Nifal ohne Nennung des Gebers. Der samaritanische Text hat: „ich habe es gegeben“. Auch in der Septuaginta spricht Gott hier als „ich“.
+- **„Sie sind gegeben“** (nittanu, נִתָּנוּ): Nifal ohne Nennung des Gebers. Der samaritanische Text hat: „ich habe es gegeben“. Auch in der Septuaginta spricht Gott hier als „ich“ (δέδωκα).
 
 Schlagworte: Suffix · Textvarianten
 
@@ -92,12 +92,12 @@ Schlagworte: Übersetzungsfrage
 - **Spiegelbild:** Vergießen, Blut, Mensch, dann Mensch, Blut, vergießen. Der zweite Teil dreht den ersten um. „Mensch“ steht zweimal in der Mitte.
 - **„*Durch* den Menschen“ oder „*für* den Menschen“?** (ba'adam, בָּאָדָם): Die Grammatiken verstehen „durch“ (Gesenius § 121f, Waltke S. 197, Merwe S. 340). *Be-* kann aber auch den Preis angeben: „um des Menschen willen“. Hendel zieht das vor und vergleicht „Leben *für* Leben“ (Deuteronomium 19,21). Sein Grund: In Vers 5 fordert Gott selbst das Blut. **Davon hängt ab, ob der Vers Menschen das Richten überträgt oder nur den Wert des getöteten Menschen nennt.**
 - **Übersetzungen:** „*Durch* den Menschen“: Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Für* den Menschen“: Hendel, ähnlich die REB. Hamilton wendet ein: Dann würde Vers 6 nur wiederholen, was Vers 5 schon gesagt hat. Targum Onkelos denkt an ein Gericht: „mit Zeugen, nach dem Spruch der Richter“.
-- **„Denn im Bild Gottes“** (bezelem, בְּצֶלֶם): Der Satz begründet mit 1,27. Gott spricht dabei von sich in der dritten Person. Die Septuaginta gleicht wohl an: „*ich* habe den Menschen gemacht“.
+- **„Denn im Bild Gottes“** (bezelem, בְּצֶלֶם): Der Satz begründet mit 1,27. Gott spricht dabei von sich in der dritten Person. Die Septuaginta gleicht wohl an: „*ich* habe den Menschen gemacht“ (ἐποίησα τὸν ἄνθρωπον).
 
 **Für Profis**
 
 - **Ein Mensch als Richter, oder nicht?**
-  - *Lesarten:* „*Durch den Menschen* wird sein Blut vergossen“ (באדם דמו ישפך) steht im hebräischen Text und beim Samaritaner. In der Septuaginta kommt der zweite Mensch nicht vor: „*Für sein Blut* wird es vergossen“. Am Schluss sagt sie „*ich* habe den Menschen gemacht“ statt „*er* hat gemacht“.
+  - *Lesarten:* „*Durch den Menschen* wird sein Blut vergossen“ (באדם דמו ישפך) steht im hebräischen Text und beim Samaritaner. In der Septuaginta kommt der zweite Mensch nicht vor: „*Für sein Blut* wird es vergossen“ (ἀντὶ τοῦ αἵματος αὐτοῦ ἐκχυθήσεται). Am Schluss sagt sie „*ich* habe den Menschen gemacht“ (ἐποίησα τὸν ἄνθρωπον) statt „*er* hat gemacht“.
   - *Wie kam es dazu?* Mathews hält es für möglich, dass die Septuaginta das *be-* als Preis verstand, also als „für“. Dann hätte sie keinen anderen Text gehabt, sondern frei übersetzt. Das „ich“ passt den Satz an Gottes Rede an.
   - *Urteil:* Wenham, Hamilton, Mathews und Hendel bleiben beim hebräischen Text. Die Septuaginta zeigt aber, dass die Frage „durch“ oder „für“ schon sehr alt ist.
 
@@ -117,7 +117,7 @@ Schlagworte: Übersetzungsfrage · Dichtung · Partizip · Textvarianten
 **Für Profis**
 
 - **„Mehrt euch“ oder „herrscht“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „mehrt euch auf ihr“ (ורבו בה). So sagt es auch ein Teil der Septuaginta. Andere griechische Handschriften haben „*herrscht* über sie“. Das gäbe hebräisch *uredu* (ורדו).
+  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „mehrt euch auf ihr“ (ורבו בה). So sagt es auch ein Teil der Septuaginta (πληθύνεσθε ἐπ’ αὐτῆς). Andere griechische Handschriften haben „*herrscht* über sie“ (κατακυριεύσατε αὐτῆς). Das gäbe hebräisch *uredu* (ורדו).
   - *Wie kam es dazu?* Der Unterschied ist ein Buchstabe, Bet oder Dalet. „Mehrt euch“ steht schon in der ersten Vershälfte und konnte sich wiederholen. Umgekehrt konnte „herrscht“ aus 1,28 kommen.
   - *Urteil:* Umstritten. Hendel und Alter lesen „herrscht“. Cassuto, Wenham und Mathews verteidigen „mehrt euch“. Mathews verweist auf 1,22, wo „mehren“ ebenfalls zweimal steht. **Es geht darum, ob der Mensch nach der Flut den alten Auftrag zum Herrschen zurückbekommt.**
 
@@ -246,7 +246,7 @@ Schlagworte: Waw · Satzbau
 **Für Fortgeschrittene**
 
 - **Wer soll sich erinnern?** Das Zeichen ist im Wortlaut zuerst für Gott da: *Er* sieht den Bogen, *er* gedenkt.
-- **„Zwischen *Gott* und …“:** Gott spricht und sagt doch nicht „zwischen mir“. Der Satz klingt dadurch förmlich. Die Septuaginta gleicht wohl an: „zwischen *mir*“.
+- **„Zwischen *Gott* und …“:** Gott spricht und sagt doch nicht „zwischen mir“. Der Satz klingt dadurch förmlich. Die Septuaginta gleicht wohl an: „zwischen *mir*“ (ἀνὰ μέσον ἐμοῦ).
 
 Schlagworte: Bund
 
@@ -349,7 +349,7 @@ Schlagworte: Wortstellung · Stil
 **Für Fortgeschrittene**
 
 - **„Das, *was* ihm getan hatte“** (et ascher, אֵת אֲשֶׁר): Ein ganzer Nebensatz ist das Objekt (Waltke S. 180, Joüon S. 415).
-- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491). Hirsch, Buber-Rosenzweig, Alter, Wenham und Hamilton bleiben trotzdem bei „jüngster“, ebenso HALOT. Die Septuaginta sagt „der *jüngere*“, also jünger als Schem. Raschi zur Stelle löst es anders: „klein“ heiße hier „untauglich, verachtet“. Er vergleicht Jeremia 49,15. Cassuto hält Cham wirklich für den Jüngsten. Die übliche Reihe folge dem Klang, denn das Hebräische stellt gern kurze Wörter vor lange. Auch in 25,9 steht Jizchak vor dem älteren Jischmael.
+- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491). Hirsch, Buber-Rosenzweig, Alter, Wenham und Hamilton bleiben trotzdem bei „jüngster“, ebenso HALOT. Die Septuaginta sagt „der *jüngere*“ (ὁ νεώτερος), also jünger als Schem. Raschi zur Stelle löst es anders: „klein“ heiße hier „untauglich, verachtet“. Er vergleicht Jeremia 49,15. Cassuto hält Cham wirklich für den Jüngsten. Die übliche Reihe folge dem Klang, denn das Hebräische stellt gern kurze Wörter vor lange. Auch in 25,9 steht Jizchak vor dem älteren Jischmael.
 
 Schlagworte: Steigerung
 

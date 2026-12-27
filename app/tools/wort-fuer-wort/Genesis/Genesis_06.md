@@ -30,7 +30,7 @@ Schlagworte: Kollektiver Singular
 **Für Profis**
 
 - **Engel, Götter oder Herrscher?**
-  - *Lesarten:* Das Hebräische ist überall gleich, die griechischen Übersetzer gehen auseinander (bei Field). „Söhne Gottes“ haben die Septuaginta und Theodotion, andere Handschriften der Septuaginta „*Engel* Gottes“. Aquila schreibt „Söhne der *Götter*“, Symmachus „Söhne der *Herrscher*“.
+  - *Lesarten:* Das Hebräische ist überall gleich, die griechischen Übersetzer gehen auseinander (bei Field). „Söhne Gottes“ (υἱοὶ τοῦ θεοῦ) haben die Septuaginta und Theodotion, andere Handschriften der Septuaginta „*Engel* Gottes“ (ἄγγελοι τοῦ θεοῦ). Aquila schreibt „Söhne der *Götter*“ (υἱοὶ τῶν θεῶν), Symmachus „Söhne der *Herrscher*“ (υἱοὶ τῶν δυναστευόντων).
   - *Wie kam es dazu?* Jeder legt aus. An Engel dachten schon die ältesten jüdischen Schriften, etwa das Henochbuch. Die Deutung auf Herrscher kam nach Wenham um die Mitte des 2. Jahrhunderts n. auf. Man wollte nicht glauben, dass Engel heiraten, und die Spekulationen über sie eindämmen.
   - *Urteil:* Wenham entscheidet sich für himmlische Wesen, Mathews für Menschen, nämlich die Nachkommen Schets. Hamilton hält die Frage für nicht lösbar.
 
@@ -44,7 +44,7 @@ Schlagworte: Übersetzungsfrage · min · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein ungeklärtes Verb** (jadon, יָדוֹן): Die Form steht nur hier. Die Septuaginta übersetzt „bleiben“, die Peschitta „wohnen“. Sie lasen wohl *jadur* (ידור) statt *jadon* (ידון), mit Resch statt Nun (siehe unten). HALOT nennt das Verb unerklärt und erschließt „bleiben“ aus dem Zusammenhang. Viele denken an „richten, streiten“ (דין). Dazu passt nach Hendel die Form nicht. Er vergleicht ein akkadisches Verb für „stark sein“.
+- **Ein ungeklärtes Verb** (jadon, יָדוֹן): Die Form steht nur hier. Die Septuaginta übersetzt „bleiben“ (καταμείνῃ), die Peschitta „wohnen“. Sie lasen wohl *jadur* (ידור) statt *jadon* (ידון), mit Resch statt Nun (siehe unten). HALOT nennt das Verb unerklärt und erschließt „bleiben“ aus dem Zusammenhang. Viele denken an „richten, streiten“ (דין). Dazu passt nach Hendel die Form nicht. Er vergleicht ein akkadisches Verb für „stark sein“.
 - **Übersetzungen:** „*Bleiben*“: Alter, Wenham, Hamilton, die NJPS, die NRSV und die REB. Mathews begründet es mit 2,7: „Mein Geist“ ist der Lebensatem, und Gott nimmt ihn zurück. „*Streiten*“: die NIV. „*Richter* bleiben“: Hirsch. Für den Menschen *einstehen*: E. A. Speiser, ähnlich die NJB. Er vergleicht ein akkadisches Wort für „Ersatzmann“. „Sich *niedern*“, also herabkommen: Buber-Rosenzweig. Raschi zur Stelle denkt an einen Streit *in Gott*, ob er strafen oder schonen soll.
 - **„Weil auch“ oder „in ihrem Irren“?** (beschaggam, בְּשַׁגַּם): Man kann das Wort zerlegen in „in“, „dass“, „auch“: „weil auch er Fleisch ist“. So verstehen es Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham und Hamilton. Eine andere Lesart hat ein langes *a* am Ende und bedeutet „in ihrem Irren“ (Gesenius § 67p; siehe unten).
 - **Warum nennt Gott ihn „Fleisch“?** Wenham hört vor allem: Der Mensch ist sterblich und hängt ganz von Gottes Kraft ab. So übersetzt auch die NIV: „denn er ist *sterblich*“. In einer Fußnote bietet sie „*verdorben*“ an. Mathews hält beides für mitgemeint, denn hinter dem Tod steht die Schuld.
@@ -53,7 +53,7 @@ Schlagworte: Übersetzungsfrage · min · Textvarianten
 **Für Profis**
 
 - **„Jadon“ oder „jadur“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner haben das rätselhafte *jadon* (ידון). Ein Kommentar aus Qumran führt den Vers mit *jadur* (ידור) an, „wird wohnen“. Dazu passen „bleiben“ und „wohnen“ in Septuaginta, Targum Onkelos, Peschitta und Vulgata. Symmachus hört „richten“.
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben das rätselhafte *jadon* (ידון). Ein Kommentar aus Qumran führt den Vers mit *jadur* (ידור) an, „wird wohnen“. Dazu passen „bleiben“ (καταμείνῃ) und „wohnen“ in Septuaginta, Targum Onkelos, Peschitta und Vulgata. Symmachus hört „richten“ (κρινεῖ).
   - *Wie kam es dazu?* Hendel erklärt es als Modernisierung: Das alte Wort verstand niemand mehr. Ein Schreiber setzte ein jüngeres, aus dem Aramäischen bekanntes ein, das fast gleich aussieht.
   - *Urteil:* Hendel hält *jadon* für ursprünglich und übersetzt „stark sein“. Auch Wenham behält *jadon*, versteht es aber selbst als „bleiben“. Er stützt sich mit Cassuto auf verwandte Wörter in anderen semitischen Sprachen.
 - **Ein kurzes oder ein langes *a*?**
@@ -67,7 +67,7 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter · Textvarianten
 
 **Für Anfänger**
 
-- **„Nefilim“** (הַנְּפִלִים): Nur hier und in Numeri 13,33. Meist übersetzt man „Riesen“, wie die Septuaginta. Das Wort klingt an „fallen“ (nafal) an. Die Herkunft ist unsicher. HALOT führt mehrere Erklärungen an: vom Himmel gestürzte Wesen, Fehlgeburten oder im Kampf gefallene Helden.
+- **„Nefilim“** (הַנְּפִלִים): Nur hier und in Numeri 13,33. Meist übersetzt man „Riesen“ (γίγαντες), wie die Septuaginta. Das Wort klingt an „fallen“ (nafal) an. Die Herkunft ist unsicher. HALOT führt mehrere Erklärungen an: vom Himmel gestürzte Wesen, Fehlgeburten oder im Kampf gefallene Helden.
 - **„Männer des Namens“** (ansche ha-schem, אַנְשֵׁי הַשֵּׁם): Das heißt „berühmte Männer“ (Joüon S. 440, Gesenius § 128t).
 
 **Für Fortgeschrittene**
@@ -76,7 +76,7 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter · Textvarianten
 - **„Als“ oder „weil“?** (ascher, אֲשֶׁר): „Es gab Riesen, *weil* die Gottessöhne kamen“: so die Peschitta. „*Als* sie kamen“: Hirsch, Buber-Rosenzweig. „*Sooft* sie kamen“: Wenham und Hamilton, wegen des Imperfekts. Nur mit „weil“ sagt der Satz klar, dass die Riesen aus diesen Ehen stammen.
 - **Wer sind „sie“?** (hemma, הֵמָּה): „*Das* sind die Helden“. Das Fürwort kann die Kinder meinen, so Hamilton, oder die Nefilim, so Wenham. Hamilton setzt den Satz über die Nefilim deshalb in Klammern. **Davon hängt ab, ob die Nefilim aus diesen Ehen stammen oder schon vorher da waren.**
 - **Variante:** Statt „sie *gebaren* ihnen“ hat der samaritanische Text „sie *zeugten* ihnen“.
-- **Übersetzungen:** „Riesen“: Septuaginta, Peschitta, Hirsch, Buber-Rosenzweig. Unübersetzt, „Nefilim“: Alter, Wenham, Hamilton. Nach dem Verb „fallen“: Aquila, „die über andere *herfallen*“. Nach ihrem Ruf: Symmachus, „die *Gewalttätigen*“.
+- **Übersetzungen:** „Riesen“ (γίγαντες): Septuaginta, Peschitta, Hirsch, Buber-Rosenzweig. Unübersetzt, „Nefilim“: Alter, Wenham, Hamilton. Nach dem Verb „fallen“: Aquila, „die über andere *herfallen*“ (οἱ ἐπιπίπτοντες). Nach ihrem Ruf: Symmachus, „die *Gewalttätigen*“ (οἱ βίαιοι).
 
 Schlagworte: Seltene Wörter · Bezug des Fürworts · Textvarianten
 
@@ -123,15 +123,15 @@ Schlagworte: Wortspiel · Nifal
 
 **Für Fortgeschrittene**
 
-- **„Es reut mich“** (nichamti, נִחַמְתִּי): Der Form nach Perfekt, gemeint ist ein Zustand, der andauert (siehe Karte „Perfekt mit Gegenwartssinn“). Die Septuaginta meidet den Gedanken, dass Gott etwas bereut: „Ich *wurde zornig*, dass ich sie gemacht habe“ (siehe unten).
+- **„Es reut mich“** (nichamti, נִחַמְתִּי): Der Form nach Perfekt, gemeint ist ein Zustand, der andauert (siehe Karte „Perfekt mit Gegenwartssinn“). Die Septuaginta meidet den Gedanken, dass Gott etwas bereut: „Ich *wurde zornig*, dass ich sie gemacht habe“ (ἐθυμώθην) (siehe unten).
 - **„Dass ich *sie* gemacht habe“** (asitim, עֲשִׂיתִם): Mehrzahl. Die Reue schließt also die Tiere ein, nicht nur den Menschen.
 - **Schaffen und machen:** *Bara* und *asa*, die beiden Verben aus Kapitel 1, stehen hier zusammen.
 
 **Für Profis**
 
 - **Darf Gott etwas bereuen?**
-  - *Lesarten:* „Es reut mich“ (נחמתי) steht im Hebräischen, ebenso übersetzt Aquila. Die Septuaginta sagt „ich wurde zornig“, in anderen Handschriften „ich bedachte“. Auch in Vers 6 heißt es dort: Gott „bedachte“, dass er den Menschen gemacht hatte.
-  - *Wie kam es dazu?* Einen anderen hebräischen Text braucht man dafür nicht. Die Übersetzer scheuten sich, Gott Reue zuzuschreiben (Hamilton). Die beiden griechischen Wörter, *ethymothen* und *enethymethen*, klingen einander ähnlich.
+  - *Lesarten:* „Es reut mich“ (נחמתי) steht im Hebräischen, ebenso übersetzt Aquila (μετεμελήθην). Die Septuaginta sagt „ich wurde zornig“ (ἐθυμώθην), in anderen Handschriften „ich bedachte“ (ἐνεθυμήθην). Auch in Vers 6 heißt es dort: Gott „bedachte“ (ἐνεθυμήθη), dass er den Menschen gemacht hatte.
+  - *Wie kam es dazu?* Einen anderen hebräischen Text braucht man dafür nicht. Die Übersetzer scheuten sich, Gott Reue zuzuschreiben (Hamilton). Die beiden griechischen Wörter, *ethymothen* (ἐθυμώθην) und *enethymethen* (ἐνεθυμήθην), klingen einander ähnlich.
   - *Urteil:* Hamilton übersetzt nach dem hebräischen Text: „Ich bereue.“ Wenham tut es auch. Er versteht Gottes Reue als Antwort darauf, dass der Mensch sich geändert hat.
 
 Schlagworte: Textvarianten
@@ -160,7 +160,7 @@ Schlagworte: Wortstellung · Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„In seinen Geschlechtern“** (be-dorotaw, בְּדֹרֹתָיו): Gemeint sind die Generationen, die mit ihm lebten. Der Zusatz kann steigern: gerecht *sogar* in dieser Zeit. Er kann auch einschränken: gerecht *nur* im Vergleich zu ihr. Raschi zur Stelle bringt beide Deutungen (nach Sanhedrin 108a). **Davon hängt ab, ob der Satz ein hohes oder ein begrenztes Lob ist.**
-- **„*Mit Gott* wandelte Noach“:** „Mit Gott“ steht betont am Anfang (Merwe S. 287). Von Chanoch hieß es dasselbe (5,22), dort in gewöhnlicher Wortstellung. Die Septuaginta und die Peschitta schreiben auch hier: Er „gefiel Gott“.
+- **„*Mit Gott* wandelte Noach“:** „Mit Gott“ steht betont am Anfang (Merwe S. 287). Von Chanoch hieß es dasselbe (5,22), dort in gewöhnlicher Wortstellung. Die Septuaginta und die Peschitta schreiben auch hier: Er „gefiel Gott“ (τῷ θεῷ εὐηρέστησεν).
 - **Ein Satz oder zwei?** Die Akzente trennen nach „gerecht“: „Noach war ein gerechter Mann. Untadelig war er in seinen Geschlechtern.“ Dann gehört der Zusatz „in seinen Geschlechtern“ nur zu „untadelig“.
 - **Übersetzungen:** Mit dieser Trennung: Hirsch, Alter, Wenham, Hamilton. „Gerechter, untadeliger Mann“ in einem Zug: Buber-Rosenzweig („ein bewährter, ganzer Mann“). Cassuto geht noch weiter: „*vollkommen* gerecht“.
 - **Noach, Noach, Noach:** Der Name steht dreimal im Vers. Er umrahmt die Beschreibung.
@@ -238,8 +238,8 @@ Schlagworte: et · Partizip
 - **„Goferholz“** (גֹפֶר): Das Wort steht nur hier. Nach HALOT ist der Baum unbekannt. Darum lassen Hirsch, Wenham, Hamilton und die NJPS das Wort stehen.
 - **„Verpiche mit Pech“** (kafarta … ba-kofer, כָפַרְתָּ … בַּכֹּפֶר): Verb und Nomen aus einer Wurzel. *Kofer* und *gofer* klingen zusammen. Die Masora nennt alle drei Formen „einmalig“: „Gofer“, „verpiche“ und „mit Pech“ (München, Cod. hebr. 2). Das bekannte „sühnen“ (kipper) hat dieselben Buchstaben. Ob es damit verwandt ist, ist umstritten.
 - **„Zu Zellen mache die Arche“:** Zwei Objekte bei einem Verb: was gemacht wird und was daraus wird.
-- **Übersetzungen:** Die anderen raten beim Holz. *Zeder:* Targum Onkelos. *Zypresse:* Alter, die NIV. *Tanne:* Buber-Rosenzweig. Nicht die Art, sondern die Form nennt die Septuaginta: „vierkantige Hölzer“.
-- **„Zellen“ oder „Schilfrohr“?** Wenham, die NEB und Hendel lesen dieselben Buchstaben mit anderen Vokalen: *kanim* (קָנִים), „Rohre“. Denn davor steht Holz, danach Pech, und auch das babylonische Flutschiff wurde mit Rohr gebaut. Hamilton und Mathews bleiben bei „Zellen“. Auch die Septuaginta las schon „Nester“.
+- **Übersetzungen:** Die anderen raten beim Holz. *Zeder:* Targum Onkelos. *Zypresse:* Alter, die NIV. *Tanne:* Buber-Rosenzweig. Nicht die Art, sondern die Form nennt die Septuaginta: „vierkantige Hölzer“ (ξύλων τετραγώνων).
+- **„Zellen“ oder „Schilfrohr“?** Wenham, die NEB und Hendel lesen dieselben Buchstaben mit anderen Vokalen: *kanim* (קָנִים), „Rohre“. Denn davor steht Holz, danach Pech, und auch das babylonische Flutschiff wurde mit Rohr gebaut. Hamilton und Mathews bleiben bei „Zellen“. Auch die Septuaginta las schon „Nester“ (νοσσιάς).
 
 Schlagworte: Seltene Wörter · Wortspiel
 
@@ -272,7 +272,7 @@ Schlagworte: Seltene Wörter · Wortspiel
 **Für Profis**
 
 - **Schon die Alten rieten**
-  - *Lesarten:* Das hebräische Wort (צהר) ist unbestritten. Die Septuaginta sagt „zusammenfassend“, Aquila „mittägliches Licht“, Symmachus „etwas Durchscheinendes“ (bei Field).
+  - *Lesarten:* Das hebräische Wort (צהר) ist unbestritten. Die Septuaginta sagt „zusammenfassend“ (ἐπισυνάγων), Aquila „mittägliches Licht“ (μεσημβρινόν), Symmachus „etwas Durchscheinendes“ (διαφανές) (bei Field).
   - *Wie kam es dazu?* Niemand kannte das Wort noch, jeder suchte ein ähnliches. Aquila dachte an „Mittag“ (צהרים). Die Septuaginta leitete es wohl von einem Verb für „eng sein, zusammenschnüren“ (צרר) ab.
   - *Urteil:* Aus den Übersetzungen folgt kein anderer Text. Wenham zieht „Dach“ vor, wegen verwandter Wörter für „Rücken“. Hamilton fragt gegen das Fenster: Warum steht in 8,6 dann das gewöhnliche Wort *challon*?
 
@@ -327,7 +327,7 @@ Schlagworte: Pausa · Fürwort · Übersetzungsfrage
 **Für Profis**
 
 - **Zwei oder je zwei?**
-  - *Lesarten:* „Zwei von allen“ (שנים מכל) hat der hebräische Text, ebenso der Samaritaner. Septuaginta und Peschitta sagen „zwei und zwei“, also paarweise. Die Septuaginta nennt außerdem schon hier das Vieh und die Kriechtiere.
+  - *Lesarten:* „Zwei von allen“ (שנים מכל) hat der hebräische Text, ebenso der Samaritaner. Septuaginta und Peschitta sagen „zwei und zwei“ (δύο δύο), also paarweise. Die Septuaginta nennt außerdem schon hier das Vieh und die Kriechtiere.
   - *Wie kam es dazu?* Angleichung an die Nachbarverse: „Zwei und zwei“ (שנים שנים) steht in 7,9 und 7,15, die Tierliste folgt in Vers 20.
   - *Urteil:* Wenham hält „zwei und zwei“ für möglicherweise richtig. Die längere Tierliste erwähnt er nur. **Mit „zwei und zwei“ stünde ausdrücklich da, dass die Tiere paarweise kommen.**
 

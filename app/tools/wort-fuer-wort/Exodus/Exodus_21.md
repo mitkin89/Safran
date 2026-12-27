@@ -75,7 +75,7 @@ Schlagworte: Verdoppeltes Verb
 
 **Für Fortgeschrittene**
 
-- **„Vor Gott“ oder „vor die Richter“?** (el ha-elohim, אֶל־הָאֱלֹהִים) Das Wort heißt sonst „Gott“. Raschi zur Stelle erklärt: „zum Gericht“, Raschbam: „Richter“. Die andere Deutung bleibt beim gewöhnlichen Sinn: Der Knecht tritt an einem Heiligtum vor Gott. Das hält Sarna für wahrscheinlich, und auch HALOT ordnet die Stelle bei „Gott“ ein. Die Septuaginta verbindet beides: „zum Gerichtsort Gottes“. **Davon hängt ab, ob der Knecht seinen Entschluss vor einem Gericht erklärt oder an einem heiligen Ort.**
+- **„Vor Gott“ oder „vor die Richter“?** (el ha-elohim, אֶל־הָאֱלֹהִים) Das Wort heißt sonst „Gott“. Raschi zur Stelle erklärt: „zum Gericht“, Raschbam: „Richter“. Die andere Deutung bleibt beim gewöhnlichen Sinn: Der Knecht tritt an einem Heiligtum vor Gott. Das hält Sarna für wahrscheinlich, und auch HALOT ordnet die Stelle bei „Gott“ ein. Die Septuaginta verbindet beides: „zum Gerichtsort Gottes“ (πρὸς τὸ κριτήριον τοῦ θεοῦ). **Davon hängt ab, ob der Knecht seinen Entschluss vor einem Gericht erklärt oder an einem heiligen Ort.**
 - **Übersetzungen:** „Richter“ oder „Gericht“: Targum Onkelos, Mendelssohn („göttlichen Richter“), Zunz-Bibel, Hirsch, ebenso die Peschitta. „Gott“ oder „Gottschaft“: Philippson, Goldschmidt. „Gottgericht“: Buber-Rosenzweig.
 - **„Für immer“?** (le-olam, לְעֹלָם) Raschbam versteht nach dem einfachen Sinn: sein ganzes Leben lang. Raschi erklärt: bis zum Jowel, dem fünfzigsten Jahr. Die Masora findet dafür einen Hinweis in der Schreibung (Berlin, Ms. or. quart. 9): Das Wort steht ohne Waw, weil es hier nicht „ewig“ heißt, sondern nur „bis zu seinem Jowel“. Mendelssohn schreibt diese Grenze in seine Übersetzung.
 
@@ -187,7 +187,7 @@ Schlagworte: Seltenes Wort
 
 - **„Er handelt vermessen“** (jasid, יָזִד): Hifil von זיד. Das Verb heißt auch „kochen“, wie bei Jaakows Gericht in Genesis 25,29. HALOT denkt hier an hitzigen Zorn. Das „mit List“ spricht aber für kalte Absicht.
 - **Übersetzungen:** „Vorsätzlich“: Mendelssohn. „Freveln“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. „Sinnen“, also planen: Hirsch.
-- **Wer steht am Altar?** Raschi zur Stelle: ein Priester, der gerade dienen will. Die Septuaginta ergänzt wohl „und er flieht“. Sie denkt an einen Täter, der dort Schutz sucht.
+- **Wer steht am Altar?** Raschi zur Stelle: ein Priester, der gerade dienen will. Die Septuaginta ergänzt wohl „und er flieht“ (καὶ καταφύγῃ). Sie denkt an einen Täter, der dort Schutz sucht.
 
 Schlagworte: Wortwahl
 
@@ -211,7 +211,7 @@ Schlagworte: Wortwahl
 
 - **„Und“ oder „oder“?** (u-mecharo we-nimza we-jado, וּמְכָרוֹ וְנִמְצָא בְיָדוֹ) Zweimal „und“ kann „*ob* … *oder*“ heißen: ob er ihn verkauft hat *oder* noch bei sich hat (Joüon S. 605). Raschi zur Stelle versteht beides zusammen: Zeugen sahen, dass er ihn stahl und verkaufte, und schon *vorher* war der Mensch in seiner Hand gefunden worden. **Davon hängt ab, ob schon der Raub allein den Tod bringt oder erst der Verkauf.**
 - **Übersetzungen:** „*Oder*“, „*ob … oder*“ und Ähnliches: Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. Beides zusammen: Mendelssohn („vorher in seiner Gewalt“), Zunz-Bibel, Hirsch.
-- **„Einen Menschen“:** Targum Onkelos und die Septuaginta sagen „einen von den Söhnen Jisraels“. So steht es in Deuteronomium 24,7.
+- **„Einen Menschen“:** Targum Onkelos und die Septuaginta sagen „einen von den Söhnen Jisraels“ (τινα τῶν υἱῶν Ἰσραήλ). So steht es in Deuteronomium 24,7.
 
 Schlagworte: Übersetzungsfrage · Recht
 
@@ -286,9 +286,9 @@ Schlagworte: Recht · Verdoppeltes Verb
 **Für Fortgeschrittene**
 
 - **„Ihre Kinder gehen ab“** (we-jaz'u jeladeha, וְיָצְאוּ יְלָדֶיהָ): Wörtlich „ihre Kinder gehen hinaus“. Die Mehrzahl lässt die Zahl unbestimmt (Gesenius § 124o). Der samaritanische Text hat die Einzahl.
-- **„Unglück“** (ason, אָסוֹן): Außer hier und in Vers 23 steht das Wort nur dort, wo Jaakow um Binjamin fürchtet (Genesis 42,4; 42,38; 44,29). HALOT: „tödlicher Unfall“. Der Satz sagt nicht, *wen* es trifft. Raschi und Raschbam: die Frau. Dann ist das Kind verloren und wird mit Geld ersetzt. Die Septuaginta bezieht den Satz auf das Kind: „wenn es noch nicht ausgebildet ist“. **Davon hängt ab, ob erst der Tod der Frau oder schon der Tod des Kindes „Leben für Leben“ fordert.**
+- **„Unglück“** (ason, אָסוֹן): Außer hier und in Vers 23 steht das Wort nur dort, wo Jaakow um Binjamin fürchtet (Genesis 42,4; 42,38; 44,29). HALOT: „tödlicher Unfall“. Der Satz sagt nicht, *wen* es trifft. Raschi und Raschbam: die Frau. Dann ist das Kind verloren und wird mit Geld ersetzt. Die Septuaginta bezieht den Satz auf das Kind: „wenn es noch nicht ausgebildet ist“ (μὴ ἐξεικονισμένον). **Davon hängt ab, ob erst der Tod der Frau oder schon der Tod des Kindes „Leben für Leben“ fordert.**
 - **Übersetzungen:** Tod: Targum Onkelos, Hirsch. „Lebensgefahr“: Zunz-Bibel. „Unglück“ oder „Schaden“: Mendelssohn, Philippson, Goldschmidt. „Das Ärgste“: Buber-Rosenzweig.
-- **„Durch die Richter“** (bi-felilim, בִּפְלִלִים): *Pelilim* steht nur dreimal im Tanach. Meist versteht man „Richter“. Dann prüft das Gericht, was der Ehemann fordert. Sarna folgt der Septuaginta: „nach Schätzung“. Auch HALOT führt diese Deutung an.
+- **„Durch die Richter“** (bi-felilim, בִּפְלִלִים): *Pelilim* steht nur dreimal im Tanach. Meist versteht man „Richter“. Dann prüft das Gericht, was der Ehemann fordert. Sarna folgt der Septuaginta: „nach Schätzung“ (μετὰ ἀξιώματος). Auch HALOT führt diese Deutung an.
 
 Schlagworte: Übersetzungsfrage · Seltene Wörter · Recht
 
@@ -375,7 +375,7 @@ Schlagworte: Objektzeichen · Recht
 
 - **Unterfall mit *im*:** Vers 28 begann mit *ki*, dieser mit *im*. Derselbe Fall geht unter schwereren Umständen weiter (Waltke S. 637 Anm.).
 - **„Es wurde gewarnt“** (we-hu'ad, וְהוּעַד): Hofal von עוד, verwandt mit *ed*, „Zeuge“. Raschi: eine Warnung vor Zeugen.
-- **„Er hütet es nicht“** (we-lo jischmerennu, וְלֹא יִשְׁמְרֶנּוּ): Die Septuaginta las wohl ישמידנו: „und er *beseitigt* es nicht“. Der Unterschied ist nur Dalet statt Resch. **Davon hängt ab, ob der Besitzer das Rind einsperren oder schlachten musste.**
+- **„Er hütet es nicht“** (we-lo jischmerennu, וְלֹא יִשְׁמְרֶנּוּ): Die Septuaginta las wohl ישמידנו: „und er *beseitigt* es nicht“ (μὴ ἀφανίσῃ αὐτόν). Der Unterschied ist nur Dalet statt Resch. **Davon hängt ab, ob der Besitzer das Rind einsperren oder schlachten musste.**
 - **„Auch sein Besitzer wird getötet“** (we-gam be'alaw jumat, וְגַם־בְּעָלָיו יוּמָת): Mehrzahlform, aber Verb in der Einzahl (Joüon S. 518). Raschi zur Stelle versteht: durch den Himmel, nicht durch ein Gericht. Vers 30 erlaubt ja ein Lösegeld.
 - **Übersetzungen:** „Getötet“ oder „muß sterben“: Philippson, Goldschmidt, Buber-Rosenzweig. „Verwirkt“ oder „todesschuldig“: Zunz-Bibel, Hirsch. Er „sollte“ sterben: Mendelssohn.
 

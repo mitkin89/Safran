@@ -39,7 +39,7 @@ Schlagworte: Dichtung · Parallelismus
 - **Übersetzungen:** „Bevorzugt“: Hirsch. „Ragend“: Buber-Rosenzweig. Sie nehmen das Wort in Vers 4 wieder auf („ragest nimmer“), denn auch im Hebräischen ist es dieselbe Wurzel. Hamilton liest nicht „Würde“, sondern „*Vollmacht*“. Dafür zählt er das Resch am Ende von *jeter* auch zum nächsten Wort. Targum Onkelos nennt drei Anteile, die Reuwen zustanden: Erstgeburt, Priestertum und Königtum.
 - **„Macht“** (as, עָז): Eigentlich *os*. Am Versende wird der Vokal hier zu a (Joüon S. 97, siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Das Wort für „stark“ in Vers 7 klingt fast gleich.
 - **Kein Verb im ganzen Vers:** Er reiht nur Titel aneinander. Der Bruch kommt mit Vers 4.
-- **Lob oder Tadel?** Die Septuaginta hört schon hier den Vorwurf: „hart im Betragen, hart und eigenwillig“. Im Hebräischen klingt die Zeile wie ein Ehrentitel.
+- **Lob oder Tadel?** Die Septuaginta hört schon hier den Vorwurf: „hart im Betragen, hart und eigenwillig“ (σκληρὸς φέρεσθαι καὶ σκληρὸς αὐθάδης). Im Hebräischen klingt die Zeile wie ein Ehrentitel.
 
 ## Genesis 49,4
 
@@ -54,7 +54,7 @@ Schlagworte: Dichtung · Parallelismus
 - **„Auf mein Lager stieg *er*“** (ala, עָלָה): Eben noch „du“, jetzt „er“. Jaakow scheint sich von Reuwen abzuwenden. Der samaritanische Text hat an dieser Stelle dieselbe Form.
 - **Was wurde entweiht?** Nach „da hast du entweiht“ (chillalta, חִלַּלְתָּ) setzen die Akzente eine Trennung. So bleibt offen, was genau das Objekt ist. In 1 Chronik 5,1 ist es das „Lager seines Vaters“.
 - **Übersetzungen:** „Mein *Lager*“: Alter, Wenham. „*Den*, der mein Lager bestieg“: Hirsch, Buber-Rosenzweig. „Das Lager seiner *Nebenfrau*“: Hamilton. Er teilt die Buchstaben anders ein und liest „Lager der Steingeiß“. So heißt in Sprüche 5,19 die eigene Frau.
-- **„Du“ statt „er“:** Septuaginta und Peschitta bleiben beim „du“: „du bist hinaufgestiegen“. Alter folgt ihnen. Wenham sieht darin nur eine Deutung, keinen anderen Text. Nach Mathews ist der harte Wechsel in Gedichten nicht ungewöhnlich.
+- **„Du“ statt „er“:** Septuaginta und Peschitta bleiben beim „du“: „du bist hinaufgestiegen“ (ἀνέβης). Alter folgt ihnen. Wenham sieht darin nur eine Deutung, keinen anderen Text. Nach Mathews ist der harte Wechsel in Gedichten nicht ungewöhnlich.
 
 Schlagworte: Wortspiel · Personenwechsel
 
@@ -67,13 +67,13 @@ Schlagworte: Wortspiel · Personenwechsel
 
 **Für Fortgeschrittene**
 
-- **Ein unbekanntes Wort** (mecherotehem, מְכֵרֹתֵיהֶם): Es kommt nur hier vor. Die Bedeutung ist unsicher. HALOT denkt an „Plan, Rat“ und nennt noch einen anderen Vorschlag: „Beschneidungsmesser“, passend zu 34,15. Andere übersetzen „Waffen“. Raschi zur Stelle vergleicht ein griechisches Wort für „Schwert“ und nennt daneben die Ableitung von „Herkunft“. Sarna und Alter erwägen die Wurzel „verkaufen“ (מכר): „Waren“ oder „Gewerbe“. Das wäre bittere Ironie, denn in 34,10 bieten die Leute von Schechem Handel an. **Davon hängt ab, ob ihre *Waffen* Gewalt sind oder ob Gewalt in ihrer *Art* liegt.**
+- **Ein unbekanntes Wort** (mecherotehem, מְכֵרֹתֵיהֶם): Es kommt nur hier vor. Die Bedeutung ist unsicher. HALOT denkt an „Plan, Rat“ und nennt noch einen anderen Vorschlag: „Beschneidungsmesser“, passend zu 34,15. Andere übersetzen „Waffen“. Raschi zur Stelle vergleicht ein griechisches Wort für „Schwert“ (μάχαιρα) und nennt daneben die Ableitung von „Herkunft“. Sarna und Alter erwägen die Wurzel „verkaufen“ (מכר): „Waren“ oder „Gewerbe“. Das wäre bittere Ironie, denn in 34,10 bieten die Leute von Schechem Handel an. **Davon hängt ab, ob ihre *Waffen* Gewalt sind oder ob Gewalt in ihrer *Art* liegt.**
 - **Übersetzungen:** Waffen oder Schwerter: Wenham, NJPS, NIV, NRSV. „Gewerbe“: Alter. „Bewerbungen“: Hirsch. „Karste“, also Hacken: Buber-Rosenzweig. „Im Land ihres Aufenthalts“: Targum Onkelos. Hamilton denkt an Menschen, mit denen man einen Bund „schneidet“ (karat, כָּרַת): „Ihre *Bundespartner* behandelten sie gewalttätig.“ Das passt zum Vertrag mit Schechem in Kapitel 34.
 
 **Für Profis**
 
 - **Werkzeuge oder eine Tat?**
-  - *Lesarten:* „*Werkzeuge* der Gewalt“ (כלי) hat der hebräische Text. „Sie *vollendeten*“ (כלו) steht im Samaritaner. So verstand es auch die Septuaginta: „sie vollbrachten Unrecht“.
+  - *Lesarten:* „*Werkzeuge* der Gewalt“ (כלי) hat der hebräische Text. „Sie *vollendeten*“ (כלו) steht im Samaritaner. So verstand es auch die Septuaginta: „sie vollbrachten Unrecht“ (συνετέλεσαν ἀδικίαν).
   - *Wie kam es dazu?* Jod und Waw sahen in alten Handschriften fast gleich aus.
   - *Urteil:* Hamilton folgt den beiden Zeugen und versteht das Verb als „vernichten“: „*Brüder* haben sie vernichtet.“ Wenham bleibt beim hebräischen Text. **Einmal beschreibt der Vers, wie die beiden sind, einmal, was sie getan haben.**
 
@@ -84,7 +84,7 @@ Schlagworte: Seltenes Wort · Textvarianten
 **Für Anfänger**
 
 - **„Ihr Kreis“** (sod, סוֹד): Eine vertraute Runde und auch das, was dort beraten wird.
-- **„Meine Seele“ und „meine Ehre“** (nafschi, נַפְשִׁי; kewodi, כְּבֹדִי): Beide stehen für „ich“. Die Septuaginta las dieselben Buchstaben als *kewedi*, „meine Leber“.
+- **„Meine Seele“ und „meine Ehre“** (nafschi, נַפְשִׁי; kewodi, כְּבֹדִי): Beide stehen für „ich“. Die Septuaginta las dieselben Buchstaben als *kewedi*, „meine Leber“ (τὰ ἥπατά μου).
 
 **Für Fortgeschrittene**
 
@@ -97,7 +97,7 @@ Schlagworte: Seltenes Wort · Textvarianten
 **Für Profis**
 
 - **Stier oder Mauer?**
-  - *Lesarten:* „Sie lähmten einen *Stier*“ (שׁוֹר) lesen die Masoreten und die Septuaginta. „Sie rissen eine *Mauer* nieder“ (שׁוּר) haben Targum Onkelos, die Peschitta, Aquila und Symmachus.
+  - *Lesarten:* „Sie lähmten einen *Stier*“ (ἐνευροκόπησαν ταῦρον, שׁוֹר) lesen die Masoreten und die Septuaginta. „Sie rissen eine *Mauer* nieder“ (שׁוּר) haben Targum Onkelos, die Peschitta, Aquila und Symmachus (τεῖχος).
   - *Wie kam es dazu?* Die Buchstaben sind dieselben: שור. Nur der Vokal wechselt. Auch das Verb kann beides heißen, „lähmen“ und „ausreißen“.
   - *Urteil:* Alter entscheidet sich für die Mauer: Erbeutete Rinder zu lähmen, wäre töricht, und in 34,28 werden sie weggeführt. Wenham wendet ein: Von einer eingerissenen Mauer erzählt Kapitel 34 auch nichts. Er denkt beim „Stier“ an einen Menschen, einen Fürsten von Schechem oder Jaakow selbst. Mathews bleibt beim Tier: Die Brüder hätten nach dem Überfall auch Rinder gelähmt.
 
@@ -160,16 +160,16 @@ Schlagworte: Bildsprache · Personenwechsel
 
 - **„Zwischen seinen Füßen weg“** (mi-ben raglaw, מִבֵּין רַגְלָיו): Entweder hält der sitzende Herrscher den Stab zwischen den Füßen. Auch HALOT versteht *mechokek* hier als Herrscherstab. Oder es ist eine Umschreibung für Nachkommen, vergleiche Deuteronomium 28,57.
 - **Übersetzungen zu „Stab“ und „Füße“** (mechokek, מְחֹקֵק): Ein Herrscherstab: Alter, Wenham, Hamilton, Buber-Rosenzweig („Richtstab“). Ein Schreibgriffel für Gesetze: Hirsch. Ein Mensch, ein „Schreiber“, aus den *Nachkommen*: Targum Onkelos. Auch Wenham denkt bei den „Füßen“ an Nachkommen, Hamilton an die wirklichen Füße.
-- **„Bis Schilo kommt“** (Schilo, שִׁילוֹ): Das Wort ist bis heute ungeklärt. Vier Deutungen stehen nebeneinander. Erstens: „bis der kommt, *dem es gehört*“, gelesen als *schello*. So lasen die Septuaginta und die Peschitta. HALOT zieht diese Deutung wegen der alten Übersetzungen vor, nennt eine sichere Entscheidung aber schwierig. Ähnlich klingt Ezechiel 21,32. Zu den Textzeugen siehe unten. Zweitens: ein Name. Im Talmud (Sanhedrin 98b) heißt der Messias so. Drittens: „Geschenk für ihn“, zerlegt in *schai lo*. Das führt Raschi zur Stelle als Midrasch an. Viertens: „bis er in die Stadt Schilo kommt“.
+- **„Bis Schilo kommt“** (Schilo, שִׁילוֹ): Das Wort ist bis heute ungeklärt. Vier Deutungen stehen nebeneinander. Erstens: „bis der kommt, *dem es gehört*“, gelesen als *schello*. So lasen die Septuaginta (τὰ ἀποκείμενα αὐτῷ) und die Peschitta. HALOT zieht diese Deutung wegen der alten Übersetzungen vor, nennt eine sichere Entscheidung aber schwierig. Ähnlich klingt Ezechiel 21,32. Zu den Textzeugen siehe unten. Zweitens: ein Name. Im Talmud (Sanhedrin 98b) heißt der Messias so. Drittens: „Geschenk für ihn“, zerlegt in *schai lo*. Das führt Raschi zur Stelle als Midrasch an. Viertens: „bis er in die Stadt Schilo kommt“.
 - **Übersetzungen:** „Dem es zusteht“, also die Lesung *schello*: Buber-Rosenzweig, NIV, REB, ähnlich Hamilton („bis er besitzt, was ihm gehört“). „Bis man ihm *Tribut* bringt“, also *schai lo*: Alter, Wenham, Speiser, NJPS, NRSV, NAB. Jehudas letzter Nachkomme: Hirsch. Zu Targum Onkelos siehe den nächsten Punkt.
 - **Raschi und der Targum Onkelos** verbinden die erste und die zweite Deutung: Es ist der König Messias, „dem das Königtum gehört“.
 - **„Bis“** (ad ki, עַד כִּי): Luzzatto versteht *ad ki* nicht als Frist, sondern als Grad, „so sehr, dass“, wie in 41,49. Sarna wendet ein, dass die Wendung sonst nur in Erzählungen steht. **Davon hängt ab, ob Jehudas Herrschaft dann endet oder erst ihr Ziel erreicht.** Die Grammatik entscheidet das nicht.
-- **„Gehorsam der Völker“** (jikkehat, יִקְּהַת): Ein seltenes Wort. Es steht nur noch in Sprüche 30,17. Septuaginta und Peschitta dachten an „hoffen, warten“ (קוה): Auf ihn *warten* die Völker.
+- **„Gehorsam der Völker“** (jikkehat, יִקְּהַת): Ein seltenes Wort. Es steht nur noch in Sprüche 30,17. Septuaginta (προσδοκία) und Peschitta dachten an „hoffen, warten“ (קוה): Auf ihn *warten* die Völker.
 
 **Für Profis**
 
 - **Schilo oder „dem es gehört“?**
-  - *Lesarten:* Der hebräische Text hat שילה mit Jod, der Samaritaner שלה ohne Jod. „Was ihm gehört“ oder „dem es gehört“ verstehen die Septuaginta, die Peschitta und Targum Onkelos. Auch eine Auslegung aus Qumran (4Q252) spricht hier vom Messias, dem das Königtum gegeben ist.
+  - *Lesarten:* Der hebräische Text hat שילה mit Jod, der Samaritaner שלה ohne Jod. „Was ihm gehört“ oder „dem es gehört“ verstehen die Septuaginta (τὰ ἀποκείμενα αὐτῷ), die Peschitta und Targum Onkelos. Auch eine Auslegung aus Qumran (4Q252) spricht hier vom Messias, dem das Königtum gegeben ist.
   - *Wie kam es dazu?* Ohne Jod kann man das Wort als *schello* lesen, „was sein ist“. Ein He am Ende stand früher auch für „sein“, wie in Vers 11.
   - *Urteil:* Mathews zieht *schello* vor, weil so viele Zeugen es stützen. Er und Wenham nennen aber den Einwand: Warum hätte jemand ein klares Wort durch das dunkle „Schilo“ ersetzt? Wenham behält deshalb die Buchstaben und teilt sie: *schai lo*, „Tribut für ihn“. Hamilton übersetzt wie die Septuaginta, nennt die Wendung aber sprachlich ohne Beispiel.
 - **Füße oder Fahnen?**
@@ -204,7 +204,7 @@ Schlagworte: Alte Formen · Dichtung
 **Für Fortgeschrittene**
 
 - **„Dunkel“, „rot“ oder „trübe“?** (chachlili, חַכְלִילִי): Das Wort steht nur hier. Ein verwandtes Nomen beschreibt in Sprüche 23,29 die Augen von Trinkern. Raschi zur Stelle denkt an „rot“.
-- **Übersetzungen:** „Dunkel“: Alter, Wenham, Hamilton, NIV, nach einem akkadischen Verb für „dunkel sein“. „Glühend“: Hirsch. „Funkelnd“: Buber-Rosenzweig, ebenso HALOT nach der Septuaginta. HALOT nennt als Gegenmeinung „dunkel, trübe“.
+- **Übersetzungen:** „Dunkel“: Alter, Wenham, Hamilton, NIV, nach einem akkadischen Verb für „dunkel sein“. „Glühend“: Hirsch. „Funkelnd“: Buber-Rosenzweig, ebenso HALOT nach der Septuaginta (χαροποί). HALOT nennt als Gegenmeinung „dunkel, trübe“.
 - **„Von Wein“ oder „mehr als Wein“?** (mi-jajin, מִיָּיִן): *Min* nennt die Ursache oder den Vergleich. Für die Ursache entscheidet sich Luzzatto, für den Vergleich Alter und Sarna. **Davon hängt ab, ob der Vers sagt: „vom Wein dunkle Augen, von Milch weiße Zähne“, oder: „dunkler als Wein, weißer als Milch“.** Das erste beschreibt den Reichtum des Landes, das zweite die Schönheit des Mannes.
 - **Übersetzungen:** „*Von* Wein“: Buber-Rosenzweig, RSV, NJB. „*Als* Wein, *als* Milch“: Hirsch, Alter, Wenham, Hamilton, NIV.
 
@@ -220,7 +220,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **„Seine Seite“** (jarchato, יַרְכָתוֹ): Eigentlich „Flanke“. Hier ist es die Grenze des Stammes.
-- **„*Gegen* Zidon hin“** (al, עַל): Der samaritanische Text, die Septuaginta, die Peschitta und Targum Onkelos haben *ad*, „*bis* Zidon“. Dann reicht das Gebiet deutlich bis dorthin. Hamilton übersetzt nur „*bei* Zidon“. Die Masora kennt die Frage: „Neunmal erwartet man *ad*, gelesen wird *al*“ (Berlin, Ms. or. quart. 9). Sie warnt damit, den Text zu ändern.
+- **„*Gegen* Zidon hin“** (al, עַל): Der samaritanische Text, die Septuaginta, die Peschitta und Targum Onkelos haben *ad*, „*bis* Zidon“ (ἕως Σιδῶνος). Dann reicht das Gebiet deutlich bis dorthin. Hamilton übersetzt nur „*bei* Zidon“. Die Masora kennt die Frage: „Neunmal erwartet man *ad*, gelesen wird *al*“ (Berlin, Ms. or. quart. 9). Sie warnt damit, den Text zu ändern.
 - **Übersetzungen:** Sewulun *wohnt* am Ufer der Schiffe: Buber-Rosenzweig, Alter, Hamilton. Er *wird selbst* zum Hafen für sie: Hirsch, Wenham, NIV. Im Hebräischen steht nur: „und er an das Ufer von Schiffen“.
 - **Verwandter Satz:** Richter 5,17 sagt fast dasselbe über Ascher: „Er saß am Ufer der Meere.“
 
@@ -241,7 +241,7 @@ Schlagworte: Übersetzungsfrage
 **Für Profis**
 
 - **Esel oder Begehren?**
-  - *Lesarten:* Der hebräische Text beginnt „Jissachar ist ein knochiger *Esel*“ (חמר גרם). Die Septuaginta kennt keinen Esel: „Jissachar *begehrte* das Gute.“
+  - *Lesarten:* Der hebräische Text beginnt „Jissachar ist ein knochiger *Esel*“ (חמר גרם). Die Septuaginta kennt keinen Esel: „Jissachar *begehrte* das Gute.“ (τὸ καλὸν ἐπεθύμησεν)
   - *Wie kam es dazu?* Sie las am Ende des ersten Wortes ein Dalet statt eines Resch: חמד, „begehren“, statt חמר, „Esel“. Beide Buchstaben unterscheidet nur eine Ecke.
   - *Urteil:* Hamilton bleibt beim Esel, denn unter den alten Übersetzungen hat nur die Septuaginta etwas anderes. Auch Wenham und Mathews sprechen vom Esel. **Die Septuaginta spricht vom Charakter des Stammes, der hebräische Text malt zuerst ein Tier.**
 
@@ -260,7 +260,7 @@ Schlagworte: Bildsprache · Seltenes Wort · Textvarianten
 - **„Gut“ ist männlich, „Ruhe“ weiblich:** Man kann verstehen „dass sie etwas Gutes ist“. Der samaritanische Text gleicht an und schreibt „gut“ weiblich.
 - **„Zum dienenden Fronarbeiter“** (le-mas owed, לְמַס־עֹבֵד): *Mas* ist Zwangsarbeit. In Josua 16,10 sagt dieselbe Wendung, was mit unterworfenen Kenaanitern geschieht. Ob der Ausdruck hier tadelt oder nur beschreibt, bleibt offen.
 - **Übersetzungen zu „Ruhe“** (menucha, מְנֻחָה): Ein *Ort*: Wenham, Alter, Hamilton, NIV. Ein *Zustand*, „Ruhe“: Buber-Rosenzweig. „Muße“: Hirsch.
-- **Übersetzungen:** Jissachar wird *Knecht*: Buber-Rosenzweig („Fronknecht“), Alter, Wenham, NIV. Er wird ein *arbeitender Mann*: Hamilton. Er gibt sich „zum Tribut des *Ackerbauers*“ hin: Hirsch. Hamiltons Gründe: Die Septuaginta sagt „Bauer“, und nirgends sonst geht jemand freiwillig in den Frondienst. **Davon hängt ab, ob der Vers spottet oder lobt.**
+- **Übersetzungen:** Jissachar wird *Knecht*: Buber-Rosenzweig („Fronknecht“), Alter, Wenham, NIV. Er wird ein *arbeitender Mann*: Hamilton. Er gibt sich „zum Tribut des *Ackerbauers*“ hin: Hirsch. Hamiltons Gründe: Die Septuaginta sagt „Bauer“ (γεωργός), und nirgends sonst geht jemand freiwillig in den Frondienst. **Davon hängt ab, ob der Vers spottet oder lobt.**
 
 Schlagworte: Kongruenz · Übersetzungsfrage
 
@@ -339,7 +339,7 @@ Schlagworte: Namen · Wortspiel
 **Für Profis**
 
 - **Ein Buchstabe zwischen zwei Versen**
-  - *Lesarten:* Im hebräischen Text endet Vers 19 mit „Ferse“ (עקב), und Vers 20 beginnt mit „*von* Ascher“ (מאשר). Der Samaritaner teilt ebenso. Die Septuaginta und die Peschitta beginnen einfach mit „Ascher“ (אשר). Vers 19 endet dann mit „*ihre* Ferse“ (עקבם).
+  - *Lesarten:* Im hebräischen Text endet Vers 19 mit „Ferse“ (עקב), und Vers 20 beginnt mit „*von* Ascher“ (מאשר). Der Samaritaner teilt ebenso. Die Septuaginta und die Peschitta beginnen einfach mit „Ascher“ (Ἀσήρ, אשר). Vers 19 endet dann mit „*ihre* Ferse“ (αὐτῶν κατὰ πόδας, עקבם).
   - *Wie kam es dazu?* Die Buchstabenfolge ist gleich: עקבמאשר. In alten Handschriften war die Grenze zwischen zwei Wörtern nicht immer deutlich. So rutschte das Mem auf die andere Seite.
   - *Urteil:* Alter, Wenham und Hamilton folgen der Septuaginta. Hamiltons Grund: Auch die anderen Sprüche beginnen mit dem bloßen Namen.
 
@@ -355,8 +355,8 @@ Schlagworte: Kongruenz · Textvarianten
 
 - **„Schöne Worte“** (imre schafer, אִמְרֵי־שָׁפֶר): *Schefer*, „Schönheit“, steht nur hier.
 - **Wer gibt sie?** „Der gibt“ (ha-noten, הַנֹּתֵן) ist männlich. Es gehört also zu Naftali und nicht zur Hirschkuh.
-- **Tier oder Baum?** Die Septuaginta las das erste Wort als Baum und das spätere als „Zweige“. Dieselben Buchstaben lassen das zu. Die Peschitta machte aus der „losgelassenen Hirschkuh“ einen „schnellen Boten“. HALOT erwägt für *imre* auch „Lämmer“, also schöne Junge, und „Zweige“, also ein verzweigtes Geweih. **Davon hängt ab, ob der Vers Redekunst, einen Baum oder eine Hirschkuh mit ihren Jungen beschreibt.**
-- **Übersetzungen:** Eine Hirschkuh mit schönen *Jungen*: Alter, Hamilton, NIV, NRSV. Eine Hirschkuh, die *Worte* gibt: Buber-Rosenzweig („Wohllaut-Sprüche“). Ein *Baum* mit schönen Zweigen: NEB, wie die Septuaginta. „Ein rehgleicher Bote“: Hirsch, nah an der Peschitta. Wenham wagt etwas Neues: Naftali ist *frei geboren* und bekommt doch „Kitze der *Hürde*“. Aus dem wilden Tier wird ein zahmes. Hürde heißt es nach einer akkadischen Wendung.
+- **Tier oder Baum?** Die Septuaginta las das erste Wort als Baum (στέλεχος) und das spätere als seinen „Ertrag“ (γενήματι). Dieselben Buchstaben lassen das zu. Die Peschitta machte aus der „losgelassenen Hirschkuh“ einen „schnellen Boten“. HALOT erwägt für *imre* auch „Lämmer“, also schöne Junge, und „Zweige“, also ein verzweigtes Geweih. **Davon hängt ab, ob der Vers Redekunst, einen Baum oder eine Hirschkuh mit ihren Jungen beschreibt.**
+- **Übersetzungen:** Eine Hirschkuh mit schönen *Jungen*: Alter, Hamilton, NIV, NRSV. Eine Hirschkuh, die *Worte* gibt: Buber-Rosenzweig („Wohllaut-Sprüche“). Ein *Baum* mit schönen Zweigen: NEB, ähnlich die Septuaginta. „Ein rehgleicher Bote“: Hirsch, nah an der Peschitta. Wenham wagt etwas Neues: Naftali ist *frei geboren* und bekommt doch „Kitze der *Hürde*“. Aus dem wilden Tier wird ein zahmes. Hürde heißt es nach einer akkadischen Wendung.
 
 Schlagworte: Textvarianten · Bildsprache · Übersetzungsfrage
 
@@ -378,7 +378,7 @@ Schlagworte: Textvarianten · Bildsprache · Übersetzungsfrage
 **Für Profis**
 
 - **„Töchter schreiten“ oder „mein jüngster Sohn“?**
-  - *Lesarten:* „*Töchter schreiten* über die Mauer“ (בנות צעדה) hat der hebräische Text. Der Samaritaner hat „*mein Sohn, mein jüngster*“ (בני צעירי). Auch die Septuaginta spricht vom jüngsten Sohn und fährt fort: „Kehre zu mir zurück!“
+  - *Lesarten:* „*Töchter schreiten* über die Mauer“ (בנות צעדה) hat der hebräische Text. Der Samaritaner hat „*mein Sohn, mein jüngster*“ (בני צעירי). Auch die Septuaginta spricht vom jüngsten Sohn (υἱός μου νεώτατος) und fährt fort: „Kehre zu mir zurück!“ (πρός με ἀνάστρεψον)
   - *Wie kam es dazu?* „Schreiten“ (צעדה) und „jung“ (צעירה) unterscheidet nur Dalet oder Resch und ein Jod. Aus der „Mauer“ (שור) hörte die Septuaginta wohl „kehre um“ (שוב).
   - *Urteil:* Für Wenham weichen die beiden Zeugen stark ab. Er will den hebräischen Text so wenig wie möglich ändern. Auch Hamilton und Mathews erklären den hebräischen Wortlaut. **Im hebräischen Text ist es ein Bild, in den beiden anderen spricht ein Vater von seinem jüngsten Sohn.**
 
@@ -396,7 +396,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 - **„Und sie schossen“** (wa-robbu, וָרֹבּוּ): Die Form ist schwer zu erklären (Joüon S. 212). Der samaritanische Text hat „sie stritten mit ihm“.
 - **„Sie feindeten ihn an“** (wajistemuhu, וַיִּשְׂטְמֻהוּ): Dasselbe seltene Verb wie bei Esaws Hass auf Jaakow in 27,41. In 50,15 fürchten die Brüder genau das von Josef.
 - **Wer sind die Schützen?** Der Vers nennt keine Namen. Man kann an die Brüder denken oder an spätere Feinde des Stammes.
-- **„Schießen“ oder „streiten“?** Auch die Septuaginta denkt an Streit: „sie schmähten“. Sie leitet das Wort von ריב, „streiten“, ab. Die Peschitta hört רבב, „viel sein“: „sie wurden zahlreich“.
+- **„Schießen“ oder „streiten“?** Auch die Septuaginta denkt an Streit: „sie schmähten“ (ἐλοιδόρουν). Sie leitet das Wort von ריב, „streiten“, ab. Die Peschitta hört רבב, „viel sein“: „sie wurden zahlreich“.
 - **Übersetzungen:** „Schießen“: Buber-Rosenzweig, Alter, Wenham, NIV. „Streiten“: Hirsch, ebenso Hamilton nach der Septuaginta.
 
 ## Genesis 49,24
@@ -418,7 +418,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 **Für Profis**
 
 - **Blieb der Bogen fest, oder zerbrach er?**
-  - *Lesarten:* „Sein Bogen *blieb*“ (ותשב) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „*Zerbrochen* wurde ihr Bogen“, also der Bogen der Feinde.
+  - *Lesarten:* „Sein Bogen *blieb*“ (ותשב) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „*Zerbrochen* wurde ihr Bogen“ (συνετρίβη), also der Bogen der Feinde.
   - *Wie kam es dazu?* Ein Resch macht den Unterschied: ותשבר, „er zerbrach“. Vielleicht stand es in der Vorlage. Vielleicht hat der Übersetzer auch nur erklärt, was mit den Gegnern geschah.
   - *Urteil:* Hamilton folgt der Septuaginta, denn eben waren die Feinde die Schützen. Wenham und Mathews sehen darin eine Deutung: Der Samaritaner stimmt ja mit dem hebräischen Text überein.
 
@@ -441,7 +441,7 @@ Schlagworte: Gottesnamen · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **„Mit Schaddai“ oder „Gott Schaddai“?**
-  - *Lesarten:* „Und mit Schaddai“ (ואת שדי) hat der hebräische Text. „Und *El* Schaddai“ (ואל שדי) haben einige hebräische Handschriften und der Samaritaner. Auch die Septuaginta und die Peschitta stützen es.
+  - *Lesarten:* „Und mit Schaddai“ (ואת שדי) hat der hebräische Text. „Und *El* Schaddai“ (ואל שדי) haben einige hebräische Handschriften und der Samaritaner. Auch die Septuaginta (ὁ θεὸς ὁ ἐμός) und die Peschitta stützen es.
   - *Wie kam es dazu?* El Schaddai ist in der Genesis der gewohnte Name (17,1). Leicht setzte jemand das Gewohnte für das Ungewohnte.
   - *Urteil:* Wenham, Hamilton und Mathews behalten den hebräischen Text. Mathews nennt die andere Lesart einen Fehler. Wenham erklärt die Form aus dem Gedicht: El steht in der ersten Zeile, Schaddai in der zweiten, und das „von“ gilt für beide.
 
@@ -459,13 +459,13 @@ Schlagworte: Gottesnamen · et · Textvarianten
 - **„Meine Eltern“ oder „die ewigen Berge“?** (horaj ad, הוֹרַי עַד): Die Vokale und Akzente lesen *horaj*, „die mich empfingen“, also „meine Vorfahren“, und dann „bis zu …“. HALOT liest „Berge“ und vergleicht Habakuk 3,6, *harere ad*, „ewige Berge“. Dazu passt die nächste Zeile mit „uralte Hügel“. So las schon die Septuaginta (siehe unten). Auch Deuteronomium 33,15 nennt Berge und Hügel. Luzzatto und Sarna halten „Eltern“ auch sprachlich für kaum möglich: Das Verb meint die Schwangerschaft. **Davon hängt ab, ob der Segen den der *Vorfahren* übertrifft oder den der *Berge*.**
 - **Übersetzungen:** „Vorfahren“: Targum Onkelos, Hirsch, NJPS. „Berge“: Buber-Rosenzweig, Alter, Wenham, NIV, NRSV, NAB. Hamilton druckt beides nebeneinander. Er stützt sich auf G. Rendsburg: Das Wort klinge absichtlich doppelt. Nach vorn passt es zu „Vater“, nach hinten zu „Hügel“.
 - **„Köstliches“ oder „Grenze“?** (ta'awat, תַּאֲוַת): *Ta'awa* ist „Verlangen, Begehrtes“. Andere leiten das Wort hier von „abgrenzen“ ab: „bis an die Grenze der Hügel“, so die NJPS.
-- **Variante:** Der samaritanische Text hat „die Segnungen deines Vaters *und deiner Mutter*“, ebenso die Septuaginta.
+- **Variante:** Der samaritanische Text hat „die Segnungen deines Vaters *und deiner Mutter*“, ebenso die Septuaginta (καὶ μητρός σου).
 - **Übersetzungen zu „Nasir“** (nesir echaw, נְזִיר אֶחָיו): Der „Fürst“: Wenham, NIV. „Der Geweihte“: Buber-Rosenzweig. „Der Abgesonderte“: Targum Onkelos, Alter. „Der Enthaltsamste“: Hirsch. Hamilton lässt „Nasir“ stehen. **Davon hängt ab, ob Josef als Fürst geehrt wird oder als der, der anders lebte als seine Brüder.**
 
 **Für Profis**
 
 - **Vorfahren oder Berge?**
-  - *Lesarten:* Der hebräische Text hat הורי, „die mich empfingen“. Der Samaritaner hat הרי, das kann „Berge“ heißen. Die Septuaginta übersetzt „*beständige Berge*“. Das entspricht הררי עד, wie in Habakuk 3,6.
+  - *Lesarten:* Der hebräische Text hat הורי, „die mich empfingen“. Der Samaritaner hat הרי, das kann „Berge“ heißen. Die Septuaginta übersetzt „*beständige Berge*“ (ὀρέων μονίμων). Das entspricht הררי עד, wie in Habakuk 3,6.
   - *Wie kam es dazu?* Zwischen הורי und הררי liegt ein Buchstabe, Waw oder Resch. Dann las man *ad* als „bis“ statt als „ewig“, und der Satz bekam eine andere Teilung.
   - *Urteil:* Wenham und Alter lesen mit der Septuaginta „Berge“. Alter findet den hebräischen Text hier nicht verständlich. Hamilton hält beide Bedeutungen fest. Mathews stellt beide Lesungen vor: „Berge“ passt zu den „Hügeln“, „Vorfahren“ zum „Gott deines Vaters“ in Vers 25.
 
@@ -483,7 +483,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Parallelismus
 - **Nebensatz ohne „der“:** „Reißt“ hängt direkt an „Wolf“ und beschreibt ihn wie ein Adjektiv: „ein reißender Wolf“ (Gesenius § 155f, Joüon S. 558). Das Imperfekt nennt eine Gewohnheit (Gesenius § 107g).
 - **a statt o** (jitraf): Sonst heißt es *jitrof*. Der andere Vokal steht hier am Einschnitt des Verses (Gesenius § 29u, Joüon S. 97).
 - **„Beute“** (ad, עַד): Geschrieben wie „bis“, aber ein anderes Wort. HALOT nennt daneben nur Jesaja 9,5, mit Fragezeichen.
-- **„Beute“ oder „noch“?** Die Septuaginta las die Buchstaben עד als *od*, „noch“: „am Morgen frisst er *noch*“. Die Vokale der Masoreten ergeben „Beute“. Dazu passt die zweite Vershälfte, in der „Raub“ verteilt wird.
+- **„Beute“ oder „noch“?** Die Septuaginta las die Buchstaben עד als *od*, „noch“: „am Morgen frisst er *noch*“ (ἔτι). Die Vokale der Masoreten ergeben „Beute“. Dazu passt die zweite Vershälfte, in der „Raub“ verteilt wird.
 - **Übersetzungen zu „ein Wolf, er reißt“** (se'ew jitraf, זְאֵב יִטְרָף): Binjamin *ist* der Wolf: Buber-Rosenzweig, Alter, Wenham, Hamilton. Binjamin *zerreißt* den Wolf: Hirsch.
 
 Schlagworte: Bildsprache · Relativsatz

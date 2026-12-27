@@ -50,7 +50,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
 **4 Aber um Davids willen gibt ihm der Ewige, sein Gott, eine Leuchte in Jerusalem: Er setzt nach ihm seinen Sohn ein und lässt Jerusalem bestehen.**
 - *Welche Frage beantwortet der Vers?* Wenn dieser König so schlecht war, warum verlor sein Haus dann nicht den Thron wie die Häuser im Norden? Die Antwort: Davids Verdienst trägt die Enkel (Daʿat Mikra, Olam ha-Tanach, Alex Israel).
 - *Ist das nicht ungerecht gegenüber dem Norden?* Olam ha-Tanach erklärt den Unterschied so: Jerowam kam nicht auf den Thron, weil er selbst etwas geleistet hatte. Er war Gottes Werkzeug, um Davids Haus zu demütigen, „aber nicht für alle Zeit“ (11,39). Ein „festes Haus“ war ihm freilich auch angeboten worden, wenn er auf Gott gehört hätte (11,38).
-- *Was ist die „Leuchte“?* *Nir* (נִיר). Achija hatte sie Davids Haus versprochen (11,36). Die meisten denken an eine Lampe, die nicht verlischt, Daʿat Mikra einfach an das Königtum in Jerusalem. Ralbag versteht darunter gepflügtes Land, auf dem etwas wachsen soll. Gewachsen ist in seinen Augen Asa. In der Septuaginta steht „ein Rest“. Mehr dazu bei 11,36.
+- *Was ist die „Leuchte“?* *Nir* (נִיר). Achija hatte sie Davids Haus versprochen (11,36). Die meisten denken an eine Lampe, die nicht verlischt, Daʿat Mikra einfach an das Königtum in Jerusalem. Ralbag versteht darunter gepflügtes Land, auf dem etwas wachsen soll. Gewachsen ist in seinen Augen Asa. In der Septuaginta steht „ein Rest“ (κατάλειμμα). Mehr dazu bei 11,36.
 - *Wem gibt Gott die Leuchte?* „Ihm“, *lo* (לוֹ), könnte Awijam sein oder schon Rechawam (beides bei Daʿat Mikra).
 - *Warum wird auch die Stadt genannt?* „Jerusalem bestehen lassen“, *le-haamid et Jeruschalajim* (לְהַעֲמִיד אֶת־יְרוּשָׁלִָם), steht so nur hier (Cogan). Wie Gott den Pharao „stehen ließ“, *heemadticha* (הֶעֱמַדְתִּיךָ, Ex 9,16), so bewahrt er Jerusalem als Stadt der Könige und des Tempels (Daʿat Mikra). Solange einer aus Davids Haus dort regiert, bleibt auch der Tempel, den Davids Haus gebaut hat. So der Kommentar Mezudot (bei Olam ha-Tanach).
 
@@ -88,7 +88,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
   - Sie hat ihn aufgezogen: So Ralbag. Der Text sagt das zu Asas Ehre. Er wuchs bei ihr auf und lernte trotzdem nichts von dem, was sie tat.
   - Eine andere Frau mit demselben Namen: So Rabbi Awraham, der Sohn des Maimonides (bei Daʿat Mikra).
   - Ein Einwand: Alter und Cogan finden für „Mutter“ im Sinn von „Großmutter“ keinen sicheren Beleg und lassen die Schwierigkeit stehen.
-  - Ein anderer Name: In der Septuaginta heißt Asas Mutter Ana, Tochter Awischaloms (auch in V. 13). Dort gibt es das Problem nicht.
+  - Ein anderer Name: In der Septuaginta heißt Asas Mutter Ana (Ἀνά), Tochter Awischaloms (auch in V. 13). Dort gibt es das Problem nicht.
 
 **11 Asa tut, was in den Augen des Ewigen recht ist, wie sein Vorfahr David.**
 - *Der erste, der gelobt wird:* Seit Schlomos guter Zeit hat das Buch von keinem König so gesprochen (Helfgot). Nur wenige Könige von Jehuda bekommen dieses Lob. Von einem wirklichen Aufräumen im Gottesdienst wird nur bei dreien erzählt: Asa, Chiskijahu und Joschijahu (Cogan).
@@ -116,7 +116,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
   - Es entsetzt: So Alter, Cogan und Olam ha-Tanach. Das sei kein Name für die Figur, sondern ein Urteil über sie, wie bei den „Kotgötzen“ in V. 12.
   - Es sollte Ehrfurcht wecken: So eine zweite Deutung (bei Daʿat Mikra). Die Anbeter zitterten davor.
   - Es war unzüchtig: So der Talmud (Avoda Sara 44a), der an das Bild eines männlichen Gliedes denkt.
-  - Kein Bild, sondern ein Fest: Die Septuaginta sagt, sie habe „eine Zusammenkunft in ihrem Hain“ abgehalten, die Peschitta spricht von einem Fest für ihre Gottheit. Vielleicht wussten die Übersetzer nicht mehr genau, was das Wort bedeutet.
+  - Kein Bild, sondern ein Fest: Die Septuaginta sagt, sie habe „eine Zusammenkunft in ihrem Hain“ (σύνοδον ἐν τῷ ἄλσει αὐτῆς) abgehalten, die Peschitta spricht von einem Fest für ihre Gottheit. Vielleicht wussten die Übersetzer nicht mehr genau, was das Wort bedeutet.
 - *Wer war Aschera?* Eine große Göttin der Kanaaniter, bekannt aus den Texten von Ugarit. *Aschera* (hier לָאֲשֵׁרָה, „für die Aschera“) nannte man auch den Baum oder Pfahl, der bei ihrem Altar stand (Cogan; mehr zu Ri 6,25). Weil Asa das Bild „umhaut“, *wa-jichrot* (וַיִּכְרֹת), war es wohl aus Holz und vielleicht im Boden befestigt (Olam ha-Tanach, Daʿat Mikra).
 - *Warum im Kidrontal?* Verbrennen verlangt die Tora (Dtn 7,5.25). Das Kidrontal lag außerhalb der Stadt. Dort begrub man Tote und warf Unreines hin, und im Winter spülte der Bach die Asche fort (Daʿat Mikra, Cogan). Joschijahu tat später am selben Ort dasselbe (2 Kön 23,4–6). Der Talmud diskutiert, ob die Asche eines Götzen nicht den Boden düngen würde und jemand davon Nutzen hätte. Die Antwort: Im Kidrontal wächst nichts, jedenfalls nicht überall (Avoda Sara 44a).
 - *Fiel ihm das schwer?* „Sogar“, *we-gam* (וְגַם): Das kleine Wort zeigt, dass Asa vor niemandem Halt machte, auch nicht vor der mächtigsten Frau seines Hauses (Daʿat Mikra). Er nimmt ihr das Amt, aber nicht das Leben.
@@ -168,10 +168,10 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
 - *Gab es diesen Bund wirklich?*
   - Ja: So überlegen Cogan und Daʿat Mikra. Vielleicht hatte schon Awijam sich gegen Jerowam mit Damaskus verbündet.
   - Es ist Diplomatie: So Olam ha-Tanach. Man redet einander so an, wenn man etwas will. Immerhin spricht Asa als Gleicher. Sein Nachfahr Achas wird sich dem König von Assyrien als „dein Knecht und dein Sohn“ andienen (2 Kön 16,7).
-  - Es ist erst ein Vorschlag: „Es sei ein Bund!“ So kann man die Worte *berit beni u-wenecha* (בְּרִית בֵּינִי וּבֵינֶךָ) auch verstehen (Daʿat Mikra). Die Septuaginta übersetzt entsprechend: „Schließe einen Bund!“
+  - Es ist erst ein Vorschlag: „Es sei ein Bund!“ So kann man die Worte *berit beni u-wenecha* (בְּרִית בֵּינִי וּבֵינֶךָ) auch verstehen (Daʿat Mikra). Die Septuaginta übersetzt entsprechend: „Schließe einen Bund (διάθου διαθήκην)!“
 - *Warum sagt er selbst „Bestechung“?* *Schochad* (שֹׁחַד) ist fast immer etwas Schlechtes. Die Tora verbietet dem Richter, *schochad* zu nehmen, weil es die Augen der Weisen blind macht (Dtn 16,19).
   - Das Buch spricht durch Asas Mund: So Cogan, Olam ha-Tanach, Helfgot und als Möglichkeit Alter. Kein König würde seinen eigenen Brief so nennen. Der Erzähler sagt nirgends offen, dass Asa unrecht tat, aber dieses Wort verrät sein Urteil.
-  - Es war das passende Wort: So Alter als zweite Möglichkeit. Vielleicht bezeichnete es auch einfach eine Zahlung, mit der man jemanden für sich gewinnt. Die Septuaginta sagt „Geschenke“.
+  - Es war das passende Wort: So Alter als zweite Möglichkeit. Vielleicht bezeichnete es auch einfach eine Zahlung, mit der man jemanden für sich gewinnt. Die Septuaginta sagt „Geschenke“ (δῶρα).
   - Er nennt die Sache beim Namen: So Daʿat Mikra. Das Geld ist dafür da, dass der andere sein Wort bricht.
 - *Was ist daran so schlimm?*
   - Er kauft einen Fremden gegen die eigenen Brüder: So Alex Israel, Helfgot und Leibtag. Das hat vor ihm kein König aus Davids Haus getan. Leibtag sieht hier die Wurzel des späteren Untergangs. Gerade weil der Plan aufgeht, ist er gefährlich: Man wird es wieder versuchen. Achas tut es mit Assyrien, und wieder heißt das Geld *schochad* (שֹׁחַד, 2 Kön 16,8).
@@ -195,7 +195,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
 **21 Als Bascha das hört, hört er auf, Rama auszubauen, und bleibt in Tirza.**
 - *Ging Asas Plan also auf?* Ja, vollständig. Bascha kann nicht an zwei Grenzen zugleich kämpfen (Alter, Cogan). Ben-Hadad „hörte“ auf Asa, *wa-jischma* (וַיִּשְׁמַע, V. 20), und als Bascha davon „hört“, *ki-schmoa* (כִּשְׁמֹעַ), gibt er auf (Daʿat Mikra).
 - *Wo liegt Tirza?* Etwa elf Kilometer nordöstlich von Sichem, wahrscheinlich der Hügel Tell el-Farʿa. *Tirza* (תִרְצָה) war damals die Hauptstadt des Nordens. Es muss ein schöner Ort gewesen sein: „Schön bist du, meine Freundin, wie Tirza“ (Hld 6,4; Cogan).
-- *„Er bleibt“ oder „er kehrt zurück“?* Das hebräische *wa-jeschew* (וַיֵּשֶׁב) heißt „er blieb“. Mit anderen Vokalen heißt es „er kehrte um“, und so steht es in der Septuaginta (Cogan). Das Targum, die alte aramäische Übersetzung, hört im Namen der Stadt ein Wort für „Bruch“: Bascha saß von da an gebrochen da, aus Angst vor Aram (Radak bei Daʿat Mikra).
+- *„Er bleibt“ oder „er kehrt zurück“?* Das hebräische *wa-jeschew* (וַיֵּשֶׁב) heißt „er blieb“. Mit anderen Vokalen heißt es „er kehrte um“ (ἀνέστρεψεν), und so steht es in der Septuaginta (Cogan). Das Targum, die alte aramäische Übersetzung, hört im Namen der Stadt ein Wort für „Bruch“: Bascha saß von da an gebrochen da, aus Angst vor Aram (Radak bei Daʿat Mikra).
 
 **22 König Asa aber ruft ganz Jehuda auf, niemand ist ausgenommen. Sie tragen die Steine und Balken fort, mit denen Bascha Rama ausgebaut hatte, und König Asa baut damit Gewa in Binjamin und Mizpa aus.**
 - *Aus der Sperre wird ein Schutz:* Baschas eigenes Material sichert nun Asas Grenze. Balken legte man damals zwischen die Steinlagen der Mauern (Daʿat Mikra; vgl. 7,12).
@@ -212,7 +212,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
 - *Warum erfahren wir von seinen Füßen?* Nach der Chronik begann die Krankheit in seinem neununddreißigsten Jahr, also etwa zwei Jahre vor seinem Tod (2 Chr 16,12; Daʿat Mikra).
   - Es war einfach bekannt: So Alter, Cogan und Olam ha-Tanach. Das Buch nennt Krankheiten von Königen sehr selten. Alter findet den Satz rührend: ein tapferer Feldherr, der am Ende kaum noch laufen kann.
   - Es war eine Strafe, die zur Tat passt: So Ralbag (auch bei Alex Israel). Asa schickte zu Ben-Hadad, als hätte er selbst keine Beine, um in den Krieg zu ziehen. Daʿat Mikra überlegt ähnlich, vielleicht wegen des Wortes, das er Ben-Hadad schrieb: „*Geh*, brich deinen Bund“, *lech* (לֵךְ, V. 19).
-  - Der Text selbst nennt keinen Grund: Darauf besteht Olam ha-Tanach. Erst die Chronik rückt Schuld und Krankheit zusammen. Bei einigen griechischen Zeugen steht im Vers sogar, dass er im Alter Böses tat (Cogan).
+  - Der Text selbst nennt keinen Grund: Darauf besteht Olam ha-Tanach. Erst die Chronik rückt Schuld und Krankheit zusammen. Bei einigen griechischen Zeugen steht im Vers sogar, dass er im Alter Böses (τὸ πονηρόν) tat (Cogan).
 - *Welche Krankheit war es?* Der Talmud nennt sie *podagra*, Gicht, und beschreibt den Schmerz „wie eine Nadel in lebendigem Fleisch“ (Sota 10a; Sanhedrin 48b). Manche heutigen Ausleger denken an verschlossene Adern, doch beweisen lässt sich nichts (Cogan).
   - Schöne Füße: Nach einer alten rabbinischen Überlieferung waren fünf Menschen in einer Sache „nach himmlischem Vorbild“ geschaffen, und gerade daran litten sie: Schimschon an seiner Kraft, Schaul an seinem Hals, Awschalom an seinem Haar, Zidkijahu an seinen Augen und Asa an seinen Füßen (Sota 10a; bei Daʿat Mikra).
 - *Darf man zum Arzt gehen?* Die Chronik tadelt, Asa habe in seiner Krankheit „nicht den Ewigen gesucht, sondern die Ärzte“ (2 Chr 16,12). Getadelt wird nach dem Wortlaut, dass er Gott dabei vergaß. Dass man keinen Arzt rufen dürfe, steht dort nicht.
@@ -237,7 +237,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
   - Er wollte selbst König sein: So Alex Israel und Helfgot mit Ralbag.
 - *Mitten im Krieg:* Helfgot findet es bezeichnend, dass ein Heer vor dem Feind den eigenen König tötet. So verhasst oder so schwach muss er gewesen sein. Ralbag wirft Bascha gerade das vor: Nadaw führte einen gerechten Krieg gegen die Philister.
 - *Wo liegt Gibbeton?* *Gibbeton* (גִּבְּתוֹן) gehörte einst zum Stamm Dan und war eine Stadt der Leviten (Jos 19,44; 21,23). Man vermutet sie auf dem Tell Melat, nur wenige Kilometer westlich von Geser (Cogan, Olam ha-Tanach). Etwa fünfundzwanzig Jahre später liegt das Heer wieder vor derselben Stadt, und wieder fällt ein König (16,15).
-- *Lesart:* In den griechischen Zeugen steht statt „Haus Jissachar“ ein Ortsname, der sonst unbekannt ist (Cogan).
+- *Lesart:* In den griechischen Zeugen steht statt „Haus Jissachar“ ein Ortsname (Βελαάν), der sonst unbekannt ist (Cogan).
 
 **28 Bascha tötet ihn im dritten Jahr Asas, des Königs von Jehuda, und wird König an seiner Stelle.**
 - *Warum zweimal?* „Er erschlug ihn“, *wa-jakkehu* (וַיַּכֵּהוּ, V. 27), „er tötete ihn“, *wa-jemitehu* (וַיְמִתֵהוּ). Der Schlag hätte ihn auch nur verwunden können (Daʿat Mikra). Die beiden Verben sind im Buch die feste Formel für einen Königsmord (16,10; 2 Kön 15,14; Cogan).

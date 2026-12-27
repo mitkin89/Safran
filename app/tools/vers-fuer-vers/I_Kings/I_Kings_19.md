@@ -35,10 +35,10 @@ Gestern hat das ganze Volk gerufen, dass der Ewige Gott ist. Heute lässt Isewel
   - Sie kann es noch nicht wagen: So Daʿat Mikra mit Malbim, ähnlich Cogan. Achaw ist noch von Elijahu beeindruckt. Über Nacht will sie ihn umstimmen.
   - Er soll verschwinden: So Alex Israel und McKenzie. Ein geflohener Prophet nützt ihr mehr als ein toter Held.
   - Sie braucht Zeit für ein Gerichtsverfahren: So Samet (bei Alex Israel). Selbst eine Königin durfte nicht ohne Weiteres töten, wie man bei Nawot sieht (Kap. 21).
-- *Ein stolzer Satz in der Septuaginta, der alten griechischen Übersetzung:* Dort beginnt ihre Botschaft mit den Worten: „Bist du Elijahu, so bin ich Isewel!“ Das passt gut zu ihr, meint Cogan. Manche halten den Satz für ursprünglich. Warum er im hebräischen Text fehlt, kann keiner erklären.
+- *Ein stolzer Satz in der Septuaginta, der alten griechischen Übersetzung:* Dort beginnt ihre Botschaft mit den Worten: „Bist du Elijahu, so bin ich Isewel!“ (εἰ σὺ εἶ Ἠλιοὺ καὶ ἐγὼ Ἰεζάβελ) Das passt gut zu ihr, meint Cogan. Manche halten den Satz für ursprünglich. Warum er im hebräischen Text fehlt, kann keiner erklären.
 
 **3 Als er das sieht, macht er sich auf und geht, um sein Leben zu retten. Er kommt nach Beerscheba, das zu Jehuda gehört, und lässt seinen Diener dort.**
-- *„Er sah“ oder „er fürchtete sich“?* Im überlieferten Text steht *wa-jar* (וַיַּרְא), „er sah“. Die Septuaginta, die Peschitta (die alte syrische Übersetzung) und einige hebräische Handschriften lesen „er fürchtete sich“. Im Hebräischen sind es dieselben Buchstaben, nur anders ausgesprochen.
+- *„Er sah“ oder „er fürchtete sich“?* Im überlieferten Text steht *wa-jar* (וַיַּרְא), „er sah“. Die Septuaginta, die Peschitta (die alte syrische Übersetzung) und einige hebräische Handschriften lesen „er fürchtete sich“ (ἐφοβήθη). Im Hebräischen sind es dieselben Buchstaben, nur anders ausgesprochen.
   - Er hatte Angst: So Alter, Cogan und McKenzie. Alter vermutet, man habe die Furcht später überdeckt, weil sie nicht zum unerschrockenen Elijahu passte. Für ihn ist sie völlig glaubhaft. Cogan hält diese Erklärung für falsch, denn die Angst bleibt im ganzen Kapitel sichtbar.
   - Er begriff, dass er gescheitert war: So Leibtag und Helfgot. „Sehen“ heißt hier verstehen. Keiner von denen, die gestern gerufen hatten, stellt sich heute vor ihn.
   - Er begriff, wie gefährlich es war: So nüchtern Ralbag, und Daʿat Mikra folgt ihm. Elijahu wollte sich nicht auf ein Wunder verlassen.
@@ -68,7 +68,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 
 **5–6 Er legt sich hin und schläft unter einem Ginsterstrauch ein. Da berührt ihn ein Bote und sagt zu ihm: „Steh auf, iss!“ Er blickt auf, und an seinem Kopfende liegt ein Fladen, auf heißen Steinen gebacken, und eine Flasche Wasser. Er isst und trinkt und legt sich wieder hin.**
 - *Zwei Boten:* „Bote“, *malach* (מַלְאָךְ), hieß auch der Mann, den Isewel schickte (V. 2). Der eine bringt eine Todesdrohung, der andere bringt Brot (Y. Zakovitch bei Alex Israel, Daʿat Mikra, McKenzie).
-- *Wer war es?* Zuerst heißt er nur „ein Bote“, in der Septuaginta sogar nur „jemand“. Erst beim zweiten Mal steht „ein Bote des Ewigen“ da (V. 7). Helfgot und Cogan verstehen: Elijahu merkt erst nach und nach, wer ihm hilft.
+- *Wer war es?* Zuerst heißt er nur „ein Bote“, in der Septuaginta sogar nur „jemand“ (τις). Erst beim zweiten Mal steht „ein Bote des Ewigen“ da (V. 7). Helfgot und Cogan verstehen: Elijahu merkt erst nach und nach, wer ihm hilft.
 - *Warum berührt er ihn?* Er weckt ihn. Mehr steht nicht da. Aber zuvor hat Elijahu alle Menschen hinter sich gelassen, und nun rührt ihn wieder jemand an.
 - *Warum nur „iss“?* Der Bote redet nicht von der Aufgabe und nicht vom Glauben. Er sorgt erst für den Körper. Abarbanel (bei Cogan) sagt: Die erste Mahlzeit war für das, was hinter ihm lag, die zweite für das, was noch kam.
 - *Woran erinnert das Essen?* Der „Fladen“, *uga* (hier עֻגַת), und die „Flasche“, *zappachat* (צַפַּחַת), kamen beide bei der Witwe in Zarfat vor (17,12–13; vgl. Daʿat Mikra).
@@ -103,7 +103,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
   - Das Volk hatte doch gerade bekannt, dass der Ewige Gott ist (18,39). Davon sagt Elijahu nichts (Cogan, McKenzie).
   - Isewel hatte die Propheten getötet (18,4). Elijahu sagt: die Israeliten. Daʿat Mikra erklärt es so: Die vielen haben nicht widersprochen, also tragen sie mit. Ähnlich Helfgot.
   - Hundert Propheten leben noch (18,13). Trotzdem sagt er: „ich allein“, *ani lewaddi* (אֲנִי לְבַדִּי). Olam ha-Tanach und McKenzie sehen darin die Verzweiflung. Sie lässt alles schlimmer erscheinen, als es ist. Auch Mosche klagte: „Ich *allein* kann dieses Volk nicht tragen“, *lewaddi* (לְבַדִּי, Num 11,14; Daʿat Mikra, Einleitung).
-- *Was steht in der Septuaginta?* Dort sagt Elijahu in diesem Vers: „Die Israeliten haben *dich* verlassen.“ Im hebräischen Text haben sie „deinen Bund“, *beritecha* (בְרִיתְךָ), verlassen. Die Klage wird dadurch noch persönlicher.
+- *Was steht in der Septuaginta?* Dort sagt Elijahu in diesem Vers: „Die Israeliten haben *dich* verlassen (ἐγκατέλιπόν σε).“ Im hebräischen Text haben sie „deinen Bund“, *beritecha* (בְרִיתְךָ), verlassen. Die Klage wird dadurch noch persönlicher.
 - *Redet er gegen Israel?* So sahen es die Rabbinen, und sie waren streng mit ihm.
   - Ein Midrasch lässt Gott antworten: „*Mein* Bund! Ist es etwa deiner? *Meine* Altäre! Gehören sie dir? *Meine* Propheten! Was geht es dich an?“ (Schir ha-Schirim Rabba 1,6; bei Daʿat Mikra).
   - Ein anderer versteht unter dem „Bund“ die Beschneidung. Im Nordreich habe man sie damals abgeschafft, und darum sei Elijahu so zornig gewesen. Gott sagt zu ihm: Immer eiferst du! Von nun an wirst du bei jeder Beschneidung dabei sein und mit eigenen Augen sehen, dass Israel den Bund hält. Darum steht dort ein Stuhl für Elijahu (Pirke de-Rabbi Elieser 29; bei Alex Israel). So wird aus dem Ankläger ein Zeuge für Israels Treue.
@@ -116,7 +116,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
   - Eine sehr leise Stimme: So Radak (bei Alex Israel). McKenzie begründet es sprachlich und übersetzt „ein zartes Flüstern“. Es muss etwas Hörbares sein, denn Elijahu hört es (V. 13).
   - Eine Mischung aus Klang und Schweigen: So Ralbag.
   - Völlige Stille, die man hört: So übersetzt Cogan. In ihr kann Gott zu einem Menschen reden.
-  - Leiser Gesang: Das Targum, die alte aramäische Übersetzung, hört Engel, die flüsternd Gott loben. Die Septuaginta schreibt „der Klang eines feinen Lufthauchs“, und manche ihrer Handschriften fügen hinzu: „und dort war der Ewige“. Der hebräische Text sagt das nicht. Er lässt den Satz offen.
+  - Leiser Gesang: Das Targum, die alte aramäische Übersetzung, hört Engel, die flüsternd Gott loben. Die Septuaginta schreibt „der Klang eines feinen Lufthauchs“ (φωνὴ αὔρας λεπτῆς), und manche ihrer Handschriften fügen hinzu: „und dort war der Ewige“ (κἀκεῖ κύριος). Der hebräische Text sagt das nicht. Er lässt den Satz offen.
   - Etwas Ähnliches erlebt Elifas im Buch Ijob, nachts, als ein Hauch an ihm vorbeistreicht: „Stille, und eine Stimme höre ich“ (Ijob 4,15–16; Daʿat Mikra, Cogan, Olam ha-Tanach).
 - *Warum ist Gott nicht im Sturm und nicht im Feuer?* Am Sinai war er doch genau so erschienen, mit Donner, Rauch, Beben und Feuer (Ex 19,16–18)! Und auf dem Karmel hatte er mit Feuer geantwortet (18,38).
   - Es ist eine Lehre für Elijahu: So Malbim (bei Alex Israel), Alex Israel, Leibtag, Daʿat Mikra und Olam ha-Tanach. Sturm und Feuer sind *seine* Art. Er hat die Dürre gebracht, Feuer herabgerufen und die Baalspropheten töten lassen. Gott zeigt ihm: Menschen gewinnt man auf Dauer mit leiser Stimme, mit Geduld und Freundlichkeit.
@@ -127,7 +127,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
   - Gegen den Baal gerichtet: Manche Forscher denken an den Sturmgott, dem hier noch einmal widersprochen wird (bei Olam ha-Tanach). Cogan hält das für überflüssig: Diese Frage war auf dem Karmel erledigt.
 - *Was spricht gegen die Deutung als Lehre der Sanftheit?* Cogan wendet ein: Gleich danach kündigt Gott Schwerter an (V. 17). Sanft klingt das nicht. Olam ha-Tanach antwortet darauf: Elijahu bleibt bei seiner Haltung, und so lässt Gott es bei einem Kompromiss (siehe zu V. 15–16).
 - *Hat sich das alles wirklich ereignet, oder wird es nur angekündigt?* Im Hebräischen geht Gottes Rede ohne Einschnitt in die Beschreibung über. Alter und Cogan rechnen alles bis zur Stille zu dem, was Gott Elijahu voraussagt. Dass es dann geschieht, muss der Text nicht eigens wiederholen.
-  - In der Septuaginta heißt es: „Geh *morgen* hinaus.“
+  - In der Septuaginta heißt es: „Geh *morgen* (αὔριον) hinaus.“
 - *Drei und eins:* Dreimal steht „nicht“, *lo* (לֹא), beim vierten Mal steht es nicht mehr. Daʿat Mikra kennt dieses Muster aus vielen Stellen: Das Letzte ist das, worauf es ankommt.
 
 **13–14 Als Elijahu das hört, verhüllt er sein Gesicht mit seinem Mantel, geht hinaus und stellt sich an den Eingang der Höhle. Da kommt eine Stimme zu ihm: „Was tust du hier, Elijahu?“ Er sagt: „Geeifert habe ich für den Ewigen, den Gott der Scharen! Denn die Israeliten haben deinen Bund verlassen, deine Altäre niedergerissen und deine Propheten mit dem Schwert getötet. Ich allein bin übrig geblieben, und nun wollen sie auch mir das Leben nehmen.“**
@@ -174,7 +174,7 @@ Ein großer Prophet kann nicht mehr. Die Bibel verschweigt es nicht, und sie mac
 - *Wer sind sie?* Menschen ohne Namen. Sie haben keine großen Reden gehalten. Sie haben einfach nicht mitgemacht.
 - *Sind es genau siebentausend?* Es ist eine runde Zahl und heißt: ziemlich viele (Cogan). Josef Kaspi (bei Daʿat Mikra) meint dagegen, sie klinge nach wenigen. Im nächsten Kapitel mustert Achaw ein Heer von siebentausend Mann (20,15). Raschi (bei Daʿat Mikra) hält das für dieselben Leute, auch Helfgot sieht die Verbindung.
 - *Küsste man Götterbilder?* Ja. Das war ein Zeichen der Verehrung (Hos 13,2). In Mesopotamien küsste man den Statuen die Füße (Cogan).
-- *„Ich lasse übrig“ oder „du lässt übrig“?* Im hebräischen Text spricht Gott: *we-hischarti* (וְהִשְׁאַרְתִּי). In der Septuaginta heißt es „*du* wirst übrig lassen“. Dann läge es in Elijahus Hand.
+- *„Ich lasse übrig“ oder „du lässt übrig“?* Im hebräischen Text spricht Gott: *we-hischarti* (וְהִשְׁאַרְתִּי). In der Septuaginta heißt es „*du* wirst übrig lassen“ (καταλείψεις). Dann läge es in Elijahus Hand.
 
 **19 Er geht von dort weg und findet Elischa, den Sohn Schafats. Der pflügt gerade. Zwölf Gespanne sind vor ihm, und er selbst ist beim zwölften. Elijahu geht zu ihm hinüber und wirft ihm seinen Mantel über.**
 - *Warum fängt er mit dem Letzten an?* Zuerst war Hasael genannt, zuletzt Elischa. Elijahu macht es umgekehrt. Radak und Ralbag (bei Alex Israel) sagen: Er traf ihn eben unterwegs. Daʿat Mikra hält es für mehr als Zufall: Vielleicht waren die unerwartete Begegnung und die Zahl zwölf für ihn ein Zeichen, mit Elischa zu beginnen.

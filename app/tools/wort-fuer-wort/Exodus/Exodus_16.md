@@ -34,7 +34,7 @@ Schlagworte: Schreibung · Verbstämme
 
 **Für Fortgeschrittene**
 
-- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage. Die Septuaginta sagt wohl „geschlagen vom“ Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
+- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage. Die Septuaginta sagt wohl „geschlagen vom“ (πληγέντες ὑπό) Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
 - **„Bis wir satt waren“** (la-sowa, לָשֹׂבַע): Wörtlich „zur Sättigung“. Dieselbe Wurzel kehrt in den Versen 8 und 12 in der Antwort wieder.
 
 Schlagworte: Wunsch · Übersetzungsfrage
@@ -108,7 +108,7 @@ Schlagworte: Verbstämme · Schreibung
 - **Ein Satz ohne Hauptsatz:** Der Vers beginnt „wenn der EWIGE euch gibt“ (be-tet, בְּתֵת), aber es folgt kein „dann“. Die Übersetzer helfen sich verschieden.
 - **Übersetzungen:** Ein Hauptsatz wird ergänzt, „dieses wird geschehen“: Mendelssohn. „Was sind wir?“ wird der Hauptsatz: „*Wenn* er euch gibt …, was sind *dann* wir“: Zunz-Bibel, Hirsch. Der Satz bleibt offen: Philippson, Goldschmidt, Buber-Rosenzweig.
 - **„Nicht gegen uns … sondern gegen den EWIGEN“** (lo alenu … ki al, לֹא־עָלֵינוּ … כִּי עַל): *Ki* nach einer Verneinung heißt „sondern“.
-- **„Gegen ihn“** (alaw, עָלָיו): Die Septuaginta las wohl *alenu*, „gegen *uns*“. Der hebräische Text sagt schon hier, wen das Murren wirklich trifft.
+- **„Gegen ihn“** (alaw, עָלָיו): Die Septuaginta (καθ’ ἡμῶν) las wohl *alenu*, „gegen *uns*“. Der hebräische Text sagt schon hier, wen das Murren wirklich trifft.
 
 Schlagworte: Satzbau · Textvarianten
 
@@ -182,7 +182,7 @@ Schlagworte: Tiere · Wortwahl
 **Für Fortgeschrittene**
 
 - **Ein Wort, das nur hier steht** (mechuspas, מְחֻסְפָּס): Die Form ist ein passives Partizip. Der letzte Wurzelbuchstabe ist verdoppelt, ein sehr seltener Bau. Gesenius leitet es von „schälen, schuppen“ ab (§ 55k). Dann ist es „schuppig, flockig“. So auch Sarna und Alter. HALOT vergleicht ein arabisches Verb für das Knistern von gefrorenem Schnee: „knisternd“. Luzzatto versteht „körnig“.
-- **Oder kein Bild vom Aussehen?** Raschi zur Stelle erklärt zuerst „aufgedeckt“: Der Tau ist fort, und das Manna liegt frei. Ähnlich Cassuto. Raschi erwägt auch „wie in einer Dose“, zwischen zwei Schichten Tau. Raschbam schließt nur aus dem Zusammenhang: „verstreut“. Die Septuaginta sagt „wie Koriander, weiß“, wohl nach Vers 31. **Davon hängt ab, ob das Wort beschreibt, wie das Manna *aussah*, oder nur, dass es *sichtbar wurde*.**
+- **Oder kein Bild vom Aussehen?** Raschi zur Stelle erklärt zuerst „aufgedeckt“: Der Tau ist fort, und das Manna liegt frei. Ähnlich Cassuto. Raschi erwägt auch „wie in einer Dose“, zwischen zwei Schichten Tau. Raschbam schließt nur aus dem Zusammenhang: „verstreut“. Die Septuaginta sagt „wie Koriander, weiß“ (ὡσεὶ κόριον λευκόν), wohl nach Vers 31. **Davon hängt ab, ob das Wort beschreibt, wie das Manna *aussah*, oder nur, dass es *sichtbar wurde*.**
 - **Übersetzungen:** „Geschält“: Targum Onkelos. „Schuppig“: Zunz-Bibel, Philippson, Buber-Rosenzweig. „Gekörnt“ oder „körnig“: Mendelssohn, Goldschmidt. „Völlig Enthülltes“: Hirsch.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -398,7 +398,7 @@ Schlagworte: Schabbat
 
 **Für Anfänger**
 
-- **„Man“** (man, מָן): Der Name greift auf die Frage in Vers 15 zurück. Das deutsche „Manna“ kommt über die griechische Form.
+- **„Man“** (man, מָן): Der Name greift auf die Frage in Vers 15 zurück. Das deutsche „Manna“ kommt über die griechische Form (μάννα).
 - **„Wie Koriandersamen“** (ke-sera gad, כְּזֶרַע גַּד): *Gad* ist hier eine Pflanze. In diesem Sinn steht das Wort nur noch in Numeri 11,7, wieder beim Manna.
 
 **Für Fortgeschrittene**
@@ -407,7 +407,7 @@ Schlagworte: Schabbat
 - **Übersetzungen:** „Wie *weißer* Koriandersamen“: Zunz-Bibel. „Wie Koriandersamen, weiß“, mit Komma getrennt: Mendelssohn, Philippson, Goldschmidt.
 - **„Wie Zappichit in Honig“** (ke-zappichit bi-dwasch, כְּצַפִּיחִת בִּדְבָשׁ): Das Wort steht nur hier. HALOT, Luzzatto und Daʿat Mikra denken an einen dünnen, flachen Fladen. Raschi zur Stelle: Teig, in Honig gebraten. Sarna hält es für ungeklärt.
 - **Übersetzungen:** „Kuchen“: Mendelssohn, Zunz-Bibel, Philippson. „Scheibenkuchen“: Buber-Rosenzweig. „Honiggebäck“: Goldschmidt. „Feinstes Mehl“: Hirsch.
-- **„Haus Jisrael“** (bet jisrael, בֵית־יִשְׂרָאֵל): Septuaginta und Peschitta sagen „die *Söhne* Jisraels“. Cassuto hört in „Haus“ auch die späteren Generationen.
+- **„Haus Jisrael“** (bet jisrael, בֵית־יִשְׂרָאֵל): Septuaginta und Peschitta sagen „die *Söhne* Jisraels“ (οἱ υἱοὶ Ἰσραήλ). Cassuto hört in „Haus“ auch die späteren Generationen.
 
 Schlagworte: Seltenes Wort · Pflanzen
 
@@ -421,7 +421,7 @@ Schlagworte: Seltenes Wort · Pflanzen
 **Für Fortgeschrittene**
 
 - **„Ein Omer voll“** (melo ha-omer, מְלֹא הָעֹמֶר): „Die Fülle des Omer“, ein Nomen. Damit fehlt dem Satz ein Verb. Der samaritanische Text hat einen Befehl: *milʾu*, „*füllt* den Omer!“. Zunz-Bibel, Hirsch und Goldschmidt ergänzen „bleibe“, Mendelssohn und Philippson „sei“ oder „soll sein“.
-- **Wer ist „ich“?** Mosche redet, aber „ich gab euch zu essen“ sagt Gott. Mosche führt den Befehl wörtlich an. Die Septuaginta glättet: „das *ihr gegessen habt* …, als der Ewige euch herausführte“.
+- **Wer ist „ich“?** Mosche redet, aber „ich gab euch zu essen“ sagt Gott. Mosche führt den Befehl wörtlich an. Die Septuaginta glättet: „das *ihr gegessen habt* …, als der Ewige euch herausführte“ (ὃν ἐφάγετε ὑμεῖς).
 
 Schlagworte: Textvarianten · Redewechsel
 
@@ -434,7 +434,7 @@ Schlagworte: Textvarianten · Redewechsel
 
 **Für Fortgeschrittene**
 
-- **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold. Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
+- **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold (στάμνον χρυσοῦν). Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
 - **Übersetzungen:** „Flasche“: Targum Onkelos, Mendelssohn, Zunz-Bibel. „*Kühl*flasche“: Hirsch. „Krüglein“: Goldschmidt. „Kübel“: Buber-Rosenzweig. Nur „Gefäß“: Philippson.
 - **Vorgriff:** „Vor den EWIGEN“ setzt das Heiligtum voraus. Raschi und Raschbam erklären: Gesagt wurde es erst, als das Zelt stand. Aufgeschrieben ist es hier, beim Manna.
 

@@ -177,7 +177,7 @@ Schlagworte: Präpositionen
 
 - **Welche Reihenfolge?** Nach „der Morgen kam“ folgt kein weiteres „und dann“, sondern das Subjekt tritt vor das Verb: „und der Ostwind *hatte* die Heuschrecken *gebracht*“ (Joüon S. 587). Die Heuschrecken waren also schon da, als es hell wurde.
 - **Übersetzungen:** Vorvergangenheit, „hatte“: Hirsch, Goldschmidt, Buber-Rosenzweig. Einfache Vergangenheit, „trug“: Mendelssohn, Zunz-Bibel, Philippson.
-- **„Südwind“** sagt die Septuaginta, wohl nach der Lage in Mizrajim.
+- **„Südwind“** sagt die Septuaginta (νότον), wohl nach der Lage in Mizrajim.
 - **Hand oder Stab?** In Vers 12 soll Mosche die *Hand* ausstrecken, hier streckt er den *Stab* aus. Der samaritanische Text hat auch hier „seine Hand“.
 
 Schlagworte: Zeitstufe · Satzbau
@@ -204,7 +204,7 @@ Schlagworte: Formel · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Dunkel“ oder „verdorben“?** Die Septuaginta übersetzt: „Das Land wurde *verdorben*.“ Sie las wohl *wattischachet*. Dafür müssen nur zwei Laute die Plätze tauschen.
+- **„Dunkel“ oder „verdorben“?** Die Septuaginta (ἐφθάρη) übersetzt: „Das Land wurde *verdorben*.“ Sie las wohl *wattischachet*. Dafür müssen nur zwei Laute die Plätze tauschen.
 - **Siebenmal „ganz“ und „all“** (kol, כֹּל): So oft steht das Wort in den Versen 14 und 15. Nichts wird ausgelassen.
 
 Schlagworte: Textvarianten · Leitwort
@@ -243,7 +243,7 @@ Schlagworte: Ironie
 
 **Für Fortgeschrittene**
 
-- **Kein Name, keine Antwort:** Der Satz sagt nicht, wer hinausgeht. Septuaginta und Peschitta ergänzen „Mosche“. Anders als in 8,25 kündigt Mosche auch nichts an. Cassuto erklärt: Pharao hat nichts versprochen, worauf er eingehen könnte.
+- **Kein Name, keine Antwort:** Der Satz sagt nicht, wer hinausgeht. Septuaginta und Peschitta ergänzen „Mosche“ (Μωυσῆς). Anders als in 8,25 kündigt Mosche auch nichts an. Cassuto erklärt: Pharao hat nichts versprochen, worauf er eingehen könnte.
 
 ## Exodus 10,19
 

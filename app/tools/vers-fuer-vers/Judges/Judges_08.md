@@ -39,7 +39,7 @@ Gidon verteidigt sich nicht und macht keine Vorwürfe. Er macht sich klein und d
 **4 Gidon kommt an den Jordan und überquert ihn, er und die dreihundert Mann bei ihm, erschöpft und doch auf der Jagd.**
 Die anderen Stämme sind nicht mehr dabei. Es sind die dreihundert, die Gott in Kap. 7 ausgewählt hatte.
 - *Wo ging er über den Fluss?* Wohl in der Gegend von Bet-Schean oder Awel-Mechola. Weiter südlich hielt Efrajim die Furten besetzt (Daʿat Mikra).
-- *„Erschöpft und jagend“:* Zwei Wörter reichen, *ajefim we-rodefim* (עֲיֵפִים וְרֹדְפִים). Sie können nicht mehr und laufen trotzdem weiter. Ein Teil der alten griechischen Übersetzungen macht daraus „hungrig“. Das hebräische Wort meint zunächst Müdigkeit. Hunger und Durst gehören aber dazu (Daʿat Mikra, Sasson, Smith/Bloch-Smith).
+- *„Erschöpft und jagend“:* Zwei Wörter reichen, *ajefim we-rodefim* (עֲיֵפִים וְרֹדְפִים). Sie können nicht mehr und laufen trotzdem weiter. Ein Teil der alten griechischen Übersetzungen macht daraus „hungrig“ (πεινῶντες). Das hebräische Wort meint zunächst Müdigkeit. Hunger und Durst gehören aber dazu (Daʿat Mikra, Sasson, Smith/Bloch-Smith).
 - *Warum gibt er sich nicht zufrieden?* Shulman verbindet das mit der Wasserprobe in 7,5–7. Dort blieben die übrig, die nicht alles vergaßen, um zu trinken. Genau solche Männer jagen jetzt weiter, obwohl sie hungern.
 
 **5 Er sagt zu den Leuten von Sukkot: „Gebt doch den Leuten, die mir folgen, einige Laibe Brot, denn sie sind erschöpft. Ich jage Sewach und Zalmunna nach, den Königen von Midian.“**
@@ -137,7 +137,7 @@ Darum hat er die Könige am Leben gelassen. Man soll sie sehen.
 Er tut, was er angekündigt hat. Wie es genau zuging, sagt der Vers nicht.
 - *Was steht da eigentlich?* Im hebräischen Text heißt es *wa-joda* (וַיֹּדַע), „er ließ sie erkennen“. In V. 7 hatte er „dreschen“ gesagt, *we-daschti* (וְדַשְׁתִּי).
   - Er erteilte ihnen eine Lehre: So Daʿat Mikra. Er strafte sie und zeigte ihnen seine Macht. Ähnlich sagt Gott in Jer 16,21: „Ich lasse sie meine Hand erkennen“, *odiem* (אוֹדִיעֵם). Dass „erkennen lassen“ auch „strafen“ bedeuten kann, verteidigen Smith/Bloch-Smith.
-  - Er drosch sie: Die Septuaginta gebraucht hier dasselbe Verb wie in V. 7. Im Hebräischen wäre das nur ein Buchstabe Unterschied. Alter und Olam ha-Tanach halten das für den besseren Text. Sasson bleibt beim überlieferten hebräischen Wort: Die griechischen Übersetzer könnten den Vers auch an die Drohung angeglichen haben.
+  - Er drosch sie: Die Septuaginta gebraucht hier dasselbe Verb (ἠλόησεν) wie in V. 7. Im Hebräischen wäre das nur ein Buchstabe Unterschied. Alter und Olam ha-Tanach halten das für den besseren Text. Sasson bleibt beim überlieferten hebräischen Wort: Die griechischen Übersetzer könnten den Vers auch an die Drohung angeglichen haben.
 - *Starben sie daran?* Das sagt der Vers nicht. Alter schließt es daraus, dass Gidon die Männer von Penuel tötet. Auch Shulman und Hattin gehen davon aus, dass er die Verantwortlichen von Sukkot umbrachte. Nach Daʿat Mikra und Olam ha-Tanach war es eine Auspeitschung.
 - *Durfte er das?*
   - Es war Verrat im Krieg: So Alter (siehe zu V. 7).

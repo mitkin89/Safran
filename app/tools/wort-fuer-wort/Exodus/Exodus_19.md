@@ -110,7 +110,7 @@ Schlagworte: Status constructus · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Nur „tun“:** Vers 5 verlangte „hören“ und „bewahren“. Das Volk antwortet mit einem Wort. In 24,7 kommt „und wir wollen hören“ hinzu. Die Septuaginta ergänzt es schon hier.
+- **Nur „tun“:** Vers 5 verlangte „hören“ und „bewahren“. Das Volk antwortet mit einem Wort. In 24,7 kommt „und wir wollen hören“ (καὶ ἀκουσόμεθα) hinzu. Die Septuaginta ergänzt es schon hier.
 - **„Mosche brachte die Worte zurück“** (wajaschew, וַיָּשֶׁב): Hifil von „zurückkehren“ (שוב). „Worte zurückbringen“ heißt „Antwort geben“. Raschi zur Stelle fragt: Weiß Gott es nicht längst? Mosche zeigt, was sich für einen Boten gehört.
 
 Schlagworte: Verstummte Endung · Textvarianten
@@ -181,7 +181,7 @@ Schlagworte: Todesstrafe · Textvarianten
 
 - **„Erschossen“ oder „hinabgestürzt“?** *Jara* sagt nur „werfen“. Raschi zur Stelle vergleicht 15,4, wo Pharaos Wagen ins Meer „geworfen“ werden. Er folgert: Der Verurteilte wird hinabgestoßen. Raschbam denkt an Pfeile. **Davon hängt ab, ob ein Geschoss geworfen wird oder der Mensch selbst.**
 - **Übersetzungen:** „Erschossen“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Hinabgestürzt“: Hirsch.
-- **„Wenn das Widderhorn gezogen wird“** (bi-meschoch ha-jowel, בִּמְשֹׁךְ הַיֹּבֵל): *Jowel* ist eigentlich der Widder, dann sein Horn. *Maschach* heißt „ziehen“, hier: den Ton langziehen. Raschi zur Stelle versteht den langen Ton als Schlusszeichen: Die göttliche Gegenwart ist fort, der Berg wieder frei. Die Septuaginta sagt ähnlich: „wenn die Stimmen, die Posaunen und die Wolke *weichen*“.
+- **„Wenn das Widderhorn gezogen wird“** (bi-meschoch ha-jowel, בִּמְשֹׁךְ הַיֹּבֵל): *Jowel* ist eigentlich der Widder, dann sein Horn. *Maschach* heißt „ziehen“, hier: den Ton langziehen. Raschi zur Stelle versteht den langen Ton als Schlusszeichen: Die göttliche Gegenwart ist fort, der Berg wieder frei. Die Septuaginta sagt ähnlich: „wenn die Stimmen, die Posaunen und die Wolke *weichen*“ (ἀπέλθῃ).
 - **Herkunft von „jowel“** (יֹבֵל): Im Punischen heißt das Wort „Widder“ (HALOT). Raschi führt dafür das Arabische an. Vom Horn hat das Joweljahr seinen Namen, das mit einem Hornstoß beginnt (Levitikus 25,9–10).
 - **„Sie“** (hemma, הֵמָּה): Betont, aber ohne Namen. Luzzatto denkt an das ganze Volk, Mendelssohn an Aharon, seine Söhne und die siebzig Ältesten, Alter an Mosche und Aharon.
 
@@ -246,7 +246,7 @@ Schlagworte: Midrasch und Wortlaut
 **Für Fortgeschrittene**
 
 - **„Wie der Rauch des Ofens“** (ke-eschen ha-kiwschan, כְּעֶשֶׁן הַכִּבְשָׁן): Die Form *eschen* gibt es nur hier. Sonst heißt es *aschan* mit kurzen Vokalen, so in Josua 8,20 (Gesenius § 93dd, Joüon S. 279). *Kiwschan* ist der Brennofen für Ton oder Kalk, wie bei Sedom in Genesis 19,28.
-- **Bebt der Berg oder das Volk?** (kol ha-har, כָּל־הָהָר) Die Septuaginta und einige hebräische Handschriften lesen „das ganze *Volk*“, wie in Vers 16. Der überlieferte Text wiederholt das Verb mit Absicht: Unten zittern die Menschen, oben der Berg.
+- **Bebt der Berg oder das Volk?** (kol ha-har, כָּל־הָהָר) Die Septuaginta und einige hebräische Handschriften lesen „das ganze *Volk*“ (πᾶς ὁ λαός), wie in Vers 16. Der überlieferte Text wiederholt das Verb mit Absicht: Unten zittern die Menschen, oben der Berg.
 
 Schlagworte: Einmalige Form · Textvarianten
 

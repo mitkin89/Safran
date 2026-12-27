@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **Wessen starke Hand?** (be-jad chasaka, בְיָד חֲזָקָה) Die Worte stehen zweimal, ein Fürwort fehlt. Erste Deutung: *Gottes* Hand zwingt Pharao. So HALOT und Sarna. Zweite Deutung: *Pharaos* Hand, mit der er Jisrael gewaltsam hinausdrängt. Cassuto teilt auf: zuerst Gottes Hand, dann Pharaos. Raschi zur Stelle erklärt ähnlich: „wegen *meiner* starken Hand“, und dann treibt er sie *gegen ihren Willen* hinaus. **Davon hängt ab, ob der Vers Gottes Macht zweimal nennt oder zeigt, wie der Zwang von Gott auf Pharao und von Pharao auf Jisrael übergeht.**
-- **Übersetzungen:** „*Durch* starke Hand“: Zunz-Bibel, Hirsch, Goldschmidt. „*Mit* starker Hand“: Mendelssohn, Philippson. „*Unter* starker Hand“: Buber-Rosenzweig. Septuaginta und Peschitta sagen beim zweiten Mal „mit erhobenem Arm“.
+- **Übersetzungen:** „*Durch* starke Hand“: Zunz-Bibel, Hirsch, Goldschmidt. „*Mit* starker Hand“: Mendelssohn, Philippson. „*Unter* starker Hand“: Buber-Rosenzweig. Septuaginta und Peschitta sagen beim zweiten Mal „mit erhobenem Arm“ (ἐν βραχίονι ὑψηλῷ).
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -37,7 +37,7 @@ Schlagworte: Gottesname
 
 - **Der Satzbau:** Wörtlich steht da: „Und mein Name, der EWIGE, *ich* war ihnen nicht bekannt.“ „Mein Name“ ist nicht das Subjekt, denn das Verb steht in der ersten Person (nodati, נוֹדַעְתִּי, Nifal von „kennen“). Er sagt, *in welcher Hinsicht* Gott unbekannt war: „was meinen Namen betrifft“ (Joüon S. 428). Oder das *be-* von vorhin gilt weiter: „*als* El Schaddai …, *als* der EWIGE nicht“. So Ibn Esra.
 - **Das Problem:** In Genesis 15,7 sagt Gott zu Awram: „Ich bin der EWIGE.“ Das Wort selbst kannten die Väter also. Raschi zur Stelle achtet auf die Form: Es heißt nicht „ich habe *nicht mitgeteilt*“ (lo hodati), sondern „ich *wurde nicht erkannt*“. Die Väter bekamen Zusagen, erlebten aber deren Erfüllung nicht. Ähnlich Raschbam, Cassuto und Sarna: „Den Namen kennen“ heißt erfahren, wofür er steht. In Ezechiel 20,9 macht sich Gott mit demselben Verb durch den Auszug bekannt. **Davon hängt ab, ob den Vätern ein Wort fehlte oder eine Erfahrung.**
-- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich „bei“, „in“ oder mit meinem Namen: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. Mein *Wesen* wurde nicht erkannt: Mendelssohn, Hirsch. Ich habe den Namen *nicht mitgeteilt*: Targum Onkelos, Septuaginta, Peschitta.
+- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich „bei“, „in“ oder mit meinem Namen: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. Mein *Wesen* wurde nicht erkannt: Mendelssohn, Hirsch. Ich habe den Namen *nicht mitgeteilt*: Targum Onkelos, Septuaginta (οὐκ ἐδήλωσα), Peschitta.
 - **Übersetzungen zu „Schaddai“** (שַׁדָּי): „Allmächtig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Allgenügend“, nach *daj*, „genug“: Hirsch. „Gewaltig“: Buber-Rosenzweig.
 
 Schlagworte: Gottesname · Übersetzungsfrage
@@ -79,7 +79,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Auslösen“** (gaal, גאל): Ein Wort aus dem Familienrecht. Der nächste Verwandte löst einen Angehörigen aus, der in Knechtschaft geraten ist. Gott tritt also in die Rolle des Verwandten. Sarna hebt das hervor.
-- **„Darum“** (lachen, לָכֵן): Zieht die Folge aus dem Bund in Vers 5. Raschi zur Stelle hört einen Schwur: „aufgrund jenes Eides“. Die Septuaginta sagt „geh!“. Sie las wohl *lecha* (לכה).
+- **„Darum“** (lachen, לָכֵן): Zieht die Folge aus dem Bund in Vers 5. Raschi zur Stelle hört einen Schwur: „aufgrund jenes Eides“. Die Septuaginta sagt „geh!“ (βάδιζε). Sie las wohl *lecha* (לכה).
 - **„Ich bin der EWIGE, *und so* führe ich heraus“:** Das „und“ macht aus dem Namen den Grund für alles, was folgt (Joüon S. 368, vgl. Waltke S. 534).
 - **„Mit großen Gerichten“** (bi-schfatim, בִּשְׁפָטִים): Von „richten“. Gemeint sind Strafen, die ein Urteil vollziehen.
 
@@ -190,7 +190,7 @@ Schlagworte: Namen · Satzbau
 
 **Für Anfänger**
 
-- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Sarna vermutet, dass man solche Ehen missbilligte. Die Septuaginta sagt „der *Phönizierin*“, so hieß das Land zu ihrer Zeit.
+- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Sarna vermutet, dass man solche Ehen missbilligte. Die Septuaginta sagt „der *Phönizierin*“ (τῆς Φοινίσσης), so hieß das Land zu ihrer Zeit.
 
 **Für Fortgeschrittene**
 
@@ -246,10 +246,10 @@ Schlagworte: Artikel
 
 **Für Fortgeschrittene**
 
-- **Eine später verbotene Ehe:** Levitikus 18,12 verbietet die Ehe mit der Schwester des Vaters. Septuaginta und Peschitta machen aus der Tante eine *Kusine*. Daʿat Mikra erklärt: Vor der Tora galt das Verbot noch nicht.
+- **Eine später verbotene Ehe:** Levitikus 18,12 verbietet die Ehe mit der Schwester des Vaters. Septuaginta und Peschitta machen aus der Tante eine *Kusine* (θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρός). Daʿat Mikra erklärt: Vor der Tora galt das Verbot noch nicht.
 - **Übersetzungen:** „Tante“ oder „Muhme“: Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso Targum Onkelos („Schwester seines Vaters“). „Base“: Mendelssohn, Zunz-Bibel, Philippson. Das Wort bezeichnete früher auch die Tante.
 - **Herkunft von „Jochewed“** (יוֹכֶבֶד): HALOT erklärt „der EWIGE ist Macht“, aus der Kurzform *Jo-* und der Wurzel כבד, „schwer, gewichtig sein“. Es wäre vielleicht der älteste Name mit dem Gottesnamen. Das ist für Vers 3 wichtig: Der Name war dann schon vor Mosche in Gebrauch.
-- **Mirjam:** Der samaritanische Text, die Septuaginta und die Peschitta fügen sie hinzu.
+- **Mirjam:** Der samaritanische Text, die Septuaginta (Μαριάμ) und die Peschitta fügen sie hinzu.
 
 Schlagworte: Namen · Textvarianten
 

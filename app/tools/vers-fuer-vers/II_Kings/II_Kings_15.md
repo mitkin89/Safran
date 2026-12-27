@@ -98,7 +98,7 @@ Mehr erzählt das Buch aus zweiundfünfzig Jahren nicht. Asarja ist der einzige 
 
 **10 Schallum, der Sohn des Jawesch, verschwört sich gegen ihn. Er erschlägt ihn vor allem Volk, tötet ihn und wird König an seiner Stelle.**
 - *Vor allen Leuten?* *Kawal am* (קָבָלְ־עָם) gibt es nur hier. *Kawal* ist ein aramäisches Wort und heißt „vor, gegenüber“. Der Mord geschah also offen, vielleicht an einem Festtag (Daʿat Mikra, Olam ha-Tanach).
-  - Mit einem Helfer: So die Septuaginta im Codex Vaticanus. Sie liest einen Namen, „Schallum und Keblaam“, und lässt beide zuschlagen.
+  - Mit einem Helfer: So die Septuaginta im Codex Vaticanus. Sie liest einen Namen, „Schallum und Keblaam“ (Κεβλαάμ), und lässt beide zuschlagen.
   - In Jibleam: So eine andere griechische Fassung, die man Lukian zuschreibt. Cogan/Tadmor und McKenzie folgen ihr, weil auch bei den Morden in V. 14 und 25 der Ort steht. Daʿat Mikra bleibt beim überlieferten Text und denkt an Schomron. In Jibleam hatte Jehu den König Achasja von Jehuda erschlagen lassen (9,27). Dann wäre Jehus Haus dort untergegangen, wo es selbst Blut vergossen hatte (McKenzie).
 - *Schließt sich hier ein Kreis?* Daʿat Mikra sieht ihn auch ohne Jibleam. Jehu kam aus Ramot-Gilead, als er sich gegen Achaws Haus verschwor (9,14). Schallum kommt aus Jawesch, ebenfalls in Gilead. „Er verschwor sich“ und „er schlug ihn“ stehen bei beiden. Mit demselben Maß, mit dem Jehu gemessen hat, wird sein Ururenkel gemessen.
 - *Was hieß „Sohn des Jawesch“?* *Jawesch* (יָבֵשׁ) ist auch der Name der Stadt in Gilead, für die Schaul einst kämpfte (1 Sam 11). Wahrscheinlich ist seine Herkunft gemeint und nicht der Name seines Vaters (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach).
@@ -130,11 +130,11 @@ Der grausamste Satz des Kapitels steht ohne Kommentar da.
 - *Wo lag die Stadt?*
   - Am Eufrat: So Daʿat Mikra, Alex Israel und Haran. *Tifsach* (תִּפְסַח) war die äußerste Stadt in Schlomos Reich (1 Kön 5,4). Jerowam II. hatte sie womöglich zurückgewonnen. Als in Schomron ein Mord auf den anderen folgte, fiel sie ab. Dann wäre dies der letzte Versuch gewesen, das große Reich zu halten.
   - Viel näher: So Cogan/Tadmor, Alter, McKenzie und Olam ha-Tanach. Ein Mann, dessen Thron wackelt, zieht nicht bis zum Eufrat. Eine griechische Fassung (Lukian) liest *Tappuach*, eine Stadt an der Grenze von Efrajim und Menasche (Jos 17,8).
-  - Tirza selbst: So die Septuaginta im Codex Vaticanus. Dann schlug er zuerst die eigene Stadt nieder, die ihm nicht öffnen wollte.
+  - Tirza selbst (Θερσά): So die Septuaginta im Codex Vaticanus. Dann schlug er zuerst die eigene Stadt nieder, die ihm nicht öffnen wollte.
 
 **17–18 Im neununddreißigsten Jahr Asarjas, des Königs von Jehuda, wird Menachem, der Sohn Gadis, König über Israel, zehn Jahre lang in Schomron. Er tut, was in den Augen des Ewigen böse ist. Er lässt sein Leben lang nicht ab von den Sünden Jerowams, des Sohnes Newats, der Israel zur Sünde verführt hat.**
 - *Wie hielt er sich zehn Jahre?* Mit Härte nach innen (V. 16) und Geld nach außen (V. 19). Er ist der Einzige der letzten Könige Israels, dessen Sohn ihm auf den Thron folgt (V. 22; Daʿat Mikra).
-- *„Sein Leben lang“:* Diese Worte, *kol jamaw* (כָּל־יָמָיו), stehen nur bei ihm. Die Septuaginta zieht sie zum nächsten Vers und liest: „In seinen Tagen zog Pul herauf.“ Daʿat Mikra überlegt, ob sie zu beiden Versen gehören. So lesen auch Cogan/Tadmor: Der Bericht über Pul braucht eine Zeitangabe.
+- *„Sein Leben lang“:* Diese Worte, *kol jamaw* (כָּל־יָמָיו), stehen nur bei ihm. Die Septuaginta zieht sie zum nächsten Vers und liest: „In seinen Tagen (ἐν ταῖς ἡμέραις αὐτοῦ) zog Pul herauf.“ Daʿat Mikra überlegt, ob sie zu beiden Versen gehören. So lesen auch Cogan/Tadmor: Der Bericht über Pul braucht eine Zeitangabe.
 
 **19 Pul, der König von Assyrien, kommt über das Land. Menachem gibt Pul tausend Talente Silber, damit dessen Hände mit ihm sind und das Königtum in seiner Hand festmachen.**
 Zum ersten Mal nennt das Buch einen König von Assyrien.

@@ -247,14 +247,14 @@ Schlagworte: Hitpael · Imperativ
 
 **Für Fortgeschrittene**
 
-- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“ (siehe unten).
+- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“ (παρὰ τὴν δρῦν) (siehe unten).
 - **Übersetzungen:** „Haine“: Hirsch. Einzelne Bäume: Buber-Rosenzweig („Steineichen“), Wenham („Eichen“), Alter und Hamilton („Terebinthen“). „Ebenen“: Targum Onkelos.
 - **Der dritte Altar:** Nach 12,7 und 12,8 baut Awram hier wieder einen. Zuerst zeltet er, dann wohnt er, dann baut er dem EWIGEN einen Altar. Die Reihe der Verben schließt den Weg ab, der in 12,1 mit „Geh!“ begann.
 
 **Für Profis**
 
 - **Ein Ort oder ein Mann?**
-  - *Lesarten:* Die Peschitta schreibt „Mamre, *der Amoriter*“. Im hebräischen Text, beim Samaritaner und in der Septuaginta steht nur „Mamre“. Septuaginta und Peschitta sprechen außerdem von *einem* Baum, der hebräische Text von mehreren.
+  - *Lesarten:* Die Peschitta schreibt „Mamre, *der Amoriter*“. Im hebräischen Text, beim Samaritaner und in der Septuaginta steht nur „Mamre“. Septuaginta (τὴν δρῦν) und Peschitta sprechen außerdem von *einem* Baum, der hebräische Text von mehreren.
   - *Wie kam es dazu?* Der Zusatz steht so in 14,13. Dort ist Mamre ein Mann. Wer ihn hier einfügt, macht auch hier aus dem Ort einen Menschen.
   - *Urteil:* Wenham verweist für den Zusatz auf 14,13 und bleibt beim hebräischen Text, auch bei den mehreren Bäumen. Zur Einzahl gibt er keinen Grund an.
 

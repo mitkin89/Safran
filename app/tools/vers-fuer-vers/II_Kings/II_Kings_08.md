@@ -39,7 +39,7 @@ Es ist die Frau aus Schunem (4,8–37). Elischa hatte bei ihr gewohnt und gegess
   - Er lebt nicht mehr: So Daʿat Mikra, Olam ha-Tanach und Helfgot als Möglichkeit. Dann hilft er ihr hier noch nach seinem Tod, durch die Geschichten, die man von ihm erzählt.
   - Es ist Sache des Königs: Für Raub von Haus und Feld war ohnehin er zuständig (vgl. Jer 21,12).
   - Damals brauchte sie niemanden. Nun muss sie doch zum König, und Elischas Name tut für sie, was er einst angeboten hatte (Helfgot).
-- *In die Stadt:* Die Septuaginta erzählt genauer, sie sei „in die Stadt“ gekommen. Auch in einem beschädigten Papyrus aus Qumran (6Q4) lasen manche dieses Wort. Cogan/Tadmor halten die Lesung für unsicher.
+- *In die Stadt:* Die Septuaginta erzählt genauer, sie sei „in die Stadt“ (εἰς τὴν πόλιν) gekommen. Auch in einem beschädigten Papyrus aus Qumran (6Q4) lasen manche dieses Wort. Cogan/Tadmor halten die Lesung für unsicher.
 
 **4 Der König redet gerade mit Gechasi, dem Diener des Mannes Gottes: „Erzähl mir doch all das Große, das Elischa getan hat!“**
 - *Wie kann Gechasi hier sein?* Er war doch für immer mit Aussatz geschlagen (5,27).
@@ -123,7 +123,7 @@ Ein weinender Prophet. Von Elijahu wird so etwas nie erzählt (Helfgot).
 - *Erschrickt er oder freut er sich?* Er sagt nicht: So etwas Schreckliches täte ich nie! Er nennt es *ha-dawar ha-gadol* (הַדָּבָר הַגָּדוֹל), „etwas Großes“.
   - Er findet es großartig: So Alter und Cogan/Tadmor. Der Erzähler lässt uns für einen Moment mit den Augen des Feindes sehen. Was für Israel ein Verbrechen ist, gilt ihm als Heldentat. Er zweifelt nur, ob er dafür wichtig genug ist.
   - Zweimal „groß“: Der König wollte „das Große“ hören, das Elischa getan hat, *ha-gedolot* (הַגְּדֹלוֹת, V. 4). Elischas große Taten retten Leben, Hasaels große Taten zerstören es (McKenzie, ähnlich Daʿat Mikra).
-- *„Der Hund“:* *Ha-kelew* (הַכֶּלֶב). So macht man sich vor einem Höheren klein. In den Briefen aus Lachisch schreibt ein Offizier genauso: „Wer ist dein Diener, ein Hund, dass …?“ (Cogan/Tadmor, Daʿat Mikra). Die Septuaginta liest „der tote Hund“, wie Mefiboschet vor David (2 Sam 9,8).
+- *„Der Hund“:* *Ha-kelew* (הַכֶּלֶב). So macht man sich vor einem Höheren klein. In den Briefen aus Lachisch schreibt ein Offizier genauso: „Wer ist dein Diener, ein Hund, dass …?“ (Cogan/Tadmor, Daʿat Mikra). Die Septuaginta liest „der tote Hund“ (ὁ κύων ὁ τεθνηκώς), wie Mefiboschet vor David (2 Sam 9,8).
 - *Ist das die Salbung?* Ja, sagt Ralbag. Mit diesem Satz erfüllt Elischa, was am Horeb befohlen war. Öl fließt keines. Helfgot hört darin Zurückhaltung: Elischa sagt nicht „ich salbe dich“, er sagt nur, was er gesehen hat.
 - *Gesehen, nicht gehört:* Zweimal sagt Elischa: „Der Ewige hat mich sehen lassen“, *hirʾani Adonai* (הִרְאַנִי יְהוָה, V. 10.13). Er sieht Hasael schon auf dem Thron sitzen. Darum kann er auch nicht mehr für das Volk bitten, wie es Amos bei seinen Bildern noch tat (Am 7,1–6; Olam ha-Tanach).
 
@@ -210,7 +210,7 @@ Der Satz ist so knapp, dass man kaum versteht, wer wen besiegt.
   - Edom siegte: Davon sind Alter und Olam ha-Tanach überzeugt. Alter vermutet, dass der Satz die Niederlage beschönigt.
 - *Wo liegt Zaïr?* *Zaira* (צָעִירָה) kommt nur hier vor.
   - Ein Ort am Rand des Berglands Seïr, also Edoms: Dafür spricht der Klang. Daʿat Mikra zieht das vor.
-  - Zoar südlich vom Toten Meer: So Cogan/Tadmor. Die Septuaginta schreibt einen ähnlichen Namen.
+  - Zoar südlich vom Toten Meer: So Cogan/Tadmor. Die Septuaginta schreibt einen ähnlichen Namen (Σιώρ).
   - Zior bei Hebron (Jos 15,54): Dann wären die Edomiter tief nach Jehuda eingedrungen. Das ist weniger wahrscheinlich.
 - *In der Chronik:* Dort fehlt der Ort. Statt „nach Zaïr“ steht „mit seinen Fürsten“, *im saraw* (עִם־שָׂרָיו, 2 Chr 21,9). Und die Flucht am Ende wird nicht erwähnt.
 

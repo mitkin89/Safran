@@ -247,7 +247,7 @@ Draußen Verzweiflung, drinnen Ruhe. Elischa weiß schon alles.
 
 **33 Er redet noch mit ihnen, da kommt der Bote zu ihm herab und sagt: „Sieh, dieses Unglück kommt vom Ewigen. Was soll ich noch auf den Ewigen hoffen?“**
 - *Wer spricht hier?* Die Worte passen besser zu einem König als zu einem Boten.
-  - Der König: So Raschi, Radak, Daʿat Mikra und die meisten. In 7,17 heißt es ausdrücklich, dass „der König zu ihm herabkam“. Daʿat Mikra stellt sich vor, dass er seinen Boten an Elischas Tür eingeholt hat, wo dieser gerade zurückgedrängt wurde. Im Hebräischen sehen „der Bote“, *ha-malach* (הַמַּלְאָךְ), und „der König“, *ha-melech* (הַמֶּלֶךְ), fast gleich aus. Cogan/Tadmor und Alter vermuten deshalb einen Schreibfehler. Die alten Übersetzungen haben hier aber alle „der Bote“, und Septuaginta und Peschitta lesen sogar in 7,17 „der Bote“.
+  - Der König: So Raschi, Radak, Daʿat Mikra und die meisten. In 7,17 heißt es ausdrücklich, dass „der König zu ihm herabkam“. Daʿat Mikra stellt sich vor, dass er seinen Boten an Elischas Tür eingeholt hat, wo dieser gerade zurückgedrängt wurde. Im Hebräischen sehen „der Bote“, *ha-malach* (הַמַּלְאָךְ), und „der König“, *ha-melech* (הַמֶּלֶךְ), fast gleich aus. Cogan/Tadmor und Alter vermuten deshalb einen Schreibfehler. Die alten Übersetzungen haben hier aber alle „der Bote“ (ἄγγελος), und Septuaginta und Peschitta lesen sogar in 7,17 „der Bote“ (τὸν ἄγγελον).
   - Der Bote: So Ralbag. Vielleicht bereut er, dass er zum Töten gekommen ist, und will nicht noch mehr Schuld auf sich laden.
   - Elischa: So Helfgot. Damit steht er ziemlich allein, denn in 7,1 antwortet Elischa ja erst.
 - *Was bedeutet der Satz?*

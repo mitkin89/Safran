@@ -47,7 +47,7 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **„Von ihrem Fett“** (umechelwehen, וּמֵחֶלְבֵהֶן): Kann auch Mehrzahl sein, „von ihren Fettstücken“, nur ohne Jod geschrieben (Joüon S. 267). HALOT denkt an die Fettstücke des Opfers. Dieselben Konsonanten können auch „Milch“ (chalaw, חָלָב) heißen. So las der Geschichtsschreiber Josephus die Stelle.
+- **„Von ihrem Fett“** (umechelwehen, וּמֵחֶלְבֵהֶן): Kann auch Mehrzahl sein, „von ihren Fettstücken“, nur ohne Jod geschrieben (Joüon S. 267). HALOT denkt an die Fettstücke des Opfers. Dieselben Konsonanten können auch „Milch“ (chalaw, חָלָב) heißen. So las der Geschichtsschreiber Josephus (γάλα) die Stelle.
 - **Übersetzungen:** Das *Fett* der Tiere: Buber-Rosenzweig, Wenham. Die *fettesten* oder besten Tiere: Hirsch, Alter, Targum Onkelos. Denn „Fett“ steht im Hebräischen auch für das Beste.
 - **Erst der Mensch, dann die Gabe:** „auf Hewel und auf seine Gabe“, in Vers 5 ebenso bei Kajin.
 
@@ -83,7 +83,7 @@ Schlagworte: Namen · Wortspiel · et
 **Für Fortgeschrittene**
 
 - **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? So versteht es HALOT. Oder die Schuld, also „Vergebung“?
-- **Ein anderer Satz in der Septuaginta:** „Wenn du richtig darbringst, aber nicht richtig teilst, hast du nicht gesündigt? Sei ruhig!“ Sie deutet dieselben Buchstaben anders: *petach*, „Tür“, als „zerteilen“, „Sünde“ als „du hast gesündigt“, „lagernd“ als Befehl.
+- **Ein anderer Satz in der Septuaginta:** „Wenn du richtig darbringst, aber nicht richtig teilst (διέλῃς), hast du nicht gesündigt? Sei ruhig!“ (ἡσύχασον) Sie deutet dieselben Buchstaben anders: *petach*, „Tür“, als „zerteilen“, „Sünde“ als „du hast gesündigt“, „lagernd“ als Befehl.
 - **„Sünde“ weiblich, „lagernd“ männlich** (rowez, רֹבֵץ): Gesenius versteht *rowez* als Nomen, „ein Lauerer“, wie ein Raubtier an der Tür (§ 145u, § 132h). Dann passen auch die männlichen Formen danach: „*sein* Verlangen“, „über *ihn* herrschen“. Cassuto vergleicht ein akkadisches Wort für einen Dämon. Hendel wendet ein: Das Hebräische kennt keinen solchen Dämon. Er vergleicht den Löwen in 49,9.
 - **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin. Das Wort „Verlangen“ (teschuka) steht sonst nur noch in Hoheslied 7,11. Die Masora verbindet beide Stellen: „sein Verlangen“ gibt es zweimal, hier und dort (Vatikan, hebr. Hs. 14).
 - **„Du wirst“, „du sollst“ oder „du kannst“ herrschen** (timschol, תִּמְשָׁל): Die Form lässt alle drei zu. **Davon hängt ab, ob der Satz Vorhersage, Gebot oder Ermutigung ist.**
@@ -111,7 +111,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“ Ebenso die Septuaginta und ähnlich die Peschitta. HALOT urteilt: *Amar* heißt sonst nie „reden“, ohne dass der Inhalt folgt. Hier fehle also etwas.
+- **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“ Ebenso die Septuaginta (διέλθωμεν εἰς τὸ πεδίον) und ähnlich die Peschitta. HALOT urteilt: *Amar* heißt sonst nie „reden“, ohne dass der Inhalt folgt. Hier fehle also etwas.
 - **Übersetzungen:** Die Lücke bleibt: Buber-Rosenzweig („Kajin sprach zu Habel, seinem Bruder. Aber dann …“) und die NJPS, die drei Punkte setzt. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch. „Lass uns aufs Feld gehen“ ergänzt Alter. Hamilton braucht keine Ergänzung: „Kajin *hielt Ausschau* nach Hewel.“ Er folgt M. Dahood. Im Akkadischen und Ugaritischen heißt das verwandte Verb „sehen“.
 - **„Als sie auf dem Feld waren“** (bihjotam, בִּהְיוֹתָם): *Be-* mit Infinitiv: während sie dort waren (Joüon S. 588, Waltke S. 604).
 - **„Hewel, sein Bruder“:** Der Name zuerst, dann der Bruder. In Vers 2 war es umgekehrt (Joüon § 131j).
@@ -119,7 +119,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache · Textvarianten
 **Für Profis**
 
 - **Fehlen Kajins Worte?**
-  - *Lesarten:* „Lass uns aufs Feld gehen“ (נלכה השדה) haben der Samaritaner, die Septuaginta, die Peschitta („in die Ebene“) und zwei palästinische Targume. Im hebräischen Text und bei Onkelos fehlt der Satz. In 4QGenᵇ sind an dieser Stelle nur unsichere Buchstabenreste erhalten. Nach ihnen folgt auf „Hewel, sein Bruder“ gleich „und es geschah“. Dann fehlte der Satz auch dort. Schon Origenes wusste, dass die Worte im Hebräischen nicht stehen (bei Field).
+  - *Lesarten:* „Lass uns aufs Feld gehen“ (διέλθωμεν εἰς τὸ πεδίον, נלכה השדה) haben der Samaritaner, die Septuaginta, die Peschitta („in die Ebene“) und zwei palästinische Targume. Im hebräischen Text und bei Onkelos fehlt der Satz. In 4QGenᵇ sind an dieser Stelle nur unsichere Buchstabenreste erhalten. Nach ihnen folgt auf „Hewel, sein Bruder“ gleich „und es geschah“. Dann fehlte der Satz auch dort. Schon Origenes wusste, dass die Worte im Hebräischen nicht stehen (bei Field).
   - *Wie kam es dazu?* Wenn er ausfiel, sprang wohl das Auge: „Feld“ steht am Ende beider Sätze (Wenham). Oder „Kajin … Hewel, sein Bruder“, das im Vers zweimal vorkommt, führte in die Irre (Hendel). Wenn er ergänzt wurde, füllte jemand eine Lücke, die jeden Leser stört.
   - *Urteil:* Umstritten. Hendel hält den Satz für ursprünglich, weil so viele Zeugen ihn kennen und nach „er sagte“ sonst immer eine Rede folgt. Cassuto hält ihn für ergänzt, weil die Fassungen im Wortlaut schwanken. Auch Wenham kann sich gut vorstellen, dass Kajins Worte nie dastanden: Die Erzählung eilt zur Tat.
 
@@ -166,7 +166,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Anfänger**
 
-- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen. Die Septuaginta denkt an den Zustand Kajins: „seufzend und zitternd“.
+- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen. Die Septuaginta denkt an den Zustand Kajins: „seufzend und zitternd“ (στένων καὶ τρέμων).
 
 **Für Fortgeschrittene**
 
@@ -183,7 +183,7 @@ Schlagworte: Textvarianten · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“, ebenso HALOT an dieser Stelle. *Nasa* heißt „tragen“ und auch „vergeben“. Für „Strafe“ spricht nach Hendel Vers 14: Dort klagt Kajin nur über die Folgen. Für „Schuld“ spricht nach Cassuto der Sprachgebrauch: „Schuld tragen“, von Gott gesagt, heißt „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
-- **Übersetzungen:** „Strafe“: Alter, die NJPS, Wenham, Hamilton. „Schuld“ oder „Sünde“: Hirsch, ähnlich Buber-Rosenzweig („Verfehlung“). Sie alle bleiben bei „tragen“. „Vergeben“: Targum Onkelos, Septuaginta, Peschitta. Raschi zur Stelle liest den Satz als Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
+- **Übersetzungen:** „Strafe“: Alter, die NJPS, Wenham, Hamilton. „Schuld“ oder „Sünde“: Hirsch, ähnlich Buber-Rosenzweig („Verfehlung“). Sie alle bleiben bei „tragen“. „Vergeben“ (ἀφεθῆναι): Targum Onkelos, Septuaginta, Peschitta. Raschi zur Stelle liest den Satz als Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
 - **Trägt ein Mensch oder Gott?** Wenham begründet „Strafe“ mit dem Sprachgebrauch: Trägt ein *Mensch* „Awon“, so büßt er. Nur wenn *Gott* ihn trägt, heißt es „vergeben“.
 
 Schlagworte: Übersetzungsfrage · Vergleich
@@ -210,7 +210,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **„Dass ihn nicht erschlage“** (hakkot oto, הַכּוֹת־אֹתוֹ): Das „ihn“ steht als eigenes Wort. Mit angehängter Endung hätte man auch „damit *er* nicht schlägt“ verstehen können (Gesenius § 117e, Joüon § 124g).
-- **„Darum“ oder „nicht so“?** (lachen, לָכֵן): Das Wort leitet die Antwort auf Kajins Klage ein. Septuaginta und Peschitta lasen es als zwei Wörter, *lo chen* (לא כן): „Nicht so!“ Dann widerspricht Gott der Angst Kajins.
+- **„Darum“ oder „nicht so“?** (lachen, לָכֵן): Das Wort leitet die Antwort auf Kajins Klage ein. Septuaginta und Peschitta lasen es als zwei Wörter, *lo chen* (לא כן): „Nicht so!“ (οὐχ οὕτως) Dann widerspricht Gott der Angst Kajins.
 - **Übersetzungen:** Alter: „darum“. Wenham: „weil es so ist“. Hamilton hört Widerspruch: „im Gegenteil“.
 - **An wem wird gerächt?** (jukkam, יֻקָּם): Dieselben Buchstaben stehen nach der Masora dreimal (Vatikan, hebr. Hs. 14): hier, in Vers 24 und in Exodus 21,21. In Vers 24 wird *für* Kajin gerächt. In Exodus 21,21 geht es um den Täter, den die Strafe trifft. So versteht HALOT es auch hier: Die Rache trifft den, der Kajin erschlägt. Raschi zur Stelle versteht es anders: Kajin selbst wird bestraft, aber erst nach sieben Generationen. So wohl auch Hirsch.
 - **Ein schützendes Zeichen:** „*Für* Kajin“ (le-kajin): Es steht zu seinem Schutz.
@@ -218,7 +218,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 **Für Profis**
 
 - **„Darum“ oder „nicht so“?**
-  - *Lesarten:* Der hebräische Text hat *lachen* (לכן), „darum“. „Nicht so!“ (לא כן) lasen die Septuaginta, die Peschitta und die griechischen Übersetzer Symmachus und Theodotion.
+  - *Lesarten:* Der hebräische Text hat *lachen* (לכן), „darum“. „Nicht so!“ (οὐχ οὕτως, לא כן) lasen die Septuaginta, die Peschitta und die griechischen Übersetzer Symmachus und Theodotion.
   - *Wie kam es dazu?* Zwischen beiden liegt nur ein Alef, das man kaum hört.
   - *Urteil:* Mathews zieht „nicht so“ vor: Gott berichtigt Kajin auch sonst in diesem Kapitel. Wenham bleibt bei „darum“. **Entweder gibt Gott Kajin recht, oder er nimmt ihm eine falsche Angst.**
 
@@ -261,7 +261,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Mechujael oder Mechijael?**
-  - *Lesarten:* Der hebräische Text hat beide Formen nebeneinander. Die Septuaginta und der Samaritaner haben zweimal die Form mit Jod, die Peschitta zweimal die mit Waw.
+  - *Lesarten:* Der hebräische Text hat beide Formen nebeneinander. Die Septuaginta (Μαιήλ) und der Samaritaner haben zweimal die Form mit Jod, die Peschitta zweimal die mit Waw.
   - *Wie kam es dazu?* Jod und Waw sahen in alten Handschriften fast gleich aus. Hendel vermutet, dass das *u* aus dem nächsten Namen, Metuschael, herüberklang.
   - *Urteil:* Hendel hält Mechijael für ursprünglich, Wenham eher Mechujael. Wenham nennt aber auch Cassutos Ansicht: Das Nebeneinander ist das Älteste, und die anderen haben geglättet.
 
@@ -366,7 +366,7 @@ Schlagworte: Dichtung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Man begann“** (huchal, הוּחַל): Passiv ohne Subjekt: „es wurde begonnen“ (Gesenius § 144k). Wer begann, bleibt offen. Der samaritanische Text sagt „*er* begann“, also Enosch. Die Septuaginta leitet das Wort von יחל, „hoffen“, ab und las wohl *se*, „dieser“, statt *as*, „damals“: „*Dieser hoffte*, den Namen anzurufen.“
+- **„Man begann“** (huchal, הוּחַל): Passiv ohne Subjekt: „es wurde begonnen“ (Gesenius § 144k). Wer begann, bleibt offen. Der samaritanische Text sagt „*er* begann“, also Enosch. Die Septuaginta leitet das Wort von יחל, „hoffen“, ab und las wohl *se*, „dieser“, statt *as*, „damals“: „*Dieser hoffte*, den Namen anzurufen.“ (οὗτος ἤλπισεν ἐπικαλεῖσθαι)
 - **Beginn oder Abfall?** Raschi zur Stelle hört in *huchal* das Wort „entweihen“ (chullin): Man gab Menschen und Götzen den Namen Gottes. Auch Targum Onkelos spricht vom Niedergang: Die Menschen ließen vom Beten ab. **Davon hängt ab, ob der Vers den Anfang des Gebets erzählt oder den Anfang des Götzendienstes.**
 - **„Den Namen anrufen“** (likro beschem, לִקְרֹא בְּשֵׁם): *Kara be-schem* heißt „anrufen“ oder „mit dem Namen nennen“.
 - **Übersetzungen:** Zu Gott beten, ihn „anrufen“: Alter. Von Gott reden, „verkünden“ oder „ausrufen“: Hirsch, Buber-Rosenzweig.
@@ -374,8 +374,8 @@ Schlagworte: Dichtung · Übersetzungsfrage
 **Für Profis**
 
 - **„Man begann“, „er begann“ oder „er hoffte“?**
-  - *Lesarten:* „Es wurde begonnen“ (הוחל) hat der hebräische Text. „*Er* begann“ (החל) sagen der Samaritaner und die Peschitta. Die Septuaginta hat: „*Dieser hoffte*“.
-  - *Wie kam es dazu?* Der Unterschied zum Samaritaner ist ein einziges Waw. Hendel erklärt die aktive Form aus ähnlichen Sätzen in 6,1; 9,20 und 10,8. Die Septuaginta las „dieser“ (זה) statt „damals“ (אז) und leitete das Verb von „hoffen“ ab.
+  - *Lesarten:* „Es wurde begonnen“ (הוחל) hat der hebräische Text. „*Er* begann“ (החל) sagen der Samaritaner und die Peschitta. Die Septuaginta hat: „*Dieser hoffte*“ (οὗτος ἤλπισεν).
+  - *Wie kam es dazu?* Der Unterschied zum Samaritaner ist ein einziges Waw. Hendel erklärt die aktive Form aus ähnlichen Sätzen in 6,1; 9,20 und 10,8. Die Septuaginta las „dieser“ (οὗτος, זה) statt „damals“ (אז) und leitete das Verb von „hoffen“ ab.
   - *Urteil:* Hendel und Wenham bleiben beim hebräischen Text. **Es geht darum, ob Enosch der Erste war, der den Namen anrief, oder ob es die Menschen seiner Zeit waren.**
 
 Schlagworte: Passiv · Namen · Textvarianten

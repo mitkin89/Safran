@@ -20,7 +20,7 @@
 **Für Fortgeschrittene**
 
 - **„Ich werde *gebaut* werden“** (ibbane, אִבָּנֶה): Nifal von „bauen“ (bana). Darin klingt „Sohn“ (ben) an: durch sie zu Kindern kommen. Rachel sagt es ebenso in 30,3. Das „von ihr“ nennt die Person, durch die es geschieht (Merwe S. 364).
-- **Übersetzungen:** Das Bild vom *Bauen* bleibt: Targum Onkelos, Hirsch, Alter, ähnlich die NIV („eine Familie aufbauen“). Das *Kind* wird hörbar: Buber-Rosenzweig („bekindet“), Wenham („Söhne bekommen“). Die Septuaginta gibt das Bild auf und spricht Awram an: „damit *du* Kinder zeugst“.
+- **Übersetzungen:** Das Bild vom *Bauen* bleibt: Targum Onkelos, Hirsch, Alter, ähnlich die NIV („eine Familie aufbauen“). Das *Kind* wird hörbar: Buber-Rosenzweig („bekindet“), Wenham („Söhne bekommen“). Die Septuaginta gibt das Bild auf und spricht Awram an: „damit *du* Kinder zeugst“ (ἵνα τεκνοποιήσῃς).
 - **„Siehe doch … geh doch“** (na, נָא): Das erste *na* wirbt um Gehör, das zweite begleitet die Bitte (Joüon S. 323).
 - **„Er hörte auf die Stimme“** (lekol, לְקוֹל): Das heißt: Er tat es. Fast so steht es in 3,17 von Adam und seiner Frau.
 
@@ -64,7 +64,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„*Mein* Unrecht auf dich!“** (chamasi alecha, חֲמָסִי עָלֶיךָ): „Mein“ meint das Unrecht, das ich *leide*, nicht das, das ich tue (Gesenius § 135m, Waltke S. 303). Ein Verb fehlt, es ist ein Wunsch: „Es komme über dich“ (Waltke S. 147). HALOT hört darin eine schwurartige Formel, mit der ein Geschädigter einen anderen verantwortlich macht.
-- **Übersetzungen:** Awram *ist* schuld: Hirsch („ruht auf dir“), Wenham, die NIV. Es geschah *seinetwegen*: Alter, Hamilton, so schon die Septuaginta. Es *soll* über ihn kommen: die NRSV, wohl auch Buber-Rosenzweig („Über dich meine Unbill!“). Targum Onkelos macht daraus einen Rechtsstreit: „Ich habe eine Klage gegen dich.“
+- **Übersetzungen:** Awram *ist* schuld: Hirsch („ruht auf dir“), Wenham, die NIV. Es geschah *seinetwegen*: Alter, Hamilton, so schon die Septuaginta (ἀδικοῦμαι ἐκ σοῦ). Es *soll* über ihn kommen: die NRSV, wohl auch Buber-Rosenzweig („Über dich meine Unbill!“). Targum Onkelos macht daraus einen Rechtsstreit: „Ich habe eine Klage gegen dich.“
 - **„*Ich* gab meine Magd“** (anochi, אָנֹכִי): Das Fürwort wäre nicht nötig. Joüon hört darin Sarajs Kränkung (S. 506).
 - **Ein Punkt über dem Buchstaben** (uwenecha, וּבֵינֶיךָ): Über dem zweiten Jod steht in den Handschriften ein Punkt. Solche Zeichen galten wohl Buchstaben, die man für überzählig hielt (Joüon S. 67).
 
@@ -168,7 +168,7 @@ Schlagworte: Namen · Wortspiel · Seltene Formen
 **Für Profis**
 
 - **„Wildesel“ oder „fruchtbar“?**
-  - *Lesarten:* Der hebräische Text hat *pere* mit Alef, „Wildesel“ (פרא). Der Samaritaner schreibt das Wort mit He (פרה). So lässt es sich als „fruchtbar“ lesen und passt dann zu Vers 10. Die griechischen Übersetzer meiden das Tier: „ein ländlicher Mensch“ (Septuaginta), „ein Mensch der Wüste“ (Symmachus), „von den Menschen abgesondert“ (Theodotion).
+  - *Lesarten:* Der hebräische Text hat *pere* mit Alef, „Wildesel“ (פרא). Der Samaritaner schreibt das Wort mit He (פרה). So lässt es sich als „fruchtbar“ lesen und passt dann zu Vers 10. Die griechischen Übersetzer meiden das Tier: „ein ländlicher Mensch“ (Septuaginta, ἄγροικος ἄνθρωπος), „ein Mensch der Wüste“ (Symmachus, ἐρήμου ἄνθρωπος), „von den Menschen abgesondert“ (Theodotion, κεχωρισμένος ἀνθρώπων).
   - *Wie kam es dazu?* Alef und He sind am Wortende stumm. Beim Hören klingen beide Schreibungen gleich.
   - *Urteil:* Wenham und Hamilton übersetzen den hebräischen Text und verweisen auf das freie Leben des Wildesels. Daʿat Mikra hört schon im hebräischen Wort „überaus fruchtbar“ mit und hält beides für vereinbar.
 
@@ -183,7 +183,7 @@ Schlagworte: Bildsprache · Übersetzungsfrage · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„El ro'i“** (אֵל רֳאִי): „Gott des Sehens“. Das kann heißen, dass er sieht oder dass er sich sehen lässt. Raschi zur Stelle liest das Wort wegen seiner Vokale als Nomen: Gott sieht die Kränkung der Gekränkten. HALOT hält die Bedeutung für unsicher und stellt „Gott, der mich sieht“ daneben. So übersetzt auch die Septuaginta (siehe unten).
+- **„El ro'i“** (אֵל רֳאִי): „Gott des Sehens“. Das kann heißen, dass er sieht oder dass er sich sehen lässt. Raschi zur Stelle liest das Wort wegen seiner Vokale als Nomen: Gott sieht die Kränkung der Gekränkten. HALOT hält die Bedeutung für unsicher und stellt „Gott, der mich sieht“ daneben. So übersetzt auch die Septuaginta (ὁ θεὸς ὁ ἐπιδών με) (siehe unten).
 - **Übersetzungen:** Gott *sieht*: Targum Onkelos („der alles sieht“), Wenham, die NIV („der mich sieht“). Gott *erscheint*: Peschitta („Gott in der Erscheinung“). *Offen*: Hirsch („Schauens“), Buber-Rosenzweig („Gott der Sicht“), Hamilton. Als *Name* unübersetzt: Alter, die NJPS, die NRSV.
 - **Zweimal ähnlich, nicht gleich:** Am Ende des Verses steht *ro'i* (רֹאִי) mit anderem Vokal: „der *mich* sieht“.
 - **Ein schwieriger Satz** (acharej, אַחֲרֵי): Heißt es „hinter … her“ oder zeitlich „nach“? **Davon hängt ab, ob Hagar sagt: „Habe ich hier dem nachgesehen, der mich sieht?“ oder: „Habe ich hier noch gesehen, nachdem er mich sah?“** HALOT erwägt als dritte Möglichkeit das Nomen „Rücken“ und verweist auf Exodus 33,23. Dort sieht Mosche Gott nur von hinten.
@@ -192,7 +192,7 @@ Schlagworte: Bildsprache · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **„Gott des Sehens“ oder „Gott, der mich sieht“?**
-  - *Lesarten:* Der hebräische Text liest *ro'i* mit den Vokalen für „Sehen“ (רֳאִי). Die Septuaginta las dieselben Buchstaben als „der mich sieht“ (רֹאִי), wie am Ende des Verses. Der Samaritaner hat „ein Gott, der sieht“ (ראה).
+  - *Lesarten:* Der hebräische Text liest *ro'i* mit den Vokalen für „Sehen“ (רֳאִי). Die Septuaginta las dieselben Buchstaben als „der mich sieht“ (ὁ ἐπιδών με, רֹאִי), wie am Ende des Verses. Der Samaritaner hat „ein Gott, der sieht“ (ראה).
   - *Wie kam es dazu?* Ohne Vokale sind die beiden ersten Lesungen gleich. Wer das zweite *ro'i* im Vers kannte, las leicht auch das erste so.
   - *Urteil:* Wenham übersetzt wie die Septuaginta. Hamilton hat am hebräischen Text nichts auszusetzen. Er nennt den Unterschied: In der griechischen Lesung geht es darum, dass Gott *Hagar* sieht, und nicht darum, dass Hagar *ihn* sieht.
 - **„Hier“, „Traum“ oder „Gott“?**

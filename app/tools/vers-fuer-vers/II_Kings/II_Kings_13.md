@@ -46,7 +46,7 @@ Zum ersten Mal wird erzählt, dass ein König des Nordreichs zu Gott betet (Daʿ
   - Elischa: Auch das wird vorgeschlagen (bei Cogan/Tadmor und Olam ha-Tanach). McKenzie findet es gut begründet. In seiner Geschichte fällt gleich zweimal das Wort „Rettung“, *teschua* (תְּשׁוּעָה, V. 17), und sein Name, *Elischa* (אֱלִישָׁע), heißt „Mein Gott ist Rettung“.
   - Gott selbst: So verstehen es Alex Israel (mit J. Medan) und als Möglichkeit McKenzie. Vielleicht meint der Vers das Wunder von Schomron, als die Aramäer nachts in Panik flohen (7,6–7). Dann war der namenlose König in dieser Geschichte Jehoachas. Cogan/Tadmor halten das ebenfalls für denkbar.
   - Der Name fehlt mit Absicht: Darauf weist McKenzie hin. Wichtig ist, dass Israel wieder in Ruhe lebt.
-  - Die Septuaginta umgeht die Frage. Sie schreibt: „Der Ewige gab Israel *Rettung*.“
+  - Die Septuaginta umgeht die Frage. Sie schreibt: „Der Ewige gab Israel *Rettung* (σωτηρίαν).“
 - *Ein Gegenstück zu V. 3:* Dort „gab“ Gott, *wa-jittenem* (וַיִּתְּנֵם), Israel in Hasaels Hand. Hier „gibt“ er, *wa-jitten* (וַיִּתֵּן), einen Retter. Derselbe Gott schlägt und heilt (Daʿat Mikra).
 - *Warum „in ihren Zelten“?* *Be-oholehem* (בְּאָהֳלֵיהֶם) meint die Häuser. Wer im Zelt wohnen kann, ohne Mauer und Tor, der fühlt sich sicher (Daʿat Mikra, McKenzie).
 
@@ -132,7 +132,7 @@ Elischa tröstet nicht mit Worten. Er gibt dem Weinenden etwas zu tun.
   - Beides: Alex Israel teilt die Szene mit D. Sabato in zwei Hälften. Beim ersten Pfeil schreibt Elischa jeden Handgriff vor und führt dem König die Hand. Das ist Gottes Anteil, und da geht nichts schief. Beim zweiten Mal steht der König allein. Jetzt kommt es auf ihn an, und er hört zu früh auf.
   - Und warum sagt Elischa nicht einfach: „Schlag weiter“? Abarbanel (bei Daʿat Mikra) vergleicht das Öl der Witwe. Es hörte auf zu fließen, sobald niemand mehr goss (4,6). Erbeten war *ein* Wunder, und wer es unterbricht, beendet es.
 - *Warum erzählt das Buch das?* Alter und Olam ha-Tanach lesen es als Erklärung für die Geschichte: Israel hat Aram zwar besiegt, aber nur zum Teil. An Elischas Wort soll das nicht gelegen haben.
-- *Elischa zornig:* „Er wurde zornig“, *wa-jikzof* (וַיִּקְצֹף). Nur hier wird das ausdrücklich von ihm gesagt (Daʿat Mikra). Er weiß, dass er selbst keine zweite Gelegenheit mehr haben wird. Die Septuaginta schreibt milder: „Er wurde betrübt.“
+- *Elischa zornig:* „Er wurde zornig“, *wa-jikzof* (וַיִּקְצֹף). Nur hier wird das ausdrücklich von ihm gesagt (Daʿat Mikra). Er weiß, dass er selbst keine zweite Gelegenheit mehr haben wird. Die Septuaginta schreibt milder: „Er wurde betrübt (ἐλυπήθη).“
 
 **20–21 Elischa stirbt, und man begräbt ihn. Moabitische Trupps aber kamen immer ins Land, wenn das Jahr begann. Einmal begräbt man gerade einen Mann, da sieht man einen solchen Trupp. Man wirft den Mann in das Grab Elischas. Kaum berührt der Mann die Gebeine Elischas, da lebt er auf und stellt sich auf seine Füße.**
 Es ist das letzte und seltsamste Wunder Elischas.
@@ -150,7 +150,7 @@ Es ist das letzte und seltsamste Wunder Elischas.
 - *Wer waren die Trupps?* *Gedude Moaw* (וּגְדוּדֵי מוֹאָב, „und die Trupps Moabs“) kamen über den Jordan und nutzten aus, dass Israel mit Aram beschäftigt war (Olam ha-Tanach).
   - Ein Kreis schließt sich: Elischas erstes Wort an einen König Israels betraf einen Krieg gegen Moab (3,16–19). Kaum ist er tot, kommen die Moabiter ins Land (Daʿat Mikra).
   - Der Schutz ist fort: So der Keli Jakar (bei Daʿat Mikra). Solange „Israels Wagen“ lebte, trauten sie sich nicht.
-- *Wann genau?* *Ba schana* (בָּא שָׁנָה) ist schwer. Gemeint ist wohl „wenn das Jahr kam“, also zu Jahresbeginn (Targum, Septuaginta, Cogan/Tadmor), oder „Jahr für Jahr“ (Olam ha-Tanach).
+- *Wann genau?* *Ba schana* (בָּא שָׁנָה) ist schwer. Gemeint ist wohl „wenn das Jahr kam“ (ἐλθόντος τοῦ ἐνιαυτοῦ), also zu Jahresbeginn (Targum, Septuaginta, Cogan/Tadmor), oder „Jahr für Jahr“ (Olam ha-Tanach).
 - *Und die Verehrung von Gräbern?* Olam ha-Tanach vermutet, dass Elischas Grab bekannt war und Kranke anzog. Der Text erzählt davon nichts. Niemand geht mit Absicht hin, und niemand bittet um etwas.
 
 **22–23 Hasael aber, der König von Aram, bedrängte Israel, solange Jehoachas lebte. Doch der Ewige war ihnen gnädig und erbarmte sich über sie und wandte sich ihnen zu, wegen seines Bundes mit Awraham, Jizchak und Jaakow. Er wollte sie nicht vernichten und hat sie bis jetzt nicht von sich geworfen.**

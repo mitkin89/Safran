@@ -34,8 +34,8 @@ f52e119584	midrasch,halacha
 6f1571bcc2	
 3864a35871	ort
 809dbc2412	ort
-01647c21ff	sprache
-9f17126d16	sprache,text
+cab96feec4	sprache
+178d8078a9	sprache,text
 6ce94380d1	ort
 914364b703	ort
 66ad1a8d7d	
@@ -43,7 +43,7 @@ f52e119584	midrasch,halacha
 b054ccd81c	ort
 f89d3d1498	ort
 30925567c9	ort
-bf5737722e	text
+0ea84aea7d	text
 7f4ac1f871	ort
 24c97efd7b	ort,orient
 7519963f47	ort
@@ -56,7 +56,7 @@ a015cb7fc0	ort
 9518fb02a3	sprache
 b072e3e7a7	
 e5aff9574d	
-76dc243069	text
+252fa0c4ff	text
 e1c2cf4f3d	krieg
 8833954ee0	krieg
 ee9577abf4	hist
@@ -84,7 +84,7 @@ df9295136b	text
 623547d27d	krieg
 60b19afd9e	
 4b0968ffae	arch
-5e1f4ce099	text
+1a5f2a57bc	text
 89c379cdf4	orient,arch
 864d3f6401	krieg
 385ef9fa5c	ethik,person
@@ -94,7 +94,7 @@ df9295136b	text
 f14b6a08ce	sprache
 c85e0e9e24	
 5c41a61045	
-409c4b5dc9	text
+6fd8e94cb4	text
 8eff6f9544	sprache
 aa1f4abf0c	aufbau,person
 dc5b34783d	hist,krieg

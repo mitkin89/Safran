@@ -60,7 +60,7 @@ Was genau Joaw sagte, verschweigt der Erzähler. Man erfährt es erst, wenn die 
   - Sie redete zuerst mit den Wachen am Tor und verlangte, zum König gelassen zu werden (Radaks Vater, bei Daʿat Mikra).
   - Das erste ist die Überschrift, dann folgen die Einzelheiten (Abarbanel, bei Daʿat Mikra).
   - Der Satz wurde vom Niederfallen unterbrochen und setzt neu an (als Möglichkeit bei Daʿat Mikra).
-  - In der Septuaginta und in der Peschitta, der alten syrischen Übersetzung, steht am Anfang „sie kam hinein“. Dann gibt es keine Verdoppelung.
+  - In der Septuaginta und in der Peschitta, der alten syrischen Übersetzung, steht am Anfang „sie kam hinein“ (εἰσῆλθεν). Dann gibt es keine Verdoppelung.
 
 **5 Der König fragt: „Was hast du?“ Sie sagt: „Ach, ich bin eine Witwe, mein Mann ist gestorben.“**
 Mit der Frage *ma lach* (מַה־לָּךְ) zeigt ein König, dass er bereit ist zuzuhören. Mit denselben Worten empfängt David später Batscheva (1 Kön 1,16; Daʿat Mikra).
@@ -106,7 +106,7 @@ Sie hat verstanden, was David zögern lässt.
 David geht einen Schritt weiter, aber nur einen.
 - *Reicht das?* Nein. Er schützt die Frau, vom Sohn spricht er nicht (Alter). Und wie soll eine einzelne Witwe die Männer ihrer Sippe zum König schleppen? Was, wenn ihr Sohn in der Zwischenzeit stirbt? Bazak hört darin ein weiteres Ausweichen.
 - *Wer soll den Mann bringen?* „Bring ihn“, *wa-hawetoh* (וַהֲבֵאתוֹ), steht in der männlichen Form, obwohl David mit einer Frau spricht. Radak meint, er wende sich an einen Diener, der ihr helfen soll. Daʿat Mikra verweist dagegen auf Ri 4,20. Auch dort sagt ein Mann zu einer Frau „stell dich“ in der männlichen Form, *amod* (עֲמֹד).
-- *Eine andere Lesart:* In der Septuaginta fragt der König: „Wer ist es, der zu dir redet?“ Und er verspricht, der Mann werde „ihn“ nicht mehr anrühren. Dort denkt David schon an den Sohn. Im hebräischen Text sagt er „dich“, *bach* (בָּךְ), und die Frau muss weiter fragen. So las man es auch in Qumran (4Q53).
+- *Eine andere Lesart:* In der Septuaginta fragt der König: „Wer ist es, der zu dir redet?“ (τίς ὁ λαλῶν πρὸς σέ) Und er verspricht, der Mann werde „ihn“ (αὐτοῦ) nicht mehr anrühren. Dort denkt David schon an den Sohn. Im hebräischen Text sagt er „dich“, *bach* (בָּךְ), und die Frau muss weiter fragen. So las man es auch in Qumran (4Q53).
 
 **11 Sie sagt: „Der König denke doch an den Ewigen, deinen Gott, damit der Bluträcher nicht noch mehr Unheil anrichtet und sie meinen Sohn nicht vernichten!“ Er sagt: „So wahr der Ewige lebt, kein Haar deines Sohnes soll zu Boden fallen!“**
 Jetzt hat sie, was sie wollte. Der König hat bei Gott geschworen und den Sohn genannt.
@@ -140,7 +140,7 @@ Auf einmal spricht die Frau über alle Menschen. Ihr Bild vom Wasser ist einfach
   - Gott macht beim Tod keine Ausnahme: So Daʿat Mikra mit Radak, ähnlich Ralbag. *Nasa* (נָשָׂא) kann „jemanden bevorzugen“ heißen. Weil jeder sterben muss, soll der Mensch das Töten nicht noch vermehren.
   - Gott wird den nicht strafen, der seinen Verstoßenen heimholt, auch wenn die Bluttat dann ungesühnt bleibt: So Alter.
   - Gott vergibt gern: So Olam ha-Tanach. Daʿat Mikra erwägt, den Satz als Frage zu lesen: „Sollte Gott einem Menschen denn nicht vergeben?“ Auch Kajin ließ er leben. Und wer aus Versehen getötet hat, darf nach dem Tod des Hohepriesters heimkehren (Num 35,25).
-  - Eine andere Lesart: In der Septuaginta fehlt das „nicht“, *lo* (לֹא). Dort heißt es: „Gott wird das Leben nehmen.“ Dann ginge es einfach darum, dass alle sterben müssen.
+  - Eine andere Lesart: In der Septuaginta fehlt das „nicht“, *lo* (לֹא). Dort heißt es: „Gott wird das Leben nehmen (λήμψεται).“ Dann ginge es einfach darum, dass alle sterben müssen.
 - *Und „er sinnt darauf“?* *We-chaschaw machaschawot* (וְחָשַׁב מַחֲשָׁבוֹת) heißt „er denkt sich Wege aus“.
   - Gott findet Wege, niemanden für immer zu verstoßen (Olam ha-Tanach, ähnlich Daʿat Mikra). Handelt Gott so, dann soll es der König auch tun.
   - Gemeint ist der König: So Raschi (bei Daʿat Mikra). Er soll sich etwas einfallen lassen.
@@ -160,7 +160,7 @@ Kaum hat sie das Gefährliche gesagt, redet sie wieder von ihrem Sohn, als wäre
   - Awschaloms Anhänger drängten sie zu dem Gespräch. Daʿat Mikra überzeugt das nicht, denn sie spricht hier ja noch von ihrem Sohn.
 - *Was ist „Gottes Erbe“?* *Nachalat Elohim* (נַחֲלַת אֱלֹהִים) ist das Land Israel oder das Volk Israel (Daʿat Mikra). Wieder ist es ein Wort, das auf Awschalom passt: Er lebt außerhalb des Landes. Die kluge Frau von Awel wirft Joaw später vor, er wolle „das Erbe des Ewigen“ verschlingen, *nachalat* (נַחֲלַת, 20,19). Mit fast denselben Worten, die er hier bestellt hat, wird er dort selbst getadelt (Olam ha-Tanach).
 - *Warum nennt sie sich mit zwei Wörtern Magd?* Sie wechselt zwischen *schifcha* (in שִׁפְחָתְךָ) und *ama* (in אֲמָתוֹ). Daʿat Mikra hält das nur für Abwechslung im Ausdruck.
-- *Ein Wort mehr in der Septuaginta:* Im Hebräischen steht wörtlich nur „aus der Hand des Mannes, mich zu vernichten“, *mi-kaf ha-isch lehaschmid oti* (מִכַּף הָאִישׁ לְהַשְׁמִיד אֹתִי). Die Septuaginta schreibt glatter: „des Mannes, der mich zu vernichten *sucht*“.
+- *Ein Wort mehr in der Septuaginta:* Im Hebräischen steht wörtlich nur „aus der Hand des Mannes, mich zu vernichten“, *mi-kaf ha-isch lehaschmid oti* (מִכַּף הָאִישׁ לְהַשְׁמִיד אֹתִי). Die Septuaginta schreibt glatter: „des Mannes, der mich zu vernichten *sucht*“ (τοῦ ζητοῦντος).
 
 **17 „Und deine Magd dachte: Das Wort meines Herrn, des Königs, möge mir Ruhe geben. Denn wie ein Engel Gottes, so ist mein Herr, der König: Er hört Gutes und Böses. Der Ewige, dein Gott, sei mit dir!“**
 Sie schließt mit Lob und Segen, wie man sich von einem König verabschiedet (Daʿat Mikra).
@@ -168,7 +168,7 @@ Sie schließt mit Lob und Segen, wie man sich von einem König verabschiedet (Da
   - Ihre eigene: Die Angst um den Sohn soll aufhören (Radak, bei Daʿat Mikra; Alter).
   - Auch die des Königs: Daʿat Mikra hört einen zweiten Sinn. David soll von seiner Sehnsucht nach Awschalom ausruhen.
   - Auch das Erbe klingt mit: „Ruhe“, *menucha* (מְנוּחָה), und „Erbe“, *nachala* (נַחֲלָה), gehören in der Bibel oft zusammen (Dtn 12,9). Das Erbe wollte ihr die Sippe ja nehmen (Alter).
-  - Eine andere Lesart: Die Septuaginta übersetzt „zum Opfer“. Sie las dieselben Buchstaben wohl als *mincha* (מִנְחָה), „Gabe“.
+  - Eine andere Lesart: Die Septuaginta übersetzt „zum Opfer“ (εἰς θυσίαν). Sie las dieselben Buchstaben wohl als *mincha* (מִנְחָה), „Gabe“.
 - *Was heißt „Gutes und Böses hören“?* Es heißt, beides zu unterscheiden und gerecht zu urteilen (Daʿat Mikra). Darum bittet auch Schlomo: um ein „hörendes Herz“, *lew schomea* (לֵב שֹׁמֵעַ, 1 Kön 3,9).
 - *Ist der Vergleich mit einem Engel nicht übertrieben?* Er war eine Form der Höflichkeit. Achisch und Mefiboschet sagen Ähnliches (1 Sam 29,9; 2 Sam 19,28). Daʿat Mikra fällt auf, wie sorgfältig die Frau spricht. In Gen 3,5 heißt es, die Menschen würden „wie Gott, wissend Gut und Böse“, *ke-Elohim jodee tow wa-ra* (כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע). Sie sagt „wie ein *Engel* Gottes“, *ke-malach ha-Elohim* (כְּמַלְאַךְ הָאֱלֹהִים). Einen Menschen Gott gleichzusetzen, wäre in Israel undenkbar.
 
@@ -265,7 +265,7 @@ Wer nicht hören will, soll es am Feuer merken. Alter vergleicht das mit den Met
 - *Was tat ein anderer mit einem Gerstenfeld?* Elasar, einer von Davids Helden, stellte sich mitten in ein Feld voller Gerste und rettete es vor den Philistern (1 Chr 11,12–14). Awschalom brennt das Feld eines Landsmannes nieder (Vergleich nach Bazak).
 - *Geschrieben und gelesen:* Im Text steht והוצתיה, „ich will es anzünden“, gelesen wird *we-hazzituha* (וְהַצִּיתוּהָ), „zündet es an“ (Daʿat Mikra). Einmal übernimmt er die Tat selbst, einmal schiebt er sie den Dienern zu.
 - *Was sagt der Talmud dazu?* Rav Chisda verbindet das Feuer mit Awschaloms fehlenden Söhnen: Wer die Ernte eines anderen verbrennt, hinterlässt keinen Sohn, der ihn beerbt (Sota 11a).
-- *Fehlt hier ein Satz?* In 4Q53 aus Qumran und in der Septuaginta geht es weiter: Joaws Leute kommen mit zerrissenen Kleidern zu ihm und melden, dass Awschaloms Diener das Feld angezündet haben. Im überlieferten hebräischen Text muss man sich das dazudenken, denn schon im nächsten Vers steht Joaw in Awschaloms Haus. Dieses Stück und der vorhergehende Satz enden beide mit „das Feld mit Feuer“, *et ha-chelka ba-esch* (אֶת־הַחֶלְקָה בָּאֵשׁ). Ein Abschreiber kann leicht vom ersten Ende zum zweiten gesprungen sein. Vielleicht ist der Satz so ausgefallen. Es kann aber auch eine spätere Ergänzung sein, die den Ablauf deutlicher macht.
+- *Fehlt hier ein Satz?* In 4Q53 aus Qumran und in der Septuaginta geht es weiter: Joaws Leute kommen mit zerrissenen Kleidern (διερρηχότες τὰ ἱμάτια αὐτῶν) zu ihm und melden, dass Awschaloms Diener das Feld angezündet haben. Im überlieferten hebräischen Text muss man sich das dazudenken, denn schon im nächsten Vers steht Joaw in Awschaloms Haus. Dieses Stück und der vorhergehende Satz enden beide mit „das Feld mit Feuer“, *et ha-chelka ba-esch* (אֶת־הַחֶלְקָה בָּאֵשׁ). Ein Abschreiber kann leicht vom ersten Ende zum zweiten gesprungen sein. Vielleicht ist der Satz so ausgefallen. Es kann aber auch eine spätere Ergänzung sein, die den Ablauf deutlicher macht.
 
 **31 Joaw macht sich auf, kommt zu Awschalom ins Haus und sagt zu ihm: „Warum haben deine Diener mein Feld angezündet?“**
 Zweimal ließ er sich bitten, jetzt kommt er sofort. „Mein Feld“, sagt er, *ha-chelka ascher li* (הַחֶלְקָה אֲשֶׁר־לִי). Dass er zornig war, steht nicht da. Der Leser wird sich daran erinnern, wenn die beiden sich im Wald von Efrajim wieder begegnen (18,14).
@@ -276,7 +276,7 @@ Kein Wort über das Feld und keine Entschuldigung. Die Antwort auf Joaws Frage e
 - *Was fordert er?* Eine Entscheidung, Freispruch oder Strafe (Daʿat Mikra). Das ist geschickt, denn er weiß, dass David ihn nicht töten wird.
 - *Hält er sich für unschuldig?* Offenbar. Er weiß, dass er Amnon töten ließ. Schuld, *awon* (עָוֺן), sieht er darin nicht, denn er rächte Tamar, und David hatte das Verbrechen an ihr nicht bestraft (Alter). Reue zeigt er nicht.
 - *Wer sagte das schon einmal?* David zu Jonatan, fast mit denselben Worten: „Wenn Schuld an mir ist, dann töte du mich“, *we-im jesch bi awon hamiteni atta* (וְאִם־יֶשׁ־בִּי עָוֺן הֲמִיתֵנִי אַתָּה, 1 Sam 20,8; Daʿat Mikra). David war damals wirklich unschuldig verfolgt.
-- *Eine andere Lesart:* In der Septuaginta klagt Awschalom: „Und nun, siehe, das Gesicht des Königs habe ich nicht gesehen.“ Im hebräischen Text fordert er: „Ich will sehen“, *ere* (אֶרְאֶה). Auch in 4Q53 steht die Forderung.
+- *Eine andere Lesart:* In der Septuaginta klagt Awschalom: „Und nun, siehe, das Gesicht des Königs habe ich nicht gesehen (οὐκ εἶδον).“ Im hebräischen Text fordert er: „Ich will sehen“, *ere* (אֶרְאֶה). Auch in 4Q53 steht die Forderung.
 
 **33 Joaw geht zum König und berichtet es ihm. Der ruft Awschalom. Er kommt zum König und wirft sich vor ihm auf sein Gesicht zur Erde nieder, vor dem König. Und der König küsst Awschalom.**
 Fünf Jahre haben sich Vater und Sohn nicht gesehen. Jetzt stehen sie einander gegenüber, und keiner von beiden sagt ein Wort, das der Erzähler aufschreibt.

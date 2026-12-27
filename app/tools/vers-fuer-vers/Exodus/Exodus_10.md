@@ -38,7 +38,7 @@ Den „Vätern“ der Ägypter, die nichts Vergleichbares erlebt haben, stehen d
 
 **7 Die Diener fragen den Pharao: „Wie lange soll uns das zur Falle werden? Weißt du noch nicht, dass Ägypten verloren ist?“**
 Sie nehmen Mosches „Wie lange“ (עַד־מָתַי) auf (Cassuto, Alter, Propp). Solange Mosche im Raum war, schwiegen sie; nun reden sie schärfer, als es die Sitte bei Hof erlaubt (Daʿat Mikra). Cassuto hört sie behutsamer: Aus Achtung vor dem König geben sie nicht ihm die Schuld, sondern der Gegenseite. Sarna sieht eine Entwicklung: Schon beim Hagel war der Hof gespalten (9,20–21), jetzt kommt es zum offenen Bruch mit der Politik des Königs.
-- *Wer oder was ist die Falle?* Alter versteht „dieser da“ (זֶה), abschätzig für Mosche, ebenso Sarna. Propp bevorzugt mit der Septuaginta „diese Sache“, nämlich dass man Israel festhält, ähnlich Daʿat Mikra und Cassuto.
+- *Wer oder was ist die Falle?* Alter versteht „dieser da“ (זֶה), abschätzig für Mosche, ebenso Sarna. Propp bevorzugt mit der Septuaginta „diese Sache“ (τοῦτο), nämlich dass man Israel festhält, ähnlich Daʿat Mikra und Cassuto.
 - *Glauben sie nun an den Ewigen?* Nein, sagen Hoffmann und Daʿat Mikra. Nach ihrer Vorstellung hat jedes Volk seinen Gott und muss ihm dienen dürfen. Propp betont, was sich dennoch geändert hat: Sie kennen den Namen und haben gelernt, sich zu fürchten.
 - *Wen wollen sie ziehen lassen?* Sie sagen *anaschim* (אֲנָשִׁים), und das kann „Leute“ oder „Männer“ heißen. Cassuto nimmt an, dass sie das ganze Volk meinten und der Pharao das Wort in V. 11 (הַגְּבָרִים) absichtlich eng auslegt.
 
@@ -64,7 +64,7 @@ Er tut so, als habe Mosche nie mehr verlangt: „Denn das ist es, was ihr wollt.
 **12–13 Mosche streckt den Stab über Ägypten aus, und einen Tag und eine Nacht weht ein Ostwind, der die Heuschrecken bringt.**
 Gott treibt den Wind; Mosches Stab hat keine eigene Kraft (Daʿat Mikra, Propp). Der lange Wind passt zur weiten Reise des Schwarms, und am Morgen erfüllt sich die Frist aus V. 4 (Daʿat Mikra, Cassuto). Für Cassuto sind die Plagen kein Bruch mit der Natur. Gott gebraucht ihre Kräfte auf wunderbare Weise.
 - *Kommen Heuschrecken in Ägypten nicht eher von Süden, aus dem Sudan?*
-  - Ja, und „Ostwind“ (רוּחַ קָדִים) heißt hier einfach heftiger Wind: So Cassuto. Daʿat Mikra und Alter erklären das Wort aus der Sprache des Landes Israel, wo der heiße Wüstenwind von Osten kommt. Die Septuaginta übersetzt „Südwind“ (Propp). Auch Sarna denkt an den heißen Chamsin, der hier von Süden aus der Sahara wehen könnte. Das Wort bezeichne oft Gottes Werkzeug, ohne eine Himmelsrichtung anzugeben.
+  - Ja, und „Ostwind“ (רוּחַ קָדִים) heißt hier einfach heftiger Wind: So Cassuto. Daʿat Mikra und Alter erklären das Wort aus der Sprache des Landes Israel, wo der heiße Wüstenwind von Osten kommt. Die Septuaginta übersetzt „Südwind“ (ἄνεμον νότον) (Propp). Auch Sarna denkt an den heißen Chamsin, der hier von Süden aus der Sahara wehen könnte. Das Wort bezeichne oft Gottes Werkzeug, ohne eine Himmelsrichtung anzugeben.
   - Nein, der Wind kam wirklich von Osten: So Luzzatto, denn in V. 19 vertreibt ihn der Gegenwind vom Meer. Gott konnte den Schwarm aus Arabien holen. Dazu passt Kitchens Angabe nach Hort: Solche Schwärme entstehen im Osten des Sudan, ziehen am Roten Meer nach Norden und können dann von Osten nach Ägypten getrieben werden.
 
 **14–15 Die Heuschrecken bedecken ganz Ägypten, das Land wird dunkel, und nichts Grünes bleibt.**

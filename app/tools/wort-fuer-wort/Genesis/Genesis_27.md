@@ -33,7 +33,7 @@ Schlagworte: Infinitiv · min
 
 **Für Fortgeschrittene**
 
-- **„Dein Köcher“** (teljecha, תֶּלְיְךָ): Das Wort steht im Tanach nur hier. Die Septuaginta versteht „Köcher“. HALOT denkt genauer an das Gehänge, an dem der Köcher sitzt, also an das Verb „hängen“ (תלה). Die Peschitta rät „Schwert“.
+- **„Dein Köcher“** (teljecha, תֶּלְיְךָ): Das Wort steht im Tanach nur hier. Die Septuaginta versteht „Köcher“ (φαρέτραν). HALOT denkt genauer an das Gehänge, an dem der Köcher sitzt, also an das Verb „hängen“ (תלה). Die Peschitta rät „Schwert“.
 - **Übersetzungen:** „Köcher“: Alter, Wenham. „Gehänge“: Hirsch, ähnlich Buber-Rosenzweig. „Schwert“: Targum Onkelos. Hamilton macht aus dem schwierigen Wort ein Verb: „*Bring* auch deinen Bogen mit.“
 - **Geschrieben und gelesen:** Geschrieben steht צידה, gelesen wird *zajid*. Gesenius erklärt die geschriebene Form als „ein einzelnes Stück Wild“ (§ 122t). Das gleich geschriebene Wort *zeda* heißt sonst „Wegzehrung“, so in 42,25.
 - **„Geh hinaus aufs Feld“:** „Feld“ steht ohne Präposition und nennt das Ziel (Waltke S. 170).
@@ -72,7 +72,7 @@ Schlagworte: Leitwort · Zweck
 **Für Profis**
 
 - **„Um zu bringen“ oder „für seinen Vater“?**
-  - *Lesarten:* Der hebräische Text und der Samaritaner haben „um zu bringen“ (להביא). Die Septuaginta hat „für seinen Vater“. Dahinter steht wohl לאביו.
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben „um zu bringen“ (להביא). Die Septuaginta hat „für seinen Vater“ (τῷ πατρὶ αὐτοῦ). Dahinter steht wohl לאביו.
   - *Wie kam es dazu?* Beide Wörter bestehen fast aus denselben Buchstaben und klingen ähnlich.
   - *Urteil:* Alter sieht einen kleinen Vorteil bei der Septuaginta, weil ihr Satz vollständig ist. Er bleibt trotzdem bei „bringen“: Auf dieses Verb kommt die Erzählung immer wieder zurück.
 
@@ -240,7 +240,7 @@ Schlagworte: Wortstellung · Plural
 
 - **„Wer bist du, mein Sohn?“** (mi atta, מִי אַתָּה): Jizchak hört an der Anrede, dass ein Sohn da ist. Er fragt, welcher. Esaw stellt er in Vers 32 dieselbe Frage, dort aber ohne „mein Sohn“.
 - **Übersetzungen:** „*Welcher* meiner Söhne bist du?“: NJPS, Hamilton, ähnlich Buber-Rosenzweig. „*Wer* bist du?“: Hirsch, Wenham, Alter. Alter lehnt das glattere „welcher“ scharf ab: Die nackte Frage trifft den, der gerade vorgibt, ein anderer zu sein.
-- **„Er kam“ oder „er brachte“?** (wajawo, וַיָּבֹא): Septuaginta und Peschitta lasen dieselben Buchstaben als *wajawe*: „er *brachte* hinein“, nämlich das Essen. Genau diese Form steht in Vers 14.
+- **„Er kam“ oder „er brachte“?** (wajawo, וַיָּבֹא): Septuaginta und Peschitta lasen dieselben Buchstaben als *wajawe*: „er *brachte* hinein“ (εἰσήνεγκεν), nämlich das Essen. Genau diese Form steht in Vers 14.
 
 ## Genesis 27,19
 
@@ -356,7 +356,7 @@ Schlagworte: Fragen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wie der Geruch eines Feldes“** (sade, שָׂדֶה): Esaw war in 25,27 ein „Mann des Feldes“. Am Kleid riecht Jizchak, was er erwartet.
-- **„Das der EWIGE gesegnet hat“:** Der Nebensatz gehört zum Feld, nicht zum Sohn. Der samaritanische Text hat „wie der Geruch des *vollen* Feldes“, ebenso die Septuaginta.
+- **„Das der EWIGE gesegnet hat“:** Der Nebensatz gehört zum Feld, nicht zum Sohn. Der samaritanische Text hat „wie der Geruch des *vollen* Feldes“, ebenso die Septuaginta (ἀγροῦ πλήρους).
 
 Schlagworte: Gleiche Wurzel · Textvarianten
 
@@ -394,7 +394,7 @@ Schlagworte: Jussiv · min
 **Für Profis**
 
 - **Söhne der Mutter oder Söhne des Vaters?**
-  - *Lesarten:* Der hebräische Text hat „deine Brüder“ (אחיך) und „die Söhne deiner *Mutter*“ (אמך). Die Septuaginta hat „dein *Bruder*“ und „die Söhne deines *Vaters*“ (אביך).
+  - *Lesarten:* Der hebräische Text hat „deine Brüder“ (אחיך) und „die Söhne deiner *Mutter*“ (אמך). Die Septuaginta hat „dein *Bruder*“ (τοῦ ἀδελφοῦ σου) und „die Söhne deines *Vaters*“ (οἱ υἱοὶ τοῦ πατρός σου, אביך).
   - *Wie kam es dazu?* „Söhne deines Vaters“ steht in 49,8, im Segen für Jehuda. Von dort kann es herübergekommen sein. „Bruder“ und „Brüder“ schreibt man in dieser Form gleich, nur die Vokale sind anders.
   - *Urteil:* Hamilton und Mathews bleiben bei „Mutter“: In der Dichtung ist das Paar üblich. Mathews findet es hier besonders passend, denn die Mutter hat Jaakow zu diesem Segen verholfen. „Bruder“ in der Einzahl übersetzt auch Wenham.
 
@@ -492,7 +492,7 @@ Schlagworte: Übersetzungsfrage · Raschi
 
 **Für Fortgeschrittene**
 
-- **„Heißt er nicht mit Recht …?“** (hachi, הֲכִי): „Ist es so, dass …?“ Die Frage erwartet Zustimmung (Gesenius § 150e). Subjekt von „nannte“ ist niemand Bestimmtes: „man nannte“. Die Septuaginta macht daraus eine Feststellung: „mit Recht“, ebenso die Peschitta: „wahrhaftig“.
+- **„Heißt er nicht mit Recht …?“** (hachi, הֲכִי): „Ist es so, dass …?“ Die Frage erwartet Zustimmung (Gesenius § 150e). Subjekt von „nannte“ ist niemand Bestimmtes: „man nannte“. Die Septuaginta macht daraus eine Feststellung: „mit Recht“ (δικαίως), ebenso die Peschitta: „wahrhaftig“.
 - **Übersetzungen:** Eigentlich heißt *wajakeweni* (וַיַּעְקְבֵנִי) „an der Ferse fassen, von hinten kommen“, so HALOT. Dem *Bild* folgen Buber-Rosenzweig („beschlichen“), Alter (an den Fersen zu Fall bringen) und Hamilton (an der Ferse sein). Den *Sinn* geben Hirsch („hintergangen“) und Wenham („betrogen“). Die NJPS sagt „verdrängt“. Targum Onkelos: „er hat mich überlistet“.
 - **Erstgeburt und Segen** (bechorati, birchati; בְּכֹרָתִי, בִּרְכָתִי): Dieselben Buchstaben, nur Kaf und Resch sind vertauscht. Der Satz ist über Kreuz gebaut: „meine Erstgeburt nahm er … er nahm meinen Segen“.
 - **„Hast du nichts zurückgelegt?“** (azalta, אָצַלְתָּ): Ein seltenes Verb: etwas beiseitelegen und für jemanden aufheben.
@@ -527,8 +527,8 @@ Schlagworte: Wortstellung · Doppeltes Objekt
 **Für Profis**
 
 - **Schwieg Jizchak?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner folgt auf Esaws Bitte sofort sein Weinen. Die Septuaginta hat dazwischen einen kurzen Satz: Jizchak war *betroffen* und stumm.
-  - *Wie kam es dazu?* Mit demselben griechischen Verb übersetzt die Septuaginta in Levitikus 10,3 „und Aharon *schwieg*“. Im Hebräischen könnte also „und Jizchak schwieg“ (וידם יצחק) gestanden haben. Oder jemand füllte die Pause, die jeder Leser spürt.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner folgt auf Esaws Bitte sofort sein Weinen. Die Septuaginta hat dazwischen einen kurzen Satz: Jizchak war *betroffen* (κατανυχθέντος) und stumm.
+  - *Wie kam es dazu?* Mit demselben griechischen Verb übersetzt die Septuaginta in Levitikus 10,3 „und Aharon *schwieg*“ (κατενύχθη). Im Hebräischen könnte also „und Jizchak schwieg“ (וידם יצחק) gestanden haben. Oder jemand füllte die Pause, die jeder Leser spürt.
   - *Urteil:* Hamilton nimmt den Satz in seine Übersetzung auf, setzt ihn aber in Klammern. Wenham vermerkt ihn nur und übersetzt ohne ihn.
 
 Schlagworte: Textvarianten
@@ -564,7 +564,7 @@ Schlagworte: min · Übersetzungsfrage
 **Für Profis**
 
 - **Ein Verb, das niemand sicher kannte**
-  - *Lesarten:* Der hebräische Text hat *tarid* (תריד). Der Samaritaner hat ein anderes Verb (תהדר), etwa „mächtig werden“. Die Septuaginta sagt „wenn du *herunterreißt*“, Aquila „wenn du *hinabsteigen lässt*“, Symmachus „wenn du *gebeugt* wirst“, die Peschitta „wenn du *umkehrst*“.
+  - *Lesarten:* Der hebräische Text hat *tarid* (תריד). Der Samaritaner hat ein anderes Verb (תהדר), etwa „mächtig werden“. Die Septuaginta sagt „wenn du *herunterreißt*“ (καθέλῃς), Aquila „wenn du *hinabsteigen lässt*“ (καταβιβάσῃς), Symmachus „wenn du *gebeugt* wirst“ (καμφθῇς), die Peschitta „wenn du *umkehrst*“.
   - *Wie kam es dazu?* Das Verb ist sehr selten. Jeder Übersetzer suchte ein bekanntes, das ähnlich aussieht. Septuaginta und Aquila dachten wohl an *jarad*, „hinabsteigen“.
   - *Urteil:* Wenham sieht in den vielen Fassungen nur ein Zeichen dafür, dass die Bedeutung unsicher war. Alter hält den Text für möglicherweise beschädigt. Seine Übersetzung nähert sich dem Vorschlag *timrod*, „du lehnst dich auf“. Einen Zeugen dafür gibt es nicht.
 
@@ -595,7 +595,7 @@ Schlagworte: Status constructus · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Objektzeichen trotz Passiv** (et diwre, אֶת־דִּבְרֵי): Vor „die Worte Esaws“ steht *et*, und das Verb bleibt in der Einzahl. Gedacht ist: „man berichtete die Worte“ (Gesenius § 121a, Joüon S. 431, Waltke S. 182).
-- **„Er tröstet sich an dir“** (mitnachem, מִתְנַחֵם): Hitpael von נחם. HALOT versteht an dieser Stelle „Rache planen“. Septuaginta und Peschitta sagen: „er droht dir“. Raschi zur Stelle bleibt beim Trost: Esaw tröstet sich über den verlorenen Segen damit, dass er Jaakow töten will. Das Partizip beschreibt, was schon im Gang ist.
+- **„Er tröstet sich an dir“** (mitnachem, מִתְנַחֵם): Hitpael von נחם. HALOT versteht an dieser Stelle „Rache planen“. Septuaginta und Peschitta sagen: „er droht dir“ (ἀπειλεῖ σοι). Raschi zur Stelle bleibt beim Trost: Esaw tröstet sich über den verlorenen Segen damit, dass er Jaakow töten will. Das Partizip beschreibt, was schon im Gang ist.
 - **Übersetzungen:** Trost: Hirsch („tröstet sich“), Buber-Rosenzweig („vertröstet sich“), Alter, Wenham, NJPS. Rache: Hamilton, wie HALOT: Esaw will *seinen Zorn auslassen*. „Er lauert dir auf“: Targum Onkelos.
 
 Schlagworte: Passiv · et · Raschi
@@ -653,7 +653,7 @@ Schlagworte: Infinitiv · Fragen
 **Für Profis**
 
 - **Ein Sprung des Auges**
-  - *Lesarten:* Im hebräischen Text steht „von den Töchtern Chets wie diese, von den Töchtern des Landes“ (מבנות חת כאלה מבנות הארץ). Die Septuaginta hat nur „von den Töchtern dieses Landes“.
+  - *Lesarten:* Im hebräischen Text steht „von den Töchtern Chets wie diese, von den Töchtern des Landes“ (מבנות חת כאלה מבנות הארץ). Die Septuaginta hat nur „von den Töchtern dieses Landes“ (ἀπὸ τῶν θυγατέρων τῆς γῆς ταύτης).
   - *Wie kam es dazu?* „Von den Töchtern“ (מבנות) steht zweimal kurz hintereinander. Wer beim ersten Mal aufschaut und beim zweiten weiterliest, verliert die Wörter dazwischen. So kann die kürzere Fassung entstanden sein.
   - *Urteil:* Offen. Wenham vermerkt die Lücke und übersetzt den vollen hebräischen Satz.
 

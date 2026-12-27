@@ -220,7 +220,7 @@ Schlagworte: Textvarianten · Zahlen
 
 - **Die Formel bricht:** Bei allen anderen heißt es nach der Geburt des Sohnes „er *lebte*“. Hier steht an derselben Stelle „er *wandelte mit Gott*“. Das dauert 300 Jahre.
 - **Umgang mit Gott:** Das Gehen meint hier einen vertrauten Umgang (Waltke S. 427). So auch Buber-Rosenzweig: Chanoch „ging … mit Gott um“.
-- **Darf man das so sagen?** Septuaginta und Peschitta meiden das Bild vom Menschen, der mit Gott geht: Chanoch „*gefiel* Gott“. Targum Onkelos sagt: „Er wandelte in der *Furcht* des EWIGEN.“
+- **Darf man das so sagen?** Septuaginta und Peschitta meiden das Bild vom Menschen, der mit Gott geht: Chanoch „*gefiel* Gott“ (εὐηρέστησεν). Targum Onkelos sagt: „Er wandelte in der *Furcht* des EWIGEN.“
 
 **Für Profis**
 
@@ -316,7 +316,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Rückgriff auf 3,17:** Mühe, Erdboden, verfluchen: Lemech nimmt Wort für Wort das Urteil über Adam auf.
-- **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta las „er wird uns *Ruhe* geben“ (*janichenu*), passend zum Namen (siehe unten). Raschi zur Stelle hört dasselbe im hebräischen Text: „Er wird uns die Mühe *abnehmen*.“ Bei „trösten“, sagt er, müsste der Sohn Menachem heißen.
+- **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta las „er wird uns *Ruhe* geben“ (διαναπαύσει ἡμᾶς) (*janichenu*), passend zum Namen (siehe unten). Raschi zur Stelle hört dasselbe im hebräischen Text: „Er wird uns die Mühe *abnehmen*.“ Bei „trösten“, sagt er, müsste der Sohn Menachem heißen.
 - **Übersetzungen:** „Trösten“: Targum Onkelos, Hirsch, Alter, ähnlich Buber-Rosenzweig („leidtrösten“). „*Erleichterung* verschaffen“: Wenham, Hamilton, die NJPS. Meist klingt der Satz wie eine Vorhersage. Wenham macht daraus einen Wunsch: „*Möge* dieser …“ Auch Cassuto versteht ihn so.
 - **Zwei Wörter, eine Sache:** „Unsere Arbeit *und* die Mühe unserer Hände“ zieht Alter zusammen: „die *schmerzliche* Arbeit unserer Hände“. Denn „Arbeit der Hände“ ist eine geläufige Wendung, „Mühe der Hände“ steht nur hier.
 - **Der Gottesname:** „Der EWIGE“ steht in diesem Kapitel nur hier.
@@ -324,7 +324,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **„Trösten“ oder „Ruhe geben“?**
-  - *Lesarten:* „Er wird uns trösten“ (ינחמנו) haben der hebräische Text und der Samaritaner. „Er wird uns Ruhe geben“ sagt die Septuaginta, als stünde da ינחנו.
+  - *Lesarten:* „Er wird uns trösten“ (ינחמנו) haben der hebräische Text und der Samaritaner. „Er wird uns Ruhe geben“ (διαναπαύσει ἡμᾶς) sagt die Septuaginta, als stünde da ינחנו.
   - *Wie kam es dazu?* Zwischen beiden Wörtern liegt ein einziges Mem. Mathews erklärt die griechische Fassung als Glättung: Der Übersetzer wollte, dass die Erklärung zum Namen passt.
   - *Urteil:* Mathews, Hamilton und Wenham bleiben beim hebräischen Text. Hamilton begründet es mit der Grammatik: Nach „Ruhe geben“ müsste vor „uns“ eine Präposition stehen. Wenham hört einen Reim: *jenachamenu* und *mi-ma'assenu*, „von unserer Arbeit“.
 

@@ -21,7 +21,7 @@ In 1,16–17 hatten sie zugesagt, Jehoschua so zu gehorchen, wie sie Mosche geho
 
 **4 „Nun hat der Ewige, euer Gott, euren Brüdern Ruhe verschafft, wie er es ihnen zugesagt hat. So kehrt um und geht zu euren Zelten, in das Land, das euch gehört und das Mosche euch jenseits des Jordan gegeben hat.“**
 „Bis Gott euren Brüdern Ruhe verschafft“, so lautete die Frist in 1,15. Sie ist abgelaufen.
-- *Warum „Zelte“?* Im Osten standen längst feste Städte (Num 32,34–42). „Zu euren Zelten“, *leoholechem* (לְאָהֳלֵיכֶם), bedeutet einfach „nach Hause“. Die Redensart stammt wohl aus der Wüstenzeit (Daʿat Mikra). Die Septuaginta übersetzt gleich „in eure Häuser“ (Dozeman). Vielleicht klingt auch Dtn 16,7 an: Nach dem Pessachopfer soll man am Morgen „zu den Zelten“ (לְאֹהָלֶיךָ) zurückkehren (Daʿat Mikra, Olam ha-Tanach).
+- *Warum „Zelte“?* Im Osten standen längst feste Städte (Num 32,34–42). „Zu euren Zelten“, *leoholechem* (לְאָהֳלֵיכֶם), bedeutet einfach „nach Hause“. Die Redensart stammt wohl aus der Wüstenzeit (Daʿat Mikra). Die Septuaginta übersetzt gleich „in eure Häuser“ (εἰς τοὺς οἴκους ὑμῶν) (Dozeman). Vielleicht klingt auch Dtn 16,7 an: Nach dem Pessachopfer soll man am Morgen „zu den Zelten“ (לְאֹהָלֶיךָ) zurückkehren (Daʿat Mikra, Olam ha-Tanach).
 
 **5 „Nur achtet sehr darauf, das Gebot und die Tora zu tun, die Mosche euch geboten hat: den Ewigen, euren Gott, zu lieben, in allen seinen Wegen zu gehen, seine Gebote zu halten, ihm anzuhangen und ihm zu dienen mit eurem ganzen Herzen und eurer ganzen Seele.“**
 Fast jede Wendung kommt aus Dewarim (etwa Dtn 10,12; 11,13.22; 30,20).
@@ -71,7 +71,7 @@ Einen Grund nennt der Erzähler nicht. Der Leser weiß zunächst nicht mehr als 
   - Im Osten: So Olam ha-Tanach und, von V. 11 her, Dozeman. Nach V. 11 steht der Altar „gegenüber dem Land Kanaan“. Schon Josephus erzählt es so (Altertümer 5,1,26, bei Daʿat Mikra).
   - Dazwischen: Daʿat Mikra erwägt auch das dichte Gestrüpp gleich am Fluss, das niemandem richtig gehörte.
 - *Gehört der Fluss selbst zum Land?* Schon die Weisen waren sich nicht einig. Rabbi Jehuda ben Betera sagt: Der Jordan zählt nicht zu Kanaan. Rabbi Schimon ben Jochai sagt: Er zählt dazu (Bechorot 55a, bei Daʿat Mikra).
-- *Wo ist die „Gegend am Jordan“?* *Gelilot* (גְּלִילוֹת) heißt etwa „Bezirke“. Genauer lässt sich der Ort nicht bestimmen (Alter). Vielleicht lag er bei Gilgal, denn der Punkt, der in 15,7 Gilgal (הַגִּלְגָּל) heißt, wird in 18,17 Gelilot genannt (Daʿat Mikra). Die Septuaginta und die syrische Übersetzung schreiben hier „Gilgal“ (Olam ha-Tanach). Dann stünde der Altar nahe bei den zwölf Steinen, die an den Durchzug erinnern (4,20).
+- *Wo ist die „Gegend am Jordan“?* *Gelilot* (גְּלִילוֹת) heißt etwa „Bezirke“. Genauer lässt sich der Ort nicht bestimmen (Alter). Vielleicht lag er bei Gilgal, denn der Punkt, der in 15,7 Gilgal (הַגִּלְגָּל) heißt, wird in 18,17 Gelilot genannt (Daʿat Mikra). Die Septuaginta und die syrische Übersetzung schreiben hier „Gilgal“ (Γάλγαλα) (Olam ha-Tanach). Dann stünde der Altar nahe bei den zwölf Steinen, die an den Durchzug erinnern (4,20).
 - *Warum so groß?* Er sollte von weitem zu sehen sein (Daʿat Mikra). Olam ha-Tanach denkt vor allem an die Bewohner des Westens. Der Altar im Hof des Heiligtums war nur drei Ellen hoch, etwa anderthalb Meter (Ex 27,1; Daʿat Mikra). Dozeman folgert: Etwas so Auffälliges lässt sich nicht übersehen, man muss sich dazu äußern.
 - *Ein altes Gegenstück:* Aus dem Ischtar-Tempel in Assur (13. Jh. v.) ist ein Altar erhalten, auf dem ein Altar abgebildet ist. König Tukulti-Ninurta I. steht und kniet dort vor einem Altar von derselben Form (Olam ha-Tanach). Auch hier wird ein Altar einen anderen Altar darstellen (V. 28).
 
@@ -136,7 +136,7 @@ Mitten in der Anklage steht ein erstaunliches Angebot. Die Stämme im Westen wol
 - *Ist der Osten weniger heilig?* Nur der Westen heißt hier „Land, das dem Ewigen gehört“ (אֶרֶץ אֲחֻזַּת יְהוָה), und nur dort darf das Heiligtum stehen (Bamidbar Rabba 7,8, bei Daʿat Mikra). Auch die Väter, von denen so viele Altäre erzählt werden, bauten im Osten keinen (Daʿat Mikra). Daʿat Mikra hört außerdem die Worte des himmlischen Feldherrn mit: „Der Ort, auf dem du stehst, ist heilig“ (5,15). Zur Frage, ob das Ostjordanland zum verheißenen Land gehört, siehe die Einleitung zu Num 32.
 - *Was hören die Oststämme in diesem Satz?* Genau das, was sie befürchten, sagt Shulman: Drüben ist das Land Gottes, und ihr wohnt außerhalb. Noch haben sie den Mund nicht aufgemacht, da werden sie schon als Israeliten zweiter Klasse behandelt.
 - *Warum „gegen uns“?* Weil alle miteinander haften, werden die anderen in die Schuld hineingezogen (Daʿat Mikra). Ralbag sieht noch einen Grund: Der oberste Gerichtshof saß bei den Stämmen im Westen. Wer sich absondert, lehnt sich auch gegen ihn auf.
-- *Eine andere Lesart:* In der Septuaginta ist das Land nicht unrein (טְמֵאָה), sondern „zu klein“. Vielleicht wurden im Griechischen zwei ähnliche Wörter verwechselt, *miara* und *mikra* (Dozeman).
+- *Eine andere Lesart:* In der Septuaginta ist das Land nicht unrein (טְמֵאָה), sondern „zu klein“ (μικρά). Vielleicht wurden im Griechischen zwei ähnliche Wörter verwechselt, *miara* (μιαρά) und *mikra* (μικρά) (Dozeman).
 
 **20 „Hat nicht Achan, der Sohn Serachs, die Treue gebrochen am Gebannten, und kam nicht der Zorn über die ganze Gemeinde Israels? Er war nur *ein* Mann, aber er starb nicht allein an seiner Schuld.“**
 Nach Peor ist Achan der zweite Beweis. Bei der Niederlage vor Ai fielen sechsunddreißig Männer, die nichts getan hatten (7,5). Der Schluss lautet: Wenn schon ein Einzelner so viel Unglück bringt, wie viel mehr dann zweieinhalb Stämme (Daʿat Mikra mit Josef Kara, Olam ha-Tanach)!
@@ -153,7 +153,7 @@ Sie haben die lange Anklage ausreden lassen. Ihre Antwort beginnt nicht mit eine
 - *Auflehnung oder Treubruch, ist das nicht dasselbe?* Nein, sagt Daʿat Mikra. *Mered* (בְּמֶרֶד) ist bewusster Trotz, wie bei einem Knecht, der sich gegen seinen Herrn erhebt. *Maʿal* kann auch aus Versehen geschehen (Lev 5,15). Beides weisen sie von sich.
 - *Zweimal „wissen“:* Gott „weiß“ es, *jodea* (יֹדֵעַ), er kennt ihr Herz. Israel „soll es wissen“, *jeda* (יֵדָע), wenn es sie angehört hat (Alter, Daʿat Mikra, Olam ha-Tanach). In V. 31 wird Pinchas darauf antworten: „Heute wissen wir“ (יָדַעְנוּ).
 - *Zu wem sagen sie „rette uns nicht“?*
-  - Zu Gott: So Daʿat Mikra mit Raschi. Septuaginta und Vulgata haben „er rette uns nicht“ und meinen ebenfalls Gott (Olam ha-Tanach).
+  - Zu Gott: So Daʿat Mikra mit Raschi. Septuaginta und Vulgata haben „er rette uns nicht“ (μὴ ῥύσαιτο ἡμᾶς) und meinen ebenfalls Gott (Olam ha-Tanach).
   - Alter hört eine Einladung an das Heer: Wenn wir schuldig sind, soll es uns vernichten.
 - *Warum „heute“?* Die Ankläger hatten gesagt, der Zorn komme „morgen“. Die Beschuldigten halten dagegen: Sind wir schuldig, dann soll uns die Strafe noch heute treffen (Olam ha-Tanach).
 - *Wen sprechen sie an?* Der Text nennt die Häupter Israels, nicht Pinchas. Shulman fragt sich, ob sie an ihm vorbeireden. Sicher ist er sich nicht.
@@ -221,7 +221,7 @@ Mit einem Bekenntnis zu Gott hatten sie ihre Antwort begonnen (V. 22), mit einem
 - *Wie heißt der Altar?* Im hebräischen Text fehlt der Name. Er lautete wohl „Zeuge“, *Ed* (עֵד).
   - Raschi sagt: Die Bibel spricht hier verkürzt, man muss das Wort (עֵד) ergänzen (bei Alter und Olam ha-Tanach; so auch Daʿat Mikra).
   - Es (עֵד) steht tatsächlich in einigen hebräischen Handschriften und in der syrischen Übersetzung (Olam ha-Tanach). Alter nennt auch das Targum.
-  - In der Septuaginta gibt Jehoschua dem Altar den Namen, nicht die Stämme (Dozeman).
+  - In der Septuaginta gibt Jehoschua (Ἰησοῦς) dem Altar den Namen, nicht die Stämme (Dozeman).
 - *Gab es in Gilead schon einmal einen Zeugen?* Ja. Als sich Jaakow und Lawan trennten, schichteten sie Steine auf und nannten sie Galed, *Galʿed* (גַּלְעֵד), „Haufen des Zeugen“ (Gen 31,44–52). Der Name klingt wie Gilead.
   - Die Ähnlichkeit: Beide Male beendet ein Bauwerk in dieser Gegend einen Streit zwischen Verwandten.
   - Der Gegensatz: Jaakow und Lawan zogen eine Grenze, die keiner in böser Absicht überschreiten durfte. Der Altar bezeugt umgekehrt, dass der Jordan keine Grenze ist (Daʿat Mikra, Olam ha-Tanach; ähnlich Dozeman).

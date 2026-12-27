@@ -242,7 +242,7 @@ Schlagworte: Alte Formen
 **Für Fortgeschrittene**
 
 - **Dunkel oder hell?** (wajehi he-anan we-ha-choschech, וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ; wajaer, וַיָּאֶר) Der Satz ist sehr knapp: „Es war die Wolke und die Finsternis, *und er erhellte* die Nacht.“ Wie passt das zusammen? Raschi und Raschbam verteilen es: Dunkel war es für Mizrajim, hell für Jisrael. Sie ergänzen also zweimal ein „für“. Josua 24,7 erzählt von einer Finsternis zwischen beiden Lagern.
-- **Ein anderes Verb?** *Wajaer* kommt gewöhnlich von „Licht“ (אור). Speiser, dem Sarna folgt, leitet es von „verfluchen“ (ארר) ab: Die Wolke „bannte“ die Nacht. Die Masora stellt unser Wort dagegen zu Psalm 118,27, „er leuchtete uns“ (Valmadonna, Hs. 1). Die Septuaginta hat wohl anders gelesen: „und die Nacht *verging*“. **Davon hängt ab, ob die Säule zwei Seiten hat, eine dunkle und eine helle, oder ob sie die Nacht nur undurchdringlich macht.**
+- **Ein anderes Verb?** *Wajaer* kommt gewöhnlich von „Licht“ (אור). Speiser, dem Sarna folgt, leitet es von „verfluchen“ (ארר) ab: Die Wolke „bannte“ die Nacht. Die Masora stellt unser Wort dagegen zu Psalm 118,27, „er leuchtete uns“ (Valmadonna, Hs. 1). Die Septuaginta hat wohl anders gelesen: „und die Nacht *verging*“ (διῆλθεν ἡ νύξ). **Davon hängt ab, ob die Säule zwei Seiten hat, eine dunkle und eine helle, oder ob sie die Nacht nur undurchdringlich macht.**
 - **Übersetzungen:** Hier dunkel, dort hell: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Die Finsternis *auch, da Er* die Nacht erleuchtete“: Hirsch. Bei ihm ist Gott das Subjekt.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
@@ -304,7 +304,7 @@ Schlagworte: Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Er entfernte“ oder „er band“?** (wajasar, וַיָּסַר) Im hebräischen Text ist es der Hifil von סור, „wegnehmen“, wie in 8,27. Der samaritanische Text hat ein Alef mehr: ויאסר, „er *band* das Rad“. So auch die Septuaginta und die Peschitta, und HALOT folgt ihnen. Dafür spricht, dass ein Wagen ohne Räder gar nicht fährt. Das Verb wäre dasselbe wie „anspannen“ in Vers 6. **Davon hängt ab, ob die Räder abfallen oder festsitzen.**
+- **„Er entfernte“ oder „er band“?** (wajasar, וַיָּסַר) Im hebräischen Text ist es der Hifil von סור, „wegnehmen“, wie in 8,27. Der samaritanische Text hat ein Alef mehr: ויאסר, „er *band* das Rad“. So auch die Septuaginta (συνέδησεν) und die Peschitta, und HALOT folgt ihnen. Dafür spricht, dass ein Wagen ohne Räder gar nicht fährt. Das Verb wäre dasselbe wie „anspannen“ in Vers 6. **Davon hängt ab, ob die Räder abfallen oder festsitzen.**
 - **Wer lenkt?** (wa-jenahagehu, וַיְנַהֲגֵהוּ) Meist gilt Gott als Subjekt: Er ließ sie mühsam fahren. Raschbam nimmt den Ägypter als Subjekt beider Verben: Er drehte die Räder um, wollte zurück und kam kaum voran.
 - **Übersetzungen:** Die Räder kommen *ab*: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Er *lockerte*“: Buber-Rosenzweig.
 - **„Gegen Mizrajim“** (be-mizrajim, בְּמִצְרָיִם): Raschi zur Stelle kennt auch die örtliche Deutung: Zugleich wurden die Zurückgebliebenen „*in* Mizrajim“ geschlagen.

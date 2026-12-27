@@ -55,10 +55,10 @@ Der Sieger liegt vor dem Besiegten.
 - *Wer sind „die Aschdoditer“?* *Aschdodim* (אַשְׁדּוֹדִים) steht ohne Artikel. Daʿat Mikra denkt darum an die Wächter des Tempels und nicht an die ganze Stadt.
 - *Warum so früh?* Bazak vermutet, dass sie auf etwas gehofft hatten: Vielleicht war in der Nacht die Lade vor Dagon umgefallen! Es kam genau andersherum.
 - *Was bedeutet es, dass er auf dem Gesicht liegt?* So wirft man sich vor einem Größeren nieder. Josefs Brüder „fielen vor ihm zu Boden“, *wa-jippelu lefanaw arza* (וַיִּפְּלוּ לְפָנָיו אָרְצָה, Gen 44,14). Fast dieselben Worte stehen hier: *nofel lefanaw arza* (נֹפֵל לְפָנָיו אַרְצָה; Bazak). Dagon verbeugt sich also vor dem Gott Israels. Olam ha-Tanach erinnert daran, dass später auch Goliat auf sein Gesicht fällt (17,49).
-- *Liegt er „vor ihr“ oder „auf seinem Gesicht“?* *Lefanaw* (לְפָנָיו) heißt gewöhnlich „vor ihm“. Aber „vor der Lade“ steht gleich danach noch einmal. Darum verstehen das Targum und die Septuaginta „auf sein Gesicht“, und so auch Daʿat Mikra.
+- *Liegt er „vor ihr“ oder „auf seinem Gesicht“?* *Lefanaw* (לְפָנָיו) heißt gewöhnlich „vor ihm“. Aber „vor der Lade“ steht gleich danach noch einmal. Darum verstehen das Targum und die Septuaginta „auf sein Gesicht“ (ἐπὶ πρόσωπον αὐτοῦ), und so auch Daʿat Mikra.
 - *Warum heißt es plötzlich „Lade des Ewigen“?* Bisher hieß sie in dieser Erzählung „Lade Gottes“, *aron ha-elohim* (אֲרוֹן הָאֱלֹהִים, V. 1.2). Nun steht der Eigenname Gottes da: *aron Adonai* (אֲרוֹן יְהוָה). Auch Dagon wurde nämlich „Gott“ genannt. Wo die beiden sich gegenüberstehen, soll klar sein, wer gemeint ist (Daʿat Mikra).
 - *Warum lernen sie nichts daraus?* Einmal kann eine Figur umfallen. Ralbag vermutet, dass sie es für Zufall hielten. Darum stellten sie Dagon wieder hin und ließen die Lade stehen. Bazak sieht darin den Starrsinn, der die Philister bis in Kap. 6 begleitet: Noch dort prüfen sie, ob alles nur Zufall war (6,9). Dass die Leute ihren Gott selbst wieder aufstellen müssen, zeigt, wie hilflos er ist.
-- *Was erzählt die griechische Übersetzung anders?* Die Septuaginta bringt schon hier, zwischen den beiden Nächten, einen Satz, der dem hebräischen V. 6 entspricht: Gottes Hand lag schwer auf Aschdod, und er schlug die Stadt und ihr Gebiet. Dann hätte die Krankheit schon begonnen, als Dagon zum zweiten Mal fiel.
+- *Was erzählt die griechische Übersetzung anders?* Die Septuaginta bringt schon hier, zwischen den beiden Nächten, einen Satz, der dem hebräischen V. 6 entspricht: Gottes Hand lag schwer (ἐβαρύνθη) auf Aschdod, und er schlug die Stadt und ihr Gebiet. Dann hätte die Krankheit schon begonnen, als Dagon zum zweiten Mal fiel.
 
 **4 Am nächsten Morgen stehen sie früh auf, und da: Dagon liegt wieder auf seinem Gesicht am Boden vor der Lade des Ewigen. Dagons Kopf und seine beiden Hände liegen abgeschlagen auf der Schwelle. Nur sein Rumpf ist übrig.**
 Nun kann niemand mehr an einen Zufall glauben (Alter).
@@ -71,7 +71,7 @@ Nun kann niemand mehr an einen Zufall glauben (Alter).
   - Eine Göttin: In einem Gedicht aus Ugarit trägt die Kriegsgöttin Anat Köpfe und Hände ihrer Feinde (Olam ha-Tanach). Hier geschieht es einem Gott selbst.
 - *Hat man enthauptete Götterbilder gefunden?* Ja, eines in Hazor. Der Kopf lag nicht weit vom Körper. Es stammt aus der späten kanaanäischen Zeit. Der Ausgräber Yadin verband es mit der Eroberung durch Israel. Nach einer Deutung wollte man damit den Sieg über den Gott der Feinde zeigen (Olam ha-Tanach).
 - *Was heißt „nur Dagon blieb an ihm übrig“?* So steht es wörtlich da: *rak Dagon nischar alaw* (רַק דָּגוֹן נִשְׁאַר עָלָיו). Der Satz ist schwer zu verstehen.
-  - Der Rumpf: So Daʿat Mikra, Olam ha-Tanach und Alter. Nur der Körper blieb vor der Lade liegen. Die alten Übersetzungen sagen es ausdrücklich: das Targum und die Peschitta „sein Körper“, die Septuaginta „das Rückgrat“. Alter vermutet, dass manche von ihnen im hebräischen Text ein Wort für „Rumpf“ lasen.
+  - Der Rumpf: So Daʿat Mikra, Olam ha-Tanach und Alter. Nur der Körper blieb vor der Lade liegen. Die alten Übersetzungen sagen es ausdrücklich: das Targum und die Peschitta „sein Körper“, die Septuaginta „das Rückgrat“ (ἡ ῥάχις). Alter vermutet, dass manche von ihnen im hebräischen Text ein Wort für „Rumpf“ lasen.
   - Der Fischteil: So Radak (bei Daʿat Mikra). Er hört in „Dagon“ das Wort für Fisch. Oben war die Figur ein Mensch, und das wurde abgeschlagen. Unten war sie ein Fisch, und nur das blieb.
 - *Was ist mit der Schwelle gemeint?* *Ha-miftan* (הַמִּפְתָּן) ist die Schwelle am Eingang. Im ältesten Tempel von Tell Qasile lag die steinerne Schwelle nur ein kleines Stück vor dem Podest mit dem Götterbild. In einem so kleinen Raum lässt sich gut vorstellen, dass eine stürzende Figur bis dorthin fiel (Olam ha-Tanach).
 - *Hat jemand die Szene gemalt?* Ja, sogar Juden. In der Synagoge von Dura Europos am Eufrat (3. Jh. n.) zeigt ein Wandbild den zerbrochenen Dagon zwischen umgestürzten Geräten (Olam ha-Tanach). Daneben steht die Lade schon auf dem Wagen, mit dem sie in Kap. 6 heimkehrt.
@@ -86,7 +86,7 @@ Der Erzähler hält kurz an und erklärt einen Brauch, den man zu seiner Zeit no
 - *Gab es das auch anderswo?* Der Prophet Zefanja droht allen, „die über die Schwelle springen“, *ha-doleg al ha-miftan* (הַדּוֹלֵג עַל־הַמִּפְתָּן, Zef 1,9).
   - Nachahmung: Raschi versteht das mit dem Targum so, dass Leute in Jehuda die Sitte der Philister übernahmen (bei Bazak).
   - Weit verbreitet: Nach Daʿat Mikra war die Schwelle bei verschiedenen Götzendienern heilig.
-  - Die Septuaginta fügt in unserem Vers hinzu: „denn sie steigen darüber hinweg“. Viele Forscher halten diesen Satz für ursprünglich (Olam ha-Tanach).
+  - Die Septuaginta fügt in unserem Vers hinzu: „denn sie steigen darüber hinweg“ (ὅτι ὑπερβαίνοντες ὑπερβαίνουσιν). Viele Forscher halten diesen Satz für ursprünglich (Olam ha-Tanach).
 - *Was ist der Unterschied zum Folgenden?* Bis hier richtete Gott über den Götzen, ab jetzt richtet er über die, die ihm dienen. Wie in Ägypten kam das Gericht über die Götter in der Nacht (Ex 12,12), und es steigerte sich Schritt für Schritt (Daʿat Mikra).
 
 **6 Die Hand des Ewigen liegt schwer auf den Aschdoditern, und er verheert sie. Er schlägt sie mit Geschwülsten, Aschdod und sein ganzes Gebiet.**
@@ -104,7 +104,7 @@ Jetzt trifft es die Menschen.
   - Zwei Stufen einer Krankheit: So versteht der Arzt in Olam ha-Tanach die beiden Wörter. *Ofalim* (עפלים) sind die Schwellungen durch die Pest, *techorim* (טְחֹרִים) die schmerzhaften Folgen am After.
   - Ungeziefer: Auch das erwägt Bazak wegen 6,5. Dort sollen Bilder der *techorim* neben Bildern der Mäuse gemacht werden.
 - *Warum liest man ein anderes Wort, als geschrieben steht?* Das alte Wort galt später als unfein. Beim Vorlesen ersetzte man es durch ein milderes (Talmud, Megilla 25b; Bazak, Daʿat Mikra). In 6,11.17 steht das mildere Wort schon im geschriebenen Text.
-- *Gab es auch eine Mäuseplage?* Die Septuaginta sagt es hier: Mitten im Land vermehrten sich Mäuse, und in der Stadt herrschte Todesangst. Auch Josephus erzählt davon: Mäuse fraßen die Ernte. Im hebräischen Text hört man erst in Kap. 6 von ihnen. Haben die Griechen einen alten Satz bewahrt, oder wollten sie die goldenen Mäuse erklären? Olam ha-Tanach lässt beides offen. Mehr zu 6,4–5.
+- *Gab es auch eine Mäuseplage?* Die Septuaginta sagt es hier: Mitten im Land vermehrten sich Mäuse (μύες), und in der Stadt herrschte Todesangst (σύγχυσις θανάτου). Auch Josephus erzählt davon: Mäuse fraßen die Ernte. Im hebräischen Text hört man erst in Kap. 6 von ihnen. Haben die Griechen einen alten Satz bewahrt, oder wollten sie die goldenen Mäuse erklären? Olam ha-Tanach lässt beides offen. Mehr zu 6,4–5.
 - *Wer brachte das Wunder in Gang?* Ralbag fragt sich, ob Schmuel daran beteiligt war, denn er war ja der Prophet jener Zeit. Vielleicht brauchte es aber keinen Propheten: Gott sorgte selbst dafür, dass Israel die Lade nicht für immer verlor.
 - *Was gehört zum „Gebiet“ von Aschdod?* *Gewuleha* (גְּבוּלֶיהָ) sind nicht nur die Grenzen, sondern alles innerhalb davon, also auch die kleineren Orte, die zur Stadt gehörten (Daʿat Mikra).
 
@@ -119,13 +119,13 @@ Sie begreifen, woher der Schlag kommt. Sie fragen aber nicht, was sie falsch gem
 
 **8 Sie schicken hin, versammeln alle Fürsten der Philister bei sich und fragen: „Was sollen wir mit der Lade des Gottes Israels tun?“ Die sagen: „Nach Gat soll die Lade des Gottes Israels gebracht werden!“ Und sie bringen die Lade des Gottes Israels dorthin.**
 Aus der Sorge einer Stadt wird eine Sache des ganzen Bundes.
-- *Wer sind die Fürsten?* *Sarne Felischtim* (סַרְנֵי פְלִשְׁתִּים), je einer für jede der fünf Städte. Der Titel ist wohl ein Wort der Philister selbst, und die Bibel gebraucht ihn nur für sie. Manche verbinden es mit dem griechischen *tyrannos*, andere mit einem hethitischen Wort für „oben“ (Daʿat Mikra). Mehr zu Jos 13,3.
+- *Wer sind die Fürsten?* *Sarne Felischtim* (סַרְנֵי פְלִשְׁתִּים), je einer für jede der fünf Städte. Der Titel ist wohl ein Wort der Philister selbst, und die Bibel gebraucht ihn nur für sie. Manche verbinden es mit dem griechischen *tyrannos* (τύραννος), andere mit einem hethitischen Wort für „oben“ (Daʿat Mikra). Mehr zu Jos 13,3.
 - *War das ein richtiger Bund?* Die Fürsten beraten und handeln gemeinsam, hier und in 29,1–7. Olam ha-Tanach nimmt darum irgendeine Art von Bündnis an. Genaueres weiß man nicht, denn einen Vertrag der fünf Städte hat man nie gefunden.
 - *Warum schicken sie die Lade in die nächste Stadt und nicht nach Hause?*
   - Sie glauben nicht an die Botschaft: So Bazak. Zurückgeben hieße zugeben, dass Dagon verloren hat.
   - Sie denken an den Ort: Viele Völker meinten, ein Gott sei nicht überall gleich stark. So reden später auch die Aramäer: Israels Gott sei ein Gott der Berge, in der Ebene werde man siegen (1 Kön 20,23; Bazak). Oder sie dachten, Aschdod habe ihm nicht gefallen, und suchten ihm einen besseren Platz (Daʿat Mikra).
   - Sie wollen es prüfen: Auch das nimmt Daʿat Mikra an. Trifft es die nächste Stadt genauso, dann war es kein Zufall (vgl. 6,9).
-- *Wer schlägt Gat vor?* Im hebräischen Text die Fürsten. In der Septuaginta sind es die Leute von Gat selbst: Sie soll zu uns kommen! Die Handschrift 4Q51 aus Qumran hatte vielleicht denselben Text, aber gerade diese Wörter sind dort nicht erhalten. Nach dieser Fassung hätten sie die Lade freiwillig aufgenommen und sich das Unglück selbst ins Haus geholt.
+- *Wer schlägt Gat vor?* Im hebräischen Text die Fürsten. In der Septuaginta sind es die Leute von Gat selbst (οἱ Γεθθαῖοι): Sie soll zu uns kommen! Die Handschrift 4Q51 aus Qumran hatte vielleicht denselben Text, aber gerade diese Wörter sind dort nicht erhalten. Nach dieser Fassung hätten sie die Lade freiwillig aufgenommen und sich das Unglück selbst ins Haus geholt.
 - *Warum so umständlich „herumbringen“?* *Jissow* (יִסֹּב) und *wa-jassebbu* (וַיַּסֵּבּוּ) kommen von einem Verb für „sich drehen, im Kreis gehen“. Daʿat Mikra denkt an einen Weg, der von Aschdod im Bogen nach Gat führte. Zugleich passt es zu dem, was nun geschieht: Die Lade macht die Runde, und keiner will sie behalten.
 - *Wo lag Gat?* Lange stritt man darüber. Heute setzt man es meist mit dem Hügel Tell es-Safi (Tel Zafit) am Rand des Hügellands gleich, rund 25 Kilometer landeinwärts von Aschdod (Kitchen). Für einen anderen Hügel, Tel Erani, sprach früher viel. Bei Grabungen fand man dort aber kaum Keramik der Philister (Olam ha-Tanach).
 - *Was weiß man sonst von Gat?* Von dort kommt Goliat (17,4). In Davids Zeit hat die Stadt einen König, Achisch, und steht an der Spitze der Philister (21,11; 27,2; Daʿat Mikra, Olam ha-Tanach).
@@ -142,7 +142,7 @@ Der Umzug hat nichts genützt. In Gat ist es schlimmer als in Aschdod.
   - „An verborgener Stelle“: So Daʿat Mikra, Olam ha-Tanach und Alter. Man hört darin das Wort für „verbergen“, das sonst mit einem anderen S-Laut geschrieben wird. Radak erklärt (bei Daʿat Mikra): Innen war das Leiden schwerer zu heilen als außen.
   - „Sie brachen auf“: Andere vergleichen Wörter für „zerbrechen“ und „verwunden“ in verwandten Sprachen (bei Daʿat Mikra).
   - Ein mittelalterlicher Gedanke: Sie hatten angesehen, was verborgen bleiben sollte, nämlich Lade und Cherubim. Darum traf es sie an verborgener Stelle (R. Jeschaja di Trani, bei Daʿat Mikra).
-  - Einfacher in der Septuaginta: Dort steht nur „er schlug sie“. Dann folgt ein Satz, den der hebräische Text nicht hat: Die Leute von Gat machten sich Nachbildungen der Geschwülste. So etwas raten im hebräischen Text erst die Priester in 6,4–5. In 4Q51 ist das Verb nicht erhalten.
+  - Einfacher in der Septuaginta: Dort steht nur „er schlug sie“ (ἐπάταξεν αὐτούς). Dann folgt ein Satz, den der hebräische Text nicht hat: Die Leute von Gat machten sich Nachbildungen der Geschwülste (ἕδρας). So etwas raten im hebräischen Text erst die Priester in 6,4–5. In 4Q51 ist das Verb nicht erhalten.
 
 **10 Da schicken sie die Lade Gottes nach Ekron. Kaum kommt die Lade Gottes nach Ekron, da schreien die Leute von Ekron: „Zu mir haben sie die Lade des Gottes Israels gebracht, um mich und mein Volk zu töten!“**
 Inzwischen hat sich herumgesprochen, was die Lade bringt.
@@ -155,7 +155,7 @@ Inzwischen hat sich herumgesprochen, was die Lade bringt.
   - Der Ort: Eine Inschrift sichert, dass es der Hügel Tel Miqne ist (siehe zu Jos 13,3).
   - Die Stadt: Im 12. Jh. v. ließen sich hier die Philister nieder und bauten einen großen Ort von etwa sechzehn Hektar mit einer Mauer aus Lehmziegeln (Olam ha-Tanach). Zur Zeit unserer Erzählung war Ekron eines ihrer Zentren. Um 1000 v. wurde es zerstört (Kitchen).
   - Was später geschah: Um 701 v. hatte Ekron einen König Padi. Er wollte sich nicht am Aufstand gegen Assyrien beteiligen und wurde abgesetzt. Chiskijahu, der König von Jehuda, hielt ihn in Jerusalem gefangen (Olam ha-Tanach).
-- *Ekron oder Aschkelon?* Die Septuaginta nennt hier Aschkelon. Die viel ältere Handschrift 4Q51 aus Qumran hat wie der hebräische Text Ekron.
+- *Ekron oder Aschkelon?* Die Septuaginta nennt hier Aschkelon (Ἀσκαλῶνα). Die viel ältere Handschrift 4Q51 aus Qumran hat wie der hebräische Text Ekron.
 - *Eine Frage statt einer Klage:* In 4Q51 rufen die Leute: „Warum habt ihr die Lade zu mir gebracht?“ Ähnlich hat es die Septuaginta. Dann machen sie den anderen Städten offen Vorwürfe.
 
 **11 Sie schicken hin, versammeln alle Fürsten der Philister und sagen: „Schickt die Lade des Gottes Israels fort! Sie soll an ihren Ort zurückkehren und mich und mein Volk nicht töten.“ Denn tödlicher Schrecken herrschte in der ganzen Stadt. Sehr schwer lag dort die Hand Gottes.**
@@ -165,7 +165,7 @@ Zum ersten Mal sagt jemand, was von Anfang an zu tun war: Die Lade muss zurück.
 - *Zwei Verse, ein „Platz“:* In V. 3 stellten sie Dagon wieder „an seinen Platz“, *li-mkomo* (לִמְקוֹמוֹ). Nun soll die Lade „an ihren Platz“, *li-mkomo* (לִמְקֹמוֹ). Im Hebräischen ist es dasselbe Wort. Neben Dagon war ihr Platz jedenfalls nicht.
 - *Was hört man vom Auszug aus Ägypten?* „Schickt fort!“, *schallechu* (שַׁלְּחוּ). Dieses Verb steht in der Geschichte der Plagen mehr als zwanzigmal, und auch dort ging es darum, etwas gehen zu lassen, das Gott gehört (Bazak). Die Priester der Philister sprechen den Vergleich in 6,6 selbst aus.
 - *Was bedeutet „tödlicher Schrecken“?* *Mehumat mawet* (מְהוּמַת־מָוֶת) ist die Panik angesichts der vielen Toten (Daʿat Mikra, ähnlich Alter). In 4Q51 steht dafür „Schrecken des Ewigen“: Dort wird gleich gesagt, von wem er kommt.
-- *Lag die Hand schon vorher schwer auf der Stadt?* Der hebräische Text lässt das offen. In der Septuaginta heißt es: Es wurde sehr schwer, *als* die Lade dorthin kam. In 4Q51 ist die Stelle bis auf einen kleinen Rest verloren. Ursache und Wirkung sind im Griechischen damit eindeutig.
+- *Lag die Hand schon vorher schwer auf der Stadt?* Der hebräische Text lässt das offen. In der Septuaginta heißt es: Es wurde sehr schwer (βαρεῖα σφόδρα), *als* die Lade dorthin kam (ὡς εἰσῆλθεν). In 4Q51 ist die Stelle bis auf einen kleinen Rest verloren. Ursache und Wirkung sind im Griechischen damit eindeutig.
 
 **12 Und die Leute, die nicht starben, wurden mit den Geschwülsten geschlagen. Der Hilfeschrei der Stadt stieg zum Himmel.**
 Hier erfahren wir ausdrücklich, dass viele starben. Daʿat Mikra denkt mit einem Fragezeichen an die Pest.

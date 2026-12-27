@@ -71,11 +71,11 @@ e11bd950db
 1fc9b5bde5	sprache
 5ebdfbe1e5	sprache
 53bf61bd84	sprache
-b97a84fc69	sprache
-df2667abb4	sprache,arch
+36b7884e93	sprache
+59df49a9d2	sprache,arch
 a7b9c96cb6	sprache
 81d1dd28c2	sprache
-b409840cce	sprache
+6cc72fe8b2	sprache
 44629515fd	orient
 26b3e293dc	aufbau,kult
 093487fc52	
@@ -90,7 +90,7 @@ c1b15f9d27	aufbau
 0320ae15c6	ethik
 bfe43572f1	kult
 0a1c9294d9	kult
-5cc9017f96	kult,text
+d6acce30e7	kult,text
 63cdce145b	
 386ff5ca47	kult
 e2149d2bfd	midrasch
@@ -98,7 +98,7 @@ e2149d2bfd	midrasch
 24c995ba6c	
 8887f530a2	
 104101dc28	
-0a6463933a	sprache
+209d29c39e	sprache
 a4987392d5	kult
 619da00b2f	orient,ethik,wunder
 130216c74b	hist
@@ -139,7 +139,7 @@ efaacde800	ethik,sprache
 d65a7691c0	sprache
 0b20bbcefb	kult
 c4981e50af	hist
-7ca177d3b8	orient,sprache
+f01365a32f	orient,sprache
 754032e730	sprache
 95be7ffec6	
 54286f916b	sprache

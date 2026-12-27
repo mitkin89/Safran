@@ -37,7 +37,7 @@ Babylon ist die neue Weltmacht. König Jehojakim unterwirft sich, fällt aber na
 
 **2 Der Ewige schickt gegen ihn Streifscharen der Chaldäer, der Aramäer, der Moabiter und der Ammoniter. Er schickt sie gegen Jehuda, um es zugrunde zu richten, nach dem Wort des Ewigen, das er durch seine Diener, die Propheten, gesprochen hat.**
 - *Wer schickt hier wen?* „Der Ewige schickte“, *wa-jeschallach* (וַיְשַׁלַּח). Politisch war es Nebukadnezar. Er kam nicht selbst, sondern ließ Truppen aus der Nähe vorgehen und die Nachbarn mitmachen (Alter, Cogan/Tadmor). Das passt genau zur babylonischen Chronik, nach der er in diesen Jahren anderes zu tun hatte (Olam ha-Tanach). Für das Buch sind sie trotzdem Gottes Boten. Beide Erklärungen gelten zugleich (Helfgot).
-  - Eine Lesart: In einer wichtigen Handschrift der Septuaginta fehlt „der Ewige“. Dort heißt es nur „er schickte“, und man kann an Nebukadnezar denken.
+  - Eine Lesart: In einer wichtigen Handschrift der Septuaginta fehlt „der Ewige“. Dort heißt es nur „er schickte“ (ἀπέστειλεν), und man kann an Nebukadnezar denken.
 - *Was sind Streifscharen?* *Gedudim* (hier גְּדוּדֵי) sind bewegliche Trupps, die ins Land einfallen, plündern und verschwinden (vgl. 5,2; 13,20; Daʿat Mikra).
 - *Wer sind die Chaldäer?* *Kasdim* (כַשְׂדִּים), ein Volk vom unteren Eufrat, aus dem Nebukadnezars Familie stammte. Die Bibel nennt oft alle Babylonier so.
 - *Aramäer oder Edomiter?* Das aramäische Reich von Damaskus gab es seit über hundert Jahren nicht mehr. Außerdem stehen Moab und Ammon sonst oft neben Edom.
@@ -46,7 +46,7 @@ Babylon ist die neue Weltmacht. König Jehojakim unterwirft sich, fällt aber na
 - *„Um es zugrunde zu richten“:* *Le-haawido* (לְהַאֲבִידוֹ). So drohte die Tora für den Fall, dass Israel den Bund bricht (Dtn 28,51.63; Daʿat Mikra, Cogan/Tadmor). Im Königebuch steht das Wort in dieser Form nur hier.
 
 **3–4 Ja, nach dem Befehl des Ewigen geschieht das in Jehuda, um es von seinem Angesicht zu entfernen, wegen der Sünden Menasches, wegen all dem, was er getan hat, und auch wegen des unschuldigen Blutes, das er vergossen hat. Er hat Jerusalem mit unschuldigem Blut gefüllt. Das will der Ewige nicht vergeben.**
-- *Befehl oder Zorn?* Im Hebräischen steht *al pi* (עַל־פִּי), „nach dem Mund“, also auf Befehl. Die Septuaginta und das Targum sprechen vom Zorn, so wie es in V. 20 heißt: „wegen des Zornes“, *al af* (עַל־אַף).
+- *Befehl oder Zorn?* Im Hebräischen steht *al pi* (עַל־פִּי), „nach dem Mund“, also auf Befehl. Die Septuaginta und das Targum sprechen vom Zorn (ἐπὶ τὸν θυμόν), so wie es in V. 20 heißt: „wegen des Zornes“, *al af* (עַל־אַף).
 - *Wieder Menasche?* Er ist seit vierzig Jahren tot. Zum dritten Mal nennt das Buch ihn als Grund (21,11–15; 23,26). Für den Norden waren es immer „die Sünden Jerowams“, für den Süden sind es „die Sünden Menasches“, *chattot Menasche* (בְּחַטֹּאת מְנַשֶּׁה; Daʿat Mikra). Beide Könige haben nicht nur selbst gesündigt, sondern ein ganzes Volk mitgezogen.
 - *Was können die Späteren dafür?* Daʿat Mikra stellt die Klage aus der Zeit nach der Zerstörung daneben: „Unsere Väter haben gesündigt und sind nicht mehr, und wir tragen ihre Schuld“ (Klgl 5,7).
   - Sie machten weiter: So Abarbanel (bei Daʿat Mikra). Was Menasche getan hatte, das taten auch die Menschen jetzt.
@@ -62,7 +62,7 @@ Babylon ist die neue Weltmacht. König Jehojakim unterwirft sich, fällt aber na
 - *Zum letzten Mal:* Das „Buch der Geschichte“, *sefer diwre ha-jamim* (סֵפֶר דִּבְרֵי הַיָּמִים), wird hier zum letzten Mal genannt. Von den beiden letzten Königen gab es vielleicht keine Jahrbücher mehr (vgl. Cogan/Tadmor).
 - *Wo wurde er begraben?* Das steht nicht da. Bei den anderen Königen Jehudas fehlt es selten. Jehojakim ist auch der letzte König, von dem das Buch einen solchen Schlusssatz hat (Daʿat Mikra, Einleitung).
   - Jirmejahu hatte ihm angekündigt: „Wie man einen Esel begräbt, so wird man ihn begraben. Man schleift ihn hinaus und wirft ihn weg, weit vor die Tore Jerusalems“ (Jer 22,19).
-  - Die Septuaginta schreibt in der Chronik, er sei „im Garten Usas“ begraben worden, wo auch Menasche und Amon liegen (2 Chr 36,8; 21,18.26).
+  - Die Septuaginta schreibt in der Chronik, er sei „im Garten Usas“ (ἐν γανοζά) begraben worden, wo auch Menasche und Amon liegen (2 Chr 36,8; 21,18.26).
 - *Wie ist er gestorben?* Er war erst sechsunddreißig.
   - Noch vor der Belagerung: So Olam ha-Tanach nach dem Wortlaut hier. Sie begann erst unter seinem Sohn (V. 10).
   - Ermordet: Das vermuten manche Forscher (bei Olam ha-Tanach, Cogan/Tadmor). Vielleicht wollten Freunde Babylons das Schlimmste verhindern.
@@ -125,7 +125,7 @@ Babylon ist die neue Weltmacht. König Jehojakim unterwirft sich, fällt aber na
   - Steine aus Jerusalem: Nach einer Überlieferung der babylonischen Juden bauten König Jechonja und seine Leute bei Nehardea eine Synagoge aus Steinen und Erde, die sie mitgebracht hatten (bei Daʿat Mikra).
 
 **17 Der König von Babylon macht Mattanja, Jehojachins Onkel, an seiner Stelle zum König und ändert seinen Namen in Zidkijahu.**
-- *Onkel oder Bruder?* Hier *dodo* (דֹדוֹ), „sein Onkel“, in 2 Chr 36,10 „sein Bruder“. Er war ein Sohn Joschijahus (1 Chr 3,15), also der Bruder von Jehojachins Vater. Das Wort „Bruder“ kann in der Bibel auch einen Verwandten meinen. Die Septuaginta schreibt in der Chronik „den Bruder seines Vaters“.
+- *Onkel oder Bruder?* Hier *dodo* (דֹדוֹ), „sein Onkel“, in 2 Chr 36,10 „sein Bruder“. Er war ein Sohn Joschijahus (1 Chr 3,15), also der Bruder von Jehojachins Vater. Das Wort „Bruder“ kann in der Bibel auch einen Verwandten meinen. Die Septuaginta schreibt in der Chronik „den Bruder seines Vaters“ (τοῦ πατρὸς αὐτοῦ).
 - *Warum überhaupt noch ein König aus Davids Haus?* Selbst Nebukadnezar wagte es nicht, dieses Haus abzuschaffen (Daʿat Mikra). Die babylonische Chronik sagt, er habe „einen König nach seinem Herzen“ eingesetzt. Er hielt ihn also für zuverlässig (Olam ha-Tanach).
 - *Was bedeutet der neue Name?* *Mattanja* (מַתַּנְיָה), „Gabe des Ewigen“, wird zu *Zidkijahu* (צִדְקִיָּהוּ), „der Ewige ist gerecht“ oder „meine Gerechtigkeit ist der Ewige“.
   - Eine Warnung: So der Talmud (Horajot 11b; bei Daʿat Mikra). Nebukadnezar sagte: Der Ewige wird das Urteil über dich gerecht sprechen, wenn du mich verrätst.

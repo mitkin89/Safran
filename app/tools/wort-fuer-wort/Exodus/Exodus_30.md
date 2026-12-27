@@ -63,7 +63,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Ich werde mich dir einfinden“** (iwwa'ed, אִוָּעֵד): Nifal von יעד, „sich zu einem Treffen einstellen“. Davon kommt *moed* im „Zelt der Begegnung“. HALOT hört hier auch „sich offenbaren“. Die Septuaginta sagt „ich werde mich *zu erkennen geben*“. Sie las wohl אודע, von „wissen“, mit vertauschten Buchstaben, ebenso in 25,22.
+- **„Ich werde mich dir einfinden“** (iwwa'ed, אִוָּעֵד): Nifal von יעד, „sich zu einem Treffen einstellen“. Davon kommt *moed* im „Zelt der Begegnung“. HALOT hört hier auch „sich offenbaren“. Die Septuaginta sagt „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Sie las wohl אודע, von „wissen“, mit vertauschten Buchstaben, ebenso in 25,22.
 - **„Dir“** (lecha, לְךָ): In 29,42 hieß es „*euch*“ (lachem). Dort steht der Altar im Hof, zu dem das ganze Volk kommt, hier geht es um die Nähe der Lade. So Daʿat Mikra.
 
 Schlagworte: Stiftszelt · Textvarianten
@@ -232,7 +232,7 @@ Schlagworte: Lehnwörter · Stiftszelt
 
 **Für Fortgeschrittene**
 
-- **„Und sie werden nicht sterben“** (we-lo jamutu, וְלֹא יָמֻתוּ): Das Hebräische reiht nur an. Ob „*damit* sie nicht sterben“ gemeint ist oder eine Folge, „*dann* werden sie nicht sterben“, hält Joüon beim gleichen Satz in Vers 21 für offen. Die Septuaginta versteht ihn dort als Absicht (S. 597). Raschi zur Stelle folgert das Gegenteil: Ungewaschen *sterben* sie.
+- **„Und sie werden nicht sterben“** (we-lo jamutu, וְלֹא יָמֻתוּ): Das Hebräische reiht nur an. Ob „*damit* sie nicht sterben“ gemeint ist oder eine Folge, „*dann* werden sie nicht sterben“, hält Joüon beim gleichen Satz in Vers 21 für offen. Die Septuaginta (ἵνα) versteht ihn dort als Absicht (S. 597). Raschi zur Stelle folgert das Gegenteil: Ungewaschen *sterben* sie.
 - **Übersetzungen:** „*Dass* sie nicht sterben“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*So* sollen sie nicht umkommen“ oder „*und so* nicht sterben“: Mendelssohn, Hirsch.
 
 Schlagworte: Satzbau · Übersetzungsfrage
@@ -265,7 +265,7 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Myrrhe“** (mor deror, מָר־דְּרוֹר): *Mor* ist ein Harz und kommt von „bitter“ (מרר). *Deror* ist schwierig. In Levitikus 25,10 heißt es „Freilassung“. Danach wäre es Myrrhe, die *frei* aus dem Baum fließt. HALOT hält das für ein anderes Wort und denkt an erstarrte Tropfen oder Klumpen. Sie wird ja *gewogen*, bemerkt Cassuto. Die Septuaginta sagt „auserlesen“ und las wohl ברור.
+- **„Myrrhe“** (mor deror, מָר־דְּרוֹר): *Mor* ist ein Harz und kommt von „bitter“ (מרר). *Deror* ist schwierig. In Levitikus 25,10 heißt es „Freilassung“. Danach wäre es Myrrhe, die *frei* aus dem Baum fließt. HALOT hält das für ein anderes Wort und denkt an erstarrte Tropfen oder Klumpen. Sie wird ja *gewogen*, bemerkt Cassuto. Die Septuaginta sagt „auserlesen“ (ἐκλεκτῆς) und las wohl ברור.
 - **Übersetzungen:** „Selbst ausgeflossen“ oder „freientströmt“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Rein“: Targum Onkelos, Hirsch. „Feinste“: Mendelssohn.
 - **„Würzrohr“** (kne wossem, קְנֵה־בֹשֶׂם): *Kane* ist das Schilfrohr, hier im Status constructus: „Rohr *des* Dufts“. Raschi erklärt den Zusatz: Es gibt auch Rohr ohne Duft. HALOT denkt an ein duftendes Gras. In Jeremia 6,20 kommt solches Rohr „aus fernem Land“.
 - **Übersetzungen:** „Kalmus“, eine Sumpfpflanze: Philippson, Goldschmidt. „Würzrohr“, „Gewürzrohr“ oder „Balsamrohr“: Zunz-Bibel, Hirsch, Buber-Rosenzweig. Beides zur Wahl: Mendelssohn.
@@ -349,7 +349,7 @@ Schlagworte: Heiligkeit · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Mir* soll dies sein“** (li, לִי): Das Öl gehört Gott. Die Septuaginta hat „für *euch*“, wohl von Vers 32 her, wo tatsächlich „euch“ steht.
+- **„*Mir* soll dies sein“** (li, לִי): Das Öl gehört Gott. Die Septuaginta hat „für *euch*“ (ὑμῖν), wohl von Vers 32 her, wo tatsächlich „euch“ steht.
 
 ## Exodus 30,32
 
@@ -387,7 +387,7 @@ Schlagworte: Satzbau · Recht
 
 **Für Fortgeschrittene**
 
-- **Drei Wörter, die es nur hier gibt:** *nataf*, *schechelet* und *chelbena*. *Schechelet* (שְׁחֵלֶת) ist unsicher. Septuaginta, Peschitta und Targum Onkelos übersetzen „Nagel“. Gemeint ist wohl der Deckel einer Meeresschnecke, der verbrannt stark riecht. HALOT nennt daneben eine Pflanze, die Kresse. *Chelbena* (חֶלְבְּנָה) gehört zu „Milch“ (chalaw), nach dem milchigen Saft. Dieses Harz riecht schlecht. Raschi zur Stelle lernt daraus: Auch die Sünder gehören zur betenden Gemeinde.
+- **Drei Wörter, die es nur hier gibt:** *nataf*, *schechelet* und *chelbena*. *Schechelet* (שְׁחֵלֶת) ist unsicher. Septuaginta, Peschitta und Targum Onkelos übersetzen „Nagel“ (ὄνυχα). Gemeint ist wohl der Deckel einer Meeresschnecke, der verbrannt stark riecht. HALOT nennt daneben eine Pflanze, die Kresse. *Chelbena* (חֶלְבְּנָה) gehört zu „Milch“ (chalaw), nach dem milchigen Saft. Dieses Harz riecht schlecht. Raschi zur Stelle lernt daraus: Auch die Sünder gehören zur betenden Gemeinde.
 - **Warum zweimal *sammim*?** Raschbam: Der Satz beginnt allgemein, zählt auf und fasst mit demselben Wort zusammen, dann erst kommt der Weihrauch. Raschi hört „*andere* Spezereien“ und kommt mit der Überlieferung auf elf Stoffe. **Davon hängt ab, ob der Vers vier Stoffe nennt oder mehr andeutet.**
 - **Übersetzungen:** Zusammenfassung, „diese“ oder „solche“ Spezereien: Mendelssohn, Hirsch. „[Andre] Gewürze“: Goldschmidt.
 - **„Teil für Teil“** (bad be-wad, בַּד בְּבַד): *Bad* heißt „Teil, Abgesondertes“ und steckt auch in *lewad*, „allein“ (Merwe S. 438). Raschi und Luzzatto verstehen: von jedem *gleich viel*. Cassuto: vom Weihrauch so viel wie von den drei anderen zusammen. Ibn Esra: jedes *für sich* zerstoßen.

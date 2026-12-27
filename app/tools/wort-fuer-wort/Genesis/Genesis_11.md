@@ -23,7 +23,7 @@ Schlagworte: Zahlwort · Kongruenz
 **Für Fortgeschrittene**
 
 - **„Nach Osten“ oder „von Osten“?** (mi-kedem, מִקֶּדֶם): *Min* heißt gewöhnlich „von“. Bei Himmelsrichtungen gibt es aber oft nur die Lage oder Richtung an. **Davon hängt ab, ob die Menschen in den Osten ziehen oder von dort kommen.**
-- **Übersetzungen:** „*Von* Osten“: Septuaginta, Hirsch, Alter, Hamilton, NJPS, NRSV, ebenso HALOT. „*Nach* Osten“: Buber-Rosenzweig, NIV. „*Im* Osten“: Wenham, weil *mikedem* in 2,8 und 12,8 so gebraucht wird. Der Osten liegt dann von Kenaan aus gesehen. Targum Onkelos versteht *kedem* zeitlich: „am Anfang“.
+- **Übersetzungen:** „*Von* Osten“ (ἀπὸ ἀνατολῶν): Septuaginta, Hirsch, Alter, Hamilton, NJPS, NRSV, ebenso HALOT. „*Nach* Osten“: Buber-Rosenzweig, NIV. „*Im* Osten“: Wenham, weil *mikedem* in 2,8 und 12,8 so gebraucht wird. Der Osten liegt dann von Kenaan aus gesehen. Targum Onkelos versteht *kedem* zeitlich: „am Anfang“.
 
 Schlagworte: Übersetzungsfrage · min
 
@@ -95,7 +95,7 @@ Schlagworte: Infinitiv · Seltene Wörter
 
 - **„*Damit* sie nicht verstehen“** (ascher lo, אֲשֶׁר לֹא): *Ascher*, sonst „der, die, das“, leitet hier eine Absicht ein (Gesenius § 165b, § 107q, Joüon S. 596).
 - **„Wir wollen verwirren“** (nawela, נָבְלָה): Von בלל, „vermischen“. Auch hier fehlt die Verdoppelung (Joüon S. 211). So bleiben die Konsonanten n-b-l. In „Ziegel“ stehen sie als l-b-n. Man kann darin ein Spiel hören: Das Werk wird umgedreht.
-- **Übersetzungen:** „Verwirren“: Targum Onkelos, Hamilton, NIV, HALOT. „Vermischen, vermengen“: Aquila, Buber-Rosenzweig, Wenham. Das liegt näher an der Grundbedeutung. „Ihre Sprache wird *welk* werden“: Hirsch. Er leitet die Form von נבל, „welken“, ab. Dann ist die Sprache das Subjekt. „Teilen“: Peschitta, mit der Wurzel des Namens Peleg (10,25).
+- **Übersetzungen:** „Verwirren“: Targum Onkelos, Hamilton, NIV, HALOT. „Vermischen, vermengen“ (ἀναμίξωμεν): Aquila, Buber-Rosenzweig, Wenham. Das liegt näher an der Grundbedeutung. „Ihre Sprache wird *welk* werden“: Hirsch. Er leitet die Form von נבל, „welken“, ab. Dann ist die Sprache das Subjekt. „Teilen“: Peschitta, mit der Wurzel des Namens Peleg (10,25).
 - **„*Uns*“:** Mehrzahl in Gottes Rede, wie in 1,26.
 
 Schlagworte: Wortspiel · Absichtssatz
@@ -114,7 +114,7 @@ Schlagworte: Wortspiel · Absichtssatz
 **Für Profis**
 
 - **Hörten sie auch mit dem Turm auf?**
-  - *Lesarten:* Der hebräische Text hat nur: „Sie hörten auf, die Stadt zu bauen.“ Der Samaritaner und die Septuaginta fügen hinzu: „und den Turm“ (ואת המגדל).
+  - *Lesarten:* Der hebräische Text hat nur: „Sie hörten auf, die Stadt zu bauen.“ Der Samaritaner und die Septuaginta fügen hinzu: „und den Turm“ (καὶ τὸν πύργον, ואת המגדל).
   - *Wie kam es dazu?* In den Versen 4 und 5 stehen Stadt und Turm nebeneinander. Ein Schreiber ergänzte das zweite Wort auch hier.
   - *Urteil:* Hendel und Wenham halten den Zusatz für eine Angleichung an die früheren Verse. Wenham erklärt auch, warum der Turm fehlen darf: Die Erzählung läuft jetzt auf den Namen der *Stadt* zu.
 
@@ -124,7 +124,7 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **„Bawel“ und „balal“** (בָּבֶל, בָּלַל): Babel. Der Name wird mit „er verwirrte“ erklärt. Es ist ein Gleichklang, keine sprachliche Herkunft. Auf Akkadisch heißt der Name „Tor des Gottes“ (HALOT). Die Septuaginta übersetzt ihn gleich mit „Verwirrung“.
+- **„Bawel“ und „balal“** (בָּבֶל, בָּלַל): Babel. Der Name wird mit „er verwirrte“ erklärt. Es ist ein Gleichklang, keine sprachliche Herkunft. Auf Akkadisch heißt der Name „Tor des Gottes“ (HALOT). Die Septuaginta übersetzt ihn gleich mit „Verwirrung“ (σύγχυσις).
 - **„Darum“** (al ken, עַל־כֵּן): So beginnt oft die Erklärung eines Namens oder Brauchs, wie in 2,24.
 
 **Für Fortgeschrittene**
@@ -163,7 +163,7 @@ Schlagworte: Zahlen · Toledot
 **Für Profis**
 
 - **Warum stirbt hier niemand?**
-  - *Lesarten:* Der hebräische Text endet mit „Söhne und Töchter“. Der Samaritaner fügt bei jedem von Schem bis Nachor die Summe hinzu, hier: „Und alle Tage Schems waren sechshundert Jahre, und er starb“ (ויהיו כל ימי שם שש מאות שנה וימת). Die Septuaginta ergänzt nur „und er starb“.
+  - *Lesarten:* Der hebräische Text endet mit „Söhne und Töchter“. Der Samaritaner fügt bei jedem von Schem bis Nachor die Summe hinzu, hier: „Und alle Tage Schems waren sechshundert Jahre, und er starb“ (ויהיו כל ימי שם שש מאות שנה וימת). Die Septuaginta ergänzt nur „und er starb“ (καὶ ἀπέθανεν).
   - *Wie kam es dazu?* In Kapitel 5 steht dieser Satz fast bei jedem Namen. Wer beide Listen kannte, konnte ihn hier leicht nachtragen und die Summe ausrechnen.
   - *Urteil:* Hendel hält den Zusatz für eine Angleichung an Kapitel 5. Mathews findet im kürzeren Text einen Sinn: Ohne die Todesmeldungen eilt die Liste schneller auf Awram zu.
 
@@ -187,7 +187,7 @@ Schlagworte: Textvarianten
   - *Wie kam es dazu?* Nach dem hebräischen Text leben bei Awrams Geburt noch alle seine Vorväter seit Noach. Das störte. Mit den höheren Zahlen lebt nach dem Samaritaner nur noch Terach, nach der Septuaginta leben noch Terach, Nachor und Serug.
   - *Urteil:* Wenham, Mathews und Hendel geben dem hebräischen Text den Vorzug. Gerade weil seine Zahlen Schwierigkeiten machen, hat sie niemand erfunden, um etwas zu glätten. Nur bei Ewer urteilt Hendel anders (siehe zu 11,17).
 - **Ein zweiter Kenan**
-  - *Lesarten:* In der Septuaginta zeugt Arpachschad nicht Schelach, sondern *Kenan* (קינן). Kenan wird mit 130 Jahren Vater Schelachs und lebt danach noch 330 Jahre. Auch in 10,22 und 10,24 nennt sie ihn. Im hebräischen Text und beim Samaritaner fehlt er.
+  - *Lesarten:* In der Septuaginta zeugt Arpachschad nicht Schelach, sondern *Kenan* (Καϊνάν, קינן). Kenan wird mit 130 Jahren Vater Schelachs und lebt danach noch 330 Jahre. Auch in 10,22 und 10,24 nennt sie ihn. Im hebräischen Text und beim Samaritaner fehlt er.
   - *Wie kam es dazu?* In Kapitel 5 sind es zehn Generationen, hier von Schem bis Terach nur neun. Mit Kenan werden es zehn. Seinen Namen trägt schon ein Urenkel Adams (5,9). Seine Zahlen sind genau die, welche die Septuaginta auch für Schelach hat.
   - *Urteil:* Wenham, Mathews und Hendel halten ihn für eine spätere Ergänzung. Mathews und Hendel zählen anders: Der Zehnte ist Awram.
 
@@ -313,14 +313,14 @@ Schlagworte: Toledot
 **Für Fortgeschrittene**
 
 - **„Vor dem Angesicht seines Vaters“** (al penej, עַל־פְּנֵי): Der Ausdruck kann „in Gegenwart von“ bedeuten oder „zu Lebzeiten von“. So verstehen ihn hier die Peschitta, Raschi zur Stelle und HALOT. Der Sohn stirbt vor dem Vater.
-- **„Ur“ oder „Land“?** Die Septuaginta sagt: „im *Land* der Chaldäer“ (siehe unten). HALOT setzt Ur mit der bekannten Stadt im Süden Babyloniens gleich. Andere suchen es im Norden.
+- **„Ur“ oder „Land“?** Die Septuaginta sagt: „im *Land* der Chaldäer“ (ἐν τῇ χώρᾳ τῶν Χαλδαίων) (siehe unten). HALOT setzt Ur mit der bekannten Stadt im Süden Babyloniens gleich. Andere suchen es im Norden.
 - **„Kasdim“ und „Chaldäer“:** Es ist derselbe Name. Akkadisch heißt das Volk *Kaldu*. Hendel erklärt den Wechsel von s und l aus einem alten Laut, der zwischen beiden lag.
 - **Übersetzungen:** „*Zu Lebzeiten* seines Vaters“: Alter, Hamilton, NJPS, NIV. „Vor dem *Angesicht*“: Hirsch, ähnlich Buber-Rosenzweig. Wenham sagt knapp „*vor* seinem Vater“. Er erwägt einen rechtlichen Sinn: Lot rückt an die Stelle des Toten.
 
 **Für Profis**
 
 - **Eine Stadt oder ein Land?**
-  - *Lesarten:* „In *Ur* der Kasdim“ (באור) haben der hebräische Text und der Samaritaner. Die Septuaginta hat hier und in Vers 31 „im *Land* der Chaldäer“. Die späteren griechischen Übersetzer kehrten zu „Ur“ zurück (bei Field).
+  - *Lesarten:* „In *Ur* der Kasdim“ (באור) haben der hebräische Text und der Samaritaner. Die Septuaginta hat hier und in Vers 31 „im *Land* der Chaldäer“ (ἐν τῇ χώρᾳ τῶν Χαλδαίων). Die späteren griechischen Übersetzer kehrten zu „Ur“ (Οὔρ) zurück (bei Field).
   - *Wie kam es dazu?* „Land“ (ארץ) und „Ur“ (אור) beginnen gleich, und „Land seiner Verwandtschaft“ steht unmittelbar davor. Mathews rechnet mit einem Versehen oder damit, dass der Übersetzer die Stadt nicht kannte. J. W. Wevers (bei Mathews) meint, der Übersetzer habe „Ur“ für den Namen einer Gegend gehalten.
   - *Urteil:* Umstritten. Hamilton nimmt die Septuaginta ernst: *Ur* könne auch „Gebiet“ heißen, und sie bewahre eine Überlieferung, die nicht an die Stadt im Süden denkt. Mathews bleibt bei der Stadt Ur.
 
@@ -379,7 +379,7 @@ Schlagworte: Seltene Wörter · Textvarianten
 **Für Profis**
 
 - **„Sie gingen mit ihnen“ oder „er führte sie“?**
-  - *Lesarten:* „Und sie gingen mit ihnen hinaus“ (ויצאו אתם) hat der hebräische Text. „Und er führte sie hinaus“ (ויוצא אתם) haben der Samaritaner und die Septuaginta, nach Wenham auch die Vulgata.
+  - *Lesarten:* „Und sie gingen mit ihnen hinaus“ (ויצאו אתם) hat der hebräische Text. „Und er führte sie hinaus“ (καὶ ἐξήγαγεν αὐτούς, ויוצא אתם) haben der Samaritaner und die Septuaginta, nach Wenham auch die Vulgata.
   - *Wie kam es dazu?* Es sind dieselben Buchstaben. Nur ein Waw steht einmal am Ende des Verbs und einmal in der Mitte. *Ittam*, „mit ihnen“, und *otam*, „sie“, sehen ohne Vokale gleich aus.
   - *Urteil:* Hendel liest „er führte sie hinaus“, weil der andere Satz keinen Sinn ergebe. Wenham möchte den hebräischen Text eher behalten: Die schwierigere Lesart ist wohl die ältere. Auch Cassuto lehnt die Änderung ab.
 - **Zogen Nachor und Milka mit?**

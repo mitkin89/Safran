@@ -69,8 +69,8 @@ Kein Widerspruch mehr, Schmuel geht los.
   - Angst vor dem König: So Alter. Alle wissen, dass Schmuel und Schaul zerstritten sind. Plant der Prophet etwas gegen den König, muss die Stadt dafür büßen.
   - Angst vor einem Tadel: So Radak. Vielleicht hat jemand in der Stadt schwer gesündigt.
   - Überraschung: So Daʿat Mikra. Seit dem Bruch mit Schaul reiste Schmuel wohl nicht mehr durch das Land.
-- *Wer stellt die Frage?* Im hebräischen Text steht die Einzahl, *wa-jomer* (וַיֹּאמֶר), „er sagte“. Radak denkt an den Ältesten von allen, vielleicht Jischai selbst. Septuaginta und Targum haben die Mehrzahl.
-- *Eine Lesart:* In der Septuaginta reden die Ältesten Schmuel an: „… o Seher?“ In einer Handschrift aus Qumran (4Q52) ist an dieser Stelle gerade noch das Wort „der Seher“, *ha-roe* (הראה), erhalten. Das macht die Szene spitzer: Man begrüßt ihn als den, der sieht, und gleich danach sieht er falsch (V. 6–7).
+- *Wer stellt die Frage?* Im hebräischen Text steht die Einzahl, *wa-jomer* (וַיֹּאמֶר), „er sagte“. Radak denkt an den Ältesten von allen, vielleicht Jischai selbst. Septuaginta und Targum haben die Mehrzahl (εἶπαν).
+- *Eine Lesart:* In der Septuaginta reden die Ältesten Schmuel an: „… o Seher?“ (ὁ βλέπων) In einer Handschrift aus Qumran (4Q52) ist an dieser Stelle gerade noch das Wort „der Seher“, *ha-roe* (הראה), erhalten. Das macht die Szene spitzer: Man begrüßt ihn als den, der sieht, und gleich danach sieht er falsch (V. 6–7).
 
 **5 Er sagt: „Frieden! Um dem Ewigen zu opfern, bin ich gekommen. Heiligt euch und kommt mit mir zum Opfermahl!“ Er heiligt Jischai und seine Söhne und lädt sie zum Opfer ein.**
 Schmuel sagt genau das, was Gott ihm geraten hat.
@@ -78,7 +78,7 @@ Schmuel sagt genau das, was Gott ihm geraten hat.
 - *Warum werden Jischai und seine Söhne eigens genannt?* Schmuel muss sie in seine Nähe bekommen, ohne dass es auffällt.
   - Zwei Einladungen: So Daʿat Mikra. Die Ältesten sind zum Essen geladen, „im Opfermahl“, *ba-sawach* (בַּזָּבַח). Jischais Familie darf schon beim Opfern dabeistehen, „zum Opfer“, *la-sawach* (לַזָּבַח). Daʿat Mikra kennt aber auch die Ansicht, dass die beiden Ausdrücke dasselbe bedeuten.
   - Vielleicht wohnte Schmuel bei Jischai, bis alle bereit waren (Daʿat Mikra).
-- *Eine Lesart:* In der Septuaginta sagt Schmuel: „Heiligt euch und freut euch heute mit mir!“ Daʿat Mikra (nach Segal) vermutet, das solle den Ältesten die Angst nehmen.
+- *Eine Lesart:* In der Septuaginta sagt Schmuel: „Heiligt euch und freut euch (εὐφράνθητε) heute mit mir!“ Daʿat Mikra (nach Segal) vermutet, das solle den Ältesten die Angst nehmen.
 
 **6 Als sie kommen, sieht er Eliaw und denkt: „Ganz gewiss, da steht vor dem Ewigen sein Gesalbter!“**
 Der Seher sieht und ist sich sofort sicher.
@@ -105,7 +105,7 @@ Das ist der Kernsatz des Kapitels und einer der bekanntesten der ganzen Bibel.
 - *Hat er sich ganz geirrt?* Ein Midrasch nimmt ihn in Schutz: Er sah richtig, dass aus Eliaws Haus Könige kommen. Nur den Weg erkannte er nicht. Eine Nachkommin Eliaws wurde die Frau von König Rechawam (2 Chr 11,18; Rabbi Jizchak im Tanchuma, bei Daʿat Mikra).
 - *Fehlt da etwas im Satz?* Wörtlich steht nur: „denn nicht, was der Mensch sieht“, *ki lo ascher jire ha-adam* (כִּי לֹא אֲשֶׁר יִרְאֶה הָאָדָם).
   - Der Rest ist mitzudenken: „… sieht Gott“. So schon der mittelalterliche Sprachforscher Jona ibn Dschanach (bei Daʿat Mikra) und Olam ha-Tanach.
-  - Eine Lesart: Die Septuaginta hat den ganzen Satz: „Denn nicht wie ein Mensch blickt, wird Gott sehen.“ Alter übernimmt das in seine Übersetzung. Der Sinn bleibt derselbe.
+  - Eine Lesart: Die Septuaginta hat den ganzen Satz: „Denn nicht wie ein Mensch blickt, wird Gott sehen (ὄψεται ὁ θεός).“ Alter übernimmt das in seine Übersetzung. Der Sinn bleibt derselbe.
 - *Darf man dann überhaupt über Menschen urteilen?* Ein Mensch kann nicht anders, als von außen zu schauen. Der Vers mahnt ihn, das zu wissen. Nur vom künftigen König aus Jischais Haus sagt Jeschajahu, dass er nicht nach dem Augenschein richten wird (Jes 11,3; Daʿat Mikra).
 
 **8–9 Jischai ruft Awinadaw und lässt ihn an Schmuel vorübergehen. Der sagt: „Auch diesen hat der Ewige nicht erwählt.“ Dann lässt Jischai Schamma vorübergehen. Er sagt: „Auch diesen hat der Ewige nicht erwählt.“**
@@ -145,7 +145,7 @@ Endlich steht er da. Seinen Namen nennt der Erzähler noch nicht. Er kommt erst 
 - *Zur Grammatik:* „Rötlich *mit* schönen Augen“, *im jefe enajim* (עִם־יְפֵה עֵינַיִם). „Mit“ bedeutet hier einfach „und auch“, wie in Ps 148,12, „Alte mit Jungen“ (Daʿat Mikra).
 - *Ist die Ähnlichkeit mit Esaw ein schlechtes Zeichen?* Ein Midrasch lässt Schmuel erschrecken: Rot wie Esaw, wird der auch Blut vergießen? Gott antwortet: Er hat „schöne Augen“, *jefe enajim* (יְפֵה עֵינַיִם). Esaw tötete, wie es ihm passte. David tut es nur, wenn der Sanhedrin zustimmt, das oberste Gericht (Bereschit Rabba 63,8). Der Midrasch stellt damit eine ernste Frage an jeden König: Wer kontrolliert deine Gewalt?
 - *Warum sagt Gott „Auf!“?* So treibt man jemanden an (Daʿat Mikra). Ein Midrasch nimmt es wörtlich: Steh auf, mein Gesalbter steht vor dir, und du sitzt? (Bei Radak, ähnlich bei Daʿat Mikra.)
-- *Eine Lesart:* Die Septuaginta endet nicht mit „denn der ist es“, *ki se hu* (כִּי־זֶה הוּא), sondern mit „denn dieser ist gut“. Das klingt nach 15,28: Schauls Nachfolger sollte „besser“ sein als er, *ha-tow mimmeka* (הַטּוֹב מִמֶּךָּ).
+- *Eine Lesart:* Die Septuaginta endet nicht mit „denn der ist es“, *ki se hu* (כִּי־זֶה הוּא), sondern mit „denn dieser ist gut“ (ὅτι οὗτος ἀγαθός ἐστιν). Das klingt nach 15,28: Schauls Nachfolger sollte „besser“ sein als er, *ha-tow mimmeka* (הַטּוֹב מִמֶּךָּ).
 
 **13 Schmuel nimmt das Horn mit dem Öl und salbt ihn mitten unter seinen Brüdern. Da dringt der Geist des Ewigen auf David ein, von diesem Tag an und weiter. Schmuel steht auf und geht nach Rama.**
 Hier fällt zum ersten Mal der Name David.
@@ -185,7 +185,7 @@ Auf Davids Aufstieg folgt sofort die andere Seite.
   - Worauf stützen sich solche Versuche? Sein Zustand kommt in Wellen, dazwischen ist er unauffällig. Er kann großmütig sein (11,13) und unbarmherzig (Kap. 22). Auslöser sind Schmuels Urteil und später Davids Erfolge. Gemeinsam ist den Deutungen eine schwere Niedergeschlagenheit (Olam ha-Tanach).
 - *Ist er dann noch verantwortlich?* Daʿat Mikra (Einleitung) erinnert an einen Satz des Talmuds: Man belangt einen Menschen nicht für das, was er in seinem Schmerz tut (Bava Batra 16b). So erklärt Daʿat Mikra, dass das Buch die Untat von Nov (Kap. 22) erzählt, ohne sie Schaul ausdrücklich vorzuwerfen. Ein Midrasch zählt Nov aber ausdrücklich zu seinen Sünden (Wajikra Rabba 26,7; darauf verweist Daʿat Mikra).
 - *Warum „vom Ewigen her“?* Schaul selbst muss es so erlebt haben: Gott ist jetzt gegen mich (Abarbanel). Ralbag sieht einen Plan darin. Gerade dieses Leiden wird der Weg, auf dem David an den Hof kommt.
-- *Ein Wort für den Schrecken:* *U-wiatattu* (וּבִעֲתַתּוּ), „er erschreckte ihn“. Ijob klagt mit demselben Wort über Albträume: „Du erschreckst mich“, *tewaatanni* (תְּבַעֲתַנִּי, Ijob 7,14; Daʿat Mikra). Die Septuaginta übersetzt drastisch: Der Geist „würgte“ ihn.
+- *Ein Wort für den Schrecken:* *U-wiatattu* (וּבִעֲתַתּוּ), „er erschreckte ihn“. Ijob klagt mit demselben Wort über Albträume: „Du erschreckst mich“, *tewaatanni* (תְּבַעֲתַנִּי, Ijob 7,14; Daʿat Mikra). Die Septuaginta übersetzt drastisch: Der Geist „würgte“ (ἔπνιγεν) ihn.
 - *Wer verlor Gottes Beistand noch, ohne es zu verhindern?* Schimschon: „Er wusste nicht, dass der Ewige von ihm gewichen war“, *sar me-alaw* (סָר מֵעָלָיו, Ri 16,20; Daʿat Mikra). Schaul dagegen spürt es genau.
 
 **15 Schauls Diener sagen zu ihm: „Sieh doch, ein böser Geist von Gott versetzt dich in Schrecken.“**
@@ -244,7 +244,7 @@ Mit leeren Händen kommt man nicht zum König (vgl. 10,27).
 - *Was ist ein „Esel Brot“?* *Chamor lechem* (חֲמוֹר לֶחֶם).
   - Ein Esel, der Brot trägt: So Daʿat Mikra mit Radak und das Targum.
   - Ein Haufen Brot: Das nennt Radak als zweite Möglichkeit (bei Bazak). Schimschon spielt mit demselben Doppelsinn (Ri 15,16).
-  - Eine Lesart: Die Septuaginta schreibt „ein Gomor Brote“. *Gomor* ist ein Hohlmaß.
+  - Eine Lesart: Die Septuaginta schreibt „ein Gomor Brote“ (γομορ ἄρτων). *Gomor* ist ein Hohlmaß.
 - *Wo gab es Brot, Wein und Böckchen schon einmal?* Auf Schauls Weg nach seiner Salbung. Drei Männer trugen damals „Böckchen“, *gedajim* (גְדָיִים), „Brot“, *lechem* (לֶחֶם), und „Wein“, *jajin* (יָיִן, 10,3).
   - Der Weg beginnt neu: So Alter nach Robert Polzin. Nun tritt David an, wo Schaul einst angetreten ist.
   - Ein Kreis schließt sich: So Bazak. Er begann, als der Geist zu Schaul kam, und endet, als er ihn verlässt.

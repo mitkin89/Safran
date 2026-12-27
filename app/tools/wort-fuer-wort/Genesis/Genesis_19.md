@@ -161,7 +161,7 @@ Schlagworte: Seltene Wörter · Artikel
 **Für Profis**
 
 - **Woher kommt der „Schwiegersohn“?**
-  - *Lesarten:* Der hebräische Text hat „ein Schwiegersohn“ (חתן), Einzahl und ohne „dein“, noch vor den Söhnen. Auch der Samaritaner hat die Einzahl. „Schwiegersöhne“ in der Mehrzahl hat die Septuaginta, „*deine* Schwiegersöhne“ wohl die Peschitta.
+  - *Lesarten:* Der hebräische Text hat „ein Schwiegersohn“ (חתן), Einzahl und ohne „dein“, noch vor den Söhnen. Auch der Samaritaner hat die Einzahl. „Schwiegersöhne“ (γαμβροί) in der Mehrzahl hat die Septuaginta, „*deine* Schwiegersöhne“ wohl die Peschitta.
   - *Wie kam es dazu?* In Vers 14 spricht Lot mit *mehreren* Schwiegersöhnen. Die Übersetzer haben die Zahl hier wohl angepasst. Manche denken an mehr: Das Wort sei aus Vers 14 hierher geraten. Hamilton spricht von einzelnen Handschriften, die das stützen.
   - *Urteil:* Alter und Speiser halten es für einen solchen Irrtum, und Alter lässt es weg. Wenham behält es: Ohne diese Frage wüsste man nicht, warum Lot in Vers 14 gerade zu den Schwiegersöhnen geht. Hamilton hört in der unebenen Aufzählung die Eile der Boten.
 
@@ -189,7 +189,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Die seine Töchter nahmen“** (lokche, לֹקְחֵי): Das Partizip nennt keine Zeit. Es kann heißen „die sie genommen hatten“ oder „die sie nehmen sollten“. Gesenius hält das Zweite für wahrscheinlich (§ 116d). **Davon hängt ab, ob Lot außer den beiden Töchtern im Haus noch verheiratete Töchter hatte.**
-- **Übersetzungen:** *Noch nicht* verheiratet: Hamilton, NIV, Wenham in seiner Übersetzung. *Schon* verheiratet: Hirsch, Buber-Rosenzweig, Alter, NJPS. Schon die Alten waren uneins: Die Septuaginta wählt die Vergangenheit, die Vulgata die Zukunft (Hamilton). Hamilton begründet „noch nicht“ damit, dass die Töchter noch beim Vater wohnen.
+- **Übersetzungen:** *Noch nicht* verheiratet: Hamilton, NIV, Wenham in seiner Übersetzung. *Schon* verheiratet: Hirsch, Buber-Rosenzweig, Alter, NJPS. Schon die Alten waren uneins: Die Septuaginta wählt die Vergangenheit (τοὺς εἰληφότας), die Vulgata die Zukunft (Hamilton). Hamilton begründet „noch nicht“ damit, dass die Töchter noch beim Vater wohnen.
 
 Schlagworte: Partizip · Übersetzungsfrage
 
@@ -216,7 +216,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Weil der EWIGE ihn schonte“** (be-chemlat, בְּחֶמְלַת): Wörtlich „im Schonen des EWIGEN“. *Be-* gibt hier ausnahmsweise den Grund an (Joüon S. 601).
-- **Zögern oder Verwirrung?** Die Septuaginta erzählt es wohl anders: „*Sie* wurden *verwirrt*.“ Im Hebräischen zögert Lot allein.
+- **Zögern oder Verwirrung?** Die Septuaginta erzählt es wohl anders: „*Sie* wurden *verwirrt*.“ (ἐταράχθησαν) Im Hebräischen zögert Lot allein.
 - **Ein seltenes Lesezeichen:** Über „er zögerte“ steht das Schalschelet, ein lang gezogener Ton. In der Tora kommt es nur viermal vor. Hier steht es gerade über dem Zögern. Die Masora zählt im ganzen Tanach sieben Wörter mit diesem Ton (Vatikan, hebr. Hs. 14). Psalmen, Sprüche und Ijob haben eine eigene Vortragsweise und sind nicht mitgezählt.
 
 Schlagworte: Lesezeichen · Seltene Wörter · Masora
@@ -237,7 +237,7 @@ Schlagworte: Lesezeichen · Seltene Wörter · Masora
 **Für Profis**
 
 - **Spricht einer, oder sprechen beide?**
-  - *Lesarten:* „*Er* sagte“ (ויאמר) hat der hebräische Text. „*Sie* sagten“ haben Septuaginta, Peschitta und Vulgata.
+  - *Lesarten:* „*Er* sagte“ (ויאמר) hat der hebräische Text. „*Sie* sagten“ (εἶπαν) haben Septuaginta, Peschitta und Vulgata.
   - *Wie kam es dazu?* Der Satz beginnt mit „als *sie* hinausführten“, und in Vers 18 antwortet Lot „zu *ihnen*“. Die Mehrzahl macht alles glatt.
   - *Urteil:* Mathews sieht darin eine Anpassung an die Umgebung. Er und Hamilton behalten die Einzahl: Einer der beiden führt das Wort. Mathews verweist auf die Verse 18 bis 21, in denen fast durchweg nur *einer* mit Lot spricht.
 
@@ -497,7 +497,7 @@ Schlagworte: Textvarianten · Schreibung · Masora
 **Für Profis**
 
 - **Sagt die Mutter, was der Name bedeutet?**
-  - *Lesarten:* Im hebräischen Text gibt sie nur den Namen. Die Septuaginta fügt an: „indem sie sagte: *Von meinem Vater*.“
+  - *Lesarten:* Im hebräischen Text gibt sie nur den Namen. Die Septuaginta fügt an: „indem sie sagte: *Von meinem Vater*.“ (λέγουσα ἐκ τοῦ πατρός μου)
   - *Wie kam es dazu?* Bei vielen Geburten der Genesis folgt auf den Namen eine Erklärung. Wer sie hier vermisste, konnte sie aus Vers 36 gewinnen: „von ihrem Vater“.
   - *Urteil:* Hamilton hält den Satz für einen Zusatz der Septuaginta. Niemand hätte einen Grund gehabt, etwas so Wichtiges wegzulassen. Y. Zakovitch (bei Hamilton) erklärt es ähnlich: Der Übersetzer spricht aus, was der hebräische Text nur andeutet.
 
@@ -513,12 +513,12 @@ Schlagworte: Namen · Wortspiel · Textvarianten
 
 - **„*Auch sie* gebar“** (gam hi, גַם־הִוא): Das Subjekt steht vorn, deshalb folgt das Perfekt. Die beiden Geburten stehen nebeneinander.
 - **„Die Söhne Ammons“** (bene ammon, בְנֵי־עַמּוֹן): Das Volk heißt im Tanach meist so. Der Name Ben-Ammi enthält beide Teile: „Sohn“ und „Amm-“.
-- **Volk oder Verwandter?** „Sohn meines Volks“: die Septuaginta. „Sohn meiner Leute“: Buber-Rosenzweig. „Sohn meines *Verwandten*“: HALOT, Alter, Hamilton. Der letzte Vorschlag passt zur Geschichte, denn das Kind stammt von Lot selbst. Im Namen Ammon selbst vermutet HALOT „kleiner Onkel“, denn *am* war zuerst der Bruder des Vaters.
+- **Volk oder Verwandter?** „Sohn meines Volks“ (υἱὸς τοῦ γένους μου): die Septuaginta. „Sohn meiner Leute“: Buber-Rosenzweig. „Sohn meines *Verwandten*“: HALOT, Alter, Hamilton. Der letzte Vorschlag passt zur Geschichte, denn das Kind stammt von Lot selbst. Im Namen Ammon selbst vermutet HALOT „kleiner Onkel“, denn *am* war zuerst der Bruder des Vaters.
 
 **Für Profis**
 
 - **„Ben-Ammi“ oder „Amman“?**
-  - *Lesarten:* Im hebräischen Text heißt das Kind Ben-Ammi (בן עמי). In der Septuaginta heißt es „*Amman*, Sohn meines Volkes“.
+  - *Lesarten:* Im hebräischen Text heißt das Kind Ben-Ammi (בן עמי). In der Septuaginta heißt es „*Amman*, Sohn meines Volkes“ (Ἀμμάν, υἱὸς τοῦ γένους μου).
   - *Wie kam es dazu?* Das Volk heißt Ammon. Die Septuaginta gibt dem Kind gleich diesen Namen und macht aus „Ben-Ammi“ die Erklärung dazu.
   - *Urteil:* Umstritten ist nur, ob mit Absicht. D. I. Block meint, der Übersetzer habe den Namen missverstanden. J. W. Wevers vermutet, dass er Vers 38 nach dem Muster von Vers 37 baute: erst der Name, dann seine Deutung (beide bei Mathews). Auch Hamilton sieht in beiden Versen den Übersetzer am Werk, der vom hebräischen Text abweicht.
 

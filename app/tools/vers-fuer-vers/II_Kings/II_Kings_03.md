@@ -18,7 +18,7 @@ Er ist der letzte König aus dem Haus Omris. Olam ha-Tanach setzt seine Regierun
 
 **2–3 Er tut, was in den Augen des Ewigen böse ist, aber nicht so wie sein Vater und seine Mutter. Er entfernt den Baalsstein, den sein Vater gemacht hat. Nur an den Sünden Jerowams, des Sohnes Newats, der Israel zur Sünde verführt hat, hält er fest und lässt nicht davon ab.**
 Ein geteiltes Urteil, das ist selten.
-- *Was war das für ein Stein?* Eine *mazzewa*, hier *mazzewat ha-Baal* (מַצְּבַת הַבַּעַל), ein aufgerichteter Stein für einen Gott. Solche Steine stifteten Könige überall im Alten Orient (Cogan/Tadmor). Die Septuaginta spricht von mehreren.
+- *Was war das für ein Stein?* Eine *mazzewa*, hier *mazzewat ha-Baal* (מַצְּבַת הַבַּעַל), ein aufgerichteter Stein für einen Gott. Solche Steine stifteten Könige überall im Alten Orient (Cogan/Tadmor). Die Septuaginta spricht von mehreren (τὰς στήλας).
 - *War Jehoram also ein Reformer?*
   - Ja, ein vorsichtiger: So Daʿat Mikra. Als erster König des Nordens geht er gegen den Götzendienst vor. An die Aschera seiner Mutter wagte er sich nicht, denn Isewel lebte noch (so schon Radak, bei Alex Israel).
   - Aus Berechnung: Das hält Olam ha-Tanach für möglich. Er wollte die Propheten um Elischa für sich gewinnen.
@@ -43,7 +43,7 @@ Das stand schon in 1,1. Dort hieß es, Moab sei „von Israel“ abgefallen, hie
   - Moab war auch sein Feind: Moabiter hatten Jehuda angegriffen (2 Chr 20,1; Daʿat Mikra).
   - Er glaubte an die Einheit des Volkes: So Alex Israel. Siehe zu 1 Kön 22,45.
 - *Ein Satz wie aus einem Vertrag:* „Ich bin wie du“, *kamoni chamocha* (כָּמוֹנִי כָמוֹךָ). Ähnlich schrieb ein König von Ugarit seinem hethitischen Oberherrn: Deine Feinde sind meine Feinde (Cogan/Tadmor). Dieselben Worte stehen in 1 Kön 22,4.
-- *Welcher König von Jehuda war es?* In einer Gruppe griechischer Handschriften steht hier Achasja statt Jehoschafat. Olam ha-Tanach und Cogan/Tadmor bleiben beim hebräischen Text. Achasja war mit Achaws Haus verwandt und nicht besser als dieses (8,27). Für ihn hätte Elischa kaum so viel Achtung gezeigt (V. 14).
+- *Welcher König von Jehuda war es?* In einer Gruppe griechischer Handschriften steht hier Achasja (Ὀχοζίαν) statt Jehoschafat. Olam ha-Tanach und Cogan/Tadmor bleiben beim hebräischen Text. Achasja war mit Achaws Haus verwandt und nicht besser als dieses (8,27). Für ihn hätte Elischa kaum so viel Achtung gezeigt (V. 14).
 
 **8 Er fragt: „Welchen Weg sollen wir hinaufziehen?“ Er antwortet: „Den Weg durch die Wüste Edom.“**
 - *Wer entscheidet das?* Der Text sagt nur „er“. Nach Daʿat Mikra fragt Jehoram, und Jehoschafat antwortet. Das würde passen, denn der Weg führt durch Jehuda (McKenzie).
@@ -89,7 +89,7 @@ Zwei Könige, zwei Haltungen: Der eine jammert, der andere sucht einen Propheten
 **16–17 Er sagt: „So spricht der Ewige: Dieses Bachtal wird Mulde um Mulde füllen. Denn so spricht der Ewige: Ihr werdet keinen Wind sehen und keinen Regen sehen, und doch wird sich dieses Tal mit Wasser füllen. Ihr werdet trinken, ihr, eure Herden und eure Lasttiere.“**
 - *Sollen sie Gruben graben?* *Asso* (עָשֹׂה) heißt nur „machen“, ohne zu sagen, wer es tut.
   - Nein, Gott tut es: So Daʿat Mikra mit dem Targum und Cogan/Tadmor. *Gewim* (גֵּבִים) sind natürliche Vertiefungen im Fels, in denen Wasser lange stehen bleibt (Jer 14,3).
-  - Ja, ein Befehl: So die Septuaginta und Alter: „Macht Gruben!“ Dann müssten die Durstigen graben, bevor ein Tropfen zu sehen ist.
+  - Ja, ein Befehl: So die Septuaginta und Alter: „Macht (ποιήσατε) Gruben!“ Dann müssten die Durstigen graben, bevor ein Tropfen zu sehen ist.
 - *Wasser ohne Regen?* In der Wüste gibt es das. Weit weg im Gebirge fällt ein Wolkenbruch, und Stunden später rauscht unter blauem Himmel eine Flut durch das trockene Tal (Daʿat Mikra, Alex Israel, Olam ha-Tanach). Das Wunder bestand dann darin, dass es genau jetzt und genau hier geschah.
 
 **18 „Und das ist dem Ewigen noch zu wenig. Er gibt auch Moab in eure Hand.“**
@@ -119,12 +119,12 @@ Ein Land soll unbewohnbar werden.
 
 **24 Als sie zum Lager Israels kommen, springen die Israeliten auf und schlagen Moab, und sie fliehen vor ihnen. Sie dringen ein und schlagen Moab weiter.**
 - *Warum verlieren sie so schnell?* Sie kamen nicht in Schlachtordnung, sondern als Haufen von Plünderern, jeder für sich (Daʿat Mikra).
-- *Geschrieben und gelesen:* Im Text steht *wjbw* (ויבו), „und sie kamen“, gelesen wird *wa-jakku* (וַיַּכּוּ), „und sie schlugen“. Die Septuaginta übersetzt „sie drangen ein“. Dem folgen Cogan/Tadmor und Olam ha-Tanach.
+- *Geschrieben und gelesen:* Im Text steht *wjbw* (ויבו), „und sie kamen“, gelesen wird *wa-jakku* (וַיַּכּוּ), „und sie schlugen“. Die Septuaginta übersetzt „sie drangen ein“ (εἰσῆλθον εἰσπορευόμενοι). Dem folgen Cogan/Tadmor und Olam ha-Tanach.
 
 **25 Die Städte reißen sie ein, auf jedes gute Feld wirft jeder seinen Stein, bis es voll ist, jede Wasserquelle verstopfen sie, und jeden guten Baum fällen sie. Am Ende bleiben nur in Kir-Chareset die Steine stehen. Die Schleuderer umringen es und beschießen es.**
 Punkt für Punkt geschieht, was Elischa gesagt hatte.
 - *Wo liegt Kir-Chareset?* *Kir Charaset* (קִיר חֲרָשֶׂת) heißt auch Kir-Moab (Jes 15,1). Meist denkt man an el-Kerak, eine Stadt auf einem steilen Berg im Süden Moabs (Daʿat Mikra, Cogan/Tadmor, Olam ha-Tanach). McKenzie hält das für nicht gesichert und sucht den Ort weiter nördlich. *Kir* (קִיר), „Wand“, bezeichnete eine ummauerte Stadt (Daʿat Mikra).
-  - Kein Ortsname? Josephus und das Targum lesen es so: Man riss die Städte nieder, bis kein Stein mehr stand (bei Daʿat Mikra). Auch die Septuaginta nennt hier keinen Ort, sondern spricht von den Steinen einer eingerissenen Mauer.
+  - Kein Ortsname? Josephus und das Targum lesen es so: Man riss die Städte nieder, bis kein Stein mehr stand (bei Daʿat Mikra). Auch die Septuaginta nennt hier keinen Ort, sondern spricht von den Steinen einer eingerissenen Mauer (τοὺς λίθους τοῦ τοίχου καθῃρημένους).
 - *Wer waren die Schleuderer?* *Ha-kallaim* (הַקַּלָּעִים) schossen mit Steinschleudern auf die Männer auf der Mauer. Radak denkt an große Wurfmaschinen.
 
 **26 Als der König von Moab sieht, dass ihm der Kampf zu schwer wird, nimmt er siebenhundert Mann mit gezogenem Schwert, um zum König von Edom durchzubrechen. Aber es gelingt ihnen nicht.**

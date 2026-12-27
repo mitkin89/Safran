@@ -193,11 +193,11 @@ Schlagworte: Leitwort
 **Für Profis**
 
 - **„Ein hebräischer *Mann*“ oder „ein hebräischer *Knecht*“?**
-  - *Lesarten:* „Mann“ (איש) haben der hebräische Text, der Samaritaner und eine Rolle aus Qumran (4QGen-Exᵃ). „Knecht“ sagen die Septuaginta und die Peschitta.
+  - *Lesarten:* „Mann“ (איש) haben der hebräische Text, der Samaritaner und eine Rolle aus Qumran (4QGen-Exᵃ). „Knecht“ (παῖδα) sagen die Septuaginta und die Peschitta.
   - *Wie kam es dazu?* Wahrscheinlich eine Angleichung an Vers 17. Dort spricht die Frau vor ihrem Mann vom „hebräischen Sklaven“.
   - *Urteil:* Die Lesart „Knecht“ bespricht keiner der Kommentare. Hamilton baut aber auf den hebräischen Text: Der Wechsel von „Mann“ zu „Sklave“ zeigt, wie die Frau ihre Worte wählt. Darum weist er auch Speisers Vorschlag ab, ohne Zeugen „mein Mann“ zu lesen. Auch Alter hält den Wechsel für Absicht.
 - **„Um bei mir zu liegen“ oder „und sagte: Lieg bei mir“?**
-  - *Lesarten:* „Er kam zu mir, um bei mir zu liegen“ (לשכב עמי) steht im hebräischen Text und in 4QGen-Exᵃ. In der Septuaginta legt die Frau Josef Worte in den Mund: Er kam „und sagte: Lieg bei mir“.
+  - *Lesarten:* „Er kam zu mir, um bei mir zu liegen“ (לשכב עמי) steht im hebräischen Text und in 4QGen-Exᵃ. In der Septuaginta legt die Frau Josef Worte in den Mund: Er kam „und sagte: Lieg bei mir“ (κοιμήθητι μετ’ ἐμοῦ).
   - *Wie kam es dazu?* Entweder fiel im Hebräischen „sagend“ (לאמר) aus, weil es kurz davor schon einmal steht. So erklärt es H. M. Orlinsky. Oder jemand las das Lamed vor „liegen“ als Abkürzung für dieses Wort.
   - *Urteil:* Hamilton hält die erste Erklärung für wahrscheinlicher, übersetzt aber den hebräischen Text. **In der Septuaginta schiebt die Frau Josef genau die Worte zu, die sie selbst zweimal gesagt hat.**
 
@@ -248,7 +248,7 @@ Schlagworte: Wortwahl · Textvarianten
 **Für Profis**
 
 - **Fehlt ein Satz in ihrer Anklage?**
-  - *Lesarten:* Im hebräischen Text und in 4QGen-Exᵃ endet der Vers mit „um seinen Mutwillen mit mir zu treiben“ (לצחק בי). In der Septuaginta geht er weiter: „und er sagte zu mir: Ich will bei dir liegen“.
+  - *Lesarten:* Im hebräischen Text und in 4QGen-Exᵃ endet der Vers mit „um seinen Mutwillen mit mir zu treiben“ (לצחק בי). In der Septuaginta geht er weiter: „und er sagte zu mir: Ich will bei dir liegen“ (κοιμηθήσομαι μετὰ σοῦ).
   - *Wie kam es dazu?* Entweder wurde der Satz nach Vers 14 ergänzt, oder er fiel im Hebräischen aus Versehen aus.
   - *Urteil:* Orlinsky (bei Hamilton) hält ihn für echt und möchte ihn wieder einsetzen. Hamilton übersetzt ohne ihn. Sarna findet das Schweigen bedeutsam: Vor ihrem Mann sagt die Frau nicht offen, dass Josef mit ihr schlafen wollte. Vielleicht rettete ihm das das Leben.
 
@@ -285,7 +285,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Der Ort, *wo*“** (mekom ascher, מְקוֹם אֲשֶׁר): „Ort“ steht in der verbundenen Form, obwohl ein ganzer Satz folgt (Gesenius § 130c, Joüon S. 443, Waltke S. 156).
-- **Übersetzungen:** „Gefängnis“: Hirsch, Wenham, Alter. „Zwinger“: Buber-Rosenzweig. „Das *runde* Haus“: Hamilton. Er übersetzt den Namen wörtlich und denkt an eine Festung, die auch als Gefängnis diente. In diese Richtung weist schon das Wort der Septuaginta.
+- **Übersetzungen:** „Gefängnis“: Hirsch, Wenham, Alter. „Zwinger“: Buber-Rosenzweig. „Das *runde* Haus“: Hamilton. Er übersetzt den Namen wörtlich und denkt an eine Festung, die auch als Gefängnis diente. In diese Richtung weist schon das Wort der Septuaginta (ὀχύρωμα).
 - **Geschrieben und gelesen:** Geschrieben steht *asure*, „die Gefesselten“. Gelesen wird *asire* (אֲסִירֵי), „die Gefangenen“. Beides kommt von „binden“ (אסר). Danach folgt noch *asurim* (אֲסוּרִים).
 - **„Und er war dort im Gefängnis“** (wajehi scham, וַיְהִי־שָׁם): Luzzatto, Alter und Sarna ziehen den Satz zu Vers 21: *Während* Josef dort war, stand der EWIGE ihm bei.
 
@@ -333,7 +333,7 @@ Schlagworte: Wiederholung
 **Für Fortgeschrittene**
 
 - **„Weil der EWIGE mit ihm war“** (ba-ascher, בַּאֲשֶׁר): Dasselbe seltene „weil“ wie in Vers 9 (Waltke S. 641, Joüon S. 601).
-- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts, denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
+- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts (οὐθέν), denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
 - **Der Rahmen schließt sich:** „Der EWIGE mit ihm“ und „lässt gelingen“ (mazliach, מַצְלִיחַ) stehen in Vers 3 und hier. Der Gottesname kommt achtmal im Kapitel vor: fünfmal bis Vers 5, dann erst wieder ab Vers 21. In der Szene mit der Frau fehlt er.
 
 Schlagworte: Leitwort · Rahmen

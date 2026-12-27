@@ -46,7 +46,7 @@ Damit stirbt auch Jonatan, Davids Freund. Unser Kapitel verliert kein Wort der K
   - Er war verwundet: Das hält Bazak für wahrscheinlicher, und Daʿat Mikra nennt es als zweite Erklärung. Im selben Sinn sagt der getroffene König Achaw *hocholeti* (הָחֳלֵיתִי), „ich bin verwundet“ (1 Kön 22,34), und später Joschijahu (2 Chr 35,23). Schaul weiß dann, dass er nicht mehr entkommt.
   - Beides: Das erwägt Daʿat Mikra. Er wurde schwer getroffen, und darüber erschrak er.
 - *Welchem König geht es ähnlich?* Dem eben genannten Achaw, sagt Bazak. Auch er wird in seiner letzten Schlacht von einem Bogenschützen getroffen, und auch sein Leben kennt große Erfolge und tiefe Abstürze.
-- *Was sagt die Septuaginta?* Sie ist eindeutig: Er wurde am Unterleib verwundet. In der Handschrift 4Q51 aus Qumran ist gerade diese Stelle verloren.
+- *Was sagt die Septuaginta?* Sie ist eindeutig: Er wurde am Unterleib (εἰς τὰ ὑποχόνδρια) verwundet. In der Handschrift 4Q51 aus Qumran ist gerade diese Stelle verloren.
 - *Klingt das Lied am Schilfmeer mit?* Dort heißt es: „Zittern ergriff die Bewohner von Philistäa“, *chil* (חִיל, Ex 15,14). Jetzt zittert der König Israels vor den Philistern. Daʿat Mikra hält das für eine bewusste Umkehrung.
 - *Warum heißt es doppelt „die Schützen, Männer mit dem Bogen“?* *Ha-morim anaschim ba-kaschet* (הַמּוֹרִים אֲנָשִׁים בַּקָּשֶׁת) klingt umständlich.
   - Die zweiten Worte erklären die ersten: So Daʿat Mikra.
@@ -107,7 +107,7 @@ Nach einer Schlacht nahmen die Sieger den Toten Kleidung, Gürtel und Waffen ab 
 **9 Sie schlagen ihm den Kopf ab und nehmen ihm die Rüstung. Dann schicken sie Boten durch das ganze Land der Philister, um den Sieg in den Häusern ihrer Götzen und dem Volk zu verkünden.**
 - *Warum tun sie das mit einem Toten?* Der Kopf des Gegners war das Zeichen des Sieges. So hatte es auch David mit Goliat gemacht, *wa-jichrot* (וַיִּכְרָת, 17,51). Hier steht dasselbe Verb, *wa-jichretu* (וַיִּכְרְתוּ). David trat mit dem Kopf eines Philisters auf den Plan, und nun nehmen Philister den Kopf seines Vorgängers (Alter, ähnlich Olam ha-Tanach).
 - *Steht das überall so?*
-  - Die Septuaginta sagt nichts vom Kopf: „Sie drehten ihn um und zogen ihm die Rüstung aus.“ Danach schickten sie die Rüstung im Land herum.
+  - Die Septuaginta sagt nichts vom Kopf: „Sie drehten ihn um (ἀποστρέφουσιν αὐτόν) und zogen ihm die Rüstung aus (τὰ σκεύη αὐτοῦ).“ Danach schickten sie die Rüstung im Land herum.
   - 1 Chr 10,9 drückt es milder aus: Sie „nahmen seinen Kopf“, *wa-jisu et roscho* (וַיִּשְׂאוּ אֶת־רֹאשׁוֹ). Bazak vermutet, der Verfasser habe aus Achtung vor dem König nicht vom Abschlagen gesprochen.
 - *Wer erfährt die Nachricht zuerst?* „Das Haus ihrer Götzen“, *bet azabbehem* (בֵּית עֲצַבֵּיהֶם).
   - Das Volk, das sich an Festtagen in den Tempeln versammelte: So Daʿat Mikra.
@@ -156,7 +156,7 @@ Es war lebensgefährlich, denn sie mussten in eine Stadt gehen, die unter der Ma
 **13 Sie nehmen ihre Gebeine und begraben sie unter der Tamariske in Jawesch. Dann fasten sie sieben Tage.**
 Das Buch endet nicht mit den Feiern der Philister, sondern mit einem Grab und mit Menschen, die trauern.
 - *Warum unter einem Baum?* Der Baum war offenbar bekannt, denn es heißt „*die* Tamariske“, *ha-eschel* (הָאֶשֶׁל). Auch Riwkas Amme Dewora wurde unter einem Baum begraben (Gen 35,8). Und Schaul selbst hatte unter einer Tamariske, *ha-eschel* (הָאֶשֶׁל), Rat gehalten, den Speer in der Hand (22,6; Daʿat Mikra).
-  - War es eine Tamariske? In 1 Chr 10,12 steht *ha-ela* (הָאֵלָה), „die Terebinthe“. Radak meint, *eschel* sei ein allgemeines Wort für Bäume, und die Chronik nenne die genaue Art. Die Septuaginta sagt „Ackerland“, die Peschitta „Mandelbaum“. Schon die alten Übersetzer waren also unsicher.
+  - War es eine Tamariske? In 1 Chr 10,12 steht *ha-ela* (הָאֵלָה), „die Terebinthe“. Radak meint, *eschel* sei ein allgemeines Wort für Bäume, und die Chronik nenne die genaue Art. Die Septuaginta sagt „Ackerland“ (τὴν ἄρουραν), die Peschitta „Mandelbaum“. Schon die alten Übersetzer waren also unsicher.
 - *Warum fasten sie so lange?* Kein anderes Trauerfasten in der Bibel dauert sieben Tage. David und seine Männer fasten für Schaul bis zum Abend (2 Sam 1,12).
   - Aus Schmerz und Zweifel: So Daʿat Mikra. Sie hatten die Toten heimlich holen und verbrennen müssen und wussten nicht, ob das recht war. Vor allem zeigt es, wie furchtbar man die Niederlage empfand.
   - Wegen der sieben Tage von damals: So Radak (bei Bazak und Daʿat Mikra), ähnlich J. P. Fokkelman (bei Alter). Nachasch hatte der Stadt sieben Tage Frist gegeben, *schiwat jamim* (שִׁבְעַת יָמִים, 11,3), und in dieser Zeit kam Schaul zu Hilfe. Für jeden Tag der Angst geben sie ihm einen Tag der Trauer zurück.

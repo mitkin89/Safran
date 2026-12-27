@@ -79,7 +79,7 @@ Gott nennt zwei Vorwürfe: Sie haben ihn geschmäht, als wollte er sie umbringen
 - *Klage oder Prüfung?* Alter lässt offen, ob hier ein sehr menschlich gezeichneter Gott die Geduld verliert oder ob er Mosche auf die Probe stellt.
 
 **12 „Ich will es mit der Pest schlagen und vertreiben, dich aber zu einem Volk machen, größer und mächtiger als dieses.“**
-Dasselbe Angebot machte Gott beim Goldenen Kalb (Ex 32,10), nun ist es noch gesteigert: ein Volk, größer als dieses. In den anderen Worten ist die Drohung schärfer. Damals sagte Gott „Lass mich!“ und hielt damit eine Tür offen; hier fehlt das (Daʿat Mikra). Milgrom hört die Tür trotzdem. Er übersetzt „Lass mich es schlagen“ (אַכֶּנּוּ) und sieht eine verdeckte Aufforderung zur Fürbitte. Endgültig werde ein Urteil erst durch den Schwur in V. 21. Die Septuaginta und der Samaritanus ergänzen „dich *und das Haus deines Vaters*“ und nehmen damit auch Aharon aus.
+Dasselbe Angebot machte Gott beim Goldenen Kalb (Ex 32,10), nun ist es noch gesteigert: ein Volk, größer als dieses. In den anderen Worten ist die Drohung schärfer. Damals sagte Gott „Lass mich!“ und hielt damit eine Tür offen; hier fehlt das (Daʿat Mikra). Milgrom hört die Tür trotzdem. Er übersetzt „Lass mich es schlagen“ (אַכֶּנּוּ) und sieht eine verdeckte Aufforderung zur Fürbitte. Endgültig werde ein Urteil erst durch den Schwur in V. 21. Die Septuaginta und der Samaritanus ergänzen „dich *und das Haus deines Vaters*“ (καὶ τὸν οἶκον τοῦ πατρός σου) und nehmen damit auch Aharon aus.
 - *Was heißt „vertreiben“ (orischennu, אוֹרִשֶׁנּוּ)?*
   - Zerstreuen: So Daʿat Mikra. Ein Teil stirbt an der Pest, der Rest wird in alle Winde verstreut.
   - Enterben: So Milgrom. Das Wort kehrt „erben“ (יָרַשׁ) in sein Gegenteil. Israel wäre nicht länger Gottes Eigentum.
@@ -115,7 +115,7 @@ Mosche hält Gott dessen eigene Worte vor, die er nach dem Goldenen Kalb hörte 
   - „Sünde“ (חַטָּאָה): Das Wort bezeichnet eher das Versehen, wie auch die Mehrheit der Weisen lehrt (Joma 36b). Diese aber haben mit Absicht gehandelt.
   - „Barmherzig und gnädig“ (רַחוּם וְחַנּוּן): Hier ist Ramban unsicher. Vielleicht wusste Mosche, dass eine volle Verzeihung nicht zu erreichen war, und bat nur um Aufschub.
   - „Kindeskinder“ (בְּנֵי בָנִים): Für den Sinn macht das keinen Unterschied (Milgrom).
-  - *Zum Text:* Samaritanus, Septuaginta und aramäische Übersetzungen ergänzen „Treue“ (אֱמֶת) und „Sünde“ (חַטָּאָה, Milgrom). Der überlieferte hebräische Text ist kürzer und lässt sich, wie man sieht, gut begründen.
+  - *Zum Text:* Samaritanus, Septuaginta und aramäische Übersetzungen ergänzen „Treue“ (ἀληθινός, אֱמֶת) und „Sünde“ (ἁμαρτίας, חַטָּאָה, Milgrom). Der überlieferte hebräische Text ist kürzer und lässt sich, wie man sieht, gut begründen.
   - Mosche steht damit nicht allein. Auch Joel (Joel 2,13), Jona (Jona 4,2), Nechemja (Neh 9,17) und die Psalmen (Ps 86,15) führen die Reihe nur in Auswahl an, und zwar allein die milden Worte. Daran konnte das spätere Gebet anknüpfen (Milgrom).
 - *Warum nennt er gerade die Strafe an den Kindern?* Als Bitte klingt sie seltsam.
   - Weil Aufschub Gnade ist: So Ramban, ähnlich Daʿat Mikra. Kann die Schuld nicht gelöscht werden, so möge Gott sie wenigstens strecken, statt alle auf einmal zu schlagen. Ramban sieht darin auch den Ursprung des „Weinens für Generationen“ (V. 1): Ein Teil der Schuld wird erst an den Nachkommen geahndet. Milgrom belegt den Gedanken an David und Achaw: Weil sie sich beugten, traf das Unheil erst den Sohn (2 Sam 12,13–14; 1 Kön 21,29).
@@ -155,7 +155,7 @@ Wer Gottes Herrlichkeit gesehen hat und trotzdem nicht vertraut, wird das Land n
 - *Wirklich zehnmal?*
   - Eine runde Zahl für „oft“: So Raschbam (vgl. Gen 31,7; Lev 26,26; Ijob 19,3) und Ibn Esra. Mit Zehn ist die Reihe der Einer voll.
   - Genau zehn: So die Mischna (Avot 5,4) und der Talmud (Arachin 15a), der sie aufzählt: zweimal am Meer, zweimal beim Wasser, zweimal beim Manna, zweimal bei den Wachteln, dazu das Goldene Kalb und die Wüste Paran, also unser Kapitel. Daʿat Mikra bemerkt, dass in dieser Liste manches fehlt, etwa Tavera (11,1–3), und mahnt zur Gerechtigkeit: Zehn Klagen eines so großen Volkes in vierzig Jahren verdunkeln nicht, was Jirmejahu als bräutliche Liebe rühmt (Jer 2,2).
-  - „Zum zehnten Mal“: So übersetzt schon die Septuaginta (Milgrom).
+  - „Zum zehnten Mal“ (τοῦτο δέκατον): So übersetzt schon die Septuaginta (Milgrom).
 - *Wer sind „alle, die mich verachten“ (וְכָל־מְנַאֲצַי, V. 23)?*
   - Dieselben: Milgrom sieht darin einen Rahmen, der auf „verachten“ (נִאֵץ) in V. 11 zurückgreift.
   - Auch Jüngere: Der Netziv denkt an die, die Gottes Führung selbst verschmähten; sie trifft das Urteil auch unter zwanzig Jahren. Sforno denkt an die Jüngeren, die sich noch vergehen werden, bei Korach und in Peor. Ibn Esra versteht „von ihren Söhnen“; Ramban findet das sinnlos. Er selbst erwägt einen Hinweis auf die fernen Generationen, die aus dem Land verbannt werden.
@@ -260,7 +260,7 @@ Ohne ihren Führer und ohne das Zeichen der Gegenwart Gottes gehen sie in den Ka
   - Sie achteten ihr Leben gering: So erklären manche nach dem Arabischen (bei Olam ha-Tanach). Sie dachten nicht an die Gefahr und waren bereit zu sterben.
 
 **45 Die Amalekiter und die Kanaaniter, die auf jenem Berg wohnen, kommen herab, schlagen sie und zersprengen sie bis Horma.**
-Die Israeliten hatten die Höhe wohl noch nicht erreicht, denn die Feinde kommen ihnen von oben entgegen (Daʿat Mikra). Nach Dtn 1,44 jagten sie Israel „wie Bienen“. Dort heißen die Gegner Amoriter. Beide Namen können für alle Bewohner Kanaans stehen (Milgrom), und jeder Amoriter ist auch ein Kanaaniter (Ibn Esra). Septuaginta und Samaritanus schließen mit dem Satz: Sie kehrten ins Lager zurück (Milgrom). Mit dieser Niederlage beginnt das Umherziehen in der Wüste (Daʿat Mikra).
+Die Israeliten hatten die Höhe wohl noch nicht erreicht, denn die Feinde kommen ihnen von oben entgegen (Daʿat Mikra). Nach Dtn 1,44 jagten sie Israel „wie Bienen“. Dort heißen die Gegner Amoriter. Beide Namen können für alle Bewohner Kanaans stehen (Milgrom), und jeder Amoriter ist auch ein Kanaaniter (Ibn Esra). Septuaginta und Samaritanus schließen mit dem Satz: Sie kehrten ins Lager zurück (ἀπεστράφησαν εἰς τὴν παρεμβολήν) (Milgrom). Mit dieser Niederlage beginnt das Umherziehen in der Wüste (Daʿat Mikra).
 - *Warum nennt Dtn 1,44 auch Seïr?* Der Netziv unterscheidet zwei Schläge. Kanaaniter und Amalekiter verwundeten und jagten sie nur. Auf der Flucht fielen sie den Leuten von Seïr in die Hände, und dort kamen sie um. So wurde auch die Hoffnung vereitelt, wenigstens im Land begraben zu werden.
 - *Ist Horma (חָרְמָה) ein Ort?*
   - Ja: So Ibn Esra; Luzzatto und Daʿat Mikra halten es für möglich. Der Artikel, „bis zum Horma“ (עַד־הַחָרְמָה), ist bei einem Ortsnamen allerdings ungewöhnlich (Milgrom).

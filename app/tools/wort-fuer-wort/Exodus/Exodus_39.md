@@ -201,7 +201,7 @@ Schlagworte: Wajjiqtol · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Partizip steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Daʿat Mikra nennt zwei Wege: Das Leinen ist gemeint und ausgelassen, oder auch die farbige Wolle war gezwirnt. Der samaritanische Text, die Septuaginta und die Peschitta setzen „und feines Leinen“ ein. **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
+- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Partizip steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Daʿat Mikra nennt zwei Wege: Das Leinen ist gemeint und ausgelassen, oder auch die farbige Wolle war gezwirnt. Der samaritanische Text, die Septuaginta und die Peschitta setzen „und feines Leinen“ (καὶ βύσσου κεκλωσμένης) ein. **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
 - **Übersetzungen:** Die *Wolle* ist gezwirnt: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig.
 
 Schlagworte: Textvarianten

@@ -249,7 +249,7 @@ Schlagworte: Schreibung · Ägypten
 
 **Für Fortgeschrittene**
 
-- **„Schick, bring in Sicherheit!“:** Zwei Befehle ohne „und“. Raschi zur Stelle versteht mit Targum Onkelos „sammle ein“. Die Septuaginta leitete die Form von einem anderen Verb ab: „beeile dich“.
+- **„Schick, bring in Sicherheit!“:** Zwei Befehle ohne „und“. Raschi zur Stelle versteht mit Targum Onkelos „sammle ein“. Die Septuaginta leitete die Form von einem anderen Verb ab: „beeile dich“ (κατάσπευσον).
 - **Ein langer Anlauf** (kol ha-adam, כָּל־הָאָדָם): „Alle Menschen und Tiere, die …“ steht frei am Anfang. Dann erst folgt der Satz und nimmt sie mit „auf *sie*“ wieder auf (alehem, עֲלֵהֶם). Am Ende steht ein einziges Wort: „und sie sterben“ (wa-metu, וָמֵתוּ).
 
 Schlagworte: Seltenes Wort · Satzbau
@@ -303,7 +303,7 @@ Schlagworte: Präposition
 
 - **„Der EWIGE aber gab“** (wa-JHWH natan, וַיהוָה נָתַן): Subjekt vor dem Verb. Das stellt zwei Handelnde nebeneinander: Mosche streckt den Stab aus, *Gott* gibt den Donner (Joüon S. 363). Mosches Geste ist kein Zauber.
 - **Eine ungewöhnliche Form** (wattihalach, וַתִּהֲלַךְ): Man erwartet *wattelech*, „sie ging“. Joüon vermutet, dass hier zwei Lesungen in einem Wort verbunden sind (S. 180). Dieselbe Form steht nur noch in Psalm 73,9.
-- **Hand oder Stab?** Befohlen war in Vers 22 die Hand, ausgestreckt wird der Stab. Die Septuaginta gleicht an und schreibt „Hand“. Gemeint ist wohl die Hand mit dem Stab.
+- **Hand oder Stab?** Befohlen war in Vers 22 die Hand, ausgestreckt wird der Stab. Die Septuaginta gleicht an und schreibt „Hand“ (τὴν χεῖρα). Gemeint ist wohl die Hand mit dem Stab.
 
 Schlagworte: Seltene Formen · Wortstellung
 

@@ -89,7 +89,7 @@ Schlagworte: Status constructus · Seltene Wörter
 **Für Profis**
 
 - **„Dünn“ oder „dünn und versengt“?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner heißen die Ähren hier nur „die dünnen“. Eine Rolle aus Qumran (4QGenᶜ) hat dahinter „und die versengten“ (והשדפות). In einer zweiten Rolle (4QGenᵉ) ist der Rest desselben Wortes erhalten. Auch die Septuaginta sagt: „und vom Wind versengt“.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner heißen die Ähren hier nur „die dünnen“. Eine Rolle aus Qumran (4QGenᶜ) hat dahinter „und die versengten“ (והשדפות). In einer zweiten Rolle (4QGenᵉ) ist der Rest desselben Wortes erhalten. Auch die Septuaginta sagt: „und vom Wind versengt“ (καὶ ἀνεμόφθοροι).
   - *Wie kam es dazu?* Der Zusatz gleicht den Vers an Vers 6 an. Dort werden die Ähren zum ersten Mal beschrieben.
   - *Urteil:* Offen. Keiner der Kommentare geht darauf ein. **Bemerkenswert ist das Alter: Was in der Septuaginta wie eine freie Zutat aussieht, stand schon in hebräischen Rollen.**
 
@@ -111,7 +111,7 @@ Schlagworte: Textvarianten
 **Für Profis**
 
 - **Ein Traum oder mehrere?**
-  - *Lesarten:* Der hebräische Text hat „seinen *Traum*“ (חלמו) und danach „sie“ (אותם). Genauso steht es in 4QGenᶜ. Der Samaritaner und die Peschitta sagen „seine *Träume*“. Die Septuaginta gleicht am anderen Ende aus: Niemand deutete „*ihn*“.
+  - *Lesarten:* Der hebräische Text hat „seinen *Traum*“ (חלמו) und danach „sie“ (אותם). Genauso steht es in 4QGenᶜ. Der Samaritaner und die Peschitta sagen „seine *Träume*“. Die Septuaginta gleicht am anderen Ende aus: Niemand deutete „*ihn*“ (αὐτό).
   - *Wie kam es dazu?* Einzahl und Mehrzahl passen nicht zusammen. Die einen änderten das erste Wort, die anderen das zweite.
   - *Urteil:* Wenham und Hamilton bleiben beim hebräischen Text. Hamilton folgt M. Sternberg: Der Widerspruch ist Absicht. Für Pharao ist es ein Traum, für seine Deuter sind es zwei. Sie können also weder deuten noch zählen.
 
@@ -220,7 +220,7 @@ Schlagworte: Wortstellung · Übersetzungsfrage
 **Für Profis**
 
 - **„Nicht ich! Gott wird antworten“ oder „Ohne Gott wird nicht geantwortet“?**
-  - *Lesarten:* Der hebräische Text sagt: „Nicht ich! Gott wird antworten“ (בלעדי אלהים יענה). Der Samaritaner hat ein „nicht“ mehr (בלעדי אלהים לא יענה): „Ohne Gott wird Pharaos Wohl *nicht* beantwortet.“ Ebenso die Septuaginta, ähnlich die Peschitta. In 4QGenʲ ist hinter „Gott“ noch das Alef dieses „nicht“ zu sehen. Der griechische Übersetzer Symmachus bleibt beim hebräischen Text: „Nicht ich, sondern Gott“.
+  - *Lesarten:* Der hebräische Text sagt: „Nicht ich! Gott wird antworten“ (בלעדי אלהים יענה). Der Samaritaner hat ein „nicht“ mehr (בלעדי אלהים לא יענה): „Ohne Gott wird Pharaos Wohl *nicht* beantwortet.“ Ebenso die Septuaginta (οὐκ ἀποκριθήσεται), ähnlich die Peschitta. In 4QGenʲ ist hinter „Gott“ noch das Alef dieses „nicht“ zu sehen. Der griechische Übersetzer Symmachus bleibt beim hebräischen Text: „Nicht ich, sondern Gott“ (οὐκ ἐγώ, ἀλλ’ ὁ θεός).
   - *Wie kam es dazu?* Dieselben Buchstaben lassen sich als „ohne mich“ (*bil'adaj*) und als „ohne“ (*bil'ade*) lesen. Wer „ohne Gott“ las, brauchte ein „nicht“. M. H. Lichtenstein vermutet, dass ein kleines Wort ausfiel, nämlich „wer“ (מי). Es ähnelt dem Ende von „Gott“ (אלהים). Einen Zeugen dafür gibt es nicht.
   - *Urteil:* Wenham folgt Lichtenstein. Er weist auf 40,8 und 50,19 hin: Auch dort lenkt Josef mit einer Frage von sich auf Gott. Hamilton, Alter und Mathews bleiben beim hebräischen Text. **In allen Fassungen gibt Josef die Ehre an Gott weiter.**
 
@@ -357,7 +357,7 @@ Schlagworte: Artikel · Zahlen
 **Für Profis**
 
 - **Leere oder dünne Ähren?**
-  - *Lesarten:* „Die leeren“ (הרקות) hat der hebräische Text. „Die dünnen“ (הדקות) haben der Samaritaner, die Septuaginta und die Peschitta. Bei den *Kühen* wechseln dieselben Buchstaben: In den Versen 3 und 4 hat der hebräische Text „dünn“ mit Dalet, der Samaritaner und 4QGenᵉ haben es mit Resch. In den Versen 19, 20 und 27 steht es auch im hebräischen Text mit Resch.
+  - *Lesarten:* „Die leeren“ (הרקות) hat der hebräische Text. „Die dünnen“ (οἱ λεπτοί, הדקות) haben der Samaritaner, die Septuaginta und die Peschitta. Bei den *Kühen* wechseln dieselben Buchstaben: In den Versen 3 und 4 hat der hebräische Text „dünn“ mit Dalet, der Samaritaner und 4QGenᵉ haben es mit Resch. In den Versen 19, 20 und 27 steht es auch im hebräischen Text mit Resch.
   - *Wie kam es dazu?* Dalet (ד) und Resch (ר) unterscheiden sich nur durch eine kleine Ecke. Beide Wörter für „dünn“ klingen und bedeuten fast dasselbe.
   - *Urteil:* Alter liest bei Kühen und Ähren überall das Wort mit Dalet. C. Westermann (bei Hamilton) will bei den Kühen umgekehrt überall Resch lesen. Wenham lässt beides stehen und übersetzt die Ähren hier mit „leer“.
 
@@ -524,7 +524,7 @@ Schlagworte: Fragesatz · Wortstellung
 **Für Fortgeschrittene**
 
 - **Ein schwieriges Verb** (jischak, יִשַּׁק): Von נשׁק, „küssen“: „Auf deinen Mund wird mein ganzes Volk küssen“. HALOT führt die Stelle an zwei Orten an und setzt am zweiten ein Fragezeichen. Entweder ist es „küssen“ im Sinn von „gehorchen“. Oder es ist ein zweites Verb, das „sich einordnen, sich fügen“ heißt. Raschi zur Stelle versteht „versorgt werden“. Den Kuss hält Alter für sehr unwahrscheinlich, und nach Sarna kennt ihn keine alte Übersetzung. Alter denkt an ein Wort für Wirtschaftsverwaltung. **Davon hängt ab, ob das Volk Josef gehorchen oder von ihm ernährt werden soll.**
-- **Übersetzungen:** „Versorgt werden“: Targum Onkelos. *Gehorchen*: Septuaginta, Hamilton. *Gelenkt* werden: Alter, die NJPS. Sich tief *verneigen*: Wenham. Er erwägt, dass „küssen“ kurz für „die Erde küssen“ steht. „Sich *rüsten*“: Hirsch, Buber-Rosenzweig. Sie hören wohl das Nomen *neschek*, „Waffen, Rüstung“.
+- **Übersetzungen:** „Versorgt werden“: Targum Onkelos. *Gehorchen* (ὑπακούσεται): Septuaginta, Hamilton. *Gelenkt* werden: Alter, die NJPS. Sich tief *verneigen*: Wenham. Er erwägt, dass „küssen“ kurz für „die Erde küssen“ steht. „Sich *rüsten*“: Hirsch, Buber-Rosenzweig. Sie hören wohl das Nomen *neschek*, „Waffen, Rüstung“.
 - **„Nur *um den Thron*“** (ha-kisse, הַכִּסֵּא): Ohne Präposition. Das Wort gibt an, worin Pharao größer bleibt (Joüon S. 428).
 
 Schlagworte: Übersetzungsfrage
@@ -586,7 +586,7 @@ Schlagworte: Seltene Wörter · Infinitiv
 **Für Anfänger**
 
 - **„Zafenat Paneach“** (צָפְנַת פַּעְנֵחַ): Josefs ägyptischer Name. Der Text übersetzt ihn nicht.
-- **„On“** (אֹן): Eine Stadt in Unterägypten. Die Septuaginta nennt sie Heliopolis, „Sonnenstadt“.
+- **„On“** (אֹן): Eine Stadt in Unterägypten. Die Septuaginta nennt sie Heliopolis (Ἡλίου πόλις), „Sonnenstadt“.
 
 **Für Fortgeschrittene**
 
@@ -640,7 +640,7 @@ Schlagworte: Namen · Textvarianten
 **Für Profis**
 
 - **Fehlt das Wort „Überfluss“?**
-  - *Lesarten:* Der hebräische Text spricht nur von den „sieben Jahren, die im Land Mizrajim waren“. Der Samaritaner und die Septuaginta haben: „in denen der *Überfluss* (השבע) im Land war“. Die Peschitta sagt „sieben Jahre des Überflusses“.
+  - *Lesarten:* Der hebräische Text spricht nur von den „sieben Jahren, die im Land Mizrajim waren“. Der Samaritaner und die Septuaginta haben: „in denen der *Überfluss* (ἡ εὐθηνία, השבע) im Land war“. Die Peschitta sagt „sieben Jahre des Überflusses“.
   - *Wie kam es dazu?* „Sieben“ und „Überfluss“ bestehen aus denselben drei Buchstaben (שבע). Stehen sie kurz hintereinander, geht leicht eines verloren.
   - *Urteil:* Hamilton nimmt genau das an: Das Wort ist ausgefallen. Er verweist auf Vers 53, wo beide nebeneinander stehen. In seiner Übersetzung ergänzt er es nicht, ebenso wenig Wenham und Alter.
 
@@ -742,7 +742,7 @@ Schlagworte: Gegenüberstellung
 **Für Profis**
 
 - **Was öffnete Josef?**
-  - *Lesarten:* Im hebräischen Text steht nur „alles, was in ihnen“ (את כל אשר בהם). Der Samaritaner hat ein Wort mehr: „alles, worin *Getreide* war“ (בר), ebenso Targum Onkelos. Die Septuaginta und die Peschitta sagen „die Speicher“.
+  - *Lesarten:* Im hebräischen Text steht nur „alles, was in ihnen“ (את כל אשר בהם). Der Samaritaner hat ein Wort mehr: „alles, worin *Getreide* war“ (בר), ebenso Targum Onkelos. Die Septuaginta und die Peschitta sagen „die Speicher“ (τοὺς σιτοβολῶνας).
   - *Wie kam es dazu?* Das nächste Wort, „und er verkaufte“ (וישבר), endet auf dieselben Buchstaben wie „Getreide“ (בר). So konnte das kurze Wort leicht verloren gehen. Oder die alten Fassungen halfen einem dunklen Satz nach.
   - *Urteil:* Hamilton hält den hebräischen Text für wahrscheinlich beschädigt und erwägt diesen Ausfall. In den alten Fassungen sieht er eher Versuche, einen Sinn zu finden. Auch nach Wenham ist etwas ausgefallen, wohl „Vorräte von Korn“. Alter übernimmt das Korn in seine Übersetzung.
 

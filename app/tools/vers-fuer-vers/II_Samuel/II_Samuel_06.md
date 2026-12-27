@@ -45,7 +45,7 @@ So viele Menschen ruft er nicht zu einem Krieg zusammen. Sie sollen der Lade Ehr
 - *David geht doch dorthin. Warum steht da „von“?* *Mi-baale Jehuda* (מִבַּעֲלֵי יְהוּדָה) heißt wörtlich „von Baale-Jehuda“.
   - Es ist verkürzt erzählt: So Radak (bei Olam ha-Tanach). Gemeint ist schon der Rückweg. Sie waren hingegangen und zogen nun von dort mit der Lade los.
   - Es sind die Leute von dort: So Daʿat Mikra. Bewohner der Stadt waren zu David gekommen und gingen mit ihm zurück, um die Lade zu holen.
-  - Es sind die Vornehmen Jehudas: Das nennt Daʿat Mikra als andere Erklärung. *Baale* kann auch „die Bürger, die Herren“ einer Stadt heißen, wie *baale Jericho* (בַעֲלֵי־יְרִיחוֹ, Jos 24,11). Auch die Septuaginta versteht es so.
+  - Es sind die Vornehmen Jehudas: Das nennt Daʿat Mikra als andere Erklärung. *Baale* kann auch „die Bürger, die Herren“ einer Stadt heißen, wie *baale Jericho* (בַעֲלֵי־יְרִיחוֹ, Jos 24,11). Auch die Septuaginta versteht es so (ἀπὸ τῶν ἀρχόντων Ιουδα).
   - In einer alten Handschrift steht es klarer: In 4Q51 aus Qumran ist zu lesen: „nach Baala, das ist Kirjat-…“. Der Rest des Namens ist abgebrochen. Hier fehlt das „von“, und der Ort wird wie in der Chronik erklärt. Alter übersetzt danach.
 - *Warum bekommt die Lade hier einen so langen Namen?* „Der Ewige der Heerscharen, der auf den Cherubim thront“, *zewaot joschew ha-keruwim* (צְבָאוֹת יֹשֵׁב הַכְּרֻבִים): So hieß es, als sie Schilo verließ (1 Sam 4,4). Jetzt, kurz bevor sie wieder eine Heimat findet, steht der Name noch einmal da. Damit schließt sich ein Kreis (Daʿat Mikra, Olam ha-Tanach). Mit demselben Namen „der Ewige der Heerscharen“ segnet David am Ende das Volk (V. 18; Daʿat Mikra).
 - *Was bedeutet es, dass ein Name „über“ etwas ausgerufen ist?* *Nikra schem* (נִקְרָא שֵׁם) sagt, wem etwas gehört. So wird es vom Volk Israel gesagt (Dtn 28,10), vom Tempel (1 Kön 8,43) und von Jerusalem (Jer 25,29; Daʿat Mikra, Olam ha-Tanach).
@@ -62,7 +62,7 @@ Hier beginnt der Fehler, und er sieht zuerst gar nicht wie einer aus.
   - Es war die Strafe für ein leichtfertiges Wort: So Rava im Talmud. David hatte Gottes Gebote „Lieder“ genannt, *semirot* (זְמִרוֹת, Ps 119,54). Darum ließ Gott ihn an einer Stelle stolpern, die jedes Schulkind kennt (Sota 35a). Bazak versteht das so: David ging mit der Tora zu unbeschwert um, und das zeigte sich nun.
   - Erklärt ist es damit nicht ganz: Das räumt Bazak ein. Die Vorschrift steht deutlich in der Tora.
 - *War es denn Missachtung?* Im Gegenteil. Ein neuer Wagen hatte noch nichts Alltägliches getragen, und das sollte die Lade ehren (Radak bei Daʿat Mikra; Alter, Olam ha-Tanach). Der gute Wille ist da, aber er genügt nicht. Daʿat Mikra zieht in der Einleitung diese Lehre: Gott dient man nicht so, wie man es selbst für richtig hält, sondern so, wie er es geboten hat.
-- *Warum sagt die Septuaginta „seine Brüder“?* *We-Achjo* (וְאַחְיוֹ), „und Achjo“, wird mit denselben Buchstaben geschrieben wie das Wort für „sein Bruder“ oder „seine Brüder“. Die griechischen Übersetzer lasen keinen Namen: „Usa und seine Brüder lenkten den Wagen.“
+- *Warum sagt die Septuaginta „seine Brüder“?* *We-Achjo* (וְאַחְיוֹ), „und Achjo“, wird mit denselben Buchstaben geschrieben wie das Wort für „sein Bruder“ oder „seine Brüder“. Die griechischen Übersetzer lasen keinen Namen: „Usa und seine Brüder (οἱ ἀδελφοὶ αὐτοῦ) lenkten den Wagen.“
 - *Wer sind Usa und Achjo?*
   - Als Awinadaws Sohn war bisher nur Elasar bekannt, der zum Wächter der Lade bestimmt wurde (1 Sam 7,1). Vielleicht war er inzwischen alt oder tot, und diese beiden sind seine jüngeren Brüder. Vielleicht sind sie auch Enkel. „Söhne“ kann beides heißen (Daʿat Mikra, Olam ha-Tanach).
   - Waren sie befugt? Bazak nimmt an, dass sie keine Leviten waren. Daʿat Mikra hält die Familie für Priester. Nach einem Midrasch, den er anführt, sollten aber auch Priester die Lade nicht tragen, sondern Leviten (Bamidbar Rabba 4,20).
@@ -88,7 +88,7 @@ Der König ist mittendrin. Es ist ein Volksfest mit Gesang, Musik und Tanz (Olam
   - Die anderen für den Rhythmus: Die Trommel heißt *tof* (וּבְתֻפִּים), die Zimbeln heißen *zelzelim* (וּבְצֶלְצֶלִים). Zimbeln sind zwei Scheiben aus Metall, die man gegeneinanderschlägt. Bronzene hat man bei Ausgrabungen gefunden (Daʿat Mikra).
   - Ein Rätsel: Die *menaanim* (וּבִמְנַעַנְעִים) kommen nur hier vor. Das Wort bedeutet „schütteln“. Manche denken an das Sistrum aus Ägypten, einen Metallbügel mit klirrenden Stäben. Wahrscheinlicher findet Olam ha-Tanach Rasseln aus Ton, wie man sie im Land öfter ausgegraben hat.
 - *Und die Instrumente aus Holz?* *Aze weroschim* (עֲצֵי בְרוֹשִׁים) sind Hölzer von einem hohen Baum. Daʿat Mikra denkt an Wacholder, viele übersetzen „Zypresse“. Vielleicht waren es Holzstücke, die man aneinanderschlug (Olam ha-Tanach). Vielleicht schwenkten die Leute auch Zweige (bei Daʿat Mikra).
-- *Gibt es eine andere Lesart?* Ja. In 1 Chr 13,8 steht „mit aller Kraft und mit Liedern“, *be-chol os u-we-schirim* (בְּכָל־עֹז וּבְשִׁירִים). Im Hebräischen sehen sich beide Ausdrücke ähnlich. Auch in 4Q51 aus Qumran sind „Kraft“ und „mit Liedern“ zu lesen. Die Septuaginta nennt gestimmte Instrumente und dazu Kraft und Lieder. Alter übersetzt nach dieser Lesart. Dann wird vor der Lade auch gesungen, wovon der überlieferte Text nichts sagt.
+- *Gibt es eine andere Lesart?* Ja. In 1 Chr 13,8 steht „mit aller Kraft und mit Liedern“, *be-chol os u-we-schirim* (בְּכָל־עֹז וּבְשִׁירִים). Im Hebräischen sehen sich beide Ausdrücke ähnlich. Auch in 4Q51 aus Qumran sind „Kraft“ und „mit Liedern“ zu lesen. Die Septuaginta nennt gestimmte Instrumente (ἐν ὀργάνοις ἡρμοσμένοις) und dazu Kraft und Lieder (ἐν ἰσχύι καὶ ἐν ᾠδαῖς). Alter übersetzt nach dieser Lesart. Dann wird vor der Lade auch gesungen, wovon der überlieferte Text nichts sagt.
 - *Ist das nicht einfach schön?* Bazak wird bei der langen Liste misstrauisch. So viele Instrumente werden vorher bei keinem Fest aufgezählt. Es war vielleicht ein wenig zu ausgelassen. Wer so feiert, vergisst leicht, vor wem er steht. Darum zuckte Usa vor der Berührung nicht zurück. Ähnlich waren die Leute von Bet-Schemesch, die sich freuten und dann starben (1 Sam 6,13.19). Olam ha-Tanach sieht es anders: Aus dem Bericht geht hervor, dass man sich um einen würdigen Umgang mit der Lade bemühte.
 
 **6 Sie kommen zur Tenne Nachon. Da streckt Usa die Hand nach der Lade Gottes aus und hält sie fest, denn die Rinder waren ausgeglitten.**
@@ -98,7 +98,7 @@ Der König ist mittendrin. Es ist ein Volksfest mit Gesang, Musik und Tanz (Olam
   - Ihnen versagten die Glieder: So Radak. Die Heiligkeit der Lade war zu groß für Zugtiere (bei Daʿat Mikra).
 - *Wollte Usa etwas Böses?* Nein. Er fürchtete, dass die Lade herunterfällt, und griff zu (Daʿat Mikra, Bazak, Olam ha-Tanach). Gerade das macht die Geschichte so schwer.
 - *Warum geschieht es ausgerechnet auf einer Tenne?* Eine Tenne, *goren* (גֹּרֶן), ist ein flacher, festgestampfter Platz zum Dreschen. Wer dort stolpert, stolpert nicht über Steine. Josef Kara folgert daraus: Der Boden war nicht schuld (bei Daʿat Mikra).
-- *Heißt der Ort Nachon oder Kidon?* Hier steht *Nachon* (נָכוֹן), in 1 Chr 13,9 *Kidon* (כִּידֹן). In 4Q51 steht *Nodan* (נודן), die Septuaginta liest *Nodaw*.
+- *Heißt der Ort Nachon oder Kidon?* Hier steht *Nachon* (נָכוֹן), in 1 Chr 13,9 *Kidon* (כִּידֹן). In 4Q51 steht *Nodan* (נודן), die Septuaginta liest *Nodaw* (Νωδαβ).
   - Es sind zwei Namen: So Daʿat Mikra. Was sie bedeuten und wo die Tenne lag, weiß man nicht.
   - Die Namen erzählen die Geschichte: So Rabbi Jochanan im Talmud (Sota 35b, bei Daʿat Mikra). *Kidon* (כִּידֹן) ist auch der Wurfspieß. Zuerst brachte die Lade den Tod. *Nachon* (נָכוֹן) heißt „fest, bereit“. Danach fand sie einen festen Platz bei Oved-Edom.
   - Das Targum übersetzt „ein hergerichteter Ort“.
@@ -156,7 +156,7 @@ David wartet. Er erzwingt nichts (vgl. Leibtag).
   - Ein Ausländer: So Alter. Vielleicht kam er aus dem Gat der Philister und hatte sich David angeschlossen, als dieser dort lebte (1 Sam 27). Sicher ist es nicht.
   - Ein Edomiter, der zu Israel gehörte: So vermutet Olam ha-Tanach. Er war ein geachteter Mann, der David nahestand. Weil er die Lade so gut hütete, nahm man ihn vielleicht später unter die Leviten auf. So wäre auch die Chronik erklärt.
 - *Was sagt sein Name?* *Oved* (עֹבֵד) ist wohl die Kurzform von Owadja, „Diener des Ewigen“. So hieß auch Davids Großvater (Rut 4,17; Daʿat Mikra). Der zweite Teil ist unklar. Den Namen Eved-Edom gab es auch bei den Phöniziern in Karthago (Daʿat Mikra, Olam ha-Tanach).
-- *Eine andere Lesart:* Die Septuaginta sagt „die Lade des *Bundes* des Ewigen“.
+- *Eine andere Lesart:* Die Septuaginta sagt „die Lade des *Bundes* des Ewigen“ (τὴν κιβωτὸν διαθήκης κυρίου).
 
 **11 Drei Monate bleibt die Lade des Ewigen im Haus Oved-Edoms aus Gat. Und der Ewige segnet Oved-Edom und sein ganzes Haus.**
 Dieselbe Lade, neben der ein Mann starb, bringt einem anderen Glück.
@@ -184,11 +184,11 @@ Mit einem Wort ist alles gesagt: „die Träger“, *nosse* (נֹשְׂאֵי). 
   - Einmal: So Alter. Sonst wäre man nie angekommen und hätte Zehntausende Tiere gebraucht. Auch die Verbform *wa-jehi* (וַיְהִי) spreche für ein einmaliges Geschehen.
   - Schon der Talmud streitet darüber. Rav Papa bar Schmuel ließ bei jedem Schritt opfern und bei jedem sechsten noch mehr. Rav Chisda hielt ihm vor, dann hätte man das ganze Land mit Altären gefüllt. Er rechnet mit einem Opfer alle sechs Schritte und einem größeren nach sechsmal sechs (Sota 35b, bei Bazak und Daʿat Mikra).
 - *Ein Rind oder sieben Stiere?* Die Chronik nennt sieben Stiere und sieben Widder, und auch 4Q51 aus Qumran hatte hier sieben Stiere und dazu sieben weitere Tiere. Daʿat Mikra schlägt vor: Das eine Opfer gehört an den Anfang des Weges, das andere an das Ende. Oder die Leviten dankten damit eigens, weil Gott ihnen geholfen hatte. Bazak liest „Rind und Masttier“, *schor u-meri* (שׁוֹר וּמְרִיא), als Sammelbegriff ohne Zahl.
-- *Eine griechische Fassung:* In der Septuaginta ist nicht von Schritten die Rede. Dort begleiten sieben Chöre die Lade.
+- *Eine griechische Fassung:* In der Septuaginta ist nicht von Schritten die Rede. Dort begleiten sieben Chöre (ἑπτὰ χοροί) die Lade.
 - *Was ist ein „meri“?* Das *meri* (וּמְרִיא) gehört zu den Rindern. Daʿat Mikra denkt an ein besonders großes und wertvolles Tier. Das Targum übersetzt „gemästet“, Saadja Gaon dachte an den Büffel.
 
 **14 David wirbelt mit aller Kraft vor dem Ewigen. David ist mit einem leinenen Efod umgürtet.**
-- *Was genau tut er?* *Mecharker* (מְכַרְכֵּר) übersetzt Alter mit „wirbeln“, Daʿat Mikra mit „tanzen“. Das Targum versteht „er lobte“. Nach dem Midrasch klatschte er dabei in die Hände und rief: „Hoher Herr!“ (Bamidbar Rabba 4,20, bei Daʿat Mikra). Die Septuaginta lässt David hier musizieren.
+- *Was genau tut er?* *Mecharker* (מְכַרְכֵּר) übersetzt Alter mit „wirbeln“, Daʿat Mikra mit „tanzen“. Das Targum versteht „er lobte“. Nach dem Midrasch klatschte er dabei in die Hände und rief: „Hoher Herr!“ (Bamidbar Rabba 4,20, bei Daʿat Mikra). Die Septuaginta lässt David hier musizieren (ἀνεκρούετο).
 - *Vier Wörter für Davids Tanz:* Olam ha-Tanach stellt sie zusammen. In unserem Buch wirbelt er, *mecharker* (מְכַרְכֵּר), und springt, *mefases* (מְפַזֵּז, V. 16). In der Chronik tanzt er, *merakked* (מְרַקֵּד), und spielt, *messachek* (וּמְשַׂחֵק, 1 Chr 15,29).
 - *Hat „mit aller Kraft“ einen Nebensinn?* „Kraft“, *os* (עֹז), klingt nach *Usa* (עֻזָּא). Daʿat Mikra hört einen leisen Hinweis: David macht jetzt gut, was mit Usa schiefging.
 - *Warum trägt ein König einen Efod?* Der leinene Efod, *efod bad* (אֵפוֹד בָּד), ist das Kleid derer, die im Heiligtum dienen. Schmuel trug ihn als Kind (1 Sam 2,18), ebenso die Priester von Nov (1 Sam 22,18). Es ist nicht der goldene Efod des Hohepriesters (Daʿat Mikra).
@@ -239,7 +239,7 @@ Noch bleibt Michals Verachtung ohne Folgen. Alter bemerkt, dass die Erzählung a
   - *Eschpar* (וְאֶשְׁפָּר) kommt nur in dieser Geschichte vor. Der Talmud zerlegt das Wort und findet darin ein Sechstel vom Stier, also ein großes Stück Fleisch (Pessachim 36b). Ralbag versteht einfach eine schöne, reichliche Portion, wie man sie Gästen vorsetzt. Olam ha-Tanach hält Fleisch für wahrscheinlich, Alter rät auf Dattelkuchen.
   - *Aschischa* (וַאֲשִׁישָׁה) hat vermutlich mit Trauben zu tun, wie *aschische anawim* (אֲשִׁישֵׁי עֲנָבִים) in Hos 3,1. Also Rosinenkuchen (Alter) oder Trauben (Olam ha-Tanach). Der Talmudlehrer Schmuel denkt an einen Krug Wein (Pessachim 36b), Daʿat Mikra an ein Gebäck aus Linsen und Honig.
 - *Warum schenkt der König so viel?* David feiert, als wäre es sein eigenes Familienfest (Bazak). Olam ha-Tanach sieht auch den Herrscher, der sein Volk für sich gewinnt. So wird später Schlomo den Tempel einweihen, und die Menschen gehen fröhlich heim, dankbar für das Gute, das Gott „seinem Diener David“ tat (1 Kön 8,66).
-- *Warum werden die Frauen erwähnt?* Alle sollen etwas haben, „vom Mann bis zur Frau“, *le-me-isch we-ad ischa* (לְמֵאִישׁ וְעַד־אִשָּׁה). Die Septuaginta fügt hinzu: „von Dan bis Beerscheba“.
+- *Warum werden die Frauen erwähnt?* Alle sollen etwas haben, „vom Mann bis zur Frau“, *le-me-isch we-ad ischa* (לְמֵאִישׁ וְעַד־אִשָּׁה). Die Septuaginta fügt hinzu: „von Dan bis Beerscheba“ (ἀπὸ Δαν ἕως Βηρσαβεε).
 - *Ein Satz, der wartet:* „Jeder in sein Haus“, *isch le-weto* (אִישׁ לְבֵיתוֹ). Gleich geht auch David in sein Haus. Dort ist das Fest zu Ende.
 
 **20 David kehrt zurück, um sein Haus zu segnen. Da kommt Michal, die Tochter Schauls, ihm entgegen und sagt: „Wie hat sich heute der König Israels geehrt! Er hat sich heute vor den Augen der Mägde seiner Diener entblößt, wie sich nur einer der leichtfertigen Leute entblößt!“**
@@ -253,7 +253,7 @@ David kommt mit einem Segen, und noch vor der Tür trifft ihn der Spott.
   - Die Mägde haben zugesehen: Alter und Olam ha-Tanach hören auch Eifersucht. Michal kränkt, dass David mit fremden Frauen feiert und sie selbst allein ist.
 - *Wie redet sie mit ihm?* Sie sagt nicht „du“, sondern „der König Israels“, *melech Jisrael* (מֶלֶךְ יִשְׂרָאֵל). Höflich ist das nicht gemeint (Alter). Auch „geehrt“, *nichbad* (נִּכְבַּד), ist blanker Hohn.
 - *Wie verstanden es die Rabbinen?* Bei ihnen sagt Michal: „Das Königshaus meines Vaters war vornehmer als deines. Dort sah man nie auch nur eine Ferse oder einen Zeh.“ (Jerusalemer Talmud, Sukka 5,4, und Midrasch Schmuel 25, bei Daʿat Mikra und Olam ha-Tanach). Olam ha-Tanach entnimmt daraus: Die Rabbinen gaben ihr nicht recht. Sie zeigten aber, wie man auf ihre Sicht kommen kann.
-- *Kann man sie freundlicher sehen?* In der Septuaginta grüßt Michal ihn zuerst mit einem Segen, dann erst kommt der Vorwurf. Auch Josephus erzählt, sie habe ihm alles Gute gewünscht (bei Daʿat Mikra).
+- *Kann man sie freundlicher sehen?* In der Septuaginta grüßt Michal ihn zuerst mit einem Segen (εὐλόγησεν αὐτόν), dann erst kommt der Vorwurf. Auch Josephus erzählt, sie habe ihm alles Gute gewünscht (bei Daʿat Mikra).
 - *Wer ging in der Bibel noch so hinaus?* Lea. Sie „ging hinaus, ihm entgegen“, *wa-teze Lea likrato* (וַתֵּצֵא לֵאָה לִקְרָאתוֹ, Gen 30,16), zu Jaakow, der sie weniger liebte als ihre Schwester. Sie warb um ihn und bekam noch Kinder. Michal geht David mit Spott entgegen und bleibt ohne Kind (Bazak).
 
 **21 David sagt zu Michal: „Vor dem Ewigen war es! Er hat mich deinem Vater und seinem ganzen Haus vorgezogen und mich zum Fürsten über das Volk des Ewigen bestellt, über Israel. Vor dem Ewigen will ich spielen!“**
@@ -265,7 +265,7 @@ David kommt mit einem Segen, und noch vor der Tür trifft ihn der Spott.
   - Er sieht nur noch die Feindestochter: So Daʿat Mikra in der Einleitung, und das ist nicht als Lob gemeint. In diesem Augenblick vergisst David ihre Liebe, und auch, dass sie ihn vor eben diesem Vater gerettet hatte.
 - *Worum geht es im Grunde?* Um zwei Bilder vom König. Bei Michal steht er über dem Volk, und Abstand schützt ihn. Bei David ist er der Erste im Volk Gottes. Wenn er sich unter die Leute mischt, tut er, was Gott will (Olam ha-Tanach).
 - *Ergreift das Buch hier Partei?* Olam ha-Tanach findet, dass es nirgends so offen für David spricht wie in diesem Wortwechsel. David ist nicht bloß Schauls rechtmäßiger Nachfolger, seine Erwählung steht sogar höher als die des ersten Königs. Der Beitrag sieht aber auch, dass Michal zu Wort kommt und dass ihre Sicht verständlich bleibt.
-- *Was fügt die Septuaginta ein?* Sie ist noch lebhafter: „Vor dem Ewigen will ich tanzen! Gepriesen sei der Ewige, der mich erwählt hat.“
+- *Was fügt die Septuaginta ein?* Sie ist noch lebhafter: „Vor dem Ewigen will ich tanzen (ὀρχήσομαι)! Gepriesen (εὐλογητός) sei der Ewige, der mich erwählt hat.“
 
 **22 „Und noch geringer will ich werden als diesmal und niedrig sein in meinen Augen. Aber bei den Mägden, von denen du sprichst, bei ihnen will ich geehrt sein.“**
 Er nimmt ihr Wort auf und dreht es um.
@@ -274,7 +274,7 @@ Er nimmt ihr Wort auf und dreht es um.
   - Nicht in ihren: So Daʿat Mikra. Michal sprach von „den Augen“ der Mägde. David sagt: Klein bin ich nur in meinen eigenen Augen. Für die Mägde bin ich es nicht.
   - Er meint es als Vorsatz: Das nennt Daʿat Mikra als zweite Deutung. Er will auch künftig bescheiden bleiben.
   - Vor Gott hat Stolz keinen Platz: So Rabbi Jeschaja di Trani (bei Daʿat Mikra).
-  - Die Septuaginta liest „in *deinen* Augen“. Dann sagt David: Halte mich ruhig für wertlos.
+  - Die Septuaginta liest „in *deinen* Augen“ (ἐν ὀφθαλμοῖς σου). Dann sagt David: Halte mich ruhig für wertlos.
 - *Warum sind ihm gerade die Mägde wichtig?*
   - Sie haben verstanden: So Alter. Die einfachen Frauen sahen, dass sein Tanz Gott galt. Sie ehren ihn dafür, die Königstochter nicht.
   - Es ist ihm gleichgültig: Das nennt Daʿat Mikra als andere Deutung. Er tanzt nicht für die Meinung der Leute. Seine Ehre kommt von Gott.

@@ -60,7 +60,7 @@ Jetzt geht es nicht mehr um Hügel irgendwo im Land. Es geht um das eine Haus.
 
 **6 Er lässt seinen Sohn durchs Feuer gehen, treibt Wahrsagerei und deutet Zeichen, er hält sich Totengeister und Wahrsagegeister. Er tut viel, was in den Augen des Ewigen böse ist, um ihn zu kränken.**
 Der Vers geht fast Wort für Wort die Verbotsliste in Dtn 18,10–11 durch (Cogan/Tadmor).
-- *„Durchs Feuer“:* *Heewir et beno ba-esch* (וְהֶעֱבִיר אֶת־בְּנוֹ בָּאֵשׁ). Ob ein Kind dabei starb oder nur geweiht wurde, ist umstritten, siehe zu 16,3. In der Chronik und in der Septuaginta sind es sogar mehrere Söhne (2 Chr 33,6).
+- *„Durchs Feuer“:* *Heewir et beno ba-esch* (וְהֶעֱבִיר אֶת־בְּנוֹ בָּאֵשׁ). Ob ein Kind dabei starb oder nur geweiht wurde, ist umstritten, siehe zu 16,3. In der Chronik und in der Septuaginta sind es sogar mehrere Söhne (τοὺς υἱοὺς αὐτοῦ) (2 Chr 33,6).
 - *Was sind das für Künste?* Allen gemeinsam ist der Wunsch, die Zukunft zu kennen und sich danach zu richten.
   - „Wahrsagerei treiben“, *onen* (וְעוֹנֵן): Manche hören *anan*, „Wolke“, und denken an Zeichen am Himmel. Rabbi Akiba denkt an Leute, die ausrechnen, welche Stunde Glück bringt (Sanhedrin 65b). Jeschajahu verbindet den Brauch mit den Philistern (Jes 2,6).
   - „Zeichen deuten“, *nichesch* (וְנִחֵשׁ): Der Talmud gibt Beispiele, die bis heute bekannt klingen. Jemandem fällt der Bissen aus dem Mund, ein Reh läuft ihm über den Weg, eine Schlange kreuzt von rechts, und schon traut er sich nicht mehr weiter (Sanhedrin 65b).

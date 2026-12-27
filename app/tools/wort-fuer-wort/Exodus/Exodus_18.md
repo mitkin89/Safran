@@ -75,7 +75,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Er sagte“, obwohl er noch nicht da ist** (wajomer, וַיֹּאמֶר): Mosche geht ihm erst in Vers 7 entgegen. Raschi und Raschbam denken an einen Boten.
-- **„Ich“ oder „siehe“?** Der samaritanische Text, die Septuaginta und die Peschitta haben statt „ich“ (ani, אֲנִי) das Wort *hinne*: „*Siehe*, dein Schwiegervater kommt.“ Die beiden alten Übersetzungen verstehen dazu auch das Verb wohl passiv: „Es *wurde* Mosche *gesagt*.“ Dann spricht der Bote selbst.
+- **„Ich“ oder „siehe“?** Der samaritanische Text, die Septuaginta und die Peschitta haben statt „ich“ (ani, אֲנִי) das Wort *hinne* (ἰδού): „*Siehe*, dein Schwiegervater kommt.“ Die beiden alten Übersetzungen verstehen dazu auch das Verb wohl passiv (ἀνηγγέλη): „Es *wurde* Mosche *gesagt*.“ Dann spricht der Bote selbst.
 
 Schlagworte: Textvarianten
 
@@ -116,7 +116,7 @@ Schlagworte: Wurzeln
 **Für Fortgeschrittene**
 
 - **Wie die Form entsteht:** Der letzte Buchstabe der Wurzel, das He, fällt weg. Am Ende stehen nur noch ch und d. Das zweite a ist nur ein Hilfsvokal, damit man ch und d sprechen kann. Darum hat das Dalet einen Punkt, obwohl ein Vokal davorsteht (Gesenius § 21f). Raschbam vergleicht *wajewk*, „er weinte“, das ebenso gekürzt ist.
-- **Freude oder Erschrecken?** Die Septuaginta sagt: Jitro „geriet außer sich“. Sie las wohl *wajecherad*, „er erschrak“, mit einem Resch mehr. Raschi zur Stelle nennt „er freute sich“ den einfachen Sinn. Daneben führt er einen Midrasch an: Jitros Haut wurde voller Stacheln, weil ihn der Untergang der Ägypter schmerzte. Er verbindet *wajichad* mit „scharf, spitz“ (chad). **Davon hängt ab, ob Jitro ungeteilt froh ist oder auch erschüttert.** Der Vers selbst nennt als Grund nur „das Gute“.
+- **Freude oder Erschrecken?** Die Septuaginta sagt: Jitro „geriet außer sich“ (ἐξέστη). Sie las wohl *wajecherad*, „er erschrak“, mit einem Resch mehr. Raschi zur Stelle nennt „er freute sich“ den einfachen Sinn. Daneben führt er einen Midrasch an: Jitros Haut wurde voller Stacheln, weil ihn der Untergang der Ägypter schmerzte. Er verbindet *wajichad* mit „scharf, spitz“ (chad). **Davon hängt ab, ob Jitro ungeteilt froh ist oder auch erschüttert.** Der Vers selbst nennt als Grund nur „das Gute“.
 - **Übersetzungen:** „Freute sich“ haben Targum Onkelos und alle sechs deutschen Übersetzungen.
 
 Schlagworte: Seltene Formen · Textvarianten
@@ -131,7 +131,7 @@ Schlagworte: Seltene Formen · Textvarianten
 **Für Fortgeschrittene**
 
 - **Wer ist „euch“?** (etchem, אֶתְכֶם) Zuerst sagt Jitro „der *euch* gerettet hat“, dann „der *das Volk* gerettet hat“. Raschbam bezieht „euch“ auf Mosche und Aharon, denen Pharao selbst drohte. So auch Luzzatto und Cassuto. Daʿat Mikra denkt zuerst an ganz Jisrael. Dann wiederholt der zweite Satz den ersten aus Freude.
-- **Kürzer in der Septuaginta:** Dort heißt es wohl „*sein Volk*“ statt „euch“. Der zweite Satz fehlt. Vielleicht fiel er wegen der Wiederholung aus.
+- **Kürzer in der Septuaginta:** Dort heißt es wohl „*sein Volk*“ (τὸν λαὸν αὐτοῦ) statt „euch“. Der zweite Satz fehlt. Vielleicht fiel er wegen der Wiederholung aus.
 
 Schlagworte: Bezug · Leitwort
 
@@ -200,7 +200,7 @@ Schlagworte: Leitwort · Artikel
 
 **Für Fortgeschrittene**
 
-- **Vom Orakel zum Gericht:** In Genesis 25,22 ging Riwka, „den EWIGEN zu befragen“. Hier geht es um Streitfälle. Nach Sarna ist die Wendung zu einem Ausdruck des Rechts geworden: eine Entscheidung einholen. Ähnlich übersetzt die Septuaginta: „um *Recht* bei Gott zu suchen“.
+- **Vom Orakel zum Gericht:** In Genesis 25,22 ging Riwka, „den EWIGEN zu befragen“. Hier geht es um Streitfälle. Nach Sarna ist die Wendung zu einem Ausdruck des Rechts geworden: eine Entscheidung einholen. Ähnlich übersetzt die Septuaginta: „um *Recht* bei Gott zu suchen“ (ἐκζητῆσαι κρίσιν).
 - **„Weil“ oder „wenn“?** (ki, כִּי) Mosche begründet, was Jitro nicht versteht: „*Weil* das Volk zu mir kommt.“ So Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „*Wenn*“, verbunden mit Vers 16: Buber-Rosenzweig.
 
 Schlagworte: Recht

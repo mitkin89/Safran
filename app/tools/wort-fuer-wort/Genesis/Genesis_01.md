@@ -105,7 +105,7 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung · Textvarianten
 - **„Sie sei scheidend“** (wihi mawdil, וִיהִי מַבְדִּיל): Jussiv von „sein“ und Partizip. Gemeint ist etwas Dauerndes: Sie soll getrennt *halten* (Joüon § 121e, Waltke S. 629).
 - **Zwei Arten „zwischen“:** In V. 4 „zwischen … und zwischen“, hier „zwischen Wasser *zu* Wasser“ (ben majim la-majim, בֵּין מַיִם לָמָיִם). Vgl. Waltke S. 212.
 - **„La-“ mit langem a:** Das ist kein Artikel. Die Präposition bekommt den vollen Vokal, weil die Betonung direkt folgt (Gesenius § 102h, Joüon § 103c). Die Masora nennt diese Form „einmalig“ und stellt ihr *lemajim* gegenüber (Kopenhagen, Cod. hebr. 11). Das steht in Josua 7,5: Das Herz des Volkes „wurde *zu Wasser*“.
-- **Übersetzungen:** Eine *Ausdehnung*, also der Luftraum: NJPS, NIV. Mathews begründet es: Am selben Ort stehen die Gestirne und fliegen die Vögel. Eine *Wölbung*: Hirsch, Buber-Rosenzweig („Gewölb“), Hamilton, Alter. Etwas *Festes*: schon die Septuaginta. HALOT verbindet beides: eine feste Kuppel, wie aus Metall gehämmert.
+- **Übersetzungen:** Eine *Ausdehnung*, also der Luftraum: NJPS, NIV. Mathews begründet es: Am selben Ort stehen die Gestirne und fliegen die Vögel. Eine *Wölbung*: Hirsch, Buber-Rosenzweig („Gewölb“), Hamilton, Alter. Etwas *Festes* (στερέωμα): schon die Septuaginta. HALOT verbindet beides: eine feste Kuppel, wie aus Metall gehämmert.
 
 ## Genesis 1,7
 
@@ -133,9 +133,9 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung · Textvarianten
 **Für Profis**
 
 - **Ein „gut“ zu viel in der Septuaginta?**
-  - *Lesarten:* Die Septuaginta fügt hier ein: „Und Gott sah, dass es gut war“ (וירא אלהים כי טוב). Im hebräischen Text und beim Samaritaner fehlt der Satz. Ähnlich ist es mit „und so geschah es“ (ויהי כן): Die Septuaginta rückt es aus Vers 7 an das Ende von Vers 6 und ergänzt es in Vers 20.
+  - *Lesarten:* Die Septuaginta fügt hier ein: „Und Gott sah, dass es gut war“ (καὶ εἶδεν ὁ θεὸς ὅτι καλόν, וירא אלהים כי טוב). Im hebräischen Text und beim Samaritaner fehlt der Satz. Ähnlich ist es mit „und so geschah es“ (καὶ ἐγένετο οὕτως, ויהי כן): Die Septuaginta rückt es aus Vers 7 an das Ende von Vers 6 und ergänzt es in Vers 20.
   - *Wie kam es dazu?* Die Sätze kehren im Kapitel ständig wieder. Wer eine Lücke im Muster sah, füllte sie. Hendel vermutet, dass schon die hebräische Vorlage der Septuaginta so geglättet war.
-  - *Urteil:* Wenham und Hendel bleiben beim hebräischen Text. Dort steht jeder der beiden Sätze siebenmal, wenn man kleine Abwandlungen wie „und es wurde Licht“ mitzählt. Jede Ergänzung zerstört diese Zahl. Auch Hamilton hält das griechische „gut“ für künstlich.
+  - *Urteil:* Wenham und Hendel bleiben beim hebräischen Text. Dort steht jeder der beiden Sätze siebenmal, wenn man kleine Abwandlungen wie „und es wurde Licht“ mitzählt. Jede Ergänzung zerstört diese Zahl. Auch Hamilton hält das griechische „gut“ (καλόν) für künstlich.
 
 Schlagworte: Textvarianten
 
@@ -150,16 +150,16 @@ Schlagworte: Textvarianten
 
 - **„Und es werde sichtbar“** (we-tera'e, וְתֵרָאֶה): Hier wäre die Kurzform *tera* zu erwarten. Vor einer Sprechpause steht aber oft die volle Form, obwohl ein Wunsch gemeint ist (Joüon § 114g Anm., Waltke S. 566).
 - **Derselbe Wunsch in zwei Formen:** Dass „es sammle sich“ ein Wunsch ist, zeigt nur der Zusammenhang. Die Form könnte auch „es wird sich sammeln“ heißen (vgl. Merwe S. 164).
-- **„Ort“ oder „Ansammlung“?** (makom, מָקוֹם): Die Septuaginta hat „an *eine Ansammlung*“ (siehe unten).
+- **„Ort“ oder „Ansammlung“?** (makom, מָקוֹם): Die Septuaginta hat „an *eine Ansammlung*“ (εἰς συναγωγὴν μίαν) (siehe unten).
 
 **Für Profis**
 
 - **„Ort“ oder „Ansammlung“?**
-  - *Lesarten:* „An *einen Ort*“ (מקום) haben der hebräische Text und der Samaritaner. „*Ansammlung*“ (מקוה) steht in einer Rolle aus Qumran (4QGenʰ) und wohl hinter der Septuaginta. Aquila, Symmachus und Theodotion sagen wieder „Ort“.
+  - *Lesarten:* „An *einen Ort*“ (מקום) haben der hebräische Text und der Samaritaner. „*Ansammlung*“ (συναγωγήν, מקוה) steht in einer Rolle aus Qumran (4QGenʰ) und wohl hinter der Septuaginta. Aquila, Symmachus und Theodotion sagen wieder „Ort“ (τόπον).
   - *Wie kam es dazu?* Beide Wörter unterscheiden sich nur am Ende. „Ansammlung“ steht außerdem gleich in Vers 10.
-  - *Urteil:* Hendel hält „Ort“ für ursprünglich und die andere Lesart für eine Angleichung an Vers 10. Wenham bemerkt, dass das griechische Wort auch einfach „Ort“ wiedergeben kann. Hamilton übersetzt dagegen „in eine Ansammlung“.
+  - *Urteil:* Hendel hält „Ort“ für ursprünglich und die andere Lesart für eine Angleichung an Vers 10. Wenham bemerkt, dass das griechische Wort (συναγωγή) auch einfach „Ort“ wiedergeben kann. Hamilton übersetzt dagegen „in eine Ansammlung“.
 - **Wird erzählt, wie das Wasser sich sammelt?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht nur „und so geschah es“. Die Septuaginta fährt fort: „Und das Wasser unter dem Himmel sammelte sich in seine Ansammlungen, und das Trockene wurde sichtbar.“ Ein Stück aus Qumran (4QGenᵏ) hat die Worte „und das Trockene wurde sichtbar“ (ותרא היב…). Hendel rechnet es zu diesem längeren Text. Dann gab es ihn auch auf Hebräisch.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht nur „und so geschah es“. Die Septuaginta fährt fort: „Und das Wasser unter dem Himmel sammelte sich in seine Ansammlungen (συναγωγάς), und das Trockene wurde sichtbar.“ (ὤφθη ἡ ξηρά) Ein Stück aus Qumran (4QGenᵏ) hat die Worte „und das Trockene wurde sichtbar“ (ותרא היב…). Hendel rechnet es zu diesem längeren Text. Dann gab es ihn auch auf Hebräisch.
   - *Wie kam es dazu?* Bei den anderen Werken folgt auf den Befehl ein Bericht. Hier fehlt er, und so lag es nahe, ihn aus dem Befehl zu bilden.
   - *Urteil:* Wenham und Hendel halten den längeren Text für ergänzt. Für Hendel ist die Lücke gewollt: Das Kapitel wechselt seine Formeln gern ab.
 
@@ -186,7 +186,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Ein Objekt, das erst entsteht:** Das Grün wird nicht behandelt, sondern hervorgebracht (Joüon § 125p, Waltke S. 166, vgl. Gesenius § 117r).
-- **Zwei oder drei Gruppen?** Die Akzente trennen „Grün“ von dem, was folgt. Dann ist „Grün“ der Oberbegriff, und „Kraut“ und „Bäume“ sind seine Arten. Ohne diese Pause wären es drei Dinge nebeneinander. Der samaritanische Text, die Septuaginta und die Peschitta haben „*und* Fruchtbaum“. HALOT zählt drei Gruppen und nennt „Oberbegriff“ als Gegenmeinung. Raschi zur Stelle unterscheidet so: *Desche* ist die grüne Decke der Erde, *essew* die einzelne Pflanze.
+- **Zwei oder drei Gruppen?** Die Akzente trennen „Grün“ von dem, was folgt. Dann ist „Grün“ der Oberbegriff, und „Kraut“ und „Bäume“ sind seine Arten. Ohne diese Pause wären es drei Dinge nebeneinander. Der samaritanische Text, die Septuaginta und die Peschitta haben „*und* Fruchtbaum“ (καὶ ξύλον κάρπιμον). HALOT zählt drei Gruppen und nennt „Oberbegriff“ als Gegenmeinung. Raschi zur Stelle unterscheidet so: *Desche* ist die grüne Decke der Erde, *essew* die einzelne Pflanze.
 - **„Fruchtbäume“** (ez pri, עֵץ פְּרִי): Wörtlich „Baum von Frucht“. Die Einzahl meint die ganze Gattung (vgl. Waltke S. 114).
 - **„Dessen Same in ihm ist“** (ascher saro-wo, אֲשֶׁר זַרְעוֹ־בוֹ): Nach „ascher“ steht gewöhnlich zuerst das Subjekt, dann die Aussage (Joüon § 154f).
 - **Übersetzungen:** „*Nach* seiner Art“: Buber-Rosenzweig, Wenham, NIV. Das betont die Grenze zwischen den Arten. „*Jeder* Art“: Alter, Hamilton. Das betont die Vielfalt. „*Für* seine Gattung“: Hirsch.
@@ -227,11 +227,11 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 **Für Profis**
 
 - **Ein Zweck mehr**
-  - *Lesarten:* „Um auf die Erde zu leuchten“ (להאיר על הארץ) steht schon hier beim Samaritaner und ähnlich in der Septuaginta. Der hebräische Text und zwei Rollen aus Qumran (4QGenᵇ, 4QGenᵏ) haben es erst in Vers 15.
+  - *Lesarten:* „Um auf die Erde zu leuchten“ (להאיר על הארץ) steht schon hier beim Samaritaner und ähnlich in der Septuaginta (εἰς φαῦσιν τῆς γῆς). Der hebräische Text und zwei Rollen aus Qumran (4QGenᵇ, 4QGenᵏ) haben es erst in Vers 15.
   - *Wie kam es dazu?* In den Versen 15 und 17 folgen diese Worte auf „am Gewölbe des Himmels“. Von dort wurden sie übernommen.
   - *Urteil:* Wenham und Hendel sehen darin eine typische Angleichung und bleiben beim hebräischen Text.
 - **„Und Jahre“ oder „und zu Jahren“?**
-  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht vor „Jahre“ kein „zu“ (ושנים). Eine Rolle aus Qumran (4QGenᵏ) hat es (ולשנים, nur der Anfang ist erhalten), ebenso die Septuaginta.
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht vor „Jahre“ kein „zu“ (ושנים). Eine Rolle aus Qumran (4QGenᵏ) hat es (ולשנים, nur der Anfang ist erhalten), ebenso die Septuaginta (εἰς ἐνιαυτούς).
   - *Wie kam es dazu?* Es geht um einen einzigen Buchstaben, das Lamed. Vor den drei anderen Wörtern steht es.
   - *Urteil:* Hendel hält das „zu“ für ursprünglich, weil sonst die Reihe gestört ist. Wenham erklärt den hebräischen Text, wie er ist: Das eine „zu“ gilt für „Tage und Jahre“ gemeinsam.
 
@@ -303,7 +303,7 @@ Schlagworte: Textvarianten
 - **„*Jedes* lebende Wesen“:** *Nefesch* hat keinen Artikel, das Adjektiv schon (כָּל־נֶפֶשׁ הַחַיָּה). Das ist nach „alle, jedes“ (kol, כֹּל) möglich, weil „jedes“ das Nomen schon halb bestimmt (Joüon § 138d). Darum steht auch „et“ davor (§ 125h).
 - **Kurz geschrieben:** *le-minehem* (לְמִינֵהֶם) steht ohne Jod. Das Wort kann trotzdem Mehrzahl sein: „nach ihren Arten“ (Gesenius § 91k).
 - **Ungeheuer als Geschöpf:** In Jesaja 51,9 ist der *Tannin* ein Gegner, den Gott durchbohrt. Hier hat Gott ihn selbst geschaffen.
-- **Übersetzungen:** *Gewöhnliche* Tiere: Hirsch („Fischgeschlechter“), Hamilton und NIV („große Meerestiere“). Hamilton begründet es: Von einem Kampf ist hier keine Rede. *Ungeheuer*: Buber-Rosenzweig („Ungetüme“), Alter, Wenham, die NJPS, HALOT. „*Drachen*“ sagten schon die jüngeren griechischen Übersetzer (bei Field).
+- **Übersetzungen:** *Gewöhnliche* Tiere: Hirsch („Fischgeschlechter“), Hamilton und NIV („große Meerestiere“). Hamilton begründet es: Von einem Kampf ist hier keine Rede. *Ungeheuer*: Buber-Rosenzweig („Ungetüme“), Alter, Wenham, die NJPS, HALOT. „*Drachen*“ (δράκοντας) sagten schon die jüngeren griechischen Übersetzer (bei Field).
 
 ## Genesis 1,22
 
@@ -358,7 +358,7 @@ Schlagworte: Alte Formen · Stil
   - Gesenius nennt daneben die Deutung, dass die Engel eingeschlossen sind. So Raschi zur Stelle: Gott berät sich mit ihnen aus Bescheidenheit. Hendel verweist auf Jesaja 6,8: „Wer wird für *uns* gehen?“
   - Ein „Wir“ der Majestät wie bei Königen kennt das Hebräische nach Joüon nicht (§ 114e Anm.).
   - **In Vers 27 steht die Einzahl:** „*er* schuf … in *seinem* Bild“. Mehrere Schöpfer lassen sich aus der Form nicht ablesen.
-- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h), ebenso Wenham und Hamilton: Mit demselben *be-* wird in Exodus 25,40 das Wohnzelt „nach“ einem Muster gebaut. „Als“ übersetzte schon der Grieche Symmachus. „In“ sagen Buber-Rosenzweig, Hirsch und Alter. Hirsch versteht *zelem* dabei als „Hülle“.
+- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h), ebenso Wenham und Hamilton: Mit demselben *be-* wird in Exodus 25,40 das Wohnzelt „nach“ einem Muster gebaut. „Als“ (ὡς) übersetzte schon der Grieche Symmachus. „In“ sagen Buber-Rosenzweig, Hirsch und Alter. Hirsch versteht *zelem* dabei als „Hülle“.
 - **„Und sie sollen herrschen“** (we-jirdu, וְיִרְדּוּ): Nach einer Absicht kann eine solche Form auch den Zweck angeben: „*damit* sie herrschen“.
 - **Übersetzungen:** „*Damit* sie herrschen“: Wenham, Hendel, ähnlich Alter. Dann ist die Herrschaft der Zweck des Menschen. „Sie *sollen* herrschen“: Hirsch, Buber-Rosenzweig, Hamilton, die NJPS.
 - **„Über die ganze Erde“** mitten unter den Tieren fällt auf (siehe unten).
@@ -366,11 +366,11 @@ Schlagworte: Alte Formen · Stil
 **Für Profis**
 
 - **Über die „Erde“ oder über die „Tiere der Erde“?**
-  - *Lesarten:* „Und über die ganze Erde“ (ובכל הארץ) haben der hebräische Text, der Samaritaner und die Septuaginta. Nur die Peschitta sagt „und über alle *Tiere* der Erde“, hebräisch wäre das ובכל חית הארץ.
+  - *Lesarten:* „Und über die ganze Erde“ (καὶ πάσης τῆς γῆς, ובכל הארץ) haben der hebräische Text, der Samaritaner und die Septuaginta. Nur die Peschitta sagt „und über alle *Tiere* der Erde“, hebräisch wäre das ובכל חית הארץ.
   - *Wie kam es dazu?* Entweder fiel das Wort „Tiere“ (חית) aus, oder die Peschitta ergänzte es nach den Versen 24 und 25. Hendel denkt an etwas anderes: Gleich danach folgt noch einmal „und über alles … auf der Erde“. Ein Schreiber habe diese Worte zu früh geschrieben.
   - *Urteil:* Alter folgt der Peschitta, weil der Ausdruck mitten in einer Reihe von Tieren steht. Hendel streicht ihn ganz, hat dafür aber keinen Zeugen. Wenham und Hamilton übersetzen den hebräischen Text.
 - **Eins oder zwei: „Bild“ und „Ähnlichkeit“**
-  - *Lesarten:* „In unserem Bild, nach unserer Ähnlichkeit“ (כדמותנו), ohne „und“: so der hebräische Text. Der Samaritaner und die Septuaginta haben „*und* nach unserer Ähnlichkeit“ (וכדמותנו).
+  - *Lesarten:* „In unserem Bild, nach unserer Ähnlichkeit“ (כדמותנו), ohne „und“: so der hebräische Text. Der Samaritaner und die Septuaginta (καὶ καθ’ ὁμοίωσιν) haben „*und* nach unserer Ähnlichkeit“ (וכדמותנו).
   - *Wie kam es dazu?* Der Samaritaner verbindet auch sonst gern, was unverbunden nebeneinandersteht (Waltke, bei Wenham zu Vers 11).
   - *Urteil:* Wenham bleibt beim hebräischen Text: Das zweite Wort erklärt das erste. Mathews hält das „und“ für falsch. Es habe wohl dazu beigetragen, dass man später in „Bild“ und „Ähnlichkeit“ zwei verschiedene Gaben suchte.
 
@@ -393,7 +393,7 @@ Schlagworte: Plural · Präposition be- · Übersetzungsfrage · Textvarianten
 **Für Profis**
 
 - **Fehlt „in seinem Bild“?**
-  - *Lesarten:* Der hebräische Text sagt es zweimal: „in seinem Bild, im Bild Gottes“ (בצלמו בצלם אלהים). Die Septuaginta hat nur „nach dem Bild Gottes“. Aquila und Theodotion haben wieder beides.
+  - *Lesarten:* Der hebräische Text sagt es zweimal: „in seinem Bild, im Bild Gottes“ (בצלמו בצלם אלהים). Die Septuaginta hat nur „nach dem Bild Gottes“ (κατ’ εἰκόνα θεοῦ). Aquila und Theodotion haben wieder beides (ἐν εἰκόνι αὐτοῦ, ἐν εἰκόνι θεοῦ).
   - *Wie kam es dazu?* Zwei Wörter nebeneinander beginnen gleich: בצלמו und בצלם. Das Auge sprang vom ersten zum zweiten (Hendel).
   - *Urteil:* Hendel hält den hebräischen Text für ursprünglich und die kürzere Fassung für ein Versehen.
 

@@ -45,7 +45,7 @@
 **Für Fortgeschrittene**
 
 - **Betontes Ziel:** „*In mein Land und zu meiner Verwandtschaft* sollst du gehen“. Das Ziel steht vor dem Verb, im Gegensatz zu den Töchtern Kenaans.
-- **Verwandte oder Geburtsort?** *Moledet* kann beides heißen. HALOT nimmt hier „Verwandte“. Die Septuaginta übersetzt das Wort gleich doppelt: „wo ich geboren wurde“ und „zu meinem Stamm“.
+- **Verwandte oder Geburtsort?** *Moledet* kann beides heißen. HALOT nimmt hier „Verwandte“. Die Septuaginta übersetzt das Wort gleich doppelt: „wo ich geboren wurde“ (οὗ ἐγενόμην) und „zu meinem Stamm“ (εἰς τὴν φυλήν μου).
 - **Übersetzungen:** „Verwandtschaft“ oder „Sippe“: Hirsch, Buber-Rosenzweig, Wenham, NIV. „Geburtsort“: Alter, Hamilton. **Davon hängt ab, ob der Knecht eine Familie oder nur eine Gegend suchen soll.**
 - **Nur *ki*, nicht *ki im*:** Das volle „sondern“ heißt *ki im* (כי אם). So hat es hier der samaritanische Text. Die Masora warnt vor genau dieser Änderung: Der Vers gehört zu denen, in denen man *im* erwartet, und es steht nicht da (Codex Parma 3289).
 
@@ -115,7 +115,7 @@ Schlagworte: Wortstellung · Zitat
 
 **Für Anfänger**
 
-- **„Zehn Kamele“** (asara gemallim, עֲשָׂרָה גְמַלִּים): „Kamel“ ist aus dem Hebräischen *gamal* über das Griechische zu uns gekommen.
+- **„Zehn Kamele“** (asara gemallim, עֲשָׂרָה גְמַלִּים): „Kamel“ ist aus dem Hebräischen *gamal* über das Griechische (κάμηλος) zu uns gekommen.
 - **„Aram-Naharajim“** (אֲרַם נַהֲרַיִם): „Aram der Flüsse“, von *nahar*, „Fluss“.
 
 **Für Fortgeschrittene**
@@ -190,7 +190,7 @@ Schlagworte: Gebet · Lesezeichen
 **Für Profis**
 
 - **Betete der Knecht laut oder leise?**
-  - *Lesarten:* Im hebräischen Text endet er einfach „zu reden“. Der Samaritaner fügt an: „zu seinem Herzen“ (אל לבו). Ähnlich hat die Septuaginta „in seinem Sinn“, und auch die Vulgata kennt den Zusatz.
+  - *Lesarten:* Im hebräischen Text endet er einfach „zu reden“. Der Samaritaner fügt an: „zu seinem Herzen“ (אל לבו). Ähnlich hat die Septuaginta „in seinem Sinn“ (ἐν τῇ διανοίᾳ), und auch die Vulgata kennt den Zusatz.
   - *Wie kam es dazu?* In Vers 45 erzählt der Knecht selbst, er habe „zu meinem Herzen“ geredet. Von dort wanderten die Worte hierher. Dasselbe geschah in umgekehrter Richtung: In Vers 45 ergänzen der Samaritaner und die Peschitta „ein wenig Wasser aus deinem Krug“ nach Vers 17.
   - *Urteil:* Wenham sieht an beiden Stellen eine Angleichung, Mathews ebenso hier in Vers 15. **Im kürzeren Text erfährt der Leser erst spät, dass das Gebet still war.**
 
@@ -242,7 +242,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Zwei Sätze für „als“:** „Sie beendete das Tränken, und sie sagte“ heißt: „*Als* sie ihn getränkt hatte, sagte sie“ (Gesenius § 164b, Joüon S. 585).
-- **„Bis sie fertig sind“** (ad im killu, עַד אִם־כִּלּוּ): Perfekt für etwas, das in der Zukunft abgeschlossen sein wird (vgl. Joüon S. 336, Merwe S. 158). Die Septuaginta hörte in *killu* das Wort *kol*, „alle“: „bis *alle* getrunken haben“.
+- **„Bis sie fertig sind“** (ad im killu, עַד אִם־כִּלּוּ): Perfekt für etwas, das in der Zukunft abgeschlossen sein wird (vgl. Joüon S. 336, Merwe S. 158). Die Septuaginta hörte in *killu* das Wort *kol*, „alle“: „bis *alle* getrunken haben“ (ἕως ἂν πᾶσαι πίωσιν).
 - **Mehr als das Zeichen:** In Vers 14 erwartete er „ich will tränken“. Sie sagt „ich will schöpfen, *bis sie genug getrunken haben*“.
 
 ## Genesis 24,20
@@ -351,7 +351,7 @@ Schlagworte: Textvarianten
 - **„Ich, geführt hat mich der EWIGE“** (anochi, אָנֹכִי): „Ich“ steht frei voran und wird im Verb als „mich“ aufgenommen: „*Was mich betrifft* …“ (Waltke S. 77).
 - **Übersetzungen:** Ein Satz, „mich hat er geführt“: Buber-Rosenzweig („Ich da, geleitet“), Targum Onkelos, Alter, Wenham, Hamilton. „*Ich* — bin noch auf dem Wege“ als eigener Satz: Hirsch. **Davon hängt ab, ob der Knecht nur von Gottes Führung spricht oder auch staunt, dass er noch unterwegs ist und schon am Ziel.**
 - **„Güte und Treue“** (chasdo wa'amitto, חַסְדּוֹ וַאֲמִתּוֹ): Zwei Wörter für eines: verlässliche Güte. Die Bitte aus Vers 12 ist erhört.
-- **„Brüder“** (ache, אֲחֵי): Hier Verwandte. Mit denselben Buchstaben kann man auch *achi* lesen, „des *Bruders*“. So verstanden es Septuaginta und Peschitta, und so übersetzt auch Hamilton. In Vers 48 steht wirklich *achi*. Die Masora stellt beide Stellen gegenüber: zuerst *ache*, dann *achi* (Vatikan, hebr. Hs. 14).
+- **„Brüder“** (ache, אֲחֵי): Hier Verwandte. Mit denselben Buchstaben kann man auch *achi* lesen, „des *Bruders*“. So verstanden es Septuaginta (τοῦ ἀδελφοῦ) und Peschitta, und so übersetzt auch Hamilton. In Vers 48 steht wirklich *achi*. Die Masora stellt beide Stellen gegenüber: zuerst *ache*, dann *achi* (Vatikan, hebr. Hs. 14).
 
 ## Genesis 24,28
 
@@ -421,9 +421,9 @@ Schlagworte: Infinitiv · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Geschrieben und gelesen:** Im Text steht ויישם, gelesen wird *wajussam* (וַיּוּשַׂם), „es wurde hingestellt“. Die Form kann ein altes Passiv zum Kal sein (Gesenius § 73f, Joüon S. 206). Der samaritanische Text schreibt wie die Lesung. Die Septuaginta folgt wohl der Schreibung: „*er* setzte vor“.
+- **Geschrieben und gelesen:** Im Text steht ויישם, gelesen wird *wajussam* (וַיּוּשַׂם), „es wurde hingestellt“. Die Form kann ein altes Passiv zum Kal sein (Gesenius § 73f, Joüon S. 206). Der samaritanische Text schreibt wie die Lesung. Die Septuaginta folgt wohl der Schreibung: „*er* setzte vor“ (παρέθηκεν).
 - **„Meine Worte“** (dewaraj, דְּבָרָי): Das, was ich zu sagen *habe* (Joüon S. 436), also mein Auftrag.
-- **„Rede!“** (dabber, דַּבֵּר): Nach unserem Text antwortet *einer*: „und er sagte“. Septuaginta, Peschitta und der samaritanische Text haben die Mehrzahl: „und *sie* sagten“.
+- **„Rede!“** (dabber, דַּבֵּר): Nach unserem Text antwortet *einer*: „und er sagte“. Septuaginta, Peschitta und der samaritanische Text haben die Mehrzahl: „und *sie* sagten“ (καὶ εἶπαν).
 
 Schlagworte: Ketiv und Qere · Passiv
 
@@ -460,7 +460,7 @@ Schlagworte: Ketiv und Qere · Passiv
 **Für Profis**
 
 - **Wer war alt geworden?**
-  - *Lesarten:* „Nach *ihrem* Altwerden“ (זקנתה), also Saras, hat der hebräische Text. „Nach *seinem* Altwerden“ (זקנתו), also Awrahams, haben der Samaritaner und die Septuaginta.
+  - *Lesarten:* „Nach *ihrem* Altwerden“ (זקנתה), also Saras, hat der hebräische Text. „Nach *seinem* Altwerden“ (μετὰ τὸ γηρᾶσαι αὐτόν, זקנתו), also Awrahams, haben der Samaritaner und die Septuaginta.
   - *Wie kam es dazu?* Der Unterschied ist ein einziger Buchstabe am Wortende, He oder Waw. Wenham vergleicht 21,7: Dort sagt Sara, sie habe einen Sohn für *sein* Alter geboren.
   - *Urteil:* Mathews zieht den hebräischen Text vor, weil das Kapitel die Mütter hervorhebt, Sara wie Milka. Die andere Lesart erklärt er aus dem nächsten Satz: „Er gab ihm alles“ meint Awraham, und darum sollte er schon vorher genannt sein.
 
@@ -539,7 +539,7 @@ Schlagworte: Schreibung · Nacherzählung
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Mädchen“ oder „junge Frau“: Hirsch, Targum Onkelos, Hamilton, Alter. „Jungfrau“: Buber-Rosenzweig, ebenso die Septuaginta.
+- **Übersetzungen:** „Mädchen“ oder „junge Frau“: Hirsch, Targum Onkelos, Hamilton, Alter. „Jungfrau“ (παρθένος): Buber-Rosenzweig, ebenso die Septuaginta.
 - **Was anders ist als in Vers 14:** Statt „neige deinen Krug“ steht „gib mir ein wenig Wasser zu trinken“, fast wie in Vers 17. Das seltene „schlürfen“ ersetzt der Knecht durch das gewöhnliche Wort.
 - **Lange Kette:** „Die herauskommt …, *und* ich sage …, *und* sie sagt“. Nach dem Partizip führen Perfekte mit Waw in die Zukunft weiter (Gesenius § 112t).
 
@@ -737,7 +737,7 @@ Schlagworte: Übersetzungsfrage · Zeitangaben · Textvarianten
 **Für Profis**
 
 - **Amme oder Habe?**
-  - *Lesarten:* Der hebräische Text hat „ihre *Amme*“ (מנקתה), ebenso die griechischen Übersetzer Aquila und Symmachus. Die Septuaginta sagt: „und ihre *Habe*“. Sie las wohl מקנתה.
+  - *Lesarten:* Der hebräische Text hat „ihre *Amme*“ (מנקתה), ebenso die griechischen Übersetzer Aquila (τίτθην) und Symmachus (τροφόν). Die Septuaginta sagt: „und ihre *Habe*“ (τὰ ὑπάρχοντα αὐτῆς). Sie las wohl מקנתה.
   - *Wie kam es dazu?* Nun und Kof haben die Plätze getauscht. Ein solcher Tausch heißt *Metathese*. Beides gibt einen guten Sinn, denn auch Besitz konnte eine Braut mitbringen.
   - *Urteil:* Mathews findet die Amme gerade hier passend: Gleich danach wünscht die Familie Riwka zahllose Kinder. Auch Wenham und Hamilton bleiben bei der Amme und verweisen auf 35,8, wo sie Dewora heißt.
 
@@ -784,7 +784,7 @@ Schlagworte: Segen · Textvarianten
 **Für Profis**
 
 - **„Vom Kommen“ oder „in der Wüste“?**
-  - *Lesarten:* „Er kam *vom Kommen*“ (מבוא) hat der hebräische Text. Der Samaritaner hat „*in der Wüste*“ (במדבר). Die Septuaginta sagt „durch die Wüste“ und las wahrscheinlich dasselbe.
+  - *Lesarten:* „Er kam *vom Kommen*“ (מבוא) hat der hebräische Text. Der Samaritaner hat „*in der Wüste*“ (במדבר). Die Septuaginta sagt „durch die Wüste“ (διὰ τῆς ἐρήμου) und las wahrscheinlich dasselbe.
   - *Wie kam es dazu?* Der hebräische Ausdruck ist sperrig. „In der Wüste“ ist leicht zu verstehen und passt zum Negew.
   - *Urteil:* Wenham kennt mehrere Vorschläge, den Text zu ändern, und findet keinen überzeugend. Er bleibt beim hebräischen Wortlaut. Mathews hält das doppelte „kommen“ für gewollt: Mit demselben Verb „bringt“ Jizchak in Vers 67 Riwka ins Zelt.
 
@@ -799,7 +799,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta. Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. Raschbam denkt ans Pflanzen: Jizchak suchte seine Arbeiter auf (angeführt bei Daʿat Mikra). **Davon hängt ab, ob Jizchak spazieren geht, nach der Arbeit sieht, nachdenkt oder betet.**
+- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta (ἀδολεσχῆσαι). Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. Raschbam denkt ans Pflanzen: Jizchak suchte seine Arbeiter auf (angeführt bei Daʿat Mikra). **Davon hängt ab, ob Jizchak spazieren geht, nach der Arbeit sieht, nachdenkt oder betet.**
 - **Übersetzungen:** „Umhergehen“: Peschitta, HALOT, Alter, Hamilton, NRSV, NJB, NJPS. „Sinnen“: Hirsch, Buber-Rosenzweig, Wenham, NIV. „Beten“: Targum Onkelos, ebenso Raschi zur Stelle. Mathews nennt noch „klagen“, denn in Vers 67 trauert Jizchak um seine Mutter.
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Wir sehen mit Jizchaks Augen (vgl. Joüon S. 427).
 
@@ -855,7 +855,7 @@ Schlagworte: Seltene Wörter · Gebet · Übersetzungsfrage
 **Für Profis**
 
 - **Wo steht Saras Name?**
-  - *Lesarten:* Im hebräischen Text steht er beim Zelt: „in das Zelt, Sara, seine Mutter“. Die Septuaginta hat dort nur „seine Mutter“. Den Namen bringt sie erst am Ende: „getröstet über *Sara*, seine Mutter“. Aquila hat ihn wie der hebräische Text beim Zelt.
+  - *Lesarten:* Im hebräischen Text steht er beim Zelt: „in das Zelt, Sara, seine Mutter“. Die Septuaginta hat dort nur „seine Mutter“ (τῆς μητρὸς αὐτοῦ). Den Namen bringt sie erst am Ende: „getröstet über *Sara*, seine Mutter“ (περὶ Σάρρας τῆς μητρὸς αὐτοῦ). Aquila hat ihn wie der hebräische Text beim Zelt (εἰς τὴν σκηνὴν Σάρρας).
   - *Wie kam es dazu?* Mit Saras Namen passt das Wort „Zelt“ sprachlich nicht glatt zusammen. In der Septuaginta ist die Schwierigkeit verschwunden.
   - *Urteil:* Viele Ausleger halten „Sara, seine Mutter“ beim Zelt für eine Randbemerkung, die in den Text geriet. Wenham widerspricht: Der Ausdruck sei nur verkürzt. Alter will die Worte behalten, weil Riwka gerade Saras Platz einnimmt.
 

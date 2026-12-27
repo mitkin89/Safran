@@ -50,7 +50,7 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
   - Er wartete auf den Ruf: So Daʿat Mikra. Er blieb so lange in Ägypten, bis die Ältesten ihn offiziell holen ließen.
   - Er kehrte zurück: So steht es in der Chronik (2 Chr 10,2). Der Unterschied liegt nur in einem Vokal und einem kleinen Wort. Bei uns heißt es *wa-jeschew … be-Mizrajim* (וַיֵּשֶׁב … בְּמִצְרָיִם), „er blieb in Ägypten“, dort *wa-jaschow … mi-Mizrajim* (וַיָּשָׁב … מִמִּצְרָיִם), „er kehrte aus Ägypten zurück“. Cogan und Olam ha-Tanach ziehen die Fassung der Chronik vor.
 - *War Jerowam bei den Verhandlungen dabei?* In V. 3 und 12 ja. In V. 20 hört ganz Israel aber erst danach, dass er zurück ist.
-  - Die Septuaginta, die alte griechische Übersetzung, erzählt es glatter: Jerowam geht nach Schlomos Tod in seine Heimatstadt Zereda. Mit Rechawam verhandelt allein „das Volk“, und Jerowam wird erst zur Königswahl gerufen.
+  - Die Septuaginta, die alte griechische Übersetzung, erzählt es glatter: Jerowam geht nach Schlomos Tod in seine Heimatstadt Zereda (Σαριρά). Mit Rechawam verhandelt allein „das Volk“ (ὁ λαός), und Jerowam wird erst zur Königswahl gerufen.
   - Der hebräische Text lässt sich erklären: In V. 20 kann „ganz Israel“ die Menschen zu Hause meinen, die von seiner Rückkehr erst erfuhren, als die Vertreter aus Sichem heimkamen. So versteht es im Kern Daʿat Mikra zu V. 20.
 - *Kam er oder kamen sie?* Geschrieben steht „sie kamen“ (ויבאו), gelesen wird „*er* kam“, *wa-jawo* (וַיָּבֹא). Die Lesetradition gibt damit einen Wink: Jerowam ist hier die Hauptperson (Daʿat Mikra).
 - *An wen erinnert dieser Mann?* An Mosche. Er hat die Lasten seines Volkes gesehen, ist vor dem König geflohen und kommt nach dessen Tod zurück, um Erleichterung zu fordern (vgl. Ex 2,11–15; 4,19). Leibtag und Helfgot weisen auf diese Verwandtschaft hin (siehe zu 11,28). Nur kommt Jerowam *aus* Ägypten, und der harte König sitzt in Jerusalem.
@@ -134,7 +134,7 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
   - Kümmere dich um deinen eigenen Stamm: So Daʿat Mikra. Uns gehst du nichts mehr an.
   - Schau, was dir bleibt: So Radak (bei Cogan). Es ist Spott über ein sehr kleines Reich.
   - Du hast ja noch den Tempel: So Raschi (bei Daʿat Mikra). Das Haus, das deine Familie gebaut hat, kannst du behalten.
-  - „Weide dein Haus“: So steht es in der Septuaginta. Im Hebräischen unterscheidet beides nur ein Buchstabe: „sieh“, *reʾe* (רְאֵה), und „weide“, *reʿe* (רְעֵה). Daʿat Mikra erinnert daran, dass Könige gern mit Hirten verglichen werden.
+  - „Weide dein Haus“ (βόσκε τὸν οἶκόν σου): So steht es in der Septuaginta. Im Hebräischen unterscheidet beides nur ein Buchstabe: „sieh“, *reʾe* (רְאֵה), und „weide“, *reʿe* (רְעֵה). Daʿat Mikra erinnert daran, dass Könige gern mit Hirten verglichen werden.
 - *Aus „Haus“ wird „Haus“:* Gott hatte David ein „Haus“ versprochen, eine Familie, die über ganz Israel regiert (2 Sam 7,11). Im Mund des Volkes ist es nur noch eine Familie unter anderen, um die sich der Norden nicht mehr kümmern muss.
 - *Haben sie damit auch Gott verworfen?* Rabbi Schimon bar Jochai hört drei Absagen heraus: an Gott, an Davids Haus und an den Tempel. Rabbi Schimon ben Menasja ergänzt: Erst wenn Israel alle drei wieder sucht, wird es ein Zeichen des Segens sehen (Midrasch Schmuel 13; bei Daʿat Mikra, Einleitung). Er stützt sich auf Hoschea: „Sie werden den Ewigen suchen, ihren Gott, und David, ihren König“ (Hos 3,5).
 - *Wohnten sie wirklich in Zelten?* Nein. *Ohalecha* (hier לְאֹהָלֶיךָ), „deine Zelte“, ist eine alte Redensart für „nach Hause“ (Cogan).
@@ -170,7 +170,7 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
 - *Wurde Jerowam gesalbt?* Davon steht hier nichts, auch nichts von einem Vertrag. Bei Schaul, David und Schlomo wird die Salbung erzählt (Olam ha-Tanach).
 - *„Jehuda allein“ und im nächsten Vers auch Binjamin?*
   - Binjamin war so klein, dass es nicht eigens zählt: So Ralbag. Sein Gebiet hing eng mit dem Jehudas zusammen.
-  - Die Septuaginta gleicht es aus: „der Stamm Jehuda *und Binjamin*“. Das passt aber schlecht zu dem Wort „allein“, *lewaddo* (לְבַדּוֹ; Cogan).
+  - Die Septuaginta gleicht es aus: „der Stamm Jehuda *und Binjamin*“ (καὶ Βενιαμίν). Das passt aber schlecht zu dem Wort „allein“, *lewaddo* (לְבַדּוֹ; Cogan).
   - Zur Rechnung mit den zehn, elf oder zwölf Stämmen siehe zu 11,30–32.
 - *Zwei Namen:* *Rechawam* (רְחַבְעָם) klingt nach „das Volk wird weit“, und gerade er verliert die meisten. *Jarowam* (יָרָבְעָם) klingt nach „er streitet für das Volk“, und so beginnt er auch (Helfgot, Alex Israel; siehe zu 11,26).
 
@@ -251,7 +251,7 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
 - *Hat man die Kälber gefunden?* Nein. In Bet-El fand sich bisher nichts, was zu diesem Heiligtum gehört. In Dan sieht es besser aus (Kitchen, Olam ha-Tanach, Cogan).
   - Der Bezirk: Im Norden der Stadt, bei der Quelle, lag ein heiliger Bezirk. Er war vom Ende des 10. Jh. v. bis in die Römerzeit in Gebrauch.
   - Das älteste Podest: Zwei Lagen großer Steinblöcke, etwa neunzehn Meter lang. Der Ausgräber A. Biran schreibt sie Jerowam zu. Dazu fand man große Krüge mit Schlangenbildern, Räucherständer und ein Wasserbecken. Alles ging nach ein, zwei Generationen im Feuer unter, vielleicht beim Angriff Ben-Hadads (15,20).
-  - Der Name: Auf einer Tafel aus dem 2. Jh. v. steht griechisch und aramäisch ein Gelübde für den „Gott, der in Dan ist“. Damit ist gesichert, dass der Hügel wirklich Dan ist.
+  - Der Name: Auf einer Tafel aus dem 2. Jh. v. steht griechisch und aramäisch ein Gelübde für den „Gott, der in Dan ist“ (θεῷ τῷ ἐν Δάνοις). Damit ist gesichert, dass der Hügel wirklich Dan ist.
   - In Israel gefunden: Kleine Stiere aus Bronze kennt man aus Hazor und aus dem Bergland von Schomron (Daʿat Mikra, Cogan).
 - *Zwei Verben:* „Er stellte“, *wa-jasem* (וַיָּשֶׂם), in Bet-El und „er gab“, *natan* (נָתַן), nach Dan. Daʿat Mikra sieht darin nur Abwechslung im Ausdruck.
 - *Was war mit einem Kalb in der Wüste und nun mit zweien?* Rabbi Oschaja sagt: Bis zu Jerowam hatte Israel an *einem* Kalb zu tragen, von da an an zweien und dreien (Sanhedrin 102a). Auch die Legende, die Roms Anfang mit Schlomos Hochzeit verbindet (siehe zu 3,1), geht hier weiter: Am Tag der Kälber wurde die erste Hütte Roms gebaut (Schabbat 56b). Rom zerstörte später den Zweiten Tempel. Für die Rabbinen begann das Unglück also schon hier.
@@ -260,7 +260,7 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
 - *Warum nur „vor dem einen“ und nur bis Dan?* Der Satz ist knapp.
   - Ein Festzug: So Olam ha-Tanach und Cogan. Das Volk begleitete das Kalb jubelnd durchs ganze Land in den Norden, so wie David vor der Lade tanzte (2 Sam 6,5).
   - Sogar aus dem Süden zog man nach Dan: So Daʿat Mikra und Ralbag. Der Weg nach Jerusalem war angeblich zu weit. Jetzt läuft man begeistert durchs ganze Land.
-  - Ein Stück ist ausgefallen: So Alter. Es habe geheißen: „vor dem einen *nach Bet-El* und vor dem anderen nach Dan“. In einem Teil der griechischen Handschriften steht Bet-El tatsächlich da (bei Cogan).
+  - Ein Stück ist ausgefallen: So Alter. Es habe geheißen: „vor dem einen *nach Bet-El* und vor dem anderen nach Dan“. In einem Teil der griechischen Handschriften steht Bet-El (εἰς Βαιθήλ) tatsächlich da (bei Cogan).
 - *Umgekehrt wie in der Wüste:* Damals wollte das Volk einen Gott, der „vor uns hergeht“ (Ex 32,1). Jetzt geht das Volk vor dem Kalb her (Cogan).
 - *„Zur Sünde“:* *Le-chattat* (לְחַטָּאת). So nannte Mosche auch das erste Kalb: „eure Sünde“ (Dtn 9,21; Daʿat Mikra). Ab jetzt sind „die Sünden Jerowams“ ein fester Ausdruck. An ihm werden fast alle Könige des Nordens gemessen, bis zum Untergang (2 Kön 17,21–23).
 

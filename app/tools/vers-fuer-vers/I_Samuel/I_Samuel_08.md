@@ -48,7 +48,7 @@ Fromme Namen sind das. *Joel* (יוֹאֵל) bedeutet „Der Ewige ist Gott“, 
   - Nur einer von ihnen saß dort: So erzählt es Josephus (Altertümer 6,3,2). Der eine Sohn richtete in Bet-El, der andere in Beerscheba. Alter findet das einleuchtender, und Olam ha-Tanach hält es für möglich, dass Josephus eine alte Überlieferung kannte.
   - Ist die Nachricht glaubwürdig? Olam ha-Tanach gibt zu, dass sie seltsam klingt. Nirgends sonst in der Bibel sitzen zwei Richter für ganz Israel in ein und derselben Stadt im Süden. Ein Grund, an ihr zu zweifeln, sei das aber nicht.
   - Ein anderes Beerscheba: Manche denken an einen Ort dieses Namens in Galiläa, den Josephus erwähnt (bei Daʿat Mikra).
-- *Heißt der Älteste wirklich Joel?* In 1 Chr 6,13 steht als Name des Erstgeborenen scheinbar *Waschni* (וַשְׁנִי). Das sieht aus wie „und der zweite“. Die Septuaginta macht daraus einen Namen, die alte syrische Übersetzung (Peschitta) schreibt dagegen auch dort „Joel“. Daʿat Mikra lässt die Frage offen. Fünf Verse weiter nennt auch die Chronik Joel als Sohn Schmuels (1 Chr 6,18).
+- *Heißt der Älteste wirklich Joel?* In 1 Chr 6,13 steht als Name des Erstgeborenen scheinbar *Waschni* (וַשְׁנִי). Das sieht aus wie „und der zweite“. Die Septuaginta macht daraus einen Namen (Σανι), die alte syrische Übersetzung (Peschitta) schreibt dagegen auch dort „Joel“. Daʿat Mikra lässt die Frage offen. Fünf Verse weiter nennt auch die Chronik Joel als Sohn Schmuels (1 Chr 6,18).
 - *Was wurde aus der Familie?* Joels Sohn Heman wurde Sänger am Heiligtum, zur Zeit Davids (1 Chr 6,16–18). Leibtag findet das tröstlich: Die Tora vererbt sich nicht von selbst, nicht einmal bei Schmuel. Aber der Enkel singt wieder vor Gott.
 
 **3 Seine Söhne aber gehen nicht auf seinen Wegen. Sie sind auf Gewinn aus, nehmen Bestechung und beugen das Recht.**
@@ -59,14 +59,14 @@ Schritt für Schritt geht es abwärts.
 - *Haben sie wirklich gesündigt?*
   - Nein: So Rabbi Jonatan im Talmud (Schabbat 55b–56a). Sie gingen nur nicht „auf seinen Wegen“, und das meint er wörtlich. Der Vater reiste von Ort zu Ort, um den Menschen Recht zu schaffen. Die Söhne blieben zu Hause und ließen alle zu sich kommen. Daran verdienten ihre Schreiber und Gerichtsdiener.
   - Doch: So Bazak, der sich auf Radak, Ralbag und Mezudot stützt. Der einfache Wortlaut lässt daran keinen Zweifel.
-  - Was für die milde Deutung spricht: Geschrieben steht „auf seinem Weg“, *bedarko* (בדרכו), gelesen wird „auf seinen Wegen“, *bi-derachaw* (בִּדְרָכָיו). Die Einzahl könnte auf Schmuels Rundreise anspielen (Daʿat Mikra). Auch die Septuaginta übersetzt „auf seinem Weg“.
+  - Was für die milde Deutung spricht: Geschrieben steht „auf seinem Weg“, *bedarko* (בדרכו), gelesen wird „auf seinen Wegen“, *bi-derachaw* (בִּדְרָכָיו). Die Einzahl könnte auf Schmuels Rundreise anspielen (Daʿat Mikra). Auch die Septuaginta übersetzt „auf seinem Weg“ (ἐν ὁδῷ αὐτοῦ).
 - *Welches Wort kehrt wieder?* „Recht“, *mischpat* (מִשְׁפָּט). Die Söhne beugen es. Darauf verlangt das Volk einen König, der Recht schafft. Und Schmuel antwortet mit dem „Recht des Königs“, *mischpat ha-melech* (מִשְׁפַּט הַמֶּלֶךְ, V. 11). Alter nennt das ein Wortspiel, das sich nicht übersetzen lässt (siehe zu V. 9).
 
 **4 Da versammeln sich alle Ältesten Israels und kommen zu Schmuel nach Rama.**
 Die Ältesten, *sikne Jisrael* (זִקְנֵי יִשְׂרָאֵל), sind die Häupter der Stämme. Sie sprachen Recht und führten im Krieg. Auch zu Jiftach waren die Ältesten Gileads gekommen (Ri 11,5; Daʿat Mikra).
 - *Warum „alle“?* So viel Zustimmung hatte kein Richter vor Schmuel. „Alle“, *kol* (כֹּל), kommen zu ihm, und nicht nur die Ältesten eines Stammes (Daʿat Mikra, Einleitung). Schmuel hat das Volk zusammengebracht, und nun tritt es geschlossen vor ihn und will eine andere Führung.
 - *Wann treten die „Ältesten Israels“ sonst auf?* Immer wenn sich viel entscheidet. Daʿat Mikra (Einleitung) zählt im ganzen Buch fünf solche Anlässe. Beim ersten holten sie die Lade in den Krieg (4,3; dort alle fünf). Dieser ist der zweite.
-- *Kommen die Ältesten oder das Volk?* Die Septuaginta schreibt „Männer Israels“. Das passt zu V. 22, wo Schmuel die „Männer Israels“, *ansche Jisrael* (אַנְשֵׁי יִשְׂרָאֵל), nach Hause schickt. Olam ha-Tanach vermutet, dass man die beiden Verse angleichen wollte.
+- *Kommen die Ältesten oder das Volk?* Die Septuaginta schreibt „Männer Israels“ (ἄνδρες Ισραηλ). Das passt zu V. 22, wo Schmuel die „Männer Israels“, *ansche Jisrael* (אַנְשֵׁי יִשְׂרָאֵל), nach Hause schickt. Olam ha-Tanach vermutet, dass man die beiden Verse angleichen wollte.
 
 **5 Sie sagen zu ihm: „Du bist alt geworden, und deine Söhne gehen nicht auf deinen Wegen. Setze nun einen König über uns ein, damit er uns richtet, wie es bei allen Völkern ist.“**
 - *Wie redet man mit einem Mann wie Schmuel?* Vorsichtig.
@@ -97,7 +97,7 @@ Die Ältesten, *sikne Jisrael* (זִקְנֵי יִשְׂרָאֵל), sind die H
   - Er glaubt an den Richter, den Gott beruft: So Alter. In ihm wirkt Gottes Geist unmittelbar. Ein König setzt sich dazwischen.
 - *Warum betet er, statt zu antworten?* Was er betet, steht nicht da. Er bat Gott, ihm zu zeigen, was er tun soll (Daʿat Mikra). Leibtag hebt hervor: Schmuel will Gott nicht umstimmen, er will wissen, was richtig ist.
 - *Heißt es „uns“ oder „über uns“?* Bazak achtet auf ein kleines Wort. Bisher bitten sie: Gib *uns* einen König, *lanu* (לָנוּ), also einen, der uns nützt. Schmuel wird darauf anders antworten (V. 11), und das Volk wird es verstehen (V. 19).
-  - Der Einwand: Daʿat Mikra sieht zwischen den beiden Wörtern keinen Unterschied. Auch die Septuaginta schreibt schon in V. 5 „über uns“, bleibt in V. 6 aber bei „gib uns“.
+  - Der Einwand: Daʿat Mikra sieht zwischen den beiden Wörtern keinen Unterschied. Auch die Septuaginta schreibt schon in V. 5 „über uns“ (ἐφ’ ἡμᾶς), bleibt in V. 6 aber bei „gib uns“ (δὸς ἡμῖν).
 
 **7 Der Ewige sagt zu Schmuel: „Hör auf die Stimme des Volkes in allem, was sie dir sagen. Denn nicht dich haben sie verworfen, sondern mich haben sie verworfen, dass ich nicht König über sie sei.“**
 Eine überraschende Antwort. Gott gibt Schmuel recht und dem Volk nach.
@@ -124,7 +124,7 @@ Eine überraschende Antwort. Gott gibt Schmuel recht und dem Volk nach.
 - *Was heißt „so tun sie es auch dir“?* Daʿat Mikra bietet zwei Erklärungen für *gam lach* (גַּם־לָךְ).
   - Dir geht es wie mir: Ein Diener darf nicht erwarten, dass man ihn besser behandelt als seinen Herrn.
   - Dir geht es wie den Führern vor dir: Schon gegen Mosche und Aharon und gegen die ersten Richter lehnten sie sich auf (Ri 2,17).
-- *Eine Lesart:* Die Septuaginta sagt „alles, was sie *mir* getan haben“. Damit wird der Vergleich glatter: erst mir, dann dir.
+- *Eine Lesart:* Die Septuaginta sagt „alles, was sie *mir* (μοι) getan haben“. Damit wird der Vergleich glatter: erst mir, dann dir.
 
 **9 „Und nun hör auf ihre Stimme. Nur warne sie eindringlich und sag ihnen, welches Recht der König haben wird, der über sie herrscht.“**
 Das Volk soll bekommen, was es will. Es soll aber wissen, was es bekommt.
@@ -184,7 +184,7 @@ Offiziere, Landarbeiter, Handwerker: Der Dienst reicht von der Ehre bis zur Fron
 - *Warum nur „tausend“ und „fünfzig“?* Mosche hatte vier Stufen: Anführer über tausend, *alafim* (אֲלָפִים), hundert, *meot* (מֵאוֹת), fünfzig, *chamischim* (חֲמִשִּׁים), und zehn, *asarot* (עֲשָׂרֹת, Ex 18,21).
   - Schmuel kürzt ab: Er nennt eine hohe und eine niedrige Stufe und meint alle dazwischen (Olam ha-Tanach, ähnlich Daʿat Mikra). Vielleicht war das Heer unter Königen auch anders eingeteilt (Daʿat Mikra).
   - Auch die Anführer werden zur Last: So eine weitere Erklärung bei Daʿat Mikra. Nicht nur der König drückt das Volk, sondern auch die Leute, die er über es setzt.
-  - Alte Übersetzer ergänzten: Die Septuaginta schreibt „tausend und hundert“. Die Peschitta nennt alle vier Stufen wie bei Mosche.
+  - Alte Übersetzer ergänzten: Die Septuaginta schreibt „tausend und hundert“ (χιλιάρχους καὶ ἑκατοντάρχους). Die Peschitta nennt alle vier Stufen wie bei Mosche.
 - *Gab es solche Ränge damals schon?* Ja. In Ugarit kennt man Befehlshaber über tausend, hundert und zehn (Olam ha-Tanach). Aus dem späten 12. oder dem 11. Jh. v., also etwa aus Schmuels Zeit, stammt eine bronzene Pfeilspitze mit der Aufschrift: Pfeil des Banaja, des Anführers über tausend (Kitchen).
   - Warum gerade fünfzig? In den Amarnabriefen (14. Jh. v.) sind Abteilungen von fünfzig Streitwagen üblich. Daneben gibt es kleinere mit dreißig und mit zwanzig (Olam ha-Tanach).
 - *Mussten Leute wirklich die Felder des Königs bestellen?* Biridija, der Herrscher von Megiddo, schreibt im 14. Jh. v. an den Pharao, dass er in Schunem pflügen lässt und Zwangsarbeiter dafür herbeibringt (Olam ha-Tanach). In Ugarit wurden Dorfbewohner zur Arbeit auf den königlichen Gütern eingezogen (Kitchen).
@@ -210,15 +210,15 @@ Mit dem Boden trifft es das, wovon die Familie lebt. „Die guten“ nimmt er, *
 **15 „Von eurer Saat und euren Weinbergen wird er den Zehnten nehmen und ihn seinen Hofbeamten und Dienern geben.“**
 - *Warum noch einmal die Weinberge?* In V. 14 ging es um die besten. Die sind ganz fort. Von den schlechteren, die den Leuten bleiben, will der König noch ein Zehntel (Bazak, ähnlich Daʿat Mikra).
 - *Kommt das zum anderen Zehnten dazu?* „Er wird den Zehnten nehmen“, *jasor* (יַעְשֹׂר). Den Zehnten kannte Israel als Abgabe an die Leviten (Num 18,21). Nun fordert ihn auch der König. In Ugarit war ein königlicher Zehnter auf Getreide, Wein und Vieh üblich. Der König konnte jemanden davon befreien oder einem Günstling die Einnahmen schenken (Kitchen, Olam ha-Tanach).
-- *Was sind „sarisim“?* *Sarisaw* (סָרִיסָיו), „seine Sarisim“, übersetzen die Septuaginta und Alter mit „Eunuchen“. Daʿat Mikra versteht es einfach als Diener im Palast und verweist auf das Assyrische, wo ein ähnliches Wort „Beamte“ bedeutet.
+- *Was sind „sarisim“?* *Sarisaw* (סָרִיסָיו), „seine Sarisim“, übersetzen die Septuaginta und Alter mit „Eunuchen“ (εὐνούχοις). Daʿat Mikra versteht es einfach als Diener im Palast und verweist auf das Assyrische, wo ein ähnliches Wort „Beamte“ bedeutet.
 
 **16 „Eure Knechte und Mägde, eure besten jungen Männer und eure Esel wird er nehmen und für seine Arbeit einsetzen.“**
 Wer selbst Knechte hat, verliert auch sie.
 - *Was tun die jungen Männer zwischen Mägden und Eseln?* Söhne kamen schon in V. 11 vor. „Eure jungen Männer“, *bachurechem* (בַּחוּרֵיכֶם), überrascht an dieser Stelle.
-  - Gemeint sind Rinder: Die Septuaginta schreibt „eure guten Rinder“. Das wäre im Hebräischen *bekarchem* (בְּקַרְכֶם, so in Dtn 12,6), fast dieselben Buchstaben. Dann passt die Reihe: Knechte, Mägde, Rinder, Esel, Schafe. Alter und Olam ha-Tanach ziehen das vor.
+  - Gemeint sind Rinder: Die Septuaginta schreibt „eure guten Rinder“ (τὰ βουκόλια ὑμῶν τὰ ἀγαθά). Das wäre im Hebräischen *bekarchem* (בְּקַרְכֶם, so in Dtn 12,6), fast dieselben Buchstaben. Dann passt die Reihe: Knechte, Mägde, Rinder, Esel, Schafe. Alter und Olam ha-Tanach ziehen das vor.
   - Es sind ausgesuchte Rinder, auch ohne andere Buchstaben: Das erwägt Bazak. *Bachur* kommt von „auswählen“.
   - Es sind doch Menschen: So Daʿat Mikra. Entweder sind junge Knechte gemeint oder noch einmal die Söhne. Dann ist die Reihenfolge Absicht: Dieser König unterscheidet nicht zwischen frei und unfrei, zwischen Mensch und Tier.
-- *„Für seine Arbeit“:* *Li-melachto* (לִמְלַאכְתּוֹ) kann jede Aufgabe meinen, die er hat. Die Septuaginta liest anders: Er wird auch von ihnen „den Zehnten nehmen“, für seine Arbeiten. In der Qumran-Handschrift 4Q51 ist vom Ende des Verses „und sie werden seine Arbeit tun“ erhalten. Aus Ugarit kennt man Listen von Leuten, die mit ihren Kühen, Kälbern oder Ochsen beim König antreten mussten (Olam ha-Tanach).
+- *„Für seine Arbeit“:* *Li-melachto* (לִמְלַאכְתּוֹ) kann jede Aufgabe meinen, die er hat. Die Septuaginta liest anders: Er wird auch von ihnen „den Zehnten nehmen“ (ἀποδεκατώσει), für seine Arbeiten. In der Qumran-Handschrift 4Q51 ist vom Ende des Verses „und sie werden seine Arbeit tun“ erhalten. Aus Ugarit kennt man Listen von Leuten, die mit ihren Kühen, Kälbern oder Ochsen beim König antreten mussten (Olam ha-Tanach).
 
 **17 „Von euren Schafen wird er den Zehnten nehmen, und ihr selbst werdet ihm Knechte sein.“**
 Das ist der Schlusspunkt. Erst die Kinder, dann der Besitz, und zuletzt „ihr“, *we-attem* (וְאַתֶּם). Freie Bürger sind dann selbst, was in V. 16 ihre Knechte waren (Olam ha-Tanach, Alter).
@@ -239,7 +239,7 @@ Eine harte Drohung. Schmuel stellt damit die Schlacht von Mizpa auf den Kopf.
   - Weil sie sich an den Falschen wenden: So Alter. Er übersetzt nicht „wegen eures Königs“, sondern „vor eurem König“, *mi-lifne malkechem* (מִלִּפְנֵי מַלְכְּכֶם). Sonst schreit man so zu Gott, hier schreit das Volk zum König.
   - Der König wird auch nicht helfen: So Olam ha-Tanach. Er ist ja selbst der Grund, warum sie schreien.
 - *Ist es so gekommen?* Nach Schlomos Tod klagt das Volk tatsächlich über das „schwere Joch“, *u-me-ullo ha-kawed* (וּמֵעֻלּוֹ הַכָּבֵד, 1 Kön 12,4).
-- *Ein längerer Schluss:* Die Septuaginta fügt an: „denn ihr habt euch einen König erwählt“. Sie nennt den Grund also noch einmal ausdrücklich. Außerdem heißt es dort „in jenen Tagen“, nicht nur an einem Tag. Von 4Q51 ist hier wenig erhalten, aber auch dort steht „jene“ in der Mehrzahl.
+- *Ein längerer Schluss:* Die Septuaginta fügt an: „denn ihr habt euch einen König erwählt“ (ὅτι ὑμεῖς ἐξελέξασθε ἑαυτοῖς βασιλέα). Sie nennt den Grund also noch einmal ausdrücklich. Außerdem heißt es dort „in jenen Tagen“, nicht nur an einem Tag. Von 4Q51 ist hier wenig erhalten, aber auch dort steht „jene“ in der Mehrzahl.
 
 **19 Doch das Volk weigert sich, auf Schmuel zu hören. Sie sagen: „Nein! Ein König soll über uns sein!“**
 Die Rede hat nichts bewirkt.

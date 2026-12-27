@@ -218,6 +218,6 @@ Alles läuft ab, wie Gott es in 3,16 und 4,15–16 angeordnet hat (Cassuto). Die
 
 **31 Das Volk glaubt, verneigt sich und wirft sich nieder.**
 Mosches Sorge aus V. 1 bestätigt sich nicht: Die beiden Verben „glauben“ und „hören“ (וַיַּאֲמֵן, וַיִּשְׁמְעוּ) kehren nun bejaht wieder (Cassuto). Propp ist zurückhaltender: Dass überhaupt Zeichen nötig waren, verrät anfängliche Zweifel, die der Text nur andeutet. Gemeint ist Vertrauen, kein Glaubenssatz (Alter, ähnlich Leibtag). Das Volk erfährt, dass Gott sich seiner annimmt und sein Elend sieht, wie es in 3,7 und 3,16 zugesagt war. Die Verneigung ist hier ein Ausdruck des Dankes (Sarna). Zum ersten Mal in diesem Buch wird von einer Verehrung Gottes erzählt (Propp).
-- *Warum „glauben“ (וַיַּאֲמֵן) vor „hören“ (וַיִּשְׁמְעוּ)?* „Hören“ meint hier das Annehmen, wie in V. 1 und 9 (Hoffmann). Die Septuaginta hat dafür „sie freuten sich“; Hoffmann lehnt die Änderung ab.
+- *Warum „glauben“ (וַיַּאֲמֵן) vor „hören“ (וַיִּשְׁמְעוּ)?* „Hören“ meint hier das Annehmen, wie in V. 1 und 9 (Hoffmann). Die Septuaginta hat dafür „sie freuten sich“ (ἐχάρη); Hoffmann lehnt die Änderung ab.
 - *Brauchte es alle drei Zeichen?* Alter meint, zwei hätten genügt. Cassuto rechnet mit allen dreien. Daʿat Mikra lässt es offen: Manche mögen ohne jedes Zeichen geglaubt haben, andere erst nach dem letzten.
 - *Hält dieses Vertrauen?* Nur kurz. Nach Leibtag hofft das Volk vor allem auf leichtere Arbeit. Als sie in Kap. 5 schwerer wird, schwindet es wieder.

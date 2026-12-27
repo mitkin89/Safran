@@ -72,7 +72,7 @@ Gemeint sind die zwölf Männer aus 4,7–19.
 - *„Sie lassen es an nichts fehlen“:* Ein Midrasch erzählt, sie brachten Schlomo im Sommer, was sonst nur im Winter wächst, und im Winter, was sonst nur im Sommer wächst (Dewarim Rabba 1,5, bei Daʿat Mikra).
 - *„Wo sie gebraucht werden“:* Der hebräische Satz sagt nicht, *wer* dort ist, *ascher jihje scham* (אֲשֶׁר יִהְיֶה־שָּׁם).
   - Die Pferde: So Radak (bei Daʿat Mikra). Sie standen in eigenen Wagenstädten (9,19).
-  - Der König: So die Septuaginta und Raschi (bei Daʿat Mikra). Wo er gerade war, dorthin brachte man das Futter.
+  - Der König (ὁ βασιλεύς): So die Septuaginta und Raschi (bei Daʿat Mikra). Wo er gerade war, dorthin brachte man das Futter.
 - *Was ist „rechesch“?* *Rechesch* (hier וְלָרָכֶשׁ) sind schnelle Pferde. Mit ihnen reiten im Buch Ester die königlichen Boten (Est 8,10; Cogan, Daʿat Mikra).
 
 **9 Gott gibt Schlomo Weisheit und sehr viel Einsicht und eine Weite des Herzens wie der Sand am Ufer des Meeres.**
@@ -146,7 +146,7 @@ Vom Größten bis zum Kleinsten: Nichts in der Natur ist ihm zu gewaltig oder zu
   - Damit die Welt von Gott hört: So Alex Israel und Helfgot. Schlomo spricht es bei der Einweihung des Tempels aus: Auch der Fremde soll kommen und beten, damit alle Völker Gottes Namen kennen (8,41–43). Menschen lassen sich nun einmal von Pracht beeindrucken. Helfgot sieht darin auch die Gefahr: Man bleibt am Gebäude hängen und vergisst, wofür es steht.
   - Ein Vorbild für die Zukunft: So Daʿat Mikra. Jeschajahu und Micha sehen Völker nach Jerusalem ziehen: „Er soll uns seine Wege lehren“ (Jes 2,3; Mi 4,2). Daʿat Mikra vermutet, dass die Erinnerung an Schlomos Tage dieses Bild geprägt hat.
 - *Redete Schlomo zu den Fremden anders?* Der Netziv, Rabbi Naftali Zwi Jehuda Berlin (bei Daʿat Mikra), erzählt, Schlomo habe am Laubhüttenfest vor den Weisen der Völker das Buch Kohelet vorgetragen. Darum stehe darin nie der vierbuchstabige Gottesname, immer nur „Gott“, *Elohim* (אֱלֹהִים). Diesen Namen kannten alle.
-- *Was steht in anderen Fassungen?* In der Septuaginta und der Peschitta empfängt Schlomo von den Königen auch Geschenke. Die Septuaginta erzählt danach gleich von der Hochzeit mit Pharaos Tochter und der Eroberung Gesers. Im hebräischen Text steht das in 3,1 und 9,16.
+- *Was steht in anderen Fassungen?* In der Septuaginta und der Peschitta empfängt Schlomo von den Königen auch Geschenke (δῶρα). Die Septuaginta erzählt danach gleich von der Hochzeit mit Pharaos Tochter und der Eroberung Gesers. Im hebräischen Text steht das in 3,1 und 9,16.
 
 **15 Chiram, der König von Tyrus, schickt seine Diener zu Schlomo, denn er hat gehört, dass man ihn anstelle seines Vaters zum König gesalbt hat. Chiram hatte David nämlich immer geliebt.**
 Mit diesem Vers beginnt der Bericht vom Tempelbau, der bis Kap. 8 reicht. Zuerst braucht man Holz, Steine und Leute.
@@ -160,7 +160,7 @@ Mit diesem Vers beginnt der Bericht vom Tempelbau, der bis Kap. 8 reicht. Zuerst
   - Ein Verbündeter: So Cogan. In Verträgen des Alten Orients bezeichnet „lieben“ das Verhältnis zwischen Bündnispartnern.
 - *Was für eine Stadt war Tyrus?* Sie lag auf einer kleinen Insel, etwa 650 Meter vor der Küste (Olam ha-Tanach). Eine Siedlung auf dem Festland versorgte sie mit Wasser und Getreide. Erst Alexander der Große schüttete bei der Belagerung einen Damm auf, und seitdem ist sie mit dem Land verbunden (Daʿat Mikra).
 - *Wer war Chiram?* *Chiram* (חִירָם) regierte 34 Jahre, von etwa 970 bis 936 v. (Cogan; Olam ha-Tanach setzt ihn wenige Jahre früher an). In V. 24 und 32 heißt er *Chirom* (חִירוֹם). So sprach man den Namen in Phönizien aus. In der Chronik heißt er *Churam* (חוּרָם). Zur Bedeutung des Namens siehe zu 2 Sam 5,11.
-- *Ein Satz, der anders lautet:* In der Septuaginta schickt Chiram seine Diener, „um Schlomo zu salben“. Im hebräischen Text haben „sie“ ihn schon gesalbt, *maschchu* (מָשְׁחוּ), also die eigenen Leute.
+- *Ein Satz, der anders lautet:* In der Septuaginta schickt Chiram seine Diener, „um Schlomo zu salben“ (χρῖσαι). Im hebräischen Text haben „sie“ ihn schon gesalbt, *maschchu* (מָשְׁחוּ), also die eigenen Leute.
 
 **16–17 Schlomo lässt Chiram sagen: „Du kennst meinen Vater David. Er konnte dem Namen des Ewigen, seines Gottes, kein Haus bauen, wegen des Krieges, der ihn umgab, bis der Ewige die Feinde unter seine Fußsohlen legte.“**
 Schlomo fängt bei seinem Vater an. Er nennt ihn, bevor er von sich spricht, und so macht er es auch bei der Einweihung (8,15–20; Daʿat Mikra, Einleitung).
@@ -170,7 +170,7 @@ Schlomo fängt bei seinem Vater an. Er nennt ihn, bevor er von sich spricht, und
   - Er hatte Blut vergossen: So erzählt es David in der Chronik seinem Sohn (1 Chr 22,8).
 - *Verschweigt Schlomo den eigentlichen Grund?* Daʿat Mikra meint: ja, aus Achtung vor dem Vater. Einem fremden König wollte er nichts Ungünstiges über ihn sagen. *Lo jachol* (לֹא יָכֹל), „er konnte nicht“, lasse sich auch als „er durfte nicht“ verstehen, wie in Dtn 16,5.
 - *„Unter die Fußsohlen“:* So zeigte man im Alten Orient, wer gesiegt hatte. Der Sieger setzte dem Besiegten den Fuß auf den Nacken (vgl. Jos 10,24). Auf Bildern sieht man das bei einem Pharao und bei assyrischen Königen (Cogan, ähnlich Alter).
-- *Seine Füße oder meine?* Geschrieben steht „seine Füße“, vorgelesen wird „meine Füße“, *raglai* (רַגְלָי). Das eine meint David, das andere Schlomo (Daʿat Mikra mit Radak). Septuaginta, Targum und Peschitta haben „seine“.
+- *Seine Füße oder meine?* Geschrieben steht „seine Füße“, vorgelesen wird „meine Füße“, *raglai* (רַגְלָי). Das eine meint David, das andere Schlomo (Daʿat Mikra mit Radak). Septuaginta, Targum und Peschitta haben „seine“ (αὐτοῦ).
 - *Schrieb man sich Briefe?* Hier steht nur „er schickte“, *wa-jischlach* (וַיִּשְׁלַח). Nach der Chronik antwortete Chiram schriftlich (2 Chr 2,10). Auch der Ton passt. „Du weißt“, „und nun“, „ich habe gehört, was du mir geschickt hast“: Solche Wendungen kennt man aus erhaltenen Briefen (Olam ha-Tanach). Josephus behauptet sogar, die Schreiben würden noch in Tyrus aufbewahrt (Altertümer 8,2,8).
 
 **18 „Nun aber hat mir der Ewige, mein Gott, ringsum Ruhe verschafft. Es gibt keinen Widersacher und kein böses Geschick.“**
@@ -204,7 +204,7 @@ Schlomo beruft sich auf Gottes Wort durch Natan (2 Sam 7,12–13). Er baut nicht
 - *Warum freut er sich so?*
   - Aus Freundschaft: So Daʿat Mikra. Er freut sich, dass sein Freund David so einen Sohn hat. „Ein weiser Sohn macht seinem Vater Freude“, heißt es in den Sprüchen (Spr 10,1).
   - Weil er ein gutes Geschäft sieht: So Alter.
-- *Ein Fremder lobt den Gott Israels?* So höflich war man: Wer mit einem anderen Volk sprach, nannte dessen Gott (Daʿat Mikra, ähnlich Cogan). Auch der Gesandte Assyriens spricht vor Jerusalem vom „Ewigen“ (2 Kön 18,25). In der Septuaginta sagt Chiram nur „Gott“.
+- *Ein Fremder lobt den Gott Israels?* So höflich war man: Wer mit einem anderen Volk sprach, nannte dessen Gott (Daʿat Mikra, ähnlich Cogan). Auch der Gesandte Assyriens spricht vor Jerusalem vom „Ewigen“ (2 Kön 18,25). In der Septuaginta sagt Chiram nur „Gott“ (ὁ θεός).
 - *Dieselben Worte wie David:* David hatte an Schlomos Krönungstag gesagt: „Gelobt sei der Ewige, *baruch Adonai* (בָּרוּךְ יְהוָה), der heute einen auf meinen Thron gesetzt hat!“ (1,48; Daʿat Mikra).
 - *Freude ist in diesem Buch selten.* Fast immer gehört sie zu Schlomo (siehe zu 1,40). Hier teilt sie sogar ein fremder König.
 
@@ -272,7 +272,7 @@ Zusammen sind das hundertfünfzigtausend. Sie brechen in den Bergen Israels die 
 
 **32 Schlomos Bauleute, Chirams Bauleute und die Gibliter behauen sie. So bereiten sie das Holz und die Steine vor, um das Haus zu bauen.**
 Damit ist alles bereit. Im nächsten Vers beginnt der Bau.
-- *Wer sind die Gibliter?* *Ha-Giwlim* (hier וְהַגִּבְלִים) sind Leute aus Gewal, der Hafenstadt, die die Griechen Byblos nannten. Sie waren berühmte Handwerker. Jecheskel erwähnt „die Alten von Gewal und ihre Kundigen“, die Schiffe ausbesserten (Ez 27,9; Daʿat Mikra, Cogan). Cogan findet dieses eine Wort wertvoll: Byblos war damals eine eigene Stadt, und Schlomo hat vielleicht auch mit ihr einen Vertrag geschlossen.
+- *Wer sind die Gibliter?* *Ha-Giwlim* (hier וְהַגִּבְלִים) sind Leute aus Gewal, der Hafenstadt, die die Griechen Byblos (Βύβλος) nannten. Sie waren berühmte Handwerker. Jecheskel erwähnt „die Alten von Gewal und ihre Kundigen“, die Schiffe ausbesserten (Ez 27,9; Daʿat Mikra, Cogan). Cogan findet dieses eine Wort wertvoll: Byblos war damals eine eigene Stadt, und Schlomo hat vielleicht auch mit ihr einen Vertrag geschlossen.
   - Oder ein Beruf: Das Targum versteht „Steinmetze“.
 - *Wer baut also den Tempel?* Israeliten, Tyrer und Leute aus Byblos, nebeneinander. Alter und Helfgot machen darauf aufmerksam.
 - *Warum bereitet man alles vorher zu?* Auf der Baustelle selbst sollte man weder Hammer noch Axt hören (6,7; Daʿat Mikra).

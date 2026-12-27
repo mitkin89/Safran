@@ -16,7 +16,7 @@ Schlagworte: Namen · Toledot
 **Für Anfänger**
 
 - **„Söhne“** (bene, בְּנֵי): Verbundene Form von *banim*. Bei Völkern heißt das Wort auch „Angehörige“.
-- **Madaj** (מָדַי) sind die Meder, **Jawan** (יָוָן) die Ionier, also die Griechen.
+- **Madaj** (מָדַי) sind die Meder, **Jawan** (יָוָן) die Ionier (Ἴωνες), also die Griechen.
 
 **Für Fortgeschrittene**
 
@@ -36,7 +36,7 @@ Schlagworte: Namen · Toledot
 **Für Profis**
 
 - **Rifat oder Difat?**
-  - *Lesarten:* „Rifat“ (ריפת) haben der hebräische Text, der Samaritaner und die Septuaginta. „Difat“ (דיפת) steht in 1 Chronik 1,6. Die Peschitta schreibt hier „Difar“, also wohl ebenfalls mit D.
+  - *Lesarten:* „Rifat“ (Ῥιφάθ, ריפת) haben der hebräische Text, der Samaritaner und die Septuaginta. „Difat“ (דיפת) steht in 1 Chronik 1,6. Die Peschitta schreibt hier „Difar“, also wohl ebenfalls mit D.
   - *Wie kam es dazu?* Resch (ר) und Dalet (ד) sehen einander sehr ähnlich. Ein Schreiber hielt den einen Buchstaben für den anderen.
   - *Urteil:* Umstritten. Hendel hält „Difat“ für ursprünglich. Hamilton bleibt bei „Rifat“, weil die Handschriften es stützen. Sarna bemerkt, dass man keinen der beiden Namen sicher zuordnen kann.
 
@@ -56,9 +56,9 @@ Schlagworte: Namen · Textvarianten
 **Für Profis**
 
 - **Dodanim oder die Leute von Rhodos?**
-  - *Lesarten:* „Dodanim“ (דדנים) hat der hebräische Text. „Rodanim“ (רדנים) haben der Samaritaner und 1 Chronik 1,7. Die Septuaginta übersetzt „Rhodier“. Auch in der Peschitta steht ein R, aber an zweiter Stelle: „Doranim“.
+  - *Lesarten:* „Dodanim“ (דדנים) hat der hebräische Text. „Rodanim“ (רדנים) haben der Samaritaner und 1 Chronik 1,7. Die Septuaginta übersetzt „Rhodier“ (Ῥόδιοι). Auch in der Peschitta steht ein R, aber an zweiter Stelle: „Doranim“.
   - *Wie kam es dazu?* Wieder wurden Dalet (ד) und Resch (ר) verwechselt.
-  - *Urteil:* Hendel und Mathews halten „Rodanim“ für richtig. Auch Wenham nennt das die einfachste Lösung. Er gibt aber zu bedenken: Von zwei Lesarten ist oft die schwierigere die alte, und das wäre „Dodanim“. Hamilton sieht für „Dodanim“ nur einen Weg: Beide Namen müssten aus einem dritten entstanden sein, *Dananim*, den Danaern in Griechenland.
+  - *Urteil:* Hendel und Mathews halten „Rodanim“ für richtig. Auch Wenham nennt das die einfachste Lösung. Er gibt aber zu bedenken: Von zwei Lesarten ist oft die schwierigere die alte, und das wäre „Dodanim“. Hamilton sieht für „Dodanim“ nur einen Weg: Beide Namen müssten aus einem dritten entstanden sein, *Dananim*, den Danaern (Δαναοί) in Griechenland.
 
 Schlagworte: Textvarianten
 
@@ -281,7 +281,7 @@ Schlagworte: Textvarianten · Ortsangaben
 
 - **„Es wurde geboren“ ohne Subjekt** (jullad, יֻלַּד): Was geboren wurde, sagt erst Vers 22.
 - **Wer ist der Ältere?** (achi jefet ha-gadol, אֲחִי יֶפֶת הַגָּדוֹל): „Der ältere Bruder Jefets“ oder „der Bruder des älteren Jefet“. Das Beiwort kann zu beiden gehören. „Der große“ heißt unter zweien „der ältere“ (Waltke S. 269). Die Reihe „Schem, Cham, Jefet“ spricht für Schem, die Akzente verbinden „der ältere“ mit Jefet. Cassuto erklärt „Bruder Jefets“ aus einem alten Brauch: Man benennt jemanden nach dem ältesten Bruder, wie Mirjam in Exodus 15,20. **Davon hängt ab, ob Schem oder Jefet der ältere Sohn Noachs ist.**
-- **Übersetzungen:** *Schem* ist der ältere: Alter, Wenham, Hamilton und die meisten modernen Bibeln (NJPS, NRSV, REB, NAB, NJB). *Jefet* ist der ältere: Septuaginta, Symmachus, Hirsch, Buber-Rosenzweig, NIV. Ebenso Raschi zur Stelle. Er rechnet: Noach war 500, als er zu zeugen begann (5,32), und 600 bei der Flut. Schem wurde aber erst zwei Jahre nach der Flut hundert (11,10). Also kam ein anderer Sohn vor ihm. Für Schem spricht nach Sarna die Grammatik: Ein Eigenname wie „Jefet“ bekommt im Hebräischen gewöhnlich kein Beiwort.
+- **Übersetzungen:** *Schem* ist der ältere: Alter, Wenham, Hamilton und die meisten modernen Bibeln (NJPS, NRSV, REB, NAB, NJB). *Jefet* ist der ältere: Septuaginta (τοῦ μείζονος), Symmachus (τοῦ πρεσβυτέρου), Hirsch, Buber-Rosenzweig, NIV. Ebenso Raschi zur Stelle. Er rechnet: Noach war 500, als er zu zeugen begann (5,32), und 600 bei der Flut. Schem wurde aber erst zwei Jahre nach der Flut hundert (11,10). Also kam ein anderer Sohn vor ihm. Für Schem spricht nach Sarna die Grammatik: Ein Eigenname wie „Jefet“ bekommt im Hebräischen gewöhnlich kein Beiwort.
 
 Schlagworte: Übersetzungsfrage · Steigerung
 
@@ -309,7 +309,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Profis**
 
 - **Masch, Massa oder Meschech?**
-  - *Lesarten:* „Masch“ (מש) hat der hebräische Text, „Massa“ (משא) der Samaritaner. „Meschech“ (משך) haben die Septuaginta und 1 Chronik 1,17.
+  - *Lesarten:* „Masch“ (מש) hat der hebräische Text, „Massa“ (משא) der Samaritaner. „Meschech“ (Μοσόχ, משך) haben die Septuaginta und 1 Chronik 1,17.
   - *Wie kam es dazu?* Nach Hendel haben beide den seltsamen Namen an einen bekannten angeglichen: „Massa“ an „Mescha“ in Vers 30, „Meschech“ an den Sohn Jefets in Vers 2.
   - *Urteil:* Hendel hält „Masch“ für ursprünglich. Auch Mathews sieht keinen Grund, den Text zu ändern: „Masch“ kann ein eigenes Volk sein. Die NIV folgt dagegen der Chronik.
 - **Vier Enkel werden Söhne**
@@ -327,7 +327,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Satzbau:** Das Subjekt steht jedes Mal vor „er zeugte“ (jalad, יָלַד). So wechselt der Text von einem Vater zum nächsten. Die Septuaginta schiebt hier *Kenan* als weitere Generation ein (siehe zu 11,12).
+- **Satzbau:** Das Subjekt steht jedes Mal vor „er zeugte“ (jalad, יָלַד). So wechselt der Text von einem Vater zum nächsten. Die Septuaginta schiebt hier *Kenan* (Καϊνάν) als weitere Generation ein (siehe zu 11,12).
 
 ## Genesis 10,25
 

@@ -24,10 +24,10 @@ Vor dem Fall Jerichos hatte Jehoschua gewarnt: Wer etwas vom Gebannten nimmt, br
 - *Richtet sich die Erzählung gegen den Stamm Jehuda?* Olam ha-Tanach vermutet darin eine Spitze: Der erste, der im Land sündigt, kommt ausgerechnet aus Jehuda, und erzählt werde das im Sinne des Hauses Josef. Umgekehrt habe man später versucht, einen Mann aus Bet-El zum ersten Sünder zu machen (siehe zum Zusatz der Septuaginta bei 6,26).
   - Was die Erzählung selbst lehren will, sieht auch Olam ha-Tanach woanders: Gott hilft Israel nur, wenn es ihm treu ist.
   - Im übrigen Buch wird Achans Tat keinem Stamm vorgehalten. In 22,20 steht sie als Warnung für alle, denn der Zorn traf die ganze Gemeinde.
-- *Achan oder Achar?* In 1 Chr 2,7 heißt er Achar, „der Israel ins Unglück stürzte“: *Achar* (עָכָר) und *ocher* (עוֹכֵר) klingen aneinander an. Auch die Septuaginta und die syrische Übersetzung (Peschitta) schreiben hier Achar.
+- *Achan oder Achar?* In 1 Chr 2,7 heißt er Achar, „der Israel ins Unglück stürzte“: *Achar* (עָכָר) und *ocher* (עוֹכֵר) klingen aneinander an. Auch die Septuaginta und die syrische Übersetzung (Peschitta) schreiben hier Achar (Ἀχάρ).
   - Achar ist ein späterer Beiname: So Kitchen. Er spielt auf das schlimme Ende an. „Achan“ (עָכָן) gibt es in der Bibel sonst nicht, aber in anderen Texten, vom syrischen Alalach des 18. Jh. v. bis zu den Puniern. Der Name sei also nicht erfunden. Auch Olam ha-Tanach hält „Achan“ für ursprünglich.
   - Die Laute n (נ) und r (ר) wechseln in Namen manchmal: Das erwägt Daʿat Mikra. Luzzatto (bei Daʿat Mikra) dachte an einen vollen Namen Achran (עָכְרָן), der in Num 7,72 vorkommt.
-- *Sawdi oder Simri?* In 1 Chr 2,6 heißt der Sohn Serachs Simri (זִמְרִי) statt Sawdi (זַבְדִּי), ähnlich in der Septuaginta. In der hebräischen Schrift sehen sich d (ד) und r (ר) sehr ähnlich, und b und m klingen verwandt (Daʿat Mikra). Auch können Menschen in der Bibel zwei Namen haben, etwa eine der Frauen Esaws (Gen 26,34; 36,2).
+- *Sawdi oder Simri?* In 1 Chr 2,6 heißt der Sohn Serachs Simri (זִמְרִי) statt Sawdi (זַבְדִּי), ähnlich in der Septuaginta (Ζαμβρί). In der hebräischen Schrift sehen sich d (ד) und r (ר) sehr ähnlich, und b und m klingen verwandt (Daʿat Mikra). Auch können Menschen in der Bibel zwei Namen haben, etwa eine der Frauen Esaws (Gen 26,34; 36,2).
 - *Ein harter Übergang:* Direkt vor unserem Vers steht: „Der Ewige war mit Jehoschua“ (6,27). Gleich darauf entbrennt sein Zorn. Auf den Gegensatz weist Daʿat Mikra hin. Nach Olam ha-Tanach trifft die Niederlage den Leser dadurch umso überraschender.
 
 **2 Jehoschua schickt Männer von Jericho nach Ai, das bei Bet-Awen liegt, östlich von Bet-El. Er sagt: „Geht hinauf und erkundet das Land!“ Sie gehen hinauf und erkunden Ai.**
@@ -40,7 +40,7 @@ Jehoschua ahnt nichts von dem Vergehen. Darum setzt er die Eroberung fort, wie e
 - *Wo lag Ai?* Meist sucht man es auf dem Hügel et-Tell bei Bet-El. Andere denken an einen Hügel in der Nähe, den man noch nicht erkannt hat (Daʿat Mikra). Zu den Ausgrabungen siehe Kap. 8.
 - *Wo hört man von Ai zum ersten Mal?* Bei Awraham. Er schlug sein Zelt zwischen Bet-El und Ai auf und baute dort einen Altar (Gen 12,8). Unser Vers beschreibt die Lage mit ganz ähnlichen Worten (מִקֶּדֶם לְבֵית־אֵל). Awraham kam allerdings von Norden, aus Sichem. Jehoschua kommt von Osten (Daʿat Mikra).
 - *Was bedeutet Bet-Awen?* *Bet Awen* (בֵּית אָוֶן) heißt „Haus des Unrechts“ oder „Haus des Unheils“. Als in Bet-El ein goldenes Kalb stand, verspotteten die Propheten die Stadt mit diesem Namen (Hos 4,15; vgl. Am 5,5). Hier und in 18,12 ist aber ein eigener Ort neben Bet-El gemeint (Daʿat Mikra, Dozeman).
-  - Der Ort hieß einmal Bet-On: So Olam ha-Tanach. Das Werk sieht darin keinen eigenen Ort, sondern die heilige Stätte von Bet-El, wo schon Awraham einen Altar baute. Erst später habe man den Spott in den Namen hineingelesen. Die Septuaginta schreibt in 18,12 „Baithon“ (Dozeman).
+  - Der Ort hieß einmal Bet-On: So Olam ha-Tanach. Das Werk sieht darin keinen eigenen Ort, sondern die heilige Stätte von Bet-El, wo schon Awraham einen Altar baute. Erst später habe man den Spott in den Namen hineingelesen. Die Septuaginta schreibt in 18,12 „Baithon“ (Βαιθών) (Dozeman).
   - Für Dozeman klingt der Name hier wie eine Vorwarnung: „Ruine“ (הָעַי) und „Haus des Unheils“ (בֵּית אָוֶן) lassen nichts Gutes erwarten.
 - *Eine kürzere Fassung:* In der Septuaginta fehlen „von Jericho“ und „bei Bet-Awen“ (Dozeman).
 
@@ -75,7 +75,7 @@ Jehoschua wählt die höhere der beiden Zahlen, also ist er vorsichtig (Daʿat M
 Kleider zerreißen und Staub auf den Kopf streuen sind Zeichen der Trauer (1 Sam 4,12; Hattin, Daʿat Mikra). Jehoschua findet zuerst keine Worte. Bis er spricht, vergeht der ganze Tag (Olam ha-Tanach).
 - *Wann hatte er zuletzt seine Kleider zerrissen?* Nach dem Bericht der zwölf Kundschafter, gemeinsam mit Kalew (Num 14,6). Damals fielen Mosche und Aharon auf ihr Gesicht (Num 14,5). Jetzt tut Jehoschua beides (Hattin, Dozeman).
 - *Warum vor der Lade?* Dort ist Gott besonders nahe. Daʿat Mikra findet in der ganzen Bibel keine zweite Stelle, an der sich jemand vor der Lade niederwirft. Das Werk vergleicht einen Brauch aus der Zeit der Mischna: Bei großer Dürre trug man den Toraschrein auf den Platz der Stadt und betete dort (Taanit 2,1).
-- *Eine andere Fassung:* In der Septuaginta steht nur „vor dem Ewigen“, ohne Lade (Olam ha-Tanach, Dozeman).
+- *Eine andere Fassung:* In der Septuaginta steht nur „vor dem Ewigen“ (ἐναντίον κυρίου), ohne Lade (Olam ha-Tanach, Dozeman).
 
 **7 Jehoschua sagt: „Ach, Herr, Ewiger! Warum hast du dieses Volk über den Jordan geführt? Um uns den Amoritern auszuliefern, damit sie uns vernichten? Hätten wir uns doch entschlossen, jenseits des Jordan zu bleiben!“**
 Das ist ein erstaunlicher Satz aus dem Mund Jehoschuas. Vierzig Jahre zuvor hatte er sich gegen alle gestellt, die genau so redeten.
@@ -89,7 +89,7 @@ Das ist ein erstaunlicher Satz aus dem Mund Jehoschuas. Vierzig Jahre zuvor hatt
 - *Warum „Amoriter“?* Vielleicht gehörten die Leute von Ai zu diesem Volk. Vielleicht steht der Name auch für alle Bewohner Kanaans (Daʿat Mikra). In V. 9 sagt Jehoschua „Kanaaniter“ und meint dieselben Gegner (Alter, Olam ha-Tanach).
 - *Klagt so auch eine alte Nacherzählung?* Ja, noch schärfer. In einem jüdischen Werk, das die Bibel nacherzählt und früher irrtümlich Philo zugeschrieben wurde, sagt Jehoschua: Lieber wären wir im Schilfmeer gestorben oder in der Wüste wie unsere Väter (bei Olam ha-Tanach).
 - *„Jenseits des Jordan“:* das Ostufer, das Mosche schon erobert hatte (Daʿat Mikra).
-- *Eine mildere Fassung:* In der Septuaginta fragt Jehoschua: „Warum hat *dein Knecht* dieses Volk herübergeführt?“ Damit klagt er sich selbst an und nicht Gott (Dozeman). Olam ha-Tanach hält den hebräischen Text für besser: Gott hat das Volk geführt, also soll er ihm auch weiterhelfen.
+- *Eine mildere Fassung:* In der Septuaginta fragt Jehoschua: „Warum hat *dein Knecht* (ὁ παῖς σου) dieses Volk herübergeführt?“ Damit klagt er sich selbst an und nicht Gott (Dozeman). Olam ha-Tanach hält den hebräischen Text für besser: Gott hat das Volk geführt, also soll er ihm auch weiterhelfen.
 
 **8 „Ach, mein Herr, was soll ich sagen, nachdem Israel seinen Feinden den Rücken gekehrt hat?“**
 Ihm fehlen die Worte. Ähnlich hilflos steht Jehuda vor Josef: „Was sollen wir sagen?“ (מַה־נֹּאמַר, Gen 44,16; Daʿat Mikra). Olam ha-Tanach hört auch Verwunderung heraus. Gott hatte doch versprochen, dass die *Feinde* Israel den Rücken (עֹרֶף) zeigen (Ex 23,27).
@@ -165,7 +165,7 @@ Der Leser kennt den Namen seit V. 1. Jehoschua und das Volk erfahren ihn erst je
 - *Wie nahm Jehuda das auf?* Ein Midrasch erzählt von einem Streit: Der Stamm Jehuda stellte sich vor seinen Mann, und es gab sogar Tote (Bamidbar Rabba 23; bei Daʿat Mikra).
 - *Warum gerade Jehuda?* Der Text gibt keinen Grund an. Dass ein Mann aus dem angesehensten Stamm der Täter ist, verschweigt er nicht, er sagt es sogar mehrmals (V. 1 und 16–18).
 - *Kleine Unebenheiten in V. 17:*
-  - „Die Sippe Jehudas“ (מִשְׁפַּחַת יְהוּדָה): Jehuda ist ein Stamm und keine Sippe. Einige hebräische Handschriften haben die Mehrzahl „die Sippen“ (Alter), ebenso die Septuaginta (Olam ha-Tanach).
+  - „Die Sippe Jehudas“ (מִשְׁפַּחַת יְהוּדָה): Jehuda ist ein Stamm und keine Sippe. Einige hebräische Handschriften haben die Mehrzahl „die Sippen“ (Alter), ebenso die Septuaginta (κατὰ δήμους) (Olam ha-Tanach).
   - „Mann für Mann“ (לַגְּבָרִים): Nach V. 14 müssten jetzt die Häuser kommen. So steht es auch in einigen hebräischen Handschriften, in der Peschitta und in der Vulgata (Olam ha-Tanach). Daʿat Mikra erklärt unseren Text: Gemeint sind die Männer an der Spitze der Häuser.
 
 **19 Jehoschua sagt zu Achan: „Mein Sohn, gib dem Ewigen, dem Gott Israels, die Ehre und leg vor ihm ein Bekenntnis ab! Sag mir doch, was du getan hast. Verbirg es nicht vor mir!“**
@@ -199,7 +199,7 @@ Sehen, begehren, nehmen: So knapp beschreibt Achan, wie es dazu kam. Dieselben d
 - *Was ist Schinar (שִׁנְעָר)?* Babylonien (Gen 10,10; 11,2). Mäntel von dort waren berühmt (Daʿat Mikra).
   - Kam babylonische Kleidung bis Jericho? Das ist gut denkbar. Babylonien verkaufte Stoffe schon seit dem 19. oder 18. Jh. v. bis nach Nordsyrien. Im 14. Jh. v. zogen seine Händler durch Kanaan nach Ägypten, und einige wurden unterwegs ausgeraubt (Kitchen).
   - Kitchen hält auch den Namen für ein Zeichen echter Erinnerung. In Keilschrifttexten und ägyptischen Quellen gebrauchte man ihn für Babylonien vom 16. bis zum 13. Jh. v., später nicht mehr. Die Bibel selbst verwendet ihn allerdings weiter (Dan 1,2).
-  - Die Septuaginta kennt hier kein Schinar. Sie beschreibt ein buntes Stück, vielleicht einen Teppich oder Leder (Dozeman).
+  - Die Septuaginta kennt hier kein Schinar. Sie beschreibt ein buntes Stück (ψιλὴν ποικίλην), vielleicht einen Teppich oder Leder (Dozeman).
 - *Was ist eine „Zunge“ (לְשׁוֹן) aus Gold?* Ein länglicher Barren. Einen solchen fand man in Geser (Daʿat Mikra). Mit demselben Wort bezeichnen die Amarnabriefe (14. Jh. v.) Goldbarren. Der König von Mitanni schickte dem Pharao einen von tausend Schekel, zwanzigmal so schwer wie Achans Stück (Kitchen).
 - *In welcher Reihenfolge zählt er auf?* Er beginnt mit dem Mantel, dem leichtesten Vergehen, und kommt dann erst zu Silber und Gold (Olam ha-Tanach).
 - *Und wo lag das Gold?* Das Silber lag unter dem Mantel. Das Gold erwähnt er am Ende nicht mehr. Vielleicht zählt er es zum Silber, vielleicht lag es an einer anderen Stelle im Zelt (Daʿat Mikra).
@@ -216,7 +216,7 @@ Was heimlich vergraben war, liegt nun offen vor aller Augen. „Vor dem Ewigen�
 - *Hingestellt oder ausgeschüttet?* Das Verb *wajazzikum* (וַיַּצִּקֻם) lässt beides zu.
   - Hingestellt, damit alle es sehen: So Daʿat Mikra und Olam ha-Tanach mit 2 Sam 15,24.
   - Ausgeschüttet: Das erwägt Ralbag. Zweihundert Schekel Silber sind viele einzelne Stücke. Man leerte sie aus, damit jeder sah, dass alles da war.
-- *Eine andere Fassung:* In der Septuaginta bringt man die Sachen zu Jehoschua und den Ältesten, nicht zu allen Israeliten (Dozeman).
+- *Eine andere Fassung:* In der Septuaginta bringt man die Sachen zu Jehoschua und den Ältesten (τοὺς πρεσβυτέρους), nicht zu allen Israeliten (Dozeman).
 
 **24 Jehoschua nimmt Achan, den Sohn Serachs, das Silber, den Mantel, die Goldzunge, seine Söhne, seine Töchter, sein Rind, seinen Esel, seine Schafe, sein Zelt und alles, was ihm gehört. Ganz Israel ist bei ihm. Sie führen sie hinauf ins Tal Achor.**
 Die Liste ist schwer zu lesen. Kinder stehen zwischen Gold und Vieh, als wären sie Besitz. Alter nennt das beunruhigend.

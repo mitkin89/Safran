@@ -86,7 +86,7 @@ Jehuda kommt ohne Gruß zur Sache. Seine Begierde steht im Gegensatz zu Josefs Z
 
 **17 Er verspricht ein Ziegenböckchen, sie verlangt ein Pfand.**
 Jehuda hat nichts zum Bezahlen bei sich, er handelt also aus einem plötzlichen Antrieb (Sarna). Das Böckchen erinnert an das Tier, mit dessen Blut die Brüder Jaakow täuschten (Alter, Daʿat Mikra). Tamar denkt voraus: Mit dem Pfand kann sie später beweisen, wer der Vater ist (Alter).
-- *Das Wort „Pfand“:* Hebräisch *erawon* (עֵרָבוֹן), es lebt im Griechischen, Lateinischen und Italienischen weiter (Luzzatto). Mit demselben Wortstamm verbürgt sich Jehuda später für Binjamin (אֶעֶרְבֶנּוּ, 43,9; 44,32; Sarna, Daʿat Mikra). Grumet hört in *erawon* außerdem die Namen der beiden toten Söhne, Er und Onan.
+- *Das Wort „Pfand“:* Hebräisch *erawon* (עֵרָבוֹן), es lebt im Griechischen (ἀρραβών), Lateinischen und Italienischen weiter (Luzzatto). Mit demselben Wortstamm verbürgt sich Jehuda später für Binjamin (אֶעֶרְבֶנּוּ, 43,9; 44,32; Sarna, Daʿat Mikra). Grumet hört in *erawon* außerdem die Namen der beiden toten Söhne, Er und Onan.
 
 **18 Sie erhält Siegel, Schnur und Stab und wird schwanger.**
 Das Siegel, meist eine kleine Rolle an einer Schnur, vertrat die Unterschrift und war etwas sehr Persönliches (Alter, Sarna). Herodot berichtet, dass jeder Babylonier Siegel und Stab bei sich trug (Luzzatto, Sarna). Auch der Stab trug wohl ein persönliches Zeichen. Aus Syrien kennt man Bronzestäbe mit kleinen Löwenköpfen, allerdings erst aus dem 8.–7. Jahrhundert v., aus anderen Gegenden Stabköpfe mit eingeritzten Namen (Sarna). Jehuda gibt also viel aus der Hand.

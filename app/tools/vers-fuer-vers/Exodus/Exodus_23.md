@@ -10,7 +10,7 @@ Das Kapitel schließt die Gesetze ab, die am Sinai auf die Zehn Worte folgen. Zu
 Der Vers geht vom Gerede im Alltag zur Aussage vor Gericht über. Alter sieht darin eine Steigerung, Cassuto einen Schluss vom Leichteren auf das Schwerere: Was man nicht einmal herumerzählen darf, darf man erst recht nicht vor Gericht bringen. Sarna zählt in V. 1–3 fünf Verbote, die ein unparteiisches Verfahren sichern sollen. Das erste gelte Parteien und Zeugen, mittelbar auch dem Richter.
 - *Verbreiten oder anhören?* Das hebräische Verb (תִשָּׂא) kann „aussprechen“ und „annehmen“ heißen.
   - Aussprechen: So Luzzatto mit Ibn Esra, Cassuto und Alter.
-  - Annehmen: So die Weisen und Onkelos (bei Hoffmann), auch die Septuaginta (bei Propp). Verboten ist es dann, übler Nachrede Gehör zu schenken. Ein Richter darf keine Partei anhören, solange die andere fehlt.
+  - Annehmen: So die Weisen und Onkelos (bei Hoffmann), auch die Septuaginta (παραδέξῃ) (bei Propp). Verboten ist es dann, übler Nachrede Gehör zu schenken. Ein Richter darf keine Partei anhören, solange die andere fehlt.
   - Beides: So Daʿat Mikra. Auch ein wahrer Bericht fällt unter das Verbot, wenn er das Urteil verzerrt.
 - *Was ist mit dem zweiten Satz gemeint?* Niemand soll einer ungerechten Partei durch seine Aussage helfen (Cassuto, Hoffmann). Die Weisen gehen weiter: Man darf auch dann nicht als Augenzeuge auftreten, wenn man von der Wahrheit überzeugt ist, den Vorfall aber nicht selbst gesehen hat (Hoffmann, Daʿat Mikra).
 

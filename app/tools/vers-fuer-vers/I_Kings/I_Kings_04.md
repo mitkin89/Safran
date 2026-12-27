@@ -133,7 +133,7 @@ Zwei Listen: zuerst Schlomos Minister (V. 1–6), dann zwölf Vögte, die in zw�
 **16 Baana, der Sohn Chuschais, in Ascher und Bealot.**
 *Neunter Bezirk.* Er liegt im Nordwesten, am Meer bis hinauf in die Gegend von Tyrus.
 - *Noch ein Sohn eines Vertrauten?* Vielleicht war Chuschai der „Freund Davids“, der Awschalom in die Irre führte (Daʿat Mikra, Olam ha-Tanach). Cogan hält das für unsicher.
-- *Wo ist Bealot?* *Bealot* (hier וּבְעָלוֹת, „und in Bealot“) hat man nicht sicher gefunden. Daʿat Mikra denkt an Baalat, das Schlomo später ausbaute (9,18), und sucht es im Libanon, nördlich von Ascher. Die Septuaginta liest „Maala“ oder „Maalot“. Einige denken deshalb an die steile Küste bei Tyrus (bei Cogan).
+- *Wo ist Bealot?* *Bealot* (hier וּבְעָלוֹת, „und in Bealot“) hat man nicht sicher gefunden. Daʿat Mikra denkt an Baalat, das Schlomo später ausbaute (9,18), und sucht es im Libanon, nördlich von Ascher. Die Septuaginta liest „Maala“ oder „Maalot“ (Μααλώθ). Einige denken deshalb an die steile Küste bei Tyrus (bei Cogan).
 - *Was fehlt hier vielleicht schon?* Schlomo trat später zwanzig Städte in Galiläa an Chiram ab (9,11). Weil die Ebene von Akko nicht erwähnt wird, meint Olam ha-Tanach, die Liste sei erst danach entstanden. Cogan findet dafür keinen Hinweis.
 
 **17 Jehoschafat, der Sohn Paruachs, in Jissachar.**
@@ -151,10 +151,10 @@ Zwei Listen: zuerst Schlomos Minister (V. 1–6), dann zwölf Vögte, die in zw�
   - Drei Teile: So Daʿat Mikra und Olam ha-Tanach (in einem der Beiträge). Der Norden (V. 13), die Mitte (V. 14) und der Süden (V. 19). So war das Land auch unter den drei Stämmen dort verteilt (Jos 13).
   - Ein Vater und sein Sohn: So Daʿat Mikra. Gewer ist wohl der Vater von „Ben-Gewer“ aus V. 13.
   - Eine Verdoppelung: So Cogan. Der Vers wiederhole V. 13 mit anderen Worten.
-  - Die Septuaginta liest „im Land Gad“ statt „Gilead“.
+  - Die Septuaginta liest „im Land Gad“ (ἐν τῇ γῇ Γάδ) statt „Gilead“.
 - *Wer ist der „eine Statthalter im Land“?* *U-neziw echad ascher ba-arez* (וּנְצִיב אֶחָד אֲשֶׁר בָּאָרֶץ). Es ist der rätselhafteste Satz der Liste: kein Name, kein Bezirk, und eigentlich sind die zwölf schon voll.
   - Der Chef aller Vögte: So Josephus und Raschi (bei Cogan). Es wäre Asarjahu aus V. 5.
-  - Der Mann für Jehuda: So Daʿat Mikra, Alter und Cogan. „Das Land“ ist das eigene, das Land des Königsstammes. So sagten auch die Assyrer einfach „das Land“, wenn sie Assyrien meinten. Außerdem beginnt V. 20 mit dem Wort „Jehuda“. Daʿat Mikra liest es doppelt: „ein Statthalter, der im Land Jehuda ist“, und: „Jehuda und Israel waren zahlreich.“ Ein Textzeuge der Septuaginta hat „im Land Jehuda“ wirklich da stehen.
+  - Der Mann für Jehuda: So Daʿat Mikra, Alter und Cogan. „Das Land“ ist das eigene, das Land des Königsstammes. So sagten auch die Assyrer einfach „das Land“, wenn sie Assyrien meinten. Außerdem beginnt V. 20 mit dem Wort „Jehuda“. Daʿat Mikra liest es doppelt: „ein Statthalter, der im Land Jehuda ist“, und: „Jehuda und Israel waren zahlreich.“ Ein Textzeuge der Septuaginta hat „im Land Jehuda“ (ἐν γῇ Ἰούδα) wirklich da stehen.
   - Der Mann für den dreizehnten Monat: So einer von zwei Rabbinen im Talmud (Sanhedrin 12a, bei Daʿat Mikra). Der jüdische Kalender hat in manchen Jahren einen Monat mehr. Auch dann wollte der Hof essen.
 - *Musste Jehuda nichts zahlen?* Das ist eine Frage mit Folgen.
   - Der König bevorzugte seinen Stamm: So Leibtag und einige, die Alex Israel und Helfgot anführen. Dann hätte der Norden den Hof allein ernährt. Das könnte erklären, warum die zehn Stämme später nicht mehr mitmachten.

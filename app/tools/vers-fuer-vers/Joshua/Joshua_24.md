@@ -40,7 +40,7 @@ Zum letzten Mal ruft Jehoschua das Volk zusammen, diesmal nach Sichem (V. 1). Im
   - Vor der Lade: So Daʿat Mikra und Radak (bei Shulman). Man brachte sie für diesen Tag aus Schilo her. Ausdrücklich erzählt wird das nicht.
   - Vor dem Altar: Diese Möglichkeit nennt Daʿat Mikra daneben. Er könnte mit dem „Heiligtum“ in V. 26 gemeint sein.
 - *War wirklich das ganze Volk da?* Daʿat Mikra erinnert an den Grundsatz des Talmud, dass die Mehrheit für das Ganze steht (Horajot 3b). Wo buchstäblich alle gemeint sind, zählt das Buch auch Frauen und Kinder auf (8,35).
-- *Schilo statt Sichem:* In der Septuaginta findet alles in Schilo statt, hier und in V. 25. Die meisten Forscher halten Sichem für ursprünglich, auch Dozeman, denn zur Terebinthe in V. 26 passt nur Sichem.
+- *Schilo statt Sichem:* In der Septuaginta findet alles in Schilo (Σηλώ) statt, hier und in V. 25. Die meisten Forscher halten Sichem für ursprünglich, auch Dozeman, denn zur Terebinthe in V. 26 passt nur Sichem.
   - Man wollte ausgleichen: So eine Erklärung in Olam ha-Tanach. In 18,1 und 19,51 ist Schilo der Ort der Versammlung.
   - Oder man wollte den Samaritanern, deren heiliger Berg bei Sichem liegt, keine Stütze geben (Olam ha-Tanach, bei Dozeman auch andere).
 
@@ -73,7 +73,7 @@ Der eine bekommt sofort ein Land. Der andere, der Träger der Verheißung, muss 
   - Vielleicht als kleine Wiedergutmachung, weil Jaakow ihm den Segen genommen hatte (Gen 27): So Alter vorsichtig.
 - *Warum steht Jaakow vor Esaw?* Esaw kam zuerst zur Welt. Genannt wird Jaakow als Erster, weil er der Wichtigere ist (Olam ha-Tanach).
 - *Warum musste Jaakow warten?* So war es Awraham angekündigt: Seine Nachkommen würden erst Fremde und Sklaven in einem anderen Land sein (Gen 15,13; Daʿat Mikra).
-- *Ein längerer Text in der Septuaginta:* Dort folgt, dass Jaakows Familie in Ägypten zu einem großen, zahlreichen und starken Volk wurde und die Ägypter sie unterdrückten. Das ähnelt Dtn 26,5–6. Olam ha-Tanach hält den Satz für möglicherweise ursprünglich. Ohne ihn erfährt man hier nicht, warum Gott die Ägypter schlägt. Ein Abschreiber könnte vom ersten Wort „Ägypten“ (מִצְרָיִם) gleich zum nächsten gesprungen sein.
+- *Ein längerer Text in der Septuaginta:* Dort folgt, dass Jaakows Familie in Ägypten zu einem großen, zahlreichen und starken Volk (ἔθνος μέγα καὶ πολὺ καὶ κραταιόν) wurde und die Ägypter sie unterdrückten (ἐκάκωσαν). Das ähnelt Dtn 26,5–6. Olam ha-Tanach hält den Satz für möglicherweise ursprünglich. Ohne ihn erfährt man hier nicht, warum Gott die Ägypter schlägt. Ein Abschreiber könnte vom ersten Wort „Ägypten“ (מִצְרָיִם) gleich zum nächsten gesprungen sein.
 
 **5 „Ich sandte Mosche und Aharon und schlug Ägypten mit dem, was ich in seiner Mitte tat. Danach führte ich euch heraus.“**
 Die zehn Plagen stecken in einem halben Satz. Jeder kannte sie, Jehoschua musste sie nicht aufzählen (Daʿat Mikra).
@@ -135,7 +135,7 @@ Gott hatte das zugesagt (Ex 23,28; Dtn 7,20). Erst hier heißt es, dass es einge
 - *Welche beiden Könige sind gemeint?*
   - Sichon und Og: So Dozeman und Olam ha-Tanach. So heißen die beiden auch in 2,10. Der Vers greift dann noch einmal hinter den Jordan zurück, obwohl der Fluss schon überquert ist.
   - Zwei Könige bei Sichem: So Daʿat Mikra. Der Vers erzählt ja, was nach dem Übergang über den Jordan geschah. Das „Schwert“ (בְחַרְבְּךָ) und der „Bogen“ (בְקַשְׁתֶּךָ) sind für Daʿat Mikra ein Hinweis auf Jaakows Worte über Sichem (בְּחַרְבִּי וּבְקַשְׁתִּי, Gen 48,22). Dann würde der Vers auch erklären, warum man von keinem Kampf um die Stadt hört: Ihre Herren waren schon geflohen. Beweisen lässt sich das nicht, sagt Daʿat Mikra selbst.
-  - Zwölf Könige: So steht es in der Septuaginta. Wer damit gemeint ist, bleibt unklar (Dozeman). Daʿat Mikra hält es für möglich, dass die Könige aus Jehoschuas ersten Kriegen gezählt sind.
+  - Zwölf Könige (δώδεκα βασιλεῖς): So steht es in der Septuaginta. Wer damit gemeint ist, bleibt unklar (Dozeman). Daʿat Mikra hält es für möglich, dass die Könige aus Jehoschuas ersten Kriegen gezählt sind.
 - *Schwert und Bogen:* Jaakow hatte gesagt, er habe „mit meinem Schwert und mit meinem Bogen“ (*becharbi uwekaschti*, בְּחַרְבִּי וּבְקַשְׁתִּי) dem Amoriter etwas abgenommen (Gen 48,22). Hier klingt es genau umgekehrt (Dozeman, Olam ha-Tanach). Israel hat gekämpft, aber gewonnen hat Gott. So singt auch Ps 44,7.
 
 **13 „Ich gab euch ein Land, um das du dich nicht gemüht hast, und Städte, die ihr nicht gebaut habt und in denen ihr nun wohnt. Von Weinbergen und Ölbäumen, die ihr nicht gepflanzt habt, esst ihr.“**
@@ -243,7 +243,7 @@ Der Vers ist kurz und wirft viele Fragen auf. Daʿat Mikra zählt ihn zu den sch
 - *Warum heißt der Stein nicht „Steinmal“?* Am Sinai stand für jeden Stamm ein eigenes Mal, eine *mazewa* (מַצֵּבָה). Hier steht ein einziger Stein für alle, und der Text vermeidet das Wort. Vielleicht liegt es daran, dass die Tora solche Male verbietet (Dtn 16,22; Olam ha-Tanach).
 - *Steine, die reden:* Sie begleiten das ganze Buch. Zwölf Steine erinnern an den Jordan (4,20–24), ein Haufen liegt über Achan (7,26), einer über dem König von Ai (8,29), und auf dem Ebal wird die Tora auf Steine geschrieben (8,32; ähnlich Hattin und Dozeman).
 - *Ist es der Baum Jaakows?* Das nehmen Daʿat Mikra und Olam ha-Tanach an. Unter der Terebinthe von Sichem hatte Jaakow die fremden Götter vergraben (Gen 35,4). Bei Sichem stand auch Awrahams Baum von More (Gen 12,6). Dort hat ein Bund, der die fremden Götter ausschließt, einen passenden Platz.
-  - Das Wort ist hier *alla* (אַלָּה) vokalisiert, in Gen 35,4 *ela* (אֵלָה). Die Septuaginta übersetzt „Terebinthe“. Olam ha-Tanach vermutet in den anderen Vokalen eine Absicht: Der Baum im Heiligtum sollte nicht der sein, unter dem Götzen lagen.
+  - Das Wort ist hier *alla* (אַלָּה) vokalisiert, in Gen 35,4 *ela* (אֵלָה). Die Septuaginta übersetzt „Terebinthe“ (τερέμινθον). Olam ha-Tanach vermutet in den anderen Vokalen eine Absicht: Der Baum im Heiligtum sollte nicht der sein, unter dem Götzen lagen.
   - Kein Baum, sondern ein Türpfosten oder Türsturz: So eine andere Deutung (bei Daʿat Mikra). Ihr folgt Hattin in seiner Übersetzung.
 - *Will die Geschichte von Jaakow den Baum schlechtmachen?* Olam ha-Tanach vermutet es. Unser Vers ehrt den Baum: Er steht im Heiligtum des Ewigen. Gen 35,4 halte dagegen: Was dort in der Erde liegt, sind Götzen, also kann der Ort nicht heilig sein.
   - Was dafür spricht: Beide Texte teilen den Baum und den Befehl, die fremden Götter wegzuschaffen (הָסִרוּ, Gen 35,2; הָסִירוּ, V. 23). Jaakow verbrennt die Figuren nicht, wie es Dtn 7,25 verlangt, er vergräbt sie. So bleiben sie an dem Ort.
@@ -253,7 +253,7 @@ Der Vers ist kurz und wirft viele Fragen auf. Daʿat Mikra zählt ihn zu den sch
   - Der Ort, an dem die Lade stand, solange sie in Sichem war: So Radak (bei Shulman) und Abarbanel (bei Daʿat Mikra).
   - Der alte Altar Awrahams oder Jaakows oder der Jehoschuas: Das hält Daʿat Mikra für möglich.
   - Gemeint ist Schilo: Dann gehört „im Heiligtum“ (בְּמִקְדַּשׁ) zum Buch und nicht zum Baum. Jehoschua schrieb die Worte in das Buch, das im Heiligtum lag, und stellte den Stein unter die Terebinthe. So liest S. Grinberg (bei Daʿat Mikra).
-  - Die Septuaginta sagt nur „vor dem Ewigen“ (Dozeman).
+  - Die Septuaginta sagt nur „vor dem Ewigen“ (ἀπέναντι κυρίου) (Dozeman).
 - *Darf neben einem Heiligtum ein Baum stehen?* Dtn 16,21 verbietet, neben dem Altar einen Baum zu pflanzen. Dozeman beobachtet, dass das Buch beides auseinanderhält: Der Altar steht oben auf dem Ebal (8,30), der Baum unten in Sichem.
 
 **27 Jehoschua sagt zum ganzen Volk: „Seht, dieser Stein soll Zeuge gegen uns sein, denn er hat alle Worte des Ewigen gehört, die er mit uns gesprochen hat. Er soll Zeuge gegen euch sein, damit ihr euren Gott nicht verleugnet!“**
@@ -283,7 +283,7 @@ Den Ort hatte ihm das Volk gegeben, nachdem alle anderen versorgt waren (19,49�
   - Ein Bild auf dem Grab: Raschi erzählt, man habe dort die Sonne abgebildet, weil Jehoschua sie zum Stehen gebracht hatte (10,12–13). Wer vorbeikam, sollte klagen, dass ein Mann, der so Großes getan hat, sterben musste (bei Olam ha-Tanach).
 - *Wo liegt der Berg Gaasch?* Das weiß man nicht. Einer von Davids Helden kam aus den „Tälern von Gaasch“ (נַחֲלֵי גָעַשׁ, 2 Sam 23,30; Daʿat Mikra, Olam ha-Tanach). Der Name *Gaasch* (גָּעַשׁ) gehört zu einem Verb für „beben“ und „toben“. Vielleicht gab es dort viele Quellen (Olam ha-Tanach). Daʿat Mikra weist darauf hin, dass das Bergland Efrajim Erdbeben kennt.
 - *Warum hört man nichts von Trauer?* Um Mosche weinte Israel dreißig Tage (Dtn 34,8). Hier steht kein Wort davon. Der Midrasch macht daraus einen Vorwurf: Alle waren mit ihren neuen Feldern, Weinbergen und Häusern beschäftigt. Da ließ Gott den Berg beben, daher sein Name (גָּעַשׁ; Rut Rabba, bei Daʿat Mikra; vgl. Schabbat 105b).
-- *Was lag im Grab?* Die Septuaginta fügt hinzu, man habe die Steinmesser mit hineingelegt, mit denen Jehoschua in Gilgal die Israeliten beschnitten hatte (5,2–3). Dort seien sie „bis heute“ (Dozeman, Olam ha-Tanach). Was an dieser Fassung alt ist, bleibt umstritten.
+- *Was lag im Grab?* Die Septuaginta fügt hinzu, man habe die Steinmesser (τὰς μαχαίρας τὰς πετρίνας) mit hineingelegt, mit denen Jehoschua in Gilgal die Israeliten beschnitten hatte (5,2–3). Dort seien sie „bis heute“ (ἕως τῆς σήμερον ἡμέρας) (Dozeman, Olam ha-Tanach). Was an dieser Fassung alt ist, bleibt umstritten.
 
 **31 Israel dient dem Ewigen, solange Jehoschua lebt und solange die Ältesten leben, die ihn überleben und alles kennen, was der Ewige für Israel getan hat.**
 Das Versprechen aus V. 18–24 wurde gehalten (Olam ha-Tanach). Ein solches Zeugnis kann selbst Mosche nicht vorweisen, bemerkt Shulman.
@@ -301,7 +301,7 @@ Josef hatte seine Brüder schwören lassen, seine Gebeine mitzunehmen (Gen 50,25
 - *Fand das Begräbnis erst jetzt statt?* Nicht unbedingt. Es kann schon früher geschehen sein und steht hier, weil alle drei Gräber im Bergland Efrajim liegen (Daʿat Mikra).
 - *Warum heißt es „die Israeliten“, wenn doch Mosche die Gebeine mitnahm?* Mosche hat die Aufgabe begonnen, das Volk hat sie zu Ende geführt. Eine gute Tat trägt den Namen dessen, der sie vollendet (Sota 13b, bei Daʿat Mikra mit Raschi).
 - *Warum nennt der Vers den Kaufpreis?* Er zeigt, dass Israel hier rechtmäßig Boden besaß. Olam ha-Tanach stellt vier Orte zusammen, deren Kauf die Bibel erzählt: die Höhle Machpela in Hebron (Gen 23), das Feld bei Sichem, die Tenne Araunas in Jerusalem (2 Sam 24,24) und den Berg von Samaria (1 Kön 16,24). An jedem lag später eine Hauptstadt, zuerst im Süden Hebron und Jerusalem, dann im Norden Sichem und Samaria.
-- *Was ist eine Kesita?* Mit *kesita* (קְשִׂיטָה) ist wohl eine Gewichtseinheit für Silber oder Gold gemeint, mit der man bezahlte (Daʿat Mikra, ähnlich Dozeman). Sie kommt nur noch in Gen 33,19 und Ijob 42,11 vor. Septuaginta und Targum übersetzen „Lämmer“ (Olam ha-Tanach). Mehr dazu bei Gen 33,19.
+- *Was ist eine Kesita?* Mit *kesita* (קְשִׂיטָה) ist wohl eine Gewichtseinheit für Silber oder Gold gemeint, mit der man bezahlte (Daʿat Mikra, ähnlich Dozeman). Sie kommt nur noch in Gen 33,19 und Ijob 42,11 vor. Septuaginta und Targum übersetzen „Lämmer“ (ἀμνάδων) (Olam ha-Tanach). Mehr dazu bei Gen 33,19.
 - *Wo ist Josefs Grab?* Nach Daʿat Mikra liegt es nahe beim alten Sichem, dem Tell Balata.
 - *Was wird Erbbesitz?* Das Verb steht in der Mehrzahl (*wajihju*, וַיִּהְיוּ) und passt damit eher zu den Gebeinen als zum Feld. Gemeint ist nach Daʿat Mikra trotzdem das Feld. Wahrscheinlich blieb es beiden Josefstämmen gemeinsam und wurde nicht geteilt. Einige beziehen den Satz auf beides, Feld und Gebeine.
 

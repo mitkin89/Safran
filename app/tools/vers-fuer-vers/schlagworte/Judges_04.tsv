@@ -87,7 +87,7 @@ fb70371c0b	person,ethik,frage
 d236773d06	person
 c4042226e9	person
 41afc29be8	ethik
-28234262d9	text,prophetie
+b22377c284	text,prophetie
 4ed186b382	wunder
 5e88a42fae	orient,aufbau
 7e3d61db2c	
@@ -120,7 +120,7 @@ daa9902794	person
 5956f77957	ort
 e0690c3e3e	ort
 efdf57396f	ort
-4f8c601ae9	sprache,text
+620cb972ec	sprache,text
 adf6b6243d	
 95564783af	
 f13a44837f	krieg,ort
@@ -171,7 +171,7 @@ ab9be921d0	aufbau
 e4667b9171	person
 84b4f42084	midrasch
 de92a5af86	midrasch,person
-05d7b94570	sprache
+34f25470ed	sprache
 d76285e368	
 edbfed40b0	aufbau
 63a5eea9ad	person
@@ -180,7 +180,7 @@ edbfed40b0	aufbau
 711db939ee	person,aufbau
 ef644174de	orient
 72c98729d2	sprache
-604df14b46	text
+d8c4cbed3b	text
 361b5c47a2	
 ab674c2c8b	aufbau
 6514ec2b4d	sprache
@@ -193,7 +193,7 @@ fe9907d126	midrasch,person
 f91544306c	person,ethik
 89a9a3876d	orient,midrasch
 6850552f19	sprache,aufbau
-93842adbed	sprache,aufbau
+e9eaac8f71	sprache,aufbau
 fafd5562c8	aufbau
 19c3756c93	sprache
 a0df0411ab	aufbau,orient

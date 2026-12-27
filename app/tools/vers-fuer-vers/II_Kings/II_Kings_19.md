@@ -204,7 +204,7 @@ Der Welteroberer wird beobachtet, bei jedem Schritt. So spricht ein Beter zu Got
 Eben kam er sich wie ein Gott vor, jetzt wird er heimgeführt wie ein Tier (Alter).
 - *Woher stammt das Bild?* Von den Assyrern selbst. Auf einer Stele steht König Asarhaddon vor zwei kleinen, knienden Gefangenen. Er hält sie an einem Seil, das an Ringen in ihren Lippen befestigt ist (Cogan/Tadmor). Gemeint sind wohl der König von Tyrus und Tirhaka von Ägypten. Was Assyrien anderen antat, wird ihm nun angesagt.
   - König Menasche von Jehuda, Chiskijahus Sohn, wird es am eigenen Leib erfahren (2 Chr 33,11; Daʿat Mikra).
-- *„Dein Lärm“:* *Schaanancha* (וְשַׁאֲנַנְךָ) sieht aus wie „deine Sorglosigkeit“. Septuaginta, Targum und viele Ausleger verstehen es als „dein Getöse“. Daʿat Mikra hört beides: den Lärm und die Selbstsicherheit dahinter.
+- *„Dein Lärm“:* *Schaanancha* (וְשַׁאֲנַנְךָ) sieht aus wie „deine Sorglosigkeit“. Targum und viele Ausleger verstehen es als „dein Getöse“, die Septuaginta eher als „dein Übermut“ (στρῆνος). Daʿat Mikra hört beides: den Lärm und die Selbstsicherheit dahinter.
 
 **29 Und dies soll für dich das Zeichen sein: In diesem Jahr esst ihr, was von selbst nachwächst, im zweiten Jahr, was dann noch wild aufgeht. Im dritten Jahr aber sät und erntet, pflanzt Weinberge und esst ihre Frucht!**
 Jetzt redet der Prophet wieder zu Chiskijahu (Alter).
@@ -295,5 +295,5 @@ Damit ist auch der letzte Teil von V. 7 erfüllt.
 - *Wer ist Nisroch?* Einen Gott *Nisroch* (נִסְרֹךְ) kennt man aus assyrischen Texten nicht. Vielleicht ist der Name entstellt, etwa aus Nusku oder Marduk (Cogan/Tadmor, Olam ha-Tanach). Daʿat Mikra hält ihn für einen absichtlichen Spottnamen, gebildet nach dem Klang von Merodach und Nimrod.
   - Ein Brett aus der Arche: Der Talmud hört in dem Namen *neser*, „Brett“. Sanherib habe ein Brett von Noachs Arche gefunden und es angebetet, weil es Noach gerettet hatte. Für einen neuen Sieg habe er ihm seine beiden Söhne als Opfer versprochen. Das hörten sie, und darum töteten sie ihn (Sanhedrin 96a). Dazu passt, dass die Söhne nach Ararat fliehen, wo die Arche stehen blieb (Gen 8,4).
 - *Ararat:* *Ararat* (אֲרָרָט) ist Urartu, ein Bergland um den Vansee, in der heutigen Osttürkei und in Armenien. Es war ein alter Feind Assyriens, also ein gutes Versteck (Daʿat Mikra).
-- *„Seine Söhne“:* Auch *banaw* (בָּנָיו) steht nicht im geschriebenen Text, man liest es nur. In Jes 37,38 und in der Septuaginta steht es da.
+- *„Seine Söhne“:* Auch *banaw* (בָּנָיו) steht nicht im geschriebenen Text, man liest es nur. In Jes 37,38 und in der Septuaginta (οἱ υἱοὶ αὐτοῦ) steht es da.
 - *Was wurde aus Jehuda?* Es blieb von Assyrien abhängig. Zu Beginn der Regierung Asarhaddons gehört Menasche, Chiskijahus Sohn, zu den Königen, die ihm dienen (Cogan/Tadmor; siehe zu 21,1). Chiskijahu selbst lebte nach der Rettung noch einige Jahre. Kap. 20 geht noch einmal in die Zeit der Bedrohung zurück (20,1.6).

@@ -144,7 +144,7 @@ Schlagworte: Bund · Seltene Verwendung
 
 **Für Fortgeschrittene**
 
-- **Die Reihe der Völker:** Es sind dieselben sechs wie in 33,2, nur beginnt die Reihe mit den Emori. Der samaritanische Text und die Septuaginta ergänzen als siebtes Volk die Girgaschi.
+- **Die Reihe der Völker:** Es sind dieselben sechs wie in 33,2, nur beginnt die Reihe mit den Emori. Der samaritanische Text und die Septuaginta ergänzen als siebtes Volk die Girgaschi (Γεργεσαῖον).
 
 ## Exodus 34,12
 
@@ -248,7 +248,7 @@ Schlagworte: Feste · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Ein rätselhaftes Verb** (tissachar, תִּזָּכָר): Der Form nach Nifal, „sie (oder du) …“, von der Wurzel זכר. „Erinnert werden“ passt kaum. Man hört das Nomen *sachar*, „männlich“. Raschi erklärt das T- am Anfang als weiblich: Es meint das Muttertier, das „ein Männliches wirft“. „Dein Vieh“ (miknecha, מִקְנְךָ) ist aber männlich, das T- passt also nicht dazu. Die Septuaginta las wohl *ha-sachar*, „*das Männliche*“, mit H statt T. Dem folgt HALOT. Der samaritanische Text hat einen Hifil. Die Masora nennt die Form „einmalig“ (Berlin, Ms. or. quart. 9).
+- **Ein rätselhaftes Verb** (tissachar, תִּזָּכָר): Der Form nach Nifal, „sie (oder du) …“, von der Wurzel זכר. „Erinnert werden“ passt kaum. Man hört das Nomen *sachar*, „männlich“. Raschi erklärt das T- am Anfang als weiblich: Es meint das Muttertier, das „ein Männliches wirft“. „Dein Vieh“ (miknecha, מִקְנְךָ) ist aber männlich, das T- passt also nicht dazu. Die Septuaginta las wohl *ha-sachar*, „*das Männliche*“ (τὰ ἀρσενικά), mit H statt T. Dem folgt HALOT. Der samaritanische Text hat einen Hifil. Die Masora nennt die Form „einmalig“ (Berlin, Ms. or. quart. 9).
 - **Übersetzungen:** Das Vieh „*wirft*“ Männliches: Mendelssohn, Zunz-Bibel. Einfach „das Männliche“: Philippson, Goldschmidt, Buber-Rosenzweig. *Weihen*: Targum Onkelos. Hirsch hört beide Wurzeln: „Erinnerungsweihe durchs Männliche“.
 
 Schlagworte: Seltene Formen · Textvarianten
@@ -384,7 +384,7 @@ Schlagworte: Subjektwechsel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Von „Horn“ zu „Strahl“:** Das Verb gehört zu *keren*, „Horn“. Raschi zur Stelle erklärt, wie beides zusammenhängt: Das Licht tritt hervor wie ein Horn. In Habakuk 3,4 sind *karnajim* Lichtstrahlen. Darauf stützt sich Raschbam. Wer an die Hörner eines Wildstiers denkt, rede Unsinn. Auch Cassuto, Alter und Daʿat Mikra lehnen „Hörner“ ab. Auf der *Haut* des Gesichts wachsen keine. Targum Onkelos spricht vom „Glanz der Herrlichkeit“, die Septuaginta sagt „verherrlicht“. Alle sechs deutschen Übersetzungen verstehen „strahlen“.
+- **Von „Horn“ zu „Strahl“:** Das Verb gehört zu *keren*, „Horn“. Raschi zur Stelle erklärt, wie beides zusammenhängt: Das Licht tritt hervor wie ein Horn. In Habakuk 3,4 sind *karnajim* Lichtstrahlen. Darauf stützt sich Raschbam. Wer an die Hörner eines Wildstiers denkt, rede Unsinn. Auch Cassuto, Alter und Daʿat Mikra lehnen „Hörner“ ab. Auf der *Haut* des Gesichts wachsen keine. Targum Onkelos spricht vom „Glanz der Herrlichkeit“, die Septuaginta sagt „verherrlicht“ (δεδόξασται). Alle sechs deutschen Übersetzungen verstehen „strahlen“.
 - **„Weil er mit ihm redete“** (be-dabbero itto, בְּדַבְּרוֹ אִתּוֹ): *Be-* kann den Grund nennen oder die Zeit. Und wer ist „er“? Mendelssohn („weil der Ewige mit ihm gesprochen hatte“) und Hirsch denken an Gott. Die anderen lassen „er“ offen.
 - **„Er wusste nicht“** (lo jada, לֹא יָדַע): In 33,12–17 stand „wissen, kennen“ sechsmal. Beim siebten Mal ist es Mosche, der etwas nicht weiß.
 

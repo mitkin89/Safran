@@ -92,7 +92,7 @@ Amasa war eben noch Awschaloms Feldherr (17,25). David hat ihm geschworen, dass 
   - Ausgegrabene Mauern: Man hat auch die Befestigung von Tell Bet Mirsim in Davids Zeit gesetzt, neuerdings sogar die von Dan und Beerscheba. Dann wäre David nicht nur Krieger, sondern auch Bauherr gewesen. Bei solchen Mauern ist die Datierung aber umstritten (Olam ha-Tanach).
 - *Was heißt „we-hizzil enenu“?* *We-hizzil enenu* (וְהִצִּיל עֵינֵנוּ) ist rätselhaft. Wörtlich steht da etwa „und er rettet unser Auge“.
   - „Er rettet sich vor unseren Augen“: So Raschi (bei Daʿat Mikra), ähnlich Alter. Man muss ein Wort ergänzen. Daʿat Mikra versteht das auch so: Er sitzt dann in Sicherheit, und wir müssen hilflos zusehen.
-  - „Er verdunkelt unsere Augen“: So die Septuaginta. Sie dachte an *zel* (צֵל), „Schatten“. Auch Alter erwägt das.
+  - „Er verdunkelt (σκιάσει) unsere Augen“: So die Septuaginta. Sie dachte an *zel* (צֵל), „Schatten“. Auch Alter erwägt das.
   - „Er macht uns Kummer“: So das Targum (bei Daʿat Mikra). Unsere Augen schauen nach ihm aus und werden müde davon, erklärt Amos Chacham (ebenda).
   - „Er nimmt uns weg, worauf unsere Augen blicken“: So Ralbag. David hofft, ganz Israel zurückzugewinnen. In den Städten könnte Schewa die Herzen auf seine Seite ziehen.
 
@@ -114,7 +114,7 @@ Der Erzähler hält die Zeit an und beschreibt Joaws Kleidung ganz genau. Wer so
 - *Was ist mit dem Schwert?* Der Satz *we-hu jaza wa-tippol* (וְהוּא יָצָא וַתִּפֹּל) ist sehr knapp: „und er ging hinaus, und sie fiel“. „Sie“ ist das Schwert, *cherew* (חֶרֶב), das im Hebräischen weiblich ist. Wer oder was „hinausging“, ist unklar.
   - Joaw trat vor: So Radak und andere (bei Daʿat Mikra), ebenso Alter. Dabei rutschte das Schwert heraus.
   - Der Schwertgurt verrutschte: So Daʿat Mikra zuerst.
-  - Das Schwert glitt heraus: So die Septuaginta, „und das Schwert ging heraus und fiel“.
+  - Das Schwert glitt heraus: So die Septuaginta, „und das Schwert ging heraus und fiel“ (ἐξῆλθεν καὶ ἔπεσεν).
 - *War es ein Unfall oder ein Trick?* Ein Trick, sagen fast alle.
   - Das Schwert hing anders als üblich, eng am Körper und quer. So konnte es leicht herausfallen (Raschi bei Daʿat Mikra). Auch nach Ralbag hatte Joaw es absichtlich so befestigt.
   - Joaw ließ es fallen, hob es auf und tat so, als wolle er es wieder einstecken. In Wahrheit behielt er es in der linken Hand (Daʿat Mikra). Ähnlich erzählt es Josephus, und Alter findet das am überzeugendsten.
@@ -178,7 +178,7 @@ Der Erzähler hält die Zeit an und beschreibt Joaws Kleidung ganz genau. Wer so
   - War Maacha Davids Verbündeter? Olam ha-Tanach nimmt an, dass das kleine Land nach Davids Siegen über Aram einen Bund mit ihm schloss, so wie Geschur, sein Nachbar. Erobert wurden beide nicht: Sie „wohnen mitten in Israel bis heute“ (Jos 13,13). Die Stadt Awel selbst gehörte dagegen wohl zu Davids Reich.
   - Sie gehörten längst dazu: Die kluge Frau nennt ihre Stadt „eine Mutter in Israel“ (V. 19). B. Z. Luria vermutet, dass die Bewohner von Maacha stammten und sich dem Glauben Israels angeschlossen hatten (bei Daʿat Mikra).
   - Ein Name aus Binjamin: Maacha heißt auch eine Frau, die nach Daʿat Mikra aus Binjamin stammte und Machir heiratete (1 Chr 7,15–16). Dann hätte Schewa dort entfernte Verwandte gehabt (Daʿat Mikra, Bazak).
-- *Wer sind die „Berim“?* *Ha-Berim* (הַבֵּרִים) kommt nur hier vor. Raschi sagt offen: „Ich weiß nicht, was das ist“ (bei Bazak). Schon die Septuaginta kannte das Wort nicht und schrieb eine Art Ortsnamen, „Charri“.
+- *Wer sind die „Berim“?* *Ha-Berim* (הַבֵּרִים) kommt nur hier vor. Raschi sagt offen: „Ich weiß nicht, was das ist“ (bei Bazak). Schon die Septuaginta kannte das Wort nicht und schrieb eine Art Ortsnamen, „Charri“ (Χαρρι).
   - Leute aus Beerot: So Ralbag. Beerot gehörte zu Binjamin (4,2), und seine Männer halfen dem Mann aus dem eigenen Stamm. Daʿat Mikra hält es für möglich, dass sie umgekehrt mit Joaw zogen. Sein Waffenträger Nachrai war aus Beerot (23,37).
   - Eine Familie aus Ascher: Das hält Daʿat Mikra für das Wahrscheinlichste. In diesem Stamm im Norden gibt es einen Beri (1 Chr 7,36).
   - Leute aus Beer: Dorthin floh einst Jotam vor Awimelech (Ri 9,21). Wo der Ort lag, ist unbekannt, vielleicht in Galiläa (bei Daʿat Mikra).
@@ -189,14 +189,14 @@ Der Erzähler hält die Zeit an und beschreibt Joaws Kleidung ganz genau. Wer so
 - *Was ist der „chel“?* *Chel*, hier *ba-chel* (בַּחֵל), ist die Befestigung vor der Hauptmauer.
   - Eine äußere Mauer, vor der oft noch ein schräger Erdhang lag, oder der Streifen mit Graben zwischen zwei Mauern (Daʿat Mikra). In Klgl 2,8 stehen „chel und Mauer“ nebeneinander, *chel we-choma* (חֵל וְחוֹמָה; Bazak).
   - Ist diese Stelle überwunden, fehlt nur noch die innere Mauer (Daʿat Mikra). Der Fall der Stadt ist eine Frage der Zeit, und das wissen auch die Menschen darin (Olam ha-Tanach).
-- *Zerstören sie schon, oder haben sie es erst vor?* *Maschchitim* (מַשְׁחִיתִם) heißt „zerstörend“. Daʿat Mikra denkt an Geräte zum Einreißen. Septuaginta und Targum übersetzen dagegen: Sie „planten“, die Mauer umzustürzen.
+- *Zerstören sie schon, oder haben sie es erst vor?* *Maschchitim* (מַשְׁחִיתִם) heißt „zerstörend“. Daʿat Mikra denkt an Geräte zum Einreißen. Septuaginta und Targum übersetzen dagegen: Sie „planten“ (ἐνοοῦσαν), die Mauer umzustürzen.
 - *Ein Wort mit Echo:* Mit demselben Verb hatte die Frau aus Tekoa David gebeten, der Bluträcher solle nicht noch mehr zerstören, *le-schachet* (לְשַׁחֵת, 14,11). Alter sieht darin eine Brücke zwischen den beiden klugen Frauen.
 
 **16 Da ruft eine kluge Frau aus der Stadt: „Hört, hört! Sagt doch zu Joaw: Komm hierher, ich will mit dir reden!“**
 Zwischen Rammen und Schutt hört man auf einmal eine Stimme. Kein Ältester und kein Hauptmann verhandelt, sondern eine Frau, deren Namen wir nicht erfahren.
 - *Was macht sie zur „klugen Frau“?* *Ischa chachama* (אִשָּׁה חֲכָמָה) nennt das Buch nur zwei Frauen, die aus Tekoa (14,2) und diese. Beide reden in Bildern und Sprüchen (Daʿat Mikra, Einleitung). Alter merkt an, dass ihre Worte wie ein Gedicht klingen, feierlich und ein wenig dunkel.
 - *Wie verschafft sie sich Gehör?* „Hört, hört“, *schimu schimu* (שִׁמְעוּ שִׁמְעוּ), rufen auch Herolde (Daʿat Mikra). Sie bittet die Soldaten: Hört auf mit dem Lärm und holt euren Anführer.
-- *Wo steht sie?* Der hebräische Text sagt „aus der Stadt“, *min ha-ir* (מִן־הָעִיר). Septuaginta und Peschitta schreiben „von der Mauer“. So stellt man es sich ohnehin vor. Olam ha-Tanach zeigt ein assyrisches Relief aus dem 9. Jh. v., auf dem im Hintergrund eine Frau auf einer Stadtmauer steht und betet.
+- *Wo steht sie?* Der hebräische Text sagt „aus der Stadt“, *min ha-ir* (מִן־הָעִיר). Septuaginta und Peschitta schreiben „von der Mauer“ (ἐκ τοῦ τείχους). So stellt man es sich ohnehin vor. Olam ha-Tanach zeigt ein assyrisches Relief aus dem 9. Jh. v., auf dem im Hintergrund eine Frau auf einer Stadtmauer steht und betet.
 - *Wie ähnlich sind sich die beiden klugen Frauen?* Leibtag sieht in ihnen einen Rahmen um die Zeit der Aufstände.
   - Beide wollen Blutvergießen verhindern, beide sagen „deine Magd“ und beide reden vom Erbe Gottes (Bazak).
   - Die Aufgaben sind entgegengesetzt: Die erste schickte Joaw zu David, die zweite tritt Joaw entgegen (Bazak, ähnlich Daʿat Mikra).
@@ -215,7 +215,7 @@ Diesen Satz nennt Daʿat Mikra einen schwierigen Vers. Klar ist, dass sie von ih
   - Früher fragte man zuerst: So Amos Chacham (bei Daʿat Mikra). In Awel war es üblich, jede Sache zu prüfen, ehe man urteilt. „Und damit ist es nun vorbei“, sagt sie. Denn Joaw belagert die Stadt, ohne gefragt zu haben, ob sie überhaupt zu den Aufständischen gehört.
   - Du hättest zuerst Frieden anbieten müssen: So Raschi (bei Daʿat Mikra und Bazak), das Targum und als Grundgedanke auch Olam ha-Tanach. Die Tora verlangt das sogar bei fremden Städten (Dtn 20,10). Hättest du gefragt, hätten wir sofort Frieden geschlossen.
   - Schewas Leute haben gefragt: So Ralbag. Sie wollten wissen, ob Awel mitmacht. Dass man uns gefragt hat, heißt aber nicht, dass wir zugestimmt haben!
-- *Was sagt die Septuaginta?* Dort ist der Spruch länger: Man frage „in Awel und in Dan“, ob etwas aufgehört habe von dem, was die Treuen Israels festgesetzt haben. Dan liegt ganz in der Nähe. Awel und Dan wären dann Orte, an denen man alte Bräuche treu bewahrte. Danach folgt im Griechischen noch einmal die kurze Form, die auch im Hebräischen steht.
+- *Was sagt die Septuaginta?* Dort ist der Spruch länger: Man frage „in Awel und in Dan“ (ἐν τῇ Αβελ καὶ ἐν Δαν), ob etwas aufgehört habe von dem, was die Treuen Israels (οἱ πιστοὶ τοῦ Ισραηλ) festgesetzt haben. Dan liegt ganz in der Nähe. Awel und Dan wären dann Orte, an denen man alte Bräuche treu bewahrte. Danach folgt im Griechischen noch einmal die kurze Form, die auch im Hebräischen steht.
 - *Welche Wörter wiederholt sie?* „Reden, ja reden“, *dabber jedabberu* (דַּבֵּר יְדַבְּרוּ), und „fragen, ja fragen“, *schaol jeschaalu* (שָׁאֹל יְשָׁאֲלוּ). Das klingt wie eine Beschwörung (Alter). Sie spricht vom Reden und vom Fragen, während draußen schon die Mauer zerstört wird.
 
 **19 „Ich gehöre zu den Friedlichen und Treuen in Israel. Du willst eine Stadt töten, eine Mutter in Israel! Warum willst du das Erbe des Ewigen verschlingen?“**
@@ -251,7 +251,7 @@ Aus der Belagerung einer Stadt wird die Suche nach einem Mann. Darauf kam es der
 - *Was fällt an der Antwort der Frau auf?* Sie sagt nicht: „Wir werden ihn ausliefern.“ Sie sagt: Sein Kopf ist schon „geworfen“, *muschlach* (מֻשְׁלָךְ), so gut wie unterwegs (Alter, ähnlich Daʿat Mikra). Joaw hatte den Mann verlangt, sie verspricht den Kopf. Und die Leute in der Stadt hat sie noch gar nicht gefragt.
 
 **22 Die Frau kommt in ihrer Klugheit zum ganzen Volk. Da schlagen sie Schewa, dem Sohn Bichris, den Kopf ab und werfen ihn Joaw zu. Er bläst das Schofar, und sie ziehen von der Stadt ab, jeder zu seinen Zelten. Joaw aber kehrt nach Jerusalem zurück, zum König.**
-- *Wie überzeugte sie die Stadt?* Der Text sagt nur „in ihrer Klugheit“, *be-chochmatah* (בְּחָכְמָתָהּ). Die Septuaginta ergänzt, dass sie „zur ganzen Stadt redete“.
+- *Wie überzeugte sie die Stadt?* Der Text sagt nur „in ihrer Klugheit“, *be-chochmatah* (בְּחָכְמָתָהּ). Die Septuaginta ergänzt, dass sie „zur ganzen Stadt redete“ (ἐλάλησεν πρὸς πᾶσαν τὴν πόλιν).
   - Sie sprach in Bildern und stimmte die Leute wieder für David (Daʿat Mikra).
   - Sie rechnete ihnen vor: Wer Schewa schützt, stirbt mit ihm. Ohne ihn überleben alle anderen (Bazak).
   - Der Midrasch erfindet eine List: Sie sagt, Joaw fordere tausend Mann, und jede Familie ist bereit, jemanden zu geben. Dann geht sie scheinbar verhandeln und kommt mit fünfhundert zurück, mit hundert, mit zehn, mit einem. „Und dieser eine ist nur ein Gast hier: Schewa ben Bichri“ (Bereschit Rabba 94,9). Die Geschichte zeigt, wie man Menschen in kleinen Schritten zu etwas bringt. Man darf sich dabei auch unwohl fühlen.
@@ -292,14 +292,14 @@ Eine ganz ähnliche Liste stand in 8,16–18. Dort sind die einzelnen Ämter erk
   - David baut: So Daʿat Mikra. Er vergrößert Jerusalem (5,9) und bereitet den Tempelbau vor.
   - Das Reich ist gewachsen: So Radak (bei Daʿat Mikra). Am Anfang verlangte David von Israel noch keinen *mas* (מַס).
   - Vielleicht wurde Adoram erst ganz am Ende eingesetzt: So Alter. Die Liste zeigt schon auf Schlomos große Bauten.
-- *Wie ging es mit ihm weiter?* Vermutlich ist er derselbe wie *Adoniram* unter Schlomo (in 1 Kön 4,6 וַאֲדֹנִירָם; Daʿat Mikra). So nennt ihn die Septuaginta schon hier. Rechawam schickt ihn dann zu den aufständischen Stämmen, und sie steinigen ihn (1 Kön 12,18). Kurz zuvor hatten sie Schewas alten Ruf wiederholt: „Was haben wir für einen Anteil an David?“ (1 Kön 12,16). Das Kapitel nennt also beides, was später das Reich zerreißt: den Ruf und den Frondienst.
+- *Wie ging es mit ihm weiter?* Vermutlich ist er derselbe wie *Adoniram* unter Schlomo (in 1 Kön 4,6 וַאֲדֹנִירָם; Daʿat Mikra). So nennt ihn die Septuaginta schon hier (Αδωνιραμ). Rechawam schickt ihn dann zu den aufständischen Stämmen, und sie steinigen ihn (1 Kön 12,18). Kurz zuvor hatten sie Schewas alten Ruf wiederholt: „Was haben wir für einen Anteil an David?“ (1 Kön 12,16). Das Kapitel nennt also beides, was später das Reich zerreißt: den Ruf und den Frondienst.
 - *Wer ist Jehoschafat?* Der *maskir* (מַזְכִּיר), der „Erinnerer“ am Hof (siehe zu 8,16).
 
 **25 Schewa ist Schreiber, Zadok und Ewjatar sind Priester.**
 - *Heißt der Schreiber nicht Seraja?* So stand es in 8,17. Hier steht *Schewa* (שְׁוָא), geschrieben ist *Scheja* (שיא). In der Chronik heißt er *Schawscha* (in 1 Chr 18,16 וְשַׁוְשָׁא), in 1 Kön 4,3 *Schischa* (שִׁישָׁא).
   - Alles derselbe Mann: So Daʿat Mikra zuerst, auch Alter hält es für möglich. Seraja wäre dann vielleicht sein hebräischer Name.
   - Zwei verschiedene Männer: Das erwägt Daʿat Mikra daneben. Seraja war einer, Schewa, Schawscha und Schischa ein anderer.
-  - Die alten Übersetzungen: Die Septuaginta schreibt „Susa“, die Peschitta kurzerhand „Seraja“ wie in Kap. 8.
+  - Die alten Übersetzungen: Die Septuaginta schreibt „Susa“ (Σουσα), die Peschitta kurzerhand „Seraja“ wie in Kap. 8.
 - *Warum ist das Amt so wichtig?* Der Schreiber leitet die Briefe und Befehle des Königs (siehe zu 8,17). Unter Schlomo übernehmen es die Söhne Schischas (1 Kön 4,3). Es bleibt also wohl in der Familie.
 - *Zadok und Ewjatar:* Während des Aufstands hielten beide in Jerusalem für David aus (15,24–29). Zadok steht vorn, obwohl Ewjatar schon seit der Flucht bei David war (1 Sam 22,20–23). Warum, sagt die Bibel nicht. Später unterstützt Ewjatar Adonija und verliert sein Amt (1 Kön 1,7; 2,26–27; Daʿat Mikra, Einleitung).
 
