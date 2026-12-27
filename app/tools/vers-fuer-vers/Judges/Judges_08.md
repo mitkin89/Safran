@@ -34,7 +34,7 @@ Gidon verteidigt sich nicht und macht keine Vorwürfe. Er macht sich klein und d
 
 **4 Gidon kommt an den Jordan und überquert ihn, er und die dreihundert Mann bei ihm, erschöpft und doch auf der Jagd.**
 Die anderen Stämme sind nicht mehr dabei. Es sind die dreihundert, die Gott in Kap. 7 ausgewählt hatte.
-- *Wo ging er über den Fluss?* Wohl in der Gegend von Bet-Schean oder Abel-Mechola. Weiter südlich hielt Efrajim die Furten besetzt (Daʿat Mikra).
+- *Wo ging er über den Fluss?* Wohl in der Gegend von Bet-Schean oder Awel-Mechola. Weiter südlich hielt Efrajim die Furten besetzt (Daʿat Mikra).
 - *„Erschöpft und jagend“:* Zwei Wörter reichen, *ajefim we-rodefim* (עֲיֵפִים וְרֹדְפִים). Sie können nicht mehr und laufen trotzdem weiter. Ein Teil der alten griechischen Übersetzungen macht daraus „hungrig“. Das hebräische Wort meint zunächst Müdigkeit. Hunger und Durst gehören aber dazu (Daʿat Mikra, Sasson, Smith/Bloch-Smith).
 - *Warum gibt er sich nicht zufrieden?* Shulman verbindet das mit der Wasserprobe in 7,5–7. Dort blieben die übrig, die nicht alles vergaßen, um zu trinken. Genau solche Männer jagen jetzt weiter, obwohl sie hungern.
 
@@ -293,7 +293,7 @@ Ein Leben lang trug Gidon den Namen des Mannes, der gegen Baal stritt. Jetzt ist
 - *Was ist daran besonders bitter?* „Bund“, *berit* (בְּרִית), ist das Wort für das Band zwischen Gott und Israel. Nun trägt ein Götze diesen Namen.
 
 **34–35 Die Israeliten denken nicht mehr an den Ewigen, ihren Gott, der sie aus der Hand aller ihrer Feinde ringsum gerettet hatte. Und sie zeigen dem Haus Jerubbaals, also Gidons, keine Treue für all das Gute, das er Israel getan hatte.**
-Zwei Sätze, die gleich beginnen: *we-lo sachru* (וְלֹא זָכְרוּ), „sie dachten nicht daran“, und *we-lo asu chesed* (וְלֹא־עָשׂוּ חֶסֶד), „sie erwiesen keine Treue“.
+Zwei Sätze, die gleich beginnen: *we-lo sachru* (וְלֹא זָכְרוּ), „sie dachten nicht daran“, und *we-lo asu chessed* (וְלֹא־עָשׂוּ חֶסֶד), „sie erwiesen keine Treue“.
 - *Was haben die beiden Vorwürfe miteinander zu tun?* Israel ist undankbar, gegen Gott und gegen Menschen (Daʿat Mikra). Wer den einen Retter vergisst, vergisst auch den anderen.
 - *Was heißt „Chesed“ hier?* *Chesed* (חֶסֶד) ist mehr als Freundlichkeit. Man vergilt jemandem das Gute, das er getan hat (Daʿat Mikra). In Verträgen bezeichnet es die Treue, die Partner einander schulden (Smith/Bloch-Smith).
 - *Was haben sie Gidons Haus angetan?* Das kommt erst: Seine Söhne werden ermordet, und Sichem bezahlt den Mörder (9,4–5). Jotam, der jüngste Sohn, wird den Leuten genau diese Undankbarkeit vorhalten (9,16–18).

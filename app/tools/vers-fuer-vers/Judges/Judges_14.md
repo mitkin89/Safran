@@ -47,7 +47,7 @@ Die Eltern nennen einen Grund, Schimschon nur seinen Wunsch.
   - Er meint ihr Aussehen: So Alter, denn mehr als gesehen hat Schimschon sie nicht.
   - Er meint mehr als Verliebtheit: Sasson weist darauf hin, dass die Wendung sonst meist einfach „zusagen“ bedeutet. Er führt E. Greenstein an, für den Schimschon hier ein Bild ganz Israels ist, das sich immer wieder vom Fremden anziehen lässt.
   - Ein Echo am Ende des Buches: „Jeder tat, was recht in seinen Augen war“, *ha-jaschar be-enaw* (הַיָּשָׁר בְּעֵינָיו, 17,6; 21,25). Dort beschreiben die Worte ein Land ohne Ordnung (Sasson).
-- *Die Augen:* Schimschon sieht die Frau, *wa-jar* (וַיַּרְא, V. 1), und sagt: „Ich habe gesehen“, *raiti* (רָאִיתִי, V. 2). In Gaza beginnt es ebenso (16,1). Darauf stützt sich ein Wort der Mischna: Schimschon folgte seinen Augen, darum stachen ihm die Philister die Augen aus (Mischna Sota 1,8; ähnlich im Talmud, Sota 9b, bei Olam ha-Tanach).
+- *Die Augen:* Schimschon sieht die Frau, *wa-jar* (וַיַּרְא, V. 1), und sagt: „Ich habe gesehen“, *raiti* (רָאִיתִי, V. 2). In Gasa beginnt es ebenso (16,1). Darauf stützt sich ein Wort der Mischna: Schimschon folgte seinen Augen, darum stachen ihm die Philister die Augen aus (Mischna Sota 1,8; ähnlich im Talmud, Sota 9b, bei Olam ha-Tanach).
 
 **4 Sein Vater und seine Mutter wissen nicht, dass es vom Ewigen kommt. Denn er sucht einen Anlass gegen die Philister. Zu jener Zeit herrschen die Philister über Israel.**
 Selten tritt der Erzähler so offen hervor. Er sagt den Lesern etwas, das niemand in der Geschichte weiß (Sasson).

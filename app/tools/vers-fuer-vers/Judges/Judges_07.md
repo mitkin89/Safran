@@ -197,7 +197,7 @@ Drei Verben jagen einander: „rennen“, *wa-jaroz* (וַיָּרָץ), „schr
 - *Eine zweite Lesart im hebräischen Text:* Geschrieben steht *ויניסו*, „sie schlugen in die Flucht“, gelesen wird *wa-janusu* (וַיָּנוּסוּ), „sie flohen“. Im ersten Fall wären die Israeliten gemeint. Dasselbe Verb steht am Anfang der Geschichte. Da brachte Gidon seinen Weizen vor Midian in Sicherheit, *le-hanis* (לְהָנִיס, 6,11). Nun laufen die Midianiter selbst davon (Smith/Bloch-Smith).
 - *Wohin rennen sie zuerst?* Daʿat Mikra malt es aus: Der eine sucht seine Einheit, der andere sein Zelt, wieder einer will Frau und Kinder retten oder das Vieh forttreiben.
 
-**22 Die dreihundert Hörner tönen, und der Ewige richtet im ganzen Lager das Schwert eines jeden gegen den anderen. Das Lager flieht bis Bet-Schitta, nach Zerera, bis an das Ufer von Abel-Mechola bei Tabbat.**
+**22 Die dreihundert Hörner tönen, und der Ewige richtet im ganzen Lager das Schwert eines jeden gegen den anderen. Das Lager flieht bis Bet-Schitta, nach Zerera, bis an das Ufer von Awel-Mechola bei Tabbat.**
 Gidon hatte den Schrecken geplant. Den Sieg schreibt der Vers Gott zu.
 - *Wie kam es, dass sie einander töteten?*
   - Im Gedränge: So Daʿat Mikra. Menschen und Tiere schoben sich im Dunkeln durcheinander. Männer, Frauen und Kinder stolperten übereinander. Wer durchwollte, schlug sich den Weg frei. Gott wirkte hier durch das, was Gidon vorbereitet hatte.

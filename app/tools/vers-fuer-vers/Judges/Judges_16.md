@@ -2,29 +2,29 @@
 
 Grundlage: Daʿat Mikra (J. Elitzur); R. Alter; Olam ha-Tanach; M. Hattin; J. M. Sasson; K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
-Das letzte Kapitel über Schimschon erzählt von seinem Fall. In Gaza entkommt er noch und trägt sogar das Stadttor davon (V. 1–3). Dann verliebt er sich in Delila. Sie lässt sich dafür bezahlen, sein Geheimnis herauszufinden, und beim vierten Mal verrät er es ihr (V. 4–17). Man schert ihm das Haar, blendet ihn und legt ihn in Gaza in Ketten (V. 18–22). Bei einem Fest für den Gott Dagon führen die Philister ihn vor. Schimschon betet, reißt die Säulen um und stirbt mit seinen Feinden (V. 23–30). Seine Familie begräbt ihn im Grab des Vaters (V. 31).
+Das letzte Kapitel über Schimschon erzählt von seinem Fall. In Gasa entkommt er noch und trägt sogar das Stadttor davon (V. 1–3). Dann verliebt er sich in Delila. Sie lässt sich dafür bezahlen, sein Geheimnis herauszufinden, und beim vierten Mal verrät er es ihr (V. 4–17). Man schert ihm das Haar, blendet ihn und legt ihn in Gasa in Ketten (V. 18–22). Bei einem Fest für den Gott Dagon führen die Philister ihn vor. Schimschon betet, reißt die Säulen um und stirbt mit seinen Feinden (V. 23–30). Seine Familie begräbt ihn im Grab des Vaters (V. 31).
 
-- *Wie ist das Kapitel gebaut?* Es beginnt und endet in Gaza. Olam ha-Tanach stellt die beiden Szenen nebeneinander:
-  - Der Weg: Beim ersten Mal geht Schimschon freiwillig nach Gaza (V. 1), beim zweiten Mal bringt man ihn hin (V. 21).
+- *Wie ist das Kapitel gebaut?* Es beginnt und endet in Gasa. Olam ha-Tanach stellt die beiden Szenen nebeneinander:
+  - Der Weg: Beim ersten Mal geht Schimschon freiwillig nach Gasa (V. 1), beim zweiten Mal bringt man ihn hin (V. 21).
   - Der Griff: Erst packt *er* die Torflügel, *wa-jeechos* (וַיֶּאֱחֹז, V. 3). Später packen die Philister *ihn*, *wa-jochasuhu* (וַיֹּאחֲזוּהוּ, V. 21).
   - Die Kraft: Das Tor hebt er allein heraus. Vor den Säulen bittet er Gott um Hilfe (V. 28).
-- *Was unterscheidet dieses Kapitel von den vorigen?* Bisher führte jede Begegnung mit einer Frau zu einem Schlag gegen die Philister. So hatte es 14,4 angekündigt: Gott suchte einen Anlass gegen sie. In Gaza lässt Schimschon die Gelegenheit verstreichen, und bei Delila denkt er gar nicht mehr daran. Olam ha-Tanach liest das als Warnung. Auch ein Richter ist mit all seiner Kraft nur ein Werkzeug. Erfüllt er seine Aufgabe nicht mehr, dann trifft es ihn selbst.
+- *Was unterscheidet dieses Kapitel von den vorigen?* Bisher führte jede Begegnung mit einer Frau zu einem Schlag gegen die Philister. So hatte es 14,4 angekündigt: Gott suchte einen Anlass gegen sie. In Gasa lässt Schimschon die Gelegenheit verstreichen, und bei Delila denkt er gar nicht mehr daran. Olam ha-Tanach liest das als Warnung. Auch ein Richter ist mit all seiner Kraft nur ein Werkzeug. Erfüllt er seine Aufgabe nicht mehr, dann trifft es ihn selbst.
 - *Welche Wörter tragen das Kapitel?* „Binden“ und „Kraft“. „Binden“ kommt als Verb zehnmal vor, zum Beispiel *teaser* (תֵּאָסֵר), „du wirst gebunden“ (V. 6.10.13). Dazu wird zweimal das Gefängnis „Haus der Gebundenen“, *bet ha-asurim* (בֵּית הָאֲסוּרִים), genannt (V. 21.25). „Kraft“, *koach* (כֹּחַ), steht siebenmal da. Beim letzten Mal ist sie wieder zurück, *be-choach* (בְּכֹחַ, V. 30).
 - *Worum geht es Hattin bei den vielen Fesseln?* Nach Hattin ist die eigentliche Fessel Schimschons Berufung. Er hat sie nicht gewählt, sie wurde ihm vor der Geburt auferlegt (13,5). Sie macht ihn stark, und zugleich drückt sie ihn. Was er Delila Schritt für Schritt über Stricke, Fäden und Haare sagt, versteht Hattin darum als versteckten Wunsch: Jemand möge ihm diese Last abnehmen (mehr zu V. 13–14 und V. 17).
 - *War Schimschon nun ein großer Mann oder ein gescheiterter?* Die Antworten gehen weit auseinander. Sie stehen gesammelt bei V. 31.
 
-**1 Schimschon geht nach Gaza. Dort sieht er eine Prostituierte und geht zu ihr.**
-Er begibt sich mitten unter seine Feinde. Gaza war eine der fünf Philisterstädte und stark befestigt.
-- *Klingt das nicht wie der Anfang von Kap. 14?* Ja, und das ist Absicht. Damals ging Schimschon nach Timna „und sah eine Frau“, *wa-jar ischa* (וַיַּרְא אִשָּׁה, 14,1). Jetzt geht er nach Gaza „und sieht dort eine Frau“, *wa-jar scham ischa* (וַיַּרְא־שָׁם אִשָּׁה). Neu ist nur, dass sie eine *sona* (זוֹנָה) ist, eine Prostituierte (Alter, Sasson). Wieder beginnt alles mit den Augen (siehe zu 14,3).
+**1 Schimschon geht nach Gasa. Dort sieht er eine Prostituierte und geht zu ihr.**
+Er begibt sich mitten unter seine Feinde. Gasa war eine der fünf Philisterstädte und stark befestigt.
+- *Klingt das nicht wie der Anfang von Kap. 14?* Ja, und das ist Absicht. Damals ging Schimschon nach Timna „und sah eine Frau“, *wa-jar ischa* (וַיַּרְא אִשָּׁה, 14,1). Jetzt geht er nach Gasa „und sieht dort eine Frau“, *wa-jar scham ischa* (וַיַּרְא־שָׁם אִשָּׁה). Neu ist nur, dass sie eine *sona* (זוֹנָה) ist, eine Prostituierte (Alter, Sasson). Wieder beginnt alles mit den Augen (siehe zu 14,3).
 - *Was sucht er dort?* Der Text nennt keinen Grund.
   - Nur sein Vergnügen: So Alter. Er vergleicht die Kundschafter, die in Jericho bei Rachaw einkehren (Jos 2,1). Sie hatten einen Auftrag und mussten sich verstecken. Schimschon kommt für sich selbst und verlässt sich auf seine Stärke.
   - Eine Unterkunft: So Ralbag mit dem Targum. Dort ist die Frau eine Gastwirtin, bei der er übernachten will. Auch bei Josephus steigt er in einer Herberge ab (bei Sasson).
-- *Kommt hier der Geist Gottes über ihn?* Nein. Beim Löwen (14,6), in Aschkelon (14,19) und in Lechi (15,14) war es so. In Gaza ist von Gott keine Rede (Sasson).
-- *Was für eine Stadt war Gaza?* *Assa* (עַזָּה), hier *Assata* (עַזָּתָה), „nach Gaza“, war die südlichste der großen Küstenstädte und galt mehrmals als Südgrenze des Landes (Gen 10,19). Bevor die Philister kamen, saß dort die ägyptische Verwaltung für Kanaan. Straße und Meer verbanden die Stadt mit Ägypten (Olam ha-Tanach). Von Schimschons Heimat lag sie weit entfernt.
+- *Kommt hier der Geist Gottes über ihn?* Nein. Beim Löwen (14,6), in Aschkelon (14,19) und in Lechi (15,14) war es so. In Gasa ist von Gott keine Rede (Sasson).
+- *Was für eine Stadt war Gasa?* *Assa* (עַזָּה), hier *Assata* (עַזָּתָה), „nach Gasa“, war die südlichste der großen Küstenstädte und galt mehrmals als Südgrenze des Landes (Gen 10,19). Bevor die Philister kamen, saß dort die ägyptische Verwaltung für Kanaan. Straße und Meer verbanden die Stadt mit Ägypten (Olam ha-Tanach). Von Schimschons Heimat lag sie weit entfernt.
 
-**2 Den Leuten von Gaza wird gesagt: „Schimschon ist hier!“ Sie sammeln sich und lauern ihm die ganze Nacht am Stadttor auf. Die ganze Nacht halten sie still und denken: „Wenn es Morgen wird, töten wir ihn.“**
+**2 Den Leuten von Gasa wird gesagt: „Schimschon ist hier!“ Sie sammeln sich und lauern ihm die ganze Nacht am Stadttor auf. Die ganze Nacht halten sie still und denken: „Wenn es Morgen wird, töten wir ihn.“**
 Die Stadt hat ihren gefährlichsten Gegner hinter verschlossenen Mauern. Trotzdem greift ihn niemand an.
-- *Was fehlt am Anfang des Verses?* Ein Verb. Im Hebräischen steht nur: „den Leuten von Gaza, um zu sagen“, *la-asatim lemor* (לַעַזָּתִים לֵאמֹר). Man ergänzt „es wurde berichtet“. So machen es schon die Septuaginta und das Targum, die alten Übersetzungen ins Griechische und ins Aramäische. Olam ha-Tanach hält es für möglich, dass die Septuaginta einen vollständigeren hebräischen Text vor sich hatte. Daʿat Mikra versteht den Satz einfach als verkürzte Redeweise.
+- *Was fehlt am Anfang des Verses?* Ein Verb. Im Hebräischen steht nur: „den Leuten von Gasa, um zu sagen“, *la-asatim lemor* (לַעַזָּתִים לֵאמֹר). Man ergänzt „es wurde berichtet“. So machen es schon die Septuaginta und das Targum, die alten Übersetzungen ins Griechische und ins Aramäische. Olam ha-Tanach hält es für möglich, dass die Septuaginta einen vollständigeren hebräischen Text vor sich hatte. Daʿat Mikra versteht den Satz einfach als verkürzte Redeweise.
 - *Was genau tun sie?* Drei Verben beschreiben es: *wa-jasobbu* (וַיָּסֹבּוּ), *wa-jeerwu* (וַיֶּאֶרְבוּ), *wa-jitchareschu* (וַיִּתְחָרְשׁוּ).
   - *Wa-jasobbu* (וַיָּסֹבּוּ) kann heißen, dass sie die Stadt nach ihm absuchten. Es kann auch heißen, dass sich einer nach dem anderen den Lauernden anschloss (beides Daʿat Mikra). Sasson denkt daran, dass sie das Haus umstellten.
   - *Wa-jeerwu* (וַיֶּאֶרְבוּ) heißt „sie lauerten“.
@@ -41,24 +41,24 @@ Er öffnet das Tor nicht, er nimmt es mit.
 - *Haben die Lauernden nichts gemerkt?* Sie saßen in einem Gebäude der Toranlage. Das Tor war schwer und verriegelt, und niemand rechnete damit, dass es jemand öffnen könnte (Daʿat Mikra).
 - *Wie wird das erzählt?* Mit viel Ironie. Die Philister wachen „die ganze Nacht“, Schimschon ist „um Mitternacht“, *ba-chazi ha-laila* (בַּחֲצִי הַלַּיְלָה), schon weg. Auch das steht zweimal da (Olam ha-Tanach). *Wa-jissaem* (וַיִּסָּעֵם), „er riss sie heraus“, passt eigentlich zu Zeltpflöcken, die man aus dem Boden zieht (Sasson; Daʿat Mikra vergleicht Jes 33,20). Als wäre das Stadttor ein Zelt! Das Wort kommt in V. 14 wieder.
 - *Warum nimmt er das Tor mit?*
-  - Zum Spott: So Daʿat Mikra. Er will die Leute von Gaza lächerlich machen und ihnen seine Kraft zeigen.
-  - Er entblößt die Stadt: So Alter, Sasson und Olam ha-Tanach. Ohne Tor ist Gaza schutzlos, und es ist weit, es zurückzuholen.
-- *Warum tötet er diesmal niemanden?* Er hätte es gekonnt. Olam ha-Tanach sieht darin eine Wende. Die Frau in Gaza wird nicht zum Anlass für einen Schlag gegen die Philister, und damit beginnt der Abstieg. Zugleich macht der Spott die Philister noch wütender und bereitet vor, was nun kommt.
+  - Zum Spott: So Daʿat Mikra. Er will die Leute von Gasa lächerlich machen und ihnen seine Kraft zeigen.
+  - Er entblößt die Stadt: So Alter, Sasson und Olam ha-Tanach. Ohne Tor ist Gasa schutzlos, und es ist weit, es zurückzuholen.
+- *Warum tötet er diesmal niemanden?* Er hätte es gekonnt. Olam ha-Tanach sieht darin eine Wende. Die Frau in Gasa wird nicht zum Anlass für einen Schlag gegen die Philister, und damit beginnt der Abstieg. Zugleich macht der Spott die Philister noch wütender und bereitet vor, was nun kommt.
 - *Wohin trug er es?*
-  - In die Nähe von Hebron: So Olam ha-Tanach. Das wären etwa fünfzig Kilometer, nach Sasson sogar sechzig, und es geht bergauf. Hebron liegt rund neunhundert Meter hoch, Gaza fast auf Meereshöhe (Sasson).
-  - Auf einen Hügel bei Gaza: So Daʿat Mikra. *Al pene Chewron* (עַל־פְּנֵי חֶבְרוֹן) heißt dann „in Richtung Hebron“, also östlich der Stadt. Von dort blickt man zum Hebrongebirge hinüber.
+  - In die Nähe von Hebron: So Olam ha-Tanach. Das wären etwa fünfzig Kilometer, nach Sasson sogar sechzig, und es geht bergauf. Hebron liegt rund neunhundert Meter hoch, Gasa fast auf Meereshöhe (Sasson).
+  - Auf einen Hügel bei Gasa: So Daʿat Mikra. *Al pene Chewron* (עַל־פְּנֵי חֶבְרוֹן) heißt dann „in Richtung Hebron“, also östlich der Stadt. Von dort blickt man zum Hebrongebirge hinüber.
 - *War Schimschon ein Riese?* Davon sagt die Bibel nichts.
   - Er sah wohl aus wie andere: So Hattin. Sonst müssten die Philister nicht rätseln, woher seine Kraft kommt. Auch Sasson bemerkt, dass ihn niemand für riesig hält.
-  - Seine Schultern waren sechzig Ellen breit: So Rabbi Schimon der Fromme (Sota 10a, bei Sasson). Denn so breit seien die Tore von Gaza gewesen. Das ist ein Midrasch, der das Unvorstellbare in Zahlen fasst.
+  - Seine Schultern waren sechzig Ellen breit: So Rabbi Schimon der Fromme (Sota 10a, bei Sasson). Denn so breit seien die Tore von Gasa gewesen. Das ist ein Midrasch, der das Unvorstellbare in Zahlen fasst.
 - *Muss man das wörtlich nehmen?* Sasson meint, der Erzähler übertreibe hier bewusst und mit Vergnügen. Ein Stadttor könne kein Mensch auch nur umfassen. Er vermutet noch etwas: Weil Gott in der Szene fehlt, entsteht der falsche Eindruck, Schimschon komme auch ohne ihn zurecht. Die folgende Geschichte widerlegt das. Daʿat Mikra und Ralbag nehmen den Bericht als Zeugnis seiner gewaltigen Kraft.
-- *Hat man die Szene früher gemalt?* Ja. In der Synagoge von Huqoq in Galiläa zeigt ein Mosaik aus der Spätantike Schimschon, wie er das Tor von Gaza trägt (Sasson). Dort sieht man auch seine Füchse (siehe zu 15,4–5).
+- *Hat man die Szene früher gemalt?* Ja. In der Synagoge von Huqoq in Galiläa zeigt ein Mosaik aus der Spätantike Schimschon, wie er das Tor von Gasa trägt (Sasson). Dort sieht man auch seine Füchse (siehe zu 15,4–5).
 
 **4 Danach verliebt er sich in eine Frau im Tal Sorek. Sie heißt Delila.**
 Zum ersten Mal sagt der Erzähler, dass Schimschon liebt.
-- *Warum ist das Wort „liebte“ wichtig?* *Wa-jeehaw* (וַיֶּאֱהַב) steht weder bei der Frau aus Timna noch bei der in Gaza.
+- *Warum ist das Wort „liebte“ wichtig?* *Wa-jeehaw* (וַיֶּאֱהַב) steht weder bei der Frau aus Timna noch bei der in Gasa.
   - Jetzt ist er verwundbar: So Olam ha-Tanach. Bisher war jede Begegnung ein Anlass, gegen die Philister zu kämpfen. Diesmal handelt er aus Gefühl, und das bringt ihn in Not.
   - Die Liebe ist einseitig: So Sasson. Die Bibel erzählt von liebenden Männern, etwa Jizchak (Gen 24,67) und Jaakow (Gen 29,18). Ob die Liebe erwidert wird, sagt sie selten. Delila sagt jedenfalls nie, dass sie Schimschon liebt.
-- *Warum erfahren wir ihren Namen?* Schimschons Mutter, seine Frau und die Prostituierte in Gaza bleiben namenlos. Nur Delila wird genannt (Alter, Sasson). Es kündigt an, dass sie eine Hauptperson wird.
+- *Warum erfahren wir ihren Namen?* Schimschons Mutter, seine Frau und die Prostituierte in Gasa bleiben namenlos. Nur Delila wird genannt (Alter, Sasson). Es kündigt an, dass sie eine Hauptperson wird.
 - *Was bedeutet Delila?* *Delila* (דְּלִילָה) lässt sich nicht sicher erklären.
   - Die ihn schwach machte: So die Rabbinen. Sie hören darin ein Verb für „schwächen“. Selbst wenn sie anders geheißen hätte, hätte sie diesen Namen verdient (Sota 9b; Bamidbar Rabba 9,24; bei Olam ha-Tanach und Sasson).
   - „Preis“ oder „Ruhm“: So vermuten Olam ha-Tanach und Sasson nach babylonischen Namen wie Dalil-Ischtar, „Ruhm der Göttin Ischtar“.
@@ -186,13 +186,13 @@ Das ist der traurigste Satz der Geschichte. Alle wissen es, nur er nicht.
 - *Wer ist von ihm gewichen?* In V. 17 fürchtete er, die *Kraft* werde weichen, *we-sar* (וְסָר). In V. 19 geschieht es, *wa-jasar kocho* (וַיָּסַר כֹּחוֹ). Hier nennt der Erzähler den Grund: Der *Ewige* ist gewichen, *sar* (סָר). Daʿat Mikra denkt an den Geist Gottes, der ihm bis dahin Mut und Stärke gegeben hatte.
 - *Ein Wort zieht sich durch:* *Paam* (פַּעַם), „Mal“, kommt in Schimschons Geschichte an entscheidenden Stellen vor, so in 15,3 und in V. 15, 18, 20 und 28. Verwandt ist es mit dem Verb, mit dem der Geist ihn am Anfang umtreibt, *le-faamo* (לְפַעֲמוֹ, 13,25; Alter, Sasson).
 
-**21 Die Philister ergreifen ihn und stechen ihm die Augen aus. Sie führen ihn nach Gaza hinab und binden ihn mit bronzenen Ketten. Im Gefängnis muss er Mehl mahlen.**
+**21 Die Philister ergreifen ihn und stechen ihm die Augen aus. Sie führen ihn nach Gasa hinab und binden ihn mit bronzenen Ketten. Im Gefängnis muss er Mehl mahlen.**
 Der Text berichtet das in wenigen, nüchternen Worten.
 - *Warum die Augen?*
   - Man wollte ihn wehrlos machen: Ein Blinder kann weder kämpfen noch fliehen (Sasson). So grausam ging man in der Alten Welt mit Gefangenen um. Assyrische Bilder zeigen es, und dem König Zidkijahu taten es die Babylonier an (2 Kön 25,7; Daʿat Mikra, Alter).
   - Maß für Maß: So deutet es die Mischna. Schimschon ging seinen Augen nach, und an den Augen traf es ihn (Mischna Sota 1,8, bei Daʿat Mikra). Ähnlich Ralbag und Alter: Mit den Augen hatte jedes Mal das Unglück begonnen.
   - Das hatten sie von Anfang an im Sinn: So Olam ha-Tanach. Jetzt sieht man, was „ihn bezwingen“ in V. 5 hieß.
-- *Warum gerade nach Gaza?* Es war die wichtigste Stadt der Philister (Daʿat Mikra). Die Rabbinen sehen auch darin eine Entsprechung: In Gaza fing sein Fehltritt an, in Gaza wurde er bestraft (Sota 9b, bei Daʿat Mikra).
+- *Warum gerade nach Gasa?* Es war die wichtigste Stadt der Philister (Daʿat Mikra). Die Rabbinen sehen auch darin eine Entsprechung: In Gasa fing sein Fehltritt an, in Gasa wurde er bestraft (Sota 9b, bei Daʿat Mikra).
 - *Was waren das für Ketten?* *Ba-nechuschtajim* (בַּנְחֻשְׁתַּיִם) heißt „in Fesseln“, und zwar aus Kupfer oder Bronze. Die Form bezeichnet ein Paar, weil man beide Füße ankettete (Daʿat Mikra).
 - *Warum muss er mahlen?*
   - Es war Arbeit für die Niedrigsten: Sklaven und Gefangene mussten sie tun (Ex 11,5; Daʿat Mikra). Man hockte gebeugt da und schob stundenlang einen schweren Stein hin und her (Sasson).
@@ -211,7 +211,7 @@ Ein einziger Satz mitten im Elend, und die Geschichte dreht sich.
 
 **23 Die Fürsten der Philister versammeln sich, um ihrem Gott Dagon ein großes Schlachtopfer zu bringen und zu feiern. Sie sagen: „Unser Gott hat Schimschon, unseren Feind, in unsere Hand gegeben.“**
 Damit steht nicht mehr nur Schimschon gegen die Philister. Nun geht es darum, wessen Gott der wahre ist.
-- *Wo und wann war das?* Den Ort nennt der Vers nicht. Es wird Gaza sein, denn dort liegt Schimschon im Gefängnis (V. 21; so Daʿat Mikra und Sasson). Es war lange nach der Gefangennahme, denn inzwischen war sein Haar nachgewachsen (Daʿat Mikra). Sasson rechnet eher mit einer kurzen Zeit.
+- *Wo und wann war das?* Den Ort nennt der Vers nicht. Es wird Gasa sein, denn dort liegt Schimschon im Gefängnis (V. 21; so Daʿat Mikra und Sasson). Es war lange nach der Gefangennahme, denn inzwischen war sein Haar nachgewachsen (Daʿat Mikra). Sasson rechnet eher mit einer kurzen Zeit.
 - *Wer war Dagon?* *Dagon* (דָּגוֹן) hatte auch in Aschdod einen Tempel (1 Sam 5,1–5).
   - Ein alter Gott: In Mesopotamien verehrte man einen Gott dieses Namens schon im 3. Jahrtausend v. In Kanaan galt er als Gott des Getreides, denn *dagan* (דָּגָן) heißt „Korn“. Die Philister übernahmen ihn wohl nach ihrer Ankunft (Olam ha-Tanach, ähnlich Daʿat Mikra).
   - Nicht alles ist sicher: Sasson bezweifelt, dass der alte Gott Dagan und der Dagon der Philister derselbe waren. Er verweist auf eine Untersuchung, nach der außerhalb der Bibel kaum etwas die Verehrung Dagons in jener Zeit belegt.
@@ -250,11 +250,11 @@ Der Erzähler hält die Handlung an. Erst sollen wir sehen, wer alles da ist (Da
   - Nur auf dem Dach: So Alter. Im Haus waren noch mehr. Darum war das Dach auch so schwer belastet.
   - Alle zusammen: So Daʿat Mikra. Gemeint sind die Zuschauer auf dem Dach, im Haus und ringsum.
   - Andere Überlieferung: Eine Fassung der Septuaginta nennt siebenhundert (Sasson).
-- *Konnte ein solcher Tempel wirklich einstürzen, wenn zwei Säulen fielen?* Kitchen hält das für denkbar. Kanaanäische Tempel hatten meist kaum Säulen im Innern. In Kition auf Zypern grub man aber Tempel des 12. Jh. v. aus, deren Dach auf schlanken Säulen ruhte, in einem davon auf Säulenpaaren. Die Philister kamen aus dem Raum der Ägäis. Darum könnten auch ihre Tempel solchen Vorbildern gefolgt sein. Stand in Gaza ein ähnlicher Bau und war das Dach voller Menschen, dann konnte ein Säulenpaar das Ganze mitreißen.
+- *Konnte ein solcher Tempel wirklich einstürzen, wenn zwei Säulen fielen?* Kitchen hält das für denkbar. Kanaanäische Tempel hatten meist kaum Säulen im Innern. In Kition auf Zypern grub man aber Tempel des 12. Jh. v. aus, deren Dach auf schlanken Säulen ruhte, in einem davon auf Säulenpaaren. Die Philister kamen aus dem Raum der Ägäis. Darum könnten auch ihre Tempel solchen Vorbildern gefolgt sein. Stand in Gasa ein ähnlicher Bau und war das Dach voller Menschen, dann konnte ein Säulenpaar das Ganze mitreißen.
 - *Hat man einen Philistertempel mit zwei Säulen gefunden?* Ja.
   - Tell Qasile, an der Küste nördlich von Jafo: Dort trugen zwei Säulen aus Zedernholz das Dach. Sie standen aber fast drei Meter auseinander (A. Mazar, bei Sasson). Aus demselben Ort zeigt Olam ha-Tanach einen Ständer für den Kult aus dem 11. Jh. v., geschmückt mit tanzenden Figuren.
   - Tell es-Safi, wohl das alte Gat: Auch dort gab es einen Tempel mit zwei Säulen, kleiner und mit engerem Abstand (bei Sasson).
-  - Der Tempel von Gaza selbst wurde nicht gefunden. Die Grabungen beweisen die Geschichte also nicht. Sie zeigen, dass es solche Bauten bei den Philistern gab.
+  - Der Tempel von Gasa selbst wurde nicht gefunden. Die Grabungen beweisen die Geschichte also nicht. Sie zeigen, dass es solche Bauten bei den Philistern gab.
 - *Wie konnten so viele ihn sehen?* In einem geschlossenen Raum wäre er für die Menge auf dem Dach unsichtbar. Sasson stellt sich deshalb einen offenen Hof vor, umgeben von flachen Dächern. Vorn liegt der Tempel, dessen Vorderseite von zwei eng stehenden Säulen getragen wird. Belegen lässt sich das nicht, wie er selbst sagt.
 
 **28 Schimschon ruft zum Ewigen: „Mein Herr, Ewiger, denk doch an mich! Gib mir nur dieses eine Mal noch Kraft, Gott, damit ich an den Philistern Vergeltung übe für meine zwei Augen!“**
@@ -298,7 +298,7 @@ Die Familie, von der er sich entfernt hatte, holt seinen Leichnam heim.
 - *Hatte er Brüder?* Von Geschwistern war nie die Rede. *Echaw* (אֶחָיו), „seine Brüder“, meint hier die Verwandten, so wie Awraham und Lot sich „Brüder“ nennen, *achim* (אַחִים, Gen 13,8; Daʿat Mikra).
 - *Wieso durften sie ihn holen?* Der Text schweigt. Oft behielt oder verhöhnte man den Leichnam eines gefürchteten Feindes. So erging es Schaul (1 Sam 31,8–13). Rabbinen vermuteten, dass die Philister aus Ehrfurcht vor ihm den Leichnam unversehrt herausgaben (beides bei Sasson).
 - *Zurück am Anfang:* „Zwischen Zora und Eschtaol“, *ben Zora u-wen Eschtaol* (בֵּין צָרְעָה וּבֵין אֶשְׁתָּאֹל), hatte Gottes Geist ihn zum ersten Mal bewegt (13,25). Dort liegt er nun. In 14,3 hatte er nicht auf Vater und Mutter gehört. Erst nach seinem Ende bringt die Familie ihn zu den Seinen zurück. Hattin sieht darin, wie einsam er vorher war.
-- *Warum steht die Zahl zwanzig zweimal da?* Schon 15,20 nannte sie. „Er *hatte* gerichtet“, *we-hu schafat* (וְהוּא שָׁפַט), blickt zurück. Nach Ralbag zeigt die Wiederholung, dass auch die Zeit in Gaza in den zwanzig Jahren enthalten ist (mehr zu 15,20).
+- *Warum steht die Zahl zwanzig zweimal da?* Schon 15,20 nannte sie. „Er *hatte* gerichtet“, *we-hu schafat* (וְהוּא שָׁפַט), blickt zurück. Nach Ralbag zeigt die Wiederholung, dass auch die Zeit in Gasa in den zwanzig Jahren enthalten ist (mehr zu 15,20).
 - *War Schimschon ein Held oder ein Versager?* Darüber wird seit der Antike gestritten.
   - Ein Held trotz Schwächen: So Josephus (Altertümer, Buch 5, § 317, bei Sasson). Er bewundert seinen Mut und seine Kraft, obwohl er seinen Wünschen zu leicht nachgab. In alten Synagogen war Schimschon ein beliebtes Bild (Sasson).
   - Ein Mann, der seinen Augen folgte: So urteilen die Rabbinen (Mischna Sota 1,8). In einem Midrasch heißt es von Schimschon und Goliat, beide seien untergegangen, weil sie ihre Stärke nicht als Gottes Geschenk ansahen (Bamidbar Rabba 22, bei Sasson).

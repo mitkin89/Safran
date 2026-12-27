@@ -11,11 +11,11 @@ Viermal weist der Vers auf das Alter hin, zweimal durch den Erzähler und zweima
 - *Wie kann noch so viel fehlen, wenn Jehoschua „das ganze Land“ genommen hat?* So stand es in 11,23.
   - Erobern ist nicht besitzen: So Hattin und Shulman. Ein Heer schlägt man in einer Schlacht. Ein Land hat man erst, wenn man darin wohnt, und das dauert viel länger. Israel lagert noch immer in Gilgal (14,6). Zöge es dorthin zurück und ließe alles liegen, wären die Kanaaniter bald wieder da (Shulman).
   - Es war so vorgesehen: Daran erinnert Hattin. Nach Ex 23,29–30 wollte Gott die Völker nicht in einem Jahr vertreiben, sondern nach und nach. Sonst würde das Land veröden und die wilden Tiere nähmen überhand.
-  - Beides steht schon in den Siegesberichten: So Daʿat Mikra. Auch dort blieben Riesen in Gaza, Gat und Aschdod übrig (11,22). Was eine Stelle nur andeutet, führt eine andere aus.
+  - Beides steht schon in den Siegesberichten: So Daʿat Mikra. Auch dort blieben Riesen in Gasa, Gat und Aschdod übrig (11,22). Was eine Stelle nur andeutet, führt eine andere aus.
   - Eine wirkliche Spannung: So Alter. Die Kapitel davor klingen nach einem Siegeszug durch das ganze Land. Die Hörer wussten aber, dass Israel große Teile lange nicht beherrschte. Dieses Wissen kommt hier zu Wort.
   - Mehr zur Siegessprache steht zu 10,40, zum Verhältnis von Zusage und Wirklichkeit bei 21,43–45.
 - *Was heißt „in Besitz nehmen“?* Das Verb *jarasch*, hier *lerischtah* (לְרִשְׁתָּהּ), kann „erobern“ und „erben“ heißen, und die Ausleger gewichten verschieden.
-  - Sich niederlassen: So Daʿat Mikra. Gemeint ist, was nach dem Krieg kommt. Ri 1,18–19 unterscheidet genauso: Jehuda *nahm* Gaza *ein*, aber die Bewohner der Ebene konnte er nicht *vertreiben*.
+  - Sich niederlassen: So Daʿat Mikra. Gemeint ist, was nach dem Krieg kommt. Ri 1,18–19 unterscheidet genauso: Jehuda *nahm* Gasa *ein*, aber die Bewohner der Ebene konnte er nicht *vertreiben*.
   - Beides: So Olam ha-Tanach, also erobern und dann darin wohnen.
   - Es kommt auf die Verbform an: So Dozeman, ähnlich Shulman. Die Form in V. 6, „ich vertreibe sie“, *orischem* (אוֹרִישֵׁם), meint immer den Kampf. Die einfache Form in unserem Vers lässt offen, ob gekämpft oder gesiedelt wird.
 - *Ist Jehoschuas Alter ein Vorwurf?*
@@ -37,17 +37,17 @@ Die Aufzählung beginnt im Südwesten an der Küste und endet weit im Norden im 
   - Die nördlichen: Sie wohnten östlich des Sees Kinneret (V. 11 und 13).
 - *Warum fehlen gerade diese Gegenden?* Israel saß vor allem im Bergland. In der Küstenebene und in den fruchtbaren Tälern konnten sich die Kanaaniter halten. So blieb es noch in der Zeit der Richter (Hattin, Shulman).
 
-**3 „Vom Schichor, der vor Ägypten liegt, bis zum Gebiet von Ekron im Norden, das zu den Kanaanitern gerechnet wird, die fünf Fürsten der Philister: der von Gaza und von Aschdod, von Aschkelon, von Gat und von Ekron, dazu die Awiter,“**
+**3 „Vom Schichor, der vor Ägypten liegt, bis zum Gebiet von Ekron im Norden, das zu den Kanaanitern gerechnet wird, die fünf Fürsten der Philister: der von Gasa und von Aschdod, von Aschkelon, von Gat und von Ekron, dazu die Awiter,“**
 Der Vers steckt das Philisterland ab: im Süden der Schichor, im Norden Ekron. Dazwischen liegen fünf Städte mit ihrem Umland. Zuerst stehen die drei an der Küste, dann die beiden weiter innen (Daʿat Mikra, Olam ha-Tanach).
 - *Was ist der Schichor?* Das Wort *ha-Schichor* (הַשִּׁיחוֹר) kommt wohl aus dem Ägyptischen und heißt „Wasser“ oder „Teich“ des Gottes Horus (Olam ha-Tanach, Daʿat Mikra, Dozeman).
   - Ein Arm des Nils: So Daʿat Mikra, und zwar der östlichste. Ägyptische Texte nennen ihn meist als Ostgrenze des Landes. Auch in Jes 23,3 und Jer 2,18 ist mit dem Namen der Nil gemeint.
   - Das Wadi el-Arisch: So Olam ha-Tanach. Das ist der „Bach Ägyptens“, der sonst die Südgrenze bildet (Num 34,5; Jos 15,4). „Schichor“ bedeute hier nur „Wasserlauf“, wie in 19,26.
 - *Reicht das Land sonst noch bis zum Schichor?* Nur einmal, zur Zeit Davids: „vom Schichor Ägyptens bis Lebo-Hamat“ (1 Chr 13,5). Dort wohnt Israel schon in diesem Gebiet, hier ist es noch nicht eingenommen. Die Septuaginta schreibt statt des Namens „vom unbewohnten Land“. So reicht das Land bei ihr nicht bis nach Ägypten hinein (Dozeman).
-- *Warum „zu den Kanaanitern gerechnet“?* Die Philister sind ja keine Kanaaniter. Aber ihr Land gehörte ursprünglich zu Kanaan, als es Awraham versprochen wurde. Schon in Gen 10,19 reicht Kanaan bis Gaza. Erst später kamen die Philister (Daʿat Mikra mit Ramban, ähnlich Olam ha-Tanach). Darum gilt die Verheißung auch hier.
+- *Warum „zu den Kanaanitern gerechnet“?* Die Philister sind ja keine Kanaaniter. Aber ihr Land gehörte ursprünglich zu Kanaan, als es Awraham versprochen wurde. Schon in Gen 10,19 reicht Kanaan bis Gasa. Erst später kamen die Philister (Daʿat Mikra mit Ramban, ähnlich Olam ha-Tanach). Darum gilt die Verheißung auch hier.
 - *Was für ein Titel ist „seren“?* *Sarne felischtim* (סַרְנֵי פְלִשְׁתִּים), „die Fürsten der Philister“, heißen in der Bibel nur die Herrscher dieser fünf Städte. Das Wort stammt wahrscheinlich aus ihrer eigenen Sprache. Oft verbindet man es mit dem griechischen *tyrannos*, „Alleinherrscher“ (Alter, Daʿat Mikra, Olam ha-Tanach). Im Krieg handelten die Städte manchmal gemeinsam, und dann stand einer an der Spitze. Daʿat Mikra erklärt damit, warum Achisch von Gat „König“ genannt wird (1 Sam 27,2).
-- *Hat Jehuda diese Städte nicht erobert?* Nach Ri 1,18 nahm der Stamm Gaza, Aschkelon und Ekron ein. Er konnte die Bewohner aber nicht vertreiben (Daʿat Mikra). Schon das Heer Jehoschuas war „bis Gaza“ gekommen (10,41). Israel siedelte nicht dort.
+- *Hat Jehuda diese Städte nicht erobert?* Nach Ri 1,18 nahm der Stamm Gasa, Aschkelon und Ekron ein. Er konnte die Bewohner aber nicht vertreiben (Daʿat Mikra). Schon das Heer Jehoschuas war „bis Gasa“ gekommen (10,41). Israel siedelte nicht dort.
 - *Wo lag Ekron?* Lange war das umstritten, Daʿat Mikra zählt noch drei Vorschläge auf. Dozeman und Olam ha-Tanach setzen die Stadt mit dem Hügel Tel Miqne gleich, rund 35 Kilometer südwestlich von Jerusalem. Dort fand man die Weihinschrift eines Königs von Ekron namens Akisch aus dem 7. Jh. v. Sie sichert den Namen des Ortes (Dozeman).
-- *Wer waren die Awiter?* Sie lebten vor den Philistern in offenen Dörfern bei Gaza, bis die Einwanderer aus Kaftor sie verdrängten (Dtn 2,23). Ein Rest ist offenbar noch da. Nach Raschi waren sie selbst frühe Philister, nach Ramban ein kanaanäisches Volk (bei Daʿat Mikra). Aus den „Awitern“ macht die Septuaginta Hiwiter (Dozeman). Mehr zu Dtn 2,23.
+- *Wer waren die Awiter?* Sie lebten vor den Philistern in offenen Dörfern bei Gasa, bis die Einwanderer aus Kaftor sie verdrängten (Dtn 2,23). Ein Rest ist offenbar noch da. Nach Raschi waren sie selbst frühe Philister, nach Ramban ein kanaanäisches Volk (bei Daʿat Mikra). Aus den „Awitern“ macht die Septuaginta Hiwiter (Dozeman). Mehr zu Dtn 2,23.
 
 **4 „im Süden; das ganze Land der Kanaaniter und Meara, das den Sidoniern gehört, bis Afek, bis zum Gebiet der Amoriter,“**
 Der Blick springt an die nördliche Küste, in das Land, das später Phönizien hieß. Genau zu verstehen ist der Vers kaum.
@@ -55,7 +55,7 @@ Der Blick springt an die nördliche Küste, in das Land, das später Phönizien 
 - *Was ist Meara?* *Meʿara* (מְעָרָה) heißt „Höhle“. Eine Stadt dieses Namens kennt man nicht sicher.
   - Ein unbekannter Ort bei Sidon: Dozeman führt das als eine Möglichkeit an. Manche denken an ein Dorf mit ähnlichem Namen, neun Kilometer nordöstlich von Sidon. Außer dem Klang spricht nichts dafür (Daʿat Mikra).
   - Eine Gegend mit vielen Höhlen an der Küste: So Daʿat Mikra, am ehesten bei Rosch ha-Nikra. Der steile Felsen dort war öfter eine Grenze.
-  - Die Septuaginta liest „vor Gaza“. Das passt nicht zu den Sidoniern im Norden (Dozeman).
+  - Die Septuaginta liest „vor Gasa“. Das passt nicht zu den Sidoniern im Norden (Dozeman).
 - *Wer sind die Sidonier?* Nicht nur die Bürger der Stadt Sidon. Das Wort *zidonim* (צִידֹנִים) steht für die Phönizier überhaupt, die ganze Küstenbevölkerung im Norden (Daʿat Mikra, Olam ha-Tanach). So gebraucht es auch Homer (Daʿat Mikra).
 - *Wo lag Afek?* Mehrere Orte heißen so. Hier ist wohl Afqa im Libanongebirge gemeint, an der Quelle des Flusses Nahr Ibrahim nordöstlich von Beirut (Daʿat Mikra, Olam ha-Tanach). Der Name, hier *Afeka* (אֲפֵקָה), hängt mit einem Wort für Wasserläufe zusammen (Daʿat Mikra).
 - *Welche Amoriter leben so weit im Norden?* Die des Reiches Amurru im nördlichen Libanon. Es war im 14. Jh. v. mächtig und ist aus den Amarnabriefen bekannt. Am Ende des 13. Jh. v. ging es im Ansturm der Seevölker unter (Olam ha-Tanach, Daʿat Mikra).

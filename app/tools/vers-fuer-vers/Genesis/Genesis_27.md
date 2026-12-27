@@ -67,8 +67,8 @@ Der Text sagt „ihr Sohn Jaakow“ (יַעֲקֹב בְּנָהּ) und erinnert
 **18 „Mein Vater.“ „Wer bist du, mein Sohn?“**
 - *Warum sagt Jaakow nur ein Wort (אָבִי)?* Aus Angst, meint Sarna. Luzzatto gibt eine Erklärung seines Vaters wieder: Jaakow prüft, ob seine Stimme ihn verrät. In diesem Fall hätte er vom Segen geschwiegen.
 - *Was fragt Jizchak?* Sarna versteht: welcher meiner Söhne bist du? Alter lehnt diese Glättung ab. Die knappe Frage rühre daran, wer Jaakow eigentlich ist.
-- *Ein Echo von Morija:* „Mein Vater“ (אָבִי), „hier bin ich“ (הִנֶּנִּי), „mein Sohn“ (בְּנִי): So begann auch das Gespräch zwischen Jizchak und Awraham (22,7). Jedes Mal sind es die ersten Worte des Sohnes an den Vater, die der Text überliefert (Daʿat Mikra). Lea Frankel, die Daʿat Mikra anführt, bemerkt die Umkehrung: Damals wusste der Vater Bescheid, und der Sohn fragte. Jetzt weiß der Sohn Bescheid, und der Vater fragt.
-- *Wann beginnt Jizchaks Verdacht?* Sofort, meint Grumet: Auf „hier bin ich“ folgt auf Morija nur „mein Sohn“, hier schiebt sich „Wer bist du?“ dazwischen. Fünfmal prüft Jizchak in dieser Szene, wen er vor sich hat (V. 18.20.21.24.26). Riwka hat ihn für leichter zu täuschen gehalten, als er ist.
+- *Ein Echo von Moria:* „Mein Vater“ (אָבִי), „hier bin ich“ (הִנֶּנִּי), „mein Sohn“ (בְּנִי): So begann auch das Gespräch zwischen Jizchak und Awraham (22,7). Jedes Mal sind es die ersten Worte des Sohnes an den Vater, die der Text überliefert (Daʿat Mikra). Lea Frankel, die Daʿat Mikra anführt, bemerkt die Umkehrung: Damals wusste der Vater Bescheid, und der Sohn fragte. Jetzt weiß der Sohn Bescheid, und der Vater fragt.
+- *Wann beginnt Jizchaks Verdacht?* Sofort, meint Grumet: Auf „hier bin ich“ folgt auf Moria nur „mein Sohn“, hier schiebt sich „Wer bist du?“ dazwischen. Fünfmal prüft Jizchak in dieser Szene, wen er vor sich hat (V. 18.20.21.24.26). Riwka hat ihn für leichter zu täuschen gehalten, als er ist.
 
 **19 „Ich bin Esaw, dein Erstgeborener.“**
 Das entscheidende Wort (בְּכֹרֶךָ) setzt Jaakow ans Ende (Alter). Dass Jizchak sich erst aufsetzen soll, zeigt, dass er im Bett liegt (Alter). Luzzatto hält auch für möglich, dass er vom Stuhl an den Tisch kommen soll.
@@ -98,7 +98,7 @@ Für Sarna ist auch das eine Prüfung, denn er kennt den Geschmack von Esaws Ger
 
 **27 Der Geruch der Kleider überzeugt ihn, und er segnet.**
 Jetzt wird klar, wozu die Kleider nötig waren: Riwka hat auch mit dem Geruchssinn gerechnet (Alter). Der Jäger riecht nach Feld, der Hirte nach Vieh (Sarna). Vom Duft des Feldes geht Jizchak zum Wunsch nach fruchtbarem Land über (Luzzatto). Grumet versteht den Augenblick anders als eine Beweisführung: Die Tatsachen widersprechen einander, da gibt der Geruch, der starke Gefühle weckt, den Ausschlag.
-- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Das Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Morija. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (שָׂדֶה, Mi 3,12).
+- *Welches „Feld, das der Ewige gesegnet hat“?* Zunächst ein gut bewässertes, blühendes Feld (Daʿat Mikra). Das Targum denkt an den Weihrauch des künftigen Tempels auf dem Berg Moria. Mit Vorsicht erwägt Daʿat Mikra, ob das nicht sogar der einfache Sinn ist, denn auch Zion heißt in der Bibel „Feld“ (שָׂדֶה, Mi 3,12).
 
 **28 Er wünscht Tau, fruchtbaren Boden, Korn und Wein.**
 Im Sommer fällt kein Regen, daher ist der Tau für die Pflanzen lebenswichtig (Sarna, ähnlich Luzzatto). Das gilt besonders im Negev, wo Jizchak lebt (Daʿat Mikra). Der jüdische Gottesdienst hat diese Bitte bewahrt: Zu Beginn der trockenen Zeit, am ersten Tag von Pessach, betet man um Tau (Sarna).

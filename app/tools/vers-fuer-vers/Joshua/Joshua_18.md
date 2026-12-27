@@ -55,7 +55,7 @@ Jehoschua tadelt nicht nur, er gibt den Trägen etwas zu tun. Wer durch ein Land
 - *Wozu ein Los, wenn man vorher vermisst?* Das ist für Shulman die Hauptfrage des Kapitels.
   - Erst die Karte, dann das Los: Die Männer beschreiben das ganze Restgebiet, ohne zu wissen, wer was bekommt. Danach entscheidet Gott. So liest man den Text am einfachsten.
   - Die Richtung stand schon fest: So Shulman. Jaakow und Mosche hatten den Stämmen in ihren Segensworten gesagt, wo sie wohnen werden: Sewulun am Meer (Gen 49,13), Dan am Baschan (Dtn 33,22). Jeder Stamm habe daher seine eigene Gegend beschrieben, mit Städten und Grenzen, und das Los habe sie bestätigt. Daʿat Mikra führt einen ähnlichen Gedanken von Malbim an.
-  - Das Los schützt vor Streit und Bevorzugung: Es fällt „vor dem Ewigen“, also am Zelt, wo die Lade steht (Daʿat Mikra). Auch sonst teilte man im Alten Orient Land durch das Los auf (Alter nach S. Achituv). Mehr zum Los in Kap. 14.
+  - Das Los schützt vor Streit und Bevorzugung: Es fällt „vor dem Ewigen“, also am Zelt, wo die Lade steht (Daʿat Mikra). Auch sonst teilte man im Alten Orient Land durch das Los auf (Alter nach S. Achituw). Mehr zum Los in Kap. 14.
 - *Waren die sieben Teile gleich groß?* Die Tora verlangt, dass ein großer Stamm viel und ein kleiner wenig bekommt (Num 26,54).
   - Raschi versteht *lefi nachalatam* (לְפִי נַחֲלָתָם) so: nach dem Bedarf der Stämme, nicht gleich groß (bei Daʿat Mikra).
   - Ralbag sieht ein Problem: Hätte man jedes Stück schon für einen bestimmten Stamm zugeschnitten, wäre das Los überflüssig. Also teilte man zunächst in sieben gleiche Teile und loste. Danach gab man jedem etwas dazu oder nahm etwas weg, bis es seiner Größe entsprach.
@@ -102,16 +102,16 @@ Die Beschreibung läuft gegen den Uhrzeigersinn um das Gebiet (Olam ha-Tanach). 
 - *Gelilot oder Gilgal (V. 17)?* Dieser Grenzpunkt heißt in der Parallele 15,7 Gilgal. Daʿat Mikra setzt beide gleich. Der Punkt liegt gegenüber dem Aufstieg von Adummim, am Weg von Jericho hinauf nach Jerusalem. *Gelilot* (גְּלִילוֹת) kommt als Ortsname nur hier vor. Sonst bedeutet das Wort „Bezirke“ (13,2; Dozeman).
 - *Der Stein Bohans, des Sohnes Reuwens (V. 17):* Warum hier, westlich des Jordan, ein Mann aus Reuwen einen Stein hat, erfährt man nicht. Siehe 15,6.
 
-**21–24 Die erste Städtegruppe: zwölf Städte, darunter Jericho, Bet-El, Ofra und Geba.**
+**21–24 Die erste Städtegruppe: zwölf Städte, darunter Jericho, Bet-El, Ofra und Gewa.**
 Diese Städte liegen im Osten und Norden, am Jordan und im Bergland um Bet-El. Mehrere kennt man nur aus dieser Liste, etwa Emek-Keziz und Ofni.
 - *Warum wird Jericho genannt, das doch zerstört ist?* Jehoschua hatte den verflucht, der es wieder aufbaut (6,26). Der Boden und die Quelle gehören trotzdem jemandem. In Ri 3,13 ist die „Stadt der Palmen“ wieder umkämpft.
 - *Passen Grenzen und Städte zusammen?* Nicht ganz. Olam ha-Tanach bemerkt, dass Bet-El, Zemarajim und Ofra nördlich der eben gezogenen Linie liegen, Bet-Arawa und Bet-Chogla südlich davon. Bet-Arawa steht sogar auch in Jehudas Städteliste (15,61). Grenzorte konnten offenbar bei zwei Stämmen gezählt werden.
 - *Ofra, das heutige Taijibe:* Der alte Name *Ofra* (עָפְרָה) klang für arabische Ohren wie das Wort für einen Dämon. Deshalb habe man den Ort umbenannt in „die Gute“ (Daʿat Mikra). Gidons Ofra in Menasche ist ein anderer Ort (Ri 6,11).
 - *Kefar-Ammona, „Dorf der Ammoniter“:* So lässt sich *Kefar ha-Ammona* (כְפַר הָעַמֹּנָה) verstehen. Vielleicht hatte sich dort eine Familie aus Ammon angesiedelt. In Davids Heer dient später ein Ammoniter namens Zelek (2 Sam 23,37; Daʿat Mikra).
-- *Awwim:* Der Name erinnert an ein altes Volk bei Gaza (13,3; Dtn 2,23). Vielleicht ist der Ort nach ihm benannt (Daʿat Mikra). Olam ha-Tanach denkt eher an eine andere Form des Namens Ai.
-- *Welches Geba?* Der Name *Geba* (גָבַע) bedeutet „Hügel“, und Hügelorte gab es viele: Geba, Giwa, Gibeon.
+- *Awwim:* Der Name erinnert an ein altes Volk bei Gasa (13,3; Dtn 2,23). Vielleicht ist der Ort nach ihm benannt (Daʿat Mikra). Olam ha-Tanach denkt eher an eine andere Form des Namens Ai.
+- *Welches Gewa?* Der Name *Gewa* (גָבַע) bedeutet „Hügel“, und Hügelorte gab es viele: Gewa, Giwa, Gibeon.
   - Dschaba, etwa acht Kilometer nordöstlich von Jerusalem: So Daʿat Mikra. Dort schlug Jehonatan später den Posten der Philister (1 Sam 13,3).
-  - Ein anderes Geba weiter nördlich: So Olam ha-Tanach, weil die Gruppe im Norden liegt.
+  - Ein anderes Gewa weiter nördlich: So Olam ha-Tanach, weil die Gruppe im Norden liegt.
 
 **25–28 Die zweite Städtegruppe: vierzehn Städte, darunter Gibeon, Rama, Mizpe und „der Jebusiter, das ist Jerusalem“.**
 Diese Städte liegen im Westen und Süden. Hier spielt später ein großer Teil der Geschichte Schmuels und Schauls. Zusammen sind es sechsundzwanzig Städte (Daʿat Mikra).

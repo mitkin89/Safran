@@ -39,7 +39,7 @@ Eliëser wird hier zum ersten Mal genannt; auf ihn deutet schon die Mehrzahl „
 
 **5 Jitro kommt mit Mosches Söhnen und Frau in die Wüste, wo Mosche lagert, am Berg Gottes.**
 Nach 17,8 lagert Israel in Refidim, und erst 19,2 erzählt die Ankunft am Sinai. Hier aber ist es schon am Berg.
-- *Kam Jitro vor oder nach der Offenbarung?* Darüber stritten schon die Weisen (Sewachim 116a; bei Luzzatto und Hoffmann).
+- *Kam Jitro vor oder nach der Offenbarung?* Darüber stritten schon die Weisen (Sevachim 116a; bei Luzzatto und Hoffmann).
   - Danach; das Kapitel steht außerhalb der Zeitfolge: So Rabbi Elasar von Modiim, Ibn Esra, Raschbam, Cassuto, Alter und Sarna.
   - Davor: So Rabbi Jehoschua, Saadja, Ramban und Propp. Auch Luzzatto und Hoffmann urteilen so, setzen aber den Schluss des Kapitels später an.
   - Am Sinai, doch vor der Offenbarung: So Daʿat Mikra. Israel war schon von Refidim zum Berg gezogen. Die Ankunft wird erst in Kap. 19 erzählt, damit nichts zwischen den Zug und sein Ziel tritt, die Begegnung mit Gott.

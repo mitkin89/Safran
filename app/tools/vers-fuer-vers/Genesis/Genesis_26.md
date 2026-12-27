@@ -20,12 +20,12 @@ Der Text verweist selbst auf die frühere Hungersnot zur Zeit Awrahams (12,10). 
 
 **2 Gott verbietet ihm, nach Ägypten zu ziehen.**
 Von Awraham verlangte Gott den Aufbruch, von Jizchak das Bleiben. Sarna sieht in beidem eine Probe: Wer von seinen Herden lebt, setzt mit dem Bleiben alles aufs Spiel. Luzzatto sieht den Zweck darin, dass Jizchak gerade im Hungergebiet Gottes Fürsorge erfahren soll (V. 12). Schon Awraham wollte nicht, dass sein Sohn das Land verlässt (24,6; Daʿat Mikra). Grumet beachtet auch die Form: Bei Awraham blieb das Ziel offen (12,1; 22,2). Jizchak hört zunächst ähnlich unbestimmte Worte (אֲשֶׁר אֹמַר אֵלֶיךָ), dann aber sogleich den klaren Auftrag, hier zu wohnen (V. 3).
-- *Warum darf gerade Jizchak nicht fort?* Der Midrasch, den Daʿat Mikra anführt, erinnert an den Altar von Morija: Jizchak gleicht einem Ganzopfer, das außerhalb des heiligen Bezirks untauglich wird.
+- *Warum darf gerade Jizchak nicht fort?* Der Midrasch, den Daʿat Mikra anführt, erinnert an den Altar von Moria: Jizchak gleicht einem Ganzopfer, das außerhalb des heiligen Bezirks untauglich wird.
 - *Wollte er denn nach Ägypten?* Gesagt wird das nicht, sein Ziel ist Gerar. Grumet versteht das Verbot als Hinweis, er solle gar nicht erst versuchen, den Weg des Vaters zu wiederholen (12,10).
 - *Ist „wohne im Land“ (שְׁכֹן בָּאָרֶץ) mehr als eine Erlaubnis?* Die Weisen hörten darin die Aufforderung, zu säen und zu pflanzen. Der Netziv (N. Z. J. Berlin) leitet daraus das Gebot ab, das Land Israel zu besiedeln (beide bei Daʿat Mikra).
 
 **3 Gott verspricht ihm Beistand, Segen und „all diese Länder“.**
-Jizchak soll im Land als Fremder leben (גּוּר), also ohne eigene Rechte. Darauf antwortet die Zusage „Ich werde mit dir sein“ (Sarna). Der Eid an Awraham ist der vom Berg Morija (22,16; Daʿat Mikra).
+Jizchak soll im Land als Fremder leben (גּוּר), also ohne eigene Rechte. Darauf antwortet die Zusage „Ich werde mit dir sein“ (Sarna). Der Eid an Awraham ist der vom Berg Moria (22,16; Daʿat Mikra).
 - *Warum „Länder“ (הָאֲרָצֹת) in der Mehrzahl?* Alter erklärt es damit, dass Jizchak gerade bei den Philistern ist. Sarna denkt an die Bezirke Kanaans oder an die weiten Grenzen aus 15,18–21. Daʿat Mikra verweist ebenfalls auf diese Grenzen und nennt daneben die verschiedenen Landschaften des Landes.
 - *Schwört Gott hier auch Jizchak?* Ramban, den Daʿat Mikra anführt, nimmt es an. Die Tora spricht später von einem Eid an Awraham, Jizchak und Jaakow, und ein anderer Schwur an Jizchak ist nicht überliefert.
 

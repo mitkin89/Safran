@@ -6,20 +6,21 @@
 // Ändert sich ein Absatz, passt seine Kennung nicht mehr; der Aufruf nennt solche Einheiten, sie müssen neu verschlagwortet werden.
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const HERE = __dirname, ROOT = path.join(HERE, '..', '..'), DIR = path.join(HERE, 'schlagworte');
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges'];
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel'];
 const TAGS = [['arch', 'Archäologie'], ['hist', 'Geschichte und Datierung'], ['orient', 'Alter Orient'], ['ort', 'Orte und Geografie'], ['sprache', 'Sprache und Wortsinn'],
   ['aufbau', 'Aufbau und Stil'], ['halacha', 'Halacha'], ['midrasch', 'Midrasch und frühe Auslegung'], ['ethik', 'Glaube und Ethik'], ['wunder', 'Wunder, Magie und Natur'],
   ['prophetie', 'Prophetie und Zukunft'], ['krieg', 'Land, Krieg und Frieden'], ['kult', 'Heiligtum und Opfer'], ['person', 'Personen'], ['text', 'Textvarianten und Schreibweise'], ['tradition', 'Verteidigung der Tradition'],
   ['antwort', 'Antwort an Andersgläubige und Kritiker'], ['frage', 'Gute Diskussionsfrage']];
 // Ausleger werden am Namen erkannt. „Alter“ (Robert Alter) nur ohne Artikel davor, sonst ist das Lebensalter gemeint.
 const NAMES = [['Daʿat Mikra', /Daʿat Mikra/], ['Milgrom', /Milgrom/], ['Tigay', /Tigay/], ['Luzzatto', /Luzzatto/], ['Hoffmann', /Hoffmann/], ['Cassuto', /Cassuto/], ['Sarna', /Sarna(?!i)/],
-  ['Alter', /(?<!\b(?:[Dd]as|[Dd]em|[Dd]es|[Vv]om|[Ii]m|[Hh]ohe[sm]?|ins|[Ee]in|[Ii]hr|[Ss]ein|[Ii]hrem|[Ss]einem|[Hh]ohes) )\bAlter\b(?! von| der)/], ['Propp', /Propp/], ['Kitchen', /Kitchen/], ['Grumet', /Grumet/], ['Leibtag', /Leibtag/], ['Hattin', /Hattin/], ['Shulman', /Shulman/], ['Dozeman', /Dozeman/], ['Sasson', /Sasson/], ['Smith und Bloch-Smith', /Bloch-Smith/], ['Olam ha-Tanach', /Olam ha-Tanach/],
+  ['Alter', /(?<!\b(?:[Dd]as|[Dd]em|[Dd]es|[Vv]om|[Ii]m|[Hh]ohe[sm]?|ins|[Ee]in|[Ii]hr|[Ss]ein|[Ii]hrem|[Ss]einem|[Hh]ohes) )\bAlter\b(?! von| der)/], ['Propp', /Propp/], ['Kitchen', /Kitchen/], ['Grumet', /Grumet/], ['Leibtag', /Leibtag/], ['Hattin', /Hattin/], ['Bazak', /Bazak/], ['Shulman', /Shulman/], ['Dozeman', /Dozeman/], ['Sasson', /Sasson/], ['Smith und Bloch-Smith', /Bloch-Smith/], ['Olam ha-Tanach', /Olam ha-Tanach/],
   ['Raschi', /Raschis?(?!\p{L})/u], ['Ramban', /Ramban/], ['Ibn Esra', /Ibn Esra/], ['Raschbam', /Raschbam/], ['Sforno', /Sforno/], ['Netziv', /Netziv/], ['Bechor Schor', /Bechor Schor/],
   ['Chiskuni', /Chiskuni/], ['Radak', /Radak/], ['Abarbanel', /Abarbanel/], ['Ralbag', /Ralbag/], ['Maimonides', /Maimonides/], ['Onkelos', /Onkelos/], ['Josephus', /Josephus/], ['Philo', /\bPhilo\b/]];
 const id = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
-const file = (b, c) => path.join(HERE, b, `${b}_${String(c).padStart(2, '0')}.md`), tsv = (b, c) => path.join(DIR, `${b}_${String(c).padStart(2, '0')}.tsv`);
+const inline = s => esc(s).replace(/([\u0590-\u05FF])(?=[,;:.]? ?\d)/g, '$1\u200e').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+const slug = b => b.replace(/ /g, '_'); // „I Samuel“ → I_Samuel in Datei- und Ordnernamen
+const file = (b, c) => path.join(HERE, slug(b), `${slug(b)}_${String(c).padStart(2, '0')}.md`), tsv = (b, c) => path.join(DIR, `${slug(b)}_${String(c).padStart(2, '0')}.tsv`);
 
 // Verse eines Kapitels: [{ v: '21', first, last, head, u: [{ l: 0 Absatz | 1 Stichpunkt | 2 Unterpunkt, t }] }]
 function chapter(b, c) {
@@ -47,7 +48,7 @@ function build() {
       return [u.l, inline(u.t), (g.get(id(u.t)) || []).map(k => { const i = keys.indexOf(k); if (i < 0) throw Error('Unbekanntes Schlagwort: ' + k); return i; }), NAMES.flatMap((n, i) => n[1].test(u.t) ? [i] : [])];
     })]);
   }
-  const files = {}; for (const b of Object.keys(data.books)) files[`schlagworte-${b}.js`] = `// Erzeugt von tools/vers-fuer-vers/schlagworte.cjs – nicht von Hand ändern\n(window.VFV_TAGS ||= ${JSON.stringify({ tags: data.tags, names: data.names, books: {} })}).books.${b} = ${JSON.stringify(data.books[b])};\n`;
+  const files = {}; for (const b of Object.keys(data.books)) files[`schlagworte-${slug(b)}.js`] = `// Erzeugt von tools/vers-fuer-vers/schlagworte.cjs – nicht von Hand ändern\n(window.VFV_TAGS ||= ${JSON.stringify({ tags: data.tags, names: data.names, books: {} })}).books${/ /.test(b) ? `['${b}']` : '.' + b} = ${JSON.stringify(data.books[b])};\n`;
   return { files, missing };
 }
 if (require.main === module) {
@@ -60,4 +61,4 @@ if (require.main === module) {
     fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(tsv(b, c), us.map((u, i) => id(u.t) + '\t' + got.get(i + 1).join(',')).join('\n') + '\n');
   } else { const r = build(); for (const [n, s] of Object.entries(r.files)) { fs.writeFileSync(path.join(ROOT, n), s); console.log(n + ':', Math.round(s.length / 1024), 'KB'); } if (r.missing.length) console.log('Ohne Schlagwort-Eintrag (Text geändert?):\n' + r.missing.join('\n')); }
 }
-module.exports = { build, chapter, TAGS, BOOKS };
+module.exports = { build, chapter, slug, TAGS, BOOKS };

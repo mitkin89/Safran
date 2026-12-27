@@ -189,15 +189,15 @@ Jetzt löst Jehuda sein Versprechen aus V. 3 ein (Daʿat Mikra).
 - *Was bedeutet der neue Name?* *Chorma* (חָרְמָה) spielt auf *cherem* an, den Bann, hier im Verb *wa-jacharimu* (וַיַּחֲרִימוּ; Alter, Daʿat Mikra). Zum Bann siehe zu Jos 6,17.
 - *Gab es dieses Horma nicht schon unter Mosche?* In Num 21,3 bekommt ein Ort im Süden aus demselben Grund denselben Namen. Daʿat Mikra vermutet, dass eine ganze Gegend *Chorma* (חָרְמָה) hieß. Jedes Mal, wenn Israel dort siegte, habe man den alten Namen neu gedeutet.
 - *Hatte Gott den Bann befohlen?* Davon steht hier nichts, und Sasson fällt das auf. Auch in Num 21,2 ist es Israel, das ihn von sich aus gelobt.
-- *Wo lag Zefat?* Man weiß es nicht. Vorgeschlagen sind mehrere Hügel im nördlichen Negev, doch bei keinem passt alles zusammen (Olam ha-Tanach). Daʿat Mikra denkt an den Tell Abu Hureira zwischen Gaza und Beerscheba. Mit der Stadt Safed in Galiläa hat der Ort nur den Namen gemeinsam (Shulman).
+- *Wo lag Zefat?* Man weiß es nicht. Vorgeschlagen sind mehrere Hügel im nördlichen Negev, doch bei keinem passt alles zusammen (Olam ha-Tanach). Daʿat Mikra denkt an den Tell Abu Hureira zwischen Gasa und Beerscheba. Mit der Stadt Safed in Galiläa hat der Ort nur den Namen gemeinsam (Shulman).
 
-**18 Jehuda nimmt Gaza, Aschkelon und Ekron ein, jede Stadt mit ihrem Gebiet.**
+**18 Jehuda nimmt Gasa, Aschkelon und Ekron ein, jede Stadt mit ihrem Gebiet.**
 - *Widerspricht das nicht dem nächsten Vers?* Dort kann Jehuda die Bewohner der Ebene nicht vertreiben. Und nach 3,3 gehören die Städte der Philister zu den Völkern, die übrig blieben.
   - Einnehmen ist nicht vertreiben: So Daʿat Mikra. Hier steht *wa-jilkod* (וַיִּלְכֹּד), „er nahm ein“, und nicht „er vertrieb“. Jehudas Heer drang ein, konnte sich aber nicht festsetzen. Die Bewohner flohen wohl in die Städte dazwischen und kamen zurück. Ähnlich spricht Kitchen von einem bloßen Überfall.
   - In der Septuaginta steht das Gegenteil: Jehuda nahm die Städte *nicht* ein. Olam ha-Tanach hält das für den Versuch, den Widerspruch zu glätten.
-  - Es ist mehr Wunsch als Bericht: So Olam ha-Tanach und ähnlich Alter. Bis in Davids Zeit sind die Philister stark, und Gaza ist in Kap. 16 fest in ihrer Hand.
+  - Es ist mehr Wunsch als Bericht: So Olam ha-Tanach und ähnlich Alter. Bis in Davids Zeit sind die Philister stark, und Gasa ist in Kap. 16 fest in ihrer Hand.
 - *Warum ist hier von Philistern keine Rede?* Vielleicht, weil sie noch gar nicht da waren. Nach Kitchen kamen sie um 1180 v. an diese Küste, der Zug Jehudas lag etwas davor. Auch Daʿat Mikra betont, dass hier noch Kanaaniter gemeint sind. Mehr zu den Philistern in Kap. 13.
-- *Was fand man dort?* Ekron ist durch eine Inschrift gesichert, es ist der Hügel Tel Miqne. Vor den Philistern war das ein kleiner Ort, wohl ohne Mauer, erst sie machten daraus eine große Stadt. Das alte Gaza liegt unter der heutigen Stadt und ist kaum erforscht. In keiner der drei Städte kennt man eine Zerstörung aus dieser Zeit, die man Israel zuschreibt (Smith/Bloch-Smith). Kurze Überfälle hinterlassen allerdings kaum Spuren (Kitchen).
+- *Was fand man dort?* Ekron ist durch eine Inschrift gesichert, es ist der Hügel Tel Miqne. Vor den Philistern war das ein kleiner Ort, wohl ohne Mauer, erst sie machten daraus eine große Stadt. Das alte Gasa liegt unter der heutigen Stadt und ist kaum erforscht. In keiner der drei Städte kennt man eine Zerstörung aus dieser Zeit, die man Israel zuschreibt (Smith/Bloch-Smith). Kurze Überfälle hinterlassen allerdings kaum Spuren (Kitchen).
 
 **19 Der Ewige ist mit Jehuda, und er nimmt das Gebirge in Besitz. Die Bewohner der Ebene aber kann er nicht vertreiben, denn sie haben eiserne Wagen.**
 - *Gott ist mit ihm, und trotzdem schafft er es nicht?* Die Frage drängt sich auf, zumal Jehoschua den Söhnen Josefs gesagt hatte, sie würden die Kanaaniter trotz ihrer Wagen vertreiben (Jos 17,18).

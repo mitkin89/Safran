@@ -3,12 +3,12 @@
 window.LibrarySchlagworte = (() => {
 'use strict';
 const LIMIT = 100;
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos', Judges: 'Ri' };
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos', Judges: 'Ri', 'I Samuel': '1 Sam', 'II Samuel': '2 Sam' };
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const data = () => window.VFV_TAGS || null;
 const has = b => !!(data() && data().books[b]), loading = {};
-const loadBook = b => has(b) ? Promise.resolve() : loading[b] ||= window.loadScript(`schlagworte-${b}.js`, () => has(b)).catch(e => { delete loading[b]; throw e; });
+const loadBook = b => has(b) ? Promise.resolve() : loading[b] ||= window.loadScript(`schlagworte-${b.replace(/ /g, '_')}.js`, () => has(b)).catch(e => { delete loading[b]; throw e; });
 const load = bs => Promise.all(bs.map(loadBook));
 // Der Kommentar nennt biblische Personen mit hebräischem Namen; wer „Mose“ oder „Abraham“ eintippt, findet sie trotzdem
 const NAMEN = new Map('mose:mosche aaron:aharon abraham:awraham abram:awram isaak:jizchak rebekka:riwka jakob:jaakow esau:esaw rahel:rachel ruben:reuwen simeon:schimon juda:jehuda issachar:jissachar sebulon:sewulun benjamin:binjamin ephraim:efrajim efraim:efrajim manasse:menasche ismael:jischmael laban:lawan nahor:nachor noah:noach sem:schem ham:cham jafet:jefet eva:chawa kain:kajin abel:hewel set:schet henoch:chanoch lamech:lemech eleasar:elasar nadab:nadaw nadav:nadaw abihu:awihu avihu:awihu josua:jehoschua kaleb:kalew abiram:awiram bileam:bilam hur:chur oholiab:oholiaw jochebed:jochewed sihon:sichon samuel:schmuel saul:schaul salomo:schlomo jerobeam:jerowam rehabeam:rechawam elija:elijahu jesaja:jeschajahu jeremia:jirmejahu ezechiel:jecheskel hosea:hoschea hiskija:chiskija josia:joschija nehemia:nechemja gideon:gidon simson:schimschon debora:dewora abimelech:awimelech melchisedek:malkizedek hamor:chamor ahab:achaw isebel:isewel hanna:channa batseba:batschewa absalom:awschalom abner:awner joab:joaw sacharja:secharja haggai:chagai maleachi:malachi rahab:rachaw'.split(' ').map(x => x.split(':'))), query = v => { const q = v.trim().toLowerCase(); return NAMEN.get(q) || q; };
