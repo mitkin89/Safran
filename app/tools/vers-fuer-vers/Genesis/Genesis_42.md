@@ -1,13 +1,15 @@
 # Genesis 42 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der Hunger führt zehn Söhne Jaakows nach Ägypten, wo sie vor Josef stehen, ohne ihn zu erkennen. Gegenüber der Szene an der Grube ist die Macht nun anders verteilt. Damals schickte der Vater Josef zu den Brüdern, jetzt schickt er die Brüder, ohne es zu wissen, zu Josef (Sarna). Josef klagt sie als Spione an, behält Schimon zurück und verlangt, dass sie Binjamin bringen. Unter dem Druck sprechen die Brüder erstmals offen über ihre Schuld.
+- *Wie ist das Kapitel gebaut?* Wenham findet eine Spiegelung. Am Anfang und am Ende steht Jaakow in Kanaan, der Binjamin nicht gehen lassen will. Beide Male fällt das seltene Wort „Unglück“ (אָסוֹן; V. 4 und 38). Dazwischen liegen Hinweg und Rückweg, und in der Mitte stehen die Brüder zweimal vor Josef.
 
 **1 Jaakow erfährt, dass es in Ägypten Getreide gibt.**
 „Er sah“ (וַיַּרְא) kann bedeuten, dass er Heimkehrer mit beladenen Tieren beobachtete (Sarna, ähnlich Daʿat Mikra) oder dass er davon hörte und es verstand (Daʿat Mikra). Das Wort für Getreide (שֶׁבֶר) hängt mit „brechen“ zusammen: Es bricht den Hunger (Alter, Sarna).
 - *Was wirft er den Söhnen vor?* Dass sie einander ratlos ansehen und nichts tun (Luzzatto, auch Sarna). Sarna erwägt außerdem, dass sie nach außen so tun, als wären sie gut versorgt. In diese Richtung geht Daʿat Mikra: Sie sollen nicht den Neid der Nachbarn wecken. Alter leitet das Verb (תִּתְרָאוּ) von „fürchten“ (יָרֵא) ab, wie schon ein alter Targum. Furcht kehrt in der Geschichte der Brüder immer wieder. Das bloße Anstarren sei keine typisch biblische Geste, und sonst stehe bei dieser Form von „sehen“ (רָאָה) immer das Wort „Gesicht“ (פָּנִים).
 - *Ein Wort als Faden:* Mit „sehen“ (יֵרֶא) beginnt Josefs Rat an Pharao (41,33), mit „sieh“ (רְאֵה) seine Einsetzung (41,41), und nun „sieht“ (וַיַּרְא) Jaakow. Für Daʿat Mikra verknüpft das die Ereignisse.
+- *Warum handeln die Söhne nicht von selbst?* Vielleicht stellen sie sich nur unwissend, meint Hamilton. Beim Namen Ägypten denken sie an den Bruder, der dorthin verkauft wurde. Mathews bemerkt den Gegensatz im Vers: Der alte Vater „sieht“ (וַיַּרְא), was zu tun ist, die Söhne „sehen“ nur einander an (תִּתְרָאוּ).
 
 **2 Die Söhne sollen hinabziehen, „damit wir leben und nicht sterben“.**
 Der Text setzt neu mit „er sagte“ ein. Offenbar haben die Söhne auf die erste Frage nicht geantwortet (Alter). Die doppelte Formulierung unterstreicht, wie ernst die Lage ist (Daʿat Mikra). Nach Jahren der Trauer handelt Jaakow wieder als Oberhaupt der Familie (Sarna).
@@ -22,6 +24,7 @@ Sie heißen nicht „Söhne Jaakows“, sondern „Brüder Josefs“ (אֲחֵי
 Er ist Josefs Bruder von derselben Mutter und nach dessen Verschwinden der Lieblingssohn (Sarna). Jaakow fürchtet, ihm könne ein Unglück zustoßen.
 - *Warum nur um Binjamin?* Gefährlich ist der Weg für alle, aber Jaakow will wenigstens den Sohn seiner geliebten Frau bewahren (Luzzatto). Rachel starb unterwegs, und auch Josef verschwand auf einer Reise (Sarna, ähnlich Luzzatto im Namen von Ralbag und Abarbanel). Luzzatto führt noch eine weitere Meinung an: Vielleicht verdächtigte Jaakow die Brüder, ohne es auszusprechen, um den Streit im Haus nicht zu vergrößern. Der seltsame Bericht über den Mann in Ägypten habe den Verdacht noch bestärkt, und erst Jehudas Bürgschaft habe ihn beruhigt.
 - *Droht das Unglück nicht auch daheim?* Rabbi Elieser ben Jaakow lernt daraus, dass der Ankläger gerade in der Stunde der Gefahr auftritt (bei Daʿat Mikra).
+- *Was für ein „Unglück“ (אָסוֹן) meint Jaakow?* Außerhalb der Josefsgeschichte steht das Wort nur im Gesetz über eine verletzte Schwangere (Ex 21,22–23). R. Westbrook (bei Hamilton) versteht darunter ein Unglück, für das man niemanden verantwortlich machen kann. So hatte Jaakow auch Josefs Verschwinden hingenommen, wenn auch mit Zweifeln.
 
 **5 Die „Söhne Israels“ kommen unter vielen anderen an.**
 Der Name (בְּנֵי יִשְׂרָאֵל) deutet an, dass die Reise das künftige Volk betrifft (Daʿat Mikra, Sarna).
@@ -53,16 +56,19 @@ Ihre Verneigung ruft die Träume zurück, zugleich aber auch den Hass, den sie a
 - *Hat er überhaupt einen Plan?* Zunächst nicht, meint Grumet. Josef hatte mit der Vergangenheit abgeschlossen und muss nun entscheiden, ob er die Brüder wieder in sein Leben lässt. Die Erinnerung an die Träume zeigt ihm, dass sein ägyptisches Leben auch eine Fortsetzung des alten sein könnte. Gegen Ramban wendet er ein: Die Täuschung geht weiter, als alle elf Brüder sich schon verneigt haben (43,26). Ramban selbst nennt für den Becher einen eigenen Grund: Josef will prüfen, ob die Brüder auch Binjamin hassen, bevor er ihn mit ihnen ziehen lässt.
 - *„Blöße des Landes“ (עֶרְוַת הָאָרֶץ):* Luzzatto nennt zwei Erklärungen, die leicht angreifbare Stelle und die verborgenen Dinge des Landes. Sarna denkt an Schwächen der Befestigung, Daʿat Mikra an Staatsgeheimnisse. Alter achtet auf das Bild: Wer die Blöße eines Landes ansieht, vergeht sich an ihm.
 - *Warum gerade Spionage?* Darauf stand der Tod. Daʿat Mikra hört eine versteckte Anspielung, denn auch wer einen Menschen raubt und verkauft, hat sein Leben verwirkt (Dtn 24,7). Möglich sei auch ein Bezug auf ihren Plan, Josef zu töten.
+- *Steckt in der „Blöße“ eine Erinnerung?* Hamilton hält das für möglich. Die Brüder hatten Josef das Gewand ausgezogen, bevor sie ihn in die Grube warfen (37,23). Nun wirft er ihnen vor, sie wollten die Blöße des Landes sehen.
 
 **10–11 Die Brüder beteuern, ehrliche Leute und Söhne eines Mannes zu sein.**
 Die kurzen, unverbundenen Sätze lassen ihre Angst spüren (Alter).
 - *Was beweist die Verwandtschaft?* Sie erklärt, warum sie gemeinsam reisen (Luzzatto, nach Raschbam). Zudem würde keine Familie so viele Angehörige bei einem derart gefährlichen Auftrag aufs Spiel setzen (Daʿat Mikra, Sarna).
 - *Was heißt „ehrlich“ (כֵּנִים)?* Das hebräische Wort hat mit „feststehen“ zu tun; aufrichtig ist, worauf man sich verlassen kann (Luzzatto).
 - *War der Verdacht abwegig?* Nein, sagt Daʿat Mikra: Manche Völker Kanaans spionierten für die Hethiter, die Feinde Ägyptens.
+- *„Ehrlich sind wir“, stimmt das?* Hier zögert der Leser, sagt Hamilton. Über ihre Herkunft und den Zweck der Reise sprechen die Brüder die Wahrheit. Aber dieselben Männer hatten dem Vater das blutige Gewand gebracht und getan, als hätten sie es gefunden (37,32).
 
 **12 Josef bleibt bei der Anklage.**
 Er weist ihre Begründung einfach zurück. Daʿat Mikra vermutet weitere Fragen, die der Text auslässt. Dafür spricht der spätere Bericht der Brüder (43,7).
 - *Woher der Verdacht?* Im Midrasch, auf den Daʿat Mikra verweist, hält Josef ihnen vor, durch zehn verschiedene Tore gekommen zu sein. Sie antworten, sie hätten den verlorenen Bruder gesucht. Damit wird auch verständlich, warum sie ihn in V. 13 erwähnen.
+- *Warum wiederholt Josef immer dasselbe?* So führt man ein Verhör. Der Vorwurf soll die Beschuldigten zermürben, bis sie mehr verraten, erklärt C. Westermann (bei Wenham und Hamilton). Es wirkt: Gleich darauf erzählen sie von Binjamin.
 
 **13 Sie sprechen von zwölf Brüdern, einer sei „nicht mehr“.**
 Sie rechnen den Verschwundenen weiterhin mit und ahnen nicht, dass sie gerade mit ihm reden (Alter). Zugleich erklären sie die ungewöhnliche Zahl: Zehn Brüder stehen da, in Wahrheit sind es sogar zwölf (Luzzatto).
@@ -75,17 +81,21 @@ Wieder haben sie mehr erzählt, als gefragt war. Josef wertet das als Zeichen vo
 Ein Eid beim König ist in Ägypten schon im 20. Jahrhundert v. bezeugt und kommt auch in Israel vor (Sarna). Zugleich gehört er zu Josefs Rolle als Ägypter (Alter). Luzzatto übersetzt: „Pharao möge leben“ (חֵי פַרְעֹה). Solche Schwüre sagten das Gegenteil des Gemeinten, um den Fluch nicht auszusprechen: Der König solle sterben, falls die Brüder ohne Binjamin freikämen.
 - *Warum lautet die Formel bei Gott anders?* Beim Menschen heißt es „chei“ (חֵי), bei Gott „chai“ (חַי). Luzzatto erklärt das so: Dass der König am Leben bleibt, kann man nur wünschen. Dass Gott lebt, steht fest und gilt immer.
 - *Schwor man in Ägypten wirklich so?* Olam ha-Tanach verweist auf Verträge. In einem aus der Zeit der 22. Dynastie steht „so wahr der Pharao lebt“, in sechs weiteren aus dem 8. bis 6. Jh. v. „so wahr der Gott Amun lebt“. Josef gebraucht den Schwur auf zwei Arten: Hier bekräftigt er eine Ankündigung, in V. 16 eine Behauptung, nämlich dass die Brüder Spione sind.
+- *Was für eine Prüfung ist das?* Das Verb (בָּחַן) kommt in der Genesis nur hier vor. Hamilton verweist auf Metalle: Wie man Silber im Feuer prüft, so prüft Gott Menschen (Ps 66,10; Jer 6,27). Auch Josef will wissen, was seine Brüder wert sind.
 
 **16 Einer soll ihn holen, die anderen bleiben gefangen.**
 Sarna versteht das als erste Prüfung. Die Brüder müssen entscheiden, wer gehen darf, während die übrigen auf seine Rückkehr angewiesen sind. Dabei könnten alte Rivalitäten aufbrechen.
+- *Was würde Binjamins Kommen beweisen?* Eigentlich nichts. Dass es einen jüngsten Bruder gibt, sagt nicht, ob die anderen Spione sind. Hamilton hält die Prüfung deshalb für einen Vorwand: Josef will Binjamin sehen.
 
 **17 Er lässt sie drei Tage einsperren.**
 Das hebräische Wort für die Haft (מִשְׁמָר) wurde auch für Josefs Gefängnis verwendet. Sarna sieht darin eine Vergeltung.
 - *Wozu die drei Tage?* Die Brüder lehnten den Vorschlag ab, weil ihr Vater Binjamin nicht einem Einzelnen anvertraut hätte und der Verlust so vieler Söhne ihn töten konnte. Darum wartete Josef, ob sich jemand zum Gehen bereitfand (Luzzatto, nach Reggio). Daʿat Mikra versteht die Tage als Bedenkzeit und hält es für wahrscheinlich, dass die Brüder einmütig ablehnten. Deshalb habe Josef danach einen leichteren Vorschlag gemacht.
+- *Klingt Josefs Name an?* „Er sammelte sie ein“ (וַיֶּאֱסֹף) wird nur hier für das Einsperren gebraucht, und es klingt fast wie „Josef“ (יוֹסֵף). Wenham hält das für Absicht. Durch die Brüder kam Josef am Ende ins Gefängnis, jetzt erfahren sie es kurz am eigenen Leib.
 
 **18 Am dritten Tag macht Josef ein milderes Angebot.**
 Er begründet es damit, dass er Gott fürchtet (אֶת־הָאֱלֹהִים אֲנִי יָרֵא). Dieselben Worte fielen bei der Bindung Jizchaks über Awraham (22,12; Daʿat Mikra). Gottesfurcht hält auch einen Mächtigen von Unrecht ab (Sarna). Nach Radak, den Daʿat Mikra anführt, will er die Familien nicht hungern lassen.
 - *Hat er seinen Plan geändert?* Sarna lässt offen, ob die Drohung von Anfang an nur Druck ausüben sollte. Möglich sei auch, dass Josef das Leid des Vaters und der hungernden Familien bedachte. Grumet vergleicht beide Reden: Erst droht Josef, schwört beim Pharao und nennt die Brüder am Anfang und am Ende Spione. Nach drei Tagen spricht er von Gott, vom Leben und von den Hungernden zu Hause. In dieser Zeit sei sein Plan entstanden.
+- *Wie klingt „Ich fürchte Gott“ in den Ohren der Brüder?* Überraschend, meint Wenham. In der Genesis trauen die Väter den Fremden wenig Gottesfurcht zu. „Es gibt keine Gottesfurcht an diesem Ort“, dachte Awraham in Gerar (20,11). Mathews hört noch einen Stachel: Der fremde Herrscher handelt gewissenhafter, als sie es am eigenen Bruder taten.
 
 **19 Nur einer bleibt, die anderen bringen Getreide nach Hause.**
 Statt neun Brüdern soll nun ein einziger in Haft bleiben. Daʿat Mikra betont die Eile: Die Angehörigen dürfen nicht in Lebensgefahr geraten.
@@ -104,6 +114,7 @@ Sie hatten seine Not gesehen und sein Flehen überhört, nun trifft sie selbst N
 
 **22 Reuwen erinnert an seine Warnung.**
 „Vergeht euch nicht an dem Kind“ (אַל־תֶּחֶטְאוּ בַיֶּלֶד) gibt freier wieder, was er in 37,22 gesagt hatte. Nun werde Josefs Blut eingefordert. Er hält ihn also für tot (Luzzatto, Sarna). Daʿat Mikra verweist auf 9,5: Gott fordert Rechenschaft für Menschenleben. Nach dem Netziv, den es anführt, sagt Reuwen „Kind“ mit Bedacht: Was Josef tat, waren Kindereien. Raschi, dessen Kommentar dort abgedruckt ist, hört in „auch sein Blut“ (וְגַם־דָּמוֹ) zusätzlich das Leben des alten Vaters. Grumet hört vor allem Rechthaberei: Während die Brüder ihre Schuld gemeinsam bekennen, nimmt Reuwen sich davon aus.
+- *Weiß Reuwen nicht, was geschah?* Wenham erwägt es: Vielleicht haben ihm die Brüder nie gesagt, dass Josef verkauft wurde, und er glaubt seitdem an einen Mord (vgl. 37,29–30). Oder er stellt den Menschenraub dem Mord gleich. Auf beides steht nach der Tora der Tod (Ex 21,16).
 
 **23 Sie ahnen nicht, dass Josef sie versteht.**
 Bisher sprach ein Dolmetscher zwischen ihnen. In den Vätererzählungen ist es das einzige Mal, dass verschiedene Sprachen das Gespräch behindern (Sarna). Raschi nennt als Dolmetscher Josefs Sohn Menasche. Daʿat Mikra nimmt an, dass er gerade weggegangen war und sie sich deshalb unbelauscht glaubten. Alter weist auf das Wort „hören“ (שֹׁמֵעַ): Damals hörten die Brüder nicht auf Josef, jetzt hört er sie.
@@ -111,7 +122,7 @@ Bisher sprach ein Dolmetscher zwischen ihnen. In den Vätererzählungen ist es d
 
 **24 Josef weint abseits und lässt dann Schimon fesseln.**
 Die Reue bewegt ihn, doch er will sich noch nicht zeigen (Sarna). Es ist das erste von drei Malen, dass ihn die Brüder zu Tränen bringen, jedes Mal stärker (Alter). Nach Daʿat Mikra könnte er auch über seinen eigenen Anteil am Streit nachdenken.
-- *Warum Schimon?* Josef hat eben gehört, dass Reuwen ihn schützen wollte. Damit fällt der Verdacht auf den Nächstältesten (Luzzatto, Daʿat Mikra, Sarna). Sarna fügt Schimons gewaltsamen Ruf hinzu. Nach Raschi war er es, der Josef in die Grube warf; auch wollte Josef ihn von Levi trennen, damit die beiden nicht gemeinsam planten, ihn zu töten. Auch der Wortlaut entspricht sich: Wie sie einst Josef „nahmen“ (וַיִּקָּחֻהוּ) und hinabwarfen, wird nun Schimon „genommen“ (וַיִּקַּח; 37,24; Daʿat Mikra).
+- *Warum Schimon?* Josef hat eben gehört, dass Reuwen ihn schützen wollte. Damit fällt der Verdacht auf den Nächstältesten (Luzzatto, Daʿat Mikra, Sarna). Sarna fügt Schimons gewaltsamen Ruf hinzu. Nach Raschi war er es, der Josef in die Grube warf; auch wollte Josef ihn von Levi trennen, damit die beiden nicht gemeinsam planten, ihn zu töten. Auch der Wortlaut entspricht sich: Wie sie einst Josef „nahmen“ (וַיִּקָּחֻהוּ) und hinabwarfen, wird nun Schimon „genommen“ (וַיִּקַּח; 37,24; Daʿat Mikra). M. Sternberg (bei Wenham und Hamilton) sieht einen Tausch: Der zweite Sohn Leas bleibt als Pfand für den zweiten Sohn Rachels.
 - *Warum vor ihren Augen?* Sie sollen die Drohung ernst nehmen, und ihr Zusammenhalt wird geprüft (Sarna). Der Midrasch, den Daʿat Mikra anführt, erzählt, Schimon sei nach ihrer Abreise freigelassen worden.
 - *Warum gibt sich Josef jetzt noch nicht zu erkennen?* Der Netziv, den Daʿat Mikra anführt, verweist wieder auf den zweiten Traum. Er sei noch nicht erfüllt, und eine Prophetie dürfe man nicht eigenmächtig abbrechen.
 
@@ -130,6 +141,7 @@ Der Fund macht ihnen Angst, denn sie müssen nach Ägypten zurück, um Korn zu k
 
 **29–32 Zu Hause erzählen sie Jaakow, was geschehen ist.**
 Sie geben das Gespräch meist wörtlich wieder. Statt „Söhne eines Mannes“ (בְּנֵי אִישׁ־אֶחָד) sagen sie nun „Söhne unseres Vaters“ (בְּנֵי אָבִינוּ), denn sie reden mit ihm selbst (Alter, Daʿat Mikra). Vieles fehlt: die drei Tage Haft, Schimons Fesseln und der Geldfund (Sarna).
+- *Warum vertauschen sie die Reihenfolge?* Vor Josef nannten sie zuerst den Jüngsten und dann den, der „nicht mehr“ ist (V. 13). Vor Jaakow ist es umgekehrt. Alter (bei Wenham) erklärt es so: Was den Hörer am stärksten trifft, kommt zuletzt. Für Josef ist das er selbst, für Jaakow ist es Binjamin.
 
 **33–34 Die Bedingung klingt in ihrem Bericht milder.**
 Schimon sei nur „bei ihm gelassen“ (הַנִּיחוּ אִתִּי) worden, und von Todesgefahr sagen sie nichts. Daʿat Mikra erklärt mit dem Ramban, dass sie Jaakow dazu bewegen wollen, Binjamin mitzuschicken.
@@ -139,10 +151,12 @@ Schimon sei nur „bei ihm gelassen“ (הַנִּיחוּ אִתִּי) worden,
 **35 Beim Leeren der Säcke findet jeder sein Geld.**
 Alle erschrecken, auch der Vater. „Sie sahen“ (וַיִּרְאוּ) und „sie fürchteten sich“ (וַיִּירָאוּ) klingen im Hebräischen fast gleich (Sarna, Daʿat Mikra).
 - *Warum erst jetzt?* Einer hatte es schon unterwegs gefunden, und nach 43,21 war es bei allen so. Manche Forscher sehen darin einen Widerspruch. Daʿat Mikra löst die Spannung mit der Lage des Geldes: Bei dem einen lag es oben, bei den anderen ganz unten. Sarna meint, die Brüder hätten den Fund vor Jaakow gespielt, denn auf der langen Reise hätten alle ihre Säcke öffnen müssen. Alter nennt die gespielte Entdeckung als eine Möglichkeit: Der Vater sollte sehen, dass sie einer stärkeren Macht ausgeliefert sind.
+- *Haben die Brüder den Fund nur gespielt?* Gegen Sarna wendet Wenham ein, dass der Text auch von ihrer Furcht spricht. Hamilton schlägt vor: Unterwegs ahnten alle, was in ihren Säcken lag, wagten aber nicht nachzusehen. Zu Hause bestätigt sich der Verdacht. In 43,21 fassen sie dann beides zu einem Ereignis zusammen.
 
 **36 „Mich macht ihr kinderlos“, klagt Jaakow.**
 Das betonte „mich“ (אֹתִי) am Satzanfang rückt seinen eigenen Schmerz in den Mittelpunkt (Alter, Sarna). Mit „auf mich“ (עָלַי) endet die Klage auch; ihr Gleichmaß grenzt an Dichtung (Alter). Josef und Schimon sind fort, nun soll auch Binjamin gehen.
 - *Verdächtigt er die Söhne?* Der Midrasch bejaht es (Daʿat Mikra), ebenso Grumet, der dafür auf Awraham, den Sohn des Maimonides, verweist: Das zurückgekehrte Geld und der fehlende Bruder wecken den Verdacht eines Verkaufs. Luzzatto widerspricht für Schimon: Jaakow glaubt nicht, dass sie ihn getötet haben. Weil er Binjamin nicht ziehen lassen will, gibt er Schimon verloren.
+- *Wie schwer wiegt „kinderlos gemacht“ (שִׁכַּלְתֶּם)?* Dieses Verb meint oft, dass Menschen gewaltsam ums Leben kommen (1 Sam 15,33). Hamilton hört darin einen versteckten Mordvorwurf. Offen hat Jaakow die Söhne bisher nie beschuldigt.
 - *„Auf mich kommt alles“ (עָלַי הָיוּ כֻלָּנָה):* Luzzatto bezieht es auf jedes denkbare Unglück, nicht allein auf diese drei Söhne.
 - *Hofft er noch?* Von Josef und Schimon sagt Jaakow dasselbe: „Er ist nicht mehr da.“ (אֵינֶנּוּ) Alter hört darin zwei Möglichkeiten. Entweder gibt Jaakow auch Schimon verloren, oder er hofft im Stillen, dass auch Josef nur fort ist und nicht tot.
 
@@ -151,6 +165,7 @@ Er meint es gut, aber das Angebot ist verfehlt. Wer um Kinder trauert, will nich
 - *Welche zwei?* Reuwen hatte vier Söhne (46,9). Gemeint sind zwei davon (Luzzatto, Sarna). Andere nehmen an, die beiden jüngeren seien noch nicht geboren gewesen. Luzzatto erwähnt das, folgt ihm aber nicht.
 - *Warum überzeugt er Jaakow nicht?* Daʿat Mikra führt den Ramban an: Seit seinem Vergehen gegen den Vater (35,22) fehlt Reuwen dessen Vertrauen. Später wird Jehuda die Führung übernehmen (Alter).
 - *Was steckt noch in dem Angebot?* Einige Ausleger, die Daʿat Mikra erwähnt, denken an Jehudas zwei verstorbene Söhne (38,7–10). Daʿat Mikra selbst erwägt einen Vorgriff auf das spätere Gesetz, nach dem Kinder nicht für die Schuld der Väter sterben dürfen (Dtn 24,16).
+- *Will Reuwen etwas gutmachen?* Hamilton achtet auf das Verb „zurückbringen“. Schon Josef wollte Reuwen dem Vater „zurückbringen“ (לַהֲשִׁיבוֹ, 37,22), und es misslang. Nun verspricht er dasselbe für Binjamin (אֲשִׁיבֶנּוּ). Das Angebot findet Hamilton großherzig und töricht zugleich, wie das Angebot Lots, der seine Töchter preisgab (19,8).
 
 **38 Jaakow lässt Binjamin nicht ziehen.**
 Zum ersten Mal nennt er Josef ausdrücklich tot (Daʿat Mikra). „Er allein ist übrig“ (וְהוּא לְבַדּוֹ נִשְׁאָר) heißt: von den Kindern Rachels. Wieder spricht er davon, im Kummer in die Unterwelt hinabzufahren, wie nach Josefs Verschwinden (37,35).

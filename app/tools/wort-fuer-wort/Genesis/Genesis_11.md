@@ -9,6 +9,7 @@
 
 - **„Die ganze Erde war *eine Lippe*“:** Das Nomen steht als Aussage, ohne „mit“ oder „von“. Gemeint ist: Sie hatte eine Sprache (Joüon S. 529).
 - **„Eins“ in der Mehrzahl:** Die Form *achadim* gibt es im Tanach fünfmal. In 27,44 und 29,20 heißt sie „einige wenige“ (Tage). Hier passt „dieselben“: dieselben Worte (Joüon S. 492). Raschi zur Stelle hört darin unter anderem einen gemeinsamen Plan. Luzzatto lehnt das als Erklärung des Verses ab, weil Vers 7 klar vom Verstehen der Sprache handelt. Er unterscheidet: „Lippe“ meint Wörter und Formen, „Worte“ die Redewendungen. Für Cassuto sagen beide Ausdrücke dasselbe.
+- **Übersetzungen:** Hamilton übersetzt „das ganze *Land*“. *Erez* kann „Erde“ und „Land“ heißen, und manche denken nur an Mesopotamien. Mathews lehnt das ab: Das Kapitel davor handelt von allen bekannten Völkern. Bei „Erde“ bleiben auch Hirsch, Buber-Rosenzweig, Alter und Wenham.
 
 Schlagworte: Zahlwort · Kongruenz
 
@@ -22,7 +23,7 @@ Schlagworte: Zahlwort · Kongruenz
 **Für Fortgeschrittene**
 
 - **„Nach Osten“ oder „von Osten“?** (mi-kedem, מִקֶּדֶם): *Min* heißt gewöhnlich „von“. Bei Himmelsrichtungen gibt es aber oft nur die Lage oder Richtung an. **Davon hängt ab, ob die Menschen in den Osten ziehen oder von dort kommen.**
-- **Übersetzungen:** „*Von* Osten“ oder „von Morgen her“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ebenso HALOT. „*Nach* Osten“: Buber-Rosenzweig, ähnlich Goldschmidt („östlich“). Targum Onkelos versteht *kedem* zeitlich: „am Anfang“.
+- **Übersetzungen:** „*Von* Osten“: Septuaginta, Hirsch, Alter, Hamilton, NJPS, NRSV, ebenso HALOT. „*Nach* Osten“: Buber-Rosenzweig, NIV. „*Im* Osten“: Wenham, weil *mikedem* in 2,8 und 12,8 so gebraucht wird. Der Osten liegt dann von Kenaan aus gesehen. Targum Onkelos versteht *kedem* zeitlich: „am Anfang“.
 
 Schlagworte: Übersetzungsfrage · min
 
@@ -52,6 +53,7 @@ Schlagworte: Wortspiel · Kohortativ
 
 - **„Seine Spitze *im* Himmel“** (we-roscho wa-schamajim, וְרֹאשׁוֹ בַשָּׁמַיִם): Ein Satz ohne Verb, der den Turm beschreibt. *Be-* heißt hier „bis an etwas heran“: Er reicht an den Himmel (Waltke S. 651).
 - **„Uns einen Namen machen“** (naasse lanu schem, נַעֲשֶׂה־לָּנוּ שֵׁם): „Name“ bedeutet hier Ruhm. In 12,2 ist es Gott, der Awrams Namen groß macht.
+- **Übersetzungen:** Die NIV sagt „eine Stadt *mit* einem Turm“. Schon Speiser verstand „eine Stadt und einen Turm“ als *einen* Begriff: eine Stadt, die von einem Turm gekrönt wird. Zwei verbundene Wörter für eine Sache nennt man *Hendiadyoin*. Hendel hält das für möglich, aber nicht für nötig.
 - **Zwei Wörter, eine Form** (nafuz, נָפוּץ): Die Masora zählt die Form zweimal (Berlin, Ms. or. quart. 9). In Jeremia 22,28 kommt sie aber von einer anderen Wurzel (נפץ) und heißt „zerschlagen“. Nur der Zusammenhang trennt die beiden.
 
 ## Genesis 11,5
@@ -63,7 +65,7 @@ Schlagworte: Wortspiel · Kohortativ
 
 **Für Fortgeschrittene**
 
-- **„Die sie gebaut hatten“** (banu, בָּנוּ): Das Perfekt klingt nach einem fertigen Bau. Nach Vers 8 hören sie aber mitten in der Arbeit auf. Gemeint ist also, was bis dahin stand. Philippson, Hirsch und Buber-Rosenzweig übersetzen deshalb „bauten“.
+- **„Die sie gebaut hatten“** (banu, בָּנוּ): Das Perfekt klingt nach einem fertigen Bau. Nach Vers 8 hören sie aber mitten in der Arbeit auf. Gemeint ist also, was bis dahin stand. Hirsch und Buber-Rosenzweig übersetzen deshalb „bauten“, ähnlich die NIV. Alter, Wenham und Hamilton bleiben bei „gebaut hatten“.
 - **Oben und unten:** Der Turm soll an den Himmel reichen. Um ihn zu sehen, muss Gott dennoch „hinabsteigen“.
 
 ## Genesis 11,6
@@ -77,8 +79,8 @@ Schlagworte: Wortspiel · Kohortativ
 
 - **„Dies ist ihr Anfangen zu tun“** (hachillam la'assot, הַחִלָּם לַעֲשׂוֹת): Infinitiv mit der Endung „ihr“, wo wir sagen: „Damit haben sie begonnen“ (Waltke S. 601).
 - **„Es wird ihnen nicht verwehrt sein“** (lo jibbazer, לֹא־יִבָּצֵר): Das Verb bedeutet „unzugänglich, unausführbar sein“. Diese Form steht nur hier und in Ijob 42,2, wie schon die Masora anmerkt (Vatikan, hebr. Hs. 14). Dort sagt Ijob zu Gott: „Kein Vorhaben ist dir verwehrt.“ Was Ijob von Gott sagt, droht hier bei den Menschen einzutreten.
-- **Übersetzungen:** Eine Feststellung: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („zu steil“). Eine Frage, „*soll* ihnen nun nichts fehlschlagen?“: Mendelssohn, ebenso Raschi zur Stelle. **Davon hängt ab, ob Gott vor einer Gefahr warnt oder fragt, ob er sie gewähren lassen soll.**
-- **„Was sie ersinnen“** (jasmu, יָזְמוּ): Von זמם. Zu erwarten wäre eine Verdoppelung, *jasommu*. Hier ist die Form verkürzt (vgl. Joüon S. 211).
+- **Übersetzungen:** Eine Feststellung: Hirsch, Buber-Rosenzweig („zu steil“), Alter, Hamilton. Eine Frage: Raschi zur Stelle. Eine Sorge: Wenham, „*damit* ihnen nun *nicht* alles möglich wird, kommt, steigen wir hinab“. Er zieht die Verse 6 und 7 zu einem Satz zusammen, wie in 3,22: „nun aber, dass er nicht …“. **Davon hängt ab, ob Gott etwas feststellt, ob er fragt oder ob er etwas verhüten will.**
+- **„Was sie ersinnen“** (jasmu, יָזְמוּ): Von זמם. Zu erwarten wäre eine Verdoppelung, *jasommu*. Hier ist die Form verkürzt (vgl. Joüon S. 211). Hamilton hört Anmaßung, Hirsch Maßlosigkeit. Bei Alter und Wenham schmieden die Menschen ein Komplott.
 
 Schlagworte: Infinitiv · Seltene Wörter
 
@@ -93,7 +95,7 @@ Schlagworte: Infinitiv · Seltene Wörter
 
 - **„*Damit* sie nicht verstehen“** (ascher lo, אֲשֶׁר לֹא): *Ascher*, sonst „der, die, das“, leitet hier eine Absicht ein (Gesenius § 165b, § 107q, Joüon S. 596).
 - **„Wir wollen verwirren“** (nawela, נָבְלָה): Von בלל, „vermischen“. Auch hier fehlt die Verdoppelung (Joüon S. 211). So bleiben die Konsonanten n-b-l. In „Ziegel“ stehen sie als l-b-n. Man kann darin ein Spiel hören: Das Werk wird umgedreht.
-- **Übersetzungen:** „Verwirren“ oder „vermengen“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Ihre Sprache wird *welk* werden“: Hirsch. Er leitet die Form von נבל, „welken“, ab. Dann ist die Sprache das Subjekt. „Teilen“: Peschitta, mit der Wurzel des Namens Peleg (10,25).
+- **Übersetzungen:** „Verwirren“: Targum Onkelos, Hamilton, NIV, HALOT. „Vermischen, vermengen“: Aquila, Buber-Rosenzweig, Wenham. Das liegt näher an der Grundbedeutung. „Ihre Sprache wird *welk* werden“: Hirsch. Er leitet die Form von נבל, „welken“, ab. Dann ist die Sprache das Subjekt. „Teilen“: Peschitta, mit der Wurzel des Namens Peleg (10,25).
 - **„*Uns*“:** Mehrzahl in Gottes Rede, wie in 1,26.
 
 Schlagworte: Wortspiel · Absichtssatz
@@ -107,7 +109,16 @@ Schlagworte: Wortspiel · Absichtssatz
 
 **Für Fortgeschrittene**
 
-- **Nur „die Stadt“:** Der Turm wird im masoretischen Text nicht mehr genannt. Der samaritanische Text und die Septuaginta ergänzen „und den Turm“.
+- **Nur „die Stadt“:** Der Turm wird im masoretischen Text nicht mehr genannt (siehe unten). Hamilton schließt daraus: Anstoß erregte vor allem der Bau der *Stadt*, in der alle beisammenbleiben wollten.
+
+**Für Profis**
+
+- **Hörten sie auch mit dem Turm auf?**
+  - *Lesarten:* Der hebräische Text hat nur: „Sie hörten auf, die Stadt zu bauen.“ Der Samaritaner und die Septuaginta fügen hinzu: „und den Turm“ (ואת המגדל).
+  - *Wie kam es dazu?* In den Versen 4 und 5 stehen Stadt und Turm nebeneinander. Ein Schreiber ergänzte das zweite Wort auch hier.
+  - *Urteil:* Hendel und Wenham halten den Zusatz für eine Angleichung an die früheren Verse. Wenham erklärt auch, warum der Turm fehlen darf: Die Erzählung läuft jetzt auf den Namen der *Stadt* zu.
+
+Schlagworte: Textvarianten
 
 ## Genesis 11,9
 
@@ -120,6 +131,7 @@ Schlagworte: Wortspiel · Absichtssatz
 
 - **„*Man* nannte“** (kara, קָרָא): Der Form nach „er nannte“. Ohne genanntes Subjekt heißt das „man“ (Joüon S. 544, Waltke S. 71). Nur Hirsch bleibt bei „nannte *er* sie“.
 - **„Ihr Name“** (schemah, שְׁמָהּ): Weiblich, weil „Stadt“ weiblich ist.
+- **Übersetzungen:** Manche machen das Wortspiel hörbar. Buber-Rosenzweig setzen die Deutung neben den Namen: „Babel, Gemenge“. Alter nutzt ein englisches Wort für „plappern“: *Babel* und *babble*.
 - **Der Rahmen:** Fünfmal steht in den Versen 1 bis 9 „die ganze Erde“, zuerst als Einheit, zuletzt als Raum der Zerstreuung. „Dort“ (scham, שָׁם) steht ebenfalls fünfmal. Es klingt an „Name“ (schem) an.
 
 Schlagworte: Namen · Wortspiel · Unpersönlich
@@ -146,7 +158,16 @@ Schlagworte: Zahlen · Toledot
 
 **Für Fortgeschrittene**
 
-- **Was fehlt:** In Kapitel 5 folgte auf fast jeden Namen die Gesamtzahl der Jahre und „er starb“. Hier fehlt beides. Der samaritanische Text ergänzt es bei jedem Glied von Schem bis Nachor. Die Septuaginta ergänzt nur „und er starb“.
+- **Was fehlt:** In Kapitel 5 folgte auf fast jeden Namen die Gesamtzahl der Jahre und „er starb“. Hier fehlt beides (siehe unten).
+
+**Für Profis**
+
+- **Warum stirbt hier niemand?**
+  - *Lesarten:* Der hebräische Text endet mit „Söhne und Töchter“. Der Samaritaner fügt bei jedem von Schem bis Nachor die Summe hinzu, hier: „Und alle Tage Schems waren sechshundert Jahre, und er starb“ (ויהיו כל ימי שם שש מאות שנה וימת). Die Septuaginta ergänzt nur „und er starb“.
+  - *Wie kam es dazu?* In Kapitel 5 steht dieser Satz fast bei jedem Namen. Wer beide Listen kannte, konnte ihn hier leicht nachtragen und die Summe ausrechnen.
+  - *Urteil:* Hendel hält den Zusatz für eine Angleichung an Kapitel 5. Mathews findet im kürzeren Text einen Sinn: Ohne die Todesmeldungen eilt die Liste schneller auf Awram zu.
+
+Schlagworte: Textvarianten
 
 ## Genesis 11,12
 
@@ -157,7 +178,20 @@ Schlagworte: Zahlen · Toledot
 **Für Fortgeschrittene**
 
 - **Name voran:** Nur in den Versen 12 und 14 steht der Name vor dem Verb. Dann kann keine Erzählform stehen, sondern das Perfekt. Der Sinn bleibt gleich.
-- **Andere Zahlen:** Der samaritanische Text gibt Arpachschad 135 statt 35 Jahre. Auch bei den Nachfolgern bis Serug zählt er hundert Jahre mehr. Dieselben höheren Zahlen hat die Septuaginta. Sie schiebt nach Arpachschad noch Kenan ein, der 130 Jahre alt wird, bevor er Schelach zeugt.
+- **Andere Zahlen:** Im samaritanischen Text und in der Septuaginta ist Arpachschad 135 statt 35 Jahre alt, als sein Sohn geboren wird (siehe unten).
+
+**Für Profis**
+
+- **Hundert Jahre mehr**
+  - *Lesarten:* Von Arpachschad bis Serug sind die Väter bei der Geburt des Sohnes im Samaritaner und in der Septuaginta je hundert Jahre älter als im hebräischen Text, Nachor fünfzig Jahre. Der Samaritaner zieht dafür bei den restlichen Jahren ebenso viel ab. So bleibt die Lebenszeit meist gleich. Die Septuaginta lässt diese Jahre meist stehen.
+  - *Wie kam es dazu?* Nach dem hebräischen Text leben bei Awrams Geburt noch alle seine Vorväter seit Noach. Das störte. Mit den höheren Zahlen lebt nach dem Samaritaner nur noch Terach, nach der Septuaginta leben noch Terach, Nachor und Serug.
+  - *Urteil:* Wenham, Mathews und Hendel geben dem hebräischen Text den Vorzug. Gerade weil seine Zahlen Schwierigkeiten machen, hat sie niemand erfunden, um etwas zu glätten. Nur bei Ewer urteilt Hendel anders (siehe zu 11,17).
+- **Ein zweiter Kenan**
+  - *Lesarten:* In der Septuaginta zeugt Arpachschad nicht Schelach, sondern *Kenan* (קינן). Kenan wird mit 130 Jahren Vater Schelachs und lebt danach noch 330 Jahre. Auch in 10,22 und 10,24 nennt sie ihn. Im hebräischen Text und beim Samaritaner fehlt er.
+  - *Wie kam es dazu?* In Kapitel 5 sind es zehn Generationen, hier von Schem bis Terach nur neun. Mit Kenan werden es zehn. Seinen Namen trägt schon ein Urenkel Adams (5,9). Seine Zahlen sind genau die, welche die Septuaginta auch für Schelach hat.
+  - *Urteil:* Wenham, Mathews und Hendel halten ihn für eine spätere Ergänzung. Mathews und Hendel zählen anders: Der Zehnte ist Awram.
+
+Schlagworte: Textvarianten
 
 ## Genesis 11,13
 
@@ -187,7 +221,16 @@ Schlagworte: Zahlen · Toledot
 
 **Für Fortgeschrittene**
 
-- **430 Jahre:** Der samaritanische Text hat 270. Bei den Jahren nach der Geburt des Sohnes sind seine Zahlen von Arpachschad bis Nachor kleiner als die masoretischen.
+- **430 Jahre:** Der samaritanische Text hat 270, die Septuaginta 370 (siehe unten). Bei den Jahren nach der Geburt des Sohnes sind die Zahlen des Samaritaners von Arpachschad bis Nachor kleiner als die masoretischen.
+
+**Für Profis**
+
+- **430, 370 oder 270 Jahre?**
+  - *Lesarten:* Der hebräische Text hat 430, die Septuaginta 370, der Samaritaner 270.
+  - *Wie kam es dazu?* In dieser Liste stimmen hebräischer Text und Septuaginta hier oft überein, und der Samaritaner liegt hundert darunter. Zu 270 passt also 370. In Vers 16 steht „vier und dreißig Jahre“ (ארבע ושלשים שנה), in Vers 17 „dreißig Jahre und vier hundert“ (שלשים שנה וארבע מאות). Die Vier und die Dreißig blieben dem Schreiber wohl im Ohr.
+  - *Urteil:* Hendel liest deshalb 370. Wenham hält das für möglich.
+
+Schlagworte: Textvarianten
 
 ## Genesis 11,18
 
@@ -270,8 +313,18 @@ Schlagworte: Toledot
 **Für Fortgeschrittene**
 
 - **„Vor dem Angesicht seines Vaters“** (al penej, עַל־פְּנֵי): Der Ausdruck kann „in Gegenwart von“ bedeuten oder „zu Lebzeiten von“. So verstehen ihn hier die Peschitta, Raschi zur Stelle und HALOT. Der Sohn stirbt vor dem Vater.
-- **„Ur“ oder „Land“?** Die Septuaginta sagt: „im *Land* der Chaldäer“. Vielleicht las sie „Land“ (ארץ) statt „Ur“ (אור). HALOT setzt Ur mit der bekannten Stadt im Süden Babyloniens gleich. Andere suchen es im Norden.
+- **„Ur“ oder „Land“?** Die Septuaginta sagt: „im *Land* der Chaldäer“ (siehe unten). HALOT setzt Ur mit der bekannten Stadt im Süden Babyloniens gleich. Andere suchen es im Norden.
 - **„Kasdim“ und „Chaldäer“:** Es ist derselbe Name. Akkadisch heißt das Volk *Kaldu*. Hendel erklärt den Wechsel von s und l aus einem alten Laut, der zwischen beiden lag.
+- **Übersetzungen:** „*Zu Lebzeiten* seines Vaters“: Alter, Hamilton, NJPS, NIV. „Vor dem *Angesicht*“: Hirsch, ähnlich Buber-Rosenzweig. Wenham sagt knapp „*vor* seinem Vater“. Er erwägt einen rechtlichen Sinn: Lot rückt an die Stelle des Toten.
+
+**Für Profis**
+
+- **Eine Stadt oder ein Land?**
+  - *Lesarten:* „In *Ur* der Kasdim“ (באור) haben der hebräische Text und der Samaritaner. Die Septuaginta hat hier und in Vers 31 „im *Land* der Chaldäer“. Die späteren griechischen Übersetzer kehrten zu „Ur“ zurück (bei Field).
+  - *Wie kam es dazu?* „Land“ (ארץ) und „Ur“ (אור) beginnen gleich, und „Land seiner Verwandtschaft“ steht unmittelbar davor. Mathews rechnet mit einem Versehen oder damit, dass der Übersetzer die Stadt nicht kannte. J. W. Wevers (bei Mathews) meint, der Übersetzer habe „Ur“ für den Namen einer Gegend gehalten.
+  - *Urteil:* Umstritten. Hamilton nimmt die Septuaginta ernst: *Ur* könne auch „Gebiet“ heißen, und sie bewahre eine Überlieferung, die nicht an die Stadt im Süden denkt. Mathews bleibt bei der Stadt Ur.
+
+Schlagworte: Textvarianten
 
 ## Genesis 11,29
 
@@ -297,8 +350,16 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Walad“ statt „jeled“:** Wörter, die mit Waw beginnen, sind im Hebräischen sehr selten, meist steht dort Jod (Gesenius § 24g). In 2 Samuel 6,23 schreibt ein Teil der Überlieferung ebenfalls *walad*, gelesen wird *jeled*. Die Masora stellt beide Stellen nebeneinander (Berlin, Ms. or. quart. 9): Auch dort geht es um eine Frau ohne Kind, um Michal. Auch der samaritanische Text schreibt hier *jeled*.
+- **„Walad“ statt „jeled“:** Wörter, die mit Waw beginnen, sind im Hebräischen sehr selten, meist steht dort Jod (Gesenius § 24g). In 2 Samuel 6,23 schreibt ein Teil der Überlieferung ebenfalls *walad*, gelesen wird *jeled*. Die Masora stellt beide Stellen nebeneinander (Berlin, Ms. or. quart. 9): Auch dort geht es um eine Frau ohne Kind, um Michal.
 - **Zweimal gesagt:** Nach lauter „er zeugte“ hält der Text an und sagt dasselbe in zwei Sätzen. Damit ist die Frage gestellt, um die es ab Kapitel 12 geht.
+- **Übersetzungen:** Buber-Rosenzweig sagen „eine Wurzelverstockte“. Sie hören in *akara* wohl das Wort *eker* (עֵקֶר), „Wurzel“. Die anderen übersetzen „unfruchtbar“.
+
+**Für Profis**
+
+- **Walad oder jeled?**
+  - *Lesarten:* Der hebräische Text hat *walad* (ולד), der Samaritaner *jeled* (ילד). Beides heißt „Kind“.
+  - *Wie kam es dazu?* Waw (ו) und Jod (י) unterscheiden sich nur durch die Länge des Strichs. Daneben gibt es die Form mit W wirklich: Auf Ugaritisch heißt das Kind *wld*.
+  - *Urteil:* Hendel hält *walad* für einen Schreibfehler. Das Seltsame daran: Aus dem Fehler wurde im späteren Hebräisch ein eigenes Wort für das ungeborene Kind. Wenham merkt nur an, dass der Samaritaner das gewöhnlichere Wort hat.
 
 Schlagworte: Seltene Wörter · Textvarianten
 
@@ -311,9 +372,20 @@ Schlagworte: Seltene Wörter · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Und sie gingen *mit ihnen* hinaus“** (wajez'u ittam, וַיֵּצְאוּ אִתָּם): Wer ging mit wem? Terach und die Seinen sind ja schon genannt. Der samaritanische Text und die Septuaginta haben „er führte *sie* hinaus“. Dann ist Terach das Subjekt. Raschi zur Stelle teilt auf: Terach und Awram gingen mit Lot und Saraj. **Davon hängt ab, ob Terach die Familie führt oder ob alle gemeinsam aufbrechen.**
-- **Übersetzungen:** „Mit ihnen“: Targum Onkelos, Zunz-Bibel, Hirsch. „Mitsammen“: Philippson, Buber-Rosenzweig. *Terach* „zog mit ihnen“: Goldschmidt. „*Andere* mit ihnen“: Mendelssohn.
+- **„Und sie gingen *mit ihnen* hinaus“** (wajez'u ittam, וַיֵּצְאוּ אִתָּם): Wer ging mit wem? Terach und die Seinen sind ja schon genannt. Andere Textzeugen haben „er führte *sie* hinaus“ (siehe unten). Raschi zur Stelle teilt auf: Terach und Awram gingen mit Lot und Saraj. **Davon hängt ab, ob Terach die Familie führt oder ob alle gemeinsam aufbrechen.**
+- **Übersetzungen:** „*Sie* zogen *mit ihnen*“: Targum Onkelos, Hirsch, Wenham. „Sie zogen *miteinander*“: Buber-Rosenzweig („mitsammen“), NJPS, NIV. „*Er* zog mit ihnen“, nämlich Terach: Alter, Hamilton.
 - **„*Bis* Charan“** (ad, עַד): Der Ort, den sie erreichen (Waltke S. 215). Das Ziel war Kenaan. In 12,5 kehrt der Satz wieder, und dort heißt es: „Sie kamen ins Land Kenaan.“
+
+**Für Profis**
+
+- **„Sie gingen mit ihnen“ oder „er führte sie“?**
+  - *Lesarten:* „Und sie gingen mit ihnen hinaus“ (ויצאו אתם) hat der hebräische Text. „Und er führte sie hinaus“ (ויוצא אתם) haben der Samaritaner und die Septuaginta, nach Wenham auch die Vulgata.
+  - *Wie kam es dazu?* Es sind dieselben Buchstaben. Nur ein Waw steht einmal am Ende des Verbs und einmal in der Mitte. *Ittam*, „mit ihnen“, und *otam*, „sie“, sehen ohne Vokale gleich aus.
+  - *Urteil:* Hendel liest „er führte sie hinaus“, weil der andere Satz keinen Sinn ergebe. Wenham möchte den hebräischen Text eher behalten: Die schwierigere Lesart ist wohl die ältere. Auch Cassuto lehnt die Änderung ab.
+- **Zogen Nachor und Milka mit?**
+  - *Lesarten:* Der Samaritaner zählt sie mit auf: „und Saraj und Milka, seine Schwiegertöchter, die Frauen Awrams und Nachors, seiner Söhne“. Im hebräischen Text fehlen beide.
+  - *Wie kam es dazu?* Später wohnt Nachors Familie in der Gegend von Charan (24,10). Wer das wusste, vermisste die beiden hier.
+  - *Urteil:* Wenham und Mathews erklären das Schweigen des hebräischen Textes: Die beiden zogen wohl ebenfalls nach Norden, aber für die folgende Geschichte in Kenaan braucht man sie nicht.
 
 Schlagworte: Textvarianten · Richtung
 
@@ -325,6 +397,13 @@ Schlagworte: Textvarianten · Richtung
 
 **Für Fortgeschrittene**
 
-- **205 oder 145 Jahre?** Nach Vers 26 war Terach siebzig, als er Awram, Nachor und Haran zeugte. Awram zog mit 75 Jahren aus Charan fort (12,4). War Awram der erste, so war Terach damals 145. Im masoretischen Text lebte er dann noch sechzig Jahre. Der samaritanische Text nennt 145 Jahre: Terach stirbt, als Awram aufbricht.
+- **205 oder 145 Jahre?** Nach Vers 26 war Terach siebzig, als er Awram, Nachor und Haran zeugte. Awram zog mit 75 Jahren aus Charan fort (12,4). War Awram der erste, so war Terach damals 145. Im masoretischen Text lebte er dann noch sechzig Jahre. Andere Zeugen lassen Terach früher sterben (siehe unten).
+
+**Für Profis**
+
+- **Wann starb Terach?**
+  - *Lesarten:* 205 Jahre haben der hebräische Text und die Septuaginta, 145 der Samaritaner. Die Zahl 145 kannte auch der jüdische Philosoph Philo von Alexandria (bei Hamilton und Mathews).
+  - *Wie kam es dazu?* Terach war siebzig, als er Vater wurde (11,26), und Awram zog mit 75 aus Charan fort (12,4). Siebzig und 75 sind 145. So bricht Awram erst auf, als der Vater tot ist, und lässt ihn nicht allein zurück.
+  - *Urteil:* Wenham sieht darin eine Berichtigung des Samaritaners, Cassuto eine Glättung. Hamilton und Mathews zeigen, dass auch 205 aufgehen kann: Vers 26 sagt nicht, dass Awram der Älteste war. Wurde er erst geboren, als Terach 130 war, starb der Vater vor seinem Auszug.
 
 Schlagworte: Zahlen · Textvarianten

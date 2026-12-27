@@ -1,15 +1,18 @@
 # Genesis 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jizchak will Esaw segnen, doch durch Riwkas List erhält Jaakow den Segen. Die Erzählung läuft bis 28,5 in sieben Szenen ab, in denen immer nur zwei Personen auftreten. Die beiden Brüder begegnen sich dabei nie, ebenso wenig Riwka und Esaw (Alter, Sarna). Das Kapitel zeigt den Schmerz des Betrogenen und lässt die Frage nach dem Recht des Betrugs zunächst offen. Bis 28,4 steht „Segen“ (בְּרָכָה) siebenmal, das Verb „segnen“ (בֵּרֵךְ) bis 28,6 einundzwanzigmal (Sarna, Daʿat Mikra).
 
 - *Wie viele Segen gibt es?* Daʿat Mikra zählt drei. Der erste gilt Jaakow, den Jizchak für Esaw hält, und umfasst zehn Zusagen: Wohlstand und Herrschaft. Der zweite gilt Esaw, wird aber nicht „Segen“ genannt. Der dritte ist der Segen Awrahams mit Nachkommen und Land. Ihn erhält Jaakow erst in 28,3–4, und dort weiß Jizchak, wen er segnet.
 - *Gehören Erstgeburt und Segen zusammen?* Sarna hält sie für zwei verschiedene Dinge: Esaw rechnet auch nach dem Verkauf noch mit dem Segen. I. Arama (Akedat Jizchak), den Daʿat Mikra anführt, sieht beide eng verbunden.
 - *Was sagen die Verwandtschaftswörter?* „Sohn“ (בֵּן) und „Vater“ (אָב) stehen im Kapitel jeweils über zwanzigmal, und doch reden die vier kaum offen miteinander. Grumet hört darin die Sehnsucht nach einer Familie, die zusammenhält. Riwka verschweigt das Gotteswort, Jizchak seine Absicht. So kann der Bund noch nicht von einer ganzen Familie getragen werden.
+- *Wann spricht Riwka endlich mit Jizchak?* Erst im letzten Vers. Bis dahin handelt sie über Jaakow. Mathews vergleicht das Buch Rut: Auch Naomi und Boas reden nie miteinander, Rut geht zwischen ihnen hin und her. Dort vermittelt eine Treue, hier wird getäuscht.
 
 **1 Der alte, erblindete Jizchak ruft Esaw zu sich.**
 Jizchak ist mindestens hundert Jahre alt (Sarna, Daʿat Mikra). Ohne seine Blindheit wäre die Täuschung unmöglich. Sarna hält auch einen übertragenen Sinn für möglich: Jizchak sieht nicht, wie wenig Esaw zum Erben taugt. Der Erzähler nennt Esaw den „älteren“ (הַגָּדֹל) Sohn und vermeidet „Erstgeborener“ (בְּכוֹר), denn dieses Recht ist verkauft (Sarna, Daʿat Mikra). Die Weisen rechnen genauer: Jizchak war 123, Jaakow 63 Jahre alt (Daʿat Mikra). Ein Midrasch führt die Blindheit auf die Bindung zurück (bei Grumet). Grumet nimmt das auf: Im Alter bricht die alte Wunde wieder auf, und der verletzliche Jizchak sucht Halt bei dem Sohn, der Stärke verkörpert.
+- *Warum ruft er nur einen Sohn?* Wer in der Bibel den Tod nahen fühlt, versammelt sonst alle Söhne, wie Jaakow (Kap. 49) und Josef seine Brüder (50,24–25). Wenham findet Jizchaks Vorgehen deshalb regelwidrig. Es sind Zwillinge, und einer erfährt nichts. Auch Esaw macht dabei mit; am Ende steht er selbst ohne Segen da.
+- *Wie handelte Awraham in dieser Lage?* Auch er war „alt“ (זָקֵן, 24,1) und wollte Wichtiges ordnen. Seine Sorge war, dass der Sohn keine Kanaaniterin heiratet. Jizchak will gerade den Sohn segnen, der zwei solche Frauen genommen hat. Wenham hört den Vergleich im Wortlaut mit.
 
 **2 Er weiß nicht, wann er sterben wird.**
 Der Satz klingt nach nahem Tod, doch Jizchak lebt noch viele Jahre (35,28; Sarna). Seine Unsicherheit begründet, warum er den Segen jetzt geben will (Daʿat Mikra). Ein Midrasch, den Daʿat Mikra anführt, hält diese Unkenntnis für ein Geschenk: Wüssten die Menschen ihren Todestag, würde niemand mehr bauen oder pflanzen. Auch Esaw hatte vom eigenen Tod gesprochen (25,32). Grumet stellt beide nebeneinander: Esaw war die Zukunft deshalb gleichgültig, Jizchak will sie gerade darum ordnen. Seine Worte gleichen denen Esaws, sein Denken dem Jaakows.
@@ -27,6 +30,7 @@ Der Ausdruck (תְּבָרֶכְךָ נַפְשִׁי) meint einen Segen mit gan
   - S. R. Hirsch, den Daʿat Mikra anführt: Die Söhne sollen Awrahams Auftrag gemeinsam tragen, Esaw mit seiner Tatkraft, Jaakow mit dem Geist. Für Jaakow ist ein eigener Segen vorgesehen. Riwka weiß aus Lawans Haus, dass Besitz ohne diesen Geist zum Fluch wird, und will den Segen nicht teilen.
   - I. Arama, ebenfalls dort: Jizchak kennt Esaws Schwächen. Die mühevolle Bitte soll ihm Gelegenheit geben, den Vater zu ehren und sich so des Segens würdig zu machen.
   - Grumet erwägt zwei Möglichkeiten. Entweder dachte Jizchak nie daran, Esaw den Segen Awrahams zu geben; dann war Riwkas List unnötig und brachte nur Streit. Oder er schwankte, weil ihn Esaws Ehen bekümmerten (26,34–35), und das Wild sollte ihn in seiner Wahl bestärken.
+- *Kennt auch Ugarit Mahl und Segen zusammen?* Hamilton verweist auf ein Gedicht von dort: Der Gott El nimmt einen Becher in die eine Hand, einen Krug in die andere, und dann segnet er seinen Diener.
 
 **5 Riwka hört das Gespräch mit an.**
 Sie wacht über die Belange ihres Lieblingssohnes (Sarna). Als Esaw aufbricht, entschließt sie sich zu handeln.
@@ -34,11 +38,13 @@ Sie wacht über die Belange ihres Lieblingssohnes (Sarna). Als Esaw aufbricht, e
 
 **6–7 Sie berichtet Jaakow, was sie gehört hat.**
 Sie lässt die Waffen weg und fügt etwas hinzu, das Jizchak nicht gesagt hat: Der Segen geschehe „vor dem Ewigen“ (לִפְנֵי יְהוָה). Jaakow soll begreifen, wie viel daran hängt (Sarna, Alter). Radak, den Daʿat Mikra anführt, deutet den Zusatz ähnlich.
+- *Was ändert sie noch?* Jizchak sprach von seiner „Seele“ (נַפְשִׁי), die segnen will. Riwka macht daraus ein bloßes „ich“ (וַאֲבָרֶכְכָה). Wenham vermutet Absicht: Jaakow soll nicht merken, wie sehr der Vater gerade Esaw segnen möchte.
 
 **8 Jaakow soll auf sie hören.**
 Sie spricht fast im Befehlston, weil sie mit seinem Zögern rechnet und er den Eltern Gehorsam schuldet (Daʿat Mikra).
 - *Was treibt sie an?* Nach Luzzatto sieht sie ein Unrecht an Jaakow und will es verhindern. Zugleich will sie erfüllen, was Gott ihr angekündigt hat: Der Ältere wird dem Jüngeren dienen (25,23).
 - *Glaubt sie, ein erschlichener Segen wirke?* Wahrscheinlich, meint Grumet. Dass die Worte auch dann gelten, wenn sie den Falschen treffen, ist in Awrahams Familie allerdings ohne Vorbild. Vielleicht habe sie diese Vorstellung aus Aram mitgebracht. Anders als Sara, die ihre Forderung offen vor Awraham brachte (21,10), geht sie hinter dem Rücken ihres Mannes vor.
+- *Was ist an „ich befehle dir“ ungewöhnlich?* Die weibliche Form (מְצַוָּה) steht in der ganzen Bibel nur hier. Dass eine Frau „befiehlt“, liest man selten, etwa bei Ester (Est 4,5). Riwka setzt nach Wenham ihre ganze Autorität als Mutter ein.
 
 **9–10 Zwei Ziegenböckchen sollen das Wild ersetzen.**
 Zwei braucht sie wegen der Felle (Daʿat Mikra). Die Szene hat ein Nachspiel: Mit dem Blut eines Ziegenbocks werden später Jaakows Söhne ihren Vater täuschen (37,31; Alter, Daʿat Mikra). Auch Jehuda will Tamar mit einem Böckchen bezahlen und wird von ihr überlistet (38,17; Alter).
@@ -47,9 +53,11 @@ Zwei braucht sie wegen der Felle (Daʿat Mikra). Die Szene hat ein Nachspiel: Mi
 Er fürchtet die Entdeckung und den Fluch. Bedenken gegen die Tat selbst äußert er nicht (Alter, ähnlich Sarna). Die hebräischen Wörter für „behaart“ (שָׂעִר) und „glatt“ (חָלָק) sind auch Namen von Bergen an der Grenze zu Edom (הָהָר הֶחָלָק הָעוֹלֶה שֵׂעִיר, Jos 11,17; Sarna, Daʿat Mikra). Sarna hört darin Jaakows Scheu, auf ein Gebiet zu treten, das dem Bruder zusteht. „Glatt“ kann in der Bibel außerdem eine falsche Rede heißen (Daʿat Mikra).
 - *Ist die Angst nur ein Vorwand?* Grumet hält das für möglich: Aus Achtung vor der Mutter nennt Jaakow vielleicht nur das praktische Bedenken und verschweigt das sittliche.
 - *„Wie einer, der irreführt“ (כִּמְתַעְתֵּעַ):* Das seltene Verb steht sonst nur noch in 2 Chr 36,16. Ibn Esra und Radak leiten es von „umherirren“ (תָּעָה) ab. Neuere Wörterbücher nehmen eine eigene Wurzel mit der Bedeutung „spotten“ an, die in der Chronikstelle gut passt; dann fürchtet Jaakow, als Spötter dazustehen. Grumet folgt der ersten Ableitung und denkt an das Umherirren, das von Awraham, Hagar und Josef erzählt wird (20,13; 21,14; 37,15), von Jizchak aber nie. Ihn in die Irre zu führen hieße demnach, ihm das zu nehmen, was ihn ausmacht.
+- *Mit welchem Fluch rechnet er?* Wenham denkt an Dtn 27,18: „Verflucht, wer einen Blinden irreführt auf dem Weg.“ Jaakows Sorge ist also nicht übertrieben.
 
 **13 Riwka nimmt den möglichen Fluch auf sich.**
 Ihre Zuversicht stützt sich auf das Gotteswort aus der Schwangerschaft (Sarna; ebenso Raschbam bei Daʿat Mikra). Das Targum lässt sie ausdrücklich sagen, eine Prophezeiung schließe den Fluch aus.
+- *Kann man einen Fluch auf sich nehmen?* Hamilton bemerkt, dass Riwka als Erste in der Bibel anbietet, für einen anderen einen Fluch zu tragen. Wenham zweifelt, ob das möglich war. Auch der Segen lässt sich später nicht auf Esaw übertragen. Ihr Satz zeige vor allem, wie fest sie entschlossen ist.
 
 **14 Jaakow holt die Tiere, und sie kocht.**
 Drei kurze Verben (וַיֵּלֶךְ וַיִּקַּח וַיָּבֵא) folgen dicht aufeinander.
@@ -73,6 +81,7 @@ Der Text sagt „ihr Sohn Jaakow“ (יַעֲקֹב בְּנָהּ) und erinnert
 **19 „Ich bin Esaw, dein Erstgeborener.“**
 Das entscheidende Wort (בְּכֹרֶךָ) setzt Jaakow ans Ende (Alter). Dass Jizchak sich erst aufsetzen soll, zeigt, dass er im Bett liegt (Alter). Luzzatto hält auch für möglich, dass er vom Stuhl an den Tisch kommen soll.
 - *Ist jedes Wort gelogen?* Daʿat Mikra unterscheidet: Mit dem Namen Esaw täuscht Jaakow den Vater. „Erstgeborener“ (בְּכֹרֶךָ) darf er sich nach dem Kauf nennen.
+- *Welche Buchstaben spielen hier zusammen?* „Erstgeborener“ (בְּכֹר) und „segnen“ (בֵּרֵךְ) bestehen aus denselben drei Buchstaben. Der Segen, den Jaakow so gewinnt, holt ihn ein: Später bekommt er eine „Erstgeborene“ (בְּכִירָה, 29,26), die er nicht wollte (Wenham).
 
 **20 Auf die Frage nach der schnellen Jagd beruft er sich auf Gott.**
 Sarna hebt hervor, dass Jaakow sich sogar beim Lügen auf Gott beruft. Er erwägt aber, dass der Satz ungewollt zutrifft, weil das Geschehen Gottes Plan folgt. Die fromme Wendung beruhigt Jizchak nicht, sie weckt neue Zweifel (Daʿat Mikra).
@@ -89,6 +98,7 @@ Jizchak traut dem Tasten mehr als dem Hören (Reggio bei Daʿat Mikra).
 **24 Jizchak fragt noch einmal, ob er wirklich Esaw ist.**
 Jaakow antwortet mit einem einzigen Wort: „Ich.“ (אָנִי)
 - *Ist es eine echte Frage?* Ja, sagen Alter und Sarna, Jizchak ist weiter unsicher. Luzzatto hört eher eine Feststellung: „Du bist also mein Sohn Esaw.“ (אַתָּה זֶה בְּנִי עֵשָׂו) Daʿat Mikra lässt beides zu und meint, dass die Antwort den Zweifel beendet.
+- *Warum antwortet er so knapp?* Anfangs redet Jaakow viel, fast zu viel. Dann sagt Jizchak: „Die Stimme ist Jaakows Stimme.“ Von da an, beobachtet Wenham, spricht Jaakow in der ganzen Szene nur noch dieses eine Wort. Er hat gemerkt, dass ihn die Stimme verraten kann.
 
 **25 Jizchak isst und trinkt.**
 Für Sarna ist auch das eine Prüfung, denn er kennt den Geschmack von Esaws Gerichten. Daʿat Mikra sieht den Zweifel schon überwunden. Den Wein, den Jizchak nicht verlangt hatte, bringt Jaakow, um ihn froh zu stimmen (Daʿat Mikra nach Radak). Es ist das erste Mal, dass die Tora einen Erzvater ausdrücklich Wein trinken lässt (Daʿat Mikra).
@@ -106,11 +116,13 @@ Im Sommer fällt kein Regen, daher ist der Tau für die Pflanzen lebenswichtig (
 - *Passt der Segen zu einem Jäger?* Grumet hört einen Rat an Esaw: Er soll sesshaft werden wie Jizchak, der selbst gesät hat (26,12), statt vom gefährlichen Weidwerk zu leben. Für Jaakow, den wandernden Hirten, passen die Worte ebenso.
 - *Zum Hintergrund:* „Tau des Himmels“ (מִטַּל הַשָּׁמַיִם) und „Fett der Erde“ (מִשְׁמַנֵּי הָאָרֶץ) stehen als Paar auch in den Texten aus Ugarit (Daʿat Mikra).
 - *Ein Gegenstück zum Fluch über Adam:* Der Sohar, den Daʿat Mikra anführt, stellt die Zusagen neben 3,17–19. Dort trägt der Boden Dornen, hier Korn und Wein; dort steht Mühsal, hier dienen andere.
+- *Stecken in „Korn“ und „Most“ Götternamen?* „Dagan“ (דָּגָן) hieß auch ein Gott, den man in Syrien und bei den Philistern verehrte, und „Tirosch“ (תִּירוֹשׁ) kommt ebenfalls als Göttername vor. M. Dahood (bei Hamilton) folgert: Was die Nachbarn von Himmel, Erde, Dagan und Tirosch erhofften, das erbittet Jizchak von dem einen Gott.
 
 **29 Völker sollen ihm dienen, und er soll über seine Brüder herrschen.**
 Dem Wohlstand folgt die politische Macht. Die Mehrzahl „Brüder“ (לְאַחֶיךָ) ist für Sarna dichterischer Stil; „Brüder“ und „Söhne der Mutter“ (בְּנֵי אִמֶּךָ) bilden auch in Ugarit ein festes Paar. Für Daʿat Mikra meint sie Esaw und seine Nachkommen. Der Schluss nimmt die Zusage an Awraham auf (12,3; Daʿat Mikra).
 - *Warum fehlen Land und zahlreiche Nachkommen?* Jizchak glaubt, Esaw vor sich zu haben. Awrahams Segen gehörte nach seiner Meinung beiden Söhnen, deshalb erwähnt er ihn hier nicht (Luzzatto). Grumet vermutet eher bewusste Zurückhaltung: Jizchak traut dem eigenen Urteil in diesem Augenblick nicht und spart den Segen Awrahams auf, bis er klarer sieht. Jaakow erhält ihn später ausdrücklich (28,3–4).
 - *Hat sich der Segen an Jaakow erfüllt?* An ihm selbst nicht, sagt Daʿat Mikra. Zwanzig Jahre dient er Lawan. Bei der Heimkehr verneigt er sich siebenmal vor Esaw (33,3) und nennt sich dessen Diener. Erfüllt habe sich der Segen erst an den Nachkommen, unter David und Schlomo.
+- *Was ist anders als bei Awraham?* In 12,3 sagt Gott selbst: „*Ich* will segnen, die dich segnen.“ Hier heißt es ohne „ich“: „verflucht“ (אָרוּר) und „gesegnet“ (בָּרוּךְ). Auch steht der Fluch jetzt vorn. Wenham hört daraus mehr Abstand zu Gott und erklärt es damit, dass die Worte für Esaw gedacht waren.
 
 **30 Kaum ist Jaakow hinausgegangen, kommt Esaw von der Jagd.**
 Der Plan gelingt gerade noch rechtzeitig (Alter). Luzzatto betont, dass Esaw zunächst nur nach Hause kommt. Er muss erst kochen und tritt wohl Stunden später vor den Vater.
@@ -126,6 +138,8 @@ Diesmal fehlt in der Frage „mein Sohn“ (בְּנִי). Esaw stellt gerade di
 - *Weiß er, wer ihn getäuscht hat?* Ja, sagen Alter und Daʿat Mikra. Alter hält seine Frage für gespielt: Den Namen soll Esaw aussprechen.
 - *Woher der große Schrecken?* Daʿat Mikra vergleicht das Grauen, das Awraham beim Bund befiel (15,12). Der Sohar, den es anführt, sieht darin eine Schuld, die Jaakow bezahlt: Er erschrickt später ebenso, als man ihm Josefs Kleid bringt. Grumet sucht den Grund in Jizchak selbst: Er erschrickt weniger über Jaakows Betrug als über den eigenen Irrtum. Sein Gespür hat ihn verlassen, und er muss sich fragen, ob er nicht beide Söhne ein Leben lang falsch gesehen hat.
 - *Warum nimmt er den Segen nicht zurück?* Ein ausgesprochener Segen wirkt nach damaliger Vorstellung von selbst weiter (Sarna). Luzzatto erklärt es anders: Jizchak erkennt am Gelingen, dass Gott es so gewollt hat, und zürnt Jaakow nicht. Ähnlich Daʿat Mikra.
+- *Wie stark ist das Wort für „erschrecken“ (וַיֶּחֱרַד)?* So zittert das Volk am Sinai (Ex 19,16), und so erschrecken Josefs Brüder über das Geld im Sack (42,28). Hier kommt noch „ein sehr großer Schrecken“ hinzu. Stärker, meint Wenham, kann das Hebräische es kaum sagen.
+- *Gab es dafür ein Gesetz?* E. A. Speiser verwies auf Tontafeln aus Nuzi (15.–14. Jh. v.): Der letzte Wille eines Vaters sei unwiderruflich gewesen. Hamilton berichtet, dass neuere Untersuchungen diese Texte anders verstehen. In einem geht es zum Beispiel nicht um einen Segen, sondern um eine Braut, die der verstorbene Vater versprochen hatte. Außerdem gibt dort kein Vater etwas, weil man ihn überlistet hat.
 
 **34 Esaw schreit laut und bitter: „Segne auch mich, mein Vater!“**
 Ihn trifft vor allem, dass der Segen beim Bruder bleiben soll (Luzzatto nach seinem Schüler J. Jare). Eben noch sprach er gewählt, jetzt klingt er wie ein Kind (Alter). Beim Verkauf der Erstgeburt war er gleichgültig weggegangen (25,34; Daʿat Mikra). „Laut und bitter“ (גְּדֹלָה וּמָרָה) schreit in der Bibel sonst nur noch Mordechai (Est 4,1; Daʿat Mikra). Das Mitgefühl des Erzählers gilt hier Esaw (Sarna).
@@ -162,16 +176,20 @@ Sarna denkt an Raubzüge gegen Nachbarn und Karawanen. Luzzatto nennt Beutezüge
 - *Steht Esaws Schicksal fest?* Nein, sagt Grumet: Ob er dient, hängt auch von ihm selbst ab. Offen war schon das Gotteswort an Riwka (25,23), nur hatte sie das nicht bemerkt. Jizchak spricht es aus.
 - *Hat sich das erfüllt?* Sarna verweist auf die Geschichte: David unterwarf Edom (2 Sam 8,14), unter König Joram von Jehuda wurde es im 9. Jahrhundert v. wieder frei (2 Kön 8,20–22). Unter Ahas verlor Jehuda auch die Hafenstadt Elat an Edom.
 - *Wer ist Edom?* Luzzatto stellt klar: In der Bibel heißt so immer nur das Volk zwischen dem Roten und dem Toten Meer. Auf Rom übertrugen die Juden den Namen erst nach der Zerstörung des Zweiten Tempels. Verhasst war er schon vorher, weil die Edomiter Israel oft bedrängt hatten, besonders seit der Herrschaft des Edomiters Herodes. Nun galt der Hass Rom, das man aus Furcht nicht offen nannte. Darum meine der Name das Reich, das den Tempel zerstörte, und nicht die Anhänger eines Glaubens. Ibn Esra erklärt den Namen anders: Der neue Glaube des Reiches sei anfangs nur von Edomitern befolgt worden. Luzzatto widerspricht, denn die Ersten seien Juden, Griechen und Römer gewesen. Einig sind sich beide, dass Rom nicht von Esaw abstammt. Ibn Esra leitet es von den Kittäern her (Num 24,24).
+- *Welches Bild steckt im „Joch“ (עֻלּוֹ)?* Mathews sieht ein Zugtier, das nicht zu zähmen ist und sich losreißt. So wird Esaw seinem Onkel Jischmael ähnlich, der „ein Wildesel von einem Menschen“ (פֶּרֶא אָדָם) heißt (16,12). Beide leben am Rand des bebauten Landes.
 
 **41 Esaw hasst Jaakow und will ihn nach dem Tod des Vaters töten.**
 - *Warum will er warten?* Raschi, den Daʿat Mikra anführt, sagt: um den Vater zu schonen. Reggio, ebenfalls dort angeführt, sieht Berechnung: Esaw fürchte einen Fluch des Vaters.
 - *Warum „in seinem Herzen“ (בְּלִבּוֹ)?* Sarna versteht nur, dass der Entschluss feststeht. Nach Luzzatto hält Esaw den Plan vor den Eltern geheim, vertraut ihn aber einigen Freunden an. Der Midrasch, den Daʿat Mikra anführt, unterscheidet: Der Frevler ist in der Gewalt seines Herzens, der Gerechte hat sein Herz in der Gewalt.
+- *Ist Esaw ein zweiter Kajin?* Auch er will „meinen Bruder“ (אָחִי) töten, gerade den, den er schützen müsste (Wenham). Hamilton sieht einen Unterschied: Kajin schlug im Zorn zu, Esaw plant. Darin gleiche er Awschalom, der zwei Jahre wartete, bis er sich an Amnon rächte (2 Sam 13,23).
 
 **42 Riwka erfährt davon und warnt Jaakow.**
 Esaw konnte also nicht schweigen (Alter). Der Midrasch lässt sie es durch göttliche Eingebung wissen (Daʿat Mikra). Esaw „tröstet sich“ (מִתְנַחֵם) mit dem Gedanken an den Mord (Daʿat Mikra). Luzzatto versteht einfacher: Er denkt darüber nach. Grumet hebt hervor, dass Esaw hier wie in V. 15 ausdrücklich „ihr Sohn“ (בְּנָהּ) heißt. Ihr Eingreifen stellt er dem Brudermord an Hewel gegenüber: Dort hört man vor der Tat nichts von den Eltern, hier rettet die Mutter den Bedrohten (4,8).
+- *Was verschweigt sie Jaakow?* Dass Esaw den Tod des Vaters abwarten will. Sie redet, als stünde der Mord unmittelbar bevor. Vielleicht hat man es ihr ungenau berichtet, vielleicht will sie Jaakow zur Eile treiben. Wenham lässt beides offen.
 
 **43–44 Er soll für „einige Tage“ zu Lawan nach Haran fliehen.**
 Sie leitet den Rat mit denselben Worten (וְעַתָּה בְנִי שְׁמַע בְּקֹלִי) ein wie in V. 8 (Alter, Daʿat Mikra). Esaws Wut hat sie offenbar unterschätzt (Sarna). Auch die Dauer täuscht: Aus den „einigen Tagen“ werden zwanzig Jahre (31,38). Derselbe Ausdruck (יָמִים אֲחָדִים) kehrt wieder, wenn Jaakow sieben Jahre um Rachel dient und sie ihm „wie einige Tage“ vorkommen (29,20; Daʿat Mikra).
+- *Ist er bei Lawan in Sicherheit?* „Fliehe“ (בְּרַח) wird für Jaakow zu einem Lebenswort, beobachtet Mathews: Vor dem eigenen Bruder flieht er zum Bruder der Mutter, und auch vor diesem muss er am Ende fliehen (31,20–22).
 
 **45 Sie will ihn holen lassen, sobald Esaw vergessen hat.**
 Von dem, „was du ihm getan hast“, spricht sie, als wäre es allein Jaakows Tat (Daʿat Mikra). Dass sie ihn je zurückholt, erzählt die Tora nicht. Daʿat Mikra nimmt an, dass sie vor seiner Heimkehr starb. Ein Midrasch, den es anführt, lässt sie ihr Wort halten: Sie schickte ihre Amme Dewora, die unterwegs in Bet-El starb (35,8).

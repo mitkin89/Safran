@@ -11,6 +11,16 @@
 - **Satzbau:** Nach „wajehi“ und Zeitangabe geht es meist mit Wajjiqtol weiter. Hier steht zuerst das Subjekt, dann ein Perfekt (וְהָאֱלֹהִים נִסָּה). Merwe nennt den Vers als Beispiel dafür (S. 430) und übersetzt „Gott selbst“ (S. 191). Vgl. Gesenius § 111g.
 - **Folge für das Verständnis:** Die Haupthandlung beginnt erst mit „er sprach“ (וַיֹּאמֶר). Der Satz über die Prüfung lässt sich deshalb als Vorinformation lesen: Der Leser weiß Bescheid, Awraham nicht.
 - **Zu „Hier bin ich“:** Merwe versteht es als feste Antwortformel: Der Angerufene ist bereit, angesprochen zu werden. Er muss dafür nicht in der Nähe sein (§ 40.22.4.3).
+- **Übersetzungen:** „Hier bin ich“ oder „Da bin ich“: Hirsch, Buber-Rosenzweig, Alter, Wenham. Einfach „Ja“: Hamilton. Die wörtliche Fassung klingt ihm zu hölzern, denn gemeint ist: Ich bin bereit zu hören.
+
+**Für Profis**
+
+- **Einmal gerufen oder zweimal?**
+  - *Lesarten:* Im hebräischen Text ruft Gott „Awraham!“ (אברהם). In der Septuaginta ruft er „Awraham, Awraham!“.
+  - *Wie kam es dazu?* In Vers 11 ruft der Engel den Namen zweimal. Das wurde hier nachgeahmt.
+  - *Urteil:* Wenham findet die Angleichung verfehlt: Hier wird Awraham nur angesprochen, dort wird er dringend gerufen.
+
+Schlagworte: Textvarianten
 
 ## Genesis 22,2
 
@@ -27,10 +37,22 @@
 - **Zu „Geh“:** Gesenius spricht von *dativus ethicus* (§ 119s). Joüon lehnt den Begriff für diese Wendung ab: Das Lamed lenke den Blick auf den Handelnden und löse ihn aus seiner Umgebung (§ 133d mit Anm.). Nach Merwe § 39.11 (zu 12,1) fordert es auf, den jetzigen Ort zu verlassen.
 - **Zu „Du liebst“:** Joüon führt die Form als Gegenwart an (§ 112a) und stellt sie dem Imperfekt gegenüber, das „solltest du lieben?“ hieße (§ 113l).
 - **Dreimal „et“** (אֶת): Das Objektzeichen steht vor „deinen Sohn“, „deinen einzigen“ und „Jizchak“, der Name kommt zuletzt. Joüon vermutet, dass gerade das Raschi zum bekannten Gespräch zwischen Gott und Awraham geführt hat (§ 132g Anm.).
-- **„Das Land Morija“** (ha-morija, הַמֹּרִיָּה): Die Bedeutung des Namens ist unsicher. Die alten Übersetzungen deuten ihn verschieden. Septuaginta: „das hohe Land“, wohl von „hoch sein“ (רום). Peschitta: „Land der Amoriter“. Targum Onkelos: „Land des Gottesdienstes“. HALOT verweist auf eine Erklärung aus „sehen“ (ראה), dem Leitwort von V. 8 und 14. Der Name kommt nur noch in 2 Chronik 3,1 vor, dort für den Berg des Tempels. Die Masora stellt beide Stellen zusammen: hier ohne Waw geschrieben, dort mit Waw (Vatikan, hebr. Hs. 14).
+- **„Das Land Morija“** (ha-morija, הַמֹּרִיָּה): Die Bedeutung des Namens ist unsicher. Die alten Übersetzungen deuten ihn verschieden (siehe auch unten). Septuaginta: „das hohe Land“, wohl von „hoch sein“ (רום). Peschitta: „Land der Amoriter“. Targum Onkelos: „Land des Gottesdienstes“. HALOT verweist auf eine Erklärung aus „sehen“ (ראה), dem Leitwort von V. 8 und 14. Der Name kommt nur noch in 2 Chronik 3,1 vor, dort für den Berg des Tempels. Die Masora stellt beide Stellen zusammen: hier ohne Waw geschrieben, dort mit Waw (Vatikan, hebr. Hs. 14).
 - **Zu „Ein Berg“:** Joüon versteht „einer der“ hier als unbestimmten Artikel (§ 137v). Merwe übersetzt „one of the mountains“ (§ 37.2.2.1). Waltke hat an zwei Stellen beides (S. 252 und S. 275).
+- **Übersetzungen:** „Deinen *einzigen*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Deinen *kostbaren*“: Hamilton, ähnlich die NJPS („bevorzugten“) und die Septuaginta. Dass Awraham zwei Söhne hat, stört Alter nicht: Für sein Gefühl ist der Sohn seiner Frau der einzige.
 
-Schlagworte: Ortsnamen · Bitte oder Befehl · Lamed · Zustandsverben
+**Für Profis**
+
+- **Ein Name, den schon die Alten nicht verstanden**
+  - *Lesarten:* Der hebräische Text hat „Morija“ (המריה), der Samaritaner schreibt das Wort ohne Jod und mit Waw (המורה). Zu Septuaginta und Peschitta siehe oben. Symmachus und die Vulgata übersetzen „Land der *Erscheinung*“.
+  - *Wie kam es dazu?* Die Übersetzer schrieben den Namen nicht ab, sondern suchten seinen Sinn. „Erscheinung“ kommt von „sehen“ (ראה), „hoch“ wohl von einer anderen Wurzel (רום). Mathews nennt einen Anlass: „Morija“ hat den Artikel, und das ist bei einem Namen ungewöhnlich.
+  - *Urteil:* Manche Forscher bezweifeln, dass „Morija“ hier ursprünglich ist. Wenham widerspricht: Der Name ist in die Erzählung verwoben und weist auf das „Sehen“ in Vers 14 voraus. Auch Mathews verteidigt ihn.
+- **„Einziger“ oder „Geliebter“?**
+  - *Lesarten:* Der hebräische Text hat *jachid* (יחיד), „einzig“. So verstehen es auch Aquila und Symmachus. Die Septuaginta sagt „den geliebten“, ebenso in den Versen 12 und 16.
+  - *Wie kam es dazu?* Zwei Wege sind möglich. Der Übersetzer las *jadid* (ידיד), „Liebling“, mit nur einem anderen Buchstaben. Oder er gab *jachid* frei wieder.
+  - *Urteil:* Alter weist die Lesung *jadid* zurück, sie verfehle den Sinn. Hamilton übersetzt schon *jachid* mit „kostbar“. Dann braucht man keinen anderen Text.
+
+Schlagworte: Ortsnamen · Bitte oder Befehl · Lamed · Zustandsverben · Textvarianten
 
 ## Genesis 22,3
 
@@ -92,6 +114,8 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 - **Warum „das“ Feuer und „das“ Messer?** Beides wird hier zum ersten Mal genannt. Nach Waltke kann der Artikel bezeichnen, was selbstverständlich dazugehört (S. 243).
 - **Holz mit und ohne Artikel:** In V. 3 hieß es „Holz für ein Brandopfer“, jetzt „das Holz des Brandopfers“, in V. 7 nur noch „das Holz“. Joüon stellt die drei Stellen nebeneinander (§ 139a).
 - **Wiederholung:** „So gingen die beiden zusammen“ steht wörtlich gleich in V. 8. Dazwischen liegt das einzige Gespräch von Vater und Sohn.
+- **Übersetzungen:** „Das *Feuer*“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Der *Feuerstein*“: NJPS. „Der *Zunder*“: Hamilton. Sein Grund: Dass Awraham etwas trug, das schon brannte, ist unwahrscheinlich.
+- **Messer oder Hackmesser?** Alter übersetzt *maachelet* mit „Hackmesser“. Er folgt E. A. Speiser: Es ist nicht das gewöhnliche Wort für Messer. In Richter 19,29 wird mit einem solchen Gerät ein Körper zerteilt.
 
 ## Genesis 22,7
 
@@ -119,6 +143,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 - **Punkt im Lamed** (לּוֹ): Das Dagesch verbindet das kurze Wort eng mit dem Verb davor. Die jüdischen Grammatiker nennen es *dechik* (nach Gesenius § 20c).
 - **„Mein Sohn“:** Das Hebräische kennzeichnet die Anrede nicht. Vom Satzbau her ist auch die Lesung „das Lamm für das Brandopfer: mein Sohn“ möglich. Naheliegend ist die Anrede, wie in V. 7.
 - **Leitwort „sehen“** (ראה): V. 4, 8, 13 und zweimal in V. 14.
+- **Übersetzungen:** „*Ersehen*“: Hirsch, Buber-Rosenzweig. „Nach dem Lamm *sehen*“: Alter, NJPS. „*Bereitstellen*“: Wenham, Hamilton, NIV. Alter will das Leitwort hörbar lassen, die anderen geben den Sinn wieder.
 
 ## Genesis 22,9
 
@@ -154,7 +179,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 **Für Fortgeschrittene**
 
 - **„Ein“ oder „der“ Engel?** Vor einem Eigennamen gilt die Verbindung normalerweise als bestimmt, also „der Engel des EWIGEN“. Joüon hält hier „ein Engel“ für wahrscheinlich und verweist auf die Septuaginta, die keinen Artikel hat (§ 139c).
-- **Übersetzungen:** „*Ein* Engel“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Bestimmt: Buber-Rosenzweig („SEIN Bote“). Philippson wechselt in V. 15 zu „*der* Engel“.
+- **Übersetzungen:** „*Ein* Engel“: Hirsch, NJPS. „*Der* Engel“: Wenham, NIV. „Sein *Bote*“, also ebenfalls bestimmt: Buber-Rosenzweig, Alter, Hamilton.
 - **„Vom Himmel“:** Merwe führt den Vers für „min“ als Ausgangspunkt einer Wahrnehmung oder Äußerung an (S. 361).
 
 ## Genesis 22,12
@@ -169,7 +194,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 
 - **„Gottesfürchtig“** (jere elohim, יְרֵא אֱלֹהִים): Das ist kein „du fürchtest“, sondern eine Nominalverbindung: „ein Fürchtender Gottes“. Joüon unterscheidet: mit „et“ „er fürchtet“ (42,18), im Status constructus eine Eigenschaft (§ 121l). Vgl. Waltke § 37.3 und Gesenius § 116g.
 - **„Und du hast nicht vorenthalten“** (we-lo chasachta, וְלֹא חָשַׂכְתָּ): Das Waw kann begründen: „*denn* du hast nicht vorenthalten“. Joüon hält das für wahrscheinlich (§ 170c). Dann nennt der Satz den Grund des Wissens.
-- **Übersetzungen:** Ein Grund, „denn“ oder „da“: Mendelssohn, Zunz-Bibel, Philippson. Einfach „und“: Hirsch, Goldschmidt. Ohne Bindewort: Buber-Rosenzweig.
+- **Übersetzungen:** Ein Grund, „denn“ oder „da“: Wenham, Hamilton, NJPS. Einfach „und“: Hirsch, Alter. Ohne Bindewort: Buber-Rosenzweig. Wenham führt dazu eine Beobachtung an: Das bloße „und“ lässt dem Hörer die Wahl.
 - **„Tu nicht“** (taas, תַּעַשׂ): Die verkürzte Form (Jussiv) von תַּעֲשֶׂה, wie sie nach „al“ üblich ist (nach Gesenius § 109c).
 - **„Meuma“** kommt nur in verneinten Zusammenhängen vor (Merwe § 36.5.6).
 
@@ -186,10 +211,18 @@ Schlagworte: Verneinung · Status constructus · Waw
 **Für Fortgeschrittene**
 
 - **Das schwierige „achar“** (אַחַר): Gewöhnlich „nach“ oder „danach“. Joüon und HALOT verstehen es hier als Ortsangabe: „hinten, dahinter“. Das passt zur Herkunft des Wortes, denn es war einmal ein Nomen für den Rücken (§ 103a).
-- **Übersetzungen:** „Danach“: Mendelssohn („hernach“), Zunz-Bibel, Philippson, Hirsch. Luzzatto bezieht das auf den Widder, der sich *dann* im Dickicht verfing. „Hinten“: Goldschmidt, ähnlich Buber-Rosenzweig („dahinter“). Targum Onkelos zieht das Wort zu Awraham: „*Nach* diesen Worten“ blickte er auf. Ihm folgt Raschi zur Stelle.
-- **Andere Lesart „ein Widder“** (achad, אֶחָד): Statt *achar* haben der samaritanische Text, einige hebräische Handschriften, die Septuaginta und die Peschitta „*ein* Widder“. Resch und Dalet sehen sich sehr ähnlich.
+- **Übersetzungen:** „Danach“: Hirsch. Luzzatto bezieht das auf den Widder, der sich *dann* im Dickicht verfing. „Dahinter“: Buber-Rosenzweig. „*Gerade eben*“ verfangen: Wenham. „Einen *anderen* Widder“: Hamilton. Einfach „ein Widder“: Alter, NIV. Targum Onkelos zieht das Wort zu Awraham: „*Nach* diesen Worten“ blickte er auf. Ihm folgt Raschi zur Stelle.
 - **„Er brachte ihn dar“** (wajaalehu, וַיַּעֲלֵהוּ): Bei zwei Verben mit demselben Objekt lässt das Hebräische das zweite oft weg. Hier steht es (Joüon § 125x, § 146i). Das Verb ist dasselbe wie im Befehl von V. 2 (וְהַעֲלֵהוּ), das „ihn“ ist jetzt der Widder.
 - **„Er hob seine Augen auf“:** Gleiche Wendung wie in V. 4, wieder mit „et“ (Joüon § 125ia).
+
+**Für Profis**
+
+- **„Dahinter“ oder „ein Widder“?**
+  - *Lesarten:* Der hebräische Text hat *achar* (אחר). „*Ein* Widder“ (אחד) haben der Samaritaner, einige hebräische Handschriften, die Septuaginta, die Peschitta und die Targume Pseudo-Jonathan und Neofiti. Symmachus stützt mit „danach“ den hebräischen Text. In der Rolle 1Q1 aus Qumran ist das Wort nicht erhalten.
+  - *Wie kam es dazu?* Resch (ר) und Dalet (ד) sehen sich sehr ähnlich. Ein Schreiber konnte sie leicht verwechseln, in beide Richtungen.
+  - *Urteil:* Die meisten lesen „ein Widder“, so auch Alter. Wenham und Mathews kommen ohne Änderung aus: *Achar* könne „gerade eben“ heißen. Wenham verweist auf das Ugaritische. Mathews sieht das Wunder dann im Zeitpunkt. Auch Hamilton bleibt beim hebräischen Text und übersetzt „ein *anderer* Widder“. Der erste, der geopfert werden sollte, war Jizchak.
+
+Schlagworte: Textvarianten · Übersetzungsfrage
 
 ## Genesis 22,14
 
@@ -204,11 +237,22 @@ Schlagworte: Verneinung · Status constructus · Waw
 - **Wer oder was „wird gesehen“?**
   - Nach den Akzenten gehört „Berg“ zu „des EWIGEN“: „Auf dem Berg des EWIGEN wird ersehen“, unpersönlich.
   - Gesenius nimmt mit „wahrscheinlich“ einen ganzen Satz nach „Berg“ an: „auf dem Berg, *wo der EWIGE erscheint*“. Er sagt selbst, dass das gegen die Akzente geht (§ 130d Anm.).
-- **Übersetzungen:** „Es“ wird ersehen oder zeigt sich: Mendelssohn, Philippson, Buber-Rosenzweig. Der *Mensch* wird gesehen: Zunz-Bibel („erscheint man“), Hirsch („wird man geschaut“). *Gott* erscheint: Goldschmidt. Targum Onkelos erklärt: Hier werden die Generationen dem EWIGEN dienen.
+- **Übersetzungen:** „Es“ wird ersehen: Buber-Rosenzweig, NIV. Der *Mensch* wird gesehen: Hirsch („wird man geschaut“). *Er*, also Gott, wird gesehen: Wenham, Hamilton. Alter und die NJPS legen sich nicht fest: Auf dem Berg „gibt es *Schau*“. Alter will die Mehrdeutigkeit erhalten. Targum Onkelos erklärt: Hier werden die Generationen dem EWIGEN dienen.
 - **Andere Vokale:** Die Peschitta liest aktiv, *jir’e*: „Auf diesem Berg wird der EWIGE *sehen*.“ Die Buchstaben lassen das zu. **Davon hängt ab, ob Gott auf dem Berg sieht oder ob dort etwas zu sehen ist.**
 - **Bezug zu V. 8:** Der Name nimmt Awrahams Antwort an Jizchak wörtlich auf: *jir’e*.
 
-Schlagworte: Wortspiel · Akzente · Ortsnamen
+**Für Profis**
+
+- **„Auf dem Berg des EWIGEN“ oder „auf dem Berg der EWIGE“?**
+  - *Lesarten:* Nach den hebräischen Vokalen heißt es „auf dem Berg des EWIGEN wird gesehen“ (בהר יהוה יראה). Die Septuaginta trennt anders: „Auf dem Berg erschien der Herr.“ Die Vulgata versteht wie die Peschitta aktiv: „Auf dem Berg wird der Herr *sehen*.“
+  - *Wie kam es dazu?* Alle Fassungen lassen sich aus denselben Buchstaben erklären, denn Vokale schrieb man früher nicht. Jeder Übersetzer musste entscheiden, ob „Berg“ für sich steht und ob das Verb „sehen“ oder „gesehen werden“ heißt.
+  - *Urteil:* Hamilton hält für möglich, dass der Wechsel zwischen „sieht“ und „wird gesehen“ gewollt ist: Gott sorgt für die Seinen, und er zeigt sich ihnen. Auch Wenham bleibt beim Passiv, weil diese Form sonst Gottes Erscheinen beschreibt, etwa in 12,7 und 18,1.
+- **Ein anderer Gottesname in Qumran**
+  - *Lesarten:* Der Ort heißt im hebräischen Text „der EWIGE sieht“ (יהוה יראה). In der Rolle 4Q1 aus Qumran stand offenbar „*Gott* sieht“ (אלהים יראה). Erhalten sind davon nur drei Buchstaben und das Verb.
+  - *Wie kam es dazu?* In Vers 8 sagt Awraham „*Gott* wird sich ersehen“, mit denselben beiden Wörtern. Der Name in Vers 14 nimmt diesen Satz auf.
+  - *Urteil:* Offen. Wenham, Hamilton und Mathews besprechen das Stück nicht.
+
+Schlagworte: Wortspiel · Akzente · Ortsnamen · Textvarianten
 
 ## Genesis 22,15
 
@@ -235,11 +279,20 @@ Schlagworte: Wortspiel · Akzente · Ortsnamen
 - **„Ki“ in V. 16 und 17** (כִּי): Nach einem Schwur heißt es nicht „weil“, sondern „gewiss“ (Gesenius § 149a). Nach dem langen Nebensatz wird es in V. 17 wiederholt (Joüon § 165i).
 - **„Jaan“** steht fast nur in gehobener Rede. Der Grund kommt dabei gewöhnlich vor der Folge (Joüon § 170f, § 170n).
 
+**Für Profis**
+
+- **Wem nicht vorenthalten?**
+  - *Lesarten:* Der hebräische Text sagt nur „du hast deinen Sohn nicht vorenthalten“. Der Samaritaner und die Peschitta fügen „mir“ hinzu (ממני, wörtlich „von mir“), die Septuaginta „um meinetwillen“.
+  - *Wie kam es dazu?* In Vers 12 steht derselbe Satz mit „mir“. Hier wurde er ergänzt.
+  - *Urteil:* Für Wenham ist es eine Angleichung an Vers 12.
+
+Schlagworte: Textvarianten
+
 ## Genesis 22,17
 
 **Für Anfänger**
 
-- **„Segnen werde ich dich“** (barech awarechecha, בָרֵךְ אֲבָרֶכְךָ): Zweimal dasselbe Verb. So verstärkt das Hebräische eine Aussage (siehe Karte „Infinitivus absolutus“).
+- **„Segnen werde ich dich“** (barech awarechecha, בָרֵךְ אֲבָרֶכְךָ): Zweimal dasselbe Verb. So verstärkt das Hebräische eine Aussage (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 - **„Nachkommen“** (sera, זֶרַע): Wörtlich „Same“. Das Wort steht in der Einzahl und meint viele.
 
 **Für Fortgeschrittene**
@@ -262,7 +315,7 @@ Schlagworte: Wortspiel · Akzente · Ortsnamen
   - Waltke versteht beide als Passiv: „werden gesegnet werden“. Begründung: Gott ist es, der segnet (§ 23.6.4).
   - Der Hitpael drückt sonst oft ein Handeln für sich selbst aus (nach Gesenius § 54f). Dann hieße es: Die Völker wünschen sich Segen *wie* den deiner Nachkommen.
   - **Die Form allein entscheidet das nicht.** In der Tora steht der Nifal in 12,3, 18,18 und 28,14, der Hitpael in 22,18 und 26,4.
-- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Einander“ segnen: Buber-Rosenzweig. Keiner von ihnen übersetzt passiv. Targum Onkelos versteht „mit deinem Samen“ als „um deiner Kinder willen“.
+- **Übersetzungen:** „Sich segnen“: Hirsch, NJPS. „Einander“ segnen: Buber-Rosenzweig. „Gesegnet *werden*“: Alter, Hamilton, NIV. „Segen *finden*“: Wenham. Targum Onkelos versteht „mit deinem Samen“ als „um deiner Kinder willen“.
 - **Lohn, nicht nur Grund:** „Jaan“ in V. 16 nennt den Grund, „ekew“ die Vergeltung im Guten (Joüon § 170g). Vgl. Waltke § 38.4 und Gesenius § 158b.
 - **Hören „auf“ die Stimme:** Mit „be-“ (בְּ) steht es für allgemeines Hören und für völligen Gehorsam (Merwe S. 339).
 

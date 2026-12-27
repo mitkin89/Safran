@@ -52,7 +52,7 @@ e0b9aa6ab0
 1659dcb551	person
 7d2f1d86ba	sprache
 15b7cf900f	tradition,sprache
-d877ba7450	
+c61da4fb9b	aufbau
 28e3c773cc	ethik
 658a006012	ethik
 3c27d78d57	ethik,aufbau
@@ -60,3 +60,14 @@ d877ba7450
 7bdfebe2e7	
 63e84b9bfe	aufbau
 a82b63baab	aufbau,ethik
+229b0f7b9e	aufbau,sprache,person
+a5cb40a922	aufbau
+cd01a26b49	orient,person
+47efd02092	sprache,frage
+2edb3ac41b	orient,sprache
+b233ecf614	halacha,orient,ethik
+6c11273ca7	tradition,person
+6f38fcf280	sprache,arch,halacha
+e849f1dba7	sprache,person
+f9cede3824	midrasch,person
+4f9e819465	sprache,aufbau

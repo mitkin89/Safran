@@ -51,7 +51,7 @@ f2042003f2	hist
 363297d64e	sprache
 2fe5e5b6c3	
 c7a5eaece3	midrasch
-3737aafaf3	text
+f7d5f40ed9	text
 9de60cc3f5	orient
 3fd9e388e3	orient
 12d6916a1b	
@@ -85,3 +85,19 @@ b9132e678d	person
 801276d888	
 11ec4da6d0	text
 9ff27917fd	arch
+c2aaa45808	sprache,person
+41a9755032	person
+93cddeda0f	aufbau,person
+2cd287a997	orient,antwort
+9cfa48bad7	sprache,halacha
+6ee8f26477	aufbau
+c2ebf39c34	aufbau,antwort
+3e645aa8af	sprache
+6cb82b6d22	halacha,aufbau
+28a9ccc8bf	orient,hist,antwort
+36b8437af9	person,aufbau
+e2b688b041	ethik,orient
+7afc2bfe4e	aufbau,antwort
+ded5b7a730	orient
+baa1ce17ca	aufbau
+5c87d66de2	aufbau,sprache

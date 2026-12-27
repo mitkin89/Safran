@@ -2,13 +2,18 @@
 721c2f0f9a	orient
 e74b713446	arch,ort
 fb610bf3ce	ethik
+f8f4ecd3d8	sprache,orient
 aecef85607	aufbau,orient
+993393d5c8	aufbau,text
 af3ed7a03c	aufbau
+5c03fc5e82	sprache
 75cc31099d	hist
 670e00608c	orient
 0ad5129bc7	aufbau
+6205cddf00	aufbau,antwort
 b3a3eeb902	orient
 5e67cfac09	tradition,aufbau
+9b7fe93103	sprache,aufbau
 60f31188e3	hist,tradition
 c2e736a181	ort
 dbd334f21c	ort
@@ -32,6 +37,7 @@ ccdde01d1c	sprache
 612d7ba1e9	ort
 ad0c6cb28f	arch,ort
 00bfd1d624	ort,arch
+a047fe9e48	ort,sprache
 09fd20e653	ort,text
 af46550fa2	
 e0c260f26e	
@@ -51,14 +57,18 @@ c3802ea705	ort
 eca4e0bd1e	aufbau
 9dfc3b5e2d	person,ethik,midrasch
 95e8fad61d	hist,orient
+bfcfc8acf1	person,orient
 916f1b02b7	orient,sprache
+35adae0571	person,orient
 16a28290b7	hist
 5a0f061df2	
 c4735eae30	orient,sprache
 42e67a3457	sprache
+2813fdc76c	sprache,orient
 b5a36bcdf0	orient
 4c820d9e48	arch
 01c7f7e784	sprache
+8d6bf236f6	sprache,ethik
 e32ca9ead8	orient
 c75d026909	ort
 4430ff93e5	hist
@@ -71,12 +81,14 @@ dcdb759087	sprache,hist
 bc0f5da0a9	ort
 981e0cb2ad	ort
 270897988d	hist
+c1e1114d7d	sprache,ethik
 d4e8ddf427	sprache,ort
 43e47aa4fc	hist
 94f9a5fa12	sprache,ort
 33495cf492	ort
 595a16132a	ort
 37f377c4ab	hist
+3b8a8185fa	antwort,ort
 8af872eed3	arch
 d0c1756b11	hist
 cde2f1c749	tradition,hist
@@ -98,6 +110,7 @@ e49779eee7	ort
 189600ab1b	ort
 f17a5e51d7	ort,hist
 caab824b66	aufbau
+fd82624161	ort,frage
 0ea0adb2a5	sprache
 5999c118b3	
 b3ed99cf8a	sprache
@@ -110,6 +123,7 @@ dbc5b765a4	sprache,aufbau
 60d8e4009d	sprache
 74d1aef261	ort
 8104620bf0	
+82f0e93a53	antwort,hist
 1846829373	hist
 f15720516d	
 2ec40c4286	ort,text
@@ -120,11 +134,13 @@ ac8b6209bd	ort
 b8281114f2	sprache
 be7b7596da	
 8a974d6551	midrasch
+aa6344d8e8	sprache,frage
 033e048c6e	ort
 9abf1c99e2	arch,ort
 8921463ec5	ort
 e0e1418752	
 112e8327af	ort,arch
+34aba79c19	sprache,kult
 45cb852a6b	arch,hist
 c7858b1baa	
 dfc2330726	ort

@@ -1,5 +1,6 @@
 5aef336f51	aufbau
 f49dc192d0	aufbau
+633e838bf7	aufbau
 3ca0dd86f3	midrasch,aufbau
 6f6a470eb2	aufbau
 543459d90e	aufbau
@@ -10,6 +11,7 @@ f72b6872e4	tradition,orient
 5546419002	orient,ethik
 e96d2cd15a	
 670c1a670d	sprache
+1bde04446c	sprache,antwort
 41ae3077d4	sprache,aufbau
 a00b2b9969	midrasch
 338ecd73d0	midrasch,sprache
@@ -18,6 +20,7 @@ e2b66172ba	orient
 4f61e03ab5	
 5eec121520	sprache,midrasch
 ae809b6def	aufbau,sprache
+8f1c9e9e42	aufbau,ethik
 1e7da6147f	hist
 5709ef5f3d	orient,aufbau
 9cc9abaa14	orient
@@ -50,21 +53,26 @@ b6e3e25232	ethik
 c3098fdbd2	midrasch
 8b67ad00b5	ethik
 678c09807b	aufbau
+bf63cad7da	ethik,frage
 e5939f09e5	arch
 d9aa99b549	
 76aecaf681	aufbau
 5d0f10f362	ethik
 c079c2ffeb	aufbau
 f44099f4a1	aufbau
+4e0435f3f6	sprache
 c01fdd539d	antwort,sprache,midrasch
+292be682dd	tradition
 5cd4a2d76f	
 62c3f19b1d	wunder
+bdd6bcfbf3	ethik,frage
 1f417a2cd4	hist
 bbd8f005ab	text
 663c4e0ee6	ethik,frage
 7873acab10	sprache,prophetie
 d20b9a3f9c	sprache
 3b373c2444	orient
+e5c885c642	orient
 1c39cd8d15	orient,prophetie
 d46ba69b92	aufbau
 720b12b663	hist
@@ -73,11 +81,13 @@ aee498abdc	hist
 61b8113a46	text
 16caa55ae8	text,hist,midrasch
 a83068392a	aufbau
+decb2376d7	aufbau,person
 454664ae23	
 c3e4a4ccb8	sprache
 31ebae2e14	arch
 be762bac4d	hist
 32aa7138e2	hist,tradition
+c8318534d7	aufbau,frage
 168cab1447	ort
 c5e84d2106	sprache
 e39062918c	sprache
@@ -96,13 +106,16 @@ bdf13466c0	arch,sprache
 379515d12e	tradition
 a4f93bf02f	aufbau
 c8cf12dac1	aufbau
+791b23f7ca	aufbau,antwort
 8c15d825bc	orient,aufbau
 7127102646	midrasch
 7a28a89f0f	midrasch
 b3fe368590	aufbau
+33203b8a66	halacha,sprache
 9691508a04	ort
 cbfbb4af4b	arch
 639db58258	ort,hist
+888229e202	ort,frage
 45203a1a67	hist
 e5800b4481	sprache
 7fa7379d6d	ort
@@ -110,6 +123,7 @@ e5800b4481	sprache
 161f5506d4	sprache,orient
 50493990da	
 395a433acc	person
+0746e51c86	halacha,antwort
 0c45adefe9	midrasch
 ba5bee8aa4	sprache,midrasch
 274c72a7ff	person
@@ -130,4 +144,5 @@ b738c2a25d	person
 0c4f602151	hist
 2678891f69	aufbau
 a2376e70af	text
+86eba5e4f2	antwort
 471b24c06c	aufbau

@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Er bog ab bis zu“** (wajet ad, וַיֵּט עַד): *Nata* heißt „ausstrecken“ und „neigen“, auf dem Weg auch „abbiegen“. In Vers 16 biegt Jehuda noch einmal ab, dann zu Tamar.
-- **Übersetzungen:** Er *wandte sich* dorthin: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („bog ab“), Targum Onkelos. Er „schlug seine Zelten“ dort auf: Mendelssohn. *Nata* ist nämlich auch das Verb für das Aufspannen eines Zeltes, wie in 12,8.
+- **Übersetzungen:** Er *wandte sich* dorthin: Hirsch („entfernte sich“), Buber-Rosenzweig („bog ab“), Targum Onkelos. Er *schlug sein Zelt auf*: Alter, Hamilton. *Nata* ist nämlich auch das Verb für das Aufspannen eines Zeltes, wie in 12,8. Wenham kennt diese Deutung, zieht aber „abbiegen“ vor, weil es in Vers 16 auch so gemeint ist.
 - **Hinab, zweimal:** Dasselbe Verb eröffnet in 39,1 die Geschichte Josefs: Er „wurde hinabgebracht“. Raschi zur Stelle versteht „hinab“ hier auch vom Rang: Die Brüder haben Jehuda herabgesetzt.
 
 Schlagworte: Leitwort
@@ -18,12 +18,21 @@ Schlagworte: Leitwort
 **Für Anfänger**
 
 - **„Ein kenaanitischer Mann“** (isch kenaani, אִישׁ כְּנַעֲנִי): „Mann“ steht oft vor dem Namen eines Volkes. Im Deutschen genügt „ein Kenaaniter“. *Kenaani* kann aber auch „Händler“ heißen, so in Sprüche 31,24. Das nimmt Raschi zur Stelle hier an. Luzzatto widerspricht: Für „Kaufmann“ stehe in Hosea 12,8 und Jesaja 23,8 *kenaan*, nicht *kenaani*. **Davon hängt ab, ob Jehuda eine Kenaaniterin heiratet.**
-- **Übersetzungen:** „Kaufmann“: Mendelssohn, Hirsch. „Kenaanitisch“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, Targum Onkelos. So auch HALOT.
+- **Übersetzungen:** „*Kaufmann*“: Hirsch und Targum Onkelos in den meisten Ausgaben. „*Kenaanitisch*“: Buber-Rosenzweig, Alter, Wenham, Hamilton. So auch HALOT. Hamilton vermutet den Grund für „Kaufmann“: Die Tora verbietet die Ehe mit Kenaanitern.
 
 **Für Fortgeschrittene**
 
-- **Wer heißt Schua?** „*Sein* Name“ (uschmo, וּשְׁמוֹ) hat die männliche Endung. Schua ist also der Vater. Die Frau selbst bleibt ohne Namen. In Vers 12 heißt sie nur „Tochter Schuas“. Septuaginta und Peschitta haben hier „*ihr* Name“. Dann heißt die Frau selbst Schua.
+- **Wer heißt Schua?** „*Sein* Name“ (uschmo, וּשְׁמוֹ) hat die männliche Endung. Schua ist also der Vater. Die Frau selbst bleibt ohne Namen. In Vers 12 heißt sie nur „Tochter Schuas“. Zur anderen Lesart siehe unten.
 - **„Er sah … er nahm“:** Mehrere kurze Verben folgen aufeinander. Ein Grund wird nicht genannt.
+
+**Für Profis**
+
+- **Heißt der Vater Schua oder die Tochter?**
+  - *Lesarten:* „*Sein* Name“ (ושמו) steht im hebräischen Text und beim Samaritaner. „*Ihr* Name“ haben die Septuaginta und die Peschitta. Dann ist Schua die Frau. In Vers 12 sagt die Septuaginta folgerichtig nicht „die Tochter Schuas“, sondern „Schua, die Frau Jehudas“ (Mathews).
+  - *Wie kam es dazu?* „Sein Name“ und „ihr Name“ unterscheiden sich im Hebräischen nur im letzten Buchstaben: Waw oder He. Dass eine Ehefrau ohne Namen bleibt, konnte außerdem wie eine Lücke wirken.
+  - *Urteil:* Wenham und Mathews bleiben beim Vater. Mathews nennt dazu 1 Chronik 2,3. Dort heißt sie wieder „Tochter Schuas“.
+
+Schlagworte: Textvarianten
 
 ## Genesis 38,3
 
@@ -33,7 +42,16 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **„*Er* nannte“** (wajikra, וַיִּקְרָא): Beim ersten Sohn gibt der Vater den Namen, in den Versen 4 und 5 die Mutter. Der samaritanische Text hat auch hier „*sie* nannte“. Die Masora kennt die Frage: Man würde „sie nannte“ *erwarten* (Vatikan, hebr. Hs. 14). Gelesen wird trotzdem „er“.
+- **„*Er* nannte“** (wajikra, וַיִּקְרָא): Beim ersten Sohn gibt der Vater den Namen, in den Versen 4 und 5 die Mutter. Andere Zeugen haben auch hier „sie“ (siehe unten). Die Masora kennt die Frage: Man würde „sie nannte“ *erwarten* (Vatikan, hebr. Hs. 14). Gelesen wird trotzdem „er“.
+
+**Für Profis**
+
+- **Wer gab Er seinen Namen?**
+  - *Lesarten:* „*Er* nannte“ (ויקרא) steht im hebräischen Text. „*Sie* nannte“ (ותקרא) haben der Samaritaner, das Targum Pseudo-Jonathan und nach Hamilton zwölf hebräische Handschriften.
+  - *Wie kam es dazu?* In den Versen 4 und 5 steht beide Male „sie nannte“. Entweder wurde Vers 3 daran angeglichen, oder „sie“ ging durch einen einzigen Buchstaben verloren: Jod statt Taw.
+  - *Urteil:* Alter liest „sie“. Mathews hält „sie“ für eine Angleichung. Wenham bleibt bei „er“ und fügt hinzu, dass man es auch unbestimmt verstehen kann: „*man* nannte“. Dieselbe Frage stellt sich in den Versen 29 und 30.
+
+Schlagworte: Textvarianten
 
 ## Genesis 38,4
 
@@ -51,9 +69,17 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Und *er* war in Kesiw“** (wehaja, וְהָיָה): Das Verb ist männlich, also ist wohl Jehuda gemeint. Die Septuaginta hat „*sie*“, und so übersetzt auch Merwe (S. 297). Die sechs deutschen Übersetzer bleiben bei „er“. Auch die Form fällt auf: Für ein einmaliges Ereignis erwartet man *wajehi*. So steht es im samaritanischen Text.
+- **„Und *er* war in Kesiw“** (wehaja, וְהָיָה): Das Verb ist männlich, also ist wohl Jehuda gemeint. Auch die Form fällt auf: Für ein einmaliges Ereignis erwartet man *wajehi*. Zu den anderen Lesarten siehe unten.
+- **Übersetzungen:** „*Er* war in Kesiw“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „*Sie* war“: Hamilton, NRSV, REB, ebenso Merwe (S. 297). „*Es* war in Kesiw, dass …“: NIV, NJPS. Ohne Ort: Die NEB übersetzt „sie *hörte auf*, Kinder zu gebären“, ähnlich wie die Peschitta.
 - **Warum wird der Ort genannt?** Raschi zur Stelle hört in *Kesiw* die Wurzel כזב, „ausbleiben, versiegen“: Hier hörte sie auf zu gebären. Die Peschitta übersetzt sogar so: „und sie hörte auf“. Den Namen Schela (שֵׁלָה) erklärt Luzzatto aus einem Wort für „täuschen“. Daʿat Mikra leitet ihn von „Ruhe“ ab.
 - **„Als sie ihn gebar“** (be-lidtah oto, בְּלִדְתָּהּ אֹתוֹ): Die Endung am Infinitiv nennt, wer handelt. Das eigene Wort *oto* nennt das Kind.
+
+**Für Profis**
+
+- **Wer war in Kesiw?**
+  - *Lesarten:* „Und *er* war“ (והיה) steht im hebräischen Text, „und es geschah“ (ויהי) beim Samaritaner. Die Septuaginta sagt: „*Sie* war in Kesiw, als sie *sie* gebar“, also alle drei Söhne. Aquila hört im Ortsnamen das Verb für „lügen, trügen“ (כזב).
+  - *Wie kam es dazu?* Die hebräische Verbform ist ungewöhnlich. Jeder half sich anders: mit der üblichen Form, mit einem neuen Subjekt oder mit einem neuen Sinn für „Kesiw“.
+  - *Urteil:* Gesenius (§ 112uu) und andere wollen „und sie“ (והיא) lesen. Hamilton kommt auch ohne Änderung der Buchstaben zu „sie“: Er folgt J. Huesman, der das Wort als Infinitiv liest. Wenham bleibt bei „er“.
 
 Schlagworte: Textvarianten · Infinitiv
 
@@ -145,8 +171,17 @@ Schlagworte: Ortsangabe · Innere Rede
 **Für Fortgeschrittene**
 
 - **„Er tröstete sich“** (wajinnachem, וַיִּנָּחֶם): Nifal von נחם. Gemeint ist das Ende der Trauer. Von Jizchak heißt es in 24,67 ebenso. Jaakow dagegen will sich in 37,35 nicht trösten lassen.
-- **Übersetzungen:** Er *war getröstet*: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Goldschmidt. Er „suchte“ erst Trost: Hirsch. Die Trauerzeit war um: Buber-Rosenzweig („sich trösten durfte“). HALOT denkt an das Einhalten der Trauerzeit.
+- **Übersetzungen:** Er *war getröstet*: Wenham. Er „*suchte*“ erst Trost: Hirsch. Die *Trauerzeit* war um: Alter, Hamilton, ähnlich Buber-Rosenzweig („sich trösten durfte“). HALOT denkt an das Einhalten der Trauerzeit. Alter lässt offen, ob das Wort Gefühle meint oder nur das Ende der Frist.
 - **„Er und Chira“** (hu we-chira, הוּא וְחִירָה): Das Verb steht in der Einzahl. Die Begleiter werden mit „er und …“ nachgetragen.
+
+**Für Profis**
+
+- **Ist Chira Jehudas Freund oder sein Hirte?**
+  - *Lesarten:* Der hebräische Text meint „sein *Freund*“ (רעהו). Die Septuaginta übersetzt „sein *Hirte*“.
+  - *Wie kam es dazu?* Im Hebräischen sind es dieselben Buchstaben. Mit anderen Vokalen heißt das Wort „Hirte“, und bei einer Schafschur liegt das nahe.
+  - *Urteil:* Hamilton erklärt die griechische Übersetzung so und bleibt selbst bei „Freund“. Auch Wenham und Alter übersetzen „Freund“.
+
+Schlagworte: Textvarianten
 
 ## Genesis 38,13
 
@@ -171,9 +206,9 @@ Schlagworte: Ortsangabe · Innere Rede
 **Für Fortgeschrittene**
 
 - **„Sie bedeckte *sich*“** (wattechas, וַתְּכַס): Piel ohne Objekt. Es ist hier rückbezüglich (Joüon S. 159). Der samaritanische Text hat dafür das Hitpael.
-- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Hitpael eines seltenen Verbs. Septuaginta und Peschitta verstehen: „Sie machte sich schön.“ Die sechs deutschen Übersetzer denken wie HALOT an ein Einhüllen. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
+- **„Sie verhüllte sich“** (wattit'allaf, וַתִּתְעַלָּף): Hitpael eines seltenen Verbs. Septuaginta und Peschitta verstehen: „Sie machte sich schön.“ An ein Einhüllen denken wie HALOT auch Hirsch, Buber-Rosenzweig, Alter und Wenham. Hamilton und die NEB übersetzen: „Sie *parfümierte* sich.“ Hamilton stützt sich auf ähnliche Wörter im Ugaritischen und Arabischen. Raschi zur Stelle nennt den Zweck: Jehuda sollte sie nicht erkennen.
 - **„Am Eingang von Enajim“** (petach enajim, פֶתַח עֵינַיִם): *Enajim* ist ein Ort. Das Wort heißt aber auch „Augen“, also „Öffnung der Augen“. Raschi zur Stelle denkt an eine Wegscheide, an der man die Augen aufmacht, um den Weg zu finden.
-- **Übersetzungen:** Ein Ort: Philippson, Goldschmidt, Buber-Rosenzweig („Zweibrunn“). Zwei Quellen: Zunz-Bibel („Doppelquelle“), denn *ajin* heißt auch „Quelle“. Eine Stelle mit freiem Blick: Hirsch („offene Aussicht“). Eine Wegscheide: Targum Onkelos und Peschitta. HALOT lässt offen, ob es ein Ortsname ist.
+- **Übersetzungen:** Ein *Ort*: Buber-Rosenzweig („Zweibrunn“, denn *ajin* heißt auch „Quelle“), Alter, Wenham, NIV, NRSV, NJPS. Eine Stelle mit *freiem Blick*: Hirsch („offene Aussicht“). Eine *Wegscheide*: Targum Onkelos, Peschitta, NEB und REB. Hamilton hört zweierlei zugleich: den Ort und eine Einladung, die Augen aufzumachen. HALOT lässt offen, ob es ein Ortsname ist.
 - **„Sie war ihm nicht gegeben worden“** (nittena, נִתְּנָה): Nifal. Das Passiv nennt den Verantwortlichen nicht. Jehuda nennt ihn in Vers 26 selbst.
 
 Schlagworte: Wortspiel · Seltene Wörter
@@ -188,6 +223,7 @@ Schlagworte: Wortspiel · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„*Denn* sie hatte ihr Gesicht bedeckt“** (ki chisseta, כִּי כִסְּתָה): Der Satz kann erklären, warum er sie für eine Prostituierte hielt. Er kann auch erklären, warum er sie nicht erkannte. **Davon hängt ab, ob der Schleier ein Zeichen des Gewerbes ist oder nur eine Verhüllung.** Vers 16 stützt die zweite Deutung: „denn er wusste nicht, dass …“. Auch die Septuaginta ergänzt hier: „und er erkannte sie nicht“. Raschi zur Stelle erklärt so: Für eine Prostituierte hielt Jehuda sie, weil sie an der Wegscheide *saß*.
+- **Übersetzungen:** „*Denn* sie hatte ihr Gesicht bedeckt“: Hirsch, Buber-Rosenzweig, Alter, Wenham, NIV. „*Obwohl* sie ihr Gesicht bedeckt hatte“: Hamilton, NEB. *Ki* kann beides heißen. Hamiltons Grund: Dass Prostituierte in Kenaan Schleier trugen, ist kaum zu belegen. Assyrische Gesetze verboten es ihnen sogar.
 
 Schlagworte: Übersetzungsfrage
 
@@ -222,7 +258,7 @@ Schlagworte: Seltene Wörter · Ellipse
 **Für Anfänger**
 
 - **„Dein Siegel“** (chotamcha, חֹתָמְךָ): Mit dem Siegel bestätigte man, wer man war. Man trug es an einer Schnur um den Hals. Sie ist das zweite Pfand (petil, פְּתִיל).
-- **Übersetzungen zu *petil*:** „Schnur“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Tuch“: Mendelssohn. Er folgt Targum Onkelos, und so versteht es auch Raschi zur Stelle: ein Gewand.
+- **Übersetzungen:** „*Schnur*“: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. Alter macht aus Siegel und Schnur *einen* Gegenstand, das Siegel an der Schnur. „*Gewand*“: Targum Onkelos, und so versteht es auch Raschi zur Stelle.
 - **„Dein Stab“** (mattecha, מַטְּךָ): *Matte* heißt „Stab“ und an anderen Stellen auch „Stamm“.
 
 **Für Fortgeschrittene**
@@ -261,10 +297,17 @@ Schlagworte: Seltene Wörter · Ellipse
 **Für Fortgeschrittene**
 
 - **Ein anderes Wort** (kedescha, קְדֵשָׁה): Jehuda hielt sie in Vers 15 für eine *sona*. Der Freund fragt nach einer *kedescha*. Das Wort kommt von „heilig“ (קדשׁ) und bedeutet eigentlich „Geweihte“. HALOT und viele andere denken an Prostitution im Dienst eines Heiligtums. Septuaginta und Peschitta sagen einfach „Hure“. In Hosea 4,14 stehen beide Wörter nebeneinander. Ob der Freund nur vornehmer spricht oder etwas anderes meint, sagt der Text nicht.
-- **Übersetzungen:** „Beischläferin“: Mendelssohn, Zunz-Bibel. „Buhlerin“ oder „Buhldirne“: Philippson, Hirsch. „Lustweib“: Goldschmidt. „Weihdirne“, damit das „heilig“ hörbar bleibt: Buber-Rosenzweig.
+- **Übersetzungen:** „*Buhlerin*“: Hirsch. Einfach „*Prostituierte*“: JB. „*Weihdirne*“, damit das „heilig“ hörbar bleibt: Buber-Rosenzweig. „*Heilige Frau*“, in Anführungszeichen: Wenham. „*Kultdirne*“: Alter, Hamilton, NJPS. Hamilton meint trotzdem, dass der Freund nur höflich redet. Mathews hält den Tempeldienst für möglich, aber nicht für erwiesen.
 - **„Enajim“** (עֵינַיִם): Die Endung sieht wie eine Zweizahl aus. Bei Ortsnamen ist sie nach Joüon eine Ortsendung (S. 253).
 
-Schlagworte: Wortwahl
+**Für Profis**
+
+- **Die Leute *ihres* Ortes oder *des* Ortes?**
+  - *Lesarten:* „Die Leute *ihres* Ortes“ (מקמה) steht im hebräischen Text. „Die Leute *des* Ortes“ (המקום) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* In Vers 22 steht im hebräischen Text selbst „die Leute *des* Ortes“. Vers 21 kann daran angeglichen worden sein.
+  - *Urteil:* Alter und Hamilton ziehen „des Ortes“ vor. Hamilton erwähnt Speiser, für den der Unterschied kleiner ist, als er aussieht: Der hebräische Artikel kann manchmal für „ihr“ stehen und umgekehrt.
+
+Schlagworte: Wortwahl · Textvarianten
 
 ## Genesis 38,22
 
@@ -316,7 +359,14 @@ Schlagworte: Zahlen · Textvarianten
 - **Dieselben Worte wie in 37,32:** Dort hielten die Brüder ihrem Vater Josefs Rock hin: „Erkenne doch!“ Jehuda war dabei. Schon der Talmud verbindet die beiden Stellen (Sota 10b). Auch die Masora stellt sie zusammen: „*Hakker na*: zweimal“ (London, Add. Ms. 15282).
 - **Zweimal „sie“, zweimal anders geschrieben:** Erst mit Waw, wie meist in der Tora, dann mit Jod. Gesprochen wird beides *hi*.
 
-Schlagworte: Leitwort · Partizip
+**Für Profis**
+
+- **Eine Schnur oder mehrere?**
+  - *Lesarten:* In Vers 18 gibt Jehuda *eine* Schnur (פתילך). Hier hat der hebräische Text die Mehrzahl, „die Schnüre“ (הפתילים). Der Samaritaner und die Septuaginta haben auch hier die Einzahl.
+  - *Wie kam es dazu?* Die Einzahl gleicht den Vers an Vers 18 an.
+  - *Urteil:* Wenham übersetzt die Mehrzahl. Hamilton erklärt sie: Vielleicht war die eine Schnur aus zwei Fäden gedreht. Das Wort kommt ja von „drehen“ (פתל).
+
+Schlagworte: Leitwort · Partizip · Textvarianten
 
 ## Genesis 38,26
 
@@ -328,7 +378,7 @@ Schlagworte: Leitwort · Partizip
 **Für Fortgeschrittene**
 
 - **„Sie ist gerechter *als ich*“ oder „sie ist im Recht *gegen mich*“** (zadeka mimmenni, צָדְקָה מִמֶּנִּי): *Min* bildet sonst den Vergleich. Gesenius sieht hier keinen Vergleich, sondern das Verhältnis zweier Gegner: Sie hat Recht, er nicht (Gesenius § 133l, ebenso Waltke S. 265). **Im ersten Fall vergleicht Jehuda zwei Schuldige, im zweiten spricht er Tamar frei.**
-- **Übersetzungen:** „Gerechter als ich“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ähnlich Buber-Rosenzweig („mehr als ich“) und HALOT. „Im Rechte gegen mich“: Goldschmidt.
+- **Übersetzungen:** „*Mehr* als ich“: Hirsch („gerechter als ich“), Buber-Rosenzweig, Alter („mehr im Recht“), NIV und HALOT. „Sie ist im Recht, *nicht ich*“: Wenham, Hamilton. Hamilton vergleicht Schauls Worte an David in 1 Samuel 24,18. Auch dort erkennt der Ankläger, dass der andere unschuldig ist und er selbst schuldig.
 - **Eine dritte Lesung:** Raschi zur Stelle trennt die Wörter: „Sie hat Recht. Von mir“, nämlich von mir ist sie schwanger. So übersetzt auch Targum Onkelos.
 - **„Denn darum“** (ki al ken, כִּי־עַל־כֵּן): Jehuda nennt seinen eigenen Fehler als Grund.
 - **„Er fuhr nicht fort“ oder „er hörte nicht auf“?** (we-lo jasaf, וְלֹא־יָסַף): Meist versteht man: Er schlief nicht mehr mit ihr. Daʿat Mikra nennt auch die Gegenmeinung: Er hörte nicht mehr damit auf. **Davon hängt ab, ob die beiden danach als Paar lebten.**
@@ -366,7 +416,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Was hast du *für dich* einen Riss gerissen!“** (ma parazta alecha parez, מַה־פָּרַצְתָּ עָלֶיךָ פָּרֶץ): Verb und Nomen haben dieselbe Wurzel. *Ma* kann fragen („warum?“) oder staunen („wie!“). Schwierig ist „*auf dir*“ (alecha). Es kann heißen: „für dich“ oder „auf dich komme es“. Der samaritanische Text hat „auf *uns*“.
-- **Übersetzungen:** *Auf dich* komme es: Mendelssohn („Auf dich kommt die Schuld“), Philippson („Ueber dich der Riß“). *Für dich*: Buber-Rosenzweig, ähnlich Hirsch („deinetwegen“). *Um dich herum*: Zunz-Bibel. Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
+- **Übersetzungen:** *Für dich*: Buber-Rosenzweig, Alter, Hamilton, ähnlich Hirsch („deinetwegen“). *Auf dich*: Wenham und der griechische Übersetzer Aquila. Luzzatto teilt den Satz nach den Akzenten: „Warum bist du durchgebrochen? Die Verantwortung liegt bei dir.“ **Davon hängt ab, ob die Hebamme schilt oder nur staunt.**
 - **„Als er seine Hand zurückzog“** (ke-meschiw, כְּמֵשִׁיב): *Ke-* steht sonst vor einem Infinitiv, hier vor einem Partizip (Gesenius § 164g). Das Partizip passt zu einer Bewegung, die noch im Gang ist. So Hirsch: „Kaum aber wollte er seine Hand zurückziehen“. Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -380,6 +430,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Ein Name ohne Erklärung:** Bei Perez erklärt der Text den Namen, bei Serach nicht. Raschi zur Stelle denkt an das Leuchten des roten Fadens.
-- **„Er nannte“** (wajikra, וַיִּקְרָא): Bei beiden Zwillingen steht „*er* nannte“. Man kann Jehuda einsetzen, wie Zunz-Bibel, Philippson und Hirsch, oder „man nannte“ verstehen, wie Mendelssohn, Goldschmidt und Buber-Rosenzweig. Der samaritanische Text hat beide Male „*sie* nannte“.
+- **„Er nannte“** (wajikra, וַיִּקְרָא): Bei beiden Zwillingen steht „*er* nannte“. Der samaritanische Text hat beide Male „*sie* nannte“ (vgl. Vers 3).
+- **Übersetzungen:** *Jehuda* gibt den Namen: Hirsch. *Man* gibt ihn: Buber-Rosenzweig, Wenham, Hamilton. *Sie*, also Tamar: Alter. Hamilton denkt eher an die Hebamme als an Jehuda, der nach Vers 26 nicht mehr vorkommt.
 
 Schlagworte: Namen

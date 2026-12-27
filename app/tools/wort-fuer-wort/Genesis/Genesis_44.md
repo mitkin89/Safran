@@ -56,12 +56,19 @@
 
 **Für Fortgeschrittene**
 
-- **„Dieser“** (se, זֶה): Der Verwalter soll vom Kelch reden, ohne ihn zu nennen. Er tut so, als wüssten die Brüder Bescheid. Die Septuaginta füllt die Lücke. Sie stellt eine Frage voran: „Warum habt ihr meinen silbernen Becher gestohlen?“
+- **„Dieser“** (se, זֶה): Der Verwalter soll vom Kelch reden, ohne ihn zu nennen. Er tut so, als wüssten die Brüder Bescheid. Die Septuaginta füllt die Lücke (siehe unten).
 - **„*Mit* ihm“ oder „*über* ihn“?** (bo, בּוֹ): Entweder wahrsagt er *mit Hilfe* des Kelches. Das zweite *bo* gleicht dann dem ersten. HALOT versteht es so und verweist auf das Wahrsagen aus Bechern in Babylonien. Sprachlich möglich ist auch „er würde *seinetwegen* Zeichen deuten“, also den Diebstahl herausfinden. Luzzatto sagt: Das Verb meint immer, ein *Ereignis* als Vorzeichen zu nehmen. Der Verlust des Kelches wäre also ein böses Zeichen. **Davon hängt ab, ob der Kelch als Werkzeug des Wahrsagens gilt.**
-- **Übersetzungen:** Der Kelch dient dem *Wahrsagen*: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig („Ahnung zu erahnen pflegt“), ähnlich Hirsch („Ahnungsglauben an ihn“). Er *findet* den Diebstahl *heraus*: Mendelssohn („die Wahrheit schon herausbringen“), ähnlich Philippson.
+- **Übersetzungen:** Der Kelch dient dem *Wahrsagen*: Alter, Wenham, Hamilton, Buber-Rosenzweig („Ahnung zu erahnen pflegt“), ähnlich Hirsch („Ahnungsglauben an ihn“). Josef *prüft* damit sorgfältig: Targum Onkelos. Der Targum will ihn nicht mit einem Brauch verbinden, den die Tora verbietet (Hamilton).
 - **„Ihr habt schlecht gemacht, was ihr getan habt“** (hare'otem, הֲרֵעֹתֶם): Dieselbe Form wie Jaakows Vorwurf in 43,6.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **Fehlt ein Satz über den Becher?**
+  - *Lesarten:* Der hebräische Text sagt nur „*dieser*“ und nennt den Kelch nicht. In der Septuaginta geht eine Frage voraus: „Warum habt ihr meinen silbernen Becher gestohlen?“ Die Peschitta schreibt: „Dies ist *der Becher*“.
+  - *Wie kam es dazu?* Das „dieser“ hängt in der Luft. Entweder fiel ein Satz aus, oder die Übersetzer halfen ihren Lesern.
+  - *Urteil:* C. Westermann und J. Barr halten die Frage für ursprünglich, Hamilton eher nicht. Alter erklärt den hebräischen Text: Der Verwalter tut so, als wüsste jeder, worum es geht. **Ohne den Satz erfahren die Brüder zuerst nicht, was man ihnen vorwirft.**
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Genesis 44,6
 
@@ -83,6 +90,7 @@ Schlagworte: Übersetzungsfrage
 
 - **„Warum redet *mein Herr*?“** Die höfliche Anrede steht in der dritten Person. Die Frage will keinen Grund wissen. Sie sagt: Dafür gibt es keinen Anlass (vgl. Joüon S. 573).
 - **„Solche Worte … solch eine Tat“** (ka-dewarim, ka-dawar, כַּדְּבָרִים, כַּדָּבָר): „Wie diese Worte“ ist die hebräische Art, „solche“ zu sagen (Joüon S. 513). *Dawar* heißt zuerst „Wort“ und dann „Sache“.
+- **Übersetzungen:** „*Fern* sei es“: Buber-Rosenzweig („weitab“), Alter. „*Entweihung* wäre es“: Hirsch, Hamilton. Hamilton folgt J. Milgrom: Das Wort leitet einen Schwur ein, und wer ihn bricht, entweiht etwas Heiliges.
 
 ## Genesis 44,8
 
@@ -107,7 +115,14 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„Bei wem er gefunden wird“** (ascher … itto, אֲשֶׁר … אִתּוֹ): *Ascher* steht allein und heißt „derjenige, bei dem“ (Gesenius § 138f). Fast so sprach Jaakow in 31,32, als die Hausgötter gesucht wurden. Waltke nennt diese beiden Stellen als seltene Fälle (S. 334 Anm.).
-- **„*Und* er stirbt“** (wa-met, וָמֵת): Das „und“ eröffnet den Hauptsatz: „*so* soll er sterben“ (Gesenius § 112ii). Der samaritanische Text hat „er soll getötet werden“.
+- **„*Und* er stirbt“** (wa-met, וָמֵת): Das „und“ eröffnet den Hauptsatz: „*so* soll er sterben“ (Gesenius § 112ii). Eine andere Lesart steht unten.
+
+**Für Profis**
+
+- **„Er sterbe“ oder „er werde getötet“?**
+  - *Lesarten:* „So soll er *sterben*“ (ומת) steht im hebräischen Text. „Er soll *getötet werden*“ (יומת) hat der Samaritaner, ähnlich Targum Onkelos.
+  - *Wie kam es dazu?* „Er soll getötet werden“ klingt wie ein Satz aus den Gesetzen der Tora. In der Schrift ist es nur ein Jod mehr am Wortanfang.
+  - *Urteil:* Hamilton übersetzt den hebräischen Text. Zu Onkelos bemerkt er: Aus einer Verwünschung wird so eine Strafe für Diebstahl. **Der hebräische Text sagt nicht, wer den Dieb töten soll.**
 
 Schlagworte: Waw · Textvarianten
 
@@ -120,7 +135,7 @@ Schlagworte: Waw · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Gut, wie ihr sagt, so sei es“** (gam atta, גַּם־עַתָּה): Der Verwalter stimmt zu und mildert zugleich. Aus „er stirbt“ wird „er wird mein Knecht“. Aus „wir alle Knechte“ wird „ihr seid frei“.
-- **Übersetzungen:** Er *stimmt zu*, „so sei es“: Zunz-Bibel, Philippson, Goldschmidt. Er *stellt fest*, was eigentlich gilt: Hirsch („ist es so, wie ihr sagt“). Raschi zur Stelle erklärt es ebenso: Nach dem Recht wären alle haftbar, er aber will milder verfahren.
+- **Übersetzungen:** Er *stimmt zu*, „so sei es“: Alter, Wenham, ähnlich Hamilton. Er *stellt fest*, was eigentlich gilt: Hirsch („ist es so, wie ihr sagt“). Raschi zur Stelle erklärt es ebenso: Nach dem Recht wären alle haftbar, er aber will milder verfahren.
 - **Ohne „und“:** Der Bedingungssatz ist fast derselbe wie in Vers 9. Vor „er wird mir Knecht sein“ steht aber kein Waw. Joüon erklärt es mit der Kürze des Vordersatzes (S. 609).
 
 ## Genesis 44,11
@@ -208,6 +223,7 @@ Schlagworte: Übersetzungsfrage · Hitpael
 
 - **„*Der Mann*, bei dem …, *er* wird mein Knecht“:** Der Schuldige steht voran und wird mit „er“ (hu, הוּא) noch einmal aufgenommen. Ebenso betont folgt „*ihr* aber“ (we-attem, וְאַתֶּם). So trennt Josef, was Jehuda eben verbunden hat.
 - **„Zu eurem Vater“:** Das Wort „Vater“ kehrt in Jehudas Antwort immer wieder.
+- **Übersetzungen:** „In *Frieden*“: Buber-Rosenzweig, Alter, Wenham. „*Unbehelligt*“: Hamilton, ähnlich E. A. Speiser. „*Zum* Frieden“: Hirsch. Er bildet das *le-* genau nach.
 
 ## Genesis 44,18
 
@@ -258,6 +274,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Ich will mein Auge auf ihn richten“** (we-asima eni alaw, וְאָשִׂימָה עֵינִי עָלָיו): HALOT versteht nur: den Blick auf ihn richten. In Jeremia 39,12 steht fast dieselbe Wendung für „sich um jemanden kümmern“. Hört man das hier mit, dann erinnert Jehuda Josef an ein Versprechen.
+- **Übersetzungen:** Den *Blick* auf ihn richten: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Sich um ihn *kümmern*: Wenham, wie schon die Septuaginta. Sein Grund: Die Wendung drückt sonst meist Wohlwollen aus.
 
 ## Genesis 44,22
 
@@ -269,7 +286,7 @@ Schlagworte: Textvarianten
 
 - **Bedingung ohne „wenn“** (we-asaw … wa-met, וְעָזַב … וָמֵת): Wörtlich „und er verlässt seinen Vater, und er stirbt“. Zwei Sätze mit „und“ bilden zusammen ein „wenn, dann“ (Joüon S. 591).
 - **Wer stirbt?** Das Verb nennt kein Subjekt. Waltke versteht: der Vater (S. 531). Dafür spricht Vers 31. Raschi zur Stelle versteht: der Junge, denn auch seine Mutter starb unterwegs. **Davon hängt ab, um wessen Leben die Brüder damals fürchteten.**
-- **Übersetzungen:** Der *Vater*: Philippson („so stürbe der“), Buber-Rosenzweig („der stürbe“). „Er“, also offen: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
+- **Übersetzungen:** Der *Vater*: Buber-Rosenzweig („der stürbe“), Wenham, Hamilton. „*Er*“, also offen: Hirsch, Alter. Alter hält das für Absicht: Jehuda überlässt es Josef, an wen er denkt.
 
 Schlagworte: Übersetzungsfrage · Bedingungssatz
 
@@ -367,6 +384,7 @@ Schlagworte: Bedingungssatz
 
 - **„*Seine* Seele an *seine* Seele“** (nafscho … be-nafscho, נַפְשׁוֹ … בְנַפְשׁוֹ): Zweimal dasselbe „seine“. Wer an wem hängt, bleibt offen, und gerade so sagt der Satz die enge Verbindung aus. Targum Onkelos und Peschitta lösen das Bild auf: „Seine Seele ist ihm lieb wie seine eigene.“ Ähnlich heißt es in 1 Samuel 18,1 von Jehonatan und Dawid.
 - **Der Satz ist noch nicht zu Ende:** Vers 30 gibt nur die Umstände an. Die Folge kommt in Vers 31.
+- **Übersetzungen:** Verbunden sind zwei „*Seelen*“: Hirsch, Buber-Rosenzweig. Es sind zwei „*Leben*“: Alter, Wenham, Hamilton. *Nefesch* heißt beides.
 
 Schlagworte: Bildsprache
 
@@ -380,7 +398,16 @@ Schlagworte: Bildsprache
 **Für Fortgeschrittene**
 
 - **„Dann stirbt er“** (wa-met, וָמֵת): Hier ist klar der Vater gemeint. Das hilft bei der Frage in Vers 22.
-- **„Dass der Junge nicht da ist“** (en ha-naar, אֵין הַנַּעַר): Der samaritanische Text, die Septuaginta und die Peschitta ergänzen „bei uns“, wie in Vers 30.
+- **„Dass der Junge nicht da ist“** (en ha-naar, אֵין הַנַּעַר): Andere alte Texte haben dazu „bei uns“ (siehe unten).
+
+**Für Profis**
+
+- **„Nicht da“ oder „nicht *bei uns*“?**
+  - *Lesarten:* „Dass der Junge nicht da ist“ steht im hebräischen Text. „Nicht *bei uns*“ (אתנו) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Entweder fiel das kurze Wort aus. Oder es wurde aus Vers 30 ergänzt, wo es im selben Zusammenhang steht.
+  - *Urteil:* Alter übersetzt „nicht bei uns“. Wenham bleibt beim hebräischen Text: Schon die Wortstellung sagt, dass der Junge *fehlt*, und nicht, dass es ihn nicht mehr gibt.
+
+Schlagworte: Textvarianten
 
 ## Genesis 44,32
 
@@ -418,7 +445,7 @@ Schlagworte: Jussiv · Höfliche Rede
 
 - **„Und der Junge ist nicht bei mir“** (we-ha-naar, וְהַנַּעַר): Ein Umstandssatz: „*während* der Junge nicht bei mir ist“ (Joüon S. 566).
 - **„Dass ich nur nicht das Unheil ansehe!“** (pen er'e, פֶּן אֶרְאֶה): *Pen* braucht sonst einen Satz davor. Hier fehlt er. Das Wort nennt eine Folge, die der Sprecher fürchtet oder abwehrt.
-- **Übersetzungen:** *Abwehr*, „dass ich es nicht ansehe“: Zunz-Bibel, Philippson, ähnlich Mendelssohn. *Folge*, „ich müsste es ansehen“: Goldschmidt, Buber-Rosenzweig. Als *Frage*: Hirsch.
+- **Übersetzungen:** *Abwehr*, „lass mich das Unheil nicht sehen“: Alter. *Folge*, „ich müsste es ansehen“: Buber-Rosenzweig. Als *Frage*: Hirsch, Wenham. „Ich *könnte* es nicht ansehen“: Hamilton.
 - **Das letzte Wort:** Die Rede endet mit „mein Vater“. In den Versen 19 bis 34 fällt das Wort „Vater“ vierzehnmal.
 
 Schlagworte: Stil

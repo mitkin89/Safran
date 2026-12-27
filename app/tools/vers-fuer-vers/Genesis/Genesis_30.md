@@ -1,8 +1,10 @@
 # Genesis 30 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Der erste Teil erzählt vom Wettstreit der Schwestern Rachel und Lea und von der Geburt weiterer acht Kinder Jaakows. Er endet mit Josef, dem lange ersehnten Sohn Rachels. Im zweiten Teil handelt Jaakow mit Lawan einen neuen Lohn aus und wird reich. Beide Teile führen zu derselben Frage: Was bewirken menschliche Mittel, und was kommt von Gott?
+
+- *Was hält die Szenen zusammen?* Das Wort „sehen“ (רָאָה). Der Ewige sah, dass Lea ungeliebt war (29,31), Rachel sah, dass sie keine Kinder bekam (30,1), Lea sah, dass sie nicht mehr gebar (30,9). Wenn Gott sieht, hilft er; wenn die Schwestern sehen, wächst der Streit (Wenham). Die letzte Szene beginnt anders: „Gott gedachte“ (וַיִּזְכֹּר, V. 22). Damit umschließt Gottes Handeln den ganzen Streit (Mathews).
 
 **1 Rachel bleibt kinderlos und verlangt von Jaakow Söhne.**
 Kinderlosigkeit galt als Schande, und der Anblick der Schwester verschärft den Schmerz (Sarna). Das hebräische Wort für Rachels Neid (וַתְּקַנֵּא) muss keine Feindschaft bedeuten: Sie möchte haben, was die andere hat (I. S. Reggio bei Daʿat Mikra). Es sind die ersten Worte Rachels, die der Text wiedergibt. Sie klingen so ungeduldig wie die Esaws in 25,32. Dass sie vom Sterben spricht, weist vielleicht schon auf ihren frühen Tod voraus (Alter). Sie verlangt „Söhne“ (בָנִים), nicht einen Sohn. Zwei wird sie bekommen, und die Geburt des zweiten kostet sie das Leben (Alter). Daʿat Mikra schlägt den Bogen noch weiter, bis zu Jirmejahu, bei dem Rachel um ihre Kinder weint und Gott ihr die Heimkehr zusagt (Jer 31,15–17).
@@ -16,6 +18,8 @@ Nur Gott entscheidet darüber, wer Kinder bekommt (Sarna). Mit derselben Frage w
 **3 Rachel gibt ihm ihre Magd Bilha.**
 Sie handelt wie einst Sara mit Hagar (16,2). „Auf meinen Knien gebären“ (וְתֵלֵד עַל־בִּרְכַּי) bezieht sich auf eine Geste, mit der man ein Kind als das eigene annahm (Alter, Sarna). Sarna belegt sie aus hethitischen und griechischen Quellen. Sie kehrt bei Josef wieder (50,23). Das Knie galt als Sitz der Zeugungskraft; das akkadische Wort dafür kann auch die Geschlechtsteile umschreiben (Sarna). Luzzatto versteht die Worte so, dass Rachel die Kinder wie eigene aufziehen will. „Ich werde aufgebaut“ (וְאִבָּנֶה) spielt auf das hebräische Wort für „Sohn“ (בֵּן) an (Alter). Sara hatte „vielleicht“ (אוּלַי) gesagt, denn sie war alt. Die junge Rachel spricht ohne Vorbehalt (Daʿat Mikra).
 - *Zum Hintergrund:* Auch in Nuzi (um 1500 v.) konnte eine kinderlose Frau ihrem Mann eine Magd geben, und die Gesetze Hammurabis (§§ 144–146) kennen eine ähnliche Lösung für Priesterinnen. Der Brauch reicht bis ins 19. Jahrhundert v. zurück (Kitchen; siehe zu 16,2).
+- *Ist das eine Adoption?* Viele nennen es so. M. J. Selman (bei Mathews) verweist auf hurritische und neuassyrische Texte. Nach ihnen sagte die Wendung nur, dass die Familie das Kind annimmt.
+- *Warum gerade „Knie“ (בִּרְכַּי)?* Hamilton hört ein Wortspiel: „Knie“ (בֶּרֶךְ) und „Segen“ (בְּרָכָה) klingen ähnlich. Jaakow hat den Segen, Rachel hat nur die Knie und wünscht sich, dass auch auf ihnen etwas vom Segen liegt.
 
 **4–5 Bilha wird Jaakows Frau und bekommt einen Sohn.**
 Der Text nennt die Mägde einmal „Frau“ (אִשָּׁה), einmal „Nebenfrau“ (פִּילֶגֶשׁ). Sarna erklärt das so: Den Unterschied machte der Brautpreis, und im Sprachgebrauch achtete man später kaum noch darauf. Daʿat Mikra nennt auch die Erklärung, dass die Mägde freigelassen wurden, damit ihre Söhne als Freie galten. Chajim ben Attar, den es anführt, liest das aus der Wortwahl: „Meine Magd“ (אֲמָתִי) sagt Rachel nur, bevor sie Bilha zur Frau gibt.
@@ -23,6 +27,7 @@ Der Text nennt die Mägde einmal „Frau“ (אִשָּׁה), einmal „Nebenfra
 
 **6 Dan: „Gott hat mir Recht verschafft.“**
 Der Name (דָּן) kommt vom Verb für „richten“ (דִּין). Rachel sieht in der Geburt ein Urteil zu ihren Gunsten (Alter, Sarna). Nach Sarna könnte in ihren Worten eine Gebetsformel nachklingen (vgl. Ps 54,3–4). Jaakow greift die Deutung in seinem Segen auf (49,16; Daʿat Mikra). Daʿat Mikra hört auch ein Eingeständnis: Weil sie an der Täuschung ihres Vaters beteiligt war, hätte sie Strafe verdient. Sie spricht deshalb nicht vom „Ewigen“ (יְהוָה), sondern von „Gott“ (אֱלֹהִים), dem Namen, der das strenge Recht ausdrückt.
+- *Gab es solche Namen auch bei den Nachbarn?* Ja. Im Akkadischen heißt ein Mann „Schamasch hat mir Recht verschafft“, mit demselben Verb und dem Namen des Sonnengottes. Wenham hält „Dan“ für die Kurzform eines Namens wie „Daniel“ (דָּנִיֵּאל), „Gott hat gerichtet“. Rachels Erklärung trifft also wohl auch die Herkunft.
 
 **7–8 Naftali: der Ringkampf mit der Schwester.**
 Bilha heißt auch jetzt noch „Magd Rachels“. Anders als Hagar überhebt sie sich nach der Geburt nicht über ihre Herrin (Daʿat Mikra).
@@ -42,6 +47,7 @@ Sie hat bereits vier Söhne. Ihr Grund wird nicht genannt.
 **12–13 Ascher: „Die Frauen preisen mich glücklich.“**
 Der Name (אָשֵׁר) gehört zu einem hebräischen Wort für „glücklich“ (אַשְׁרֵי). Lea erwartet, dass andere Frauen sie beneiden oder beglückwünschen (Luzzatto). Daʿat Mikra vergleicht Hld 6,9, wo die Mädchen die Freundin glücklich preisen. Beide Namen der Silpa-Söhne sagen also fast dasselbe (Alter).
 - *Zum Hintergrund:* In einer ägyptischen Liste semitischer Sklaven aus dem 18. Jahrhundert v. steht eine weibliche Form des Namens (Sarna). Kitchen nennt aus einem ägyptischen Papyrus jener Zeit auch Namen, die mit „Jaakow“ und „Jissachar“ verwandt sind.
+- *Warum nennt Lea bei Gad und Ascher Gott nicht?* Mathews vermutet Vorsicht. Beide Namen erinnern an fremde Götter: „Gad“ an den Glücksgott (Jes 65,11) und an den Ort Baal-Gad (Jos 11,17), „Ascher“ an die kanaanäische Göttin Aschera oder den assyrischen Gott Assur. Wer hier von Gott gesprochen hätte, wäre leicht missverstanden worden.
 
 **14 Reuwen findet Dudaim auf dem Feld, und Rachel bittet darum.**
 Die Weizenernte liegt etwa im Mai (Sarna). Reuwen ist vermutlich erst vier oder fünf Jahre alt (Daʿat Mikra). Dass er den Fund seiner Mutter bringt, werten die Weisen als Zeichen von Achtung (Daʿat Mikra). Die Szene unterbricht die Reihe der Geburten und hält so die Aufmerksamkeit wach (Sarna). Dass Hirten auch bei der Feldarbeit halfen, ist aus Mari bekannt (Sarna).
@@ -49,15 +55,19 @@ Die Weizenernte liegt etwa im Mai (Sarna). Reuwen ist vermutlich erst vier oder 
 - *Wie sieht die Alraune aus?* Sie wächst in den meisten Gegenden des Landes Israel wild. Große Blätter liegen wie ein Trichter dicht am Boden, in der Mitte sprießen violette Blüten, die an Glocken erinnern. Die Blüte beginnt im Monat Schwat, mitten im Winter. Zur Zeit der Weizenernte sind die Früchte reif, gelb und wie kleine Tomaten; das passt genau zu diesem Vers. Schon Onkelos dachte an diese Pflanze. Im Talmud wird daneben der Jasmin genannt (Sanhedrin 99b; Olam ha-Tanach).
 - *Was will Rachel damit?* Man schrieb der Alraune zu, dass sie Liebe weckt und fruchtbar macht. Schon der hebräische Name (דוּדָאִים) klingt an ein Wort für „Liebe“ (דֹּדִים) an, und im Hohelied stehen beide nebeneinander (Hld 7,13–14; Alter, Sarna). Aphrodite trug bei den Griechen einen Beinamen nach dieser Pflanze (Sarna). Alter und Daʿat Mikra nehmen an, dass Rachel auf ein Kind hofft. Luzzatto lehnt einen Liebeszauber ab, denn geliebt wurde sie ja schon, und dass Jaakow etwas davon trinken musste, steht nirgends. Er neigt zu Ramban, nach dem es um den Duft ging. Als fruchtbar machend galt die Wurzel, Reuwen aber brachte nach Ramban nur die oberen Teile mit.
 - *Hilft die Pflanze?* Der Fortgang spricht dagegen. Lea gibt sie weg und bekommt drei Kinder, Rachel behält sie und muss weiter warten (Sarna, ähnlich Daʿat Mikra). Zudem wird Gott in den Versen bis zur Geburt Josefs siebenmal genannt. Sarna hält das kaum für Zufall: Der Text weist den Aberglauben stillschweigend zurück.
+- *Wuchs die Alraune überhaupt bei Haran?* Der Botaniker M. Zohary bezweifelt es, denn in Mesopotamien kam sie nie vor. Wenham antwortet mit F. Delitzsch: In Syrien gibt es sie, und Haran liegt nicht weit davon.
+- *Kannten auch andere Völker die Pflanze?* In Ägypten zog man sie in den Gärten der Vornehmen. Auf Bildern der 18. Dynastie schmückt sie oft die Königsfamilie. K. Bosse-Griffiths (bei Mathews) versteht sie dort als Zeichen für Liebeskraft und Fruchtbarkeit des Königspaares.
 
 **15 Die Schwestern handeln eine Nacht gegen die Dudaim aus.**
 Zum ersten Mal hört man die beiden miteinander reden, und das Gespräch ist bitter (Alter). Lea wirft Rachel vor, ihr den Mann genommen zu haben. Damit vergisst sie, was Rachel für sie getan hat (Daʿat Mikra). Wie zwischen Jaakow und Esaw wird ein Vorrecht gegen etwas Pflanzliches getauscht, nur gibt es diesmal die Jüngere her (Alter). Sarna hört auch im Verb „liegen“ (יִשְׁכַּב) einen Missklang: Zärtlich ist es in der Genesis nirgends gemeint. Zu Leas Vorwurf bemerkt auch Grumet, dass es eher umgekehrt war: Sie hatte Rachels Mann bekommen.
+- *Hatte Lea ein Recht auf ihren Mann?* Nach der üblichen Auslegung von Ex 21,10 darf ein Mann seiner Frau die eheliche Gemeinschaft nicht entziehen. Wenham sieht Leas Zorn deshalb als berechtigt an. Auch Rachel scheint das zu spüren, denn sie widerspricht nicht, sondern macht sofort ein Angebot.
 
 **16 Lea geht Jaakow entgegen: „Zu mir sollst du kommen.“**
 Gemeint ist ihr Zelt, denn jede der Frauen hatte ein eigenes (Luzzatto, Daʿat Mikra). „Gemietet“ (שָׂכֹר שְׂכַרְתִּיךָ) hat sie ihn, weil er sonst meist bei Rachel wohnte und diese für den Verzicht bezahlt wurde (Luzzatto).
 - *Warum geht sie hinaus?* Daʿat Mikra führt Radak an: Sie wollte vermeiden, dass Jaakow erst Rachels Zelt betritt und von dort weggeholt werden muss.
 - *Was sagt das über Jaakow?* Er fügt sich wortlos, wie schon bei Bilha. Aus Leas Wortwahl schließt Alter, dass er sie bis dahin gemieden hat. Grumet sieht eine Umkehrung der ersten zwanzig Generationen. Dort kommen Frauen fast nur vor, weil sie Kinder gebären; hier verfügen die Frauen über Jaakow, ohne ihn zu fragen. Über seine Arbeit bestimmt Lawan, über seine Nächte bestimmen die Schwestern.
 - *Warum erzählt die Tora etwas so Privates?* Ovadja Sforno sieht darin die Lauterkeit der Eltern Israels: Es geht ihnen um Kinder, nicht um Lust, und Lea nimmt der Schwester nichts gegen deren Willen. Auch der Talmud lobt sie. Eine Frau, die ihren Mann so bittet, bekomme Söhne von besonderer Einsicht, wie sie später dem Stamm Jissachar nachgesagt wird (1 Chr 12,33; beide bei Daʿat Mikra).
+- *Warum „gemietet“ und nicht „gekauft“?* D. Daube (bei Hamilton) erklärt: Gemietet wird nur auf Zeit. Schon Lawan hatte aus der Verwandtschaft ein Geschäft um „Lohn“ gemacht (שָׂכָר, 29,15). Nun handelt seine Tochter ebenso, und Jaakow wird auch in der eigenen Familie zur Ware (Wenham).
 
 **17–18 Jissachar: „Gott hat mir meinen Lohn gegeben.“**
 Gott erhört Lea. Nach dem Text führt also nicht die Pflanze zur Geburt, sondern Gott. In dem Namen steckt das Wort „Lohn“ (שָׂכָר).
@@ -82,11 +92,14 @@ Der Name wird nicht erklärt. Eine Schwangerschaft wird ebenfalls nicht erwähnt
 **23–24 Josef: genommen und hinzugefügt.**
 Rachel deutet den Namen doppelt. „Asaf“ (אָסַף) blickt zurück: Gott hat ihre Schande weggenommen. „Josef“ (יֹסֵף) blickt voraus: Er möge noch einen Sohn hinzufügen (Alter, Sarna). Zuerst sagt sie „Gott“ (אֱלֹהִים), dann „der Ewige“ (יְהוָה). Daʿat Mikra sieht darin den Übergang vom strengen Recht zur Barmherzigkeit. Sarna achtet auf den Rahmen: Der ganze Geburtsbericht beginnt und endet mit dem Namen „der Ewige“ (29,31; 30,24). Nach Luzzatto gab sie dem Namen den zweiten Sinn, um nicht an ihren Kummer zu erinnern. Ihre Bitte wird erfüllt, aber bei der Geburt dieses zweiten Sohnes stirbt sie (35,18; Alter).
 - *Warum bittet sie nur um einen?* Die Weisen halten sie für eine Prophetin: Sie wusste, dass zu den zwölf Söhnen nur noch einer fehlte. Radak liest bescheidener: wenigstens noch einen (beide bei Daʿat Mikra).
+- *Wie groß war die Schande?* Dieselben Worte, „die Schmach wegnehmen“ (אָסַף חֶרְפָּה), stehen noch in Jes 4,1. Dort sind nach einem Krieg so wenige Männer übrig, dass sieben Frauen einen einzigen bitten, ihre Schmach wegzunehmen (Hamilton).
 
 **25 Nach Josefs Geburt will Jaakow nach Hause.**
 Die zweiten sieben Dienstjahre sind um (Daʿat Mikra). Alter rechnet wegen der vielen Geburten sogar mit einigen Jahren mehr. Gottes Zusage zahlreicher Nachkommen beginnt sich zu erfüllen, nun steht die versprochene Heimkehr an (28,15; Sarna).
 - *Warum gerade jetzt?* Daʿat Mikra führt Radak an: Solange Rachel kein Kind hatte, hätte Lawan sie zurückhalten können. Es vermutet weiter, dass Jaakow lange auf eine Nachricht seiner Mutter gewartet hatte, die ihn rufen wollte (27,45). Sein „Schick mich fort“ (שַׁלְּחֵנִי) nimmt das Verb auf, mit dem sie diese Nachricht angekündigt hatte.
 - *Warum „an meinen Ort und in mein Land“ (אֶל־מְקוֹמִי וּלְאַרְצִי)?* Er hat in Haran geheiratet und Kinder bekommen, und doch ist nur Kanaan seine Heimat (Daʿat Mikra). Grumet hört in „mein Ort“ dagegen, wie blass die Erinnerung geworden ist. Von Vaterhaus und Verheißung sagt Jaakow nichts.
+- *Passen so viele Geburten in sieben Jahre?* Lea bekommt in dieser Zeit sieben Kinder und hat dazwischen noch eine Pause. Wenham findet das sehr eng und hält die Jahreszahlen vielleicht für gerundet. Hamilton achtet auf die Zahl selbst: Sieben Jahre dient Jaakow für Rachel, und sieben Kinder schenkt ihm Lea.
+- *An welchen „Ort“ denkt er?* Lawan sagte „an unserem Ort“ (בִּמְקוֹמֵנוּ, 29,26), Jaakow sagt „mein Ort“. Nach all den Jahren ist er in Haran also fremd geblieben. Mathews erwägt, dass er Bet-El meint. Dort fiel das Wort „Ort“ (מָקוֹם) mehrmals (28,11–19), und dort versprach ihm Gott die Heimkehr.
 
 **26 Er fordert seine Frauen und Kinder.**
 Mehrmals betont er, wie er gedient hat (Alter, Daʿat Mikra). Sarna erklärt den rechtlichen Hintergrund. Jaakow hat eine Schuld abgearbeitet. Wer seinen Dienst beendet, soll nicht mit leeren Händen gehen (vgl. Dtn 15,13–14). Auch das Verb „fortschicken“ (שַׁלְּחֵנִי) gebraucht man für das Freilassen eines Dieners. Lawan versteht den Wink und fragt darum gleich nach dem Lohn (Sarna). Die Kinder nennt er, weil bei einem Sklaven Frau und Nachkommen dem Herrn gehörten (Ex 21,4). Er macht klar, dass das für ihn nicht gilt.
@@ -96,9 +109,11 @@ Mehrmals betont er, wie er gedient hat (Alter, Daʿat Mikra). Sarna erklärt den
 Dasselbe wird von Potifar und Josef erzählt (39,5; Daʿat Mikra).
 Auf die höfliche Einleitung folgt keine Bitte. Luzzatto ergänzt sie: „Geh nicht von mir weg.“ Alter erwägt ein Zögern, weil Lawan weiß, dass er Jaakow etwas schuldet.
 - *Was heißt „nichaschti“ (נִחַשְׁתִּי)?* Sonst bedeutet es „durch Wahrsagen erfahren“. So versteht es Daʿat Mikra und denkt dabei an die Terafim, die Rachel später mitnimmt (31,19). Wahrsagen war bei den Aramäern verbreitet; aus Aram holt man später auch Bilam (Num 23,7), der gestehen muss, dass es gegen Jaakow nichts ausrichtet (נַחַשׁ, Num 23,23; Daʿat Mikra). Alter und Sarna halten das hier für unpassend. Einleuchtender finden sie eine Verbindung mit dem Akkadischen: „Ich bin reich geworden.“
+- *Hat Lawan wirklich ein Orakel befragt?* Wenham hält es für unwahrscheinlich: Wem es gut geht, der hat keinen Anlass dazu. Mathews bleibt beim Wahrsagen, traut Lawan aber nicht. Der Mann könne auch schwindeln, um Jaakow zu schmeicheln. Auffällig sei, wie leicht er Wahrsagerei und den Namen des Ewigen verbindet, obwohl die Tora sie streng verbietet (Dtn 18,10).
 
 **28 „Nenne mir deinen Lohn.“**
 Lawan übergeht den Wunsch nach Abreise und tut so, als wolle Jaakow nur um künftigen Lohn verhandeln (Sarna). Grumet hört in „nenne“ (nokva, נָקְבָה) einen Anklang an „weiblich“ (nekeva, נְקֵבָה): Als Jaakow zuletzt seinen Lohn bestimmen durfte, wählte er Rachel und diente vierzehn Jahre. Die Höhe des Lohns ist Lawan nach Grumet gleichgültig, denn er will vor allem Jaakow behalten.
+- *Ist das Angebot großzügig?* Es klingt nur so. Wenham rechnet nach: Vierzehn Jahre waren der Preis für zwei Frauen, und die hat Jaakow bekommen. Lawan schuldet ihm nach dem Vertrag also nichts. Wer mehr will, muss länger bleiben. In der freundlichen Frage steckt demnach ein Nein zur Abreise.
 
 **29–30 Jaakow erinnert an seine Leistung.**
 Statt einen Preis zu nennen, stellt er fest, was Lawan ihm verdankt. Aus wenigem Vieh ist eine große Menge geworden (Alter, Sarna). Den Erfolg schreibt er Gott zu, aber Gottes Segen kam eben mit ihm. D. Hoffmann, den Daʿat Mikra anführt, sieht beides zusammenwirken: Der Segen macht die Arbeit fruchtbar und setzt sie zugleich voraus. Jetzt will er auch für die eigene Familie sorgen.
@@ -106,6 +121,7 @@ Statt einen Preis zu nennen, stellt er fest, was Lawan ihm verdankt. Aus wenigem
 **31 „Gib mir gar nichts.“**
 Dann nennt er doch eine Bedingung.
 - *Wie ist das gemeint?* Alter sieht einen geschickten Zug im Handel: Der Preis soll winzig wirken. Daʿat Mikra führt andere Erklärungen an. Jaakow verzichte auf Lohn für die Vergangenheit, oder er wolle kein Geschenk von Lawan, sondern Gott über den Lohn entscheiden lassen.
+- *Wer wollte auch nichts geschenkt haben?* Mathews erinnert an Awram, der vom König von Sodom nichts annahm (14,23). Niemand sollte sagen können, er habe ihn reich gemacht. Jaakow will „hüten“ (אֶשְׁמֹר). Dasselbe Verb steht in Gottes Zusage von Bet-El: „Ich behüte dich“ (וּשְׁמַרְתִּיךָ, 28,15).
 
 **32 Sein Lohn sollen die ungewöhnlich gefärbten Tiere sein.**
 Schafe sind dort meist weiß, Ziegen dunkel. Jaakow verlangt die Ausnahmen, also gefleckte Ziegen und dunkle oder gefleckte Schafe (Alter, Sarna).
@@ -124,6 +140,7 @@ Er glaubt, ein gutes Geschäft zu machen, weil solche Tiere selten sind (Sarna).
 Er gibt sie seinen Söhnen und bringt sie drei Tagereisen weit weg. So sollen sie sich nicht mit Jaakows Herde paaren (Alter, Sarna) und auch nicht unter sie laufen, sonst könnte Jaakow sie für sich beanspruchen (Daʿat Mikra, nach Radak). Jaakow beginnt also mit lauter einfarbigen Tieren. Naturforscher schätzen nach Daʿat Mikra, dass zuvor etwa ein Viertel der Herde gemustert war. Für „weiß“ steht hebräisch „laban“ (לָבָן), ein Anklang an seinen Namen (Alter, Sarna, Daʿat Mikra).
 - *Ist das vertragsgemäß?* Dass die Tiere entfernt werden, hatte Jaakow selbst angeboten. Daʿat Mikra wirft Lawan dennoch vor, er habe eigenmächtig gehandelt und damit begonnen, den Lohn zu schmälern.
 - *Wer sondert aus?* Lawan, wie die meisten verstehen. Daʿat Mikra erwähnt eine Auslegung, nach der es Jaakow war.
+- *Wem nützt der große Abstand?* Lawan wollte sich schützen und schadet sich selbst. Drei Tagereisen entfernt kann er nicht sehen, wie Jaakow züchtet (Hamilton). Und später bemerkt er die Flucht erst am dritten Tag (31,22; ähnlich Wenham und Mathews).
 
 **37 Jaakow schält helle Streifen in frische Zweige.**
 Daʿat Mikra bestimmt die Bäume als Pappel (לִבְנֶה), Mandelbaum (לוּז) und Platane (עֶרְמוֹן). Wieder klingt im Wort für „weiß“ (לָבָן) Lawans Name an (Daʿat Mikra, Sarna). Das Verb (וַיְפַצֵּל) bedeutet nach Luzzatto nicht „schälen“, sondern „teilen“: Durch das Abschälen ist der Stab in helle und dunkle Stellen gegliedert.
@@ -131,6 +148,7 @@ Daʿat Mikra bestimmt die Bäume als Pappel (לִבְנֶה), Mandelbaum (לוּ
   - *Liwne (לִבְנֶה):* entweder die Silberpappel oder der Storaxbaum. Beide passen zum Namen, der an „weiß“ (לָבָן) erinnert. Die Pappel hat eine weiße Rinde und silbrige Blattunterseiten und ist in Mesopotamien, wo Lawan wohnt, häufig. Der Storax hat weiße Blüten und wächst in den Bergen Israels. Ihn meint nach Olam ha-Tanach Hos 4,13.
   - *Lus (לוּז):* der Mandelbaum; so heißt er auch auf Aramäisch und Arabisch. Er blüht früh, aber seine süßen Früchte brauchen etwa ein halbes Jahr. Darum mahnt der weise Achikar: Sei nicht hastig wie die Mandel, die zuerst blüht und zuletzt gegessen wird.
   - *Armon (עֶרְמוֹן):* die Platane, die an Bächen wächst. Jedes Jahr löst sich ihre Rinde, und der helle Stamm wird sichtbar. Vielleicht kommt daher ihr Name, denn *arom* (עָרוֹם) heißt „nackt“. Mit der Kastanie, die im heutigen Hebräisch so heißt, hat sie nichts zu tun.
+- *Stecken noch mehr Namen in den Wörtern?* „Lus“ (לוּז) hieß früher auch Bet-El (28,19), wo Gott Jaakow seinen Beistand versprach. Mathews hält die Anspielung für möglich. A. Strus (bei Wenham) hört in „gestreift“ (עָקֹד) einen Anklang an „Jaakow“ (יַעֲקֹב). Dann stünden „weiß“ für Lawan und „gestreift“ für Jaakow einander gegenüber.
 
 **38–39 Er stellt die Stäbe an die Tränken, und die Tiere werfen gefleckte Junge.**
 An der Tränke kamen die Tiere zusammen und paarten sich (Luzzatto). Es ist ein öffentlicher Platz, Jaakow tut also nichts im Verborgenen (Daʿat Mikra).
@@ -142,6 +160,7 @@ An der Tränke kamen die Tiere zusammen und paarten sich (Luzzatto). Es ist ein 
 **40 Jaakow bildet eigene Herden.**
 Der Satz ist dunkel, wie Daʿat Mikra einräumt.
 - *Was tut er?* Luzzatto und Daʿat Mikra folgen Raschi. Jaakow trennt die gefleckten Jungtiere ab und lässt sie vor den übrigen hergehen, damit diese sie vor Augen haben. Zugleich paaren sich so die Gefleckten untereinander, was noch mehr gefleckte Junge erwarten lässt (Luzzatto nach seinem Schüler A. Ch. Mainster). Eine andere Erklärung in Daʿat Mikra versteht „das Gesicht der Herde“ (פְּנֵי הַצֹּאן) als ihre besten Tiere.
+- *Wie kam er zu dunklen Schafen?* Für die Ziegen hatte er die Stäbe. Wenham folgt bei den Schafen einer Erklärung Raschbams: Jaakow stellte die weißen Schafe so, dass sie bei der Paarung auf Lawans dunkle Ziegen blickten. So ersetzten die Ziegen die Stäbe. Offen bleibt, warum der Vers auch „Gestreiftes“ (עָקֹד) nennt.
 
 **41–42 Die Stäbe legt er nur für die kräftigen Tiere aus.**
 So bekommt Lawan die schwachen (הָעֲטֻפִים) und Jaakow die starken (הַקְּשֻׁרִים). Gerade die kräftigen trugen eher die verborgene Anlage (Feliks bei Alter, ähnlich Sarna). Luzzatto denkt an die Zeit des Wurfs: kräftige Tiere werfen im Frühjahr, schwache Junge kommen im Herbst. Daʿat Mikra meint, die schwachen würden später brünstig.

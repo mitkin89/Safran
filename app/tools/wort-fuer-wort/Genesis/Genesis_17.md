@@ -9,7 +9,8 @@
 
 - **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt. So verstanden es die Septuaginta und die Peschitta: „Sei wohlgefällig vor mir“. Targum Onkelos sagt: „*Diene* vor mir“.
 - **„Und sei ganz“** (wehje tamim, וֶהְיֵה תָמִים): *Tamim* heißt „ganz, ohne Fehler“, wie bei Noach in 6,9. Der zweite Befehl kann neben dem ersten stehen oder sein Ergebnis nennen: „dann wirst du ganz sein“.
-- **Übersetzungen:** Awram *soll* so *sein*: Mendelssohn („ungetheiltes Herzens“), Zunz-Bibel („makellos“), Goldschmidt („tadellos“), Buber-Rosenzweig („ganz“). Er soll es erst *werden*: Philippson („werde vollkommen“), Hirsch („werde vollendet“).
+- **Übersetzungen:** Awram *soll* so *sein*: Buber-Rosenzweig („ganz“), Alter, Wenham, Hamilton, die NIV („untadelig“). Er soll es erst *werden*: Hirsch („werde vollendet“). Auch Mathews hält für möglich, dass der zweite Befehl die Folge des ersten nennt.
+- **Übersetzungen des Gottesnamens:** „Der *Allmächtige*“: die NIV, ähnlich Buber-Rosenzweig („der Gewaltige Gott“). *Unübersetzt*: Hirsch, Alter, Wenham, Hamilton, die NJPS. Alter sagt, warum: Sicher ist nur, dass der Name den biblischen Erzählern als sehr alt galt.
 
 Schlagworte: Gottesnamen · Hitpael
 
@@ -24,6 +25,9 @@ Schlagworte: Gottesnamen · Hitpael
 
 - **„So will ich geben“** (we'ettena, וְאֶתְּנָה): Kohortativ, die Form für „ich will“. Nach den zwei Befehlen in Vers 1 klingt sie wie eine Folge: Geh vor mir, *dann* gebe ich meinen Bund (Waltke S. 578).
 - **Einen Bund „geben“:** In 15,18 wurde der Bund „geschnitten“ (karat). „Geben“ stellt Gott als den Schenkenden dar.
+- **Übersetzungen:** Den Bund „*geben*“: Hirsch, Buber-Rosenzweig, ähnlich Alter („gewähren“). „*Schließen*“: Wenham. „*Errichten*“: Hamilton, die NJPS. „*Bestätigen*“: die NIV. Der Bund aus 15,18 besteht ja schon. Wenham löst es so: Dort hat Gott ihn allein begonnen, hier soll Awram antworten.
+
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 17,3
 
@@ -80,7 +84,7 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Anfänger**
 
 - **„Ich richte auf“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. So hieß es auch beim Bund mit Noach (6,18).
-- **Übersetzungen:** Den Bund *errichten*: Zunz-Bibel („aufstellen“), Philippson, Goldschmidt, Buber-Rosenzweig. Ihn *aufrecht halten*: Hirsch, ähnlich Mendelssohn in Vers 21 („beständig halten“). **Davon hängt ab, ob Gott hier einen Bund stiftet oder den aus 15,18 weiterführt.**
+- **Übersetzungen:** Den Bund *errichten*: Buber-Rosenzweig, Alter, die NIV. Ihn *aufrecht halten*: Hirsch, Hamilton, die NJPS. Ihn *bestätigen*: Wenham. **Davon hängt ab, ob Gott hier einen Bund stiftet oder den aus 15,18 weiterführt.**
 - **„Dir zum Gott zu sein“** (lihjot lecha lelohim, לִהְיוֹת לְךָ לֵאלֹהִים): *Haja le-* heißt „für jemanden etwas sein“. Hier steht der Inhalt des Bundes.
 
 **Für Fortgeschrittene**
@@ -148,14 +152,14 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Fortgeschrittene**
 
 - **„*Als Achttägiger*“:** Die Altersangabe steht betont am Anfang. Sie gehört zum Subjekt „alles Männliche“ und sagt, in welchem Zustand es ist (Joüon S. 427, Waltke S. 172).
-- **„*Euch* alles Männliche“** (lachem, לָכֶם): Das „euch“ vertritt hier ein „von euch, euer“ (Joüon S. 447).
+- **„*Euch* alles Männliche“** (lachem, לָכֶם): Das „euch“ vertritt hier ein „von euch, euer“ (Joüon S. 447). Hamilton versteht es hier und in Vers 10 anders: „*durch* euch“ soll beschnitten werden.
 - **„Der nicht von deinem Samen ist *er*“** (hu, הוּא): Im Nebensatz ohne Verb fehlt „er“ sonst meist. In verneinten Sätzen steht es öfter (Gesenius § 138b, Joüon S. 561).
 
 ## Genesis 17,13
 
 **Für Anfänger**
 
-- **„Beschnitten, ja beschnitten werden muss“** (himmol jimmol, הִמּוֹל יִמּוֹל): Das doppelte Verb lässt keine Ausnahme zu (siehe Karte „Infinitivus absolutus“).
+- **„Beschnitten, ja beschnitten werden muss“** (himmol jimmol, הִמּוֹל יִמּוֹל): Das doppelte Verb lässt keine Ausnahme zu (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
@@ -174,8 +178,14 @@ Schlagworte: Namen · Wortspiel · Passiv
 - **„Ein Unbeschnittener …, *und* abgeschnitten wird“:** Der Fall wird vorangestellt wie eine Bedingung: „Wenn einer unbeschnitten bleibt, dann …“ (Gesenius § 112mm).
 - **Begründung ohne „denn“:** „Meinen Bund hat er gebrochen“ steht unverbunden daneben und nennt doch den Grund (Joüon S. 599).
 - **Wortspiel mit „schneiden“:** „Abschneiden“ (karat) ist dasselbe Verb wie „einen Bund *schließen*“ in 15,18.
-- **Variante:** Der samaritanische Text und die Septuaginta fügen „am achten Tag“ ein. Das lenkt den Blick auf den Säugling, für den die Eltern handeln.
-- **Übersetzungen zu „der nicht beschnitten wird“** (lo jimmol, לֹא יִמּוֹל): Der Zustand zählt: Philippson, Hirsch. Der Mann selbst *lässt* es nicht zu: Zunz-Bibel, Buber-Rosenzweig. Er *tut* es nicht: Targum Onkelos, Mendelssohn, Goldschmidt. **Davon hängt ab, wer die Schuld trägt.**
+- **Übersetzungen zu „der nicht beschnitten wird“** (lo jimmol, לֹא יִמּוֹל): Der *Zustand* zählt: Hirsch, Wenham, Hamilton. Der Mann selbst *lässt* es nicht zu: Buber-Rosenzweig. Er *tut* es nicht: Targum Onkelos, Alter, die NJPS. **Davon hängt ab, wer die Schuld trägt.**
+
+**Für Profis**
+
+- **Gilt die Drohung schon am achten Tag?**
+  - *Lesarten:* Der Samaritaner und die Septuaginta fügen „am achten Tag“ ein (ביום השמיני). Der hebräische Text hat die Worte nicht. Das Bruchstück 8Q1 aus Qumran hilft nicht weiter, denn von diesem Vers ist dort nichts erhalten.
+  - *Wie kam es dazu?* Der achte Tag steht in Vers 12 und wieder in Levitikus 12,3. Von dort kann er leicht hierher gelangt sein.
+  - *Urteil:* Wenham vermerkt den Zusatz, übersetzt aber den hebräischen Text. Zur Sache fragt Hamilton: Kann man ein Kind von acht Tagen ausschließen? Er erwägt, dass die Pflicht den Vater trifft oder erst den Erwachsenen. Sarna sagt: Hat der Vater es versäumt, muss der Sohn es selbst nachholen, sobald er erwachsen ist.
 
 Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 
@@ -201,7 +211,14 @@ Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Und auch“** (wegam, וְגַם): *Gam* steht am Anfang des Satzes und steigert: „und mehr noch“ (Merwe S. 492).
-- **„Ich segne *sie*“** (uwerachtiha, וּבֵרַכְתִּיהָ): Zweimal wird der Segen genannt, und beide Male gilt er Sara. Der samaritanische Text hat beim zweiten Mal „ich segne *ihn*“. Septuaginta und Peschitta gehen weiter: „*Er* wird zu Völkern werden“, und die Könige kommen „aus *ihm*“. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
+- **„Ich segne *sie*“** (uwerachtiha, וּבֵרַכְתִּיהָ): Zweimal wird der Segen genannt, und beide Male gilt er Sara. Alte Zeugen beziehen den zweiten auf den Sohn (siehe unten).
+
+**Für Profis**
+
+- **Wer wird gesegnet, Sara oder ihr Sohn?**
+  - *Lesarten:* Der hebräische Text bleibt bei Sara: „ich segne *sie*, *sie* wird zu Völkern, Könige kommen aus *ihr*“. Der Samaritaner hat zuerst „ich segne *ihn*“ (וברכתיו), fährt dann aber mit „*sie*“ fort. Bei der Peschitta geht alles auf den Sohn: „*ihn*“, „*er*“, „aus *ihm*“. So wird meist auch die Septuaginta gelesen. Nach Wenham steht in ihrer kritischen Ausgabe aber „*sie*“.
+  - *Wie kam es dazu?* „Sie“ und „ihn“ unterscheiden sich am Wortende nur durch He oder Waw. Alter vermutet, dass „sie“ an das folgende „sie wird zu Völkern“ angeglichen wurde.
+  - *Urteil:* Umstritten. E. A. Speiser, N. Lohfink und Alter lesen „ihn“. Alter begründet es damit, dass der Segen für Sara schon am Anfang des Verses steht. Hamilton zieht „sie“ vor: Um Sara geht es hier, Jizchak kommt erst später. Auch Wenham hält den hebräischen Text für haltbar. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
 
 Schlagworte: Textvarianten · Übersetzungsfrage
 
@@ -215,10 +232,18 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Freude oder Zweifel?** Die Form „er lachte“ verrät es nicht. Die Doppelfrage „*ha* … *we'im* … *ha*“ mit ihrem zweiten Fragewort drückt nach Gesenius Ungläubigkeit aus (§ 150g). Targum Onkelos übersetzt dagegen: „er *freute* sich“. Bei Saras Lachen in 18,12 bleibt er bei „lachen“. Raschi zur Stelle folgert daraus: Awraham glaubte, Sara nicht.
+- **Übersetzungen:** „Er *lachte*“ haben fast alle. Alter und Wenham hören Unglauben darin. E. A. Speiser schwächt ab: „er *lächelte*“. Spott über Gott passe nicht zu dem Awraham dieses Kapitels.
 - **„*Einem* Hundertjährigen“** (halleven, הַלְּבֶן): Das *ha-* fragt. Es ist nicht der Artikel, obwohl der nächste Buchstabe verdoppelt ist (Gesenius § 100l, Joüon S. 308).
-- **„Wird geboren werden?“** (jiwwaled, יִוָּלֵד): Kein Wort nennt das Kind. Joüon versteht das Verb unpersönlich: „Wird einem Hundertjährigen ein Kind geschenkt?“ (S. 523). Der samaritanische Text ist glatter: „Soll ich … *zeugen*?“
+- **„Wird geboren werden?“** (jiwwaled, יִוָּלֵד): Kein Wort nennt das Kind. Joüon versteht das Verb unpersönlich: „Wird einem Hundertjährigen ein Kind geschenkt?“ (S. 523).
 
-Schlagworte: Wortspiel · Frage · Übersetzungsfrage
+**Für Profis**
+
+- **„Wird geboren werden“ oder „soll ich zeugen“?**
+  - *Lesarten:* Der hebräische Text fragt unpersönlich: „Wird einem Hundertjährigen *geboren werden*?“ (יולד). Der Samaritaner hat „Soll *ich* … zeugen?“ (אוליד).
+  - *Wie kam es dazu?* Die hebräische Frage beginnt mit einem Bau und wechselt mitten im Satz in einen anderen. Das reizt zum Glätten.
+  - *Urteil:* N. Lohfink zieht den Samaritaner vor. Hamilton wendet ein, dass man dann auch die kleine Vorsilbe *le-* umdeuten muss, von „*einem* Hundertjährigen“ zu „*obwohl* hundertjährig“. Wenham hält jede Glättung für unnötig: Der holprige Satz zeige, wie verwirrt Awraham ist.
+
+Schlagworte: Wortspiel · Frage · Übersetzungsfrage · Textvarianten
 
 ## Genesis 17,18
 
@@ -229,7 +254,10 @@ Schlagworte: Wortspiel · Frage · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Möge Jischmael *leben*“:** *Lu* mit Imperfekt meint einen Wunsch, der sich erfüllen kann (Joüon S. 579). Joüon ergänzt „wenigstens“. So klingt darin mit: Mir genügt der Sohn, den ich habe.
-- **„Vor dir“** (lefanecha, לְפָנֶיךָ): Dieselbe Wendung wie „vor mir“ in Vers 1. Awraham bittet also um mehr als das bloße Überleben. Mendelssohn übersetzt darum: „leben, und dir gefallen“. Raschi zur Stelle verweist ebenso auf Vers 1.
+- **„Vor dir“** (lefanecha, לְפָנֶיךָ): Dieselbe Wendung wie „vor mir“ in Vers 1. Awraham bittet also um mehr als das bloße Überleben. Alter übersetzt darum „in deiner Gunst“, die NIV „unter deinem Segen“. Raschi zur Stelle verweist ebenso auf Vers 1.
+- **Übersetzungen:** Einen *Wunsch* hören fast alle. Hamilton übersetzt eine *Feststellung*: „*Gewiss* lebt Jischmael vor dir.“ Dann erinnert Awraham Gott an den Sohn, den er schon hat.
+
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 17,19
 
@@ -241,10 +269,17 @@ Schlagworte: Wortspiel · Frage · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Doch“ oder „nein, vielmehr“?** (awal, אֲבָל): Joüon hört eine Bekräftigung: „*Gewiss* wird Sara gebären“ (S. 580 Anm.). Raschi zur Stelle hört dasselbe und vergleicht 42,21. HALOT und Waltke (S. 672) hören eher einen Widerspruch: „Nein, sondern Sara …“. **Davon hängt ab, ob Gott Awrahams Zweifel antwortet oder seinen Wunsch für Jischmael zurückweist.** Auf Jischmael geht Gott in Vers 20 eigens ein.
-- **Übersetzungen:** „Gewiss“: Targum Onkelos, Mendelssohn („Wahrlich“), Zunz-Bibel, Philippson. „Nicht so“: Hirsch. Dazwischen: Goldschmidt („Gleichwol“), Buber-Rosenzweig („Dennoch“).
+- **Übersetzungen:** „*Gewiss*“: Targum Onkelos, Wenham. „*Nicht so*“: Hirsch, die NRSV. „*Ja, aber*“: Hamilton, die NIV. „*Dennoch*“: Buber-Rosenzweig, die NJPS, ähnlich Alter. Wenham hört in „gewiss“ den Widerspruch gegen Awrahams Zweifel. Bei „ja, aber“ sagt Gott auch zu Jischmael ja.
 - **„Und du sollst nennen“** (wekarata, וְקָרָאתָ): Die Verbform führt das Partizip in der Zukunft weiter (Waltke S. 630).
 
-Schlagworte: Namen · Übersetzungsfrage
+**Für Profis**
+
+- **Ein „siehe“ zu viel?**
+  - *Lesarten:* Der Samaritaner hat „doch, *siehe*, Sara, deine Frau“ (אבל הנה). Im hebräischen Text fehlt „siehe“. In 8Q1 aus Qumran ist die Stelle nicht erhalten.
+  - *Wie kam es dazu?* So kündigt die Bibel gewöhnlich eine Geburt an: „*Siehe*, du bist schwanger“, heißt es in 16,11. Der Satz wurde der bekannten Form angeglichen.
+  - *Urteil:* So erklärt es Wenham. Er bleibt beim hebräischen Text: Das ungewöhnliche Wort *awal* am Anfang widerspricht Awrahams Zweifel mit Nachdruck.
+
+Schlagworte: Namen · Übersetzungsfrage · Textvarianten
 
 ## Genesis 17,20
 
@@ -257,7 +292,7 @@ Schlagworte: Namen · Übersetzungsfrage
 
 - **„*Was Jischmael betrifft*“** (uljischma'el, וּלְיִשְׁמָעֵאל): Das *le-* nennt das Thema: „In Sachen Jischmael habe ich dich gehört“ (Waltke S. 207).
 - **„Ich segne ihn“** (berachti, בֵּרַכְתִּי): Perfekt, der Form nach „ich habe gesegnet“. Waltke übersetzt es mit der Zukunft (S. 490), denn die Zusage steht schon fest. Danach geht es mit „ich mache fruchtbar“ weiter (S. 532).
-- **Übersetzungen:** Der Segen ist schon *geschehen*: Targum Onkelos, Mendelssohn, Philippson, Hirsch („bereits“), Buber-Rosenzweig. Er geschieht *jetzt*: Zunz-Bibel, Goldschmidt.
+- **Übersetzungen:** Der Segen ist schon *geschehen*: Targum Onkelos, Hirsch („bereits“), Buber-Rosenzweig, Wenham. Er *kommt* noch: Alter, Hamilton, die NIV.
 
 ## Genesis 17,21
 
@@ -304,7 +339,7 @@ Schlagworte: Gegenüberstellung · et
 **Für Fortgeschrittene**
 
 - **„Jahr“ in der Einzahl** (schana, שָׁנָה): Bei Zahlen über zwanzig steht dieses häufige Wort oft in der Einzahl (Joüon S. 494). In Vers 1 war die Zahl geteilt: „neunzig *Jahr* und neun *Jahre*“.
-- **„Wurde beschnitten“ oder „ließ sich beschneiden“?** Der Nifal kann beides heißen. Wer die Beschneidung an Awraham vollzog, sagt der Text nicht. Als „ließ sich beschneiden“ versteht es die Zunz-Bibel. Als Passiv übersetzen Mendelssohn, Philippson, Hirsch, Goldschmidt und Buber-Rosenzweig.
+- **„Wurde beschnitten“ oder „ließ sich beschneiden“?** Der Nifal kann beides heißen. Wer die Beschneidung an Awraham vollzog, sagt der Text nicht. Als Passiv übersetzen Hirsch, Buber-Rosenzweig, Alter, Wenham und Hamilton. Die NJPS lässt Awraham selbst handeln: „als er … beschnitt“.
 
 ## Genesis 17,25
 

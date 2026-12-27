@@ -36,7 +36,7 @@ Schlagworte: Wortstellung · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Gegenstück in Paaren:** „Schön“ gegen „schlecht von Aussehen“, „fett“ gegen „dünn an Fleisch“. Beide Verse sind gleich gebaut.
-- **Ein Buchstabe:** Der samaritanische Text hat *rakkot* statt *dakkot*, das Wort aus Vers 19. Der Sinn bleibt „dünn“ (mehr bei Vers 19).
+- **Ein Buchstabe:** Der samaritanische Text und eine Rolle aus Qumran (4QGenᵉ) haben *rakkot* statt *dakkot*, das Wort aus Vers 19. Der Sinn bleibt „dünn“ (mehr bei Vers 19 und 27).
 
 ## Genesis 41,4
 
@@ -71,7 +71,7 @@ Schlagworte: Artikel
 **Für Fortgeschrittene**
 
 - **„Versengt vom Ostwind“** (schedufot kadim, שְׁדוּפֹת קָדִים): Wörtlich „Versengte *des* Ostwinds“. Die Verbindung nennt den, der es getan hat (Waltke S. 617). Eine Präposition ist nicht nötig. Das Verb שׁדף steht im Tanach nur in diesem Kapitel. HALOT versteht es als „austrocknen“.
-- **Übersetzungen:** Verbrannt oder versengt: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Vom Wind *geschlagen*: Mendelssohn („ausgedroschen“). Ebenso erklärt Raschi zur Stelle das Wort des Targum Onkelos, *schekifan*. „Durchweht“: Hirsch.
+- **Übersetzungen:** Versengt: Buber-Rosenzweig, Wenham, Alter. Verdorrt, eingeschrumpft: Hamilton. Vom Wind *geschlagen*: Targum Onkelos (*schekifan*), wie Raschi zur Stelle es erklärt. „Durchweht“: Hirsch.
 - **„Ostwind“ ohne „Wind“:** *Kadim* heißt „Osten“. Das Wort allein genügt für den trockenen Wind von dort.
 
 Schlagworte: Status constructus · Seltene Wörter
@@ -86,6 +86,15 @@ Schlagworte: Status constructus · Seltene Wörter
 
 - **„Und siehe, ein Traum“** (we-hinne chalom, וְהִנֵּה חֲלוֹם): „Siehe“ zeigt, was Pharao im Augenblick des Erwachens merkt, und zwar mit Staunen (Merwe S. 418). Bis dahin war ihm alles wirklich. Nach dem ersten Erwachen in Vers 4 stand das nicht da.
 
+**Für Profis**
+
+- **„Dünn“ oder „dünn und versengt“?**
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner heißen die Ähren hier nur „die dünnen“. Eine Rolle aus Qumran (4QGenᶜ) hat dahinter „und die versengten“ (והשדפות). In einer zweiten Rolle (4QGenᵉ) ist der Rest desselben Wortes erhalten. Auch die Septuaginta sagt: „und vom Wind versengt“.
+  - *Wie kam es dazu?* Der Zusatz gleicht den Vers an Vers 6 an. Dort werden die Ähren zum ersten Mal beschrieben.
+  - *Urteil:* Offen. Keiner der Kommentare geht darauf ein. **Bemerkenswert ist das Alter: Was in der Septuaginta wie eine freie Zutat aussieht, stand schon in hebräischen Rollen.**
+
+Schlagworte: Textvarianten
+
 ## Genesis 41,8
 
 **Für Anfänger**
@@ -95,9 +104,16 @@ Schlagworte: Status constructus · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Seinen Traum“, aber „niemand deutete *sie*“** (chalomo … otam, חֲלֹמוֹ … אוֹתָם): Erst Einzahl, dann Mehrzahl. Pharao erzählt *einen* Traum, die Weisen sehen zwei. Josef sagt in Vers 25: Es ist einer. Der samaritanische Text gleicht aus und schreibt „seine Träume“. So übersetzt auch Goldschmidt.
+- **„Seinen Traum“, aber „niemand deutete *sie*“** (chalomo … otam, חֲלֹמוֹ … אוֹתָם): Erst Einzahl, dann Mehrzahl. Pharao erzählt *einen* Traum, die Weisen sehen zwei. Josef sagt in Vers 25: Es ist einer. Alter gleicht aus und übersetzt „seine Träume“ (siehe unten).
 - **„Die Zauberpriester Mizrajims und alle *ihre* Weisen“:** Das Hebräische vermeidet „die Zauberpriester und Weisen Mizrajims“ und hängt das zweite Nomen mit „ihre“ an (Joüon S. 435). „Ihre“ ist weiblich und meint das Land.
-- **Übersetzungen zu „Zauberpriester“** (chartummim, חַרְטֻמֵּי): Männer der *Schrift*: Mendelssohn und Hirsch („Bilderschriftkundige“), Goldschmidt („Schriftkundigen“). Männer der *Deutung*: Zunz-Bibel („Zeichendeuter“), Philippson („Geheimdeuter“), HALOT („Wahrsagepriester“). „Magier“: Buber-Rosenzweig.
+- **Übersetzungen:** *Chartummim* sind Männer der *Schrift*: Hirsch („Bilderschriftkundige“). *Priester*, die wahrsagen: HALOT („Wahrsagepriester“), Wenham. *Wahrsager*: Alter. „Magier“: Buber-Rosenzweig, Hamilton.
+
+**Für Profis**
+
+- **Ein Traum oder mehrere?**
+  - *Lesarten:* Der hebräische Text hat „seinen *Traum*“ (חלמו) und danach „sie“ (אותם). Genauso steht es in 4QGenᶜ. Der Samaritaner und die Peschitta sagen „seine *Träume*“. Die Septuaginta gleicht am anderen Ende aus: Niemand deutete „*ihn*“.
+  - *Wie kam es dazu?* Einzahl und Mehrzahl passen nicht zusammen. Die einen änderten das erste Wort, die anderen das zweite.
+  - *Urteil:* Wenham und Hamilton bleiben beim hebräischen Text. Hamilton folgt M. Sternberg: Der Widerspruch ist Absicht. Für Pharao ist es ein Traum, für seine Deuter sind es zwei. Sie können also weder deuten noch zählen.
 
 Schlagworte: Textvarianten · Stil
 
@@ -160,7 +176,7 @@ Schlagworte: Seltene Formen
 
 - **„*Mich* setzte er wieder ein, und *ihn* hängte er“:** Beide Objekte stehen voran und bilden den Gegensatz.
 - **Wer ist „er“?** Grammatisch läge Josef nahe, denn er war zuletzt genannt. Raschi zur Stelle versteht Pharao aus Vers 10 und nennt den Satz verkürzt. Man kann auch „man“ übersetzen. **Davon hängt ab, ob Josef das Urteil nur ankündigt oder ob es wie sein eigenes Werk klingt.**
-- **Übersetzungen:** „*Man* setzte mich ein“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Er*“, also Pharao, der den anderen „henken lassen“ hat: Hirsch.
+- **Übersetzungen:** „*Man*“ oder „ich wurde“: Buber-Rosenzweig, Wenham. „*Er*“, also Pharao, der den anderen „henken lassen“ hat: Hirsch. „*Er*“, offen wie im Hebräischen: Alter, Hamilton. Mathews hält die unklare Form für höflich: Der Mundschenk vermeidet es, Pharao selbst als den zu nennen, der hängen ließ.
 
 Schlagworte: Wortstellung · Übersetzungsfrage
 
@@ -187,7 +203,7 @@ Schlagworte: Wortstellung · Übersetzungsfrage
 
 - **„Und einen Deuter gibt es nicht für ihn“:** Dieselben Worte sagten in 40,8 die beiden Gefangenen.
 - **„Du hörst einen Traum, um ihn zu deuten“** (tischma, תִּשְׁמַע): Das Imperfekt meint eine Fähigkeit: Du brauchst ihn nur zu hören. „Hören“ kann auch „verstehen“ heißen, wie in 42,23. Der samaritanische Text macht eine Frage daraus: „Hörst du …?“
-- **Übersetzungen:** „Du *verstehst* zu deuten“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Hören“: Targum Onkelos, Hirsch, Buber-Rosenzweig („nur zu hören“).
+- **Übersetzungen:** „Du *verstehst*“: Alter, Hamilton („die Sprache der Träume“). „Hören“: Targum Onkelos, Hirsch, Buber-Rosenzweig („nur zu hören“), die NIV. Alter findet „nur zu hören“ übertrieben. Wenham hört die Übertreibung auch, hält sie aber für echt: Josef berichtigt Pharao im nächsten Vers sofort.
 
 ## Genesis 41,16
 
@@ -198,7 +214,15 @@ Schlagworte: Wortstellung · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Gott wird das Wohl Pharaos antworten“** (ja'ane et schelom, יַעֲנֶה אֶת־שְׁלוֹם): „Frieden, Wohl“ ist Objekt zu „antworten“. Gemeint ist eine Antwort, die für Pharao günstig ist.
-- **Anders im samaritanischen Text:** Er hat ein „nicht“ mehr: „Ohne Gott wird das Wohl Pharaos *nicht* beantwortet.“ Dann gehört das erste Wort zu „Gott“ und nicht zu Josef. So verbinden auch die Septuaginta und die Peschitta. Raschi zur Stelle bleibt beim Einschnitt nach dem ersten Wort: „Die Weisheit ist nicht von mir“.
+- **Wohin gehört das erste Wort?** Raschi zur Stelle macht danach einen Einschnitt: „Die Weisheit ist nicht von mir“. Andere Zeugen verbinden es mit „Gott“: „*ohne Gott*“ (siehe unten).
+- **Übersetzungen:** Eine Zusage, „Gott *wird* antworten“: Alter, Hamilton. Ein Wunsch, „Gott *möge*“: Hirsch, Buber-Rosenzweig. Eine Frage: Wenham, „*Wer* außer Gott kann Pharaos Wohl ankündigen?“
+
+**Für Profis**
+
+- **„Nicht ich! Gott wird antworten“ oder „Ohne Gott wird nicht geantwortet“?**
+  - *Lesarten:* Der hebräische Text sagt: „Nicht ich! Gott wird antworten“ (בלעדי אלהים יענה). Der Samaritaner hat ein „nicht“ mehr (בלעדי אלהים לא יענה): „Ohne Gott wird Pharaos Wohl *nicht* beantwortet.“ Ebenso die Septuaginta, ähnlich die Peschitta. In 4QGenʲ ist hinter „Gott“ noch das Alef dieses „nicht“ zu sehen. Der griechische Übersetzer Symmachus bleibt beim hebräischen Text: „Nicht ich, sondern Gott“.
+  - *Wie kam es dazu?* Dieselben Buchstaben lassen sich als „ohne mich“ (*bil'adaj*) und als „ohne“ (*bil'ade*) lesen. Wer „ohne Gott“ las, brauchte ein „nicht“. M. H. Lichtenstein vermutet, dass ein kleines Wort ausfiel, nämlich „wer“ (מי). Es ähnelt dem Ende von „Gott“ (אלהים). Einen Zeugen dafür gibt es nicht.
+  - *Urteil:* Wenham folgt Lichtenstein. Er weist auf 40,8 und 50,19 hin: Auch dort lenkt Josef mit einer Frage von sich auf Gott. Hamilton, Alter und Mathews bleiben beim hebräischen Text. **In allen Fassungen gibt Josef die Ehre an Gott weiter.**
 
 Schlagworte: Textvarianten
 
@@ -274,7 +298,7 @@ Schlagworte: Wiederholung
 **Für Anfänger**
 
 - **„Dürr“** (zenumot, צְנֻמוֹת): Dieses Wort steht im Tanach nur hier. In Vers 6 fehlt es. HALOT versteht „hart, unfruchtbar“. Raschi zur Stelle vergleicht ein aramäisches Wort für „Fels“. Septuaginta und Peschitta lassen das Wort weg. Vielleicht kannten sie es nicht mehr.
-- **Übersetzungen:** „Dürr, vertrocknet“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Hart“: Buber-Rosenzweig, ebenso HALOT.
+- **Übersetzungen:** „Dürr“ oder eingeschrumpft: Hirsch, Wenham, Alter. „Hart“: Buber-Rosenzweig, ebenso HALOT. Von Pflanzenkrankheit befallen: Hamilton.
 
 **Für Fortgeschrittene**
 
@@ -327,8 +351,15 @@ Schlagworte: Artikel · Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Dünn“ und „leer“:** Bei den Kühen steht *ha-rakkot* (הָרַקּוֹת), bei den Ähren *ha-rekot* (הָרֵקוֹת). Ohne Vokale sind beide Wörter gleich geschrieben. „Leer“ ist neu, bisher hießen die Ähren „dünn“. Der samaritanische Text schreibt auch hier „dünn“ (dakkot). So lasen auch die Septuaginta und die Peschitta. Wieder geht es um Dalet und Resch.
+- **„Dünn“ und „leer“:** Bei den Kühen steht *ha-rakkot* (הָרַקּוֹת), bei den Ähren *ha-rekot* (הָרֵקוֹת). Ohne Vokale sind beide Wörter gleich geschrieben. „Leer“ ist neu, bisher hießen die Ähren „dünn“ (siehe unten).
 - **Das Schlimme zuletzt:** Zuerst sagt Josef nur, die Kühe seien „sieben Jahre“. Erst bei den Ähren kommt, was für Jahre es sein werden.
+
+**Für Profis**
+
+- **Leere oder dünne Ähren?**
+  - *Lesarten:* „Die leeren“ (הרקות) hat der hebräische Text. „Die dünnen“ (הדקות) haben der Samaritaner, die Septuaginta und die Peschitta. Bei den *Kühen* wechseln dieselben Buchstaben: In den Versen 3 und 4 hat der hebräische Text „dünn“ mit Dalet, der Samaritaner und 4QGenᵉ haben es mit Resch. In den Versen 19, 20 und 27 steht es auch im hebräischen Text mit Resch.
+  - *Wie kam es dazu?* Dalet (ד) und Resch (ר) unterscheiden sich nur durch eine kleine Ecke. Beide Wörter für „dünn“ klingen und bedeuten fast dasselbe.
+  - *Urteil:* Alter liest bei Kühen und Ähren überall das Wort mit Dalet. C. Westermann (bei Hamilton) will bei den Kühen umgekehrt überall Resch lesen. Wenham lässt beides stehen und übersetzt die Ähren hier mit „leer“.
 
 Schlagworte: Wortspiel · Textvarianten
 
@@ -410,7 +441,7 @@ Schlagworte: Wortspiel · Partizip
 **Für Fortgeschrittene**
 
 - **„Er nehme den Fünften“** (we-chimmesch, וְחִמֵּשׁ): Dieses Verb steht im Tanach nur hier. Vom Wort „fünf“ abgeleitet heißt es: ein Fünftel als Abgabe erheben (Waltke S. 414). So auch HALOT. Dazu passt das „Fünftel“ für Pharao in 47,24. Raschi zur Stelle folgt dem Targum: „er rüste aus“, wie *chamuschim* in Exodus 13,18. Luzzatto wendet gegen das Fünftel ein: Diese Abgabe entsteht erst, als der Boden Pharao gehört. Für das Fünftel spricht nach Sarna die Wortbildung, denn auch von „drei“ und „zehn“ gibt es solche Verben. **Davon hängt ab, ob Josef hier eine Steuer nennt oder nur allgemein Vorsorge.**
-- **Übersetzungen:** „Ein Fünftel“: Mendelssohn, Zunz-Bibel, Philippson („befünfte“), Hirsch. „Rüsten“: Targum Onkelos, Goldschmidt, Buber-Rosenzweig („wappne“).
+- **Übersetzungen:** Ein Fünftel *abgeben*: Hirsch, die NIV. In fünf *Bezirke* teilen: Hamilton. So heißt ein ähnlich gebildetes Verb in Deuteronomium 19,3 „in drei Teile teilen“. „Rüsten“, *ordnen*: Targum Onkelos, Buber-Rosenzweig („wappne“), Alter, Wenham, Speiser, die NJPS. Wenham findet einen allgemeinen Rat passender, weil auch die nächsten Verse allgemein bleiben. Hamilton entgegnet: Das Wort „gerüstet“ gilt sonst Männern, die in den Krieg ziehen, nicht der Wirtschaft.
 - **„Er tue“** (ja'asse, יַעֲשֶׂה): Die lange Form steht hier für den Wunsch (Joüon S. 193). Der samaritanische Text hat die kurze.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
@@ -437,6 +468,15 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 - **„Das Land wird nicht abgeschnitten *durch* den Hunger“** (ba-ra'aw, בָּרָעָב): *Be-* nennt beim Passiv das Mittel, nicht den Handelnden (Joüon S. 454). „Abgeschnitten werden“ heißt „zugrunde gehen“. Das Land steht für seine Bewohner.
 
+**Für Profis**
+
+- **„Abgeschnitten“ oder „vertilgt“?**
+  - *Lesarten:* Der hebräische Text sagt: Das Land wird nicht „abgeschnitten“ (תכרת). In 4QGenᵉ steht dafür „vertilgt“ (תכחד).
+  - *Wie kam es dazu?* Beide Verben fangen gleich an und bedeuten hier fast dasselbe. Ein Schreiber konnte sie leicht vertauschen.
+  - *Urteil:* Offen. Die Kommentare besprechen die Lesart nicht. Für Hamilton trägt das Wort des hebräischen Textes aber viel. So spricht die Tora sonst vom Ausschluss aus der Gemeinschaft, etwa in 17,14, und von der Vernichtung durch die Flut in 9,11. Josefs Rat klingt dadurch dringend.
+
+Schlagworte: Textvarianten
+
 ## Genesis 41,37
 
 **Für Anfänger**
@@ -455,10 +495,10 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Werden wir finden?“ oder „Ist gefunden worden?“** (ha-nimza, הֲנִמְצָא): Die Form kann Kal („wir finden“) oder Nifal („er wurde gefunden“) sein. Joüon übersetzt „können wir finden?“ (S. 488). Beides ist eine Frage, die „nein“ meint. „Finden wir?“ übersetzen Mendelssohn, Hirsch, Goldschmidt und Buber-Rosenzweig. „Wird gefunden?“ übersetzen Zunz-Bibel und Philippson.
+- **„Werden wir finden?“ oder „Ist gefunden worden?“** (ha-nimza, הֲנִמְצָא): Die Form kann Kal („wir finden“) oder Nifal („er wurde gefunden“) sein. Joüon übersetzt „können wir finden?“ (S. 488). Beides ist eine Frage, die „nein“ meint. „Finden wir?“ übersetzen Hirsch, Buber-Rosenzweig, Alter und Wenham, „wird gefunden?“ Hamilton.
 - **„Wie dieser ein Mann“:** Der Vergleich steht vor dem Nomen, gewöhnlich folgt er ihm (Joüon S. 462).
 - **„Geist Gottes“** (ruach elohim, רוּחַ אֱלֹהִים): Dieselben Worte wie in 1,2. Im Mund Pharaos kann *elohim* auch allgemein „göttlich“ meinen.
-- **Übersetzungen:** „*Der* Geist Gottes“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Unbestimmt, wie es zu Pharao passt: Mendelssohn („ein göttlicher Geist“), Buber-Rosenzweig („Geist eines Gottes“). „Geist der Prophetie“: Targum Onkelos.
+- **Übersetzungen:** „*Der* Geist Gottes“: Hirsch, Wenham, Hamilton. Unbestimmt, wie es zu Pharao passt: Buber-Rosenzweig („Geist eines Gottes“), ebenso die NEB. Alter übersetzt „Gottes“, meint aber, dass Pharao auch bloß „göttlicher Geist“ sagen kann. „Geist der Prophetie“: Targum Onkelos.
 
 Schlagworte: Fragesatz · Wortstellung
 
@@ -484,7 +524,7 @@ Schlagworte: Fragesatz · Wortstellung
 **Für Fortgeschrittene**
 
 - **Ein schwieriges Verb** (jischak, יִשַּׁק): Von נשׁק, „küssen“: „Auf deinen Mund wird mein ganzes Volk küssen“. HALOT führt die Stelle an zwei Orten an und setzt am zweiten ein Fragezeichen. Entweder ist es „küssen“ im Sinn von „gehorchen“. Oder es ist ein zweites Verb, das „sich einordnen, sich fügen“ heißt. Raschi zur Stelle versteht „versorgt werden“. Den Kuss hält Alter für sehr unwahrscheinlich, und nach Sarna kennt ihn keine alte Übersetzung. Alter denkt an ein Wort für Wirtschaftsverwaltung. **Davon hängt ab, ob das Volk Josef gehorchen oder von ihm ernährt werden soll.**
-- **Übersetzungen:** „Versorgt werden“: Targum Onkelos, Mendelssohn, Zunz-Bibel („gepflegt“), Philippson. „Sich fügen“: Goldschmidt. „Sich *rüsten*“: Hirsch, Buber-Rosenzweig. Sie hören wohl das Nomen *neschek*, „Waffen, Rüstung“.
+- **Übersetzungen:** „Versorgt werden“: Targum Onkelos. *Gehorchen*: Septuaginta, Hamilton. *Gelenkt* werden: Alter, die NJPS. Sich tief *verneigen*: Wenham. Er erwägt, dass „küssen“ kurz für „die Erde küssen“ steht. „Sich *rüsten*“: Hirsch, Buber-Rosenzweig. Sie hören wohl das Nomen *neschek*, „Waffen, Rüstung“.
 - **„Nur *um den Thron*“** (ha-kisse, הַכִּסֵּא): Ohne Präposition. Das Wort gibt an, worin Pharao größer bleibt (Joüon S. 428).
 
 Schlagworte: Übersetzungsfrage
@@ -518,12 +558,12 @@ Schlagworte: Akkusativ
 **Für Anfänger**
 
 - **„Er ließ ihn fahren“** (wajarkew, וַיַּרְכֵּב): Hifil von „reiten, fahren“. „Wagen“ (merkawa) hat dieselbe Wurzel.
-- **„Der zweite Wagen“** (mirkewet ha-mischne, מִרְכֶּבֶת הַמִּשְׁנֶה): Der Wagen, der im Rang auf den ersten folgt. Hirsch versteht *mischne* als Person: „Wagen des *Zweiten*“ nach dem König. So auch Luzzatto und Sarna.
+- **„Der zweite Wagen“** (mirkewet ha-mischne, מִרְכֶּבֶת הַמִּשְׁנֶה): Der Wagen, der im Rang auf den ersten folgt. Hirsch versteht *mischne* als Person: „Wagen des *Zweiten*“ nach dem König. So auch Luzzatto, Sarna, Alter, Wenham und Hamilton. Buber-Rosenzweig bleibt beim Wagen: „Zweitgefährt“.
 
 **Für Fortgeschrittene**
 
 - **„Awrech!“** (אַבְרֵךְ): Dieses Wort steht im Tanach nur hier, und seine Bedeutung ist unsicher. HALOT erwägt ein ägyptisches Wort mit dem Sinn „Pass auf!“. Im Hebräischen habe man darin die Wurzel ברך gehört: „Knie nieder!“ Raschi zur Stelle bringt auch die Zerlegung *aw*, „Vater“ an Weisheit, und *rach*, „zart“ an Jahren. Sarna erwägt auch einen akkadischen Titel für einen Verwalter.
-- **Übersetzungen:** „Kniet!“: Mendelssohn, Hirsch. „Achtung!“: Buber-Rosenzweig. Das Wort bleibt stehen: Zunz-Bibel, Philippson, Goldschmidt. „Vater des Königs“: Targum Onkelos, ähnlich die Peschitta („Vater und Herrscher“). Beide teilen das Wort in *aw* und *rech*.
+- **Übersetzungen:** „Kniet!“ oder „Verneigt euch!“: Hirsch, Wenham. „Achtung!“: Buber-Rosenzweig. „Platz da!“: die NIV. Das Wort bleibt stehen: Alter, Hamilton, die NJPS. „Vater des Königs“: Targum Onkelos, ähnlich die Peschitta („Vater und Herrscher“). Beide teilen das Wort in *aw* und *rech*.
 - **„Und ihn setzen“** (we-naton, וְנָתוֹן): Eine Grundform führt die Erzählform weiter (Gesenius § 113z, Joüon S. 401). Der samaritanische Text hat die gebeugte Form.
 
 Schlagworte: Seltene Wörter · Infinitiv
@@ -537,6 +577,7 @@ Schlagworte: Seltene Wörter · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Ich bin Pharao“:** Ein kurzer Satz ohne Verb, danach der Gegensatz: Ich habe den Namen, aber ohne dich geschieht nichts.
+- **Übersetzungen:** Ein Gegensatz, „*aber* ohne dich“: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. Kein Gegensatz: Alter. So beginnen Erlasse der Könige im Alten Orient. Gemeint sei: Kraft meines Amtes als Pharao bestimme ich, dass ohne dich niemand …
 - **„Hand und Fuß heben“** (jarim, יָרִים): Bildlich für jede Tätigkeit.
 - **Eine eigene Deutung** hat Targum Onkelos: Niemand hebt ohne Josef die Hand, um eine Waffe zu fassen, oder den Fuß, um ein Pferd zu besteigen.
 
@@ -549,12 +590,19 @@ Schlagworte: Seltene Wörter · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Was bedeutet der Name?** HALOT erklärt ihn aus dem Ägyptischen: „Der Gott hat gesagt: Er wird leben.“ Raschi zur Stelle hört die hebräische Wurzel צפן und versteht „der Verborgenes erklärt“. Ähnlich deuten die Peschitta und Mendelssohn. Raschi merkt auch an, dass *paneach* sonst nirgends vorkommt.
+- **Was bedeutet der Name?** HALOT erklärt ihn aus dem Ägyptischen: „Der Gott hat gesagt: Er wird leben.“ Raschi zur Stelle hört die hebräische Wurzel צפן und versteht „der Verborgenes erklärt“. Ähnlich deutet die Peschitta. Raschi merkt auch an, dass *paneach* sonst nirgends vorkommt.
 - **„Potifera“** (פּוֹטִי פֶרַע): Ägyptisch „den der Sonnengott Re gegeben hat“. Das passt zum Priester der Sonnenstadt. Der Name klingt an Potifar in 37,36 an. Auch *Osnat* erklärt HALOT ägyptisch: „der Göttin Neit gehörig“.
-- **„Er zog aus *über* das Land“** (wajeze al, וַיֵּצֵא … עַל): Ungewöhnlich. HALOT versteht eine Reise durch das Land, um es zu besichtigen. Dann sagt Vers 46 am Ende dasselbe noch einmal. In der Septuaginta fehlt der Satz hier.
-- **Übersetzungen:** Eine Reise: Mendelssohn („bereisete“), Zunz-Bibel („durch das Land“). Wörtlich „über das Land“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Targum Onkelos denkt an das Amt: Er zog aus „als *Herrscher* über das Land“.
+- **„Er zog aus *über* das Land“** (wajeze al, וַיֵּצֵא … עַל): Ungewöhnlich. HALOT versteht eine Reise durch das Land, um es zu besichtigen. Dann sagt Vers 46 am Ende dasselbe noch einmal. In der Septuaginta fehlt der Satz hier (siehe unten).
+- **Übersetzungen:** Eine Reise durch das Land: die NIV. Wörtlich „über das Land“: Hirsch, Buber-Rosenzweig, Wenham, Alter. Das Amt: Targum Onkelos („als *Herrscher* über das Land“), Hamilton („er *stieg auf* über das Land“), die NJPS.
 
-Schlagworte: Namen
+**Für Profis**
+
+- **Steht Josefs Auszug zweimal da?**
+  - *Lesarten:* „Und Josef zog aus über das Land Mizrajim“ (ויצא יוסף על ארץ מצרים) haben der hebräische Text und der Samaritaner. In der Septuaginta fehlt der Satz.
+  - *Wie kam es dazu?* Am Ende von Vers 46 steht fast dasselbe noch einmal. Entweder ließ die Septuaginta deshalb den ersten Satz weg, oder er kam im Hebräischen später dazu.
+  - *Urteil:* Westermann (bei Hamilton) folgt der Septuaginta. Hamilton widerspricht: Der Satz ist keine Wiederholung, wenn man „ausziehen über“ als „aufsteigen über“ versteht. Dann schließt er die Einsetzung ab, und erst Vers 46 erzählt die Reise. Auch Wenham denkt an das Amt. Alter findet die Wendung seltsam und verbindet sie vorsichtig mit Vers 46.
+
+Schlagworte: Namen · Textvarianten
 
 ## Genesis 41,46
 
@@ -564,7 +612,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Als er vor Pharao stand“** (be'omdo, בְּעָמְדוֹ): „Vor jemandem stehen“ heißt „vorgelassen werden“ oder „ihm dienen“. Gemeint ist also die Begegnung oder schon das Amt. HALOT entscheidet sich für das Amt: Josef steht vor dem König als dessen Beauftragter. Zunz-Bibel und Goldschmidt übersetzen die Begegnung: „als er *trat* vor Pharao“.
+- **„Als er vor Pharao stand“** (be'omdo, בְּעָמְדוֹ): „Vor jemandem stehen“ heißt „vorgelassen werden“ oder „ihm dienen“. Gemeint ist also die Begegnung oder schon das Amt. HALOT entscheidet sich für das Amt: Josef steht vor dem König als dessen Beauftragter. Ebenso Wenham und die NIV: „als er in Pharaos *Dienst* trat“. Alter lässt beides zu.
 - **„Von Pharao weg“** (mi-lifne, מִלִּפְנֵי): Diese Form steht beim Weggehen ohne Feindschaft. *Mi-pene* passt eher zur Flucht (Merwe S. 365).
 
 ## Genesis 41,47
@@ -576,7 +624,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Das Land *machte*“** (watta'as, וַתַּעַשׂ): „Machen“ heißt bei Pflanzen und Äckern „Ertrag bringen“. Ein Objekt fehlt hier. Den Überfluss drückt erst „mit vollen Händen“ aus.
-- **Übersetzungen:** Das Land *trägt* reich: Mendelssohn, Zunz-Bibel und Philippson („Händevoll“ aufs Korn), Hirsch, Goldschmidt („Haufenweise“), Buber-Rosenzweig („zum Zugreifen“). Die Bewohner *sammeln* in Speicher: Targum Onkelos, ähnlich die Peschitta. Raschi zur Stelle folgt dem Targum: Handvoll um Handvoll legten sie zurück.
+- **Übersetzungen:** Das Land *trägt* reich: Hirsch, Buber-Rosenzweig („zum Zugreifen“), Wenham, Hamilton. Die Bewohner *sammeln* in Speicher: Targum Onkelos, ähnlich die Peschitta. Raschi zur Stelle folgt dem Targum: Handvoll um Handvoll legten sie zurück. Auch Alter denkt ans Einsammeln. Eine Handvoll ist ja das, was die Hand beim Schließen zusammenrafft, und *komez* klingt an „er sammelte“ (wajikboz) in Vers 48 an.
 
 ## Genesis 41,48
 
@@ -586,8 +634,17 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Der sieben Jahre, *die* waren“:** Der Satz wirkt unvollständig. Der samaritanische Text ergänzt: „in denen der *Überfluss* war“. So hat es auch die Septuaginta.
+- **„Der sieben Jahre, *die* waren“:** Der Satz wirkt unvollständig (siehe unten).
 - **„Die Nahrung vom Feld der Stadt“:** Dreimal steht „Nahrung“ (ochel, אֹכֶל). Jede Stadt bekam also, was rings um sie wuchs.
+
+**Für Profis**
+
+- **Fehlt das Wort „Überfluss“?**
+  - *Lesarten:* Der hebräische Text spricht nur von den „sieben Jahren, die im Land Mizrajim waren“. Der Samaritaner und die Septuaginta haben: „in denen der *Überfluss* (השבע) im Land war“. Die Peschitta sagt „sieben Jahre des Überflusses“.
+  - *Wie kam es dazu?* „Sieben“ und „Überfluss“ bestehen aus denselben drei Buchstaben (שבע). Stehen sie kurz hintereinander, geht leicht eines verloren.
+  - *Urteil:* Hamilton nimmt genau das an: Das Wort ist ausgefallen. Er verweist auf Vers 53, wo beide nebeneinander stehen. In seiner Übersetzung ergänzt er es nicht, ebenso wenig Wenham und Alter.
+
+Schlagworte: Textvarianten
 
 ## Genesis 41,49
 
@@ -619,8 +676,8 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Eine Form dem Namen zuliebe** (naschani, נַשַּׁנִי): Regelmäßig wäre *nischani*. Das a in der ersten Silbe lässt das Verb wie den Namen klingen (Gesenius § 52m, Joüon S. 141).
-- **Übersetzungen:** „Vergessen lassen“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („entsinken“). Ganz anders Hirsch: Gott hat mir mein Unglück und mein Vaterhaus „zu *Gläubigern* gemacht“. Er denkt an ein gleich geschriebenes Verb für „leihen“. Dann vergisst Josef sein Vaterhaus nicht, er steht in seiner Schuld.
-- **„Mein ganzes Vaterhaus“:** Auch dieses ist Objekt zu „vergessen lassen“. Ob das Dank oder Schmerz ist, entscheidet die Grammatik nicht.
+- **Übersetzungen:** „Vergessen lassen“: Targum Onkelos, Wenham, Hamilton, ähnlich Buber-Rosenzweig („entsinken“). Ganz anders Hirsch: Gott hat mir mein Unglück und mein Vaterhaus „zu *Gläubigern* gemacht“. Er denkt an ein gleich geschriebenes Verb für „leihen“. Dann vergisst Josef sein Vaterhaus nicht, er steht in seiner Schuld. Alter geht vom selben Verb aus und kommt zum Gegenteil: Gott hat mich von einer Schuldenlast *befreit*.
+- **„Mein ganzes Vaterhaus“:** Auch dieses ist Objekt zu „vergessen lassen“. Ob das Dank oder Schmerz ist, entscheidet die Grammatik nicht. Hamilton versteht beide Glieder mit Sarna als eine einzige Sache: „mein Leid *in* meinem Vaterhaus“.
 
 Schlagworte: Namen · Wortspiel
 
@@ -679,8 +736,15 @@ Schlagworte: Gegenüberstellung
 
 **Für Fortgeschrittene**
 
-- **„Er öffnete alles, worin …“** (ascher bahem, אֲשֶׁר בָּהֶם): Der Satz nennt nicht, was darin war. Der samaritanische Text ergänzt „Getreide“, ebenso versteht es Raschi zur Stelle nach dem Targum. Gemeint sind die Speicher. So übersetzen Septuaginta und Peschitta. Luzzatto kommt ohne Ergänzung aus: Das Korn lag wegen der Menge in allen möglichen Räumen.
+- **„Er öffnete alles, worin …“** (ascher bahem, אֲשֶׁר בָּהֶם): Der Satz nennt nicht, was darin war. Raschi zur Stelle ergänzt „Getreide“ nach dem Targum. Luzzatto kommt ohne Ergänzung aus: Das Korn lag wegen der Menge in allen möglichen Räumen (siehe auch unten).
 - **Kaufen oder verkaufen?** Im Kal heißt das Verb sonst „kaufen“, so gleich in Vers 57. „Verkaufen“ ist Hifil wie in 42,6. Auch hier hat der samaritanische Text den Hifil. Raschi zur Stelle dagegen sagt: Das Verb kann beides heißen.
+
+**Für Profis**
+
+- **Was öffnete Josef?**
+  - *Lesarten:* Im hebräischen Text steht nur „alles, was in ihnen“ (את כל אשר בהם). Der Samaritaner hat ein Wort mehr: „alles, worin *Getreide* war“ (בר), ebenso Targum Onkelos. Die Septuaginta und die Peschitta sagen „die Speicher“.
+  - *Wie kam es dazu?* Das nächste Wort, „und er verkaufte“ (וישבר), endet auf dieselben Buchstaben wie „Getreide“ (בר). So konnte das kurze Wort leicht verloren gehen. Oder die alten Fassungen halfen einem dunklen Satz nach.
+  - *Urteil:* Hamilton hält den hebräischen Text für wahrscheinlich beschädigt und erwägt diesen Ausfall. In den alten Fassungen sieht er eher Versuche, einen Sinn zu finden. Auch nach Wenham ist etwas ausgefallen, wohl „Vorräte von Korn“. Alter übernimmt das Korn in seine Übersetzung.
 
 Schlagworte: Textvarianten
 

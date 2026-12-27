@@ -23,7 +23,7 @@ Schlagworte: Hifil · Seltene Wörter
 
 - **Das Gegenstück zu 7,11:** Dort brachen die „Quellen der Tehom“ auf und die „Luken des Himmels“ öffneten sich. Hier schließen sie sich in derselben Reihenfolge: erst unten, dann oben.
 - **Zurückgehalten, nicht beendet:** *Wajikkale* kommt von „zurückhalten“ (כלא, mit Alef). Fast gleich klingt „zu Ende sein“ (כלה, mit He).
-- **Übersetzungen:** „Zurückgehalten“ oder „gehemmt“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Hörte auf“: Mendelssohn. Der samaritanische Text schreibt das Verb ohne Alef. Das passt auch zu „zu Ende sein“.
+- **Übersetzungen:** Der Regen wurde „*zurückgehalten*“ oder „gehemmt“: Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. Er „hatte *aufgehört*“: die NIV. Der samaritanische Text schreibt das Verb ohne Alef. Das passt auch zu „zu Ende sein“. Die NIV setzt zudem den ganzen Vers in die Vorvergangenheit: Die Quellen „*waren* verschlossen worden“. Mathews erklärt den Grund: So kann das Wasser schon während der 150 Tage gefallen sein.
 
 ## Genesis 8,3
 
@@ -36,8 +36,9 @@ Schlagworte: Hifil · Seltene Wörter
 
 - **„Gehend und zurückkehrend“** (haloch waschow, הָלוֹךְ וָשׁוֹב): „Gehen“ meint hier keine Bewegung, sondern die Dauer: Das Wasser wich *immer weiter* zurück (Gesenius § 113u, Joüon S. 397, Waltke S. 590, Merwe S. 183).
 - **„Am Ende von 150 Tagen“** (mikze, מִקְצֵה): So lange war das Wasser nach 7,24 stark gewesen.
+- **Übersetzungen:** Nach 150 Tagen „*nahm* das Wasser *ab*“: Hirsch, Buber-Rosenzweig („wich“). Es „*begann* zu weichen“: Hamilton, denn in Vers 5 sinkt es immer noch. Bis dahin „*war* es schon *gesunken*“: Wenham. Alter setzt den Punkt anders: Die 150 Tage gehören zum nächsten Vers, „am Ende von 150 Tagen *kam die Arche zur Ruhe*“.
 
-Schlagworte: Infinitiv
+Schlagworte: Infinitiv · Übersetzungsfrage · Satzbau
 
 ## Genesis 8,4
 
@@ -49,7 +50,8 @@ Schlagworte: Infinitiv
 **Für Fortgeschrittene**
 
 - **Ararat ist hier eine Landschaft:** HALOT beschreibt ein Gebiet zwischen Vansee und Urmiasee. Der Vers nennt also keinen einzelnen Gipfel. Targum Onkelos und die Peschitta setzen dafür die „Berge von Kardu“, eine Gegend weiter südlich.
-- **Zählweise:** Der Monat hat eine Ordnungszahl („der siebte“), der Tag eine Grundzahl („siebzehn Tag“). Der siebzehnte war auch in 7,11 der Tag, an dem die Flut begann. Die Septuaginta nennt hier den *siebenundzwanzigsten*. Damit geht der Gleichklang verloren.
+- **Zählweise:** Der Monat hat eine Ordnungszahl („der siebte“), der Tag eine Grundzahl („siebzehn Tag“). Der siebzehnte war auch in 7,11 der Tag, an dem die Flut begann. Die Septuaginta nennt beide Male den *siebenundzwanzigsten* (siehe 7,11, „Für Profis“).
+- **Übersetzungen:** „Auf *den* Bergen“: Hirsch, Alter, Wenham. „Auf *einem* der Berge“: Hamilton. Die Mehrzahl kann im Hebräischen auch einen Einzelnen meinen, den man nicht näher bestimmt (Gesenius § 124o).
 
 Schlagworte: Namen · Wortspiel · Zahlen
 
@@ -74,7 +76,7 @@ Schlagworte: Namen · Wortspiel · Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Das er gemacht hatte“** (ascher assa, אֲשֶׁר עָשָׂה): Das Fenster oder die Arche? Beides ist möglich. Alle sechs verglichenen deutschen Übersetzungen beziehen den Satz auf das Fenster.
+- **„Das er gemacht hatte“** (ascher assa, אֲשֶׁר עָשָׂה): Das Fenster oder die Arche? Beides ist möglich. Hirsch, Buber-Rosenzweig und die NIV beziehen den Satz auf das Fenster.
 - **„Hatte gemacht“:** Das Hebräische hat keine eigene Form für die Vorvergangenheit. Das Perfekt im Nebensatz genügt.
 
 ## Genesis 8,7
@@ -87,11 +89,17 @@ Schlagworte: Namen · Wortspiel · Zahlen
 **Für Fortgeschrittene**
 
 - **„Er flog hin und her“ oder „er flog hinaus und kam gleich zurück“?** Wörtlich „er ging hinaus, hinausgehend und zurückkehrend“ (jazo waschow, יָצוֹא וָשׁוֹב). Waltke (S. 590) und Merwe (S. 182) hören eine wiederholte Bewegung. Nach Joüon folgt die Rückkehr sofort auf das Hinausfliegen (S. 395). **Davon hängt ab, ob der Rabe draußen kreiste oder nur kurz fort war.**
-- **Übersetzungen:** „Hin und her“: Zunz-Bibel („hin und wieder“), Philippson („ab und zu“), Goldschmidt („hin und wieder“), ebenso HALOT. Er kehrte jedes Mal zur Arche zurück: Mendelssohn, Hirsch. Raschi zur Stelle sieht ihn um die Arche kreisen.
-- **Das Gegenteil in den alten Übersetzungen:** Septuaginta und Peschitta sagen: „und er kehrte *nicht* zurück“. Die Septuaginta las wohl „nicht“ (לא) vor dem zweiten Verb. Dann war der Rabe, anders als die Taube beim ersten Flug, gleich verschwunden.
+- **Übersetzungen:** „Hin und her“: HALOT, Buber-Rosenzweig („in Zug und Kehre“), Alter, Wenham, Hamilton. Er kam „*immer wieder zurück*“, nämlich zur Arche: Hirsch. Raschi zur Stelle sieht ihn um die Arche kreisen.
 - **„Bis zum Vertrocknen“** (jewoschet, יְבֹשֶׁת): Ein Infinitiv mit einer sehr seltenen Endung (Joüon S. 181, Gesenius § 70e).
 
-Schlagworte: Übersetzungsfrage · Infinitiv
+**Für Profis**
+
+- **Kam der Rabe zurück?**
+  - *Lesarten:* Der hebräische Text sagt „hinausgehend und zurückkehrend“ (יצוא ושוב). Der Samaritaner und Targum Onkelos stimmen zu. Septuaginta und Peschitta sagen das Gegenteil: „und er kehrte *nicht* zurück“. Die Septuaginta nennt außerdem den Zweck: „um zu sehen, ob das Wasser nachgelassen hatte“.
+  - *Wie kam es dazu?* Der Zweck stammt aus Vers 8, wo er bei der Taube steht. Das „nicht“ gäbe hebräisch *welo schaw* (ולא שב) statt *waschow*. Vielleicht wollten die Übersetzer auch nur klären, dass der Rabe nicht wieder in die Arche kam.
+  - *Urteil:* Mathews: Die Septuaginta hat das Hebräische missverstanden und verdeutlicht. Auch Cassuto findet das „nicht“ im Satz unpassend. Den Zweck beim Raben hält Wenham für eine Angleichung an Vers 8. **Im einen Fall kreist der Rabe, bis das Land trocken ist. Im anderen ist er sofort verschwunden.**
+
+Schlagworte: Übersetzungsfrage · Infinitiv · Textvarianten
 
 ## Genesis 8,8
 
@@ -103,7 +111,7 @@ Schlagworte: Übersetzungsfrage · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Leicht sein“** (kalal, קלל): Die Grundbedeutung ist „leicht, gering sein“. In Vers 21 kehrt die Wurzel im Piel wieder und heißt dort „verfluchen“.
-- **Beim Raben fehlt der Zweck:** Nur bei der Taube steht, wozu sie fliegt. Die Septuaginta trägt den Zweck schon beim Raben nach.
+- **Beim Raben fehlt der Zweck:** Nur bei der Taube steht, wozu sie fliegt. (Zur Septuaginta siehe Vers 7.)
 - **„Von ihm weg“** (me'itto, מֵאִתּוֹ): Zwei Präpositionen in einem Wort: „von mit ihm“, also aus seiner Nähe.
 
 ## Genesis 8,9
@@ -143,7 +151,7 @@ Schlagworte: Wortspiel · Stil
 **Für Fortgeschrittene**
 
 - **„Frisch abgerissen“** (taraf, טָרָף): Als Beiwort steht das Wort nur hier. Manche leiten es von „zerreißen“ (טרף) ab. HALOT nimmt eine zweite Wurzel an, die im Arabischen „frisch sein“ heißt. Dazu passt Ezechiel 17,9, wo ein sehr ähnliches Wort die frischen Triebe meint. In beiden Fällen trägt das Wort den Beweis: Ein altes, angetriebenes Blatt hätte nichts bewiesen.
-- **Übersetzungen:** „Abgerissen“ oder „gepflückt“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Frisch gepflückt“: Goldschmidt. „Frisch“: HALOT. „Als Nahrung“: Hirsch. So deutet es ein Midrasch, den Raschi zur Stelle anführt.
+- **Übersetzungen:** „Abgerissen“ oder „gepflückt“: Targum Onkelos, Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Frisch*“: HALOT. Beides zugleich, „*frisch gepflückt*“: die NIV. „Als *Nahrung*“: Hirsch. So deutet es ein Midrasch, den Raschi zur Stelle anführt.
 - **Beiwort oder Verb?** Mit diesen Vokalen steht das Wort laut Masora zweimal im Tanach (Vatikan, hebr. Hs. 14). In Hosea 6,1 ist es ein Verb: „Er hat *zerrissen*“. So liest es Raschi zur Stelle auch hier: „Er riss ab.“ Das Verb wäre männlich, „in *ihrem* Mund“ aber weiblich. Raschi schließt daraus, dass die Taube ein Männchen war.
 - **Aus „ob“ wird „dass“:** In Vers 8 sollte die Taube zeigen, *ob* das Wasser gesunken war. Nun weiß Noach, *dass* (ki, כִּי) es gesunken ist. Das Verb ist dasselbe.
 
@@ -172,6 +180,7 @@ Schlagworte: Seltene Wörter
 - **„Er entfernte“** (wajassar, וַיָּסַר): Hifil. Im Kal sieht dieselbe Form gleich aus und heißt „er wich ab“. Nur der Sinn entscheidet (Gesenius § 72t).
 - **„Er sah, und siehe“** (wehinne, וְהִנֵּה): Nach „sehen“ steht statt „dass“ ein „siehe“ (Joüon S. 612). Merwe hört darin Überraschung (S. 412).
 - **„Decke“** (michsse, מִכְסֵה): Sonst nur beim Wüstenheiligtum gebraucht, für die Decken des Zeltes und der Geräte.
+- **Übersetzungen:** Das Wasser *war* abgetrocknet: Hirsch, Alter, Hamilton, die NIV. Es *begann* zu trocknen oder war noch dabei: Wenham, die NJPS, die NAB, die NJB. Ihr Grund: Erst in Vers 14, fast zwei Monate später, ist die Erde ganz trocken.
 
 Schlagworte: Hifil · Zeitangaben
 
@@ -240,13 +249,22 @@ Schlagworte: Ketiv und Qere · Wortstellung
 - **Viermal „alles“** (kol, כָּל): Eine Aufzählung ohne „und“ zwischen den ersten Gliedern. Das Verb folgt erst am Ende: „sie gingen hinaus“.
 - **„Alles, was sich regt“** (kol romess, כֹּל רוֹמֵשׂ): Vom engen „Kriechtier“ geht der Vers zum weiten „alles, was sich regt“ über.
 
+**Für Profis**
+
+- **Vieh oder Kriechtiere?**
+  - *Lesarten:* Der hebräische Text zählt auf: „alles Wild, alles *Kriechende* (הרמש) und alle Vögel, alles, was sich regt“. An zweiter Stelle steht in der Septuaginta und der Peschitta „alles *Vieh*“ (הבהמה). Der Samaritaner ordnet um: Wild, Vögel, dann „alles Kriechende, das sich regt“.
+  - *Wie kam es dazu?* Drei ähnliche Glieder mit „alles“ geraten leicht durcheinander. Hendel vermutet, dass zwei Wörter die Plätze tauschten und die Reihe dann geflickt wurde. „Vieh“ kann aus den anderen Listen der Fluterzählung stammen.
+  - *Urteil:* Hendel liest etwa wie der Samaritaner. Wenham neigt zum hebräischen Text und nennt einen Grund aus der Erzählung: Hätte Noach *alles* Vieh freigelassen, so hätte er in Vers 20 nichts zu opfern gehabt.
+
+Schlagworte: Textvarianten
+
 ## Genesis 8,20
 
 **Für Anfänger**
 
 - **„Altar“** (misbeach, מִזְבֵּחַ): Von „schlachten“ (sawach, זבח). Hier steht das Wort zum ersten Mal in der Tora.
 - **„Brandopfer“** (olot, עֹלֹת): Von „hinaufgehen“ (ala, עלה). „Er brachte dar“ (wajaal, וַיַּעַל) ist dieselbe Wurzel im Hifil: „er ließ hinaufgehen“.
-- **Übersetzungen:** Das Bild vom Aufsteigen behalten Hirsch („Emporopfer“) und Buber-Rosenzweig („Darhöhungen“). „Ganzopfer“, weil das ganze Tier verbrannt wird: Zunz-Bibel, Philippson, ähnlich Mendelssohn. „Brandopfer“: Goldschmidt.
+- **Übersetzungen:** Das Bild vom Aufsteigen behalten Hirsch („Emporopfer“) und Buber-Rosenzweig („Darhöhungen“). „*Ganzopfer*“, weil das ganze Tier verbrannt wird: Hamilton. „Brandopfer“: Alter, Wenham.
 
 **Für Fortgeschrittene**
 
@@ -261,18 +279,24 @@ Schlagworte: Opfer · Gleiche Wurzel
 
 - **„Er roch den Geruch“** (wajarach … reach, וַיָּרַח … רֵיחַ): Verb und Nomen haben dieselbe Wurzel.
 - **„Beruhigend“** (ha-nichoach, הַנִּיחֹחַ): Ein fester Ausdruck der Opfersprache. Mit „ließ sich nieder“ (V. 4) und „Ruheplatz“ (V. 9) klingt auch dieses Wort an Noach an.
-- **Übersetzungen:** „Lieblich“ oder „angenehm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Beruhigend“: HALOT, ähnlich Buber-Rosenzweig („Ruch des Geruhens“). „Willfahrung“: Hirsch. Targum Onkelos sagt nicht, dass Gott riecht: Er „nahm das Opfer mit Wohlgefallen an“.
+- **Übersetzungen:** „*Beruhigend*“: HALOT, Wenham, Buber-Rosenzweig („Ruch des Geruhens“), Hamilton („Ruhe bringend“). „*Angenehm*“ oder „duftend“: die NJPS, die NIV, Alter. „*Willfahrung*“: Hirsch. Targum Onkelos sagt nicht, dass Gott riecht: Er „nahm das Opfer mit Wohlgefallen an“.
 - **„Zu seinem Herzen“** (el libbo, אֶל לִבּוֹ): Er sprach bei sich.
 
 **Für Fortgeschrittene**
 
 - **„*Denn* das Sinnen … ist böse“ oder „*auch wenn* es böse ist“?** *Ki* (כִּי) lässt beides zu. In 6,5 war dasselbe böse „Sinnen“ (jezer, יֵצֶר) der Anlass der Flut. **Davon hängt ab, ob die Schwäche des Menschen hier der Grund der Schonung ist oder ob Gott ihn trotz ihr schont.**
-- **Übersetzungen:** „Denn“ oder „weil“: Targum Onkelos, Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. „Obwohl“: Zunz-Bibel. „Wenn“: Hirsch.
-- **„Verfluchen“** (lekallel, לְקַלֵּל): Nicht *arar* wie in 3,17, sondern Piel von „leicht sein“ (V. 8 und 11): jemanden gering machen.
+- **Übersetzungen:** „Denn“ oder „weil“: Targum Onkelos, Buber-Rosenzweig, Alter, Wenham, die NJPS. „*Obwohl*“ oder „so böse es auch ist“: Hamilton, die NIV, die REB. Hamilton begründet es mit 6,5: Dort war das böse Sinnen der Grund *für* die Flut, also kann es hier nicht der Grund *gegen* sie sein. „*Wenn*“: Hirsch.
+- **„Verfluchen“** (lekallel, לְקַלֵּל): Nicht *arar* wie in 3,17, sondern Piel von „leicht sein“ (V. 8 und 11): jemanden gering machen. Wenham hört darin ein milderes Wort, Hendel ein gleich starkes. Hamilton denkt gar nicht an Worte, sondern an die Tat: Gott will die Erde nicht mehr „*verwüsten*“. Ähnlich Speiser und die NJPS („dem Unheil preisgeben“).
 - **Zweimal „nicht mehr“:** Das Wort „noch“ (od, עוֹד) steht erst hinter, dann vor dem Infinitiv. Man kann daraus zwei Zusagen hören: „nicht *weiter* verfluchen“ und „nicht *noch einmal* schlagen“. Raschi zur Stelle hört in der Verdopplung einen Schwur.
-- **„Wegen des Menschen“** (ba'awur, בַּעֲבוּר): Die Septuaginta hat: „wegen der *Werke* der Menschen“. Sie las wohl „Werk“ (עבד) mit Dalet statt Resch, wie schon in 3,17.
 
-Schlagworte: Übersetzungsfrage · Wortspiel · Opfer
+**Für Profis**
+
+- **Wegen des Menschen oder wegen seiner Werke?**
+  - *Lesarten:* „*Wegen* des Menschen“ (בעבור האדם) hat der hebräische Text, ebenso der Samaritaner. In der Septuaginta heißt es: „wegen der *Werke* der Menschen“. Ebenso übersetzt sie in 3,17.
+  - *Wie kam es dazu?* Vielleicht sah der Übersetzer in *ba'awur* die Wurzel „arbeiten, tun“ (עבד). Dalet und Resch sind leicht zu verwechseln. Oder er wollte nur verdeutlichen, was an dem Menschen den Fluch verdient. Sicher ist es nicht.
+  - *Urteil:* Mathews nimmt es als Erklärung der Septuaginta. Wenham, Hamilton und Hendel übersetzen den hebräischen Text.
+
+Schlagworte: Übersetzungsfrage · Wortspiel · Opfer · Textvarianten
 
 ## Genesis 8,22
 
@@ -286,7 +310,14 @@ Schlagworte: Übersetzungsfrage · Wortspiel · Opfer
 - **Das „und“ zeigt die Paare an:** Zwischen den Paaren steht *we-*. Innerhalb der Paare steht *wa-*: *wachom*, *wachoref*, *walajla*. Nur das erste Paar weicht ab (Joüon S. 321).
 - **„Und Ernte“** (we-kazir, וְקָצִיר): Die Masora verbindet zwei Stellen dieses Buches, an denen das Wort so steht (Vatikan, hebr. Hs. 14). Die andere ist 45,6. Dort gibt es in Ägypten fünf Jahre lang „kein Pflügen *und Ernten*“. Eine örtliche Hungersnot bleibt also möglich.
 - **„Solange“** (od, עֹד): „Noch alle Tage der Erde“, das heißt, solange die Erde besteht. Die Zusage hat also ein Maß.
-- **Übersetzungen:** „Solange“ die Erde besteht: Mendelssohn, Goldschmidt. „Fortan“ oder „hinfort“: Zunz-Bibel, Philippson, Buber-Rosenzweig. Hirsch macht daraus einen eigenen Satz: „immer sollen alle Erdentage sein“. **Davon hängt ab, ob der Vers eine Frist nennt oder nur den Beginn der Zusage.**
+- **Übersetzungen:** „*Solange*“ die Erde besteht: Alter, Wenham, Hamilton, die NIV. „*Hinfort*, alle Tage der Erde“: Buber-Rosenzweig. Hirsch macht daraus einen eigenen Satz: „immer sollen alle Erdentage sein“. **Davon hängt ab, ob der Vers eine Frist nennt oder nur den Beginn der Zusage.**
 - **Ein Verb für alle acht:** Nach mehreren Subjekten, die mit „und“ verbunden sind, steht es in der Mehrzahl (Gesenius § 146d).
 
-Schlagworte: Dichtung · Waw
+**Für Profis**
+
+- **Gehört „noch“ in den Vers?**
+  - *Lesarten:* Der hebräische Vers beginnt mit „*noch* alle Tage der Erde“ (עד כל ימי הארץ). In der Septuaginta fehlt „noch“: „Alle Tage der Erde sollen Saat und Ernte … nicht aufhören.“ Einige ihrer Handschriften haben es (bei Field).
+  - *Wie kam es dazu?* In Vers 21 steht „noch“ (עוד) zweimal, jedes Mal mit „nicht“ zusammen: „nicht mehr“. Das Wort könnte von dort herüberklingen.
+  - *Urteil:* Hendel hält das für möglich und lässt „noch“ weg. Alter, Wenham und Hamilton behalten es und hören darin das „solange“.
+
+Schlagworte: Dichtung · Waw · Textvarianten

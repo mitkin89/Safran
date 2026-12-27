@@ -9,6 +9,15 @@
 
 - **„Söhne des Ostens“** (wene kedem, בְנֵי קֶדֶם): „Söhne von“ bezeichnet hier Leute, die zu einer Gegend gehören. *Kedem* heißt „vorn“ und „Osten“: Man orientierte sich nach der aufgehenden Sonne.
 
+**Für Profis**
+
+- **Ein Zusatz: zu wem Jaakow geht**
+  - *Lesarten:* Der hebräische Text nennt nur das Land. Die Septuaginta ergänzt: „zu Lawan, dem Sohn Betuels, dem Aramäer, dem Bruder Riwkas, der Mutter Jaakows und Esaws“.
+  - *Wie kam es dazu?* Die Worte stehen fast genauso in 28,5. Von dort wurde der Satz aufgefüllt. So weiß der Leser von Anfang an, wohin die Reise führt.
+  - *Urteil:* Wenham hört in dem Zusatz ein Echo von 28,5 und bleibt beim kurzen hebräischen Text.
+
+Schlagworte: Textvarianten
+
 ## Genesis 29,2
 
 **Für Anfänger**
@@ -32,7 +41,14 @@
 **Für Fortgeschrittene**
 
 - **Vier Verben, eine Gewohnheit:** „Versammelt werden, wälzen, tränken, zurücklegen“ stehen im Perfekt mit *we-*. Das setzt die Gewohnheit aus Vers 2 fort: „jedes Mal wälzten sie“ (Waltke S. 527). Für einmalige Taten stünde die Erzählform.
-- **Herden oder Hirten?** Der samaritanische Text hat „alle Hirten“ statt „alle Herden“, ebenso in Vers 8. Dann ist auch klar, wer den Stein wälzt.
+- **Wer wälzt den Stein?** Genannt sind im Satz nur „alle Herden“. Gemeint sind die Hirten. Sie bleiben ungenannt wie das „man“ in Vers 2 (siehe unten).
+
+**Für Profis**
+
+- **Herden oder Hirten?**
+  - *Lesarten:* „Alle *Herden*“ (העדרים) hat der hebräische Text hier und in Vers 8. „Alle *Hirten*“ (הרעים) hat der Samaritaner an beiden Stellen, die Septuaginta nur in Vers 8.
+  - *Wie kam es dazu?* Die beiden Wörter sehen sich ähnlich. Außerdem glättet „Hirten“ den Satz: Herden können keinen Stein wälzen.
+  - *Urteil:* Hamilton übersetzt „Hirten“. Dann ist auch klar, wen Jaakow in Vers 4 mit „zu ihnen“ anspricht. Den hebräischen Text hält er aber für möglich, wenn man „man wälzte“ versteht. So übersetzt Wenham und bleibt bei „Herden“.
 
 Schlagworte: Gewohnheit · Textvarianten
 
@@ -163,7 +179,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Ja, gewiss“ oder „nur“?** (ach, אַךְ): Das Wörtchen kann bekräftigen oder einschränken. **Davon hängt ab, ob Lawan herzlich redet oder schon einen Vorbehalt anmeldet.**
-- **Übersetzungen:** Bekräftigend: Mendelssohn („Wahrlich!“), Zunz-Bibel, Philippson und Goldschmidt („Ja“), Buber-Rosenzweig („Freilich“), ebenso HALOT. Einschränkend, „dennoch“: Hirsch.
+- **Übersetzungen:** Bekräftigend: Buber-Rosenzweig („Freilich“), Alter, Wenham und Hamilton („wahrlich“, „in der Tat“), ebenso HALOT. Einschränkend, „dennoch“: Hirsch. Hamilton lehnt es ausdrücklich ab, hier Enttäuschung zu hören. Wenham lässt es offen: Jaakow verstand den Satz als herzlichen Willkommensgruß, Lawan kann ihn widerwillig gemeint haben.
 
 ## Genesis 29,15
 
@@ -175,7 +191,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **Was wird gefragt?** Wörtlich: „Bist du etwa mein Bruder und dienst mir umsonst?“ Die Frage betrifft nur den zweiten Teil: „Sollst du mir umsonst dienen, *weil* du mein Verwandter bist?“ (Joüon S. 576, Waltke S. 534, Gesenius § 112cc). Sarna erwägt noch: „Bist du *denn* mein Verwandter, dass du umsonst dienst?“ Dann stuft Lawan ihn zum Lohnarbeiter herab.
-- **Übersetzungen:** Eine einzige Frage mit „weil“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Wenn auch“: Hirsch. Erst eine Feststellung, „Wirklich du bist mein Bruder“, dann die Frage: Philippson. Auch die Peschitta beginnt mit „wahrhaftig“.
+- **Übersetzungen:** „*Weil* du mein Verwandter bist“: Buber-Rosenzweig, Alter, Hamilton, die NJPS, ähnlich Hirsch („wenn du auch … deshalb“). „*Obwohl* du mein Verwandter bist“: Wenham. Die Peschitta beginnt mit einer Feststellung: „*Wahrhaftig*, du bist mein Bruder.“ **Davon hängt ab, ob Verwandtschaft ein Grund ist, umsonst zu arbeiten, oder ein Grund dagegen.**
 - **„Dienen“** (awad, עבד): Hier beginnt das Leitwort. In den Versen 15 bis 30 steht das Verb sechsmal.
 
 Schlagworte: Leitwort dienen · Frage
@@ -200,7 +216,7 @@ Schlagworte: Leitwort dienen · Frage
 **Für Fortgeschrittene**
 
 - **Leas Augen, „schwach“ oder „zart“?** (rakkot, רַכּוֹת): *Rach* heißt „weich, zart“, so beim Kalb in 18,7 und bei den Kindern in 33,13. Gesenius versteht „matt“ (§ 145n). Sarna denkt an fehlenden Glanz, nicht an schlechtes Sehen. Alter hält „glanzlos“ für geraten, da der Tanach das Wort sonst nie so gebraucht. **Davon hängt ab, ob der Satz einen Makel oder etwas Schönes nennt.** Raschi zur Stelle erklärt sie als weich vom Weinen: Lea fürchtete, Esaw heiraten zu müssen.
-- **Übersetzungen:** „Schwach“ oder „matt“: Mendelssohn („blöde“, damals für schwachsichtig), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT, ebenso die Septuaginta. „Zart“: Hirsch. „Schön“: Targum Onkelos.
+- **Übersetzungen:** „Schwach“ oder „matt“: Buber-Rosenzweig, die NJPS, die NIV, die REB, HALOT, ebenso die Septuaginta. „Zart“ oder „sanft“: Hirsch, Alter, Wenham, Hamilton, so schon die griechischen Übersetzer Aquila und Symmachus. „Schön“: Targum Onkelos, die NRSV und die NAB. Hamilton begründet „zart“ damit, dass *rach* nur selten „schwach“ heißt: Lea habe die Augen einer viel jüngeren Frau. Mathews bleibt beim Makel, weil der Satz die Schwestern einander gegenüberstellt.
 - **Die andere Stelle:** *Rakkot* steht nur zweimal im Tanach, so auch die Masora (Berlin, Ms. or. quart. 9). In Ijow (Hiob) 40,27 sind es „sanfte“ Worte. Das Wort selbst ist also kein Tadel.
 - **„Rachel *aber*“:** Der Name steht vor dem Verb. Das stellt die Schwestern einander gegenüber.
 
@@ -319,9 +335,16 @@ Schlagworte: Leitwort Betrug · Betonung
 **Für Fortgeschrittene**
 
 - **„Die Woche *dieser*“** (schewua sot, שְׁבֻעַ זֹאת): Nicht „diese Woche“, sondern „die Woche dieser Frau“, also Leas (Waltke S. 239). *Schewua* ist die verkürzte Form vor einem zweiten Nomen.
-- **„Es wird gegeben“ oder „wir wollen geben“?** (wenittena, וְנִתְּנָה): Die Form kann Nifal sein, „und dir wird gegeben“, oder die Absichtsform der ersten Person Mehrzahl. Raschi zur Stelle versteht die Mehrzahl „wir“. Der samaritanische Text, die Septuaginta und die Peschitta haben „*ich* werde geben“.
-- **Übersetzungen:** „Wir geben“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Mendelssohn kommt dem Nifal nahe: „so sollst du auch diese bekommen“.
+- **„Es wird gegeben“ oder „wir wollen geben“?** (wenittena, וְנִתְּנָה): Die Form kann Nifal sein, „und dir wird gegeben“, oder die Absichtsform der ersten Person Mehrzahl. Raschi zur Stelle versteht die Mehrzahl „wir“. Andere Textzeugen haben „ich“ (siehe unten).
+- **Übersetzungen:** „*Wir* geben“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, Wenham, die NJPS. „*Wird* dir gegeben“, ohne zu sagen, von wem: Hamilton.
 - **Rachel zuerst, Lohn danach:** Jaakow muss nur die Woche abwarten. Die sieben weiteren Jahre folgen (Vers 30).
+
+**Für Profis**
+
+- **„Wir geben“ oder „ich gebe“?**
+  - *Lesarten:* Der hebräische Text (ונתנה) lässt „wir wollen geben“ oder „wird gegeben“ zu, Onkelos hat „wir“. „*Ich* werde geben“ (ואתן) haben der Samaritaner, die Septuaginta, die Peschitta und die Vulgata.
+  - *Wie kam es dazu?* Lawan spricht allein, und in Vers 28 gibt auch er allein. Die Einzahl passt dazu besser. Wahrscheinlich wurde das auffällige „wir“ geglättet.
+  - *Urteil:* Wenham und Hamilton behalten den hebräischen Text. Für Wenham stützen die anderen Zeugen aber das tätige „geben“ gegen das passive „wird gegeben“. Mathews zeigt, was am „wir“ hängt: Lawan versteckt sich hinter der Gemeinschaft und macht seine eigene Schuld kleiner.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -351,9 +374,16 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 - **„Mehr als“ oder „statt“?** *Min* kann beides heißen. Joüon versteht „mehr als“ (S. 490), Waltke übersetzt „rather than“, „lieber als, statt“ (S. 265). **Davon hängt ab, ob Jaakow Lea weniger oder gar nicht liebt.** Vers 31 nennt sie „gehasst“.
 - **Zweimal „auch“** (gam, גַּם): „*Auch* zu Rachel“ ist klar. „Er liebte *auch* Rachel mehr als Lea“ ist schwierig. Man kann es so verstehen: Er kam zu ihr und liebte sie auch, und zwar mehr als Lea. Luzzatto löst es anders: *Auch* nach der Ehe mit beiden blieb die Liebe zu Rachel unvermindert.
-- **Übersetzungen:** So verstehen es Hirsch („liebte auch Rachel, mehr als Lea“) und Buber-Rosenzweig. „*Noch* mehr“: Zunz-Bibel. Mendelssohn und Goldschmidt lassen das zweite „auch“ weg.
+- **Übersetzungen:** „*Mehr* als Lea“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Er liebte Rachel, *nicht* Lea“: Hamilton. Sein Grund: Der nächste Vers nennt Lea „gehasst“, und das könne nicht „weniger geliebt“ heißen. Das zweite „auch“ behalten Hirsch („liebte auch Rachel, mehr als Lea“) und Buber-Rosenzweig. Alter und Wenham (in seiner Anmerkung) hören darin eine Verstärkung: „er liebte Rachel *wirklich*“.
 
-Schlagworte: Vergleich · Übersetzungsfrage
+**Für Profis**
+
+- **Ein „auch“ zu viel?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben zweimal „auch“ (גם). Die Septuaginta und die Vulgata übersetzen das zweite nicht.
+  - *Wie kam es dazu?* Entweder ließen die Übersetzer ein Wort weg, das sie störte. Oder ein Schreiber wiederholte versehentlich „auch Rachel“ aus dem Satz davor.
+  - *Urteil:* Wenham behält das Wort, weil auch der Samaritaner es bezeugt. Mathews weiß, dass man es oft streicht, sieht aber einen Sinn darin: Rachel wird durch Lawans Betrug zur „Auch“-Frau, so wie Jaakow als „Auch“-Sohn den Erstgeborenen verdrängte.
+
+Schlagworte: Vergleich · Übersetzungsfrage · Textvarianten
 
 ## Genesis 29,31
 
@@ -365,7 +395,7 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Gehasst“** (senua, שְׂנוּאָה): „Hassen“ und „nicht lieben“ sind im Hebräischen weniger scharf getrennt als im Deutschen (Joüon S. 571). HALOT versteht eine Frau, die verschmäht wird und im Rang sinkt. So stehen auch in Deuteronomium 21,15 „die Geliebte“ und „die Gehasste“ nebeneinander.
-- **Übersetzungen:** „Gehaßt“: Mendelssohn, Hirsch, Buber-Rosenzweig. „Mißfällig“: Zunz-Bibel, Philippson. „Minderlieb“: Goldschmidt.
+- **Übersetzungen:** „Gehasst“: Hirsch, Buber-Rosenzweig, die RSV. „Verschmäht“: Alter. „Ungeliebt“: Wenham, Hamilton, die NJPS.
 - **„Rachel *aber*“:** Ein Satz ohne Verb nennt den Gegensatz.
 
 ## Genesis 29,32
@@ -393,7 +423,7 @@ Schlagworte: Namen · Wortspiel
 
 - **Gleichklang und vielleicht auch Herkunft:** Alle drei Buchstaben von „hören“ stehen im Namen, dazu die Endung *-on*. Die Erklärung kann also sprachlich zutreffen.
 - **Zweimal „ki“** (כִּי): Das erste leitet nur die Rede ein, wie ein Doppelpunkt. So versteht es auch HALOT. Das zweite heißt „dass“.
-- **Übersetzungen zum ersten „ki“:** „Weil“: Mendelssohn, Zunz-Bibel, Goldschmidt. „Ja“: Philippson, Buber-Rosenzweig. Hirsch lässt es weg.
+- **Übersetzungen:** Das erste „ki“ als Bekräftigung, „ja“: Buber-Rosenzweig, Alter. Als Begründung, „weil“: die NJPS, die NIV. Nur als Doppelpunkt, also unübersetzt: Hirsch, Wenham.
 - **Was hat Gott gehört?** „Dass ich gehasst bin.“ In Vers 31 *sah* er es, jetzt *hört* er es.
 
 Schlagworte: Namen
@@ -408,8 +438,15 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Gleichklang:** Name und Verb teilen Lamed und Waw. Ob der Name wirklich von לוה kommt, ist umstritten.
-- **„*Er* nannte“** (kara, קָרָא): Bei Reuwen, Schimon und Jehuda gibt Lea den Namen. Hier steht das Verb männlich, etwa „man nannte“ oder „er, Jaakow, nannte“. Der samaritanische Text hat „sie nannte“, wohl auch die Peschitta. Auch Raschi zur Stelle fällt der Wechsel auf. Er führt einen Midrasch an, nach dem ein Engel das Kind vor Gott brachte und Gott selbst ihm den Namen gab.
-- **Übersetzungen:** „Man nannte“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Nannte *er*“: Hirsch. „*Sie*“: Goldschmidt.
+- **„*Er* nannte“** (kara, קָרָא): Bei Reuwen, Schimon und Jehuda gibt Lea den Namen. Hier steht das Verb männlich, etwa „man nannte“ oder „er, Jaakow, nannte“. Andere Textzeugen haben „sie nannte“ (siehe unten). Auch Raschi zur Stelle fällt der Wechsel auf. Er führt einen Midrasch an, nach dem ein Engel das Kind vor Gott brachte und Gott selbst ihm den Namen gab.
+- **Übersetzungen:** „Man nannte“ oder „er wurde genannt“: Buber-Rosenzweig, Hamilton, die NJPS, die NRSV. „Nannte *er*“: Hirsch. „*Sie*“: Wenham, die NAB und die REB.
+
+**Für Profis**
+
+- **Wer nannte ihn Lewi: er, man oder sie?**
+  - *Lesarten:* „*Er* nannte“ (קרא) hat der hebräische Text. „*Sie* nannte“ (קראה) haben der Samaritaner, ein Teil der griechischen Handschriften, das palästinische Targum und wohl die Peschitta.
+  - *Wie kam es dazu?* Der Unterschied ist ein einziges He am Wortende. Es kann ausgefallen sein. Oder man hat es ergänzt, weil bei Reuwen, Schimon und Jehuda die Mutter den Namen gibt.
+  - *Urteil:* Wenham folgt dem Samaritaner: „sie“. Hamilton bleibt beim hebräischen Text und versteht ihn unpersönlich. Auch Mathews erklärt die Form so: „*man* nannte ihn“, wie in 25,30.
 
 Schlagworte: Namen · Textvarianten
 
