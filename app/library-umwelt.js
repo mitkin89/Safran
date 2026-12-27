@@ -1,5 +1,5 @@
 // Verweise auf altorientalische Texte in Kommentaren: „ANET 321“ und „COS 2.28“ führen zum COS-Text im Reiter „ANET“ (Seiten nach der Konkordanz in anet-data.js);
-// in „Vers für Vers“ auch die Namen bekannter Texte (Gesetze Hammurabis, Gilgamesch …). Dazu die Bilder zu „Vers für Vers“ (vfv-bilder.js).
+// in „Urim“ auch die Namen bekannter Texte (Gesetze Hammurabis, Gilgamesch …). Dazu die Bilder zu „Urim“ (vfv-bilder.js).
 window.LibraryUmwelt = (() => {
 'use strict';
 const ANET = /\bANET(?:S|[²³]|[23](?=[\s,]))?[,:]?\s*(?:(?:pp?|S)\.\s*)?(\d{1,3})(?!\d)[a-dA-D]?(?:\s*[-–]\s*(\d{1,3})(?!\d))?/g, COS = /\bCOS\s+(?:(\d)\.(\d{1,3}[A-Z]?)|(I{1,3}|IV)[,:]?\s*(?:Nr\.|no\.)\s*(\d{1,3}[A-Z]?))(?![\d])/g;
@@ -35,7 +35,7 @@ function literal(text, docs) {
   for (const m of text.matchAll(COS)) { const id = m[1] ? m[1] + '.' + m[2] : ROMAN[m[3]] + '.' + m[4], hit = docs[id] ? [id] : Object.keys(docs).filter(k => k.startsWith(id) && /^[A-Z]$/.test(k.slice(id.length))).sort().slice(0, 5); if (hit.length) out.push([m.index, m.index + m[0].length, hit]); }
   return out.sort((a, b) => a[0] - b[0]);
 }
-// Namen in „Vers für Vers“: je Absatz jeder Text einmal
+// Namen in „Urim“: je Absatz jeder Text einmal
 function named(text, para, seen) {
   const out = [];
   for (const [re, id, cond] of NAMES) { if (seen.has(id) || (cond && !cond.test(para))) continue; const m = re.exec(text); if (!m || out.some(o => m.index < o[1] && m.index + m[0].length > o[0])) continue; seen.add(id); out.push([m.index, m.index + m[0].trimEnd().length, [id]]); }
@@ -62,7 +62,7 @@ function create(host) {
     const cs = $$('#cmtBody .cmt').filter(c => !c.dataset.um && /\b(?:ANET|COS)/.test(c.textContent)); if (!cs.length) return;
     need().then(() => { for (const c of cs) if (!c.dataset.um) { c.dataset.um = '1'; for (const ct of c.querySelectorAll('.ct')) walk(ct, s => /ANET|COS/.test(s) ? literal(s, docs()) : []); } }).catch(() => {});
   }
-  // „Vers für Vers“: Absätze sind schon getrennt (library-schlagworte.js); segs = [[Element, Text]]
+  // „Urim“: Absätze sind schon getrennt (library-schlagworte.js); segs = [[Element, Text]]
   function paragraphs(segs, book, chap) {
     for (const [el, text] of segs) if (!el.dataset.um) { el.dataset.um = '1'; const seen = new Set(); walk(el, s => named(s, text, seen)); }
     const pics = ((window.VFV_BILDER || {})[book] || {})[chap]; if (!pics) return;

@@ -1,5 +1,5 @@
 'use strict';
-// Kommentar „Vers für Vers“: Stellen ohne Buchnamen („9,15“, „V. 4“, „Kap. 11“) gehören zum kommentierten Buch und Kapitel (Angabe home)
+// Kommentar „Urim“: Stellen ohne Buchnamen („9,15“, „V. 4“, „Kap. 11“) gehören zum kommentierten Buch und Kapitel (Angabe home)
 const assert = require('node:assert/strict'), A = require('../autoref.js');
 const refs = (s, home = 'Joshua 2') => [...A.link(s, { last: '', home }).matchAll(/data-sref="([^"]+)"/g)].map(m => m[1]);
 for (const [s, want] of [
@@ -14,6 +14,6 @@ for (const [s, want] of [
   ['Mischna (Sota 7,3; 8,1) und 6,4', ['Mishnah Sotah 7:3', 'Mishnah Sotah 8:1', 'Joshua 6:4']],
   ['um 1550 v.; 2,5 Meter hoch, etwa 2,5 mal 2,5 m; (Josephus, Altertümer 5,1,14); Bereschit Rabba 1,4', []],
 ]) assert.deepEqual(refs(s), want, s);
-assert.deepEqual(refs('V. 3', 'Vers für Vers (KI-Entwurf) on Joshua 9:4'), ['Joshua 9:3']);
+assert.deepEqual(refs('V. 3', 'Urim (KI-Entwurf) on Joshua 9:4'), ['Joshua 9:3']);
 assert.deepEqual(refs('9,15 und V. 4', ''), []); // ohne home bleibt alles wie bisher
 const h = 'Text <i>x</i> (9,15), <b>V. 7</b>'; assert.equal(A.link(h, { last: '', home: 'Joshua 2' }).replace(/<\/?a\b[^>]*>/g, ''), h); // der Text selbst ändert sich nicht

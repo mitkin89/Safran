@@ -1,5 +1,5 @@
 'use strict';
-// Schlagworte zu „Vers für Vers“: Daten aktuell und vollständig, Filter mit Zusammenhang.
+// Schlagworte zu „Urim“: Daten aktuell und vollständig, Filter mit Zusammenhang.
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const root = path.join(__dirname, '..'), T = require('../tools/vers-fuer-vers/schlagworte.cjs');
 const ctx = { window: {} }; vm.createContext(ctx);

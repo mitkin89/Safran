@@ -1,7 +1,7 @@
-"""Baut den grammatischen Kommentar „Wort für Wort (KI-Entwurf) on …“ und die „Themenkarten“ aus den Markdown-Dateien
+"""Baut den grammatischen Kommentar „Tummim (KI-Entwurf) on …“ und die „Themenkarten“ aus den Markdown-Dateien
 in tools/wort-fuer-wort/. Fehlende Kapitel bleiben leer, bis ihre Datei vorliegt.
 
-Aufruf (im Ordner app): python3 tools/wort-fuer-wort/build.py && node tools/ownlinks/build.js --only "Wort für Wort (KI-Entwurf) on Genesis"
+Aufruf (im Ordner app): python3 tools/wort-fuer-wort/build.py && node tools/ownlinks/build.js --only "Tummim (KI-Entwurf) on Genesis"
 Korrekturen gehören in die Markdown-Dateien, nicht in die JSON-Datei."""
 import hashlib, html, json, os, re
 
@@ -64,5 +64,5 @@ for book in BOOKS:
         for v, lines in secs:
             for k in re.findall(r'siehe Karte „(.+?“?)“(?=[).])', '\n'.join(lines)): assert any(n == k or n.startswith(k) for n in names), (f, v, k)
             text[c - 1][int(v) - 1] = body(lines)
-    write(f'Wort für Wort (KI-Entwurf) on {book}', VERSION, text, ['Chapter', 'Verse'])
-write('Wort für Wort – Themenkarten (KI-Entwurf)', VERSION, [[f'<b>{inline(n)}</b><br>' + body(l)] for n, l in cards], ['Karte', 'Absatz'])
+    write(f'Tummim (KI-Entwurf) on {book}', VERSION, text, ['Chapter', 'Verse'])
+write('Tummim – Themenkarten (KI-Entwurf)', VERSION, [[f'<b>{inline(n)}</b><br>' + body(l)] for n, l in cards], ['Karte', 'Absatz'])

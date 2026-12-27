@@ -610,7 +610,7 @@ function linkText(text, st) {
     if (AMOR(text, m)) continue;
     const t = titleOf(m[1]); if (!t) continue;
     const ch = +m[2], v = +m[3]; if (!ch || !v || ch > 150) continue;
-    if (HOME && m[4] && /^,\s?\d/.test(text.slice(m.index + m[0].length))) { m[0] = m[0].replace(/\s*[-–]\s*\d+$/, ''); m[4] = ''; } // „Ex 15,22–16,3“ ist 15,22 bis 16,3, nicht 15,22–16 (Kommentar „Vers für Vers“; das Ende verlinkt ownRefs)
+    if (HOME && m[4] && /^,\s?\d/.test(text.slice(m.index + m[0].length))) { m[0] = m[0].replace(/\s*[-–]\s*\d+$/, ''); m[4] = ''; } // „Ex 15,22–16,3“ ist 15,22 bis 16,3, nicht 15,22–16 (Kommentar „Urim“; das Ende verlinkt ownRefs)
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t, trad: TRAD_OF.get(norm(m[1]).replace(/\s/g, '')) });
   }
   ESTL_RE.lastIndex = 0;
@@ -714,11 +714,11 @@ function graetz(html) {
   }
   return i ? out + html.slice(i) : html;
 }
-// ---------- Kommentar „Vers für Vers“: Stellen ohne Buchnamen gehören zum kommentierten Buch ----------
+// ---------- Kommentar „Urim“: Stellen ohne Buchnamen gehören zum kommentierten Buch ----------
 // „9,15“, „V. 4“, „V. 5–6 und 8“, „Kap. 11“, dazu Fortsetzungen („Dtn 20,10; 7,2“, „Ex 3,5.9“) und ganze Kapitel („Num 20“).
-// home: „Joshua 2“, „Joshua 2:5“ oder der Titel des Kommentars mit Stelle („Vers für Vers (KI-Entwurf) on Joshua 2:5“)
+// home: „Joshua 2“, „Joshua 2:5“ oder der Titel des Kommentars mit Stelle („Urim (KI-Entwurf) on Joshua 2:5“)
 let HOME = null;
-const homeOf = s => { const m = /^(?:Vers für Vers .*? on )?(.+?) (\d+)(?::\d+(?:[-–]\d+)?)?$/.exec(String(s || '')); return m && VM && VM.valid && VM.valid(m[1] + ' 1:1') ? { b: m[1], c: +m[2] } : null; };
+const homeOf = s => { const m = /^(?:Urim .*? on )?(.+?) (\d+)(?::\d+(?:[-–]\d+)?)?$/.exec(String(s || '')); return m && VM && VM.valid && VM.valid(m[1] + ' 1:1') ? { b: m[1], c: +m[2] } : null; };
 // „bei Jirmejahu (48,45)“, „die Sprüche (24,23)“: das Buch steht als Name davor
 const BYNAME = { Jeschajahu: 'Isaiah', Jirmejahu: 'Jeremiah', Jecheskel: 'Ezekiel', Hoschea: 'Hosea', Amos: 'Amos', Micha: 'Micah', Nechemja: 'Nehemiah', Esra: 'Ezra', Rut: 'Ruth', Sprüche: 'Proverbs', Sprüchen: 'Proverbs', Psalmen: 'Psalms', Psalm: 'Psalms', Klagelieder: 'Lamentations', Klageliedern: 'Lamentations', Hohelied: 'Song of Songs', Hohelieds: 'Song of Songs', Exodus: 'Exodus', Daniel: 'Daniel', Sacharja: 'Zechariah', Secharja: 'Zechariah' };
 const UNIT = /^\s?(?:%|(?:mal|bis|m|km|cm|mm|g|kg|l|ha|v|n|Uhr|Mio)(?![\p{L}])|Meter|Kilomet|Zentimet|Millimet|Millionen|Milliarden|Kilo|Prozent|Liter|Gramm|Hektar|Quadrat|Kubik|Tonnen|Sekel|Ellen|Jahr|Tage|Stunden|Grad)/u;
