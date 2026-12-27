@@ -935,8 +935,16 @@
     const hit = $('#rOut .row.hit') || (quiet && rowLabel != null ? [...$$('#rOut .row[data-l]')].find(x => x.dataset.l === rowLabel) : null);
     if (hit) hit.scrollIntoView({ block: quiet ? 'start' : 'center' }); else window.scrollTo(0, 0);
     if(hit&&!quiet){
-      let cancelled=false;const cancel=()=>{cancelled=true;};
-      const events=['wheel','touchstart','pointerdown','keydown'];
+      // Wer selbst weiterblättert, wird nicht zurückgeholt. Ein Zucken auf dem Trackpad nach dem Klick (wenige Pixel) und alles in
+      // einer Seitenleiste (Gliederung, Kommentare) zählt nicht dazu – sonst blieb die Ansicht über dem gesuchten Vers stehen
+      let cancelled=false,moved=0;
+      const cancel=e=>{
+        if(e.target?.closest?.('aside'))return;
+        if(e.type==='wheel'&&(moved+=Math.abs(e.deltaY)*(e.deltaMode?16:1))<24)return;
+        if(e.type==='keydown'&&!/^(Arrow(Up|Down)|Page(Up|Down)|Home|End| )$/.test(e.key))return;
+        cancelled=true;
+      };
+      const events=['wheel','touchmove','pointerdown','keydown'];
       events.forEach(type=>window.addEventListener(type,cancel,{passive:true}));
       // Interlinear, Wortkarten-Markierungen und Schriften ändern die Zeilenhöhen noch nach dem Sprung (auch durch einen
       // zweiten, späteren Interlinear-Aufbau): bis zu 3 s jede Größenänderung des Textes mit erneutem Zentrieren beantworten
