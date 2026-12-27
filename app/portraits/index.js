@@ -2,6 +2,9 @@
 // match = Teil des Versions- bzw. Wörterbuchtitels (Groß/klein egal; der erste passende Eintrag gilt, daher Genaueres zuerst),
 // img = Datei in diesem Ordner (jpg, png, gif, webp), name = Text beim Darüberfahren.
 window.PORTRAITS = [
+  // Safrans eigene Kommentare: eigene Zeichnungen (Urim = Licht, beginnt mit Alef; Tummim = Ganzheit, beginnt mit Taw; am Rand die zwölf Steine des Brustschilds)
+  { match: 'Urim (KI-Entwurf)', img: 'urim.png', name: 'Urim – Erklärungen Vers für Vers' },
+  { match: 'Tummim', img: 'tummim.png', name: 'Tummim – Wörter und Grammatik' },
   // Personen mit gleichem Nachnamen: über den Vornamen bzw. das Werk unterscheiden
   { match: 'Samson Raphael Hirsch', img: 'samson_raphael_hirsch.jpg', name: 'Samson Raphael Hirsch (1808–1888)' },
   { match: 'Mendel Hirsch', img: 'mendel_hirsch.jpg', name: 'Mendel Hirsch (1833–1900)' },
