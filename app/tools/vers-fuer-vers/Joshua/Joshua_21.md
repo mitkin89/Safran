@@ -29,7 +29,7 @@ Wer die Liste nur überfliegt, verpasst einiges:
 Bitte und Antwort gleichen sich fast Wort für Wort (Daʿat Mikra).
 - *Woher kommt „das Wort des Ewigen“ (אֶל־פִּי יְהוָה)?* Aus dem Gebot in der Tora. Vielleicht fragte man Gott außerdem durch die Urim und Tummim, welche Städte es sein sollten (Daʿat Mikra).
 - *Bekamen die Leviten die Städte ganz für sich?*
-  - Eher einzelne Viertel: So Alter mit S. Achituv. Achtundvierzig ganze Städte wären sehr viel gewesen. Die Stadt habe weiter zum Gebiet des Stammes gehört, in dem sie lag.
+  - Eher einzelne Viertel: So Alter mit S. Achituw. Achtundvierzig ganze Städte wären sehr viel gewesen. Die Stadt habe weiter zum Gebiet des Stammes gehört, in dem sie lag.
   - Dafür spricht Hebron: Dort bekommen die Priester die Stadt und Kalew das Land ringsum (V. 11–12).
 - *Kennt man so etwas auch von anderen Völkern?* Ja, sagt Kitchen. Überall im Alten Orient musste man die Menschen versorgen, die am Heiligtum dienten. Die Tempel Ägyptens besaßen dafür Land. Unter Ramses III. (12. Jh. v.) gehörten dem Amun-Tempel in Theben 56 Orte in Ägypten und neun weitere in der Levante und in Nubien. Es ist nicht dasselbe: Jene Orte lieferten dem Tempel Erträge, die Leviten wohnten in ihren Städten und sorgten selbst für sich.
 
@@ -79,7 +79,7 @@ Fast alle liegen dicht beieinander, südlich von Hebron und im Hügelland westli
 - *Wo lagen die Orte?* Bei einigen lebt der Name fort: Jattir in Chirbet Attir, Eschtemoa in es-Samua und Jutta in Jatta, alle südlich von Hebron. Bet-Schemesch ist Tell er-Rumeila. Cholon ist unbekannt, Libna unsicher (Olam ha-Tanach). Zu Debir siehe 15,15.
 - *Ain oder Aschan?* An dieser Stelle steht in 1 Chr 6,44 und in einer wichtigen Handschrift der Septuaginta *Aschan* (עָשָׁן) statt *Ain* (עַיִן). In 19,7 sind es zwei verschiedene Orte (Daʿat Mikra). Welcher Name hier ursprünglich stand, lässt sich nicht sicher sagen (Olam ha-Tanach).
 
-**17–19 Von Binjamin kommen Gibeon, Geba, Anatot und Almon, vier Städte. Zusammen haben die Priester dreizehn Städte mit ihrem Weideland.**
+**17–19 Von Binjamin kommen Gibeon, Gewa, Anatot und Almon, vier Städte. Zusammen haben die Priester dreizehn Städte mit ihrem Weideland.**
 Alle vier liegen nahe beieinander im Umland von Jerusalem.
 - *Gibeon?* Das ist die Stadt, die sich mit einer List den Frieden sicherte (Kap. 9). Ihre Bewohner mussten Holz und Wasser für den Altar holen (9,27). Nun wohnen Priester bei ihnen. Der Text zieht diese Verbindung nicht selbst.
 - *Was ist aus Anatot bekannt?* Es blieb Jahrhunderte lang eine Stadt der Priester (Daʿat Mikra, Olam ha-Tanach).

@@ -26,7 +26,7 @@ Diese sechs Sippen wohnen westlich des Jordan. Es sind dieselben wie in Num 26,3
 **3 Zelofchad, der Sohn Hefers, hat keine Söhne, sondern nur Töchter: Machla, Noa, Chogla, Milka und Tirza.**
 Ihre Geschichte beginnt in Num 27. Der Vers nimmt sie bis in den Wortlaut hinein wieder auf (Alter, Olam ha-Tanach).
 - *Was bedeuten die Namen?*
-  - *Machla* (מַחְלָה): vielleicht „die Süße“, nach einer aramäischen und arabischen Wortwurzel (Daʿat Mikra). Dozeman denkt an „Krankheit“. Die Sippe wohnte wohl am Jordan, denn dort lag die Stadt Abel-Mechola (אָבֵל מְחוֹלָה, Ri 7,22; Daʿat Mikra).
+  - *Machla* (מַחְלָה): vielleicht „die Süße“, nach einer aramäischen und arabischen Wortwurzel (Daʿat Mikra). Dozeman denkt an „Krankheit“. Die Sippe wohnte wohl am Jordan, denn dort lag die Stadt Awel-Mechola (אָבֵל מְחוֹלָה, Ri 7,22; Daʿat Mikra).
   - *Chogla* (חָגְלָה): Name eines Vogels, wohl des Rebhuhns (Daʿat Mikra, Dozeman).
   - *Milka* (מִלְכָּה): „Königin“ (Daʿat Mikra).
   - *Tirza* (תִּרְצָה): „die Begehrte“ oder „die Liebliche“ (Daʿat Mikra, Dozeman).

@@ -16,11 +16,14 @@ BOOKS = {
     'Deuteronomy': 'KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)',
     'Joshua': 'KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert)',
     'Judges': 'KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Sasson, Shulman und Leibtag (Entwurf, noch nicht redigiert)',
+    'I Samuel': 'KI-Zusammenfassung aus Daʿat Mikra, Bazak, Alter, Olam ha-Tanach und Leibtag (Entwurf, noch nicht redigiert)',
+    'II Samuel': 'KI-Zusammenfassung aus Daʿat Mikra, Bazak, Alter, Olam ha-Tanach und Leibtag (Entwurf, noch nicht redigiert)',
 }
 
 
 def inline(t):
     t = html.escape(t, quote=False)
+    t = re.sub(r'([\u0590-\u05FF])(?=[,;:.]? ?\d)', '\\1\u200e', t)  # sonst rutscht die Ziffer hinter dem Hebräischen („1 Kön“) nach rechts
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     return re.sub(r'\*(.+?)\*', r'<i>\1</i>', t)
 
@@ -43,7 +46,7 @@ def numbers(s):
 
 
 def chapter(book, c):
-    lines = open(os.path.join(HERE, book, f'{book}_{c:02}.md'), encoding='utf-8').read().split('\n')
+    lines = open(os.path.join(HERE, book.replace(' ', '_'), f"{book.replace(' ', '_')}_{c:02}.md"), encoding='utf-8').read().split('\n')
     verses, intro, cur = [''] * SHAPE[book][c - 1], [], None
     blocks = []
     for l in lines:

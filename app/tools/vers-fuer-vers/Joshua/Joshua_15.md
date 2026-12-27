@@ -135,7 +135,7 @@ Der Satz nimmt V. 1 wieder auf. Nach der Geschichte von Kalew und Achsa kehrt de
 - *Beschreibt die Liste, was Jehuda wirklich besaß?* Nicht unbedingt. Nach Kitchen zeigt sie, was besiedelt werden *sollte*. Er wendet sich dagegen, sie einfach als Abbild einer späteren Zeit zu lesen, denn auch später saß Jehuda nie in all diesen Gebieten (siehe zu V. 45–47).
 - *Ein Wunder der Überlieferung:* Hattin staunt, dass Generationen von Juden, die das Land nie gesehen hatten, diese vielen Ortsnamen so sorgfältig weitergegeben haben.
 
-**21–32 Im Negev, an der Grenze zu Edom: Kabzeel, Eder, Jagur und weitere Orte, darunter Beerscheba, Horma, Ziklag, Ain und Rimmon. „Alle Städte: neunundzwanzig mit ihren Gehöften.“**
+**21–32 Im Negev, an der Grenze zu Edom: Kawzeel, Eder, Jagur und weitere Orte, darunter Beerscheba, Horma, Ziklag, Ain und Rimmon. „Alle Städte: neunundzwanzig mit ihren Gehöften.“**
 Der Negev ist der größte Bezirk, aber dünn besiedelt. Die meisten Orte lagen in der Ebene um Beerscheba (Olam ha-Tanach). Von vielen ist nur der Name geblieben.
 - *Stimmt die Zahl neunundzwanzig?* Wer nachzählt, kommt auf 36 bis 38 Namen, je nachdem, wie man V. 25 aufteilt (Daʿat Mikra). Olam ha-Tanach fasst einige Namen zusammen und zählt 34.
   - Neun Städte gingen an Schimon und werden nicht mitgezählt: So Raschi (bei Daʿat Mikra). Allerdings erhielt Schimon noch mehr Orte aus dieser Liste (19,2–7).
@@ -145,7 +145,7 @@ Der Negev ist der größte Bezirk, aber dünn besiedelt. Die meisten Orte lagen 
 - *Welche Orte kommen anderswo vor?*
   - Beerscheba: die Stadt der Brunnen Awrahams und Jizchaks (Gen 21; 26). Sie galt als südliches Ende des Landes, „von Dan bis Beerscheba“ (Ri 20,1).
   - Ziklag: Der Philisterkönig Achisch schenkte es David auf der Flucht. Seitdem gehörte es den Königen Jehudas (1 Sam 27,6).
-  - Kabzeel: Heimat Benajas, eines von Davids Helden, der an einem Schneetag einen Löwen in einer Grube erschlug (2 Sam 23,20).
+  - Kawzeel: Heimat Benajahus, eines von Davids Helden, der an einem Schneetag einen Löwen in einer Grube erschlug (2 Sam 23,20).
   - Horma: Hier war Israel nach der Kundschaftersache geschlagen worden (Num 14,45).
   - Telem: vielleicht der Ort, an dem Schaul sein Heer gegen Amalek musterte (1 Sam 15,4; so manche bei Daʿat Mikra).
 - *Bestätigen Funde einige Namen?* Ja. Jagur und Kina stehen vermutlich auf Tonscherben aus der Festung Arad, Amam und Eltolad auf Scherben aus Beerscheba (Daʿat Mikra). Auf einer weiteren Scherbe aus dem Negev kommt ein Mann aus Molada vor (Olam ha-Tanach).
@@ -180,7 +180,7 @@ Diese Orte liegen im höheren, östlichen Teil des Hügellands (Daʿat Mikra, Ol
 - *Was macht der Prophet Micha aus diesen Namen?* Er kam selbst aus der Gegend und spielt mit ihnen (Daʿat Mikra verweist darauf). *Achsiw* (אַכְזִיב) wird bei ihm den Königen Israels zu *achsaw* (אַכְזָב), zu „Trug“. Und für *Marescha* (מָרֵשָׁה) kündigt er einen *joresch* (הַיֹּרֵשׁ) an, einen, der die Stadt in Besitz nimmt (Mi 1,14–15).
 - *Welche Stadt ging an die Priester?* Libna (21,13).
 
-**45–47 An der Küste: Ekron, Aschdod und Gaza mit ihren Tochterorten und Gehöften, „bis zum Bach Ägyptens und zum Großen Meer“.**
+**45–47 An der Küste: Ekron, Aschdod und Gasa mit ihren Tochterorten und Gehöften, „bis zum Bach Ägyptens und zum Großen Meer“.**
 Hier ändert sich der Ton. Es gibt keine Zahl und keine Einzelliste, nur drei große Philisterstädte mit ihrem Umland.
 - *Hat Jehuda dort je gewohnt?* Kaum. Nach Ri 1,18 eroberte der Stamm zwar Städte in diesem Gebiet. Falls das ein erster Versuch war, scheiterte er bald (Kitchen). Ekron blieb in der Hand der Philister (Daʿat Mikra). Auch David und Schlomo besiegten die Philister, ohne ihr Land zu besiedeln (Kitchen).
 - *Warum steht es dann in der Liste?*

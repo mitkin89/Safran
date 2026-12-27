@@ -129,7 +129,7 @@ Mit der Summe schließt das Lied und mit ihm der erste große Teil des Buches.
 - *Passen die Städte in die Zeit?*
   - Ja: So Kitchen. Er hat zwanzig Orte aus den Kapiteln 10–12 geprüft. Achtzehn oder neunzehn waren in der Späten Bronzezeit bewohnt.
   - Teils: So Olam ha-Tanach. Viele Namen stehen schon als Königsstädte in den Amarnabriefen. Andere Orte, wie Ai und Arad, waren im 13. Jh. v. offenbar nicht bewohnt. Zu Ai siehe zu Kap. 8.
-- *Wer fehlt?* Große Städte wie Akko, Aschkelon, Gaza und Bet-Schean (Olam ha-Tanach). Am meisten wundert man sich über Sichem, denn dort versammelt Jehoschua das Volk (8,30–35; 24,1).
+- *Wer fehlt?* Große Städte wie Akko, Aschkelon, Gasa und Bet-Schean (Olam ha-Tanach). Am meisten wundert man sich über Sichem, denn dort versammelt Jehoschua das Volk (8,30–35; 24,1).
   - Sichem hatte keinen König mehr: So Kitchen. Im 13. Jh. v. war es nur noch eine bescheidene Siedlung, und das Sagen hatte Tirza (siehe 8,30).
   - Sichem leistete keinen Widerstand: Diese Ansicht führt Hattin (zu Kap. 10–11) an. Vielleicht half es Israel sogar.
 - *Neunundzwanzig statt einunddreißig:* So zählt die Septuaginta. In den meisten ihrer Handschriften fehlen Bet-El und der König von Scharon (Olam ha-Tanach). Auch Madon fehlt. Dafür werden Schimron und Meron als zwei Könige gezählt (Dozeman, Daʿat Mikra).

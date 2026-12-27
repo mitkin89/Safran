@@ -180,7 +180,7 @@ Zwei Sätze stehen hier hart nebeneinander. Der erste klingt, als hätten die St
 - *Ging es um ihre Herkunft?* Nein, sagt Hattin (zu Kap. 12). Die Tora begründet den Krieg mit den Taten der Bewohner, und sie droht Israel dasselbe an, wenn es so lebt wie sie (Lev 18,24–30). Daʿat Mikra nennt mit Malbim als Zweck, dass sie Israel nicht zur Sünde verleiten. Weitere Antworten, auch kritische, stehen zu 6,21.
 - *Eine kürzere Fassung:* In der Septuaginta fehlt Gibeon. Dort heißt es nur, es habe keine Stadt gegeben, die Israel nicht einnahm (Dozeman).
 
-**21–22 Zu jener Zeit kommt Jehoschua und rottet die Anakiter im Bergland aus, in Hebron, Debir und Anab, im ganzen Bergland Jehuda und im ganzen Bergland Israel. Samt ihren Städten vollzieht er den Bann an ihnen. Im Land der Israeliten bleiben keine Anakiter übrig, nur in Gaza, Gat und Aschdod.**
+**21–22 Zu jener Zeit kommt Jehoschua und rottet die Anakiter im Bergland aus, in Hebron, Debir und Anab, im ganzen Bergland Jehuda und im ganzen Bergland Israel. Samt ihren Städten vollzieht er den Bann an ihnen. Im Land der Israeliten bleiben keine Anakiter übrig, nur in Gasa, Gat und Aschdod.**
 Warum bekommen gerade sie einen eigenen Abschnitt? Weil mit ihnen alles begonnen hatte. „Dort sahen wir die Riesen, und wir kamen uns vor wie Heuschrecken“, hatten Mosches Kundschafter geklagt (Num 13,33), und eine ganze Generation blieb in der Wüste. Nun ist die alte Angst widerlegt.
 - *Wer waren die Anakiter?* Hochgewachsene Bewohner des Landes, vor allem in der Gegend von Hebron (Num 13,22). Ihr Name *Anakim* (עֲנָקִים) wird verschieden erklärt: „die mit dem langen Hals“, „die mit der Halskette“ (Dozeman) oder nach dem Arabischen „die Großen“ (bei Olam ha-Tanach). Dozeman erinnert auch an das griechische *anax*, „Herrscher“.
 - *Gab es sie wirklich?*
@@ -192,7 +192,7 @@ Warum bekommen gerade sie einen eigenen Abschnitt? Weil mit ihnen alles begonnen
   - Ein Unterschied bleibt: Olam ha-Tanach und Dozeman finden, dass die Stellen Verschiedenes erzählen und sich nicht glatt verbinden lassen.
 - *Warum kamen sie nicht zur Schlacht?* Ramban (bei Daʿat Mikra) meint: Bei all ihrer Größe hatten sie mehr Angst als die anderen. Sie versteckten sich in den Bergen und in festen Städten.
 - *Wo lag Anab?* Im Bergland Jehuda (15,50), auf dem Weg von Hebron nach Beerscheba. Der Name lebt in Chirbet Anab weiter (Daʿat Mikra, Olam ha-Tanach). *Anaw* (עֲנָב) klingt nach „Traube“. Daʿat Mikra überlegt, ob das mit dem Traubental zusammenhängt, aus dem die Kundschafter ihre Trauben mitbrachten (Num 13,23–24).
-- *Warum blieben einige in Gaza, Gat und Aschdod?* Die Küste wurde nicht erobert (Olam ha-Tanach). Später gehörten diese drei zu den fünf Städten der Philister (13,3).
+- *Warum blieben einige in Gasa, Gat und Aschdod?* Die Küste wurde nicht erobert (Olam ha-Tanach). Später gehörten diese drei zu den fünf Städten der Philister (13,3).
   - Ein Blick voraus: Aus Gat kommt Goliat (1 Sam 17,4). Weitere Riesen von dort fallen durch Davids Männer (2 Sam 21,15–22; Daʿat Mikra, Olam ha-Tanach). Unser Vers bereitet diese Geschichten vor (Olam ha-Tanach).
   - Eine Spur bei Jirmejahu: In Jer 47,5 klagt der Prophet über die Philisterstädte und den „Rest ihres Tales“. Die Septuaginta hat dort „Rest der Anakiter“ (Olam ha-Tanach).
 
