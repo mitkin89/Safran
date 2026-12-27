@@ -1,4 +1,4 @@
-// Bilder zu „Vers für Vers“: nur gemeinfreie oder frei lizenzierte Aufnahmen, jede mit Urheber, Lizenz und Quelle.
+// Bilder zu „Urim“: nur gemeinfreie oder frei lizenzierte Aufnahmen, jede mit Urheber, Lizenz und Quelle.
 // Buch -> Kapitel -> [{ a: Anfang des Absatzes, unter dem das Bild steht, f: Datei in vfv-bilder/, t: Bildunterschrift, q: Urheber und Lizenz, u: Quelle, l: Lizenztext }]
 window.VFV_BILDER = {
   Deuteronomy: { 11: [

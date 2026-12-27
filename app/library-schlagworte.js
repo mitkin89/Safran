@@ -1,4 +1,4 @@
-// Schlagworte zu „Vers für Vers“: Absätze und Stichpunkte nach Thema, Ausleger und Text filtern, im Kapitel oder über alle verschlagworteten Kapitel.
+// Schlagworte zu „Urim“: Absätze und Stichpunkte nach Thema, Ausleger und Text filtern, im Kapitel oder über alle verschlagworteten Kapitel.
 // Daten: schlagworte-<Buch>.js (lazy, je Buch; erzeugt von tools/vers-fuer-vers/schlagworte.cjs aus den Markdown-Kapiteln und den Schlagwort-Listen).
 window.LibrarySchlagworte = (() => {
 'use strict';
@@ -74,11 +74,11 @@ function create(host) {
     const m = String(label ?? '').match(/(\d+)$/), v = m ? +m[1] : 0;
     host.$$('#vfBody .vfVerse').forEach(el => el.classList.toggle('cur', !!v && v >= +el.dataset.v1 && v <= +el.dataset.v2));
   }
-  function syncButton() { const b = $('#vfBtn'); if (b) b.hidden = true; } // kein Eintrag in der Leiste; der Weg führt über den Kommentar „Vers für Vers“
+  function syncButton() { const b = $('#vfBtn'); if (b) b.hidden = true; } // kein Eintrag in der Leiste; der Weg führt über den Kommentar „Urim“
   function open() { syncButton(); $('#vfvPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#vfvPanel').hidden) render(); }
   const toggle = k => { if (f.tags.has(k)) f.tags.delete(k); else f.tags.add(k); render(); };
-  // ---------- Im Kommentar „Vers für Vers“ selbst: Schlagworte an jedem Absatz, darüber eine Leiste zum Eingrenzen ----------
+  // ---------- Im Kommentar „Urim“ selbst: Schlagworte an jedem Absatz, darüber eine Leiste zum Eingrenzen ----------
   const inCmt = new Set(), norm = s => s.replace(/^[\s•◦–·]+/, '').replace(/\s+/g, ' ').trim();
   function split(ct) { // Absätze sind durch <br> getrennt; je Absatz ein eigenes Element, damit man ihn ausblenden kann
     if (ct.querySelector('.vfSeg')) return [...ct.querySelectorAll('.vfSeg')];
@@ -91,7 +91,7 @@ function create(host) {
     return segs;
   }
   function decorate() {
-    const box = host.$$('#cmtBody .cmt').find(x => x.dataset.n.startsWith('Vers für Vers')); if (!box || !available()) return;
+    const box = host.$$('#cmtBody .cmt').find(x => x.dataset.n.startsWith('Urim')); if (!box || !available()) return;
     if (!has(title())) { load([title()]).then(decorate).catch(() => {}); return; }
     const D = data(), vs = (D.books[title()] || {})[chapOf()]; if (!vs) return;
     const by = new Map(vs.flatMap(x => x[4]).map(u => [norm(plain(u[1])), u])), cts = [...box.querySelectorAll('.ct')].map(ct => {

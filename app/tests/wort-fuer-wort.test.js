@@ -1,5 +1,5 @@
 'use strict';
-// „Wort für Wort (KI-Entwurf) on …“ und die Themenkarten: als Entwurf gekennzeichnet, nur einfache Auszeichnung, jede Zeile beginnt deutsch (Leserichtung), keine christlichen Bezüge
+// „Tummim (KI-Entwurf) on …“ und die Themenkarten: als Entwurf gekennzeichnet, nur einfache Auszeichnung, jede Zeile beginnt deutsch (Leserichtung), keine christlichen Bezüge
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const root = path.join(__dirname, '..', 'bundled'), manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8')).items;
 const shapes = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
@@ -17,10 +17,10 @@ const load = title => {
   return book;
 };
 for (const name of ['Genesis']) {
-  const book = load(`Wort für Wort (KI-Entwurf) on ${name}`);
+  const book = load(`Tummim (KI-Entwurf) on ${name}`);
   assert.deepEqual(book.text.map(c => c.length), shapes[name]);
   for (const ch of book.text) assert.ok(ch.every(t => t) || ch.every(t => !t)); // Kapitel ganz oder noch gar nicht
   assert.ok(book.text[0][0] && book.text[21][0]);
 }
-assert.ok(load('Wort für Wort – Themenkarten (KI-Entwurf)').text.length >= 11);
+assert.ok(load('Tummim – Themenkarten (KI-Entwurf)').text.length >= 11);
 console.log('wort-fuer-wort: ok');
