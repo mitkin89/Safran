@@ -31,7 +31,8 @@ function create(host) {
   const { esc, t } = host, $ = s => host.$(s);
   let all = false, book = '', max = LIMIT, sig = ''; const f = { tags: new Set(), name: -1, q: '' };
   const mark = h => { if (!f.q) return h; const r = new RegExp(esc(f.q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'); return h.split(/(<[^>]+>|&[a-z]+;)/).map(x => /^[<&]/.test(x) ? x : x.replace(r, '<mark>$&</mark>')).join(''); };
-  const link = (h, home) => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '', home }) : h; } catch { return h; } }; // home: „9,15“ und „V. 4“ gehören zum kommentierten Buch und Kapitel
+  const names = (h, home) => window.UrimQuellen ? window.UrimQuellen.mark(h, home.replace(/ \d+$/, '')) : h; // Ausleger mit Werk beim Überfahren (urim-quellen.js)
+  const link = (h, home) => { try { return names(window.AutoRef ? window.AutoRef.link(h, { last: '', home }) : h, home); } catch { return h; } }; // home: „9,15“ und „V. 4“ gehören zum kommentierten Buch und Kapitel
   const chapOf = () => { const v = host.view, s = v && v.sections ? v.sections[v.idx] : null, c = s ? host.apChap(s) : null; return /^\d+$/.test(String(c ?? '')) ? +c : null; };
   const title = () => { const v = host.view; return v && v.group ? normBook(v.group.title) : ''; };
   const available = () => { const v = host.view; return !!(v && v.group && !v.sres && BOOKS.includes(title())); };
