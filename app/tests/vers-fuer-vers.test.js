@@ -1,5 +1,5 @@
 'use strict';
-// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings, Isaiah): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge
+// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings, Isaiah): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge (Isaiah: siehe unten)
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const root = path.join(__dirname, '..', 'bundled'), manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8')).items;
 const shapes = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
@@ -13,7 +13,10 @@ assert.deepEqual(book.text.map(c => c.length), shapes[name]);
 for (const [c, ch] of book.text.entries()) for (const [v, t] of ch.entries()) {
   const at = `${name} ${c + 1}:${v + 1}`;
   assert.ok(t.trim(), at); assert.doesNotMatch(t.replace(/<\/?(?:b|i|br)>/g, ''), /[<>*]/, at);
-  assert.doesNotMatch(t, /HERR\b|Jesus|Christ(?:us|en|lich)|Neue[sn]? Testament|Hieronymus|Seitenbild|OCR/, at);
+  assert.doesNotMatch(t, /HERR\b|Neue[sn]? Testament|Hieronymus|Seitenbild|OCR/, at);
+  // Bei Jeschajahu nennt der Kommentar das Christentum offen beim Namen, wo er auf dessen Deutung antwortet (Wunsch vom 27.12.2026)
+  if (name !== 'Isaiah') assert.doesNotMatch(t, /Jesus|Christ(?:us|en|lich)/, at);
+  else assert.doesNotMatch(t, /ander(?:e|en|er) Religion\b/, at);
 }
 }
 // Der Name der Ausgabe nennt mehrere Ausleger: kein Porträt eines Einzelnen davor (Hoffmann bei Dewarim, 24.12.2026)

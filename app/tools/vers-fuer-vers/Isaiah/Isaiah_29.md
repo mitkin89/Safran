@@ -18,7 +18,7 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 
 **1 Wehe, Ariel, Ariel, du Stadt, wo David sein Lager aufschlug! Fügt nur Jahr an Jahr, lasst die Feste kreisen!**
 - *Wer ist Ariel?* *Ariel* (אֲרִיאֵל) ist Jerusalem, denn dort lagerte David, und in V. 8 steht dafür „Berg Zion“. Fünfmal fällt der Name in V. 1–7. Woher er kommt, weiß man nicht (Daʿat Mikra, Olam ha-Tanach).
-  - Der Altar: So das Targum, Raschi, Radak und Beuken. Jecheskel nennt so den Altarherd (Ez 43,15–16). Das Feuer lag darauf wie ein Löwe, *ari* (אֲרִי), so Raschi mit dem Talmud.
+  - Der Altar: So das Targum und Beuken. Jecheskel nennt so den Altarherd (Ez 43,15–16). Das Feuer lag darauf wie ein Löwe, *ari* (אֲרִי), so Raschi mit dem Talmud.
   - Der Löwe Gottes: So Alter. Er denkt an die geflügelten Löwenwesen auf der Bundeslade.
   - Der Löwe Jehudas: So eine Meinung bei Daʿat Mikra und bei Blenkinsopp (Gen 49,9).
   - Ein heiliger Ort: So Luzzatto. *Ariel* sei dasselbe wie *Harel*, „Berg Gottes“.
@@ -39,13 +39,13 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 **2 Doch ich bringe Ariel in Bedrängnis, Klagen wird sein und Jammern, und sie wird für mich wie ein Ariel.**
 - *Klage, die man hört:* *Taanija wa-anija* (תַאֲנִיָּה וַאֲנִיָּה). Zwei Wörter aus derselben Wurzel, das eine fast das Echo des anderen. Man hört das Schluchzen. Genauso weint Zion in Klgl 2,5 (Daʿat Mikra).
 - *„Wie ein Ariel“ – ein Rätselwort:* Ariel soll wie Ariel werden. Der Name ist auf einmal ein Vergleich.
-  - Wie ein Altar, ringsum voller Erschlagener: So Raschi und Radak. Radak denkt an die Toten in den Städten rund um Jerusalem.
+  - Wie ein Altar, ringsum voller Erschlagener: So Raschi.
   - Wie ein Löwe, gegen den man kämpft: So Daʿat Mikra. Aus dem Ehrennamen wird ein Vorwurf.
   - Wieder mein heiliger Ort: So Luzzatto. Nach dem Weinen rette ich sie.
   - Es bleibt absichtlich offen: So Beuken. Wer geopfert wird, die Stadt oder ihre Feinde, erfährt man erst ab V. 5.
 
 **3 Ich schlage mein Lager rings um dich auf, ich schließe dich ein mit einem Posten und errichte Belagerungswerke gegen dich.**
-- *Wer belagert hier?* „Ich.“ Fünfmal spricht Gott in V. 2–3 von sich selbst, und kein Assyrer wird genannt (Daʿat Mikra). In V. 1 rief er den Namen, in V. 2 sprach er über die Stadt, nun sagt er „du“ zu ihr. Beuken nennt das die eigentliche Not: Gott selbst liegt vor der Stadt. Radak erklärt: Der König von Assyrien tut, was er tut, nur, weil Gott es zulässt (vgl. 10,5).
+- *Wer belagert hier?* „Ich.“ Fünfmal spricht Gott in V. 2–3 von sich selbst, und kein Assyrer wird genannt (Daʿat Mikra). In V. 1 rief er den Namen, in V. 2 sprach er über die Stadt, nun sagt er „du“ zu ihr. Beuken nennt das die eigentliche Not: Gott selbst liegt vor der Stadt.
 - *Wie ging eine Belagerung?* Sanherib beschreibt es selbst. Er habe 46 befestigte Städte Chiskijahus eingenommen, mit Rampen aus gestampfter Erde, Rammböcken und Stollen. Um Jerusalem habe er Schanzen gelegt, damit niemand hinauskam (bei Beuken; siehe zu 2 Kön 18,13).
 - *Drei Schritte:* erst rundum lagern, *we-chaniti* (וְחָנִיתִי), dann einschließen, *we-zarti* (וְצַרְתִּי), dann Geräte gegen die Mauer aufstellen, *wa-hakimoti* (וַהֲקִימֹתִי). Der Ring wird immer enger (Luzzatto).
 - *„Rings“ oder „wie David“?* *Ka-dur* (כַדּוּר) heißt „wie ein Kreis“ oder „wie ein Ball“ (Daʿat Mikra). Die Septuaginta und wohl auch eine Handschrift aus Qumran haben „wie David“ (ὡς δαυιδ). Im Hebräischen ist das nur ein einziger, sehr ähnlicher Buchstabe. Alter folgt dieser Lesart: Wie einst David greift nun Gott die Stadt an.
@@ -64,7 +64,7 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 
 **5 Doch wie feiner Staub wird der Schwarm deiner Fremden, wie verwehte Spreu der Schwarm der Gewaltigen. Und plötzlich, mit einem Mal geschieht es:**
 - *Der Umschlag:* Eben lag Jerusalem im Staub, *afar* (עָפָר). Jetzt sind die Feinde Staub, *awak* (אָבָק). „Und es wird sein“, *we-haja* (וְהָיָה), stand in V. 4 vor der Geisterstimme und steht nun vor der Rettung. Am tiefsten Punkt dreht sich das Rad (Daʿat Mikra).
-- *Warum Staub und Spreu?* Beides ist viel und wiegt nichts. Feiner Staub fliegt vom Atem auf (Radak), Spreu nimmt der Wind mit, wenn das Korn gedroschen ist (vgl. Ps 1,4). So endet, was eben noch unzählbar aussah.
+- *Warum Staub und Spreu?* Beides ist viel und wiegt nichts. Spreu nimmt der Wind mit, wenn das Korn gedroschen ist (vgl. Ps 1,4). So endet, was eben noch unzählbar aussah.
 - *Schwarm und Lärm:* *Hamon* (הֲמוֹן) ist die Menge und zugleich ihr Getöse. Die Feinde sind laut, die Stadt flüstert (V. 4). Dann ist es umgekehrt still (Daʿat Mikra; Luzzatto).
 - *„Deiner Fremden“:* *Sarajich* (זָרָיִךְ) sind die Feinde. Im Wort klingt „zerstreuen“ mit, *sara* (זָרָה): Sie wollten Israel zerstreuen und werden selbst zerstreut (Daʿat Mikra). Die große Jesajarolle liest „deiner Übermütigen“.
 - *Zweimal „plötzlich“:* *Le-feta pitom* (לְפֶתַע פִּתְאֹם). Es gibt kein Vorzeichen (Daʿat Mikra). Blenkinsopp sieht in diesen Wörtern den Wendepunkt der ganzen Rede.
@@ -72,7 +72,7 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 **6 Vom Ewigen der Heerscharen her wird sie heimgesucht, mit Donner und Beben und gewaltigem Schall, mit Sturm und Wetter und der Flamme fressenden Feuers.**
 - *Wer wird heimgesucht?* *Tippaked* (תִּפָּקֵד) kann „bestraft werden“ und „bedacht werden“ heißen.
   - Die Feinde: So Ibn Esra, Daʿat Mikra, Luzzatto. „Die Heimsuchung geht aus“, nämlich gegen sie.
-  - Jerusalem, zum Guten: So Raschi und eine Erklärung bei Daʿat Mikra. Gott denkt an die Stadt, und darum kommt er.
+  - Jerusalem, zum Guten: So eine Erklärung bei Daʿat Mikra. Gott denkt an die Stadt, und darum kommt er.
   - Erst denkt man, die Stadt sei gemeint: So Alter. Das Unwetter klingt nach Strafe. Erst V. 7 zeigt, dass es die Feinde trifft.
 - *Alles tobt auf einmal:* Der Vers häuft Wörter für Lärm: *raam* (רַעַם), „Donner“, *raasch* (רַעַשׁ), „Beben“, *kol gadol* (קוֹל גָּדוֹל), „gewaltiger Schall“, *sufa* (סוּפָה), „Sturm“, *seʿara* (סְעָרָה), „Wetter“. So malt die Bibel, dass Gott kommt (vgl. Ps 18,8–15). Einmal warf er die Philister schon durch einen Donnerschlag nieder (1 Sam 7,10; Daʿat Mikra).
 - *Und das Heer Sanheribs?* Es fiel lautlos. Radak nimmt das Unwetter als Bild für die Seuche. Gemeint ist: Die Rettung kommt von dort, wo kein Mensch eingreift.
@@ -91,24 +91,24 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 **9 Zögert nur und staunt! Verklebt euch die Augen und seid blind! Sie sind berauscht, doch nicht vom Wein. Sie taumeln, doch nicht vom Rauschtrank.**
 - *Warum befiehlt er ihnen das?* Es ist bitterer Spott: Macht nur so weiter, dann seht ihr, was ihr davon habt. Daʿat Mikra stellt sich jemanden vor, der sich verlaufen hat: Er steht lange auf demselben Fleck und weiß nicht, wohin. Beuken hört in jedem Paar Ursache und Folge: Wer zögert, wird erschrecken. Wer nicht hinsehen *will*, wird es bald nicht mehr *können*.
 - *Vier Wörter, die sich spiegeln:* *Hitmahmehu u-temahu* (הִתְמַהְמְהוּ וּתְמָהוּ), „zögert und staunt“, *hischtaʿascheʿu wa-schoʿu* (הִשְׁתַּעַשְׁעוּ וָשֹׁעוּ), „verklebt euch und seid blind“. Die Wörter in jedem Paar klingen fast gleich, bedeuten aber nach Beuken Verschiedenes.
-- *Oder ein guter Rat?* Raschi liest den Anfang ernst: Haltet inne, denkt über euer Tun nach und erschreckt darüber. Radak ähnlich: Wie konntet ihr nur auf die falschen Propheten hören? Ibn Esra: Grübelt ruhig, wie das zugehen soll, ihr kommt nicht darauf.
+- *Oder ein guter Rat?* Raschi liest den Anfang ernst: Haltet inne, denkt über euer Tun nach und erschreckt darüber. Ibn Esra: Grübelt ruhig, wie das zugehen soll, ihr kommt nicht darauf.
 - *Oder „vergnügt euch“?* So übersetzt Beuken *hischtaʿascheʿu* (הִשְׁתַּעַשְׁעוּ), denn dasselbe Verb kann „sich ergötzen“ bedeuten. Dann heißt es: Habt nur euren Spaß, er macht euch blind.
-- *Betrunken ohne Wein:* In 28,7 torkelten sie vom Trinken. Hier ist es schlimmer. Einen Rausch schläft man aus. Diese Benommenheit bleibt (Radak, Beuken). Lau und Bin-Nun denken an die Kriegsvorbereitungen: Die ganze Stadt ist wie im Rausch und hört niemanden mehr. In 51,21 kommt der Satz wieder. Dort ist Jerusalem vom Leid betrunken, und Gott tröstet es.
+- *Betrunken ohne Wein:* In 28,7 torkelten sie vom Trinken. Hier ist es schlimmer. Einen Rausch schläft man aus. Diese Benommenheit bleibt (Beuken). Lau und Bin-Nun denken an die Kriegsvorbereitungen: Die ganze Stadt ist wie im Rausch und hört niemanden mehr. In 51,21 kommt der Satz wieder. Dort ist Jerusalem vom Leid betrunken, und Gott tröstet es.
 
 **10 Denn der Ewige hat einen Geist tiefen Schlafs über euch ausgegossen. Er hat eure Augen verschlossen, die Propheten, und eure Häupter verhüllt, die Seher.**
 - *Ausgegossen wie Wein:* *Nasach* (נָסַךְ) sagt man sonst vom Wein, den man eingießt. Sie sind also doch betrunken, nur hat ihnen jemand etwas anderes eingeschenkt (Daʿat Mikra).
 - *Was für ein Schlaf?* *Tardema* (תַּרְדֵּמָה) ist kein Nickerchen, sondern eine Betäubung. So schlief Adam, als Gott aus ihm die Frau baute (Gen 2,21), und so schliefen Schaul und seine Wachen, als David den Speer mitnahm (1 Sam 26,12). Der Midrasch zählt drei Arten: den Schlaf, die Prophetie und die Betäubung. Die Rabbinen fügen aus unserem Vers eine vierte hinzu, den Schlaf der Torheit (Bereschit Rabba 17,5).
 - *Propheten als Augen:* Ein Volk braucht jemanden, der sieht. Wenn die Propheten nichts mehr sehen, sind alle blind (Alter).
-  - Es sind falsche Propheten: So Radak und Luzzatto. Das Volk läuft ihnen nach statt Jeschajahu.
+  - Es sind falsche Propheten: So Luzzatto. Das Volk läuft ihnen nach statt Jeschajahu.
   - Es sind keine Lügner: So Olam ha-Tanach. Jeschajahu wirft ihnen keinen Betrug vor. Sie konnten wohl sonst sehen, aber jetzt nicht. Einen Kampf gegen falsche Propheten wie später Jirmejahu habe er nicht geführt.
   - Kluge Ratgeber mit einer Begabung für Verborgenes: So Daʿat Mikra. Weder wahre noch falsche Propheten.
 - *Wenn Gott sie betäubt, warum schimpft er dann?*
-  - Es ist eine starke Redeweise: So Daʿat Mikra, ähnlich Radak und Luzzatto. „Vom Ewigen“ heißt oft „gewaltig tief“. Sie sind so taub, als hätte es Gott so gemacht.
+  - Es ist eine starke Redeweise: So Daʿat Mikra, ähnlich Luzzatto. „Vom Ewigen“ heißt oft „gewaltig tief“. Sie sind so taub, als hätte es Gott so gemacht.
   - Strafe mit gleicher Münze: So Beuken. Sie wollten nicht sehen, und nun wird ihr Nichtwollen zum Nichtkönnen. Er denkt an den Auftrag bei der Berufung (6,9–10; siehe dort).
 
 **11–12 So ist euch jede Schau geworden wie die Worte eines versiegelten Buches. Man gibt es einem, der lesen kann, und sagt: „Lies das doch!“ Er sagt: „Ich kann nicht, es ist ja versiegelt.“ Und man gibt das Buch einem, der nicht lesen kann, und sagt: „Lies das doch!“ Er sagt: „Ich kann nicht lesen.“**
 - *Was ist ein versiegeltes Buch?* *Ha-sefer he-chatum* (הַסֵּפֶר הֶחָתוּם): ein zusammengerolltes Schriftstück, verschnürt und mit einem Klumpen Ton oder Wachs verschlossen. Nur der Empfänger durfte es öffnen (Daʿat Mikra).
-- *Warum gleich zwei, die nicht lesen?* Einer *kann* und will nicht. Der andere könnte nicht einmal, wenn es offen läge. Zusammen sind sie das ganze Volk, Gebildete und Ungebildete. Und niemand erfährt, was drinsteht (Radak, Beuken).
+- *Warum gleich zwei, die nicht lesen?* Einer *kann* und will nicht. Der andere könnte nicht einmal, wenn es offen läge. Zusammen sind sie das ganze Volk, Gebildete und Ungebildete. Und niemand erfährt, was drinsteht (Beuken).
 - *Ist das eine gute Ausrede?* Nein, sagt Radak. Wer wirklich neugierig ist, sagt: „Brich das Siegel auf, dann lese ich es dir vor.“ So machen es die Klugen: „Der Prophet redet so dunkel“, sagen sie. Dann sollen sie ihn doch fragen! Auch Daʿat Mikra kennt die Deutung, dass hier jemand schlicht zu bequem ist, und noch eine: Das Buch ist in Geheimschrift geschrieben, und der Mann kennt den Schlüssel nicht.
 - *Welches Buch ist gemeint?*
   - Nur ein Vergleich: So Daʿat Mikra. Die Ereignisse selbst sind das Buch. Alle sehen, was geschieht, und keiner versteht es.
@@ -122,13 +122,12 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
   - Gewohnheit: So Ibn Esra und Olam ha-Tanach. Man tut es, weil man es immer so getan hat.
   - Vorschrift von oben: So Daʿat Mikra. Der König hatte den Gottesdienst erneuert, und das Volk machte mit, weil er es befahl (vgl. 2 Chr 30,12). *Melummada* wird auch vom Rind gesagt, das an das Joch gewöhnt ist (Hos 10,11). Wer nur aus Angst vor dem König Gott fürchtet, fürchtet in Wahrheit den König.
   - Dienst nach Vorschrift: So Radak. Wer nur gerade das tut, was verlangt ist, und nie etwas von sich aus, der tut es nicht gern.
-  - Nur auf Anweisung: So Raschi. Sie sind nicht mit ganzem Herzen dabei. Sie tun, was ihre Lehrer ihnen sagen, und geben sich vor Gott demütig, um ihn mit Worten zu gewinnen.
 - *Ist es verkehrt, von Menschen zu lernen?* Das wundert auch Daʿat Mikra: Von wem soll man es denn sonst lernen? Darum versteht er *melummada* nicht als „gelernt“, sondern als „aufgezwungen“.
 - *Ein Satz mit langem Echo:* Spätere Lehrer haben ihn auf jeden bezogen, der betet und dabei an etwas anderes denkt (Daʿat Mikra). Lau und Bin-Nun fassen zusammen: Ob jemand Gott fürchtet, zeigt keine große Rede.
 
 **14 darum will ich an diesem Volk weiter Wunderliches tun, Wunder über Wunder. Dann vergeht die Weisheit seiner Weisen, und die Einsicht seiner Einsichtigen versteckt sich.“**
 - *Sind das gute oder schlimme Wunder?* *Hafle wa-fele* (הַפְלֵא וָפֶלֶא).
-  - Schlimme: So Raschi, Radak, Alter und die meisten. Die Tora droht „wunderliche“ Plagen an (Dtn 28,59).
+  - Schlimme: So Alter und die meisten. Die Tora droht „wunderliche“ Plagen an (Dtn 28,59).
   - Gute: So Daʿat Mikra und Luzzatto. Sanheribs Heer verschwindet auf eine Weise, die keiner der klugen Berater vorhergesehen hat. Die Rettung beschämt sie. Daʿat Mikra vergleicht die Zeit nach dem Goldenen Kalb: Mosche nennt das Volk halsstarrig, und Gott verspricht ihm trotzdem Wunder, wie es noch keine gab (Ex 34,9–10).
   - Beides: So Beuken. Für die Weisen ist es ein Ende, für das Volk bleibt eine Tür offen.
 - *Warum trifft es die Klugen?* Weil sie sich auf ihre Klugheit verließen statt auf Gott. „Der Anfang der Weisheit ist die Furcht vor dem Ewigen“ (Ps 111,10). Wo die Furcht nur gespielt ist, verfliegt auch die Weisheit (Daʿat Mikra).
@@ -149,15 +148,15 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 - *Was hat das mit dem Verstecken zu tun?* Wer meint, Gott sehe ihn nicht, macht Gott so klein wie sich selbst. Der Ton kann nicht sehen, was der Töpfer tut. Daraus schließen sie, der Töpfer sehe den Ton auch nicht (nach Daʿat Mikra).
 - *„Er versteht nichts“:* *Lo hewin* (לֹא הֵבִין). Raschi führt es weiter: Gott hat doch die verborgenen Kammern im Menschen selbst gebaut. Wie sollte er nicht wissen, was darin ist? So fragt auch der Psalm: „Der das Ohr gepflanzt hat, sollte nicht hören?“ (Ps 94,9)
 - *Woher kommt das Bild?* „Bilden“, *jazar* (יָצַר), steht schon bei Adam, den Gott aus Erde formt (Gen 2,7). Gefäße aus Ton benutzte jeder, darum lag der Vergleich nahe (Blenkinsopp). Auch in Babylonien erzählte man, der Mensch sei aus Lehm gemacht (Beuken). Der Töpfer kehrt in 45,9 und 64,7 wieder und in Jer 18.
-- *Oder eine Drohung?* So Radak und Luzzatto: Euch umzuformen ist für mich so leicht wie für einen Töpfer, einen Klumpen neu zu drehen.
+- *Oder eine Drohung?* So Luzzatto: Euch umzuformen ist für mich so leicht wie für einen Töpfer, einen Klumpen neu zu drehen.
 
 **17 Ist es nicht nur noch eine kleine, winzige Weile, dann wird der Libanon zum Fruchtland, und das Fruchtland gilt als Wald?**
 - *Jetzt dreht Gott um:* Sie hatten alles verkehrt (V. 16). Nun wird wieder gewendet, aber zum Guten (Beuken). *Meat misar* (מְעַט מִזְעָר), „eine kleine, winzige Weile“, sagte er auch in 10,25, dort über das Ende Assyriens.
 - *Was ist mit Libanon und Karmel gemeint?* *Karmel* (כַּרְמֶל) heißt hier „Fruchtland, Obstgarten“. Der Libanon ist wilder Wald.
   - Alles wird fruchtbarer: So Daʿat Mikra. Wo Zedern standen, wächst Obst, und was heute ein guter Garten ist, kommt einem dagegen vor wie wilder Wald.
   - Fruchtland so häufig wie Gestrüpp: So Beuken. Die Ausnahme wird zum Alltag.
-  - Hoch wird niedrig, niedrig wird hoch: So Radak und Luzzatto. Der Libanon sind die Stolzen, der Karmel die Bescheidenen. Sie tauschen die Plätze. Auch Daʿat Mikra und Beuken hören neben der Landschaft die Menschen mit.
-  - Dicht wie ein Wald: So Raschi mit dem Targum. Das Land füllt sich mit Städten und Menschen.
+  - Hoch wird niedrig, niedrig wird hoch: So Luzzatto. Der Libanon sind die Stolzen, der Karmel die Bescheidenen. Sie tauschen die Plätze. Auch Daʿat Mikra und Beuken hören neben der Landschaft die Menschen mit.
+  - Dicht wie ein Wald: So das Targum. Das Land füllt sich mit Städten und Menschen.
 - *Warum fängt es bei der Landschaft an?* Weil sich danach auch die Menschen ändern: Taube, Blinde, Arme (V. 18–19). Blenkinsopp findet auffällig, dass bei Jeschajahu Natur und Gesellschaft gemeinsam heil werden (vgl. 32,15–16; 35,1–6).
 
 **18 An jenem Tag hören die Tauben die Worte eines Buches, und aus Dunkel und Finsternis sehen die Augen der Blinden.**
@@ -165,13 +164,13 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 - *„Hören“ statt „lesen“?* Bücher waren selten, und nur wenige konnten lesen. Man kam zusammen, und einer las vor (Daʿat Mikra).
 - *Wirklich Taube und Blinde?*
   - Beides: So Daʿat Mikra und Blenkinsopp. Kranke werden gesund wie in 35,5. Und Menschen, die sich taub stellten, merken, dass der Prophet recht hatte.
-  - Ein Bild für das Verstehen: So Alter, Radak, Olam ha-Tanach.
+  - Ein Bild für das Verstehen: So Alter und Olam ha-Tanach.
   - Vor allem die Opfer: So Beuken. Nicht die Planer im Dunkeln werden hier getröstet, sondern die, die unter ihnen gelitten haben und nichts mehr hören konnten.
 - *Ein Bogen durch das ganze Buch:* Bei der Berufung sollten Ohren und Augen verschlossen werden (6,9–10). Hier wird zum ersten Mal gesagt, dass sie aufgehen. Später heißt es: „Dann öffnen sich die Augen der Blinden“ (35,5), und der Blinde kann Gottes eigener Knecht sein (42,18–19).
 
 **19 Die Gebeugten freuen sich wieder und wieder am Ewigen, und die Ärmsten der Menschen jubeln über den Heiligen Israels.**
 - *Wer sind sie?* *Anawim* (עֲנָוִים) und *we-ewjone adam* (וְאֶבְיוֹנֵי אָדָם) sind arm und zugleich demütig. Beides gehört hier zusammen: Wer niedergedrückt wird, lernt, nicht auf sich selbst zu bauen (Daʿat Mikra, Beuken).
-- *„Wieder und wieder“:* *We-jasfu* (וְיָסְפוּ), „sie fügen hinzu“. Sie hatten auch vorher schon Freude an Gott, und nun wird sie größer (Daʿat Mikra, Radak). In V. 1 „fügten“ die Feiernden nur Jahr an Jahr, *sefu* (סְפוּ), und in V. 14 fügt Gott Wunder hinzu, *josif* (יוֹסִף).
+- *„Wieder und wieder“:* *We-jasfu* (וְיָסְפוּ), „sie fügen hinzu“. Sie hatten auch vorher schon Freude an Gott, und nun wird sie größer (Daʿat Mikra). In V. 1 „fügten“ die Feiernden nur Jahr an Jahr, *sefu* (סְפוּ), und in V. 14 fügt Gott Wunder hinzu, *josif* (יוֹסִף).
 - *Der Heilige Israels:* Seine Heiligkeit zeigt sich nicht nur im Tempel. Sie zeigt sich daran, dass Arme wieder lachen können (nach Beuken und Alter).
 
 **20–21 Denn der Gewalttäter ist nicht mehr, aus ist es mit dem Spötter, und ausgerottet sind alle, die auf Unrecht lauern: die mit einem Wort einen Menschen schuldig machen, die dem eine Falle stellen, der im Tor zurechtweist, und den Gerechten mit Nichtigem abdrängen.**
@@ -180,8 +179,8 @@ Jerusalem bekommt einen geheimnisvollen Namen: Ariel. Gott selbst scheint es zu 
 - *Fleißig im Bösen:* *Schokde awen* (שֹׁקְדֵי אָוֶן). *Schakad* heißt „wach und eifrig sein“. Sie sind so ausdauernd wie gute Arbeiter, nur für das Falsche (Daʿat Mikra).
 - *Wie macht man jemanden mit einem Wort schuldig?*
   - Falsches Zeugnis vor Gericht: So Alter, Beuken und eine Erklärung bei Daʿat Mikra.
-  - Verführung: So Daʿat Mikra zuerst. Sie reden andere in die Sünde hinein. Raschi denkt an falsche Propheten.
-  - Sie drehen die Mahnung um: So Radak und Luzzatto. Wer sie zurechtweist, gilt am Ende selbst als schuldig.
+  - Verführung: So Daʿat Mikra zuerst. Sie reden andere in die Sünde hinein.
+  - Sie drehen die Mahnung um: So Luzzatto. Wer sie zurechtweist, gilt am Ende selbst als schuldig.
 - *Im Tor:* Dort saß das Gericht, dort war Markt, und dort sprachen die Propheten. *Mochiach* (מוֹכִיחַ) ist, wer öffentlich sagt, was nicht stimmt (vgl. Am 5,10). Radak kennt die Methode seiner Gegner: Man sammelt alte Fehler von ihm und ruft: „Und so einer will uns ermahnen!“
 - *„Mit Nichtigem“:* *Ba-tohu* (בַתֹּהוּ). *Tohu* ist die Leere, in der noch nichts seinen Platz hat (Gen 1,2). Mit leeren Behauptungen nehmen sie dem Gerechten sein Recht, oder sie treiben ihn vom Weg ab ins Weglose (Luzzatto).
 

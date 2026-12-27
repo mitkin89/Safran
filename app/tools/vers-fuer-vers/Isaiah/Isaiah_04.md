@@ -14,18 +14,18 @@ Der erste Vers gehört noch zu Kapitel 3: Nach dem Krieg gibt es so wenige Männ
   - Die Bitte „Nimm unsere Schande weg!“ (V. 1) steht direkt vor „Zierde und Ehre“ (V. 2). Die Frauen bitten einen Mann, aber die Antwort kommt von Gott (Daʿat Mikra).
 - *Ein Gedanke zum Mitnehmen:* Hochmut trägt seine Strafe in sich. Aber wer merkt, wie klein er ist, den richtet Gott auf. So wird aus dem Menschen, der im Staub lag (2,9), einer, der „heilig“ heißt (V. 3; Daʿat Mikra).
 - *Welche Zeit ist gemeint?*
-  - Chiskijahus Zeit: So Luzzatto und eine Ansicht bei Radak. Nach dem schlimmen Achas kam ein König, der das Volk zurückführte, und Jerusalem wurde vor Sanherib gerettet.
+  - Chiskijahus Zeit: So Luzzatto. Nach dem schlimmen Achas kam ein König, der das Volk zurückführte, und Jerusalem wurde vor Sanherib gerettet.
   - Die Zeit des Messias: So Radak.
   - Beides: So Daʿat Mikra. Der Prophet hofft, dass seine Zuhörer es noch erleben. Aber das Wort reicht weiter als eine einzige Zeit.
   - Ein Blick bis ans Ende des Buches: Beuken weist auf die vielen Wörter hin, die in Kapitel 60–62 wiederkehren, etwa „Herrlichkeit“ und „Schmuck“. Der Leser sieht schon hier, wie Zion einmal aussehen wird.
 
 **1 Sieben Frauen klammern sich an jenem Tag an einen einzigen Mann: „Wir essen unser eigenes Brot und tragen unsere eigenen Kleider. Nur deinen Namen lass über uns ausrufen, nimm unsere Schande weg!“**
-- *Was ist geschehen?* Der Krieg aus 3,25 hat die Männer getötet. Übrig sind Witwen und Mädchen, die niemanden mehr finden (Luzzatto). „Sieben“ heißt einfach: sehr viele (Radak, Daʿat Mikra). Ibn Esra denkt an die sieben Tage der Woche, die volle Zahl.
+- *Was ist geschehen?* Der Krieg aus 3,25 hat die Männer getötet. Übrig sind Witwen und Mädchen, die niemanden mehr finden (Luzzatto). „Sieben“ heißt einfach: sehr viele (Daʿat Mikra). Ibn Esra denkt an die sieben Tage der Woche, die volle Zahl.
 - *Ein Heiratsantrag, der alles verschenkt:* Nach der Tora schuldet ein Mann seiner Frau Nahrung, Kleidung und eheliche Gemeinschaft (Ex 21,10). Auf die ersten beiden verzichten sie sofort. Vielleicht verzichten sie sogar auf das dritte. Sie sagen ja „nur“, *rak* (רַק): Es genügt ihnen, als verheiratet zu gelten (Daʿat Mikra).
   - Zuerst der Verzicht, dann die Bitte: Daʿat Mikra hat darauf geachtet, wie sie reden. Hätten sie mit „Heirate uns!“ begonnen, wäre er weggelaufen, bevor sie fertig waren.
 - *Was wollen sie dann noch?* Den „Namen“, *schimcha* (שִׁמְךָ).
-  - Schutz: Wer zu jemandem gehört, den behandelt man nicht, wie man will (Raschi, Beuken). Nach einem Midrasch hatte Nebukadnezar seinen Soldaten nur die verheirateten Frauen verboten. Darum suchten alle schnell einen Mann (bei Raschi und Radak).
-  - Ansehen: Unverheiratet zu bleiben galt damals als „Schande“, *cherpatenu* (חֶרְפָּתֵנוּ; Radak, Daʿat Mikra, Alter).
+  - Schutz: Wer zu jemandem gehört, den behandelt man nicht, wie man will (Beuken). Nach einem Midrasch hatte Nebukadnezar seinen Soldaten nur die verheirateten Frauen verboten. Darum suchten alle schnell einen Mann (bei Raschi).
+  - Ansehen: Unverheiratet zu bleiben galt damals als „Schande“, *cherpatenu* (חֶרְפָּתֵנוּ; Daʿat Mikra, Alter).
   - Kinder: So Blenkinsopp und eine Erklärung bei Daʿat Mikra. Auch Rachel sagte bei der Geburt ihres ersten Sohnes: „Gott hat meine Schande weggenommen“, *cherpati* (חֶרְפָּתִי, Gen 30,23).
 - *Von der Straße in die Not:* Eben gingen diese Frauen noch klirrend an den Männern vorbei (3,16). Jetzt halten sie einen am Mantel fest. Beuken sieht darin auch etwas Echtes. Ohne Schmuck und ohne Diener stehen sie vor dem, was jeder braucht: Brot, ein Kleid, einen Menschen.
 - *Was antwortet er?* Das erfahren wir nicht. In der Szene mit dem Mantel sagte der Mann laut nein (3,7). Hier bleibt es still (Beuken).
@@ -41,7 +41,6 @@ Der erste Vers gehört noch zu Kapitel 3: Nach dem Krieg gibt es so wenige Männ
   - Beides zugleich: So Daʿat Mikra. Das Feld trägt wieder, und eine neue Generation wächst heran.
   - Der Messias: So das Targum und Radak. „Spross“ heißt bei Jirmejahu und Secharja der kommende König aus Davids Haus (Jer 23,5; Sach 3,8). Radak malt es aus: Erst freut man sich an ihm wie an einem jungen Trieb, später wie an der reifen Frucht. Ähnlich Olam ha-Tanach: Der „Spross“ ist der König, die „Frucht“ das Volk.
   - Gegen den Messias an dieser Stelle: Luzzatto, Beuken und Blenkinsopp sagen, im Zusammenhang deute nichts auf ihn hin. Und „Frucht des Landes“ könne man ihn nicht nennen, meint Luzzatto.
-  - Kinder und Schüler der Gerechten: So Raschi.
 - *Warum so viel Schönheit?* Vier Wörter in einem Vers: *zewi* (צְבִי), „Zierde“, *kawod* (כָּבוֹד), „Ehre“, *gaon* (גָּאוֹן), „Stolz“, *tiferet* (תִּפְאֶרֶת), „Pracht“. Genau solche Wörter hatten die Stolzen für sich beansprucht. Jetzt gibt es Stolz, der erlaubt ist: auf etwas, das Gott wachsen lässt (nach Beuken und Daʿat Mikra).
 - *Einheimisch ist wieder schön:* In 2,6 zählte nur, was aus der Fremde kam. Nun gilt die „Frucht des *Landes*“ etwas. Was Israel selbst hervorbringt, wird sogar von den Völkern geachtet (Luzzatto).
 - *Wer sind die „Geretteten“?* *Peletat Jisrael* (פְּלֵיטַת יִשְׂרָאֵל) sind die, die davongekommen sind. In V. 2–3 stehen drei Wörter dafür: „Entronnene“, „Übriggebliebene“ und „Zurückgelassene“ (Daʿat Mikra).

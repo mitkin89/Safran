@@ -14,7 +14,7 @@ Ein König regiert gerecht, und plötzlich heißen die Dinge wieder, wie sie sin
 
 **1 Seht, nach Gerechtigkeit regiert ein König, und Fürsten herrschen nach dem Recht.**
 - *Wer ist dieser König?*
-  - Chiskijahu: So Raschi, Ibn Esra, Radak und Daʿat Mikra. Bei Raschi ist das zugleich ein Urteil über seinen Vater Achas: Ein König ist nur dazu da, für Recht zu sorgen.
+  - Chiskijahu: So Ibn Esra und Daʿat Mikra. Bei Raschi ist das zugleich ein Urteil über seinen Vater Achas: Ein König ist nur dazu da, für Recht zu sorgen.
   - Der ideale König: Das gilt für Daʿat Mikra zugleich. Der Prophet malt Chiskijahu mit den Zügen des vollkommenen Königs aus Kapitel 11. Auch Alter hört das Thema von dort.
   - Irgendein König: Im Text steht nur „*ein* König“, *melech* (מֶלֶךְ), ohne Artikel. So reden Lehrsprüche. Ganz ähnlich sagt die Weisheit in Spr 8,15–16, dass durch sie Könige regieren und Fürsten das Recht setzen (Blenkinsopp).
 - *Warum kommen gleich die Fürsten dazu?* Ein guter König allein genügt nicht. Alter bemerkt: Der ganze Hof soll für Recht sorgen.
@@ -26,7 +26,7 @@ Ein König regiert gerecht, und plötzlich heißen die Dinge wieder, wie sie sin
 **2 Jeder von ihnen ist wie ein Versteck vor dem Sturm und ein Schutz vor dem Wolkenbruch, wie Wasserbäche in dürrem Land, wie der Schatten eines mächtigen Felsens auf lechzender Erde.**
 Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *Wer ist „jeder“?* Im Hebräischen steht nur *isch* (אִישׁ), „ein Mann“.
-  - Der König: So Raschi, Radak und Daʿat Mikra. Er nimmt sein Volk in Schutz und richtet die Schwachen auf.
+  - Der König: So Daʿat Mikra. Er nimmt sein Volk in Schutz und richtet die Schwachen auf.
   - Jeder der Fürsten: So Beuken, Blenkinsopp und als eine Möglichkeit auch Ibn Esra.
   - Jeder Mensch im Land: So Luzzatto und Olam ha-Tanach. Jeder *hat* dann ein Versteck, denn er bekommt sein Recht.
 - *Was sieht man da?* Olam ha-Tanach beschreibt es aus der Kenntnis der Wüste.
@@ -40,7 +40,7 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *„Lechzende Erde“:* Wörtlich „müdes Land“, *erez ajefa* (אֶרֶץ עֲיֵפָה). Das Land ist müde, wie der Wanderer müde ist (Daʿat Mikra).
 
 **3 Die Augen der Sehenden sind nicht mehr verklebt, und die Ohren der Hörenden horchen auf.**
-- *Warum heißt es „die Augen der Sehenden“?* Diese Menschen waren nie blind. Sie hatten Augen und sahen trotzdem nicht. Genau das hatte Gott bei der Berufung angekündigt: „Verklebe seine Augen“, *hascha* (הָשַׁע, 6,10). Jetzt heißt es: Sie werden nicht verklebt sein, *lo tischena* (לֹא תִשְׁעֶינָה). Der alte Bann ist aufgehoben (Raschi, Radak, Alter, Beuken). Zur Verstockung siehe 6,9–10.
+- *Warum heißt es „die Augen der Sehenden“?* Diese Menschen waren nie blind. Sie hatten Augen und sahen trotzdem nicht. Genau das hatte Gott bei der Berufung angekündigt: „Verklebe seine Augen“, *hascha* (הָשַׁע, 6,10). Jetzt heißt es: Sie werden nicht verklebt sein, *lo tischena* (לֹא תִשְׁעֶינָה). Der alte Bann ist aufgehoben (Alter, Beuken). Zur Verstockung siehe 6,9–10.
 - *Eine zweite Bedeutung:* Dasselbe Verb kann „sich abwenden“ oder „sich zuwenden“ heißen. Dann schauen die Augen nicht mehr zur Lüge hin (Daʿat Mikra).
 - *Was sehen und hören sie denn?*
   - Das Wort Gottes und seiner Propheten: So Radak, ähnlich Daʿat Mikra. Der gerechte König bringt dem Volk die Wahrheit bei.
@@ -64,7 +64,7 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *Vier Wörter:*
   - *Nawal* (נָבָל), „Schurke“: ein Mensch ohne Gewissen, schlecht zu Gott und den Menschen (Daʿat Mikra). Blenkinsopp spricht von moralischer Stumpfheit. So hieß auch der reiche Mann, der David abwies, und seine eigene Frau sagte: „Wie sein Name, so ist er“ (1 Sam 25,25; bei Beuken).
   - *Nadiw* (נָדִיב), „Edler“: ein Mann von hohem Rang. Nach Radak ist er jemand, der gern und freundlich gibt. Luzzatto und Daʿat Mikra widersprechen: „Freigebig“ heißt das Wort erst später.
-  - *Kilaj*, „Betrüger“, im Text *u-lechilaj* (וּלְכִילַי): So Raschi und Daʿat Mikra, von einem Wort für „überlisten“. Radak versteht darunter einen Geizigen. Ein alter Wortwitz zerlegt es in *ki li* (כי לי), „denn mir gehört es“ (bei Ibn Esra).
+  - *Kilaj*, „Betrüger“, im Text *u-lechilaj* (וּלְכִילַי): So Daʿat Mikra, von einem Wort für „überlisten“. Radak versteht darunter einen Geizigen. Ein alter Wortwitz zerlegt es in *ki li* (כי לי), „denn mir gehört es“ (bei Ibn Esra).
   - *Schoa* (שׁוֹעַ), „vornehmer Herr“: Es steht auch in Ijob 34,19 neben „Fürsten“ (Luzzatto).
 
 **6 Denn ein Schurke redet Schurkisches, und sein Herz brütet Unheil aus: Ruchloses zu tun, Irriges gegen den Ewigen zu reden, den Hungrigen mit leerem Magen gehen zu lassen und dem Durstigen den Trank zu verweigern.**
@@ -81,26 +81,25 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *Ein Klangspiel:* *We-chelaj kelaw* (וְכֵלַי כֵּלָיו), „der Betrüger, seine Geräte“. Dafür wurde sogar ein Laut geändert: In V. 5 klang es noch anders, *u-lechilaj* (וּלְכִילַי) (Daʿat Mikra).
 - *Welche Werkzeuge?*
   - Das Gericht: So Ibn Esra. Diese Leute waren Richter, und ihr Handwerk war, das Recht zu verdrehen.
-  - Falsches Maß: So Radak. Wer kleinlich denkt, misst auch zu knapp ab.
   - Alle Mittel, die er einsetzt: So Luzzatto. Er hört zugleich „seine Listen“ heraus.
 - *Schlimmer oder weniger schlimm als der Schurke?*
   - Weniger schlimm: So Radak. Der Schurke handelt, der Betrüger plant und redet nur.
   - Schlimmer: So Blenkinsopp. Dem Schurken sind die Armen gleichgültig. Der Betrüger sucht sie gezielt aus und ruiniert sie vor Gericht.
-- *Was passiert im letzten Satz?* Man soll sich wohl eine Verhandlung vorstellen. Der Arme sagt etwas Wahres, und sofort kommt der andere und macht es mit Lügen zunichte (Daʿat Mikra, ähnlich Raschi).
+- *Was passiert im letzten Satz?* Man soll sich wohl eine Verhandlung vorstellen. Der Arme sagt etwas Wahres, und sofort kommt der andere und macht es mit Lügen zunichte (Daʿat Mikra).
 - *Arm oder demütig?* Geschrieben steht *anawim* (ענוים), „Demütige“, gelesen wird *anijim* (עֲנִיִּים), „Arme“. Daʿat Mikra hört beides: Es sind Menschen, die nichts besitzen, und zugleich gerechte Menschen.
 
 **8 Doch der Edle hat Edles im Sinn, und auf Edlem steht er fest.**
 - *Warum dreimal „edel“?* *Nadiw* (נָדִיב) und zweimal *nediwot* (נְדִיבוֹת). Der Satz antwortet auf V. 6 und 7: Der Schurke redet Schurkisches, der Betrüger plant Ränke, der Edle plant Edles. „Er plant“, *jaaz* (יָעָץ), steht in V. 7 und V. 8 gleich. Klugheit haben beide. Es fragt sich nur, wofür (nach Beuken).
 - *Was heißt „er steht fest“?* *Jakum* (יָקוּם) kann verschieden verstanden werden.
   - Er hat Bestand: So Daʿat Mikra. Wer gerecht regiert, dessen Herrschaft bleibt.
-  - Er steigt auf: So Radak, wegen seiner guten Taten. Bei Luzzatto liegt der Ton auf „er“: *Er* und kein anderer gehört auf den Platz des Herrschers.
+  - Der Ton liegt auf „er“: So Luzzatto. *Er* und kein anderer gehört auf den Platz des Herrschers.
 - *Ein Wort weiter:* „Er steht“, *jakum* (יָקוּם), endet dieser Teil. „Steht auf!“, *komna* (קֹמְנָה), beginnt der nächste. Der eine steht, weil sein Leben Halt hat. Die anderen müssen aufstehen, weil ihre Ruhe vorbei ist (Beuken).
 
 **9 Ihr sorglosen Frauen, steht auf, hört meine Stimme! Ihr Töchter, die ihr euch sicher fühlt, lauscht meinem Wort!**
 - *Warum spricht er zu Frauen?*
   - Sie führten die Totenklage: Das war im alten Israel ihre Aufgabe, eine Kunst, die man vielleicht von der Mutter lernte (Blenkinsopp, Alter; vgl. Jer 9,19). Es ist dann kein Angriff auf Frauen, sondern der Prophet braucht sie: Jemand muss klagen.
   - Sie leben im Luxus und merken nichts: So Alter und Olam ha-Tanach. Sie erinnern an die stolzen Töchter Zions in 3,16. Nach Daʿat Mikra sind es vielleicht die Frauen der Herrschenden. Olam ha-Tanach sieht einen Unterschied zu Amos: Der klagt die Frauen von Schomron an, weil sie Arme bedrücken (Am 4,1). Hier geht es nur um den Hochmut.
-  - Sie sind Städte: So das Targum, Raschi und Radak. „Frauen“ sind Länder, „Töchter“ die Orte. Ibn Esra und Luzzatto lehnen das ab: Die Verse reden von Kleidern und vom Körper, also von wirklichen Frauen.
+  - Sie sind Städte: So das Targum und Raschi. „Frauen“ sind Länder, „Töchter“ die Orte. Ibn Esra und Luzzatto lehnen das ab: Die Verse reden von Kleidern und vom Körper, also von wirklichen Frauen.
 - *Woher kennt man diesen Anfang?* „Hört meine Stimme … lauscht meinem Wort“ sagte schon Lemech zu seinen Frauen (Gen 4,23). Beide Male stehen *koli* (קוֹלִי), „meine Stimme“, und *haasena imrati* (הַאְזֵנָּה אִמְרָתִי), „lauscht meinem Wort“ (Daʿat Mikra, Olam ha-Tanach). Lemech prahlte damit vor seinen Frauen. Bei Jeschajahu wird aus dem alten Lied eine Warnung.
 - *Ist „sorglos“ etwas Schlechtes?* *Schaananot* (שַׁאֲנַנּוֹת), „sorglos“, und *botchot* (בֹּטחוֹת), „sicher“, sind hier ein Vorwurf. Schlimm ist nicht die Ruhe, sondern dass sie auf nichts gegründet ist. In V. 17–18 kommen beide Wörter wieder, und dann sind sie ein Geschenk.
 
@@ -108,7 +107,6 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *Wie lange ist das?* *Jamim al schana* (יָמִים עַל־שָׁנָה), wörtlich „Tage über ein Jahr“.
   - Gut ein Jahr: So Luzzatto und Daʿat Mikra. Luzzatto denkt an 37,30: Als Sanherib im Land stand, konnte man zwei Jahre lang nicht säen und ernten.
   - Höchstens ein Jahr: So Alter und Olam ha-Tanach.
-  - Jahr um Jahr: So Radak. Die Not kommt nicht nur einmal, sondern dauert an.
 - *Warum erschreckt gerade das?* So genau reden Propheten selten. Mit der Frist wird das Unglück greifbar (Beuken). Heute ist noch alles da, und schon ist gesagt, wann es weg ist.
 - *Warum bleibt die Ernte aus?* Der Feind verdirbt sie oder raubt sie (Daʿat Mikra). Wein und Früchte sind das, wovon ein sorgloses Leben zehrt. Olam ha-Tanach fragt, ob auch ein Bild darin liegt: Sie bekommen nicht, was sie sich erhofft haben.
 
@@ -128,7 +126,7 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 - *Dornen, wo Wein stand:* *Koz schamir* (קוֹץ שָׁמִיר), „Dorn und Distel“. Das erinnert an das Lied vom Weinberg (5,6). Was dort als Gleichnis begann, liegt nun vor der Haustür.
 - *„Mein Volk“:* *Ammi* (עַמִּי) klingt, als ob der Prophet mitleidet (Beuken). Dasselbe Wort kommt in V. 18 wieder, dann im Frieden.
 - *Was sind „Häuser voller Freude“?* *Batte masos* (בָּתֵּי מָשׂוֹשׂ) sind Häuser, in denen gelacht und gefeiert wurde, oder eigene Festhäuser (beides bei Daʿat Mikra).
-- *Welche Stadt?* Wahrscheinlich Jerusalem (Raschi, Beuken). Ibn Esra denkt an Schomron, Blenkinsopp an die Städte Jehudas überhaupt.
+- *Welche Stadt?* Wahrscheinlich Jerusalem (Beuken). Ibn Esra denkt an Schomron, Blenkinsopp an die Städte Jehudas überhaupt.
 
 **14 Der Palast ist aufgegeben, der Lärm der Stadt verstummt. Burghügel und Wachtturm sind Höhlen geworden für alle Zeit, zur Freude der Wildesel, zur Weide der Herden.**
 - *Was sieht und hört man?* Zuerst hört das Geräusch auf. *Hamon* (הֲמוֹן) ist das Getöse vieler Menschen. Dann bleiben leere Mauern mit Rissen, die aussehen wie Höhlen in den Bergen. Auch der Klang hallt nach: *beʾad mearot* (בְעַד מְעָרוֹת), „zu Höhlen“, und *ad olam* (עַד־עוֹלָם), „für alle Zeit“ (Daʿat Mikra).
@@ -145,7 +143,7 @@ Vier Bilder aus der Wüste. An jedem hängt dort das Leben.
 Mit dem kleinen Wort „bis“, *ad* (עַד), dreht sich das ganze Kapitel.
 - *Was wird ausgegossen?* *Ruach* (רוּחַ) heißt Wind, Atem und Geist. Das Verb, *jeare* (יֵעָרֶה), passt zu Wasser. So leert Riwka ihren Krug, *wa-tear* (וַתְּעַר, Gen 24,20; Raschi).
   - Atem, der Leben gibt: So Daʿat Mikra. Das Land ist wie ein Mensch, der in der Hitze ohnmächtig wurde und den ein kühler Hauch zu sich bringt.
-  - Gottes Wohlwollen und Segen: So Radak und Luzzatto (vgl. 44,3).
+  - Gottes Wohlwollen und Segen: So Luzzatto (vgl. 44,3).
   - Ein reines Herz: So eine andere Erklärung bei Daʿat Mikra. Gott hilft den Menschen, umzukehren.
   - Noch ein Unglück: So liest es Ibn Esra. Aus der Höhe kommt ein Beschluss über Jehuda, und das Gute fängt erst danach an. Er weiß, dass andere den Satz als Trost hören.
 - *Wind oder Geist?* In V. 2 suchte man Schutz *vor* dem *ruach*. Jetzt hängt alles daran, dass er kommt. Es ist dasselbe hebräische Wort.
@@ -154,11 +152,11 @@ Mit dem kleinen Wort „bis“, *ad* (עַד), dreht sich das ganze Kapitel.
 - *Wüste, Garten, Wald: was wird da was?* *Midbar* (מִדְבָּר) ist Wüste, *karmel* (כַּרְמֶל) fruchtbares Land mit Bäumen und Sträuchern, *la-jaar* (לַיַּעַר) „zum Wald“.
   - Alles rückt eine Stufe hinauf: So Olam ha-Tanach. Wo fast nichts wuchs, wachsen Sträucher, und aus Sträuchern werden Bäume.
   - Der neue Garten ist so gut, dass der alte daneben nur noch wie wilder Wald aussieht: So Daʿat Mikra.
-  - Dicht wie ein Wald: So Radak und Alter. Es wächst so viel, dass man es für Wald hält.
+  - Dicht wie ein Wald: So Alter. Es wächst so viel, dass man es für Wald hält.
 - *Kommt das nicht schon vor?* Fast wörtlich in 29,17. Dort wird der Libanon zum Garten, hier die Wüste.
 
 **16–17 Dann lässt sich das Recht in der Wüste nieder, und Gerechtigkeit wohnt im Fruchtgarten. Was die Gerechtigkeit schafft, ist Frieden, und was sie einbringt, ist Ruhe und Sicherheit für alle Zeit.**
-- *Recht zieht ein wie ein Mensch:* „Es lässt sich nieder“, *schachan* (שָׁכַן), und „sie wohnt“, *teschew* (תֵּשֵׁב), sagt man von Bewohnern. Zuerst bekommt das Land Wasser und Grün, dann bekommt es Nachbarn, mit denen man leben kann. Gemeint ist: Wer dort wohnt, handelt gerecht (Daʿat Mikra). Für Luzzatto und Raschi ist die „Wüste“ ein Bild für Jerusalem selbst. Unter schlechten Herren war es dort wie in der Wüste, wo dem Beraubten niemand hilft.
+- *Recht zieht ein wie ein Mensch:* „Es lässt sich nieder“, *schachan* (שָׁכַן), und „sie wohnt“, *teschew* (תֵּשֵׁב), sagt man von Bewohnern. Zuerst bekommt das Land Wasser und Grün, dann bekommt es Nachbarn, mit denen man leben kann. Gemeint ist: Wer dort wohnt, handelt gerecht (Daʿat Mikra). Für Luzzatto ist die „Wüste“ ein Bild für Jerusalem selbst. Unter schlechten Herren war es dort wie in der Wüste, wo dem Beraubten niemand hilft.
 - *Über Kreuz gebaut:* Im Hebräischen steht das erste Verb ganz am Anfang und das zweite ganz am Ende (Daʿat Mikra). Recht und Gerechtigkeit stehen in der Mitte, und das Wohnen umschließt sie.
 - *Wie wird aus Gerechtigkeit Frieden?* *Maase ha-zedaka* (מַעֲשֵׂה הַצְּדָקָה) heißt „das Werk der Gerechtigkeit“ und meint, was daraus entsteht, ihren Lohn. Das ist die Zusage der Tora: Wer Gottes Gebote hält, dem gibt er Frieden im Land (Lev 26,3–6; Daʿat Mikra). Frieden ist also kein Zufall und auch nicht bloß eine Kampfpause.
 - *Sicherheit, die trägt:* „Ruhe und Sicherheit“, *haschket wa-wetach* (הַשְׁקֵט וָבֶטַח), sind fast dieselben Wörter wie in 30,15: „In Stille und Vertrauen“, *be-haschket u-we-witcha* (בְּהַשְׁקֵט וּבְבִטְחָה), liege eure Kraft. Damals wollte man nicht. Jetzt kommt es doch. Die falsche Sicherheit der Frauen (V. 9) ist geheilt (Beuken).
@@ -177,8 +175,8 @@ Mit dem kleinen Wort „bis“, *ad* (עַד), dreht sich das ganze Kapitel.
 **19 Und Hagel fällt, wenn der Wald niedergeht, und tief hinab sinkt die Stadt.**
 Mitten in den Trost fällt dieser Satz. Niemand weiß sicher, was er bedeutet. Alter hält ihn für unheilbar beschädigt, und Daʿat Mikra findet alle Erklärungen gezwungen.
 - *Welcher Wald, welche Stadt?*
-  - Der Feind: So Daʿat Mikra, Beuken und ähnlich Raschi. Assyrien war schon in 10,18 und 10,33–34 ein Wald, der gefällt wird. Er und seine Stadt sinken, damit Israel sicher wohnen kann.
-  - Der Hagel tut niemandem weh: So Ibn Esra und Radak. Er fällt dann im Wald und nicht auf die Felder. Und die Stadt liegt „niedrig“, weil man sie nicht mehr auf einem Berg verstecken muss. Man kann offen in der Ebene bauen.
+  - Der Feind: So Daʿat Mikra und Beuken. Assyrien war schon in 10,18 und 10,33–34 ein Wald, der gefällt wird. Er und seine Stadt sinken, damit Israel sicher wohnen kann.
+  - Der Hagel tut niemandem weh: So Ibn Esra. Er fällt dann im Wald und nicht auf die Felder. Und die Stadt liegt „niedrig“, weil man sie nicht mehr auf einem Berg verstecken muss. Man kann offen in der Ebene bauen.
   - Wald und Stadt verschwinden, und nur das fruchtbare Land bleibt: So Blenkinsopp. Dann träumt der Prophet hier von einem Leben auf dem Land, ohne wilde Gegenden und ohne unterdrückende Städte. Er nennt das selbst eine Vermutung.
 - *Sieben Jahre ohne Antwort:* Luzzatto erzählt, er habe diesen Vers sieben Jahre lang unerklärt gelassen, weil ihm keine Deutung genügte, auch die eigenen und die seiner Schüler nicht. Im Sommer 1838 fand er eine: Der Wald, das Heer Assyriens, stürzt mit einem Lärm wie Hagel. Die Stadt Israels aber darf niedrig bleiben, mit niedrigen Mauern. Sie braucht keine hohen mehr.
 - *Klang:* Vielleicht hat das Klangspiel den Satz so dunkel gemacht (Blenkinsopp).
@@ -193,7 +191,7 @@ Mitten in den Trost fällt dieser Satz. Niemand weiß sicher, was er bedeutet. A
 - *Was ist daran so schön?* Es ist ein kleines, ruhiges Bild. Wo immer man sät, ist Wasser. Die Tiere laufen, wohin sie wollen.
   - Es gibt genug: So Daʿat Mikra. Keiner muss Angst haben, dass sein Vieh die Ernte frisst, denn es ist reichlich da.
   - Es gibt keine Räuber: So Luzzatto. Kein feindliches Heer nimmt Saat und Tiere weg. Auch Beuken betont das: Kostbare Arbeitstiere braucht niemand mehr zu bewachen.
-  - Der Ochse drischt, und der Esel trägt die Ernte heim: So das Targum und Raschi.
+  - Der Ochse drischt, und der Esel trägt die Ernte heim: So das Targum.
 - *Von „Wehe“ zu „Glücklich“:* Viele Reden davor beginnen mit „Wehe“, *hoj* (הוֹי; 28,1; 29,1; 29,15; 30,1; 31,1). Am Schluss steht „Glücklich ihr“, *aschrechem* (אַשְׁרֵיכֶם). Der Prophet, der eben zu den Klagenden sprach, spricht nun zu Glücklichen, als stünden sie vor ihm (Beuken, Daʿat Mikra).
 - *Ochse und Esel, ein großer Bogen:* Das Buch begann mit ihnen: „Ein Ochse kennt seinen Besitzer und ein Esel die Krippe seines Herrn. Israel kennt nicht“ (1,3). Beide Male stehen *schor* (שׁוֹר), „Ochse“, und *chamor* (חֲמוֹר), „Esel“. Dort beschämen die Tiere das Volk. Hier laufen sie frei neben einem Volk, dem ein neuer Geist geschenkt wurde (nach Beuken). Auch die Rede selbst hat sich gewandelt: Mit Kriegspferden hatte sie begonnen (31,1), mit den Tieren des Bauern schließt sie (Daʿat Mikra).
 - *Was der Talmud daraus hört:*

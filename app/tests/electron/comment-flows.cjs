@@ -32,6 +32,10 @@ module.exports=async function run({docs,win,js,waitFor,book}){
   assert(await js("Math.abs(document.querySelector('#cmtSum').getBoundingClientRect().top-document.querySelector('#cmtLang').getBoundingClientRect().top)<3"),'Bedienung in einer gemeinsamen Zeile');
   const textSize=await js("getComputedStyle(document.querySelector('#cmtBody .ct')).fontSize");
   if(process.env.SAFRAN_CMT_COMPACT_CAPTURE){await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");fs.writeFileSync(process.env.SAFRAN_CMT_COMPACT_CAPTURE,(await win.webContents.capturePage()).toPNG());}
+  assert(await js("!document.querySelector('#cmtChips').hidden && document.querySelector('#cmtSum').getAttribute('aria-expanded')==='true'"),'Auswahl steht von Anfang an offen');
+  await js("document.querySelector('#cmtSum').click()");
+  assert(await js("document.querySelector('#cmtChips').hidden && document.querySelector('#cmtSum').getAttribute('aria-expanded')==='false'"),'Auswahl lässt sich zuklappen');
+  await waitFor("document.querySelector('#cmtBody .ct')",'Kommentar nach dem Zuklappen');
   await js("document.querySelector('#cmtSum').click()");
   assert(await js("document.querySelector('#cmtSum').getAttribute('aria-expanded')==='true'"),'Auswahlzustand zugänglich');
   await waitFor("document.querySelector('#cmtBody .ct')",'Kommentar nach Auswahlöffnung');

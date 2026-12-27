@@ -73,20 +73,20 @@ Hier beginnt das Lied. Es gleicht einem Psalm, und wie viele Psalmen hat es eine
 **10 Ich dachte: Mitten im Lauf meiner Tage muss ich fort, zu den Toren der Scheol. Der Rest meiner Jahre ist mir gestrichen.**
 - *„Ich dachte“:* *Ani amarti* (אֲנִי אָמַרְתִּי). So beginnt, wer später klüger ist. Ich war fest davon überzeugt, aber es kam anders (Daʿat Mikra). Schon das erste Wort verrät also, dass dieser Mensch lebt.
 - *Welche Zeit des Lebens ist gemeint?* *Bi-dmi jamai* (בִּדְמִי יָמַי) hat man sehr verschieden erklärt.
-  - In der Mitte: So Daʿat Mikra. Chiskijahu war neununddreißig, denn er wurde mit fünfundzwanzig König und regierte seit vierzehn Jahren (Ibn Esra, Radak).
+  - In der Mitte: So Daʿat Mikra. Chiskijahu war neununddreißig, denn er wurde mit fünfundzwanzig König und regierte seit vierzehn Jahren (Ibn Esra).
   - Am Mittag: So Luzzatto. Im Arabischen sagt man, die Sonne „schweige“, wenn sie mittags hoch oben still zu stehen scheint. In der Mitte des Tages also wird es Nacht.
-  - Wenn meine Tage abgeschnitten werden: So Ibn Esra und Radak, von einem Verb, das „vernichten“ bedeutet.
+  - Wenn meine Tage abgeschnitten werden: So Ibn Esra, von einem Verb, das „vernichten“ bedeutet.
   - In der ruhigen Zeit: So Beuken und eine Ansicht bei Daʿat Mikra. *Dmi* heißt auch „Stille“. Der Tod kommt, als das Leben gerade ruhig lief.
   - Als meine Tage verstummten: So Raschi. Auch er hört „Stille“, aber eine erschrockene.
 - *„Ich muss fort“:* *Elecha* (אֵלֵכָה), „ich gehe“, ist ein leises Wort für „sterben“ (Alter, Beuken). In V. 3 sagte er: „Ich bin vor dir *gegangen*“, *hithallachti* (הִתְהַלַּכְתִּי). Es klingt, als führe der treue Weg nun ausgerechnet dorthin (Beuken).
 - *Die Totenwelt hat Tore:* *Schaare scheol* (שַׁעֲרֵי שְׁאוֹל). Man denkt sich die Scheol wie eine Stadt, in die man hineingeht und nicht wieder heraus (Blenkinsopp vergleicht Ijob 7,9). Mehr dazu zu 14,9.
-- *„Gestrichen“:* *Pukkadti* (פֻּקַּדְתִּי) heißt hier „mir fehlt etwas“. So meldeten die Offiziere Mosche nach dem Krieg, kein Mann „fehle“, *nifkad* (נִפְקַד, Num 31,49; Raschi, Radak, Daʿat Mikra). Der Beter hat nachgezählt, und die Jahre, die ihm noch zustanden, sind weg. Beuken hört eher: „Ich bin dorthin abkommandiert.“
+- *„Gestrichen“:* *Pukkadti* (פֻּקַּדְתִּי) heißt hier „mir fehlt etwas“. So meldeten die Offiziere Mosche nach dem Krieg, kein Mann „fehle“, *nifkad* (נִפְקַד, Num 31,49; Daʿat Mikra). Der Beter hat nachgezählt, und die Jahre, die ihm noch zustanden, sind weg. Beuken hört eher: „Ich bin dorthin abkommandiert.“
 - *Eine andere Lesart:* In der großen Jesajarolle steht statt „der Rest meiner Jahre“ „und bitter sind meine Jahre“ (ומר שנותי). Das Wort „bitter“ kommt im Lied noch in V. 15 und 17.
 
 **11 Ich dachte: Nie mehr sehe ich Jah, Jah im Land der Lebenden. Nie mehr erblicke ich einen Menschen unter denen, die auf der vergänglichen Welt wohnen.**
 Was fürchtet er am Tod? Nicht die Schmerzen, sondern das Alleinsein. Er verliert Gott und die Menschen (Beuken).
 - *Kann man Gott denn sehen?*
-  - Im Tempel: So Radaks Vater, Daʿat Mikra als eine Möglichkeit und Beuken. „Gott sehen“ heißt, in seinem Haus zu stehen.
+  - Im Tempel: So Beuken und als eine Möglichkeit Daʿat Mikra. „Gott sehen“ heißt, in seinem Haus zu stehen.
   - In dem, was er tut: So Ibn Esra. Ihn selbst sieht kein Auge, seine Werke schon.
   - In seiner Güte: So Luzzatto. „Sehen“ bedeutet hier „genießen“, wie in Ps 27,13, wo jemand hofft, Gottes Güte im Land der Lebenden zu sehen.
   - Indem man dankt: So Saadja Gaon (bei Radak).
@@ -96,22 +96,22 @@ Was fürchtet er am Tod? Nicht die Schmerzen, sondern das Alleinsein. Er verlier
   - Es zeigt, wie sehr er an Gott hängt: So Beuken.
 - *Zwei Tore:* Am Tempel ruft der Pilger: „Öffnet mir die Tore der Gerechtigkeit, ich will hineingehen und Jah danken“ (Ps 118,19). Dieser Kranke steht vor den Toren der Scheol, und dort findet er Jah nicht. Vielleicht wählt er darum den kurzen Namen (Daʿat Mikra).
 - *Wo wohnt man in* chadel*?* *Joschwe chadel* (יוֹשְׁבֵי חָדֶל), „die Bewohner von *chadel*“, gibt es nur hier. In den Psalmen heißt es *joschwe chaled* (יֹשְׁבֵי חָלֶד), „die Bewohner der Welt“ (Ps 49,2).
-  - Dasselbe Wort mit vertauschten Buchstaben: So Ibn Esra, Radak und Luzzatto. Auch „Schaf“ sagt man auf zwei Arten, *kewes* (כֶּבֶשׂ) und *kesew* (כֶּשֶׂב).
+  - Dasselbe Wort mit vertauschten Buchstaben: So Ibn Esra und Luzzatto. Auch „Schaf“ sagt man auf zwei Arten, *kewes* (כֶּבֶשׂ) und *kesew* (כֶּשֶׂב).
   - Ein Wortspiel: So Olam ha-Tanach und Beuken. *Chadal* (חָדַל) heißt „aufhören“. Er sagt nicht „Welt“, sondern „Aufhör-Welt“, denn alle, die dort wohnen, hören bald auf zu sein.
   - Die Totenwelt: So Raschi. Ich werde keinen lebenden Menschen mehr sehen, wenn ich bei denen wohne, die aufgehört haben. Luzzatto widerspricht: In der Bibel „liegen“ die Toten im Grab, sie „wohnen“ dort nicht.
 
 **12 Mein Zelt ist abgebrochen und mir weggezogen wie ein Hirtenzelt. Ich habe mein Leben zusammengerollt wie ein Weber sein Tuch, vom Webstuhl schneidet er mich ab. Ehe aus dem Tag Nacht wird, machst du mir ein Ende.**
 Zwei Bilder aus dem Alltag: ein Zelt und ein Stück Stoff. Beide sagen dasselbe. Eben war noch etwas da, und mit einem Griff ist es weg.
-- *Das Zelt:* Ein Hirte bleibt nur, solange es Gras gibt. Dann reißt er die Pflöcke heraus und zieht weiter (Raschi, Daʿat Mikra). Zurück bleibt eine leere Stelle im Gras. *Dori* (דּוֹרִי) kann verschieden gemeint sein.
-  - „Meine Wohnung“: So Ibn Esra, Radak, Beuken und Alter. Das Leben auf der Erde ist nur ein Lagerplatz.
+- *Das Zelt:* Ein Hirte bleibt nur, solange es Gras gibt. Dann reißt er die Pflöcke heraus und zieht weiter (Daʿat Mikra). Zurück bleibt eine leere Stelle im Gras. *Dori* (דּוֹרִי) kann verschieden gemeint sein.
+  - „Meine Wohnung“: So Ibn Esra, Beuken und Alter. Das Leben auf der Erde ist nur ein Lagerplatz.
   - „Meine Lebenszeit“: So Daʿat Mikra und Luzzatto. Der Dichter redet von der Zeit, als wäre sie ein Zelt.
-  - „Meine Altersgenossen“: So Raschi und Olam ha-Tanach. Alle, mit denen ich jung war, ziehen weiter, und ich bleibe zurück.
+  - „Meine Altersgenossen“: So Olam ha-Tanach. Alle, mit denen ich jung war, ziehen weiter, und ich bleibe zurück.
 - *Ein Wort mit drei Farben:* *We-nigla* (וְנִגְלָה) kann heißen „es wurde weggeführt“, wie in die Verbannung, oder „es wurde zusammengerollt“ (Daʿat Mikra). Luzzatto übersetzt „es wurde aufgedeckt“. Sind die Pflöcke heraus, dann liegt offen, was das Zelt bedeckte.
 - *Der Stoff:* Der Mensch webt an seinem Leben, Faden für Faden. Ist das Tuch fertig, kommt es vom Webstuhl. *Kippadti* (קִפַּדְתִּי) steht nur hier.
   - „Ich habe zusammengerollt“: So Luzzatto, Beuken und Alter. Der Weber wickelt das fertige Tuch auf.
-  - „Ich habe abgeschnitten“: So Raschi, Radak und Daʿat Mikra. Der Weber trennt den letzten Faden durch, und in diesem Augenblick ist das Leben zu Ende.
+  - „Ich habe abgeschnitten“: So Daʿat Mikra. Der Weber trennt den letzten Faden durch, und in diesem Augenblick ist das Leben zu Ende.
   - *Dalla* (דַּלָּה) sind die Fäden, die am Webstuhl hängen bleiben (Luzzatto, Daʿat Mikra). In Hld 7,6 meint das Wort herabhängendes Haar.
-  - „Von der Krankheit“: So verstehen Ibn Esra und Radak dasselbe Wort, denn *dal* (דַּל) heißt auch „elend“ (2 Sam 13,4).
+  - „Von der Krankheit“: So versteht Ibn Esra dasselbe Wort, denn *dal* (דַּל) heißt auch „elend“ (2 Sam 13,4).
 - *Wer webt, wer schneidet?* „*Ich* habe gerollt“, aber „*er* schneidet mich ab“. Der Mensch ist zugleich der Weber und das Tuch. Er wickelt sein Leben selbst auf, doch wann es endet, bestimmt Gott (Beuken). Radak hört auch Reue: Durch meine Fehler habe ich es selbst verkürzt.
 - *Aus „er“ wird „du“:* Am Ende des Verses spricht er Gott plötzlich an: „*Du* machst mir ein Ende“, *taschlimeni* (תַּשְׁלִימֵנִי). Solche Sprünge kommen in der Bibel oft vor (Radak). Eben sprach er noch über Gott, jetzt spricht er zu ihm.
 - *„Vom Tag bis zur Nacht“:* *Mijom ad lajla* (מִיּוֹם עַד־לַיְלָה), das heißt: in ganz kurzer Zeit. „Zwischen Morgen und Abend werden sie zerschlagen“, sagt Ijob (Ijob 4,20; Luzzatto). Wer am Morgen noch lebt, ist am Abend tot.
@@ -126,7 +126,7 @@ Die Nacht eines Schwerkranken. Am Abend hofft er auf den Morgen, am Morgen rechn
   - Er hielt stand: So Raschi. Ich machte mich stark *wie ein Löwe*, um die Schmerzen zu tragen. Doch je stärker ich wurde, desto stärker wurde die Krankheit.
   - Er schrie: So Alter mit dem Targum. Dort brüllt der Kranke selbst wie ein Löwe. Man müsste dafür *schiwwaʿti* (שִׁוַּעְתִּי) lesen, mit einem Buchstaben mehr.
 - *Heißt „bis zum Morgen“ wirklich die ganze Nacht?* Luzzatto fällt auf, dass von einer Nacht noch gar nicht die Rede war. Er versteht *ad boker* (עַד־בֹּקֶר) als Redensart: ehe es Morgen wird, also im Nu (vgl. Ri 6,31).
-- *Wer ist der Löwe?* Der Vergleich, *ka-ari* (כָּאֲרִי), geht wohl auf Gott: So Daʿat Mikra und Beuken. Eben war er der Weber, der ruhig abschneidet. Jetzt ist er das Raubtier. So wagen auch andere Beter zu reden, etwa in Klgl 3,10 und Ijob 10,16. Ibn Esra und Radak denken lieber an die Krankheit.
+- *Wer ist der Löwe?* Der Vergleich, *ka-ari* (כָּאֲרִי), geht wohl auf Gott: So Daʿat Mikra und Beuken. Eben war er der Weber, der ruhig abschneidet. Jetzt ist er das Raubtier. So wagen auch andere Beter zu reden, etwa in Klgl 3,10 und Ijob 10,16. Ibn Esra denkt lieber an die Krankheit.
 - *Warum die Knochen?* Sie halten den Menschen aufrecht. Olam ha-Tanach warnt davor, hier eine bestimmte Krankheit zu suchen. So reden Leidende in den Psalmen und bei Ijob ganz allgemein von ihrem Schmerz.
 - *Warum kommt derselbe Satz noch einmal?* „Vom Tag bis zur Nacht machst du mir ein Ende“ stand schon in V. 12. Daʿat Mikra hört darin den Nachdruck. Beuken spürt, wie es kein Ende nimmt: Tag und Nacht dasselbe.
 
@@ -138,7 +138,7 @@ Eben war von einem Löwen die Rede, jetzt hört man ein Vogelstimmchen. In V. 13
 - *Warum klingt er wie ein Vogel?* Er hat keine Kraft mehr für Worte. Niemand versteht, was er sagt (Ibn Esra). „Piepsen“, *azafzef* (אֲצַפְצֵף), sagt Jeschajahu auch von den Totengeistern (8,19). Blenkinsopp überlegt, ob der Kranke schon ein wenig wie einer von ihnen klingt. Auch in einem Traum des Gilgamesch-Epos sehen die Toten aus wie Vögel.
 - *Was ist mit den Augen?* *Dallu enai* (דַּלּוּ עֵינַי).
   - Sie sind schwach geworden vom Hinaufsehen: So Beuken und Alter.
-  - Sie sind emporgehoben: So das Targum, Radak und Daʿat Mikra. Luzzatto gibt zu, dass die Form des Wortes eher zu „schwach“ passt, zieht aber diesen Sinn vor. Das Wort erinnert an *deli* (דְּלִי), den Eimer, den man aus dem Brunnen zieht. Aus der Tiefe werden die Augen heraufgezogen.
+  - Sie sind emporgehoben: So das Targum und Daʿat Mikra. Luzzatto gibt zu, dass die Form des Wortes eher zu „schwach“ passt, zieht aber diesen Sinn vor. Das Wort erinnert an *deli* (דְּלִי), den Eimer, den man aus dem Brunnen zieht. Aus der Tiefe werden die Augen heraufgezogen.
 - *Ein Bild aus der Welt der Schulden:* „Bürge für mich“, *arweni* (עָרְבֵנִי). Ein Bürge verspricht: Wenn er nicht zahlt, zahle ich. Luzzatto malt es aus. Die Gläubiger haben einen Mann gepackt, und er ruft jemandem unter den Umstehenden zu: Steh du für mich ein!
   - So hat auch Jehuda für Binjamin gebürgt, *eerwennu* (אֶעֶרְבֶנּוּ, Gen 43,9). Als Josef den Jungen als Sklaven behalten wollte, stellte er sich davor (Daʿat Mikra).
   - Ein Psalm bittet mit denselben zwei Wörtern: „Bürge für deinen Knecht … die Frechen sollen mich nicht bedrängen“ (Ps 119,122; Olam ha-Tanach, Beuken).
@@ -150,11 +150,11 @@ Eben war von einem Löwen die Rede, jetzt hört man ein Vogelstimmchen. In V. 13
 **15 Was soll ich reden? Er hat es mir gesagt, und er hat es getan. Langsam, Schritt für Schritt, gehe ich durch all meine Jahre mit der Bitterkeit meiner Seele.**
 Ist das noch Verzweiflung oder schon Dank? An diesem Vers scheiden sich die Ausleger.
 - *Noch Klage:* So Daʿat Mikra und Luzzatto. Wozu noch bitten? Gott hat mir sagen lassen, dass ich sterbe, und was er sagt, das tut er.
-- *Schon Dank:* So Raschi, Ibn Esra und Radak. Womit soll ich danken? Er hat mir Leben versprochen, und er hat es gehalten.
+- *Schon Dank:* So Ibn Esra. Womit soll ich danken? Er hat mir Leben versprochen, und er hat es gehalten.
 - *Beides, sagt Beuken:* „Was soll ich sagen?“ heißt: Soll ich etwa weiterklagen? Er hat ja geredet, erst vom Tod, dann vom Leben. Der Beter hört auf zu streiten und nimmt an, was Gott tut.
 - *Was heißt* edadde *(אֶדַּדֶּה)?*
   - Kleine Schritte machen: So führt eine Mutter ihr Kind, das laufen lernt. Dafür gebraucht die Mischna dieses Verb (Mischna Schabbat 18,2). Radak denkt an einen Menschen, der sich an eine überstandene Not erinnert und dabei langsam den Kopf wiegt. Beuken führt an, dass das Wort im Talmud auch für Vögel steht, denen man die Flügel zusammengebunden hat. Sie können nur noch hüpfen.
-  - Nicht schlafen können: So Raschi, Luzzatto und Daʿat Mikra. *Schenotai* (שְׁנוֹתַי) sind dann nicht „meine Jahre“, sondern „mein Schlaf“. Auch Jaakow klagte, der Schlaf sei „vor seinen Augen geflohen“, *wa-tiddad* (וַתִּדַּד, Gen 31,40).
+  - Nicht schlafen können: So Luzzatto und Daʿat Mikra. *Schenotai* (שְׁנוֹתַי) sind dann nicht „meine Jahre“, sondern „mein Schlaf“. Auch Jaakow klagte, der Schlaf sei „vor seinen Augen geflohen“, *wa-tiddad* (וַתִּדַּד, Gen 31,40).
 - *Kann man gesund sein und die Bitterkeit behalten?* Nach Ibn Esra ja. Gott hat mir Gutes getan. Trotzdem gehe ich mein Leben lang mit kleinen Schritten, sobald ich daran denke, was war.
 - *Eine andere Lesart:* In der großen Jesajarolle steht: „Was soll ich reden und *ihm* sagen?“ (ואומר לוא) Dort fehlen dem Beter die Worte für Gott.
 
@@ -163,7 +163,7 @@ Das ist der dunkelste Vers des Liedes. Alter hat sich entschieden, ihn so rätse
 - *Was sind „sie“?*
   - Die Erfahrungen: So Beuken. Gerade das Bittere hat mich zum Leben geführt. Dahinter steht ein Gedanke wie in der Tora: Nicht vom Brot allein lebt der Mensch (Dtn 8,3).
   - Die Knochen, die der Löwe zerbrach (V. 13): So Daʿat Mikra und Luzzatto. Gott befahl über sie, dass sie wieder leben, und mit ihnen lebt mein Geist auf.
-  - Die Jahre: So Raschi und Radak. Du kannst einen Menschen über die Zeit hinaus leben lassen, die ihm bestimmt ist. In diesen geschenkten Jahren lebt mein Geist.
+  - Die Jahre: So Raschi. Du kannst einen Menschen über die Zeit hinaus leben lassen, die ihm bestimmt ist. In diesen geschenkten Jahren lebt mein Geist.
   - Deine Worte und Taten: So Ibn Esra. Von ihnen leben alle Menschen.
   - Die Toten: So das Targum. Du hast versprochen, alle Toten zu beleben, und mich hast du vor ihnen allen lebendig gemacht. Dann ist diese Heilung ein kleiner Vorgriff auf die Auferstehung (siehe zu 26,19).
 - *Gesund werden und träumen:* *We-tachalimeni* (וְתַחֲלִימֵנִי) heißt „du machst mich gesund und stark“. Es klingt aber wie „träumen“, *chalom* (חֲלוֹם). Malbim hört beides. Alles kommt mir jetzt vor wie ein Traum: Mir war, als läge ich schon bei den Toten, und du hast mich lebendig gemacht.
@@ -174,11 +174,11 @@ Hier dreht sich das Lied. Bisher hieß es „ich“, jetzt heißt es betont „d
 - *„Bitter, bitter“:* *Mar li mar* (מַר־לִי מָר).
   - Vertauscht: So Daʿat Mikra und Malbim. Das erste *mar* kommt von einem Verb für „tauschen“, das zweite heißt „bitter“. „Er hat mir das Bittere in Frieden *umgetauscht*.“ Zwei gleiche Klänge, und dazwischen kippt das Leben.
   - Verdoppelt: Es war einfach sehr bitter (Ibn Esra, Beuken). So auch die große Jesajarolle: „mir war sehr bitter“ (מר ליא מאודה). Beuken versteht den ganzen Satz so: Gerade zu meinem Frieden war es so bitter. Das Leid hat ihm am Ende gutgetan.
-  - Bitter statt Frieden: So Radak, Luzzatto, Alter und Olam ha-Tanach. Ich wartete auf Frieden, und es kam Bitterkeit. Erst danach kommt die Wende.
+  - Bitter statt Frieden: So Luzzatto, Alter und Olam ha-Tanach. Ich wartete auf Frieden, und es kam Bitterkeit. Erst danach kommt die Wende.
   - Ein bitterer Frieden: So Rabbi Jehoschua ben Levi im Talmud (Berachot 10b). Sogar als die gute Nachricht kam, schmeckte sie dem König bitter. Er hatte sich auf seine eigenen Verdienste berufen, und geholfen wurde ihm „um meines Knechtes David willen“ (37,35).
-- *Lieben, um zu retten:* *Chaschakta nafschi* (חָשַׁקְתָּ נַפְשִׁי), „du hast dich an meine Seele gehängt“, ist ein warmes Wort. Man erwartet eigentlich „du hast sie *gerettet* aus der Grube“. Der Satz lässt das Rettungsverb weg (Luzzatto, Radak). Beuken hört ein Wortspiel mit *chasach* (חָשַׂךְ), „zurückhalten“. Weil Gott liebt, hält er fest.
+- *Lieben, um zu retten:* *Chaschakta nafschi* (חָשַׁקְתָּ נַפְשִׁי), „du hast dich an meine Seele gehängt“, ist ein warmes Wort. Man erwartet eigentlich „du hast sie *gerettet* aus der Grube“. Der Satz lässt das Rettungsverb weg (Luzzatto). Beuken hört ein Wortspiel mit *chasach* (חָשַׂךְ), „zurückhalten“. Weil Gott liebt, hält er fest.
   - Eine zweite Erklärung bei Daʿat Mikra: Das Wort kann auch „festbinden“ bedeuten. Du hast mich an dich gebunden, so konnte ich nicht abstürzen.
-- *Hinter den Rücken geworfen:* Was hinter einem liegt, sieht man nicht mehr. Gott hat keinen Rücken, es ist ein Bild (Ibn Esra, Radak).
+- *Hinter den Rücken geworfen:* Was hinter einem liegt, sieht man nicht mehr. Gott hat keinen Rücken, es ist ein Bild (Ibn Esra).
   - Wie ein erlassener Schuldschein: So Daʿat Mikra. Der Gläubiger hat den anderen lieb gewonnen. Er erlässt ihm die Schuld und wirft den Schein hinter sich, damit er ihn nicht mehr sieht. Das passt zu V. 14, wo der Kranke wie ein Schuldner nach einem Bürgen rief.
   - Das Bild gibt es auch umgekehrt: Zu Jerowam ließ Gott sagen: „*Mich* hast du hinter deinen Rücken geworfen“ (1 Kön 14,9). Dort warf ein Mensch Gott weg. Hier wirft Gott die Schuld des Menschen weg.
 - *Welche Sünden?* In V. 3 hatte er nur von seiner Treue gesprochen, und die Erzählung nennt keine Schuld.
@@ -188,7 +188,7 @@ Hier dreht sich das Lied. Bisher hieß es „ich“, jetzt heißt es betont „d
 **18 Denn nicht die Scheol dankt dir, nicht der Tod lobt dich. Die in die Grube hinabsteigen, hoffen nicht auf deine Treue.**
 - *Will er Gott überreden?* In manchen Psalmen klingt es so: Wenn ich sterbe, verlierst du einen Sänger (Ps 6,6; 30,10). Blenkinsopp hört das auch hier. Beuken liest den Vers anders. Der König ist schon gerettet und muss niemanden überzeugen. Er denkt daran, was er beinahe verloren hätte: nicht nur das Atmen, sondern das Danken.
 - *Wissen die Toten nichts mehr von Gott?* Der Vers machte vielen Auslegern Mühe, denn das Judentum lehrt ja die Auferstehung (siehe zu 26,19).
-  - Es geht nur um den Körper: So Ibn Esra und Radak. Der Leib im Grab redet nicht. Über die Seele sagt der Vers nichts.
+  - Es geht nur um den Körper: So Ibn Esra. Der Leib im Grab redet nicht. Über die Seele sagt der Vers nichts.
   - Die Seele ist da, aber sie schweigt: So Luzzatto. Die Antwort mit dem Körper überzeugt ihn nicht, denn wer erwartet schon Dank von einem Körper? In alter Zeit habe man geglaubt, dass die Seele weiterlebt, aber weder Freude noch Schmerz spürt, bis Gott sie bei der Auferstehung in den Körper zurückbringt. Wer nichts empfängt, dankt auch nicht. Er selbst glaubt, dass die Seele auch ohne den Körper fühlen und loben kann.
   - Dort gibt es kein Staunen: So ein Schüler Luzzattos, Jizchak Pardo. In dieser Welt sieht die Seele Gott nur wie durch trübes Glas und wundert sich über jede seiner Taten. In jener Welt ist seine Größe allen bekannt. Da überrascht nichts mehr.
   - Die Versprechen gelten den Lebenden: So Daʿat Mikra. Was Gott auf der Erde wirkt, erreicht die Toten nicht, und darum warten sie auch nicht darauf.
@@ -200,17 +200,17 @@ Hier dreht sich das Lied. Bisher hieß es „ich“, jetzt heißt es betont „d
   - Wer lebt wie ich: Ibn Esra ergänzt: Wer nach einer Krankheit wieder lebt, der ist es Gott schuldig zu danken.
   - Dem doppelten „Jah“ von V. 11 entspricht der doppelte „Lebende“: So Beuken. Wer lebt, sieht Gott wieder.
 - *Was wird aus dem Dank, wenn auch dieser Mensch einmal stirbt?* Dann erzählen ihn die Kinder weiter. So reißt er nie ab (Daʿat Mikra). Auch die Tora verlangt, dass man seinen Kindern erzählt, was man gesehen hat (Dtn 4,9).
-- *Spricht hier jemand, der sich Kinder wünscht?* Der Thronfolger Menasche wurde erst drei Jahre nach der Krankheit geboren (2 Kön 21,1). Daʿat Mikra und Radak hören darum in „ein Vater den Kindern“, *aw le-wanim* (אָב לְבָנִים), eine leise Hoffnung. Die Septuaginta sagt es offen: „Von heute an werde ich Kinder haben, die deine Gerechtigkeit verkünden“ (ἀπὸ γὰρ τῆς σήμερον παιδία ποιήσω …).
+- *Spricht hier jemand, der sich Kinder wünscht?* Der Thronfolger Menasche wurde erst drei Jahre nach der Krankheit geboren (2 Kön 21,1). Daʿat Mikra hört darum in „ein Vater den Kindern“, *aw le-wanim* (אָב לְבָנִים), eine leise Hoffnung. Die Septuaginta sagt es offen: „Von heute an werde ich Kinder haben, die deine Gerechtigkeit verkünden“ (ἀπὸ γὰρ τῆς σήμερον παιδία ποιήσω …).
 - *Das Haus Achas:* Beuken stellt noch einmal den Vater daneben. Achas gab dem Haus David ein schlechtes Beispiel, als er das Zeichen ablehnte (7,12–13). Chiskijahu sagt weiter, was er erlebt hat: Gott ist mit uns. Beuken nennt ihn den ersten Schüler des Propheten. Denn auch Jeschajahu lehrte, im Voraus zu danken und Gottes Taten weiterzusagen (12,1.4). Er sieht in ihm hier sogar das Kind Immanuel. Was dafür und dagegen spricht, steht zu 7,14.
 
 **20 Der Ewige ist da, um mir zu helfen! So wollen wir mein Saitenspiel spielen, alle Tage unseres Lebens, im Haus des Ewigen.**
 - *Der Satz hat kein Verb:* *Adonai le-hoschieni* (יְהוָה לְהוֹשִׁיעֵנִי), wörtlich „der Ewige, mir zu helfen“.
-  - Er hat es beschlossen: So Radak und Daʿat Mikra.
+  - Er hat es beschlossen: So Daʿat Mikra.
   - Eine Bitte: So Luzzatto und eine zweite Erklärung bei Daʿat Mikra. „Steh mir bei!“ Wer für gestern gedankt hat, bittet für morgen.
   - Eine Gewissheit: So Beuken. Er ist jederzeit bereit, mir zu helfen.
-- *Aus „mir“ wird „wir“:* Er wurde allein krank und drehte sich allein zur Wand. Jetzt singen viele: „mein Saitenspiel“, *u-neginotai* (וּנְגִנוֹתַי), aber „*wir* spielen“, *nenaggen* (נְנַגֵּן), und „*unser* Leben“, *chajjenu* (חַיֵּינוּ). Ibn Esra denkt an die Sänger im Tempel, Radak an seine Freunde, Beuken an die Kinder aus V. 19 und an alle, die das Lied hören.
+- *Aus „mir“ wird „wir“:* Er wurde allein krank und drehte sich allein zur Wand. Jetzt singen viele: „mein Saitenspiel“, *u-neginotai* (וּנְגִנוֹתַי), aber „*wir* spielen“, *nenaggen* (נְנַגֵּן), und „*unser* Leben“, *chajjenu* (חַיֵּינוּ). Ibn Esra denkt an die Sänger im Tempel, Beuken an die Kinder aus V. 19 und an alle, die das Lied hören.
 - *Der Schluss antwortet dem Anfang:* „Ich gehe zu den Toren der Scheol“ (V. 10), „wir spielen im Haus des Ewigen“. Dort „der Rest meiner Jahre“, hier „alle Tage unseres Lebens“ (Daʿat Mikra, Beuken).
-- *Warum heißt es wörtlich „auf dem Haus des Ewigen“?* Dort steht *al* (עַל), sonst meist „auf“. Vielleicht ist es dasselbe wie „in“ (Radak). Daʿat Mikra überlegt: Der Tempel liegt auf dem Berg, oder die Musiker stehen auf einem Podest. Vielleicht klingt auch „*über* das Haus des Ewigen“ mit: Er singt davon, dass er es wieder betreten darf.
+- *Warum heißt es wörtlich „auf dem Haus des Ewigen“?* Dort steht *al* (עַל), sonst meist „auf“. Daʿat Mikra überlegt: Der Tempel liegt auf dem Berg, oder die Musiker stehen auf einem Podest. Vielleicht klingt auch „*über* das Haus des Ewigen“ mit: Er singt davon, dass er es wieder betreten darf.
 - *Der Talmud sagt doch, er habe nicht gesungen?* Gott wollte Chiskijahu zum Messias machen und ließ es, weil er nach Sanheribs Fall kein Lied anstimmte (Sanhedrin 94a). Aber hier steht eines!
   - Es war das falsche Lied: So Malbim. Er dankte für seine eigene Heilung, aber nicht für die Rettung des Volkes.
   - Er hatte keine Kraft mehr: So Lau und Bin-Nun zu jener Talmudstelle. Vielleicht hatte er sich im Gebet verausgabt. Und wie sollte er jubeln, solange das Land um Lachisch zerstört war und so viele verschleppt waren?
@@ -228,7 +228,7 @@ Erst hier erfährt man, welche Krankheit es war: ein *schechin* (hier הַשְּ
 
 **22 Und Chiskijahu hatte gesagt: „Welches Zeichen gibt es, dass ich hinaufgehe in das Haus des Ewigen?“**
 - *Fragt er noch einmal, obwohl das Zeichen schon da war?* Der Vers klingt, als käme er zu spät.
-  - Er holt etwas nach: So Ibn Esra und Radak. Gemeint ist die Bitte, auf die V. 7 die Antwort war. In 2 Kön 20,8 steht sie an ihrer Stelle.
+  - Er holt etwas nach: So Ibn Esra. Gemeint ist die Bitte, auf die V. 7 die Antwort war. In 2 Kön 20,8 steht sie an ihrer Stelle.
   - Er staunt: So Raschi. Es ist gar keine Frage. „*Was für* ein schönes Zeichen, dass ich wieder hinaufgehen darf!“
   - Er stellt etwas fest: So die Septuaginta. „*Dies* ist das Zeichen, dass ich hinaufgehen werde in das Haus Gottes“ (τοῦτο τὸ σημεῖον ὅτι ἀναβήσομαι …).
   - Es erklärt den Schluss des Liedes: So Daʿat Mikra. Dort will er sein Leben lang im Haus des Ewigen spielen (V. 20). Hier erfährt man, wie sehr er sich danach sehnte.

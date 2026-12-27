@@ -10,7 +10,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
   - Zwei Städte: Immer wieder ist von einer Stadt ohne Namen die Rede, die zerstört wird (V. 10; 25,2; 26,5; 27,10). Ihr steht eine andere gegenüber, die starke Stadt mit den offenen Toren (26,1–2). Um dieses Gegenüber dreht sich für Blenkinsopp alles.
   - Sieben Mal „an jenem Tag“: Die Worte *ba-jom ha-hu* (בַּיּוֹם הַהוּא) stehen in 24,21; 25,9; 26,1; 27,1; 27,2; 27,12 und 27,13. So hält eine Formel die vier Kapitel zusammen.
 - *Welche Stadt ist gemeint, und wann soll das alles geschehen?* Darüber wird seit dem Mittelalter gestritten.
-  - Die Verbannung Israels: So Raschi. Der Prophet sagt dem Volk: Ehe der Trost kommt, von dem ich sprach, müsst ihr durch großes Leid. Radak berichtet, dass viele an die Verbannung der zehn Stämme dachten.
+  - Die Verbannung Israels: So Raschi. Der Prophet sagt dem Volk: Ehe der Trost kommt, von dem ich sprach, müsst ihr durch großes Leid.
   - Die Zeit Sanheribs: So Mosche ha-Kohen (bei Ibn Esra) und Maimonides (bei Lau und Bin-Nun). Die bebende Erde ist ein Bild für Krieg. Olam ha-Tanach meint, der Prophet habe solche Szenen vor Augen gehabt: leere Städte, Trecks von Verbannten, verlassene Felder im Jahr 701 v.
   - Der Sturz Babels: So Luzzatto für alle vier Kapitel. Sein Grund ist der Ton. Wo Jerusalem fällt, weint der Prophet. Hier häuft er Klangspiele, und das klingt eher nach Spott als nach Trauer.
   - Die letzte Zeit, der Krieg von Gog und Magog: So Radak. Ibn Esra nennt es die Meinung aller Ausleger außer Mosche ha-Kohen.
@@ -27,7 +27,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
 **1 Seht, der Ewige leert die Erde aus und verheert sie, er entstellt ihr Gesicht und zerstreut ihre Bewohner.**
 - *Wie klingt eine Erde, die ausläuft?* *Bokek* (בּוֹקֵק) heißt „ausleeren“. Olam ha-Tanach hört darin, wie Daʿat Mikra schon in 19,3, das Gluckern eines Kruges, aus dem man Wasser gießt, wie im hebräischen Wort für „Flasche“, *bakbuk* (בַקְבֻּק, Jer 19,1). Gleich dahinter kommt fast derselbe Klang noch einmal, *u-wolka* (וּבוֹלְקָהּ), „und er verwüstet sie“. Dieses Paar gibt es nur noch bei Nachum, der so den Fall Ninives malt (Nah 2,11).
 - *Was geschieht da eigentlich?*
-  - Die Erde wird menschenleer: So Radak und Olam ha-Tanach.
+  - Die Erde wird menschenleer: So Olam ha-Tanach.
   - Die Erde bebt: So Daʿat Mikra. In *bokek* (בּוֹקֵק) klingt vielleicht *bokea* (בּוֹקֵעַ) mit, „spaltend“. Es entstehen Risse im Boden. „Er entstellt ihr Gesicht“, *we-iwwa faneha* (וְעִוָּה פָנֶיהָ): Häuser stürzen ein, Bäume werden entwurzelt, die Oberfläche sieht anders aus als vorher.
 - *Ist die Erde gemeint oder nur das Land Israel?* *Erez* (אֶרֶץ) kann beides heißen. Raschi denkt an das Land Israel. Alter entscheidet sich für die Erde. Sein Beweis steht in V. 4: Dort ist das Gegenstück *tewel* (תֵּבֵל), und das heißt immer „die bewohnte Welt“.
 - *„Er zerstreut“:* *We-hefiz* (וְהֵפִיץ) erinnert an den Turm von Babel. Dort zerstreute Gott die Menschen über die ganze Erde, *wa-jafez* (וַיָּפֶץ, Gen 11,8). Blenkinsopp findet in diesem Kapitel noch mehr aus den ersten Seiten der Tora: den ewigen Bund (V. 5), die Fenster des Himmels (V. 18) und die Leere, *tohu* (תֹּהוּ, V. 10). Es ist, als liefe die Schöpfung rückwärts.
@@ -52,7 +52,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
 
 **4 Es trauert und welkt die Erde, es verkümmert und welkt die Welt, es verkümmern die Hohen im Volk der Erde.**
 - *Eine Pflanze ohne Wasser:* Drei Verben malen, wie etwas Lebendiges schlaff wird: *awla* (אָבְלָה), „sie trauert, verdorrt“, *nawla* (נָבְלָה), „sie welkt“, und *umlela* (אֻמְלְלָה), „sie verkümmert“. Die ersten beiden unterscheiden sich nur durch einen Laut. Die Erde ist zugleich ein Feld und eine Trauernde.
-- *Wer sind „die Hohen“?* *Merom am ha-arez* (מְרוֹם עַם־הָאָרֶץ) sind die Vornehmen, sagen Radak und Daʿat Mikra. Warum trifft es gerade sie? Daʿat Mikra zählt drei Gründe auf: Mit der Ordnung endet ihre Macht. Plünderer kommen zuerst zu den Reichen. Und bei einem Beben fallen die hohen Paläste am leichtesten.
+- *Wer sind „die Hohen“?* *Merom am ha-arez* (מְרוֹם עַם־הָאָרֶץ) sind die Vornehmen. Warum trifft es gerade sie? Daʿat Mikra zählt drei Gründe auf: Mit der Ordnung endet ihre Macht. Plünderer kommen zuerst zu den Reichen. Und bei einem Beben fallen die hohen Paläste am leichtesten.
 - *Eine andere Lesart:* In der großen Jesajarolle steht „die Höhe der Erde“, und über der Zeile ist „Volk“ nachgetragen. Blenkinsopp liest „mit der Erde“, *im ha-arez*, statt „Volk der Erde“, *am ha-arez*. Ohne Vokale schreibt man beides gleich (עם הארץ). Dann verkümmert der Himmel zusammen mit der Erde.
 
 **5 Entweiht ist die Erde unter ihren Bewohnern. Denn sie haben Weisungen übertreten, Gesetze verletzt und den ewigen Bund gebrochen.**
@@ -68,9 +68,9 @@ Hier steht der Grund für alles.
 
 **6 Darum frisst ein Fluch die Erde, und büßen müssen, die auf ihr wohnen. Darum schwinden die Bewohner der Erde, und nur wenige Menschen bleiben übrig.**
 - *Ein Fluch mit Zähnen:* *Ala achla* (אָלָה אָכְלָה), „ein Fluch hat gefressen“: zwei Wörter, die fast gleich klingen, und das eine verschlingt schon beim Sprechen das andere.
-- *Woher kommt der Fluch?* Er gehört zum Bund. Wer einen Bund schloss, nahm eine Verwünschung auf sich für den Fall, dass er ihn bricht (Daʿat Mikra). Raschi und Radak denken an falsche Eide, denn *ala* (אָלָה) heißt auch „Schwur“. Davon sagt der Talmud, dass die ganze Welt darunter leidet (bei Radak).
+- *Woher kommt der Fluch?* Er gehört zum Bund. Wer einen Bund schloss, nahm eine Verwünschung auf sich für den Fall, dass er ihn bricht (Daʿat Mikra). Radak denkt an falsche Eide, denn *ala* (אָלָה) heißt auch „Schwur“. Davon sagt der Talmud, dass die ganze Welt darunter leidet.
 - *Was geschieht den Menschen?* *Charu* (חָרוּ) ist umstritten.
-  - Sie verdorren oder verbrennen: So Raschi, Ibn Esra und Radak.
+  - Sie verdorren oder verbrennen: So Ibn Esra.
   - Sie werden bleich: So Alter nach der großen Jesajarolle, die einen Buchstaben mehr hat, *chawru* (חורו). Zum Schrecken passe Blässe besser als Hitze.
   - Sie werden arm: So übersetzt die Septuaginta (πτωχοὶ ἔσονται).
 - *Bleibt jemand?* Ja, *enosch misar* (אֱנוֹשׁ מִזְעָר), „wenige Menschen“. Der Rest, das große Thema dieses Propheten (siehe zu 4,3), gilt hier für die ganze Menschheit.
@@ -96,7 +96,7 @@ Hier steht der Grund für alles.
 
 **10 Zerbrochen ist die Stadt der Leere, verschlossen jedes Haus, niemand kommt hinein.**
 - *Was ist die „Stadt der Leere“?* *Kirjat tohu* (קִרְיַת־תֹּהוּ). *Tohu* ist das Wort für den Zustand vor der Schöpfung: „Die Erde war wüst und leer“ (Gen 1,2).
-  - Sie heißt nach dem, was aus ihr wird: So Raschi und Radak. Als sie zerbrach, wurde sie leer.
+  - Sie heißt nach dem, was aus ihr wird: So Raschi. Als sie zerbrach, wurde sie leer.
   - Sie heißt nach dem, was in ihr war: So Ibn Esra und Daʿat Mikra. Ihre Bewohner liefen nichtigen Dingen nach.
   - Sie heißt nach dem Chaos: So Blenkinsopp. Wo alles gleich ist wie in V. 2, bricht jede Ordnung zusammen.
 - *Welche Stadt?* Der Prophet sagt es nicht, und Alter spottet freundlich, die Suche nach der „vergeblichen Stadt“ sei selbst vergeblich geblieben. Daʿat Mikra versteht darunter alle Großstädte der Welt: Je mehr Menschen, desto mehr Unrecht.
@@ -104,7 +104,7 @@ Hier steht der Grund für alles.
 - *Wie bei Tyrus:* Fast mit denselben Worten hieß es dort, es gebe „kein Haus mehr, keine Einfahrt“, *mi-bajit mi-bo* (מִבַּיִת מִבּוֹא, 23,1). Hier steht *kol bajit mi-bo* (כָּל־בַּיִת מִבּוֹא). Was einer Stadt geschah, geschieht nun überall (nach Daʿat Mikra).
 
 **11 Auf den Gassen schreien sie nach Wein. Untergegangen ist alle Freude, fortgezogen der Jubel der Erde.**
-- *Die Freude geht unter wie die Sonne:* *Arwa* (עָרְבָה) klingt nach *erew* (עֶרֶב), „Abend“. Freude ist hell, Trauer ist dunkel (Raschi, Ibn Esra, Radak). Olam ha-Tanach vergleicht das Wort für „schwarz sein“ in verwandten Sprachen; daher habe auch der Rabe seinen Namen. Daʿat Mikra versteht: Die Freude verkehrt sich in ihr Gegenteil.
+- *Die Freude geht unter wie die Sonne:* *Arwa* (עָרְבָה) klingt nach *erew* (עֶרֶב), „Abend“. Freude ist hell, Trauer ist dunkel (Ibn Esra). Olam ha-Tanach vergleicht das Wort für „schwarz sein“ in verwandten Sprachen; daher habe auch der Rabe seinen Namen. Daʿat Mikra versteht: Die Freude verkehrt sich in ihr Gegenteil.
 - *Die Freude geht ins Exil:* „Fortgezogen“, *gala* (גָּלָה), ist das Wort für die Verbannung. Sogar sie ist nun eine Vertriebene.
 - *Passt das zusammen?* In V. 9 trinken sie noch, in V. 10 sind die Häuser leer, hier schreien Menschen auf der Straße. Daʿat Mikra sagt: Eine solche Vision ist kein Protokoll. Man könne es aber auch verbinden: Der Wein, den es noch gibt, ist schlecht, und ein paar Überlebende irren durch die Gassen, weil sie kein Haus mehr haben.
 
@@ -113,13 +113,13 @@ Hier steht der Grund für alles.
 - *Ein Rechtssatz aus einem Trümmervers:* Muss man Miete zahlen, wenn man ohne Wissen des Besitzers in einem leeren Haus gewohnt hat, das er gar nicht vermieten wollte? Nein, sagt Rav im Talmud, und er begründet es mit unserem Vers. *U-schija* (וּשְׁאִיָּה), „Verödung“, schlägt ein Tor entzwei: Ein Haus, in dem niemand wohnt, verfällt. Der Gast hat es also sogar erhalten. Mar bar Rav Aschi sagte dazu, er habe diese zerstörende Kraft selbst gesehen, und sie stoße wie ein Ochse (Bava Kamma 21a).
 
 **13 Denn so wird es sein mitten auf der Erde, unter den Völkern: wie beim Abschlagen der Oliven, wie bei der Nachlese, wenn die Weinernte vorbei ist.**
-- *Was bleibt nach der Ernte am Baum?* Man schlug die Oliven mit Stöcken herunter. Oben hängen dann noch ein paar, die keiner erreicht hat, und am Weinstock ein paar kleine Trauben. So wenige Menschen bleiben übrig. Das Bild kennen wir von Israel (17,6). Jetzt gilt es allen Völkern (Radak, Daʿat Mikra).
+- *Was bleibt nach der Ernte am Baum?* Man schlug die Oliven mit Stöcken herunter. Oben hängen dann noch ein paar, die keiner erreicht hat, und am Weinstock ein paar kleine Trauben. So wenige Menschen bleiben übrig. Das Bild kennen wir von Israel (17,6). Jetzt gilt es allen Völkern (Daʿat Mikra).
 - *Oder sind es doch Israeliten?* So Raschi. Sie bleiben „unter den Völkern“ zurück, *be-toch ha-ammim* (בְּתוֹךְ הָעַמִּים), einer in dieser Stadt und zwei in jener Familie.
 - *Drohung oder Hoffnung?* Beides steckt im Bild. *Olelot* (עוֹלֵלֹת), „Nachlese“, ließ man nach der Tora für Arme und Fremde stehen (Dtn 24,20–21). Und genau aus diesem winzigen Rest kommt gleich ein Lied.
 
 **14 Sie aber erheben ihre Stimme und jubeln, über die Hoheit des Ewigen jauchzen sie vom Meer her.**
 - *Wer singt da auf einmal?* Nach dem verstummten Fest beginnt eine andere Musik, und sie braucht keinen Wein.
-  - Die Überlebenden: So Radak, Ibn Esra, Daʿat Mikra und Olam ha-Tanach. Wer wie die letzte Olive hängen blieb, weiß, wem er es verdankt.
+  - Die Überlebenden: So Ibn Esra, Daʿat Mikra und Olam ha-Tanach. Wer wie die letzte Olive hängen blieb, weiß, wem er es verdankt.
   - Israel in der Zerstreuung: So Blenkinsopp. Er denkt an Gemeinden im Osten und im Westen, die einander zurufen.
 - *Warum „vom Meer“?* *Mi-jam* (מִיָּם) kann „vom Westen“ heißen oder die Menschen meinen, die auf Schiffen und Inseln leben. Zusammen mit „mitten auf der Erde“ (V. 13) heißt das: zu Wasser und zu Land (Daʿat Mikra). Raschi hört einen Vergleich: Sie jubeln noch mehr als einst am Schilfmeer. Eine Rolle aus Qumran liest statt „Meer“ *mi-jom* (מיום), „Tag“.
 
@@ -135,10 +135,10 @@ Das ist wohl das Lied der Geretteten selbst (Daʿat Mikra).
 - *Warum singt der Prophet nicht mit?* Die Welt jubelt, und er stöhnt. Er sieht, was die Sänger nicht sehen: Es ist noch nicht vorbei. Solange so viel Treulosigkeit herrscht, kommt noch Schweres (Daʿat Mikra). Blenkinsopp urteilt schärfer: Der Prophet traut den Jubelnden selbst nicht.
 - *Wer ist „der Gerechte“?* *Zewi la-zaddik* (צְבִי לַצַּדִּיק).
   - Gott, der kommt, um gerecht zu richten: So Daʿat Mikra.
-  - Die Gerechten unter den Menschen: So Raschi, Radak und Olam ha-Tanach. Blenkinsopp hält dagegen, *zaddik* (צַדִּיק) bedeute hier wohl „der Siegreiche“, und das sei Gott.
+  - Die Gerechten unter den Menschen: So Olam ha-Tanach. Blenkinsopp hält dagegen, *zaddik* (צַדִּיק) bedeute hier wohl „der Siegreiche“, und das sei Gott.
 - *Was heißt* rasi li *(רָזִי־לִי)?*
-  - „Ich schwinde dahin“: So Ibn Esra, Radak und Daʿat Mikra, von *rason* (רָזוֹן), „Auszehrung“. Olam ha-Tanach hört im wiederholten *i* ein Wimmern: *rasi li rasi li oi li*.
-  - „Mir ist ein Geheimnis anvertraut“: So das Targum, Raschi, Alter, Blenkinsopp und Olam ha-Tanach. *Ras* (רָז) heißt im Aramäischen „Geheimnis“. Raschi zählt zwei, eines vom Unglück und eines von der Rettung, und die Rettung ist noch fern. Daʿat Mikra widerspricht: Das Wort stammt aus dem Persischen und steht sonst nur im aramäischen Teil des Buches Daniel.
+  - „Ich schwinde dahin“: So Ibn Esra und Daʿat Mikra, von *rason* (רָזוֹן), „Auszehrung“. Olam ha-Tanach hört im wiederholten *i* ein Wimmern: *rasi li rasi li oi li*.
+  - „Mir ist ein Geheimnis anvertraut“: So das Targum, Alter, Blenkinsopp und Olam ha-Tanach. *Ras* (רָז) heißt im Aramäischen „Geheimnis“. Raschi zählt zwei, eines vom Unglück und eines von der Rettung, und die Rettung ist noch fern. Daʿat Mikra widerspricht: Das Wort stammt aus dem Persischen und steht sonst nur im aramäischen Teil des Buches Daniel.
   - „Mir geht es schlecht“: So Luzzatto. Der Prophet hört, dass es dem Gerechten gut geht, und seufzt: Und ich? Ich sehe nur, wie die Treulosen ungestört weitermachen. So klagt auch der Beter in Ps 73. V. 17 ist dann die Antwort: Der Schrecken kommt über *sie*.
 - *Fünfmal Verrat:* *Bogedim bagadu u-weged bogdim bagadu* (בֹּגְדִים בָּגָדוּ וּבֶגֶד בּוֹגְדִים בָּגָדוּ). Fünf Wörter, eine einzige Wurzel. Wohin man schaut, überall Treulosigkeit (Daʿat Mikra). Raschi zählt nach und denkt an Feinde, die Israel einer nach dem anderen ausplündern.
 - *Die Erde singt für einen König:* Chiskijahu wurde vor Sanherib gerettet und sang kein Danklied (siehe zu 9,6). Da stimmte die Erde selbst eines an, „vom Saum der Erde“, und bat Gott, ihn dennoch zum Messias zu machen. Eine Stimme vom Himmel antwortete: „Mein Geheimnis, mein Geheimnis!“ Gemeint ist: Wann die Erlösung kommt, wird nicht verraten. Und der Prophet rief: „Weh mir, wie lange noch?“ (Sanhedrin 94a) Lau und Bin-Nun lesen das auf dem Hintergrund der Jahre nach 701 v.: Jerusalem war gerettet, aber das Land ringsum zerstört und viele Brüder verschleppt. In dieser Trauer fand die Stadt keine Stimme zum Singen, und nicht wenige gaben dem König die Schuld.
@@ -161,13 +161,13 @@ Das ist wohl das Lied der Geretteten selbst (Daʿat Mikra).
 **20 Es taumelt und taumelt die Erde wie ein Betrunkener, sie schwankt wie eine Hütte im Feld. Schwer liegt ihre Schuld auf ihr. Sie fällt und steht nicht wieder auf.**
 - *Zwei Bilder für eine Erde ohne Halt:*
   - Der Betrunkene, *ka-schikkor* (כַּשִּׁכּוֹר): Er kann nicht stehen und kippt nach allen Seiten. Die Menschen haben getrunken (V. 7–11), und nun torkelt der Boden unter ihnen.
-  - Die Hütte, *ka-melunna* (כַּמְּלוּנָה): ein leichtes Gestell, in dem der Wächter zur Erntezeit übernachtet. Jeder Wind schüttelt sie. Mit derselben Hütte verglich der Prophet einst das einsame Zion (1,8). Manche denken an eine Wiege (bei Daʿat Mikra) oder ein Bett im Baumwipfel (Raschi).
+  - Die Hütte, *ka-melunna* (כַּמְּלוּנָה): ein leichtes Gestell, in dem der Wächter zur Erntezeit übernachtet. Jeder Wind schüttelt sie. Mit derselben Hütte verglich der Prophet einst das einsame Zion (1,8). Manche denken an eine Wiege (bei Daʿat Mikra).
 - *Warum stürzt sie?* Radak führt das Bild weiter: Eine leichte Hütte schwankt im Wind und bleibt doch stehen. Legt man aber etwas Schweres auf ihr Dach, bricht sie zusammen. Das Schwere ist „ihre Schuld“, *pischah* (פִּשְׁעָהּ). Die Erde trägt Berge und Meere. Was sie nicht trägt, ist das Unrecht ihrer Bewohner.
 - *„Sie steht nicht wieder auf“:* So klagte Amos über Israel (Am 5,2). Drei Verse später herrscht Gott auf dem Berg Zion. Also ist wohl nicht das Ende von allem gemeint, sondern das Ende der alten Ordnung (nach Daʿat Mikra).
 
 **21 An jenem Tag zieht der Ewige zur Rechenschaft: das Heer der Höhe in der Höhe und die Könige des Erdbodens auf dem Erdboden.**
 - *Wer ist das „Heer der Höhe“?* *Zewa ha-marom* (צְבָא הַמָּרוֹם).
-  - Die Engel der Völker: So Raschi und Ibn Esra. Man stellte sich vor, dass jedes Reich im Himmel einen Fürsten hat (Dan 10,13.20). Fällt das Reich, so fällt zuerst sein Fürst.
+  - Die Engel der Völker: So Ibn Esra. Man stellte sich vor, dass jedes Reich im Himmel einen Fürsten hat (Dan 10,13.20). Fällt das Reich, so fällt zuerst sein Fürst.
   - Sonne, Mond und Sterne: Viele Völker verehrten sie als Götter. Dazu passt V. 23.
   - Stolze Menschen: So das Targum. Es sind die „Hohen“ aus V. 4.
   - Alle drei zugleich: So Daʿat Mikra. Den Sternen dienten die Menschen, hinter den Sternen vermuteten sie himmlische Mächte, und die Könige hielten sich selbst für Götter. Jeder, der sich über andere erhebt, muss herunter.
@@ -178,14 +178,13 @@ Das ist wohl das Lied der Geretteten selbst (Daʿat Mikra).
 **22 Sie werden eingesammelt, wie man Gefangene in der Grube sammelt, und eingeschlossen hinter Schloss und Riegel. Nach vielen Tagen denkt man wieder an sie.**
 - *Wo sitzen sie?* In einer *bor* (בּוֹר), einer „Grube“. So heißt auch das Gefängnis, in dem Josef saß (Gen 40,15; Daʿat Mikra).
 - *Und dann?* *Jippakedu* (יִפָּקֵדוּ) kann in zwei Richtungen gehen. Das Verb heißt „nach jemandem sehen“, im Guten wie im Bösen.
-  - Sie werden freigelassen: So Radak und Daʿat Mikra. So machten es die Könige: Wer den Thron bestieg, sperrte seine Rivalen ein und begnadigte sie nach Jahren, wie es Jehojachin in Babel erlebte (2 Kön 25,27). Haben die Mächtigen verlernt, andere zu quälen, dürfen sie gehen, jeder in sein Land (nach Radak).
-  - Sie werden bestraft: So Raschi, Alter und Blenkinsopp. Die Haft war nur das Warten auf das Urteil.
+  - Sie werden freigelassen: So Daʿat Mikra. So machten es die Könige: Wer den Thron bestieg, sperrte seine Rivalen ein und begnadigte sie nach Jahren, wie es Jehojachin in Babel erlebte (2 Kön 25,27). Haben die Mächtigen verlernt, andere zu quälen, dürfen sie gehen, jeder in sein Land (nach Radak).
+  - Sie werden bestraft: So Alter und Blenkinsopp. Die Haft war nur das Warten auf das Urteil.
   - Es ist Israel: So Josef Kimchi, Radaks Vater. Eingeschlossen zwischen den Völkern ist das Volk in der Verbannung, und eines Tages denkt Gott an es.
 
 **23 Da errötet der Mond, und die Sonne schämt sich. Denn König ist der Ewige der Heerscharen auf dem Berg Zion und in Jerusalem, und vor seinen Ältesten ist Herrlichkeit.**
 - *Warum schämen sich Sonne und Mond?* Sie heißen hier nicht wie sonst, sondern „die Weiße“, *ha-lewana* (הַלְּבָנָה), und „die Heiße“, *ha-chamma* (הַחַמָּה). Neben Gottes Glanz verblassen sie wie eine Lampe am Mittag (Daʿat Mikra, ähnlich Alter). Wer sich schämt, wechselt die Farbe.
   - Oder ihre Verehrer schämen sich: So das Targum. Sie merken, dass sie auf das Falsche gesetzt haben.
-  - Oder den Mächtigen wird es finster vor Augen: So Radak.
 - *Gibt es dann kein Licht mehr?* In 30,26 heißt es ja, die Sonne werde siebenmal so hell scheinen. Rav Chisda löst den Widerspruch so: Dort ist die Zeit des Messias gemeint, hier die kommende Welt (Sanhedrin 91b). Am Ende des Buches klingt es ähnlich: Nicht mehr die Sonne wird Zions Licht sein, sondern der Ewige (60,19).
 - *Wer sind die „Ältesten“?* *Sekenaw* (זְקֵנָיו), „seine Ältesten“. Ein König zeigt sich im Kreis seiner Ratgeber (Daʿat Mikra). Man denkt an den Sinai: Dort sahen Mosche, Aharon und siebzig Älteste etwas von Gottes Glanz, und danach aßen und tranken sie (Ex 24,9–11). Auch hier folgt ein Festmahl (25,6; Blenkinsopp).
 - *Dieselbe Folge bei Joel:* Auch dort werden Sonne und Mond dunkel, und danach gibt es Rettung auf dem Berg Zion und in Jerusalem (Joel 3,3–5; Olam ha-Tanach).

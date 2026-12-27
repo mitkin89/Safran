@@ -22,8 +22,8 @@ Hier beginnt ein neuer Teil des Buches: elf Kapitel, in denen der Prophet über 
 
 **1 Ausspruch über Babel, geschaut von Jeschajahu, dem Sohn des Amoz.**
 - *Was heißt* massa *(מַשָּׂא)?* Das Wort steht als Überschrift über den meisten dieser Reden (13,1; 15,1; 17,1; 19,1; 21,1; 21,11; 21,13; 22,1; 23,1).
-  - Eine Last: So Raschi und Luzzatto, auch Alter gibt das als wörtlichen Sinn an. Der Prophet sagt an, was auf ein Volk fallen und schwer auf ihm liegen wird. Luzzatto stützt sich darauf, dass die meisten dieser Sprüche nichts Gutes ankündigen.
-  - Etwas, wofür man die Stimme erhebt: So Radak, ebenso als Möglichkeit Daʿat Mikra. Von Bilam heißt es: „Er hob seinen Spruch an“, *wa-jissa* (וַיִּשָּׂא, Num 23,7). Es ist dasselbe Verb.
+  - Eine Last: So Luzzatto, auch Alter gibt das als wörtlichen Sinn an. Der Prophet sagt an, was auf ein Volk fallen und schwer auf ihm liegen wird. Luzzatto stützt sich darauf, dass die meisten dieser Sprüche nichts Gutes ankündigen.
+  - Etwas, wofür man die Stimme erhebt: So Daʿat Mikra als Möglichkeit. Von Bilam heißt es: „Er hob seinen Spruch an“, *wa-jissa* (וַיִּשָּׂא, Num 23,7). Es ist dasselbe Verb.
 - *Warum steht der Name des Propheten hier noch einmal?* Über keinem der anderen Völkersprüche steht er.
   - Es beginnt eine neue Sammlung: So Daʿat Mikra. Man soll wissen, dass derselbe Prophet auch über fremde Völker sprach (Radak).
   - Um Verwechslung zu vermeiden: Auch von Jirmejahu gibt es eine lange Rede über Babel, die an vielen Stellen ähnlich klingt (Jer 50–51; eine zweite Möglichkeit bei Daʿat Mikra).
@@ -32,18 +32,18 @@ Hier beginnt ein neuer Teil des Buches: elf Kapitel, in denen der Prophet über 
 
 **2 Auf kahlem Berg richtet das Zeichen auf! Ruft ihnen laut zu, winkt mit der Hand, dass sie einziehen durch die Tore der Edlen!**
 Die Rede beginnt mitten im Lärm. Keiner erfährt, wer hier ruft, wer gerufen wird und gegen wen es geht. Luzzatto erklärt es so: Der Prophet sieht sie schon vor sich, deshalb sagt er einfach „ihnen“.
-- *Warum ein kahler Berg?* *Har nischpe* (הַר־נִשְׁפֶּה) ist nach Olam ha-Tanach ein Berg ohne Bäume. Auf ihm verdeckt nichts die Fahne, und man sieht sie weithin. Andere übersetzen „ein hoher Berg“ (Ibn Esra, Radak, Luzzatto, Daʿat Mikra zuerst). Raschi hört „Ruhe“ heraus: der Berg, der sich sicher fühlt, also Babel selbst.
-- *Drei Signale:* Das Feldzeichen, *nes* (נֵס), sieht man von fern. Den Ruf, *kol* (קוֹל), hört, wer nah genug ist. Die winkende Hand, *jad* (יָד), zeigt den Weg. Raschi und Radak denken bei der Hand an die, die zu weit weg sind, um noch etwas zu hören.
+- *Warum ein kahler Berg?* *Har nischpe* (הַר־נִשְׁפֶּה) ist nach Olam ha-Tanach ein Berg ohne Bäume. Auf ihm verdeckt nichts die Fahne, und man sieht sie weithin. Andere übersetzen „ein hoher Berg“ (Ibn Esra, Luzzatto, Daʿat Mikra zuerst). Raschi hört „Ruhe“ heraus: der Berg, der sich sicher fühlt, also Babel selbst.
+- *Drei Signale:* Das Feldzeichen, *nes* (נֵס), sieht man von fern. Den Ruf, *kol* (קוֹל), hört, wer nah genug ist. Die winkende Hand, *jad* (יָד), zeigt den Weg. Raschi denkt bei der Hand an die, die zu weit weg sind, um noch etwas zu hören.
 - *Wo kam das Zeichen schon vor?* Zweimal hob Gott bisher ein *nes* (נֵס): einmal, um ein Heer gegen Israel zu rufen (5,26), und einmal, um Israels Verstreute heimzuholen (11,12). Jetzt ruft es gegen Babel. Auch die Hand kennt man. Eben noch schwang sie der Feind gegen den Berg Zion, *jenofef jado* (יְנֹפֵף יָדוֹ, 10,32). Hier heißt es *hanifu jad* (הָנִיפוּ יָד). Daʿat Mikra sieht darin ein Band zwischen den Kapiteln.
 - *Wer sind die „Edlen“?* *Nediwim* (נְדִיבִים) sind Vornehme und Herrscher.
-  - Die Herren Babels: So Raschi, Radak und Daʿat Mikra. Die Angreifer dringen bis zu den Türen der Paläste vor.
-  - Die Angreifer selbst: So eine alte Deutung, die Raschi und Radak anführen. Dann heißt *pitche* (פִּתְחֵי) nicht „Tore“, sondern „Schwerter“. Blenkinsopp nennt eine ähnliche Übersetzung („Zieht eure Schwerter, ihr Edlen!“) und weist sie ab, weil das Wort sonst nie so gebraucht wird.
+  - Die Herren Babels: So Daʿat Mikra. Die Angreifer dringen bis zu den Türen der Paläste vor.
+  - Die Angreifer selbst: So eine alte Deutung, die Raschi anführt. Dann heißt *pitche* (פִּתְחֵי) nicht „Tore“, sondern „Schwerter“. Blenkinsopp nennt eine ähnliche Übersetzung („Zieht eure Schwerter, ihr Edlen!“) und weist sie ab, weil das Wort sonst nie so gebraucht wird.
 - *Eine andere Lesart:* Die Septuaginta fügt einen Zuspruch ein: „Fürchtet euch nicht!“ (μὴ φοβεῖσθε). Und sie redet am Ende die Fürsten an: „Öffnet, ihr Herrscher!“ (ἀνοίξατε οἱ ἄρχοντες).
 
 **3 „Ich selbst habe meine Geweihten aufgeboten, habe meine Krieger gerufen für meinen Zorn, sie, die über meine Hoheit jubeln.“**
 Jetzt klärt sich, wer ruft: Gott. Das betonte „ich“, *ani* (אֲנִי), steht am Anfang. Luzzatto umschreibt es: ich, und kein anderer.
 - *Fremde Soldaten sollen „geweiht“ sein?* *Li-mekuddaschai* (לִמְקֻדָּשָׁי), „meine Geweihten“, klingt bei einem Heer aus Heiden seltsam.
-  - Es heißt nur „die Bestellten“: So Radak, Ibn Esra und Daʿat Mikra. Einen Krieg „heiligen“ bedeutet, ihn auszurufen (Joel 4,9).
+  - Es heißt nur „die Bestellten“: So Ibn Esra und Daʿat Mikra. Einen Krieg „heiligen“ bedeutet, ihn auszurufen (Joel 4,9).
   - Man zog wirklich geweiht in den Krieg: So Luzzatto. Vor dem Kampf brachte man Opfer, und im Lager achtete man auf Reinheit (Dtn 23,15).
   - Es ist Gottes eigener Krieg: So Daʿat Mikra als Möglichkeit und Olam ha-Tanach.
   - Engel: So eine weitere Deutung bei Daʿat Mikra. Unsichtbar zieht ein himmlisches Heer mit, wie bei Elischa (2 Kön 6,16–17). Auch Alter findet, dass diese Krieger kaum wie ein gewöhnliches Heer klingen.
@@ -61,13 +61,13 @@ Jetzt klärt sich, wer ruft: Gott. Das betonte „ich“, *ani* (אֲנִי), st
 - *„Vom Ende des Himmels“?* Dort, wo Himmel und Erde sich zu berühren scheinen (Radak). Gemeint ist: aus größter Ferne. Alter hört noch mehr heraus: Das Heer wirkt, als käme es nicht ganz von dieser Welt.
 - *Wer kommt da eigentlich?* Der Satz gibt die Antwort in zwei Schritten. Zuerst heißt es nur „sie kommen“, *baim* (בָּאִים). Dann fällt der Name: der Ewige und seine Werkzeuge, *u-chele samo* (וּכְלֵי זַעְמוֹ). Luzzatto lobt die Setzer der Betonungszeichen, die an dieser Stelle eine Pause gesetzt und das verstanden haben.
 - *Die ganze Erde?* *Kol ha-arez* (כָּל־הָאָרֶץ) kann „das ganze Land“ oder „die ganze Erde“ heißen.
-  - Das Land Babel: So Raschi und Radak, auch Daʿat Mikra zuerst.
+  - Das Land Babel: So Daʿat Mikra zuerst.
   - Die ganze Erde: So Alter, Blenkinsopp und Olam ha-Tanach. Der Krieg gegen eine Stadt weitet sich zu einem Gericht über die Welt. Daʿat Mikra hält auch das für möglich, weil Babel über die ganze Welt herrschen wollte.
 
 **6 Heult, denn nah ist der Tag des Ewigen! Wie Gewalt vom Gewaltigen kommt er.**
 - *Was ist „der Tag des Ewigen“?* *Jom Adonai* (יוֹם יְהוָה) ist ein Tag, an dem Gott sichtbar eingreift und richtet. Mehr dazu steht zu 2,12. Hier geht es nach Daʿat Mikra nicht unbedingt um das Ende der Zeiten.
 - *Ein Klangspiel:* *Ke-schod mi-Schaddai* (כְּשֹׁד מִשַּׁדַּי). *Schod* heißt „Verwüstung“, und *Schaddai* ist ein alter Gottesname, den die Propheten nur selten verwenden (Daʿat Mikra). Im Wort für das Unglück steckt schon der Name dessen, der es schickt. Joel sagt fast dasselbe (Joel 1,15). Blenkinsopp überlegt, ob der Prophet den Namen auch vom Verwüsten her verstand: „Verwüstung vom Verwüster“. Ibn Esra kennt diese Erklärung, lehnt sie aber ab: Gemeint sei nur, dass niemand aufhalten kann, was von Gott kommt.
-- *Wer soll heulen?* Die Leute in Babel (Raschi, Radak). Nach einer anderen Erklärung alle, die diese Worte hören (bei Daʿat Mikra).
+- *Wer soll heulen?* Die Leute in Babel (Raschi). Nach einer anderen Erklärung alle, die diese Worte hören (bei Daʿat Mikra).
 
 **7–8 Darum erschlaffen alle Hände, und jedes Menschenherz zerfließt. Sie erschrecken. Krämpfe und Wehen packen sie, sie winden sich wie eine Gebärende. Entgeistert starrt einer den anderen an, ihre Gesichter sind Gesichter aus Flammen.**
 Der Prophet malt die Angst am Körper. Die Hände können nichts mehr halten, das Herz wird zu Wasser, der Leib krümmt sich, und das Gesicht brennt.
@@ -79,7 +79,6 @@ Der Prophet malt die Angst am Körper. Die Hände können nichts mehr halten, da
 - *„Gesichter aus Flammen“:* *Pene lehawim* (פְּנֵי לְהָבִים). Wird man vor Angst nicht blass?
   - Rot vor Schmerz und Weinen: So Daʿat Mikra. Beides kommt vor: Man wird erst rot und dann bleich.
   - Heiß von innen: So Luzzatto. Er vergleicht den Vers „Heiß war mein Herz in mir“ (Ps 39,4).
-  - Rot vor Scham: So Radak.
   - Es sind die Angreifer: So Raschi. Die Babylonier starren die Fremden an, weil deren Gesichter so furchterregend aussehen.
 
 **9 Seht, der Tag des Ewigen kommt, grausam, mit Wut und glühendem Zorn, um die Erde zur Wüste zu machen und ihre Sünder von ihr zu tilgen.**
@@ -88,7 +87,7 @@ Der Prophet malt die Angst am Körper. Die Hände können nichts mehr halten, da
 
 **10 Denn die Sterne des Himmels und ihre Bilder lassen ihr Licht nicht leuchten. Finster ist die Sonne, wenn sie aufgeht, und der Mond gibt keinen Schein.**
 - *Geht hier die Welt unter?*
-  - Es ist ein Bild: So Radak und Maimonides. Für einen Menschen im Unglück wird es dunkel, auch wenn die Sonne scheint (ähnlich Raschi). Maimonides sagt deutlich, wie wenig er vom wörtlichen Verständnis hält: Als Babel fiel, änderte sich am Himmel nichts. Wer eine Niederlage erlebt, dem ist das Licht finster und das Süße bitter. Auch die Araber, sagt er, reden so: Wen ein großes Unglück trifft, dessen Himmel hat sich auf seine Erde gekehrt (Führer der Unschlüssigen II, 29).
+  - Es ist ein Bild: So Maimonides. Für einen Menschen im Unglück wird es dunkel, auch wenn die Sonne scheint. Maimonides sagt deutlich, wie wenig er vom wörtlichen Verständnis hält: Als Babel fiel, änderte sich am Himmel nichts. Wer eine Niederlage erlebt, dem ist das Licht finster und das Süße bitter. Auch die Araber, sagt er, reden so: Wen ein großes Unglück trifft, dessen Himmel hat sich auf seine Erde gekehrt (Führer der Unschlüssigen II, 29).
   - Der Himmel kämpft mit: Andere nehmen es wörtlicher, wie Olam ha-Tanach berichtet. In Deworas Lied kämpfen die Sterne gegen Sisera (Ri 5,20), und bei Jehoschua steht die Sonne still (Jos 10,12–13).
   - Eine Finsternis als Vorzeichen: So eine Möglichkeit bei Daʿat Mikra. Eine Sonnen- oder Mondfinsternis konnte ein Heer so erschrecken, dass es die Schlacht verlor.
   - Übertreibung, die über sich hinauswächst: So Alter. Das starke dichterische Bild ist schon auf dem Weg zur Vorstellung vom Weltende.
@@ -125,14 +124,14 @@ Der Prophet beschreibt, was in den Kriegen seiner Zeit mit eroberten Städten ge
 - *Findet der Prophet das gut?* Das sagt er nicht. Raschi erinnert zu V. 17 daran, wie viel Leid Babels Könige allen Völkern zugefügt hatten. Luzzatto beobachtet zu Kapitel 14, dass aus dieser Rede keine persönliche Rache spricht. Es freuen sich nicht nur die Judäer, sondern die ganze Erde (14,7). Schwer bleibt der Vers trotzdem: Er nennt gerade die, die nichts dafürkönnen.
 - *Wer ist „ergriffen“?* *Ha-nispe* (הַנִּסְפֶּה) ist ein schwieriges Wort.
   - Wer gefangen wird: So Daʿat Mikra. Ähnlich sagte David, er werde noch durch Schauls Hand „weggerafft“, *essafe* (אֶסָּפֶה, 1 Sam 27,1).
-  - Wer dazugekommen ist: So Raschi und Radak. Es sind Fremde, die in der Stadt Schutz suchten. Luzzatto führt das weiter: Es trifft auch den, der nur zufällig dort war.
+  - Wer dazugekommen ist: So Raschi. Es sind Fremde, die in der Stadt Schutz suchten. Luzzatto führt das weiter: Es trifft auch den, der nur zufällig dort war.
 - *Geschrieben und gelesen:* Für das, was den Frauen geschieht, steht im Text ein derbes Wort. Vorgelesen wird ein schonenderes, *tischachawna* (תִּשָּׁכַבְנָה), „man liegt bei ihnen“. Der Talmud erklärt: Was in der Tora grob geschrieben ist, liest man in feineren Worten vor (Megilla 25b). Die große Jesajarolle aus Qumran schreibt das schonende Wort sogar in den Text.
 
 **17 „Seht, ich wecke gegen sie die Meder auf, denen Silber nichts gilt und die an Gold keine Freude haben.“**
 In der Rede selbst fällt erst jetzt der Name eines Volkes und erst in V. 19 der Name der Stadt. Nur die Überschrift hat ihn schon verraten. So lange bleibt alles in der Schwebe (Daʿat Mikra).
 - *Wer waren die Meder?* *Madai* (מָדַי) ist ein Volk aus dem Hochland im Nordwesten des Iran. In assyrischen Inschriften kommt es seit dem 9. Jh. v. vor (Blenkinsopp). Es half den Babyloniern, Assyrien zu stürzen, und wurde dann selbst von Koresch, dem König der Perser, unterworfen.
 - *Warum stehen hier nicht die Perser?* Babel wurde 539 v. ja von Koresch eingenommen.
-  - Meder und Perser gehören zusammen: So Raschi und Radak nach dem Buch Daniel (Dan 6,1).
+  - Meder und Perser gehören zusammen: So Raschi nach dem Buch Daniel (Dan 6,1).
   - Die Meder waren die grausameren: So Ibn Esra.
   - Als das gesagt wurde, waren die Meder die Gefahr: So Olam ha-Tanach. An die Perser dachte noch niemand.
   - Es geht um Ninive: So eine Ansicht bei Daʿat Mikra. Die Hauptstadt Assyriens wurde 612 v. tatsächlich mit Hilfe der Meder zerstört. Außerdem gibt es dort Berge wie in V. 2, während Babel in der Ebene liegt. Daʿat Mikra hält das nicht für zwingende Beweise.
@@ -140,7 +139,7 @@ In der Rede selbst fällt erst jetzt der Name eines Volkes und erst in V. 19 der
 
 **18 Ihre Bogen strecken junge Männer nieder. Mit der Frucht des Leibes haben sie kein Erbarmen, Kinder schont ihr Auge nicht.**
 - *Wie kann ein Bogen „zerschmettern“?* *Teratteschna* (תְּרַטַּשְׁנָה) ist dasselbe Verb wie in V. 16 und passt nicht recht zu einem Bogen.
-  - Die Pfeile durchbohren sie: So Raschi und Daʿat Mikra.
+  - Die Pfeile durchbohren sie: So Daʿat Mikra.
   - Die Soldaten schlagen mit dem Bogen selbst zu: So eine Erklärung bei Luzzatto und bei Daʿat Mikra.
   - Wir wissen es nicht: Blenkinsopp hält die Zeile für beschädigt.
 - *Zwei Gründe, und keiner hilft:* Zuerst hieß es, dass sie kein Geld nehmen. Jetzt kommt dazu, dass sie auch kein Mitleid kennen. Damit ist alles ausgeschlossen, was sie noch aufhalten könnte (Daʿat Mikra).
@@ -157,19 +156,19 @@ In der Rede selbst fällt erst jetzt der Name eines Volkes und erst in V. 19 der
   - Es war schon einmal geschehen: So Kitchen, der an die Zerstörung durch Sanherib 689 v. denkt.
 
 **20 Nie wieder wird sie bewohnt, nicht besiedelt von Geschlecht zu Geschlecht. Kein Araber schlägt dort sein Zelt auf, und kein Hirte lässt dort lagern.**
-- *Warum gerade Nomaden und Hirten?* Sie sind am wenigsten wählerisch. Sie brauchen kein Haus, nur Platz für ein Zelt und etwas Gras. Wenn nicht einmal sie bleiben, ist wirklich nichts mehr da (nach Raschi, Radak und Ibn Esra). Die Reihe geht abwärts: erst kein Haus, dann kein Zelt, dann kein Lagerplatz für Schafe.
-- *Ein verkürztes Wort:* *Jahel* (יַהֵל) steht für „er zeltet“. Ein Buchstabe ist beim Sprechen verschluckt worden (Raschi, Luzzatto). Alter verweist auf zwei hebräische Handschriften, in denen das Wort voll ausgeschrieben ist.
+- *Warum gerade Nomaden und Hirten?* Sie sind am wenigsten wählerisch. Sie brauchen kein Haus, nur Platz für ein Zelt und etwas Gras. Wenn nicht einmal sie bleiben, ist wirklich nichts mehr da (nach Ibn Esra). Die Reihe geht abwärts: erst kein Haus, dann kein Zelt, dann kein Lagerplatz für Schafe.
+- *Ein verkürztes Wort:* *Jahel* (יַהֵל) steht für „er zeltet“. Ein Buchstabe ist beim Sprechen verschluckt worden (Luzzatto). Alter verweist auf zwei hebräische Handschriften, in denen das Wort voll ausgeschrieben ist.
 
 **21–22 Wüstentiere lagern dort, und Eulen füllen ihre Häuser. Strauße wohnen dort, und Bocksgeister tanzen. Schakale antworten einander in den verwaisten Palästen, und wilde Hunde heulen in den Häusern der Lust. Nah ist ihre Zeit, ihre Tage ziehen sich nicht mehr hin.**
 - *Die Stadt hat neue Bewohner.* Der Prophet benutzt für die Tiere dieselben Wörter wie eben für die Menschen: „lagern“, *we-rawezu* (וְרָבְצוּ), wie die Herden, die nicht mehr kommen, und „wohnen“, *we-schachenu* (וְשָׁכְנוּ), wie die Menschen, die nicht mehr da sind. Es ist wieder voll in den Häusern, aber von den Falschen. Auch gesungen und getanzt wird wieder.
 - *Welche Tiere sind es?* Vieles ist unsicher, und schon Raschi schreibt zu einem davon offen: „Ich weiß nicht, welches Tier das ist.“
   - *Zijim* (צִיִּים): „Tiere der Dürre“, also Wüstentiere (Ibn Esra, Daʿat Mikra). Alter und Blenkinsopp denken an Wildkatzen.
   - *Ochim* (אֹחִים): wohl Nachtvögel, die nach ihrem Ruf benannt sind (Daʿat Mikra), oder Schakale, wie ein ähnliches babylonisches Wort nahelegt (Olam ha-Tanach). Dieses Tier meint Raschi, wenn er schreibt, dass er es nicht kennt.
-  - *Benot jaana* (בְּנוֹת יַעֲנָה): Strauße (Radak, Olam ha-Tanach, Alter). Der Naturforscher Y. Feliks hält sie für eine Eulenart (bei Daʿat Mikra).
+  - *Benot jaana* (בְּנוֹת יַעֲנָה): Strauße (Olam ha-Tanach, Alter). Der Naturforscher Y. Feliks hält sie für eine Eulenart (bei Daʿat Mikra).
   - *Ijim* (אִיִּים): Schakale, deren Name wie ihr Heulen klingt (Luzzatto), oder Wildkatzen (Targum, Daʿat Mikra).
   - *Tannim* (תַּנִּים): Schakale oder ähnliche Tiere (Daʿat Mikra, Alter).
 - *Tanzende Bocksgeister?* *U-seirim* (וּשְׂעִירִים), „und Bocksgeister“: Das Wort meint eigentlich „Haarige“, also Ziegenböcke.
-  - Dämonen: So Targum, Raschi und Radak. Man stellte sie sich als Böcke vor, und die Tora verbietet, ihnen zu opfern (Lev 17,7). Radak fügt vorsichtig hinzu: So erscheinen sie dem, der daran glaubt.
+  - Dämonen: So Targum und Radak. Man stellte sie sich als Böcke vor, und die Tora verbietet, ihnen zu opfern (Lev 17,7). Radak fügt vorsichtig hinzu: So erscheinen sie dem, der daran glaubt.
   - Der Prophet redet, wie die Leute reden: So Daʿat Mikra. Er muss deshalb selbst nicht an sie geglaubt haben. Vielleicht sei auch einfach ein Tier gemeint. Luzzatto denkt an Affen, Feliks an eine Eule (bei Daʿat Mikra).
   - Rabbi Jochanan nahm es ernst: Wegen dieser Worte verbot er, in den Ruinen von Nebukadnezars Palast stehen zu bleiben (Schabbat 149b).
   - Halb Tier, halb Sage: So Alter. In der Dichtung der Bibel ist die Grenze fließend. Mehr zu solchen Wesen steht zu 34,14.
@@ -180,6 +179,6 @@ In der Rede selbst fällt erst jetzt der Name eines Volkes und erst in V. 19 der
   - Ibn Esra bleibt beim Wortlaut: Jedes Tier heult dort mit seiner verwitweten Gefährtin.
 - *„Nah ist ihre Zeit“?* Bis zum Fall Babels dauerte es noch lange.
   - Die Schüler machten die Rede erst bekannt, als es so weit war: So eine Überlegung bei Daʿat Mikra (siehe die Einleitung).
-  - Babels gute Zeit ist kurz: So verstehen Raschi und Radak „ihre Tage ziehen sich nicht hin“. Raschi rechnet mit den siebzig Jahren, die Jirmejahu ansagte (Jer 29,10).
+  - Babels gute Zeit ist kurz: So versteht Raschi „ihre Tage ziehen sich nicht hin“. Er rechnet mit den siebzig Jahren, die Jirmejahu ansagte (Jer 29,10).
   - Der Kreis schließt sich: „Nah“, *karow* (קָרוֹב), war schon der Tag des Ewigen (V. 6; Blenkinsopp).
 - *Wer an den Ruinen vorbeikommt:* Der Talmud lehrt, dass man beim Anblick des zerstörten Babel einen Segen spricht: „Gepriesen sei, der das frevelhafte Babel zerstört hat“ (Berachot 57b).

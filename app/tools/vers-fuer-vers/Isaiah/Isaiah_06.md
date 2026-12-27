@@ -25,7 +25,7 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
 - *Woran merkt man den Gegensatz noch?* Usijahu war in den Tempel gegangen, um selbst Räucherwerk zu verbrennen, und kam krank heraus (2 Chr 26,16–21). Jeschajahu wird in derselben Halle mit einer Kohle vom Altar geheilt. Daran erinnert Beuken und lässt offen, ob es beabsichtigt ist.
 - *Darf man Gott sehen?* „Kein Mensch sieht mich und bleibt am Leben“, sagte Gott zu Mosche (Ex 33,20).
   - Ein Spiegel, der nicht klar ist: So antwortet der Talmud. Alle Propheten sahen Gott nur wie in einem trüben Glas, Mosche in einem hellen (Jevamot 49b). Dort wird auch erzählt, König Menasche habe Jeschajahu wegen dieses Satzes angeklagt: Er widerspreche der Tora.
-  - Nicht ihn selbst, nur seine Herrschaft: So Daʿat Mikra. Darum steht hier *Adonai* (אֲדֹנָי), „Herr“, und nicht der eigentliche Gottesname. Radak und das Targum sagen: Er sah Gottes *Ehre*.
+  - Nicht ihn selbst, nur seine Herrschaft: So Daʿat Mikra. Darum steht hier *Adonai* (אֲדֹנָי), „Herr“, und nicht der eigentliche Gottesname. Das Targum sagt: Er sah Gottes *Ehre*.
   - Nur den Saum: Wie Gott aussieht, sagt Jeschajahu mit keinem Wort. Er beschreibt den Thron, das Kleid und die Diener (Beuken, Luzzatto).
 - *Wie groß ist dieser König?* Die *schulaw* (שׁוּלָיו), „seine Säume“, sind der unterste Rand des Mantels. Schon sie füllen die ganze Tempelhalle, *ha-hechal* (הַהֵיכָל). Alles andere passt nicht hinein. Auf assyrischen Bildern ist der König ein Riese neben winzigen Dienern. Vielleicht spielt das hinein (Blenkinsopp).
   - Es sind die Tücher des Thrones: So Ibn Esra. Er möchte nicht, dass man sich Gott mit Kleidern vorstellt.
@@ -37,12 +37,12 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
 
 **2 Serafim standen über ihm. Sechs Flügel hatte jeder: Mit zweien verhüllte er sein Gesicht, mit zweien verhüllte er seine Füße, und mit zweien schwebte er.**
 - *Was sind Serafim?* *Serafim* (שְׂרָפִים) kommt von „brennen“. Als himmlische Wesen treten sie nur in diesem Kapitel auf.
-  - Engel aus Feuer: So Radak und Luzzatto. Wer ihnen zu nahe kommt, verbrennt. Alter fragt nur: Wozu braucht dann einer von ihnen eine Zange (V. 6)?
+  - Engel aus Feuer: So Luzzatto. Wer ihnen zu nahe kommt, verbrennt. Alter fragt nur: Wozu braucht dann einer von ihnen eine Zange (V. 6)?
   - Geflügelte Schlangen: Dasselbe Wort steht für die Giftschlangen in der Wüste (Num 21,6), und Jeschajahu kennt einen „fliegenden *saraf*“ (שָׂרָף, 14,29; 30,6). In Ägypten bewachten geflügelte Kobras Götter und Könige. Auch auf Siegeln aus Jehuda sieht man sie, gerade in dieser Zeit (Beuken, mit O. Keel). Vielleicht dachte man auch an die Bronzeschlange, die noch im Tempel stand (2 Kön 18,4; Blenkinsopp, Alter). Mehr dazu zu Num 21,8–9.
   - Keine Tiere: Diese hier haben Gesicht, Füße und Hände, und sie reden (V. 2.3.6). Ein Relief aus Tel Halaf in Syrien zeigt eine menschliche Gestalt mit sechs Flügeln (Olam ha-Tanach).
 - *Wozu brauchen sie sechs Flügel?* Nur zwei sind zum Fliegen da. Mit den anderen verstecken sie sich.
   - Das Gesicht: Selbst sie halten Gottes Anblick nicht aus. So verbarg auch Mosche am Dornbusch sein Gesicht (Ex 3,6; Ibn Esra, Daʿat Mikra).
-  - Die Füße, *raglaw* (רַגְלָיו): aus Anstand. Man zeigt sich nicht mit nackten Beinen vor dem König (Raschi, Daʿat Mikra). Manche halten „Füße“ für ein schonendes Wort für die Scham (Blenkinsopp). Alter findet das nicht zwingend.
+  - Die Füße, *raglaw* (רַגְלָיו): aus Anstand. Man zeigt sich nicht mit nackten Beinen vor dem König (Daʿat Mikra). Manche halten „Füße“ für ein schonendes Wort für die Scham (Blenkinsopp). Alter findet das nicht zwingend.
   - Eine freundliche Erklärung bei Raschi (aus dem Midrasch): Die Füße der himmlischen Wesen sehen aus wie die eines Kalbes (Ez 1,7). Sie verdecken sie, damit Israel nicht an das goldene Kalb erinnert wird.
   - Luzzatto sieht es umgekehrt: Sie verhüllen sich nicht aus Scheu, sondern weil sie hohe Würdenträger sind.
 - *Was ist daran neu?* In Ägypten beschützten solche Wesen mit ihren Flügeln den Gott. Hier braucht Gott keinen Schutz. *Sie* müssen sich vor *ihm* schützen (Beuken).
@@ -86,9 +86,9 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
 **5 Ich sagte: „Weh mir, ich bin verloren! Denn ein Mann mit unreinen Lippen bin ich, und unter einem Volk mit unreinen Lippen wohne ich. Denn den König, den Ewigen der Heerscharen, haben meine Augen gesehen.“**
 - *Wen trifft das „Weh“?* Im Kapitel davor rief er sechsmal „Wehe“ über andere. Jetzt sagt er *oj li* (אוֹי־לִי), „weh *mir*“. Wer andere tadeln will, muss den Schmerz zuerst an sich selbst gespürt haben (Daʿat Mikra).
 - *Was heißt* nidmeti*?* *Nidmeti* (נִדְמֵיתִי) hat mehrere Klänge.
-  - „Ich bin vernichtet“: So Raschi, Daʿat Mikra, Blenkinsopp und Alter. Wer Gott sieht, muss sterben, das fürchtete auch Manoach (Ri 13,22).
+  - „Ich bin vernichtet“: So Daʿat Mikra, Blenkinsopp und Alter. Wer Gott sieht, muss sterben, das fürchtete auch Manoach (Ri 13,22).
   - „Ich muss verstummen“: So Radaks Vater Josef Kimchi und einige alte Übersetzungen. Alle singen, und er kann nicht mitsingen. Alter hält ein Wortspiel für wahrscheinlich.
-- *Warum gerade die Lippen?* Er hat die Serafim gehört. Mit solchen Lippen müsste man sprechen! Seine haben schon zu viel anderes gesagt (Radak, Daʿat Mikra). Es ist die Angst eines Menschen, dessen Werkzeug das Wort sein soll.
+- *Warum gerade die Lippen?* Er hat die Serafim gehört. Mit solchen Lippen müsste man sprechen! Seine haben schon zu viel anderes gesagt (Daʿat Mikra). Es ist die Angst eines Menschen, dessen Werkzeug das Wort sein soll.
   - Er hat es von den Leuten gelernt: So Ibn Esra. Wer unter Menschen lebt, redet wie sie.
   - Mosche sagte etwas Ähnliches: „Ich habe unbeschnittene Lippen“, *aral sefatajim* (עֲרַל שְׂפָתָיִם, Ex 6,12). Hier heißt es *teme sefatajim* (טְמֵא־שְׂפָתַיִם; Daʿat Mikra).
   - Ein Aussätziger verhüllt den Mund und ruft „unrein!“ (Lev 13,45). Zum aussätzigen König siehe zu 2 Kön 15,5.
@@ -107,7 +107,7 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
   - Aus Ehrfurcht: So arbeitet man im Heiligtum, wie auch der Hohepriester die Glut nicht mit bloßen Händen nimmt (Daʿat Mikra).
   - Um den Propheten zu schonen: So Radaks Vater. Der Seraf ist selbst Feuer. Hätte er den Mund mit der Hand berührt, so hätte er ihn verbrannt.
   - Der Mensch hält mehr aus als der Engel: So der Midrasch (Tanchuma, Wajischlach 2, bei Raschi). Der Engel verbrennt sich zuerst die Finger, dann sogar mit einer Zange, und braucht noch eine zweite. Die Lippen des Propheten aber bleiben heil. So hoch stehen Menschen, die Gottes Wort ausrichten.
-- *Welche Schuld hatte er denn?* Der Text sagt es nicht, und Olam ha-Tanach findet das verwirrend. Unreinheit ist ja noch keine Sünde. Ibn Esra denkt an Spott, wie er damals üblich war, Raschi an das harte Wort über das Volk.
+- *Welche Schuld hatte er denn?* Der Text sagt es nicht, und Olam ha-Tanach findet das verwirrend. Unreinheit ist ja noch keine Sünde. Ibn Esra denkt an Spott, wie er damals üblich war.
 - *Warum sagt der Prophet „Mund“ und der Seraf „Lippen“?* Der Prophet spürt, dass etwas seinen ganzen Mund berührt, *pi* (פִּי). Der Seraf nennt genau die Stelle, über die er geklagt hatte, *sefatecha* (שְׂפָתֶיךָ; Daʿat Mikra).
 - *Auch andere Propheten werden am Mund berührt:* Bei Jirmejahu tut es Gottes Hand (Jer 1,9), und Jecheskel muss eine Buchrolle essen (Ez 3,1–3). Luzzatto wehrt sich gegen den Verdacht, einer habe vom anderen abgeschrieben. Bei Jirmejahu gibt die Berührung Worte, hier nimmt sie Schuld weg.
 
@@ -116,7 +116,7 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
 - *Andere sträubten sich:* Mosche wollte nicht (Ex 4,13), Jirmejahu fühlte sich zu jung (Jer 1,6). Jeschajahu meldet sich, bevor man ihn fragt. Niemand hat zu ihm gesagt: „Du!“
   - Sein Preis: Wer zögert, wird ermutigt. Wer sich freiwillig meldet, bekommt zu hören, wie schwer es wird (Olam ha-Tanach). Der nächste Vers zeigt es.
   - Gott hat ihn gewarnt: So der Midrasch. „Meine Kinder sind lästig und widerspenstig. Micha haben sie geschlagen, Amos nannten sie einen Stotterer. Willst du dich schlagen lassen, dann geh.“ Und er sagt Ja. Der Midrasch hört diese Antwort in 50,6: Der Prophet hält denen, die ihn schlagen, selbst den Rücken hin (Wajikra Rabba 10,2).
-- *Wer ist „wir“?* „Wen soll *ich* senden“, *eschlach* (אֶשְׁלַח), steht in der Einzahl, „wer geht für *uns*“, *lanu* (לָנוּ), in der Mehrzahl. Gott spricht wie ein König vor seinem Rat (Ibn Esra, Radak, Daʿat Mikra). Entscheiden tut er allein. Luzzatto hört noch etwas: Der Prophet übernimmt eine Aufgabe, die sonst ein Seraf hätte. So nah steht er ihnen jetzt.
+- *Wer ist „wir“?* „Wen soll *ich* senden“, *eschlach* (אֶשְׁלַח), steht in der Einzahl, „wer geht für *uns*“, *lanu* (לָנוּ), in der Mehrzahl. Gott spricht wie ein König vor seinem Rat (Ibn Esra, Daʿat Mikra). Entscheiden tut er allein. Luzzatto hört noch etwas: Der Prophet übernimmt eine Aufgabe, die sonst ein Seraf hätte. So nah steht er ihnen jetzt.
   - Dasselbe Bild kennt Michajehu, der Sohn Jimlas (1 Kön 22,19–22). Dort meldet sich ein Geist, um Achaw zu täuschen. Hier meldet sich ein Mensch.
 - *Zwei Fragen, zwei Antworten:* Auf „Wer geht?“ antwortet „Hier bin ich“, und auf „Wen soll ich senden?“ antwortet „Sende mich“, *schelacheni* (שְׁלָחֵנִי; Daʿat Mikra).
 
@@ -124,8 +124,8 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
 Es ist einer der härtesten Aufträge der Bibel. Ein Prophet soll doch Menschen zur Umkehr bringen. Soll dieser hier sie verhindern?
 - *Wie kann Gott das wollen?*
   - Es ist bitterer Spott: So Daʿat Mikra. So redet man, wenn alles Zureden umsonst war: „Dann macht doch weiter so!“ Der Prophet soll dem Volk den Spiegel vorhalten und nicht seine Ohren verstopfen.
-  - Es ist eine Feststellung: So das Targum und eine zweite Erklärung Radaks. „Ihr hört und hört und versteht doch nichts.“ Ähnlich Raschi: Ihr Herz wird immer dicker, ganz von selbst.
-  - Es ist eine Strafe: So Maimonides und eine Erklärung bei Radak. Wer lange genug nicht hören *will*, der *kann* es eines Tages nicht mehr. So erging es dem Pharao, dessen Herz Gott erst verhärtete, nachdem er lange aus eigenem Willen Böses getan hatte (Mischne Tora, Hilchot Teschuwa 6,3; vgl. Ex 7,3).
+  - Es ist eine Feststellung: So das Targum. „Ihr hört und hört und versteht doch nichts.“ Ähnlich Raschi: Ihr Herz wird immer dicker, ganz von selbst.
+  - Es ist eine Strafe: So Maimonides. Wer lange genug nicht hören *will*, der *kann* es eines Tages nicht mehr. So erging es dem Pharao, dessen Herz Gott erst verhärtete, nachdem er lange aus eigenem Willen Böses getan hatte (Mischne Tora, Hilchot Teschuwa 6,3; vgl. Ex 7,3).
   - Es ist eine Warnung an den Propheten: So Luzzatto. Wenn du gehst, dann unter dieser Bedingung: Sie werden nicht auf dich hören. Dass er ihre Herzen „fett macht“, heißt nur, dass er es vorhersagt.
   - Es ist so gesagt, als wäre das Ergebnis die Absicht: So Olam ha-Tanach. Er soll laut und deutlich reden. Aber weil schon feststeht, wie es ausgeht, klingt der Auftrag, als sollte er genau das erreichen. Olam ha-Tanach vergleicht Mosche: Er soll das Volk befreien, und zugleich macht Gott das Herz des Pharao hart.
   - Er schaut zurück: Alter hört die Furcht des Propheten, dass alles vergeblich sein wird. Wenn auch das Scheitern von Gott kommt, hat er nicht versagt. Blenkinsopp sieht es ähnlich, gibt aber zu, dass die Frage damit nicht verschwindet: Warum will Gott es so?
@@ -160,13 +160,13 @@ Es ist einer der härtesten Aufträge der Bibel. Ein Prophet soll doch Menschen 
 **13 „Bleibt noch ein Zehntel darin, so wird es wieder kahl gefressen. Aber wie bei der Terebinthe und der Eiche: Wirft man sie ab, bleibt ein Stumpf. Heiliger Same ist dieser Stumpf.“**
 Der Vers ist im Hebräischen dunkel, und an fast jedem Wort wird gerätselt. Klar ist der Schluss: Ganz unten, wo man nichts mehr erwartet, lebt noch etwas.
 - *Was ist das Zehntel?* *Asirija* (עֲשִׂרִיָּה).
-  - Der kleine Rest des Volkes: So die meisten. Auch er wird noch einmal geprüft, „wieder“, *we-schawa* (וְשָׁבָה), und wieder geht ein Feind darüber hinweg (Raschi, Daʿat Mikra).
+  - Der kleine Rest des Volkes: So die meisten. Auch er wird noch einmal geprüft, „wieder“, *we-schawa* (וְשָׁבָה), und wieder geht ein Feind darüber hinweg (Daʿat Mikra).
   - Der Rest kehrt um: So Alter. *We-schawa* kann auch „es kehrt um“ heißen. Dasselbe Verb steht in V. 10, wo das Volk gerade *nicht* umkehrt. Was die Mehrheit nicht schafft, schafft das Zehntel.
-  - Zehn Könige: So Radak und Ibn Esra. Von Jotam bis Zidkijahu regierten nach Usijahu noch zehn Könige in Jehuda. Danach kam die Zerstörung.
+  - Zehn Könige: So Ibn Esra. Von Jotam bis Zidkijahu regierten nach Usijahu noch zehn Könige in Jehuda. Danach kam die Zerstörung.
   - Eine Abgabe: Der zehnte Teil der Ernte gehört Gott (Lev 27,30). Vielleicht heißt der Rest darum „heilig“ (Daʿat Mikra, Beuken).
 - *Was geschieht mit den Bäumen?* *Be-schallechet* (בְּשַׁלֶּכֶת) kommt von „werfen“.
   - Man fällt sie oder haut ihnen die Äste ab: So Alter, Blenkinsopp, Beuken und Daʿat Mikra. Aus dem Stumpf treiben neue Zweige. Bei Eichen und Terebinthen sieht man das in den Bergen Jehudas bis heute (Olam ha-Tanach).
-  - Sie werfen im Herbst die Blätter ab: So Raschi, Radak und Daʿat Mikra als zweite Möglichkeit. Der Baum sieht tot aus und ist es nicht. Im Frühling wird er wieder grün, und so kommt das Volk aus der Verbannung zurück (Radak). Olam ha-Tanach wendet ein: Fallendes Laub ist keine Zerstörung, und bei Jerusalem wachsen gar keine Eichen, die im Winter kahl sind.
+  - Sie werfen im Herbst die Blätter ab: So Radak und Daʿat Mikra als zweite Möglichkeit. Der Baum sieht tot aus und ist es nicht. Im Frühling wird er wieder grün, und so kommt das Volk aus der Verbannung zurück (Radak). Olam ha-Tanach wendet ein: Fallendes Laub ist keine Zerstörung, und bei Jerusalem wachsen gar keine Eichen, die im Winter kahl sind.
   - Sie werfen ihre Früchte ab: So Luzzatto. Niemand sammelt Eicheln. Aber aus der Eichel, die liegen bleibt, wächst ein Baum.
   - Es ist ein Ort: „Schallechet“ hieß ein Tor am Tempel (1 Chr 26,16). Dort standen vielleicht zwei berühmte Bäume (Ibn Esra, Olam ha-Tanach).
 - *Was ist* mazewet*?* *Mazewet* (מַצֶּבֶת) ist das, was stehen bleibt: der Stamm oder Stumpf (Daʿat Mikra). Daʿat Mikra hört in *mazewet* sogar *Zewaot* mit (צְבָאוֹת): Der Heilige der Heerscharen hat unten einen heiligen Rest.

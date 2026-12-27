@@ -29,12 +29,12 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 **2 Einmal, in kommenden Tagen, steht der Berg mit dem Haus des Ewigen fest gegründet als höchster der Berge, und er überragt die Hügel. Zu ihm strömen alle Völker.**
 - *Wann ist das?* *Be-acharit ha-jamim* (בְּאַחֲרִית הַיָּמִים) kommt von „danach“.
   - Irgendwann später: So Alter, Beuken und Daʿat Mikra. So redet Jaakow zu seinen Söhnen von ihrer Zukunft (Gen 49,1). Dass dabei diese Welt aufhört und eine andere beginnt, hört man erst seit späterer Zeit in den Worten.
-  - Die Zeit des Messias: So Ibn Esra und Radak. Ibn Esra begründet es mit der Geschichte: Auch in den Tagen des Zweiten Tempels hörten die Kriege nicht auf. Also steht das Versprechen noch aus.
+  - Die Zeit des Messias: So Ibn Esra. Er begründet es mit der Geschichte: Auch in den Tagen des Zweiten Tempels hörten die Kriege nicht auf. Also steht das Versprechen noch aus.
   - Die endgültige Zukunft: So Olam ha-Tanach. An manchen Stellen heißt der Ausdruck nur „später“. Hier meint er das Ziel der Geschichte.
 - *Hätte es schon damals wahr werden können?* Daʿat Mikra meint ja. Jede Prophetie gilt zuerst den Menschen, zu denen sie gesagt wird, und Jeschajahu hoffte, dass sie es noch erleben. Weil jene Zeit nicht so weit war, wartet das Wort auf spätere. Verloren geht davon nichts. Daʿat Mikra erinnert an einen Satz im Talmud: Gott wollte schon Chiskijahu zum Messias machen (Sanhedrin 94a).
 - *Wächst der Berg wirklich?* Der Tempelberg ist mit rund 750 Metern nur ein Hügel, und der Ölberg gegenüber ist höher (Beuken).
   - Vielleicht ja: Auch Jecheskel sieht den künftigen Tempel auf einem „sehr hohen Berg“ (Ez 40,2). Daʿat Mikra lässt das offen.
-  - Ein Bild: So Ibn Esra, Radak und Luzzatto. Man wird ihn behandeln, als wäre er der höchste. Er ist so hoch, dass man ihn von überall sieht und sich nach ihm sehnt. Der nächste Satz erklärt es ja: Alle Völker kommen.
+  - Ein Bild: So Ibn Esra und Luzzatto. Man wird ihn behandeln, als wäre er der höchste. Er ist so hoch, dass man ihn von überall sieht und sich nach ihm sehnt. Der nächste Satz erklärt es ja: Alle Völker kommen.
   - Größer durch Wunder, nicht durch Meter: So Raschi. Was auf diesem Berg geschieht, übertrifft die Wunder am Sinai, am Karmel und am Tabor.
   - Ein stiller Wettstreit: Die Völker dienten ihren Göttern auf hohen Bergen und Hügeln (Dtn 12,2). Überragt dieser Berg alle anderen, dann heißt das: Gott steht über allen Göttern (Daʿat Mikra).
 - *Warum steht davon nichts in der Tora?* Mosche spricht von der Heimkehr Israels, aber nicht davon, dass alle Völker zu Gott kommen. Luzzatto erklärt es so: Israel wurde damals gerade erst ein Volk. Es sollte die Tora als sein eigenes, kostbares Geschenk hüten. Hätte es gehört, dass sie einmal für alle da ist, hätte es sie weniger geliebt. Einen Wink findet er am Ende des Liedes am Meer: „Der Ewige ist König für immer und ewig“ (Ex 15,18).
@@ -65,18 +65,18 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 - *„Von Zion geht Weisung aus“:* *Ki mi-Zijon teze tora* (כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה). *Tora* heißt zuerst „Unterweisung“. Mit diesem Satz auf den Lippen holt man bis heute in der Synagoge die Torarolle aus dem Schrein.
   - Ein zweiter Sinai: Damals kam Gottes Wort von einem Berg zu einem Volk. Jetzt kommt es von einem Berg zu allen (Alter, ähnlich Beuken).
   - Das oberste Gericht, nur größer: Nach der Tora soll man „hinaufsteigen“ zu dem Ort, den Gott erwählt, wenn ein Rechtsfall zu schwer ist. Dort bekommt man „Weisung“ und „Wort“ (Dtn 17,8–11). Jeschajahu nimmt genau diese Ausdrücke und öffnet das Gericht für die ganze Welt (Lau und Bin-Nun, Beuken, Daʿat Mikra).
-- *Wer sagt diesen Satz?* Noch die Völker: Sie begründen, warum sie gerade hierher wollen (Daʿat Mikra). Oder schon wieder der Prophet (Radak, Beuken).
+- *Wer sagt diesen Satz?* Noch die Völker: Sie begründen, warum sie gerade hierher wollen (Daʿat Mikra). Oder schon wieder der Prophet (Beuken).
 - *Und wenn in Zion gar keiner die Tora hält?* Dann haben die Völker nichts, wohin sie kommen könnten. Im vorigen Kapitel ruft der Prophet noch: „Horcht auf die Weisung unseres Gottes, du Volk von Gomorra!“ (1,10) Erst muss Jerusalem selbst hören (Beuken).
 - *Eine andere Lesart:* In der großen Jesajarolle fehlt „zum Berg des Ewigen“. Und dort steht nicht „er soll uns lehren“, sondern „*sie* sollen uns lehren“. Vielleicht dachte der Schreiber an Lehrer in Jerusalem. In der Sache ist das nicht fremd: Auch Daʿat Mikra erklärt, dass Gott durch Propheten, Priester und Weise lehrt.
 
 **4 Er wird Richter sein zwischen den Völkern und den Streit vieler Nationen schlichten. Da schmieden sie ihre Schwerter zu Pflugscharen um und ihre Speere zu Winzermessern. Kein Volk hebt mehr das Schwert gegen ein anderes, und das Kriegführen lernt keiner mehr.**
-- *Warum hört der Krieg auf?* Nicht weil einer alle besiegt hat. Die Völker haben jetzt einen Richter, dem alle vertrauen, und darum muss niemand mehr selbst für sein Recht kämpfen. Streit gibt es noch, aber er wird vor Gericht gelöst (Radak, Daʿat Mikra).
+- *Warum hört der Krieg auf?* Nicht weil einer alle besiegt hat. Die Völker haben jetzt einen Richter, dem alle vertrauen, und darum muss niemand mehr selbst für sein Recht kämpfen. Streit gibt es noch, aber er wird vor Gericht gelöst (Daʿat Mikra).
 - *Woher kennt man so eine Szene?* Aus der Wüste. Dort kam das Volk zu Mosche, „um Gott zu befragen“. Er richtete zwischen den Leuten und lehrte sie Gottes Weisungen (Ex 18,15–16). Lehren und Richten gehörten schon damals zusammen. Was Israel in der Wüste tat, tun hier die Völker (Daʿat Mikra).
 - *Wer richtet?* „Er“ ist Gott. Aber wie erfährt man sein Urteil?
-  - Durch den Messias: So Ibn Esra und Radak. Er sagt dem, der im Unrecht ist: Bring es wieder in Ordnung!
+  - Durch den Messias: So Ibn Esra. Der Messias sagt dem, der im Unrecht ist: Bring es wieder in Ordnung!
   - Durch Priester, Propheten und Weise im Tempel: So Daʿat Mikra. Luzzatto hält beides für möglich.
 - *Schwerter zu Pflugscharen:* *We-chittetu charwotam le-ittim* (וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים).
-  - Was wird geschmiedet? *Le-ittim* (לְאִתִּים), „zu Pflugscharen“: Das sind Hacken (Radak) oder die eisernen Spitzen des Pfluges. *Le-masmerot* (לְמַזְמֵרוֹת): Das sind die Messer, mit denen man Weinstöcke schneidet (Daʿat Mikra).
+  - Was wird geschmiedet? *Le-ittim* (לְאִתִּים), „zu Pflugscharen“: Das sind die eisernen Spitzen des Pfluges. *Le-masmerot* (לְמַזְמֵרוֹת): Das sind die Messer, mit denen man Weinstöcke schneidet (Daʿat Mikra).
   - Aus dem Leben gegriffen: Metall war teuer. Man schmiedete es um, je nachdem, was man gerade brauchte. In der Not machte man aus Pflügen Waffen. Joel ruft einmal genau das Gegenteil aus: „Schmiedet eure Pflugscharen zu Schwertern!“ (Joel 4,10; Olam ha-Tanach) Hier geht es in die gute Richtung, und zwar für immer.
   - Nah und fern: Mit dem Schwert schlägt man zu, der Speer trifft von weitem (Daʿat Mikra). Beides wird abgeschafft. Pflug und Winzermesser stehen für Brot und Wein, für Saat und Ernte (Beuken).
 - *Warum auch nicht mehr „lernen“?* Kämpfen muss man üben. Wer noch übt, rechnet noch damit. Am Anfang des Verses verschwinden die Waffen aus den Händen, am Ende der Krieg aus den Köpfen. Und die Völker haben ja etwas anderes zu lernen gefunden (V. 3; Alter, Beuken).
@@ -86,25 +86,25 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 - *Eine andere Meinung im Talmud:* Schmuel sagt, die Tage des Messias unterschieden sich von heute nur darin, dass Israel nicht mehr unterdrückt wird (Schabbat 63a). Dann wäre das Ende aller Kriege noch später zu erwarten.
 
 **5 Haus Jaakow, kommt! Lasst uns gehen im Licht des Ewigen!**
-- *Worauf antwortet der Ruf?* Auf die Völker. Sie sagen in V. 3 „kommt“, *lechu* (לְכוּ), und „wir wollen gehen“, *we-nelcha* (וְנֵלְכָה). Dieselben beiden Wörter ruft der Prophet jetzt seinem Volk zu. Er meint: Ihr träumt davon, dass einmal alle Völker kommen? Dann geht doch selbst schon los, heute (Daʿat Mikra, Radak, Luzzatto).
+- *Worauf antwortet der Ruf?* Auf die Völker. Sie sagen in V. 3 „kommt“, *lechu* (לְכוּ), und „wir wollen gehen“, *we-nelcha* (וְנֵלְכָה). Dieselben beiden Wörter ruft der Prophet jetzt seinem Volk zu. Er meint: Ihr träumt davon, dass einmal alle Völker kommen? Dann geht doch selbst schon los, heute (Daʿat Mikra, Luzzatto).
 - *Was fehlt?* „Hinaufsteigen“ und „er soll uns lehren“. Beides braucht Israel nicht. Es wohnt ja schon am Berg, und die Tora hat es längst. Es fehlt nur das Gehen (Beuken). Beuken sieht darin eine Ironie: Jaakow, der jüngere Sohn, hatte sich einst das Recht des Ersten geholt. Beim Annehmen der Tora stehen seine Nachkommen nun hinter den Völkern an zweiter Stelle.
 - *Was ist „das Licht des Ewigen“?* Die Tora und ihre Gebote (Radak). Wer im Hellen geht, sieht, wohin er tritt. Das Wort *or* (אוֹר) klingt außerdem fast wie die „Pfade“, *orchotaw* (אֹרְחֹתָיו), in V. 3 (Daʿat Mikra). Das Licht zieht sich durch das ganze Buch, bis es am Ende über Jerusalem aufgeht (9,1; 42,6; 60,1–3; Beuken).
-- *Warum „lasst *uns*“?* Der Prophet stellt sich nicht über die anderen. Er geht mit (Ibn Esra, Radak, Daʿat Mikra).
+- *Warum „lasst *uns*“?* Der Prophet stellt sich nicht über die anderen. Er geht mit (Ibn Esra, Daʿat Mikra).
 - *Wer spricht?* Der Prophet. Raschi hört den Satz noch aus dem Mund der Völker: Dann laden Fremde Israel ein, mitzukommen.
 - *Gehört der Vers nach oben oder nach unten?* Er ist ein Scharnier. „Haus Jaakow“, *bet Jaakow* (בֵּית יַעֲקֹב), knüpft an „Jaakows Gott“ in V. 3 an und wird in V. 6 gleich wieder aufgenommen (Beuken).
 
 **6 Ja, du hast dein Volk aufgegeben, Haus Jaakow! Sie sind voll von dem, was aus dem Osten kommt, sie deuten Zeichen wie die Philister, und an den Kindern der Fremden haben sie mehr als genug.**
 - *Wer hat hier wen verlassen?* *Natascheta amcha* (נָטַשְׁתָּה עַמְּךָ), „du hast dein Volk aufgegeben“. Im Hebräischen bleibt offen, wer „du“ ist.
   - Israel sich selbst: So Saadja Gaon (bei Luzzatto), Luzzatto, Daʿat Mikra und Alter. Haus Jaakow hat weggeworfen, was es zu einem eigenen Volk macht. Luzzatto fragt: Wie könnte der Prophet gleich mit der schlimmsten Strafe anfangen, bevor er überhaupt gesagt hat, was sie getan haben?
-  - Gott sein Volk: So Raschi, Radak, Beuken und Olam ha-Tanach. (Luzzatto besaß allerdings eine alte Handschrift, in der Raschi die erste Deutung vertritt.) Der Prophet wendet sich an Gott und gibt ihm recht: Du hast sie aufgegeben, und das ist kein Wunder. Beuken fügt hinzu: Endgültig ist das nie, sonst hätte der Ruf in V. 5 keinen Sinn. Die Septuaginta hat hier „er hat sein Volk aufgegeben“ (ἀνῆκεν γὰρ τὸν λαὸν αὐτοῦ).
+  - Gott sein Volk: So Raschi, Beuken und Olam ha-Tanach. (Luzzatto besaß allerdings eine alte Handschrift, in der Raschi die erste Deutung vertritt.) Der Prophet wendet sich an Gott und gibt ihm recht: Du hast sie aufgegeben, und das ist kein Wunder. Beuken fügt hinzu: Endgültig ist das nie, sonst hätte der Ruf in V. 5 keinen Sinn. Die Septuaginta hat hier „er hat sein Volk aufgegeben“ (ἀνῆκεν γὰρ τὸν λαὸν αὐτοῦ).
 - *„Voll aus dem Osten“?* *Malu mi-kedem* (מָלְאוּ מִקֶּדֶם). Der Satz sagt nicht, wovon.
-  - Von Zauberei und Götzendienst: So Raschi und Daʿat Mikra. Im Osten lag Aram, das dafür bekannt war. Dass das Wort fehlt, darf in einem Gedicht sein (Alter).
+  - Von Zauberei und Götzendienst: So Daʿat Mikra. Im Osten lag Aram, das dafür bekannt war. Dass das Wort fehlt, darf in einem Gedicht sein (Alter).
   - Von fremder Weisheit: So Ibn Esra.
   - Geschöpft: So Luzzatto. Im Aramäischen heißt das Verb auch „Wasser schöpfen“. Sie holen ihr Wasser aus fremden Brunnen, obwohl sie selbst eine Quelle haben (vgl. Jer 2,13).
 - *Osten und Westen:* Aram liegt im Osten, die Philister wohnen im Westen. Von beiden Seiten strömt Fremdes herein (Daʿat Mikra, Luzzatto).
 - *Was machen die „Zeichendeuter“?* *We-onenim* (וְעֹנְנִים) sind Leute, die auf verbotene Weise die Zukunft erforschen (Dtn 18,10). Womit, weiß man nicht genau: Sie beobachten die Wolken, *anan* (עָנָן), sie berechnen günstige Zeiten, sie täuschen die Augen, oder sie singen Zaubersprüche (bei Daʿat Mikra; das Singen zieht Luzzatto vor).
 - *Was ist mit den „Kindern der Fremden“?* *Jaspiku* (יַשְׂפִּיקוּ) hängt mit „genug haben“ zusammen.
-  - Fremde Sitten und Ideen: So Daʿat Mikra. „Kinder“ sind das, was andere hervorgebracht haben. Ibn Esra und Radak denken an fremde Wissenschaft und Zauberbücher.
+  - Fremde Sitten und Ideen: So Daʿat Mikra. „Kinder“ sind das, was andere hervorgebracht haben. Ibn Esra denkt an fremde Wissenschaft und Zauberbücher.
   - Fremde Waren und Handwerker: So Luzzatto. Nur was aus dem Ausland kommt, ist ihnen gut genug. Er bemerkt trocken, das gehe allen Völkern so, die anfangen, den Luxus zu lieben.
   - Wirkliche Kinder: So Raschi und die Septuaginta (τέκνα πολλὰ ἀλλόφυλα). Männer Israels haben Kinder mit fremden Frauen.
   - Geschäfte per Handschlag: Andere hören „in die Hände klatschen“ (bei Luzzatto und Beuken).
@@ -127,9 +127,9 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 
 **9 So duckt sich der Mensch, so macht der Mann sich klein. Vergib es ihnen nicht!**
 - *Ein bitteres Wortspiel:* Eben haben sie sich „niedergeworfen“, *jischtachawu* (יִשְׁתַּחֲווּ, V. 8). Jetzt „duckt sich“ der Mensch, *wa-jischach* (וַיִּשַּׁח). Die Wörter klingen fast gleich. Wer groß sein wollte, liegt am Boden, und zwar vor einem Stück Metall. Niemand hat ihn gestoßen. Das hat er selbst getan (Daʿat Mikra, Luzzatto, Alter).
-- *Schon geschehen oder noch Zukunft?* Luzzatto und Daʿat Mikra lesen: Es ist schon so. Radak liest es als Vorhersage: So wird es ihnen ergehen.
+- *Schon geschehen oder noch Zukunft?* Luzzatto und Daʿat Mikra lesen: Es ist schon so.
 - *„Mensch“ und „Mann“:* *Adam* (אָדָם) und *isch* (אִישׁ).
-  - Zwei Wörter für dasselbe: So Radak und Daʿat Mikra.
+  - Zwei Wörter für dasselbe: So Daʿat Mikra.
   - Kleine und große Leute: So Raschi. Dann heißt es: Auch die Vornehmen, alle liegen am Boden.
 - *Bittet der Prophet wirklich darum, dass Gott nicht vergibt?* *We-al tissa lahem* (וְאַל־תִּשָּׂא לָהֶם) ist hart.
   - Er weiß es: So Raschi. Er bittet nicht, er stellt fest, dass Gott nicht vergeben wird. Dazu passen zwei Rollen aus Qumran. Sie haben nicht *we-al* (וְאַל), „und mögest du nicht“, sondern *we-lo* (וְלֹא), „und du wirst nicht“.
@@ -145,7 +145,7 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 - *Ein Echo im Gebet:* „Erscheine in der Pracht deiner erhabenen Macht allen Bewohnern der Erde“, bittet man an Rosch Haschana. Daʿat Mikra findet darin die Worte unseres Verses wieder. Was hier Angst macht, wird dort herbeigewünscht.
 
 **11 Die stolzen Augen des Menschen senken sich, die Größe der Männer sinkt nieder. Der Ewige allein ist erhaben an jenem Tag.**
-- *Warum die Augen?* Hochmut sieht man am Blick. Man schaut „von oben herab“ (Radak, Daʿat Mikra). Ein Psalm sagt das Gegenteil: „Mein Herz ist nicht stolz, und meine Augen schauen nicht hoch hinaus“ (Ps 131,1; Olam ha-Tanach).
+- *Warum die Augen?* Hochmut sieht man am Blick. Man schaut „von oben herab“ (Daʿat Mikra). Ein Psalm sagt das Gegenteil: „Mein Herz ist nicht stolz, und meine Augen schauen nicht hoch hinaus“ (Ps 131,1; Olam ha-Tanach).
 - *Zwei Wörter runter, eins hoch:* *Schafel* (שָׁפֵל), „niedrig werden“, und *we-schach* (וְשַׁח), „sich ducken“, für den Menschen. *We-nisgaw* (וְנִשְׂגַּב), „unerreichbar hoch“, für Gott.
 - *Wird Gott denn höher?* Nein. Aber jetzt sieht man es. Luzzatto umschreibt: Es wird bekannt, dass er erhaben ist und dass der Stolz des Menschen eine Lüge war.
 - *Eine andere Lesart:* Die Septuaginta schreibt: „Die Augen des Ewigen sind hoch, der Mensch aber ist niedrig“ (ὀφθαλμοὶ κυρίου ὑψηλοί … ταπεινός). So schaut am Ende nicht der Mensch herab, sondern Gott.
@@ -153,18 +153,18 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 
 **12 Denn einen Tag hat der Ewige der Heerscharen gegen alles, was stolz ist und hoch, gegen alles, was aufragt: Es wird niedrig.**
 - *Was ist „der Tag des Ewigen“?* Viele freuten sich darauf. Sie dachten: Dann bekommen unsere Feinde, was sie verdienen. Amos zerschlug diese Hoffnung um dieselbe Zeit im Nordreich: „Er ist Finsternis und nicht Licht!“ (Am 5,18) Auch bei Jeschajahu trifft er zuerst die eigenen Leute (Lau und Bin-Nun).
-  - Der Gerichtstag am Ende: So Raschi und Radak.
+  - Der Gerichtstag am Ende: So Raschi.
   - Jeder Tag, an dem Gott abrechnet: So Luzzatto. Auch der Untergang Babels heißt so (13,6). Hier sind die Kriege unter Achas gemeint. Daʿat Mikra stimmt im Grundsatz zu: „An jenem Tag“ heißt nicht immer „am Ende der Zeiten“.
   - Kein Tag eines einzelnen Volkes: Bei Joel oder Owadja geht es darum, was die Völker Israel angetan haben. Bei Jeschajahu geht es um den Hochmut, egal wo (Olam ha-Tanach).
 - *Hoch oder niedrig?* Das letzte Wort, *we-schafel* (וְשָׁפֵל), steht überraschend da.
-  - „Und es wird niedrig“: So Ibn Esra, Radak, Luzzatto. Ein einziges Wort genügt, und alles Hohe ist unten.
+  - „Und es wird niedrig“: So Ibn Esra und Luzzatto. Ein einziges Wort genügt, und alles Hohe ist unten.
   - „Und in Wahrheit niedrig“: Nach einer anderen Erklärung bei Daʿat Mikra ist der gemeint, der sich hoch vorkommt und es nicht ist.
   - Beides nebeneinander hat die Septuaginta: „gegen jeden Hohen und Erhabenen, und sie werden erniedrigt“ (ἐπὶ πάντα ὑψηλὸν καὶ μετέωρον καὶ ταπεινωθήσονται).
 
 **13–14 Gegen alle Zedern des Libanon, die hohen, ragenden, und gegen alle Eichen des Baschan. Gegen alle hohen Berge und gegen alle ragenden Hügel.**
 - *Wie geht das Gedicht weiter?* Mit einem einzigen langen Satz, der bis V. 16 reicht. Zehnmal hört man *al kol* (עַל כָּל), „gegen alles“ (V. 12–16). Alter vergleicht es mit einer Trommel, die immer lauter schlägt.
 - *Was haben Bäume und Berge verbrochen?* Nichts.
-  - Sie sind Bilder für Menschen: So Luzzatto. Zedern und Eichen sind die Mächtigen. Mit ihren Bergen prahlt ja niemand. Raschi denkt bei den Zedern an die Starken, bei den Eichen an die Herrscher, Radak bei beiden an Könige. Nach einer Erklärung bei Daʿat Mikra ist sogar der Sturz der Anführer gemeint, von dem gleich danach Kapitel 3 spricht.
+  - Sie sind Bilder für Menschen: So Luzzatto. Zedern und Eichen sind die Mächtigen. Mit ihren Bergen prahlt ja niemand. Nach einer Erklärung bei Daʿat Mikra ist sogar der Sturz der Anführer gemeint, von dem gleich danach Kapitel 3 spricht.
   - Sie sind das, worauf man stolz ist: So Radak bei den Bergen. Wer oben wohnt, fühlt sich vor jedem Feind sicher.
   - Beides: Daʿat Mikra lässt offen, ob sie wirklich stürzen. Vielleicht hören die Menschen nur auf, sie zu bestaunen, weil sie jetzt etwas Größeres kennen.
 - *Warum gerade diese Bäume?* Die Zeder vom Libanon war der Inbegriff von Höhe, die Eiche der von Kraft. Baschan liegt im Ostjordanland und war für seine Eichen bekannt (Daʿat Mikra, vgl. Am 2,9).
@@ -179,7 +179,7 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 - *Was ist die „begehrte Pracht“?* *Sechijot ha-chemda* (שְׂכִיּוֹת הַחֶמְדָּה) kommt nur hier vor.
   - Kostbare Dinge zum Anschauen: Gold, Silber und Edelsteine, die die Schiffe bringen (Daʿat Mikra).
   - Schöne Schiffe: So Alter und Blenkinsopp. Das passt zur ersten Vershälfte, und im Ägyptischen gibt es ein ähnliches Wort für „Schiff“. Auch die Septuaginta spricht von „schönen Schiffen“ (πλοίων κάλλους).
-  - Paläste: So Raschi, Luzzatto und Olam ha-Tanach. Raschi denkt an Böden aus Marmor.
+  - Paläste: So Luzzatto und Olam ha-Tanach.
 
 **17 Da duckt sich der Stolz des Menschen, die Größe der Männer wird niedrig. Der Ewige allein ist erhaben an jenem Tag.**
 - *Warum noch einmal?* Es ist der Kehrvers aus V. 11, nur sind die Verben vertauscht: dort *schafel … we-schach* (שָׁפֵל … וְשַׁח), hier *we-schach … we-schafel* (וְשַׁח … וְשָׁפֵל). Die beiden Sätze rahmen die lange Liste ein.
@@ -188,7 +188,7 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 **18 Und die Nichtse? Sie vergehen, ganz und gar.**
 - *Warum ist der Vers so kurz?* Im Hebräischen sind es drei Wörter: *we-ha-elilim kalil jachalof* (וְהָאֱלִילִים כָּלִיל יַחֲלֹף). Nach fünf Versen Trommelschlag ist den Götzen nur dieser eine Halbsatz vergönnt. Man hört dabei einen Reim: *elilim – kalil* (Alter).
 - *Was genau geschieht mit ihnen?*
-  - Gott entfernt sie: So Ibn Esra, Radak und Daʿat Mikra. Denn „erhaben allein“ (V. 17) ist er erst, wenn niemand mehr etwas anderes anbetet.
+  - Gott entfernt sie: So Ibn Esra und Daʿat Mikra. Denn „erhaben allein“ (V. 17) ist er erst, wenn niemand mehr etwas anderes anbetet.
   - Ihr Glanz vergeht: So Luzzatto. Er denkt bei *kalil* (כָּלִיל) an eine Krone. Die Figuren sind noch da, aber keiner achtet sie mehr, weil sie nicht helfen konnten. So las den Vers wohl auch Jehuda ha-Levi in seinem Zionslied (Luzzatto, Daʿat Mikra).
   - Sie gehen in Rauch auf: *Kalil* kann auch ein Opfer sein, das ganz verbrennt (bei Daʿat Mikra).
 - *Ein Echo im Gebet:* Im „Alenu“ betet man darum, „dass die Götzen von der Erde verschwinden und die Nichtse ganz ausgerottet werden“. Dahinter steht dieser Vers (Daʿat Mikra).
@@ -203,10 +203,10 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 **20–21 An jenem Tag wirft der Mensch seine silbernen und seine goldenen Nichtse, die man ihm gemacht hat, damit er sich vor ihnen niederwirft, den Maulwürfen hin und den Fledermäusen. Und er schlüpft in die Ritzen der Felsen und in die Spalten der Klippen vor dem Schrecken des Ewigen und vor dem Glanz seiner Hoheit, wenn er aufsteht, die Erde erbeben zu lassen.**
 - *Was spielt sich da ab?* Die Leute fliehen und nehmen mit, was ihnen am liebsten ist: ihre Götter aus Silber und Gold. Unten im Dunkeln merken sie, dass die Figuren zu nichts nütze sind. Sie werfen sie weg, und zwar dorthin, wo blinde und lichtscheue Tiere hausen (Daʿat Mikra).
 - *Wohin gehören die Tiere im Satz?*
-  - Zu „werfen“: So Radak, Daʿat Mikra und die meisten. Die Götter landen bei Maulwurf und Fledermaus.
+  - Zu „werfen“: So Daʿat Mikra und die meisten. Die Götter landen bei Maulwurf und Fledermaus.
   - Zu „sich niederwerfen“, als Götzenbilder: So Raschi an erster Stelle. Manche Figuren hatten die Gestalt solcher Tiere.
   - Zu „sich niederwerfen“, als Spott: So Luzzatto. Bis gestern verbeugte er sich vor Gold. Heute muss er sich tief bücken, um in ihre Löcher zu kommen, und sieht aus, als bete er Maulwürfe an. Luzzatto ist stolz auf diesen Einfall und meint, vor ihm habe ihn keiner gehabt.
-- *Welches Tier ist das erste?* Im hebräischen Text stehen zwei Wörter, *lachpor perot* (לַחְפֹּר פֵּרוֹת). Eigentlich ist es wohl eines, „Wühler“, von „graben“, *chafar* (חָפַר). In einem Wort steht es in der großen Jesajarolle. Raschi, Luzzatto und Daʿat Mikra denken an einen Maulwurf, Ibn Esra an einen Nachtvogel. Weil es im Land keine Maulwürfe gibt, ist wohl die Blindmaus gemeint. Sie lebt unter der Erde und schiebt Hügel auf (Olam ha-Tanach).
+- *Welches Tier ist das erste?* Im hebräischen Text stehen zwei Wörter, *lachpor perot* (לַחְפֹּר פֵּרוֹת). Eigentlich ist es wohl eines, „Wühler“, von „graben“, *chafar* (חָפַר). In einem Wort steht es in der großen Jesajarolle. Luzzatto und Daʿat Mikra denken an einen Maulwurf, Ibn Esra an einen Nachtvogel. Weil es im Land keine Maulwürfe gibt, ist wohl die Blindmaus gemeint. Sie lebt unter der Erde und schiebt Hügel auf (Olam ha-Tanach).
 - *Und die Fledermaus?* *Ha-atallef* (הָעֲטַלֵּף) steht in der Tora als letztes auf der Liste der unreinen Flugtiere (Lev 11,19; Daʿat Mikra). Gold landet also im Schmutz bei Tieren, die kein Mensch anrührt.
 - *Ein Kreis schließt sich:* In V. 7–8 war das Land voll von Silber, Gold und Götzen. Jetzt liegen alle drei auf dem Müll (Beuken).
 - *„In die Ritzen der Felsen“:* *Be-nikrot ha-zurim* (בְּנִקְרוֹת הַצֻּרִים). In so einer Felsspalte stand einmal Mosche, *be-nikrat ha-zur* (בְּנִקְרַת הַצּוּר, Ex 33,22; Daʿat Mikra). Er durfte dort stehen, weil Gott ihm nahe sein wollte. Diese hier wollen von Gott weg.
@@ -216,7 +216,6 @@ Zuerst ein Traum: Alle Völker ziehen nach Jerusalem, um von Gott zu lernen, und
 - *Warum nicht: „Lasst ab von den Götzen“?* Das hätte man erwartet. Alter erklärt es so: Der Mensch, der anbetet, was er selbst gemacht hat, stellt im Grunde sich selbst nach oben. Götzendienst *ist* Hochmut. Vielleicht denkt der Dichter auch an den Turm von Babel.
 - *Wovon sollen sie ablassen?*
   - Vom Vertrauen auf Menschen: So Ibn Esra und Luzzatto. Kein Mensch kann aufhalten, was Gott beschlossen hat. Dann führt der Vers direkt weiter zu Kapitel 3: Dort nimmt Gott die Menschen weg, auf die sich Jerusalem stützt.
-  - Von der Furcht vor Menschen: So Radak.
   - Vom Stolz auf den Menschen: So Daʿat Mikra. Hört auf, „große Männer“ zu bewundern.
 - *Der Hauch in der Nase:* Als Gott den Menschen formte, blies er ihm Lebensatem in die Nase, *nischmat chajim* (נִשְׁמַת חַיִּים, Gen 2,7). Hier steht dasselbe Wort, *neschama* (נְשָׁמָה). Mehr als ein Atemzug trennt ihn nicht vom Staub (Daʿat Mikra). Radak sagt: Der Atem sitzt ganz vorne in der Nase, jederzeit bereit zu gehen.
 - *Was ist er also wert?* Der Vers lässt die Frage offen, und das ist wirksamer als jede Antwort. Daʿat Mikra ergänzt am Ende von Kapitel 4 die andere Seite: Wer weiß, wie klein er ist, den macht Gott groß (57,15).

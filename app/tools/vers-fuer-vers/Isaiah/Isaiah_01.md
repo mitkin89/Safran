@@ -72,7 +72,7 @@ Mit diesem Kapitel beginnt das Buch Jeschajahu. Darum steht hier zuerst eine Ein
 
 Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt verwüstet da (V. 2–9). Das Volk opfert und betet viel, aber an seinen Händen klebt Blut. Gott will keine Geschenke, sondern Recht für die Schwachen, und er bietet einen neuen Anfang an (V. 10–20). Dann klagt der Prophet um Jerusalem, die einst treue Stadt. Gott wird sie reinigen wie Silber im Feuer (V. 21–31).
 
-- *Warum steht gerade diese Rede am Anfang?* Die Berufung des Propheten wird ja erst in Kapitel 6 erzählt. Schon die Weisen sagten: Kapitel 6 war der Anfang, die Bibel ordnet nicht immer nach der Zeit (so auch Raschi, Alter).
+- *Warum steht gerade diese Rede am Anfang?* Die Berufung des Propheten wird ja erst in Kapitel 6 erzählt. Schon die Weisen sagten: Kapitel 6 war der Anfang, die Bibel ordnet nicht immer nach der Zeit (so auch Alter).
   - Eine Zusammenfassung des Buches: So Daʿat Mikra. In 31 Versen steht im Kern alles, was der Prophet zu sagen hat: Gott ist heilig, Opfer ersetzen kein Recht, die Führer sind verantwortlich, Umkehr ist möglich, und Zion wird wieder eine Stadt der Gerechtigkeit.
   - Eine Fortsetzung von Mosche: Auch das nennt Daʿat Mikra. Die Rede beginnt fast mit den Worten von Mosches letztem Lied (V. 2; Dtn 32,1). Der Prophet fängt an, wo Mosche aufgehört hat. Alter hält das ebenfalls für einen möglichen Grund.
   - Ein Rückblick am Ende eines langen Lebens: So Lau und Bin-Nun. Der alte Prophet sieht nach Sanheribs Abzug das zerstörte Land. Was er Jahrzehnte zuvor hat kommen sehen, ist eingetroffen.
@@ -94,7 +94,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
   - Luzzatto hört noch etwas anderes: Das Wort meint auch, dass jemand öffentlich vor das Volk tritt und es zur Rede stellt (vgl. Spr 29,18). Propheten sollten nicht die Neugier auf die Zukunft stillen, sondern Menschen ändern.
 - *Wofür gilt diese Überschrift?*
   - Für das ganze Buch: So Daʿat Mikra und Blenkinsopp.
-  - Nur für diese eine Rede: So Raschi und Luzzatto. Es folgen ja auch Worte über Babel, Moab und andere Völker, und in 2,1 steht eine neue Überschrift.
+  - Nur für diese eine Rede: So Luzzatto. Es folgen ja auch Worte über Babel, Moab und andere Völker, und in 2,1 steht eine neue Überschrift.
 - *Warum nur „über Jehuda und Jerusalem“?* Auch wenn er über fremde Völker spricht, spricht er *zu* Jehuda (Luzzatto). Und fast alles läuft auf Jerusalem zu (Beuken).
 - *Vier Könige, vier Zeiten:*
   - *Usijahu* (עֻזִּיָּהוּ): In seinem Todesjahr sieht der Prophet Gott auf dem Thron (6,1).
@@ -104,7 +104,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **2 Hört, ihr Himmel, und horche, Erde, denn der Ewige spricht: „Kinder habe ich großgezogen und hochgebracht, und sie, sie haben sich gegen mich aufgelehnt.“**
 - *Warum ruft er Himmel und Erde?*
-  - Als Zeugen: So Ibn Esra, Radak und Olam ha-Tanach. Mosche hatte vor seinem Tod Himmel und Erde zu Zeugen für den Bund bestellt (Dtn 4,26; 30,19; 31,28). Menschen sterben, Himmel und Erde waren dabei und sind noch da. Jetzt werden sie aufgerufen.
+  - Als Zeugen: So Ibn Esra und Olam ha-Tanach. Mosche hatte vor seinem Tod Himmel und Erde zu Zeugen für den Bund bestellt (Dtn 4,26; 30,19; 31,28). Menschen sterben, Himmel und Erde waren dabei und sind noch da. Jetzt werden sie aufgerufen.
   - Damit die Menschen aufhorchen: So Luzzatto. Wenn das ganze Weltall zuhören soll, dann ist es wichtig.
   - Weil sonst niemand hört: Das Volk, um das es geht, wird gar nicht angesprochen. Gott redet *über* seine Kinder, als stünden sie nicht im Raum (nach Beuken).
 - *Was steckt hinter dem Bild?* Verträge im Alten Orient hatten eine eigene Zeugenliste. Olam ha-Tanach führt mehrere an. In einem Vertrag aus Sefire in Syrien, aus dem 8. Jahrhundert v., stehen „Himmel und Erde“ zusammen mit vielen Göttern. Der Unterschied ist groß: In der Bibel sind sie keine Götter und können niemanden bestrafen. Sie hören nur zu.
@@ -126,15 +126,15 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **4 Weh, sündiges Volk, Leute, schwer von Schuld, Brut von Übeltätern, Kinder, die alles verderben! Sie haben den Ewigen verlassen, den Heiligen Israels verschmäht, sie haben sich abgewandt und kehren ihm den Rücken.**
 - *Wie klingt das?* Wie Schläge: *hoj goj chote* (הוֹי גּוֹי חֹטֵא). Drei kurze Wörter, die ersten beiden reimen sich (Alter).
-- *Was ist „Weh“?* Mit *hoj* (הוֹי) klagte man über einen Toten (vgl. 1 Kön 13,30). Der Prophet ruft es über Lebende. Das ist Trauer und Drohung zugleich (Beuken, ähnlich Raschi). Luzzatto widerspricht: Es ist nur ein Ruf, etwa „He!“, denn es folgt keine Strafe, sondern eine Frage.
+- *Was ist „Weh“?* Mit *hoj* (הוֹי) klagte man über einen Toten (vgl. 1 Kön 13,30). Der Prophet ruft es über Lebende. Das ist Trauer und Drohung zugleich (Beuken). Luzzatto widerspricht: Es ist nur ein Ruf, etwa „He!“, denn es folgt keine Strafe, sondern eine Frage.
 - *Vier Namen, und jeder dreht etwas Gutes um:*
-  - *Goj chote* (גּוֹי חֹטֵא), „sündiges Volk“: Am Sinai sollte es ein „heiliges Volk“ werden, *goj kadosch* (גוֹי קָדוֹשׁ, Ex 19,6; Raschi, Daʿat Mikra).
+  - *Goj chote* (גּוֹי חֹטֵא), „sündiges Volk“: Am Sinai sollte es ein „heiliges Volk“ werden, *goj kadosch* (גוֹי קָדוֹשׁ, Ex 19,6; Daʿat Mikra).
   - *Am kewed awon* (עַם כֶּבֶד עָוֺן), „Leute, schwer von Schuld“: Die Schuld liegt auf ihnen wie eine Last auf dem Rücken. In V. 14 sagt Gott, *er* könne sie nicht mehr tragen.
-  - *Sera mereim* (זֶרַע מְרֵעִים), „Brut von Übeltätern“, wörtlich „Same von Übeltätern“: Das heißt nicht, dass ihre Eltern böse waren. Sie sind selbst eine Sippe, die Böses tut (Radak, Daʿat Mikra). Sie sollten „Nachkommen sein, die der Ewige gesegnet hat“ (61,9; Raschi). In 6,13 bleibt nach dem Unglück ein „heiliger Same“.
+  - *Sera mereim* (זֶרַע מְרֵעִים), „Brut von Übeltätern“, wörtlich „Same von Übeltätern“: Das heißt nicht, dass ihre Eltern böse waren. Sie sind selbst eine Sippe, die Böses tut (Daʿat Mikra). Sie sollten „Nachkommen sein, die der Ewige gesegnet hat“ (61,9; Raschi). In 6,13 bleibt nach dem Unglück ein „heiliger Same“.
   - *Banim maschchitim* (בָּנִים מַשְׁחִיתִים), „Kinder, die alles verderben“: Es sind immer noch „Kinder“ wie in V. 2.
 - *Mosches Lied klingt weiter:* Dort heißt es von den Kindern Gottes: „Verderbt hat es gegen ihn gehandelt“, *schichet* (שִׁחֵת, Dtn 32,5). Hier sind sie *maschchitim* (מַשְׁחִיתִים), „die verderben“. Dort „verschmäht“ Gott sein Volk, *wa-jinaz* (וַיִּנְאָץ, Dtn 32,19). Hier haben sie *ihn* „verschmäht“, *niazu* (נִאֲצוּ; Parallelen nach Daʿat Mikra).
 - *Wer ist „der Heilige Israels“?* *Kedosch Jisrael* (קְדוֹשׁ יִשְׂרָאֵל) ist der Gottesname dieses Buches. „Heilig“ heißt: ganz anders, unerreichbar. „Israels“ heißt: und doch gehört er zu diesem Volk. In diesen zwei Wörtern liegt nach Beuken das ganze Geheimnis, wie Gott mit seinem Volk umgeht. Der Prophet hatte im Tempel gehört, wie die Serafim „Heilig, heilig, heilig“ riefen (6,3).
-- *Was heißt das letzte Wort?* *Nasoru* (נָזֹרוּ) heißt „sie haben sich abgesondert“ (Raschi, Daʿat Mikra). Man kann auch *sar* (זָר) heraushören, „fremd“: Sie sind Gott fremd geworden. Das bereitet die „Fremden“ von V. 7 vor.
+- *Was heißt das letzte Wort?* *Nasoru* (נָזֹרוּ) heißt „sie haben sich abgesondert“ (Daʿat Mikra). Man kann auch *sar* (זָר) heraushören, „fremd“: Sie sind Gott fremd geworden. Das bereitet die „Fremden“ von V. 7 vor.
 - *Eine andere Lesart:* In der Septuaginta fehlt der letzte Halbsatz.
 
 **5–6 Wozu wollt ihr noch geschlagen werden, dass ihr immer weiter abfallt? Der ganze Kopf ist krank, das ganze Herz ist elend. Von der Fußsohle bis zum Kopf ist nichts heil: Wunden, Striemen, frische Verletzungen, nicht ausgedrückt, nicht verbunden, nicht mit Öl gelindert.**
@@ -148,13 +148,13 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
   - *Peza* (פֶּצַע) ist ein Schnitt oder Riss, *chabura* (חַבּוּרָה) eine Schwellung, in der sich Blut oder Eiter staut, *makka terija* (מַכָּה טְרִיָּה) eine Verletzung, die noch nässt (Daʿat Mikra).
   - Man musste die Wunde ausdrücken, *soru* (זֹרוּ), verbinden, *chubaschu* (חֻבָּשׁוּ), und mit Öl weich machen, *rukkecha* (רֻכְּכָה). Nichts davon ist geschehen.
   - Der Sinn: Das Schlimmste sind nicht die Wunden, sondern dass keiner sich darum kümmert (Daʿat Mikra).
-- *Ein Echo der Tora:* „Von deiner Fußsohle bis zu deinem Scheitel“ steht unter den Flüchen, die das Volk treffen, wenn es den Bund bricht (Dtn 28,35; Radak, Daʿat Mikra). Mit fast denselben Worten wird Ijob krank (Ijob 2,7). Der Unterschied: Ijob hatte nichts verbrochen.
+- *Ein Echo der Tora:* „Von deiner Fußsohle bis zu deinem Scheitel“ steht unter den Flüchen, die das Volk treffen, wenn es den Bund bricht (Dtn 28,35; Daʿat Mikra). Mit fast denselben Worten wird Ijob krank (Ijob 2,7). Der Unterschied: Ijob hatte nichts verbrochen.
 - *Kommt wieder ein Arzt?* Ja, später im Buch: An dem Tag, an dem der Ewige „den Bruch seines Volkes verbindet“ (30,26).
 
 **7 Euer Land ist verödet, eure Städte sind im Feuer verbrannt. Euren Acker, vor euren Augen verzehren ihn Fremde: eine Öde, wie wenn Fremde alles umgestürzt haben.**
 - *Was ist geschehen?* Hier wird das Bild vom kranken Körper aufgelöst (Ibn Esra). Fremde Soldaten sind im Land. Sanherib rühmt sich in seinen Inschriften, er habe 46 befestigte Städte Jehudas erobert (siehe 2 Kön 18,13).
 - *Kurze Sätze:* Im Hebräischen stehen die ersten Glieder ohne Verb nebeneinander: „Euer Land – Öde. Eure Städte – verbrannt.“ Immer wieder hört man „euer“: *arzechem* (אַרְצְכֶם), *arechem* (עָרֵיכֶם), *admatchem* (אַדְמַתְכֶם). Und dann essen es „Fremde“, *sarim* (זָרִים).
-- *„Vor euren Augen“:* *Le-negdechem* (לְנֶגְדְּכֶם). Man sieht zu, wie andere die Ernte essen, und kann nichts tun. Auch das hatte die Tora angedroht (Dtn 28,33.51; Radak, Daʿat Mikra).
+- *„Vor euren Augen“:* *Le-negdechem* (לְנֶגְדְּכֶם). Man sieht zu, wie andere die Ernte essen, und kann nichts tun. Auch das hatte die Tora angedroht (Dtn 28,33.51; Daʿat Mikra).
 - *Ein Wort lässt aufhorchen:* „Umsturz“, *mahpechat* (מַהְפֵּכַת), sagt die Bibel sonst von Sodom (Dtn 29,22). Der Hörer denkt schon an Sodom, bevor der Name in V. 9 fällt (Alter, Beuken).
   - „Wie der Umsturz bei den *Fremden*“, nämlich in Sodom: So Radak. Die Leute von Sodom waren Gott fremd.
   - „Wie nach einem *Wolkenbruch*“: Diese Möglichkeit erwägt Ibn Esra. Er hört in *sarim* das Wort *serem* (זֶרֶם), „Flut“.
@@ -163,20 +163,20 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 **8 Übrig ist die Tochter Zion wie eine Hütte im Weinberg, wie ein Nachtlager im Gurkenfeld, wie eine belagerte Stadt.**
 - *Was sieht man?* Ein weites, leeres Feld und mittendrin ein wackliger Unterstand. *Sukka* (סֻכָּה) ist die Laubhütte, in der ein Wächter bei der Weinlese sitzt. *Meluna* (מְלוּנָה) ist sein Schlafplatz im Gurkenfeld. Raschi erklärt den Unterschied: Trauben muss man am Tag vor Vögeln und in der Nacht vor Dieben schützen. Gurken sind hart, da reicht die Nacht.
 - *Was ist der Vergleichspunkt?*
-  - Allein: Kein Haus steht mehr daneben. So Radak und Olam ha-Tanach. Von allen Städten Jehudas blieb nur Jerusalem.
+  - Allein: Kein Haus steht mehr daneben. So Olam ha-Tanach. Von allen Städten Jehudas blieb nur Jerusalem.
   - Schwach: Niemand baut so etwas für die Dauer. Der nächste Sturm reißt es um (Daʿat Mikra, Luzzatto).
-  - Verlassen: Nach der Ernte geht der Wächter fort, und die Hütte zerfällt. So das Targum und Raschi. Radak denkt es zu Ende: Gott, der Wächter Israels, hat sich zurückgezogen.
+  - Verlassen: Nach der Ernte geht der Wächter fort, und die Hütte zerfällt. So das Targum. Radak denkt es zu Ende: Gott, der Wächter Israels, hat sich zurückgezogen.
 - *Warum dann noch „wie eine belagerte Stadt“?* Jerusalem *ist* doch eine. Das dritte Bild verlässt den Acker und nennt die Sache selbst (Alter). Olam ha-Tanach versteht das „wie“ als Bekräftigung: „ja, eine belagerte Stadt!“
   - Dasselbe von der anderen Seite: Sanherib schrieb, er habe Chiskijahu „wie einen Vogel im Käfig“ eingeschlossen. Daʿat Mikra, Blenkinsopp, Lau und Bin-Nun stellen beide Bilder nebeneinander. Der Eroberer ist stolz darauf. Der Prophet weint darüber.
 - *Wer ist „die Tochter Zion“?* *Bat Zijon* (בַת־צִיּוֹן) ist Jerusalem selbst, als junge Frau vorgestellt. Hier beginnt eine Geschichte, die durch das ganze Buch geht: Die Stadt ist verlassen (49,14), wird getröstet (54,1–8) und bekommt am Ende viele Kinder (66,8). Einen Überblick gibt die Erklärung zu 7,14. Luzzatto denkt bei der „Tochter“ an das Volk, das in Zion wohnt.
 
 **9 Hätte der Ewige der Heerscharen uns nicht einen kleinen Rest gelassen, wir wären wie Sodom geworden, Gomorra glichen wir.**
-- *Wer spricht hier?* Auf einmal heißt es „wir“. Eben hat der Prophet sie noch angeklagt, jetzt stellt er sich zu ihnen (Radak, Daʿat Mikra, Beuken).
+- *Wer spricht hier?* Auf einmal heißt es „wir“. Eben hat der Prophet sie noch angeklagt, jetzt stellt er sich zu ihnen (Daʿat Mikra, Beuken).
 - *Ist das nun Klage oder Dank?* Beides. In V. 8 klang „übrig“ noch jämmerlich. Hier wird daraus ein Geschenk: Dass überhaupt jemand übrig ist, hat Gott getan (Beuken). Raschi: Er tat es aus Erbarmen und nicht, weil wir es verdient hätten.
 - *Warum Sodom?* Dort blieb niemand übrig (Gen 19,24–25). Awraham hatte um zehn Gerechte gerungen (Gen 18,32), und es waren keine zehn da. Jerusalem ist um Haaresbreite an diesem Schicksal vorbeigekommen.
-- *„Ein kleiner Rest“:* *Sarid kimat* (שָׂרִיד כִּמְעָט). Das Wort *kimat* kann auch zum nächsten Satz gehören: „*fast* wären wir wie Sodom“ (Raschi, Luzzatto). Die Betonungszeichen im hebräischen Text zeigen auch, welche Wörter zusammengehören. Sie ziehen es zum Rest. Der „Rest“ wird eines der großen Themen des Buches (siehe 4,3; 7,3; 10,20–22).
+- *„Ein kleiner Rest“:* *Sarid kimat* (שָׂרִיד כִּמְעָט). Das Wort *kimat* kann auch zum nächsten Satz gehören: „*fast* wären wir wie Sodom“ (Luzzatto). Die Betonungszeichen im hebräischen Text zeigen auch, welche Wörter zusammengehören. Sie ziehen es zum Rest. Der „Rest“ wird eines der großen Themen des Buches (siehe 4,3; 7,3; 10,20–22).
   - Eine andere Lesart: In der Septuaginta steht: „Hätte der Ewige uns nicht einen *Samen* gelassen“ (ἐγκατέλιπεν ἡμῖν σπέρμα). Aus dem Überbleibsel wird etwas, das wieder wachsen kann (vgl. 6,13).
-- *„Der Ewige der Heerscharen“:* *Zewaot* (צְבָאוֹת) sind die Heere des Himmels, nach Radak auch Israel. Die Assyrer hatten das größte Heer der Welt. Der Prophet erinnert daran, wer das größere hat (nach Beuken).
+- *„Der Ewige der Heerscharen“:* *Zewaot* (צְבָאוֹת) sind die Heere des Himmels. Die Assyrer hatten das größte Heer der Welt. Der Prophet erinnert daran, wer das größere hat (nach Beuken).
 
 **10 Hört das Wort des Ewigen, ihr Fürsten von Sodom! Horcht auf die Weisung unseres Gottes, du Volk von Gomorra!**
 - *Ein Schock:* Eben sagte das Volk erleichtert: „*Fast* wären wir wie Sodom geworden.“ Der Prophet antwortet: Ihr seid es schon. Er meint nicht das Schicksal, sondern das Benehmen (Ibn Esra, Daʿat Mikra).
@@ -206,11 +206,11 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 - *Aus Gästen werden Eindringlinge:* Lau und Bin-Nun erinnern daran, was die Wallfahrt war: ein Wiedersehen, auf das beide Seiten sich freuten. Darum weinte Rav Huna auch bei diesem Vers: Nach dem Knecht hat sich sein Herr gesehnt, und jetzt rückt er von ihm ab (Chagiga 4b).
 
 **13 „Bringt keine Gaben mehr, die nichts wert sind! Ein Räucherwerk ist es, das mich ekelt. Neumond und Schabbat, Versammlungen ausrufen: Ich ertrage es nicht, Unrecht und Festtag zusammen.“**
-- *Der Kern des Kapitels in zwei Wörtern:* *Awen wa-azara* (אָוֶן וַעֲצָרָה), „Unrecht und Festversammlung“. Jedes für sich kennt man. Beides zusammen kann Gott nicht ertragen (Raschi, Ibn Esra, Daʿat Mikra). Die Wörter klingen auch ähnlich, das macht die Verbindung noch bitterer (Alter).
+- *Der Kern des Kapitels in zwei Wörtern:* *Awen wa-azara* (אָוֶן וַעֲצָרָה), „Unrecht und Festversammlung“. Jedes für sich kennt man. Beides zusammen kann Gott nicht ertragen (Ibn Esra, Daʿat Mikra). Die Wörter klingen auch ähnlich, das macht die Verbindung noch bitterer (Alter).
 - *Was ist eine „wertlose Gabe“?* *Minchat schaw* (מִנְחַת־שָׁוְא). *Mincha* ist die Gabe aus Mehl und Öl, das Opfer, das auch Arme sich leisten konnten. *Schaw* heißt „leer, vergeblich“, aber auch „falsch“. Die Gabe lügt: Sie sagt „Ich gehöre dir“, und das stimmt nicht.
 - *Was ekelt ihn, das Räucherwerk?*
   - Das Räucherwerk selbst: So Luzzatto. Die Rede steigert sich: Die Gaben sind leer, und sogar der feinste Duft, *ketoret* (קְטֹרֶת), stinkt. Er vermutet: Die Betonungszeichen wollten verhindern, dass jemand daraus schließt, Gott lehne den Weihrauch überhaupt ab.
-  - Die Gabe, deren Rauch aufsteigt: So nach den Betonungszeichen Raschi und Daʿat Mikra.
+  - Die Gabe, deren Rauch aufsteigt: So nach den Betonungszeichen Daʿat Mikra.
 - *„Neumond und Schabbat“:* Der Neumond, *chodesch* (חֹדֶשׁ), war in biblischer Zeit ein richtiger Festtag, an dem man zusammenkam (vgl. 2 Kön 4,23; Am 8,5; Daʿat Mikra).
 - *Wo ist das Wort „heilig“ geblieben?* Die Tora nennt die Feste *mikra kodesch* (מִקְרָא־קֹדֶשׁ), „heilige Versammlung“ (Lev 23,3). Hier steht nur *mikra* (מִקְרָא), „Versammlung“. Daʿat Mikra sieht darin vielleicht eine Absicht: Sie rufen die Feste aus, aber sie heiligen sie nicht.
 - *Eine andere Lesart:* In der Septuaginta erträgt Gott „Fasten und Arbeitsruhe“ (νηστείαν καὶ ἀργίαν) nicht. Das erinnert an 58,3–5, wo Menschen fasten und dabei andere ausnutzen.
@@ -226,7 +226,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 - *Warum hört Gott nicht?* Das Schlimmste kommt zuletzt. Alter zeigt, wie der Vers gebaut ist: Man sieht die Hände, wie sie sich zum Himmel strecken. Man wundert sich, dass Gott wegsieht. Erst am Ende erfährt man, was an diesen Händen klebt.
 - *Eine Geste, die sich verkehrt:* Man betete mit offenen Handflächen nach oben, *kapechem* (כַּפֵּיכֶם). Offene Hände bedeuten: Sieh, ich verberge nichts. Hier zeigen sie genau das, was man verbergen müsste (nach Daʿat Mikra).
 - *Haben sie wirklich gemordet?* *Damim* (דָּמִים) ist vergossenes Blut.
-  - Ja: So Raschi, Ibn Esra und Radak.
+  - Ja: So Ibn Esra.
   - Im weiteren Sinn: So Alter. V. 17 nennt gebeugtes Recht und schutzlose Waisen. Wer einem Schwachen das Letzte nimmt, handelt für den Propheten nicht besser als ein Mörder.
 - *Gott sieht und hört nicht:* In Ägypten war es umgekehrt: „Ich habe das Elend meines Volkes gesehen und sein Schreien gehört“ (Ex 3,7). Damit begann alles. Hier steht dieser Anfang selbst auf dem Spiel (Beuken).
 - *Was haben die Weisen gelernt?*
@@ -244,7 +244,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
   - Ein Vorbild in der Tora: Findet man einen Erschlagenen und kennt den Täter nicht, dann waschen die Ältesten der nächsten Stadt ihre Hände und sagen: „Unsere Hände haben dieses Blut nicht vergossen“ (Dtn 21,6–7). Daran erinnert Daʿat Mikra. Die Führer Jerusalems könnten diesen Satz nicht sprechen.
 - *Warum muss man Gutes „lernen“?* Mit dem Bösen kann man aufhören, von heute auf morgen. Das Gute muss man üben (Blenkinsopp).
 - *Wer ist* chamoz *(חָמוֹץ)?* Das Wort ist selten, und mit ihm steht und fällt der Satz.
-  - Der Beraubte: So Raschi, Radak und Luzzatto, ebenso die Septuaginta (ἀδικούμενον) und das Targum. Man soll ihn stützen. Luzzatto begründet es: Ein Richter muss zuerst den Verfolgten retten. Den Räuber zu erziehen, ist nicht seine Aufgabe.
+  - Der Beraubte: So Luzzatto, ebenso die Septuaginta (ἀδικούμενον) und das Targum. Man soll ihn stützen. Luzzatto begründet es: Ein Richter muss zuerst den Verfolgten retten. Den Räuber zu erziehen, ist nicht seine Aufgabe.
   - Der Räuber: So Daʿat Mikra, Beuken und Olam ha-Tanach. Man soll ihn auf den richtigen Weg bringen. Daʿat Mikra hört in *aschru* das Wort für „Schritt“.
   - Ein Richter, der sich Zeit lässt: So Rawa im Talmud. Er liest: „Preist den Richter, der sein Urteil säuern lässt“ wie einen Teig, der ruhen muss (Sanhedrin 35a).
 - *Warum gerade Waise und Witwe?* *Jatom* (יָתוֹם) und *almana* (אַלְמָנָה) hatten keinen Mann, der für sie vor Gericht sprach, und kein Geld für Geschenke. An ihnen zeigt sich, ob es in einer Stadt Recht gibt. Die Tora nimmt sie besonders in Schutz (Ex 22,21; Dtn 24,17).
@@ -252,10 +252,10 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **18 „Kommt doch, wir wollen es miteinander klären“, sagt der Ewige. „Wenn eure Sünden rot sind wie Scharlach, weiß wie Schnee sollen sie werden. Wenn sie rot sind wie Purpur, wie Wolle sollen sie sein.“**
 - *Was schlägt Gott vor?* *We-niwachecha* (וְנִוָּכְחָה) kommt aus der Sprache des Gerichts.
-  - Einen Prozess: Beide Seiten sagen, was sie einander vorzuwerfen haben (Raschi, Radak, Daʿat Mikra). Israel schweigt, denn es hat nichts zu erwidern (Daʿat Mikra).
+  - Einen Prozess: Beide Seiten sagen, was sie einander vorzuwerfen haben. Israel schweigt, denn es hat nichts zu erwidern (Daʿat Mikra).
   - Eine Versöhnung: So Luzzatto, ähnlich Alter und Blenkinsopp. Zwei Gegner einigen sich. Das passt besser zu dem, was folgt: kein Urteil, sondern Vergebung.
   - Eine Mahnung annehmen: So Ibn Esra. Dann spricht der Prophet: „Kommt, wir lassen uns etwas sagen.“
-- *Warum rot?* Es ist die Farbe des Blutes von V. 15 (Alter). *Schanim* (שָׁנִים) und *tola* (תוֹלָע) sind ein leuchtendes Rot, das man aus kleinen Schildläusen gewann. Es galt als besonders fest und blieb auch beim Waschen im Stoff (Radak, Daʿat Mikra).
+- *Warum rot?* Es ist die Farbe des Blutes von V. 15 (Alter). *Schanim* (שָׁנִים) und *tola* (תוֹלָע) sind ein leuchtendes Rot, das man aus kleinen Schildläusen gewann. Es galt als besonders fest und blieb auch beim Waschen im Stoff (Daʿat Mikra).
 - *Warum Schnee und Wolle?* *Scheleg* (שֶׁלֶג) ist das reinste Weiß, das man kannte. *Zemer* (צֶמֶר), „Wolle“, führt zurück zum Stoff: So sah sie aus, bevor man sie färbte. Olam ha-Tanach liest daraus: Der Mensch kann wieder werden, was er am Anfang war.
 - *Ist das ein Versprechen oder eine ironische Frage?*
   - Ein Versprechen: So fast alle. Keine Schuld ist so tief gefärbt, dass sie nicht herausgeht, wenn man umkehrt.
@@ -266,7 +266,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **19–20 „Wenn ihr willig seid und hört, werdet ihr das Beste des Landes essen. Wenn ihr euch aber weigert und widersetzt, wird euch das Schwert fressen.“ Ja, der Mund des Ewigen hat gesprochen.**
 - *Essen oder gegessen werden:* Die beiden Sätze sind gleich gebaut und enden fast gleich: „ihr esst“, *tochelu* (תֹּאכֵלוּ), und „ihr werdet gefressen“, *teuklu* (תְּאֻכְּלוּ). Zwischen Leben und Tod liegt nur eine andere Aussprache (Daʿat Mikra, Alter). Im Hebräischen hat das Schwert einen „Mund“, darum kann es fressen (Alter).
-- *Was ist „das Beste des Landes“?* Dieselbe Ernte, die jetzt Fremde verzehren, *ochlim* (אֹכְלִים, V. 7; Ibn Esra, Radak). Das Unglück ist also umkehrbar.
+- *Was ist „das Beste des Landes“?* Dieselbe Ernte, die jetzt Fremde verzehren, *ochlim* (אֹכְלִים, V. 7; Ibn Esra). Das Unglück ist also umkehrbar.
 - *Ist das so einfach: wer gut ist, dem geht es gut?* Der Vers spricht nicht über das Schicksal eines Einzelnen, sondern über ein Volk und sein Land. Lau und Bin-Nun lesen daraus: Das Land ist kein Besitz ohne Bedingung. Es hält auf Dauer keine Gesellschaft aus, die Recht und Verantwortung aufgibt.
 - *Ein Echo:* „Gehorchen“ und „sich weigern“, Ernte und Schwert, so stehen sie auch in den Mahnreden der Tora (Lev 26,3–5.21.25). Raschi findet dort die Antwort auf die Frage, *wo* Gottes Mund es gesagt hat.
 - *Der Kreis schließt sich:* In V. 2 hieß es „denn der Ewige spricht“, *ki Adonai dibber* (כִּי יְהוָה דִּבֵּר). Jetzt heißt es „denn der *Mund* des Ewigen hat gesprochen“ (Daʿat Mikra). Und wo ein Schwert ist, dessen „Mund“ frisst, spricht hier ein anderer Mund.
@@ -286,7 +286,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **22 Dein Silber ist zu Schlacke geworden, dein Wein mit Wasser gepanscht.**
 - *Wörtlich oder ein Bild?*
-  - Wörtlich: So Raschi und Radak. Man bezahlt mit Münzen, die nur außen aus Silber sind, und verdünnt den Wein. Daʿat Mikra lässt das ebenfalls zu.
+  - Wörtlich: So Raschi. Man bezahlt mit Münzen, die nur außen aus Silber sind, und verdünnt den Wein. Daʿat Mikra lässt das ebenfalls zu.
   - Einer betrügt den anderen: Ein Midrasch erzählt von einem Mann, der mit einer falschen Münze Wein kauft und dafür gepanschten bekommt. So gehören beide Hälften des Verses zusammen (Pesikta de-Rav Kahana 15).
   - Ein Bild für die ganze Stadt: So Luzzatto. Sie war wie reines Silber und guter Wein. Ein Prophet halte sich nicht mit Weinpanschern auf.
   - Ein Bild für die Führer: So Ibn Esra. Sogar die Besten sind nur noch Abfall. Darum folgt gleich V. 23.
@@ -296,10 +296,10 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 
 **23 Deine Fürsten sind Abtrünnige und Freunde von Dieben. Jeder liebt Bestechung und jagt Geschenken nach. Der Waise schaffen sie kein Recht, und der Streit der Witwe kommt nicht vor sie.**
 - *Ein Klangspiel:* „Deine Fürsten sind Abtrünnige“: *sarajich sorerim* (שָׂרַיִךְ סוֹרְרִים). Die Wörter klingen fast gleich und bedeuten das Gegenteil: Wer ordnen soll, bricht die Ordnung (Alter).
-- *Wie wird man „Freund von Dieben“?* Die Diebe geben den Beamten einen Teil ab, und die sehen weg (Radak, Daʿat Mikra).
+- *Wie wird man „Freund von Dieben“?* Die Diebe geben den Beamten einen Teil ab, und die sehen weg (Daʿat Mikra).
   - Zwei bittere Witze: Ein Midrasch erzählt von einer Frau, der ein Kessel gestohlen wurde. Sie geht zum Richter und findet den Kessel auf seinem Herd. Eine andere schenkt dem Richter einen silbernen Leuchter, ihr Gegner ein goldenes Fohlen. Am nächsten Tag ist ihr Urteil umgedreht (Pesikta de-Rav Kahana 15).
 - *„Er jagt Geschenken nach“:* *Schalmonim* (שַׁלְמֹנִים) kommt nur hier vor und meint „Zahlungen“. Man hört *schalom* (שָׁלוֹם), „Frieden“, mit. Nach dem Frieden soll man „jagen“ (Ps 34,15), diese jagen dem Geld nach.
-  - Eine Hand wäscht die andere: Das Targum lässt einen Richter zum anderen sagen: „Hilf mir in meinem Prozess, dann helfe ich dir in deinem“ (so auch Raschi).
+  - Eine Hand wäscht die andere: Das Targum lässt einen Richter zum anderen sagen: „Hilf mir in meinem Prozess, dann helfe ich dir in deinem.“
 - *Warum „kommt der Streit der Witwe nicht vor sie“?* Raschi erzählt eine kleine Szene. Die Witwe geht zum Gericht und trifft die Waise, die gerade herauskommt. „Hat es etwas genützt?“ – „Nein, ich habe mich den ganzen Tag umsonst geplagt.“ Da kehrt die Witwe um. Wenn die Waise nichts erreicht hat, was soll dann sie erreichen?
 - *Eine Antwort auf V. 17:* Dort hieß es: „Schafft der Waise Recht, führt den Streit der Witwe!“ Hier steht mit denselben Wörtern, dass sie es nicht tun (Daʿat Mikra).
 
@@ -325,7 +325,7 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 **26 „Ich gebe dir wieder Richter wie einst und Ratgeber wie am Anfang. Danach wird man dich nennen: Stadt der Gerechtigkeit, treue Stadt.“**
 - *Der Ring schließt sich:* V. 21 begann mit der „treuen Stadt“, *kirja neemana* (קִרְיָה נֶאֱמָנָה), und mit ihr endet V. 26. Dazwischen ist Zeile für Zeile alles umgekehrt: Recht und Mörder, Silber und Schlacke, Fürsten und Richter (Beuken).
 - *„Wenden“ und „wiedergeben“:* In V. 25 „wendet“ Gott die Hand gegen die Stadt, hier „gibt er wieder“. Beides ist dasselbe Wort, *we-aschiwa* (וְאָשִׁיבָה). Dieselbe Bewegung, die wehtut, bringt zurück, was verloren war (Daʿat Mikra, Beuken).
-- *Wann war „einst“?* In den Tagen Davids und Schlomos (Ibn Esra, Radak, Daʿat Mikra).
+- *Wann war „einst“?* In den Tagen Davids und Schlomos (Ibn Esra, Daʿat Mikra).
 - *Von Sodom zur Stadt der Gerechtigkeit:* „Stadt der Gerechtigkeit“, *ir ha-zedek* (עִיר הַצֶּדֶק), ist wohl das Gegenstück zu den „Fürsten von Sodom“ (V. 10). Man kann auch an *Malki-Zedek* (מַלְכִּי־צֶדֶק) denken, den König von Schalem, der Awraham segnete, als der König von Sodom dabeistand (Gen 14,17–20; Daʿat Mikra).
 - *Erfüllt?*
   - Unter Chiskijahu: So Ibn Esra und Luzzatto. Der König ersetzte schlechte Beamte. Luzzatto denkt daran, dass Eljakim den Platz des Schewna bekam (22,15–24).
@@ -335,11 +335,11 @@ Gott klagt über seine Kinder, die ihn nicht mehr kennen, und das Land liegt ver
 **27 Zion wird durch Recht erlöst und die in ihr umkehren durch Gerechtigkeit.**
 Das ist der Satz, auf den das Kapitel zuläuft. Hier endet meist auch die Haftara.
 - *Was heißt „durch Recht erlöst“?* *Mischpat* (מִשְׁפָּט) ist „Recht“, *zedaka* (צְדָקָה) „Gerechtigkeit“, später auch „Wohltätigkeit“.
-  - Durch das Recht, das die Menschen tun: So Raschi, Radak und viele andere. Wenn die Stadt gerecht wird, ist sie gerettet.
+  - Durch das Recht, das die Menschen tun: So Raschi und viele andere. Wenn die Stadt gerecht wird, ist sie gerettet.
   - *Damit* dort Recht herrscht: So Daʿat Mikra. Gott befreit die Stadt, obwohl ihre Führer das nicht wollen, und erwartet dann, dass man gerecht lebt.
   - Durch Gottes Gericht: So Blenkinsopp. Das Gericht trennt die Umkehrenden von den anderen.
 - *Wer ist* we-schaweha *(וְשָׁבֶיהָ)?*
-  - Die umkehren: So Raschi, Ibn Esra und Beuken.
+  - Die umkehren: So Ibn Esra und Beuken.
   - Die heimkehren: So Radak. Er denkt an die Verbannten. Daʿat Mikra denkt an Bewohner, die vor dem Krieg geflohen waren.
   - Die dort wohnen: So Luzzatto.
   - Die Gefangenen: So die Septuaginta (ἡ αἰχμαλωσία αὐτῆς). Sie las das Wort mit anderen Vokalen.
@@ -347,12 +347,12 @@ Das ist der Satz, auf den das Kapitel zuläuft. Hier endet meist auch die Haftar
 
 **28 Doch zerbrechen müssen die Abtrünnigen und die Sünder zusammen, und die den Ewigen verlassen, gehen zugrunde.**
 - *Warum nach dem schönen Vers noch dieser?* Die Rettung geht nicht an der Verantwortung vorbei. Dieselbe Stadt wird erlöst, aber nicht jeder darin will das (Daʿat Mikra).
-- *Die Wörter vom Anfang kehren wieder:* „Abtrünnige“, *poschim* (פֹּשְׁעִים), knüpft an V. 2 an, „Sünder“, *chataim* (חַטָּאִים), und „die den Ewigen verlassen“, *osewe* (עֹזְבֵי), an V. 4. Am Anfang galten sie dem ganzen Volk. Jetzt nur noch denen, die dabei bleiben (Raschi, Beuken).
-- *Was ist der Unterschied zwischen beiden?* Die einen lehnen sich bewusst auf, die anderen verfehlen sich (Ibn Esra, Raschi). Trotzdem heißt es „zusammen“, *jachdaw* (יַחְדָּו).
+- *Die Wörter vom Anfang kehren wieder:* „Abtrünnige“, *poschim* (פֹּשְׁעִים), knüpft an V. 2 an, „Sünder“, *chataim* (חַטָּאִים), und „die den Ewigen verlassen“, *osewe* (עֹזְבֵי), an V. 4. Am Anfang galten sie dem ganzen Volk. Jetzt nur noch denen, die dabei bleiben (Beuken).
+- *Was ist der Unterschied zwischen beiden?* Die einen lehnen sich bewusst auf, die anderen verfehlen sich (Ibn Esra). Trotzdem heißt es „zusammen“, *jachdaw* (יַחְדָּו).
 
 **29–30 Ja, sie werden zuschanden an den Terebinthen, die ihr begehrt habt, und ihr werdet euch schämen für die Gärten, die ihr euch ausgesucht habt. Denn ihr werdet wie eine Terebinthe, deren Laub verwelkt, und wie ein Garten, der kein Wasser hat.**
 - *Was ist schlimm an Bäumen und Gärten?*
-  - Dort dienten sie fremden Göttern: So Radak, Alter, Beuken und Olam ha-Tanach. Unter großen, alten Bäumen stellte man gern Altäre auf (vgl. 57,5; 65,3; Hos 4,13). Es ist die erste Stelle im Buch, die vom Götzendienst spricht (Alter).
+  - Dort dienten sie fremden Göttern: So Alter, Beuken und Olam ha-Tanach. Unter großen, alten Bäumen stellte man gern Altäre auf (vgl. 57,5; 65,3; Hos 4,13). Es ist die erste Stelle im Buch, die vom Götzendienst spricht (Alter).
   - Luxus: Diese Möglichkeit nennt Daʿat Mikra. Die Vornehmen pflanzten sie zur Zierde und saßen in ihrem Schatten.
   - Ein Bild für mächtige Gönner: So Luzzatto. Kleine Beamte sitzen im Schatten der Großen und fühlen sich sicher. Dann verdorrt der Baum.
 - *Man wird, woran man hängt:* Zuerst begehren sie den Baum, *elim* (אֵילִים), dann werden sie selbst zum welken Baum, *ela* (אֵלָה). Zuerst wählen sie den Garten, *gannot* (גַּנּוֹת), dann sind sie der Garten ohne Wasser, *u-che-ganna* (וּכְגַנָּה; Daʿat Mikra, Alter).
@@ -364,7 +364,7 @@ Das ist der Satz, auf den das Kapitel zuläuft. Hier endet meist auch die Haftar
 - *Was ist Werg?* *Li-neoret* (לִנְעֹרֶת) heißt „zu Werg“. Das sind die kurzen, trockenen Fasern, die beim Klopfen des Flachses abfallen. Ein Funke genügt, und sie sind weg. „Zum Funken“ heißt *le-nizoz* (לְנִיצוֹץ). So leicht zerreißt auch Schimschon Fäden aus Werg, wenn sie Feuer riechen (Ri 16,9).
 - *Wer ist „der Starke“, und was ist „sein Werk“?*
   - Der Übeltäter und seine Tat: So Alter. Niemand muss das Feuer von außen legen. Was er getan hat, ist selbst der Funke, der ihn verbrennt.
-  - Der Götze und der, der ihn gemacht hat: So Ibn Esra, Radak und Blenkinsopp. Einer reißt den anderen mit.
+  - Der Götze und der, der ihn gemacht hat: So Ibn Esra und Blenkinsopp. Einer reißt den anderen mit.
   - Der Baum und der, der ihn gepflanzt hat: So Daʿat Mikra. Das führt das Bild von V. 29–30 weiter.
   - Ein mächtiger Minister und seine Leute: So Luzzatto. Er denkt an Schewna (22,15–19). Die kleinen Richter, die er eingesetzt hat, bringen am Ende auch ihn zu Fall.
 - *Ein Klangspiel?* *He-chason* (הֶחָסֹן) ist „der Starke“. In der Mischna heißt aber auch roher Flachs *chosen* (חוסן, Mischna Schabbat 2,1), und der Talmud verbindet beides mit unserem Vers (Schabbat 20b). Dann hört man schon im Namen des Starken, was aus ihm wird (Daʿat Mikra).

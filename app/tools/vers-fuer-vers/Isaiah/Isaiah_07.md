@@ -50,7 +50,7 @@ Es ist die Zeit um 734 v. Was im Krieg geschah, steht ausführlicher zu 2 Kön 1
   - Eine Warnung an Achas: So Lau und Bin-Nun. Wenn du nicht vertraust, wird aus deinem Volk nur ein Rest übrig bleiben.
   - Eine Drohung gegen die Angreifer: So Beuken. Von ihren Heeren kommt nur ein Rest nach Hause.
 - *Heißt „Rest“ immer: nur wenige?* Nein, sagt Daʿat Mikra. *Schear* (שְׁאָר) kann alle meinen, die aus einer Not gerettet werden. Josef sagt zu seinen Brüdern, Gott wolle ihnen einen „Rest“ erhalten, *scheerit* (שְׁאֵרִית, Gen 45,7), und keiner von ihnen verhungerte.
-- *Vielleicht gar kein Kind?* Das Targum übersetzt: „du und der Rest deiner Schüler, die nicht gesündigt haben oder umgekehrt sind“. Dann ist „dein Sohn“ ein Bild für die Schüler. Ibn Esra und Radak bleiben beim leiblichen Sohn.
+- *Vielleicht gar kein Kind?* Das Targum übersetzt: „du und der Rest deiner Schüler, die nicht gesündigt haben oder umgekehrt sind“. Dann ist „dein Sohn“ ein Bild für die Schüler. Ibn Esra bleibt beim leiblichen Sohn.
 - *Ein König schämt sich:* Der Talmud fragt, warum Achas nicht bei den Königen steht, die ihren Anteil an der kommenden Welt verloren haben. Eine Antwort: weil er sich vor Jeschajahu noch schämen konnte. Das leitet er aus dem Wort *chowes* (כוֹבֵס), „Walker“, ab, das ähnlich klingt wie „das Gesicht wegdrücken“. Nach einer zweiten Erklärung stülpte Achas sich ein Gerät der Wäscher über den Kopf, um nicht erkannt zu werden (Sanhedrin 104a).
 
 **4 „Sag zu ihm: Hüte dich und bleib ruhig! Fürchte dich nicht, und dein Herz werde nicht weich vor diesen zwei rauchenden Stummeln, vor der Zornesglut Rezins und Arams und des Sohnes Remaljahus.“**
@@ -85,12 +85,12 @@ Es ist die Zeit um 734 v. Was im Krieg geschah, steht ausführlicher zu 2 Kön 1
 
 **8 „Denn das Haupt von Aram ist Damaskus, und das Haupt von Damaskus ist Rezin. Noch fünfundsechzig Jahre, dann ist Efrajim zerbrochen und kein Volk mehr.“**
 - *Was soll der Satz über die Häupter?* Dass Damaskus die Hauptstadt ist, wusste jeder.
-  - Und mehr nicht: Rezin ist Haupt von Damaskus, aber nicht von Jerusalem (Raschi, Radak). Luzzatto widerspricht: Dann würde der Prophet ihnen ja sagen, dass sie bleiben, was sie sind. Gerade das will er nicht sagen.
+  - Und mehr nicht: Rezin ist Haupt von Damaskus, aber nicht von Jerusalem (Raschi). Luzzatto widerspricht: Dann würde der Prophet ihnen ja sagen, dass sie bleiben, was sie sind. Gerade das will er nicht sagen.
   - Spott: „Das ist also euer großes Haupt? Ein Rezin?“ In Wahrheit ist er ein Schwanz (V. 4; Daʿat Mikra).
   - Der Satz ist unvollständig: „Und das Haupt von Jehuda ist Jerusalem“ soll der Hörer selbst ergänzen. Und diese Stadt hat Gott David versprochen (Lau und Bin-Nun).
 - *Fünfundsechzig Jahre?* Das ist eine der schwersten Zahlen des Buches. Das Nordreich ging schon gut zehn Jahre später unter, um 722/720 v.
   - Weniger als ein Menschenleben: So Daʿat Mikra. Ein Leben dauert siebzig Jahre (Ps 90,10). Wer heute geboren wird, erlebt noch Efrajims Ende. Vor einem Reich, das kürzer lebt als ein Mensch, muss man keine Angst haben. Lau und Bin-Nun folgen ihm.
-  - Vom Propheten Amos an gerechnet: So die alte Zeitrechnung Seder Olam, Raschi und Radak. Amos hatte schon vorher gesagt: „Israel wird in die Verbannung gehen“ (Am 7,11). Von da an bis zum Untergang seien es fünfundsechzig Jahre. Olam ha-Tanach findet das gezwungen, weil der Vers Amos nicht erwähnt.
+  - Vom Propheten Amos an gerechnet: So die alte Zeitrechnung Seder Olam. Amos hatte schon vorher gesagt: „Israel wird in die Verbannung gehen“ (Am 7,11). Von da an bis zum Untergang seien es fünfundsechzig Jahre. Olam ha-Tanach findet das gezwungen, weil der Vers Amos nicht erwähnt.
   - Bis zur letzten Umsiedlung: So eine andere Erklärung bei Daʿat Mikra, ähnlich Beuken. Fünfundsechzig Jahre später, um 670 v., siedelten die Könige Assyriens noch einmal Fremde im Norden an (Esr 4,2). Erst da war Efrajim als Volk endgültig verschwunden.
   - Die Feinde prahlen: „Unser Haupt ist das mächtige Damaskus! Noch fünfundsechzig Jahre braucht Efrajim niemanden zu fürchten!“ Und Gott sagt zu alldem: „Es wird nicht zustande kommen“ (bei Daʿat Mikra).
 - *Ist die Zahl vielleicht ein Fehler oder ein Zusatz?* Olam ha-Tanach verteidigt den Text gegen beides. Wer später etwas hinzufügt, wählt eine Zahl, die aufgeht, und nicht eine, die Schwierigkeiten macht. Und für den Vorschlag, „sechs oder fünf Jahre“ zu lesen, gibt es keinen einzigen alten Zeugen. Auch die große Jesajarolle und die Septuaginta haben fünfundsechzig (ἑξήκοντα καὶ πέντε).
@@ -100,7 +100,7 @@ Es ist die Zeit um 734 v. Was im Krieg geschah, steht ausführlicher zu 2 Kön 1
   - Martin Buber übersetzt so, dass man es noch hört: „Vertraut ihr nicht, bleibt ihr nicht betreut“ (bei Beuken).
 - *Was ist die Drohung?* Gott hatte David versprochen, sein Haus werde „Bestand haben“, *we-neeman* (וְנֶאְמַן, 2 Sam 7,16). Jeschajahu nimmt genau dieses Wort auf. Das Versprechen gilt, aber es ist kein Freibrief (Beuken).
 - *Oder ein Vorwurf?* So hören es andere.
-  - Ihr glaubt nicht, weil ihr selbst nicht zuverlässig seid: So Raschi, Ibn Esra, ähnlich Radak und Olam ha-Tanach.
+  - Ihr glaubt nicht, weil ihr selbst nicht zuverlässig seid: So Ibn Esra, ähnlich Olam ha-Tanach.
   - Man wird euch nicht treu sein: Auch das klingt mit, sagt Daʿat Mikra. Der König von Assyrien, dem Achas vertraut, kommt zu ihm „und bedrängt ihn und macht ihn nicht stark“ (2 Chr 28,20).
 - *Ein Echo:* Jehoschafat, ein Vorfahr des Achas, sagte vor einer Schlacht: „Vertraut auf den Ewigen, und ihr werdet Bestand haben“ (2 Chr 20,20). Es sind dieselben zwei Verben: *haaminu* (הַאֲמִינוּ) und *we-teamenu* (וְתֵאָמֵנוּ). Er meinte kein blindes Vertrauen, sondern eines, das ein Volk stark macht (Lau und Bin-Nun).
 - *Oder ganz praktisch?* Für Alter heißt der Satz wohl: Wenn Achas dem Propheten nicht traut und den beiden Königen nicht standhält, nimmt es mit ihm ein schlechtes Ende.
@@ -120,7 +120,7 @@ Es ist die Zeit um 734 v. Was im Krieg geschah, steht ausführlicher zu 2 Kön 1
 
 **12 Achas sagt: „Ich fordere nichts, und ich stelle den Ewigen nicht auf die Probe.“**
 - *Ist das nicht vorbildlich?* Es klingt so. Achas benutzt fast die Worte der Tora: „Stellt den Ewigen, euren Gott, nicht auf die Probe!“ (Dtn 6,16) Das Wort ist dasselbe: *anase* (אֲנַסֶּה) hier und *tenassu* (תְנַסּוּ) dort. Trotzdem wird der Prophet zornig. Warum?
-  - Er versteckt seinen Unglauben: So Radak und Daʿat Mikra. Vielleicht wollte er Jeschajahu sogar dabei ertappen, dass er etwas gegen die Tora verlangt.
+  - Er versteckt seinen Unglauben: So Daʿat Mikra. Vielleicht wollte er Jeschajahu sogar dabei ertappen, dass er etwas gegen die Tora verlangt.
   - Er hält Gott für zu schwach: So Ibn Esra. Achas denkt, Gott könne gar nicht geben, was er fordern würde.
   - Er will nicht, dass Gott durch ihn geehrt wird: So Raschi.
   - Er glaubt es nur zu gut: So Olam ha-Tanach. Achas weiß, dass das Zeichen kommen würde. Dann müsste er dem Propheten gehorchen, und das will er nicht. Man kennt das: Manche Frage stellt man lieber nicht, weil man die Antwort ahnt.
@@ -152,44 +152,44 @@ Es ist die Zeit um 734 v. Was im Krieg geschah, steht ausführlicher zu 2 Kön 1
   - Dagegen: Chiskijahu war fünfundzwanzig, als sein Vater starb, und der hatte nur sechzehn Jahre regiert (2 Kön 16,2; 18,2). Er war also schon neun, als Achas König wurde (Raschi, Ibn Esra, Radak).
   - Offen: Blenkinsopp findet die Jahreszahlen dieser Zeit so verwickelt, dass sie allein nichts entscheiden. Er weist darauf hin, was von Chiskijahu gesagt wird: „Der Ewige war mit ihm“ (2 Kön 18,7). Das klingt wie der Name dieses Kindes.
 - *Was heißt* alma *(עַלְמָה)?* „Junge Frau“. Das Wort sagt etwas über ihr Alter und nichts darüber, ob sie schon mit einem Mann zusammen war. Es ist die weibliche Form von *elem* (עֶלֶם), und so nennt Schaul den jungen David (1 Sam 17,56; Ibn Esra, Radak). In der Einzahl steht es sonst nur bei Riwka (Gen 24,43), bei Mosches Schwester (Ex 2,8) und in den Sprüchen, „der Weg eines Mannes bei einer jungen Frau“ (Spr 30,19).
-- *Eine Jungfrau, die ein Kind bekommt?* So hat man den Vers in einer anderen Religion gedeutet und auf jemanden bezogen, der Jahrhunderte später lebte. Jüdische Ausleger haben darauf seit dem Mittelalter geantwortet:
+- *Eine Jungfrau, die ein Kind bekommt?* So deutet ihn das Christentum: Der Vers sage die Geburt Jesu voraus, der mehr als 700 Jahre später lebte. Jüdische Ausleger haben darauf seit dem Mittelalter geantwortet:
   - Das Wort sagt es nicht: Für „Jungfrau“ hat das Hebräische ein eigenes Wort, *betula* (בְּתוּלָה). In der Geschichte von Riwka stehen beide. Wo es darauf ankommt, dass noch kein Mann sie berührt hat, sagt die Tora *betula* (Gen 24,16). Und die Frau in Spr 30,19 ist sicher keine Jungfrau (Ibn Esra, Radak, ebenso Alter).
   - Das Zeichen gilt Achas: Er hat *jetzt* Angst vor zwei Königen. Was hilft es ihm, wenn Jahrhunderte nach seinem Tod etwas geschieht? (Ibn Esra, Radak nach dem „Buch des Bundes“ seines Vaters Josef Kimchi)
   - Der Text nennt selbst die Frist: Bevor das Kind groß ist, liegt das Land der beiden Könige verlassen da (V. 16). Das war nach wenigen Jahren so.
   - Die griechische Übersetzung beweist es nicht: Die Septuaginta schreibt hier *parthenos* (παρθένος), und das versteht man meist als „Jungfrau“. Dasselbe Wort benutzt sie aber auch für Dina, nachdem Sichem ihr Gewalt angetan hatte (Gen 34,3). Es kann also auch einfach „Mädchen“ heißen. Daʿat Mikra vermutet, die Übersetzer hätten an Riwka gedacht, für die beide hebräischen Wörter gebraucht werden. Aquila, Symmachus und Theodotion, die den hebräischen Text später neu übersetzten, schrieben alle drei *neanis* (νεᾶνις), „junge Frau“.
-  - Heute ist das kaum noch strittig: Daʿat Mikra bemerkt, dass auch angesehene Gelehrte aus jener Religion den Weisen Israels hier recht geben. Beuken und Blenkinsopp sagen es ebenso: Das hebräische Wort meint keine Geburt durch eine Jungfrau.
+  - Heute ist das kaum noch strittig: Daʿat Mikra bemerkt, dass auch angesehene christliche Gelehrte den Weisen Israels hier recht geben. Beuken und Blenkinsopp sagen es ebenso: Das hebräische Wort meint keine Geburt durch eine Jungfrau.
 - *Redet der Vers vom Messias?* Nein, sagt Olam ha-Tanach. Das Kind in 9,5 trägt solche Züge, dieses hier nicht. Es soll zeigen, dass Gott sein Volk auch in schweren Jahren nicht verlässt.
 - *Wer gibt den Namen?* *We-karat* (וְקָרָאת) kann eine seltene, alte Form für „sie wird nennen“ sein (Daʿat Mikra) oder „du sollst nennen“. Beuken bevorzugt das zweite: Dann müsste ausgerechnet Achas, der nicht glaubt, sein Kind „Gott ist mit uns“ nennen. Auch die Septuaginta liest „du“ (καλέσεις). Die große Jesajarolle hat *we-kara* (וקרא), „und er wird nennen“ oder „man wird ihn nennen“.
 - *Ein Wort oder zwei?* In unserem Text steht *Immanu El* in zwei Wörtern (עִמָּנוּ אֵל), in der großen Jesajarolle in einem (עמנואל). Ist es ein Name oder ein Satz? In 8,10 ist es sicher ein Satz: „denn Gott ist mit uns“. Hier ist es ein Name, der ein Satz ist.
 
 **15 „Rahm und Honig wird er essen, wenn er versteht, das Schlechte abzulehnen und das Gute zu wählen.“**
 - *Gutes oder schlechtes Essen?* *Chemʾa u-dewasch* (חֶמְאָה וּדְבַשׁ), „Rahm und Honig“.
-  - Ein Versprechen: Beides ist weich und süß, wie kleine Kinder es mögen. Wenn der Junge entwöhnt wird, gibt es wieder reichlich zu essen (Raschi, Daʿat Mikra). Auch Alter liest es so. Nur dauert dieser Überfluss nicht lange, denn das Unglück aus V. 17 beendet ihn.
+  - Ein Versprechen: Beides ist weich und süß, wie kleine Kinder es mögen. Wenn der Junge entwöhnt wird, gibt es wieder reichlich zu essen (Daʿat Mikra). Auch Alter liest es so. Nur dauert dieser Überfluss nicht lange, denn das Unglück aus V. 17 beendet ihn.
   - Ein Notessen: Rahm und Honig bekommt man auch ohne Felder, von ein paar Tieren und von wilden Bienen. Wer nur davon lebt, hat kein Brot mehr (Beuken, vgl. V. 22). Dann kündigt sich hier schon an, dass die Rettung nicht das Ende der Not ist.
   - Das Zeichen selbst: So Ibn Esra. Neugeborene essen so etwas nicht. Dieses schon.
 - *Was heißt „Schlechtes ablehnen und Gutes wählen“?*
-  - Beim Essen: Ein kleines Kind spuckt aus, was bitter ist (Ibn Esra, Radak, Daʿat Mikra). Dann ist es ungefähr zwei Jahre alt.
+  - Beim Essen: Ein kleines Kind spuckt aus, was bitter ist (Ibn Esra, Daʿat Mikra). Dann ist es ungefähr zwei Jahre alt.
   - Im Leben: Es weiß, was recht und unrecht ist. Beuken hört darin, was von Davids Haus verlangt wird. Dem Volk wurde schon am Anfang des Buches vorgeworfen, dass es „nicht versteht“ (1,3).
 
 **16 „Denn bevor der Junge versteht, das Schlechte abzulehnen und das Gute zu wählen, wird das Land verlassen sein, vor dessen beiden Königen dir graut.“**
-- *Wie lange also?* Höchstens drei Jahre: die Schwangerschaft und die Zeit, in der das Kind gestillt wird (Daʿat Mikra, ebenso Radak). Ibn Esra lässt auch eine längere Frist zu.
+- *Wie lange also?* Höchstens drei Jahre: die Schwangerschaft und die Zeit, in der das Kind gestillt wird (Daʿat Mikra). Ibn Esra lässt auch eine längere Frist zu.
 - *Traf es ein?* Ja. Im Jahr 732 v. nahm Tiglat-Pileser III. Damaskus ein, und Rezin starb (2 Kön 16,9). Pekach wurde um dieselbe Zeit ermordet, und Israel verlor Galiläa und Gilead (2 Kön 15,29–30). Das steht auch in assyrischen Texten (Lau und Bin-Nun).
 - *Vorher waren es fünfundsechzig Jahre, jetzt sind es drei?* Lau und Bin-Nun erklären es so: Eine Frist von „weniger als einem Menschenleben“ hatte Achas nicht beruhigt. Also wird der Prophet deutlicher. Efrajims Ende als Volk (V. 8) und die Verwüstung seines Landes (V. 16) sind auch nicht dasselbe.
 - *Was heißt „verlassen“?* *Teasew ha-adama* (תֵּעָזֵב הָאֲדָמָה), „der Boden wird verlassen“. So hatte Gott es schon in der Berufung gesagt: „Groß wird die Verlassenheit im Land“, *ha-asuwa* (הָעֲזוּבָה, 6,12; Daʿat Mikra).
 
 **17 „Der Ewige wird über dich, dein Volk und dein Vaterhaus Tage bringen, wie sie nicht gekommen sind, seit Efrajim sich von Jehuda trennte: den König von Assyrien!“**
 - *Kippt hier die Botschaft?* Bis jetzt war alles Trost. Die letzten Worte des Satzes sind ein Schock: *et melech Aschur* (אֵת מֶלֶךְ אַשּׁוּר). Der Retter, den Achas sich gekauft hat, ist das Unglück.
-  - Eine Drohung: So die meisten. Wer Assyrien ruft, bekommt Assyrien. Raschi, Radak und Ibn Esra denken an Sanherib, der unter Chiskijahu alle Städte Jehudas außer Jerusalem einnahm (701 v.).
+  - Eine Drohung: So die meisten. Wer Assyrien ruft, bekommt Assyrien. Ibn Esra denkt an Sanherib, der unter Chiskijahu alle Städte Jehudas außer Jerusalem einnahm (701 v.).
   - Trost und Drohung zugleich: So Daʿat Mikra. Efrajim wird verschwinden, und Israel hat wieder nur einen König. Zugleich ist es eine Katastrophe für das ganze Volk, denn es sind Brüder. Und nach Efrajim kommt Jehuda an die Reihe.
 - *Warum ausgerechnet die Trennung Efrajims?* Die Teilung des Reiches nach Schlomos Tod war zweihundert Jahre her (1 Kön 12). Sie galt noch immer als das schlimmste Unglück, an das man sich erinnerte (Olam ha-Tanach). Wie passend: Gerade steht Efrajim mit einem Heer vor der Stadt.
-- *Warum „dein Vaterhaus“ und nicht „dein Sohn“?* Weil Chiskijahu gemeint ist, und der war ein Gerechter. Der Prophet wollte seinen Namen nicht in eine Drohung hineinziehen (Raschi, Radak).
+- *Warum „dein Vaterhaus“ und nicht „dein Sohn“?* Weil Chiskijahu gemeint ist, und der war ein Gerechter. Der Prophet wollte seinen Namen nicht in eine Drohung hineinziehen (Raschi).
 
 **18–19 An jenem Tag pfeift der Ewige der Fliege am Ende der Nilarme Ägyptens und der Biene im Land Assyrien. Sie kommen und lassen sich alle nieder in den Schluchten, in den Felsspalten, in allem Dornengestrüpp und an allen Tränken.**
 Ab hier folgen vier Bilder, und jedes beginnt mit „an jenem Tag“ (V. 18, 20, 21, 23). Sie malen aus, was der König von Assyrien bringt.
 - *Gott pfeift?* *Jischrok* (יִשְׁרֹק) heißt „er pfeift“, wie ein Hirte seinen Tieren oder ein Offizier seinen Leuten. Die Großmächte meinen, sie handeln aus eigenem Willen. In Wahrheit genügt ein Pfiff (Daʿat Mikra, vgl. 5,26).
 - *Warum Fliege und Biene?* Beide kommen in Schwärmen und kriechen in jeden Winkel. Man entkommt ihnen nicht.
   - Fliegen, *sewuw* (זְבוּב), gehören zu den Sümpfen am Nil. Bienen, *dewora* (דְּבוֹרָה), gibt es in Assyriens Bergen und Wäldern (Daʿat Mikra).
-  - Die Fliege belästigt, die Biene sticht. Raschi sieht hier ein großes Heer und starke Krieger. Lau und Bin-Nun lesen daraus eine Warnung: Wer auf Ägypten setzt, setzt auf eine Fliege.
+  - Die Fliege belästigt, die Biene sticht. Lau und Bin-Nun lesen daraus eine Warnung: Wer auf Ägypten setzt, setzt auf eine Fliege.
   - In Ägypten war ein stechendes Insekt das Zeichen des Königs. Jeschajahu dreht es um: Ägypten ist nur noch die Fliege (Lau und Bin-Nun).
 - *Was hat Ägypten hier zu suchen?* Es kämpfte mit Assyrien um das Land dazwischen, und Jehuda wurde zum Schlachtfeld (Olam ha-Tanach). Nach einer anderen Ansicht ist mit beiden Bildern nur Assyrien gemeint (bei Daʿat Mikra).
 - *„Sie lassen sich nieder“:* *We-nachu* (וְנָחוּ) ist dasselbe Wort wie in V. 2. Dort hatte sich Aram „niedergelassen“, und Achas zitterte. Jetzt kommt etwas, das wirklich Grund zum Zittern gibt (Beuken).
@@ -208,7 +208,7 @@ Ab hier folgen vier Bilder, und jedes beginnt mit „an jenem Tag“ (V. 18, 20,
 
 **21–22 An jenem Tag hält sich jeder eine junge Kuh und zwei Schafe. Weil sie so viel Milch geben, isst er Rahm. Ja, Rahm und Honig isst jeder, der im Land übrig ist.**
 - *Ist das ein Segen oder ein Fluch?* Darüber gehen die Meinungen weit auseinander.
-  - Ein Segen: So Raschi, Radak und Daʿat Mikra. Nach dem Krieg ist genug für alle da, und schon ein paar Tiere machen eine Familie satt. „Er hält am Leben“, *jechaje* (יְחַיֶּה), klingt freundlich. Und was in V. 15 einem einzigen Kind versprochen war, bekommen jetzt alle.
+  - Ein Segen: So Daʿat Mikra. Nach dem Krieg ist genug für alle da, und schon ein paar Tiere machen eine Familie satt. „Er hält am Leben“, *jechaje* (יְחַיֶּה), klingt freundlich. Und was in V. 15 einem einzigen Kind versprochen war, bekommen jetzt alle.
   - Ein Fluch: So Luzzatto, Olam ha-Tanach und Beuken. Eine Kuh und zwei Schafe sind alles, was blieb, und davor und danach reden die Verse vom Unglück. Die Tiere geben viel Milch, weil auf den verlassenen Feldern überall Gras wächst. Brot und Wein gibt es nicht mehr.
   - Ein bitterer Scherz: So Alter. Es *klingt* nach Überfluss wie beim Kind in V. 15. Doch gleich danach kommen nur Dornen. Gemeint ist: Sie leben von dem, was übrig blieb, und können nichts mehr anbauen.
   - Beides: So Lau und Bin-Nun. Es liegt Ironie darin. Weinberge und Felder sind verwildert, doch das Land ernährt die wenigen noch immer. Es fließt von Milch und Honig, auch ohne den Menschen.

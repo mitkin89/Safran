@@ -63,7 +63,7 @@ Es ist der Feldzug des Jahres 701 v. Warum hier vom vierzehnten Jahr die Rede is
 
 **5 „Ich dachte mir: Bloßes Gerede der Lippen! Rat und Kraft für den Krieg? Nun, auf wen verlässt du dich, dass du dich gegen mich empörst?“**
 - *„Ich“ oder „du“?* Hier steht *amarti* (אָמַרְתִּי), „ich dachte“. In 2 Kön 18,20 steht *amarta* (אָמַרְתָּ), „du dachtest“, und so liest auch die große Jesajarolle aus Qumran.
-  - „Ich“: Dann erzählt Sanherib von sich. Als ich hörte, dass du zum Krieg rüstest, hielt ich es für leeres Gerede. Jetzt sehe ich, dass du es ernst meinst (Daʿat Mikra, ähnlich Raschi).
+  - „Ich“: Dann erzählt Sanherib von sich. Als ich hörte, dass du zum Krieg rüstest, hielt ich es für leeres Gerede. Jetzt sehe ich, dass du es ernst meinst (Daʿat Mikra).
   - „Du“: Dann verspottet er Chiskijahu. Du glaubst wohl, mit Worten könne man Krieg führen (Daʿat Mikra). Radak denkt dabei an Chiskijahus Gebet.
 - *Ein gestohlenes Thema:* „Rat“, *eza* (עֵצָה), und „Kraft“, *gewura* (hier וּגְבוּרָה), sind zwei Lieblingswörter Jeschajahus. Auch er sagt, dass menschlicher Rat nichts ausrichtet, doch er stellt Gottes Rat dagegen (8,10; 14,26–27; 28,29; 30,1.15). Sanherib setzt sich selbst an diese Stelle (nach Beuken und Blenkinsopp).
 
@@ -85,7 +85,7 @@ Es ist der Feldzug des Jahres 701 v. Warum hier vom vierzehnten Jahr die Rede is
 
 **8 „Nun also, wette doch mit meinem Herrn, dem König von Assyrien: Zweitausend Pferde gebe ich dir. Kannst du Reiter daraufsetzen?“**
 Ab hier spricht der Raw-Schake für sich selbst und sagt „mein Herr“ (Daʿat Mikra, Beuken).
-- *Wette oder Bündnis?* *Hitarew* (הִתְעָרֶב) lässt beides zu. Entweder: Gib ein Pfand, wir wollen sehen, wer recht hat (Raschi, Alter). Oder: Tu dich mit meinem Herrn zusammen, dann bekommst du Pferde, auf die du bei Ägypten vergeblich wartest (Luzzatto und eine andere Ansicht bei Daʿat Mikra; Beuken neigt dazu). Spott ist es so oder so.
+- *Wette oder Bündnis?* *Hitarew* (הִתְעָרֶב) lässt beides zu. Entweder: Gib ein Pfand, wir wollen sehen, wer recht hat (Alter). Oder: Tu dich mit meinem Herrn zusammen, dann bekommst du Pferde, auf die du bei Ägypten vergeblich wartest (Luzzatto und eine andere Ansicht bei Daʿat Mikra; Beuken neigt dazu). Spott ist es so oder so.
 - *Warum gerade Pferde?* Weil Jehuda sie haben wollte. Der Prophet hatte es getadelt: „Weh denen, die nach Ägypten hinabziehen und sich auf Pferde stützen!“ (31,1; vgl. 2,7; 30,16; Beuken)
 
 **9 „Wie willst du da auch nur einen einzigen Statthalter abweisen, einen der geringsten Diener meines Herrn? Und doch verlässt du dich auf Ägypten, auf Wagen und Reiter!“**

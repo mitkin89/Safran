@@ -46,7 +46,7 @@ Noch einmal ruft Jeschajahu Wehe über alle, die in Ägypten Hilfe suchen. Pferd
 **4 Denn so hat der Ewige zu mir gesprochen: Wie der Löwe knurrt, der junge Löwe über seiner Beute, wenn man eine ganze Schar Hirten gegen ihn zusammenruft, wie er vor ihrem Geschrei nicht erschrickt und sich vor ihrem Lärm nicht duckt, so steigt der Ewige der Heerscharen herab, um zu kämpfen auf dem Berg Zion und auf seinem Hügel.**
 - *Wer ist wer in diesem Bild?* Der Löwe ist Gott, so viel ist den meisten klar. Und die Beute?
   - Jerusalem: So Beuken und Blenkinsopp. Die Stadt gehört Gott, und niemand reißt sie ihm aus den Zähnen. Für Beuken liegt in dem Bild beides, Strafe und Schutz.
-  - Die Belagerer: So Daʿat Mikra und Radak. Gott stürzt sich auf das Heer vor der Stadt.
+  - Die Belagerer: So Daʿat Mikra. Gott stürzt sich auf das Heer vor der Stadt.
   - Alles umgekehrt: So eine andere Erklärung bei Daʿat Mikra. Der Löwe ist Assyrien, die Beute Jerusalem, und die Hirten sind die Ägypter. Sie kommen zu Hilfe, trauen sich aber nicht heran und machen nur Lärm. Dann muss Gott selbst herabsteigen.
 - *Und die Hirten?* Im alten Orient nannten sich Könige gern „Hirten“. Darum passen sie gut zu Assyrien, das Gott die Stadt streitig macht (Beuken).
 - *Wie klingt ein Löwe, der frisst?* *Jehge* (יֶהְגֶּה) ist ein tiefes, dumpfes Grollen. Olam ha-Tanach meint, ein Löwe brüllt sogar, *bevor* er zuschlägt. Er ist so stark, dass er sich nicht anschleichen muss. So kündigt auch Gott lange vorher an, was er tun wird. In Schomron fand man eine Elfenbeinschnitzerei, auf der ein Löwe einem Stier in den Hals beißt.
@@ -60,8 +60,8 @@ Noch einmal ruft Jeschajahu Wehe über alle, die in Ägypten Hilfe suchen. Pferd
 - *Vom Löwen zum Vogel?* Der Wechsel ist Absicht. Den Feinden gegenüber ist Gott furchtlos, den Seinen gegenüber sanft (Alter). Schnell und stark zugleich, so verbindet es Radak im Namen eines Älteren aus seiner Familie: Der Engel, der Assyriens Heer schlug, war stark wie ein Löwe und schnell wie ein Vogel.
 - *Was tun die Vögel?* *Ke-zipporim afot* (כְּצִפֳּרִים עָפוֹת). Sie kreisen über dem Nest, fliegen hin und her und lassen es nicht aus den Augen (Olam ha-Tanach, Daʿat Mikra). So beschreibt Mosche Gott: wie einen Adler, der über seinen Jungen schwebt (Dtn 32,11). Das hebräische Wort für die fliegenden Vögel ist hier weiblich. Es sind Mütter (vgl. Beuken).
 - *Was hat das mit Pessach zu tun?* *Pasoach* (פָּסֹחַ) ist das Wort, von dem *Pessach* kommt: „Der Ewige geht an der Tür vorüber“, *u-fasach* (וּפָסַח, Ex 12,23). Was heißt es eigentlich?
-  - „Hüpfen“: So Raschi zuerst und Luzzatto. Vögel springen von Ast zu Ast um ihre Jungen herum.
-  - „Schonen“: So eine zweite Erklärung Raschis. Daʿat Mikra hält beides für mitgemeint.
+  - „Hüpfen“: So Luzzatto. Vögel springen von Ast zu Ast um ihre Jungen herum.
+  - „Schonen“: So eine Erklärung bei Raschi. Daʿat Mikra hält beides für mitgemeint.
   - „Abwehren“: So Beuken nach neuerer Forschung. Der Vogel vertreibt andere, die ihm nehmen wollen, was ihm gehört.
   - Ein Hinweis: So Daʿat Mikra. Gott wird Jerusalem vor Sanherib retten wie damals Israel in Ägypten.
 - *Der Vogel im Käfig:* Sanherib ließ schreiben, er habe Chiskijahu in Jerusalem eingeschlossen „wie einen Vogel im Käfig“. Lau und Bin-Nun stellen Jeschajahus Bild dagegen: ein Vogel, der frei über der Stadt fliegt und sie beschützt (siehe zu 2 Kön 19,34).
@@ -85,13 +85,11 @@ Noch einmal ruft Jeschajahu Wehe über alle, die in Ägypten Hilfe suchen. Pferd
 - *„Eine Sünde“:* *Chet* (חֵטְא) steht als letztes Wort im Satz. Ibn Esra: Eine größere gibt es nicht. Luzzatto versteht es als „zu eurem Schaden“.
 
 **8 Assyrien fällt durch ein Schwert, das keines Mannes ist. Ein Schwert, das keines Menschen ist, frisst es. Es flieht vor dem Schwert, und seine jungen Krieger werden Zwangsarbeiter.**
-- *Wessen Schwert ist es dann?* *Cherew lo isch* (חֶרֶב לֹא־אִישׁ). Der Prophet sagt nur, wessen es *nicht* ist. Es ist Gottes Schwert (Daʿat Mikra, Luzzatto) oder das seines Engels (Ibn Esra, Radak), und wahrscheinlich ist eine Seuche gemeint (Daʿat Mikra, Luzzatto). So erzählt es Kapitel 37: In einer Nacht stirbt das Heer durch den Engel des Ewigen (37,36). Alter erinnert auch an die Aramäer vor Schomron, die nachts plötzlich davonliefen, ohne dass jemand gegen sie kämpfte (2 Kön 7,6–7).
+- *Wessen Schwert ist es dann?* *Cherew lo isch* (חֶרֶב לֹא־אִישׁ). Der Prophet sagt nur, wessen es *nicht* ist. Es ist Gottes Schwert (Daʿat Mikra, Luzzatto) oder das seines Engels (Ibn Esra), und wahrscheinlich ist eine Seuche gemeint (Daʿat Mikra, Luzzatto). So erzählt es Kapitel 37: In einer Nacht stirbt das Heer durch den Engel des Ewigen (37,36). Alter erinnert auch an die Aramäer vor Schomron, die nachts plötzlich davonliefen, ohne dass jemand gegen sie kämpfte (2 Kön 7,6–7).
   - „Mensch und nicht Gott“ war Ägypten in V. 3. „Nicht Mensch“ ist das Schwert, das Assyrien trifft. Israel braucht also keinen Menschen dazu, weder als Helfer noch als Sieger (Beuken).
   - Micha erwartete es anders: Führer Israels werden Assyrien „mit dem Schwert“ regieren (Mi 5,4–5). Zwei Propheten derselben Zeit streiten hier, wie viel der Mensch zu seiner Rettung selbst tun muss (Lau und Bin-Nun).
 - *Assyrien fällt und flieht trotzdem noch?* Die Reste fliehen, sagt Daʿat Mikra. Wenn Israel und seine Nachbarn sehen, dass Assyrien geschlagen ist, stehen sie auf und verfolgen den Rest. Luzzatto denkt an die Zeit danach: Assyrien erholt sich nicht mehr und verliert gegen andere Völker.
-- *Was wird aus den Kriegern?* *La-mas* (לָמַס).
-  - Zwangsarbeiter: So Daʿat Mikra, Alter und Beuken. Dasselbe Wort steht für die Fronvögte in Ägypten, *sare missim* (שָׂרֵי מִסִּים, Ex 1,11).
-  - Sie zerschmelzen vor Angst: So Radak, der es von „schmelzen“, *mas*, ableitet.
+- *Was wird aus den Kriegern?* *La-mas* (לָמַס) heißt: Sie werden Zwangsarbeiter (Daʿat Mikra, Alter, Beuken). Dasselbe Wort steht für die Fronvögte in Ägypten, *sare missim* (שָׂרֵי מִסִּים, Ex 1,11).
 - *Der Klang:* „Schwert“, *cherew* (חֶרֶב), steht dreimal im Vers. Danach folgen die „jungen Krieger“, *u-wachuraw* (וּבַחוּרָיו), mit ganz ähnlichen Lauten (Beuken).
 - *Eine andere Lesart:* In der großen Jesajarolle und in der Septuaginta flieht Assyrien „nicht vor dem Schwert“ (οὐκ ἀπὸ προσώπου μαχαίρας). Das hängt an einem Wort, das man gleich ausspricht: *lo* mit Waw (לוֹ), wie in unserem Text, heißt „für sich“, *lo* mit Alef (לֹא) heißt „nicht“. Dann fliehen sie, ohne dass ein Schwert sie verfolgt.
 - *Spätere Leser:* In der Kriegsrolle aus Qumran wird der Vers auf die Feinde der eigenen Zeit bezogen, die sogenannten Kittäer, nach Daʿat Mikra die Römer. Das Wort „Assyrien“ steht dort also für die Weltmacht der eigenen Tage.
@@ -102,12 +100,12 @@ Noch einmal ruft Jeschajahu Wehe über alle, die in Ägypten Hilfe suchen. Pferd
   - Alles, worauf er sich verließ: So Luzzatto, und Alter mit einem Vielleicht. Es zerfällt ihm.
   - Seine Festung daheim: So Radak. Er rennt bis dorthin, weil er sich nirgends sonst sicher fühlt. Ibn Esra: Er rennt sogar daran vorbei.
 - *Wovor erschrecken die Fürsten?* *Mi-nes* (מִנֵּס).
-  - Vor der Fahne eines Feindes: So Daʿat Mikra, Radak und Alter. Sie sind so verstört, dass jede Fahne sie in Panik bringt.
+  - Vor der Fahne eines Feindes: So Daʿat Mikra und Alter. Sie sind so verstört, dass jede Fahne sie in Panik bringt.
   - Vor dem Wunder: So Raschi, denn *nes* heißt später auch „Wunder“.
   - Oder sie verlassen ihre eigene Fahne: So Beuken.
 - *Feuer und Ofen?* *Ur* (אוּר) und *tannur* (תַנּוּר).
   - Der Altar: So Ibn Esra, Daʿat Mikra, Olam ha-Tanach und Beuken. In Jerusalem brennt Gottes Feuer und geht nicht aus. Darum ist die Stadt kein Ort, den man einfach einnimmt.
-  - Ein Feuer für die Feinde: So Raschi, Luzzatto und Alter. Assyrien glaubte, die Stadt eingeschlossen zu haben. Drinnen aber glühte ein Ofen, an dem man sich verbrennt (vgl. 30,33).
+  - Ein Feuer für die Feinde: So Luzzatto und Alter. Assyrien glaubte, die Stadt eingeschlossen zu haben. Drinnen aber glühte ein Ofen, an dem man sich verbrennt (vgl. 30,33).
   - Beides: So das Targum. Licht für alle, die nach der Tora leben, und ein glühender Ofen für die, die sein Wort übertreten.
   - Rauch und Fackel: Daʿat Mikra erinnert auch an den „rauchenden Ofen“ beim Bund mit Awraham (Gen 15,17).
 - *Eine andere Lesart:* Die Septuaginta endet mit einem Glückwunsch: „Glücklich, wer in Zion Nachkommen hat und Verwandte in Jerusalem!“ (μακάριος ὃς ἔχει ἐν σιων σπέρμα …) Dort ist aus dem Ofen eine Familie geworden.

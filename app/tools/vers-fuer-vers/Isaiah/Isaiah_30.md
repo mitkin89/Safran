@@ -26,12 +26,12 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 - *Was heißt „einen Guss gießen“?* *We-li-nsoch massecha* (וְלִנְסֹךְ מַסֵּכָה) ist schwierig. Das Wort steht sonst oft für ein gegossenes Götterbild.
   - Einen Plan fertigstellen: So Luzzatto und Daʿat Mikra. Wie ein Künstler Metall in eine Form gießt, so formen sie ihren Plan, und sie halten ihn für ein Meisterstück.
   - Ein Bündnis schließen: So Beuken, und schon die Septuaginta übersetzt „Bündnisse“ (συνθήκας). Der Ausdruck kommt vom Trankopfer, das man bei Verträgen ausgoss. Hier denke aber niemand mehr an das Opfer, meint Beuken.
-  - Eine Decke suchen: So Blenkinsopp und als eine Möglichkeit Radak. Dann ist es dasselbe wie der „Schatten Ägyptens“ in V. 2.
-  - Einen Herrscher einsetzen: So das Targum und Raschi. Sie machen den Pharao zu ihrem König.
+  - Eine Decke suchen: So Blenkinsopp. Dann ist es dasselbe wie der „Schatten Ägyptens“ in V. 2.
+  - Einen Herrscher einsetzen: So das Targum. Sie machen den Pharao zu ihrem König.
   - Ein Götzenbild gießen: So Alter, und auch Olam ha-Tanach hält es für möglich. Vielleicht gehörten für den Propheten fremde Bündnisse und fremde Götter zusammen (Alter).
 - *„Schuld auf Schuld“:* *Sefot chattat al chattat* (סְפוֹת חַטָּאת עַל־חַטָּאת).
   - Die Reise nach Ägypten zieht weitere Schuld nach sich, etwa den Götzendienst dort (Daʿat Mikra).
-  - Oder sie kommt zu dem hinzu, was schon war (Radak, eine zweite Erklärung bei Daʿat Mikra).
+  - Oder sie kommt zu dem hinzu, was schon war (eine zweite Erklärung bei Daʿat Mikra).
 
 **2 Sie machen sich auf, nach Ägypten hinabzuziehen, und meinen Mund haben sie nicht gefragt. Stark sein wollen sie durch die Festung des Pharao, sich bergen im Schatten Ägyptens.**
 - *Warum hätten sie fragen sollen?* Die Könige Israels fragten vor einem Krieg oder einem Vertrag gewöhnlich einen Propheten. Diesmal nicht.
@@ -48,18 +48,18 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 
 **4–5 Schon stehen seine Fürsten in Zoan, und seine Boten kommen bis Hanes. Doch jeder wird beschämt durch ein Volk, das ihnen nichts nützt: keine Hilfe und kein Nutzen, nur Schande und dazu noch Spott.**
 - *Wessen Fürsten?*
-  - Die eigenen Gesandten: So Radak, Daʿat Mikra und Alter. Dann klingt der Satz spöttisch: „Welch ein Erfolg! In Zoan sind sie gewesen, sogar bis Hanes sind sie gekommen!“ (Daʿat Mikra) Raschi denkt auch hier an die Boten des Königs Hoschea.
+  - Die eigenen Gesandten: So Daʿat Mikra und Alter. Dann klingt der Satz spöttisch: „Welch ein Erfolg! In Zoan sind sie gewesen, sogar bis Hanes sind sie gekommen!“ (Daʿat Mikra)
   - Die Leute des Pharao: So Beuken. Er schickt sie den Gästen entgegen. Ägypten ist also gesprächsbereit. Das sieht nach Erfolg aus, doch es bleibt beim Reden (V. 5).
 - *Wo liegen die Orte?* Zoan ist Tanis im östlichen Nildelta. In dessen Gegend geschahen nach einem Psalm die Wunder des Auszugs (Ps 78,12). Beuken nennt das eine Ironie: Dort sucht Israel jetzt Hilfe. Hanes ist nicht sicher bestimmt.
   - Herakleopolis in Mittelägypten, rund 120 Kilometer südlich vom heutigen Kairo: So Olam ha-Tanach, ähnlich Luzzatto, Daʿat Mikra und Blenkinsopp. Die Stadt war einst Hauptstadt und verehrte einen Gott mit Widderkopf.
   - Ein Ort gleichen Namens am Ostrand des Deltas: So Beuken. Dann trafen sich beide Seiten nahe der Grenze.
-  - Tachpanches, eine andere Grenzstadt: So das Targum und Raschi. Daʿat Mikra hält das für falsch: Nach dem fernen Zoan wäre die Grenze keine Steigerung mehr.
+  - Tachpanches, eine andere Grenzstadt: So das Targum. Daʿat Mikra hält das für falsch: Nach dem fernen Zoan wäre die Grenze keine Steigerung mehr.
 - *Ein Wort, das man riecht:* Geschrieben steht *hiwʾisch* (הבאיש), „stinkend machen“, gelesen wird *howisch* (הֹבִישׁ), „beschämt werden“. Daʿat Mikra hört beides: Von der ganzen Sache geht ein übler Geruch aus. Luzzatto bleibt beim Geschriebenen: Auch in Ägypten ist alles verdorben. Einer seiner Schüler dachte dabei an den Nil, der manchmal stinkt.
 - *Eine andere Lesart:* In der großen Jesajarolle steht *kala ba-esch* (כלה באש), etwa „vernichtet im Feuer“. Es sind fast dieselben Buchstaben, nur anders getrennt.
 
 **6 Spruch über die Lasttiere im Negev. Durch ein Land der Not und der Enge, wo Löwin und Löwe brüllen, wo die Viper liegt und die fliegende Schlange, tragen sie auf dem Rücken der Esel ihr Vermögen, auf dem Höcker der Kamele ihre Schätze zu einem Volk, das nichts nützt.**
-- *Was für ein seltsamer Titel?* *Massa* (מַשָּׂא) steht in den Kapiteln 13–23 über den Sprüchen gegen fremde Völker. Es heißt aber auch „Last“. Hier trifft beides zu: Der Spruch gilt den Tieren, die die Last schleppen (Beuken, Blenkinsopp). Es klingt, als wollte der Prophet jetzt den Eseln weissagen (Luzzatto). Ibn Esra und Radak denken an andere Tiere: Die Löwen und Schlangen der Wüste werden angekündigt, die unterwegs über die Boten herfallen.
-- *Wozu die Schätze?* Als Geschenk oder, deutlicher gesagt, als Bestechung, damit Ägypten Soldaten schickt (Daʿat Mikra, Alter). Man riskiert sein Leben und bezahlt noch dafür. Raschi hört, wie die Leute spotten: Schaut sie euch an!
+- *Was für ein seltsamer Titel?* *Massa* (מַשָּׂא) steht in den Kapiteln 13–23 über den Sprüchen gegen fremde Völker. Es heißt aber auch „Last“. Hier trifft beides zu: Der Spruch gilt den Tieren, die die Last schleppen (Beuken, Blenkinsopp). Es klingt, als wollte der Prophet jetzt den Eseln weissagen (Luzzatto). Ibn Esra denkt an andere Tiere: Die Löwen und Schlangen der Wüste werden angekündigt, die unterwegs über die Boten herfallen.
+- *Wozu die Schätze?* Als Geschenk oder, deutlicher gesagt, als Bestechung, damit Ägypten Soldaten schickt (Daʿat Mikra, Alter). Man riskiert sein Leben und bezahlt noch dafür.
 - *Warum gehen sie durch die Wüste?* An der Küste gibt es eine leichtere Straße. Vielleicht sollte die Reise geheim bleiben (Blenkinsopp, vgl. 29,15).
 - *Rückwärts durch die Geschichte:* Auf dem Weg aus Ägypten zog Israel durch die Wüste „mit Giftschlangen“ (Dtn 8,15). Jetzt gehen sie denselben Weg in die falsche Richtung (Lau und Bin-Nun, Daʿat Mikra).
 - *Gab es fliegende Schlangen?* *Saraf meofef* (שָׂרָף מְעוֹפֵף).
@@ -71,9 +71,9 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 
 **7 Ägypten: Wind und Leere ist seine Hilfe. Darum nenne ich es „Rahaw, der Großtuer, der sitzen bleibt“.**
 - *Was bedeutet der Spottname?* Drei Wörter, und jeder liest sie anders: *rahaw hem schawet* (רַהַב הֵם שָׁבֶת).
-  - „Großmäuler, die nichts tun“: So Raschi und Daʿat Mikra. *Rahaw* (רַהַב) kommt von „frech, überheblich sein“. Daʿat Mikra hält den Satz für ein Sprichwort über Angeber. Der Prophet wählte es, weil *Rahaw* zugleich ein Beiname Ägyptens war.
+  - „Großmäuler, die nichts tun“: So Daʿat Mikra. *Rahaw* (רַהַב) kommt von „frech, überheblich sein“. Daʿat Mikra hält den Satz für ein Sprichwort über Angeber. Der Prophet wählte es, weil *Rahaw* zugleich ein Beiname Ägyptens war.
   - „Das Ungeheuer, das still sitzt“: So Beuken, Blenkinsopp und Olam ha-Tanach. Rahaw heißt auch ein Meeresungeheuer, das Gott besiegt hat (51,9; Ps 89,11), und in Ps 87,4 ist es ein Name für Ägypten. Vom schrecklichen Drachen am Nil ist nur noch ein Tier geblieben, das nicht aufsteht.
-  - „Ihre Stärke ist das Sitzen“: So Ibn Esra und Radak. Dann ist Jerusalem gemeint. Stark ist, wer daheim bleibt. Das passt zu V. 15.
+  - „Ihre Stärke ist das Sitzen“: So Ibn Esra. Dann ist Jerusalem gemeint. Stark ist, wer daheim bleibt. Das passt zu V. 15.
   - „Eile, die Müßiggang ist“: So Luzzatto. Er hält es für eine Redensart über Leute, die sich sehr beeilen und nichts erreichen. Gemeint sind die Gesandten.
 - *Der Klang:* „Sitzen bleiben“, *schawet* (שָׁבֶת), hat dieselben Buchstaben wie „Schande“, *boschet* (בֹּשֶׁת, V. 3 und 5), nur in anderer Folge. Weil Ägypten sitzt, steht Jehuda beschämt da (Beuken).
 - *Ein Wort oder zwei?* Die große Jesajarolle schreibt die ersten beiden Wörter zusammen (רהבהם), etwa „ihr Rahaw“ oder „ihre Stärke“. Dass es ein einziges Wort sein müsste, fand Luzzatto auch in einem handschriftlichen Werk vermutet.
@@ -82,11 +82,11 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 **8 Jetzt geh, schreib es vor ihnen auf eine Tafel und ritze es in ein Buch! Es soll bleiben für einen späteren Tag, für immer, bis in Ewigkeit.**
 - *Warum schreiben?* Die Leute von heute wollen nicht hören. Also redet der Prophet mit denen von morgen (Daʿat Mikra). Wenn alles eingetroffen ist, soll niemand behaupten können, das habe keiner gewusst (Olam ha-Tanach). So war es schon einmal: Nachdem Achas nicht gehört hatte, versiegelte Jeschajahu seine Worte bei den Schülern (8,16; Blenkinsopp).
 - *Was genau wird geschrieben?*
-  - Die ganze Rede gegen das Bündnis: So Radak, Luzzatto und Daʿat Mikra.
+  - Die ganze Rede gegen das Bündnis: So Luzzatto und Daʿat Mikra.
   - Nur der Spottname aus V. 7: So Beuken, und auch Blenkinsopp erwägt es. Auch „Maher Schalal Chasch Bas“ schrieb der Prophet auf eine Tafel, bevor es eintraf (8,1).
 - *Tafel und Buch?* *Luach* (לוּחַ) und *sefer* (סֵפֶר).
   - Dasselbe zweimal gesagt: So Daʿat Mikra. Es war wohl eine Holztafel, in die man Buchstaben ritzte und mit Tinte füllte.
-  - Zwei Abschriften: So eine zweite Erklärung bei Daʿat Mikra, ähnlich Radak. Eine Tafel stand vor den Leuten, eine Rolle wurde aufbewahrt.
+  - Zwei Abschriften: So eine zweite Erklärung bei Daʿat Mikra. Eine Tafel stand vor den Leuten, eine Rolle wurde aufbewahrt.
 - *„Für immer“ oder „als Zeuge“?* Unser Text hat *la-ad* (לָעַד), „für immer“. Mit einem anderen Vokal hieße es *le-ed*, „als Zeuge“. So übersetzen das Targum und mehrere andere alte Übersetzungen. Alter, Beuken und Blenkinsopp folgen ihnen. Daʿat Mikra sieht darin kaum einen Unterschied: Beides dient den Späteren als Warnung.
 - *Eine neue Art, Geschichte zu schreiben:* Festgehalten werden hier nicht Siege, sondern ein Streit darüber, worauf ein Volk sich verlassen soll. An diesem Streit kann es sich später messen (Beuken).
 
@@ -115,13 +115,13 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 **12 Darum spricht so der Heilige Israels: „Weil ihr dieses Wort verwerft und auf Erpresstes und Krummes vertraut und euch darauf stützt,“**
 - *Die Antwort beginnt mit dem verbotenen Namen:* Gerade haben sie gesagt: „Schafft uns den Heiligen Israels fort!“ Schon spricht er (Daʿat Mikra, Blenkinsopp).
 - *Worauf vertrauen sie?* „Erpressung“, *oschek* (עֹשֶׁק), und „Verdrehtes“, *nalos* (נָלוֹז).
-  - Auf das Geld für Ägypten: So Ibn Esra, Radak und Luzzatto. Die Schätze auf den Kamelen wurden den eigenen Leuten abgepresst.
+  - Auf das Geld für Ägypten: So Ibn Esra und Luzzatto. Die Schätze auf den Kamelen wurden den eigenen Leuten abgepresst.
   - Auf eine Politik der krummen Wege: So Daʿat Mikra. *Nalos* nennt man, was vom geraden Weg abbiegt.
   - Auf Ägypten selbst, das seine Untertanen unterdrückt: So eine zweite Möglichkeit bei Daʿat Mikra. Blenkinsopp denkt an den Pharao.
 
 **13 „darum wird euch diese Schuld wie ein Riss, der sich in einer hohen Mauer nach unten frisst und hervorquillt: Plötzlich, in einem Augenblick, kommt der Einsturz.“**
 - *Was sieht man?*
-  - Eine Beule: So Radak und Blenkinsopp. Die Mauer wölbt sich, wie sich eine Blase auf der Haut hebt. Je höher sie ist, desto schwerer drückt sie auf die schwache Stelle. Raschi führt diese Erklärung im Namen von Dunasch an.
+  - Eine Beule: So Radak und Blenkinsopp. Die Mauer wölbt sich, wie sich eine Blase auf der Haut hebt. Je höher sie ist, desto schwerer drückt sie auf die schwache Stelle.
   - Wasser: So Daʿat Mikra. Es sickert unbemerkt in der Mauer nach unten, bis sie birst.
   - Einen Riss, der von oben nach unten läuft: So Alter. Beuken hält das für eine der einfachen Erklärungen.
 - *Warum gerade eine Mauer?* Sie fühlen sich hinter dem Bündnis sicher wie hinter einer hohen Mauer, *choma nisgawa* (חוֹמָה נִשְׂגָּבָה). Der Schaden ist längst da, man sieht ihn nur nicht (Daʿat Mikra). Und das Bild ist zugleich Wirklichkeit: Mauern schützen die Stadt, und durch die Bresche wird der Feind kommen (Alter).
@@ -130,13 +130,13 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 
 **14 „Er zerbricht sie, wie man einen Tonkrug zerbricht, zerschlagen ohne Erbarmen. Unter den Trümmern findet sich keine Scherbe, um Glut vom Herd zu holen oder Wasser aus der Pfütze zu schöpfen.“**
 - *Mauer oder Krug?* Mitten im Bild wechselt das Bild. Die feste Steinmauer wird zu einem Krug, der beim ersten Schlag zerspringt (Alter). Die Mauer brach von selbst, den Krug zerschlägt jemand mit Absicht (Beuken).
-- *Wozu braucht man Scherben?* Auch Zerbrochenes wurde noch benutzt. Mit einem gebogenen Stück nahm man Glut aus dem Feuer oder schöpfte Wasser aus einer Mulde, die für jeden Krug zu flach war (Olam ha-Tanach, Radak). Hier bleibt nicht einmal das. Vom Bündnis wird Jehuda nicht den kleinsten Nutzen haben (Daʿat Mikra).
+- *Wozu braucht man Scherben?* Auch Zerbrochenes wurde noch benutzt. Mit einem gebogenen Stück nahm man Glut aus dem Feuer oder schöpfte Wasser aus einer Mulde, die für jeden Krug zu flach war (Olam ha-Tanach). Hier bleibt nicht einmal das. Vom Bündnis wird Jehuda nicht den kleinsten Nutzen haben (Daʿat Mikra).
 - *Der Vers in der Mischna:* Dort fragt man, wie groß eine Scherbe sein muss, damit sie als brauchbar gilt. Davon hängt ab, ob jemand schuldig wird, der sie am Schabbat hinausträgt. Rabbi Meir sagt: groß genug, um Glut zu tragen, und beruft sich auf unseren Vers. Rabbi Jose antwortet: Der Vers geht doch weiter und spricht vom Wasserschöpfen! (Mischna Schabbat 8,7)
 
 **15 Denn so hatte Gott, der Ewige, der Heilige Israels, gesprochen: „In Umkehr und Ruhe werdet ihr gerettet, in Stille und Vertrauen liegt eure Kraft.“ Aber ihr wolltet nicht.**
 Für Olam ha-Tanach steht hier die wichtigste Botschaft des Propheten an die Könige.
 - *Was heißt* schuwa *(שׁוּבָה)?*
-  - „Ruhe, Zuhausebleiben“: So Raschi, Ibn Esra, Luzzatto und Daʿat Mikra. Dann sagt es dasselbe wie das nächste Wort, *nachat* (נַחַת). Man vergleicht Mosches Ruf, wenn die Lade zur Ruhe kam: „Kehre ein, Ewiger“ (Num 10,36).
+  - „Ruhe, Zuhausebleiben“: So Ibn Esra, Luzzatto und Daʿat Mikra. Dann sagt es dasselbe wie das nächste Wort, *nachat* (נַחַת). Man vergleicht Mosches Ruf, wenn die Lade zur Ruhe kam: „Kehre ein, Ewiger“ (Num 10,36).
   - „Umkehr“: So das Targum und Beuken. Das Wort kommt von „umkehren“, *schuw*. Wörtlich genommen passt es ebenso: Kehrt um auf dem Weg nach Ägypten!
 - *Soll man also nichts tun?* Nein, sagt Daʿat Mikra. Der Vers spricht von „eurer Kraft“, *gewuratchem* (גְּבוּרַתְכֶם). Man soll tun, was nötig ist, aber ruhig und überlegt. Schaden bringt, was man in Panik tut. Wer vertraut, muss nicht hetzen.
 - *Glaube oder Leichtsinn?* Blenkinsopp gibt den Beratern Chiskijahus eine Stimme: Um so zu handeln, brauchte man heldenhaften Glauben oder heldenhafte Torheit. Er fügt aber hinzu, dass schon ein nüchterner Blick auf Ägypten genug Grund zum Zweifel gab.
@@ -169,7 +169,7 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 - *Warum „darum“?*
   - Trost: So Daʿat Mikra, ähnlich Beuken. Gerade weil ihr in solcher Not seid, sehnt er sich danach, euch zu helfen. Das Erbarmen hat keinen anderen Grund als ihn selbst.
   - Ein Wort an die anderen: So Radak. Bis hierher sprach der Prophet zu denen, die auf Ägypten setzen. Jetzt spricht er zu Chiskijahu und den Treuen um ihn, die warten können.
-  - Noch Drohung: So Raschi und Luzzatto. Weil ihr nicht gehört habt, lässt er sich Zeit mit seiner Gnade, bis ihr es verstanden habt. *Jarum* (יָרוּם) heißt dann nicht „er steht auf“, sondern „er entfernt sich“.
+  - Noch Drohung: So Luzzatto. Weil ihr nicht gehört habt, lässt er sich Zeit mit seiner Gnade, bis ihr es verstanden habt. *Jarum* (יָרוּם) heißt dann nicht „er steht auf“, sondern „er entfernt sich“.
 - *Gott wartet?* Sonst warten in der Bibel immer Menschen auf Gott, *chika* (חִכָּה). Nur hier ist es umgekehrt (Beuken). Am Anfang des Verses steht *jechakke* (יְחַכֶּה), „er wartet“, am Ende *choche lo* (חוֹכֵי לוֹ), „die auf ihn warten“. So warten beide aufeinander, Gott auf sein Volk und das Volk auf ihn (Daʿat Mikra).
 - *Der Talmud fragt weiter:* Wenn wir warten und er auch wartet, wer hält es dann auf? Die Antwort: das strenge Recht. Und wozu sollen wir dann warten? Um Lohn zu bekommen, denn es heißt: „Glücklich alle, die auf ihn warten“ (Sanhedrin 97b).
 - *Sechsunddreißig Gerechte:* „Auf ihn“, *lo* (לוֹ), hat den Zahlenwert 36 (ל = 30, ו = 6). Daraus lernt Abaje, dass es in jeder Generation mindestens sechsunddreißig Gerechte gibt, die Gottes Gegenwart schauen (Sanhedrin 97b).
@@ -178,7 +178,7 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 
 **19 Ja, Volk in Zion, das in Jerusalem wohnt: Weinen wirst du nicht mehr. Er wird dir gnädig sein, wenn du laut rufst. Sobald er es hört, antwortet er dir.**
 - *Wer wird angesprochen?*
-  - Das Volk, das in der Stadt ausharrt: So Radak und Luzzatto. Die anderen Städte Jehudas sind gefallen, ihr aber braucht nicht zu weinen.
+  - Das Volk, das in der Stadt ausharrt: So Luzzatto. Die anderen Städte Jehudas sind gefallen, ihr aber braucht nicht zu weinen.
   - Eine Zusage: So Daʿat Mikra. Das Volk *wird* in Jerusalem wohnen bleiben. Die Stadt fällt nicht.
 - *Wo setzt man das Komma?* Nach den Betonungszeichen: „ein Volk wohnt in Zion, in Jerusalem“. Olam ha-Tanach würde lieber so teilen: „Ein Volk sitzt in Zion; in Jerusalem, da wirst du nicht mehr weinen.“
 - *Doppelt gesagt:* Zweimal verstärkt das Hebräische das Verb: *bacho lo tiwke* (בָּכוֹ לֹא־תִבְכֶּה), „weinen, nein, weinen wirst du nicht“, und *chanon jochnecha* (חָנוֹן יָחְנְךָ), „gnädig, ja, gnädig ist er dir“.
@@ -188,12 +188,11 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 - *Ist knappes Brot ein Geschenk?* *Lechem zar u-majim lachaz* (לֶחֶם צָר וּמַיִם לָחַץ).
   - Ja: So Daʿat Mikra und Beuken. Auch in der Belagerung verhungert ihr nicht. Es ist wenig, aber es reicht.
   - Eine Lehre: So Raschi. Dann lauft ihr nicht mehr jedem Genuss nach.
-  - Ein „zwar“: So Radak im Namen anderer. Auch wenn er euch jetzt nur Hungerbrot gibt, kommt es besser.
 - *Wer ist der Lehrer?* *Morecha* (מוֹרֶיךָ) kann „dein Lehrer“ oder „deine Lehrer“ heißen. *Jikkanef* (יִכָּנֵף) steht nur hier und kommt wohl von *kanaf*, „Flügel, Zipfel des Gewandes“: sich darunter verstecken.
   - Der Prophet: So Daʿat Mikra und Luzzatto. Bis jetzt hat man ihm den Mund verboten (V. 10). Nun muss er sich nicht mehr verbergen. Ein Schüler, der lernen will, und ein Lehrer, der lehren will, stehen sich endlich gegenüber.
-  - Gott selbst: So Raschi und Alter. Das Targum schreibt: „Deine Augen werden meine Gegenwart im Tempel sehen.“
+  - Gott selbst: So Alter. Das Targum schreibt: „Deine Augen werden meine Gegenwart im Tempel sehen.“
   - Beide: So Beuken. Zuerst „deine Lehrer“, die Propheten, dann „dein Lehrer“, Gott. Auch in der großen Jesajarolle steht beim ersten Mal das Verb in der Mehrzahl: „*sie* verstecken sich nicht mehr“.
-  - Chiskijahu und seine Leute: So Ibn Esra, und auch Radak erwägt es.
+  - Chiskijahu und seine Leute: So Ibn Esra.
   - Der Regen: So eine weitere Erklärung bei Radak. *Jore* und *more* heißt auch der erste Regen im Herbst. Dann passt der Satz zu Hunger und Brot. Der Regen bleibt nicht länger aus.
   - Ein Lehrer von früher: So Blenkinsopp. Er ist verborgen oder schon tot, und darum kommt seine Stimme von hinten, aus der Vergangenheit.
 - *Warum von hinten?* Eben stand der Lehrer noch vor Augen.
@@ -208,16 +207,16 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 **22 Dann macht ihr unrein, womit eure geschnitzten Götter versilbert und eure gegossenen vergoldet sind. Wegwerfen wirst du es wie etwas Beflecktes. „Hinaus!“, sagst du dazu.**
 - *Warum gerade der Überzug?* Der Kern war aus Holz oder Stein, wertvoll war nur das Silber und Gold darauf. An ihm hängt das Herz (Luzzatto, Daʿat Mikra). Die Tora warnt: „Begehre nicht das Silber und Gold an ihnen!“ (Dtn 7,25; Daʿat Mikra) Erst wer auch das Gold wegwirft, meint es ernst.
 - *Ein peinlicher Vergleich:* *Kemo dawa* (כְּמוֹ דָוָה).
-  - Wie man sich von einer Frau während der Blutung fernhält: So Raschi, Ibn Esra, Radak und Luzzatto.
+  - Wie man sich von einer Frau während der Blutung fernhält: So Ibn Esra und Luzzatto.
   - Wie man das Blut selbst wegtut: So Daʿat Mikra. Ein lebender Mensch, der nur für einige Tage unrein ist, wird nicht mit einem Götzen verglichen, den man für immer vernichtet. Auch Alter merkt, dass „zerstreuen“ zu den Götzen besser passt als zu der Frau.
-- *Man redet mit dem Ding:* „Hinaus!“, *ze* (צֵא). Der Prophet spricht, als wäre das Bild ein lebendes Wesen, das man vor die Tür setzt (Daʿat Mikra). Nach der Masora kann das Wort auch „Kot“ bedeuten (bei Radak, Luzzatto; so liest es auch die Septuaginta: κόπρον).
+- *Man redet mit dem Ding:* „Hinaus!“, *ze* (צֵא). Der Prophet spricht, als wäre das Bild ein lebendes Wesen, das man vor die Tür setzt (Daʿat Mikra). Nach der Masora kann das Wort auch „Kot“ bedeuten (bei Luzzatto; so liest es auch die Septuaginta: κόπρον).
 - *Wie Mosche:* „Du zerstreust sie“, *tisrem* (תִּזְרֵם), hat dieselbe Wurzel wie bei Mosche, der das Goldene Kalb zermahlte und auf das Wasser *streute*, *wa-jiser* (וַיִּזֶר, Ex 32,20; Beuken, Luzzatto).
 - *Was lernt die Mischna daraus?* Rabbi Akiba schließt aus dem Vergleich, dass ein Götzenbild unrein macht, wenn man es trägt (Mischna Schabbat 9,1; Schabbat 82a).
 
 **23–24 Er gibt Regen für die Saat, die du auf den Acker säst, und das Brot vom Ertrag des Ackers ist saftig und reich. Dein Vieh weidet an jenem Tag auf weiter Au. Und die Rinder und Esel, die den Acker bestellen, fressen gewürztes Futter, geworfelt mit Schaufel und Gabel.**
 - *Was hat Regen mit Götzen zu tun?* In der Tora steht es nebeneinander: Dient ihr anderen Göttern, verschließt sich der Himmel. Liebt ihr Gott, gibt er Regen zur rechten Zeit und Gras für das Vieh (Dtn 11,13–17). Der Prophet malt die gute Hälfte dieses Textes aus (Daʿat Mikra).
-- *Von der Hungerration zum Überfluss:* In V. 20 war das Brot knapp. Jetzt trägt der Acker wieder. Radak und Luzzatto beziehen es auf die Jahre nach Sanheribs Abzug, als man langsam wieder säen konnte (37,30).
-- *Woran erkennt man wirklich gute Zeiten?* Am Futter der Tiere. Sonst bekommen sie, was übrig bleibt. Jetzt frisst der Arbeitsochse, was so sauber von der Spreu getrennt ist wie das Korn der Menschen (Radak, Luzzatto, Olam ha-Tanach).
+- *Von der Hungerration zum Überfluss:* In V. 20 war das Brot knapp. Jetzt trägt der Acker wieder. Luzzatto bezieht es auf die Jahre nach Sanheribs Abzug, als man langsam wieder säen konnte (37,30).
+- *Woran erkennt man wirklich gute Zeiten?* Am Futter der Tiere. Sonst bekommen sie, was übrig bleibt. Jetzt frisst der Arbeitsochse, was so sauber von der Spreu getrennt ist wie das Korn der Menschen (Luzzatto, Olam ha-Tanach).
 - *Welches Futter?* *Belil chamiz* (בְּלִיל חָמִיץ), ein „Gemisch“.
   - Mit Kichererbsen: So Daʿat Mikra. Dieses Futter gab man sonst nur Tieren, die man mästete.
   - Mit Salz oder salzigen Kräutern: So Luzzatto und Alter.
@@ -225,7 +224,7 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 - *Wie worfelt man?* Man wirft das gedroschene Korn mit der Gabel, *u-wa-misre* (וּבַמִּזְרֶה), und der Schaufel, *wa-rachat* (בָרַחַת), in den Wind. Das leichte Stroh fliegt davon, die Körner fallen herunter (Daʿat Mikra).
 
 **25 Auf jedem hohen Berg und auf jedem ragenden Hügel fließen Bäche, strömen Wasser, am Tag des großen Tötens, wenn Türme fallen.**
-- *Wasser auf den Gipfeln?* Sonst läuft es von dort weg. Nun quillt es gerade oben, wo man es am wenigsten erwartet (Beuken). Radak denkt an sehr viel Regen, Luzzatto an ein Bild für Glück.
+- *Wasser auf den Gipfeln?* Sonst läuft es von dort weg. Nun quillt es gerade oben, wo man es am wenigsten erwartet (Beuken). Luzzatto denkt an ein Bild für Glück.
 - *Warum steht mitten im Trost ein Massensterben?*
   - Die Rettung der einen ist der Untergang der anderen: So Alter. Er nennt die Verbindung ungewöhnlich.
   - Ein Erdbeben: So Daʿat Mikra. Es bringt Türme zum Einsturz und lässt zugleich neue Quellen aufbrechen.
@@ -237,10 +236,10 @@ Hier kippt das Kapitel. Eben war nur eine leere Stange übrig, und das nächste 
 **26 Dann ist das Licht des Mondes wie das Licht der Sonne, und das Licht der Sonne ist siebenfach, wie das Licht der sieben Tage, an dem Tag, an dem der Ewige den Bruch seines Volkes verbindet und die Wunde heilt, die es traf.**
 - *Wörtlich?* Nein, sagt Daʿat Mikra. Bei siebenfachem Sonnenlicht wäre jeder geblendet. Daran erkennt man, dass auch die anderen großen Bilder des Kapitels nicht wörtlich gemeint sind. Licht steht für Glück, wie im Buch Ester: „Für die Juden war Licht und Freude“ (Est 8,16; Radak).
   - Doch, zum Teil: So Mosche Ibn Gikatilla, wie Daʿat Mikra ihn nach Ibn Esra wiedergibt. Nach dem großen Regen lässt Gott Mond und Sonne heller strahlen. Er bezieht den Vers auf Chiskijahus Zeit. Die meisten anderen Ausleger dachten an die Zukunft (Ibn Esra).
-- *Wie hell genau?* Siebenmal so hell, das Licht einer ganzen Woche an einem Tag (Daʿat Mikra). Das Targum und Raschi rechnen weiter: 7 × 7 × 7 = 343.
+- *Wie hell genau?* Siebenmal so hell, das Licht einer ganzen Woche an einem Tag (Daʿat Mikra). Das Targum rechnet weiter: 7 × 7 × 7 = 343.
 - *Welche sieben Tage?* *Schiwat ha-jamim* (שִׁבְעַת הַיָּמִים), „*die* sieben Tage“, als kenne sie jeder.
   - Die Tage der Schöpfung: So Alter und Beuken. Die Welt beginnt noch einmal mit Licht. Der Talmud erzählt vom Licht des ersten Tages, mit dem man von einem Ende der Welt zum anderen sehen konnte. Gott versteckte es vor den Bösen (Chagiga 12a).
-  - Die sieben Tage, an denen Schlomo den Tempel einweihte: So Maimonides (Führer der Unschlüssigen II, 29; bei Radak und Luzzatto). So glücklich war Israel nie wieder.
+  - Die sieben Tage, an denen Schlomo den Tempel einweihte: So Maimonides (Führer der Unschlüssigen II, 29; bei Luzzatto). So glücklich war Israel nie wieder.
 - *Hatte der Prophet nicht gesagt, Sonne und Mond würden sich schämen?* Ja, in 24,23. Rav Chisda sah den Widerspruch. Das eine gelte in der kommenden Welt, das andere in den Tagen des Messias (Pesachim 68a).
 - *Vom Zerbrechen zum Verbinden:* In V. 13–14 stand dreimal ein Wort von „brechen“, darunter *schewer* (שֵׁבֶר), „Bruch“. Jetzt legt Gott selbst den Verband darum, *chawosch* (חֲבֹשׁ). Der Text verschweigt nicht, wer geschlagen hat. Derselbe heilt (Beuken; vgl. 1,6, wo niemand die Wunden verband). Dass Sonne heilt, wusste man: „Die Sonne der Gerechtigkeit geht auf, und Heilung ist in ihren Flügeln“ (Mal 3,20; Daʿat Mikra).
 - *Eine andere Lesart:* „Wie das Licht der sieben Tage“ fehlt in der Septuaginta. Manche hielten die Worte deshalb für einen Zusatz. Luzzatto widerspricht: Zur Zeit dieser Übersetzung war das Buch längst überall verbreitet, niemand hätte noch etwas einfügen können. Eher ließen die Griechen weg, was sie nicht verstanden. In der großen Jesajarolle stehen die Worte.
@@ -254,13 +253,13 @@ Eben war es heller als hell. Nun zieht von weit her ein Gewitter auf.
 - *Woher kommt er?* „Von fern“, *mi-merchak* (מִמֶּרְחָק).
   - Vom Himmel: So Ibn Esra und eine Möglichkeit bei Daʿat Mikra.
   - Aus der Sicht des Feindes: So Radak. Der König von Assyrien dachte, dieser Gott sei weit weg und könne ihm nichts tun.
-  - Nach langer Zeit: So Raschi, ähnlich die Septuaginta (διὰ χρόνου … πολλοῦ). Lange hatte er es versprochen.
+  - Nach langer Zeit: So die Septuaginta (διὰ χρόνου … πολλοῦ).
 - *Ein Gesicht aus Feuer:* Nase, Lippen, Zunge, Atem. *Appo* (אַפּוֹ) heißt „sein Zorn“ und „seine Nase“. Das Hebräische sieht Zorn als heißes Schnauben. Dahinter steht vielleicht ein Vulkan oder ein Sturm mit Blitzen (Daʿat Mikra).
 - *„Zunge“:* *Leschono* (לְשׁוֹנוֹ) passt doppelt, denn auch Flammen haben Zungen (Alter).
 
 **28 Sein Atem ist wie ein reißender Bach, der bis an den Hals reicht. Er schüttelt Völker im Sieb des Nichts und legt den Nationen einen Zaum an, der in die Irre führt.**
-- *Bis zum Hals:* Mit demselben Bild kam Assyrien über Jehuda: Der Strom „reicht bis an den Hals“ (8,8). Jetzt steht es selbst im Wasser (Daʿat Mikra, Blenkinsopp). *Jecheze* (יֶחֱצֶה), „er teilt“: Das Wasser schneidet den Menschen gleichsam in zwei Teile, nur der Kopf schaut noch heraus (Alter). So, sagt Radak, blieb von Assyriens Heer nur ein kleiner Rest.
-- *Ein Sieb, das nichts zurückhält:* *Nafat schaw* (נָפַת שָׁוְא). Sieben trennt das Gute vom Schlechten, und etwas bleibt übrig. Aus diesem Sieb fällt alles heraus. In jedem Krieg gibt es Tote und Sieger. Hier nicht (Daʿat Mikra, Radak).
+- *Bis zum Hals:* Mit demselben Bild kam Assyrien über Jehuda: Der Strom „reicht bis an den Hals“ (8,8). Jetzt steht es selbst im Wasser (Daʿat Mikra, Blenkinsopp). *Jecheze* (יֶחֱצֶה), „er teilt“: Das Wasser schneidet den Menschen gleichsam in zwei Teile, nur der Kopf schaut noch heraus (Alter).
+- *Ein Sieb, das nichts zurückhält:* *Nafat schaw* (נָפַת שָׁוְא). Sieben trennt das Gute vom Schlechten, und etwas bleibt übrig. Aus diesem Sieb fällt alles heraus. In jedem Krieg gibt es Tote und Sieger. Hier nicht (Daʿat Mikra).
   - Kein Sieb, sondern ein Joch oder ein Strick: So Blenkinsopp, ähnlich Ibn Esra mit Mosche Ibn Gikatilla, denn gleich danach kommt der Zaum. Alter hält dagegen: Die Dichtung der Bibel wechselt gern mitten in der Zeile das Bild.
 - *Ein Zaum, der falsch lenkt:* *Resen mate* (רֶסֶן מַתְעֶה). Mit dem Zaum führt ein Reiter sein Pferd auf den rechten Weg. Dieser lenkt in den Abgrund. Luzzatto denkt an Sanheribs Heer, das nach Jerusalem gezogen wird, um dort zu fallen.
 - *Das Gegenbild:* Israel hört eine Stimme, die den Weg zeigt (V. 21). Die Völker haben einen Zaum, der sie vom Weg abbringt. Israel darf in Zion wohnen (V. 19), sie irren umher (Beuken).
@@ -268,11 +267,11 @@ Eben war es heller als hell. Nun zieht von weit her ein Gewitter auf.
 **29 Ihr aber werdet singen wie in der Nacht, in der das Fest geheiligt wird, und euer Herz ist froh wie bei einem, der mit der Flöte geht, um zum Berg des Ewigen zu kommen, zum Felsen Israels.**
 Mitten im Donner hört man plötzlich eine Flöte.
 - *Welche Nacht?* *Lel hitkaddesch chag* (לֵיל הִתְקַדֶּשׁ־חָג).
-  - Pessach: So Raschi, Ibn Esra und die Überlieferung. Schon beim Auszug sang man in der Nacht, und in einer Pessachnacht sei auch Sanheribs Heer gefallen (Raschi; siehe zu 2 Kön 19,35).
+  - Pessach: So Ibn Esra und die Überlieferung. Schon beim Auszug sang man in der Nacht, und in einer Pessachnacht sei auch Sanheribs Heer gefallen (Raschi; siehe zu 2 Kön 19,35).
   - Sukkot: So manche bei Daʿat Mikra, denn „das Fest“ ohne weiteren Namen meint in der Bibel meist Sukkot.
   - Jedes Fest: So Luzzatto. Er sieht hier einen alten Beleg für den Kiddusch: Man begrüßte den Feiertag am Abend mit Freude und Gesang.
 - *Was der Talmud ableitet:* In der Nacht, die als Fest geheiligt ist, singt man beim Pessachmahl das Hallel. Beim zweiten Pessach, einen Monat später, singt man es zum Essen nicht, denn jene Nacht ist kein Feiertag (Pesachim 95b).
-- *Mit der Flöte zum Tempel:* *Be-chalil* (בֶּחָלִיל). Die Mischna beschreibt es: Wer seine Erstlingsfrüchte brachte, zog mit einem geschmückten Ochsen los, und die Flöte spielte vor ihnen her, bis sie nahe bei Jerusalem waren (Mischna Bikkurim 3,3; Raschi, Daʿat Mikra). Man hat auch Flöten aus Knochen aus der Zeit des Ersten Tempels gefunden (Daʿat Mikra).
+- *Mit der Flöte zum Tempel:* *Be-chalil* (בֶּחָלִיל). Die Mischna beschreibt es: Wer seine Erstlingsfrüchte brachte, zog mit einem geschmückten Ochsen los, und die Flöte spielte vor ihnen her, bis sie nahe bei Jerusalem waren (Mischna Bikkurim 3,3; Daʿat Mikra). Man hat auch Flöten aus Knochen aus der Zeit des Ersten Tempels gefunden (Daʿat Mikra).
   - Dieselbe Flöte: In 5,12 spielte sie bei den Gelagen der Reichen. Hier führt sie zu Gott (Beuken).
 - *„Fels Israels“:* *Zur Jisrael* (צוּר יִשְׂרָאֵל) steht so nur noch in Davids letzten Worten (2 Sam 23,3). Während die Völker keinen Halt finden, kommt Israel auf festen Grund (Beuken).
 - *Haben sie gesungen?* Lau und Bin-Nun vermissen dieses Lied. Nach der Rettung hört man in Jerusalem keinen großen Dank. Der König war erschöpft, und das Land trauerte um die zerstörten Städte. Was der Talmud über dieses Schweigen Chiskijahus sagt, steht zu 9,6 und 24,16.
@@ -285,7 +284,7 @@ Mitten im Donner hört man plötzlich eine Flöte.
 
 **31 Ja, vor der Stimme des Ewigen erschrickt Assyrien, das sonst mit dem Stock schlägt.**
 - *Wer schlägt hier?* *Ba-schewet jakke* (בַּשֵּׁבֶט יַכֶּה).
-  - Assyrien, bis jetzt: So Raschi, das Targum und Daʿat Mikra. In 10,24 hieß es: „Es schlägt dich mit dem Stock.“ Und nun genügt eine Stimme, und der Schläger zuckt zusammen.
+  - Assyrien, bis jetzt: So das Targum und Daʿat Mikra. In 10,24 hieß es: „Es schlägt dich mit dem Stock.“ Und nun genügt eine Stimme, und der Schläger zuckt zusammen.
   - Gott: So Ibn Esra, Alter und Beuken. Der Stock wird selbst mit dem Stock geschlagen.
   - Beides: So Luzzatto. Assyrien *war* der Stock, mit dem Gott schlug (siehe zu 10,5). Jetzt zerbricht er ihn.
 - *Endlich fällt der Name:* Dreißig Verse lang war nur von „Verfolgern“ und „Völkern“ die Rede. Erst hier heißt der Feind *Aschur* (אַשּׁוּר).
@@ -293,8 +292,8 @@ Mitten im Donner hört man plötzlich eine Flöte.
 
 **32 Und jeder Hieb des Stabes, der ihm bestimmt ist und den der Ewige auf ihn niedergehen lässt, kommt zu Pauken und Harfen. In Kämpfen mit geschwungener Hand kämpft er gegen sie.**
 - *Ein sehr schwieriger Vers:* Fast jedes Wort ist umstritten, vor allem *mate mussada* (מַטֵּה מוּסָדָה).
-  - Der Stab, den Gott bestimmt hat: So Ibn Esra und Beuken, ähnlich Radak. Bei jedem Schlag erklingt Musik.
-  - Assyrien selbst, der Stab, der überall durchzog: So Raschi und Luzzatto. An allen Orten, die Assyrien verwüstet hat, wird man bei der Nachricht vom Sturz die Pauken schlagen.
+  - Der Stab, den Gott bestimmt hat: So Ibn Esra und Beuken. Bei jedem Schlag erklingt Musik.
+  - Assyrien selbst, der Stab, der überall durchzog: So Luzzatto. An allen Orten, die Assyrien verwüstet hat, wird man bei der Nachricht vom Sturz die Pauken schlagen.
 - *Wer macht die Musik?* *Be-tuppim u-we-chinnorot* (בְּתֻפִּים וּבְכִנֹּרוֹת).
   - Das Heer des Himmels: So Daʿat Mikra. Der Donner klingt wie Trommeln, wenn ein König in den Kampf zieht.
   - Israel: So Beuken. Es schlägt nicht selbst zu, aber es ist Zeuge und singt, wie am Schilfmeer (Ex 15,20).
@@ -306,7 +305,7 @@ Mitten im Donner hört man plötzlich eine Flöte.
 - *Was ist* tofte *(תָּפְתֶּה)?* Es erinnert an *Tofet*, den Ort im Tal Ben-Hinnom bei Jerusalem, an dem man Kinder dem Molech verbrannte (siehe zu 2 Kön 23,10). An diesem Ort, der für den schlimmsten Götzendienst stand, findet nun die Weltmacht ihr Ende (Beuken). Ibn Esra denkt einfacher an den Müllplatz vor der Stadt, von dem immer Rauch aufstieg.
 - *Wer liefert das Holz?* „Feuer und Scheite“, *esch we-ezim* (אֵשׁ וְעֵצִים). In 10,17–18 hieß Assyriens Heer ein Wald, den Gottes Feuer verbrennt. Beuken hört darum bitteren Spott: Das Feuer kommt von Gott, das Holz bringt Assyrien selbst mit.
 - *Welcher König?* *La-melech* (לַמֶּלֶךְ).
-  - Der König von Assyrien: So Radak, Daʿat Mikra und Beuken. Luzzatto merkt an, dass Sanherib gar nicht dort starb. Gemeint ist sein Heer.
+  - Der König von Assyrien: So Daʿat Mikra und Beuken. Luzzatto merkt an, dass Sanherib gar nicht dort starb. Gemeint ist sein Heer.
   - Der Molech: So Alter. Im Hebräischen unterscheiden sich „König“ und „Molech“ nur in den Vokalen. Luzzatto und Blenkinsopp hören ein Wortspiel: Der Platz war für den Molech gemacht und wird nun für einen König gebraucht. Daʿat Mikra erwägt einen bitteren Spott. Assyriens Heer wird dem Götzen als Opfer gebracht.
 - *Trommeln und Feuer:* Nach alter Erklärung schlug man im Tofet die Trommel, *tof*, damit niemand die Kinder hörte. In V. 32 erklingen Pauken, *be-tuppim* (בְּתֻפִּים), und gleich darauf steht hier *tofte*. Luzzatto hält das für Absicht.
 - *Ist das die Hölle?*
