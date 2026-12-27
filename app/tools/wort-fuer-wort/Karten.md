@@ -150,5 +150,6 @@
 - **Philippson** (19. Jahrhundert): Er übersetzt nah am Text und in gehobener Sprache.
 - **Samson Raphael Hirsch** (1867 bis 1878): Er sucht in jedem Wort die Wurzel und geht deshalb oft eigene Wege.
 - **Lazarus Goldschmidt** (1921): Er steht oft den Wörterbüchern seiner Zeit nahe.
+- **Buber-Rosenzweig** (Neubearbeitung ab 1954): Martin Buber und Franz Rosenzweig wollen das Hebräische im Deutschen hörbar machen. Dieselbe hebräische Wurzel bekommt möglichst dasselbe deutsche Wort. Angeführt werden nur einzelne Wörter.
 - **Wörterbücher:** Gesenius (Ausgabe von 1915) und Brown-Driver-Briggs (1906) sind über hundert Jahre alt. Sie sind Stimmen in diesem Gespräch, nicht der Schiedsrichter.
 - **Die Mehrheit entscheidet nicht.** Übersetzer kannten einander und folgten einander.

@@ -18,7 +18,7 @@
 **Für Fortgeschrittene**
 
 - **„Aus der Gesamtheit seiner Brüder“** (mi-kze, מִקְצֵה): *Kaze* heißt „Ende, Rand“. Hier kann es „aus dem Ganzen“ heißen. Raschi zur Stelle hört „vom Rand“ und denkt an die Schwächsten. **Davon hängt ab, ob Josef einfach fünf Brüder nahm oder sie gezielt aussuchte.**
-- **Übersetzungen:** „Ein Teil“ oder „einige“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Von den jüngsten“: Mendelssohn.
+- **Übersetzungen:** „Ein Teil“ oder „einige“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Aus dem Kreis“ der Brüder: Buber-Rosenzweig. „Von den jüngsten“: Mendelssohn.
 - **Samaritanisch** steht zusätzlich „er nahm *mit sich*“.
 
 Schlagworte: Übersetzungsfrage
@@ -85,7 +85,7 @@ Schlagworte: Waw · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er segnete“ oder „er grüßte“?** (wajewarech, וַיְבָרֶךְ): *Berech* heißt beides, denn man grüßte mit einem Segenswunsch. **Davon hängt ab, ob Jaakow vor Pharao nur höflich ist oder ihn segnet.**
-- **Übersetzungen:** „Segnete“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Grüßte“: Mendelssohn, das Gesenius-Wörterbuch.
+- **Übersetzungen:** „Segnete“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Grüßte“: Mendelssohn, das Gesenius-Wörterbuch.
 
 Schlagworte: Übersetzungsfrage · Segen
 
@@ -111,7 +111,7 @@ Schlagworte: Übersetzungsfrage · Segen
 - **Vier Nomen in einer Kette:** „Die Tage der Jahre des Lebens meiner Väter“. Jedes hängt am nächsten (Gesenius § 128a, Joüon S. 436).
 - **Zwei verschiedene Antworten:** Pharao fragt nach „deinem Leben“. Jaakow nennt zuerst die Jahre „meiner Fremdlingschaft“. Danach sagt auch er „mein Leben“.
 - **„Sie haben nicht erreicht“** (hissigu, הִשִּׂיגוּ): Subjekt sind die Tage: Sie holen die der Väter nicht ein.
-- **Übersetzungen zu „Tage meiner Fremdlingschaft“** (meguraj, מְגוּרַי): „Pilgern“ oder „Wallfahrt“, also ein frommer Weg: Mendelssohn, Zunz-Bibel, Goldschmidt. „Wandern“: Philippson, Hirsch. Die Wurzel גור heißt „als Fremder wohnen“.
+- **Übersetzungen zu „Tage meiner Fremdlingschaft“** (meguraj, מְגוּרַי): „Pilgern“ oder „Wallfahrt“, also ein frommer Weg: Mendelssohn, Zunz-Bibel, Goldschmidt. „Wandern“: Philippson, Hirsch. „Gastschaft“: Buber-Rosenzweig, passend zu „gasten“ in Vers 4. Die Wurzel גור heißt „als Fremder wohnen“.
 
 Schlagworte: Wortwahl · Status constructus
 
@@ -123,7 +123,7 @@ Schlagworte: Wortwahl · Status constructus
 
 **Für Fortgeschrittene**
 
-- **Rahmen:** „Jaakow segnete den Pharao“ steht wörtlich gleich in Vers 7. Wer dort „grüßen“ versteht, hört hier den Abschiedsgruß. Mendelssohn übersetzt: „grüßte abermals“. Die Zunz-Bibel, Philippson, Hirsch und Goldschmidt haben auch hier „segnete“.
+- **Rahmen:** „Jaakow segnete den Pharao“ steht wörtlich gleich in Vers 7. Wer dort „grüßen“ versteht, hört hier den Abschiedsgruß. Mendelssohn übersetzt: „grüßte abermals“. Die Zunz-Bibel, Philippson, Hirsch, Goldschmidt und Buber-Rosenzweig haben auch hier „segnete“.
 
 ## Genesis 47,11
 
@@ -265,7 +265,7 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las auch die Septuaginta. Die Peschitta stützt den masoretischen Text: „von Stadt zu Stadt“. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
-- **Übersetzungen:** Alle fünf deutschen Übersetzungen siedeln um. „In die Städte“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Städteweise“, also jede Stadt zusammen: Hirsch.
+- **Übersetzungen:** Alle sechs deutschen Übersetzungen siedeln um. „In die Städte“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Städteweise“, also jede Stadt zusammen: Hirsch.
 - **Warum in Städte?** Raschi zur Stelle versteht: von einer Stadt in die andere, als Zeichen, dass das Land ihnen nicht mehr gehört.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
@@ -384,7 +384,7 @@ Schlagworte: Schwur · Höflichkeit
 **Für Anfänger**
 
 - **„Ich werde bei meinen Vätern liegen“** (we-schachawti im awotaj, וְשָׁכַבְתִּי עִם־אֲבֹתַי): Ein Bild für den Tod, das später oft bei Königen steht.
-- **Übersetzungen zum Satzbau:** „*Wenn* ich liege, trage mich weg“: Mendelssohn, Zunz-Bibel, Goldschmidt. „*Damit* ich liege“: Philippson. Zwei eigene Sätze: Hirsch.
+- **Übersetzungen zum Satzbau:** „*Wenn* ich liege, trage mich weg“: Mendelssohn, Zunz-Bibel, Goldschmidt. „*Damit* ich liege“: Philippson. Zwei eigene Sätze: Hirsch, Buber-Rosenzweig („*will* ich liegen“).
 
 **Für Fortgeschrittene**
 
@@ -403,6 +403,6 @@ Schlagworte: Schwur · Höflichkeit
 - **„Er verneigte sich“** (wajischtachu, וַיִּשְׁתַּחוּ): Vor wem, sagt der Text nicht. Es kann ein Dank an Gott sein oder eine Verbeugung vor Josef. In 37,7 verneigten sich im Traum die Garben vor ihm.
 - **„Am Kopfende des Bettes“** (al rosch ha-mitta, עַל־רֹאשׁ הַמִּטָּה): *Al* heißt hier „auf“: Er verneigt sich im Liegen, wie König David in 1 Könige 1,47. „*Das* Bett“ meint „*sein* Bett“ (Waltke S. 243).
 - **„Bett“ oder „Stab“?** Die Buchstaben המטה lassen zwei Lesungen zu: *ha-mitta*, „das Bett“, und *ha-matte*, „der Stab“. Die Masoreten lesen „Bett“. Septuaginta und Peschitta verstanden „Stab“. Für „Bett“ spricht 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. **Davon hängt ab, ob Jaakow sich im Liegen verneigt oder auf seinen Stab gestützt.**
-- **Übersetzungen:** Alle fünf deutschen Übersetzungen haben „Bett“. „*Zum* Kopfende hin“, also eine Richtung: Mendelssohn, Hirsch. „*Am* Kopfende“, also der Ort: Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Alle sechs deutschen Übersetzungen haben „Bett“. „*Zum* Kopfende hin“, also eine Richtung: Mendelssohn, Hirsch, Buber-Rosenzweig. „*Am* Kopfende“, also der Ort: Zunz-Bibel, Philippson, Goldschmidt.
 
 Schlagworte: Schwur · Übersetzungsfrage
