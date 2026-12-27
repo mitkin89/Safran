@@ -756,7 +756,7 @@
       return n ? `${m}<span class="note" data-fn="${i}"><span class="nm">${esc(n.marker)}</span> ${R.cleanHtml(n.html)}</span>` : m;
     });
     const linked = d.entry.kind === 'he' && /Tanakh/.test((d.entry.categories || []).join()) ? inline : window.AutoRef.link(inline, { last: '', trad: versOf(d, 'cites'), note: versNoteText, work: d.entry.title, home: /^Urim /.test(d.entry.title) && view && view.sections && view.sections[view.idx] && Number.isInteger(view.sections[view.idx].path?.[0]) ? `${d.entry.title} ${view.sections[view.idx].path[0] + 1}` : '' }); // Stellenangaben im Text anklickbar (nicht im Bibeltext selbst); andere Zählung wird umgerechnet
-    const processed=isMt?stripHe(displayUI.mtHtml(linked,d.entry.title,verse)):linked;
+    const processed=isMt?stripHe(displayUI.mtHtml(linked,d.entry.title,verse)):/^Urim /.test(d.entry.title)&&window.UrimQuellen?window.UrimQuellen.mark(linked,window.UrimQuellen.bookOf(d.entry.title)):linked; // Urim: Namen der Ausleger mit Werk beim Überfahren (urim-quellen.js)
     const gm = d.entry.language === 'Greek' ? ` data-gt="${esc(d.entry.title)}" data-gv="${esc(d.entry.versionTitle || d.versionTitle || '')}"` : ''; // Septuaginta: Titel und Fassung für die Wort-Bestimmung (lxx-morph.js)
     const vt = (d.entry.kind === 'de' || /^Targum .*\(ETCBC/.test(d.entry.versionTitle || '')) && /^own\//.test(d.entry.rel || '') ? ` data-vt="${esc(d.entry.versionTitle || '')}"` : ''; // eigene Übersetzung: für die Wort-Zuordnung (interlin.js)
     const bv = d.entry.title === 'Berakhot' && d.entry.kind === 'he' ? ' data-bavli="1"' : '';

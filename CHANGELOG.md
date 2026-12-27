@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **“Urim (KI-Entwurf)”: sources on hover:** rest the pointer on a commentator’s name (on a phone, tap it) to see who it is and from which work the interpretation comes; the work shown follows the book being read (Sarna on Genesis or on Exodus). Works in the commentary column, in the reading text and in the subject panel.
 - **Search finds other spellings of names:** *Kain* also finds *Kajin*, *Hiob* finds *Ijob*, *Mose* finds *Mosche* and *Moscheh* (about 210 names, read off the German Bible editions). The spellings searched are shown; quotation marks search only the one entered.
 - **Jerusalem Talmud word by word (Seder Zeraim):** Guggenheimer’s English translation under the Hebrew text in all eleven tractates. All eleven tractates have been read segment by segment and corrected.
 - **Goldschmidt’s Talmud corrected from the printed book:** 18,180 segments of the Sefaria text in all 37 tractates (misread, missing and split words, spacing, broken markup), both in the normal view and in the word-by-word view. Tractates already downloaded are corrected at the next start.
