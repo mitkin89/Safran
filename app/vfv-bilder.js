@@ -1119,4 +1119,193 @@ window.VFV_BILDER = {
       { a: 'Wo sind wir jetzt?', f: '2koe-25-27-ration.jpg', t: 'Tontafel aus Babylon, 6. Jh. v., Vorderasiatisches Museum in Berlin. In Keilschrift ist notiert, wie viel Öl Jehojachin, der König von Jehuda, und seine Söhne bekamen.', q: 'Foto: Scallaham, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet.JPG', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
     ],
   },
+  Isaiah: {
+    1: [
+      { a: 'Hat er das alles gesehen', f: 'jes-01-01-rolle.jpg', t: 'Der Anfang des Buches in der Großen Jeschajahu-Rolle aus Qumran, etwa 2100 Jahre alt. Die erste Zeile beginnt rechts oben mit „Vision Jeschajahus, des Sohnes von Amoz“. Vokalzeichen fehlen noch.', q: 'Israel-Museum, Jerusalem / Google Art Project, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project-x4-y0.jpg' },
+      { a: 'Was sieht man? Ein weites', f: 'jes-01-08-huette.jpg', t: 'Wächterhütte auf Stelzen an einem Weinberg am Fuß des Tabor, um 1920–1933. Ein paar Stangen und Tücher genügten für die Zeit der Ernte; danach blieb so eine Hütte leer zurück.', q: 'American Colony (Jerusalem), um 1920–1933, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019706412/' },
+    ],
+    2: [
+      { a: 'Wie sahen sie aus? Vielleicht', f: 'jes-02-16-schiff.jpg', t: 'Schiff mit zwei Ruderreihen, Schilden an der Reling und Rammsporn. Relief aus dem Palast Sanheribs in Ninive, um 700 v. Vermutlich haben Phönizier es gebaut und gerudert. Tarschisch-Schiffe waren Handelsschiffe für weite Fahrten.', q: 'Foto: World Imaging, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:AssyrianWarship.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+      { a: 'Und die Fledermaus?', f: 'jes-02-20-fledermaus.jpg', t: 'Ein Nilflughund, die große Fledermaus des Landes, im Nachtflug. Tagsüber hängen diese Tiere in dunklen Höhlen.', q: 'Foto: Oren Peles, bearbeitet von MathKnight, Wikimedia Commons, CC BY 2.5', u: 'https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_11327_Wildlife_and_Plants_of_Israel-Bat-003.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
+    ],
+    3: [
+      { a: 'We-ha-saharonim', f: 'jes-03-18-monde.jpg', t: 'Goldene Ohrringe in Form der Mondsichel aus Zypern, 5. Jahrhundert v. bis 1. Jahrhundert n. Schmuck in Mondform nennt auch unser Vers.', q: 'The Metropolitan Museum of Art, 74.51.3889, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/243307' },
+      { a: 'Ha-tabbaot', f: 'jes-03-21-schmuck.jpg', t: 'Schmuck im Israel-Museum. Links ein Steinkästchen mit goldenen Ohrringen, zum Teil aus Achsiw im Norden des Landes, 8.–6. Jahrhundert v.; daneben Perlenketten und Fingerringe.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Limestone,_Glass,_%26_Ivory_Cosmetic_Palettes,_8th-7th_C._BC,_%26_Other_Jewelry_(42313852165).jpg' },
+      { a: 'We-ha-giljonim', f: 'jes-03-23-spiegel.jpg', t: 'Bronzespiegel aus Asor bei Tel Aviv, 11. Jahrhundert v. Die Scheibe wurde blank poliert, bis man sich darin sah; der Dorn unten steckte in einem Griff.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Mirror,_Azor,_11th_Century_BC_(42313862095).jpg' },
+    ],
+    5: [
+      { a: 'Wa-jiwen', f: 'jes-05-02-turm.jpg', t: 'Wachturm in einem Weinberg, um 1900–1920. Er ist aus den Feldsteinen geschichtet, die man vorher vom Acker lesen musste. Oben sitzt eine Laubhütte für den Wächter.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019692803/' },
+      { a: 'Wie sah das aus? Auf assyrischen', f: 'jes-05-12-floete.jpg', t: 'Drei Musikanten aus Ton: Links und rechts wird die Doppelflöte geblasen (Tel Malchata und Achsiw, 8.–7. Jahrhundert v.), in der Mitte spielt jemand ein Saiteninstrument (Aschdod, 10. Jahrhundert v.).', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pottery_Harpist_%26_Double-Flute_Player,_10th_%26_8th-7th_Century_BC_(42499985724).jpg' },
+    ],
+    6: [
+      { a: 'Wozu die Zange?', f: 'jes-06-06-zange.jpg', t: 'Links eine Zange, rechts ein Dreizack aus Bronze, aus Akko, 14.–13. Jahrhundert v. Nach Angabe des Israel-Museums dienten sie beim Opfer.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Trident_%26_Tongs_for_Sacrificial_Offerings,_14th-13th_C._BC_(41407159740).jpg' },
+    ],
+    7: [
+      { a: 'Woher kennt man die Dornen?', f: 'jes-07-24-distel.jpg', t: 'Syrische Kratzdistel mit einer Wildbiene, auf dem Karmel. Solche stachligen Pflanzen breiten sich aus, wo niemand mehr hackt. Welche Dornen der Vers genau meint, weiß man nicht.', q: 'Foto: Gideon Pisanty (Gidip), Wikimedia Commons, CC BY 3.0', u: 'https://commons.wikimedia.org/wiki/File:Eucera_cinnamomea_female_1.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
+    ],
+    8: [
+      { a: 'Eine Tafel aus Stein oder Holz', f: 'jes-08-01-schreibtafel.jpg', t: 'Zwei Schreibtafeln aus Elfenbein aus dem Palast von Nimrud in Assyrien, um 721–705 v., also aus der Zeit Jeschajahus. In die Vertiefung kam Wachs; darin schrieb man mit einem spitzen Griffel.', q: 'The Metropolitan Museum of Art, 54.117.12a, b, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/324332' },
+      { a: 'Was ist der Schiloach?', f: 'jes-08-06-schiloach.jpg', t: 'Der Schiloach-Teich in Jerusalem auf einem Foto von 1896. Das Wasser kommt still aus der Gichon-Quelle, kein Vergleich mit dem Eufrat. Der Tunnel, der es heute herführt, ist wohl etwas jünger als unser Vers.', q: 'Alfred S. Campbell, 1896, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2017651177/' },
+    ],
+    9: [
+      { a: 'Billig und teuer', f: 'jes-09-09-sykomore.jpg', t: 'Sykomore, auch Maulbeerfeige genannt, in Tel Aviv. Ihre kleinen Feigen wachsen in dichten Büscheln direkt am Stamm. Das leichte Holz war das übliche Bauholz; Zedern musste man teuer einführen.', q: 'Foto: Biberbaer, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Tel_Aviv-Yafo_03.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    11: [
+      { a: 'Welche Tiere sind es?', f: 'jes-11-06-leopard.jpg', t: 'Leopard im Zoo von Ramat Gan. In biblischer Zeit lebten Leoparden auch im Land Israel. Dass so ein Jäger friedlich neben einem Böckchen liegt, wäre ein neuer Zustand der Welt.', q: 'Foto: Ih8win, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Arabian_leopard_in_Tel-Aviv.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Welche Schlangen?', f: 'jes-11-08-viper.jpg', t: 'Die Palästinaviper, eine gefährliche Giftschlange im Land Israel. Heute heißt sie auf Hebräisch „Zefa“. Welche Schlangen der Vers genau meint, ist nicht sicher.', q: 'Foto: Arbel Levy, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:ArbeLevy-Vipera_palaestinae_4.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    12: [
+      { a: 'Ein Fest aus einem Vers', f: 'jes-12-03-brunnen.jpg', t: 'Frauen am Dorfbrunnen, Aufnahme der Matson-Sammlung, Mitte des 20. Jahrhunderts. Bevor es Leitungen gab, holte man jeden Tag Wasser; am Brunnen traf sich das ganze Dorf.', q: 'Matson Photo Service, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019705759/' },
+    ],
+    13: [
+      { a: 'Wer waren die Meder?', f: 'jes-13-17-meder.jpg', t: 'Relief, wohl aus Persepolis in Persien, um 358–338 v. Rechts, eine Stufe höher, geht ein Meder mit Waffe und Deckelgefäß, hinter ihm ein Perser. Meder und Perser gehörten damals zu einem Reich.', q: 'The Metropolitan Museum of Art, 34.158, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/323178' },
+      { a: 'Das heutige Babel', f: 'jes-13-19-babylon.jpg', t: 'Die Ruinen von Babylon, fotografiert 1932. Zwischen Schutthügeln stehen Reste mächtiger Ziegelbauten; am Horizont die Palmen am Eufrat.', q: 'American Colony (Jerusalem), 1932, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019706850/' },
+      { a: 'Benot jaana', f: 'jes-13-21-strauss.jpg', t: 'Ein Strauß, hier in Südafrika. Früher lebten Strauße auch in den Wüsten des Nahen Ostens; dort sind sie im 20. Jahrhundert ausgestorben. Manche Ausleger denken in unserem Vers eher an Eulen.', q: 'Foto: Jerry Fischer, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:African-Ostrich_(Addo-Elephant-Park)_JF_5091.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    14: [
+      { a: 'Welcher Stern?', f: 'jes-14-12-venus.jpg', t: 'Die Venus als Morgenstern, unter ihr geht der schmale Mond auf. Kein Stern leuchtet heller, doch sobald die Sonne kommt, verschwindet sie. Aufgenommen in Chile, 2016.', q: 'Foto: P. Horálek/ESO, Wikimedia Commons, CC BY 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Venus_and_the_Moon_strike_a_pose.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+      { a: 'Ein geflügeltes Fabelwesen', f: 'jes-14-29-uraeus.jpg', t: 'Schlange mit Flügeln: ein ägyptisches Amulett aus Goldblech, 664–380 v. Die geflügelte Kobra galt in Ägypten als Schutzwesen.', q: 'The Metropolitan Museum of Art, 23.10.30, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/561534' },
+    ],
+    15: [
+      { a: 'Kir Moaw', f: 'jes-15-01-kerak.jpg', t: 'Kerak in Jordanien, um 1900–1920, nach verbreiteter Ansicht das biblische Kir in Moab. Die Stadt liegt auf einem steilen Bergrücken. Die Mauern, die man sieht, stammen aus viel späterer Zeit.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019693173/' },
+    ],
+    17: [
+      { a: 'Wie erntet man Oliven?', f: 'jes-17-06-oliven.jpg', t: 'Olivenernte im Land Israel, um 1900–1920. Einer ist in den Baum geklettert, eine Leiter lehnt am Ast. Was ganz oben an den Zweigen hängt, bleibt leicht übrig.', q: 'American Colony (Jerusalem), um 1900–1920, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019696818/' },
+      { a: 'Räucheraltäre: So viele', f: 'jes-17-08-raeucheraltaere.jpg', t: 'Kleine Räucheraltäre aus Kalkstein aus Megiddo, aus der Königszeit. Oben an den Ecken sitzen „Hörner“. Solche Altäre standen in Heiligtümern und auch in Wohnhäusern.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Limestone_Incense_Altar,_Megiddo,_8th_Century_BC_(42500035834).jpg' },
+      { a: '„Wie Distelballen“', f: 'jes-17-13-gundelia.jpg', t: 'Gundelie, eine stachlige Steppenpflanze, hier in Kurdistan. Im Sommer trocknet sie aus, bricht am Boden ab und rollt im Wind davon. Manche Ausleger erkennen in ihr den „Galgal“ unseres Verses.', q: 'Foto: Khoshhat, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:.Gundelia-Kengir_01.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+    18: [
+      { a: 'Kusch schickt Gesandte', f: 'jes-18-01-kusch.jpg', t: 'Kopf eines Königs aus Kusch, dem Land südlich von Ägypten, um 721–664 v. Damals regierten Kuschiten auch in Ägypten. An der Stirn trug er zwei Schlangen, das Zeichen dieser Könige.', q: 'The Metropolitan Museum of Art, 2021.41.88, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/329866' },
+      { a: 'Boote aus Papier?', f: 'jes-18-02-boot.jpg', t: 'Bootsmodell aus dem Grab des Meketre in Theben, um 1980 v. Es ist aus Holz, doch der grüne Rumpf und die geschwungenen Enden ahmen ein Boot aus gebündeltem Papyrus nach. Sechzehn Männer paddeln.', q: 'The Metropolitan Museum of Art, 20.3.5, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544211' },
+    ],
+    19: [
+      { a: 'Warum gerade die Leinenmacher?', f: 'jes-19-09-weber.jpg', t: 'Weberin an ihrem Webstuhl. Malerei aus dem Grab des Chnumhotep in Ägypten, um 1897–1878 v., in einer Kopie des 20. Jahrhunderts. Ägypten war berühmt für sein Leinen aus Flachs.', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 33.8.16, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548575' },
+    ],
+    20: [
+      { a: 'Gibt es Spuren in Aschdod', f: 'jes-20-01-sargon.jpg', t: 'König Sargon II. von Assyrien auf einer Stele aus Kition auf Zypern, spätes 8. Jahrhundert v. Auch in Aschdod fand man Bruchstücke einer Sargon-Stele. Im ganzen Tanach kommt sein Name nur hier vor.', q: 'Foto: Osama Shukir Muhammed Amin, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Upper_part_of_the_stela_of_Sargon_II_from_Cyprus,_late_8th_century_BCE._Pergamon_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    21: [
+      { a: 'Tema:', f: 'jes-21-14-tema.jpg', t: 'Tema, heute Taima, eine Oase im Nordwesten Arabiens. Hinter den Lehmmauern der Altstadt stehen Dattelpalmen. Hier kamen Karawanen nach langen Wüstenwegen wieder ans Wasser.', q: 'Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:Old_town_of_Tayma_2020.jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
+    ],
+    22: [
+      { a: 'Was suchen Elam und Kir', f: 'jes-22-06-elamiter.jpg', t: 'Ein Bogenschütze aus Elam, im Südwesten des heutigen Iran, auf dem Rücken der Köcher. Relief aus Ninive, 7. Jahrhundert v. Die Elamiter waren als Bogenschützen bekannt.', q: 'Foto: Osama Shukir Muhammed Amin, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Elamite_archer._Alabaster._From_Nineveh,_Iraq._Reign_of_Ashurbanipal_II,_668-627_BCE._The_Burrell_Collection,_Glasgow,_UK.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Das Wasser: Sie leiteten', f: 'jes-22-11-inschrift.jpg', t: 'Die Schiloach-Inschrift in einer Nachbildung. Das Original aus dem Wassertunnel in Jerusalem, um 700 v., liegt in Istanbul. Sie erzählt auf Hebräisch, wie zwei Trupps von beiden Seiten gruben und sich in der Mitte trafen.', q: 'Foto: Wikikati, Wikimedia Commons, gemeinfrei, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Siloam_Inscription_2.jpg' },
+      { a: 'Kennt man das Grab?', f: 'jes-22-16-felsgrab.jpg', t: 'Felsgrab in Silwan gegenüber der Davidsstadt, 8. Jahrhundert v. Es ist ganz aus dem Berg herausgehauen. Vornehme Leute aus Jerusalem ließen sich hier solche Gräber machen.', q: 'Foto: MMO:VAS Monoliths, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:Monolith-3,_the_so-called_%22Tomb_of_Pharaoh\'s_Daughter%22_-2.jpg' },
+      { a: 'Ein Schlüssel auf der Schulter?', f: 'jes-22-22-schluessel.jpg', t: 'Hausschlüssel aus Eisen mit Holzgriff, 132–135 n., aus der „Höhle der Briefe“ in der Wüste Juda. Mit den Zinken hob man die Stifte an, die den Riegel sperrten. Schlüssel für Palasttore darf man sich noch viel größer denken.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Iron_%26_Wood_Knives_and_House_Keys,_Judean_Desert,_132-135_AD_(29347616768).jpg' },
+    ],
+    23: [
+      { a: 'Man sieht die Szene vor sich', f: 'jes-23-01-tyrus.jpg', t: 'Tyrus, hebräisch Zor, im Jahr 1839, hinten rechts am Wasser. Lithografie nach David Roberts. In biblischer Zeit lag die Stadt auf einer Insel; erst Alexander der Große ließ einen Damm hinüber bauen.', q: 'Louis Haghe nach David Roberts, 1843, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2002717514/' },
+      { a: 'Händler als Fürsten?', f: 'jes-23-08-purpur.jpg', t: 'Purpurschnecken und Stoffe in ihren Farben, Schaustück im Naturhistorischen Museum Wien. Für ein wenig Farbe brauchte man Tausende Schnecken. Purpur machte die Kaufleute von Tyrus reich.', q: 'Foto: U.Name.Me, bearbeitet von TeKaBe, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Purple_Purpur_(retouched).jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Lustig oder traurig?', f: 'jes-23-16-leier.jpg', t: 'Frau mit einer Leier im Arm, Tonfigur aus Zypern, um 600–480 v. Zypern lag Tyrus gegenüber, und viele Phönizier lebten dort.', q: 'The Metropolitan Museum of Art, 74.51.1672, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/241227' },
+    ],
+    27: [
+      { a: 'Bei Israels Nachbarn', f: 'jes-27-01-leviatan.jpg', t: '„Das ist Leviatan“ steht unter dem Bild. Der riesige Fisch krümmt sich zu einem Kreis. Hebräische Handschrift aus Nordfrankreich, um 1278.', q: 'British Library, Add. MS 11639, Bl. 518b, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:North_French_Hebrew_Miscellany_518b_Leviathan.jpg' },
+    ],
+    28: [
+      { a: 'Was ist der Kranz?', f: 'jes-28-01-blumenkragen.jpg', t: 'Ein Halskragen aus Olivenblättern und Kornblumen, auf Papyrus genäht. Er ist über 3300 Jahre alt und ganz verwelkt. Ägypten, aus dem Fund mit den Resten von der Bestattung Tutanchamuns, 14. Jh. v.', q: 'The Metropolitan Museum of Art, 09.184.215, gemeinfrei', u: 'https://www.metmuseum.org/art/collection/search/548832' },
+      { a: 'Gott als Baumeister', f: 'jes-28-17-lot.jpg', t: 'Ein Senklot aus rotem Karneol, Ägypten, 15. Jh. v. An einer Schnur hängend zeigt das Lot, ob eine Mauer gerade steht. Eingeritzt ist der Name der Königin Hatschepsut.', q: 'The Metropolitan Museum of Art, 41.160.149, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548705' },
+      { a: 'Kezach', f: 'jes-28-25-schwarzkuemmel.jpg', t: 'Schwarzkümmel in Blüte. In den Kapseln reifen kleine schwarze Samen, die man als Gewürz verwendet. Nach verbreiteter Ansicht ist das der „Kezach“ unseres Verses.', q: 'Foto: C T Johansson, Wikimedia Commons, CC BY 3.0', u: 'https://commons.wikimedia.org/wiki/File:IMG_0502_Nigella_sativa.jpg', l: 'https://creativecommons.org/licenses/by/3.0/deed.de' },
+      { a: 'Was ist ein Dreschschlitten?', f: 'jes-28-27-dreschschlitten.jpg', t: 'Die Unterseite eines Dreschschlittens. In dem Holz stecken viele Reihen scharfer Zähne. Pferde oder Rinder zogen ihn über das Getreide. Rahmi-M.-Koç-Museum, Istanbul.', q: 'Foto: Александр Сигачёв, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Istambul_-_Rahmi_M._Ko%C3%A7_Museum_-_Threshing_Board_and_Wooden_Scratch_Plough_-_2026-03_-_p02.jpg' },
+    ],
+    29: [
+      { a: 'Was ist ein versiegeltes Buch?', f: 'jes-29-11-siegel.jpg', t: 'Ein Siegel aus Lehm, noch mit der Schnur. Es gehört zu den Briefen des Ägypters Hekanacht, 20. Jh. v. Wer den Brief lesen wollte, musste zuerst das Siegel lösen.', q: 'The Metropolitan Museum of Art, 2018.595.2, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/572490' },
+    ],
+    30: [
+      { a: 'Eine Schlange, die weit springt', f: 'jes-30-06-otter.jpg', t: 'Eine Sandrasselotter (Echis coloratus) in Samar in der Arawa. Ihr Biss ist sehr giftig. Hebräisch heißt sie heute „Efa“, wie das Tier in unserem Vers.', q: 'Foto: Daniel Hinckley, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Echis_coloratus%2C_Israel.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Wie worfelt man?', f: 'jes-30-24-worfeln.jpg', t: 'Zwei Männer worfeln Getreide im Libanon, altes Foto, um 1900–1920. Der Wind trägt die leichte Spreu fort, die schweren Körner fallen herunter.', q: 'American Colony (Jerusalem), Library of Congress, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Characters_and_industries%2C_etc._Winnowing_grain_in_the_Lebanon_LOC_matpc.02210_%28cropped%29.jpg' },
+    ],
+    32: [
+      { a: 'Was ist ein Wildesel?', f: 'jes-32-14-wildesel.jpg', t: 'Wildesel in der Steppe Irans. Sie sind scheu und leben weitab von Menschen. Wo sie weiden, wohnt niemand mehr.', q: 'Foto: موسی مزینانیان, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Equus_hemionus_onager_350907110.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+    33: [
+      { a: 'Die Beute liegt so dicht', f: 'jes-33-04-heuschrecke.jpg', t: 'Eine Wüstenheuschrecke, aufgenommen im März 2013. In Schwärmen fressen diese Tiere in kurzer Zeit ganze Felder leer.', q: 'Foto: Adam Matan, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:Desert_Locust.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+      { a: 'Luzzatto erklärt es aus der Seefahrt', f: 'jes-33-21-schiff.jpg', t: 'Ein ägyptisches Schiff mit Ruderern. Vom Mast laufen viele Seile zur unteren Stange. Malerei aus dem Grab des Huy, 14. Jh. v., moderne Kopie.', q: 'Charles K. Wilkinson, The Metropolitan Museum of Art, 30.4.19, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548577' },
+    ],
+    34: [
+      { a: 'Wo liegt Bozra?', f: 'jes-34-06-bozra.jpg', t: 'Mauerreste von Bozra im heutigen Jordanien, beim Dorf Busaira. Bozra war eine wichtige Stadt in Edom.', q: 'Foto: Bashar Tabbah, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Bozrah_%281%29.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'We-janschof', f: 'jes-34-11-uhu.jpg', t: 'Ein Wüstenuhu in einer Felshöhle, Algerien. Er jagt nachts und brütet in Felsspalten und Ruinen. Vielleicht ist er oder eine verwandte Eule der „Janschuf“.', q: 'Foto: mourad-harzallah, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Bubo_ascalaphus%2C_A%C3%AFn_Taghrout%2C_Algeria_1.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+    35: [
+      { a: 'Welche Blume ist es?', f: 'jes-35-01-krokus.jpg', t: 'Ein Krokus blüht mitten in der Wüste, zwischen Steinen auf dem Berg Ramon im Negev. Welche Blume der Vers mit „Chawazelet“ meint, ist nicht sicher.', q: 'Foto: Yuvalr, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Crocus_damascenus_flower%2C_Mount_Ramon%2C_Israel_%282%29.JPG', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    36: [
+      { a: 'Ein Heer zum Reden?', f: 'jes-36-02-lachisch.jpg', t: 'Die Belagerungsrampe von Lachisch. Die Assyrer schütteten Steine an den Hang, um ihre Rammböcke an die Mauer zu bringen. Das war 701 v.', q: 'Foto: Wilson44691, Wikimedia Commons, CC BY-SA 3.0', u: 'https://commons.wikimedia.org/wiki/File:LachishRamp053011.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
+    37: [
+      { a: 'Warum endet das Kapitel', f: 'jes-37-38-asarhaddon.jpg', t: 'Der assyrische König Asarhaddon, der Sohn und Nachfolger Sanheribs. Oben sind Zeichen seiner Götter zu sehen. Stele aus Sam’al, 671 v., Pergamonmuseum in Berlin.', q: 'Foto: Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Detail._Sam%27al_stele_of_Esarhaddon%2C_671_BCE%2C_Pergamon_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    38: [
+      { a: 'Segler und Kranich', f: 'jes-38-14-kranich.jpg', t: 'Zwei Kraniche im Flug über Israel. Ihr lauter Ruf ist weit zu hören. Viele meinen, dass mit „Agur“ in unserem Vers der Kranich gemeint ist.', q: 'Foto: Greg Schechter, Wikimedia Commons, CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:Common_Cranes%2C_Israel_%2815191909403%29.jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
+      { a: 'Welche Vögel sind es?', f: 'jes-38-14-segler.jpg', t: 'Ein Mauersegler im Flug, aufgenommen in Barcelona. Er ruft hoch und schrill. Vielleicht ist er der „Sis“, dessen Stimme Chiskijahu mit seinem Klagen vergleicht.', q: 'Foto: pau.artigas, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Apus_apus_-Barcelona%2C_Spain-8_%281%29.jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
+    ],
+    40: [
+      { a: 'Gott allein: So Daʿat Mikra und', f: 'jes-40-12-waage.jpg', t: 'Eine Waage, 7.–6. Jh. v., Israel-Museum. Nur die beiden Schalen aus Bronze sind alt, Balken und Schnüre sind ergänzt. Links liegt ein Gewicht, rechts liegen Silberstücke.', q: 'Foto: Gary Todd, Wikimedia Commons, CC0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Bronze_Scale_%28Original_Pans%29%2C_7th-6th_Century_BC_%2843218460111%29.jpg' },
+      { a: 'Es gibt babylonische Anweisungen', f: 'jes-40-19-goldschmiede.jpg', t: 'Handwerker bei der Arbeit an Gefäßen, Schmuck und Figuren, unten in der Mitte an einer goldenen Sphinx. Malerei aus einem Grab in Ägypten, 14. Jh. v., moderne Kopie.', q: 'Norman de Garis Davies, The Metropolitan Museum of Art, 30.4.103, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548568' },
+      { a: 'Der Himmel aus Stoff', f: 'jes-40-22-zelt.jpg', t: 'Ein Beduinenzelt im Ostjordanland, altes Foto. Die dunkle Decke ist mit Stricken und Stangen weit ausgespannt. Auf dem Dach trocknet Käse.', q: 'Matson Collection, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019697208/' },
+      { a: 'Adler oder Geier?', f: 'jes-40-31-geier.jpg', t: 'Ein Gänsegeier über Gamla auf dem Golan. Er kreist lange, ohne mit den Flügeln zu schlagen. Viele halten ihn für den „Nescher“ der Bibel, den man meist „Adler“ übersetzt.', q: 'Foto: Rachel Weissler (רחל וייסלר), PikiWiki Israel, Wikimedia Commons, CC BY 2.5, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:144409_eagles_in_gamla_-_golan_heights_PikiWiki_Israel.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
+    ],
+    42: [
+      { a: 'Leute aus der Stadt Sela', f: 'jes-42-11-sela.jpg', t: 'Der Felsen as-Sila im Süden Jordaniens, ringsum steile Abhänge. Oben liegt eine alte Festung. Vielleicht ist das Sela, der „Fels“ in Edom.', q: 'Foto: Yazan Qatamin, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%87%D8%B6%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D9%8A_%D8%A7%D9%82%D9%8A%D9%85%D8%AA_%D8%B9%D9%84%D9%89_%D8%B8%D9%87%D8%B1%D9%87%D8%A7_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B9_%D9%88%D9%87%D9%8A_%D9%87%D8%B6%D8%A8%D8%A9_%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A_%D9%85%D8%AD%D8%A7%D8%B7%D8%A9_%D8%A8%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D9%81_%D8%A7%D9%84%D8%AE%D8%B7%D8%B1%D8%A9.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    44: [
+      { a: 'Wie bei einem Sklaven', f: 'jes-44-05-hand.jpg', t: 'Aramäische Urkunde aus Elephantine in Ägypten, 427 v. Ein Jude namens Meschulam lässt seine Magd frei. Auf ihrer rechten Hand stand sein Name: „dem Meschulam gehörend“. Im Vers schreibt sich jemand den Namen Gottes auf die Hand.', q: 'Brooklyn Museum, 47.218.90, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Freedom_for_Tamut_and_Yehoishema%2C_June_12%2C_427_B.C.E.%2C47.218.90.jpg' },
+      { a: 'Lauter Werkzeuge', f: 'jes-44-13-tischler.jpg', t: 'Ein Tischler bohrt mit dem Bogenbohrer ein Loch in einen Stuhl. Rechts liegen Dechsel und Winkel. Malerei aus dem Grab des Rechmire, Ägypten, 15. Jh. v., moderne Kopie.', q: 'Nina de Garis Davies, The Metropolitan Museum of Art, 31.6.29, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/544640' },
+      { a: 'Ist es so gekommen?', f: 'jes-44-28-zylinder.jpg', t: 'Der Kyros-Zylinder aus Babylon, 6. Jh. v., British Museum. In Keilschrift erzählt König Koresch (Kyros), wie er Babylon einnahm und Heiligtümer wiederherstellen ließ.', q: 'Foto: Prioryman, Wikimedia Commons, CC BY-SA 3.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_front.jpg', l: 'https://creativecommons.org/licenses/by-sa/3.0/deed.de' },
+    ],
+    45: [
+      { a: 'Ein Perser als', f: 'jes-45-01-kyros.jpg', t: 'Das Grab des Königs Koresch (Kyros) in Pasargadae im heutigen Iran, 6. Jh. v. Sechs hohe Stufen führen zu einem kleinen Haus aus Stein.', q: 'Foto: Diego Delso, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Pasargadae%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_01.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Bronze und Eisen kommen', f: 'jes-45-02-balawat.jpg', t: 'Bronzebänder von einem assyrischen Stadttor aus Balawat, 9. Jh. v. Sie hielten die Holzbretter zusammen. Zu sehen sind Männer vor dem König. Nachbildung im British Museum.', q: 'Foto: Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Balawat_gate_of_Shalmaneser_III%2C_bronze_stripe%2C_detail%2C_the_British_Museum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Wer waren diese Völker?', f: 'jes-45-14-nubier.jpg', t: 'Leute aus Kusch (Nubien) bringen dem Pharao Gaben, darunter Rinder und eine Giraffe. Malerei aus dem Grab des Huy, Ägypten, 14. Jh. v., moderne Kopie.', q: 'Charles K. Wilkinson, The Metropolitan Museum of Art, 30.4.21, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548571' },
+    ],
+    46: [
+      { a: 'Als Beute', f: 'jes-46-01-goetter.jpg', t: 'Assyrische Soldaten tragen auf ihren Schultern Götterbilder aus einer besiegten Stadt weg. Relief aus dem Palast Tiglat-Pilesers III. in Nimrud, 8. Jh. v., British Museum.', q: 'Foto: Zunkir, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:Nimrud_Central_Palace_-_removal_of_enemy_gods.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    47: [
+      { a: 'Wie sah so eine Mühle aus?', f: 'jes-47-02-mahlen.jpg', t: 'Zwei Frauen mahlen Getreide mit der Handmühle, altes Foto, um 1900. In der Zeit Jeschajahus benutzte man noch flache Reibsteine. Die Arbeit war mühsam.', q: 'American Colony (Jerusalem), zwischen 1898 und 1914, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019698699/' },
+      { a: 'Die den Himmel zerteilen', f: 'jes-47-13-sterne.jpg', t: 'Eine runde Tontafel mit Sternbildern, Linien und Keilschrift. Sie stammt aus Ninive in Assyrien, etwa 7. Jh. v., British Museum. Solches Wissen diente auch der Deutung der Zukunft.', q: 'Foto: BabelStone, Wikimedia Commons, CC0', u: 'https://commons.wikimedia.org/wiki/File:British_Museum_Cuneiform_planisphere_K8538.jpg' },
+    ],
+    49: [
+      { a: 'Assuan im Süden', f: 'jes-49-12-syene.jpg', t: 'Die Nilinsel Elephantine bei Assuan mit Ruinen der alten Stadt. Hier lebte im 5. Jh. v. eine jüdische Gemeinde. Nach verbreiteter Ansicht meint „Sinim“ diese Gegend.', q: 'Foto: YuliaLim, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Elephantine_from_the_Nile_river.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    51: [
+      { a: 'Was sieht man? Einen Steinbruch', f: 'jes-51-01-steinbruch.jpg', t: 'Die Höhle des Zidkijahu unter der Altstadt von Jerusalem. Sie ist ein großer unterirdischer Steinbruch, den Menschen in den Fels gehauen haben.', q: 'Foto: Ovedc, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:By_ovedc_-_Zedekiah%27s_Cave_-_04.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+      { a: 'Warum gerade sie? Die Motte', f: 'jes-51-08-motte.jpg', t: 'Eine Kleidermotte, stark vergrößert. In Wirklichkeit ist sie nicht einmal einen Zentimeter lang. Ihre Raupen fressen Löcher in Wolle.', q: 'Foto: Ben Sale, Wikimedia Commons, CC BY 2.0', u: 'https://commons.wikimedia.org/wiki/File:-0236-_Tinea_bisselliella_%2851113486792%29.jpg', l: 'https://creativecommons.org/licenses/by/2.0/deed.de' },
+      { a: 'Warum dieses Bild? Es ist', f: 'jes-51-20-oryx.jpg', t: 'Eine Arabische Oryx im Wildgehege Jotvata in der Arawa. Vielleicht ist sie der „To“ unseres Verses, ein starkes Tier, das hilflos im Netz liegt. Andere denken an ein Wildrind.', q: 'Foto: Dr. Zachi Evenor, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Oryx_leucoryx_-_Chai-Bar_Yotvata_2024-04-25_IZE-027-Wikipedia.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    53: [
+      { a: 'Was ist so unglaublich?', f: 'jes-53-01-rolle.jpg', t: 'Kapitel 53 in der Großen Jeschajahu-Rolle aus Qumran, etwa 2. Jh. v. Oben rechts beginnt es mit „Mi heemin“ – „Wer hat geglaubt“. Die Rolle liegt in Jerusalem.', q: 'Foto: Ardon Bar Hama, Wikimedia Commons, gemeinfrei', u: 'https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg' },
+    ],
+    55: [
+      { a: 'Ein Gegenwort zur Not', f: 'jes-55-01-wasserverkaeufer.jpg', t: 'Ein Wasserträger in Jerusalem mit gefüllten Schläuchen aus Tierhaut, altes Foto. Solche Männer brachten das Wasser zu den Leuten. Der Prophet ruft: Kommt und trinkt, ohne Geld!', q: 'Unbekannter Fotograf, zwischen 1900 und 1940, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2025710766/' },
+      { a: 'Berosch', f: 'jes-55-13-myrte.jpg', t: 'Blühende Myrte, aufgenommen in Athen. Ihre Blätter bleiben das ganze Jahr grün und duften. Hebräisch heißt sie „Hadas“ und gehört zum Feststrauß von Sukkot.', q: 'Foto: George E. Koronaios, Wikimedia Commons, CC BY-SA 2.0', u: 'https://commons.wikimedia.org/wiki/File:Common_Myrtle_%28Myrtus_communis%29_in_Athens_on_July_4%2C_2023.jpg', l: 'https://creativecommons.org/licenses/by-sa/2.0/deed.de' },
+    ],
+    56: [
+      { a: 'Stumme Hunde', f: 'jes-56-10-hund.jpg', t: 'Ein Diener des Königs Assurbanipal hält einen großen Jagdhund an der Leine. Relief aus Ninive, um 640 v., British Museum. Ein guter Hund ist wachsam, die Wächter im Vers sind es nicht.', q: 'Foto: Zunkir, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Lion_Hunt_of_Ashurbanipal_-_hunting_dog.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    58: [
+      { a: 'Eine Quelle, die nicht lügt', f: 'jes-58-11-quelle.jpg', t: 'Ein Avdat, eine Quelle in einer engen Schlucht im Negev. Ihr Wasser füllt mitten in der Wüste ein tiefes Becken.', q: 'Foto: Rachel Weissler (רחל וייסלר), PikiWiki Israel, Wikimedia Commons, CC BY 2.5, zugeschnitten', u: 'https://commons.wikimedia.org/wiki/File:148186_ein_avdat_PikiWiki_Israel.jpg', l: 'https://creativecommons.org/licenses/by/2.5/deed.de' },
+    ],
+    59: [
+      { a: 'Was bringen sie da zur Welt?', f: 'jes-59-05-spinnennetz.jpg', t: 'Ein Spinnennetz zwischen Zweigen. Es ist kunstvoll gewebt, aber niemand kann sich damit bekleiden.', q: 'Foto: Andreas Eichler, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:2017.10.15.-03-Kirschgartshaeuser_Schlaege_Mannheim--Radnetz_im_Baum.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    60: [
+      { a: 'Warum Scheba?', f: 'jes-60-06-kamele.jpg', t: 'Eine Kamelkarawane in der Wüste zwischen dem Negev und dem Sinai, altes Foto. Die Tiere tragen schwere Lasten.', q: 'American Colony (Jerusalem), zwischen 1934 und 1939, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/2019708637/' },
+      { a: 'Warum Tauben?', f: 'jes-60-08-tauben.jpg', t: 'Viele kleine Nischen in den Wänden eines alten Baus in Chorwat Melach bei Or Akiva. Vermutlich hielt man hier Tauben, und jede flog in ihre Nische zurück.', q: 'Foto: SigTif, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Columbarium_Horvat_Melach.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    61: [
+      { a: 'Mit den Augen der Verliebten', f: 'jes-61-10-kopfputz.jpg', t: 'Kopfschmuck mit goldenen Blättern, dazu Perlen aus Lapislazuli und Karneol. Sumer, etwa 2600–2500 v. Frauen trugen ihn um die Stirn.', q: 'The Metropolitan Museum of Art, 33.35.3, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/322903' },
+    ],
+    62: [
+      { a: 'Warum dürfen sie nicht einmal', f: 'jes-62-06-mauer.jpg', t: 'Jerusalem mit seinen Mauern von Südwesten, altes Foto, zwischen 1860 und 1880. Vorn liegt das Hinnomtal. Die Mauern auf dem Bild stammen aus dem 16. Jh. n.', q: 'P. Bergheim, Library of Congress, gemeinfrei, zugeschnitten', u: 'https://www.loc.gov/pictures/item/92500413/' },
+    ],
+    63: [
+      { a: 'Wie arbeitete man in einer Kelter?', f: 'jes-63-02-keltern.jpg', t: 'Weinlese in Ägypten. Links treten Männer die Trauben und halten sich an Stricken fest. Rechts wird gepflückt. Malerei aus dem Grab des Ipui, 13. Jh. v., moderne Kopie.', q: 'Charles K. Wilkinson, The Metropolitan Museum of Art, 30.4.118, gemeinfrei, zugeschnitten', u: 'https://www.metmuseum.org/art/collection/search/548573' },
+    ],
+    65: [
+      { a: 'Aus dem Gast wird', f: 'jes-65-25-wolf.jpg', t: 'Ein Arabischer Wolf in Jordanien. Er ist kleiner als der Wolf in Europa. Für Schafe ist er gefährlich, umso erstaunlicher ist das Bild vom Frieden mit dem Lamm.', q: 'Foto: Ahmad Qarmish12, Wikimedia Commons, CC BY-SA 4.0', u: 'https://commons.wikimedia.org/wiki/File:Arabian_wolf_in_Jordan.jpg', l: 'https://creativecommons.org/licenses/by-sa/4.0/deed.de' },
+    ],
+    66: [
+      { a: 'Ein Vers auf der Mauer', f: 'jes-66-14-inschrift.jpg', t: '„Ihr werdet es sehen, und euer Herz wird sich freuen“: Unser Vers, in einen Stein der Westmauer des Tempelbergs in Jerusalem geritzt. Wann das geschah, ist umstritten.', q: 'Foto: Bukvoed, Wikimedia Commons, CC BY 4.0', u: 'https://commons.wikimedia.org/wiki/File:Jerusalem-Ophel-786c.jpg', l: 'https://creativecommons.org/licenses/by/4.0/deed.de' },
+    ],
+  },
 };
