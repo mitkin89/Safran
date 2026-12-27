@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-- **“Urim” and the map (Joshua first):** a 🗺 on 239 paragraphs opens the map with exactly the places the paragraph is about, labelled as in the text; uncertain locations are marked.
+- **“Urim” and the map (Genesis to Kings, without Leviticus):** a 🗺 on about 1,580 paragraphs opens the map with exactly the places the paragraph is about, labelled as in the text; uncertain locations are marked.
 - **Jumping to a verse with interlinear on:** a tiny trackpad movement after the click no longer leaves the view above the verse (e.g. from the outline).
 - **Word cards for Targum Jonathan:** the full word card (distribution, all forms, dictionaries) now covers the Prophets as well as the Torah targums, with German glosses. Targum words in the interlinear lines can be clicked, in the Torah too.
 - **“Urim (KI-Entwurf)”: sources on hover:** rest the pointer on a commentator’s name (on a phone, tap it) to see who it is and from which work the interpretation comes; the work shown follows the book being read (Sarna on Genesis or on Exodus). Works in the commentary column, in the reading text and in the subject panel.
