@@ -1552,6 +1552,13 @@ html.split #formsPanel { right: var(--p2w); }
 :is(#wcBody,#wcDict) .wcDE { margin: 2px 0; }
 :is(#wcBody,#wcDict) .wcDE > summary { cursor: pointer; line-height: 1.45; }
 :is(#wcBody,#wcDict) .wcDE > summary b { font-family: "HeDict", var(--he-font); font-size: 17px; font-weight: 600; }
+/* „In Tummim erklärt“: Stelle, Art und deutsche Überschrift der Erklärung */
+#wcBody .wcTm { margin: 5px 0; }
+#wcBody .wcTm > summary .fmRL { display: inline; }
+#wcBody .wcTm > summary .wcTmK { color: var(--muted); font-size: 11.5px; border: 1px solid var(--line); border-radius: 8px; padding: 0 6px; margin-inline-end: 2px; white-space: nowrap; }
+#wcBody .wcTm > summary b { font-family: inherit; font-size: 15px; }
+#wcBody .wcTm .dbody { font-size: 15px; max-height: none; }
+#wcBody .wcTm .dbody ul { margin: 4px 0; padding-inline-start: 18px; }
 :is(#wcBody,#wcDict) .wcDE > summary .snip { color: color-mix(in srgb, var(--fg) 72%, var(--muted)); font-size: 14.5px; }
 :is(#wcBody,#wcDict) .wcDE[open] > summary .snip { display: none; }
 :is(#wcBody,#wcDict) .wcDE .dbody { margin: 4px 0 8px 14px; font-size: 16px; max-height: 46vh; overflow: auto; padding-inline-end: 6px; font-family: "HeDict", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; }
