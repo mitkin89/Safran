@@ -97,7 +97,7 @@ for (const e of man) {
         }
       }
     }
-    const html = A.link(node, { last: '', trad, work: e.title });
+    const html = A.link(node, { last: '', trad, work: e.title, home: /^Urim /.test(e.title) ? `${srcTitle} ${addr.map(x => x + 1).join(':')}` : '', chapters: false });
     const clean = x => x.replace(/&amp;/g, '&').replace(/–/g, '-').trim();
     const refs = new Set(), orig = new Map(); // umgerechnete Stelle -> Angabe im Text
     for (const m of html.matchAll(/<a class="aref" data-sref="([^"]+)"(?: data-oref="([^"]+)" data-vt="([a-z]+)")?/g)) {
