@@ -1,0 +1,424 @@
+## Genesis 25,1
+
+**Für Anfänger**
+
+- **„Awraham nahm noch einmal eine Frau“** (wajosef … wajikkach, וַיֹּסֶף … וַיִּקַּח): Wörtlich „er fügte hinzu und nahm“. So sagt das Hebräische „noch einmal“, wie in 4,2.
+- **„Ketura“** (קְטוּרָה): Der Name klingt an *ketoret* an, „Räucherwerk“.
+
+**Für Fortgeschrittene**
+
+- **Zwei gebeugte Verben statt Infinitiv:** In 4,2 folgt auf „hinzufügen“ ein Infinitiv, hier ein zweites Verb in derselben Form mit „und“ (Joüon S. 611).
+- **„Frau“ oder „Nebenfrau“?** Hier heißt Ketura *ischa* (אִשָּׁה). 1 Chronik 1,32 nennt sie „Nebenfrau“ (pilegesch). Raschi zur Stelle setzt sie mit Hagar gleich und deutet den Namen als Beinamen. Der Vers selbst führt sie wie eine neue Person ein.
+
+Schlagworte: Namen
+
+## Genesis 25,2
+
+**Für Anfänger**
+
+- **„Midjan“** (מִדְיָן): Der bekannteste der sechs Söhne. Mosche findet später bei den Midjanitern Zuflucht.
+
+**Für Fortgeschrittene**
+
+- **Sechsmal „et“:** Vor jedem Namen steht das Objektzeichen neu (siehe Karte „Das Objektzeichen et“).
+
+## Genesis 25,3
+
+**Für Anfänger**
+
+- **„Er zeugte“** (jalad, יָלַד): Dasselbe Verb wie „gebären“ in Vers 2. Im Kal kann es auch vom Vater gesagt werden.
+
+**Für Fortgeschrittene**
+
+- **Namen in der Mehrzahl:** *Aschurim*, *Letuschim* und *Le'ummim* enden auf -im. So heißen Stämme, nicht einzelne Menschen. Das Gesenius-Wörterbuch führt sie als arabische Volksstämme.
+- **„Schewa und Dedan“:** Dieses Paar steht auch in 10,7, dort unter den Nachkommen Chams.
+
+## Genesis 25,4
+
+**Für Anfänger**
+
+- **„Alle diese“** (kol elle, כָּל־אֵלֶּה): Der Schlusssatz fasst die Liste zusammen. „Sind“ muss man ergänzen.
+
+**Für Fortgeschrittene**
+
+- **„Söhne“ im weiten Sinn** (bene, בְּנֵי): Mitgezählt sind auch Enkel und Urenkel. *Ben* kann jeden Nachkommen meinen.
+
+## Genesis 25,5
+
+**Für Anfänger**
+
+- **„Alles, was ihm gehörte“** (kol ascher lo, כָּל־אֲשֶׁר־לוֹ): Wörtlich „alles, was *ihm*“. „Haben“ drückt das Hebräische mit *le-* aus.
+
+**Für Fortgeschrittene**
+
+- **Vier Wörter als eines:** *Et*, *kol*, *ascher* und *lo* sind mit Bindestrichen (Makkef) verbunden und werden als Einheit gelesen (Gesenius § 16a, Joüon S. 53).
+- **Fast dieselben Worte wie in 24,36:** Dort sagt der Knecht: „Er gab ihm alles, was ihm gehört.“ Der samaritanische Text ergänzt hier „*seinem Sohn*“.
+
+## Genesis 25,6
+
+**Für Anfänger**
+
+- **„Nebenfrauen“** (pilagschim, פִּילַגְשִׁים): Einzahl *pilegesch*. Das Wort ist weiblich, obwohl es auf -im endet.
+- **„Gaben“** (mattanot, מַתָּנֹת): Von „geben“ (natan, נתן). Es steht neben dem Verb: „er *gab* Gaben“.
+
+**Für Fortgeschrittene**
+
+- **„Weg von“** (me'al, מֵעַל): Wörtlich „von auf“. Man sagt es, wenn etwas auf einem lastet oder im Weg ist (Gesenius-Wörterbuch).
+- **„Als er noch lebte“** (be-odennu chaj, בְּעוֹדֶנּוּ חַי): Wörtlich „in seinem Noch, lebend“ (Merwe S. 448). Awraham regelt alles selbst, nicht erst das Erbe.
+- **„Nach Osten, ins Land des Ostens“** (kedma … kedem, קֵדְמָה … קֶדֶם): Zweimal dasselbe Wort, zuerst als Richtung, dann als Gegend.
+
+Schlagworte: Seltene Wörter · Präpositionen
+
+## Genesis 25,7
+
+**Für Anfänger**
+
+- **„Die Tage der Jahre des Lebens Awrahams“** (jeme schene chajje, יְמֵי שְׁנֵי חַיֵּי): Drei Nomen in der verbundenen Form, dann der Name (siehe Karte „Status constructus“).
+- **175 Jahre:** Wörtlich „hundert Jahr und siebzig Jahr und fünf Jahre“ (siehe Karte „Zahlen und Alter“).
+
+**Für Fortgeschrittene**
+
+- **„Die er lebte“** (chaj, חָי): Hier kein Beiwort, sondern ein Verb im Perfekt. Im folgenden Vers beginnt der Bericht vom Tod.
+
+## Genesis 25,8
+
+**Für Anfänger**
+
+- **„Er verschied“** (wajigwa, וַיִּגְוַע): Von גוע, „den Atem aushauchen“. Danach folgt noch das gewöhnliche „er starb“.
+- **„In gutem Alter“** (be-sewa towa, בְּשֵׂיבָה טוֹבָה): Genau so war es in 15,15 versprochen. *Sewa* ist eigentlich das graue Haar.
+
+**Für Fortgeschrittene**
+
+- **„Alt und satt“** (saken we-sawea, זָקֵן וְשָׂבֵעַ): Die Beiwörter sagen, in welchem Zustand er starb (Waltke S. 171). „Satt“ heißt hier „lebenssatt“. In 35,29 steht bei Jizchak die volle Wendung „satt *an Tagen*“. Der samaritanische Text hat sie auch hier.
+- **„Er wurde versammelt zu seinen Leuten“** (wajeassef, וַיֵּאָסֶף): Das steht vor dem Begräbnis in Vers 9. Die Wendung meint also nicht das Grab. *Ammim* (Mehrzahl) sind hier die Verwandten und Vorfahren (Gesenius-Wörterbuch).
+
+Schlagworte: Tod und Begräbnis · Redewendung
+
+## Genesis 25,9
+
+**Für Anfänger**
+
+- **„Seine Söhne“** (banaw, בָּנָיו): Einzahl *ben*. Das Jod vor dem Waw hört man nicht. Es ist das Zeichen der Mehrzahl.
+
+**Für Fortgeschrittene**
+
+- **„Jizchak und Jischmael“:** Der Jüngere steht zuerst. Die Söhne der Ketura werden beim Begräbnis nicht genannt.
+- **Formel aus Kapitel 23:** Höhle, Feld, Efron, „der Chittiter“, „gegenüber Mamre“. Die Worte des Kaufs kehren wie in einer Urkunde wieder.
+
+## Genesis 25,10
+
+**Für Anfänger**
+
+- **„Von“ jemandem kaufen** (me-et, מֵאֵת): Zusammengesetzt aus „von“ (min) und „bei“ (et). Dieses *et* ist nicht das Objektzeichen.
+
+**Für Fortgeschrittene**
+
+- **„Dort“** (schamma, שָׁמָּה): Mit der Endung -a, die sonst „dorthin“ bedeutet. Hier meint sie nur den Ort.
+- **„Er wurde begraben“** (kubbar, קֻבַּר): Pual, das Passiv zum Piel. Das Gesenius-Wörterbuch nennt diese Form nur für diesen Vers. Das Verb steht in der Einzahl und nennt danach noch Sara (Waltke S. 421).
+
+Schlagworte: Passiv · Kongruenz
+
+## Genesis 25,11
+
+**Für Anfänger**
+
+- **„Nach dem Tod Awrahams“** (achare mot, אַחֲרֵי מוֹת): *Mot* ist die verbundene Form von *mawet*, „Tod“.
+
+**Für Fortgeschrittene**
+
+- **„Bei Beer-Lachaj-Roi“** (im, עִם): *Im* heißt sonst „mit“ und steht meist bei Personen. Hier bezeichnet es die Nähe zu einem Ort (Merwe S. 430). Der Brunnen trägt den Namen aus Hagars Geschichte in Kapitel 16.
+- **Der Segen geht weiter:** „Gott segnete“ steht zwischen Awrahams Tod und Jizchaks Wohnort. Wie er segnet, zeigt Kapitel 26.
+
+## Genesis 25,12
+
+**Für Anfänger**
+
+- **„Dies sind die Nachkommen“** (we-elle toledot, וְאֵלֶּה תֹּלְדֹת): Überschrift. *Toledot* kommt von „gebären“ (jalad).
+
+**Für Fortgeschrittene**
+
+- **„Die Hagar geboren hat“:** Der Nebensatz nennt die Mutter, ihre Herkunft und ihre Stellung als „Magd Saras“. Bei Jizchak in Vers 19 steht dagegen nur der Vater.
+
+Schlagworte: Toledot
+
+## Genesis 25,13
+
+**Für Anfänger**
+
+- **„Erstgeborener“** (bechor, בְּכֹר): Verbundene Form: „der Erstgeborene Jischmaels“.
+
+**Für Fortgeschrittene**
+
+- **„Mit ihren Namen, nach ihren Geschlechtern“** (bischmotam le-toledotam, בִּשְׁמֹתָם לְתוֹלְדֹתָם): Zwei kurze Angaben, wie die Liste geordnet ist. „Newajot“ kehrt in 28,9 wieder: Esaw heiratet dessen Schwester.
+
+## Genesis 25,14
+
+**Für Anfänger**
+
+- **Drei Namen mit Klang** (mischma, duma, massa; מִשְׁמָע, דוּמָה, מַשָּׂא): Sie klingen an „hören“, „Schweigen“ und „Last“ an. Das ist nur ein Gleichklang, keine Erklärung des Textes.
+
+## Genesis 25,15
+
+**Für Anfänger**
+
+- **„Tema“** (תֵימָא): Ein Ort in Nordarabien, der heute noch so ähnlich heißt (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **Wo steht „und“?** Zwischen „Jetur“ und „Nafisch“ fehlt es. Der samaritanische Text setzt es bei „Nafisch“ ein.
+
+## Genesis 25,16
+
+**Für Anfänger**
+
+- **„Gehöfte“ und „Zeltlager“** (chazerim, tirot): *Chazer* ist ein umhegter Platz ohne Stadtmauer, *tira* ein Lager mit Steinwall (Gesenius-Wörterbuch).
+- **„Zwölf Fürsten“** (schnem asar nesi'im, שְׁנֵים־עָשָׂר נְשִׂיאִם): So war es in 17,20 versprochen.
+
+**Für Fortgeschrittene**
+
+- **„Dies sind *sie*, die Söhne Jischmaels“** (elle hem, אֵלֶּה הֵם): Das zusätzliche „sie“ steht hier im Rückblick auf die Liste. In Vers 13, wo „diese“ nach vorn weist, fehlt es (Joüon S. 539).
+- **„Nach ihren Stämmen“** (le-ummotam, לְאֻמֹּתָם): Das Wort *umma* steht im Tanach nur dreimal.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 25,17
+
+**Für Anfänger**
+
+- **137 Jahre:** Gebaut wie in Vers 7: hundert, dreißig, sieben.
+
+**Für Fortgeschrittene**
+
+- **Dieselben Verben wie bei Awraham:** „verschied“, „starb“, „wurde versammelt“. Es fehlt „in gutem Alter, alt und satt“ aus Vers 8.
+
+## Genesis 25,18
+
+**Für Anfänger**
+
+- **„Bis du kommst nach Aschur“** (bo'acha, בֹּאֲכָה): Wörtlich „dein Kommen“. „Du“ meint jeden: „in Richtung auf“.
+
+**Für Fortgeschrittene**
+
+- **„Er fiel“** (nafal, נָפָל): In 16,12 hieß es von Jischmael: „Vor allen seinen Brüdern wird er *wohnen*“ (jischkon). Hier steht an derselben Stelle „fallen“. Raschi zur Stelle versteht „er wohnte“. Das Gesenius-Wörterbuch schlägt „sich niederlassen“ vor und nennt es unsicher. **Davon hängt ab, ob der Satz friedlich oder feindlich klingt:** „Fallen“ kann auch „herfallen über“ heißen.
+- **Erst Mehrzahl, dann Einzahl:** „*Sie* wohnten“, „*er* fiel“. Das zweite Verb sieht den Stamm als eine Person.
+
+Schlagworte: Übersetzungsfrage
+
+## Genesis 25,19
+
+**Für Anfänger**
+
+- **„Er zeugte“** (holid, הוֹלִיד): Hifil von „gebären“: gebären lassen. In Vers 3 stand vom Vater der Kal.
+
+**Für Fortgeschrittene**
+
+- **„Jizchak, Sohn Awrahams; Awraham zeugte Jizchak“:** Dasselbe wird in beiden Richtungen gesagt. Statt der Söhne nennt der Vers erst den Vater. Das Subjekt „Awraham“ steht vor dem Verb und schließt direkt an den gleichen Namen an.
+
+Schlagworte: Toledot
+
+## Genesis 25,20
+
+**Für Anfänger**
+
+- **„Vierzig Jahre alt“** (ben arba'im schana, בֶּן־אַרְבָּעִים שָׁנָה): Wörtlich „Sohn von vierzig Jahr“.
+- **„Als er nahm“** (be-kachto, בְּקַחְתּוֹ): *Be-* mit Infinitiv und der Endung „sein“: „bei seinem Nehmen“.
+
+**Für Fortgeschrittene**
+
+- **„Sich zur Frau“** (lo le-ischa, לוֹ לְאִשָּׁה): Zweimal *le-* mit verschiedenem Sinn: „für sich“ und „zu, als“.
+- **„Der Aramäer“ zweimal** (ha-arammi, הָאֲרַמִּי): Bei Betuel und bei Lawan. Dazu kommt „Paddan-Aram“, hier zum ersten Mal in der Tora. Der Vers betont Riwkas Herkunft dreifach.
+
+## Genesis 25,21
+
+**Für Anfänger**
+
+- **„Er betete“ und „er ließ sich erbitten“** (wajetar, וַיֶּעְתַּר; wajeater, וַיֵּעָתֶר): Dieselbe Wurzel עתר, einmal im Kal von Jizchak, einmal im Nifal vom EWIGEN. Bitte und Erhörung sind fast ein Wort.
+- **„Unfruchtbar“** (akara, עֲקָרָה): So hieß es in 11,30 auch von Sara.
+
+**Für Fortgeschrittene**
+
+- **„Er ließ sich *von ihm* erbitten“** (lo, לוֹ): Beim Passiv kann *le-* nennen, von wem etwas ausgeht (Gesenius § 121f). Waltke versteht den Nifal als „sich erbitten *lassen*“ (S. 390).
+- **„Für“ oder „gegenüber“ seiner Frau** (lenochach, לְנֹכַח): Grundbedeutung „gegenüber“. Nach einem Verb des Bittens versteht das Gesenius-Wörterbuch „für“. Raschi zur Stelle bleibt beim Ort: Er betete in einer Ecke, sie in der anderen. **Davon hängt ab, ob nur Jizchak betet oder beide.**
+
+Schlagworte: Nifal · Wortspiel · Übersetzungsfrage
+
+## Genesis 25,22
+
+**Für Anfänger**
+
+- **„Sie stießen sich“** (wajitrozazu, וַיִּתְרֹצֲצוּ): Von רצץ, „zerdrücken“. Die Form sagt, dass sie es gegenseitig tun.
+- **„Den EWIGEN zu befragen“** (lidrosch, לִדְרֹשׁ): „Suchen, nachfragen“. Von derselben Wurzel kommt „Midrasch“.
+
+**Für Fortgeschrittene**
+
+- **„Wenn es so ist, wozu dann ich?“** (im ken lamma se anochi, אִם־כֵּן לָמָּה זֶּה אָנֹכִי): Der Satz bricht ab, ein Verb fehlt. Man ergänzt etwa „lebe ich“ oder „bin ich schwanger geworden“. *Se* („dies“) verstärkt nur die Frage: „warum denn?“ (Gesenius-Wörterbuch).
+- **Stoßen oder laufen?** Raschi zur Stelle bringt die Deutung, das Verb komme von „laufen“ (רוץ): Die Kinder drängten hinaus. Zur Form passt רצץ besser, denn das Zade steht doppelt.
+
+Schlagworte: Übersetzungsfrage · Fragen
+
+## Genesis 25,23
+
+**Für Anfänger**
+
+- **„Zwei Völker“** (schne gojim, שְׁנֵי גוֹיִם): Neben *goj* steht *le'om* (לְאֹם), ein dichterisches Wort für „Volk“.
+- **„Der Jüngere“** (za'ir, צָעִיר): Eigentlich „klein“. Sein Gegenstück ist hier *raw* (רַב), „groß, viel“, im Sinn von „der Ältere“.
+
+**Für Fortgeschrittene**
+
+- **Ein Spruch in vier Zeilen:** Je zwei sagen Verwandtes: Völker im Leib, Nationen aus dem Schoß.
+- **„Mächtiger als“** (mi-le'om, מִלְאֹם): Der Vergleich mit *min*. Welches der beiden Völker stärker ist, bleibt offen.
+- **Wer dient wem?** (we-raw ja'awod za'ir, וְרַב יַעֲבֹד צָעִיר): Beide Nomen stehen ohne Artikel und ohne *et*. Näher liegt, das erste als Subjekt zu lesen: „Der Ältere wird dem Jüngeren dienen.“ In der Dichtung kann aber auch das Objekt vorn stehen. Dann hieße es: „Dem Älteren wird der Jüngere dienen.“ **Die Grammatik allein schließt die zweite Lesart nicht aus.**
+
+Schlagworte: Dichtung · Übersetzungsfrage · Wortstellung
+
+## Genesis 25,24
+
+**Für Anfänger**
+
+- **„Ihre Tage wurden voll“** (wajimle'u jameha, וַיִּמְלְאוּ יָמֶיהָ): Das heißt: Die Zeit war um.
+- **„Zwillinge“** (tomim, תוֹמִם): Mehrzahl.
+
+**Für Fortgeschrittene**
+
+- **Kurze Schreibung:** Im Wort steckt eigentlich ein Alef, wie in 38,27 (te'omim). Hier ist es ausgefallen (Gesenius § 23f, Joüon S. 83).
+- **„Und siehe“** (we-hinne, וְהִנֵּה): Der Blick wechselt zu denen, die dabei sind. Riwka wusste es schon aus Vers 23.
+
+## Genesis 25,25
+
+**Für Anfänger**
+
+- **„Rötlich“** (admoni, אַדְמוֹנִי): Von „rot“ (adom). So wird sonst nur David beschrieben (1 Samuel 16,12 und 17,42).
+- **„Wie ein haariger Mantel“** (ke-adderet se'ar, כְּאַדֶּרֶת שֵׂעָר): *Se'ar* heißt „Haar“.
+
+**Für Fortgeschrittene**
+
+- **„Er kam heraus, rötlich“:** Das Beiwort hat keinen Artikel, „der Erste“ schon. Es gehört also nicht zu „der Erste“, sondern sagt, wie er herauskam (Joüon S. 426, Waltke S. 172).
+- **Zwei versteckte Namen:** „Rot“ weist auf Edom voraus (Vers 30), „Haar“ auf Se'ir, das Land Esaws (32,4 und 36,8). Der Name „Esaw“ selbst wird nicht erklärt.
+- **„*Sie* nannten“** (wajikre'u, וַיִּקְרְאוּ): Mehrzahl ohne genanntes Subjekt, also „man nannte“.
+
+Schlagworte: Namen · Wortspiel
+
+## Genesis 25,26
+
+**Für Anfänger**
+
+- **„Ferse“ und „Jaakow“** (akew, עָקֵב; יַעֲקֹב): Der Name klingt an „Ferse“ an. In 27,36 hört Esaw darin etwas anderes: „betrügen“.
+- **„Hielt“** (ocheset, אֹחֶזֶת): Weibliches Partizip, denn „Hand“ (jad) ist weiblich.
+
+**Für Fortgeschrittene**
+
+- **„Seine Hand die Ferse haltend“:** Ein Nebenumstand im Partizip. Er malt das Bild, während die Erzählung kurz stillsteht. *Achas* steht hier mit *be-*, „fassen *an*“ (Waltke S. 166).
+- **„Als sie sie gebar“** (be-ledet otam, בְּלֶדֶת אֹתָם): Infinitiv mit Objekt (Gesenius § 115c). Wer gebiert, sagt der Satz nicht. Gemeint ist Riwka.
+- **„Er nannte“:** Bei Esaw Mehrzahl, hier Einzahl. Der samaritanische Text hat auch hier die Mehrzahl. Zwanzig Jahre liegen zwischen Hochzeit und Geburt, vgl. Vers 20.
+
+Schlagworte: Namen · Wortspiel · Infinitiv
+
+## Genesis 25,27
+
+**Für Anfänger**
+
+- **„Jagdkundig“** (jodea zajid, יֹדֵעַ צַיִד): „Einer, der die Jagd kennt“, ein geübter Jäger.
+- **„Mann des Feldes“** (isch sade, אִישׁ שָׂדֶה): *Sade* ist hier das offene Land, nicht der Acker.
+
+**Für Fortgeschrittene**
+
+- **Was heißt „tam“?** (תָּם): Die Wurzel meint „ganz, vollständig“. Von Menschen heißt es oft „redlich“, so bei Ijob (Ijob 1,1). Hier schlägt das Gesenius-Wörterbuch „häuslich, gesittet“ vor, als Gegensatz zu Esaw. Raschi zur Stelle: einer, der sich nicht aufs Täuschen versteht. **Davon hängt ab, ob das Wort Jaakows Charakter lobt oder nur seine Lebensart beschreibt.**
+- **Dreimal „Mann“** (isch): Zweimal bei Esaw, einmal bei Jaakow. Beide werden mit derselben Art von Wendung vorgestellt, damit man sie vergleicht.
+
+Schlagworte: Übersetzungsfrage · Gegenüberstellung
+
+## Genesis 25,28
+
+**Für Anfänger**
+
+- **„Wild“** (zajid, צַיִד): In Vers 27 heißt das Wort „Jagd“, hier die Beute.
+
+**Für Fortgeschrittene**
+
+- **„Er gewann lieb“, „sie liebt“:** Von Jizchak steht die Erzählform (wajeehaw, וַיֶּאֱהַב), von Riwka das Partizip (ohewet, אֹהֶבֶת). Das Partizip beschreibt einen Dauerzustand (Joüon S. 361, Waltke S. 616). Einen Grund nennt der Vers nur bei Jizchak.
+- **„In *seinem* Mund“** (be-fiw, בְּפִיו): Wessen Mund? Gewöhnlich Jizchaks: Das Wild war nach seinem Geschmack (Gesenius-Wörterbuch). Raschi zur Stelle bringt daneben eine Deutung auf Esaws Mund: Er fing den Vater mit Worten. Das Fürwort lässt beides zu.
+
+Schlagworte: Partizip · Übersetzungsfrage
+
+## Genesis 25,29
+
+**Für Anfänger**
+
+- **„Er kochte ein Gericht“** (wajased … nasid, וַיָּזֶד … נָזִיד): Verb und Nomen haben dieselbe Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“).
+- **„Erschöpft“** (ajef, עָיֵף): Müde von Anstrengung, Hunger oder Durst.
+
+**Für Fortgeschrittene**
+
+- **Ein Verb mit Nebenklang:** Der Hifil heißt sonst „vermessen handeln“, nur hier „kochen“ (Gesenius-Wörterbuch).
+- **„Und er war erschöpft“** (we-hu ajef, וְהוּא עָיֵף): Ein Satz ohne Verb. Er nennt den Zustand, in dem Esaw ankommt.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 25,30
+
+**Für Anfänger**
+
+- **„Lass mich schlingen“** (hal'iteni, הַלְעִיטֵנִי): Das Verb steht im Tanach nur hier. Es ist derber als „gib mir zu essen“.
+- **„Edom“** (אֱדוֹם): Der Name wird mit „rot“ (adom, אָדֹם) erklärt.
+
+**Für Fortgeschrittene**
+
+- **„Das Rote, das Rote da“** (ha-adom ha-adom ha-se, הָאָדֹם הָאָדֹם הַזֶּה): Joüon versteht die Verdopplung als Steigerung: „dies sehr Rote“ (S. 491). Man kann auch Hast darin hören. Esaw nennt das Gericht nicht beim Namen, nur bei der Farbe.
+- **„Darum nannte man“** (kara, קָרָא): Ohne genanntes Subjekt, wie in 21,31.
+
+Schlagworte: Namen · Wortspiel · Seltene Wörter
+
+## Genesis 25,31
+
+**Für Anfänger**
+
+- **„Verkaufe“** (michra, מִכְרָה): Verstärkter Befehl mit der Endung -a. Die einfache Form wäre *mechor*.
+- **„Erstgeburt“** (bechora, בְּכֹרָה): Gemeint ist das Recht des Erstgeborenen. Das Wort steht von hier bis Vers 34 in jedem Vers.
+
+**Für Fortgeschrittene**
+
+- **„Heute“ oder „zuerst“?** (ka-jom, כַיּוֹם): Wörtlich „wie der Tag“. Merwe (S. 172) und Joüon (S. 104) verstehen „zuerst“, ebenso das Gesenius-Wörterbuch: „zuvor“. **Dann stellt Jaakow eine Bedingung: erst der Verkauf, dann das Essen.**
+- **„*Mir*“ am Ende** (li, לִי): Ein so kurzes Wort steht sonst gern gleich hinter dem Verb. Die späte Stellung kann es betonen (Joüon S. 551).
+- **Ungewöhnlicher Vokal:** Man würde *mochra* erwarten (Gesenius § 48i, Joüon S. 132).
+
+Schlagworte: Übersetzungsfrage · Imperativ · Wortstellung
+
+## Genesis 25,32
+
+**Für Anfänger**
+
+- **„Ich gehe dem Tod entgegen“** (holech lamut, הוֹלֵךְ לָמוּת): Wörtlich „ich bin gehend zu sterben“.
+
+**Für Fortgeschrittene**
+
+- **Jetzt oder irgendwann?** Das Gesenius-Wörterbuch versteht „dem Tode nahe sein“. Dann übertreibt Esaw seinen Hunger. Man kann auch allgemein verstehen: „Ich muss ja doch einmal sterben.“
+- **„Wozu mir eine Erstgeburt?“** (lamma se li, לָמָּה זֶּה לִי): Er sagt „*eine* Erstgeburt“, ohne Artikel und ohne „meine“. Jaakow hatte „*deine* Erstgeburt“ gesagt.
+
+## Genesis 25,33
+
+**Für Anfänger**
+
+- **„Schwöre mir“** (hischawe'a li, הִשָּׁבְעָה לִּי): Nifal, wie in 21,23. Auch dieser Befehl hat die Endung -a.
+- **„Er verkaufte“** (wajimkor, וַיִּמְכֹּר): Das Verb aus Vers 31.
+
+**Für Fortgeschrittene**
+
+- **Wieder „ka-jom“** (כַּיּוֹם): „Schwöre mir *zuerst*“ passt hier gut, denn der Eid geht dem Verkauf voraus.
+- **Wer verkauft wem?** Der Satz sagt nur „er“ und nennt am Ende Jaakow als Käufer. Das genügt, um Esaw als Verkäufer zu erkennen.
+
+Schlagworte: Schwur
+
+## Genesis 25,34
+
+**Für Anfänger**
+
+- **„Linsengericht“** (nesid adaschim, נְזִיד עֲדָשִׁים): Erst jetzt erfährt man, was „das Rote“ war.
+- **„Er verachtete“** (wajiwes, וַיִּבֶז): Von בזה, „gering schätzen“.
+
+**Für Fortgeschrittene**
+
+- **Fünf Verben hintereinander:** Er aß, trank, stand auf, ging, verachtete. Zwischen ihnen steht kein weiteres Wort. Die Kette klingt hastig. Eine strenge Reihenfolge muss sie nicht meinen, so bei „aß und trank“ (Joüon S. 352 Anm.).
+- **„Jaakow aber *hatte* gegeben“:** Der Name steht vor dem Verb im Perfekt. So kann der Satz als Hintergrund gelesen werden (siehe Karte „Das Subjekt vor dem Verb“).
+- **Ein Urteil des Erzählers:** Das letzte Verb beschreibt keine sichtbare Handlung mehr. Es bewertet.
+
+Schlagworte: Stil · Erzählform

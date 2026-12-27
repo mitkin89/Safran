@@ -1,0 +1,259 @@
+## Genesis 33,1
+
+**Für Anfänger**
+
+- **„Er hob seine Augen auf“** (wajissa … enaw, וַיִּשָּׂא … עֵינָיו): Eine feste Wendung vor „und er sah“. Sie kündigt an, dass etwas Wichtiges in den Blick kommt. In Vers 5 steht sie noch einmal, dann von Esaw.
+- **„Er teilte auf“** (wajachaz, וַיַּחַץ): Von „halbieren, teilen“ (חצה). In 32,8 teilte Jaakow mit demselben Verb sein Lager.
+
+**Für Fortgeschrittene**
+
+- **„Und siehe, Esaw kommt“** (we-hinne esaw ba, וְהִנֵּה עֵשָׂו בָּא): Nach *hinne* steht wohl ein Partizip. Man sieht die Szene mit Jaakows Augen, während sie geschieht. Der Form nach könnte *ba* auch „ist gekommen“ heißen.
+- **„Verteilen *auf*“** (al, עַל): Die Präposition nennt die, denen die Kinder zugeordnet werden (Gesenius-Wörterbuch).
+
+## Genesis 33,2
+
+**Für Anfänger**
+
+- **„Zuvorderst“** (rischona, רִאשֹׁנָה): Eigentlich die weibliche Form von „erster“. Hier ist es ein Umstandswort: „voran“ (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **Zweimal „hintere“** (acharonim, אַחֲרֹנִים): Lea und ihre Kinder stehen „dahinter“, Rachel und Josef ebenfalls „dahinter“. Gemeint ist eine Staffelung: hinter der vorigen Gruppe und zuletzt ganz hinten. Das Hebräische hat dafür nur dieses eine Wort.
+- **Ein Name fällt auf:** Von den Kindern wird nur Josef mit Namen genannt.
+
+## Genesis 33,3
+
+**Für Anfänger**
+
+- **„Siebenmal“** (schewa peamim, שֶׁבַע פְּעָמִים): *Paam* heißt „Schritt“ oder „Mal“. Es ist weiblich, darum steht *schewa* ohne -a am Ende.
+- **„Bis er herankam“** (ad gischto, עַד־גִּשְׁתּוֹ): Infinitiv von „herantreten“ (נגשׁ) mit der Endung „sein“. Das Nun am Anfang ist verschwunden (Gesenius § 66b).
+
+**Für Fortgeschrittene**
+
+- **„*Er selbst* aber ging voran“** (we-hu awar, וְהוּא עָבַר): Das Fürwort steht vor dem Verb. Es hebt Jaakow von den Gruppen ab, die er eben aufgestellt hat.
+- **„Siebenmal“ ohne Präposition:** Die Zahl der Male hängt direkt am Verb, als wären es „sieben Verbeugungen“ (Joüon S. 422).
+- **Umkehrung des Segens:** In 27,29 sollten sich andere vor Jaakow verneigen. Es ist dasselbe Verb.
+
+## Genesis 33,4
+
+**Für Anfänger**
+
+- **Fünf Verben:** laufen, umarmen, um den Hals fallen, küssen, weinen. Die ersten vier stehen in der Einzahl, das letzte in der Mehrzahl (wajiwku, וַיִּבְכּוּ): „*sie* weinten“.
+
+**Für Fortgeschrittene**
+
+- **Punkte über „er küsste ihn“** (wajischakehu, וַיִּשָּׁקֵהוּ): In der Tora steht über jedem Buchstaben dieses Wortes ein Punkt. Solche Punkte sollten wohl einmal Buchstaben zum Streichen kennzeichnen (Joüon S. 67). Raschi zur Stelle bringt zwei Deutungen: Der Kuss kam nicht von ganzem Herzen, oder gerade in dieser Stunde doch.
+- **„Küssen“ mit direktem Objekt:** Meist steht das Verb mit *le-*. Hier hängt das „ihn“ unmittelbar am Verb (Joüon S. 411).
+
+Schlagworte: Raschi · Schreibung
+
+## Genesis 33,5
+
+**Für Anfänger**
+
+- **„Wer sind diese dir?“** (mi elle lach, מִי־אֵלֶּה לָּךְ): Das heißt: „Wen hast du da bei dir?“ *Lach* klingt weiblich, meint aber Jaakow (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+
+**Für Fortgeschrittene**
+
+- **„Wer“ bleibt gleich:** *Mi* hat keine Mehrzahl und steht auch bei „diese“ (Gesenius § 137a).
+- **„Mit denen Gott deinen Knecht begnadet hat“** (chanan, חָנַן): Das Verb hat hier zwei Objekte, den Beschenkten und die Gabe: „jemanden *mit etwas* beschenken“ (Gesenius § 117ff).
+- **Nur die halbe Antwort:** Esaw sah „die Frauen und die Kinder“. Jaakow spricht nur von den Kindern.
+
+## Genesis 33,6
+
+**Für Anfänger**
+
+- **„Sie traten heran“** (wattiggaschna, וַתִּגַּשְׁןָ): Weibliche Mehrzahl von נגשׁ, dem Verb aus Vers 3. Am Ende fehlt das übliche He, gesprochen wird trotzdem *-na*.
+
+**Für Fortgeschrittene**
+
+- **„Sie und ihre Kinder“** (henna we-jaldehen, הֵנָּה וְיַלְדֵיהֶן): Das eigene „sie“ wiederholt die Mägde, damit „und ihre Kinder“ angeschlossen werden kann. Auch die Verben bleiben weiblich und richten sich nach den Müttern.
+
+## Genesis 33,7
+
+**Für Anfänger**
+
+- **„Auch Lea“** (gam lea, גַּם־לֵאָה): *Gam* reiht sie an die Mägde an.
+
+**Für Fortgeschrittene**
+
+- **Einzahl, dann Mehrzahl:** „Es trat heran“ (wattiggasch, וַתִּגַּשׁ) steht in der Einzahl und richtet sich nach Lea, die zuerst genannt ist. Danach heißt es „und *sie* verneigten sich“ (Joüon S. 521).
+- **Vertauschte Reihenfolge:** In Vers 2 stand „Rachel und Josef“, jetzt „Josef und Rachel“. Das Verb davor (niggasch, נִגַּשׁ) ist männlich, passend zu Josef.
+- **Nifal statt Kal:** *Niggasch* ist Nifal. Bei diesem Verb dient er als Ersatz für das Perfekt des Kal, ohne Unterschied im Sinn (Gesenius-Wörterbuch).
+
+Schlagworte: Kongruenz · Wortstellung
+
+## Genesis 33,8
+
+**Für Anfänger**
+
+- **„Dieses ganze Lager“** (kol ha-machane ha-se, כָּל־הַמַּחֲנֶה הַזֶּה): Gemeint sind die Herden, die Jaakow vorausgeschickt hat. *Machane* ist auch das Wort aus 32,8.
+- **„Gunst zu finden“** (limzo chen, לִמְצֹא־חֵן): Jaakow antwortet nur mit einem Infinitiv.
+
+**Für Fortgeschrittene**
+
+- **„Wer“ statt „was“:** Wörtlich: „*Wer* ist dir dieses ganze Lager?“ *Mi* fragt sonst nach Personen. Bei Sachen steht es selten, und dann denkt man meist an Personen mit (Joüon S. 501), hier wohl an die Hirten. Der Sinn ist: „Was willst du damit?“
+- **„Mein Herr“** (adoni, אֲדֹנִי): So nennt Jaakow Esaw in diesem Kapitel durchweg. Esaw sagt in Vers 9 „mein Bruder“.
+
+## Genesis 33,9
+
+**Für Anfänger**
+
+- **„Ich habe viel“** (jesch li raw, יֶשׁ־לִי רָב): Ein Verb „haben“ gibt es nicht. Man sagt „es gibt für mich“ (Merwe S. 483).
+- **„Es sei dein“** (jehi lecha, יְהִי לְךָ): Jussiv von „sein“: „Es soll dir gehören.“
+
+**Für Fortgeschrittene**
+
+- **„Viel“ oder „genug“?** *Raw* heißt „viel“. In dieser Wendung bedeutet es „genug“ (Gesenius-Wörterbuch). Jaakow sagt in Vers 11 dagegen „ich habe *alles*“.
+- **Was genau überlässt Esaw?** „Es sei dein, was dein ist“ ist zuerst eine höfliche Ablehnung der Herden. Der Satz ist aber so allgemein, dass man auch einen Verzicht auf alles heraushören kann, was Jaakow bekommen hat.
+
+## Genesis 33,10
+
+**Für Anfänger**
+
+- **„Nicht doch!“** (al na, אַל־נָא): Ein ganzer Satz aus zwei kleinen Wörtern, das Verb ist weggelassen (Gesenius-Wörterbuch).
+- **„Du hast mich freundlich angenommen“** (wattirzeni, וַתִּרְצֵנִי): Von רצה, „Wohlgefallen haben“. Das Verb steht oft, wenn Gott ein Opfer annimmt.
+
+**Für Fortgeschrittene**
+
+- **Das „bitte“ im Wenn-Satz:** *Na* steht schon bei „wenn ich Gunst gefunden habe“. Es gehört dem Sinn nach zur Bitte, die erst folgt: „so nimm“ (Joüon S. 322).
+- **„Denn eben darum“** (ki al ken, כִּי עַל־כֵּן): Die Wendung stellt das Geschehene so dar, als habe es genau diesem Zweck gedient (Gesenius-Wörterbuch).
+- **„Wie man das Angesicht Gottes sieht“** (kirot, כִּרְאֹת): Der Infinitiv nennt keine Person (Joüon S. 409). Der samaritanische Text hat „wie *ich* sehe“. Der Vergleich erinnert an 32,31, wo Jaakow Gott „von Angesicht zu Angesicht“ gesehen hat.
+
+Schlagworte: Textvarianten · Infinitiv
+
+## Genesis 33,11
+
+**Für Anfänger**
+
+- **„Mein Segen“** (birchati, בִּרְכָתִי): Hier das Geschenk, das den Segenswunsch begleitet (Gesenius-Wörterbuch). In Vers 10 hieß es noch „meine Gabe“ (mincha).
+- **„Ich habe alles“** (jesch li chol, יֶשׁ־לִי־כֹל): Mehr als Esaws „viel“ in Vers 9. Raschi zur Stelle hört in „viel“ Stolz, in „alles“ Genügsamkeit.
+
+**Für Fortgeschrittene**
+
+- **„Nehmen“ und „Segen“:** In 27,36 klagte Esaw: „Er hat *meinen Segen genommen*.“ Jetzt sagt Jaakow mit denselben zwei Wörtern: „*Nimm meinen Segen*.“
+- **„Der gebracht wurde“** (huwat, הֻבָאת): Hofal von „kommen“ mit der alten weiblichen Endung -at statt -a (vgl. Gesenius § 74g). Der samaritanische Text hat „den *ich gebracht habe*“.
+- **Doppelter Grund:** „Denn Gott hat mich begnadet, *und denn* ich habe alles“ (we-chi, וְכִי).
+
+Schlagworte: Wortspiel · Textvarianten · Raschi
+
+## Genesis 33,12
+
+**Für Anfänger**
+
+- **„Lass uns aufbrechen“** (nis'a, נִסְעָה): Von נסע, eigentlich „Zeltpflöcke herausziehen“. Das -a am Ende zeigt die Aufforderung an sich und andere.
+
+**Für Fortgeschrittene**
+
+- **„Dir gegenüber“** (le-negdecha, לְנֶגְדֶּךָ): Das Gesenius-Wörterbuch versteht „vor dir her“. Andere hören „neben dir“, also im selben Tempo. Zu beidem passt Jaakows Antwort: Er bittet Esaw, *vorauszugehen*, und will selbst langsam folgen.
+- **Vom „wir“ zum „ich“:** Zwei Formen in der Mehrzahl, dann „ich will gehen“. So bietet Esaw seine Begleitung an.
+
+## Genesis 33,13
+
+**Für Anfänger**
+
+- **„Zart“** (rakkim, רַכִּים): Weich und schwach. Das Wort steht betont am Ende des kleinen Satzes „dass die Kinder zart sind“.
+- **„Säugend“** (alot, עָלוֹת): Ein seltenes Verb, nur fünfmal im Tanach, immer von Muttertieren.
+
+**Für Fortgeschrittene**
+
+- **„Rinder“ mit weiblichem Partizip:** *Bakar* ist männlich. Hier sind aber Kühe gemeint, darum steht *alot* (Joüon S. 464, Waltke S. 107).
+- **„Sie liegen auf mir“** (alaj, עָלָי): Das heißt: Ich muss für sie sorgen.
+- **Ein Wenn-Satz ohne „wenn“:** „Und man treibt sie einen Tag, und alle Tiere sterben.“ Zwei Perfekte mit Waw stehen für Bedingung und Folge (Waltke S. 531). *Dafak* (וּדְפָקוּם) heißt sonst „an die Tür klopfen“, hier „hart antreiben“.
+
+Schlagworte: Seltene Wörter · Satzbau
+
+## Genesis 33,14
+
+**Für Anfänger**
+
+- **„Mein Herr ziehe doch voraus“** (jaawar na, יַעֲבָר־נָא): Jaakow spricht Esaw in der dritten Person an und nennt sich selbst „sein Knecht“. Das ist höfliche Rede.
+- **„In meiner Gemächlichkeit“** (le-itti, לְאִטִּי): Von *at*, „sanft, langsam“.
+
+**Für Fortgeschrittene**
+
+- **„Ich will langsam weiterziehen“** (etnahala, אֶתְנָהֲלָה): Hitpael von „führen“ (נהל). Die Form drückt eine Absicht aus.
+- **„Nach dem Fuß der Arbeit“** (le-regel ha-melacha, לְרֶגֶל הַמְּלָאכָה): „Fuß“ meint hier die Gangart. *Melacha*, sonst „Arbeit“, bedeutet auch „Habe“, hier das Vieh (Gesenius-Wörterbuch).
+- **„Bis ich zu meinem Herrn nach Seir komme“:** Der Satz nennt ein Ziel, aber keinen Zeitpunkt. Dass Jaakow dort ankam, erzählt der Text nicht.
+
+## Genesis 33,15
+
+**Für Anfänger**
+
+- **„Ich will doch bei dir lassen“** (azziga na, אַצִּיגָה־נָּא): Hifil von יצג, „hinstellen“, hier „zurücklassen“ (Gesenius-Wörterbuch).
+- **„Wozu das?“** (lamma se, לָמָּה זֶּה): „Dies“ verstärkt die Frage.
+
+**Für Fortgeschrittene**
+
+- **Ein Satz oder zwei?** „Wozu das? *Möge ich* Gunst finden“ oder „Wozu *finde ich* solche Gunst?“ Verben auf Alef haben keine eigene Wunschform. *Emza* (אֶמְצָא) kann also Wunsch oder Aussage sein. Waltke versteht es als Wunsch (S. 565 Anm.).
+
+Schlagworte: Übersetzungsfrage
+
+## Genesis 33,16
+
+**Für Anfänger**
+
+- **„Er kehrte zurück auf seinen Weg“** (wajaschow … le-darko, וַיָּשָׁב … לְדַרְכּוֹ): Von „umkehren“ (שׁוב).
+- **„Nach Seir“** (se'ira, שֵׂעִירָה): Dieselbe Form mit Richtungsendung wie am Ende von Vers 14.
+
+**Für Fortgeschrittene**
+
+- **Nur Esaw:** Das Verb steht in der Einzahl. Von seinen vierhundert Männern ist nicht mehr die Rede.
+
+## Genesis 33,17
+
+**Für Anfänger**
+
+- **„Sukkot“** (סֻכּוֹת): Der Ort heißt nach den „Hütten“ (sukkot), die Jaakow für das Vieh baut. Es ist dasselbe Wort wie beim Laubhüttenfest.
+- **„Er baute *sich* ein Haus“** (wajiwen lo, וַיִּבֶן לוֹ): *Lo* bezieht sich auf Jaakow selbst.
+
+**Für Fortgeschrittene**
+
+- **„*Jaakow aber* zog“:** Das Subjekt steht vor dem Verb. So trennen sich die Wege: Esaw nach Seir, Jaakow nach Sukkot.
+- **„Darum nannte er den Ort“** (al ken kara, עַל־כֵּן קָרָא): „Er“ kann Jaakow sein oder „man“. Merwe übersetzt mit dem Passiv: „wird genannt“ (S. 451).
+- **Name vor der Erklärung:** Am Versanfang heißt der Ort schon Sukkot. Der Erzähler nennt ihn so, wie seine Leser ihn kennen.
+
+Schlagworte: Namen
+
+## Genesis 33,18
+
+**Für Anfänger**
+
+- **„Er lagerte“** (wajichan, וַיִּחַן): Von חנה. Davon kommt *machane*, „Lager“.
+- **„Vor der Stadt“** (et pene ha-ir, אֶת־פְּנֵי הָעִיר): *Et* ist hier nicht das Objektzeichen, sondern eine Präposition (Merwe S. 334).
+
+**Für Fortgeschrittene**
+
+- **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Das Gesenius-Wörterbuch übersetzt „unversehrt“, erwähnt aber auch die Deutung als Ortsname. So liest es auch Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
+- **Samaritanischer Text:** Er hat *schalom*, „in Frieden“. Das erinnert an Jaakows Wunsch in 28,21, „in Frieden“ zurückzukehren.
+- **„Stadt Schechem“** (ir schechem, עִיר שְׁכֶם): Der Name der Stadt oder „die Stadt *des* Schechem“. So heißt auch der Mann aus Vers 19.
+
+Schlagworte: Übersetzungsfrage · Textvarianten · Namen
+
+## Genesis 33,19
+
+**Für Anfänger**
+
+- **„Das Feldstück“** (chelkat ha-sade, חֶלְקַת הַשָּׂדֶה): Von „teilen“ (חלק), also ein Anteil am Feld.
+- **„Schechems Vater“** (awi schechem, אֲבִי שְׁכֶם): Hier ist Schechem ein Mann. Mit ihm beginnt Kapitel 34.
+
+**Für Fortgeschrittene**
+
+- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. Vermutlich war es ein Gewicht, das als Geld diente (Gesenius-Wörterbuch). Sein Wert ist unbekannt.
+- **Josua 24,32** nimmt den Vers fast wörtlich auf: Auf diesem Feld wird Josef begraben.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 33,20
+
+**Für Anfänger**
+
+- **„Er stellte auf“** (wajazzew, וַיַּצֶּב): Hifil von נצב. In 35,14 steht dasselbe Verb bei einem Steinmal (*mazzewa*). Beim Altar würde man „bauen“ erwarten.
+
+**Für Fortgeschrittene**
+
+- **Wer oder was heißt so?** „Er nannte *ihn*“ (lo, לוֹ) bezieht sich am ehesten auf den Altar. Der Name ist dann ein kleiner Satz: „El *ist* der Gott Jisraels“ (el elohe jisrael, אֵל אֱלֹהֵי יִשְׂרָאֵל). Man kann ihn auch als Anrede verstehen: „El, Gott Jisraels“.
+- **„Jisrael“:** Der neue Name aus 32,29. Jaakow gebraucht ihn hier zum ersten Mal selbst.
+- **Raschi zur Stelle** betont, dass der Altar nicht selbst „Gott“ heißt. Der Name erinnert an das, was Gott dort getan hat.
+
+Schlagworte: Namen · Raschi

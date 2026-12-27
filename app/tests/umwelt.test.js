@@ -15,7 +15,7 @@ test('ANET-Seiten führen zu den COS-Texten der Konkordanz', () => {
 test('COS-Nummern werden erkannt, geteilte Nummern mit allen Teilen', () => {
   assert.deepEqual(ids('COS 2.28; COS 2.47; COS 9.999'), [['COS 2.28', ['2.28']], ['COS 2.47', ['2.47A', '2.47B', '2.47C', '2.47D']]]);
 });
-test('Namen in „Vers für Vers“: vorhandene COS-Nummern, je Absatz einmal, nur mit passendem Zusammenhang', () => {
+test('Namen in „Urim“: vorhandene COS-Nummern, je Absatz einmal, nur mit passendem Zusammenhang', () => {
   for (const [, id] of U.NAMES) assert.ok(docs[id], id);
   const run = s => U.named(s, s, new Set()).map(x => x[2][0]);
   assert.deepEqual(run('Nach § 142 bei Hammurabi, so auch Hammurabi später.'), ['2.131']);

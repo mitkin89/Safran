@@ -1,0 +1,434 @@
+## Genesis 36,1
+
+**Für Anfänger**
+
+- **„Das sind die Nachkommen“** (toledot, תֹּלְדוֹת): Von „gebären, zeugen“ (jalad, ילד). Mit diesem Wort beginnt ein neuer Abschnitt, hier der über Esaws Familie.
+
+**Für Fortgeschrittene**
+
+- **„Das ist Edom“** (hu edom, הוּא אֱדוֹם): „Er, Edom“, ein Satz ohne Verb. Der Name Edom wurde in 25,30 mit dem „Roten“ erklärt. Jetzt steht er für ein Volk. Die Gleichung kehrt in den Versen 8 und 19 wieder, in Vers 43 etwas anders.
+
+Schlagworte: Namen · Toledot
+
+## Genesis 36,2
+
+**Für Anfänger**
+
+- **„Töchter Kenaans“** (benot kenaan, בְּנוֹת כְּנָעַן): Das heißt „kenaanitische Frauen“. „Tochter“ und „Sohn“ bezeichnen oft die Zugehörigkeit zu einem Volk (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Das zweite Wort kann Oholiwama als Enkelin Ziwons meinen. Der samaritanische Text hat „Tochter Anas, des *Sohnes* Ziwons“. Dazu passt Vers 24, wo Ana ein Sohn Ziwons ist.
+- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. Das Gesenius-Wörterbuch will auch hier „Choriter“ lesen.
+
+Schlagworte: Textvarianten · Namen
+
+## Genesis 36,3
+
+**Für Anfänger**
+
+- **„Schwester Newajots“** (achot newajot, אֲחוֹת נְבָיוֹת): Zwei Nomen in einem Zug, ohne „von“. Newajot ist Jischmaels ältester Sohn.
+
+**Für Fortgeschrittene**
+
+- **„Basmat“** (בָּשְׂמַת): In 28,9 heißt die Tochter Jischmaels *Machalat*. *Basmat* heißt in 26,34 eine andere Frau Esaws, die Tochter Elons. Der samaritanische Text schreibt hier und in den Versen 4, 10, 13 und 17 „Machalat“ und gleicht so an 28,9 an.
+
+Schlagworte: Textvarianten · Namen
+
+## Genesis 36,4
+
+**Für Anfänger**
+
+- **„Ada gebar“** (watteled, וַתֵּלֶד): Erzählform von „gebären“, weiblich.
+
+**Für Fortgeschrittene**
+
+- **„Und Basmat gebar“** (jaleda, יָלְדָה): Beim zweiten Mal steht der Name vor dem Verb, deshalb die andere Verbform. So werden zwei Mütter nebeneinandergestellt, nicht zwei Ereignisse hintereinander (siehe Karte „Das Subjekt vor dem Verb“).
+
+## Genesis 36,5
+
+**Für Anfänger**
+
+- **„Die ihm geboren wurden“** (julledu, יֻלְּדוּ): Passiv (Pual) von „gebären“.
+
+**Für Fortgeschrittene**
+
+- **„Jeusch“** (יְעוּשׁ): Geschrieben steht *Jeisch*, gelesen wird *Jeusch*. Ebenso in Vers 14. In Vers 18 ist der Name auch mit Waw geschrieben. Die Buchstaben Jod und Waw sehen einander ähnlich.
+
+Schlagworte: Ketiv und Kere
+
+## Genesis 36,6
+
+**Für Anfänger**
+
+- **„Alle Seelen seines Hauses“** (kol nafschot beto, כָּל־נַפְשׁוֹת בֵּיתוֹ): „Seele“ (nefesch) heißt hier „Person“.
+- **„Erworben hatte“** (rachasch, רָכַשׁ): Ein seltenes Verb. Davon kommt „Besitz“ (rechusch) im nächsten Vers.
+
+**Für Fortgeschrittene**
+
+- **„Seine Frauen und seine Söhne und seine Töchter“:** Im Hebräischen muss „sein“ an jedem einzelnen Nomen stehen (Gesenius § 135m).
+- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir. Der samaritanische Text hat stattdessen „*aus dem* Land Kenaan“.
+
+Schlagworte: Textvarianten
+
+## Genesis 36,7
+
+**Für Anfänger**
+
+- **„Zu groß, um zusammen zu wohnen“** (raw mi-schewet, רָב מִשֶּׁבֶת): „Groß *von* wohnen weg“. *Min* vor einem Infinitiv heißt „zu sehr, um zu …“ (Joüon S. 490, Waltke S. 266).
+- **„Land ihrer Fremdlingschaft“** (erez megurehem, אֶרֶץ מְגוּרֵיהֶם): Von „als Fremder wohnen“ (gur, גור).
+
+**Für Fortgeschrittene**
+
+- **„Das Land konnte sie nicht tragen“** (laset, לָשֵׂאת): Infinitiv von „tragen“ (nasa, נשׂא). „Land“ ist weiblich, darum steht *jachela*, „sie konnte“. Fast dieselben Worte beschreiben in 13,6 die Trennung von Awram und Lot.
+
+Schlagworte: Vergleich · Wiederholung
+
+## Genesis 36,8
+
+**Für Anfänger**
+
+- **„Im Gebirge Seir“** (be-har seir, בְּהַר שֵׂעִיר): *Har* heißt „Berg“ und auch „Gebirge“.
+
+**Für Fortgeschrittene**
+
+- **„Esaw, das ist Edom“** (esaw hu edom, עֵשָׂו הוּא אֱדוֹם): Das Fürwort *hu*, „er“, steht zwischen den beiden Namen. Es wirkt fast wie unser „ist“ (Waltke S. 131 und S. 297). Joüon zählt den Satz zu den erklärenden Zusätzen (S. 539).
+
+Schlagworte: Satz ohne Verb
+
+## Genesis 36,9
+
+**Für Anfänger**
+
+- **„Vater Edoms“** (awi edom, אֲבִי אֱדוֹם): *Aw* heißt hier „Stammvater eines Volkes“ (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **Zweite Überschrift:** Die Worte von Vers 1 kehren wieder. Dort ging es um die Familie im Land Kenaan, jetzt um das Volk „im Gebirge Seir“.
+
+## Genesis 36,10
+
+**Für Anfänger**
+
+- **„Die Namen“** (schemot, שְׁמוֹת): Mehrzahl von *schem*. Das Wort ist männlich, hat aber die Endung *-ot*.
+
+**Für Fortgeschrittene**
+
+- **„Frau Esaws“** (eschet esaw, אֵשֶׁת עֵשָׂו): Die Liste ist nach Müttern geordnet. *Eschet* ist die verbundene Form von *ischa*, „Frau“.
+
+## Genesis 36,11
+
+**Für Anfänger**
+
+- **„Teman“** (תֵּימָן): Name eines Enkels und zugleich einer Landschaft in Edom (Gesenius-Wörterbuch). Als gewöhnliches Wort heißt *teman* „Süden“.
+
+**Für Fortgeschrittene**
+
+- **„Zefo“** (צְפוֹ): In 1 Chronik 1,36 heißt er *Zefi*. In diesem Kapitel weicht die Chronik öfter um einen Buchstaben ab, meist zwischen Waw und Jod.
+
+Schlagworte: Namen
+
+## Genesis 36,12
+
+**Für Anfänger**
+
+- **„Nebenfrau“** (pilegesch, פִילֶגֶשׁ): Eine Frau mit geringerem Rang als die Hauptfrau.
+
+**Für Fortgeschrittene**
+
+- **„Timna“** (תִמְנַע): Ihr Sohn Amalek wird getrennt von den Söhnen in Vers 11 genannt. In 1 Chronik 1,36 steht *Timna* mitten in der Reihe der Söhne des Elifas. Die knappe Aufzählung dort erklärt nicht, wer sie ist. Eine Timna erscheint noch in Vers 22 und ein gleichnamiger Stamm in Vers 40.
+
+Schlagworte: Namen
+
+## Genesis 36,13
+
+**Für Anfänger**
+
+- **„Das waren“** (elle haju, אֵלֶּה הָיוּ): Hier steht das Verb „sein“. In den meisten Zeilen der Liste fehlt es, wie in „Das sind die Söhne Reuels“ am Anfang des Verses.
+
+**Für Fortgeschrittene**
+
+- **„Nachat und Serach, Schamma und Misa“** (נַחַת וָזֶרַח שַׁמָּה וּמִזָּה): Nur jedes zweite Glied hat ein „und“. So entstehen zwei Paare.
+
+## Genesis 36,14
+
+**Für Anfänger**
+
+- **„Sie gebar dem Esaw“** (watteled le-esaw, וַתֵּלֶד לְעֵשָׂו): *Le-* nennt den Vater, für den das Kind geboren wird.
+
+**Für Fortgeschrittene**
+
+- **„Das waren die Söhne … und sie gebar“:** Die Erzählform führt hier nicht weiter. Sie erklärt den ersten Satz und nennt die Namen (vgl. Waltke S. 551). Die drei Söhne standen ja schon in Vers 5.
+
+Schlagworte: Wajjiqtol
+
+## Genesis 36,15
+
+**Für Anfänger**
+
+- **„Stammhaupt“** (alluf, אַלּוּף): Titel der Oberhäupter Edoms, auch in Exodus 15,15. Das Wort steht 43-mal in diesem Kapitel.
+
+**Für Fortgeschrittene**
+
+- **„Der Erstgeborene Esaws“** (bechor esaw, בְּכוֹר עֵשָׂו): Bezieht sich auf Elifas, nicht auf „Söhne“. Der Beisatz schließt an das letzte Wort der Kette an.
+
+Schlagworte: Titel
+
+## Genesis 36,16
+
+**Für Anfänger**
+
+- **„Söhne Adas“** (bene ada, בְּנֵי עָדָה): Es sind ihre Enkel. *Ben* kann auch den Enkel meinen.
+
+**Für Fortgeschrittene**
+
+- **„Korach“** (קֹרַח): In Vers 11 fehlt er unter den Söhnen des Elifas. In Vers 14 und 18 ist Korach ein Sohn Oholiwamas. Das können zwei Männer gleichen Namens sein. Der Text klärt es nicht.
+
+## Genesis 36,17
+
+**Für Anfänger**
+
+- **„Im Land Edom“** (be-erez edom, בְּאֶרֶץ אֱדוֹם): *Edom* ist hier der Name des Landes, nicht der Person.
+
+**Für Fortgeschrittene**
+
+- **„Das sind“ am Anfang und am Ende** (elle, אֵלֶּה): Das erste kündigt an, die beiden anderen fassen zusammen. Auch am Ende einer Liste ist das Wort nicht besonders betont (Joüon S. 533).
+
+## Genesis 36,18
+
+**Für Fortgeschrittene**
+
+- **Söhne statt Enkel:** Bei Elifas und Reuel wurden die Enkel Esaws zu Stammhäuptern. Bei Oholiwama sind es schon die Söhne selbst, Jeusch, Jalam und Korach.
+
+## Genesis 36,19
+
+**Für Anfänger**
+
+- **„Ihre Stammhäupter“** (allufehem, אַלּוּפֵיהֶם): Mit der Endung *-hem*, „ihre“.
+
+**Für Fortgeschrittene**
+
+- **„Er ist Edom“** (hu edom, הוּא אֱדוֹם): „Er“ meint Esaw, obwohl zuletzt von vielen die Rede war. Der samaritanische Text setzt den Namen noch einmal ein: „Esaw, das ist Edom“.
+
+## Genesis 36,20
+
+**Für Anfänger**
+
+- **„Der Choriter“** (ha-chori, הַחֹרִי): Volksname in der Einzahl mit Artikel. Schon in 14,6 wohnen die Choriter im Gebirge Seir.
+- **„Die Bewohner des Landes“** (joschwe ha-arez, יֹשְׁבֵי הָאָרֶץ): Partizip von „wohnen“. Sie waren vor Esaw da.
+
+**Für Fortgeschrittene**
+
+- **„Seir“ als Person:** In Vers 8 war es ein Gebirge, hier ist es der Stammvater. Der Name *Chori* wird gewöhnlich von *chor*, „Höhle“, abgeleitet (Gesenius-Wörterbuch).
+
+Schlagworte: Namen
+
+## Genesis 36,21
+
+**Für Anfänger**
+
+- **„Dischon“ und „Dischan“** (דִשׁוֹן, דִישָׁן): Zwei verschiedene Söhne Seirs. Ihre Namen unterscheiden sich nur im letzten Vokal.
+
+## Genesis 36,22
+
+**Für Fortgeschrittene**
+
+- **„Chori“** (חֹרִי): Ohne Artikel, also hier ein Personenname. Der Enkel heißt wie das ganze Volk.
+- **„Schwester Lotans“** (achot lotan, אֲחוֹת לוֹטָן): Nur bei Lotan nennt die Liste der Choriter eine Schwester. Ihr Name Timna (תִּמְנָע) ist derselbe wie in Vers 12. Ist es dieselbe Frau, dann verbindet sie die Familie Seirs mit der Familie Esaws.
+
+## Genesis 36,23
+
+**Für Fortgeschrittene**
+
+- **„Alwan“ und „Schefo“** (עַלְוָן, שְׁפוֹ): In 1 Chronik 1,40 heißen sie *Aljan* und *Schefi*. Wieder wechseln Waw und Jod.
+- **„Ewal“** (עֵיבָל): So heißt auch der Berg bei Schechem.
+
+Schlagworte: Namen · Textvarianten
+
+## Genesis 36,24
+
+**Für Anfänger**
+
+- **„Das ist der Ana, der …“** (hu ana ascher, הוּא עֲנָה אֲשֶׁר): Eine kleine Geschichte mitten in der Liste. Sie unterscheidet diesen Ana von dem in Vers 20.
+- **„Als er weidete“** (bir'oto, בִּרְעֹתוֹ): *Be-* mit Infinitiv: „bei seinem Weiden“.
+
+**Für Fortgeschrittene**
+
+- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Gesenius-Wörterbuch, Raschi zur Stelle). Eine andere alte Erklärung ist „warme Quellen“. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
+- **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen (Gesenius-Wörterbuch). Im samaritanischen Text fehlt dieses erste „und“.
+
+Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
+
+## Genesis 36,25
+
+**Für Fortgeschrittene**
+
+- **„Die Söhne Anas“** (bene ana, בְנֵי עֲנָה): Es folgen ein Sohn und eine Tochter. *Banim* kann also auch „Kinder“ heißen. Bei Oholiwama steht eigens „Tochter Anas“ dabei.
+
+## Genesis 36,26
+
+**Für Fortgeschrittene**
+
+- **„Dischan“** (דִישָׁן): Nach Vers 25 erwartet man *Dischon*. So lesen der samaritanische Text und 1 Chronik 1,41. Die Söhne Dischans folgen erst in Vers 28. Auch das Gesenius-Wörterbuch hält hier „Dischon“ für richtig.
+
+Schlagworte: Textvarianten
+
+## Genesis 36,27
+
+**Für Fortgeschrittene**
+
+- **„Akan“** (עֲקָן): In 1 Chronik 1,42 steht *Jaakan*, mit einem Jod am Anfang.
+- **„Das sind“** (elle, אֵלֶּה): Weist hier auf das, was folgt (vgl. Waltke S. 309).
+
+## Genesis 36,28
+
+**Für Fortgeschrittene**
+
+- **„Uz“** (עוּץ): So heißt auch das Land Hiobs in Hiob 1,1. Ein Uz steht ferner in 10,23 unter den Nachkommen Arams und in 22,21 in der Familie Nachors.
+
+Schlagworte: Namen
+
+## Genesis 36,29
+
+**Für Fortgeschrittene**
+
+- **„Die Stammhäupter des Choriters“** (allufe ha-chori, אַלּוּפֵי הַחֹרִי): Es sind genau die sieben Söhne Seirs aus den Versen 20 und 21, in derselben Reihenfolge. Aus der Familienliste wird eine Liste von Oberhäuptern.
+
+## Genesis 36,30
+
+**Für Fortgeschrittene**
+
+- **„Nach ihren Stammhäuptern“** (le-allufehem, לְאַלֻּפֵיהֶם): *Le-* gibt hier die Einteilung an: „Stamm für Stamm“.
+
+## Genesis 36,31
+
+**Für Anfänger**
+
+- **„Die Könige, die König waren“** (ha-melachim ascher malechu, הַמְּלָכִים אֲשֶׁר מָלְכוּ): Nomen und Verb haben dieselbe Wurzel (מלך). Im selben Vers folgt sie noch zweimal.
+- **„Bevor“** (lifne, לִפְנֵי): Wörtlich „vor dem Gesicht von“, hier zeitlich.
+
+**Für Fortgeschrittene**
+
+- **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
+- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Das Gesenius-Wörterbuch denkt eher an die Herrschaft der Israeliten über Edom. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
+
+Schlagworte: Übersetzungsfrage · Infinitiv
+
+## Genesis 36,32
+
+**Für Anfänger**
+
+- **„Er wurde König“** (wajimloch, וַיִּמְלֹךְ): Dasselbe Verb heißt „König sein“ und „König werden“.
+
+**Für Fortgeschrittene**
+
+- **„Bela, Sohn Beors“** (bela ben beor, בֶּלַע בֶּן־בְּעוֹר): Der Name klingt an „Bileam, Sohn Beors“ in Numeri 22,5 an. Dass es derselbe Mann ist, sagt der Text nicht.
+
+Schlagworte: Namen
+
+## Genesis 36,33
+
+**Für Anfänger**
+
+- **„An seiner Stelle“** (tachtaw, תַּחְתָּיו): Von *tachat*, „unter, anstelle von“. „Er starb, und es wurde König an seiner Stelle“ wiederholt sich nun bis Vers 39.
+
+**Für Fortgeschrittene**
+
+- **„Bozra“** (בָּצְרָה): Hauptstadt Edoms (Gesenius-Wörterbuch). In Jesaja 63,1 steht sie neben Edom.
+
+## Genesis 36,34
+
+**Für Fortgeschrittene**
+
+- **„Land des Temaniters“** (erez ha-temani, אֶרֶץ הַתֵּימָנִי): Von Teman, dem Enkel Esaws aus Vers 11. Auch Hiobs Freund Elifas ist in Hiob 2,11 ein Temaniter.
+
+## Genesis 36,35
+
+**Für Anfänger**
+
+- **„Der Midjan schlug“** (ha-makke, הַמַּכֶּה): Partizip mit Artikel, „der Schlagende“. Es ersetzt einen Nebensatz mit „der“.
+- **„Im Feld Moaws“** (bisde moaw, בִּשְׂדֵה מוֹאָב): „Feld“ heißt hier „Gebiet“ eines Volkes.
+
+**Für Fortgeschrittene**
+
+- **Wann war das?** Das Partizip hat keine eigene Zeit. Die Vergangenheit ergibt sich nur aus dem Zusammenhang.
+
+Schlagworte: Partizip
+
+## Genesis 36,36
+
+**Für Fortgeschrittene**
+
+- **Kein Sohn folgt dem Vater:** Kein König der Liste wird Sohn seines Vorgängers genannt. Bei Samla (שַׂמְלָה) steht statt des Vaters nur der Herkunftsort Masreka.
+
+## Genesis 36,37
+
+**Für Anfänger**
+
+- **„Schaul“** (שָׁאוּל): Derselbe Name wie der des ersten Königs von Jisrael, Saul. Er sieht aus wie „der Erbetene“, von *schaal*, „bitten“.
+
+**Für Fortgeschrittene**
+
+- **„Rechowot am Strom“** (rechowot ha-nahar, רְחֹבוֹת הַנָּהָר): *Der* Strom ist sonst oft der Eufrat. Andere suchen den Ort in Edom (Gesenius-Wörterbuch).
+
+Schlagworte: Namen
+
+## Genesis 36,38
+
+**Für Fortgeschrittene**
+
+- **„Baal-Chanan“** (בַּעַל חָנָן): „Baal war gnädig“. Mit vertauschten Gliedern ist es der phönizische Name, den wir als „Hannibal“ kennen (Gesenius-Wörterbuch).
+
+Schlagworte: Namen
+
+## Genesis 36,39
+
+**Für Anfänger**
+
+- **„Mehetawel“** (מְהֵיטַבְאֵל): In dem Namen stecken „gut sein“ (jataw, יטב) und „Gott“ (el).
+
+**Für Fortgeschrittene**
+
+- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35. Resch und Dalet sind leicht zu verwechseln.
+- **Kein „und er starb“:** Beim letzten König fehlt die Todesnotiz. In der Chronik steht sie (1,51).
+- **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen (Gesenius-Wörterbuch).
+
+Schlagworte: Textvarianten · Namen
+
+## Genesis 36,40
+
+**Für Anfänger**
+
+- **„Nach ihren Sippen, nach ihren Orten, mit ihren Namen“** (לְמִשְׁפְּחֹתָם לִמְקֹמֹתָם בִּשְׁמֹתָם): Alle drei Wörter enden auf *-otam*, „ihre …“.
+
+**Für Fortgeschrittene**
+
+- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“.
+
+Schlagworte: Übersetzungsfrage
+
+## Genesis 36,41
+
+**Für Fortgeschrittene**
+
+- **„Oholiwama“** (אָהֳלִיבָמָה): Wie Timna zuerst der Name einer Frau (Vers 2), hier der eines Stammes.
+- **„Pinon“** (פִּינֹן): Das Gesenius-Wörterbuch vergleicht den Ort *Punon*. Er steht in Numeri 33,42 unter den Lagerplätzen der Wüstenzeit.
+
+## Genesis 36,42
+
+**Für Fortgeschrittene**
+
+- **„Mibzar“** (מִבְצָר): Als gewöhnliches Wort heißt es „Festung“. Kenas und Teman kennt man schon aus Vers 11.
+
+## Genesis 36,43
+
+**Für Anfänger**
+
+- **„Land ihres Besitzes“** (erez achussatam, אֶרֶץ אֲחֻזָּתָם): *Achussa* ist Grundbesitz. Esaws Nachkommen haben ihr Land. Im nächsten Vers wohnt Jaakow dagegen im „Land der Fremdlingschaft“.
+
+**Für Fortgeschrittene**
+
+- **„Nach ihren Wohnsitzen“** (le-moschwotam, לְמֹשְׁבֹתָם): Der samaritanische Text hat „nach ihren Sippen“, wie in Vers 40.
+- **„Das ist Esaw, der Vater Edoms“** (hu esaw awi edom, הוּא עֵשָׂו אֲבִי אֱדוֹם): Der Schluss nimmt den Anfang auf. In Vers 1 *war* Esaw Edom, hier ist er der *Vater* Edoms.
+
+Schlagworte: Rahmen

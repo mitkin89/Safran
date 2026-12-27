@@ -1,5 +1,5 @@
 'use strict';
-// Schlagworte zu „Vers für Vers“: je Absatz/Stichpunkt 0–3 Themen, gespeichert in schlagworte/<Buch>_<Kapitel>.tsv (Kennung des Textes <TAB> Kürzel).
+// Schlagworte zu „Urim“: je Absatz/Stichpunkt 0–3 Themen, gespeichert in schlagworte/<Buch>_<Kapitel>.tsv (Kennung des Textes <TAB> Kürzel).
 //   node tools/vers-fuer-vers/schlagworte.cjs                     baut schlagworte-<Buch>.js (je Buch eine Datei, damit das Handy nur das offene Buch lädt)
 //   node tools/vers-fuer-vers/schlagworte.cjs einheiten Numbers 21  gibt die nummerierten Einheiten zum Verschlagworten aus
 //   node tools/vers-fuer-vers/schlagworte.cjs uebernehmen Numbers 21 <datei>  übernimmt „Nummer <TAB> Kürzel,Kürzel“

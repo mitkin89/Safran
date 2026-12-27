@@ -15028,8 +15028,8 @@
    "hash": "0847f3295b01a8c53798e225b49c40aa44459459"
   },
   {
-   "rel": "own/Vers für Vers (KI-Entwurf) on Genesis/de/KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert).json",
-   "title": "Vers für Vers (KI-Entwurf) on Genesis",
+   "rel": "own/Urim (KI-Entwurf) on Genesis/de/KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Genesis",
    "heTitle": "",
    "language": "English",
    "versionTitle": "KI-Zusammenfassung aus Luzzatto, Daʿat Mikra, Alter, Sarna und Cassuto (Entwurf, noch nicht redigiert)",
@@ -15038,11 +15038,11 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "8735d1d687a3afbc107b8cfa36f37d84d0368b1c"
+   "hash": "08d26687d622516b68438a8b2fe1a30760f939cf"
   },
   {
-   "rel": "own/Vers für Vers (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
-   "title": "Vers für Vers (KI-Entwurf) on Leviticus",
+   "rel": "own/Urim (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Leviticus",
    "heTitle": "",
    "language": "English",
    "versionTitle": "KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert)",
@@ -15051,11 +15051,11 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "5ee8334a1260b61f3092da2cd7ee35f79d6740e9"
+   "hash": "59956dc73d7c245df43ed3625590d99cf01d08df"
   },
   {
-   "rel": "own/Vers für Vers (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
-   "title": "Vers für Vers (KI-Entwurf) on Exodus",
+   "rel": "own/Urim (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Exodus",
    "heTitle": "",
    "language": "English",
    "versionTitle": "KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert)",
@@ -15064,11 +15064,11 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "df09e52b271a1e6f8dfe8b1d0757af65781dc1af"
+   "hash": "b96547d8b2023173f30571f6d7b491b4deedfa92"
   },
   {
-   "rel": "own/Vers für Vers (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
-   "title": "Vers für Vers (KI-Entwurf) on Numbers",
+   "rel": "own/Urim (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Numbers",
    "heTitle": "",
    "language": "English",
    "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert)",
@@ -15077,11 +15077,11 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "b35cb1c8edcf526051b7d4ff3ce1822f8324466e"
+   "hash": "7da2c4ece6ca6e4461fbbea9fca79840f9c9ce8e"
   },
   {
-   "rel": "own/Vers für Vers (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
-   "title": "Vers für Vers (KI-Entwurf) on Deuteronomy",
+   "rel": "own/Urim (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Deuteronomy",
    "heTitle": "",
    "language": "English",
    "versionTitle": "KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)",
@@ -15090,7 +15090,33 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "4577bcbcaa83e3cb7a11ccb6e60832f23927d073"
+   "hash": "9aa8ced20290f7102bdf70f8002cfb99ffa8b124"
+  },
+  {
+   "rel": "own/Tummim (KI-Entwurf) on Genesis/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Tummim (KI-Entwurf) on Genesis",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "9bba11f05c9952f67c280223c49b4305891102f8"
+  },
+  {
+   "rel": "own/Tummim – Themenkarten (KI-Entwurf)/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
+   "title": "Tummim – Themenkarten (KI-Entwurf)",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "74e30237bf135232420365f2bd1f121abe8acabd"
   }
  ]
 }

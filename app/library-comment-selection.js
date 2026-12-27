@@ -3,6 +3,8 @@
 window.LibraryCommentSelection = (() => {
   'use strict';
   function create({ $, $$, CMT_PRIO, renderCmt }) {
+    // Umbenannt im Dezember 2026: „Vers für Vers“ heißt Urim, „Wort für Wort“ heißt Tummim; eine gemerkte Auswahl gilt weiter
+    try { for (const k of ['cmtSel', 'cmtByLang']) { const v = localStorage.getItem(k); if (v && /(?:Vers für Vers|Wort für Wort) \(KI-Entwurf\)/.test(v)) localStorage.setItem(k, v.replaceAll('Vers für Vers (KI-Entwurf)', 'Urim (KI-Entwurf)').replaceAll('Wort für Wort (KI-Entwurf)', 'Tummim (KI-Entwurf)')); } } catch { /* egal */ }
     let cmtTouched = false, cmtLastChosen = [];
     try { cmtTouched = localStorage.getItem('cmtTouched') === '1'; } catch { /* egal */ }
     let cmtChipsOpen = false;

@@ -1,6 +1,6 @@
-"""Baut die Kommentare „Vers für Vers (KI-Entwurf) on …“ aus den Markdown-Kapiteln in tools/vers-fuer-vers/<Buch>/.
+"""Baut die Kommentare „Urim (KI-Entwurf) on …“ aus den Markdown-Kapiteln in tools/vers-fuer-vers/<Buch>/.
 
-Aufruf (im Ordner app): python3 tools/vers-fuer-vers/build.py && node tools/ownlinks/build.js --only "Vers für Vers (KI-Entwurf) on Genesis"
+Aufruf (im Ordner app): python3 tools/vers-fuer-vers/build.py && node tools/ownlinks/build.js --only "Urim (KI-Entwurf) on Genesis"
 (ebenso für „… on Exodus“, „… on Leviticus“, „… on Numbers“ und „… on Deuteronomy“).
 Korrekturen gehören in die Markdown-Dateien, nicht in die JSON-Datei."""
 import hashlib, html, json, os, re
@@ -64,7 +64,7 @@ def chapter(book, c):
 
 
 def build(name, version):
-    title = f'Vers für Vers (KI-Entwurf) on {name}'
+    title = f'Urim (KI-Entwurf) on {name}'
     text = [chapter(name, c) for c in range(1, len(SHAPE[name]) + 1)]
     book = {'title': title, 'heTitle': '', 'language': 'English', 'versionTitle': version, 'versionSource': 'eigener Text',
             'sectionNames': ['Chapter', 'Verse'], 'text': text}
