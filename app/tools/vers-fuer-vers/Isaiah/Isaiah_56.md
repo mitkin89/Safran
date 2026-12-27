@@ -9,10 +9,10 @@ Zwei Menschen glauben, für sie sei kein Platz: ein Fremder und ein Mann, der ke
   - Bäume klatschten in die Hände, *aze ha-sade* (עֲצֵי הַשָּׂדֶה, 55,12), und einer klagt, er sei ein dürrer Baum, *ez jawesch* (עֵץ יָבֵשׁ, V. 3).
   - Ein Zeichen wird nicht ausgelöscht, *lo jikkaret* (לֹא יִכָּרֵת, 55,13), und so auch der Name dieses Mannes (V. 5).
 - *Zwei Festmähler:* Auch der dunkle Schluss gehört dazu, als Zerrbild. In 55,1 lädt Gott die Hungrigen ein, und es kostet nichts. In V. 9 und 12 laden sich andere ein, wilde Tiere zum Fressen und Mächtige zum Trinken. Was für alle gedacht war, nehmen sich ein paar (Berges).
-- *Wie liest Berges das Kapitel?* Er sieht mitten darin eine Grenze.
+- *Eine Grenze mitten im Kapitel:* Berges zieht sie nach V. 8.
   - V. 1–8 gehören zu Kapitel 55 und werden wie ein Rechtsfall verhandelt. Zwei Menschen fürchten, man werde sie abweisen. Gott entscheidet in höchster Instanz, darum die Formeln „So spricht der Ewige“ (V. 1 und 4) und „Spruch des Herrn“ (V. 8).
   - Wer setzt sich für die beiden ein? Nach Berges die „Knechte des Ewigen“ aus 54,17. Er denkt an eine Gruppe in der Zeit der Rückkehr, die Türen öffnen wollte, während andere sie zu schließen suchten.
-  - Sein Hauptgedanke: Wer Gott anhängt, den Schabbat hält und recht handelt, ist im Tempel willkommen. Abstammung, Beschneidung und ein gesunder Körper werden nicht zur Bedingung gemacht. Zu Israeliten werden die Fremden für ihn dadurch nicht. Sie beten und opfern an Israels Seite, und Israel bleibt das Volk, durch das sie zu Gott finden.
+  - Wer Gott anhängt, den Schabbat hält und recht handelt, ist im Tempel willkommen. Abstammung, Beschneidung und ein gesunder Körper werden nicht zur Bedingung gemacht. Zu Israeliten werden die Fremden für ihn dadurch nicht. Sie beten und opfern an Israels Seite, und Israel bleibt das Volk, durch das sie zu Gott finden.
   - V. 9–12 zählt er zu Kapitel 57. Dort sieht man die Gegenseite: Die Gemeinschaft ist nicht durch Fremde in Gefahr, sondern durch ihre eigenen Führer.
   - Wohin führt es? Hier sind es einzelne Menschen, am Schluss des Buches „alle Völker und Sprachen“ (66,18).
 - *Wo hört das Schöne auf?* Mit V. 8. Dort endet auch die Haftara, die am Nachmittag öffentlicher Fasttage gelesen wird (siehe zu Kapitel 55). Wer nur sie kennt, ahnt nicht, wie es weitergeht (Helfgot).

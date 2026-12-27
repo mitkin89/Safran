@@ -9,10 +9,10 @@ Gott stellt seinen Knecht vor. Er schreit nicht, er zerbricht nichts, und doch b
   - Die Blinden: *iwrot* (עִוְרוֹת) in V. 7, *iwrim* (עִוְרִים) in V. 16 und 18, *iwwer* (עִוֵּר) in V. 19.
   - Das Gefängnis: *bet kele* (בֵּית כֶּלֶא) in V. 7, *batei chelaim* (בָתֵּי כְלָאִים) in V. 22.
   - Die Tora: *torato* (תוֹרָתוֹ), „seine Weisung“, in V. 4 und 24, *tora* (תּוֹרָה) in V. 21.
-- *Wie liest Berges das Kapitel?* Er schneidet es nach V. 12 in zwei Hälften.
+- *Zwei Hälften:* Berges schneidet das Kapitel nach V. 12 durch.
   - V. 1–12 schließen den ersten Akt ab, der in 41,1 begann. Die Götter haben verloren. Nun stellt Gott den Völkern seinen Knecht vor, und die ganze Welt antwortet mit einem Lied.
   - V. 13 beginnt den zweiten Akt, der bis 44,23 reicht. Der Streit mit den fremden Göttern tritt zurück. Jetzt ringt Gott mit dem eigenen Volk, das nichts sieht und nichts hört. Er braucht es als Zeugen (43,10.12).
-  - Sein besonderer Gedanke: Der Knecht ist nicht einfach da, er *entsteht*. Er wächst aus dem blinden Volk heraus. Jeder, der anfängt zu sehen und zu hören, gehört dazu.
+  - Der Knecht ist nicht einfach da, er *entsteht*. Er wächst aus dem blinden Volk heraus. Jeder, der anfängt zu sehen und zu hören, gehört dazu.
   - Darum passt für ihn auch der harte Schluss zum Anfang. Wer andere aus dem Dunkel holen soll (V. 7), muss zuerst selbst heraus (V. 18–25). Direkt danach hört er: „Fürchte dich nicht“ (43,1).
 - *Trost und Tadel durcheinander?* Helfgot erklärt es so: Prophetenworte laufen nicht wie eine Linie, sondern in Kreisen. Die Reden wurden nicht an einem Tag gehalten. Wie ein guter Lehrer kommt der Prophet immer wieder auf seine wichtigsten Gedanken zurück, einmal tröstend und einmal mahnend.
 - *Was für Menschen hörten das?* Ausgeraubte und Eingesperrte (V. 22). Bin-Nun warnt davor, nur die schönen Verse zu lesen. Dieses Licht wird Menschen versprochen, die im Dunkeln sitzen und kaum noch daran glauben können. Er denkt an die schwere Zeit unter Menasche. Andere wie Helfgot, Berges und Olam ha-Tanach denken an die Verbannten in Babel (siehe die Einleitung zu Kapitel 40).

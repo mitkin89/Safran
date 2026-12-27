@@ -69,12 +69,12 @@ Mit diesem Kapitel ändert sich der Ton des Buches. Bisher überwogen Warnung un
 
 **Zu Kapitel 40**
 - *Was hört man?* Lauter Stimmen und kaum einen Sprecher. Jemand befiehlt zu trösten (V. 1–2). Jemand ruft nach einer Straße (V. 3–5). Zwei reden über Gras und Gottes Wort (V. 6–8). Eine Botin steigt auf den Berg (V. 9–11). Wer spricht, bleibt absichtlich im Dunkeln. Berges meint: So lenkt niemand von der Botschaft ab.
-- *Wie liest Berges das Kapitel?* Als doppeltes Vorspiel zu allem, was bis Kapitel 55 kommt.
+- *Ein doppeltes Vorspiel:* Berges hört in diesem Kapitel schon alles anklingen, was bis Kapitel 55 kommt.
   - Zwei Figuren treten auf: Zuerst geht es um Zion (V. 1–11), dann um Jaakow (V. 12–31). In den Kapiteln 41–48 ist Jaakow an der Reihe, und Zion wird kaum noch erwähnt. Erst in 49,14 meldet sie sich selbst zu Wort. Von da an gehört ihr die Hauptrolle.
   - Beide sind verzweifelt: „Mein Recht geht an meinem Gott vorbei“, sagt Jaakow (V. 27). „Der Ewige hat mich verlassen“, sagt Zion (49,14). Beide Male klagen viele mit der Stimme eines einzelnen Menschen.
   - Wer spricht hier? Wer das Buch der Reihe nach liest, hört noch immer Jeschajahu. In Kapitel 39 hat er zuletzt geredet, und niemand löst ihn ab. Darum fehlt auch eine neue Überschrift. Man sieht ihn nur nicht mehr. Geblieben ist sein Wort.
   - Der Trost geht von Hand zu Hand: von Gott zum Propheten, vom Propheten zu seinen Helfern, von ihnen zu Zion und von Zion zu den Städten Jehudas. Macht einer nicht mit, kommt er nicht an. Genau diese Gefahr zeigt V. 6.
-  - Sein besonderer Gedanke: Der Text lässt mit Absicht offen, wer die Helfer sind. Es werden die, die auf die Stimme hören und sie weitergeben. Auch der Leser kann dazugehören. In 8,16 wurde Jeschajahus Weisung bei den Schülern versiegelt. Hier wird sie laut ausgesprochen.
+  - Der Text lässt mit Absicht offen, wer die Helfer sind. Es werden die, die auf die Stimme hören und sie weitergeben. Auch der Leser kann dazugehören. In 8,16 wurde Jeschajahus Weisung bei den Schülern versiegelt. Hier wird sie laut ausgesprochen.
 - *Eine Mitte des Buches:* Berges zeigt, wie viele Fäden durch die Verse 1–11 laufen.
   - Zurück zu Kapitel 12: Dort steht das Danklied schon bereit. „Dein Zorn wendet sich, und du tröstest mich“, *u-tenachameni* (וּתְנַחֲמֵנִי, 12,1). Dort soll die Bewohnerin Zions jubeln (12,6), hier soll Zion selbst die Nachricht ausrufen (V. 9).
   - Zurück zu Kapitel 35: Wüste, Straße, Gottes Glanz und der Ruf „Fürchtet euch nicht“ standen dort schon beieinander.

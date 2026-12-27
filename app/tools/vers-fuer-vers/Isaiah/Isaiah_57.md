@@ -5,11 +5,11 @@ Grundlage: Daʿat Mikra; Berges; R. Alter; Olam ha-Tanach; B. Lau und Y. Bin-Nun
 Gute Menschen sterben, und niemand fragt, warum (V. 1–2). Dann ruft der Prophet die anderen herbei: Menschen, die im Tal, auf dem Berg und hinter der eigenen Haustür fremden Göttern dienen (V. 3–11). Ihre Götter wird der Wind davontragen (V. 12–13). Mitten im Kapitel schlägt der Ton um. Ein Weg wird freigeräumt, und der höchste Gott wohnt bei den Zerschlagenen, heilt und tröstet (V. 14–19). Nur wer nicht zur Ruhe kommen will, findet keinen Frieden (V. 20–21).
 
 - *Ein Bild, zwei Hälften:* Bis V. 13 klagt Gott an, ab V. 14 tröstet er. Die Hälften enden aber über Kreuz. Die dunkle schließt mit einem Versprechen für den, der bei Gott Schutz sucht (V. 13). Die helle schließt mit einer Warnung an die Frevler (V. 20–21). Berges folgert: Der Prophet will niemanden abschreiben, sondern jeden vor eine Wahl stellen.
-- *Wie liest Berges das Kapitel?* Als Ruf zur Umkehr, solange noch Zeit ist.
+- *Noch ist Zeit zur Umkehr:* Das ist für Berges die Botschaft des Kapitels.
   - Wer steht gegen wen? Nicht mehr Israel gegen die Völker. Die Grenze läuft mitten durch das eigene Volk. Auf der einen Seite stehen die Gerechten, die Zerschlagenen, die Trauernden, auf der anderen Leute, die ihrem Gewinn und fremden Göttern nachlaufen. Am Ende des Buches sind daraus zwei feste Lager geworden (65,13–15). Hier kann man noch wechseln.
   - Wo spielt es? Die Anklage führt an drei Orte: ins Bachtal (V. 5–6), auf den hohen Berg (V. 7–8) und hinab in die Unterwelt (V. 9). Dem stellt V. 13 Gottes „heiligen Berg“ entgegen.
   - Was tut Gott? Anfangs hört man kaum etwas von ihm, er schweigt (V. 11). Ab V. 14 handelt fast nur noch er: Er wohnt, heilt, führt, tröstet.
-  - Sein besonderer Gedanke: Die Zerschlagenen sind die Nachkommen, die dem leidenden Knecht versprochen waren (53,10). Viele Wörter aus Kapitel 53 kommen wieder: der Gerechte, der eigene Weg, „zerschlagen“, „heilen“, „Friede“.
+  - Die Zerschlagenen sind die Nachkommen, die dem leidenden Knecht versprochen waren (53,10). Viele Wörter aus Kapitel 53 kommen wieder: der Gerechte, der eigene Weg, „zerschlagen“, „heilen“, „Friede“.
   - Und danach? Kapitel 58–59 nennen beim Namen, was noch im Weg liegt. Erst dann kann in Kapitel 60 das Licht über Zion aufgehen.
 - *Wo fängt der Abschnitt an?* Schon in 56,9. Dort liegen die Wächter des Volkes wie stumme Hunde herum und feiern: „Morgen wird es wie heute, noch viel, viel größer!“ (56,12). Unmittelbar darauf folgt die Klage um die Toten. Daʿat Mikra hört Trinklied und Totenlied als Gegensatz: Statt Trinklieder zu singen, sollten die Führer trauern.
 - *Von welcher Zeit ist die Rede?* Das ist umstritten. Helfgot sagt offen, dass niemand eine wirklich gute Antwort hat.

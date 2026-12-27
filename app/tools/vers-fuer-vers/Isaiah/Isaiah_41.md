@@ -7,12 +7,12 @@ Gott lädt die Völker vor Gericht. Die Streitfrage lautet: Wer lenkt die Geschi
 - *Wie ist das Kapitel gebaut?* Zweimal steht eine Gerichtsszene, und zweimal antwortet darauf ein Wort für Gottes Knecht (Berges).
   - Erste Runde: Gericht über die Völker (V. 1–7), Zuspruch an den Knecht Israel (V. 8–16), Verheißung (V. 17–20).
   - Zweite Runde: Gericht über die Götter (V. 21–29), der Knecht wird vorgestellt (42,1–9), die ganze Welt singt (42,10–12).
-- *Wie liest Berges das Kapitel?* Für ihn beginnt hier das eigentliche Drama. Der erste Akt reicht bis 42,12.
+- *Das Drama beginnt:* Für Berges sind die Kapitel 40–55 wie ein Schauspiel. Hier fängt der erste Akt an, und er reicht bis 42,12.
   - Wer spricht zu wem? In Kapitel 40 wurde noch über Gott geredet. Jetzt redet er selbst: zu den Völkern, dann zu Israel, dann zu den Göttern.
   - Worum geht der Streit? Um die Weltpolitik. Ein neuer Eroberer wirft alles um. Steht einer der Götter dahinter, oder ist es der Gott Israels?
   - Für wen ist das gesagt? Nicht die Völker sollen am Ende überzeugt sein, sondern Israel. Je hohler die fremden Götter klingen, desto eher traut der „Wurm Jaakow“ (V. 14) seinem Gott wieder etwas zu.
   - Wie geht es weiter? Jaakows Klage über sein Recht (40,27) bekommt hier einen Prozess und in 42,1 einen Boten, der das Urteil in die Welt trägt. Die Inseln, die in V. 1 schweigen müssen, dürfen am Schluss singen (42,10–12).
-  - Sein besonderer Gedanke: Die Absage an die Götter und die Berufung des Knechts gehören untrennbar zusammen. Wo die Götter abtreten, wird ein Platz frei, und dorthin stellt Gott seinen Knecht.
+  - Die Absage an die Götter und die Berufung des Knechts gehören untrennbar zusammen. Wo die Götter abtreten, wird ein Platz frei, und dorthin stellt Gott seinen Knecht.
 - *Wer ist hier eigentlich der Zuhörer?* Angeredet werden die Völker und ihre Götter. Gesprochen ist es für Israel. Es lebt mitten unter mächtigen Völkern und soll sich von ihrem Glauben nicht beeindrucken lassen (Daʿat Mikra, Blenkinsopp, Olam ha-Tanach). Blenkinsopp fällt auf, dass es kein echter Prozess ist: Es gibt keinen unabhängigen Richter, und die Gegenseite kommt nie zu Wort.
 - *Warum muss man das überhaupt noch beweisen?*
   - Weil Israel verzweifelt ist: So Bin-Nun. Er denkt an die Zeit König Menasches. Schomron war gefallen, viele Orte in Jehuda waren zerstört, und die Götter der Sieger standen in Jerusalem. Viele glaubten nicht mehr, dass der Gott Israels die Geschichte lenkt. Darum fängt der Prophet noch einmal von vorn an, beim Schöpfer der Welt und bei Awraham.

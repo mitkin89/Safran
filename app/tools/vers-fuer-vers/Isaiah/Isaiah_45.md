@@ -10,11 +10,11 @@ Gott spricht einen fremden König an und nennt ihn „seinen Gesalbten“: Kores
 - *Der Kehrreim:* „Ich bin der Ewige“, *ani Adonai* (אֲנִי יְהוָה), steht achtmal in diesem Kapitel, und sechsmal heißt es „und keiner sonst“, *we-en od* (וְאֵין עוֹד). Nirgends in der Bibel ist das so dicht. Berges versteht es als Gegengewicht: Je mehr man von Koresch schwärmt, desto lauter muss gesagt werden, wer hinter ihm steht.
 - *Dreimal „damit“:* *Le-maan* (לְמַעַן) nennt den Zweck des Ganzen (Helfgot, Berges). Koresch soll Gott erkennen (V. 3), Israel soll frei werden (V. 4), und die ganze Welt soll es wissen (V. 6). Helfgot erinnert an den Auszug aus Ägypten. Auch dort sollten Israel, der Pharao und ganz Ägypten etwas *erkennen*.
 - *Eine zweite Kette:* Gerechtigkeit und Rettung. Beide Wörter treten in V. 8 zum ersten Mal zusammen auf und ziehen sich dann bis zum Schluss durch (Berges). Der Sieg eines Königs ist also nur der Anfang. Das Ziel heißt Recht und Rettung.
-- *Wie liest Berges das Kapitel?* Zusammen mit 44,24–28 ist es für ihn der dritte Akt und die Mitte des großen Stücks. Gott siegt über die Götter der Völker, und er tut es durch einen Perser.
+- *Die Mitte des großen Stücks:* Zusammen mit 44,24–28 ist das Kapitel für Berges der dritte Akt. Gott siegt über die Götter der Völker, und er tut es durch einen Perser.
   - Zwei Hälften: In 44,24–45,13 muss Gott sich vor allem vor seinem eigenen Volk rechtfertigen. Darf er so handeln? In V. 14–25 geht es um die Völker. Was bedeutet das alles für sie?
   - Wer hört zu? Berges beobachtet einen Wechsel. Spricht Gott zu Israel, hören die Völker mit. Spricht er zu den Völkern, soll auch Israel daraus lernen.
   - Worauf läuft es hinaus? Nicht auf den Sieg. Siege machen immer auch Gefangene (V. 14). Gott will die retten, die Hilfe brauchen, und zwar überall (V. 21–22). Darum trennen sich für Berges später die Wege des Königs und des Gottesknechts.
-  - Was ist sein besonderer Gedanke? Das Bilderverbot reicht weiter als bis zu Holz und Gold. Auch im Kopf kann man sich ein festes Bild von Gott machen: So und nicht anders muss er uns helfen! Mit Koresch durchbricht Gott dieses Bild (vgl. V. 9–13).
+  - Das Bilderverbot reicht weiter als bis zu Holz und Gold. Auch im Kopf kann man sich ein festes Bild von Gott machen: So und nicht anders muss er uns helfen! Mit Koresch durchbricht Gott dieses Bild (vgl. V. 9–13).
   - Wie geht es weiter? In Kapitel 46 fallen Babels Götter, in Kapitel 47 fällt die Stadt. Beide schließen mit dem Thema, das auch hier so oft vorkommt: Gott bringt Rettung (46,13), für Babel aber gibt es keinen Retter (47,15).
 
 **Wer war Koresch?**

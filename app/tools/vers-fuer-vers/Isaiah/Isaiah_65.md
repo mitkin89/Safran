@@ -9,12 +9,12 @@ Das Volk hat gebetet: Zerreiß den Himmel, komm herab, wie lange willst du noch 
   - Rufen: Die Betenden klagten, niemand rufe Gottes Namen an (64,6). Gott gibt ihnen recht. Aber daran war nicht er schuld (V. 1).
   - Wir alle: Viermal hieß es im Gebet „wir alle“, *kullanu* (כֻּלָּנוּ, 64,5.7.8). Dieses Wort fehlt jetzt. Der Riss geht mitten durch das Volk (Berges).
 - *Und worauf läuft die Antwort hinaus?* Daʿat Mikra fasst sie so zusammen: Das Unglück lässt sich nicht mehr abwenden, denn Gott hat gerufen, und keiner kam. Aber es wird nicht alle treffen. Um derer willen, die ihm treu sind, gibt es eine Zukunft, und zwar für die ganze Welt.
-- *Wie liest Berges das Kapitel?* Als Antwort, die das Gebet zurechtrückt: Nicht Gott hatte sich zurückgezogen, das Volk war ihm davongelaufen.
+- *Eine Antwort, die das Gebet zurechtrückt:* So liest Berges das Kapitel. Nicht Gott hatte sich zurückgezogen, das Volk war ihm davongelaufen.
   - Wer spricht zu wem: Gott selbst redet. Die Abtrünnigen spricht er mit „ihr“ an (V. 7 und 11–15). Über seine Knechte redet er dabei nur. In V. 18 ruft er sie auf, sich zu freuen, und in 66,5 bekommen sie ein eigenes Wort.
   - Drei Schritte: Das Angebot, das keiner wollte, und seine Folgen (V. 1–7). Die Trennung der Knechte von ihren Gegnern (V. 8–16). Das neue Jerusalem (V. 16–25). Den dritten Schritt gibt es für Berges nicht ohne den zweiten.
   - Wo die Grenze verläuft: Mitten durch das eigene Volk. Es kommt wohl nicht darauf an, ob jemand aus Babel heimgekehrt oder im Land geblieben ist. Es kommt darauf an, wen er sucht. Fremde und Eunuchen, die zu Gott halten, stehen auf der guten Seite (56,3–8).
   - Wer die Knechte sind: In ihnen lebt der eine Knecht der früheren Kapitel weiter. Er ist für Berges das Israel, das ganz auf Gott ausgerichtet ist und den Völkern von ihm erzählt. „Nachkommen“ waren ihm versprochen (53,10). Hier sind sie.
-  - Sein besonderer Gedanke: Der neue Himmel und die neue Erde liegen nicht im Jenseits. Man arbeitet, wird alt und stirbt. Aber niemand beutet einen aus, und Gott ist nah. Mit diesem Bild hofften Menschen, die arm waren und unter fremder Herrschaft lebten.
+  - Der neue Himmel und die neue Erde liegen nicht im Jenseits. Man arbeitet, wird alt und stirbt. Aber niemand beutet einen aus, und Gott ist nah. Mit diesem Bild hofften Menschen, die arm waren und unter fremder Herrschaft lebten.
   - Warum das Buch hier noch nicht endet: Drei Fragen sind offen. Was wird aus dem Tempel? Warum dauert alles so lange? Und wer kommt am Ende noch dazu? Davon handelt Kapitel 66.
 - *Wie ist das Kapitel gebaut?* Es geht vom Dunkel zum Licht, und jeder Teil hat sein eigenes Leitwort.
   - Gott ist da: „Hier bin ich, hier bin ich!“ (V. 1) Am Schluss antwortet er sogar, bevor jemand ruft (V. 24). Dazwischen steht der Grund der Trennung: „Ich rief, und ihr habt nicht geantwortet“ (V. 12). Rufen und Antworten halten Anfang, Mitte und Ende zusammen (Berges).

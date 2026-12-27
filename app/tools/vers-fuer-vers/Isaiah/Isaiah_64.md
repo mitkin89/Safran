@@ -16,11 +16,11 @@ Das Gebet aus Kapitel 63 geht weiter. Käme Gott doch wieder im Feuer herab, wie
   - Kurz nach der Zerstörung: So Alter. Er sieht vieles, was auch in den Klageliedern steht.
   - Mindestens eine Generation danach: So Berges. Es heißt ja „wo unsere *Väter* dich lobten“. Nicht die Zerstörung selbst quält diese Menschen am meisten, sondern dass Gottes Zorn nicht aufhört.
   - Vor dem Bau des Zweiten Tempels: So Olam ha-Tanach. Vielleicht sprach man das Gebet an Fasttagen auch noch, als der Tempel schon wieder stand.
-- *Wie liest Berges das Kapitel?* Als zweite Hälfte eines Gebets, das mit Lob begann (63,7) und jetzt ausspricht, was die Menschen fast zerbricht.
+- *Die zweite Hälfte eines Gebets:* Es begann mit Lob (63,7). Jetzt spricht es nach Berges aus, was die Menschen fast zerbricht.
   - Wer spricht: Die „Knechte“ Gottes (63,17). Sie tun, was den Wächtern in 62,6 aufgetragen war, und erinnern Gott. Dabei stellen sie sich nicht über die anderen, sondern sagen „wir alle“.
   - Der Weg durch das Kapitel: Komm doch herab (V. 1–2)! Du hilfst denen, die auf dich warten (V. 3–4). Aber du zürnst, und wir gehen daran zugrunde (V. 4–6). Vater, hör auf damit (V. 7–8)! Sieh die Trümmer an (V. 9–10). Kannst du das ertragen (V. 11)?
   - Worauf es hinausläuft: Auf die Bitte in V. 8, Gott möge nicht so maßlos zürnen. Alles andere gibt ihr Gewicht.
-  - Sein besonderer Gedanke: Die Beter leugnen ihre Schuld nicht. Aber für sie liegt die eigentliche Not woanders. Gottes Zorn hört nicht auf, und solange er dauert, misslingt ihnen selbst das Gute.
+  - Die Beter leugnen ihre Schuld nicht. Aber für sie liegt die eigentliche Not woanders. Gottes Zorn hört nicht auf, und solange er dauert, misslingt ihnen selbst das Gute.
   - Womit sie Gott überzeugen wollen: Mit seinen eigenen Worten. Sie kennen, was er in früheren Kapiteln versprochen hat, und halten es neben das, was sie sehen (siehe zu V. 6, 9 und 11).
   - Wie es weitergeht: Gott antwortet (65,1–6). Doch aus „wir alle“ werden zwei Gruppen, und Gutes hören nur noch die Knechte.
 - *Wie passt das zu Bin-Nuns Ansicht von den Kapiteln 40–66?* Nur mit einer Spannung (siehe die Einleitung zu Kap. 40).

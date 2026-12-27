@@ -10,12 +10,12 @@ Jemand sagt „ich“. Gottes Geist ruht auf ihm, und er bringt gute Nachrichten
   - „Freude“: *sasson* (שָׂשׂוֹן) in V. 3 und *sos asis* (שׂוֹשׂ אָשִׂישׂ), „ich freue mich sehr“, in V. 10.
   - „Lob“: *tehilla* (תְּהִלָּה) in V. 3 und V. 11.
 - *Bäume, Felder, Garten:* Daneben wächst ein zweites Bild. Die Trauernden werden zu Bäumen, die Gott gepflanzt hat (V. 3). Am Ende sprießt die Gerechtigkeit selbst wie ein Garten (V. 11; Berges).
-- *Wie liest Berges das Kapitel?* Für ihn schlägt hier das Herz der drei hellen Kapitel 60–62.
+- *Das Herz der drei hellen Kapitel:* Berges sieht es hier, zwischen Kapitel 60 und 62.
   - Wer spricht: Zion, die Stadt als Frau. Sie redet zu den Armen, die in ihr wohnen. Ihnen hat Gott sie geschickt.
   - In der Mitte zwischen zwei Zion-Kapiteln: Kapitel 60 und 62 reden *zu* Zion. Dort sieht man Mauern, Tore und Könige. Kapitel 61 schaut auf die Menschen in der Stadt. Berges sieht darin die Bedingung für alles Übrige: Eine Stadt kann nur leuchten, wenn es den Armen in ihr gut geht.
   - Worauf es hinausläuft: Wer in Schulden versunken ist, soll freikommen und wieder eigenes Land haben. Danach bauen gerade diese Menschen die Städte auf. Erst dann ist das Lob ehrlich, das in V. 11 vor allen Völkern wächst.
   - Der Knecht und Zion: Der Knecht der Kapitel 42–53 ist für Berges der treue Teil Israels und kein einzelner Mensch. Mit der Heimkehr aus Babel ist sein Auftrag nicht erledigt. Zion führt ihn weiter, zusammen mit allen, die in ihr gerecht leben.
-  - Sein besonderer Gedanke: Prophet, König und Priester waren in Israel drei verschiedene Ämter. Hier kommen sie zusammen: Gottes Geist wie bei einem Propheten, Salbung wie bei einem König, Turban wie bei einem Priester. Und sie gehören nicht einem großen Mann, sondern einer ganzen Gemeinschaft.
+  - Prophet, König und Priester waren in Israel drei verschiedene Ämter. Hier kommen sie zusammen: Gottes Geist wie bei einem Propheten, Salbung wie bei einem König, Turban wie bei einem Priester. Und sie gehören nicht einem großen Mann, sondern einer ganzen Gemeinschaft.
 - *Aus welcher Not spricht das?*
   - Bin-Nun: In den letzten Kapiteln des Buches liegt Jerusalem in Trümmern. Gerade am tiefsten Punkt ist der Trost am größten. So kündigte auch Jirmejahu die Rettung an, als die Babylonier schon vor der Stadt lagen (Jer 32).
   - Daʿat Mikra: Das Volk ist in der Verbannung und hört, dass sie zu Ende geht.

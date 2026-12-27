@@ -6,10 +6,10 @@ Zuerst wehrt sich Gott gegen einen Verdacht: Hat er sich von Zion scheiden lasse
 
 - *Wie hängt das mit Kapitel 49 zusammen?* Dort klagte Zion, die Mutter. Hier redet Gott mit ihren Kindern. Im Hebräischen hört man den Wechsel: Statt „du“ zu einer Frau heißt es jetzt „ihr“ (Berges). Und aus dem Bild von Mutter und Kind wird das Bild von Mann und Frau (Helfgot).
 - *Kann Gott, und will er?* Auf beides antwortet der Anfang. V. 1 sagt: Er will. V. 2–3 sagen: Er kann (Daʿat Mikra, Berges).
-- *Wie liest Berges das Kapitel?* Als Streit um Zions Kinder. Für ihn gehören 50,1 bis 51,8 zusammen, wie ein Akt in einem Schauspiel.
+- *Ein Streit um Zions Kinder:* So versteht es Berges. Für ihn gehören 50,1 bis 51,8 zusammen, wie ein Akt in einem Schauspiel.
   - Wer spricht zu wem? In Kapitel 49 musste Gott die Mutter überzeugen, jetzt ihre Kinder. Sie sagen: Er will nicht, und er kann nicht. Gott antwortet selbst (V. 1–3). Dann tritt der Knecht auf und erzählt, wie es ihm mit diesen Leuten geht (V. 4–9). Zuletzt wendet sich der Erzähler an alle: Entscheidet euch! (V. 10–11)
   - Worauf es hinausläuft: Am Anfang sind es einfach „ihr“, alle Kinder Zions mit ihren Zweifeln. Am Ende sind es zwei Gruppen. Die einen hören auf den Knecht, die anderen bekämpfen ihn. Aus einem Zweifel ist ein Riss mitten im Volk geworden.
-  - Der besondere Gedanke: Gott hält Schule. Der Knecht ist sein Schüler, und wer auf den Knecht hört, wird auch einer. So geht es im Buch weiter: Erst hatte Jeschajahu Schüler (8,16), dann ist der Knecht Schüler Gottes (50,4), und zuletzt sollen es alle Kinder Zions sein (54,13).
+  - Gott hält Schule. Der Knecht ist sein Schüler, und wer auf den Knecht hört, wird auch einer. So geht es im Buch weiter: Erst hatte Jeschajahu Schüler (8,16), dann ist der Knecht Schüler Gottes (50,4), und zuletzt sollen es alle Kinder Zions sein (54,13).
   - Warum es jeden angeht: Hier übernimmt Berges einen Gedanken von Willem Beuken. Ohne V. 10–11 wäre der Knecht nur ein einzelner Mensch von früher. Die Frage „Wer unter euch?“ zwingt jeden, der zuhört, sich für oder gegen ihn zu entscheiden.
 - *Ein Kapitel voller Fragen:* „Wo ist?“, „Warum?“, „Ist meine Hand zu kurz?“, „Wer streitet mit mir?“, „Wer unter euch?“ Die Antwort beginnt immer wieder mit *hen* (הֵן), „sieh“. Das Wort steht hier fünfmal (V. 1.2.9.9.11). Es klingt wie ein Streitgespräch vor Zuhörern (Daʿat Mikra).
 - *Wer spricht in V. 4–9?* Der Text nennt keinen Namen.
