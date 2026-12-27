@@ -1,0 +1,282 @@
+## Exodus 13,1
+
+**Für Anfänger**
+
+- **„Er redete … und sagte“** (wajedabber … lemor, וַיְדַבֵּר … לֵּאמֹר): *Lemor* ist wörtlich „um zu sagen“. Es leitet die Rede ein und wirkt wie ein Doppelpunkt.
+
+## Exodus 13,2
+
+**Für Anfänger**
+
+- **„Heilige mir!“** (kaddesch li, קַדֶּשׁ־לִי): Befehl im Piel. Der Kal heißt „heilig sein“, der Piel „heilig machen, weihen“ (Waltke S. 401). Vor dem kleinen Wort *li* wird das lange e kurz (Gesenius § 52n).
+- **„Mein ist er“** (li hu, לִי הוּא): *Li* heißt „mir“, mit „sein“ zusammen „gehört mir“. Es steht vorn und ist damit betont.
+
+**Für Fortgeschrittene**
+
+- **„Was den Schoß öffnet“** (peter kol rechem, פֶּטֶר כָּל־רֶחֶם): *Peter* kommt von „öffnen, freien Lauf lassen“. Raschi und Raschbam vergleichen Sprüche 17,14, wo dieselbe Wurzel beim Wasser steht. Es zählt also die erste Geburt der *Mutter*, nicht das erste Kind des Vaters.
+
+Schlagworte: Recht
+
+## Exodus 13,3
+
+**Für Anfänger**
+
+- **„Gedenkt!“** (sachor, זָכוֹר): Die Grundform des Verbs (Infinitivus absolutus) steht für einen feierlichen Befehl (Gesenius § 113bb). Der samaritanische Text hat den gewöhnlichen Befehl in der Mehrzahl.
+- **„Mit Stärke der Hand“** (be-chosek jad, בְּחֹזֶק יָד): Von „stark“ (chasak). Die Wendung steht in diesem Kapitel dreimal, sonst nirgends im Tanach.
+
+**Für Fortgeschrittene**
+
+- **„Sklavenhaus“** (bet awadim, בֵּית עֲבָדִים): So nennt der Tanach nur Mizrajim. Der Ausdruck steht ohne Artikel, vielleicht weil er wie ein Name gebraucht wird (Joüon S. 480). HALOT denkt an einen Bau, in dem man Sklaven festhielt.
+- **„Es werde nicht gegessen“** (lo je'achel, לֹא יֵאָכֵל): Nifal, also Passiv. Das „und“ davor verbindet: Man gedenkt des Tages, indem man nichts Gesäuertes isst. So erklärt es Daʿat Mikra.
+
+Schlagworte: Recht
+
+## Exodus 13,4
+
+**Für Anfänger**
+
+- **„Heute zieht ihr aus“** (attem joze'im, אַתֶּם יֹצְאִים): Fürwort und Partizip schildern, was gerade geschieht.
+- **„Im Monat Awiw“** (be-chodesch ha-awiw, בְּחֹדֶשׁ הָאָבִיב): *Awiw* sind Getreideähren, die reif, aber noch weich sind. Nach ihnen heißt der Monat. Später bekam er den Namen Nisan (HALOT).
+
+**Für Fortgeschrittene**
+
+- **Warum steht der Monat da?** Raschi zur Stelle fragt: Wussten sie das nicht selbst? Er hört eine Güte darin: Gott wählte einen Monat ohne Hitze, Kälte und Regen.
+
+Schlagworte: Kalender
+
+## Exodus 13,5
+
+**Für Anfänger**
+
+- **„Wenn er dich bringt“** (jewi'acha, יְבִיאֲךָ): Hifil von „kommen“, „kommen lassen“.
+- **„Dir“** (lach, לָךְ): Das ist die männliche Form *lecha* mit gedehntem Vokal (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
+
+**Für Fortgeschrittene**
+
+- **„Du sollst diesen Dienst dienen“** (we-awadta et ha-awoda, וְעָבַדְתָּ אֶת־הָעֲבֹדָה): Verb und Nomen haben eine Wurzel. In 1,14 war „Dienst“ (awoda) die Zwangsarbeit für Pharao. Jetzt ist es der Dienst für Gott. Darauf achten Cassuto, Alter und Sarna.
+- **Fünf Völker statt sieben:** Der samaritanische Text und die Septuaginta ergänzen Perisi und Girgaschi. Raschi zur Stelle braucht die Ergänzung nicht: Alle sieben heißen auch „Kenaani“.
+
+Schlagworte: Wortwahl · Textvarianten
+
+## Exodus 13,6
+
+**Für Anfänger**
+
+- **„Ein Fest dem EWIGEN“** (chag, חַג): Ein Nominalsatz ohne „ist“. Man ergänzt „*sei* ein Fest“ oder „*ist* ein Fest“.
+
+**Für Fortgeschrittene**
+
+- **Sieben oder sechs Tage?** (schiw'at jamim, שִׁבְעַת יָמִים) Der samaritanische Text und die Septuaginta haben „*sechs* Tage sollst du Ungesäuertes essen“. Das gleicht den Vers an Deuteronomium 16,8 an. Luzzatto hält es für unnötig: Dort ist der erste Tag schon vorher genannt, hier ist er mitgezählt.
+
+Schlagworte: Textvarianten
+
+## Exodus 13,7
+
+**Für Anfänger**
+
+- **„Gesäuertes“ und „Sauerteig“** (chamez, חָמֵץ; se'or, שְׂאֹר): *Chamez* ist, was durch Säuerung aufgegangen ist. *Se'or* ist der alte Teig, der neuen Teig aufgehen lässt.
+- **„Es soll bei dir nicht gesehen werden“** (lo jera'e lecha, לֹא־יֵרָאֶה לְךָ): Nifal von „sehen“. *Lecha* heißt wörtlich „dir“ und meint hier „in deinem Besitz“.
+
+**Für Fortgeschrittene**
+
+- **„Die sieben Tage hindurch“** (et schiw'at ha-jamim, אֵת שִׁבְעַת הַיָּמִים): Hier steht das Objektzeichen vor einer Zeitangabe. Gemeint ist also nicht, *was* man isst, sondern *wie lange*. Der Artikel weist auf die Tage von Vers 6 zurück (Gesenius § 118k, Joüon S. 429).
+
+Schlagworte: Objektzeichen
+
+## Exodus 13,8
+
+**Für Anfänger**
+
+- **„Du sollst erzählen“** (we-higgadta, וְהִגַּדְתָּ): Hifil von נגד, „mitteilen“. Davon kommt das Wort *Haggada* für das Buch des Sederabends.
+- **„Als ich auszog“** (be-zeti, בְּצֵאתִי): Infinitiv mit *be-* und der Endung „mein“. Beim Auszug aus Mizrajim steht immer *be-*, denn er gilt als Vorgang von Dauer (Joüon S. 588).
+
+**Für Fortgeschrittene**
+
+- **„Deswegen“ oder „wegen dessen, was“?** (ba'awur se, בַּעֲבוּר זֶה) *Se* heißt gewöhnlich „dieses“. Dann lautet der Satz: „*Um dieses willen* hat der EWIGE für mich gehandelt.“ Raschi zur Stelle erklärt „dieses“: damit ich seine Gebote erfülle, etwa Pessach, Mazza und Bitterkraut. Raschbam dreht das Verhältnis um: „Wegen dessen, *was* er mir tat, tue ich diesen Dienst.“ Er vergleicht Psalm 118,24. *Se* steht dann wie *ascher*, „was“. So verstehen es auch Ramban und Luzzatto. Das kommt sonst vor allem in der Dichtung vor. Außerdem muss man „tue ich dies“ ergänzen. **Davon hängt ab, ob Gott befreite, damit Jisrael die Gebote hält, oder ob Jisrael sie hält, weil Gott befreite.**
+- **Übersetzungen:** „Um *dieses* willen“: Targum Onkelos, Hirsch. „Wegen dessen, *was*“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
+- **„Mir“** (li, לִי): Der Vater spricht im Land so, als sei er selbst ausgezogen. Nach Raschi zur Stelle liegt darin eine Antwort an das Kind, das sich ausschließt: „mir“, nicht „dir“.
+
+Schlagworte: Übersetzungsfrage · Pessach
+
+## Exodus 13,9
+
+**Für Anfänger**
+
+- **„Zum Zeichen“** (le-ot, לְאוֹת): *Haja le-* heißt „zu etwas werden, als etwas dienen“.
+- **„Zwischen deinen Augen“** (ben enecha, בֵּין עֵינֶיךָ): Gemeint ist die Stirn. In Deuteronomium 14,1 verbietet derselbe Ausdruck, sich dort als Zeichen der Trauer kahl zu scheren.
+
+**Für Fortgeschrittene**
+
+- **Was soll das Zeichen sein?** (we-haja, וְהָיָה) Das Subjekt fehlt. Raschi zur Stelle ergänzt „der Auszug aus Mizrajim“ und denkt an die Tefillin: Man schreibt diese Abschnitte auf und bindet sie an Arm und Kopf. Raschbam nennt als tieferen einfachen Sinn ein Bild: Es sei dir stets gegenwärtig, *als wäre* es auf deine Hand geschrieben. Er vergleicht Hohelied 8,6, „lege mich wie ein Siegel auf dein Herz“. Luzzatto wendet ein: Ein Bild hieße „*wie* ein Zeichen“, wie dort „*wie* ein Siegel“. **Davon hängt ab, ob der Vers einen Gegenstand meint oder ein stetes Erinnern.**
+- **„Die Weisung des EWIGEN“** (torat, תּוֹרַת): In der ganzen Tora steht dieser Ausdruck nur hier. *Tora* ist zunächst „Unterweisung“. Sarna denkt an einen festen Wortlaut, den man auswendig kann, denn sie soll „in deinem Mund“ sein.
+
+Schlagworte: Tefillin · Bildsprache
+
+## Exodus 13,10
+
+**Für Anfänger**
+
+- **„Zu ihrer Zeit“** (le-mo'adah, לְמוֹעֲדָהּ): *Mo'ed* ist ein festgesetzter Zeitpunkt. Der Punkt im letzten He zeigt an, dass es „ihr“ heißt. Gemeint ist die Satzung (chukka, חֻקָּה), ein weibliches Wort. Auch die Masora sichert Schreibung und Punkt (London, Add. Ms. 15282).
+
+**Für Fortgeschrittene**
+
+- **„Von Jahr zu Jahr“** (mi-jamim jamima, מִיָּמִים יָמִימָה): Wörtlich „von Tagen zu Tagen“. Die Mehrzahl „Tage“ kann den vollen Kreis eines Jahres meinen. Das unbetonte -a ist die Richtungsendung. Die Wendung steht im Tanach fünfmal, zum Beispiel in 1 Samuel 1,3 für die jährliche Wallfahrt.
+
+Schlagworte: Zeitangaben
+
+## Exodus 13,11
+
+**Für Anfänger**
+
+- **„Und es dir gibt“** (u-netanah lach, וּנְתָנָהּ לָךְ): Die Endung „es“ ist weiblich, denn „Land“ (erez) ist im Hebräischen weiblich.
+
+**Für Fortgeschrittene**
+
+- **„Dir und deinen Vätern“** (lecha we-la-awotecha, לְךָ וְלַאֲבֹתֶיךָ): In Vers 5 schwor Gott nur „deinen Vätern“. Raschi zur Stelle fragt, wo er es „dir“ geschworen habe, und verweist auf 6,8. Der Septuaginta fehlt „dir und“.
+- **Eine sparsame Schreibung** (jewi'acha, יְבִאֲךָ): Dasselbe Verb hatte in Vers 5 ein zweites Jod. Nach der Masora fehlt es nur hier (London, Add. Ms. 21160).
+
+## Exodus 13,12
+
+**Für Anfänger**
+
+- **„Du sollst übergeben“** (we-ha'awarta, וְהַעֲבַרְתָּ): Hifil von „hinübergehen“ (עבר), also „hinübergehen lassen“. In Numeri 27,8 geht so ein Erbteil auf die Tochter über.
+- **„Die männlichen“** (ha-secharim, הַזְּכָרִים): Das Wort kommt als Nachsatz und grenzt „alles“ ein.
+
+**Für Fortgeschrittene**
+
+- **„Absondern“ oder „übergeben“?** Raschi zur Stelle versteht: aus der Herde aussondern. Das Verb kann aber auch den neuen Besitzer betonen. Es steht sonst auch für das verbotene „Hinübergeben“ von Kindern an fremde Götter, so in Levitikus 18,21.
+- **Übersetzungen:** *Weg* aus dem Bestand: Zunz-Bibel („stelle beiseit“), Philippson („sondere ab“). *Hin* zu Gott: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **„Wurf des Viehs“** (scheger, שֶׁגֶר): Ein seltenes Wort. Alle anderen vier Belege stehen im Deuteronomium. Raschi und Raschbam erklären es von „schicken“: was der Leib hinausschickt. HALOT versteht ähnlich „das Geworfene“. Cassuto denkt an den Mutterschoß.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage
+
+## Exodus 13,13
+
+**Für Anfänger**
+
+- **„Du sollst auslösen“** (tifde, תִּפְדֶּה): *Pada* heißt „freikaufen“. Das *be-* in „mit einem Lamm“ (be-se, בְשֶׂה) nennt den Preis.
+- **„Du sollst ihm das Genick brechen“** (wa-arafto, וַעֲרַפְתּוֹ): Das Verb ist von „Nacken“ (oref) gebildet. Es ist selten.
+
+**Für Fortgeschrittene**
+
+- **Zweimal *tifde*, zwei Töne:** Beim Esel folgt „und wenn du nicht auslöst“, es bleibt also eine Wahl. Beim Sohn fehlt dieser Zusatz. Dieselbe Verbform ist dort eine Pflicht.
+
+Schlagworte: Recht
+
+## Exodus 13,14
+
+**Für Anfänger**
+
+- **„Morgen“** (machar, מָחָר): Hier „künftig, eines Tages“. Raschi zur Stelle bemerkt: Es gibt ein „morgen“, das bald ist, und eines nach langer Zeit. So steht es auch in Deuteronomium 6,20 und Josua 4,6 bei Fragen der Kinder.
+- **„Was ist das?“** (ma sot, מַה־זֹּאת): Das weibliche *sot* steht für „das“, denn ein sächliches Geschlecht gibt es im Hebräischen nicht.
+
+**Für Fortgeschrittene**
+
+- **Kurze Frage, einfaches Kind:** In Deuteronomium 6,20 fragt der Sohn ausführlich nach Zeugnissen, Satzungen und Rechten. Aus den verschiedenen Wortlauten leitet Raschi zur Stelle, nach der Mechilta, die vier Kinder ab.
+
+Schlagworte: Pessach
+
+## Exodus 13,15
+
+**Für Anfänger**
+
+- **„Darum opfere ich“** (al ken ani sowe'ach, עַל־כֵּן אֲנִי זֹבֵחַ): Das Partizip meint hier eine feste Gewohnheit. Ebenso das Imperfekt „ich löse aus“ (efde, אֶפְדֶּה; Joüon S. 380).
+
+**Für Fortgeschrittene**
+
+- **„Pharao machte es schwer, uns zu entlassen“** (hikscha … leschallechenu, הִקְשָׁה … לְשַׁלְּחֵנוּ): Hifil von „hart sein“. Entweder ergänzt man „sein Herz“, wie es in 7,3 dasteht. So Cassuto und Daʿat Mikra. Oder das Verb gehört direkt zum Infinitiv: „er machte Schwierigkeiten beim Entlassen“. So HALOT, ähnlich Luzzatto. Ebenso ist 2 Könige 2,10 gebaut: „Du hast Schweres erbeten.“
+
+Schlagworte: Satzbau
+
+## Exodus 13,16
+
+**Für Anfänger**
+
+- **„Auf deiner Hand“** (al jadecha, עַל־יָדְכָה): Dasselbe Wort wie in Vers 9 (יָדְךָ). Nur hier ist die Endung „dein“ mit einem zusätzlichen He geschrieben. Die Masora merkt an: „einmalig, voll geschrieben“ (München, Cod. hebr. 2). Raschi zu Vers 9 nennt die Deutung des Talmuds: *jad keha*, „die schwächere Hand“, also die linke.
+
+**Für Fortgeschrittene**
+
+- **„Totafot“** (טוֹטָפֹת): Das Wort steht nur dreimal im Tanach: hier und in Deuteronomium 6,8 und 11,18. Es vertritt das „Andenken“ aus Vers 9. Raschi zur Stelle nennt zwei Erklärungen. Der Talmud zerlegt es in zwei fremde Wörter für „zwei“, das ergibt die vier Kammern der Tefillin. Menachem hört ein Verb für „reden“: Wer sie sieht, spricht vom Wunder.
+- **Herkunft von „totafot“** (טוֹטָפֹת): Unsicher. HALOT vermutet ein verdoppeltes *taf-taf* und vergleicht ein arabisches Wort für „Besatz, Saum“. Daneben stehen „tropfen“, also ein hängender Schmuck, und „rund sein“. Im späteren Hebräisch ist *totefet* ein Kopfschmuck der Frauen.
+- **Übersetzungen:** Stirnbinde oder Stirnband: Mendelssohn, Philippson, Goldschmidt. „Stirnschmuck“: Hirsch. „Denkband“: Zunz-Bibel. „Gebind“: Buber-Rosenzweig. „Tefillin“: Targum Onkelos. „Gedächtnis“, wie in Vers 9: Peschitta. Die Septuaginta sagt wohl „etwas Unbewegliches“.
+- **„Er führte *uns* heraus“** (hozi'anu, הוֹצִיאָנוּ): In Vers 9 hieß es „dich“. Hier spricht also noch der Vater zum Kind (Raschbam, Daʿat Mikra). Der samaritanische Text hat auch hier „dich“.
+
+Schlagworte: Tefillin · Seltenes Wort · Übersetzungsfrage
+
+## Exodus 13,17
+
+**Für Anfänger**
+
+- **„Als Pharao ziehen ließ“** (be-schallach, בְּשַׁלַּח): Infinitiv mit *be-*. Nach diesem Wort heißt der Wochenabschnitt.
+- **„Er führte sie nicht“** (lo nacham, לֹא־נָחָם): Von נחה, „leiten“. Das -am am Ende ist die Endung „sie“.
+
+**Für Fortgeschrittene**
+
+- **Zwei Verben, ein Klang** (nacham, נָחָם; jinnachem, יִנָּחֵם): „Er führte sie“ und „es könnte bereuen“ haben dieselben Buchstaben, aber verschiedene Wurzeln. Beim zweiten gehört das Mem zur Wurzel (נחם). Cassuto hört das Wortspiel. Die Masora schützt die Form vor Verwechslung: „einmalig, mit Kamaz“ (Vatikan, hebr. Hs. 14).
+- **„Weil“ oder „obwohl“ er nahe war?** (ki karow, כִּי קָרוֹב) Raschi zur Stelle versteht „weil“: Auf einem kurzen Weg kehrt man leicht um. Ibn Esra und Ramban lesen „obwohl“. Dann folgt der Grund erst mit dem zweiten *ki*, „denn Gott sprach“. **Davon hängt ab, ob die Nähe die Gefahr ist oder der Vorteil, auf den Gott verzichtet.**
+- **Übersetzungen:** „*Weil*“: Mendelssohn, Philippson, Hirsch. „Der *doch* nahe war“: Zunz-Bibel, Buber-Rosenzweig. Offen, „der nahe war“: Goldschmidt.
+
+Schlagworte: Wortspiel · Übersetzungsfrage
+
+## Exodus 13,18
+
+**Für Anfänger**
+
+- **„Er ließ einen Umweg machen“** (wajassew, וַיַּסֵּב): Hifil von סבב, „herumgehen“. Das doppelte Samech gleicht aramäischen Formen, kommt bei diesem Verb aber häufig vor (Gesenius § 67y, Joüon S. 211).
+- **„Schilfmeer“** (jam suf, יַם־סוּף): *Suf* ist das Schilf aus 2,3, ein ägyptisches Lehnwort. „Rotes Meer“ stammt aus der Septuaginta.
+
+**Für Fortgeschrittene**
+
+- **„Weg der Wüste, Schilfmeer“** (derech ha-midbar jam suf, דֶּרֶךְ הַמִּדְבָּר יַם־סוּף): Das Meer steht ohne Verbindung da. Raschi zur Stelle ergänzt „zum“: Es ist das Ziel. Man kann es auch als nähere Bestimmung der Wüste verstehen. Dazu passt der samaritanische Text, in dem „Wüste“ keinen Artikel hat: „Wüste *des* Schilfmeers“.
+- **Übersetzungen:** *Zum* Schilfmeer: Targum Onkelos, Mendelssohn, Hirsch, Goldschmidt. Die Wüste *des* oder *am* Schilfmeer: Zunz-Bibel, Philippson, Buber-Rosenzweig.
+- **„Gerüstet“** (chamuschim, חֲמֻשִׁים): Ein passives Partizip, das der Zahl „fünf“ (chamesch) gleicht. Es steht viermal im Tanach. In Josua 1,14 und 4,12 sind es Krieger, die den anderen voranziehen. HALOT denkt an Abteilungen zu fünfzig, zum Kampf geordnet. Raschi und Raschbam verstehen „bewaffnet“. Radak leitet es vom Körperteil *chomesch* ab, der Stelle unter den Rippen, wo das Schwert hängt. Raschi nennt auch einen Midrasch: Nur *einer von fünf* zog aus. Ebenfalls von der Zahl her versteht die Septuaginta: „im fünften Geschlecht“. **Davon hängt ab, ob das Wort die Ausrüstung meint oder eine Zahl.** Die Stellen in Josua sprechen für die Ausrüstung. So auch alle sechs deutschen Übersetzungen und Targum Onkelos.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Ortsnamen
+
+## Exodus 13,19
+
+**Für Anfänger**
+
+- **„Er hatte schwören lassen“** (haschbea hischbia, הַשְׁבֵּעַ הִשְׁבִּיעַ): Doppeltes Verb im Hifil, „ausdrücklich schwören lassen“ (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Subjekt ist Josef. Der samaritanische Text nennt ihn eigens.
+- **„Gott wird sich gewiss euer annehmen“** (pakod jifkod, פָּקֹד יִפְקֹד): Die Losung aus 3,16.
+
+**Für Fortgeschrittene**
+
+- **Josefs Worte, fast unverändert:** Der Eid steht in Genesis 50,25. Neu ist nur das letzte Wort, „mit euch“ (ittechem, אִתְּכֶם). Es entspricht dem „mit sich“ (immo, עִמּוֹ) am Versanfang. Raschi zur Stelle hört aus „mit euch“, dass jeder Stamm die Gebeine seines Ahnen mitnahm.
+
+Schlagworte: Verdoppeltes Verb · Zitate
+
+## Exodus 13,20
+
+**Für Anfänger**
+
+- **„Sie brachen auf“** (wajis'u, וַיִּסְעוּ): *Nasa* meint wörtlich das Herausziehen der Zeltpflöcke. Zusammen mit „sie lagerten“ (wajachanu, וַיַּחֲנוּ) bildet es das feste Paar der Reiseberichte.
+- **„Am Rand der Wüste“** (bi-kze, בִּקְצֵה): *Kaze* ist das äußerste Ende. Nach Cassuto ist Etam (אֵתָם) die letzte Station im bewohnten Land. Die genaue Lage ist unbekannt.
+
+Schlagworte: Ortsnamen
+
+## Exodus 13,21
+
+**Für Anfänger**
+
+- **„Der EWIGE ging vor ihnen her“** (holech, הֹלֵךְ): Subjekt vorn, dann Partizip. Das beschreibt einen Zustand während der ganzen Reise.
+
+**Für Fortgeschrittene**
+
+- **„Um sie zu führen“** (lanchotam, לַנְחֹתָם): Dasselbe Verb wie „er führte sie“ in Vers 17. Die Form ist schwierig. Raschi zur Stelle und HALOT halten sie für einen Hifil, dem das He fehlt. In Nehemia 9,19 steht er ausgeschrieben. Joüon will lieber den Kal lesen, mit anderen Vokalen (S. 149). Raschi zieht aus dem Hifil einen Sinn: Gott lässt sie *durch die Säule* führen.
+- **„So dass sie gehen konnten“** (lalechet, לָלֶכֶת): Der dritte Infinitiv nennt das Ergebnis der beiden ersten, führen und leuchten.
+
+Schlagworte: Seltene Formen
+
+## Exodus 13,22
+
+**Für Anfänger**
+
+- **„Nicht wich“** (lo jamisch, לֹא־יָמִישׁ): Imperfekt, obwohl es um Vergangenes geht. Es beschreibt die Dauer: „sie wich nie“ (Joüon S. 339 und S. 340).
+
+**Für Fortgeschrittene**
+
+- **„Sie wich nicht“ oder „er ließ nicht weichen“?** (jamisch, יָמִישׁ) Die Form sieht wie ein Hifil aus, „weichen lassen“. Dann ist Gott aus Vers 21 das Subjekt. So Raschi und Raschbam. Raschbam stellt Josua 1,8 dagegen: Dort steht der Kal, „es soll nicht weichen“. Aber in 33,11 heißt dieselbe Form von Jehoschua einfach „er wich nicht“. Das stützt die Säule als Subjekt.
+- **Übersetzungen:** „Er *ließ* … nicht weichen“: Mendelssohn. „Es wich nicht die Säule“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
+
+Schlagworte: Übersetzungsfrage
