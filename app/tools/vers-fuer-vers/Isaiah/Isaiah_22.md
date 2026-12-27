@@ -7,7 +7,7 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
 - *Warum steht Jerusalem unter den Völkern?* Alle anderen Sprüche dieser Sammlung gelten Fremden. Nur dieser gilt der eigenen Stadt (Daʿat Mikra). Auch Amos zählt erst die Nachbarn auf und nennt dann Jehuda und Israel (Am 1–2; Olam ha-Tanach). Wer sich über das Unglück der anderen freut, ist auf einmal selbst gemeint.
 - *Wann war das?*
   - Unter Chiskijahu, als Assyrien drohte: So Luzzatto, Daʿat Mikra, Olam ha-Tanach, Lau und Bin-Nun, auch Blenkinsopp. Im Buch der Chronik steht, wie der König damals Mauern ausbesserte und das Wasser umleitete (2 Chr 32,2–8). Das passt Punkt für Punkt zu V. 8–11.
-  - Bei der Zerstörung des Ersten Tempels: So Raschi, Ibn Esra und Radak nach dem Midrasch. Dann ist es Vorhersage: Fürsten fliehen aus der Stadt, wie später König Zidkijahu in der Nacht (2 Kön 25,4).
+  - Bei der Zerstörung des Ersten Tempels: So Raschi und Ibn Esra nach dem Midrasch. Dann ist es Vorhersage: Fürsten fliehen aus der Stadt, wie später König Zidkijahu in der Nacht (2 Kön 25,4).
 - *Feiern sie vor der Gefahr oder nach ihr?* Das ist schwer zu entscheiden, denn Gegenwart und Zukunft gehen ineinander über (Olam ha-Tanach).
   - Davor: So Daʿat Mikra, Lau und Bin-Nun. Mauer und Wasser sind fertig, Waffen sind da, was soll jetzt noch passieren?
   - Danach: So Blenkinsopp, auch Olam ha-Tanach als Möglichkeit. Das Heer Assyriens ist abgezogen, und Jerusalem jubelt. Aber das Land liegt in Trümmern: Sanherib rühmt sich, sechsundvierzig Städte Jehudas erobert zu haben.
@@ -21,28 +21,27 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
   - Weil ringsum höhere Berge stehen: So Daʿat Mikra und Olam ha-Tanach (Ps 125,2). Olam ha-Tanach denkt an ein großes Theater. Unten im Tal liegt die Bühne, und dort spielt sich ab, was der Prophet sieht.
   - Weil sie gesunken ist: So Radak. Eigentlich ist sie ein Berg. Ihre Bewohner haben sie zum Tal gemacht.
 - *Und warum „Schau“?*
-  - Hier wird Gottes Wort geschaut: So Raschi, Ibn Esra, Radak und Luzzatto. Es ist die Stadt der Propheten. Dann ist der Name bitter: Ausgerechnet hier will keiner etwas sehen.
+  - Hier wird Gottes Wort geschaut: So Ibn Esra und Luzzatto. Es ist die Stadt der Propheten. Dann ist der Name bitter: Ausgerechnet hier will keiner etwas sehen.
   - Alle kommen, um ihre Schönheit zu sehen: So Daʿat Mikra zuerst.
   - Nach dem Berg Morija: So eine Ansicht bei Luzzatto. Auch dieser Name wird mit „sehen“ erklärt (Gen 22,14). Luzzatto selbst findet das weit hergeholt.
   - Die Septuaginta sagt es offen: „Wort über das Tal *Zion*“ (τὸ ῥῆμα τῆς φάραγγος σιων).
 - *Was machen sie auf den Dächern?* *La-gaggot* (לַגַּגּוֹת). Die Dächer waren flach, man konnte dort sitzen, schlafen und feiern.
   - Sie feiern: So Daʿat Mikra, Alter, Lau und Bin-Nun. „Was ist mit dir?“ heißt dann: Bist du noch bei Trost? Du hättest Grund zu weinen!
-  - Sie halten Ausschau: So Raschi, Ibn Esra und Radak. Wenn ein Heer kommt, steigt man hinauf, um es zu sehen oder um sich dort zu wehren.
+  - Sie halten Ausschau: So Ibn Esra. Wenn ein Heer kommt, steigt man hinauf, um es zu sehen oder um sich dort zu wehren.
   - Sie verstecken sich: So Luzzatto. Sie fliehen in die oberen Kammern, als wollten sie am liebsten bis aufs Dach.
 - *Der Schlüssel des Tempels:* Der Talmud verbindet den Vers mit dem Tag, an dem der Erste Tempel brannte. Junge Priester stiegen auf das Dach, die Schlüssel in der Hand, und sagten: „Herr der Welt, wir waren keine treuen Schatzmeister. Nimm du die Schlüssel zurück!“ Sie warfen sie hoch, und etwas wie eine Hand griff danach (Taanit 29a). Am Ende des Kapitels wird wieder ein Schlüssel vergeben (V. 22).
 
 **2–3 Voll Lärm, du brausende Stadt, du fröhliche Burg! Deine Toten sind nicht vom Schwert erschlagen, nicht im Kampf gefallen. All deine Führer sind miteinander geflohen, ohne Bogen gebunden. Alle, die man in dir fand, sind miteinander gebunden, weit weg sind sie gelaufen.**
-- *Jubel oder Spott?* *Teschuot* (תְּשֻׁאוֹת), „Lärm“, *homija* (הוֹמִיָּה), „brausend“, und *alisa* (עַלִּיזָה), „fröhlich“. Man hört die Stadt, bevor man sie sieht. Daʿat Mikra hört in jedem Wort Hohn. Raschi und Luzzatto hören Wehmut: So lebendig warst du *früher*!
+- *Jubel oder Spott?* *Teschuot* (תְּשֻׁאוֹת), „Lärm“, *homija* (הוֹמִיָּה), „brausend“, und *alisa* (עַלִּיזָה), „fröhlich“. Man hört die Stadt, bevor man sie sieht. Daʿat Mikra hört in jedem Wort Hohn. Luzzatto hört Wehmut: So lebendig warst du *früher*!
 - *Wenn nicht im Kampf, woran starben sie dann?*
-  - An Hunger: So Raschi und Radak. In einer belagerten Stadt stirbt man langsam. „Besser hatten es die vom Schwert Erschlagenen“ (Klgl 4,9).
+  - An Hunger: So Raschi. In einer belagerten Stadt stirbt man langsam. „Besser hatten es die vom Schwert Erschlagenen“ (Klgl 4,9).
   - An Hunger, Seuchen und den Folgen des Krieges: So vermutet Daʿat Mikra. Die Leute freuen sich, dass das Schwert sie verschont hat, und denken nicht daran, dass der Krieg auch anders tötet.
   - Am Fest selbst: Auch das hält Daʿat Mikra für möglich. Mancher hat sich zu Tode gegessen oder getrunken, oder er kam im Gedränge um.
   - Vor Angst: So Luzzatto.
   - Durch die eigenen Leute: So überlegt Alter. Die Anführer sind weg, und in der Stadt kämpft jeder gegen jeden.
 - *Führer, die weglaufen:* *Kezinajich* (קְצִינַיִךְ), „deine Anführer“, *nadedu* (נָדְדוּ), „sie sind geflohen“. Nach 21,15 waren es Nomaden, die vor dem Schwert flohen, *nadedu* (נָדָדוּ). Nun tun es die Herren von Jerusalem. Auch Sanherib berichtet, dass Soldaten, die Chiskijahu nach Jerusalem geholt hatte, davonliefen (Blenkinsopp).
 - *„Vom Bogen gebunden“?* *Mi-keschet ussaru* (מִקֶּשֶׁת אֻסָּרוּ) ist dunkel.
-  - Vor Angst wie gefesselt: So Daʿat Mikra, ähnlich Raschi und Luzzatto. Sie fürchten die Bogenschützen so sehr, dass sie keine Hand rühren können. Echte Fesseln können es nicht sein, sie sind ja weggelaufen.
-  - Von Bogenschützen gefangen: So Radak.
+  - Vor Angst wie gefesselt: So Daʿat Mikra, ähnlich Luzzatto. Sie fürchten die Bogenschützen so sehr, dass sie keine Hand rühren können. Echte Fesseln können es nicht sein, sie sind ja weggelaufen.
   - Ohne Bogen gefangen: So Alter. Keiner hatte sich gewehrt. Das passt zu den Toten, die nicht im Kampf fielen.
 - *Alle miteinander:* *Jachad* (יַחַד) und *jachdaw* (יַחְדָּו), „zusammen“. Ein schönes Wort, aber hier sind sie sich nur im Davonlaufen einig.
 
@@ -50,7 +49,7 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
 - *Warum will er keinen Trost?* Trost gäbe es vielleicht, wenn die anderen mitweinten. Aber sie feiern. Daʿat Mikra lässt ihn sagen: Wenn ihr das Unglück nicht sehen wollt, dann zieht mich wenigstens nicht in eure Freude hinein.
 - *Weint er über etwas, das schon geschehen ist?* Nicht unbedingt. Für ihn ist es so wirklich, als stünde er davor (Olam ha-Tanach). Luzzatto deutet es anders: Der Prophet weiß, dass die Stadt gerettet wird. Er stellt sich trauernd, um die Trägen aufzurütteln: So, wie ihr euch benehmt, hättet ihr den Untergang verdient.
 - *„Tochter, mein Volk“:* *Bat ammi* (בַּת־עַמִּי). Dichter reden von einem Volk oder einer Stadt gern wie von einer jungen Frau (Alter). Hier klingt es zärtlich. So klagen später auch Jirmejahu und das Buch der Klagelieder (Jer 8,11; Klgl 2,11).
-- *Gott selbst weint:* Ein Midrasch legt die Worte Gott in den Mund. Als der Tempel brennt, wollen die Engel ihn trösten, und er wehrt ab: Euer Trost klingt mir wie Hohn. Der Midrasch hört in *taizu* (תָּאִיצוּ), „drängt“, das Wort für „schmähen“ mit (Echa Rabba, Einleitung 24; ähnlich Raschi).
+- *Gott selbst weint:* Ein Midrasch legt die Worte Gott in den Mund. Als der Tempel brennt, wollen die Engel ihn trösten, und er wehrt ab: Euer Trost klingt mir wie Hohn. Der Midrasch hört in *taizu* (תָּאִיצוּ), „drängt“, das Wort für „schmähen“ mit (Echa Rabba, Einleitung 24).
 
 **5–6 Denn einen Tag des Tobens, des Tretens, des Taumelns hat der Herr, der Ewige der Heerscharen, im Tal der Schau. Kir lärmt, und Schoa schreit zum Berg. Elam hat den Köcher genommen, mit bemannten Wagen und Pferden, und Kir hat den Schild entblößt.**
 - *Hörst du es?* *Mehuma u-mewusa u-mewucha* (מְהוּמָה וּמְבוּסָה וּמְבוּכָה). Drei Wörter, die fast gleich klingen. Sie rollen durcheinander wie die Menschen, die sie beschreiben. Man kann es im Deutschen nur nachahmen (auch Alter versucht es im Englischen).
@@ -60,7 +59,7 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
 - *Der Krieg als Geräusch:* *Mekarkar kir* (מְקַרְקַר קִר). Man hört es krachen: kr, kr, kr. Vielleicht ahmt das Wort einfach den Lärm nach (Daʿat Mikra). Olam ha-Tanach hört in *schot schatu ha-schaera* (שֹׁת שָׁתוּ הַשָּׁעְרָה, V. 7) zischende Laute wie von Waffen. Auch die verworrene Sprache sei Absicht: Der Satz ist so durcheinander wie der Tag, den er schildert.
 - *Was kracht da?*
   - Kriegsgeschrei: So Luzzatto und Daʿat Mikra. Kir ist ein Volk, Schoa ein anderes (Ez 23,23). Beide brüllen gegen den Berg Zion.
-  - Die Mauer: So Raschi, Ibn Esra und Radak. *Kir*, hier *kir* (קִר) geschrieben, kann „Wand“ heißen: „Er reißt die Wand ein, und Hilferufe hallen bis zum Berg.“
+  - Die Mauer: So Ibn Esra. *Kir*, hier *kir* (קִר) geschrieben, kann „Wand“ heißen: „Er reißt die Wand ein, und Hilferufe hallen bis zum Berg.“
   - Ganz anders die große Jesajarolle: Statt „und Schoa zum Berg“ hat sie *kodscho al ha-har* (קדשו על ההר), „sein Heiligtum auf dem Berg“. Dort gilt der Lärm also dem Tempel.
 - *Was suchen Elam und Kir vor Jerusalem?* Sie wohnten weit im Osten. Aus Kir kamen nach Amos die Aramäer (Am 9,7). Assyriens Heer bestand aus Männern vieler besiegter Völker, und die Elamiter waren berühmte Bogenschützen (Luzzatto, Daʿat Mikra; Jer 49,35). In 21,2 zieht Elam gegen Babel. Blenkinsopp lässt offen, ob hier nicht eher das Heer Babels beschrieben wird.
 - *Warum ist der Schild „entblößt“?* *Era* (עֵרָה), „er hat aufgedeckt“. Schilde steckten in einer Lederhülle, damit sie nicht litten. Vor dem Kampf zog man die Hülle ab. Luzzatto belegt das aus Cäsars Kriegsbericht: Der Angriff kam einmal so plötzlich, dass die Römer nicht einmal dazu Zeit fanden.
@@ -68,7 +67,7 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
 **7–8 Deine schönsten Täler füllten sich mit Wagen, Reiter stellten sich auf am Tor. So zog er den Vorhang weg von Jehuda. Und du blicktest an jenem Tag auf die Waffen im Waldhaus.**
 - *Was ist der „Vorhang“?* *Masach* (מָסַךְ) ist ein Tuch vor einem Eingang, wie am Zelt der Wüste (Ex 26,36). Es verdeckt und schützt.
   - Die Festungen vor Jerusalem: So Daʿat Mikra. Die erste Verteidigungslinie ist durchbrochen, die Hauptstadt liegt offen.
-  - Der Tempel: So Raschi und Radak. Solange er stand, fühlten sie sich beschirmt.
+  - Der Tempel: So Raschi. Solange er stand, fühlten sie sich beschirmt.
   - Der Schein: So Olam ha-Tanach. Jehuda sah stärker aus, als es war. Nun fällt die Verkleidung, und man sieht, wie schwach es ist.
   - Die Decke vor den eigenen Augen: So Luzzatto in späteren Jahren. Endlich merken sie, wie es um sie steht. Und dann? Sie schauen nach den Waffen.
 - *Was ist das „Waldhaus“?* *Bet ha-jaar* (בֵּית הַיָּעַר) ist das „Libanonwaldhaus“, das Schlomo neben dem Palast baute. Auf Reihen von Zedernsäulen ruhte das Dach, daher der Name (1 Kön 7,2). Dort hingen goldene Schilde (1 Kön 10,17). Alter bemerkt: Das waren wohl eher Prunkstücke. Wer sie in den Kampf holt, ist verzweifelt.
@@ -105,7 +104,7 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 - *Hat Gott das Lied gehört?* Vielleicht antwortet er direkt darauf (Olam ha-Tanach). Sie singen: „Morgen sterben wir“, *namut* (נָמוּת). Er sagt: „Ja, bis ihr sterbt“, *ad temutun* (עַד־תְּמֻתוּן). Was als Witz gemeint war, wird Ernst.
 - *Warum ist gerade das so schlimm?* Daʿat Mikra zählt drei Gründe auf. Sie trauern nicht um die vielen Toten in ihrer Stadt. Sie betrinken sich in der Stunde der Gefahr. Und sie zeigen mit ihrem Fest, dass sie sich auf Mauern und Waffen verlassen und nicht auf Gott.
 - *Gibt es keine Vergebung mehr?*
-  - Der Tod sühnt: So Radak und der Talmud. Wer Gottes Namen vor anderen in den Schmutz zieht, dem helfen Umkehr, Jom Kippur und Leiden noch nicht ganz. Erst mit dem Tod ist die Schuld getilgt, und das leiten die Weisen aus diesem Vers ab (Joma 86a).
+  - Der Tod sühnt: So der Talmud. Wer Gottes Namen vor anderen in den Schmutz zieht, dem helfen Umkehr, Jom Kippur und Leiden noch nicht ganz. Erst mit dem Tod ist die Schuld getilgt, und das leiten die Weisen aus diesem Vers ab (Joma 86a).
   - Es ist unwiderruflich: So Blenkinsopp. „Bis ihr sterbt“ heißt einfach: nie.
   - Auch danach nicht: So das Targum. Es spricht vom „zweiten Tod“. Radak erklärt: Gemeint ist der Tod der Seele in der kommenden Welt.
   - Es trifft die Prasser, nicht die Stadt: So Daʿat Mikra und Olam ha-Tanach. Dass Jerusalem fällt, sagt der Prophet hier nicht. Die Stadt wurde gerettet. Luzzatto lässt ihn sagen: Ihr werdet morgen gar nicht sterben. Aber eure Schuld bleibt aufgeschrieben.
@@ -131,11 +130,11 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 **17–18 „Sieh, der Ewige schleudert dich fort, mit Wucht, du großer Mann! Er wickelt dich ein, er rollt dich zum Knäuel zusammen und wirft dich wie einen Ball in ein weites Land. Dort wirst du sterben, und dort bleiben deine Prachtwagen, du Schande für das Haus deines Herrn!“**
 - *Ein Satz, der sich dreht:* *Zanof jiznofcha zenefa* (צָנוֹף יִצְנָפְךָ צְנֵפָה). Dreimal dieselbe Wurzel, man sieht den Wickler bei der Arbeit. Kurz davor klingt *metaltelcha taltela* (מְטַלְטֶלְךָ טַלְטֵלָה) wie ein Rütteln und Schütteln.
 - *Welches Bild ist es?*
-  - Ein Ball: So Radak, Luzzatto und Blenkinsopp. Man rollt etwas fest zusammen und wirft es. Auf offenem Feld hält den Ball nichts auf, er rollt und rollt (Radak).
-  - Ein Turban: So Alter, ähnlich Raschi. *Zanaf* (צנף) heißt „wickeln“, wie bei der Kopfbinde. Schewna wird aufgewickelt wie ein Stück Stoff.
+  - Ein Ball: So Luzzatto und Blenkinsopp. Man rollt etwas fest zusammen und wirft es. Auf offenem Feld hält den Ball nichts auf, er rollt und rollt (Radak).
+  - Ein Turban: So Alter. *Zanaf* (צנף) heißt „wickeln“, wie bei der Kopfbinde. Schewna wird aufgewickelt wie ein Stück Stoff.
   - Ein verhülltes Gesicht: So Daʿat Mikra. Er muss sich vor Scham bedecken, erst das Gesicht, dann den Kopf, bis er ganz eingewickelt ist wie eine Kugel. Der Talmud denkt an Aussatz, bei dem man das Gesicht verhüllen musste (Lev 13,45; Sanhedrin 26a).
 - *Warum „großer Mann“?* *Gawer* (גָּבֶר) heißt „Mann, starker Mann“.
-  - Eine spöttische Anrede: So Radak und Blenkinsopp.
+  - Eine spöttische Anrede: So Blenkinsopp.
   - „Mit der Kraft eines Mannes“: So Luzzatto, ähnlich Daʿat Mikra.
   - „Das Umherirren eines Mannes“: So der Talmud. Ein Mann in der Fremde hat es schwerer als eine Frau (Sanhedrin 26a), denn mit einer Frau hat man eher Mitleid, erklärt Radak.
 - *Das „weite Land“:* Babylonien oder Assyrien (Daʿat Mikra). Schewna baut sich eine enge Kammer im Fels, um für immer in Jerusalem zu bleiben. Er bekommt viel Platz, aber am falschen Ort.
@@ -146,7 +145,7 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
   - Der zweite ist der König: So Luzzatto. Gott beschließt es, und Chiskijahu führt es aus. Daʿat Mikra stimmt zu und meint: Vor Gott und vor den Menschen ist Schewna erledigt.
   - Es ist beide Male Gott: So Radak. Hebräische Dichtung wechselt gern die Person.
 - *Ist es so gekommen?* Teilweise. Als Assyrien vor der Stadt stand, war Eljakim Palastvorsteher, und ein Schewna war nur noch Schreiber (36,3; 2 Kön 18,18).
-  - Ein und derselbe Mann: So Olam ha-Tanach, ähnlich Radak. Der König setzte ihn herab, aber er blieb einflussreich.
+  - Ein und derselbe Mann: So Olam ha-Tanach. Der König setzte ihn herab, aber er blieb einflussreich.
   - Zwei Männer: So Luzzatto. Wie könnte der König einem Mann, den er gerade gestürzt hat, noch vertrauen und ihn sogar zum Propheten schicken (37,2)? Schon die Tosafisten stritten darüber. Für Daʿat Mikra lässt es sich nicht entscheiden.
 - *Und die Verbannung?* Davon berichtet die Bibel nichts. Daʿat Mikra nennt zwei Antworten. Vielleicht verlor Schewna später auch das Amt des Schreibers und starb in der Fremde. Oder er kehrte um, und nur ein Teil der Strafe traf ihn. Sollte das Grab in Silwan wirklich seines sein (siehe zu V. 16), spräche das für die zweite Antwort: Dann wurde er doch zu Hause begraben.
 
@@ -155,10 +154,10 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 - *„Mein Knecht“:* *Awdi* (עַבְדִּי) ist ein Ehrenname. So nennt Gott Mosche, David und in 20,3 Jeschajahu. Schewna diente sich selbst. Eljakim dient einem anderen (Ibn Esra, Daʿat Mikra).
 - *Ein Minister als „Vater“?* *Aw* (אָב).
   - Er sorgt für alle: So Daʿat Mikra. Die Macht steht im Satz zuerst, aber gleich danach steht, wozu sie da ist. Er soll nicht herrschen wie ein Herr über Sklaven.
-  - Es ist auch ein Titel: So Blenkinsopp und Alter. Josef sagt, Gott habe ihn „zum Vater für den Pharao“ gemacht (Gen 45,8), also zu dessen erstem Ratgeber (Radak).
+  - Es ist auch ein Titel: So Blenkinsopp und Alter. Josef sagt, Gott habe ihn „zum Vater für den Pharao“ gemacht (Gen 45,8), also zu dessen erstem Ratgeber.
 
 **22 „Ich lege den Schlüssel des Hauses David auf seine Schulter. Öffnet er, so schließt keiner. Schließt er, so öffnet keiner.“**
-- *Ein Schlüssel auf der Schulter?* Damals waren Schlüssel groß und meist aus Holz. Man trug sie wohl an einem Band über der Schulter (Alter). Es kann auch ein Schmuckstück in Schlüsselform gewesen sein, ein Abzeichen des Amtes. Oder es ist ganz als Bild gemeint: Auf ihm liegt die Last der Regierung (Daʿat Mikra, Radak).
+- *Ein Schlüssel auf der Schulter?* Damals waren Schlüssel groß und meist aus Holz. Man trug sie wohl an einem Band über der Schulter (Alter). Es kann auch ein Schmuckstück in Schlüsselform gewesen sein, ein Abzeichen des Amtes. Oder es ist ganz als Bild gemeint: Auf ihm liegt die Last der Regierung (Daʿat Mikra).
 - *Was darf er damit?* Er bestimmt, wann das Tor des Palastes aufgeht und wer zum König kommt. Und wo etwas strittig ist, hat er das letzte Wort (Daʿat Mikra).
 - *Auf wessen Schulter lag schon einmal etwas?* Vom Kind in 9,5 heißt es: „Die Herrschaft liegt auf seiner Schulter“, *al schichmo* (עַל־שִׁכְמוֹ). Hier steht dasselbe Wort (Luzzatto). Doch der Schlüssel gehört weiter dem Haus David. Eljakim trägt ihn nur.
 
@@ -166,12 +165,12 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 - *Ein Mensch als Haken:* In den Häusern steckten Pflöcke in der Wand, an die man Geschirr und Gerät hängte. Ein *jated* (יָתֵד) in einem *makom neeman* (מָקוֹם נֶאֱמָן), an fester, verlässlicher Stelle, hält viel aus. Das Wort für „fest“ hat dieselbe Wurzel wie „vertrauen“ in 7,9.
 - *Ein großes Lob, oder?* Zunächst ja. Schewna war „eine Schande für das Haus seines Herrn“ (V. 18). Eljakim ist „ein Ehrensitz für das Haus seines Vaters“ (Alter). Nur steht da zweimal „Haus seines *Vaters*“. Er soll aber „Vater“ für das Haus *Jehuda* sein (V. 21). Daʿat Mikra hört hier schon eine Warnung: Er ist für alle da und nicht nur für seine Verwandten.
 - *Wer hängt da alles?* Zuerst klingt es würdig, dann wird das Geschirr immer kleiner.
-  - Freundlich gelesen: Jeder in der Familie darf sich auf ihn verlassen, auch bei den kleinsten Sorgen (Raschi, Radak, Daʿat Mikra).
+  - Freundlich gelesen: Jeder in der Familie darf sich auf ihn verlassen, auch bei den kleinsten Sorgen (Daʿat Mikra).
   - Spöttisch gelesen: Kaum hat einer ein hohes Amt, hängt sich die ganze Sippe an ihn. *We-ha-zefiot* (וְהַצְּפִעוֹת), „Schösslinge“, ist ein seltenes Wort und klingt an Kuhmist an (Ez 4,15). Olam ha-Tanach hört deshalb vielleicht Hohn. Daʿat Mikra kennt diese Ansicht, findet das Wort selbst aber nicht abfällig.
 
 **25 „An jenem Tag“, Spruch des Ewigen der Heerscharen, „gibt der Pflock nach, der an fester Stelle saß. Er wird abgehauen und fällt, und die Last, die an ihm hing, ist dahin.“ Denn der Ewige hat gesprochen.**
 - *Welcher Pflock fällt?* Eben noch wurde einer für immer eingeschlagen. Zwei Verse später kracht er herunter.
-  - Schewna: So Raschi, Ibn Esra, Radak und Luzzatto. Auch er hielt sich für unverrückbar. „An jenem Tag“ meint dann den Tag seines Sturzes.
+  - Schewna: So Ibn Esra und Luzzatto. Auch er hielt sich für unverrückbar. „An jenem Tag“ meint dann den Tag seines Sturzes.
   - Eljakim: Dazu neigt Daʿat Mikra. Von Schewna war seit V. 19 keine Rede mehr. Und die Worte sind dieselben wie in V. 23: Pflock, feste Stelle, daran hängen. Es ist eine Bedingung: *Wenn* du dein Amt für die Familie ausnutzt, wird die Last zu schwer. Auch Alter bezieht den Vers auf Eljakim und findet, er widerspreche dem Lob davor.
 - *Was lernt man daraus?* Daʿat Mikra sieht hier die Lehre für alle Zeiten. Der Mann war gut, der Platz war fest, und trotzdem kann es brechen. Nicht nur der Eitle stürzt, sondern auch der Beliebte, der seinen Leuten nichts abschlägt.
 - *Ein letztes Wort mit doppeltem Klang:* Die „Last“ heißt *ha-massa* (הַמַּשָּׂא). So hieß in V. 1 auch der „Ausspruch“, *massa* (מַשָּׂא). Der Spruch, der als *massa* begann, endet mit einem *massa*, das zu Boden fällt.

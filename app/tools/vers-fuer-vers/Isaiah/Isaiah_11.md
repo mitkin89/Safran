@@ -19,7 +19,7 @@ Eben ist ein ganzer Wald gefallen: das stolze Assyrien (10,33–34). Jetzt bleib
 
 **1 Und aus Jischais Stumpf treibt ein Reis, aus seinen Wurzeln wächst ein junger Zweig und trägt Frucht.**
 - *Warum ein Stumpf?* *Gesa* (hier *mi-gesa*, מִגֵּזַע) ist das, was stehen bleibt, wenn man die Krone abgehauen hat.
-  - Davids Haus gleicht einem Baum ohne Äste. Aber Stumpf und Wurzeln leben noch (Radak, Daʿat Mikra). Radak denkt an die lange Zeit ohne König im Exil.
+  - Davids Haus gleicht einem Baum ohne Äste. Aber Stumpf und Wurzeln leben noch (Daʿat Mikra). Radak denkt an die lange Zeit ohne König im Exil.
   - Der Gegensatz zum Libanon: Assyriens Wald stürzt mit Krachen und wächst nicht nach (10,34). Der kleine Stumpf treibt aus.
   - Das Bild steigert sich: Zuerst wächst ein Trieb aus dem Stumpf, dann sogar einer aus den Wurzeln. Selbst wenn über der Erde nichts mehr zu sehen wäre, wäre es nicht vorbei (Daʿat Mikra).
 - *Zweig oder Zepter?* *Choter* (חֹטֶר) kann beides sein: ein Trieb und ein Stab.
@@ -42,7 +42,7 @@ Eben ist ein ganzer Wald gefallen: das stolze Assyrien (10,33–34). Jetzt bleib
   - Dasselbe Verb stand in 7,2: Da ließ sich Aram auf Efrajim nieder, und Davids Haus zitterte. Jetzt lässt sich auf diesem Haus der Geist Gottes nieder (Luzzatto vergleicht die Stellen für den Wortsinn).
 - *Was heißt „Geist des Ewigen“?* *Ruach* (רוּחַ) ist auch „Wind“ und „Atem“. Gemeint ist eine besondere Kraft, die Gott gibt, damit jemand seine Aufgabe erfüllen kann. David bekam sie, als Schmuel ihn salbte (1 Sam 16,13; Daʿat Mikra).
 - *Drei Paare:* Viermal steht das Wort „Geist“. Erst nennt der Vers das Ganze, dann entfaltet er es in drei Paaren (Ibn Esra, Luzzatto, Daʿat Mikra).
-  - Der Kopf: *chochma* (חָכְמָה), „Weisheit“, ist, was man gelernt hat und bereithält. *Bina* (בִינָה), „Einsicht“, ist, was man daraus selbst erschließt (Radak, ähnlich Daʿat Mikra).
+  - Der Kopf: *chochma* (חָכְמָה), „Weisheit“, ist, was man gelernt hat und bereithält. *Bina* (בִינָה), „Einsicht“, ist, was man daraus selbst erschließt (ähnlich Daʿat Mikra).
   - Die Hand: *eza* (עֵצָה), „Rat“, findet den richtigen Weg. *Gewura* (גְבוּרָה), „Stärke“, hat den Mut, ihn zu gehen (Daʿat Mikra, ähnlich Blenkinsopp). Mit Krieg hat diese Stärke nach Luzzatto nichts zu tun. Er braucht sie, um gegen Verbrecher vorzugehen.
   - Das Herz: *daat* (דַּעַת), „Erkenntnis“, unterscheidet Gut und Böse. *Jirʾat Adonai* (יִרְאַת יְהוָה) ist die Ehrfurcht vor Gott, die einen Menschen treu macht (Daʿat Mikra).
 - *Warum steht die Ehrfurcht am Schluss?* Sie hält alles zusammen (Daʿat Mikra). Klugheit und Kraft allein machen noch keinen guten Herrscher. Nach den Sprüchen ist sie „der Anfang der Erkenntnis“ (Spr 1,7).
@@ -60,7 +60,7 @@ Eben ist ein ganzer Wald gefallen: das stolze Assyrien (10,33–34). Jetzt bleib
   - Er braucht nur einen Hauch: So Radak. Das Pferd wittert die Schlacht von weitem (Ijob 39,25). So erkennt dieser Richter fast ohne Mühe, wer ehrlich ist und wer nicht.
   - Er prüft: So Daʿat Mikra. Viele Tiere beschnuppern etwas, um zu wissen, was es ist. So untersucht er jeden Fall gründlich, und zwar nach Gottes Maßstab.
   - Er hat Freude daran: So Luzzatto und Beuken. Einen Duft riecht man gern. Nach Luzzatto gefällt ihm an einem Menschen nur eines: dass er Gott fürchtet.
-  - Er atmet es: So Alter. Das Wort hat dieselbe Wurzel wie *ruach* (רוּחַ), „Geist“. Bis in den Atem hinein lebt er in der Ehrfurcht vor Gott. Ähnlich Raschi: Er ist ganz davon erfüllt.
+  - Er atmet es: So Alter. Das Wort hat dieselbe Wurzel wie *ruach* (רוּחַ), „Geist“. Bis in den Atem hinein lebt er in der Ehrfurcht vor Gott.
 - *Was ist falsch an Augen und Ohren?* Andere Richter haben nichts Besseres.
   - Der Schein trügt: Zeugen können lügen (Ibn Esra). Ein Heuchler redet glatt, und ein Schuldiger kann wie das Opfer aussehen (Luzzatto).
   - Er urteilt nicht vorschnell: So Daʿat Mikra. Er schaut hinter das, was sich zuerst zeigt, und fragt nach.
@@ -109,7 +109,7 @@ Vom Gerichtssaal geht der Blick auf die Weide. Drei Verse lang stehen Räuber un
 - *Dasselbe wie die Pflugscharen?* Lau und Bin-Nun lesen Kapitel 11 als Ausmalung von 2,2–4. Dort schmieden die Völker ihre Schwerter um, hier lassen Raubtiere vom Reißen ab. Beide Male geht der Friede vom Berg Gottes aus. Das spricht für Maimonides’ Deutung auf Menschen.
 - *Bei Micha steht es umgekehrt:* Dort ist der Rest Jaakows selbst der Löwe, der in eine Schafherde einbricht (Mi 5,7). Lau und Bin-Nun hören zwei Stimmen aus derselben Zeit: Micha hofft auf einen Herrscher, der Assyrien mit dem Schwert besiegt, Jeschajahu auf einen, der kein Schwert braucht.
 - *Ein Bild, das wanderte:* Ein jüdischer Dichter in Ägypten erzählte es im 2. Jh. v. auf Griechisch nach, in den „Sibyllinischen Orakeln“. Etwa hundert Jahre später besang der Römer Vergil ein Kind, das ein goldenes Zeitalter bringt. Vielleicht erreichte ihn ein Nachklang von Jeschajahu, vermutet Olam ha-Tanach.
-- *Woran erkennt man, dass diese Zeit da ist?* In einer anderen Religion sagt man, der Zweig aus Jischais Stumpf sei längst gekommen. Jüdische Ausleger messen es am Ergebnis.
+- *Woran erkennt man, dass diese Zeit da ist?* Das Christentum sagt, der Zweig aus Jischais Stumpf sei mit Jesus längst gekommen. Jüdische Ausleger messen es am Ergebnis.
   - Der Friede muss zu sehen sein: In den Tagen des Messias herrscht Frieden in der ganzen Welt, sagt Radak. Er verweist auf 2,4: Kein Volk hebt mehr das Schwert gegen ein anderes.
   - Auch die Taten zählen: Wer sich an die Tora hält, das Heiligtum baut und die Zerstreuten Israels sammelt (V. 12), der ist es gewiss, sagt Maimonides (Hilchot Melachim 11,4). Vorher kann man es nur vermuten.
   - Es ist kein Ende der Geschichte: In jener Zeit gibt es weder Hunger noch Krieg, weder Neid noch Streit, und alle suchen, Gott zu erkennen. So endet Maimonides’ großes Gesetzbuch, mit einem Zitat aus V. 9 (Hilchot Melachim 12,5).
@@ -123,16 +123,16 @@ Vom Gerichtssaal geht der Blick auf die Weide. Drei Verse lang stehen Räuber un
 **8 Der Säugling spielt am Loch der Kobra, und nach der Höhle der Viper streckt das Kleinkind seine Hand aus.**
 Es ist das kühnste Bild der Reihe: Kinder, die noch keine Gefahr kennen, spielen dort, wo man sie sonst sofort wegreißen würde.
 - *Immer kleiner, immer wehrloser:* Erst war es ein Junge, der hütet, dann ein eben entwöhntes Kind, *gamul* (גָּמוּל), und ein Säugling, *jonek* (יוֹנֵק). Und statt der starken Tiere kommt nun das heimtückischste, das man nicht einmal sieht (nach Beuken).
-- *Warum Schlangen?* Seit dem Garten Eden herrscht „Feindschaft“ zwischen der Schlange und den Nachkommen der Frau (Gen 3,15). Hier spielt ein solches Kind mit ihr. Der alte Fluch ist aufgehoben (Radak, Daʿat Mikra, Olam ha-Tanach).
+- *Warum Schlangen?* Seit dem Garten Eden herrscht „Feindschaft“ zwischen der Schlange und den Nachkommen der Frau (Gen 3,15). Hier spielt ein solches Kind mit ihr. Der alte Fluch ist aufgehoben (Daʿat Mikra, Olam ha-Tanach).
 - *Welche Schlangen?* *Peten* (hier *paten*, פָּתֶן) ist wohl eine Kobra: die ägyptische (Daʿat Mikra) oder die schwarze Wüstenkobra des Negev (Olam ha-Tanach). *Zifoni* (צִפְעוֹנִי) ist eine Viper. Die häufigste Art lebt gern bei Dörfern und Feldern, weil es dort Mäuse gibt, also genau dort, wo Kinder spielen.
 - *Was ist die* meura *(hier* meurat, *מְאוּרַת)?* Das Wort kommt nur hier vor.
-  - Eine Höhle: Es hängt vielleicht mit *or* (אוֹר), „Licht“, zusammen. Gemeint wäre die Öffnung, durch die Licht in das Loch fällt (Radak, Daʿat Mikra).
+  - Eine Höhle: Es hängt vielleicht mit *or* (אוֹר), „Licht“, zusammen. Gemeint wäre die Öffnung, durch die Licht in das Loch fällt (Daʿat Mikra).
   - Das Auge der Schlange: So das Targum und Ibn Esra. Radak malt es aus: Im dunklen Loch glänzt das Auge. Das Kind hält es für einen schimmernden Stein oder ein Stück Glas und greift danach. Und nichts geschieht.
 - *Streckt es die Hand aus?* Auch *hada* (הָדָה) kommt nur hier vor. Dass es „ausstrecken“ heißt, erschließen alle aus dem Zusammenhang (Alter).
 
 **9 Niemand tut Böses, niemand zerstört auf meinem ganzen heiligen Berg. Denn das Land ist voll von Erkenntnis des Ewigen, wie Wasser den Grund des Meeres bedeckt.**
 - *Wer tut nichts Böses mehr?* *Lo jareu we-lo jaschchitu* (לֹא יָרֵעוּ וְלֹא יַשְׁחִיתוּ) nennt niemanden.
-  - Die Tiere: So Ibn Esra, Radak und zuerst Daʿat Mikra. Sogar sie spüren etwas von der Erkenntnis, die das Land füllt, meint Daʿat Mikra.
+  - Die Tiere: So Ibn Esra und zuerst Daʿat Mikra. Sogar sie spüren etwas von der Erkenntnis, die das Land füllt, meint Daʿat Mikra.
   - Die Menschen: So Luzzatto. Seit wann erkennen Raubtiere Gott? Der Vers löst das Rätsel der vorigen auf. Die ganze Zeit war von Menschen die Rede.
 - *Der erste und der letzte Satz:* Am Anfang des Buches hieß das Volk wörtlich „Same von Übeltätern, Söhne, die zerstören“, *sera mereim banim maschchitim* (זֶרַע מְרֵעִים בָּנִים מַשְׁחִיתִים, 1,4). In den Kapiteln 1 bis 11 kommt dieses Verbpaar nur an diesen beiden Stellen vor. Was dort Anklage war, ist hier vorbei (nach Beuken).
 - *Das Ende der Blindheit:* Bei seiner Berufung sollte der Prophet dem Volk sagen: „Seht nur, aber erkennt nicht!“, *we-al tedau* (וְאַל־תֵּדָעוּ, 6,9). Jetzt ist das Land voll *Erkenntnis*, *dea* (דֵּעָה). Damit ist jener schwere Auftrag aufgehoben (Beuken).
@@ -140,10 +140,10 @@ Es ist das kühnste Bild der Reihe: Kinder, die noch keine Gefahr kennen, spiele
   - Wer Gott kennt, baut auf und zerstört nicht: So Ibn Esra. Zu dieser Erkenntnis gehört, dass man Gottes Geschöpfen nicht wehtut (Daʿat Mikra).
   - Hass kommt aus Unwissen: So Maimonides im „Führer der Unschlüssigen“ (3,11). Wie ein Blinder überall anstößt und dabei andere verletzt, so schaden Menschen einander, weil sie nicht sehen. Wenn sie die Wahrheit erkennen, hört der Streit auf.
   - Aus der Gabe des Einen wird die Gabe aller: Zuerst ruhte der „Geist der Erkenntnis“, *daat* (דַּעַת), nur auf dem Zweig aus Jischai (V. 2). Jetzt ist das ganze Land voll davon (Beuken).
-- *Wie bedeckt Wasser das Meer?* „Meer“, *jam* (יָם), meint hier das Becken. Das Wasser füllt es bis in jeden Winkel, und vom Boden bleibt nichts trocken (Radak, Daʿat Mikra).
+- *Wie bedeckt Wasser das Meer?* „Meer“, *jam* (יָם), meint hier das Becken. Das Wasser füllt es bis in jeden Winkel, und vom Boden bleibt nichts trocken (Daʿat Mikra).
   - Oder wie Regen: Daʿat Mikra denkt auch an Wasser, das vom Himmel fällt und die Erde tränkt, wie Mosches Lehre in Dtn 32,2.
   - Eine gute Flut: In den Tagen Noachs war die Erde „voll Gewalt“ (Gen 6,11), und das Wasser vernichtete sie. Jetzt ist sie voll Erkenntnis, und das Wasser ist nur noch ein Vergleich (siehe zu Gen 9).
-- *Welcher Berg, welches Land?* *Har kodschi* (הַר קָדְשִׁי), „mein heiliger Berg“, ist zunächst der Tempelberg. Man kann Jerusalem oder das ganze Land Israel mithören (Radak, Daʿat Mikra). *Ha-arez* (הָאָרֶץ) heißt „das Land“ und auch „die Erde“. Es beginnt an einem Ort und breitet sich aus.
+- *Welcher Berg, welches Land?* *Har kodschi* (הַר קָדְשִׁי), „mein heiliger Berg“, ist zunächst der Tempelberg. Man kann Jerusalem oder das ganze Land Israel mithören (Daʿat Mikra). *Ha-arez* (הָאָרֶץ) heißt „das Land“ und auch „die Erde“. Es beginnt an einem Ort und breitet sich aus.
 - *Wer sagt „mein“?* Gott selbst. Für einen Augenblick unterbricht er seinen Propheten (Beuken).
 - *Der Satz wurde weitergesagt:* Bei Chawakkuk steht er fast genauso: Die Erde wird voll sein von der Erkenntnis der *Herrlichkeit* des Ewigen (Hab 2,14). Eine der Rollen aus Qumran hat dieses Wort auch hier.
 
@@ -157,7 +157,7 @@ Es ist das kühnste Bild der Reihe: Kinder, die noch keine Gefahr kennen, spiele
 
 **11 An jenem Tag streckt der Herr ein zweites Mal seine Hand aus, um den Rest seines Volkes zurückzuholen, der übrig ist aus Assyrien und Ägypten, aus Patros, Kusch und Elam, aus Schinar und Hamat und von den Inseln des Meeres.**
 - *Ein zweites Mal, und wann war das erste?* *Schenit* (שֵׁנִית), „zum zweiten Mal“.
-  - Beim Auszug aus Ägypten: So Raschi, Ibn Esra, Radak, Luzzatto und Daʿat Mikra. Die Rückkehr aus Babel zählt für die drei Mittelalterlichen nicht mit. Es kamen nicht alle zurück (Ibn Esra, Radak), und das Volk blieb dem Perserkönig untertan (Raschi). Beim ersten Mal war niemand in Ägypten geblieben, und so soll es wieder sein (Radak).
+  - Beim Auszug aus Ägypten: So Ibn Esra, Luzzatto und Daʿat Mikra. Die Rückkehr aus Babel zählt für die mittelalterlichen Ausleger nicht mit. Es kamen nicht alle zurück (Ibn Esra), und das Volk blieb dem Perserkönig untertan (Raschi). Beim ersten Mal war niemand in Ägypten geblieben, und so soll es wieder sein (Radak).
   - Nach dem Schlag die Rettung: So hört es Beuken zusätzlich. Bisher war Gottes Hand gegen Israel „ausgestreckt“ (5,25; 10,4). Jetzt bewegt sie sich noch einmal, und diesmal, um zu helfen.
 - *Kauft Gott sein Volk?* *Liknot* (לִקְנוֹת) heißt „erwerben“. So sang Israel am Meer: „das Volk, das du erworben hast“, *kanita* (קָנִיתָ, Ex 15,16; Daʿat Mikra). Beuken betont: Gott macht sein Recht auf etwas geltend, das ihm schon gehört.
 - *Ein Vers, der rauscht:* *Schear ammo ascher jischaer me-Aschur* (שְׁאָר עַמּוֹ אֲשֶׁר יִשָּׁאֵר מֵאַשּׁוּר), „der Rest seines Volkes, der übrig bleibt aus Assur“. „Rest“ und „Assur“ bestehen fast aus denselben Lauten (Alter, Beuken, Daʿat Mikra). Und man hört den Namen von Jeschajahus Sohn mit: *Schear Jaschuw* (שְׁאָר יָשׁוּב), „ein Rest kehrt um“ (7,3; Blenkinsopp).
@@ -188,7 +188,7 @@ Es ist das kühnste Bild der Reihe: Kinder, die noch keine Gefahr kennen, spiele
   - Der Süden war hart: Rechawam drohte den nördlichen Stämmen mit einem noch schwereren Joch (Radak).
   - Es begann schon unter David: Sieben Jahre regierte er nur über Jehuda. Und nach Awschaloms Aufstand zankten die Stämme, wem der König gehöre (2 Sam 19,42–44; Radak).
 - *Wer sind „die Bedränger Jehudas“?* *Zorere Jehuda* (צֹרְרֵי יְהוּדָה) kann man auf zwei Arten verstehen.
-  - Leute *in* Jehuda, die Efrajim hassen: So Radak und Daʿat Mikra. Dann haben beide Seiten Schuld, und der Vers ist genau ausgewogen.
+  - Leute *in* Jehuda, die Efrajim hassen: So Daʿat Mikra. Dann haben beide Seiten Schuld, und der Vers ist genau ausgewogen.
   - Leute, die Jehuda bedrängen: So Luzzatto und Beuken. Nach Luzzatto stirbt niemand. Es verschwindet nur der Name „Feinde Jehudas“, weil es jetzt Brüder sind.
 - *Warum wird es zweimal gesagt?* Weil es so wichtig und so unglaublich ist (Daʿat Mikra). Kurz vorher hieß es noch: Efrajim gegen Menasche, Menasche gegen Efrajim, „und beide zusammen gegen Jehuda“ (9,20). In Kapitel 7 stand Efrajims Heer vor Jerusalem.
 - *Der eigentliche Anfang:* Nach der Liste der fernen Länder kommt nicht der Sieg über Feinde, sondern die Versöhnung in der Familie. Raschi (nach einem Midrasch) sagt es so: Selbst der Messias aus Josefs Stamm und der Messias aus Davids Haus werden einander nicht beneiden.
@@ -201,24 +201,24 @@ Es ist das kühnste Bild der Reihe: Kinder, die noch keine Gefahr kennen, spiele
   - Ein geeintes Volk kann sich wieder wehren: So Beuken. Für ihn beschreiben V. 13–14, wie Davids altes Reich zurückkehrt. Das Auftreten gegen die Nachbarn beginnt erst, nachdem die Brüder versöhnt sind.
 - *Warum gerade diese Völker?* Es sind die Nachbarn, über die David herrschte (2 Sam 8; Daʿat Mikra). Die Karte aus der besten Zeit wird noch einmal aufgeschlagen. Die „Söhne des Ostens“, *bene kedem* (בְּנֵי קֶדֶם), sind Nomaden und Aramäer jenseits des Jordan.
 - *Was ist die „Schulter“?* *Katef* (כָּתֵף) ist hier doppeldeutig.
-  - Schulter an Schulter: So Targum, Raschi, Luzzatto und Daʿat Mikra. Die eben noch zerstrittenen Brüder ziehen vereint.
+  - Schulter an Schulter: So Targum, Luzzatto und Daʿat Mikra. Die eben noch zerstrittenen Brüder ziehen vereint.
   - Der Hang des Philisterlandes: So Alter, Beuken und Olam ha-Tanach. Man sagt „Schulter“ auch für eine Bergflanke. Dann stoßen sie wie Raubvögel aus dem Bergland in die Ebene hinab.
 - *Radaks Hinweis:* Die alten Völker gibt es längst nicht mehr, sie haben sich vermischt. Die Namen meinen nur noch ihre Gebiete.
 - *Eine andere Lesart:* In der Septuaginta fliegen sie „in Schiffen der Fremden“ (ἐν πλοίοις ἀλλοφύλων) und plündern das Meer. Der Angriff bleibt also, nur kommt er über das Wasser.
 
 **15 Der Ewige bannt die Zunge des Meeres von Ägypten. Über den Strom schwingt er seine Hand mit der Gewalt seines Windes und schlägt ihn in sieben Bäche, dass man in Schuhen hindurchgeht.**
-- *Was ist die „Zunge“?* *Leschon jam Mizrajim* (לְשׁוֹן יָם־מִצְרַיִם) ist ein schmaler Meeresarm. Beuken und Daʿat Mikra denken an den Golf von Suez. Daʿat Mikra schließt daraus sogar, wo das Schilfmeer lag, denn die Tora sagt es nicht. Olam ha-Tanach denkt eher an einen der Seen zwischen Ägypten und dem Sinai. Radak meint einen Flussarm an der Grenze Ägyptens.
-- *Und der „Strom“?* *Ha-nahar* (הַנָּהָר) ist der Eufrat. Wer aus Ägypten kommt, muss über das Meer. Wer aus Assyrien kommt, muss über den Eufrat. Beide Wege werden frei (Raschi, Luzzatto).
+- *Was ist die „Zunge“?* *Leschon jam Mizrajim* (לְשׁוֹן יָם־מִצְרַיִם) ist ein schmaler Meeresarm. Beuken und Daʿat Mikra denken an den Golf von Suez. Daʿat Mikra schließt daraus sogar, wo das Schilfmeer lag, denn die Tora sagt es nicht. Olam ha-Tanach denkt eher an einen der Seen zwischen Ägypten und dem Sinai.
+- *Und der „Strom“?* *Ha-nahar* (הַנָּהָר) ist der Eufrat. Wer aus Ägypten kommt, muss über das Meer. Wer aus Assyrien kommt, muss über den Eufrat. Beide Wege werden frei (Luzzatto).
 - *Kann man Wasser „bannen“?* *We-hecherim* (וְהֶחֱרִים) heißt sonst „dem Untergang weihen“. Gott geht gegen das Wasser vor wie gegen einen Feind.
   - Er tut den Menschen nichts: Das fällt Beuken auf. Kein Pharao ertrinkt, kein Heer geht unter. Alle Kraft richtet sich gegen das, was den Weg versperrt.
   - Er macht es heilig: Auch das kann das Wort bedeuten (eine Erklärung bei Daʿat Mikra). Der Ort, an dem Gott sein Volk rettet, gehört ihm.
   - Er trocknet es aus: So das Targum, Luzzatto und Olam ha-Tanach, ähnlich die Septuaginta: „er wird veröden“ (ἐρημώσει). Dafür ist im Hebräischen nur ein Buchstabe anders. Die große Jesajarolle liest aber wie unser Text.
 - *Zwei Winde:* In V. 2 ließ sich Gottes *ruach* (רוּחַ) sanft auf einem Menschen nieder. Hier fährt sie als Sturm über das Wasser, *rucho* (רוּחוֹ). Es ist dasselbe Wort (Alter). So trieb schon damals ein starker Wind das Meer zurück (Ex 14,21).
 - *Eine Hand gegen eine Hand:* Der König von Assyrien schwang drohend seine Hand gegen Zion, *jenofef jado* (יְנֹפֵף יָדוֹ, 10,32). Jetzt schwingt Gott die seine, *we-henif jado* (וְהֵנִיף יָדוֹ), über Assyriens Strom (Beuken).
-- *Was bedeutet* baʿjam *(בַּעְיָם)?* Das weiß niemand sicher, denn das Wort steht nur hier. Die meisten erschließen aus dem Zusammenhang „mit Gewalt“ (Raschi, Radak, Alter). Daʿat Mikra erwähnt, dass eine ähnliche arabische Wurzel mit Hitze zu tun hat.
+- *Was bedeutet* baʿjam *(בַּעְיָם)?* Das weiß niemand sicher, denn das Wort steht nur hier. Die meisten erschließen aus dem Zusammenhang „mit Gewalt“ (so auch Alter). Daʿat Mikra erwähnt, dass eine ähnliche arabische Wurzel mit Hitze zu tun hat.
 - *Warum sieben Bäche?* Damit aus einem gewaltigen Fluss Rinnsale werden, durch die man waten kann. Er verliert seine Größe (Luzzatto).
   - Sieben Wege für die sieben Verbannungen aus V. 11: So Raschi. Die Inseln liegen nicht in dieser Richtung.
-  - „Sieben“ heißt „viele“: So Luzzatto und eine Möglichkeit bei Radak.
+  - „Sieben“ heißt „viele“: So Luzzatto.
   - Größer als das Wunder am Jordan: Unter Jehoschua teilte er sich in zwei (Jos 3). Der viel mächtigere Eufrat teilt sich in sieben (Daʿat Mikra).
 - *War es am Schilfmeer auch so?* Alte Rabbinen schlossen von diesem Vers zurück: Auch damals habe sich das Meer in mehrere Pfade geteilt, einen für jeden Stamm, und man sei in Schuhen hindurchgegangen (bei Daʿat Mikra).
 - *Warum „in Schuhen“?* Wer durch Wasser geht, zieht sie aus. Hier bleibt man trocken. Es klingt auch der Aufbruch aus Ägypten an, „eure Schuhe an euren Füßen“ (Ex 12,11; Beuken). Und es reimt sich: *nechalim* (נְחָלִים), „Bäche“, und *ba-nealim* (בַּנְּעָלִים), „in Schuhen“.

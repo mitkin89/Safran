@@ -20,7 +20,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
   - Ein altes Bild: Schon in Texten aus Ugarit steht ein Weinberg für die Braut (Blenkinsopp).
   - Vielleicht gab es das Lied schon: Olam ha-Tanach hält für möglich, dass der Prophet ein Volkslied aufgreift, in dem eine Frau ihren Mann enttäuscht. Daʿat Mikra denkt auch an ein Lied, das man beim Pflanzen der Reben sang.
   - Es wirkt auch in die andere Richtung: Dieses Gleichnis half später, das Hohelied als Lied über die Liebe zwischen Gott und Israel zu lesen (Alter).
-- *Wer ist der Freund?* Gott. Aber das verrät der Prophet nicht. Die Zuhörer denken an einen Bekannten mit einem Stück Land (Daʿat Mikra). Luzzatto sieht darin den Grund für die Anrede: Niemand soll gleich merken, von wem die Rede ist. Radak hört im Wort „Freund“ die Nähe des Propheten zu Gott.
+- *Wer ist der Freund?* Gott. Aber das verrät der Prophet nicht. Die Zuhörer denken an einen Bekannten mit einem Stück Land (Daʿat Mikra). Luzzatto sieht darin den Grund für die Anrede: Niemand soll gleich merken, von wem die Rede ist.
   - Ein Hinweis steckt im Wort: Schlomo bekam als Kind einen zweiten Namen, *Jedidja* (יְדִידְיָהּ, 2 Sam 12,25). Er heißt etwa „Freund des Ewigen“ und enthält dasselbe *jadid* wie unser Lied (Blenkinsopp).
 - *Wessen Lied ist es?* Die Wörter lassen sich verschieden verbinden.
   - Der Prophet singt im Namen des Freundes und an seiner Stelle: So Raschi.
@@ -44,7 +44,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
   - Unreife, saure Trauben, aus denen man keinen Wein machen kann: So Daʿat Mikra.
   - Verfaulte, kranke Trauben: So Blenkinsopp und Alter.
   - Weiße Trauben statt der erhofften dunklen, und ihr Wein ist sauer: So Olam ha-Tanach.
-  - Eine schlechte Sorte: Raschi denkt an wilde Trauben, Hai Gaon an eine bekannte minderwertige Art (bei Radak).
+  - Eine schlechte Sorte: Hai Gaon denkt an eine bekannte minderwertige Art (bei Radak).
   - Gar keine Trauben: Die Septuaginta übersetzt „Dornen“ (ἀκάνθας). Auch Ibn Esra denkt an Dornengestrüpp.
 - *Bedeutet jede Einzelheit etwas?* Die Alten haben es so gelesen: Die Steine sind die Völker, die vor Israel im Land wohnten. Der Turm ist der Tempel, die Kelter der Altar (Targum, Ibn Esra; ähnlich Sukka 49a). Bei Radak ist der Turm Gottes Schutz, und die Kelter sind die Propheten, die aus dem Gelernten Taten machen. Daʿat Mikra und Blenkinsopp halten das nicht für nötig. Ein Gleichnis sagt etwas als Ganzes und ist keine Geheimschrift. So hatte es schon Maimonides im „Führer der Unschlüssigen“ erklärt (bei Daʿat Mikra).
 - *Eine Geschichte vom ersten Menschen?* Ein Midrasch bezieht den Vers auf Adam im Garten Eden (Bereschit Rabba 19,12, bei Raschi). Auch dort war alles vorbereitet, und Gott hoffte auf gute Frucht. Adam aber gab böse Worte zurück und wurde vertrieben. Raschi liest beides nebeneinander: Israel im Land gleicht Adam im Garten.
@@ -70,7 +70,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 - *Warum werden die Dornen so oft genannt?* *Schamir wa-schajit* (שָׁמִיר וָשָׁיִת), „Dornen und Disteln“: Die beiden Wörter beginnen mit demselben Laut und kommen als Paar nur bei Jeschajahu vor. Welche Pflanzen es genau sind, weiß man nicht (Daʿat Mikra). Zum Echo in der Zeit des Achas siehe zu 7,23–24.
 - *Wo verrät sich der Sprecher?* Bei den Wolken. Umgraben und Mauern bauen kann jeder. Den Wolken befehlen, *al he-awim azawe* (עַל הֶעָבִים אֲצַוֶּה), kann nur einer. Damit fällt die Maske, noch bevor er seinen Namen nennt (Luzzatto, Olam ha-Tanach, Beuken, Lau und Bin-Nun).
   - Oder er flucht nur: Daʿat Mikra erinnert an David, der den Bergen von Gilboa Tau und Regen verwünschte (2 Sam 1,21). Als zweite Erklärung nennt auch Daʿat Mikra, dass hier schon Gott selbst spricht.
-- *Regen, der aus Worten besteht:* Das Targum deutet die Wolken als Propheten. Sie nehmen auf, was vom Himmel kommt, und geben es weiter. „Ich befehle den Propheten, ihnen nicht mehr zu weissagen.“ Für Raschi und Ibn Esra ist das der Sinn des Bildes. Das schlimmste Unglück wäre dann nicht Dürre, sondern Schweigen.
+- *Regen, der aus Worten besteht:* Das Targum deutet die Wolken als Propheten. Sie nehmen auf, was vom Himmel kommt, und geben es weiter. „Ich befehle den Propheten, ihnen nicht mehr zu weissagen.“ Für Ibn Esra ist das der Sinn des Bildes. Das schlimmste Unglück wäre dann nicht Dürre, sondern Schweigen.
 - *Eine Umkehrung im selben Buch:* In 4,6 gibt es auf Zion so viel Regen, dass man ein Dach braucht. Hier bekommt der Weinberg keinen Tropfen (Beuken).
 
 **7 Denn der Weinberg des Ewigen der Heerscharen ist das Haus Israel, und die Männer von Jehuda sind die Pflanzung, an der er seine Freude hatte. Er hoffte auf Recht, und siehe: Rechtsbruch. Auf Gerechtigkeit, und siehe: Geschrei der Geschundenen.**
@@ -80,8 +80,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
   - Nur ein, zwei Laute sind anders, und alles ist verdorben. So sehen auch die schlechten Beeren von Weitem aus wie Trauben. Alter baut es im Englischen nach: „justice … jaundice“.
 - *Warum ein Wortspiel an so ernster Stelle?* Damit es sitzt. Der Prophet hätte sagen können: Er hoffte auf Recht und fand Gewalt. Aber was im Ohr hängen bleibt, vergisst man nicht (Luzzatto).
 - *Was heißt* mispach*?* *Mispach* (מִשְׂפָּח) gibt es nur hier. Vielleicht hat Jeschajahu es erfunden (Olam ha-Tanach).
-  - Ein Ausschlag: Es erinnert an *mispachat* (מִסְפַּחַת, Lev 13,6), eine Krankheit der Haut. Das Unrecht frisst an der Gesellschaft (Radak, Daʿat Mikra, Olam ha-Tanach).
-  - Eine Anhäufung, Sünde auf Sünde: So Raschi.
+  - Ein Ausschlag: Es erinnert an *mispachat* (מִסְפַּחַת, Lev 13,6), eine Krankheit der Haut. Das Unrecht frisst an der Gesellschaft (Daʿat Mikra, Olam ha-Tanach).
   - Blutvergießen: So Blenkinsopp.
   - Zerstörung: Eine Erklärung mit Hilfe des Assyrischen (bei Daʿat Mikra). Die Mächtigen richten die Armen zugrunde.
 - *Wer schreit da?* *Zeaka* (צְעָקָה) ist das Wort für den Schrei der Unterdrückten. So schrie Sodom zu Gott (Gen 18,21), so schrien die Israeliten in Ägypten (Ex 3,7), und so schreien Witwen und Waisen, wenn man sie quält (Ex 22,22). In der Tora hört Gott diesen Schrei immer. Darum wissen die Zuhörer, dass jetzt etwas geschehen wird (Lau und Bin-Nun).
@@ -96,7 +95,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 - *Was tun diese Leute?* Sie kaufen dem armen Nachbarn erst das Haus ab, dann das Feld, dann das nächste. So verschwinden die Wege und Grenzsteine zwischen den Grundstücken, und bald weiß niemand mehr, dass hier einmal jemand anders lebte (Daʿat Mikra).
 - *Was ist daran verboten?* Der Prophet wirft ihnen nicht einmal vor, das Gesetz gebrochen zu haben.
   - Erlaubt oder nicht: Luzzatto lässt es offen. Er denkt an Achaw, der Nawots Weinberg wollte, weil er neben seinem Palast lag (1 Kön 21).
-  - Druck und Tricks: Radak denkt an Reiche, die den Armen mit krummen Mitteln überrumpeln. Raschi sieht, wie der Streifen zwischen zwei großen Häusern einfach verschluckt wird.
+  - Druck und Tricks: Radak denkt an Reiche, die den Armen mit krummen Mitteln überrumpeln.
   - Entscheidend ist die Folge: Beuken betont, dass der Prophet nicht nach den Verträgen fragt, sondern danach, was am Ende übrig bleibt. Ein paar Große besitzen alles, und die anderen arbeiten für sie.
 - *Warum ist Land so wichtig?* Wer ein Feld hatte, war frei. Wer es verlor, wurde vom Gutsherrn abhängig. Die Tora wollte darum, dass im Joweljahr, alle fünfzig Jahre, jede Familie ihr Land zurückbekommt, „denn mir gehört das Land“ (Lev 25,23; Beuken).
 - *„Nur noch ihr allein“:* *Lewadchem* (לְבַדְּכֶם). Es ist das Ziel und schon die Strafe. Raschi hört darin die Haltung: Ihr tut, als hätten weder Gott noch die Armen einen Anteil am Land. Lau und Bin-Nun fühlen sich an Sodom erinnert, eine reiche Stadt, in der niemand Platz für andere hatte.
@@ -105,8 +104,8 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 
 **9–10 In meinen Ohren klingt es vom Ewigen der Heerscharen: Viele Häuser werden veröden, so groß und schön sie sind, und keiner wohnt darin. Denn zehn Joch Weinberg geben einen einzigen Eimer Wein, und ein ganzes Fass Saatgut bringt nur ein Zehntel davon als Ernte.**
 - *Wessen Ohren?* *Be-osnaj* (בְּאָזְנָי), „in meinen Ohren“. Ein Verb fehlt.
-  - Die Ohren des Propheten: So Raschi und Daʿat Mikra. Er hat den Schwur noch im Ohr, so, wie Gott ihn sprach.
-  - Die Ohren Gottes: So Radak und Luzzatto. Was ihr untereinander ausmacht und wie die Beraubten schreien, das ist bis zu mir gedrungen.
+  - Die Ohren des Propheten: So Daʿat Mikra. Er hat den Schwur noch im Ohr, so, wie Gott ihn sprach.
+  - Die Ohren Gottes: So Luzzatto. Was ihr untereinander ausmacht und wie die Beraubten schreien, das ist bis zu mir gedrungen.
   - Der Prophet schwört, und Gott hört als Zeuge zu: So Alter.
 - *Worin liegt die Antwort auf V. 8?* In der Genauigkeit. Sie wollten viele Häuser und bekommen viele leere. Sie wollten allein sein, *lewadchem* (לְבַדְּכֶם), und am Ende ist keiner da, *me-en joschew* (מֵאֵין יוֹשֵׁב). Die Häuser sind nicht einmal schlecht. Man könnte gut darin leben, wenn es noch jemanden gäbe (Daʿat Mikra).
 - *Wie wenig ist das?*
@@ -132,7 +131,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 
 **13 Darum zieht mein Volk in die Verbannung und weiß nicht, wie ihm geschieht. Seine Vornehmen hungern, und seine Menge vergeht vor Durst.**
 - *„Ohne zu wissen“:* *Mi-bli daat* (מִבְּלִי־דָעַת) lässt sich zweifach lesen.
-  - Weil sie Gott nicht kannten oder nicht nachdachten: So Raschi, Radak und Beuken. Die Septuaginta ergänzt: „weil sie den Herrn nicht kannten“ (διὰ τὸ μὴ εἰδέναι αὐτοὺς τὸν κύριον).
+  - Weil sie Gott nicht kannten oder nicht nachdachten: So Beuken. Die Septuaginta ergänzt: „weil sie den Herrn nicht kannten“ (διὰ τὸ μὴ εἰδέναι αὐτοὺς τὸν κύριον).
   - Ohne zu begreifen, wohin: So Daʿat Mikra. Das Volk irrt los, weil seine Führer es nie gewarnt haben. Dann trifft der Vorwurf die Trinker von V. 11, und die Folgen treffen alle.
 - *Ist das schon geschehen?* „Zieht in die Verbannung“ steht in der Vergangenheit, *gala* (גָּלָה).
   - Ja: Olam ha-Tanach denkt an den Untergang Schomrons. Daʿat Mikra denkt an die Menschen aus Jehuda, die im Krieg unter Achas verschleppt wurden (2 Chr 28,5–18). Der Prophet sagt dann: Es hat längst begonnen, seht ihr es nicht?
@@ -142,7 +141,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 - *Warum heißt es „mein Volk“?* *Ammi* (עַמִּי) ist ein Wort der Zuneigung. Der Prophet steht nicht daneben und zeigt mit dem Finger. Er leidet mit (Daʿat Mikra).
 
 **14 Darum reißt das Totenreich seinen Schlund auf und sperrt sein Maul ins Grenzenlose. Hinab fährt ihre Pracht, ihre Menge, ihr Lärm und wer darin jubelt.**
-- *Wen beschreibt der Prophet?* *Scheol* (שְּׁאוֹל), die Tiefe, in der die Toten sind (siehe zu Kap. 14). Hier ist sie ein hungriges Ungeheuer (Alter). Eben noch gossen die Zecher den Wein in sich hinein. Jetzt werden sie selbst hinuntergeschluckt, mitsamt ihrem Lärm (Raschi, Beuken).
+- *Wen beschreibt der Prophet?* *Scheol* (שְּׁאוֹל), die Tiefe, in der die Toten sind (siehe zu Kap. 14). Hier ist sie ein hungriges Ungeheuer (Alter). Eben noch gossen die Zecher den Wein in sich hinein. Jetzt werden sie selbst hinuntergeschluckt, mitsamt ihrem Lärm (Beuken).
 - *Warum erst der Schlund und dann das Maul?* *Nafscha* (נַפְשָׁהּ) heißt meist „Seele“, hier aber „Kehle“, und *piha* (פִיהָ) „ihr Maul“. Man würde es umgekehrt erwarten. Daʿat Mikra denkt an ein Erdbeben. Zuerst bricht es in der Tiefe auf, dann öffnet sich der Boden. So verschlang die Erde Korach (Num 16,32). Unter König Usijahu gab es ein starkes Beben (siehe zu 6,4).
 - *Vier Gruppen gehen hinab:* *hadara* (הֲדָרָהּ), „ihre Pracht“, das sind die Vornehmen. *Hamona* (הֲמוֹנָהּ), „ihre Menge“, das ist das einfache Volk. Dazu *scheona* (וּשְׁאוֹנָהּ), „ihr Lärm“, und *alez* (וְעָלֵז), „wer jubelt“: die Feiernden von V. 12. „Ihre“ bezieht sich wohl auf Jerusalem, das der Prophet nicht nennen muss (Daʿat Mikra).
   - Oder das Totenreich selbst jubelt: So Luzzatto. Es freut sich über den guten Bissen. Sein Schüler Jaakow Chaj Pardo hörte bitteren Spott: Feiern könnt ihr dann unten weiter.
@@ -162,7 +161,7 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 - *Was sieht man?* Ein stilles Bild nach all dem Lärm. Wo Villen und Weinberge waren, grast Kleinvieh. Und zwar die Tiere, die die Reichen früher gegessen haben (Beuken).
 - *Warum ist der Vers so schwierig?* Daʿat Mikra zählt ihn zu den dunklen Stellen des Buches. *Mechim* (מֵחִים) sind „Gemästete“, *garim* (גָּרִים) „Fremde“, die nur eine Zeit lang bleiben.
   - Hirten ziehen herum und lagern in den Ruinen der Reichen: So Daʿat Mikra. Olam ha-Tanach kennt das aus der Geschichte. Wo die Dörfer schwach werden, rücken die Nomaden mit ihren Herden nach.
-  - Die Vertriebenen kommen zurück: So Radak und Luzzatto. Die „Fremden“ sind die Armen, denen man Haus und Feld genommen hatte. Jetzt leben sie dort, wo ihre Unterdrücker wohnten. Radak denkt an die Zeit des gerechten Königs Chiskijahu.
+  - Die Vertriebenen kommen zurück: So Luzzatto. Die „Fremden“ sind die Armen, denen man Haus und Feld genommen hatte. Jetzt leben sie dort, wo ihre Unterdrücker wohnten.
 - *Eine andere Lesart:* In der Septuaginta stehen statt der „Fremden“, *garim* (גָּרִים), „Lämmer“ (ἄρνες). Der Übersetzer las wohl *gedajim* (גְדָיִים), „Zicklein“. Im Hebräischen unterscheidet beide Wörter fast nur ein Buchstabe, und die beiden Buchstaben sehen sich sehr ähnlich (Alter, Olam ha-Tanach). Die große Jesajarolle hat „Fremde“ wie unser Text.
 
 **18–19 Wehe euch, die die Schuld an Stricken der Lüge heranziehen und die Sünde wie mit Wagenseilen! Sie sagen: „Er soll sich beeilen mit seinem Werk, damit wir es sehen! Er soll nur kommen, der Plan des Heiligen Israels, dann wissen wir Bescheid!“**
@@ -201,7 +200,7 @@ Es ist der kürzeste der sechs Rufe, im Hebräischen nur sechs Wörter.
 - *Was sieht und hört man?* Zwei Bilder schieben sich ineinander: ein Feuer auf dem Stoppelfeld und ein kranker Baum (Daʿat Mikra). Beides endet gleich. Es bleibt nichts, was man in der Hand halten könnte.
   - Der Klang hilft mit: *kasch* (קַשׁ), „Stoppeln“, und *chaschasch* (חֲשַׁשׁ), „dürres Gras“, zischen wie das Feuer. *Ka-mak* (כַּמָּק), „wie Moder“, und *ka-awak* (כָּאָבָק), „wie Staub“, reimen sich.
   - Der Satz ist gekreuzt gebaut: In der ersten Hälfte handelt das Feuer und frisst das Stroh. In der zweiten handelt das Gras und fällt in der Flamme zusammen (Alter).
-- *Wurzel und Blüte:* Von unten bis oben, also ganz und gar (Beuken). Radak denkt an die Starken und die Schwachen im Volk, Ibn Esra an Eltern und Kinder.
+- *Wurzel und Blüte:* Von unten bis oben, also ganz und gar (Beuken). Ibn Esra denkt an Eltern und Kinder.
   - Umgedrehter Segen: Manche bemerken, dass Vermodertes die Wurzeln sonst nährt und Blütenstaub im Wind neue Früchte bringt. Was gut war, wird hier schlecht. Das ist die passende Antwort auf Menschen, die Gutes böse nennen (V. 20; bei Daʿat Mikra).
 - *Was ist die Wurzel aller sechs Vergehen?* Ein Satz fasst sie zusammen: Sie haben Gottes *tora* (תּוֹרַת), seine „Weisung“, verworfen. Damit sind auch die Worte der Propheten gemeint (Daʿat Mikra). „Der Heilige Israels“, über den sie in V. 19 spotteten, steht hier noch einmal.
 - *Eine andere Lesart:* Die große Jesajarolle hat statt „dürres Gras in der Flamme“ die Wörter „und ein loderndes Feuer erschlafft“. Dort sinkt am Ende das Feuer selbst in sich zusammen.
@@ -209,9 +208,9 @@ Es ist der kürzeste der sechs Rufe, im Hebräischen nur sechs Wörter.
 **25 Darum ist der Zorn des Ewigen gegen sein Volk entbrannt. Er streckte die Hand gegen sie aus und schlug zu. Da bebten die Berge, und ihre Toten lagen wie Abfall mitten auf den Straßen. Bei alldem wendet sich sein Zorn nicht ab, und seine Hand bleibt ausgestreckt.**
 - *Was ist geschehen?* Die Verben erzählen Vergangenes.
   - Ein Erdbeben: Daʿat Mikra denkt an das große Beben unter Usijahu, ebenso Blenkinsopp. Die Städte lagen in Trümmern. Zum Beben siehe zu 6,4 und zu 2 Kön 15,5.
-  - Ein Bild: So Radak und Luzzatto. Das Unglück ist so groß, als zitterten sogar die Berge. Luzzatto denkt an den Krieg unter Achas, als mehrere Nachbarn gleichzeitig über Jehuda herfielen.
+  - Ein Bild: So Luzzatto. Das Unglück ist so groß, als zitterten sogar die Berge. Luzzatto denkt an den Krieg unter Achas, als mehrere Nachbarn gleichzeitig über Jehuda herfielen.
 - *Eine Hand, die nicht sinkt:* Man sieht jemanden, der zugeschlagen hat und den Arm nicht herunternimmt. Der Satz „Bei alldem wendet sich sein Zorn nicht ab, und seine Hand bleibt ausgestreckt“, *be-chol sot lo schaw appo* (בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ), kommt viermal als Kehrvers wieder (9,11.16.20; 10,4). Mehr dazu dort.
-- *Warum hört es nicht auf?* Weil sie nicht umgekehrt sind. Raschi und Radak verbinden beides: Der Zorn „kehrt nicht um“, weil die Menschen nicht umkehren. Im Hebräischen ist es dasselbe Verb.
+- *Warum hört es nicht auf?* Weil sie nicht umgekehrt sind. Raschi verbindet beides: Der Zorn „kehrt nicht um“, weil die Menschen nicht umkehren. Im Hebräischen ist es dasselbe Verb.
 - *„Sein Volk“:* Selbst im Zorn steht da *be-ammo* (בְּעַמּוֹ). Es hört nicht auf, sein Volk zu sein (Beuken).
 
 **26 Er richtet ein Feldzeichen auf für ferne Völker und pfeift eines herbei vom Ende der Erde. Und sieh: eilends, leichtfüßig kommt es.**
@@ -234,7 +233,7 @@ Es ist der kürzeste der sechs Rufe, im Hebräischen nur sechs Wörter.
 **29 Sein Brüllen ist wie das eines Löwen, es brüllt wie junge Löwen. Es knurrt und packt die Beute und schleppt sie fort, und keiner entreißt sie ihm.**
 - *Warum ein Löwe?* Löwen gab es damals noch im Land, und jeder kannte die Angst vor ihnen (Blenkinsopp). In der Dichtung des Alten Orients war der Löwe ein übliches Bild für Krieger. Alter bemerkt, wie der Prophet es neu macht: Man *hört* es. Dreimal brüllt oder knurrt es: *scheaga* (שְׁאָגָה), *jischag* (יִשְׁאַג), *jinhom* (וְיִנְהֹם).
 - *Was heißt* we-jaflit *(וְיַפְלִיט)?* Eigentlich „er lässt entkommen“. Das passt schlecht zu einem Löwen.
-  - Er bringt die Beute in Sicherheit, dorthin, wo sie ihm keiner nimmt: So Raschi und Beuken.
+  - Er bringt die Beute in Sicherheit, dorthin, wo sie ihm keiner nimmt: So Beuken.
   - Er lässt sie laufen und fängt sie wieder, wie die Katze die Maus: So Salomo Löwisohn (bei Luzzatto).
   - Er lässt frei, wen er will: So Daʿat Mikra. Der Eroberer entscheidet nach Laune, welches Land er behält.
 - *„Keiner entreißt sie ihm“:* *En mazil* (אֵין מַצִּיל). So endet das Bild. Im Lied hatte der Weinberg noch einen Turm und Wächter.
@@ -243,9 +242,9 @@ Es ist der kürzeste der sechs Rufe, im Hebräischen nur sechs Wörter.
 - *Wie kommt man vom Löwen zum Meer?* Über den Laut. Dasselbe Wort steht für das Knurren des Tieres und das Tosen der Wellen: *we-jinhom* (וְיִנְהֹם) und *ke-nahamat jam* (כְּנַהֲמַת־יָם). Aus einem Raubtier wird eine Flut, die das Land überspült (Daʿat Mikra).
 - *Was bedeutet das Dunkel?* Der Prophet dreht die Schöpfung zurück. Am Anfang hatte Gott das Meer begrenzt und gesagt: „Es werde Licht“ (Gen 1,3). Jetzt kommt das Wasser wieder, und das Licht erlischt oben und unten (Alter, Beuken). Wer Licht zu Finsternis macht (V. 20), sitzt am Ende im Finstern.
 - *Wie liest man den Schluss?* *Choschech zar wa-or* (חֹשֶׁךְ צַר וָאוֹר) lässt sich verschieden teilen.
-  - „Enge Finsternis. Und das Licht …“: So Radak, Luzzatto, Alter und viele andere.
+  - „Enge Finsternis. Und das Licht …“: So Luzzatto, Alter und viele andere.
   - „Finsternis. Not und Licht …“: So verbinden es die Betonungszeichen. Dann heißt es etwa: Wo eben noch Licht war, kommt die Not und macht es dunkel (Daʿat Mikra).
-  - Mond und Sonne: Manche hören in *zar* (צַר) den Mond und in *or* (אוֹר) die Sonne, oder umgekehrt (bei Ibn Esra und Radak).
+  - Mond und Sonne: Manche hören in *zar* (צַר) den Mond und in *or* (אוֹר) die Sonne, oder umgekehrt (bei Ibn Esra).
 - *„In seinen Wolken“:* *Ba-arifeha* (בַּעֲרִיפֶיהָ) steht nur hier. Es kommt von einem Verb, das „träufeln“ heißt (Dtn 32,2). Auch in Ugarit kannte man ein ähnliches Wort für Wolke (Olam ha-Tanach). In V. 6 gaben die Wolken keinen Regen mehr. Jetzt nehmen sie auch noch das Licht.
 - *Endet das Kapitel ohne Trost?* Ja. Nach Daʿat Mikra hat der Prophet das bewusst so gelassen. Wer hört, dass alles gut ausgeht, ändert sich nicht. Einen feinen Hinweis hat Luzzatto bemerkt: Von Angst und Dunkel ist die Rede, aber nicht davon, dass der Feind Jerusalem erobert. Und so kam es. Sanherib zog wieder ab (37,36–37).
 - *Wie geht es weiter?* Noch zweimal wird es im Buch so dunkel (8,22; 9,1), und dann sieht das Volk „ein großes Licht“. Vorher aber öffnet sich ein anderer Blick. Während unten alles finster ist, sieht der Prophet einen Thron (6,1).

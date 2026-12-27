@@ -65,7 +65,7 @@ Der König ist gesund, und aus dem fernen Babel kommen Gäste mit Briefen und Ge
 - *Wer redet jetzt?* „Höre!“, *schema* (שְׁמַע). Du hast gehört, was die Gesandten sagten, und du hast selbst geredet. Nun höre, was Gott sagt (Daʿat Mikra).
   - „Der Heerscharen“, *zewaot* (צְבָאוֹת): Das Königebuch hat diesen Namen hier nicht. Daʿat Mikra hört mit, dass ein Heer kommen wird.
 - *Das Wort am Ende trifft am härtesten:* Im Hebräischen erfährt man erst ganz zum Schluss des Satzes, wohin alles gebracht wird: *Bawel* (בָּבֶל). So lange hält der Prophet den König hin, und dann nennt er den Namen seiner neuen Freunde (Daʿat Mikra).
-- *Maß für Maß:* „Es gab nichts“, *lo haja dawar* (לֹא־הָיָה דָבָר), was er nicht gezeigt hätte (V. 4). Darum gilt: „nichts bleibt übrig“, *lo jiwwater dawar* (לֹא־יִוָּתֵר דָּבָר) (Raschi, Daʿat Mikra; siehe zu 2 Kön 20,16–17). Und die Schätze der Väter gehen gleich mit. Er verliert mehr, als er selbst gesammelt hat.
+- *Maß für Maß:* „Es gab nichts“, *lo haja dawar* (לֹא־הָיָה דָבָר), was er nicht gezeigt hätte (V. 4). Darum gilt: „nichts bleibt übrig“, *lo jiwwater dawar* (לֹא־יִוָּתֵר דָּבָר) (Daʿat Mikra; siehe zu 2 Kön 20,16–17). Und die Schätze der Väter gehen gleich mit. Er verliert mehr, als er selbst gesammelt hat.
 - *Ist das Strafe oder Warnung?* Muss das Volk wegen eines Fehlers von Chiskijahu in die Verbannung?
   - Keine Strafe, sondern ein Blick voraus: So Daʿat Mikra. Der Prophet sagt nicht: *weil* du das getan hast. Er sagt: Dahin führt dieser Weg. Und so kam es. Die letzten Könige Jehudas verbündeten sich mit Ägypten gegen Babel, obwohl Jirmejahu sie warnte wie Jeschajahu den Chiskijahu. Daran ging das Land zugrunde.
   - Die Nachricht selbst ist die Strafe: So Luzzatto. Was kommt, war ohnehin beschlossen, aus anderen Gründen. Aber wer sich gerade an seinem Reichtum freute und nun erfährt, dass Fremde alles forttragen, ist genug gestraft.
@@ -81,7 +81,7 @@ Der König ist gesund, und aus dem fernen Babel kommen Gäste mit Briefen und Ge
 - *Diener oder Eunuchen?* *Sarisim* (סָרִיסִים), siehe auch zu 2 Kön 20,18.
   - Hofleute: So Olam ha-Tanach und Luzzatto. Das Wort kommt aus dem Akkadischen, „der am Haupt“ des Königs. An den Höfen Assyriens waren es hohe Beamte.
   - Eunuchen: So Alter und Beuken. Dann ist es besonders bitter. „Du wirst zeugen“, *tolid* (תּוֹלִיד), aber sie werden keine Kinder haben.
-- *An wen denkt man?* An Daniel, Chananja, Mischael und Asarja am Hof von Babel (Dan 1; Raschi, Luzzatto, Daʿat Mikra). Der Talmud streitet, was aus ihnen wurde (Sanhedrin 93b).
+- *An wen denkt man?* An Daniel, Chananja, Mischael und Asarja am Hof von Babel (Dan 1; Luzzatto, Daʿat Mikra). Der Talmud streitet, was aus ihnen wurde (Sanhedrin 93b).
   - Rav sagt: Es waren wirklich Eunuchen.
   - Rabbi Chanina sagt: Nicht sie wurden „kastriert“, sondern der Götzendienst. Er verlor in ihrer Zeit seine Kraft.
   - Auf dieselben Männer bezieht der Talmud ein späteres Wort Jeschajahus: Den Eunuchen, die Gottes Schabbate halten, verspricht er einen Namen, der besser ist als Söhne und Töchter (56,4–5). Dieser „ewige Name“ sei das Buch Daniel. So wird aus der Drohung am Ende dieses Kapitels in Kap. 56 ein Versprechen. Auch Daʿat Mikra hält es für möglich, dass beide Stellen zusammengehören.

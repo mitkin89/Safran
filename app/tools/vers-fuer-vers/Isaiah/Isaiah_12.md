@@ -15,7 +15,7 @@ Nach dem Durchzug kommt das Lied. In Kapitel 11 bahnte Gott den Heimkehrern eine
 - *Kein Triumph über den Feind:* Assyriens Untergang kommt in dem Lied gar nicht vor. Israel erzählt nur, dass Gott seinen Zorn gewendet und es gerettet hat. Wer von den Völkern das hört, darf auch für sich selbst auf Gottes Erbarmen hoffen (Beuken).
 - *Wann soll man es singen?*
   - Nach dem Untergang von Sanheribs Heer: So Luzzatto.
-  - Bei der endgültigen Erlösung: So Raschi und Radak. Auch Daʿat Mikra nennt es „das Lied der Zukunft“.
+  - Bei der endgültigen Erlösung: So Daʿat Mikra. Es nennt das Kapitel „das Lied der Zukunft“.
   - Schon jetzt: So Beuken. Der Prophet singt vor, was noch gar nicht da ist. Wer mitsingt, übt das Vertrauen ein.
 - *Wo hört man das Kapitel heute?* Viele kennen es, ohne zu wissen, woher es stammt.
   - V. 2–3 eröffnen nach aschkenasischem Brauch die Hawdala, den Abschied vom Schabbat. Wer in die neue Woche geht, sagt zuerst: „Ich vertraue und fürchte mich nicht.“ V. 2–6 stehen außerdem unter den Segensversen für den Ausgang des Schabbats (Daʿat Mikra).
@@ -26,7 +26,7 @@ Nach dem Durchzug kommt das Lied. In Kapitel 11 bahnte Gott den Heimkehrern eine
   - Das Volk Israel, das heimkehrt: So Ibn Esra und Daʿat Mikra. Es spricht mit einer Stimme.
   - Der Prophet: So Beuken und Blenkinsopp. Er singt vor, und in seinem „Ich“ haben alle Platz. Ihm selbst galt der Zorn nicht. Aber er lebte „unter einem Volk mit unreinen Lippen“ (6,5) und trug mit, was es traf.
 - *Dankt man für Zorn?* *Odecha Adonai ki anafta bi* (אוֹדְךָ יְהוָה כִּי אָנַפְתָּ בִּי) heißt wörtlich: „Ich danke dir, dass du mir gezürnt hast.“
-  - Nein, für das, was danach kam: So Ibn Esra, Radak, Luzzatto und Daʿat Mikra. *Obwohl* oder *nachdem* du zornig warst, hast du mich getröstet.
+  - Nein, für das, was danach kam: So Ibn Esra, Luzzatto und Daʿat Mikra. *Obwohl* oder *nachdem* du zornig warst, hast du mich getröstet.
   - Ja, auch für das Schwere: So Raschi. Die Verbannung hat die Schuld getilgt, und jetzt ist der Weg frei. Auch Daʿat Mikra kennt diese Lesart: Wer gerettet ist, sieht zurück und erkennt, dass sogar das Leid zu etwas gut war.
   - Ein Dorn im Fuß: Der Talmud erzählt von zwei Männern, die auf Geschäftsreise gehen wollten. Einer trat sich einen Dorn ein, musste zu Hause bleiben und schimpfte. Dann hörte er, dass das Schiff seines Gefährten gesunken war, und er begann zu danken. Darum heiße es: „Ich danke dir, dass du mir gezürnt hast“ (Nidda 31a).
 - *Hat sich der Zorn schon gewendet?* *Jaschow* (יָשֹׁב) sieht aus wie ein Wunsch: „Möge dein Zorn sich wenden!“
@@ -55,7 +55,7 @@ Dieser Satz steht zwischen den beiden Liedern. Gerade war es noch „ich“, ab 
 - *Was für ein Wasser ist das?*
   - Ein Bild für die Freude: So Ibn Esra. So wohl tut die Rettung wie Wasser einem, der fast verdurstet ist.
   - Eine Quelle, die nie versiegt: So Radak. Aus einer Zisterne schöpft man, bis sie leer ist. Aus einer Quelle, *maajan* (hier *mi-maajne*, מִמַּעַיְנֵי), kann man immer wieder schöpfen.
-  - Neue Lehre: So das Targum, Raschi und eine zweite Erklärung bei Radak. Das Targum schreibt: „Ihr werdet mit Freude neue Lehre empfangen von den Auserwählten unter den Gerechten.“ Die Lehrer sind die Quelle, die Schüler schöpfen. Raschi fügt hinzu: Im Elend von Babel hat man vieles vergessen. Wenn das Herz wieder weit wird, kommt es zurück.
+  - Neue Lehre: So das Targum und Raschi. Das Targum schreibt: „Ihr werdet mit Freude neue Lehre empfangen von den Auserwählten unter den Gerechten.“ Die Lehrer sind die Quelle, die Schüler schöpfen. Raschi fügt hinzu: Im Elend von Babel hat man vieles vergessen. Wenn das Herz wieder weit wird, kommt es zurück.
   - Wirkliches Wasser: So Daʿat Mikra. Auch wer das Bild deutet, muss sich erst die Szene vorstellen: Menschen ziehen mit Krügen zur Quelle und singen dabei. Schon im Lied Deworas erzählt man an den Schöpfstellen von Gottes Taten (Ri 5,11).
 - *Diesmal kein bitteres Wasser:* Nach dem Lied am Schilfmeer lief Israel drei Tage durch die Wüste und fand nichts zu trinken. In Mara war das Wasser bitter, und das Volk murrte (Ex 15,22–24). Auch hier folgt auf das Lied das Wasser, aber es gibt genug davon, und man schöpft es voll Freude (Daʿat Mikra).
 - *Der Gott, der Wasser ist:* „Mich haben sie verlassen, die Quelle lebendigen Wassers“, klagt Gott bei Jirmejahu (Jer 2,13; Olam ha-Tanach). In einem Land, in dem es monatelang nicht regnet, versteht das jeder.
@@ -64,11 +64,11 @@ Dieser Satz steht zwischen den beiden Liedern. Gerade war es noch „ich“, ab 
 - *Wer das Buch liest, schöpft auch:* Beuken bemerkt, dass in „Quellen der Rettung“, *mi-maajne ha-jeschua* (מִמַּעַיְנֵי הַיְשׁוּעָה), der Name Jeschajahu anklingt. Vielleicht ist auch sein Buch eine solche Quelle, zu der man immer wieder zurückkommt.
 
 **4 An jenem Tag werdet ihr sagen: „Dankt dem Ewigen, ruft seinen Namen aus! Macht unter den Völkern bekannt, was er getan hat, und erinnert daran, wie hoch sein Name ist!“**
-- *Zu wem sprechen sie?* Zueinander: So Ibn Esra und Radak. Einer feuert den anderen an. Daʿat Mikra stellt sich vor, dass sie dieses Lied beim Wasserschöpfen singen.
+- *Zu wem sprechen sie?* Zueinander: So Ibn Esra. Einer feuert den anderen an. Daʿat Mikra stellt sich vor, dass sie dieses Lied beim Wasserschöpfen singen.
 - *Der Kreis wird größer:* Zuerst sang einer („du“, V. 1), dann viele („ihr“, V. 3–4). Nun sollen die Völker davon hören (V. 4) und am Ende die ganze Erde (V. 5). So beginnt, was in 2,2–3 angekündigt war: Die Völker wollen wissen, wer dieser Gott ist (nach Beuken).
 - *Was heißt „ruft seinen Namen aus“?* *Kirʾu wi-schemo* (קִרְאוּ בִשְׁמוֹ).
   - Erzählt anderen von ihm: So eine Erklärung bei Radak. So tat es Awraham, wo er hinkam (Gen 12,8).
-  - Betet zu ihm: So das Targum und Radaks zweite Erklärung.
+  - Betet zu ihm: So das Targum.
 - *Die Taten:* *Alilotaw* (עֲלִילֹתָיו) sind Taten, die einen erschauern lassen und hinter denen ein tiefer Plan steckt (Daʿat Mikra). In diesem Buch steht das Wort nur hier, in den Psalmen öfter (Beuken).
 - *„Hoch“:* *Nisgaw* (נִשְׂגָּב) hieß es schon am Anfang: „Der Ewige allein ist erhaben an jenem Tag“ (2,11.17). Dort mussten sich dabei alle Stolzen ducken. Hier ist derselbe Satz Grund zur Freude (nach Beuken). Luzzatto versteht das Wort so: Keine Macht kann vor ihm bestehen. Das hatte man an Assyrien gesehen.
 - *Eine andere Lesart:* In der großen Jesajarolle und in der Septuaginta bleibt es auch hier bei der Einzahl: „*Du* wirst sagen an jenem Tag“ (Septuaginta: ἐρεῖς ἐν τῇ ἡμέρᾳ ἐκείνῃ).
@@ -83,7 +83,7 @@ Dieser Satz steht zwischen den beiden Liedern. Gerade war es noch „ich“, ab 
 - *Wer ist die „Bewohnerin Zions“?* *Joschewet Zijon* (יוֹשֶׁבֶת צִיּוֹן) ist weiblich. Gemeint ist die ganze Gemeinde, die in Zion lebt (Daʿat Mikra). Vielleicht sind auch wirklich die Frauen Zions gemeint, denn sie zogen an Freudentagen singend und tanzend hinaus (eine weitere Erklärung bei Daʿat Mikra).
 - *Derselbe Ruf, umgekehrt:* Kurz vorher hieß es zu einem Dorf auf dem Weg des feindlichen Heeres: „Schrei gellend!“, *zahali kolech* (צַהֲלִי קוֹלֵךְ, 10,30). Das war ein Angstschrei. Jetzt steht dasselbe Wort, *zahali* (צַהֲלִי), für lauten Jubel. Daʿat Mikra zählt es zu den Wörtern, die Kapitel 10 bis 12 zusammenhalten.
 - *Zion als Frau:* Nach der ganzen Erde kehrt der Blick zu einer einzigen Stadt zurück. Später soll sie noch einmal jubeln, *we-zahali* (וְצַהֲלִי, 54,1): die Verlassene, die plötzlich viele Kinder hat. Zu diesem Bogen siehe 7,14.
-- *Warum „in deiner Mitte“?* Die Welt soll es wissen, aber Zion hat ihn bei sich (Daʿat Mikra, Beuken). Radak denkt an die Wunder, durch die Gottes Name dort groß wurde.
+- *Warum „in deiner Mitte“?* Die Welt soll es wissen, aber Zion hat ihn bei sich (Daʿat Mikra, Beuken).
   - Eine alte Drohung ist aufgehoben: Nach dem Goldenen Kalb hatte Gott gesagt: „Ich ziehe nicht in deiner Mitte hinauf“, *be-kirbecha* (בְּקִרְבְּךָ, Ex 33,3). Jetzt ist er „in deiner Mitte“, *be-kirbech* (בְּקִרְבֵּךְ; Daʿat Mikra).
   - Zwei Wörter mit Abstand: Der „Heilige“ ist der ganz Andere. Schon der Ruf der Serafim ließ die Schwellen beben (6,3–4). Und gerade er wohnt „in deiner Mitte“, *be-kirbech* (בְּקִרְבֵּךְ).
 - *Wer ist am Ende groß?* Kapitel 11 begann mit einem Menschen, auf dem Gottes Geist ruht. Aber der letzte Satz sagt nicht: Groß ist der König. Er sagt: Groß ist der Heilige Israels, *kedosch Jisrael* (קְדוֹשׁ יִשְׂרָאֵל). Wahre Größe gehört Gott und nicht einem Menschen aus Fleisch und Blut (Daʿat Mikra).
