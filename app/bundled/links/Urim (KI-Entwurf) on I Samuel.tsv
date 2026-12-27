@@ -3977,13 +3977,6 @@
 31:13	I Samuel 31:2	reference	Tanakh
 31:13	I Samuel 2:7	reference	Tanakh
 31:13	I Samuel 2:4	reference	Tanakh
-22:17	Mishnah Sanhedrin 10:2	reference	Mishnah
-22:18	Mishnah Sanhedrin 10:2	reference	Mishnah
-24:11	Mishnah Sukkah 5:4	reference	Mishnah
-24:12	Mishnah Peah 1:1	reference	Mishnah
-25:30	Mishnah Sanhedrin 2:3	reference	Mishnah
-25:32	Mishnah Sanhedrin 2:3	reference	Mishnah
-30:20	Mishnah Sanhedrin 2:5	reference	Mishnah
 1:1	I Samuel 28:24	reference	Tanakh
 1:1	I Samuel 31:11-13	reference	Tanakh
 1:1	I Samuel 9:24	reference	Tanakh
@@ -4080,7 +4073,6 @@
 12:22	Numbers 14:15-16	reference	Tanakh
 12:22	Ezekiel 20:9	reference	Tanakh
 12:22	Ezekiel 20:22	reference	Tanakh
-13:1	Mishnah Bikkurim 3:3	reference	Mishnah
 13:2	Isaiah 10:28	reference	Tanakh
 13:2	Ezra 2:27	reference	Tanakh
 13:2	The Book of Maccabees I 9:73	reference	Second Temple
@@ -4261,3 +4253,106 @@
 30:14	Joshua 15:27	reference	Tanakh
 30:26	II Samuel 2:4	reference	Tanakh
 31:13	I Samuel 10:10	reference	Tanakh
+1:9	Mishnah Zevachim 14:6	reference	Mishnah
+3:10	Shemot Rabbah 16:4	reference	Midrash
+4:20	Bereshit Rabbah 82:7	reference	Midrash
+6:1	Bereshit Rabbah 54	reference	Midrash
+9:1	Vayikra Rabbah 9:2	reference	Midrash
+10:1	Bereshit Rabbah 70	reference	Midrash
+11:11	Bereshit Rabbah 48:8	reference	Midrash
+12:2	Pirkei Avot 5:21	reference	Mishnah
+12:3	Bamidbar Rabbah 18:10	reference	Midrash
+13:1	Jerusalem Talmud Bikkurim 3:3	reference	Andere
+13:2	Mishnah Menachot 8:1	reference	Mishnah
+13:12	Shemot Rabbah 43:3	reference	Midrash
+14:33	Vayikra Rabbah 25:8	reference	Midrash
+15:9	Kohelet Rabbah 7:16	reference	Midrash
+16:12	Bereshit Rabbah 63:8	reference	Midrash
+16:14	Bereshit Rabbah 58:2	reference	Midrash
+16:14	Vayikra Rabbah 26:7	reference	Midrash
+17:37	Vayikra Rabbah 26:9	reference	Midrash
+18:1	Pirkei Avot 5:16	reference	Mishnah
+19:20	Bamidbar Rabbah 10:5	reference	Midrash
+20:17	Pirkei Avot 5:16	reference	Mishnah
+22:4	Bamidbar Rabbah 14:1	reference	Midrash
+22:11	I Samuel 2:27-36	reference	Tanakh
+22:19	Vayikra Rabbah 26:7	reference	Midrash
+25:44	Bereshit Rabbah 32:1	reference	Midrash
+26:10	Vayikra Rabbah 23:11	reference	Midrash
+28:7	Vayikra Rabbah 26:7	reference	Midrash
+28:8	Vayikra Rabbah 26:7	reference	Midrash
+28:10	Vayikra Rabbah 26:7	reference	Midrash
+28:12	Vayikra Rabbah 26:7	reference	Midrash
+28:14	Vayikra Rabbah 26:7	reference	Midrash
+28:15	Vayikra Rabbah 26:7	reference	Midrash
+28:17	Vayikra Rabbah 26:7	reference	Midrash
+28:18	Vayikra Rabbah 26:7	reference	Midrash
+28:19	Vayikra Rabbah 26:7	reference	Midrash
+28:25	Vayikra Rabbah 26:7	reference	Midrash
+30:6	Vayikra Rabbah 21:3	reference	Midrash
+30:17	Vayikra Rabbah 21:3	reference	Midrash
+30:17	Bereshit Rabbah 78:15	reference	Midrash
+30:25	Bereshit Rabbah 43:9	reference	Midrash
+31:4	Bereshit Rabbah 34:13	reference	Midrash
+31:4	Vayikra Rabbah 26:7	reference	Midrash
+31:13	Vayikra Rabbah 26:7	reference	Midrash
+1:1	Bava Batra 14b	reference	Andere
+1:3	Shevuot 35b	reference	Andere
+1:6	Bava Batra 16a	reference	Andere
+1:10	Berakhot 31b	reference	Talmud
+1:11	Berakhot 31b	reference	Talmud
+1:12	Berakhot 31a	reference	Talmud
+1:14	Berakhot 31b	reference	Talmud
+1:15	Berakhot 31b	reference	Talmud
+1:17	Berakhot 31b	reference	Talmud
+1:22	Ketubot 60a	reference	Talmud
+1:25	Berakhot 31b	reference	Talmud
+1:26	Berakhot 31b	reference	Talmud
+2:7	Berakhot 29a	reference	Talmud
+4:19	Bekhorot 45a	reference	Andere
+4:21	Zevachim 118b	reference	Andere
+6:12	Avodah Zarah 24b	reference	Andere
+7:9	Avodah Zarah 24b	reference	Andere
+7:17	Berakhot 10b	reference	Talmud
+9:9	Bava Batra 15a	reference	Andere
+9:12	Berakhot 48b	reference	Talmud
+9:24	Avodah Zarah 25a	reference	Andere
+11:11	Berakhot 3b	reference	Talmud
+12:23	Berakhot 12b	reference	Talmud
+14:32	Zevachim 120a	reference	Andere
+15:10	Berakhot 31b	reference	Talmud
+16:2	Pesachim 8b	reference	Andere
+16:2	Yevamot 65b	reference	Andere
+16:7	Pesachim 66b	reference	Andere
+16:14	Bava Batra 16b	reference	Andere
+17:38	Yevamot 76b	reference	Andere
+17:55	Yevamot 76b	reference	Andere
+17:56	Yevamot 76b	reference	Andere
+18:19	Pesachim 68a	reference	Andere
+19:18	Zevachim 54b	reference	Andere
+20:11	Berakhot 8b	reference	Talmud
+20:26	Pesachim 3a	reference	Andere
+21:11	Bava Batra 16b	reference	Andere
+22:19	Bava Batra 16b	reference	Andere
+22:19	Yevamot 78b	reference	Andere
+22:19	Zevachim 118b	reference	Andere
+23:1	Eruvin 45a	reference	Andere
+23:2	Eruvin 45a	reference	Andere
+23:17	Bava Metzia 84b	reference	Talmud
+24:4	Berakhot 62b	reference	Talmud
+24:6	Berakhot 62b	reference	Talmud
+24:11	Berakhot 62b	reference	Talmud
+25:38	Bava Metzia 30b	reference	Talmud
+26:6	Berakhot 62b	reference	Talmud
+26:16	Berakhot 56a	reference	Talmud
+26:19	Berakhot 62b	reference	Talmud
+26:19	Ketubot 110b	reference	Talmud
+27:7	Ketubot 57b	reference	Talmud
+28:15	Berakhot 12b	reference	Talmud
+28:18	Bava Batra 16b	reference	Andere
+28:19	Berakhot 12b	reference	Talmud
+28:19	Eruvin 53b	reference	Andere
+29:7	Berakhot 64a	reference	Talmud
+31:12	Avodah Zarah 11a	reference	Andere
+31:13	Berakhot 12b	reference	Talmud
+31:13	Eruvin 53b	reference	Andere

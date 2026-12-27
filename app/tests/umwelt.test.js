@@ -22,6 +22,10 @@ test('Namen in „Urim“: vorhandene COS-Nummern, je Absatz einmal, nur mit pas
   assert.deepEqual(run('Hammurabi eroberte Mari.'), []); assert.deepEqual(run('von Mescha bis Sefar'), []);
   assert.deepEqual(run('König Mescha von Moab'), ['2.23']);
   assert.deepEqual(run('in den Ächtungstexten (Kitchen)'), ['1.32']); assert.deepEqual(run('eine Festung bei Jawne-Jam'), ['3.41']); assert.deepEqual(run('Papyrus Anastasi III und VI'), ['3.3']); assert.deepEqual(run('Achiram, Sohn Binjamins'), []);
+  assert.deepEqual(run('In den hethitischen Staatsverträgen und in hethitischen Verträgen'), ['2.17B']); assert.deepEqual(run('Ein hethitischer Vertrag (Tudchalija IV. mit Ulmi-Teschup)'), []);
+  assert.deepEqual(run('In Ugarit wird der Palast des Wettergottes aus Gold gebaut'), ['1.86']); assert.deepEqual(run('In Ugarit kennt man Befehlshaber über tausend'), []);
+  assert.deepEqual(run('Auch phönizische und ammonitische Inschriften kennen die Wendung'), []); assert.deepEqual(run('Eine ammonitische Inschrift spricht vom König'), ['2.25']);
+  assert.deepEqual(run('Meldung: Ein Grenzbeamter habe edomitische Hirten eingelassen'), ['3.5']); assert.deepEqual(run('Der Stein von Kurkh'), ['2.113A']);
 });
 test('Bilder: Datei, Quelle und Absatz vorhanden, jede fremde Lizenz mit Link', () => {
   for (const [b, chs] of Object.entries(window.VFV_BILDER)) for (const [c, ps] of Object.entries(chs)) {

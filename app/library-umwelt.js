@@ -5,17 +5,29 @@ window.LibraryUmwelt = (() => {
 const ANET = /\bANET(?:S|[²³]|[23](?=[\s,]))?[,:]?\s*(?:(?:pp?|S)\.\s*)?(\d{1,3})(?!\d)[a-dA-D]?(?:\s*[-–]\s*(\d{1,3})(?!\d))?/g, COS = /\bCOS\s+(?:(\d)\.(\d{1,3}[A-Z]?)|(I{1,3}|IV)[,:]?\s*(?:Nr\.|no\.)\s*(\d{1,3}[A-Z]?))(?![\d])/g;
 // [Muster, COS-Nummer, Bedingung für den Absatz]: ohne Bedingung ist der Name eindeutig
 const LAW = /§|Gesetz|Kodex|Recht/, NAMES = [
-  [/Enuma Elisch/, '1.111'], [/Gilgamesch/, '1.132'], [/Atrahasis/, '1.130'], [/Adapa/, '1.129'], [/Aqhat/, '1.103'], [/\bKeret\b/, '1.102'], [/Baal-Epos/, '1.86'],
+  [/Enuma Elisch/, '1.111'], [/Gilgamesch/, '1.132'], [/Atrahasis/, '1.130'], [/Adapa/, '1.129'], [/A[qk]hat/, '1.103'], [/\bKeret\b/, '1.102'], [/Baal-Epos/, '1.86'],
   [/Hammurabis?\b/, '2.131', LAW], [/Eschnunna/, '2.130', LAW], [/Lipit-Ischtar/, '2.154', LAW], [/Ur-Nammu/, '2.153', LAW], [/hethitische[nrs]? (?:Gesetz|Recht)\w*/i, '2.19'], [/mittelassyrische[nrsm]? (?:Gesetz|Recht)\w*/i, '2.132'],
-  [/Mescha\b/, '2.23', /Moab/], [/Schiloach-(?:Tunnel|Inschrift)|Siloam/, '2.28'], [/Kalender von Geser/, '2.85'], [/Kuntillet Adschrud/, '2.47A', /Inschrift|Krug|Krüge|segne/], [/Ketef Hinnom/, '2.83'], [/Deir Alla/, '2.27', /Bile?am/], [/Tel Dan/, '2.39', /Inschrift|Stele/],
-  [/Kadesch-Gedicht/, '2.5A'], [/Merenptahs?/, '2.6', /Stele|Inschrift|Siegesinschrift/], [/Sinuhe/, '1.38'], [/zwei Brüdern/, '1.40', /ägypt/i], [/Amenemope/, '1.47'], [/Anastasi VI\b/, '3.5'], [/Anastasi V\b/, '3.4'], [/Hymnus an den Sonnengott/, '1.28', /Echnaton|Aton\b|einen Nil/],
+  [/Mescha\b/, '2.23', /Moab/], [/Schiloach-(?:Tunnel|Inschrift)|Siloa(?:m|h-Tunnel)/, '2.28'], [/Kalender von Geser/, '2.85'], [/Kuntillet Adschrud/, '2.47A', /Inschrift|Krug|Krüge|segne/], [/Ketef Hinnom/, '2.83'], [/Deir Alla/, '2.27', /Bile?am/], [/Tel Dan/, '2.39', /Inschrift|Stele/],
+  [/Kadesch-Gedicht/, '2.5A'], [/Merenptahs?/, '2.6', /Stele|Inschrift/i], [/Sinuhe/, '1.38'], [/zwei Brüdern/, '1.40', /ägypt/i], [/Amenemope/, '1.47'], [/Anastasi VI\b/, '3.5'], [/Anastasi V\b/, '3.4'], [/Hymnus an den Sonnengott/, '1.28', /Echnaton|Aton\b|einen Nil/],
   [/Sfire/, '2.82'], [/Asarhaddons? /, '4.36', /Vertr[aä]g/], [/Assurniraris/, '4.34', /Vertr[aä]g/], [/Idrimi/, '1.148'], [/Mursilis?/, '1.60', /Gebet|Pest|Seuche/], [/Sargons? von Akkad/, '1.133', /Korb|Körbchen|Kästchen|Schilf/], [/Mutter des babylonischen Königs Nabonid/, '1.147'], [/assyrische[nr]? Königsliste/i, '1.135'], [/Ja[vw]ne-Jam|Mezad Chascha[vw]jahu/, '3.41'],
   [/Ächtungstexten?/, '1.32'], [/Sanehat/, '1.38'], [/Neferti\b/, '1.45'], [/Anastasi III\b/, '3.3'], [/Anastasi I\b/, '3.2'], [/Totenbuchs?\b/, '2.12', /125|beteuert/], [/Hymnus auf den Sonnengott Schamasch/, '1.117'],
   [/Schöpfungsepos/, '1.111', /babylonisch/i], [/Enmerkar\b/, '1.170', /Aratta/], [/Urukaginas?\b/, '2.152'], [/Edikts? (?:des (?:babylonischen )?Königs )?Ammisaduqas?/, '2.134'], [/Nabonid\b/, '2.123A', /Haran/],
   [/Hohepriesterin/, '1.122', /Emar/], [/hethitische Dienstanweisung/, '1.83'], [/hethitisches Ritual, das eine Gottheit in ihr neues Heiligtum/, '1.70'], [/Kurunta\b/, '2.18'],
   [/Karatepe/, '2.31'], [/Zakkurs?\b/, '2.35'], [/Achirams?\b/, '2.55', /Byblos|Inschrift/], [/Panammuwas?\b/, '2.37', /siebzig|Bar-Zur/], [/Jaudi\b/, '2.37', /siebzig/], [/Arslan Tasch/, '2.86', /Amulett|Dämon|phönizischen Inschrift/],
   [/(?:Brief|Keilschrifttext) aus Taanach/, '4.79A', /Vorzeichen|Finger/], [/Keilschrifttext aus Taanach/, '4.79D', /Bewaffnete/], [/Opferliste aus Marseille/, '1.98'],
-  [/Abdi-Cheba/, '3.92A', /Amarna|Brief/], [/Labaja/, '3.92G', /Amarna|Brief/], [/hethitischen Verträgen/, '2.17B'],
+  [/Abdi-Cheba/, '3.92A', /Amarna|Brief/], [/Labaja/, '3.92G', /Amarna|Brief/], [/hethitische[nrs]? (?:Staats)?[Vv]ertr[äa]ge?[ns]?\b(?! \(Tud)/i, '2.17B'],
+  // weitere Texte, auf die Sarna, Kitchen, Olam ha-Tanach u. a. anspielen, ohne den üblichen Namen zu nennen: Umschreibung + Bedingung
+  [/Merikare/, '1.35'], [/Ptah von Memphis/, '1.15'], [/Mahnworten?“/, '1.42', /ägyptisch/], [/Elkunirsa/, '1.55'], [/Telipinu/, '1.76'], [/Hattusili III\./, '1.77', /Traum|Träume/], [/Mursili II\./, '2.16', /Feldzüge/],
+  [/Emar/, '1.123', /alle sieben Jahre|salbte man bei Festen Steine/], [/hethitische Anweisungen an Tempelleute/, '1.83'], [/babylonische Chronik/, '1.137'], [/Gudeas?\b/, '2.155', /Tempel|Bauinschrift/],
+  [/Eschmunasars?/, '2.57'], [/Tabnit/, '2.56'], [/Kilamuwa/, '2.30'], [/Asitawadda/, '2.31'], [/phönizische/i, '2.31', /Schöpfer der Erde/], [/Jehawmilk/, '2.32'], [/Jechimilk/, '2.29'], [/Bar-Hadad/, '2.33', /Stele/],
+  [/Tell Fecherije/, '2.34'], [/assyrisch-aramäischen Inschrift/, '2.34'], [/ammonitischen? Inschrift(?![\p{L}])/iu, '2.25'], [/Inschrift aus (?:der Philisterstadt )?Ekron/, '2.42'], [/Inschrift/, '2.42', /Ekron ist (?:durch|nach) einer? Inschrift/],
+  [/Granatapfel/, '2.48', /Elfenbein im Israel-Museum|Inschrift auf dem Granatapfel/], [/aramäischer Vertrag aus dem 8\.|Vertragsinschrift des 8\./, '2.82'], [/aramäischen Brief von 419 v\./, '3.46'],
+  [/Stein von Kurkh/, '2.113A'], [/Salmanassar III\./, '2.113A', /Achaw, den Israeliten|Waffen im Meer/], [/Salmanassar III\./, '2.113C', /Hasaël/], [/assyrische Darstellung/, '2.113F', /Jehu/], [/Sanherib/, '2.119B', /König von Aschkelon/], [/assyrischer Text/, '2.119D', /Aseka/], [/Sargons II\./, '4.42', /Wettergott Adad/],
+  [/Thutmosis III\./, '2.2B', /Sternschnuppe/], [/Thutmosis III\./, '2.2A', /Megiddo|Lederrolle/], [/Schlacht (?:bei|von) Kadesch/, '2.5B'],
+  [/ägyptischen Liste semitischer Sklaven|Papyrus aus dem 18\. Jahrhundert v\./, '3.11'], [/ägyptischer Papyrus/, '3.5', /Hirten aus Edom/], [/Grenzbeamter/, '3.5', /edomitische Hirten/], [/Hirten aus Edom ins Nildelta/, '3.5'],
+  [/ägyptischen Brief/, '3.4', /entlaufene Sklaven/], [/ägyptischer Papyrus/, '3.4', /zwei Sklaven/], [/Arad/, '3.43A', /Kittäer/], [/Arad/, '3.43K', /Kina stehen|„Anhöhe“/], [/EA 185/, '4.84'],
+  [/ägyptischen? Texten? des (?:19\.|frühen 2\.)/i, '1.32'],
+  [/Ugarit/, '1.103', /keinen Tau und keinen Regen/], [/Ugarits?/, '1.86', /Anat vernichtet|sechs Tage lang|Haus(?:es)? für Baal|Baal habe kein Haus|Baals Palast|Boten des Meeresgottes|Bote Baals|Baal in die Unterwelt|Baal ist tot|toten Baal|El um Baal|Sohn Baal tot|graues Haar|ewiges Königtum|Baal-Dichtung|Baals heiliger Berg|Baal den Berg Zafon|Stimme in den Wolken|deinen Feind, Baal|Palast des (?:Wettergottes|Baal)|Honig fließen|Wolkenreiter|„Fürst Meer“|Blut ihrer Feinde|Athtar|gegen den Meergott|Wo ist der Fürst|Köpfe und Hände|Baal die Erde|die Feinde Baals|Götterfamilie siebzig Söhne|der seine Stimme erhebt/],
 ];
 const ROMAN = { I: 1, II: 2, III: 3, IV: 4 };
 const spans = s => [...String(s || '').matchAll(/(\d+)(?:\s*-\s*(\d+))?/g)].map(m => [+m[1], +(m[2] || m[1])]);

@@ -162,6 +162,9 @@ const RAB_RE = new RegExp('(?<![\\p{L}\\d])(Gen|Ex|Lev|Num|Dt|Deut|Ḳoh|Koh|Thr
 // Bavli-Blattangaben in deutscher/älterer Schreibweise („Sanh. 98a“, „Bab. mez. 96 a“, „Baba bathra 133 b“, „Rosch Hasch. 17a“) und Folgeblätter („bKidd 13ᵃ. 22ᵇ. 25ᵇ. 28ᵃᵇ“)
 const TRF = {};
 const tf = (t, keys) => keys.split('|').forEach(k => { TRF[k.replace(/[\s.]/g, '')] = t; });
+// Schreibweise der Kommentare „Urim“ und „Tummim“
+tf('Berakhot', 'berachot'); tf('Eruvin', 'eruvin|eruwin'); tf('Pesachim', 'pessachim'); tf('Yevamot', 'jevamot|jewamot'); tf('Ketubot', 'ketubbot|ketubot'); tf('Bava Kamma', 'bava kamma|bawa kamma'); tf('Bava Metzia', 'bava mezia|bawa mezia'); tf('Bava Batra', 'bava batra|bawa batra');
+tf('Avodah Zarah', 'avoda sara|awoda sara'); tf('Zevachim', 'sevachim|sewachim'); tf('Shevuot', 'schevuot|schewuot'); tf('Bekhorot', 'bechorot'); tf('Keritot', 'keritot'); tf('Horayot', 'horajot'); tf('Temurah', 'temura'); tf('Meilah', 'meila'); tf('Niddah', 'nidda'); tf('Beitzah', 'beiza|bejza');
 tf('Berakhot', 'berachoth|berakhot|brakhot|berakoth|ber|berach|berakh|brachoth'); tf('Shabbat', 'sabb|sabbath|sabbat|schabbat|schab|shabbat|sab');
 tf('Eruvin', 'erub|erubh|erubin|erubhin|eruw'); tf('Pesachim', 'pes|pesach|pesachim|pesakh'); tf('Yoma', 'joma|yoma|jom'); tf('Sukkah', 'sukka|sukkah|suk|succa');
 tf('Beitzah', 'beza|bez|beitzah|jom tob'); tf('Rosh Hashanah', 'rosch hasch|rosch haschana|rh|r h|rosh hashanah'); tf('Taanit', 'taan|thaan|taanit|thaanith|taanith');
@@ -300,7 +303,7 @@ function mekhilta(text, matches) {
 // (Kapitel/Halacha-Zahl nach der Kaufmann-Mischna); nicht nach „jer.“, „Tos.“, „b.“, „r.“ usw. (dann ist es Jeruschalmi, Tosefta, Talmud oder Midrasch)
 const MSHAPE = {"Arakhin":[4,6,5,4,6,5,5,7,8],"Avodah Zarah":[9,7,10,12,12],"Bava Batra":[6,14,8,9,11,8,4,8,10,8],"Bava Kamma":[4,6,11,9,7,6,7,7,12,10],"Bava Metzia":[8,11,12,12,11,8,11,9,13,6],"Beitzah":[10,10,8,7,7],"Bekhorot":[7,9,4,10,6,12,7,10,8],"Berakhot":[5,8,6,7,5,8,5,8,5],"Bikkurim":[11,11,12,5],"Chagigah":[8,7,8],"Challah":[9,8,10,11],"Chullin":[7,10,7,7,5,7,6,6,8,4,2,5],"Demai":[4,5,6,7,11,12,8],"Eduyot":[14,10,12,12,7,3,9,7],"Eruvin":[10,6,9,11,9,10,11,11,4,15],"Gittin":[6,7,8,9,9,7,9,10,10],"Horayot":[5,7,8],"Kelim":[9,8,8,4,11,4,6,11,8,8,9,8,8,8,6,8,17,9,10,7,3,10,5,17,9,9,12,10,8,4],"Keritot":[7,6,10,3,8,9],"Ketubot":[10,10,9,12,9,7,10,8,9,6,6,4,11],"Kiddushin":[10,10,13,14],"Kilayim":[9,11,7,9,8,9,8,6,10],"Kinnim":[4,5,6],"Maaser Sheni":[7,10,13,12,15],"Maasrot":[8,8,10,6,8],"Makhshirin":[6,11,8,10,11,8],"Makkot":[10,8,16],"Megillah":[11,6,6,10],"Meilah":[4,9,8,6,5,6],"Menachot":[4,5,7,5,9,7,6,7,9,9,9,5,11],"Middot":[9,6,8,7,4],"Mikvaot":[8,10,4,5,6,11,7,5,7,8],"Moed Katan":[10,5,9],"Nazir":[7,10,7,7,7,11,4,2,5],"Nedarim":[4,5,11,8,6,10,9,7,10,8,12],"Negaim":[6,5,8,11,5,8,5,10,3,10,12,7,12,13],"Niddah":[7,7,7,7,9,14,5,4,11,8],"Oholot":[8,7,7,3,7,7,6,6,16,7,9,8,6,7,10,5,5,10],"Oktzin":[6,10,12],"Orlah":[9,17,9],"Parah":[4,5,11,4,9,5,12,11,9,6,9,11],"Peah":[6,8,8,11,8,11,8,9],"Pesachim":[7,8,8,9,10,6,13,8,11,9],"Rosh Hashanah":[9,9,8,9],"Sanhedrin":[6,5,8,5,5,6,11,7,6,6,6],"Shabbat":[11,7,6,2,4,10,4,7,7,6,6,6,7,4,3,8,8,3,6,5,3,6,5,5],"Shekalim":[7,5,4,9,6,6,7,8],"Sheviit":[8,10,10,10,9,6,7,11,9,9],"Shevuot":[7,5,11,13,5,7,8,6],"Sotah":[9,6,8,5,5,4,8,7,15],"Sukkah":[11,9,15,10,8],"Tahorot":[9,8,8,13,9,10,9,9,9,8],"Tamid":[4,5,9,3,6,3,4],"Temurah":[6,3,5,4,6,5,6],"Terumot":[10,6,9,13,9,6,7,12,7,12,10],"Tevul Yom":[5,8,6,7],"Yadayim":[5,4,5,8],"Yevamot":[4,10,10,13,6,6,6,6,6,9,7,6,13,9,10,7],"Yoma":[8,7,11,6,7,8,5,9],"Zavim":[6,4,3,7,12],"Zevachim":[4,5,6,6,8,7,6,12,7,8,8,6,8,10],"Avot":[18,16,16,22,23,11],"Taanit":[7,10,9,8]};
 const MKEY = {};
-Object.entries({ 'Berakhot': 'ber|berach|berachoth|berachot|berakhot|brachoth|berakh', 'Peah': 'pea|peah', 'Demai': 'demai|dem', 'Kilayim': 'kil|kilaj|kilajim|kilaim|kilaïm', 'Sheviit': 'schebi|schebiith|schebiit|sebiith|schebiʿith|sebiʿith', 'Terumot': 'ter|terum|terumoth', 'Maasrot': 'maas|maasr|maaseroth', 'Challah': 'chal|challa|challah', 'Orlah': 'orl|orla', 'Bikkurim': 'bikk|bikkurim|bik', 'Shabbat': 'sabb|sab|schabb|schab|sabbath|schabbat', 'Eruvin': 'erub|erubin|erubh', 'Pesachim': 'pes|pesach|pesachim', 'Shekalim': 'schek|schekal|sekal|schekalim', 'Yoma': 'joma|jom', 'Sukkah': 'succa|sukka|suk|sukkah', 'Beitzah': 'bez|beza', 'Rosh Hashanah': 'rosch haschana|rosch hasch|roschhasch', 'Taanit': 'taan|taanit|taanith|thaan', 'Megillah': 'meg|megilla|megill', 'Moed Katan': 'moed katan|moed kat', 'Chagigah': 'chag|chagiga|chagig', 'Yevamot': 'jeb|jebam|jebamoth', 'Ketubot': 'keth|ket|kethub|ketub|kethuboth', 'Nedarim': 'ned|nedar|nedarim', 'Nazir': 'nasir|naz|nazir', 'Sotah': 'sota|sotah', 'Gittin': 'git|gitt|gittin', 'Kiddushin': 'kid|kidd|kidduschin|kiddusch|kiduschin', 'Bava Kamma': 'baba kamma|baba kama|b kamma|bab kam|b kam|b k', 'Bava Metzia': 'baba mezia|bab mez|b mez|b m', 'Bava Batra': 'baba bathra|bab bath|b bath|b b', 'Sanhedrin': 'sanh|sanhedr|sanhedrin|sanhed|synh|synhedrin', 'Makkot': 'makk|makkoth', 'Shevuot': 'schebu|schebuoth', 'Eduyot': 'edij|eduj|edujoth', 'Avot': 'aboth|abot|awot', 'Avodah Zarah': 'aboda sara|abod sar|abod zar|ab zar|ab sar', 'Horayot': 'horaj|horajoth', 'Zevachim': 'sebach|zebach|sebachim', 'Menachot': 'menach|menachoth', 'Chullin': 'chul|chull|chullin', 'Bekhorot': 'bech|bechor|bechoroth', 'Arakhin': 'arach|arachin|erachin', 'Temurah': 'tem|temura', 'Keritot': 'ker|kerith|kerithoth', 'Meilah': 'meil|meila', 'Tamid': 'tamid', 'Middot': 'midd|middoth|midoth', 'Kinnim': 'kinnim', 'Kelim': 'kel|kelim', 'Oholot': 'ohol|ohal|oholoth|ahil|ahiloth', 'Negaim': 'neg|negaim', 'Parah': 'para|parah', 'Tahorot': 'toh|tohar|toharoth', 'Mikvaot': 'mikw|mikwaoth|mikwaot', 'Niddah': 'nid|nidda|niddah', 'Makhshirin': 'machsch|machschirin|makhs|makhsch', 'Zavim': 'zab|zabim', 'Yadayim': 'jad|jadaim|jadajim', 'Oktzin': 'ukz|ukzin' }).forEach(([t, ks]) => ks.split('|').forEach(k => { MKEY[k.replace(/[\s.]/g, '')] = t; }));
+Object.entries({ 'Maaser Sheni': 'maaser scheni', 'Berakhot': 'berachot|ber|berach|berachoth|berachot|berakhot|brachoth|berakh', 'Peah': 'pea|peah', 'Demai': 'demai|dem', 'Kilayim': 'kil|kilaj|kilajim|kilaim|kilaïm', 'Sheviit': 'schewiit|schebi|schebiith|schebiit|sebiith|schebiʿith|sebiʿith', 'Terumot': 'terumot|ter|terum|terumoth', 'Maasrot': 'maasrot|maas|maasr|maaseroth', 'Challah': 'chal|challa|challah', 'Orlah': 'orl|orla', 'Bikkurim': 'bikk|bikkurim|bik', 'Shabbat': 'sabb|sab|schabb|schab|sabbath|schabbat', 'Eruvin': 'eruvin|eruwin|erub|erubin|erubh', 'Pesachim': 'pessachim|pes|pesach|pesachim', 'Shekalim': 'schek|schekal|sekal|schekalim', 'Yoma': 'joma|jom', 'Sukkah': 'succa|sukka|suk|sukkah', 'Beitzah': 'bez|beza', 'Rosh Hashanah': 'rosch haschana|rosch hasch|roschhasch', 'Taanit': 'taan|taanit|taanith|thaan', 'Megillah': 'meg|megilla|megill', 'Moed Katan': 'moed katan|moed kat', 'Chagigah': 'chag|chagiga|chagig', 'Yevamot': 'jevamot|jewamot|jeb|jebam|jebamoth', 'Ketubot': 'ketubbot|ketubot|keth|ket|kethub|ketub|kethuboth', 'Nedarim': 'ned|nedar|nedarim', 'Nazir': 'nasir|naz|nazir', 'Sotah': 'sota|sotah', 'Gittin': 'git|gitt|gittin', 'Kiddushin': 'kid|kidd|kidduschin|kiddusch|kiduschin', 'Bava Kamma': 'bava kamma|bawa kamma|baba kamma|baba kama|b kamma|bab kam|b kam|b k', 'Bava Metzia': 'bava mezia|bawa mezia|baba mezia|bab mez|b mez|b m', 'Bava Batra': 'bava batra|bawa batra|baba bathra|bab bath|b bath|b b', 'Sanhedrin': 'sanh|sanhedr|sanhedrin|sanhed|synh|synhedrin', 'Makkot': 'makkot|makk|makkoth', 'Shevuot': 'schewuot|schevuot|schebu|schebuoth', 'Eduyot': 'edujot|edij|eduj|edujoth', 'Avot': 'avot|aboth|abot|awot', 'Avodah Zarah': 'avoda sara|awoda sara|aboda sara|abod sar|abod zar|ab zar|ab sar', 'Horayot': 'horaj|horajoth', 'Zevachim': 'sevachim|sewachim|sebach|zebach|sebachim', 'Menachot': 'menachot|menach|menachoth', 'Chullin': 'chul|chull|chullin', 'Bekhorot': 'bechorot|bech|bechor|bechoroth', 'Arakhin': 'arach|arachin|erachin', 'Temurah': 'tem|temura', 'Keritot': 'keritot|ker|kerith|kerithoth', 'Meilah': 'meil|meila', 'Tamid': 'tamid', 'Middot': 'middot|midd|middoth|midoth', 'Kinnim': 'kinnim', 'Kelim': 'kel|kelim', 'Oholot': 'oholot|ohalot|ohol|ohal|oholoth|ahil|ahiloth', 'Negaim': 'neg|negaim', 'Parah': 'para|parah', 'Tahorot': 'toharot|toh|tohar|toharoth', 'Mikvaot': 'mikw|mikwaoth|mikwaot', 'Niddah': 'nid|nidda|niddah', 'Makhshirin': 'machsch|machschirin|makhs|makhsch', 'Zavim': 'zab|zabim', 'Yadayim': 'jad|jadaim|jadajim', 'Oktzin': 'ukz|ukzin' }).forEach(([t, ks]) => ks.split('|').forEach(k => { MKEY[k.replace(/[\s.]/g, '')] = t; }));
 const misTitle = t => (t === 'Avot' ? 'Pirkei Avot' : t === 'Taanit' ? "Mishnah Ta'anit" : 'Mishnah ' + t);
 const MNUM_RE = /(?<![\p{L}\d.,])([IVX]{1,5}|\d{1,2})(\s?,\s?|\.\s)(\d{1,2})(?![\d\p{L}₀-₉]|\s?[a-d]\b|\s?[ᵃᵇᶜᵈ])/gu;
 const MPRE = /(?:^|[^\p{L}])(?:jer|jerus|jerusch|jeruschalmi|j|pal|tos|tosef|tosefta|tosifta|t|b|bab|babli|talm|gem|gemara|r|rab|rabba|midr|mech|sifre|sifra|pesikta|tanch|jalk|maim|hil|y|yer)\.?\s*$/iu;
@@ -338,6 +341,11 @@ function mishnaPlain(text, matches, opt) {
       matches.push({ s: s0 < 0 ? st : s0, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true }); continue;
     }
     if (MPRE.test(before) || /\d\.?\s*$/.test(before)) continue; // Tosefta/Talmud/Midrasch oder „1 Makk.“
+    if (HOME) { // „im Jerusalemer Talmud (Megilla 3,8)“, „in der Tosefta (Para 4,10)“
+      const vor = (st < 40 ? CTX : '') + text.slice(Math.max(0, st - 40), st);
+      if (/(?:Tosefta|(?<!Jerusalemer )Talmud)[^.;()]{0,4}\(?$/.test(vor)) continue;
+      if (/Jerusalemer Talmud[^.;()]{0,4}\(?$/.test(vor)) { const name = 'Jerusalem Talmud ' + tract; if (Object.values(TRK).some(x => x[0] === tract && x[2])) matches.push({ s: st, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true }); continue; }
+    }
     const name = misTitle(tract);
     matches.push({ s: st, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true });
   }
@@ -355,17 +363,18 @@ function toseftaBare(text, matches) {
   }
 }
 // Midrasch rabba in älterer Schreibweise: „Gen. rabb. 98, 8“, „Beresch. r. Par. 49“, „Ber. rab. 44, 51“, „Echa rab. 4, 11“, „Num. r. 4, 12“, „Schem. rab. 5“
-const MRB = { gen: 'Bereshit', genes: 'Bereshit', beresch: 'Bereshit', bereschith: 'Bereshit', ber: 'Bereshit', b: 'Bereshit', ex: 'Shemot', exod: 'Shemot', schem: 'Shemot', schemoth: 'Shemot', schemot: 'Shemot',
+const MRB = { gen: 'Bereshit', genes: 'Bereshit', beresch: 'Bereshit', bereschith: 'Bereshit', bereschit: 'Bereshit', ber: 'Bereshit', b: 'Bereshit', ex: 'Shemot', exod: 'Shemot', schem: 'Shemot', schemoth: 'Shemot', schemot: 'Shemot',
   lev: 'Vayikra', levit: 'Vayikra', wajikra: 'Vayikra', wajj: 'Vayikra', vajikra: 'Vayikra', num: 'Bamidbar', bem: 'Bamidbar', bemidb: 'Bamidbar', bamidbar: 'Bamidbar', bemidbar: 'Bamidbar',
-  deut: 'Devarim', debar: 'Devarim', dewarim: 'Devarim', debarim: 'Devarim', koh: 'Kohelet', kohel: 'Kohelet', echa: 'Eikhah', thr: 'Eikhah', threni: 'Eikhah', klgl: 'Eikhah',
-  cant: 'Shir HaShirim', schir: 'Shir HaShirim', schirhasch: 'Shir HaShirim', schirhaschirim: 'Shir HaShirim', hl: 'Shir HaShirim', esth: 'Esther', ruth: 'Ruth' };
-const MRB_RE = new RegExp('(?<![\\p{L}\\d])(' + Object.keys(MRB).sort((a, b) => b.length - a.length).map(k => k === 'schirhasch' ? 'Schir\\s?hasch' : k === 'schirhaschirim' ? 'Schir\\s?haschirim' : k[0].toUpperCase() + k.slice(1)).join('|') + ')\\.?\\s*(?:r|rab|rabb|rabba|rabbah|R)\\.?\\s*(?:(?:Par|Parascha|Par\\.\\s*|P|sct|c|cap)\\.?\\s*)?(\\d{1,3})(?:\\s*[,:]\\s*(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
+  deut: 'Devarim', debar: 'Devarim', dewarim: 'Devarim', debarim: 'Devarim', koh: 'Kohelet', kohel: 'Kohelet', kohelet: 'Kohelet', devarim: 'Devarim', esther: 'Esther', rut: 'Ruth', echa: 'Eikhah', thr: 'Eikhah', threni: 'Eikhah', klgl: 'Eikhah',
+  cant: 'Shir HaShirim', schir: 'Shir HaShirim', schirhasch: 'Shir HaShirim', schirhaschirim: 'Shir HaShirim', 'schirha-schirim': 'Shir HaShirim', hl: 'Shir HaShirim', esth: 'Esther', ruth: 'Ruth' };
+const MRB_RE = new RegExp('(?<![\\p{L}\\d])(' + Object.keys(MRB).sort((a, b) => b.length - a.length).map(k => k === 'schirhasch' ? 'Schir\\s?hasch' : k === 'schirhaschirim' ? 'Schir\\s?haschirim' : k === 'schirha-schirim' ? 'Schir ha-Schirim' : k[0].toUpperCase() + k.slice(1)).join('|') + ')\\.?\\s*(?:r|rab|rabb|rabba|rabbah|Rabba|R)\\.?\\s*(?:(?:Par|Parascha|Par\\.\\s*|P|sct|c|cap)\\.?\\s*)?(\\d{1,3})(?:\\s*[,:]\\s*(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
 function midrash(text, matches) {
   let m; MRB_RE.lastIndex = 0;
   while ((m = MRB_RE.exec(text))) {
     const b = MRB[nk(m[1]).replace(/\s/g, '')]; if (!b) continue;
     const a = +m[2], c = m[3] ? +m[3] : 0; if (!a || a > 120) continue;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${b} Rabbah ${a}` + (c ? ':' + c : ''), book: b + ' Rabbah', nolast: true });
+    if (HOME && c && /^(?:Kohelet|Shir HaShirim)$/.test(b)) { const d = /^,(\d{1,3})(?![\d,])/.exec(text.slice(m.index + m[0].length)), x = matches[matches.length - 1]; if (d) { x.e += d[0].length; x.ref += ':' + d[1]; } } // „Kohelet Rabba 1,1,9“: Kapitel, Vers, Absatz
   }
 }
 // Jalkut Schimoni: „Jalk. I, 195“ (Tora, Remes 195), „Jalk. II, 34“ (Propheten und Schriften), „Jalk. Esth. § 1049“
@@ -720,17 +729,34 @@ function graetz(html) {
 let HOME = null;
 const homeOf = s => { const m = /^(?:Urim .*? on )?(.+?) (\d+)(?::\d+(?:[-–]\d+)?)?$/.exec(String(s || '')); return m && VM && VM.valid && VM.valid(m[1] + ' 1:1') ? { b: m[1], c: +m[2] } : null; };
 // „bei Jirmejahu (48,45)“, „die Sprüche (24,23)“: das Buch steht als Name davor
-const BYNAME = { Jeschajahu: 'Isaiah', Jirmejahu: 'Jeremiah', Jecheskel: 'Ezekiel', Hoschea: 'Hosea', Amos: 'Amos', Micha: 'Micah', Nechemja: 'Nehemiah', Esra: 'Ezra', Rut: 'Ruth', Sprüche: 'Proverbs', Sprüchen: 'Proverbs', Psalmen: 'Psalms', Psalm: 'Psalms', Klagelieder: 'Lamentations', Klageliedern: 'Lamentations', Hohelied: 'Song of Songs', Hohelieds: 'Song of Songs', Exodus: 'Exodus', Daniel: 'Daniel', Sacharja: 'Zechariah', Secharja: 'Zechariah' };
-const UNIT = /^\s?(?:%|(?:mal|bis|m|km|cm|mm|g|kg|l|ha|v|n|Uhr|Mio)(?![\p{L}])|Meter|Kilomet|Zentimet|Millimet|Millionen|Milliarden|Kilo|Prozent|Liter|Gramm|Hektar|Quadrat|Kubik|Tonnen|Sekel|Ellen|Jahr|Tage|Stunden|Grad)/u;
+const BYNAME = { Jeschajahu: 'Isaiah', Jirmejahu: 'Jeremiah', Jecheskel: 'Ezekiel', Hoschea: 'Hosea', Amos: 'Amos', Micha: 'Micah', Obadja: 'Obadiah', Jona: 'Jonah', Kohelet: 'Ecclesiastes', Ijob: 'Job', Joel: 'Joel', Zefanja: 'Zephaniah', Maleachi: 'Malachi', Nechemja: 'Nehemiah', Esra: 'Ezra', Rut: 'Ruth', Sprüche: 'Proverbs', Sprüchen: 'Proverbs', Psalmen: 'Psalms', Psalm: 'Psalms', Klagelieder: 'Lamentations', Klageliedern: 'Lamentations', Hohelied: 'Song of Songs', Hohelieds: 'Song of Songs', Exodus: 'Exodus', Daniel: 'Daniel', Sacharja: 'Zechariah', Secharja: 'Zechariah' };
+const UNIT = /^\s?(?:%|(?:mal|m|km|cm|mm|g|kg|l|ha|v|n|Uhr|Mio)(?![\p{L}])|Meter|Kilomet|Zentimet|Millimet|Millionen|Milliarden|Kilo|Prozent|Liter|Gramm|Hektar|Quadrat|Kubik|Tonnen|Sekel|Ellen|Jahr|Tage|Stunden|Grad|(?:oder|und|bis) (?:etwa |rund |knapp )?\d{1,3}(?:,\d+)? ?(?:(?:cm|km|m)(?![\p{L}])|Meter|Kilomet|Zentimet|Liter|Gramm|Tonnen))/u; // auch „1,2 oder 3,6 Liter“
 // Großgeschriebenes Wort davor: Titel eines anderen Werks („Sota 7,3“, „Bereschit Rabba 1,4“) – außer am Satzanfang üblichen Wörtern
-const LEADIN = new Set('In Nach Zu Von Auch Schon Erst Ab Seit Siehe Vers Verse Versen Kap Kapitel Bei Mit Und Vgl Dass Wie Aus An Auf Bis Für Gegen Ohne Um Vor Über Unter Durch Nur Noch Nicht So Denn Aber Oder Weil Wenn Wo Während Wegen Zwischen Sogar Selbst Gerade Ebenso Genau Ähnlich Anders Dagegen Dort Hier Dann Später Früher Zuerst Zuletzt Zudem Dazu Im Am Zum Zur Vom Beim Laut Gemeint Ist Die Der Das Dem Den Einmal Zweimal Wieder Etwa Heißt Steht Sagt Lies Ankündigung Ankündigungen Befehl Vorlage Bericht Erfüllung Parallele Parallelen Rückblick Verweis Gesetz Gesetze Rahmen Abschnitt Abschnitte Stelle Stellen Vergleiche Gebot Gebote Verbot'.split(' '));
+const LEADIN = new Set('In Nach Zu Von Auch Schon Erst Ab Seit Siehe Vers Verse Versen Kap Kapitel Bei Mit Und Vgl Dass Wie Aus An Auf Bis Für Gegen Ohne Um Vor Über Unter Durch Nur Noch Nicht So Denn Aber Oder Weil Wenn Wo Während Wegen Zwischen Sogar Selbst Gerade Ebenso Genau Ähnlich Anders Dagegen Dort Hier Dann Später Früher Zuerst Zuletzt Zudem Dazu Im Am Zum Zur Vom Beim Laut Gemeint Ist Die Der Das Dem Den Einmal Zweimal Wieder Etwa Heißt Steht Sagt Lies Ankündigung Ankündigungen Befehl Vorlage Bericht Erfüllung Parallele Parallelen Rückblick Verweis Gesetz Gesetze Rahmen Abschnitt Abschnitte Stelle Stellen Vergleiche Gebot Gebote Verbot Weder Warum Damit Sarna Fröschen Brunnen Tages Osten Hat Wer Was Kalender Drohung Kinderopfer Friedensangebot Hauptstelle'.split(' '));
 const BKRE = new RegExp('(?<![\\p{L}\\d])(' + LAT.join('|') + ')\\.?\\s$', 'iu');
 const aTag = (ref, txt) => `<a class="aref" data-sref="${esc(ref)}" title="${esc(ref)}">${txt}</a>`;
 const vlist = (b, c, s) => s.replace(/(\d{1,3})(b?)(?:(\s?[–-]\s?)(\d{1,3})(b?))?/g, (x, v, h, d, w) => { const r = `${b} ${c}:${v}`; return VM.valid(r) ? aTag(r + (w && +w > +v && VM.valid(`${b} ${c}:${w}`) ? '-' + w : ''), x) : x; });
+// Fortsetzungen nach einer verlinkten Stelle: „Kap. 13 und 14“, „Ps 78 und 105“, „Dtn 7; 20“ sind Kapitel; „V. 3; 31“, „Lev 23,6 und 34“ sind Verse, „12,10–20; 20“ wieder ein Kapitel
+const TAIL = /(<a class="aref" data-sref="([^":]+) (\d+):\d+(?:-\d+)?"[^>]*>([^<]*)<\/a>)((?:(?:; |, | und | oder |[–-])\d{1,3}(?:[–-]\d{1,3})?(?![\d%]|[,.:–-]\d|\. \p{Ll}))+)(?= [\p{Ll}(]|[).;,:?!]|$)/gu;
+function tails(html, H) {
+  return html.replace(TAIL, (all, a, b, c, txt, t, at, full) => {
+    if (!VM.valid(b + ' 1:1')) return all;
+    const rest = full.slice(at + all.length); if (/^ (?:mal|bis \d|v\.|n\.|km|cm|m|g)(?![\p{L}])/u.test(rest) || /^\. (?:Jh|Jahr|Tag|Monat|Dynastie|und \d+\. )/.test(rest)) return all;
+    const chap = !/,|V/.test(txt) && /[\p{L}]/u.test(txt); if (chap && !H.whole) return all;
+    let isChap = chap;
+    return a + t.replace(/(; |, | und | oder |[–-])(\d{1,3})([–-]\d{1,3})?/g, (x, sep, n, w) => {
+      if (/^[–-]$/.test(sep)) return x; // Bereich gehört zur Zahl davor
+      if (sep === '; ' && !chap && !/^V/.test(txt)) isChap = true;
+      const r = isChap ? `${b} ${n}:1` : `${b} ${c}:${n}`; if (!VM.valid(r) || (isChap && !H.whole)) return x;
+      return sep + aTag(isChap ? r : r + (w && VM.valid(`${b} ${c}:${w.slice(1)}`) ? w.replace('–', '-') : ''), n + (w || ''));
+    });
+  });
+}
 function ownRefs(html, H) {
+  html = html.replace(/<a class="aref" data-sref="([^"]+) (\d+:\d+)(?:-\d+)?"[^>]*>([^<]*)<\/a>/g, (x, b, cv, t) => VM.valid(b + ' 1:1') && !VM.valid(`${b} ${cv}`) ? t : x); // „Ps 105, 96 und 106“: keine Stelle
   let inA = 0, prev = '', pc = '', gap = '', skip = false, keep = ''; // prev, pc: Buch und Kapitel der letzten Stelle; gap: Text seither (ohne Tags); skip: die letzte Stelle gehörte zu einem anderen Werk
   const chain = () => /^\s*(?:[;,–-]|und|oder|sowie|bis|u\.)?\s*$/.test(gap) && gap !== '';
-  const RE = /(?<![\p{L}\d.,:])(?:(V\.|Verse?n?|Vv\.)\s?(\d{1,3}b?(?:\s?[–-]\s?\d{1,3}b?)?(?:(?:, | und |\.)\d{1,3}b?(?!,?\d|\.? (?:Jahr|Jh|Monat|Tag))(?:\s?[–-]\s?\d{1,3}b?)?)*)(?!,\d)|(Kap\.|Kapiteln?)\s?(\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?![\d,])|(\d{1,3}),(\d{1,3})(b?)(?:(\s?[–-]\s?)(\d{1,3})(?![\d]*,\d)(b?))?((?:\.\d{1,3}(?:[–-]\d{1,3})?(?!\d))*)(?![\d,]\d))/gu;
+  const RE = /(?<![\p{L}\d.,:])(?:(V\.|Verse?n?|Vv\.)\s?(\d{1,3}b?(?:\s?[–-]\s?\d{1,3}b?)?(?:(?:, | und |\.)\d{1,3}b?(?!,?\d|\.? (?:Jahr|Jh|Monat|Tag))(?:\s?[–-]\s?\d{1,3}b?)?)*)(?!,\d)|(Kap\.|Kapiteln?)\s?(\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?!\d|,\d| (?:Sam|Kön|Chr)(?![\p{L}]))|(\d{1,3}),(\d{1,3})(b?)(?:(\s?[–-]\s?)(\d{1,3})(?![\d]*,\d)(b?))?((?:\.\d{1,3}(?:[–-]\d{1,3})?(?!\d))*)(?![\d,]\d))/gu;
   return html.split(/(<[^>]*>)/).map(p => {
     if (p.startsWith('<')) {
       if (/^<a[\s>]/i.test(p)) { inA++; const r = /data-sref="([^"]+) (\d+):[^"]*"/.exec(p); if (r) { prev = r[1]; pc = r[2]; skip = !VM.valid(prev + ' 1:1'); } gap = ''; }
@@ -742,17 +768,19 @@ function ownRefs(html, H) {
     if (prev && pc && !gap && /^\.\d/.test(p)) p = p.replace(/^(?:\.\d{1,3}(?:[–-]\d{1,3})?(?![\d,]))+/, x => { const y = vlist(prev, pc, x); return y; }), p = p.includes('<a') ? (keep = p.slice(0, p.lastIndexOf('</a>') + 4), p.slice(keep.length)) : p; // „Ex 3,5.9“
     let out = keep, i = 0, m; keep = ''; const push = (s, e, h) => { out += p.slice(i, s) + h; i = e; };
     const all = [];
-    const BK = /(?<![\p{L}\d])((?:[12] )?(?:Gen|Ex|Lev|Num|Dtn|Jos|Ri|Rut|Sam|Kön|Jes|Jer|Ez|Hos|Joel|Am|Mi|Nah|Hab|Zef|Hag|Sach|Mal|Ps|Psalm|Spr|Ijob|Hld|Klgl|Koh|Est|Dan|Esr|Neh|Chr)) (\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?![\d,:])/gu;
+    const BK = /(?<![\p{L}\d])((?:[12] )?(?:Gen|Ex|Lev|Num|Dtn|Jos|Ri|Rut|Sam|Kön|Jes|Jer|Ez|Hos|Joel|Jona|Am|Mi|Nah|Hab|Zef|Hag|Sach|Mal|Ps|Psalm(?:en)?|Spr|Ijob|Hld|Klgl|Koh|Est|Dan|Esr|Neh|Chr)) (\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?![\d]|[,:]\d)/gu, OB = /(?<![\p{L}\d])Obd? (?:1,)?(\d{1,2})(?:[–-](\d{1,2}))?((?:\.\d{1,2}(?:[–-]\d{1,2})?)*)(?!\d|,\d)/gu; // Obadja hat nur ein Kapitel
     while ((m = BK.exec(p))) { const t = titleOf(m[1]); if (t && VM.valid(`${t} ${m[2]}:1`)) all.push({ s: m.index, e: m.index + m[0].length, k: 'b', t, c: m[2], x: m[0] }); }
+    while ((m = OB.exec(p))) if (VM.valid(`Obadiah 1:${m[1]}`)) all.push({ s: m.index, e: m.index + m[0].length, k: 'o', r: `Obadiah 1:${m[1]}${m[2] ? '-' + m[2] : ''}`, x: m[0].slice(0, m[0].length - m[3].length), t: m[3] });
     RE.lastIndex = 0; while ((m = RE.exec(p))) all.push({ s: m.index, e: m.index + m[0].length, m, x: m[0] });
     all.sort((a, b) => a.s - b.s);
     for (const a of all) {
       if (a.s < i) continue;
       gap += p.slice(i, a.s); const g = gap, link = chain();
+      if (a.k === 'o') { push(a.s, a.e, aTag(a.r, a.x) + vlist('Obadiah', 1, a.t)); prev = 'Obadiah'; pc = '1'; skip = false; gap = ''; continue; }
       if (a.k) { push(a.s, a.e, H.whole ? aTag(`${a.t} ${a.c}:1`, a.x) : a.x); prev = a.t; skip = false; gap = ''; continue; }
       m = a.m;
       if (m[1]) { if (/(?:Hammurabi|Zeile|Psalm|Ps)\s*$/.test(g)) continue; const pre = a.x.slice(0, a.x.length - m[2].length), L = vlist(H.b, H.c, m[2]); push(a.s, a.e, L.startsWith('<a') ? L.replace('>', '>' + pre) : pre + L); prev = H.b; skip = false; gap = ''; continue; }
-      if (m[3]) { const r = `${H.b} ${m[4]}:1`; if (VM.valid(r)) { push(a.s, a.e, H.whole ? aTag(r, a.x) : a.x); prev = ''; gap = ''; } continue; }
+      if (m[3]) { if (/(?:Traktat|Avot|Tosefta|Talmud|Altertümer|Acht Kapitel|Elijahu|Rabbati|Elieser|Buch \d+)[^.;()]{0,20}[(,]?\s*$/.test(g)) continue; const r = `${H.b} ${m[4]}:1`; if (VM.valid(r)) { push(a.s, a.e, H.whole ? aTag(r, a.x) : a.x); prev = ''; gap = ''; } continue; }
       const w = /([\p{L}ʿʾ’-]+)[.,]?\s*[("„]?\s*$/u.exec(g), after = p.slice(a.e);
       if (UNIT.test(after) || /\d\s?(?:mal|zu|:)\s?$/.test(g)) { gap = a.x; push(a.s, a.e, a.x); continue; }
       let b = H.b; const nb = w && Object.hasOwn(BYNAME, w[1]) && /[\p{L}]\s\(?$/u.test(g) ? BYNAME[w[1]] : '';
@@ -783,7 +811,7 @@ function link(html, st) {
     } else { CTX = tail; out += inA ? p : linkText(p, st); tail = (tail + p).slice(-40); }
   }
   CTX = '';
-  if (HOME) { out = ownRefs(out, HOME); HOME = null; }
+  if (HOME) { out = tails(ownRefs(out, HOME), HOME); HOME = null; }
   return out;
 }
 const tractate = s => { const t = TRK[nk(s)]; return t ? { title: t[0], bavli: !!t[1], yer: !!t[2] } : null; }; // Traktat-Kürzel (z. B. „Sabb“) -> Sefaria-Titel

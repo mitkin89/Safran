@@ -157,7 +157,6 @@
 1:29	I Kings 9:16	reference	Tanakh
 1:29	Joshua 16:10	reference	Tanakh
 1:30	Megillah 6a	reference	Talmud
-1:30	Mishnah Megillah 1:1	reference	Mishnah
 1:30	Judges 1:32	reference	Tanakh
 1:31	Joshua 19:28	reference	Tanakh
 1:31	Judges 5:17	reference	Tanakh
@@ -509,7 +508,6 @@
 4:11	Numbers 10:29	reference	Tanakh
 4:11	I Samuel 15:6	reference	Tanakh
 4:11	Joshua 19:33	reference	Tanakh
-4:11	Mishnah Megillah 1:1	reference	Mishnah
 4:11	I Chronicles 6:57	reference	Tanakh
 4:12	Judges 4:7	reference	Tanakh
 4:12	Judges 4:10	reference	Tanakh
@@ -1549,7 +1547,6 @@
 12:6	Genesis 41:5	reference	Tanakh
 12:6	Psalms 69:3	reference	Tanakh
 12:6	Judges 18:3	reference	Tanakh
-12:6	Mishnah Berakhot 2:4	reference	Mishnah
 12:6	Megillah 24b	reference	Talmud
 12:6	Numbers 1:33	reference	Tanakh
 12:6	Numbers 26:37	reference	Tanakh
@@ -1881,7 +1878,6 @@
 15:19	I Samuel 26:20	reference	Tanakh
 15:19	Joshua 5:8	reference	Tanakh
 15:20	Judges 16:31	reference	Tanakh
-15:20	Mishnah Sotah 1:8	reference	Mishnah
 15:20	Judges 13:5	reference	Tanakh
 15:20	Judges 13:1	reference	Tanakh
 16:1	Judges 16:4-17	reference	Tanakh
@@ -2783,3 +2779,47 @@
 21:19	Judges 21:21	reference	Tanakh
 21:25	Hosea 10:9	reference	Tanakh
 21:25	Judges 21:19	reference	Tanakh
+1:12	Bereshit Rabbah 60:3	reference	Midrash
+1:16	Mishnah Yevamot 16:7	reference	Mishnah
+1:30	Jerusalem Talmud Megillah 1:1	reference	Andere
+2:1	Vayikra Rabbah 1:1	reference	Midrash
+2:10	Shemot Rabbah 1:8	reference	Midrash
+2:21	Pirkei Avot 4:2	reference	Mishnah
+3:20	Ruth Rabbah 2:9	reference	Midrash
+3:30	Ruth Rabbah 1:1	reference	Midrash
+4:11	Jerusalem Talmud Megillah 1:1	reference	Andere
+4:18	Vayikra Rabbah 23:10	reference	Midrash
+5:4	Bereshit Rabbah 99:1	reference	Midrash
+11:31	Vayikra Rabbah 37:4	reference	Midrash
+11:35	Bereshit Rabbah 60:3	reference	Midrash
+11:39	Bereshit Rabbah 60:3	reference	Midrash
+12:1	Jerusalem Talmud Sheviit 9:2	reference	Andere
+12:6	Jerusalem Talmud Berakhot 2:4	reference	Andere
+12:7	Bereshit Rabbah 60:3	reference	Midrash
+13:3	Bamidbar Rabbah 11:7	reference	Midrash
+13:25	Bereshit Rabbah 98:13	reference	Midrash
+14:9	Mishnah Sheviit 10:7	reference	Mishnah
+15:19	Bamidbar Rabbah 9:24	reference	Midrash
+15:20	Jerusalem Talmud Sotah 1:8	reference	Andere
+15:20	Bamidbar Rabbah 14:9	reference	Midrash
+16:4	Bamidbar Rabbah 9:24	reference	Midrash
+16:31	Bamidbar Rabbah 22	reference	Midrash
+17:11	Judges 18:30	reference	Tanakh
+18:30	Jerusalem Talmud Berakhot 9:2	reference	Andere
+20:8	Esther Rabbah 7:11	reference	Midrash
+1:1	Bava Batra 75a	reference	Andere
+1:1	Bava Batra 14b	reference	Andere
+2:8	Avodah Zarah 46a	reference	Andere
+5:7	Pesachim 66b	reference	Andere
+12:8	Bava Batra 91a	reference	Andere
+12:9	Bava Batra 91a	reference	Andere
+13:2	Bava Batra 91a	reference	Andere
+13:11	Berakhot 61a	reference	Talmud
+17:6	Avodah Zarah 25a	reference	Andere
+17:7	Bava Batra 109b	reference	Andere
+18:3	Bava Batra 110a	reference	Andere
+18:5	Shevuot 35b	reference	Andere
+18:30	Bava Batra 109b	reference	Andere
+18:30	Bava Batra 110a	reference	Andere
+18:31	Shevuot 35b	reference	Andere
+20:21	Shevuot 35b	reference	Andere

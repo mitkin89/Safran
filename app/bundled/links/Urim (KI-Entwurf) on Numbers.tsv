@@ -230,7 +230,6 @@
 8:11	Leviticus 14:12	reference	Tanakh
 8:16	Exodus 32:26	reference	Tanakh
 8:19	Exodus 30:12-16	reference	Tanakh
-8:19	Mishnah Ta'anit 4:2	reference	Mishnah
 8:23	I Chronicles 23:3	reference	Tanakh
 8:23	Ezra 2:36-40	reference	Tanakh
 9:1	Exodus 12:24-27	reference	Tanakh
@@ -852,7 +851,6 @@
 24:17	II Samuel 8:14	reference	Tanakh
 24:17	I Kings 11:15-16	reference	Tanakh
 24:17	Deuteronomy 30:3-4	reference	Tanakh
-24:17	Mishnah Ta'anit 4:5	reference	Mishnah
 24:17	Habakkuk 3:7	reference	Tanakh
 24:17	Genesis 27:29	reference	Tanakh
 24:17	Jeremiah 48:45	reference	Tanakh
@@ -1367,7 +1365,6 @@
 22:5	Jeremiah 9:20	reference	Tanakh
 22:5	Deuteronomy 7:13	reference	Tanakh
 22:5	Micah 6:5	reference	Tanakh
-23:19	Mishnah Ta'anit 2:1	reference	Mishnah
 28:1	Jeremiah 8:7	reference	Tanakh
 28:1	Leviticus 1:2	reference	Tanakh
 28:5	Chagigah 6b	reference	Andere
@@ -2373,7 +2370,6 @@
 11:1	Numbers 16:22	reference	Tanakh
 11:1	Numbers 27:16	reference	Tanakh
 11:1	Numbers 27:18	reference	Tanakh
-11:1	Numbers 11:8	reference	Tanakh
 11:1	Numbers 11:4	reference	Tanakh
 11:1	Numbers 11:16	reference	Tanakh
 11:1	Numbers 11:24	reference	Tanakh
@@ -2618,9 +2614,6 @@
 15:2	Numbers 15:1	reference	Tanakh
 15:3	Numbers 15:1	reference	Tanakh
 15:4	Exodus 16:36	reference	Tanakh
-15:4	Numbers 2:5	reference	Tanakh
-15:4	Numbers 4:1	reference	Tanakh
-15:4	Numbers 7:5	reference	Tanakh
 15:4	Numbers 15:6	reference	Tanakh
 15:4	Numbers 15:10	reference	Tanakh
 15:4	Numbers 15:8	reference	Tanakh
@@ -3932,3 +3925,86 @@
 36:13	Numbers 35:1	reference	Tanakh
 11:1	Psalms 78:8	reference	Tanakh
 11:1	Psalms 78:38-39	reference	Tanakh
+1:1	Numbers 21:10	reference	Tanakh
+1:53	Mishnah Middot 1:1	reference	Mishnah
+3:7	Mishnah Middot 1:1	reference	Mishnah
+3:7	Mishnah Middot 1:2	reference	Mishnah
+4:9	Bamidbar Rabbah 4:16	reference	Midrash
+5:19	Bamidbar Rabbah 9:17	reference	Midrash
+6:1	Bamidbar Rabbah 10	reference	Midrash
+6:9	Mishnah Keritot 2:2	reference	Mishnah
+6:10	Bamidbar Rabbah 10	reference	Midrash
+6:18	Mishnah Middot 2:5	reference	Mishnah
+8:19	Jerusalem Talmud Taanit 4:2	reference	Andere
+14:1	Numbers 14:28-29	reference	Tanakh
+14:1	Numbers 14:25	reference	Tanakh
+14:1	Numbers 14:43	reference	Tanakh
+14:1	Numbers 14:42-43	reference	Tanakh
+14:17	Pirkei Avot 4:1	reference	Mishnah
+14:22	Pirkei Avot 5:4	reference	Mishnah
+14:29	Numbers 14:32	reference	Tanakh
+14:41	Numbers 14:14	reference	Tanakh
+19:21	Bamidbar Rabbah 19:8	reference	Midrash
+19:21	Kohelet Rabbah 8:1	reference	Midrash
+22:28	Pirkei Avot 5:6	reference	Mishnah
+23:7	Obadiah 1:4	reference	Tanakh
+23:7	Obadiah 1:17-18	reference	Tanakh
+23:19	Jerusalem Talmud Taanit 2:1	reference	Andere
+24:17	Jerusalem Talmud Taanit 4:5	reference	Andere
+24:18	Obadiah 1:17-18	reference	Tanakh
+24:18	Obadiah 1:18	reference	Tanakh
+24:21	Obadiah 1:4	reference	Tanakh
+25:12	Mishnah Eduyot 8:7	reference	Mishnah
+27:8	Mishnah Ketubot 4:11	reference	Mishnah
+27:8	Mishnah Ketubot 13:3	reference	Mishnah
+27:9	Mishnah Bava Batra 8:2	reference	Mishnah
+28:1	Mishnah Menachot 4:3	reference	Mishnah
+28:1	Bamidbar Rabbah 21:19	reference	Midrash
+28:1	Mishnah Menachot 13:11	reference	Mishnah
+28:18	Mishnah Zevachim 10:1	reference	Mishnah
+29:35	Bamidbar Rabbah 21:24	reference	Midrash
+30:3	Mishnah Terumot 3:8	reference	Mishnah
+31:3	Bamidbar Rabbah 22:2	reference	Midrash
+31:3	Bamidbar Rabbah 22:4	reference	Midrash
+31:6	Bamidbar Rabbah 22:4	reference	Midrash
+31:7	Bamidbar Rabbah 22:4	reference	Midrash
+31:13	Bamidbar Rabbah 22:4	reference	Midrash
+32:1	Numbers 35:13-14	reference	Tanakh
+32:1	Bamidbar Rabbah 22:7	reference	Midrash
+32:1	Bamidbar Rabbah 22:8	reference	Midrash
+32:16	Bamidbar Rabbah 22:9	reference	Midrash
+32:42	Jerusalem Talmud Sheviit 6:1	reference	Andere
+33:1	Bamidbar Rabbah 23:1	reference	Midrash
+33:1	Bamidbar Rabbah 23:3	reference	Midrash
+34:7	Mishnah Sheviit 6:1	reference	Mishnah
+35:12	Mishnah Makkot 2:6	reference	Mishnah
+35:13	Mishnah Makkot 2:4	reference	Mishnah
+35:16	Exodus 20:22	reference	Tanakh
+35:24	Mishnah Makkot 2:6	reference	Mishnah
+35:26	Mishnah Makkot 2:7	reference	Mishnah
+3:39	Bekhorot 5a	reference	Andere
+3:40	Bekhorot 4b	reference	Andere
+5:7	Pesachim 31a	reference	Andere
+5:27	Avodah Zarah 44a	reference	Andere
+6:1	Berakhot 63a	reference	Talmud
+6:14	Zevachim 9b	reference	Andere
+9:1	Pesachim 6b	reference	Andere
+9:11	Pesachim 56a	reference	Andere
+22:1	Bava Batra 14b	reference	Andere
+25:13	Zevachim 101b	reference	Andere
+25:16	Bava Kamma 38b	reference	Andere
+26:55	Bava Batra 122a	reference	Andere
+27:1	Bava Batra 120a	reference	Andere
+27:3	Bava Batra 118b	reference	Andere
+27:4	Bava Batra 119b	reference	Andere
+27:5	Bava Batra 119a	reference	Andere
+27:7	Bava Batra 118b	reference	Andere
+27:9	Bava Batra 115a	reference	Andere
+27:21	Bava Batra 122a	reference	Andere
+31:17	Yevamot 60b	reference	Andere
+31:21	Pesachim 66b	reference	Andere
+31:21	Avodah Zarah 75b	reference	Andere
+35:4	Eruvin 56b	reference	Andere
+36:6	Bava Batra 120a	reference	Andere
+36:8	Bava Batra 111a	reference	Andere
+36:11	Bava Batra 119b	reference	Andere

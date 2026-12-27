@@ -219,7 +219,7 @@ Der Vers fasst voraus zusammen, was Kap. 29 im Einzelnen anordnet.
 
 **42 Beinkleider aus Leinen bedecken die Blöße, von den Hüften bis zu den Schenkeln.**
 Sie stehen erst nach dem Befehl zum Einkleiden. Daʿat Mikra folgert mit Ramban, dass die Priester sie selbst anzogen, ehe Mosche ihnen die übrigen Kleider anlegte (ebenso Sarna).
-- *Warum sind sie so wichtig?* Schon 20,26 verlangt, dass am Altar niemand entblößt wird. Cassuto sieht darin eine Absage an den Brauch mancher Völker, nackt vor ihre Götter zu treten. Propp denkt eher daran, dass die Geschlechtlichkeit von Gottes Dienst fernbleiben soll.
+- *Warum sind sie so wichtig?* Schon 20,23 verlangt, dass am Altar niemand entblößt wird. Cassuto sieht darin eine Absage an den Brauch mancher Völker, nackt vor ihre Götter zu treten. Propp denkt eher daran, dass die Geschlechtlichkeit von Gottes Dienst fernbleiben soll.
 - *Trug man sonst etwas unter dem Gewand?* Einfache Leute meist nicht, sie besaßen nur ein einziges Kleidungsstück. Darum muss man dem Armen den verpfändeten Mantel am Abend zurückgeben (22,25–26). Kleidung aus mehreren Teilen, mit einem eigenen Stück für den Unterleib, gab es im Alten Orient auch, aber sie war teuer (Olam ha-Tanach).
 - *Verraten Hosen eine späte Zeit?* Weil man Hosen vor allem von den Persern kennt, gelten sie manchen, auch Propp, als Hinweis auf eine späte Endfassung; doch nach Propps eigenen Angaben kann das seltene Wort (מִכְנְסֵי) ebenso ein bloßes Lendentuch meinen, und Unterkleider sind schon aus Ägypten erhalten. Auf persische Mode ist der Vers also nicht angewiesen.
 
