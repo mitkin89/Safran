@@ -1,0 +1,235 @@
+## Genesis 20,1
+
+**Für Anfänger**
+
+- **„Er brach auf“** (wajissa, וַיִּסַּע): Von נסע. Das Nun am Anfang ist verschwunden, der nächste Buchstabe ist dafür verdoppelt.
+- **„Ins Land des Südens“** (arza ha-negew, אַרְצָה הַנֶּגֶב): *Negew* heißt „trockenes Land“ und dann „Süden“.
+
+**Für Fortgeschrittene**
+
+- **Richtungsendung mitten in der Kette:** Das -a steht hier an einem Wort, das mit dem nächsten verbunden ist: „*nach* Land des Südens“ (Gesenius § 90c).
+- **„Er wohnte als Fremder in Gerar“** (wajagor bi-gerar, וַיָּגָר בִּגְרָר): Verb und Ortsname klingen aneinander an.
+
+Schlagworte: Wortspiel
+
+## Genesis 20,2
+
+**Für Anfänger**
+
+- **„Meine Schwester ist sie“** (achoti hi, אֲחֹתִי הִוא): Ein Satz ohne „ist“. Das Wichtige steht vorn.
+- **„Er schickte und nahm“** (wajischlach … wajikkach, וַיִּשְׁלַח … וַיִּקַּח): Das heißt: Er ließ sie holen.
+
+**Für Fortgeschrittene**
+
+- **„*Über* Sara“ oder „*zu* Sara“** (el, אֶל): *El* heißt meist „zu“. Hier heißt es „über“ (Merwe S. 510). Das zeigt der Inhalt: Nicht Sara soll es hören, sondern die Leute von Gerar.
+- **„Sara, seine Frau“:** Der Erzähler nennt sie so, bevor Awraham sie „Schwester“ nennt. Der Leser weiß also mehr als Awimelech.
+
+## Genesis 20,3
+
+**Für Anfänger**
+
+- **„Du bist des Todes“** (hinnecha met, הִנְּךָ מֵת): Wörtlich „siehe, du bist ein Sterbender“. Nach „siehe“ meint das Partizip oft das, was gleich geschieht (Joüon S. 381, Merwe S. 188).
+- **„Mit einem Mann verheiratet“** (be'ulat ba'al, בְּעֻלַת בָּעַל): Beide Wörter haben dieselbe Wurzel. *Ba'al* heißt „Herr, Ehemann“.
+
+**Für Fortgeschrittene**
+
+- **„*Wegen* der Frau“** (al, עַל): *Al* nennt den Grund (Joüon S. 600, Waltke S. 218). Der samaritanische Text verdeutlicht mit „*aus Anlass* der Frau“.
+- **„Und sie ist …“:** Der letzte Satz hat kein Verb. Er nennt den Umstand, den Awimelech nicht kannte: „wo sie *doch* verheiratet ist“.
+
+## Genesis 20,4
+
+**Für Anfänger**
+
+- **„Er war ihr nicht nahe gekommen“** (lo karaw, לֹא קָרַב): „Sich nähern“ steht hier für den ehelichen Umgang.
+- **„Wirst du töten?“** (taharog, תַּהֲרֹג): Das *ha-* vor „Volk“ macht den Satz zur Frage.
+
+**Für Fortgeschrittene**
+
+- **„Awimelech aber *hatte* nicht …“:** Der Name steht vor dem Verb, das Verb im Perfekt. So blickt der Erzähler zurück. Waltke übersetzt mit Plusquamperfekt (S. 367).
+- **„Ein Volk, *auch wenn* es gerecht ist“** (hagoj gam zaddik, הֲגוֹי גַּם־צַדִּיק): *Gam* steht zwischen Nomen und Beiwort und steigert: „sogar ein gerechtes“ (Gesenius-Wörterbuch). Die Frage erinnert an Awraham in 18,25.
+
+## Genesis 20,5
+
+**Für Anfänger**
+
+- **„In der Lauterkeit meines Herzens“** (be-tom lewawi, בְּתָם־לְבָבִי): *Tom* gehört zu „ganz, vollständig“ (tamim).
+- **„In der Reinheit meiner Hände“** (nikjon kappaj, נִקְיֹן כַּפַּי): Herz und Hände stehen für Absicht und Tat.
+
+**Für Fortgeschrittene**
+
+- **„Hat nicht *er selbst* gesagt?“** (halo hu amar, הֲלֹא הוּא אָמַר): Das „er“ wäre nicht nötig. Es schiebt die Verantwortung auf Awraham (Merwe S. 472).
+- **„Und sie, *auch sie*“** (we-hi gam hi, וְהִיא־גַם־הִוא): Doppelt gesetzt. Beide haben ihn getäuscht.
+- **Wortstellung:** „In der Lauterkeit meines Herzens“ steht vor dem Verb (Merwe S. 503). Darauf kommt es ihm an.
+
+## Genesis 20,6
+
+**Für Anfänger**
+
+- **„Auch ich weiß“** (gam anochi jadati, גַּם אָנֹכִי יָדַעְתִּי): Der Form nach Perfekt (siehe Karte „Perfekt mit Gegenwartssinn“).
+- **„Gegen mich zu sündigen“** (me-chato li, מֵחֲטוֹ־לִי): Am Ende von *chato* fehlt das Alef der Wurzel חטא.
+
+**Für Fortgeschrittene**
+
+- **„Auch ich“ zweimal** (gam anochi): Gott greift Awimelechs „auch sie“ auf. Zuerst bestätigt er: Ich weiß es. Dann sagt er mehr: Ich selbst habe dich zurückgehalten.
+- **„Ich habe dich nicht *gegeben*“** (netaticha, נְתַתִּיךָ): „Geben“ mit Infinitiv heißt „zulassen“ (Gesenius-Wörterbuch, Joüon S. 571).
+- **„Berühren“** (lingo'a, לִנְגֹּעַ): Ein anderes Verb als „nahe kommen“ in Vers 4. Gemeint ist dasselbe.
+
+## Genesis 20,7
+
+**Für Anfänger**
+
+- **„Gib zurück“** (haschew, הָשֵׁב): Hifil von „zurückkehren“: zurückkehren lassen.
+- **„Prophet“** (nawi, נָבִיא): Hier zum ersten Mal, und in Genesis nur an dieser Stelle.
+- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Dieselben Worte wie in 2,17 (siehe Karte „Infinitivus absolutus“).
+
+**Für Fortgeschrittene**
+
+- **„So bleibst du am Leben“** (wechje, וֶחְיֵה): Der Form nach ein Befehl: „und lebe!“ Nach „er wird für dich beten“ nennt er die sichere oder beabsichtigte Folge (Gesenius § 110i).
+- **„Denn er ist ein *Prophet*“:** Das Wort steht vor „er“ und ist damit betont. Der Text verbindet es hier mit der Fürbitte.
+
+Schlagworte: Imperativ · Seltene Wörter
+
+## Genesis 20,8
+
+**Für Anfänger**
+
+- **„Vor ihren Ohren“** (be-osnehem, בְּאָזְנֵיהֶם): Das heißt: so, dass sie es hören konnten.
+- **„Diese Worte“** (dewarim, הַדְּבָרִים): *Dawar* heißt „Wort“ und auch „Sache, Ereignis“.
+
+**Für Fortgeschrittene**
+
+- **„Die Männer fürchteten sich sehr“** (wajire'u, וַיִּירְאוּ): In Vers 11 wird Awraham sagen, an diesem Ort gebe es keine Gottesfurcht. Die Wurzel ist dieselbe (ירא). Der Leser hat dann schon gehört, dass sie sich fürchten.
+
+Schlagworte: Wiederaufnahme
+
+## Genesis 20,9
+
+**Für Anfänger**
+
+- **„Was hast du uns getan?“** (me assita lanu, מֶה־עָשִׂיתָ לָּנוּ): Fast wie die Frage des Pharao in 12,18.
+- **„Sünde“** (chata'a, חֲטָאָה): Eine seltenere Bildung neben *chattat*. „Ich habe gesündigt“ steht kurz davor.
+
+**Für Fortgeschrittene**
+
+- **„*Dass* du über mich gebracht hast“** (ki, כִּי): Nach einer Frage nennt *ki* die Folge: „Was habe ich dir getan, dass …?“ (Joüon S. 598).
+- **„Taten, die nicht getan werden *dürfen*“** (lo je'assu, לֹא־יֵעָשׂוּ): Das Imperfekt drückt hier aus, was sich gehört (Joüon S. 344, Merwe S. 376).
+- **Viermal „tun“:** Die Wurzel עשׂה steckt in „getan“, „Taten“, „getan werden“ und wieder „getan“.
+
+Schlagworte: Imperfekt · Wiederholung
+
+## Genesis 20,10
+
+**Für Anfänger**
+
+- **„Was hast du gesehen?“** (ma ra'ita, מָה רָאִיתָ): Gemeint ist: „Was hattest du im Sinn?“
+
+**Für Fortgeschrittene**
+
+- **Absicht oder Erfahrung?** Waltke umschreibt: „Was war dein Grund?“ (S. 323). Das Gesenius-Wörterbuch nennt auch eine andere Deutung: „Was hast du *erlebt*?“
+- **Noch einmal „und er sprach“:** Awimelech redete schon in Vers 9. Dass die Rede neu eingeleitet wird, kann eine Pause andeuten: Awraham hat nicht geantwortet.
+
+## Genesis 20,11
+
+**Für Anfänger**
+
+- **„Ich dachte“** (amarti, אָמַרְתִּי): Wörtlich „ich sagte“. Gemeint ist „sagte mir“.
+- **„Gottesfurcht“** (jir'at elohim, יִרְאַת אֱלֹהִים): Hier etwa: Scheu vor dem Unrecht.
+
+**Für Fortgeschrittene**
+
+- **„Gewiss“** (rak, רַק): *Rak* heißt sonst „nur“. Hier bekräftigt es (Joüon S. 580, Merwe S. 456).
+- **„Und so werden sie mich töten“** (wa-haraguni, וַהֲרָגוּנִי): Perfekt mit „und“ für die Folge, die er daraus zieht (Joüon S. 368).
+- **Ein Satz ohne Anfang:** Awraham beginnt mit „weil“ (ki, כִּי). Der samaritanische Text ergänzt: „weil ich mich fürchtete“.
+
+Schlagworte: Textvarianten
+
+## Genesis 20,12
+
+**Für Anfänger**
+
+- **„Wirklich“** (omna, אָמְנָה): Von derselben Wurzel wie *amen* (אמן). In dieser Bedeutung nur noch in Josua 7,20.
+- **„Sie wurde mir zur Frau“** (wattehi li le-ischa, וַתְּהִי־לִי לְאִשָּׁה): „Sein“ mit *le-* heißt „werden“.
+
+**Für Fortgeschrittene**
+
+- **„Und *auch* wirklich“** (we-gam, וְגַם): *Gam* fügt ein zweites Argument an (Merwe S. 393).
+- **„Doch *nicht* die Tochter meiner Mutter“** (ach lo, אַךְ לֹא): Die Verneinung trifft nur dieses eine Satzglied (Joüon S. 567). „Schwester“ kann im Hebräischen auch die Halbschwester sein.
+
+## Genesis 20,13
+
+**Für Anfänger**
+
+- **„Deine Treue“** (chasdech, חַסְדֵּךְ): *Chessed* ist Güte, die man einander erweist.
+- **„Sage *von mir*“** (imri li, אִמְרִי־לִי): *Li* heißt hier nicht „zu mir“, sondern „über mich“ (Waltke S. 210, Merwe S. 349).
+
+**Für Fortgeschrittene**
+
+- **„Als Gott mich umherirren *ließen*“** (hit'u, הִתְעוּ): Das Verb steht in der Mehrzahl. Sonst steht bei dem einen Gott die Einzahl (siehe Karte „Mehrzahlform für einen“). Das Gesenius-Wörterbuch denkt an Absicht oder einen Schreibfehler. Möglich ist auch, dass Awraham sich dem fremden König anpasst, für den es viele Götter gibt. Der samaritanische Text hat die Einzahl.
+- **„An *den* ganzen Ort“** (kol ha-makom, כָּל־הַמָּקוֹם): „Jeder Ort“ hat sonst keinen Artikel (Gesenius § 127e). Joüon erklärt ihn durch den folgenden Nebensatz, der den Ort näher bestimmt (S. 563).
+
+Schlagworte: Plural · Gottesname · Textvarianten
+
+## Genesis 20,14
+
+**Für Anfänger**
+
+- **„Kleinvieh und Rinder“** (zon u-wakar, צֹאן וּבָקָר): Beides sind Sammelwörter in der Einzahl. *Zon* umfasst Schafe und Ziegen.
+- **„Er gab zurück“** (wajaschew, וַיָּשֶׁב): Hifil. Awimelech tut, was ihm in Vers 7 befohlen wurde.
+
+**Für Fortgeschrittene**
+
+- **Leicht zu verwechseln:** *Wajjaschew* (er gab zurück, von שׁוב) und *wajeschew* (er wohnte, von ישׁב, Vers 1) haben dieselben Buchstaben. Nur die Vokale trennen sie.
+- **Samaritanischer Text:** Er nennt schon hier „tausend Silber“, die im masoretischen Text erst in Vers 16 stehen.
+
+## Genesis 20,15
+
+**Für Anfänger**
+
+- **„Mein Land liegt vor dir“** (arzi lefanecha, אַרְצִי לְפָנֶיךָ): Das heißt: Es steht dir offen. So sprach Awraham in 13,9 zu Lot.
+- **„Wohne“** (schew, שֵׁב): Befehlsform von ישׁב. Das Jod fällt weg.
+
+**Für Fortgeschrittene**
+
+- **„Wo es gut ist in deinen Augen, wohne“:** Der Ort steht vor dem Befehl. Awraham darf frei wählen. Der Pharao hatte ihn in 12,19 fortgeschickt.
+
+## Genesis 20,16
+
+**Für Anfänger**
+
+- **„Tausend Silber“** (elef kessef, אֶלֶף כֶּסֶף): Das Wort „Schekel“ fehlt. Das ist bei Maßen üblich (Gesenius § 134n, Joüon S. 495).
+- **„Deinem Bruder“** (le-achich, לְאָחִיךְ): Awimelech nimmt Saras Wort aus Vers 5 auf. Das kann spöttisch klingen.
+
+**Für Fortgeschrittene**
+
+- **„Decke der Augen“** (kesut enajim, כְּסוּת עֵינַיִם): Ein Bild, das nicht erklärt wird. Das Gesenius-Wörterbuch versteht es als Gabe, die versöhnt: Andere sehen über das Geschehene hinweg.
+- **„Es“ oder „er“?** (hu, הוּא): Die Decke kann das Silber sein oder Awraham selbst. Die Grammatik lässt beides zu.
+- **„Und bei allen bist du gerechtfertigt“** (we-nochachat, וְנֹכָחַת): Eine schwierige Form. So wie sie dasteht, ist sie ein Partizip ohne „du“. Gesenius liest stattdessen ein Perfekt, „du bist gerechtfertigt“ (§ 116s).
+
+Schlagworte: Übersetzungsfrage · Bildsprache
+
+## Genesis 20,17
+
+**Für Anfänger**
+
+- **„Er betete“** (wajitpallel, וַיִּתְפַּלֵּל): Hitpael von פלל. In Vers 7 war es angekündigt.
+- **„Sie gebaren“** (wajeledu, וַיֵּלֵדוּ): Der Form nach männliche Mehrzahl, obwohl Frauen gebären. Vorher sind Awimelech und die Frauen zusammen genannt.
+
+**Für Fortgeschrittene**
+
+- **„Zu *dem* Gott“, dann „Gott“** (ha-elohim, הָאֱלֹהִים, und elohim, אֱלֹהִים): Einmal mit, einmal ohne Artikel, im selben Vers. Gemeint ist derselbe.
+- **Erst jetzt erfährt man von der Krankheit:** „Heilen“ setzt voraus, was erst Vers 18 erklärt.
+
+## Genesis 20,18
+
+**Für Anfänger**
+
+- **„Verschlossen, ja verschlossen“** (azor azar, עָצֹר עָצַר): Zweimal dasselbe Verb zur Verstärkung. Sara gebrauchte es in 16,2 von sich selbst.
+- **„Jeden Mutterschoß“** (kol rechem, כָּל־רֶחֶם): *Rechem* ist verwandt mit *rachamim*, „Erbarmen“.
+
+**Für Fortgeschrittene**
+
+- **„Denn … *hatte* verschlossen“:** Der Vers trägt den Grund nach. Er blickt hinter Vers 17 zurück.
+- **„Der EWIGE“:** Der Name steht in diesem Kapitel nur hier, sonst immer „Gott“. Der samaritanische Text hat auch hier „Gott“.
+- **„Wegen Sara“** (al dewar, עַל־דְּבַר): Die gleichen Worte schlossen in 12,17 den Bericht über den Pharao: „wegen Saraj, der Frau Awrams“.
+
+Schlagworte: Gottesname · Textvarianten

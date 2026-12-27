@@ -1,0 +1,333 @@
+## Genesis 17,1
+
+**Für Anfänger**
+
+- **„Neunundneunzig Jahre alt“** (ben tisch'im schana, בֶּן תִּשְׁעִים שָׁנָה): Wörtlich „ein Sohn von neunzig Jahren und neun Jahren“. So gibt das Hebräische das Alter an.
+- **„El Schaddaj“** (אֵל שַׁדַּי): Dieser Gottesname steht hier zum ersten Mal. Woher *Schaddaj* kommt, ist umstritten. Üblich ist „der Allmächtige“.
+
+**Für Fortgeschrittene**
+
+- **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt (Gesenius-Wörterbuch).
+- **„Und sei ganz“** (wehje tamim, וֶהְיֵה תָמִים): *Tamim* heißt „ganz, ohne Fehler“, wie bei Noach in 6,9. Der zweite Befehl kann neben dem ersten stehen oder sein Ergebnis nennen: „dann wirst du ganz sein“.
+
+Schlagworte: Gottesnamen · Hitpael
+
+## Genesis 17,2
+
+**Für Anfänger**
+
+- **„Bund“** (berit, בְּרִית): Das Leitwort des Kapitels. Es steht hier dreizehnmal.
+- **„Über alle Maßen“** (bim'od me'od, בִּמְאֹד מְאֹד): *Me'od* heißt „sehr“ und ist eigentlich ein Nomen, „Kraft“. Verdoppelt meint es den höchsten Grad (Gesenius-Wörterbuch). Die Wendung kehrt in den Versen 6 und 20 wieder.
+
+**Für Fortgeschrittene**
+
+- **„So will ich geben“** (we'ettena, וְאֶתְּנָה): Kohortativ, die Form für „ich will“. Nach den zwei Befehlen in Vers 1 klingt sie wie eine Folge: Geh vor mir, *dann* gebe ich meinen Bund (Waltke S. 578).
+- **Einen Bund „geben“:** In 15,18 wurde der Bund „geschnitten“ (karat). „Geben“ stellt Gott als den Schenkenden dar.
+
+## Genesis 17,3
+
+**Für Anfänger**
+
+- **„Er fiel auf sein Gesicht“** (wajippol … al panaw, וַיִּפֹּל … עַל פָּנָיו): Eine Geste der Ehrfurcht. In Vers 17 fällt er noch einmal, dort lacht er dabei.
+
+**Für Fortgeschrittene**
+
+- **Wechsel des Gottesnamens:** In Vers 1 erscheint „der EWIGE“. Von hier an steht im ganzen Kapitel „Gott“ (Elohim).
+
+## Genesis 17,4
+
+**Für Anfänger**
+
+- **„Mit dir“** (ittach, אִתָּךְ): Die Endung sieht weiblich aus. Es ist aber die männliche Form *ittecha*, wie sie an einer Sprechpause lautet.
+- **„Menge“** (hamon, הֲמוֹן): Eigentlich eine wogende, lärmende Menge (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„Ich: siehe, mein Bund ist mit dir“** (ani, אֲנִי): Das „ich“ steht allein vor dem Satz. In Vers 9 folgt das Gegenstück „und *du*“. So verteilen die Fürwörter die beiden Seiten des Bundes (Merwe S. 426).
+- **„Zum Vater“** (le'aw, לְאַב): Die verbundene Form von „Vater“ heißt sonst *awi*. Die kurze Form *aw* steht hier mit Blick auf den Namen (Joüon S. 292).
+
+Schlagworte: Gegenüberstellung · Namen
+
+## Genesis 17,5
+
+**Für Anfänger**
+
+- **„Awram“ und „Awraham“** (אַבְרָם, אַבְרָהָם): Der neue Name hat nur einen Buchstaben mehr, das He. Der Vers erklärt ihn mit „Vater einer Menge“ (aw hamon, אַב הֲמוֹן).
+- **„Nicht mehr“** (lo … od, לֹא … עוֹד): *Od* heißt „noch“.
+
+**Für Fortgeschrittene**
+
+- **Klang, nicht Zerlegung:** In *Awraham* hört man „aw“ und „ham(on)“. Das R in der Mitte bleibt unerklärt.
+- **Passiv mit „et“:** „Man wird deinen Namen nicht mehr Awram nennen.“ Das Verb ist passiv, trotzdem steht vor „Name“ das Objektzeichen (Joüon S. 432).
+- **„Ich mache dich hiermit“** (netatticha, נְתַתִּיךָ): Perfekt, obwohl noch kein Kind von Sara da ist. Mit dem Aussprechen gilt es (siehe Karte „Perfekt mit Gegenwartssinn“). „Geben“ mit zwei Objekten heißt „zu etwas machen“ (Joüon S. 424).
+
+Schlagworte: Namen · Wortspiel · Passiv
+
+## Genesis 17,6
+
+**Für Anfänger**
+
+- **„Ich mache dich fruchtbar“** (wehifreti, וְהִפְרֵתִי): Hifil von „fruchtbar sein“, demselben Verb wie in „seid fruchtbar“ (1,28). Aus dem Auftrag wird eine Zusage.
+
+**Für Fortgeschrittene**
+
+- **„Dich“ auf zwei Arten:** Erst als eigenes Wort (otecha, אֹתְךָ), dann als Endung am Verb (unetatticha, וּנְתַתִּיךָ). Der Sinn ist gleich (Waltke S. 305).
+- **„Und *Könige* werden aus dir hervorgehen“:** Das Subjekt steht vor dem Verb und schließt die Aufzählung mit Nachdruck.
+
+## Genesis 17,7
+
+**Für Anfänger**
+
+- **„Ich richte auf“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. So hieß es auch beim Bund mit Noach (6,18).
+- **„Dir zum Gott zu sein“** (lihjot lecha lelohim, לִהְיוֹת לְךָ לֵאלֹהִים): *Haja le-* heißt „für jemanden etwas sein“. Hier steht der Inhalt des Bundes.
+
+**Für Fortgeschrittene**
+
+- **„Zwischen mir *und zwischen* dir *und zwischen* …“** (ben … uwen, בֵּין … וּבֵין): Das Hebräische wiederholt „zwischen“ vor jedem Glied (Merwe S. 344). Hier sind es drei: Gott, Awraham, die Nachkommen.
+- **„Für *ihre* Generationen“** (ledorotam, לְדֹרֹתָם): „Same“ ist Einzahl, die Endung aber Mehrzahl. Sie richtet sich nach dem Sinn.
+
+## Genesis 17,8
+
+**Für Anfänger**
+
+- **„Land deines Aufenthalts“** (erez megurecha, אֶרֶץ מְגֻרֶיךָ): Von „als Fremder wohnen“ (gur).
+- **„Zum Besitz“** (la'achussat, לַאֲחֻזַּת): Fester Besitz an Land.
+
+**Für Fortgeschrittene**
+
+- **Fremdsein und Besitz:** Beide Wörter stehen im selben Satz. Das Land, in dem Awraham noch Fremder ist, soll seinen Nachkommen gehören.
+- **„Ewiger Besitz“** (achussat olam, אֲחֻזַּת עוֹלָם): Wörtlich „Besitz *von Ewigkeit*“. Das zweite Nomen ersetzt ein Beiwort (Joüon S. 437). Ebenso „ewiger Bund“ in Vers 7.
+- **„*Ihnen* zum Gott“:** In Vers 7 stand „dir und deinen Nachkommen“, jetzt ist nur noch von „ihnen“ die Rede.
+
+## Genesis 17,9
+
+**Für Anfänger**
+
+- **„Du aber“** (we'atta, וְאַתָּה): Nach Gottes Zusagen kommt nun Awrahams Teil.
+- **„Bewahren, halten“** (tischmor, תִשְׁמֹר): Dasselbe Verb wie „hüten“ in 2,15.
+
+**Für Fortgeschrittene**
+
+- **„*Du* aber … *du* und deine Nachkommen“:** „Du“ steht zweimal. Das erste setzt Awraham dem „ich“ aus Vers 4 gegenüber (Merwe S. 426). Das zweite ist nötig, weil ein weiteres Subjekt hinzukommt (Joüon S. 508, Merwe S. 293).
+- **Wortstellung:** „*Meinen Bund*“ steht vor dem Verb und wird dadurch betont.
+
+## Genesis 17,10
+
+**Für Anfänger**
+
+- **„Dies“** (sot, זֹאת): Weiblich, weil „Bund“ im Hebräischen weiblich ist (Gesenius § 145a).
+- **„Beschneiden“** (himmol, הִמּוֹל): Nifal von מוּל, „beschnitten werden“. Das Verb kommt in diesem Kapitel elfmal vor, in Vers 11 in einer ungewöhnlichen Form.
+
+**Für Fortgeschrittene**
+
+- **Eine Grundform als Gebot:** *Himmol* ist ein Infinitiv ohne Person und Zeit. Nach der Ankündigung „dies ist mein Bund“ gibt er das Gesetz selbst an: „Es *soll* beschnitten werden“ (Joüon S. 399).
+- **Wechsel von „du“ zu „ihr“:** Das Gebot redet schon alle an, die folgen werden.
+
+## Genesis 17,11
+
+**Für Anfänger**
+
+- **„Zeichen des Bundes“** (ot berit, אוֹת בְּרִית): So heißt in 9,12 der Regenbogen.
+- **„Vorhaut“** (orla, עָרְלָה): Verwandt mit „unbeschnitten“ (arel) in Vers 14.
+
+**Für Fortgeschrittene**
+
+- **„Ihr werdet beschnitten *am Fleisch* …“** (unemaltem, וּנְמַלְתֶּם): Das Verb ist Nifal, trotzdem folgt „et“. Es nennt hier kein Objekt, sondern die Stelle: „*in Bezug auf* das Fleisch“ (Joüon S. 428, Waltke S. 181).
+- **Eine ungewöhnliche Form:** Von מוּל wäre sie anders zu erwarten. Das Gesenius-Wörterbuch stellt sie zu einer Nebenform מלל.
+- **„Es wird sein“** (wehaja, וְהָיָה): Männlich, also nicht direkt auf „Bund“ bezogen. Gemeint ist die Beschneidung als Vorgang. Der samaritanische Text hat die weibliche Form.
+
+## Genesis 17,12
+
+**Für Anfänger**
+
+- **„Acht Tage alt“** (ben schemonat jamim, בֶן שְׁמֹנַת יָמִים): Wieder „Sohn von“ für das Alter.
+- **„Im Haus geboren“** (jelid bajit, יְלִיד בָּיִת) und **„für Geld gekauft“** (miknat kessef, מִקְנַת כֶּסֶף): Zwei Gruppen von Unfreien im Haushalt.
+
+**Für Fortgeschrittene**
+
+- **„*Als Achttägiger*“:** Die Altersangabe steht betont am Anfang. Sie gehört zum Subjekt „alles Männliche“ und sagt, in welchem Zustand es ist (Joüon S. 427, Waltke S. 172).
+- **„*Euch* alles Männliche“** (lachem, לָכֶם): Das „euch“ vertritt hier ein „von euch, euer“ (Joüon S. 447).
+- **„Der nicht von deinem Samen ist *er*“** (hu, הוּא): Im Nebensatz ohne Verb fehlt „er“ sonst meist. In verneinten Sätzen steht es öfter (Gesenius § 138b, Joüon S. 561).
+
+## Genesis 17,13
+
+**Für Anfänger**
+
+- **„Beschnitten, ja beschnitten werden muss“** (himmol jimmol, הִמּוֹל יִמּוֹל): Das doppelte Verb lässt keine Ausnahme zu (siehe Karte „Infinitivus absolutus“).
+
+**Für Fortgeschrittene**
+
+- **Beide Formen passiv:** Die verstärkende Grundform steht im selben Stamm wie das gebeugte Verb, hier im Nifal (vgl. Joüon S. 421).
+- **„Mein Bund *an eurem Fleisch*“** (biwssarchem, בִּבְשַׂרְכֶם): In Vers 11 war die Beschneidung das *Zeichen* des Bundes. Hier heißt sie selbst „mein Bund“, ebenso in Vers 10.
+
+## Genesis 17,14
+
+**Für Anfänger**
+
+- **„Unbeschnittener“** (arel, עָרֵל): Beiwort, hier wie ein Nomen gebraucht. „Männlich“ (sachar, זָכָר) tritt erklärend dazu.
+- **„Person“** (nefesch, נֶּפֶשׁ): Oft mit „Seele“ übersetzt, meint aber den ganzen Menschen. Das Wort ist weiblich, darum heißt es „*sie* wird abgeschnitten“.
+
+**Für Fortgeschrittene**
+
+- **„Ein Unbeschnittener …, *und* abgeschnitten wird“:** Der Fall wird vorangestellt wie eine Bedingung: „Wenn einer unbeschnitten bleibt, dann …“ (Gesenius § 112mm).
+- **Begründung ohne „denn“:** „Meinen Bund hat er gebrochen“ steht unverbunden daneben und nennt doch den Grund (Joüon S. 599).
+- **Wortspiel mit „schneiden“:** „Abschneiden“ (karat) ist dasselbe Verb wie „einen Bund *schließen*“ in 15,18.
+- **Variante:** Der samaritanische Text fügt „am achten Tag“ ein.
+
+Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
+
+## Genesis 17,15
+
+**Für Anfänger**
+
+- **„Saraj“ und „Sara“** (שָׂרַי, שָׂרָה): Statt des Jod am Ende steht ein He. *Sara* heißt „Fürstin“.
+- **„Sondern“** (ki, כִּי): Nach einer Verneinung heißt *ki* nicht „denn“, sondern „sondern“ (Joüon S. 603, Waltke S. 671, Merwe S. 436).
+
+**Für Fortgeschrittene**
+
+- **„Saraj, deine Frau: nenne sie nicht …“:** Der Name steht vor dem Satz und wird darin mit „ihr Name“ wieder aufgenommen (Waltke S. 76).
+- **Keine Erklärung:** Bei Awraham nennt der Text einen Grund für den neuen Namen, bei Sara nicht.
+
+## Genesis 17,16
+
+**Für Anfänger**
+
+- **„Von ihr“** (mimmenna, מִמֶּנָּה): Zweimal im Vers. Zum ersten Mal wird gesagt, dass der Sohn von Sara kommt.
+- **„Sie wird zu Völkern“** (wehajta legojim, וְהָיְתָה לְגוֹיִם): „Sein“ mit *le-* heißt „werden zu“.
+
+**Für Fortgeschrittene**
+
+- **„Und auch“** (wegam, וְגַם): *Gam* steht am Anfang des Satzes und steigert: „und mehr noch“ (Merwe S. 492).
+- **„Ich segne *sie*“** (uwerachtiha, וּבֵרַכְתִּיהָ): Zweimal wird der Segen genannt, und beide Male gilt er Sara. Der samaritanische Text hat beim zweiten Mal „ich segne *ihn*“. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
+
+Schlagworte: Textvarianten · Übersetzungsfrage
+
+## Genesis 17,17
+
+**Für Anfänger**
+
+- **„Er lachte“** (wajizchak, וַיִּצְחָק): Ohne Vokale sieht das Wort genauso aus wie „und Jizchak“. Der Name folgt in Vers 19.
+- **„In seinem Herzen“** (belibbo, בְּלִבּוֹ): „Im Herzen sagen“ heißt „denken“.
+
+**Für Fortgeschrittene**
+
+- **Freude oder Zweifel?** Die Form „er lachte“ verrät es nicht. Die Doppelfrage „*ha* … *we'im* … *ha*“ mit ihrem zweiten Fragewort drückt nach Gesenius Ungläubigkeit aus (§ 150g).
+- **„*Einem* Hundertjährigen“** (halleven, הַלְּבֶן): Das *ha-* fragt. Es ist nicht der Artikel, obwohl der nächste Buchstabe verdoppelt ist (Gesenius § 100l, Joüon S. 308).
+- **„Wird geboren werden?“** (jiwwaled, יִוָּלֵד): Kein Wort nennt das Kind. Joüon versteht das Verb unpersönlich: „Wird einem Hundertjährigen ein Kind geschenkt?“ (S. 523).
+
+Schlagworte: Wortspiel · Frage · Übersetzungsfrage
+
+## Genesis 17,18
+
+**Für Anfänger**
+
+- **„Ach, dass doch!“** (lu, לוּ): Leitet einen Wunsch ein. Hier steht das Wort zum ersten Mal im Tanach.
+
+**Für Fortgeschrittene**
+
+- **„Möge Jischmael *leben*“:** *Lu* mit Imperfekt meint einen Wunsch, der sich erfüllen kann (Joüon S. 579). Joüon ergänzt „wenigstens“. So klingt darin mit: Mir genügt der Sohn, den ich habe.
+- **„Vor dir“** (lefanecha, לְפָנֶיךָ): Dieselbe Wendung wie „vor mir“ in Vers 1. Awraham bittet also um mehr als das bloße Überleben.
+
+## Genesis 17,19
+
+**Für Anfänger**
+
+- **„Jizchak“** (יִצְחָק): Isaak. Der Name heißt „er lacht“ und nimmt Vers 17 auf.
+- **„Sie wird gebären“** (joledet, יֹלֶדֶת): Partizip. Es meint hier, was sicher bevorsteht.
+
+**Für Fortgeschrittene**
+
+- **„Doch“ oder „nein, vielmehr“?** (awal, אֲבָל): Joüon hört eine Bekräftigung: „*Gewiss* wird Sara gebären“ (S. 580 Anm.). Das Gesenius-Wörterbuch und Waltke (S. 672) hören einen Widerspruch: „Nein, sondern Sara …“. **Davon hängt ab, ob Gott Awrahams Zweifel antwortet oder seinen Wunsch für Jischmael zurückweist.** Auf Jischmael geht Gott in Vers 20 eigens ein.
+- **„Und du sollst nennen“** (wekarata, וְקָרָאתָ): Die Verbform führt das Partizip in der Zukunft weiter (Waltke S. 630).
+
+Schlagworte: Namen · Übersetzungsfrage
+
+## Genesis 17,20
+
+**Für Anfänger**
+
+- **„Jischmael“ und „ich habe dich erhört“** (schema'ticha, שְׁמַעְתִּיךָ): Im Namen steckt dasselbe Verb, „hören“. Er bedeutet „Gott hört“.
+- **„Fürsten“** (nessi'im, נְשִׂיאִם): Von „erheben“. Die zwölf Namen folgen in 25,13 bis 15.
+
+**Für Fortgeschrittene**
+
+- **„*Was Jischmael betrifft*“** (uljischma'el, וּלְיִשְׁמָעֵאל): Das *le-* nennt das Thema: „In Sachen Jischmael habe ich dich gehört“ (Waltke S. 207).
+- **„Ich segne ihn“** (berachti, בֵּרַכְתִּי): Perfekt, der Form nach „ich habe gesegnet“. Waltke übersetzt es mit der Zukunft (S. 490), denn die Zusage steht schon fest. Danach geht es mit „ich mache fruchtbar“ weiter (S. 532).
+
+## Genesis 17,21
+
+**Für Anfänger**
+
+- **„Zu dieser Zeit“** (lammo'ed, לַמּוֹעֵד): *Mo'ed* ist ein festgesetzter Zeitpunkt. Später heißen so auch die Feste.
+- **„Im nächsten Jahr“** (baschana ha'acheret, בַּשָּׁנָה הָאַחֶרֶת): Wörtlich „im anderen Jahr“.
+
+**Für Fortgeschrittene**
+
+- **„*Meinen Bund* aber“** (we'et beriti, וְאֶת בְּרִיתִי): Das Objekt steht vorn, und das „und“ bedeutet hier „aber“ (Gesenius-Wörterbuch). Jischmael erhält den Segen, Jizchak den Bund.
+- **Zweimal *et*:** Vor „mein Bund“ ist es das Objektzeichen, vor „Jizchak“ heißt es „mit“. Das zeigt „mit ihm“ (itto, אִתּוֹ) in Vers 19.
+
+Schlagworte: Gegenüberstellung · et
+
+## Genesis 17,22
+
+**Für Anfänger**
+
+- **„Er hörte auf zu reden“** (wajechal ledabber, וַיְכַל לְדַבֵּר): Piel von „fertig sein“, wie beim Ende der Schöpfung in 2,2.
+
+**Für Fortgeschrittene**
+
+- **„Er stieg auf *von* Awraham“** (me'al, מֵעַל): Aus „von“ und „auf, bei“: weg von Awrahams Seite (Gesenius-Wörterbuch). Fast derselbe Satz schließt in 35,13 die Rede an Jaakow.
+
+## Genesis 17,23
+
+**Für Anfänger**
+
+- **„Er beschnitt“** (wajamol, וַיָּמָל): Jetzt Kal: Awraham handelt selbst.
+- **„An eben diesem Tag“** (be'ezem hajom hase, בְּעֶצֶם הַיּוֹם הַזֶּה): *Ezem* heißt „Knochen“, übertragen „das Selbst“ einer Sache.
+
+**Für Fortgeschrittene**
+
+- **Gebot und Ausführung:** Der Vers wiederholt die Wörter aus den Versen 11 bis 13 und endet mit „wie Gott zu ihm geredet hatte“.
+- **„Alles Männliche *unter* den Leuten“** (be'ansche, בְּאַנְשֵׁי): Dieses *be-* fasst zusammen, wer in der Liste davor gemeint war.
+
+## Genesis 17,24
+
+**Für Anfänger**
+
+- **„Als er beschnitten wurde“** (behimmolo, בְּהִמֹּלוֹ): *Be-* mit Infinitiv und der Endung „sein“: „bei seinem Beschnittenwerden“.
+
+**Für Fortgeschrittene**
+
+- **„Jahr“ in der Einzahl** (schana, שָׁנָה): Bei Zahlen über zwanzig steht dieses häufige Wort oft in der Einzahl (Joüon S. 494). In Vers 1 war die Zahl geteilt: „neunzig *Jahr* und neun *Jahre*“.
+- **„Wurde beschnitten“ oder „ließ sich beschneiden“?** Der Nifal kann beides heißen. Wer die Beschneidung an Awraham vollzog, sagt der Text nicht.
+
+## Genesis 17,25
+
+**Für Anfänger**
+
+- **„Dreizehn“** (schelosch essre, שְׁלֹשׁ עֶשְׂרֵה): „Drei“ und „zehn“. Jischmaels Geburt stand in 16,16, dort war Awram sechsundachtzig.
+
+**Für Fortgeschrittene**
+
+- **Gleicher Satz, kleiner Unterschied:** Hier steht „et“ vor „Fleisch“, in Vers 24 fehlt es. Der samaritanische Text hat es an beiden Stellen.
+
+## Genesis 17,26
+
+**Für Anfänger**
+
+- **„Er wurde beschnitten“** (nimmol, נִמּוֹל): Nifal, Perfekt. Die Wurzel ist מוּל, das N gehört zum Stamm Nifal (Gesenius § 72ee).
+
+**Für Fortgeschrittene**
+
+- **Ein Verb für zwei:** „Beschnitten wurde Awraham und Jischmael, sein Sohn.“ Das Verb steht voran, in der Einzahl, und richtet sich nach dem ersten Namen.
+- **Die Zeitangabe vorn:** „An eben diesem Tag“ stand in Vers 23 am Schluss, hier am Anfang. So liegt der Ton auf der Eile.
+
+## Genesis 17,27
+
+**Für Anfänger**
+
+- **„Von einem Fremden“** (me'et ben nechar, מֵאֵת בֶּן נֵכָר): *Ben nechar* heißt „Sohn der Fremde“. *Me'et* steht oft beim Kaufen „von jemandem“ (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„Mit ihm“** (itto, אִתּוֹ): Das letzte Wort des Kapitels. Zuletzt stand es in Vers 23, dort redete Gott „mit ihm“. Hier ist es Awrahams ganzes Haus, das „mit ihm“ beschnitten wird.

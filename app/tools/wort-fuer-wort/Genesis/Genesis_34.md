@@ -1,0 +1,391 @@
+## Genesis 34,1
+
+**Für Anfänger**
+
+- **„Dina ging hinaus“** (watteze dina, וַתֵּצֵא דִינָה): Von „hinausgehen“ (יצא). Dasselbe Verb beendet in Vers 26 die Geschichte: „und sie gingen hinaus“.
+- **„Die Töchter des Landes“** (benot ha-arez, בְּנוֹת הָאָרֶץ): Die einheimischen Frauen.
+
+**Für Fortgeschrittene**
+
+- **„Sich umsehen *bei*“** (lirot bi-, לִרְאוֹת בִּ־): „Sehen“ mit *be-* heißt „mit Anteilnahme ansehen“. Merwe übersetzt „besuchen“ (S. 338). Der samaritanische Text hat *leheraot*, „um sich zu zeigen“ oder „um gesehen zu werden“.
+- **„Tochter Leas, die sie dem Jaakow geboren hatte“:** In Vers 3 heißt sie „Tochter Jaakows“, in Vers 13 „ihre Schwester“. Die Bezeichnungen wechseln mit der Beziehung, um die es gerade geht.
+
+Schlagworte: Textvarianten
+
+## Genesis 34,2
+
+**Für Anfänger**
+
+- **Vier Verben hintereinander:** „Er sah“, „er nahm“, „er lag bei ihr“, „er tat ihr Gewalt an“. Dina ist in allen vier das Objekt.
+- **„Fürst des Landes“** (nesi ha-arez, נְשִׂיא הָאָרֶץ): *Nasi* ist einer, der „erhoben“ ist (נשׂא).
+
+**Für Fortgeschrittene**
+
+- **„Er tat ihr Gewalt an“** (wajeanneha, וַיְעַנֶּהָ): Piel von ענה, „niederdrücken, demütigen“. Mit einer Frau als Objekt rechnet das Gesenius-Wörterbuch die Stelle zur Vergewaltigung. Das Verb steht auch in 2 Samuel 13,14 bei Tamar.
+- **„Er lag bei ihr“** (otah, אֹתָהּ): Oft steht bei diesem Verb *im*, „mit“, wie in 26,10. Hier steht die Form des Objekts.
+- **„Fürst“:** Das Wort kann zu Chamor gehören oder zu Schechem. Die Grammatik lässt beides zu.
+
+## Genesis 34,3
+
+**Für Anfänger**
+
+- **„Seine Seele hing an Dina“** (wattidbak nafscho, וַתִּדְבַּק נַפְשׁוֹ): Dasselbe Verb wie in 2,24, wo der Mann seiner Frau „anhängt“. *Nefesch* ist weiblich, darum auch das Verb.
+
+**Für Fortgeschrittene**
+
+- **„Er redete zum Herzen“** (al lew, עַל־לֵב): Die Wendung bedeutet „freundlich zureden, trösten“ (Gesenius-Wörterbuch). Dass Dina antwortet, wird nicht gesagt. Sie spricht im ganzen Kapitel kein Wort.
+- **„Das Mädchen“ ohne He:** Geschrieben steht הנער, was sonst „der Junge“ heißt. Gelesen wird *ha-naara*. Diese Schreibung ist in der Tora üblich, wie in 24,14.
+
+Schlagworte: Schreibung
+
+## Genesis 34,4
+
+**Für Anfänger**
+
+- **„Nimm mir dieses Mädchen zur Frau“** (kach li, קַח־לִי): Die Ehe handelt der Vater aus. „Nehmen“ stand schon in Vers 2, dort ohne jede Bitte.
+
+**Für Fortgeschrittene**
+
+- **„Mädchen“** (jalda, יַלְדָּה): Die weibliche Form von *jeled*, „Kind“. Das Wort steht nur dreimal im Tanach, noch in Joel 4,3 und Secharja 8,5. Der Erzähler sagt in Vers 3 *naara*, „junge Frau“.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 34,5
+
+**Für Anfänger**
+
+- **„Er hatte unrein gemacht“** (timme, טִמֵּא): Piel von „unrein sein“ (טמא). Das Wort gehört sonst vor allem zur Reinheit im Heiligtum. In diesem Kapitel steht es dreimal, in den Versen 5, 13 und 27.
+- **„Er schwieg“** (hecherisch, הֶחֱרִשׁ): Hifil von חרשׁ.
+
+**Für Fortgeschrittene**
+
+- **„*Jaakow aber* hatte gehört“:** Zweimal steht das Subjekt vor dem Verb: „Jaakow hörte“, „seine Söhne waren“. Die Sätze schildern die Lage, sie erzählen keinen neuen Schritt.
+- **„Und er schwieg“** (we-hecherisch, וְהֶחֱרִשׁ): Perfekt mit Waw statt der Erzählform. Das passt zu einem Zustand, der anhält: Er schwieg die ganze Zeit, „bis sie kamen“.
+
+## Genesis 34,6
+
+**Für Anfänger**
+
+- **„Mit ihm zu reden“** (ledabber itto, לְדַבֵּר אִתּוֹ): *Itto* heißt „mit ihm“, nicht „ihn“ (oto).
+
+**Für Fortgeschrittene**
+
+- **Noch ein „Hinausgehen“** (wajeze, וַיֵּצֵא): Dina ging hinaus, jetzt geht Chamor hinaus. Hier heißt er „Schechems Vater“, denn er kommt als Brautwerber.
+
+## Genesis 34,7
+
+**Für Anfänger**
+
+- **„Sie waren bekümmert“** (wajit'azzewu, וַיִּתְעַצְּבוּ): Diese Form des Verbs (Hitpael) steht nur hier und in 6,6, wo Gott „in seinem Herzen“ bekümmert ist. Das Gesenius-Wörterbuch hört an unserer Stelle eher Zorn.
+- **„So tut man nicht“** (we-chen lo je'ase, וְכֵן לֹא יֵעָשֶׂה): Nifal von „tun“. Das Imperfekt nennt, was nicht geschehen *darf*. Ähnlich 29,26.
+
+**Für Fortgeschrittene**
+
+- **„Schandtat“** (newala, נְבָלָה): Hier zum ersten Mal im Tanach. „Eine Schandtat in Jisrael tun“ ist eine feste Wendung, zum Beispiel in Deuteronomium 22,21. „Jisrael“ steht hier schon für eine Gemeinschaft, nicht nur für Jaakow.
+- **Wann erfuhren sie es?** „Als sie es hörten“ (keschom'am, כְּשָׁמְעָם) kann zu „sie kamen“ gehören oder zu „sie waren bekümmert“. Die Akzente verbinden es mit dem Kommen.
+- **„Zu liegen“** (lischkaw, לִשְׁכַּב): Das Kaf hat einen Punkt, weil *le-* und Infinitiv zu einem Wort verschmolzen sind (Gesenius § 45g, Joüon S. 135).
+
+## Genesis 34,8
+
+**Für Anfänger**
+
+- **„Seine Seele hängt an“** (chascheka nafscho, חָשְׁקָה נַפְשׁוֹ): Ein anderes Verb als in Vers 3. *Chaschak* heißt „Verlangen haben, lieben“.
+
+**Für Fortgeschrittene**
+
+- **„Schechem, mein Sohn, *seine* Seele …“:** Der Name steht voran, und „seine“ nimmt ihn wieder auf (Gesenius § 140d, Joüon S. 552). So nennt Chamor zuerst den, um den es geht.
+- **„*Eure* Tochter“** (be-wittechem, בְּבִתְּכֶם): Mehrzahl, obwohl Dina nur einen Vater hat. Chamor spricht die Brüder gleich mit an.
+- **Was fehlt:** Die Tat erwähnt er nicht.
+
+Schlagworte: Wortstellung
+
+## Genesis 34,9
+
+**Für Anfänger**
+
+- **„Verschwägert euch“** (hitchattenu, הִתְחַתְּנוּ): Verwandt mit *chatan*, „Schwiegersohn, Bräutigam“.
+- **„Geben“ und „nehmen“:** Die Töchter werden gegeben und genommen. Dieses Wortpaar durchzieht die ganze Verhandlung.
+
+**Für Fortgeschrittene**
+
+- **„Mit uns“ als Objekt** (otanu, אֹתָנוּ): Das Hitpael hat hier ein direktes Objekt bei sich (Joüon S. 413). Sonst steht das Verb auch mit *be-*, zum Beispiel in Deuteronomium 7,3, wo solche Ehen verboten werden (vgl. Gesenius-Wörterbuch).
+
+## Genesis 34,10
+
+**Für Anfänger**
+
+- **„Das Land soll vor euch sein“** (lifnechem, לִפְנֵיכֶם): „Vor jemandem sein“ heißt „ihm zur Verfügung stehen“ (Gesenius-Wörterbuch). So sprach auch Awram zu Lot in 13,9.
+
+**Für Fortgeschrittene**
+
+- **„Durchzieht es“** (secharuha, סְחָרוּהָ): Von סחר, „umherziehen“, meist als Händler. „Es“ ist das Land. Man kann „bereist es“ oder „treibt darin Handel“ übersetzen.
+- **„Setzt euch darin fest“** (heachasu, הֵאָחֲזוּ): Nifal von „ergreifen“ (אחז), hier „in Besitz nehmen, ansässig werden“ (Gesenius-Wörterbuch). Die drei Befehle steigern sich: wohnen, handeln, besitzen.
+
+## Genesis 34,11
+
+**Für Anfänger**
+
+- **„Möge ich Gunst finden“** (emza chen, אֶמְצָא־חֵן): Dieselben Worte wie in 33,15.
+
+**Für Fortgeschrittene**
+
+- **Wunsch ohne Wunschform:** Das Verb sieht aus wie eine Aussage. Gemeint ist: „Fände ich doch Gunst!“ (Joüon S. 579).
+- **Schechem redet selbst:** Bisher sprach nur der Vater. Der Sohn wendet sich an „*ihren* Vater und *ihre* Brüder“, also von Dina aus gesehen.
+- **„Was ihr mir sagt, gebe ich“:** Der ganze Nebensatz steht als Objekt voran.
+
+## Genesis 34,12
+
+**Für Anfänger**
+
+- **„Brautpreis“** (mohar, מֹהַר): Was der Bräutigam dem Vater der Braut zahlt. Das Wort steht nur dreimal im Tanach.
+- **„Geschenk“** (mattan, מַתָּן): Von „geben“ (נתן).
+
+**Für Fortgeschrittene**
+
+- **„Macht es sehr viel“** (harbu, הַרְבּוּ): Ein Befehl mit dem Sinn „verlangt, so viel ihr wollt“. „Auf mich“ (alaj, עָלַי) heißt: Die Last trage ich.
+- **„So viel ihr sagt“** (kaascher, כַּאֲשֶׁר): Das Wort vergleicht hier nicht die Art, sondern die Menge (Joüon S. 604).
+- **„Ich will geben … gebt mir“:** Dasselbe Verb zweimal. Der Satz klingt wie ein Tausch.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 34,13
+
+**Für Anfänger**
+
+- **„Mit Trug“** (be-mirma, בְּמִרְמָה): Dasselbe Wort wie in 27,35. Dort nahm Jaakow „mit Trug“ den Segen, hier reden seine Söhne „mit Trug“.
+
+**Für Fortgeschrittene**
+
+- **„Und sie redeten“ ohne Rede** (wajedabberu, וַיְדַבֵּרוּ): Nach diesem Verb erwartet man den Inhalt. Er folgt erst in Vers 14 nach einem neuen „sie sagten“. Das Gesenius-Wörterbuch hält den Text hier für kaum ursprünglich.
+- **„Der“ oder „weil“?** (ascher, אֲשֶׁר): Entweder „*der* unrein gemacht hatte“ oder „*weil* er unrein gemacht hatte“. Das Gesenius-Wörterbuch entscheidet sich für „weil“. Dann nennt der Satz den Grund für den Trug.
+- **„Trug“ oder „Klugheit“?** Raschi zur Stelle erklärt das Wort hier mit „Klugheit“ (chochma).
+
+Schlagworte: Übersetzungsfrage · Raschi
+
+## Genesis 34,14
+
+**Für Anfänger**
+
+- **„Wir können nicht“** (lo nuchal, לֹא נוּכַל): Von יכל. Gemeint ist „wir dürfen nicht“.
+- **„Schmach“** (cherpa, חֶרְפָּה): Etwas, wofür man verhöhnt wird.
+
+**Für Fortgeschrittene**
+
+- **„Der eine Vorhaut hat“** (ascher lo orla, אֲשֶׁר־לוֹ עָרְלָה): Wörtlich „dem Vorhaut *ist*“. „Ihm“ steht vor dem Subjekt, wie es in solchen Nebensätzen üblich ist (Joüon S. 535).
+- **„Diese Sache“:** Erst „diese Sache zu tun“, dann die Erklärung: „unsere Schwester zu *geben*“. Der zweite Infinitiv füllt den ersten aus.
+
+## Genesis 34,15
+
+**Für Anfänger**
+
+- **„Nur unter dieser Bedingung“** (ach be-sot, אַךְ־בְּזֹאת): „Dies“ weist voraus auf den Satz mit „wenn“.
+- **„Sich beschneiden zu lassen“** (lehimmol, לְהִמֹּל): Nifal von מול.
+
+**Für Fortgeschrittene**
+
+- **„Wir willigen ein“** (neot, נֵאוֹת): Ein seltenes Verb. Es steht dreimal in diesem Kapitel und noch in 2 Könige 12,9. Ob die Form Kal oder Nifal ist, ist umstritten. Gesenius (§ 72h) entscheidet sich für Kal.
+- **„Jeder Männliche“** (kol sachar, כָּל־זָכָר): Diese Worte stehen auch beim Bund in 17,10. Vom Bund sagen die Brüder aber nichts. Sie sagen nur: „wenn ihr werdet *wie wir*“.
+
+Schlagworte: Seltene Wörter
+
+## Genesis 34,16
+
+**Für Anfänger**
+
+- **„Dann geben wir“** (we-natannu, וְנָתַנּוּ): Perfekt mit Waw, hier mit Zukunftssinn. Das Nun der Wurzel (נתן) ist mit dem Nun der Endung verschmolzen, darum der Punkt (Joüon S. 121).
+
+**Für Fortgeschrittene**
+
+- **Die Folge der Bedingung:** Vers 15 sagt „wenn“, die Verben hier sagen „dann“ (Waltke S. 524).
+- **Betonung:** Bei solchen Formen rückt der Ton sonst oft ans Ende. In der ersten Person Mehrzahl bleibt er, wo er war: *we-jaschawnu* (וְיָשַׁבְנוּ, Gesenius § 49k).
+- **„Zu *einem* Volk“** (le-am echad, לְעַם אֶחָד): Der samaritanische Text sagt nur „*wie* ein Volk“.
+
+Schlagworte: Waw · Textvarianten
+
+## Genesis 34,17
+
+**Für Anfänger**
+
+- **„Auf uns hören“** (tischme'u elenu, תִשְׁמְעוּ אֵלֵינוּ): „Hören“ mit *el* heißt oft „auf jemanden hören“.
+
+**Für Fortgeschrittene**
+
+- **„Dann nehmen wir unsere Tochter und gehen“:** „Nehmen“ gehörte bisher zum Angebot gegenseitiger Heiraten, jetzt wird es zur Drohung. Mit „nehmen“ und „gehen“ kündigen die Brüder an, was sie in Vers 26 tun.
+- **„Unsere *Tochter*“** (bittenu, בִּתֵּנוּ): In Vers 14 sagten sie „unsere Schwester“. Hier reden sie im Namen der ganzen Familie, vielleicht als Antwort auf „eure Tochter“ in Vers 8.
+
+## Genesis 34,18
+
+**Für Anfänger**
+
+- **„Ihre Worte waren gut in den Augen von“** (wajitewu … be-ene, וַיִּיטְבוּ … בְּעֵינֵי): So sagt das Hebräische „gefallen“.
+
+**Für Fortgeschrittene**
+
+- **„In den Augen“ zweimal:** Es steht vor Chamor und noch einmal vor Schechem. Beide stimmen zu, jeder für sich.
+
+## Genesis 34,19
+
+**Für Anfänger**
+
+- **„Der junge Mann zögerte nicht“** (lo echar ha-naar, לֹא־אֵחַר הַנַּעַר): *Naar* umfasst Knaben und junge Männer.
+- **„Er hatte Gefallen an“** (chafez be-, חָפֵץ בְּ): Mit *be-* vor der Person.
+
+**Für Fortgeschrittene**
+
+- **„Zögern“ mit langem e** (echar, אֵחַר): Piel. Der mittlere Buchstabe Chet kann nicht verdoppelt werden. Bei den meisten solchen Verben bleibt der Vokal davor kurz, hier ist er lang (Gesenius § 64d).
+- **„Der Angesehenste“** (nichbad mi-kol, נִכְבָּד מִכֹּל): „Geehrt *vor* allen“ ergibt den höchsten Grad (Waltke S. 270), wie „listiger als alle“ in 3,1. Der Satz erklärt, warum sein Beispiel wirkt.
+
+Schlagworte: Steigerung
+
+## Genesis 34,20
+
+**Für Anfänger**
+
+- **„Zum Tor ihrer Stadt“** (el schaar iram, אֶל־שַׁעַר עִירָם): Am Tor trifft man sich, dort wird verhandelt.
+
+**Für Fortgeschrittene**
+
+- **„Es kam Chamor und Schechem“** (wajawo, וַיָּבֹא): Zuerst Einzahl, nach dem ersten Namen gerichtet, dann Mehrzahl: „und sie redeten“ (wajedabberu, וַיְדַבְּרוּ). Dasselbe war in 33,7 zu sehen.
+
+## Genesis 34,21
+
+**Für Anfänger**
+
+- **„Friedlich“** (schelemim, שְׁלֵמִים): Mehrzahl von *schalem*, dem Wort aus 33,18. Hier heißt es: „Sie halten Frieden mit uns.“
+- **„Weit nach beiden Händen“** (rachawat jadajim, רַחֲבַת־יָדַיִם): Bild für „nach allen Seiten weit“ (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„Diese Männer, friedlich sind *sie* mit uns“:** Das Subjekt steht voran und wird mit „sie“ aufgenommen (Merwe S. 517, Joüon S. 553).
+- **„Ihre Töchter“** (benotam, בְּנֹתָם): Diese kurze Form steht nur hier. Sonst heißt es immer *benotehem* (Joüon S. 265).
+- **Wer handelt?** In Vers 9 sagte Chamor zu Jaakows Familie: „*Ihr* gebt, *ihr* nehmt.“ Vor den eigenen Leuten heißt es: „*Wir* nehmen, *wir* geben.“
+
+Schlagworte: Wortstellung · Seltene Wörter
+
+## Genesis 34,22
+
+**Für Anfänger**
+
+- **„Nur unter dieser Bedingung“** (ach be-sot, אַךְ־בְּזֹאת): Chamor und Schechem wiederholen die Worte der Brüder aus Vers 15.
+
+**Für Fortgeschrittene**
+
+- **Zwei Formen von „beschneiden“:** „Dadurch, dass sich beschneiden lässt“ (be-himmol, בְּהִמּוֹל) ist ein Infinitiv, „beschnitten“ (nimmolim, נִמֹּלִים) ein Partizip. Beides ist Nifal.
+- **Was sie verschweigen:** Dass alles wegen Schechems Heirat geschieht, sagen sie ihren Leuten nicht. Sie sprechen nur von „uns“.
+
+## Genesis 34,23
+
+**Für Anfänger**
+
+- **„Werden sie nicht unser sein?“** (ha-lo lanu hem, הֲלוֹא לָנוּ הֵם): *Ha-lo* leitet eine Frage ein, die „doch, gewiss“ erwartet.
+
+**Für Fortgeschrittene**
+
+- **Drei Wörter für Besitz:** *Mikne* sind die Herden, *kinjan* ist alles Erworbene. *Behema* meint hier neben den Herden wohl die Lasttiere (Gesenius-Wörterbuch).
+- **Das Wichtige zuerst:** Die drei Besitzwörter stehen vorn. „Sie“ am Ende der Frage fasst sie zusammen (Joüon S. 538).
+- **Ein neues Versprechen:** Vor Jaakow war davon nicht die Rede. Dort hieß es, *Jaakows* Leute sollten im Land Besitz erwerben.
+
+## Genesis 34,24
+
+**Für Anfänger**
+
+- **„Alle, die zum Tor seiner Stadt hinausgehen“** (kol joz'e schaar iro, כָּל־יֹצְאֵי שַׁעַר עִירוֹ): Partizip Mehrzahl. Gemeint sind die Bürger. In 23,10 heißen sie „die zum Tor *hineingehen*“.
+
+**Für Fortgeschrittene**
+
+- **„Hinausgehen“ in den Krieg?** Manche verstehen die Wendung als „die wehrfähigen Männer“ (vgl. Gesenius-Wörterbuch). Sie steht zweimal im Vers. Am Ende sind gerade sie wehrlos.
+- **„Sie ließen sich beschneiden, *jeder Männliche*“** (wajimmolu, וַיִּמֹּלוּ): Das Verb steht in der Mehrzahl, das Subjekt in der Einzahl. *Kol sachar* gilt hier als Gruppe (Joüon S. 518).
+
+Schlagworte: Kongruenz
+
+## Genesis 34,25
+
+**Für Anfänger**
+
+- **„Als sie Schmerzen hatten“** (bihjotam ko'awim, בִּהְיוֹתָם כֹּאֲבִים): *Be-* mit dem Infinitiv „sein“ und einem Partizip.
+- **„Jeder sein Schwert“** (isch charbo, אִישׁ חַרְבּוֹ): *Isch* heißt hier „jeder“.
+
+**Für Fortgeschrittene**
+
+- **„Sicher“** (betach, בֶּטַח): Ein Nomen ohne Präposition als Umstandswort (Joüon S. 428, Gesenius § 118q). Auf wen bezieht es sich? **Entweder kamen die Brüder *ungehindert*, oder die Stadt fühlte sich *sicher* und war ahnungslos.**
+- **„Zwei Söhne Jaakows, … Dinas Brüder“:** Alle Söhne sind Dinas Brüder. Schimon und Lewi sind es auch durch dieselbe Mutter, Lea. Der Zusatz nennt den Beweggrund.
+
+Schlagworte: Übersetzungsfrage
+
+## Genesis 34,26
+
+**Für Anfänger**
+
+- **„Mit der Schärfe des Schwertes“** (le-fi charew, לְפִי־חָרֶב): Wörtlich „nach dem *Mund* des Schwertes“. Das Schwert „frisst“.
+
+**Für Fortgeschrittene**
+
+- **„*Chamor und Schechem* erschlugen sie“:** Die Objekte stehen vor dem Verb. Aus „allen Männlichen“ in Vers 25 werden die beiden Hauptpersonen herausgehoben.
+- **„Aus dem Haus Schechems“:** Erst hier erfährt man, dass Dina die ganze Zeit dort war. Das wirft neues Licht auf die Verhandlung.
+- **„Sie nahmen … und gingen hinaus“:** In Vers 2 nahm Schechem Dina, jetzt nehmen sie die Brüder. „Hinausgehen“ stand in Vers 1.
+
+## Genesis 34,27
+
+**Für Anfänger**
+
+- **„Die Erschlagenen“** (ha-chalalim, הַחֲלָלִים): Eigentlich „die Durchbohrten“.
+- **„Sie plünderten“** (wajawossu, וַיָּבֹזּוּ): Von בזז.
+
+**Für Fortgeschrittene**
+
+- **„Weil *sie* unrein gemacht hatten“** (timme'u, טִמְּאוּ): Jetzt Mehrzahl. In den Versen 5 und 13 war es nur einer. Hier wird die ganze Stadt verantwortlich gemacht. *Ascher* bedeutet „weil“ (Gesenius-Wörterbuch).
+- **„Die Söhne Jaakows“ ohne „und“:** Der Satz setzt neu ein. Sind alle Söhne gemeint oder wieder Schimon und Lewi? Der samaritanische Text hat „*und* die Söhne Jaakows“, was leichter als neue Gruppe zu verstehen ist.
+
+Schlagworte: Textvarianten
+
+## Genesis 34,28
+
+**Für Anfänger**
+
+- **„Ihre Esel“** (chamorehem, חֲמֹרֵיהֶם): *Chamor* heißt „Esel“ und klingt wie der Name von Schechems Vater.
+
+**Für Fortgeschrittene**
+
+- **Fünfmal „et“, dann erst das Verb:** Die ganze Beute steht vorn, „sie nahmen“ (lakachu, לָקָחוּ) am Ende (Merwe S. 504). Damit kommt das Leitwort „nehmen“ noch einmal.
+
+Schlagworte: Wortstellung · et
+
+## Genesis 34,29
+
+**Für Anfänger**
+
+- **„Ihr Vermögen“** (chelam, חֵילָם): *Chajil* heißt „Kraft“, auch „Heer“ und „Reichtum“.
+- **„Ihre kleinen Kinder“** (tappam, טַפָּם): *Taf* ist ein Sammelwort in der Einzahl.
+
+**Für Fortgeschrittene**
+
+- **„Sie führten gefangen weg“** (schawu, שָׁבוּ): Betont auf der letzten Silbe, von שׁבה. Mit dem Ton auf der ersten Silbe hieße es „sie kehrten zurück“, von שׁוב. Nur der Akzent zeigt den Unterschied (Merwe S. 36).
+- **„Und alles, was im Haus war“:** Nach „sie plünderten“ stört das „und“ (we-et, וְאֵת). Der samaritanische Text hat es nicht: „Sie plünderten alles, was im Haus war.“
+
+Schlagworte: Betonung · Textvarianten
+
+## Genesis 34,30
+
+**Für Anfänger**
+
+- **„Mich in Verruf bringen“** (lehaw'ischeni, לְהַבְאִישֵׁנִי): Hifil von באשׁ, wörtlich „mich stinkend machen“.
+- **„Wenige Leute“** (mete mispar, מְתֵי מִסְפָּר): „Leute *der Zahl*“, also so wenige, dass man sie zählen kann (Gesenius § 128n).
+
+**Für Fortgeschrittene**
+
+- **„Ihr habt mich ins Unglück gebracht“** (achartem, עֲכַרְתֶּם): *Achar* kehrt in Josua 7,25 wieder. Dort erklärt es den Namen des Tals Achor.
+- **„*Ich* bin wenige Leute“:** Einzahl und Mehrzahl stoßen zusammen. „Ich“ meint Jaakow mit seiner Familie (Gesenius § 141d).
+- **Acht Hinweise auf „ich“:** „mich“, „mich“, „ich“, „gegen mich“ und so weiter. Jaakow spricht von der Gefahr. Zu Dina und zur Tat selbst sagt er nichts.
+
+## Genesis 34,31
+
+**Für Anfänger**
+
+- **„Wie eine Hure“** (chesona, כְזוֹנָה): Davor steht das Fragewort *ha-* (הַכְזוֹנָה).
+
+**Für Fortgeschrittene**
+
+- **„*Darf* man so behandeln?“** (ja'ase, יַעֲשֶׂה): Das Imperfekt blickt auf Vergangenes und fragt, ob es so sein musste oder durfte (Joüon S. 344). „Er“ kann Schechem sein oder „man“. Der samaritanische Text hat „sie“.
+- **„*Unsere Schwester*“** (achotenu, אֲחוֹתֵנוּ): Das letzte Wort des Kapitels. Die Brüder antworten auf Jaakows „ich“ mit Dina. Eine Antwort Jaakows steht nicht da.
+
+Schlagworte: Textvarianten

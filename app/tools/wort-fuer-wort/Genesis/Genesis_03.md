@@ -1,0 +1,293 @@
+## Genesis 3,1
+
+**Für Anfänger**
+
+- **„Listig“** (arum, עָרוּם): Klingt wie „nackt“ in 2,25. In den Sprüchen ist das Wort ein Lob: „klug“.
+- **„Listiger als alle“** (arum mi-kol, עָרוּם מִכֹּל): Der Vergleich wird mit „von“ (min) gebildet: „listig weg von allen“.
+
+**Für Fortgeschrittene**
+
+- **„Der listigste“:** „Mehr als *alle*“ ergibt den höchsten Grad (Waltke S. 270, Merwe S. 272).
+- **„Hat Gott wirklich gesagt …?“** (af ki, אַף כִּי): Eine Frage ohne Fragewort. Joüon löst auf: „Ist es auch so, *dass* er gesagt hat?“ (S. 554 Anm.).
+- **„Nicht von jedem Baum“ oder „von keinem Baum“?** *Lo … mi-kol* kann beides heißen. Gesenius (§ 152b) und Merwe (S. 465) verstehen „von *keinem*“, Joüon „nicht von *jedem*“ (§ 160k). **Im ersten Fall verdreht die Schlange das Gebot, im zweiten gibt sie es richtig wieder und fragt nur scheinheilig.**
+
+Schlagworte: Wortspiel · Steigerung · Verneinung
+
+## Genesis 3,2
+
+**Für Anfänger**
+
+- **„Wir dürfen essen“** (nochel, נֹאכֵל): Das Imperfekt kann auch „dürfen“ bedeuten.
+- **„Von der Frucht der Bäume des Gartens“** (mi-pri ez ha-gan, מִפְּרִי עֵץ־הַגָּן): Drei Nomen in einer Kette. „Baum“ steht in der Einzahl und meint alle.
+
+**Für Fortgeschrittene**
+
+- **Kein doppeltes Verb:** Gott hatte in 2,16 mit Nachdruck gesagt „essen, ja essen darfst du“. Die Frau sagt nur „wir dürfen essen“.
+
+## Genesis 3,3
+
+**Für Anfänger**
+
+- **„Damit ihr nicht sterbt“** (pen temutun, פֶּן־תְּמֻתוּן): *Pen* warnt vor einer Folge.
+- **„Nicht berühren“** (lo tigge'u, לֹא תִגְּעוּ): Davon stand in 2,17 nichts.
+
+**Für Fortgeschrittene**
+
+- **Aus „gewiss“ wird „damit nicht“:** In 2,17 hieß es „sterben musst du“. *Pen* nennt den Tod nur noch als Gefahr, die man meiden will (vgl. Joüon S. 597).
+- **„Ihr werdet sterben“ mit -n** (temutun, תְּמֻתוּן): Eine längere, volltönende Endung statt *temutu*. Sie steht auch in Vers 4.
+
+## Genesis 3,4
+
+**Für Anfänger**
+
+- **„Keineswegs werdet ihr sterben“** (lo mot temutun, לֹא־מוֹת תְּמֻתוּן): Die Schlange nimmt Gottes Worte auf und setzt „nicht“ davor.
+
+**Für Fortgeschrittene**
+
+- **Ungewöhnliche Stellung des „nicht“:** Es steht sonst direkt vor dem gebeugten Verb: „sterben *nicht* werdet ihr“. Hier steht es vor beiden (Joüon § 123o). Man kann darin ein Zitat von 2,17 hören. Joüon hält eine solche Anspielung nicht für sehr wahrscheinlich.
+
+## Genesis 3,5
+
+**Für Anfänger**
+
+- **„Gott weiß“** (jodea elohim, יֹדֵעַ אֱלֹהִים): Partizip: Er weiß es die ganze Zeit.
+- **„Wie Gott“** (ke-elohim, כֵּאלֹהִים): Oder „wie göttliche Wesen“. Die Form lässt beides zu.
+
+**Für Fortgeschrittene**
+
+- **„Erkennend Gut und Böse“** (jod'e, יֹדְעֵי): Mehrzahl. Es kann zu „ihr“ gehören („ihr werdet … Erkennende“) oder zu „elohim“, dann wären „göttliche Wesen“ gemeint. So übersetzt Waltke (S. 203).
+- **„Und“ nach der Zeitangabe:** „Am Tag, da ihr davon esst, *und* es öffnen sich …“. Das Waw leitet hier den Hauptsatz ein (Waltke S. 537, vgl. Merwe S. 185).
+
+Schlagworte: Plural · Waw
+
+## Genesis 3,6
+
+**Für Anfänger**
+
+- **„Eine Lust“** (taawa, תַּאֲוָה) und **„begehrenswert“** (nechmad, נֶחְמָד): „Begehrenswert“ waren in 2,9 *alle* Bäume.
+- **„Bei ihr“** (imma, עִמָּהּ): Der Mann ist dabei.
+
+**Für Fortgeschrittene**
+
+- **„Ihrem Mann, der *bei ihr war*“:** „Bei ihr“ gehört zu „Mann“, nicht zu „sie gab“ (Joüon § 132a, Gesenius § 131t, Waltke S. 74). Er kommt also nicht erst später dazu.
+- **Kurze Schritte:** sehen, nehmen, essen, geben, essen. Nach drei langen Begründungen geht alles sehr schnell.
+- **„Um klug zu werden“** (lehaskil, לְהַשְׂכִּיל): Hifil. Es kann auch heißen „anzusehen“. Dann stünde zweimal dasselbe da.
+
+## Genesis 3,7
+
+**Für Anfänger**
+
+- **„Sie wurden geöffnet“** (wattippakachna, וַתִּפָּקַחְנָה): Nifal, genau das Verb der Schlange aus Vers 5. Was sie erkennen, ist aber etwas anderes: dass sie nackt sind.
+- **„Schurze“** (chagorot, חֲגֹרֹת): Von „gürten“.
+
+**Für Fortgeschrittene**
+
+- **Zwei Wörter für „nackt“:** In 2,25 *arummim*, hier *erummim* (עֵירֻמִּם). Verwandt, aber nicht dieselbe Bildung (Gesenius § 85t). Damit ist auch der Gleichklang mit „listig“ vorbei.
+- **„Sie machten *sich*“** (lahem, לָהֶם): Das gewöhnliche Fürwort dient auch rückbezüglich.
+
+## Genesis 3,8
+
+**Für Anfänger**
+
+- **„Stimme“ oder „Geräusch“** (kol, קוֹל): Das Wort heißt beides.
+- **„Beim Wind des Tages“** (le-ruach ha-jom, לְרוּחַ הַיּוֹם): Die kühle Tageszeit.
+
+**Für Fortgeschrittene**
+
+- **„Umhergehend“** (mithallech, מִתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, ohne Ziel (Waltke S. 427). Ohne Artikel, also kein Beiwort, sondern ein Zustand: „*wie er* umherging“ (Joüon § 127a, Gesenius § 118p).
+- **„Es versteckte sich der Mensch und seine Frau“:** Das Verb steht in der Einzahl, obwohl zwei handeln. Es kommt vor dem Subjekt und richtet sich nach dem ersten.
+
+## Genesis 3,9
+
+**Für Anfänger**
+
+- **„Wo bist du?“** (ajjekka, אַיֶּכָּה): „Wo“ (ajje) mit der Endung „du“ in einem einzigen Wort.
+
+**Für Fortgeschrittene**
+
+- **Frage als Gesprächsanfang:** Die Grammatik verrät nicht, ob der Fragende die Antwort kennt. Ebenso „Wo ist Hewel?“ in 4,9.
+
+## Genesis 3,10
+
+**Für Anfänger**
+
+- **„Ich fürchtete mich“** (wa'ira, וָאִירָא): Von „fürchten“ (jare, ירא).
+
+**Für Fortgeschrittene**
+
+- **„*Deine Stimme* hörte ich“:** Das Objekt steht vorn, vor dem Verb. Es antwortet auf „Wo bist du?“ mit dem, was ihn erschreckt hat (vgl. Joüon S. 415).
+- **„Nackt bin ich“:** Auch hier steht das Wichtige zuerst.
+
+## Genesis 3,11
+
+**Für Anfänger**
+
+- **„Wer hat dir gesagt?“** (mi higgid lecha, מִי הִגִּיד לְךָ): *Mi* heißt „wer“.
+- **„Nicht zu essen“** (lewilti, לְבִלְתִּי): Ein Infinitiv wird nicht mit *lo* verneint, sondern mit diesem Wort.
+
+**Für Fortgeschrittene**
+
+- **„Ich befahl, *nicht* zu …“:** So sagt das Hebräische „verbieten“. Ein eigenes Verb dafür hat es nicht (Joüon S. 571).
+- **Frage oder Ausruf?** *Ha-* leitet eine Frage ein: „Hast du gegessen?“ Joüon hört hier einen Ausruf: „Du hast also gegessen!“ (§ 161b).
+
+## Genesis 3,12
+
+**Für Anfänger**
+
+- **„*Sie* gab mir“** (hi natna li, הִוא נָתְנָה־לִּי): Das „sie“ wäre nicht nötig, das Verb sagt es schon.
+
+**Für Fortgeschrittene**
+
+- **„Die Frau, die du mir gegeben hast – *sie* gab mir“:** Die Frau wird vorangestellt und dann noch einmal genannt (Joüon § 156e, Merwe S. 287, Waltke S. 129). So rückt die Schuld nach vorn: erst die Frau, dann „die *du* gegeben hast“, ganz zuletzt „und ich aß“.
+- **„Geben“ zweimal:** Gott gab die Frau, die Frau gab die Frucht.
+
+Schlagworte: Wortstellung · Stil
+
+## Genesis 3,13
+
+**Für Anfänger**
+
+- **„Was hast du da getan?“** (ma sot assit, מַה־זֹּאת עָשִׂית): *Sot* („dies“) verstärkt die Frage.
+- **„Sie hat mich getäuscht“** (hischi'ani, הִשִּׁיאַנִי): Hifil von נשׁא.
+
+**Für Fortgeschrittene**
+
+- **„Dies“ in der Frage:** Es ändert den Sinn kaum, macht aber den Ton lebhaft: „Was hast du bloß getan?“ (Joüon § 143g, Waltke S. 323).
+- **„*Die Schlange* hat mich getäuscht“:** Das Subjekt steht vor dem Verb. Auch sie nennt zuerst den Schuldigen.
+
+## Genesis 3,14
+
+**Für Anfänger**
+
+- **„Weil“** (ki, כִּי): Hier steht der Grund vor der Folge.
+- **„Bauch“** (gachon, גָּחוֹן): Nur noch in Levitikus 11,42.
+
+**Für Fortgeschrittene**
+
+- **„Verflucht *vor* allem Vieh“** (mi-kol, מִכָּל): Dasselbe *mi-kol* wie „listiger *als alle*“ in Vers 1 (Waltke S. 270). Der Rang der Schlange wird mit denselben Worten umgekehrt. *Min* kann allerdings auch „weg von“ heißen: aus dem Kreis der Tiere ausgestoßen.
+- **Nur die Schlange wird nicht gefragt:** Mann und Frau bekommen eine Frage, sie sofort das Urteil.
+
+## Genesis 3,15
+
+**Für Anfänger**
+
+- **„Feindschaft“** (ewa, אֵיבָה): Von „Feind“ (ojew).
+- **„Nachkommen“** (sera, זֶרַע): Wörtlich „Same“, Einzahl für viele, wie in 22,17.
+
+**Für Fortgeschrittene**
+
+- **„*Er* … und *du*“** (hu … we-atta, הוּא … וְאַתָּה): Die Fürwörter stellen beide einander gegenüber (Joüon § 146a, Merwe S. 295, Waltke S. 295).
+- **Wer ist „er“?** Das Wort bezieht sich auf „Same“, und das ist im Hebräischen männlich. Die Einzahl folgt also aus der Grammatik und meint die Nachkommen insgesamt.
+- **„Am Kopf, an der Ferse“:** Beide Wörter stehen ohne Präposition. Sie sagen, *wo* es trifft (Joüon § 126g, Waltke S. 172).
+- **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. „Zermalmen“ passt am besten zum Kopf (Gesenius-Wörterbuch). Im Hebräischen tun beide mit demselben Verb dasselbe.
+
+Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
+
+## Genesis 3,16
+
+**Für Anfänger**
+
+- **„Vermehren, ja vermehren“** (harba arbe, הַרְבָּה אַרְבֶּה): Dieselbe Wendung ist in 22,17 ein Segen (siehe Karte „Infinitivus absolutus“).
+- **„Mühe“** (izzawon, עִצָּבוֹן): Dasselbe Wort gilt in Vers 17 dem Mann.
+
+**Für Fortgeschrittene**
+
+- **„Deine Mühe und deine Schwangerschaft“:** Oft versteht man beides als eines: „die Mühe deiner Schwangerschaft“.
+- **„Nach deinem Mann dein Verlangen“:** „Nach deinem Mann“ steht betont voran, ein Verb fehlt (Joüon § 154ff).
+- **„Verlangen“** (teschuka, תְּשׁוּקָה): Nur dreimal im Tanach. In 4,7 kehrt der ganze Satz fast wörtlich wieder, dort von der Sünde, die nach Kajin verlangt.
+
+## Genesis 3,17
+
+**Für Anfänger**
+
+- **„Um deinetwillen“** (baawurecha, בַּעֲבוּרֶךָ): Gibt den Grund an.
+- **„Verflucht“** (arura, אֲרוּרָה): Weiblich, denn verflucht ist der Erdboden, nicht der Mensch.
+
+**Für Fortgeschrittene**
+
+- **„Auf die Stimme hören“** mit *le-* (לְקוֹל), nicht mit *be-* wie in 22,18. Vgl. Waltke S. 207.
+- **„Du wirst ihn essen“** (tochalenna, תֹּאכֲלֶנָּה): Wörtlich „du wirst den *Erdboden* essen“, gemeint ist, was er trägt. Fünfmal steht in den Versen 17 bis 19 „essen“.
+- **Mensch und Erdboden:** Das Wortpaar aus 2,5 und 2,7 kehrt als Strafe wieder.
+
+## Genesis 3,18
+
+**Für Anfänger**
+
+- **„Dorn und Distel“** (koz wedardar, קוֹץ וְדַרְדַּר): *Dardar* steht nur noch in Hosea 10,8, wieder zusammen mit *koz*.
+
+**Für Fortgeschrittene**
+
+- **„Sie lässt dir sprießen“** (tazmiach, תַּצְמִיחַ): Dasselbe Verb wie in 2,9, wo Gott die Bäume sprießen ließ.
+
+## Genesis 3,19
+
+**Für Anfänger**
+
+- **„Im Schweiß“** (be-se'at, בְּזֵעַת): Dieses Wort steht im Tanach nur hier.
+- **„Dein Angesicht“** (appecha, אַפֶּיךָ): Eigentlich „deine Nase“. In die Nase blies Gott in 2,7 den Lebensatem.
+
+**Für Fortgeschrittene**
+
+- **„*Staub* bist du“** (afar atta, עָפָר אַתָּה): Die Aussage steht betont vor dem Subjekt (Gesenius § 141l).
+- **Der Kreis schließt sich:** Staub, Erdboden, genommen, zurückkehren. Der Vers nimmt 2,7 Wort für Wort zurück.
+- **Betonung verschoben:** In *tochal lechem* rückt der Ton nach vorn, wie in 1,5 (Gesenius § 29e).
+
+## Genesis 3,20
+
+**Für Anfänger**
+
+- **„Chawa“** (חַוָּה): Eva. Der Vers erklärt den Namen mit „lebend“ (chaj, חָי).
+
+**Für Fortgeschrittene**
+
+- **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung.
+- **„Sie *war* Mutter“** (hajta, הָיְתָה): Das Perfekt sieht vom Ende her: Sie ist es geworden.
+
+## Genesis 3,21
+
+**Für Anfänger**
+
+- **„Er bekleidete sie“** (wajalbischem, וַיַּלְבִּשֵׁם): Hifil von „anziehen“: jemanden anziehen lassen.
+- **„Röcke aus Fell“** (kotnot or, כָּתְנוֹת עוֹר): „Fell“ (or, mit Ajin) klingt wie „Licht“ (or, אוֹר, mit Alef).
+
+**Für Fortgeschrittene**
+
+- **„Er machte ihnen“:** In Vers 7 machten sie *sich* Schurze, jetzt macht Gott ihnen Kleider. Dasselbe Verb.
+
+## Genesis 3,22
+
+**Für Anfänger**
+
+- **„Siehe“** (hen, הֵן): Kurzform von *hinne*.
+- **„Dass er nur nicht“** (pen, פֶּן): Dasselbe Wort wie in Vers 3.
+
+**Für Fortgeschrittene**
+
+- **„Wie *einer von uns*“** (ke-achad mimmennu, כְּאַחַד מִמֶּנּוּ): „Einer“ steht in der verbundenen Form, obwohl eine Präposition folgt (Joüon § 129o, Waltke S. 139). Zum „uns“ siehe 1,26.
+- **Der Satz bricht ab:** „Und nun, dass er nur nicht seine Hand ausstreckt …“. Ein Hauptsatz folgt nicht. Vers 23 antwortet mit einer Handlung.
+- **„Und leben“** (wachaj, וָחַי): Eine alte, kurze Form von „leben“ (Gesenius § 76i).
+
+## Genesis 3,23
+
+**Für Anfänger**
+
+- **„Er schickte ihn fort“** (wajeschallechehu, וַיְשַׁלְּחֵהוּ): Piel. Im Kal heißt dasselbe Verb „ausstrecken, schicken“.
+
+**Für Fortgeschrittene**
+
+- **Ein Verb, zwei Seiten:** „Dass er nicht die Hand *ausstrecke*“ (Kal, V. 22), „und er *schickte* ihn *fort*“ (Piel). Die Antwort hat dieselbe Wurzel.
+- **„Von dem er genommen war *von dort*“** (mi-scham, מִשָּׁם): „Von dort“ nimmt das „welcher“ noch einmal auf (Gesenius § 138c, Waltke S. 334, Merwe S. 304). Im Deutschen fällt es weg.
+
+## Genesis 3,24
+
+**Für Anfänger**
+
+- **„Er vertrieb“** (wajegaresch, וַיְגָרֶשׁ): Stärker als „fortschicken“.
+- **„Zu hüten“** (lischmor, לִשְׁמֹר): In 2,15 sollte der Mensch den Garten hüten. Jetzt wird er vor ihm gehütet.
+
+**Für Fortgeschrittene**
+
+- **„Der Weg *zum* Baum“** (derech ez, דֶּרֶךְ עֵץ): Wörtlich „der Weg *des* Baumes“. Die Verbindung zweier Nomen kann auch das Ziel meinen (Gesenius § 128h, Waltke S. 138).
+- **„Die sich hin und her wendet“** (ha-mithappechet, הַמִּתְהַפֶּכֶת): Hitpael, eine wiederholte Bewegung wie „umhergehen“ in Vers 8.
+
+Schlagworte: Status constructus · Hitpael

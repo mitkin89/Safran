@@ -1,0 +1,301 @@
+## Genesis 2,1
+
+**Für Anfänger**
+
+- **„Sie wurden vollendet“** (wajechullu, וַיְכֻלּוּ): Passiv (Pual) von „vollenden“ (kala, כלה).
+- **„Ihr Heer“** (zewa'am, צְבָאָם): Sonst das Wort für eine Truppe. Hier alles, was Himmel und Erde füllt.
+
+**Für Fortgeschrittene**
+
+- **Zusammenfassung statt neuer Handlung:** Die Erzählform kann auch zurückblicken und einen Abschnitt abschließen (Merwe S. 191, Waltke S. 550): „So wurden vollendet …“.
+
+## Genesis 2,2
+
+**Für Anfänger**
+
+- **„Er vollendete“** (wajechal, וַיְכַל): Dasselbe Verb wie in Vers 1, jetzt aktiv (Piel) und verkürzt.
+- **„Er ruhte“** (wajischbot, וַיִּשְׁבֹּת): Eigentlich „er hörte auf“. Daher das Wort „Schabbat“.
+- **„Werk“** (melacha, מְלָאכָה): Aufgabe, Arbeit. Dasselbe Wort steht später beim Arbeitsverbot am Schabbat.
+
+**Für Fortgeschrittene**
+
+- **Am siebten Tag vollendet?** So steht es im masoretischen Text. Der samaritanische Text hat „am *sechsten* Tag“ und umgeht damit die Frage, ob Gott am siebten Tag noch gearbeitet hat.
+- **„Sein Werk, das er gemacht hatte“:** Dreimal in zwei Versen steht dieser oder ein ähnlicher Satz. Der Nebensatz bestimmt das Wort „Werk“ näher (Gesenius § 138a).
+
+Schlagworte: Textvarianten · Schabbat
+
+## Genesis 2,3
+
+**Für Anfänger**
+
+- **„Er heiligte“** (wajekaddesch, וַיְקַדֵּשׁ): Piel von „heilig sein“. Das erste „heilig“ der Tora gilt einem Tag, nicht einem Ort.
+- **„Denn“** (ki, כִּי): Nennt den Grund.
+
+**Für Fortgeschrittene**
+
+- **„Das Gott geschaffen hatte *zu machen*“** (la'assot, לַעֲשׂוֹת): Der Infinitiv am Ende ist schwierig. Joüon erwägt die Bedeutung „indem er es machte“: das Werk, das Gott machend geschaffen hatte (S. 408).
+- **„Der siebte Tag“** (jom ha-schewii, יוֹם הַשְּׁבִיעִי): Artikel nur beim Zahlwort, wie in 1,31 (Joüon § 138b).
+
+## Genesis 2,4
+
+**Für Anfänger**
+
+- **„Dies sind“** (elle, אֵלֶּה): Mehrzahl von „dieser“.
+- **„Nachkommen, Geschichte“** (toledot, תּוֹלְדוֹת): Von „gebären, zeugen“ (jalad, ילד).
+- **„Am Tag, als …“** (be-jom, בְּיוֹם): Mit Infinitiv heißt es einfach „als“, nicht „an einem einzigen Tag“.
+
+**Für Fortgeschrittene**
+
+- **„Als sie geschaffen wurden“** (be-hibaram, בְּהִבָּרְאָם): Infinitiv Nifal mit Suffix, wörtlich „bei ihrem Geschaffenwerden“ (Gesenius § 114q). Das He wird in den Handschriften kleiner geschrieben (Joüon S. 67).
+- **„Himmel und Erde“, dann „Erde und Himmel“:** Der Vers dreht die Reihenfolge um. Beim zweiten Mal fehlt auch der Artikel (Waltke S. 250). Der samaritanische Text hat beide Male „Himmel“ zuerst.
+- **„Dies“ zeigt zurück oder voraus:** Joüon bezieht es hier auf das schon Gesagte, 5,1 dagegen auf das Folgende (S. 498).
+- **Zum ersten Mal zwei Namen:** Ab hier steht „der EWIGE, Gott“ nebeneinander.
+
+Schlagworte: Infinitiv · Schreibung · Textvarianten
+
+## Genesis 2,5
+
+**Für Anfänger**
+
+- **„Noch nicht“** (terem, טֶרֶם): Steht mit dem Imperfekt, auch wenn von der Vergangenheit die Rede ist.
+- **„Es war nicht da“** (ajin, אַיִן): „Mensch war nicht da“. Das Wort steht hier hinter dem Nomen.
+- **„Mensch“ und „Erdboden“** (adam, אָדָם; adama, אֲדָמָה): Das Wortpaar trägt das ganze Kapitel.
+
+**Für Fortgeschrittene**
+
+- **„Noch nicht“ mit Imperfekt:** Es bezeichnet, was zu diesem Zeitpunkt noch ausstand (Joüon § 113j, Gesenius § 152r).
+- **„Alles … noch nicht“ heißt „noch kein“:** Das Hebräische sagt „alles Gesträuch war noch nicht“ (Gesenius § 152r).
+- **Volle Form „ajin“:** Sie steht, wenn das Wort vom Folgenden getrennt ist (Joüon S. 569, Gesenius § 152k).
+- **„Gesträuch“** (siach, שִׂיחַ): Selten, viermal im Tanach.
+
+## Genesis 2,6
+
+**Für Anfänger**
+
+- **„Dunst“ oder „Quelle“** (ed, אֵד): Das Wort steht nur noch in Ijob 36,27. Seine Bedeutung war schon den alten Übersetzern unsicher (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„Er *stieg auf*“, immer wieder** (jaale, יַעֲלֶה): Das Imperfekt schildert hier etwas Andauerndes in der Vergangenheit (Joüon § 113f, Gesenius § 107b, Waltke S. 503).
+- **„Und *tränkte*“** (wehischka, וְהִשְׁקָה): Perfekt mit „und“ setzt diese Dauer fort (Joüon S. 373, Waltke S. 527).
+
+## Genesis 2,7
+
+**Für Anfänger**
+
+- **„Er formte“** (wajjizer, וַיִּיצֶר): Das Verb des Töpfers.
+- **„Den Menschen … vom Erdboden“** (ha-adam … min ha-adama): Das Wortspiel aus Vers 5. Im Deutschen etwa: „Erdling von der Erde“.
+- **„Lebendiges Wesen“** (nefesch chaja, נֶפֶשׁ חַיָּה): Dasselbe wie bei den Tieren in 1,20. Der Mensch *hat* keine nefesch, er *wird* eine.
+
+**Für Fortgeschrittene**
+
+- **„Er formte den Menschen Staub“:** Zwei Objekte, ohne „aus“. Das zweite nennt den Stoff (Gesenius § 117hh, Joüon § 125v, Waltke S. 174).
+- **Zwei Jod in „er formte“:** In Vers 19, bei den Tieren, steht dieselbe Form mit nur einem Jod (וַיִּצֶר). Grammatisch ist es dasselbe Wort. Die Auslegung hat an den Unterschied angeknüpft.
+- **„Lebensatem“** (nischmat chajim, נִשְׁמַת חַיִּים): *Neschama* ist der Atem.
+
+Schlagworte: Wortspiel · Doppeltes Objekt · Schreibung
+
+## Genesis 2,8
+
+**Für Anfänger**
+
+- **„Er pflanzte“** (wajitta, וַיִּטַּע): Von נטע. Das Nun verschwindet im nächsten Buchstaben und verdoppelt ihn.
+- **„Im Osten“** (mi-kedem, מִקֶּדֶם): Wörtlich „von vorn“. Vorn ist, wo die Sonne aufgeht.
+
+**Für Fortgeschrittene**
+
+- **„Von“ als Ortsangabe:** *Min* bezeichnet hier nicht die Herkunft, sondern die Seite: „im Osten“ (Merwe S. 363).
+
+## Genesis 2,9
+
+**Für Anfänger**
+
+- **„Begehrenswert“** (nechmad, נֶחְמָד): Von „begehren“ (chamad, חמד). Es kehrt in 3,6 wieder und steht auch in den Zehn Geboten.
+- **„Allerlei Bäume“** (kol ez, כָּל־עֵץ): Ohne Artikel heißt *kol* hier „jede Art von“ (Gesenius § 127b).
+
+**Für Fortgeschrittene**
+
+- **Zwei Bäume, wo stehen sie?** „Der Baum des Lebens in der Mitte des Gartens *und* der Baum der Erkenntnis“: Die Ortsangabe schiebt sich zwischen beide. Joüon bezieht sie auf beide Bäume (§ 177t).
+- **„Der Baum des *Erkennens* von Gut und Böse“** (ha-daat tow wara, הַדַּעַת טוֹב וָרָע): „Erkennen“ behält die Kraft eines Verbs und hat selbst ein Objekt. Deshalb kann der Artikel davor stehen (Joüon S. 404, Waltke S. 602).
+
+## Genesis 2,10
+
+**Für Anfänger**
+
+- **„Er ging aus“** (joze, יֹצֵא): Partizip. Es malt ein Bild, das andauert.
+- **„Vier Arme“** (arba'a raschim, אַרְבָּעָה רָאשִׁים): Wörtlich „vier *Köpfe*“, also Anfänge von Flüssen.
+
+**Für Fortgeschrittene**
+
+- **Drei Verbformen für einen Fluss:** Partizip („er geht aus“), Imperfekt („er teilt sich“), Perfekt mit „und“ („und wird“). Gesenius erklärt den Wechsel: Das Partizip zeigt den stetigen Strom, das Imperfekt den Vorgang, der sich fortsetzt (§ 107d).
+
+## Genesis 2,11
+
+**Für Anfänger**
+
+- **„Der Name des *einen*“** (schem ha-echad, שֵׁם הָאֶחָד): Wieder steht „eins“ für „der erste“.
+
+**Für Fortgeschrittene**
+
+- **„Er *ist es*, der umfließt“** (hu ha-sowew, הוּא הַסֹּבֵב): Artikel vor dem Partizip. Der Satz sagt nicht nur, was der Fluss tut, sondern welcher Fluss es ist (Joüon § 137l, Gesenius § 126k, Waltke S. 248).
+- **„Wo *das* Gold ist“:** Stoffe können den Artikel haben, wo das Deutsche keinen setzt (Joüon S. 477).
+
+## Genesis 2,12
+
+**Für Anfänger**
+
+- **„Bedolach“ und „Schoham“** (בְּדֹלַח, שֹׁהַם): Ein duftendes Harz und ein Edelstein. *Bedolach* steht nur noch in Numeri 11,7, dort als Vergleich für das Manna.
+
+**Für Fortgeschrittene**
+
+- **„Jenes“ wird anders geschrieben als gelesen** (ha-hi, הַהִוא): Geschrieben steht *hu* („er“), gelesen wird *hi* („sie“), weil „Land“ weiblich ist. So fast überall in der Tora (Joüon § 39c).
+- **Kleiner Hilfsvokal in „und das Gold“** (usahaw, וּֽזֲהַב): Das Sajin bekommt ein kurzes a, damit man es deutlich spricht (Gesenius § 10g).
+
+## Genesis 2,13
+
+**Für Anfänger**
+
+- **„Der zweite“** (ha-scheni, הַשֵּׁנִי): Ab jetzt stehen gewöhnliche Ordnungszahlen.
+
+## Genesis 2,14
+
+**Für Anfänger**
+
+- **„Chiddekel“** (חִדֶּקֶל): Der Tigris. **„Perat“** (פְּרָת): Der Euphrat.
+
+**Für Fortgeschrittene**
+
+- **Der Euphrat wird nicht beschrieben:** Bei den drei anderen Flüssen folgt ein Partizip, hier nur der Name. Offenbar musste man ihn niemandem erklären.
+
+## Genesis 2,15
+
+**Für Anfänger**
+
+- **„Er setzte ihn“** (wajannichehu, וַיַּנִּחֵהוּ): Hifil von „ruhen“ (נוח).
+- **„Zu bebauen und zu hüten“** (le'owda uleschomra, לְעָבְדָהּ וּלְשָׁמְרָהּ): *Awad* heißt auch „dienen“, *schamar* auch „einhalten“.
+
+**Für Fortgeschrittene**
+
+- **„Ihn“ steht weiblich:** „Garten“ (gan) ist sonst männlich, „Garten Eden“ wird hier als weiblich behandelt (Gesenius § 122l, Waltke S. 104).
+
+## Genesis 2,16
+
+**Für Anfänger**
+
+- **„Essen darfst du“** (achol tochel, אָכֹל תֹּאכֵל): Zweimal dasselbe Verb (siehe Karte „Infinitivus absolutus“).
+- **„Er gebot“** (wajezaw, וַיְצַו): Von derselben Wurzel wie „Gebot“ (mizwa).
+
+**Für Fortgeschrittene**
+
+- **Erlaubnis, nicht Befehl:** Das doppelte Verb betont hier das Dürfen: „nach Belieben essen“ (Joüon § 123h, Gesenius § 113p, Merwe S. 164). Zuerst kommt die große Freiheit, dann das eine Verbot.
+
+## Genesis 2,17
+
+**Für Anfänger**
+
+- **„Du sollst nicht essen“** (lo tochal, לֹא תֹאכַל): *Lo* für ein dauerndes Verbot, wie in den Zehn Geboten.
+- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Dieselbe Bauart wie „essen darfst du“ in Vers 16.
+
+**Für Fortgeschrittene**
+
+- **Dasselbe Muster, anderer Sinn:** In Vers 16 „dürfen“, hier „gewiss“ (Gesenius § 113n, Joüon § 123e). Was der Infinitiv betont, zeigt erst der Zusammenhang.
+- **„Am Tag, da du isst“** (be-jom acholcha, בְּיוֹם אֲכָלְךָ): Kann auch einfach „sobald“ oder „wenn“ heißen, wie in 2,4. Vgl. Waltke S. 511. **Davon hängt ab, wie wörtlich man „am selben Tag sterben“ nimmt.**
+- **„Von ihm“ doppelt:** Der Baum steht vorn, und „von ihm“ nimmt ihn noch einmal auf. So bekommt er Gewicht.
+
+Schlagworte: Infinitivus absolutus · Verbot
+
+## Genesis 2,18
+
+**Für Anfänger**
+
+- **„Nicht gut“** (lo tow, לֹא־טוֹב): Nach siebenmal „gut“ das erste „nicht gut“.
+- **„Ihm entsprechend“** (ke-negdo, כְּנֶגְדּוֹ): Wörtlich „wie ihm gegenüber“.
+
+**Für Fortgeschrittene**
+
+- **„Das Alleinsein des Menschen ist nicht gut“:** Der Infinitiv ist das Subjekt (Joüon § 124b, Gesenius § 114a, Waltke S. 601).
+- **„Hilfe“** (eser, עֵזֶר): Das Wort sagt nichts über einen niedrigeren Rang. Oft ist Gott selbst die „Hilfe“, zum Beispiel Exodus 18,4.
+
+## Genesis 2,19
+
+**Für Anfänger**
+
+- **„Was er es nennen würde“** (ma jikra lo, מַה־יִּקְרָא־לוֹ): „Nennen“ heißt wörtlich „*zu* ihm rufen“.
+
+**Für Fortgeschrittene**
+
+- **„Er formte“ oder „er *hatte* geformt“?** Nach der Reihenfolge entstehen die Tiere erst nach dem Menschen, in Kapitel 1 davor. Manche übersetzen deshalb „er hatte geformt“. Joüon hält das für diese Verbform grammatisch sehr unregelmäßig (S. 362 Anm.).
+- **„Er brachte“, aber wen?** „Sie“ fehlt im Hebräischen. Ein Objekt, das schon genannt ist, kann wegfallen (Joüon § 146i).
+- **„Ihm“ für viele Tiere:** Die Einzahl meint jedes einzelne (Gesenius § 145m).
+
+## Genesis 2,20
+
+**Für Anfänger**
+
+- **„Er fand nicht“** (lo maza, לֹא־מָצָא): Für den Menschen fand sich keine Hilfe.
+
+**Für Fortgeschrittene**
+
+- **„*Für Adam*“ oder „*für den Menschen*“?** Die Vokale sagen „für Adam“ (ule-adam, וּלְאָדָם), ohne Artikel. Die Konsonanten ließen beides zu (Waltke S. 26).
+- **„Aber“:** Das Waw stellt hier gegenüber: Namen fand er, eine Hilfe nicht (Joüon § 172a).
+
+## Genesis 2,21
+
+**Für Anfänger**
+
+- **„Tiefschlaf“** (tardema, תַּרְדֵּמָה): Selten, siebenmal im Tanach. Auch Awraham fällt in 15,12 in eine *tardema*.
+- **„Eine von seinen Rippen“** (achat mi-zal'otaw, אַחַת מִצַּלְעֹתָיו): *Zela* heißt außerhalb dieser Geschichte „Seite“, etwa der Lade (Gesenius-Wörterbuch).
+
+**Für Fortgeschrittene**
+
+- **„An ihrer Stelle“** (tachtenna, תַּחְתֶּנָּה): Die Präposition hat ausnahmsweise eine Endung wie ein Verb (Joüon S. 313).
+
+## Genesis 2,22
+
+**Für Anfänger**
+
+- **„Er baute“** (wajiwen, וַיִּבֶן): Nicht „formen“ wie beim Menschen. Es ist das gewöhnliche Wort für das Bauen eines Hauses.
+
+**Für Fortgeschrittene**
+
+- **„*Zu* einer Frau“** (le-ischa, לְאִשָּׁה): Lamed nennt, was aus der Sache wird (vgl. Merwe S. 157).
+
+## Genesis 2,23
+
+**Für Anfänger**
+
+- **„Frau … Mann“** (ischa, אִשָּׁה; isch, אִישׁ): Ein Klangspiel. „Männin“ ist der Versuch, es im Deutschen nachzuahmen.
+- **„Diesmal“** (ha-paam, הַפַּעַם): Mit Artikel, wie „heute“ (ha-jom, „*der* Tag“).
+
+**Für Fortgeschrittene**
+
+- **Dreimal „diese“** (sot, זֹאת): Am Anfang, in der Mitte und als letztes Wort. Die erste Rede des Menschen beginnt und endet mit ihr.
+- **„Bein von meinem Bein“:** Kurze, gleich gebaute Glieder: Der Satz ist Dichtung.
+- **„Sie wurde genommen“** (lukacha, לֻקֳחָה): Zu erwarten wäre ein verdoppeltes Kof. Stattdessen steht ein kurzer o-Laut, beeinflusst vom u davor (Gesenius § 10h, § 52d).
+
+Schlagworte: Wortspiel · Dichtung
+
+## Genesis 2,24
+
+**Für Anfänger**
+
+- **„Darum“** (al ken, עַל־כֵּן): Leitet eine Folgerung ein. Hier spricht der Erzähler, nicht mehr der Mensch.
+- **„*Ein* Fleisch“** (basar echad, בָּשָׂר אֶחָד): „Fleisch“ kann auch „Verwandtschaft“ heißen, wie in 29,14.
+
+**Für Fortgeschrittene**
+
+- **„Er verlässt“, nicht „er wird verlassen“:** Das Imperfekt nennt, was immer wieder geschieht (Gesenius § 112m, Waltke S. 527).
+- **Andere Lesart:** Der samaritanische Text hat „und es wird *von ihnen beiden* ein Fleisch“.
+
+## Genesis 2,25
+
+**Für Anfänger**
+
+- **„Nackt“** (arummim, עֲרוּמִּים): Im nächsten Vers heißt die Schlange „listig“ (arum, עָרוּם). Die beiden Wörter klingen fast gleich.
+
+**Für Fortgeschrittene**
+
+- **„Sie schämten sich nicht voreinander“** (jitboschaschu, יִתְבֹּשָׁשׁוּ): Eine seltene Form (Hitpolel) von „sich schämen“. Sie drückt die Gegenseitigkeit aus (Waltke S. 431).
+- **Übergang:** Dieser Vers gehört grammatisch zum Vorigen, bereitet mit „nackt“ aber schon Kapitel 3 vor.
+
+Schlagworte: Wortspiel · Gegenseitigkeit
