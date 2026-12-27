@@ -151,5 +151,5 @@
 - **Samson Raphael Hirsch** (1867 bis 1878): Er sucht in jedem Wort die Wurzel und geht deshalb oft eigene Wege.
 - **Lazarus Goldschmidt** (1921): Er steht oft den Wörterbüchern seiner Zeit nahe.
 - **Buber-Rosenzweig** (Neubearbeitung ab 1954): Martin Buber und Franz Rosenzweig wollen das Hebräische im Deutschen hörbar machen. Dieselbe hebräische Wurzel bekommt möglichst dasselbe deutsche Wort. Angeführt werden nur einzelne Wörter.
-- **Wörterbücher:** Gesenius (Ausgabe von 1915) und Brown-Driver-Briggs (1906) sind über hundert Jahre alt. Sie sind Stimmen in diesem Gespräch, nicht der Schiedsrichter.
+- **HALOT** (1994 bis 2000): Das hebräische und aramäische Wörterbuch von Koehler und Baumgartner in englischer Fassung. Es vergleicht das Hebräische mit verwandten Sprachen, auch mit dem Ugaritischen. Dieses wurde erst im 20. Jahrhundert entdeckt. Auch HALOT ist eine Stimme in diesem Gespräch, nicht der Schiedsrichter.
 - **Die Mehrheit entscheidet nicht.** Übersetzer kannten einander und folgten einander.

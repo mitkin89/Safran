@@ -85,7 +85,7 @@ Schlagworte: Waw · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er segnete“ oder „er grüßte“?** (wajewarech, וַיְבָרֶךְ): *Berech* heißt beides, denn man grüßte mit einem Segenswunsch. **Davon hängt ab, ob Jaakow vor Pharao nur höflich ist oder ihn segnet.**
-- **Übersetzungen:** „Segnete“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Grüßte“: Mendelssohn, das Gesenius-Wörterbuch.
+- **Übersetzungen:** „Segnete“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Grüßte“: Mendelssohn. HALOT erklärt „segnen“ hier so: jemandem besondere Kraft wünschen.
 
 Schlagworte: Übersetzungsfrage · Segen
 
@@ -134,7 +134,7 @@ Schlagworte: Wortwahl · Status constructus
 **Für Fortgeschrittene**
 
 - **Mehr als erbeten:** Die Brüder wollten in Vers 4 nur „als Fremde wohnen“. Josef gibt ihnen Besitz.
-- **„Im Land Ramses“** (rameses, רַעְמְסֵס): So heißt in Exodus 1,11 eine Stadt. Hier meint der Name eine Gegend, wohl dieselbe wie Goschen in Vers 6. Die genaue Lage ist unsicher (Gesenius-Wörterbuch).
+- **„Im Land Ramses“** (rameses, רַעְמְסֵס): So heißt in Exodus 1,11 eine Stadt. Hier meint der Name eine Gegend, wohl dieselbe wie Goschen in Vers 6. So unterscheidet auch HALOT: einmal die Residenz des Pharao, einmal das Gebiet.
 
 Schlagworte: Ägypten · Ortsnamen
 
@@ -157,7 +157,7 @@ Schlagworte: Ägypten · Ortsnamen
 
 **Für Fortgeschrittene**
 
-- **„Es verschmachtete“** (wattelah, וַתֵּלַהּ): Dieses Verb steht nur hier im Tanach. Die Wörterbücher von Gesenius und Brown-Driver-Briggs erklären es als Nebenform von לאה, „müde sein“.
+- **„Es verschmachtete“** (wattelah, וַתֵּלַהּ): Dieses Verb steht nur hier im Tanach. HALOT nennt zwei Ableitungen: von להה, einer Nebenform von לאה, „ermatten“, oder von ילה, „sich ängstigen“. **Davon hängt ab, ob das Land erschöpft ist oder verzweifelt.**
 - **„Denn“** (ki, כִּי): Nennt den Grund für das fehlende Brot (Merwe S. 434).
 - **Ein He, das man hört:** Das letzte He von *wattelah* trägt einen Punkt (Mappik). Es wird also gesprochen und gehört zur Wurzel. In 40,19 steht mit denselben Buchstaben „und er wird aufhängen“, dort ohne diesen Punkt. Die Masora vermerkt zu unserem Wort: „einmalig, mit Mappik“ (London, Add. Ms. 21160).
 
@@ -226,7 +226,7 @@ Schlagworte: Bildsprache · Präpositionen
 
 - **„Im zweiten Jahr“** (ha-schenit, הַשֵּׁנִית): Das Jahr nach „jenem Jahr“. Es muss nicht das zweite Jahr der Hungersnot sein.
 - **„Wir verhehlen nicht, dass“** (ki im, כִּי אִם): Meist heißt *ki im* „außer“ oder „sondern“. Hier hat jedes Wort seinen eigenen Sinn, „dass, da“.
-- **„Außer“** (bilti im, בִּלְתִּי אִם): Hier ist *im* überflüssig (Gesenius-Wörterbuch).
+- **„Außer“** (bilti im, בִּלְתִּי אִם): Die beiden Wörter bilden eine Einheit: „nichts außer“ (HALOT).
 
 ## Genesis 47,19
 
@@ -293,7 +293,7 @@ Schlagworte: Perfekt · Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Da, nehmt!“** (he, הֵא): Ein Ausruf, der nur hier und in Ezechiel 16,43 steht. Sein genauer Sinn ist nicht sicher (Waltke S. 684). Das Gesenius-Wörterbuch versteht „siehe, da“.
+- **„Da, nehmt!“** (he, הֵא): Ein Ausruf, der nur hier und in Ezechiel 16,43 steht. Sein genauer Sinn ist nicht sicher (Waltke S. 684). HALOT versteht „siehe!“.
 - **„Euch … und euren Boden“:** Josef kauft beides „für Pharao“ und nicht für sich.
 
 Schlagworte: Seltene Wörter

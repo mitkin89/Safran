@@ -140,7 +140,7 @@ Schlagworte: Nur hier im Tanach · Rückbezug
 
 **Für Fortgeschrittene**
 
-- **„Ich hatte nicht gedacht“** (lo fillalti, לֹא פִלָּלְתִּי): Von פלל. Die Wurzel kennt man aus „beten“ (hitpallel). Hier heißt sie „urteilen, vermuten“ (Gesenius-Wörterbuch).
+- **„Ich hatte nicht gedacht“** (lo fillalti, לֹא פִלָּלְתִּי): Von פלל. Die Wurzel kennt man aus „beten“ (hitpallel). Hier heißt sie „annehmen, vermuten“ (HALOT). „Vermuten“ ist vielleicht sogar die Grundbedeutung.
 - **„Zu sehen“** (re'o, רְאֹה): Eine seltene Nebenform. Der gewöhnliche Infinitiv *re'ot* steht in Vers 10. „Dein Gesicht“ ist hier Objekt: „*dein Gesicht* zu sehen“ (Gesenius § 115b).
 - **Mit He geschrieben:** Die Masora merkt zu *re'o* an: „einmalig, mit He geschrieben“ (Berlin, Ms. or. quart. 9). Die ungewöhnliche Form ist also kein Versehen des Schreibers.
 
@@ -183,7 +183,7 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„Er kreuzte seine Hände“** (sikkel, שִׂכֵּל): In diesem Sinn nur hier. Raschi zur Stelle leitet es von שׂכל, „klug sein“, ab: Er lenkte seine Hände mit Einsicht. **Davon hängt ab, ob das Wort die Bewegung beschreibt oder die Absicht dahinter.**
-- **Übersetzungen:** „Kreuzen“: Septuaginta, Goldschmidt, Buber-Rosenzweig („querte“), dazu die Wörterbücher von Gesenius und Brown-Driver-Briggs. „Mit Bedacht“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
+- **Übersetzungen:** „Kreuzen“: Septuaginta, Goldschmidt, Buber-Rosenzweig („querte“), HALOT. „Mit Bedacht“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
 - **„Denn“ oder „obwohl“?** (ki, כִּי): „*Denn* Menasche war der Erstgeborene“ begründet, warum er die Hände kreuzen musste. „*Obwohl*“ betont den Gegensatz.
 
 Schlagworte: Nur hier im Tanach · Übersetzungsfrage
@@ -297,7 +297,7 @@ Schlagworte: Partizip
 
 **Für Fortgeschrittene**
 
-- **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken, Landstrich“ (Gesenius-Wörterbuch). Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
+- **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken“. HALOT hält auch das wörtliche „Schulter, Schulterstück“ für möglich. Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
 - **Übersetzungen:** „Ein Teil mehr“: Mendelssohn, Philippson, Goldschmidt. „Einmütig“: Zunz-Bibel, nach dem Bild „mit *einer* Schulter“ wie in Zefanja 3,9. „Die Würde des *einen*“ über den Brüdern: Hirsch. Buber-Rosenzweig verbinden Bild und Sinn: „schulterhoch, ein Teil“. Die Stadt nennt keine der sechs.
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.
