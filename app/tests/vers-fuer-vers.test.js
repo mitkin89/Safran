@@ -22,4 +22,6 @@ const all = {}; new Function('window', fs.readFileSync(path.join(__dirname, '../
 const portraitOf = new Function('window', `return ${src}`)(all);
 assert.equal(portraitOf('KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert)'), null);
 assert.equal(portraitOf('Hoffmann').img, 'hoffmann.jpg');
+assert.equal(portraitOf('Urim (KI-Entwurf) on Genesis').img, 'urim.png'); assert.equal(portraitOf('Tummim (KI-Entwurf)').img, 'tummim.png');
+assert.equal(portraitOf('KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch (Entwurf, noch nicht redigiert)'), null);
 console.log('vers-fuer-vers: ok');
