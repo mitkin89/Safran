@@ -47,7 +47,7 @@ window.LibraryCommentary = (() => {
     function cmtTopName() {
       const P = $('#cmtPanel'), cs = $$('#cmtBody .cmt');
       if (!cs.length) return undefined; // gerade nichts angezeigt (z. B. „Lade …“): bisherigen Stand behalten
-      if (P.scrollTop < 8) return null;
+      if (P.scrollTop < 8 || ($('#cmtChips').offsetHeight && !selection.chipsAway())) return null; // Auswahl noch im Blick: oben bleiben
       const hb = $('#cmtHead').getBoundingClientRect().bottom;
       const c = cs.find(x => x.getBoundingClientRect().bottom > hb + 24);
       return c ? c.dataset.n : null;
@@ -133,11 +133,12 @@ window.LibraryCommentary = (() => {
       $('#cmtSum').setAttribute('aria-expanded', String(selection.chipsOpen));
       { const detail = document.createElement('span'); detail.innerHTML = sumTxt; $('#cmtSum').title = detail.textContent; }
       $('#cmtChips').hidden = !selection.chipsOpen;
+      const swipe = $('#cmtChips .cchips')?.scrollLeft || 0;
       $('#cmtChips').innerHTML = `<div class="cq"><button data-q="all">Alle</button><button data-q="none">Keine</button><button data-q="classic" title="Rashi, Ibn Ezra, Ramban …">Klassische</button><input id="cmtFilter" type="search" placeholder="Name filtern …" value="${esc(selection.filter)}" autocomplete="off"></div>`
-        + localL.map(chip).join('')
+        + `<div class="cchips">${localL.map(chip).join('')}</div>`
         + (noLangL.length ? `<details><summary>${noLangL.length} lokal, aber nicht auf ${LNm}</summary><div>${noLangL.map(chip).join('')}</div></details>` : '')
         + (remoteL.length ? `<details><summary>${remoteL.length} nicht in deiner Bibliothek</summary><div>${remoteL.map(chip).join('')}</div></details>` : '');
-      selection.applyFilter();
+      selection.applyFilter(); if (swipe) $('#cmtChips .cchips').scrollLeft = swipe;
       if (!chosen.length) { $('#cmtBody').innerHTML = '<p class="muted">Wähle oben einen Kommentator. Grau dargestellte Kommentatoren musst du erst im Reiter „Herunterladen“ laden.</p>'; return; }
       $('#cmtBody').innerHTML = '<p class="muted">Lade …</p>';
       const refs = chosen.flatMap(g => g.refs);

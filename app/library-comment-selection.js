@@ -7,8 +7,9 @@ window.LibraryCommentSelection = (() => {
     try { for (const k of ['cmtSel', 'cmtByLang']) { const v = localStorage.getItem(k); if (v && /(?:Vers für Vers|Wort für Wort) \(KI-Entwurf\)/.test(v)) localStorage.setItem(k, v.replaceAll('Vers für Vers (KI-Entwurf)', 'Urim (KI-Entwurf)').replaceAll('Wort für Wort (KI-Entwurf)', 'Tummim (KI-Entwurf)')); } } catch { /* egal */ }
     let cmtTouched = false, cmtLastChosen = [];
     try { cmtTouched = localStorage.getItem('cmtTouched') === '1'; } catch { /* egal */ }
-    let cmtChipsOpen = false;
-    try { cmtChipsOpen = localStorage.getItem('cmtChipsOpen') === '1'; } catch { /* egal */ }
+    // Auswahl der Kommentatoren: steht offen über den Kommentaren und scrollt mit weg; zugeklappt nur auf Wunsch
+    let cmtChipsOpen = true;
+    try { cmtChipsOpen = localStorage.getItem('cmtAuswahlZu') !== '1'; } catch { /* egal */ }
     let cmtSel = new Set();
     let cmtLang = 'en';
     try { cmtSel = new Set(JSON.parse(localStorage.getItem('cmtSel') || '[]')); cmtLang = localStorage.getItem('cmtLang') || 'en'; } catch { /* egal */ }
@@ -35,9 +36,13 @@ window.LibraryCommentSelection = (() => {
       cmtSel = new Set(s0.sel || []); cmtAll = !!s0.all; cmtTouched = !!s0.touched; cmtLastChosen = [];
       saveCmt(); renderCmt();
     };
+    const chipsAway = () => { const c = $('#cmtChips'), p = $('#cmtPanel'); return !c.hidden && c.offsetHeight > 0 && p.scrollTop > c.offsetHeight - 12; }; // offen, aber weggescrollt
+    const markSum = () => { const b = $('#cmtSum'), open = cmtChipsOpen && !chipsAway(), s = b.textContent.replace(/[▴▾]$/, open ? '▴' : '▾'); if (s !== b.textContent) b.textContent = s; b.setAttribute('aria-expanded', String(open)); };
+    $('#cmtPanel').addEventListener('scroll', markSum, { passive: true });
     $('#cmtSum').onclick = () => {
-      cmtChipsOpen = !cmtChipsOpen;
-      try { localStorage.setItem('cmtChipsOpen', cmtChipsOpen ? '1' : '0'); } catch { /* egal */ }
+      if (cmtChipsOpen && chipsAway()) { $('#cmtPanel').scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
+      cmtChipsOpen = !cmtChipsOpen; if (cmtChipsOpen) $('#cmtPanel').scrollTop = 0;
+      try { localStorage.setItem('cmtAuswahlZu', cmtChipsOpen ? '0' : '1'); } catch { /* egal */ }
       renderCmt();
     };
     $('#cmtChips').addEventListener('click', e => {
@@ -71,7 +76,7 @@ window.LibraryCommentSelection = (() => {
       get lang() { return cmtLang; },
       get all() { return cmtAll; },
       get selected() { return cmtSel; },
-      get chipsOpen() { return cmtChipsOpen; },
+      get chipsOpen() { return cmtChipsOpen; }, chipsAway,
       get filter() { return cmtFilterV; },
       get lastChosen() { return cmtLastChosen; },
       set lastChosen(names) { cmtLastChosen = names; },

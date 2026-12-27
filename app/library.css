@@ -286,7 +286,7 @@ body.dock-open #tab-search { margin-right: calc(var(--dock-w, var(--cmt-w, 400px
 #cmtHead { position: sticky; top: 0; z-index: 3; background: var(--bg); padding: 10px 0 8px; border-bottom: 1px solid var(--line); margin-bottom: 0; }
 #cmtHead .lhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
 #cmtHead .bar { margin: 0 0 6px; }
-#cmtChips { display: flex; flex-wrap: wrap; gap: 4px; }
+#cmtChips { display: flex; flex-wrap: wrap; gap: 4px; } #cmtChips .cchips { display: contents; }
 #cmtChips .chip { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: transparent; cursor: pointer; color: inherit; }
 #cmtChips .chip.on { background: color-mix(in srgb, var(--accent) 22%, transparent); border-color: var(--accent); font-weight: 600; }
 #cmtChips .chip.off { opacity: .45; cursor: default; }
@@ -2263,7 +2263,7 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 #cmtLang { width: auto; max-width: 125px; }
 #cmtHead #cmtSum { padding: 3px 4px; border: 0; background: none; font-size: 12px; flex: 0 1 auto; min-width: 3.5em; overflow: hidden; text-overflow: ellipsis; }
 #cmtSum:empty { display: none; }
-#cmtChips:not([hidden]):not(:empty) { margin-top: 5px; }
+#cmtChips:not([hidden]):not(:empty) { padding: 8px 0; border-bottom: 1px solid var(--line); }
 
 /* Apparatus rows: MT lemma at left, all witness readings at right. */
 #tcBody .tc-verse-summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px; color: var(--muted); font-size: .85em; margin: 10px 0 5px; }
