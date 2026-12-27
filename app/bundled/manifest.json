@@ -15090,7 +15090,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "c7fff6280acc9d548fa6251d6e904fe4d372be38"
+   "hash": "72077daab37abda83447a642692d4420698abc38"
   },
   {
    "rel": "own/Tummim (KI-Entwurf) on Genesis/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15129,7 +15129,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "ee5b4acedaa462e7f1942650030e26413ef65e94"
+   "hash": "5385a98c9ecc35c6fca7fab3a3ae5e4630a647f7"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Judges/de/KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Sasson, Shulman und Leibtag (Entwurf, noch nicht redigiert).json",
@@ -15182,6 +15182,19 @@
    ],
    "kind": "de",
    "hash": "771d86630c6f83d679eec3404b0a0e48960a5ef6"
+  },
+  {
+   "rel": "own/Urim (KI-Entwurf) on I Kings/de/KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan, Helfgot und Leibtag (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on I Kings",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan, Helfgot und Leibtag (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "fe2322c88d1b59e46474610fb41d28ad516cd8ee"
   }
  ]
 }
