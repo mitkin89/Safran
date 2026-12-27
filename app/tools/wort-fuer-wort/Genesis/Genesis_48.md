@@ -9,6 +9,7 @@
 
 - **„Man sagte zu Josef“** (wajomer, וַיֹּאמֶר): Der Form nach „er sagte“, aber es wird niemand genannt. So drückt das Hebräische „man“ aus (Joüon S. 544, Merwe S. 312).
 - **Menasche vor Efrajim:** Hier noch nach dem Alter. In Vers 5 dreht Jaakow die Reihenfolge um.
+- **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vat. ebr. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
 
 ## Genesis 48,2
 
@@ -20,6 +21,7 @@
 
 - **„Man meldete“** (wajagged, וַיַּגֵּד): Wieder fehlt das Subjekt. Gesenius findet das hier ungewöhnlich und möchte die Passivform „es wurde gemeldet“ lesen (§ 144p).
 - **Zwei Namen:** Gemeldet wird es „Jaakow“, es richtet sich auf „Jisrael“. Nur in den Versen 2 und 3 heißt er in diesem Kapitel Jaakow, sonst Jisrael.
+- **„Auf das Bett“** (al ha-mitta, עַל־הַמִּטָּה): Die Masora zählt die Wendung zweimal und nennt als zweite Stelle Ester 7,8 (Vat. ebr. 14). Dort kann nur ein Lager gemeint sein. So sichert sie die Lesung „Bett“ (vergleiche 47,31).
 
 Schlagworte: Namen
 
@@ -80,13 +82,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod.
-- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“ (Gesenius-Wörterbuch).
+- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“), die Peschitta ein Wegmaß („etwa eine Parasange“).
+- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“ (Gesenius-Wörterbuch). Der samaritanische Text, die Septuaginta und die Peschitta ergänzen es.
 
 **Für Fortgeschrittene**
 
 - **„Sie starb *auf mir*“** (meta alaj, מֵתָה עָלַי): *Al* nennt den, den ein Verlust trifft: „Rachel starb mir weg, zu meinem Schmerz“ (Joüon S. 460, Waltke S. 217).
-- **„Efrat“** (אֶפְרָת): Im selben Vers steht auch *Efrata*. Joüon hält die kurze Form für einen Schreibfehler, denn das nächste Wort beginnt mit He, dem letzten Buchstaben von *Efrata* (S. 258).
+- **„Efrat“** (אֶפְרָת): Im selben Vers steht auch *Efrata*. Joüon hält die kurze Form für einen Schreibfehler, denn das nächste Wort beginnt mit He, dem letzten Buchstaben von *Efrata* (S. 258). Die Masora bewahrt die kurze Form ausdrücklich. Sie zählt sie zweimal, in zwei Bedeutungen: hier als Ort und in 1 Chronik 2,19 als Name einer Frau (London, Add. Ms. 21160).
 - **Warum hier?** Der Übergang ist hart: „Ich aber“ (wa'ani, וַאֲנִי). Den Zusammenhang nennt der Text nicht. Möglich ist: Weil Rachel so früh starb, zählt Jaakow ihre Enkel als eigene Söhne. Der samaritanische Text sagt „Rachel, *deine Mutter*“.
 
 Schlagworte: Präpositionen · Textvarianten
@@ -138,6 +140,7 @@ Schlagworte: Nur hier im Tanach · Rückbezug
 
 - **„Ich hatte nicht gedacht“** (lo fillalti, לֹא פִלָּלְתִּי): Von פלל. Die Wurzel kennt man aus „beten“ (hitpallel). Hier heißt sie „urteilen, vermuten“ (Gesenius-Wörterbuch).
 - **„Zu sehen“** (re'o, רְאֹה): Eine seltene Nebenform. Der gewöhnliche Infinitiv *re'ot* steht in Vers 10. „Dein Gesicht“ ist hier Objekt: „*dein Gesicht* zu sehen“ (Gesenius § 115b).
+- **Mit He geschrieben:** Die Masora merkt zu *re'o* an: „einmalig, mit He geschrieben“ (Berlin, Ms. or. quart. 9). Die ungewöhnliche Form ist also kein Versehen des Schreibers.
 
 Schlagworte: Infinitiv · Seltene Formen
 
@@ -151,7 +154,7 @@ Schlagworte: Infinitiv · Seltene Formen
 **Für Fortgeschrittene**
 
 - **Wessen Knie?** „*Seine*“ meint nach dem Zusammenhang die Knie Jaakows, der die beiden eben umarmt hat.
-- **Wer verneigt sich?** Im masoretischen Text Josef allein. Der samaritanische Text hat die Mehrzahl, „*sie* verneigten sich“.
+- **Wer verneigt sich?** Im masoretischen Text Josef allein. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl: „*Sie* verneigten sich“. Dann sind es die beiden Söhne. **Davon hängt ab, wer hier Jaakow ehrt: der Vater oder die Enkel.**
 
 Schlagworte: Textvarianten
 
@@ -190,7 +193,7 @@ Schlagworte: Nur hier im Tanach · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Er segnete den Josef“:** Die Hände liegen auf den Enkeln, und Vers 16 segnet „die Knaben“. In den Söhnen wird also der Vater gesegnet.
+- **„Er segnete den Josef“:** Die Hände liegen auf den Enkeln, und Vers 16 segnet „die Knaben“. In den Söhnen wird also der Vater gesegnet. Die Septuaginta glättet: „er segnete *sie*“.
 - **„Vor dem meine Väter wandelten“** (hithallechu, הִתְהַלְּכוּ): Hitpael von „gehen“, wie in 17,1.
 - **Eine Anrufung ohne Verb:** „Der Gott, der … der Gott, der …“. Das Verb „er segne“ kommt erst in Vers 16.
 
@@ -260,7 +263,7 @@ Schlagworte: Gegensatz · Vergleich
 
 - **„Dich“ statt „euch“:** Er segnet „sie“, sagt aber „mit *dir*“. Es kann jeder Einzelne gemeint sein oder Josef.
 - **„Jisrael“** ist hier das Volk, nicht der Sprecher.
-- **Volle Schreibung:** Das erste „sagend“ (lemor, לֵאמוֹר) ist mit Waw geschrieben, das zweite ohne. Mit Waw kommt es im Tanach nur dreimal vor (Joüon S. 131).
+- **Volle Schreibung:** Das erste „sagend“ (lemor, לֵאמוֹר) ist mit Waw geschrieben, das zweite ohne. Mit Waw kommt es im Tanach nur dreimal vor (Joüon S. 131). Die Masora nennt die beiden anderen Stellen: Jeremia 18,5 und 33,19. Eine Handschrift erklärt die volle Schreibung hier: „weil er sie mit einem vollen Segen segnete“ (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Segen · Schreibung
 
@@ -290,5 +293,6 @@ Schlagworte: Partizip
 - **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken, Landstrich“ (Gesenius-Wörterbuch). Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.
+- **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“. Die Peschitta versteht „einen Teil mehr“.
 
 Schlagworte: Wortspiel · Übersetzungsfrage

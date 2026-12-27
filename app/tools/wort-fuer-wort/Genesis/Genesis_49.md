@@ -37,6 +37,7 @@ Schlagworte: Dichtung · Parallelismus
 - **„Vorrang an Würde, Vorrang an Macht“** (jeter se'et, יֶתֶר שְׂאֵת): *Jeter* ist eigentlich „das, was übrig ist, das Mehr“. *Se'et* kommt von „erheben“. Das Gesenius-Wörterbuch versteht es hier als „Hoheit“.
 - **„Macht“** (as, עָז): Eigentlich *os*. Am Versende wird der Vokal hier zu a (Joüon S. 97, siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Das Wort für „stark“ in Vers 7 klingt fast gleich.
 - **Kein Verb im ganzen Vers:** Er reiht nur Titel aneinander. Der Bruch kommt mit Vers 4.
+- **Lob oder Tadel?** Die Septuaginta hört schon hier den Vorwurf: „hart im Betragen, hart und eigenwillig“. Im Hebräischen klingt die Zeile wie ein Ehrentitel.
 
 ## Genesis 49,4
 
@@ -50,6 +51,7 @@ Schlagworte: Dichtung · Parallelismus
 - **„Überschäumen wie Wasser“** (pachas ka-majim, פַּחַז כַּמַּיִם): Das Nomen kommt nur hier im Tanach vor. Verwandte Wörter bedeuten „frech, leichtfertig“. Gesenius versteht es als Ausruf oder ergänzt „du warst“ (§ 147c). Der samaritanische Text hat ein Verb: „*du* hast überschäumt“.
 - **„Auf mein Lager stieg *er*“** (ala, עָלָה): Eben noch „du“, jetzt „er“. Jaakow scheint sich von Reuwen abzuwenden. Der samaritanische Text hat an dieser Stelle dieselbe Form.
 - **Was wurde entweiht?** Nach „da hast du entweiht“ (chillalta, חִלַּלְתָּ) setzen die Akzente eine Trennung. So bleibt offen, was genau das Objekt ist. In 1 Chronik 5,1 ist es das „Lager seines Vaters“.
+- **„Du“ statt „er“:** Septuaginta und Peschitta bleiben beim „du“: „du bist hinaufgestiegen“. Der masoretische Text behält den harten Wechsel.
 
 Schlagworte: Wortspiel · Personenwechsel
 
@@ -63,7 +65,7 @@ Schlagworte: Wortspiel · Personenwechsel
 **Für Fortgeschrittene**
 
 - **Ein unbekanntes Wort** (mecherotehem, מְכֵרֹתֵיהֶם): Es kommt nur hier vor. Das Gesenius-Wörterbuch sagt offen, die Bedeutung sei unbekannt. Meist übersetzt man „Waffen“. Raschi zur Stelle vergleicht ein griechisches Wort für „Schwert“ und nennt daneben die Ableitung von „Herkunft“. **Davon hängt ab, ob ihre *Waffen* Gewalt sind oder ob Gewalt in ihrer *Art* liegt.**
-- **Variante:** Der samaritanische Text hat statt „Werkzeuge“ (kele) die Buchstaben כלו, wohl „sie vollendeten“.
+- **Variante:** Der samaritanische Text hat statt „Werkzeuge“ (kele) die Buchstaben כלו, „sie vollendeten“. So verstand auch die Septuaginta: „sie vollbrachten Unrecht“.
 
 Schlagworte: Seltenes Wort · Textvarianten
 
@@ -72,12 +74,12 @@ Schlagworte: Seltenes Wort · Textvarianten
 **Für Anfänger**
 
 - **„Ihr Kreis“** (sod, סוֹד): Eine vertraute Runde und auch das, was dort beraten wird.
-- **„Meine Seele“ und „meine Ehre“** (nafschi, נַפְשִׁי; kewodi, כְּבֹדִי): Beide stehen für „ich“.
+- **„Meine Seele“ und „meine Ehre“** (nafschi, נַפְשִׁי; kewodi, כְּבֹדִי): Beide stehen für „ich“. Die Septuaginta las dieselben Buchstaben als *kewedi*, „meine Leber“.
 
 **Für Fortgeschrittene**
 
 - **„Sie schließe sich nicht an“** (techad, תֵּחַד): Von יחד, „sich vereinen“. „Ehre“ ist sonst männlich, hier hat sie eine weibliche Verbform (Gesenius-Wörterbuch). Wahrscheinlich wirkt das weibliche „Seele“ aus der ersten Zeile nach.
-- **„Einen Mann“, „ein Rind“** (isch, אִישׁ; schor, שׁוֹר): Einzahl, aber wohl für viele. In 34,25 töten sie „alles Männliche“. Raschi zur Stelle bezieht „Rind“ auf Josef, der in Deuteronomium 33,17 mit einem Stier verglichen wird.
+- **„Einen Mann“, „ein Rind“** (isch, אִישׁ; schor, שׁוֹר): Einzahl, aber wohl für viele. In 34,25 töten sie „alles Männliche“. Raschi zur Stelle bezieht „Rind“ auf Josef, der in Deuteronomium 33,17 mit einem Stier verglichen wird. Die Peschitta las *schur*, „Mauer“, statt *schor*: „sie rissen eine Mauer nieder“.
 - **„Sie lähmten“** (ikkeru, עִקְּרוּ): Man durchschnitt dem Tier die Sehnen der Hinterbeine. In Kapitel 34 wird das nicht erzählt.
 
 Schlagworte: Kongruenz · Parallelismus
@@ -136,10 +138,10 @@ Schlagworte: Bildsprache · Personenwechsel
 **Für Fortgeschrittene**
 
 - **„Zwischen seinen Füßen weg“** (mi-ben raglaw, מִבֵּין רַגְלָיו): Entweder hält der sitzende Herrscher den Stab zwischen den Füßen (Gesenius-Wörterbuch). Oder es ist eine Umschreibung für Nachkommen, vergleiche Deuteronomium 28,57.
-- **„Bis Schilo kommt“** (Schilo, שִׁילוֹ): Das Wort ist bis heute ungeklärt. Vier Deutungen stehen nebeneinander. Erstens: „bis der kommt, *dem es gehört*“, gelesen als *schello*. So nach den alten Übersetzern das Gesenius-Wörterbuch, das Ezechiel 21,32 vergleicht. Die samaritanische Schreibung שלה kann dazu passen. Zweitens: ein Name. Im Talmud (Sanhedrin 98b) heißt der Messias so. Drittens: „Geschenk für ihn“, zerlegt in *schai lo*. Das führt Raschi zur Stelle als Midrasch an. Viertens: „bis er in die Stadt Schilo kommt“.
+- **„Bis Schilo kommt“** (Schilo, שִׁילוֹ): Das Wort ist bis heute ungeklärt. Vier Deutungen stehen nebeneinander. Erstens: „bis der kommt, *dem es gehört*“, gelesen als *schello*. So lasen die Septuaginta und die Peschitta. Das Gesenius-Wörterbuch folgt ihnen und vergleicht Ezechiel 21,32. Die samaritanische Schreibung שלה kann dazu passen. Zweitens: ein Name. Im Talmud (Sanhedrin 98b) heißt der Messias so. Drittens: „Geschenk für ihn“, zerlegt in *schai lo*. Das führt Raschi zur Stelle als Midrasch an. Viertens: „bis er in die Stadt Schilo kommt“.
 - **Raschi und der Targum Onkelos** verbinden die erste und die zweite Deutung: Es ist der König Messias, „dem das Königtum gehört“.
 - **„Bis“** (ad ki, עַד כִּי): **Davon hängt ab, ob Jehudas Herrschaft dann endet oder erst ihr Ziel erreicht.** Die Grammatik entscheidet das nicht.
-- **„Gehorsam der Völker“** (jikkehat, יִקְּהַת): Ein seltenes Wort. Es steht nur noch in Sprüche 30,17.
+- **„Gehorsam der Völker“** (jikkehat, יִקְּהַת): Ein seltenes Wort. Es steht nur noch in Sprüche 30,17. Septuaginta und Peschitta dachten an „hoffen, warten“ (קוה): Auf ihn *warten* die Völker.
 
 Schlagworte: Übersetzungsfrage · Seltenes Wort
 
@@ -181,7 +183,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **„Seine Seite“** (jarchato, יַרְכָתוֹ): Eigentlich „Flanke“. Hier ist es die Grenze des Stammes.
-- **„*Gegen* Zidon hin“** (al, עַל): Der samaritanische Text hat *ad*, „*bis* Zidon“. Dann reicht das Gebiet deutlich bis dorthin.
+- **„*Gegen* Zidon hin“** (al, עַל): Der samaritanische Text, die Septuaginta und die Peschitta haben *ad*, „*bis* Zidon“. Dann reicht das Gebiet deutlich bis dorthin. Die Masora kennt die Frage: „Neunmal erwartet man *ad*, gelesen wird *al*“ (Berlin, Ms. or. quart. 9). Sie warnt damit, den Text zu ändern.
 - **Verwandter Satz:** Richter 5,17 sagt fast dasselbe über Ascher: „Er saß am Ufer der Meere.“
 
 ## Genesis 49,14
@@ -194,6 +196,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Vergleich
 
 - **„Zwischen den Hürden“** (ben ha-mischpetajim, בֵּין הַמִּשְׁפְּתָיִם): Eine Zweizahl, deren Herkunft unklar ist. Das Gesenius-Wörterbuch vermutet „Viehhürden“. Das Wort steht nur noch in Richter 5,16, dort mit dem Pfeifen bei den Herden. Andere denken an die zwei Packtaschen des Esels.
 - **„Lagernd“** (rowez, רֹבֵץ): Dasselbe Verb wie beim Löwen in Vers 9. Dort ist es drohende Ruhe, hier Behagen.
+- **Esel oder Begehren?** Die Septuaginta hat keinen Esel: „Jissachar begehrte das Gute“. Sie las wohl חמד, „begehren“, statt חמר, „Esel“. Wieder geht es um Dalet und Resch.
 
 Schlagworte: Bildsprache · Seltenes Wort
 
@@ -277,6 +280,7 @@ Schlagworte: Namen · Wortspiel
 
 - **„*Von* Ascher“** (me-ascher, מֵאָשֵׁר): Nur bei diesem Sohn steht eine Präposition vor dem Namen. Man kann verstehen: „Was von Ascher kommt, fett ist sein Brot.“
 - **„Fett“ ist weiblich, „Brot“ gewöhnlich männlich:** Der samaritanische Text hat die männliche Form.
+- **Zu welchem Vers gehört das Mem?** Septuaginta und Peschitta beginnen einfach mit „Ascher“. Die Septuaginta zieht das Mem zum letzten Wort von Vers 19: aus *akew*, „Ferse“, wird *akewam*, „*ihre* Ferse“. In alten Handschriften war die Worttrennung nicht immer deutlich. **Davon hängt ab, ob Ascher als einziger Bruder ein „von“ vor dem Namen hat.**
 
 Schlagworte: Kongruenz
 
@@ -290,7 +294,7 @@ Schlagworte: Kongruenz
 
 - **„Schöne Worte“** (imre schafer, אִמְרֵי־שָׁפֶר): *Schefer*, „Schönheit“, steht nur hier.
 - **Wer gibt sie?** „Der gibt“ (ha-noten, הַנֹּתֵן) ist männlich. Es gehört also zu Naftali und nicht zur Hirschkuh.
-- **Tier oder Baum?** Die Septuaginta las das erste Wort als Baum und das spätere als „Wipfel“ (Gesenius-Wörterbuch). Dieselben Buchstaben lassen das zu. Andere denken bei *imre* an „Lämmer“: eine Hirschkuh, die schöne Junge wirft. **Davon hängt ab, ob der Vers Redekunst, einen Baum oder eine Hirschkuh mit ihren Jungen beschreibt.**
+- **Tier oder Baum?** Die Septuaginta las das erste Wort als Baum und das spätere als „Wipfel“ (Gesenius-Wörterbuch). Dieselben Buchstaben lassen das zu. Die Peschitta machte aus der „losgelassenen Hirschkuh“ einen „schnellen Boten“. Andere denken bei *imre* an „Lämmer“: eine Hirschkuh, die schöne Junge wirft. **Davon hängt ab, ob der Vers Redekunst, einen Baum oder eine Hirschkuh mit ihren Jungen beschreibt.**
 
 Schlagworte: Textvarianten · Bildsprache · Übersetzungsfrage
 
@@ -306,7 +310,7 @@ Schlagworte: Textvarianten · Bildsprache · Übersetzungsfrage
 - **„Töchter“ für „Zweige“** (banot, בָּנוֹת): Zum „Sohn“ des Baumes passen „Töchter“ (Gesenius-Wörterbuch). Raschi zur Stelle denkt an die Frauen Ägyptens, die auf die Mauer stiegen, um Josef zu sehen.
 - **„Sie steigt“** (za'ada, צָעֲדָה): Einzahl nach der Mehrzahl „Zweige“ (Gesenius § 145k, Joüon S. 122). Man fasst die Zweige als ein Ganzes.
 - **Alte Endung -at** (porat): Ein weibliches Wort, das man auf -a erwarten würde (Gesenius § 80g, Joüon S. 247).
-- **Unsicherer Vers:** Manche hören in *porat* den Wildesel (pere) und sehen ein Tierbild wie bei den Brüdern. Der samaritanische Text hat statt „Töchter schreiten“ „mein jüngster Sohn“.
+- **Unsicherer Vers:** Manche hören in *porat* den Wildesel (pere) und sehen ein Tierbild wie bei den Brüdern. Der samaritanische Text hat statt „Töchter schreiten“ „mein jüngster Sohn“, ebenso die Septuaginta. Der Unterschied liegt vor allem bei Dalet und Resch: צעדה oder צעיר.
 
 Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 
@@ -322,6 +326,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 - **„Und sie schossen“** (wa-robbu, וָרֹבּוּ): Die Form ist schwer zu erklären (Joüon S. 212). Der samaritanische Text hat „sie stritten mit ihm“.
 - **„Sie feindeten ihn an“** (wajistemuhu, וַיִּשְׂטְמֻהוּ): Dasselbe seltene Verb wie bei Esaws Hass auf Jaakow in 27,41. In 50,15 fürchten die Brüder genau das von Josef.
 - **Wer sind die Schützen?** Der Vers nennt keine Namen. Man kann an die Brüder denken oder an spätere Feinde des Stammes.
+- **„Schießen“ oder „streiten“?** Auch die Septuaginta denkt an Streit: „sie schmähten“. Sie leitet das Wort von ריב, „streiten“, ab. Die Peschitta hört רבב, „viel sein“: „sie wurden zahlreich“.
 
 ## Genesis 49,24
 
@@ -335,6 +340,8 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 - **„Sie waren gelenkig“** (wajafossu, וַיָּפֹזּוּ): Das Verb kommt nur noch in 2 Samuel 6,16 vor, dort vom springenden David.
 - **„Die Arme seiner Hände“** (sero'e jadaw, זְרֹעֵי יָדָיו): Eine auffällige Verbindung. Ob *sero'e* Mehrzahl oder Zweizahl ist, ist nicht sicher (Joüon S. 251).
 - **„Von dort der Hirte, der Stein Jisraels“** (mi-scham ro'e, מִשָּׁם רֹעֶה): Der Satz ist schwer. Sind „Hirte“ und „Stein“ zwei Namen Gottes? Oder wird *Josef* von dort her der Hirte, der Jisrael versorgt? **Davon hängt ab, ob der Satz von Gott oder von Josef redet.** „Stein Jisraels“ steht nur hier. Das Gesenius-Wörterbuch bezieht es auf Gott.
+- **Der Bogen in den alten Übersetzungen:** Die Septuaginta sagt das Gegenteil: „*zerbrochen* wurde ihr Bogen“, gemeint ist der Bogen der Feinde. Sie las wohl ותשבר statt ותשב, einen Buchstaben mehr. Die Peschitta dachte an „zurückkehren“ (שׁוב).
+- **„Von dort“ oder „vom Namen“?** *Mi-scham* (מִשָּׁם) heißt „von dort“. Die Peschitta liest dieselben Buchstaben als *mi-schem*: „vom *Namen* des Hirten“.
 
 Schlagworte: Gottesnamen · Übersetzungsfrage
 
@@ -348,7 +355,7 @@ Schlagworte: Gottesnamen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Und er helfe dir“** (we-ja'aserekka, וְיַעְזְרֶךָּ): Der Satz springt von „vom Gott deines Vaters“ zu einem Verb. Man ergänzt „der“: „der dir helfe“.
-- **„Und *mit* Schaddai“** (we-et schaddai, וְאֵת שַׁדַּי): Das ist nicht das Objektzeichen. Man versteht „mit Hilfe Schaddais“ oder ergänzt „von“ aus der ersten Zeile. Der samaritanische Text hat *we-el schaddai*, „und Gott Schaddai“, wie sonst in der Genesis (17,1).
+- **„Und *mit* Schaddai“** (we-et schaddai, וְאֵת שַׁדַּי): Das ist nicht das Objektzeichen. Man versteht „mit Hilfe Schaddais“ oder ergänzt „von“ aus der ersten Zeile. Der samaritanische Text und die Septuaginta haben „Gott“ statt „mit“ (*we-el schaddai*), wie sonst in der Genesis (17,1). Die Masora hält dagegen fest: „einmalig; sonst liest man überall *we-el schaddai*“ (Berlin, Ms. or. quart. 9).
 - **„Die Urflut, die unten lagert“** (rowezet tachat, רֹבֶצֶת תָּחַת): *Tachat* ist hier Adverb: „unten“ (Merwe S. 377). Die Wassertiefe liegt da wie ein ruhendes Tier. Fast gleich steht es in Deuteronomium 33,13.
 
 Schlagworte: Gottesnamen · et · Textvarianten
@@ -362,7 +369,7 @@ Schlagworte: Gottesnamen · et · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Meine Eltern“ oder „die ewigen Berge“?** (horaj ad, הוֹרַי עַד): Die Vokale und Akzente lesen *horaj*, „die mich empfingen“, also „meine Vorfahren“, und dann „bis zu …“. Das Gesenius-Wörterbuch vergleicht Habakuk 3,6, *harere ad*, „ewige Berge“. Dazu passt die nächste Zeile mit „uralte Hügel“. Auch Deuteronomium 33,15 nennt Berge und Hügel. **Davon hängt ab, ob der Segen den der *Vorfahren* übertrifft oder den der *Berge*.**
+- **„Meine Eltern“ oder „die ewigen Berge“?** (horaj ad, הוֹרַי עַד): Die Vokale und Akzente lesen *horaj*, „die mich empfingen“, also „meine Vorfahren“, und dann „bis zu …“. Das Gesenius-Wörterbuch vergleicht Habakuk 3,6, *harere ad*, „ewige Berge“. Dazu passt die nächste Zeile mit „uralte Hügel“. So las schon die Septuaginta: „beständige Berge“. Auch Deuteronomium 33,15 nennt Berge und Hügel. **Davon hängt ab, ob der Segen den der *Vorfahren* übertrifft oder den der *Berge*.**
 - **„Köstliches“ oder „Grenze“?** (ta'awat, תַּאֲוַת): *Ta'awa* ist „Verlangen, Begehrtes“. Andere leiten das Wort hier von „abgrenzen“ ab: „bis an die Grenze der Hügel“.
 - **Variante:** Der samaritanische Text hat „die Segnungen deines Vaters *und deiner Mutter*“.
 
@@ -380,6 +387,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Parallelismus
 - **Nebensatz ohne „der“:** „Reißt“ hängt direkt an „Wolf“ und beschreibt ihn wie ein Adjektiv: „ein reißender Wolf“ (Gesenius § 155f, Joüon S. 558). Das Imperfekt nennt eine Gewohnheit (Gesenius § 107g).
 - **a statt o** (jitraf): Sonst heißt es *jitrof*. Der andere Vokal steht hier am Einschnitt des Verses (Gesenius § 29u, Joüon S. 97).
 - **„Beute“** (ad, עַד): Geschrieben wie „bis“, aber ein anderes Wort. Das Gesenius-Wörterbuch hält diese Bedeutung nur an dieser Stelle für gesichert.
+- **„Beute“ oder „noch“?** Die Septuaginta las die Buchstaben עד als *od*, „noch“: „am Morgen frisst er *noch*“. Die Vokale der Masoreten ergeben „Beute“. Dazu passt die zweite Vershälfte, in der „Raub“ verteilt wird.
 
 Schlagworte: Bildsprache · Relativsatz
 
@@ -406,6 +414,7 @@ Schlagworte: Bildsprache · Relativsatz
 - **„Mein Volk“ in der Einzahl:** Sonst steht in dieser Wendung die Mehrzahl, wie in Vers 33 und in 25,8.
 - **„Zu meinen Vätern, in die Höhle“** (el, אֶל): Zweimal „zu“ nach „begraben“. Darin steckt die Bewegung: Er soll dorthin *gebracht* werden. Vers 30 sagt es dann mit „in“.
 - **Jetzt an alle Söhne:** In 47,29 bis 31 hatte nur Josef es geschworen.
+- **Ein Vokal entscheidet:** Hier steht *ne'esaf* mit langem a (Kamez): „ich werde versammelt“, Partizip. In Numeri 27,13 steht *ne'esaf* mit kurzem a (Patach): „er wurde versammelt“, Perfekt. Die Masora stellt beide Stellen gegenüber (Vat. ebr. 14).
 
 ## Genesis 49,30
 

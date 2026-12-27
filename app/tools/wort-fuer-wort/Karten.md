@@ -124,3 +124,19 @@
 - **Oft nur Schreibung:** „Sein Zelt“ ist mit He am Ende geschrieben und wird doch *oholo* gelesen (Gen. 13,3).
 - **Manchmal eine andere Form:** Geschrieben sind die Buchstaben הוצא, gelesen wird *hajze*, „lass hinausgehen“ (Gen. 8,17).
 - **Regelmäßig in der Tora:** „Das Mädchen“ (naara) steht meist ohne He, sodass es wie „der Junge“ aussieht (Gen. 34,3).
+
+## Masora: zählen, um zu bewahren
+
+- **Worum es geht:** Die Masora sind Notizen am Rand alter Bibelhandschriften. Sie sagen dem Schreiber, wo ein Wort leicht falsch wird.
+- **„Einmalig“** (let, לית): Diese Form gibt es kein zweites Mal. Der Schreiber soll sie nicht für einen Fehler halten.
+- **Zahlen:** „Zweimal“ heißt: Es gibt noch eine Stelle. Oft nennt die Notiz sie mit einem Stichwort, so bei „auf das Bett“ (Gen. 48,2 und Ester 7,8).
+- **„Man erwartet“** (sewirin, סבירין): Die Notiz nennt die Form, die man erwarten würde, und hält fest, dass sie nicht dasteht. So in Gen. 49,13.
+- **Die Handschriften** zählen nicht immer gleich. Deshalb steht hinter jeder Angabe, aus welcher sie stammt.
+
+## Alte Übersetzungen als Zeugen
+
+- **Worum es geht:** Der hebräische Text wurde schon früh übersetzt: ins Griechische (Septuaginta) und ins Syrische (Peschitta). Manchmal sieht man daran, welche Buchstaben oder Vokale der Übersetzer las.
+- **Gleiche Buchstaben, andere Vokale:** המטה ist „das Bett“ oder „der Stab“ (Gen. 47,31).
+- **Ähnliche Buchstaben:** Resch und Dalet werden leicht verwechselt. So wird aus „Esel“ „begehren“ (Gen. 49,14).
+- **Vorsicht:** Eine andere Übersetzung beweist noch keinen anderen hebräischen Text. Übersetzer deuten, glätten und raten auch. Darum steht hier oft „wohl“.
+- **Der samaritanische Text** ist keine Übersetzung, sondern eine eigene hebräische Fassung der Tora.

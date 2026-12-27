@@ -58,6 +58,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Sind zu dir gekommen“** (ba'u elecha, בָּאוּ אֵלֶיךָ): Der Satz wiederholt, was alle wissen. Er begründet das Angebot, das in Vers 6 folgt.
+- **Eine andere Reihenfolge:** In der Septuaginta erlaubt Pharao zuerst das Wohnen in Goschen. Danach kommen Jaakow und die Söhne an, und er redet noch einmal mit Josef. Die Verse sind dort umgestellt und ergänzt. So antwortet er direkt auf die Bitte aus Vers 4. Der masoretische Text lässt ihn an den Brüdern vorbeireden.
 
 ## Genesis 47,6
 
@@ -155,6 +156,7 @@ Schlagworte: Ägypten · Ortsnamen
 
 - **„Es verschmachtete“** (wattelah, וַתֵּלַהּ): Dieses Verb steht nur hier im Tanach. Das Gesenius-Wörterbuch erklärt es als Nebenform von לאה, „müde sein“.
 - **„Denn“** (ki, כִּי): Nennt den Grund für das fehlende Brot (Merwe S. 434).
+- **Ein He, das man hört:** Das letzte He von *wattelah* trägt einen Punkt (Mappik). Es wird also gesprochen und gehört zur Wurzel. In 40,19 steht mit denselben Buchstaben „und er wird aufhängen“, dort ohne diesen Punkt. Die Masora vermerkt zu unserem Wort: „einmalig, mit Mappik“ (London, Add. Ms. 21160).
 
 Schlagworte: Nur hier im Tanach
 
@@ -192,7 +194,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Ich will euch geben *für* eure Herden“** (be-miknechem, בְּמִקְנֵיכֶם): *Be-* nennt den Preis. *Was* er gibt, sagt der Satz nicht. Der samaritanische Text ergänzt „Brot“.
+- **„Ich will euch geben *für* eure Herden“** (be-miknechem, בְּמִקְנֵיכֶם): *Be-* nennt den Preis. *Was* er gibt, sagt der Satz nicht. Der samaritanische Text und die Septuaginta ergänzen „Brot“.
 - **„Wenn das Geld zu Ende ist“:** Josef nimmt die Worte der Ägypter aus Vers 15 fast genau auf.
 
 Schlagworte: Textvarianten · Präpositionen
@@ -259,7 +261,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las nach dem Gesenius-Wörterbuch auch die Septuaginta. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
+- **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las auch die Septuaginta. Die Peschitta stützt den masoretischen Text: „von Stadt zu Stadt“. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
 - **Warum in Städte?** Raschi zur Stelle versteht: von einer Stadt in die andere, als Zeichen, dass das Land ihnen nicht mehr gehört.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
@@ -363,7 +365,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Die Tage Jisraels näherten sich“** (wajikrewu, וַיִּקְרְבוּ): So sagt das Hebräische: Die Zeit zu sterben war nahe (Waltke S. 608). Von Mosche heißt es in Deuteronomium 31,14 ebenso.
+- **„Die Tage Jisraels näherten sich“** (wajikrewu, וַיִּקְרְבוּ): So sagt das Hebräische: Die Zeit zu sterben war nahe (Waltke S. 608). Ähnlich heißt es von Mosche in Deuteronomium 31,14 und von David in 1 Könige 2,1.
 - **„Güte und Treue“** (chesed we-emet, חֶסֶד וֶאֱמֶת): Zwei Wörter für einen Gedanken: verlässliche Liebe. Wie in 24,49.
 
 **Für Fortgeschrittene**
@@ -395,5 +397,6 @@ Schlagworte: Schwur · Höflichkeit
 
 - **„Er verneigte sich“** (wajischtachu, וַיִּשְׁתַּחוּ): Vor wem, sagt der Text nicht. Es kann ein Dank an Gott sein oder eine Verbeugung vor Josef. In 37,7 verneigten sich im Traum die Garben vor ihm.
 - **„Am Kopfende des Bettes“** (al rosch ha-mitta, עַל־רֹאשׁ הַמִּטָּה): *Al* heißt hier „auf“: Er verneigt sich im Liegen, wie König David in 1 Könige 1,47. „*Das* Bett“ meint „*sein* Bett“ (Waltke S. 243).
+- **„Bett“ oder „Stab“?** Die Buchstaben המטה lassen zwei Lesungen zu: *ha-mitta*, „das Bett“, und *ha-matte*, „der Stab“. Die Masoreten lesen „Bett“. Septuaginta und Peschitta verstanden „Stab“. Für „Bett“ spricht 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. **Davon hängt ab, ob Jaakow sich im Liegen verneigt oder auf seinen Stab gestützt.**
 
 Schlagworte: Schwur · Übersetzungsfrage
