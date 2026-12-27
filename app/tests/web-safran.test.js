@@ -34,6 +34,11 @@ test('Verknüpfungen, Themen und Kommentare von Sefaria sind schon dabei, nur mi
   const he = new Set((await call('off:library')).filter(x => x.kind === 'he').map(x => x.title)), n = a => [...he].filter(t => t.startsWith(a + ' on ')).length; assert.equal(n('Rashi'), 75); assert.equal(n('Radak'), 25); assert.equal(n('Ibn Ezra'), 29);
   for (const x of JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/web-quellen/kommentare/index.json')))) { assert.match(x.license, x.kind === 'he' ? /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?|unknown)$/ : /^(Public Domain|PD|CC0|CC-BY(-SA|-NC)?)$/, x.title); assert.doesNotMatch(x.versionTitle, /McCaul/); }
 });
+test('JPS 1985 als Lesetext zu allen 39 Büchern, Vers für Vers neben dem Hebräischen', async () => {
+  const lib = await call('off:library'), en = lib.filter(x => x.versionTitle === 'Tanakh: The Holy Scriptures, published by JPS (1985)'); assert.equal(en.length, 39);
+  for (const e of en) { const t = (await call('off:read', e.rel)).text, h = (await call('off:read', lib.find(x => x.title === e.title && /^Westminster/.test(x.versionTitle)).rel)).text; assert.equal(t.length, h.length, e.title); if (!['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'].includes(e.title)) assert.deepEqual(Array.from(t, c => c.length), Array.from(h, c => c.length), e.title); }
+  assert.match((await call('off:read', en.find(x => x.title === 'I Kings').rel)).text[2][0], /allied himself by marriage with Pharaoh/);
+});
 test('geschützte Übersetzungen und Lexikonartikel mit ungeklärter Schutzfrist fehlen', async () => {
   const bad = /Dawidowicz|Rosenzweig|Martin Buber|Tur-Sinai|Zürcher|Elberfelder/; for (const e of Object.values(JSON.parse(TAB.lib['library.json']).entries)) assert.doesNotMatch(e.versionTitle, bad); for (const f in TAB.f) if (f.startsWith('bundled/own/')) assert.doesNotMatch(f, bad);
   const joseph = Object.values(JSON.parse(TAB.lib['library.json']).entries).filter(e => /Joseph Breuer/.test(e.versionTitle)); assert.equal(joseph.length, 4); // mit Erlaubnis der Breuer Foundation

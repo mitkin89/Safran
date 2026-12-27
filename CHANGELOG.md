@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Safran in the browser: JPS 1985 for the whole Tanakh.** The English reading text, so far only for the Torah, now also covers the Prophets and Writings (Sefaria: CC BY-NC), with its word alignment.
 - **Choice of commentators always at hand:** it now stands open above the comments, on the computer and on the phone, and scrolls away with them; a click on “Commentators” brings it back. On the phone the names are in two rows to swipe.
 - **“Urim (KI-Entwurf)” on Isaiah:** all 66 chapters, verse by verse and with subject tags, after Daʿat Mikra, Alter, Olam ha-Tanakh, Beuken, Berges, Blenkinsopp, Lau and Bin-Nun, Luzzatto, Helfgot and the classical commentators, in our own words and by name.
 - **Word cards for Targum Jonathan:** the full word card (distribution, all forms, dictionaries) now covers the Prophets as well as the Torah targums, with German glosses. Targum words in the interlinear lines can be clicked, in the Torah too.
