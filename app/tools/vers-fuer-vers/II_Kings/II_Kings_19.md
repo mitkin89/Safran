@@ -51,7 +51,7 @@ Aber sie haben doch in V. 3 schon mit ihm gesprochen?
 „Fürchte dich nicht“, *al tira* (אַל־תִּירָא). Dasselbe hatte Jeschajahu schon zu Chiskijahus Vater Achas gesagt (Jes 7,4; Daʿat Mikra). Achas hörte nicht darauf, Chiskijahu tut es.
 - *„Burschen“?* Die höchsten Männer Assyriens nennt er *nearim* (נַעֲרֵי), „Jungen, Laufburschen“. Er macht sich über sie lustig (Daʿat Mikra, Alter, Cogan/Tadmor).
 - *„Fürchte dich nicht“ auch anderswo:* So begannen damals viele Gottesworte an Könige. Der Gott Baal-Schamajin sagt es zu König Sakkur von Hamat, die Göttin Ischtar zu Asarhaddon von Assyrien (Cogan/Tadmor).
-- *War Jeschajahu nicht gegen den Aufstand gewesen?* Doch. Er hatte hart gegen das Bündnis mit Ägypten gesprochen (Jes 30,1–5; 31,1–3). „In Stillhalten und Vertrauen liegt eure Kraft“, war sein Rat (Jes 30,15).
+- *War Jeschajahu nicht gegen den Aufstand gewesen?* Doch. Er hatte hart gegen das Bündnis mit Ägypten gesprochen (Jes 30,1–5; 31,1–3). „In Stille und Vertrauen liegt eure Kraft“, war sein Rat (Jes 30,15).
   - Trotzdem hält er jetzt zu Chiskijahu: Olam ha-Tanach erklärt das aus seinem Bild der Geschichte. Assyrien ist eine Rute in Gottes Hand. Ist die Strafe vorbei, wird die Rute zerbrochen (Jes 10,5–19). Dieser Augenblick ist gekommen.
   - Hundert Jahre später sagt Jirmejahu das Gegenteil: Er rät, sich Babylon zu ergeben (Jer 21,8–9; 38,17–18). Ein Prophet hat kein Rezept, das immer passt. Er muss wissen, was *jetzt* gilt.
 
@@ -136,7 +136,7 @@ Sieh den Brief an, der vor dir liegt, und höre, was darin steht (Daʿat Mikra).
 „Es ist wahr“, *omnam* (אָמְנָם). Chiskijahu bestreitet die Tatsachen nicht. Er bestreitet, was Sanherib daraus schließt (Daʿat Mikra).
 - *Wo steckt Sanheribs Denkfehler?* Er rechnet: Kein Gott hat geholfen, also hilft auch dieser nicht. Chiskijahu antwortet: Du hast bisher nur gegen Holz und Stein gekämpft, *ez wa-ewen* (עֵץ וָאֶבֶן). So nennt die Tora die Götter, denen Israel in der Verbannung dienen wird (Dtn 4,28).
 - *Haben die Assyrer Götterbilder verbrannt?* Selten. Meist nahmen sie sie mit und behandelten sie mit Achtung. Denn sie glaubten, diese Götter hätten ihr Volk verlassen und ihnen den Sieg geschenkt. Später gab man sie manchmal zurück. Es kam aber vor, dass Soldaten Statuen zerschlugen, so unter Sargon im Land Urartu (Cogan/Tadmor).
-  - S. D. Luzzatto hatte das schon erkannt, bevor man die assyrischen Inschriften lesen konnte. Er schloss es aus dem, was von den Römern bekannt war (bei Cogan/Tadmor).
+  - Dass das Verbrennen nicht üblich war, wussten Ausleger schon, bevor man die assyrischen Inschriften lesen konnte. Manche schlossen es daraus, dass die Römer die Götter der Besiegten in ihre eigene Stadt holten. S. D. Luzzatto erklärt es anders (zu Jes 37,19): Die Assyrer ließen besiegten Völkern sonst ihre Götter. Nur wo eine Stadt sich lange gewehrt hatte, verbrannten sie im Zorn auch die Götter, weil diese den Leuten Mut gemacht hatten.
 
 **19 Nun aber, Ewiger, unser Gott, rette uns doch aus seiner Hand! Dann werden alle Reiche der Erde erkennen, dass du, Ewiger, allein Gott bist.“**
 Erst jetzt kommt die Bitte, und sie ist sehr kurz: *hoschienu na* (הוֹשִׁיעֵנוּ נָא), „rette uns doch“.

@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **“Urim (KI-Entwurf)” on Isaiah:** all 66 chapters, verse by verse and with subject tags, after Daʿat Mikra, Alter, Olam ha-Tanakh, Beuken, Berges, Blenkinsopp, Lau and Bin-Nun, Luzzatto, Helfgot and the classical commentators, in our own words and by name.
 - **Word cards for Targum Jonathan:** the full word card (distribution, all forms, dictionaries) now covers the Prophets as well as the Torah targums, with German glosses. Targum words in the interlinear lines can be clicked, in the Torah too.
 - **“Urim (KI-Entwurf)”: sources on hover:** rest the pointer on a commentator’s name (on a phone, tap it) to see who it is and from which work the interpretation comes; the work shown follows the book being read (Sarna on Genesis or on Exodus). Works in the commentary column, in the reading text and in the subject panel.
 - **Search finds other spellings of names:** *Kain* also finds *Kajin*, *Hiob* finds *Ijob*, *Mose* finds *Mosche* and *Moscheh* (about 210 names, read off the German Bible editions). The spellings searched are shown; quotation marks search only the one entered.

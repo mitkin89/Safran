@@ -3,7 +3,7 @@
 window.LibrarySchlagworte = (() => {
 'use strict';
 const LIMIT = 100;
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos', Judges: 'Ri', 'I Samuel': '1 Sam', 'II Samuel': '2 Sam', 'I Kings': '1 Kön', 'II Kings': '2 Kön' };
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos', Judges: 'Ri', 'I Samuel': '1 Sam', 'II Samuel': '2 Sam', 'I Kings': '1 Kön', 'II Kings': '2 Kön', Isaiah: 'Jes' };
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const data = () => window.VFV_TAGS || null;

@@ -6,7 +6,7 @@
 // Ändert sich ein Absatz, passt seine Kennung nicht mehr; der Aufruf nennt solche Einheiten, sie müssen neu verschlagwortet werden.
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const HERE = __dirname, ROOT = path.join(HERE, '..', '..'), DIR = path.join(HERE, 'schlagworte');
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings'];
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah'];
 const TAGS = [['arch', 'Archäologie'], ['hist', 'Geschichte und Datierung'], ['orient', 'Alter Orient'], ['ort', 'Orte und Geografie'], ['sprache', 'Sprache und Wortsinn'],
   ['aufbau', 'Aufbau und Stil'], ['halacha', 'Halacha'], ['midrasch', 'Midrasch und frühe Auslegung'], ['ethik', 'Glaube und Ethik'], ['wunder', 'Wunder, Magie und Natur'],
   ['prophetie', 'Prophetie und Zukunft'], ['krieg', 'Land, Krieg und Frieden'], ['kult', 'Heiligtum und Opfer'], ['person', 'Personen'], ['text', 'Textvarianten und Schreibweise'], ['tradition', 'Verteidigung der Tradition'],
@@ -14,8 +14,9 @@ const TAGS = [['arch', 'Archäologie'], ['hist', 'Geschichte und Datierung'], ['
 // Ausleger werden am Namen erkannt. „Alter“ (Robert Alter) nur ohne Artikel davor, sonst ist das Lebensalter gemeint.
 const NAMES = [['Daʿat Mikra', /Daʿat Mikra/], ['Milgrom', /Milgrom/], ['Tigay', /Tigay/], ['Luzzatto', /Luzzatto/], ['Hoffmann', /Hoffmann/], ['Cassuto', /Cassuto/], ['Sarna', /Sarna(?!i)/],
   ['Alter', /(?<!\b(?:[Dd]as|[Dd]em|[Dd]es|[Vv]om|[Ii]m|[Hh]ohe[sm]?|ins|[Ee]in|[Ii]hr|[Ss]ein|[Ii]hrem|[Ss]einem|[Hh]ohes) )\bAlter\b(?! von| der)/], ['Propp', /Propp/], ['Kitchen', /Kitchen/], ['Grumet', /Grumet/], ['Wenham', /Wenham/], ['Hamilton', /Hamilton/], ['Mathews', /Mathews/], ['Leibtag', /Leibtag/], ['Hattin', /Hattin/], ['Bazak', /Bazak/], ['Alex Israel', /Alex Israel/], ['Helfgot', /Helfgot/], ['Cogan', /Cogan/], ['McKenzie', /McKenzie/], ['Shulman', /Shulman/], ['Dozeman', /Dozeman/], ['Sasson', /Sasson/], ['Smith und Bloch-Smith', /Bloch-Smith/], ['Olam ha-Tanach', /Olam ha-Tanach/],
+  ['Beuken', /Beuken/], ['Berges', /(?<!(?:[Dd]es|[Ee]ines|[Dd]ieses|[Jj]enes|[Ss]eines|\p{Ll}en) )\bBerges\b/u], ['Blenkinsopp', /Blenkinsopp/], ['Lau und Bin-Nun', /Bin-Nun/],
   ['Raschi', /Raschis?(?!\p{L})/u], ['Ramban', /Ramban/], ['Ibn Esra', /Ibn Esra/], ['Raschbam', /Raschbam/], ['Sforno', /Sforno/], ['Netziv', /Netziv/], ['Bechor Schor', /Bechor Schor/],
-  ['Chiskuni', /Chiskuni/], ['Radak', /Radak/], ['Abarbanel', /Abarbanel/], ['Ralbag', /Ralbag/], ['Maimonides', /Maimonides/], ['Onkelos', /Onkelos/], ['Josephus', /Josephus/], ['Philo', /\bPhilo\b/]];
+  ['Chiskuni', /Chiskuni/], ['Radak', /Radak/], ['Abarbanel', /Abarbanel/], ['Ralbag', /Ralbag/], ['Malbim', /Malbim/], ['Maimonides', /Maimonides/], ['Onkelos', /Onkelos/], ['Josephus', /Josephus/], ['Philo', /\bPhilo\b/]];
 const id = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const inline = s => esc(s).replace(/([\u0590-\u05FF])(?=[,;:.]? ?\d)/g, '$1\u200e').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
