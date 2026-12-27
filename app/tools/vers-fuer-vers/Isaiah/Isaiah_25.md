@@ -16,14 +16,14 @@ Nach dem Beben ein Dankgebet: Die Festung der Gewalttäter ist gefallen, die Arm
 - *Woran erkennt man ein Danklied?* Es redet Gott an, sagt „mein Gott“ und nennt dann den Grund. So beginnen viele Psalmen (Ps 118,28; 145,1; Daʿat Mikra, Alter). Zugleich klingt das Lied vom Schilfmeer durch: „mein Gott“, „ich erhebe ihn“, „der Wunder tut“, *pele* (פֶלֶא, Ex 15,2.11).
 - *Und doch ist es anders als ein Psalm:* Psalmen sagen selten, was genau geschehen ist. Hier wird es erzählt: Eine Stadt ist gefallen. Nur ihren Namen nennt der Prophet nicht (Daʿat Mikra).
 - *Was heißt „Pläne aus der Ferne“?* *Ezot me-rachok* (עֵצוֹת מֵרָחוֹק).
-  - Aus ferner Vergangenheit: So die meisten. Gott hatte es längst beschlossen und durch Propheten gesagt (Radak). Raschi denkt an die Nacht, in der Gott Awraham die Zukunft zeigte (Gen 15).
+  - Aus ferner Vergangenheit: So die meisten. Gott hatte es längst beschlossen und durch Propheten gesagt. Raschi denkt an die Nacht, in der Gott Awraham die Zukunft zeigte (Gen 15).
   - Aus fernem Ort: So eine andere Erklärung bei Daʿat Mikra. Der Beschluss fiel im Himmel. Auf der Erde sah alles nach dem gewöhnlichen Lauf der Dinge aus.
 - *Zwei Wörter für dasselbe:* *Emuna omen* (אֱמוּנָה אֹמֶן) sind zwei Formen der Wurzel, von der auch „Amen“ kommt. Zusammen heißt es: ganz und gar verlässlich. Dieselbe Wurzel trug das Wort an Achas: „Wenn ihr nicht vertraut, habt ihr keinen Bestand“ (7,9). Hier bekennt jemand, dass das Vertrauen sich gelohnt hat.
 - *Hör auf den Anfang:* Vier Wörter hintereinander beginnen mit Alef: *elohai atta aromimcha ode* (אֱלֹהַי אַתָּה אֲרוֹמִמְךָ אוֹדֶה). Daʿat Mikra weist darauf hin.
 
 **2 Denn du hast die Stadt zum Steinhaufen gemacht, die befestigte Burg zur Ruine. Der Palast der Fremden ist keine Stadt mehr, in Ewigkeit baut ihn niemand auf.**
 - *Welche Stadt?*
-  - Babel: So Luzzatto für das ganze Lied, ähnlich Radak. Er versteht Babel als „Palast“ unter den Städten der Welt.
+  - Babel: So Luzzatto für das ganze Lied.
   - Edom: So Raschi. Die Fremden, die Jerusalem verwüstet haben, sehen nun ihre eigenen Paläste in Trümmern.
   - Ninive: So Ausleger bei Daʿat Mikra. Der Prophet hätte den Israeliten den Dank schon beigebracht, den sie einmal sprechen würden.
   - Jede Stadt der Gewalt: So Daʿat Mikra selbst und Olam ha-Tanach. Der Name fehlt, damit man das Lied immer wieder singen kann, wenn eine solche Festung fällt. Daʿat Mikra fügt hinzu: Es hätte schon unter Chiskijahu wahr werden können. Aber die Generation war nicht so weit, und so blieb die volle Erfüllung der Zukunft vorbehalten.
@@ -33,7 +33,7 @@ Nach dem Beben ein Dankgebet: Die Festung der Gewalttäter ist gefallen, die Arm
 - *Ein Echo auf Rom:* Das Targum macht daraus: Ein Götzentempel wird in Jerusalem niemals gebaut werden. Blenkinsopp schließt daraus auf das Alter dieser Übersetzung. Wer so schrieb, kannte den Jupitertempel noch nicht, den die Römer nach 135 n. dort errichteten.
 
 **3 Darum ehrt dich ein starkes Volk, vor dir haben Respekt die Städte gewalttätiger Nationen.**
-- *Warum ehren gerade die Starken Gott?* Weil sie etwas von Macht verstehen. Sie sehen, was mit der stärksten Festung geschah, und begreifen, dass es Stärkeres gibt (Radak, Daʿat Mikra).
+- *Warum ehren gerade die Starken Gott?* Weil sie etwas von Macht verstehen. Sie sehen, was mit der stärksten Festung geschah, und begreifen, dass es Stärkeres gibt (Daʿat Mikra).
 - *Zweimal „stark“:* *Am as* (עַם־עָז), „ein starkes Volk“, und in V. 4 *maos* (מָעוֹז), „Zuflucht, Burg“. Beide klingen gleich. Die Starken haben Kraft, die Schwachen haben Gott.
 - *Eine andere Lesart:* In der Septuaginta rühmt Gott hier „das arme Volk“ (ὁ λαὸς ὁ πτωχός), und die Städte derer, denen Unrecht geschah (ἀνθρώπων ἀδικουμένων), segnen ihn.
 
@@ -41,14 +41,14 @@ Nach dem Beben ein Dankgebet: Die Festung der Gewalttäter ist gefallen, die Arm
 - *Eine Burg für die, die keine haben:* Eben fiel die Festung der Mächtigen. Jetzt ist Gott selbst die Festung, *maos* (מָעוֹז), und hinein darf, wer *dal* (דַּל), „arm“, und *ewjon* (אֶבְיוֹן), „bedürftig“, ist.
 - *Zu jeder Jahreszeit:* Im Winter reißt der Regen alles mit, im Sommer verbrennt die Sonne. Schutz gibt es gegen beides, *seret* (זֶרֶם), den „Guss“, und *chorew* (חֹרֶב), die „Glut“ (Daʿat Mikra). Dieselben Worte stehen in 4,6 über das Dach, das Gott über den Zion breitet.
 - *Ein Wolkenbruch und eine Wand:* *Ke-serem kir* (כְּזֶרֶם קִיר).
-  - Das Wasser reißt die Wand um: So Raschi, Radak und Daʿat Mikra. So viel Gewalt steckt in ihrem Zorn. Ohne Schutz hätten die Armen keine Chance.
+  - Das Wasser reißt die Wand um: So Daʿat Mikra. So viel Gewalt steckt in ihrem Zorn. Ohne Schutz hätten die Armen keine Chance.
   - Ein Wintersturm: Olam ha-Tanach und Blenkinsopp lesen mit anderen Vokalen *kor* (קר), „Kälte“, statt *kir* (קִיר), „Wand“.
 - *Wer sind die Armen?* Radak sagt: Israel in der Verbannung. Olam ha-Tanach fällt auf, dass weder „Israel“ noch „mein Volk“ dasteht. Das Lied spricht für alle, die unterdrückt werden.
 
 **5 Wie Glut im dürren Land drückst du den Lärm der Fremden nieder. Wie Glut im Schatten einer Wolke, so verstummt das Lied der Gewalttäter.**
 - *Wie löscht man Hitze?* Man kann nicht gegen sie kämpfen. Eine Wolke schiebt sich vor die Sonne, und es wird kühl. So leise endet der Lärm der Mächtigen, *scheon* (שְׁאוֹן; Daʿat Mikra). Radak hört noch mehr: Dieselbe Hitze, die den einen verbrennt, ist für den anderen durch die Wolke gemildert.
-- *Ein Lied wird leiser:* *Semir* (זְמִיר) sind die Triumphlieder, mit denen sich die Gewalttäter rühmten. Raschi und Radak denken an ein anderes Wort mit denselben Lauten, „abschneiden“ wie beim Weinstock (Lev 25,4). Dann werden die Gewalttäter weggeschnitten wie Ranken. Daʿat Mikra lässt auch beides zugleich gelten.
-- *Das letzte Wort,* jaane (יַעֲנֶה), ist doppeldeutig. „Es wird gebeugt“ sagen Radak, Ibn Esra und Daʿat Mikra. „Es antwortet“, sagt Alter, und er gesteht, dass der Satz ein Rätsel bleibt.
+- *Ein Lied wird leiser:* *Semir* (זְמִיר) sind die Triumphlieder, mit denen sich die Gewalttäter rühmten. Raschi denkt an ein anderes Wort mit denselben Lauten, „abschneiden“ wie beim Weinstock (Lev 25,4). Dann werden die Gewalttäter weggeschnitten wie Ranken. Daʿat Mikra lässt auch beides zugleich gelten.
+- *Das letzte Wort,* jaane (יַעֲנֶה), ist doppeldeutig. „Es wird gebeugt“ sagen Ibn Esra und Daʿat Mikra. „Es antwortet“, sagt Alter, und er gesteht, dass der Satz ein Rätsel bleibt.
 - *Laut und leise:* Das Lied begann mit „ich will dich hoch erheben“ und schließt mit „du drückst nieder“. Oben ist Gott, unten der Lärm (nach Daʿat Mikra).
 
 **6 Und der Ewige der Heerscharen richtet allen Völkern auf diesem Berg ein Mahl aus, ein Mahl mit fetten Speisen, ein Mahl mit altem Wein: Fettes voller Mark, alter Wein, klar geseiht.**
@@ -60,7 +60,7 @@ Nach dem Beben ein Dankgebet: Die Festung der Gewalttäter ist gefallen, die Arm
   - Der Vers lässt sich selbst auf der Zunge zergehen: *schemanim – schemarim – schemanim – schemarim* (שְׁמָנִים – שְׁמָרִים). Nur ein Laut wechselt.
 - *Gastmahl oder Giftbecher?* Darüber streiten die Ausleger.
   - Ein echtes Fest: So Daʿat Mikra und Blenkinsopp. Niemand wird ausgeschlossen.
-  - Eine Falle: So das Targum, Raschi, Ibn Esra und Radak. Die Völker ziehen gegen Jerusalem und denken, es werde ihnen schmecken. Doch sie trinken den Becher des Zorns bis zum Bodensatz, wie bei Jirmejahu (Jer 25,15–29). Raschi hört im Vers selbst den Umschlag: Aus Fett wird Hefe.
+  - Eine Falle: So das Targum und Ibn Esra. Die Völker ziehen gegen Jerusalem und denken, es werde ihnen schmecken. Doch sie trinken den Becher des Zorns bis zum Bodensatz, wie bei Jirmejahu (Jer 25,15–29). Raschi hört im Vers selbst den Umschlag: Aus Fett wird Hefe.
   - Olam ha-Tanach stellt beide Lesarten vor. Für die zweite spricht, dass Völker auch in 29,1–8 vor Jerusalem zusammenströmen, um zu scheitern, und dass Festmahle in der Bibel öfter böse enden. Für die erste spricht der Wortlaut: Kein Wort sagt hier etwas von Rache.
   - Ein Freudenfest der befreiten Völker: So Luzzatto. Babel ist gestürzt, und nicht nur Israel atmet auf, sondern jeder, der unter seinem Joch lag (14,7). Das Mahl ist für ihn ein Bild dieser Freude. Dass die Völker dafür nach Jerusalem ziehen, stehe nicht da.
 - *Woher kommt das Mahl der Gerechten?* Spätere Erzählungen malen ein Festessen in der kommenden Welt aus, mit dem Fleisch des Liwjatan und mit Wein, der seit der Schöpfung aufbewahrt wird. Alter und Daʿat Mikra vermuten die Wurzel in diesem Vers. Mehr zum Liwjatan bei 27,1.
@@ -109,11 +109,11 @@ Nach dem Beben ein Dankgebet: Die Festung der Gewalttäter ist gefallen, die Arm
 **11 Es breitet darin die Hände aus, wie der Schwimmer sie zum Schwimmen ausbreitet. Doch sein Stolz sinkt, so geschickt die Hände auch rudern.**
 - *Wer breitet die Hände aus?*
   - Moab: So Daʿat Mikra, Alter und Blenkinsopp. Es liegt in der Grube, rudert, sucht etwas zum Festhalten und kommt nicht vom Fleck. Wer eben noch stolz war, streckt die Hände nach Hilfe aus.
-  - Gott: So Ibn Esra und Radak. Wie ein Schwimmer das Wasser unter seinen Armen wegdrückt, so drückt er Moabs Hochmut nieder.
+  - Gott: So Ibn Esra. Wie ein Schwimmer das Wasser unter seinen Armen wegdrückt, so drückt er Moabs Hochmut nieder.
   - Moab, aber nicht als Schwimmer in Not: So Raschi. Es schlägt weinend und klagend die Hände zusammen.
-- *Ein Wort ohne Geschwister:* *Orbot* (אָרְבּוֹת) kommt nur hier vor. Man rät: die Ellbogen (Daʿat Mikra), die Achseln (Radak), Listen (eine andere Deutung bei Daʿat Mikra), Flügel mit vertauschten Buchstaben (Olam ha-Tanach) oder die geschickten Züge des Schwimmers (Blenkinsopp). Alter hält keine dieser Ableitungen für gesichert.
+- *Ein Wort ohne Geschwister:* *Orbot* (אָרְבּוֹת) kommt nur hier vor. Man rät: die Ellbogen (Daʿat Mikra), Listen (eine andere Deutung bei Daʿat Mikra), Flügel mit vertauschten Buchstaben (Olam ha-Tanach) oder die geschickten Züge des Schwimmers (Blenkinsopp). Alter hält keine dieser Ableitungen für gesichert.
 
 **12 Und die hohe Festung deiner Mauern stürzt er, drückt er nieder, wirft sie zu Boden bis in den Staub.**
 - *Wie langsam eine Mauer fällt:* Drei Verben und zwei Ortsangaben beschreiben den Weg nach unten. Sie neigt sich, *heschach* (הֵשַׁח), sie wird niedrig, *hischpil* (הִשְׁפִּיל), sie berührt die Erde, *higgia la-arez* (הִגִּיעַ לָאָרֶץ), und zuletzt liegt sie „bis in den Staub“, *ad afar* (עַד־עָפָר), halb schon von ihm bedeckt (Daʿat Mikra).
-- *Zu wem spricht er?* Zu Moab, und zwar direkt: *deine* Mauern (Raschi, Ibn Esra, Daʿat Mikra).
+- *Zu wem spricht er?* Zu Moab, und zwar direkt: *deine* Mauern (Ibn Esra, Daʿat Mikra).
 - *Die Mauer, die fällt, und die Mauer, die steht:* Im nächsten Vers singt man von einer anderen Stadt, deren Mauern Rettung sind (26,1). Fast mit denselben Worten wie hier wird dann noch einmal vom Sturz der hohen Stadt erzählt (26,5).

@@ -1,5 +1,10 @@
 007fec91d4	
 3ef6da5353	aufbau
+5cb45e88c7	
+4ba8cd05e6	aufbau
+e065c23e82	aufbau
+d859bc27de	ethik
+b8bfad42dc	person
 92c45af32b	ethik
 b9bf979ef9	
 bcb96d7162	
@@ -7,13 +12,14 @@ cfefbf8ea0	ethik
 fb9bf858f4	ethik
 c4c981f725	
 b0b9e525dd	
-3918d27d90	aufbau
+cc3e778840	aufbau
 d22f4fe8bf	ethik,antwort
 5a671cbf09	aufbau
 551e347a8c	aufbau
 13d87d7017	hist,sprache
+0dc9c27323	person
 52629fd903	sprache
-21d6ca52e1	sprache
+4f41791ee3	sprache
 efa88965b1	sprache,aufbau
 3435328d6a	text
 077b5c6669	ethik
@@ -30,13 +36,13 @@ e6b3922a35
 76f21c885f	sprache
 fd97db65da	sprache,aufbau
 d022a3cb0e	prophetie
-0ef7b4aab7	prophetie
+8c5ba6b8d8	prophetie
 546a653174	prophetie
 f683710ecf	prophetie
 56424aae14	prophetie
-cb80ec2e1b	aufbau
+1c402271da	aufbau
 0eb748a939	sprache,aufbau
-a0c2d0912c	ethik
+f983ed0e4b	ethik
 5766a02978	ethik
 b9027fbbec	ethik
 a96892827f	aufbau
@@ -48,20 +54,23 @@ a9d2ed5fc5	aufbau
 6041429656	hist
 3c40841186	hist
 4db09d1d58	hist
-ddc4f44ffb	sprache
-5f565956c1	aufbau
+2711d2caa2	sprache
+a56b957b0a	aufbau
 7912b92fbc	aufbau
 c82d34a221	
 650e8370cc	ethik
 6a15578b8c	prophetie
-56f463643c	prophetie
 f326fd8c8a	prophetie
 6872de33b5	ethik
-4e8a14dcb5	prophetie,sprache
+f5cd225362	sprache,person
 56ef642827	hist,tradition
 8d39866a06	sprache
-dec4f444eb	prophetie,ethik
+baf8463ead	prophetie,ethik
 bc2716eeb3	wunder
+e7b7e15b68	aufbau
+4834b2cfe0	
+e56898f6be	
+c04c4c3fa3	ethik
 6c660bd963	prophetie,ethik
 23f2b78de4	
 cb43ba93be	ethik
@@ -69,12 +78,18 @@ cb43ba93be	ethik
 32ca4be930	aufbau
 0cd7487da4	ethik
 074fbd3efd	
-c611b8f50f	ethik
+9f4448d081	ethik
 87b0a81e4f	aufbau
 bd5f951ae8	aufbau
-51f51ccfc2	
+e7c60ded49	
 82d01140ac	aufbau,sprache
-f31eb87187	aufbau
+df44bd498d	aufbau
+139aa4e6fb	
+fff74d5939	
+ed9b3c8430	
+8ee6e68dd8	
+733efb02a2	
+cdaa652b0e	ethik
 03bb49e5f1	sprache
 a9b13a3e7b	sprache,ethik
 602ea65554	sprache
@@ -82,6 +97,7 @@ a9b13a3e7b	sprache,ethik
 f62a457430	sprache,ort
 bf50ca4429	sprache
 c922ea59fb	ethik
+8a11426da8	ethik
 0f4b3647d5	hist
 f4c9b6daea	text
 f4e9178fae	ethik
@@ -93,25 +109,28 @@ e3cf3600bd	ethik
 e78b5d0cd7	sprache,ethik
 1653f64d1e	sprache
 46538db4cf	sprache,text
-39bc0ad1c8	sprache
+a4b7a4878e	sprache
 79cd9281d5	midrasch,ethik
+08dfd21fc2	aufbau
+e23d171d9d	aufbau
 c929963ca6	aufbau
 a0ebce8add	text
 51a1b6f940	aufbau
 a1a43cc015	sprache
-4fa2e1c45d	
+cf0fa4c3cc	
 5b52342de6	
 bfe6c048d4	text
 460d59dc4c	ethik
-7916d1c044	ethik
+87da3dd5c2	ethik
+edc0dd6107	ethik
 5a6b769036	midrasch,prophetie
 848b2f763e	aufbau
-bc6db43745	aufbau
-be88cfd054	sprache
+d4c4a8b472	aufbau
+4b17e96019	sprache
 a5c817ec3a	
-3f1f58210a	sprache,ethik
+929129008c	sprache,ethik
 4547fac8ee	aufbau
-3bcd3b3586	
+700685f32f	
 8513f21d09	
 399421147b	sprache
 f6da6a63c0	sprache
@@ -120,70 +139,84 @@ f43006f7fe	sprache
 1ff9055844	midrasch,wunder
 8ece0fd5c8	ethik
 707c983d67	prophetie,ethik
-ed5eb755b0	aufbau
-4b3a29ba52	prophetie
+7fe8f30668	orient,aufbau
+3f39f5a236	
 eea9b51ff3	sprache
-808bd067a0	
+05bf35df3f	
 749c6e0018	midrasch
 5985b099fc	ethik
 2bfe0f73d4	orient
 9cd46b8680	person
 b64c9d8ac5	aufbau
-3264232e00	sprache
+d3500ed65e	ethik,person
+8c92204187	sprache
 6e2698d487	text
 64dc9ef134	aufbau
 e966374225	sprache
+e3d33f0aea	aufbau
+7a477c7ca1	
+da6030ef4a	
+b1f8f6672e	
+88d5ba89d0	
+293c215fbc	person
 1e62c9d2d0	midrasch
 7c988cf5c2	aufbau
 fbaca081a6	prophetie,aufbau
-b62c9c2f75	prophetie
+6c53209129	prophetie
 b40067a085	prophetie,aufbau
-a28b2b3b9f	
+9ac1eb77ab	person
 72edcb8775	prophetie,tradition
 f0e845b358	sprache
-332467c35d	
+f403258ccf	ethik
 87ae8180fe	prophetie
 71cf6b2cab	midrasch,prophetie
 8783c1cd51	sprache,prophetie
-c704bc9471	prophetie
+6169935290	prophetie
 790ee15107	prophetie
-630703695e	ethik,antwort
+a98edbcbe2	antwort
 9e902aa4cd	aufbau
+e43b140a16	sprache,person
 1943bda835	sprache,ethik
 6919ae42db	aufbau
 e0f0028fc8	sprache
 6921ed38fc	ethik
 929f489aca	ethik
 7c6f8c98cd	sprache,ethik
-2d34d9e499	ethik
+4e8eec04a1	ethik
 1867b46157	ethik
 093e1adc09	ethik
+e27549a520	sprache,ethik
+f3e8f3cd4e	aufbau
 fea75422ab	sprache,aufbau
-a8b63ed69d	sprache
+d9b96b0229	sprache
 fe3520819f	aufbau
 976c08ce4d	sprache
-6620687081	sprache
+7715c34c78	sprache
 13657807bc	sprache
 f7fb8a7df2	aufbau
-8b25cefee3	ethik
+ef38ae8637	ethik
 4e15bb428c	aufbau
 40fecf1579	aufbau
-8d2e5df860	
+3c66f725e6	
 8abe840041	
+9515be9629	aufbau
 d96d7637c1	hist,frage
 dc75675641	prophetie,hist
 fbbf3e405b	halacha,sprache
 cfa80c1ea3	aufbau
+e41cb79660	aufbau
+ca2a150cbe	ort
 353659ae03	aufbau
 91b1af9243	aufbau
 894917eece	aufbau
 20ef3ebd2e	aufbau,text
 aca920031d	hist,wunder
-cef388ccdd	aufbau
+88dd88226a	aufbau
+bf087ada6e	sprache,aufbau
 9a3acf60c5	aufbau
 c9d1d25183	aufbau
 aeab00e864	ethik
-82d0935ec3	
+ed4ff95724	
 35b89d2683	ethik
 84ce2b42b9	ethik
 b5ac4927f1	aufbau

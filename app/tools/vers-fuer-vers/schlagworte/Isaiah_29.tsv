@@ -11,7 +11,7 @@ b76d9f9854	aufbau
 c35955150f	hist,ethik
 5af0ef846f	halacha
 a8a43aeb47	sprache
-962d94df93	sprache,kult
+431b8a2fcf	sprache,kult
 371712d9a1	sprache
 503022da0d	
 5244d44cf1	sprache
@@ -30,11 +30,11 @@ f3a92be610
 3701bd9fbe	text
 63c5d1bd3d	sprache
 d9c576a8d9	aufbau
-c1ad2e0f8e	
+a5aee0726c	
 67d8086ef7	sprache
 f6104420d5	
 7f364a495b	
-abf29b8b49	ethik,aufbau
+140a197e73	ethik,aufbau
 f41035e35e	arch,hist,krieg
 d436b7f01d	krieg,sprache
 4b314de232	text,sprache
@@ -49,13 +49,13 @@ efffd3e331
 53977d2d32	
 3716b24f8d	aufbau
 1363d690bf	aufbau
-9118ed152e	
+9d5dafcdfe	
 c853203d4b	sprache
 52312b2a0f	sprache,text
 ba383187f9	aufbau
 03169c0db2	sprache
 a4882f4cee	
-7c1964d947	
+4fea61d565	
 d0718aad9e	
 2f93b45387	sprache,aufbau
 e203db9e55	wunder
@@ -68,20 +68,20 @@ fca6e3d771	aufbau
 c330996572	sprache
 d02458a8fa	ethik
 0221b1e20e	sprache,aufbau
-6719c167dc	ethik
+bd1bea03a2	ethik
 2e65d89761	sprache
-a1837d93f6	aufbau,ethik
+8f2aeb6b28	aufbau,ethik
 760d489d2f	sprache,aufbau
 fbae746e28	sprache,midrasch
 53ee2168d5	prophetie
-3a811d26b2	prophetie
+953ec7e161	prophetie
 5f80c61d9f	prophetie
 e8158ab37f	prophetie
 e57c68dd7d	ethik
-26a6435024	sprache
+3c339fb95e	sprache
 b55c037496	ethik
 8e6be92e6b	hist
-1617657d94	ethik
+f94d44fd40	ethik
 4e2849aaa9	ethik,frage
 dcdb570ff0	prophetie
 1906e874eb	
@@ -93,11 +93,10 @@ fc22882f44	sprache,ethik
 642d27a1b7	ethik
 8cafd693da	ethik,hist
 337237f84c	ethik
-70f3405389	ethik
 77e1e37f66	ethik,frage
 24882ecfec	ethik
 b38c4b48cd	ethik
-55097601bf	
+04d8c19cb5	
 6c23ce8ca4	
 74ae63fc33	
 62870826e6	ethik
@@ -114,31 +113,31 @@ eb07649a7c	sprache
 018a6f51a0	ethik
 4a690c393e	ethik
 6bde7ea8b3	orient,aufbau
-3a9aadfa2b	
+a02bc19812	
 de98b38392	aufbau
 811b3f52c8	sprache
 0ccbe3b852	
 5df11a0ef2	
-873dea934d	ethik
-4b5f3d3c0a	
+7ccceb9cdc	ethik
+f2c8387fe8	
 04bb5c396f	wunder
 f7fbf68be6	aufbau
 4792d60b52	hist
 001a74c613	wunder
 939b810332	wunder
-fe9777726d	
+6ef3082dff	
 7a3eaa6d4f	ethik
 e24827f6aa	aufbau
 46e56f9336	sprache,ethik
-865279ceac	sprache,aufbau
+05544a999d	sprache,aufbau
 d90d43fb71	ethik
 b0f42b6945	ethik
 89ff75672e	aufbau
 923b9c55d6	sprache
 00b64c6658	ethik
 ae73eece4e	halacha
-f5f54bbdd6	
-c6450aafef	ethik
+aa3414e681	
+cf533922c3	ethik
 2c70d3e868	hist
 bcb1115fba	sprache
 49d5340d2e	midrasch

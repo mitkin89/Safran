@@ -22,7 +22,7 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
   - Ein einziges Reich: So Luzzatto. Es ist Babel, von dem für ihn alle vier Kapitel handeln. Der Prophet nimmt das Schrecklichste aus Fluss, Land und Meer, das Krokodil, die große Landschlange und den Wal, und sagt damit: So furchtbar war es, und so gründlich wird es vernichtet.
   - Das Böse selbst: Dazu neigen Daʿat Mikra, Blenkinsopp und Olam ha-Tanach. Die Gewaltherrschaft wechselt ihre Gestalt wie eine Schlange die Haut, und darunter bleibt sie dieselbe.
   - Sternbilder: So Ibn Esra, der an die „Himmelsschlange“ der Sternkundigen denkt.
-- *Gestreckt und gewunden:* *Bariach* (בָּרִחַ) hängt mit dem Riegel zusammen, *beriach*: gerade und lang (Raschi, Luzzatto, Daʿat Mikra). Man kann auch „fliehend“ übersetzen, so die Septuaginta (φεύγοντα) und wohl auch die große Jesajarolle. *Akallaton* (עֲקַלָּתוֹן) heißt „krumm, gewunden“. Radak meint, das Tier sei so groß, dass es vom einen Ende des Meeres zum anderen reicht und sich trotzdem noch krümmen muss.
+- *Gestreckt und gewunden:* *Bariach* (בָּרִחַ) hängt mit dem Riegel zusammen, *beriach*: gerade und lang (Luzzatto, Daʿat Mikra). Man kann auch „fliehend“ übersetzen, so die Septuaginta (φεύγοντα) und wohl auch die große Jesajarolle. *Akallaton* (עֲקַלָּתוֹן) heißt „krumm, gewunden“. Radak meint, das Tier sei so groß, dass es vom einen Ende des Meeres zum anderen reicht und sich trotzdem noch krümmen muss.
 - *Und Ägypten?* In den drei Versen 26,20–27,1 findet Daʿat Mikra die letzte Plage wieder: hinter der Tür bleiben (Ex 12,22), Gott geht hinaus (Ex 12,23), und auch die Götter Ägyptens werden gerichtet (Ex 12,12). „Drache“, *tannin* (תַּנִּין), nennt Jecheskel den Pharao (Ez 29,3). Und Aharons Stab wurde zu einem *tannin* (Ex 7,9–10).
 - *Was erzählten die Weisen?*
   - Ein Paar, das die Welt gesprengt hätte: Gott schuf Liwjatan männlich und weiblich. Hätten sie sich vermehrt, wäre die Welt zugrunde gegangen. Darum tötete er das Weibchen und legte sein Fleisch in Salz ein, für das Festmahl der Gerechten (Bava Batra 74b).
@@ -30,17 +30,17 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
 - *Eine andere Lesart:* In der Septuaginta ist es „das heilige, große und starke Schwert“ (τὴν ἁγίαν καὶ τὴν μεγάλην καὶ τὴν ἰσχυρὰν).
 
 **2 An jenem Tag: Ein Weinberg voller Köstlichkeit! Singt von ihm!**
-- *Schon wieder ein Weinberglied?* Ja, und wer das erste kennt, zuckt zusammen. Dort sang der Prophet von einem Weinberg, der nur saure Trauben trug und aufgegeben wurde (5,1–7). Dieses Lied nimmt Zug um Zug zurück, was dort angedroht war (Radak, Daʿat Mikra).
+- *Schon wieder ein Weinberglied?* Ja, und wer das erste kennt, zuckt zusammen. Dort sang der Prophet von einem Weinberg, der nur saure Trauben trug und aufgegeben wurde (5,1–7). Dieses Lied nimmt Zug um Zug zurück, was dort angedroht war (Daʿat Mikra).
   - Dornen: Dort gingen „Dornen und Disteln“ auf (5,6). Hier will Gott gegen sie ausziehen (V. 4).
   - Regen: Dort verbot er den Wolken zu regnen (5,6). Hier gießt er selbst, jeden Augenblick (V. 3).
   - Schutz: Dort riss er die Mauer ein (5,5). Hier wacht er Tag und Nacht (V. 3), und der Weinberg findet Zuflucht bei ihm (V. 5).
   - Deutung: Dort musste der Prophet am Ende sagen, wer gemeint ist (5,7). Hier genügt es, dass der Gärtner sich vorstellt: „Ich, der Ewige“ (V. 3).
 - *Wer singt?* Ein Chor, sagt Daʿat Mikra, und die Verse sind ein Gespräch in kurzen Rufen. Der Chor beginnt (V. 2), der Gärtner antwortet (V. 3), dann redet der Weinberg, und am Ende stimmen alle ein (V. 4–5). So sang man in der Wüste auch einem Brunnen zu, mit denselben Worten: *enu lah* (עֱנוּ־לָהּ, Num 21,17), hier *annu lah* (עַנּוּ־לָהּ).
-- *Köstlich oder weinrot?* Die Textzeugen gehen auseinander. In manchen steht *chemed* (חֶמֶד), „Lieblichkeit“, so versteht es auch die Septuaginta (ἐπιθύμημα). Andere haben *chemer* (חֶמֶר), „Wein“. Auch die große Jesajarolle hat ein Resch, und die alte syrische Übersetzung sagt „Weinberg des Weins“. Dem folgen Raschi, Radak und Daʿat Mikra. Der Unterschied liegt nur zwischen den ähnlichen Buchstaben Dalet und Resch. Radak hört in *chemer* auch die Farbe Rot: Je röter, desto besser der Wein.
+- *Köstlich oder weinrot?* Die Textzeugen gehen auseinander. In manchen steht *chemed* (חֶמֶד), „Lieblichkeit“, so versteht es auch die Septuaginta (ἐπιθύμημα). Andere haben *chemer* (חֶמֶר), „Wein“. Auch die große Jesajarolle hat ein Resch, und die alte syrische Übersetzung sagt „Weinberg des Weins“. Dem folgt Daʿat Mikra. Der Unterschied liegt nur zwischen den ähnlichen Buchstaben Dalet und Resch. Radak hört in *chemer* auch die Farbe Rot: Je röter, desto besser der Wein.
 
 **3 „Ich, der Ewige, behüte ihn, jeden Augenblick tränke ich ihn. Damit ihm niemand schadet, behüte ich ihn bei Nacht und bei Tag.“**
 - *Wie oft gießt man einen Weinberg?* Sicher nicht jeden Augenblick. *Li-rgaim* (לִרְגָעִים) ist die Sprache eines Verliebten. Ein Gärtner, der nie schläft, sitzt neben seinen Reben.
-- *Was ist das Wasser?* Der Geist und das Wort, sagen Ibn Esra und Radak. Die Prophetie wird nicht mehr abreißen. Raschi versteht den Satz ganz anders: Gott gibt seinem Volk den bitteren Becher in kleinen Schlucken, damit es nicht auf einmal daran zugrunde geht.
+- *Was ist das Wasser?* Die Prophetie, sagt Ibn Esra. Sie wird nicht mehr abreißen. Raschi versteht den Satz ganz anders: Gott gibt seinem Volk den bitteren Becher in kleinen Schlucken, damit es nicht auf einmal daran zugrunde geht.
 - *Wovor schützt er?* *Pen jifkod aleha* (פֶּן יִפְקֹד עָלֶיהָ).
   - Vor dem, der eindringt: So Mosche ha-Kohen und Ibn Esra.
   - Vor jedem fehlenden Blatt: So Josef Kimchi, Radaks Vater, und Daʿat Mikra. Sie lesen *aleha* als „seine Blätter“. Kein einziges soll vermisst werden.
@@ -60,7 +60,7 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
 **5 „Oder man hält sich an meiner Burg fest. Man mache Frieden mit mir, Frieden mache man mit mir!“**
 - *Es gibt einen anderen Weg als das Feuer:* Mitten im Kampf öffnet sich eine Tür. Wer will, kann kommen und sich festhalten, *jachasek be-mausi* (יַחֲזֵק בְּמָעוּזִּי). „Burg“, *maos* (מָעוֹז), nannten die Armen Gott schon in 25,4.
 - *Wer hält sich fest?*
-  - Israel: So Raschi, Radak und Alter. Die Burg ist die Tora, sagt Radak.
+  - Israel: So Alter. Die Burg ist die Tora, sagt Radak.
   - Auch der Fremde, der nicht kämpfen, sondern Schutz suchen will: So Daʿat Mikra. Mit ihm schließt man einen Bund des Friedens.
 - *Zweimal Frieden, über Kreuz:* *Jaase schalom li, schalom jaase li* (יַעֲשֶׂה שָׁלוֹם לִי שָׁלוֹם יַעֲשֶׂה־לִּי). Beim ersten Mal steht das Verb vorn, beim zweiten Mal der Frieden. Man hört, worauf es ankommt. In 26,12 bat das Volk Gott um Frieden. Hier kommt das Angebot von der anderen Seite.
 
@@ -68,18 +68,18 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
 - *Ein Satz, der wächst:* Zuerst die Wurzel, *jaschresch* (יַשְׁרֵשׁ), dann die Knospe, *jaziz* (יָצִיץ), dann die Blüte, *u-farach* (וּפָרַח), und zuletzt die Frucht, *tenuwa* (תְּנוּבָה). Der Vers folgt der Pflanze von unten nach oben (Daʿat Mikra). Jetzt, in der Verbannung, ist das Volk wie ein Baum ohne Wurzeln (Radak).
 - *Wem nützt es?* Allen. Die ganze Welt, *tewel* (תֵבֵל), wird satt davon (Daʿat Mikra, Olam ha-Tanach). In Kapitel 24 welkte sie (24,4).
 - *Wer sind „die Kommenden“?* Im Text steht nur *ha-baim* (הַבָּאִים), „die kommen“.
-  - Die Tage, die kommen: So Ibn Esra, Radak, Daʿat Mikra und Alter.
+  - Die Tage, die kommen: So Ibn Esra, Daʿat Mikra und Alter.
   - Die Menschen, die heimkommen: So eine andere Erklärung bei Daʿat Mikra. Die Septuaginta versteht: „Die Kommenden sind Kinder Jaakows“ (οἱ ἐρχόμενοι τέκνα ιακωβ).
   - Die nach Ägypten kamen: So Raschi. Er liest einen Rückblick: Schon einmal kam Jaakow als kleine Familie in ein fremdes Land und schlug Wurzeln.
 
 **7 Hat er ihn geschlagen, wie er den schlug, der ihn schlug? Oder wurde er umgebracht, wie jene umgebracht wurden, die er umbrachte?**
 - *Wovon redet dieser Zungenbrecher?* Die erste Hälfte spielt mit „schlagen“, *hakkemakkat makkehu hikkahu* (הַכְּמַכַּת מַכֵּהוּ הִכָּהוּ), die zweite mit „umbringen“, *ke-hereg harugaw horag* (כְּהֶרֶג הֲרֻגָיו הֹרָג). Dreimal dasselbe Wort in jeder Hälfte: So dicht folgen Schläge aufeinander.
-- *Was ist die Antwort?* Nein. Gott hat Israel gestraft, aber nie so hart, wie er jene traf, die Israel schlugen (Radak, Ibn Esra, Daʿat Mikra). Israel lebt, und jene Reiche sind untergegangen.
-- *An wen kann man denken?* An Pharao und Sanherib (Radak). Raschi zeigt es an Ägypten: Sie warfen Kinder ins Wasser, und im Wasser gingen sie unter. Ibn Esra bezieht den Abschnitt auf den Untergang Schomrons.
+- *Was ist die Antwort?* Nein. Gott hat Israel gestraft, aber nie so hart, wie er jene traf, die Israel schlugen (Ibn Esra, Daʿat Mikra). Israel lebt, und jene Reiche sind untergegangen.
+- *An wen kann man denken?* An Ägypten, sagt Raschi: Sie warfen Kinder ins Wasser, und im Wasser gingen sie unter. Ibn Esra bezieht den Abschnitt auf den Untergang Schomrons.
 
 **8 Mit Maß, indem du sie fortschickst, gehst du mit ihr ins Gericht. Er trieb sie fort mit seinem harten Wind am Tag des Ostwinds.**
 - *Was heißt* be-sassea *(בְּסַּאסְּאָה)?* Das Wort gibt es nur hier.
-  - Maß um Maß: So das Targum, Radak, Ibn Esra, Alter und Daʿat Mikra. Es steckt ein Messgefäß darin, die *sea*. Gott lässt genau so viel zu, wie es sein muss, und keinen Löffel mehr. Bei den Feinden misst er nicht.
+  - Maß um Maß: So das Targum, Ibn Esra, Alter und Daʿat Mikra. Es steckt ein Messgefäß darin, die *sea*. Gott lässt genau so viel zu, wie es sein muss, und keinen Löffel mehr. Bei den Feinden misst er nicht.
   - Hinausscheuchen: So andere (bei Daʿat Mikra und Blenkinsopp), nach dem Ruf, mit dem man Lasttiere antreibt. Dann ist die Verbannung selbst die ganze Strafe.
   - Ein Wirbelsturm: So eine dritte Deutung bei Daʿat Mikra.
 - *Zu wem wird hier „du“ gesagt?* Zum Verderber, der die Strafe ausführen soll: So Daʿat Mikra. Gott befiehlt ihm: „Wenn du sie fortschickst, halte das Maß ein!“ Selbst im Zorn setzt Gott dem Schlag eine Grenze.
@@ -97,7 +97,7 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
 - *Wie verschwindet eine Stadt?* Nicht mit einem Knall. Erst ziehen die Menschen fort. Dann kommt ein Kalb und knabbert. Dann vertrocknen die Bäume, und schließlich sammeln Frauen das letzte Holz für ihr Herdfeuer. Blenkinsopp hält das für wirklichkeitsnah. So sei es vielen großen Städten in Assyrien und Babylonien ergangen.
 - *Warum Frauen?* Holzfällen war schwere Arbeit. Hier aber bricht alles von allein, man muss sich nur bücken (Daʿat Mikra).
 - *Welche Stadt?*
-  - Eine Stadt der Feinde: So das Targum, Raschi, Daʿat Mikra und Olam ha-Tanach. Dann ist „kein Volk mit Einsicht“ der Unterdrücker, der nicht begreift, von wem er seine Macht hat. Blenkinsopp denkt an Babel als Inbegriff der Gewalt. Auch Luzzatto meint Babel und begründet es: Eben hieß es, Jaakows Schuld werde gesühnt (V. 9), und gleich wird Israel gesammelt (V. 12). Dazwischen könne nicht stehen, dass Gott sich seiner nicht erbarmt.
+  - Eine Stadt der Feinde: So das Targum, Daʿat Mikra und Olam ha-Tanach. Dann ist „kein Volk mit Einsicht“ der Unterdrücker, der nicht begreift, von wem er seine Macht hat. Blenkinsopp denkt an Babel als Inbegriff der Gewalt. Auch Luzzatto meint Babel und begründet es: Eben hieß es, Jaakows Schuld werde gesühnt (V. 9), und gleich wird Israel gesammelt (V. 12). Dazwischen könne nicht stehen, dass Gott sich seiner nicht erbarmt.
   - Schomron: So Ibn Esra und eine zweite Deutung bei Daʿat Mikra. Dann ist es Israel selbst, das nicht verstand, wie es am Anfang des Buches heißt: „Israel erkennt nicht“ (1,3).
   - Schomron oder Jerusalem: So Radak. Er hört in „*der es schuf*“ den Schmerz: Gott hat gerade dieses Volk für sich geformt.
 - *Ein Echo aus Mosches Lied:* Auch dort heißt Israel ein Volk ohne Einsicht, und Gott ist der, „der dich machte“ (Dtn 32,6.28; Daʿat Mikra). Einsicht, *binot* (בִּינוֹת), steht in der Mehrzahl, so als fehlte jede Art davon.
@@ -105,7 +105,7 @@ Gott erschlägt das Ungeheuer im Meer (V. 1). Dann hört man wieder ein Lied vom
 - *Eine Spende der Königinmutter:* Ifra Hormis, die Mutter des Perserkönigs Schapur, schickte Rabbi Ami vierhundert Dinare. Er nahm sie nicht an, denn „sind die Äste dürr, so brechen sie“: Man solle einem Reich nicht helfen, durch gute Taten länger zu bestehen. Rawa nahm das Geld, um des Friedens willen (Bava Batra 10b).
 
 **12 An jenem Tag klopft der Ewige die Früchte herunter, von der Flut des Stromes bis zum Bach Ägyptens. Und ihr werdet aufgelesen, einer nach dem anderen, ihr Kinder Israels.**
-- *Was macht er da?* *Jachbot* (יַחְבֹּט) sagt man, wenn jemand mit dem Stock die Oliven vom Baum schlägt (Dtn 24,20) oder Weizen ausklopft (Ri 6,11). Israel steckt zwischen den Völkern wie Früchte im Laub oder Körner im Stroh (Raschi, Radak, Daʿat Mikra). In Kapitel 24 war das Schlagen am Ölbaum das Bild der Zerstörung (24,13). Hier ist es Ernte.
+- *Was macht er da?* *Jachbot* (יַחְבֹּט) sagt man, wenn jemand mit dem Stock die Oliven vom Baum schlägt (Dtn 24,20) oder Weizen ausklopft (Ri 6,11). Israel steckt zwischen den Völkern wie Früchte im Laub oder Körner im Stroh (Daʿat Mikra). In Kapitel 24 war das Schlagen am Ölbaum das Bild der Zerstörung (24,13). Hier ist es Ernte.
 - *„Einer nach dem anderen“:* *Le-achad echad* (לְאַחַד אֶחָד). Beim Dreschen gehen Körner verloren. Darum bückt sich der Gärtner nach jedem einzelnen, auch nach dem, das weit weggerollt ist (Daʿat Mikra, Blenkinsopp).
 - *Von wo bis wo?*
   - Vom Eufrat bis zum Nil: So Daʿat Mikra. Es sind die Grenzen der beiden Großmächte, zwischen denen Jehuda eingeklemmt war (Alter). *Schibbolet* (שִׁבֹּלֶת) ist die reißende Strömung, wie in Ps 69,3.

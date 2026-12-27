@@ -6,7 +6,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 
 - *Warum ist hier alles so rätselhaft?* Schon die Überschriften klingen wie Rätsel. Olam ha-Tanach hält das für gewollt: Der Prophet redet hier wie ein Orakel, das andeutet und nicht erklärt. „Wüste des Meeres“ (V. 1) löst sich erst in V. 9 auf: Babel ist gemeint. „Duma“ (V. 11) bleibt bis zum Schluss offen.
 - *Welches Babel fällt hier, und wann?* Zur großen Frage, wie Jeschajahu vom Sturz Babels reden konnte, siehe die Einleitung zu Kapitel 13. Zu diesem Spruch gibt es drei Antworten:
-  - Das Babel, das Koresch im Jahr 539 v. einnahm: So die meisten Ausleger, darunter Raschi, Ibn Esra, Radak und Luzzatto. Dafür spricht, dass Elam und Medien angreifen (V. 2).
+  - Das Babel, das Koresch im Jahr 539 v. einnahm: So die meisten Ausleger, darunter Ibn Esra und Luzzatto. Dafür spricht, dass Elam und Medien angreifen (V. 2).
   - Das Babel, das Sanherib zerstörte: So einige neuere Ausleger (bei Daʿat Mikra). In Jeschajahus Tagen regierte dort Merodach-Baladan, ein Rebell gegen Assyrien, und Chiskijahu nahm seine Gesandten freundlich auf (Kap. 39). Im Jahr 689 v. machte Sanherib die Stadt dem Erdboden gleich und zerschlug ihre Götterbilder. Dann wäre der Spruch keine frohe Botschaft, sondern eine schlimme: Euer Verbündeter ist verloren, setzt nicht auf ihn!
   - Mehrere Male: Blenkinsopp zählt auf, wie oft Babel erobert wurde, von Sargon, von Sanherib, von Assurbanipal, von Koresch und von zwei späteren Perserkönigen. Ein solcher Spruch konnte bei jedem neuen Sturz wieder wahr werden. Er selbst denkt vor allem an die Jahre kurz vor Koresch, weil die Meder in assyrischer Zeit auf Babels Seite standen.
 - *Was verbindet die drei Sprüche?* Die Wüste im Osten und Süden (Olam ha-Tanach) und einer, der wacht. Im ersten steht ein Späher auf dem Turm (V. 6–8), im zweiten ein Wächter in der Nacht (V. 11–12; Daʿat Mikra, Blenkinsopp).
@@ -17,17 +17,17 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Wüste und Wasser zugleich: So Daʿat Mikra und Olam ha-Tanach. Von Israel aus liegt Babel hinter der großen Wüste. Und es liegt am Eufrat, dessen Hochwasser das Land in ein Meer verwandelte. Jirmejahu nennt Babel die Stadt „an vielen Wassern“ (Jer 51,13).
   - Eine Ebene, die einmal Meer war: So Luzzatto. *Midbar* (מִדְבַּר) kann auch einfach „weites Land“ heißen. Er führt griechische Geschichtsschreiber an, nach denen die Gegend früher unter Wasser stand, bis man Dämme gegen den Eufrat baute.
   - Ein wirklicher Name: Der sumpfige Süden Babyloniens am Persischen Golf hieß auf Akkadisch „Meerland“ (Blenkinsopp; auch Alter findet das am wahrscheinlichsten).
-  - „Meer“ heißt hier Westen: So Radak und Ibn Esra. Babel liegt westlich von Medien und Persien, und dazwischen liegt Wüste.
+  - „Meer“ heißt hier Westen: So Ibn Esra. Babel liegt westlich von Medien und Persien, und dazwischen liegt Wüste.
 - *Was stürmt da heran?* Der Vers sagt nur: „es kommt“ oder „er kommt“, *ba* (בָּא).
-  - Der Feind: So Raschi, Ibn Esra, Radak, Luzzatto und Alter. Die Heere brechen über Babel herein, so plötzlich und heftig wie ein Sandsturm.
+  - Der Feind: So Ibn Esra, Luzzatto und Alter. Die Heere brechen über Babel herein, so plötzlich und heftig wie ein Sandsturm.
   - Die Prophetie selbst: So Daʿat Mikra, ähnlich Blenkinsopp. Der Prophet beschreibt, wie es ihn überfällt. So brausen im Negev die Stürme heran, wirbeln Staub auf, und der Mensch wird schwach davon. Von einem Wind, der über ihn hinfuhr, erzählt auch Elifas im Buch Ijob, als er nachts eine Stimme hörte (Ijob 4,15).
-- *Warum „furchtbares Land“?* *Noraa* (נוֹרָאָה) nennt die Tora auch die Wüste, durch die Israel zog, „die große und furchtbare“ (Dtn 8,15; Raschi, Daʿat Mikra). Radak meint, es sei einfach ein fernes Land: Was man nicht kennt, fürchtet man mehr. In der großen Jesajarolle schrieb der Schreiber tatsächlich zuerst *rechoka* (רחוקה), „fern“, strich es und setzte „furchtbar“ darüber (Blenkinsopp).
+- *Warum „furchtbares Land“?* *Noraa* (נוֹרָאָה) nennt die Tora auch die Wüste, durch die Israel zog, „die große und furchtbare“ (Dtn 8,15; Daʿat Mikra). Radak meint, es sei einfach ein fernes Land: Was man nicht kennt, fürchtet man mehr. In der großen Jesajarolle schrieb der Schreiber tatsächlich zuerst *rechoka* (רחוקה), „fern“, strich es und setzte „furchtbar“ darüber (Blenkinsopp).
 - *Eine andere Lesart:* Die Septuaginta hat nur „Schau der Wüste“ (τὸ ὅραμα τῆς ἐρήμου), ohne „Meer“. In der großen Jesajarolle steht statt „Wüste des Meeres“ *dewar jam* (דבר ים), „Wort des Meeres“ oder „Wort vom Meer“. Vielleicht war die Überschrift schon damals ein Rätsel. Olam ha-Tanach verteidigt unseren Text: Das Wort „Wüste“ kommt im selben Vers noch einmal vor, und viele dieser Überschriften nehmen ein Wort aus ihrem Spruch auf.
 - *Daniel liest vor:* Nach einem Midrasch kamen in der Nacht, in der Babel fiel, die Israeliten zu Daniel und klagten: Alles Böse, das Jirmejahu ansagte, ist eingetroffen, nur das Gute nicht. Da ließ er sich das Buch Jeschajahu bringen und las, bis er zu diesem Vers kam (Schir ha-Schirim Rabba 3,4).
 
 **2 Eine harte Schau wurde mir kundgetan: Der Treulose treibt Verrat, der Verwüster verwüstet. „Zieh hinauf, Elam! Schließ sie ein, Medien! All ihrem Seufzen mache ich ein Ende.“**
 - *Verrat über Verrat:* *Ha-boged boged we-ha-schoded schoded* (הַבּוֹגֵד בּוֹגֵד וְהַשּׁוֹדֵד שׁוֹדֵד). Zwei Wörter, jedes doppelt, wie Hammerschläge. Olam ha-Tanach hört darin ein Urteil, das man nicht mehr aufhalten kann. Aber wer verrät hier wen?
-  - Babel bekommt zurück, was es tat: So Raschi, Radak und das Targum. Dem Verräter kommt ein Verräter, dem Räuber ein Räuber.
+  - Babel bekommt zurück, was es tat: So das Targum. Dem Verräter kommt ein Verräter, dem Räuber ein Räuber.
   - Babel wird von innen und außen zerstört: So Daʿat Mikra. Verbündete laufen über, und die Angreifer plündern.
   - Elam und Medien sind die Treulosen: So Olam ha-Tanach. In assyrischer Zeit hatten sie Babel unterstützt, später wurden sie seine Feinde.
   - Jetzt ist noch Babel der Räuber: So Luzzatto. Der Prophet sieht zuerst, wie Babel ungehindert die Länder ausraubt. Das ist die „harte Schau“. Dann hält er es nicht mehr aus und ruft Elam und Medien herbei.
@@ -36,7 +36,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 - *Befehle an fremde Heere:* *Ali* (עֲלִי), „zieh hinauf“, und *zuri* (צוּרִי), „belagere“. Der Prophet ruft den Soldaten zu, als stünden sie vor ihm. So wird sichtbar, was erst noch kommt (Daʿat Mikra).
   - Oder ist es Spott? Wer an Sanheribs Feldzug denkt, hört den Ruf anders: Elam und Medien halfen damals Babel gegen Assyrien. „Zieht nur los! Es wird euch nichts nützen“ (bei Daʿat Mikra).
 - *Wessen Seufzen hört auf?* *Kol anchata hischbati* (כָּל־אַנְחָתָה הִשְׁבַּתִּי), „all ihr Seufzen habe ich beendet“. Es spricht wohl Gott.
-  - Das Seufzen der Welt: So Raschi, Radak und Luzzatto. Babel ließ alle seufzen, und damit ist es nun vorbei. „Es ruht, es rastet die ganze Erde“ (14,7).
+  - Das Seufzen der Welt: So Luzzatto. Babel ließ alle seufzen, und damit ist es nun vorbei. „Es ruht, es rastet die ganze Erde“ (14,7).
   - Das Seufzen Babels selbst: So Daʿat Mikra. Keiner soll es hören, damit niemand Mitleid bekommt und die Feinde nicht nachlassen.
 - *Eine „erzählte“ Schau?* *Chasut* (חָזוּת) kommt von „schauen“, und doch wird sie „mitgeteilt“, *huggad* (הֻגַּד). Sehen und Hören gehen ineinander über. Daʿat Mikra folgert: „Schau“ ist einfach ein Wort für Prophetie geworden.
 - *Eine andere Lesart:* In der Septuaginta wird der Prophet selbst angegriffen: „Gegen mich ziehen die Elamiter und die Gesandten der Perser“ (ἐπ’ ἐμοὶ οἱ αιλαμῖται καὶ οἱ πρέσβεις τῶν περσῶν).
@@ -45,7 +45,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 - *Warum leidet er mit dem Feind?* Babel ist nicht sein Freund, und trotzdem bricht der Prophet fast zusammen.
   - Weil er Mitleid hat: So ein Midrasch (bei Raschi, ihm folgt Luzzatto). Ein Prophet Israels trauert auch um das Unglück der Völker. So weinte er schon um Moab (15,5).
   - Weil die Schau selbst so furchtbar ist: So Olam ha-Tanach. Er wünscht Babel den Untergang. Aber was er sieht, ist nicht auszuhalten. Hoffen und Entsetzen gehen zusammen.
-  - Weil er in fremder Haut steckt: So Ibn Esra und Radak. Der Prophet redet, als wäre er ein Babylonier oder König Belschazzar selbst.
+  - Weil er in fremder Haut steckt: So Ibn Esra. Der Prophet redet, als wäre er ein Babylonier oder König Belschazzar selbst.
   - Alles drei zugleich: So Daʿat Mikra. Wer Gottes Wort empfängt, zittert. Wer das Unglück sieht, erschrickt. Und er spürt im eigenen Leib die Angst derer, die es treffen wird.
 - *Wie malt er die Angst?* Von den Hüften bis zum Herzen. Es bebt, es krampft, er krümmt sich, das Herz verläuft sich.
   - „Beben“, *chalchala* (חַלְחָלָה): Im Wort steckt dieselbe Silbe zweimal, und so zittert es selbst.
@@ -56,7 +56,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Ihm vergehen Hören und Sehen: So Alter, Blenkinsopp und Luzzatto.
 - *Welcher Abend war das?* *Neschef chischki* (נֶשֶׁף חִשְׁקִי), „die Dämmerung meiner Sehnsucht“.
   - Der Feierabend: So Daʿat Mikra, ähnlich Olam ha-Tanach. Nach einem heißen Arbeitstag wartet man auf die kühle Nacht, um auszuruhen. Diese Nacht aber lässt ihn nicht schlafen.
-  - Die Nacht des Festes: So Raschi, Radak und Luzzatto, als weitere Möglichkeit auch Olam ha-Tanach. Belschazzar, der König von Babel, feierte mit tausend Gästen, bis eine Hand an die Wand schrieb. Noch in derselben Nacht starb er (Dan 5).
+  - Die Nacht des Festes: So Luzzatto, als weitere Möglichkeit auch Olam ha-Tanach. Belschazzar, der König von Babel, feierte mit tausend Gästen, bis eine Hand an die Wand schrieb. Noch in derselben Nacht starb er (Dan 5).
   - Kein Tanzabend: Im heutigen Hebräisch heißt *neschef* (נֶשֶׁף) „Ball, Fest“. Daʿat Mikra warnt davor, das in die Bibel hineinzulesen. Hier ist nur die Tageszeit gemeint.
 
 **5 Man deckt den Tisch, man zündet die Lampen an, man isst, man trinkt. „Auf, ihr Fürsten! Salbt den Schild!“**
@@ -66,11 +66,11 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Leute in Jehuda: So die Ausleger, die an Sanheribs Sieg über Babel denken (bei Daʿat Mikra). Man feierte den Aufstand Merodach-Baladans, und dann kam die Nachricht von seiner Niederlage.
   - Der Prophet: Eine weitere Möglichkeit bei Daʿat Mikra. Er setzt sich zum Abendessen, und mitten in der Mahlzeit überfällt ihn die Schau.
 - *Was heißt* zafo ha-zafit *(צָפֹה הַצָּפִית)?* Die Worte kommen nur hier vor.
-  - „Man stellt den Leuchter auf“: So Raschi und Daʿat Mikra. Ein Midrasch weiß noch, dass man an manchen Orten den Leuchter *zafita* (צפיתא) nannte (Bereschit Rabba 63,14). Und zum gedeckten Tisch gehört Licht.
+  - „Man stellt den Leuchter auf“: So Daʿat Mikra. Ein Midrasch weiß noch, dass man an manchen Orten den Leuchter *zafita* (צפיתא) nannte (Bereschit Rabba 63,14). Und zum gedeckten Tisch gehört Licht.
   - „Man breitet Decken aus“, auf den Tisch oder zum Sitzen: So Blenkinsopp und zwei Erklärungen bei Daʿat Mikra.
   - „Der Späher soll spähen!“: So Radak nach dem Targum. Selbst beim Essen fürchten sie sich und stellen Wachen auf.
   - „Ihr solltet spähen!“: So Luzzatto. Ihr deckt den Tisch und solltet lieber auf dem Wachturm stehen. Ihr esst und trinkt und solltet lieber die Schilde richten.
-- *Warum salbt man einen Schild?* *Mischchu magen* (מִשְׁחוּ מָגֵן). Die Schilde waren mit Leder bezogen. Auf eingeöltem Leder rutschen Pfeile und Klingen ab (Raschi, Daʿat Mikra, Alter). Auch Schauls Schild blieb „ungesalbt“ auf dem Berg Gilboa liegen, *beli maschiach ba-schamen* (בְּלִי מָשִׁיחַ בַּשָּׁמֶן, 2 Sam 1,21).
+- *Warum salbt man einen Schild?* *Mischchu magen* (מִשְׁחוּ מָגֵן). Die Schilde waren mit Leder bezogen. Auf eingeöltem Leder rutschen Pfeile und Klingen ab (Daʿat Mikra, Alter). Auch Schauls Schild blieb „ungesalbt“ auf dem Berg Gilboa liegen, *beli maschiach ba-schamen* (בְּלִי מָשִׁיחַ בַּשָּׁמֶן, 2 Sam 1,21).
   - Oder ist ein König gemeint? Ibn Esra denkt an einen neuen Herrscher: Belschazzar ist tot, nun salbt man Darius (Dan 6,1). Denn ein König ist der „Schild“ seines Volkes (Ps 84,10).
 - *In der Haggada:* Der Dichter Eleasar Kalir nahm die Zeile in sein Pessachlied „Omez gewurotecha“ auf und verlegte Babels letzte Nacht in die Pessachnacht (Daʿat Mikra).
 
@@ -83,14 +83,13 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Ein späterer Prophet: So Raschi nach einem Midrasch. Es ist Chawakkuk, der einmal wissen will, warum es Babel so lange gut geht.
 - *Was kommt da angefahren?* *Rechew zemed paraschim* (רֶכֶב צֶמֶד פָּרָשִׁים) kann ein Wagen mit zwei Pferden sein oder ein Zug von Reitern zu zweien. Danach folgen Esel, *chamor* (חֲמוֹר), und Kamel, *gamal* (גָּמָל).
   - Boten von überall: Daʿat Mikra stellt sich vor, dass die Nachricht auf allem reist, was laufen kann. Vielleicht sind es heimkehrende Soldaten oder Flüchtlinge, die nahmen, was sie bekamen.
-  - Das Heer der Angreifer: So Radak und Olam ha-Tanach. Koresch hatte wirklich Krieger auf Kamelen, und sie entschieden manche Schlacht. Die Esel trugen wohl das Gepäck.
+  - Das Heer der Angreifer: So Olam ha-Tanach. Koresch hatte wirklich Krieger auf Kamelen, und sie entschieden manche Schlacht. Die Esel trugen wohl das Gepäck.
 - *Dreimal „lauschen“:* *We-hikschiw keschew raw kaschew* (וְהִקְשִׁיב קֶשֶׁב רַב־קָשֶׁב). Der Satz spitzt selbst die Ohren. Luzzatto hört darin den Verlauf: Erst *sieht* der Wächter etwas in der Ferne. Dann *hört* er es. Dann wird es immer lauter.
 
 **8 Da ruft er wie ein Löwe: „Auf der Warte, Herr, stehe ich immerzu am Tag, und auf meinem Posten halte ich aus, Nacht um Nacht.“**
 - *Woher kommt der Löwe?* Im Text steht *wa-jikra arje* (וַיִּקְרָא אַרְיֵה), „und er rief: Löwe“ oder „und ein Löwe rief“. Das hat die Leser schon immer verwirrt.
   - Er ruft laut wie ein Löwe: So Ibn Esra und Daʿat Mikra.
   - „Löwe!“ ist der Alarmruf: So Luzzatto. Am Anfang waren es Hirten, die einen von ihnen auf einen Hügel stellten. Sah er ein Raubtier, schrie er „Löwe!“, und alle liefen zusammen. Später behielten Wächter diesen Ruf auch im Krieg bei.
-  - Der Löwe ist der Feind: So Radak. Medien und Persien liegen auf der Lauer.
   - Der Löwe ist Chawakkuk: So ein Midrasch (bei Raschi). Die Buchstaben von *arje* (אַרְיֵה) haben den Zahlenwert 216, und das ergibt auch der Name Chawakkuk.
 - *Eine berühmte Lesart:* In der großen Jesajarolle steht statt „Löwe“ *ha-roe* (הראה), „der Seher“ oder „der, der sieht“. Dann heißt es einfach: „Da rief der Späher.“ Die Buchstaben sind fast dieselben, nur anders gereiht. Alter und Blenkinsopp ziehen das vor.
   - Für den Löwen: Olam ha-Tanach gibt zu, dass die Rolle alles leichter macht. Aber eine andere Handschrift aus Qumran, die Septuaginta (sie macht daraus einen Namen: Urija, ουριαν), Aquila und Symmachus lasen alle „Löwe“. Das Wort ist also sehr alt, und man hat sich schon früh damit abgemüht.
@@ -100,7 +99,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 **9 Und sieh, da kommt es: ein Wagen mit einem Mann, Pferde zu zweien! Er hebt an und spricht: „Gefallen, gefallen ist Babel! Alle Bilder ihrer Götter hat er zu Boden geschmettert.“**
 - *Der Augenblick, auf den alles wartet:* Acht Verse lang wusste der Leser nicht, worum es ging. Wüste, Sturm, Angst, ein Mahl, ein Turm. Jetzt fällt zum ersten Mal der Name: *Bawel* (בָּבֶל).
 - *Warum zweimal „gefallen“?* *Nafela, nafela* (נָפְלָה נָפְלָה).
-  - Um es zu bekräftigen: Es ist wahr, und sie steht nicht wieder auf (Ibn Esra, Radak, Daʿat Mikra).
+  - Um es zu bekräftigen: Es ist wahr, und sie steht nicht wieder auf (Ibn Esra, Daʿat Mikra).
   - Weil sie zweimal fällt: So das Targum und Raschi. Erst kommen Medien und Persien, danach stürzt Gott sie wie Sodom (13,19).
 - *Warum gerade die Götterbilder?* Babel war für die Bibel das Herz der Götzenwelt. An dem Abend, an dem es fiel, lobte man dort noch Götter aus Gold und Silber (Dan 5,4). Später im Buch sinken Bel und Newo selbst in die Knie (46,1–2; Olam ha-Tanach). Kapitel 19 begann mit den bebenden Götzen Ägyptens (19,1). Dieser Spruch endet mit den zerbrochenen Bildern Babels (Daʿat Mikra).
   - War es wirklich so? Sanherib ließ die Götter Babels 689 v. zerschlagen. Koresch dagegen tat ihnen nichts. Auf seinem Tonzylinder rühmt er sich, den Dienst des Marduk wiederhergestellt zu haben (Blenkinsopp; mehr zu Kap. 45).
@@ -119,8 +118,8 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 **11–12 Ausspruch über Duma. Man ruft zu mir aus Seïr: „Wächter, wie weit ist die Nacht? Wächter, wie weit ist sie?“ Der Wächter sagt: „Der Morgen kommt, und auch die Nacht. Wollt ihr fragen, so fragt! Kommt noch einmal wieder!“**
 Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. Man sieht nichts. Man hört nur eine Stimme aus der Finsternis und eine Antwort.
 - *Was ist Duma?*
-  - Eine Oase in Arabien: So Radak, Luzzatto und Daʿat Mikra. Duma ist ein Sohn Jischmaels (Gen 25,14). Der Ort liegt im Norden der arabischen Wüste und heißt arabisch Dumat al-Dschandal.
-  - Ein Name für Edom: So Raschi und Olam ha-Tanach, ähnlich Blenkinsopp und Alter. Seïr liegt ja in Edom, und die Septuaginta übersetzt „Idumäa“ (ιδουμαίας).
+  - Eine Oase in Arabien: So Luzzatto und Daʿat Mikra. Duma ist ein Sohn Jischmaels (Gen 25,14). Der Ort liegt im Norden der arabischen Wüste und heißt arabisch Dumat al-Dschandal.
+  - Ein Name für Edom: So Olam ha-Tanach, ähnlich Blenkinsopp und Alter. Seïr liegt ja in Edom, und die Septuaginta übersetzt „Idumäa“ (ιδουμαίας).
   - „Stille“: *Duma* (דּוּמָה) heißt in den Psalmen das Schweigen der Toten (Ps 94,17; 115,17). Blenkinsopp vermutet ein Wortspiel: Edom, das Land des Schweigens. Olam ha-Tanach findet, dass der Klang gut zu dieser nächtlichen Szene passt.
 - *Wie klingt die Frage?* *Schomer ma mi-lajla, schomer ma mi-lel* (שֹׁמֵר מַה־מִלַּיְלָה שֹׁמֵר מַה־מִלֵּיל). Weiche Laute, m und l, kehren immer wieder, und beim zweiten Mal ist das Wort für „Nacht“ kürzer. So fragt einer, der es nicht erwarten kann (Daʿat Mikra). Alter nennt den Klang eindringlich und erinnert daran, dass spätere hebräische Dichter die Zeile oft aufgenommen haben.
 - *Was wollen sie wissen?*
@@ -130,7 +129,6 @@ Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. M
   - Sie machen sich lustig: So Luzzatto. „Na, du Wächter, der immer nur Schlimmes sieht, was gibt es denn heute Nacht?“
 - *Was ist das für eine Antwort?* *Ata woker we-gam lajla* (אָתָה בֹקֶר וְגַם־לָיְלָה), „Morgen kommt und auch Nacht“.
   - Das Unglück geht vorbei, aber ein neues kommt: So Daʿat Mikra. Mehr will der Prophet nicht verraten. Es reicht, wenn man die Not trägt, sobald sie da ist.
-  - Es bleibt gefährlich: So Radak. Der Morgen hilft euch nicht viel, denn auf ihn folgt wieder eine Nacht, in der ihr wachen müsst.
   - Nichts Neues: So Olam ha-Tanach und eine andere Erklärung bei Daʿat Mikra. Auf die Nacht folgt der Tag und auf den Tag die Nacht. Die Welt läuft, wie sie läuft.
   - Es ist bald Morgen, auch wenn es noch dunkel ist: So Blenkinsopp. Dann ist es ein leiser Trost.
   - Ich sage Gutes und Schlechtes an: So Luzzatto. Beides trifft ein. Prüft es nach! Wartet ab, und dann kommt wieder und sagt, ob ich recht hatte.
@@ -156,7 +154,7 @@ Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. M
 **15 Denn vor Schwertern sind sie geflohen, vor dem gezückten Schwert, vor dem gespannten Bogen, vor der Wucht des Krieges.**
 - *Nomaden sind doch immer unterwegs?* Ja, aber freiwillig. *Nadedu* (נָדָדוּ) heißt „umherziehen“ und „fliehen“. Der Vers stellt klar: Diesmal treibt sie nicht die Weide, sondern das Schwert (Daʿat Mikra).
 - *Viermal „vor“:* Jede Zeile beginnt gleich, *mi-pene* (מִפְּנֵי). Schwerter, Schwert, Bogen, Krieg.
-- *Was ist mit dem Schwert?* *Netuscha* (נְטוּשָׁה) heißt „losgelassen“: aus der Scheide gezogen (Daʿat Mikra als Möglichkeit, das Targum) oder überall im Land ausgebreitet (Ibn Esra, Radak). Oder es heißt „geschärft“ wie *letuscha* (לטושה), denn n und l wechseln leicht (Luzzatto, Daʿat Mikra).
+- *Was ist mit dem Schwert?* *Netuscha* (נְטוּשָׁה) heißt „losgelassen“: aus der Scheide gezogen (Daʿat Mikra als Möglichkeit, das Targum) oder überall im Land ausgebreitet (Ibn Esra). Oder es heißt „geschärft“ wie *letuscha* (לטושה), denn n und l wechseln leicht (Luzzatto, Daʿat Mikra).
 - *Vor wem fliehen sie?* Wahrscheinlich vor den Assyrern. Tiglat-Pileser III. nennt Tema und andere arabische Stämme unter denen, die sich ihm unterwarfen. Sargon siedelte Araber in Schomron an (Olam ha-Tanach). Auf einem Relief aus Ninive reiten zwei Männer auf einem Kamel davon, und hinter ihnen spannt ein Assyrer den Bogen. Ganz sicher ist die Zeit nicht. Blenkinsopp und auch Olam ha-Tanach halten es für möglich, dass die Leute vor dem Stamm Kedar flohen.
 
 **16–17 Denn so sprach der Herr zu mir: „Noch ein Jahr, gezählt wie die Jahre eines Lohnarbeiters, dann ist es vorbei mit aller Pracht Kedars. Und was übrig bleibt von den Bogen der Helden Kedars, wird wenig sein.“ Denn der Ewige, der Gott Israels, hat gesprochen.**

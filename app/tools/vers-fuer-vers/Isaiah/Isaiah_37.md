@@ -36,7 +36,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 
 **4 „Vielleicht hört der Ewige, dein Gott, die Worte des Raw-Schake, den der König von Assyrien, sein Herr, geschickt hat, um den lebendigen Gott zu verhöhnen, und straft ihn für die Worte, die der Ewige, dein Gott, gehört hat. So erhebe du ein Gebet für den Rest, der noch zu finden ist!“**
 - *Worum bittet er?* Nicht zuerst um Rettung. Er nennt die Lästerung. Haben wir selbst kein Verdienst, so hilft Gott vielleicht um seines Namens willen (Daʿat Mikra, ähnlich Beuken).
-- *Wer straft hier wen?* *We-hochiach* (וְהוֹכִיחַ) kann von Gott gesagt sein: Er wird ihn zur Rechenschaft ziehen. So verstehen es das Targum, Luzzatto, Alter und Beuken. Raschi und Daʿat Mikra beziehen es auf den Raw-Schake, der mit seinen Siegen Beweise führen wollte.
+- *Wer straft hier wen?* *We-hochiach* (וְהוֹכִיחַ) kann von Gott gesagt sein: Er wird ihn zur Rechenschaft ziehen. So verstehen es das Targum, Luzzatto, Alter und Beuken. Daʿat Mikra bezieht es auf den Raw-Schake, der mit seinen Siegen Beweise führen wollte.
 - *Der Rest:* *Scheerit* (הַשְּׁאֵרִית) ist ein Kernwort Jeschajahus. Es kann drohen, „*nur* ein Rest“, und es kann hoffen lassen, „ein Rest *bleibt*“ (7,3; 10,20–22; vgl. Beuken). Gott wird das Wort in V. 31–32 zum Versprechen machen.
 - *Kleine Unterschiede:* In 2 Kön 19,4 heißt es „*alle* Worte des Raw-Schake“. Hier fehlt „alle“, dafür steht es in Chiskijahus Gebet (V. 17), wo es im Königebuch fehlt. Die große Jesajarolle fügt am Ende hinzu: „die sich *in dieser Stadt* befinden“.
 
@@ -83,8 +83,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 
 **14 Chiskijahu nimmt die Briefe aus der Hand der Boten und liest. Dann geht er hinauf in das Haus des Ewigen, und Chiskijahu breitet das Schreiben vor dem Ewigen aus.**
 - *Einer oder mehrere?* „Die Briefe“, *ha-sefarim* (הַסְּפָרִים), ist Mehrzahl, „er las *ihn*“, *wa-jikraehu* (וַיִּקְרָאֵהוּ), Einzahl. In 2 Kön 19,14 steht „er las *sie*“, *wa-jikraem* (וַיִּקְרָאֵם).
-  - Er las den einen, in dem die Lästerung stand: So Ibn Esra und Radaks Vater. Das Targum übersetzt: „Er las einen davon.“
-  - Er las jeden einzeln: So Radak.
+  - Er las den einen, in dem die Lästerung stand: So Ibn Esra. Das Targum übersetzt: „Er las einen davon.“
   - Ein Brief in mehreren Abschriften: So Luzzatto und als Möglichkeit Daʿat Mikra. Wichtige Briefe schickte man mehrfach, falls einer verloren ging. Gelesen hat der König nur einen.
   - Das Wort heißt einfach „Schreiben“: So eine zweite Möglichkeit bei Daʿat Mikra.
 - *„Er geht hinauf“:* In V. 1 hieß es „er kam“, *wa-jawo* (וַיָּבֹא), jetzt *wa-jaal* (וַיַּעַל). Daʿat Mikra sieht ihn an einem hohen Platz stehen, wo die Rolle offen zum Himmel liegt.
@@ -108,7 +107,6 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 - *„Es ist wahr“:* *Omnam* (אָמְנָם). Er gibt zu, was stimmt, und bestreitet nur die Folgerung. Assyrien hat gesiegt, aber noch nie gegen einen Gott (Daʿat Mikra). Das macht den Riesen auch kleiner: Er hat bisher nur Holz verbrannt (Beuken).
 - *Warum warfen sie Götterbilder ins Feuer?* Luzzatto unterscheidet. Besiegten Völkern ließen die Assyrer sonst ihre Götter (2 Kön 17,29–33). Wo sich aber eine Stadt lange gewehrt hatte, verbrannten sie auch die Götter, weil diese den Leuten Mut gemacht hatten. Zu den assyrischen Quellen siehe zu 2 Kön 19,17–18.
 - *Was heißt „alle Länder und ihr Land“?* *Et kol ha-arazot we-et arzam* (אֶת־כָּל־הָאֲרָצוֹת וְאֶת־אַרְצָם) klingt doppelt. In 2 Kön 19,17 steht es glatter: „die *Völker*“, *ha-gojim* (הַגּוֹיִם), „und ihr Land“.
-  - Stadt und Umland: So Raschi und ähnlich Radak.
   - Länder heißt hier ihre Bewohner: So Daʿat Mikra.
   - Auch das eigene Land: So eine zweite Erklärung bei Daʿat Mikra. Die ewigen Kriege haben sogar Assyrien selbst ausgezehrt. Ähnlich sagt es das Spottlied auf den König Babels: „Dein Land hast du verdorben, dein Volk hast du getötet“ (14,20).
   - Versehentlich doppelt: So Alter. In der großen Jesajarolle fehlt der zweite Teil.
@@ -199,7 +197,7 @@ Von Sanherib wendet sich das Wort zu Chiskijahu. „Für dich“, *lecha* (לְ�
   - Dass kein Zufall im Spiel war: So Luzzatto. Man könnte sagen, Sanherib sei eben von allein abgezogen. Wenn aber ein verwüstetes Land zwei Jahre lang ohne Aussaat alle ernährt, sieht jeder, wer hier handelt.
   - Dass das Land weiterlebt: So Blenkinsopp. Die Erde erholt sich, was immer Menschen ihr antun, und so wird sich auch Jehuda erholen.
 - *Das andere Zeichen:* Achas bekam das Kind Immanu El (7,14). Danach kündigte der Prophet verwilderte Weinberge an, voll Dornen und Disteln (7,23–25). Chiskijahus Zeichen endet umgekehrt, mit neu gepflanzten Weinbergen (Beuken).
-- *Ein seltenes Wort:* Was im zweiten Jahr wächst, heißt hier *schachis* (שָׁחִיס), in 2 Kön 19,29 *sachisch* (סָחִישׁ). Zwei Buchstaben haben den Platz getauscht, wie bei *kewes* (כֶּבֶשׂ) und *kesew* (כֶּשֶׂב), „Lamm“ (Ibn Esra, Radak). Raschi denkt an Triebe aus den Stümpfen gefällter Bäume.
+- *Ein seltenes Wort:* Was im zweiten Jahr wächst, heißt hier *schachis* (שָׁחִיס), in 2 Kön 19,29 *sachisch* (סָחִישׁ). Zwei Buchstaben haben den Platz getauscht, wie bei *kewes* (כֶּבֶשׂ) und *kesew* (כֶּשֶׂב), „Lamm“ (Ibn Esra).
 
 **31 „Was vom Haus Jehuda entronnen ist und übrig blieb, schlägt neu Wurzel nach unten und bringt Frucht nach oben.“**
 - *Vom Acker zum Volk:* Eben ging es um wirkliche Pflanzen, jetzt ist das Volk selbst der Baum. Man wollte ihn ausreißen, und er greift nur tiefer in die Erde (Daʿat Mikra).

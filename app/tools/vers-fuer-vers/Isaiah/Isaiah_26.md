@@ -12,23 +12,22 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 **1 An jenem Tag singt man dieses Lied im Land Jehuda: „Eine starke Stadt haben wir. Rettung setzt er als Mauer und Wall.“**
 - *Zwei Städte:* Gerade lag eine hohe Festung im Staub (25,12). Jetzt steht eine andere da, und in ihr wohnt das Vertrauen. Die eine hat keinen Namen und ist das Sinnbild der Gewalt. Die andere ist Jerusalem (Olam ha-Tanach, Alter).
 - *Woraus sind die Mauern?* Das Wort *jeschua* (יְשׁוּעָה), „Rettung“, steht direkt vor den Mauern, *chomot* (חוֹמוֹת).
-  - Gott macht, dass die Mauern halten: So Radak und Luzzatto.
+  - Gott macht, dass die Mauern halten: So Luzzatto.
   - Die Rettung selbst ist die Mauer: So andere bei Luzzatto. Am Ende des Buches heißt es ähnlich: „Du nennst deine Mauern Rettung“ (60,18).
   - Es ist eine Bitte: „Möge er sie schützen!“ So Daʿat Mikra.
-- *Was ist ein* chel *(חֵל)?* Ein Teil der Befestigung vor der Hauptmauer: eine niedrigere Vormauer (Raschi), ein Graben (so eine Erklärung bei Radak) oder der Raum zwischen den Mauern. Am Zweiten Tempel hieß ein Streifen vor dem Vorhof so (Daʿat Mikra).
+- *Was ist ein* chel *(חֵל)?* Ein Teil der Befestigung vor der Hauptmauer. Am Zweiten Tempel hieß ein Streifen vor dem Vorhof so (Daʿat Mikra).
 - *Kann diese Stadt nie fallen?* Der Glaube, dass Zion sicher ist, lebt in vielen Psalmen (Ps 46; 48; 76). Die Rettung vor Sanherib machte ihn noch stärker. Olam ha-Tanach weist auf seine Gefahr hin: Hundert Jahre später verließ man sich darauf und wollte Jirmejahus Warnungen nicht mehr hören. Unser Lied bindet das Vertrauen darum an etwas: Im nächsten Vers kommt nicht jeder durch das Tor.
 
 **2 „Öffnet die Tore! Ein gerechtes Volk soll einziehen, das die Treue hält.“**
 - *Woran erkennt man sie?* Sie nennen sich *schomer emunim* (שֹׁמֵר אֱמֻנִים), „der Treue bewahrt“.
   - Sie halten Wort: So Daʿat Mikra. Dieselbe Frage stellt der Psalm am Eingang zum Tempel: „Wer darf auf den Berg des Ewigen?“ Wer reine Hände hat und nicht falsch schwört (Ps 24,3–4).
-  - Sie blieben Gott in der Verbannung treu: So Radak.
   - Sie *warteten* darauf, dass Gott sein Wort hält: So Raschi. Denn *schamar* heißt auch „abwarten“, wie bei Jaakow, der sich Josefs Traum merkte und wartete (Gen 37,11).
 - *Warum „Volk“?* Fast derselbe Ruf steht im Hallel: „Öffnet mir die Tore der Gerechtigkeit“ (Ps 118,19). Dort bittet ein Einzelner, hier kommt ein ganzes Volk (Olam ha-Tanach). Und es sind nicht die Tore des Tempels, sondern die der Stadt. Treue ist also nicht nur Sache des Gottesdienstes, sie soll auch die Politik bestimmen (Blenkinsopp).
 - *Amen:* Ab wann hat ein Kind Anteil an der kommenden Welt? Sobald es „Amen“ sagen kann, lehrte Rabbi Meir. Er las statt *schomer emunim* mit einem kleinen Wortspiel *sche-omer amen*, „das Amen sagt“. Ihm öffnen sich die Tore (Sanhedrin 110b).
 
 **3 „Wessen Sinn fest gegründet ist, dem bewahrst du Frieden, Frieden, denn auf dich vertraut er.“**
-- *Was ist hier „der Sinn“?* *Jezer* (יֵצֶר) ist das, was sich im Herzen formt, Gedanken und Neigungen. Man kennt das Wort vom „guten“ und vom „bösen Trieb“. Hier ist er *samuch* (סָמוּךְ), „gestützt“. Wer sich an etwas Festem anlehnt, wankt nicht (Daʿat Mikra, Radak).
-- *Warum zweimal Schalom?* Die Verdopplung heißt: vollkommener Friede (Radak, Daʿat Mikra). Daʿat Mikra hört darin auch den Gruß der Torwächter an die Pilger.
+- *Was ist hier „der Sinn“?* *Jezer* (יֵצֶר) ist das, was sich im Herzen formt, Gedanken und Neigungen. Man kennt das Wort vom „guten“ und vom „bösen Trieb“. Hier ist er *samuch* (סָמוּךְ), „gestützt“. Wer sich an etwas Festem anlehnt, wankt nicht (Daʿat Mikra).
+- *Warum zweimal Schalom?* Die Verdopplung heißt: vollkommener Friede. Und sie ist auch der Gruß der Torwächter an die Pilger (beides Daʿat Mikra).
 - *Wie eine Kette:* Das letzte Wort *batuach* (בָּטוּחַ), „vertrauend“, gibt das erste Wort des nächsten Verses: *bitchu* (בִּטְחוּ), „vertraut!“
 
 **4 „Vertraut auf den Ewigen für alle Zeit, denn in Jah, dem Ewigen, ist ein Fels für alle Zeiten.“**
@@ -39,7 +38,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 **5–6 „Denn er beugt, die in der Höhe wohnen, die ragende Stadt. Er drückt sie nieder, drückt sie nieder bis zur Erde, stößt sie bis in den Staub. Füße treten auf sie, die Füße des Armen, die Schritte der Geringen.“**
 - *Man fühlt den Fall:* Stufe um Stufe geht es hinab. „Er drückt sie nieder“ steht zweimal, einmal in langer und einmal in kurzer Form: *jaschpilenna jaschpilah* (יַשְׁפִּילֶנָּה יַשְׁפִּילָהּ). Dann kommt der Staub. Die große Jesajarolle hat das Verb nur einmal.
 - *Wer geht da spazieren?* Früher durften nur Vornehme durch diese Tore. Nun laufen Arme über die Trümmer, *ragle ani* (רַגְלֵי עָנִי), „Füße des Armen“, *paame dallim* (פַּעֲמֵי דַלִּים), „Schritte der Geringen“ (Daʿat Mikra). Der Vers sagt nicht, dass sie etwas zerstört haben. Gestürzt hat Gott die Stadt. Sie gehen einfach dort, wo sie nie hindurften.
-- *Wer sind die Armen?* Das Volk Israel, klein und wehrlos zwischen den Großmächten (Radak, Alter). Raschi unterscheidet: „Der Arme“ ist der Messias, der „arm und auf einem Esel reitend“ kommt (Sach 9,9), „die Geringen“ sind Israel. Daʿat Mikra denkt noch einmal an die Pilger. Das Wort für „Fuß“, *regel* (רֶגֶל), steckt auch in den „drei Festen“, *schalosch regalim* (שָׁלֹשׁ רְגָלִים, Ex 23,14), an denen man zu Fuß nach Jerusalem zog.
+- *Wer sind die Armen?* Das Volk Israel, klein und wehrlos zwischen den Großmächten (Alter). Raschi unterscheidet: „Der Arme“ ist der Messias, der „arm und auf einem Esel reitend“ kommt (Sach 9,9), „die Geringen“ sind Israel. Daʿat Mikra denkt noch einmal an die Pilger. Das Wort für „Fuß“, *regel* (רֶגֶל), steckt auch in den „drei Festen“, *schalosch regalim* (שָׁלֹשׁ רְגָלִים, Ex 23,14), an denen man zu Fuß nach Jerusalem zog.
 
 **7 Der Weg des Gerechten ist gerade, du ebnest die Bahn des Gerechten.**
 - *Weg oder Lebensweg?* Beides. Zuerst sieht man Pilger auf einer glatten Straße, auf der keine Festung mehr den Weg versperrt. Dann wird der Weg zum Bild für ein Leben (Daʿat Mikra). Olam ha-Tanach findet hier die Sprache der Weisheitsbücher wie in Psalm 1.
@@ -48,7 +47,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Gerade und krumm:* In V. 10 geschieht das Gegenteil. Der Frevler verdreht selbst dort das Recht, wo alles gerade ist.
 
 **8 Ja, auf dem Weg deiner Urteile, Ewiger, hoffen wir auf dich. Nach deinem Namen und dem Gedenken an dich steht das Verlangen der Seele.**
-- *Wer sehnt sich nach einem Urteil?* Wer unterdrückt wird. *Mischpatecha* (מִשְׁפָּטֶיךָ), „deine Urteile“, sind Gottes Eingreifen gegen Unrecht. Die Beter wollen sehen, dass es Gerechtigkeit gibt (Raschi, Daʿat Mikra).
+- *Wer sehnt sich nach einem Urteil?* Wer unterdrückt wird. *Mischpatecha* (מִשְׁפָּטֶיךָ), „deine Urteile“, sind Gottes Eingreifen gegen Unrecht. Die Beter wollen sehen, dass es Gerechtigkeit gibt (Daʿat Mikra).
   - Oder sie sprechen vom eigenen Leid: So Radak. Selbst als deine Urteile *uns* trafen, haben wir die Hoffnung nicht aufgegeben.
   - Oder es sind Gottes Gebote: So eine weitere Deutung bei Daʿat Mikra. Die Pilger wollen im Tempel lernen. Dazu passt die große Jesajarolle. Sie schreibt statt „Gedenken an dich“ *toratecha* (תורתך), „deine Tora“.
 - *Was ist ein „Gedenken“?* *Secher* (זֵכֶר) ist der Name, sofern man ihn ausspricht. Beim Dornbusch sagte Gott: „Das ist mein Name für immer und mein Gedenken von Geschlecht zu Geschlecht“ (Ex 3,15). Für viele im alten Israel, vermutet Blenkinsopp, war es der Höhepunkt des Gottesdienstes, wenn dieser Name erklang.
@@ -57,27 +56,27 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Vom Wir zum Ich:* Bisher sang eine Gruppe. Jetzt spricht einer allein. Was man nachts im Bett denkt, denkt jeder für sich (Daʿat Mikra).
 - *Ein verstecktes Wort:* „Ich suche dich“, *aschacharecka* (אֲשַׁחֲרֶךָּ), klingt nach *schachar*, „Morgendämmerung“. Zusammen mit *ba-laila* (בַּלַּיְלָה), „in der Nacht“, ergibt sich: vom Abend bis zum Morgen (Daʿat Mikra).
 - *Wofür steht die Nacht?* Für die Verbannung, sagt Raschi. Wer im Dunkeln ist, denkt anders an Gott als einer, der alles hat.
-- *Warum lernt die Welt nur durch Strafe?* Der Vers behauptet es nicht als Wunsch, sondern als Erfahrung. Solange Unrecht sich lohnt, hält man es für klug. Erst wenn der Gewalttäter fällt, begreifen die anderen, dass es ein Recht gibt (nach Daʿat Mikra und Raschi). Der nächste Vers schränkt das gleich ein: Einer lernt es nie.
+- *Warum lernt die Welt nur durch Strafe?* Der Vers behauptet es nicht als Wunsch, sondern als Erfahrung. Solange Unrecht sich lohnt, hält man es für klug. Erst wenn der Gewalttäter fällt, begreifen die anderen, dass es ein Recht gibt (nach Daʿat Mikra). Der nächste Vers schränkt das gleich ein: Einer lernt es nie.
 
 **10 Verschont man den Frevler, so lernt er nicht, was gerecht ist. Im Land des geraden Rechts tut er krummes Unrecht und sieht die Hoheit des Ewigen nicht.**
 - *Darf man einem Frevler gnädig sein?* *Juchan rascha* (יֻחַן רָשָׁע), „er wird verschont, der Frevler“.
   - Es hilft ihm nicht: So Daʿat Mikra. Gott hat Geduld, damit er umkehrt. Er aber fragt sich gar nicht, warum es ihm noch gut geht.
   - Eine empörte Frage: So Radak: Soll man ihn etwa verschonen, da er doch nichts gelernt hat? Er sagt, alles sei Zufall, es gebe kein Gericht und keinen Richter.
 - *Was sieht er nicht?* *Geut* (גֵּאוּת), Gottes „Hoheit“. Daʿat Mikra hat dafür eine schöne Erklärung: Gottes Größe zeigt sich gerade darin, dass er seinen Zorn beherrscht. Der Frevler hält das für Schwäche.
-- *Ein schlechter Mensch in guter Umgebung:* *Be-erez nechochot* (בְּאֶרֶץ נְכֹחוֹת), „im Land des Geraden“. Auch unter lauter ehrlichen Leuten bleibt er, wie er ist (Ibn Esra, Radak). Raschi denkt an Feinde, die in Jerusalem plünderten.
+- *Ein schlechter Mensch in guter Umgebung:* *Be-erez nechochot* (בְּאֶרֶץ נְכֹחוֹת), „im Land des Geraden“. Auch unter lauter ehrlichen Leuten bleibt er, wie er ist (Ibn Esra).
 - *Ein Vater bittet für seinen Sohn:* Im Talmud macht Rabbi Jizchak aus dem Vers ein Gespräch. Jizchak bittet: „Esaw möge verschont werden!“ Gott antwortet: „Er ist ein Frevler.“ Jizchak: „Kann denn niemand etwas zu seinen Gunsten sagen?“ Gott: „Er wird das Land des geraden Rechts zerstören.“ Da gibt der Vater nach: „Dann soll er die Hoheit des Ewigen nicht sehen“ (Megilla 6a).
 
 **11 Ewiger, hoch ist deine Hand, sie schauen nicht hin. Sie sollen schauen und sich schämen vor deinem Eifer für das Volk! Ja, das Feuer, das deinen Gegnern gilt, soll sie verzehren.**
 - *Schauen und nicht schauen:* Das gleiche Verb steht zweimal nebeneinander: *bal jechesajun* (בַּל־יֶחֱזָיוּן), „sie schauen nicht“, *jechesu* (יֶחֱזוּ), „sie sollen schauen!“ Olam ha-Tanach hört Ironie: Was sie nicht sehen wollen, werden sie zu sehen bekommen. Daʿat Mikra hält auch Spott für möglich: Wenn sie die Hand nicht sehen, soll ihnen das Feuer leuchten. Dann sehen sie, und es verbrennt sie.
-- *Eine erhobene Hand:* Droht sie? So versteht es Alter. Oder hält sie die Frevler sogar? So Daʿat Mikra: Ihre Macht kommt aus Gottes Hand, und sie glauben, sie hätten alles selbst geschafft wie der König von Assyrien (10,13). Raschi liest wieder anders: Gott hat die Hand *weg*genommen, und es geht ihnen gut.
-- *Wessen Eifer?* *Kinat am* (קִנְאַת־עָם) heißt wörtlich „Eifer des Volkes“. Gemeint ist Gottes Eifer *für* sein Volk (Radak, Daʿat Mikra). Der Satz bleibt schwierig, und Olam ha-Tanach erwähnt auch die Vermutung, er sei nicht richtig überliefert.
+- *Eine erhobene Hand:* Droht sie? So versteht es Alter. Oder hält sie die Frevler sogar? So Daʿat Mikra: Ihre Macht kommt aus Gottes Hand, und sie glauben, sie hätten alles selbst geschafft wie der König von Assyrien (10,13).
+- *Wessen Eifer?* *Kinat am* (קִנְאַת־עָם) heißt wörtlich „Eifer des Volkes“. Gemeint ist Gottes Eifer *für* sein Volk (Daʿat Mikra). Der Satz bleibt schwierig, und Olam ha-Tanach erwähnt auch die Vermutung, er sei nicht richtig überliefert.
 
 **12 Ewiger, du richtest uns Frieden her. Denn auch alles, was wir taten, hast du für uns getan.**
 - *Ein Wort aus der Küche:* *Tischpot* (תִּשְׁפֹּת) sagt man vom Kochtopf, den man aufs Feuer setzt (Ez 24,3). Eben brannte das Feuer für die Feinde. Für uns, sagt Daʿat Mikra, soll dasselbe Feuer den Frieden kochen. In der großen Jesajarolle und in einer weiteren Rolle aus Qumran steht ein Wort, das gleich klingt und nur mit einem anderen T geschrieben wird, *tischpot* (תשפוט), „du sprichst Recht“.
 - *Wer hat es denn nun getan, wir oder Gott?*
   - Alles Gute kommt von dir: So Ibn Esra. Du hast für uns getan, was wir nicht konnten.
   - Alles, was uns geschah: So Radak. Gutes und Schlimmes kam von dir, nichts war Zufall. Also kannst du uns auch Frieden geben.
-  - Du hast uns vergolten: So Raschi und Daʿat Mikra. Für unsere Fehler haben wir schon bezahlt. Nun sieh auf das, was an uns gut ist.
+  - Du hast uns vergolten: So Daʿat Mikra. Für unsere Fehler haben wir schon bezahlt. Nun sieh auf das, was an uns gut ist.
 
 **13 Ewiger, unser Gott, andere Herren als du haben uns besessen. Doch allein deinen Namen rufen wir an.**
 - *Wer waren diese Herren?* Die fremden Reiche, die Israel unterwarfen. *Adonim* (אֲדֹנִים), „Herren“, ist fast das Wort, mit dem man Gott anredet, und im Verb *bealunu* (בְּעָלוּנוּ), „sie haben uns beherrscht“, steckt Baal (Daʿat Mikra). Sie wollten nicht nur Steuern. Sie wollten auch den Platz Gottes.
@@ -86,7 +85,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 
 **14 Tote leben nicht auf, Schatten stehen nicht auf. Dafür hast du sie heimgesucht und vernichtet und jede Erinnerung an sie getilgt.**
 - *Leugnet der Vers die Auferstehung?* So klingt er, wenn man ihn allein liest. Fünf Verse später steht das Gegenteil. Fast alle lösen es so: Hier ist von den fremden Herren aus V. 13 die Rede und nicht von allen Toten.
-  - Die Unterdrücker kommen nicht wieder: So Ibn Esra, Luzzatto und Daʿat Mikra. Ihre Reiche sind untergegangen und erheben sich nicht mehr. Raschi hört eine Bitte darin: Mögen sie nicht auferstehen!
+  - Die Unterdrücker kommen nicht wieder: So Ibn Esra, Luzzatto und Daʿat Mikra. Ihre Reiche sind untergegangen und erheben sich nicht mehr.
   - Menschen, die im Leben nie auf Gott hörten: So Alter. Für sie gibt es keine Hoffnung, aus dem Staub aufzustehen.
   - Ihre Götter sind tot: So Radak. Es war nie Leben in ihnen. Das Targum versteht ähnlich, dass jene Völker Tote verehren. Daʿat Mikra erwähnt, dass man in manchen Kulten von Göttern erzählte, die sterben und wieder aufleben. Dem könnte der Vers widersprechen.
 - *Was sind „Schatten“?* *Refaim* (רְפָאִים) heißen die Bewohner der Scheol (siehe zu 14,9). Die Septuaginta las daraus ein anderes Wort mit denselben Buchstaben, *rofeim*, und übersetzt überraschend: „Ärzte werden sie nicht auferstehen lassen“ (οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσωσιν).
@@ -98,10 +97,9 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
   - Tora, Größe und Ehre: So Raschi. Je mehr das Volk bekam, desto mehr dankte es.
   - Strafen: So Ibn Esra. Selbst in der Verbannung hat das Volk Gott geehrt.
   - Menschen und Land: So Alter und Blenkinsopp. Das Volk wuchs, und seine Grenzen wurden weiter. Blenkinsopp hört darin die Verheißung an Awraham (Gen 12,2).
-- *Und die Grenzen?* *Richakta* (רִחַקְתָּ) heißt „du hast entfernt“. Radak denkt an die Feinde: Du hast sie bis ans Ende der Welt zerstreut.
 
 **16 Ewiger, in der Not suchten sie dich, ein Flüstern ergoss sich, als deine Zucht sie traf.**
-- *Ein Vers wie ein Flüstern:* *Zakun lachasch* (צָקוּן לַחַשׁ) ist so knapp, dass Alter seine eigene Übersetzung ein Raten nennt. Die klassischen Ausleger leiten das Verb von „gießen“ ab: Sie schütteten ein leises Gebet aus (Raschi, Ibn Esra, Radak, Daʿat Mikra). *Lachasch* ist das Flüstern. So betete auch Channa (1 Sam 1,13).
+- *Ein Vers wie ein Flüstern:* *Zakun lachasch* (צָקוּן לַחַשׁ) ist so knapp, dass Alter seine eigene Übersetzung ein Raten nennt. Die klassischen Ausleger leiten das Verb von „gießen“ ab: Sie schütteten ein leises Gebet aus (Ibn Esra, Daʿat Mikra). *Lachasch* ist das Flüstern. So betete auch Channa (1 Sam 1,13).
 - *Warum so leise?* Das Targum denkt an heimliches Lernen: In der Zeit der Not lernten sie die Tora flüsternd. Radak erklärt es mit Jahren der Verfolgung, in denen das Lernen verboten war.
 - *Ein Verb, zwei Richtungen:* „Sie suchten dich auf“, *pekaducha* (פְּקָדוּךָ), hat dieselbe Wurzel wie „du hast heimgesucht“ in V. 14, *pakadta* (פָּקַדְתָּ). Dort sucht Gott die Unterdrücker heim, um sie zu bestrafen. Hier sucht Israel Gott auf, um zu beten.
 
@@ -115,7 +113,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Warum hilft das Volk sich nicht selbst?* Auch Chiskijahu sagt in der Stunde der Gefahr: „Die Kinder sind bis zum Muttermund gekommen, aber zum Gebären fehlt die Kraft“ (37,3). Lau und Bin-Nun sehen hier Jeschajahus Haltung: Rettung kommt von Gott, und der Mensch wartet. Micha, sein Zeitgenosse, nimmt dasselbe Bild und zieht den entgegengesetzten Schluss: „Winde dich, Tochter Zion“, und bald darauf: „Steh auf und drisch!“ (Mi 4,10.13)
 - *Das Gegenbild am Ende des Buches:* Dort gelingt die Geburt. Zion bringt ihr Kind zur Welt, noch ehe die Wehen kommen (66,7–9).
 - *Was heißt „sie fallen nicht“?* *U-wal jippelu* (וּבַל־יִפְּלוּ).
-  - Die Mächtigen bleiben an der Macht: So Radak, Daʿat Mikra und Alter.
+  - Die Mächtigen bleiben an der Macht: So Daʿat Mikra und Alter.
   - Niemand kommt zur Welt: So Blenkinsopp. „Fallen“ kann in seltenen Fällen „geboren werden“ heißen, und dann bleibt das Bild bei der Geburt.
   - Kein Wunder geschieht: So das Targum, das ein anderes Verb hört.
 - *Eine andere Lesart:* In der Septuaginta ist die Geburt gelungen. „Wir gebaren den Geist deiner Rettung“ (ἐτέκομεν πνεῦμα σωτηρίας σου).
@@ -138,8 +136,8 @@ Kaum ein Vers der Bibel sagt so unmittelbar, dass Tote aufstehen.
   - Das Volk spricht von seinen Toten: So Daʿat Mikra.
   - „Ihre Leichen“ liest Alter mit alten Übersetzungen.
 - *Warum Tau?* *Tal orot* (טַל אוֹרֹת). In den trockenen Monaten des Landes Israel lebt vieles vom Tau (nach Alter, Blenkinsopp). Bleibt er aus, ist das ein Fluch. So verwünschte David die Berge, auf denen Schaul fiel (2 Sam 1,21), und so drohte Elijahu (1 Kön 17,1). In Ugarit verehrte man sogar eine Göttin des Taus (Blenkinsopp).
-  - Tau des Lichts: So Raschi, Daʿat Mikra und Alter. Am Morgen glitzert die Sonne in jedem Tropfen. Licht steht für das Leben und Dunkel für den Tod.
-  - Tau auf Kräutern: So Radak und Luzzatto. *Orot* heißt in 2 Kön 4,39 ein Gemüse. Wie der Tau das Grün belebt, so belebt Gott die Toten.
+  - Tau des Lichts: So Daʿat Mikra und Alter. Am Morgen glitzert die Sonne in jedem Tropfen. Licht steht für das Leben und Dunkel für den Tod.
+  - Tau auf Kräutern: So Luzzatto. *Orot* heißt in 2 Kön 4,39 ein Gemüse. Wie der Tau das Grün belebt, so belebt Gott die Toten.
   - Der Tau in der Septuaginta ist „Heilung für sie“ (ἴαμα αὐτοῖς).
 - *Der Vers im Talmud:*
   - Rabban Gamliel wurde gefragt, woher man wisse, dass Gott Tote belebt. Aus den Propheten nannte er unseren Vers. Die Frager waren nicht überzeugt: Vielleicht seien nur die Toten gemeint, die Jecheskel erweckte (Sanhedrin 90b).

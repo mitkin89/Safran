@@ -16,10 +16,10 @@ Der Prophet hat mit dem König geredet und nichts erreicht. Jetzt wendet er sich
 **1 Der Ewige sagt zu mir: „Nimm dir eine große Tafel und schreib darauf, so dass jeder es lesen kann: ‚Für Eilbeute Raschraub‘.“**
 - *Was ist ein* gilajon *(גִּלָּיוֹן)?*
   - Eine Tafel aus Stein oder Holz, die offen aufgestellt wird: So Daʿat Mikra und Blenkinsopp. Daʿat Mikra leitet das Wort von „offen legen“ ab. In 3,23 ist mit einem ähnlichen Wort vielleicht ein Spiegel gemeint.
-  - Eine Rolle aus Pergament, Leder oder Papyrus: So Raschi, Luzzatto, Alter und Olam ha-Tanach. Sie leiten das Wort von „rollen“ ab.
+  - Eine Rolle aus Pergament, Leder oder Papyrus: So Luzzatto, Alter und Olam ha-Tanach. Sie leiten das Wort von „rollen“ ab.
 - *Warum so groß?* Auf der Tafel stehen nur vier Wörter mit elf Buchstaben (Luzzatto). Also müssen die Buchstaben riesig gewesen sein. Man kann an ein Plakat denken, das niemand übersieht. Radak denkt weiter: Eine große Fläche mit wenig Schrift sieht aus wie ein weites Land, in dem nur noch wenige wohnen.
 - *Was ist ein „Menschengriffel“?* *Be-cheret enosch* (בְּחֶרֶט אֱנוֹשׁ), „mit dem Griffel eines Menschen“. Mit einem *cheret* ritzt man in hartes Material.
-  - Eine Schrift, die jeder lesen kann, auch der Einfachste: So Raschi, Daʿat Mikra und Beuken. Der Prophet hat hier kein Geheimnis zu hüten.
+  - Eine Schrift, die jeder lesen kann, auch der Einfachste: So Daʿat Mikra und Beuken. Der Prophet hat hier kein Geheimnis zu hüten.
   - Ein gewöhnlicher Stift, kein Zauberstift: So Alter.
   - Wirklich mit der Hand schreiben, nicht nur in einer Vision: So Radak. Er meint, manche Zeichen der Propheten seien nur geschaut worden. Dieses hier sollte wirklich geschehen.
   - Buchstaben so groß wie ein Mensch: So ein Vorschlag von Luzzatto.
@@ -30,7 +30,7 @@ Der Prophet hat mit dem König geredet und nichts erreicht. Jetzt wendet er sich
 - *Ein Soldatenruf?* In ägyptischen Militärtexten kommt „schnelle Beute“ als Ausdruck für Kriegsgefangene vor. Vielleicht klang der Satz nach Kaserne (S. Morenz, bei Beuken).
 
 **2 „Und ich will mir verlässliche Zeugen nehmen: den Priester Uria und Secharjahu, den Sohn Jewerechjahus.“**
-- *Wozu Zeugen?* Sie bestätigen, wann das geschrieben wurde. Wenn Damaskus fällt, kann niemand sagen, der Prophet habe es hinterher erfunden (Daʿat Mikra, Luzzatto). Wahrscheinlich unterschrieben sie die Tafel (so auch Radak) und setzten das Datum dazu (Daʿat Mikra). Die Tora verlangt für eine gültige Aussage zwei Zeugen (Dtn 19,15).
+- *Wozu Zeugen?* Sie bestätigen, wann das geschrieben wurde. Wenn Damaskus fällt, kann niemand sagen, der Prophet habe es hinterher erfunden (Daʿat Mikra, Luzzatto). Wahrscheinlich unterschrieben sie die Tafel und setzten das Datum dazu (Daʿat Mikra). Die Tora verlangt für eine gültige Aussage zwei Zeugen (Dtn 19,15).
 - *Wer spricht?* *We-aida* (וְאָעִידָה) heißt „ich will zu Zeugen nehmen“.
   - Gott: So das Targum und Daʿat Mikra. Es gehört noch zum Auftrag.
   - Der Prophet, der erzählt, was er tat: So Radak. Er sagt auch, warum die Ausführung fehlt: Es versteht sich von selbst.
@@ -43,12 +43,12 @@ Der Prophet hat mit dem König geredet und nichts erreicht. Jetzt wendet er sich
 
 **3 Ich nähere mich der Prophetin. Sie wird schwanger und bekommt einen Sohn. Der Ewige sagt zu mir: „Nenne ihn Maher Schalal Chasch Bas!“**
 - *War seine Frau selbst Prophetin?* Der Text sagt *ha-newia* (הַנְּבִיאָה).
-  - Nein, sie heißt so, weil ihr Mann Prophet ist: So Radak, Daʿat Mikra, Olam ha-Tanach und Alter. Luzzatto vergleicht: Auch die Frau eines Königs heißt Königin, obwohl sie nicht regiert.
+  - Nein, sie heißt so, weil ihr Mann Prophet ist: So Daʿat Mikra, Olam ha-Tanach und Alter. Luzzatto vergleicht: Auch die Frau eines Königs heißt Königin, obwohl sie nicht regiert.
   - Ja: So Blenkinsopp und Beuken. Sonst nennt die Bibel keine Frau nur nach dem Beruf ihres Mannes. Es gab Prophetinnen, zum Beispiel Mirjam, Dewora und Chulda (Ex 15,20; Ri 4,4; 2 Kön 22,14). Beuken fügt hinzu: Ohne sie käme das Zeichen gar nicht zustande.
   - Offen: So Ibn Esra.
 - *„Ich nähere mich“:* *Wa-ekraw* (וָאֶקְרַב) ist ein besonders zurückhaltendes Wort. Der Prophet spricht über seine eigene Frau (Alter). Dass er es überhaupt erwähnt, hat einen Grund: Das Kind war von Anfang an Teil der Botschaft. Ausdrücklich befohlen hatte Gott ihm das nicht. Der Prophet verstand von selbst, dass zu dem Namen auf der Tafel ein Kind gehört (Daʿat Mikra).
 - *Wer gibt so einem Kind einen solchen Namen?* Daʿat Mikra vermutet, dass Namen dieser Art nicht völlig fremd klangen. Ein Vater wünschte damit seinem Sohn, ein tapferer Kämpfer zu werden. Jeschajahu nimmt den Wunsch und macht daraus eine Ankündigung.
-- *Vier Wörter als Rufname?* Man rief ihn wohl „Maher Schalal“ oder „Chasch Bas“, beide Hälften bedeuten ja dasselbe (Radak, Daʿat Mikra).
+- *Vier Wörter als Rufname?* Man rief ihn wohl „Maher Schalal“ oder „Chasch Bas“, beide Hälften bedeuten ja dasselbe (Daʿat Mikra).
 - *Ist er derselbe wie Immanu El?*
   - Ja: So Raschi. Die Mutter nannte ihn „Gott ist mit uns“, *Immanu El* (עִמָּנוּ אֵל), der Vater „Eilbeute“. Zwei Söhne nacheinander passen für ihn nicht in dasselbe Jahr. Ein Kind, zwei Namen: Rettung für Jehuda, Untergang für die Angreifer.
   - Nein: So Radak, der Immanu El für einen Sohn des Achas hält, ebenso Beuken. Auch Lau und Bin-Nun sprechen von zwei Brüdern, die etwa ein Jahr auseinander sind. Daʿat Mikra lässt beides zu.
@@ -65,12 +65,12 @@ Der Prophet hat mit dem König geredet und nichts erreicht. Jetzt wendet er sich
 **5–6 Der Ewige redet noch einmal zu mir: „Weil dieses Volk die Wasser des Schiloach verachtet, die sanft dahinfließen, und sich an Rezin freut und am Sohn Remaljahus …“**
 - *Was ist der Schiloach?* Das Wasser der Gichonquelle unterhalb der Davidsstadt. *Ha-schiloach* (הַשִּׁלֹחַ) hat mit „schicken, leiten“ zu tun, also ein Kanal. Gemeint ist wohl die ältere, offene Leitung, die am Hang entlang zu einem Teich und zu den Gärten im Kidrontal führte. Chiskijahus berühmter Tunnel kam erst später (Olam ha-Tanach, Lau und Bin-Nun; zum Streit um sein Alter siehe zu 2 Kön 20,20).
 - *Wofür steht das Wasser?* „Die sanft dahinfließen“, *ha-holchim leat* (הַהֹלְכִים לְאַט). Jerusalem lebte von diesem kleinen Bach.
-  - Für das Königshaus Davids: So das Targum, Raschi, Ibn Esra, Radak und Daʿat Mikra. Es ist klein, will Ruhe und beeindruckt niemanden. Im Talmud sagt Rav Josef, ohne das Targum hätte er diesen Vers nicht verstanden (Sanhedrin 94b).
+  - Für das Königshaus Davids: So das Targum, Ibn Esra und Daʿat Mikra. Es ist klein, will Ruhe und beeindruckt niemanden. Im Talmud sagt Rav Josef, ohne das Targum hätte er diesen Vers nicht verstanden (Sanhedrin 94b).
   - Für das Vertrauen auf Gott: So Olam ha-Tanach. Seine Hilfe kommt langsam und leise, und das hält das Volk nicht aus. Dazu passt 30,15: „In Stille und Vertrauen liegt eure Stärke.“
   - Für Zion als Gottes Stadt: So Beuken. In Ps 46,5 erfreuen die Arme eines Stromes die Stadt Gottes, während draußen die Meere toben.
   - Für das eigene Tempo: So Lau und Bin-Nun mit einem Midrasch. *Leat* (לְאַט) erinnert an Jaakow, der zu Esaw sagt: „Ich ziehe langsam weiter“, *le-itti* (לְאִטִּי, Gen 33,14). Wer sich das Tempo eines Größeren aufzwingen lässt, geht unter.
 - *Wer freut sich an Rezin?*
-  - Leute in Jerusalem, die zu den Angreifern halten: So Raschi, Radak, Luzzatto, Daʿat Mikra und Beuken. Luzzatto erklärt damit, warum das „Haus David“ in Kapitel 7 so zitterte: Der Feind stand nicht nur vor der Stadt, sondern auch in ihr.
+  - Leute in Jerusalem, die zu den Angreifern halten: So Luzzatto, Daʿat Mikra und Beuken. Luzzatto erklärt damit, warum das „Haus David“ in Kapitel 7 so zitterte: Der Feind stand nicht nur vor der Stadt, sondern auch in ihr.
   - Offen: So Olam ha-Tanach. Von einer solchen Bewegung in Jerusalem hören wir sonst nichts. Vielleicht ist gemeint, dass man vor Rezin Angst hatte und darum Assyrien rief.
   - Menschen im Nordreich: So eine andere Erklärung bei Daʿat Mikra. Sie wollten sich nicht wieder dem Haus Davids anschließen.
 - *Verachten und freuen:* *Maas* (מָאַס) und *u-mesos* (וּמְשׂוֹשׂ) klingen fast gleich und bedeuten das Gegenteil. Das Volk freut sich über das Falsche und verachtet das Richtige (Daʿat Mikra, Beuken). Alter hält den hebräischen Satz an dieser Stelle für kaum verständlich.
@@ -85,15 +85,15 @@ Der Prophet hat mit dem König geredet und nichts erreicht. Jetzt wendet er sich
 
 **8 „Er dringt in Jehuda ein, flutet und überschwemmt. Bis an den Hals reicht er. Seine ausgespannten Flügel füllen dein Land, so breit es ist, Immanu El.“**
 - *Warum nur bis zum Hals?* *Ad zawar* (עַד־צַוָּאר).
-  - Der Kopf bleibt oben: So Radak und Daʿat Mikra, schon das Targum denkt an Jerusalem. Jehuda ist der Körper, Jerusalem der Kopf. 701 v. nahm Sanherib das ganze Land ein, nur die Hauptstadt nicht.
+  - Der Kopf bleibt oben: So Daʿat Mikra, schon das Targum denkt an Jerusalem. Jehuda ist der Körper, Jerusalem der Kopf. 701 v. nahm Sanherib das ganze Land ein, nur die Hauptstadt nicht.
   - Es fehlt nicht mehr viel: So Beuken. Wer bis zum Hals im Wasser steht, ist in Todesgefahr. Der Ausdruck tröstet nicht, sondern zeigt, wie ernst es ist.
 - *Woher kommen plötzlich Flügel?* *Mutot kenafaw* (מֻטּוֹת כְּנָפָיו), „das Ausgespannte seiner Flügel“.
   - Ein Raubvogel: So Daʿat Mikra, Olam ha-Tanach, Lau und Bin-Nun. Auch die Tora vergleicht den fernen Feind mit einem Adler im Sturzflug (Dtn 28,49), und Jecheskel zeichnet den König von Babel als großen Adler (Ez 17,3). Viele Könige des Alten Orients schmückten ihre Paläste mit Adlern und geflügelten Wesen (Olam ha-Tanach).
   - Die Arme des Flusses: So Luzzatto und Blenkinsopp, bei Daʿat Mikra als Möglichkeit. Das Bild vom Wasser geht einfach weiter.
   - Vielleicht Gottes Flügel: So viele Ausleger, die Beuken anführt. Sonst sind ausgebreitete Flügel in der Bibel oft ein Bild für Schutz (Ps 17,8; 91,4). Beuken hält den Doppelsinn für gewollt: Über demselben Land liegen der Schatten des Feindes und der Schatten Gottes. Auch eine assyrische Inschrift rühmt einen König, weil er seine Flügel wie ein Adler schützend über sein Land gebreitet habe.
 - *Warum ruft er Immanu El?* Der Name (עִמָּנוּ אֵל) steht hier mitten in der Katastrophe.
-  - Das Kind aus 7,14 wird angesprochen: So Radak, Luzzatto und Beuken. „Dein Land“ sagt man zu einem Königssohn.
-  - Das Volk heißt so: So Raschi und Daʿat Mikra. Euer Land wird überflutet, aber ihr geht nicht unter, denn „Gott ist mit uns“. Daʿat Mikra bemerkt dazu: Die Rede beginnt mit „sie“ und meint die Verächter. Sie endet mit „du“ und wendet sich an die, die vertrauen.
+  - Das Kind aus 7,14 wird angesprochen: So Luzzatto und Beuken. „Dein Land“ sagt man zu einem Königssohn.
+  - Das Volk heißt so: So Daʿat Mikra. Euer Land wird überflutet, aber ihr geht nicht unter, denn „Gott ist mit uns“. Daʿat Mikra bemerkt dazu: Die Rede beginnt mit „sie“ und meint die Verächter. Sie endet mit „du“ und wendet sich an die, die vertrauen.
   - Bittere Ironie: So Alter. Die Flut kommt, und es sieht gar nicht danach aus, als wäre Gott dabei. Erst V. 10 dreht das um.
   - Der erste Trost: So Luzzatto. Der Prophet holt den Namen herein, um von der Drohung zur Hoffnung hinüberzukommen.
 - *Eine andere Lesart:* In der Septuaginta steht statt des Halses: Er wird aus Jehuda den Menschen wegnehmen, der den Kopf heben kann (ἄνθρωπον ὃς δυνήσεται κεφαλὴν ἆραι).
@@ -103,10 +103,10 @@ Der Ton schlägt um. Eben stand das Wasser noch am Hals, jetzt ruft der Prophet 
 - *Hör mal hin!* Die Verse sind wie ein Trommelwirbel gebaut. „Und ihr zerbrecht“, *wa-chotu* (וָחֹתּוּ), kommt dreimal, „rüstet euch“, *hitasru* (הִתְאַזְּרוּ), zweimal. „Plant einen Plan“, *uzu eza* (עֻצוּ עֵצָה), und „redet eine Rede“, *dabru dawar* (דַּבְּרוּ דָבָר), haben je zweimal dieselbe Wurzel. Olam ha-Tanach hört darin fast eine Beschwörung.
 - *Ein ernst gemeinter Befehl?* Nein, das ist Spott: Rüstet nur, soviel ihr wollt! Vor jedem Befehl steht schon fest, wie es endet (Luzzatto, Olam ha-Tanach). „Sich rüsten“ heißt eigentlich „den Gürtel umbinden“, wie ein Soldat vor dem Kampf.
 - *Was heißt das erste Wort,* rou *(רֹעוּ)?*
-  - „Zerbrecht!“ oder „zerschlagt!“: So Ibn Esra, Radak, Daʿat Mikra und Beuken. Raschi und das Targum verstehen: „Schließt euch zusammen!“ Von „lärmen, Kriegsgeschrei erheben“ leitet es eine Erklärung bei Olam ha-Tanach ab, Luzzatto sieht beide Bedeutungen zusammenhängen.
+  - „Zerbrecht!“ oder „zerschlagt!“: So Ibn Esra, Daʿat Mikra und Beuken. Das Targum versteht: „Schließt euch zusammen!“ Von „lärmen, Kriegsgeschrei erheben“ leitet es eine Erklärung bei Olam ha-Tanach ab, Luzzatto sieht beide Bedeutungen zusammenhängen.
   - „Erkennt es!“: So die Septuaginta (γνῶτε). Sie las *deu* (דעו), denn die Buchstaben Dalet und Resch sehen fast gleich aus. Alter und Blenkinsopp folgen ihr. Die große Jesajarolle liest wie unser Text.
 - *Wer sind die Völker?*
-  - Assyriens Heer, das aus vielen Völkern bestand: So Radak, Raschi und Daʿat Mikra.
+  - Assyriens Heer, das aus vielen Völkern bestand: So Daʿat Mikra.
   - Rezin und Pekach: So eine zweite Erklärung bei Daʿat Mikra. Dafür sprechen die Echos aus Kapitel 7: Sie hatten „geplant“, *jaaz* (יָעַץ, 7,5), und Gott hatte gesagt: „Es wird nicht zustande kommen“, *lo takum* (לֹא תָקוּם, 7,7). Hier steht wieder *lo jakum* (לֹא יָקוּם).
   - Beide und noch mehr: So Beuken. Was mit Damaskus begann und mit Assyrien weiterging, gilt für jede Macht, die gegen Jerusalem zieht. „Alle Fernen der Erde“ sind die Zuschauer.
 - *„Gott ist mit uns“:* *Ki immanu El* (כִּי עִמָּנוּ אֵל). Jetzt ist aus dem Namen ein Satz geworden (siehe zu 7,14). Beuken hört noch ein Klangspiel: Die „Völker“ am Anfang, *ammim* (עַמִּים), klingen an *immanu* (עִמָּנוּ), „mit uns“, am Ende an. Auf der einen Seite stehen viele Völker, auf der anderen steht nur Israel, aber Gott ist bei ihm.
@@ -114,7 +114,7 @@ Der Ton schlägt um. Eben stand das Wasser noch am Hals, jetzt ruft der Prophet 
 - *Wo hört man die Worte heute?* Der zehnte Vers steht in vielen Gebetbüchern am Ende des Morgengebets und ist ein bekanntes Lied, *Uzu eza* (עֻצוּ עֵצָה).
 
 **11 Denn so sprach der Ewige zu mir, als seine Hand mich fest packte und er mich davor warnte, den Weg dieses Volkes zu gehen:**
-- *Eine Hand auf ihm:* *Ke-cheskat ha-jad* (כְּחֶזְקַת הַיָּד), „mit der Kraft der Hand“. So beschreibt der Prophet, wie das Wort über ihn kam: als würde ihn jemand packen. Auch Jecheskel sagt: „Die Hand des Ewigen lag schwer auf mir“ (Ez 3,14; Raschi, Ibn Esra, Daʿat Mikra).
+- *Eine Hand auf ihm:* *Ke-cheskat ha-jad* (כְּחֶזְקַת הַיָּד), „mit der Kraft der Hand“. So beschreibt der Prophet, wie das Wort über ihn kam: als würde ihn jemand packen. Auch Jecheskel sagt: „Die Hand des Ewigen lag schwer auf mir“ (Ez 3,14; Ibn Esra, Daʿat Mikra).
 - *Warum so fest?* Weil auch seine Gegner stark sind. Gott hält ihn fest, damit er vor ihnen nicht zurückweicht (Daʿat Mikra). Luzzatto liest daraus, dass Jeschajahu selbst Angst hatte wie alle anderen. Erst Gottes Hand hielt ihn zurück. Lau und Bin-Nun sehen es freundlicher: Gott nimmt ihn bei der Hand.
 - *Eine andere Lesart:* „Er warnte mich“, *we-jisreni* (וְיִסְּרֵנִי), könnte mit anderen Vokalen auch heißen: „Er brachte mich weg vom Weg dieses Volkes.“ So versteht es wohl die große Jesajarolle, und Beuken zieht es vor.
 - *Welchen Weg soll er nicht gehen?* Sich gegen das Haus Davids zu verschwören oder zu Assyrien zu laufen. Vielleicht ist auch jeder gemeint, der nicht auf den Propheten hört (Daʿat Mikra).
@@ -122,7 +122,7 @@ Der Ton schlägt um. Eben stand das Wasser noch am Hals, jetzt ruft der Prophet 
 **12 „Nennt nicht alles Verschwörung, was dieses Volk Verschwörung nennt! Was es fürchtet, das fürchtet nicht, und erschreckt nicht davor!“**
 Ab hier spricht Gott in der Mehrzahl: Jeschajahu steht nicht allein, um ihn sind Menschen, die auf ihn hören (Daʿat Mikra, Beuken).
 - *Welche „Verschwörung“ ist gemeint?* *Kescher* (קֶשֶׁר) heißt „Bündnis, Komplott“ und kommt von „binden, knoten“.
-  - Macht beim Aufstand gegen den König nicht mit: So Radak, Ibn Esra und eine Erklärung bei Daʿat Mikra. „Nennt es nicht so“ heißt dann: Sagt dazu nicht Ja.
+  - Macht beim Aufstand gegen den König nicht mit: So Ibn Esra und eine Erklärung bei Daʿat Mikra. „Nennt es nicht so“ heißt dann: Sagt dazu nicht Ja.
   - Bindet euch nicht an alles, was die Menge beschließt: So Daʿat Mikra an erster Stelle. *Kescher* (קֶשֶׁר) wäre dann ein Beschluss, an den man sich „bindet“. Nicht jeder davon ist gut, nur weil ihn viele fassen.
   - Ruft nicht ständig „Verschwörung! Verschwörung!“: So Luzzatto. Das war ein Angstschrei, wie ihn Königin Atalja ausstieß (2 Kön 11,14). Panik macht den Feind größer, als er ist.
   - Lasst euch nicht als Verschwörer beschimpfen: So Blenkinsopp. Wer in solchen Zeiten eine andere Meinung hat, gilt schnell als Verräter. Den Vorwurf bekam der Kreis um den Propheten zu hören.
@@ -131,7 +131,7 @@ Ab hier spricht Gott in der Mehrzahl: Jeschajahu steht nicht allein, um ihn sind
 
 **13 „Den Ewigen der Heerscharen, ihn sollt ihr heilig halten! Er sei es, den ihr fürchtet, er sei es, vor dem ihr erschreckt.“**
 - *Soll man nun Angst haben oder nicht?* Der Vers dreht die Wörter aus V. 12 um. Dort: „was es fürchtet“, *moraʾo* (מוֹרָאוֹ), und „erschreckt nicht“, *lo taarizu* (לֹא תַעֲרִיצוּ). Hier: „euer Fürchten“, *moraʾachem* (מוֹרַאֲכֶם), und „euer Erschrecken“, *maarizchem* (מַעֲרִצְכֶם). Wer Gott fürchtet, muss vor Menschen nicht mehr zittern.
-- *Oder Kraft statt Schrecken?* Raschi, Radak und Luzzatto verstehen das letzte Wort anders: Er ist es, der euch stark macht. Luzzatto freut sich an dem Spiel: In V. 12 hieß es „haltet sie nicht für stark“, hier macht Gott *euch* stark, mit derselben Wurzel.
+- *Oder Kraft statt Schrecken?* Luzzatto versteht das letzte Wort anders: Er ist es, der euch stark macht. Luzzatto freut sich an dem Spiel: In V. 12 hieß es „haltet sie nicht für stark“, hier macht Gott *euch* stark, mit derselben Wurzel.
 - *Binden und heiligen:* *Kescher* (קֶשֶׁר), „Verschwörung“, und *takdischu* (תַקְדִּישׁוּ), „haltet heilig“, klingen verwandt (Beuken). Daʿat Mikra denkt das Bild weiter: Wer sich an Gott bindet, bindet sich vom Weg der Menge los.
 - *Was heißt „ihn heilig halten“?* Ihm allein den ersten Platz geben, auch in der Politik. Beuken sieht genau hier den Streit: Die Gegner trennten den Glauben von den Staatsgeschäften, der Prophet nicht.
 
@@ -152,8 +152,8 @@ Ab hier spricht Gott in der Mehrzahl: Jeschajahu steht nicht allein, um ihn sind
 **16 Binde das Zeugnis zu, versiegle die Weisung unter meinen Schülern!**
 - *Was geschieht hier?* Man rollte ein Schriftstück zusammen, band eine Schnur darum und drückte ein Siegel in den Ton. „Binde zu“, *zor* (צוֹר), und „versiegle“, *chatom* (חֲתוֹם), sind genau diese Handgriffe. Solche Rollen legte man in Tonkrüge, damit sie lange hielten (Jer 32,14). In versiegelten Krügen in der Wüste Juda überdauerten Schriften zweitausend Jahre (Olam ha-Tanach). Auch die große Jesajarolle stammt aus den Höhlen von Qumran.
 - *Wer spricht?*
-  - Gott zum Propheten: So Raschi und Daʿat Mikra. „Meine Schüler“ sind dann Gottes Schüler.
-  - Jeschajahu zu sich selbst: So Ibn Esra, Radak, Luzzatto und Beuken. „Mir bleibt nur, die Weisung bei meinen Schülern zu verwahren. Die anderen wollen sie nicht hören.“ Radak fügt einen barmherzigen Grund hinzu: Wer gewarnt ist und trotzdem weitermacht, wird doppelt schuldig.
+  - Gott zum Propheten: So Daʿat Mikra. „Meine Schüler“ sind dann Gottes Schüler.
+  - Jeschajahu zu sich selbst: So Ibn Esra, Luzzatto und Beuken. „Mir bleibt nur, die Weisung bei meinen Schülern zu verwahren. Die anderen wollen sie nicht hören.“ Radak fügt einen barmherzigen Grund hinzu: Wer gewarnt ist und trotzdem weitermacht, wird doppelt schuldig.
 - *Zieht der Prophet sich zurück?* So kann man es sehen: Nach der Unterwerfung des Achas lebte er nach Lau und Bin-Nun mit Kindern und Schülern abseits des Hofes und erzog die nächste Generation. Beuken betont die andere Seite: Versiegelt wird ein Text gerade, damit er gültig bleibt. Kommt die Zeit, bricht man das Siegel auf und sieht, wer recht hatte.
 - *Trost für einen, dem keiner zuhört:* Hört die Menge nicht, so hören die Schüler. Hört diese Generation nicht, so vielleicht eine spätere. Möglich ist auch, dass Jeschajahu manche Worte zu Lebzeiten gar nicht öffentlich machte und sie nur den Schülern im Stillen gab (Daʿat Mikra).
 - *Wer sind die Schüler?* *Be-limmudai* (בְּלִמֻּדָי) heißt „unter meinen Gelehrten, meinen Geübten“.
@@ -188,26 +188,26 @@ Ab hier spricht Gott in der Mehrzahl: Jeschajahu steht nicht allein, um ihn sind
 - *Was hörte man da?* *Ha-mezafzefim* (הַמְצַפְצְפִים) heißt „die zwitschern“ wie Vögel, *we-ha-mahgim* (וְהַמַּהְגִּים) „und die gurren, murmeln“ wie Tauben. Das Wort *zafzef* zwitschert selbst. Der Beschwörer deutete dann das undeutliche Gewisper (Alter). Raschi hört den Spott: Reden können sie nicht, nur piepsen. Blenkinsopp erinnert an Texte aus Mesopotamien, etwa das Gilgamesch-Epos: Dort tragen die Toten im dunklen Haus der Unterwelt Federn wie Vögel.
 - *Glaubt die Bibel, dass so etwas geht?* Sie bestreitet nicht, dass man Tote herbeirufen kann, aber sie verbietet es streng (Olam ha-Tanach). Hier geht es nicht um das Verbot, sondern um den Nutzen: Es hilft nicht (Beuken). Was man sich unter dem Totenreich vorstellte, steht zu 14,9.
 - *Wer sagt den zweiten Satz?*
-  - Der Prophet gibt den Schülern eine Antwort: So Raschi, Radak und Ibn Esra. Jedes Volk fragt seinen Gott, und ihr wollt die Toten fragen?
+  - Der Prophet gibt den Schülern eine Antwort: So Ibn Esra. Jedes Volk fragt seinen Gott, und ihr wollt die Toten fragen?
   - Die Verführer reden weiter: So Daʿat Mikra, Luzzatto und Beuken. „Götter“, *elohaw* (אֱלֹהָיו), können auch die Geister der Toten sein, so spricht die Frau in En-Dor (1 Sam 28,13). Dann werben sie: Alle Völker machen das doch!
 - *Ein Vergleich aus dem Midrasch:* Ein Mann sucht seinen Sohn auf dem Friedhof. Ein Kluger fragt: „Lebt dein Sohn oder ist er tot?“ „Er lebt.“ „Du Tor! Sucht man Lebende bei den Toten?“ So dumm ist es, den lebendigen Gott zu verlassen und Totes anzubeten (Wajikra Rabba 6,6).
 - *Von wem stammen die beiden Verse?* Rabbi Simon meinte, V. 19–20 seien Worte des Beeri, des Vaters von Hoschea. Für ein eigenes Buch waren sie zu wenig, darum habe man sie an Jeschajahu angehängt (Wajikra Rabba 6,6). Schon die Rabbinen überlegten also, wie das Buch zusammenkam.
 
 **20 Zur Weisung und zum Zeugnis! Wahrlich, sie werden so reden, und es ist ein Wort, für das kein Morgen graut.**
-- *Was soll der Ausruf?* *Le-tora we-li-teuda* (לְתוֹרָה וְלִתְעוּדָה). Zwei Wörter genügen als Antwort: Wir fragen nicht die Toten, wir fragen die Weisung und das Zeugnis (Raschi, Daʿat Mikra). Das sind dieselben Wörter wie in V. 16, nur umgedreht. Was dort zugebunden wurde, hilft jetzt.
-  - Eine andere Lesung: Raschi führt auch einen Midrasch an, der die Wörter noch zum vorigen Vers zieht: Soll man die Toten um Weisung und Zeugnis bitten? So liest auch Luzzatto.
+- *Was soll der Ausruf?* *Le-tora we-li-teuda* (לְתוֹרָה וְלִתְעוּדָה). Zwei Wörter genügen als Antwort: Wir fragen nicht die Toten, wir fragen die Weisung und das Zeugnis (Daʿat Mikra). Das sind dieselben Wörter wie in V. 16, nur umgedreht. Was dort zugebunden wurde, hilft jetzt.
+  - Eine andere Lesung: Raschi führt einen Midrasch an, der die Wörter noch zum vorigen Vers zieht: Soll man die Toten um Weisung und Zeugnis bitten? So liest auch Luzzatto.
   - Ein Schwur: So Radak: „Bei der Tora, sie werden so zu euch reden!“
 - *„Kein Morgen graut“:* *En lo schachar* (אֵין־לוֹ שָׁחַר).
-  - Es wird nie hell: So Ibn Esra, Radak, Daʿat Mikra und Alter. Was die Geister sagen, bleibt dunkel und hat keinen Sinn. Im späteren Hebräisch sagt man so von etwas völlig Unsinnigem.
-  - Es lohnt die Suche nicht: So das Targum und Raschi, bei Daʿat Mikra als Möglichkeit. *Schachar* erinnert auch an „suchen, aufsuchen“.
+  - Es wird nie hell: So Ibn Esra, Daʿat Mikra und Alter. Was die Geister sagen, bleibt dunkel und hat keinen Sinn. Im späteren Hebräisch sagt man so von etwas völlig Unsinnigem.
+  - Es lohnt die Suche nicht: So das Targum, bei Daʿat Mikra als Möglichkeit. *Schachar* erinnert auch an „suchen, aufsuchen“.
   - Es hat keine Zauberkraft: So Beuken und Blenkinsopp, mit Hinweis auf 47,11. Dort hilft auch Babel kein Zauber.
   - Es ist kein Bestechungsgeld wert: So klingt es in der Septuaginta (οὐκ ἔστιν δῶρα δοῦναι περὶ αὐτοῦ). Sie las wohl *schochad* (שחד), „Bestechung“, denn Dalet und Resch sehen fast gleich aus.
 - *Wozu das Bild vom Morgen?* Es bereitet vor, was kommt. Gleich wird es ganz finster (V. 22), und dann geht doch ein Licht auf (9,1). Es kommt aber nicht von den Totengeistern.
 
 **21–22 Man zieht durch das Land, bedrückt und hungrig. Und im Hunger wird man wütend und flucht bei seinem König und seinem Gott. Man wendet sich nach oben, man blickt zur Erde: Da ist nur Not und Finsternis, lichtlose Enge, und ins Dunkel ist man gestoßen.**
 - *Wer irrt hier umher?* Es heißt nur „er“, ohne Namen. *We-awar bah* (וְעָבַר בָּהּ), „er zieht durch sie hindurch“, und auch „sie“ bleibt offen.
-  - Ein Mensch im verwüsteten Land: So Radak, Daʿat Mikra, Alter und Olam ha-Tanach. Daʿat Mikra denkt an das Nordreich, auch Olam ha-Tanach hält das für wahrscheinlicher, Beuken an das ganze Land.
-  - Wer den Weg der Totenbeschwörer geht: So Luzzatto, ähnlich Raschi. „Sie“ ist der Weg, und so endet er.
+  - Ein Mensch im verwüsteten Land: So Daʿat Mikra, Alter und Olam ha-Tanach. Daʿat Mikra denkt an das Nordreich, auch Olam ha-Tanach hält das für wahrscheinlicher, Beuken an das ganze Land.
+  - Wer den Weg der Totenbeschwörer geht: So Luzzatto. „Sie“ ist der Weg, und so endet er.
   - Assyrische Soldaten, die selbst hungern: So Ibn Esra. Er weiß, dass große Heere leicht Hunger leiden.
 - *Wie Wut entsteht:* Der Satz geht Schritt für Schritt. Hunger, *jirʿaw* (יִרְעַב), macht wütend, *we-hitkazaf* (וְהִתְקַצַּף). Wut sucht einen Schuldigen. Zuerst ist es der König, dann Gott.
 - *Flucht er auf den König oder bei ihm?*
@@ -221,18 +221,18 @@ Ab hier spricht Gott in der Mehrzahl: Jeschajahu steht nicht allein, um ihn sind
 **23 Denn wer das Land bedrängt, wird nicht müde. Beim ersten Mal schlug er nur leicht zu, im Land Sewulun und im Land Naftali. Beim letzten Mal schlug er schwer zu: am Weg zum Meer, jenseits des Jordan, im Kreis der Völker.**
 Das ist einer der schwersten Verse des Buches. Fast jedes Wort lässt mehrere Deutungen zu. Alter sagt offen, dass niemand das Rätsel ganz gelöst hat.
 - *Wer ist nicht müde?* *Lo muaf la-ascher muzak lah* (לֹא מוּעָף לַאֲשֶׁר מוּצָק לָהּ).
-  - Der Feind ermüdet nicht, das Land zu quälen: So Raschi, Daʿat Mikra und Olam ha-Tanach.
+  - Der Feind ermüdet nicht, das Land zu quälen: So Daʿat Mikra und Olam ha-Tanach.
   - Es bleibt nicht dunkel, wo jetzt Bedrängnis ist: So Beuken und Blenkinsopp. Dann beginnt hier schon die Wende zu 9,1. Auch Ibn Esra versteht: Jerusalem wird nicht im Dunkeln bleiben.
   - Wer sich um die Tora müht, wird nicht ausgeliefert: So der Talmud. „Ein Volk, das müde wird vom Lernen, fällt nicht in die Hand seines Bedrängers“ (Sanhedrin 94b).
 - *Leicht und schwer:* *Hekal* (הֵקַל) kommt von „leicht“, *hichbid* (הִכְבִּיד) von „schwer“. Daraus ergeben sich zwei fast entgegengesetzte Deutungen.
-  - Es wird schlimmer: So Raschi, Ibn Esra, Radak, Luzzatto, Daʿat Mikra und Olam ha-Tanach. Der erste Schlag war leicht, der letzte schwer.
+  - Es wird schlimmer: So Ibn Esra, Luzzatto, Daʿat Mikra und Olam ha-Tanach. Der erste Schlag war leicht, der letzte schwer.
   - Es wird gut: So Beuken. „Leicht machen“ kann „verachten“ heißen und „schwer machen“ „ehren“. Früher kam Schande über den Norden, später bekommt er Ehre. Das passt zum Licht in 9,1. Blenkinsopp hält dagegen: Beide Verben blicken zurück.
 - *Wer waren der Erste und der Letzte?*
-  - Mehrere Schläge Assyriens: So Raschi, Radak und Luzzatto, im Einzelnen verschieden. Raschi zählt drei Feldzüge: Die ersten beiden waren noch leicht, der dritte „fegte“ alles leer, denn *hichbid* (הִכְבִּיד) erinnert ihn auch an das Wort für „ausfegen“. Daʿat Mikra nennt zwei Möglichkeiten. Entweder kam erst Pul zur Zeit Menachems und dann Tiglat-Pileser zur Zeit Pekachs (2 Kön 15,19 und 29). Oder zuerst wurde Galiläa verschleppt und danach das Ostjordanland (1 Chr 5,26).
+  - Mehrere Schläge Assyriens: So Raschi und Luzzatto, im Einzelnen verschieden. Raschi zählt drei Feldzüge: Die ersten beiden waren noch leicht, der dritte „fegte“ alles leer, denn *hichbid* (הִכְבִּיד) erinnert ihn auch an das Wort für „ausfegen“. Daʿat Mikra nennt zwei Möglichkeiten. Entweder kam erst Pul zur Zeit Menachems und dann Tiglat-Pileser zur Zeit Pekachs (2 Kön 15,19 und 29). Oder zuerst wurde Galiläa verschleppt und danach das Ostjordanland (1 Chr 5,26).
   - Ein einziger Feldzug, der sich ausbreitet: So Olam ha-Tanach. 733/732 v. nahm Tiglat-Pileser dem Nordreich zuerst Galiläa und dann die Küste und Gilead. (Gegen die Philister in Gaza war er schon 734 v. gezogen, siehe zu 14,29.)
   - Erst Aram, dann Assyrien: So H. Eshel (bei Lau und Bin-Nun, ähnlich Blenkinsopp). Schon einmal hatte ein König von Jehuda, Asa, einen Fremden gegen Israel gerufen. Damals verwüstete Ben-Hadad das Land Naftali (1 Kön 15,18–20). Dann sagt der Prophet zu Achas: Der erste Helfer war schlimm, deiner wird schlimmer.
 - *Welche Gegenden sind das?*
-  - *Derech ha-jam* (דֶּרֶךְ הַיָּם), „der Weg am Meer“: die Gegend am See Gennesaret (Raschi, Luzzatto, Daʿat Mikra) oder die Küste bei Dor (Olam ha-Tanach, Blenkinsopp).
+  - *Derech ha-jam* (דֶּרֶךְ הַיָּם), „der Weg am Meer“: die Gegend am See Gennesaret (Luzzatto, Daʿat Mikra) oder die Küste bei Dor (Olam ha-Tanach, Blenkinsopp).
   - *Ewer ha-Jarden* (עֵבֶר הַיַּרְדֵּן), „jenseits des Jordan“: Gilead im Osten.
   - *Gelil ha-gojim* (גְּלִיל הַגּוֹיִם), „der Kreis der Völker“: der Norden, wo Israel an andere Völker grenzte. Von diesem *galil*, „Kreis, Bezirk“, hat Galiläa seinen Namen.
   - Drei neue Provinzen: Aus dem eroberten Land machte Assyrien die Provinzen Dor, Gilead und Megiddo. Viele sehen in den drei Namen genau diese Gebiete (bei Beuken, Blenkinsopp).

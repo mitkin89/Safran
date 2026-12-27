@@ -16,7 +16,7 @@ Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der F
   - Das Schlagen: Gott „schlägt“ Ägypten wie in der Nacht des Auszugs (Ex 12,23). Diesmal schlägt er, um zu heilen (V. 22).
 - *Wann soll das gewesen sein?* Der Text nennt keinen Namen und kein Jahr. Bürgerkriege, Dürren und Eroberer gab es in Ägypten oft.
   - Zu Jeschajahus Zeit: So Olam ha-Tanach für die erste Hälfte. In der zweiten Hälfte des 8. Jh. v. war Ägypten zerrissen. Mehrere Königshäuser regierten nebeneinander und kämpften um die Macht, bis die Könige aus Kusch das ganze Land unterwarfen. Auch für Blenkinsopp ist das Durcheinander der deutlichste Hinweis auf diese Zeit.
-  - Als Assyrien kam: So Raschi, Ibn Esra und Radak, die beim „starken König“ (V. 4) an den König von Assyrien denken. Assyrische Heere eroberten Ägypten 671 und 663 v. (bei Daʿat Mikra).
+  - Als Assyrien kam: So Ibn Esra, der beim „starken König“ (V. 4) an den König von Assyrien denkt. Assyrische Heere eroberten Ägypten 671 und 663 v. (bei Daʿat Mikra).
   - Als Persien kam: So Luzzatto. Kambyses, der Sohn des Koresch, machte Ägyptens Königtum um 525 v. ein Ende. Der Prophet habe das weit im Voraus gesehen.
   - Für seine Stunde und für alle Zeiten: So Daʿat Mikra. Bürgerkrieg, Kuschiten und Assyrer erfüllten den ersten Teil schon bald. Danach hätte auch der zweite Teil kommen können, doch jene Generation war nicht so weit. Er steht noch aus.
 - *Warum bleibt der Prophet so ungenau?* Weil er kein Wahrsager ist, antwortet Daʿat Mikra. Sterndeuter wollen den Lauf der Geschichte vorher aufschreiben. Ein Prophet will, dass Menschen etwas verstehen: Gott bringt über Gewalttäter ein Gericht, damit alle seine Macht sehen und zu ihm finden.
@@ -32,7 +32,7 @@ Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der F
 - *Warum fährt Gott auf einer Wolke?* *Rochew al aw kal* (רֹכֵב עַל־עָב קַל), „er reitet auf einer leichten, schnellen Wolke“.
   - Das Bild war bekannt: In den Liedern von Ugarit, nördlich von Israel, heißt der Wettergott Baal „Wolkenreiter“. Die Dichter Israels sagen es vom Ewigen (Ps 104,3; Alter, Blenkinsopp).
   - Ein Kriegsherr zieht aus: So Daʿat Mikra. Ägypten war stolz auf seine Pferde. Gottes Streitross ist die Wolke (vgl. 31,3).
-  - Es geht schnell: So Raschi, Ibn Esra und Radak. Was beschlossen ist, trifft bald ein.
+  - Es geht schnell: So Ibn Esra. Was beschlossen ist, trifft bald ein.
 - *„Seht!“* *Hinne* (הִנֵּה): Daʿat Mikra hört das wie einen ausgestreckten Finger. Da, jetzt, er ist schon unterwegs! So begann auch der Spruch über Damaskus (17,1).
 - *Was sind* elilim *(אֱלִילִים)?* Ein spöttisches Wort für Götter. Es klingt nach „nichtig“; Blenkinsopp übersetzt es mit „Nichtse“.
   - Die Standbilder: Sie wackeln, wenn der wahre Gott kommt. Luzzatto nennt es Dichtung, wenn etwas Lebloses sich fürchtet. So freuen sich in 14,8 die Zypressen.
@@ -42,10 +42,10 @@ Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der F
 
 **2 „Ich hetze Ägypter gegen Ägypter. Da kämpft Bruder gegen Bruder und Freund gegen Freund, Stadt gegen Stadt und Reich gegen Reich.“**
 Jetzt spricht Gott selbst, bis V. 4.
-- *Man hört das Durcheinander:* *We-sichsachti* (וְסִכְסַכְתִּי) zischt und verhakt sich. Das Verb bedeutet „verwickeln, durcheinanderbringen“. Raschi erklärt es einfach aus dem Rest des Verses: Sie kämpfen gegeneinander.
+- *Man hört das Durcheinander:* *We-sichsachti* (וְסִכְסַכְתִּי) zischt und verhakt sich. Das Verb bedeutet „verwickeln, durcheinanderbringen“.
 - *Von innen nach außen:* Der Streit wächst mit jedem Schritt. Er beginnt beim Bruder, *be-achiw* (בְּאָחִיו), und beim Freund, *be-reehu* (בְּרֵעֵהוּ). Dann ergreift er die Stadt, *ir be-ir* (עִיר בְּעִיר), und zuletzt das Reich, *mamlacha be-mamlacha* (מַמְלָכָה בְּמַמְלָכָה).
 - *Reich gegen Reich, in einem einzigen Land?*
-  - Bezirke: So Radak und Luzzatto. Ägypten war in Gaue geteilt, und jeder hatte seinen Fürsten. Die Septuaginta, die in Ägypten entstand, sagt es mit dem Fachwort: „Gau gegen Gau“, *nomos* (νομὸς ἐπὶ νομόν).
+  - Bezirke: So Luzzatto. Ägypten war in Gaue geteilt, und jeder hatte seinen Fürsten. Die Septuaginta, die in Ägypten entstand, sagt es mit dem Fachwort: „Gau gegen Gau“, *nomos* (νομὸς ἐπὶ νομόν).
   - Mehrere Könige zugleich: So Daʿat Mikra als weitere Möglichkeit und Olam ha-Tanach. So war es im 8. Jh. v. wirklich. In Zoan, in Sais und im fernen Napata in Kusch regierten Könige nebeneinander.
   - Nord gegen Süd: So eine Deutung bei Alter. Das nördliche Reich kämpft gegen das südliche.
 - *Kein Feind von außen nötig:* Das ist das erste Unglück, und Ägypten bereitet es sich selbst. Der fremde Herr kommt erst in V. 4 (vgl. Daʿat Mikra). Ähnlich heißt es im Nordreich: Menasche frisst Efrajim, und Efrajim frisst Menasche (9,20).
@@ -53,7 +53,7 @@ Jetzt spricht Gott selbst, bis V. 4.
 **3 „Ausgeleert wird Ägyptens Geist in ihm, und seinen Plan mache ich wirr. Dann fragen sie die Götzen und die Beschwörer, die Totengeister und die Wahrsager.“**
 - *Ein Wort wie eine leere Flasche:* *We-nawka* (וְנָבְקָה) kommt von „ausleeren“. Daʿat Mikra hört darin das Glucksen einer Flasche, *bak-bak-bak*, wenn der letzte Wein herausläuft. Daher heißt der Krug auch *bakbuk* (בַקְבֻּק). Mit einem solchen Krug und diesem Verb kündigt Jirmejahu Jerusalem das Unglück an (Jer 19,1.7).
 - *Welcher Geist läuft aus?*
-  - Der Verstand: So Raschi, Radak und Daʿat Mikra. Ihnen fällt nichts mehr ein.
+  - Der Verstand: So Daʿat Mikra. Ihnen fällt nichts mehr ein.
   - Das Leben: So Olam ha-Tanach. Ägypten gleicht einem Menschen, der seinen Geist aushaucht.
 - *Den Plan „verschlucken“:* *Awalea* (אֲבַלֵּעַ) klingt nach „verschlingen“, heißt hier aber „ich verwirre“. Dasselbe Verb beschreibt Betrunkene, *niwleu* (נִבְלְעוּ, 28,7), und Seeleute im Sturm: Sie wanken wie Betrunkene, und all ihre Weisheit „verwirrt sich“, *titballa* (תִּתְבַּלָּע, Ps 107,27; Olam ha-Tanach). In V. 14 wird daraus ein ganzes Bild.
 - *Wen fragen sie?* Vier Adressen, eine nach der anderen. So groß ist die Not (Daʿat Mikra).
@@ -64,19 +64,19 @@ Jetzt spricht Gott selbst, bis V. 4.
 
 **4 „Und ich liefere Ägypten aus in die Hand eines harten Herrn, ein starker König wird über sie herrschen.“ Spruch des Herrn, des Ewigen der Heerscharen.**
 - *Wer ist der wahre Herr?* Der Vers stellt zwei Herren einander gegenüber: *adonim kasche* (אֲדֹנִים קָשֶׁה), „ein harter Herr“, und *ha-Adon* (הָאָדוֹן), „der Herr“. Der Tyrann hat das kleine Wort, Gott das große. Alter hört darin einen Angriff: Über Ägyptens Unterdrücker steht noch einer.
-- *Einer oder viele?* *Adonim* (אֲדֹנִים) ist Mehrzahl, „hart“, *kasche* (קָשֶׁה), steht in der Einzahl. Das ist die Mehrzahl der Würde. Gemeint ist ein einzelner Herrscher (Raschi, Daʿat Mikra). Die Septuaginta macht daraus viele harte Herren (κυρίων σκληρῶν) und harte Könige (βασιλεῖς σκληροὶ).
+- *Einer oder viele?* *Adonim* (אֲדֹנִים) ist Mehrzahl, „hart“, *kasche* (קָשֶׁה), steht in der Einzahl. Das ist die Mehrzahl der Würde. Gemeint ist ein einzelner Herrscher (Daʿat Mikra). Die Septuaginta macht daraus viele harte Herren (κυρίων σκληρῶν) und harte Könige (βασιλεῖς σκληροὶ).
 - *Wer ist es?* Die Einleitung nennt die Vorschläge. Olam ha-Tanach gibt zu bedenken, dass der Vers gar nicht von einem Ausländer spricht. Der Sieger im Bürgerkrieg könnte selbst ein Ägypter sein oder aus Kusch kommen.
 - *Ausliefern oder einsperren?* *We-sikkarti* (וְסִכַּרְתִּי) kann beides heißen.
-  - „Ich liefere aus“: So Raschi zuerst, Radak, Luzzatto und Daʿat Mikra, als stünde das ähnliche Verb *sagar* (סָגַר) da. Eine Inschrift des Königs Eschmunazar von Sidon aus dem 5. Jh. v. droht Grabräubern fast genauso: Die Götter sollen sie einem mächtigen König ausliefern, der über sie herrscht (Olam ha-Tanach).
-  - „Ich dämme ein“: So Ibn Esra und Raschi als zweite Möglichkeit. Sie denken an die Quellen der Tiefe, die nach der Flut verschlossen wurden, *wa-jissacheru* (וַיִּסָּכְרוּ, Gen 8,2). Gleich darauf handelt die Rede vom Wasser, das nicht mehr fließt.
+  - „Ich liefere aus“: So Luzzatto und Daʿat Mikra, als stünde das ähnliche Verb *sagar* (סָגַר) da. Eine Inschrift des Königs Eschmunazar von Sidon aus dem 5. Jh. v. droht Grabräubern fast genauso: Die Götter sollen sie einem mächtigen König ausliefern, der über sie herrscht (Olam ha-Tanach).
+  - „Ich dämme ein“: So Ibn Esra. Er denkt an die Quellen der Tiefe, die nach der Flut verschlossen wurden, *wa-jissacheru* (וַיִּסָּכְרוּ, Gen 8,2). Gleich darauf handelt die Rede vom Wasser, das nicht mehr fließt.
 - *Die Rollen sind vertauscht:* Ägypten war in der Erinnerung Israels das Land des harten Dienstes. Jetzt bekommt es selbst einen harten Herrn.
 
 **5–6 Da schwindet das Wasser aus dem Meer, der Strom versiegt und wird trocken. Die Flussarme stinken, seicht und trocken werden Ägyptens Kanäle, Rohr und Schilf verwelken.**
-- *Warum trifft das Ägypten so schwer?* In Ägypten regnet es kaum. Der Nil trat jeden Sommer über die Ufer, und Kanäle leiteten sein Wasser auf die Felder. Ohne ihn ist das Land Wüste. Das wusste schon Raschi. Herodot nannte Ägypten „ein Geschenk des Nils“ (bei Olam ha-Tanach). Alter hört auch ein wenig Neid: In Israel wartete man jedes Jahr bang auf Regen und blickte auf den Nachbarn, der immer Wasser hatte.
+- *Warum trifft das Ägypten so schwer?* In Ägypten regnet es kaum. Der Nil trat jeden Sommer über die Ufer, und Kanäle leiteten sein Wasser auf die Felder. Ohne ihn ist das Land Wüste. Herodot nannte Ägypten „ein Geschenk des Nils“ (bei Olam ha-Tanach). Alter hört auch ein wenig Neid: In Israel wartete man jedes Jahr bang auf Regen und blickte auf den Nachbarn, der immer Wasser hatte.
 - *Ein Gott trocknet aus:* Die Ägypter verehrten den Nil als göttliches Wesen und nannten ihn Hapi. Sie malten ihn als dicken, gut genährten Mann mit einem Tablett voller Gaben (Olam ha-Tanach). Wenn der Nil versiegt, ist also auch einer der „Götzen“ aus V. 1 betroffen.
 - *Wirklich oder als Bild?*
   - Wirklich: So lesen es Daʿat Mikra und Blenkinsopp. Die Nilflut bleibt aus, wie es immer wieder geschah.
-  - Ein Bild für Ägyptens Untergang: So Raschi, Radak und Luzzatto. Der Nil war der ganze Stolz des Landes. Olam ha-Tanach lässt beides gelten.
+  - Ein Bild für Ägyptens Untergang: So Luzzatto. Der Nil war der ganze Stolz des Landes. Olam ha-Tanach lässt beides gelten.
 - *Welches „Meer“?* *Ha-jam* (הַיָּם) hat vier Erklärungen.
   - Der Nil selbst, der bei Hochwasser wie ein Meer aussieht: So Blenkinsopp und Daʿat Mikra als eine Möglichkeit.
   - Das Schilfmeer: So die andere Möglichkeit bei Daʿat Mikra.
@@ -86,14 +86,14 @@ Jetzt spricht Gott selbst, bis V. 4.
 - *Stinken die Flüsse?* *We-heesnichu* (וְהֶאֶזְנִיחוּ) kommt nur hier vor.
   - „Sie stinken“: So Luzzatto, Blenkinsopp und Olam ha-Tanach nach dem Arabischen. Auch bei der ersten Plage stank der Nil (Ex 7,21).
   - „Sie werden verlassen“: So Ibn Esra und Daʿat Mikra, ähnlich Alter. Keine Schiffe und keine Fische sind mehr darin.
-- *Wer ist* mazor *(מָצוֹר)?* Ein seltener dichterischer Name für Ägypten, sonst *Mizrajim* (מִצְרַיִם). Man hört darin auch „Belagerung“. Darum denken Raschi und Ibn Esra an Wassergräben, die eine Stadt schützen sollten.
+- *Wer ist* mazor *(מָצוֹר)?* Ein seltener dichterischer Name für Ägypten, sonst *Mizrajim* (מִצְרַיִם). Man hört darin auch „Belagerung“. Darum denkt Ibn Esra an Wassergräben, die eine Stadt schützen sollten.
 - *Eine Kette von Verben:* Stinken, seicht werden, austrocknen, verwelken: *we-heesnichu* (וְהֶאֶזְנִיחוּ), *dalelu* (דָּלֲלוּ), *we-charewu* (וְחָרְבוּ), *kamelu* (קָמֵלוּ). Es geht Schritt für Schritt, vom fließenden Wasser bis zum toten Halm.
 
 **7 Kahl liegt es am Nil, am Ufer des Nils, und alles, was am Nil gesät ist, verdorrt, verweht und ist nicht mehr.**
 - *Dreimal der Name:* *Jeor* (יְאוֹר), der Nil, steht dreimal in diesem kurzen Vers. Alles hängt an ihm, und darum ist nun alles fort.
 - *Was heißt* arot *(עָרוֹת)?* Auch dieses Wort gibt es nur hier.
   - Nackter Boden: So Luzzatto, Daʿat Mikra und Olam ha-Tanach. Wenn die Pflanzen sterben, liegt die Erde bloß.
-  - Frisches Grün: So Raschi und Radak. Selbst die saftigsten Pflanzen direkt am Ufer vertrocknen. Auch die Septuaginta denkt an grünes Riedgras (τὸ ἄχι τὸ χλωρὸν).
+  - Frisches Grün: So Raschi. Selbst die saftigsten Pflanzen direkt am Ufer vertrocknen. Auch die Septuaginta denkt an grünes Riedgras (τὸ ἄχι τὸ χλωρὸν).
 - *Drei Schläge zum Schluss:* *Jiwasch niddaf we-enennu* (יִיבַשׁ נִדַּף וְאֵינֶנּוּ), „es verdorrt, es verweht, es ist weg“. Die ersten beiden Wörter reimen sich fast, vielleicht mit Absicht (Daʿat Mikra). Zuerst fehlt das Wasser, dann kommt der Wind, dann bleibt nichts.
 - *Am Rand oder im Fluss?* *Al pi jeor* (עַל־פִּי יְאוֹר) heißt wörtlich „am Mund des Nils“. Meist versteht man das Ufer. Ein Schüler Luzzattos dachte weiter: Selbst wenn man im leeren Flussbett säen würde, ginge nichts auf.
 
@@ -107,24 +107,23 @@ Nach den Pflanzen kommen die Menschen. Der Prophet geht von Beruf zu Beruf und s
 **9 Beschämt stehen die Leute, die Flachs verarbeiten, die Kämmerinnen und die Weber feiner weißer Stoffe.**
 - *Warum gerade die Leinenmacher?* Leinen aus Ägypten war weltberühmt. Flachs braucht viel Wasser, auf dem Feld und beim Verarbeiten. Man muss ihn waschen, bleichen, kämmen, spinnen und weben (Olam ha-Tanach). Ein Schüler Luzzattos bemerkte: Selbst wer noch Flachs vom Vorjahr hatte, konnte ohne Wasser nichts damit anfangen.
 - *Warum „beschämt“?* *U-woschu* (וּבֹשׁוּ) heißt: Ihre Hoffnung hat sie getäuscht. Sie hatten mit Arbeit und Lohn gerechnet (Luzzatto, Daʿat Mikra).
-- *Gekämmter Flachs oder Frauen, die kämmen?* *Serikot* (שְׂרִיקוֹת) kann den „gekämmten“ Flachs meinen (Raschi, Radak) oder die Arbeiter, die ihn kämmen (Luzzatto). Olam ha-Tanach nennt die Deutung auf Frauen.
+- *Gekämmter Flachs oder Frauen, die kämmen?* *Serikot* (שְׂרִיקוֹת) kann den „gekämmten“ Flachs meinen (Raschi) oder die Arbeiter, die ihn kämmen (Luzzatto). Olam ha-Tanach nennt die Deutung auf Frauen.
 - *Weiße Stoffe oder weiße Gesichter?* *Choraj* (חוֹרָי) hat drei Erklärungen.
   - Feiner weißer Stoff: So Ibn Esra und Daʿat Mikra. *Chur* (חוּר) heißt das weiße Leinen im Buch Ester (Est 1,6).
-  - Netze voller Löcher: So Raschi und Radak, von *chor* (חֹר), „Loch“. Dann gehören die Weber noch zu den Fischern aus V. 8.
+  - Netze voller Löcher: So Raschi, von *chor* (חֹר), „Loch“. Dann gehören die Weber noch zu den Fischern aus V. 8.
   - „Sie werden blass“: So Luzzatto, Alter und Blenkinsopp. Dann erbleichen die Weber, die sonst Stoffe bleichen. Luzzatto fand das durch genaues Hinsehen: In diesen Versen hat jeder Halbsatz sein eigenes Verb, nur hier fehlte es. Er verweist auf 29,22, wo „sich schämen“ und „blass werden“ nebeneinanderstehen. Die große Jesajarolle, die er noch nicht kennen konnte, hat tatsächlich ein Verb: *choru* (חורו), „sie wurden weiß“.
 
 **10 Zerschlagen sind die Stützen des Landes, und allen, die um Lohn arbeiten, ist die Seele trüb.**
 Dieser Vers gehört zu den dunkelsten des Kapitels. Fast jedes Wort lässt sich anders verstehen.
 - *Wer oder was sind die „Stützen“?* *Schatoteha* (שָׁתֹתֶיהָ).
   - Die Fundamente der Häuser und Mauern: So Daʿat Mikra.
-  - Die Fischernetze: So Radak.
   - Die Vornehmen, die das Volk tragen: So Luzzatto. Dann nennt der Vers Hoch und Niedrig: Oben brechen die Fürsten, unten verzweifeln die Tagelöhner.
   - Die Weber: So die Septuaginta (οἱ διαζόμενοι), das Targum und Blenkinsopp, nach dem Wort für die Kettfäden am Webstuhl. Dann geht die Reihe der Berufe weiter.
 - *Wer sind* osse secher *(עֹשֵׂי שֶׂכֶר)?*
   - Tagelöhner: So Luzzatto, von *sachar* (שָׂכָר), „Lohn“.
-  - Leute, die Dämme bauen: So Raschi, Radak, Daʿat Mikra und Alter. Ohne Wasser sind Dämme und Fischteiche sinnlos.
+  - Leute, die Dämme bauen: So Daʿat Mikra und Alter. Ohne Wasser sind Dämme und Fischteiche sinnlos.
   - Bierbrauer: So die Septuaginta, von *schechar* (שֵׁכָר), „Rauschtrank“. Sie nennt sogar den Namen des ägyptischen Bieres, *zythos* (ζῦθον). Blenkinsopp folgt ihr, und Luzzatto findet das gut möglich.
-- *„Trüb“ oder „Teich“?* *Agme nafesch* (אַגְמֵי־נָפֶשׁ) heißt wohl „betrübten Herzens“, wie bei Ijob, dessen Seele um den Armen „betrübt war“, *agema* (עָגְמָה, Ijob 30,25). Raschi und Ibn Esra hören das Wort für „Teich“ und denken an stille Becken voller Fische. Vielleicht wählte der Dichter die seltene Schreibung, weil beides mitklingt: Die Teiche sind leer, und die Herzen sind schwer.
+- *„Trüb“ oder „Teich“?* *Agme nafesch* (אַגְמֵי־נָפֶשׁ) heißt wohl „betrübten Herzens“, wie bei Ijob, dessen Seele um den Armen „betrübt war“, *agema* (עָגְמָה, Ijob 30,25). Ibn Esra hört das Wort für „Teich“ und denkt an stille Becken voller Fische. Vielleicht wählte der Dichter die seltene Schreibung, weil beides mitklingt: Die Teiche sind leer, und die Herzen sind schwer.
 
 **11 Nichts als Toren sind die Fürsten von Zoan! Die weisesten Ratgeber Pharaos: ein dummer Rat. Wie könnt ihr zu Pharao sagen: „Ein Sohn von Weisen bin ich, ein Sohn uralter Könige“?**
 - *Was ist Zoan?* Eine große Stadt im Osten des Nildeltas, griechisch Tanis. Zu Jeschajahus Zeit war sie Königssitz (Daʿat Mikra). Für Leute aus Jehuda lag sie am nächsten. Dorthin reisten auch die Gesandten, die später um Hilfe baten (30,4).
@@ -132,7 +131,7 @@ Dieser Vers gehört zu den dunkelsten des Kapitels. Fast jedes Wort lässt sich 
   - Wie zu Josefs Zeit: Schon damals ließ Pharao „alle seine Weisen“ rufen, *chachameha* (חֲכָמֶיהָ, Gen 41,8), und keiner konnte helfen. Es war ein Hebräer, der ihm sagte, was Gott vorhat (Olam ha-Tanach, Daʿat Mikra).
 - *Wer prahlt hier?*
   - Der Ratgeber: So Ibn Esra und Daʿat Mikra. Er rühmt sich seiner Herkunft, von Weisen und von alten Königen. In Ägypten galt Weisheit als Besitz vornehmer Familien.
-  - Der Ratgeber schmeichelt: So Raschi und Luzzatto nach dem Targum. „Ich stamme von Weisen, und du, Pharao, von uralten Königen.“ Das ist ein kleines Theaterstück bei Hof.
+  - Der Ratgeber schmeichelt: So Luzzatto nach dem Targum. „Ich stamme von Weisen, und du, Pharao, von uralten Königen.“ Das ist ein kleines Theaterstück bei Hof.
   - Pharao: So Radak. Er plappert nach, was die Weisen ihm vorsagen.
 - *Was hilft ein Stammbaum?* Wer klug ist, muss es jetzt zeigen. Der Ruhm der Großväter löst keine Krise. Das ist der Stich in der Frage: „*Wie* könnt ihr sagen …?“, *ech* (אֵיךְ).
 
@@ -161,7 +160,7 @@ Dieser Vers gehört zu den dunkelsten des Kapitels. Fast jedes Wort lässt sich 
 
 **15 Ägypten gelingt kein Werk mehr, das Kopf oder Schwanz vollbringt, Palmwedel oder Binse.**
 - *Wer sind Kopf und Schwanz?* Mit genau diesen Worten beschrieb der Prophet Israels Untergang (9,13): *rosch we-sanaw kippa we-agmon* (רֹאשׁ וְזָנָב כִּפָּה וְאַגְמוֹן). Zu den Bildern siehe dort.
-  - Alle, hoch und niedrig: So Radak, Daʿat Mikra und Olam ha-Tanach. Weder der Minister noch der kleine Beamte bekommt etwas zustande.
+  - Alle, hoch und niedrig: So Daʿat Mikra und Olam ha-Tanach. Weder der Minister noch der kleine Beamte bekommt etwas zustande.
   - Durch und durch: So Alter. Der Kopf und der Schwanz gehören zum Tier, der Wedel und die Binse zur Pflanze. Es heißt einfach: gar nichts.
   - Nichts Ganzes: So Luzzatto. Was Ägypten auch anfängt, es wird nichts daraus, das Hand und Fuß hätte.
   - Sterndeuter: So Raschi in einer von zwei Erklärungen. „Kopf“ und „Schwanz“ sind Namen von Sternbildern, mit denen die Magier rechneten.
@@ -174,7 +173,7 @@ Von hier an steht fünfmal am Anfang eines neuen Stücks *ba-jom ha-hu* (בַּ�
 
 **17 Das Land Jehuda wird für Ägypten zum Schrecken. Sooft man es ihm gegenüber erwähnt, fährt es zusammen, wegen des Plans, den der Ewige der Heerscharen gegen es gefasst hat.**
 - *Das große Ägypten hat Angst vor dem kleinen Jehuda?* Das verblüfft.
-  - Wegen Sanheribs Niederlage: So Raschi und Radak. Vor Jerusalem starb Assyriens Heer, ohne dass ein Mensch gekämpft hätte. Als Ägypten davon hört, weiß es: In diesem Land wohnt Gott.
+  - Wegen Sanheribs Niederlage: So Raschi. Vor Jerusalem starb Assyriens Heer, ohne dass ein Mensch gekämpft hätte. Als Ägypten davon hört, weiß es: In diesem Land wohnt Gott.
   - Wegen Persien: So Luzzatto. Als Kambyses Ägypten eroberte, lebte Jehuda schon in Ruhe unter den Persern. Die geschlagenen Ägypter fürchteten sogar diesen kleinen Nachbarn.
   - Wegen Gott, der dort wohnt: So Ibn Esra und Daʿat Mikra. Der Name des Landes erinnert an seinen Gott. Vor Jehudas Soldaten fürchtet sich niemand.
   - Ein Wunschtraum: So Alter. Er kennt keine Zeit, in der Ägypten vor Jehuda gezittert hätte.
@@ -185,7 +184,7 @@ Von hier an steht fünfmal am Anfang eines neuen Stücks *ba-jom ha-hu* (בַּ�
 Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִיר בְּעִיר). Jetzt schließen sich fünf Städte, *arim* (עָרִים), in einer Sprache zusammen (nach Daʿat Mikra).
 - *Was ist die „Sprache Kanaans“?* *Sefat Kenaan* (שְׂפַת כְּנַעַן) ist Hebräisch. So sagten es die Völker ringsum, denn in Tyrus und Sidon sprach man fast dasselbe. Ibn Esra lernt aus dem Vers, dass auch die Kanaaniter diese Sprache hatten. Im Tanach hat Hebräisch keinen festen eigenen Namen (Daʿat Mikra).
 - *Wer spricht sie?*
-  - Ägypter: So Raschi, Radak und Daʿat Mikra. Sie wollen zu Gott beten und lernen dafür die Sprache seines Volkes. Radak findet das Wort „Kanaan“ sinnvoll: Ägypten und Kanaan waren Brüder, Söhne Chams. Ägypten kommt also zu Verwandten zurück.
+  - Ägypter: So Daʿat Mikra. Sie wollen zu Gott beten und lernen dafür die Sprache seines Volkes. Radak findet das Wort „Kanaan“ sinnvoll: Ägypten und Kanaan waren Brüder, Söhne Chams. Ägypten kommt also zu Verwandten zurück.
   - Juden, die in Ägypten leben: So Olam ha-Tanach und Blenkinsopp. Jirmejahu nennt solche Orte: Migdol, Tachpanches, Nof und das Land Patros (Jer 44,1).
 - *Warum fünf?*
   - Ein kleiner Anfang: So Daʿat Mikra. Zuerst sind es nur ein paar Städte, später das ganze Land (V. 21). Welche gemeint waren, wissen wir nicht mehr.
@@ -214,10 +213,10 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
 **20 Das wird Zeichen und Zeuge sein für den Ewigen der Heerscharen im Land Ägypten: Wenn sie zum Ewigen schreien vor ihren Bedrückern, schickt er ihnen einen Retter, der für sie streitet und sie befreit.**
 - *Ein Satz aus dem Buch der Richter:* So ging es dort Israel. Es wurde bedrückt, schrie zum Ewigen, und er ließ einen „Retter“ aufstehen, *moschia* (מוֹשִׁיעַ, Ri 3,9; Blenkinsopp). Und davor schrie Israel in Ägypten unter seinen ägyptischen Bedrückern (Ex 3,7–9). Jetzt schreien die Ägypter, und Gott hört auch sie.
 - *Zeichen für wen?* *Le-ot u-le-ed* (לְאוֹת וּלְעֵד), „zum Zeichen und zum Zeugnis“.
-  - Für die Ägypter: Altar und Stein sagen ihnen: Ihr dürft rufen, und ihr werdet gehört (Radak, Daʿat Mikra).
+  - Für die Ägypter: Altar und Stein sagen ihnen: Ihr dürft rufen, und ihr werdet gehört (Daʿat Mikra).
   - Für Gott: So eine zweite Erklärung bei Daʿat Mikra. Er sieht den Altar und erinnert sich, wie beim Regenbogen nach der Flut.
-- *Wer ist der Retter?* Er bleibt namenlos. Radak denkt an einen Engel. Daʿat Mikra denkt an einen Menschen, der für Ägypten kämpft.
-- *„Ein Großer“ oder „einer, der streitet“?* *Wa-raw* (וָרָב) kann „und groß“ heißen (Ibn Esra, Radak) oder „und er führt ihren Streit“ (Luzzatto, Daʿat Mikra, Olam ha-Tanach nach dem Targum).
+- *Wer ist der Retter?* Er bleibt namenlos. Daʿat Mikra denkt an einen Menschen, der für Ägypten kämpft.
+- *„Ein Großer“ oder „einer, der streitet“?* *Wa-raw* (וָרָב) kann „und groß“ heißen (Ibn Esra) oder „und er führt ihren Streit“ (Luzzatto, Daʿat Mikra, Olam ha-Tanach nach dem Targum).
 - *Eine andere Lesart:* Die große Jesajarolle schreibt *we-jarad* (וירד), „und er kommt herab und befreit sie“. Das klingt wie am Dornbusch, wo Gott herabkam, um Israel aus Ägypten zu retten (Ex 3,8).
 
 **21 So gibt sich der Ewige den Ägyptern zu erkennen, und die Ägypter erkennen den Ewigen an jenem Tag. Sie dienen ihm mit Schlachtopfer und Speiseopfer, geloben dem Ewigen Gelübde und halten sie.**
@@ -237,7 +236,7 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
 - *Warum ist eine Straße so etwas Großes?* Auf diesem Weg zogen sonst Heere, und das Land Israel lag mittendrin. Jetzt gehen dort Leute, die einander besuchen (nach Olam ha-Tanach und Daʿat Mikra).
   - *Mesilla* (מְסִלָּה), die gebahnte Straße, kommt im Buch immer wieder. In 11,16 führt sie Israels Verbannte heim, in 40,3 zieht Gott auf ihr durch die Wüste. Nur hier gehört sie zwei fremden Völkern.
 - *Wem dient Ägypten?* *We-awdu Mizrajim et Aschur* (וְעָבְדוּ מִצְרַיִם אֶת־אַשּׁוּר). Das kleine Wort *et* (אֶת) kann „mit“ heißen oder das Objekt anzeigen.
-  - *Mit* Assyrien dient es Gott: So Radak, Daʿat Mikra, Alter und Blenkinsopp. Dafür spricht der Zusammenhang, denn alles dreht sich um den Dienst des Ewigen.
+  - *Mit* Assyrien dient es Gott: So Daʿat Mikra, Alter und Blenkinsopp. Dafür spricht der Zusammenhang, denn alles dreht sich um den Dienst des Ewigen.
   - Es dient Assyrien: So Ibn Esra, Luzzatto, die Septuaginta (δουλεύσουσιν οἱ αἰγύπτιοι τοῖς ἀσσυρίοις) und das Targum. Dann wäre es ein Friede unter assyrischer Herrschaft. Daʿat Mikra findet das schwer mit den Versen ringsum zu vereinen.
   - Die große Jesajarolle aus Qumran lässt „Ägypten“ hier weg: „und sie dienen mit Assyrien“.
 - *„Kommen“ oder „heiraten“?* „Assyrien kommt nach Ägypten“, *u-wa Aschur be-Mizrajim* (וּבָא־אַשּׁוּר בְּמִצְרַיִם). Luzzatto versteht es als Heirat zwischen den Völkern, wie in 1 Kön 11,2. Er denkt an die griechischen Königshäuser Syriens und Ägyptens nach Alexander, die Krieg führten und dann wieder ihre Kinder verheirateten.
@@ -255,13 +254,13 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
 **25 So segnet der Ewige der Heerscharen und spricht: „Gesegnet sei mein Volk Ägypten, das Werk meiner Hände, Assyrien, und mein Erbe Israel!“**
 - *Steht das wirklich da?* Ja. *Ammi* (עַמִּי), „mein Volk“, sagt Gott sonst zu Israel. „Lass *mein Volk* ziehen!“, hieß es zu Pharao. Jetzt gilt das Wort Ägypten.
 - *Drei Kosenamen:* Alle drei gehören sonst Israel.
-  - „Mein Volk“, *ammi* (עַמִּי), für Ägypten: Es hat Gott öffentlich einen Altar gebaut (Ibn Esra). Es ist umgekehrt und sein Volk geworden (Radak).
+  - „Mein Volk“, *ammi* (עַמִּי), für Ägypten: Es hat Gott öffentlich einen Altar gebaut (Ibn Esra).
   - „Werk meiner Hände“, *maasse jadai* (מַעֲשֵׂה יָדַי), für Assyrien: So heißt Israel in 60,21. Assyrien war „der Stock meines Zorns“ (10,5) und hielt sich für den, der alles selbst gemacht hat (10,13). Jetzt weiß es, wer *es* gemacht hat (vgl. Radak).
   - „Mein Erbe“, *nachalati* (נַחֲלָתִי), für Israel: So nennt es schon Mosche (Dtn 9,29; 32,9). Ein Erbe gibt man nicht her.
 - *Sind nun alle gleich?*
   - Gleich: So Olam ha-Tanach. Das Bild der Zukunft gilt für alle drei in derselben Weise. Es gehört zu den weitesten Aussagen der Propheten überhaupt.
   - Gleich gesegnet, Israel am nächsten: So Ibn Esra, Luzzatto und Daʿat Mikra. Radak sagt: Israel war schon immer Gottes Erbe. Es wird zuletzt genannt, und das Letzte ist das Liebste (Daʿat Mikra).
-- *Viele wollten es nicht glauben:* Das Targum übersetzt: „Gesegnet sei mein Volk, das ich aus Ägypten geführt habe. Weil es sündigte, verbannte ich es nach Assyrien, und jetzt, da es umgekehrt ist, heißt es mein Volk und mein Erbe Israel.“ Ähnlich Raschi. Dann ist nur von Israel die Rede.
+- *Viele wollten es nicht glauben:* Das Targum übersetzt: „Gesegnet sei mein Volk, das ich aus Ägypten geführt habe. Weil es sündigte, verbannte ich es nach Assyrien, und jetzt, da es umgekehrt ist, heißt es mein Volk und mein Erbe Israel.“ Dann ist nur von Israel die Rede.
   - Auch die Septuaginta liest so: „Gesegnet sei mein Volk in Ägypten und in Assyrien“ (εὐλογημένος ὁ λαός μου ὁ ἐν αἰγύπτῳ). Das klingt nach den jüdischen Gemeinden, die dort lebten. Zu ihnen gehörten die Übersetzer selbst (nach Blenkinsopp).
   - Daʿat Mikra zeigt, dass schon die alten Betonungszeichen vielleicht so trennen, und widerspricht trotzdem: Der schlichte Wortlaut meint die Völker. So sagt es auch Zefanja: Alle rufen den Namen des Ewigen an und dienen ihm Schulter an Schulter (Zef 3,9). Und Secharja: Viele Völker „werden mir zum Volk“ (Sach 2,15).
 - *„Das Werk meiner Hände ertrinkt“:* Mit demselben Ausdruck erzählt der Talmud vom Schilfmeer. Als die Ägypter untergingen, wollten die Engel singen. Gott hielt sie auf: „Das Werk meiner Hände, *maasse jadai* (מַעֲשֵׂה יָדַי), ertrinkt im Meer, und ihr wollt singen?“ (Megilla 10b)

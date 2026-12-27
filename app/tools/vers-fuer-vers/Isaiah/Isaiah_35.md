@@ -8,11 +8,11 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 - *Wer kommt hier nach Hause?*
   - Die Verbannten aus Babel: So Luzzatto, Olam ha-Tanach und Beuken. Daʿat Mikra kommt nach dem Platz im Buch und den ähnlichen Worten in Kapitel 41, 43 und 51 zum selben Schluss.
   - Die Vertriebenen aus der Zeit Chiskijahus: So Mosche Ibn Gikatilla (bei Ibn Esra). Als Assyriens Heer gefallen war, konnten sie zurück.
-  - Die Verbannten der langen Zeit nach dem Zweiten Tempel: So Radak und die meisten Ausleger, die Ibn Esra kannte.
+  - Die Verbannten der langen Zeit nach dem Zweiten Tempel: So die meisten Ausleger, die Ibn Esra kannte.
   - Alle nacheinander: So Daʿat Mikra. Zur Zeit des Zweiten Tempels hätte es sich ganz erfüllen können. Aber viele wollten gar nicht heimkehren. Darum wartet das Versprechen noch.
 - *Ist die blühende Wüste wörtlich gemeint?*
-  - Ein Bild für das Volk: So Alter und Raschi (zu V. 6). Israel war ausgetrocknet und lebt wieder auf.
-  - Ein Bild für das Land Israel, das ohne seine Bewohner zur Wüste geworden war: So Ibn Esra, Radak und Luzzatto. Raschi denkt besonders an Jerusalem, das in 64,9 „Wüste“ heißt. Auch Blenkinsopp denkt an das verwüstete Land Jehuda und nicht an den Heimweg.
+  - Ein Bild für das Volk: So Alter. Israel war ausgetrocknet und lebt wieder auf.
+  - Ein Bild für das Land Israel, das ohne seine Bewohner zur Wüste geworden war: So Ibn Esra und Luzzatto. Raschi denkt besonders an Jerusalem, das in 64,9 „Wüste“ heißt. Auch Blenkinsopp denkt an das verwüstete Land Jehuda und nicht an den Heimweg.
   - Die Wüste auf dem Weg: So Daʿat Mikra und Olam ha-Tanach. Zwischen Babel und Israel liegt eine lange trockene Strecke. Wer sie zu Fuß gehen soll, denkt zuerst an Wasser.
   - Beides: Man darf es auch als Bild für die Tora verstehen, die sich in der Welt ausbreitet, sagt Daʿat Mikra. Dadurch wird aber der einfache Sinn nicht aufgehoben. Das Land soll wirklich blühen.
 - *Wie beim Auszug aus Ägypten, nur mehr:* Damals gab es hier und da Wasser aus dem Felsen, und das Volk irrte vierzig Jahre umher. Diesmal ist die ganze Wüste ein Garten, und der Weg ist gerade (Olam ha-Tanach). Von einem neuen Auszug sprechen auch 11,15–16, 43,16–21 und 51,9–11.
@@ -28,24 +28,23 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 - *Welche Blume ist es?* *Ka-chawazelet* (כַּחֲבַצָּלֶת), „wie eine *Chawazelet*“: Das Wort kommt sonst nur im Hohelied vor (Hld 2,1).
   - Die weiße Strandlilie: So Olam ha-Tanach und Daʿat Mikra. Sie blüht im Sand.
   - Die Narzisse: So Luzzatto nach alten Übersetzern.
-  - Die Rose: So Radak. Alter übersetzt ebenso, weil es vertraut klingt, hält die Pflanze aber für ungewiss. Vorgeschlagen werden auch Krokus und Affodill.
+  - Die Rose: So Alter. Er übersetzt so, weil es vertraut klingt, hält die Pflanze aber für ungewiss. Vorgeschlagen werden auch Krokus und Affodill.
 - *Die ganze Steppe eine Blume:* Es heißt nicht, dass hier und da etwas blüht. Die Steppe selbst blüht „*wie* eine Lilie“ (Daʿat Mikra).
 - *Drei Landschaften kommen zurück:* In 33,9 waren der Libanon, der Scharon und der Karmel verwelkt, und der Scharon glich der „Steppe“, *ka-arawa* (כָּעֲרָבָה). Jetzt bekommt die „Steppe“, *arawa* (עֲרָבָה), selbst deren Schönheit (Beuken, Daʿat Mikra).
 - *Woher hat sie ihren Glanz?* Zweimal stehen dieselben zwei Wörter. Der Libanon hat „Herrlichkeit“, *kewod* (כְּבוֹד), und der Karmel „Pracht“, *hadar* (הֲדַר). Dann heißen Gottes eigene Herrlichkeit und Pracht genauso. Die Wüste leuchtet, weil etwas von ihm auf sie fällt (Daʿat Mikra, Beuken).
 - *Wer sind „sie“, die ihn sehen?*
   - Die Wüste selbst: So Luzzatto, Daʿat Mikra und Beuken. Beuken findet das erstaunlich. Sonst sehen nur Menschen Gottes Herrlichkeit. Hier sieht das öde Land sie zuerst.
-  - Die Heimkehrer oder die Bewohner Jerusalems: So Radak und Ibn Esra. Schon das Targum ergänzt „das Haus Israel“ und die Septuaginta „mein Volk“ (ὁ λαός μου).
+  - Die Heimkehrer oder die Bewohner Jerusalems: So Ibn Esra. Schon das Targum ergänzt „das Haus Israel“ und die Septuaginta „mein Volk“ (ὁ λαός μου).
 - *Ein Nachtrag auf der Rolle:* In der großen Jesajarolle fehlte ein Stück von V. 2. Der Schreiber oder jemand nach ihm hat es ergänzt.
 
 **3–4 Macht die schlaffen Hände stark, gebt den wankenden Knien Halt! Sagt denen, deren Herz rast: „Seid stark, fürchtet euch nicht! Seht, euer Gott! Vergeltung kommt, was Gott erstattet. Er selbst kommt und rettet euch.“**
 - *Wer soll wen stärken?* Der Befehl steht in der Mehrzahl, *chasseku* (חַזְּקוּ), „macht stark“.
-  - Die Propheten: So Raschi und als eine Möglichkeit Radak.
   - Die Schüler Jeschajahus: So Daʿat Mikra. Er hatte sie gelehrt, und wenn die Zeit gekommen ist, sollen sie die Trostworte weitersagen. Zum Schülerkreis siehe 8,16.
-  - Jeder, der es kann: So Radak und Luzzatto. Wer noch Kraft hat, soll sie weitergeben.
+  - Jeder, der es kann: So Luzzatto. Wer noch Kraft hat, soll sie weitergeben.
 - *Andere stark machen, selbst stark sein:* Raschi hört genau hin. In V. 3 heißt es *chasseku* (חַזְּקוּ), „macht *andere* stark“. In V. 4 heißt es *chisku* (חִזְקוּ), „seid *selbst* stark“. Zuerst hilft einer dem anderen, dann steht jeder auf eigenen Beinen.
 - *Hände, Knie, Herz:* Wer mutlos ist, spürt es im ganzen Körper. Die Hände, *jadajim rafot* (יָדַיִם רָפוֹת), können nichts mehr halten, die Knie, *u-wirkajim koschlot* (וּבִרְכַּיִם כֹּשְׁלוֹת), tragen nicht mehr. Ibn Esra fügt hinzu: Knie braucht man für den langen Weg.
 - *Was ist ein „eilendes Herz“?* *Le-nimhare lew* (לְנִמְהֲרֵי־לֵב).
-  - Es klopft vor Angst: So Daʿat Mikra, Radak und Olam ha-Tanach.
+  - Es klopft vor Angst: So Daʿat Mikra und Olam ha-Tanach.
   - Es ist ungeduldig: So Raschi. Diese Menschen wollen die Erlösung sofort und leiden daran, dass sie auf sich warten lässt.
   - Es kann nicht glauben, dass so etwas geschieht: So Ibn Esra.
 - *Dieselben Worte an Jehoschua:* „Sei stark und fest“ wurde ihm gesagt, bevor er ins Land zog, *chasak we-emaz* (חֲזַק וֶאֱמָץ, Jos 1,6). Hier kommen beide Verben wieder, *chasseku* (חַזְּקוּ) und *ammezu* (אַמֵּצוּ). Auch jetzt geht es um den Weg ins Land (Beuken).
@@ -55,7 +54,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 **5–6 Dann gehen den Blinden die Augen auf, und die Ohren der Tauben öffnen sich. Dann springt der Lahme wie ein Hirsch, und die Zunge des Stummen jubelt.**
 - *Sind wirklich Blinde und Lahme gemeint?*
   - Ja, sie werden geheilt: So Blenkinsopp und an erster Stelle Daʿat Mikra. Niemand soll zurückbleiben, weil er den Weg nicht schafft.
-  - Das Volk in der Verbannung: So Raschi, Radak und Luzzatto. Es war blind für Gott und stumm, wenn man es beschimpfte. Raschi verweist auf 42,18, wo Israel selbst „blind und taub“ heißt.
+  - Das Volk in der Verbannung: So Luzzatto. Es war blind für Gott und stumm, wenn man es beschimpfte. Raschi verweist auf 42,18, wo Israel selbst „blind und taub“ heißt.
   - Eine Übertreibung: So Olam ha-Tanach. Der Weg ist so leicht, dass sogar die Schwächsten ihn gehen.
 - *Der große Bogen im Buch:* Alles begann mit „Verklebe seine Augen“ (6,10). In 29,18 und 32,3 hieß es: Einmal werden sie wieder sehen. Hier geschieht es (Beuken, Daʿat Mikra). Daʿat Mikra zieht beides zusammen: Der Körper wird geheilt *und* die Einsicht.
 - *Zwei Paare:* Blinde, *iwrim* (עִוְרִים), und Taube, *chereschim* (חֵרְשִׁים), nehmen nichts auf. Lahme, *pisseach* (פִּסֵּחַ), und Stumme, *illem* (אִלֵּם), können nicht antworten. Zuerst können die Menschen also wieder wahrnehmen, was um sie herum geschieht. Dann können sie selbst losgehen und reden (nach Daʿat Mikra).
@@ -67,9 +66,9 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 - *Warum „denn“?* Das Wasser, *majim* (מַיִם), gehört zum Jubel des Stummen: Er singt, weil es fließt. Daʿat Mikra erinnert an das Brunnenlied der Wüstenzeit (Num 21,17). Es könnte aber auch heilendes Wasser sein.
 - *Was ist* scharaw*?* *Ha-scharaw* (הַשָּׁרָב) ist die Gluthitze.
   - Eine Luftspiegelung: So Luzzatto, Blenkinsopp und manche bei Daʿat Mikra. Ein ähnliches Wort hat im Arabischen diesen Sinn. In der Mittagshitze sieht der Sand von fern aus wie ein See. Luzzatto zitiert einen Bericht von Napoleons Soldaten in Ägypten: Nichts macht den Durst so quälend wie dieses Bild von Wasser, das keines ist. Dann verspricht der Vers etwas Großes: Was bisher immer nur Täuschung war, ist diesmal wirklich da.
-  - Der glühende Boden: So Raschi, Radak und Alter.
+  - Der glühende Boden: So Alter.
 - *Schakale oder Schafe?* In dem kurzen Satz ist *riwzah* (רִבְצָהּ), „Lagerplatz“, schwierig.
-  - Der Lagerplatz der Schakale wird zum Sumpf mit Schilf: So Radak und Beuken.
+  - Der Lagerplatz der Schakale wird zum Sumpf mit Schilf: So Beuken.
   - Wo Schakale hausten, lagern jetzt Herden: So Luzzatto und Daʿat Mikra. Das Wort sagt man gern von Schafen und Rindern, die satt daliegen.
 - *Warum gerade Schilf und Binsen?* *Kane wa-gome* (קָנֶה וָגֹמֶא) wachsen nur, wo immer Wasser steht. Raschi verweist auf Ijob 8,11: „Wächst Schilf, wo kein Sumpf ist?“ Beuken denkt an das Delta des Nil.
 - *Derselbe Ort in Kapitel 34:* Dort wurde Edom „Wohnort der Schakale“, *newe tannim* (נְוֵה תַנִּים, 34,13). Hier verlieren sie ihn wieder, *bi-newe tannim* (בִּנְוֵה תַנִּים).
@@ -84,13 +83,12 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Wie zu einem Fest: Olam ha-Tanach denkt an den Weg der Pilger hinauf zum Tempelberg. Blenkinsopp vergleicht die Prozessionsstraße, auf der man in Babel zum Neujahrsfest zog.
 - *Wer ist „der Unreine“?* *Tame* (טָמֵא).
   - Der Feind: So Ibn Esra und Daʿat Mikra. Niemand überfällt die Reisenden.
-  - Der Übeltäter: So Radak.
   - Wer den Tempel nicht betreten dürfte: So Daʿat Mikra als zweite Bedeutung. Der ganze Weg ist schon wie der Tempelberg.
 - *Was ist mit den „Toren“?* *Ewilim* (אֱוִילִים). Der Satz ist sehr knapp. Alter hält ihn für beschädigt.
-  - Auch wer sich nicht auskennt, findet hin: So Raschi, Radak, Luzzatto und Daʿat Mikra. So gerade ist der Weg. Radak betont: Gemeint sind nicht Dumme, sondern Leute, die das Reisen nicht gewohnt sind.
+  - Auch wer sich nicht auskennt, findet hin: So Luzzatto und Daʿat Mikra. So gerade ist der Weg. Radak betont: Gemeint sind nicht Dumme, sondern Leute, die das Reisen nicht gewohnt sind.
   - Toren laufen dort nicht herum: So Beuken und Alter. Dann schließt der Vers sie aus, wie den Unreinen. Beuken denkt an die „törichten“ Fürsten Ägyptens (19,11–13) und an alle, die ihre Rettung dort suchten. Wer nach Ägypten will, ist hier falsch.
   - „Zerstreute“ statt „Toren“: So die Septuaginta (οἱ δὲ διεσπαρμένοι). Die Zerstreuten werden auf dieser Straße gehen und sich nicht verirren. So sagt der Vers schon hier, wer heimkommt.
-- *„Für sie ist er da“:* *We-hu lamo* (וְהוּא־לָמוֹ). Für wen? Raschi und Luzzatto: für die Blinden, Tauben, Lahmen und Stummen aus V. 5–6. Es ist *ihr* Weg.
+- *„Für sie ist er da“:* *We-hu lamo* (וְהוּא־לָמוֹ). Für wen? Luzzatto: für die Blinden, Tauben, Lahmen und Stummen aus V. 5–6. Es ist *ihr* Weg.
 - *Straßen im ganzen Buch:* In 11,16 führt eine Straße aus Assyrien heim, in 19,23 verbindet eine Ägypten und Assyrien, in 40,3 baut man eine für Gott und in 62,10 eine für das Volk. Immer steht dort *mesilla* (מְסִלָּה), hier das verwandte Wort *maslul* (Beuken).
 
 **9 Dort gibt es keinen Löwen, kein reißendes Tier steigt hinauf, keines ist dort zu finden. Dort gehen die Befreiten.**

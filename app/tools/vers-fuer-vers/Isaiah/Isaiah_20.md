@@ -16,7 +16,7 @@ Assyriens Feldherr erobert die Philisterstadt Aschdod (V. 1). In dieser Zeit leg
 **1 In dem Jahr, als der Tartan nach Aschdod kam, gesandt von Sargon, dem König von Assyrien, als er gegen Aschdod kämpfte und es einnahm,**
 - *Wer ist „Tartan“?* *Tartan* (תַּרְתָּן) ist kein Name, sondern ein Titel, assyrisch *turtanu*. So hieß der oberste Feldherr, der zweite Mann nach dem König (Olam ha-Tanach, Kitchen). Auch vor Jerusalem steht später ein Tartan (2 Kön 18,17).
 - *Wer ist Sargon?* *Sargon* (סַרְגוֹן) kommt im ganzen Tanach nur in diesem Vers vor (Kitchen).
-  - Früher kannte man ihn nicht mehr: Radak hält den Namen für einen von acht, die Sanherib nach den Weisen trug (Sanhedrin 94a). Ibn Esra lässt es offen. In der Septuaginta heißt er sogar „Arna“ (αρνα).
+  - Früher kannte man ihn nicht mehr: Die Weisen hielten den Namen für einen von acht, die Sanherib trug (Sanhedrin 94a). Ibn Esra lässt es offen. In der Septuaginta heißt er sogar „Arna“ (αρνα).
   - Luzzatto entschied sich im 19. Jh. für das Richtige: Sargon war ein eigener König zwischen Salmanassar und Sanherib. Er regierte von 722 bis 705 v. und war Sanheribs Vater.
 - *In welchem Jahr war das?* 713, 712 oder 711 v. werden genannt. Kitchen und Olam ha-Tanach bevorzugen 712.
 - *Stimmt es, dass Sargon nicht selbst kam?* In seinen großen Inschriften schreibt der König, er sei voller Zorn persönlich nach Aschdod gezogen. Die assyrische Jahresliste vermerkt aber für 712, dass er „im Land“ blieb. Er baute gerade an seiner neuen Hauptstadt.
@@ -30,16 +30,16 @@ Assyriens Feldherr erobert die Philisterstadt Aschdod (V. 1). In dieser Zeit leg
   - Als Gebet: So Lau und Bin-Nun und Daʿat Mikra. Assyriens Heer stand in Aschdod, nahe bei Jerusalem. Der Prophet bat Gott, dass es an Jehuda vorüberzieht.
   - Als Kleid der Propheten: So Luzzatto. Einfach gekleidet, hoben sie sich von Leuten ab, die dem Luxus nachliefen. Elijahu trug Fell und einen Ledergürtel (2 Kön 1,8), und noch Secharja kennt den „haarigen Mantel“ der Propheten (Sach 13,4).
 - *Ging er wirklich nackt durch Jerusalem?* Darüber wird seit dem Mittelalter gestritten.
-  - Nur in einer prophetischen Vision: So Maimonides, Ibn Esra und Radak. Gott macht seine Propheten nicht zum Gespött, sagt Maimonides, und nur wer schwach im Denken ist, nehme es wörtlich (Führer der Unschlüssigen II, 46). Ibn Esra fragt: Warum sollte ein Prophet wegen Kusch und Ägypten nackt gehen? (zu Hos 1,2)
-  - Er tat es wirklich: So Abarbanel (bei Daʿat Mikra), Luzzatto, Daʿat Mikra, Lau und Bin-Nun. Ein „Zeichen“ muss man sehen können. Wer nur erzählt, er habe geträumt, dass er nackt war, beeindruckt niemanden. Und der Text deutet mit keinem Wort einen Traum an.
+  - Nur in einer prophetischen Vision: So Maimonides und Ibn Esra. Gott macht seine Propheten nicht zum Gespött, sagt Maimonides, und nur wer schwach im Denken ist, nehme es wörtlich (Führer der Unschlüssigen II, 46). Ibn Esra fragt: Warum sollte ein Prophet wegen Kusch und Ägypten nackt gehen? (zu Hos 1,2)
+  - Er tat es wirklich: So Luzzatto, Daʿat Mikra, Lau und Bin-Nun. Ein „Zeichen“ muss man sehen können. Wer nur erzählt, er habe geträumt, dass er nackt war, beeindruckt niemanden. Und der Text deutet mit keinem Wort einen Traum an.
   - Vielleicht nicht vor allen: So eine Überlegung von Olam ha-Tanach. Der Text sagt nirgends, dass die Leute ihn sahen, und erzählt nichts von ihrer Reaktion.
 - *Wie nackt ist „nackt“?* *Arom* (עָרוֹם).
-  - In zerrissenen Kleidern: So das Targum und Raschi. Der Talmud sagt: „nackt“, das sind abgetragene Kleider, „barfuß“, *jachef* (יָחֵף), das sind geflickte Schuhe (Schabbat 114a).
+  - In zerrissenen Kleidern: So das Targum. Der Talmud sagt: „nackt“, das sind abgetragene Kleider, „barfuß“, *jachef* (יָחֵף), das sind geflickte Schuhe (Schabbat 114a).
   - Mit offenem Gewand: So Luzzatto. Ohne Gürtel fiel das Kleid auseinander, und man sah etwas vom Körper. Wäre er ganz unbekleidet gewesen, müsste man nicht eigens sagen, dass auch die Schuhe fehlten.
   - Unklar: So Alter. Wie weit es ging, erfährt man nicht.
 - *Sah man so etwas auch sonst?* Ja, bei Trauernden. Ohne Schuhe und mit zerrissenem Kleid zu gehen, war ein Zeichen der Trauer, und bis heute sitzen Trauernde sieben Tage ohne Schuhe (Olam ha-Tanach). Micha, der zur selben Zeit lebte, sagt über den Untergang von Schomron: „Beraubt und nackt will ich gehen“, *we-arom* (וְעָרוֹם, Mi 1,8; Blenkinsopp). Wer Jeschajahu sah, konnte also an beides denken: an einen Gefangenen und an einen, der um Tote klagt.
 - *Warum nur ein einziges Mal so?* Andere Propheten spielten oft vor, was sie sagen wollten. Jirmejahu zerbrach einen Krug (Jer 19), Jecheskel lag monatelang auf der Seite (Ez 4). Von Jeschajahu wird nur diese eine solche Handlung erzählt (Alter, Olam ha-Tanach). Sonst gab er seinen Kindern Namen, die sprechen (7,3; 8,3). Diesmal ist sein eigener Körper die Botschaft.
-- *Lösen oder umbinden?* *U-fittachta* (וּפִתַּחְתָּ) heißt „öffnen, lösen“. Das Targum und Raschi verstehen das Gegenteil: „Binde den Sack fest um deine Hüften!“ Radak und Daʿat Mikra halten dagegen, dass das Wort dies nicht bedeutet.
+- *Lösen oder umbinden?* *U-fittachta* (וּפִתַּחְתָּ) heißt „öffnen, lösen“. Das Targum versteht das Gegenteil: „Binde den Sack fest um deine Hüften!“ Daʿat Mikra hält dagegen, dass das Wort dies nicht bedeutet.
 
 **3 Da sprach der Ewige: „So wie mein Knecht Jeschajahu nackt und barfuß gegangen ist, drei Jahre lang, als Zeichen und Vorzeichen für Ägypten und für Kusch,**
 - *Drei Jahre lang?* Auch wer die Sache wörtlich nimmt, muss sich das nicht ohne Pause vorstellen.
@@ -67,14 +67,14 @@ Assyriens Feldherr erobert die Philisterstadt Aschdod (V. 1). In dieser Zeit leg
   - Blenkinsopp findet, das Zeichen passe besser in die Jahre 705–701 v. Damals verbündete sich Jehuda wirklich mit Ägypten gegen Sanherib.
 
 **5 Dann erschrecken sie und schämen sich für Kusch, auf das sie geblickt, und für Ägypten, mit dem sie geprahlt haben.**
-- *Wer schämt sich?* Alle, die auf die beiden gebaut haben: Leute in Jehuda (Radak, Luzzatto) oder die Philister, die einen Aufstand nach dem anderen wagten (Olam ha-Tanach).
+- *Wer schämt sich?* Alle, die auf die beiden gebaut haben: Leute in Jehuda (Luzzatto) oder die Philister, die einen Aufstand nach dem anderen wagten (Olam ha-Tanach).
 - *Hoffnung mit den Augen:* *Mabbatam* (מַבָּטָם) ist das, wohin man blickt. Man schaut auf jemanden, von dem man Hilfe erwartet, so wie Diener auf die Hand ihres Herrn (Ps 123,2; Luzzatto). Schon in 17,7 geht es darum, wohin ein Mensch schaut: endlich auf den, der ihn gemacht hat.
 - *Blicken und prahlen:* Zu Kusch gehört „ihr Blick“, zu Ägypten „ihr Ruhm“, *tifartam* (תִּפְאַרְתָּם). Man war stolz auf den berühmten Freund. Umso größer ist die Scham.
 - *Eine andere Lesart:* Die große Jesajarolle hat *miwtacham* (מבטחם), „ihr Vertrauen“, ein einziger Buchstabe mehr. Alter, Blenkinsopp und Olam ha-Tanach halten das für möglich oder besser. „Vertrauen“ ist das große Thema des Propheten. Aber der überlieferte Text hat auch seinen Sinn, denn V. 6 nimmt das Wort „Blick“ gleich wieder auf.
 
 **6 An jenem Tag sagen die Bewohner dieser Küste: „Seht, so steht es um die, auf die wir geblickt haben, zu denen wir um Hilfe geflohen sind, um uns vor dem König von Assyrien zu retten! Wie sollen wir da entkommen?“**
 - *Welche „Insel“ ist das?* *Ha-i* (הָאִי) heißt nicht nur Insel, sondern auch Küstenland.
-  - Das Land Israel: So Raschi, Radak, Luzzatto und Daʿat Mikra. Es liegt am Meer.
+  - Das Land Israel: So Luzzatto und Daʿat Mikra. Es liegt am Meer.
   - Das Land der Philister mit Aschdod: So Olam ha-Tanach.
 - *Ein Schluss vom Starken auf den Schwachen:* „Seht, so …“, *hinne cho* (הִנֵּה־כֹה), „und wie …“, *we-ech* (וְאֵיךְ). Wenn schon die Großen nicht standhalten, was wird dann aus uns? So argumentierte auch Mosche: Israel hat nicht auf mich gehört, „und wie“ soll Pharao auf mich hören, *we-ech* (וְאֵיךְ, Ex 6,12; Daʿat Mikra).
 - *Wir, wir, wir:* Der letzte Satz ist voller „wir“. Er beginnt mit „unser Blick“, *mabbatenu* (מַבָּטֵנוּ), und endet mit einem betonten „wir“, *anachnu* (אֲנָחְנוּ; Daʿat Mikra).
