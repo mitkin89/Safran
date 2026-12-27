@@ -4,6 +4,7 @@
 
 - **„Er stieg hinauf“** (waja'al, וַיַּעַל): Von עלה. Das Gegenstück zu „er stieg hinab“ in 12,10.
 - **„In den Negew“** (ha-negba, הַנֶּגְבָּה): Sonst oft „nach Süden“. Von Ägypten aus liegt die Gegend aber im Nordosten. Hier ist also der Landstrich gemeint, nicht die Himmelsrichtung.
+- **Übersetzungen:** Die Himmelsrichtung, „gegen Mittag“: Mendelssohn, Zunz-Bibel. Die Landschaft: Philippson („Mittagsland“), Buber-Rosenzweig („Südstrich“).
 
 **Für Fortgeschrittene**
 
@@ -26,7 +27,8 @@
 
 **Für Anfänger**
 
-- **„Nach seinen Aufbrüchen“** (lemassa'aw, לְמַסָּעָיו): Von נסע, „die Zeltpflöcke herausziehen, aufbrechen“. Gemeint ist: von Lagerplatz zu Lagerplatz.
+- **„Nach seinen Aufbrüchen“** (lemassa'aw, לְמַסָּעָיו): Von נסע, „die Zeltpflöcke herausziehen, aufbrechen“. Gemeint ist: von Lagerplatz zu Lagerplatz. Raschi zur Stelle hört in „*seinen*“ mehr: Awram übernachtete dort, wo er schon auf dem Hinweg übernachtet hatte.
+- **Übersetzungen:** Der *frühere* Weg zurück: Mendelssohn, Hirsch. Einfach „in Zügen“: Philippson, Goldschmidt („in Wandermärschen“).
 - **„Am Anfang“** (batechilla, בַּתְּחִלָּה): Das weist auf 12,8 zurück.
 
 **Für Fortgeschrittene**
@@ -43,6 +45,7 @@
 **Für Fortgeschrittene**
 
 - **„Und Awram rief dort“ oder „wo Awram gerufen hatte“?** Der letzte Satz kann die Erzählung fortführen. Dann betet Awram jetzt von neuem. Er kann auch noch zu „den er früher gemacht hatte“ gehören. Dann erinnert er an 12,8. Für die erste Deutung spricht, dass „Awram“ hier neu genannt wird. **Davon hängt ab, ob Awram nach der Rückkehr betet oder nur an den Ort seines früheren Gebets kommt.**
+- **Übersetzungen:** Awram ruft *jetzt*: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Er *hatte* dort gerufen: Mendelssohn, Zunz-Bibel. Zu „anrufen“ oder „ausrufen“ siehe 12,8.
 
 Schlagworte: Übersetzungsfrage · Wajjiqtol
 
@@ -81,7 +84,8 @@ Schlagworte: Kongruenz · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Der Kenaani und der Perisi *wohnte*“** (joschew, יֹשֵׁב): Zwei Völker, aber das Partizip steht in der Einzahl. Beide werden als eine Bevölkerung gesehen. Der samaritanische Text hat die Mehrzahl.
-- **Warum steht das hier?** Der Satz gleicht 12,6. Er erklärt, warum der Platz knapp ist: Das Land ist schon bewohnt. Zu „damals“ siehe 12,6.
+- **Warum steht das hier?** Der Satz gleicht 12,6. Er erklärt, warum der Platz knapp ist: Das Land ist schon bewohnt. Raschi zur Stelle bezieht den Satz auf den Streit der Hirten: Das Land gehörte Awram damals noch nicht.
+- **Übersetzungen zu „damals“** (as, אָז): „Damals *schon*“: Mendelssohn, Hirsch. „Damals *noch*“: Goldschmidt. Nur „damals“: Philippson, Buber-Rosenzweig, ähnlich die Zunz-Bibel („dazumal“). Zur Frage dahinter siehe 12,6.
 
 ## Genesis 13,8
 
@@ -107,6 +111,7 @@ Schlagworte: Jussiv · Apposition
 **Für Fortgeschrittene**
 
 - **„Wenn nach links, so gehe ich nach rechts“:** Im Wenn-Satz fehlt das Verb. Im Hauptsatz ist die Richtung selbst zum Verb geworden: *emina* (אֵימִנָה) von „rechts“, *asme'ila* (אַשְׂמְאִילָה) von „links“.
+- **Links ist Norden:** Targum Onkelos nennt statt links und rechts gleich „Norden“ und „Süden“. Wer nach Osten blickt, hat den Norden links. So ist „links“ auch in 14,15 gemeint.
 - **„*So* gehe ich“** (wa-, וְאֵימִנָה): Das „und“ vor der Absichtsform eröffnet den Hauptsatz (Joüon S. 609).
 
 Schlagworte: Bedingungssatz · Waw
@@ -121,7 +126,8 @@ Schlagworte: Bedingungssatz · Waw
 **Für Fortgeschrittene**
 
 - **„Bevor der EWIGE verdarb“** (lifnej schachet, לִפְנֵי שַׁחֵת): Piel-Infinitiv nach „vor“. Der Erzähler greift auf Kapitel 19 voraus. Lot weiß davon nichts.
-- **„Bis du nach Zoar kommst“** (bo'acha, בֹּאֲכָה): Wörtlich „dein Kommen“. Das heißt: „wenn man nach Zoar kommt“. Der Ausdruck steht gleich hinter „wie das Land Mizrajim“. Zoar liegt aber am Toten Meer. Er gehört also zur Jordanebene, nicht zu Mizrajim.
+- **„Bis du nach Zoar kommst“** (bo'acha, בֹּאֲכָה): Wörtlich „dein Kommen“. Das heißt: „wenn man nach Zoar kommt“. Der Ausdruck steht gleich hinter „wie das Land Mizrajim“. Zoar liegt aber am Toten Meer. Er gehört also zur Jordanebene, nicht zu Mizrajim. Die Peschitta löst die Schwierigkeit anders. Sie hat „Zoan“ (צען) statt „Zoar“ (צער). Zoan ist eine Stadt in Ägypten (Numeri 13,22).
+- **Übersetzungen:** Die Ebene reicht „bis“ Zoar: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Lots *Blick* geht „in der Richtung nach Zoar“: Goldschmidt.
 - **Zwei Vergleiche:** „Wie der Garten des EWIGEN“ erinnert an Eden, das mit seinem Strom ebenfalls „bewässert“ war (2,10). „Wie Mizrajim“ erinnert an das Land, aus dem beide eben kommen.
 
 Schlagworte: Vorausblick · Infinitiv
@@ -136,7 +142,8 @@ Schlagworte: Vorausblick · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Bruder“ wörtlich genommen:** Die Wendung ist ganz gewöhnlich. Nach „wir sind Brüder“ in Vers 8 hört man das Wort aber noch einmal: Die Brüder trennen sich.
-- **„Nach Osten“** (mi-kedem, מִקֶּדֶם): Der Form nach „von Osten“. Von Bet-El aus liegt der Jordan im Osten, also muss die Richtung gemeint sein (Merwe S. 363). Siehe auch 11,2.
+- **„Nach Osten“** (mi-kedem, מִקֶּדֶם): Der Form nach „von Osten“. Von Bet-El aus liegt der Jordan im Osten. Darum versteht man meist die Richtung (Merwe S. 363). Raschi zur Stelle bleibt beim Wortlaut: Lot zog von Awram fort, von Osten nach Westen. Siehe auch 11,2.
+- **Übersetzungen:** „Nach Osten“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Von* Osten“: Hirsch, ebenso HALOT. „Zuerst“: Targum Onkelos. *Kedem* heißt auch „Vorzeit, früher“.
 
 Schlagworte: Gegenseitigkeit · min
 
@@ -144,12 +151,13 @@ Schlagworte: Gegenseitigkeit · min
 
 **Für Anfänger**
 
-- **„Er zeltete“** (waje'ehal, וַיֶּאֱהַל): Ein Verb, das aus „Zelt“ (ohel) gebildet ist. Der Kal steht im Tanach nur hier und in Vers 18, einmal für Lot, einmal für Awram.
+- **„Er zeltete“** (waje'ehal, וַיֶּאֱהַל): Ein Verb, das aus „Zelt“ (ohel) gebildet ist. Der Kal steht im Tanach nur hier und in Vers 18, einmal für Lot, einmal für Awram. Auch die Masora zählt „zweimal“ (Vatikan, hebr. Hs. 14).
 
 **Für Fortgeschrittene**
 
 - **„*Awram* wohnte …, und *Lot* wohnte …“:** Beide Namen stehen vor dem Verb. So werden zwei Personen verglichen, nicht zwei Ereignisse gereiht (Waltke S. 129).
-- **„Bis Sedom“** (ad, עַד־סְדֹם): Er zieht mit seinen Zelten bis an die Stadt heran. In 19,1 sitzt er in ihrem Tor.
+- **Ein seltenes Verb, verschieden gedeutet:** HALOT nennt neben „zelten“ den Vorschlag „Weiderechte erhalten“. In der Peschitta steht „er nahm in Besitz bis Sedom“.
+- **„Bis Sedom“** (ad, עַד־סְדֹם): Er zieht mit seinen Zelten bis an die Stadt heran. HALOT erwägt für *ad* hier auch „nahe bei“. In 19,1 sitzt er in ihrem Tor.
 
 Schlagworte: Gegenüberstellung
 
@@ -157,7 +165,7 @@ Schlagworte: Gegenüberstellung
 
 **Für Anfänger**
 
-- **„Böse und Sünder“** (ra'im wechatta'im, רָעִים וְחַטָּאִים): *Chatta* bezeichnet jemanden, der immer wieder sündigt, nicht nur einmal.
+- **„Böse und Sünder“** (ra'im wechatta'im, רָעִים וְחַטָּאִים): *Chatta* bezeichnet jemanden, der immer wieder sündigt, nicht nur einmal. Warum stehen zwei Wörter? Targum Onkelos unterscheidet: böse mit ihrem Geld, schuldig mit ihrem Körper. Raschi zur Stelle verteilt es umgekehrt: „böse“ mit dem Körper, „Sünder“ mit dem Geld.
 
 **Für Fortgeschrittene**
 
@@ -203,7 +211,8 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„*So dass*, wenn jemand zählen könnte“** (ascher im, אֲשֶׁר אִם): *Ascher* leitet hier die Folge ein (Joüon S. 598).
-- **Eine unmögliche Bedingung:** *Im* steht sonst eher für das, was sein kann. Hier ist gemeint: Niemand kann es (Gesenius-Wörterbuch).
+- **Eine unmögliche Bedingung:** *Im* steht sonst eher für das, was sein kann. Hier ist gemeint: Niemand kann es.
+- **Übersetzungen:** Die Unmöglichkeit hörbar gemacht, „vermöchte“: Philippson, Buber-Rosenzweig. Offen, „wenn jemand kann“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
 - **„Zählen“ und „gezählt werden“** (limnot, לִמְנוֹת; jimmane, יִמָּנֶה): Kal und Nifal desselben Verbs in einem Satz.
 
 Schlagworte: Bedingungssatz · Bildsprache
@@ -225,11 +234,12 @@ Schlagworte: Hitpael · Imperativ
 
 **Für Anfänger**
 
-- **„Bei den Bäumen Mamres“** (be'elonej mamre, בְּאֵלֹנֵי מַמְרֵא): *Elon* wie in 12,6, hier in der Mehrzahl. *Be-* heißt nicht „in“, sondern „bei“ (Gesenius-Wörterbuch). In 14,13 ist Mamre der Name eines Mannes.
+- **„Bei den Bäumen Mamres“** (be'elonej mamre, בְּאֵלֹנֵי מַמְרֵא): *Elon* wie in 12,6, hier in der Mehrzahl. *Be-* heißt hier eher „bei“ als „in“. In 14,13 ist Mamre der Name eines Mannes.
 
 **Für Fortgeschrittene**
 
-- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“ (Gesenius-Wörterbuch).
+- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“.
+- **Übersetzungen:** Ein „Hain“: Mendelssohn, Philippson, Hirsch. Einzelne Bäume: Zunz-Bibel, Goldschmidt („Terebinthen“), Buber-Rosenzweig („Steineichen“). „Ebenen“: Targum Onkelos.
 - **Der dritte Altar:** Nach 12,7 und 12,8 baut Awram hier wieder einen. Zuerst zeltet er, dann wohnt er, dann baut er dem EWIGEN einen Altar. Die Reihe der Verben schließt den Weg ab, der in 12,1 mit „Geh!“ begann.
 
 Schlagworte: Textvarianten

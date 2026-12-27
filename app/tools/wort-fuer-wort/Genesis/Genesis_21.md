@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Er nahm sich Saras an“** (pakad, פָּקַד): Das Verb hat viele Bedeutungen: „nach jemandem sehen, mustern, beauftragen“. Von Gott gesagt heißt es oft: Er sieht nach jemandem und handelt.
+- **„Er nahm sich Saras an“** (pakad, פָּקַד): Das Verb hat viele Bedeutungen: „nach jemandem sehen, mustern, beauftragen“. Von Gott gesagt heißt es oft: Er sieht nach jemandem und handelt. So auch bei Channa, der Mutter Schmuels, in 1 Samuel 2,21.
 
 **Für Fortgeschrittene**
 
@@ -20,7 +20,8 @@ Schlagworte: Parallelismus
 
 **Für Fortgeschrittene**
 
-- **„Von der er geredet hatte“ oder „mit ihm“?** (oto, אֹתוֹ): Die Vokale sagen *oto*, „ihn“, und das ist der Zeitpunkt: „die Zeit, die Gott genannt hatte“ (Gesenius-Wörterbuch). „Mit ihm“ wäre *itto*, mit denselben Buchstaben (siehe Karte „Das Objektzeichen et“).
+- **„Von der er geredet hatte“ oder „mit ihm“?** (oto, אֹתוֹ): Die Vokale sagen *oto*, „ihn“, und das ist der Zeitpunkt: „die Zeit, die Gott genannt hatte“. „Mit ihm“ wäre *itto*, mit denselben Buchstaben (siehe Karte „Das Objektzeichen et“). So las die Peschitta. Die Masora warnt davor: „Einmalig, und die übrigen sind *itto*“ (Berlin, Ms. or. quart. 9). Wo Gott sonst in Genesis mit diesem Verb und diesen Buchstaben redet, zum Beispiel in 17,3 und 35,15, heißt es wirklich „mit ihm“.
+- **Übersetzungen:** Gott nennt *die Zeit*: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch. Gott sagt sie *ihm*, Awraham: Philippson, Goldschmidt, Buber-Rosenzweig.
 
 ## Genesis 21,3
 
@@ -66,21 +67,23 @@ Schlagworte: Passiv · et
 
 **Für Fortgeschrittene**
 
-- **„Wird *mit* mir lachen“ oder „*über* mich“?** (jizchak li, יִצְחַק־לִי): Das *le-* sagt nur, dass das Lachen Sara gilt. Das Gesenius-Wörterbuch versteht „über jemanden lachen“. Der Anfang des Verses lässt eher an Mitfreude denken. **Davon hängt ab, ob Sara von Freude spricht oder von Spott.**
-- **„Er wird lachen“** klingt genau wie der Name ihres Sohnes.
+- **„Wird *mit* mir lachen“ oder „*über* mich“?** (jizchak li, יִצְחַק־לִי): Das *le-* sagt nur, dass das Lachen Sara gilt. HALOT versteht „über jemanden lachen“. Der Anfang des Verses lässt eher an Mitfreude denken. **Davon hängt ab, ob Sara von Freude spricht oder von Spott.**
+- **Übersetzungen:** „Über mich“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt („meiner lacht“), Buber-Rosenzweig, ähnlich Hirsch („lachet mein“). „Sich mit mir freuen“: Peschitta, wohl auch die Septuaginta, ähnlich Targum Onkelos und Raschi zur Stelle.
+- **„Er wird lachen“** klingt fast genau wie der Name ihres Sohnes. Nur ein Vokal ist anders: Der Name hat ein langes a, das Verb hier ein kurzes. Die Masora vermerkt die Form mit kurzem a als „einmalig“ (Berlin, Ms. or. quart. 9).
 
-Schlagworte: Wortspiel · Namen · Übersetzungsfrage
+Schlagworte: Wortspiel · Namen · Übersetzungsfrage · Masora
 
 ## Genesis 21,7
 
 **Für Anfänger**
 
-- **„Wer hätte gesagt?“** (mi millel, מִי מִלֵּל): Ein seltenes Wort für „reden“. Außer hier steht es nur in den Psalmen und bei Ijob.
+- **„Wer hätte gesagt?“** (mi millel, מִי מִלֵּל): Ein seltenes Wort für „reden“. Außer hier steht es nur in den Psalmen und bei Ijob. Raschi zur Stelle hört einen Jubel: „Seht, wer es ist, der sein Versprechen hält!“
 - **„Stillt“** (heinika, הֵינִיקָה): Hifil von „saugen“: saugen lassen.
 
 **Für Fortgeschrittene**
 
 - **Staunende Frage:** Das Perfekt heißt hier „wer *hätte* gesagt …?“ (Gesenius § 106p).
+- **Übersetzungen:** „Wer *hätte* gesagt“, niemand also: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Wer *hat* gesagt“, eine echte Frage: Hirsch. Lob für den, der es zugesagt hat, also für Gott: Mendelssohn, Targum Onkelos.
 - **„Söhne“ in der Mehrzahl** (banim, בָנִים): Sara hat nur einen Sohn. Die Mehrzahl meint die Sache überhaupt: „Kinder stillen“ (Gesenius § 124o).
 
 Schlagworte: Plural · Seltene Wörter
@@ -105,7 +108,9 @@ Schlagworte: Plural · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Spielen oder spotten?** Das Piel kann „scherzen, spielen“ heißen, wie in 19,14, oder etwas Schlechtes meinen. Das Gesenius-Wörterbuch nimmt hier den schlechten Sinn an. Ein Objekt fehlt. Die Septuaginta ergänzt „mit Jizchak, ihrem Sohn“. **Davon hängt ab, ob Sara auf ein Unrecht antwortet oder nur auf ein Spiel.**
+- **Spielen oder spotten?** Das Piel kann „scherzen, spielen“ heißen, wie in 19,14, oder etwas Schlechtes meinen. HALOT nimmt hier „sich lustig machen“ an. Ein Objekt fehlt. Die Septuaginta ergänzt „mit Jizchak, ihrem Sohn“. **Davon hängt ab, ob Sara auf ein Unrecht antwortet oder nur auf ein Spiel.**
+- **Übersetzungen:** Spott: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Scherzen“: Goldschmidt.
+- **Raschi zur Stelle** sucht dasselbe Wort an anderen Orten und findet Schweres: Götzendienst (Exodus 32,6) und Unzucht (39,17). Für Blutvergießen nennt er das verwandte *sachek* in 2 Samuel 2,14.
 - **„Sie sah ihn lachen“:** Nach „sehen“ sagt das Partizip, was die Person gerade tut (Joüon S. 427).
 
 Schlagworte: Übersetzungsfrage · Wortspiel · Textvarianten
@@ -145,6 +150,7 @@ Schlagworte: Stil · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Es sei nicht schlecht in deinen Augen“** (al jera, אַל־יֵרַע): Ein Subjekt fehlt, anders als in Vers 11 (Joüon S. 523). Gott nimmt den Satz des Erzählers auf und verneint ihn.
+- **Übersetzungen:** „Alles, was Sara dir sagt“ gehört zu „höre“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. Es gehört zu „missfalle nicht“ und ist dort das Subjekt: Philippson.
 - **„In Jizchak wird dir Nachkommenschaft genannt“** (jikkare, יִקָּרֵא): Das heißt: Nach Jizchak werden deine Nachkommen benannt. „In Jizchak“ steht betont voran.
 
 ## Genesis 21,13
@@ -168,7 +174,8 @@ Schlagworte: Stil · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Was lag auf Hagars Schulter?** Die Wortfolge ist: Brot und Wasser nahm er, „gab es Hagar, *legte es auf ihre Schulter*, und den Knaben“. Merwe bezieht „legte“ auf Brot und Schlauch (S. 186). Das Gesenius-Wörterbuch meint, das Kind wurde auf die Schulter gesetzt. Dafür muss man die Wörter umstellen. Genau das schlägt Gesenius vor (§ 156g). **Davon hängt ab, ob man sich ein kleines Kind vorstellt.** Nach 17,25 war Jischmael schon mit dreizehn beschnitten worden, vor Jizchaks Geburt.
+- **Was lag auf Hagars Schulter?** Die Wortfolge ist: Brot und Wasser nahm er, „gab es Hagar, *legte es auf ihre Schulter*, und den Knaben“. Merwe bezieht „legte“ auf Brot und Schlauch (S. 186). Gesenius meint, auch das Kind wurde auf die Schulter gesetzt, und stellt dafür die Wörter um (§ 156g). Raschi zur Stelle versteht es ebenso, ohne den Text zu ändern: Jischmael sei krank gewesen und habe nicht laufen können. **Davon hängt ab, ob man sich ein kleines Kind vorstellt.** Nach 17,25 war Jischmael schon mit dreizehn beschnitten worden, vor Jizchaks Geburt.
+- **Übersetzungen:** Auch das Kind liegt auf der Schulter: Mendelssohn, Zunz-Bibel, Goldschmidt. „Legte es auf ihre Schulter“ ist ein Einschub, und das Kind wird Hagar übergeben: Philippson, Buber-Rosenzweig.
 - **„Sie irrte umher“** (watteta, וַתֵּתַע): Dieselbe Wurzel (תעה) gebraucht Awraham in 20,13 von sich selbst.
 
 Schlagworte: Übersetzungsfrage · Wortstellung
@@ -183,7 +190,7 @@ Schlagworte: Übersetzungsfrage · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Unter *einen der* Sträucher“** (achad ha-sichim, אַחַד הַשִּׂיחִם): Gemeint ist einfach „ein Strauch“, irgendeiner (Waltke S. 251).
-- **„Sie warf“** (wattaschlech, וַתַּשְׁלֵךְ): Das Verb heißt „werfen“. Ob es hier „hinlegen“ oder „zurücklassen“ meint, sagt der Text nicht.
+- **„Sie warf“** (wattaschlech, וַתַּשְׁלֵךְ): Das Verb heißt „werfen“. HALOT versteht „fallen lassen“ im Sinn von „aussetzen“. Philippson mildert: „legte sie das Kind“.
 
 ## Genesis 21,16
 
@@ -195,7 +202,8 @@ Schlagworte: Übersetzungsfrage · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Weit weg“** (harchek, הַרְחֵק): Eigentlich ein Infinitiv, „sich entfernend“. Er ist zum Umstandswort geworden (Gesenius § 113h, Joüon S. 397).
-- **„Bogenschussweite“** (ki-mtachawe keschet, כִּמְטַחֲוֵי קֶשֶׁת): Das erste Wort steht nur hier. Es meint wohl die Bogenschützen oder die Weite ihres Schusses (Gesenius-Wörterbuch).
+- **„Bogenschussweite“** (ki-mtachawe keschet, כִּמְטַחֲוֵי קֶשֶׁת): Das erste Wort steht nur hier. HALOT vergleicht ein arabisches Verb für „weit werfen“ und versteht die Weite, die ein Schütze erreicht.
+- **Übersetzungen:** Die Weite: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Die Menschen, „wie Bogenschützen“: Hirsch, ähnlich Buber-Rosenzweig („wie Bogenzieler“).
 - **„Ich will nicht ansehen“** (al er'e, אַל־אֶרְאֶה): Mit *al* in der ersten Person fasst Hagar einen Entschluss (Joüon S. 346, Waltke S. 573).
 
 Schlagworte: Seltene Wörter · Infinitiv
@@ -210,7 +218,7 @@ Schlagworte: Seltene Wörter · Infinitiv
 **Für Fortgeschrittene**
 
 - **„Dort, wo er ist“** (ba-ascher hu scham, בַּאֲשֶׁר הוּא־שָׁם): *Be-* steht direkt vor *ascher*: „in dem (Ort), wo er ist“ (Gesenius § 138e, Joüon S. 563).
-- **Wessen Stimme?** In Vers 16 weint Hagar. Gehört wird die Stimme des Jungen, von der vorher nichts gesagt war.
+- **Wessen Stimme?** In Vers 16 weint Hagar. Gehört wird die Stimme des Jungen, von der vorher nichts gesagt war. In der Septuaginta passt beides zusammen. Dort schreit und weint schon in Vers 16 das *Kind*.
 - **Vom „Kind“ zum „Jungen“:** In den Versen 14 bis 16 steht *jeled*, in den Versen 17 bis 20 *naar*.
 
 Schlagworte: Namen · Wortspiel
@@ -223,7 +231,8 @@ Schlagworte: Namen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Mach deine Hand an ihm fest“** (hachasiki et jadech bo, הַחֲזִיקִי אֶת־יָדֵךְ בּוֹ): Hifil von „stark sein“, hier mit „Hand“ als Objekt. In 19,16 fehlt das Objekt, und das Verb allein heißt „ergreifen“ (Gesenius-Wörterbuch).
+- **„Mach deine Hand an ihm fest“** (hachasiki et jadech bo, הַחֲזִיקִי אֶת־יָדֵךְ בּוֹ): Hifil von „stark sein“, hier mit „Hand“ als Objekt. In 19,16 fehlt das Objekt, und das Verb allein heißt „ergreifen“. HALOT versteht hier „jemanden schützen“.
+- **Übersetzungen:** Anfassen und halten: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Schließe ihn in deine Arme“: Mendelssohn. „Kräftige deine Hand an ihm“: Hirsch.
 - **„Zu einem großen Volk“:** Hagar hört nun selbst die Zusage, die Awraham in Vers 13 bekam. „Groß“ kommt hinzu.
 
 ## Genesis 21,19
@@ -246,7 +255,8 @@ Schlagworte: Namen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Ein Schütze, ein Bogenschütze“** (rowe kaschat, רֹבֶה קַשָּׁת): Beide Wörter stehen in dieser Bedeutung nur hier. Das erste kommt wohl von einer Wurzel für „schießen“. Dann wird es durch das zweite näher erklärt. Es sieht aber aus wie „groß werdend“ (רבה), was zu „er wuchs heran“ passt.
+- **„Ein Schütze, ein Bogenschütze“** (rowe kaschat, רֹבֶה קַשָּׁת): Beide Wörter stehen in dieser Bedeutung nur hier. Das erste kommt wohl von einer Wurzel für „schießen“. Dann wird es durch das zweite näher erklärt. Es sieht aber aus wie „groß werdend“ (רבה), was zu „er wuchs heran“ passt. HALOT nennt noch einen dritten Weg: „junger Bursche“, also ein junger Bogenschütze.
+- **Übersetzungen:** Zwei Wörter für den Schützen: Philippson, Buber-Rosenzweig. „Groß“ im Können, „Meister von Bogenschützen“: Hirsch. Einfach „Bogenschütze“: Mendelssohn, Zunz-Bibel, Goldschmidt. „Er *lernte* den Bogen“: Peschitta.
 
 Schlagworte: Seltene Wörter
 
@@ -285,7 +295,7 @@ Schlagworte: Seltene Wörter
 
 - **„*Wenn* du mich täuschst“** (im tischkor, אִם־תִּשְׁקֹר): Im Schwur heißt „wenn“ so viel wie „dass … nicht“ (Joüon S. 583). Dahinter steht eine Drohung, die nicht ausgesprochen wird: „Wenn du es tust, dann …“ (Merwe S. 487).
 - **„Mein Spross und mein Nachkomme“** (nini, nechdi; נִינִי, נֶכְדִּי): Beide Wörter kommen im Tanach nur dreimal vor, und immer als Paar.
-- **„Täuschen“** (schakar, שׁקר): Im Kal nur hier.
+- **„Täuschen“** (schakar, שׁקר): Im Kal nur hier. Nach HALOT heißt es im Grunde „eine Abmachung brechen“, und gerade diese Stelle zeige es am klarsten. Awimelech denkt also an Vertragstreue und nicht nur an Ehrlichkeit.
 
 Schlagworte: Schwur · Seltene Wörter
 
@@ -311,7 +321,7 @@ Schlagworte: Schwur
 
 **Für Fortgeschrittene**
 
-- **Unerwartete Form:** Nach „er sprach“ würde man die Erzählform erwarten. Hier steht „und“ mit dem Perfekt. Man kann es verstehen als „er stellte ihn *wiederholt* zur Rede“. Sicher ist das nicht.
+- **Unerwartete Form:** Nach „er sprach“ würde man die Erzählform erwarten. Hier steht „und“ mit dem Perfekt. Man kann es verstehen als „er stellte ihn *wiederholt* zur Rede“. Sicher ist das nicht. Hirsch blickt zurück: Awraham „*hatte*“ ihn schon früher zur Rede gestellt.
 
 Schlagworte: Zeitform
 
@@ -331,7 +341,7 @@ Schlagworte: Zeitform
 
 **Für Anfänger**
 
-- **„Sie schlossen einen Bund“** (wajichretu … berit, וַיִּכְרְתוּ … בְּרִית): Wörtlich „sie *schnitten* einen Bund“. Das Gesenius-Wörterbuch erklärt es damit, dass man dabei ein Tier zerteilte.
+- **„Sie schlossen einen Bund“** (wajichretu … berit, וַיִּכְרְתוּ … בְּרִית): Wörtlich „sie *schnitten* einen Bund“. Man erklärt es meist damit, dass beim Bund Tiere zerteilt wurden, wie in 15,10. HALOT nennt auch eine Gegenmeinung: „schneiden“ im Sinn von „entscheiden, festsetzen“.
 
 **Für Fortgeschrittene**
 
@@ -382,7 +392,7 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Sieben oder Schwur?** Der Vers begründet den Namen mit „sie schworen“ (nischbe'u, נִשְׁבְּעוּ). Die sieben Lämmer davor legen auch „Siebenbrunn“ nahe. Der Text lässt beides klingen. In 26,33 wird der Name noch einmal erklärt.
+- **Sieben oder Schwur?** Der Vers begründet den Namen mit „sie schworen“ (nischbe'u, נִשְׁבְּעוּ). Die sieben Lämmer davor legen auch „Siebenbrunn“ nahe. Der Text lässt beides klingen. Buber-Rosenzweig verbinden es: „Brunnen des Sieben-Schwurs“. In 26,33 wird der Name noch einmal erklärt.
 - **„Man nannte“** (kara, קָרָא): Ohne genanntes Subjekt, wie in 19,22.
 
 Schlagworte: Namen · Wortspiel
@@ -404,14 +414,16 @@ Schlagworte: Kongruenz
 **Für Anfänger**
 
 - **„Tamariske“** (eschel, אֶשֶׁל): Ein Baum der trockenen Gegend. Das Wort steht sonst nur noch zweimal, beide Male bei Schaul (1 Samuel 22,6 und 31,13).
+- **Übersetzungen:** „Tamariske“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. Ein „Baum“: Targum Onkelos, Hirsch. Ein „Wald“: Mendelssohn. „Ackerland“: wohl die Septuaginta. Raschi zur Stelle nennt zwei Meinungen aus dem Talmud (Sota 10a): ein Obstgarten für Gäste oder ein Gasthaus.
 - **„Er pflanzte“** (wajita, וַיִּטַּע): Wer, sagt der hebräische Satz nicht. Gemeint ist Awraham. Der samaritanische Text nennt ihn.
 
 **Für Fortgeschrittene**
 
-- **„Gott der Ewigkeit“** (el olam, אֵל עוֹלָם): Zwei Nomen in einer Kette, also „der ewige Gott“. *Olam* meint eine Zeit, deren Ende man nicht sieht.
+- **„Gott der Ewigkeit“** (el olam, אֵל עוֹלָם): Zwei Nomen in einer Kette, also „der ewige Gott“. *Olam* meint eine Zeit, deren Ende man nicht sieht. Dieser Gottesname steht nur hier. Die Masora vermerkt ihn als „einmalig“ (Codex Parma 3289).
 - **„Er rief den Namen des EWIGEN an“** (wajikra … be-schem, וַיִּקְרָא … בְּשֵׁם): Mit *be-* heißt „rufen“ hier „anrufen“, wie in 12,8. In Vers 31 heißt dasselbe Verb „nennen“.
+- **Übersetzungen:** Gebet („rief an“, „betete“): Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson. Verkündigung vor anderen („verkündete“, „rief aus“): Hirsch, Goldschmidt, Buber-Rosenzweig. **Davon hängt ab, ob Awraham hier zu Gott spricht oder zu den Menschen.**
 
-Schlagworte: Gottesname
+Schlagworte: Gottesname · Übersetzungsfrage
 
 ## Genesis 21,34
 

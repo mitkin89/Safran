@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Er brach auf“** (wajisa, וַיִּסַּע): Von *nasa* (נסע), „weiterziehen“. Das Wort gehört zum Leben mit Zelten.
-- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“).
+- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“.
 
 **Für Fortgeschrittene**
 
@@ -19,7 +19,7 @@
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein.
+- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl.
 - **„Jaakow, Jaakow“:** Der doppelte Anruf wie bei Awraham in 22,11 und bei Mosche in Exodus 3,4. Der Erzähler sagt im selben Satz „Jisrael“, Gott ruft den alten Namen.
 
 Schlagworte: Namen · Mehrzahl
@@ -33,7 +33,7 @@ Schlagworte: Namen · Mehrzahl
 
 **Für Fortgeschrittene**
 
-- **„Hinabzuziehen“** (mereda, מֵרְדָה): *Min* mit Infinitiv: „sich fürchten *vor dem* Hinabziehen“. Der gewöhnliche Infinitiv von *jarad* ist *redet*. Die Form *reda* kommt nur hier vor (Gesenius-Wörterbuch, Gesenius § 69m).
+- **„Hinabzuziehen“** (mereda, מֵרְדָה): *Min* mit Infinitiv: „sich fürchten *vor dem* Hinabziehen“. Der gewöhnliche Infinitiv von *jarad* ist *redet*. Die Form *reda* kommt nur hier vor (Gesenius § 69m). Die Masora vermerkt „einmalig“ (Vatikan, hebr. Hs. 14). Der samaritanische Text hat die gewöhnliche Form.
 - **„Ich bin der Gott, der Gott deines Vaters“** (ha-el elohe awicha, הָאֵל אֱלֹהֵי אָבִיךָ): Zwei Wörter für Gott nebeneinander. Das zweite erklärt das erste (Waltke S. 234).
 
 Schlagworte: Infinitiv · Seltene Formen
@@ -49,7 +49,7 @@ Schlagworte: Infinitiv · Seltene Formen
 
 - **„Ja, auch herauf“** (gam alo, גַם־עָלֹה): Ein verstärkender Infinitiv nach dem Verb. Das Verb steht im Hifil („heraufführen“), der Infinitiv im Kal („heraufziehen“). Solche Mischung ist möglich (Joüon S. 396, Waltke S. 582). Waltke übersetzt mit „gewiss“ (S. 586).
 - **Zweimal betontes „ich“** (anochi, אָנֹכִי): Gott selbst geht mit, und er selbst bringt zurück.
-- **„Dich“:** Jaakow kommt nur als Toter zurück. „Dich“ kann seinen Leichnam meinen oder das Volk, das aus ihm wird.
+- **„Dich“:** Jaakow kommt nur als Toter zurück. „Dich“ kann seinen Leichnam meinen oder das Volk, das aus ihm wird. Raschi zur Stelle denkt an das Begräbnis im Land.
 
 Schlagworte: Infinitiv · Gegensatz
 
@@ -57,7 +57,7 @@ Schlagworte: Infinitiv · Gegensatz
 
 **Für Anfänger**
 
-- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten.
+- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“.
 - **„Ihre Kleinen“** (tappam, טַפָּם): *Taf* ist Einzahl und meint alle kleinen Kinder zusammen.
 
 **Für Fortgeschrittene**
@@ -113,7 +113,7 @@ Schlagworte: Namen · Listen
 
 **Für Fortgeschrittene**
 
-- **Andere Namensformen:** Statt *Jemuel* steht in Numeri 26,12 *Nemuel*, statt *Zochar* in 26,13 *Serach* (Gesenius-Wörterbuch).
+- **Andere Namensformen:** Statt *Jemuel* steht in Numeri 26,12 *Nemuel*, statt *Zochar* in 26,13 *Serach*.
 
 ## Genesis 46,11
 
@@ -136,7 +136,7 @@ Schlagworte: Namen · Listen
 
 **Für Fortgeschrittene**
 
-- **„Jow“ oder „Jaschuw“?** (יוֹב): Der samaritanische Text hat *Jaschuw*. So heißt dieser Sohn auch in Numeri 26,24. Im masoretischen Text fehlt ein Schin (ש).
+- **„Jow“ oder „Jaschuw“?** (יוֹב): Der samaritanische Text hat *Jaschuw*, ebenso die Septuaginta. So heißt dieser Sohn auch in Numeri 26,24. Im masoretischen Text fehlt ein Schin (ש).
 
 Schlagworte: Textvarianten
 
@@ -163,7 +163,7 @@ Schlagworte: Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Zifjon“** (צִפְיוֹן): In Numeri 26,15 heißt er *Zefon*. Dort steht statt *Arodi* (אֲרוֹדִי) auch *Arod* (Gesenius-Wörterbuch). Die Endung *-i* kann eine Familie bezeichnen: „der von Arod“.
+- **„Zifjon“** (צִפְיוֹן): In Numeri 26,15 heißt er *Zefon*. Statt *Arodi* (אֲרוֹדִי) steht in 26,17 *Arod*. Die Endung *-i* kann eine Familie bezeichnen: „der von Arod“.
 
 ## Genesis 46,17
 
@@ -199,7 +199,7 @@ Schlagworte: Zahlen
 
 **Für Fortgeschrittene**
 
-- **Passiv mit Objektzeichen:** Wörtlich „es wurde dem Josef geboren … *den* Menasche und *den* Efrajim“. Das *et* bleibt trotz des Passivs (Gesenius-Wörterbuch), wie in 4,18.
+- **Passiv mit Objektzeichen:** Wörtlich „es wurde dem Josef geboren … *den* Menasche und *den* Efrajim“. Das *et* bleibt trotz des Passivs, wie in 4,18.
 - **„On“** (אֹן): Eine Stadt in Unterägypten, wie in 41,45.
 
 Schlagworte: Passiv
@@ -208,7 +208,7 @@ Schlagworte: Passiv
 
 **Für Fortgeschrittene**
 
-- **Zehn Söhne Binjamins:** In Numeri 26,38–40 sieht die Liste anders aus. Dort stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים).
+- **Zehn Söhne Binjamins:** In Numeri 26,38–40 sieht die Liste anders aus. Dort stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים). Naaman und Ard sind in Numeri 26,40 Söhne *Belas*, also Enkel Binjamins. Auch die Septuaginta verteilt die Namen hier schon auf mehrere Generationen.
 
 Schlagworte: Namen
 
@@ -230,7 +230,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Ein anderer Name:** In Numeri 26,42 heißt der Sohn *Schucham* (Gesenius-Wörterbuch). Die Buchstaben Chet und Schin stehen dort umgekehrt.
+- **Ein anderer Name:** In Numeri 26,42 heißt der Sohn *Schucham*. Die Buchstaben Chet und Schin stehen dort umgekehrt.
 
 ## Genesis 46,24
 
@@ -267,8 +267,9 @@ Schlagworte: Kongruenz · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **Der Ton entscheidet:** In Vers 26 liegt er auf der letzten Silbe (*ha-ba'á*). Das ist ein Partizip. Hier liegt er auf der vorletzten (*ha-bá'a*, הַבָּאָה). Das ist ein Perfekt: „die gekommen ist“. Der Artikel steht dann für „die“ im Nebensatz, was selten ist. Das Gesenius-Wörterbuch führt die Form nur auf die spätere Betonung zurück.
+- **Der Ton entscheidet:** In Vers 26 liegt er auf der letzten Silbe (*ha-ba'á*). Das ist ein Partizip. Hier liegt er auf der vorletzten (*ha-bá'a*, הַבָּאָה). Das ist ein Perfekt: „die gekommen ist“. Der Artikel steht dann für „die“ im Nebensatz, was selten ist. Waltke liest auch hier ein Partizip (S. 622). Dann stammt der Unterschied nur aus der Betonung.
 - **Von 66 zu 70:** Zu Josef und seinen zwei Söhnen fehlt noch einer. Man kann Jaakow selbst dazuzählen.
+- **Siebzig oder fünfundsiebzig?** Die Septuaginta zählt 75. Sie nennt in Vers 20 noch Kinder und Enkel von Menasche und Efrajim und kommt so auf neun Nachkommen Josefs. Auch eine Handschrift aus Qumran hat in Exodus 1,5 die Zahl 75.
 
 Schlagworte: Zahlen · Betonung
 
@@ -281,8 +282,9 @@ Schlagworte: Zahlen · Betonung
 
 **Für Fortgeschrittene**
 
-- **„Um zu weisen“** (le-horot, לְהוֹרֹת): Infinitiv Hifil von ירה, „zeigen, unterweisen“. Daher kommt auch das Wort „Tora“. Wer hier wem etwas zeigt, ist nicht gesagt. Das Gesenius-Wörterbuch nennt die Stelle unklar. **Davon hängt ab, ob Jehuda dem Vater den Weg bereiten oder Josef ihm den Weg zeigen soll.**
-- **Samaritanisch** steht „um vor ihm zu *erscheinen*“, von „sehen“. Das passt zu „er erschien ihm“ in Vers 29.
+- **„Um zu weisen“** (le-horot, לְהוֹרֹת): Infinitiv Hifil von ירה, „zeigen, unterweisen“. Daher kommt auch das Wort „Tora“. Wer hier wem etwas zeigt, ist nicht gesagt. **Davon hängt ab, ob Jehuda dem Vater den Weg bereiten oder Josef ihm den Weg zeigen soll.**
+- **Übersetzungen:** *Jehuda* geht voraus und zeigt den Weg: Zunz-Bibel, Goldschmidt. *Josef* soll dem Vater den Ort anweisen: Hirsch, wohl auch Mendelssohn. Jehuda soll ihn *ankündigen*: Philippson. Er soll *Platz schaffen*: Targum Onkelos. Ihm folgt Raschi zur Stelle. „*Weisung* gäbe“: Buber-Rosenzweig. Das passt zum Midrasch bei Raschi: Jehuda sollte ein Lehrhaus einrichten, aus dem Weisung kommt.
+- **Andere Lesart:** Der samaritanische Text hat „um vor ihm zu *erscheinen*“, von „sehen“. So las auch die Peschitta. Das passt zu „er erschien ihm“ in Vers 29.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -297,7 +299,8 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 - **„Er erschien ihm“** (wajera, וַיֵּרָא): Nifal von „sehen“. In der Genesis steht diese Form sonst nur von Gott, zum Beispiel in 12,7 und 17,1.
 - **Wer weint?** Nach „er erschien ihm“ kann „er“ Josef oder Jaakow sein. Raschi zur Stelle denkt an Josef, Ramban zur Stelle an den Vater. **Davon hängt ab, wer wem um den Hals fällt.**
-- **„Immerzu“** (od, עוֹד): Sonst „noch“, hier „lange, anhaltend“ (Gesenius-Wörterbuch).
+- **Übersetzungen zu „er erschien ihm“:** *Josef* zeigt sich dem Vater: Goldschmidt, wie Raschi. Der *Vater* zeigt sich Josef: Zunz-Bibel, Hirsch, ähnlich Philippson, Buber-Rosenzweig.
+- **„Immerzu“** (od, עוֹד): Sonst „noch“, hier „lange, anhaltend“. Hirsch bleibt bei „noch“ und verbindet es mit Vers 30: Er weinte noch, da sprach Jisrael schon.
 
 Schlagworte: Übersetzungsfrage · Nifal
 
@@ -310,7 +313,7 @@ Schlagworte: Übersetzungsfrage · Nifal
 
 **Für Fortgeschrittene**
 
-- **„Jetzt will ich gern sterben“** (amuta, אָמוּתָה): Die Endung *-a* macht aus „ich werde sterben“ einen Wunsch oder ein Einverständnis. Joüon hört darin „gern“ (S. 346).
+- **„Jetzt will ich gern sterben“** (amuta, אָמוּתָה): Die Endung *-a* macht aus „ich werde sterben“ einen Wunsch oder ein Einverständnis. Joüon hört darin „gern“ (S. 346). Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
 - **Antwort auf 45,28:** Dort wollte er Josef sehen, „bevor ich sterbe“.
 
 Schlagworte: Kohortativ

@@ -16,9 +16,9 @@
 
 **Für Anfänger**
 
-- **„Geh“** (lech-lecha, לֶךְ־לְךָ): Wörtlich „geh dir“. Das zweite Wort meint dieselbe Person wie der Befehl.
+- **„Geh“** (lech-lecha, לֶךְ־לְךָ): Wörtlich „geh dir“. Das zweite Wort meint dieselbe Person wie der Befehl. In der Tora steht diese Wendung nur hier und in 12,1, beide Male zu Awraham.
 - **„Du liebst“** (ahawta, אָהַבְתָּ): Die Form sieht aus wie Vergangenheit. Bei Verben des Zustands steht sie oft für die Gegenwart. Es ist die erste Stelle der Tora, an der „lieben“ vorkommt.
-- **„Deinen einzigen“** (jechidecha, יְחִידְךָ): Von „eins“. Das Wort steht nur zwölfmal im Tanach, dreimal davon in diesem Kapitel (V. 2, 12, 16).
+- **„Deinen einzigen“** (jechidecha, יְחִידְךָ): Von „eins“. Das Wort steht nur zwölfmal im Tanach, dreimal davon in diesem Kapitel (V. 2, 12, 16). Die Septuaginta sagt jedes Mal „den geliebten“.
 - **„Ein Berg“** (achad he-harim, אַחַד הֶהָרִים): Wörtlich „einer der Berge“.
 
 **Für Fortgeschrittene**
@@ -27,9 +27,10 @@
 - **Zu „Geh“:** Gesenius spricht von *dativus ethicus* (§ 119s). Joüon lehnt den Begriff für diese Wendung ab: Das Lamed lenke den Blick auf den Handelnden und löse ihn aus seiner Umgebung (§ 133d mit Anm.). Nach Merwe § 39.11 (zu 12,1) fordert es auf, den jetzigen Ort zu verlassen.
 - **Zu „Du liebst“:** Joüon führt die Form als Gegenwart an (§ 112a) und stellt sie dem Imperfekt gegenüber, das „solltest du lieben?“ hieße (§ 113l).
 - **Dreimal „et“** (אֶת): Das Objektzeichen steht vor „deinen Sohn“, „deinen einzigen“ und „Jizchak“, der Name kommt zuletzt. Joüon vermutet, dass gerade das Raschi zum bekannten Gespräch zwischen Gott und Awraham geführt hat (§ 132g Anm.).
+- **„Das Land Morija“** (ha-morija, הַמֹּרִיָּה): Die Bedeutung des Namens ist unsicher. Die alten Übersetzungen deuten ihn verschieden. Septuaginta: „das hohe Land“, wohl von „hoch sein“ (רום). Peschitta: „Land der Amoriter“. Targum Onkelos: „Land des Gottesdienstes“. HALOT verweist auf eine Erklärung aus „sehen“ (ראה), dem Leitwort von V. 8 und 14. Der Name kommt nur noch in 2 Chronik 3,1 vor, dort für den Berg des Tempels. Die Masora stellt beide Stellen zusammen: hier ohne Waw geschrieben, dort mit Waw (Vatikan, hebr. Hs. 14).
 - **Zu „Ein Berg“:** Joüon versteht „einer der“ hier als unbestimmten Artikel (§ 137v). Merwe übersetzt „one of the mountains“ (§ 37.2.2.1). Waltke hat an zwei Stellen beides (S. 252 und S. 275).
 
-Schlagworte: Bitte oder Befehl · Lamed · Zustandsverben
+Schlagworte: Ortsnamen · Bitte oder Befehl · Lamed · Zustandsverben
 
 ## Genesis 22,3
 
@@ -123,7 +124,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 
 **Für Anfänger**
 
-- **„Er band“** (wajaakod, וַיַּעֲקֹד): Dieses Verb kommt im ganzen Tanach nur hier vor. Von ihm hat die Erzählung ihren Namen: *Akeda*.
+- **„Er band“** (wajaakod, וַיַּעֲקֹד): Dieses Verb kommt im ganzen Tanach nur hier vor. Von ihm hat die Erzählung ihren Namen: *Akeda*. Nach HALOT heißt es: einem Opfertier die Beine zusammenbinden. So verstand es schon die Septuaginta.
 - **„Oben auf“** (mimmaal le-, מִמַּעַל לְ): Zusammengesetzt aus „von“ und „oben“.
 
 **Für Fortgeschrittene**
@@ -153,6 +154,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 **Für Fortgeschrittene**
 
 - **„Ein“ oder „der“ Engel?** Vor einem Eigennamen gilt die Verbindung normalerweise als bestimmt, also „der Engel des EWIGEN“. Joüon hält hier „ein Engel“ für wahrscheinlich und verweist auf die Septuaginta, die keinen Artikel hat (§ 139c).
+- **Übersetzungen:** „*Ein* Engel“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Bestimmt: Buber-Rosenzweig („SEIN Bote“). Philippson wechselt in V. 15 zu „*der* Engel“.
 - **„Vom Himmel“:** Merwe führt den Vers für „min“ als Ausgangspunkt einer Wahrnehmung oder Äußerung an (S. 361).
 
 ## Genesis 22,12
@@ -167,6 +169,7 @@ Schlagworte: Kohortativ · Lamed · Sprachvergleich Ugaritisch
 
 - **„Gottesfürchtig“** (jere elohim, יְרֵא אֱלֹהִים): Das ist kein „du fürchtest“, sondern eine Nominalverbindung: „ein Fürchtender Gottes“. Joüon unterscheidet: mit „et“ „er fürchtet“ (42,18), im Status constructus eine Eigenschaft (§ 121l). Vgl. Waltke § 37.3 und Gesenius § 116g.
 - **„Und du hast nicht vorenthalten“** (we-lo chasachta, וְלֹא חָשַׂכְתָּ): Das Waw kann begründen: „*denn* du hast nicht vorenthalten“. Joüon hält das für wahrscheinlich (§ 170c). Dann nennt der Satz den Grund des Wissens.
+- **Übersetzungen:** Ein Grund, „denn“ oder „da“: Mendelssohn, Zunz-Bibel, Philippson. Einfach „und“: Hirsch, Goldschmidt. Ohne Bindewort: Buber-Rosenzweig.
 - **„Tu nicht“** (taas, תַּעַשׂ): Die verkürzte Form (Jussiv) von תַּעֲשֶׂה, wie sie nach „al“ üblich ist (nach Gesenius § 109c).
 - **„Meuma“** kommt nur in verneinten Zusammenhängen vor (Merwe § 36.5.6).
 
@@ -178,12 +181,13 @@ Schlagworte: Verneinung · Status constructus · Waw
 
 - **„Und da“** (we-hinne, וְהִנֵּה): Der Leser sieht mit Awrahams Augen.
 - **„Statt“** (tachat, תַּחַת): Bedeutet zuerst „unter“, dann „an der Stelle von“.
-- **„Dickicht“** (sewach, סְבַךְ): Selten, nur viermal im Tanach.
+- **„Dickicht“** (sewach, סְבַךְ): Selten, nur viermal im Tanach. Die Septuaginta übersetzt „Gewächs“ und lässt das hebräische Wort daneben stehen: *sabek*. So klingt es wie der Name einer Pflanze.
 
 **Für Fortgeschrittene**
 
-- **Das schwierige „achar“** (אַחַר): Gewöhnlich „nach“ oder „danach“. Joüon versteht es hier als Ortsangabe: „hinten, dahinter“. Das passt zur Herkunft des Wortes, denn es war einmal ein Nomen für den Rücken (§ 103a).
-- **Andere Lesart „ein Widder“** (achad, אֶחָד): Statt *achar* lesen der samaritanische Text, viele Handschriften, die Septuaginta und die syrische Übersetzung „*ein* Widder“ (BDB). Resch und Dalet sehen sich sehr ähnlich. Der masoretische Text hat *achar*.
+- **Das schwierige „achar“** (אַחַר): Gewöhnlich „nach“ oder „danach“. Joüon und HALOT verstehen es hier als Ortsangabe: „hinten, dahinter“. Das passt zur Herkunft des Wortes, denn es war einmal ein Nomen für den Rücken (§ 103a).
+- **Übersetzungen:** „Danach“: Mendelssohn („hernach“), Zunz-Bibel, Philippson, Hirsch. „Hinten“: Goldschmidt, ähnlich Buber-Rosenzweig („dahinter“). Targum Onkelos zieht das Wort zu Awraham: „*Nach* diesen Worten“ blickte er auf. Ihm folgt Raschi zur Stelle.
+- **Andere Lesart „ein Widder“** (achad, אֶחָד): Statt *achar* haben der samaritanische Text, einige hebräische Handschriften, die Septuaginta und die Peschitta „*ein* Widder“. Resch und Dalet sehen sich sehr ähnlich. Der masoretische Text hat *achar*.
 - **„Er brachte ihn dar“** (wajaalehu, וַיַּעֲלֵהוּ): Bei zwei Verben mit demselben Objekt lässt das Hebräische das zweite oft weg. Hier steht es (Joüon § 125x, § 146i). Das Verb ist dasselbe wie im Befehl von V. 2 (וְהַעֲלֵהוּ), das „ihn“ ist jetzt der Widder.
 - **„Er hob seine Augen auf“:** Gleiche Wendung wie in V. 4, wieder mit „et“ (Joüon § 125ia).
 
@@ -200,6 +204,8 @@ Schlagworte: Verneinung · Status constructus · Waw
 - **Wer oder was „wird gesehen“?**
   - Nach den Akzenten gehört „Berg“ zu „des EWIGEN“: „Auf dem Berg des EWIGEN wird ersehen“, unpersönlich.
   - Gesenius nimmt mit „wahrscheinlich“ einen ganzen Satz nach „Berg“ an: „auf dem Berg, *wo der EWIGE erscheint*“. Er sagt selbst, dass das gegen die Akzente geht (§ 130d Anm.).
+- **Übersetzungen:** „Es“ wird ersehen oder zeigt sich: Mendelssohn, Philippson, Buber-Rosenzweig. Der *Mensch* wird gesehen: Zunz-Bibel („erscheint man“), Hirsch („wird man geschaut“). *Gott* erscheint: Goldschmidt. Targum Onkelos erklärt: Hier werden die Generationen dem EWIGEN dienen.
+- **Andere Vokale:** Die Peschitta liest aktiv, *jir’e*: „Auf diesem Berg wird der EWIGE *sehen*.“ Die Buchstaben lassen das zu. **Davon hängt ab, ob Gott auf dem Berg sieht oder ob dort etwas zu sehen ist.**
 - **Bezug zu V. 8:** Der Name nimmt Awrahams Antwort an Jizchak wörtlich auf: *jir’e*.
 
 Schlagworte: Wortspiel · Akzente · Ortsnamen
@@ -239,8 +245,9 @@ Schlagworte: Wortspiel · Akzente · Ortsnamen
 **Für Fortgeschrittene**
 
 - **Gleicher Stamm in beiden Verben:** Der Infinitivus absolutus steht hier im Piel wie das Hauptverb (Joüon § 123p). Zur Bedeutung vgl. Waltke § 35.3.1 und Gesenius § 113n.
-- **„Vermehren“** (harba arbe, הַרְבָּה אַרְבֶּה): Die gewöhnliche Form *harbe* (הַרְבֵּה) war schon zum Wort für „viel“ geworden. Für den eigentlichen Infinitiv steht deshalb *harba* (Gesenius § 75ff).
+- **„Vermehren“** (harba arbe, הַרְבָּה אַרְבֶּה): Die gewöhnliche Form *harbe* (הַרְבֵּה) war schon zum Wort für „viel“ geworden. Für den eigentlichen Infinitiv steht deshalb *harba* (Gesenius § 75ff). Die Masora zählt: mit „und“ nur hier, ohne „und“ noch zweimal (London, Add. Ms. 15282). Diese zwei Stellen sind 3,16 an Chawa und 16,10 an Hagar.
 - **„Ihrer Feinde“** (ojewaw, אֹיְבָיו): Wörtlich „seiner Feinde“, weil „Same“ Einzahl ist.
+- **„Das Tor“** (schaar, שַׁעַר): Wer das Tor hat, hat die Stadt. So übersetzen die Septuaginta und Targum Onkelos gleich „die Städte“. Die Peschitta geht weiter: „die Länder“.
 
 ## Genesis 22,18
 
@@ -255,6 +262,7 @@ Schlagworte: Wortspiel · Akzente · Ortsnamen
   - Waltke versteht beide als Passiv: „werden gesegnet werden“. Begründung: Gott ist es, der segnet (§ 23.6.4).
   - Der Hitpael drückt sonst oft ein Handeln für sich selbst aus (nach Gesenius § 54f). Dann hieße es: Die Völker wünschen sich Segen *wie* den deiner Nachkommen.
   - **Die Form allein entscheidet das nicht.** In der Tora steht der Nifal in 12,3, 18,18 und 28,14, der Hitpael in 22,18 und 26,4.
+- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Einander“ segnen: Buber-Rosenzweig. Keiner von ihnen übersetzt passiv. Targum Onkelos versteht „mit deinem Samen“ als „um deiner Kinder willen“.
 - **Lohn, nicht nur Grund:** „Jaan“ in V. 16 nennt den Grund, „ekew“ die Vergeltung im Guten (Joüon § 170g). Vgl. Waltke § 38.4 und Gesenius § 158b.
 - **Hören „auf“ die Stimme:** Mit „be-“ (בְּ) steht es für allgemeines Hören und für völligen Gehorsam (Merwe S. 339).
 
@@ -291,9 +299,13 @@ Schlagworte: Hitpael und Nifal · Segen · Begründung
 
 ## Genesis 22,22
 
+**Für Anfänger**
+
+- **„Kesed“** (כֶּשֶׂד): HALOT sieht in ihm den Namensgeber der *Kasdim*, der Chaldäer. Man kennt sie aus dem Ortsnamen Ur Kasdim in 11,28.
+
 **Für Fortgeschrittene**
 
-- **„Betuel“** (בְּתוּאֵל): Das „u“ in der Mitte erinnert an eine alte Nominativendung, wie sie in „Penuel“ (32,32) erhalten sein kann. Waltke nennt die Bedeutung des Namens unbekannt (§ 8.2).
+- **„Betuel“** (בְּתוּאֵל): Das „u“ in der Mitte erinnert an eine alte Nominativendung, wie sie in „Penuel“ (32,32) erhalten sein kann. Waltke nennt die Bedeutung des Namens unbekannt (§ 8.2). HALOT denkt an „Mann“ (met) und „Gott“ (el) und vergleicht akkadische Namen.
 
 ## Genesis 22,23
 

@@ -22,7 +22,10 @@ Schlagworte: Wortwahl
 
 - **„Er war dabei zu weiden“** (haja ro'e, הָיָה רֹעֶה): „Sein“ mit Partizip beschreibt, was in dieser Zeit andauerte (Joüon S. 382, Waltke S. 629).
 - **„Mit seinen Brüdern“** (et echaw, אֶת־אֶחָיו): *Et* heißt hier „mit“. Der Form nach könnte es auch das Objektzeichen sein. „Bei den Schafen“ zeigt aber, was geweidet wird.
+- **„Und er war ein *naar*“** (na'ar, נַעַר): Das Wort heißt „Junge“ und auch „Knecht, Gehilfe“. Auch hier heißt das folgende *et* „mit“. **Davon hängt ab, ob der Satz Josefs Alter nennt oder seine Stellung bei den Söhnen Bilhas und Silpas.**
+- **Übersetzungen:** „Als Knabe“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Hirsch („als Jüngling“). „Jungknecht“: Buber-Rosenzweig. Er „wuchs mit ihnen auf“: Targum Onkelos, ebenso die Peschitta.
 - **„Ihr Gerede als böses“** (dibbatam ra'a, דִּבָּתָם רָעָה): „Böse“ hat keinen Artikel und ist darum kein gewöhnliches Beiwort. Es sagt, *wie* Josef das Gerede überbringt: Er redet schlecht über sie (Joüon S. 426). *Dibba* ist auch das Wort für das Gerede der Kundschafter in Numeri 13,32.
+- **Übersetzungen:** Was man *über* die Brüder sagt: Mendelssohn, Goldschmidt, Buber-Rosenzweig („ihren Ruf, einen bösen“). Was sie *selbst* reden, von Josef böse weitergegeben: Hirsch („ihr Gerede böse“).
 
 Schlagworte: Partizip · et · Wortstellung
 
@@ -31,13 +34,14 @@ Schlagworte: Partizip · et · Wortstellung
 **Für Anfänger**
 
 - **„Mehr als alle seine Söhne“** (mi-kol banaw, מִכָּל־בָּנָיו): Der Vergleich mit *min*, „weg von“ (Gesenius § 133b, Waltke S. 265). Gemeint sind alle *anderen* Söhne.
-- **„Sohn des Alters“** (ben sekunim, בֶן־זְקֻנִים): Ein Sohn, der dem Vater im hohen Alter geboren wurde. *Sekunim* ist eine Mehrzahlform für einen Zustand (Waltke S. 121).
+- **„Sohn des Alters“** (ben sekunim, בֶן־זְקֻנִים): Ein Sohn, der dem Vater im hohen Alter geboren wurde. *Sekunim* ist eine Mehrzahlform für einen Zustand (Waltke S. 121). Targum Onkelos übersetzt anders: „ein kluger Sohn“. Raschi zur Stelle erklärt das so: Jaakow gab ihm weiter, was er selbst gelernt hatte.
 
 **Für Fortgeschrittene**
 
 - **„Und Jisrael liebte“** (we-jisrael ahaw, וְיִשְׂרָאֵל אָהַב): Das Subjekt steht vorn. Der Satz gibt den Hintergrund, noch keine neue Handlung (Joüon S. 363, S. 547 und S. 566).
-- **„Rock von *passim*“** (ketonet passim, כְּתֹנֶת פַּסִּים): Was *passim* heißt, ist unsicher. „Bunter Rock“ ist nur eine Möglichkeit. Das Gesenius-Wörterbuch nennt ein langes Kleid, das bis auf Hände und Füße reicht. In 2 Samuel 13,18 tragen es Königstöchter. **Davon hängt ab, ob das Kleid durch Farbe oder durch Schnitt auffällt.**
-- **„Er machte ihm“** (we-asa, וְעָשָׂה): Nicht die Erzählform. Gesenius versteht: sooft er ein neues Kleid brauchte (§ 112h). Der samaritanische Text hat die gewöhnliche Form „und er machte“.
+- **„Rock von *passim*“** (ketonet passim, כְּתֹנֶת פַּסִּים): Was *passim* heißt, ist unsicher. HALOT nennt drei Möglichkeiten: ein buntes Kleid, wie die Septuaginta sagt, ein langes Kleid bis zu Handgelenken und Knöcheln oder ein Wickelgewand. In 2 Samuel 13,18 tragen es Königstöchter. **Davon hängt ab, ob das Kleid durch Farbe oder durch Schnitt auffällt.**
+- **Übersetzungen:** „Bunt“: Mendelssohn, Zunz-Bibel, ähnlich Philippson („farbigen“). Mit Ärmeln: Goldschmidt. „Knöchellang“: Buber-Rosenzweig. „Verbrämt“, also mit verziertem Rand: Hirsch. Targum Onkelos lässt das hebräische Wort stehen.
+- **„Er machte ihm“** (we-asa, וְעָשָׂה): Nicht die Erzählform. Gesenius versteht: sooft er ein neues Kleid brauchte (§ 112h). Ähnlich Hirsch: „er pflegte“ es zu tun. Der samaritanische Text hat die gewöhnliche Form „und er machte“.
 
 Schlagworte: Übersetzungsfrage · Vergleich · Textvarianten
 
@@ -51,7 +55,7 @@ Schlagworte: Übersetzungsfrage · Vergleich · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Ihn* liebte ihr Vater“** (oto ahaw, אֹתוֹ אָהַב): Das Objekt steht vor dem Verb und ist betont. So sehen es die Brüder: gerade ihn.
-- **„Zu ihm reden“** (dabbero, דַּבְּרוֹ): Die Endung *-o* heißt hier „zu ihm“ (Merwe S. 297). Sonst steht nach „reden“ fast immer ein eigenes Wort für „zu“. Das Gesenius-Wörterbuch nennt nur noch Numeri 26,3.
+- **„Zu ihm reden“** (dabbero, דַּבְּרוֹ): Die Endung *-o* heißt hier „zu ihm“ (Merwe S. 297). Sonst steht nach „reden“ fast immer ein eigenes Wort für „zu“. Buber-Rosenzweig ahmen die Kürze nach: „ihn zum Frieden anzureden“.
 
 Schlagworte: Wortstellung
 
@@ -99,7 +103,7 @@ Schlagworte: Mehrzahl · Zeitformen
 
 **Für Fortgeschrittene**
 
-- **Eine Frage in zwei Hälften** (ha … im, הֲ … אִם): So fragt man sonst „dies oder das?“. Hier sind „König sein“ und „herrschen“ keine Gegensätze. Die zweite Frage wiederholt die erste mit anderen Worten (Joüon S. 575).
+- **Eine Frage in zwei Hälften** (ha … im, הֲ … אִם): So fragt man sonst „dies oder das?“. Hier sind „König sein“ und „herrschen“ keine Gegensätze. Die zweite Frage wiederholt die erste mit anderen Worten (Joüon S. 575). Hirsch findet doch einen Unterschied: später König *werden* oder „jetzt schon“ herrschen.
 - **„Wegen seiner Träume“** (chalomotaw, חֲלֹמֹתָיו): Mehrzahl, obwohl er erst *einen* Traum erzählt hat. Joüon versteht sie als verallgemeinernd (S. 472): „wegen seiner Träumerei“.
 
 Schlagworte: Frage · Infinitivus absolutus
@@ -127,8 +131,9 @@ Schlagworte: Partizip
 **Für Fortgeschrittene**
 
 - **„Sollen wir wirklich kommen?“** (hawo nawo, הֲבוֹא נָבוֹא): Das doppelte Verb drückt Zweifel aus, wie bei den Brüdern in Vers 8 (Joüon S. 393).
-- **„Was ist das für ein Traum?“** (ma ha-chalom ha-se, מָה הַחֲלוֹם הַזֶּה): Keine Frage nach dem Inhalt, sondern ein Vorwurf (Gesenius-Wörterbuch).
-- **„Deine Mutter“** (immecha, אִמְּךָ): Rachel ist seit 35,19 tot. Raschi zur Stelle denkt an Bilha, die Josef wie eine Mutter aufzog. Auch das Gesenius-Wörterbuch versteht „Stiefmutter“.
+- **„Was ist das für ein Traum?“** (ma ha-chalom ha-se, מָה הַחֲלוֹם הַזֶּה): Keine Frage nach dem Inhalt, sondern ein Vorwurf.
+- **„Deine Mutter“** (immecha, אִמְּךָ): Rachel ist seit 35,19 tot. Raschi zur Stelle denkt an Bilha, die Josef wie eine Mutter aufzog. Auch HALOT versteht „Frau des Vaters, Stiefmutter“.
+- **„Er erzählte es seinem Vater und seinen Brüdern“** (wajesapper, וַיְסַפֵּר): Die Brüder kennen den Traum schon aus Vers 9. Die Septuaginta glättet das: Dort hören ihn Vater und Brüder zusammen, und hier fehlt der Satz.
 
 Schlagworte: Frage · Wortbedeutung
 
@@ -140,8 +145,9 @@ Schlagworte: Frage · Wortbedeutung
 
 **Für Fortgeschrittene**
 
-- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ meint hier „im Gedächtnis behalten“ (Gesenius-Wörterbuch).
-- **„Die Sache“ oder „das Wort“** (ha-dawar, הַדָּבָר): Beides ist möglich.
+- **„Sein Vater aber bewahrte“** (we-awiw schamar, וְאָבִיו שָׁמַר): Das Subjekt steht vorn und bildet einen Gegensatz zu den Brüdern. „Bewahren“ meint hier „im Gedächtnis behalten“.
+- **„Die Sache“ oder „das Wort“** (ha-dawar, הַדָּבָר): Beides ist möglich. Merkt sich Jaakow den Traum oder das, was gesagt wurde?
+- **Übersetzungen:** „Die Sache“: Zunz-Bibel, Hirsch, Goldschmidt. „Das Wort“: Philippson, ähnlich Buber-Rosenzweig („die Rede“).
 
 Schlagworte: Wortstellung
 
@@ -193,6 +199,7 @@ Schlagworte: Wortbedeutung
 **Für Fortgeschrittene**
 
 - **„Und siehe, umherirrend“** (we-hinne to'e, וְהִנֵּה תֹעֶה): Es fehlt das Wort „er“ (Waltke S. 624). Nach „siehe“ sehen wir Josef mit den Augen des Mannes.
+- **Wer noch umherirrt:** Die Masora zählt die Form *to'e* dreimal (London, Add. Ms. 21160). In Exodus 23,4 ist es das verirrte Tier des Feindes, das man zurückbringen soll. In Sprüche 21,16 ist es ein Mensch, der vom Weg der Einsicht abkommt.
 
 Schlagworte: Frage · Partizip
 
@@ -200,7 +207,7 @@ Schlagworte: Frage · Partizip
 
 **Für Anfänger**
 
-- **„Wo?“** (efo, אֵיפֹה): Aus „wo“ (e) und „hier“ (po). Hier zum ersten Mal in der Tora.
+- **„Wo?“** (efo, אֵיפֹה): Aus „wo“ (e) und „hier“ (po). In der Tora steht das Wort nur hier.
 
 **Für Fortgeschrittene**
 
@@ -218,7 +225,7 @@ Schlagworte: Wortstellung · Partizip
 
 **Für Fortgeschrittene**
 
-- **„Ich hörte sagen“** (schamati omerim, שָׁמַעְתִּי אֹמְרִים): Wörtlich „ich hörte Sagende“. Das Objekt „sie“ fehlt. Der samaritanische Text hat „ich hörte *sie*“, und Gesenius erwägt, so zu lesen (§ 117f). Ohne „sie“ könnte der Mann es auch von anderen gehört haben.
+- **„Ich hörte sagen“** (schamati omerim, שָׁמַעְתִּי אֹמְרִים): Wörtlich „ich hörte Sagende“. Das Objekt „sie“ fehlt. Der samaritanische Text hat „ich hörte *sie*“, und Gesenius erwägt, so zu lesen (§ 117f). Ohne „sie“ könnte der Mann es auch von anderen gehört haben. Die sechs deutschen Übersetzer ergänzen „sie“, Targum Onkelos nicht.
 
 Schlagworte: Textvarianten · Ortsnamen
 
@@ -233,6 +240,7 @@ Schlagworte: Textvarianten · Ortsnamen
 
 - **„Bevor er nahte“** (u-we-terem jikraw, וּבְטֶרֶם יִקְרַב): Nach *terem* steht das Imperfekt, auch für Vergangenes (Waltke S. 514).
 - **„Gegen ihn“** (oto, אֹתוֹ): Nach diesem Verb überrascht das Objektzeichen. Bei einigen Verben im Hitpael kommt es vor (Joüon S. 413). In Psalm 105,25 steht dasselbe Verb mit *be-*.
+- **Übersetzungen:** „Gegen ihn“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („wider ihn“). Hirsch nimmt *oto* als echtes Objekt: Sie „stellten sie ihn sich“ als todeswürdig vor. Dann reden sich die Brüder zuerst selbst ein, dass Josef den Tod verdient.
 
 ## Genesis 37,19
 
@@ -267,11 +275,12 @@ Schlagworte: Ironie
 **Für Anfänger**
 
 - **„Er rettete ihn“** (wajazzilehu, וַיַּצִּלֵהוּ): Hifil von נצל, „entreißen“.
+- **Übersetzungen:** „Er rettete ihn“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Nur eine Absicht, „wollte“ retten: Buber-Rosenzweig. Der Verkauf steht ja noch bevor.
 
 **Für Fortgeschrittene**
 
 - **„Wir wollen ihn nicht am Leben schlagen“** (lo nakkennu nafesch, לֹא נַכֶּנּוּ נָפֶשׁ): „Leben“ steht ohne Präposition und sagt, worauf der Schlag zielt. Gemeint ist „nicht totschlagen“ (Gesenius § 117ll, Joüon S. 428).
-- **„Nicht“** (lo, לֹא): Bei einem Wunsch wäre *al* zu erwarten. Merwe nennt den Vers als Gegenbeispiel (S. 171). *Lo* klingt entschiedener: „Das tun wir nicht!“
+- **„Nicht“** (lo, לֹא): Bei einem Wunsch wäre *al* zu erwarten. Merwe nennt den Vers als Gegenbeispiel (S. 171). *Lo* klingt entschiedener: „Das tun wir nicht!“ So Hirsch: „Wir *werden* ihn nicht erschlagen“. Die anderen fünf Übersetzer sagen „wollen“.
 
 Schlagworte: Verneinung
 
@@ -316,12 +325,13 @@ Schlagworte: Wiederholung
 
 **Für Anfänger**
 
-- **„Brot essen“** (le'echol lechem, לֶאֱכָל־לֶחֶם): Das heißt „eine Mahlzeit halten“ (Gesenius-Wörterbuch).
+- **„Brot essen“** (le'echol lechem, לֶאֱכָל־לֶחֶם): Das heißt „eine Mahlzeit halten“.
 - **„Karawane“** (orcha, אֹרְחַת): Verwandt mit „Weg, Pfad“ (orach, ארח).
 
 **Für Fortgeschrittene**
 
-- **„Nechot, Zeri und Lot“** (נְכֹאת וּצְרִי וָלֹט): Drei duftende Harze, wahrscheinlich Tragakant, Mastix und Ladanum (Gesenius-Wörterbuch). *Nechot* und *lot* stehen nur noch in 43,11. Dort schickt Jaakow sie nach Ägypten, zu Josef.
+- **„Nechot, Zeri und Lot“** (נְכֹאת וּצְרִי וָלֹט): Drei duftende Harze. Welche es genau sind, ist unsicher. HALOT denkt bei *nechot* an Ladanum, das Harz der Zistrose, bei *zeri* an Mastix oder Balsam. Bei *lot* schwankt es zwischen Mastix und Zistrose. *Nechot* und *lot* stehen nur noch in 43,11. Dort schickt Jaakow sie nach Ägypten, zu Josef.
+- **Übersetzungen:** *Nechot* ist „Gewürz“: Mendelssohn, Zunz-Bibel, Hirsch, ähnlich Goldschmidt („Würze“). „Weihrauch“: Philippson. „Tragant“: Buber-Rosenzweig. *Lot* ist „Lotus“: Mendelssohn, Zunz-Bibel, Hirsch. „Ladanum“: Philippson, Goldschmidt, ebenso Buber-Rosenzweig („Ladanharz“).
 - **„Um hinabzubringen nach Ägypten“** (lehorid, לְהוֹרִיד): Nach Ägypten geht man im Hebräischen gewöhnlich „hinab“. In 39,1 wird Josef mit demselben Verb „hinabgebracht“.
 
 Schlagworte: Seltene Wörter
@@ -335,7 +345,8 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Dass wir töten“** (ki naharog, כִּי נַהֲרֹג): Der Satz mit *ki* ist das, worüber geurteilt wird: „Was bringt es, *dass* …?“ (Joüon S. 554).
-- **„Sein Blut zudecken“** (we-chissinu et damo, וְכִסִּינוּ אֶת־דָּמוֹ): Das heißt „den Mord verheimlichen“ (Gesenius-Wörterbuch).
+- **„Sein Blut zudecken“** (we-chissinu et damo, וְכִסִּינוּ אֶת־דָּמוֹ): Das heißt „den Mord verheimlichen“.
+- **Gewinn, Blut und Grube:** „Was für ein Gewinn“ steht genau so nur zweimal, merkt die Masora an (London, Add. Ms. 15282). Die andere Stelle ist Psalm 30,10. Dort fragt der Beter, was sein *Blut* nützt, wenn er in die *Grube* hinabsteigt. Das Wort für „Grube“ ist dort ein anderes (schachat, שָׁחַת).
 
 Schlagworte: Frage
 
@@ -344,7 +355,8 @@ Schlagworte: Frage
 **Für Anfänger**
 
 - **„Unsere Hand sei nicht an ihm“** (al tehi, אַל־תְּהִי): *Al* mit der kurzen Form von „sein“ (siehe Karte „Jussiv: „es werde““).
-- **„Sie hörten“** (wajischme'u, וַיִּשְׁמְעוּ): Hier „sie stimmten zu“.
+- **„Sie hörten“** (wajischme'u, וַיִּשְׁמְעוּ): Hier wohl „sie stimmten zu“. Raschi zur Stelle und Targum Onkelos sagen: „Sie nahmen es von ihm an.“
+- **Übersetzungen:** „Sie gehorchten“: Mendelssohn, Hirsch, Goldschmidt. „Sie hörten darauf“: Zunz-Bibel, Philippson. Nur „hörten zu“: Buber-Rosenzweig. Dann bleibt offen, ob die Brüder einverstanden waren.
 
 **Für Fortgeschrittene**
 
@@ -356,12 +368,13 @@ Schlagworte: Jussiv · Textvarianten
 
 **Für Anfänger**
 
-- **„Sie zogen und holten herauf“** (wajimschechu wajaalu, וַיִּמְשְׁכוּ וַיַּעֲלוּ): „Ziehen“ und „heraufbringen“. Das zweite Verb ist Hifil von „hinaufgehen“ (ala, עלה).
+- **„Sie zogen und holten herauf“** (wajimschechu wajaalu, וַיִּמְשְׁכוּ וַיַּעֲלוּ): „Ziehen“ und „heraufbringen“. Das zweite Verb ist Hifil von „hinaufgehen“ (ala, עלה). Die Masora zählt „sie zogen“ zweimal und nennt dazu Jeremia (Vatikan, hebr. Hs. 14). In Jeremia 38,13 zieht man mit denselben zwei Verben den Propheten aus der Grube.
 - **„Für zwanzig Silber“** (be-esrim kasef, בְּעֶשְׂרִים כָּסֶף): Das Wort „Schekel“ ist weggelassen, wie in 20,16.
 
 **Für Fortgeschrittene**
 
 - **Wer verkaufte Josef?** Zuletzt genannt sind „midjanitische Männer, Händler“ (אֲנָשִׁים מִדְיָנִים סֹחֲרִים). Danach steht nur „sie zogen“ und „sie verkauften“. Nach der Wortfolge waren es die Midjaniter. So versteht es Raschbam zur Stelle. Nach dem Plan in Vers 27 waren es die Brüder, und so sagt es Josef in 45,4. Der Satz selbst nennt das Subjekt nicht neu. **Davon hängt ab, ob die Brüder den Verkauf ausführten oder ihnen andere zuvorkamen.**
+- **Übersetzungen:** Die Midjaniter: Hirsch, Goldschmidt, wohl auch Buber-Rosenzweig („Derweil schritten Männer vorbei“). Offen wie im Hebräischen: Mendelssohn, Zunz-Bibel, Philippson. Nach Raschi zur Stelle zogen Jaakows Söhne ihn heraus.
 
 Schlagworte: Übersetzungsfrage · Subjekt
 
@@ -413,6 +426,8 @@ Schlagworte: Wiederholung
 **Für Fortgeschrittene**
 
 - **„Ist es der Rock deines Sohnes?“** (haketonet, הַכְּתֹנֶת): Das *ha-* ist hier nicht der Artikel, sondern das Fragewort. Der Punkt im Kaf lässt es wie den Artikel aussehen (Joüon S. 308).
+- **„Sie schickten … und brachten“** (wajeschallechu … wajawi'u, וַיְשַׁלְּחוּ … וַיָּבִיאוּ): Zwei Verben, die nicht recht zusammenpassen. Schickten die Brüder das Kleid voraus oder kamen sie selbst damit?
+- **Übersetzungen:** Sie *ließen* es überbringen: Mendelssohn, Zunz-Bibel, Hirsch, ähnlich Buber-Rosenzweig. Sie „brachten“ es selbst: Philippson, Goldschmidt.
 - **„Deines Sohnes“, nicht „Josefs“:** Die Brüder vermeiden wieder den Namen.
 
 Schlagworte: Frage
@@ -449,11 +464,12 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 
 - **„Er weigerte sich, sich trösten zu lassen“** (wajema'en lehitnachem, וַיְמָאֵן לְהִתְנַחֵם): Zuerst stand „ihn zu trösten“ (lenachamo, לְנַחֲמוֹ), Piel. Nun folgt der Hitpael, „sich trösten lassen“.
 - **„Scheol“** (שְׁאֹלָה): Das Totenreich, mit der Richtungsendung *-a*. Man steigt dorthin „hinab“.
+- **Übersetzungen:** Das *Grab*: Mendelssohn, Zunz-Bibel, Philippson („Gruft“), Hirsch. Das *Totenreich*: Goldschmidt („Unterwelt“), Buber-Rosenzweig („Gruftreich“). Raschi zur Stelle hält „Grab“ für den einfachen Wortsinn.
 
 **Für Fortgeschrittene**
 
 - **„Als Trauernder“** (awel, אָבֵל): Das Wort beschreibt, in welchem Zustand er hinabsteigt (Gesenius § 118n, Joüon S. 426).
-- **„Zu meinem Sohn“** (el beni, אֶל־בְּנִי): Raschi zur Stelle versteht *el* als *al*: „*wegen* meines Sohnes“. *Al* steht auch im samaritanischen Text. **Davon hängt ab, ob Jaakow hofft, bei Josef zu sein, oder nur um ihn trauert.**
+- **„Zu meinem Sohn“** (el beni, אֶל־בְּנִי): Raschi zur Stelle versteht *el* als *al*: „*wegen* meines Sohnes“. *Al* steht auch im samaritanischen Text. Targum Onkelos und die sechs deutschen Übersetzer bleiben bei „zu“. **Davon hängt ab, ob Jaakow hofft, bei Josef zu sein, oder nur um ihn trauert.**
 - **„Sein Vater beweinte ihn“:** Raschi zur Stelle denkt an Jizchak, den Vater Jaakows. Die Fürwörter lassen das zu. Näher liegt Jaakow, der um Josef weint.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
@@ -463,11 +479,13 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Hofbeamter des Pharao“** (seris par'o, סְרִיס פַּרְעֹה): *Saris* heißt „Eunuch“ und allgemeiner „Hofbeamter“. Potifar hat in 39,7 eine Frau.
-- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“.
+- **„Oberster der Leibwache“** (sar ha-tabbachim, שַׂר הַטַּבָּחִים): *Tabbach* ist eigentlich „Schlächter“ und auch „Koch“. Die Septuaginta macht Potifar deshalb zum „Oberkoch“.
+- **Übersetzungen:** „Leibwache“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Buber-Rosenzweig („Palastwache“). „Köche“: Hirsch. „Henker“: Goldschmidt, ebenso Targum Onkelos.
 
 **Für Fortgeschrittene**
 
-- **„Die Medaniter“** (ha-medanim, הַמְּדָנִים): Nur hier steht diese Form. In Vers 28 hießen sie „Midjaniter“, und so liest hier auch der samaritanische Text. In 39,1 kauft Potifar Josef dagegen von den Jischmaeliten.
+- **„Die Medaniter“** (ha-medanim, הַמְּדָנִים): Nur hier steht diese Form. In Vers 28 hießen sie „Midjaniter“, und so lesen hier auch der samaritanische Text, die Septuaginta und die Peschitta. In 25,2 sind Medan und Midjan Brüder, beide Söhne Keturas. In 39,1 kauft Potifar Josef dagegen von den Jischmaeliten.
+- **Übersetzungen:** „Medanim“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Hirsch („Die Medaniten“). „Midjaniter“: Buber-Rosenzweig, ähnlich Goldschmidt („Die Midjanim“), Targum Onkelos.
 - **„Die Medaniter aber hatten verkauft“** (machru, מָכְרוּ): Das Subjekt steht vorn. Der Blick wechselt von Jaakows Trauer zu dem, was zur selben Zeit mit Josef geschieht. In 39,1 knüpft die Erzählung hier an.
 
 Schlagworte: Textvarianten · Wortstellung

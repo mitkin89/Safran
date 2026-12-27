@@ -22,7 +22,7 @@ Schlagworte: Wortstellung · Doppelter Akkusativ
 
 **Für Fortgeschrittene**
 
-- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare (Gesenius-Wörterbuch). **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.**
+- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare. HALOT sagt nur: „in Siebenergruppen“. **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.** Für Paare spricht der Zusatz „ein Mann und seine Frau“. Mendelssohn schreibt es aus: „sieben Paar“. Die anderen deutschen Übersetzer lassen es offen.
 - **„Das nicht rein ist“** (lo tehora hi, לֹא טְהֹרָה הִוא): Kein eigenes Wort für „unrein“. Joüon hört in der Wortwahl eine Betonung, weil die reinen Tiere gegenüberstehen (S. 567).
 
 Schlagworte: Zahlen · Übersetzungsfrage
@@ -36,8 +36,8 @@ Schlagworte: Zahlen · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Am Leben zu erhalten“** (lechajjot, לְחַיּוֹת): Piel. In 6,19 stand das Hifil. Hier geht es um den Fortbestand der Art: „Nachkommen ins Leben rufen“ (Gesenius-Wörterbuch).
-- **Alle Vögel oder nur reine?** Der samaritanische Text ergänzt: „von den *reinen* Vögeln“. Der masoretische Text sagt es nicht.
+- **„Am Leben zu erhalten“** (lechajjot, לְחַיּוֹת): Piel. In 6,19 stand das Hifil. Hier geht es um den Fortbestand der Art. Dieselbe Wendung, „Samen am Leben erhalten“, sagen Lots Töchter in 19,32 und 19,34.
+- **Alle Vögel oder nur reine?** Der samaritanische Text ergänzt: „von den *reinen* Vögeln“. Der masoretische Text sagt es nicht. Die Septuaginta geht noch weiter: von den reinen Vögeln sieben, von den unreinen je zwei. Raschi zur Stelle hilft sich ohne Zusatz: Auch hier seien reine Vögel gemeint. Das Undeutliche lerne man aus dem Deutlichen in Vers 2.
 
 Schlagworte: Textvarianten
 
@@ -111,7 +111,7 @@ Schlagworte: Kongruenz
 
 - **Zwei und sieben:** Vers 2 verlangt von den reinen Tieren je sieben. Hier kommen alle „je zwei“. Man kann es so verstehen: Sie kamen *paarweise*, gleich wie viele Paare es waren.
 - **„*Zu Noach, zur Arche*“** (el noach el ha-tewa, אֶל נֹחַ אֶל הַתֵּבָה): Zwei Ziele nebeneinander. Die Tiere kommen selbst, wie in 6,20 angekündigt.
-- **Variante:** Statt „Gott“ hat der samaritanische Text „der EWIGE“.
+- **Variante:** Statt „Gott“ hat der samaritanische Text „der EWIGE“. In Vers 1 ist es umgekehrt: Dort haben er und die Peschitta „Gott“, der masoretische Text „der EWIGE“.
 
 Schlagworte: Zahlen · Textvarianten
 
@@ -136,6 +136,8 @@ Schlagworte: Zahlen · Textvarianten
 **Für Fortgeschrittene**
 
 - **Das genaue Datum:** Jahr, Monat, Tag, vom Großen zum Kleinen (Waltke S. 286). Über zehn hat das Hebräische keine eigenen Ordnungszahlen. „Siebzehn Tag“ heißt „der siebzehnte Tag“ (Gesenius § 134o).
+- **Welcher Monat?** Zählt man das Jahr ab Herbst, ist der zweite Monat Cheschwan. Zählt man ab Frühling, ist es Ijar. Raschi zur Stelle nennt beide Ansichten aus dem Talmud (Rosch Haschana 11b).
+- **Siebzehn oder siebenundzwanzig?** Die Septuaginta lässt die Flut am *27.* beginnen. In 8,14 ist die Erde am 27. des zweiten Monats trocken. So dauert die Flut dort genau ein Jahr. Im masoretischen Text sind es ein Jahr und zehn Tage.
 - **Über Kreuz gebaut:** Verb und Quellen, dann Fenster und Verb. Von unten und von oben zugleich.
 - **Die Schöpfung läuft zurück:** In 1,7 trennte Gott die Wasser oben und unten. Jetzt kommen sie wieder zusammen.
 
@@ -193,11 +195,12 @@ Schlagworte: Zahlen · Kongruenz
 **Für Anfänger**
 
 - **„Die Kommenden“** (ha-ba'im, הַבָּאִים): Partizip mit Artikel, wie ein Nomen.
-- **„Er schloss hinter ihm zu“** (wajisgor … baado, וַיִּסְגֹּר … בַּעֲדוֹ): Eine Tür wird nicht genannt. „Schließen“ mit *be'ad* heißt: den Zugang zu jemandem versperren (Gesenius-Wörterbuch).
+- **„Er schloss hinter ihm zu“** (wajisgor … baado, וַיִּסְגֹּר … בַּעֲדוֹ): Eine Tür wird nicht genannt. „Schließen“ mit *be'ad* heißt: hinter jemandem zumachen.
 
 **Für Fortgeschrittene**
 
-- **Schutz oder Trennung?** *Be'ad* kann auch „zugunsten von“ heißen, zum Beispiel in 20,7. Dann schließt Gott *für* ihn. Mitgehört wird beides: Noach ist sicher, und niemand kommt mehr hinein.
+- **Schutz oder Trennung?** *Be'ad* kann auch „zugunsten von“ heißen, zum Beispiel in 20,7. Dann schließt Gott *für* ihn. Mitgehört wird beides: Noach ist sicher, und niemand kommt mehr hinein. Raschi zur Stelle nennt zuerst den Schutz: Gott hielt die Menschen ab, die Arche zu zerbrechen. Als einfachen Sinn nennt er: Gott verschloss sie gegen das Wasser.
+- **Übersetzungen:** „*Hinter* ihm“: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. „*Vor* ihm“: Zunz-Bibel. „Um ihn schützend“: Hirsch, ähnlich Targum Onkelos.
 - **Zwei Gottesnamen im Vers:** „Gott“ hat befohlen, „der EWIGE“ schließt zu.
 - **„Kommen“ zweimal:** „Die Kommenden … kamen“. Damit endet der Einzug.
 
@@ -275,7 +278,7 @@ Schlagworte: Präpositionen · Kollektiver Singular
 **Für Fortgeschrittene**
 
 - **„Atem des Lebensgeistes“** (nischmat ruach chajim, נִשְׁמַת רוּחַ חַיִּים): Der Vers verbindet *nischmat chajim* aus 2,7 und *ruach chajim* aus 6,17.
-- **„Nämlich alles, was“** (mi-kol, מִכֹּל): Erklärendes *min* wie in 6,2 (Gesenius-Wörterbuch).
+- **„Nämlich alles, was“** (mi-kol, מִכֹּל): Erklärendes *min* wie in 6,2.
 - **Das letzte Wort** (metu, מֵתוּ): „Sie starben“. Nach der langen Beschreibung des Lebens folgt nur dieses eine Verb.
 
 ## Genesis 7,23
@@ -287,9 +290,10 @@ Schlagworte: Präpositionen · Kollektiver Singular
 
 **Für Fortgeschrittene**
 
-- **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ).
+- **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). Raschi zur Stelle besteht auf der aktiven Form. Auch der samaritanische Text hat ein aktives Verb. **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ).
+- **Übersetzungen:** Aktiv: Targum Onkelos, Hirsch, Buber-Rosenzweig („Er wischte“), auch Mendelssohn, der aber „die Ueberschwemmung“ zum Subjekt macht. Passiv: Zunz-Bibel, Philippson, Goldschmidt.
 - **„Und was bei ihm war“** (wa'ascher itto, וַאֲשֶׁר אִתּוֹ): *Ascher* steht ohne Nomen: „die, welche“ (Waltke S. 334).
-- **Betonung:** In *wajischa'er* ist der Ton nach vorn gerückt (Gesenius § 51n).
+- **Betonung:** In *wajischa'er* ist der Ton nach vorn gerückt (Gesenius § 51n). Auch der Masora fiel das auf: „einmalig mit diesem Akzent“ (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Textvarianten · Passiv
 

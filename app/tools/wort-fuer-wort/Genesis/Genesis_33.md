@@ -8,17 +8,17 @@
 **Für Fortgeschrittene**
 
 - **„Und siehe, Esaw kommt“** (we-hinne esaw ba, וְהִנֵּה עֵשָׂו בָּא): Nach *hinne* steht wohl ein Partizip. Man sieht die Szene mit Jaakows Augen, während sie geschieht. Der Form nach könnte *ba* auch „ist gekommen“ heißen.
-- **„Verteilen *auf*“** (al, עַל): Die Präposition nennt die, denen die Kinder zugeordnet werden (Gesenius-Wörterbuch).
+- **„Verteilen *auf*“** (al, עַל): Die Präposition nennt die, denen die Kinder zugeordnet werden.
 
 ## Genesis 33,2
 
 **Für Anfänger**
 
-- **„Zuvorderst“** (rischona, רִאשֹׁנָה): Eigentlich die weibliche Form von „erster“. Hier ist es ein Umstandswort: „voran“ (Gesenius-Wörterbuch).
+- **„Zuvorderst“** (rischona, רִאשֹׁנָה): Eigentlich die weibliche Form von „erster“. Hier ist es ein Umstandswort: „voran“.
 
 **Für Fortgeschrittene**
 
-- **Zweimal „hintere“** (acharonim, אַחֲרֹנִים): Lea und ihre Kinder stehen „dahinter“, Rachel und Josef ebenfalls „dahinter“. Gemeint ist eine Staffelung: hinter der vorigen Gruppe und zuletzt ganz hinten. Das Hebräische hat dafür nur dieses eine Wort.
+- **Zweimal „hintere“** (acharonim, אַחֲרֹנִים): Lea und ihre Kinder stehen „dahinter“, Rachel und Josef ebenfalls „dahinter“. Gemeint ist eine Staffelung: hinter der vorigen Gruppe und zuletzt ganz hinten. Das Hebräische hat dafür nur dieses eine Wort. Raschi zur Stelle liest daraus: „Je weiter hinten, desto lieber.“
 - **Ein Name fällt auf:** Von den Kindern wird nur Josef mit Namen genannt.
 
 ## Genesis 33,3
@@ -67,7 +67,7 @@ Schlagworte: Raschi · Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Sie und ihre Kinder“** (henna we-jaldehen, הֵנָּה וְיַלְדֵיהֶן): Das eigene „sie“ wiederholt die Mägde, damit „und ihre Kinder“ angeschlossen werden kann. Auch die Verben bleiben weiblich und richten sich nach den Müttern.
+- **„Sie und ihre Kinder“** (henna we-jaldehen, הֵנָּה וְיַלְדֵיהֶן): Das eigene „sie“ wiederholt die Mägde, damit „und ihre Kinder“ angeschlossen werden kann. Auch die Verben bleiben weiblich und richten sich nach den Müttern. Die Masora zählt „sie verneigten sich“ in dieser weiblichen Form (wattischtachawena, וַתִּשְׁתַּחֲוֶיןָ) zweimal (Berlin, Ms. or. quart. 9). Die andere Stelle ist 37,7: In Josefs Traum verneigen sich so die Garben.
 
 ## Genesis 33,7
 
@@ -78,8 +78,8 @@ Schlagworte: Raschi · Schreibung
 **Für Fortgeschrittene**
 
 - **Einzahl, dann Mehrzahl:** „Es trat heran“ (wattiggasch, וַתִּגַּשׁ) steht in der Einzahl und richtet sich nach Lea, die zuerst genannt ist. Danach heißt es „und *sie* verneigten sich“ (Joüon S. 521).
-- **Vertauschte Reihenfolge:** In Vers 2 stand „Rachel und Josef“, jetzt „Josef und Rachel“. Das Verb davor (niggasch, נִגַּשׁ) ist männlich, passend zu Josef.
-- **Nifal statt Kal:** *Niggasch* ist Nifal. Bei diesem Verb dient er als Ersatz für das Perfekt des Kal, ohne Unterschied im Sinn (Gesenius-Wörterbuch).
+- **Vertauschte Reihenfolge:** In Vers 2 stand „Rachel und Josef“, jetzt „Josef und Rachel“. Das Verb davor (niggasch, נִגַּשׁ) ist männlich, passend zu Josef. Septuaginta und Peschitta nennen auch hier Rachel zuerst, wohl nach Vers 2.
+- **Nifal statt Kal:** *Niggasch* ist Nifal. Bei diesem Verb dient er als Ersatz für das Perfekt des Kal, ohne Unterschied im Sinn.
 
 Schlagworte: Kongruenz · Wortstellung
 
@@ -104,21 +104,25 @@ Schlagworte: Kongruenz · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Viel“ oder „genug“?** *Raw* heißt „viel“. In dieser Wendung bedeutet es „genug“ (Gesenius-Wörterbuch). Jaakow sagt in Vers 11 dagegen „ich habe *alles*“.
-- **Was genau überlässt Esaw?** „Es sei dein, was dein ist“ ist zuerst eine höfliche Ablehnung der Herden. Der Satz ist aber so allgemein, dass man auch einen Verzicht auf alles heraushören kann, was Jaakow bekommen hat.
+- **„Viel“ oder „genug“?** *Raw* heißt „viel“. Es kann auch „genug“ bedeuten, so in 45,28. Jaakow sagt in Vers 11 dagegen „ich habe *alles*“.
+- **Übersetzungen:** „Genug“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Viel“: Targum Onkelos, Hirsch, Buber-Rosenzweig.
+- **Was genau überlässt Esaw?** „Es sei dein, was dein ist“ ist zuerst eine höfliche Ablehnung der Herden. Der Satz ist aber so allgemein, dass man auch einen Verzicht auf alles heraushören kann, was Jaakow bekommen hat. So hört es Raschi zur Stelle: Esaw gesteht ihm hier den Segen zu.
 
 ## Genesis 33,10
 
 **Für Anfänger**
 
-- **„Nicht doch!“** (al na, אַל־נָא): Ein ganzer Satz aus zwei kleinen Wörtern, das Verb ist weggelassen (Gesenius-Wörterbuch).
+- **„Nicht doch!“** (al na, אַל־נָא): Ein ganzer Satz aus zwei kleinen Wörtern, das Verb ist weggelassen.
 - **„Du hast mich freundlich angenommen“** (wattirzeni, וַתִּרְצֵנִי): Von רצה, „Wohlgefallen haben“. Das Verb steht oft, wenn Gott ein Opfer annimmt.
 
 **Für Fortgeschrittene**
 
 - **Das „bitte“ im Wenn-Satz:** *Na* steht schon bei „wenn ich Gunst gefunden habe“. Es gehört dem Sinn nach zur Bitte, die erst folgt: „so nimm“ (Joüon S. 322).
-- **„Denn eben darum“** (ki al ken, כִּי עַל־כֵּן): Die Wendung stellt das Geschehene so dar, als habe es genau diesem Zweck gedient (Gesenius-Wörterbuch).
+- **„Da ich nun einmal“ oder „denn darum“?** (ki al ken, כִּי עַל־כֵּן): Wörtlich „denn darum“. HALOT versteht: „da ja, wo doch“. So auch in 18,5 und 19,8.
+- **Übersetzungen:** „Da“ oder „weil ich nun einmal dein Gesicht sah“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Buber-Rosenzweig. „*Darum* habe ich es gesehen“: Goldschmidt. „*Deshalb* bitte ich darum“: Hirsch.
 - **„Wie man das Angesicht Gottes sieht“** (kirot, כִּרְאֹת): Der Infinitiv nennt keine Person (Joüon S. 409). Der samaritanische Text hat „wie *ich* sehe“. Der Vergleich erinnert an 32,31, wo Jaakow Gott „von Angesicht zu Angesicht“ gesehen hat.
+- **Übersetzungen zu „Angesicht Gottes“:** „Gottes“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. „Eines göttlichen Wesens“: Mendelssohn. „Eines Engels“: Peschitta. „Der Großen“: Targum Onkelos. „Eines Richters“: Hirsch.
+- **Ist das Schmeichelei?** Raschi zur Stelle denkt an einen Engel und hört eine Warnung: Esaw soll wissen, dass Jaakow Engel gesehen hat und heil davonkam.
 
 Schlagworte: Textvarianten · Infinitiv
 
@@ -126,7 +130,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Anfänger**
 
-- **„Mein Segen“** (birchati, בִּרְכָתִי): Hier das Geschenk, das den Segenswunsch begleitet (Gesenius-Wörterbuch). In Vers 10 hieß es noch „meine Gabe“ (mincha).
+- **„Mein Segen“** (birchati, בִּרְכָתִי): Hier das Geschenk, das den Segenswunsch begleitet. In Vers 10 hieß es noch „meine Gabe“ (mincha).
 - **„Ich habe alles“** (jesch li chol, יֶשׁ־לִי־כֹל): Mehr als Esaws „viel“ in Vers 9. Raschi zur Stelle hört in „viel“ Stolz, in „alles“ Genügsamkeit.
 
 **Für Fortgeschrittene**
@@ -145,7 +149,8 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 
 **Für Fortgeschrittene**
 
-- **„Dir gegenüber“** (le-negdecha, לְנֶגְדֶּךָ): Das Gesenius-Wörterbuch versteht „vor dir her“. Andere hören „neben dir“, also im selben Tempo. Zu beidem passt Jaakows Antwort: Er bittet Esaw, *vorauszugehen*, und will selbst langsam folgen.
+- **„Dir gegenüber“** (le-negdecha, לְנֶגְדֶּךָ): Raschi zur Stelle erklärt: „dir gleich“, also in deinem langsamen Tempo. Dazu passt Jaakows Antwort: Er bittet Esaw, *vorauszugehen*, und will selbst langsam folgen.
+- **Übersetzungen:** „Neben dir“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Mit dir Schritt halten“: Hirsch, wie Raschi. Die Septuaginta hört nur eine Richtung: „geradeaus“.
 - **Vom „wir“ zum „ich“:** Zwei Formen in der Mehrzahl, dann „ich will gehen“. So bietet Esaw seine Begleitung an.
 
 ## Genesis 33,13
@@ -159,7 +164,7 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 
 - **„Rinder“ mit weiblichem Partizip:** *Bakar* ist männlich. Hier sind aber Kühe gemeint, darum steht *alot* (Joüon S. 464, Waltke S. 107).
 - **„Sie liegen auf mir“** (alaj, עָלָי): Das heißt: Ich muss für sie sorgen.
-- **Ein Wenn-Satz ohne „wenn“:** „Und man treibt sie einen Tag, und alle Tiere sterben.“ Zwei Perfekte mit Waw stehen für Bedingung und Folge (Waltke S. 531). *Dafak* (וּדְפָקוּם) heißt sonst „an die Tür klopfen“, hier „hart antreiben“.
+- **Ein Wenn-Satz ohne „wenn“:** „Und man treibt sie einen Tag, und alle Tiere sterben.“ Zwei Perfekte mit Waw stehen für Bedingung und Folge (Waltke S. 531). *Dafak* (וּדְפָקוּם) heißt sonst „an die Tür klopfen“, hier „hart antreiben“. Der samaritanische Text, die Septuaginta und die Peschitta haben „treibe *ich* sie“.
 
 Schlagworte: Seltene Wörter · Satzbau
 
@@ -173,19 +178,20 @@ Schlagworte: Seltene Wörter · Satzbau
 **Für Fortgeschrittene**
 
 - **„Ich will langsam weiterziehen“** (etnahala, אֶתְנָהֲלָה): Hitpael von „führen“ (נהל). Die Form drückt eine Absicht aus.
-- **„Nach dem Fuß der Arbeit“** (le-regel ha-melacha, לְרֶגֶל הַמְּלָאכָה): „Fuß“ meint hier die Gangart. *Melacha*, sonst „Arbeit“, bedeutet auch „Habe“, hier das Vieh (Gesenius-Wörterbuch).
+- **„Nach dem Fuß der Arbeit“** (le-regel ha-melacha, לְרֶגֶל הַמְּלָאכָה): „Fuß“ meint hier die Gangart. *Melacha*, sonst „Arbeit“, bedeutet auch „Habe“, hier das Vieh.
 - **„Bis ich zu meinem Herrn nach Seir komme“:** Der Satz nennt ein Ziel, aber keinen Zeitpunkt. Dass Jaakow dort ankam, erzählt der Text nicht.
 
 ## Genesis 33,15
 
 **Für Anfänger**
 
-- **„Ich will doch bei dir lassen“** (azziga na, אַצִּיגָה־נָּא): Hifil von יצג, „hinstellen“, hier „zurücklassen“ (Gesenius-Wörterbuch).
+- **„Ich will doch bei dir lassen“** (azziga na, אַצִּיגָה־נָּא): Hifil von יצג, „hinstellen“, hier „zurücklassen“.
 - **„Wozu das?“** (lamma se, לָמָּה זֶּה): „Dies“ verstärkt die Frage.
 
 **Für Fortgeschrittene**
 
 - **Ein Satz oder zwei?** „Wozu das? *Möge ich* Gunst finden“ oder „Wozu *finde ich* solche Gunst?“ Verben auf Alef haben keine eigene Wunschform. *Emza* (אֶמְצָא) kann also Wunsch oder Aussage sein. Waltke versteht es als Wunsch (S. 565 Anm.).
+- **Übersetzungen:** Ein *Wunsch*, „möge ich Gunst finden“: Mendelssohn, Hirsch, Buber-Rosenzweig. Eine *Bedingung*, „wenn ich nur Gunst finde“, dann brauche ich keine Leute: Zunz-Bibel, Philippson, Goldschmidt.
 
 Schlagworte: Übersetzungsfrage
 
@@ -224,7 +230,8 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Das Gesenius-Wörterbuch übersetzt „unversehrt“, erwähnt aber auch die Deutung als Ortsname. So liest es auch Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
+- **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Die Überlieferung ist geteilt. Raschi zur Stelle erklärt „unversehrt“ dreifach: am Körper, am Besitz und in der Tora. Raschbam zur Stelle liest einen Ortsnamen. HALOT stellt beides nebeneinander und verweist auf einen Ort Salim nahe dem alten Schechem. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
+- **Übersetzungen:** „Wohlbehalten“, „gesund“ oder „befriedet“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Ein *Ort*, „nach Salem“: Septuaginta und Peschitta.
 - **Samaritanischer Text:** Er hat *schalom*, „in Frieden“. Das erinnert an Jaakows Wunsch in 28,21, „in Frieden“ zurückzukehren.
 - **„Stadt Schechem“** (ir schechem, עִיר שְׁכֶם): Der Name der Stadt oder „die Stadt *des* Schechem“. So heißt auch der Mann aus Vers 19.
 
@@ -239,7 +246,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. Vermutlich war es ein Gewicht, das als Geld diente (Gesenius-Wörterbuch). Sein Wert ist unbekannt.
+- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“. Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“.
 - **Josua 24,32** nimmt den Vers fast wörtlich auf: Auf diesem Feld wird Josef begraben.
 
 Schlagworte: Seltene Wörter
@@ -253,6 +260,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Wer oder was heißt so?** „Er nannte *ihn*“ (lo, לוֹ) bezieht sich am ehesten auf den Altar. Der Name ist dann ein kleiner Satz: „El *ist* der Gott Jisraels“ (el elohe jisrael, אֵל אֱלֹהֵי יִשְׂרָאֵל). Man kann ihn auch als Anrede verstehen: „El, Gott Jisraels“.
+- **Übersetzungen:** Der *Altar* heißt so: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Jaakow *ruft* oder verkündet diese Worte dort: Hirsch, Buber-Rosenzweig. Die Septuaginta sagt: Er „rief den Gott Jisraels *an*“. Targum Onkelos: Er diente Gott auf dem Altar.
 - **„Jisrael“:** Der neue Name aus 32,29. Jaakow gebraucht ihn hier zum ersten Mal selbst.
 - **Raschi zur Stelle** betont, dass der Altar nicht selbst „Gott“ heißt. Der Name erinnert an das, was Gott dort getan hat.
 

@@ -59,7 +59,7 @@ Schlagworte: Kongruenz
 
 - **Zweimal *ki*, zweimal anders** (ki, כִּי): „Seid nicht zornig, *dass* ihr mich verkauft habt, *denn* Gott hat mich geschickt.“
 - **„Verkauft … geschickt“:** Zwei Verben für dasselbe Ereignis. Subjekt des ersten sind die Brüder, Subjekt des zweiten ist Gott.
-- **„Es glühe nicht in euren Augen“** (al jichar be-enechem, אַל־יִחַר בְּעֵינֵיכֶם): Bild für Zorn, hier auf sich selbst. Dieselbe Wendung gebraucht Rachel in 31,35 gegenüber Lawan.
+- **„Es glühe nicht in euren Augen“** (al jichar be-enechem, אַל־יִחַר בְּעֵינֵיכֶם): Bild für Zorn, hier auf sich selbst. Dieselbe Wendung gebraucht Rachel in 31,35 gegenüber Lawan. „Und es entbrenne nicht“ sagte auch Jehuda zu Josef (44,18).
 
 ## Genesis 45,6
 
@@ -71,6 +71,7 @@ Schlagworte: Kongruenz
 **Für Fortgeschrittene**
 
 - **„*Weder* Pflügen *noch* Ernte“:** Nach „es gibt nicht“ (en) wird „und“ zu „noch“ (Joüon S. 605).
+- **„Und Ernte“** (we-kazir, וְקָצִּיר): Die Masora stellt zwei Verse zusammen (London, Add. Ms. 15282). Nach der Flut verspricht Gott in 8,22, dass „Saat *und Ernte*“ nicht aufhören. Hier fällt in Ägypten beides für Jahre aus.
 - **„Fünf Jahre, die …“** (ascher, אֲשֶׁר): Gemeint ist „*in denen*“. Bei Zeitwörtern bleibt das „in ihnen“ weg (Joüon S. 562).
 - **Ein überzähliger Punkt:** In *kazir* ist das Zade verdoppelt, ohne dass die Grammatik es verlangt. Waltke berichtet von dem Vorschlag, der Punkt solle auf eine auffällige Stelle aufmerksam machen (S. 22).
 
@@ -80,11 +81,12 @@ Schlagworte: Masora
 
 **Für Anfänger**
 
-- **„Rest“ und „Rettung“** (sche'erit, peleta, שְׁאֵרִית, פְלֵיטָה): Das eine kommt von „übrig bleiben“, das andere von „entrinnen“. Beide Wörter stehen öfter für Überlebende.
+- **„Rest“ und „Rettung“** (sche'erit, peleta, שְׁאֵרִית, פְלֵיטָה): Das eine kommt von „übrig bleiben“, das andere von „entrinnen“. Beide Wörter stehen öfter für Überlebende. HALOT versteht „euch einen Rest setzen“ hier als „euch Nachkommen sichern“.
 
 **Für Fortgeschrittene**
 
 - **„Euch am Leben zu erhalten *zu* einer großen Rettung“** (li-fleta, לִפְלֵיטָה): Kann das Ziel meinen: „*damit* es eine große Rettung wird“. Der samaritanische Text hat kein *le-*. Dann ist „Rettung“ Objekt und meint die Geretteten: „euch eine große Schar von Entronnenen am Leben zu erhalten“.
+- **Übersetzungen:** Das *Ziel*, „zu großer Rettung“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Das *Mittel*, „durch große Rettung“: Mendelssohn, Zunz-Bibel.
 - **„Vor euch her“** (lifnechem, לִפְנֵיכֶם): Wörtlich „vor eurem Gesicht“. Mit „schicken“ heißt es: vorausschicken.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
@@ -99,7 +101,7 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Was nach „sondern“ fehlt:** Das Verb „hat geschickt“ muss man aus dem ersten Satz ergänzen (Merwe S. 505). So steht „Gott“ allein da.
-- **„Vater für den Pharao“** (le-aw, לְאָב): Hier ein Titel: Ratgeber, Wesir (Gesenius-Wörterbuch). Raschi zur Stelle erklärt: Gefährte und Schutzherr.
+- **„Vater für den Pharao“** (le-aw, לְאָב): Hier ein Ehrentitel für den Ratgeber. Raschi zur Stelle erklärt: Gefährte und Schutzherr.
 - **Das Wort der Brüder:** „Willst du über uns *herrschen*?“ fragten sie in 37,8 mit demselben Verb. Josef gebraucht es jetzt von Ägypten, nicht von ihnen.
 
 Schlagworte: Stil
@@ -115,6 +117,7 @@ Schlagworte: Stil
 
 - **„So spricht dein Sohn Josef“** (ko amar, כֹּה אָמַר): Mit diesen Worten beginnt man eine Botschaft, die ein anderer ausrichtet. „So“ steht am Anfang, ohne besonders betont zu sein (Joüon S. 550).
 - **„*Gesetzt* hat mich Gott“** (samani, שָׂמַנִי): Dasselbe Verb wie in den Versen 7 und 8. In den Versen 5 bis 9 nennt Josef viermal Gott als den, der gehandelt hat.
+- **„Komm herab!“** (reda, רְדָה): Als Befehl steht diese Form nur noch in Ezechiel 32,19. Die Masora stellt die beiden Stellen nebeneinander (London, Add. Ms. 15282). Dort ruft sie Ägypten hinab zu den Toten. Hier ruft sie Jaakow zu dem Sohn, den er für tot hielt.
 
 ## Genesis 45,10
 
@@ -136,7 +139,8 @@ Schlagworte: Stil
 
 **Für Fortgeschrittene**
 
-- **„Damit du nicht verarmst“** (pen tiwwaresch, פֶּן־תִּוָּרֵשׁ): Nifal von ירשׁ, „in Besitz nehmen, erben“. Wörtlich also „dass du nicht um deinen Besitz kommst“. *Pen* nennt, was verhindert werden soll (vgl. Merwe S. 468).
+- **„Damit du nicht verarmst“** (pen tiwwaresch, פֶּן־תִּוָּרֵשׁ): Nifal von ירשׁ, „in Besitz nehmen, erben“. Wörtlich also „dass du nicht um deinen Besitz kommst“. Die Masora zählt die Form zweimal und nennt als Stichwort „Schlaf“ (Vatikan, hebr. Hs. 14). Gemeint ist Sprüche 20,13: „Liebe den Schlaf nicht, damit du nicht *verarmst*.“ *Pen* nennt, was verhindert werden soll (vgl. Merwe S. 468).
+- **Übersetzungen:** „*Verarmen*“: Philippson, Hirsch, Goldschmidt, HALOT. Weiter gefasst, als *Untergang*: Targum Onkelos, Mendelssohn („verderbest“), Zunz-Bibel und Buber-Rosenzweig („verkümmern“).
 
 ## Genesis 45,12
 
@@ -147,7 +151,7 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„*Mein Mund* ist es, der zu euch redet“** (fi ha-medabber, פִי הַמְדַבֵּר): Der Artikel vor dem Partizip heißt „der, welcher“ (Waltke S. 623).
-- **Was beweist der Mund?** Die Grammatik betont ihn nur. Raschi zur Stelle versteht: in der heiligen Sprache, also ohne den Dolmetscher aus 42,23.
+- **Was beweist der Mund?** Die Grammatik betont ihn nur. Raschi zur Stelle versteht: in der heiligen Sprache, also ohne den Dolmetscher aus 42,23. Ebenso Targum Onkelos: „in *eurer Sprache* rede ich mit euch“.
 - **„Und die Augen meines Bruders Binjamin“:** Nur ihn nennt Josef eigens. Er war am Verkauf nicht beteiligt.
 
 ## Genesis 45,13
@@ -182,7 +186,7 @@ Schlagworte: Plural · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er weinte *über* ihnen“** (alehem, עֲלֵיהֶם): Nicht „ihretwegen“, sondern über sie gebeugt, in der Umarmung (Gesenius-Wörterbuch).
+- **„Er weinte *über* ihnen“** (alehem, עֲלֵיהֶם): Nicht „ihretwegen“, sondern über sie gebeugt, in der Umarmung.
 - **„Danach redeten seine Brüder mit ihm“:** In 37,4 „konnten sie nicht friedlich mit ihm reden“, in 45,3 „konnten sie nicht antworten“. Erst jetzt folgt „reden“ ohne „nicht“.
 
 ## Genesis 45,16
@@ -205,7 +209,7 @@ Schlagworte: Plural · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Fremde Töne:** Das Gesenius-Wörterbuch hält „beladen“ (taan) für aramäisch gefärbt.
+- **Fremde Töne:** HALOT hält „beladen“ (taan) für ein Lehnwort aus dem Aramäischen. Es steht im Mund des Pharao.
 - **„Geht, kommt“** (lechu wo'u, לְכוּ־בֹאוּ): Zwei Befehle ohne „und“. Der samaritanische Text fügt es ein. „Kommt ins Land Kenaan“ ist vom Ziel her gesagt.
 
 Schlagworte: Seltene Wörter
@@ -288,7 +292,8 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Regt euch nicht auf unterwegs“** (al tirgesu, אַל־תִּרְגְּזוּ): Das Verb heißt „beben, erregt sein“, vor Zorn oder vor Furcht. Das Gesenius-Wörterbuch versteht hier „sich erhitzen“, also streiten. Ebenso Raschi zur Stelle nach dem einfachen Sinn: Sie könnten darüber streiten, wer am Verkauf schuld war. Möglich ist auch „habt keine Angst“. **Davon hängt ab, ob Josef vor Streit warnt oder Mut macht.**
+- **„Regt euch nicht auf unterwegs“** (al tirgesu, אַל־תִּרְגְּזוּ): Das Verb heißt „beben, erregt sein“, vor Zorn oder vor Furcht. HALOT versteht hier allgemein „sich aufregen“. Raschi zur Stelle denkt nach dem einfachen Sinn an Streit: Sie könnten darüber streiten, wer am Verkauf schuld war. Möglich ist auch „habt keine Angst“. **Davon hängt ab, ob Josef vor Streit warnt oder Mut macht.**
+- **Übersetzungen:** *Streit*: Targum Onkelos, Philippson („streitet nicht“), auch die Peschitta. *Aufregung*: Goldschmidt („ereifert euch nicht“), Buber-Rosenzweig („erregt euch nicht“). *Angst*: Mendelssohn („fürchtet euch nicht“), Zunz-Bibel, Hirsch („ohne Sorge“).
 
 Schlagworte: Übersetzungsfrage
 
@@ -312,6 +317,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sein Herz erstarrte“** (wajafog libbo, וַיָּפָג לִבּוֹ): Ein seltenes Verb, viermal im Tanach: „kalt, matt werden“. Raschi zur Stelle versteht: Sein Herz ging davon weg, es zu glauben. Der Vers selbst gibt den Unglauben als Grund an.
+- **Übersetzungen:** Es blieb *kalt*, die Nachricht erreichte es nicht: Zunz-Bibel, Philippson. Es war *starr*: Goldschmidt, Buber-Rosenzweig. Es *stand still*: Hirsch.
 - **„Und *dass* er herrscht“** (we-chi hu moschel, וְכִי־הוּא מֹשֵׁל): Die Rede beginnt wörtlich und geht mit „und dass“ weiter. *Ki* kann auch bekräftigen: „ja, *er* herrscht“.
 
 Schlagworte: Seltene Wörter
@@ -325,6 +331,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Hören und sehen:** Die Worte allein genügen nicht. Erst nach „er sah die Wagen“ (ha-agalot, הָעֲגָלוֹת) folgt „er lebte auf“.
+- **Welcher Geist?** Die Übersetzer verstehen Jaakows eigenen Lebensgeist. Targum Onkelos versteht den „Geist der *Heiligkeit*“: Er ruhte nun wieder auf Jaakow. Ähnlich Raschi zur Stelle: Die Schechina, Gottes Gegenwart, kehrte zu ihm zurück.
 - **Wagen oder Kalb?** Raschi zur Stelle hört in „Wagen“ (agalot) das „Kalb“ (egla) aus Deuteronomium 21: Über diesen Abschnitt habe Josef mit seinem Vater gelernt, bevor sie getrennt wurden. Die Wagen waren dann ein Zeichen, das nur Jaakow verstand.
 - **Gegenstück zu Vers 26:** Dort wurde das Herz kalt, hier wird der Geist lebendig.
 
@@ -341,6 +348,7 @@ Schlagworte: Wortspiel
 
 - **„Ich will gehen und ihn sehen“** (elecha we-er'ennu, אֵלְכָה וְאֶרְאֶנּוּ): Die Wunschform der ersten Person drückt den Entschluss aus (Joüon S. 346, Waltke S. 573).
 - **„Josef, *mein Sohn*, lebt noch“:** Die Söhne hatten in Vers 26 auch von Macht über Ägypten gesprochen. Jaakow nimmt nur das eine auf und setzt „mein Sohn“ dazu.
+- **Übersetzungen zu „Genug!“** (raw, רַב): „*Genug*“, mehr braucht er nicht: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Zuviel*“, er fasst es kaum: Hirsch. „*Groß* ist mir die Freude“: Targum Onkelos. Ähnlich Septuaginta und Peschitta: „Groß ist das für mich.“
 - **Der Name wechselt:** In Vers 27 lebte „Jaakow“ auf, hier spricht „Jisrael“.
 
 Schlagworte: Namen

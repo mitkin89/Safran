@@ -17,7 +17,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Aus der Gesamtheit seiner Brüder“** (mi-kze, מִקְצֵה): *Kaze* heißt „Ende, Rand“. Hier kann es „aus dem Ganzen“ heißen. Raschi zur Stelle hört „vom Rand“ und denkt an die Schwächsten. **Davon hängt ab, ob Josef einfach fünf Brüder nahm oder sie gezielt aussuchte.**
+- **„Aus der Gesamtheit seiner Brüder“** (mi-kze, מִקְצֵה): *Kaze* heißt „Ende, Rand“. Hier kann es „aus dem Ganzen“ heißen. Raschi zur Stelle hört „vom Rand“ und denkt an die Schwächsten. Alter denkt an das Gegenteil: In Richter 18,2 wählen die Daniten mit einem verwandten Ausdruck fünf *tüchtige* Männer aus. **Davon hängt ab, ob Josef einfach fünf Brüder nahm oder sie gezielt aussuchte.**
 - **Übersetzungen:** „Ein Teil“ oder „einige“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Aus dem Kreis“ der Brüder: Buber-Rosenzweig. „Von den jüngsten“: Mendelssohn.
 - **Samaritanisch** steht zusätzlich „er nahm *mit sich*“.
 
@@ -264,7 +264,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las auch die Septuaginta. Die Peschitta stützt den masoretischen Text: „von Stadt zu Stadt“. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
+- **„Umsiedeln“ oder „zu Knechten machen“?** Masoretisch heißt es „er führte es hinüber in die Städte“ (he'ewir oto le-arim, הֶעֱבִיר אֹתוֹ לֶעָרִים). Der samaritanische Text hat „er machte es dienstbar zu Knechten“. So las auch die Septuaginta. Die Peschitta stützt den masoretischen Text: „von Stadt zu Stadt“. Der Unterschied beruht auf Resch (ר) und Dalet (ד), die einander sehr ähnlich sehen. Luzzatto verteidigt den masoretischen Text: „Zu Knechten knechten“ sagt das Hebräische sonst nie. **Davon hängt ab, ob das Volk den Ort wechselt oder den Stand.**
 - **Übersetzungen:** Alle sechs deutschen Übersetzungen siedeln um. „In die Städte“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Städteweise“, also jede Stadt zusammen: Hirsch.
 - **Warum in Städte?** Raschi zur Stelle versteht: von einer Stadt in die andere, als Zeichen, dass das Land ihnen nicht mehr gehört.
 
@@ -402,7 +402,7 @@ Schlagworte: Schwur · Höflichkeit
 
 - **„Er verneigte sich“** (wajischtachu, וַיִּשְׁתַּחוּ): Vor wem, sagt der Text nicht. Es kann ein Dank an Gott sein oder eine Verbeugung vor Josef. In 37,7 verneigten sich im Traum die Garben vor ihm.
 - **„Am Kopfende des Bettes“** (al rosch ha-mitta, עַל־רֹאשׁ הַמִּטָּה): *Al* heißt hier „auf“: Er verneigt sich im Liegen, wie König David in 1 Könige 1,47. „*Das* Bett“ meint „*sein* Bett“ (Waltke S. 243).
-- **„Bett“ oder „Stab“?** Die Buchstaben המטה lassen zwei Lesungen zu: *ha-mitta*, „das Bett“, und *ha-matte*, „der Stab“. Die Masoreten lesen „Bett“. Septuaginta und Peschitta verstanden „Stab“. Für „Bett“ spricht 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. **Davon hängt ab, ob Jaakow sich im Liegen verneigt oder auf seinen Stab gestützt.**
+- **„Bett“ oder „Stab“?** Die Buchstaben המטה lassen zwei Lesungen zu: *ha-mitta*, „das Bett“, und *ha-matte*, „der Stab“. Die Masoreten lesen „Bett“. Septuaginta und Peschitta verstanden „Stab“. Für „Bett“ spricht 48,2: Dort setzt Jisrael sich „auf das Bett“, mit denselben Buchstaben. Luzzatto wendet gegen den Stab ein: Wer sich aufstützt, verneigt sich nicht. **Davon hängt ab, ob Jaakow sich im Liegen verneigt oder auf seinen Stab gestützt.**
 - **Übersetzungen:** Alle sechs deutschen Übersetzungen haben „Bett“. „*Zum* Kopfende hin“, also eine Richtung: Mendelssohn, Hirsch, Buber-Rosenzweig. „*Am* Kopfende“, also der Ort: Zunz-Bibel, Philippson, Goldschmidt.
 
 Schlagworte: Schwur · Übersetzungsfrage

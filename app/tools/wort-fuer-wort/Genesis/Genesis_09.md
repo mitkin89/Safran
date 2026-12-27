@@ -6,7 +6,7 @@
 
 **Für Fortgeschrittene**
 
-- **Was fehlt:** In 1,28 folgten noch „unterwerft sie“ und „herrscht“. Hier bricht der Segen nach „füllt die Erde“ ab. Über das Verhältnis zu den Tieren spricht der nächste Vers, mit ganz anderen Worten.
+- **Was fehlt:** In 1,28 folgten noch „unterwerft sie“ und „herrscht“. Hier bricht der Segen nach „füllt die Erde“ ab. Über das Verhältnis zu den Tieren spricht der nächste Vers, mit ganz anderen Worten. Die Septuaginta füllt die Lücke auf: „und herrscht über sie“.
 - **„Gott segnete *Noach und seine Söhne*“:** Vor beiden Gliedern steht ein eigenes „et“. Der Segen gilt allen vier Männern, nicht nur dem Vater.
 
 Schlagworte: Segen
@@ -15,14 +15,15 @@ Schlagworte: Segen
 
 **Für Anfänger**
 
-- **„Eure Furcht“** (mora'achem, מוֹרַאֲכֶם): Von „fürchten“ (jare, ירא). Gemeint ist nicht die Furcht, die ihr habt, sondern die Furcht *vor euch* (Gesenius-Wörterbuch).
+- **„Eure Furcht“** (mora'achem, מוֹרַאֲכֶם): Von „fürchten“ (jare, ירא). Gemeint ist nicht die Furcht, die ihr habt, sondern die Furcht *vor euch*. Mit „und“ davor steht das Wort in der Tora zweimal, notiert die Masora (Vatikan, hebr. Hs. 14). In Deuteronomium 11,25 legt Gott diese Furcht auf das ganze Land.
 - **„Euer Schrecken“** (chittechem, חִתְּכֶם): Ein seltenes Wort neben dem ersten. Beide zusammen verstärken einander.
 
 **Für Fortgeschrittene**
 
-- **„Wovon der Erdboden sich regt“** (tirmos, תִּרְמֹשׂ): Subjekt ist der Erdboden. Er „wimmelt“ von Tieren (Gesenius-Wörterbuch).
+- **„Wovon der Erdboden sich regt“** (tirmos, תִּרְמֹשׂ): Subjekt ist der Erdboden. Er „wimmelt“ von Tieren. So verstehen es auch Philippson, Goldschmidt und HALOT. Mendelssohn, Zunz-Bibel, Hirsch und Buber-Rosenzweig machen die Tiere zum Subjekt: „was auf dem Boden sich regt“.
 - **Wechsel der Präposition:** Erst zweimal „auf“ (al), dann zweimal „in, mit“ (be-). Man kann verstehen: „samt allem, was sich regt“, oder: „alles, was sich regt, ist in eure Hand gegeben“.
-- **„Sie sind gegeben“** (nittanu, נִתָּנוּ): Nifal ohne Nennung des Gebers. Der samaritanische Text hat: „ich habe es gegeben“.
+- **Übersetzungen:** Die Furcht liegt auch auf Kriechtieren und Fischen: Philippson, Goldschmidt, Buber-Rosenzweig. Mit ihnen beginnt ein neuer Gedanke, und nur sie sind „in eure Hand gegeben“: Mendelssohn, Zunz-Bibel, Hirsch.
+- **„Sie sind gegeben“** (nittanu, נִתָּנוּ): Nifal ohne Nennung des Gebers. Der samaritanische Text hat: „ich habe es gegeben“. Auch in der Septuaginta spricht Gott hier als „ich“.
 
 Schlagworte: Suffix · Textvarianten
 
@@ -36,7 +37,7 @@ Schlagworte: Suffix · Textvarianten
 **Für Fortgeschrittene**
 
 - **Verweis auf Kapitel 1:** „Ich habe euch gegeben“ steht auch in 1,29. Dort waren es Pflanzen. Das „wie“ stellt jetzt die Tiere daneben.
-- **„Was sich regt“** (remess, רֶמֶשׂ): Sonst nur die Kriechtiere, hier alles, was sich auf der Erde bewegt (Gesenius-Wörterbuch).
+- **„Was sich regt“** (remess, רֶמֶשׂ): Sonst nur die Kriechtiere, hier alles, was sich auf der Erde bewegt.
 - **„Das *es* lebendig ist“** (hu, הוּא): Im Nebensatz mit „welcher“ wird das Subjekt noch einmal genannt. Bei Adjektiven ist das üblich (Joüon S. 561, Gesenius § 138b).
 - **„Das alles“** (et kol, אֶת כֹּל): „Alles“ gilt auch ohne Artikel als bestimmt, daher das Objektzeichen (Gesenius § 117c).
 
@@ -50,6 +51,7 @@ Schlagworte: Suffix · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Mit seiner Seele, seinem Blut“** (damo, דָמוֹ): Zwischen beiden steht kein „und“. „Sein Blut“ erklärt „seine Seele“: das heißt, sein Blut (Waltke S. 670).
+- **Übersetzungen:** Seele und Blut sind hier dasselbe: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Dessen Blut noch in seiner Seele ist“: Hirsch, ähnlich HALOT. Raschi zur Stelle hört zwei Verbote: Fleisch vom lebenden Tier, „solange seine Seele darin ist“, und Blut vom lebenden Tier.
 - **Das Objekt steht vorn:** „Fleisch … sollt ihr nicht essen.“ So beginnt der Satz mit dem Wort, um das es geht.
 
 Schlagworte: Nefesch · Apposition
@@ -63,8 +65,10 @@ Schlagworte: Nefesch · Apposition
 
 **Für Fortgeschrittene**
 
-- **„Euer Blut *für eure Seelen*“** (lenafschotechem, לְנַפְשֹׁתֵיכֶם): Das *le-* ist mehrdeutig. Das Gesenius-Wörterbuch versteht „das Blut eurer Seelen“, also euer Lebensblut. Möglich ist auch „um eures Lebens willen“.
-- **„Von der Hand eines Mannes, seines Bruders“** (isch achiw, אִישׁ אָחִיו): Eine knappe Wendung. Das Gesenius-Wörterbuch versteht sie als „gegenseitig“: von jedem für den anderen. Die übliche Erklärung „von der Hand des Bruders eines jeden“ hält Gesenius für unwahrscheinlich (§ 139c).
+- **„Euer Blut *für eure Seelen*“** (lenafschotechem, לְנַפְשֹׁתֵיכֶם): Das *le-* ist mehrdeutig. Es kann für ein „von“ stehen: „das Blut eurer Seelen“. So versteht es HALOT: „euer eigenes Blut“. Raschi zur Stelle bezieht den Satz auf den, der sein *eigenes* Blut vergießt. Möglich ist auch „um eures Lebens willen“.
+- **Übersetzungen:** „Das Blut eures Lebens“ oder „eurer Seelen“: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig, ähnlich Hirsch. „Woran euer Leben hängt“: Mendelssohn. „Für euer Leben“: Philippson.
+- **„Von der Hand eines Mannes, seines Bruders“** (isch achiw, אִישׁ אָחִיו): Eine knappe Wendung. HALOT versteht sie als „gegenseitig“: von jedem für den anderen. Die übliche Erklärung „von der Hand des Bruders eines jeden“ hält Gesenius für unwahrscheinlich (§ 139c).
+- **Übersetzungen:** Der *Getötete* ist der Bruder: Targum Onkelos, Zunz-Bibel, Goldschmidt. Der *Täter* ist der Bruder: Mendelssohn, Philippson („selbst an seinem Verwandten“), Hirsch, Buber-Rosenzweig. Der samaritanische Text und die Peschitta glätten: „eines Mannes *und* seines Bruders“.
 - **„Bruder“ nach 4,9:** Jeder Mensch heißt hier Bruder des anderen. Das erinnert an Kajins Frage nach dem „Hüter meines Bruders“.
 
 Schlagworte: Übersetzungsfrage
@@ -80,7 +84,8 @@ Schlagworte: Übersetzungsfrage
 
 - **Spiegelbild:** Vergießen, Blut, Mensch, dann Mensch, Blut, vergießen. Der zweite Teil dreht den ersten um. „Mensch“ steht zweimal in der Mitte.
 - **„*Durch* den Menschen“ oder „*für* den Menschen“?** (ba'adam, בָּאָדָם): Die Grammatiken verstehen „durch“ (Gesenius § 121f, Waltke S. 197, Merwe S. 340). *Be-* kann aber auch den Preis angeben: „um des Menschen willen“. **Davon hängt ab, ob der Vers Menschen das Richten überträgt oder nur den Wert des getöteten Menschen nennt.**
-- **„Denn im Bild Gottes“** (bezelem, בְּצֶלֶם): Der Satz begründet mit 1,27. Gott spricht dabei von sich in der dritten Person.
+- **Übersetzungen:** Alle sechs verglichenen deutschen Übersetzungen haben „durch“. Targum Onkelos denkt an ein Gericht: „mit Zeugen, nach dem Spruch der Richter“. Der Septuaginta fehlt das Wort. Dort heißt es: „Sein Blut wird *für sein Blut* vergossen“.
+- **„Denn im Bild Gottes“** (bezelem, בְּצֶלֶם): Der Satz begründet mit 1,27. Gott spricht dabei von sich in der dritten Person. Die Septuaginta gleicht wohl an: „*ich* habe den Menschen gemacht“.
 
 Schlagworte: Übersetzungsfrage · Dichtung · Partizip
 
@@ -127,9 +132,9 @@ Schlagworte: Bund · Partizip
 
 **Für Fortgeschrittene**
 
-- **Das *be-* der Aufzählung:** „An Vögeln, an Vieh, an allem Wild“ (ba'of babehema, בָּעוֹף בַּבְּהֵמָה): Es zählt auf, woraus das Ganze besteht (Gesenius-Wörterbuch). Im Deutschen fällt es weg.
+- **Das *be-* der Aufzählung:** „An Vögeln, an Vieh, an allem Wild“ (ba'of babehema, בָּעוֹף בַּבְּהֵמָה): Es zählt auf, woraus das Ganze besteht. Im Deutschen fällt es weg.
 - **„Die aus der Arche Hinausgehenden“** (joz'e ha-tewa, יֹצְאֵי הַתֵּבָה): Partizip direkt vor dem Nomen, ohne „aus“ (Gesenius § 116h, Joüon S. 387, Waltke S. 617).
-- **„Bis zu allem Wild der Erde“** (lechol, לְכֹל): Das *le-* fasst zusammen: „nämlich alle“ (Gesenius-Wörterbuch).
+- **„Bis zu allem Wild der Erde“** (lechol, לְכֹל): Das *le-* ist hier schwer zu bestimmen. Es kann zusammenfassen, „nämlich alle“, oder das Ziel nennen. Zunz-Bibel und Philippson übersetzen „*für* alles Getier“, Hirsch „*bis zu* allem Lebendigen“. In der Septuaginta fehlen die Worte.
 
 ## Genesis 9,11
 
@@ -142,6 +147,7 @@ Schlagworte: Bund · Partizip
 
 - **„Durch das Wasser“** (mimme, מִמֵּי): *Min*, „von her“, nennt beim Passiv die Ursache (Waltke S. 213). Nach Joüon ist es hier eher das Mittel als der eigentliche Urheber (S. 454).
 - **„Abgeschnitten werden“** (jikkaret, יִכָּרֵת): Dasselbe Verb (karat, כרת) dient sonst zum „Schneiden“ eines Bundes.
+- **„Ich richte meinen Bund auf“** (wa-hakimoti, וַהֲקִמֹתִי): Dasselbe Verb kann heißen, einen Bund zu schließen oder einen bestehenden zu halten. Hirsch übersetzt deshalb „aufrecht halten“, die anderen „errichten“ oder „stiften“.
 - **Was ist zugesagt?** Kein „Wasser der Flut“, keine Flut „zum Verderben der Erde“. Der Satz spricht nur von der Flut, nicht von jedem Unglück.
 
 Schlagworte: Bund · Verneinung · Passiv
@@ -155,7 +161,8 @@ Schlagworte: Bund · Verneinung · Passiv
 
 **Für Fortgeschrittene**
 
-- **„Das ich gebe“** (noten, נֹתֵן): Partizip. Es zeigt die Handlung im Vollzug.
+- **„Das ich gebe“** (noten, נֹתֵן): Partizip. Es zeigt die Handlung im Vollzug. *Was* Gott gibt, ist nicht eindeutig: das Zeichen oder den Bund. Das Wort für „das“ (ascher, אֲשֶׁר) ändert seine Form im Hebräischen nie und verrät es nicht.
+- **Übersetzungen:** Gott gibt das *Zeichen*: Mendelssohn, Zunz-Bibel, Philippson, ebenso HALOT. Er gibt den *Bund*: Hirsch, Goldschmidt, Buber-Rosenzweig.
 - **„Für Geschlechter der Dauer“** (ledorot olam, לְדֹרֹת עוֹלָם): *Olam* ist eine Zeit, deren Ende man nicht sieht. Ein Ende nennt der Vers nicht.
 
 ## Genesis 9,13
@@ -168,6 +175,7 @@ Schlagworte: Bund · Verneinung · Passiv
 **Für Fortgeschrittene**
 
 - **„Ich habe gesetzt“ oder „ich setze hiermit“?** (natatti, נָתַתִּי): Das Perfekt erlaubt beides (siehe Karte „Perfekt mit Gegenwartssinn“). **Davon hängt ab, ob es den Bogen schon gab und er nun zum Zeichen wird oder ob er jetzt zum ersten Mal erscheint.**
+- **Übersetzungen:** „Ich *habe* gesetzt“ oder „gegeben“: Mendelssohn, Hirsch. „Ich *setze*“ oder „gebe“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
 - **Der Bogen steht betont vorn:** Vor dem Objekt steht dabei „et“, anders als bei den Tieren in 8,17 (Joüon S. 415).
 
 Schlagworte: Übersetzungsfrage · Perfekt
@@ -176,11 +184,11 @@ Schlagworte: Übersetzungsfrage · Perfekt
 
 **Für Anfänger**
 
-- **„Wenn ich Wolken wölke“** (be'aneni anan, בְּעַנְנִי עָנָן): Verb und Nomen aus einer Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“). In diesem Sinn steht das Verb nur hier (Gesenius-Wörterbuch).
+- **„Wenn ich Wolken wölke“** (be'aneni anan, בְּעַנְנִי עָנָן): Verb und Nomen aus einer Wurzel (siehe Karte „Gleiche Wurzel in Verb und Nomen“). In diesem Sinn steht das Verb nur hier. HALOT umschreibt: „erscheinen lassen“, nämlich Wolken.
 
 **Für Fortgeschrittene**
 
-- **Wo beginnt der Hauptsatz?** Möglich ist: „Wenn ich Wolken bringe, *dann erscheint* der Bogen.“ Waltke zieht das Erscheinen noch zum „wenn“ und beginnt erst mit Vers 15: „*dann gedenke ich*“ (S. 539). Der Form nach ist jedes Mal nur ein „und“ da.
+- **Wo beginnt der Hauptsatz?** Möglich ist: „Wenn ich Wolken bringe, *dann erscheint* der Bogen.“ Waltke zieht das Erscheinen noch zum „wenn“ und beginnt erst mit Vers 15: „*dann gedenke ich*“ (S. 539). So bauen auch alle sechs verglichenen deutschen Übersetzungen den Satz. Der Form nach ist jedes Mal nur ein „und“ da.
 - **„Er wird gesehen“** (nir'ata, נִרְאֲתָה): Nifal, wie bei den Berggipfeln in 8,5.
 
 Schlagworte: Waw · Satzbau
@@ -193,7 +201,7 @@ Schlagworte: Waw · Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Das Wasser wird nicht mehr *zur Flut*“** (lemabbul, לְמַבּוּל): „Sein“ mit *le-* bedeutet „werden zu“. Regen gibt es weiterhin, aber er wird keine Flut.
+- **„Das Wasser wird nicht mehr *zur Flut*“** (lemabbul, לְמַבּוּל): „Sein“ mit *le-* bedeutet „werden zu“. Regen gibt es weiterhin, aber er wird keine Flut. Die Masora hält fest, dass das Wort nur hier ohne Artikel so steht (Vatikan, hebr. Hs. 14). Mit Artikel, *la-mabbul*, steht es in Psalm 29,10.
 - **Einzahl vor Mehrzahl** (jihje … ha-majim, יִהְיֶה … הַמַּיִם): „Wasser“ ist im Hebräischen immer Mehrzahl. Das vorangestellte Verb steht hier trotzdem in der Einzahl.
 
 ## Genesis 9,16
@@ -206,7 +214,7 @@ Schlagworte: Waw · Satzbau
 **Für Fortgeschrittene**
 
 - **Wer soll sich erinnern?** Das Zeichen ist im Wortlaut zuerst für Gott da: *Er* sieht den Bogen, *er* gedenkt.
-- **„Zwischen *Gott* und …“:** Gott spricht und sagt doch nicht „zwischen mir“. Der Satz klingt dadurch förmlich.
+- **„Zwischen *Gott* und …“:** Gott spricht und sagt doch nicht „zwischen mir“. Der Satz klingt dadurch förmlich. Die Septuaginta gleicht wohl an: „zwischen *mir*“.
 
 Schlagworte: Bund
 
@@ -243,7 +251,8 @@ Schlagworte: Nominalsatz · Namen
 **Für Fortgeschrittene**
 
 - **„Die ganze Erde“** (kol ha'arez, כָל הָאָרֶץ): Gemeint sind ihre Bewohner. Das Verb steht weiblich in der Einzahl, passend zu „Erde“.
-- **„Sie breitete sich aus“** (nafeza, נָפְצָה): Die Wurzel ist umstritten. Das Gesenius-Wörterbuch führt ein Kal von נפץ an. Die Grammatik von Gesenius sieht ein Nifal von פצץ, das sie mit פוץ, „zerstreuen“, gleichsetzt (§ 67dd). Dieses „zerstreuen“ prägt die Erzählung vom Turm in Kapitel 11.
+- **„Sie breitete sich aus“** (nafeza, נָפְצָה): Die Wurzel ist umstritten. HALOT nimmt eine eigene Wurzel an, נפץ, „sich zerstreuen“. Die Grammatik von Gesenius sieht ein Nifal von פצץ, das sie mit פוץ, „zerstreuen“, gleichsetzt (§ 67dd). Dieses „zerstreuen“ prägt die Erzählung vom Turm in Kapitel 11.
+- **Übersetzungen:** „Bevölkert“ oder „besetzt“: Mendelssohn, Zunz-Bibel, Philippson. „Ging auseinander“ oder „zerstreute sich“: Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („verstreute sich“).
 
 ## Genesis 9,20
 
@@ -255,6 +264,7 @@ Schlagworte: Nominalsatz · Namen
 **Für Fortgeschrittene**
 
 - **Was begann Noach?** (wajachel, וַיָּחֶל): Wörtlich „Noach begann, der Mann des Ackers, und pflanzte“. Entweder heißt das: Er begann, Landmann zu sein. Oder: Er, der Landmann, pflanzte als Erster einen Weinberg. **Davon hängt ab, ob der Ackerbau oder nur der Weinbau das Neue ist.** Nach 4,2 gab es Ackerbau schon vor der Flut.
+- **Übersetzungen:** Er begann, Landmann zu sein: Philippson, Hirsch, Buber-Rosenzweig. Der Landmann begann zu pflanzen: Zunz-Bibel, Goldschmidt. Er war „der Erste, der einen Weinberg pflanzte“: Mendelssohn. Raschi zur Stelle hört in *wajachel* eine andere Bedeutung derselben Buchstaben, „entweihen“: Noach machte sich gemein, weil er zuerst Wein pflanzte.
 
 Schlagworte: Übersetzungsfrage
 
@@ -267,7 +277,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Sein Zelt“ mit He geschrieben** (oholo, אָהֳלֹה): Die Endung „sein“ schreibt man sonst mit Waw. Das He ist eine ältere Schreibweise. Sie steht bei diesem Wort auch in 12,8, 13,3 und 35,21 (Gesenius § 91e, Joüon S. 266).
+- **„Sein Zelt“ mit He geschrieben** (oholo, אָהֳלֹה): Die Endung „sein“ schreibt man sonst mit Waw. Das He ist eine ältere Schreibweise. Sie steht bei diesem Wort auch in 12,8, 13,3 und 35,21 (Gesenius § 91e, Joüon S. 266). Auch die Masora zählt diese vier Stellen (Berlin, Ms. or. quart. 9).
 - **Knapp erzählt:** Trinken, betrunken werden, sich entblößen. Der Text urteilt nicht.
 
 ## Genesis 9,22
@@ -307,7 +317,7 @@ Schlagworte: Wortstellung · Stil
 **Für Fortgeschrittene**
 
 - **„Das, *was* ihm getan hatte“** (et ascher, אֵת אֲשֶׁר): Ein ganzer Nebensatz ist das Objekt (Waltke S. 180, Joüon S. 415).
-- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491).
+- **„Sein *jüngster* Sohn“** (ha-katan, הַקָּטָן): „Der kleine“ mit Artikel ergibt den höchsten Grad (Gesenius § 133g). Nach der üblichen Reihe „Schem, Cham, Jefet“ wäre Cham aber der mittlere. Auch Joüon sieht diese Spannung. „Der jüngere von zweien“ kann der Artikel nach ihm kaum bedeuten (S. 491). Alle sechs verglichenen deutschen Übersetzungen bleiben bei „jüngster“, ebenso HALOT. Raschi zur Stelle löst es anders: „klein“ heiße hier „untauglich, verachtet“. Er vergleicht Jeremia 49,15.
 
 Schlagworte: Steigerung
 
@@ -321,7 +331,7 @@ Schlagworte: Steigerung
 
 - **„Knecht der Knechte“** (ewed awadim, עֶבֶד עֲבָדִים): Einzahl und Mehrzahl desselben Wortes bilden den höchsten Grad: der niedrigste Knecht (Joüon S. 491, Waltke S. 154). Ebenso gebaut ist „Lied der Lieder“.
 - **Kenaan, nicht Cham:** Der Name des Täters fällt nicht. Der Text begründet das nicht.
-- **„Seinen Brüdern“** (le'echaw, לְאֶחָיו): Das können Kenaans Brüder aus 10,6 sein oder allgemein die Verwandten, also Schem und Jefet.
+- **„Seinen Brüdern“** (le'echaw, לְאֶחָיו): Das können Kenaans Brüder aus 10,6 sein oder allgemein die Verwandten, also Schem und Jefet. HALOT denkt an Blutsverwandte im weiteren Sinn.
 
 Schlagworte: Steigerung · Fluch
 
@@ -335,7 +345,8 @@ Schlagworte: Steigerung · Fluch
 **Für Fortgeschrittene**
 
 - **Nicht Schem, sondern sein Gott wird gepriesen:** „Der EWIGE, der *Gott Schems*“. Zum ersten Mal verbindet die Tora Gott so mit dem Namen eines Menschen.
-- **„Ihm“ oder „ihnen“?** (lamo, לָמוֹ): Ein dichterisches Wort, das meist „ihnen“ heißt. Joüon hält es hier und in Vers 27 wahrscheinlich für „ihm“ (S. 314), Waltke übersetzt ebenso (S. 569). „Ihnen“ wären die Nachkommen Schems.
+- **„Ihm“ oder „ihnen“?** (lamo, לָמוֹ): Ein dichterisches Wort, das meist „ihnen“ heißt. Joüon hält es hier und in Vers 27 wahrscheinlich für „ihm“ (S. 314), Waltke übersetzt ebenso (S. 569), HALOT mit Fragezeichen. „Ihnen“ wären die Nachkommen Schems.
+- **Übersetzungen:** „Ihm“: Philippson, Buber-Rosenzweig. „Ihnen“: Targum Onkelos, Zunz-Bibel, Hirsch, Goldschmidt, ebenso Mendelssohn („ihr Knecht“).
 
 Schlagworte: Segen · Dichtung
 
@@ -343,12 +354,13 @@ Schlagworte: Segen · Dichtung
 
 **Für Anfänger**
 
-- **„Jaft“ und „Jefet“** (יַפְתְּ, יֶפֶת): Ein Wortspiel: „Weiten Raum gebe Gott dem Jefet“. Das Verb kommt von „weit sein“ (פתה), in dieser Bedeutung ist die Form einmalig.
+- **„Jaft“ und „Jefet“** (יַפְתְּ, יֶפֶת): Ein Wortspiel: „Weiten Raum gebe Gott dem Jefet“. Das Verb kommt von „weit sein“ (פתה), in dieser Bedeutung ist die Form einmalig. Hirsch denkt wohl an ein gleich geschriebenes Verb für „zugänglich sein“. Er übersetzt: „Gemüter öffnet Gott dem Japhet“.
 
 **Für Fortgeschrittene**
 
 - **Kurzform ohne Hilfsvokal:** *Jaft* ist ein verkürztes Hifil, daher die harte Endung mit zwei Konsonanten (Gesenius § 75gg).
 - **Wer wohnt in den Zelten Schems?** (wejischkon, וְיִשְׁכֹּן): „*Er* wohne“ kann Jefet meinen, so übersetzt Waltke (S. 654). Es kann auch Gott meinen, das Subjekt davor. **Davon hängt ab, ob der Satz Jefet Gastrecht bei Schem gibt oder Gottes Gegenwart bei Schem ansagt.** Von derselben Wurzel kommt *mischkan*, das Wüstenheiligtum.
+- **Übersetzungen:** *Gott* wohnt bei Schem: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, ebenso Raschi zur Stelle. „*Er* wohne“, wohl Jefet: Philippson, Goldschmidt, Buber-Rosenzweig.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
 

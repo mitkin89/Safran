@@ -3,12 +3,13 @@
 **Für Anfänger**
 
 - **„Neunundneunzig Jahre alt“** (ben tisch'im schana, בֶּן תִּשְׁעִים שָׁנָה): Wörtlich „ein Sohn von neunzig Jahren und neun Jahren“. So gibt das Hebräische das Alter an.
-- **„El Schaddaj“** (אֵל שַׁדַּי): Dieser Gottesname steht hier zum ersten Mal. Woher *Schaddaj* kommt, ist umstritten. Üblich ist „der Allmächtige“.
+- **„El Schaddaj“** (אֵל שַׁדַּי): Dieser Gottesname steht hier zum ersten Mal. Woher *Schaddaj* kommt, ist umstritten. Üblich ist „der Allmächtige“. HALOT hält die Herkunft für ungeklärt und nennt als einen Vorschlag das akkadische Wort für „Berg“. Die Septuaginta umgeht den Namen: „*dein* Gott“.
 
 **Für Fortgeschrittene**
 
-- **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt (Gesenius-Wörterbuch).
+- **„Geh vor mir umher“** (hithallech lefanaj, הִתְהַלֵּךְ לְפָנַי): Hitpael von „gehen“. Chanoch und Noach gingen „*mit*“ Gott (5,22 und 6,9), Awram soll „*vor*“ ihm gehen. Gemeint ist ein Leben, das Gott gefällt. So verstanden es die Septuaginta und die Peschitta: „Sei wohlgefällig vor mir“. Targum Onkelos sagt: „*Diene* vor mir“.
 - **„Und sei ganz“** (wehje tamim, וֶהְיֵה תָמִים): *Tamim* heißt „ganz, ohne Fehler“, wie bei Noach in 6,9. Der zweite Befehl kann neben dem ersten stehen oder sein Ergebnis nennen: „dann wirst du ganz sein“.
+- **Übersetzungen:** Awram *soll* so *sein*: Mendelssohn („ungetheiltes Herzens“), Zunz-Bibel („makellos“), Goldschmidt („tadellos“), Buber-Rosenzweig („ganz“). Er soll es erst *werden*: Philippson („werde vollkommen“), Hirsch („werde vollendet“).
 
 Schlagworte: Gottesnamen · Hitpael
 
@@ -17,7 +18,7 @@ Schlagworte: Gottesnamen · Hitpael
 **Für Anfänger**
 
 - **„Bund“** (berit, בְּרִית): Das Leitwort des Kapitels. Es steht hier dreizehnmal.
-- **„Über alle Maßen“** (bim'od me'od, בִּמְאֹד מְאֹד): *Me'od* heißt „sehr“ und ist eigentlich ein Nomen, „Kraft“. Verdoppelt meint es den höchsten Grad (Gesenius-Wörterbuch). Die Wendung kehrt in den Versen 6 und 20 wieder.
+- **„Über alle Maßen“** (bim'od me'od, בִּמְאֹד מְאֹד): *Me'od* heißt „sehr“ und ist eigentlich ein Nomen, „Kraft“, so noch in Deuteronomium 6,5. Verdoppelt meint es den höchsten Grad. Die Wendung kehrt in den Versen 6 und 20 wieder.
 
 **Für Fortgeschrittene**
 
@@ -39,12 +40,12 @@ Schlagworte: Gottesnamen · Hitpael
 **Für Anfänger**
 
 - **„Mit dir“** (ittach, אִתָּךְ): Die Endung sieht weiblich aus. Es ist aber die männliche Form *ittecha*, wie sie an einer Sprechpause lautet.
-- **„Menge“** (hamon, הֲמוֹן): Eigentlich eine wogende, lärmende Menge (Gesenius-Wörterbuch).
+- **„Menge“** (hamon, הֲמוֹן): Eigentlich eine wogende, lärmende Menge. Das hört man bei Hirsch („wogende Menge“) und Buber-Rosenzweig („Getümmel“) noch.
 
 **Für Fortgeschrittene**
 
 - **„Ich: siehe, mein Bund ist mit dir“** (ani, אֲנִי): Das „ich“ steht allein vor dem Satz. In Vers 9 folgt das Gegenstück „und *du*“. So verteilen die Fürwörter die beiden Seiten des Bundes (Merwe S. 426).
-- **„Zum Vater“** (le'aw, לְאַב): Die verbundene Form von „Vater“ heißt sonst *awi*. Die kurze Form *aw* steht hier mit Blick auf den Namen (Joüon S. 292).
+- **„Zum Vater“** (le'aw, לְאַב): Die verbundene Form von „Vater“ heißt sonst *awi*. Die kurze Form *aw* steht hier mit Blick auf den Namen (Joüon S. 292). Mit „zu“ davor gibt es sie nur an dieser Stelle. Die Masora notiert: „einmalig, mit Patach“, also mit kurzem a (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Gegenüberstellung · Namen
 
@@ -79,6 +80,7 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Anfänger**
 
 - **„Ich richte auf“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. So hieß es auch beim Bund mit Noach (6,18).
+- **Übersetzungen:** Den Bund *errichten*: Zunz-Bibel („aufstellen“), Philippson, Goldschmidt, Buber-Rosenzweig. Ihn *aufrecht halten*: Hirsch, ähnlich Mendelssohn in Vers 21 („beständig halten“). **Davon hängt ab, ob Gott hier einen Bund stiftet oder den aus 15,18 weiterführt.**
 - **„Dir zum Gott zu sein“** (lihjot lecha lelohim, לִהְיוֹת לְךָ לֵאלֹהִים): *Haja le-* heißt „für jemanden etwas sein“. Hier steht der Inhalt des Bundes.
 
 **Für Fortgeschrittene**
@@ -133,7 +135,7 @@ Schlagworte: Namen · Wortspiel · Passiv
 **Für Fortgeschrittene**
 
 - **„Ihr werdet beschnitten *am Fleisch* …“** (unemaltem, וּנְמַלְתֶּם): Das Verb ist Nifal, trotzdem folgt „et“. Es nennt hier kein Objekt, sondern die Stelle: „*in Bezug auf* das Fleisch“ (Joüon S. 428, Waltke S. 181).
-- **Eine ungewöhnliche Form:** Von מוּל wäre sie anders zu erwarten. Das Gesenius-Wörterbuch stellt sie zu einer Nebenform מלל.
+- **Eine ungewöhnliche Form:** Von מוּל wäre sie anders zu erwarten. HALOT führt sie gleich zweimal: bei מוּל und bei einer Nebenform מלל.
 - **„Es wird sein“** (wehaja, וְהָיָה): Männlich, also nicht direkt auf „Bund“ bezogen. Gemeint ist die Beschneidung als Vorgang. Der samaritanische Text hat die weibliche Form.
 
 ## Genesis 17,12
@@ -172,7 +174,8 @@ Schlagworte: Namen · Wortspiel · Passiv
 - **„Ein Unbeschnittener …, *und* abgeschnitten wird“:** Der Fall wird vorangestellt wie eine Bedingung: „Wenn einer unbeschnitten bleibt, dann …“ (Gesenius § 112mm).
 - **Begründung ohne „denn“:** „Meinen Bund hat er gebrochen“ steht unverbunden daneben und nennt doch den Grund (Joüon S. 599).
 - **Wortspiel mit „schneiden“:** „Abschneiden“ (karat) ist dasselbe Verb wie „einen Bund *schließen*“ in 15,18.
-- **Variante:** Der samaritanische Text fügt „am achten Tag“ ein.
+- **Variante:** Der samaritanische Text und die Septuaginta fügen „am achten Tag“ ein. Das lenkt den Blick auf den Säugling, für den die Eltern handeln.
+- **Übersetzungen zu „der nicht beschnitten wird“** (lo jimmol, לֹא יִמּוֹל): Der Zustand zählt: Philippson, Hirsch. Der Mann selbst *lässt* es nicht zu: Zunz-Bibel, Buber-Rosenzweig. Er *tut* es nicht: Targum Onkelos, Mendelssohn, Goldschmidt. **Davon hängt ab, wer die Schuld trägt.**
 
 Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 
@@ -180,7 +183,7 @@ Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 
 **Für Anfänger**
 
-- **„Saraj“ und „Sara“** (שָׂרַי, שָׂרָה): Statt des Jod am Ende steht ein He. *Sara* heißt „Fürstin“.
+- **„Saraj“ und „Sara“** (שָׂרַי, שָׂרָה): Statt des Jod am Ende steht ein He. *Sara* heißt „Fürstin“. HALOT hält *Saraj* für eine Nebenform desselben Namens.
 - **„Sondern“** (ki, כִּי): Nach einer Verneinung heißt *ki* nicht „denn“, sondern „sondern“ (Joüon S. 603, Waltke S. 671, Merwe S. 436).
 
 **Für Fortgeschrittene**
@@ -198,7 +201,7 @@ Schlagworte: Bedingungssatz · Textvarianten · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Und auch“** (wegam, וְגַם): *Gam* steht am Anfang des Satzes und steigert: „und mehr noch“ (Merwe S. 492).
-- **„Ich segne *sie*“** (uwerachtiha, וּבֵרַכְתִּיהָ): Zweimal wird der Segen genannt, und beide Male gilt er Sara. Der samaritanische Text hat beim zweiten Mal „ich segne *ihn*“. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
+- **„Ich segne *sie*“** (uwerachtiha, וּבֵרַכְתִּיהָ): Zweimal wird der Segen genannt, und beide Male gilt er Sara. Der samaritanische Text hat beim zweiten Mal „ich segne *ihn*“. Septuaginta und Peschitta gehen weiter: „*Er* wird zu Völkern werden“, und die Könige kommen „aus *ihm*“. **Davon hängt ab, ob der zweite Segen der Mutter gilt oder dem Sohn.**
 
 Schlagworte: Textvarianten · Übersetzungsfrage
 
@@ -211,9 +214,9 @@ Schlagworte: Textvarianten · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Freude oder Zweifel?** Die Form „er lachte“ verrät es nicht. Die Doppelfrage „*ha* … *we'im* … *ha*“ mit ihrem zweiten Fragewort drückt nach Gesenius Ungläubigkeit aus (§ 150g).
+- **Freude oder Zweifel?** Die Form „er lachte“ verrät es nicht. Die Doppelfrage „*ha* … *we'im* … *ha*“ mit ihrem zweiten Fragewort drückt nach Gesenius Ungläubigkeit aus (§ 150g). Targum Onkelos übersetzt dagegen: „er *freute* sich“. Bei Saras Lachen in 18,12 bleibt er bei „lachen“. Raschi zur Stelle folgert daraus: Awraham glaubte, Sara nicht.
 - **„*Einem* Hundertjährigen“** (halleven, הַלְּבֶן): Das *ha-* fragt. Es ist nicht der Artikel, obwohl der nächste Buchstabe verdoppelt ist (Gesenius § 100l, Joüon S. 308).
-- **„Wird geboren werden?“** (jiwwaled, יִוָּלֵד): Kein Wort nennt das Kind. Joüon versteht das Verb unpersönlich: „Wird einem Hundertjährigen ein Kind geschenkt?“ (S. 523).
+- **„Wird geboren werden?“** (jiwwaled, יִוָּלֵד): Kein Wort nennt das Kind. Joüon versteht das Verb unpersönlich: „Wird einem Hundertjährigen ein Kind geschenkt?“ (S. 523). Der samaritanische Text ist glatter: „Soll ich … *zeugen*?“
 
 Schlagworte: Wortspiel · Frage · Übersetzungsfrage
 
@@ -226,7 +229,7 @@ Schlagworte: Wortspiel · Frage · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Möge Jischmael *leben*“:** *Lu* mit Imperfekt meint einen Wunsch, der sich erfüllen kann (Joüon S. 579). Joüon ergänzt „wenigstens“. So klingt darin mit: Mir genügt der Sohn, den ich habe.
-- **„Vor dir“** (lefanecha, לְפָנֶיךָ): Dieselbe Wendung wie „vor mir“ in Vers 1. Awraham bittet also um mehr als das bloße Überleben.
+- **„Vor dir“** (lefanecha, לְפָנֶיךָ): Dieselbe Wendung wie „vor mir“ in Vers 1. Awraham bittet also um mehr als das bloße Überleben. Mendelssohn übersetzt darum: „leben, und dir gefallen“. Raschi zur Stelle verweist ebenso auf Vers 1.
 
 ## Genesis 17,19
 
@@ -237,7 +240,8 @@ Schlagworte: Wortspiel · Frage · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Doch“ oder „nein, vielmehr“?** (awal, אֲבָל): Joüon hört eine Bekräftigung: „*Gewiss* wird Sara gebären“ (S. 580 Anm.). Das Gesenius-Wörterbuch und Waltke (S. 672) hören einen Widerspruch: „Nein, sondern Sara …“. **Davon hängt ab, ob Gott Awrahams Zweifel antwortet oder seinen Wunsch für Jischmael zurückweist.** Auf Jischmael geht Gott in Vers 20 eigens ein.
+- **„Doch“ oder „nein, vielmehr“?** (awal, אֲבָל): Joüon hört eine Bekräftigung: „*Gewiss* wird Sara gebären“ (S. 580 Anm.). Raschi zur Stelle hört dasselbe und vergleicht 42,21. HALOT und Waltke (S. 672) hören eher einen Widerspruch: „Nein, sondern Sara …“. **Davon hängt ab, ob Gott Awrahams Zweifel antwortet oder seinen Wunsch für Jischmael zurückweist.** Auf Jischmael geht Gott in Vers 20 eigens ein.
+- **Übersetzungen:** „Gewiss“: Targum Onkelos, Mendelssohn („Wahrlich“), Zunz-Bibel, Philippson. „Nicht so“: Hirsch. Dazwischen: Goldschmidt („Gleichwol“), Buber-Rosenzweig („Dennoch“).
 - **„Und du sollst nennen“** (wekarata, וְקָרָאתָ): Die Verbform führt das Partizip in der Zukunft weiter (Waltke S. 630).
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -247,12 +251,13 @@ Schlagworte: Namen · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Jischmael“ und „ich habe dich erhört“** (schema'ticha, שְׁמַעְתִּיךָ): Im Namen steckt dasselbe Verb, „hören“. Er bedeutet „Gott hört“.
-- **„Fürsten“** (nessi'im, נְשִׂיאִם): Von „erheben“. Die zwölf Namen folgen in 25,13 bis 15.
+- **„Fürsten“** (nessi'im, נְשִׂיאִם): Von „erheben“. Die zwölf Namen folgen in 25,13 bis 15. Die Septuaginta hat hier zwölf „*Völker*“.
 
 **Für Fortgeschrittene**
 
 - **„*Was Jischmael betrifft*“** (uljischma'el, וּלְיִשְׁמָעֵאל): Das *le-* nennt das Thema: „In Sachen Jischmael habe ich dich gehört“ (Waltke S. 207).
 - **„Ich segne ihn“** (berachti, בֵּרַכְתִּי): Perfekt, der Form nach „ich habe gesegnet“. Waltke übersetzt es mit der Zukunft (S. 490), denn die Zusage steht schon fest. Danach geht es mit „ich mache fruchtbar“ weiter (S. 532).
+- **Übersetzungen:** Der Segen ist schon *geschehen*: Targum Onkelos, Mendelssohn, Philippson, Hirsch („bereits“), Buber-Rosenzweig. Er geschieht *jetzt*: Zunz-Bibel, Goldschmidt.
 
 ## Genesis 17,21
 
@@ -263,7 +268,7 @@ Schlagworte: Namen · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Meinen Bund* aber“** (we'et beriti, וְאֶת בְּרִיתִי): Das Objekt steht vorn, und das „und“ bedeutet hier „aber“ (Gesenius-Wörterbuch). Jischmael erhält den Segen, Jizchak den Bund.
+- **„*Meinen Bund* aber“** (we'et beriti, וְאֶת בְּרִיתִי): Das Objekt steht vorn, und das „und“ bedeutet hier „aber“. Jischmael erhält den Segen, Jizchak den Bund.
 - **Zweimal *et*:** Vor „mein Bund“ ist es das Objektzeichen, vor „Jizchak“ heißt es „mit“. Das zeigt „mit ihm“ (itto, אִתּוֹ) in Vers 19.
 
 Schlagworte: Gegenüberstellung · et
@@ -276,7 +281,7 @@ Schlagworte: Gegenüberstellung · et
 
 **Für Fortgeschrittene**
 
-- **„Er stieg auf *von* Awraham“** (me'al, מֵעַל): Aus „von“ und „auf, bei“: weg von Awrahams Seite (Gesenius-Wörterbuch). Fast derselbe Satz schließt in 35,13 die Rede an Jaakow.
+- **„Er stieg auf *von* Awraham“** (me'al, מֵעַל): Aus „von“ und „auf, bei“: weg von Awrahams Seite. Fast derselbe Satz schließt in 35,13 die Rede an Jaakow.
 
 ## Genesis 17,23
 
@@ -299,7 +304,7 @@ Schlagworte: Gegenüberstellung · et
 **Für Fortgeschrittene**
 
 - **„Jahr“ in der Einzahl** (schana, שָׁנָה): Bei Zahlen über zwanzig steht dieses häufige Wort oft in der Einzahl (Joüon S. 494). In Vers 1 war die Zahl geteilt: „neunzig *Jahr* und neun *Jahre*“.
-- **„Wurde beschnitten“ oder „ließ sich beschneiden“?** Der Nifal kann beides heißen. Wer die Beschneidung an Awraham vollzog, sagt der Text nicht.
+- **„Wurde beschnitten“ oder „ließ sich beschneiden“?** Der Nifal kann beides heißen. Wer die Beschneidung an Awraham vollzog, sagt der Text nicht. Als „ließ sich beschneiden“ versteht es die Zunz-Bibel. Als Passiv übersetzen Mendelssohn, Philippson, Hirsch, Goldschmidt und Buber-Rosenzweig.
 
 ## Genesis 17,25
 
@@ -309,7 +314,7 @@ Schlagworte: Gegenüberstellung · et
 
 **Für Fortgeschrittene**
 
-- **Gleicher Satz, kleiner Unterschied:** Hier steht „et“ vor „Fleisch“, in Vers 24 fehlt es. Der samaritanische Text hat es an beiden Stellen.
+- **Gleicher Satz, kleiner Unterschied:** Hier steht „et“ vor „Fleisch“, in Vers 24 fehlt es. Der samaritanische Text hat es an beiden Stellen. Die Masora sichert den Unterschied. Zu Vers 24 notiert sie: „einmalig; sonst mit *et*“ (Berlin, Ms. or. quart. 9).
 
 ## Genesis 17,26
 
@@ -326,8 +331,9 @@ Schlagworte: Gegenüberstellung · et
 
 **Für Anfänger**
 
-- **„Von einem Fremden“** (me'et ben nechar, מֵאֵת בֶּן נֵכָר): *Ben nechar* heißt „Sohn der Fremde“. *Me'et* steht oft beim Kaufen „von jemandem“ (Gesenius-Wörterbuch).
+- **„Von einem Fremden“** (me'et ben nechar, מֵאֵת בֶּן נֵכָר): *Ben nechar* heißt „Sohn der Fremde“. *Me'et* steht oft beim Kaufen „von jemandem“.
 
 **Für Fortgeschrittene**
 
 - **„Mit ihm“** (itto, אִתּוֹ): Das letzte Wort des Kapitels. Zuletzt stand es in Vers 23, dort redete Gott „mit ihm“. Hier ist es Awrahams ganzes Haus, das „mit ihm“ beschnitten wird.
+- **Wer beschneidet?** „Sie wurden beschnitten“ (nimmolu, נִמֹּלוּ) nennt niemanden. Septuaginta und Peschitta machen Awraham zum Handelnden: „*Er* beschnitt sie.“ So steht es im Hebräischen in Vers 23.

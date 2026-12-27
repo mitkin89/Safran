@@ -7,8 +7,9 @@
 
 **Für Fortgeschrittene**
 
-- **„Und der Mensch hatte erkannt“:** Subjekt vor dem Verb. So beginnt ein neuer Abschnitt mit einem Hintergrund (Waltke S. 129, Merwe S. 190). Manche übersetzen deshalb mit „hatte“.
-- **„Einen Mann *mit* dem EWIGEN“** (et, אֶת־יְהוָה): *Et* ist hier nicht das Objektzeichen, sondern „mit“: „mit Hilfe des EWIGEN“ (Waltke S. 195). Das Gesenius-Wörterbuch nennt „kaniti“ an dieser Stelle unklar.
+- **„Und der Mensch hatte erkannt“:** Subjekt vor dem Verb. So beginnt ein neuer Abschnitt mit einem Hintergrund (Waltke S. 129, Merwe S. 190). Mendelssohn und Hirsch übersetzen deshalb mit „hatte“. Raschi zur Stelle folgert: Kajin wurde noch vor der Vertreibung aus dem Garten gezeugt.
+- **„Einen Mann *mit* dem EWIGEN“** (et, אֶת־יְהוָה): *Et* ist hier nicht das Objektzeichen, sondern „mit“: „mit Hilfe des EWIGEN“ (Waltke S. 195). HALOT nennt die Stelle unsicher und stellt zwei Deutungen vor: mit Gottes Hilfe einen Mann „bekommen“ oder zusammen mit Gott einen Mann „hervorgebracht“. Für die erste sprechen auch die alten Übersetzungen.
+- **Übersetzungen:** „*Mit* dem Ewigen“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „*Von* dem Ewigen“: Mendelssohn, Zunz-Bibel, ähnlich Targum Onkelos. *Für* den Ewigen, also als Gabe an ihn: Peschitta. **Davon hängt ab, ob Gott hier Helfer, Geber oder Empfänger ist.**
 
 Schlagworte: Namen · Wortspiel · et
 
@@ -44,7 +45,8 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **„Von ihrem Fett“** (umechelwehen, וּמֵחֶלְבֵהֶן): Kann auch Mehrzahl sein, „von ihren Fettstücken“, nur ohne Jod geschrieben (Joüon S. 267).
+- **„Von ihrem Fett“** (umechelwehen, וּמֵחֶלְבֵהֶן): Kann auch Mehrzahl sein, „von ihren Fettstücken“, nur ohne Jod geschrieben (Joüon S. 267). HALOT denkt an die Fettstücke des Opfers. Dieselben Konsonanten können auch „Milch“ (chalaw, חָלָב) heißen. So las der Geschichtsschreiber Josephus die Stelle.
+- **Übersetzungen:** Das *Fett* der Tiere: Mendelssohn, Philippson, Buber-Rosenzweig. Die *fettesten* oder besten Tiere: Targum Onkelos, Zunz-Bibel, Hirsch, Goldschmidt. Denn „Fett“ steht im Hebräischen auch für das Beste.
 - **Erst der Mensch, dann die Gabe:** „auf Hewel und auf seine Gabe“, in Vers 5 ebenso bei Kajin.
 
 ## Genesis 4,5
@@ -77,10 +79,13 @@ Schlagworte: Namen · Wortspiel · et
 
 **Für Fortgeschrittene**
 
-- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? Oder die Schuld, also „Vergebung“? Beides ist sprachlich möglich.
+- **„Erheben“** (se'et, שְׂאֵת): Ein einziges Wort ohne Ergänzung. Was wird erhoben? Das Gesicht, das gefallen ist? So versteht es HALOT. Oder die Schuld, also „Vergebung“? Beides ist sprachlich möglich.
+- **Übersetzungen:** Den Blick heben: Mendelssohn. „Vergebung“: Goldschmidt, ebenso Targum Onkelos. Eine Gabe darbringen: Zunz-Bibel. Den eigenen „Vorzug“ gebrauchen: Hirsch.
+- **Ein anderer Satz in der Septuaginta:** „Wenn du richtig darbringst, aber nicht richtig teilst, hast du nicht gesündigt? Sei ruhig!“ Sie deutet dieselben Buchstaben anders: *petach*, „Tür“, als „zerteilen“, „Sünde“ als „du hast gesündigt“, „lagernd“ als Befehl.
 - **„Sünde“ weiblich, „lagernd“ männlich** (rowez, רֹבֵץ): Das passt nicht zusammen. Gesenius versteht *rowez* als Nomen, „ein Lauerer“, wie ein Raubtier an der Tür (§ 145u, § 132h). Dann passen auch die männlichen Formen danach: „*sein* Verlangen“, „über *ihn* herrschen“.
-- **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin.
+- **Fast wörtlich 3,16:** Verlangen und Herrschen, jetzt zwischen der Sünde und Kajin. Das Wort „Verlangen“ (teschuka) steht sonst nur noch in Hoheslied 7,11. Die Masora verbindet beide Stellen: „sein Verlangen“ gibt es zweimal, hier und dort (Vatikan, hebr. Hs. 14). Dort verlangt der Geliebte, hier die Sünde.
 - **„Du wirst“, „du sollst“ oder „du kannst“ herrschen** (timschol, תִּמְשָׁל): Die Form lässt alle drei zu. **Davon hängt ab, ob der Satz Vorhersage, Gebot oder Ermutigung ist.**
+- **Übersetzungen:** „Du *kannst*“: Mendelssohn, Zunz-Bibel, ähnlich Philippson („könntest“). „Du *sollst*“: Goldschmidt, ähnlich Buber-Rosenzweig („walte ihm ob“). Raschi zur Stelle: „Wenn du willst, wirst du sie überwinden.“
 
 Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache
 
@@ -93,7 +98,8 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“
+- **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“ Ebenso die Septuaginta und ähnlich die Peschitta. HALOT urteilt: *Amar* heißt sonst nie „reden“, ohne dass der Inhalt folgt. Hier fehle also etwas.
+- **Übersetzungen:** Die Lücke bleibt: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. Kajin „sprach *mit*“ Hewel: Philippson. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch.
 - **„Als sie auf dem Feld waren“** (bihjotam, בִּהְיוֹתָם): *Be-* mit Infinitiv: während sie dort waren (Joüon S. 588, Waltke S. 604).
 - **„Hewel, sein Bruder“:** Der Name zuerst, dann der Bruder. In Vers 2 war es umgekehrt (Joüon § 131j).
 
@@ -110,6 +116,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 - **„Ich weiß nicht“** (lo jadati, לֹא יָדַעְתִּי): Perfekt mit Gegenwartssinn (Gesenius § 106g).
 - **„Bin ich der Hüter meines Bruders?“** Eine Frage, die „nein“ meint (Gesenius § 150d). Das betonte „Hüter“ steht vorn, das „ich“ am Ende.
+- **Frage oder „der Hüter“?** (ha-schomer, הֲשֹׁמֵר): Das He am Anfang ist das Fragezeichen, nicht der Artikel. Der Artikel würde das Schin verdoppeln, wie in Psalm 146,6 („der Hüter“). Die Masora merkt die Form ohne Punkt eigens an: „einmalig“ (Vatikan, hebr. Hs. 14).
 
 ## Genesis 4,10
 
@@ -120,8 +127,8 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Warum Mehrzahl?** Sie bezeichnet vergossenes Blut, Lachen und Flecken (Joüon § 136b, Waltke S. 120).
-- **„Horch!“** (kol, קוֹל): „Stimme“ ist Einzahl, „schreien“ (zo'akim, צֹעֲקִים) Mehrzahl. Also schreit das Blut, nicht die Stimme. „Kol“ kann ein Ausruf sein: „Horch! Das Blut deines Bruders schreit“ (Joüon § 162e).
+- **Warum Mehrzahl?** Sie bezeichnet vergossenes Blut, Lachen und Flecken (Joüon § 136b, Waltke S. 120). Targum Onkelos hört mehr: das Blut der *Nachkommen*, die Hewel noch gehabt hätte. Raschi zur Stelle nennt diese Deutung auch.
+- **„Horch!“** (kol, קוֹל): „Stimme“ ist Einzahl, „schreien“ (zo'akim, צֹעֲקִים) Mehrzahl. Also schreit das Blut, nicht die Stimme. „Kol“ kann ein Ausruf sein: „Horch! Das Blut deines Bruders schreit“ (Joüon § 162e). Von den deutschen Übersetzern geht nur Hirsch in diese Richtung: „Hörst du die Stimmen?“
 
 ## Genesis 4,11
 
@@ -132,13 +139,14 @@ Schlagworte: Textvarianten · Infinitiv
 **Für Fortgeschrittene**
 
 - **„*Vom* Erdboden“** (min, מִן): „Weg vom Erdboden“ oder „vom Erdboden her“? Beides ist möglich.
+- **Übersetzungen:** *Weg* vom Boden, also eine Verbannung: Mendelssohn, Philippson, Buber-Rosenzweig, ebenso HALOT. Vom Boden *her*: Goldschmidt. *Durch* den Boden: Zunz-Bibel.
 - **„Der seinen Mund aufgetan hat“:** Ein Nebensatz, der nichts unterscheidet, sondern nur hinzufügt (Joüon S. 558).
 
 ## Genesis 4,12
 
 **Für Anfänger**
 
-- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen. Das Deutsche ahmt es mit f und t nach.
+- **„Unstet und flüchtig“** (na wanad, נָע וָנָד): Zwei Wörter, die sich fast reimen. Die Septuaginta denkt an den Zustand Kajins: „seufzend und zitternd“.
 
 **Für Fortgeschrittene**
 
@@ -153,7 +161,8 @@ Schlagworte: Textvarianten · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge (Gesenius-Wörterbuch). Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“. *Nasa* heißt „tragen“ und auch „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
+- **„Schuld“ oder „Strafe“?** (awon, עָוֹן): Das Wort meint beides, die Tat und ihre Folge. Joüon (S. 409) und Waltke (S. 266) übersetzen „Strafe“, ebenso HALOT an dieser Stelle. *Nasa* heißt „tragen“ und auch „vergeben“. **Kajin sagt also entweder „Meine Strafe ist nicht zu ertragen“ oder „Meine Schuld ist zu groß, um vergeben zu werden“.**
+- **Übersetzungen:** „Strafe“: Mendelssohn, Zunz-Bibel. „Schuld“ oder „Sünde“: Philippson, Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („Verfehlung“). Sie alle bleiben bei „tragen“. „Vergeben“: Targum Onkelos, Septuaginta, Peschitta. Raschi zur Stelle liest den Satz als Frage: Kann Gott, der die ganze Welt trägt, meine Schuld nicht tragen?
 
 Schlagworte: Übersetzungsfrage · Vergleich
 
@@ -167,6 +176,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **„Du vertreibst mich“** (geraschta, גֵּרַשְׁתָּ): Der Form nach „du hast vertrieben“. Joüon versteht es als etwas, das eben jetzt geschieht (§ 112f). Dasselbe Verb wie in 3,24.
+- **Wer mich findet, tötet oder lebt:** „Mich findend“ (moz'i, מֹצְאִי) steht nach der Masora nur zweimal (Vatikan, hebr. Hs. 14). In Sprüche 8,35 spricht die Weisheit: Wer *mich* findet, hat Leben gefunden.
 
 ## Genesis 4,15
 
@@ -178,7 +188,8 @@ Schlagworte: Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **„Dass ihn nicht erschlage“** (hakkot oto, הַכּוֹת־אֹתוֹ): Das „ihn“ steht als eigenes Wort. Mit angehängter Endung hätte man auch „damit *er* nicht schlägt“ verstehen können (Gesenius § 117e, Joüon § 124g).
-- **„Darum“** (lachen, לָכֵן): Leitet die Antwort auf Kajins Klage ein.
+- **„Darum“ oder „nicht so“?** (lachen, לָכֵן): Das Wort leitet die Antwort auf Kajins Klage ein. Septuaginta und Peschitta lasen es als zwei Wörter, *lo chen* (לא כן): „Nicht so!“ Dann widerspricht Gott der Angst Kajins.
+- **An wem wird gerächt?** (jukkam, יֻקָּם): Dieselben Buchstaben stehen nach der Masora dreimal (Vatikan, hebr. Hs. 14): hier, in Vers 24 und in Exodus 21,21. In Vers 24 wird *für* Kajin gerächt. In Exodus 21,21 geht es um den Täter, den die Strafe trifft. So versteht HALOT es auch hier: Die Rache trifft den, der Kajin erschlägt. Raschi zur Stelle versteht es anders: Kajin selbst wird bestraft, aber erst nach sieben Generationen. So wohl auch Hirsch.
 - **Ein schützendes Zeichen:** „*Für* Kajin“ (le-kajin): Es steht zu seinem Schutz.
 
 ## Genesis 4,16
@@ -212,7 +223,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 **Für Fortgeschrittene**
 
 - **Passiv mit „et“:** „Dem Chanoch wurde *den* Irad geboren.“ Trotz des Passivs steht das Objektzeichen (Gesenius § 121b, Joüon § 128b, Waltke S. 182).
-- **Ein Name, zwei Schreibungen im selben Vers:** *Mechujael* (מְחוּיָאֵל) und *Mechijael* (מְחִיּיָאֵל).
+- **Ein Name, zwei Schreibungen im selben Vers:** *Mechujael* (מְחוּיָאֵל) und *Mechijael* (מְחִיּיָאֵל). Die Masora sichert den Unterschied: Jede Form ist einmalig, die erste ohne Punkt im Jod, die zweite mit Punkt (Berlin, Ms. or. quart. 9). Die Peschitta gleicht die zweite an die erste an.
 
 ## Genesis 4,19
 
@@ -232,7 +243,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 
 **Für Fortgeschrittene**
 
-- **„Der in Zelten wohnt und Vieh“:** „Vieh“ passt nicht zu „wohnen“. Das passende Verb, „und *hält*“, muss man ergänzen.
+- **„Der in Zelten wohnt und Vieh“:** „Vieh“ passt nicht zu „wohnen“. Das passende Verb, „und *hält*“, muss man ergänzen. Targum Onkelos und die Peschitta setzen „Besitzer“ ein.
 
 ## Genesis 4,21
 
@@ -252,6 +263,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 
 **Für Fortgeschrittene**
 
+- **„Jeder, der Erz bearbeitet“** (kol choresch, כָּל־חֹרֵשׁ): Ein Partizip. Gemeint ist das *Werkzeug*, das Erz schneidet, so die deutschen Übersetzer. Oder es ist der *Handwerker*, so HALOT. Raschi zur Stelle lehnt sich an das zweite an: Tuwal-Kajin verfeinerte das Handwerk in Erz und Eisen.
 - **„Auch *sie*“** (gam hi, גַם־הִוא): Das Fürwort hebt Zilla hervor (Waltke S. 301).
 - **Drei ähnliche Namen:** Jawal, Juwal, Tuwal klingen zusammen.
 
@@ -265,6 +277,7 @@ Schlagworte: Übersetzungsfrage · Vergleich
 
 - **„Hört!“** (schemaan, שְׁמַעַן): Verkürzte weibliche Mehrzahl, zu erwarten wäre *schemaana* (Gesenius § 46f, Joüon S. 125).
 - **„Für meine Wunde“** (le-fiz'i, לְפִצְעִי): „*Meine*“ meint nicht die Wunde, die ich schlage, sondern die, die ich bekam: „weil er mich verwundete“ (Waltke S. 303).
+- **Übersetzungen:** Die Wunde ist der *Anlass*: Zunz-Bibel („für meine Wunde“), Goldschmidt („ob meiner Wunde“), Buber-Rosenzweig, ebenso HALOT. Die Tat wird Lemech selbst *zur* Wunde: Philippson („mir zur Wunde“), wohl auch Mendelssohn und Hirsch. Targum Onkelos verneint die Tat: „*Nicht* einen Mann habe ich getötet.“ **Davon hängt ab, ob Lemech prahlt, klagt oder seine Unschuld beteuert.**
 - **„Ich habe erschlagen“ oder „ich erschlage“?** (haragti, הָרַגְתִּי): Waltke übersetzt „I kill“ (S. 482). Dann wäre es keine Beichte, sondern Prahlerei.
 - **„Einen Mann … einen Jungen“:** Nach dem Bau des Verses können beide derselbe sein.
 
@@ -301,7 +314,9 @@ Schlagworte: Dichtung · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Man begann“** (huchal, הוּחַל): Passiv ohne Subjekt: „es wurde begonnen“ (Gesenius § 144k). Wer begann, bleibt offen.
+- **„Man begann“** (huchal, הוּחַל): Passiv ohne Subjekt: „es wurde begonnen“ (Gesenius § 144k). Wer begann, bleibt offen. Der samaritanische Text sagt „*er* begann“, also Enosch. Die Septuaginta leitet das Wort von יחל, „hoffen“, ab und las wohl *se*, „dieser“, statt *as*, „damals“: „*Dieser hoffte*, den Namen anzurufen.“
+- **Beginn oder Abfall?** Raschi zur Stelle hört in *huchal* das Wort „entweihen“ (chullin): Man gab Menschen und Götzen den Namen Gottes. Auch Targum Onkelos spricht vom Niedergang: Die Menschen ließen vom Beten ab. **Davon hängt ab, ob der Vers den Anfang des Gebets erzählt oder den Anfang des Götzendienstes.**
 - **„Den Namen anrufen“** (likro beschem, לִקְרֹא בְּשֵׁם): *Kara be-schem* heißt „anrufen“ oder „mit dem Namen nennen“.
+- **Übersetzungen:** Zu Gott beten, „anrufen“: Philippson. Von Gott reden, „verkünden“ oder „ausrufen“: Hirsch, Buber-Rosenzweig. Etwas mit dem Gottesnamen „benennen“, was zu Raschis Deutung passt: Mendelssohn, Zunz-Bibel.
 
 Schlagworte: Passiv · Namen

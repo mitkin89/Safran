@@ -14,13 +14,13 @@
 
 **Für Anfänger**
 
-- **„Meine Herren“** (adonaj, אֲדֹנַי): Mit kurzem a am Ende. Lot spricht zwei Männer an.
+- **„Meine Herren“** (adonaj, אֲדֹנַי): Mit kurzem a am Ende. Lot spricht zwei Männer an. So steht das Wort nur hier. Die Masora vermerkt: „einmalig“ (Vatikan, hebr. Hs. 14). In Vers 18 ist das a lang.
 - **„Kehrt ein“** (suru, סוּרוּ): Eigentlich „biegt vom Weg ab“.
 - **„Übernachtet“** (linu, לִינוּ): Von לין. Dasselbe Verb steht in der Antwort: „wir wollen übernachten“ (nalin, נָלִין).
 
 **Für Fortgeschrittene**
 
-- **„Nein, auf dem Platz“** (lo ki, לֹּא כִּי): *Lo* ersetzt einen ganzen Satz. *Ki* leitet das Gegenteil ein: „sondern“ (Gesenius-Wörterbuch).
+- **„Nein, auf dem Platz“** (lo ki, לֹּא כִּי): *Lo* ersetzt einen ganzen Satz. *Ki* leitet das Gegenteil ein: „sondern“.
 - **„*Auf dem Platz* übernachten wir“:** Der Ort steht betont vor dem Verb. Er ist der Gegenvorschlag zu „Haus“ (Joüon S. 550, Merwe S. 504).
 
 Schlagworte: Wortstellung
@@ -48,7 +48,7 @@ Schlagworte: Wortstellung
 
 - **Zeitform:** Gesenius gibt *terem* mit Imperfekt durch das Plusquamperfekt wieder: Sie *hatten* sich noch nicht hingelegt (§ 107c). Das folgende „und“ heißt dann „da“ (§ 164c).
 - **„Die Männer der Stadt, die Männer Sedoms“:** Der zweite Ausdruck erinnert an 13,13, wo die Männer Sedoms „böse“ heißen.
-- **„Vom Ende“** (mi-kaze, מִקָּצֶה): Kurz für „von einem Ende zum anderen“ (Gesenius-Wörterbuch).
+- **„Vom Ende“** (mi-kaze, מִקָּצֶה): Kurz für „von einem Ende zum anderen“.
 
 ## Genesis 19,5
 
@@ -59,7 +59,8 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Wir wollen sie erkennen“** (we-nede'a, וְנֵדְעָה): Form der Absicht von „erkennen“ (ידע). Gemeint ist geschlechtlicher Umgang wie in 4,1 (Gesenius-Wörterbuch). Vers 8 gebraucht das Verb eindeutig so. Der Zusammenhang zeigt, dass Gewalt gemeint ist.
+- **„Wir wollen sie erkennen“** (we-nede'a, וְנֵדְעָה): Form der Absicht von „erkennen“ (ידע). Gemeint ist geschlechtlicher Umgang wie in 4,1. Vers 8 gebraucht das Verb eindeutig so. Der Zusammenhang zeigt, dass Gewalt gemeint ist.
+- **Übersetzungen:** Wörtlich „erkennen“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Verhüllend „näher kennen“ oder „kennen lernen“: Mendelssohn, Hirsch.
 
 ## Genesis 19,6
 
@@ -93,16 +94,18 @@ Schlagworte: et · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Ich will herausbringen“** (oz'ia-na, אוֹצִיאָה־נָּא): Form der Absicht. Mit *na* bittet sie um Erlaubnis (Gesenius-Wörterbuch).
+- **„Ich will herausbringen“** (oz'ia-na, אוֹצִיאָה־נָּא): Form der Absicht: „ich will, ich möchte“. Das *na* macht das Angebot dringlich.
 - **„*Nur* diesen Männern“** (rak, רַק): Schränkt das Gesagte ein (Waltke S. 669).
 - **„Diese“** (ha-el, הָאֵל): Seltene Kurzform für *ha-elle*, ebenso in Vers 25. Der samaritanische Text hat an beiden Stellen die lange Form.
-- **„Denn dazu“** (ki al ken, כִּי־עַל־כֵּן): Lot begründet mit dem Schutz, den ein Gast genießt.
+- **„Denn dazu“ oder „da nun einmal“?** (ki al ken, כִּי־עַל־כֵּן): Lot begründet mit dem Schutz, den ein Gast genießt. Die Wendung kann den Zweck nennen: Sie kamen *deshalb* unter mein Dach. Sie kann auch nur feststellen: Sie *sind* nun einmal da. HALOT führt die Stelle unter beiden Deutungen auf.
+- **Übersetzungen:** „Denn *darum*“: Philippson, ähnlich Buber-Rosenzweig („warum sonst“). Feststellend, „da sie doch“ oder „denn sie sind doch“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
 
 ## Genesis 19,9
 
 **Für Anfänger**
 
 - **„Tritt weg“** (gesch hal'a, גֶּשׁ־הָלְאָה): *Hal'a* heißt „weiter weg“. *Gesch* ist die Befehlsform von „herantreten“ (נגשׁ). Am Ende des Verses treten *sie* heran, mit demselben Verb.
+- **Übersetzungen:** „Geh weg“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Rückt weiter hinan“: Hirsch. Bei ihm steht die Mehrzahl, also feuern die Leute wohl einander an. Der hebräische Befehl steht in der Einzahl.
 - **„Um als Fremder zu wohnen“** (lagur, לָגוּר): Davon kommt *ger*, „der Fremde“.
 
 **Für Fortgeschrittene**
@@ -133,7 +136,8 @@ Schlagworte: Vergleich · Wiederaufnahme
 
 **Für Fortgeschrittene**
 
-- **Volle Blindheit oder Blendung?** Das Gesenius-Wörterbuch erklärt „gänzliche Blindheit“. Waltke denkt an getrübtes Sehen (S. 121), Joüon an eine Art Blindheit mit falschem Sehen (S. 471). Dazu passt, dass die Männer weiter nach dem Eingang suchen.
+- **Volle Blindheit oder Blendung?** HALOT leitet das Wort von „Licht“ (נור) ab. Eigentlich hieße es „Erhellung“, als beschönigender Ausdruck. Hier versteht HALOT „Blendung, Täuschung“. Waltke denkt an getrübtes Sehen (S. 121), Joüon an eine Art Blindheit mit falschem Sehen (S. 471). Dazu passt, dass die Männer weiter nach dem Eingang suchen.
+- **Übersetzungen:** „Blindheit“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Blendung“: Goldschmidt, Buber-Rosenzweig.
 - **„Mit *der* Blindheit“:** Der Artikel steht auch bei Zuständen und Gebrechen (Gesenius § 126n, Merwe S. 219).
 - **„Sie mühten sich ab“** (wajil'u, וַיִּלְאוּ): Sie wurden müde und fanden ihn doch nicht.
 
@@ -148,7 +152,7 @@ Schlagworte: Seltene Wörter · Artikel
 
 **Für Fortgeschrittene**
 
-- **Einzahl neben Mehrzahl:** „Ein Schwiegersohn und deine Söhne und deine Töchter.“ Die Einzahl ohne „dein“ zählt auf, wer in Frage käme.
+- **Einzahl neben Mehrzahl:** „Ein Schwiegersohn und deine Söhne und deine Töchter.“ Die Einzahl ohne „dein“ zählt auf, wer in Frage käme. Die Septuaginta hat die Mehrzahl „Schwiegersöhne“, ebenso wohl die Peschitta. Das passt zu Vers 14.
 - **Samaritanischer Text:** Er hat „die Boten“ statt „die Männer“ und am Ende „von *diesem* Ort“.
 
 ## Genesis 19,13
@@ -159,7 +163,7 @@ Schlagworte: Seltene Wörter · Artikel
 
 **Für Fortgeschrittene**
 
-- **„*Ihr* Geschrei“** (za'akatam, צַעֲקָתָם): Nicht das Geschrei der Bewohner, sondern das Geschrei *über* sie (Gesenius-Wörterbuch). So auch in 18,21.
+- **„*Ihr* Geschrei“** (za'akatam, צַעֲקָתָם): Nicht das Geschrei der Bewohner, sondern das Geschrei *über* sie. So auch in 18,21.
 - **„Um *sie* zu zerstören“** (leschachata, לְשַׁחֲתָהּ): Die Endung ist weiblich, „Ort“ ist aber männlich. Gemeint ist die Stadt (ir, weiblich) aus Vers 12.
 - **Dieselbe Wurzel zweimal:** Zuerst Hifil, dann Piel, ohne erkennbaren Unterschied im Sinn.
 
@@ -167,12 +171,13 @@ Schlagworte: Seltene Wörter · Artikel
 
 **Für Anfänger**
 
-- **„Auf, geht hinaus!“** (kumu ze'u, קוּמוּ צְּאוּ): Zwei Befehle ohne „und“. Das klingt eilig.
+- **„Auf, geht hinaus!“** (kumu ze'u, קוּמוּ צְּאוּ): Zwei Befehle ohne „und“. Das klingt eilig. Mit denselben zwei Wörtern schickt der Pharao Jisrael in Exodus 12,31 fort.
 - **„Wie einer, der scherzt“** (chi-mezachek, כִמְצַחֵק): Piel von „lachen“. Aus dieser Wurzel kommt der Name Jizchak.
 
 **Für Fortgeschrittene**
 
 - **„Die seine Töchter nahmen“** (lokche, לֹקְחֵי): Das Partizip nennt keine Zeit. Es kann heißen „die sie genommen hatten“ oder „die sie nehmen sollten“. Gesenius hält das Zweite für wahrscheinlich (§ 116d). **Davon hängt ab, ob Lot außer den beiden Töchtern im Haus noch verheiratete Töchter hatte.**
+- **Übersetzungen:** Noch nicht verheiratet („nehmen sollten“, „Freier“): Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Schon verheiratet: Hirsch, Buber-Rosenzweig.
 
 Schlagworte: Partizip · Übersetzungsfrage
 
@@ -185,8 +190,9 @@ Schlagworte: Partizip · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt.
+- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt. Targum Onkelos hört ein Lob: die Töchter, die sich als *treu* erwiesen haben.
 - **„Durch die Schuld“ oder „durch die Strafe der Stadt“** (awon, עֲוֹן): Das Wort meint beides, wie bei Kajin in 4,13.
+- **Übersetzungen:** Die Tat („Sünde“, „Schuld“, „Verfehlung“): Mendelssohn, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Folge („Strafe“): Zunz-Bibel.
 
 ## Genesis 19,16
 
@@ -198,9 +204,10 @@ Schlagworte: Partizip · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Weil der EWIGE ihn schonte“** (be-chemlat, בְּחֶמְלַת): Wörtlich „im Schonen des EWIGEN“. *Be-* gibt hier ausnahmsweise den Grund an (Joüon S. 601).
-- **Ein seltenes Lesezeichen:** Über „er zögerte“ steht das Schalschelet, ein lang gezogener Ton. In der Tora kommt es nur viermal vor. Hier steht es gerade über dem Zögern.
+- **Zögern oder Verwirrung?** Die Septuaginta erzählt es wohl anders: „*Sie* wurden *verwirrt*.“ Im Hebräischen zögert Lot allein.
+- **Ein seltenes Lesezeichen:** Über „er zögerte“ steht das Schalschelet, ein lang gezogener Ton. In der Tora kommt es nur viermal vor. Hier steht es gerade über dem Zögern. Die Masora zählt im ganzen Tanach sieben Wörter mit diesem Ton (Vatikan, hebr. Hs. 14). Psalmen, Sprüche und Ijob haben eine eigene Vortragsweise und sind nicht mitgezählt.
 
-Schlagworte: Lesezeichen · Seltene Wörter
+Schlagworte: Lesezeichen · Seltene Wörter · Masora
 
 ## Genesis 19,17
 
@@ -213,7 +220,7 @@ Schlagworte: Lesezeichen · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Blick nicht um“** (al tabbit, אַל־תַּבִּיט): Nach *al* erwartet man die Kurzform. Hier steht die volle Form, was in Prosa selten ist (Gesenius § 107p, Joüon S. 568).
-- **„Als *sie* hinausführten, sagte *er*“:** Der Wechsel von der Mehrzahl zur Einzahl wird nicht erklärt. Es kann einer der Boten sein.
+- **„Als *sie* hinausführten, sagte *er*“:** Der Wechsel von der Mehrzahl zur Einzahl wird nicht erklärt. Es kann einer der Boten sein. Raschi (zu Vers 16) erklärt es so: Ein Bote sollte retten, der andere zerstören. Die Peschitta gleicht an: „*sie* sagten“, ebenso wohl die Septuaginta.
 
 ## Genesis 19,18
 
@@ -223,7 +230,8 @@ Schlagworte: Lesezeichen · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Meine Herren“ oder „mein Herr“?** (adonaj, אֲדֹנָי): Mit langem a am Ende wie die Anrede an Gott, anders als in Vers 2. Das lange a kann aber auch bloß vom Satzende kommen. So versteht es das Gesenius-Wörterbuch. Für die Boten spricht „zu *ihnen*“ (alehem, אֲלֵהֶם). Für Gott spricht das „du“ in Vers 19. **Davon hängt ab, ob Lot die Boten bittet oder Gott.**
+- **„Meine Herren“ oder „mein Herr“?** (adonaj, אֲדֹנָי): Mit langem a am Ende wie die Anrede an Gott, anders als in Vers 2. Das lange a kann aber auch bloß vom Satzende kommen. HALOT versteht die Anrede an einen der Boten. Raschi zur Stelle führt dagegen die Ansicht der Rabbinen an, dass Gott gemeint ist. Für die Boten spricht „zu *ihnen*“ (alehem, אֲלֵהֶם). Für Gott spricht das „du“ in Vers 19. **Davon hängt ab, ob Lot die Boten bittet oder Gott.**
+- **Übersetzungen:** Mehrere Boten, „meine Herren“: Zunz-Bibel, Philippson, ebenso die Peschitta. *Ein* „Herr“: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig. Der Gottesname selbst: Targum Onkelos.
 
 Schlagworte: Gottesname · Übersetzungsfrage
 
@@ -273,7 +281,7 @@ Schlagworte: Gottesname · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Man nannte“** (kara, קָרָא): „Er nannte“ ohne genannte Person bedeutet „man nannte“ (Gesenius-Wörterbuch).
+- **„Man nannte“** (kara, קָרָא): „Er nannte“ ohne genannte Person bedeutet meist „man nannte“, wie in 11,9. So übersetzen fast alle. Hirsch bleibt wörtlich bei „nannte *er*“.
 - **„Ich kann nichts tun“** (lo uchal, לֹא אוּכַל): Lot sagte in Vers 19 „ich kann nicht“. Jetzt sagt es sein Gegenüber.
 
 ## Genesis 19,23
@@ -285,8 +293,9 @@ Schlagworte: Gottesname · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Zwei Sätze, ein Augenblick:** Beide Male steht das Subjekt vor einem Perfekt. So drückt das Hebräische aus, dass zwei Dinge zusammenfallen: „*Kaum* war die Sonne aufgegangen, *da* kam Lot nach Zoar“ (Gesenius § 164b, Joüon S. 586).
+- **„Sonne“ hier männlich:** Das Wort kann beide Geschlechter haben. In 15,17 steht bei der Sonne eine weibliche Verbform. Die Masora sagt zu „ging auf“ (jaza, יָצָא): „Dreimal würde man die weibliche Form erwarten“ (Vatikan, hebr. Hs. 14). Die beiden anderen Stellen sind Jeremia 48,45 und Daniel 8,9. Der Schreiber soll also nichts verbessern.
 
-Schlagworte: Gleichzeitigkeit · Wortstellung
+Schlagworte: Gleichzeitigkeit · Wortstellung · Masora
 
 ## Genesis 19,24
 
@@ -310,6 +319,7 @@ Schlagworte: Gleichzeitigkeit · Wortstellung
 **Für Fortgeschrittene**
 
 - **Vier Objekte:** Städte, Ebene, Bewohner, Gewächs. Lot hatte sich diese Ebene in 13,10 ausgesucht, weil sie bewässert war wie ein Garten.
+- **„Diese“ oder „der Gott“?** (ha-el, הָאֵל): Es ist die Kurzform aus Vers 8. Dieselben Buchstaben und Vokale heißen anderswo „der Gott“. Die Masora hält deshalb fest: Achtmal steht das Wort „im weltlichen Sinn“ (London, Add. Ms. 21160), also für „diese“.
 
 ## Genesis 19,26
 
@@ -320,7 +330,7 @@ Schlagworte: Gleichzeitigkeit · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Hinter *ihm* weg“** (me-acharaw, מֵאַחֲרָיו): Das „ihm“ ist Lot. Die Endung ist männlich, „hinter *sich*“ hieße anders. Man kann es sich so vorstellen: Sie geht hinter ihm und blickt von dort zurück.
+- **„Hinter *ihm* weg“** (me-acharaw, מֵאַחֲרָיו): Das „ihm“ ist Lot, so auch Raschi zur Stelle. Die Endung ist männlich, „hinter *sich*“ hieße anders. Man kann es sich so vorstellen: Sie geht hinter ihm und blickt von dort zurück.
 
 ## Genesis 19,27
 
@@ -344,7 +354,7 @@ Schlagworte: Gleichzeitigkeit · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Von hier an sehen wir mit Awrahams Augen.
-- **„Wie der Qualm *des* Schmelzofens“** (ha-kiwschan, הַכִּבְשָׁן): Bei Vergleichen setzt das Hebräische den Artikel. Im Deutschen heißt es „eines Ofens“ (Joüon S. 477, Waltke S. 245).
+- **„Wie der Qualm *des* Schmelzofens“** (ha-kiwschan, הַכִּבְשָׁן): Bei Vergleichen setzt das Hebräische den Artikel. Im Deutschen heißt es „eines Ofens“ (Joüon S. 477, Waltke S. 245). Nach HALOT ist es ein Brennofen für Ton oder Kalk. Auch am Sinaj steigt in Exodus 19,18 Rauch auf „wie der Rauch des Ofens“. Das Wort für „Ofen“ ist dasselbe.
 
 Schlagworte: Artikel · Vergleich
 
@@ -382,7 +392,8 @@ Schlagworte: Zusammenfassung
 
 **Für Fortgeschrittene**
 
-- **„Im Land“ oder „auf der Erde“?** (ba-arez, בָּאָרֶץ): Beides ist möglich. Das Gesenius-Wörterbuch führt die Stelle an einem Ort mit „Land“, an einem anderen mit „Erde“ auf. **Davon hängt ab, ob die Töchter nur in ihrer Gegend keinen Mann sehen oder meinen, alle Menschen seien umgekommen.**
+- **„Im Land“ oder „auf der Erde“?** (ba-arez, בָּאָרֶץ): Beides ist möglich. Raschi zur Stelle sagt: Sie meinten, die ganze Welt sei zerstört wie bei der Flut. **Davon hängt ab, ob die Töchter nur in ihrer Gegend keinen Mann sehen oder meinen, alle Menschen seien umgekommen.**
+- **Übersetzungen:** „Im Land“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Auf Erden“: Hirsch, Goldschmidt.
 
 Schlagworte: Übersetzungsfrage
 
@@ -406,9 +417,9 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„In jener Nacht“** (ballajla hu, בַּלַּיְלָה הוּא): Üblich wäre *ha-hu* wie in Vers 35. Joüon vermutet einen Schreibfehler (S. 483), auch Waltke traut dem Wortlaut nicht (S. 313). Der samaritanische Text hat den Artikel.
-- **Ein Punkt über dem Wort:** Über „bei ihrem Aufstehen“ (u-wekuma) steht in der Tora ein Punkt. Der Text selbst erklärt ihn nicht.
+- **Ein Punkt über dem Wort:** Über dem zweiten Waw von „bei ihrem Aufstehen“ (u-wekuma, וּבְקוּמָהּ) steht in der Tora ein Punkt. Raschi zur Stelle deutet ihn: Als sie *aufstand*, merkte Lot es doch. Dieses Waw ist auch sonst auffällig. In Vers 35 steht dasselbe Wort ohne es. Die Masora vermerkt beide Schreibungen als „einmalig“ (Berlin, Ms. or. quart. 9).
 
-Schlagworte: Textvarianten · Schreibung
+Schlagworte: Textvarianten · Schreibung · Masora
 
 ## Genesis 19,34
 
@@ -445,11 +456,12 @@ Schlagworte: Textvarianten · Schreibung
 
 **Für Anfänger**
 
-- **„Moaw“** (מוֹאָב): Moab. Der Name klingt wie „vom Vater“ (*me-aw*), siehe Vers 36. Der Text sagt das nicht ausdrücklich.
+- **„Moaw“** (מוֹאָב): Moab. Der Name klingt wie „vom Vater“ (*me-aw*), siehe Vers 36. Der hebräische Text sagt das nicht ausdrücklich. Die Septuaginta ergänzt es: „indem sie sagte: Von meinem Vater.“
 
 **Für Fortgeschrittene**
 
-- **„Er ist der Vater Moaws“** (awi moaw, אֲבִי־מוֹאָב): Zuerst ist Moaw der Sohn, dann das Volk. „Vater“ heißt hier „Stammvater“ (Gesenius-Wörterbuch).
+- **„Er ist der Vater Moaws“** (awi moaw, אֲבִי־מוֹאָב): Zuerst ist Moaw der Sohn, dann das Volk. „Vater“ heißt hier „Stammvater“.
+- **Klang oder Herkunft?** Nach HALOT ist die wirkliche Herkunft des Namens unsicher. Buber-Rosenzweig fügen dem Namen „Vaterswasser“ hinzu. Sie hören im Anfang also wohl das Wort für „Wasser“ (majim).
 - **„Bis heute“** (ad ha-jom, עַד־הַיּוֹם): Der Erzähler spricht von seiner eigenen Zeit.
 
 Schlagworte: Namen · Wortspiel
@@ -458,11 +470,12 @@ Schlagworte: Namen · Wortspiel
 
 **Für Anfänger**
 
-- **„Ben-Ammi“** (בֶּן־עַמִּי): „Sohn meines Volkes“ oder „Sohn meines Verwandten“. *Am* bedeutet ursprünglich auch den nahen Verwandten (Gesenius-Wörterbuch).
+- **„Ben-Ammi“** (בֶּן־עַמִּי): „Sohn meines Volkes“ oder „Sohn meines Verwandten“. *Am* heißt „Volk“ und auch „Verwandtschaft“.
 
 **Für Fortgeschrittene**
 
 - **„*Auch sie* gebar“** (gam hi, גַם־הִוא): Das Subjekt steht vorn, deshalb folgt das Perfekt. Die beiden Geburten stehen nebeneinander.
 - **„Die Söhne Ammons“** (bene ammon, בְנֵי־עַמּוֹן): Das Volk heißt im Tanach meist so. Der Name Ben-Ammi enthält beide Teile: „Sohn“ und „Amm-“.
+- **Volk oder Verwandter?** „Sohn meines Volks“: Mendelssohn und die Septuaginta. „Sohn meiner Leute“: Buber-Rosenzweig. „Sohn meines Verwandten“: HALOT. Der letzte Vorschlag passt zur Geschichte, denn das Kind stammt von Lot selbst. Im Namen Ammon selbst vermutet HALOT „kleiner Onkel“, denn *am* war zuerst der Bruder des Vaters.
 
-Schlagworte: Namen
+Schlagworte: Namen · Übersetzungsfrage

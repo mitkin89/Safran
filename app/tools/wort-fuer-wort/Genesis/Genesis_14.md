@@ -8,7 +8,10 @@
 **Für Fortgeschrittene**
 
 - **Reihenfolge der Namen:** Awrams spätere Gegner stehen hier in der Folge des Alefbets: Alef, Alef, Kaf, Taw. In Vers 9 steht der Anführer Kedorlaomer vorn. Der Name kommt vor dem Titel, wie bei „König von“ üblich (Joüon S. 450).
-- **„König von *Gojim*“** (גּוֹיִם): Das kann „Völker“ heißen oder ein Landesname sein. Das Gesenius-Wörterbuch hält die Überlieferung des Wortes für unsicher.
+- **„König von *Gojim*“** (גּוֹיִם): Das kann „Völker“ heißen oder ein Name sein. HALOT nennt es unsicher und denkt eher an einen Ortsnamen. Auch Raschi zur Stelle sagt: Es ist ein Ort. Er heiße so, weil sich dort Menschen aus vielen Völkern sammelten.
+- **Übersetzungen:** Ein Name: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Völker“: Targum Onkelos.
+- **Wer sind die Könige?** Den Namen *Tidal* (תִדְעָל) vergleicht HALOT mit dem hethitischen Königsnamen Tudchalija. *Amrafel* setzte man früher mit Hammurabi von Babylon gleich. Septuaginta und Peschitta lasen bei *Tidal* ein Resch statt Dalet.
+- **Ein Wort oder zwei?** Der samaritanische Text schreibt „Kedor Laomer“ getrennt. Die Masora verlangt *ein* Wort, das nicht auf zwei Zeilen verteilt werden darf (Codex Parma 3289).
 
 Schlagworte: Namen · Erzählanfang
 
@@ -33,8 +36,10 @@ Schlagworte: Namen · Erzählanfang
 
 **Für Fortgeschrittene**
 
-- **„Sie verbündeten sich *hin zu*“** (chaweru el, חָבְרוּ אֶל): Das Verb heißt „sich verbinden“. Die Präposition „hin zu“ passt eher zu einer Bewegung. Das Gesenius-Wörterbuch fasst beides zusammen: „verbündet kommen nach“.
-- **Früher Tal, jetzt Meer:** „Das ist das Salzmeer“ spricht aus späterer Zeit. Der Satz setzt voraus, dass sich die Landschaft verändert hat.
+- **„Sie verbündeten sich *hin zu*“** (chaweru el, חָבְרוּ אֶל): Das Verb heißt „sich verbinden“. Die Präposition „hin zu“ passt eher zu einer Bewegung. HALOT fasst beides zusammen: Sie zogen vereint dorthin.
+- **Übersetzungen:** *Nach* dem Tal hin: Zunz-Bibel, Hirsch, Goldschmidt. *Im* Tal: Mendelssohn, Philippson, Buber-Rosenzweig.
+- **„Tal Siddim“** (emek ha-siddim, עֵמֶק הַשִּׂדִּים): Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt und Buber-Rosenzweig lassen den Namen stehen. Targum Onkelos und Hirsch hören „Feld“ (sade): „Ackertal“. So erklärt ihn auch Raschi zur Stelle. Die Septuaginta sagt „Salztal“, die Peschitta „Tal der Sodomiter“.
+- **Früher Tal, jetzt Meer:** „Das ist das Salzmeer“ spricht aus späterer Zeit. Der Satz setzt voraus, dass sich die Landschaft verändert hat. Raschi zur Stelle: Erst später floss das Meer in das Tal.
 
 ## Genesis 14,4
 
@@ -47,6 +52,7 @@ Schlagworte: Namen · Erzählanfang
 
 - **„Sie dienten“** (awedu, עָבְדוּ): Das Perfekt fasst zwölf Jahre zu einem Ganzen zusammen (Waltke S. 486).
 - **„*Im* dreizehnten Jahr“ oder „dreizehn Jahre *lang*“?** Im masoretischen Text fehlt „im“. Vers 5 hat es. Der samaritanische Text hat es auch hier. **Davon hängt ab, ob der Aufstand nur kurz dauerte oder dreizehn Jahre.**
+- **Übersetzungen:** „*Im* dreizehnten Jahr“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. „Das dreizehnte Jahr *hindurch*“: Hirsch. „Dreizehn Jahre“: Targum Onkelos.
 
 Schlagworte: Zahlen · Textvarianten
 
@@ -60,8 +66,9 @@ Schlagworte: Zahlen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er kam und die Könige“** (ba, בָּא): Das Verb steht in der Einzahl. Es richtet sich nach Kedorlaomer, der zuerst genannt ist.
-- **„In Ham“** (be-ham, בְּהָם): Ein Ort, der nur hier vorkommt. Mit He geschrieben ist er nicht Cham, Noachs Sohn. Der samaritanische Text hat aber ein Chet.
-- **Ortsnamen in der Zweizahl:** *Karnajim* klingt nach „zwei Hörner“, *Kirjatajim* nach „zwei Städte“. *Schawe* heißt „Ebene“ (Gesenius-Wörterbuch).
+- **„In Ham“** (be-ham, בְּהָם): Ein Ort, der nur hier vorkommt. Mit He geschrieben ist er nicht Cham, Noachs Sohn. Der samaritanische Text hat aber ein Chet. Septuaginta und Peschitta lasen dieselben Buchstaben als *ba-hem*, „mit ihnen“. Die Masora hält die Vokale fest: *be-ham* ist einmalig (Vatikan, hebr. Hs. 14).
+- **Ortsnamen in der Zweizahl:** *Karnajim* klingt nach „zwei Hörner“, *Kirjatajim* nach „zwei Städte“. *Schawe* heißt „Ebene“. Buber-Rosenzweig übersetzen es, die anderen lassen es als Namen stehen.
+- **Völkernamen mit Bedeutung:** Aus *Susim* machen Targum Onkelos, Septuaginta und Peschitta „die Starken“, wohl von עזז. Raschi zur Stelle setzt sie mit den Samsummim aus Deuteronomium 2,20 gleich, ebenso HALOT. In *Emim* hört Targum Onkelos „Schrecken“ (ema).
 
 ## Genesis 14,6
 
@@ -73,6 +80,7 @@ Schlagworte: Zahlen · Textvarianten
 
 - **„Auf ihrem Gebirge Seir“** (be-hareram, בְּהַרְרָם): Wörtlich „auf ihrem Berg, Seir“. Der Name steht als Beifügung (Joüon S. 450). Der samaritanische Text hat „auf den Bergen von Seir“ (Waltke S. 159). Joüon erwägt auch, dass das Schluss-Mem gar nicht „ihr“ bedeutet, sondern eine alte Endung ist, deren Aufgabe unklar bleibt (S. 444).
 - **„An der Wüste“** (al ha-midbar, עַל־הַמִּדְבָּר): *Al* heißt hier „bei, am Rand von“, nicht „auf“.
+- **Übersetzungen zu „El-Paran“** (el paran, אֵיל פָּארָן): Ein Name: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Ebene“: Targum Onkelos, Hirsch. „Terebinthe“, also ein großer Baum wie in 12,6: Septuaginta, Peschitta. Raschi zur Stelle widerspricht dem Targum: *El* heißt nicht „Ebene“. Es ist der Name dieser Ebene.
 
 Schlagworte: Textvarianten · Apposition
 
@@ -85,9 +93,9 @@ Schlagworte: Textvarianten · Apposition
 
 **Für Fortgeschrittene**
 
-- **„Das ganze *Feld* des Amalekiters“** (sede, שְׂדֵה): Hier das Gebiet eines Volkes (Gesenius-Wörterbuch).
-- **Amalek vor Amalek:** Der Ahnherr wird erst in 36,12 geboren. Geschlagen wird also das Land, das später so heißt.
-- **„Chazezon Tamar“** (חַצְצֹן תָּמָר): In 2 Chronik 20,2 mit En-Gedi gleichgesetzt. *Tamar* ist die Dattelpalme.
+- **„Das ganze *Feld* des Amalekiters“** (sede, שְׂדֵה): Hier das Gebiet eines Volkes. Septuaginta und Peschitta lasen Resch statt Dalet: *sare*, „alle *Fürsten* Amaleks“.
+- **Amalek vor Amalek:** Der Ahnherr wird erst in 36,12 geboren. Geschlagen wird also das Land, das später so heißt. So erklärt es schon Raschi zur Stelle.
+- **„Chazezon Tamar“** (חַצְצֹן תָּמָר): Der Name steht nur noch in 2 Chronik 20,2. Auf dieses zweite Vorkommen weist auch die Masora hin (Vatikan, hebr. Hs. 14). Dort wird der Ort erklärt: „das ist En-Gedi“. Targum Onkelos und Peschitta schreiben deshalb gleich „En-Gedi“. *Tamar* ist die Dattelpalme.
 
 ## Genesis 14,8
 
@@ -116,11 +124,14 @@ Schlagworte: Textvarianten · Apposition
 
 - **„Gruben über Gruben“** (beerot beerot, בֶּאֱרֹת בֶּאֱרֹת): Das verdoppelte Wort heißt „lauter Gruben“ (Gesenius § 123e, Joüon S. 468). Sonst bedeutet es „Brunnen“.
 - **„Asphalt“** (chemar, חֵמָר): Das Baumaterial vom Turm in 11,3.
+- **Übersetzungen:** „Erdharz“ oder „Erdpech“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. Ton oder Lehm: Mendelssohn, Hirsch. So auch Raschi zur Stelle: Man holte dort Lehm zum Bauen.
 
 **Für Fortgeschrittene**
 
-- **„Ins Gebirge“** (hera, הֶרָה): „Berg“ mit der Endung *-a*, die eine Richtung angibt. Ohne Artikel kommt diese Form nur hier vor (Joüon S. 257, vgl. Gesenius § 90i).
-- **„Sie *fielen* dorthin“** (wajippelu, וַיִּפְּלוּ): Kamen sie um oder ließen sie sich in die Gruben fallen? Der König von Sedom lebt in Vers 17 noch. Das spricht für ein Versteck, wenn er mitgemeint ist. „Fallen“ kann aber auch vom übrigen Heer gesagt sein.
+- **„Ins Gebirge“** (hera, הֶרָה): „Berg“ mit der Endung *-a*, die eine Richtung angibt. Ohne Artikel kommt diese Form nur hier vor (Joüon S. 257, vgl. Gesenius § 90i). Auch die Masora nennt sie einmalig (Vatikan, hebr. Hs. 14).
+- **„Sie *fielen* dorthin“** (wajippelu, וַיִּפְּלוּ): Kamen sie um oder ließen sie sich in die Gruben fallen? Der König von Sedom lebt in Vers 17 noch. Das spricht für ein Versteck, wenn er mitgemeint ist. „Fallen“ kann aber auch vom übrigen Heer gesagt sein. Raschi zur Stelle führt einen Midrasch an: Der König fiel hinein und kam durch ein Wunder heraus.
+- **Übersetzungen:** „Sie fielen hinein“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Mit Absicht: Buber-Rosenzweig („warfen sie sich hinein“).
+- **„Der König von Sedom und Amora“:** Das klingt nach einem einzigen König. In Vers 2 und 8 sind es zwei. Der samaritanische Text, Septuaginta und Peschitta wiederholen deshalb: „und *der König von* Amora“.
 
 Schlagworte: Verdopplung · Übersetzungsfrage
 
@@ -134,6 +145,7 @@ Schlagworte: Verdopplung · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Wer nahm?** Zuletzt war von den Fliehenden die Rede. Das neue „sie“ sind ohne Ankündigung die Sieger.
+- **Habe oder Pferde?** Die Septuaginta übersetzt „die Reiterei“, ebenso in Vers 16. *Rechusch* ist hier ohne Waw geschrieben (רכש). Dieselben Buchstaben ergeben *rechesch*, „Reitpferde“, wie in 1 Könige 5,8.
 
 ## Genesis 14,12
 
@@ -150,7 +162,7 @@ Schlagworte: Verdopplung · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“.
+- **„Der Hebräer“** (ha-iwri, הָעִבְרִי): Zum ersten Mal in der Tora. Die Herkunft des Wortes ist umstritten. Es klingt an „jenseits“ (ewer) an. Die Septuaginta übersetzt hier „der von drüben“. Auch Raschi zur Stelle erklärt: Er kam von jenseits des Stromes.
 - **„Bundesgenossen“** (baale werit, בַּעֲלֵי בְרִית): „Herren, Besitzer eines Bundes“ (Gesenius § 128u, Waltke S. 150).
 
 **Für Fortgeschrittene**
@@ -165,12 +177,14 @@ Schlagworte: Artikel · Namen
 **Für Anfänger**
 
 - **„Sein Bruder“** (achiw, אָחִיו): Lot ist der Neffe. „Bruder“ meint hier jeden nahen Verwandten.
-- **„Seine Erprobten“** (chanichaw, חֲנִיכָיו): Nur hier im Tanach. Von חנך, „einweihen, einüben“, wie *Chanukka*.
+- **„Seine Erprobten“** (chanichaw, חֲנִיכָיו): Nur hier im Tanach. Meist leitet man es von חנך ab, „einweihen, einüben“, wie *Chanukka*. HALOT übersetzt „Gefolgsleute“ und vergleicht ein ähnliches Wort in einem alten Brief aus Taanach in Kenaan.
+- **Übersetzungen:** Geübt oder erprobt: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Von Awram *erzogen*: Hirsch. „Eingeweihte“: Buber-Rosenzweig.
 
 **Für Fortgeschrittene**
 
-- **„Er ließ ausrücken“** (wajarek, וַיָּרֶק): Hifil von „leer sein“, wörtlich „er leerte aus“. Das Verb steht auch für das Ziehen des Schwerts. Der samaritanische Text hat statt Resch ein Dalet: „er musterte“. So versteht es auch die Septuaginta (Gesenius-Wörterbuch).
-- **318 Mann:** Die Zahl beginnt mit dem Kleinen: „achtzehn und dreihundert“. Der Name Elieser (15,2) hat denselben Zahlenwert.
+- **„Er ließ ausrücken“** (wajarek, וַיָּרֶק): Hifil von „leer sein“, wörtlich „er leerte aus“. Das Verb steht auch für das Ziehen des Schwerts. Der samaritanische Text hat statt Resch ein Dalet: „er musterte“. So las wohl auch die Septuaginta. HALOT hält diese Lesart für wahrscheinlich.
+- **Übersetzungen:** „Bewaffnen“: Targum Onkelos, Mendelssohn, Philippson, ebenso Raschi zur Stelle und die Peschitta. „Das Schwert ziehen“: Zunz-Bibel. „Ausrücken lassen, hinausführen“: Hirsch, Goldschmidt. Wörtlich „ausschütten“: Buber-Rosenzweig. „Mustern“: HALOT.
+- **318 Mann:** Die Zahl beginnt mit dem Kleinen: „achtzehn und dreihundert“. Der Name Elieser (15,2) hat denselben Zahlenwert. Raschi zur Stelle führt dazu aus dem Talmud an (Nedarim 32a): Elieser war allein dabei.
 - **„Bis Dan“** (דָּן): Nach Richter 18,29 bekam die Stadt diesen Namen erst später.
 
 Schlagworte: Seltene Wörter · Textvarianten · Zahlen
@@ -184,7 +198,7 @@ Schlagworte: Seltene Wörter · Textvarianten · Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Er teilte sich gegen sie“** (wajechalek alehem, וַיֵּחָלֵק עֲלֵיהֶם): Nifal von „teilen“. In dem knappen Ausdruck steckt ein zweites Verb: Er teilte seine Leute *und fiel* über sie her (Gesenius-Wörterbuch).
+- **„Er teilte sich gegen sie“** (wajechalek alehem, וַיֵּחָלֵק עֲלֵיהֶם): Nifal von „teilen“. In dem knappen Ausdruck steckt ein zweites Verb: Er teilte seine Leute *und fiel* über sie her. Goldschmidt ergänzt es in Klammern. Raschi zur Stelle denkt an die Verfolgung: Die Fliehenden liefen in verschiedene Richtungen, also teilten sich auch die Verfolger.
 - **„*Er* und seine Knechte“** (hu, הוּא): Das Verb ist Einzahl. Kommt ein weiteres Subjekt dazu, wird „er“ eigens genannt.
 
 ## Genesis 14,16
@@ -196,7 +210,7 @@ Schlagworte: Seltene Wörter · Textvarianten · Zahlen
 **Für Fortgeschrittene**
 
 - **Über Kreuz gebaut:** „Er brachte zurück die ganze Habe, und auch Lot … brachte er zurück“ (heschiw, הֵשִׁיב). Das Verb steht erst am Anfang, dann am Ende. In der Mitte steht Lot.
-- **„Und auch … und auch“** (wegam, וְגַם): Hebt einzelne Glieder der Aufzählung hervor (Gesenius-Wörterbuch). Die Frauen und das Volk waren in Vers 11 und 12 noch nicht genannt.
+- **„Und auch … und auch“** (wegam, וְגַם): Hebt einzelne Glieder der Aufzählung hervor. Die Frauen und das Volk waren in Vers 11 und 12 noch nicht genannt.
 
 ## Genesis 14,17
 
@@ -208,6 +222,7 @@ Schlagworte: Seltene Wörter · Textvarianten · Zahlen
 **Für Fortgeschrittene**
 
 - **„Vom Schlagen“** (me-hakkot, מֵהַכּוֹת): Zwei Infinitive hintereinander, wo das Deutsche einen Nebensatz braucht: „als er vom Sieg über Kedorlaomer zurückkam“.
+- **„Tal Schawe“** (emek schawe, עֵמֶק שָׁוֵה): *Schawe* klingt wie „Ebene“ in Vers 5. Mendelssohn übersetzt „das ebne Thal“, ähnlich Targum Onkelos. Die anderen lassen den Namen stehen. Im „Königstal“ steht später Awschaloms Denkmal (2 Samuel 18,18).
 - **Unterbrochene Begegnung:** Der König von Sedom geht los, spricht aber erst in Vers 21. Dazwischen steht Malki-Zedek.
 
 ## Genesis 14,18
@@ -216,12 +231,13 @@ Schlagworte: Seltene Wörter · Textvarianten · Zahlen
 
 - **„Malki-Zedek“** (מַלְכִּי־צֶדֶק): Aus „König“ und „Gerechtigkeit“. Der Name steht sonst nur noch in Psalm 110,4.
 - **„Priester“** (kohen, כֹהֵן): Der erste, den die Tora nennt.
-- **„Schalem“** (שָׁלֵם): Meist als Jerusalem verstanden, wie in Psalm 76,3.
+- **„Schalem“** (שָׁלֵם): Meist als Jerusalem verstanden, wie in Psalm 76,3. Targum Onkelos schreibt gleich „Jerusalem“.
 
 **Für Fortgeschrittene**
 
 - **„*Mein* König“ oder „König *der*“?** Das *-i* in *Malki* kann „mein“ heißen oder eine alte Endung sein. Darüber wird gestritten (Waltke S. 134).
 - **„*Ein* Priester des höchsten Gottes“** (kohen le-el eljon, כֹהֵן לְאֵל עֶלְיוֹן): Eine direkte Verbindung hieße „*der* Priester“. Das Lamed lässt „Priester“ unbestimmt (Joüon S. 445).
+- **Übersetzungen:** „Priester“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Ein Diener“ Gottes: Mendelssohn, ähnlich Targum Onkelos („er diente vor dem höchsten Gott“).
 
 Schlagworte: Namen · Lamed
 
@@ -230,11 +246,12 @@ Schlagworte: Namen · Lamed
 **Für Anfänger**
 
 - **„Gesegnet“** (baruch, בָּרוּךְ): Passives Partizip. Ein „sei“ steht nicht da, es ist aber als Wunsch gemeint (Joüon S. 455).
-- **„Dem höchsten Gott“** (le-el eljon, לְאֵל עֶלְיוֹן): *Le-* nennt hier den, von dem der Segen kommt: „*von* Gott gesegnet“ (Gesenius-Wörterbuch).
+- **„Dem höchsten Gott“** (le-el eljon, לְאֵל עֶלְיוֹן): *Le-* nennt hier den, von dem der Segen kommt: „*von* Gott gesegnet“.
 
 **Für Fortgeschrittene**
 
-- **„Schöpfer“ oder „Eigentümer“?** (kone, קֹנֵה): Die Wurzel heißt meist „erwerben, besitzen“. Das Gesenius-Wörterbuch und Joüon (S. 476) verstehen hier „Schöpfer“. Chawa gebraucht dasselbe Verb in 4,1.
+- **„Schöpfer“ oder „Eigentümer“?** (kone, קֹנֵה): Die Wurzel heißt meist „erwerben, besitzen“. HALOT und Joüon (S. 476) verstehen hier „Schöpfer“. HALOT verweist auf eine ganz ähnliche Wendung in phönizischen Inschriften. Chawa gebraucht dasselbe Verb in 4,1.
+- **Übersetzungen:** Der Himmel und Erde *gemacht* hat: Mendelssohn, Philippson. Dem sie *gehören*: Targum Onkelos, Zunz-Bibel, Hirsch, Goldschmidt. „Stifter“: Buber-Rosenzweig.
 - **„Himmel und Erde“ ohne Artikel:** In 1,1 stehen beide mit Artikel. Ohne ihn klingt der Segen altertümlich und feierlich (Waltke S. 250, Joüon S. 476).
 
 Schlagworte: Übersetzungsfrage · Artikel
@@ -249,7 +266,7 @@ Schlagworte: Übersetzungsfrage · Artikel
 **Für Fortgeschrittene**
 
 - **„Er hat ausgeliefert“** (miggen, מִגֵּן): Ein seltenes Verb, nur dreimal im Tanach. Es klingt wie „Schild“ (magen), das Wort aus 15,1.
-- **Wer gab wem?** (wajitten lo, וַיִּתֶּן־לוֹ): „Er gab ihm“ nennt keinen Namen. Bis dahin war Malki-Zedek das Subjekt. Meist versteht man Awram als Geber, denn der Zehnte geht an einen Priester. **Davon hängt ab, wer hier wen anerkennt. Die Grammatik allein entscheidet es nicht.**
+- **Wer gab wem?** (wajitten lo, וַיִּתֶּן־לוֹ): „Er gab ihm“ nennt keinen Namen. Bis dahin war Malki-Zedek das Subjekt. Meist versteht man Awram als Geber, denn der Zehnte geht an einen Priester. So Raschi zur Stelle. Mendelssohn setzt den Namen ein: „Da gab ihm Abram“. Die anderen lassen es bei „er“. **Davon hängt ab, wer hier wen anerkennt. Die Grammatik allein entscheidet es nicht.**
 
 Schlagworte: Übersetzungsfrage · Seltene Wörter
 
@@ -274,7 +291,8 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Der Form nach Perfekt:** Der Schwur geschieht, indem Awram ihn ausspricht (Joüon S. 334, Waltke S. 488; siehe Karte „Perfekt mit Gegenwartssinn“).
-- **„Zum EWIGEN, dem höchsten Gott“:** Awram übernimmt die Worte Malki-Zedeks aus Vers 19 und setzt den Gottesnamen davor. Der samaritanische Text hat stattdessen „zu Gott“.
+- **Übersetzungen:** „Ich hebe“, also ein Schwur in diesem Augenblick: Mendelssohn, Goldschmidt, Buber-Rosenzweig. „Ich *habe* erhoben“: Zunz-Bibel, Philippson, Hirsch. **Davon hängt ab, ob Awram jetzt schwört oder an einen früheren Schwur erinnert.** Targum Onkelos denkt nicht an einen Schwur, sondern an ein *Gebet*.
+- **„Zum EWIGEN, dem höchsten Gott“:** Awram übernimmt die Worte Malki-Zedeks aus Vers 19 und setzt den Gottesnamen davor. Der samaritanische Text hat stattdessen „zu Gott“. Auch in Septuaginta und Peschitta fehlt der Gottesname.
 
 Schlagworte: Schwur · Gottesname
 
@@ -286,7 +304,8 @@ Schlagworte: Schwur · Gottesname
 
 **Für Fortgeschrittene**
 
-- **„Wenn ich nehme“ heißt „ich nehme nicht“** (im, אִם): Beim Schwur bleibt die Folge ungesagt: „*Wenn* ich etwas nehme, soll mir Schlimmes geschehen.“ So wird *im* zur starken Verneinung (Merwe S. 464, Gesenius-Wörterbuch). Hier steht es zweimal (Joüon S. 584).
+- **„Wenn ich nehme“ heißt „ich nehme nicht“** (im, אִם): Beim Schwur bleibt die Folge ungesagt: „*Wenn* ich etwas nehme, soll mir Schlimmes geschehen.“ So wird *im* zur starken Verneinung (Merwe S. 464). Hier steht es zweimal (Joüon S. 584).
+- **Übersetzungen:** Der Satz bricht ab: Zunz-Bibel, Buber-Rosenzweig, ähnlich Goldschmidt („ob“). In eine Verneinung aufgelöst: Mendelssohn, Philippson, Hirsch.
 - **„*Ich* habe Awram reich gemacht“** (ani, אֲנִי): Das betonte „ich“ heißt: ich und kein anderer (Waltke S. 295, Merwe S. 295).
 - **Gleiche Buchstaben:** „Reich machen“ (עשׁר) und „Zehnter“ in Vers 20 (עשׂר) unterscheidet nur der Punkt über dem Schin.
 

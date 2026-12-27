@@ -29,8 +29,8 @@
 
 **Für Fortgeschrittene**
 
-- **„Diese Länder“** (ha-arazot ha-el, הָאֲרָצֹת הָאֵל): *Ha-el* ist eine kurze Form von *ha-elle*, „diese“, und hat nichts mit *El*, „Gott“, zu tun. Der samaritanische Text hat die gewöhnliche Form. „Länder“ steht in der Mehrzahl, in 12,7 hieß es „dieses *Land*“.
-- **„Ich werde den Schwur aufrichten“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. Bei einem Eid heißt das „halten, erfüllen“ (Gesenius-Wörterbuch). Der Schwur ist schon gegeben, er wird nicht neu geschlossen.
+- **„Diese Länder“** (ha-arazot ha-el, הָאֲרָצֹת הָאֵל): *Ha-el* ist eine kurze Form von *ha-elle*, „diese“, und hat nichts mit *El*, „Gott“, zu tun. Der samaritanische Text hat die gewöhnliche Form. Die Masora zählt die kurze achtmal (Vatikan, hebr. Hs. 14), alle in der Tora. „Länder“ steht in der Mehrzahl, in 12,7 hieß es „dieses *Land*“. Die Septuaginta bleibt auch hier bei der Einzahl.
+- **„Ich werde den Schwur aufrichten“** (wahakimoti, וַהֲקִמֹתִי): Hifil von „aufstehen“. Bei einem Eid heißt das „halten, erfüllen“. Der Schwur ist schon gegeben, er wird nicht neu geschlossen.
 
 Schlagworte: Schwur · Seltene Formen
 
@@ -42,7 +42,8 @@ Schlagworte: Schwur · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Sich segnen“** (hitbarachu, הִתְבָּרֲכוּ): Hitpael wie in 22,18, während in 12,3 der Nifal steht. Das Gesenius-Wörterbuch versteht hier: Die Völker wünschen sich Segen und nennen dabei deine Nachkommen als Vorbild. Andere verstehen passiv: „werden gesegnet werden“ (siehe 22,18).
+- **„Sich segnen“** (hitbarachu, הִתְבָּרֲכוּ): Hitpael wie in 22,18, während in 12,3 der Nifal steht. Meist versteht man: Die Völker wünschen sich Segen und nennen dabei deine Nachkommen als Vorbild. Möglich ist auch das Passiv: „werden gesegnet werden“ (siehe 22,18). HALOT nennt beide Bedeutungen nebeneinander.
+- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Gesegnet werden“: Targum Onkelos.
 - **Dreimal „deine Nachkommen“** (sar'acha, זַרְעֲךָ): vermehren, das Land geben, Segen für die Völker. Jeder der drei Sätze nennt sie.
 
 Schlagworte: Segen · Hitpael und Nifal
@@ -91,7 +92,7 @@ Schlagworte: Ellipse · Direkte Rede
 
 **Für Fortgeschrittene**
 
-- **Was sieht Awimelech?** Mit *et*, „mit“, meint das Verb hier Zärtlichkeit zwischen Mann und Frau (Gesenius-Wörterbuch). In 39,14 steht es mit *be-*, ebenfalls mit solchem Sinn. In 21,9 steht das Partizip von Jischmael ohne Ergänzung und bleibt mehrdeutig.
+- **Was sieht Awimelech?** Mit *et*, „mit“, meint das Verb hier Zärtlichkeit zwischen Mann und Frau. In 39,14 steht es mit *be-*, ebenfalls mit solchem Sinn. In 21,9 steht das Partizip von Jischmael ohne Ergänzung und bleibt mehrdeutig.
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Wir schauen mit Awimelechs Augen durch das Fenster. „*Seine Frau*“ am Satzende ist genau das, was er dabei begreift.
 
 Schlagworte: Wortspiel · Namen
@@ -115,13 +116,14 @@ Schlagworte: Fragen
 **Für Anfänger**
 
 - **„Was hast du uns da getan?“** (ma sot asita lanu, מַה־זֹּאת עָשִׂיתָ לָּנוּ): Fast wörtlich die Frage Pharaos an Awram in 12,18.
-- **„Schuld“** (ascham, אָשָׁם): Das Wort meint die Schuld, die man auf sich lädt. Später heißt so auch ein Opfer.
+- **„Schuld“** (ascham, אָשָׁם): Das Wort meint die Schuld, die man auf sich lädt. Später heißt so auch ein Opfer. Die Septuaginta denkt an eine Tat aus „Unwissenheit“.
 
 **Für Fortgeschrittene**
 
 - **„Beinahe hätte gelegen“** (kim'at schachaw, כִּמְעַט שָׁכַב): *Kim'at* heißt „wie wenig“. Mit dem Perfekt sagt es, was fast geschehen wäre, aber nicht geschah (Gesenius § 106p, Waltke S. 494).
 - **„Und du hättest gebracht“** (wehewe'ta, וְהֵבֵאתָ): Setzt den gedachten Fall fort (Waltke S. 531).
 - **„Einer aus dem Volk“** (achad ha-am, אַחַד הָעָם): Raschi zur Stelle versteht „der *Einzigartige* im Volk“, also den König selbst.
+- **Übersetzungen:** Irgendeiner: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Der König: Targum Onkelos wie Raschi, wohl auch Hirsch („*der* eine unter dem Volke“).
 
 Schlagworte: Perfekt · Übersetzungsfrage
 
@@ -135,7 +137,7 @@ Schlagworte: Perfekt · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Zwei Stämme in einer Wendung:** *Mot* ist Kal, „sterben“, *jumat* ist Hofal, „getötet werden“ (Waltke S. 587). So klingt später die Sprache der Gesetze. In 2,17 hieß es dagegen *mot tamut*, „sterben musst du“.
-- **„Und seine Frau“:** „Und“ hat hier den Sinn von „oder“ (Gesenius-Wörterbuch). „Anrühren“ passt auf beide: bei ihm Gewalt, bei ihr auch wie in 20,6.
+- **„Und seine Frau“:** „Und“ hat hier den Sinn von „oder“. So übersetzen Mendelssohn und Buber-Rosenzweig. „Anrühren“ passt auf beide: bei ihm Gewalt, bei ihr auch wie in 20,6. HALOT versteht: „jemandem etwas antun“.
 
 Schlagworte: Infinitivus absolutus · Rechtssprache
 
@@ -148,7 +150,8 @@ Schlagworte: Infinitivus absolutus · Rechtssprache
 
 **Für Fortgeschrittene**
 
-- **Ein Wort nur für diesen Vers:** *Scha'ar* heißt sonst „Tor“. Das gleich klingende Wort für „Maß, Wert“ steht nur hier. Die Septuaginta liest „Gerste“ (seorim), das hat dieselben Konsonanten (Gesenius-Wörterbuch). Raschi zur Stelle leitet es von „schätzen“ ab: hundertmal so viel, wie man geschätzt hatte.
+- **Ein Wort nur für diesen Vers:** *Scha'ar* heißt sonst „Tor“. Das gleich klingende Wort für ein Kornmaß steht nur hier. Es gehört zu einem Verb für „berechnen, schätzen“. Raschi zur Stelle und Targum Onkelos erklären deshalb: hundertmal so viel, wie man geschätzt hatte. Septuaginta und Peschitta hörten „Gerste“ (seorim). Das hat dieselben Konsonanten.
+- **Übersetzungen:** Der *Ertrag*, „hundertfältig“: Zunz-Bibel, Philippson, Goldschmidt. Das Hundertfache des *Geschätzten*: Targum Onkelos, Mendelssohn („den Anschlag hundertfach“). Eine *Menge*, „hundert Maße“: Buber-Rosenzweig. Hirsch denkt an den Verkauf: „hundert Märkte“.
 - **Mehrzahl nach „hundert“:** Oft steht nach dieser Zahl die Einzahl, hier nicht (Gesenius § 134g).
 
 Schlagworte: Seltene Wörter · Textvarianten
@@ -175,7 +178,8 @@ Schlagworte: Infinitivus absolutus · Stil
 
 **Für Fortgeschrittene**
 
-- **„Viel Gesinde“** (awudda rabba, עֲבֻדָּה רַבָּה): Von „dienen, arbeiten“ (awad). Das Wort steht nur hier und in Ijob 1,3, beide Male in einer Liste von Reichtum. Neben „Dienerschaft“ erwägt das Gesenius-Wörterbuch auch „Betrieb, Wirtschaft“.
+- **„Viel Gesinde“** (awudda rabba, עֲבֻדָּה רַבָּה): Von „dienen, arbeiten“ (awad). Das Wort steht nur hier und in Ijob 1,3, beide Male in einer Liste von Reichtum. HALOT versteht „Dienerschaft, Sklaven“. Die Wurzel lässt auch an die *Arbeit* denken. Raschi zur Stelle: „viel Betrieb“.
+- **Übersetzungen:** „Gesinde“: Zunz-Bibel, Goldschmidt. „Ackerbau“: Mendelssohn, Hirsch. „Gewerke“: Philippson. Arbeitstiere, „Werkvieh“: Buber-Rosenzweig.
 - **„Sie beneideten ihn“** (wajekan'u, וַיְקַנְאוּ): Hier mit direktem Objekt. In 30,1 und 37,11 steht *be-*.
 
 Schlagworte: Seltene Wörter
@@ -189,7 +193,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Männliche Endung für weibliche Brunnen** (wajemal'um, וַיְמַלְאוּם): Zu erwarten wäre -n. Die männliche Endung -m vertritt öfter die weibliche (Gesenius § 60h, Waltke S. 302). In Vers 18 steht beides nebeneinander.
+- **Männliche Endung für weibliche Brunnen** (wajemal'um, וַיְמַלְאוּם): Zu erwarten wäre -n. Die männliche Endung -m vertritt öfter die weibliche (Gesenius § 60h, Waltke S. 302). In Vers 18 steht beides nebeneinander. Die Masora merkt an, dass die Form nur zweimal vorkommt (Vatikan, hebr. Hs. 14). Die andere Stelle ist 1 Samuel 18,27, dort im Sinn von „vollzählig abliefern“.
 - **„Sie füllten *sie* mit *Erde*“:** Zwei Objekte ohne Präposition, was gefüllt wird und womit (Joüon S. 423).
 - **Das Objekt steht vorn:** „Alle Brunnen …“ geht dem Verb voraus. So wechselt der Blick vom Neid zu dessen Folge.
 
@@ -205,6 +209,7 @@ Schlagworte: Kongruenz · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Mächtiger als wir“ oder „zu mächtig für uns“?** (mimmennu, מִמֶּנּוּ): Der Vergleich mit *min* lässt beides zu. Joüon zieht „*zu* mächtig“ vor (S. 490), ebenso Merwe (S. 167). **Davon hängt ab, ob Awimelech vergleicht oder eine Bedrohung ausspricht.** Ganz ähnlich redet der Pharao in Exodus 1,9 über Jisrael.
+- **Übersetzungen:** „Mächtiger *als wir*“: Zunz-Bibel, Philippson, Goldschmidt. „Uns viel *zu* mächtig“: Mendelssohn, Hirsch, ähnlich Buber-Rosenzweig („uns überstark“).
 - **Zweimal „von uns“:** *Me-immanu* und *mimmennu* klingen ähnlich: „weg *von uns*“, „stärker *als wir*“.
 
 Schlagworte: Vergleich · Übersetzungsfrage
@@ -214,7 +219,7 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Er lagerte“** (wajichan, וַיִּחַן): Von חנה, „das Zelt aufschlagen“. Davon *machane*, „Lager“.
-- **„Tal“** (nachal, נַחַל): Ein Bachtal, das nur nach Regen Wasser führt (Wadi). Dort gräbt man nach Grundwasser.
+- **„Tal“** (nachal, נַחַל): Ein Bachtal, das meist nur im Winter Wasser führt (Wadi). Dort gräbt man nach Grundwasser.
 
 ## Genesis 26,18
 
@@ -225,7 +230,7 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Die man gegraben *hatte*“** (chaferu, חָפְרוּ): Perfekt mit dem Sinn einer Vorvergangenheit (Waltke S. 490). Das folgende „und sie verstopften“ (wajesattemum, וַיְסַתְּמוּם) gehört noch zum Rückblick (Joüon S. 362).
-- **Wer hatte gegraben?** Der Vers nennt niemanden. Der samaritanische Text hat „die *Knechte* Awrahams“, wie in Vers 15.
+- **Wer hatte gegraben?** Der Vers nennt niemanden. Der samaritanische Text und die Septuaginta haben „die *Knechte* Awrahams“, wie in Vers 15. Statt בימי, „in den Tagen“, steht dann עבדי.
 - **„Er nannte sie mit *den* Namen“:** Zuerst „Namen“, dann „wie *die* Namen“, die der Vater gegeben hatte. Der Vers wiederholt „Vater“ und „nennen“. Jizchak setzt fort, was unterbrochen war.
 
 Schlagworte: Perfekt · Textvarianten
@@ -234,7 +239,7 @@ Schlagworte: Perfekt · Textvarianten
 
 **Für Anfänger**
 
-- **„Lebendiges Wasser“** (majim chajjim, מַיִם חַיִּים): Fließendes Quellwasser, im Gegensatz zu stehendem (Gesenius-Wörterbuch).
+- **„Lebendiges Wasser“** (majim chajjim, מַיִם חַיִּים): Fließendes Quellwasser, im Gegensatz zu stehendem.
 
 **Für Fortgeschrittene**
 
@@ -258,7 +263,8 @@ Schlagworte: Namen · Seltene Wörter
 
 **Für Anfänger**
 
-- **„Sitna“** (שִׂטְנָה): „Anfeindung“. Die Wurzel שׂטן steckt auch in *satan*, „Gegner, Ankläger“.
+- **„Sitna“** (שִׂטְנָה): „Anfeindung“. Die Wurzel שׂטן steckt auch in *satan*, „Gegner, Ankläger“. Das Wort steht nur zweimal im Tanach. An der zweiten Stelle, Esra 4,6, ist es eine geschriebene „Anklage“. Darauf weist die Masora hin (Vatikan, hebr. Hs. 14).
+- **Übersetzungen des Namens:** „Hinderung“: Hirsch, ähnlich Mendelssohn („Verhinderungsbrunnen“). „Fehde“: Buber-Rosenzweig.
 
 **Für Fortgeschrittene**
 
@@ -275,7 +281,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Er hat *uns* weit gemacht“** (lanu, לָנוּ): Ohne Objekt: Raum schaffen (Gesenius-Wörterbuch). In Vers 20 riefen die Hirten „*uns*“ im Streit, jetzt ist es ein Dank.
+- **„Er hat *uns* weit gemacht“** (lanu, לָנוּ): Ohne Objekt: „jemandem Raum schaffen“. In Vers 20 riefen die Hirten „*uns*“ im Streit, jetzt ist es ein Dank.
 - **„Und wir werden fruchtbar sein“** (ufarinu, וּפָרִינוּ): Perfekt mit „und“ für die Zukunft, als Folge des Raums (Waltke S. 531). Das Verb erinnert an „seid fruchtbar“ in 1,28.
 - **„Und sie stritten *nicht*“:** Drei Brunnen, dreimal dasselbe Verb. Erst beim dritten steht „nicht“ davor.
 
@@ -300,9 +306,9 @@ Schlagworte: Namen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„*Ich* bin … mit dir bin *ich*“** (anochi, אָנֹכִי): „Ich“ steht am Anfang des ersten Satzes und am Ende des Trostes. Dazwischen steht „mit dir“ betont vor dem Fürwort.
+- **„*Ich* bin … mit dir bin *ich*“** (anochi, אָנֹכִי): „Ich“ steht am Anfang des ersten Satzes und am Ende des Trostes. Dazwischen steht „mit dir“ betont vor dem Fürwort. So steht die Wendung nur hier, sagt die Masora. Bei den Propheten heißt es „denn ich bin mit dir“ mit dem kürzeren *ani*, zum Beispiel in Jesaja 43,5 (Berlin, Ms. or. quart. 9).
 - **„In *jener* Nacht“** (ba-lajla ha-hu, בַּלַּיְלָה הַהוּא): Joüon versteht die Wendung als eigene Zeitangabe neben „diese Nacht“, also „heute Nacht“ (S. 429).
-- **Der ganze Segen hängt an Awraham:** „Dein Vater“, „mein Knecht“. In Vers 5 wurde der Grund ausgeführt, hier genügt der Name.
+- **Der ganze Segen hängt an Awraham:** „Dein Vater“, „mein Knecht“. In Vers 5 wurde der Grund ausgeführt, hier genügt der Name. Die Septuaginta wiederholt am Ende „dein Vater“.
 
 ## Genesis 26,25
 
@@ -314,6 +320,7 @@ Schlagworte: Namen · Wortspiel
 
 - **Ein anderes Wort für „graben“** (wajichru, וַיִּכְרוּ): Von כרה. Sonst steht in diesem Kapitel siebenmal *chafar* (חפר).
 - **Dreimal „dort“** (scham, שָׁם): Altar, Zelt und Brunnen. Der Altar kommt zuerst. Die Wendungen für Altar, Anrufung und Zelt sind dieselben wie bei Awram in 12,8.
+- **Übersetzungen zu „er rief den Namen an“:** Beten: Mendelssohn, Zunz-Bibel, Philippson. Den Namen bekannt machen: Hirsch, Goldschmidt, Buber-Rosenzweig. Siehe 12,8.
 
 Schlagworte: Wortwahl
 
@@ -326,7 +333,8 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„Awimelech aber ging“:** Das Subjekt steht vor dem Verb. Eine andere Person tritt auf, eine neue Szene beginnt (siehe Karte „Das Subjekt vor dem Verb“).
-- **„Achusat“: Name oder Gruppe?** (אֲחֻזַּת): Gewöhnlich ein Eigenname. Raschi zur Stelle folgt dem Targum: „eine *Schar* seiner Freunde“. Er sieht darin also ein Nomen in der verbundenen Form.
+- **„Achusat“: Name oder Gruppe?** (אֲחֻזַּת): Gewöhnlich ein Eigenname. Raschi zur Stelle folgt dem Targum: „eine *Schar* seiner Freunde“. Das Mem heißt für ihn „von“. Die Endung -at brauche hier nicht das Zeichen der verbundenen Form zu sein. So stehe sie auch in *esrat* in Psalm 60,13. Die Masora hält fest: „einmalig als Name eines Mannes“ (Berlin, Ms. or. quart. 9). In Ezechiel 45,6 heißt dieselbe Form „und als Grundbesitz“.
+- **Übersetzungen:** Ein Name: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. Eine Gruppe: Targum Onkelos, Mendelssohn („Gefolge seiner Vertrauten“), Hirsch.
 - **Dieselben Männer wie in 21,22:** Awimelech und Pichol kamen schon zu Awraham. Ob es dieselben Personen sind oder erbliche Namen, sagt der Text nicht.
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -340,7 +348,7 @@ Schlagworte: Namen · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Wo ihr mich doch* hasst“** (we-attem senetem, וְאַתֶּם שְׂנֵאתֶם): Das Fürwort steht vor dem Verb. So beginnt kein neuer Schritt, sondern ein Umstand, der zur Frage nicht passt: „obwohl ihr“ (Merwe S. 157, Gesenius-Wörterbuch).
+- **„*Wo ihr mich doch* hasst“** (we-attem senetem, וְאַתֶּם שְׂנֵאתֶם): Das Fürwort steht vor dem Verb. So beginnt kein neuer Schritt, sondern ein Umstand, der zur Frage nicht passt: „obwohl ihr“ (Merwe S. 157).
 - **Schärfer als Awimelechs Worte:** In Vers 16 hieß es nur „geh“. Jizchak sagt „hassen“ und „wegschicken“.
 
 Schlagworte: Umstandssatz
@@ -354,8 +362,8 @@ Schlagworte: Umstandssatz
 
 **Für Fortgeschrittene**
 
-- **„Zwischen uns, zwischen uns und dir“** (benotenu benenu uwenecha, בֵּינוֹתֵינוּ בֵּינֵינוּ וּבֵינֶךָ): Zwei Formen von „zwischen uns“. Oft unterscheidet man: Die erste umfasst alle Beteiligten, die zweite stellt eine Seite der anderen gegenüber. Joüon weist auf Kritik daran hin (S. 318).
-- **„Eidfluch“** (ala, אָלָה): Ein Schwur, der den Bruch mit einem Fluch bedroht. Hier steht das Wort für den beschworenen Vertrag (Gesenius-Wörterbuch).
+- **„Zwischen uns, zwischen uns und dir“** (benotenu benenu uwenecha, בֵּינוֹתֵינוּ בֵּינֵינוּ וּבֵינֶךָ): Zwei Formen von „zwischen uns“. Oft unterscheidet man: Die erste umfasst alle Beteiligten, die zweite stellt eine Seite der anderen gegenüber. Joüon weist auf Kritik daran hin (S. 318). Raschi zur Stelle hört zwei Zeiten: Der Eid, der seit deinem Vater zwischen uns galt, soll auch jetzt zwischen uns und dir gelten. Ähnlich Targum Onkelos.
+- **„Eidfluch“** (ala, אָלָה): Ein Fluch, den man für den Fall ausspricht, dass jemand den Vertrag bricht. Buber-Rosenzweig bilden dafür das Wort „Droheid“.
 - **„Es sei doch“** (tehi na, תְּהִי נָא): Kurze Form (Jussiv) mit *na*: ein höflicher Wunsch (Joüon S. 579).
 
 Schlagworte: Bund · Infinitivus absolutus
@@ -364,7 +372,7 @@ Schlagworte: Bund · Infinitivus absolutus
 
 **Für Anfänger**
 
-- **„Dass du uns nichts Böses tust“** (im ta'ase, אִם־תַּעֲשֵׂה): Wörtlich „*wenn* du tust“ (siehe Karte „Schwören mit „wenn““).
+- **„Dass du uns nichts Böses tust“** (im ta'ase, אִם־תַּעֲשֵׂה): Wörtlich „*wenn* du tust“ (siehe Karte „Schwören mit „wenn““). Buber-Rosenzweig lassen den Satz wirklich abbrechen.
 - **„Gesegneter des EWIGEN“** (beruch, בְּרוּךְ): So begrüßte Lawan in 24,31 den Knecht.
 
 **Für Fortgeschrittene**
@@ -372,6 +380,7 @@ Schlagworte: Bund · Infinitivus absolutus
 - **„Wir haben dich nicht angerührt“** (nega'anucha, נְגַעֲנוּךָ): Die Person hängt hier als Endung am Verb. In Vers 11 stand *be-* (Joüon S. 411). Das Verb erinnert an Awimelechs Befehl.
 - **„*Nur* Gutes“** (rak tow, רַק־טוֹב): Von den verstopften Brunnen schweigen sie. Aus „ihr habt mich weggeschickt“ wird „wir haben dich *in Frieden* ziehen lassen“.
 - **„Du bist *nun* gesegnet“** (atta atta, אַתָּה עַתָּה): Zwei Wörter, die fast gleich klingen, „du“ mit Alef, „jetzt“ mit Ajin. „Jetzt“ steht betont vor der Aussage (Joüon S. 537). Der samaritanische Text hat die umgekehrte Folge.
+- **Übersetzungen:** Eine Feststellung, „du bist nun“: Zunz-Bibel, Hirsch, ähnlich Mendelssohn, Philippson. Eine Anrede, „du Gesegneter“: Goldschmidt, Buber-Rosenzweig.
 
 Schlagworte: Schwur · Wortspiel
 
@@ -395,6 +404,7 @@ Schlagworte: Schwur · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Er ließ sie ziehen“** (wajeschallechem, וַיְשַׁלְּחֵם): Dasselbe Verb, mit dem Jizchak in Vers 27 klagte. Jetzt schickt er *sie* fort, und sie gehen „in Frieden“ (be-schalom, בְּשָׁלוֹם). Dieses Wort hatten sie in Vers 29 für sich beansprucht.
+- **Übersetzungen:** Er *begleitete* sie: Mendelssohn, Zunz-Bibel. Er *entließ* oder *verabschiedete* sie: Philippson, Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („schickte Jizchak sie heim“).
 
 Schlagworte: Schwur · Leitwort
 
@@ -408,6 +418,7 @@ Schlagworte: Schwur · Leitwort
 **Für Fortgeschrittene**
 
 - **„An *eben diesem* Tag“** (ba-jom ha-hu, בַּיּוֹם הַהוּא): Hier betont: am selben Tag wie der Schwur (Joüon S. 500). Der Fund schließt auch die Arbeit aus Vers 25 ab.
+- **„Zu ihm“ oder „nicht“?** Die Septuaginta erzählt das Gegenteil: „Wir haben *kein* Wasser gefunden.“ Sie verstand wohl *lo* mit Waw („zu ihm“, לוֹ) als *lo* mit Alef („nicht“, לֹא). Beide klingen gleich.
 
 ## Genesis 26,33
 
@@ -417,7 +428,7 @@ Schlagworte: Schwur · Leitwort
 
 **Für Fortgeschrittene**
 
-- **Schwur oder Sieben?** Der Vers sagt nicht, was der Name bedeutet. Nach Vers 31 liegt „Schwur“ nahe. In 21,31 begründet ebenfalls ein Schwur den Namen, davor standen aber sieben Lämmer.
+- **Schwur oder Sieben?** Der Vers sagt nicht, was der Name bedeutet. Nach Vers 31 liegt „Schwur“ nahe. In 21,31 begründet ebenfalls ein Schwur den Namen, davor standen aber sieben Lämmer. Die Septuaginta übersetzt „Schwur“. Die Peschitta liest den ersten Buchstaben als Sin und hört „Fülle, Sättigung“. HALOT hält das für den möglichen älteren Sinn des Brunnennamens. Buber-Rosenzweig verbinden zwei Deutungen: „Schwur-Sieben“.
 - **Brunnen und Stadt:** In 21,31 bekommt der „Ort“ den Namen, hier der Brunnen den Namen *Schiw'a* und „die *Stadt*“ den Namen Beer-Schewa. „Bis auf diesen Tag“ meint die Zeit des Erzählers.
 
 Schlagworte: Namen · Wortspiel
@@ -432,7 +443,7 @@ Schlagworte: Namen · Wortspiel
 **Für Fortgeschrittene**
 
 - **Andere Namen in 36,2–3:** Dort heißt die Tochter Elons Ada, und Basemat ist eine Tochter Jischmaels. Der Text gleicht das nicht aus.
-- **„Der Chittiter“ zweimal** (ha-chitti, הַחִתִּי): Der samaritanische Text nennt Elon einen „Chiwwiter“.
+- **„Der Chittiter“ zweimal** (ha-chitti, הַחִתִּי): Der samaritanische Text, die Septuaginta und die Peschitta nennen Elon einen „Chiwwiter“.
 
 Schlagworte: Namen · Textvarianten
 
@@ -445,6 +456,8 @@ Schlagworte: Namen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Sie* waren“** (wattihjena, וַתִּהְיֶיןָ): Weibliche Mehrzahl: die beiden Frauen. Was sie taten, sagt der Vers nicht. In 27,46 kommt Riwka darauf zurück.
+- **„Bitter“ oder „widerspenstig“?** (mora, מֹרָה): HALOT versteht „Bitterkeit, Kummer“ und nennt nur eine weitere Stelle: „die Bitterkeit seiner Seele“ in Sprüche 14,10. Auf sie verweist auch die Masora (Vatikan, hebr. Hs. 14). Raschi zur Stelle hört „sich auflehnen“ (מרה). **Davon hängt ab, ob der Vers den Kummer der Eltern nennt oder den Trotz der Frauen.**
+- **Übersetzungen:** Kummer: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt („Herzeleid“), Buber-Rosenzweig („Geistesverbittrung“). Trotz: Hirsch („Geistestrutz“), Targum Onkelos. Die Septuaginta sagt: „sie stritten“.
 - **„Für Jizchak *und für* Riwka“:** Das *le-* steht vor beiden Namen. In 25,28 waren die Eltern geteilt, hier leiden beide.
 
 Schlagworte: Seltene Wörter

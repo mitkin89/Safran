@@ -8,6 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Sich umsehen *bei*“** (lirot bi-, לִרְאוֹת בִּ־): „Sehen“ mit *be-* heißt „mit Anteilnahme ansehen“. Merwe übersetzt „besuchen“ (S. 338). Der samaritanische Text hat *leheraot*, „um sich zu zeigen“ oder „um gesehen zu werden“.
+- **„Unter den Töchtern“** (biwnot, בִּבְנוֹת): Die Masora verbindet zwei Stellen mit diesem Wort (Vatikan, hebr. Hs. 14). Die andere ist Richter 14,3. Dort fragen die Eltern Schimschon (Simson), ob es denn unter den Töchtern seiner Brüder keine Frau gebe.
 - **„Tochter Leas, die sie dem Jaakow geboren hatte“:** In Vers 3 heißt sie „Tochter Jaakows“, in Vers 13 „ihre Schwester“. Die Bezeichnungen wechseln mit der Beziehung, um die es gerade geht.
 
 Schlagworte: Textvarianten
@@ -21,9 +22,10 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er tat ihr Gewalt an“** (wajeanneha, וַיְעַנֶּהָ): Piel von ענה, „niederdrücken, demütigen“. Mit einer Frau als Objekt rechnet das Gesenius-Wörterbuch die Stelle zur Vergewaltigung. Das Verb steht auch in 2 Samuel 13,14 bei Tamar.
+- **„Er tat ihr Gewalt an“** (wajeanneha, וַיְעַנֶּהָ): Piel von ענה, „niederdrücken, demütigen“. Mit einer Frau als Objekt heißt es „vergewaltigen“. Die Masora merkt an, dass genau diese Form nur zweimal vorkommt: hier bei Dina und in 2 Samuel 13,14 bei Tamar (Vatikan, hebr. Hs. 14).
 - **„Er lag bei ihr“** (otah, אֹתָהּ): Oft steht bei diesem Verb *im*, „mit“, wie in 26,10. Hier steht die Form des Objekts.
 - **„Fürst“:** Das Wort kann zu Chamor gehören oder zu Schechem. Die Grammatik lässt beides zu.
+- **Übersetzungen:** Chamor ist der Fürst: Mendelssohn, Goldschmidt, Buber-Rosenzweig. Schechem ist der Fürst: Zunz-Bibel, Philippson, Hirsch.
 
 ## Genesis 34,3
 
@@ -33,7 +35,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er redete zum Herzen“** (al lew, עַל־לֵב): Die Wendung bedeutet „freundlich zureden, trösten“ (Gesenius-Wörterbuch). Dass Dina antwortet, wird nicht gesagt. Sie spricht im ganzen Kapitel kein Wort.
+- **„Er redete zum Herzen“** (al lew, עַל־לֵב): Die Wendung bedeutet „freundlich zureden, trösten“. Dass Dina antwortet, wird nicht gesagt. Sie spricht im ganzen Kapitel kein Wort.
 - **„Das Mädchen“ ohne He:** Geschrieben steht הנער, was sonst „der Junge“ heißt. Gelesen wird *ha-naara*. Diese Schreibung ist in der Tora üblich, wie in 24,14.
 
 Schlagworte: Schreibung
@@ -46,7 +48,7 @@ Schlagworte: Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Mädchen“** (jalda, יַלְדָּה): Die weibliche Form von *jeled*, „Kind“. Das Wort steht nur dreimal im Tanach, noch in Joel 4,3 und Secharja 8,5. Der Erzähler sagt in Vers 3 *naara*, „junge Frau“.
+- **„Mädchen“** (jalda, יַלְדָּה): Die weibliche Form von *jeled*, „Kind“. Das Wort steht nur dreimal im Tanach, noch in Joel 4,3 und Secharja 8,5. HALOT versteht hier ein Mädchen im heiratsfähigen Alter. Buber-Rosenzweig bleiben beim Wortsinn: „dieses Kind“. Der Erzähler sagt in Vers 3 *naara*, „junge Frau“.
 
 Schlagworte: Seltene Wörter
 
@@ -60,6 +62,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„*Jaakow aber* hatte gehört“:** Zweimal steht das Subjekt vor dem Verb: „Jaakow hörte“, „seine Söhne waren“. Die Sätze schildern die Lage, sie erzählen keinen neuen Schritt.
+- **Wer hatte sie unrein gemacht?** Der Satz nennt kein Subjekt. „Er“, also Schechem: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Man“: Mendelssohn, Buber-Rosenzweig. „*Sie* hatten“, also die Leute der Stadt: Peschitta. Siehe Vers 27.
 - **„Und er schwieg“** (we-hecherisch, וְהֶחֱרִשׁ): Perfekt mit Waw statt der Erzählform. Das passt zu einem Zustand, der anhält: Er schwieg die ganze Zeit, „bis sie kamen“.
 
 ## Genesis 34,6
@@ -76,13 +79,14 @@ Schlagworte: Seltene Wörter
 
 **Für Anfänger**
 
-- **„Sie waren bekümmert“** (wajit'azzewu, וַיִּתְעַצְּבוּ): Diese Form des Verbs (Hitpael) steht nur hier und in 6,6, wo Gott „in seinem Herzen“ bekümmert ist. Das Gesenius-Wörterbuch hört an unserer Stelle eher Zorn.
+- **„Sie waren bekümmert“** (wajit'azzewu, וַיִּתְעַצְּבוּ): Diese Form des Verbs (Hitpael) steht nur hier und in 6,6, wo Gott „in seinem Herzen“ bekümmert ist. HALOT unterscheidet: dort „tief bekümmert“, hier „gekränkt“.
 - **„So tut man nicht“** (we-chen lo je'ase, וְכֵן לֹא יֵעָשֶׂה): Nifal von „tun“. Das Imperfekt nennt, was nicht geschehen *darf*. Ähnlich 29,26.
 
 **Für Fortgeschrittene**
 
 - **„Schandtat“** (newala, נְבָלָה): Hier zum ersten Mal im Tanach. „Eine Schandtat in Jisrael tun“ ist eine feste Wendung, zum Beispiel in Deuteronomium 22,21. „Jisrael“ steht hier schon für eine Gemeinschaft, nicht nur für Jaakow.
 - **Wann erfuhren sie es?** „Als sie es hörten“ (keschom'am, כְּשָׁמְעָם) kann zu „sie kamen“ gehören oder zu „sie waren bekümmert“. Die Akzente verbinden es mit dem Kommen.
+- **Übersetzungen:** Sie *kamen*, als sie es hörten: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Sie waren *betrübt*, als sie es hörten: Goldschmidt.
 - **„Zu liegen“** (lischkaw, לִשְׁכַּב): Das Kaf hat einen Punkt, weil *le-* und Infinitiv zu einem Wort verschmolzen sind (Gesenius § 45g, Joüon S. 135).
 
 ## Genesis 34,8
@@ -108,18 +112,19 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Mit uns“ als Objekt** (otanu, אֹתָנוּ): Das Hitpael hat hier ein direktes Objekt bei sich (Joüon S. 413). Sonst steht das Verb auch mit *be-*, zum Beispiel in Deuteronomium 7,3, wo solche Ehen verboten werden (vgl. Gesenius-Wörterbuch).
+- **„Mit uns“ als Objekt** (otanu, אֹתָנוּ): Das Hitpael hat hier ein direktes Objekt bei sich (Joüon S. 413). Sonst steht das Verb auch mit *be-*, zum Beispiel in Deuteronomium 7,3, wo solche Ehen verboten werden.
 
 ## Genesis 34,10
 
 **Für Anfänger**
 
-- **„Das Land soll vor euch sein“** (lifnechem, לִפְנֵיכֶם): „Vor jemandem sein“ heißt „ihm zur Verfügung stehen“ (Gesenius-Wörterbuch). So sprach auch Awram zu Lot in 13,9.
+- **„Das Land soll vor euch sein“** (lifnechem, לִפְנֵיכֶם): „Vor jemandem sein“ heißt „ihm zur Verfügung stehen“. So sprach auch Awram zu Lot in 13,9.
 
 **Für Fortgeschrittene**
 
-- **„Durchzieht es“** (secharuha, סְחָרוּהָ): Von סחר, „umherziehen“, meist als Händler. „Es“ ist das Land. Man kann „bereist es“ oder „treibt darin Handel“ übersetzen.
-- **„Setzt euch darin fest“** (heachasu, הֵאָחֲזוּ): Nifal von „ergreifen“ (אחז), hier „in Besitz nehmen, ansässig werden“ (Gesenius-Wörterbuch). Die drei Befehle steigern sich: wohnen, handeln, besitzen.
+- **„Durchzieht es“** (secharuha, סְחָרוּהָ): Von סחר, „umherziehen“. „Es“ ist das Land. Das Partizip desselben Verbs heißt „Händler“, so in 23,16. HALOT denkt hier dagegen an Hirten, die mit ihren Herden durchs Land ziehen.
+- **Übersetzungen:** „Umherziehen, bereisen“: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig. „Handel treiben“: Targum Onkelos. „Verkehret“, was beides heißen kann: Zunz-Bibel, Philippson.
+- **„Setzt euch darin fest“** (heachasu, הֵאָחֲזוּ): Nifal von „ergreifen“ (אחז), hier „ansässig werden“. Verwandt ist *achussa*, „Grundbesitz“. Die drei Befehle steigern sich: wohnen, umherziehen, besitzen.
 
 ## Genesis 34,11
 
@@ -143,6 +148,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Macht es sehr viel“** (harbu, הַרְבּוּ): Ein Befehl mit dem Sinn „verlangt, so viel ihr wollt“. „Auf mich“ (alaj, עָלַי) heißt: Die Last trage ich.
+- **Übersetzungen zu „Brautpreis“** (mohar, מֹהַר): Geld, das man für die Braut zahlt: Zunz-Bibel und Philippson („Kaufpreis“), Buber-Rosenzweig („Brautpreis“). Eine Gabe an die Braut selbst: Mendelssohn („Morgengabe“). Raschi zur Stelle denkt an die *Ketubba*, die Summe, die der Ehevertrag der Frau zusichert. **Davon hängt ab, ob Schechem dem Vater etwas bietet oder Dina.**
 - **„So viel ihr sagt“** (kaascher, כַּאֲשֶׁר): Das Wort vergleicht hier nicht die Art, sondern die Menge (Joüon S. 604).
 - **„Ich will geben … gebt mir“:** Dasselbe Verb zweimal. Der Satz klingt wie ein Tausch.
 
@@ -156,9 +162,10 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Und sie redeten“ ohne Rede** (wajedabberu, וַיְדַבֵּרוּ): Nach diesem Verb erwartet man den Inhalt. Er folgt erst in Vers 14 nach einem neuen „sie sagten“. Das Gesenius-Wörterbuch hält den Text hier für kaum ursprünglich.
-- **„Der“ oder „weil“?** (ascher, אֲשֶׁר): Entweder „*der* unrein gemacht hatte“ oder „*weil* er unrein gemacht hatte“. Das Gesenius-Wörterbuch entscheidet sich für „weil“. Dann nennt der Satz den Grund für den Trug.
-- **„Trug“ oder „Klugheit“?** Raschi zur Stelle erklärt das Wort hier mit „Klugheit“ (chochma).
+- **„Und sie redeten“ ohne Rede** (wajedabberu, וַיְדַבֵּרוּ): Nach diesem Verb erwartet man den Inhalt. Er folgt erst in Vers 14 nach einem neuen „sie sagten“.
+- **„Der“ oder „weil“?** (ascher, אֲשֶׁר): Entweder „*der* unrein gemacht hatte“ oder „*weil* er unrein gemacht hatte“. HALOT entscheidet sich für „weil“. Dann nennt der Satz den Grund für den Trug.
+- **Übersetzungen:** „*Weil* er“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch macht einen eigenen Ausruf daraus: „Wars doch der, der ihre Schwester entehrt hatte!“
+- **„Trug“ oder „Klugheit“?** Raschi zur Stelle erklärt das Wort hier mit „Klugheit“ (chochma), ebenso Targum Onkelos. Raschi hört im Nebensatz ein Urteil der Tora: Es war kein Betrug, denn jener hatte ihre Schwester unrein gemacht.
 
 Schlagworte: Übersetzungsfrage · Raschi
 
@@ -173,6 +180,7 @@ Schlagworte: Übersetzungsfrage · Raschi
 
 - **„Der eine Vorhaut hat“** (ascher lo orla, אֲשֶׁר־לוֹ עָרְלָה): Wörtlich „dem Vorhaut *ist*“. „Ihm“ steht vor dem Subjekt, wie es in solchen Nebensätzen üblich ist (Joüon S. 535).
 - **„Diese Sache“:** Erst „diese Sache zu tun“, dann die Erklärung: „unsere Schwester zu *geben*“. Der zweite Infinitiv füllt den ersten aus.
+- **Wer spricht?** Der hebräische Text sagt nur „sie“. Die Septuaginta nennt die Sprecher: „Schimon und Lewi, die Brüder Dinas“. Damit bereitet sie Vers 25 vor.
 
 ## Genesis 34,15
 
@@ -183,7 +191,7 @@ Schlagworte: Übersetzungsfrage · Raschi
 
 **Für Fortgeschrittene**
 
-- **„Wir willigen ein“** (neot, נֵאוֹת): Ein seltenes Verb. Es steht dreimal in diesem Kapitel und noch in 2 Könige 12,9. Ob die Form Kal oder Nifal ist, ist umstritten. Gesenius (§ 72h) entscheidet sich für Kal.
+- **„Wir willigen ein“** (neot, נֵאוֹת): Ein seltenes Verb. Es steht dreimal in diesem Kapitel und noch in 2 Könige 12,9. Ob die Form Kal oder Nifal ist, ist umstritten. Gesenius (§ 72h) entscheidet sich für Kal, HALOT eher für Nifal.
 - **„Jeder Männliche“** (kol sachar, כָּל־זָכָר): Diese Worte stehen auch beim Bund in 17,10. Vom Bund sagen die Brüder aber nichts. Sie sagen nur: „wenn ihr werdet *wie wir*“.
 
 Schlagworte: Seltene Wörter
@@ -252,7 +260,7 @@ Schlagworte: Steigerung
 **Für Anfänger**
 
 - **„Friedlich“** (schelemim, שְׁלֵמִים): Mehrzahl von *schalem*, dem Wort aus 33,18. Hier heißt es: „Sie halten Frieden mit uns.“
-- **„Weit nach beiden Händen“** (rachawat jadajim, רַחֲבַת־יָדַיִם): Bild für „nach allen Seiten weit“ (Gesenius-Wörterbuch).
+- **„Weit nach beiden Händen“** (rachawat jadajim, רַחֲבַת־יָדַיִם): Bild für „nach allen Seiten weit“.
 
 **Für Fortgeschrittene**
 
@@ -281,7 +289,7 @@ Schlagworte: Wortstellung · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Drei Wörter für Besitz:** *Mikne* sind die Herden, *kinjan* ist alles Erworbene. *Behema* meint hier neben den Herden wohl die Lasttiere (Gesenius-Wörterbuch).
+- **Drei Wörter für Besitz:** *Mikne* sind die Herden, *kinjan* ist alles Erworbene. *Behema* meint hier neben den Herden wohl die Zug- und Lasttiere.
 - **Das Wichtige zuerst:** Die drei Besitzwörter stehen vorn. „Sie“ am Ende der Frage fasst sie zusammen (Joüon S. 538).
 - **Ein neues Versprechen:** Vor Jaakow war davon nicht die Rede. Dort hieß es, *Jaakows* Leute sollten im Land Besitz erwerben.
 
@@ -293,7 +301,7 @@ Schlagworte: Wortstellung · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Hinausgehen“ in den Krieg?** Manche verstehen die Wendung als „die wehrfähigen Männer“ (vgl. Gesenius-Wörterbuch). Sie steht zweimal im Vers. Am Ende sind gerade sie wehrlos.
+- **Zweimal „die hinausgehen“** (joz'e, יֹצְאֵי): HALOT versteht die Ortsansässigen, die am Tor ihre Geschäfte verhandeln. Dasselbe Verb steht in Numeri 1,3 für Männer, die in den Krieg „ausziehen“. Wer das mithört, merkt: Gerade diese Männer sind im nächsten Vers wehrlos.
 - **„Sie ließen sich beschneiden, *jeder Männliche*“** (wajimmolu, וַיִּמֹּלוּ): Das Verb steht in der Mehrzahl, das Subjekt in der Einzahl. *Kol sachar* gilt hier als Gruppe (Joüon S. 518).
 
 Schlagworte: Kongruenz
@@ -308,6 +316,7 @@ Schlagworte: Kongruenz
 **Für Fortgeschrittene**
 
 - **„Sicher“** (betach, בֶּטַח): Ein Nomen ohne Präposition als Umstandswort (Joüon S. 428, Gesenius § 118q). Auf wen bezieht es sich? **Entweder kamen die Brüder *ungehindert*, oder die Stadt fühlte sich *sicher* und war ahnungslos.**
+- **Übersetzungen:** Die *Stadt* ist sorglos: Targum Onkelos, Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig. Die *Brüder* kommen ungefährdet: Zunz-Bibel, Philippson, ebenso HALOT. Raschi zur Stelle nennt beides: Die Männer der Stadt lagen in Schmerzen. Nach dem Midrasch aber fühlten sich die Brüder sicher, weil sie auf die Kraft ihres Vaters vertrauten.
 - **„Zwei Söhne Jaakows, … Dinas Brüder“:** Alle Söhne sind Dinas Brüder. Schimon und Lewi sind es auch durch dieselbe Mutter, Lea. Der Zusatz nennt den Beweggrund.
 
 Schlagworte: Übersetzungsfrage
@@ -333,7 +342,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Weil *sie* unrein gemacht hatten“** (timme'u, טִמְּאוּ): Jetzt Mehrzahl. In den Versen 5 und 13 war es nur einer. Hier wird die ganze Stadt verantwortlich gemacht. *Ascher* bedeutet „weil“ (Gesenius-Wörterbuch).
+- **„Weil *sie* unrein gemacht hatten“** (timme'u, טִמְּאוּ): Jetzt Mehrzahl. In den Versen 5 und 13 war es nur einer. Hier wird die ganze Stadt verantwortlich gemacht. *Ascher* bedeutet „weil“. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl schon in Vers 13.
 - **„Die Söhne Jaakows“ ohne „und“:** Der Satz setzt neu ein. Sind alle Söhne gemeint oder wieder Schimon und Lewi? Der samaritanische Text hat „*und* die Söhne Jaakows“, was leichter als neue Gruppe zu verstehen ist.
 
 Schlagworte: Textvarianten
@@ -373,7 +382,8 @@ Schlagworte: Betonung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Ihr habt mich ins Unglück gebracht“** (achartem, עֲכַרְתֶּם): *Achar* kehrt in Josua 7,25 wieder. Dort erklärt es den Namen des Tals Achor.
+- **„Ihr habt mich ins Unglück gebracht“** (achartem, עֲכַרְתֶּם): *Achar* heißt nach HALOT „in Unordnung bringen, Unheil stiften“. Es kehrt in Josua 7,25 wieder. Dort erklärt es den Namen des Tals Achor.
+- **Übersetzungen:** „Ihr habt mich *betrübt*“: Mendelssohn, Zunz-Bibel, Philippson. „*Getrübt*“: Hirsch. „Beleidet“: Goldschmidt. „Zerrüttet“: Buber-Rosenzweig. Hirsch folgt dem Bild, das auch Raschi zur Stelle nennt: aufgewühltes, trübes Wasser. HALOT führt verwandte Wörter für „trüb sein“ an.
 - **„*Ich* bin wenige Leute“:** Einzahl und Mehrzahl stoßen zusammen. „Ich“ meint Jaakow mit seiner Familie (Gesenius § 141d).
 - **Acht Hinweise auf „ich“:** „mich“, „mich“, „ich“, „gegen mich“ und so weiter. Jaakow spricht von der Gefahr. Zu Dina und zur Tat selbst sagt er nichts.
 
@@ -381,11 +391,12 @@ Schlagworte: Betonung · Textvarianten
 
 **Für Anfänger**
 
-- **„Wie eine Hure“** (chesona, כְזוֹנָה): Davor steht das Fragewort *ha-* (הַכְזוֹנָה).
+- **„Wie eine Hure“** (chesona, כְזוֹנָה): Davor steht das Fragewort *ha-* (הַכְזוֹנָה). Die Masora verlangt in diesem Wort ein großes Sajin (London, Add. Ms. 21160).
 
 **Für Fortgeschrittene**
 
 - **„*Darf* man so behandeln?“** (ja'ase, יַעֲשֶׂה): Das Imperfekt blickt auf Vergangenes und fragt, ob es so sein musste oder durfte (Joüon S. 344). „Er“ kann Schechem sein oder „man“. Der samaritanische Text hat „sie“.
+- **Übersetzungen:** „Soll *er*“, also Schechem: Mendelssohn, Hirsch. „*Man*“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
 - **„*Unsere Schwester*“** (achotenu, אֲחוֹתֵנוּ): Das letzte Wort des Kapitels. Die Brüder antworten auf Jaakows „ich“ mit Dina. Eine Antwort Jaakows steht nicht da.
 
 Schlagworte: Textvarianten

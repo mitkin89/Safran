@@ -8,7 +8,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Adam“ zweimal, mit zwei Bedeutungen:** Am Anfang ist es der Name des Mannes, denn seine Nachkommen folgen. Bei der Erschaffung kann es auch „Mensch“ heißen, so wie in Vers 2.
+- **„Adam“ zweimal, mit zwei Bedeutungen:** Am Anfang ist es der Name des Mannes, denn seine Nachkommen folgen. Bei der Erschaffung kann es auch „Mensch“ heißen, so wie in Vers 2. „Den *Menschen*“ schreiben an dieser Stelle Zunz-Bibel und Buber-Rosenzweig, „Adam“ Mendelssohn, Philippson, Hirsch und Goldschmidt.
 - **„Am Tag, da Gott erschuf“** (be-jom bero, בְּיוֹם בְּרֹא): „Tag“ mit einem Infinitiv, wörtlich „am Tag des Erschaffens Gottes“. Oft heißt das einfach „als“. Ebenso in 2,4.
 
 Schlagworte: Namen · Infinitiv
@@ -33,8 +33,9 @@ Schlagworte: Namen · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Ein Objekt fehlt:** „Er zeugte in seiner Ähnlichkeit“. Wen, sagt erst die Namensgebung.
+- **Ein Objekt fehlt:** „Er zeugte in seiner Ähnlichkeit“. Wen, sagt erst die Namensgebung. Mendelssohn füllt die Lücke: Adam zeugt „sein Ebenbild“.
 - **Bild und Ähnlichkeit vertauscht:** In 1,26 hieß es „*in* unserem Bild, *wie* unsere Ähnlichkeit“. Hier steht „*in* seiner Ähnlichkeit, *wie* sein Bild“ (bi-demuto ke-zalmo, בִּדְמוּתוֹ כְּצַלְמוֹ). Die Wörter und ihre Präpositionen lassen sich offenbar austauschen.
+- **Andere Zahlen in der Septuaginta:** Adam ist hier 230 Jahre alt, nicht 130. Auch bei Schet, Enosch, Kenan, Mahalalel und Chanoch kommt der Sohn dort hundert Jahre später. Die restlichen Jahre sind um hundert kürzer, die Lebenszeit bleibt gleich. So liegen zwischen Schöpfung und Flut rund 600 Jahre mehr.
 - **Wessen Bild?** „*Sein*“ meint Adam. In Vers 1 ging es um die Ähnlichkeit mit Gott, hier um die des Sohnes mit dem Vater.
 
 Schlagworte: Zahlen · Hifil · Präpositionen
@@ -90,7 +91,7 @@ Schlagworte: Zahlen
 
 **Für Anfänger**
 
-- **„Kenan“** (קֵינָן): Der Name klingt an *Kajin* (קַיִן) an. Das Gesenius-Wörterbuch vergleicht beide.
+- **„Kenan“** (קֵינָן): Der Name klingt an *Kajin* (קַיִן) an. HALOT leitet ihn davon ab und vermutet in *-an* eine Verkleinerung, also etwa „kleiner Kajin“.
 
 **Für Fortgeschrittene**
 
@@ -114,7 +115,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Mahalalel“** (מַהֲלַלְאֵל): Der Name enthält „loben“ (הלל) und „Gott“ (El). Man kann ihn „Lob Gottes“ übersetzen.
+- **„Mahalalel“** (מַהֲלַלְאֵל): Der Name enthält „loben“ (הלל) und „Gott“ (El). Man kann ihn „Lob Gottes“ übersetzen. HALOT nennt daneben „Gott strahlt“, von einem zweiten Verb mit denselben Buchstaben.
 
 ## Genesis 5,13
 
@@ -194,7 +195,8 @@ Schlagworte: Textvarianten · Zahlen
 **Für Fortgeschrittene**
 
 - **Die Formel bricht:** Bei allen anderen heißt es nach der Geburt des Sohnes „er *lebte*“. Hier steht an derselben Stelle „er *wandelte mit Gott*“. Das dauert 300 Jahre.
-- **Umgang mit Gott:** Das Gehen meint hier einen vertrauten Umgang (Waltke S. 427, Gesenius-Wörterbuch).
+- **Umgang mit Gott:** Das Gehen meint hier einen vertrauten Umgang (Waltke S. 427). So auch Buber-Rosenzweig: Chanoch „ging … mit Gott um“.
+- **Darf man das so sagen?** Septuaginta und Peschitta meiden das Bild vom Menschen, der mit Gott geht: Chanoch „*gefiel* Gott“. Targum Onkelos sagt: „Er wandelte in der *Furcht* des EWIGEN.“ Mendelssohn schreibt „*vor* Gott“.
 
 Schlagworte: Hitpael · et
 
@@ -206,7 +208,7 @@ Schlagworte: Hitpael · et
 
 **Für Fortgeschrittene**
 
-- **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Der samaritanische Text hat auch hier die Mehrzahl (Gesenius § 146c).
+- **„Es *war*“ statt „es *waren*“** (wajehi, וַיְהִי): Hier und in Vers 31 steht das Verb in der Einzahl. Die Masora zählt genau diese zwei Stellen: Chanoch und Lemech (Vatikan, hebr. Hs. 14). Bei allen anderen steht die Mehrzahl. Der samaritanische Text hat auch hier die Mehrzahl (Gesenius § 146c).
 
 ## Genesis 5,24
 
@@ -217,7 +219,7 @@ Schlagworte: Hitpael · et
 
 **Für Fortgeschrittene**
 
-- **„Gott hat ihn genommen“** (lakach, לָקַח): Das Gesenius-Wörterbuch versteht darunter eine Entrückung aus dem Diesseits, wie bei Elija (2 Könige 2,3). Das Verb selbst heißt nur „nehmen“. Es kann auch schonend vom Sterben reden. **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
+- **„Gott hat ihn genommen“** (lakach, לָקַח): Das Verb selbst heißt nur „nehmen“. HALOT stellt die Stelle neben 2 Könige 2,3, wo Gott Elija wegnimmt. Es kann auch schonend vom Sterben reden. So Raschi zur Stelle: Gott ließ Chanoch vor seiner Zeit sterben, weil er leicht wieder hätte sündigen können. Targum Onkelos sagt dagegen: „Der EWIGE ließ ihn *nicht* sterben.“ **Davon hängt ab, ob Chanoch starb oder lebend zu Gott kam.**
 - **„Der Gott“ und „Gott“:** Erst steht *ha-elohim* mit Artikel, dann *elohim* ohne. Beides meint denselben (siehe Karte „Mehrzahlform für einen“).
 
 Schlagworte: Übersetzungsfrage · Verneinung
@@ -246,7 +248,8 @@ Schlagworte: Übersetzungsfrage · Verneinung
 
 **Für Fortgeschrittene**
 
-- **Nachgerechnet:** Zählt man die Zahlen des masoretischen Textes zusammen, stirbt Metuschelach im Jahr der Flut. Im samaritanischen Text lebt er 720 Jahre. Auch dort fällt sein Tod in dieses Jahr.
+- **Nachgerechnet:** Zählt man die Zahlen des masoretischen Textes zusammen, stirbt Metuschelach im Jahr der Flut. Im samaritanischen Text lebt er 720 Jahre. Auch dort fällt sein Tod in dieses Jahr. In der Septuaginta geht die Rechnung nicht auf: Nach ihren Zahlen (167 Jahre bis Lemech, 188 bis Noach) überlebt er die Flut um vierzehn Jahre. Andere griechische Zeugen haben 187 statt 167. Dann stirbt er sechs Jahre vorher.
+- **Sieben Tage Aufschub:** In 7,4 beginnt der Regen erst nach sieben Tagen. Raschi dort: Das war die Trauerzeit für Metuschelach.
 
 ## Genesis 5,28
 
@@ -264,7 +267,8 @@ Schlagworte: Übersetzungsfrage · Verneinung
 **Für Fortgeschrittene**
 
 - **Rückgriff auf 3,17:** Mühe, Erdboden, verfluchen: Lemech nimmt Wort für Wort das Urteil über Adam auf.
-- **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta liest wohl „er wird uns *Ruhe* geben“, passend zum Namen (Gesenius-Wörterbuch).
+- **„Trösten *von*“** (min): Gemeint ist: Trost, der von der Mühe entlastet. Die Septuaginta las „er wird uns *Ruhe* geben“ (*janichenu*), passend zum Namen. Raschi zur Stelle hört dasselbe im hebräischen Text: „Er wird uns die Mühe *abnehmen*.“ Bei „trösten“, sagt er, müsste der Sohn Menachem heißen.
+- **Übersetzungen:** „Trösten“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ähnlich Buber-Rosenzweig („leidtrösten“). „Aufatmen lassen“, nah an „Ruhe geben“: Goldschmidt.
 - **Der Gottesname:** „Der EWIGE“ steht in diesem Kapitel nur hier.
 
 Schlagworte: Namen · Wortspiel · Textvarianten
@@ -299,6 +303,6 @@ Schlagworte: Namen · Wortspiel · Textvarianten
 **Für Fortgeschrittene**
 
 - **Neue Form der Formel:** Nicht „er lebte“, sondern „er war … alt“. Und drei Söhne statt eines. Ein Schluss fehlt. Er folgt erst in 9,29.
-- **Reihenfolge:** Schem, Cham, Jefet muss nicht das Alter angeben. Das Gesenius-Wörterbuch hält Cham für den jüngsten und verweist auf 9,24.
+- **Reihenfolge:** Schem, Cham, Jefet muss nicht das Alter angeben. In 9,24 heißt Cham „sein kleiner Sohn“. Das kann „der jüngste“ bedeuten. HALOT nennt Schem den ältesten und Jefet den dritten. Raschi zur Stelle hält Jefet für den ältesten.
 
 Schlagworte: Namen · Zahlen

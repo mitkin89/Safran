@@ -20,7 +20,7 @@
 **Für Fortgeschrittene**
 
 - **„Bin ich an Gottes Stelle?“** (ha-tachat elohim anochi, הֲתַחַת אֱלֹהִים אָנֹכִי): Eine Frage, die „nein“ meint. Fast dieselben Worte sagt Josef in 50,19 zu seinen Brüdern, dort um sie zu beruhigen.
-- **„*Dir* verweigert“:** Jaakow sagt „dir“ (mimmech, מִמֵּךְ), nicht „uns“. Er hat schon Söhne.
+- **„*Dir* verweigert“:** Jaakow sagt „dir“ (mimmech, מִמֵּךְ), nicht „uns“. Er hat schon Söhne. Der samaritanische Text hat stattdessen „*deinem Leib*“ (ממעיך).
 
 ## Genesis 30,3
 
@@ -30,8 +30,9 @@
 
 **Für Fortgeschrittene**
 
-- **„Auf meinen Knien“** (al birkai, עַל בִּרְכַּי): Das Kind soll als Rachels Kind gelten. Ob dazu eine wirkliche Handlung gehörte, sagt der Text nicht. Ähnlich heißt es in 50,23 von Josefs Urenkeln.
-- **Zwei Wörter für „Magd“:** Rachel sagt *ama* (אֲמָתִי), der Erzähler in Vers 4 *schifcha*. Ein Unterschied im Sinn ist hier nicht zu erkennen.
+- **„Auf meinen Knien“** (al birkai, עַל בִּרְכַּי): Das Kind soll als Rachels Kind gelten. HALOT erklärt: Wer ein Neugeborenes auf die Knie nimmt, nimmt es als eigenes an. Ob dazu eine wirkliche Handlung gehörte, sagt der Text nicht. Ähnlich heißt es in 50,23 von Josefs Urenkeln.
+- **Übersetzungen:** Bilha soll *gebären* „auf meinen Knien“ oder „auf meinem Schoße“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Für* meine Knie“: Hirsch. Rachel will das Kind *erziehen*: Mendelssohn, ebenso Targum Onkelos.
+- **Zwei Wörter für „Magd“:** Rachel sagt *ama* (אֲמָתִי), der Erzähler in Vers 4 *schifcha*. HALOT führt einen alten Unterschied an: Die *schifcha* dient vor allem der Herrin, die *ama* kann auch Nebenfrau des Mannes sein. Er wird aber nicht immer beachtet.
 
 ## Genesis 30,4
 
@@ -53,12 +54,13 @@
 
 **Für Anfänger**
 
-- **„Dan“ und „dananni“** (דָּן, דָּנַנִּי): Das Verb heißt „richten“, hier „mir Recht verschaffen“ (Gesenius-Wörterbuch).
+- **„Dan“ und „dananni“** (דָּן, דָּנַנִּי): Das Verb heißt „richten“, hier „mir Recht verschaffen“.
 
 **Für Fortgeschrittene**
 
 - **Gleiche Wurzel:** Name und Verb sind hier ohne jede Umformung gleich: *dan* heißt „er hat gerichtet“. Die Erklärung kann also auch die Herkunft treffen. Dasselbe Wortspiel steht in 49,16.
-- **Ein doppeltes n:** Zu erwarten wäre *danani* mit einfachem Nun. Joüon vermutet eine besondere Betonung, weil „Gott“ folgt (S. 162).
+- **Ein doppeltes n:** Zu erwarten wäre *danani* mit einfachem Nun. Joüon vermutet eine besondere Betonung, weil „Gott“ folgt (S. 162). Die Masora vermerkt: „Einmalig, mit Dagesch“ (Vatikan, hebr. Hs. 14).
+- **Günstiges Urteil oder beides?** Raschi zur Stelle hört in „gerichtet“ zwei Schritte: Gott hat mich schuldig gesprochen und dann freigesprochen. HALOT versteht nur das Eintreten für jemandes Recht.
 - **„Er hat auf meine Stimme gehört“:** Rachel hat also gebetet. Erzählt wurde das nicht.
 
 Schlagworte: Namen
@@ -79,6 +81,7 @@ Schlagworte: Namen
 
 - **Wort und Name:** Im Namen stecken alle Buchstaben des Verbs samt dem Nun des Nifal. Das Nomen *naftule* (נַפְתּוּלֵי), „Kämpfe von“, steht nur hier im Tanach. Es ist wohl für dieses Wortspiel gewählt.
 - **„Kämpfe *Gottes*“:** Entweder „gewaltige Kämpfe“, denn „Gott“ kann etwas ins Höchste steigern. Oder „Kämpfe um Gott“, um seine Gunst. **Davon hängt ab, ob Rachel nur mit der Schwester ringt oder auch im Gebet.** Raschi zur Stelle nennt Menachems Deutung „Verbindungen“, wie *patil*, „Schnur“. Er selbst versteht: Ich habe mich gewunden und Gott hartnäckig gebeten.
+- **Übersetzungen:** Ein Ringen mit der Schwester: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Ein *Gebet*: Targum Onkelos, ebenso die Peschitta. HALOT versteht „ringen“, nennt aber eine Gegenmeinung: „einen klugen Streich spielen“. In Ijow (Hiob) 5,13 beschreibt dasselbe Verb die Verschlagenen.
 - **„Ich habe gesiegt“** (jacholti, יָכֹלְתִּי): „Können“ heißt gegenüber einem Gegner „siegen“. So auch bei Jaakows Kampf in 32,29.
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -107,7 +110,9 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Geschrieben und gelesen:** Im Text steht ein einziges Wort: בגד, *be-gad*, „mit Glück!“ Gelesen werden zwei: *ba gad* (בָּא גָד), „Glück ist gekommen“. Die Septuaginta übersetzt wie das Geschriebene, „mit Glück“ (Gesenius-Wörterbuch).
+- **Geschrieben und gelesen:** Im Text steht ein einziges Wort: בגד, *be-gad*, „mit Glück!“ Gelesen werden zwei: *ba gad* (בָּא גָד), „Glück ist gekommen“. Der Unterschied ist ein stummes Alef.
+- **Übersetzungen:** Wie das Gelesene, „Glück ist gekommen“: Targum Onkelos, die Peschitta, Mendelssohn, Zunz-Bibel, Hirsch, ähnlich Philippson. Wie das Geschriebene: die Septuaginta („mit Glück“), ähnlich Goldschmidt („Hie Glück!“) und Buber-Rosenzweig („Glück zu!“).
+- **Eine dritte Lesung:** Raschi zur Stelle führt auch *bagad* an, „er war treulos“. Dann klagt Lea, weil Jaakow zu ihrer Magd ging.
 - **Gleichklang oder Herkunft?** Name und Wort sind gleich, eine Umformung ist nicht nötig. *Gad*, „Glück“, kennen auch das Syrische und das Arabische. Der Segen in 49,19 spielt mit einem anderen Wort: *gedud*, „Schar“.
 
 Schlagworte: Namen · Ketiv und Kere
@@ -123,12 +128,13 @@ Schlagworte: Namen · Ketiv und Kere
 **Für Anfänger**
 
 - **„Ascher“** (אָשֵׁר): Der Name klingt an „Glück“ an (oscher, אֹשֶׁר).
-- **„Töchter preisen mich glücklich“** (ischeruni banot, אִשְּׁרוּנִי בָּנוֹת): Piel derselben Wurzel. „Töchter“ meint hier Frauen überhaupt (Gesenius-Wörterbuch).
+- **„Töchter preisen mich glücklich“** (ischeruni banot, אִשְּׁרוּנִי בָּנוֹת): Piel derselben Wurzel. „Töchter“ meint hier Frauen überhaupt.
 
 **Für Fortgeschrittene**
 
 - **„In meinem Glück!“** (be-oschri, בְּאָשְׁרִי): Ein Ausruf ohne Verb, gebaut wie „mit Glück“ in Vers 11 (vgl. Joüon S. 246). Das Nomen *oscher* steht nur hier im Tanach.
-- **Name, Nomen, Verb:** Dreimal אשׁר, „glücklich“. Der Name kann also wirklich „der Glückliche“ bedeuten.
+- **Name, Nomen, Verb:** Dreimal אשׁר, „glücklich“. Der Name kann also wirklich „der Glückliche“ bedeuten. HALOT ist hier vorsichtig und nennt daneben einen Gottesnamen *Aschir*.
+- **Übersetzungen:** „Seligkeit“, also Glück: Mendelssohn („Glückseligkeit“), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch denkt an אשׁר, „schreiten“: „in meinem glücklichen Fortschreiten“. HALOT hält einen gemeinsamen Ursprung beider Verben für wahrscheinlich.
 - **Perfekt für etwas Künftiges?** Wörtlich „sie *haben* mich gepriesen“. Lea ist sich so sicher, dass sie es als geschehen ausspricht. Waltke übersetzt mit der Zukunft (S. 490).
 
 Schlagworte: Namen · Perfekt
@@ -137,12 +143,13 @@ Schlagworte: Namen · Perfekt
 
 **Für Anfänger**
 
-- **„Duda'im“** (דוּדָאִים): Liebesäpfel, die Früchte der Alraune (Gesenius-Wörterbuch). Man traute ihnen zu, Liebe und Fruchtbarkeit zu fördern.
+- **„Duda'im“** (דוּדָאִים): Liebesäpfel, die Früchte der Alraune. Man traute ihnen zu, Liebe und Fruchtbarkeit zu fördern.
 - **„Weizenernte“** (kezir chittim, קְצִיר חִטִּים): Weizen steht in der Mehrzahl, weil an die vielen Körner und Halme gedacht ist (Joüon S. 469).
 
 **Für Fortgeschrittene**
 
-- **Anklang an „Geliebter“** (dod): *Duda'im* klingt ähnlich. In Hohelied 7,14 stehen beide Wörter in einem Vers.
+- **Anklang an „Geliebter“** (dod): *Duda'im* klingt ähnlich. HALOT leitet es sogar davon ab: „kleine Liebesfrüchte“. In Hohelied 7,14 stehen beide Wörter in einem Vers.
+- **Welche Pflanze?** An die Alraune dachte schon Targum Onkelos. Raschi zur Stelle vergleicht dagegen ein arabisches Wort für Jasmin. Hirsch lässt das Wort unübersetzt: „Dudaim“.
 - **„*Von* den Liebesäpfeln“** (mi-, מִדּוּדָאֵי): „Einige von“. Rachel bittet mit *na*, „doch“ (siehe Karte „„Na“: Bitte oder nicht?“).
 
 ## Genesis 30,15
@@ -157,6 +164,7 @@ Schlagworte: Namen · Perfekt
 - **„Dein Nehmen meines Mannes“** (kachtech, קַחְתֵּךְ): Der Infinitiv mit der Endung „dein“ ist das Subjekt (Joüon S. 401, Waltke S. 610). „Und auch noch nehmen“ (welakachat, וְלָקַחַת) setzt ihn fort.
 - **„*Meinen* Mann“:** Beide sind mit Jaakow verheiratet. Lea spricht, als habe Rachel ihn ihr genommen.
 - **„Im Tausch für“** (tachat, תַּחַת): Sonst „unter, anstelle von“, hier beim Handel (Merwe S. 442).
+- **„Darum“ oder „Nein“?** (lachen, לָכֵן): Rachel antwortet mit „darum, dafür“. Die Septuaginta teilte das Wort in *lo chen*, „nicht so!“. Dann weist Rachel den Vorwurf zuerst zurück und macht danach ihr Angebot.
 
 ## Genesis 30,16
 
@@ -191,7 +199,7 @@ Schlagworte: Wortspiel · Textvarianten
 **Für Fortgeschrittene**
 
 - **Zwei Erklärungen, eine Wurzel:** In Vers 16 „mietet“ Lea ihren Mann (שׂכר), hier gibt Gott ihr „Lohn“ (שׂכר). Lea selbst nennt nur den Lohn für die Magd.
-- **Ein Buchstabe zu viel:** Geschrieben sind zwei Sin, gelesen wird nur eines: *Jissachar* (Joüon S. 66). Der zweite Teil des Namens passt gut zu „Lohn“. Für den ersten ist die Herkunft unsicher. Vorgeschlagen wurde *isch sachar*, „Mann des Lohnes“ (Gesenius-Wörterbuch).
+- **Ein Buchstabe zu viel:** Geschrieben sind zwei Sin, gelesen wird nur eines: *Jissachar* (Joüon S. 66). Der zweite Teil des Namens passt gut zu „Lohn“. Für den ersten ist die Herkunft unsicher. HALOT nennt *isch sachar*, „Lohnarbeiter“, und *jesch sachar*, „es gibt Lohn“.
 - **„*Weil* ich gegeben habe“** (ascher, אֲשֶׁר): Das Wort für „der, die, das“ kann schwach begründen (Joüon S. 599).
 
 Schlagworte: Namen · Ketiv und Kere
@@ -212,7 +220,8 @@ Schlagworte: Namen · Ketiv und Kere
 **Für Fortgeschrittene**
 
 - **Zwei Anklänge:** *Sawad*, „schenken“, teilt mit dem Namen nur Sajin und Bet, das ist reiner Gleichklang. *Sawal* (יִזְבְּלֵנִי) hat alle drei Buchstaben des Namens, dort kann auch die Herkunft liegen.
-- **Was heißt *sawal*?** Das Verb steht nur hier. Das Gesenius-Wörterbuch vermutet „wohnen“: „Jetzt wird mein Mann bei mir wohnen.“ Andere übersetzen „ehren, erheben“. **Davon hängt ab, ob Lea auf Jaakows Nähe oder auf seine Achtung hofft.**
+- **Was heißt *sawal*?** Das Verb steht nur hier. Meist versteht man „wohnen“. Raschi zur Stelle vergleicht *bet sewul*, „Wohnhaus“, in 1 Könige 8,13. HALOT stellt „erheben“ voran, hier: „als rechtmäßige Ehefrau anerkennen“. **Davon hängt ab, ob Lea auf Jaakows Nähe oder auf ihren Rang hofft.**
+- **Übersetzungen:** „Wohnen“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ähnlich Goldschmidt („beiwohnen“). „Aufrichten“: Buber-Rosenzweig („wird mein Mann mich aufrichten“). Die Peschitta hat „mir anhangen“.
 - **Zweimal „mich“:** Einmal als Endung am Verb, einmal als eigenes Wort (oti, אֹתִי). Dazu kommt „ein Geschenk“ als zweites Objekt (Gesenius § 117ff, Waltke S. 174).
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -225,7 +234,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Keine Erklärung:** Als einziges Kind in diesem Kapitel bekommt Dina keine Namenserklärung. Auch „sie wurde schwanger“ fehlt. Die Verbindung mit „Recht“ liegt nahe, der Text zieht sie nicht. Dina wird in Kapitel 34 wichtig.
+- **Keine Erklärung:** Als einziges Kind in diesem Kapitel bekommt Dina keine Namenserklärung. Auch „sie wurde schwanger“ fehlt. Die Verbindung mit „Recht“ liegt nahe, der Text zieht sie nicht. Erst Raschi zur Stelle tut es, nach dem Talmud (Berachot 60a): Lea ging mit sich selbst ins Gericht. Sie bat um ein Mädchen, damit auch Rachel noch einen Sohn bekommt. Dina wird in Kapitel 34 wichtig.
 
 ## Genesis 30,22
 
@@ -259,7 +268,8 @@ Schlagworte: Namen
 
 - **Hier stimmt auch die Herkunft:** *Jossef* (יֹסֵף) im Satz und der Name sind dieselbe Verbform. Vers 23 schaut zurück, „weggenommen“, Vers 24 schaut voraus, „hinzufügen“.
 - **Wunsch, nicht Feststellung:** Die kurze Form ist ein Jussiv: „Der EWIGE *möge* hinzufügen“ (Waltke S. 569). Der Wunsch erfüllt sich in 35,18 mit Binjamin, bei dessen Geburt Rachel stirbt.
-- **Zwei Gottesnamen:** In Vers 23 sagt Rachel „Gott“, hier „der EWIGE“.
+- **Übersetzungen:** Ein Wunsch: Hirsch, Goldschmidt, Buber-Rosenzweig, so auch Raschi zur Stelle. Eine Zusage, „er *wird* …“: Mendelssohn, Zunz-Bibel, Philippson.
+- **Zwei Gottesnamen:** In Vers 23 sagt Rachel „Gott“, hier „der EWIGE“. Septuaginta und Peschitta haben beide Male „Gott“.
 
 Schlagworte: Namen · Jussiv
 
@@ -296,7 +306,8 @@ Schlagworte: Leitwort dienen
 **Für Fortgeschrittene**
 
 - **Der Satz bricht ab:** Nach „wenn“ fehlt die Fortsetzung, etwa „so bleibe doch“. Man muss sie heraushören.
-- **„Ich habe es durch Zeichen erkannt“** (nichaschti, נִחַשְׁתִּי): Das Verb meint Wahrsagen, wie in 44,15. Das Gesenius-Wörterbuch versteht es auch hier so. Andere deuten „Ich habe Überfluss bekommen“. **Davon hängt ab, ob Lawan sich auf Wahrsagerei beruft oder nur auf seinen Wohlstand.**
+- **„Ich habe es durch Zeichen erkannt“** (nichaschti, נִחַשְׁתִּי): Das Verb meint Wahrsagen, wie in 44,15. Auch HALOT versteht hier ein Vorzeichen, ebenso Raschi zur Stelle. HALOT nennt eine Gegenmeinung nach einem akkadischen Verb: „Ich bin reich geworden.“ **Davon hängt ab, ob Lawan sich auf Wahrsagerei beruft oder nur auf seinen Wohlstand.**
+- **Übersetzungen:** „Zeichen gedeutet“: Goldschmidt. Nur ein *Ahnen*: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Ich habe *erprobt*“: Targum Onkelos, ebenso die Peschitta. Diese beiden vermeiden die Wahrsagerei.
 - **„Deinetwegen“** (bi-glalecha, בִּגְלָלֶךָ): Ein seltenes Wort für „wegen“, zehnmal im Tanach (vgl. Joüon S. 601).
 
 Schlagworte: Übersetzungsfrage
@@ -305,7 +316,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Bestimme!“** (nokwa, נָקְבָה): Von נקב, „durchbohren“, dann „genau festlegen“ (Gesenius-Wörterbuch).
+- **„Bestimme!“** (nokwa, נָקְבָה): Von נקב, „durchbohren“, dann „genau festlegen“.
 
 **Für Fortgeschrittene**
 
@@ -316,7 +327,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„*Bei mir*“** (itti, אִתִּי): Hier „unter meiner Obhut“ (Gesenius-Wörterbuch).
+- **„*Bei mir*“** (itti, אִתִּי): Hier „unter meiner Obhut“.
 
 **Für Fortgeschrittene**
 
@@ -331,7 +342,8 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Nach meinem Fuß“** (le-ragli, לְרַגְלִי): Merwe versteht: überall, wo ich arbeitete (S. 355). Das Gesenius-Wörterbuch stellt es zu „hinter jemandem her“: Der Segen folgte Jaakows Schritten.
+- **„Nach meinem Fuß“** (le-ragli, לְרַגְלִי): Merwe versteht: überall, wo ich arbeitete (S. 355). HALOT versteht: „meinem Schritt entsprechend“, also nach dem Maß meiner Kraft. Raschi zur Stelle: weil mein Fuß zu dir kam.
+- **Übersetzungen:** Zeitlich, seit Jaakow kam: Mendelssohn, Zunz-Bibel („bei meinem Eintritt“). Nach seiner *Mühe*: Hirsch („nach meinem Bemühen“). „In meiner Spur“: Buber-Rosenzweig. „Um meinetwillen“: Targum Onkelos, ebenso die Peschitta.
 - **„Auch ich“** (gam anochi, גַם אָנֹכִי): Jetzt will Jaakow für sein eigenes Haus sorgen. „Tun“ steht dabei ohne Objekt und heißt „arbeiten“.
 
 ## Genesis 30,31
@@ -349,13 +361,14 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **Die Farben:** „Gesprenkelt“ (nakod, נָקֹד), mit kleinen Punkten. „Gefleckt“ (talu, טָלוּא), mit größeren Flecken. „Dunkel“ (chum, חוּם): Dieses Wort steht im Tanach nur in diesem Kapitel.
+- **Die Farben:** „Gesprenkelt“ (nakod, נָקֹד), mit kleinen Punkten. „Gefleckt“ (talu, טָלוּא), mit größeren Flecken. „Dunkel“ (chum, חוּם): Dieses Wort steht im Tanach nur in diesem Kapitel. Die genaue Farbe ist unsicher. HALOT sagt nur: zwischen Schwarz und Weiß. Raschi zur Stelle denkt an Rötlich.
 - **„Tier vom Kleinvieh“** (se, שֶׂה): Ein einzelnes Schaf oder eine Ziege.
 
 **Für Fortgeschrittene**
 
 - **„Aussondernd“ oder „Sondere aus!“?** (hasser, הָסֵר): Die Form kann Infinitiv oder Befehl sein. Joüon versteht den Infinitiv: Jaakow geht hindurch und sondert dabei aus (S. 397). **Davon hängt ab, wer auswählt, Jaakow oder Lawan.** In Vers 35 tut es Lawan.
-- **„Das sei mein Lohn“:** Was genau? Die Tiere, die es schon gibt, oder erst die künftig so geborenen? Der Satz sagt es nicht. Die Fortsetzung in den Versen 35 bis 39 spricht für die künftigen.
+- **Übersetzungen:** Ein Befehl an Lawan: Hirsch („sondere aus“), Buber-Rosenzweig („entferne“). Jaakow tut es: Mendelssohn, Targum Onkelos, ebenso die Peschitta. Ohne Angabe, wer es tut: Zunz-Bibel, Philippson, Goldschmidt.
+- **„Das sei mein Lohn“:** Was genau? Die Tiere, die es schon gibt, oder erst die künftig so geborenen? Der Satz sagt es nicht. Die Fortsetzung in den Versen 35 bis 39 spricht für die künftigen. So erklärt es auch Raschi zur Stelle.
 
 Schlagworte: Übersetzungsfrage
 
@@ -363,13 +376,13 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Am morgigen Tag“** (be-jom machar, בְּיוֹם מָחָר): Hier „künftig“ (Gesenius-Wörterbuch).
+- **„Am morgigen Tag“** (be-jom machar, בְּיוֹם מָחָר): *Machar* heißt „morgen“, hier auch „künftig“. Die Masora zählt die Verbindung zweimal (Vatikan, hebr. Hs. 14). Die andere Stelle ist Sprüche 27,1: „Rühme dich nicht des morgigen Tages!“
 - **„Gestohlen“** (ganuw, גָּנוּב): Passives Partizip von „stehlen“.
 
 **Für Fortgeschrittene**
 
-- **„Meine Redlichkeit wird für mich aussagen“** (weaneta bi zidkati, וְעָנְתָה בִּי צִדְקָתִי): „Antworten“ mit *be-* ist ein Wort aus dem Gericht: „Zeugnis ablegen“. Meist heißt es „gegen jemanden“, hier „für“ (Gesenius-Wörterbuch).
-- **„Wenn *du* kommst“ oder „wenn *sie* kommt“?** (tawo, תָבוֹא): Die Form passt zu Lawan, der den Lohn prüft. Sie passt auch zur „Redlichkeit“, die im Hebräischen weiblich ist.
+- **„Meine Redlichkeit wird für mich aussagen“** (weaneta bi zidkati, וְעָנְתָה בִּי צִדְקָתִי): „Antworten“ mit *be-* ist ein Wort aus dem Gericht: „Zeugnis ablegen“. Meist heißt es „gegen jemanden“, hier „für“. So auch HALOT, Zunz-Bibel und Philippson. Hirsch bleibt bei „wider mich“.
+- **„Wenn *du* kommst“ oder „wenn *sie* kommt“?** (tawo, תָבוֹא): Die Form passt zu Lawan, der den Lohn prüft. Sie passt auch zur „Redlichkeit“, die im Hebräischen weiblich ist. So liest Raschi zur Stelle: „Meine Redlichkeit wird kommen und aussagen.“ Alle sechs deutschen Übersetzungen haben „wenn *du* kommst“.
 
 ## Genesis 30,34
 
@@ -379,14 +392,15 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Es sei nach deinem Wort“** (lu jehi, לוּ יְהִי): *Lu* drückt sonst einen Wunsch aus: „Wäre es doch so!“ (Gesenius § 109b). Joüon hält die Verbindung mit dem Jussiv für fraglich, sie wäre einmalig (S. 579). Das Gesenius-Wörterbuch hört ein Zugeständnis: „Meinetwegen.“
+- **„Es sei nach deinem Wort“** (lu jehi, לוּ יְהִי): *Lu* drückt sonst einen Wunsch aus: „Wäre es doch so!“ (Gesenius § 109b). Joüon hält die Verbindung mit dem Jussiv für fraglich, sie wäre einmalig (S. 579). HALOT führt die Stelle zweimal an: als Wunsch und als Bekräftigung, „gewiss, gut“. Der samaritanische Text hat statt *lu* ein „nicht“ (לא).
 
 ## Genesis 30,35
 
 **Für Anfänger**
 
 - **„Er sonderte aus“** (wajassar, וַיָּסַר): Hifil von „weichen“: „weichen lassen“. Subjekt ist Lawan.
-- **„Gestreift“** (akuddim, עֲקֻדִּים): Von עקד, „binden“: wie mit Bändern umwickelt.
+- **„Gestreift“** (akuddim, עֲקֻדִּים): Von עקד, „binden“: wohl wie mit Bändern umwickelt.
+- **Übersetzungen:** „Gestreift“: Goldschmidt, Buber-Rosenzweig, HALOT. Gezeichnet an den *Füßen*, wo man Tiere bindet: Targum Onkelos, Mendelssohn, Philippson, Hirsch, so auch Raschi zu Vers 39. „Bunt“: Zunz-Bibel.
 
 **Für Fortgeschrittene**
 
@@ -413,7 +427,8 @@ Schlagworte: Textvarianten
 
 **Für Anfänger**
 
-- **Drei Hölzer:** *Liwne* (לִבְנֶה), Pappel oder Styrax, die Bedeutung ist unsicher. *Lus* (לוּז), Mandelbaum. *Armon* (עֶרְמוֹן), Platane.
+- **Drei Hölzer:** *Liwne* (לִבְנֶה), Styrax oder Weißpappel, die Bedeutung ist unsicher. *Lus* (לוּז), Mandelbaum. *Armon* (עֶרְמוֹן), Platane.
+- **Übersetzungen zu „liwne“:** „Weißpappel“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Espe“: Mendelssohn, Hirsch. Styrax: HALOT mit der Septuaginta. Raschi zur Stelle hat bei den beiden anderen Bäumen Hasel und Kastanie, ebenso Hirsch.
 - **„Er schälte Streifen“** (wajefazel pezalot, וַיְפַצֵּל פְּצָלוֹת): Verb und Nomen von einer Wurzel (Joüon S. 420).
 
 **Für Fortgeschrittene**
@@ -457,7 +472,8 @@ Schlagworte: Wortspiel · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Ein schwieriger Satz:** „Er richtete das Gesicht der Herde *auf* (el, אֶל) das Gestreifte.“ Wohl so: Die Tiere sollten die gefleckten vor Augen haben. Schwer dazu passt, dass Lawan diese in Vers 35 entfernt hatte. Gemeint sind dann wohl die neu geborenen.
-- **Variante:** Der samaritanische Text hat statt „auf“ ein Wort, das „Widder“ heißen kann.
+- **Übersetzungen:** Die Tiere *blicken* auf das Gestreifte: Mendelssohn, Goldschmidt. Das Gestreifte geht *voran*: Targum Onkelos, Zunz-Bibel, Buber-Rosenzweig. Raschi zur Stelle verbindet beides: Die gestreiften gehen voran, die anderen sehen auf sie.
+- **Variante:** Der samaritanische Text hat statt *el* (אל), „auf“, das Wort איל, „Widder“. So las auch die Septuaginta. Dann stellt Jaakow einen gestreiften Widder *vor* die Herde.
 - **„Nicht *zu* Lawans Herde“** (al, עַל): Hier heißt *al* „neben, dazu“, nicht „auf“ (Merwe S. 372).
 
 Schlagworte: Übersetzungsfrage · Textvarianten
@@ -466,7 +482,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 **Für Anfänger**
 
-- **„Jedes Mal, wenn“** (be-chol, בְּכָל): „In allem“ vor einem Infinitiv heißt „sooft“ (Gesenius-Wörterbuch).
+- **„Jedes Mal, wenn“** (be-chol, בְּכָל): „In allem“ vor einem Infinitiv heißt „sooft“.
 - **„Die kräftigen“** (ha-mekuscharot, הַמְקֻשָּׁרוֹת): Von קשׁר, „binden“: fest gefügt, stark.
 
 **Für Fortgeschrittene**
@@ -478,6 +494,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Die schwachen“ und „die starken“** (ha-atufim, הָעֲטֻפִים; ha-keschurim, הַקְּשֻׁרִים): Zwei passive Partizipien als Gegensatzpaar.
+- **Übersetzungen:** „Schwach“ und „stark“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Spät“ und „früh“ trächtig oder geboren: Targum Onkelos, Mendelssohn, ebenso die Peschitta. Hirsch hält sich an die Wurzeln „bedecken“ und „binden“: „bedeckt“ und „aufgebunden“.
 
 **Für Fortgeschrittene**
 

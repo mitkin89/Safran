@@ -16,22 +16,22 @@ Schlagworte: Namen · Toledot
 **Für Anfänger**
 
 - **„Söhne“** (bene, בְּנֵי): Verbundene Form von *banim*. Bei Völkern heißt das Wort auch „Angehörige“.
-- **Madaj** (מָדַי) sind die Meder, **Jawan** (יָוָן) die Ionier, also die Griechen (Gesenius-Wörterbuch).
+- **Madaj** (מָדַי) sind die Meder, **Jawan** (יָוָן) die Ionier, also die Griechen.
 
 **Für Fortgeschrittene**
 
-- **Tuwal und Meschech** (תֻבָל, מֶשֶׁךְ): Sie treten fast immer als Paar auf, auch in Ezechiel 27,13. Meschech sucht das Gesenius-Wörterbuch in der Gegend von Armenien.
-- **Tiras** (תִירָס): Nur hier und in der Parallele 1 Chronik 1,5. Die Deutung ist unsicher.
+- **Tuwal und Meschech** (תֻבָל, מֶשֶׁךְ): Sie treten fast immer als Paar auf, auch in Ezechiel 27,13. HALOT sucht beide in Kleinasien, Meschech südöstlich des Schwarzen Meeres, Tuwal in der Nähe von Kilikien.
+- **Tiras** (תִירָס): Nur hier und in der Parallele 1 Chronik 1,5. Die Deutung ist unsicher. HALOT erwägt die Turscha, ein Seevolk aus ägyptischen Texten.
 
 ## Genesis 10,3
 
 **Für Anfänger**
 
-- **„Aschkenas“** (אַשְׁכֲּנַז): Ein Volk im Norden, in Jeremia 51,27 neben Ararat genannt. Erst viel später wurde es der jüdische Name für Deutschland.
+- **„Aschkenas“** (אַשְׁכֲּנַז): Ein Volk im Norden, in Jeremia 51,27 neben Ararat genannt. HALOT denkt an die Skythen. Erst viel später wurde es der jüdische Name für Deutschland.
 
 **Für Fortgeschrittene**
 
-- **„Rifat“** (רִיפַת): In 1 Chronik 1,6 heißt derselbe Sohn „Difat“. Resch (ר) und Dalet (ד) sehen einander sehr ähnlich.
+- **„Rifat“** (רִיפַת): In 1 Chronik 1,6 heißt derselbe Sohn „Difat“. Resch (ר) und Dalet (ד) sehen einander sehr ähnlich. Die Masora stellt beide Schreibungen nebeneinander, damit niemand sie angleicht (Vatikan, hebr. Hs. 14).
 
 Schlagworte: Namen · Textvarianten
 
@@ -39,11 +39,11 @@ Schlagworte: Namen · Textvarianten
 
 **Für Anfänger**
 
-- **„Kittim“ und „Dodanim“** (כִּתִּים, דֹדָנִים): Die Endung *-im* zeigt, dass Völker gemeint sind. *Kittim* sind die Bewohner Zyperns, benannt nach der Stadt Kition (Gesenius-Wörterbuch).
+- **„Kittim“ und „Dodanim“** (כִּתִּים, דֹדָנִים): Die Endung *-im* zeigt, dass Völker gemeint sind. *Kittim* sind die Bewohner Zyperns, benannt nach der Stadt Kition.
 
 **Für Fortgeschrittene**
 
-- **„Dodanim“ oder „Rodanim“?** 1 Chronik 1,7, der samaritanische Text und die Septuaginta haben am Anfang ein R. Das wären vielleicht die Bewohner von Rhodos (Gesenius-Wörterbuch). Wieder geht es um Dalet und Resch.
+- **„Dodanim“ oder „Rodanim“?** 1 Chronik 1,7, der samaritanische Text und die Septuaginta haben am Anfang ein R. Gemeint sind dann die Bewohner von Rhodos. So übersetzt die Septuaginta, und HALOT zieht diese Lesung vor. Wieder geht es um Dalet und Resch.
 - **„Tarschisch“** (תַרְשִׁישׁ): Meist sucht man es in Spanien. Es ist das ferne Ziel, zu dem Jona fliehen will.
 
 Schlagworte: Textvarianten
@@ -53,6 +53,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Inseln“** (ijje, אִיֵּי): Das Wort meint auch Küsten, vor allem die des Mittelmeers.
+- **Übersetzungen:** „Inseln“: Goldschmidt, Buber-Rosenzweig. „Gaue“: Zunz-Bibel, Philippson. „Völkergruppen“ oder „Völkerschaften“: Hirsch, Mendelssohn.
 - **„Jeder nach seiner Sprache“** (isch lilschono, אִישׁ לִלְשֹׁנוֹ): *Isch*, „Mann“, heißt hier „jeder“. *Laschon* ist eigentlich „Zunge“.
 
 **Für Fortgeschrittene**
@@ -90,7 +91,8 @@ Schlagworte: Namen
 **Für Anfänger**
 
 - **„Er zeugte“** (jalad, יָלַד): Kal. Dasselbe Verb heißt bei der Mutter „gebären“, beim Vater „zeugen“.
-- **„Held“** (gibbor, גִּבֹּר): Wie in 6,4. Das Gesenius-Wörterbuch übersetzt hier „Machthaber“.
+- **„Held“** (gibbor, גִּבֹּר): Wie in 6,4. Das Wort meint Kraft und kann auch Herrschaft meinen.
+- **Übersetzungen:** „Held“: Zunz-Bibel, Hirsch, Buber-Rosenzweig. „Herrscher“ oder „Gewaltherr“: Mendelssohn („gewaltiger Herr“), Philippson, Goldschmidt. „Ein Mächtiger“: HALOT.
 
 **Für Fortgeschrittene**
 
@@ -106,7 +108,8 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Vor dem EWIGEN“** (lifne, לִפְנֵי): Wörtlich „vor dem Angesicht“. Das Gesenius-Wörterbuch versteht: sogar nach Gottes Urteil ein gewaltiger Jäger. Man kann darin auch nur eine Steigerung hören. Eine Wertung, ob gut oder böse, enthält die Wendung nicht.
+- **„Vor dem EWIGEN“** (lifne, לִפְנֵי): Wörtlich „vor dem Angesicht“. HALOT versteht: „nach dem Urteil“ des EWIGEN, also sogar in seinen Augen ein gewaltiger Jäger. Man kann darin auch nur eine Steigerung hören. Ob das gut oder böse ist, sagt die Wendung nicht. Raschi zur Stelle hört Böses: Nimrod „jagte“ die Menschen mit Worten und stachelte sie gegen Gott auf.
+- **Übersetzungen:** Ein Jäger: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Durch die Jagd ein gewaltiger Herr“: Mendelssohn. „Ein verschlagener Held“: Hirsch, nah an Raschi. Bei Targum Onkelos fehlt die Jagd: nur „ein starker Held“.
 
 Schlagworte: Übersetzungsfrage · Sprichwort
 
@@ -115,12 +118,13 @@ Schlagworte: Übersetzungsfrage · Sprichwort
 **Für Anfänger**
 
 - **„Der Anfang seines Königtums“** (reschit mamlachto, רֵאשִׁית מַמְלַכְתּוֹ): *Reschit* kennt man aus 1,1. *Mamlacha*, „Königreich“, steht hier zum ersten Mal in der Tora.
+- **Übersetzungen:** „Anfang“: Mendelssohn, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. „Hauptstadt“: Zunz-Bibel. *Reschit* kann auch „das Erste an Rang“ sein.
 - **„Schinar“** (שִׁנְעָר): Babylonien.
 
 **Für Fortgeschrittene**
 
 - **„Es war“ weiblich** (wattehi, וַתְּהִי): Das Verb richtet sich nach dem weiblichen „Anfang“, nicht nach den Städten, die folgen.
-- **Die Städte:** Babel, Erech (Uruk) und Akkad sind bekannt. Wo Kalne lag, weiß man nicht (Gesenius-Wörterbuch).
+- **Die Städte:** Babel, Erech (Uruk) und Akkad sind bekannt. Wo Kalne lag, weiß man nicht. HALOT nennt auch einen Vorschlag, die Buchstaben anders zu lesen: *kullana*, „sie alle“.
 
 ## Genesis 10,11
 
@@ -131,7 +135,8 @@ Schlagworte: Übersetzungsfrage · Sprichwort
 **Für Fortgeschrittene**
 
 - **Wer zog aus?** (jaza aschur, יָצָא אַשּׁוּר): „Aus jenem Land zog *Aschur* aus“ oder „zog er *nach Aschur*“. Ein Ziel kann im Hebräischen ohne „nach“ stehen. Merwe versteht es so (S. 508). Aschur ist in Vers 22 aber auch ein Sohn Schems. **Davon hängt ab, ob Nimrod oder Aschur die Stadt Ninwe (Ninive) gründet.**
-- **„Rechowot Ir“** (רְחֹבֹת עִיר): Wörtlich „Plätze der Stadt“. Es kann ein Ortsname sein oder eine Beschreibung von Ninwe.
+- **Übersetzungen:** *Nimrod* ging nach Aschur: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig, ebenso HALOT. *Aschur* zog aus: Targum Onkelos, Philippson, Hirsch, ebenso die Peschitta. Raschi zur Stelle nennt einen Grund: Aschur trennte sich von Nimrod, als seine Söhne auf diesen hörten.
+- **„Rechowot Ir“** (רְחֹבֹת עִיר): Wörtlich „Plätze der Stadt“. Es kann ein Ortsname sein oder eine Beschreibung von Ninwe. HALOT vergleicht einen akkadischen Namen für einen Vorort von Ninwe.
 
 Schlagworte: Übersetzungsfrage
 
@@ -143,7 +148,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Welche Stadt ist „sie“?** (hi, הִוא): Das Fürwort steht nach Kelach, der Satz handelt aber von Ressen. Auch Ninwe oder alle Orte zusammen kommen in Frage. In Jona 1,2 heißt Ninwe „die große Stadt“.
+- **Welche Stadt ist „sie“?** (hi, הִוא): Das Fürwort steht nach Kelach, der Satz handelt aber von Ressen. Auch Ninwe oder alle Orte zusammen kommen in Frage. In Jona 1,2 heißt Ninwe „die große Stadt“. Mendelssohn setzt den Namen darum ein: „Dieses Ninive ist die bekannte große Stadt.“ Zunz-Bibel und Goldschmidt hören eine Steigerung: „die *größte* Stadt“.
 
 ## Genesis 10,13
 
@@ -164,7 +169,8 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Woher kommen die Philister?** Nach der Wortstellung von den Kasluchim. Nach Amos 9,7 kommen sie aus Kaftor, und die Kaftorim (כַּפְתֹּרִים) stehen hier erst danach. Entweder meint der Vers eine Zwischenstation, oder der Nebensatz bezieht sich dem Sinn nach auf Kaftor.
+- **Woher kommen die Philister?** Nach der Wortstellung von den Kasluchim. Nach Amos 9,7 kommen sie aus Kaftor, und die Kaftorim (כַּפְתֹּרִים) stehen hier erst danach. Entweder meint der Vers eine Zwischenstation, oder der Nebensatz bezieht sich dem Sinn nach auf Kaftor. So versteht ihn HALOT.
+- **Wo liegt Kaftor?** HALOT denkt an Kreta. Targum Onkelos und die Peschitta übersetzen „Kappadokier“, also ein Volk in Kleinasien.
 
 Schlagworte: Übersetzungsfrage
 
@@ -191,7 +197,7 @@ Schlagworte: Kollektiver Singular · Artikel
 
 **Für Anfänger**
 
-- **„Der Sini“** (ha-sini, הַסִּינִי): Mit China hat der Name nichts zu tun. Gemeint ist ein Volk in der Gegend des Libanon (Gesenius-Wörterbuch).
+- **„Der Sini“** (ha-sini, הַסִּינִי): Mit China hat der Name nichts zu tun. HALOT verweist auf einen Stadtstaat an der syrischen Küste, südlich von Ugarit.
 
 **Für Fortgeschrittene**
 
@@ -217,7 +223,7 @@ Schlagworte: Kollektiver Singular · Artikel
 
 **Für Fortgeschrittene**
 
-- **Eine Grenze als Reiseweg:** Erst an der Küste nach Süden bis Asa (Gaza), dann ins Land hinein. Wo Lascha (לָשַׁע) lag, ist unbekannt. Der Name steht im Tanach nur hier.
+- **Eine Grenze als Reiseweg:** Erst an der Küste nach Süden bis Asa (Gaza), dann ins Land hinein. Wo Lascha (לָשַׁע) lag, ist unbekannt. HALOT vermutet es am Toten Meer. Der Name steht im Tanach nur hier.
 - **Andere Grenzen:** Im samaritanischen Text reicht das Gebiet vom Strom Ägyptens bis zum großen Strom, dem Euphrat, und bis zum westlichen Meer. Das ähnelt der Zusage an Awram in 15,18.
 - **Sedom steht noch:** Der Vers nennt die Städte wie gewöhnliche Orte. Ihr Ende folgt in Kapitel 19.
 
@@ -244,6 +250,7 @@ Schlagworte: Textvarianten · Ortsangaben
 
 - **„Es wurde geboren“ ohne Subjekt** (jullad, יֻלַּד): Was geboren wurde, sagt erst Vers 22.
 - **Wer ist der Ältere?** (achi jefet ha-gadol, אֲחִי יֶפֶת הַגָּדוֹל): „Der ältere Bruder Jefets“ oder „der Bruder des älteren Jefet“. Das Beiwort kann zu beiden gehören. „Der große“ heißt unter zweien „der ältere“ (Waltke S. 269). **Davon hängt ab, ob Schem oder Jefet der ältere Sohn Noachs ist.** Die Reihe „Schem, Cham, Jefet“ spricht für Schem, die Akzente verbinden „der ältere“ mit Jefet.
+- **Übersetzungen:** *Schem* ist der ältere: Philippson, Goldschmidt. *Jefet* ist der ältere: Mendelssohn, Zunz-Bibel, Hirsch, Buber-Rosenzweig. Ebenso Raschi zur Stelle. Er rechnet: Noach war 500, als er zu zeugen begann (5,32), und 600 bei der Flut. Schem wurde aber erst zwei Jahre nach der Flut hundert (11,10). Also kam ein anderer Sohn vor ihm.
 
 Schlagworte: Übersetzungsfrage · Steigerung
 
@@ -256,7 +263,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 
 **Für Fortgeschrittene**
 
-- **„Lud“** (לוּד): Das Gesenius-Wörterbuch unterscheidet dieses Volk von den *Ludim* in Vers 13. Es verweist auf die alte Deutung als Lydier.
+- **„Lud“** (לוּד): HALOT denkt hier an die Lydier in Kleinasien. Die *Ludim* in Vers 13 sucht es dagegen in Afrika.
 
 ## Genesis 10,23
 
@@ -278,7 +285,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Satzbau:** Das Subjekt steht jedes Mal vor „er zeugte“ (jalad, יָלַד). So wechselt der Text von einem Vater zum nächsten.
+- **Satzbau:** Das Subjekt steht jedes Mal vor „er zeugte“ (jalad, יָלַד). So wechselt der Text von einem Vater zum nächsten. Die Septuaginta zählt eine Generation mehr: Arpachschad zeugt *Kenan*, und erst dieser zeugt Schelach.
 
 ## Genesis 10,25
 
@@ -289,7 +296,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Was wurde geteilt?** „Die Erde“ (ha'arez, הָאָרֶץ) kann das Land sein oder die Menschheit, wie in 11,1. Dann könnte die Zerstreuung beim Turmbau gemeint sein. Der Vers sagt es nicht.
+- **Was wurde geteilt?** „Die Erde“ (ha'arez, הָאָרֶץ) kann das Land sein oder die Menschheit, wie in 11,1. Dann könnte die Zerstreuung beim Turmbau gemeint sein. Der Vers sagt es nicht. Raschi zur Stelle versteht es so. Auch Buber-Rosenzweig denken an Menschen und übersetzen „Erdvolk“. Die Peschitta knüpft in 11,7 ein Band: Dort wird die Sprache mit derselben Wurzel „geteilt“.
 - **„Es wurde geboren zwei Söhne“** (jullad, יֻלַּד): Das Verb steht in der Einzahl, weil es vor dem Subjekt kommt.
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
@@ -310,7 +317,7 @@ Schlagworte: Namen
 
 **Für Anfänger**
 
-- **„Dikla“** (דִּקְלָה): Verwandt mit dem aramäischen Wort für „Dattelpalme“ (Gesenius-Wörterbuch). Auch dieser Name gehört nach Arabien.
+- **„Dikla“** (דִּקְלָה): Verwandt mit dem aramäischen Wort für „Dattelpalme“. Auch dieser Name gehört nach Arabien.
 
 ## Genesis 10,28
 
@@ -321,6 +328,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Schewa“** (שְׁבָא): Hier unter den Söhnen Joktans, siehe Vers 7.
+- **„Owal“** (עוֹבָל): In 1 Chronik 1,22 heißt er „Ewal“. Waw und Jod sehen einander sehr ähnlich.
 
 ## Genesis 10,29
 
@@ -342,7 +350,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Bis du kommst“** (bo'acha, בֹּאֲכָה): Die lange Schreibung mit He am Ende ist im Tanach selten, in den Handschriften von Qumran aber regelmäßig (Waltke S. 302).
-- **Mescha und Sefar:** Beide Orte sind unsicher. Bei Sefar denkt man meist an Dhofar in Südarabien (Gesenius-Wörterbuch).
+- **Mescha und Sefar:** Beide Orte sind unsicher. HALOT sucht Mescha in Nordarabien. Für Sefar nennt es mehrere Orte im Süden der Halbinsel, darunter eine Hafenstadt im heutigen Oman.
 
 ## Genesis 10,31
 

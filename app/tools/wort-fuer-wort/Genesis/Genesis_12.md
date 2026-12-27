@@ -2,13 +2,15 @@
 
 **Für Anfänger**
 
-- **„Geh dir!“** (lech lecha, לֶךְ־לְךָ): Befehl von „gehen“ mit einem kleinen „dir“. Dieselbe Wendung steht in 22,2 (siehe Karte „Das Lamed bei „geh dir““).
+- **„Geh dir!“** (lech lecha, לֶךְ־לְךָ): Befehl von „gehen“ mit einem kleinen „dir“. Dieselbe Wendung steht in 22,2, dort mit „und“ davor. Darauf weist auch die Masora hin (Vatikan, hebr. Hs. 14; siehe Karte „Das Lamed bei „geh dir““).
+- **Übersetzungen:** Das „dir“ bleibt unübersetzt: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Für dich allein“: Hirsch. „Vor dich hin“: Buber-Rosenzweig.
 - **„Das ich dir zeigen werde“** (ar'ekka, אַרְאֶךָּ): Hifil von „sehen“: „sehen lassen“. Das „dir“ steckt in der Endung.
 
 **Für Fortgeschrittene**
 
 - **Dreimal „weg von“** (me-, mi-, מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ): Die Präposition wird vor jedem Glied wiederholt (Joüon S. 455). Der Kreis wird dabei enger: Land, Verwandtschaft, Vaterhaus.
-- **„Verwandtschaft“ oder „Geburtsort“?** (moledet): In 11,28 bedeutet „Land der *moledet*“ die Heimat. Hier steht das Wort allein neben „Land“. Das Gesenius-Wörterbuch wählt „Verwandtschaft“. **Davon hängt ab, ob Awram einen Ort oder Menschen verlässt.**
+- **„Verwandtschaft“ oder „Geburtsort“?** (moledet): In 11,28 bedeutet „Land der *moledet*“ die Heimat. Hier steht das Wort allein neben „Land“. **Davon hängt ab, ob Awram einen Ort oder Menschen verlässt.**
+- **Übersetzungen:** „Geburtsort“ oder „Geburtsstätte“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Verwandtschaft“: Buber-Rosenzweig, ebenso HALOT.
 - **„*Das* Land“:** Bestimmt, obwohl Awram es nicht kennt. Erst der Nebensatz sagt, welches gemeint ist, und auch er nennt keinen Namen.
 
 Schlagworte: Lamed · Übersetzungsfrage
@@ -24,7 +26,8 @@ Schlagworte: Lamed · Übersetzungsfrage
 
 - **Befehl und Folge:** Nach „Geh!“ schließen sich die Absichtsformen mit „und“ an. Sie sagen, was aus dem Gehen folgt (Joüon S. 353).
 - **„Und *sei* ein Segen!“** (wehje beracha, וֶהְיֵה בְּרָכָה): Der Form nach ein Befehl. Nach den Zusagen davor kann er deren Ergebnis nennen: „so dass du ein Segen wirst“ (Joüon S. 356). **Davon hängt ab, ob der Satz ein Auftrag oder ein Versprechen ist.**
-- **Was heißt „ein Segen sein“?** Das Gesenius-Wörterbuch versteht: ein Vorbild, mit dessen Namen andere segnen.
+- **Übersetzungen:** Ein Befehl: Philippson, Hirsch, Buber-Rosenzweig („Werde ein Segen“). „Du *sollst* ein Segen sein“: Mendelssohn, Zunz-Bibel, Goldschmidt. Eine Folge, „so dass du ein Segen bist“: HALOT. „Du wirst gesegnet sein“: Targum Onkelos.
+- **Was heißt „ein Segen sein“?** HALOT versteht das Wort hier als Segensformel: Wer andere segnet, nennt dabei Awram. Septuaginta und Peschitta sagen einfach: „Du wirst *gesegnet* sein.“
 
 Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
@@ -39,7 +42,9 @@ Schlagworte: Imperativ · Kohortativ · Übersetzungsfrage
 
 - **Viele und einer:** „Die dich segnen“ steht in der Mehrzahl, „wer dir flucht“ (mekallelcha, מְקַלֶּלְךָ) in der Einzahl. Der samaritanische Text hat beide Male die Mehrzahl.
 - **Zwei Wörter für „fluchen“:** Beim Menschen steht *killel*, von „leicht sein“, also auch „geringschätzen“. Bei Gott steht *arar* (אָאֹר), das Wort des Fluchs aus 3,14.
-- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta. Das Gesenius-Wörterbuch versteht: Sie wünschen sich Segen und nennen dabei Awram als Vorbild. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
+- **„Gesegnet werden“ oder „sich segnen“?** (niwrechu, נִבְרְכוּ): Der Nifal lässt beides zu. Waltke versteht ihn als Passiv, weil Gott der Segnende ist (S. 395). So übersetzt auch die Septuaginta. HALOT versteht: Sie wünschen sich einen Segen, wie Awram ihn hat. Als Beleg dient 48,20: „Gott mache dich wie Efrajim und Menasche.“ Mit demselben Vers begründet es schon Raschi zur Stelle. **Davon hängt ab, ob die Völker durch Awram Segen empfangen oder ob sie sich wünschen, so gesegnet zu sein wie er.** In 22,18 steht dafür der Hitpael.
+- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Gesegnet werden“: Philippson, Hirsch.
+- **„In dir“** (becha, בְךָ): *Be-* kann „mit“, „durch“ oder „in“ heißen. Targum Onkelos sagt „um deinetwillen“.
 
 Schlagworte: Nifal · Übersetzungsfrage · Textvarianten
 
@@ -64,7 +69,8 @@ Schlagworte: Nifal · Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Die Seele“** (ha-nefesch, הַנֶּפֶשׁ): Einzahl für viele: „die Menschen“ (Waltke S. 114, Merwe S. 311).
-- **„Die sie *gemacht* hatten“** (assu, עָשׂוּ): „Machen“ kann „erwerben“ heißen. Das Gesenius-Wörterbuch denkt an Sklaven. Raschi zur Stelle bringt beides: Menschen, die Awram und Saraj zum Glauben an Gott geführt haben, und dem einfachen Sinn nach erworbene Knechte und Mägde.
+- **„Die sie *gemacht* hatten“** (assu, עָשׂוּ): „Machen“ kann „erwerben“ heißen. HALOT denkt an Sklaven, setzt aber ein Fragezeichen. Raschi zur Stelle bringt beides: Menschen, die Awram und Saraj zum Glauben an Gott geführt haben, und dem einfachen Sinn nach erworbene Knechte und Mägde.
+- **Übersetzungen:** „Erworben“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („sich zu eigen gemacht“). „Gebildet“, also erzogen: Hirsch. Menschen, die sie „der Tora unterstellt hatten“: Targum Onkelos.
 
 Schlagworte: Kollektiver Singular · Übersetzungsfrage
 
@@ -77,8 +83,10 @@ Schlagworte: Kollektiver Singular · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Elon More“** (אֵלוֹן מוֹרֶה): *Elon* ist ein großer Baum. Manche übersetzen „Eiche“, andere „Terebinthe“. *More* ist hier ein Name. Er kann „Lehrer“ bedeuten, vielleicht auch „Wahrsager“ (Gesenius-Wörterbuch).
-- **„Und der Kenaani war *damals* im Land“** (as, אָז): Ein Satz ohne Verb, der den Hintergrund nennt. Das kleine Wort lässt zwei Deutungen zu: „damals schon“ oder „damals noch“. **Davon hängt ab, ob der Satz sagt, dass das Land bereits bewohnt war, oder ob er auf eine spätere Zeit blickt, in der es anders ist.**
+- **„Elon More“** (אֵלוֹן מוֹרֶה): *Elon* ist ein großer Baum. Manche übersetzen „Eiche“, andere „Terebinthe“. *More* ist hier ein Name. Das gleiche Wort heißt „Lehrer“, nach HALOT eigentlich „einer, der Orakel gibt“. Die Septuaginta hörte wohl „hoch sein“ (רום) heraus: „die hohe Eiche“.
+- **Übersetzungen:** Ein *Hain* More: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Ein *Baum* mit sprechendem Namen: Buber-Rosenzweig („Steineiche des Rechtweisers“). Die *Ebenen* von More: Targum Onkelos.
+- **„Und der Kenaani war *damals* im Land“** (as, אָז): Ein Satz ohne Verb, der den Hintergrund nennt. Das kleine Wort lässt zwei Deutungen zu: „damals schon“ oder „damals noch“. Raschi zur Stelle denkt an einen Vorgang: Die Kenaaniter waren gerade dabei, das Land zu erobern. **Davon hängt ab, ob der Satz sagt, dass das Land bereits bewohnt war, oder ob er auf eine spätere Zeit blickt, in der es anders ist.**
+- **Übersetzungen:** „Damals *schon*“: Mendelssohn, Hirsch. „*Noch*“: Peschitta. Nur „damals“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Siehe auch 13,7.
 
 Schlagworte: Nominalsatz · Übersetzungsfrage
 
@@ -86,7 +94,7 @@ Schlagworte: Nominalsatz · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Er erschien“** (wajera, וַיֵּרָא): Nifal von „sehen“: „er ließ sich sehen“. In Vers 1 hieß es „ich werde dich sehen lassen“. Beide Male ist es dieselbe Wurzel.
+- **„Er erschien“** (wajera, וַיֵּרָא): Nifal von „sehen“: „er ließ sich sehen“. In Vers 1 hieß es „ich werde dich sehen lassen“. Beide Male ist es dieselbe Wurzel. Targum Onkelos und Peschitta sagen „er offenbarte sich“. So vermeiden sie, dass ein Mensch Gott *sieht*.
 - **„Same“** (sera, זֶרַע): Nachkommen, wie in 3,15.
 
 **Für Fortgeschrittene**
@@ -101,13 +109,14 @@ Schlagworte: Nifal · Partizip
 **Für Anfänger**
 
 - **„Im Westen“** (mi-jam, מִיָּם): Wörtlich „vom Meer her“. Das Mittelmeer liegt im Westen des Landes.
-- **„Sein Zelt“** (oholo, אָהֳלֹה): Die Endung „sein“ ist hier mit He geschrieben statt mit Waw. Man liest trotzdem *-o*.
+- **„Sein Zelt“** (oholo, אָהֳלֹה): Die Endung „sein“ ist hier mit He geschrieben statt mit Waw. Man liest trotzdem *-o*. Raschi zur Stelle deutet die Schreibung als „*ihr* Zelt“: Awram schlug zuerst Sarajs Zelt auf.
 
 **Für Fortgeschrittene**
 
 - **„Bet-El im Westen und Ai im Osten“:** Zwei kurze Sätze ohne Verb und ohne „und“ am Anfang. Sie beschreiben die Lage des Zeltes (Gesenius § 156c, Joüon S. 565).
 - **„Er brach auf“** (waja'tek, וַיַּעְתֵּק): Hifil von עתק. Als „aufbrechen, weiterziehen“ nur hier und in 26,22.
-- **„Er rief den Namen des EWIGEN an“** (wajikra beschem, וַיִּקְרָא בְּשֵׁם): Wie in 4,26. Das Gesenius-Wörterbuch nennt beides, „ausrufen“ und „anrufen“.
+- **„Er rief den Namen des EWIGEN an“** (wajikra beschem, וַיִּקְרָא בְּשֵׁם): Wie in 4,26. Wörtlich „er rief *mit* dem Namen“. Betet Awram, oder macht er den Namen anderen bekannt? **Davon hängt ab, ob er zu Gott spricht oder zu den Menschen.**
+- **Übersetzungen:** „Anrufen“ oder „beten“: Targum Onkelos, Zunz-Bibel, Philippson, ebenso HALOT. „Verkünden“ oder „ausrufen“: Goldschmidt, Buber-Rosenzweig („rief den NAMEN aus“). „Lehren“: Mendelssohn. „Im Namen“: Hirsch.
 
 ## Genesis 12,9
 
@@ -169,8 +178,8 @@ Schlagworte: Wortstellung · Gegenüberstellung
 
 **Für Fortgeschrittene**
 
-- **„Sag, du bist meine Schwester“:** Nach „sag“ folgt der Satz ohne „dass“ (Gesenius § 157a). Die Worte sind aus Awrams Sicht gesprochen. Saraj selbst müsste sagen: „*Ich* bin *seine* Schwester“ (Joüon S. 556).
-- **„Damit es mir gut geht“** (lema'an jitaw li, לְמַעַן יִיטַב־לִי): Unpersönlich: „damit es mir gut ist“. Der Vers sagt nicht, woran Awram denkt. Der nächste Satz nennt nur das Überleben. Vers 16 nimmt dasselbe Verb auf und zählt Geschenke auf.
+- **„Sag, du bist meine Schwester“:** Nach „sag“ folgt der Satz ohne „dass“ (Gesenius § 157a). Die Worte sind aus Awrams Sicht gesprochen. Saraj selbst müsste sagen: „*Ich* bin *seine* Schwester“ (Joüon S. 556). Genau so formt die Peschitta den Satz um.
+- **„Damit es mir gut geht“** (lema'an jitaw li, לְמַעַן יִיטַב־לִי): Unpersönlich: „damit es mir gut ist“. Der Vers sagt nicht, woran Awram denkt. Hirsch ergänzt: Man wird Awram Gutes tun, „um dich zu erreichen“. Der nächste Satz nennt nur das Überleben. Vers 16 nimmt dasselbe Verb auf und zählt Geschenke auf.
 - **„Meine Seele wird leben“** (chajeta nafschi, חָיְתָה נַפְשִׁי): „Meine Seele“ steht für „ich“. Das Verb ist weiblich, weil *nefesch* weiblich ist.
 
 Schlagworte: Direkte Rede · Absichtssatz
@@ -210,7 +219,7 @@ Schlagworte: Passiv
 
 **Für Fortgeschrittene**
 
-- **„*Awram* aber“:** Der Name steht vor dem Verb. Der Blick geht von Saraj im Palast zurück zu Awram (Merwe S. 400).
+- **„*Awram* aber“:** Der Name steht vor dem Verb. Der Blick geht von Saraj im Palast zurück zu Awram (Merwe S. 400). Hirsch hört darin eine Vorzeitigkeit: Pharao „hatte“ ihm schon vorher Gutes erwiesen.
 - **Eine lange Liste:** Vor jedem Glied steht „und“ (Joüon S. 613, Merwe S. 273). Knechte und Mägde stehen dabei mitten unter den Tieren. Der samaritanische Text ordnet um: erst die Menschen, dann Esel und Kamele.
 
 Schlagworte: Aufzählung · Textvarianten
@@ -247,6 +256,7 @@ Schlagworte: Aufzählung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„So dass ich sie nahm“** (wa'ekkach, וָאֶקַּח): Die Erzählform reiht hier nicht nur an. Sie nennt nach der Frage die Folge (Gesenius § 111m, Joüon S. 363).
+- **Übersetzungen:** Eine Folge: Philippson („daß ich sie mir nahm“), Buber-Rosenzweig („und so nahm ich“). Ein Zeitpunkt: Hirsch („selbst als ich sie mir zur Frau nahm“). Dann hätte Awram seine Aussage noch einmal wiederholt.
 - **„Mir *zur Frau*“** (li le'ischa, לִי לְאִשָּׁה): „Zur Frau nehmen“ heißt „heiraten“. Der Satz sagt nicht, ob es dabei zum Beisammensein kam. In 20,4 wird es bei Awimelech ausdrücklich verneint.
 - **„Nimm“ ohne „sie“:** Das Objekt fehlt, weil es klar ist (Joüon S. 510). Pharaos Rede wirkt dadurch schroff.
 
@@ -256,11 +266,12 @@ Schlagworte: Wajjiqtol · Folge
 
 **Für Anfänger**
 
-- **„Sie geleiteten ihn fort“** (wajeschallechu, וַיְשַׁלְּחוּ): Piel von „schicken“. In 3,23 war es ein Fortschicken. Hier hört das Gesenius-Wörterbuch auch das Begleiten mit.
+- **„Sie geleiteten ihn fort“** (wajeschallechu, וַיְשַׁלְּחוּ): Piel von „schicken“. In 3,23 war es ein Fortschicken. Hier und in 18,16 heißt es „begleiten“.
+- **Übersetzungen:** „Geleiten“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ebenso HALOT. „Entlassen“: Hirsch.
 
 **Für Fortgeschrittene**
 
-- **„Er befahl *über ihn* Männer“** (wajezaw alaw, וַיְצַו עָלָיו): Er ordnete seinetwegen Männer ab. Ob zum Schutz oder zur Bewachung, bleibt offen.
-- **Lot fehlt:** Der samaritanische Text fügt an „und Lot mit ihm“. Im masoretischen Text wird Lot erst in 13,1 wieder genannt.
+- **„Er befahl *über ihn* Männer“** (wajezaw alaw, וַיְצַו עָלָיו): Er ordnete seinetwegen Männer ab. Ob zum Schutz oder zur Bewachung, bleibt offen. HALOT neigt zum Schutz und vergleicht ein arabisches Verb für „in Obhut geben“.
+- **Lot fehlt:** Der samaritanische Text und die Septuaginta fügen an: „und Lot mit ihm“. Im masoretischen Text wird Lot erst in 13,1 wieder genannt.
 
 Schlagworte: Textvarianten

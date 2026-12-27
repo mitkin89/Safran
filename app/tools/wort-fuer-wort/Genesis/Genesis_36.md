@@ -14,12 +14,12 @@ Schlagworte: Namen · Toledot
 
 **Für Anfänger**
 
-- **„Töchter Kenaans“** (benot kenaan, בְּנוֹת כְּנָעַן): Das heißt „kenaanitische Frauen“. „Tochter“ und „Sohn“ bezeichnen oft die Zugehörigkeit zu einem Volk (Gesenius-Wörterbuch).
+- **„Töchter Kenaans“** (benot kenaan, בְּנוֹת כְּנָעַן): Das heißt „kenaanitische Frauen“. „Tochter“ und „Sohn“ bezeichnen oft die Zugehörigkeit zu einem Volk.
 
 **Für Fortgeschrittene**
 
-- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Das zweite Wort kann Oholiwama als Enkelin Ziwons meinen. Der samaritanische Text hat „Tochter Anas, des *Sohnes* Ziwons“. Dazu passt Vers 24, wo Ana ein Sohn Ziwons ist.
-- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. Das Gesenius-Wörterbuch will auch hier „Choriter“ lesen.
+- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Das zweite Wort kann Oholiwama als Enkelin Ziwons meinen. So übersetzen Buber-Rosenzweig: „Enkeltochter“. Der samaritanische Text, die Septuaginta und die Peschitta haben „Tochter Anas, des *Sohnes* Ziwons“. Dazu passt Vers 24, wo Ana ein Sohn Ziwons ist.
+- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. In 34,2, wo der hebräische Text „Chiwiter“ hat, liest die Septuaginta „Choriter“.
 
 Schlagworte: Textvarianten · Namen
 
@@ -67,7 +67,7 @@ Schlagworte: Ketiv und Kere
 **Für Fortgeschrittene**
 
 - **„Seine Frauen und seine Söhne und seine Töchter“:** Im Hebräischen muss „sein“ an jedem einzelnen Nomen stehen (Gesenius § 135m).
-- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir. Der samaritanische Text hat stattdessen „*aus dem* Land Kenaan“.
+- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir. Der samaritanische Text und die Septuaginta haben stattdessen „*aus dem* Land Kenaan“. Die Peschitta nennt das Ziel: „in das Land Seir“. Targum Onkelos ergänzt „ein *anderes* Land“, ebenso Mendelssohn, Hirsch und Goldschmidt.
 
 Schlagworte: Textvarianten
 
@@ -100,7 +100,7 @@ Schlagworte: Satz ohne Verb
 
 **Für Anfänger**
 
-- **„Vater Edoms“** (awi edom, אֲבִי אֱדוֹם): *Aw* heißt hier „Stammvater eines Volkes“ (Gesenius-Wörterbuch).
+- **„Vater Edoms“** (awi edom, אֲבִי אֱדוֹם): *Aw* heißt hier „Stammvater eines Volkes“.
 
 **Für Fortgeschrittene**
 
@@ -120,7 +120,7 @@ Schlagworte: Satz ohne Verb
 
 **Für Anfänger**
 
-- **„Teman“** (תֵּימָן): Name eines Enkels und zugleich einer Landschaft in Edom (Gesenius-Wörterbuch). Als gewöhnliches Wort heißt *teman* „Süden“.
+- **„Teman“** (תֵּימָן): Name eines Enkels und zugleich einer Landschaft in Edom. Bei den Propheten steht er oft für ganz Edom, zum Beispiel in Jeremia 49,7. Als gewöhnliches Wort heißt *teman* „Süden“.
 
 **Für Fortgeschrittene**
 
@@ -219,7 +219,7 @@ Schlagworte: Titel
 
 **Für Fortgeschrittene**
 
-- **„Seir“ als Person:** In Vers 8 war es ein Gebirge, hier ist es der Stammvater. Der Name *Chori* wird gewöhnlich von *chor*, „Höhle“, abgeleitet (Gesenius-Wörterbuch).
+- **„Seir“ als Person:** In Vers 8 war es ein Gebirge, hier ist es der Stammvater. Den Namen *Chori* leitet man oft von *chor*, „Höhle“, ab. HALOT bringt ihn dagegen mit den Hurritern zusammen, einem Volk des alten Vorderen Orients.
 
 Schlagworte: Namen
 
@@ -254,8 +254,9 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Gesenius-Wörterbuch, Raschi zur Stelle). Eine andere alte Erklärung ist „warme Quellen“. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
-- **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen (Gesenius-Wörterbuch). Im samaritanischen Text fehlt dieses erste „und“.
+- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
+- **Übersetzungen:** „Maultiere“: Goldschmidt. „Sprudel“, also Quellen: Buber-Rosenzweig. Die Peschitta las „Wasser“ (המים). Das sind dieselben Buchstaben in anderer Folge. „Riesen“: Targum Onkelos, nah am samaritanischen Text. Unübersetzt bleibt das Wort bei Mendelssohn, Zunz-Bibel, Philippson und Hirsch.
+- **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen. So Hirsch und Buber-Rosenzweig. Raschi zur Stelle hält das „und“ für überzählig und nennt ähnliche Stellen. Im samaritanischen Text fehlt dieses erste „und“.
 
 Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 
@@ -269,7 +270,7 @@ Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Dischan“** (דִישָׁן): Nach Vers 25 erwartet man *Dischon*. So lesen der samaritanische Text und 1 Chronik 1,41. Die Söhne Dischans folgen erst in Vers 28. Auch das Gesenius-Wörterbuch hält hier „Dischon“ für richtig.
+- **„Dischan“** (דִישָׁן): Nach Vers 25 erwartet man *Dischon*. So lesen der samaritanische Text, die Septuaginta, die Peschitta und 1 Chronik 1,41. Die Söhne Dischans folgen erst in Vers 28. Auch Philippson, Goldschmidt und Buber-Rosenzweig schreiben hier „Dischon“.
 
 Schlagworte: Textvarianten
 
@@ -310,7 +311,8 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
-- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Das Gesenius-Wörterbuch denkt eher an die Herrschaft der Israeliten über Edom. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
+- **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
+- **Übersetzungen:** Ein König *über* Jisrael: Zunz-Bibel, Philippson, Hirsch. Ein König *unter* den Kindern Jisraels: Goldschmidt. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“).
 
 Schlagworte: Übersetzungsfrage · Infinitiv
 
@@ -334,7 +336,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Bozra“** (בָּצְרָה): Hauptstadt Edoms (Gesenius-Wörterbuch). In Jesaja 63,1 steht sie neben Edom.
+- **„Bozra“** (בָּצְרָה): Hauptstadt Edoms. In Jesaja 63,1 steht sie neben Edom.
 
 ## Genesis 36,34
 
@@ -369,7 +371,7 @@ Schlagworte: Partizip
 
 **Für Fortgeschrittene**
 
-- **„Rechowot am Strom“** (rechowot ha-nahar, רְחֹבוֹת הַנָּהָר): *Der* Strom ist sonst oft der Eufrat. Andere suchen den Ort in Edom (Gesenius-Wörterbuch).
+- **„Rechowot am Strom“** (rechowot ha-nahar, רְחֹבוֹת הַנָּהָר): *Der* Strom ist sonst oft der Eufrat. So verstehen es hier auch Targum Onkelos und HALOT. Andere suchen den Ort in Edom. Dann ist „Strom“ ein anderer Wasserlauf.
 
 Schlagworte: Namen
 
@@ -377,7 +379,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Baal-Chanan“** (בַּעַל חָנָן): „Baal war gnädig“. Mit vertauschten Gliedern ist es der phönizische Name, den wir als „Hannibal“ kennen (Gesenius-Wörterbuch).
+- **„Baal-Chanan“** (בַּעַל חָנָן): „Baal war gnädig“. Mit vertauschten Gliedern ist es der phönizische Name, den wir als „Hannibal“ kennen.
 
 Schlagworte: Namen
 
@@ -389,9 +391,9 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35. Resch und Dalet sind leicht zu verwechseln.
+- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35. So lesen hier auch der samaritanische Text und die Peschitta. Resch und Dalet sind leicht zu verwechseln. Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
 - **Kein „und er starb“:** Beim letzten König fehlt die Todesnotiz. In der Chronik steht sie (1,51).
-- **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen (Gesenius-Wörterbuch).
+- **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen. Manche halten es für einen Ortsnamen. HALOT vergleicht *Di-Sahaw* in Deuteronomium 1,1.
 
 Schlagworte: Textvarianten · Namen
 
@@ -403,7 +405,7 @@ Schlagworte: Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“.
+- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“. So übersetzen Buber-Rosenzweig, und so erklärt es Raschi zur Stelle: Sie heißen nach ihren Landschaften. Die anderen Übersetzer lassen Timna den Namen des Mannes sein.
 
 Schlagworte: Übersetzungsfrage
 
@@ -412,7 +414,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Oholiwama“** (אָהֳלִיבָמָה): Wie Timna zuerst der Name einer Frau (Vers 2), hier der eines Stammes.
-- **„Pinon“** (פִּינֹן): Das Gesenius-Wörterbuch vergleicht den Ort *Punon*. Er steht in Numeri 33,42 unter den Lagerplätzen der Wüstenzeit.
+- **„Pinon“** (פִּינֹן): HALOT vergleicht den Ort *Punon* in Edom. Er steht in Numeri 33,42 unter den Lagerplätzen der Wüstenzeit.
 
 ## Genesis 36,42
 

@@ -153,3 +153,12 @@
 - **Buber-Rosenzweig** (Neubearbeitung ab 1954): Martin Buber und Franz Rosenzweig wollen das Hebräische im Deutschen hörbar machen. Dieselbe hebräische Wurzel bekommt möglichst dasselbe deutsche Wort. Angeführt werden nur einzelne Wörter.
 - **HALOT** (1994 bis 2000): Das hebräische und aramäische Wörterbuch von Koehler und Baumgartner in englischer Fassung. Es vergleicht das Hebräische mit verwandten Sprachen, auch mit dem Ugaritischen. Dieses wurde erst im 20. Jahrhundert entdeckt. Auch HALOT ist eine Stimme in diesem Gespräch, nicht der Schiedsrichter.
 - **Die Mehrheit entscheidet nicht.** Übersetzer kannten einander und folgten einander.
+
+## Neuere jüdische Ausleger
+
+- **Worum es geht:** Bei schwierigen Wörtern kommen auch neuere Ausleger zu Wort, immer mit Namen und in eigenen Worten. Mehr von ihnen steht in „Urim“, dem Kommentar zu Inhalt und Zusammenhang.
+- **Luzzatto** (Samuel David Luzzatto, 19. Jahrhundert, Padua): Er prüft den Wortlaut genau und verteidigt oft den masoretischen Text.
+- **Cassuto** (Umberto Cassuto, 20. Jahrhundert): Er vergleicht das Hebräische mit den Sprachen und Texten der Umwelt.
+- **Sarna** (Nahum M. Sarna, 20. Jahrhundert): Er achtet auf den Alten Orient und auf Wortspiele.
+- **Alter** (Robert Alter): Er liest die Tora als Erzählkunst und übersetzt sie selbst ins Englische.
+- **Daʿat Mikra:** Eine hebräische Kommentarreihe aus Jeruschalajim. Sie bleibt beim einfachen Wortsinn und stützt sich auf die Überlieferung.

@@ -19,7 +19,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Boten Gottes“** (mal'ache elohim, מַלְאֲכֵי אֱלֹהִים): Diese Mehrzahl steht im Tanach nur hier und in 28,12, im Traum von der Leiter. Sie rahmt Jaakows Zeit in der Fremde.
+- **„Boten Gottes“** (mal'ache elohim, מַלְאֲכֵי אֱלֹהִים): Genau diese zwei Wörter stehen im Tanach nur hier und in 28,12, im Traum von der Leiter. Auch die Masora vermerkt: „Zweimal“ (München, Cod. hebr. 2). Die Wendung rahmt Jaakows Zeit in der Fremde.
 - **„Jaakow aber ging“:** Der Name steht vor dem Verb. Lawan kehrte zurück, Jaakow ging seinen Weg weiter.
 
 Schlagworte: Leitwort · Gegenüberstellung
@@ -48,7 +48,7 @@ Schlagworte: Namen · Leitwort
 **Für Fortgeschrittene**
 
 - **Menschen oder Engel?** Das Wort allein lässt beides zu. „Jaakow schickte“ und der lange Auftrag in Vers 5 sprechen für Menschen. Raschi zur Stelle denkt an wirkliche Engel.
-- **„Das Gefilde Edom“** (sede edom, שְׂדֵה אֱדוֹם): *Sade* meint nicht nur ein Feld, sondern das Gebiet eines Volkes (Gesenius-Wörterbuch).
+- **„Das Gefilde Edom“** (sede edom, שְׂדֵה אֱדוֹם): *Sade* meint nicht nur ein Feld, sondern das Gebiet eines Volkes.
 
 ## Genesis 32,5
 
@@ -60,8 +60,8 @@ Schlagworte: Namen · Leitwort
 **Für Fortgeschrittene**
 
 - **„Ich blieb bis jetzt“** (wa'echar, וָאֵחַר): Zusammengezogen aus einer längeren Form mit zwei Alef (Gesenius § 68f, Joüon S. 176).
-- **„Meinem Herrn, Esaw“:** Gehören diese Worte zum Auftrag oder schon zur Botschaft? **Davon hängt ab, ob Jaakow nur vor seinen Boten so spricht oder ob Esaw die Anrede hören soll.** In Vers 6 steht „mein Herr“ sicher in der Botschaft.
-- **Zahlenspiel:** Raschi zur Stelle liest *garti* auch als 613, die Zahl der Gebote.
+- **„Meinem Herrn, Esaw“:** Gehören diese Worte zum Auftrag oder schon zur Botschaft? **Davon hängt ab, ob Jaakow nur vor seinen Boten so spricht oder ob Esaw die Anrede hören soll.** In Vers 6 steht „mein Herr“ sicher in der Botschaft. Alle sechs deutschen Übersetzungen ziehen die Worte zum Auftrag, ebenso der Targum Onkelos.
+- **Was Raschi in *garti* hört:** Jaakow sagt damit: Ich bin nur ein Fremder geblieben. Der Segen „Sei Herr über deine Brüder“ (27,29) hat sich nicht erfüllt, du musst mich nicht hassen. Daneben liest Raschi das Wort als Zahl 613, die Zahl der Gebote.
 
 Schlagworte: Höflichkeit · Übersetzungsfrage
 
@@ -152,7 +152,9 @@ Schlagworte: Vergleich · Leitwort
 **Für Fortgeschrittene**
 
 - **„Aus der Hand meines Bruders, aus der Hand Esaws“:** Jaakow könnte beides mit einem einzigen „aus der Hand“ sagen. Die Wiederholung gibt jedem Namen eigenes Gewicht.
-- **„Mutter *über* Kindern“** (em al banim, אֵם עַל־בָּנִים): „Mutter samt Kindern“ (Gesenius-Wörterbuch). Die Wendung steht auch in Hosea 10,14, wo von Krieg die Rede ist, und in Deuteronomium 22,6 vom Vogelnest.
+- **„Mutter *über* Kindern“** (em al banim, אֵם עַל־בָּנִים): Gemeint ist wohl „Mutter samt Kindern“. Die Wendung steht auch in Hosea 10,14, wo von Krieg die Rede ist, und in Deuteronomium 22,6 vom Vogelnest.
+- **Übersetzungen:** „Samt“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, HALOT. „*Auf*“ oder „*über*“ den Kindern: Philippson, Buber-Rosenzweig. Sie lassen das Bild der Mutter über ihren Kindern stehen.
+- **„Und mich schlägt“** (we-hikkani, וְהִכַּנִי): Mit kurzem a. Die Masora zählt das Wort zweimal, einmal mit kurzem, einmal mit langem a (London, Add. Ms. 15282). Das lange a steht in 1 Samuel 17,9, in Goljats Rede.
 
 ## Genesis 32,13
 
@@ -173,11 +175,12 @@ Schlagworte: Verheißung · Betonung
 **Für Anfänger**
 
 - **„Er übernachtete“** (wajalen, וַיָּלֶן): Von לין. Das Verb kehrt in Vers 22 wieder.
-- **„Geschenk“** (mincha, מִנְחָה): Eine Gabe an einen Mächtigen, die ihn günstig stimmen soll (Gesenius-Wörterbuch). Das Wort steht viermal in diesem Kapitel.
+- **„Geschenk“** (mincha, מִנְחָה): Eine Gabe an einen Mächtigen, die ihn ehrt und günstig stimmen soll. Das Wort steht viermal in diesem Kapitel.
 
 **Für Fortgeschrittene**
 
-- **„Von dem, was in seine Hand kam“** (ha-ba we-jado, הַבָּא בְיָדוֹ): Das Gesenius-Wörterbuch versteht einfach „sein Besitz“. Wörtlich genommen kann man auch hören: was ihm gerade zur Hand war.
+- **„Von dem, was in seine Hand kam“** (ha-ba we-jado, הַבָּא בְיָדוֹ): Das kann einfach „sein Besitz“ heißen, so Raschi zur Stelle. Man kann auch hören: was ihm gerade zur Hand war.
+- **Übersetzungen:** Was er *besaß*: Philippson, Goldschmidt. Was er *bei sich hatte*: Mendelssohn, Zunz-Bibel, Hirsch. Was ihm „zur Hand“ kam: Buber-Rosenzweig.
 
 ## Genesis 32,15
 
@@ -208,7 +211,7 @@ Schlagworte: Kongruenz · Zahlen
 **Für Anfänger**
 
 - **„Herde für Herde“** (eder eder, עֵדֶר עֵדֶר): Die Verdoppelung heißt „jede für sich“.
-- **„Abstand“** (rewach, רֶוַח): „Raum, Weite“. Es steht nur noch in Ester 4,14, dort für „Befreiung“.
+- **„Abstand“** (rewach, רֶוַח): „Raum, Weite“. Es steht nur noch in Ester 4,14, dort für „Befreiung“. Auch die Masora stellt die beiden Verse nebeneinander (London, Add. Ms. 21160).
 
 **Für Fortgeschrittene**
 
@@ -263,7 +266,8 @@ Schlagworte: Höflichkeit · Apposition
 
 **Für Fortgeschrittene**
 
-- **„Ich will sein Gesicht versöhnen“** (achappera fanaw, אֲכַפְּרָה פָנָיו): Von diesem Verb kommt *kippur*. Raschi zur Stelle erklärt es als „wegwischen“: den Zorn vom Gesicht wischen. Andere gehen von „zudecken“ aus (Gesenius-Wörterbuch).
+- **„Ich will sein Gesicht versöhnen“** (achappera fanaw, אֲכַפְּרָה פָנָיו): Von diesem Verb kommt *kippur*. Raschi zur Stelle erklärt es als „wegwischen“: den Zorn vom Gesicht wischen. HALOT geht hier von „zudecken“ aus: das Gesicht mit einem Geschenk bedecken.
+- **Übersetzungen:** „Bedecken“: Buber-Rosenzweig. „Versöhnen“: Mendelssohn, Zunz-Bibel, Philippson. Den *Zorn* beschwichtigen: Targum Onkelos, Hirsch, Goldschmidt, ebenso die Peschitta.
 - **Wer sagt „denn er dachte“?** (ki amar, כִּי־אָמַר): Am ehesten der Erzähler. Er verrät dem Leser, was die Boten nicht aussprechen sollen.
 
 Schlagworte: Leitwort · Übersetzungsfrage
@@ -313,7 +317,7 @@ Schlagworte: Wortspiel · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er rang“** (waje'awek, וַיֵּאָבֵק): Dieses Verb steht im Tanach nur hier und in Vers 26. Die Herkunft ist umstritten. Raschi zur Stelle nennt „Staub“ (awak), der beim Kampf aufwirbelt, und zieht selbst „sich verknoten, umschlingen“ vor.
+- **„Er rang“** (waje'awek, וַיֵּאָבֵק): Dieses Verb steht im Tanach nur hier und in Vers 26. Die Herkunft ist umstritten. Raschi zur Stelle nennt „Staub“ (awak), der beim Kampf aufwirbelt, und zieht selbst „sich verknoten, umschlingen“ vor. Zu Raschi passt HALOT: Es vergleicht vorsichtig ein aramäisches Verb für „verflechten“.
 - **Das Subjekt kommt spät:** „Es rang *ein Mann* mit ihm“: Der Fremde beginnt. Woher er kommt, bleibt offen.
 
 Schlagworte: Seltene Wörter · Wortspiel
@@ -327,7 +331,8 @@ Schlagworte: Seltene Wörter · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **Wer ist „er“?** Bis zur Mitte des Verses stehen nur Fürwörter. Erst „die Hüftpfanne *Jaakows*“ macht klar, dass der Mann nicht siegte und deshalb zuschlug.
+- **Wer ist „er“?** Bis zur Mitte des Verses stehen nur Fürwörter. Erst „die Hüftpfanne *Jaakows*“ macht klar, dass der Mann nicht siegte und deshalb an die Hüfte griff.
+- **Übersetzungen zu „er berührte“** (wajigga, וַיִּגַּע): Das Verb reicht von „berühren“ bis „schlagen“. „Er griff“ oder „rührte an“: Mendelssohn, Hirsch, Buber-Rosenzweig, ähnlich Targum Onkelos. „Er stieß“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich HALOT. **Davon hängt ab, ob ihn ein Schlag verletzt oder eine bloße Berührung.**
 - **„Sie verrenkte sich“** (watteka, וַתֵּקַע): Von יקע, „sich ausrenken, sich lösen“. In Jeremia 6,8 heißt dasselbe Verb „sich innerlich abwenden“.
 
 ## Genesis 32,27
@@ -361,8 +366,10 @@ Schlagworte: Seltene Wörter · Wortspiel
 **Für Fortgeschrittene**
 
 - **Ein seltenes Verb** (sara, שׂרה): Es steht nur hier und in Hosea 12,4, wieder von Jaakow.
-- **Wer streitet?** Nach dem Vers ist es Jaakow. In Namen dieser Art ist *El* sonst das Subjekt: „Gott streitet“ (Gesenius-Wörterbuch).
+- **Wer streitet?** Nach dem Vers ist es Jaakow. In Namen dieser Art kann aber *El* das Subjekt sein: „Gott streitet“. HALOT nennt auch diese Erklärung und dazu eine Ableitung von „herrschen“.
+- **Übersetzungen zu „sarita“:** „Gerungen“ oder „gekämpft“: Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. „Um den *Vorrang*“ gestritten: Mendelssohn, Zunz-Bibel. „Der *Überragende* geworden“: Hirsch, ähnlich Targum Onkelos und die Peschitta. Sie denken wohl an eine Wurzel für „herrschen, Fürst sein“.
 - **„Mit Gott“ oder „mit göttlichen Wesen“?** (elohim, אֱלֹהִים): Die Form erlaubt beides. **Davon hängt ab, ob der Vers den „Mann“ mit Gott gleichsetzt oder in ihm einen Engel sieht.** Hosea 12,5 spricht von einem „Boten“.
+- **Übersetzungen:** „Mit Gott“: Philippson, Goldschmidt. „Mit göttlichen Wesen“: Mendelssohn, Zunz-Bibel. „Mit Gottheit“: Buber-Rosenzweig. „Mit einem *Engel*“: Peschitta.
 
 Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 
@@ -371,7 +378,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 **Für Anfänger**
 
 - **„Nenne doch“** (haggida na, הַגִּידָה־נָּא): Befehlsform von „mitteilen“, höflich verlängert.
-- **„Warum denn?“** (lamma se, לָמָּה זֶּה): „Dies“ verstärkt die Frage.
+- **„Warum denn?“** (lamma se, לָמָּה זֶּה): „Dies“ verstärkt die Frage. Die Masora verbindet „fragst du nach meinem Namen“ mit Richter 13,18 (Berlin, Ms. or. quart. 9). Dort antwortet ein Bote Gottes dem Vater Schimschons (Simson) fast mit demselben Satz.
 
 **Für Fortgeschrittene**
 
@@ -388,6 +395,7 @@ Schlagworte: Namen · Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„*Und doch* wurde mein Leben gerettet“:** Das „und“ verbindet hier einen Gegensatz (Joüon S. 602, Waltke S. 550). Im Hintergrund steht der Gedanke, dass kein Mensch Gott sehen und am Leben bleiben kann (Exodus 33,20).
+- **Übersetzungen zu „ich habe Gott gesehen“:** „Gott“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Ein göttliches Wesen“ oder „Göttliches“: Mendelssohn, Hirsch. „Einen Engel“: Targum Onkelos und die Peschitta.
 - **Die Bitte ist erhört:** „Rette mich“ (Vers 12) und „wurde gerettet“ (wattinnazel, וַתִּנָּצֵל) haben dieselbe Wurzel. Gebetet hatte er wegen Esaw.
 - **„Gesicht zu Gesicht“** (panim el panim, פָּנִים אֶל־פָּנִים): Eine feste Umstandsangabe ohne Präposition davor (Joüon S. 428).
 
@@ -409,12 +417,13 @@ Schlagworte: Leitwort · Namen
 
 **Für Anfänger**
 
-- **„Sehne der Hüfte“** (gid ha-nasche, גִּיד הַנָּשֶׁה): Meist versteht man den Ischiasnerv. *Nasche* steht im Tanach nur in diesem Vers.
+- **„Sehne der Hüfte“** (gid ha-nasche, גִּיד הַנָּשֶׁה): Meist versteht man den Ischiasnerv, so auch HALOT. Raschi zur Stelle erklärt *nasche* als „herausgesprungen“: Die Sehne sprang von ihrem Platz. *Nasche* steht im Tanach nur in diesem Vers.
 - **„Söhne Jisraels“** (wene jisrael, בְנֵי־יִשְׂרָאֵל): Hier zum ersten Mal in der Tora. Der neue Name wird gleich der Name des Volkes.
 
 **Für Fortgeschrittene**
 
 - **„Sie essen nicht“ oder „sie sollen nicht essen“?** (lo jochelu, לֹא־יֹאכְלוּ): Das Imperfekt kann beides heißen. Joüon (S. 338) und Merwe (S. 162) sehen darin eine Gewohnheit, die bis heute besteht. **Davon hängt ab, ob der Vers einen Brauch beschreibt oder ein Verbot ausspricht.** Die Mischna behandelt es als Verbot (Chullin 7).
+- **Übersetzungen:** „Sie *essen* nicht“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Sie *sollen* nicht essen“: Hirsch.
 - **„Denn *er* berührte“:** Das Subjekt bleibt auch am Schluss ungenannt.
 
 Schlagworte: Imperfekt · Halacha · Übersetzungsfrage

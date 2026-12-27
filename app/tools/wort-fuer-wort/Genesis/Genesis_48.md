@@ -74,7 +74,7 @@ Schlagworte: Wortstellung · Familienrecht
 **Für Fortgeschrittene**
 
 - **Einzahl mit Mehrzahl:** *Moledet* ist ein Sammelwort, das Verb „sie werden sein“ (jihju, יִהְיוּ) steht in der Mehrzahl.
-- **„Gezeugt hast“ oder „zeugen wirst“?** (holadta, הוֹלַדְתָּ): Perfekt. Waltke übersetzt es als Vergangenheit (S. 109). Raschi zur Stelle versteht: „falls du noch zeugen wirst“. **Davon hängt ab, ob es weitere Kinder Josefs schon gibt.** Genannt werden keine.
+- **„Gezeugt hast“ oder „zeugen wirst“?** (holadta, הוֹלַדְתָּ): Perfekt. Waltke übersetzt es als Vergangenheit (S. 109). Raschi zur Stelle versteht: „falls du noch zeugen wirst“. Alter lässt die Zukunft sprachlich nicht gelten, auch Sarna liest Vergangenheit. **Davon hängt ab, ob es weitere Kinder Josefs schon gibt.** Genannt werden keine.
 - **Übersetzungen:** Vergangenheit: Zunz-Bibel, Goldschmidt. Zukunft oder offen: Mendelssohn, Philippson, Buber-Rosenzweig. Bei Hirsch („erzeugt“) ist beides möglich.
 - **„Nach dem Namen ihrer Brüder“:** Sie erben unter Efrajim und Menasche und bilden keinen eigenen Stamm.
 
@@ -297,7 +297,7 @@ Schlagworte: Partizip
 
 **Für Fortgeschrittene**
 
-- **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken“. HALOT hält auch das wörtliche „Schulter, Schulterstück“ für möglich. Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
+- **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken“. HALOT hält auch das wörtliche „Schulter, Schulterstück“ für möglich. Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. Sarna sieht für „Anteil“ keinen sprachlichen Beleg und denkt an ein Wortspiel mit der Stadt. Luzzatto hält dagegen: „*Ein* Schechem“ passt nicht zu einer Stadt. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
 - **Übersetzungen:** „Ein Teil mehr“: Mendelssohn, Philippson, Goldschmidt. „Einmütig“: Zunz-Bibel, nach dem Bild „mit *einer* Schulter“ wie in Zefanja 3,9. „Die Würde des *einen*“ über den Brüdern: Hirsch. Buber-Rosenzweig verbinden Bild und Sinn: „schulterhoch, ein Teil“. Die Stadt nennt keine der sechs.
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.

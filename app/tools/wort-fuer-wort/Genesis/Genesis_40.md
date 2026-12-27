@@ -36,7 +36,8 @@
 
 **Für Anfänger**
 
-- **„Einige Zeit“** (jamim, יָמִים): Wörtlich „Tage“. Das Wort kann eine unbestimmte Zeit meinen (Gesenius-Wörterbuch).
+- **„Einige Zeit“** (jamim, יָמִים): Wörtlich „Tage“. Das Wort kann eine unbestimmte Zeit meinen.
+- **Übersetzungen:** Unbestimmt „eine Zeitlang“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („manche Tage“). „Ein ganzes Jahr“: Mendelssohn, ebenso Raschi zur Stelle („zwölf Monate“). HALOT schwankt zwischen „einige Zeit“ und einer Frist von etwa vier Monaten.
 
 **Für Fortgeschrittene**
 
@@ -65,7 +66,8 @@ Schlagworte: Seltene Wörter · Status constructus
 
 **Für Fortgeschrittene**
 
-- **„Verstimmt“** (soafim, זֹעֲפִים): Von זעף, sonst „zürnen“. Hier meint es das mürrische oder bedrückte Aussehen (Gesenius-Wörterbuch). In Daniel 1,10 beschreibt es abgemagerte Gesichter.
+- **„Verstimmt“** (soafim, זֹעֲפִים): Von זעף. Meist denkt man an das Verb „zürnen“: Dann sehen die beiden mürrisch aus. HALOT trennt davon ein zweites Verb, das zu einem arabischen Wort für „schwach sein“ gehört: Dann sehen sie elend aus. Die Masora merkt an, dass die Form zweimal vorkommt (Vatikan, hebr. Hs. 14). Die andere Stelle ist Daniel 1,10. Dort geht es um schmale, schlecht genährte Gesichter.
+- **Übersetzungen:** Ärger: Goldschmidt („verdrießlich“), Buber-Rosenzweig („verdrossen“). Schrecken oder Kummer: Mendelssohn („bestürzt“), Zunz-Bibel und Philippson („verstört“), Hirsch („betrübt“).
 - **Josefs Blick:** „Er sah … und siehe“: Der Leser sieht die beiden mit Josefs Augen.
 
 ## Genesis 40,7
@@ -110,13 +112,15 @@ Schlagworte: Stil
 **Für Anfänger**
 
 - **„Ranken“** (sarigim, שָׂרִיגִם): Nur hier, in Vers 12 und in Joel 1,7.
-- **„Trauben“ und „Beeren“** (aschkelot, anawim, אַשְׁכְּלֹתֶיהָ, עֲנָבִים): *Eschkol* ist die ganze Traube, *enaw* die Beere.
+- **„Trauben“ und „Beeren“** (aschkelot, anawim, אַשְׁכְּלֹתֶיהָ, עֲנָבִים): *Eschkol* ist die Traube, *enaw* die einzelne Beere.
 
 **Für Fortgeschrittene**
 
-- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): *Ke-* mit Partizip, wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“.
+- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): *Ke-* mit Partizip, wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“. So Raschi zur Stelle und Mendelssohn („als wenn er grünte“).
 - **Ohne „und“:** „Seine Blüte ging auf, seine Trauben brachten Beeren zur Reife“ (alta, hiwschilu, עָלְתָה, הִבְשִׁילוּ). Im Traum geschieht in einem Augenblick, was sonst Monate braucht.
-- **„Seine Blüte“** (nizzah, נִצָּהּ): Die Endung ist auffällig kurz. Von *nizza* erwartet man *nizzatah*. Gesenius führt die Form als zweifelhaften Fall an (§ 91e).
+- **„Seine Blüte“** (nizzah, נִצָּהּ): Die Endung ist auffällig kurz. Von *nizza* erwartet man *nizzatah*. Gesenius führt die Form als zweifelhaften Fall an (§ 91e). HALOT nimmt ein kürzeres Wort an, *nez*. Dann ist die Endung ganz regelmäßig. Die Masora schützt den Punkt im He, der „ihre“ anzeigt: „Einmalig mit Mappik“ (Vatikan, hebr. Hs. 14). In Jesaja 18,5 steht dasselbe Wort ohne ihn: „eine Blüte“.
+- **Stiel oder Traube?** (aschkelot, אַשְׁכְּלֹתֶיהָ): Nach HALOT meint *eschkol* zuerst den Stiel, an dem die Beeren wachsen, und erst dann die ganze Traube. Hier sei der Stiel gemeint.
+- **Übersetzungen:** Der Stiel: Philippson („Rebenkämme“), Goldschmidt („Kämme“). Die Traube: Mendelssohn, Hirsch, Buber-Rosenzweig.
 
 Schlagworte: Seltene Wörter · Stil
 
@@ -154,7 +158,8 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Der Pharao wird deinen Kopf *erheben*“** (jissa … et roschecha, יִשָּׂא … אֶת־רֹאשֶׁךָ): „Den Kopf jemandes erheben“ heißt „ihn wieder zu Ehren bringen“ (Gesenius-Wörterbuch). In 2 Könige 25,27 wird damit ein König aus dem Gefängnis entlassen. **Vers 19 beginnt mit denselben Worten und meint das Gegenteil.**
+- **„Der Pharao wird deinen Kopf *erheben*“** (jissa … et roschecha, יִשָּׂא … אֶת־רֹאשֶׁךָ): „Den Kopf jemandes erheben“ heißt „ihn wieder in Gnaden annehmen“. HALOT denkt an die Zeit nach einem Freispruch. In 2 Könige 25,27 wird damit ein König aus dem Gefängnis entlassen. **Vers 19 beginnt mit denselben Worten und meint das Gegenteil.**
+- **Übersetzungen:** Das Bild bleibt stehen: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („erhöht“). „Er wird deiner *gedenken*“: Targum Onkelos, ebenso die Peschitta. „Er wird dich *mitzählen*“: Hirsch. Auch in Numeri 1,2 heißt „den Kopf erheben“ zählen.
 - **„Nach der früheren Ordnung“** (ka-mischpat ha-rischon, כַּמִּשְׁפָּט הָרִאשׁוֹן): *Mischpat*, sonst „Recht, Urteil“, heißt hier „Brauch“.
 
 Schlagworte: Wortspiel
@@ -168,7 +173,8 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Nur gedenke meiner bei dir“** (ki im sechartani, כִּי אִם־זְכַרְתַּנִי): Ein Perfekt, wo man eine Bitte erwartet. Das Gesenius-Wörterbuch versteht „nur“ mit einem Wunsch. Gesenius denkt an ein Perfekt der Zuversicht: „Du wirst doch gewiss …“ (Gesenius § 106p). Joüon nennt die Form schwierig (S. 337).
+- **„Nur gedenke meiner bei dir“** (ki im sechartani, כִּי אִם־זְכַרְתַּנִי): Ein Perfekt, wo man eine Bitte erwartet. *Ki im* hebt hier hervor: „nur“ oder „aber“. Gesenius denkt an ein Perfekt der Zuversicht: „Du wirst doch gewiss …“ (Gesenius § 106p). Joüon nennt die Form schwierig (S. 337).
+- **Übersetzungen:** Eine Bitte: Goldschmidt („Aber gedenke mein“), Buber-Rosenzweig („Mögest du“). Eine Bedingung, „wenn du meiner gedenkst, so tu …“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
 - **„Und tu doch“** (we-asita na, וְעָשִׂיתָ־נָּא): „Doch“ (na) macht aus der Aussage eine Bitte. Josef bittet um *chesed*, die Güte, die ihm in 39,21 der EWIGE gab.
 
 Schlagworte: Perfekt · Übersetzungsfrage
@@ -184,7 +190,7 @@ Schlagworte: Perfekt · Übersetzungsfrage
 
 - **Eine einmalige Form:** *Gunnow* ist der einzige Infinitivus absolutus im Pual, dem Passiv zum Piel (Joüon S. 153, vgl. Gesenius § 52r).
 - **„Nichts habe ich getan, *dass* sie mich …“** (ki samu, כִּי־שָׂמוּ): *Ki* nennt nach einer Verneinung die Folge: nichts, wofür man mich einsperren müsste (Joüon S. 598, Waltke S. 639).
-- **„Land der Hebräer“** (erez ha-iwrim, אֶרֶץ הָעִבְרִים): „Hebräer“ sagt man vor allem im Gespräch mit Fremden (Gesenius-Wörterbuch).
+- **„Land der Hebräer“** (erez ha-iwrim, אֶרֶץ הָעִבְרִים): „Hebräer“ sagt man im Tanach vor allem im Gespräch mit Fremden. So reden auch Mosche und Aharon in Exodus 5,3 vor dem Pharao.
 
 Schlagworte: Infinitivus absolutus · Leitwort
 
@@ -192,13 +198,14 @@ Schlagworte: Infinitivus absolutus · Leitwort
 
 **Für Anfänger**
 
-- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen. Der Bäcker hofft auf eine ebenso günstige Deutung.
+- **„Dass er gut gedeutet hatte“** (ki tow patar, כִּי טוֹב פָּתָר): „Gut“ kann „zutreffend“ oder „günstig“ heißen. Für „günstig“ sind HALOT und Buber-Rosenzweig („zum Guten“). Der Bäcker hofft auf eine ebenso günstige Deutung.
 - **„Körbe“** (salle, סַלֵּי): Mehrzahl von *sal*.
 
 **Für Fortgeschrittene**
 
 - **„Auch *ich*, in meinem Traum“** (af ani, אַף־אֲנִי): „Ich“ steht frei am Anfang, und der Satz geht mit „und siehe“ anders weiter (Joüon S. 552, Waltke S. 301). Der Bäcker schließt sich eilig an.
-- **Unsicheres Wort** (chori, חֹרִי): Es steht nur hier. Meist leitet man es von „weiß“ ab: „Weißgebäck“. Das Gesenius-Wörterbuch übersetzt „Gebäck“ und nennt auch eine andere Herleitung.
+- **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. HALOT vergleicht ein arabisches Wort für weißes Mehl. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
+- **Übersetzungen:** Der Inhalt, weißes Brot: Zunz-Bibel, Philippson („Semmelkörbe“), Goldschmidt, Buber-Rosenzweig. Der Korb: Mendelssohn („geflochtene“), Hirsch („von vornehmem Ansehen“).
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -227,11 +234,12 @@ Schlagworte: Wiederholung
 **Für Anfänger**
 
 - **„Er wird dich hängen“** (wetala, וְתָלָה): Von תלה.
-- **„An ein Holz“** (al ez, עַל־עֵץ): *Ez* heißt „Baum“ und „Holz“, hier wohl „Pfahl“.
+- **„An ein Holz“** (al ez, עַל־עֵץ): *Ez* heißt „Baum“ und „Holz“.
+- **Übersetzungen:** Ein „Baum“: Zunz-Bibel, Philippson, Hirsch. Ein „Galgen“: Mendelssohn, Goldschmidt, ebenso HALOT. „Ans Holz“: Buber-Rosenzweig.
 
 **Für Fortgeschrittene**
 
-- **„Er wird deinen Kopf erheben, *von dir herab*“** (me-alecha, מֵעָלֶיךָ): Bis „deinen Kopf“ stimmt der Satz mit Vers 13 überein. Erst das eine Wort „von dir weg“ macht aus der Ehrung eine Hinrichtung. *Nasa* heißt „erheben“ und auch „wegnehmen“. Das Gesenius-Wörterbuch nennt es ein Wortspiel.
+- **„Er wird deinen Kopf erheben, *von dir herab*“** (me-alecha, מֵעָלֶיךָ): Bis „deinen Kopf“ stimmt der Satz mit Vers 13 überein. Erst das eine Wort „von dir weg“ macht aus der Ehrung eine Hinrichtung. *Nasa* heißt „erheben“ und auch „wegnehmen“. Das Wortspiel hört Buber-Rosenzweig mit: „erhöht“ steht dort in beiden Versen.
 - **„Von dir herab“ zweimal:** Zuerst wird der Kopf „von dir“ genommen, am Ende fressen die Vögel das Fleisch „von dir“.
 
 Schlagworte: Wortspiel
@@ -245,8 +253,8 @@ Schlagworte: Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Den Pharao“ nach einem Passiv** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): *Hulledet* ist ein Infinitiv Hofal von „gebären“ (Gesenius § 69w, Waltke S. 448). Der Geborene steht trotzdem mit dem Objektzeichen *et*.
-- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen: Er zog beide zur Rechenschaft oder gedachte ihrer. Erst die Verse 21 und 22 trennen die Schicksale.
+- **„Den Pharao“ nach einem Passiv** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): *Hulledet* ist ein Infinitiv Hofal von „gebären“ (Gesenius § 69w, Waltke S. 448). Der Geborene steht trotzdem mit dem Objektzeichen *et*. Die Masora zählt die Form dreimal (London, Add. Ms. 15282). Die beiden anderen Stellen sind Ezechiel 16,4 und 16,5. Dort ist es der „Tag der Geburt“ Jeruschalajims.
+- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
 
 Schlagworte: Wortspiel · Passiv
 
@@ -258,7 +266,7 @@ Schlagworte: Wortspiel · Passiv
 
 **Für Fortgeschrittene**
 
-- **„In sein Schenkenamt“** (al maschkehu, עַל־מַשְׁקֵהוּ): In Vers 13 bedeutete dieselbe Form „sein *Mundschenk*“. Hier ist die Aufgabe gemeint, die Versorgung mit Getränken (Gesenius-Wörterbuch).
+- **„In sein Schenkenamt“** (al maschkehu, עַל־מַשְׁקֵהוּ): In Vers 13 bedeutete dieselbe Form „sein *Mundschenk*“. Hier ist die Aufgabe gemeint, das Amt des Mundschenks.
 - **Der Traum wird wahr:** „Er gab den Becher auf die Handfläche des Pharao“ wiederholt fast wörtlich Vers 11.
 
 ## Genesis 40,22

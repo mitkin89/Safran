@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Im Anfang“** (bereschit, בְּרֵאשִׁית): „in“ (בְּ) und „Anfang“ (רֵאשִׁית), verwandt mit „Kopf“ (rosch, רֹאשׁ).
-- **„Er schuf“** (bara, בָּרָא): In dieser einfachen Form (Kal) sagt der Tanach es nur von Gott (Gesenius-Wörterbuch). Menschen „machen“ oder „bauen“.
+- **„Er schuf“** (bara, בָּרָא): In dieser einfachen Form (Kal) sagt der Tanach es nur von Gott. Menschen „machen“ oder „bauen“.
 - **„Gott“** (elohim, אֱלֹהִים): Der Form nach Mehrzahl. Das Verb steht aber in der Einzahl: „er schuf“ (siehe Karte „Mehrzahlform für einen“).
 - **„Et“** (אֵת): Zeigt an, wen oder was die Handlung trifft. Es wird nicht übersetzt (siehe Karte „Das Objektzeichen et“).
 
@@ -13,6 +13,8 @@
   - *Als ganzer Satz:* „Im Anfang schuf Gott …“. Feste Zeitangaben kommen oft ohne Artikel aus (Joüon § 137k).
   - *Als Verbindung:* „Am Anfang von Gottes Schaffen …“. Dann hängt der Satz an „Anfang“ und die Hauptaussage kommt später (Joüon § 129p). Joüon weist darauf hin, dass schon Raschi so liest und Hosea 1,2 vergleicht.
   - *Was die Form entscheidet:* Beide Lesungen sind möglich. **Davon hängt ab, ob Vers 1 ein eigener Satz ist oder zu Vers 2 oder 3 hinführt.**
+- **Übersetzungen:** Alle sechs deutschen Übersetzer machen einen eigenen Satz daraus. HALOT nennt beide Lesungen.
+- **Fünfmal im Tanach:** So oft zählt die Masora *bereschit* (London, Add. Ms. 15282). Die vier anderen Stellen stehen in Jeremia, zum Beispiel 27,1. Immer folgt dort ein Nomen: „am Anfang *der Regierung* des …“. Damit begründet Raschi seine Lesung: *Reschit* sei stets mit dem nächsten Wort verbunden.
 - **Zeitangabe zuerst:** Dass „Im Anfang“ vor dem Verb steht, ist bei Zeitangaben mit Präposition gewöhnlich (Gesenius § 142g).
 - **Einfaches Perfekt:** „Er schuf“ stellt ein vergangenes Ereignis fest, nichts weiter (Joüon § 112c).
 
@@ -23,15 +25,17 @@ Schlagworte: Artikel · Satzbau · Raschi
 **Für Anfänger**
 
 - **„Wüst und leer“** (tohu wa-wohu, תֹהוּ וָבֹהוּ): *Bohu* steht im Tanach nur dreimal, immer zusammen mit *tohu* (noch Jesaja 34,11 und Jeremia 4,23).
+- **Übersetzungen:** *Leere* und *Öde*: Targum Onkelos, Zunz-Bibel, Goldschmidt, ähnlich HALOT. *Unordnung*: Mendelssohn („unförmlich und vermischt“), Hirsch („unklar und ungeschieden“), Buber-Rosenzweig („Irrsal und Wirrsal“). Beides: Philippson („wüst und wirre“).
 - **„Urflut“** (tehom, תְּהוֹם): Die Wassertiefe. Das Wort hat hier keinen Artikel, wie ein Name.
 - **„Über“** (al pne, עַל־פְּנֵי): Wörtlich „auf dem Gesicht von“, also „auf der Oberfläche“.
 
 **Für Fortgeschrittene**
 
 - **Der Satz erzählt nicht, er beschreibt:** Zuerst kommt „die Erde“, dann das Verb. So führt das Hebräische einen Zustand ein (Waltke S. 129). „War“ (הָיְתָה) legt nur fest, dass es um die Vergangenheit geht (Gesenius § 141i, Joüon § 154m).
-- **„Schwebend“** (merachefet, מְרַחֶפֶת): Partizip, also ein andauerndes Geschehen. Im Piel gibt es das Verb nur noch in Deuteronomium 32,11, vom Adler über seinen Jungen. Danach verstehen viele „schweben“, andere nach dem Syrischen „brüten“ (Gesenius-Wörterbuch).
-- **„Ruach“** (רוּחַ): Heißt „Wind“ und „Geist“. Die Grammatik lässt beides zu.
-- **„Tehom“ ohne Artikel:** Gesenius zählt das Wort zu den alten Ausdrücken, die wie Eigennamen behandelt werden (§ 125g). Verwandt ist akkadisch *tiamtu*, „Meer“ (Gesenius-Wörterbuch).
+- **„Schwebend“** (merachefet, מְרַחֶפֶת): Partizip, also ein andauerndes Geschehen. Im Piel gibt es das Verb nur noch in Deuteronomium 32,11, vom Adler über seinen Jungen. Danach verstehen viele „schweben“, andere nach dem Syrischen „brüten“. HALOT zieht hier „schweben“ vor. Raschi zur Stelle denkt an eine Taube über dem Nest.
+- **„Ruach“** (רוּחַ): Heißt „Wind“ und „Geist“. Die Grammatik lässt beides zu. HALOT führt „Geist Gottes“ an, erwägt aber auch „ein gewaltiger Wind“. „Gott“ würde dann nur steigern.
+- **Übersetzungen:** „Geist“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Odem“: Hirsch. „Braus“: Buber-Rosenzweig. Targum Onkelos sagt „*wehend*“ und denkt so eher an einen Wind, der von Gott kommt.
+- **„Tehom“ ohne Artikel:** Gesenius zählt das Wort zu den alten Ausdrücken, die wie Eigennamen behandelt werden (§ 125g). Verwandt ist akkadisch *tiamtu*, „Meer“. Die Masora zählt „Fläche der *tehom*“ zweimal (Vatikan, Urb. hebr. 1). Die zweite Stelle, Sprüche 8,27, erzählt ebenfalls von der Schöpfung.
 - **„Und“ mit langem a** (wa-wohu, וָבֹהוּ): So klingt „und“ gern bei Wortpaaren, wenn die Betonung direkt folgt (Gesenius § 104g, Joüon § 104d).
 
 Schlagworte: Satzbau · Seltene Wörter · Sprachvergleich
@@ -60,7 +64,7 @@ Schlagworte: Satzbau · Seltene Wörter · Sprachvergleich
 
 - **„Gott sah das Licht, dass es gut war“:** Zuerst wird das Licht genannt, dann, was daran gesehen wird. Das Deutsche zieht beides zusammen: „Gott sah, dass das Licht gut war“ (Joüon § 157d, § 177i).
 - **Warum jetzt „*das* Licht“?** In Vers 3 hieß es noch „Licht“. Beim zweiten Mal ist es bekannt und bekommt den Artikel (Gesenius § 126d).
-- **„Er schied“** (wajjawdel, וַיַּבְדֵּל): Hifil mit kurzem e. In der Erzählform verkürzt sich das lange i (Gesenius § 53n).
+- **„Er schied“** (wajawdel, וַיַּבְדֵּל): Hifil mit kurzem e. In der Erzählform verkürzt sich das lange i (Gesenius § 53n).
 - **„Gut“** steht siebenmal im Kapitel: V. 4, 10, 12, 18, 21, 25 und, gesteigert, 31.
 
 ## Genesis 1,5
@@ -75,7 +79,7 @@ Schlagworte: Satzbau · Seltene Wörter · Sprachvergleich
 
 - **Wechsel der Form:** „Er nannte (Wajjiqtol) das Licht …, und die Finsternis nannte er (Perfekt) …“. Sobald ein Wort zwischen „und“ und Verb steht, wird aus der Erzählform das Perfekt (Gesenius § 111c, Merwe S. 156).
 - **Was das bedeutet:** Die zweite Handlung folgt nicht auf die erste, sie steht ihr gegenüber: Licht und Finsternis, Tag und Nacht (Joüon § 118f).
-- **„Tag eins“:** Waltke versteht es als „der erste Tag“ und bemerkt, dass dieses Muster sonst nirgends vorkommt. Schon in Vers 8 folgt die Ordnungszahl (S. 274).
+- **„Tag eins“:** Waltke versteht es als „der erste Tag“ und bemerkt, dass dieses Muster sonst nirgends vorkommt. Schon in Vers 8 folgt die Ordnungszahl (S. 274). Raschi zur Stelle fragt, warum nicht „erster“ dasteht. Seine Antwort: Gott war an diesem Tag noch der *Eine*, allein in seiner Welt.
 - **Betonung verschoben:** In *kara lajla* (קָרָא לָיְלָה) rückt der Ton nach vorn, damit nicht zwei betonte Silben zusammenstoßen (Gesenius § 29e).
 
 Schlagworte: Wajjiqtol · Zahlwörter · Betonung
@@ -85,13 +89,14 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung
 **Für Anfänger**
 
 - **„Wölbung“** (rakia, רָקִיעַ): Von einem Verb für „breitschlagen, ausbreiten“ (רקע). Es steht siebzehnmal im Tanach, neunmal davon in diesem Kapitel.
+- **Übersetzungen:** Eine *Ausdehnung*: Mendelssohn, Zunz-Bibel, Philippson. Eine *Wölbung*: Hirsch, Buber-Rosenzweig („Gewölb“). Etwas *Festes*: Goldschmidt („Veste“), wie schon die Septuaginta. HALOT verbindet beides: eine feste Kuppel, wie aus Metall gehämmert.
 - **„Inmitten“** (betoch, בְּתוֹךְ): „In der Mitte von“.
 
 **Für Fortgeschrittene**
 
 - **„Sie sei scheidend“** (wihi mawdil, וִיהִי מַבְדִּיל): Jussiv von „sein“ und Partizip. Gemeint ist etwas Dauerndes: Sie soll getrennt *halten* (Joüon § 121e, Waltke S. 629).
 - **Zwei Arten „zwischen“:** In V. 4 „zwischen … und zwischen“, hier „zwischen Wasser *zu* Wasser“ (ben majim la-majim, בֵּין מַיִם לָמָיִם). Vgl. Waltke S. 212.
-- **„La-“ mit langem a:** Das ist kein Artikel. Die Präposition bekommt den vollen Vokal, weil die Betonung direkt folgt (Gesenius § 102h, Joüon § 103c).
+- **„La-“ mit langem a:** Das ist kein Artikel. Die Präposition bekommt den vollen Vokal, weil die Betonung direkt folgt (Gesenius § 102h, Joüon § 103c). Die Masora nennt diese Form „einmalig“ und stellt ihr *lemajim* gegenüber (Kopenhagen, Cod. hebr. 11). Das steht in Josua 7,5: Das Herz des Volkes „wurde *zu Wasser*“.
 
 ## Genesis 1,7
 
@@ -114,6 +119,8 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung
 **Für Fortgeschrittene**
 
 - **„Ein zweiter Tag“** (jom scheni, יוֹם שֵׁנִי): Ohne Artikel, also genau genommen „*ein* zweiter Tag“. So auch der dritte bis fünfte. Erst der sechste hat den Artikel (Gesenius § 126w, Waltke S. 274; siehe V. 31).
+- **Übersetzungen:** „*Der* zweite“: Mendelssohn, Zunz-Bibel. „*Ein* zweiter“: Philippson, Hirsch, Goldschmidt. Ganz ohne Artikel: Buber-Rosenzweig.
+- **Kein „gut“ am zweiten Tag:** Die Septuaginta ergänzt den Satz „Gott sah, dass es gut war“. Raschi zu Vers 7 erklärt die Lücke: Die Arbeit am Wasser wird erst am dritten Tag fertig. Darum steht dort zweimal „gut“ (V. 10 und 12).
 
 ## Genesis 1,9
 
@@ -126,6 +133,7 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung
 
 - **„Und es werde sichtbar“** (we-tera'e, וְתֵרָאֶה): Hier wäre die Kurzform *tera* zu erwarten. Vor einer Sprechpause steht aber oft die volle Form, obwohl ein Wunsch gemeint ist (Joüon § 114g Anm., Waltke S. 566).
 - **Derselbe Wunsch in zwei Formen:** Dass „es sammle sich“ ein Wunsch ist, zeigt nur der Zusammenhang. Die Form könnte auch „es wird sich sammeln“ heißen (vgl. Merwe S. 164).
+- **„Ort“ oder „Ansammlung“?** (makom, מָקוֹם): Die Septuaginta hat „an *eine Ansammlung*“. Sie las *mikwe* (מקוה), das Wort aus Vers 10. Die beiden Wörter unterscheiden sich nur im letzten Buchstaben.
 
 ## Genesis 1,10
 
@@ -148,7 +156,7 @@ Schlagworte: Wajjiqtol · Zahlwörter · Betonung
 **Für Fortgeschrittene**
 
 - **Ein Objekt, das erst entsteht:** Das Grün wird nicht behandelt, sondern hervorgebracht (Joüon § 125p, Waltke S. 166, vgl. Gesenius § 117r).
-- **Zwei oder drei Gruppen?** Die Akzente trennen „Grün“ von dem, was folgt. Dann ist „Grün“ der Oberbegriff, und „Kraut“ und „Bäume“ sind seine Arten. Ohne diese Pause wären es drei Dinge nebeneinander.
+- **Zwei oder drei Gruppen?** Die Akzente trennen „Grün“ von dem, was folgt. Dann ist „Grün“ der Oberbegriff, und „Kraut“ und „Bäume“ sind seine Arten. Ohne diese Pause wären es drei Dinge nebeneinander. Der samaritanische Text, die Septuaginta und die Peschitta haben „*und* Fruchtbaum“. HALOT zählt drei Gruppen und nennt „Oberbegriff“ als Gegenmeinung. Raschi zur Stelle unterscheidet so: *Desche* ist die grüne Decke der Erde, *essew* die einzelne Pflanze.
 - **„Fruchtbäume“** (ez pri, עֵץ פְּרִי): Wörtlich „Baum von Frucht“. Die Einzahl meint die ganze Gattung (vgl. Waltke S. 114).
 - **„Dessen Same in ihm ist“** (ascher saro-wo, אֲשֶׁר זַרְעוֹ־בוֹ): Nach „ascher“ steht gewöhnlich zuerst das Subjekt, dann die Aussage (Joüon § 154f).
 
@@ -183,6 +191,7 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 - **„Es *sei* Leuchten“:** Das Verb steht in der Einzahl, das Subjekt in der Mehrzahl. Das ist möglich, weil das Verb zuerst kommt (Gesenius § 145o). Sobald das Subjekt genannt ist, folgt die Mehrzahl: „und sie *seien*“ (we-haju, וְהָיוּ; § 145s).
 - **Perfekt mit Zukunftssinn:** „We-haju“ setzt den Wunsch fort. Nach einem Jussiv hat das Perfekt mit „und“ denselben Sinn (Gesenius § 112q, Waltke S. 530).
 - **Eine Vierergruppe, die dreiteilig gebaut ist:** *zu* Zeichen, *zu* Festzeiten, *zu* Tagen und Jahren. Vor „Jahren“ fehlt das „zu“, Tage und Jahre gehören also zusammen.
+- **Übersetzungen:** Mendelssohn verbindet anders: „Zeichen *für* Zeiten, Tage und Jahre“. Zunz-Bibel, Philippson, Hirsch und Goldschmidt trennen „Zeichen“ und „Zeiten“. „*Fest*zeiten“ sagt nur Hirsch, ebenso versteht es Raschi zur Stelle.
 
 ## Genesis 1,15
 
@@ -194,7 +203,7 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 
 **Für Anfänger**
 
-- **„Das größere, das kleinere Licht“** (ha-maor ha-gadol, ha-maor ha-katon): Wörtlich „das große“ und „das kleine“. Das Hebräische hat keine eigene Form für den Vergleich.
+- **„Das größere, das kleinere Licht“** (ha-maor ha-gadol, ha-maor ha-katon): Wörtlich „das große“ und „das kleine“. Das Hebräische hat keine eigene Form für den Vergleich. Raschi zur Stelle erklärt, warum zuerst *beide* „groß“ heißen: Sie wurden gleich geschaffen, dann wurde der Mond verkleinert.
 - **„Die Sterne“** (ha-kochawim, הַכּוֹכָבִים): Mit Artikel, weil alle gemeint sind (Joüon S. 477).
 
 **Für Fortgeschrittene**
@@ -242,12 +251,14 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 **Für Anfänger**
 
 - **„Er schuf“** (wajiwra, וַיִּבְרָא): Zum ersten Mal seit Vers 1 wieder dieses Verb.
-- **„Seeungeheuer“** (tanninim, תַּנִּינִם): Das Wort bezeichnet große Seetiere, an anderen Stellen auch Schlangen und Drachen (Gesenius-Wörterbuch).
+- **„Seeungeheuer“** (tanninim, תַּנִּינִם): Das Wort bezeichnet große Seetiere, an anderen Stellen auch Schlangen und Drachen.
+- **Übersetzungen:** Gewöhnliche Tiere: Zunz-Bibel, Philippson, Goldschmidt, Hirsch („Fischgeschlechter“). Ungeheuer: Mendelssohn („Meerungeheuer“), Buber-Rosenzweig („Ungetüme“), HALOT.
 
 **Für Fortgeschrittene**
 
 - **„*Jedes* lebende Wesen“:** *Nefesch* hat keinen Artikel, das Adjektiv schon (כָּל־נֶפֶשׁ הַחַיָּה). Das ist nach „alle, jedes“ (kol, כֹּל) möglich, weil „jedes“ das Nomen schon halb bestimmt (Joüon § 138d). Darum steht auch „et“ davor (§ 125h).
 - **Kurz geschrieben:** *le-minehem* (לְמִינֵהֶם) steht ohne Jod. Das Wort kann trotzdem Mehrzahl sein: „nach ihren Arten“ (Gesenius § 91k).
+- **Ungeheuer als Geschöpf:** In Jesaja 51,9 ist der *Tannin* ein Gegner, den Gott durchbohrt. Hier hat Gott ihn selbst geschaffen.
 
 ## Genesis 1,22
 
@@ -274,7 +285,7 @@ Schlagworte: Wortspiel · Akzente · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Wild der Erde“** (chajto-erez, חַיְתוֹ־אֶרֶץ): Die Endung *-o* bedeutet hier nicht „sein“. Sie ist eine altertümliche Endung bei eng verbundenen Nomen und klingt gehoben. In Vers 25 steht die gewöhnliche Form (chajat ha-arez, חַיַּת הָאָרֶץ; Gesenius § 90o, vgl. Joüon § 93r).
+- **„Wild der Erde“** (chajto-erez, חַיְתוֹ־אֶרֶץ): Die Endung *-o* bedeutet hier nicht „sein“. Sie ist eine altertümliche Endung bei eng verbundenen Nomen und klingt gehoben. Die Masora verweist auf Psalm 79,2 (Berlin, Ms. or. quart. 9). Dort steht „Wild der Erde“ noch einmal mit dieser Endung. In Vers 25 steht die gewöhnliche Form (chajat ha-arez, חַיַּת הָאָרֶץ; Gesenius § 90o, vgl. Joüon § 93r).
 
 Schlagworte: Alte Formen · Stil
 
@@ -292,18 +303,20 @@ Schlagworte: Alte Formen · Stil
 
 **Für Anfänger**
 
-- **„Mensch“** (adam, אָדָם): Hier kein Name. Das Wort meint die Gattung (Gesenius-Wörterbuch). Deshalb folgt die Mehrzahl: „*sie* sollen herrschen“.
+- **„Mensch“** (adam, אָדָם): Hier kein Name. Das Wort meint die Gattung. Deshalb folgt die Mehrzahl: „*sie* sollen herrschen“.
 - **„Bild“** (zelem, צֶלֶם) und **„Ähnlichkeit“** (demut, דְּמוּת): *Zelem* kann sonst auch ein Standbild sein. *Demut* kommt von „gleichen“ (דמה).
 
 **Für Fortgeschrittene**
 
 - **„*Lasst uns* einen Menschen machen“** (naase, נַעֲשֶׂה): Wer ist „uns“?
   - Joüon und Gesenius: Gott berät sich mit sich selbst (Joüon § 114e, Gesenius § 124g Anm.).
-  - Gesenius nennt daneben die Deutung, dass die Engel eingeschlossen sind.
+  - Gesenius nennt daneben die Deutung, dass die Engel eingeschlossen sind. So Raschi zur Stelle: Gott berät sich mit ihnen aus Bescheidenheit.
   - Ein „Wir“ der Majestät wie bei Königen kennt das Hebräische nach Joüon nicht (§ 114e Anm.).
-  - **In Vers 27 steht die Einzahl:** „*er* schuf … in *seinem* Bild“. Mehrere Schöpfer lassen sich aus der Form nicht ablesen.
-- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h).
+  - **In Vers 27 steht die Einzahl:** „*er* schuf … in *seinem* Bild“. Mehrere Schöpfer lassen sich aus der Form nicht ablesen. Darauf weist auch Raschi hin.
+- **„*In* unserem Bild“ oder „*als* unser Bild“?** Waltke übersetzt „in“ (S. 203), Merwe „als“ (S. 342). Im ersten Fall ist das Bild das Muster, im zweiten *ist* der Mensch das Bild. Die Präposition *be-* lässt beides zu. Gesenius denkt an das Muster (§ 119h). Alle sechs deutschen Übersetzer sagen „in“. Hirsch versteht *zelem* dabei als „Hülle“ (siehe auch V. 27).
 - **„Und sie sollen herrschen“** (we-jirdu, וְיִרְדּוּ): Ein Wunsch nach einem Wunsch. Waltke übersetzt „und sie sollen herrschen“ (S. 654). Nach einer Absicht kann eine solche Form auch den Zweck angeben: „*damit* sie herrschen“.
+- **Übersetzungen:** „*Damit* sie herrschen“: Mendelssohn, Goldschmidt. „Sie *sollen* herrschen“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig.
+- **„Über die ganze Erde“** mitten unter den Tieren fällt auf. Die Peschitta hat dafür „über alle *Tiere* der Erde“.
 
 Schlagworte: Plural · Präposition be- · Übersetzungsfrage
 
@@ -319,6 +332,7 @@ Schlagworte: Plural · Präposition be- · Übersetzungsfrage
 - **Erst „ihn“, dann „sie“:** *oto* (אֹתוֹ) ist Einzahl, *otam* (אֹתָם) Mehrzahl. Die Einzahl nimmt „der Mensch“ auf, die Mehrzahl Mann und Frau.
 - **Warum steht „otam“ in der männlichen Form?** Sind beide Geschlechter gemeint, wählt das Hebräische die männliche Form (Joüon § 149b, Merwe S. 208, Waltke S. 108).
 - **Gekreuzt gebaut:** „Gott schuf den Menschen in seinem Bild, im Bild Gottes schuf er ihn.“ Der zweite Teil dreht die Reihenfolge um. So rückt „Bild“ in die Mitte.
+- **„Im Bild“** (be-zelem, בְּצֶלֶם): Die Masora zählt diese Form dreimal (London, Add. Ms. 15282): hier, in 9,6 und in Psalm 39,7. Im Psalm geht der Mensch „*als* Schattenbild“ umher. Dort passt „in“ kaum. Das kann für Vers 26 die Deutung „als“ stützen.
 
 Schlagworte: Stil · Grammatisches Geschlecht
 

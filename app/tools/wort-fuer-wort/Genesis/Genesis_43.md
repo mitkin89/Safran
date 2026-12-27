@@ -17,7 +17,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Kehrt zurück, kauft“** (schuwu schiwru, שֻׁבוּ שִׁבְרוּ): Zwei Befehle ohne „und“. „Zurückkehren“ heißt dann oft nur „wieder“: „Kauft *noch einmal*“ (Gesenius-Wörterbuch). Der samaritanische Text setzt ein „und“ dazwischen. Beide Wörter klingen fast gleich.
+- **„Kehrt zurück, kauft“** (schuwu schiwru, שֻׁבוּ שִׁבְרוּ): Zwei Befehle ohne „und“. „Zurückkehren“ heißt dann oft nur „wieder“: „Kauft *noch einmal*“. Der samaritanische Text setzt ein „und“ dazwischen. Beide Wörter klingen fast gleich.
 - **„Ein wenig Essen“** (me'at ochel, מְעַט־אֹכֶל): Jaakow spricht nur von einer kleinen Menge. Binjamin erwähnt er nicht.
 
 Schlagworte: Wortspiel
@@ -32,6 +32,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **Was das doppelte Verb leistet:** Gesenius hört „feierlich“ (§ 113n), Joüon eher „ausdrücklich“ (S. 394).
+- **Übersetzungen:** Mit *Nachdruck*: Goldschmidt („nachdrücklich“), Philippson („heilig betheurte“). *Mehrmals*: Zunz-Bibel („wieder und wieder“), Hirsch („wiederholt“).
 - **„Außer euer Bruder ist bei euch“** (bilti, בִּלְתִּי): Hier leitet das Wort einen ganzen Satz ohne Verb ein: „es sei denn, dass …“ (Joüon S. 603, Waltke S. 643, Merwe S. 462).
 
 ## Genesis 43,4
@@ -65,7 +66,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Zu melden, *ob* ihr noch einen Bruder habt“** (ha-od, הַעוֹד): Die Fragesilbe *ha-* leitet eine abhängige Frage ein. Nach „melden“ ist das auffällig (Joüon S. 575). Man hat ja nicht die Frage gemeldet, sondern die Antwort.
-- **„Noch“** (od, עוֹד): Hier „außerdem noch“ (Gesenius-Wörterbuch). Im nächsten Vers heißt dasselbe Wort „immer noch“: „Lebt euer Vater *noch*?“
+- **„Noch“** (od, עוֹד): Hier „außerdem noch“. Im nächsten Vers heißt dasselbe Wort „immer noch“: „Lebt euer Vater *noch*?“
 
 ## Genesis 43,7
 
@@ -77,7 +78,8 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Wie *konnten* wir wissen, dass er sagen *würde*?“** Beide Verben stehen im Imperfekt, obwohl es um Vergangenes geht. Das erste drückt ein Können aus (Gesenius § 107t, Joüon S. 343). Das zweite blickt von damals aus in die Zukunft (Gesenius § 107k, Joüon S. 338).
-- **„Nach dem Mund dieser Worte“** (al pi, עַל־פִּי): *Al pi* heißt „gemäß“. Raschi zur Stelle versteht: wie es seine Fragen verlangten. Das Gesenius-Wörterbuch versteht: dem wahren Sachverhalt gemäß.
+- **„Nach dem Mund dieser Worte“** (al pi, עַל־פִּי): *Al pi* heißt „gemäß“. Offen bleibt, *welche* Worte gemeint sind. Raschi zur Stelle versteht: wie es seine Fragen verlangten.
+- **Übersetzungen:** Nach den *Fragen* des Mannes: Hirsch, ähnlich Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („nach dem Geheiß dieser Reden“). Nach dem *Sachverhalt*: Mendelssohn, HALOT. **Davon hängt ab, womit sich die Söhne verteidigen: „Er hat uns gefragt“ oder „Wir haben nur die Wahrheit gesagt“.**
 
 Schlagworte: Infinitiv · Übersetzungsfrage
 
@@ -103,7 +105,7 @@ Schlagworte: Infinitiv · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Wenn ich ihn nicht gebracht *haben werde*“** (hawi'otiw, הֲבִיאֹתִיו): Das Perfekt meint hier etwas, das in der Zukunft schon abgeschlossen ist (Joüon S. 592).
-- **„Dann stehe ich als Schuldiger vor dir“** (we-chatati, וְחָטָאתִי): Das Verb heißt sonst „sündigen“. Hier meint es die Folge: schuldig dastehen (Gesenius-Wörterbuch).
+- **„Dann stehe ich als Schuldiger vor dir“** (we-chatati, וְחָטָאתִי): Das Verb heißt sonst „sündigen“. Hier meint es die Folge: vor jemandem schuldig dastehen.
 - **„Alle Tage“** (kol ha-jamim, כָּל־הַיָּמִים): „Für immer“ (Joüon S. 485), also mein Leben lang.
 
 ## Genesis 43,10
@@ -124,14 +126,15 @@ Schlagworte: Bedingungssatz
 
 **Für Anfänger**
 
-- **„Wenn es so ist, dann …“** (im ken efo, אִם־כֵּן אֵפוֹא): *Efo* heißt „also“. Es steht noch im Wenn-Satz, gehört dem Sinn nach aber zum Befehl danach (Gesenius-Wörterbuch).
+- **„Wenn es so ist, dann …“** (im ken efo, אִם־כֵּן אֵפוֹא): *Efo* heißt „denn, also“. Jaakow gibt nach: „Wenn es *denn* sein muss“.
 - **„Pistazien und Mandeln“** (botnim, schekedim, בָּטְנִים וּשְׁקֵדִים): Die Pistazien kommen im Tanach nur hier vor.
 
 **Für Fortgeschrittene**
 
-- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. An dieser Stelle ist das Wort unklar. Die Septuaginta hat „Früchte“ (Gesenius-Wörterbuch). Raschi zur Stelle bleibt beim Singen: das, was im Land gerühmt wird und wovon alle singen.
-- **Harz, Balsam und Ladanum:** Dieselben drei Waren trugen in 37,25 die Kamele der Händler, die Josef mitnahmen. *Lot* (Ladanum) und *nechot* (wohl ein Pflanzengummi) stehen nur an diesen beiden Stellen.
-- **„Honig“** (dewasch, דְּבַשׁ): Vielleicht Sirup aus Trauben (Gesenius-Wörterbuch).
+- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Die Septuaginta hat „Früchte“.
+- **Übersetzungen:** Was *gepriesen* wird: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („Preis des Landes“). Die *besten Früchte*: Mendelssohn, ähnlich HALOT.
+- **Balsam, *nechot* und *lot*:** Dieselben drei Waren trugen in 37,25 die Kamele der Händler, die Josef mitnahmen. *Nechot* und *lot* stehen nur an diesen beiden Stellen. Beides sind duftende Pflanzenharze. Welche Pflanzen gemeint sind, ist unsicher. *Lot* gibt man oft mit „Ladanum“ wieder.
+- **„Honig“** (dewasch, דְּבַשׁ): Das Wort meint Bienenhonig, wohl aber auch eingekochten Sirup aus Datteln oder Trauben (HALOT).
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -144,7 +147,8 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Doppeltes Geld“ oder „Geld zum zweiten Mal“?** (kesef mischne, כֶסֶף מִשְׁנֶה): Waltke versteht die doppelte Menge (S. 286), Raschi zur Stelle ebenso: zweimal so viel wie zuerst. Das Gesenius-Wörterbuch versteht: dieselbe Summe noch einmal. **Davon hängt ab, ob sie insgesamt das Doppelte oder das Dreifache mitnehmen.** Denn das zurückgelegte Geld kommt noch dazu.
+- **„Doppeltes Geld“ oder „Geld zum zweiten Mal“?** (kesef mischne, כֶסֶף מִשְׁנֶה): Waltke versteht die doppelte Menge (S. 286), Raschi zur Stelle ebenso: zweimal so viel wie zuerst. Dann kommt das zurückgelegte Geld noch dazu. Man kann auch hören: Geld *zum zweiten Mal*, also das alte und dazu das neue. **Davon hängt ab, ob sie insgesamt das Dreifache oder das Doppelte mitnehmen.**
+- **Übersetzungen:** Das zurückgelegte Geld ist schon *im* Doppelten enthalten: Mendelssohn („nämlich auch das Geld“), wohl auch Buber-Rosenzweig, die nach „zwiefältig nehmt“ einen Doppelpunkt setzen. Es kommt *dazu*: Zunz-Bibel („auch das Silber“), Goldschmidt („auch das Geld“). Offen: Philippson, Hirsch.
 - **„Ihr sollt zurückbringen“** (taschiwu, תָּשִׁיבוּ): Ein Imperfekt mitten unter Befehlen, mit demselben Sinn (vgl. Joüon S. 344).
 
 Schlagworte: Übersetzungsfrage · Seltene Wörter
@@ -177,7 +181,7 @@ Schlagworte: Textvarianten · Pausa
 
 **Für Anfänger**
 
-- **„Sie standen vor Josef“** (wajaamdu lifne, וַיַּעַמְדוּ לִפְנֵי): „Vor jemandem stehen“ heißt auch: vorgelassen werden (Gesenius-Wörterbuch).
+- **„Sie standen vor Josef“** (wajaamdu lifne, וַיַּעַמְדוּ לִפְנֵי): „Vor jemandem stehen“ sagt man auch vom Diener oder Bittsteller vor einem Höheren. So stand Josef selbst in 41,46 vor dem Pharao.
 
 **Für Fortgeschrittene**
 
@@ -217,7 +221,7 @@ Schlagworte: Infinitiv · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Um sich auf uns zu wälzen“** (lehitgolel, לְהִתְגֹּלֵל): Bild für „überfallen“. Danach folgt gleich „sich auf uns werfen“ (lehitnappel, לְהִתְנַפֵּל). Beide Verben zeigen, wie die Angst wächst.
+- **„Um sich auf uns zu wälzen“** (lehitgolel, לְהִתְגֹּלֵל): Bild für „überfallen“. Danach folgt gleich „sich auf uns werfen“ (lehitnappel, לְהִתְנַפֵּל). Beide Verben zeigen, wie die Angst wächst. Targum Onkelos hört in „wälzen“ das *Herrschen*: „um sich über uns zum Herrn zu machen“. Ähnlich Mendelssohn: „um sich unserer zu bemächtigen“.
 - **„Das Geld, das *zurückkam*“** (ha-schaw, הַשָּׁב): Eine Kal-Form, als wäre das Geld von selbst zurückgekehrt. In Vers 12 hieß es „das zurück*gebrachte*“. So liest der samaritanische Text auch hier.
 - **„Und unsere Esel“:** Sie stehen ganz am Schluss, nach der Versklavung.
 
@@ -340,7 +344,7 @@ Schlagworte: Masora
 
 - **Verdoppelt am falschen Ort:** Zu erwarten wäre bei dieser Wurzel ein doppeltes d. Die Form verdoppelt stattdessen den ersten Buchstaben (Gesenius § 67g).
 - **Geschrieben und gelesen:** Geschrieben steht „er warf sich nieder“ (וישתחו), gelesen wird die Mehrzahl.
-- **Samaritanischer Text:** Nach „er lebt noch“ sagt Josef dort: „Gesegnet sei jener Mann von Gott.“ Dann erklärt sich die Verneigung als Dank.
+- **Ein Satz mehr:** Nach „er lebt noch“ sagt Josef im samaritanischen Text und in der Septuaginta: „Gesegnet sei jener Mann von Gott.“ Dann erklärt sich die Verneigung als Dank.
 
 Schlagworte: Ketiv und Qere · Textvarianten
 
@@ -353,7 +357,7 @@ Schlagworte: Ketiv und Qere · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Eine verschobene Form:** Man spricht *jochnecha*. Der Vokal o gehört eigentlich hinter das Chet und ist nach vorn zur Vorsilbe gerückt (Gesenius § 67n, Joüon S. 163).
+- **Eine verschobene Form:** Man spricht *jochnecha*. Der Vokal o gehört eigentlich hinter das Chet und ist nach vorn zur Vorsilbe gerückt (Gesenius § 67n, Joüon S. 163). Die Masora zählt die Form zweimal (Vatikan, hebr. Hs. 14). Die andere Stelle ist Jesaja 30,19: „Gnädig wird er dir sein.“
 - **„Ist *das* euer jüngster Bruder?“** (ha-se, הֲזֶה): Das kleine „dieser“ ist das Subjekt der Frage (Waltke S. 131). Eine Antwort steht nicht im Text.
 - **„Mein Sohn“** (beni, בְּנִי): Der Erzähler sagt „sein Bruder“, Josef sagt „mein Sohn“. So redet ein Höherer einen Jüngeren an. Noch verrät er sich nicht.
 
@@ -376,7 +380,7 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Anfänger**
 
-- **„Er beherrschte sich“** (wajit'appak, וַיִּתְאַפַּק): Hitpael, zum ersten Mal im Tanach. In 45,1 steht dasselbe Verb mit „nicht“: Dann kann er es nicht mehr.
+- **„Er beherrschte sich“** (wajit'appak, וַיִּתְאַפַּק): Hitpael, zum ersten Mal im Tanach. In 45,1 steht dasselbe Verb mit „nicht“: Dann kann er es nicht mehr. Die Form „er beherrschte sich“ steht nur zweimal. Die Masora nennt als zweite Stelle Ester 5,10 (Vatikan, hebr. Hs. 14). Dort unterdrückt Haman seine Wut.
 
 **Für Fortgeschrittene**
 
@@ -391,8 +395,9 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Sie *konnten* nicht“ oder „sie *durften* nicht“?** (lo juchlun, לֹא יוּכְלוּן): Das Gesenius-Wörterbuch versteht hier „dürfen“: Eine Sitte verbietet es.
+- **„Sie *konnten* nicht“ oder „sie *durften* nicht“?** (lo juchlun, לֹא יוּכְלוּן): Das Verb kann beides heißen. „Du darfst nicht“ heißt es zum Beispiel in Deuteronomium 12,17. Hier verbietet es eine Sitte. So Goldschmidt: „dürfen“. Mendelssohn, Zunz-Bibel, Philippson, Hirsch und Buber-Rosenzweig bleiben bei „können“.
 - **„Ein *Gräuel* ist das“** (to'ewa hi, תוֹעֵבָה הִוא): Die Aussage steht vor dem Subjekt und bekommt so das Gewicht (Joüon S. 537). Dasselbe Wort steht in 46,34 von den Hirten.
+- **Was ist der Gräuel?** Das kleine „das“ nennt es nicht. Entweder das gemeinsame Essen: Hirsch, Goldschmidt, Buber-Rosenzweig. Oder die *Speise* der Hebräer: Zunz-Bibel, Philippson. Targum Onkelos gibt einen Grund an: Die Hebräer essen das Vieh, das die Ägypter verehren.
 
 ## Genesis 43,33
 
@@ -414,8 +419,9 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“.
+- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“. Septuaginta und Peschitta haben wohl die Mehrzahl gelesen: „*sie* trugen auf“.
 - **„Größer *als*“** (watterew … mi-, וַתֵּרֶב … מִ): Ein Verb „groß sein“ mit *min* ergibt den Vergleich (Joüon S. 490).
-- **„Sie wurden trunken“** (wajischkeru, וַיִּשְׁכְּרוּ): Dasselbe Verb wie bei Noach in 9,21. Das Gesenius-Wörterbuch versteht es hier milder: Sie tranken, bis sie fröhlich waren.
+- **„Sie wurden trunken“** (wajischkeru, וַיִּשְׁכְּרוּ): Dasselbe Verb wie bei Noach in 9,21. HALOT schwankt: Unter „trinken“ heißt es dort von dieser Stelle, dass sie fröhlich zechten, unter dem Verb selbst, dass sie betrunken wurden.
+- **Übersetzungen:** „*Trunken*“ oder „*berauscht*“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Milder: Goldschmidt („zechten“).
 
 Schlagworte: Zahlen · Vergleich

@@ -3,13 +3,14 @@
 **Für Anfänger**
 
 - **„Fürchte dich nicht“** (al tira, אַל־תִּירָא): Zum ersten Mal in der Tora. *Al* verneint einen Wunsch oder Befehl (siehe Karte „Jussiv: „es werde““).
-- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an.
-- **„Im Gesicht“** (ba-machase, בַּמַּחֲזֶה): „Vision“, von „schauen“ (chasa). Ein seltenes Wort.
+- **„Schild“** (magen, מָגֵן): Klingt an „er hat ausgeliefert“ (miggen) in 14,20 an. Septuaginta und Peschitta übersetzen hier ein Verb: „ich beschirme dich“, „ich helfe dir“.
+- **„Im Gesicht“** (ba-machase, בַּמַּחֲזֶה): „Vision“, von „schauen“ (chasa). Das Wort steht nur viermal im Tanach, zweimal davon bei Bilam (Numeri 24,4 und 24,16).
 
 **Für Fortgeschrittene**
 
 - **„Das Wort des EWIGEN *erging*“** (haja, הָיָה): Nach der Zeitangabe steht nicht die Erzählform, sondern das Perfekt. So setzt ein neuer Abschnitt ein (Waltke S. 129).
 - **Wer oder was ist der Lohn?** (secharcha, שְׂכָרְךָ): **Davon hängt ab, wie man teilt: „Ich bin dein Schild, *dein sehr großer Lohn*“ oder „Ich bin dein Schild. *Dein Lohn ist sehr groß*“.** Der samaritanische Text ist eindeutig: „und deinen Lohn mache ich sehr groß“.
+- **Übersetzungen:** *Gott selbst* ist der Lohn: Philippson („dein sehr großer Lohn“). Der Lohn *ist* groß: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso HALOT.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -18,13 +19,15 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Anfänger**
 
 - **„Mein Herr, EWIGER“** (אֲדֹנָי יֱהוִה): Zum ersten Mal in der Tora. Weil schon *Adonaj* dasteht, spricht man den Gottesnamen hier *Elohim* aus. Deshalb trägt er dessen Vokale.
-- **„Kinderlos“** (ariri, עֲרִירִי): Das Wort heißt auch „einsam“.
+- **„Kinderlos“** (ariri, עֲרִירִי): Es steht nur viermal im Tanach, zum Beispiel noch in Levitikus 20,20.
 
 **Für Fortgeschrittene**
 
-- **„Ich gehe dahin“** (holech, הוֹלֵךְ): „Ich lebe so dahin“ oder „ich gehe aus der Welt“. Das Gesenius-Wörterbuch versteht „sterben“. „Und ich“ meint hier „wo ich doch“.
-- **„Sohn des *meschek*“** (uwen meschek, וּבֶן־מֶשֶׁק): *Meschek* steht nur hier. Gewöhnlich übersetzt man „Besitz“. Dann ist der Erbe des Hauses gemeint. Sicher ist das nicht (Gesenius-Wörterbuch). Hörbar ist der Gleichklang *meschek* und *Dammesek* (Damaskus).
+- **„Ich gehe dahin“** (holech, הוֹלֵךְ): „Ich lebe so dahin“ oder „ich gehe aus der Welt“. HALOT rechnet mit beidem, auch mit „sterben“. Mendelssohn übersetzt „ich gehe herum“, die anderen „hingehen, dahingehen“. „Und ich“ meint hier „wo ich doch“.
+- **„Sohn des *meschek*“** (uwen meschek, וּבֶן־מֶשֶׁק): *Meschek* steht nur hier. HALOT nennt es ungeklärt. Manche denken an „Besitz“. Dann ist der *Erbe* des Hauses gemeint. Raschi zur Stelle vergleicht „versorgen“ in 41,40. Dann ist es der *Verwalter*. Hörbar ist der Gleichklang *meschek* und *Dammesek* (Damaskus).
+- **Übersetzungen:** Der Verwalter: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, ähnlich Buber-Rosenzweig („Wirtschaftssohn“). Der künftige Erbe: Hirsch („sehnsüchtige Erbe“), Goldschmidt („Anwärter“), ebenso die Peschitta.
 - **„Damaskus Elieser“** (דַּמֶּשֶׂק אֱלִיעֶזֶר): Zwei Namen ohne Verbindung. Gemeint ist wohl „Elieser aus Damaskus“.
+- **Übersetzungen:** Elieser *aus Damaskus*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. „Eliesers *Damaskus*“: Hirsch. Dann wäre die Stadt der Erbe.
 
 Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
@@ -37,9 +40,9 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Und Awram sprach“ noch einmal:** Er redete schon in Vers 2. Das zweite „er sprach“ lässt eine Pause hören, in der keine Antwort kam.
+- **„Und Awram sprach“ noch einmal:** Er redete schon in Vers 2. Das zweite „er sprach“ lässt eine Pause hören, in der keine Antwort kam. Mendelssohn und die Zunz-Bibel ergänzen „ferner, weiter“. Hirsch versteht einen stillen Gedanken: „Abram *dachte*“.
 - **„*Mir* hast du keinen Samen gegeben“** (li, לִי): „Mir“ steht vor dem Verb und vor der Verneinung (Joüon S. 551).
-- **„Der Sohn meines Hauses“** (ben beti, בֶן־בֵּיתִי): Kein leiblicher Sohn, sondern ein im Haus geborener Knecht (Gesenius-Wörterbuch).
+- **„Der Sohn meines Hauses“** (ben beti, בֶן־בֵּיתִי): Kein leiblicher Sohn, sondern ein im Haus geborener Knecht.
 
 ## Genesis 15,4
 
@@ -50,7 +53,7 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Der, der hervorgeht, *er* wird dich beerben“** (hu, הוּא): Das Subjekt steht als ganzer Nebensatz voran. „Er“ nimmt es auf und meint: er und kein anderer (Joüon S. 553, Gesenius-Wörterbuch).
+- **„Der, der hervorgeht, *er* wird dich beerben“** (hu, הוּא): Das Subjekt steht als ganzer Nebensatz voran. „Er“ nimmt es auf und meint: er und kein anderer (Joüon S. 553).
 - **„Nicht wird dich beerben *dieser*“** (se, זֶה): Gott nennt keinen Namen. Dreimal kommt das Erben in den Versen 3 und 4 vor.
 
 ## Genesis 15,5
@@ -62,7 +65,7 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Ob du sie zählen kannst“** (im tuchal, אִם־תּוּכַל): *Im* heißt „ob“ oder „wenn“. Die Aufforderung „zähle!“ rechnet damit, dass es nicht gelingt.
+- **„Ob du sie zählen kannst“** (im tuchal, אִם־תּוּכַל): *Im* heißt „ob“ oder „wenn“. Die Aufforderung „zähle!“ rechnet damit, dass es nicht gelingt. „*Ob* du kannst“ hat Goldschmidt. „*Wenn* du kannst“ haben Mendelssohn, Zunz-Bibel, Philippson und Hirsch. Buber-Rosenzweig machen eine Frage daraus.
 - **„So“** (ko, כֹּה): Weist auf etwas Sichtbares hin. Der Vergleich braucht kein weiteres Wort. In 13,16 war es der Staub der Erde.
 
 ## Genesis 15,6
@@ -77,6 +80,8 @@ Schlagworte: Gottesname · Seltene Wörter · Wortspiel
 - **Nicht die gewohnte Erzählform:** Zu erwarten wäre *wajaamen*. Es steht aber *we-* mit Perfekt (Joüon S. 376). Manche hören darin eine bleibende Haltung: „Er vertraute die ganze Zeit.“
 - **„Er rechnete *es* ihm an“** (wajachscheweha, וַיַּחְשְׁבֶהָ): Das weibliche „sie“ meint keine Person, sondern die Sache, das Vertrauen (Waltke S. 305).
 - **Wer rechnet wem an?** Beide Sätze nennen kein neues Subjekt. Raschi zur Stelle: Gott rechnete Awram das Vertrauen als Verdienst an. Ramban zur Stelle: Awram rechnete damit, dass Gott aus *seiner* Gerechtigkeit handelt, nicht wegen Awrams Verdienst. **Davon hängt ab, wessen Gerechtigkeit gemeint ist.**
+- **Übersetzungen:** *Gott* rechnet an: Zunz-Bibel, Philippson, Hirsch. Offen, nur „er“: Mendelssohn, Goldschmidt, Buber-Rosenzweig. Septuaginta und Peschitta umgehen die Frage wohl mit dem Passiv: „es *wurde* ihm angerechnet“.
+- **Übersetzungen zu „Gerechtigkeit“** (zedaka, צְדָקָה): „Gerechtigkeit“: Philippson. „Pflichtgerechtigkeit“: Hirsch. „Tugend“: Mendelssohn. „Frömmigkeit“: Zunz-Bibel, Goldschmidt. „Bewährung“: Buber-Rosenzweig. „Verdienst“: Targum Onkelos.
 
 Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
@@ -85,22 +90,24 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 **Für Anfänger**
 
 - **„Ich habe dich herausgeführt“** (hozeticha, הוֹצֵאתִיךָ): Hifil von „hinausgehen“, also „hinausgehen lassen“.
-- **„Um es in Besitz zu nehmen“** (le-rischtah, לְרִשְׁתָּהּ): Dasselbe Verb wie „beerben“ in Vers 3 und 4.
+- **„Um es in Besitz zu nehmen“** (le-rischtah, לְרִשְׁתָּהּ): Dasselbe Verb wie „beerben“ in Vers 3 und 4. Goldschmidt und Buber-Rosenzweig lassen das hören: „erben“, „ererben“.
 
 **Für Fortgeschrittene**
 
 - **„Ich bin der EWIGE, der *ich* dich herausgeführt habe“:** Das Hebräische behält im Nebensatz die erste Person bei (Gesenius § 138d, Joüon S. 563).
 - **Wie am Sinai:** Fast so beginnen die Zehn Gebote (Exodus 20,2). Dort steht „Land Mizrajim“ statt „Ur Kasdim“.
+- **Ur, eine Stadt?** Die Septuaginta sagt „aus dem *Land* der Chaldäer“, ohne den Namen Ur, wie schon in 11,28.
 
 ## Genesis 15,8
 
 **Für Anfänger**
 
 - **„Woran soll ich erkennen?“** (bamma eda, בַּמָּה אֵדַע): *Be-* und *ma*, „an was?“ (Joüon S. 107, Merwe S. 480).
+- **Übersetzungen:** Ein Zeichen, „*woran*“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Ein Mittel, „*wodurch*“: Mendelssohn, Hirsch, ebenso HALOT.
 
 **Für Fortgeschrittene**
 
-- **Zweifel oder Bitte?** Awram fragt nicht „ob“, sondern „woran“. Er bittet um ein Zeichen. Die Antwort in Vers 13 nimmt sein Verb auf: „Erkennen sollst du.“
+- **Zweifel oder Bitte?** Awram fragt nicht „ob“, sondern „woran“. Er bittet um ein Zeichen. Raschi zu Vers 6 nennt noch eine andere Deutung: Awram fragt, durch welches *Verdienst* seine Nachkommen das Land behalten. Die Antwort in Vers 13 nimmt sein Verb auf: „Erkennen sollst du.“
 - **„Dass ich es besitzen werde“** (iraschenna, אִירָשֶׁנָּה): Das doppelte Nun vor der Endung „sie“ ist nur eine vollere Form. „Sie“ meint das Land, das im Hebräischen weiblich ist.
 
 ## Genesis 15,9
@@ -112,7 +119,8 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 
 **Für Fortgeschrittene**
 
-- **„Dreijährig“** (meschulleschet, מְשֻׁלֶּשֶׁת): Pual-Partizip von „drei“, wörtlich „verdreifacht“. Gewöhnlich versteht man „drei Jahre alt“ (Waltke S. 422). An anderen Stellen heißt es „dreifach“. Raschi denkt an den dritten Wurf (Gesenius-Wörterbuch).
+- **„Dreijährig“** (meschulleschet, מְשֻׁלֶּשֶׁת): Pual-Partizip von „drei“, wörtlich „verdreifacht“. Gewöhnlich versteht man „drei Jahre alt“ (Waltke S. 422). HALOT stützt das mit einem akkadischen Wort für dreijährige Tiere. An anderen Stellen heißt es „dreifach“, zum Beispiel vom Faden in Kohelet 4,12. Raschi zur Stelle versteht deshalb: *drei* Kälber. **Davon hängt ab, ob Awram drei große Tiere holt oder neun.**
+- **Übersetzungen:** „Dreijährig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ebenso Septuaginta und Peschitta. „Drei Kälber“, „dreimal ein Kalb“: Targum Onkelos, Hirsch. Aus der dritten Geburt: Buber-Rosenzweig („drittbürtig“).
 - **Awram bekommt keine Erklärung:** Gott nennt nur die Tiere. Awram weiß in Vers 10 schon, was zu tun ist.
 
 ## Genesis 15,10
@@ -124,7 +132,8 @@ Schlagworte: Übersetzungsfrage · Perfekt mit Waw
 **Für Fortgeschrittene**
 
 - **Zwei Stämme desselben Verbs:** Bei den großen Tieren steht der Piel, bei den Vögeln der Kal (watar, בָתָר). Der Piel betont das Ergebnis, die Stücke (Waltke S. 406).
-- **„Jeder sein Stück gegenüber seinem Gefährten“** (isch … reehu, אִישׁ … רֵעֵהוּ): „Mann“ und „Gefährte“ heißt „eins und das andere“, auch bei Dingen (Merwe S. 355, Gesenius-Wörterbuch).
+- **Wer zerteilt?** Der Vers sagt nur „er“. Man versteht Awram. Hirsch schreibt „zerstückte *Er*“ mit großem E. Bei ihm nimmt Awram die Tiere, und *Gott* zerteilt sie.
+- **„Jeder sein Stück gegenüber seinem Gefährten“** (isch … reehu, אִישׁ … רֵעֵהוּ): „Mann“ und „Gefährte“ heißt „eins und das andere“, auch bei Dingen (Merwe S. 355).
 - **„Den Vogel“** (ha-zippor, הַצִפֹּר): Einzahl für beide Vögel. Der samaritanische Text hat die Mehrzahl.
 
 Schlagworte: Piel und Kal · Seltene Wörter
@@ -137,14 +146,17 @@ Schlagworte: Piel und Kal · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Er verscheuchte sie“** (wajaschew, וַיַּשֵּׁב): Von נשׁב, „wehen, blasen“: Er blies sie gleichsam fort. Es sieht aus wie „er brachte zurück“ (וַיָּשֶׁב) in 14,16. Der Punkt im Schin zeigt, dass davor ein Nun ausgefallen ist.
-- **„Leichen“** (pegarim, פְּגָרִים): Sonst steht das Wort fast immer für tote Menschen.
+- **„Er verscheuchte sie“** (wajaschew, וַיַּשֵּׁב): Von נשׁב, „wehen, blasen“: Er blies sie gleichsam fort. Es sieht aus wie „er brachte zurück“ (וַיָּשֶׁב) in 14,16. Der Punkt im Schin zeigt, dass davor ein Nun ausgefallen ist. Auf ihn achtet auch die Masora: „einmalig, mit Dagesch“ (Vatikan, hebr. Hs. 14).
+- **Drei Wurzeln in denselben Buchstaben** (וישב): „Wegblasen“ (נשׁב) wie in Psalm 147,18: so Raschi zur Stelle und HALOT. „Zurückkehren lassen“ (שׁוב): so Targum Onkelos. „Sitzen“ (ישׁב): so die Septuaginta, „er *setzte sich* zu ihnen“. **Davon hängt ab, ob Awram die Vögel vertreibt oder bei den Stücken sitzt.**
+- **Übersetzungen:** „Verscheuchen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Buber-Rosenzweig hören das „Umkehren“ mit: „von dannen kehren“.
+- **„Leichen“** (pegarim, פְּגָרִים): Sonst steht das Wort fast immer für tote Menschen. Für Tiere allein nennt HALOT nur diese Stelle.
 
 ## Genesis 15,12
 
 **Für Anfänger**
 
 - **„Tiefschlaf“** (tardema, תַרְדֵּמָה): Wie bei Adam in 2,21.
+- **Übersetzungen:** Ein tiefer Schlaf: Mendelssohn, Philippson, Goldschmidt. Eine „Betäubung“: Zunz-Bibel, Hirsch, Buber-Rosenzweig.
 - **„Als die Sonne untergehen wollte“** (lawo, לָבוֹא): „Kommen“ heißt bei der Sonne „untergehen“.
 
 **Für Fortgeschrittene**
@@ -166,7 +178,8 @@ Schlagworte: Infinitiv · Partizip
 
 - **„In einem Land, nicht ihnen“** (lo lahem, לֹא לָהֶם): Ein Nebensatz ohne „das“ und ohne Verb (Gesenius § 155e). „Same“ ist Einzahl, „ihnen“ Mehrzahl, denn viele sind gemeint (Joüon S. 515, Waltke S. 303).
 - **Wechsel der Handelnden:** „Sie werden ihnen dienen, und *die* werden sie bedrücken.“ Das Hebräische zeigt den Wechsel nicht an. „Bedrücken“ (וְעִנּוּ) sagt später Exodus 1,11 von Mizrajim und schon 16,6 von Saraj.
-- **Wozu gehören die 400 Jahre?** Der stärkste Trenner im Vers steht nach „bedrücken“. Die Zahl gilt so der ganzen Zeit der Fremde, nicht nur der Bedrückung. Exodus 12,40 nennt 430 Jahre.
+- **Übersetzungen:** „Sie werden ihnen *dienen*“: Hirsch. „Man wird sie *knechten*“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. So schon Targum Onkelos, Septuaginta und Peschitta. Dann handelt in beiden Sätzen das fremde Volk, und der Wechsel fällt weg.
+- **Wozu gehören die 400 Jahre?** Der stärkste Trenner im Vers steht nach „bedrücken“. Die Zahl gilt so der ganzen Zeit der Fremde, nicht nur der Bedrückung. Raschi zur Stelle zählt deshalb ab der Geburt Jizchaks. Exodus 12,40 nennt 430 Jahre.
 
 Schlagworte: Zahlen · Kollektiver Singular
 
@@ -198,13 +211,14 @@ Schlagworte: Zahlen · Kollektiver Singular
 
 **Für Anfänger**
 
-- **„Hierher“** (henna, הֵנָּה): Steht zweimal im Vers. Erst heißt es „hierher“, dann mit *ad* „bis jetzt“.
+- **„Hierher“** (henna, הֵנָּה): Steht zweimal im Vers. Erst heißt es „hierher“, dann mit *ad* „bis jetzt“ oder „bis dahin“.
+- **Übersetzungen:** „Bis *jetzt*“, vom Augenblick der Rede aus: Hirsch, Buber-Rosenzweig („bisher“), ebenso HALOT. „Bis *dahin*“, bis zur Rückkehr: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
 - **„Voll“** (schalem, שָׁלֵם): Dieselbe Wurzel wie *Schalom* im Vers davor.
 
 **Für Fortgeschrittene**
 
-- **„Viertes Geschlecht, sie werden zurückkehren“** (dor rewii, דוֹר רְבִיעִי): Einzahl mit Verb in der Mehrzahl. Man versteht „ein viertes Geschlecht“ oder „*im* vierten Geschlecht“. Der samaritanische Text glättet: „*das* vierte Geschlecht, *es* wird zurückkehren“.
-- **400 Jahre und vier Geschlechter:** *Dor* meint die Menschen einer Zeit und auch die Zeitspanne (Gesenius-Wörterbuch).
+- **„Viertes Geschlecht, sie werden zurückkehren“** (dor rewii, דוֹר רְבִיעִי): Einzahl mit Verb in der Mehrzahl. Man versteht „ein viertes Geschlecht“ oder „*im* vierten Geschlecht“. Der samaritanische Text glättet: „*das* vierte Geschlecht, *es* wird zurückkehren“. „*Im* vierten Geschlecht“ übersetzen Buber-Rosenzweig, die anderen „*das* vierte Geschlecht“.
+- **400 Jahre und vier Geschlechter:** *Dor* meint die Menschen einer Zeit und auch die Zeitspanne.
 - **„Der Emoriter“:** Hier ein Name für alle Bewohner Kenaans, nicht nur für eines der Völker aus Vers 21.
 
 Schlagworte: Kongruenz · Textvarianten
@@ -218,9 +232,9 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Das Nomen ist weiblich, „war“ (haja, הָיָה) männlich. So etwas kommt bei „sein“ öfter vor (Joüon S. 520).
+- **„Dichte Finsternis“** (alata, עֲלָטָה): Sehr selten, sonst nur in Ezechiel 12. Die Septuaginta hat „Flamme“. Sie las wohl להט statt עלטה. Das Nomen ist weiblich, „war“ (haja, הָיָה) männlich. So etwas kommt bei „sein“ öfter vor (Joüon S. 520).
 - **„Der hindurchging“** (awar, עָבַר): Einzahl, obwohl Ofen und Fackel genannt sind. Beide erscheinen als eine Gestalt.
-- **Zwischen den Stücken:** In Jeremia 34,18 gehen die Menschen hindurch, die den Bund schließen. Hier geht Awram nicht. Nur das Feuer zieht hindurch.
+- **Zwischen den Stücken:** In Jeremia 34,18 gehen die Menschen hindurch, die den Bund schließen. Hier geht Awram nicht. Nur das Feuer zieht hindurch. „Stücke“ heißt hier *geserim* (גְּזָרִים). Das Wort steht nur noch in Psalm 136,13, dort für die Teile des Schilfmeers.
 
 Schlagworte: Bund · Kongruenz
 
@@ -233,7 +247,8 @@ Schlagworte: Bund · Kongruenz
 **Für Fortgeschrittene**
 
 - **„Ich gebe“** (natatti, נָתַתִּי): Der Form nach „ich habe gegeben“. Durch das Aussprechen ist es geschehen, auch wenn die Nachkommen erst viel später einziehen (Joüon S. 335). In 12,7 hieß es noch „ich *werde* geben“.
-- **„Strom Mizrajims“** (nehar mizrajim, נְהַר מִצְרַיִם): Diese Verbindung steht nur hier. Gemeint ist der Nil oder das Grenzbachtal, das sonst *nachal* heißt (Gesenius-Wörterbuch). **Davon hängt ab, wie weit das Land nach Südwesten reicht.**
+- **Übersetzungen:** „Ich *habe* gegeben“: Mendelssohn, Hirsch, Buber-Rosenzweig. „Ich *gebe*“: Zunz-Bibel, Philippson, Goldschmidt. „Ich *werde* geben“: Septuaginta, Peschitta. Raschi zur Stelle: Was Gott sagt, ist so gut wie getan.
+- **„Strom Mizrajims“** (nehar mizrajim, נְהַר מִצְרַיִם): Diese Verbindung steht nur hier. Auch die Masora merkt das an (Vatikan, hebr. Hs. 14). Gemeint ist der Nil oder das Grenzbachtal, das sonst *nachal* heißt. HALOT denkt eher an den Nil. Targum Onkelos übersetzt „Bach“. **Davon hängt ab, wie weit das Land nach Südwesten reicht.**
 
 Schlagworte: Bund · Perfekt · Übersetzungsfrage
 
@@ -245,20 +260,20 @@ Schlagworte: Bund · Perfekt · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Kadmoniter“** (ha-kadmoni, הַקַּדְמֹנִי): Als Volk nur hier genannt. Der Name gehört zu *kedem*, „Osten“ oder „Vorzeit“.
+- **„Kadmoniter“** (ha-kadmoni, הַקַּדְמֹנִי): Als Volk nur hier genannt. Der Name gehört zu *kedem*, „Osten“ oder „Vorzeit“. HALOT versteht „die Leute des Ostens“.
 - **Wovon hängt die Liste ab?** Von „ich gebe“ in Vers 18. Die Völker stehen für ihr Land.
 
 ## Genesis 15,20
 
 **Für Fortgeschrittene**
 
-- **„Die Refaim“** (ha-refaim, הָרְפָאִים): Der einzige Name der Liste in der Mehrzahl. In 14,5 wurden sie von den Königen geschlagen.
+- **„Die Refaim“** (ha-refaim, הָרְפָאִים): Der einzige Name der Liste in der Mehrzahl. In 14,5 wurden sie von den Königen geschlagen. Die Peschitta übersetzt „Riesen“, Targum Onkelos „Helden“.
 
 ## Genesis 15,21
 
 **Für Fortgeschrittene**
 
-- **„Den Kenaaniter“** (ha-kenaani, הַכְּנַעֲנִי): Hier *ein* Volk unter zehn, nicht der Name für alle Bewohner (Gesenius-Wörterbuch).
-- **Zehn oder elf?** Der samaritanische Text fügt vor den Jewusitern die Chiwiter ein.
+- **„Den Kenaaniter“** (ha-kenaani, הַכְּנַעֲנִי): Hier *ein* Volk unter zehn, nicht der Name für alle Bewohner.
+- **Zehn oder elf?** Der samaritanische Text fügt vor den Jewusitern die Chiwiter ein. Auch die Septuaginta nennt sie.
 
 Schlagworte: Listen · Textvarianten

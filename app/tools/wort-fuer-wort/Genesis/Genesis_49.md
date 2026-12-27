@@ -35,7 +35,7 @@ Schlagworte: Dichtung · Parallelismus
 
 **Für Fortgeschrittene**
 
-- **„Vorrang an Würde, Vorrang an Macht“** (jeter se'et, יֶתֶר שְׂאֵת): *Jeter* ist eigentlich „das, was übrig ist, das Mehr“. *Se'et* kommt von „erheben“. HALOT versteht es hier als „Erhabenheit“.
+- **„Vorrang an Würde, Vorrang an Macht“** (jeter se'et, יֶתֶר שְׂאֵת): *Jeter* ist eigentlich „das, was übrig ist, das Mehr“. *Se'et* kommt von „erheben“. HALOT versteht es hier als „Erhabenheit“. Luzzatto hört schon den Umschwung: Das erste Glied lobt, das zweite (jeter as, יֶתֶר עָז) tadelt leise, „übermäßig heftig“.
 - **Übersetzungen:** „Vorzug“: Mendelssohn, Philippson, Hirsch, Goldschmidt. „Stolz auf“: Zunz-Bibel. „Ragend“: Buber-Rosenzweig. Sie nehmen das Wort in Vers 4 wieder auf („ragest nimmer“), denn auch im Hebräischen ist es dieselbe Wurzel. Targum Onkelos nennt drei Anteile, die Reuwen zustanden: Erstgeburt, Priestertum und Königtum.
 - **„Macht“** (as, עָז): Eigentlich *os*. Am Versende wird der Vokal hier zu a (Joüon S. 97, siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“). Das Wort für „stark“ in Vers 7 klingt fast gleich.
 - **Kein Verb im ganzen Vers:** Er reiht nur Titel aneinander. Der Bruch kommt mit Vers 4.
@@ -67,7 +67,7 @@ Schlagworte: Wortspiel · Personenwechsel
 
 **Für Fortgeschrittene**
 
-- **Ein unbekanntes Wort** (mecherotehem, מְכֵרֹתֵיהֶם): Es kommt nur hier vor. Die Bedeutung ist unsicher. HALOT denkt an „Plan, Rat“ und nennt noch einen anderen Vorschlag: „Beschneidungsmesser“, passend zu 34,15. Andere übersetzen „Waffen“. Raschi zur Stelle vergleicht ein griechisches Wort für „Schwert“ und nennt daneben die Ableitung von „Herkunft“. **Davon hängt ab, ob ihre *Waffen* Gewalt sind oder ob Gewalt in ihrer *Art* liegt.**
+- **Ein unbekanntes Wort** (mecherotehem, מְכֵרֹתֵיהֶם): Es kommt nur hier vor. Die Bedeutung ist unsicher. HALOT denkt an „Plan, Rat“ und nennt noch einen anderen Vorschlag: „Beschneidungsmesser“, passend zu 34,15. Andere übersetzen „Waffen“. Raschi zur Stelle vergleicht ein griechisches Wort für „Schwert“ und nennt daneben die Ableitung von „Herkunft“. Sarna und Alter erwägen die Wurzel „verkaufen“ (מכר): „Waren“ oder „Gewerbe“. Das wäre bittere Ironie, denn in 34,10 bieten die Leute von Schechem Handel an. **Davon hängt ab, ob ihre *Waffen* Gewalt sind oder ob Gewalt in ihrer *Art* liegt.**
 - **Übersetzungen:** Eine Waffe: Zunz-Bibel („Schwerter“), Philippson („Waffen“). „Verwandtschaft“: Mendelssohn. „Anschläge“: Goldschmidt, ähnlich HALOT. „Bewerbungen“: Hirsch. „Karste“, also Hacken: Buber-Rosenzweig. „Im Land ihres Aufenthalts“: Targum Onkelos.
 - **Variante:** Der samaritanische Text hat statt „Werkzeuge“ (kele) die Buchstaben כלו, „sie vollendeten“. So verstand auch die Septuaginta: „sie vollbrachten Unrecht“.
 
@@ -84,7 +84,7 @@ Schlagworte: Seltenes Wort · Textvarianten
 
 - **„Sie schließe sich nicht an“** (techad, תֵּחַד): Von יחד, „sich vereinen“. „Ehre“ ist sonst männlich, hier hat sie eine weibliche Verbform. Wahrscheinlich wirkt das weibliche „Seele“ aus der ersten Zeile nach. Buber-Rosenzweig lösen es anders: Dieselbe Form heißt auch „*du* (männlich) schließt dich an“. Dann spricht Jaakow seine Ehre an.
 - **„Einen Mann“, „ein Rind“** (isch, אִישׁ; schor, שׁוֹר): Einzahl, aber wohl für viele. In 34,25 töten sie „alles Männliche“. Raschi zur Stelle bezieht „Rind“ auf Josef, der in Deuteronomium 33,17 mit einem Stier verglichen wird. Die Peschitta las *schur*, „Mauer“, statt *schor*: „sie rissen eine Mauer nieder“.
-- **Übersetzungen zu „Stier“:** Ein Stier: Mendelssohn („Ochsen“), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Ein Bild für die *Kraft* der Männer von Schechem: Hirsch. Eine *Mauer*: Targum Onkelos wie die Peschitta.
+- **Übersetzungen zu „Stier“:** Ein Stier: Mendelssohn („Ochsen“), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Ein Bild für die *Kraft* der Männer von Schechem: Hirsch. Eine *Mauer*: Targum Onkelos wie die Peschitta. Auch Alter liest „Mauer“. Sein Grund: Erbeutete Rinder zu lähmen, hätte keinen Sinn.
 - **„Sie lähmten“** (ikkeru, עִקְּרוּ): Man durchschnitt dem Tier die Sehnen der Hinterbeine. In Kapitel 34 wird das nicht erzählt.
 
 Schlagworte: Kongruenz · Parallelismus
@@ -148,7 +148,7 @@ Schlagworte: Bildsprache · Personenwechsel
 - **„Bis Schilo kommt“** (Schilo, שִׁילוֹ): Das Wort ist bis heute ungeklärt. Vier Deutungen stehen nebeneinander. Erstens: „bis der kommt, *dem es gehört*“, gelesen als *schello*. So lasen die Septuaginta und die Peschitta. HALOT zieht diese Deutung wegen der alten Übersetzungen vor, nennt eine sichere Entscheidung aber schwierig. Ähnlich klingt Ezechiel 21,32. Die samaritanische Schreibung שלה kann dazu passen. Zweitens: ein Name. Im Talmud (Sanhedrin 98b) heißt der Messias so. Drittens: „Geschenk für ihn“, zerlegt in *schai lo*. Das führt Raschi zur Stelle als Midrasch an. Viertens: „bis er in die Stadt Schilo kommt“.
 - **Übersetzungen:** Jehuda kommt *nach* Schilo: Mendelssohn, Philippson. Jemand kommt *von* Schilo: Zunz-Bibel, Goldschmidt. Jehudas letzter Nachkomme: Hirsch. „Dem es zusteht“, also die Lesung *schello*: Buber-Rosenzweig. Zu Targum Onkelos siehe den nächsten Punkt.
 - **Raschi und der Targum Onkelos** verbinden die erste und die zweite Deutung: Es ist der König Messias, „dem das Königtum gehört“.
-- **„Bis“** (ad ki, עַד כִּי): **Davon hängt ab, ob Jehudas Herrschaft dann endet oder erst ihr Ziel erreicht.** Die Grammatik entscheidet das nicht.
+- **„Bis“** (ad ki, עַד כִּי): Luzzatto versteht *ad ki* nicht als Frist, sondern als Grad, „so sehr, dass“, wie in 41,49. Sarna wendet ein, dass die Wendung sonst nur in Erzählungen steht. **Davon hängt ab, ob Jehudas Herrschaft dann endet oder erst ihr Ziel erreicht.** Die Grammatik entscheidet das nicht.
 - **„Gehorsam der Völker“** (jikkehat, יִקְּהַת): Ein seltenes Wort. Es steht nur noch in Sprüche 30,17. Septuaginta und Peschitta dachten an „hoffen, warten“ (קוה): Auf ihn *warten* die Völker.
 
 Schlagworte: Übersetzungsfrage · Seltenes Wort
@@ -178,7 +178,7 @@ Schlagworte: Alte Formen · Dichtung
 
 - **„Dunkel“, „rot“ oder „trübe“?** (chachlili, חַכְלִילִי): Das Wort steht nur hier. Ein verwandtes Nomen beschreibt in Sprüche 23,29 die Augen von Trinkern. Raschi zur Stelle denkt an „rot“.
 - **Übersetzungen:** „Trübe“: Goldschmidt. „Rötlich“: Mendelssohn, Philippson. „Glühend“: Hirsch. „Funkelnd“: Buber-Rosenzweig, ebenso HALOT nach der Septuaginta. HALOT nennt als Gegenmeinung „dunkel, trübe“. „Geschminkt“: Zunz-Bibel.
-- **„Von Wein“ oder „mehr als Wein“?** (mi-jajin, מִיָּיִן): *Min* nennt die Ursache oder den Vergleich. **Davon hängt ab, ob der Vers sagt: „vom Wein dunkle Augen, von Milch weiße Zähne“, oder: „dunkler als Wein, weißer als Milch“.** Das erste beschreibt den Reichtum des Landes, das zweite die Schönheit des Mannes.
+- **„Von Wein“ oder „mehr als Wein“?** (mi-jajin, מִיָּיִן): *Min* nennt die Ursache oder den Vergleich. Für die Ursache entscheidet sich Luzzatto, für den Vergleich Alter und Sarna. **Davon hängt ab, ob der Vers sagt: „vom Wein dunkle Augen, von Milch weiße Zähne“, oder: „dunkler als Wein, weißer als Milch“.** Das erste beschreibt den Reichtum des Landes, das zweite die Schönheit des Mannes.
 - **Übersetzungen:** „*Von* Wein“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Glühender *als* Wein, weißer *als* Milch“: Hirsch.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage · Vergleich
@@ -204,7 +204,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Vergleich
 
 **Für Fortgeschrittene**
 
-- **„Zwischen den Hürden“** (ben ha-mischpetajim, בֵּין הַמִּשְׁפְּתָיִם): Eine Zweizahl, deren Herkunft unklar ist. Das Wort steht nur noch in Richter 5,16, dort mit dem Pfeifen bei den Herden. HALOT denkt an die zwei Packtaschen des Lasttiers und verweist auf das Ugaritische und das Arabische. Unter ihrer Last lege sich das Tier störrisch hin.
+- **„Zwischen den Hürden“** (ben ha-mischpetajim, בֵּין הַמִּשְׁפְּתָיִם): Eine Zweizahl, deren Herkunft unklar ist. Das Wort steht nur noch in Richter 5,16, dort mit dem Pfeifen bei den Herden. HALOT denkt an die zwei Packtaschen des Lasttiers und verweist auf das Ugaritische und das Arabische. Unter ihrer Last lege sich das Tier störrisch hin. An Packtaschen dachte schon Radak. Luzzatto widerspricht: Im Liegen trägt der Boden die Last, nicht der Esel.
 - **Übersetzungen:** „Hürden“ oder „Ställe“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Gerätreihen“: Hirsch. „Packtaschen“: HALOT. „Grenzen“: Targum Onkelos.
 - **„Lagernd“** (rowez, רֹבֵץ): Dasselbe Verb wie beim Löwen in Vers 9. Dort ist es drohende Ruhe, hier Behagen.
 - **Esel oder Begehren?** Die Septuaginta hat keinen Esel: „Jissachar begehrte das Gute“. Sie las wohl חמד, „begehren“, statt חמר, „Esel“. Wieder geht es um Dalet und Resch.
@@ -324,6 +324,7 @@ Schlagworte: Textvarianten · Bildsprache · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Töchter“ für „Zweige“** (banot, בָּנוֹת): Zum „Sohn“ des Baumes passen „Töchter“. Raschi zur Stelle denkt an die Frauen Ägyptens, die auf die Mauer stiegen, um Josef zu sehen.
+- **„Fruchtbaum“ oder „Wildesel“?** (porat, פֹּרָת): Sarna hört nicht „fruchtbar“, sondern „Wildesel“ (pere, פֶּרֶא), wie bei Jischmael in 16,12. Dazu passen die Tierbilder der anderen Sprüche. Alter hält die Ableitung für gezwungen. **Davon hängt ab, ob der Vers eine Pflanze oder ein Tier beschreibt.**
 - **Übersetzungen:** „Zweige“ oder „Schösslinge“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Töchter“: Hirsch. Beides zugleich: Buber-Rosenzweig („Tochtergesproß“). Targum Onkelos denkt an *zwei Stämme*, die aus Josef hervorgehen.
 - **„Sie steigt“** (za'ada, צָעֲדָה): Einzahl nach der Mehrzahl „Zweige“ (Gesenius § 145k, Joüon S. 122). Man fasst die Zweige als ein Ganzes.
 - **Alte Endung -at** (porat): Ein weibliches Wort, das man auf -a erwarten würde (Gesenius § 80g, Joüon S. 247).
@@ -360,7 +361,7 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Textvarianten
 - **„Von dort der Hirte, der Stein Jisraels“** (mi-scham ro'e, מִשָּׁם רֹעֶה): Der Satz ist schwer. Sind „Hirte“ und „Stein“ zwei Namen Gottes? Oder wird *Josef* von dort her der Hirte, der Jisrael versorgt? **Davon hängt ab, ob der Satz von Gott oder von Josef redet.** „Stein Jisraels“ steht nur hier. HALOT führt „Hirte“ hier als Bezeichnung Gottes an, nennt den Text aber unsicher.
 - **Übersetzungen:** *Gott* ist der Hirte: Philippson, Goldschmidt, Buber-Rosenzweig, wohl auch die Zunz-Bibel. *Josef* wird der Hirte: Mendelssohn. Die *Kraft Jaakows* weidet den „Stein Jisraels“: Hirsch.
 - **Der Bogen in den alten Übersetzungen:** Die Septuaginta sagt das Gegenteil: „*zerbrochen* wurde ihr Bogen“, gemeint ist der Bogen der Feinde. Sie las wohl ותשבר statt ותשב, einen Buchstaben mehr. Die Peschitta dachte an „zurückkehren“ (שׁוב).
-- **„Von dort“ oder „vom Namen“?** *Mi-scham* (מִשָּׁם) heißt „von dort“. Die Peschitta liest dieselben Buchstaben als *mi-schem*: „vom *Namen* des Hirten“.
+- **„Von dort“ oder „vom Namen“?** *Mi-scham* (מִשָּׁם) heißt „von dort“. Die Peschitta liest dieselben Buchstaben als *mi-schem*: „vom *Namen* des Hirten“. So lesen auch Luzzatto und Alter. Sarna wendet ein: „Durch den Namen“ heißt in der Bibel sonst immer *be-schem*.
 
 Schlagworte: Gottesnamen · Übersetzungsfrage
 
@@ -388,7 +389,7 @@ Schlagworte: Gottesnamen · et · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Meine Eltern“ oder „die ewigen Berge“?** (horaj ad, הוֹרַי עַד): Die Vokale und Akzente lesen *horaj*, „die mich empfingen“, also „meine Vorfahren“, und dann „bis zu …“. HALOT liest „Berge“ und vergleicht Habakuk 3,6, *harere ad*, „ewige Berge“. Dazu passt die nächste Zeile mit „uralte Hügel“. So las schon die Septuaginta: „beständige Berge“. Auch Deuteronomium 33,15 nennt Berge und Hügel. **Davon hängt ab, ob der Segen den der *Vorfahren* übertrifft oder den der *Berge*.**
+- **„Meine Eltern“ oder „die ewigen Berge“?** (horaj ad, הוֹרַי עַד): Die Vokale und Akzente lesen *horaj*, „die mich empfingen“, also „meine Vorfahren“, und dann „bis zu …“. HALOT liest „Berge“ und vergleicht Habakuk 3,6, *harere ad*, „ewige Berge“. Dazu passt die nächste Zeile mit „uralte Hügel“. So las schon die Septuaginta: „beständige Berge“. Auch Deuteronomium 33,15 nennt Berge und Hügel. Luzzatto und Sarna halten „Eltern“ auch sprachlich für kaum möglich: Das Verb meint die Schwangerschaft. **Davon hängt ab, ob der Segen den der *Vorfahren* übertrifft oder den der *Berge*.**
 - **Übersetzungen:** „Vorfahren“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Berge“: Goldschmidt, Buber-Rosenzweig. Mendelssohn nennt die Berge in Klammern als zweite Möglichkeit.
 - **„Köstliches“ oder „Grenze“?** (ta'awat, תַּאֲוַת): *Ta'awa* ist „Verlangen, Begehrtes“. Andere leiten das Wort hier von „abgrenzen“ ab: „bis an die Grenze der Hügel“.
 - **Variante:** Der samaritanische Text hat „die Segnungen deines Vaters *und deiner Mutter*“.

@@ -20,6 +20,7 @@
 
 - **„Die Götter der Fremde“** (elohe ha-nechar, אֱלֹהֵי הַנֵּכָר): Kein Beiwort „fremd“, sondern zwei Nomen: „die Götter *des Auslands*“ (Waltke S. 73). *Elohim* ist hier eine echte Mehrzahl. Mit fast denselben Worten fordert Josua in Schechem die Stämme auf (Josua 24,23).
 - **„Reinigt euch“** (hittaharu, הִטַּהֲרוּ): Hitpael von טהר. Das T der Vorsilbe ist im Tet aufgegangen. Nach dreimal „unrein machen“ in Kapitel 34 fällt nun das Gegenwort.
+- **Zweimal so geschrieben:** „Schafft weg“ steht hier ohne Jod. Die Masora nennt als zweite Stelle Jeremia 4,4: „Schafft die Vorhaut eures Herzens weg!“ (London, Add. Ms. 21160). Nach der Beschneidung in Kapitel 34 fällt diese Verbindung auf.
 
 ## Genesis 35,3
 
@@ -37,14 +38,15 @@
 
 **Für Anfänger**
 
-- **„Die in ihrer Hand waren“** (be-jadam, בְּיָדָם): Das heißt „die sie bei sich hatten“ (Gesenius-Wörterbuch, Merwe S. 332).
+- **„Die in ihrer Hand waren“** (be-jadam, בְּיָדָם): Das heißt „die sie bei sich hatten“ (Merwe S. 332).
 - **„Ringe“** (nesamim, נְזָמִים): *Nesem* kann Nasenring oder Ohrring sein. Hier steht „in ihren Ohren“ dabei.
 
 **Für Fortgeschrittene**
 
-- **„Er vergrub sie“** (wajitmon, וַיִּטְמֹן): *Taman* heißt „verstecken, vergraben“. Jaakow zerstört die Dinge nicht.
-- **„Unter *der* Terebinthe“** (ha-ela, הָאֵלָה): Der Artikel weist auf einen bestimmten Baum. In Vers 8 folgt ein ähnliches Wort: *allon*.
-- **„Bei Schechem“** (im, עִם): Sonst „mit“, hier „in der Nähe von“ (Gesenius-Wörterbuch).
+- **„Er vergrub sie“** (wajitmon, וַיִּטְמֹן): *Taman* heißt „verstecken, vergraben“. Dass Jaakow die Dinge zerstört, steht nicht da. Die Septuaginta ergänzt es: „und er vernichtete sie bis auf den heutigen Tag“.
+- **„Unter *der* Terebinthe“** (ha-ela, הָאֵלָה): Der Artikel weist auf einen bestimmten Baum. HALOT denkt an einen mächtigen Baum, der als heilig galt. In Vers 8 folgt ein ähnliches Wort: *allon*.
+- **Übersetzungen:** „Terebinthe“: Targum Onkelos, Goldschmidt. „Eiche“: Zunz-Bibel, Philippson, Hirsch. „Linde“: Mendelssohn. Buber-Rosenzweig hören *el*, „Gott“, in dem Wort: „Gotteiche“.
+- **„Bei Schechem“** (im, עִם): Sonst „mit“, hier „in der Nähe von“.
 
 ## Genesis 35,5
 
@@ -56,6 +58,7 @@
 **Für Fortgeschrittene**
 
 - **„Schrecken *Gottes*“** (chittat elohim, חִתַּת אֱלֹהִים): Meist versteht man „ein Schrecken, der von Gott kommt“. Möglich ist auch „ein gewaltiger Schrecken“, dann steigert *elohim* nur das erste Wort. **Davon hängt ab, ob der Vers sagt, *wer* die Familie schützt.**
+- **Übersetzungen:** Der Schrecken kommt *von* Gott: Targum Onkelos, Mendelssohn. Offen bleibt es bei „Gottesschrecken“: Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („Gottesscheu“).
 - **Bezug auf 34,30:** Dort fürchtete Jaakow, dass man sich gegen ihn versammelt. Hier heißt es: „Sie jagten ihnen *nicht* nach.“
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
@@ -74,12 +77,13 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„El-Bet-El“** (אֵל בֵּית־אֵל): „Gott von Bet-El“. „Bet-El“ selbst heißt „Haus Gottes“, also steht „El“ zweimal im Namen.
+- **„El-Bet-El“** (אֵל בֵּית־אֵל): „Gott von Bet-El“. „Bet-El“ selbst heißt „Haus Gottes“, also steht „El“ zweimal im Namen. Septuaginta und Peschitta haben nur „Bet-El“.
 
 **Für Fortgeschrittene**
 
-- **„Gott hatte*n* sich offenbart“** (niglu, נִגְלוּ): Das Verb steht in der Mehrzahl, obwohl von Gott die Rede ist. Das ist sehr selten, zum Beispiel noch in 20,13 (Gesenius-Wörterbuch). Der samaritanische Text hat die Einzahl.
+- **„Gott hatte*n* sich offenbart“** (niglu, נִגְלוּ): Das Verb steht in der Mehrzahl, obwohl von Gott die Rede ist. Das ist sehr selten, zum Beispiel noch in 20,13. Der samaritanische Text hat die Einzahl.
 - **Mögliche Erklärung:** *Ha-elohim* ist der Form nach eine Mehrzahl, und das Verb richtet sich hier nach der Form. Man kann auch an die Boten Gottes aus 28,12 denken, dann wären „die göttlichen Wesen“ gemeint.
+- **Übersetzungen:** „*Gott* hatte sich offenbart“: Targum Onkelos, Zunz-Bibel, Philippson, Goldschmidt. „Die göttlichen Wesen“: Mendelssohn. „Die göttlichen Beziehungen“: Hirsch. „Gottmächte“: Buber-Rosenzweig.
 - **„Sich offenbaren“** steht mit *el*, „*zu* ihm hin“ (elaw, אֵלָיו), wie „erscheinen“ (Joüon S. 457).
 
 Schlagworte: Plural · Textvarianten
@@ -93,9 +97,9 @@ Schlagworte: Plural · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er nannte“ oder „man nannte“** (wajikra, וַיִּקְרָא): Ein Subjekt ist nicht genannt. Joüon versteht „man“ (S. 544).
-- **„Unterhalb von Bet-El“** (mi-tachat le-, מִתַּחַת לְ): Hier eine Ortslage, nicht „unter“ einem Gegenstand (Gesenius-Wörterbuch). Gleich danach heißt *tachat* wirklich „unter“ der Eiche.
-- **Riwkas Tod** wird in der Tora nicht erzählt. Raschi zur Stelle bringt einen Midrasch, der ihn hier angedeutet findet.
+- **„Er nannte“ oder „man nannte“** (wajikra, וַיִּקְרָא): Ein Subjekt ist nicht genannt. Joüon versteht „man“ (S. 544), ebenso Mendelssohn, Zunz-Bibel, Goldschmidt und Buber-Rosenzweig. „Er“, also Jaakow: Philippson, Hirsch.
+- **„Unterhalb von Bet-El“** (mi-tachat le-, מִתַּחַת לְ): Hier eine Ortslage, nicht „unter“ einem Gegenstand. Gleich danach heißt *tachat* wirklich „unter“ der Eiche.
+- **Riwkas Tod** wird in der Tora nicht erzählt. Raschi zur Stelle bringt einen Midrasch, der ihn hier angedeutet findet: *Allon* klinge wie das griechische Wort für „ein anderer“. Jaakow habe hier also von einem *anderen* Trauerfall erfahren, dem Tod seiner Mutter.
 
 Schlagworte: Namen · Seltene Wörter · Raschi
 
@@ -134,7 +138,8 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Ein Volk und eine Versammlung von Völkern“** (goj u-kehal gojim, גּוֹי וּקְהַל גּוֹיִם): Zwei Subjekte, aber das Verb steht in der Einzahl. *Kahal* meint hier eine große Zahl (Gesenius-Wörterbuch). Viele denken an die Stämme Jisraels.
+- **„Ein Volk und eine Versammlung von Völkern“** (goj u-kehal gojim, גּוֹי וּקְהַל גּוֹיִם): Zwei Subjekte, aber das Verb steht in der Einzahl. *Kahal* ist eine versammelte Menge. **Gemeint sind entweder ein Volk *und* weitere Völker oder ein einziges Volk aus vielen Teilen.** Viele denken an die Stämme Jisraels.
+- **Übersetzungen:** Ein Volk, *das* eine Versammlung ist: Hirsch („und zwar eine Versammlung von Völkern“), ähnlich Buber-Rosenzweig („Stamm, Versammlung von Stämmen“). Volk und Völker nebeneinander: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Versammlung von *Stämmen*“ hat auch Targum Onkelos.
 - **„Aus deinen Lenden“** (me-chalazecha, מֵחֲלָצֶיךָ): Eine Zweizahl, denn es sind zwei Hüften. Das Bild steht für leibliche Nachkommen. In 17,6 hieß es nur „aus dir“.
 
 ## Genesis 35,12
@@ -194,7 +199,7 @@ Schlagworte: Raschi
 
 **Für Fortgeschrittene**
 
-- **„Eine Strecke Land“** (kiwrat ha-arez, כִּבְרַת־הָאָרֶץ): Das Wort steht nur noch in 48,7 und 2 Könige 5,19. Es ist wahrscheinlich ein Wegmaß (Gesenius-Wörterbuch). Wie lang es war, weiß man nicht.
+- **„Eine Strecke Land“** (kiwrat ha-arez, כִּבְרַת־הָאָרֶץ): Das Wort steht nur noch in 48,7 und 2 Könige 5,19. Wie lang die Strecke war, weiß man nicht. Raschi zur Stelle hält das Wort für ein festes Wegmaß, etwa eine Parasange (gut fünf Kilometer) oder mehr. Eine Parasange nennt auch die Peschitta. HALOT versteht nur „eine gute Strecke“.
 - **„Rachel gebar“ vor der Geburt:** „Und sie gebar“ (watteled, וַתֵּלֶד) meint hier das Einsetzen der Wehen. Das Kind kommt erst in den nächsten Versen.
 
 Schlagworte: Seltene Wörter
@@ -208,7 +213,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Schwer“ im Hifil** (be-hakschotah, בְהַקְשֹׁתָהּ): In Vers 16 stand Piel. Der Sinn ist derselbe (Gesenius-Wörterbuch).
+- **„Schwer“ im Hifil** (be-hakschotah, בְהַקְשֹׁתָהּ): In Vers 16 stand Piel. Der Sinn ist derselbe.
 - **„*Die* Hebamme“:** Sie war noch nicht erwähnt und hat doch den Artikel. Er gehört zur Lage, denn bei einer Geburt ist eine Hebamme da (vgl. Waltke S. 243).
 - **„Auch dieser ist dir ein Sohn“** (gam se, גַם־זֶה): Das „auch“ greift Rachels Wunsch bei Josefs Geburt auf: „einen anderen Sohn“ (30,24).
 
@@ -217,13 +222,14 @@ Schlagworte: Seltene Wörter
 **Für Anfänger**
 
 - **„Als ihre Seele hinausging“** (be-zet nafschah, בְּצֵאת נַפְשָׁהּ): Umschreibung für das Sterben. *Nefesch* ist hier das Leben.
-- **„Binjamin“** (בִנְיָמִין): „Sohn der Rechten“. Die rechte Seite gilt als die glückliche.
+- **„Binjamin“** (בִנְיָמִין): „Sohn der Rechten“. Die rechte Seite gilt als die glückliche. *Jamin* heißt auch „Süden“. Raschi zur Stelle erklärt: Nur dieser Sohn wurde in Kenaan geboren, südlich von Aram.
 
 **Für Fortgeschrittene**
 
-- **„Ben-Oni“** (בֶּן־אוֹנִי): Meist „Sohn meines Schmerzes“, von *awen* (Gesenius-Wörterbuch). *On* kann aber auch „Kraft“ heißen. Ramban zur Stelle verbindet beides: Der Vater deutet den Namen der Mutter zum Guten, von „Kraft“ zu „rechter Hand“.
+- **„Ben-Oni“** (בֶּן־אוֹנִי): Meist „Sohn meines Schmerzes“. So übersetzen auch Targum Onkelos, Septuaginta und Peschitta. HALOT geht von einem Wort für „Trauer, Klage“ aus. *On* kann aber auch „Kraft“ heißen, wie in 49,3. Ramban zur Stelle verbindet beides: Der Vater deutet den Namen der Mutter zum Guten, von „Kraft“ zu „rechter Hand“.
+- **„Sohn des Alters“?** Der samaritanische Text schreibt den Namen mit Mem am Ende: *Binjamim*. Das lässt sich als „Sohn der *Tage*“ hören, also als Kind der späten Jahre. Auch Mendelssohn erklärt den Namen als „Sohn des Alters“.
 - **„*Sein Vater aber* nannte ihn“:** Das Subjekt steht vor dem Verb. So treten die zwei Namen einander gegenüber.
-- **„Denn sie starb“** (ki meta, כִּי מֵתָה): Der kurze Einschub erklärt das Bild vom Hinausgehen der Seele.
+- **„Denn sie starb“** (ki meta, כִּי מֵתָה): Der kurze Einschub erklärt das Bild vom Hinausgehen der Seele. Der Ton liegt auf der ersten Silbe, also Perfekt: „sie starb“. Mit dem Ton auf der letzten Silbe wäre es ein Partizip. So sagt es Rachel selbst in 30,1: Ohne Kinder „*sterbe* ich“. Jetzt stirbt sie bei der Geburt eines Kindes. Buber-Rosenzweig übersetzen auch hier „war im Sterben“.
 
 Schlagworte: Namen · Übersetzungsfrage
 
@@ -258,7 +264,7 @@ Schlagworte: Namen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Jisrael brach auf“:** Nach der Bestätigung des Namens in Vers 10 nennt ihn hier zum ersten Mal auch der Erzähler so. In Vers 20 hieß er noch Jaakow.
-- **„Jenseits von Migdal Eder“** (me-hal'a le-migdal eder, מֵהָלְאָה לְמִגְדַּל־עֵדֶר): „Herdenturm“. Der Name steht nur noch in Micha 4,8. Ob dort derselbe Ort gemeint ist, bezweifelt das Gesenius-Wörterbuch.
+- **„Jenseits von Migdal Eder“** (me-hal'a le-migdal eder, מֵהָלְאָה לְמִגְדַּל־עֵדֶר): „Herdenturm“. Der Name steht nur noch in Micha 4,8. HALOT sucht den Ort in der Nähe von Bet-Lechem. Ob Micha denselben Ort meint, ist fraglich.
 
 Schlagworte: Namen · Schreibung
 
@@ -271,7 +277,7 @@ Schlagworte: Namen · Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Und Jisrael hörte es“:** Mehr steht nicht da. Eine Antwort folgt erst in 49,4.
+- **„Und Jisrael hörte es“:** Mehr steht nicht da. Eine Antwort folgt erst in 49,4. Die Septuaginta füllt das Schweigen: „und es erschien böse vor ihm“. Der Zusatz steht genau dort, wo der hebräische Text eine Lücke lässt.
 - **Ein Absatz mitten im Vers:** Nach „Jisrael hörte es“ lässt die Tora eine Lücke, dann beginnt die Liste der Söhne. Für den Satz gibt es zwei Reihen von Akzenten. Die eine verbindet ihn mit Vers 23, damit die öffentliche Lesung schnell über die unangenehme Nachricht hinweggeht (Gesenius § 15p).
 - **Kaf mit Punkt:** *Bischkon* hat ihn gegen die Regel (Gesenius § 45g, Joüon S. 135). Nach *le-* ist er üblich, siehe 34,7.
 
@@ -322,6 +328,7 @@ Schlagworte: Kongruenz · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Kirjat *ha*-Arba“** (קִרְיַת הָאַרְבַּע): Hier mit Artikel, in 23,2 ohne. *Arba* heißt „vier“, man kann also „Stadt der Vier“ hören. In Josua 14,15 gilt Arba dagegen als Name eines Mannes.
+- **Übersetzungen:** Nach dem Mann Arba: Buber-Rosenzweig („Burg Arbas“), wohl auch die Peschitta („Stadt der Riesen“), denn Josua 14,15 nennt Arba den Größten unter den Anakitern. „Stadt der *Ebene*“: Septuaginta. Sie las wohl *arawa*, „Steppe, Ebene“ (ערבה).
 - **Einzahl für zwei:** „Es wohnte dort Awraham und Jizchak“. Das Verb steht vorn und richtet sich nach dem ersten Namen.
 
 Schlagworte: Namen
@@ -341,6 +348,6 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Satt an Tagen“** (sewa jamim, שְׂבַע יָמִים): Der Ausdruck heißt „lebenssatt“ (Gesenius-Wörterbuch). In 25,8 stand nur „satt“.
+- **„Satt an Tagen“** (sewa jamim, שְׂבַע יָמִים): Der Ausdruck heißt „lebenssatt“. In 25,8 stand nur „satt“.
 - **„Esaw und Jaakow, seine Söhne“:** Der Ältere steht zuerst. In 25,9 war es umgekehrt: Jizchak vor Jischmael. Zum Begräbnis kommen beide Brüder noch einmal zusammen.
 - **Reihenfolge der Erzählung:** Nach den Altersangaben lebte Jizchak noch, als Josef verkauft wurde. Der Text schließt sein Leben ab, bevor er Josefs Geschichte beginnt.

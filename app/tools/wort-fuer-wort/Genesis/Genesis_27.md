@@ -7,7 +7,7 @@
 
 **Für Fortgeschrittene**
 
-- **„Weg vom Sehen“** (me-re'ot, מֵרְאֹת): *Min* mit Infinitiv nennt hier eine verneinte Folge: „so dass er nicht mehr sah“ (Joüon S. 598, Gesenius-Wörterbuch). Ein eigenes „nicht“ steht nicht da.
+- **„Weg vom Sehen“** (me-re'ot, מֵרְאֹת): *Min* mit Infinitiv nennt hier eine verneinte Folge: „so dass er nicht mehr sah“ (Joüon S. 598). Ein eigenes „nicht“ steht nicht da.
 - **Der Satz bereitet die Geschichte vor:** Von nun an muss Jizchak hören, tasten, schmecken und riechen.
 
 Schlagworte: Infinitiv · min
@@ -33,8 +33,9 @@ Schlagworte: Infinitiv · min
 
 **Für Fortgeschrittene**
 
-- **„Dein Köcher“** (teljecha, תֶּלְיְךָ): Das Wort steht im Tanach nur hier. Septuaginta und lateinische Übersetzung verstehen „Köcher“. Andere denken an eine Angriffswaffe (Gesenius-Wörterbuch).
-- **Geschrieben und gelesen:** Geschrieben steht צידה, gelesen wird *zajid*. Gesenius erklärt die geschriebene Form als „ein einzelnes Stück Wild“ (§ 122t). Das Gesenius-Wörterbuch hält sie für einen Fehler.
+- **„Dein Köcher“** (teljecha, תֶּלְיְךָ): Das Wort steht im Tanach nur hier. Die Septuaginta versteht „Köcher“. HALOT denkt genauer an das Gehänge, an dem der Köcher sitzt, also an das Verb „hängen“ (תלה). Die Peschitta rät „Schwert“.
+- **Übersetzungen:** „Köcher“: Zunz-Bibel, Philippson, Goldschmidt. „Gehänge“: Mendelssohn, Hirsch, ähnlich Buber-Rosenzweig. „Schwert“: Targum Onkelos.
+- **Geschrieben und gelesen:** Geschrieben steht צידה, gelesen wird *zajid*. Gesenius erklärt die geschriebene Form als „ein einzelnes Stück Wild“ (§ 122t). Das gleich geschriebene Wort *zeda* heißt sonst „Wegzehrung“, so in 42,25.
 - **„Geh hinaus aufs Feld“:** „Feld“ steht ohne Präposition und nennt das Ziel (Waltke S. 170).
 
 Schlagworte: Ketib und Qere · Seltene Wörter
@@ -63,8 +64,9 @@ Schlagworte: Leitwort · Zweck
 
 **Für Fortgeschrittene**
 
-- **„Während“ oder „dem zu“?** (be-dabber, בְּדַבֵּר): Joüon versteht *be-* zeitlich: Sie hörte zu, *während* Jizchak sprach (S. 419). Das Gesenius-Wörterbuch nimmt es als Ergänzung zu „hören“: Sie hörte sein Reden mit an.
+- **„Während“ oder „dem zu“?** (be-dabber, בְּדַבֵּר): Joüon versteht *be-* zeitlich: Sie hörte zu, *während* Jizchak sprach (S. 419). Man kann es auch als Ergänzung zu „hören“ nehmen: Sie hörte sein Reden mit an. Die Masora stellt neben diese Form nur Sprüche 23,16, „*wenn* deine Lippen reden“ (Vatikan, hebr. Hs. 14). Dort ist der Sinn eindeutig zeitlich.
 - **„Zu Esaw, *seinem* Sohn“:** In Vers 6 heißt es „Jaakow, *ihr* Sohn“. Die Endungen ordnen jedem Elternteil einen Sohn zu.
+- **„Um zu bringen“** (le-hawi, לְהָבִיא): Die Septuaginta hat „*für seinen Vater*“. Sie las wohl לאביו. Die beiden Wörter sehen einander sehr ähnlich.
 
 Schlagworte: Partizip · Infinitiv
 
@@ -76,7 +78,7 @@ Schlagworte: Partizip · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **„Ich hörte deinen Vater reden“** (medabber, מְדַבֵּר): Das Partizip gehört zum Objekt: Sie hörte ihn, *wie er redete* (Waltke S. 172 Anm., Gesenius-Wörterbuch). Im Deutschen steht dafür der bloße Infinitiv.
+- **„Ich hörte deinen Vater reden“** (medabber, מְדַבֵּר): Das Partizip gehört zum Objekt: Sie hörte ihn, *wie er redete* (Waltke S. 172 Anm.). Im Deutschen steht dafür der bloße Infinitiv.
 - **„Dein Vater“, „dein Bruder“:** Riwka nennt Jizchak nicht mit Namen. Sie sagt alles aus der Sicht Jaakows.
 
 ## Genesis 27,7
@@ -152,7 +154,8 @@ Schlagworte: Gegenüberstellung · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Wie einer, der Spott treibt“** (ki-metatea, כִּמְתַעְתֵּעַ): Ein seltenes Verb, sonst nur in 2 Chronik 36,16. Das Gesenius-Wörterbuch übersetzt „spotten“. Jaakow fürchtet, dass es aussieht, als mache er sich über den blinden Vater lustig.
+- **„Wie einer, der Spott treibt“** (ki-metatea, כִּמְתַעְתֵּעַ): Ein seltenes Verb, sonst nur in 2 Chronik 36,16. HALOT versteht „verspotten“. Jaakow fürchtet, dass es aussieht, als mache er sich über den blinden Vater lustig.
+- **Übersetzungen:** „Betrüger“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Ein Spötter: Targum Onkelos, Goldschmidt („spotttreibend“). „Gaukler“: Buber-Rosenzweig.
 - **Ein „vielleicht“ für die ganze Kette:** Nach *ulaj* laufen die Perfekte mit Waw weiter: „dann wäre ich …, dann brächte ich …“ (Waltke S. 528).
 
 Schlagworte: Seltene Wörter · Waw
@@ -161,12 +164,12 @@ Schlagworte: Seltene Wörter · Waw
 
 **Für Anfänger**
 
-- **„Dein Fluch“** (kilelatcha, קִלְלָתְךָ): Nicht der Fluch, den Jaakow spricht, sondern der, der ihn treffen würde (Gesenius-Wörterbuch).
+- **„Dein Fluch“** (kilelatcha, קִלְלָתְךָ): Nicht der Fluch, den Jaakow spricht, sondern der, der ihn treffen würde.
 - **„Geh, hole“** (lech kach, לֵךְ קַח): Zwei Befehle ohne „und“ dazwischen. Das drängt.
 
 **Für Fortgeschrittene**
 
-- **„Auf mich dein Fluch!“** (alaj, עָלַי): Ein Satz ohne Verb. Er kann feststellen oder wünschen. Das betonte „auf mich“ steht vorn.
+- **„Auf mich dein Fluch!“** (alaj, עָלַי): Ein Satz ohne Verb. Er kann feststellen oder wünschen. Das betonte „auf mich“ steht vorn. Targum Onkelos hört eine Feststellung: Riwka sei prophetisch gesagt worden, dass kein Fluch über Jaakow kommt.
 - **„Nur“** (ach, אַךְ): Riwka schiebt alle Bedenken zur Seite und lässt nur eines übrig: Gehorche (Merwe S. 389, vgl. Waltke S. 670).
 
 ## Genesis 27,14
@@ -189,8 +192,8 @@ Schlagworte: Seltene Wörter · Waw
 
 **Für Fortgeschrittene**
 
-- **„Die kostbaren“** (ha-chamudot, הַחֲמֻדֹת): Von „begehren“ (חמד). Das Gesenius-Wörterbuch führt die Form als Nomen, „Kostbarkeiten“. Sie bestimmt die Kleider näher, steht aber wegen „Esaw, ihres älteren Sohnes“ weit hinten.
-- **„Bei ihr im Haus“** (ittah, אִתָּהּ): *Et* heißt hier „bei“, im Sinn von „in ihrer Obhut“ (Gesenius-Wörterbuch).
+- **„Die kostbaren“** (ha-chamudot, הַחֲמֻדֹת): Von „begehren“ (חמד). HALOT führt die Form als Nomen, „Kostbarkeiten, Schätze“. Sie bestimmt die Kleider näher, steht aber wegen „Esaw, ihres älteren Sohnes“ weit hinten.
+- **„Bei ihr im Haus“** (ittah, אִתָּהּ): *Et* heißt hier „bei“, im Sinn von „in ihrer Obhut“.
 - **Nur das Verb für „anziehen“:** Sie nimmt die Kleider Esaws und bekleidet Jaakow. Dass es dieselben Kleider sind, muss der Leser ergänzen.
 
 ## Genesis 27,16
@@ -203,7 +206,7 @@ Schlagworte: Seltene Wörter · Waw
 **Für Fortgeschrittene**
 
 - **Das Objekt steht voran:** „*Und die Felle* zog sie über seine Hände“. So stehen Kleider (V. 15) und Felle nebeneinander: das eine und dazu das andere.
-- **„Sein Hals“ in der Mehrzahl** (zawwaraw, צַוָּארָיו): Eine Mehrzahlform für ein einziges Körperteil (Gesenius-Wörterbuch). Der samaritanische Text hat die Einzahl.
+- **„Sein Hals“ in der Mehrzahl** (zawwaraw, צַוָּארָיו): Eine Mehrzahlform für ein einziges Körperteil. Der samaritanische Text hat die Einzahl.
 
 Schlagworte: Wortstellung · Plural
 
@@ -222,11 +225,12 @@ Schlagworte: Wortstellung · Plural
 **Für Anfänger**
 
 - **„Mein Vater“** (awi, אָבִי): Ein einziges Wort als Anrede.
-- **„Hier bin ich“** (hinnenni, הִנֶּנִּי): Dasselbe Wort wie in Vers 1, mit etwas anderen Vokalen. So stand es auch in 22,7.
+- **„Hier bin ich“** (hinnenni, הִנֶּנִּי): Dasselbe Wort wie in Vers 1, mit etwas anderen Vokalen. So stand es auch in 22,7. Die Masora zählt nur diese zwei Stellen mit verdoppeltem Nun (Berlin, Ms. or. quart. 9).
 
 **Für Fortgeschrittene**
 
 - **„Wer bist du, mein Sohn?“** (mi atta, מִי אַתָּה): Jizchak hört an der Anrede, dass ein Sohn da ist. Er fragt, welcher. Esaw stellt er in Vers 32 dieselbe Frage, dort aber ohne „mein Sohn“.
+- **„Er kam“ oder „er brachte“?** (wajawo, וַיָּבֹא): Septuaginta und Peschitta lasen dieselben Buchstaben als *wajawe*: „er *brachte* hinein“, nämlich das Essen. Genau diese Form steht in Vers 14.
 
 ## Genesis 27,19
 
@@ -238,6 +242,7 @@ Schlagworte: Wortstellung · Plural
 **Für Fortgeschrittene**
 
 - **Ein Satz oder zwei?** Nach der Grammatik setzt der Satz den Sprecher mit Esaw gleich (Merwe S. 286). Raschi zur Stelle teilt anders: „Ich bin es, der dir bringt. Esaw ist dein Erstgeborener.“ **Davon hängt ab, ob Jaakow offen die Unwahrheit sagt oder zweideutig spricht.**
+- **Übersetzungen:** „Ich bin Esaw“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Ohne „bin“, als bloßer Zusatz zum nächsten Satz, „Ich, Esaw, …, ich habe getan“: Hirsch, Buber-Rosenzweig.
 - **„Ich“ zuerst:** Jaakow sagt *anochi*, dann gleich den Namen. Esaw nennt seinen Namen in Vers 32 erst am Schluss.
 - **„Steh auf“** (kum, קוּם): Vor einem zweiten Befehl ist das eher ein „auf!“ (Joüon S. 324). Sonst passte es schlecht zu „setz dich“.
 
@@ -300,7 +305,7 @@ Schlagworte: Wajjiqtol · Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Ich“** (ani, אָנִי): Das ist die ganze Antwort. Ein eigenes Wort für „ja“ benutzt Jaakow nicht. Man wiederholt das wichtigste Wort der Frage.
+- **„Ich“** (ani, אָנִי): Das ist die ganze Antwort. Ein eigenes Wort für „ja“ benutzt Jaakow nicht. Man wiederholt das wichtigste Wort der Frage. Mit demselben einen Wort bejahen der Mann in Richter 13,11 und Elijahu in 1 Könige 18,8 die Frage, ob sie es sind.
 
 **Für Fortgeschrittene**
 
@@ -340,7 +345,7 @@ Schlagworte: Fragen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wie der Geruch eines Feldes“** (sade, שָׂדֶה): Esaw war in 25,27 ein „Mann des Feldes“. Am Kleid riecht Jizchak, was er erwartet.
-- **„Das der EWIGE gesegnet hat“:** Der Nebensatz gehört zum Feld, nicht zum Sohn. Der samaritanische Text hat „wie der Geruch des *vollen* Feldes“.
+- **„Das der EWIGE gesegnet hat“:** Der Nebensatz gehört zum Feld, nicht zum Sohn. Der samaritanische Text hat „wie der Geruch des *vollen* Feldes“, ebenso die Septuaginta.
 
 Schlagworte: Gleiche Wurzel · Textvarianten
 
@@ -353,8 +358,8 @@ Schlagworte: Gleiche Wurzel · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein „und“ am Anfang der Rede:** Es verbindet nichts. Nach Joüon macht es nur deutlicher, dass ein Wunsch folgt (S. 612).
-- **„Vom Tau“** (mi-tal, מִטַּל): *Min* nennt hier einen Teil: „*etwas von* dem Tau und von den fetten Böden“ (Gesenius-Wörterbuch). In Vers 39 kehren dieselben Wörter mit einem anderen *min* wieder.
+- **Ein „und“ am Anfang der Rede:** Es verbindet nichts. Nach Joüon macht es nur deutlicher, dass ein Wunsch folgt (S. 612). Raschi zur Stelle führt den Midrasch an: Gott gebe und gebe *immer wieder*. Nach dem einfachen Sinn knüpft das „und“ für ihn an den Duft in Vers 27 an.
+- **„Vom Tau“** (mi-tal, מִטַּל): *Min* nennt hier einen Teil: „*etwas von* dem Tau und von den fetten Böden“. In Vers 39 kehren dieselben Wörter wieder. Dort ist umstritten, was *min* heißt. HALOT verweist auf dasselbe Paar in einem ugaritischen Text: Tau des Himmels, Fett der Erde.
 - **„Von den fetten Gegenden“** (mischmanne, מִשְׁמַנֵּי): Aus *min* und einem Wort von „fett sein“. Das Schin müsste dann verdoppelt sein, die Verdopplung ist weggefallen (vgl. Gesenius § 20m).
 
 Schlagworte: Jussiv · min
@@ -368,10 +373,12 @@ Schlagworte: Jussiv · min
 
 **Für Fortgeschrittene**
 
-- **„Sei!“** (hewe, הֱוֵה): Von הוה, einer seltenen Nebenform von „sein“ (היה).
+- **„Sei!“** (hewe, הֱוֵה): Von הוה, einer seltenen Nebenform von „sein“ (היה). Die Masora nennt ein Gegenstück: „zweimal, einmal mit He, einmal mit Alef geschrieben“ (London, Add. Ms. 21160). Mit Alef steht es in Ijob 37,6, wo Gott zum Schnee spricht.
 - **Viele Fluchende, *ein* Verfluchter:** „Die dir fluchen“ (orerecha, אֹרְרֶיךָ) ist Mehrzahl, „verflucht“ (arur, אָרוּר) Einzahl: „*jeder*, der dir flucht, sei verflucht“. Ebenso beim Segen.
 - **Ungewohnte Reihenfolge:** Solche Wünsche beginnen meist mit „verflucht“ oder „gesegnet“. Hier steht die Person voran (Joüon S. 530, vgl. Waltke S. 134).
 - **Anklänge:** „Völker“ und „Nationen“ (le'ummim, לְאֻמִּים) nehmen 25,23 auf, der Schluss erinnert an 12,3.
+- **„Söhne deiner Mutter“:** Die Septuaginta hat „deines *Vaters*“, wie in 49,8 im Segen für Jehuda.
+- **Übersetzungen zu „Herr“** (gewir, גְבִיר): Ein Herrscher: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch hört *gewer*, „Mann“: „werde aber ein Mann deinen Brüdern“.
 
 Schlagworte: Ketib und Qere · Kongruenz
 
@@ -397,7 +404,7 @@ Schlagworte: Infinitivus absolutus · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Mein Vater stehe auf und esse“** (jakum, יָקֻם): Esaw spricht seinen Vater in der dritten Person an. Jaakow hatte in Vers 19 mit Befehlsformen geredet: „steh auf, setz dich, iss“.
-- **Die Form „jakum“:** Als Wunschform erwartet man *jakom*. Gesenius sieht nur eine andere Schreibung des gewöhnlichen Imperfekts *jakum* (§ 72t). Joüon nennt die Form auffällig (S. 200).
+- **Die Form „jakum“:** Als Wunschform erwartet man *jakom*. Gesenius sieht nur eine andere Schreibung des gewöhnlichen Imperfekts *jakum* (§ 72t). Joüon nennt die Form auffällig (S. 200). Die Masora merkt die kurze Schreibung ohne Waw als einmalig an (London, Add. Ms. 15282).
 
 Schlagworte: Jussiv
 
@@ -424,7 +431,8 @@ Schlagworte: Wortstellung
 
 - **„Wer war es denn?“** (mi efo hu, מִי־אֵפוֹא הוּא): *Efo* macht die Frage dringlich (Gesenius § 150l).
 - **„Der Wild jagte“** (ha-zad, הַצָּד): Partizip für eine vergangene Tat. Die Erzählform „und er brachte“ setzt es einfach fort (Joüon S. 385, Waltke S. 561).
-- **„Er wird auch gesegnet *bleiben*“** (gam baruch jihje, גַּם־בָּרוּךְ יִהְיֶה): *Gam* verknüpft Ursache und Folge: Ich habe ihn gesegnet, also ist er es auch (Gesenius-Wörterbuch). Jizchak nimmt nichts zurück.
+- **„Er wird auch gesegnet *bleiben*“** (gam baruch jihje, גַּם־בָּרוּךְ יִהְיֶה): *Gam* verknüpft Ursache und Folge: Ich habe ihn gesegnet, also ist er es auch. HALOT versteht: „ganz gewiss“. Jizchak nimmt nichts zurück.
+- **Übersetzungen:** Eine Tatsache, „wird gesegnet bleiben“: Mendelssohn, ähnlich Zunz-Bibel, Philippson. Ein Zwang, „muss“: Buber-Rosenzweig. Eine neue Zustimmung, „soll“ oder „mag“: Hirsch, Goldschmidt. **Davon hängt ab, ob Jizchak nur feststellt oder jetzt bewusst zustimmt.** Raschi zur Stelle bringt den Midrasch: Er stimmte zu und segnete ihn wissentlich.
 
 Schlagworte: Gleiche Wurzel · Partizip
 
@@ -452,7 +460,8 @@ Schlagworte: Gleiche Wurzel · Waw
 **Für Fortgeschrittene**
 
 - **„Dein Bruder kam“** (ba achicha, בָּא אָחִיךָ): Das Verb steht vorn, wie oft bei einer Nachricht (Joüon S. 547). Jizchak nennt keinen Namen.
-- **Trug oder Klugheit?** Raschi zur Stelle gibt das Wort mit „Weisheit“ wieder, ebenso der aramäische Onkelos. Der übliche Sinn ist „Trug“ (Gesenius-Wörterbuch). **Davon hängt ab, ob Jizchak die Tat verurteilt.**
+- **Trug oder Klugheit?** Raschi zur Stelle gibt das Wort mit „Weisheit“ wieder, ebenso Targum Onkelos. Der übliche Sinn ist „Trug“, so auch HALOT. **Davon hängt ab, ob Jizchak die Tat verurteilt.**
+- **Übersetzungen:** „List“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, ähnlich Mendelssohn („Hinterlist“). „Trug“: Buber-Rosenzweig.
 
 Schlagworte: Übersetzungsfrage · Raschi
 
@@ -465,7 +474,8 @@ Schlagworte: Übersetzungsfrage · Raschi
 
 **Für Fortgeschrittene**
 
-- **„Heißt er nicht mit Recht …?“** (hachi, הֲכִי): „Ist es so, dass …?“ Die Frage erwartet Zustimmung (Gesenius § 150e). Subjekt von „nannte“ ist niemand Bestimmtes: „man nannte“.
+- **„Heißt er nicht mit Recht …?“** (hachi, הֲכִי): „Ist es so, dass …?“ Die Frage erwartet Zustimmung (Gesenius § 150e). Subjekt von „nannte“ ist niemand Bestimmtes: „man nannte“. Die Septuaginta macht daraus eine Feststellung: „mit Recht“, ebenso die Peschitta: „wahrhaftig“.
+- **Übersetzungen zu „er hat mich hintergangen“** (wajakeweni, וַיַּעְקְבֵנִי): Eigentlich „an der Ferse fassen, von hinten kommen“, so HALOT. Dem Bild folgen Mendelssohn („untertreten“), Philippson („ein Bein stelle“) und Buber-Rosenzweig („beschlichen“). Den Sinn geben Zunz-Bibel, Hirsch und Goldschmidt: „hintergehen“. Targum Onkelos: „er hat mich überlistet“.
 - **Erstgeburt und Segen** (bechorati, birchati; בְּכֹרָתִי, בִּרְכָתִי): Dieselben Buchstaben, nur Kaf und Resch sind vertauscht. Der Satz ist über Kreuz gebaut: „meine Erstgeburt nahm er … er nahm meinen Segen“.
 - **„Hast du nichts zurückgelegt?“** (azalta, אָצַלְתָּ): Ein seltenes Verb: etwas beiseitelegen und für jemanden aufheben.
 
@@ -480,7 +490,7 @@ Schlagworte: Namen · Wortspiel · Fragen
 **Für Fortgeschrittene**
 
 - **Dreimal steht das Entscheidende vorn:** „*Herr* habe ich ihn gesetzt“, „*alle seine Brüder* habe ich gegeben“, „*Korn und Most* …“. Jizchak zählt auf, was schon vergeben ist. Die Perfekte zeigen: Es ist geschehen.
-- **„Und für dich, was soll ich tun?“** (ulecha efo, וּלְכָה אֵפוֹא): „Für dich“ steht noch vor dem Fragewort. Die Schreibung mit He am Ende ist ungewöhnlich, sie bedeutet dasselbe wie לְךָ.
+- **„Und für dich, was soll ich tun?“** (ulecha efo, וּלְכָה אֵפוֹא): „Für dich“ steht noch vor dem Fragewort. Die Schreibung mit He am Ende ist ungewöhnlich, sie bedeutet dasselbe wie לְךָ. Mendelssohn übersetzt: „so gehe hin“. Denn dieselben Buchstaben לכה sind auch der Befehl „geh!“ (lecha).
 
 Schlagworte: Wortstellung · Doppeltes Objekt
 
@@ -494,7 +504,7 @@ Schlagworte: Wortstellung · Doppeltes Objekt
 **Für Fortgeschrittene**
 
 - **Wörtlich wie in Vers 34:** „Segne mich, auch ich, mein Vater“ steht in beiden Versen gleich. „Mein Vater“ sagt Esaw hier zweimal.
-- **„Er erhob seine Stimme“:** Die feste Wendung vor dem Weinen, wie bei Hagar in 21,16.
+- **„Er erhob seine Stimme“:** Die feste Wendung vor dem Weinen, wie bei Hagar in 21,16. Die Septuaginta fügt vorher ein, dass Jizchak betroffen schwieg.
 
 ## Genesis 27,39
 
@@ -505,8 +515,9 @@ Schlagworte: Wortstellung · Doppeltes Objekt
 
 **Für Fortgeschrittene**
 
-- **„*Von* den fetten Böden“ oder „*fern von* ihnen“?** (mischmanne, מִשְׁמַנֵּי): *Min* kann einen Teil nennen, wie in Vers 28, oder eine Trennung. Das Gesenius-Wörterbuch entscheidet sich hier für die Trennung: ohne Fett der Erde, ohne Tau. **Davon hängt ab, ob Esaw einen Segen bekommt oder das Gegenteil.** Der Satz sagt nur „wird sein“. Ein „Gott gebe dir“ wie in Vers 28 fehlt.
-- **„Von oben“** (me'al, מֵעָל): Das Gesenius-Wörterbuch vermutet einen Schreibfehler für *mimma'al*. So ähnlich liest auch der samaritanische Text.
+- **„*Von* den fetten Böden“ oder „*fern von* ihnen“?** (mischmanne, מִשְׁמַנֵּי): *Min* kann einen Teil nennen, wie in Vers 28, oder eine Trennung. HALOT lässt beides offen. **Davon hängt ab, ob Esaw einen Segen bekommt oder das Gegenteil.** Der Satz sagt nur „wird sein“. Ein „Gott gebe dir“ wie in Vers 28 fehlt.
+- **Übersetzungen:** Ein Segen, *mit* Fett und Tau: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Ein karges Land, *fern* davon: Goldschmidt („hinweg“), Buber-Rosenzweig („abseits“).
+- **„Von oben“** (me'al, מֵעָל): HALOT erkennt darin nicht die Präposition *al*, „auf“, sondern ein seltenes Nomen *al*, „Höhe“. So steht es auch in 49,25. Der samaritanische Text hat das gewöhnliche *mimma'al*.
 
 Schlagworte: min · Übersetzungsfrage
 
@@ -519,7 +530,8 @@ Schlagworte: min · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Wenn du …“** (tarid, תָּרִיד): Ein seltenes, unsicheres Verb. Das Gesenius-Wörterbuch nennt als übliche Deutung „frei umherschweifen“. Raschi zur Stelle versteht „klagen“ und vergleicht Psalm 55,3. Der samaritanische Text hat ein anderes Verb. **Davon hängt ab, wodurch Esaw frei wird: durch eigene Kraft oder durch berechtigte Klage.**
+- **„Wenn du …“** (tarid, תָּרִיד): Ein seltenes, unsicheres Verb. HALOT versteht „sich losreißen“. Raschi zur Stelle versteht „klagen“ und vergleicht Psalm 55,3: Wenn Jisrael die Tora übertritt, hat Esaw Grund zur Klage. Der samaritanische Text hat ein anderes Verb, etwa „mächtig werden“. **Davon hängt ab, wodurch Esaw frei wird: durch eigene Kraft oder durch berechtigte Klage.**
+- **Übersetzungen:** Esaw wird *stark* oder wehrt sich: Zunz-Bibel („dich ausbreitest“), Philippson („empor dich wiegelst“), Goldschmidt („strebst du an“), Buber-Rosenzweig („dich schüttelst“). Er *leidet* genug: Mendelssohn. Er *ändert* sich: Hirsch („dich demütigest“), Peschitta („umkehrst“). *Jaakows Nachkommen* übertreten die Tora: Targum Onkelos.
 - **„Deinem Bruder wirst du dienen“:** Das Objekt steht vorn. Der Satz nimmt 25,23 auf: „Der Ältere wird dem Jüngeren dienen“.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage · Raschi
@@ -535,6 +547,7 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage · Raschi
 
 - **„Die Tage der Trauer *um* meinen Vater“** (jeme ewel awi, יְמֵי אֵבֶל אָבִי): Drei Nomen in einer Kette. „Trauer meines Vaters“ meint die Trauer *um* ihn.
 - **„Sie nahen“ oder „mögen sie nahen“** (jikrewu, יִקְרְבוּ): Die Form lässt beides zu. **Davon hängt ab, ob Esaw den Tod des Vaters nur erwartet oder herbeiwünscht.**
+- **Übersetzungen:** Erwartung: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („nahn“). Fast ein Wunsch: Hirsch („Laß nur … heran kommen“).
 - **„Dann will ich töten“** (we-ahrega, וְאַהַרְגָה): Die Form für den festen Willen.
 
 Schlagworte: Status constructus · Übersetzungsfrage
@@ -548,7 +561,8 @@ Schlagworte: Status constructus · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Objektzeichen trotz Passiv** (et diwre, אֶת־דִּבְרֵי): Vor „die Worte Esaws“ steht *et*, und das Verb bleibt in der Einzahl. Gedacht ist: „man berichtete die Worte“ (Gesenius § 121a, Joüon S. 431, Waltke S. 182).
-- **„Er tröstet sich an dir“** (mitnachem, מִתְנַחֵם): Hitpael von נחם. Das Gesenius-Wörterbuch übersetzt an dieser Stelle „Rache nehmen“. Raschi zur Stelle bleibt beim Trost: Esaw tröstet sich über den verlorenen Segen damit, dass er Jaakow töten will. Das Partizip beschreibt, was schon im Gang ist.
+- **„Er tröstet sich an dir“** (mitnachem, מִתְנַחֵם): Hitpael von נחם. HALOT versteht an dieser Stelle „Rache planen“. Septuaginta und Peschitta sagen: „er droht dir“. Raschi zur Stelle bleibt beim Trost: Esaw tröstet sich über den verlorenen Segen damit, dass er Jaakow töten will. Das Partizip beschreibt, was schon im Gang ist.
+- **Übersetzungen:** Trost: Philippson, Hirsch („tröstet sich“), Buber-Rosenzweig („vertröstet sich“). Rache: Goldschmidt („rachsinnt“), Zunz-Bibel („will sich an dir kühlen“). Nur der Plan: Mendelssohn („gehet damit um“). „Er lauert dir auf“: Targum Onkelos.
 
 Schlagworte: Passiv · et · Raschi
 
@@ -584,7 +598,7 @@ Schlagworte: Passiv · et · Raschi
 **Für Fortgeschrittene**
 
 - **Der Infinitiv wird mit Perfekt und Waw fortgesetzt:** „bis er sich wendet *und er vergisst*, dann sende ich“ (Joüon S. 372). Wo „bis“ aufhört und der Hauptsatz beginnt, zeigt nur der Sinn. Waltke setzt ihn bei „ich sende“ an (S. 537).
-- **„Warum sollte ich verlieren?“** (lama eschkal, לָמָה אֶשְׁכַּל): Keine Bitte um Auskunft, sondern eine Warnung: „dass ich nur nicht …“ (Gesenius-Wörterbuch, vgl. Waltke S. 508).
+- **„Warum sollte ich verlieren?“** (lama eschkal, לָמָה אֶשְׁכַּל): Keine Bitte um Auskunft, sondern eine Warnung: „dass ich nur nicht …“ (vgl. Waltke S. 508).
 - **„Euch beide an *einem* Tag“** (jom echad, יוֹם אֶחָד): Ohne Präposition: „an ein und demselben Tag“ (Gesenius § 118i). Wohl beide Söhne: Der eine wird getötet, der andere ist als Mörder verloren.
 
 Schlagworte: Infinitiv · Fragen
@@ -593,7 +607,7 @@ Schlagworte: Infinitiv · Fragen
 
 **Für Anfänger**
 
-- **„Ich bin meines Lebens überdrüssig“** (kazti be-chajjaj, קַצְתִּי בְחַיַּי): Von קוץ, „sich ekeln“. „Leben“ (chajjim) hat die Form einer Mehrzahl.
+- **„Ich bin meines Lebens überdrüssig“** (kazti be-chajjaj, קַצְתִּי בְחַיַּי): Von קוץ, „sich ekeln“. „Leben“ (chajjim) hat die Form einer Mehrzahl. Die Masora überliefert das Kof in *kazti* als kleinen Buchstaben (Vatikan, hebr. Hs. 14). In Torarollen ist es bis heute klein geschrieben.
 - **„Töchter Chets“** (benot chet, בְּנוֹת חֵת): Hetitische Frauen, wie Esaws Frauen in 26,34.
 
 **Für Fortgeschrittene**

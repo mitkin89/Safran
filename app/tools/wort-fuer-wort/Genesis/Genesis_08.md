@@ -2,7 +2,7 @@
 
 **Für Anfänger**
 
-- **„Gott gedachte“** (wajiskor, וַיִּזְכֹּר): Von „gedenken“ (sachar, זכר). Der Vers setzt nicht voraus, dass Gott Noach vergessen hatte. Gemeint ist: Er nimmt sich seiner an (Gesenius-Wörterbuch).
+- **„Gott gedachte“** (wajiskor, וַיִּזְכֹּר): Von „gedenken“ (sachar, זכר). Der Vers setzt nicht voraus, dass Gott Noach vergessen hatte. Gemeint ist: Er nimmt sich seiner an.
 - **„Wind“** (ruach, רוּחַ): Dasselbe Wort wie in 1,2. Dort kann es auch „Geist“ heißen, hier geht es um Luft, die das Wasser senkt.
 
 **Für Fortgeschrittene**
@@ -23,6 +23,7 @@ Schlagworte: Hifil · Seltene Wörter
 
 - **Das Gegenstück zu 7,11:** Dort brachen die „Quellen der Tehom“ auf und die „Luken des Himmels“ öffneten sich. Hier schließen sie sich in derselben Reihenfolge: erst unten, dann oben.
 - **Zurückgehalten, nicht beendet:** *Wajikkale* kommt von „zurückhalten“ (כלא, mit Alef). Fast gleich klingt „zu Ende sein“ (כלה, mit He).
+- **Übersetzungen:** „Zurückgehalten“ oder „gehemmt“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Hörte auf“: Mendelssohn. Der samaritanische Text schreibt das Verb ohne Alef. Das passt auch zu „zu Ende sein“.
 
 ## Genesis 8,3
 
@@ -42,13 +43,13 @@ Schlagworte: Infinitiv
 
 **Für Anfänger**
 
-- **„Sie ließ sich nieder“** (wattanach, וַתָּנַח): Von „ruhen“ (nuach, נוח). Man hört darin den Namen Noach.
+- **„Sie ließ sich nieder“** (wattanach, וַתָּנַח): Von „ruhen“ (nuach, נוח). Man hört darin den Namen Noach. Genau diese Form gibt es im Tanach zweimal, hält die Masora fest (Berlin, Ms. or. quart. 9). In Numeri 11,26 ist es der Geist, der sich so auf zwei Männern niederlässt.
 - **„Auf den Bergen von Ararat“** (hare ararat, הָרֵי אֲרָרָט): „Berge“ steht in der Mehrzahl.
 
 **Für Fortgeschrittene**
 
-- **Ararat ist hier eine Landschaft:** Das Gesenius-Wörterbuch denkt an eine Gegend in Armenien am Fluss Araxes. Der Vers nennt also keinen einzelnen Gipfel.
-- **Zählweise:** Der Monat hat eine Ordnungszahl („der siebte“), der Tag eine Grundzahl („siebzehn Tag“). Der siebzehnte war auch in 7,11 der Tag, an dem die Flut begann.
+- **Ararat ist hier eine Landschaft:** HALOT beschreibt ein Gebiet zwischen Vansee und Urmiasee. Der Vers nennt also keinen einzelnen Gipfel. Targum Onkelos und die Peschitta setzen dafür die „Berge von Kardu“, eine Gegend weiter südlich.
+- **Zählweise:** Der Monat hat eine Ordnungszahl („der siebte“), der Tag eine Grundzahl („siebzehn Tag“). Der siebzehnte war auch in 7,11 der Tag, an dem die Flut begann. Die Septuaginta nennt hier den *siebenundzwanzigsten*. Damit geht der Gleichklang verloren.
 
 Schlagworte: Namen · Wortspiel · Zahlen
 
@@ -73,7 +74,7 @@ Schlagworte: Namen · Wortspiel · Zahlen
 
 **Für Fortgeschrittene**
 
-- **„Das er gemacht hatte“** (ascher assa, אֲשֶׁר עָשָׂה): Das Fenster oder die Arche? Beides ist möglich. Das Gesenius-Wörterbuch bezieht den Satz auf das Schiff.
+- **„Das er gemacht hatte“** (ascher assa, אֲשֶׁר עָשָׂה): Das Fenster oder die Arche? Beides ist möglich. Alle sechs verglichenen deutschen Übersetzungen beziehen den Satz auf das Fenster.
 - **„Hatte gemacht“:** Das Hebräische hat keine eigene Form für die Vorvergangenheit. Das Perfekt im Nebensatz genügt.
 
 ## Genesis 8,7
@@ -86,6 +87,8 @@ Schlagworte: Namen · Wortspiel · Zahlen
 **Für Fortgeschrittene**
 
 - **„Er flog hin und her“ oder „er flog hinaus und kam gleich zurück“?** Wörtlich „er ging hinaus, hinausgehend und zurückkehrend“ (jazo waschow, יָצוֹא וָשׁוֹב). Waltke (S. 590) und Merwe (S. 182) hören eine wiederholte Bewegung. Nach Joüon folgt die Rückkehr sofort auf das Hinausfliegen (S. 395). **Davon hängt ab, ob der Rabe draußen kreiste oder nur kurz fort war.**
+- **Übersetzungen:** „Hin und her“: Zunz-Bibel („hin und wieder“), Philippson („ab und zu“), Goldschmidt („hin und wieder“), ebenso HALOT. Er kehrte jedes Mal zur Arche zurück: Mendelssohn, Hirsch. Raschi zur Stelle sieht ihn um die Arche kreisen.
+- **Das Gegenteil in den alten Übersetzungen:** Septuaginta und Peschitta sagen: „und er kehrte *nicht* zurück“. Die Septuaginta las wohl „nicht“ (לא) vor dem zweiten Verb. Dann war der Rabe, anders als die Taube beim ersten Flug, gleich verschwunden.
 - **„Bis zum Vertrocknen“** (jewoschet, יְבֹשֶׁת): Ein Infinitiv mit einer sehr seltenen Endung (Joüon S. 181, Gesenius § 70e).
 
 Schlagworte: Übersetzungsfrage · Infinitiv
@@ -95,12 +98,12 @@ Schlagworte: Übersetzungsfrage · Infinitiv
 **Für Anfänger**
 
 - **„Die Taube“** (ha-jona, הַיּוֹנָה): Im Hebräischen weiblich wie im Deutschen.
-- **„Ob das Wasser gering geworden war“** (hakallu, הֲקַלּוּ): *Ha-* leitet sonst eine Frage ein. Nach „sehen“ heißt es „ob“ (Gesenius-Wörterbuch).
+- **„Ob das Wasser gering geworden war“** (hakallu, הֲקַלּוּ): *Ha-* leitet sonst eine Frage ein. Nach „sehen“ heißt es „ob“.
 
 **Für Fortgeschrittene**
 
 - **„Leicht sein“** (kalal, קלל): Die Grundbedeutung ist „leicht, gering sein“. In Vers 21 kehrt die Wurzel im Piel wieder und heißt dort „verfluchen“.
-- **Beim Raben fehlt der Zweck:** Nur bei der Taube steht, wozu sie fliegt.
+- **Beim Raben fehlt der Zweck:** Nur bei der Taube steht, wozu sie fliegt. Die Septuaginta trägt den Zweck schon beim Raben nach.
 - **„Von ihm weg“** (me'itto, מֵאִתּוֹ): Zwei Präpositionen in einem Wort: „von mit ihm“, also aus seiner Nähe.
 
 ## Genesis 8,9
@@ -126,7 +129,7 @@ Schlagworte: Wortspiel · Stil
 
 **Für Fortgeschrittene**
 
-- **„Er wartete“** (wajachel, וַיָּחֶל): Die Wurzel ist umstritten. Das Gesenius-Wörterbuch stellt die Form zu חיל, hält sie aber für unsicher und erwägt eine Form von „harren“ (יחל) wie in Vers 12.
+- **„Er wartete“** (wajachel, וַיָּחֶל): Die Wurzel ist umstritten. Der Form nach passt sie zu חיל. HALOT stellt sie zu „warten, harren“ (יחל), dem Verb von Vers 12.
 - **„Andere sieben Tage“** (acherim, אֲחֵרִים): „Weitere“ sieben. Das setzt voraus, dass Noach schon vorher so lange gewartet hatte. Erzählt wird es nicht.
 
 ## Genesis 8,11
@@ -139,7 +142,9 @@ Schlagworte: Wortspiel · Stil
 
 **Für Fortgeschrittene**
 
-- **„Frisch abgerissen“** (taraf, טָרָף): Nur hier im Tanach. Verwandt mit „zerreißen“ (טרף). Das Gesenius-Wörterbuch übersetzt „frisch“. Das Wort trägt den Beweis: Ein angetriebenes altes Blatt hätte nichts bewiesen.
+- **„Frisch abgerissen“** (taraf, טָרָף): Als Beiwort steht das Wort nur hier. Manche leiten es von „zerreißen“ (טרף) ab. HALOT nimmt eine zweite Wurzel an, die im Arabischen „frisch sein“ heißt. Dazu passt Ezechiel 17,9, wo ein sehr ähnliches Wort die frischen Triebe meint. In beiden Fällen trägt das Wort den Beweis: Ein altes, angetriebenes Blatt hätte nichts bewiesen.
+- **Übersetzungen:** „Abgerissen“ oder „gepflückt“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Frisch gepflückt“: Goldschmidt. „Frisch“: HALOT. „Als Nahrung“: Hirsch. So deutet es ein Midrasch, den Raschi zur Stelle anführt.
+- **Beiwort oder Verb?** Mit diesen Vokalen steht das Wort laut Masora zweimal im Tanach (Vatikan, hebr. Hs. 14). In Hosea 6,1 ist es ein Verb: „Er hat *zerrissen*“. So liest es Raschi zur Stelle auch hier: „Er riss ab.“ Das Verb wäre männlich, „in *ihrem* Mund“ aber weiblich. Raschi schließt daraus, dass die Taube ein Männchen war.
 - **Aus „ob“ wird „dass“:** In Vers 8 sollte die Taube zeigen, *ob* das Wasser gesunken war. Nun weiß Noach, *dass* (ki, כִּי) es gesunken ist. Das Verb ist dasselbe.
 
 Schlagworte: Seltene Wörter
@@ -152,14 +157,14 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Er wartete“** (wajjijachel, וַיִּיָּחֶל): Der Form nach Nifal von „harren“ (יחל). Regelmäßig stünde dort ein Waw statt des Jod. Gesenius erwägt deshalb ein Piel oder die Form von Vers 10 (§ 69t).
+- **„Er wartete“** (wajjijachel, וַיִּיָּחֶל): Der Form nach Nifal von „harren“ (יחל). Regelmäßig stünde dort ein Waw statt des Jod. Gesenius erwägt deshalb ein Piel oder die Form von Vers 10 (§ 69t). Die Masora merkt an, dass die Form einmalig ist (Berlin, Ms. or. quart. 9).
 - **Das Fehlen ist die Nachricht:** Beim ersten Flug kam die Taube leer, beim zweiten mit einem Blatt, beim dritten gar nicht.
 
 ## Genesis 8,13
 
 **Für Anfänger**
 
-- **„Im 601. Jahr“** (be'achat wescheschmeot schana, בְּאַחַת וְשֵׁשׁ מֵאוֹת שָׁנָה): Gemeint ist Noachs Lebensjahr, siehe 7,11. Der Vers sagt es nicht eigens.
+- **„Im 601. Jahr“** (be'achat wescheschmeot schana, בְּאַחַת וְשֵׁשׁ מֵאוֹת שָׁנָה): Gemeint ist Noachs Lebensjahr, siehe 7,11. Der Vers sagt es nicht eigens. Die Septuaginta ergänzt es: „im Leben Noachs“.
 - **„Im ersten“** (barischon, בָּרִאשׁוֹן): Das Wort „Monat“ ist weggelassen.
 
 **Für Fortgeschrittene**
@@ -241,10 +246,11 @@ Schlagworte: Ketiv und Qere · Wortstellung
 
 - **„Altar“** (misbeach, מִזְבֵּחַ): Von „schlachten“ (sawach, זבח). Hier steht das Wort zum ersten Mal in der Tora.
 - **„Brandopfer“** (olot, עֹלֹת): Von „hinaufgehen“ (ala, עלה). „Er brachte dar“ (wajaal, וַיַּעַל) ist dieselbe Wurzel im Hifil: „er ließ hinaufgehen“.
+- **Übersetzungen:** Das Bild vom Aufsteigen behalten Hirsch („Emporopfer“) und Buber-Rosenzweig („Darhöhungen“). „Ganzopfer“, weil das ganze Tier verbrannt wird: Zunz-Bibel, Philippson, ähnlich Mendelssohn. „Brandopfer“: Goldschmidt.
 
 **Für Fortgeschrittene**
 
-- **„*Von* allem reinen Vieh“** (mikkol, מִכֹּל): *Min* nennt einen Teil: einige von jeder Art (Gesenius-Wörterbuch). „Rein“ setzt die Unterscheidung aus 7,2 voraus.
+- **„*Von* allem reinen Vieh“** (mikkol, מִכֹּל): *Min* nennt einen Teil: einige von jeder Art. „Rein“ setzt die Unterscheidung aus 7,2 voraus.
 - **Der Text nennt keinen Auftrag:** Zum Hinausgehen gab es einen Befehl, zum Opfer nicht.
 
 Schlagworte: Opfer · Gleiche Wurzel
@@ -255,13 +261,16 @@ Schlagworte: Opfer · Gleiche Wurzel
 
 - **„Er roch den Geruch“** (wajarach … reach, וַיָּרַח … רֵיחַ): Verb und Nomen haben dieselbe Wurzel.
 - **„Beruhigend“** (ha-nichoach, הַנִּיחֹחַ): Ein fester Ausdruck der Opfersprache. Mit „ließ sich nieder“ (V. 4) und „Ruheplatz“ (V. 9) klingt auch dieses Wort an Noach an.
+- **Übersetzungen:** „Lieblich“ oder „angenehm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Beruhigend“: HALOT, ähnlich Buber-Rosenzweig („Ruch des Geruhens“). „Willfahrung“: Hirsch. Targum Onkelos sagt nicht, dass Gott riecht: Er „nahm das Opfer mit Wohlgefallen an“.
 - **„Zu seinem Herzen“** (el libbo, אֶל לִבּוֹ): Er sprach bei sich.
 
 **Für Fortgeschrittene**
 
 - **„*Denn* das Sinnen … ist böse“ oder „*auch wenn* es böse ist“?** *Ki* (כִּי) lässt beides zu. In 6,5 war dasselbe böse „Sinnen“ (jezer, יֵצֶר) der Anlass der Flut. **Davon hängt ab, ob die Schwäche des Menschen hier der Grund der Schonung ist oder ob Gott ihn trotz ihr schont.**
+- **Übersetzungen:** „Denn“ oder „weil“: Targum Onkelos, Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. „Obwohl“: Zunz-Bibel. „Wenn“: Hirsch.
 - **„Verfluchen“** (lekallel, לְקַלֵּל): Nicht *arar* wie in 3,17, sondern Piel von „leicht sein“ (V. 8 und 11): jemanden gering machen.
-- **Zweimal „nicht mehr“:** Das Wort „noch“ (od, עוֹד) steht erst hinter, dann vor dem Infinitiv. Man kann daraus zwei Zusagen hören: „nicht *weiter* verfluchen“ und „nicht *noch einmal* schlagen“.
+- **Zweimal „nicht mehr“:** Das Wort „noch“ (od, עוֹד) steht erst hinter, dann vor dem Infinitiv. Man kann daraus zwei Zusagen hören: „nicht *weiter* verfluchen“ und „nicht *noch einmal* schlagen“. Raschi zur Stelle hört in der Verdopplung einen Schwur.
+- **„Wegen des Menschen“** (ba'awur, בַּעֲבוּר): Die Septuaginta hat: „wegen der *Werke* der Menschen“. Sie las wohl „Werk“ (עבד) mit Dalet statt Resch, wie schon in 3,17.
 
 Schlagworte: Übersetzungsfrage · Wortspiel · Opfer
 
@@ -270,12 +279,14 @@ Schlagworte: Übersetzungsfrage · Wortspiel · Opfer
 **Für Anfänger**
 
 - **„Saat und Ernte, Kälte und Hitze …“:** Acht Nomen in vier Paaren. Das Wort *kor* (קֹר) für „Kälte“ steht im Tanach nur hier.
-- **„Sie werden nicht aufhören“** (lo jischbotu, לֹא יִשְׁבֹּתוּ): Die Wurzel von „Schabbat“ (שׁבת), wie in 2,2. Gott ruhte, die Natur soll nicht ruhen.
+- **„Sie werden nicht aufhören“** (lo jischbotu, לֹא יִשְׁבֹּתוּ): Die Wurzel von „Schabbat“ (שׁבת), wie in 2,2. Gott ruhte, die Natur soll nicht ruhen. Hirsch und Buber-Rosenzweig übersetzen deshalb „feiern“.
 
 **Für Fortgeschrittene**
 
 - **Das „und“ zeigt die Paare an:** Zwischen den Paaren steht *we-*. Innerhalb der Paare steht *wa-*: *wachom*, *wachoref*, *walajla*. Nur das erste Paar weicht ab (Joüon S. 321).
-- **„Solange“** (od, עֹד): „Noch alle Tage der Erde“, das heißt, solange die Erde besteht (Gesenius-Wörterbuch). Die Zusage hat also ein Maß.
+- **„Und Ernte“** (we-kazir, וְקָצִיר): Die Masora verbindet zwei Stellen dieses Buches, an denen das Wort so steht (Vatikan, hebr. Hs. 14). Die andere ist 45,6. Dort gibt es in Ägypten fünf Jahre lang „kein Pflügen *und Ernten*“. Eine örtliche Hungersnot bleibt also möglich.
+- **„Solange“** (od, עֹד): „Noch alle Tage der Erde“, das heißt, solange die Erde besteht. Die Zusage hat also ein Maß.
+- **Übersetzungen:** „Solange“ die Erde besteht: Mendelssohn, Goldschmidt. „Fortan“ oder „hinfort“: Zunz-Bibel, Philippson, Buber-Rosenzweig. Hirsch macht daraus einen eigenen Satz: „immer sollen alle Erdentage sein“. **Davon hängt ab, ob der Vers eine Frist nennt oder nur den Beginn der Zusage.**
 - **Ein Verb für alle acht:** Nach mehreren Subjekten, die mit „und“ verbunden sind, steht es in der Mehrzahl (Gesenius § 146d).
 
 Schlagworte: Dichtung · Waw

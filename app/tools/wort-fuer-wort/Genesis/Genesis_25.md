@@ -3,11 +3,12 @@
 **Für Anfänger**
 
 - **„Awraham nahm noch einmal eine Frau“** (wajosef … wajikkach, וַיֹּסֶף … וַיִּקַּח): Wörtlich „er fügte hinzu und nahm“. So sagt das Hebräische „noch einmal“, wie in 4,2.
-- **„Ketura“** (קְטוּרָה): Der Name klingt an *ketoret* an, „Räucherwerk“.
+- **„Ketura“** (קְטוּרָה): Der Name klingt an *ketoret* an, „Räucherwerk“. HALOT leitet ihn von derselben Wurzel ab: „in duftenden Rauch gehüllt“.
 
 **Für Fortgeschrittene**
 
 - **Zwei gebeugte Verben statt Infinitiv:** In 4,2 folgt auf „hinzufügen“ ein Infinitiv, hier ein zweites Verb in derselben Form mit „und“ (Joüon S. 611).
+- **Übersetzungen:** „Nahm *wieder*“, also erst jetzt: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „*Hatte* noch genommen“, also vielleicht schon früher: Buber-Rosenzweig. Die Verbform selbst nennt gewöhnlich den nächsten Schritt.
 - **„Frau“ oder „Nebenfrau“?** Hier heißt Ketura *ischa* (אִשָּׁה). 1 Chronik 1,32 nennt sie „Nebenfrau“ (pilegesch). Raschi zur Stelle setzt sie mit Hagar gleich und deutet den Namen als Beinamen. Der Vers selbst führt sie wie eine neue Person ein.
 
 Schlagworte: Namen
@@ -30,7 +31,8 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Namen in der Mehrzahl:** *Aschurim*, *Letuschim* und *Le'ummim* enden auf -im. So heißen Stämme, nicht einzelne Menschen. Das Gesenius-Wörterbuch führt sie als arabische Volksstämme.
+- **Namen in der Mehrzahl:** *Aschurim*, *Letuschim* und *Le'ummim* enden auf -im. So heißen Stämme, nicht einzelne Menschen. HALOT führt sie als arabische Stämme. *Letuschim* stellt es zu לטש, dem Verb für das Schmieden in 4,22.
+- **Übersetzungen:** Namen: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Beschreibungen von Lebensweisen: Targum Onkelos (Leute in Lagern, in Zelten, auf Inseln) und Hirsch, der etwa „einzeln Gerüstete“ und „Staatengruppen“ übersetzt.
 - **„Schewa und Dedan“:** Dieses Paar steht auch in 10,7, dort unter den Nachkommen Chams.
 
 ## Genesis 25,4
@@ -52,7 +54,7 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Vier Wörter als eines:** *Et*, *kol*, *ascher* und *lo* sind mit Bindestrichen (Makkef) verbunden und werden als Einheit gelesen (Gesenius § 16a, Joüon S. 53).
-- **Fast dieselben Worte wie in 24,36:** Dort sagt der Knecht: „Er gab ihm alles, was ihm gehört.“ Der samaritanische Text ergänzt hier „*seinem Sohn*“.
+- **Fast dieselben Worte wie in 24,36:** Dort sagt der Knecht: „Er gab ihm alles, was ihm gehört.“ Der samaritanische Text ergänzt hier „*seinem Sohn*“, ebenso die Septuaginta und die Peschitta.
 
 ## Genesis 25,6
 
@@ -63,7 +65,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Weg von“** (me'al, מֵעַל): Wörtlich „von auf“. Man sagt es, wenn etwas auf einem lastet oder im Weg ist (Gesenius-Wörterbuch).
+- **„Weg von“** (me'al, מֵעַל): Wörtlich „von auf“. Gemeint ist „fort von“. So sagt Pharao in Exodus 10,28 zu Mosche: „Geh weg *von mir*!“ Awraham schafft Abstand zwischen den Halbbrüdern.
 - **„Als er noch lebte“** (be-odennu chaj, בְּעוֹדֶנּוּ חַי): Wörtlich „in seinem Noch, lebend“ (Merwe S. 448). Awraham regelt alles selbst, nicht erst das Erbe.
 - **„Nach Osten, ins Land des Ostens“** (kedma … kedem, קֵדְמָה … קֶדֶם): Zweimal dasselbe Wort, zuerst als Richtung, dann als Gegend.
 
@@ -89,8 +91,8 @@ Schlagworte: Seltene Wörter · Präpositionen
 
 **Für Fortgeschrittene**
 
-- **„Alt und satt“** (saken we-sawea, זָקֵן וְשָׂבֵעַ): Die Beiwörter sagen, in welchem Zustand er starb (Waltke S. 171). „Satt“ heißt hier „lebenssatt“. In 35,29 steht bei Jizchak die volle Wendung „satt *an Tagen*“. Der samaritanische Text hat sie auch hier.
-- **„Er wurde versammelt zu seinen Leuten“** (wajeassef, וַיֵּאָסֶף): Das steht vor dem Begräbnis in Vers 9. Die Wendung meint also nicht das Grab. *Ammim* (Mehrzahl) sind hier die Verwandten und Vorfahren (Gesenius-Wörterbuch).
+- **„Alt und satt“** (saken we-sawea, זָקֵן וְשָׂבֵעַ): Die Beiwörter sagen, in welchem Zustand er starb (Waltke S. 171). „Satt“ heißt hier „lebenssatt“. In 35,29 steht bei Jizchak die volle Wendung „satt *an Tagen*“. Der samaritanische Text, die Septuaginta und die Peschitta haben sie auch hier.
+- **„Er wurde versammelt zu seinen Leuten“** (wajeassef, וַיֵּאָסֶף): *Ammim* (Mehrzahl) sind hier die Verwandten von der Seite des Vaters. HALOT vermutet, dass die Wendung ursprünglich vom Familiengrab sprach. Hier ist mehr gemeint: Sie steht vor dem Begräbnis in Vers 9, und in der Höhle liegt bisher nur Sara.
 
 Schlagworte: Tod und Begräbnis · Redewendung
 
@@ -114,7 +116,7 @@ Schlagworte: Tod und Begräbnis · Redewendung
 **Für Fortgeschrittene**
 
 - **„Dort“** (schamma, שָׁמָּה): Mit der Endung -a, die sonst „dorthin“ bedeutet. Hier meint sie nur den Ort.
-- **„Er wurde begraben“** (kubbar, קֻבַּר): Pual, das Passiv zum Piel. Das Gesenius-Wörterbuch nennt diese Form nur für diesen Vers. Das Verb steht in der Einzahl und nennt danach noch Sara (Waltke S. 421).
+- **„Er wurde begraben“** (kubbar, קֻבַּר): Pual, das Passiv zum Piel. So steht dieses Verb nur hier. HALOT hält die Form eher für ein altes Passiv des Kal. Das Verb steht in der Einzahl und nennt danach noch Sara (Waltke S. 421).
 
 Schlagworte: Passiv · Kongruenz
 
@@ -161,7 +163,7 @@ Schlagworte: Toledot
 
 **Für Anfänger**
 
-- **„Tema“** (תֵימָא): Ein Ort in Nordarabien, der heute noch so ähnlich heißt (Gesenius-Wörterbuch).
+- **„Tema“** (תֵימָא): Eine Oasenstadt in Nordarabien, die heute Taima heißt. Hier ist es der Name eines Sohnes.
 
 **Für Fortgeschrittene**
 
@@ -171,13 +173,14 @@ Schlagworte: Toledot
 
 **Für Anfänger**
 
-- **„Gehöfte“ und „Zeltlager“** (chazerim, tirot): *Chazer* ist ein umhegter Platz ohne Stadtmauer, *tira* ein Lager mit Steinwall (Gesenius-Wörterbuch).
+- **„Gehöfte“ und „Zeltlager“** (chazerim, tirot): *Chazer* ist ein umhegter Platz ohne Stadtmauer, *tira* ein Lager, das ein Steinwall schützt.
+- **Übersetzungen zu „Zeltlager“** (tirot, טִירֹת): Ein Lager: Goldschmidt („Zeltlagern“), Buber-Rosenzweig („Ringlagern“). „Hürden“ für das Vieh: Zunz-Bibel. Etwas Festes: Mendelssohn („Schlössern“), Philippson und Hirsch („Burgen“), ähnlich Targum Onkelos („befestigte Städte“).
 - **„Zwölf Fürsten“** (schnem asar nesi'im, שְׁנֵים־עָשָׂר נְשִׂיאִם): So war es in 17,20 versprochen.
 
 **Für Fortgeschrittene**
 
 - **„Dies sind *sie*, die Söhne Jischmaels“** (elle hem, אֵלֶּה הֵם): Das zusätzliche „sie“ steht hier im Rückblick auf die Liste. In Vers 13, wo „diese“ nach vorn weist, fehlt es (Joüon S. 539).
-- **„Nach ihren Stämmen“** (le-ummotam, לְאֻמֹּתָם): Das Wort *umma* steht im Tanach nur dreimal.
+- **„Nach ihren Stämmen“** (le-ummotam, לְאֻמֹּתָם): Das Wort *umma* steht im Tanach nur dreimal. Dieselben Buchstaben heißen in Klagelieder 2,12 „zu ihren *Müttern*“ (le-immotam). Auf diese Stelle weist die Masora hin (Berlin, Ms. or. quart. 9).
 
 Schlagworte: Seltene Wörter
 
@@ -199,7 +202,8 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Er fiel“** (nafal, נָפָל): In 16,12 hieß es von Jischmael: „Vor allen seinen Brüdern wird er *wohnen*“ (jischkon). Hier steht an derselben Stelle „fallen“. Raschi zur Stelle versteht „er wohnte“. Das Gesenius-Wörterbuch schlägt „sich niederlassen“ vor und nennt es unsicher. **Davon hängt ab, ob der Satz friedlich oder feindlich klingt:** „Fallen“ kann auch „herfallen über“ heißen.
+- **„Er fiel“** (nafal, נָפָל): In 16,12 hieß es von Jischmael: „Vor allen seinen Brüdern wird er *wohnen*“ (jischkon). Hier steht an derselben Stelle „fallen“. Raschi zur Stelle versteht „er wohnte“. Ebenso die Peschitta. HALOT denkt an ein Volk, das sich „gegenüber“ oder „im Gegensatz zu“ den Brüdern niederlässt. Die Masora stellt beide Stellen nebeneinander: „zweimal“ steht „vor allen seinen Brüdern“, das andere Mal mit „wird er wohnen“ (München, Cod. hebr. 2). **Davon hängt ab, ob der Satz friedlich oder feindlich klingt:** „Fallen“ kann auch „herfallen über“ heißen.
+- **Übersetzungen:** „Wohnte“ oder „ließ er sich nieder“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Lag zur Seite“: Mendelssohn. Feindlich: Buber-Rosenzweig („fiel er ins Gesicht“).
 - **Erst Mehrzahl, dann Einzahl:** „*Sie* wohnten“, „*er* fiel“. Das zweite Verb sieht den Stamm als eine Person.
 
 Schlagworte: Übersetzungsfrage
@@ -238,7 +242,7 @@ Schlagworte: Toledot
 **Für Fortgeschrittene**
 
 - **„Er ließ sich *von ihm* erbitten“** (lo, לוֹ): Beim Passiv kann *le-* nennen, von wem etwas ausgeht (Gesenius § 121f). Waltke versteht den Nifal als „sich erbitten *lassen*“ (S. 390).
-- **„Für“ oder „gegenüber“ seiner Frau** (lenochach, לְנֹכַח): Grundbedeutung „gegenüber“. Nach einem Verb des Bittens versteht das Gesenius-Wörterbuch „für“. Raschi zur Stelle bleibt beim Ort: Er betete in einer Ecke, sie in der anderen. **Davon hängt ab, ob nur Jizchak betet oder beide.**
+- **„Für“ oder „gegenüber“ seiner Frau** (lenochach, לְנֹכַח): Grundbedeutung „gegenüber“. Nach einem Verb des Bittens verstehen HALOT und die meisten Übersetzer „für“. Raschi zur Stelle bleibt beim Ort: Er betete in einer Ecke, sie in der anderen. **Davon hängt ab, ob nur Jizchak betet oder beide.**
 
 Schlagworte: Nifal · Wortspiel · Übersetzungsfrage
 
@@ -251,7 +255,8 @@ Schlagworte: Nifal · Wortspiel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Wenn es so ist, wozu dann ich?“** (im ken lamma se anochi, אִם־כֵּן לָמָּה זֶּה אָנֹכִי): Der Satz bricht ab, ein Verb fehlt. Man ergänzt etwa „lebe ich“ oder „bin ich schwanger geworden“. *Se* („dies“) verstärkt nur die Frage: „warum denn?“ (Gesenius-Wörterbuch).
+- **„Wenn es so ist, wozu dann ich?“** (im ken lamma se anochi, אִם־כֵּן לָמָּה זֶּה אָנֹכִי): Der Satz bricht ab, ein Verb fehlt. Man ergänzt etwa „lebe ich“ oder „bin ich schwanger geworden“. *Se* („dies“) verstärkt nur die Frage: „warum denn?“
+- **Übersetzungen:** Eine Frage nach dem eigenen Dasein, „wozu bin ich“: Goldschmidt, ähnlich Buber-Rosenzweig („wozu nur bin ich?“). So auch die Peschitta: „Wozu *lebe* ich?“ Eine Frage nach diesem Zustand, „bin ich dies“: Zunz-Bibel, Philippson. Reue über den Kinderwunsch: Mendelssohn („warum habe ich es denn gewünscht?“).
 - **Stoßen oder laufen?** Raschi zur Stelle bringt die Deutung, das Verb komme von „laufen“ (רוץ): Die Kinder drängten hinaus. Zur Form passt רצץ besser, denn das Zade steht doppelt.
 
 Schlagworte: Übersetzungsfrage · Fragen
@@ -268,6 +273,7 @@ Schlagworte: Übersetzungsfrage · Fragen
 - **Ein Spruch in vier Zeilen:** Je zwei sagen Verwandtes: Völker im Leib, Nationen aus dem Schoß.
 - **„Mächtiger als“** (mi-le'om, מִלְאֹם): Der Vergleich mit *min*. Welches der beiden Völker stärker ist, bleibt offen.
 - **Wer dient wem?** (we-raw ja'awod za'ir, וְרַב יַעֲבֹד צָעִיר): Beide Nomen stehen ohne Artikel und ohne *et*. Näher liegt, das erste als Subjekt zu lesen: „Der Ältere wird dem Jüngeren dienen.“ In der Dichtung kann aber auch das Objekt vorn stehen. Dann hieße es: „Dem Älteren wird der Jüngere dienen.“ **Die Grammatik allein schließt die zweite Lesart nicht aus.**
+- **Übersetzungen:** „Der Ältere dient“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch bezieht *raw* und *za'ir* nicht auf das Alter: „der *mächtige* dem geringeren“.
 
 Schlagworte: Dichtung · Übersetzungsfrage · Wortstellung
 
@@ -293,7 +299,7 @@ Schlagworte: Dichtung · Übersetzungsfrage · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Er kam heraus, rötlich“:** Das Beiwort hat keinen Artikel, „der Erste“ schon. Es gehört also nicht zu „der Erste“, sondern sagt, wie er herauskam (Joüon S. 426, Waltke S. 172).
-- **Zwei versteckte Namen:** „Rot“ weist auf Edom voraus (Vers 30), „Haar“ auf Se'ir, das Land Esaws (32,4 und 36,8). Der Name „Esaw“ selbst wird nicht erklärt.
+- **Zwei versteckte Namen:** „Rot“ weist auf Edom voraus (Vers 30), „Haar“ auf Se'ir, das Land Esaws (32,4 und 36,8). Der Name „Esaw“ selbst wird nicht erklärt. Buber-Rosenzweig fügen eine Deutung hinzu: „Rauher“.
 - **„*Sie* nannten“** (wajikre'u, וַיִּקְרְאוּ): Mehrzahl ohne genanntes Subjekt, also „man nannte“.
 
 Schlagworte: Namen · Wortspiel
@@ -310,6 +316,7 @@ Schlagworte: Namen · Wortspiel
 - **„Seine Hand die Ferse haltend“:** Ein Nebenumstand im Partizip. Er malt das Bild, während die Erzählung kurz stillsteht. *Achas* steht hier mit *be-*, „fassen *an*“ (Waltke S. 166).
 - **„Als sie sie gebar“** (be-ledet otam, בְּלֶדֶת אֹתָם): Infinitiv mit Objekt (Gesenius § 115c). Wer gebiert, sagt der Satz nicht. Gemeint ist Riwka.
 - **„Er nannte“:** Bei Esaw Mehrzahl, hier Einzahl. Der samaritanische Text hat auch hier die Mehrzahl. Zwanzig Jahre liegen zwischen Hochzeit und Geburt, vgl. Vers 20.
+- **Übersetzungen:** „*Er* nannte“: Mendelssohn, Hirsch. „*Man* nannte“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig.
 
 Schlagworte: Namen · Wortspiel · Infinitiv
 
@@ -322,7 +329,8 @@ Schlagworte: Namen · Wortspiel · Infinitiv
 
 **Für Fortgeschrittene**
 
-- **Was heißt „tam“?** (תָּם): Die Wurzel meint „ganz, vollständig“. Von Menschen heißt es oft „redlich“, so bei Ijob (Ijob 1,1). Hier schlägt das Gesenius-Wörterbuch „häuslich, gesittet“ vor, als Gegensatz zu Esaw. Raschi zur Stelle: einer, der sich nicht aufs Täuschen versteht. **Davon hängt ab, ob das Wort Jaakows Charakter lobt oder nur seine Lebensart beschreibt.**
+- **Was heißt „tam“?** (תָּם): Die Wurzel meint „ganz, vollständig“. Von Menschen heißt es oft „redlich“, so bei Ijob (Ijob 1,1). Hier versteht HALOT „gesittet“, als Gegensatz zu Esaw, dem Mann der Wildnis. Raschi zur Stelle: einer, der sich nicht aufs Täuschen versteht. **Davon hängt ab, ob das Wort Jaakows Charakter lobt oder nur seine Lebensart beschreibt.**
+- **Übersetzungen:** Ein Lob: Mendelssohn („frommer“), Targum Onkelos („vollkommen“), Hirsch („sich ganz hingebender“). Eine Lebensart: Zunz-Bibel, Philippson, Buber-Rosenzweig („schlichter“), Goldschmidt („friedlicher“).
 - **Dreimal „Mann“** (isch): Zweimal bei Esaw, einmal bei Jaakow. Beide werden mit derselben Art von Wendung vorgestellt, damit man sie vergleicht.
 
 Schlagworte: Übersetzungsfrage · Gegenüberstellung
@@ -336,7 +344,8 @@ Schlagworte: Übersetzungsfrage · Gegenüberstellung
 **Für Fortgeschrittene**
 
 - **„Er gewann lieb“, „sie liebt“:** Von Jizchak steht die Erzählform (wajeehaw, וַיֶּאֱהַב), von Riwka das Partizip (ohewet, אֹהֶבֶת). Das Partizip beschreibt einen Dauerzustand (Joüon S. 361, Waltke S. 616). Einen Grund nennt der Vers nur bei Jizchak.
-- **„In *seinem* Mund“** (be-fiw, בְּפִיו): Wessen Mund? Gewöhnlich Jizchaks: Das Wild war nach seinem Geschmack (Gesenius-Wörterbuch). Raschi zur Stelle bringt daneben eine Deutung auf Esaws Mund: Er fing den Vater mit Worten. Das Fürwort lässt beides zu.
+- **„In *seinem* Mund“** (be-fiw, בְּפִיו): Wessen Mund? Gewöhnlich Jizchaks: Das Wild war nach seinem Geschmack. Raschi zur Stelle bringt daneben eine Deutung auf Esaws Mund: Er fing den Vater mit Worten. Das Fürwort lässt beides zu. Der samaritanische Text und die Septuaginta haben „*sein* Wild“, also Esaws Beute.
+- **Übersetzungen:** Jizchaks Mund: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. Esaws Mund: Hirsch („Jäger mit dem Munde“).
 
 Schlagworte: Partizip · Übersetzungsfrage
 
@@ -349,7 +358,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Ein Verb mit Nebenklang:** Der Hifil heißt sonst „vermessen handeln“, nur hier „kochen“ (Gesenius-Wörterbuch).
+- **Ein Verb mit Nebenklang:** Der Hifil heißt sonst „vermessen handeln“, nur hier „kochen“. HALOT erklärt beides aus einer Grundbedeutung „heiß sein“. Man kann im Kochen also schon das Hitzige hören.
 - **„Und er war erschöpft“** (we-hu ajef, וְהוּא עָיֵף): Ein Satz ohne Verb. Er nennt den Zustand, in dem Esaw ankommt.
 
 Schlagworte: Seltene Wörter
@@ -359,12 +368,13 @@ Schlagworte: Seltene Wörter
 **Für Anfänger**
 
 - **„Lass mich schlingen“** (hal'iteni, הַלְעִיטֵנִי): Das Verb steht im Tanach nur hier. Es ist derber als „gib mir zu essen“.
+- **Übersetzungen:** „Schlingen“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Nur „kosten“: Mendelssohn, Targum Onkelos.
 - **„Edom“** (אֱדוֹם): Der Name wird mit „rot“ (adom, אָדֹם) erklärt.
 
 **Für Fortgeschrittene**
 
 - **„Das Rote, das Rote da“** (ha-adom ha-adom ha-se, הָאָדֹם הָאָדֹם הַזֶּה): Joüon versteht die Verdopplung als Steigerung: „dies sehr Rote“ (S. 491). Man kann auch Hast darin hören. Esaw nennt das Gericht nicht beim Namen, nur bei der Farbe.
-- **„Darum nannte man“** (kara, קָרָא): Ohne genanntes Subjekt, wie in 21,31.
+- **„Darum nannte man“** (kara, קָרָא): Ohne genanntes Subjekt, wie in 21,31. Hirsch versteht Esaw selbst als Subjekt: „nannte *er sich* Edom“.
 
 Schlagworte: Namen · Wortspiel · Seltene Wörter
 
@@ -377,9 +387,10 @@ Schlagworte: Namen · Wortspiel · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Heute“ oder „zuerst“?** (ka-jom, כַיּוֹם): Wörtlich „wie der Tag“. Merwe (S. 172) und Joüon (S. 104) verstehen „zuerst“, ebenso das Gesenius-Wörterbuch: „zuvor“. **Dann stellt Jaakow eine Bedingung: erst der Verkauf, dann das Essen.**
+- **„Heute“ oder „zuerst“?** (ka-jom, כַיּוֹם): Wörtlich „wie der Tag“. Merwe (S. 172) und Joüon (S. 104) verstehen „zuerst“. HALOT nennt für diesen Vers beides, „jetzt“ und „zuerst“. **Bei „zuerst“ stellt Jaakow eine Bedingung: erst der Verkauf, dann das Essen.**
+- **Übersetzungen:** „Sofort“: Mendelssohn, Philippson, ähnlich Buber-Rosenzweig („gleich des Tags“). „Heute“: Zunz-Bibel. „Tagesklar“: Goldschmidt. So auch Raschi zur Stelle: Der Verkauf soll klar sein wie der Tag.
 - **„*Mir*“ am Ende** (li, לִי): Ein so kurzes Wort steht sonst gern gleich hinter dem Verb. Die späte Stellung kann es betonen (Joüon S. 551).
-- **Ungewöhnlicher Vokal:** Man würde *mochra* erwarten (Gesenius § 48i, Joüon S. 132).
+- **Ungewöhnlicher Vokal:** Man würde *mochra* erwarten (Gesenius § 48i, Joüon S. 132). Die Masora warnt vor einer Verwechslung: Mit hörbarem He am Ende heißt fast dieselbe Form „ihr Wert“ (Berlin, Ms. or. quart. 9). So steht sie in Sprüche 31,10.
 
 Schlagworte: Übersetzungsfrage · Imperativ · Wortstellung
 
@@ -391,7 +402,7 @@ Schlagworte: Übersetzungsfrage · Imperativ · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Jetzt oder irgendwann?** Das Gesenius-Wörterbuch versteht „dem Tode nahe sein“. Dann übertreibt Esaw seinen Hunger. Man kann auch allgemein verstehen: „Ich muss ja doch einmal sterben.“
+- **Jetzt oder irgendwann?** Entweder sagt Esaw: „Ich bin dem Tod nahe.“ Dann übertreibt er seinen Hunger. Oder er meint es allgemein: „Ich muss ja doch einmal sterben.“ In der Peschitta sagt er es nur „in seinem Herzen“.
 - **„Wozu mir eine Erstgeburt?“** (lamma se li, לָמָּה זֶּה לִי): Er sagt „*eine* Erstgeburt“, ohne Artikel und ohne „meine“. Jaakow hatte „*deine* Erstgeburt“ gesagt.
 
 ## Genesis 25,33

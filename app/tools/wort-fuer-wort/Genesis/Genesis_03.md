@@ -9,7 +9,9 @@
 
 - **„Der listigste“:** „Mehr als *alle*“ ergibt den höchsten Grad (Waltke S. 270, Merwe S. 272).
 - **„Hat Gott wirklich gesagt …?“** (af ki, אַף כִּי): Eine Frage ohne Fragewort. Joüon löst auf: „Ist es auch so, *dass* er gesagt hat?“ (S. 554 Anm.).
+- **Übersetzungen:** Eine *Frage*: Mendelssohn, Philippson, Goldschmidt, HALOT. Ein *Einwand*, der abbricht: Zunz-Bibel, Buber-Rosenzweig („Ob schon Gott sprach“). Beides, erst Einwand, dann Frage: Hirsch.
 - **„Nicht von jedem Baum“ oder „von keinem Baum“?** *Lo … mi-kol* kann beides heißen. Gesenius (§ 152b) und Merwe (S. 465) verstehen „von *keinem*“, Joüon „nicht von *jedem*“ (§ 160k). **Im ersten Fall verdreht die Schlange das Gebot, im zweiten gibt sie es richtig wieder und fragt nur scheinheilig.**
+- **Übersetzungen:** „Von *keinem*“: Goldschmidt, HALOT. „Nicht von *jedem*“: Philippson.
 
 Schlagworte: Wortspiel · Steigerung · Verneinung
 
@@ -29,7 +31,7 @@ Schlagworte: Wortspiel · Steigerung · Verneinung
 **Für Anfänger**
 
 - **„Damit ihr nicht sterbt“** (pen temutun, פֶּן־תְּמֻתוּן): *Pen* warnt vor einer Folge.
-- **„Nicht berühren“** (lo tigge'u, לֹא תִגְּעוּ): Davon stand in 2,17 nichts.
+- **„Nicht berühren“** (lo tigge'u, לֹא תִגְּעוּ): Davon stand in 2,17 nichts. Raschi zur Stelle: Sie fügte zum Gebot etwas hinzu und kam gerade dadurch dazu, etwas davon wegzunehmen.
 
 **Für Fortgeschrittene**
 
@@ -45,6 +47,7 @@ Schlagworte: Wortspiel · Steigerung · Verneinung
 **Für Fortgeschrittene**
 
 - **Ungewöhnliche Stellung des „nicht“:** Es steht sonst direkt vor dem gebeugten Verb: „sterben *nicht* werdet ihr“. Hier steht es vor beiden (Joüon § 123o). Man kann darin ein Zitat von 2,17 hören. Joüon hält eine solche Anspielung nicht für sehr wahrscheinlich.
+- **Übersetzungen:** Der Tod wird ganz *bestritten*: Mendelssohn, Philippson, Goldschmidt, HALOT. Nur, dass er *sofort* kommt: Hirsch („nicht alsobald“).
 
 ## Genesis 3,5
 
@@ -56,6 +59,8 @@ Schlagworte: Wortspiel · Steigerung · Verneinung
 **Für Fortgeschrittene**
 
 - **„Erkennend Gut und Böse“** (jod'e, יֹדְעֵי): Mehrzahl. Es kann zu „ihr“ gehören („ihr werdet … Erkennende“) oder zu „elohim“, dann wären „göttliche Wesen“ gemeint. So übersetzt Waltke (S. 203).
+- **Übersetzungen zu „wie Gott“** (ke-elohim, כֵּאלֹהִים): „Gott“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Göttliche Wesen“: Mendelssohn. „Große, Mächtige“: Targum Onkelos.
+- **Dreimal im Tanach:** So zählt die Masora „wie Gott“ (Berlin, Ms. or. quart. 9). In Psalm 77,14 ist sicher Gott selbst gemeint. In Sacharja 12,8 steht „wie der Engel des EWIGEN“ gleich daneben. So belegen die beiden anderen Stellen beide Deutungen.
 - **„Und“ nach der Zeitangabe:** „Am Tag, da ihr davon esst, *und* es öffnen sich …“. Das Waw leitet hier den Hauptsatz ein (Waltke S. 537, vgl. Merwe S. 185).
 
 Schlagworte: Plural · Waw
@@ -70,8 +75,9 @@ Schlagworte: Plural · Waw
 **Für Fortgeschrittene**
 
 - **„Ihrem Mann, der *bei ihr war*“:** „Bei ihr“ gehört zu „Mann“, nicht zu „sie gab“ (Joüon § 132a, Gesenius § 131t, Waltke S. 74). Er kommt also nicht erst später dazu.
-- **Kurze Schritte:** sehen, nehmen, essen, geben, essen. Nach drei langen Begründungen geht alles sehr schnell.
+- **Kurze Schritte:** sehen, nehmen, essen, geben, essen. Nach drei langen Begründungen geht alles sehr schnell. Der samaritanische Text und die Septuaginta enden mit „und *sie* aßen“.
 - **„Um klug zu werden“** (lehaskil, לְהַשְׂכִּיל): Hifil. Es kann auch heißen „anzusehen“. Dann stünde zweimal dasselbe da.
+- **Übersetzungen:** Klug werden, begreifen: Philippson, Buber-Rosenzweig, HALOT. Betrachten: Targum Onkelos, Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, ebenso Septuaginta und Peschitta. **Davon hängt ab, ob die Frau Klugheit sucht oder nur etwas Schönes sieht.**
 
 ## Genesis 3,7
 
@@ -89,13 +95,15 @@ Schlagworte: Plural · Waw
 
 **Für Anfänger**
 
-- **„Stimme“ oder „Geräusch“** (kol, קוֹל): Das Wort heißt beides.
+- **„Stimme“ oder „Geräusch“** (kol, קוֹל): Das Wort heißt beides. „Geräusch“ sagt Goldschmidt, „Schall“ Buber-Rosenzweig. HALOT denkt an Schritte.
 - **„Beim Wind des Tages“** (le-ruach ha-jom, לְרוּחַ הַיּוֹם): Die kühle Tageszeit.
 
 **Für Fortgeschrittene**
 
 - **„Umhergehend“** (mithallech, מִתְהַלֵּךְ): Hitpael von „gehen“: hin und her gehen, ohne Ziel (Waltke S. 427). Ohne Artikel, also kein Beiwort, sondern ein Zustand: „*wie er* umherging“ (Joüon § 127a, Gesenius § 118p).
 - **„Es versteckte sich der Mensch und seine Frau“:** Das Verb steht in der Einzahl, obwohl zwei handeln. Es kommt vor dem Subjekt und richtet sich nach dem ersten.
+- **„Zum Wind des Tages“** (le-ruach, לְרוּחַ): *Ruach* kann auch die Himmelsrichtung sein. Raschi zur Stelle denkt an den Westen, wo die Sonne am Abend steht. Die samaritanische Aussprache setzt nach HALOT ein anderes Wort voraus, *rewach*, „Erleichterung“. Dazu passt Targum Onkelos: „zur *Ruhe* des Tages“.
+- **Übersetzungen:** „Kühlung“, „Kühle“: Zunz-Bibel, Philippson, Goldschmidt. „Tageswind“: Buber-Rosenzweig. „*Seite* des Tages“: Mendelssohn, Hirsch. „Wende des Tages“, also Abend: Peschitta, ähnlich die Septuaginta.
 
 ## Genesis 3,9
 
@@ -106,12 +114,13 @@ Schlagworte: Plural · Waw
 **Für Fortgeschrittene**
 
 - **Frage als Gesprächsanfang:** Die Grammatik verrät nicht, ob der Fragende die Antwort kennt. Ebenso „Wo ist Hewel?“ in 4,9.
+- **„Wo bist du?“ oder „Ach!“:** Die Masora nennt die Form „einmalig“ (Vatikan, hebr. Hs. 14). Dieselben vier Buchstaben (איכה) liest man sonst meist *echa*, „wie“ oder „ach, wie“. So beginnen die Klagelieder. Bereschit Rabba 19,9 verbindet beides: Gott klagt über Adam wie später über Jisrael.
 
 ## Genesis 3,10
 
 **Für Anfänger**
 
-- **„Ich fürchtete mich“** (wa'ira, וָאִירָא): Von „fürchten“ (jare, ירא).
+- **„Ich fürchtete mich“** (wa'ira, וָאִירָא): Von „fürchten“ (jare, ירא). Die Peschitta las „ich *sah*“, von ראה: „ich sah, dass ich nackt bin“. Beide Verben sehen in dieser Form fast gleich aus.
 
 **Für Fortgeschrittene**
 
@@ -165,6 +174,7 @@ Schlagworte: Wortstellung · Stil
 **Für Fortgeschrittene**
 
 - **„Verflucht *vor* allem Vieh“** (mi-kol, מִכָּל): Dasselbe *mi-kol* wie „listiger *als alle*“ in Vers 1 (Waltke S. 270). Der Rang der Schlange wird mit denselben Worten umgekehrt. *Min* kann allerdings auch „weg von“ heißen: aus dem Kreis der Tiere ausgestoßen.
+- **Übersetzungen:** „*Mehr als*“: Hirsch. „*Weg* von“: HALOT, wohl auch Philippson („von allem Viehe“). „Vor allem Vieh“, was beides offenlässt: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig.
 - **Nur die Schlange wird nicht gefragt:** Mann und Frau bekommen eine Frage, sie sofort das Urteil.
 
 ## Genesis 3,15
@@ -179,7 +189,8 @@ Schlagworte: Wortstellung · Stil
 - **„*Er* … und *du*“** (hu … we-atta, הוּא … וְאַתָּה): Die Fürwörter stellen beide einander gegenüber (Joüon § 146a, Merwe S. 295, Waltke S. 295).
 - **Wer ist „er“?** Das Wort bezieht sich auf „Same“, und das ist im Hebräischen männlich. Die Einzahl folgt also aus der Grammatik und meint die Nachkommen insgesamt.
 - **„Am Kopf, an der Ferse“:** Beide Wörter stehen ohne Präposition. Sie sagen, *wo* es trifft (Joüon § 126g, Waltke S. 172).
-- **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. „Zermalmen“ passt am besten zum Kopf (Gesenius-Wörterbuch). Im Hebräischen tun beide mit demselben Verb dasselbe.
+- **Ein unsicheres Verb** (schuf, שׁוף): Nur hier und noch in Psalm 139,11 und Ijob 9,17. Im Hebräischen tun beide mit demselben Verb dasselbe. HALOT nimmt deshalb *eine* Wurzel an, etwa „hart packen“. Andere sehen zwei Verben, die gleich klingen: „zermalmen“ und „schnappen“. So auch Raschi zur Stelle: zermalmen und, bei der Schlange, zischen.
+- **Übersetzungen:** *Ein* Verb für beide: Mendelssohn („verwunden“), Philippson („trachten“), Hirsch („treffen“), Goldschmidt („schnappen“), Buber-Rosenzweig („stößt“). *Zwei* Verben: Zunz-Bibel („zermalmen“ und „stechen“), ebenso die Peschitta. Die Septuaginta sagt wohl beide Male „auflauern“.
 
 Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
@@ -188,13 +199,15 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 **Für Anfänger**
 
 - **„Vermehren, ja vermehren“** (harba arbe, הַרְבָּה אַרְבֶּה): Dieselbe Wendung ist in 22,17 ein Segen (siehe Karte „Infinitivus absolutus“).
-- **„Mühe“** (izzawon, עִצָּבוֹן): Dasselbe Wort gilt in Vers 17 dem Mann.
+- **„Mühe“** (izzawon, עִצָּבוֹן): Dasselbe Wort gilt in Vers 17 dem Mann. Sonst steht es nur noch in 5,29, bei der Geburt Noachs.
 
 **Für Fortgeschrittene**
 
-- **„Deine Mühe und deine Schwangerschaft“:** Oft versteht man beides als eines: „die Mühe deiner Schwangerschaft“.
+- **„Deine Mühe und deine Schwangerschaft“:** Oft versteht man beides als eines: „die Mühe deiner Schwangerschaft“. So Zunz-Bibel und HALOT.
 - **„Nach deinem Mann dein Verlangen“:** „Nach deinem Mann“ steht betont voran, ein Verb fehlt (Joüon § 154ff).
-- **„Verlangen“** (teschuka, תְּשׁוּקָה): Nur dreimal im Tanach. In 4,7 kehrt der ganze Satz fast wörtlich wieder, dort von der Sünde, die nach Kajin verlangt.
+- **„Verlangen“** (teschuka, תְּשׁוּקָה): Nur dreimal im Tanach. In 4,7 kehrt der ganze Satz fast wörtlich wieder, dort von der Sünde, die nach Kajin verlangt. Septuaginta und Peschitta sagen „Hinwendung“. Sie lasen wohl *teschuwa* (תשובה), „Rückkehr“, statt *teschuka*. Auch Targum Onkelos hat ein Wort von „zurückkehren“.
+- **„Er wird“ oder „er soll“?** (jimschol, יִמְשָׁל): Die Form kann beides heißen. **Davon hängt ab, ob der Satz ein Gebot ist oder eine Folge beschreibt.**
+- **Übersetzungen:** „Er *wird* herrschen“: Hirsch. „Er *soll*“ oder „er herrsche“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig.
 
 ## Genesis 3,17
 
@@ -208,6 +221,7 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 - **„Auf die Stimme hören“** mit *le-* (לְקוֹל), nicht mit *be-* wie in 22,18. Vgl. Waltke S. 207.
 - **„Du wirst ihn essen“** (tochalenna, תֹּאכֲלֶנָּה): Wörtlich „du wirst den *Erdboden* essen“, gemeint ist, was er trägt. Fünfmal steht in den Versen 17 bis 19 „essen“.
 - **Mensch und Erdboden:** Das Wortpaar aus 2,5 und 2,7 kehrt als Strafe wieder.
+- **„Um deinetwillen“ oder „bei deiner Arbeit“?** Die Septuaginta hat „in deinen *Werken*“. Sie las בעבדך statt בעבורך, also Dalet statt Resch und ohne Waw (siehe Karte „Alte Übersetzungen als Zeugen“).
 
 ## Genesis 3,18
 
@@ -240,7 +254,9 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung.
+- **Waw statt Jod:** Das gewöhnliche hebräische Verb „leben“ hat ein Jod (חיה). Im Phönizischen steht wie im Namen ein Waw (Joüon S. 195). Joüon nennt die Erklärung im Vers eine volkstümliche Herleitung. HALOT nennt die Herkunft ungeklärt und zählt mehrere Vorschläge auf.
+- **Chawa und die Schlange:** Auf Aramäisch heißt die Schlange *chiwja*. So steht es bei Targum Onkelos in Vers 1. Bereschit Rabba 20,11 spielt damit. Auch HALOT führt „Schlange“ unter den Vorschlägen an.
+- **Name oder Wort?** Die Septuaginta übersetzt den Namen hier: *Zoe*, „Leben“. Erst in 4,1 schreibt sie „Eua“. Buber-Rosenzweig setzen „Leben“ neben den Namen.
 - **„Sie *war* Mutter“** (hajta, הָיְתָה): Das Perfekt sieht vom Ende her: Sie ist es geworden.
 
 ## Genesis 3,21
@@ -253,6 +269,7 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Er machte ihnen“:** In Vers 7 machten sie *sich* Schurze, jetzt macht Gott ihnen Kleider. Dasselbe Verb.
+- **Aus Fell oder für die Haut?** *Or* ist die Haut, auch die des Menschen. Targum Onkelos versteht Ehrenkleider „*auf* der Haut“. In Bereschit Rabba 20,12 heißt es, in Rabbi Meirs Tora habe „Röcke aus *Licht*“ gestanden, mit Alef.
 
 ## Genesis 3,22
 
@@ -263,7 +280,8 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Wie *einer von uns*“** (ke-achad mimmennu, כְּאַחַד מִמֶּנּוּ): „Einer“ steht in der verbundenen Form, obwohl eine Präposition folgt (Joüon § 129o, Waltke S. 139). Zum „uns“ siehe 1,26.
+- **„Wie *einer von uns*“** (ke-achad mimmennu, כְּאַחַד מִמֶּנּוּ): „Einer“ steht in der verbundenen Form, obwohl eine Präposition folgt (Joüon § 129o, Waltke S. 139). Zum „uns“ siehe 1,26. Dasselbe *mimmennu* heißt auch „von *ihm*“. So hört es Targum Onkelos: Der Mensch ist „einzig in der Welt, *von sich aus* Gut und Böse zu wissen“. Raschi zur Stelle vergleicht dagegen mit Gott: Der Mensch ist auf der Erde so einzig wie Gott im Himmel. **Davon hängt ab, ob der Mensch Gott ähnlich geworden ist oder selbständig.**
+- **Übersetzungen:** „Einer von uns“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt („unsereiner“), Buber-Rosenzweig („unser einer“), HALOT. Der Mensch, seiner eigenen Wahl überlassen: Hirsch, nah am Targum Onkelos.
 - **Der Satz bricht ab:** „Und nun, dass er nur nicht seine Hand ausstreckt …“. Ein Hauptsatz folgt nicht. Vers 23 antwortet mit einer Handlung.
 - **„Und leben“** (wachaj, וָחַי): Eine alte, kurze Form von „leben“ (Gesenius § 76i).
 
@@ -289,5 +307,8 @@ Schlagworte: Gegenüberstellung · Kollektiver Singular · Seltene Wörter
 
 - **„Der Weg *zum* Baum“** (derech ez, דֶּרֶךְ עֵץ): Wörtlich „der Weg *des* Baumes“. Die Verbindung zweier Nomen kann auch das Ziel meinen (Gesenius § 128h, Waltke S. 138).
 - **„Die sich hin und her wendet“** (ha-mithappechet, הַמִּתְהַפֶּכֶת): Hitpael, eine wiederholte Bewegung wie „umhergehen“ in Vers 8.
+- **„Flamme“ oder „Klinge“** (lahat, לַהַט): Eigentlich „Flamme“. HALOT versteht es hier übertragen als Klinge, ebenso Raschi zur Stelle.
+- **Übersetzungen:** „Flamme“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („Lodern“). Beides: Mendelssohn („flammende Klinge“).
+- **Wer wohnt im Osten?** Nach dem hebräischen Text lässt Gott dort die *Keruwim* lagern. Nach der Septuaginta siedelt er wohl *den Menschen* gegenüber dem Garten an und stellt dann die Keruwim auf.
 
 Schlagworte: Status constructus · Hitpael

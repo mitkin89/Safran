@@ -2,13 +2,14 @@
 
 **Für Anfänger**
 
-- **„Getreide“** (schewer, שֶׁבֶר): Das Nomen zu dem Verb „Getreide kaufen“ in 41,57.
+- **„Getreide“** (schewer, שֶׁבֶר): Das Nomen zu dem Verb „Getreide kaufen“ in 41,57. Gemeint ist das Korn als Ware.
+- **Übersetzungen:** „Getreide“: Mendelssohn, Philippson, Goldschmidt. „Nahrung“: Zunz-Bibel. Der *Handel* damit: Hirsch („Einzelverkauf“), Buber-Rosenzweig („Markt“).
 - **„Es gibt“** (jesch, יֶשׁ): Das Gegenstück zu *en*, „es gibt nicht“.
 
 **Für Fortgeschrittene**
 
-- **„Jaakow *sah*“:** In Vers 2 sagt er selbst, er habe es *gehört*. „Sehen“ steht auch für „erfahren“ (Gesenius-Wörterbuch).
-- **„Warum seht ihr einander an?“** (titra'u, תִּתְרָאוּ): Hitpael von „sehen“. Hier heißt der Stamm „einander“, was selten ist (Waltke S. 431). Der samaritanische Text liest „Warum *fürchtet* ihr euch?“ Beide Verben klingen ähnlich.
+- **„Jaakow *sah*“:** In Vers 2 sagt er selbst, er habe es *gehört*. „Sehen“ steht auch für „erfahren, begreifen“.
+- **„Warum seht ihr einander an?“** (titra'u, תִּתְרָאוּ): Hitpael von „sehen“. Hier heißt der Stamm „einander“, was selten ist (Waltke S. 431). Der samaritanische Text liest „Warum *fürchtet* ihr euch?“ Beide Verben klingen ähnlich. Auch die Peschitta hört „fürchten“: „Fürchtet euch nicht!“ Raschi zur Stelle versteht: Warum sollen alle auf euch schauen, weil ihr als Einzige kein Essen sucht?
 
 Schlagworte: Hitpael · Textvarianten
 
@@ -78,7 +79,7 @@ Schlagworte: Waw
 
 **Für Fortgeschrittene**
 
-- **„Er erkannte sie“ und „er stellte sich fremd“** (wajakkirem, וַיַּכִּרֵם; wajitnakker, וַיִּתְנַכֵּר): Zwei Verben mit denselben drei Buchstaben, נכר. Das eine heißt „erkennen“, das andere „den Fremden spielen“ (Joüon S. 148).
+- **„Er erkannte sie“ und „er stellte sich fremd“** (wajakkirem, וַיַּכִּרֵם; wajitnakker, וַיִּתְנַכֵּר): Zwei Verben mit denselben drei Buchstaben, נכר. Das eine heißt „erkennen“, das andere „den Fremden spielen“ (Joüon S. 148). Die Peschitta las wohl ein Lamed statt des Resch: *wajitnakkel*, „er sann Arges“. Mit diesem Verb planten die Brüder in 37,18 gegen Josef. Dann zahlt er mit gleicher Münze zurück.
 - **Rückblick:** „Erkenne doch!“ hatten die Brüder ihrem Vater in 37,32 gesagt, als sie ihm Josefs Kleid brachten.
 
 Schlagworte: Wortspiel · Hitpael
@@ -104,7 +105,7 @@ Schlagworte: Wortspiel · Hitpael
 
 - **„*Kundschafter* seid ihr“:** Die Aussage steht vor dem „ihr“ und wird dadurch betont (Joüon S. 532, Merwe S. 497).
 - **„*Um zu sehen* seid ihr gekommen“:** Auch der Zweck steht vor dem Verb. Das ist bei solchen Angaben üblich (Joüon S. 551).
-- **„Die Blöße des Landes“** (erwat ha-arez, עֶרְוַת הָאָרֶץ): *Erwa* ist sonst die Nacktheit des Körpers. Bildlich sind es die ungeschützten Stellen des Landes (Gesenius-Wörterbuch).
+- **„Die Blöße des Landes“** (erwat ha-arez, עֶרְוַת הָאָרֶץ): *Erwa* ist sonst die Nacktheit des Körpers. Bildlich sind es die ungeschützten Stellen des Landes.
 
 Schlagworte: Wortstellung · Bildsprache
 
@@ -129,8 +130,8 @@ Schlagworte: Waw · Anrede
 
 **Für Fortgeschrittene**
 
-- **Zweimal „wir“** (nachnu, נָחְנוּ; anachnu, אֲנַחְנוּ): Zuerst die seltene kurze Form, dann die gewöhnliche (Gesenius § 32d). Die kurze steht im Tanach nur fünfmal.
-- **„Söhne *eines* Mannes“:** Das soll die Anklage widerlegen. Es ist zugleich wahrer, als die Brüder wissen, denn auch der Mann vor ihnen gehört dazu.
+- **Zweimal „wir“** (nachnu, נָחְנוּ; anachnu, אֲנַחְנוּ): Zuerst die seltene kurze Form, dann die gewöhnliche (Gesenius § 32d). Die kurze ist im Tanach sehr selten. HALOT zählt sechs Stellen, zwei davon in Exodus 16,7 und 16,8.
+- **„Söhne *eines* Mannes“:** Das soll die Anklage widerlegen. Es ist zugleich wahrer, als die Brüder wissen, denn auch der Mann vor ihnen gehört dazu. Das bemerkt schon Raschi zur Stelle.
 
 Schlagworte: Seltene Formen
 
@@ -154,7 +155,8 @@ Schlagworte: Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Zwölf sind deine Knechte, Brüder sind wir“:** Mitten im Satz wechselt die Rede von „deine Knechte“ zu „wir“ (Joüon S. 521).
-- **„Und der *eine* ist nicht mehr“:** Das Wort sagt nur, dass er fehlt. Es kann „ist tot“ heißen, muss es aber nicht. Die Brüder lassen offen, was sie wissen.
+- **„Und der *eine* ist nicht mehr“:** Das Wort sagt nur, dass er fehlt. Es kann „ist tot“ heißen, muss es aber nicht. Die Brüder lassen offen, was sie wissen. Erst in 44,20 sagt Jehuda: „Sein Bruder ist tot.“
+- **Übersetzungen:** „Nicht mehr“ oder „nicht mehr da“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Verloren gegangen: Mendelssohn („hinweg gekommen“), Goldschmidt („verschollen“).
 
 ## Genesis 42,14
 
@@ -175,7 +177,7 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **„Beim Leben Pharaos“** (che far'o, חֵי פַרְעֹה): Josef schwört wie ein Ägypter. In der Schwurformel mit dem EWIGEN lautet das Wort *chaj* (vgl. Gesenius-Wörterbuch).
+- **„Beim Leben Pharaos“** (che far'o, חֵי פַרְעֹה): Josef schwört wie ein Ägypter. Beim Schwur mit dem Gottesnamen punktieren die Masoreten anders: *chaj*. So halten sie beides auseinander.
 - **„*Wenn* ihr hier herauskommt“** (im, אִם): Im Schwur bedeutet das „ihr kommt *nicht* heraus“ (siehe Karte „Schwören mit „wenn““). „Außer wenn“ (ki im, כִּי אִם) nennt dann die Ausnahme (Merwe S. 505).
 
 Schlagworte: Schwur
@@ -184,12 +186,14 @@ Schlagworte: Schwur
 
 **Für Anfänger**
 
-- **„*Ob* die Wahrheit bei euch ist“** (ha-emet, הַאֱמֶת): Das *ha-* ist hier kein Artikel, sondern das Fragezeichen am Satzanfang. Der Artikel hieße vor diesem Wort *ha-* mit langem a.
+- **„*Ob* die Wahrheit bei euch ist“** (ha-emet, הַאֱמֶת): Das *ha-* ist hier kein Artikel, sondern das Fragezeichen am Satzanfang. Der Artikel hieße vor diesem Wort *ha-* mit langem a. Darum merkt die Masora an: „Einmalig mit Patach“ (Vatikan, hebr. Hs. 14). Raschi zur Stelle erklärt es genauso.
 
 **Für Fortgeschrittene**
 
 - **„Werdet gebunden!“** (he'asseru, הֵאָסְרוּ): Eine Befehlsform mit passivem Sinn: „Ihr aber sollt gefangen bleiben“ (Gesenius § 110c). Die Brüder können das gar nicht selbst ausführen (Joüon S. 350).
 - **„Wahrlich, Kundschafter seid ihr“** (ki, כִּי): Nach dem Schwur bekräftigt *ki* die Aussage (Merwe S. 436).
+- **„Und wenn nicht“** (we'im lo, וְאִם־לֹא): Es kann den Schwur einleiten: „Wenn nicht, beim Leben Pharaos …“ Es kann auch die Frage beenden: „… *oder nicht*“. So ordnet HALOT den Vers ein, wie in 18,21.
+- **Übersetzungen:** „*Wenn nicht*, beim Leben Pharaos“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Ob die Wahrheit mit euch *oder nicht*“: Goldschmidt. Er setzt danach einen Punkt.
 - **Zusatz:** Im samaritanischen Text antworten die Brüder hier, der Knabe könne seinen Vater nicht verlassen, sonst werde dieser sterben. Das steht fast wörtlich in 44,22.
 
 Schlagworte: Imperativ · Textvarianten
@@ -250,8 +254,9 @@ Schlagworte: Artikel · Status constructus
 
 **Für Fortgeschrittene**
 
-- **„Fürwahr“** (awal, אֲבָל): Später heißt das Wort „aber“. Hier bekräftigt es: „in der Tat“ (Gesenius-Wörterbuch).
+- **„Fürwahr“** (awal, אֲבָל): Später heißt das Wort „aber“. Hier bekräftigt es: „wahrhaftig“. So hat es auch Targum Onkelos. Buber-Rosenzweig bleiben nah am späteren Sinn: „Dennoch“.
 - **„Die wir sahen“ oder „weil wir sahen“?** (ascher, אֲשֶׁר): Das Bezugswort bekommt hier einen begründenden Klang (Joüon S. 599).
+- **Übersetzungen:** „*Dessen* Seelenangst wir sahen“: Zunz-Bibel, Philippson, Goldschmidt („Seelenleid“). „*Dass* wir die Not sahen“: Mendelssohn, Hirsch. **Davon hängt ab, ob der Satz den Bruder beschreibt oder die Schuld nennt: das Zusehen.**
 - **„Not“ gegen „Not“** (ha-zara, הַצָּרָה): Die Not seiner Seele sahen sie, darum kam „*diese* Not“ über sie. Dasselbe Wort benennt Schuld und Folge. Von Josefs Flehen hatte Kapitel 37 nichts erzählt.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
@@ -290,7 +295,7 @@ Schlagworte: Artikel
 
 **Für Fortgeschrittene**
 
-- **„Er band ihn vor ihren Augen“** (waje'essor, וַיֶּאֱסֹר): Das Verb aus den Versen 16 und 19. Warum gerade Schimon, sagt der Text nicht.
+- **„Er band ihn vor ihren Augen“** (waje'essor, וַיֶּאֱסֹר): Das Verb aus den Versen 16 und 19. Die Masora nennt die Form in dieser Aussprache „einmalig“ und fügt hinzu: „Und alle Fesselungen Simsons ebenso“ (Vatikan, hebr. Hs. 14). An den fünf anderen Stellen, an denen dieselben Buchstaben stehen, liest man *waje'sor*. Dort geht es meist um das Anspannen von Wagen, so in 46,29. Warum gerade Schimon, sagt der Text nicht.
 - **Sechs kurze Schritte:** sich abwenden, weinen, zurückkehren, reden, nehmen, binden. Alle haben dasselbe Subjekt. Weinen und Strenge folgen ohne Erklärung aufeinander.
 
 ## Genesis 42,25
@@ -303,7 +308,7 @@ Schlagworte: Artikel
 **Für Fortgeschrittene**
 
 - **„Er befahl, und sie füllten“:** Das heißt „er befahl zu füllen“. Danach geht es mit Infinitiven weiter: „und zurückzugeben“, „und zu geben“ (Joüon S. 612).
-- **„Ihre Silberstücke“** (kaspehem, כַּסְפֵּיהֶם): „Silber“ in der Mehrzahl meint die einzelnen Stücke (Joüon S. 469). Geprägte Münzen sind das nicht (Gesenius-Wörterbuch).
+- **„Ihre Silberstücke“** (kaspehem, כַּסְפֵּיהֶם): „Silber“ in der Mehrzahl meint die einzelnen Stücke (Joüon S. 469). Geprägte Münzen sind das nicht.
 
 Schlagworte: Plural · Infinitiv
 
@@ -337,7 +342,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Und siehe, in meinem Sack“:** Das „es“ fehlt. Nach *hinne* kann das Subjekt wegbleiben, wenn es klar ist. In Vers 27 stand es noch (Joüon S. 510).
-- **„Sie zitterten einer zum andern“** (wajecherdu, וַיֶּחֶרְדוּ): Verkürzt für „zitternd *wandten* sie sich einander zu“ (Gesenius-Wörterbuch).
+- **„Sie zitterten einer zum andern“** (wajecherdu, וַיֶּחֶרְדוּ): Verkürzt für „zitternd *wandten* sie sich einander zu“.
 
 ## Genesis 42,29
 
@@ -357,8 +362,9 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Er *gab* uns wie Kundschafter“** (wajitten … ki-, וַיִּתֵּן … כִּמְרַגְּלִים): „Geben“ mit „wie“ bedeutet „behandeln als“ (Gesenius-Wörterbuch).
-- **Ein geglätteter Bericht:** Die Brüder erwähnen die harten Worte. Die drei Tage in Haft lassen sie weg.
+- **„Er *gab* uns wie Kundschafter“** (wajitten … ki-, וַיִּתֵּן … כִּמְרַגְּלִים): „Geben“ mit „wie“ bedeutet hier „behandeln als“ oder „halten für“.
+- **Übersetzungen:** „Hielt uns für“: Mendelssohn, Zunz-Bibel. „Behandelte uns wie“: Goldschmidt. „Gab uns aus für“: Philippson, Buber-Rosenzweig.
+- **Ein geglätteter Bericht:** Die Brüder erwähnen die harten Worte. Die drei Tage in Haft lassen sie weg. Die Septuaginta trägt sie wohl nach: „Er setzte uns *in Gewahrsam* wie Kundschafter“. In 40,3 steht „geben“ wirklich so mit „in Gewahrsam“.
 
 ## Genesis 42,31
 
@@ -388,7 +394,7 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Und den Hunger eurer Häuser nehmt“** (ra'awon, רַעֲבוֹן): Verkürzt. In Vers 19 stand noch „*Getreide für* den Hunger“ davor.
+- **„Und den Hunger eurer Häuser nehmt“** (ra'awon, רַעֲבוֹן): Verkürzt. In Vers 19 stand noch „*Getreide für* den Hunger“ davor. Septuaginta und Peschitta ergänzen es auch hier.
 - **Mildere Worte:** Josef hatte gesagt: „Er soll *gebunden* werden.“ Dem Vater berichten sie nur: „Lasst ihn bei mir.“
 
 ## Genesis 42,34
@@ -399,7 +405,8 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Ihr dürft durch das Land ziehen“** (tis'charu, תִּסְחָרוּ): Das Verb heißt „umherziehen“, besonders als Händler (Gesenius-Wörterbuch). „Kaufmann“ (socher) in 23,16 ist sein Partizip. **Davon hängt ab, ob den Brüdern freie Bewegung oder das Recht zum Handel versprochen wird.**
+- **„Ihr dürft durch das Land ziehen“** (tis'charu, תִּסְחָרוּ): Das Verb heißt „umherziehen“, oft als Händler. „Kaufmann“ (socher) in 23,16 ist sein Partizip. **Davon hängt ab, ob den Brüdern freie Bewegung oder das Recht zum Handel versprochen wird.**
+- **Übersetzungen:** Freie Bewegung: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso Raschi zur Stelle. HALOT denkt an Hirten, die durch das Land ziehen, und nennt den Handel als Gegenmeinung. Handel: Targum Onkelos. Beides lassen Zunz-Bibel und Philippson zu: „verkehren“.
 - **Neu und verschwiegen:** Von diesem Versprechen stand in Vers 20 nichts. Dort hieß es „und ihr werdet nicht sterben“. Diese Drohung nennen die Brüder nicht.
 
 Schlagworte: Übersetzungsfrage
@@ -424,7 +431,7 @@ Schlagworte: Wortspiel · Partizip
 **Für Anfänger**
 
 - **„Ihr habt kinderlos gemacht“** (schikkaltem, שִׁכַּלְתֶּם): Piel. Im Kal heißt das Verb „Kinder verlieren“, wie in 43,14.
-- **„All dies“** (chullana, כֻלָּנָה): Weibliche Mehrzahl für „das alles“ (Waltke S. 305).
+- **„All dies“** (chullana, כֻלָּנָה): Weibliche Mehrzahl für „das alles“ (Waltke S. 305). Die Masora zählt die Form zweimal (London, Add. Ms. 21160). Die andere Stelle ist das Lob der tüchtigen Frau in Sprüche 31,29: „Du übertriffst sie *alle*.“
 
 **Für Fortgeschrittene**
 
@@ -443,7 +450,7 @@ Schlagworte: Wortstellung
 
 - **„Du *darfst* töten“** (tamit, תָּמִית): Das Imperfekt drückt hier eine Erlaubnis aus, keine Vorhersage (Joüon S. 342, Waltke S. 508).
 - **Die Folge vor der Bedingung:** „Meine zwei Söhne magst du töten, *wenn* ich ihn nicht bringe“ (Gesenius § 159r). Das Schreckliche steht zuerst.
-- **„Meine zwei Söhne“ oder „zwei von meinen Söhnen“?** (schene wanaj, שְׁנֵי בָנַי): In 46,9 hat Reuwen vier Söhne. Der Ausdruck selbst klingt nach „meine beiden“.
+- **„Meine zwei Söhne“ oder „zwei von meinen Söhnen“?** (schene wanaj, שְׁנֵי בָנַי): In 46,9 hat Reuwen vier Söhne. Der Ausdruck selbst klingt nach „meine beiden“. So übersetzen Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt und Buber-Rosenzweig. „*Zwei meiner* Söhne“ hat Philippson.
 
 Schlagworte: Bedingungssatz
 
@@ -458,6 +465,6 @@ Schlagworte: Bedingungssatz
 
 - **„Trifft ihn ein Unglück …, *so* bringt ihr“** (u-kera'ahu, וּקְרָאָהוּ; we-horadtem, וְהוֹרַדְתֶּם): Zwei Formen mit „und“ nebeneinander. Die erste ist dem Sinn nach die Bedingung, die zweite die Folge. „Wenn“ steht nicht da.
 - **„Hinabgehen“ am Anfang und am Ende:** „Nicht soll *hinabgehen* mein Sohn“ und „ihr *bringt hinab*“ haben dieselbe Wurzel, ירד. Wer nach Mizrajim hinabsteigt, bringt den Vater ins Grab hinab. Ähnlich sprach Jaakow in 37,35.
-- **„Er allein ist übrig“:** Gemeint sein kann nur: von Rachels Söhnen. Den Zuhörern, auch sie seine Söhne, sagt er das ins Gesicht.
+- **„Er allein ist übrig“:** Gemeint sein kann nur: von Rachels Söhnen. Den Zuhörern, auch sie seine Söhne, sagt er das ins Gesicht. Die Peschitta mildert und ergänzt: „von *seiner Mutter*“. So sagt es Jehuda selbst in 44,20.
 
 Schlagworte: Wortspiel · Bedingungssatz
