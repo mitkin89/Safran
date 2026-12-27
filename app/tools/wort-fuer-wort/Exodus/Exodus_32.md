@@ -7,9 +7,9 @@
 
 **Für Fortgeschrittene**
 
-- **Säumen oder enttäuschen?** Raschi zur Stelle erklärt „sich verspäten“. Auch HALOT versteht es so und trennt es von *bosch*, „sich schämen“, obwohl beide gleich aussehen. Nur Hirsch verbindet sie und übersetzt „ihre Erwartung … nicht erfüllte“.
+- **Säumen oder enttäuschen?** Raschi zur Stelle erklärt „sich verspäten“. Auch HALOT versteht es so und trennt es von *bosch*, „sich schämen“, obwohl beide gleich aussehen. Hirsch verbindet sie und übersetzt „ihre Erwartung … nicht erfüllte“. Propp erklärt mit A. Ehrlich: Die Wurzeln sind verschieden, aber ein Hörer konnte „beschämen, enttäuschen“ mithören.
 - **„Götter“ oder „einen Gott“?** (elohim ascher jelechu, אֱלֹהִים אֲשֶׁר יֵלְכוּ) *Elohim* ist eine Mehrzahlform. Ist der Gott Jisraels gemeint, steht das Verb fast immer in der Einzahl. Hier heißt es „die vor uns *gehen*“. Raschi hört: Sie wollten viele Götter. Luzzatto und Cassuto achten auf die Begründung: Verschwunden ist *Mosche*, also suchen sie Ersatz für ihn, nicht für Gott. Raschbam denkt an ein Gerät, das Auskunft gibt, Sarna an ein Sinnbild der Nähe Gottes. **Davon hängt ab, ob das Volk Gott verlässt oder ihn sichtbar machen will.**
-- **Übersetzungen:** „Götter“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig, HALOT. „Göttliche Wesen“: Mendelssohn. „Einen Gott, der … herziehe“: Goldschmidt.
+- **Übersetzungen:** „Götter“: Septuaginta (θεούς), Hirsch, Buber-Rosenzweig, Alter, HALOT. „Einen Gott“: die NJPS. Propp lässt den Bruch stehen und schreibt „Gottheit …, dass *sie* vor uns gehen“. Sein Grund: Es entsteht nur ein Bild, aber alle Verben stehen in der Mehrzahl.
 - **„Dieser Mosche“** (seh Mosche, זֶה מֹשֶׁה): Das Fürwort steht selten *vor* dem Nomen (Joüon S. 500, Merwe S. 302). Sarna hört Verachtung.
 
 Schlagworte: Übersetzungsfrage · Mehrzahl · Seltene Formen
@@ -24,6 +24,15 @@ Schlagworte: Übersetzungsfrage · Mehrzahl · Seltene Formen
 **Für Fortgeschrittene**
 
 - **Wessen Schmuck?** Aharon nennt Frauen, Söhne und Töchter, nicht die Männer selbst. Raschi zur Stelle vermutet eine Absicht: Sie würden zögern, und Mosche käme inzwischen zurück.
+
+**Für Profis**
+
+- **Wo sind die Söhne geblieben?**
+  - *Lesarten:* Der hebräische Text nennt Frauen, Söhne und Töchter. In der Septuaginta stehen nur „eure Frauen und Töchter“ (τῶν γυναικῶν ὑμῶν καὶ θυγατέρων). Auch in einigen Handschriften der Peschitta fehlen die Söhne.
+  - *Wie kam es dazu?* Die drei Wörter sehen sich sehr ähnlich: נשיכם בניכם ובנתיכם. Zwei enden gleich, zwei beginnen fast gleich. Da springt das Auge leicht über das mittlere (siehe Karte „Textzeugen und Abschreibfehler“). Auf Griechisch und Syrisch konnte dasselbe geschehen.
+  - *Urteil:* Propp hält einen solchen Augensprung für die nächstliegende Erklärung. Die Söhne gehören in den Text.
+
+Schlagworte: Textvarianten
 
 ## Exodus 32,3
 
@@ -44,11 +53,19 @@ Schlagworte: Übersetzungsfrage · Mehrzahl · Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Er bildete es mit dem Cheret“** (wajazar oto ba-cheret, וַיָּצַר אֹתוֹ בַּחֶרֶט): Zwei Wörter sind zugleich unsicher. Erste Deutung: *wajazar* heißt „formen“, *cheret* ist der *Griffel*, wie in Jesaja 8,1. Dagegen spricht, dass das Kalb „gegossen“ heißt. Darum denken Onkelos und die Peschitta an eine *Gussform*. Zweite Deutung: *wajazar* heißt „einbinden“, *cheret* ist ein *Tuch* oder *Beutel*. In 2 Könige 5,23 steht fast dasselbe: „Er *band* (wajazar) zwei Talente Silber in zwei *Beutel* (charitim).“ Raschi zur Stelle bietet beide Erklärungen an. Raschbam und Luzzatto wählen den Beutel, Cassuto den Stichel. **Davon hängt ab, ob Aharon das Bild selbst gestaltet oder nur das Gold einsammelt.**
-- **Übersetzungen:** „In einer Form“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson. Mit „Gravirstichel“, „Meißel“ oder „Griffel“: Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „In einer Form“: Targum Onkelos, Peschitta, Alter, die NJPS. Mit „Gravirstichel“ oder „Griffel“: Septuaginta (γραφίδι), Hirsch, Buber-Rosenzweig. „Er band es in den Beutel“: Propp. Er verweist auf Richter 8,25, wo Gideon gesammeltes Gold in ein Tuch legen lässt. Alter hält den Beutel für gezwungen.
 - **„Diese sind deine Götter“** (elle elohecha, אֵלֶּה אֱלֹהֶיךָ): Ein Kalb, aber Fürwort und Verb stehen in der Mehrzahl. Nechemja 9,18 erzählt denselben Ausruf in der Einzahl. In 1 Könige 12,28 kehrt er fast wörtlich wieder, dort bei *zwei* Kälbern. Raschi achtet auf „*deine*“ statt „unsere“: Hier sprächen Fremde, die mitzogen, zu Jisrael.
-- **Übersetzungen:** „Dein Gott“: Goldschmidt, Peschitta. „Götter“: die anderen fünf deutschen Übersetzungen.
+- **Übersetzungen:** „Dein Gott“: Peschitta, die NJPS. „Götter“: Septuaginta (θεοί), Hirsch, Buber-Rosenzweig, Alter. „*Diese* sind deine Gottheit“: Propp. Er vermutet eine Absicht: Die Bibel lasse Götzendiener von *elohim* in der Mehrzahl reden, auch wenn sie nur ein Bild meinen.
+- **Gegossen oder überzogen?** Propp sagt „metallenes Kalb“ statt „gegossenes“. Er denkt wie Cassuto an Holz, das mit Gold überzogen war. Dann konnte Mosche es in Vers 20 verbrennen.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage · Mehrzahl
+**Für Profis**
+
+- **„*Sie* sagten“ oder „*er* sagte“?**
+  - *Lesarten:* „Sie sagten“ (ויאמרו) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. Die Septuaginta hat „*er* sagte“ (εἶπεν); so lautet nach J. W. Wevers ihre älteste Fassung. Dann ruft Aharon selbst das Kalb aus. In Vers 6 ist er dort auch derjenige, der opfert (ἀνεβίβασεν, προσήνεγκεν). Zwei mittelalterliche hebräische Handschriften haben ebenfalls „er sagte“.
+  - *Wie kam es dazu?* Beide Richtungen sind denkbar. Jemand setzte die Mehrzahl, um Aharon zu entlasten. Oder die Einzahl rutschte herein, weil Aharon in den Sätzen davor immer der Handelnde ist.
+  - *Urteil:* Propp übersetzt „sie sagten“. Vers 8 legt den Ruf auch in der Septuaginta dem Volk in den Mund. Er kann sich aber gut einen älteren Text vorstellen, in dem Aharon der Haupttäter war. **Es geht darum, wie weit Aharon mitmachte.**
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Mehrzahl · Textvarianten
 
 ## Exodus 32,5
 
@@ -58,7 +75,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage · Mehrzahl
 
 **Für Fortgeschrittene**
 
-- **„Er sah“ oder „er fürchtete sich“?** (wajar, וַיַּרְא) Es fehlt, *was* Aharon sieht. „Sehen“ (ראה) und „fürchten“ (ירא) haben in dieser Form dieselben Konsonanten. Die Peschitta las „er fürchtete sich“. Das gäbe einen Grund für den Altar an. Die überlieferten Vokale sagen „er sah“. **Davon hängt ab, ob Aharon aus Angst handelt oder nach dem Augenschein.**
+- **„Er sah“ oder „er fürchtete sich“?** (wajar, וַיַּרְא) Es fehlt, *was* Aharon sieht. „Sehen“ (ראה) und „fürchten“ (ירא) haben in dieser Form dieselben Konsonanten. Die Peschitta las „er fürchtete sich“. Das gäbe einen Grund für den Altar an. Die überlieferten Vokale sagen „er sah“, ebenso die Septuaginta (ἰδών). Propp hält beides für gleich gut möglich und schreibt „sah/fürchtete“. **Davon hängt ab, ob Aharon aus Angst handelt oder nach dem Augenschein.**
 
 Schlagworte: Textvarianten
 
@@ -71,7 +88,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Sich zu vergnügen“** (lezachek, לְצַחֵק): Piel von „lachen“ (צחק), der Wurzel des Namens Jizchak. Das Wort ist mehrdeutig. In Genesis 26,8 ist es Zärtlichkeit, in 39,17 behauptet Potifars Frau damit einen Übergriff, in Richter 16,25 belustigt Schimschon die Menge. Raschi zur Stelle hört aus den Parallelen Unzucht und Mord heraus. Cassuto denkt an Ausschweifung. Luzzatto versteht Gesang, Spiel und Tanz. Dafür sprechen die Reigen in Vers 19. HALOT: „sich wild vergnügen“. **Davon hängt ab, ob das Fest nur ausgelassen ist oder zuchtlos.** Der Erzähler sagt es nicht.
-- **Übersetzungen:** „Mutwillen treiben“: Mendelssohn, Hirsch. „Sich belustigen“ oder „sich ergötzen“: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Tanzen“: Philippson.
+- **Übersetzungen:** „Mutwillen treiben“: Hirsch. „Sich ergötzen“: Buber-Rosenzweig. „Spielen“: Septuaginta (παίζειν), Alter. „Tanzen“: die NJPS. Sarna stützt das auf Vers 19 und Richter 16,25. „Ausgelassen feiern“: Propp. Er will das Wort offenhalten, denn es meint für ihn jedes ungezügelte Treiben.
 
 Schlagworte: Übersetzungsfrage · Infinitiv
 
@@ -108,7 +125,14 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Nach „ich habe gesehen“ führt es das *Ergebnis* des Hinsehens ein (Merwe S. 410). In 3,7 begann mit „gesehen habe ich“ die Rettung, hier beginnt das Urteil.
-- **Fehlt in der Septuaginta:** Der ganze Vers steht dort nicht. In Deuteronomium 9,13 erzählt Mosche ihn fast mit denselben Worten.
+- **Mosche erzählt es nach:** In Deuteronomium 9,13 steht der Vers fast mit denselben Worten.
+
+**Für Profis**
+
+- **Fehlt ein ganzer Vers?**
+  - *Lesarten:* In der Septuaginta folgt auf Vers 8 gleich Vers 10. Der hebräische Text und der Samaritaner haben Vers 9. In 4QpaleoExodᵐ sind davon nur die Wörter „zu Mosche“ sicher erhalten.
+  - *Wie kam es dazu?* Entweder kam der Vers aus Deuteronomium 9,13 herüber. Oder er fiel aus: Die Verse 9 und 10 beginnen beide mit „und“.
+  - *Urteil:* Propp hält den Ausfall für wahrscheinlicher. Zweimal „und er sprach“ ohne Antwort dazwischen kommt oft vor. Und der „harte Nacken“ gehört fest in diese Erzählung, er kehrt in 33,3; 33,5 und 34,9 wieder. Auch Alter hört in der doppelten Einleitung einen Sinn: Mosche ist sprachlos.
 
 Schlagworte: Bildsprache · Textvarianten
 
@@ -125,7 +149,14 @@ Schlagworte: Bildsprache · Textvarianten
 - **Ein Vokal entscheidet** (wa'achallem, וַאֲכַלֵּם): Die Masora merkt an: zweimal, einmal mit Patach, einmal mit Kamez (Valmadonna, Hs. 1). Hier, mit kurzem a, heißt es „*damit ich* sie vertilge“. In 2 Samuel 22,39, mit langem a (וָאֲכַלֵּם), heißt es „*da vertilgte ich* sie“.
 - **Zusage mit neuem Empfänger:** „Dich zu einem großen Volk“ (goj gadol, גוֹי גָּדוֹל) verspricht Genesis 12,2 dem Awram.
 
-Schlagworte: Masora · Gebet
+**Für Profis**
+
+- **Betete Mosche auch für Aharon?**
+  - *Lesarten:* Der Samaritaner fügt am Ende hinzu: „Und über Aharon war der EWIGE sehr zornig und wollte ihn vernichten, und Mosche betete für Aharon“ (ובאהרן התאנף יהוה מאד להשמידו ויתפלל משה בעד אהרן). Der Satz steht auch in 4QpaleoExodᵐ, dort mit Lücken, und in drei griechischen Handschriften. Im hebräischen Text und in den übrigen griechischen Handschriften fehlt er.
+  - *Wie kam es dazu?* Er stammt aus Deuteronomium 9,20. Wer beide Bücher kannte, vermisste hier Gottes Zorn über Aharon und trug ihn nach.
+  - *Urteil:* Ein Zusatz. Propp nennt ihn typisch für den Samaritaner und für diese Rolle: Beide gleichen Exodus gern an die Nacherzählung im Deuteronomium an.
+
+Schlagworte: Masora · Gebet · Textvarianten
 
 ## Exodus 32,11
 
@@ -136,10 +167,17 @@ Schlagworte: Masora · Gebet
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Flehte“ oder „betete“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Sänftete … Antlitz“, nach dem Bild: Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Flehte“ oder „bat“: Targum Onkelos, Septuaginta (ἐδεήθη), Hirsch, Alter, die NJPS. Beim Bild vom Gesicht bleiben Buber-Rosenzweig („sänftete das Antlitz“) und Propp. Er erklärt: Wer besänftigt ist, dessen Stirn glättet sich, und die Nase bebt nicht mehr.
 - **„Warum?“** (lama, לָמָה): Keine Frage nach dem Grund, sondern Bitte und Einspruch. Die Peschitta übersetzt deshalb: „Dein Zorn entbrenne *nicht*.“
 
-Schlagworte: Gebet · Leitwort
+**Für Profis**
+
+- **Starke Hand, ausgestreckter Arm oder starker Arm?**
+  - *Lesarten:* „Mit starker Hand“ (ביד חזקה) hat der hebräische Text. „Mit ausgestrecktem Arm“ (ובזרוע נטויה) hat der Samaritaner. Septuaginta und Peschitta sagen „mit deinem erhobenen Arm“ (ἐν τῷ βραχίονί σου τῷ ὑψηλῷ). 4QpaleoExodᵐ hat „mit *starkem Arm*“ (בזרוע חזקה).
+  - *Wie kam es dazu?* „Starke Hand und ausgestreckter Arm“ ist eine feste Formel, so in Deuteronomium 4,34. Der Ausdruck der Rolle ist dagegen selten, er steht sonst nur in Jeremia 21,5. Schreiber ersetzen eher Seltenes durch Bekanntes als umgekehrt. Septuaginta und Peschitta folgen Deuteronomium 9,29.
+  - *Urteil:* Propp übersetzt nach der Rolle. Er lässt aber offen, ob sie nicht doch die beiden anderen Lesarten mischt.
+
+Schlagworte: Gebet · Leitwort · Textvarianten
 
 ## Exodus 32,12
 
@@ -151,7 +189,7 @@ Schlagworte: Gebet · Leitwort
 **Für Fortgeschrittene**
 
 - **„Im Bösen“** (be-raa, בְּרָעָה): *Raa* ist „Übel, Unheil“ und „Bosheit“. Entweder reden die Ägypter vom *Ergebnis*, „zum Unglück“, oder von der *Absicht*, „in böser Absicht“. **Davon hängt ab, ob sie Gott Misslingen vorwerfen oder Tücke.** Am Versende heißt *raa* sicher „Unheil“.
-- **Übersetzungen:** „Zum Unglück“ oder „Unheil“: Mendelssohn, Zunz-Bibel, Goldschmidt. „In böser Absicht“ oder „im Bösen“: Philippson, Hirsch, Buber-Rosenzweig, HALOT.
+- **Übersetzungen:** „In böser Absicht“: Septuaginta (μετὰ πονηρίας), Hirsch, die NJPS, HALOT. Offen, „im Bösen“ oder „zum Bösen“: Buber-Rosenzweig, Alter, Propp. Propp hört beides zugleich, die böse Absicht und das böse Ende.
 - **Vermiedene Reue:** Die Septuaginta sagt statt „lass es dir leid sein“ nur „sei gnädig“ (ἵλεως γενοῦ), die Peschitta „lass dich versöhnen“.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
@@ -179,8 +217,8 @@ Schlagworte: Schwur · Pausa · Namen
 
 **Für Fortgeschrittene**
 
-- **Bereut Gott?** Im Nifal heißt das Verb „bereuen, leid sein“, aber auch „Trost finden“. HALOT versteht hier „bereuen“. Dieselbe Form steht in Genesis 6,6 vor der Flut und in Jona 3,10 für Ninewe. Dagegen steht 1 Samuel 15,29: Gott ist kein Mensch, dass er bereue. Im selben Kapitel sagt er aber: „Es reut mich“ (15,11). Mendelssohn und Hirsch hören darum nur einen geänderten Entschluss. **Davon hängt ab, ob der Vers ein Gefühl Gottes nennt oder nur eine neue Entscheidung.**
-- **Übersetzungen:** „Reuen“ oder „leid“: Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. Den Ratschluss oder Sinn „ändern“: Mendelssohn, Hirsch. „Bedachte sich“: Zunz-Bibel. „Kehrte um von dem Bösen“: Targum Onkelos.
+- **Bereut Gott?** Im Nifal heißt das Verb „bereuen, leid sein“, aber auch „Trost finden“. HALOT versteht hier „bereuen“. Dieselbe Form steht in Genesis 6,6 vor der Flut und in Jona 3,10 für Ninewe. Dagegen steht 1 Samuel 15,29: Gott ist kein Mensch, dass er bereue. Im selben Kapitel sagt er aber: „Es reut mich“ (15,11). Hirsch hört nur einen geänderten Entschluss. **Davon hängt ab, ob der Vers ein Gefühl Gottes nennt oder nur eine neue Entscheidung.**
+- **Übersetzungen:** „Reuen“ oder „leid“: Buber-Rosenzweig, Propp, HALOT. Den Sinn „ändern“: Hirsch. „Ablassen“ oder „verzichten“: Alter, die NJPS. „Ließ sich versöhnen“: Septuaginta (ἱλάσθη). „Kehrte um von dem Bösen“: Targum Onkelos.
 - **„*Sein* Volk“** (ammo, עַמּוֹ): Nach zweimal „dein Volk“ sagt der Erzähler, wem es gehört.
 
 Schlagworte: Übersetzungsfrage · Leitwort
@@ -232,9 +270,16 @@ Schlagworte: Klang · Schreibung · Masora
 
 - **Dreimal fast dasselbe Wort:** Zweimal *anot* (עֲנוֹת) im Kal, dann *annot* (עַנּוֹת) im Piel, mit verdoppeltem Nun. Man erwartet danach noch ein Wort wie „Sieg“ oder „Niederlage“, aber es fehlt.
 - **Singen oder quälen?** Unter ענה stehen mehrere Verben. „Singen, anstimmen“ passt zu den Reigen in Vers 19. So verstehen es Cassuto und Daʿat Mikra. HALOT neigt auch dazu, hält den Text aber für unsicher. Im Piel ist jedoch „demütigen, quälen“ das häufige Verb, so in 1,11. Raschi zur Stelle versteht: Lästerungen, die den Hörer *quälen*. Dazu passt die Masora: Sie stellt neben unser Wort Jesaja 58,5, wo sich der Mensch „kasteit“ (Vatikan, hebr. Hs. 14). **Davon hängt ab, ob Mosche benennt, was er hört, oder was es ihm antut.**
-- **Übersetzungen:** „Wettgesang“ oder „Wechselgesänge“: Mendelssohn, Zunz-Bibel, Buber-Rosenzweig. „Wettruf“: Philippson. „Ein Getümmel nur“: Goldschmidt. „Eine Stimme, die uns niederschlägt“: Hirsch. „Stimme von *Sünde*“: wohl die Peschitta, als stünde *awonot*.
+- **Übersetzungen:** „Gesang“ oder „Wechselgesänge“: Buber-Rosenzweig, die NJPS. Dreimal dasselbe „Schreien“: Alter, denn Vers 17 sprach gerade vom Lärmen. „Eine Stimme, die uns niederschlägt“: Hirsch, ähnlich schon Symmachus: „Stimme der *Misshandlung*“ (κακώσεως). Propp lässt *anot* und *annot* unübersetzt stehen, hält „singen“ aber für das Wahrscheinlichste.
 
-Schlagworte: Wortspiel · Übersetzungsfrage · Seltenes Wort
+**Für Profis**
+
+- **Gesang, Wein oder Sünde?**
+  - *Lesarten:* Der hebräische Text sagt nur „Laut von *annot*“ (ענות). Die Septuaginta fügt „des Weins“ hinzu: „die beim Wein anstimmen“ (ἐξαρχόντων οἴνου). Handschriften des Samaritaners haben „Laut von *Sünden*“ (עונות), ähnlich die Peschitta.
+  - *Wie kam es dazu?* Nach „Sieg“ und „Niederlage“ erwartet jeder ein drittes Wort. Die Septuaginta fand es im Trinken aus Vers 6. Beim Samaritaner genügt ein Waw mehr, und aus dem Singen wird Schuld.
+  - *Urteil:* Propp folgt dem hebräischen Text und denkt an Gesang. Die Lesart „Sünden“ reizt ihn trotzdem zu einem Wortspiel: nicht *singing*, sondern *sinning*.
+
+Schlagworte: Wortspiel · Übersetzungsfrage · Seltenes Wort · Textvarianten
 
 ## Exodus 32,19
 
@@ -284,7 +329,14 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„Du kennst das Volk, dass es …“:** Das Subjekt des Nebensatzes wird vorgezogen und zum Objekt von „kennen“ gemacht (Joüon S. 556). Im Deutschen: „Du weißt, dass das Volk …“
-- **„Im Bösen“** (we-ra, בְרָע): Gemeint ist „auf Böses aus“ oder „in schlimmem Zustand“. Der samaritanische Text hat *parua*, „zügellos“, wie in Vers 25.
+- **„Im Bösen“** (we-ra, בְרָע): Gemeint ist „auf Böses aus“ oder „in schlimmem Zustand“. Zu einer anderen Lesart siehe unten.
+
+**Für Profis**
+
+- **„Im Bösen“ oder „zügellos“?**
+  - *Lesarten:* „Im Bösen“ (ברע) hat der hebräische Text. „Zügellos“ (פרוע) hat der Samaritaner. Die Septuaginta spricht vom „Ungestüm dieses Volkes“ (τὸ ὅρμημα τοῦ λαοῦ τούτου). Vielleicht las auch sie „zügellos“.
+  - *Wie kam es dazu?* Bet und Pe klingen ähnlich und sahen sich nach Propp auch zu allen Zeiten ähnlich. „Zügellos“ steht in Vers 25 und kann von dort stammen. Umgekehrt kann „im Bösen“ von „bei seinem Lärmen“ (ברעה) in Vers 17 beeinflusst sein.
+  - *Urteil:* Offen. Propp übersetzt den schwierigeren hebräischen Text. Die leichtere Lesart könnte aber richtig sein.
 
 Schlagworte: Satzbau · Textvarianten
 
@@ -303,7 +355,7 @@ Schlagworte: Satzbau · Textvarianten
 **Für Fortgeschrittene**
 
 - **Bericht oder Befehl?** (hitparaku, הִתְפָּרָקוּ) Die Form kann beides sein: „sie rissen es sich ab“ oder „reißt es euch ab!“ Im ersten Fall hat Aharon nur gefragt: „Wer hat Gold?“ Raschi versteht es so: Er sagte ein Wort, und sie eilten. **Davon hängt ab, ob Aharon seinen Befehl aus Vers 2 zugibt oder verschweigt.**
-- **Übersetzungen:** „Sie rissen“ oder „nahmen ab“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Wem Gold, reiße es von sich!“: Goldschmidt. Als Befehl fasst es auch HALOT auf, ebenso die Peschitta.
+- **Übersetzungen:** „Sie rissen“ oder „hatten sich entledigt“: Buber-Rosenzweig, Hirsch. Als Befehl: Septuaginta (περιέλεσθε), Alter, die NJPS, Propp, HALOT. Propp hält die Vergangenheit für unnatürlich. Sie sei wohl entstanden, um Aharon zu entlasten. Peschitta: „Bringt es mir!“
 
 Schlagworte: Übersetzungsfrage
 
@@ -317,7 +369,7 @@ Schlagworte: Übersetzungsfrage
 
 - ***Parua*:** Das Verb steht sonst für das aufgelöste Haar, so in Numeri 5,18 bei der Frau, die der Untreue verdächtigt wird. Pharao warf Mosche und Aharon in 5,4 mit derselben Wurzel vor, das Volk von der Arbeit *loszumachen*. Raschi zur Stelle hört „*entblößt*“: Die Schande des Volkes liegt offen.
 - **„Zur Schmach“** (le-schimza, לְשִׁמְצָה): Das Wort steht nur hier. Drei Wege: Erstens *Hohn, Schadenfreude*, so wohl die Septuaginta (ἐπίχαρμα) und eher auch HALOT. Zweitens *schlechter Ruf*, so Onkelos und die Peschitta. Dazu passt das nachbiblische *schemez*. Drittens *Geflüster*, nach *schemez* in Ijob 4,12. In jedem Fall haben die Gegner etwas zu reden.
-- **Übersetzungen:** „Schmach“: Mendelssohn, Philippson. „Verruf“: Zunz-Bibel. „Höhnung“: Goldschmidt. „Gezischel“: Buber-Rosenzweig. „Sittliche Schwäche“: Hirsch.
+- **Übersetzungen:** „Schadenfreude“ oder „Verachtung“: Septuaginta, Propp. „Etwas Schändliches“: Alter. „Gezischel“: Buber-Rosenzweig. „Sittliche Schwäche“: Hirsch. Ganz anders die NJPS: Das Volk ist eine „*Bedrohung*“ für jeden, der sich ihm entgegenstellt. Alter erwägt, dass „ihre Gegner“ verhüllend für „sie selbst“ steht.
 - **„Bei ihren Gegnern“** (be-kamehem, בְּקָמֵיהֶם): Von „aufstehen“ (קום): „die gegen sie Aufstehenden“. Das Kof wird in diesem Wort nach alter Überlieferung in besonderer Gestalt geschrieben (Gesenius § 5n).
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage · Schreibung
@@ -362,8 +414,8 @@ Schlagworte: Recht
 
 **Für Fortgeschrittene**
 
-- **Befehl oder Rückblick?** Die Form ist doppeldeutig. Als Kal ist sie ein Befehl: „Füllt eure Hand!“, so auch in 1 Könige 18,34. Als Piel wäre sie Perfekt: „*Man hat* eure Hand gefüllt“. So steht sie in Numeri 32,11. Raschi zur Stelle spricht die Lewiten an: Durch diese Tat werdet ihr eingesetzt. Raschbam entscheidet sich für die Vergangenheit, ebenso Luzzatto: Niemand setzt sich selbst in ein Amt ein. Die Septuaginta sagt wohl „ihr habt gefüllt“ (ἐπληρώσατε). Targum Onkelos und alle sechs deutschen Übersetzungen haben den Befehl. **Davon hängt ab, ob das Amt der Lewiten hier erst gefordert wird oder schon verdient ist.**
-- **„Gegen seinen Sohn“** (bi-wno, בִּבְנוֹ): *Be-* heißt oft „in, mit“, bei Feindschaft „gegen“. Buber-Rosenzweig bleiben beim „mit“.
+- **Befehl oder Rückblick?** Die Form ist doppeldeutig. Als Kal ist sie ein Befehl: „Füllt eure Hand!“, so auch in 1 Könige 18,34. Als Piel wäre sie Perfekt: „*Man hat* eure Hand gefüllt“. So steht sie in Numeri 32,11. Raschi zur Stelle spricht die Lewiten an: Durch diese Tat werdet ihr eingesetzt. Raschbam entscheidet sich für die Vergangenheit, ebenso Luzzatto: Niemand setzt sich selbst in ein Amt ein. Die Septuaginta sagt wohl „ihr habt gefüllt“ (ἐπληρώσατε). So auch Propp: „Eure Hand *ist* gefüllt worden.“ Den Befehl haben Hirsch, Buber-Rosenzweig, Alter und die NJPS. Bei Targum Onkelos schwanken die Handschriften (Propp). **Davon hängt ab, ob das Amt der Lewiten hier erst gefordert wird oder schon verdient ist.**
+- **„Gegen seinen Sohn“** (bi-wno, בִּבְנוֹ): *Be-* heißt oft „in, mit“, bei Feindschaft „gegen“. „Gegen“ sagen Hirsch, Alter und die NJPS. Buber-Rosenzweig bleiben beim „mit“. Propp übersetzt „*durch* seinen Sohn“: Die Getöteten nehmen den Platz des Widders ein, mit dessen Blut in Kapitel 29 die Priester eingesetzt werden.
 
 Schlagworte: Übersetzungsfrage · Priester
 
@@ -396,11 +448,18 @@ Schlagworte: Sühne · Gebet
 
 **Für Fortgeschrittene**
 
-- **Der abgebrochene Satz:** Auf „wenn du vergibst“ folgt kein „dann“. Man denkt sich „so ist es gut“ dazu (Joüon S. 594). So erklärt es schon Raschi zur Stelle. Der samaritanische Text ergänzt „so vergib!“, wohl auch die Septuaginta (ἄφες). Oder *im* leitet einen Wunsch ein: „*Wenn du doch* vergäbst!“ Dann fehlt nichts. **Davon hängt ab, ob Mosche verstummt oder bittet.**
-- **Übersetzungen:** Ein Wunsch: Mendelssohn („Wenn du doch …“), Zunz-Bibel, Goldschmidt. Ein Satz, der abbricht: Hirsch, Buber-Rosenzweig.
-- **Welches Buch?** (sifrecha, סִפְרְךָ) Raschi: die Tora, in der Mosches Name dann nicht stehen soll. Raschbam: das Buch des Lebens, nach Jesaja 4,3. In Psalm 69,29 steht dabei dasselbe Verb „auslöschen“. **Davon hängt ab, ob Mosche seinen Namen anbietet oder sein Leben.**
+- **Der abgebrochene Satz:** Auf „wenn du vergibst“ folgt kein „dann“. Man denkt sich „so ist es gut“ dazu (Joüon S. 594). So erklärt es schon Raschi zur Stelle. Alte Textzeugen ergänzen „so vergib!“ (siehe unten). Oder *im* leitet einen Wunsch ein: „*Wenn du doch* vergäbst!“ Dann fehlt nichts. **Davon hängt ab, ob Mosche verstummt oder bittet.**
+- **Übersetzungen:** Der Satz bricht ab: Hirsch, Buber-Rosenzweig, Alter, Propp. Propp hört Scheu: Mosche will nicht drängen und lässt Gott den Satz zu Ende denken. Die NJPS ergänzt in Klammern „so ist es gut“.
+- **Welches Buch?** (sifrecha, סִפְרְךָ) Raschi: die Tora, in der Mosches Name dann nicht stehen soll. Raschbam: das Buch des Lebens, nach Jesaja 4,3. In Psalm 69,29 steht dabei dasselbe Verb „auslöschen“. Die NJPS sagt „Verzeichnis“, Propp „Urkunde“. Sarna denkt an die Bürgerlisten der Städte und Staaten. Alter verteidigt „Buch“. **Davon hängt ab, ob Mosche seinen Namen anbietet oder sein Leben.**
 
-Schlagworte: Satzbau · Gebet · Übersetzungsfrage
+**Für Profis**
+
+- **Fehlt „so vergib!“?**
+  - *Lesarten:* Im hebräischen Text bricht der Satz nach „ihre Sünde“ ab. Der Samaritaner hat danach „vergib!“ (שא), ebenso die Septuaginta (ἄφες) und das Targum Pseudo-Jonathan.
+  - *Wie kam es dazu?* Das Wort füllt eine Lücke, über die jeder Leser stolpert. Einen Anlass, es beim Abschreiben zu übersehen, findet Propp nicht.
+  - *Urteil:* Umstritten. Propp bleibt beim kurzen, schwierigen Text. A. Aejmelaeus (bei Propp) hält ihn für zu schwierig, um richtig zu sein.
+
+Schlagworte: Satzbau · Gebet · Übersetzungsfrage · Textvarianten
 
 ## Exodus 32,33
 
@@ -424,7 +483,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Am Tag meines Ahndens, da ahnde ich“** (pokdi, פָּקְדִי; u-fakadti, וּפָקַדְתִּי): Zweimal *pakad*. In 30,12 hieß es „mustern“, hier „zur Rechenschaft ziehen“. Das „und“ nach der Zeitangabe leitet den Hauptsatz ein (Waltke S. 537). Raschi versteht: *jedes Mal*, wenn ich künftig ahnde, kommt etwas von dieser Schuld dazu. Luzzatto hört nur ein unbestimmtes „wann immer“. **Davon hängt ab, ob die Strafe aufgeschoben ist oder auf alle Zeiten verteilt.**
-- **Übersetzungen:** „Ahnden“ oder „heimsuchen“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Gedenken“: Hirsch. „Zuordnen“: Buber-Rosenzweig.
+- **Übersetzungen:** „Zur Rechenschaft ziehen“ oder „abrechnen“: Alter, die NJPS, Propp. „Gedenken“: Hirsch. „Zuordnen“: Buber-Rosenzweig.
 
 Schlagworte: Leitwort · Übersetzungsfrage
 
@@ -436,6 +495,6 @@ Schlagworte: Leitwort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Wer hat das Kalb gemacht?** „Weil *sie machten* das Kalb, das *Aharon machte*“ (asu, עָשׂוּ; asa, עָשָׂה). Zweimal dasselbe Verb, zwei verschiedene Täter. Targum Onkelos und die Peschitta lösen den Widerspruch: Das Volk *diente* dem Kalb, das Aharon gemacht hatte. Buber-Rosenzweig: „hatten machen lassen“. Mendelssohn nimmt Aharon in Schutz: „welches nämlich Aaron machen *mußte*“.
+- **Wer hat das Kalb gemacht?** „Weil *sie machten* das Kalb, das *Aharon machte*“ (asu, עָשׂוּ; asa, עָשָׂה). Zweimal dasselbe Verb, zwei verschiedene Täter. Targum Onkelos und die Peschitta lösen den Widerspruch: Das Volk *diente* dem Kalb, das Aharon gemacht hatte. Buber-Rosenzweig: „hatten machen lassen“. Die NJPS weicht dem doppelten „machen“ aus: „für das, was sie *mit* dem Kalb taten“. Sarna sieht beide gleich schuldig: das Volk, weil es forderte, Aharon, weil er nachgab.
 
 Schlagworte: Satzbau · Übersetzungsfrage

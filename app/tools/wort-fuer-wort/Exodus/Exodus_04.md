@@ -8,10 +8,17 @@
 **Für Fortgeschrittene**
 
 - **„Siehe“ oder „wenn“?** (we-hen, וְהֵן) *Hen* kann hinweisen („siehe“) oder eine Bedingung einleiten („wenn“). Mit „und“ davor steht es im hebräischen Teil des Tanach nur noch in 2 Chronik 7,13 (Merwe S. 405). **Davon hängt ab, ob Mosche behauptet, dass sie nicht glauben, oder ob er fragt, was dann geschehen soll.** Als Behauptung widerspricht der Satz Gottes Zusage in 3,18.
-- **Übersetzungen:** „*Siehe*, sie werden nicht glauben“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch. „*Gewiss* nicht“: Mendelssohn. „*Wenn* sie nicht glauben?“: Goldschmidt, ebenso HALOT. Die Septuaginta ergänzt die Frage (τί ἐρῶ πρὸς αὐτούς;): „Was soll ich ihnen sagen?“
+- **Übersetzungen:** „*Siehe*, sie werden nicht glauben“: Targum Onkelos, Hirsch, ähnlich Buber-Rosenzweig, Alter. „*Wenn* sie nicht glauben?“: die NJPS, Propp, HALOT, ebenso die Septuaginta (ἐάν). Propp hält auch „siehe“ für möglich.
 - **„Auf meine Stimme hören“** (jischme'u be-koli, יִשְׁמְעוּ בְּקֹלִי): Gott sagt in 3,18 und 4,8 „hören“ mit *le-*. Mosche nimmt *be-*, wie Pharao in 5,2. Dort heißt es „gehorchen“.
 
-Schlagworte: Übersetzungsfrage · Leitwort
+**Für Profis**
+
+- **Eine Frage mehr**
+  - *Lesarten:* In der Septuaginta fragt Mosche am Ende: „Was soll ich ihnen sagen?“ (τί ἐρῶ πρὸς αὐτούς;) Der hebräische Text und der Samaritaner haben das nicht.
+  - *Wie kam es dazu?* Dieselbe Frage steht in 3,13. Von dort kann sie herübergekommen sein. Sie kann aber auch ausgefallen sein, weil zwei Sätze ähnlich endeten und das Auge weitersprang (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Propp neigt zum kürzeren hebräischen Text. Er hält die Frage für entlehnt.
+
+Schlagworte: Übersetzungsfrage · Leitwort · Textvarianten
 
 ## Exodus 4,2
 
@@ -48,7 +55,7 @@ Schlagworte: Schreibung · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Er packte sie“** (wajachasek bo, וַיַּחֲזֶק בּוֹ): Hifil von „stark sein“ (חזק). Raschi zur Stelle gibt die Regel: Folgt auf dieses Verb *be-*, heißt es „festhalten“. Seine Belege sind Genesis 19,16, Deuteronomium 25,11 und 1 Samuel 17,35. Gott sagt „fass an“, Mosche packt fest zu. Dieselbe Wurzel steht in Vers 21 für Pharaos Herz.
-- **„In seiner Hand“** (be-chappo, בְּכַפּוֹ): Zuvor stand *jad*, die Hand als Ganzes. *Kaf* ist die hohle Hand, mit der man etwas umschließt. Zunz-Bibel, Philippson und Buber-Rosenzweig sagen deshalb „Faust“.
+- **„In seiner Hand“** (be-chappo, בְּכַפּוֹ): Zuvor stand *jad*, die Hand als Ganzes. *Kaf* ist die hohle Hand, mit der man etwas umschließt. Buber-Rosenzweig sagen deshalb „Faust“, Alter „Griff“.
 
 Schlagworte: Wortwahl
 
@@ -60,7 +67,7 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Ein Nebensatz ohne Hauptsatz:** „Damit sie glauben“ hängt in der Luft. Der Satz setzt Gottes Rede aus Vers 4 fort: „Strecke deine Hand aus und ergreife …“ Dazwischen hat der Erzähler schon berichtet, dass Mosche gehorcht. Mendelssohn fügt darum ein: „fuhr der Ewige fort“.
+- **Ein Nebensatz ohne Hauptsatz:** „Damit sie glauben“ hängt in der Luft. Der Satz setzt Gottes Rede aus Vers 4 fort: „Strecke deine Hand aus und ergreife …“ Dazwischen hat der Erzähler schon berichtet, dass Mosche gehorcht. Einige griechische Handschriften fügen darum ein: „und der Herr sprach“ (καὶ εἶπε κύριος). Propp ergänzt in Gedanken: „*Dies geschieht*, damit …“
 
 Schlagworte: Satzbau
 
@@ -74,9 +81,17 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Aussätzig“** (mezoraat, מְצֹרַעַת): Partizip Pual von צרע. HALOT versteht darunter einen Hautausschlag, nicht die heutige Lepra. In der Septuaginta fehlt das Wort hier. Dort ist die Hand nur „wie Schnee“ (ὡσεὶ χιών).
-- **„Wie der Schnee“** (ka-schaleg, כַּשָּׁלֶג): Der Vergleich nennt nicht, worin die Ähnlichkeit liegt. Raschi zur Stelle versteht die Farbe: Solcher Ausschlag ist weiß. Er verweist auf Levitikus 13. So auch Alter und Daʿat Mikra. Sarna und HALOT denken an das Flockige der Haut. Mendelssohn legt sich fest: „weiß wie Schnee“.
+- **„Wie der Schnee“** (ka-schaleg, כַּשָּׁלֶג): Der Vergleich nennt nicht, worin die Ähnlichkeit liegt. Raschi zur Stelle versteht die Farbe: Solcher Ausschlag ist weiß. Er verweist auf Levitikus 13. So auch Alter und Daʿat Mikra. Sarna und HALOT denken an das Flockige der Haut.
+- **Übersetzungen:** „Aussätzig“: Hirsch, Buber-Rosenzweig. „*Erbleicht* wie Schnee“: Alter. „Von schneeigen *Schuppen* bedeckt“: die NJPS. Propp lässt das hebräische Wort unübersetzt. „Aussatz“ und „Lepra“ führen nach ihm in die Irre: Gemeint sind mehrere, meist vorübergehende Hautleiden.
 
-Schlagworte: Vergleich
+**Für Profis**
+
+- **„Aus seinem Busen“ schon hier?**
+  - *Lesarten:* Der hebräische Text sagt nur „er zog sie heraus“. „Aus seinem Busen“ (ἐκ τοῦ κόλπου αὐτοῦ, מחיקו) ergänzen der Samaritaner, die Septuaginta und eine Rolle aus Qumran (4QGen-Exodᵃ).
+  - *Wie kam es dazu?* Im nächsten Vers stehen die Worte in allen Texten. Wer beide Verse gleich haben wollte, trug sie hier nach. Möglich ist auch das Umgekehrte: „Er zog sie heraus“ und „aus seinem Busen“ konnten in alter Schreibung auf denselben Buchstaben enden. Dann fiel das zweite Wort leicht aus.
+  - *Urteil:* Propp hält die Worte für wahrscheinlich ergänzt, schließt den Ausfall aber nicht aus.
+
+Schlagworte: Vergleich · Textvarianten
 
 ## Exodus 4,7
 
@@ -87,7 +102,7 @@ Schlagworte: Vergleich
 
 **Für Fortgeschrittene**
 
-- **„Aus seinem Busen“** (me-cheko, מֵחֵיקוֹ): In Vers 6 fehlt diese Angabe. Raschi zur Stelle folgert daraus: Diesmal war die Hand schon heil, als er sie noch im Gewand hatte. Das Gute kommt schneller als die Strafe. Der samaritanische Text und die Septuaginta haben „aus seinem Busen“ (ἐκ τοῦ κόλπου αὐτοῦ) auch in Vers 6. Dort verschwindet der Unterschied.
+- **„Aus seinem Busen“** (me-cheko, מֵחֵיקוֹ): In Vers 6 fehlt diese Angabe. Raschi zur Stelle folgert daraus: Diesmal war die Hand schon heil, als er sie noch im Gewand hatte. Das Gute kommt schneller als die Strafe. Der samaritanische Text und die Septuaginta haben „aus seinem Busen“ (ἐκ τοῦ κόλπου αὐτοῦ) auch in Vers 6 (siehe dort). Dann verschwindet der Unterschied.
 
 Schlagworte: Gleiche Wurzel · Textvarianten
 
@@ -100,7 +115,7 @@ Schlagworte: Gleiche Wurzel · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Die Stimme des Zeichens“** (kol ha-ot, קֹל הָאֹת): Ein Zeichen redet nicht. HALOT versteht „die *Bedeutung* des Zeichens“. Cassuto hört eine Antwort auf Vers 1: Wenn sie nicht auf *Mosches* Stimme hören, dann auf die Stimme der Zeichen. Alle sechs deutschen Übersetzungen behalten das Bild bei, nur Mendelssohn beim ersten Mal nicht („kein Gehör geben“).
+- **„Die Stimme des Zeichens“** (kol ha-ot, קֹל הָאֹת): Ein Zeichen redet nicht. HALOT versteht „die *Bedeutung* des Zeichens“. Cassuto hört eine Antwort auf Vers 1: Wenn sie nicht auf *Mosches* Stimme hören, dann auf die Stimme der Zeichen. Hirsch, Buber-Rosenzweig, Alter und Propp behalten das Bild bei. Die NJPS löst es auf: Sie „achten“ auf das erste Zeichen und „glauben“ dem zweiten.
 
 Schlagworte: Leitwort
 
@@ -114,7 +129,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **Zweimal „es wird sein“** (we-haju, וְהָיוּ): „Und das Wasser, das du nimmst, *wird sein*, und es *wird* zu Blut *werden*.“ Das Verb wird nach dem Einschub wieder aufgenommen. Raschi zur Stelle hört mehr darin: Erst auf dem Boden wird das Wasser zu Blut, noch nicht in der Hand. Raschbam sieht einen Stil, den man aus der Dichtung kennt, etwa Psalm 93,3: „Es erheben die Ströme, EWIGER, es erheben die Ströme ihre Stimme.“
-- **Übersetzungen:** Die Wiederaufnahme bilden nach: Philippson, Hirsch, Buber-Rosenzweig. Nur einmal übersetzen: Mendelssohn, Zunz-Bibel, Goldschmidt.
+- **Übersetzungen:** Die Wiederaufnahme bilden nach: Hirsch, Buber-Rosenzweig, Propp, ähnlich die NJPS („und es – das Wasser … – wird zu Blut“). Nur einmal übersetzt Alter, ebenso die Septuaginta.
 
 Schlagworte: Wiederholung
 
@@ -129,7 +144,7 @@ Schlagworte: Wiederholung
 
 - **Dreimal „auch“** (gam … gam … gam, גַּם … גַּם … גַּם): „*Weder* seit gestern *noch* seit vorgestern *noch* seitdem du redest“ (HALOT). Mosche konnte es früher nicht, und das Gespräch mit Gott hat nichts geändert.
 - **„Schwer von Mund und schwer von Zunge“** (chewad pe u-chwad laschon, כְבַד־פֶּה וּכְבַד לָשׁוֹן): Was fehlt ihm? Raschi zur Stelle: Er redet mit Mühe. Raschi fügt ein altfranzösisches Wort für „stammeln“ hinzu. Raschbam widerspricht: Ein Prophet, der mit Gott von Angesicht zu Angesicht spricht, stammelt nicht. Mosche beherrsche nur das Ägyptische nicht mehr, denn er floh jung und ist jetzt achtzig. Sein Beleg ist Ezechiel 3,5 und 3,6. Dort sind Menschen „schwer von Zunge“, deren Sprache man nicht versteht. HALOT bleibt allgemeiner: „nicht redegewandt“. **Davon hängt ab, ob Mosche einen Sprachfehler hat, eine fremde Sprache fürchtet oder nur kein Redner ist.**
-- **Übersetzungen:** Die deutschen bleiben alle bei „schwer“. Mendelssohn erklärt: Er kann Mund und Zunge nicht gebrauchen, wie er will. Targum Onkelos sagt „schwer im Reden und tief in der Zunge“. „Tief von Sprache“ heißen auch die Fremden in Ezechiel 3,5.
+- **Übersetzungen:** Bei „schwer“ bleiben: Hirsch, Buber-Rosenzweig, Alter, Propp. „*Langsam* im Reden“: die NJPS. „Mit schwacher Stimme und langsamer Zunge“ (ἰσχνόφωνος καὶ βραδύγλωσσος): Septuaginta. Targum Onkelos sagt „schwer im Reden und tief in der Zunge“. „Tief von Sprache“ heißen auch die Fremden in Ezechiel 3,5. Propp denkt an ein wirkliches Leiden, denn Gott antwortet in Vers 11 mit seiner Macht über den Körper. Alter hält die Frage für müßig: Es zählt nur, dass Mosche sich unfähig *fühlt*.
 
 Schlagworte: Übersetzungsfrage · Verneinung
 
@@ -142,7 +157,7 @@ Schlagworte: Übersetzungsfrage · Verneinung
 **Für Fortgeschrittene**
 
 - **„Der Sehende“ passt nicht in die Reihe:** *Pikkeach* kommt von „die Augen öffnen“ (פקח) und nennt als einziges Wort keinen Mangel. Es steht nur noch in 23,8. Nur für Sehen und Blindsein werden beide Seiten genannt.
-- **Übersetzungen:** „Sehend“: Zunz-Bibel, Philippson, Goldschmidt. „Hellsehend“ oder „klaräugig“: Hirsch, Buber-Rosenzweig. „Gut hören *und* sehen“: Mendelssohn. Er macht das Wort so auch zum Gegenstück von „taub“.
+- **Übersetzungen:** „Sehend“: Alter, die NJPS. „Hellsehend“ oder „klaräugig“: Hirsch, Buber-Rosenzweig. „*Wahrnehmend*“, also hörend und sehend: Propp. Seine Gründe: In Jesaja 42,20 steht das Verb für das Öffnen der Ohren. Und hier steht das Wort zwischen „taub“ und „blind“ und ist das Gegenteil von beiden.
 - **„Er hat gemacht“ und „er macht“** (sam, שָׂם; jasum, יָשׂוּם): Erst Perfekt für die Schöpfung, dann Imperfekt für das, was immer wieder geschieht. *Jasum* mit u ist einmalig, sonst heißt es *jasim* (Gesenius § 73b). So liest auch hier der samaritanische Text.
 
 Schlagworte: Seltene Formen · Frage
@@ -169,7 +184,7 @@ Schlagworte: Gottesname
 
 - **„Sende, durch wen du sendest“** (schelach na be-jad tischlach, שְׁלַח־נָא בְּיַד־תִּשְׁלָח): „Hand“ steht im Status constructus, und dahinter folgt gleich ein ganzer Satz: „durch die Hand *von: du wirst senden*“. „Dessen, den“ ist nicht ausgesprochen (Gesenius § 130d und § 155n, Joüon S. 443, Waltke S. 156).
 - **Absage oder Einwilligung?** Das Verb wiederholt sich und lässt die Person offen. Die Wendung heißt: „sende, wen du willst“ (Joüon S. 564). Raschbam ergänzt: „und nicht mich“. Raschi zur Stelle nennt zwei Deutungen: Sende den, den du sonst sendest, nämlich Aharon. Oder: irgendeinen anderen. Nach Cassuto könnte der Wortlaut sogar Gehorsam ausdrücken: Wenn du *mich* willst, gehe ich. Gottes Zorn im nächsten Vers spricht für die Absage. Die Septuaginta schreibt sie in den Text (δυνάμενον ἄλλον): „Bestimme einen *anderen*, der es kann.“
-- **Übersetzungen:** „Durch wen du senden *magst*“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Durch den, den du doch wirst schicken *müssen*“: Hirsch. „Durch den, der *geeignet* ist“: Targum Onkelos.
+- **Übersetzungen:** „Durch wen du schicken *magst*“: Buber-Rosenzweig, ähnlich Alter und Propp. „Durch den, den du doch wirst schicken *müssen*“: Hirsch. „Durch den, der *geeignet* ist“: Targum Onkelos. „Mach *einen anderen* zu deinem Boten“: die NJPS, ähnlich die RSV. Propp findet das zu frei. Der Satz selbst klinge höflich, erst das „Bitte“ davor mache ihn zur Klage.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -182,8 +197,9 @@ Schlagworte: Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Was das doppelte Verb hervorhebt:** „Er *kann* reden“: Zunz-Bibel, Philippson. „Er redet *gut*“: Mendelssohn, Goldschmidt, Buber-Rosenzweig. „Er wird *gerne* sprechen“: Hirsch. Raschbam erklärt: Aharon ist in Mizrajim aufgewachsen und spricht die Sprache.
-- **„Dein Bruder, der Lewi“** (achicha ha-lewi, אָחִיךָ הַלֵּוִי): Auch Mosche stammt von Lewi. Wozu also der Zusatz? Cassuto hört das Verb „sich anschließen“ (לוה) mit: Aharon wird dich begleiten. Raschi zur Stelle deutet den Zusatz als Folge des Zorns. Aharon sollte Lewit bleiben und Mosche Priester werden. Nun ist es umgekehrt.
+- **Was hebt das doppelte Verb hervor?** Raschbam erklärt: Aharon ist in Mizrajim aufgewachsen und spricht die Sprache.
+- **Übersetzungen:** Er *kann* reden: Alter. Er redet *gut* oder *leicht*: Buber-Rosenzweig („beredt“), die NJPS. Er *will* reden: Hirsch („gerne“). Auch Propp nennt diese Deutung, nach B. Jacob: Dass Aharon reden *kann*, wusste jeder. Gott aber weiß, dass er dazu *bereit* ist.
+- **„Dein Bruder, der Lewi“** (achicha ha-lewi, אָחִיךָ הַלֵּוִי): Auch Mosche stammt von Lewi. Wozu also der Zusatz? Cassuto hört das Verb „sich anschließen“ (לוה) mit: Aharon wird dich begleiten. Raschi zur Stelle deutet den Zusatz als Folge des Zorns. Aharon sollte Lewit bleiben und Mosche Priester werden. Nun ist es umgekehrt. Propp übersetzt „dein *Mitlewit*“: „Bruder“ meine hier nur den Stammesgenossen, sonst wäre der Zusatz unnötig. Auch Sarna hält das für möglich.
 - **„Siehe, er zieht aus“** (hinne hu joze, הִנֵּה־הוּא יֹצֵא): Partizip. Aharon ist schon auf dem Weg oder bricht gleich auf (siehe Karte „Partizip für die nahe Zukunft“). Den Befehl dazu erzählt erst Vers 27.
 
 Schlagworte: Verdoppeltes Verb · Namen
@@ -212,7 +228,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Zum Gott“** (l-elohim, לֵאלֹהִים): *Elohim* hat eine Mehrzahlform, ohne dass viele gemeint sind (siehe Karte „Mehrzahlform für einen“). Wie kann ein Mensch so heißen? Eine Deutung sieht ein *Amt*: Raschi zur Stelle sagt „Lehrer und Vorgesetzter“, Raschbam „Fürst und Richter“. Daʿat Mikra vergleicht 22,8, wo das Wort die Richter meinen kann. Die andere Deutung sieht ein *Verhältnis*: Mosche steht für Aharon an Gottes Stelle (HALOT). Wie Gott dem Propheten das Wort gibt, so Mosche seinem Bruder. Dazu passt 7,1. Dort heißt Aharon Mosches „Prophet“. **Davon hängt ab, ob Mosche einen Titel erhält oder ob ein Vergleich gezogen wird.**
-- **Übersetzungen:** Alle sechs deutschen Übersetzungen sagen „Gott“. Mendelssohn fügt hinzu: Er soll ihm „Gedanken eingeben“. „Zum *Lehrer*“: Targum Onkelos. „In dem, was Gott betrifft“ (τὰ πρὸς τὸν θεόν): Septuaginta. Für „Mund“ sagen Targum Onkelos und Peschitta „Dolmetscher“.
+- **Übersetzungen:** „Zu einem Gott“: Hirsch, Buber-Rosenzweig, ähnlich Propp. „*Wie* ein Gott“: Alter. „Du *spielst die Rolle* Gottes“: die NJPS. „Zum *Lehrer*“: Targum Onkelos. „In dem, was Gott betrifft“ (τὰ πρὸς τὸν θεόν): Septuaginta. Für „Mund“ sagt die NJPS „Sprecher“, Targum Onkelos und Peschitta sagen „Dolmetscher“.
 
 Schlagworte: Übersetzungsfrage · Leitwort
 
@@ -238,8 +254,9 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **„Jeter“ und „Jitro“** (jeter, יֶתֶר; jitro, יִתְרוֹ): Zwei Formen desselben Namens in einem Vers. Die Peschitta schreibt beide Male „Jitro“, ebenso Zunz-Bibel, Goldschmidt und Buber-Rosenzweig.
+- **„Jeter“ und „Jitro“** (jeter, יֶתֶר; jitro, יִתְרוֹ): Zwei Formen desselben Namens in einem Vers. Die Peschitta schreibt beide Male „Jitro“, ebenso Buber-Rosenzweig.
 - **„Zum Frieden“** (le-schalom, לְשָׁלוֹם): Der Abschiedsgruß heißt wörtlich nicht „*in*“, sondern „*zum* Frieden“. So übersetzt nur Hirsch. *Schalom* meint, dass jemand heil ankommt.
+- **Übersetzungen:** „Ob sie noch *leben*“: Hirsch, Buber-Rosenzweig, Alter, Propp. „Wie es ihnen *geht*“: die NJPS. Sarna erklärt: Die Wendung fragt allgemein nach dem Ergehen. Alter bleibt wörtlich, denn so fragte auch Josef nach seinem Vater (Genesis 45,3). Und Mosche weiß, dass man seine Brüder umbringen wollte.
 
 Schlagworte: Namen · Befehlsform
 
@@ -265,7 +282,7 @@ Schlagworte: Erzählzeit · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Auf *dem* Esel“** (al ha-chamor, עַל־הַחֲמֹר): Das Deutsche sagt eher „auf *einem* Esel“ (Joüon S. 479). So Mendelssohn und Goldschmidt. Raschi zur Stelle nimmt den Artikel ernst: Es ist *der* bestimmte Esel, den schon Awraham sattelte.
+- **„Auf *dem* Esel“** (al ha-chamor, עַל־הַחֲמֹר): Das Deutsche sagt eher „auf *einem* Esel“ (Joüon S. 479). So die NJPS. Raschi zur Stelle nimmt den Artikel ernst: Es ist *der* bestimmte Esel, den schon Awraham sattelte.
 - **Der Reihe nach?** „Er kehrte zurück“ (wajaschow, וַיָּשָׁב) steht vor „er nahm den Stab“. Raschi bemerkt: Bei „früher“ und „später“ nimmt es die Schrift nicht genau. Man kann auch verstehen: „er machte sich auf den Rückweg“. Sarna erwägt das.
 
 Schlagworte: Artikel
@@ -279,8 +296,9 @@ Schlagworte: Artikel
 
 **Für Fortgeschrittene**
 
-- **„Siehe alle Wunder“ oder „siehe: alle Wunder …“?** (re'e, רְאֵה) „Alle Wunder“ kann Objekt zu „sieh“ sein: Schau sie dir an, und tu sie dann. So Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Sieh“ kann auch ein bloßer Zuruf sein, und „alle Wunder“ gehört zu „tun“. So Hirsch und Buber-Rosenzweig. Der samaritanische Text setzt das Objektzeichen *et* vor „alle Wunder“.
-- **„Die ich gelegt habe“** (samti, שַׂמְתִּי): Perfekt. Welche Wunder sind schon „in seiner Hand“? Raschi zur Stelle: nicht die drei Zeichen, denn die sind für Jisrael bestimmt. Gemeint sind Wunder, die Gott ihm erst geben wird. Wenn Mosche vor Pharao steht, werden sie schon in seiner Hand liegen. Mendelssohn übersetzt gleich „geben *werde*“.
+- **„Siehe alle Wunder“ oder „siehe: alle Wunder …“?** (re'e, רְאֵה) „Alle Wunder“ kann Objekt zu „sieh“ sein: Schau sie dir an, und tu sie dann. So Alter und Propp. „Sieh“ kann auch ein bloßer Zuruf sein, und „alle Wunder“ gehört zu „tun“. So Hirsch und Buber-Rosenzweig, ähnlich die NJPS: „Sieh zu, dass du … tust“. Der samaritanische Text setzt das Objektzeichen *et* vor „alle Wunder“.
+- **„Die ich gelegt habe“** (samti, שַׂמְתִּי): Perfekt. Welche Wunder sind schon „in seiner Hand“? Raschi zur Stelle: nicht die drei Zeichen, denn die sind für Jisrael bestimmt. Gemeint sind Wunder, die Gott ihm erst geben wird. Wenn Mosche vor Pharao steht, werden sie schon in seiner Hand liegen.
+- **Übersetzungen:** „*Stärken*“: Buber-Rosenzweig, Propp, ähnlich Hirsch („fest sein lassen“). „Zäh machen“: Alter. „Versteifen“: die NJPS. „*Verhärten*“: die AV. Propp warnt vor diesem Wort: Wer ein hartes Herz hat, gilt bei uns als grausam. Gemeint sei aber, dass Gott Pharaos Entschluss festigt.
 
 Schlagworte: Übersetzungsfrage · Leitwort
 
@@ -293,7 +311,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Mein Sohn, mein Erstgeborener“** (beni wechori, בְּנִי בְכֹרִי): Zwei Nomen stehen nebeneinander, beide mit „mein“. Das zweite bestimmt das erste näher. „Ist“ steht nicht da. Was ist die Aussage? Der Name „Jisrael“ steht am Ende. Man kann hören: „Mein erstgeborener Sohn, *das ist Jisrael*“, und nicht *dein* Sohn, Pharao.
-- **Rang oder Reihenfolge?** Raschi zur Stelle versteht „Erstgeborener“ als Ehrenwort und vergleicht Psalm 89,28. Mendelssohn umschreibt: „so werth, als ein erstgeborner Sohn“.
+- **Rang oder Reihenfolge?** Raschi zur Stelle versteht „Erstgeborener“ als Ehrenwort und vergleicht Psalm 89,28.
 
 Schlagworte: Namen
 
@@ -307,10 +325,17 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Ich sagte, und du weigertest dich“** (wa-omar, וָאֹמַר; wattemaen, וַתְּמָאֵן): Beide Verben stehen in der Erzählform. Sie berichtet von Vergangenem. Dann spricht Gott schon vom Ende her: Pharao *hat* abgelehnt, nun folgt die letzte Plage. Raschi zu Vers 22 versteht ähnlich: Das soll Mosche sagen, sobald Pharao sich weigert. Andere fassen den Satz als Bedingung auf. **Davon hängt ab, ob hier ein Urteil ergeht oder eine Warnung mit offenem Ausgang.**
-- **Übersetzungen:** „Ich *sagte*, und du *hast dich geweigert*“: Mendelssohn, Hirsch, Buber-Rosenzweig. „Ich sage, und *weigerst du dich*“: Zunz-Bibel, Philippson.
+- **Übersetzungen:** „Ich *sagte*, und du *hast dich geweigert*“: Hirsch, Buber-Rosenzweig, Alter, ähnlich die NJPS. „Und *wenn* du dich weigerst“: Propp, ebenso die Septuaginta (εἰ μὲν οὖν μὴ βούλει).
 - **„Deinen Sohn, deinen Erstgeborenen“** (bincha bechorecha, בִּנְךָ בְּכֹרֶךָ): Gebaut wie „mein Sohn, mein Erstgeborener“ in Vers 22 (vgl. Waltke S. 227). Der gleiche Bau macht aus der Strafe ein Gegenstück: Sohn gegen Sohn.
 
-Schlagworte: Erzählzeit · Übersetzungsfrage
+**Für Profis**
+
+- **„Meinen Sohn“ oder „mein Volk“?**
+  - *Lesarten:* „Lass meinen *Sohn* ziehen“ (בני) hat der hebräische Text. Die Septuaginta sagt „mein *Volk*“ (τὸν λαόν μου), ebenso eine mittelalterliche hebräische Handschrift.
+  - *Wie kam es dazu?* „Lass mein Volk ziehen“ kehrt in den nächsten Kapiteln immer wieder, zuerst in 5,1. Wer den Satz im Ohr hatte, schrieb ihn auch hier.
+  - *Urteil:* Eine Angleichung (Propp). **Mit ihr geht das Gegenstück verloren: *mein* Sohn gegen *deinen* Sohn.**
+
+Schlagworte: Erzählzeit · Übersetzungsfrage · Textvarianten
 
 ## Exodus 4,24
 
@@ -323,9 +348,17 @@ Schlagworte: Erzählzeit · Übersetzungsfrage
 
 - **Wer ist „ihn“?** In den Versen 24 bis 26 fällt der Name Mosche kein einziges Mal. Zuletzt war in Vers 23 von einem *Sohn* die Rede, dem der Tod droht. Der Form nach kann „ihn“ Mosche meinen oder seinen Sohn. Raschi zur Stelle: Mosche, weil er seinen Sohn Elieser nicht beschnitten hatte. Raschbam: Mosche, weil er seine Reise verzögerte. Die Peschitta schreibt den Namen Mosche in den Text. Sarna hält eher den Sohn für den Bedrohten. **Davon hängt ab, wen Zippora mit der Beschneidung rettet.**
 - **„Er begegnete ihm“** (wajifgeschehu, וַיִּפְגְּשֵׁהוּ): Die Masora zählt die Form zweimal: hier feindlich, in Vers 27 friedlich (Vatikan, hebr. Hs. 14). Dort küsst Aharon seinen Bruder.
-- **Übersetzungen:** „Fiel ihn an“: Zunz-Bibel, Goldschmidt. „Traf“ oder „stieß auf ihn“: Philippson, Buber-Rosenzweig. „Trat ihm entgegen“: Hirsch. „*Ein Engel* des EWIGEN“ (ἄγγελος κυρίου): Targum Onkelos, Septuaginta, ebenso Raschi und Raschbam. Mendelssohn erklärt: Mosche geriet plötzlich in Lebensgefahr.
+- **Übersetzungen:** „Traf“ oder „stieß auf ihn“: Buber-Rosenzweig, Alter, Propp, die NJPS. „Trat ihm entgegen“: Hirsch. „*Ein Engel* des EWIGEN“ (ἄγγελος κυρίου): Targum Onkelos, Septuaginta, ebenso Raschi und Raschbam.
+- **„Töten“ oder „hinrichten“?** Alter und Propp achten auf das Verb: Es ist nicht das grobe „umbringen“ aus Vers 23. *Hemit* steht oft für ein Urteil, das vollstreckt wird. Hirsch schwächt ab: Gott „wollte ihn *lieber sterben lassen*“.
 
-Schlagworte: Übersetzungsfrage · Leitwort
+**Für Profis**
+
+- **Wer griff an, und wen?**
+  - *Lesarten:* Im hebräischen Text ist es der EWIGE selbst. Die Septuaginta und Targum Onkelos sagen „ein *Engel* des EWIGEN“ (ἄγγελος κυρίου). Aquila hat „Gott“ (θεός), Symmachus und Theodotion haben „der Herr“ (κύριος). Die Peschitta nennt *Mosche* ausdrücklich als den Angegriffenen.
+  - *Wie kam es dazu?* Dass Gott den töten will, den er eben gesandt hat, erschreckt. Der Engel mildert das. Der Name in der Peschitta beantwortet die Frage, wer „ihn“ ist.
+  - *Urteil:* Propp sieht im Engel eine Umschreibung und folgt dem hebräischen Text.
+
+Schlagworte: Übersetzungsfrage · Leitwort · Textvarianten
 
 ## Exodus 4,25
 
@@ -337,11 +370,18 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Sie ließ seine Füße berühren“** (wattagga le-raglaw, וַתַּגַּע לְרַגְלָיו): Hifil von „berühren“ (נגע). Was sie heranbringt, steht nicht da, wohl die Vorhaut. „Seine“ können Mosches Füße sein. So Raschi und Raschbam. Alter lässt auch das Kind oder Gott zu. HALOT hält „Füße“ hier für ein verhüllendes Wort für die Scham.
-- **Übersetzungen:** „Zu Füßen *geworfen*“ oder *gelegt*: Mendelssohn, Philippson, Hirsch, Goldschmidt, ähnlich Raschi. „*Berührt*“ oder „*gestrichen*“: Zunz-Bibel, Buber-Rosenzweig.
+- **Übersetzungen:** „Zu Füßen *hingereicht*“: Hirsch, ähnlich Raschi. „*Berührt*“ oder „*gestrichen*“: Buber-Rosenzweig, Alter, die NJPS, Propp. Propp und Sarna vergleichen 12,22: Mit demselben Verb streicht man dort das Blut an die Türpfosten. „Sie *fiel* ihm zu Füßen“ (προσέπεσεν): Septuaginta.
 - **„Blutbräutigam“** (chatan damim, חֲתַן־דָּמִים): *Chatan* ist, wer durch Heirat zur Familie gehört: Schwiegersohn oder Bräutigam. *Damim*, „Blut“ in der Mehrzahl, ist meist vergossenes Blut. Drei Deutungen: Erstens spricht sie zu *Mosche*. Raschbam: Durch dieses Blut bleibt mir mein Mann. Zweitens spricht sie zum *Kind*. Raschi: Du hättest beinahe meinen Mann das Leben gekostet. Drittens hängt *chatan* mit der Beschneidung zusammen. Die arabische Schwesterwurzel heißt „beschneiden“ (HALOT). Cassuto vermutet, man habe so das beschnittene Kind genannt. **Davon hängt ab, ob der Satz eine Klage ist, ein Aufatmen oder eine alte Formel des Brauchs.**
-- **Übersetzungen:** Verwandter oder Gemahl: Mendelssohn („blutiger Anverwandter“), Philippson („Blut-Verlobeter“), Goldschmidt („Blutgemahl“), Buber-Rosenzweig („Hochzeiter“). Das Kind: Zunz-Bibel („Blut-Sohn“). „Der *Blutschuld* Vermählter“: Hirsch. „Durch dieses Blut ist uns der Bräutigam *geschenkt*“: Targum Onkelos.
+- **Übersetzungen:** „Bräutigam“ oder „Hochzeiter“: Buber-Rosenzweig, Alter, die NJPS. „Der *Blutschuld* Vermählter“: Hirsch. Auch Propp hört in *damim* Blutschuld. Er bezieht sie auf den Ägypter, den Mosche erschlagen hat: Ungesühnt darf er nicht heimkehren. „Durch dieses Blut ist uns der Bräutigam *geschenkt*“: Targum Onkelos. Zur Septuaginta siehe unten.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Kein Bräutigam in der Septuaginta**
+  - *Lesarten:* Statt „ein Blutbräutigam bist du mir“ sagt sie: „Das Blut der Beschneidung meines Kindes *steht*“ (ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου). Symmachus und Theodotion bleiben beim „Bräutigam“ (νυμφίος αἱμάτων).
+  - *Wie kam es dazu?* Das ist unsicher. Vielleicht verwechselte der Übersetzer in *chatan* (חתן) das Chet mit einem He und dachte an „geben“: „wurde gegeben“ (J. Dumbrell, bei Propp). Oder das Blut „steht“, weil es nicht mehr fließt (J. W. Wevers, bei Propp).
+  - *Urteil:* Offen. Propp hält die Grundlage der Übersetzung für ungeklärt. Er selbst übersetzt den hebräischen Text.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 4,26
 
@@ -351,13 +391,20 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Wer lässt von wem ab?** Beide Personen bleiben ungenannt. Nach Raschi und Raschbam ist es der Engel. Der samaritanische Text hat „von *ihr*“.
+- **Wer lässt von wem ab?** Beide Personen bleiben ungenannt. Nach Raschi und Raschbam ist es der Engel. Der samaritanische Text hat „von *ihr*“ (siehe unten).
 - **„Da sagte sie“ oder „damals sagte sie“?** (as amera, אָז אָמְרָה) *As* heißt „da, darauf“. Dann spricht Zippora ein zweites Mal und versteht nun, was geschah. So Raschi zur Stelle: Jetzt begriff sie, dass es um die Beschneidung ging. *As* kann auch „damals“ heißen. Dann erklärt der Erzähler das Wort aus Vers 25: Sie meinte es im Blick auf die Beschneidung.
-- **Übersetzungen:** „*Da* sprach sie“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „*Damals*“: Buber-Rosenzweig.
+- **Übersetzungen:** „*Da* sprach sie“: Hirsch, Alter, Propp. „Als er von ihm abließ, *fügte sie hinzu*“: die NJPS. „*Damals*“: Buber-Rosenzweig.
 - **„In Bezug auf die Beschneidungen“** (la-mulot, לַמּוּלֹת): Nur hier im Tanach. Die Masora merkt an: „einmalig“ (Valmadonna, Hs. 1). Raschi erklärt das Lamed als „wegen“. Die Mehrzahl verstehen Cassuto und Daʿat Mikra als Namen für den Vorgang, nicht als mehrere Beschneidungen.
-- **Übersetzungen:** Einzahl: Zunz-Bibel, Philippson, Goldschmidt. Mehrzahl: Mendelssohn, Hirsch („für *alle* Beschneidungen“), Buber-Rosenzweig. „*Wäre nicht* dieses Blut, wäre der Bräutigam des Todes schuldig“: Targum Onkelos.
+- **Übersetzungen:** Einzahl: Alter, Propp, die NJPS. Propp versteht die Mehrzahl als Namen für den Vorgang, wie Cassuto. Mehrzahl: Hirsch („für *alle* Beschneidungen“), Buber-Rosenzweig. „*Wäre nicht* dieses Blut, wäre der Bräutigam des Todes schuldig“: Targum Onkelos.
 
-Schlagworte: Nur hier im Tanach · Übersetzungsfrage
+**Für Profis**
+
+- **Von ihm oder von ihr?**
+  - *Lesarten:* „Er ließ ab von *ihm*“ (ממנו) haben der hebräische Text, die Septuaginta (ἀπ’ αὐτοῦ) und 4QGen-Exodᵃ. Der Samaritaner hat „von *ihr*“ (ממנה).
+  - *Wie kam es dazu?* Die beiden Wörter unterscheidet nur der letzte Buchstabe. Zuletzt handelte Zippora, nicht Mosche oder der Sohn.
+  - *Urteil:* Propp folgt dem hebräischen Text. Beim Samaritaner, so erklärt er, wäre auch Zippora angegriffen worden.
+
+Schlagworte: Nur hier im Tanach · Übersetzungsfrage · Textvarianten
 
 ## Exodus 4,27
 
@@ -382,7 +429,6 @@ Schlagworte: Erzählzeit
 **Für Fortgeschrittene**
 
 - **„*Der* ihn gesandt hatte“ oder „*mit denen* er ihn gesandt hatte“?** (ascher schelacho, אֲשֶׁר שְׁלָחוֹ) *Ascher* kann sich auf „der EWIGE“ beziehen oder auf „alle Worte“. Beim zweiten *ascher* ist es eindeutig: Es gehört zu „Zeichen“. Der gleiche Bau spricht dafür, das erste auf „Worte“ zu beziehen.
-- **Übersetzungen:** Gott, *der* ihn sandte: Zunz-Bibel, Philippson. Die Worte, *mit denen* er ihn sandte: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig.
 
 Schlagworte: Satzbau
 
@@ -402,7 +448,7 @@ Schlagworte: Kongruenz
 
 **Für Fortgeschrittene**
 
-- **Wer tat die Zeichen?** „Und er tat“ (wajaas, וַיַּעַשׂ) hat kein eigenes Subjekt. Zuletzt war Aharon Subjekt, also tut er sie wohl auch. So verstehen es alle sechs deutschen Übersetzungen. In Vers 17 waren die Zeichen Mosche aufgetragen. „Mosche“ steht zwar näher beim Verb, aber nur als Empfänger der Worte.
+- **Wer tat die Zeichen?** „Und er tat“ (wajaas, וַיַּעַשׂ) hat kein eigenes Subjekt. Zuletzt war Aharon Subjekt. So liest es sich auch bei Hirsch und in der NJPS. Propp denkt eher an Mosche, denn ihm waren die Zeichen in Vers 17 aufgetragen. In Vers 15 redet Gott allerdings so, als sollten beide handeln.
 
 Schlagworte: Satzbau
 
@@ -415,7 +461,14 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **Erst glauben, dann hören?** (wajischme'u, וַיִּשְׁמְעוּ) Man erwartet die andere Reihenfolge. „Hören“ kann heißen „vernehmen, *dass*“, denn es folgt *ki* (Joüon S. 555). Dann eröffnet es einen neuen Gedanken: *Als* sie hörten, dass Gott sie bedacht hat, verneigten sie sich. Die Septuaginta (ἐχάρη) sagt: „Sie *freuten sich*.“ Sie las wohl *wajismechu* (וישמחו). Dieses Wort sieht fast gleich aus.
-- **Übersetzungen:** „*Als* sie hörten …, da verneigten sie sich“: Zunz-Bibel, Philippson, Goldschmidt. „Sie hörten“ als eigener Schritt: Hirsch, Buber-Rosenzweig. „Sie verstanden *daraus*“: Mendelssohn.
+- **Erst glauben, dann hören?** (wajischme'u, וַיִּשְׁמְעוּ) Man erwartet die andere Reihenfolge. „Hören“ kann heißen „vernehmen, *dass*“, denn es folgt *ki* (Joüon S. 555). Dann eröffnet es einen neuen Gedanken: *Als* sie hörten, dass Gott sie bedacht hat, verneigten sie sich. Die Septuaginta (ἐχάρη) sagt: „Sie *freuten sich*.“ Sie las wohl ein anderes Wort (siehe unten).
+- **Übersetzungen:** „*Als* sie hörten …, verneigten sie sich“: die NJPS. „Sie hörten“ als eigener Schritt: Hirsch, Buber-Rosenzweig, Propp. „Sie glaubten und *hörten darauf*, dass …“: Alter.
+
+**Für Profis**
+
+- **„Sie hörten“ oder „sie freuten sich“?**
+  - *Lesarten:* „Sie hörten“ (וישמעו) haben der hebräische Text, der Samaritaner und eine Rolle aus Qumran (2QExodᵃ). Die Septuaginta sagt: „Das Volk *freute sich*“ (ἐχάρη). Dahinter steht wohl וישמחו.
+  - *Wie kam es dazu?* Die Wörter unterscheidet nur ein Buchstabe, Ajin oder Chet. Diese beiden *sehen* nicht ähnlich aus, aber sie *klingen* ähnlich. Propp folgert: Der Text wurde einmal diktiert oder aus dem Gedächtnis geschrieben. Oder die Übersetzer störte, dass das Volk erst glaubt und dann hört.
+  - *Urteil:* Offen. Propp hält für möglich, dass die Septuaginta recht hat, übersetzt aber „sie hörten“.
 
 Schlagworte: Textvarianten · Leitwort

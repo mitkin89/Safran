@@ -22,7 +22,7 @@ Schlagworte: Gottesname · Zehn Worte
 **Für Fortgeschrittene**
 
 - **Wo endet das Subjekt?** Der Satz hat kein „bin“. Darum gibt es zwei Lesungen. Erstens: „Ich bin der EWIGE, dein Gott.“ Dann stellt Gott sich mit seinem Namen vor. Zweitens: „Ich, der EWIGE, bin dein Gott.“ Dann ist der Name bekannt, und die Aussage lautet: *dein* Gott. **Davon hängt ab, ob der Satz sagt, *wer* spricht, oder was er *für dich* ist.**
-- **Übersetzungen:** „Ich bin der Ewige, dein Gott“: Mendelssohn, Zunz-Bibel, Philippson. „Ich … *bin* dein Gott“: Goldschmidt, Buber-Rosenzweig. „Ich … *sei* dein Gott“, als Aufforderung: Hirsch.
+- **Übersetzungen:** „Ich bin der Ewige, dein Gott“: Alter, Propp, die NJPS. „ICH *bin dein Gott*“: Buber-Rosenzweig. „Ich … *sei* dein Gott“, als Aufforderung: Hirsch. Propp bezweifelt, dass jemand im alten Jisrael zwischen den ersten beiden einen Unterschied hörte.
 - **„Aus dem Haus von Sklaven“** (mi-bet awadim, מִבֵּית עֲבָדִים): Raschi zur Stelle klärt, wer die Sklaven sind: Jisrael in Pharaos Haus, nicht etwa Sklaven, die selbst Sklaven besaßen.
 - **„Dein“ in der Einzahl** (elohecha, אֱלֹהֶיךָ): Alter versteht: jeder Einzelne. Daʿat Mikra: das Volk als eine Person.
 
@@ -37,9 +37,9 @@ Schlagworte: Satz ohne Verb · Übersetzungsfrage · Zehn Worte
 
 **Für Fortgeschrittene**
 
-- **„Götter“ oder „ein anderer Gott“?** Das Verb „sei“ steht in der Einzahl. Auch Gesenius (§ 132h) und Joüon (S. 515) erwägen darum „*ein* anderer Gott“. Cassuto hört das Gleiche: Schon ein einziger ist verboten. Raschi zur Stelle betont, dass der Ausdruck sie nicht anerkennt: Es sind keine Götter, *andere* haben sie dazu gemacht.
+- **„Götter“ oder „ein anderer Gott“?** Das Verb „sei“ steht in der Einzahl. Auch Gesenius (§ 132h) und Joüon (S. 515) erwägen darum „*ein* anderer Gott“. Cassuto hört das Gleiche: Schon ein einziger ist verboten. In der Einzahl übersetzen Hirsch und Buber-Rosenzweig, in der Mehrzahl Alter, Propp und die NJPS. Raschi zur Stelle betont, dass der Ausdruck sie nicht anerkennt: Es sind keine Götter, *andere* haben sie dazu gemacht.
 - **„Auf meinem Angesicht“** (al panaj, עַל־פָּנָיַ): So wörtlich. Der genaue Sinn ist umstritten (HALOT). Vier Deutungen: „*außer* mir“, so Targum Onkelos und die Septuaginta (πλὴν ἐμοῦ). „*Vor* mir“, in meiner Gegenwart. „Mir *zum Trotz*“, so Luzzatto, weil die Wendung oft Kränkung ausdrückt. „*Solange* ich bin“, so Raschi und Ibn Esra. Denn in Genesis 11,28 stirbt Haran *al pene* seines Vaters, also zu dessen Lebzeiten. **Davon hängt ab, ob das Verbot den Vorrang schützt, den Ort oder die Zeit.**
-- **Übersetzungen:** „*Vor* mir“ oder „vor meinem Angesicht“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „*Mir ins* Angesicht“: Buber-Rosenzweig. „Außer mir“: Targum Onkelos.
+- **Übersetzungen:** „*Vor* meinem Angesicht“: Hirsch, Propp. „Mir *ins* Angesicht“: Buber-Rosenzweig. „*Außer* mir“ oder „neben mir“: Targum Onkelos, Septuaginta, Alter, die NJPS. Alter beruft sich auf Ibn Esra: Gott ist immer da, also ist neben ihm kein Platz für einen anderen.
 - **Ein Wort mit zwei Vokalen:** Das letzte Wort trägt ein Kamez und ein Patach. Das eine passt ans Satzende, das andere mitten in den Satz. Der Grund sind die zwei Reihen von Akzenten (siehe zu Vers 13).
 
 Schlagworte: Übersetzungsfrage · Einzahl und Mehrzahl · Zehn Worte
@@ -55,6 +55,7 @@ Schlagworte: Übersetzungsfrage · Einzahl und Mehrzahl · Zehn Worte
 
 - **Bild und Gestalt:** Ein *pesel* ist aus Stoff gemacht. *Temuna* ist die Erscheinung, die Gestalt, die man sieht. In Numeri 12,8 schaut Mosche die *temuna* des EWIGEN. In Deuteronomium 5,8 stehen beide ohne „und“: „ein Bild irgendeiner Gestalt“. Hier sind es zwei Dinge.
 - **Himmel, Erde, Wasser:** Drei gleich gebaute Glieder mit *ascher*. Sie nennen die ganze sichtbare Welt. Kein Teil davon darf als Bild für einen Gott dienen.
+- **Übersetzungen:** Ein Abbild *von dem*, was im Himmel ist: Alter, die NJPS. „Eine Statue oder irgendein Bild, *das, was* im Himmel ist“: Propp, ähnlich Buber-Rosenzweig. Propp achtet auf die Form: Für „Bild *von*“ müsste *temuna* im Status constructus stehen, wie in Deuteronomium 4,16.
 
 Schlagworte: Wortwahl · Zehn Worte
 
@@ -68,12 +69,20 @@ Schlagworte: Wortwahl · Zehn Worte
 **Für Fortgeschrittene**
 
 - **Eifersucht oder Eifer?** Das Verb wird auch vom Ehemann gebraucht, der seiner Frau misstraut (Numeri 5,14). Sarna lässt „eifersüchtig“ und „leidenschaftlich“ gelten. Er hört vor allem: Gott ist nicht gleichgültig. Raschi zur Stelle erklärt vom Recht her: Gott verzichtet hier nicht auf die Strafe.
-- **Übersetzungen:** Eifer: Mendelssohn („eifervoller“), Zunz-Bibel, Philippson („eifriger“), Goldschmidt, Buber-Rosenzweig. Ein Rechtsanspruch: Hirsch („sein ausschließendes Recht fordernder“).
+- **Übersetzungen:** „Eifernd“ oder „leidenschaftlich“: Buber-Rosenzweig, die NJPS. „*Eifersüchtig*“: Alter, Propp. Alter begründet es mit dem Zusammenhang: Gott duldet keine Nebenbuhler. Propp hört beides: eifersüchtig, wenn Jisrael anderen dient, eifrig, wenn er straft. Ein Rechtsanspruch: Hirsch („sein ausschließendes Recht fordernder“).
 - **„Der die Schuld der Väter bedenkt an“** (poked, פֹּקֵד): Dasselbe Verb wie in 3,16. Dort „beachtet“ Gott sein Volk zum Guten. Mit „Schuld“ und *al* heißt es „jemanden dafür zur Rechenschaft ziehen“.
 - **„Denen, die mich hassen“** (le-son'aj, לְשֹׂנְאָי): Wer ist gemeint? Targum Onkelos, Raschi und Raschbam: die *Kinder*, sofern sie das Tun der Väter fortsetzen. Luzzatto: die *Väter*. Dann beschreibt der Satz, wie Schuld auch Unschuldige trifft. **Davon hängt ab, ob die Nachkommen für Eigenes oder für Fremdes büßen.**
+- **Übersetzungen:** „Die mich hassen“: Hirsch, Buber-Rosenzweig, Propp. „Meine *Feinde*“: Alter, als Gegenstück zu „meine Freunde“ in Vers 6. „Die mich *verwerfen*“: die NJPS. Propp bezieht die Worte wie Luzzatto auf die Väter.
 - **„Diene ihnen nicht“** (toowdem, תָעָבְדֵם): Die Vokale sind ungewöhnlich. Im Kal erwartet man vorn ein a. Mit o sieht das Wort wie ein Hofal aus, also passiv: „Lass dich nicht zu ihrem Dienst bringen“ (HALOT). Gesenius zieht den Kal vor (§ 60b).
 
-Schlagworte: Übersetzungsfrage · Einmalige Vokale · Zehn Worte
+**Für Profis**
+
+- **Fielen die Enkel heraus?**
+  - *Lesarten:* Der hebräische Text springt von den „Söhnen“ gleich zu den „dritten“. Einige hebräische Handschriften des Mittelalters haben dazwischen „und an Söhnen von Söhnen“ (ועל בני בנים), wie in 34,7.
+  - *Wie kam es dazu?* Die Wörter „an … Söhnen“ folgen dann zweimal aufeinander. Dabei springt das Auge leicht vom ersten Mal zum zweiten (siehe Karte „Textzeugen und Abschreibfehler“). Umgekehrt kann ein Schreiber auch nach 34,7 ergänzt haben.
+  - *Urteil:* Propp hält mit D. N. Freedman die längere Reihe für den wahrscheinlichen Urtext: Sie zählt lückenlos und konnte leicht verkürzt werden. Trotzdem übersetzt er den kürzeren Text, denn der Ausfall sei wohl sehr alt.
+
+Schlagworte: Übersetzungsfrage · Einmalige Vokale · Zehn Worte · Textvarianten
 
 ## Exodus 20,6
 
@@ -85,7 +94,8 @@ Schlagworte: Übersetzungsfrage · Einmalige Vokale · Zehn Worte
 **Für Fortgeschrittene**
 
 - **„Tausenden“, aber wovon?** (la-alafim, לַאֲלָפִים) Der Vers sagt nur „zu Tausenden“. Nach „dritten und vierten“ ergänzt man „Generationen“. Dafür spricht Deuteronomium 7,9: „bis ins tausendste Geschlecht“. Raschi zur Stelle rechnet: vier Generationen Strafe gegen mindestens zweitausend Generationen Güte, also eins zu fünfhundert.
-- **Übersetzungen:** Tausend *Generationen*: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig („ins tausendste“), ebenso die Peschitta. Offen: Goldschmidt („auf Tausende hinaus“). Tausende von *Menschen*: Hirsch.
+- **Übersetzungen:** Tausend *Generationen*: Targum Onkelos, Peschitta, Buber-Rosenzweig („ins tausendste“), Alter, Propp, die NJPS. Tausende von *Menschen*: Hirsch. Offen: Septuaginta (εἰς χιλιάδας). Propp fügt hinzu: Gemeint ist keine Rechnung, sondern „ohne Ende“.
+- **Übersetzungen:** *Chesed* ist „Liebe“: Hirsch, „Huld“: Buber-Rosenzweig, „Güte“: Alter, die NJPS, „*Treue*“: Propp. Er denkt an das Gute, das man einem Verbundenen schuldet.
 
 Schlagworte: Zahlen · Übersetzungsfrage · Zehn Worte
 
@@ -99,7 +109,7 @@ Schlagworte: Zahlen · Übersetzungsfrage · Zehn Worte
 **Für Fortgeschrittene**
 
 - **„Umsonst“ oder „zur Lüge“?** (la-schaw, לַשָּׁוְא) *Schaw* ist das Leere, aber auch das Falsche. In Deuteronomium 5,17 heißt der falsche Zeuge *ed schaw*, hier in Vers 13 *ed schaker*. „Lüge“ passt also: Dann verbietet der Satz den Meineid. „Umsonst“ passt auch: Dann verbietet er schon das gedankenlose Nennen. Targum Onkelos übersetzt beides, das erste *la-schaw* mit „umsonst“, das zweite mit „Lüge“. Er denkt in beiden Fällen an den Schwur. Raschi zur Stelle gibt ein Beispiel, das beides vereint: Einer schwört, eine Steinsäule sei aus Gold. Sarna hält das Wort für absichtlich weit. **Davon hängt ab, ob nur der falsche Eid verboten ist oder jeder leichtfertige Gebrauch des Namens.**
-- **Übersetzungen:** „Vergeblich“: Mendelssohn. „Zum *Falschen*“: Zunz-Bibel, Philippson, ähnlich die Peschitta („falsch schwören“). „Zum *Gleichgültigen*“: Hirsch. „Freventlich“: Goldschmidt. „Auf das Wahnhafte“: Buber-Rosenzweig.
+- **Übersetzungen:** „Für nichts“: Propp. „*Falsch schwören*“: die NJPS, ebenso die Peschitta. Alter übersetzt „vergeblich“, versteht es aber auch als „falsch“: Es gehe um den Eid, nicht um das beiläufige Nennen. „Zum *Gleichgültigen*“: Hirsch. „Auf das Wahnhafte“: Buber-Rosenzweig. „*Missbrauchen*“: B. Childs (bei Propp).
 - **Von „ich“ zu „er“:** Bis Vers 6 spricht Gott von sich als „ich“, nun heißt es „*der EWIGE* lässt nicht ungestraft“. Ibn Esra, Luzzatto und Hoffmann bemerken, dass das Hebräische oft so wechselt.
 
 Schlagworte: Übersetzungsfrage · Recht · Zehn Worte
@@ -114,8 +124,16 @@ Schlagworte: Übersetzungsfrage · Recht · Zehn Worte
 **Für Fortgeschrittene**
 
 - **Woran denken?** Raschbam beobachtet: „Gedenken“ richtet sich immer auf Vergangenes. Hier ist es die Schöpfung, wie Vers 11 zeigt. Raschi zur Stelle denkt an die ganze Woche: Findest du etwas Schönes, dann hebe es für den Schabbat auf.
-- **„Gedenke“ und „hüte“:** In Deuteronomium 5,12 steht *schamor* (שמור), „hüte“, in derselben Form. So hat es der samaritanische Text auch hier. Dort wird der Schabbat mit dem Auszug aus Mizrajim begründet, nicht mit der Schöpfung. Raschi führt die Lehre der Weisen an: Beide Worte wurden „in einem einzigen Spruch“ gesagt. Auch die Masora stellt beide als Paar nebeneinander: einmal mit Sajin, einmal mit Schin (Berlin, Ms. or. quart. 9).
+- **„Gedenke“ und „hüte“:** In Deuteronomium 5,12 steht *schamor* (שמור), „hüte“, in derselben Form. Dort wird der Schabbat mit dem Auszug aus Mizrajim begründet, nicht mit der Schöpfung. Raschi führt die Lehre der Weisen an: Beide Worte wurden „in einem einzigen Spruch“ gesagt. Auch die Masora stellt beide als Paar nebeneinander: einmal mit Sajin, einmal mit Schin (Berlin, Ms. or. quart. 9).
 - **„Ihn zu heiligen“** (le-kaddescho, לְקַדְּשׁוֹ): Piel von „heilig sein“. *Le-* nennt das Ziel: „*um* ihn zu heiligen“. Merwe versteht die Art und Weise: „*indem* du ihn heiligst“ (S. 352). Luzzatto erklärt „heiligen“ als „absondern“.
+- **Übersetzungen:** „*Um* ihn zu heiligen“: Hirsch, Buber-Rosenzweig, Alter, Propp. „*Und halte* ihn heilig“: die NJPS. Propp fragt: Wie kann Jisrael heiligen, was Gott schon geheiligt hat? Seine Antwort: indem es den Tag als heilig behandelt.
+
+**Für Profis**
+
+- **„Gedenke“ oder „hüte“?**
+  - *Lesarten:* „Gedenke“ (זכור) haben der hebräische Text und die Septuaginta (μνήσθητι). Der Samaritaner hat auch hier „hüte“ (שמור), wie in Deuteronomium 5,12.
+  - *Wie kam es dazu?* Der Samaritaner gleicht die beiden Fassungen der Zehn Worte aneinander an.
+  - *Urteil:* Propp bleibt bei „gedenke“. Wo zwei Fassungen verschieden lauten, ist der Unterschied eher alt als die Gleichheit. Er verweist auf eine Beobachtung von B. Jacob: Auch beim Monat des Auszugs heißt es in 13,3 „gedenken“ und in Deuteronomium 16,1 „hüten“.
 
 Schlagworte: Infinitiv · Textvarianten · Zehn Worte
 
@@ -129,7 +147,7 @@ Schlagworte: Infinitiv · Textvarianten · Zehn Worte
 **Für Fortgeschrittene**
 
 - **Befehl oder Erlaubnis?** (taawod, תַּעֲבֹד) Das Imperfekt kann „du sollst“ und „du kannst“ heißen. „Kannst“ passt gut, denn es bereitet das Verbot in Vers 10 vor.
-- **Übersetzungen:** „Du *kannst* arbeiten“: Mendelssohn, Zunz-Bibel. Ein *Auftrag*, „arbeite“ oder „diene“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Du *darfst*“ arbeiten: Propp. Ein *Auftrag*, „arbeite“ oder „du sollst“: Hirsch, Buber-Rosenzweig, Alter, die NJPS.
 
 Schlagworte: Übersetzungsfrage · Zehn Worte
 
@@ -173,6 +191,7 @@ Schlagworte: Leitwort · Textvarianten · Zehn Worte
 - **Befehl oder Infinitiv?** Die Form *kabbed* kann beides sein. Joüon hält sie für einen Infinitivus absolutus wie „gedenke“ in Vers 8 (S. 399). Damit wären die beiden einzigen Gebote ohne „nicht“ gleich gebaut.
 - **Ein Wort, das sonst Gott gilt:** Raschbam zählt das Gebot noch zu Gottes Ehre. Er vergleicht Sprüche 3,9: „Ehre den EWIGEN“, mit demselben Verb.
 - **Zusatz der Septuaginta:** „damit es dir gut gehe“ (ἵνα εὖ σοι γένηται), wie in Deuteronomium 5,16.
+- **Übersetzungen:** „*Boden*“ oder „Ackerboden“ (adama, אֲדָמָה): Hirsch, Buber-Rosenzweig, Alter, Propp. „*Land*“: die NJPS. Alter hört den Acker mit: Das Volk wird vor allem von der Landwirtschaft leben.
 
 Schlagworte: Infinitiv · Wortwahl · Zehn Worte
 
@@ -189,14 +208,21 @@ Schlagworte: Infinitiv · Wortwahl · Zehn Worte
 **Für Fortgeschrittene**
 
 - **„Morden“ oder „töten“?** Das Hebräische hat mehrere Verben für „töten“. *Razach* steht nie für den Krieg und nie von Gott (Sarna). Raschbam erklärt: Es ist immer das Töten ohne Recht. Er vergleicht 1 Könige 21,19: „Hast du *gemordet* und auch geerbt?“ Ganz fest ist die Grenze nicht. Numeri 35,11 nennt auch den so, der ohne Absicht getötet hat. In Numeri 35,30 steht das Verb sogar für die Hinrichtung des Mörders. Das ist die einzige Ausnahme dieser Art (HALOT). **Davon hängt ab, ob der Satz jedes Töten verbietet oder das unrechtmäßige.**
-- **Übersetzungen:** „*Morden*“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „*Tödten*“: Philippson.
+- **Übersetzungen:** „*Morden*“: Hirsch, Buber-Rosenzweig, Alter, Propp, die NJPS. „*Töten*“ (*kill*): die alte englische AV. Alter und Propp widersprechen ihr: Das Wort sei viel zu weit.
 - **Wie weit reicht „ehebrechen“?** Raschi zu den kurzen Verboten: *Naaf* meint nur die Verbindung mit einer verheirateten Frau. Er belegt es mit Levitikus 20,10. HALOT rechnet auch die Verlobte dazu. Andere verbotene Verbindungen nennt die Tora mit anderen Worten.
 - **Was wird gestohlen?** Der Vers sagt es nicht. Raschi denkt an *Menschenraub*. Er schließt aus der Umgebung: Auf Mord und Ehebruch steht der Tod, auf gewöhnlichen Diebstahl nicht. Targum Onkelos schreibt das Objekt sogar hinein: „keinen *Menschen*“. Ibn Esra und Hoffmann verstehen beides, Menschen und Besitz. **Davon hängt ab, ob Diebstahl von Dingen hier schon verboten ist oder erst in Levitikus 19,11.** Raschi verteilt es so: hier Menschen, dort Geld.
-- **„Als Lügenzeuge“** (ed schaker, עֵד שָׁקֶר): Ein „als“ steht nicht da, wörtlich „Zeuge der Lüge“. Die Wendung sagt, in welcher Rolle er spricht. So übersetzen alle sechs. Targum Onkelos macht daraus die Sache: „falsches *Zeugnis*“. In Deuteronomium 5,17 heißt es *ed schaw* (שוא), mit dem Wort aus Vers 7.
+- **„Als Lügenzeuge“** (ed schaker, עֵד שָׁקֶר): Ein „als“ steht nicht da, wörtlich „Zeuge der Lüge“. Die Wendung sagt, in welcher Rolle er spricht. So übersetzen Hirsch, Buber-Rosenzweig und Propp. Andere machen daraus die Sache, „falsches *Zeugnis*“: Targum Onkelos, Septuaginta (μαρτυρίαν ψευδῆ), Alter, die NJPS. In Deuteronomium 5,17 heißt es *ed schaw* (שוא), mit dem Wort aus Vers 7.
 - **Zwei Reihen von Akzenten:** Die Zehn Worte tragen im hebräischen Text zwei Sätze von Akzentzeichen. Die eine Reihe teilt nach *Versen*, die andere nach *Worten Gottes*. Darum sind die langen Gebote einmal auf mehrere Verse verteilt und einmal in einem Zug gelesen. Bei den kurzen Verboten ist es umgekehrt: Vier Sätze bilden *einen* Vers oder stehen jeder für sich. Sogar die Aussprache ändert sich: Das T in *tirzach* hat in der einen Reihe einen Punkt, in der anderen nicht.
 - **Verszahlen:** Manche Ausgaben zählen die vier kurzen Verbote als vier Verse, 13 bis 16. Dann liegen alle folgenden Zahlen um drei höher als hier.
 
-Schlagworte: Übersetzungsfrage · Akzente · Zehn Worte · Recht · Fehlendes Objekt
+**Für Profis**
+
+- **In welcher Reihenfolge stehen die kurzen Verbote?**
+  - *Lesarten:* Mord, Ehebruch, Diebstahl: der hebräische Text und Josephus. Ehebruch, Diebstahl, Mord: die Septuaginta in einer ihrer ältesten Handschriften (οὐ μοιχεύσεις, οὐ κλέψεις, οὐ φονεύσεις); andere folgen dem hebräischen Text. Ehebruch, Mord, Diebstahl: der Papyrus Nash, ein hebräisches Blatt aus Ägypten von etwa 150 v. Auch die Propheten zählen verschieden: Hosea 4,2 nennt Mord, Diebstahl, Ehebruch, Jeremia 7,9 Diebstahl, Mord, Ehebruch.
+  - *Wie kam es dazu?* Die Sätze sind gleich kurz und gleich gebaut. Propp vermutet, dass im Lauf der Jahrhunderte alle sechs möglichen Reihenfolgen vorkamen. Selbst ein einzelner Schriftsteller wie Philo wechselt.
+  - *Urteil:* Propp folgt dem hebräischen Text, sieht aber viel Raum für Zweifel.
+
+Schlagworte: Übersetzungsfrage · Akzente · Zehn Worte · Recht · Fehlendes Objekt · Textvarianten
 
 ## Exodus 20,14
 
@@ -208,8 +234,19 @@ Schlagworte: Übersetzungsfrage · Akzente · Zehn Worte · Recht · Fehlendes O
 **Für Fortgeschrittene**
 
 - **Wunsch oder Tat?** Kann man einen Wunsch verbieten? Ein Teil der Ausleger hört in *chamad* schon den Versuch, die Sache zu bekommen. So Daʿat Mikra mit der Mechilta: Man bedrängt den anderen, bis er sie hergibt. Ähnlich HALOT. In Josua 7,21 und Micha 2,2 folgt auf das Begehren sofort das Nehmen. Cassuto liest dieselben Stellen umgekehrt: Wenn „nehmen“ eigens danach steht, ist „begehren“ noch der bloße Wunsch. Sarna sieht beides im Wort. In Sprüche 6,25 begehrt man „in deinem Herzen“, in 34,24 geht es um fremdes Land, das jemand an sich bringen könnte. **Davon hängt ab, ob das letzte Wort das Herz meint oder den ersten Schritt zur Tat.**
-- **Die Fassung in Deuteronomium 5,18:** Dort steht die Frau vor dem Haus, und das zweite Verb ist ein anderes: *titawwe*, „sich gelüsten lassen“. Auch ein Feld kommt hinzu. Die Septuaginta ordnet hier ebenso.
-- **Ein Zusatz:** Im samaritanischen Text folgt noch ein Gebot, auf dem Berg Garizim einen Altar zu bauen.
+- **Die Fassung in Deuteronomium 5,18:** Dort steht die Frau vor dem Haus, und das zweite Verb ist ein anderes: *titawwe*, „sich gelüsten lassen“. Auch ein Feld kommt hinzu. Die Septuaginta ordnet hier ebenso (siehe unten).
+- **Ein Zusatz:** Im samaritanischen Text folgt noch ein Gebot, auf dem Berg Garizim einen Altar zu bauen (siehe unten).
+
+**Für Profis**
+
+- **Erst das Haus oder erst die Frau?**
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht das Haus vorn. Die Septuaginta beginnt mit der Frau (τὴν γυναῖκα), ebenso eine Rolle aus Qumran (4Q158, bei Propp). „Sein Feld“ ergänzen die Septuaginta (τὸν ἀγρὸν αὐτοῦ) und der Samaritaner (שדהו).
+  - *Wie kam es dazu?* Beides steht in Deuteronomium 5,18. Vor allem die Septuaginta gleicht an.
+  - *Urteil:* Propp folgt dem hebräischen Text. Beim „Feld“ ist er vorsichtig: In einer Reihe so ähnlicher Wörter konnte leicht eines ausfallen. Also könnte auch der längere Text der ältere sein.
+- **Ein Gebot für den Garizim**
+  - *Lesarten:* Nur der Samaritaner hat am Ende einen langen Zusatz: Im Land angekommen, soll Jisrael Steine mit der Tora beschreiben und auf dem Berg Garizim einen Altar bauen.
+  - *Wie kam es dazu?* Der Zusatz ist aus Sätzen des Deuteronomiums zusammengesetzt (7,1; 11,29–30; 27,2–8). In 27,4 nennt der hebräische Text allerdings den Berg Ewal.
+  - *Urteil:* Propp sieht mit E. Tov eine Absicht: Der Text soll zeigen, dass Gott das Heiligtum bei Sichem gewählt hat und nicht Jerusalem.
 
 Schlagworte: Wortwahl · Recht · Textvarianten · Zehn Worte
 
@@ -222,10 +259,21 @@ Schlagworte: Wortwahl · Recht · Textvarianten · Zehn Worte
 
 **Für Fortgeschrittene**
 
-- **Stimmen sehen?** (et ha-kolot, אֶת־הַקּוֹלֹת) Vier Dinge hängen an *einem* Verb: Stimmen, Fackeln, Schofarschall und Berg. Zwei davon kann man nur hören. Drei Erklärungen gibt es. Erstens: „Sehen“ heißt auch „wahrnehmen“. In Genesis 27,27 sagt Jizchak: „*Sieh*, der Duft meines Sohnes.“ So Cassuto und HALOT. Zweitens: ein Wunder. Raschi zur Stelle: Sie sahen, was man sonst nur hört. Drittens: Die *kolot* waren sichtbar. Raschbam denkt an Hagel und Steine und vergleicht den Hagel in Mizrajim. **Davon hängt ab, ob der Vers eine Redeweise gebraucht oder etwas Unerhörtes berichtet.** Der samaritanische Text beseitigt die Frage: Das Volk „*hörte*“ die Stimmen und den Schofar und „*sah*“ die Fackeln.
-- **Übersetzungen:** „*Sah* die Stimmen“, „sahn das Donnerschallen“: Hirsch, Buber-Rosenzweig, ebenso Targum Onkelos. „*Gewahrte*“, „wahrnahm“, „empfand“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
-- **„Es sah, und sie wankten“** (wajar, וַיַּרְא; wajanu'u, וַיָּנֻעוּ): Die Septuaginta (φοβηθέντες) las wohl „sie *fürchteten* sich“, eine Form mit fast denselben Buchstaben. *Nua* heißt „schwanken“. Es kann Zittern sein, so Raschi und Merwe (S. 363), oder Zurückweichen, so Cassuto und Alter.
-- **Übersetzungen:** Zittern: Mendelssohn, Hirsch, Goldschmidt. Zurückweichen: Zunz-Bibel („bebten zurück“), Philippson („wankten zurück“).
+- **Stimmen sehen?** (et ha-kolot, אֶת־הַקּוֹלֹת) Vier Dinge hängen an *einem* Verb: Stimmen, Fackeln, Schofarschall und Berg. Zwei davon kann man nur hören. Drei Erklärungen gibt es. Erstens: „Sehen“ heißt auch „wahrnehmen“. In Genesis 27,27 sagt Jizchak: „*Sieh*, der Duft meines Sohnes.“ So Cassuto und HALOT. Zweitens: ein Wunder. Raschi zur Stelle: Sie sahen, was man sonst nur hört. Drittens: Die *kolot* waren sichtbar. Raschbam denkt an Hagel und Steine und vergleicht den Hagel in Mizrajim. **Davon hängt ab, ob der Vers eine Redeweise gebraucht oder etwas Unerhörtes berichtet.** Der samaritanische Text beseitigt die Frage (siehe unten).
+- **Übersetzungen:** „Sah die *Stimmen*“ oder „die *Klänge*“: Targum Onkelos, Hirsch, Propp. Sah den *Donner*: Buber-Rosenzweig („das Donnerschallen“), Alter. „War *Zeuge*“ von Donner und Blitz: die NJPS. Alter lässt den Widerspruch bewusst stehen: Am Sinai fließen die Sinne ineinander.
+- **„Es sah, und sie wankten“** (wajar, וַיַּרְא; wajanu'u, וַיָּנֻעוּ): Die Septuaginta (φοβηθέντες) las wohl „sie *fürchteten* sich“, eine Form mit fast denselben Buchstaben (siehe unten). *Nua* heißt „schwanken“. Es kann Zittern sein, so Raschi und Merwe (S. 363), oder Zurückweichen, so Cassuto und Alter.
+- **Übersetzungen:** Zittern oder Schwanken: Hirsch, Buber-Rosenzweig. *Zurückweichen*: Alter, Propp, die NJPS.
+
+**Für Profis**
+
+- **Hörte oder sah das Volk die Stimmen?**
+  - *Lesarten:* Im hebräischen Text „sieht“ das Volk alles. Der Samaritaner stellt um: Es „*hörte*“ (שמע) die Stimmen und den Schall des Schofars und „*sah*“ (וראים) die Fackeln. Dasselbe stand nach Propp wahrscheinlich in einer Rolle aus Qumran (4QpaleoExodᵐ).
+  - *Wie kam es dazu?* Ein Schreiber störte sich daran, dass man Klänge sehen soll, und gab jedem Sinn sein eigenes Verb.
+  - *Urteil:* Propp hält das für eine nachträgliche Verbesserung und bleibt beim hebräischen Text.
+- **„Es sah“ oder „es fürchtete sich“?**
+  - *Lesarten:* Der hebräische Text sagt „es sah“ (וירא), der Samaritaner in der Mehrzahl „sie sahen“ (ויראו). Die Septuaginta (φοβηθέντες) und die lateinische Vulgata sprechen von Furcht.
+  - *Wie kam es dazu?* Ohne Vokale sehen „sehen“ und „sich fürchten“ in dieser Form gleich aus. Jeder Leser musste sich entscheiden.
+  - *Urteil:* Propp übersetzt „es fürchtete sich“. „Sehen“ stand schon am Anfang des Verses, und in Vers 17 sagt Mosche: „Fürchtet euch nicht!“ Sicher ist er nicht, denn auch „es sah“ ergibt Sinn und ist die schwierigere Lesart.
 
 Schlagworte: Übersetzungsfrage · Textvarianten · Bildsprache
 
@@ -239,7 +287,14 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Bildsprache
 **Für Fortgeschrittene**
 
 - **„Wir wollen hören“** (we-nischma'a, וְנִשְׁמָעָה): Die Endung -a macht aus „wir hören“ einen Wunsch. Weil „hören“ auch „gehorchen“ heißt, ist es zugleich ein Versprechen. Das hört Daʿat Mikra. Die Septuaginta lässt das Wort weg.
-- **Eine längere Fassung:** Der samaritanische Text gibt dem Volk hier die ausführliche Rede aus Deuteronomium 5.
+- **Eine längere Fassung:** Der samaritanische Text gibt dem Volk hier die ausführliche Rede aus Deuteronomium 5 (siehe unten).
+
+**Für Profis**
+
+- **Eine Rede aus Deuteronomium**
+  - *Lesarten:* Der hebräische Text gibt dem Volk einen kurzen Satz. Der Samaritaner fügt die lange Rede aus Deuteronomium 5,21–24 ein. Nach Vers 18 folgt dort noch Gottes Antwort: Er billigt die Bitte und verspricht einen Propheten wie Mosche (Deuteronomium 5,25–28; 18,18–22). Reste der Rede stehen auch in 4QpaleoExodᵐ. Die Samaritaner waren also nicht die Einzigen, die sie hier lasen.
+  - *Wie kam es dazu?* Deuteronomium 18,16–17 sagt, dies alles sei am Chorew geschehen. Im Buch Exodus fehlte es. Darum trug jemand es an der passenden Stelle nach.
+  - *Urteil:* Propp hält es mit E. Tov für eine typische Angleichung: Zwei Berichte über dasselbe Ereignis sollen übereinstimmen.
 
 Schlagworte: Wunschform · Textvarianten
 
@@ -253,7 +308,7 @@ Schlagworte: Wunschform · Textvarianten
 **Für Fortgeschrittene**
 
 - **Keine Furcht und doch Furcht** (jir'ato, יִרְאָתוֹ): Beide Wörter kommen von derselben Wurzel. Die Angst um das eigene Leben sollen sie ablegen. Die Ehrfurcht vor Gott soll bleiben, „auf eurem Gesicht“.
-- **„Prüfen“ oder „erheben“?** Raschi zur Stelle leitet *nassot* von *nes* ab, dem hoch aufgerichteten Feldzeichen: Gott will euch in der Welt groß machen. Alle sechs Übersetzungen bleiben beim Prüfen.
+- **„Prüfen“ oder „erheben“?** Raschi zur Stelle leitet *nassot* von *nes* ab, dem hoch aufgerichteten Feldzeichen: Gott will euch in der Welt groß machen. Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS bleiben beim Prüfen.
 - **Zwei seltene Bindewörter:** *Lewaawur* (לְבַעֲבוּר), „um … willen“, steht nur dreimal im Tanach (Merwe S. 399). *Lewilti* (לְבִלְתִּי), „damit nicht“, hat fast immer einen Infinitiv nach sich. Hier folgt ein gebeugtes Verb wie in 2 Samuel 14,14 (Gesenius § 152x, Joüon S. 571).
 
 Schlagworte: Wortspiel · Seltene Formen
@@ -292,7 +347,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **Was sollen sie „neben mir“ nicht machen?** (itti, אִתִּי) Dem ersten Satz fehlt das Objekt. Die Akzente trennen nach „neben mir“. Dann muss man „nichts“ ergänzen. Cassuto verbindet anders und erhält zwei gleiche Hälften: „Macht neben mir keine Götter aus Silber, und Götter aus Gold macht euch nicht.“ Luzzatto liest mit anderen Vokalen *oti*: „Macht *mich* nicht“, also kein Bild von mir. **Davon hängt ab, ob es um fremde Götter geht oder um Bilder des EWIGEN.**
-- **Übersetzungen:** „*Nichts* neben mir“ oder „bei mir“: Mendelssohn, Philippson, Hirsch, Goldschmidt. Der Satz bricht ab: Zunz-Bibel. Zwei gleiche Hälften: Targum Onkelos.
+- **Übersetzungen:** „*Nichts* neben mir“ oder „bei mir“: Hirsch, Buber-Rosenzweig. Zwei gleiche Hälften: Targum Onkelos, Propp, die NJPS. Propp nennt den Preis: Man muss die Akzente übergehen. Silber *und* Gold zusammen: Alter. Er ergänzt danach: „ihr sollt *sie* euch nicht machen“.
 - **Zweimal „ihr macht“** (taasun, תַעֲשׂוּן; taasu, תַעֲשׂוּ): Erst mit, dann ohne das volltönende -n. Die Bedeutung ist gleich.
 
 Schlagworte: Akzente · Satzbau · Übersetzungsfrage
@@ -306,9 +361,21 @@ Schlagworte: Akzente · Satzbau · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Wo ich meinen Namen nennen lasse“** (askir et schemi, אַזְכִּיר אֶת־שְׁמִי): Hifil von „gedenken“, wörtlich „ich lasse gedenken“ oder „ich nenne“. Wer nennt den Namen? Raschi zur Stelle: der Mensch, und zwar dort, wo ich es ihm erlaube. Das sei der Tempel, wo die Priester mit dem ausgesprochenen Namen segnen. Cassuto: Gott selbst, der sich zeigt und dabei seinen Namen nennt. Die Peschitta hat „wo *du* … gedenkst“. Der Unterschied ist im Hebräischen nur ein Buchstabe, Taw statt Alef. **Davon hängt ab, ob der Ort heilig wird, weil Gott sich zeigt oder weil Menschen ihn anrufen.**
-- **„An jedem Ort“** (be-chol ha-makom, בְּכָל־הַמָּקוֹם): Mit Artikel steht die Wendung nur hier. Auch die Masora nennt sie einmalig (Vatikan, hebr. Hs. 14). Mit Artikel erwartet man „am *ganzen* Ort“. HALOT und alle sechs Übersetzungen verstehen „an *jedem* Ort“. Gesenius sieht im Artikel eine nachträgliche Verengung auf den einen Ort des Heiligtums (§ 127e). Der samaritanische Text sagt geradezu: „an *dem* Ort“.
-- **Übersetzungen zu „deine Schelamim“** (schelamecha, שְׁלָמֶיךָ): Von *schalom*, Frieden: Hirsch („Friedenopfer“), Buber-Rosenzweig („Friedmahle“). Vom Mahl: Zunz-Bibel („Mahlopfer“). Vom Heil: Goldschmidt („Heilsopfer“). Freier: Mendelssohn („Verehrungsopfer“), Philippson („Freudenopfer“).
+- **„Wo ich meinen Namen nennen lasse“** (askir et schemi, אַזְכִּיר אֶת־שְׁמִי): Hifil von „gedenken“, wörtlich „ich lasse gedenken“ oder „ich nenne“. Wer nennt den Namen? Raschi zur Stelle: der Mensch, und zwar dort, wo ich es ihm erlaube. Das sei der Tempel, wo die Priester mit dem ausgesprochenen Namen segnen. Cassuto: Gott selbst, der sich zeigt und dabei seinen Namen nennt. Die Peschitta hat „wo *du* … gedenkst“. Der Unterschied ist im Hebräischen nur ein Buchstabe, Taw statt Alef (siehe unten). **Davon hängt ab, ob der Ort heilig wird, weil Gott sich zeigt oder weil Menschen ihn anrufen.**
+- **Übersetzungen:** „Wo ich meinen Namen nennen *lasse*“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „Wo *ich* meinen Namen *verkünde*“: Propp. Er erwägt, dass Gott sich an solchen Orten selbst vorstellt, wie bei den Vätern und bei Mosche.
+- **„An jedem Ort“** (be-chol ha-makom, בְּכָל־הַמָּקוֹם): Mit Artikel steht die Wendung nur hier. Auch die Masora nennt sie einmalig (Vatikan, hebr. Hs. 14). Mit Artikel erwartet man „am *ganzen* Ort“. HALOT, Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS verstehen „an *jedem* Ort“. Gesenius sieht im Artikel eine nachträgliche Verengung auf den einen Ort des Heiligtums (§ 127e). Der samaritanische Text sagt geradezu: „an *dem* Ort“ (siehe unten).
+- **Übersetzungen:** *Schelamim* (שְׁלָמֶיךָ) von *schalom*, Frieden: Hirsch („Friedenopfer“), Buber-Rosenzweig („Friedmahle“). Opfer der *Gemeinschaft*: Alter. Opfer des *Wohlergehens*: die NJPS. *Abschluss*opfer: Propp, mit Vorsicht. Die Wurzel heißt auch „abgeschlossen sein“, und dieses Opfer folgt immer auf andere.
+
+**Für Profis**
+
+- **„An jedem Ort“ oder „an dem Ort“?**
+  - *Lesarten:* Der hebräische Text hat „an jedem Ort, wo ich meinen Namen nennen lasse“ (בכל המקום … אזכיר). Der Samaritaner hat „an dem Ort, wo ich meinen Namen *habe* nennen lassen, *dort* …“ (במקום … אזכרתי … שמה).
+  - *Wie kam es dazu?* Aus vielen Orten wird einer, und die Wahl ist schon getroffen. So klingt der Satz wie die Formel in Deuteronomium 12,14. Für die Samaritaner war dieser Ort Sichem.
+  - *Urteil:* Propp übersetzt „an jedem Ort“. Für den Samaritaner spräche, dass sein Text hier kürzer ist. Dagegen spricht die Nähe zu Deuteronomium.
+- **Wer nennt den Namen?**
+  - *Lesarten:* „*Ich*“ (אזכיר) hat der hebräische Text. „*Du*“ hat die Peschitta, „*ihr*“ ein palästinisches Targum (Neofiti).
+  - *Wie kam es dazu?* Es ist ungewöhnlich, dass Gott seinen eigenen Namen anruft. Mit „du“ (תזכיר) verschwindet die Schwierigkeit.
+  - *Urteil:* Umstritten. Sarna zieht „du“ vor. Auch Worte der Weisen zu diesem Vers, etwa in Awot 3,6, passen nach ihm besser dazu. Propp bleibt bei „ich“ und sieht im „du“ eine Deutung.
 
 Schlagworte: Übersetzungsfrage · Opfer · Textvarianten
 
@@ -322,10 +389,19 @@ Schlagworte: Übersetzungsfrage · Opfer · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Baue sie nicht *behauen*“** (lo tiwne ethen gasit, לֹא־תִבְנֶה אֶתְהֶן גָּזִית): Zwei Objekte ohne „als“. „Sie“ sind die Steine, „Behauenes“ sagt, in welchem Zustand (Gesenius § 117kk).
-- **„Du hast geschwungen, und du hast entweiht“** (henafta, הֵנַפְתָּ; wattechaleleha, וַתְּחַלְלֶהָ): Der Satz erzählt, als wäre es schon geschehen. So hart folgt eines aus dem anderen. „Sie“ (aleha, עָלֶיהָ) ist weiblich wie „Stein“. „Altar“ ist männlich. Entweiht wird also zuerst der Stein. So übersetzt Goldschmidt („sie entweiht“). „*Ihn*“, den Altar, sagen Mendelssohn, Zunz-Bibel und Philippson.
+- **„Du hast geschwungen, und du hast entweiht“** (henafta, הֵנַפְתָּ; wattechaleleha, וַתְּחַלְלֶהָ): Der Satz erzählt, als wäre es schon geschehen. So hart folgt eines aus dem anderen. „Sie“ (aleha, עָלֶיהָ) ist weiblich wie „Stein“. „Altar“ ist männlich. Entweiht wird also zuerst der Stein. Propp bezieht „sie“ eher auf das weibliche Wort *gasit*, das Behauene.
+- **Übersetzungen:** Entweiht wird der *Stein*: Hirsch („über einen … ihn entweiht“), die NJPS in der Mehrzahl. Entweiht wird der *Altar*: Buber-Rosenzweig, Alter.
 - **„Wenn“ oder „sobald“?** (we'im, וְאִם) Raschi zur Stelle hört keine freie Wahl. Einmal *muss* der Altar aus Stein sein, wie Deuteronomium 27 vorschreibt.
+- **Übersetzungen:** *Cherew* ist ein „*Schwert*“: Hirsch, Alter. „*Klinge*“: Propp. „*Eisen*“: Peschitta, Buber-Rosenzweig, wie in Deuteronomium 27,5. „*Werkzeug*“: die NJPS. Alter hält „Werkzeug“ für zu blass. Das Schwert sei mit Absicht gewählt.
 
-Schlagworte: Satzbau · Opfer
+**Für Profis**
+
+- **Was wird entweiht?**
+  - *Lesarten:* Im hebräischen Text stehen weibliche Endungen: „über *sie* … und hast *sie* entweiht“ (עליה ותחללה). Der Samaritaner hat männliche (עליו ותחללהו), also „ihn“, den Altar. Die Septuaginta denkt an die Steine: „über *sie*“ in der Mehrzahl (ἐπ’ αὐτούς).
+  - *Wie kam es dazu?* Auf den ersten Blick stehen davor nur „Steine“ in der Mehrzahl und der männliche „Altar“. Die weibliche Einzahl überrascht. Beide Zeugen beseitigen den Anstoß, jeder auf seine Weise.
+  - *Urteil:* Propp nennt die samaritanische Lesart logischer, aber gerade darum verdächtig. Er bleibt beim hebräischen Text.
+
+Schlagworte: Satzbau · Opfer · Textvarianten
 
 ## Exodus 20,23
 
@@ -337,6 +413,7 @@ Schlagworte: Satzbau · Opfer
 **Für Fortgeschrittene**
 
 - **„Deine Blöße“** (erwatecha, עֶרְוָתְךָ): Wer hinaufschreitet, macht große Schritte. In 28,42 bekommen die Priester zwar Beinkleider. Raschi zur Stelle bemerkt darum: Es geht um die Haltung. Schon der weite Schritt behandelt die Steine ohne Achtung. Um wie viel mehr muss man einen Menschen achten, der sich schämen kann.
-- **Übersetzungen:** Zunz-Bibel und Buber-Rosenzweig bilden den Gleichklang nach („steigen auf Stufen“; „Stiegen“).
+- **Übersetzungen:** Buber-Rosenzweig bilden den Gleichklang nach („steige nicht auf Stiegen“).
+- **Übersetzungen:** „*Damit* deine Blöße nicht …“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „Mein Altar, *an dem* deine Blöße nicht …“: Propp. Er erwägt für *ascher* den gewöhnlichen Sinn „wo“.
 
 Schlagworte: Wortspiel · Opfer

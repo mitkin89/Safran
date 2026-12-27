@@ -9,10 +9,17 @@
 
 - **„Wohnung“ im engeren Sinn** (mischkan, מִשְׁכָּן): Hier heißt so nicht der ganze Bau, sondern nur die unterste, kostbare Decke. Raschbam zur Stelle sagt es ausdrücklich. Die Decke aus Ziegenhaar darüber heißt „Zelt“, *ohel* (Vers 7).
 - **„Arbeit des *choschew*“** (maase choschew, מַעֲשֵׂה חֹשֵׁב): Partizip von חשב, das sonst „denken, rechnen“ heißt. Meist erklärt man: Das Bild entsteht schon beim Weben, der Weber muss es also vorausberechnen. HALOT setzt für das Verb daneben eine Bedeutung „weben“ an, die nach einem Vorschlag sogar die älteste ist. Dann wäre der *choschew* schlicht ein Weber. Raschi zur Stelle grenzt ab: Hier wird gewebt, nicht mit der Nadel gestickt. Ibn Esra denkt an bemaltes Leinen.
-- **Übersetzungen:** Weben oder Wirken: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Planen *und* Wirken: Buber-Rosenzweig („Planwirker“).
-- **„*Sechsfach* gezwirnt“:** So übersetzen Mendelssohn und Hirsch. Dahinter steht die Lehre der Weisen, die Raschi anführt: Jeder Faden war aus sechs gedreht. *Schesch* klingt wie „sechs“.
+- **Übersetzungen:** *Choschew* als Weber: Septuaginta (ὑφάντου), Hirsch, Propp. Als *Entwerfer*, der einen Plan hat: Alter. Planen *und* Wirken: Buber-Rosenzweig („Planwirker“).
+- **„*Sechsfädig* gedreht“:** So übersetzt Hirsch. Dahinter steht die Lehre der Weisen, die Raschi anführt: Jeder Faden war aus sechs gedreht. *Schesch* klingt wie „sechs“.
 
-Schlagworte: Handwerk · Stiftszelt
+**Für Profis**
+
+- **Kruwim auf dem Stoff?**
+  - *Lesarten:* Der hebräische Text, der Samaritaner und die Septuaginta (χερουβιμ) nennen Kruwim. Das palästinische Targum Neofiti sagt nur „mit Figuren“, die Vulgata „bunt, in Federarbeit“. Josephus und Philo erwähnen die Kruwim an dieser Stelle auch nicht.
+  - *Wie kam es dazu?* Propp hört darin ein Unbehagen: Himmlische Wesen sollten außer auf der Lade nirgends abgebildet sein.
+  - *Urteil:* Propp bleibt bei den Kruwim. Vorsichtig erwägt er, ob das Wort hier etwas anderes meint: Ein arabisches Verb mit denselben Buchstaben kann „Fäden fest anziehen“ heißen.
+
+Schlagworte: Handwerk · Stiftszelt · Textvarianten
 
 ## Exodus 26,2
 
@@ -51,7 +58,7 @@ Schlagworte: Handwerk · Stiftszelt
 **Für Fortgeschrittene**
 
 - **Das Prädikat steht vorn:** „Gegenüberstehend sind die Schlaufen.“ Das Partizip geht dem Subjekt voraus (Joüon S. 534).
-- **Übersetzungen:** „Gegenüber“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Aufnehmend“, nach der gewöhnlichen Bedeutung von קבל: Buber-Rosenzweig.
+- **Übersetzungen:** „Gegenüber“: Hirsch, Alter, NJPS, ähnlich Propp. „Aufnehmend“, nach der gewöhnlichen Bedeutung von קבל: Buber-Rosenzweig.
 
 ## Exodus 26,6
 
@@ -62,7 +69,7 @@ Schlagworte: Handwerk · Stiftszelt
 **Für Fortgeschrittene**
 
 - **„Und die Wohnung wird eins“** (we-haja ha-mischkan echad, וְהָיָה הַמִּשְׁכָּן אֶחָד): „Eins“ heißt hier „ein Ganzes aus Teilen“. Raschbam zur Stelle: Die zehn Bahnen, die „Wohnung“ heißen, sind jetzt eine. Ibn Esra denkt weiter an die Welt und den Menschen, die auch aus verbundenen Teilen bestehen.
-- **Übersetzungen:** *Damit* oder *sodass* sie eins wird: Zunz-Bibel, Hirsch, Goldschmidt. Als eigener Satz „und sie sei“: Philippson, ähnlich Buber-Rosenzweig.
+- **Übersetzungen:** *Sodass* sie eins wird: Hirsch, Alter, Propp, NJPS. Als eigener Satz „So sei …“: Buber-Rosenzweig.
 
 ## Exodus 26,7
 
@@ -142,7 +149,7 @@ Schlagworte: Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **Eine Decke oder zwei?** Raschi zur Stelle nennt einen Streit der Weisen. Rabbi Nechemja zählt zwei: unten Widderfelle, darüber *tachasch*. Rabbi Jehuda kennt nur eine, halb aus diesen, halb aus jenen Fellen. Für zwei spricht der Wortlaut: „Decke“ steht zweimal, und die zweite liegt „von oben“ (mi-lema'ela, מִלְמָעְלָה). So auch Raschbam und Luzzatto. Alle sechs deutschen Übersetzungen legen die zweite Decke „darüber“ oder „oben darauf“. **Davon hängt ab, ob das Zelt drei oder vier Lagen hat.**
+- **Eine Decke oder zwei?** Raschi zur Stelle nennt einen Streit der Weisen. Rabbi Nechemja zählt zwei: unten Widderfelle, darüber *tachasch*. Rabbi Jehuda kennt nur eine, halb aus diesen, halb aus jenen Fellen. Für zwei spricht der Wortlaut: „Decke“ steht zweimal, und die zweite liegt „von oben“ (mi-lema'ela, מִלְמָעְלָה). So auch Raschbam und Luzzatto. Hirsch und Buber-Rosenzweig legen die zweite Decke „darüber“. Auch Propp entscheidet sich für zwei. **Davon hängt ab, ob das Zelt drei oder vier Lagen hat.**
 
 ## Exodus 26,15
 
@@ -154,7 +161,7 @@ Schlagworte: Seltenes Wort
 **Für Fortgeschrittene**
 
 - **Brett oder Rahmen?** Außerhalb der Tora steht das Wort nur in Ezechiel 27,6, bei einem Schiff, wohl für das Deck. Das spricht für „Brett“. So versteht es auch Cassuto. HALOT nennt „Planke“ und verzeichnet „Balken“ als Möglichkeit. Andere, so Propp, denken an offene Rahmen aus zwei Holmen mit Sprossen. Das erklärt, warum jedes Stück zwei Zapfen hat und warum man es tragen konnte. Sarna lässt es offen. **Davon hängt ab, ob die Wände geschlossen waren oder ob man die Kruwim der Decke durch sie hindurch sah.**
-- **Übersetzungen:** „Bretter“: Mendelssohn, Zunz-Bibel, Hirsch. „Bohlen“: Philippson, Goldschmidt. „Balken“: Buber-Rosenzweig.
+- **Übersetzungen:** „Bretter“ oder „Planken“: die griechischen Übersetzer Aquila, Symmachus und Theodotion (σανίδας), Hirsch, Alter, NJPS. „Balken“: Buber-Rosenzweig. „Säulen“ (στύλους): Septuaginta. Unübersetzt: Propp, der sich ein leiterartiges Gitter vorstellt.
 - ***Die* Bretter:** Raschi fragt, warum hier der Artikel steht, obwohl sie noch nicht genannt sind. Er antwortet mit dem Midrasch: Jaakow hatte die Bäume in Mizrajim gepflanzt, sie waren schon bestimmt. Abarbanel (bei Sarna) schlichter: Dass ein Heiligtum Bretter hat, versteht sich von selbst.
 - **Herkunft von „keresch“** (קֶרֶשׁ): In Ugarit heißt so die Wohnstätte des Gottes El. Wie beide Wörter zusammenhängen, ist nach HALOT unsicher.
 
@@ -176,7 +183,7 @@ Schlagworte: Stiftszelt · Handwerk · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Miteinander verbunden“ oder „wie Sprossen“?** (meschullawot, מְשֻׁלָּבֹת) Das Wort steht nur hier und in 36,22, die Masora merkt an: „zweimal“ (Berlin, Ms. or. quart. 9). Es kommt von *schalaw*, „Leitersprosse, Querstück“. HALOT übersetzt „verbunden“. Raschi zur Stelle: Die Zapfen stehen getrennt wie Leitersprossen und sind am Ende so zugeschnitten, dass sie in ein Loch passen. Cassuto versteht: *parallel* wie Sprossen.
-- **Übersetzungen:** „Eingepasst“: Mendelssohn, Zunz-Bibel. „In gleichem Verhältnis“: Philippson. „Sprossenartig hervorgehend“: Hirsch. „Verbunden“: Goldschmidt. „Versprosst“: Buber-Rosenzweig.
+- **Übersetzungen:** „Sprossenartig hervorgehend“: Hirsch, ähnlich Buber-Rosenzweig („versprosst“). „Verbunden“: Alter. „Parallel“: die NJPS. „Verpflockt“: Propp. Für ihn sind die „Hände“ keine Zapfen, sondern die zwei senkrechten Holme selbst. Querhölzer verbinden sie wie bei einer Leiter.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -189,16 +196,23 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Warum zwei Wörter?** Luzzatto hält das zweite für eine Erklärung des ersten. Daʿat Mikra hört darin eine feierliche Verdopplung.
-- **Übersetzungen:** *Temana* als „rechts“: Zunz-Bibel, Hirsch. Als Himmelsrichtung: Philippson („südwärts“), Goldschmidt („Mittag-Süden“).
+- **Übersetzungen:** *Temana* als „rechts“: Hirsch. Als Himmelsrichtung: Buber-Rosenzweig („mittagwärts“), Propp. Beide Wörter in eins gefasst: Alter, NJPS.
 
-Schlagworte: Himmelsrichtungen
+**Für Profis**
+
+- **Süden und Norden vertauscht**
+  - *Lesarten:* Der hebräische Text beginnt hier mit der *Süd*seite und nennt in Vers 20 die *Nord*seite. In der Septuaginta ist es umgekehrt: hier „Norden“ (βορρᾶν), in Vers 20 „Süden“ (νότον).
+  - *Wie kam es dazu?* Propp findet keinen Grund. Vielleicht hängt es damit zusammen, dass die Septuaginta auch den Vorhof in 27,9 anders ausrichtet.
+  - *Urteil:* Propp folgt dem hebräischen Text. Am Bau ändert sich nichts, denn beide Wände sind gleich.
+
+Schlagworte: Himmelsrichtungen · Textvarianten
 
 ## Exodus 26,19
 
 **Für Anfänger**
 
 - **„Sockel“** (adanim, אֲדָנִים): Einzahl *eden*. Der Fuß, in dem Brett oder Säule steht. Mit dem Garten Eden hat es nichts zu tun, der wird mit Ajin geschrieben.
-- **Der doppelte Satz:** „Zwei Sockel unter dem einen Brett“ steht zweimal. So sagt das Hebräische „unter *jedem* Brett“. Goldschmidt übersetzt „unter der einen … unter der andren“.
+- **Der doppelte Satz:** „Zwei Sockel unter dem einen Brett“ steht zweimal. So sagt das Hebräische „unter *jedem* Brett“. Alter übersetzt deshalb beim zweiten Mal „unter dem *anderen* Brett“.
 
 ## Exodus 26,20
 
@@ -223,7 +237,7 @@ Schlagworte: Himmelsrichtungen
 
 **Für Fortgeschrittene**
 
-- **„Für die Ecken“** (li-mekuz'ot, לִמְקֻצְעֹת): Die Vokale sind ungewöhnlich. In Vers 24 heißt „Ecken“ *mikzo'ot* (מִקְצֹעֹת), hier steht ein passives Partizip: „die *als Ecken gearbeiteten*“. Es kommt nur hier und in 36,28 vor. Hirsch übersetzt so: „Winkelbretter“. Die anderen lesen beide Male „Ecken“ oder „Winkel“.
+- **„Für die Ecken“** (li-mekuz'ot, לִמְקֻצְעֹת): Die Vokale sind ungewöhnlich. In Vers 24 heißt „Ecken“ *mikzo'ot* (מִקְצֹעֹת), hier steht ein passives Partizip: „die *als Ecken gearbeiteten*“. Es kommt nur hier und in 36,28 vor. Hirsch übersetzt so: „Winkelbretter“. Alter und die NJPS sagen beide Male „Ecken“.
 - **Die Rechnung:** Sechs Bretter zu anderthalb Ellen sind neun Ellen. Raschi zur Stelle: Von jedem Eckbrett ist innen eine halbe Elle zu sehen, das ergibt zehn. Der Rest verdeckt die Dicke der Seitenwände.
 
 ## Exodus 26,24
@@ -235,11 +249,18 @@ Schlagworte: Himmelsrichtungen
 
 **Für Fortgeschrittene**
 
-- **„Doppelt“ oder „ganz“?** (tammim, תַמִּים) Oben steht nicht noch einmal *to'amim*, sondern *tammim*. Das ist sonst die Mehrzahl von *tam*, „ganz, vollkommen“. Zwei Deutungen gibt es. Erstens: Es ist nur eine andere Form von „Zwillinge“. So erklärt Raschi zur Stelle („wie *to'amim*“), und HALOT hält eine Nebenform für möglich. Der samaritanische Text hat an beiden Stellen dasselbe Wort. Zweitens: ein gewolltes Wortspiel mit neuem Sinn, unten *doppelt*, oben *ein Ganzes*. Den Gleichklang halten Luzzatto, Cassuto und Sarna für Absicht. **Davon hängt ab, ob die Eckbretter überall gleich anschließen oder unten zwei sind und oben eins werden.**
-- **Übersetzungen:** Beide Male dasselbe Wort: Targum Onkelos, Zunz-Bibel, Philippson. Verschieden: Goldschmidt („zwiefach“, „zusammenschließend“), Buber-Rosenzweig („zwienütz“, „einnütz“).
+- **„Doppelt“ oder „ganz“?** (tammim, תַמִּים) Oben steht nicht noch einmal *to'amim*, sondern *tammim*. Das ist sonst die Mehrzahl von *tam*, „ganz, vollkommen“. Zwei Deutungen gibt es. Erstens: Es ist nur eine andere Form von „Zwillinge“. So erklärt Raschi zur Stelle („wie *to'amim*“), und HALOT hält eine Nebenform für möglich. Zum samaritanischen Text siehe unten. Zweitens: ein gewolltes Wortspiel mit neuem Sinn, unten *doppelt*, oben *ein Ganzes*. Den Gleichklang halten Luzzatto, Cassuto und Sarna für Absicht. **Davon hängt ab, ob die Eckbretter überall gleich anschließen oder unten zwei sind und oben eins werden.**
+- **Übersetzungen:** Beide Male dasselbe Wort: Septuaginta (ἐξ ἴσου, ἴσοι: „gleich“), Targum Onkelos. Verschieden: Buber-Rosenzweig („zwienütz“, „einnütz“), Propp („Zwillinge“, „ganz“), NJPS (unten „zusammenpassen“, oben „gleich enden“).
 - **„Zu dem einen Ring“** (el ha-tabbaat ha-echat, אֶל־הַטַּבַּעַת הָאֶחָת): Raschi: Jedes Brett ist oben eingekerbt, ein Ring klammert es an das nächste. Ob die Ringe fest saßen, wisse er nicht. Nach Sarna gibt es für den Vers bis heute keine befriedigende Erklärung.
 
-Schlagworte: Wortspiel · Übersetzungsfrage
+**Für Profis**
+
+- **Zweimal „Zwillinge“ oder ein Wortspiel?**
+  - *Lesarten:* Der hebräische Text hat erst *to'amim* (תאמים), dann *tammim* (תמים). Der Samaritaner hat beide Male תאמים. Septuaginta (ἴσοι) und Targum Onkelos übersetzen beide Male gleich.
+  - *Wie kam es dazu?* Zwischen den Wörtern liegt nur ein Alef. Wer eben „Zwillinge“ geschrieben hatte, schrieb es leicht noch einmal.
+  - *Urteil:* Propp zieht den hebräischen Text vor, weil er abwechslungsreicher ist. Auch er versteht die beiden Wörter als Wortspiel.
+
+Schlagworte: Wortspiel · Übersetzungsfrage · Textvarianten
 
 ## Exodus 26,25
 
@@ -273,7 +294,7 @@ Schlagworte: Wortspiel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Durch die Bretter hindurch?** *Be-toch* kann „innen durch“ oder „auf halber Höhe“ heißen. Raschi zu Vers 26 denkt an durchbohrte Bretter: Dieser Riegel läuft unsichtbar im Holz. Daʿat Mikra versteht: auf halber Höhe außen, wie die anderen. Propp findet, das Wort bedeute eher „innen“. **Davon hängt ab, ob man den mittleren Riegel sieht.**
-- **Übersetzungen:** *Durch* die Bretter: Mendelssohn, Zunz-Bibel, Goldschmidt. „Innerhalb“: Hirsch. *An* oder *in* der Mitte: Philippson, Buber-Rosenzweig.
+- **Übersetzungen:** „Innerhalb“ der Bretter: Hirsch. *Innen* an der Wand, während die anderen Riegel außen liegen: Propp. „Auf halber *Höhe*“: die NJPS. „In der Mitte“, ohne Festlegung: Buber-Rosenzweig.
 
 Schlagworte: Übersetzungsfrage
 
@@ -296,7 +317,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Nach seiner Ordnung“** (ke-mischpato, כְּמִשְׁפָּטוֹ): *Mischpat* heißt sonst „Recht, Urteil“. Hier ist es der festgelegte Plan (HALOT). Daʿat Mikra hört auch die richtige *Reihenfolge* des Aufbaus.
-- **„Der dir gezeigt worden ist“** (hor'eta, הָרְאֵיתָ): Hofal, wörtlich „du bist sehen gemacht worden“ (Joüon S. 433). In 25,40 stand ein Partizip: Da wurde es noch gezeigt. Jetzt steht das Perfekt, darauf achtet Daʿat Mikra. Mendelssohn verlegt es in die Zukunft: „wird gezeigt worden sein“. So auch Raschi zur Stelle: Bis zum Aufrichten werde ich es dir gezeigt haben.
+- **„Der dir gezeigt worden ist“** (hor'eta, הָרְאֵיתָ): Hofal, wörtlich „du bist sehen gemacht worden“ (Joüon S. 433). In 25,40 stand ein Partizip: Da wurde es noch gezeigt. Jetzt steht das Perfekt, darauf achtet Daʿat Mikra. Raschi zur Stelle verlegt es in die Zukunft: Bis zum Aufrichten werde ich es dir gezeigt haben.
 
 Schlagworte: Passiv
 
@@ -311,7 +332,7 @@ Schlagworte: Passiv
 
 - **Was heißt *parochet*?** Raschi zur Stelle: „eine Trennwand“, wie sie einen König vom Volk trennt. Ähnlich HALOT mit Vorbehalt: das, was absperrt. Hirsch übersetzt genau das: „Scheidevorhang“. Vers 33 bestätigt es: Der Vorhang soll „scheiden“.
 - **Ein Klang mit *kapporet*:** *Parochet* und *kapporet* (25,17) bestehen aus denselben vier Buchstaben. Beide sind nach demselben Muster gebildet, beide tragen Kruwim. Die Wurzeln sind verschieden.
-- **„*Er* soll ihn machen“** (jaase, יַעֲשֶׂה): Von „du“ springt der Vers zu „er“. Gemeint ist „man“, der Handwerker. So alle sechs deutschen Übersetzungen („soll man“, „mache man“). Der samaritanische Text hat „*sie* sollen machen“.
+- **„*Er* soll ihn machen“** (jaase, יַעֲשֶׂה): Von „du“ springt der Vers zu „er“. Gemeint ist „man“, der Handwerker. So Hirsch und Buber-Rosenzweig („soll man“, „mache man“). Der samaritanische Text hat „*sie* sollen machen“.
 
 Schlagworte: Stiftszelt · Klang
 
@@ -325,7 +346,7 @@ Schlagworte: Stiftszelt · Klang
 **Für Fortgeschrittene**
 
 - **Haken oder Kapitelle?** Die Peschitta und die Septuaginta verstehen *wawim* als den Kopf der Säule (κεφαλίδες). Raschi zur Stelle beschreibt oben gekrümmte Haken, auf denen eine Stange liegt. Um sie ist der Vorhang gewickelt.
-- **Übersetzungen:** „Haken“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Stifte“: Buber-Rosenzweig.
+- **Übersetzungen:** „Haken“: Hirsch, Alter, NJPS. „Stifte“: Buber-Rosenzweig. „*Y-förmige* Halter“: Propp. In der Eisenzeit sah der Buchstabe Waw ähnlich aus wie unser Y, und Zeltstangen auf alten Bildern gabeln sich oben ebenso.
 
 ## Exodus 26,33
 
@@ -337,7 +358,14 @@ Schlagworte: Stiftszelt · Klang
 **Für Fortgeschrittene**
 
 - **„Er soll scheiden“** (we-hiwdila, וְהִבְדִּילָה): Hifil von בדל. Mit „zwischen … und zwischen“ (ben … u-wen) steht es auch in Genesis 1,4, wo Gott Licht und Dunkel trennt. Alter weist auf diesen Anklang hin.
-- **„Unter die Haken“** (tachat ha-kerasim, תַּחַת הַקְּרָסִים): *Kerasim* mit Samech sind die Haken der Decke aus Vers 6. Fast gleich klingt das Wort für „Bretter“ mit Schin (קרשים). Die Septuaginta (στύλους) und die Peschitta lasen wohl dieses Wort. Mit den Haken lässt sich rechnen: Fünf Bahnen zu vier Ellen ergeben zwanzig Ellen bis zum Vorhang. So Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, wie weit innen der Vorhang hängt.**
+- **„Unter die Haken“** (tachat ha-kerasim, תַּחַת הַקְּרָסִים): *Kerasim* mit Samech sind die Haken der Decke aus Vers 6. Fast gleich klingt das Wort für „Bretter“ mit Schin (קרשים). Beide wurden auch verwechselt (siehe unten). Mit den Haken lässt sich rechnen: Fünf Bahnen zu vier Ellen ergeben zwanzig Ellen bis zum Vorhang. So Raschbam zur Stelle. **Davon hängt ab, ob der Vers sagt, wie weit innen der Vorhang hängt.**
+
+**Für Profis**
+
+- **Unter den Haken oder auf den Säulen?**
+  - *Lesarten:* Der hebräische Text: „unter die *Haken*“ (הקרסים). Die Septuaginta: „auf die Säulen“ (ἐπὶ τοὺς στύλους). „Säulen“ nennt sie auch die Bretter. Mehrere mittelalterliche hebräische Handschriften haben „Bretter“ (הקרשים).
+  - *Wie kam es dazu?* Haken und Bretter unterscheiden sich nur durch Samech und Schin. Propp staunt eher, wie selten die Schreiber sie verwechselten. Wer „Bretter“ las, musste „unter“ in „auf“ ändern, damit der Satz einen Sinn gab. Wevers (bei Propp) erklärt es anders: Die Septuaginta dachte einfach an die vier Säulen aus Vers 32.
+  - *Urteil:* Propp übersetzt „unter die Haken“.
 
 Schlagworte: Steigerung · Textvarianten
 
@@ -349,7 +377,14 @@ Schlagworte: Steigerung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- ***Kapporet* oder *parochet*?** Die Septuaginta (τῷ καταπετάσματι) übersetzt: „Du sollst die Lade *mit dem Vorhang* verhüllen.“ Sie las wohl הפרכת statt הכפרת. Nur die Folge der Buchstaben ist anders. Der hebräische Text passt zu 25,21: Die Platte liegt auf der Lade.
+- ***Kapporet*, nicht *parochet*:** Der hebräische Text passt zu 25,21: Die Platte liegt auf der Lade. Die Septuaginta liest „Vorhang“ (siehe unten).
+
+**Für Profis**
+
+- **Platte oder Vorhang auf der Lade?**
+  - *Lesarten:* Der hebräische Text: „Du sollst die *Kapporet* auf die Lade legen“ (הכפרת). In einer Rolle aus Qumran (4QpaleoGen-Exodˡ) ist der Anfang dieses Wortes erhalten. Die Septuaginta: „Du sollst die Lade mit dem *Vorhang* verhüllen“ (τῷ καταπετάσματι, הפרכת).
+  - *Wie kam es dazu?* Beide Wörter bestehen aus denselben Buchstaben, nur Kaf und Pe sind vertauscht. In den Versen ringsum geht es um den Vorhang. Da liegt es nahe, auch hier „Vorhang“ zu lesen.
+  - *Urteil:* Propp zieht den hebräischen Text vor. Er ist hier der schwierigere, und den Vorhang vor der Lade hat schon Vers 33 beschrieben.
 
 Schlagworte: Textvarianten
 
@@ -361,8 +396,16 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Der Tisch zweimal:** Am Ende steht „und den Tisch“ vor dem Verb. Das stellt ihn dem Leuchter gegenüber: „den Tisch *dagegen*“. Goldschmidt drückt es mit „während“ aus.
-- **Ein langer Zusatz:** Der samaritanische Text beschreibt hier gleich den Räucheraltar. Im hebräischen Text folgt er erst in 30,1.
+- **Der Tisch zweimal:** Am Ende steht „und den Tisch“ vor dem Verb. Das stellt ihn dem Leuchter gegenüber: „den Tisch *dagegen*“.
+
+**Für Profis**
+
+- **Wo gehört der Räucheraltar hin?**
+  - *Lesarten:* Der Samaritaner und 4QpaleoExodᵐ beschreiben gleich nach diesem Vers den Räucheraltar (מזבח מקטיר קטרת). Im hebräischen Text und in der Septuaginta folgt er erst in 30,1–10.
+  - *Wie kam es dazu?* Der Altar steht im selben Raum wie Tisch und Leuchter, darum passt er gut hierher. Denkbar ist auch, dass er hier ausfiel und später nachgetragen wurde: Viele Abschnitte beginnen gleich, mit „und du sollst machen“.
+  - *Urteil:* Propp hält die Stellung in Kapitel 30 für ursprünglich. Sie ist die schwierigere, und der Samaritaner stellt auch sonst gern um und ergänzt.
+
+Schlagworte: Textvarianten
 
 ## Exodus 26,36
 
@@ -373,10 +416,9 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Arbeit des *rokem*“** (maase rokem, מַעֲשֵׂה רֹקֵם): Was unterscheidet ihn vom *choschew* in Vers 1? Raschi zur Stelle: Er arbeitet mit der *Nadel*. HALOT lässt beides zu, Buntweber oder Sticker. Maimonides (bei Daʿat Mikra) lässt beide weben, doch beim *rokem* erscheint das Bild nur auf einer Seite. Kruwim werden hier nicht erwähnt. **Davon hängt ab, ob der Eingang gestickt oder gewebt ist.**
-- **Übersetzungen:** Sticker: Mendelssohn, Hirsch, Buber-Rosenzweig. Buntwirker: Zunz-Bibel, Philippson, Goldschmidt.
 - **Herkunft von „rokem“** (רֹקֵם): Die Wurzel gibt es auch im Arabischen. Von dort kam sie als *ricamare*, „sticken“, ins Italienische (HALOT).
 
-Schlagworte: Handwerk · Übersetzungsfrage
+Schlagworte: Handwerk
 
 ## Exodus 26,37
 

@@ -24,7 +24,8 @@ Schlagworte: Stiftszelt · Namen
 
 **Für Fortgeschrittene**
 
-- **Füße oder Ecken?** (paamotaw, פַּעֲמֹתָיו) Die Frage ist in 25,12 erklärt. Auch hier sagt Goldschmidt „Füße“, Buber-Rosenzweig verbinden beides zu „Trittecken“.
+- **Füße oder Ecken?** (paamotaw, פַּעֲמֹתָיו) Die Frage ist in 25,12 erklärt.
+- **Übersetzungen:** „Füße“: Alter, Propp, die NJPS. „Ecken“: Hirsch. Buber-Rosenzweig verbinden beides zu „Trittecken“.
 
 ## Exodus 37,4
 
@@ -40,7 +41,17 @@ Schlagworte: Stiftszelt · Namen
 
 **Für Fortgeschrittene**
 
-- **Zwei Auslassungen:** Am Ende fehlt „mit ihnen“ aus 25,14, der samaritanische Text hat es. Auch „die Stangen sollen nicht weichen“ (25,15) und „lege das Zeugnis hinein“ (25,16) fehlen. Von Zeugnis und Stangen berichtet erst 40,20.
+- **Zwei Auslassungen:** Am Ende fehlt „mit ihnen“ aus 25,14 (siehe unten). Auch „die Stangen sollen nicht weichen“ (25,15) und „lege das Zeugnis hinein“ (25,16) fehlen. Vom Zeugnis berichtet erst 40,20.
+- **Zweimal eingesetzt?** Hier bringt Bezalel die Stangen in die Ringe, in 40,20 setzt Mosche sie noch einmal ein. A. B. Ehrlich (bei Propp) erklärt: Bezalel *passte* sie nur an.
+
+**Für Profis**
+
+- **Zwei Worte zu viel oder zu wenig?**
+  - *Lesarten:* Der Samaritaner endet mit „um die Lade *mit ihnen* zu tragen“ (בהם). Im hebräischen Text steht nur „um die Lade zu tragen“.
+  - *Wie kam es dazu?* Im Auftrag (25,14) stehen die Worte. Ein Schreiber konnte sie von dort ergänzen. Umgekehrt konnten sie auch ausfallen: „Die Lade“ (הארן) endet auf Nun, „mit ihnen“ (בהם) auf Mem, und in der althebräischen Schrift ähneln sich die beiden.
+  - *Urteil:* Propp hält die Worte eher für einen Zusatz aus 25,14. Beim Tisch heißt es in den Versen 14 und 15 auch nur „um den Tisch zu tragen“. Ganz ausschließen will er den Ausfall nicht.
+
+Schlagworte: Textvarianten
 
 ## Exodus 37,6
 
@@ -76,7 +87,14 @@ Schlagworte: Ketiv und Qere
 
 - **Zweimal „Gesichter“** (u-fnehem, וּפְנֵיהֶם; pene ha-keruwim, פְּנֵי הַכְּרֻבִים): Erst schauen sie einander an, dann „zur Kapporet hin waren die Gesichter“. Olam ha-Tanach sieht darin eine Stilform: Der letzte Satzteil wird zu einem eigenen Satz ausgebaut, wie „männlich und weiblich erschuf er sie“ in Genesis 1,27.
 
-Schlagworte: Kruwim · Satzbau
+**Für Profis**
+
+- **Noch einmal Zukunft im Bericht**
+  - *Lesarten:* „Die Kruwim *waren* ausbreitend“ (ויהיו) hat der hebräische Text. Der Samaritaner und einige hebräische Handschriften lesen „sie *werden sein*“ (והיו), wie im Auftrag in 25,20.
+  - *Wie kam es dazu?* Wieder entscheidet ein Jod. „Sie waren“ passt in die Erzählung. „Sie werden sein“ ist nach Propp ein Rest des Befehls, den jemand aus 25,20 unverändert abschrieb.
+  - *Urteil:* Propp zieht hier den Samaritaner vor. Der Fehler ist für ihn alt, und erst spätere Schreiber hätten ihn verbessert. Ähnlich urteilt er bei 36,29.
+
+Schlagworte: Kruwim · Satzbau · Textvarianten
 
 ## Exodus 37,10
 
@@ -102,7 +120,7 @@ Schlagworte: Kruwim · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Ein Kranz oder zwei?** Der Bericht sagt zweimal „er machte“ und „Kranz“ wieder ohne Artikel. Die Streitfrage aus 25,25 bleibt also offen. Mendelssohn („*den* güldenen Kranz“) meint denselben wie in Vers 11.
+- **Ein Kranz oder zwei?** Der Bericht sagt zweimal „er machte“ und „Kranz“ wieder ohne Artikel. Die Streitfrage aus 25,25 bleibt also offen.
 
 ## Exodus 37,13
 
@@ -132,7 +150,7 @@ Schlagworte: Kruwim · Satzbau
 **Für Fortgeschrittene**
 
 - **Eine andere Reihenfolge:** In 25,29 standen die Kannen an dritter, hier stehen sie an letzter Stelle (ha-kesawot, הַקְּשָׂוֺת). Damit rückt „mit denen *jussach*“ (אֲשֶׁר יֻסַּךְ) direkt an sie heran. Das passt zu „ausgießen“, denn Numeri 4,7 nennt „Kannen des Gussopfers“. Ganz entschieden ist es nicht: Raschis Deutung „bedecken“ meint dieselben Geräte als hohle Rohre.
-- **Übersetzungen:** „Überdeckt“ oder „bedeckt“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Gegossen“: Targum Onkelos, Buber-Rosenzweig.
+- **Übersetzungen:** „Bedeckt“: Hirsch. „Gegossen“: Targum Onkelos, Septuaginta (σπείσει), Buber-Rosenzweig, Alter, Propp, die NJPS.
 
 Schlagworte: Wortfolge · Übersetzungsfrage
 
@@ -145,7 +163,7 @@ Schlagworte: Wortfolge · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sie waren aus ihm“** (mimmenna haju, מִמֶּנָּה הָיוּ): Auch hier ist offen, ob „Fuß und Schaft“ zum ersten oder zum zweiten Satz gehören.
-- **Übersetzungen:** Er machte „seinen Fuß und seinen Schaft“: Hirsch, Buber-Rosenzweig. Alle fünf Teile „aus ihm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Er machte „seinen Fuß und seinen Schaft“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Alle fünf Teile „aus ihm“: Propp.
 
 Schlagworte: Leuchter · Satzbau
 
@@ -153,7 +171,7 @@ Schlagworte: Leuchter · Satzbau
 
 **Für Anfänger**
 
-- **Kein Buchstabe anders als 25,32:** „Gehen hervor“ (joz'im, יֹצְאִים) ist ein Partizip. Es hat keine eigene Zeit und passt darum zum Befehl wie zum Bericht. Die Übersetzer wählen hier „gingen“, nur Buber-Rosenzweig bleiben bei „gehen“.
+- **Kein Buchstabe anders als 25,32:** „Gehen hervor“ (joz'im, יֹצְאִים) ist ein Partizip. Es hat keine eigene Zeit und passt darum zum Befehl wie zum Bericht. Hirsch wählt hier „gingen“, Buber-Rosenzweig bleiben bei „gehen“.
 
 **Für Fortgeschrittene**
 
@@ -209,7 +227,7 @@ Schlagworte: Leuchter · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Eine Frage wird beantwortet** (we-et kol keleha, וְאֵת כָּל־כֵּלֶיהָ): In 25,39 stand „*et* alle diese Geräte“ ohne „und“. Offen war, wie sie zum Talent gehören. Jetzt steht „*und* alle *seine* Geräte“: Er machte beides aus demselben Talent. So übersetzen alle sechs.
+- **Eine Frage wird beantwortet** (we-et kol keleha, וְאֵת כָּל־כֵּלֶיהָ): In 25,39 stand „*et* alle diese Geräte“ ohne „und“. Offen war, wie sie zum Talent gehören. Jetzt steht „*und* alle *seine* Geräte“: Er machte beides aus demselben Talent. So übersetzen Hirsch, Buber-Rosenzweig, Alter und die NJPS.
 
 Schlagworte: Maße · Satzbau
 
@@ -222,7 +240,7 @@ Schlagworte: Maße · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Ein neuer Platz:** Der Auftrag kam erst in Kapitel 30, als Nachtrag. Der Bericht stellt den Altar zu Tisch und Leuchter, wo er steht. In der Septuaginta fehlen die Verse 25 bis 28.
+- **Ein neuer Platz:** Der Auftrag kam erst in Kapitel 30, als Nachtrag. Der Bericht stellt den Altar zu Tisch und Leuchter, wo er steht. In der Septuaginta fehlen die Verse 25 bis 28 (siehe zu 35,15).
 
 Schlagworte: Stiftszelt
 
@@ -257,6 +275,6 @@ Schlagworte: Stiftszelt
 **Für Fortgeschrittene**
 
 - **„Heilig“ und „rein“** (kodesch, קֹדֶשׁ; tahor, טָהוֹר): *Kodesch* ist ein Nomen, „Heiliges“, und steht lose hinter dem Öl. *Tahor* ist männlich, *ketoret* aber weiblich. Es passt also nicht als einfaches Beiwort. So stand es schon in 30,35. Daʿat Mikra bezieht beide Wörter auf beides, wie in einem Doppelvers der Dichtung.
-- **Übersetzungen:** „Das *reine* Räucherwerk“: Zunz-Bibel, Philippson, Goldschmidt. „Rein“ als Zusatz für sich: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „Das *reine* Räucherwerk“: Alter, die NJPS. „Rein“ als Zusatz für sich: Hirsch, Buber-Rosenzweig, Propp.
 
 Schlagworte: Satzbau · Genus

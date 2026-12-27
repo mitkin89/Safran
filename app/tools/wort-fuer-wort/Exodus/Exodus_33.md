@@ -22,7 +22,14 @@ Schlagworte: Befehl
 **Für Fortgeschrittene**
 
 - **„Ein Bote“ oder „mein Bote“?** (mal'ach, מַלְאָךְ) In 23,23 und 32,34 sagte Gott „*mein* Bote“, hier nur „ein Bote“. Sarna hört darin Abstand. Allerdings steht auch in 23,20 schon „ein Bote“.
-- **Wer vertreibt?** Das Verb steht in der ersten Person: Gott selbst handelt, der Bote geht nur voraus. Septuaginta und Peschitta lasen wohl „*er* wird vertreiben“ (ἐκβαλεῖ), also der Bote.
+- **Wer vertreibt?** Das Verb steht in der ersten Person: Gott selbst handelt, der Bote geht nur voraus. Zu einer anderen Lesart siehe unten.
+
+**Für Profis**
+
+- **Vertreibt Gott oder der Bote?**
+  - *Lesarten:* „*Ich* werde vertreiben“ (וגרשתי) haben der hebräische Text und der Samaritaner. „*Er* wird vertreiben“ (ἐκβαλεῖ) sagen die meisten Handschriften der Septuaginta und die Peschitta. Dann tut es der Bote.
+  - *Wie kam es dazu?* Vielleicht haben die Übersetzer nur geglättet, denn eben war vom Boten die Rede. Propp denkt auch an einen Hörfehler: Auf „vertreiben“ folgt das Wörtchen *et*, und beim Sprechen verschwimmt die Endung.
+  - *Urteil:* Propp übersetzt „ich“. A. Dillmann (bei Propp) zieht „er“ vor. **Davon hängt ab, wie weit Gott sich hier zurückzieht.**
 
 Schlagworte: Textvarianten
 
@@ -36,9 +43,10 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Damit ich dich nicht vernichte“** (pen achelcha, פֶּן־אֲכֶלְךָ): Piel von כלה, „ein Ende machen“. Zu erwarten wäre *achallecha*. Die Verdoppelung ist weggefallen, und der Vokal hat sich verändert (Gesenius § 27q). Die Masora nennt die Form „einmalig“ (Vatikan, hebr. Hs. 14).
-- **„Vernichten“ oder „verzehren“?** Raschi zur Stelle bleibt bei „vernichten“. Raschbam leitet die Form von „essen“ (אכל) ab: „damit ich dich nicht *fresse*“, denn Gott ist ein verzehrendes Feuer. Alle sechs deutschen Übersetzungen gehen mit Raschi.
+- **„Vernichten“ oder „verzehren“?** Raschi zur Stelle bleibt bei „vernichten“. Raschbam leitet die Form von „essen“ (אכל) ab: „damit ich dich nicht *fresse*“, denn Gott ist ein verzehrendes Feuer. Mit Raschi gehen Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS.
+- **Übersetzungen:** Wie hängt „ich werde nicht in deiner Mitte hinaufziehen“ (ki, כִּי) am Satz davor? „*Denn*“: Hirsch. „*Aber*“: Alter, die NJPS. „*Obwohl*“: Propp. Alter erklärt: Zieht nur los, mein Bote geht mit, aber erwartet mich nicht. **Davon hängt ab, ob der Satz den Boten begründet oder die Zusage einschränkt.**
 
-Schlagworte: Seltene Formen · Wurzelfrage
+Schlagworte: Seltene Formen · Wurzelfrage · Übersetzungsfrage
 
 ## Exodus 33,4
 
@@ -52,7 +60,14 @@ Schlagworte: Seltene Formen · Wurzelfrage
 - **Wechsel der Zahl:** „Das Volk hörte“ steht in der Einzahl, „sie trauerten“ in der Mehrzahl, dann folgt „jeder (isch) seinen Schmuck“. Aus dem einen Volk werden viele Einzelne.
 - **Welcher Schmuck?** Targum Onkelos und die Peschitta denken an die Rüstung. Raschi nennt nach dem Talmud (Schabbat 88) die Kronen, die Jisrael am Chorew bekam. Raschbam bleibt beim einfachen Sinn: Schmuckstücke, die man in der Trauer ablegt.
 
-Schlagworte: Einzahl und Mehrzahl
+**Für Profis**
+
+- **Kein Schmuck oder Trauerkleider?**
+  - *Lesarten:* „Und niemand legte seinen Schmuck an“ steht im hebräischen Text. Die Septuaginta sagt dafür: „Sie trauerten in Trauerkleidern“ (ἐν πενθικοῖς). Vom Schmuck ist erst im nächsten Vers die Rede.
+  - *Wie kam es dazu?* Im hebräischen Text tragen sie schon keinen Schmuck, und danach sollen sie ihn ablegen. J. W. Wevers (bei Propp) vermutet, dass der Übersetzer diesen Widerspruch beseitigen wollte.
+  - *Urteil:* Propp folgt dem hebräischen Text. Saadja löst die Spannung anders: Das Ablegen zieht sich durch die Verse 4 bis 6 hin.
+
+Schlagworte: Einzahl und Mehrzahl · Textvarianten
 
 ## Exodus 33,5
 
@@ -63,10 +78,16 @@ Schlagworte: Einzahl und Mehrzahl
 
 **Für Fortgeschrittene**
 
-- **Kommt der Befehl zu spät?** (wajomer, וַיֹּאמֶר) In Vers 4 legt schon niemand mehr Schmuck an, und jetzt erst soll er abgelegt werden. Einige Übersetzer verstehen darum: „Er *hatte* gesagt.“ Das Hebräische hat dafür keine eigene Form. Dann erklärt Vers 5, woher die „böse Rede“ kam.
-- **Übersetzungen:** „Hatte gesagt“ oder „gesprochen“: Mendelssohn, Goldschmidt, Buber-Rosenzweig, ähnlich Zunz-Bibel. Einfach „sprach“ oder „sagte“: Philippson, Hirsch.
-- **„Einen Augenblick“ oder „eine andere Plage“?** Die Septuaginta las wohl נגע אחר, „eine andere Plage“ (πληγὴν ἄλλην), statt רגע אחד. Nur der erste und der letzte Buchstabe sind verschieden.
+- **Kommt der Befehl zu spät?** (wajomer, וַיֹּאמֶר) In Vers 4 legt schon niemand mehr Schmuck an, und jetzt erst soll er abgelegt werden. Man kann darum verstehen: „Er *hatte* gesagt.“ Das Hebräische hat dafür keine eigene Form. Dann erklärt Vers 5, woher die „böse Rede“ kam.
+- **Übersetzungen:** „Hatte gesprochen“: Buber-Rosenzweig. Einfach „sprach“ oder „sagte“: Hirsch, Alter, Propp, die NJPS. Hirsch und die NJPS mildern dafür den Befehl: Sie sollen den Schmuck *weiterhin weglassen*. Sarna widerspricht: Das Verb kann nur „nimm ab!“ heißen. Er stellt lieber Vers 5 vor Vers 4. R. E. Friedman (bei Alter) versteht: Legt ihn *für immer* ab.
 - **„Ich will erkennen“** (we-ede'a, וְאֵדְעָה): Die Endung -a drückt einen Willen aus. Was geschieht, bleibt offen.
+
+**Für Profis**
+
+- **„Einen Augenblick“ oder „eine andere Plage“?**
+  - *Lesarten:* Der hebräische Text droht: „*Einen Augenblick* (רגע אחד) ziehe ich in deiner Mitte hinauf, und ich habe dich vernichtet.“ Die Septuaginta: „Seht zu, dass ich nicht *eine andere Plage* (πληγὴν ἄλλην) über euch bringe.“ Dahinter steht wohl נגע אחר.
+  - *Wie kam es dazu?* Nur zwei Buchstaben sind anders: Nun statt Resch am Anfang und Resch statt Dalet am Ende. Dalet und Resch werden oft verwechselt. Danach ergab „ich ziehe hinauf“ keinen Sinn mehr. Mit anderen Vokalen heißen dieselben Buchstaben (אעלה) „ich bringe herauf“.
+  - *Urteil:* Propp hält den hebräischen Text für den älteren und die „Plage“ für einen Abschreibfehler. Der ganze Vers habe in der Vorlage der Septuaginta gelitten, als wäre ein Schreiber kurz abgelenkt gewesen.
 
 Schlagworte: Zeitfolge · Textvarianten
 
@@ -80,7 +101,7 @@ Schlagworte: Zeitfolge · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Vom Berg Chorew“** (me-har chorew, מֵהַר חוֹרֵב): *Min* kann den Beginn einer Zeit nennen: von da an trugen sie keinen Schmuck mehr. So Luzzatto, ähnlich Alter und Sarna. Es kann auch zu „Schmuck“ gehören: das, was sie vom Berg her besaßen. So Raschi zur Stelle, ähnlich Cassuto und Daʿat Mikra. **Davon hängt ab, ob das Volk seinen Schmuck für die ganze Wüstenzeit aufgibt oder ein Zeichen des gebrochenen Bundes ablegt.**
-- **Übersetzungen:** *Zeit*: Mendelssohn („seit der Zeit sie am Berge Choreb waren“), Philippson, Goldschmidt („an“). *Schmuck vom Berg*: Hirsch. Offen: Zunz-Bibel, Buber-Rosenzweig.
+- **Übersetzungen:** *Zeit*, „vom Berg Chorew *an*“: Alter, die NJPS. *Schmuck vom Berg*: Hirsch. Offen: Buber-Rosenzweig, Propp. Propp findet den Ausdruck so seltsam, dass er einen Ausfall vermutet, etwa „und das Volk brach auf“ vor „vom Berg Chorew“.
 - **Dieselbe Wurzel beim Auszug:** In 3,22 und 12,36 „räumten“ sie Mizrajim aus (Piel von נצל). Cassuto hört den Anklang: Was sie dort nahmen, nehmen sie sich nun selbst ab.
 - **Ein Waw zu viel:** „Chorew“ ist nur hier mit Waw geschrieben. In den übrigen 16 Belegen fehlt es. Die Masora vermerkt die volle Schreibung als einmalig in der Tora (Vatikan, hebr. Hs. 14).
 
@@ -96,10 +117,18 @@ Schlagworte: Seltene Formen · Übersetzungsfrage · Schreibung
 **Für Fortgeschrittene**
 
 - **Fünf Verse Gewohnheit:** In den Versen 7 bis 11 steht keine einzige Erzählform *wajjiqtol*. Stattdessen wechseln Imperfekt (jikkach, יִקַּח) und Perfekt mit „und“ (we-nata, וְנָטָה). So beschreibt das Hebräische Wiederholtes (Gesenius § 112e, Joüon S. 339). Raschi zur Stelle nennt es „Sprache der Dauer“. So lesen auch Alter und Sarna. Cassuto trennt: Zelt nehmen, aufschlagen und benennen geschah *einmal*, erst danach beginnt die Gewohnheit. Raschbam erklärt *jikkach* kurz als „er nahm“.
-- **Übersetzungen zu „er pflegte zu nehmen“** (jikkach, יִקַּח): „Nahm“: Mendelssohn, Zunz-Bibel, Goldschmidt. „Nahm fortan“: Buber-Rosenzweig. „*Sollte* nehmen“, also ein Auftrag: Philippson, Hirsch.
+- **Übersetzungen:** „Er pflegte zu nehmen“: Alter, Propp, die NJPS. „Nahm fortan“: Buber-Rosenzweig. „*Sollte* nehmen“, also ein Auftrag: Hirsch. Wie ein einmaliges Ereignis klingt die Septuaginta (λαβών).
+- **Für wen schlug er es auf?** (lo, לוֹ) „*Sich*“, also für Mosche: Hirsch, Buber-Rosenzweig, Alter, Sarna. Propp lässt es offen. *Lo* kann auch „für ihn“ heißen, für Gott, oder die Lade meinen.
 - **Welches Zelt?** (ha-ohel, הָאֹהֶל) Der Artikel setzt ein bekanntes voraus. Die Wohnung ist noch nicht gebaut. Raschi denkt an Mosches eigenes Zelt, ebenso Cassuto und Alter. „Zelt der Begegnung“ (ohel moed, אֹהֶל מוֹעֵד) heißt es nach Raschi, weil sich dort alle treffen, die Tora suchen.
 
-Schlagworte: Wiederholte Handlung · Zelt der Begegnung
+**Für Profis**
+
+- **„Das Zelt“ oder „*sein* Zelt“?**
+  - *Lesarten:* „Das Zelt“ (האהל) haben der hebräische Text und der Samaritaner. „*Sein* Zelt“ (τὴν σκηνὴν αὐτοῦ) sagen die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Der Artikel wirft eine Frage auf, denn von einem solchen Zelt war noch nicht die Rede. „Sein“ beantwortet sie: Es ist Mosches eigenes Zelt und nicht die Wohnung, die noch gebaut werden muss. So erklärt es auch Raschi.
+  - *Urteil:* Propp sieht in „sein“ eine Deutung und folgt dem hebräischen Text. Für ihn klingt der Artikel wie „das bekannte Zelt, von dem ihr gehört habt“.
+
+Schlagworte: Wiederholte Handlung · Zelt der Begegnung · Textvarianten
 
 ## Exodus 33,8
 
@@ -125,7 +154,7 @@ Schlagworte: Wiederholte Handlung · Anklang
 **Für Fortgeschrittene**
 
 - **„Und redete mit Mosche“:** wer? (we-dibber, וְדִבֶּר) Dem Satzbau nach ist noch immer die Wolkensäule das Subjekt. Gemeint ist Gott in ihr. Vers 11 nennt ihn. Nach Alter und Daʿat Mikra erzählt der Vers so, wie es das Volk von weitem sieht.
-- **Übersetzungen:** Die *Säule* redet: Zunz-Bibel, Philippson, Buber-Rosenzweig. „Die Erscheinung unterredete sich“: Mendelssohn. „*Er*“, also Gott: Hirsch, Goldschmidt.
+- **Übersetzungen:** Die *Säule* redet: Buber-Rosenzweig, Alter. „*Er*“, also Gott: Hirsch, die NJPS. Propp schreibt „er“ und lässt offen, ob Gott aus der Wolke spricht oder mit Mosche ins Zelt geht.
 - **Ein vorsichtiges Verb im Targum:** Raschi zur Stelle vergleicht die Form, mit der Targum Onkelos übersetzt, mit *middabber* in Numeri 7,89. Gottes Stimme spricht dort gleichsam bei sich, und Mosche hört sie.
 
 Schlagworte: Subjektwechsel
@@ -139,7 +168,7 @@ Schlagworte: Subjektwechsel
 
 **Für Fortgeschrittene**
 
-- **Noch immer Gewohnheit:** „Es sah“ (we-ra'a, וְרָאָה) und „es stand auf“ (we-kam, וְקָם) sind Perfekt mit „und“: „*Sooft* das Volk sah, stand es auf.“ So Mendelssohn und Goldschmidt mit „wenn“.
+- **Noch immer Gewohnheit:** „Es sah“ (we-ra'a, וְרָאָה) und „es stand auf“ (we-kam, וְקָם) sind Perfekt mit „und“: „*Sooft* das Volk sah, stand es auf.“ So auch Alter und mit „wenn“ die NJPS.
 - **Ein Leitwort:** In den Versen 7 bis 11 steht *ohel*, „Zelt“, elfmal. Zweimal ist das Zelt des Einzelnen gemeint, neunmal das Zelt draußen. Der „Eingang“ (petach, פֶּתַח) verbindet beide: An dem einen steht die Wolke, am anderen das Volk.
 
 Schlagworte: Wiederholte Handlung · Leitwort
@@ -154,7 +183,7 @@ Schlagworte: Wiederholte Handlung · Leitwort
 **Für Fortgeschrittene**
 
 - **Hören oder Sehen?** In Vers 20 kann niemand Gottes Gesicht sehen. Luzzatto, Cassuto und Daʿat Mikra beziehen die Wendung darum auf das *Reden*: klare Worte im wachen Zustand, kein Rätselbild. Luzzatto verweist auf Deuteronomium 5,4. Dort redet Gott ähnlich „Gesicht in Gesicht“ mit dem ganzen Volk. Targum Onkelos übersetzt gleich „Rede zu Rede“. **Davon hängt ab, ob der Vers den Worten in Vers 20 widerspricht.**
-- **„Ein naar“** (naar, נַעַר): Das Wort heißt „Junge“, aber auch „Diener“. Jehoschua hat in Kapitel 17 schon ein Heer geführt. Ibn Esra und Ramban verstehen darum „Diener“. Die Übersetzer bleiben beim Alter: „Jüngling“ (Mendelssohn, Goldschmidt), „jugendlicher“ (Hirsch), „junge“ (Buber-Rosenzweig). „Jünger“ sagen Zunz-Bibel und Philippson.
+- **„Ein naar“** (naar, נַעַר): Das Wort heißt „Junge“, aber auch „Diener“. Jehoschua hat in Kapitel 17 schon ein Heer geführt. Ibn Esra und Ramban verstehen darum „Diener“. Beim Alter bleiben im Wortlaut Hirsch („jugendlicher“), Buber-Rosenzweig („junge“), die NJPS und Alter. In der Erklärung folgt Alter aber Ibn Esra. Propp denkt an einen jungen Helfer am Heiligtum, wie Schemuel in 1 Samuel 2,18.
 - **„Er wich nicht“** (lo jamisch, לֹא יָמִישׁ): Genau so hieß es in 13,22 von der Wolkensäule. Cassuto hört den Vergleich. Das Imperfekt schildert auch hier die Gewohnheit.
 
 Schlagworte: Redewendung · Übersetzungsfrage
@@ -169,7 +198,7 @@ Schlagworte: Redewendung · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Dreimal „du“** (atta, אַתָּה): Das Fürwort wäre nicht nötig. „*Du* sagst …, *du* hast mich nicht wissen lassen …, *du* hast doch gesagt …“ Joüon hört darin, wie Mosche dem EWIGEN gegenübertritt (S. 534).
-- **„Wen du mit mir schicken wirst“** (et ascher tischlach, אֵת אֲשֶׁר־תִּשְׁלַח): *Ascher* sagt nur „den“ oder „das“. „Wen“ verstehen Zunz-Bibel, Philippson und Goldschmidt, „*was*“ Hirsch. Raschi zur Stelle: Den Boten kennt Mosche schon aus Vers 2, aber er will ihn nicht.
+- **„Wen du mit mir schicken wirst“** (et ascher tischlach, אֵת אֲשֶׁר־תִּשְׁלַח): *Ascher* sagt nur „den“ oder „das“. „Wen“ verstehen Buber-Rosenzweig, Alter und die NJPS, „*was*“ Hirsch. Propp schreibt beides nebeneinander. Raschi zur Stelle: Den Boten kennt Mosche schon aus Vers 2, aber er will ihn nicht.
 - **„Ich kenne dich beim Namen“** (jedaticha we-schem, יְדַעְתִּיךָ בְשֵׁם): Eine Auszeichnung. Raschi umschreibt: „Ich habe dich vor den übrigen Menschen erkannt.“ Ebenso die Septuaginta: „vor allen“ (παρὰ πάντας). Von keinem anderen Menschen sagt der Tanach es so (Sarna).
 
 Schlagworte: Betonung · Leitwort
@@ -184,7 +213,7 @@ Schlagworte: Betonung · Leitwort
 **Für Fortgeschrittene**
 
 - **„Deinen Weg“ oder „deine Wege“?** (derachecha, דְּרָכֶךָ) Die Vokale meinen die Mehrzahl, das übliche Jod der Mehrzahl fehlt aber. Ohne Vokale könnte es auch „dein Weg“ sein (Joüon S. 267, vgl. Gesenius § 91k).
-- **Übersetzungen:** „Wege“: Mendelssohn, Hirsch, Goldschmidt. „Weg“: Zunz-Bibel, Philippson, Buber-Rosenzweig, ebenso Targum Onkelos.
+- **Übersetzungen:** „Wege“: Hirsch, Alter, die NJPS, Propp. „Weg“: Buber-Rosenzweig, Targum Onkelos. Propp entscheidet nach Psalm 103,7: „Er tat Mosche seine *Wege* kund.“ Die Septuaginta hat etwas ganz anderes: „Zeige mir *dich selbst*“ (σεαυτόν). Das nimmt Vers 18 vorweg.
 - **Was für ein Weg?** Raschbam nimmt das Wort wörtlich: Zeig *du* uns die Straße, dann gehe ich dir nach. Raschi denkt an Gottes Art zu handeln, nämlich wie er Gunst belohnt. **Davon hängt ab, ob Mosche um Führung bittet oder um Erkenntnis.**
 - **„Dein Volk ist diese Nation“** (ammecha ha-goj ha-se, עַמְּךָ הַגּוֹי הַזֶּה): *Goj* ist die Volksmenge, *am* das Volk, das zu jemandem gehört.
 
@@ -199,10 +228,10 @@ Schlagworte: Übersetzungsfrage · Schreibung
 
 **Für Fortgeschrittene**
 
-- **„Mein Gesicht“ heißt „ich selbst“:** So Raschi, Raschbam und Cassuto. Raschi und Raschbam vergleichen 2 Samuel 17,11, wo Awschaloms „Gesicht“ in den Kampf ziehen soll. Mendelssohn hört „Gesicht“ als Zorn: Er wird „gehen“, also vergehen.
+- **„Mein Gesicht“ heißt „ich selbst“:** So Raschi, Raschbam und Cassuto. Raschi und Raschbam vergleichen 2 Samuel 17,11, wo Awschaloms „Gesicht“ in den Kampf ziehen soll. Propp hört etwas dazwischen: Das „Gesicht“ ist wie ein höchster Bote, der ganz für Gott steht.
 - **Zusage oder Frage?** Eine Frage braucht im Hebräischen kein Fragewort. Man kann also hören: „*Soll* ich selbst mitgehen und dir so Ruhe geben?“ Dann passt Mosches Antwort in Vers 15 gut, denn noch ist nichts versprochen. Als Zusage gelesen, sagt der Satz wenig: „Dir“ steht in der Einzahl, vom Volk ist keine Rede. Darum bitte Mosche weiter, erklären Sarna und Daʿat Mikra. **Davon hängt ab, ob Gott hier schon nachgibt oder erst fragt.**
-- **Übersetzungen:** *Zusage*: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch. *Frage*: Goldschmidt („Bist du beruhigt, wenn ich in Person hergehe?“), Buber-Rosenzweig („Ginge mein Antlitz mit“). „Mein Unwillen wird sich legen“: Mendelssohn.
-- **Welche Ruhe?** Raschbam: Ruhe vor den Feinden im Land, wie in Deuteronomium 3,20. Die Deutung „ich tue dir den Willen“ hält er für unsinnig. So übersetzen aber Mendelssohn und Hirsch („willfahren“).
+- **Übersetzungen:** *Zusage*: Targum Onkelos, Septuaginta, Hirsch, Alter, die NJPS, Propp. *Frage*: Buber-Rosenzweig („Ginge mein Antlitz mit“). Das „Gesicht“ umschreiben die Septuaginta („ich selbst“, αὐτός) und die NJPS („ich gehe voran“).
+- **Welche Ruhe?** Raschbam: Ruhe vor den Feinden im Land, wie in Deuteronomium 3,20. Die Deutung „ich tue dir den Willen“ hält er für unsinnig. So übersetzt aber Hirsch („willfahren“). Die NJPS sagt: „Ich werde deine Last erleichtern.“ Cassuto hört ein Echo auf „lass mich!“ (hannicha li) in 32,10. Dort stieg der Zorn, hier legt er sich.
 
 Schlagworte: Übersetzungsfrage · Frage
 
@@ -215,8 +244,15 @@ Schlagworte: Übersetzungsfrage · Frage
 
 **Für Fortgeschrittene**
 
-- **Von „dir“ zu „uns“:** Gott sagte in Vers 14 „ich gebe *dir* Ruhe“. Mosche antwortet mit „*uns*“. Der samaritanische Text hat dagegen „führe *mich* nicht hinauf“. Dann geht der Gegensatz verloren.
+- **Von „dir“ zu „uns“:** Gott sagte in Vers 14 „ich gebe *dir* Ruhe“. Mosche antwortet mit „*uns*“.
 - **Dank oder Einwand?** Raschi zur Stelle hört Zustimmung: „*Das* will ich“, denn mit einem Boten ziehe ich nicht. Wer Vers 14 als Frage liest, hört hier die Antwort: Ja, nur so.
+
+**Für Profis**
+
+- **„Führe *uns*“ oder „führe *mich* nicht hinauf“?**
+  - *Lesarten:* „Uns“ (תעלנו) hat der hebräische Text. „Mich“ (תעלני) haben der Samaritaner und die Septuaginta (με).
+  - *Wie kam es dazu?* Am Wortende steht einmal Waw, einmal Jod. Beide sahen zeitweise fast gleich aus. J. W. Wevers (bei Propp) hält für die Septuaginta auch eine Absicht für möglich: Mosche stellt sich so ganz mit dem Volk gleich.
+  - *Urteil:* Propp übersetzt „uns“, entscheidet die Entstehung aber nicht.
 
 Schlagworte: Verneinung · Textvarianten
 
@@ -229,11 +265,18 @@ Schlagworte: Verneinung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Wir werden ausgesondert sein“** (we-niflinu, וְנִפְלֵינוּ): Nifal von פלה, „unterscheiden“. Mit diesem Verb unterschied Gott bei den Plagen Jisrael von Mizrajim, so in 8,18, 9,4 und 11,7. Der samaritanische Text schreibt mit Alef, von פלא, „wunderbar sein“. So las wohl auch die Septuaginta (ἐνδοξασθήσομαι). Hirsch verbindet beides: „wunderbar … ausgezeichnet“.
+- **„Wir werden ausgesondert sein“** (we-niflinu, וְנִפְלֵינוּ): Nifal von פלה, „unterscheiden“. Mit diesem Verb unterschied Gott bei den Plagen Jisrael von Mizrajim, so in 8,18, 9,4 und 11,7. Ein ähnliches Verb, פלא, heißt „wunderbar sein“ (siehe unten). Hirsch verbindet beides: „wunderbar … ausgezeichnet“.
 - **Eine Bitte oder zwei?** Raschi zur Stelle hört eine neue Bitte: Gott soll nicht auch bei anderen Völkern wohnen. Raschbam teilt anders auf: Mosche will *für sich* vor Jisrael ausgezeichnet sein, damit man ihm glaubt, und *das Volk* soll es vor den Völkern sein.
 - **„Ich und dein Volk“** (ani we-ammecha, אֲנִי וְעַמֶּךָ): Die Worte kommen zweimal vor. Mosche lässt sich nicht vom Volk trennen.
 
-Schlagworte: Textvarianten · Anklang
+**Für Profis**
+
+- **„Ausgesondert“ oder „wunderbar“?**
+  - *Lesarten:* „Wir werden ausgesondert sein“ (ונפלינו) hat der hebräische Text, ebenso 4QpaleoExodᵐ. Der Samaritaner schreibt mit Alef (ונפלאנו), „wir werden wunderbar sein“. Die Septuaginta sagt: „*Ich* werde verherrlicht werden, ich und dein Volk“ (ἐνδοξασθήσομαι). Sie dachte wohl auch an das Wunderbare.
+  - *Wie kam es dazu?* Beide Verben klingen fast gleich. Der Tausch lag nahe, denn in 34,10 antwortet Gott mit „Wundern“ (nifla'ot), und die schreibt man mit Alef. Raschi und Raschbam hören dort ein Echo dieses Verses.
+  - *Urteil:* Propp übersetzt „ausgesondert“, hört das Wunder aber mit: Jisrael wird durch ein wunderbares Zeichen unterschieden.
+
+Schlagworte: Anklang · Textvarianten
 
 ## Exodus 33,17
 
@@ -258,6 +301,7 @@ Schlagworte: Leitwort · Wortspiel
 **Für Fortgeschrittene**
 
 - **Will Mosche wirklich sehen?** Raschi versteht es so: Es war eine Stunde der Gnade, darum wagt Mosche mehr. Sarna stützt das: *Kawod* ist meist etwas Sichtbares. Raschbam wundert sich, denn in 3,6 verbarg Mosche sein Gesicht. Er deutet um: Mosche bitte um einen feierlichen *Bundesschluss*, der die Zusagen bekräftigt, wie Awraham in Genesis 15. Für Cassuto ist es dieselbe Bitte wie in Vers 13, nur anders gesagt. **Davon hängt ab, ob Mosche zu viel verlangt oder nur eine Bestätigung will.**
+- **Übersetzungen:** „Herrlichkeit“: Septuaginta (δόξαν), Hirsch, Alter, Propp. „Erscheinung“: Buber-Rosenzweig, ähnlich schon Aquila (ὄψιν). „Gegenwart“: die NJPS. Propp stimmt Cassuto zu: Von Gott gesagt, meint *kawod* sein Erscheinen.
 
 Schlagworte: Wortwahl
 
@@ -271,9 +315,9 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **Wie in 3,14:** Auch „ich werde sein, der ich sein werde“ wiederholt das Verb im Nebensatz. Hier heißt das: „wen immer ich will“ (Joüon S. 564). Raschi zur Stelle: *wann* ich will, manchmal erhöre ich, manchmal nicht. Der Satz kann aber auch bekräftigen: Wen ich begnade, den begnade ich wirklich. **Davon hängt ab, ob Gott seine Freiheit wahrt oder seine Güte zusichert.**
-- **Eigener Satz oder Inhalt des Rufs?** Als *Inhalt* des Rufs lesen es Mendelssohn, Zunz-Bibel und Philippson („wie“) und Buber-Rosenzweig („daß“). Als *eigene* Aussage: Hirsch, Goldschmidt.
-- **„All mein Gutes“** (kol tuwi, כָּל־טוּבִי): Mosche bat um die Herrlichkeit und bekommt das „Gute“. Cassuto, Daʿat Mikra und Alter denken an Gottes Eigenschaften, HALOT an seine Schönheit, Luzzatto an das Kostbarste, was sich zeigen lässt.
-- **„Rufen mit dem Namen“** (we-karati we-schem, וְקָרָאתִי בְשֵׁם): Sonst rufen Menschen Gottes Namen an, hier ruft Gott selbst (Sarna). Die Tonzeichen trennen: „Ich rufe beim Namen: ‚der EWIGE‘.“ So Zunz-Bibel. Luzzatto verbindet dagegen „im Namen des EWIGEN“. So auch Mendelssohn.
+- **Eigener Satz oder Inhalt des Rufs?** Als *Inhalt* des Rufs lesen es Buber-Rosenzweig („daß“) und die NJPS. Als *eigene* Aussage: Hirsch, Alter. Als *Begründung*, „denn“: Propp.
+- **„All mein Gutes“** (kol tuwi, כָּל־טוּבִי): Mosche bat um die Herrlichkeit und bekommt das „Gute“. Cassuto, Daʿat Mikra und Alter denken an Gottes Eigenschaften, HALOT an seine Schönheit, ähnlich Propp („Glanz“), Luzzatto an das Kostbarste, was sich zeigen lässt.
+- **„Rufen mit dem Namen“** (we-karati we-schem, וְקָרָאתִי בְשֵׁם): Sonst rufen Menschen Gottes Namen an, hier ruft Gott selbst (Sarna). Die Tonzeichen trennen: „Ich rufe beim Namen: ‚der EWIGE‘.“ So die NJPS. Luzzatto verbindet dagegen „im Namen des EWIGEN“, ähnlich Alter und Propp.
 
 Schlagworte: Gottesname · Übersetzungsfrage
 
@@ -316,8 +360,9 @@ Schlagworte: Satz ohne Verb
 
 - **„Ich werde schützend halten“** (we-sakkoti, וְשַׂכֹּתִי): Von „abschirmen“, dem Verb der Kruwim in 25,20. Dort steht Samech, hier Sin. Die Masora zählt das Wort zu denen, die man mit Sin schreibt und wie Samech liest (Vatikan, hebr. Hs. 14).
 - **„Meine Hand“** (kappi, כַפִּי): Nicht das gewöhnliche Wort *jad*, sondern *kaf*, die Innenfläche. Sarna denkt an ein Bild für einen Schirm, wohl eine Wolke. Raschi erklärt mit Targum Onkelos („ich werde mit meinem Wort schützen“): Gott braucht dazu keine wirkliche Hand.
+- **Übersetzungen:** „Hand“: Hirsch, Buber-Rosenzweig, die NJPS. „Handfläche“: Alter, vielleicht weil sie der zarte Teil der Hand ist. Propp stellt „Hand“ und „*Gewand*“ nebeneinander. Er folgt M. Malul: *Kaf* könne hier wie *kanaf* den Zipfel des Kleides meinen. Dann bedeckt Gott Mosche mit seinem Kleid, wie es ein Mann bei seiner Braut tut (Rut 3,9; Jecheskel 16,8).
 
-Schlagworte: Seltenes Wort · Schreibung
+Schlagworte: Seltenes Wort · Schreibung · Übersetzungsfrage
 
 ## Exodus 33,23
 
@@ -329,7 +374,7 @@ Schlagworte: Seltenes Wort · Schreibung
 **Für Fortgeschrittene**
 
 - **„Mein Rücken“ oder „was hinter mir ist“?** (achoraj, אֲחֹרָי) *Achor* heißt „Rückseite“. Die Mehrzahl steht auch sonst bei Wörtern für Körpergegenden (vgl. Waltke S. 120). In 26,12 ist es die Rückseite der Wohnung. Das Wort meint also nicht unbedingt einen Körperteil. Sarna erklärt die Kühnheit aus dem Gegensatz zu „Gesicht“, dem Leitwort des Kapitels. Cassuto und Daʿat Mikra hören ein Bild. **Davon hängt ab, ob Mosche eine Gestalt sieht oder nur die Spur dessen, der vorüberging.**
-- **Übersetzungen:** „Rücken“: Zunz-Bibel, Buber-Rosenzweig. „Rückseite“: Goldschmidt. Ein Nachschauen „von hinten“ oder „von rückwärts“: Mendelssohn, Philippson. „Was hinter mir ist“: Targum Onkelos, ähnlich die Peschitta.
+- **Übersetzungen:** „Rücken“ oder „Rückseite“: Buber-Rosenzweig, Alter, die NJPS, Propp. „Was hinter mir ist“: Targum Onkelos, Septuaginta (τὰ ὀπίσω μου), ähnlich die Peschitta. Propp erwägt auch „*nach* mir“, also wenn Gott vorüber ist. Er verwirft es, weil das Wort in 1 Könige 7,25 klar einen Körperteil meint.
 - **Was sah er?** Raschi zur Stelle nennt nach dem Talmud (Berachot 7): den Knoten der Tefillin. Raschbam denkt wieder an den Bundesschluss, bei dem man zwischen zwei Hälften hindurchgeht.
 
 Schlagworte: Bildrede · Übersetzungsfrage

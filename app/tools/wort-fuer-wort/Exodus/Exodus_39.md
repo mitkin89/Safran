@@ -9,6 +9,15 @@
 - **„Kleider, die Aharon gehören“** (ascher le-Aharon, אֲשֶׁר לְאַהֲרֹן): *Ascher le-* drückt den Besitz aus (Waltke S. 210).
 - **Kein Leinen:** Der Vers nennt nur drei Farben Wolle, das feine Leinen fehlt. Raschi zur Stelle folgert daraus, dass die *Serad*-Kleider (bigde serad, בִגְדֵי שְׂרָד) keine Priesterkleider sind, sondern Hüllen für die Geräte. Zum Streit darüber siehe 31,10.
 
+**Für Profis**
+
+- **Wo bleibt das Leinen?**
+  - *Lesarten:* Der hebräische Text nennt nur die drei Farben. Die Vulgata fügt „und Leinen“ hinzu. In den Versen 2, 3 und 5 steht das Leinen überall.
+  - *Wie kam es dazu?* Entweder fiel das Wort aus, oder die Vulgata ergänzte es aus den folgenden Versen.
+  - *Urteil:* Umstritten. M. Haran (bei Propp) ist sicher, dass das Leinen einmal dastand, denn es ist ein Hauptstoff der Priesterkleider. Sarna nennt das Fehlen rätselhaft. Propp übersetzt ohne Leinen. Für Raschi hat die Lücke einen Sinn (siehe oben).
+
+Schlagworte: Textvarianten
+
 ## Exodus 39,2
 
 **Für Anfänger**
@@ -25,11 +34,18 @@
 **Für Fortgeschrittene**
 
 - **Wie Gold ins Gewebe kommt:** Kapitel 28 verlangt Gold im Stoff, sagt aber nicht, wie das geht. Dieser Vers ist also neu. Man schlägt Blech, schneidet Fäden (petilim, פְּתִילִם) und arbeitet sie „mitten in“ (be-toch, בְּתוֹךְ) jede Wolle ein. Das steht viermal, einmal für jeden Stoff. Raschi denkt an einen Goldfaden, der mit je sechs anderen zusammengedreht wird. Der Vers kann aber auch meinen, dass Goldfäden *neben* den anderen laufen. **Davon hängt ab, ob jeder Faden Gold enthält oder nur das Gewebe.**
-- **„*Er* schnitt“** (we-kizzez, וְקִצֵּץ): Zwischen „*sie* hämmerten“ und dem Rest steht eine Einzahl. Das Schneiden ist offenbar die Sache eines Einzelnen. Der samaritanische Text gleicht an: „*sie* schnitten“. Die Masora findet diese Form nur noch in Psalm 46,10, wo Gott Speere „zerschlägt“ (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „*Er* schnitt“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „*Sie* schnitten“: Targum Onkelos, Mendelssohn. „Riß *man*“: Buber-Rosenzweig.
+- **„*Er* schnitt“** (we-kizzez, וְקִצֵּץ): Zwischen „*sie* hämmerten“ und dem Rest steht eine Einzahl. Das Schneiden ist offenbar die Sache eines Einzelnen. Andere Zeugen haben die Mehrzahl (siehe unten). Die Masora findet diese Form nur noch in Psalm 46,10, wo Gott Speere „zerschlägt“ (Vatikan, hebr. Hs. 14).
+- **Übersetzungen:** „*Er* schnitt“: Hirsch. „*Sie* schnitten“: Targum Onkelos, Alter, Propp, die NJPS. „Riß *man*“: Buber-Rosenzweig.
 - **Herkunft von „pach“** (פַּח): Als „Blech“ ein Lehnwort aus dem Ägyptischen (HALOT).
 
-Schlagworte: Handwerk · Seltenes Wort · Lehnwörter
+**Für Profis**
+
+- **Wer schnitt das Gold?**
+  - *Lesarten:* „*Er* schnitt“ (וקצץ) hat der hebräische Text. „*Sie* schnitten“ (וקצצו) sagen der Samaritaner, die Peschitta und die Targume. Die Septuaginta umgeht die Frage: Die Bleche „wurden geschnitten“ (ἐτμήθη).
+  - *Wie kam es dazu?* Es geht um ein Waw am Wortende. Die Mehrzahl passt zu „sie hämmerten“ und kann eine Angleichung sein.
+  - *Urteil:* Propp hält beide Formen für schwierig, denn man erwartet die Erzählform. Er folgt A. B. Ehrlich: Dieselben Buchstaben wie im hebräischen Text, nur mit anderen Vokalen, ergeben einen Infinitiv, „und *schneiden*“. Er setzt die Reihe fort, ohne eine Person zu nennen.
+
+Schlagworte: Handwerk · Seltenes Wort · Lehnwörter · Textvarianten
 
 ## Exodus 39,4
 
@@ -61,7 +77,8 @@ Schlagworte: Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **Was wegfällt:** Kapitel 28 verteilte die Namen auf zwei Steine zu je sechs, nach der Geburt. Davon sagt der Bericht nichts. Auch „zwei“ fehlt, nur Mendelssohn ergänzt es.
+- **Was wegfällt:** Kapitel 28 verteilte die Namen auf zwei Steine zu je sechs, nach der Geburt. Davon sagt der Bericht nichts. Auch „zwei“ fehlt.
+- **Übersetzungen:** „Sie *machten* die Steine“: Hirsch, Buber-Rosenzweig, Alter, Propp. Propp erklärt dazu: Steine kann man nicht machen, gemeint ist die Fassung. Die NJPS übersetzt gleich so: Sie *fassten* die Steine mit Gold ein.
 
 ## Exodus 39,7
 
@@ -72,6 +89,15 @@ Schlagworte: Ketiv und Qere
 **Für Fortgeschrittene**
 
 - **Eine halbe Vorlage:** „Steine der Erinnerung“ (awne sikkaron, אַבְנֵי זִכָּרוֹן) stammt aus 28,12. Dort folgte der Zweck: Aharon trägt die Namen vor den EWIGEN. Der Bericht erzählt nur die Herstellung. Vom Gebrauch schweigt er.
+
+**Für Profis**
+
+- **Zwei Verse übersprungen**
+  - *Lesarten:* In einer Rolle aus Qumran, die den Toratext frei bearbeitet (4QReworked Pentateuch), fehlen die Verse 6 und 7 ganz. Alle anderen Zeugen haben sie.
+  - *Wie kam es dazu?* Vers 5 und Vers 7 enden gleich: „wie der EWIGE dem Mosche geboten hatte“. Der Schreiber war bei Vers 5, blickte auf und fand beim selben Satz in Vers 7 wieder in den Text. Auch „und sie machten“ am Anfang von Vers 6 und Vers 8 kann ihn getäuscht haben.
+  - *Urteil:* Propp erklärt die Lücke mit einem solchen Augensprung. Wo ein Satz siebenmal wiederkehrt, passiert das leicht.
+
+Schlagworte: Textvarianten
 
 ## Exodus 39,8
 
@@ -87,7 +113,7 @@ Schlagworte: Ketiv und Qere
 
 **Für Fortgeschrittene**
 
-- **Zweimal „gedoppelt“** (kaful, כָּפוּל): In 28,16 stand es einmal. Das erste gehört zu „sie machten“, das zweite schließt die Maße ab. Wahrscheinlich gilt also: Die Spanne im Quadrat ist die Größe *nach* dem Falten. So verbindet es Goldschmidt: „doppelt [gelegt] eine Spanne ihre Länge“.
+- **Zweimal „gedoppelt“** (kaful, כָּפוּל): In 28,16 stand es einmal. Das erste gehört zu „sie machten“, das zweite schließt die Maße ab. Wahrscheinlich gilt also: Die Spanne im Quadrat ist die Größe *nach* dem Falten.
 
 ## Exodus 39,10
 
@@ -177,7 +203,14 @@ Schlagworte: Ketiv und Qere
 **Für Fortgeschrittene**
 
 - **„Damit er nicht verrutscht“** (we-lo jissach, וְלֹא יִזַּח): Dieses Verb bleibt im Imperfekt. Es erzählt nicht, es nennt den Zweck.
-- **Ein Satz mehr:** Der samaritanische Text fügt an: „Und sie machten die Urim und die Tummim, wie der EWIGE dem Mosche geboten hatte.“ Im hebräischen Text wird ihre Herstellung nie erwähnt (siehe 28,30).
+- **Urim und Tummim:** Im hebräischen Text wird ihre Herstellung nie erwähnt (siehe 28,30). Andere Zeugen erzählen davon an dieser Stelle (siehe unten).
+
+**Für Profis**
+
+- **Wurden auch die Urim und Tummim gemacht?**
+  - *Lesarten:* Der Samaritaner schließt an: „Und sie machten die Urim und die Tummim, wie der EWIGE dem Mosche geboten hatte.“ Fast gleich steht es in einer Rolle aus Qumran (4QExod-Levᶠ), dort mit „und *er* machte“ (ויעש את האורים). Im hebräischen Text und in der Septuaginta fehlt der Satz.
+  - *Wie kam es dazu?* Der Satz endet mit denselben Worten wie Vers 21 davor. Er kann also durch einen Augensprung ausgefallen sein. Oder jemand vermisste die Urim und Tummim und trug sie nach.
+  - *Urteil:* Umstritten. Cross (bei Propp) hält den Satz für möglicherweise ursprünglich. Propp ist skeptisch: Auch in 28,30 hat der Samaritaner einen solchen Satz mehr, und zweimal derselbe Zufall ist unwahrscheinlich. Außerdem ergänzen beide Zeugen gern. **Es geht darum, ob Menschen die Urim und Tummim herstellten oder ob der Text dazu schweigt.**
 
 Schlagworte: Wajjiqtol · Textvarianten
 
@@ -201,8 +234,15 @@ Schlagworte: Wajjiqtol · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Partizip steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Daʿat Mikra nennt zwei Wege: Das Leinen ist gemeint und ausgelassen, oder auch die farbige Wolle war gezwirnt. Der samaritanische Text, die Septuaginta und die Peschitta setzen „und feines Leinen“ (καὶ βύσσου κεκλωσμένης) ein. **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
-- **Übersetzungen:** Die *Wolle* ist gezwirnt: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig.
+- **„Gezwirnt“, aber was?** (moschsar, מָשְׁזָר) Das Partizip steht 21-mal, sonst immer nach „feines Leinen“ (schesch). Hier fehlt dieses Wort. Daʿat Mikra nennt zwei Wege: Das Leinen ist gemeint und ausgelassen, oder auch die farbige Wolle war gezwirnt. Andere Zeugen nennen das Leinen (siehe unten). **Davon hängt ab, ob die Granatäpfel nur aus Wolle sind.**
+- **Übersetzungen:** Die *Wolle* ist gezwirnt: Hirsch, Buber-Rosenzweig, die NJPS. „Gezwirntes *Leinen*“: Alter. Propp lässt das Wort ganz weg.
+
+**Für Profis**
+
+- **Ein Wort ohne sein Leinen**
+  - *Lesarten:* „Gezwirnt“ (משזר) steht im hebräischen Text allein. „Und gezwirntes *Leinen*“ (καὶ βύσσου κεκλωσμένης, ושש משזר) haben der Samaritaner, die Septuaginta, die Peschitta und die Vulgata.
+  - *Wie kam es dazu?* Im Auftrag (28,33) fehlen im hebräischen Text beide Wörter. Propp vermutet drei Schritte: Zuerst stand auch hier nichts. Dann ergänzte jemand die geläufige Wendung „und gezwirntes Leinen“. Schließlich wurde sie halb wieder getilgt, und „gezwirnt“ blieb übrig.
+  - *Urteil:* Propp streicht darum beides und übersetzt nur die drei Farben. Er nennt das selbst eine Vermutung.
 
 Schlagworte: Textvarianten
 
@@ -214,7 +254,7 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Zweimal „zwischen den Granatäpfeln“** (be-toch ha-rimmonim, בְּתוֹךְ הָרִמֹּנִים): Erst beim Anbringen, dann noch einmal nach „ringsum“. Dieselbe Wendung in 28,33 ließ fragen, ob die Glöckchen *zwischen* oder *in* den Granatäpfeln hängen. Alle sechs deutschen Übersetzungen schreiben auch hier „zwischen“.
+- **Zweimal „zwischen den Granatäpfeln“** (be-toch ha-rimmonim, בְּתוֹךְ הָרִמֹּנִים): Erst beim Anbringen, dann noch einmal nach „ringsum“. Dieselbe Wendung in 28,33 ließ fragen, ob die Glöckchen *zwischen* oder *in* den Granatäpfeln hängen. „Zwischen“ sagen Hirsch, Buber-Rosenzweig und die NJPS, „in“ oder „mitten unter“ eher Alter und Propp.
 
 ## Exodus 39,26
 
@@ -265,6 +305,7 @@ Schlagworte: Seltenes Wort
 **Für Fortgeschrittene**
 
 - **„Sie *schrieben* darauf“** (wajichtewu, וַיִּכְתְּבוּ; michtaw, מִכְתַּב): In 28,36 hieß es „graviere“. Jetzt wird klar, dass es Buchstaben sind. Das Nomen *michtaw*, „Schrift“, steht in dieser Form nur noch in 32,16. Dort ist es „Gottes Schrift“ auf den Tafeln. Die Masora verbindet beide Stellen (London, Add. Ms. 21160).
+- **Übersetzungen:** „Das *Blatt* des Weihmals“: Buber-Rosenzweig. Das „Schauband“, nämlich das Diadem: Hirsch. „Die *Blüte* der heiligen Krone“: Propp, denn *ziz* (צִיץ) heißt auch „Blüte“.
 
 Schlagworte: Masora
 
@@ -337,7 +378,7 @@ Schlagworte: Ketiv und Qere
 **Für Fortgeschrittene**
 
 - **Warum gerade „Reihe“?** Luzzatto liest viel hinein: Die Lampen sollten nicht nur leuchten, sondern in festlicher Ordnung das Haus ehren. Propp erwägt einen anderen Sinn, „herrichten“, also Öl füllen und den Docht putzen.
-- **Übersetzungen:** „Ordnung“: Zunz-Bibel, Hirsch, Goldschmidt. Ähnlich Philippson („Anrichtung“), Buber-Rosenzweig („Darrichtung“). Mendelssohn umschreibt: „die darauf zusetzenden Lampen“.
+- **Übersetzungen:** „Lampen der Ordnung“ oder „der Reihe nach“: Hirsch, Alter, Propp, die NJPS. „Darrichtung“: Buber-Rosenzweig.
 
 Schlagworte: Licht
 
@@ -361,7 +402,7 @@ Schlagworte: Licht
 
 **Für Fortgeschrittene**
 
-- **Einmal „ihre“, einmal „seine“:** „Ihre Säulen, ihre Sockel“ (ammudeha, עַמֻּדֶיהָ; adaneha, אֲדָנֶיהָ) haben weibliche Endungen, „seine Seile“ eine männliche, „ihre Pflöcke“ (jetedoteha, יְתֵדֹתֶיהָ) wieder eine weibliche. Alle meinen wohl den Hof, denn *chazer* kommt in beiden Geschlechtern vor. Der samaritanische Text hat überall die weibliche Form. Philippson bildet den Wechsel genau nach.
+- **Einmal „ihre“, einmal „seine“:** „Ihre Säulen, ihre Sockel“ (ammudeha, עַמֻּדֶיהָ; adaneha, אֲדָנֶיהָ) haben weibliche Endungen, „seine Seile“ eine männliche, „ihre Pflöcke“ (jetedoteha, יְתֵדֹתֶיהָ) wieder eine weibliche. Alle meinen wohl den Hof, denn *chazer* kommt in beiden Geschlechtern vor. Der samaritanische Text hat überall die weibliche Form.
 
 ## Exodus 39,41
 
@@ -388,6 +429,6 @@ Schlagworte: Licht
 **Für Fortgeschrittene**
 
 - **Noch einmal die Schöpfung:** In Genesis 1,31 heißt es: „Gott *sah* alles, was er *gemacht* hatte, *und siehe*, es war sehr gut.“ Dieselben drei Wörter stehen hier, darauf achtet Cassuto. Dann folgt „er segnete sie“ (wajewarech otam, וַיְבָרֶךְ אֹתָם), genau wie in Genesis 1,22 und 1,28. Auch „Werk“ (melacha, מְלָאכָה) kommt dort vor, in 2,2. Ein Unterschied bleibt: Gott sieht sein eigenes Werk. Mosche sieht das der anderen und misst es am Gebot. An der Stelle von „sehr gut“ steht „wie der EWIGE geboten hatte“.
-- **Was er sagte,** steht nicht im Vers. Raschi führt den Segen an: „Möge die Schechina auf dem Werk eurer Hände ruhen.“
+- **Was er sagte,** steht nicht im Vers. Raschi führt den Segen an: „Möge die Schechina auf dem Werk eurer Hände ruhen.“ A. B. Ehrlich (bei Propp) versteht „segnen“ hier als „danken“. Propp zieht den Segen vor.
 
 Schlagworte: Schöpfung · Segen

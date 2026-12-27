@@ -14,8 +14,9 @@
 **Für Fortgeschrittene**
 
 - **„Abgabe, Hebe“** (teruma, תְּרוּמָה): Das Wort bezeichnet, was man von seinem Besitz *abhebt* und Gott weiht. „Hebe“ bildet die Wurzel „hoch sein“ (רום) nach, die im Hifil „hochheben, auswählen, darbringen“ heißt. HALOT nennt daneben eine Ableitung von einem akkadischen Verb für „schenken“, hält die erste aber für besser bezeugt. Raschi und Raschbam umschreiben mit „Absonderung“: Man trennt etwas vom eigenen Vermögen ab. Eine Steuer ist es hier nicht, denn das Herz entscheidet.
-- **Wer „nimmt“?** Man erwartet „sie sollen *geben*“. Luzzatto und Daʿat Mikra denken an Beauftragte, die einsammeln. Cassuto unterscheidet: Das Volk nimmt aus seinem Besitz, Mosche nimmt entgegen. **Davon hängt ab, ob das erste „nehmen“ die Spender meint oder die Sammler.**
-- **Übersetzungen:** Die Spender *bringen*, *entrichten* oder *sondern ab*: Targum Onkelos, Zunz-Bibel, Goldschmidt. Sammler *nehmen in Empfang*: Hirsch.
+- **Wer „nimmt“?** Man erwartet „sie sollen *geben*“. Luzzatto und Daʿat Mikra denken an Beauftragte, die einsammeln. Cassuto unterscheidet: Das Volk nimmt aus seinem Besitz, Mosche nimmt entgegen. Targum Onkelos und die NJPS lassen die Spender „bringen“, Hirsch lässt Sammler „in Empfang nehmen“. **Davon hängt ab, ob das erste „nehmen“ die Spender meint oder die Sammler.**
+- **Übersetzungen:** *Teruma* als „Hebe“, nach „hoch sein“: Hirsch, Buber-Rosenzweig. Als „Spende“ oder „Gabe“: Alter, Propp, NJPS. Propp leitet das Wort von einem alten Verb für „geben“ ab.
+- **Übersetzungen:** *Jiddewennu libbo* als „den sein Herz antreibt“: Hirsch, Alter, NJPS. „Willigt“: Buber-Rosenzweig. „Den sein Herz *adelt*“: Propp. Er hört *nadiw*, „edel“, mit: Reiche und Arme geben hier freigebig wie Fürsten.
 
 Schlagworte: Stiftszelt · Übersetzungsfrage
 
@@ -42,6 +43,7 @@ Schlagworte: Stiftszelt · Übersetzungsfrage
 - **„Karmesin“** (tola'at schani, תוֹלַעַת שָׁנִי): *Tola'at* heißt eigentlich „Wurm“, so in Jona 4,7. Der Farbstoff stammt von Schildläusen, die an Eichen leben. *Schani* ist die Farbe selbst. Die Septuaginta hörte darin „zwei“ (שנים) und übersetzte „doppelt“ (διπλοῦν).
 - **Herkunft von „argaman“** (אַרְגָּמָן): Ein Lehnwort. HALOT vergleicht ein hethitisches Wort für „Tribut“. Olam ha-Tanach erklärt: Zum Tribut Ugarits an die Hethiter gehörte rote Wolle, und so ging der Name auf die Wolle über. Sicher ist das nicht.
 - **Herkunft von „schesch“** (שֵׁשׁ): Ägyptisch, „feines Leinen“ (HALOT). Es klingt wie „sechs“, hat damit aber nichts zu tun. In solches Leinen kleidet Pharao Josef in Genesis 41,42. Später sagte man *buz*.
+- **Übersetzungen:** *Techelet* als „Blau“ oder „Himmelblau“: Hirsch, Propp, NJPS. „Indigo“: Alter. „Hyazinth“: Septuaginta (ὑάκινθον), Buber-Rosenzweig. Nach Sarna lag der Farbton wohl eher bei Violett. Der Farbstoff kam von Meeresschnecken.
 
 Schlagworte: Farben · Lehnwörter
 
@@ -55,7 +57,7 @@ Schlagworte: Farben · Lehnwörter
 **Für Fortgeschrittene**
 
 - **Was ist *tachasch*?** (techaschim, תְּחָשִׁים) Das Wort steht 14-mal, davon 13-mal für die Decken des Heiligtums und seiner Geräte. Nur in Ezechiel 16,10 sind es Schuhe. Drei Erklärungen stehen nebeneinander. Erstens ein Meerestier, Delfin oder Seekuh: Dafür spricht ein ähnliches arabisches Wort. Cassuto verweist auf Sandalen, die Beduinen aus solcher Haut machten. Zweitens eine Lederart: HALOT verzeichnet ein ägyptisches Verb für das Spannen von Leder und den Vorschlag, dass feines Leder aus Mizrajim gemeint ist. Sarna denkt an ein akkadisches Wort für gelb oder orange gegerbtes Leder von Ziegen und Schafen. Drittens ein unbekanntes Tier: Raschi zur Stelle beschreibt es als vielfarbig, es habe nur damals gelebt. Er stützt sich auf Targum Onkelos, der das Wort mit „freut sich seiner Farben“ wiedergebe. **Davon hängt ab, ob der Vers ein Tier nennt oder eine Art, Leder zu bearbeiten.** Entscheiden lässt es sich nicht.
-- **Übersetzungen:** Unübersetzt: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Seekuhhäute“: Buber-Rosenzweig.
+- **Übersetzungen:** Unübersetzt: Hirsch. „Seekuh“: Buber-Rosenzweig. „Delfin“: die NJPS. „Hyazinthfarben“ (ὑακίνθινα): Septuaginta. „Ockergelb gefärbt“: Alter. „Mit *Perlen besetzt*“: Propp. Er folgt S. Dalley: Das verwandte akkadische Wort meine weder Tier noch Farbe, sondern eine Technik, bei der man blaue Perlen auf Leder nähte.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -69,7 +71,16 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Zum ersten Mal ein Zweck:** Bei Gold und Wolle stand kein „für“. Öl und Gewürze gibt es in vielen Arten, darum wird hier gesagt, wozu sie dienen. So Cassuto. In der Septuaginta fehlt der ganze Vers.
+- **Zum ersten Mal ein Zweck:** Bei Gold und Wolle stand kein „für“. Öl und Gewürze gibt es in vielen Arten, darum wird hier gesagt, wozu sie dienen. So Cassuto. In der Septuaginta steht der Vers nicht (siehe unten).
+
+**Für Profis**
+
+- **Ein Vers, der in der Septuaginta fehlt**
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben die Zeile über Öl und Gewürze. In der Septuaginta fehlt sie, hier und an der Parallelstelle 35,8.
+  - *Wie kam es dazu?* Vielleicht sprang das Auge: Vers 5 endet mit *schittim*, Vers 6 mit *sammim*, und beide enden gleich. Danach wäre 35,8 angepasst worden. Vielleicht strich jemand den Vers mit Absicht, weil Öl und Gewürze kein Baustoff sind (Dillmann) oder weil 27,20 das Öl noch nennt (Cassuto).
+  - *Urteil:* Offen. Propp hält auch für möglich, dass die Septuaginta den alten Text hat und der Vers später hinzukam.
+
+Schlagworte: Textvarianten
 
 ## Exodus 25,7
 
@@ -80,7 +91,8 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Welcher Stein ist *schoham*?** (שֹׁהַם) Schon die Septuaginta übersetzt an verschiedenen Stellen verschieden. HALOT verbindet das Wort mit einem akkadischen Namen, der „rot“ enthält, und denkt an Karneol. Sarna hält den Stein für unbestimmt. Buber-Rosenzweig schreiben „Beryll“, die anderen fünf deutschen Übersetzungen lassen das Wort stehen.
+- **Welcher Stein ist *schoham*?** (שֹׁהַם) Schon die Septuaginta übersetzt an verschiedenen Stellen verschieden. HALOT verbindet das Wort mit einem akkadischen Namen, der „rot“ enthält, und denkt an Karneol. Sarna hält den Stein für unbestimmt.
+- **Übersetzungen:** „Karneol“, ein roter Stein: Septuaginta (hier σαρδίου), Alter, Propp. „Lapislazuli“, ein blauer: die NJPS. „Beryll“: Buber-Rosenzweig. Unübersetzt: Hirsch.
 
 Schlagworte: Edelsteine
 
@@ -96,9 +108,16 @@ Schlagworte: Edelsteine
 
 - ***Schachan*, nicht *jaschaw*:** Das gewöhnliche Wort für „wohnen, sitzen“ wäre *jaschaw*. *Schachan* bezeichnet eher das Lagern im Zelt, auf Zeit. So Cassuto und Sarna. Sarna hört darin eine Absicht: Gott hat hier kein Haus wie ein Mensch, der Ort macht seine Nähe spürbar.
 - **„Damit“ oder „dann“?** Das Hebräische reiht nur mit „und“. **Davon hängt ab, ob das Wohnen der Zweck des Baus ist oder eine Zusage, die auf ihn folgt.**
-- **Übersetzungen:** „*Daß* ich wohne“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*So* werde ich wohnen“: Mendelssohn, Hirsch. Onkelos umschreibt: „Ich werde meine Schechina unter ihnen wohnen lassen.“ Die Septuaginta (ὀφθήσομαι): „Ich werde unter euch *erscheinen*.“
+- **Übersetzungen:** „*Daß* ich wohne“: Buber-Rosenzweig, ebenso Alter und die NJPS. „*So* werde ich wohnen“: Hirsch. „Ich will *zelten*“: Propp, weil *schachan* zum Leben im Zelt gehört. Onkelos umschreibt: „Ich werde meine Schechina unter ihnen wohnen lassen.“ Die Septuaginta (ὀφθήσομαι): „Ich werde unter euch *erscheinen*.“ Wevers (bei Propp) erklärt das so: Den Übersetzern war nicht wohl dabei, dass Gott dauernd an einem einzigen Ort wohnt.
 
-Schlagworte: Leitwort · Stiftszelt
+**Für Profis**
+
+- **„In ihrer Mitte“ oder „in eurer Mitte“?**
+  - *Lesarten:* Der hebräische Text sagt „in *ihrer* Mitte“ (בתוכם). „In *eurer* Mitte“ haben der Samaritaner (בתוככם) und die Septuaginta (ἐν ὑμῖν).
+  - *Wie kam es dazu?* Im längeren Wort stehen zwei Kaf nebeneinander. Fällt eines aus, wird aus „euch“ „ihnen“. Dazu passte, dass der Vers mit „*sie* sollen machen“ beginnt.
+  - *Urteil:* Propp zieht „in eurer Mitte“ vor, betont aber, dass die Wahl schwer ist. Der Sinn ist nah verwandt: Gott wohnt unter den Menschen, nicht im Bau.
+
+Schlagworte: Leitwort · Stiftszelt · Textvarianten
 
 ## Exodus 25,9
 
@@ -111,7 +130,7 @@ Schlagworte: Leitwort · Stiftszelt
 
 - **„Bauplan, Bild, Modell“** (tawnit, תַּבְנִית): Von „bauen“ (בנה). In 2 Könige 16,10 schickt König Achas eine *tawnit* des Altars von Damaskus nach Hause, damit man ihn nachbaut. In Deuteronomium 4,16 ist es das verbotene Abbild. Das Wort kann also Vorlage oder Nachbildung sein, nach Sarna meist die Nachbildung von etwas, das schon da ist. **Davon hängt ab, ob Mosche einen Plan sah, ein Modell oder ein himmlisches Urbild.** Raschbam zur Stelle betont nur: Er *sah* die Formen wirklich.
 - **„Und so sollt ihr es machen“** (we-chen taasu, וְכֵן תַּעֲשׂוּ): Raschi zur Stelle verbindet den Versanfang mit Vers 8: „Macht ein Heiligtum, ganz wie ich dir zeige.“ Dann ist der Schluss ein neuer Satz: Auch *in Zukunft* sollt ihr es so machen. Sonst ist er nur der Nachsatz: „ganz wie …, *so* macht es“.
-- **Übersetzungen:** Auch künftig: Hirsch. Nachsatz „also“ oder „so“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** Auch künftig: Hirsch. Nachsatz „so“: Buber-Rosenzweig, Alter, Propp, NJPS.
 - **„Auf dem Berg“:** So ergänzen der samaritanische Text und die Septuaginta (ἐν τῷ ὄρει), wie in Vers 40.
 
 Schlagworte: Stiftszelt · Satzbau
@@ -125,9 +144,16 @@ Schlagworte: Stiftszelt · Satzbau
 
 **Für Fortgeschrittene**
 
-- **„*Sie* sollen machen“** (we-asu, וְעָשׂוּ): In den nächsten Versen heißt es „*du* sollst machen“. Cassuto sieht darin den Anschluss an Vers 8. Nach Daʿat Mikra ist ganz Jisrael der Auftraggeber der Lade. Der samaritanische Text hat auch hier „du“.
+- **„*Sie* sollen machen“** (we-asu, וְעָשׂוּ): In den nächsten Versen heißt es „*du* sollst machen“. Cassuto sieht darin den Anschluss an Vers 8. Nach Daʿat Mikra ist ganz Jisrael der Auftraggeber der Lade. Andere alte Texte haben auch hier „du“ (siehe unten).
 
-Schlagworte: Stiftszelt
+**Für Profis**
+
+- **Wer baut die Lade: „sie“ oder „du“?**
+  - *Lesarten:* „*Sie* sollen machen“ (ועשו) hat der hebräische Text. „*Du* sollst machen“ (ועשית) haben der Samaritaner und die Septuaginta (ποιήσεις).
+  - *Wie kam es dazu?* Alle folgenden Anweisungen gehen an Mosche: „du sollst machen“. Entweder wurde dieser Vers daran angeglichen. Oder das „ihr sollt machen“ am Ende von Vers 9 zog hier die Mehrzahl nach sich.
+  - *Urteil:* Umstritten. Propp übersetzt „du“, gibt aber zu, dass „sie“ die schwierigere Lesart ist. Sarna hält „sie“ für bedeutsam: Die Lade birgt die Zehn Worte, darum ist hier das ganze Volk der Auftraggeber.
+
+Schlagworte: Stiftszelt · Textvarianten
 
 ## Exodus 25,11
 
@@ -139,7 +165,7 @@ Schlagworte: Stiftszelt
 **Für Fortgeschrittene**
 
 - **„Kranz“ oder „Leiste“?** (ser, זֵר) Das Wort steht zehnmal, nur im Buch Exodus: an der Lade, am Tisch und am Räucheraltar. HALOT nennt es „Rahmen, Einfassung“ und vermutet dahinter ein akkadisches Wort für einen Zaun aus Rohr. Raschi zur Stelle denkt an eine Art Krone, die oben über den Rand ragt.
-- **Übersetzungen:** „Kranz“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Reif“: Hirsch. „Leiste“: Buber-Rosenzweig.
+- **Übersetzungen:** „Reif“: Hirsch, ähnlich Symmachus (στεφάνην, „Kranz“). „Leiste“: Buber-Rosenzweig, ähnlich Alter und die NJPS. „Gewundene Wellen“ (κυμάτια στρεπτά): Septuaginta. Unübersetzt: Propp, weil Herkunft, Form und Zweck umstritten sind.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -153,7 +179,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Füße“ oder „Ecken“?** (paamotaw, פַּעֲמֹתָיו) *Paam* heißt „Tritt, Fuß“, sonst meist „Mal“ wie in „dreimal“. Ibn Esra, Cassuto, Alter und HALOT verstehen Füße, auf denen die Lade steht. Raschi folgt Onkelos: die oberen Ecken, nahe der Kapporet. **Davon hängt ab, ob die Lade Füße hat und ob man sie tief oder hoch an den Stangen trägt.**
-- **Übersetzungen:** „Ecken“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson. Beides verbunden: Hirsch („Schreitecken“), Buber-Rosenzweig („Trittecken“). „Füße“: Goldschmidt.
+- **Übersetzungen:** „Ecken“: Targum Onkelos. „Seiten“ (κλίτη): Septuaginta. „Füße“: Alter, Propp, NJPS. Propp gibt einen möglichen Grund: Füße halten die Lade vom Erdboden fern, der unrein sein kann. Beides verbunden: Hirsch („Schreitecken“), Buber-Rosenzweig („Trittecken“).
 - **„*Und* zwei Ringe“:** Es sind nicht zwei weitere. Raschi erklärt das „und“ als überzählig: „nämlich zwei von diesen“.
 
 Schlagworte: Übersetzungsfrage
@@ -179,7 +205,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Von ihr“** (mimmennu, מִמֶּנּוּ): Die Endung steht in der Einzahl und meint die Lade, nicht die Ringe. So genau übersetzen nur Hirsch und Buber-Rosenzweig. Beim Tisch (Vers 27) fehlt ein solches Verbot. In 1 Könige 8,8 sind die Stangen noch in Schlomos Tempel zu sehen.
+- **„Von ihr“** (mimmennu, מִמֶּנּוּ): Die Endung steht in der Einzahl und meint die Lade, nicht die Ringe. So genau übersetzen Hirsch und Buber-Rosenzweig. Beim Tisch (Vers 27) fehlt ein solches Verbot. In 1 Könige 8,8 sind die Stangen noch in Schlomos Tempel zu sehen.
 
 ## Exodus 25,16
 
@@ -189,7 +215,8 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Zeuge wofür?** HALOT versteht *edut* als die schriftlichen Bestimmungen des Bundes. Ähnlich Sarna: Das Wort stehe für „Bund“. Buber-Rosenzweig hören etwas anderes: „Vergegenwärtigung“.
+- **Zeuge wofür?** HALOT versteht *edut* als die schriftlichen Bestimmungen des Bundes. Ähnlich Sarna: Das Wort stehe für „Bund“.
+- **Übersetzungen:** „Zeugnis“: Septuaginta (μαρτύρια), Hirsch, Propp. „Bund“ oder „Pakt“: Alter, NJPS. „Vergegenwärtigung“: Buber-Rosenzweig. Alter hält *edut* und *berit* für gleichbedeutend. Propp zweifelt daran: Warum stünde dann nicht einfach *berit* da?
 - **„Das ich dir geben *werde*“** (etten, אֶתֵּן): Zur Zeit des Hineinlegens hat Mosche die Tafeln schon bekommen. Das Hebräische drückt dieses Vorher nicht aus (Joüon S. 335).
 - **Schreibung:** „Die Lade“ (ha-aron, הָאָרֹן) schreibt die Tora immer ohne Waw. Die Masora hält fest, dass Propheten und Schriften es mit Waw schreiben (Berlin, Ms. or. quart. 9).
 
@@ -205,7 +232,7 @@ Schlagworte: Bund · Schreibung
 **Für Fortgeschrittene**
 
 - **Deckel oder Ort der Sühne?** Die Wurzel כפר heißt im Piel „sühnen“, wie in *Jom Kippur*. Ihre Grundbedeutung ist umstritten: HALOT nennt „bedecken“ und „abwischen“. Raschi und Raschbam erklären schlicht: „Bedeckung“. Dafür spricht die Lage auf der Lade. Für „Sühne“ spricht der Gebrauch: Nach Levitikus 16,14 sprengt der Hohepriester am Versöhnungstag Blut auf die Kapporet und vor sie hin. Cassuto verbindet beides, denn auch Schuld wird „bedeckt“. Er rät aber, den Gegenstand aus dem Text zu verstehen, nicht aus der Wortherkunft. Schon die Septuaginta übersetzt doppelt: „Sühnmittel“ (ἱλαστήριον) und „Deckel“ (ἐπίθεμα). **Davon hängt ab, ob der Name sagt, wo das Gerät liegt, oder was dort geschieht.**
-- **Übersetzungen:** „Deckel“, „Verdeck“ oder „Aufsatz“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Sühnplatte“: Philippson. Onkelos behält das hebräische Wort bei.
+- **Übersetzungen:** „Deckel“ oder „Verdeck“: Hirsch, Buber-Rosenzweig, Alter, NJPS. Unübersetzt: Targum Onkelos, Propp. Propp meint, der Name solle an die Sühne erinnern, was auch immer er ursprünglich hieß.
 
 Schlagworte: Stiftszelt · Sühne · Übersetzungsfrage
 
@@ -219,8 +246,9 @@ Schlagworte: Stiftszelt · Sühne · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Getriebene Arbeit“** (mikscha, מִקְשָׁה): Das Wort steht nur in Exodus und Numeri, bei den Kruwim, dem Leuchter und den Trompeten. (In Jeremia 10,5 ist es ein anderes Wort.) Raschi leitet es vom *Schlagen* des Hammers ab und vergleicht Daniel 5,6, wo Knie aneinanderschlagen. Man lötet nichts an, sondern hämmert alles aus einem Stück heraus. Auch HALOT übersetzt „gehämmerte Arbeit“. Luzzatto denkt an „hart“ (קשה): massiv, nicht hohl. **Davon hängt ab, ob das Wort die Technik nennt oder die Beschaffenheit.**
-- **Übersetzungen:** „Getrieben“: Mendelssohn, Philippson, Hirsch, Goldschmidt, ähnlich Buber-Rosenzweig („Hämmerkunst“). „Gediegen“: Zunz-Bibel. „Gegossen“: Peschitta.
+- **Übersetzungen:** *Mikscha* als „getrieben“ oder „gehämmert“: Hirsch, Buber-Rosenzweig („Hämmerkunst“), Alter, NJPS. „Gegossen“: Peschitta. Unübersetzt: Propp, der aber auch am ehesten an gehämmertes Metall denkt.
 - **Herkunft von „keruw“** (כְּרוּב): HALOT und Sarna vergleichen akkadische Namen für Schutzwesen, die an Toren von Tempeln und Palästen standen.
+- **Übersetzungen:** *Kruwim* bleibt meist stehen. Propp sagt „Greife“, denn bei „Cherub“ denke man an einen Engel in Menschengestalt oder gar an ein pummeliges Kleinkind. Gemeint seien geflügelte Mischwesen.
 
 Schlagworte: Kruwim · Handwerk
 
@@ -235,6 +263,7 @@ Schlagworte: Kruwim · Handwerk
 
 - **„Du“ und „ihr“** (wa-ase, וַעֲשֵׂה; taasu, תַּעֲשׂוּ): Der Vers wechselt von der Einzahl in die Mehrzahl. Der samaritanische Text hat an beiden Stellen andere Formen.
 - **„An *seinen* zwei Enden“** (kezotaw, קְצוֹתָיו): Die Endung ist männlich, die Kapporet aber weiblich. Dieselbe Form steht in 37,8.
+- **Übersetzungen:** *Aus* dem Deckel, also aus einem Stück mit ihm: Hirsch, Buber-Rosenzweig, Alter, NJPS. *Auf* dem Deckel: Propp. Für ihn sagt der Vers nur, *wo* die Kruwim sitzen, nicht, wie sie befestigt sind.
 
 ## Exodus 25,20
 
@@ -246,7 +275,7 @@ Schlagworte: Kruwim · Handwerk
 
 **Für Fortgeschrittene**
 
-- **Zwei Blickrichtungen:** Die Gesichter sind „einander“ zugewandt und zugleich „zur Kapporet hin“. Mendelssohn löst es so: Sie sehen sich an, neigen das Gesicht aber zur Platte.
+- **Zwei Blickrichtungen:** Die Gesichter sind „einander“ zugewandt und zugleich „zur Kapporet hin“. Die meisten Ausleger, so Ibn Esra, Cassuto und Sarna, lösen es so: Sie sehen sich an und neigen dabei den Kopf. Propp widerspricht. Auf keinem der vielen Bilder aus dem Alten Orient halte ein solches Wesen den Hals so. Der Vers sage nur zweimal dasselbe: Sie blicken über die Platte hinweg aufeinander und nicht nach außen.
 
 ## Exodus 25,21
 
@@ -256,7 +285,7 @@ Schlagworte: Kruwim · Handwerk
 
 **Für Fortgeschrittene**
 
-- **Warum noch einmal?** Vers 16 hat schon gesagt, dass das Zeugnis in die Lade kommt. Raschi zur Stelle bekennt zuerst: „Ich weiß nicht, warum es verdoppelt ist.“ Dann schlägt er eine Reihenfolge vor: erst das Zeugnis, danach die Kapporet. So geschieht es in 40,20. Mendelssohn übersetzt in diesem Sinn („nachdem du in die Lade das Zeugniß gethan hast“).
+- **Warum noch einmal?** Vers 16 hat schon gesagt, dass das Zeugnis in die Lade kommt. Raschi zur Stelle bekennt zuerst: „Ich weiß nicht, warum es verdoppelt ist.“ Dann schlägt er eine Reihenfolge vor: erst das Zeugnis, danach die Kapporet. So geschieht es in 40,20. Die NJPS übersetzt in diesem Sinn: „*nachdem* du … hineingelegt hast“.
 
 ## Exodus 25,22
 
@@ -267,9 +296,16 @@ Schlagworte: Kruwim · Handwerk
 
 **Für Fortgeschrittene**
 
-- **Zeit oder Ort?** *Moed* kann beides sein. Luzzatto betont: Hier geht es um den *Ort*, wegen „dort“. Mendelssohn übersetzt nach der Zeit.
-- **Übersetzungen:** „Zu bestimmten *Zeiten* erscheinen“: Mendelssohn. Sich dort treffen oder einfinden, ohne Zeitangabe: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Ich werde mich dir *zu erkennen geben*“ (γνωσθήσομαί σοι): Septuaginta. Sie las wohl נודעתי, mit vertauschten Buchstaben.
+- **Zeit oder Ort?** *Moed* kann beides sein. Luzzatto betont: Hier geht es um den *Ort*, wegen „dort“. Alter hört beides: Ort und Zeit sind verabredet.
+- **Übersetzungen:** Sich dort treffen oder einfinden: Hirsch, Buber-Rosenzweig, Alter, NJPS. „Ich werde für dich zu treffen *sein*“: Propp. „Ich werde mich dir *zu erkennen geben*“ (γνωσθήσομαί σοι): Septuaginta (siehe unten).
 - **„Alles, was ich dir gebiete“** (et kol, אֵת כָּל): Das hängt von „ich werde reden“ ab. Raschi zur Stelle erklärt ein „und“ davor, das er für überzählig hält. In unserem Text steht es nicht.
+
+**Für Profis**
+
+- **„Ich begegne dir“ oder „ich gebe mich dir zu erkennen“?**
+  - *Lesarten:* Hebräisch *noadti* (נועדתי), „ich werde dir begegnen“. Die Septuaginta sagt „ich werde dir bekannt werden“ (γνωσθήσομαι). Das entspräche *nodati* (נודעתי).
+  - *Wie kam es dazu?* Es sind dieselben Buchstaben, nur Ajin und Dalet sind vertauscht. Die meisten Ausleger denken an ein Versehen.
+  - *Urteil:* Wevers widerspricht, und Propp findet das einleuchtend: Auch in 29,42, 30,6 und 30,36 übersetzt die Septuaginta so. Ein Versehen wiederholt sich nicht so oft. Es ist wohl ein Wortspiel mit Absicht, das eine Begegnung von Angesicht zu Angesicht vermeidet.
 
 Schlagworte: Zelt der Begegnung · Textvarianten
 
@@ -282,7 +318,16 @@ Schlagworte: Zelt der Begegnung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Holz oder Gold?** Die Septuaginta hat „aus reinem Gold“ (χρυσίου καθαροῦ) statt „aus Akazienholz“. Folgerichtig fehlt dort in Vers 24 der Goldüberzug.
+- **Holz oder Gold?** Nach dem hebräischen Text ist der Tisch aus Holz und mit Gold überzogen (Vers 24). Die Septuaginta sieht das anders (siehe unten).
+
+**Für Profis**
+
+- **Ein Tisch ganz aus Gold?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner: „aus Akazienholz“. Die Septuaginta: „aus reinem Gold“ (χρυσίου καθαροῦ). Zu ihr passt, dass in Vers 24 der Satz vom Überziehen mit Gold fehlt. In einer Rolle aus Qumran (4QpaleoExodᵐ) sind „Akazienholz“ und auch „reines Gold“ in Vers 24 zu lesen.
+  - *Wie kam es dazu?* Beide Abweichungen der Septuaginta gehören zusammen: Ein goldener Tisch braucht keinen Überzug. Propp erinnert an die goldenen Tische im Ersten Tempel (1 Könige 7,48) und im Zweiten, den Josephus beschreibt.
+  - *Urteil:* Propp übersetzt nach dem hebräischen Text.
+
+Schlagworte: Textvarianten
 
 ## Exodus 25,24
 
@@ -301,7 +346,7 @@ Schlagworte: Zelt der Begegnung · Textvarianten
 
 - **Oben oder unten?** Raschi zur Stelle nennt beide Meinungen der Weisen: ein Rand um die Tischplatte oder eine Leiste, die weiter unten die Beine verbindet. Für unten spricht nach Cassuto, wie erhaltene Tische aussehen. Für oben spricht nach Luzzatto der Name: Der Rand hält fest, was sonst herunterfällt.
 - **Ein Kranz oder zwei?** Raschi versteht: Es ist der Kranz aus Vers 24, hier wird nur gesagt, wo er sitzt. Das Hebräische hat keinen Artikel.
-- **Übersetzungen:** „*Den* goldenen Kranz“, also derselbe: Mendelssohn, Hirsch. „*Einen* goldenen Kranz“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig.
+- **Übersetzungen:** „*Den* goldenen Kranz“, also derselbe: Hirsch. „*Einen* goldenen Kranz“: Buber-Rosenzweig, Alter, Propp, NJPS. Propp lässt offen, ob es ein zweiter ist.
 
 Schlagworte: Übersetzungsfrage
 
@@ -321,7 +366,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Neben“ oder „unterhalb“?** (le'ummat, לְעֻמַּת) HALOT übersetzt „dicht bei“. Raschbam zur Stelle: Die Ringe sitzen *unter* dem Rahmen an den Beinen, nicht am Rahmen selbst.
-- **Übersetzungen:** „Unterhalb“: Mendelssohn, Philippson. „Gegenüber“, „gegen“ oder „dicht an“: Zunz-Bibel, Hirsch, Goldschmidt.
+- **Übersetzungen:** „Unterhalb“ (ὑπό): Septuaginta. „Gegenüber“ oder „gegen“: Hirsch, Alter. „Neben“: die NJPS. „Auf gleicher Linie mit“: Propp, ähnlich Buber-Rosenzweig („gleichlaufs“).
 
 ## Exodus 25,28
 
@@ -331,7 +376,7 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Passiv mit Objekt** (we-nissa wam et ha-schulchan, וְנִשָּׂא־בָם אֶת־הַשֻּׁלְחָן): „Der Tisch“ steht mit dem Objektzeichen *et*, obwohl das Verb passiv ist. Joüon versteht es unpersönlich: „*Man* trage mit ihnen den Tisch“ (S. 432). So übersetzt auch Philippson. Der samaritanische Text hat eine Mehrzahl: „*sie* sollen tragen“ (siehe Karte „Das Objektzeichen et“).
+- **Passiv mit Objekt** (we-nissa wam et ha-schulchan, וְנִשָּׂא־בָם אֶת־הַשֻּׁלְחָן): „Der Tisch“ steht mit dem Objektzeichen *et*, obwohl das Verb passiv ist. Joüon versteht es unpersönlich: „*Man* trage mit ihnen den Tisch“ (S. 432). Der samaritanische Text hat eine Mehrzahl: „*sie* sollen tragen“ (siehe Karte „Das Objektzeichen et“).
 
 Schlagworte: Passiv
 
@@ -345,7 +390,7 @@ Schlagworte: Passiv
 **Für Fortgeschrittene**
 
 - **„Gegossen“ oder „bedeckt“?** (jussach, יֻסַּךְ) HALOT leitet das Verb von נסך ab, „ein Trankopfer ausgießen“. Numeri 4,7 nennt „Kannen des *nesech*“. So verstehen Luzzatto, Cassuto und Alter. Raschi und Raschbam hören dagegen סכך, „bedecken“, wie in Vers 20: Die *kesawot* sind hohle Rohre zwischen den Broten, die *menakkijot* Stützen daneben. Eine Schwierigkeit bleibt: 30,9 verbietet Trankopfer auf dem inneren Altar. **Davon hängt ab, ob der Tisch auch Weingefäße trägt oder nur Gerät für das Brot.**
-- **Übersetzungen:** „Bedeckt“ oder „überdeckt“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Gegossen: Targum Onkelos, Buber-Rosenzweig.
+- **Übersetzungen:** „Bedeckt“: Hirsch. Gegossen: Septuaginta (σπείσεις), Targum Onkelos, Buber-Rosenzweig, Alter, Propp, NJPS. Propp fragt, was solche Gefäße auf dem Tisch sollen. Er vermutet *Öl* darin, denn nirgends steht, wo das Öl für den Leuchter aufbewahrt wird.
 
 Schlagworte: Wurzelfrage · Übersetzungsfrage
 
@@ -359,7 +404,7 @@ Schlagworte: Wurzelfrage · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Warum heißt es so?** Der Vers erklärt den Namen wohl selbst: Brot, das vor Gottes Angesicht liegt. So Ibn Esra, Cassuto und Sarna. HALOT denkt ebenso an Gottes Gegenwart. Raschi zur Stelle versteht *panim* als „Flächen“: Das Brot hatte zwei hochgebogene Seiten, die nach zwei Richtungen „schauen“. Raschbam: ein *ansehnliches* Brot, wie man es Fürsten vorsetzt. **Davon hängt ab, ob der Name den Ort nennt, die Form oder den Rang.**
-- **Übersetzungen:** „Schaubrote“: Mendelssohn, Zunz-Bibel, Goldschmidt. Wörtlich „Brot des Angesichts“: Philippson, Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „Brot der *Auslage*“, das man vorzeigt: die NJPS. Wörtlich „Brot des *Angesichts*“: Hirsch, Buber-Rosenzweig, Propp. „Brot der *Gegenwart*“: Alter, weil „Gesicht“ bei Königen und bei Gott für die Gegenwart steht.
 
 Schlagworte: Übersetzungsfrage
 
@@ -372,12 +417,19 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Er soll gemacht werden“** (te'asse, תֵּעָשֶׂה): Mitten in lauter „du sollst machen“ steht ein Nifal. Viele Handschriften schreiben die Form mit einem ungewöhnlichen Jod, תיעשה (HALOT). So las auch Raschi. Er bringt dazu den Midrasch: Mosche kam mit dem Leuchter nicht zurecht, da wurde er im Feuer *von selbst*. Grammatisch heißt der Nifal nur „werde gemacht“ und lässt offen, von wem. Der samaritanische Text sagt „du sollst machen“, ebenso Philippson.
-- **„In getriebener Arbeit“** (mikscha, מִקְשָׁה): Wie in Vers 18. Raschi erklärt: Nicht Glied für Glied, sondern aus einem einzigen Klumpen. Onkelos sagt „gezogen“. Die Zunz-Bibel hat wieder „gediegen“, die Peschitta „gegossen“.
+- **„Er soll gemacht werden“** (te'asse, תֵּעָשֶׂה): Mitten in lauter „du sollst machen“ steht ein Nifal. Viele Handschriften schreiben die Form mit einem ungewöhnlichen Jod, תיעשה (HALOT). So las auch Raschi. Er bringt dazu den Midrasch: Mosche kam mit dem Leuchter nicht zurecht, da wurde er im Feuer *von selbst*. Grammatisch heißt der Nifal nur „werde gemacht“ und lässt offen, von wem. Zu den anderen Lesarten siehe unten.
+- **„In getriebener Arbeit“** (mikscha, מִקְשָׁה): Wie in Vers 18. Raschi erklärt: Nicht Glied für Glied, sondern aus einem einzigen Klumpen. Onkelos sagt „gezogen“. Die Peschitta hat wieder „gegossen“.
 - **Wo endet der Satz?** „Fuß und Schaft“ können zum Ersten gehören: „getrieben werde der Leuchter gemacht, sein Fuß und sein Schaft“. So trennen die Lesezeichen des hebräischen Textes. Oder sie gehören schon zum Zweiten: „Fuß, Schaft, Kelche … sollen *aus ihm* sein“.
-- **Übersetzungen:** Trennung nach „Schaft“: Hirsch, Buber-Rosenzweig. Alle fünf Teile „aus ihm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Trennung nach „Schaft“: Hirsch, Buber-Rosenzweig, Alter. Alle fünf Teile „aus ihm“: Propp, NJPS.
 
-Schlagworte: Leuchter · Schreibung · Satzbau
+**Für Profis**
+
+- **Wer macht den Leuchter?**
+  - *Lesarten:* „Er *werde gemacht*“ liest der hebräische Text, manche Handschriften mit einem zusätzlichen Jod (תיעשה). „*Du* sollst machen“ haben der Samaritaner (תעשה את), die Septuaginta (ποιήσεις), die Peschitta und sehr viele hebräische Handschriften.
+  - *Wie kam es dazu?* Ohne Vokale sieht beides gleich aus: תעשה. Den Unterschied trug zuerst nur die mündliche Lesung. Der Samaritaner legte ihn mit dem Objektzeichen fest, andere mit dem Jod.
+  - *Urteil:* Propp hält beides für möglich und folgt dem hebräischen Text, weil das Passiv die seltenere Form ist. **An dieser einen Form hängt der Midrasch, dass der Leuchter von selbst entstand.**
+
+Schlagworte: Leuchter · Schreibung · Satzbau · Textvarianten
 
 ## Exodus 25,32
 
@@ -401,6 +453,15 @@ Schlagworte: Leuchter · Schreibung · Satzbau
 
 - **Ein Kelch oder drei Dinge?** Cassuto und Luzzatto verstehen „Knauf und Blüte“ als Beschreibung des Kelchs: Blütenboden und Blütenblätter der Mandel. Raschi zählt zu Vers 35 einzeln und kommt auf 22 Kelche. **Davon hängt ab, wie viele Verzierungen ein Arm trägt.**
 
+**Für Profis**
+
+- **Ein Satz, der ausfiel**
+  - *Lesarten:* Der hebräische Text sagt fast wörtlich zweimal: „Drei mandelförmige Kelche an dem einen Rohr, Knauf und Blüte.“ In der Septuaginta steht der Satz nur einmal (τρεῖς κρατῆρες).
+  - *Wie kam es dazu?* Der Schreiber oder Übersetzer sprang von einem „drei“ zum nächsten. Vielleicht kürzte er auch, weil ihm die Wiederholung unnötig schien.
+  - *Urteil:* Propp hält den längeren Text für ursprünglich. Die Wiederholung hat einen Zweck: Sie bildet ab, dass der Leuchter auf beiden Seiten gleich ist. Hier ist die kürzere Lesart also nicht die ältere.
+
+Schlagworte: Textvarianten
+
 ## Exodus 25,34
 
 **Für Anfänger**
@@ -410,9 +471,8 @@ Schlagworte: Leuchter · Schreibung · Satzbau
 **Für Fortgeschrittene**
 
 - **Wozu gehört „mandelförmig“?** (meschukkadim, מְשֻׁקָּדִים) Zu den Kelchen davor oder zu den Knäufen und Blüten danach? Raschi zur Stelle verweist auf den Talmud: Dies ist einer von fünf Versen, deren Satzbau unentschieden bleibt (Joma 52). Die Lesezeichen des hebräischen Textes trennen nach „Kelche“ und ziehen das Wort zum Folgenden. Vers 33 spricht für die Kelche. **Davon hängt ab, welche Teile Mandelform haben.**
-- **Übersetzungen:** Mandelförmige *Kelche*: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Mandelförmige *Knöpfe und Blumen*: Mendelssohn.
 
-Schlagworte: Satzbau · Übersetzungsfrage
+Schlagworte: Satzbau
 
 ## Exodus 25,35
 
@@ -444,7 +504,7 @@ Schlagworte: Satzbau · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Anzünden“ oder „aufsetzen“?** (we-he'ela, וְהֶעֱלָה) Hifil von „hinaufgehen“ (עלה), wörtlich „man lasse hinaufgehen“. Luzzatto: weil die *Flamme* steigt. HALOT dagegen: die *Lampen* hoch anbringen. Dasselbe Verb steht in 27,20.
-- **Übersetzungen:** „Anzünden“: Targum Onkelos, Mendelssohn, Hirsch. Aufsetzen oder „aufstecken“: Zunz-Bibel, Philippson, Goldschmidt. „Höhen“: Buber-Rosenzweig.
+- **Übersetzungen:** „Anzünden“: Targum Onkelos, Hirsch. Aufsetzen: Septuaginta (ἐπιθήσεις), Alter, NJPS. „Höhen“, wörtlich: Buber-Rosenzweig, ähnlich Propp. Propp versteht darunter das Anzünden, denn für „aufsetzen“ hätte man ein anderes Verb erwartet.
 - **„Zu seiner Vorderseite hin“** (al ewer paneha, עַל־עֵבֶר פָּנֶיהָ): Raschi zur Stelle: Die sechs äußeren Lampen sind der mittleren zugewandt. Raschbam: Alle sieben leuchten zum Tisch gegenüber.
 
 Schlagworte: Licht · Übersetzungsfrage

@@ -31,7 +31,7 @@ Schlagworte: Masora · Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **Ein nachgestelltes Objekt:** Erst heißt es „bringe *sie* im Korb“. Dann folgen „und den Stier und die zwei Widder“. Die Tiere hängen also noch vom selben Verb ab, liegen aber natürlich nicht im Korb. So verstehen es auch die Übersetzer („auch“, „nebst“, „mit“).
+- **Ein nachgestelltes Objekt:** Erst heißt es „bringe *sie* im Korb“. Dann folgen „und den Stier und die zwei Widder“. Die Tiere hängen also noch vom selben Verb ab, liegen aber natürlich nicht im Korb. So verstehen es auch die Übersetzer („auch“, „mit“).
 
 ## Exodus 29,4
 
@@ -66,7 +66,7 @@ Schlagworte: Wortbildung · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Kranz“ oder „Weihe“?** *Neser* heißt anderswo die Krone des Königs (2 Samuel 1,10). In Numeri 6 ist es das Haar des Nasiräers, das Zeichen seiner Weihe. HALOT nennt als Grundsinn des Verbs „sich vom Gewöhnlichen absondern“.
-- **Übersetzungen:** „Krone“ oder „Diadem“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Weihmal“: Buber-Rosenzweig.
+- **Übersetzungen:** „Krone“ oder „Diadem“: Targum Onkelos, Hirsch, Alter, Propp, die NJPS. „Weihmal“: Buber-Rosenzweig. „Das heilige Blatt“ (τὸ πέταλον τὸ ἁγίασμα), also gleich das Stirnblatt aus 28,36: Septuaginta.
 
 Schlagworte: Übersetzungsfrage
 
@@ -103,7 +103,7 @@ Schlagworte: Masora
 
 - **„Zur ewigen Satzung“** (le-chukkat olam, לְחֻקַּת עוֹלָם): Raschi bezieht den Satz auf die ganze Einsetzung: Durch sie gehört ihnen das Priestertum für immer.
 - **„So füllst du die Hand“** (u-milleta, וּמִלֵּאתָ): Zur Wendung siehe 28,41. Offen ist, ob der Satz einen neuen Schritt nennt oder das Bisherige zusammenfasst. Raschi: „*durch* diese Dinge“.
-- **Übersetzungen:** Zusammenfassung („so“, „dadurch“, „also“, „damit“): Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Eigener Auftrag: Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** Zusammenfassung: Hirsch („damit“). Eigener Auftrag: Buber-Rosenzweig, Propp, NJPS („dann“). Propps Grund: Kleider allein machen noch keinen Priester. Der Satz leitet zu den Opfern über, die jetzt folgen.
 
 Schlagworte: Redewendung
 
@@ -130,7 +130,7 @@ Schlagworte: Satzbau
 
 **Für Anfänger**
 
-- **„*Vom* Blut“** (mi-dam, מִדַּם): *Min* nennt einen Teil. Am Schluss folgt „das ganze Blut“ (kol ha-dam, כָּל־הַדָּם). Gemeint ist der ganze Rest, sagt Raschi. So ergänzen auch Mendelssohn und Philippson.
+- **„*Vom* Blut“** (mi-dam, מִדַּם): *Min* nennt einen Teil. Am Schluss folgt „das ganze Blut“ (kol ha-dam, כָּל־הַדָּם). Gemeint ist der ganze Rest, sagt Raschi. Das ergänzt auch die Septuaginta (λοιπόν, „übrig“).
 
 **Für Fortgeschrittene**
 
@@ -145,8 +145,8 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Das Wort gibt es nur in Opfertexten, elfmal. HALOT und Sarna denken an den Leberlappen, den die Mischna „Finger der Leber“ nennt. Er steht bei Schaf, Ziege und Rind vor, beim Menschen nicht. Die älteren Übersetzer dachten an eine Haut.
-- **Übersetzungen:** „Netz“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Zwerchfell“: Hirsch. „Das Überhangende“, nach der Wurzel: Buber-Rosenzweig.
+- **„Joteret“ an der Leber** (ha-joteret al ha-kawed, הַיֹּתֶרֶת עַל־הַכָּבֵד): Von „übrig sein“ (יתר), „das Überstehende“. Das Wort gibt es nur in Opfertexten, elfmal. HALOT und Sarna denken an den Leberlappen, den die Mischna „Finger der Leber“ nennt. Er steht bei Schaf, Ziege und Rind vor, beim Menschen nicht.
+- **Übersetzungen:** Leberlappen: Septuaginta (τὸν λοβόν), Alter. „Zwerchfell“: Hirsch. Etwas Überstehendes, nach der Wurzel: Buber-Rosenzweig („das Überhangende“), Propp („Auswuchs“), NJPS.
 - **„*Auf* der Leber“:** In Vers 22 heißt es „die Joteret *der* Leber“. Raschi hört im „auf“ etwas Zusätzliches: Man nimmt auch ein Stück der Leber selbst mit.
 
 Schlagworte: Opfer · Übersetzungsfrage
@@ -161,7 +161,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Ein *chattat* ist er“** (chattat hu, חַטָּאת הוּא): *Chattat* heißt „Sünde“ und auch das Opfer dagegen. Das Opfer heißt also nach dem, was es beseitigt. Nach Daʿat Mikra dient es auch bei bloßer Unreinheit, ohne Schuld. Milgrom sagt deshalb „Reinigungsopfer“. „Er“ (hu) meint den Stier. Der samaritanische Text hat „sie“ und richtet sich nach dem weiblichen Wort *chattat*.
-- **Übersetzungen:** „Sündopfer“: Mendelssohn, Philippson, Goldschmidt. Von der Sühne her: Zunz-Bibel („Sühnopfer“). Als *Entfernen* der Sünde: Hirsch („Entsündigungsopfer“), Buber-Rosenzweig („Entsündung“).
+- **Übersetzungen:** „Sündopfer“: Propp, NJPS. Propp kennt Milgroms Einwand. Er bleibt trotzdem dabei, weil *chattat* fast immer einfach „Sünde“ heißt. Als *Entfernen* der Sünde: Hirsch („Entsündigungsopfer“), Buber-Rosenzweig („Entsündung“).
 
 Schlagworte: Opfer · Übersetzungsfrage
 
@@ -194,7 +194,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Zu* seinen Stücken“** (al netachaw, עַל־נְתָחָיו): *Al* heißt oft „auf“, hier „zu, samt“. Raschi: „zusätzlich zu den übrigen Stücken“. Nur Philippson bleibt bei „auf“.
+- **„*Zu* seinen Stücken“** (al netachaw, עַל־נְתָחָיו): *Al* heißt oft „auf“, hier „zu, samt“. Raschi: „zusätzlich zu den übrigen Stücken“. Alter bleibt bei „auf“.
 
 ## Exodus 29,18
 
@@ -206,7 +206,8 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 - **„Ein beruhigender Duft“** (reach nichoach, רֵיחַ נִיחוֹחַ): *Nichoach* kommt von „ruhen“ (נוח). HALOT versteht „Beschwichtigung“. Zuerst steht der Ausdruck nach der Flut in Genesis 8,21. Raschi zur Stelle deutet: „Es ist mir eine Beruhigung, dass ich geboten habe und mein Wille geschah.“ Sarna sieht eine feste Wendung für „Gott nimmt an“.
 - **„Ische“** (אִשֶּׁה): Raschi hört *esch*, „Feuer“, ebenso HALOT. Propp und andere denken an ein Wort für „Gabe“. Ihr Grund: In Levitikus 24,9 heißt auch das Schaubrot so, das gegessen wird. **Davon hängt ab, ob der Name die Verbrennung meint oder das Geschenk.**
-- **Übersetzungen zu *ische*:** „Feueropfer“: Zunz-Bibel, Philippson, Goldschmidt. „Brandopfer“: Mendelssohn. *Feuer* und *Gabe* zugleich: Hirsch („Feuergabe“), Buber-Rosenzweig („Feuerspende“). Nur „Opfergabe“, ohne Feuer: Targum Onkelos.
+- **Übersetzungen:** *Ische* mit *Feuer*: Alter und die NJPS („Feueropfer“). *Feuer* und *Gabe* zugleich: Hirsch („Feuergabe“), Buber-Rosenzweig („Feuerspende“). Nur „Gabe“, ohne Feuer: Targum Onkelos, Propp.
+- **Übersetzungen:** *Ola* vom Aufsteigen her: Hirsch („Emporopfer“), Buber-Rosenzweig („Darhöhung“), Propp („Aufstiegsopfer“). Vom Verbrennen her: Alter, NJPS.
 
 Schlagworte: Opfer · Übersetzungsfrage
 
@@ -226,10 +227,17 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Tenuch“ am Ohr** (tenuch osen, תְּנוּךְ אֹזֶן): Die Herkunft ist unklar. Das Wort steht nur in Levitikus und hier, immer mit „Ohr“. Raschi erklärt es als den Knorpel in der Mitte. HALOT entscheidet sich mit der Septuaginta für das Ohrläppchen (λοβόν).
-- **Übersetzungen:** „Knorpel“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Ohrläppchen“ oder „Ohrlappen“: Goldschmidt, Buber-Rosenzweig. „Das *Obere* des Ohrs“: Targum Onkelos.
-- **Ohr, Hand, Fuß bei wem?** Bei Aharon nennt der Vers nur das Ohr. „Ihre Hand“ und „ihr Fuß“ schließen ihn aber ein. Die Septuaginta sagt es für ihn eigens. So berichtet es auch Levitikus 8,23.
+- **Übersetzungen:** „Knorpel“: Hirsch. „Ohrläppchen“ oder „Ohrlappen“: Buber-Rosenzweig, Alter, Propp, der es ausdrücklich geraten nennt. Der Rand des Ohrs: NJPS. „Das *Obere* des Ohrs“: Targum Onkelos.
+- **Ohr, Hand, Fuß bei wem?** Bei Aharon nennt der Vers nur das Ohr. „Ihre Hand“ und „ihr Fuß“ schließen ihn aber ein. Die Septuaginta sagt es für ihn eigens (siehe unten).
 
-Schlagworte: Seltenes Wort · Körper
+**Für Profis**
+
+- **Bekam Aharon auch Blut an Hand und Fuß?**
+  - *Lesarten:* Im hebräischen Text wird bei Aharon nur das Ohr genannt. Die Septuaginta zählt auch bei ihm die rechte Hand und den rechten Fuß auf (καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς τοῦ δεξιοῦ). Erst danach kommen die Söhne.
+  - *Wie kam es dazu?* In einer Reihe so ähnlicher Glieder springt das Auge leicht. Die Septuaginta kann den Vers aber auch nach Levitikus 8,23 ergänzt haben. Dort steht alles für Aharon einzeln.
+  - *Urteil:* Propp schwankt. Der längere Text wirkt auf ihn ursprünglich. Weil die Septuaginta dieses Kapitel aber immer wieder an Levitikus 8 angleicht, hält er eine Ergänzung für mindestens so wahrscheinlich.
+
+Schlagworte: Seltenes Wort · Körper · Textvarianten
 
 ## Exodus 29,21
 
@@ -241,7 +249,14 @@ Schlagworte: Seltenes Wort · Körper
 
 - **„Und er wird heilig sein“** (we-kadasch, וְקָדַשׁ): Hier steht der einfache Stamm. Er nennt den *Zustand*. Der Piel „heilig machen“ in Vers 1 nennt die *Handlung*. Waltke zeigt den Unterschied an diesem Vers (S. 401).
 - **Einzahl für viele:** Das Verb richtet sich nach „er“, erst dann folgen Kleider, Söhne und deren Kleider. Kleider und Menschen werden auf dieselbe Weise heilig.
-- **Andere Reihenfolge:** Der samaritanische Text bringt diesen Vers erst nach Vers 28. Das passt zu Levitikus 8,30, wo Mosche erst nach den Opferstücken spritzt.
+- **Andere Reihenfolge:** Der samaritanische Text bringt diesen Vers erst nach Vers 28. Mehr dazu unten.
+
+**Für Profis**
+
+- **Ein Vers wandert**
+  - *Lesarten:* Im hebräischen Text wird gleich nach dem Schlachten des Widders gespritzt. Beim Samaritaner steht der Vers erst nach Vers 28. In einer Rolle aus Qumran (4QpaleoExodᵐ) folgt auf Vers 20 sofort Vers 22, also stand er wohl auch dort später.
+  - *Wie kam es dazu?* Vers 21 und Vers 22 beginnen beide mit „und du sollst nehmen“ (ולקחת). Einer konnte also ausfallen und später nachgetragen werden. Die neue Stelle passt aber genau zu Levitikus 8,30. Dort spritzt Mosche erst, nachdem die Opferstücke verbrannt sind.
+  - *Urteil:* Propp hält die Umstellung eher für Absicht: Auftrag und Ausführung sollten übereinstimmen.
 
 Schlagworte: Verbstämme · Textvarianten
 
@@ -255,7 +270,7 @@ Schlagworte: Verbstämme · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Widder der *milluim*“** (el milluim, אֵיל מִלֻּאִים): Von „füllen“ (מלא). Der Name ist aus der Wendung „die Hand füllen“ gebildet: das „Füllen“, die Einsetzung ins Amt. In 25,7 bezeichnet dasselbe Wort den Steinbesatz, der seine Fassung füllt. Raschi hört außerdem „vollständig“ und stellt den Widder zu den *schelamim*, den Friedensopfern. Denn auch hier bekommen Altar, Priester und Eigentümer ihren Teil.
-- **Übersetzungen:** „Einsetzung“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Bevollmächtigung“: Hirsch. „Darfüllung“, nach der Wurzel: Buber-Rosenzweig.
+- **Übersetzungen:** „Einsetzung“: Alter, NJPS. „Bevollmächtigung“: Hirsch. Nach der Wurzel: Buber-Rosenzweig („Darfüllung“), Propp („Füllung“).
 - **„Denn“** (ki, כִּי): Der Schlusssatz begründet eine Ausnahme. Sonst kommt der Schenkel nicht auf den Altar. Raschi bemerkt, dass es nur hier geschieht.
 
 Schlagworte: Redewendung · Opfer
@@ -280,7 +295,7 @@ Schlagworte: Redewendung · Opfer
 **Für Fortgeschrittene**
 
 - **„Schwinge sie als *tenufa*“** (we-henafta … tenufa, וְהֵנַפְתָּ … תְּנוּפָה): Hifil und Nomen von נוף. Das Verb meint sonst das Schwingen eines Werkzeugs, so in 20,22 und Deuteronomium 23,26. Raschi beschreibt nach dem Talmud eine Bewegung hin und her, hinauf und hinab. Milgrom versteht dagegen „emporheben“, nach einer arabischen Wurzel „hoch sein“. HALOT neigt dazu. Sarna gibt zu bedenken: Beim Schwenken wäre der Stapel leicht heruntergefallen. In 35,22 ist *tenufa* einfach eine Gabe an Gott, und zwar aus Gold. **Davon hängt ab, ob Mosche die Gaben vor Gott bewegt oder ihm hinhebt.**
-- **Übersetzungen:** *Schwingen*: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. *Wenden*: Mendelssohn, Philippson, Hirsch. *Emporheben*: Targum Onkelos. *Absondern*: Peschitta.
+- **Übersetzungen:** *Schwingen*: Buber-Rosenzweig. *Wenden*: Hirsch. *Emporheben*: Targum Onkelos, Alter, NJPS, Propp, der Milgrom folgt. *Absondern*: Septuaginta (ἀφοριεῖς), Peschitta.
 - **Wer bewegt?** „Du“, also Mosche, obwohl die Stücke auf fremden Händen liegen. Raschi: Der Priester legt seine Hand unter die Hand des Eigentümers. Hier ist Mosche der Priester.
 
 Schlagworte: Opfer · Übersetzungsfrage
@@ -294,7 +309,7 @@ Schlagworte: Opfer · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Auf das Ganzopfer“** (al ha-ola, עַל־הָעֹלָה): Raschi meint den ersten Widder, der schon auf dem Altar liegt.
-- **Übersetzungen:** „*Über*“: Zunz-Bibel, Philippson, Goldschmidt. „*Nach*“: Mendelssohn. „*Zu*“: Hirsch. „*Neben*“: Buber-Rosenzweig.
+- **Übersetzungen:** „*Zu*“ oder „zusätzlich zu“: Hirsch, Propp, ähnlich Alter und die NJPS. „*Neben*“: Buber-Rosenzweig.
 
 ## Exodus 29,26
 
@@ -305,19 +320,19 @@ Schlagworte: Opfer · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Der für Aharon ist“** (ascher le-Aharon, אֲשֶׁר לְאַהֲרֹן): Der Relativsatz gehört wohl zum Widder. Nur Mendelssohn bezieht ihn auf die Brust. Dann stünde er im Widerspruch zu „dir zum Anteil“. Mosche bekommt das Stück, weil er hier den Dienst des Priesters tut.
+- **„Der für Aharon ist“** (ascher le-Aharon, אֲשֶׁר לְאַהֲרֹן): Der Relativsatz gehört wohl zum Widder. Mosche bekommt das Stück, weil er hier den Dienst des Priesters tut.
 
 ## Exodus 29,27
 
 **Für Anfänger**
 
-- **Zwei Passive** (hunaf, הוּנַף; huram, הוּרָם): Hofal von „schwingen“ und „erheben“. Das erste gehört zur Brust, das zweite zum Schenkel. Philippson macht es deutlich: „wie jene gewendet und dieser erhoben worden“.
+- **Zwei Passive** (hunaf, הוּנַף; huram, הוּרָם): Hofal von „schwingen“ und „erheben“. Das erste gehört zur Brust, das zweite zum Schenkel. Propp bezieht dagegen beide Verben auf beide Stücke.
 
 **Für Fortgeschrittene**
 
 - **„Teruma“** (תְּרוּמָה): Von „hoch sein“ (רום), im Hifil „abheben, abgeben“. HALOT erwägt auch eine Herkunft von „schenken“. Raschi hört eine Bewegung auf und ab. Raschbam versteht beide Wörter, *tenufa* und *teruma*, als „Absonderung“.
 - **Für damals oder für immer?** Der Schenkel dieses Widders ist in Vers 25 verbrannt worden. Er kann also nicht mehr „geheiligt“ und gegessen werden. Raschi löst es so: „Heilige“ (we-kiddaschta, וְקִדַּשְׁתָּ) gilt für alle künftigen Friedensopfer. Dann erklärt „vom Widder der Einsetzung“ nur, woran man die beiden Stücke zuerst vollzogen hat. Ähnlich trennen Luzzattos Schüler Mainster und Propp. **Davon hängt ab, ob der Vers noch zur Feier gehört oder schon das bleibende Recht der Priester begründet.**
-- **Übersetzungen:** Bezug auf das eben Getane („dadurch“, „so“): Philippson, Hirsch, Buber-Rosenzweig. Neuer Auftrag: Mendelssohn, Zunz-Bibel, Goldschmidt.
+- **Übersetzungen:** Bezug auf das eben Getane („so“): Hirsch, Buber-Rosenzweig. Neuer Auftrag: Alter, NJPS, Propp. Er versteht ihn als Regel für alle künftigen Friedensopfer.
 
 Schlagworte: Satzbau · Opfer
 
@@ -330,7 +345,7 @@ Schlagworte: Satzbau · Opfer
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen zu *chok*:** *Anrecht* oder Gebühr: Mendelssohn, Hirsch, Goldschmidt, HALOT. *Festsetzung*: Zunz-Bibel, Philippson, Buber-Rosenzweig.
+- **Übersetzungen:** *Chok* als *Anrecht* oder Gebühr: Hirsch, NJPS, HALOT. Als *Festsetzung*: Buber-Rosenzweig, Alter, Propp. Propp und Alter hören das andere jeweils mit.
 - **Ein männliches „er“** (hu, הוּא): *Teruma* ist weiblich, man erwartet „sie“. Das Fürwort fasst wohl Brust und Schenkel als „dies“ zusammen. Raschi umschreibt genau so: „diese Brust und dieser Schenkel“.
 - **Dreimal *teruma*:** Die Gabe geht „von den Söhnen Jisraels“ aus und „an den EWIGEN“. Sie gilt also zuerst Gott, auch wenn die Priester sie bekommen.
 
@@ -343,7 +358,7 @@ Schlagworte: Satzbau · Opfer
 
 **Für Fortgeschrittene**
 
-- **„Um sie zu salben“** (le-moschcha, לְמָשְׁחָה): Eine seltene Form des Infinitivs mit weiblicher Endung (Gesenius § 45d, Joüon S. 135). In Numeri 18,8 steht dieselbe Form und meint dort eher „Anteil, Vorrecht“. Raschi und Raschbam hören auch hier „Würde“: Durch die Kleider werden die Söhne *groß*. Das passt zu einem Hohepriester, der das Amt durch die Kleider erhält. Die sechs deutschen Übersetzungen bleiben beim Salben.
+- **„Um sie zu salben“** (le-moschcha, לְמָשְׁחָה): Eine seltene Form des Infinitivs mit weiblicher Endung (Gesenius § 45d, Joüon S. 135). In Numeri 18,8 steht dieselbe Form und meint dort eher „Anteil, Vorrecht“. Raschi und Raschbam hören auch hier „Würde“: Durch die Kleider werden die Söhne *groß*. Das passt zu einem Hohepriester, der das Amt durch die Kleider erhält. Hirsch, Buber-Rosenzweig, Alter, Propp und die NJPS bleiben beim Salben.
 - **„Seine Söhne nach ihm“:** Gemeint ist jeweils nur einer, der nächste Hohepriester. Das zeigt Vers 30. Zum ersten Mal geschieht es in Numeri 20,28 mit Elasar.
 
 Schlagworte: Seltene Formen
@@ -357,7 +372,7 @@ Schlagworte: Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Er zieht sie an“** (jilbascham, יִלְבָּשָׁם): Vor der Endung „sie“ steht ein a. Beim Imperfekt erwartet man ein e (Gesenius § 60d, Joüon S. 163).
-- **„Der Priester an seiner Stelle, von seinen Söhnen“** (ha-kohen, הַכֹּהֵן): *Kohen* ist hier fast ein Verb: „der von seinen Söhnen an seiner Stelle Priester *wird*“. So übersetzen Zunz-Bibel, Philippson, Hirsch und Goldschmidt. Raschi beruft sich dafür auf das Vortragszeichen, das den Satz an dieser Stelle gliedert.
+- **„Der Priester an seiner Stelle, von seinen Söhnen“** (ha-kohen, הַכֹּהֵן): *Kohen* ist hier fast ein Verb: „der von seinen Söhnen an seiner Stelle Priester *wird*“. So übersetzen Hirsch, Buber-Rosenzweig („priestert“) und die NJPS. Raschi beruft sich dafür auf das Vortragszeichen, das den Satz an dieser Stelle gliedert.
 
 Schlagworte: Seltene Formen
 
@@ -388,8 +403,8 @@ Schlagworte: Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Durch die gesühnt wurde“** (ascher kuppar bahem, אֲשֶׁר כֻּפַּר בָּהֶם): Pual von „sühnen“ (כפר), ohne Subjekt: „es wurde gesühnt“ (Joüon S. 433). *Ascher* kann sich auf „sie“ als Objekt beziehen: Sie essen *die Dinge*, durch die gesühnt wurde. Es kann auch das Subjekt sein: Es essen *die Menschen*, für die dadurch gesühnt wurde. Raschi versteht „sie“ als Aharon und seine Söhne, „denn sie sind die Eigentümer“.
-- **Übersetzungen:** Die *Dinge*: Philippson, Hirsch, Goldschmidt. Die *Menschen*: Targum Onkelos, Mendelssohn, Buber-Rosenzweig. **Davon hängt ab, ob der Satz das Essen beschreibt oder die Berechtigten.**
-- **„Sühnen“** (kipper, von כפר): Die Grundbedeutung ist umstritten. HALOT nennt „bedecken“ und „abwischen“. Buber-Rosenzweig bleiben bei „bedecken“.
+- **Übersetzungen:** Die *Dinge*: Hirsch, Propp. Die *Menschen*: Targum Onkelos, Buber-Rosenzweig, Alter, NJPS. **Davon hängt ab, ob der Satz das Essen beschreibt oder die Berechtigten.**
+- **„Sühnen“** (kipper, von כפר): Die Grundbedeutung ist umstritten. HALOT nennt „bedecken“ und „abwischen“. Buber-Rosenzweig bleiben bei „bedecken“. Propp sucht ein neues Wort (*Clearing*, etwa „Bereinigung“). Es soll Reinigen, Aufheben und Versöhnen zugleich ausdrücken.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -425,10 +440,17 @@ Schlagworte: Klang · Seltene Formen
 **Für Fortgeschrittene**
 
 - **„*Al* ha-kippurim“** (עַל־הַכִּפֻּרִים): *Al* kann „außer, zusätzlich zu“ heißen. Dann kommt der Stier zu den übrigen Sühnopfern hinzu. Es kann auch „wegen, für“ heißen. Dann nennt es den Zweck. Raschi: „*für* die Sühne“, nämlich für den Altar. Er ergänzt: Von einem täglichen Opfer für den Altar war bisher nicht die Rede, darum steht dieser Vers. **Davon hängt ab, ob es ein zusätzlicher Stier ist oder nur sein Zweck genannt wird.**
-- **Übersetzungen:** Zusätzlich, „außer“ oder „noch zu“: Mendelssohn, Zunz-Bibel, Hirsch, Buber-Rosenzweig. Zweck, „*zur* Versöhnung“ oder „*zur* Sühnung“: Philippson, Goldschmidt.
+- **Übersetzungen:** Zusätzlich, „außer“ oder „noch zu“: Hirsch, Buber-Rosenzweig. Zweck, „*zur* Sühne“: NJPS. „*In Sachen* der Sühne“: Propp, denn er kennt keine andere Stelle, an der *al* einen Zweck angibt.
 - **Sühne für einen Altar?** (be-chapperecha alaw, בְּכַפֶּרְךָ עָלָיו) Hier zeigt sich, dass „sühnen“ nicht immer Schuld voraussetzt. Ein Altar sündigt nicht. Raschi umschreibt: „von allem Fremden und Abscheulichen“. Der Altar wird behandelt wie die Priester: entsündigt, gesalbt, geheiligt.
 
-Schlagworte: Verbstämme · Übersetzungsfrage
+**Für Profis**
+
+- **Sieben Stiere oder einer?**
+  - *Lesarten:* Der hebräische Text verlangt einen Stier „für den Tag“, also täglich (ליום על הכפרים). Die Septuaginta schreibt: „*Den* Stier der Sünde sollst du *am Tag der Reinigung* bereiten“ (τῇ ἡμέρᾳ τοῦ καθαρισμοῦ).
+  - *Wie kam es dazu?* Sie gibt das schwierige *al* nicht wieder und verbindet „Tag“ und „Sühne“ zu einem Ausdruck.
+  - *Urteil:* Propp hält das wohl für eine freie Wiedergabe. **Sie ändert aber die Zahl: Statt sieben Stieren in sieben Tagen ist anscheinend nur noch einer nötig.**
+
+Schlagworte: Verbstämme · Übersetzungsfrage · Textvarianten
 
 ## Exodus 29,37
 
@@ -440,7 +462,7 @@ Schlagworte: Verbstämme · Übersetzungsfrage
 
 - **„Alles, was“ oder „jeder, der“?** (kol ha-nogea, כָּל־הַנֹּגֵעַ) Das Partizip „der Berührende“ passt auf Dinge und auf Menschen.
 - **„Wird heilig“ oder „muss heilig sein“?** (jikdasch, יִקְדָּשׁ) Raschi: Der Altar macht heilig, was auf ihn kommt. Selbst ein untauglich gewordenes Opfer bleibt dann oben. Raschbam: Wer herantritt, muss sich *vorher* heiligen. Das Imperfekt erlaubt beides. **Davon hängt ab, ob der Satz eine Wirkung des Altars beschreibt oder eine Bedingung für den, der kommt.**
-- **Übersetzungen:** *Was* berührt: Mendelssohn, Philippson, Hirsch, Buber-Rosenzweig. *Wer* berührt: Zunz-Bibel. *Muss* oder soll heilig sein: Mendelssohn, Zunz-Bibel. *Wird* oder bleibt es: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** *Was* berührt: Hirsch, Buber-Rosenzweig, NJPS, ähnlich Propp. *Wer* berührt: Septuaginta (πᾶς ὁ ἁπτόμενος), Alter. Alle verstehen „*wird*“ oder „*bleibt* heilig“. Alter hält aber auch Raschbams „*muss* heilig sein“ für möglich.
 
 Schlagworte: Übersetzungsfrage · Steigerung
 
@@ -454,7 +476,16 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Fortgeschrittene**
 
 - **„Und dies“** (we-se, וְזֶה): Das Fürwort weist ohne Nomen voraus: „Dies ist es, was …“ (Joüon S. 498). Vers 1 begann ähnlich. Dort ging es um sieben Tage, hier um jeden Tag.
-- **„Tamid“** (תָּמִיד): Hier noch ein Umstandswort. In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Der samaritanische Text und die Septuaginta fügen hinzu: „ein beständiges Ganzopfer“ (κάρπωμα ἐνδελεχισμοῦ).
+- **„Tamid“** (תָּמִיד): Hier noch ein Umstandswort. In Daniel 12,11 ist *ha-tamid*, „das Beständige“, schon der Name dieses Opfers. Zu einem längeren Text siehe unten.
+
+**Für Profis**
+
+- **Zweimal „beständig“**
+  - *Lesarten:* Der hebräische Text endet mit „beständig“ (תמיד). Der Samaritaner fährt fort: „ein beständiges Ganzopfer“ (עלת תמיד). Die Septuaginta hat das auch (κάρπωμα ἐνδελεχισμοῦ) und nennt die Lämmer außerdem „fehlerlos“ (ἀμώμους).
+  - *Wie kam es dazu?* Mit dem Zusatz steht zweimal kurz nacheinander „beständig“. Das Auge springt leicht vom ersten zum zweiten, und die Worte dazwischen fallen weg. Umgekehrt stehen „fehlerlos“ und „beständiges Ganzopfer“ auch in Numeri 28,3 und können von dort kommen.
+  - *Urteil:* Offen. Propp hält die längere Fassung des Samaritaners für gut möglich. Dagegen spricht, dass der Samaritaner in diesem Kapitel auch sonst ergänzt und angleicht.
+
+Schlagworte: Textvarianten
 
 ## Exodus 29,39
 
@@ -465,7 +496,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** Wörtlich „zwischen den beiden Abenden“: Mendelssohn, Hirsch. „Gegen Abend“: Zunz-Bibel, Philippson. „Gegen Dämmerabend“: Goldschmidt. „Zwischen den Abendstunden“: Buber-Rosenzweig.
+- **Übersetzungen:** Wörtlich „zwischen den beiden Abenden“: Hirsch, Propp. „Zwischen den Abendstunden“: Buber-Rosenzweig. „In der Dämmerung“: Alter, NJPS. „Am Nachmittag“ (τὸ δειλινόν): Septuaginta.
 
 ## Exodus 29,40
 
@@ -488,10 +519,17 @@ Schlagworte: Übersetzungsfrage · Steigerung
 
 **Für Fortgeschrittene**
 
-- **Auf wen zeigt „ihr“?** (we-chi-niskah, וּכְנִסְכָּהּ; lah, לָּהּ) Beide Endungen sind weiblich. *Kewes*, „Lamm“, ist männlich. „Ihr Guss“ gehört also zur *mincha* des Morgens: „wie *deren* Guss“. Schwerer ist „mache *ihr*“. Zunz-Bibel, Philippson und Goldschmidt beziehen es auf das zweite Lamm, Hirsch und Buber-Rosenzweig auf die Gabe. Der samaritanische Text hat beide Male „ihm“ und meint damit das Lamm.
+- **Auf wen zeigt „ihr“?** (we-chi-niskah, וּכְנִסְכָּהּ; lah, לָּהּ) Beide Endungen sind weiblich. *Kewes*, „Lamm“, ist männlich. „Ihr Guss“ gehört also zur *mincha* des Morgens: „wie *deren* Guss“. Schwerer ist „mache *ihr*“. Hirsch und Buber-Rosenzweig beziehen es auf die Gabe. Luzzatto denkt an das Ganzopfer (ola), das in Vers 42 folgt. Auch dieses Wort ist weiblich. Der samaritanische Text hat beide Male „ihm“ (siehe unten).
 - **„Zum beruhigenden Duft“:** Raschi bezieht die Wendung hier auf die Mehlgabe, weil sie ganz verbrannt wird.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **Ein Buchstabe für „ihm“ und „ihr“**
+  - *Lesarten:* Der hebräische Text hat „*ihr* Guss“ und „mache *ihr*“ (וכנסכה, לה). Der Samaritaner hat „*sein* Guss“ und „mache *ihm*“ (וכנסכו, לו). „Sein“ hat auch die Septuaginta (τὴν σπονδὴν αὐτοῦ), das zweite Wort fehlt bei ihr.
+  - *Wie kam es dazu?* In alter Zeit schrieb man „ihm“ und „ihr“ beide mit He am Ende. Erst später setzte man für „ihm“ ein Waw. Wer den Text in die neue Schreibung übertrug, musste sich entscheiden.
+  - *Urteil:* Propp: In gewissem Sinn stimmt beides. Der hebräische Text bewahrt vielleicht die alte Schreibung, der Samaritaner die gemeinte Aussprache.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Exodus 29,42
 
@@ -502,10 +540,21 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„*Euch* … zu *dir*“** (lachem, לָכֶם; elecha, אֵלֶיךָ): Gott begegnet allen, aber er spricht mit Mosche. Der samaritanische Text gleicht an und hat beide Male „dir“, die Peschitta wohl beide Male „euch“.
+- **„*Euch* … zu *dir*“** (lachem, לָכֶם; elecha, אֵלֶיךָ): Gott begegnet allen, aber er spricht mit Mosche. Nicht alle Zeugen haben diesen Wechsel (siehe unten).
 - **„Wo“** (ascher … schamma, אֲשֶׁר … שָׁמָּה): Worauf bezieht es sich? Raschi nennt zwei Meinungen: auf den Altar, von dem aus Gott dann spräche, oder auf das Zelt. Für das zweite führt er 25,22 an, wo Gott von der Kapporet her spricht.
-- **Begegnen oder erkennen?** Die Septuaginta übersetzt: „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Sie las wohl אודע statt אועד, dieselben Buchstaben in anderer Folge.
-- **Übersetzungen:** „Zusammenkommen“: Philippson. „Begegnen“: Buber-Rosenzweig. Den *Termin* hören: Mendelssohn („zu bestimmten Zeiten“), Hirsch („zur Zusammenkunft bestimme“). „Sich verfügen“: Zunz-Bibel. „Sich einstellen“: Goldschmidt.
+- **Begegnen oder erkennen?** Die Septuaginta übersetzt: „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Warum, ist umstritten (siehe unten).
+- **Übersetzungen:** „Begegnen“ oder „treffen“: Buber-Rosenzweig, Alter, NJPS. Eine Verabredung: Hirsch („zur Zusammenkunft bestimme“). „Ich werde *anzutreffen* sein“: Propp.
+
+**Für Profis**
+
+- **„Euch“ oder „dir“?**
+  - *Lesarten:* „Ich begegne *euch*“ (לכם) hat der hebräische Text. „Ich begegne *dir*“ (σοι, לך) haben der Samaritaner und die Septuaginta. Die Peschitta hat wohl auch am Ende „mit euch“ statt „zu dir“.
+  - *Wie kam es dazu?* Der Vers beginnt mit „*eure* Geschlechter“ und endet mit „zu *dir*“. Irgendwo muss die Anrede wechseln. Die Zeugen setzen den Wechsel an verschiedene Stellen.
+  - *Urteil:* Offen. A. Ehrlich verteidigt „euch“: Mosche trifft Gott im Innern, das Volk trifft ihn hier im Hof. Propp findet auch „dir“ sinnvoll: Gott trifft Mosche, und das Volk fragt durch ihn (Vers 43).
+- **Begegnen oder erkannt werden?**
+  - *Lesarten:* Die Septuaginta hat „ich werde mich zu erkennen geben“ (γνωσθήσομαι) statt „ich werde begegnen“ (אועד).
+  - *Wie kam es dazu?* Vertauscht man zwei Buchstaben, wird aus אועד das Wort אודע, „ich werde erkannt“. Hatte die Septuaginta das vor sich, oder las sie absichtlich so? In den Versen 45 und 46 weicht sie ebenfalls aus. Dort lässt sich Gott „anrufen“ (ἐπικληθήσομαι), statt unter ihnen zu „wohnen“.
+  - *Urteil:* Propp: kein anderer Text, sondern ein bewusstes Spiel mit den Buchstaben. Dass Menschen Gott auf der Erde treffen, war den Übersetzern unangenehm.
 
 Schlagworte: Namen · Textvarianten
 
@@ -519,8 +568,19 @@ Schlagworte: Namen · Textvarianten
 **Für Fortgeschrittene**
 
 - **Was wird geheiligt?** (we-nikdasch, וְנִקְדַּשׁ) Nifal, „es wird geheiligt“ oder „erweist sich als heilig“. Ein Subjekt fehlt. Raschi ergänzt „die Wohnung“. Propp denkt an den Altar und verweist auf Levitikus 9,24, wo Feuer von Gott das Opfer verzehrt. Auch Raschbam erklärt den Vers von diesem Tag her. Targum Onkelos hat die erste Person: „*Ich* werde geheiligt“. Einen Midrasch führt Raschi an: Lies „durch meine *Geehrten*“. Dann deutet der Vers den Tod von Nadaw und Awihu an (Levitikus 10,3). **Davon hängt ab, ob ein Ort heilig wird oder Gott selbst sich als heilig zeigt.**
-- **Übersetzungen:** „Das Gezelt“: Mendelssohn. Nur „es“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
-- **„Ich lasse mich suchen“:** Der samaritanische Text hat statt „begegnen“ ein anderes Verb, von „suchen, befragen“ (דרשׁ).
+- **Übersetzungen:** Nur „es“: Hirsch, Buber-Rosenzweig, Alter, NJPS. „Es“ oder „man“: Propp, der die Unklarheit stehen lässt.
+- **„Ich lasse mich suchen“:** So steht es im samaritanischen Text statt „ich werde begegnen“ (siehe unten).
+
+**Für Profis**
+
+- **Begegnen oder sich befragen lassen?**
+  - *Lesarten:* Der hebräische Text wiederholt das Verb aus Vers 42: „ich werde begegnen“ (ונעדתי). Der Samaritaner hat „ich werde mich befragen lassen“ (ונדרשתי). Die Septuaginta weicht noch einmal ab, etwa „ich werde anordnen“ (τάξομαι).
+  - *Wie kam es dazu?* Eine Wiederholung schleicht sich leicht ein, wenn dasselbe Verb eben erst dastand. Der Samaritaner unterscheidet dagegen: Mosche *begegnet* Gott, das Volk *befragt* ihn. So geschieht es auch in 18,15.
+  - *Urteil:* Propp zieht den Samaritaner vor und übersetzt danach. Er räumt aber ein, dass der Samaritaner auch nach 18,15 geändert haben kann.
+- **„Es wird geheiligt“ oder „ich werde geheiligt“?**
+  - *Lesarten:* Im hebräischen Text fehlt das Subjekt (ונקדש). „*Ich* werde geheiligt“ haben die Septuaginta (ἁγιασθήσομαι), die Peschitta und Targum Onkelos.
+  - *Wie kam es dazu?* Das Verb davor steht in der ersten Person. In Levitikus 22,32 sagt Gott wirklich „ich werde geheiligt“ (ונקדשתי). Beides kann die Übersetzer geleitet haben.
+  - *Urteil:* Propp behält den hebräischen Text, gerade weil er schwieriger ist. Die Unklarheit könnte sogar gewollt sein.
 
 Schlagworte: Satzbau · Textvarianten
 
@@ -559,7 +619,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Um in ihrer Mitte zu wohnen“** (le-schochni we-tocham, לְשָׁכְנִי בְתוֹכָם): Infinitiv mit der Endung „ich“, wörtlich „zu meinem Wohnen“. Meist versteht man den Zweck: Gott führte sie heraus, *damit* er unter ihnen wohnt. So Raschbam ausdrücklich. Raschi sagt: „*in der Absicht*, unter ihnen zu wohnen“. Ehrlich und Propp verstehen das Mittel: Sie erkennen ihn, *indem* er unter ihnen wohnt. Das *le-* lässt beides zu. **Davon hängt ab, ob das Wohnen das Ziel des Auszugs ist oder der Weg zur Erkenntnis.**
-- **Übersetzungen:** Den Zweck („damit“, „auf daß“, „um“) nennen alle sechs: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“ (ἐπικληθῆναι αὐτοῖς).
+- **Übersetzungen:** Den Zweck („damit“, „um“) nennen Hirsch, Buber-Rosenzweig, Alter und die NJPS. Das Mittel nennt Propp: „*indem* ich unter ihnen zelte“. Die Septuaginta umgeht das Wohnen: „um von ihnen *angerufen* zu werden“ (ἐπικληθῆναι αὐτοῖς).
 - **Rahmen:** „Ich bin der EWIGE, ihr Gott“ steht am Anfang und am Ende des Verses. Mit „der ich sie herausgeführt habe“ klingt der erste Satz der Zehn Worte an (20,2). Cassuto und Alter weisen darauf hin.
 
 Schlagworte: Übersetzungsfrage · Gottesname

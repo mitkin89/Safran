@@ -14,7 +14,7 @@
 **Für Fortgeschrittene**
 
 - **„Monat“ oder „Neumond“?** (chodesch, חֹדֶשׁ) Das Wort gehört zu *chadasch*, „neu“, und kann beides heißen. Die erste Angabe lautet wörtlich „am Tag des ersten *chodesch*“. Heißt es „Monat“, so nennt sie nur den Monat, und den Tag nennt erst der Zusatz. Heißt es „Neumond“, so sagen beide Angaben dasselbe, einmal nach dem Mond und einmal nach der Zahl. **Davon hängt ab, ob der Vers den Tag einmal nennt oder zweimal.**
-- **Übersetzungen:** „Tag des ersten Monats“: Zunz-Bibel, Philippson, Goldschmidt. „Neumondstag“ oder „Mondneuung“: Hirsch, Buber-Rosenzweig. Mendelssohn fasst zusammen: „Am ersten Tage des ersten Monats“.
+- **Übersetzungen:** „Tag des ersten *Monats*“: Alter. „Neumond“ oder „Mondneuung“: Hirsch, Buber-Rosenzweig, Propp. Propp verweist auf Jecheskel 46,1: Dort heißt „Tag des *chodesch*“ der Neumondstag. Die NJPS fasst beide Angaben zusammen: „am ersten Tag des ersten Monats“.
 - **Derselbe Kalendertag:** In Genesis 8,13 ist am ersten Tag des ersten Monats die Erde nach der Flut wieder frei vom Wasser.
 - **„*Die* Wohnung“** (et mischkan, אֶת מִשְׁכַּן): Das Objektzeichen steht, obwohl kein Artikel da ist. *Ohel moed* gilt als Eigenname und ist darum schon bestimmt (Joüon S. 415).
 
@@ -28,7 +28,15 @@ Schlagworte: Kalender · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Über“ oder „vor“ die Lade?** (al, עַל) Der Vorhang liegt nicht auf der Lade, er hängt davor. *Al* beschreibt hier den Schutz, nicht die Lage. Der samaritanische Text hat statt *parochet* das Wort *kapporet*, und die liegt wirklich darauf. Vers 21 bestätigt aber den Vorhang. Darauf weist Cassuto hin.
+- **„Über“ oder „vor“ die Lade?** (al, עַל) Der Vorhang liegt nicht auf der Lade, er hängt davor. *Al* beschreibt hier den Schutz, nicht die Lage. Der samaritanische Text hat hier ein anderes Wort (siehe unten).
+- **Übersetzungen:** „*Über*“ die Lade: Hirsch, Buber-Rosenzweig. „*Vor*“ der Lade: Propp. Die Lade *mit* dem Vorhang abschirmen: Alter, die NJPS.
+
+**Für Profis**
+
+- **Vorhang oder Deckplatte?**
+  - *Lesarten:* „Vorhang“ (*parochet*, פרכת) haben der hebräische Text, die Septuaginta (καταπετάσματι) und die Peschitta. Der Samaritaner und einige hebräische Handschriften lesen „Deckplatte“ (*kapporet*, כפרת).
+  - *Wie kam es dazu?* Beide Wörter bestehen aus denselben vier Buchstaben, nur die ersten drei stehen in anderer Folge. Auch der Sinn verführt: Die Deckplatte liegt wirklich *auf* der Lade, und das Verb „schirmen“ steht in 25,20 bei den Kruwim auf ihr.
+  - *Urteil:* Cassuto und Propp entscheiden sich für den Vorhang, denn in Vers 21 ist er es, der abschirmt. Propp erwägt nebenbei, ob einst beide Wörter dastanden und jeder Zeuge eines verlor.
 
 Schlagworte: Textvarianten
 
@@ -40,7 +48,8 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Lass seine Lampen hinaufsteigen“** (we-ha'aleta, וְהַעֲלֵיתָ): Hifil von עלה. Wieder stehen „anzünden“ (Targum Onkelos, Mendelssohn, Hirsch) und „aufsetzen“ (Zunz-Bibel, Philippson, Goldschmidt) nebeneinander, wie in 25,37.
+- **„Lass seine Lampen hinaufsteigen“** (we-ha'aleta, וְהַעֲלֵיתָ): Hifil von עלה. Zündet man sie an, oder setzt man sie auf? Die Frage ist in 25,37 erklärt.
+- **Übersetzungen:** „Anzünden“: Targum Onkelos, Hirsch, Alter, die NJPS. Wörtlich „höhen“ oder „heben“: Buber-Rosenzweig, Propp. Propp bemerkt: Ist „anzünden“ gemeint, so ist es vielleicht Abend, denn in 27,21 brennen die Lampen vom Abend an.
 
 ## Exodus 40,5
 
@@ -129,7 +138,7 @@ Schlagworte: Textvarianten
 **Für Anfänger**
 
 - **„Wurde aufgerichtet“** (hukam, הוּקַם): Hofal, das Passiv zum Hifil „aufrichten“ in Vers 2. Der Vers nennt kein „von wem“.
-- **„Im zweiten Jahr“** (ba-schana ha-schenit, בַּשָּׁנָה הַשֵּׁנִית): Gezählt wird ab dem Auszug. Der samaritanische Text und die Septuaginta sagen es ausdrücklich: „nach ihrem Auszug aus Mizrajim“ (ἐκπορευομένων αὐτῶν ἐξ Αἰγύπτου).
+- **„Im zweiten Jahr“** (ba-schana ha-schenit, בַּשָּׁנָה הַשֵּׁנִית): Gezählt wird ab dem Auszug. Einige Zeugen sagen es ausdrücklich (siehe unten).
 
 **Für Fortgeschrittene**
 
@@ -137,7 +146,14 @@ Schlagworte: Textvarianten
 - **Wer richtet auf?** Vers 18 sagt: Mosche. Der Midrasch, den Raschi zu 39,33 anführt, hält sich an das Passiv: Niemand konnte die schweren Bretter heben. Mosche legte die Hand an, und die Wohnung stand von selbst auf. Grammatisch lässt das Passiv den Handelnden nur ungenannt.
 - **Masora:** Die Form steht dreimal im Tanach (Vatikan, hebr. Hs. 14): hier, in Jeremia 35,14 von einem Gebot, das *gehalten* wird, und in 2 Samuel 23,1 von David, der *hochgestellt* wurde.
 
-Schlagworte: Passiv · Kalender · Masora
+**Für Profis**
+
+- **Das zweite Jahr wovon?**
+  - *Lesarten:* „Im zweiten Jahr *nach ihrem Auszug aus Mizrajim*“ (ἐκπορευομένων αὐτῶν ἐξ Αἰγύπτου, לצאתם ממצרים) haben der Samaritaner, die Septuaginta und eine Rolle aus Qumran (4QExod-Levᶠ). Im hebräischen Text steht nur „im zweiten Jahr“.
+  - *Wie kam es dazu?* Wer den Vers las, fragte: das zweite Jahr seit wann? Die Antwort kam in den Text. Die Rolle zeigt, dass das schon auf Hebräisch geschah und nicht erst beim Übersetzen.
+  - *Urteil:* Propp nennt die Worte erklärend und lässt sie in seiner Übersetzung weg. Am Sinn ändern sie nichts.
+
+Schlagworte: Passiv · Kalender · Masora · Textvarianten
 
 ## Exodus 40,18
 
@@ -149,7 +165,14 @@ Schlagworte: Passiv · Kalender · Masora
 
 - **Verben im Kreis:** „Er richtete auf, gab, setzte, gab, richtete auf“ (wajakem, וַיָּקֶם; wajitten, וַיִּתֵּן; wajassem, וַיָּשֶׂם). Das erste Verb kehrt am Ende wieder, das zweite an vorletzter Stelle. Darauf achtet Daʿat Mikra. In der Mitte stehen die Bretter.
 
-Schlagworte: Aufbau
+**Für Profis**
+
+- **Haken neben den Brettern**
+  - *Lesarten:* In 4QExod-Levᶠ setzt Mosche „seine *Haken* und seine Bretter“ ein (את קרסיו ואת קרשיו). Alle anderen Zeugen kennen hier keine Haken.
+  - *Wie kam es dazu?* Die Wörter *kerasaw*, „seine Haken“, und *keraschaw*, „seine Bretter“, unterscheiden sich in einem einzigen Buchstaben. In 39,33 stehen sie nebeneinander. Ein Wort kann also leicht ausfallen und ebenso leicht doppelt geraten.
+  - *Urteil:* Umstritten. Cross hält die Haken für ursprünglich. Propp widerspricht: Die Haken verbinden die Teppiche und gehören nicht zum festen Gerüst aus Sockeln, Brettern und Riegeln. An dieser Stelle ergäben sie keinen Sinn.
+
+Schlagworte: Aufbau · Textvarianten
 
 ## Exodus 40,19
 
@@ -210,7 +233,7 @@ Schlagworte: Seltene Formen
 
 **Für Fortgeschrittene**
 
-- **Kein *et*:** „Die Lampen“ (ha-nerot, הַנֵּרֹת) sind bestimmt, trotzdem fehlt das Objektzeichen. Der samaritanische Text setzt es (siehe Karte „Das Objektzeichen et“). Mendelssohn übersetzt unbestimmt, „darauf *man* die Lichter anzündete“. Die anderen fünf deutschen Übersetzungen bleiben bei „er“, also Mosche.
+- **Kein *et*:** „Die Lampen“ (ha-nerot, הַנֵּרֹת) sind bestimmt, trotzdem fehlt das Objektzeichen. Der samaritanische Text setzt es (siehe Karte „Das Objektzeichen et“).
 
 ## Exodus 40,26
 
@@ -222,7 +245,7 @@ Schlagworte: Seltene Formen
 
 **Für Anfänger**
 
-- **„Er räucherte“** (wajakter, וַיַּקְטֵר): Hifil, mit dem Nomen *ketoret* aus derselben Wurzel. Nach dem Befehl in 30,7 soll *Aharon* räuchern. Hier steht nur „er“. Nach dem Zusammenhang ist es Mosche. Mendelssohn weicht aus: „*man* … räucherte“.
+- **„Er räucherte“** (wajakter, וַיַּקְטֵר): Hifil, mit dem Nomen *ketoret* aus derselben Wurzel. Nach dem Befehl in 30,7 soll *Aharon* räuchern. Hier steht nur „er“. Nach dem Zusammenhang ist es Mosche.
 
 ## Exodus 40,28
 
@@ -245,7 +268,7 @@ Schlagworte: Seltene Formen
 
 **Für Anfänger**
 
-- **„Zum Waschen“** (le-rochza, לְרָחְצָה): Der seltene Infinitiv mit der Endung *-a* aus 30,18. In Vers 7 fehlte er. Die Septuaginta hat die Verse 30 bis 32 nicht hier. Sie erzählt vom Becken schon dort, wo es hergestellt wird.
+- **„Zum Waschen“** (le-rochza, לְרָחְצָה): Der seltene Infinitiv mit der Endung *-a* aus 30,18. In Vers 7 fehlte er. Die Septuaginta (ihre Reihenfolge ist zu 36,8 erklärt) hat die Verse 30 bis 32 nicht hier. Sie erzählt vom Becken schon dort, wo es hergestellt wird.
 
 ## Exodus 40,31
 
@@ -256,6 +279,16 @@ Schlagworte: Seltene Formen
 **Für Fortgeschrittene**
 
 - **Auch Mosche:** 30,19 nannte nur Aharon und seine Söhne. Raschi zur Stelle: An diesem Tag waren alle im Priesterdienst gleich.
+- **Übersetzungen:** Einmal, „sie wuschen“: Hirsch, Alter. Immer wieder, „sie pflegten zu waschen“: Propp, die NJPS. Als Zweck des Beckens, „*daß* daraus badeten“: Buber-Rosenzweig.
+
+**Für Profis**
+
+- **Wuschen sie sich sofort?**
+  - *Lesarten:* „Und sie wuschen sich“, immer wieder (ורחצו), hat der hebräische Text. Der Samaritaner erzählt ein einmaliges Ereignis: „Und Mosche *wusch* …“ (וירחץ). Die Septuaginta nennt den Zweck: „*damit* sie sich waschen“ (ἵνα νίπτωνται). Bei ihr steht das schon in Kapitel 38.
+  - *Wie kam es dazu?* Ringsum stehen lauter Erzählformen: Er stellte, er gab, er richtete auf. Es lag nahe, auch dieses Verb anzugleichen.
+  - *Urteil:* Propp bleibt beim hebräischen Text. Die Priester können sich hier noch nicht gewaschen haben, denn ihre Weihe erzählt erst Levitikus 8, das Waschen dort Vers 6.
+
+Schlagworte: Textvarianten
 
 ## Exodus 40,32
 
@@ -266,7 +299,7 @@ Schlagworte: Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Sie wuschen sich“ oder „sie sollten sich waschen“?** (jirchazu, יִרְחָצוּ) Imperfekt. In der Vergangenheit kann es eine Gewohnheit beschreiben oder eine Pflicht.
-- **Übersetzungen:** Gewohnheit: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Pflicht: Hirsch („hatten … zu waschen“), Buber-Rosenzweig („baden sollten sie“).
+- **Übersetzungen:** Gewohnheit: Alter, Propp. Pflicht: Hirsch („hatten … zu waschen“), Buber-Rosenzweig („baden sollten sie“). Einfacher Bericht: die NJPS.
 - **Zum siebten Mal** seit Vers 19 steht hier „wie der EWIGE dem Mosche geboten hatte“. Auch in 39,1 bis 39,31 steht der Satz siebenmal.
 
 ## Exodus 40,33
@@ -290,8 +323,9 @@ Schlagworte: Schöpfung
 
 **Für Fortgeschrittene**
 
-- **„Voll sein“ oder „füllen“?** (male, מָלֵא) Das Kal heißt meist „voll sein“. Hier hat es ein Objekt, also „sie *füllte* die Wohnung“ (Waltke S. 366). Goldschmidt übersetzt in Vers 35 anders herum: „gefüllt war die Wohnung der Herrlichkeit“.
+- **„Voll sein“ oder „füllen“?** (male, מָלֵא) Das Kal heißt meist „voll sein“. Hier hat es ein Objekt, also „sie *füllte* die Wohnung“ (Waltke S. 366).
 - **Zwei Hälften, zwei Namen:** Die Wolke liegt *außen* auf dem „Zelt der Begegnung“, die Herrlichkeit ist *innen* in der „Wohnung“. So Daʿat Mikra und Ramban. Alter hält beide Hälften fast für gleichbedeutend.
+- **Übersetzungen:** „Herrlichkeit“: Hirsch, Alter, Propp. „Erscheinung“: Buber-Rosenzweig. „Gegenwart“: die NJPS. Alter stellt sich einen Mantel aus Licht um Gott vor, etwas Sichtbares. Sarna betont die andere Seite: *Kawod* meint Gottes *ungreifbare* Nähe, und die Wolke ist ihr Zeichen.
 
 Schlagworte: Wolke · Sinai
 
@@ -306,6 +340,7 @@ Schlagworte: Wolke · Sinai
 
 - **Nie oder nur jetzt?** In Numeri 7,89 geht Mosche sehr wohl hinein. Raschi zur Stelle löst den Widerspruch mit dem Wort „denn“: Solange die Wolke darauf lag, konnte er nicht. Wich sie, ging er hinein. Raschbam: nur in der Stunde der Aufstellung. Er vergleicht Schlomos Tempel: Auch dort konnten die Priester vor der Wolke nicht stehen (1 Könige 8,11). Cassuto und Daʿat Mikra sagen: Mosche muss gerufen werden, wie am Sinai. Dieser Ruf eröffnet das nächste Buch: „Und er *rief* Mosche“ (Levitikus 1,1). **Davon hängt ab, ob der Vers einen Augenblick beschreibt oder eine Regel.**
 - **Wiederholung:** Der Satz über die Herrlichkeit steht hier noch einmal, Wort für Wort wie in Vers 34. Beim ersten Mal erzählt er, jetzt begründet er.
+- **Übersetzungen:** „Wohnte darauf“: Alter, Buber-Rosenzweig („obwohnte“). „Ruhte“ oder „ließ sich nieder“: Hirsch, die NJPS. „*Zeltete* darauf“: Propp. So bleibt der Anklang an das Zelt hörbar.
 
 Schlagworte: Leitwort · Wolke
 
@@ -339,8 +374,15 @@ Schlagworte: Leitwort · Wolke
 
 **Für Fortgeschrittene**
 
-- **Feuer *worin*?** (bo, בּוֹ) „In ihm“ ist männlich. *Anan*, „Wolke“, und *mischkan*, „Wohnung“, sind es beide. Entweder glüht die Wolke nachts von innen, oder das Feuer ist in der Wohnung oder an ihr. Numeri 9,15 beschreibt es „*über* der Wohnung, wie das Aussehen von Feuer“. Das passt besser zur Wolke. **Davon hängt ab, ob es *ein* Zeichen ist, das am Abend aufleuchtet, oder zwei.** Die deutschen Übersetzungen lassen es offen („darin“, „darinnen“, „daran“).
+- **Feuer *worin*?** (bo, בּוֹ) „In ihm“ ist männlich. *Anan*, „Wolke“, und *mischkan*, „Wohnung“, sind es beide. Entweder glüht die Wolke nachts von innen, oder das Feuer ist in der Wohnung oder an ihr. Numeri 9,15 beschreibt es „*über* der Wohnung, wie das Aussehen von Feuer“. Das passt besser zur Wolke. **Davon hängt ab, ob es *ein* Zeichen ist, das am Abend aufleuchtet, oder zwei.** Hirsch, Buber-Rosenzweig („darin“) und die NJPS lassen es offen. Propp hält die Wolke für wahrscheinlicher.
 - **Zwei Hälften, zwei Zeiten:** Der erste Satz hat kein Verb, „die Wolke *ist* auf der Wohnung“. Der zweite hat ein Imperfekt, „Feuer *war jeweils*“ (tihje, תִּהְיֶה).
 - **Das letzte Wort** (mass'ehem, מַסְעֵיהֶם): „Ihre Züge“, von נסע, „aufbrechen“, dem Verb aus Vers 36. Raschi stutzt: Die Wolke ruhte doch dort, wo man *lagerte*. Er antwortet: Auch der Lagerplatz heißt *massa*, denn von ihm bricht man wieder auf. So in Genesis 13,3 und Numeri 33,1. Das Buch endet also nicht mit dem fertigen Bau, sondern mit dem Weg. Propp vergleicht das Ende der Genesis: „in Mizrajim“ (Genesis 50,26). Beide Bücher nennen zuletzt, womit es weitergeht.
 
-Schlagworte: Wolke · Leitwort
+**Für Profis**
+
+- **„Die Wolke des EWIGEN“ oder „eine Wolke“?**
+  - *Lesarten:* „Die Wolke *des EWIGEN*“ (ענן יהוה) haben der hebräische Text und der Samaritaner. In der Septuaginta fehlt der Name: „Denn eine Wolke *war* über der Wohnung“ (νεφέλη γὰρ ἦν). Auch in einer hebräischen Handschrift hat die erste Hand ihn weggelassen.
+  - *Wie kam es dazu?* Hinter dem griechischen „war“ könnte היה stehen. Das sieht dem Gottesnamen (יהוה) sehr ähnlich, und einen Satz mit „war“ konnte man hier gut verstehen.
+  - *Urteil:* Offen. Propp verzeichnet die Lesart, ohne sie zu erklären. In seiner Übersetzung steht der Name.
+
+Schlagworte: Wolke · Leitwort · Textvarianten
