@@ -2493,6 +2493,7 @@
     "Alle Kapitel": "All chapters",
     "Alle Ausleger": "All commentators",
     "In allen Kapiteln suchen": "Search all chapters",
+    "Auf der Karte zeigen: {}": "Show on the map: {}",
     "Alles zeigen": "Show everything",
     "Ausleger": "Commentator",
     "Zum Vers": "Go to the verse",

@@ -77,6 +77,13 @@ function create(host) {
   // „Urim“: Absätze sind schon getrennt (library-schlagworte.js); segs = [[Element, Text]]
   function paragraphs(segs, book, chap) {
     for (const [el, text] of segs) if (!el.dataset.um) { el.dataset.um = '1'; const seen = new Set(); walk(el, s => named(s, text, seen)); }
+    const start = s => s.replace(/^[\s•◦–·]+/, '');
+    for (const p of ((window.VFV_ORTE || {})[book] || {})[chap] || []) { // 🗺 am Absatz: Karte mit den Orten, um die es darin geht
+      const seg = segs.find(([, text]) => start(text).startsWith(p.a)); if (!seg || seg[0].querySelector('.vfOrt')) continue;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'vfOrt'; b.textContent = '🗺'; b._orte = p.o; b._titel = `${book} ${chap}`;
+      b.title = t('Auf der Karte zeigen: {}', p.o.map(([n, k]) => n + (window.__mapUrimUnsure && window.__mapUrimUnsure(k) ? ' (?)' : '')).join(', ')); b.setAttribute('aria-label', b.title);
+      const at = seg[0].querySelector('.vfTag'); if (at) at.parentElement.before(' ', b); else { const br = seg[0].querySelector('br'); if (br) br.before(' ', b); else seg[0].append(' ', b); }
+    }
     const pics = ((window.VFV_BILDER || {})[book] || {})[chap]; if (!pics) return;
     for (const p of pics) {
       const seg = segs.find(([, text]) => text.replace(/^[\s•◦–·]+/, '').startsWith(p.a)); if (!seg || seg[0].querySelector('figure')) continue;
@@ -87,6 +94,7 @@ function create(host) {
   }
   document.addEventListener('safran:commentary', mark);
   document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a.umRef'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.show('cos:' + a.dataset.cos); }, true);
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.vfOrt'); if (!b) return; e.preventDefault(); e.stopPropagation(); if (window.__mapOpenUrim) window.__mapOpenUrim(b._titel, b._orte); }, true);
   return { mark, paragraphs };
 }
 return { create, byPage, literal, named, NAMES };

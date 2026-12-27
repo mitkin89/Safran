@@ -448,6 +448,7 @@ window.I18N_HE = {
 "Wortfamilie im Lesetext markieren": "סימון משפחת המילים בטקסט",
 "Wortfamilien nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon; gleich geschriebene Wurzeln werden nicht automatisch zusammengeführt.": "משפחות מילים לפי הפניות שורש מפורשות במילון Open Scriptures; שורשים שנכתבים אותו דבר אינם מאוחדים אוטומטית.",
 "Wortkarte öffnen": "פתיחת כרטיס המילה",
+"Auf der Karte zeigen: {}": "הצגה על המפה: {}",
 "Karte": "מפה",
 "Befehlspalette": "לוח פקודות",
 "Seitenleiste ein/aus": "הצגת/הסתרת סרגל צד",

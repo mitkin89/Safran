@@ -102,7 +102,7 @@ window.LibraryMap = (() => {
   document.fonts?.addEventListener('loadingdone', () => textWidths.clear());
   const mapPx = p => [(p[2] - BM.W0) * BM.ppd * BM.k, (BM.N0 - p[3]) * BM.ppd];
   const mapHe = p => p[5] || '';
-  const mapLabel = i => MP.over?.siteNames?.[i] || BM.places[i][0]; // Fundorte von außen: deren Name statt des OpenBible-Namens in der Nähe
+  const mapLabel = i => MP.over?.siteNames?.[i] || MP.over?.names?.[i] || BM.places[i][0]; // Fundorte von außen: deren Name statt des OpenBible-Namens in der Nähe
   const mapXY = (lon, lat) => [(lon - BM.W0) * BM.ppd * BM.k, (BM.N0 - lat) * BM.ppd];
   const mapConf = p => p[8] ? 400 : (p[6] && p[6][0] ? p[6][0][3] : 1000);   // Sicherheit der wahrscheinlichsten Zuordnung (Promille, neuestes Jahrzehnt)
   // Orte, deren Verse in einem Gliederungs-ref liegen („1:27-2:5“, „15:32-37, 16:14-19“)
@@ -365,7 +365,7 @@ window.LibraryMap = (() => {
   // Hebräischer Name eines Fundorts: heutige Orte (Natural Earth/OSM), sonst ein gleichnamiger Ort der Karte
   const siteHe = (n, p) => { const k = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z]/g, ''), e = x => x.replace(/e/g, ''), q = k(n), near = t => !p || Math.hypot((t[3] - p[2]) * 95, (t[4] - p[3]) * 111) < 6; if (!q) return ''; // Shelomi = Shlomi, nur in der Nähe
     for (const t of window.BMAPTOWNS || []) if (t[2] && near(t) && (k(t[0]) === q || k(t[1]) === q || e(k(t[0])) === e(q))) return t[2]; const o = BM.places.find(x => x[5] && k(x[0]) === q && near([0, 0, 0, x[2], x[3]])); return o ? o[5] : ''; };
-  const mapName = (i, no) => { const p = BM.places[i], sn = MP.over?.siteNames?.[i], he = mapForeign(i) ? siteHe(sn, p) : mapHe(p); /* fremder Fundortname: nicht den hebräischen Namen des Nachbarorts zeigen */ return host.esc(MP.over?.siteNames?.[i] || p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
+  const mapName = (i, no) => { const p = BM.places[i], sn = MP.over?.siteNames?.[i], he = mapForeign(i) ? siteHe(sn, p) : mapHe(p); /* fremder Fundortname: nicht den hebräischen Namen des Nachbarorts zeigen */ return host.esc(MP.over?.siteNames?.[i] || MP.over?.names?.[i] || p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
   // Routen (UBS MARBLE, CC BY-SA 4.0): ausgewählte Route wird als Linie gezeichnet
   const BR = window.BROUTES || [];
   const TANAKH_ORD = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi', 'Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther', 'Daniel', 'Ezra', 'Nehemiah', 'I Chronicles', 'II Chronicles']; // Rückfallebene, falls ein Buch nicht in der Bibliothek ist
@@ -743,6 +743,14 @@ window.LibraryMap = (() => {
     }
     const list = [...m].map(([i, vs]) => ({ i, vs })); MP.over = { label, list, siteNames, siteTexts, onText }; mapOpen(); MP.over = { label, list, siteNames, siteTexts, onText }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null;
     host.$('#mapOl').hidden = true; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; // Fundorte von außen: „Gliederung“ führt nirgends hin
+  };
+  // Orte eines Absatzes aus „Urim“ (vfv-orte.js): [[deutscher Name, „Name|Länge|Breite“ aus map/places.js]]; die Karte beschriftet sie mit den Namen aus dem Text
+  const urimIdx = k => { if (!MP.byKey) { MP.byKey = new Map(); BM.places.forEach((p, i) => { const q = `${p[0]}|${p[2]}|${p[3]}`; if (!MP.byKey.has(q)) MP.byKey.set(q, i); }); } return MP.byKey.get(k); };
+  window.__mapUrimUnsure = k => { const i = BM && urimIdx(k); return i != null && mapConf(BM.places[i]) < 500; };
+  window.__mapOpenUrim = (label, orte) => {
+    if (!BM) return 0; const names = {}, list = []; for (const [n, k] of orte) { const i = urimIdx(k); if (i != null && !names[i]) { names[i] = n; list.push({ i, vs: [] }); } } if (!list.length) return 0;
+    mapPush(); MP.over = { label, list, names }; mapOpen(); MP.over = { label, list, names }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = true;
+    requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length;
   };
   window.__mapOpenKey = (title, key, label) => { const bi = BM.books.indexOf(title), m = new Map(); BM.places.forEach((p, i) => p[4].forEach(e => { if (e[0] === bi && String(e[1]) === String(key)) { if (!m.has(i)) m.set(i, []); m.get(i).push(e[2]); } })); const list = [...m].map(([i, vs]) => ({ i, vs })); if (!list.length) return 0; MP.over = { label: label || title, list }; mapOpen(); MP.over = { label: label || title, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; };
   // Alle Fundorte der ANET-Texte bzw. der Inschriften (Knöpfe 🏛 / 🪨 im Kopf der Karte)

@@ -33,3 +33,13 @@ test('Bilder: Datei, Quelle und Absatz vorhanden, jede fremde Lizenz mit Link', 
     for (const p of ps) { assert.ok(fs.statSync(path.join(root, 'vfv-bilder', p.f)).size < 400000, p.f); assert.ok(md.split('\n').some(l => l.replace(/^\s*- /, '').startsWith(p.a)), p.a); assert.ok(E.allowed(p.u), p.u); assert.ok(p.q && p.t); assert.equal(/CC BY/.test(p.q), !!p.l, p.f); if (p.l) assert.ok(E.allowed(p.l)); }
   }
 });
+test('Orte zu „Urim“: vfv-orte.js ist aktuell, jeder Absatz und jeder Ort vorhanden', () => {
+  const w = {}; for (const f of ['vfv-orte.js', 'map/places.js']) new Function('window', fs.readFileSync(path.join(root, f), 'utf8'))(w);
+  const known = new Set(w.BMAP.places.map(p => `${p[0]}|${p[2]}|${p[3]}`)); let n = 0;
+  for (const [b, chs] of Object.entries(w.VFV_ORTE)) for (const [c, ps] of Object.entries(chs)) {
+    const slug = b.replace(/ /g, '_'), md = fs.readFileSync(path.join(root, `tools/vers-fuer-vers/${slug}/${slug}_${String(c).padStart(2, '0')}.md`), 'utf8').replace(/\*/g, '').split('\n').map(l => l.replace(/^\s*- /, ''));
+    for (const p of ps) { n++; assert.equal(md.filter(l => l.startsWith(p.a)).length, 1, p.a); for (const [name, k] of p.o) assert.ok(name && known.has(k), k); }
+  }
+  const tsv = fs.readdirSync(path.join(root, 'tools/vers-fuer-vers/orte')).flatMap(f => fs.readFileSync(path.join(root, 'tools/vers-fuer-vers/orte', f), 'utf8').split('\n').filter(l => l && l[0] !== '#'));
+  assert.equal(n, tsv.length);
+});
