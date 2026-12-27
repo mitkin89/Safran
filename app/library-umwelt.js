@@ -15,6 +15,7 @@ const LAW = /§|Gesetz|Kodex|Recht/, NAMES = [
   [/Hohepriesterin/, '1.122', /Emar/], [/hethitische Dienstanweisung/, '1.83'], [/hethitisches Ritual, das eine Gottheit in ihr neues Heiligtum/, '1.70'], [/Kurunta\b/, '2.18'],
   [/Karatepe/, '2.31'], [/Zakkurs?\b/, '2.35'], [/Achirams?\b/, '2.55', /Byblos|Inschrift/], [/Panammuwas?\b/, '2.37', /siebzig|Bar-Zur/], [/Jaudi\b/, '2.37', /siebzig/], [/Arslan Tasch/, '2.86', /Amulett|Dämon|phönizischen Inschrift/],
   [/(?:Brief|Keilschrifttext) aus Taanach/, '4.79A', /Vorzeichen|Finger/], [/Keilschrifttext aus Taanach/, '4.79D', /Bewaffnete/], [/Opferliste aus Marseille/, '1.98'],
+  [/Abdi-Cheba/, '3.92A', /Amarna|Brief/], [/Labaja/, '3.92G', /Amarna|Brief/], [/hethitischen Verträgen/, '2.17B'],
 ];
 const ROMAN = { I: 1, II: 2, III: 3, IV: 4 };
 const spans = s => [...String(s || '').matchAll(/(\d+)(?:\s*-\s*(\d+))?/g)].map(m => [+m[1], +(m[2] || m[1])]);

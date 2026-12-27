@@ -610,6 +610,7 @@ function linkText(text, st) {
     if (AMOR(text, m)) continue;
     const t = titleOf(m[1]); if (!t) continue;
     const ch = +m[2], v = +m[3]; if (!ch || !v || ch > 150) continue;
+    if (HOME && m[4] && /^,\s?\d/.test(text.slice(m.index + m[0].length))) { m[0] = m[0].replace(/\s*[-–]\s*\d+$/, ''); m[4] = ''; } // „Ex 15,22–16,3“ ist 15,22 bis 16,3, nicht 15,22–16 (Kommentar „Vers für Vers“; das Ende verlinkt ownRefs)
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t, trad: TRAD_OF.get(norm(m[1]).replace(/\s/g, '')) });
   }
   ESTL_RE.lastIndex = 0;
@@ -713,10 +714,64 @@ function graetz(html) {
   }
   return i ? out + html.slice(i) : html;
 }
+// ---------- Kommentar „Vers für Vers“: Stellen ohne Buchnamen gehören zum kommentierten Buch ----------
+// „9,15“, „V. 4“, „V. 5–6 und 8“, „Kap. 11“, dazu Fortsetzungen („Dtn 20,10; 7,2“, „Ex 3,5.9“) und ganze Kapitel („Num 20“).
+// home: „Joshua 2“, „Joshua 2:5“ oder der Titel des Kommentars mit Stelle („Vers für Vers (KI-Entwurf) on Joshua 2:5“)
+let HOME = null;
+const homeOf = s => { const m = /^(?:Vers für Vers .*? on )?(.+?) (\d+)(?::\d+(?:[-–]\d+)?)?$/.exec(String(s || '')); return m && VM && VM.valid && VM.valid(m[1] + ' 1:1') ? { b: m[1], c: +m[2] } : null; };
+// „bei Jirmejahu (48,45)“, „die Sprüche (24,23)“: das Buch steht als Name davor
+const BYNAME = { Jeschajahu: 'Isaiah', Jirmejahu: 'Jeremiah', Jecheskel: 'Ezekiel', Hoschea: 'Hosea', Amos: 'Amos', Micha: 'Micah', Nechemja: 'Nehemiah', Esra: 'Ezra', Rut: 'Ruth', Sprüche: 'Proverbs', Sprüchen: 'Proverbs', Psalmen: 'Psalms', Psalm: 'Psalms', Klagelieder: 'Lamentations', Klageliedern: 'Lamentations', Hohelied: 'Song of Songs', Hohelieds: 'Song of Songs', Exodus: 'Exodus', Daniel: 'Daniel', Sacharja: 'Zechariah', Secharja: 'Zechariah' };
+const UNIT = /^\s?(?:%|(?:mal|bis|m|km|cm|mm|g|kg|l|ha|v|n|Uhr|Mio)(?![\p{L}])|Meter|Kilomet|Zentimet|Millimet|Millionen|Milliarden|Kilo|Prozent|Liter|Gramm|Hektar|Quadrat|Kubik|Tonnen|Sekel|Ellen|Jahr|Tage|Stunden|Grad)/u;
+// Großgeschriebenes Wort davor: Titel eines anderen Werks („Sota 7,3“, „Bereschit Rabba 1,4“) – außer am Satzanfang üblichen Wörtern
+const LEADIN = new Set('In Nach Zu Von Auch Schon Erst Ab Seit Siehe Vers Verse Versen Kap Kapitel Bei Mit Und Vgl Dass Wie Aus An Auf Bis Für Gegen Ohne Um Vor Über Unter Durch Nur Noch Nicht So Denn Aber Oder Weil Wenn Wo Während Wegen Zwischen Sogar Selbst Gerade Ebenso Genau Ähnlich Anders Dagegen Dort Hier Dann Später Früher Zuerst Zuletzt Zudem Dazu Im Am Zum Zur Vom Beim Laut Gemeint Ist Die Der Das Dem Den Einmal Zweimal Wieder Etwa Heißt Steht Sagt Lies Ankündigung Ankündigungen Befehl Vorlage Bericht Erfüllung Parallele Parallelen Rückblick Verweis Gesetz Gesetze Rahmen Abschnitt Abschnitte Stelle Stellen Vergleiche Gebot Gebote Verbot'.split(' '));
+const BKRE = new RegExp('(?<![\\p{L}\\d])(' + LAT.join('|') + ')\\.?\\s$', 'iu');
+const aTag = (ref, txt) => `<a class="aref" data-sref="${esc(ref)}" title="${esc(ref)}">${txt}</a>`;
+const vlist = (b, c, s) => s.replace(/(\d{1,3})(b?)(?:(\s?[–-]\s?)(\d{1,3})(b?))?/g, (x, v, h, d, w) => { const r = `${b} ${c}:${v}`; return VM.valid(r) ? aTag(r + (w && +w > +v && VM.valid(`${b} ${c}:${w}`) ? '-' + w : ''), x) : x; });
+function ownRefs(html, H) {
+  let inA = 0, prev = '', pc = '', gap = '', skip = false, keep = ''; // prev, pc: Buch und Kapitel der letzten Stelle; gap: Text seither (ohne Tags); skip: die letzte Stelle gehörte zu einem anderen Werk
+  const chain = () => /^\s*(?:[;,–-]|und|oder|sowie|bis|u\.)?\s*$/.test(gap) && gap !== '';
+  const RE = /(?<![\p{L}\d.,:])(?:(V\.|Verse?n?|Vv\.)\s?(\d{1,3}b?(?:\s?[–-]\s?\d{1,3}b?)?(?:(?:, | und |\.)\d{1,3}b?(?!,?\d|\.? (?:Jahr|Jh|Monat|Tag))(?:\s?[–-]\s?\d{1,3}b?)?)*)(?!,\d)|(Kap\.|Kapiteln?)\s?(\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?![\d,])|(\d{1,3}),(\d{1,3})(b?)(?:(\s?[–-]\s?)(\d{1,3})(?![\d]*,\d)(b?))?((?:\.\d{1,3}(?:[–-]\d{1,3})?(?!\d))*)(?![\d,]\d))/gu;
+  return html.split(/(<[^>]*>)/).map(p => {
+    if (p.startsWith('<')) {
+      if (/^<a[\s>]/i.test(p)) { inA++; const r = /data-sref="([^"]+) (\d+):[^"]*"/.exec(p); if (r) { prev = r[1]; pc = r[2]; skip = !VM.valid(prev + ' 1:1'); } gap = ''; }
+      else if (/^<\/a>/i.test(p)) { inA = Math.max(0, inA - 1); gap = ''; }
+      return p;
+    }
+    if (inA) return p;
+    // ganze Kapitel mit Buchnamen: „Num 20“, „Ps 78“ (nur geläufige Kürzel dieses Kommentars)
+    if (prev && pc && !gap && /^\.\d/.test(p)) p = p.replace(/^(?:\.\d{1,3}(?:[–-]\d{1,3})?(?![\d,]))+/, x => { const y = vlist(prev, pc, x); return y; }), p = p.includes('<a') ? (keep = p.slice(0, p.lastIndexOf('</a>') + 4), p.slice(keep.length)) : p; // „Ex 3,5.9“
+    let out = keep, i = 0, m; keep = ''; const push = (s, e, h) => { out += p.slice(i, s) + h; i = e; };
+    const all = [];
+    const BK = /(?<![\p{L}\d])((?:[12] )?(?:Gen|Ex|Lev|Num|Dtn|Jos|Ri|Rut|Sam|Kön|Jes|Jer|Ez|Hos|Joel|Am|Mi|Nah|Hab|Zef|Hag|Sach|Mal|Ps|Psalm|Spr|Ijob|Hld|Klgl|Koh|Est|Dan|Esr|Neh|Chr)) (\d{1,3})(?:\s?[–-]\s?\d{1,3})?(?![\d,:])/gu;
+    while ((m = BK.exec(p))) { const t = titleOf(m[1]); if (t && VM.valid(`${t} ${m[2]}:1`)) all.push({ s: m.index, e: m.index + m[0].length, k: 'b', t, c: m[2], x: m[0] }); }
+    RE.lastIndex = 0; while ((m = RE.exec(p))) all.push({ s: m.index, e: m.index + m[0].length, m, x: m[0] });
+    all.sort((a, b) => a.s - b.s);
+    for (const a of all) {
+      if (a.s < i) continue;
+      gap += p.slice(i, a.s); const g = gap, link = chain();
+      if (a.k) { push(a.s, a.e, H.whole ? aTag(`${a.t} ${a.c}:1`, a.x) : a.x); prev = a.t; skip = false; gap = ''; continue; }
+      m = a.m;
+      if (m[1]) { if (/(?:Hammurabi|Zeile|Psalm|Ps)\s*$/.test(g)) continue; const pre = a.x.slice(0, a.x.length - m[2].length), L = vlist(H.b, H.c, m[2]); push(a.s, a.e, L.startsWith('<a') ? L.replace('>', '>' + pre) : pre + L); prev = H.b; skip = false; gap = ''; continue; }
+      if (m[3]) { const r = `${H.b} ${m[4]}:1`; if (VM.valid(r)) { push(a.s, a.e, H.whole ? aTag(r, a.x) : a.x); prev = ''; gap = ''; } continue; }
+      const w = /([\p{L}ʿʾ’-]+)[.,]?\s*[("„]?\s*$/u.exec(g), after = p.slice(a.e);
+      if (UNIT.test(after) || /\d\s?(?:mal|zu|:)\s?$/.test(g)) { gap = a.x; push(a.s, a.e, a.x); continue; }
+      let b = H.b; const nb = w && Object.hasOwn(BYNAME, w[1]) && /[\p{L}]\s\(?$/u.test(g) ? BYNAME[w[1]] : '';
+      if (nb && VM.valid(`${nb} ${m[5]}:${m[6]}`)) b = nb; else
+      if (link) { if (skip) { push(a.s, a.e, a.x); gap = ''; continue; } if (prev) b = prev; }
+      else if (w && /[\p{L}]\s?$/u.test(g) && /^\p{Lu}/u.test(w[1]) && !LEADIN.has(w[1]) || /(?:Altertümer|Krieg|Mischna|Talmud|Tosefta|Midrasch)[^;.()]{0,12}$/.test(g)) { skip = true; prev = ''; gap = ''; push(a.s, a.e, a.x); continue; }
+      if (!VM.valid(`${b} ${m[5]}:${m[6]}`) && b !== H.b) b = H.b;
+      const r = `${b} ${m[5]}:${m[6]}`; if (!VM.valid(r)) { gap = a.x; push(a.s, a.e, a.x); continue; }
+      const tail = m[11] || '', headTxt = a.x.slice(0, a.x.length - tail.length), end = m[9] && +m[9] > +m[6] && VM.valid(`${b} ${m[5]}:${m[9]}`) ? '-' + m[9] : '';
+      push(a.s, a.e, aTag(r + end, headTxt) + vlist(b, m[5], tail)); prev = b; skip = false; gap = '';
+    }
+    gap += p.slice(i);
+    return out + p.slice(i);
+  }).join('');
+}
 // html: Zellen-HTML. Tags bleiben unverändert; in Textstücken außerhalb von <a> werden Stellenangaben verlinkt.
 function link(html, st) {
   st = st || { last: '' };
-  WORK = st.work || '';
+  WORK = st.work || ''; HOME = st.home ? homeOf(st.home) : null; if (HOME) HOME.whole = st.chapters !== false; // chapters: false – ganze Kapitel („Num 20“, „Kap. 11“) nicht verlinken (Verknüpfungen, tools/ownlinks)
   if (!html || !/[\d׳״א-ת]/.test(html)) return html;
   html = graetz(String(html));
   const parts = String(html).split(/(<[^>]*>)/);
@@ -728,6 +783,7 @@ function link(html, st) {
     } else { CTX = tail; out += inA ? p : linkText(p, st); tail = (tail + p).slice(-40); }
   }
   CTX = '';
+  if (HOME) { out = ownRefs(out, HOME); HOME = null; }
   return out;
 }
 const tractate = s => { const t = TRK[nk(s)]; return t ? { title: t[0], bavli: !!t[1], yer: !!t[2] } : null; }; // Traktat-Kürzel (z. B. „Sabb“) -> Sefaria-Titel

@@ -15038,7 +15038,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "8735d1d687a3afbc107b8cfa36f37d84d0368b1c"
+   "hash": "c1c3a3e71bb31a3adbadb1bdfff651ed8ddfdeaa"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
@@ -15051,7 +15051,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "5ee8334a1260b61f3092da2cd7ee35f79d6740e9"
+   "hash": "287707eb74ecd19b92e2ef753f0bbee04ec14fa1"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
@@ -15064,7 +15064,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "314e606b00956ed1641d57c6cac68b7345569537"
+   "hash": "4b64c8f5c59830206adb70ad06e6cde110f66d00"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15077,7 +15077,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "b35cb1c8edcf526051b7d4ff3ce1822f8324466e"
+   "hash": "bbbffaf02fbb8fb9cb1c7ae7ca4c6c038584042a"
   },
   {
    "rel": "own/Vers für Vers (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15090,7 +15090,20 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "4577bcbcaa83e3cb7a11ccb6e60832f23927d073"
+   "hash": "039bb5e1d47a14be03bd8a47e21eaed58dbc85d7"
+  },
+  {
+   "rel": "own/Vers für Vers (KI-Entwurf) on Joshua/de/KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert).json",
+   "title": "Vers für Vers (KI-Entwurf) on Joshua",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "7db13ec42717f45e93a7884a86edaa4dcc50dfd7"
   }
  ]
 }

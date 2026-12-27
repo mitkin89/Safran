@@ -1,14 +1,14 @@
 ef293f13e5	aufbau
-88c5620c6f	aufbau
-52196d6655	tradition
-8d68f45fa5	sprache
-e0221aa2b6	
-aa5f42f390	ort,tradition
-c68faa4781	ort,sprache
-d996ed877a	orient
-2982a4e1bf	ort,aufbau,wunder
+38fa021131	aufbau
+90ad87ffdf	tradition
+32c604fe06	sprache
+b77356c9df	
+6a1b60e839	ort,tradition
+a208593b49	ort,sprache
+faafdef6fa	orient
+917414152f	ort,aufbau,wunder
 92b9574b40	ethik
-22918d6ef2	
+4ec3659f73	
 ff2685f1cb	
 6eedd36fde	
 fde8c0c6ba	
@@ -20,7 +20,7 @@ bce4769b64	midrasch,antwort
 fc1760fe1c	ethik
 8b4413a4b7	ethik
 b8da2ae54e	kult
-a8e29da4f2	aufbau
+8bd1c0c9a2	aufbau
 ac20c0ff5b	wunder
 d9582d95f0	
 99e1875c24	ort
@@ -28,15 +28,15 @@ c8caa56805	ort
 7e4de3f9c8	ort
 be953269d1	ort
 b614fb1928	midrasch
-7a21972a96	person
-4716418bf8	tradition
+e26d49b91d	person
+ffeac7182f	tradition
 22cbc21ec7	
-8862506411	aufbau
+540c9b6241	aufbau
 35defd5d34	
 2897160836	ethik
 4185beea7c	tradition
 0b403144c4	
-282c00f345	aufbau
+46347dd93e	aufbau
 4c0909a939	kult
 bf2ad8f830	kult
 0fd876c31f	
@@ -45,41 +45,41 @@ bf2ad8f830	kult
 56e5447fc4	ethik
 efe05852fb	
 c0265b02cf	
-ced4fdf914	sprache
+1ec0a66cd1	sprache
 c5871e0bc7	arch
 835bc59214	arch
 d7293c436d	arch
 79dfa60317	ethik
-f03de7d496	aufbau,orient
-9d69c7e55a	
-38552f9dcc	text
-2551d4830d	orient,tradition
-1798d224a7	ethik
+c78938c131	aufbau,orient
+598bc8b10d	
+06c9de8d1e	text
+16be258789	orient,tradition
+7cf93f9bbd	ethik
 ffd34e569f	person
-6bbf3edf99	aufbau
-e964022285	
-7d3bcccb40	
+f7d7da0364	aufbau
+40f758bf0b	
+5b041a225c	
 65594e925a	orient
-e38ca3216a	ort,sprache
-1b572a707f	ort
+60b40eae0b	ort,sprache
+1302ac3bcf	ort
 7002a006ed	ort
 c7d6c537da	ort
-241ed2afed	
+872dcbbfbb	
 5bab604498	
 04868b95fa	text
 11505cc61c	ort
 960487931f	hist
-aa4d933763	hist,sprache
+f567d3523c	hist,sprache
 2717ddbd25	hist
 074c38e438	hist
 bcbabdfa63	hist
 2a1a9afcd2	
-d3af7e9a01	aufbau
+86898898e5	aufbau
 a3f510992f	prophetie
 ef44ee6e6e	ethik
-aa6183c431	sprache,orient
+bc0109de03	sprache,orient
 8775c3e8f0	person
-215864929e	person
+a04a8c4961	person
 5bfd9e0328	person
 69d5a44b90	person
 87287c213a	person
@@ -87,7 +87,7 @@ d8b774f198	person
 4e769de2c1	ethik
 3936b8fb87	
 040c27e14a	
-12cb128018	
+0f6e038935	
 a0af7f9306	ethik
 388510a2b1	
 242f5e05eb	
@@ -95,46 +95,46 @@ cf8213742f
 628d39037e	
 7121a54557	
 aa0ae3b568	
-4c3b5928f4	sprache
+93f5b7853f	sprache
 d1793295a6	
 815abe27be	ethik
 919f637c33	ethik
 9363b5b57e	
-a5ce24073e	ethik
-8027d151e9	ethik
+c10da754e3	ethik
+d9f8e4adef	ethik
 f7c548eda5	
 5fdeaa58ea	
 d07dbc03b8	
 d3b736013b	ethik
-33d83d012b	sprache
+cb382899ba	sprache
 ca65032be0	sprache,ethik
 07a18e562e	ethik
-d95f844f5c	ethik
-aba966e4bb	ethik
+c25997a7ee	ethik
+6388289fa2	ethik
 2cf90e69f1	ethik
 f6b77a8ac3	orient
-a927f2e192	sprache
-a375368492	ethik
+749a3ca387	sprache
+dcad2b80d4	ethik
 4393703681	
-e114bfd683	sprache,ethik
+b8cc303174	sprache,ethik
 3ee1420aaf	sprache
 b79db2fc86	sprache
-e80c68078e	
-900b54985e	tradition
-7bd75edd33	halacha
-a6f185cb6d	orient,aufbau
+6ad8d9eec3	
+cc4f6b1b45	tradition
+2c26eead2f	halacha
+b629d00d42	orient,aufbau
 eba864a471	aufbau
-a318cfd68e	aufbau
+4888a986db	aufbau
 97bf3b33b1	arch
 b7867ad4d6	arch,hist
-e93a579356	
+798bceb376	
 c9ca5460b8	orient,ethik
 5fdd22a19b	hist,orient
-a492732d60	aufbau
-bfe628e79d	sprache
+3cff874871	aufbau
+5d035b5e93	sprache
 c89f496e09	ort
-11f3b8f034	
-79054bbe68	sprache
+f750dd2917	
+4334017da0	sprache
 8244c875bd	tradition
 16a4858826	ethik,frage
 c23ea66c59	ethik
@@ -146,28 +146,28 @@ b3e545fc16
 d178fac23d	
 dfed6cc135	orient
 375f3fc5d1	ethik
-b18b1cb7f0	sprache
+08650f9316	sprache
 b8064c407b	text
 a258581a01	
 a36c38cc7a	
 b3954cb8a8	midrasch
 6cc94addda	
-5ecbabd3a1	
-224ade5ffc	aufbau,wunder
+1514f48682	
+ff048a3f11	aufbau,wunder
 f813f4734b	
 c1d2011822	ethik
 c5f85c7451	
 12d4255536	ethik
-19deeb5e26	halacha
+91773e39a5	halacha
 f2f9a01687	
 7b2edd0f01	kult
-9eeec226ab	
+ef58148056	
 081f166aff	ort
-073cb190b0	sprache
-ac8e5c5741	sprache,ethik,antwort
+1c702abfe4	sprache
+7e97bce84d	sprache,ethik,antwort
 012e014c69	ethik,antwort,frage
 8811fcd95d	ethik
 6c3f98f62e	
 f794b92c39	orient,arch
 9421f2924a	arch
-e9a899fa11	aufbau
+8803c38b2d	aufbau

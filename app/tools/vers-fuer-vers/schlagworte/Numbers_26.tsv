@@ -1,5 +1,5 @@
 f786982de2	aufbau
-ea443818fa	aufbau,text
+158a929ea0	aufbau,text
 4d994e3dfa	krieg
 267c3e84c4	
 25343c70a4	
@@ -29,35 +29,35 @@ a3e150fb80
 04879dbffa	
 2ca4a81945	hist
 576c3ea942	aufbau
-d1b81f5d98	
+ccf2002b68	
 78375f3711	midrasch
 51f03bf673	
-42ea302b3e	midrasch,sprache,antwort
+8d86bab8a2	midrasch,sprache,antwort
 41afbb4aef	hist
 d13ef8a1ce	
 8b3179e163	hist
 c9b9281d0a	
-30f1e22aab	midrasch,aufbau
-76d8f54ef2	hist
+92c50b306b	midrasch,aufbau
+3d12d02680	hist
 d0faacdd3d	person
 64972e8200	text
 139732628b	midrasch,ethik
 11613b5ed1	arch
-d99a3cc34b	hist
+421fd7c82b	hist
 92807788c1	hist
-83694d557a	
-5f09715242	sprache,arch
+7d4c7cea12	
+a57e8c9b6b	sprache,arch
 09fd5d8b0b	
-86fdb3c645	sprache
-bd57ad8044	ort
-5a9ceea3d0	ort,hist
+c4ff03ba96	sprache
+6b40666571	ort
+cf5ed3472c	ort,hist
 9d94c8283b	
 6f02f2d194	aufbau
 20cde05ea6	
 df0dd64213	arch,tradition,hist
 a4e107fc1b	arch
 d09981b1ef	ort,arch
-b3d19927ea	ort
+32d92e4d64	ort
 bfb86b6759	ort
 ac4ace9466	ort
 7a896a0aa2	ort
@@ -69,18 +69,18 @@ bce86ff28f
 1f9eafcb9d	
 f728e30dfc	
 1aab935bfb	
-0e8f20277a	orient,sprache
-579a76d24e	
+b3c5d0005c	orient,sprache
+8ca2db5516	
 c2c476735f	
 5d112d6932	person
 00b14b56a6	
 5fba136ca2	halacha,midrasch
 63f6751e75	
 c10e8a5a4d	
-ef3b4d3053	ort
+39ec42b9b7	ort
 e0c8ceaf2c	hist
-7fb0bd9b9d	
-b52276fb03	midrasch,halacha,krieg
+7a94d9c81d	
+967babcfed	midrasch,halacha,krieg
 df00ae4880	midrasch
 36d61416d0	midrasch
 0d58b3fe84	midrasch
@@ -89,16 +89,16 @@ df00ae4880	midrasch
 7cab86824d	krieg,ethik,frage
 8ea807f94a	midrasch
 6af4f30b4a	
-06eb797331	ethik
+8f8f25cf5a	ethik
 7bc130758b	
 a7b4b761e0	ethik
 d05c9c7d08	
 9803dd20f0	midrasch,orient
-fc6320f543	sprache
+e85875c302	sprache
 0da2625aef	orient
 3d8939c9f0	orient
 d6b25619b3	orient
-aaf2708c2b	orient
+c08216864b	orient
 a054bfeec9	ethik,krieg
 804eb14d08	orient,krieg
 7646e1591e	
@@ -109,14 +109,14 @@ c4edc072c2
 fb1fc3c899	
 998da40e6e	
 decf1d0a54	hist
-ce0d175253	
+4446be50a4	
 4bce54ba34	
-4733618c31	arch,sprache
-2d13c5a4ed	halacha
+c32cdc1327	arch,sprache
+582a591002	halacha
 acaed5ecf7	midrasch
 615f54b5ba	hist
 117ee7d17b	aufbau
 6443717dba	
-e87852d63c	midrasch
+4daf8b497b	midrasch
 36a07042f7	midrasch
-e94e257166	person
+a71f86155d	person

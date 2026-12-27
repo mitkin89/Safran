@@ -10,10 +10,10 @@ Schwierig ist der Aufbau. Das Kapitel scheint Kap. 26 von Kap. 28 zu trennen, un
 
 **1 Mosche und die Ältesten Israels gebieten dem Volk: „Haltet das ganze Gebot, das ich euch heute gebiete.“**
 - *Warum stehen die Ältesten neben Mosche?* Nur hier treten sie als Mitredende auf.
-  - Das Volk hört auf sie: So Ramban. Sie rufen zur Aufmerksamkeit, der Auftrag selbst kommt von Mosche, darum heißt es weiter „*ich* gebiete“. Ähnlich Luzzatto: Mit den Angesehensten an seiner Seite hört das Volk mit mehr Ehrfurcht zu.
+  - Das Volk hört auf sie: So Ramban. Sie rufen zur Aufmerksamkeit, der Auftrag selbst kommt von Mosche, darum heißt es weiter „*ich* gebiete“ (אָנֹכִי מְצַוֶּה). Ähnlich Luzzatto: Mit den Angesehensten an seiner Seite hört das Volk mit mehr Ehrfurcht zu.
   - Sie werden dabei sein, wenn es so weit ist: So Sforno, der Netziv und Hoffmann. Nach Jos 24,31 lebten Älteste noch lange nach Jehoschua.
   - Mosche bereitet den Übergang vor: So Leibtag und ähnlich Daʿat Mikra. Hier stehen die Ältesten bei ihm, in V. 9 die Priester. Die einen werden das Volk führen, die anderen es lehren. Tigay erinnert daran, dass Mosche später beiden Gruppen die Tora übergibt (31,9).
-- *Welches „Gebot“?* Alle Gebote dieses Buches (Ramban, Hoffmann, Tigay), oder nur der Auftrag, der jetzt folgt (Ibn Esra, Luzzatto, Leibtag). Ramban lehnt die engere Lesung ab. Daʿat Mikra nennt beide.
+- *Welches „Gebot“ (הַמִּצְוָה)?* Alle Gebote dieses Buches (Ramban, Hoffmann, Tigay), oder nur der Auftrag, der jetzt folgt (Ibn Esra, Luzzatto, Leibtag). Ramban lehnt die engere Lesung ab. Daʿat Mikra nennt beide.
 
 **2 „An dem Tag, an dem ihr über den Jordan zieht, richte dir große Steine auf und bestreiche sie mit Kalk.“**
 Die Steine müssen groß sein, damit viel Text darauf passt (Daʿat Mikra).
@@ -22,7 +22,7 @@ Die Steine müssen groß sein, damit viel Text darauf passt (Daʿat Mikra).
   - Er hob die Buchstaben hervor: Das ist Tigays andere Möglichkeit. Man ritzte durch den weißen Kalk in den dunklen Stein.
   - Er machte den Text haltbar: So Ibn Esra.
 - *Sollte der Text überhaupt lange halten?* Im Regen des Landes wäre er bald abgewaschen worden. Luzzatto und Tigay schließen daraus, dass die Steine nur für diese Feier da waren: Das Volk sollte den Text vor Augen haben, während es sich verpflichtete.
-- *„An dem Tag“: noch am selben Tag?* Der Ebal liegt rund fünfzig Kilometer vom Jordan entfernt und etwa zwölfhundert Meter höher (Tigay).
+- *„An dem Tag“ (בַּיּוֹם): noch am selben Tag?* Der Ebal liegt rund fünfzig Kilometer vom Jordan entfernt und etwa zwölfhundert Meter höher (Tigay).
   - Ja, durch ein Wunder: So der Talmud (Sota 36a). An einem Tag zog Israel hinüber, ging mehr als sechzig Mil, opferte, sprach Segen und Fluch und übernachtete schließlich in Gilgal.
   - Es waren gar nicht die Berge bei Sichem: Nach Rabbi Elasar (Jerusalemer Talmud, Sota 7,3) schüttete Israel gleich am Jordan zwei Hügel auf und gab ihnen diese Namen (siehe 11,30). Tigay hält das für ebenso gezwungen wie das Wunder.
   - Erst viel später: So Rabbi Jischmael für Segen und Fluch, nach sieben Jahren Eroberung und sieben Jahren Verteilung (bei Hoffmann).
@@ -40,8 +40,8 @@ Bei anderen Bundesschlüssen der Bibel stehen Steine als stumme Zeugen da, nur h
   - Ausgewählte Abschnitte wie das Schma: So der italienische Gelehrte M. J. Aschkenasi (bei Daʿat Mikra).
 - *Reichte der Platz?* Der Text begrenzt weder Zahl noch Größe der Steine. Auf einem einzigen Basaltstein stehen die Gesetze Hammurabis mit Vorwort und Nachwort (Hoffmann). Zwei Steine von dieser Größe hätten mehr als ganz Dewarim gefasst (Tigay).
 - *Gesetze auf Steinen beim Einzug:* Auch griechische Siedler, die sich auf Befehl des Gottes Apollo in einem neuen Land niederließen, stellten dort Steinmale auf. Darauf schrieben sie die Gesetze, die von nun an für sie gelten sollten (Olam ha-Tanach; zu Segen und Fluch bei solchen Gründungen siehe V. 13).
-- *Was heißt „Tora“ hier?* Nicht einfach „die fünf Bücher Mosche“. In Wajikra und Bamidbar bezeichnet das Wort oft eine einzelne Anweisung, etwa „die Tora des Brandopfers“ (Lev 6,2). In Dewarim meint es nach Leibtag die große Rede mit ihren Gesetzen; „Das ist die Tora“ in 4,44 leitet sie ein. Er macht daraus einen Vorschlag, bei dem er sich selbst nicht ganz sicher ist: Eine „Tora“ führt immer zu einem Ziel. Wer die vielen Gesetze zusammen so nennt, erinnert daran, dass sie eines gemeinsam haben. Sie sollen Israel zu einem heiligen Volk machen.
-- *„Damit du in das Land kommst“, wenn man doch schon hinübergezogen ist?*
+- *Was heißt „Tora“ (תּוֹרָה) hier?* Nicht einfach „die fünf Bücher Mosche“. In Wajikra und Bamidbar bezeichnet das Wort oft eine einzelne Anweisung, etwa „die Tora des Brandopfers“ (תּוֹרַת הָעֹלָה, Lev 6,2). In Dewarim meint es nach Leibtag die große Rede mit ihren Gesetzen; „Das ist die Tora“ in 4,44 leitet sie ein. Er macht daraus einen Vorschlag, bei dem er sich selbst nicht ganz sicher ist: Eine „Tora“ führt immer zu einem Ziel. Wer die vielen Gesetze zusammen so nennt, erinnert daran, dass sie eines gemeinsam haben. Sie sollen Israel zu einem heiligen Volk machen.
+- *„Damit du in das Land kommst“ (לְמַעַן אֲשֶׁר תָּבֹא), wenn man doch schon hinübergezogen ist?*
   - Das ganze Land erhält erst, wer mit dem Halten der Gebote beginnt: So Ibn Esra und Tigay. Es ist das erste Gebot nach dem Einzug.
   - Der dauernde Besitz ist gemeint: So Hoffmann. Das Volk bekennt öffentlich, dass die Tora sein Gesetz bleibt.
   - „Denn dafür kommst du ins Land“: So Rambans erste Erklärung. Als zweite nennt er: Die Schrift hilft dir, dich zu erinnern, und so wirst du das Land gewinnen.
@@ -65,11 +65,11 @@ Der Vers wiederholt V. 2 und nennt nun den Ort. Der Ebal liegt nördlich von Sic
 
 **5 „Baue dort dem Ewigen, deinem Gott, einen Altar, einen Altar aus Steinen. Schwinge kein Eisen über ihnen.“**
 **6 „Aus ganzen Steinen baue den Altar des Ewigen, deines Gottes, und bring darauf Brandopfer dar.“**
-Dieselbe Regel steht in Ex 20,22, dort auch die Gründe. Tigay führt die Mischna an: Eisen ist geschaffen, um das Leben der Menschen zu verkürzen, der Altar, um es zu verlängern. Dass die Steine „ganz“ sein sollen, zeigt ihm, dass jedes Werkzeug verboten ist, nicht nur eines aus Eisen. Der Netziv hört umgekehrt: Mit Eisen darf man die Steine nicht einmal berühren, auch wenn sie dabei heil bleiben.
+Dieselbe Regel steht in Ex 20,22, dort auch die Gründe. Tigay führt die Mischna an: Eisen ist geschaffen, um das Leben der Menschen zu verkürzen, der Altar, um es zu verlängern. Dass die Steine „ganz“ (שְׁלֵמוֹת) sein sollen, zeigt ihm, dass jedes Werkzeug verboten ist, nicht nur eines aus Eisen. Der Netziv hört umgekehrt: Mit Eisen darf man die Steine nicht einmal berühren, auch wenn sie dabei heil bleiben.
 - *Darf man denn außerhalb des einen erwählten Ortes opfern?* Kap. 12 verbietet es, doch erst für die Zeit, in der Israel Ruhe hat (12,8–11). Dieser Altar diente nur für den einen Anlass (Hoffmann, Tigay).
 - *Wurde die Tora auf die Steine des Altars geschrieben?*
   - Ja: So die Mischna (Sota 7,5) und Rabbi Jose. In Jos 8,31–32 klingt es ebenso, denn vor dem Satz über die Schrift ist nur vom Altar die Rede.
-  - Nein, es waren andere Steine: So Luzzatto, Hoffmann und Tigay. Auf rohen Steinen lässt sich schlecht schreiben, und „ein Altar *aus Steinen*“ klingt nicht nach denen, von denen eben die Rede war. Jehoschua drückt sich nach Luzzatto nur knapp aus. Auch Rabbi Jehuda denkt an andere Steine, nämlich an die vom Lagerplatz in Gilgal.
+  - Nein, es waren andere Steine: So Luzzatto, Hoffmann und Tigay. Auf rohen Steinen lässt sich schlecht schreiben, und „ein Altar *aus Steinen*“ (מִזְבַּח אֲבָנִים) klingt nicht nach denen, von denen eben die Rede war. Jehoschua drückt sich nach Luzzatto nur knapp aus. Auch Rabbi Jehuda denkt an andere Steine, nämlich an die vom Lagerplatz in Gilgal.
 - *Warum Brandopfer?* Sie werden ganz verbrannt. Israel bekennt damit, dass sein ganzes Leben Gott gehört. Die Friedensopfer, von denen auch die Menschen essen, stehen für die Gemeinschaft mit ihm (Hoffmann).
 
 **7 „Schlachte Friedensopfer, iss dort und freu dich vor dem Ewigen, deinem Gott.“**
@@ -78,7 +78,7 @@ Zu einem Bund gehört ein Mahl, so war es auch am Sinai (Ex 24,5.11; Hoffmann). 
 
 **8 „Schreibe auf die Steine alle Worte dieser Tora, klar und deutlich.“**
 Vor dem Altar und nach ihm ist von der Schrift die Rede. Nicht das Opfer ist also die Mitte der Feier, sondern der Text (Tigay, ähnlich Hoffmann). Daʿat Mikra erklärt die Wiederholung praktisch: Während man den Altar baute, trocknete der Kalk. Raschbam betont, dass die Tora so vor dem Volk stand, als es schwor, sie zu halten.
-- *Was heißt „klar und deutlich“?*
+- *Was heißt „klar und deutlich“ (בַּאֵר הֵיטֵב)?*
   - Gut lesbar geschrieben: So Ibn Esra, Hoffmann, Tigay und Alter.
   - In siebzig Sprachen: So die Mischna (Sota 7,5). Alle Völker sollten sie lesen können, und keines sollte sagen können, es habe nichts gewusst (Tigay). Leibtag übersetzt den Gedanken so: Schreibt es so, dass jeder es versteht.
 - *Wie lasen die Völker, wenn der Kalk den Stein bedeckte?* Darüber streiten zwei Lehrer im Talmud (Sota 35b).
@@ -88,14 +88,14 @@ Vor dem Altar und nach ihm ist von der Schrift die Rede. Nicht das Opfer ist als
 
 **9 Mosche und die levitischen Priester sprechen zu ganz Israel: „Sei still und höre, Israel! Heute bist du dem Ewigen, deinem Gott, zum Volk geworden.“**
 „Höre, Israel“ sagt Mosche öfter. Nur hier verlangt er vorher Stille (Tigay, Hoffmann). Ramban verteilt die Rollen: Die Priester rufen zur Ruhe, Mosche spricht den Satz.
-- *Was steckt in* hasket*, „sei still“?* Das Wort kommt in der Bibel nur hier vor. Der Talmud liest mehrere Ratschläge für das Lernen hinein (Berachot 63b). Bildet Gruppen, denn die Tora erwirbt man nur in Gemeinschaft. Und: erst schweigen und zuhören, dann zergliedern. Sforno versteht: Mach dir ein Bild davon. Verwandte Wörter im Arabischen und Akkadischen sichern die Bedeutung „schweigen“ (Tigay, Hoffmann).
+- *Was steckt in* hasket (הַסְכֵּת)*, „sei still“?* Das Wort kommt in der Bibel nur hier vor. Der Talmud liest mehrere Ratschläge für das Lernen hinein (Berachot 63b). Bildet Gruppen, denn die Tora erwirbt man nur in Gemeinschaft. Und: erst schweigen und zuhören, dann zergliedern. Sforno versteht: Mach dir ein Bild davon. Verwandte Wörter im Arabischen und Akkadischen sichern die Bedeutung „schweigen“ (Tigay, Hoffmann).
 - *Wurde Israel nicht schon beim Auszug oder am Sinai Gottes Volk (Ex 6,7; 19,5–6)?*
   - Heute wird der Bund von Moab geschlossen: So Ibn Esra, Hoffmann und Daʿat Mikra (siehe 26,16–18).
   - Erst jetzt kennt es alle Gebote: So Tigay. Am Horeb hatte das Volk Angst bekommen und Mosche gebeten, den Rest allein zu hören. Vierzig Jahre später hat er es weitergegeben. Der Satz sei wohl mehr feierliche Rede als Geschichtsschreibung.
   - Die Generation am Jordan soll sich angesprochen wissen: So Alter. In Schemot macht der Sinai Israel zum Volk, Dewarim legt alles Gewicht auf „heute“.
   - Jeden Tag neu: So Raschi mit dem Talmud (Berachot 63b). Es soll dir vorkommen, als wärst du heute in den Bund eingetreten.
   - Israel bekommt heute eine neue Aufgabe: So der Netziv, der den Vers an die Schrift in siebzig Sprachen anschließt (V. 8). Es soll Gottes Herrschaft in der Welt bekannt machen, und das können vor allem die, die die Tora gründlich lernen.
-- *„Bist geworden“:* Das Hebräische hat hier eine passive Form. Israel wurde von Gott dazu gemacht (Tigay).
+- *„Bist geworden“:* Das Hebräische hat hier eine passive Form (נִהְיֵיתָ). Israel wurde von Gott dazu gemacht (Tigay).
 
 **10 „Höre auf die Stimme des Ewigen, deines Gottes, und tu seine Gebote und Satzungen, die ich dir heute gebiete.“**
 Aus der Zugehörigkeit folgt eine Verantwortung. Mit fast denselben Worten geht es in 28,1 weiter: „Wenn du auf die Stimme des Ewigen hörst …“ (Hoffmann, Tigay). Daʿat Mikra erklärt so auch, warum das Volk innerhalb weniger Verse zweimal ermahnt wird: 26,16 schließt den zweiten Teil des Buches ab, die Gesetze. Hier beginnt der dritte.
@@ -105,7 +105,7 @@ Der Auftrag aus 11,29 wird nun ausgeführt. Mosche teilt die Stämme selbst ein.
 
 **12 „Diese sollen auf dem Berg Garizim stehen, um das Volk zu segnen: Schimon, Levi, Jehuda, Jissachar, Josef und Binjamin.“**
 **13 „Und diese sollen für den Fluch auf dem Berg Ebal stehen: Reuwen, Gad, Ascher, Sewulun, Dan und Naftali.“**
-Die Sprache nimmt Rücksicht. „Um das Volk zu segnen“ steht da, aber nicht „um das Volk zu verfluchen“. Das hat schon der Midrasch bemerkt (Netziv, Hoffmann, Daʿat Mikra, Tigay, Alter).
+Die Sprache nimmt Rücksicht. „Um das Volk zu segnen“ (לְבָרֵךְ אֶת־הָעָם) steht da, aber nicht „um das Volk zu verfluchen“. Das hat schon der Midrasch bemerkt (Netziv, Hoffmann, Daʿat Mikra, Tigay, Alter).
 - *Wer spricht den Segen und den Fluch, und welche Worte?*
   - Die Leviten sprechen, alle antworten: So die Mischna (Sota 7,5) und Raschi. Priester und Leviten stehen mit der Lade im Tal. Sie wenden sich zum Garizim: „Gesegnet der Mann, der kein Götterbild macht.“ Dann zum Ebal: „Verflucht der Mann, der ein Götterbild macht.“ Jedes Mal sagen beide Seiten „Amen“, und so geht es weiter bis V. 26. Auch Sforno folgt dem, und Raschbam lässt die Leviten sich ebenfalls bald hierhin, bald dorthin wenden.
   - Die Stämme sprechen, und zwar aus Kap. 28: So Ibn Esra (wie Hoffmann ihn versteht), Hoffmann und Tigay. Hoffmann macht es anschaulich. In 28,3–6 stehen sechs Sätze mit „Gesegnet“, in 28,16–19 sechs mit „Verflucht“, passend zu sechs und sechs Stämmen. Die zwölf Flüche der Leviten (V. 15–26) sind etwas Eigenes. Auch Luzzatto findet Segen und Fluch in Kap. 28, lässt sie aber von Jehoschua vorlesen.
@@ -117,37 +117,37 @@ Die Sprache nimmt Rücksicht. „Um das Volk zu segnen“ steht da, aber nicht �
 - *Levi steht auf dem Garizim und spricht doch in V. 14?*
   - Der Stamm stand oben, die Priester unten bei der Lade: So Rabbi Schimon im Jerusalemer Talmud und Hoffmann. „Die Leviten“ heißt in V. 14 so viel wie „die levitischen Priester“ in V. 9.
   - Die Ältesten oder die Diensttauglichen standen unten, die übrigen oben: So andere Lehrer (Sota 37a, Tosefta; bei Hoffmann).
-- *Konnte man sich verstehen?* Die Gipfel liegen etwa dreieinhalb Kilometer auseinander. Tigay hat nachgeforscht. „Auf dem Berg“ muss nicht „auf dem Gipfel“ heißen, man stand wohl an den Hängen. Im Osten des Tals sind die Berge nur rund fünfhundert Meter voneinander entfernt. Weiter westlich gibt es an zwei Stellen gegenüberliegende Buchten, die wie natürliche Theater wirken. Dort sind es anderthalb Kilometer. Bei ruhiger Luft und passendem Wetter, so ließ er sich von einem Fachmann für Akustik bestätigen, konnten sich zwei so große Gruppen hören. Auch Hoffmann übersetzt mit Rabbi (Sota 37a) „am Berg“ und verweist auf Jos 8,33.
+- *Konnte man sich verstehen?* Die Gipfel liegen etwa dreieinhalb Kilometer auseinander. Tigay hat nachgeforscht. „Auf dem Berg“ (עַל־הַר) muss nicht „auf dem Gipfel“ heißen, man stand wohl an den Hängen. Im Osten des Tals sind die Berge nur rund fünfhundert Meter voneinander entfernt. Weiter westlich gibt es an zwei Stellen gegenüberliegende Buchten, die wie natürliche Theater wirken. Dort sind es anderthalb Kilometer. Bei ruhiger Luft und passendem Wetter, so ließ er sich von einem Fachmann für Akustik bestätigen, konnten sich zwei so große Gruppen hören. Auch Hoffmann übersetzt mit Rabbi (Sota 37a) „am Berg“ und verweist auf Jos 8,33.
 - *Gab es Ähnliches anderswo?* Tigay und Alter verweisen auf den Bibelforscher Moshe Weinfeld: Griechische Siedler, die auf ein Götterwort hin eine Kolonie gründeten, sprachen ebenfalls Segen und Flüche und bauten Altäre. So beginnt hier Israels Leben als Volk im eigenen Land.
 
 **14 „Die Leviten sollen anheben und zu jedem Mann in Israel mit lauter Stimme sprechen:“**
 Zwölf Flüche folgen, auf jeden sagt das Volk „Amen“. Das macht aus ihnen einen Eid (siehe V. 15).
 - *Was verbindet die zwölf Taten?*
-  - Sie geschehen im Verborgenen: So Raschbam, Ibn Esra, Luzzatto, Hoffmann und Tigay. „Im Verborgenen“ steht ausdrücklich in V. 15 und 24. Raschbam erklärt, warum gerade dort. Götzendienst und Totschlag geschehen auch öffentlich, dann straft das Gericht. Die übrigen sind schon von sich aus heimlich. Er verweist auf 29,28: „Das Verborgene ist bei dem Ewigen, unserem Gott, das Offenbare bei uns.“
+  - Sie geschehen im Verborgenen: So Raschbam, Ibn Esra, Luzzatto, Hoffmann und Tigay. „Im Verborgenen“ (בַּסָּתֶר) steht ausdrücklich in V. 15 und 24. Raschbam erklärt, warum gerade dort. Götzendienst und Totschlag geschehen auch öffentlich, dann straft das Gericht. Die übrigen sind schon von sich aus heimlich. Er verweist auf 29,28: „Das Verborgene (הַנִּסְתָּרֹת) ist bei dem Ewigen, unserem Gott, das Offenbare bei uns.“
   - Eine Probe: Die Ehe eines anderen fehlt in der Liste. Raschbam hat eine Antwort. Wer fremde Häuser betritt, fällt auf. Bei Stiefmutter, Schwester und Schwiegermutter denkt sich niemand etwas.
   - Ein Zweifel: Alter fragt, ob man das Recht der Schwachen (V. 19) wirklich heimlich beugen kann.
 - *Warum muss das Volk sie verfluchen?*
-  - Zum Schutz der Gemeinschaft: So Luzzatto und Hoffmann. Israeliten haften füreinander. Wenn sie offenes Unrecht dulden, trifft es alle. Was aber könnten sie gegen Taten tun, von denen keiner weiß? Hier wird ihnen gesagt: Dafür steht der Täter allein ein. Der Fluch über ihn ist also ein Segen für die anderen. Luzzatto löst damit ein Rätsel in Jos 8,33–34. Dort heißt es, man habe „*zuerst* das Volk gesegnet“, und danach las Jehoschua Segen und Fluch vor. Der erste Segen, das waren diese Flüche.
+  - Zum Schutz der Gemeinschaft: So Luzzatto und Hoffmann. Israeliten haften füreinander. Wenn sie offenes Unrecht dulden, trifft es alle. Was aber könnten sie gegen Taten tun, von denen keiner weiß? Hier wird ihnen gesagt: Dafür steht der Täter allein ein. Der Fluch über ihn ist also ein Segen für die anderen. Luzzatto löst damit ein Rätsel in Jos 8,33–34. Dort heißt es, man habe „*zuerst* (בָּרִאשֹׁנָה) das Volk gesegnet“, und danach las Jehoschua Segen und Fluch vor. Der erste Segen, das waren diese Flüche.
   - Zwei Folgen nennt Luzzatto. Der Sünder kann sich nicht mehr damit trösten, dass die Menge der Guten ihn deckt. Und die Guten müssen nicht verzweifeln, weil irgendwo jemand heimlich sündigt.
   - Aber wurde nicht ganz Israel wegen Achan bestraft, der heimlich vom Gebannten nahm (Jos 7)? Luzzatto stellt sich die Frage selbst. Was in den Häusern geschieht, muss die Gemeinde nicht ausforschen. Für geweihtes Gut aber hätte sie Wächter aufstellen müssen.
   - Weil die Mächtigen gemeint sind: So Sforno. Solche Sünden begingen vor allem die Oberen, und das einfache Volk konnte sie nicht hindern. Jecheskel wirft den Fürsten Jerusalems fast dieselbe Liste vor (Ez 22,6–12).
   - Als Eid: So Tigay. Fürchten muss man eine Strafe auch dann, wenn einen niemand sieht. Er vergleicht Schaul, der mit „Verflucht der Mann, der vor dem Abend isst“ sein ganzes Heer band (1 Sam 14,24). Hethitische Soldaten mussten Flüche mit „So sei es“ bestätigen. Und eine Inschrift in der Synagoge von En Gedi (um das 6. Jh.) bedroht jeden, der bestimmte Regeln der Gemeinde bricht oder ihre Berufsgeheimnisse verrät. Dann heißt es: „Das ganze Volk sage: Amen.“
 - *Warum gerade diese Sünden?* Erschöpfend ist die Liste nicht. Hoffmann vermutet solche, die am ehesten zu befürchten waren, sei es nach ägyptischem und kanaanäischem Brauch, sei es bei den Herrschenden. Auch Daʿat Mikra denkt an die Kanaaniter: Israel brauchte im neuen Land feste Schranken, um ihre Lebensweise nicht zu übernehmen. Er zeigt auch, wie sie den Zehn Worten entsprechen: Götterbild, Eltern, fremdes Gut, Ehe und Familie, Leben. Tigay vergleicht kurze Listen wie Ps 15 und Ez 18, die man leicht auswendig lernen konnte. Die Taten sind für ihn in Kreisen angeordnet: außen das Verhältnis zu Gott (V. 15 und 26), dann das zum Nächsten (V. 16–19 und 24–25), in der Mitte die geschlechtlichen Vergehen (V. 20–23).
-- *Warum klingen die Sätze so gleichförmig?* Olam ha-Tanach hört einen festen Takt. Auf *arur* („verflucht“) folgt die Tat und wen oder was sie trifft, zusammen vier Schläge, etwa in V. 16: *arur makle awiw we-immo*. Das passt zu einer Feier, bei der das Volk jedes Mal antwortet. Nicht alle zwölf Sätze halten diesen Takt genau ein.
-  - Das Gegenstück steht in Schemot: „Wer einen Menschen schlägt, sodass er stirbt, muss sterben“ (Ex 21,12; ähnlich 21,15–17 und 22,18). Dort sind es fünf Schläge, und am Ende steht die Todesstrafe. Jene Sätze gelten Taten, die bekannt sind und die das Gericht bestrafen muss. Unsere gelten den verborgenen, und an die Stelle des Urteils tritt der Fluch (Olam ha-Tanach).
+- *Warum klingen die Sätze so gleichförmig?* Olam ha-Tanach hört einen festen Takt. Auf *arur* (אָרוּר, „verflucht“) folgt die Tat und wen oder was sie trifft, zusammen vier Schläge, etwa in V. 16: *arur makle awiw we-immo* (אָרוּר מַקְלֶה אָבִיו וְאִמּוֹ). Das passt zu einer Feier, bei der das Volk jedes Mal antwortet. Nicht alle zwölf Sätze halten diesen Takt genau ein.
+  - Das Gegenstück steht in Schemot: „Wer einen Menschen schlägt, sodass er stirbt, muss sterben“ (Ex 21,12; ähnlich Ex 21,15–17 und 22,18). Dort sind es fünf Schläge, und am Ende steht die Todesstrafe. Jene Sätze gelten Taten, die bekannt sind und die das Gericht bestrafen muss. Unsere gelten den verborgenen, und an die Stelle des Urteils tritt der Fluch (Olam ha-Tanach).
 - *Zwölf Flüche, zwölf Stämme?* So Raschbam und Alter. Rabbi Mosche der Prediger (bei Raschi) zählt anders. Elf Flüche nennen eine bestimmte Tat und gelten elf Stämmen. Schimon ging leer aus. Mosche wollte ihn vor seinem Tod nicht segnen (Kap. 33), darum verfluchte er ihn auch nicht.
-- *Wie klang die „laute Stimme“?* Der Jerusalemer Talmud (Sota 7,2) hört in *kol ram* die Stimme des Erhabenen: Gott ließ seine Stimme mit ihrer erklingen. Rabbi Jizchak meint, sie sei nicht zu leise und nicht zu laut gewesen. Für den Netziv gehört beides zusammen. Die Leviten sprachen, wie man mit seinem Nächsten redet, und doch hörte sie dank Gottes Hilfe jeder.
+- *Wie klang die „laute Stimme“?* Der Jerusalemer Talmud (Sota 7,2) hört in *kol ram* (קוֹל רָם) die Stimme des Erhabenen: Gott ließ seine Stimme mit ihrer erklingen. Rabbi Jizchak meint, sie sei nicht zu leise und nicht zu laut gewesen. Für den Netziv gehört beides zusammen. Die Leviten sprachen, wie man mit seinem Nächsten redet, und doch hörte sie dank Gottes Hilfe jeder.
 
 **15 „Verflucht der Mann, der ein geschnitztes oder gegossenes Bild macht, dem Ewigen ein Gräuel, ein Werk von Handwerkerhänden, und es im Verborgenen aufstellt.“ Und das ganze Volk soll antworten und sagen: „Amen.“**
 Der erste Fluch gilt der Sünde, aus der die anderen folgen können: Wer Gott nicht treu ist, den binden auch seine Gebote nicht (Tigay). Ibn Esra sieht in V. 15 und 16 eine Ordnung: erst zwischen dem Menschen und seinem Schöpfer, dann zwischen ihm und seinen Eltern.
 - *Welcher Götzendienst ist gemeint?* Nach Hoffmann der feinere, bei dem jemand den wahren Gott in einem Bild darstellt. Er denkt an einen reichen Mann wie Micha, der einen Künstler bezahlt und das Bild vor Dieben versteckt (Ri 17–18). Tigay schließt jede Art von Götterbild ein. Der Netziv findet sogar den Handwerker mitgemeint, der es für einen Fremden herstellt.
 - *Warum „ein Werk von Handwerkerhänden“?* Für Tigay ist das der stärkste Einwand der Bibel gegen Götzen: Menschen haben sie gemacht (4,28).
 - *Kam das vor?* Der Vers rechnet damit, dass man sich verstecken muss. Dazu passt, dass man in israelitischen Orten viel weniger Götterbilder gefunden hat als bei den Nachbarn (Tigay).
-- *Was heißt „verflucht“?* Dem Unglück preisgegeben, das Gott verhängt. Andere Texte malen es aus. Eine Grabinschrift aus Jerusalem (8. Jh. v.) sagt knapp: „Verflucht der Mann, der dies öffnet.“ Phönizische Gräber zählen auf, was ihm geschehen soll (Tigay). Die Weisen hören in *arur* auch den Ausschluss aus der Gemeinde (Schewuot 36a; bei Hoffmann).
-- *Was tut, wer „Amen“ sagt?* Er macht die Worte zu seinen eigenen. „Amen“ nach einem Eid gilt so viel, als hätte man ihn selbst gesprochen (Schewuot 29b; bei Tigay, ähnlich Hoffmann). Das Wort kommt von „fest“ und heißt: So soll es sein. Ebenso antwortet die verdächtigte Frau in Num 5,22.
+- *Was heißt „verflucht“ (אָרוּר)?* Dem Unglück preisgegeben, das Gott verhängt. Andere Texte malen es aus. Eine Grabinschrift aus Jerusalem (8. Jh. v.) sagt knapp: „Verflucht der Mann, der dies öffnet.“ Phönizische Gräber zählen auf, was ihm geschehen soll (Tigay). Die Weisen hören in *arur* auch den Ausschluss aus der Gemeinde (Schewuot 36a; bei Hoffmann).
+- *Was tut, wer „Amen“ (אָמֵן) sagt?* Er macht die Worte zu seinen eigenen. „Amen“ nach einem Eid gilt so viel, als hätte man ihn selbst gesprochen (Schewuot 29b; bei Tigay, ähnlich Hoffmann). Das Wort kommt von „fest“ und heißt: So soll es sein. Ebenso antwortet die verdächtigte Frau in Num 5,22.
 
 **16 „Verflucht, wer seinen Vater oder seine Mutter geringschätzt.“**
-„Ehren“ heißt im Hebräischen wörtlich „schwer nehmen“, das Verb hier „leicht nehmen“. Es ist also das genaue Gegenteil des Gebots der Elternehre (Tigay, Hoffmann). Gemeint sind nicht nur Worte. In der Familie bleibt so etwas verborgen: Kein Fremder ist dabei (Raschbam), und Eltern machen es nicht bekannt (Hoffmann).
+„Ehren“ (כַּבֵּד) heißt im Hebräischen wörtlich „schwer nehmen“, das Verb hier (מַקְלֶה) „leicht nehmen“. Es ist also das genaue Gegenteil des Gebots der Elternehre (Tigay, Hoffmann). Gemeint sind nicht nur Worte. In der Familie bleibt so etwas verborgen: Kein Fremder ist dabei (Raschbam), und Eltern machen es nicht bekannt (Hoffmann).
 
 **17 „Verflucht, wer die Grenze seines Nächsten verrückt.“**
 Das Verbot steht in 19,14. Man versetzt nachts den Stein und stiehlt so ein Stück Feld (Daʿat Mikra). Beweisen lässt es sich schwer. Darum rief man im ganzen Alten Orient die Götter an; babylonische Grenzsteine tragen Flüche gegen jeden, der sie bewegt. In Israel kommt hinzu, dass Gott selbst das Land durch das Los verteilt hat (Tigay). Nach Hoffmann stiehlt der Täter seinem Nachbarn das Teuerste, das Erbe der Väter.
@@ -162,7 +162,7 @@ Das Verbot steht in 24,17. Beugt ein Richter das Recht anderer Leute, so protest
 
 **20 „Verflucht, wer bei der Frau seines Vaters liegt, denn er hat die Decke seines Vaters aufgedeckt.“**
 Gemeint ist eine andere Frau des Vaters, auch nach dem Tod des Vaters oder einer Scheidung (Alter, Tigay; vgl. 23,1). Tigay schließt hier auch den Verkehr zu Lebzeiten des Vaters ein und sogar die eigene Mutter. In Lev 20,11 steht darauf der Tod. Man lebt im selben Haus, darum schöpft niemand Verdacht (Raschbam, Daʿat Mikra).
-- *Warum so umschreibend?* Lev 20,11 spricht offen von der „Blöße“ des Vaters, weil die Schwere der Strafe es verlangt. Hier genügt nach Ramban die ehrerbietige Wendung. Das Tuch über seiner Frau aufzuheben kränkt den Vater schon genug, um unter den Fluch von V. 16 zu fallen.
+- *Warum so umschreibend?* Lev 20,11 spricht offen von der „Blöße“ (עֶרְוַת) des Vaters, weil die Schwere der Strafe es verlangt. Hier genügt nach Ramban die ehrerbietige Wendung (כְּנַף אָבִיו). Das Tuch über seiner Frau aufzuheben kränkt den Vater schon genug, um unter den Fluch von V. 16 zu fallen.
 - *Warum fehlt hier der Absatz?* In den Torarollen steht vor jedem Fluch ein kleiner Zwischenraum, nur zwischen V. 19 und 20 nicht.
   - Die Tat verletzt zugleich einen Menschen, wie die in V. 19: So vermutet Hoffmann.
   - Niemand soll sagen, was er mit seinem Körper tue, schade ja keinem: So eine der Erklärungen in Daʿat Mikra. Unrecht am Nächsten und Unzucht stehen darum in einem Atemzug.
@@ -181,24 +181,24 @@ Siehe Lev 18,17 und 20,14. Die Mutter ist oft im Haus ihrer Tochter, keiner denk
 Totschlag vor Zeugen kommt vor Gericht, dieser nicht (Daʿat Mikra, Raschbam).
 - *Welcher Schlag?*
   - Der tödliche: So Hoffmann mit Gersonides.
-  - Jeder heimliche Angriff: So Tigay. Das Verb lässt beides zu, vielleicht mit Absicht.
+  - Jeder heimliche Angriff: So Tigay. Das Verb (מַכֵּה) lässt beides zu, vielleicht mit Absicht.
   - Der mit der Zunge: So Raschi und das Targum Jonatan. Wer andere verleumdet, schlägt aus dem Dunkeln. Hoffmann findet auch darin einen Bezug zu „Du sollst nicht morden“: Der Verleumder tötet Ehre, Glück und Frieden (mit Hirsch).
 
 **25 „Verflucht, wer Bestechung nimmt, um einen Menschen zu erschlagen, unschuldiges Blut.“**
 - *Wer ist gemeint?*
   - Der Richter, der gegen Geld einen Unschuldigen verurteilt: So die meisten, wie Ibn Esra berichtet. Auch Tigay hält das für das Wahrscheinlichste, denn sonst richten sich die Verbote der Bestechung an Richter (Ex 23,7–8).
   - Der falsche Zeuge: So Ibn Esra selbst.
-  - Der bezahlte Mörder: So Alter. „Einen Menschen erschlagen“ heißt sonst, ihn mit Gewalt zu töten. Und das Wort für „Bestechung“ kann auch einfach „Zahlung“ bedeuten (1 Kön 15,19).
+  - Der bezahlte Mörder: So Alter. „Einen Menschen erschlagen“ (לְהַכּוֹת נֶפֶשׁ) heißt sonst, ihn mit Gewalt zu töten. Und das Wort für „Bestechung“ (שֹׁחַד) kann auch einfach „Zahlung“ bedeuten (1 Kön 15,19).
   - Wer andere ans Messer liefert: So Sforno. Doeg und die Leute von Sif verrieten David und seine Helfer, um Schaul zu gefallen oder daran zu verdienen (1 Sam 22–23).
   - Wer für Geld wegsieht: So der Netziv. Er sieht, wie einer erschlagen wird, und könnte es verhindern.
 
 **26 „Verflucht, wer die Worte dieser Tora nicht aufrecht hält, sie zu tun.“ Und das ganze Volk soll sagen: „Amen.“**
 Der letzte Fluch nennt keine einzelne Tat. Er fasst alles zusammen (Raschi, Daʿat Mikra, Tigay, Alter).
 - *Ist damit jeder verflucht, der einmal ein Gebot übertritt?*
-  - Nein: So Ramban. Es heißt nicht „wer nicht *tut*“, sondern „wer nicht *aufrecht hält*“. Gemeint ist, wer ein Gebot nicht als wahr anerkennt oder es für abgeschafft erklärt. Wer aus Begierde Verbotenes isst oder aus Trägheit keine Laubhütte baut, fällt nicht darunter. Ihm folgt Hoffmann, ähnlich denkt Sforno.
-  - Es geht um das, was im Verborgenen geschieht: So Raschbam und Ibn Esra. Nach Ibn Esra galten die elf Flüche den Verboten. Dieser gilt dem, der heimlich die Gebote unterlässt, die ein Tun verlangen, denn es heißt „sie zu *tun*“.
-- *Kann die Tora fallen, dass man sie „aufrichten“ muss?* So fragt der Jerusalemer Talmud (Sota 7,4; bei Ramban).
-  - Wer andere stützen könnte und es nicht tut: Rabbi Tanchum bar Chija lehrt: Selbst wenn einer gelernt, gelehrt, gehalten und getan hat, steht er unter diesem Fluch, wenn es in seiner Hand lag, die Tora zu stärken, und er es unterließ. Rabbi Jirmeja fügt im Namen Rabbi Chijas bar Abba das Gegenstück an: Wer selbst nichts gelernt hat und auch nicht die Mittel hatte zu helfen, und es dennoch tat, steht unter dem Segen. Ramban denkt dabei an Könige und Fürsten. König Joschija zerriss bei diesem Wort seine Kleider und sagte: „An mir ist es, sie aufzurichten.“ Für den Netziv trifft es auch den, der Lernende nicht unterstützt.
-  - Der Synagogendiener: Einige bezogen den Satz auf ihn, weil er dafür sorgt, dass die Torarolle nicht umfällt. Ramban schlägt eine schöne Deutung vor. Gemeint sei, wer die Rolle nicht vor der Gemeinde *hochhebt*. Alle, Männer und Frauen, sollen die Schrift sehen, sich verneigen und sagen: „Das ist die Tora, die Mosche den Kindern Israels vorlegte“ (4,44). So tut man es bis heute.
+  - Nein: So Ramban. Es heißt nicht „wer nicht *tut*“, sondern „wer nicht *aufrecht hält*“ (לֹא־יָקִים). Gemeint ist, wer ein Gebot nicht als wahr anerkennt oder es für abgeschafft erklärt. Wer aus Begierde Verbotenes isst oder aus Trägheit keine Laubhütte baut, fällt nicht darunter. Ihm folgt Hoffmann, ähnlich denkt Sforno.
+  - Es geht um das, was im Verborgenen geschieht: So Raschbam und Ibn Esra. Nach Ibn Esra galten die elf Flüche den Verboten. Dieser gilt dem, der heimlich die Gebote unterlässt, die ein Tun verlangen, denn es heißt „sie zu *tun*“ (לַעֲשׂוֹת אוֹתָם).
+- *Kann die Tora fallen, dass man sie „aufrichten“ (יָקִים) muss?* So fragt der Jerusalemer Talmud (Sota 7,4; bei Ramban).
+  - Wer andere stützen könnte und es nicht tut: Rabbi Tanchum bar Chija lehrt: Selbst wenn einer gelernt, gelehrt, gehalten und getan hat, steht er unter diesem Fluch, wenn es in seiner Hand lag, die Tora zu stärken, und er es unterließ. Rabbi Jirmeja fügt im Namen Rabbi Chijas bar Abba das Gegenstück an: Wer selbst nichts gelernt hat und auch nicht die Mittel hatte zu helfen, und es dennoch tat, steht unter dem Segen. Ramban denkt dabei an Könige und Fürsten. König Joschija zerriss bei diesem Wort (יָקִים) seine Kleider und sagte: „An mir ist es, sie aufzurichten.“ Für den Netziv trifft es auch den, der Lernende nicht unterstützt.
+  - Der Synagogendiener: Einige bezogen den Satz auf ihn, weil er dafür sorgt, dass die Torarolle nicht umfällt. Ramban schlägt eine schöne Deutung vor. Gemeint sei, wer die Rolle nicht vor der Gemeinde *hochhebt* (יָקִים). Alle, Männer und Frauen, sollen die Schrift sehen, sich verneigen und sagen: „Das ist die Tora, die Mosche den Kindern Israels vorlegte“ (4,44). So tut man es bis heute.
 - *Eine Wirkung in der Antike:* Die Gemeinschaft von Qumran nahm dieses Kapitel und 29,17–20 als Vorbild. Wenn sie den Bund erneuerte, verfluchten Priester und Leviten jeden, der nur zum Schein eintrat, und alle antworteten: „Amen, amen“ (Tigay).
   - Die Rollen waren verteilt: Die Priester segneten „alle Männer des Loses Gottes“, die Leviten verfluchten „alle Männer des Loses Belials“. So sollte es Jahr für Jahr geschehen, heißt es in der Gemeinderegel (bei Olam ha-Tanach). Aus der einmaligen Feier am Ebal war ein jährlicher Brauch geworden.
