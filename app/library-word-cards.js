@@ -159,7 +159,7 @@ window.LibraryWordCards = (() => {
         x.forms.forEach((f,i)=>{const features={},keys=['pos','stem','tense','person','gender','number','voice','state'];f[1].forEach((v,j)=>{if(v&&!['NA','unknown','n/a'].includes(v))features[keys[j]]=[window.SyriacMorph.describe({[['sp','vs','vt','ps','gn','nu','vo','st'][j]]:v},s=>s)[j===0?'pos':'info']||v];});rows.push({form:f[0],features,corpus:'Peshitta',hits:f[2].map((r,j)=>({id:m.key+':'+i+':'+j,title:D.books[r[0]][0],version:D.books[r[0]][1],path:[r[1]-1],label:String(r[2]),n:r[3],corpus:'Peshitta',targetForms:[f[0]]}))});});
       }else if(m.kind==='targum'){
         const D=await loadTForms(),mdl=window.TargumForms.model(D,m.id);if(!mdl)continue;
-        mdl.forms.forEach((f,i)=>{const hits=window.TargumForms.refs(D,mdl,String(i)).map((r,j)=>({id:m.key+':'+i+':'+j,title:r.title,version:r.vt,path:[r.ch-1],label:String(r.v),n:r.n,corpus:D.B.find(b=>b[0]===r.title&&b[1]===r.vt)?.[2]||'Targumim',targetForms:[f.f]}));for(const corpus of new Set(hits.map(h=>h.corpus)))rows.push({form:f.f,features:Object.fromEntries(f.key.split('.').flatMap((v,j)=>v&&v!=='-'?[[['pos','stem','state','number','gender'][j],[window.TargumForms.describe(v)]]]:[])),corpus,hits:hits.filter(h=>h.corpus===corpus)});});
+        mdl.forms.forEach((f,i)=>{const hits=window.TargumForms.refs(D,mdl,String(i)).map((r,j)=>({id:m.key+':'+i+':'+j,title:r.title,version:r.vt,path:[r.ch-1],label:String(r.v),n:r.n,corpus:D.B.find(b=>b[0]===r.title&&b[1]===r.vt)?.[2]||'Targumim',targetForms:[f.f]}));for(const corpus of new Set(hits.map(h=>h.corpus)))rows.push({form:f.f,features:window.TargumForms.features(f.key),corpus,hits:hits.filter(h=>h.corpus===corpus)});});
       }else if(!m.root){const D=await loadForms(),mdl=window.Forms.model(D,m.id);if(mdl)rows.push(...api.base({D,mdl,F:window.Forms,greek:false}).map(r=>({...r,hits:r.hits.map(h=>({...h,id:m.key+':'+h.id}))})));}
       rows.slice(firstRow).forEach(r=>{r.features.lemma=[m.label+(m.gloss?' · '+m.gloss:'')];});
     }
@@ -619,7 +619,7 @@ window.LibraryWordCards = (() => {
     else if (fmTab === 'forms') { const c = body.querySelector('.fmF.cur'); if (c) c.scrollIntoView({ block: 'center' }); }
   }
   let targumFormsP = null;
-  const loadTForms = () => targumFormsP || (targumFormsP = lazyScript('targum-forms.js', () => window.TARGUM_FORMS).catch(e => { targumFormsP = null; throw e; }));
+  const loadTForms = () => targumFormsP || (targumFormsP = Promise.all([lazyScript('targum-forms.js', () => window.TARGUM_FORMS), lazyScript('targum-jonathan-wordforms.js', () => window.TARGUM_JONATHAN_WORDFORMS).catch(() => null)]).then(([D, J]) => (window.TARGUM_FORMS = window.TargumForms.withJonathan(D, J))).catch(e => { targumFormsP = null; throw e; }));
   async function openTForms(id, info, tab, rest) {
     const lemma = 'tg:' + id;
     fmHistOpen(false, lemma, { ...(info || {}), targum: true }, tab, rest);corpora.reset();
@@ -630,10 +630,10 @@ window.LibraryWordCards = (() => {
     if (token !== wcToken) return;
     const F = window.TargumForms, mdl = D && F.model(D, id);
     if (!mdl || !mdl.total) { body.innerHTML = card.innerHTML = `<p class="muted">${host.esc(I18N.t('Zu diesem Wort sind keine Formen verzeichnet.'))}</p>`; return; }
-    const lex = D.L[id][0];
-    fmCur = { D, mdl, lemma, lem: [lex[0], lex[2]], F, targum: id };
+    const lex = D.L[id][0], gloss = I18N.lang === 'de' && lex[3] || lex[2];
+    fmCur = { D, mdl, lemma, lem: [lex[0], gloss], F, targum: id };
     fmShowTab();
-    host.$('#fmHead').innerHTML = `<span class="fmLem" lang="arc" dir="rtl">${host.esc(lex[0])}</span><span class="fmGloss">${host.esc(lex[2])}</span><button type="button" class="wdict" data-q="${host.esc(lex[0])}">Im Wörterbuch nachschlagen</button><span class="fmCnt">${host.esc(I18N.t('{} Belege in den Targumim · {} verschiedene Formen', wcNum(mdl.total), wcNum(F.topForms(mdl).kinds)))}</span>`;
+    host.$('#fmHead').innerHTML = `<span class="fmLem" lang="arc" dir="rtl">${host.esc(lex[0])}</span><span class="fmGloss">${host.esc(gloss)}</span><button type="button" class="wdict" data-q="${host.esc(lex[0])}">Im Wörterbuch nachschlagen</button><span class="fmCnt">${host.esc(I18N.t('{} Belege in den Targumim · {} verschiedene Formen', wcNum(mdl.total), wcNum(F.topForms(mdl).kinds)))}</span>`;
     body.innerHTML = F.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: info });
     wcRender(token, info); p.scrollTop = 0;
     if (rest) fmRestBase(rest);
@@ -663,7 +663,7 @@ window.LibraryWordCards = (() => {
       <section class="wcSec" id="wcTr" hidden></section>
       <section class="wcSec" id="wcOv" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
-      <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
+      <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch; dazu Targum Jonathan zu den Propheten nach Safrans Wortbestimmung (2026 mit Claude gelesen). Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
     if (!greek && !targum && wcIsName(fmCur.lem, family)) { // Eigenname: Plätze oben, Knöpfe zur Verteilung, Grammatik darunter; nur eine Form: keine Formenliste
       card.insertAdjacentHTML('afterbegin', '<div data-slot="person"></div><div data-slot="place"></div><div data-slot="dahpn"></div><div data-slot="onoma"></div>');
       const dist = card.querySelector('#wcDist'); dist.querySelector('.wcTop')?.after(card.querySelector('.wcAct')); dist.insertAdjacentHTML('afterend', '<div data-slot="gram"></div>');
@@ -2043,7 +2043,7 @@ window.LibraryWordCards = (() => {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !host.$('#formsPanel').dataset.embedded && !host.$('#formsPanel').hidden && !host.$('#formsPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) closeForms(); });
   // Belegstellen einer Form: nach Büchern geordnet, als Zeile unter der Tabellenzeile
   function fmBook(b) { // griechische Bücher in zwei Fassungen tragen ein Kennzeichen: „Judges (B)“, „Daniel (Theodotion)“
-    const m = /^(.*?)( \((?:A|B|Theodotion|Sinaiticus|Onkelos|Neofiti 1|Pseudo-Jonathan)\))?$/.exec(b), base = m[1];
+    const m = /^(.*?)( \((?:A|B|Theodotion|Sinaiticus|Onkelos|Neofiti 1|Pseudo-Jonathan|Targum Jonathan)\))?$/.exec(b), base = m[1];
     return ((I18N.lang === 'de' && host.deNames(base).split(' / ')[0]) || base) + (m[2] || '');
   }
   function fmRefs(chip, all) {

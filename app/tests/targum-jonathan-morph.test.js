@@ -30,3 +30,15 @@ test('Grammatiksuche: Itpaal, Suffix und Grundform finden die richtigen Wortteil
   assert(find('Isaiah', '', { pos: 'Nc', suffix: '1', state: 'c' }).length === 0); // mit Suffix steht kein eigener Status
   assert.strictEqual(new Set(TJ.BOOKS).size, 21);
 });
+
+test('Wortkarten: jedes Wortteil steht im Formenindex, mit den Tora-Targumim zusammengeführt', () => {
+  load('targum-forms.js'); load('targum-jonathan-wordforms.js'); const F = require('../targum-forms-core'), D0 = window.TARGUM_FORMS, J = window.TARGUM_JONATHAN_WORDFORMS, D = F.withJonathan(D0, J), want = new Map(), M = window.TARGUM_JONATHAN_MORPH;
+  assert.strictEqual(J.total, 213586); assert.deepStrictEqual(J.B.map(b => b[0]), TJ.BOOKS); assert.strictEqual(D.B.length, 36); assert.strictEqual(D.groups.reduce((n, g) => n + g[1], 0), 36);
+  for (const b of TJ.BOOKS) for (const p of TJ.parts(M[b])) { const k = [TJ.lexId(p.lex), b, p.c + 1, p.v + 1].join('§'); want.set(k, (want.get(k) || 0) + 1); }
+  let n = 0; for (const id of Object.keys(J.L)) { const mdl = F.model(D, id), all = mdl.forms.map((_, i) => i).join(',');
+    for (const r of F.refs(D, mdl, all)) if (r.vt.startsWith('Targum Jonathan')) { assert.strictEqual(want.get([id, r.title, r.ch, r.v].join('§')), r.n, id + r.title + r.ch + ':' + r.v); n += r.n; }
+    const old = D0.L[id] ? F.model(D0, id).total : 0; assert.strictEqual(mdl.total, old + F.model(J, id).total); }
+  assert.strictEqual(n, 213586);
+  assert.strictEqual(F.describe('J:verb.G.perf.3ms'), 'Verb · Peal · Perfekt · 3. Person · maskulin · Singular'); assert.deepStrictEqual(F.features('J:verb.G.perf.3ms'), { pos: ['Verb'], stem: ['Peal (G)'], tense: ['Perfekt'], person: ['3. Person'], gender: ['maskulin'], number: ['Singular'] });
+  assert.deepStrictEqual(F.features('verb.G.-.-.-'), { pos: ['Verb'], stem: ['Peal (G)'] });
+});

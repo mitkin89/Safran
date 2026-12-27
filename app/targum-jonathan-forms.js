@@ -30,6 +30,8 @@
     for (let c = 0; c < D.V.length; c++) for (let v = 0; v < D.V[c].length; v++) { const ws = D.V[c][v].split(' ');
       for (let w = 0; w < ws.length; w++) { let at = 0; for (const p of ws[w].split('+')) { const [len, l, m] = p.split('/').map(Number); yield { c, v, w, at, len, lex: D.L[l], tag: D.T[m] }; at += len; } } }
   }
-  const api = { BOOKS, file, describe, gram, words, parts, EXTRA_STEMS: ['Sh', 'Sht', 'PO', 'POT', 'Q', 'Qt'].map(k => [STEM[k] || k, VS[k]]) };
+  // Lexem für die Wortkarte: Nummer des ETCBC-Targum-Lexikons, sonst Grundform und Bedeutung
+  const lexId = l => l[3] || 'j:' + l[0] + '|' + l[2];
+  const api = { BOOKS, file, lexId, describe, gram, words, parts, EXTRA_STEMS: ['Sh', 'Sht', 'PO', 'POT', 'Q', 'Qt'].map(k => [STEM[k] || k, VS[k]]) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.TargumJonathanForms = api;
 })(typeof window !== 'undefined' ? window : globalThis);

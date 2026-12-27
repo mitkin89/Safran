@@ -228,6 +228,29 @@ window.LibraryWordPopup = (() => {
   // Targum Jonathan: Wörter bestimmter Bücher nach targum-jonathan-morph/<Buch>.js anklickbar machen (Teile einzeln, Karte fürs ganze Wort)
   const TJ = window.TargumJonathanForms, TJ_BOOKS = new Set(TJ?.BOOKS), tjP = new Map();
   const loadTj = title => { if (!tjP.has(title)) tjP.set(title, lazyScript(TJ.file(title), () => window.TARGUM_JONATHAN_MORPH?.[title]).catch(() => { tjP.delete(title); return null; })); return tjP.get(title); };
+  function tjBox(D, word, parts, where) {
+    const box = document.createElement('span'); box.className = 'tjw'; box.dataset.at = where; let at = 0;
+    parts.forEach(([len, lex, tag]) => { const s = document.createElement('span'); s.className = 'wt'; s.dataset.l = TJ.lexId(D.L[lex]); s.dataset.m = D.T[tag]; s.dataset.tj = lex; s.textContent = word.slice(at, at += len); box.append(s); });
+    return box;
+  }
+  // Interlinear: die Targum-Wörter unter dem hebräischen Text ebenso anklickbar machen (data-tw = Nummer des Wortes im Targum-Vers ab 0)
+  async function targumInterlinearWords(cell, name, title, chap, v, html) {
+    const spans = [...cell.querySelectorAll(`.ilt[data-tr="${name}"] [data-tw]`)]; if (!spans.length || !html) return;
+    if (name === 'Jonathan') {
+      const D = await loadTj(title), words = D?.V[chap - 1]?.[v - 1]?.split(' '), all = String(html).replace(/<[^>]+>/g, '').trim().split(/\s+/); if (!words) return;
+      const nr = new Map(); all.forEach((w, i) => { if (/[א-ת]/.test(w)) nr.set(i, nr.size); }); if (nr.size !== words.length) return; // andere Textfassung
+      for (const s of spans) {
+        const n = nr.get(+s.dataset.tw), m = n != null && /^(.*?)([:.,׃;]*)$/.exec(s.textContent), parts = m && words[n].split('+').map(p => p.split('/').map(Number));
+        if (!parts || s.querySelector('.wt') || parts.reduce((a, p) => a + p[0], 0) !== m[1].length) continue;
+        s.replaceChildren(tjBox(D, m[1], parts, `${chap}:${v}.${n + 1}`), m[2]);
+      }
+      return;
+    }
+    // Tora-Targumim: die Wortteile stehen schon bestimmt im Text
+    const box = document.createElement('template'); box.innerHTML = html; const words = [[]], walk = document.createTreeWalker(box.content, NodeFilter.SHOW_TEXT);
+    for (let nd; (nd = walk.nextNode()); ) nd.data.split(/(\s+)/).forEach(t => { if (/^\s+$/.test(t)) { if (words.at(-1).length) words.push([]); } else if (t) { const o = nd.parentElement?.closest('.wt'), s = document.createElement('span'); s.textContent = t; if (o) { s.className = 'wt'; s.dataset.l = o.dataset.l; s.dataset.m = o.dataset.m; } words.at(-1).push(s); } });
+    for (const s of spans) { const w = words[+s.dataset.tw]; if (w && !s.querySelector('.wt') && w.map(x => x.textContent).join('') === s.textContent) s.replaceChildren(...w); }
+  }
   async function decorateTargumJonathan() {
     const view = reader.view, title = view?.group?.title, path = view?.sections?.[view.idx]?.path; if (!TJ_BOOKS.has(title) || !Number.isInteger(path?.[0])) return;
     const cells = $$('#rOut .cell[data-rel]').filter(c => c.dataset.rel.includes('/Targum Jonathan (Mikraot Gedolot')); if (!cells.length) return;
@@ -241,8 +264,7 @@ window.LibraryWordPopup = (() => {
       if (nodes.length !== parts.length || nodes.some((n, i) => n.word.length !== parts[i].reduce((a, p) => a + p[0], 0))) continue; // andere Textfassung
       for (let i = nodes.length - 1; i >= 0; i--) {
         const { nd, start, word } = nodes[i], rest = start ? nd.splitText(start) : nd; if (word.length < rest.data.length) rest.splitText(word.length);
-        const box = document.createElement('span'); box.className = 'tjw'; box.dataset.at = `${path[0] + 1}:${verse}.${i + 1}`; rest.replaceWith(box); let at = 0;
-        parts[i].forEach(([len, lex, tag]) => { const s = document.createElement('span'); s.className = 'wt'; s.dataset.l = D.L[lex][3]; s.dataset.m = D.T[tag]; s.dataset.tj = lex; s.textContent = word.slice(at, at += len); box.append(s); });
+        rest.replaceWith(tjBox(D, word, parts[i], `${path[0] + 1}:${verse}.${i + 1}`));
       }
     }
   }
@@ -251,7 +273,7 @@ window.LibraryWordPopup = (() => {
     const parts = [...box.querySelectorAll('.wt')].map(p => ({ text: p.textContent, l: D.L[+p.dataset.tj], d: TJ.describe(p.dataset.m, x => I18N.t(x)), m: p.dataset.m, on: p === w }));
     const best = parts.find(p => p.on && p.l[0].length > 1) || parts.reduce((a, p) => p.l[0].length > a.l[0].length ? p : a), gloss = l => I18N.lang !== 'de' && (l[4] || window.TARGUM_LEX?.[l[3]]?.[2]) || l[2];
     wpop = document.createElement('div'); wpop.id = 'wpop';
-    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${window.__safranSearchForm ? `<button class="wtsearch">${esc(I18N.t('Alle Stellen im Targum Jonathan'))}</button>` : ''}${best.l[3] ? `<button class="wforms wtcard" data-tl="${esc(best.l[3])}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(best.l[3])}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>` : ''}`;
+    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${window.__safranSearchForm ? `<button class="wtsearch">${esc(I18N.t('Alle Stellen im Targum Jonathan'))}</button>` : ''}<button class="wforms wtcard" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>`;
     (w.closest('dialog[open]') || document.body).appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
@@ -701,7 +723,7 @@ window.LibraryWordPopup = (() => {
     if(shown){e.preventDefault();e.stopImmediatePropagation();}
   },true);
 
-    return { decorateTargumJonathan, syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
+    return { decorateTargumJonathan, targumInterlinearWords, tjVerse: async (title, ch, v) => { const D = TJ_BOOKS.has(title) ? await loadTj(title) : null, x = D?.V[ch - 1]?.[v - 1]; return x ? x.split(' ').map(w => w.split('+').map(p => { const [len, lex] = p.split('/').map(Number); return [len, TJ.lexId(D.L[lex])]; })) : null; }, syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
   }
   return { create };
 })();

@@ -62,12 +62,34 @@
     G: 'Peal (G)', D: 'Pael (D)', C: 'Aphel (C)', Gt: 'Ethpeel (Gt)', Dt: 'Ethpaal (Dt)', Ct: 'Ittaphal (Ct)', DD: 'Pael-Variante (DD)', PO: 'Pol (PO)', POT: 'Ethpol (POT)',
     e: 'Emphaticus', a: 'Absolutus', c: 'Constructus', x: 'Absolutus oder Constructus', s: 'Singular', pl: 'Plural', m: 'maskulin', f: 'feminin',
   };
-  const describe = (key, t = s => s) => String(key).split('.').filter(x => x && x !== '-').map(x => t(LABELS[x] || x)).join(' · ');
+  // Targum Jonathan zu den Karten dazunehmen (targum-jonathan-wordforms.js): Bücher hinten angehängt, gleiche Lexeme zusammen; Bestimmungen tragen „J:“
+  const TJ = () => typeof module !== 'undefined' && module.exports ? require('./targum-jonathan-forms') : window.TargumJonathanForms;
+  function withJonathan(D, J) {
+    if (!J) return D;
+    const off = D.B.length, L = { ...D.L };
+    for (const [id, [lex, rows]] of Object.entries(J.L)) {
+      const add = rows.map(([f, key, packed]) => { const i = packed.indexOf('.'), first = parseInt(i < 0 ? packed : packed.slice(0, i), 36) + off * 1000000; return [f, key, first.toString(36) + (i < 0 ? '' : packed.slice(i))]; });
+      L[id] = L[id] ? [[fold(L[id][0][0]) === fold(lex[0]) ? lex[0] : L[id][0][0], L[id][0][1], L[id][0][2], lex[3]], L[id][1].concat(add)] : [[lex[0], lex[1], lex[2] || lex[3], lex[3]], add];
+    }
+    return { B: D.B.concat(J.B), groups: D.groups.concat(J.groups), L, total: D.total + J.total };
+  }
+  const jonathan = key => /^J:/.test(key) && TJ().describe(String(key).slice(2), s => s);
+  // Merkmale einer Bestimmung für die Filter der Wortkarte
+  function features(key) {
+    const out = {}, put = (k, v) => { if (v && v !== '-') out[k] = [describe(v)]; };
+    if (!/^J:/.test(key)) { String(key).split('.').forEach((v, j) => put(['pos', 'stem', 'state', 'number', 'gender'][j], v)); return out; }
+    const x = String(key).slice(2).split('~')[0].split('.'), d = jonathan(key).main, verb = x[0] === 'verb', m = /^([123])?([mfc])?([sp])$/.exec(verb ? x[3] : x[0] === 'numr' ? '' : x[1]) || [];
+    out.pos = [d[0]]; if (verb) { out.stem = [LABELS[x[1]] || d[1]]; out.tense = [d[2]]; }
+    if (m[1]) out.person = [m[1] + '. Person']; put('gender', x[0] === 'numr' ? x[1] : m[2] === 'c' ? '' : m[2]); put('number', m[3] === 'p' ? 'pl' : m[3]);
+    const st = verb ? x[4] : x[2]; if (st === 's') out.state = ['mit Suffix']; else put('state', st);
+    return out;
+  }
+  const describe = (key, t = s => s) => /^J:/.test(key) ? (d => d.main.map(x => t(x)).join(' · ') + (d.suffix ? ' · ' + t('Suffix') + ': ' + d.suffix.map(x => t(x)).join(' ') : ''))(jonathan(key)) : String(key).split('.').filter(x => x && x !== '-').map(x => t(LABELS[x] || x)).join(' · ');
   function render(mdl, { esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), t = s => s, current } = {}) {
     const rows = mdl.forms.slice().sort((a, b) => b.n - a.n);
     return `<table class="fmT"><thead><tr><th>${esc(t('Form'))}</th><th>${esc(t('Bestimmung'))}</th><th>${esc(t('Belege'))}</th></tr></thead><tbody>${rows.map(f => `<tr><td><button type="button" class="fmF${current && current.form === f.f ? ' cur' : ''}" data-i="${f.i}"><span lang="arc" dir="rtl">${esc(f.f)}</span><small>${f.n}</small></button></td><td>${esc(describe(f.key, t))}</td><td>${f.n}</td></tr>`).join('')}</tbody></table>`;
   }
-  const api = { fold, bookId, dictionaryLemmas, model, refs, refsIn, dist, topForms, describe, render };
+  const api = { fold, bookId, dictionaryLemmas, model, refs, refsIn, dist, topForms, describe, features, withJonathan, render };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.TargumForms = api;
 })();
