@@ -15038,7 +15038,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "08d26687d622516b68438a8b2fe1a30760f939cf"
+   "hash": "1f6e9a17a76b36ce719c0886624492be6b5cec45"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Leviticus/de/KI-Zusammenfassung aus Hoffmann, Milgrom, Luzzatto, Daʿat Mikra und Alter (Entwurf, noch nicht redigiert).json",
@@ -15051,7 +15051,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "59956dc73d7c245df43ed3625590d99cf01d08df"
+   "hash": "477a68004a0a7cbb8ba4eafc4c6e70d1f6cbab48"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Exodus/de/KI-Zusammenfassung aus Hoffmann, Cassuto, Daʿat Mikra, Luzzatto, Alter und Propp (Entwurf, noch nicht redigiert).json",
@@ -15064,7 +15064,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "51c4bc40d7227ead11cdf191a9622fc42f1d842c"
+   "hash": "c1e725530c605f1040a248590e54ca2785bf48e6"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Numbers/de/KI-Zusammenfassung aus Daʿat Mikra, Milgrom, Ramban, Netziv, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15077,7 +15077,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "7da2c4ece6ca6e4461fbbea9fca79840f9c9ce8e"
+   "hash": "22657dbcd63a8af574e23b22f3385f68e4e2794f"
   },
   {
    "rel": "own/Urim (KI-Entwurf) on Deuteronomy/de/KI-Zusammenfassung aus Hoffmann, Daʿat Mikra, Tigay, Ramban, Luzzatto und Alter (Entwurf, noch nicht redigiert).json",
@@ -15090,7 +15090,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "9aa8ced20290f7102bdf70f8002cfb99ffa8b124"
+   "hash": "f13ff78dc1d5e100248a4fa757dd217402332e7e"
   },
   {
    "rel": "own/Tummim (KI-Entwurf) on Genesis/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15103,7 +15103,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "503cdb35061bc552843f486173bd8f6153facd88"
+   "hash": "c498b00d8ca88c0fdb930d52bff21e01017cd0ff"
   },
   {
    "rel": "own/Tummim – Themenkarten (KI-Entwurf)/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15117,6 +15117,19 @@
    ],
    "kind": "de",
    "hash": "b43f80bdf2292afe5a782150109aeeb87dfe76d7"
+  },
+  {
+   "rel": "own/Urim (KI-Entwurf) on Joshua/de/KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Joshua",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Hattin, Alter, Olam ha-Tanach, Dozeman und Shulman (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "3886e6965d705385e8145c98a714756aa37603d1"
   }
  ]
 }

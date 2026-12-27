@@ -10,7 +10,7 @@
 - **„Man sagte zu Josef“** (wajomer, וַיֹּאמֶר): Der Form nach „er sagte“, aber es wird niemand genannt. So drückt das Hebräische „man“ aus (Joüon S. 544, Merwe S. 312).
 - **Übersetzungen:** „Man“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Er ließ* Josef sagen“: Hirsch. **Davon hängt ab, ob Jaakow selbst nach Josef schickt oder ob andere die Nachricht bringen.**
 - **Menasche vor Efrajim:** Hier noch nach dem Alter. In Vers 5 dreht Jaakow die Reihenfolge um.
-- **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vat. ebr. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
+- **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vatikan, hebr. Hs. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
 
 ## Genesis 48,2
 
@@ -22,7 +22,7 @@
 
 - **„Man meldete“** (wajagged, וַיַּגֵּד): Wieder fehlt das Subjekt. Gesenius findet das hier ungewöhnlich und möchte die Passivform „es wurde gemeldet“ lesen (§ 144p).
 - **Zwei Namen:** Gemeldet wird es „Jaakow“, es richtet sich auf „Jisrael“. Nur in den Versen 2 und 3 heißt er in diesem Kapitel Jaakow, sonst Jisrael.
-- **„Auf das Bett“** (al ha-mitta, עַל־הַמִּטָּה): Die Masora zählt die Wendung zweimal und nennt als zweite Stelle Ester 7,8 (Vat. ebr. 14). Dort kann nur ein Lager gemeint sein. So sichert sie die Lesung „Bett“ (vergleiche 47,31).
+- **„Auf das Bett“** (al ha-mitta, עַל־הַמִּטָּה): Die Masora zählt die Wendung zweimal und nennt als zweite Stelle Ester 7,8 (Vatikan, hebr. Hs. 14). Dort kann nur ein Lager gemeint sein. So sichert sie die Lesung „Bett“ (vergleiche 47,31).
 
 Schlagworte: Namen
 

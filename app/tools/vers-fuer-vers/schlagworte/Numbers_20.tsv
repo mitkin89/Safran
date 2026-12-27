@@ -12,7 +12,7 @@ a18cc6974e	aufbau
 b5e903cdc8	midrasch
 dc0ea48141	ort
 0aeb935565	ort
-a36c4dc809	ort
+eee9878be1	ort
 27b1d1839f	ort
 f4bd44017b	ort
 9f5a240757	arch,tradition
@@ -25,9 +25,9 @@ cf9aec1164	arch
 0649097a47	arch,hist
 8420d8eb20	arch,hist
 525b93a25e	arch,hist
-ff07c5d433	arch
-9d2e1be0e0	sprache
-1fa28db612	aufbau
+0e1d796bdd	arch
+f09f869877	sprache
+2b2a9f1c25	aufbau
 223086d9ff	midrasch,wunder
 152fd6f9f2	
 f3af1e30ae	
@@ -41,61 +41,61 @@ be952f93cd	ethik
 adaeac6b3c	aufbau
 4a41416ca1	wunder
 96a132280c	
-32f4197088	person
+df50ccb707	person
 44efd82b46	ethik
-e82bb314aa	aufbau
+deb9d4faf9	aufbau
 61a39ecce8	
 cadd7b2b96	
-ed695caaf7	
-42c649bb14	
-9ccb456cc2	wunder
+329cf7af85	
+47bf9edac7	
+2e985da239	wunder
 148ce25464	wunder
-0e1224e804	sprache
+f57c61e0de	sprache
 bc1e03a477	ethik
 a8b48fc78b	wunder
-8f69ba92c7	wunder
+fc22dbae69	wunder
 4836406e88	aufbau
-1a8e49fb91	aufbau
+c99a59af6f	aufbau
 bba57de372	person
 23b41bc26c	
 3cdb630e84	
-7214ba9931	person
+3a76f6975a	person
 4d1593c617	
 f83ec602ba	
 c9491287fa	
-1239a4aa45	ethik
+b951a82d9e	ethik
 1c7860fc1a	
 b72cd595a5	midrasch
 b13ee79af0	wunder
-9dc02cf1a8	ethik
+3b9b1aa031	ethik
 7549be8757	ethik,frage
-3fca3853b1	ethik
-80ec0ef2a3	sprache
+5127ff01e0	ethik
+3dfd5385f9	sprache
 738ffc8873	ethik
 8fef351426	person
-68598c4e6f	ethik
-a49170d5fc	wunder
+a2c6f43ed6	ethik
+0b736efa80	wunder
 e84379fde8	ethik
-996517b731	
+4a1d32aaaf	
 611998f8f8	person
 ccad4c4c8b	orient
 2eed7da6e5	orient,wunder
 777078bfa2	wunder
 6cb202a764	wunder,ethik
-b6c6f3e91b	
+2a6df46112	
 7a1789e9c4	tradition,wunder
 5290ba9358	person
 3582b83bc7	ethik
-52dfb0cd10	person
+e26fc36363	person
 a2de1a2614	person
-56fd53a126	ethik
+c9800a42c9	ethik
 547a45c507	midrasch,ethik
-26d2e27351	ethik
+f54b220641	ethik
 e9ce966631	
 bfbf20a1a7	ethik
 b4b7d10979	
-af58e29fdc	ethik
-09dcc97acd	aufbau
+8a921d19cf	ethik
+e2330a686a	aufbau
 9b5baa79c4	ethik
 d5f9db61c8	ethik
 7c52a46474	wunder
@@ -103,38 +103,38 @@ a6e89ff950
 cbefa1ba29	
 74c567a24b	aufbau
 8bf306747a	aufbau
-65de2071e4	aufbau,tradition
-e26933d7a4	text
+4cb33fb1b8	aufbau,tradition
+9bc88bd232	text
 5cc647ebbc	orient,ethik
 baf317794a	person
 3e5eedbb53	
 371fadda4e	
 7ae0e88e72	hist,tradition
-a4d057ad69	sprache
+1b47c2d1df	sprache
 4b2f682bab	aufbau
-2396fc2975	sprache
+295b266168	sprache
 6cab3cce7b	person
 eb7ad0b3fa	
 cabf7e008f	ort
-5c46effc2c	
-55136977de	ort,sprache
-8275b4e57e	aufbau
-865c60ee4a	
+f8cd47c314	
+338c78caf8	ort,sprache
+737ebd9ea0	aufbau
+3128d95b71	
 1f65acce70	
-ad8a02eb3b	
+da72609e36	
 0bc5014a1b	
 f04522e0df	ort
 26fe8e44c2	
 b72125a363	
 54e8709ad0	person
-d703cd1a0c	
+7d8e91a04f	
 235ed5cfc7	tradition
 4d83b99727	krieg
 43a6255c55	ort
 7b64724bed	ort
 3b16c1a739	
 f5356d10f5	
-44dcb79ddc	hist
+3b65a02709	hist
 0c3d278f9f	ort
 ff6d95ec8e	ort
 205ad3321c	ort
@@ -142,9 +142,9 @@ ff6d95ec8e	ort
 52e5f75405	ort
 b41d76513a	ort
 7513573ffe	
-282591f5b3	sprache,ethik
-7e34f193d4	
-54930816ca	ethik
+19e59d9ad6	sprache,ethik
+e7353c4f0e	
+2e70f741fa	ethik
 d7d8cf66c9	kult
 26599cd4f3	kult
 b5fa79f926	kult,midrasch
@@ -154,7 +154,7 @@ b5fa79f926	kult,midrasch
 4df98c1231	person
 6e2b37e9da	aufbau
 5d583b67a3	
-398aecb2fb	sprache
+80219c0173	sprache
 59ec728774	
 376fa01194	midrasch,person
 3bf3f0d3ae	midrasch

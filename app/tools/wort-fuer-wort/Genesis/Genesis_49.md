@@ -436,7 +436,7 @@ Schlagworte: Bildsprache · Relativsatz
 - **„Mein Volk“ in der Einzahl:** Sonst steht in dieser Wendung die Mehrzahl, wie in Vers 33 und in 25,8.
 - **„Zu meinen Vätern, in die Höhle“** (el, אֶל): Zweimal „zu“ nach „begraben“. Darin steckt die Bewegung: Er soll dorthin *gebracht* werden. Vers 30 sagt es dann mit „in“.
 - **Jetzt an alle Söhne:** In 47,29 bis 31 hatte nur Josef es geschworen.
-- **Ein Vokal entscheidet:** Hier steht *ne'esaf* mit langem a (Kamez): „ich werde versammelt“, Partizip. In Numeri 27,13 steht *ne'esaf* mit kurzem a (Patach): „er wurde versammelt“, Perfekt. Die Masora stellt beide Stellen gegenüber (Vat. ebr. 14).
+- **Ein Vokal entscheidet:** Hier steht *ne'esaf* mit langem a (Kamez): „ich werde versammelt“, Partizip. In Numeri 27,13 steht *ne'esaf* mit kurzem a (Patach): „er wurde versammelt“, Perfekt. Die Masora stellt beide Stellen gegenüber (Vatikan, hebr. Hs. 14).
 
 ## Genesis 49,30
 

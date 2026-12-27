@@ -1,12 +1,12 @@
-efac0333ef	aufbau
+da3024c764	aufbau
 d57360f633	aufbau
-b2ed50b195	aufbau
+e8e2f1372c	aufbau
 52cf692208	aufbau
 e153a9742e	aufbau,ethik
 7dbcce684e	aufbau
-8f7f56bdbb	orient,halacha
+803c00d724	orient,halacha
 4f629613ff	orient
-f29bdd4dba	orient,ethik
+4ccf9218ef	orient,ethik
 3f9b4089cb	ethik
 fdef9f3aad	ethik
 1f4a989f62	ethik
@@ -18,16 +18,16 @@ ea6f0f5092
 a24dec4254	orient
 9b6d6ad151	ethik,halacha
 f599c6d21d	halacha
-053de5b4e7	midrasch,halacha,sprache
+935996e722	midrasch,halacha,sprache
 8439752b37	ethik
 253f177604	ethik
 1aed86e7f0	
-8eba9db113	ethik
+3b5a7b578e	ethik
 132c9c4472	ethik
-5e3417d1b2	ethik
-2e0955ee7b	ethik
-2c735c2267	sprache,ethik
-e7e81cc05d	sprache
+083ddc81a8	ethik
+13adc75ce6	ethik
+d6a073c52d	sprache,ethik
+451599aeed	sprache
 15d73c7277	ethik
 47fe0ba7af	ethik
 0564bb406f	ethik,frage
@@ -39,86 +39,86 @@ d5ebbd90f8	halacha
 0eddd373e4	aufbau
 7e8982a489	
 158f41c1d8	
-f1a7ef7314	
-6ca9ef96c6	
+14d533e608	
+deb36adacf	
 0797718cf6	
-dc2c4fdf26	
-b9288cfe34	
-11066731d3	sprache
+0d20bf10dc	
+972851c740	
+b505df06ef	sprache
 8ac3d9e5c6	
 71f9e6a6ca	halacha
 6ff9d8d009	ethik
 566ffb864a	aufbau
 adea0add9a	
-afc219e30f	midrasch
-908d9c30df	hist
-49cb7eb1b1	halacha
+81825129ad	midrasch
+df4440d94f	hist
+f5fa76f912	halacha
 8b8d3ff42c	halacha
 ae018c1be1	halacha
 5c7ce27cda	
 ebb93588c9	ort
-d6f24276bc	ort,sprache
-2acdfe02a3	ort
-ad894f58e7	ort
-7e0764e9dc	ort
-30cd11cbea	ort
+6d0e0d2215	ort,sprache
+837676f2fe	ort
+61ee2199b6	ort
+37154e5cee	ort
+7d87666daa	ort
 3feff7b289	ort
-10c5347027	ort
-a2ade2e735	ort
-ff6ba8990f	ort,sprache
-bc427abbaa	ort
-d8bf7a767b	ort
-3db70ff127	sprache
-b045c460d5	halacha
+cf431fbfce	ort
+28d0c4c954	ort
+acbe7220d2	ort,sprache
+5b537f84fd	ort
+d9628486d4	ort
+4aca85246b	sprache
+15679e9b43	halacha
 86995bf108	ort
 7419793921	wunder
 f6121f7672	arch,orient
-b3ea381483	sprache
-315b375033	sprache
+870f7b0f6e	sprache
+24c5ae32b7	sprache
 722bd15fec	midrasch
-bf36a40c79	sprache,halacha
-fbec501d1b	
+f6aa3c34a0	sprache,halacha
+76d7248db5	
 def9206f27	halacha
 c7bb5757ee	midrasch
 5b2c2500c4	
 e0f5095b00	halacha
 268c9797c8	ort
-f49a11d7d8	sprache,midrasch
+39e987d236	sprache,midrasch
 7e7b88f350	midrasch,kult
 119af42ce9	ort
-dc4f1a1a72	text
-e7126857fe	sprache,midrasch
-0ebac7a0de	text
-6c2e984a4a	ort
-8738aed9ec	ort
-2cc98b1e93	ort
-e943306e4f	ort
-7522be66c3	ort
-6c6dc537e2	ort
-73068276d6	ort
-be288cd54d	halacha
+37b118efa0	text
+06673eed07	sprache,midrasch
+9233b91ecb	text
+fa71878b91	ort
+2c114f12aa	ort
+0a3029516d	ort
+d6ffe9ebbc	ort
+6c2278de88	ort
+ff437b4223	ort
+0675181661	ort
+6471ffa058	halacha
 f4042adc4b	halacha
-d790734244	
+21ebba8941	
 35c4cfd5e4	halacha
 d421b3fee1	
-bda8fbd80f	sprache,halacha
+4783dd5f87	sprache,halacha
 4c203b2acb	
-2407855f12	halacha,sprache
+f3170bbcd2	halacha,sprache
 c2ff091be0	halacha
 3f7227a5cf	halacha
 6b6f52114a	halacha
 9eec7b50c7	halacha
 3679a85443	midrasch,halacha
-5496a1253e	halacha,ethik
+62ba8c85ad	halacha,ethik
 b1858e28bc	ethik
 d4ed5923b4	ethik
-c052aaca15	halacha
+2f585055e0	halacha
 93d65e248a	halacha
 607788f11f	halacha
 84cc400221	ethik
-2117f9b321	halacha
+a7ff23976f	halacha
 0371c5a1b8	
-bf8b3c11d6	halacha
+1a3068a783	halacha
 d306ab1731	orient
 2716be1101	text
 db900cdc26	halacha
@@ -130,14 +130,14 @@ db900cdc26	halacha
 295522443f	hist
 b3167fe4f0	ethik
 8eafb83b49	halacha
-eb648540e9	midrasch,ethik
-442011c09a	halacha
+c00404fc33	midrasch,ethik
+183a0b6d39	halacha
 731e12615c	midrasch
 383e7915c0	ethik
 6f06f5ff1e	ethik,frage
 21d262f029	
 6dbe27ff70	kult
-d05da19a39	ethik
+db2088916a	ethik
 2cb69f1c76	ethik
 f825380143	ethik
 11dac6dd8c	halacha
@@ -145,15 +145,15 @@ c542c195a1
 bf1db8f9e3	
 30d41be14e	kult,halacha
 6cafe65659	kult
-1c1d2f2bea	sprache
+eab83d438e	sprache
 89d45f37dd	
 e81e1b17fc	halacha
-e5b06295be	hist
+bc5adeb4d7	hist
 e1adbb9eed	halacha
 721e8fb5b5	halacha
 89797a94c4	ethik
 ed94ecc3db	halacha
-d267ee2dcb	sprache
+3f86d9a21c	sprache
 49862cd66e	halacha
 9686f422d8	ethik
 02b78897ca	
@@ -162,10 +162,10 @@ fbba058d29	halacha
 97f3937ee6	halacha
 d481f171f2	halacha
 8014e12f4d	halacha
-28f0d4c0c0	halacha
+6eda51465e	halacha
 254edebeb6	ethik
 d3ca8ac1ec	ethik
 3c323d7b62	halacha,ethik
 f4ab633eb8	ethik
 6643bd5efd	halacha
-3eda956e1f	ethik
+2a6cd0bd54	ethik

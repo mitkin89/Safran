@@ -3,7 +3,7 @@
 window.LibrarySchlagworte = (() => {
 'use strict';
 const LIMIT = 100;
-const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn' };
+const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua'], AB = { Genesis: 'Gen', Exodus: 'Ex', Leviticus: 'Lev', Numbers: 'Num', Deuteronomy: 'Dtn', Joshua: 'Jos' };
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const data = () => window.VFV_TAGS || null;
@@ -31,7 +31,7 @@ function create(host) {
   const { esc, t } = host, $ = s => host.$(s);
   let all = false, book = '', max = LIMIT, sig = ''; const f = { tags: new Set(), name: -1, q: '' };
   const mark = h => { if (!f.q) return h; const r = new RegExp(esc(f.q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'); return h.split(/(<[^>]+>|&[a-z]+;)/).map(x => /^[<&]/.test(x) ? x : x.replace(r, '<mark>$&</mark>')).join(''); };
-  const link = h => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '' }) : h; } catch { return h; } };
+  const link = (h, home) => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '', home }) : h; } catch { return h; } }; // home: „9,15“ und „V. 4“ gehören zum kommentierten Buch und Kapitel
   const chapOf = () => { const v = host.view, s = v && v.sections ? v.sections[v.idx] : null, c = s ? host.apChap(s) : null; return /^\d+$/.test(String(c ?? '')) ? +c : null; };
   const title = () => { const v = host.view; return v && v.group ? normBook(v.group.title) : ''; };
   const available = () => { const v = host.view; return !!(v && v.group && !v.sres && BOOKS.includes(title())); };
@@ -43,7 +43,7 @@ function create(host) {
   function verseHtml(b, c, x, got) {
     const D = data();
     return `<section class="vfVerse" data-v1="${x[1]}" data-v2="${x[2]}"><h4>${x[0] ? `<a class="vfGo" data-ref="${esc(b + ' ' + c + ':' + x[1])}" title="${esc(t('Zum Vers'))}">${esc((all ? AB[b] + ' ' : '') + c + ',' + x[0])}</a> ` : ''}${x[3] || esc(t('Einleitung'))}</h4>`
-      + got.out.map(([u, ctx]) => `<div class="vfU l${u[0]}${ctx ? ' ctx' : ''}">${link(mark(u[1]))}${ctx ? '' : u[2].map(k => ` <button type="button" class="vfTag" data-k="${k}" title="${esc(t('Nach diesem Schlagwort filtern'))}">${esc(t(D.tags[k][1]))}</button>`).join('')}</div>`).join('') + '</section>';
+      + got.out.map(([u, ctx]) => `<div class="vfU l${u[0]}${ctx ? ' ctx' : ''}">${link(mark(u[1]), b + ' ' + c)}${ctx ? '' : u[2].map(k => ` <button type="button" class="vfTag" data-k="${k}" title="${esc(t('Nach diesem Schlagwort filtern'))}">${esc(t(D.tags[k][1]))}</button>`).join('')}</div>`).join('') + '</section>';
   }
   function render() {
     const body = $('#vfBody'); if (!body) return;

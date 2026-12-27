@@ -2,17 +2,17 @@
 0798d9fdd9	aufbau
 7f8dee9e07	tradition,aufbau
 d41d957249	
-167fafa574	
+272bd3c961	
 e3a810d327	
 ed903f581c	
-1688c48bed	sprache
+bac6418e8f	sprache
 cfe507c461	
 11a8d2065c	hist
 d8f201a65d	arch
 6053a567fd	
 7e8b902434	
 f366d6a036	hist
-a8a60a9a4e	ort
+c292ca0fe9	ort
 6218ca16f3	wunder,midrasch
 19384c0790	midrasch
 79636993aa	midrasch
@@ -28,8 +28,8 @@ a8cc4cfa93
 57b11fb67d	
 24ab553bf7	orient
 4463b4f3fb	orient
-482d2e9b52	sprache
-35a9417c33	krieg
+e1fbe121a3	sprache
+bd0b692e6d	krieg
 5c2a5a32c2	krieg
 0d6b22d8e9	krieg
 759af3da3f	krieg
@@ -48,16 +48,16 @@ a7b1e0837a	antwort,midrasch
 b0cf503abf	arch
 83ee8785d9	arch
 89eee57fa2	arch
-d760a0f34f	kult
+2c78d4eda0	kult
 6f7ca2b4c6	kult
 1e2a233b58	kult
 d6ced58408	kult
-0d83817946	kult
+fa3b01a8b3	kult
 2282851378	kult
 bbc6e45899	kult
 08e2df224e	ethik
 573a5ceb66	aufbau
-b75e67977d	sprache
+0a1b2c74cb	sprache
 5c7b75aec4	
 6993c62d86	midrasch
 3b9849ee9b	midrasch
@@ -65,17 +65,17 @@ d87f032f9d	midrasch
 6f71aaeaf6	midrasch,ethik
 ed03beee29	ethik
 dad0f20fdc	
-9918233a26	sprache,midrasch
+ec06f3b6ec	sprache,midrasch
 5ab7da1c6e	ethik
 8f620b048d	
 4922db940e	
 3507b14faa	
 637aba76f2	midrasch,ethik
 192062e765	ethik
-a5ef07ad94	sprache
+c2a491ee59	sprache
 c142cde464	aufbau
 ce0a52fe86	
-35c241892c	aufbau
+66df67b7e9	aufbau
 5b2716b61d	
 51ddeecf8a	midrasch
 0fbd2e209b	aufbau
@@ -87,38 +87,38 @@ d85d22d896	ort
 af4522af71	
 8299a6df09	
 d664fdf462	
-22f79e144b	ort
+fcdd592997	ort
 dd112d2040	orient
 08fb658bb0	
 4a96ecf347	aufbau
-3fe95bb863	ethik
+a52f835c96	ethik
 33faf5555a	
 e34a71175c	
 bfa804f0bc	ethik,frage
-44e4322884	ethik
+9e7b4e8a23	ethik
 96a140ab76	ethik
 2f155d1001	ethik
 936a8709a1	ethik
 002bc9637a	orient,arch
 722b24b678	aufbau
-f8d6fa94fd	aufbau
-b4f8c7d815	aufbau,halacha
+2c08dd53d4	aufbau
+2df656b652	aufbau,halacha
 0971491156	aufbau
-80913bf632	midrasch
+641cd0b199	midrasch
 28d23cc998	ethik
 3f1d23400b	
 084d44ff8f	ethik
 92dda26734	arch
-a45d8c0dc9	arch,sprache
-1a55c5a62c	sprache,halacha
-e48b551a98	sprache,ethik
+6665a4cf89	arch,sprache
+bfb56f6a9b	sprache,halacha
+69679ebe22	sprache,ethik
 587b624f85	orient,krieg
 2cbac6a038	ethik
 683c594488	halacha,ethik
 3b1660cdff	ethik
 53c0be2c6d	ethik
 3ef1866e74	
-c67b0270b7	sprache
+0fcb19937d	sprache
 45b058e608	text
 355b048fc6	
 a3c10c2b6e	ethik
@@ -129,20 +129,20 @@ a3c10c2b6e	ethik
 4e63447d88	
 86d1b5f8db	sprache
 f8b52a048e	
-312edfee37	
+86fc9a0bc9	
 4b4c75f7bd	ethik
 21e60b49d0	halacha
 cccdfcf402	halacha
 f60133f46c	
-774fd29c47	sprache
+65d9be9aab	sprache
 b536546dc7	
 857b759826	ethik
 b666a384f9	
 431e122cb0	ethik,frage
-4c86c3b8ce	ethik
-c1aac6074d	
-22009cb143	ethik
-8474c59576	midrasch,ethik
-07f279be40	halacha
+0418d65a2a	ethik
+aa130abab4	
+2d723a51bb	ethik
+648c02415f	midrasch,ethik
+77178a9f3b	halacha
 5efa9650f4	hist
 4f7136dcc5	midrasch
