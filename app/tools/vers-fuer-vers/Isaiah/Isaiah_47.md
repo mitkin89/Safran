@@ -6,11 +6,11 @@ Die Weltmacht Babel tritt als stolze Königin auf. Eine Stimme befiehlt ihr, vom
 
 - *Was ist an diesem Kapitel besonders?* In den Trostreden ab Kapitel 40 wird sonst Israel angesprochen, manchmal auch die Völker. Nur hier redet Gott ein ganzes Kapitel lang eine fremde Stadt mit „du“ an (Daʿat Mikra).
 - *Wer hört wirklich zu?* Nicht Babel, sondern Israel. Die Anrede ist ein Kunstmittel (Daʿat Mikra).
-- *Wie liest Berges das Kapitel?* Als mittlere Tafel eines dreiteiligen Bildes: In Kapitel 46 fallen die Götter, hier fällt die Stadt, in Kapitel 48 geht es um Israel.
+- *Ein Bild mit drei Tafeln:* Berges sieht dieses Kapitel in der Mitte. In Kapitel 46 fallen die Götter, hier fällt die Stadt, in Kapitel 48 geht es um Israel.
   - Für wen ist es gesagt? Für die eigenen Leute, die noch immer von Babels Göttern und Sternen beeindruckt sind. Sie sollen zusehen, was das alles wert ist. Darum stehen sie auch links und rechts von diesem Kapitel: „ihr mit dem harten Herzen“ (46,12) und „doch nicht in Wahrheit“ (48,1). Beide Male wird gleich danach die andere Stadt genannt, Zion (46,13) und „die heilige Stadt“ (48,2).
   - Wie ist es gebaut? In vier Strophen (V. 1–4, 5–7, 8–11 und 12–15), und jede beginnt mit einem Befehl an die Königin.
   - Was ist an der Reihenfolge seltsam? Man würde erwarten: Erst versagen die Sterndeuter, dann stürzt die Königin. Hier heißt es gleich zu Beginn „herunter“, aber in V. 8 thront sie immer noch. Berges erklärt es so: Der Befehl war eine Gelegenheit. Sie hätte selbst herabsteigen können und nahm ihn nicht ernst.
-  - Was ist sein besonderer Gedanke? Ein Weltreich kann eine Zeitlang Gottes Werkzeug sein. Hält es sich für ewig, dann ist sein Ende nahe. Denn Ewigkeit teilt Gott mit niemandem.
+  - Ein Weltreich kann eine Zeitlang Gottes Werkzeug sein. Hält es sich für ewig, dann ist sein Ende nahe. Denn Ewigkeit teilt Gott mit niemandem.
 - *Was für ein Lied ist das?*
   - Eine Totenklage mit Spott: So Helfgot. Man hört überall die Klagelieder über Jerusalem wieder, nur fehlt das Mitleid.
   - Ein Spottlied auf die Besiegte: So Blenkinsopp. Es hat den Rhythmus der Totenklage, ist aber keine, denn Babel ist noch nicht tot. Er gibt zu, dass solche Lieder keine angenehme Lektüre sind.

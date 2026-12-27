@@ -6,11 +6,11 @@ Gott gießt seinen Geist auf Jaakows Kinder wie Wasser auf trockenes Land (V. 1�
 
 - *Wie ist das Kapitel gebaut?* Helfgot sieht einen Umschlag um einen Brief: Außen stehen Trost und Zusage (V. 1–8 und V. 21–28), innen steckt der Spott über die Götzen. Der Spott ist nicht bloß eingeschoben. Er beantwortet die Frage aus V. 8: „Gibt es einen Gott außer mir?“
 - *Ein Wort hält alles zusammen:* „formen“, *jazar* (יצר). Gott formt Israel (V. 2.21.24), Menschen formen sich Götter (V. 9.10.12). Entweder hat Gott dich geformt, oder du formst dir einen Gott. Beides zugleich geht nicht (Berges, Helfgot).
-- *Wie liest Berges das Kapitel?* Für ihn läuft hier eine Grenze zwischen zwei Akten. V. 1–23 beenden den zweiten Akt, in dem Gott um sein eigenes Volk wirbt. Mit V. 24 beginnt der dritte, der von Koresch handelt.
+- *Ein Akt endet, ein neuer beginnt:* Für Berges läuft durch das Kapitel eine Grenze. V. 1–23 beenden den zweiten Akt, in dem Gott um sein eigenes Volk wirbt. Mit V. 24 beginnt der dritte, der von Koresch handelt.
   - Wer spricht zu wem? Gott redet immer noch zu seinem Knecht Jaakow. Auch der Spott über die Götzen ist für Jaakows Ohren bestimmt. Er soll sehen, wie schwach die Zeugen der anderen Seite sind.
   - Worauf läuft es hinaus? Auf eine Entscheidung. Erwählt ist das ganze Volk. Aber jeder Einzelne muss selbst sagen: „Ich gehöre dem Ewigen“ (V. 5).
   - Was steht jetzt im Weg? Weniger die fremden Völker und ihre Götter, denn die haben den Prozess längst verloren. Gefährlich ist der Reiz der schönen Bilder. Davor soll der Spott Israel schützen.
-  - Was ist sein besonderer Gedanke? Wer sich seinen Gott selbst macht, kann nicht mehr bezeugen, dass Gott alles macht (V. 24). Er verliert sogar den Blick dafür (V. 18).
+  - Wer sich seinen Gott selbst macht, kann nicht mehr bezeugen, dass Gott alles macht (V. 24). Er verliert sogar den Blick dafür (V. 18).
   - Wie hängt es mit den Nachbarkapiteln zusammen? V. 1–5 antworten auf den Vorwurf in 43,22–28. V. 24–28 bilden mit 45,9–13 zwei Seitenflügel, und in der Mitte steht wie auf einem dreiteiligen Bild das Wort über Koresch (45,1–8). Koresch wird zum Prüfstein: Wer ihn nicht als Gottes Werkzeug annimmt, traut auch dem Schöpfer nicht.
 - *Gegen wen redet der Prophet?*
   - Gegen Juden, die Götzen anbeten: So Bin-Nun. Unter König Menasche geschah das wirklich (2 Kön 21). Nach Jahren voller Zerstörung hatten viele aufgegeben. Assyriens und Babels Götter schienen gesiegt zu haben.

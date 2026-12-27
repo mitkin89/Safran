@@ -18,7 +18,7 @@ Warum hilft Gott nicht? Der Prophet antwortet: Seine Hand reicht weit genug, abe
   - Jede Zeit: So Daʿat Mikra. Der Prophet benutzt viele Wendungen aus der Spruchweisheit, besonders aus dem Buch der Sprüche. Und Weisheit richtet sich an alle Generationen.
 - *Ein Bilderbuch:* Schlangeneier und Spinnennetze, Schwangerschaft und Geburt, Blinde an der Wand, brummende Bären und klagende Tauben, ein Krieger in Rüstung, ein reißender Strom. Und die Wahrheit stürzt mitten auf dem Marktplatz (Daʿat Mikra).
 - *Worte für Jom Kippur:* Mehrere Wendungen dieses Kapitels klingen im großen Sündenbekenntnis dieses Tages wieder: Füße, die zum Bösen laufen, Leugnen und Lügen, Gedanken des Herzens (V. 7 und 13; Daʿat Mikra). Manche Gemeinden hängen außerdem V. 20–21 an die Haftara am Morgen des Jom Kippur an.
-- *Wie liest Berges das Kapitel?*
+- *Ein Riss geht durch das Volk:* Berges liest das Kapitel von der Stelle her, an der er sichtbar wird.
   - Der Wendepunkt ist das Wort „wir“ (V. 9). Seit 56,9 wird angeklagt, erst die Führer, dann das Volk. Hier antwortet zum ersten Mal jemand: Ja, so ist es. Für Berges ist diese Einsicht der erste Schritt. Sie macht das Bekenntnis in V. 12 erst möglich.
   - Aber nicht alle sagen „wir“. Durch das Volk geht ein Riss. Er verläuft nicht zwischen Israel und den Völkern, sondern zwischen denen, die umkehren, und denen, die weitermachen. Man sieht es an zwei Schlüssen: Kapitel 57 endet mit „Kein Friede für die Frevler“, Kapitel 59 mit einem Bund für immer. In den Kapiteln 65 und 66 ist die Trennung vollzogen.
   - Wer nicht umkehrt, verliert nach Berges den Namen Jaakow und gleicht dessen Bruder Esaw. Darum kommt Gott in 63,1 ausgerechnet aus Edom, dem Land Esaws.

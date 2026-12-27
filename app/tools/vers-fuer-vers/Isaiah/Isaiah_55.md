@@ -12,11 +12,11 @@ Jemand ruft: Wer Durst hat, soll kommen, und es kostet nichts! Bezahlt wird mit 
 - *Wer wird eingeladen?* Kapitel 54 sprach zu Zion, einer einzigen Frau. Jetzt sind es viele, und sie bekommen keinen Namen, nur eine Eigenschaft: Sie haben Durst.
   - Israel in der Verbannung: So Luzzatto und Helfgot, in erster Linie auch Berges und Daʿat Mikra.
   - Menschen aus allen Völkern, die lernen wollen: So Ibn Esra. Für Berges sind sie mit gemeint, weil V. 5 von ihnen spricht.
-- *Wie liest Berges das Kapitel?* Als Einladung, die immer weitere Kreise zieht.
+- *Eine Einladung, die immer weitere Kreise zieht:* So liest Berges das Kapitel.
   - Wer spricht? Zwei Stimmen wechseln sich ab. In V. 1–5 und 8–11 redet Gott selbst. In V. 6–7 und 12–13 reden Menschen, sie sagen „unser Gott“ (V. 7). Berges denkt an die „Knechte des Ewigen“ aus 54,17. Sie haben selbst gehört und rufen nun andere.
   - Wer fehlt? In den Kapiteln 49–54 standen abwechselnd zwei Gestalten im Licht, der Knecht und die Frau Zion. Hier kommt keiner von beiden vor. Ihren Platz nehmen die vielen ein, die auf den Ruf hören. Sie bekommen sogar die Rolle Davids (V. 3–5).
   - Wohin gehört das Kapitel? Viele Forscher lassen mit Kapitel 56 einen neuen Buchteil anfangen. Berges nimmt 55,1–56,8 als ein Stück. Erst heißt es: Alle Durstigen dürfen kommen. Dann stehen zwei Menschen vor der Tür, und es wird ernst mit dem „alle“.
-  - Sein Hauptgedanke: Woher einer kommt, spielt keine Rolle, wie er lebt, sehr wohl. Der Durst verbindet Israel und die Völker, und umkehren müssen beide. Berges nennt das „inklusive Exklusivität“: offen für jeden Menschen, aber nicht für das Unrecht.
+  - Woher einer kommt, spielt keine Rolle, wie er lebt, sehr wohl. Der Durst verbindet Israel und die Völker, und umkehren müssen beide. Berges nennt das „inklusive Exklusivität“: offen für jeden Menschen, aber nicht für das Unrecht.
 - *Und woran erkennt man die Zeit?* Kaum. Von Babel, der Wüste oder einem zerstörten Zion ist nicht direkt die Rede. Darum passt das Kapitel in viele Lagen, sagt Olam ha-Tanach. Bin-Nun hört einen Gedanken, der schon in Kapitel 1 stand: Man kommt Gott nicht mit Gaben nahe, sondern mit Recht und Ehrlichkeit.
 - *Wo wird es gelesen?*
   - V. 1–5: am Schluss der Haftara zu „Ree“, einem der sieben Schabbatot des Trostes (54,11–55,5). In aschkenasischen Gemeinden auch zu „Noach“ (siehe zu Kapitel 54).

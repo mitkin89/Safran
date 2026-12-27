@@ -14,7 +14,7 @@ Zion liegt noch im Staub. Eine Stimme ruft ihr zu: Wach auf, zieh dich schön an
   - Zweimal „einer, der gute Nachricht bringt“, *mewasser* (מְבַשֵּׂר), und zweimal „einer, der hören lässt“, *maschmia* (מַשְׁמִיעַ, V. 7).
   - „Weicht, weicht“, *suru suru* (סוּרוּ סוּרוּ, V. 11).
 - *Was ist das Ziel der ganzen Rede?* Sie stellt zwei Dinge nebeneinander: wie schwach der Mensch ist und wie stark Gott. Israel fürchtet seine Feinde, aber die sind nur sterbliche Menschen. Der Anfang fragt: „Wer bist du, dass du dich fürchtest?“ (51,12) Der Schluss antwortet: Ihr müsst nicht einmal rennen, denn Gott geht vor euch und hinter euch (V. 12; Daʿat Mikra).
-- *Wie liest Berges das Kapitel?* Wie die letzte Szene eines Theateraktes. Gott und seine Leute kommen heim, aber noch sind nicht alle losgegangen.
+- *Die letzte Szene eines Aktes:* So liest es Berges. Gott und seine Leute kommen heim, aber noch sind nicht alle losgegangen.
   - Drei Weckrufe: Der erste gilt Gottes Arm (51,9), der zweite Jerusalem (51,17), der dritte Zion (V. 1). Jedes Mal antwortet Gott bald darauf selbst (51,12; 51,22; 52,3). Berges erkennt daran, wie nah sich die Rufenden und Gott sind.
   - Wer spricht zu wem? Für ihn redet eine Gruppe von Propheten, die den Tempelsängern nahestand. Sie steht in Jerusalem. Darum sagt sie „hier“ zur Stadt (V. 5) und „dort“ zur Fremde (V. 11). Babel ist gefallen, die Ersten sind zurück. Die Hörer trauen der Sache aber noch nicht.
   - Worauf läuft es hinaus? Auf den Satz „König ist dein Gott!“ (V. 7). Danach kommt noch der Ruf „Zieht aus!“ (V. 11). Berges findet diese Folge wichtig: Alle Welt soll die Rettung *sehen* (V. 10). Zu sehen gibt es aber nur etwas, wenn Menschen sich auf den Weg machen.

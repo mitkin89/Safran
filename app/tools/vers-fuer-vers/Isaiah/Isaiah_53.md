@@ -45,8 +45,8 @@ Ein Mensch ohne Schönheit und ohne Ansehen leidet, und alle glauben zu wissen, 
   - Vielleicht war es umgekehrt: Daʿat Mikra vermutet, dass die Erzählung vom Tod des Propheten erst aus Versen wie V. 7–9 entstanden ist. Dann beweist sie nichts für das Kapitel.
   - Luzzatto hat weitere Fragen an jeden, der hier einen Propheten sieht: Warum staunen fremde Könige (52,15)? Seit wann schweigen Propheten (V. 7)? Und wer hätte einen Propheten je zu den Verbrechern gezählt (V. 12)? Bin-Nun antwortet auf das zweite: Man hatte ihm den Mund verschlossen.
 
-**Berges’ Deutung: die Heimkehrer als ein Mensch**
-- *Wie liest Berges das Kapitel?* Als Geschichte einer Versöhnung mitten in Israel. Eine Gruppe wird verkannt, eine andere begreift es und bittet das ganze Volk, es ebenfalls zu begreifen.
+**Die Heimkehrer als ein Mensch**
+- *Eine Versöhnung mitten in Israel:* Davon erzählt das Kapitel nach Berges. Eine Gruppe wird verkannt, eine andere begreift es und bittet das ganze Volk, es ebenfalls zu begreifen.
 - *Wer ist für ihn der Knecht?* Alle, die aus Babel und aus der Zerstreuung heimkehren oder heimkehren wollen. Das Lied malt sie als einen einzigen Menschen.
   - Nicht das ganze Volk: Der Knecht ist der Teil Israels, der schon tut, wozu alle gerufen sind. Er hört auf Gott und bezeugt ihn vor den Völkern (43,10).
   - Kein bestimmter Mann: Berges zählt auf, wen man schon alles vorgeschlagen hat, von Awraham bis zu Männern aus der Zeit des Zweiten Tempels. Dass die Liste so lang wurde, spricht für ihn gegen jeden einzelnen Namen.
