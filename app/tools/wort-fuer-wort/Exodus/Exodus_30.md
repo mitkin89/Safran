@@ -7,9 +7,16 @@
 
 **Für Fortgeschrittene**
 
-- **Zwei Nomen nebeneinander:** *Misbeach* steht nicht im Status constructus, sonst hieße es *misbach*. Also nicht „Altar *des* Räucherns“, sondern „ein Altar, *und zwar* eine Räucherstätte“. So bauen es Hirsch und Buber-Rosenzweig nach.
+- **Zwei Nomen nebeneinander:** *Misbeach* steht nicht im Status constructus, sonst hieße es *misbach*. Also nicht „Altar *des* Räucherns“, sondern „ein Altar, *und zwar* eine Räucherstätte“. So bauen es Hirsch, Buber-Rosenzweig und Propp nach.
 
-Schlagworte: Stiftszelt · Seltenes Wort
+**Für Profis**
+
+- **Warum erst jetzt?**
+  - *Lesarten:* Tisch und Leuchter werden schon in Kapitel 25 beschrieben und in 26,35 aufgestellt. Der Räucheraltar folgt erst hier. Beim Samaritaner steht der Abschnitt 30,1 bis 30,10 schon nach 26,35, bei den anderen goldenen Geräten. So war es auch in einer Rolle aus Qumran (4QpaleoExodᵐ).
+  - *Wie kam es dazu?* Zwei Wege sind denkbar. Der Abschnitt fiel in Kapitel 26 aus, weil er und der folgende Satz mit „und du sollst machen“ (ועשית) beginnen, und wurde hier nachgetragen. Oder jemand stellte ihn um, damit alle Geräte des Innenraums beisammen sind.
+  - *Urteil:* Propp hält die Stelle im hebräischen Text für älter, weil sie überrascht. Der Samaritaner ordnet auch sonst gern um. Sarna erklärt den späten Platz so: Räucherwerk kommt bei der Einsetzung der Priester nicht vor.
+
+Schlagworte: Stiftszelt · Seltenes Wort · Textvarianten
 
 ## Exodus 30,2
 
@@ -20,7 +27,7 @@ Schlagworte: Stiftszelt · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Aus ihm seine Hörner“** (mimmennu karnotaw, מִמֶּנּוּ קַרְנֹתָיו): Ein Satz ohne Verb. Die Hörner werden nicht angesetzt, sondern sind aus demselben Stück. Mendelssohn sagt es ausdrücklich.
+- **„Aus ihm seine Hörner“** (mimmennu karnotaw, מִמֶּנּוּ קַרְנֹתָיו): Ein Satz ohne Verb. Die Hörner werden nicht angesetzt, sondern sind aus demselben Stück. Hirsch macht es deutlich: „aus ihm selber“.
 
 ## Exodus 30,3
 
@@ -43,7 +50,7 @@ Schlagworte: Stiftszelt · Seltenes Wort
 **Für Fortgeschrittene**
 
 - **„Rippen“ und „Seiten“** (zal'otaw, צַלְעֹתָיו; ziddaw, צִדָּיו): Beide Wörter können „Seite“ heißen. Raschi folgt Onkelos: *Zela* meint hier die *Ecke*, *zad* die Seite, also zwei Ecken an zwei Seiten. Sonst erklärt das zweite Wort nur das erste. Der Altar ist quadratisch, und *zela* allein sagt darum nicht, welche Seiten gemeint sind.
-- **Übersetzungen:** „Ecken“ oder „Winkel“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Seiten“: Hirsch. „Wangen“: Buber-Rosenzweig.
+- **Übersetzungen:** „Ecken“ für *zela*: Targum Onkelos. „Seiten“ oder „Seitenwände“: Hirsch, NJPS. „Wangen“: Buber-Rosenzweig. „Flanken“: Alter, Propp.
 - **„Und *es* soll sein“** (we-haja, וְהָיָה): Einzahl, obwohl es zwei Ringe sind. Raschi bezieht es auf die ganze Arbeit der Ringe.
 
 Schlagworte: Übersetzungsfrage
@@ -58,13 +65,20 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Vor den Vorhang“** (li-fne ha-parochet, לִפְנֵי הַפָּרֹכֶת): Also außerhalb des Allerheiligsten. Das folgende „vor der Kapporet“ ergänzt die Richtung. Raschi zur Stelle: Der Altar soll nicht nach Norden oder Süden verschoben sein, sondern der Lade genau gegenüberstehen.
+- **„Vor den Vorhang“** (li-fne ha-parochet, לִפְנֵי הַפָּרֹכֶת): Also außerhalb des Allerheiligsten. Das folgende „vor der Kapporet“ ergänzt die Richtung (siehe aber unten). Raschi zur Stelle: Der Altar soll nicht nach Norden oder Süden verschoben sein, sondern der Lade genau gegenüberstehen.
 - **„Wo“** (ascher … schamma, אֲשֶׁר … שָׁמָּה): Wörtlich „der … dort“. Zwei Wörter rahmen den Nebensatz ein und bilden zusammen das „wo“.
 
 **Für Fortgeschrittene**
 
-- **„Ich werde mich dir einfinden“** (iwwa'ed, אִוָּעֵד): Nifal von יעד, „sich zu einem Treffen einstellen“. Davon kommt *moed* im „Zelt der Begegnung“. HALOT hört hier auch „sich offenbaren“. Die Septuaginta sagt „ich werde mich *zu erkennen geben*“. Sie las wohl אודע, von „wissen“, mit vertauschten Buchstaben, ebenso in 25,22.
+- **„Ich werde mich dir einfinden“** (iwwa'ed, אִוָּעֵד): Nifal von יעד, „sich zu einem Treffen einstellen“. Davon kommt *moed* im „Zelt der Begegnung“. HALOT hört hier auch „sich offenbaren“. Die Septuaginta sagt „ich werde mich *zu erkennen geben*“ (γνωσθήσομαι). Dahinter steht אודע, von „wissen“, mit vertauschten Buchstaben, ebenso in 25,22. Ob sie das wirklich las oder nur so deutete, siehe zu 29,42.
 - **„Dir“** (lecha, לְךָ): In 29,42 hieß es „*euch*“ (lachem). Dort steht der Altar im Hof, zu dem das ganze Volk kommt, hier geht es um die Nähe der Lade. So Daʿat Mikra.
+
+**Für Profis**
+
+- **Vor dem Vorhang oder vor der Kapporet?**
+  - *Lesarten:* Der hebräische Text hat zwei Ortsangaben: „vor den Vorhang, der über der Lade des Zeugnisses ist“ und „vor die Kapporet, die über dem Zeugnis ist“. Beim Samaritaner, in der Septuaginta und in vielen hebräischen Handschriften des Mittelalters fehlt die zweite.
+  - *Wie kam es dazu?* „Vorhang“ (פרכת) und „Kapporet“ (כפרת) haben dieselben vier Buchstaben. Nach Propp entstand so eine zweite Fassung des Satzes, und der hebräische Text nahm beide auf. J. W. Wevers erklärt es umgekehrt: Das Auge sprang vom einen „Zeugnis“ zum anderen.
+  - *Urteil:* Propp folgt dem kürzeren Text. **Wörtlich genommen stünde der Altar sonst direkt vor der Kapporet, also hinter dem Vorhang.** Dort darf Aharon aber nur einmal im Jahr hinein (Levitikus 16), und geräuchert wird täglich.
 
 Schlagworte: Stiftszelt · Textvarianten
 
@@ -78,7 +92,7 @@ Schlagworte: Stiftszelt · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Wenn er die Lampen gut macht“** (be-hetiwo, בְּהֵיטִיבוֹ): Hifil von „gut sein“ (יטב). HALOT versteht „in Ordnung bringen“. Raschi zur Stelle denkt an das Säubern von der Asche der Dochte, Maimonides nach Daʿat Mikra an das *Anzünden*. Dann brennen die Lampen auch am Tag.
-- **Übersetzungen:** „Reinigen“, „säubern“ oder „putzen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Zurechtmachen“ oder „herrichten“: Targum Onkelos, Philippson, Hirsch.
+- **Übersetzungen:** „Putzen“: Buber-Rosenzweig. „Herrichten“ oder „versorgen“: Targum Onkelos, Hirsch, Alter, Propp, die NJPS.
 
 Schlagworte: Übersetzungsfrage
 
@@ -91,7 +105,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Wenn er hinaufsteigen lässt“** (u-we-haalot, וּבְהַעֲלֹת): Hifil von „hinaufgehen“ (עלה). HALOT versteht: Die Lampen werden oben *aufgesetzt*. Raschi zur Stelle: Man zündet sie an, bis die Flamme *aufsteigt*.
-- **Übersetzungen:** „Anzünden“: Targum Onkelos, Mendelssohn, Hirsch. „Aufstecken“ oder „aufsetzen“: Zunz-Bibel, Philippson, Goldschmidt. „Höhen“: Buber-Rosenzweig.
+- **Übersetzungen:** „Anzünden“: Targum Onkelos, Septuaginta (ὅταν ἐξάπτῃ), Hirsch, Alter, NJPS. Wörtlich „höhen“: Buber-Rosenzweig, ebenso Propp. Er hält „hochheben“ und „anzünden“ für möglich, das zweite für wahrscheinlicher.
 - **„Beständig“** (tamid, תָּמִיד): Kein ununterbrochener Rauch, sondern jeden Tag, morgens und abends. Das Wort steht als Nomen hinter *ketoret*: „Räucherwerk der Beständigkeit“.
 
 Schlagworte: Übersetzungsfrage
@@ -120,6 +134,7 @@ Schlagworte: Wortspiel · Opfer
 
 - **„Er soll sühnen auf seinen Hörnern“** (we-chipper … al, וְכִפֶּר … עַל): Bei Menschen heißt *kipper al* „*für* jemanden sühnen“, so in Vers 15. Hier ist *al* örtlich: *an* den Hörnern des Altars. Raschi erklärt: das Blut dort auftragen.
 - **„Es“ oder „er“?** (hu, הוּא) Das Fürwort ist männlich und meint den Altar. Das Wort *ketoret* wäre weiblich.
+- **Übersetzungen:** „Sühnen“: Hirsch, Alter. „Reinigen“: NJPS. „Bedecken“: Buber-Rosenzweig. Die Septuaginta hat beides nebeneinander, erst „sühnen“ (ἐξιλάσεται), dann „reinigen“ (καθαριεῖ). **Davon hängt ab, ob es um Schuld geht oder um Unreinheit, die am Altar haftet.**
 
 Schlagworte: Sühne · Steigerung
 
@@ -139,9 +154,9 @@ Schlagworte: Sühne · Steigerung
 **Für Fortgeschrittene**
 
 - ***Kofer*:** In 21,30 zahlt es der, dessen Ochse einen Menschen getötet hat, und rettet damit sein eigenes Leben. In 1 Samuel 12,3 ist es dagegen Bestechung. Es gehört zu *kipper*, „sühnen“, in Vers 15 und zum „Sühnegeld“ in Vers 16. Ob dahinter „zudecken“ oder „abwischen“ steht, ist umstritten. **Davon hängt ab, ob das Silber ein bedrohtes Leben freikauft oder eine Schuld bedeckt.**
-- **Übersetzungen:** „Lösegeld“: Targum Onkelos, Mendelssohn. „Sühngeld“, „Sühnegeld“ oder „Sühne“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Deckung“: Buber-Rosenzweig.
+- **Übersetzungen:** *Kofer* als „Lösegeld“: Targum Onkelos, Septuaginta (λύτρα), Alter, Propp, NJPS. Als „Sühne“: Hirsch. Als „Deckung“: Buber-Rosenzweig.
 - ***Pakad*, dreimal im Vers** (li-fkudehem, לִפְקֻדֵיהֶם; bi-fkod, בִּפְקֹד): Die Grundbedeutung ist umstritten: „vermissen“, „prüfend ansehen“ oder „aufsuchen“ (HALOT). Hier heißt es „mustern“, und die *pekudim* sind „die Gemusterten“. Mit demselben Verb nimmt sich Gott seines Volkes an (3,16) und zieht es zur Rechenschaft (32,34).
-- **Übersetzungen:** „Zählen“: Targum Onkelos, Mendelssohn, Hirsch. „Mustern“: Zunz-Bibel, Philippson, Goldschmidt. „Einordnen“: Buber-Rosenzweig.
+- **Übersetzungen:** *Pakad* als „zählen“: Targum Onkelos, Hirsch, Alter. „In eine Liste eintragen“: NJPS. „Einordnen“: Buber-Rosenzweig. „Abrechnen“: Propp, denn in 38,21 steht *pekudim* für eine Liste von Metall und nicht von Menschen.
 - **„Plage“** (negef, נֶגֶף): Von „stoßen, schlagen“. So hieß in 12,13 der letzte Schlag gegen Mizrajim. Raschi zur Stelle erinnert an Davids Zählung in 2 Samuel 24.
 
 Schlagworte: Sühne · Übersetzungsfrage · Leitwort
@@ -157,7 +172,7 @@ Schlagworte: Sühne · Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **„Wer hinübergeht zu den Gemusterten“** (ha-ower al ha-pekudim, הָעֹבֵר עַל־הַפְּקֻדִים): Man kann sich den Vorgang vorstellen: Einer nach dem anderen tritt hinüber zu denen, die schon gezählt sind. Raschi vergleicht die Schafe, die unter dem Stab durchgehen, in Levitikus 27,32. Oder *pekudim* meint die Musterung selbst.
-- **Übersetzungen:** Durch die *Musterung* gehen: Mendelssohn, Zunz-Bibel, Philippson. Zu den *Gemusterten* kommen: Hirsch, Goldschmidt, Buber-Rosenzweig, HALOT.
+- **Übersetzungen:** Zu den *Gemusterten*, also zu Menschen: Hirsch, Buber-Rosenzweig, HALOT. Durch die *Zählung*, also einen Vorgang: Alter, Propp, ähnlich die NJPS („wer in die Liste kommt“).
 - **Herkunft von „Gera“** (גֵּרָה): Das kleinste Gewicht, ein Zwanzigstel Schekel. HALOT vergleicht ein Wort der Mischnasprache, vielleicht für den Kern des Johannisbrots, und das babylonische *girû*.
 
 Schlagworte: Maße · Übersetzungsfrage
@@ -192,9 +207,16 @@ Schlagworte: Sühne
 **Für Fortgeschrittene**
 
 - **„Für die Arbeit am Zelt“** (al awodat ohel moed, עַל־עֲבֹדַת אֹהֶל מוֹעֵד): *Awoda* heißt „Arbeit“ und „Dienst“. Raschbam denkt an den Bau: Aus dem Silber wurden die Sockel gegossen (38,27). Cassuto und Sarna verstehen es ebenso. *Awoda* kann aber auch der Opferdienst sein. **Davon hängt ab, ob die Gabe einmal für den Bau bestimmt ist oder fortdauernd für den Dienst.**
-- **Übersetzungen:** „Dienst“: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Gebrauch“: Mendelssohn. „Werkdienst *am* Zelt“: Buber-Rosenzweig.
+- **Übersetzungen:** „Dienst“: Targum Onkelos, Hirsch, Alter, NJPS. Bauarbeit: Propp („Werk“), denn das Silber wurde ja selbst im Heiligtum verbaut. „Werkdienst *am* Zelt“: Buber-Rosenzweig.
 
-Schlagworte: Sühne · Übersetzungsfrage
+**Für Profis**
+
+- **Sühnegeld oder Abgabe?**
+  - *Lesarten:* Der hebräische Text hat „Silber der Sühnungen“ (כסף הכפרים). Die Septuaginta hat „Silber der Abgabe“ (τὸ ἀργύριον τῆς εἰσφορᾶς).
+  - *Wie kam es dazu?* Mit „Abgabe“ übersetzt sie in den Versen 13 bis 15 das Wort *teruma*. Ein hebräischer Text mit diesem Wort ist hier nicht bekannt.
+  - *Urteil:* Propp: vielleicht nur eine Deutung, denn die Septuaginta tut sich mit der Wurzel „sühnen“ öfter schwer.
+
+Schlagworte: Sühne · Übersetzungsfrage · Textvarianten
 
 ## Exodus 30,17
 
@@ -232,8 +254,8 @@ Schlagworte: Lehnwörter · Stiftszelt
 
 **Für Fortgeschrittene**
 
-- **„Und sie werden nicht sterben“** (we-lo jamutu, וְלֹא יָמֻתוּ): Das Hebräische reiht nur an. Ob „*damit* sie nicht sterben“ gemeint ist oder eine Folge, „*dann* werden sie nicht sterben“, hält Joüon beim gleichen Satz in Vers 21 für offen. Die Septuaginta versteht ihn dort als Absicht (S. 597). Raschi zur Stelle folgert das Gegenteil: Ungewaschen *sterben* sie.
-- **Übersetzungen:** „*Dass* sie nicht sterben“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*So* sollen sie nicht umkommen“ oder „*und so* nicht sterben“: Mendelssohn, Hirsch.
+- **„Und sie werden nicht sterben“** (we-lo jamutu, וְלֹא יָמֻתוּ): Das Hebräische reiht nur an. Ob „*damit* sie nicht sterben“ gemeint ist oder eine Folge, „*dann* werden sie nicht sterben“, hält Joüon beim gleichen Satz in Vers 21 für offen. Die Septuaginta (ἵνα) versteht ihn dort als Absicht (S. 597). Raschi zur Stelle folgert das Gegenteil: Ungewaschen *sterben* sie.
+- **Übersetzungen:** Absicht, „*dass* sie nicht sterben“: Buber-Rosenzweig, Alter, Propp, NJPS. Folge, „*und so* nicht sterben“: Hirsch.
 
 Schlagworte: Satzbau · Übersetzungsfrage
 
@@ -248,7 +270,14 @@ Schlagworte: Satzbau · Übersetzungsfrage
 - **„Und *das* soll sein“** (we-hajeta, וְהָיְתָה): Weiblich, obwohl *chok* männlich ist. Die weibliche Form steht oft für ein unbestimmtes „das“. Der samaritanische Text gleicht an und hat das weibliche *chukkat olam*.
 - **„Ihnen, ihm und seinen Nachkommen“:** Erst die Mehrzahl, dann Aharon allein. „Ihm und seinem Samen“ erklärt, wer „sie“ sind und dass es auch nach ihnen gilt.
 
-Schlagworte: Satzbau
+**Für Profis**
+
+- **Ein Satz zu viel**
+  - *Lesarten:* Die Septuaginta wiederholt hier, was schon in Vers 20 stand: „mit Wasser, wenn sie in das Zelt gehen; sie sollen sich mit Wasser waschen“ (ὕδατι ὅταν εἰσπορεύωνται εἰς τὴν σκηνὴν τοῦ μαρτυρίου νίψονται ὕδατι). Im hebräischen Text und beim Samaritaner fehlt das.
+  - *Wie kam es dazu?* Beide Verse handeln vom Waschen und enden mit „sie sollen nicht sterben“. Da gerät man beim Abschreiben leicht in die vorige Zeile zurück und schreibt ein Stück doppelt.
+  - *Urteil:* Propp hält es am ehesten für so einen Fehler, ob schon auf Hebräisch oder erst auf Griechisch. D. N. Freedman erwägt das Umgekehrte: Im hebräischen Text könnte etwas ausgefallen sein.
+
+Schlagworte: Satzbau · Textvarianten
 
 ## Exodus 30,22
 
@@ -265,10 +294,10 @@ Schlagworte: Satzbau
 
 **Für Fortgeschrittene**
 
-- **„Myrrhe“** (mor deror, מָר־דְּרוֹר): *Mor* ist ein Harz und kommt von „bitter“ (מרר). *Deror* ist schwierig. In Levitikus 25,10 heißt es „Freilassung“. Danach wäre es Myrrhe, die *frei* aus dem Baum fließt. HALOT hält das für ein anderes Wort und denkt an erstarrte Tropfen oder Klumpen. Sie wird ja *gewogen*, bemerkt Cassuto. Die Septuaginta sagt „auserlesen“ und las wohl ברור.
-- **Übersetzungen:** „Selbst ausgeflossen“ oder „freientströmt“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Rein“: Targum Onkelos, Hirsch. „Feinste“: Mendelssohn.
+- **„Myrrhe“** (mor deror, מָר־דְּרוֹר): *Mor* ist ein Harz und kommt von „bitter“ (מרר). *Deror* ist schwierig. In Levitikus 25,10 heißt es „Freilassung“. Danach wäre es Myrrhe, die *frei* aus dem Baum fließt. HALOT hält das für ein anderes Wort und denkt an erstarrte Tropfen oder Klumpen. Sie wird ja *gewogen*, bemerkt Cassuto. Die Septuaginta sagt „auserlesen“ (ἐκλεκτῆς) und las wohl ברור.
+- **Übersetzungen:** *Deror* als „freientströmt“: Buber-Rosenzweig. „Rein“: Targum Onkelos, Hirsch. „Wild“: Alter. Das Gegenteil von fließend, „erstarrt“: NJPS. Propp nennt die Deutungen „fließend“ und „Perle“ und lässt das Wort stehen.
 - **„Würzrohr“** (kne wossem, קְנֵה־בֹשֶׂם): *Kane* ist das Schilfrohr, hier im Status constructus: „Rohr *des* Dufts“. Raschi erklärt den Zusatz: Es gibt auch Rohr ohne Duft. HALOT denkt an ein duftendes Gras. In Jeremia 6,20 kommt solches Rohr „aus fernem Land“.
-- **Übersetzungen:** „Kalmus“, eine Sumpfpflanze: Philippson, Goldschmidt. „Würzrohr“, „Gewürzrohr“ oder „Balsamrohr“: Zunz-Bibel, Hirsch, Buber-Rosenzweig. Beides zur Wahl: Mendelssohn.
+- **Übersetzungen:** *Rosch* gehört zu den Duftstoffen, „die besten“: Hirsch, Alter, NJPS, ebenso Raschi. Es gehört zur Myrrhe, „das Beste *der Myrrhe*“: Propp, nach der Septuaginta („die Blüte der Myrrhe“, τὸ ἄνθος σμύρνης).
 - **Herkunft von „Zimt“** (kinnemon besem, קִנְּמָן־בֶּשֶׂם): HALOT vermutet ein Lehnwort aus Indien oder dem malaiischen Raum. Mit der Ware wanderte der Name weiter. *Besem* und *bosem*, „Duft“, sind zwei Formen eines Wortes.
 
 Schlagworte: Gewürze · Lehnwörter · Übersetzungsfrage
@@ -327,7 +356,7 @@ Schlagworte: Wortspiel · Betonung
 **Für Fortgeschrittene**
 
 - **Wird heilig oder muss heilig sein?** (kol ha-nogea … jikdasch, כָּל־הַנֹּגֵעַ … יִקְדָּשׁ) *Kol* kann „alles, was“ oder „jeder, der“ heißen, und das Imperfekt „wird“ oder „soll“. Raschi zur Stelle versteht: Was in ein solches Gerät kommt und dafür geeignet ist, *wird* heilig. Raschbam: Wer sie anfasst, *soll* sich vorher reinigen. **Davon hängt ab, ob die Geräte Heiligkeit weitergeben oder ob sie Reinheit verlangen.** Derselbe Satz steht in 29,37 vom Altar.
-- **Übersetzungen:** „*Was* berührt, *wird* heilig“: Hirsch, Buber-Rosenzweig. „*Wer* berührt, werde heilig“: Goldschmidt. „*Wer* berühren will, *muss* heilig sein“: Zunz-Bibel. Die Peschitta: „wer sich ihnen *nähert*“.
+- **Übersetzungen:** „*Was* berührt“: Hirsch, Buber-Rosenzweig, NJPS, ähnlich Propp. „*Wer* berührt“: Septuaginta (πᾶς ὁ ἁπτόμενος), Alter. Die Peschitta: „wer sich ihnen *nähert*“.
 
 Schlagworte: Heiligkeit · Übersetzungsfrage
 
@@ -349,7 +378,7 @@ Schlagworte: Heiligkeit · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Mir* soll dies sein“** (li, לִי): Das Öl gehört Gott. Die Septuaginta hat „für *euch*“, wohl von Vers 32 her, wo tatsächlich „euch“ steht.
+- **„*Mir* soll dies sein“** (li, לִי): Das Öl gehört Gott. Die Septuaginta hat „für *euch*“ (ὑμῖν), wohl von Vers 32 her, wo tatsächlich „euch“ steht.
 
 ## Exodus 30,32
 
@@ -374,7 +403,7 @@ Schlagworte: Seltene Formen
 
 - **„Und er wird abgeschnitten“** (we-nichrat, וְנִכְרַת): Vorn steht der ganze Fall: „Ein Mann, der … und der …“. Erst dann folgt mit „und“ der Hauptsatz (Waltke S. 536). Dieses „und“ übersetzt man nicht.
 - **„Aus seinen Volksgenossen“** (me-ammaw, מֵעַמָּיו): Mehrzahl von *am*. Es sind nicht „seine Völker“, sondern die Verwandten von der väterlichen Seite (HALOT). Von derselben Wurzel wie *nichrat* kommt *karet*, der Name dieser Strafe.
-- **Übersetzungen:** „Volk“ oder „Nation“: Mendelssohn, Philippson, Hirsch. „Stämme“ oder „Stammesgenossen“: Zunz-Bibel, Goldschmidt. „Volkleute“: Buber-Rosenzweig.
+- **Übersetzungen:** „Volk“: Hirsch, Alter. „Volkleute“: Buber-Rosenzweig. Die Verwandten: Propp, NJPS. Propp erklärt: Wer „abgeschnitten“ wird, bleibt auch im Tod von seinen Vorfahren getrennt.
 
 Schlagworte: Satzbau · Recht
 
@@ -387,11 +416,10 @@ Schlagworte: Satzbau · Recht
 
 **Für Fortgeschrittene**
 
-- **Drei Wörter, die es nur hier gibt:** *nataf*, *schechelet* und *chelbena*. *Schechelet* (שְׁחֵלֶת) ist unsicher. Septuaginta, Peschitta und Targum Onkelos übersetzen „Nagel“. Gemeint ist wohl der Deckel einer Meeresschnecke, der verbrannt stark riecht. HALOT nennt daneben eine Pflanze, die Kresse. *Chelbena* (חֶלְבְּנָה) gehört zu „Milch“ (chalaw), nach dem milchigen Saft. Dieses Harz riecht schlecht. Raschi zur Stelle lernt daraus: Auch die Sünder gehören zur betenden Gemeinde.
-- **Warum zweimal *sammim*?** Raschbam: Der Satz beginnt allgemein, zählt auf und fasst mit demselben Wort zusammen, dann erst kommt der Weihrauch. Raschi hört „*andere* Spezereien“ und kommt mit der Überlieferung auf elf Stoffe. **Davon hängt ab, ob der Vers vier Stoffe nennt oder mehr andeutet.**
-- **Übersetzungen:** Zusammenfassung, „diese“ oder „solche“ Spezereien: Mendelssohn, Hirsch. „[Andre] Gewürze“: Goldschmidt.
+- **Drei Wörter, die es nur hier gibt:** *nataf*, *schechelet* und *chelbena*. *Schechelet* (שְׁחֵלֶת) ist unsicher. Septuaginta, Peschitta und Targum Onkelos übersetzen „Nagel“ (ὄνυχα). Gemeint ist wohl der Deckel einer Meeresschnecke, der verbrannt stark riecht. HALOT nennt daneben eine Pflanze, die Kresse. *Chelbena* (חֶלְבְּנָה) gehört zu „Milch“ (chalaw), nach dem milchigen Saft. Dieses Harz riecht schlecht. Raschi zur Stelle lernt daraus: Auch die Sünder gehören zur betenden Gemeinde.
+- **Warum zweimal *sammim*?** Raschbam: Der Satz beginnt allgemein, zählt auf und fasst mit demselben Wort zusammen, dann erst kommt der Weihrauch. So auch Hirsch („solche Spezereien“), Propp und die NJPS. Raschi hört „*andere* Spezereien“ und kommt mit der Überlieferung auf elf Stoffe. **Davon hängt ab, ob der Vers vier Stoffe nennt oder mehr andeutet.**
 - **„Teil für Teil“** (bad be-wad, בַּד בְּבַד): *Bad* heißt „Teil, Abgesondertes“ und steckt auch in *lewad*, „allein“ (Merwe S. 438). Raschi und Luzzatto verstehen: von jedem *gleich viel*. Cassuto: vom Weihrauch so viel wie von den drei anderen zusammen. Ibn Esra: jedes *für sich* zerstoßen.
-- **Übersetzungen:** „Gleich viel“: Targum Onkelos, Mendelssohn, Goldschmidt, Buber-Rosenzweig, HALOT. „Gesondert“: Zunz-Bibel, Philippson, Hirsch.
+- **Übersetzungen:** „Gleich viel“: Targum Onkelos, Septuaginta (ἴσον ἴσῳ), Buber-Rosenzweig, Alter, NJPS, HALOT, wohl auch Propp. „Gesondert“: Hirsch.
 
 Schlagworte: Seltenes Wort · Gewürze · Übersetzungsfrage
 
@@ -404,7 +432,7 @@ Schlagworte: Seltenes Wort · Gewürze · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Gesalzen“ oder „gemischt“?** (memullach, מְמֻלָּח) Partizip Pual von מלח, eine Form, die nur hier steht. Es sieht nach *melach*, „Salz“, aus. So verstehen es HALOT und Waltke (S. 422). Dazu passt Levitikus 2,13: Zu jedem Opfer gehört Salz. Raschi zur Stelle leitet es von *mallach*, „Seemann“, her: Wie der Ruderer das Wasser umrührt, so werden die Stoffe verrührt. Raschbam erklärt es ebenso. Luzzatto denkt an *melacha*, „Arbeit“. **Davon hängt ab, ob ein weiterer Stoff hinzukommt oder nur die Art des Mischens beschrieben ist.**
-- **Übersetzungen:** „Gemischt“, „durchgerührt“ und Ähnliches: Targum Onkelos, Mendelssohn, Zunz-Bibel, ebenso die Peschitta. „Durchdrungen“: Hirsch. „Gesalzen“ oder „mit Salz“: Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Gemischt“: Septuaginta (μεμιγμένον), Targum Onkelos, Peschitta. „Durchdrungen“: Hirsch. „Gesalzen“: Buber-Rosenzweig, Alter, Propp. Sein Grund: In Mesopotamien gab man Salz zum Räucherwerk, damit es besser brannte. „Geläutert“: NJPS, was Sarna in seinem eigenen Kommentar für unbegründet hält.
 
 Schlagworte: Übersetzungsfrage · Seltene Formen
 

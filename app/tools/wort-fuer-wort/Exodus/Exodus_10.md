@@ -9,6 +9,7 @@
 
 - **„Damit ich setze“** (schiti, שִׁתִי): Infinitiv von *schit*, „setzen“, mit der Endung „mein“, also „mein Setzen“. Raschi und Raschbam erklären es mit dem geläufigeren *sumi*. Die Masora stellt zwei Stellen daneben, an denen *schiti* „setze!“ heißt, zu einer Frau gesagt. Dort liegt der Ton vorn, hier auf der Endung (Valmadonna, Hs. 1). Der Ton unterscheidet also „mein Setzen“ von „setze!“.
 - **„*Ich*“** (ani, אֲנִי): Das Fürwort betont. In 9,34 hatte Pharao selbst sein Herz schwer gemacht, zusammen mit seinen Dienern. Jetzt sagt Gott mit demselben Verb, *er* habe es getan. Raschbam bemerkt: Bei keiner Plage davor steht, dass Gott Mosche dies mitteilt.
+- **Übersetzungen:** „In *seiner* Mitte“ (be-kirbo, בְּקִרְבּוֹ) steht in der Einzahl. Die einen denken an das Volk und sagen „bei ihnen“ oder „unter ihnen“: Buber-Rosenzweig, die NJPS, ebenso Targum Onkelos und Peschitta. Hirsch und Alter bleiben bei „seiner“. Propp bezieht es auf Pharao selbst und sein Herz: „in seinem *Innersten*“.
 
 Schlagworte: Leitwort · Seltene Form
 
@@ -22,10 +23,17 @@ Schlagworte: Leitwort · Seltene Form
 **Für Fortgeschrittene**
 
 - **„Wie ich Mizrajim mitgespielt habe“** (hitallalti, הִתְעַלַּלְתִּי): Hitpael von עלל. Raschi zur Stelle erklärt: „Ich habe gespottet.“ Er vergleicht Bilams Wort an seine Eselin in Numeri 22,29 und die Plagen in 1 Samuel 6,6. Ein bloßes „Tun“ müsste nach ihm in einem anderen Stamm stehen. HALOT versteht ähnlich: jemandem mutwillig übel mitspielen. An den übrigen Stellen im Tanach hat das Verb diesen harten Sinn. Luzzatto umschreibt: nach Belieben mit jemandem verfahren und ihn dabei verächtlich machen. Raschbam hört dagegen einfach „Taten vollbringen“. **Davon hängt ab, ob die Kinder von Gottes *Taten* hören sollen oder davon, wie er eine Großmacht zum Gespött machte.**
-- **Übersetzungen:** „Getan“, „verrichtet“, „vollführt“: Targum Onkelos, Mendelssohn, Philippson, ebenso die Peschitta. „Wundertätig“: Zunz-Bibel. „In welcher Reihe von Taten“: Hirsch. „Angetan“: Goldschmidt. „Mitgespielt“: Buber-Rosenzweig.
+- **Übersetzungen:** „Getan“: Targum Onkelos, Peschitta. „In welcher Reihe von Taten“: Hirsch. „Mitgespielt“: Buber-Rosenzweig, ähnlich Alter. „Zum Gespött gemacht“: die NJPS. „Den *Herrn* gezeigt“: Propp. Er hört Macht heraus, die nach Belieben handelt.
 - **Von „du“ zu „ihr“** (widatem, וִידַעְתֶּם): „Erzählen“ soll *einer*, „erkennen“ sollen *alle*. Sarna folgert: Mosche steht hier für das ganze Volk.
 
-Schlagworte: Übersetzungsfrage · Seltene Form
+**Für Profis**
+
+- **Wo steht Gottes Auftrag?**
+  - *Lesarten:* Im hebräischen Text sagt Gott nur „Komm zu Pharao“ und nennt den Zweck. Von Heuschrecken erfahren wir erst, als Mosche in den Versen 3 bis 6 zu Pharao spricht. Beim Samaritaner und in einer Rolle aus Qumran (4QpaleoExodᵐ, nur in Resten erhalten) folgt dagegen auf Vers 2 die ganze Rede als Gottes Auftrag: „Und du sollst zu Pharao sagen …“
+  - *Wie kam es dazu?* Der Zusatz nimmt die Verse 3 bis 6 vorweg. In 9,5 und 9,19 war es umgekehrt: Dort steht der Auftrag im Text, und ergänzt wird die Ausführung.
+  - *Urteil:* Propp sieht ein Verfahren, das sich durch alle Plagen zieht: Befehl und Ausführung sollen sich genau entsprechen. Er folgt dem kürzeren hebräischen Text. **Dort muss der Leser selbst schließen, dass Mosche nicht aus eigenem Antrieb redet.**
+
+Schlagworte: Übersetzungsfrage · Seltene Form · Textvarianten
 
 ## Exodus 10,3
 
@@ -37,7 +45,7 @@ Schlagworte: Übersetzungsfrage · Seltene Form
 **Für Fortgeschrittene**
 
 - **„Dich zu beugen“** (leanot, לֵעָנֹת): Infinitiv Nifal von ענה, „gebeugt sein“. Erwartet wäre *lehe'anot*; das He ist geschwunden (HALOT). Dieselbe Wurzel steht in 1,11 für das, was Mizrajim Jisrael antat: „es *bedrücken*“. Jetzt soll sich der Bedrücker beugen. Raschi leitet das Wort von „arm“ (ani) ab: arm und niedrig sein.
-- **Wer hat das aufgetragen?** Im hebräischen Text hören wir die Rede erst jetzt, von Mosche und Aharon. Der samaritanische Text lässt Gott sie schon in Vers 2 vollständig vorsprechen.
+- **Wer hat das aufgetragen?** Im hebräischen Text hören wir die Rede erst jetzt, von Mosche und Aharon. Der samaritanische Text lässt Gott sie schon in Vers 2 vollständig vorsprechen (mehr dazu dort).
 
 Schlagworte: Leitwort · Textvarianten
 
@@ -65,7 +73,7 @@ Schlagworte: Tiere
 **Für Fortgeschrittene**
 
 - **Wer kann nicht sehen?** (we-lo juchal, וְלֹא יוּכַל) Wörtlich „und er kann nicht das Land sehen“. Ein Subjekt fehlt. Gemeint ist „man“ (Waltke S. 71). Raschi nennt den Satz verkürzt und ergänzt „der Sehende“. Hirsch bleibt beim Bild: Das *Auge* des Landes kann das Land nicht mehr sehen.
-- **Übersetzungen zu „Auge“** (en, עֵין): „Schein“: Mendelssohn, Philippson. „Auge“: Zunz-Bibel, Hirsch, Goldschmidt. „Anblick“: Buber-Rosenzweig.
+- **Übersetzungen:** „Auge“: Hirsch, Alter, Propp. „Anblick“: Buber-Rosenzweig. „Oberfläche“: die NJPS. Targum Onkelos denkt an die *Sonne* über dem Land. Propp widerspricht: *Ajin* heißt öfter „Aussehen“.
 
 Schlagworte: Bildsprache
 
@@ -92,8 +100,8 @@ Schlagworte: Vergleich
 **Für Fortgeschrittene**
 
 - **Mosches Frage aus fremdem Mund:** „Wie lange noch“ (ad mataj, עַד־מָתַי) hatte Mosche in Vers 3 gefragt. Jetzt fragen Pharaos eigene Diener so.
-- **„Dieser“ oder „dies“?** (se, זֶה) Das Wort kann den Mann meinen, abschätzig „der da“. So hören es Alter und Sarna. Cassuto und Daʿat Mikra verstehen „diese Sache“, nämlich das Festhalten des Volkes.
-- **Übersetzungen zu „Mizrajim ist verloren“** (aweda, אָבְדָה): Das Perfekt sagt: Es ist schon geschehen. So Hirsch, Buber-Rosenzweig, ebenso Targum Onkelos. „Geht zugrunde“, also noch aufzuhalten: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **„Dieser“ oder „dies“?** (se, זֶה) Das Wort kann den Mann meinen, abschätzig „der da“. So hören es Alter und Sarna. Cassuto und Daʿat Mikra verstehen „diese Sache“, nämlich das Festhalten des Volkes. So auch die Septuaginta (τοῦτο) und nach ihr Propp.
+- **Übersetzungen:** „Mizrajim ist *verloren*“ (aweda, אָבְדָה): Das Perfekt sagt, es ist schon geschehen. So Hirsch, Buber-Rosenzweig, Alter, die NJPS, ebenso Targum Onkelos. „Mizrajim liegt im *Sterben*“: Propp. Er lässt aber auch „ist zugrunde gegangen“ zu.
 
 Schlagworte: Übersetzungsfrage
 
@@ -128,12 +136,12 @@ Schlagworte: Status constructus · Aufzählung
 **Für Anfänger**
 
 - **„So sei der EWIGE mit euch, wie ich euch ziehen lasse“** (jehi chen … ka-ascher, יְהִי כֵן … כַּאֲשֶׁר): Es klingt wie ein Segen, ist aber Spott. Pharao lässt sie nicht ziehen. Ebenso wenig soll Gott mit ihnen sein.
-- **„Eure Kinder“** (tappechem, טַפְּכֶם): *Taf* sind die, die beim Zug nicht gut laufen können, vor allem kleine Kinder (HALOT). Cassuto schließt hier die Frauen ein. Die Peschitta sagt „euer Hausstand“.
+- **„Eure Kinder“** (tappechem, טַפְּכֶם): *Taf* sind die, die beim Zug nicht gut laufen können, vor allem kleine Kinder (HALOT). Cassuto schließt hier die Frauen ein. Ihm folgt Propp und übersetzt „die von euch *Abhängigen*“. Die Peschitta sagt „euer Hausstand“.
 
 **Für Fortgeschrittene**
 
 - **„Böses ist vor eurem Gesicht“** (raa neged penechem, רָעָה נֶגֶד פְּנֵיכֶם): Der Satz ist doppeldeutig. Erstens: Ihr habt Böses *im Sinn*. So Raschbam. Er belegt es mit Jesaja 5,21, wo „vor ihrem Gesicht“ heißt „nach ihrer eigenen Meinung“. Ebenso HALOT. Zweitens: Böses *steht euch bevor*. So ein Midrasch bei Raschi. Darin heißt *Raa* ein Stern, den Pharao als Zeichen für Blut in der Wüste sieht. Raschi verbindet das mit 32,12: „*In Bösem* (be-raa) hat er sie hinausgeführt.“ **Davon hängt ab, ob Pharao einen Verdacht ausspricht oder eine Drohung.**
-- **Übersetzungen:** „Ihr habt Böses vor“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Wörtlich und offen: Goldschmidt („Böses ist ja vor eurem Angesicht“).
+- **Übersetzungen:** „Ihr habt Böses vor“: Targum Onkelos, Hirsch, Buber-Rosenzweig, die NJPS. „Böses steht euch bevor“: wohl die Septuaginta (πονηρία πρόκειται ὑμῖν). Wörtlich und offen: Alter, Propp. Propp gefällt die Erklärung Bechor Schors am besten: Das Böse, das ihr plant, *sieht man euch an*.
 - **Klingt ein Gott mit?** Der ägyptische Sonnengott Re klingt ähnlich wie *raa*. Cassuto erwägt die Anspielung. Dann wäre die Finsternis ab Vers 21 die Antwort.
 
 Schlagworte: Ironie · Übersetzungsfrage
@@ -148,10 +156,21 @@ Schlagworte: Ironie · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„*Das* wollt ihr ja“** (otah, אֹתָהּ): Wörtlich „*sie* sucht ihr“. Das Hebräische hat kein Neutrum. Für ein unbestimmtes „es“ nimmt es oft die weibliche Form (Joüon S. 523, Waltke S. 110).
-- **„Er jagte sie weg“** (wajegaresch, וַיְגָרֶשׁ): Raschi zur Stelle bemerkt: ein verkürzter Satz, er sagt nicht, *wer* sie fortjagt. Der samaritanische Text hat die Mehrzahl. Dasselbe Verb steht in 11,1: Dort jagt Pharao das ganze Volk hinaus.
-- **Übersetzungen:** „*Man* jagte“ oder „trieb“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Er* jagte“: Hirsch.
+- **„Er jagte sie weg“** (wajegaresch, וַיְגָרֶשׁ): Raschi zur Stelle bemerkt: ein verkürzter Satz, er sagt nicht, *wer* sie fortjagt. Andere Zeugen haben die Mehrzahl (siehe unten). Dasselbe Verb steht in 11,1: Dort jagt Pharao das ganze Volk hinaus.
+- **Übersetzungen:** „*Man*“ jagte sie weg oder „sie *wurden*“ weggejagt: Buber-Rosenzweig, die NJPS. „*Er*“ jagte sie weg: Hirsch, Alter, Propp.
 
-Schlagworte: Leitwort · Wortwahl
+**Für Profis**
+
+- **„Nicht so!“ oder „darum“?**
+  - *Lesarten:* „Nicht so!“ (לא כן) haben der hebräische Text, eine Rolle aus Qumran (4QpaleoExodᵐ) und die Septuaginta (μὴ οὕτως). Der Samaritaner liest „*darum* geht“ (לכן).
+  - *Wie kam es dazu?* Ein Hörfehler, meint Propp. In vielen Aussprachen des Hebräischen klingen *lo chen* und *lachen* fast gleich. Derselbe Wechsel begegnet in Genesis 4,15.
+  - *Urteil:* Propp übersetzt „nicht so“. Er hört darin die Antwort auf den spöttischen Segen in Vers 10: „*So* (chen) sei der EWIGE mit euch“, und nun: „*Nicht* so!“
+- **Wer jagt sie hinaus?**
+  - *Lesarten:* „*Er* jagte“ (ויגרש) hat der hebräische Text. „*Sie* jagten“ sagen der Samaritaner (ויגרשו), die Septuaginta (ἐξέβαλον) und die Peschitta. Gemeint sind dann wohl Pharaos Diener.
+  - *Wie kam es dazu?* Im hebräischen Satz jagt Pharao sie „von Pharaos Angesicht“ weg. Das klingt holprig, die Mehrzahl hilft. Nach Propp gleicht sie außerdem an 12,39 an, wo diese Zeugen ebenfalls „sie jagten“ lesen.
+  - *Urteil:* Propp und Alter bleiben beim hebräischen Text. Alter erklärt: Hereingeholt wurden die beiden mit einem unbestimmten „man“. Jetzt handelt Pharao offen selbst.
+
+Schlagworte: Leitwort · Wortwahl · Textvarianten
 
 ## Exodus 10,12
 
@@ -162,9 +181,16 @@ Schlagworte: Leitwort · Wortwahl
 **Für Fortgeschrittene**
 
 - **„Mit“, „wegen“ oder „nach“?** (ba-arbe, בָּאַרְבֶּה) Das kleine *be-* ist schwierig, denn Mosche hält keine Heuschrecken in der Hand. Raschi ergänzt: „um der Heuschreckenplage willen“.
-- **Übersetzungen:** „Wegen“ oder „um“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Wider“: Hirsch. „Nach“, als winke er sie herbei: Buber-Rosenzweig.
+- **Übersetzungen:** „*Für* die Heuschrecken“, damit sie kommen: Alter, die NJPS. „Nach“, als winke er sie herbei: Buber-Rosenzweig. „Wider“: Hirsch. „*Mit* der Heuschrecke“: Propp. Er erwägt, dass Mosche eine einzelne Heuschrecke in der Hand schwenkt, als Zeichen für den Schwarm.
 
-Schlagworte: Präpositionen
+**Für Profis**
+
+- **Ist der Satz beschädigt?**
+  - *Lesarten:* „Strecke deine Hand aus … *mit* der Heuschrecke, und sie komme herauf“ (בארבה ויעל) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt glatt: „Die Heuschrecke *soll heraufkommen*“ (ἀναβήτω ἀκρίς). Targum Onkelos umschreibt: „Die Heuschrecke *komme* und steige herauf.“
+  - *Wie kam es dazu?* Propp nennt eine Möglichkeit: Ein Schreiber begann „mit dem Stab“ (במטה) und wechselte mitten im Wort zu „Heuschrecke“. Vielleicht fielen auch zwei Wörter zusammen, etwa „bring die Heuschrecke“.
+  - *Urteil:* Propp hält den hebräischen Satz für wahrscheinlich beschädigt, findet aber keine überzeugende Lösung. Der Septuaginta traut er nicht: Ihr Text ist verdächtig leicht.
+
+Schlagworte: Präpositionen · Textvarianten
 
 ## Exodus 10,13
 
@@ -176,9 +202,9 @@ Schlagworte: Präpositionen
 **Für Fortgeschrittene**
 
 - **Welche Reihenfolge?** Nach „der Morgen kam“ folgt kein weiteres „und dann“, sondern das Subjekt tritt vor das Verb: „und der Ostwind *hatte* die Heuschrecken *gebracht*“ (Joüon S. 587). Die Heuschrecken waren also schon da, als es hell wurde.
-- **Übersetzungen:** Vorvergangenheit, „hatte“: Hirsch, Goldschmidt, Buber-Rosenzweig. Einfache Vergangenheit, „trug“: Mendelssohn, Zunz-Bibel, Philippson.
-- **„Südwind“** sagt die Septuaginta, wohl nach der Lage in Mizrajim.
-- **Hand oder Stab?** In Vers 12 soll Mosche die *Hand* ausstrecken, hier streckt er den *Stab* aus. Der samaritanische Text hat auch hier „seine Hand“.
+- **Übersetzungen:** Vorvergangenheit, „hatte“: Hirsch, Buber-Rosenzweig, die NJPS. Einfache Vergangenheit, „trug“: Alter, Propp.
+- **„Südwind“** sagt die Septuaginta (νότον), wohl nach der Lage in Mizrajim. Auch Sarna hält das hier für möglich. Propp übersetzt „*vorderer* Wind“ und erwägt, dass *kadim* einfach einen gewaltigen Wind meint, gleich aus welcher Richtung.
+- **Hand oder Stab?** In Vers 12 soll Mosche die *Hand* ausstrecken, hier streckt er den *Stab* aus. Der samaritanische Text hat auch hier „seine Hand“. Mehr dazu bei 9,23.
 
 Schlagworte: Zeitstufe · Satzbau
 
@@ -204,8 +230,15 @@ Schlagworte: Formel · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Dunkel“ oder „verdorben“?** Die Septuaginta übersetzt: „Das Land wurde *verdorben*.“ Sie las wohl *wattischachet*. Dafür müssen nur zwei Laute die Plätze tauschen.
+- **„Dunkel“ oder „verdorben“?** Die Septuaginta (ἐφθάρη) übersetzt: „Das Land wurde *verdorben*.“ Dahinter steht ein anderes hebräisches Wort (siehe unten).
 - **Siebenmal „ganz“ und „all“** (kol, כֹּל): So oft steht das Wort in den Versen 14 und 15. Nichts wird ausgelassen.
+
+**Für Profis**
+
+- **Wurde das Land dunkel oder verdorben?**
+  - *Lesarten:* „Es wurde *dunkel*“ (ותחשך) haben der hebräische Text und der Samaritaner. „Es wurde *verdorben*“ sagen die Septuaginta (ἐφθάρη) und eine Rolle aus Qumran (4QExodᶜ: ותשחת). Der griechische Übersetzer hat also nicht frei formuliert, sondern so gelesen.
+  - *Wie kam es dazu?* Die beiden Verben klingen ähnlich: *wattechschach* und *wattischachet*. Propp denkt deshalb an einen Hörfehler. Von „verdorben“ war schon bei der vierten Plage die Rede (8,20).
+  - *Urteil:* Propp zieht „dunkel“ vor. Es ist anschaulicher und wiederholt nicht 8,20. **Mit „dunkel“ kündigt sich hier schon die nächste Plage an.**
 
 Schlagworte: Textvarianten · Leitwort
 
@@ -230,10 +263,17 @@ Schlagworte: Wortwahl
 
 **Für Fortgeschrittene**
 
-- **Einzahl und Mehrzahl:** „Vergib“ gilt *einem*, „betet“ gilt *zweien*. Die Vergebung erbittet Pharao also von Mosche. Der samaritanische Text gleicht an: „Vergebt!“
+- **Einzahl und Mehrzahl:** „Vergib“ gilt *einem*, „betet“ gilt *zweien*. Die Vergebung erbittet Pharao also von Mosche. Andere Zeugen gleichen an (siehe unten).
 - **„Nur diesmal … nur diesen Tod“** (ach, אַךְ; rak, רַק): Pharao grenzt zweimal ein. Mit „diesem Tod“ (ha-mawet ha-se, הַמָּוֶת הַזֶּה) meint er die Heuschrecken, denn sie bringen den Hunger. Alter hört mehr: Ohne es zu ahnen, nennt er schon die letzte Plage.
 
-Schlagworte: Ironie
+**Für Profis**
+
+- **Bittet Pharao einen oder zwei um Vergebung?**
+  - *Lesarten:* „Vergib!“ (שא, Einzahl) hat der hebräische Text. „Vergebt!“ (Mehrzahl) sagen der Samaritaner (שאו), die Septuaginta (προσδέξασθε), eine Rolle aus Qumran (4QExodᶜ: שאו) und die meisten Handschriften der Peschitta.
+  - *Wie kam es dazu?* Pharao spricht mit Mosche *und* Aharon, und auch „betet!“ steht in der Mehrzahl. Da lag es nahe, das erste Verb anzugleichen. Dafür genügt ein zusätzliches Waw.
+  - *Urteil:* Propp zieht den hebräischen Text leicht vor, weil er schwieriger ist. Aharon taucht in diesen Erzählungen oft auf und verschwindet wieder, und die anderen Zeugen räumen das gern auf.
+
+Schlagworte: Ironie · Textvarianten
 
 ## Exodus 10,18
 
@@ -243,7 +283,7 @@ Schlagworte: Ironie
 
 **Für Fortgeschrittene**
 
-- **Kein Name, keine Antwort:** Der Satz sagt nicht, wer hinausgeht. Septuaginta und Peschitta ergänzen „Mosche“. Anders als in 8,25 kündigt Mosche auch nichts an. Cassuto erklärt: Pharao hat nichts versprochen, worauf er eingehen könnte.
+- **Kein Name, keine Antwort:** Der Satz sagt nicht, wer hinausgeht. Septuaginta und Peschitta ergänzen „Mosche“ (Μωυσῆς). Anders als in 8,25 kündigt Mosche auch nichts an. Cassuto erklärt: Pharao hat nichts versprochen, worauf er eingehen könnte.
 
 ## Exodus 10,19
 
@@ -256,6 +296,7 @@ Schlagworte: Ironie
 
 - **„Er stieß ihn hinein“** (wajitka'ehu, וַיִּתְקָעֵהוּ): *Taka* heißt „hineinstoßen, einschlagen“. In Genesis 31,25 schlägt Jaakow damit sein Zelt auf. Der Wind rammt den Schwarm gleichsam ins Meer.
 - **Drehte sich der Wind?** (wajahafoch, וַיַּהֲפֹךְ) *Hafach* heißt „umdrehen, verwandeln“. Der Ostwind wird zum Westwind. Raschbam: Der Ostwind hatte die Heuschrecken vom Meer gebracht, der Westwind trägt sie dorthin zurück.
+- **Übersetzungen:** „Stieß“: Buber-Rosenzweig, Alter. „Schleuderte“: die NJPS. „Versenkte“: Hirsch. „*Blies*“: Propp. Er begründet es damit, dass *taka* auch „ins Horn stoßen“ heißt und hier ein Wind am Werk ist.
 
 Schlagworte: Seltene Form · Himmelsrichtung
 
@@ -279,9 +320,16 @@ Schlagworte: Wortwahl
 - **Erstens von „tasten“** (מששׁ): Entweder tastet man *im* Dunkeln, oder das Dunkel ist so dicht, dass man es *greifen* kann. Für das Erste nennt Luzzatto Ijob 12,25: „Sie tasten Finsternis.“ Das Zweite steht als Midrasch bei Raschi, mit Deuteronomium 28,29. HALOT leitet die Form ebenfalls so ab.
 - **Zweitens von „gestern Abend, Nacht“** (emesch, אמשׁ): „Es werde *noch dunkler*.“ So Raschi und Raschbam. Ein Alef wäre dann nicht geschrieben, wie in Jesaja 13,20 (יהל für יאהל). Sarna bezweifelt, dass es ein solches Verb gab.
 - **Drittens von „weichen“** (מושׁ): „Wenn das Dunkel der Nacht gewichen ist“, also am Morgen. So Targum Onkelos. Raschi wendet ein: Dazu passt das „und“ vor dem Verb nicht. **Davon hängt ab, ob der Satz sagt, was die *Menschen* tun, oder wie die *Finsternis* ist.**
-- **Übersetzungen:** „Tappen“: Philippson. „Tasten“: Hirsch, Buber-Rosenzweig. „Tastbar“: Goldschmidt. „Anhalten“: Mendelssohn, Zunz-Bibel, ähnlich Raschbam. „Sich verdichten“: wohl die Peschitta.
+- **Übersetzungen:** Die Menschen „tasten“: Hirsch, Buber-Rosenzweig. Eine Finsternis zum *Anfassen*: die Septuaginta (ψηλαφητόν), Alter, die NJPS. „Sich verdichten“: wohl die Peschitta. Propp lässt die zwei Wörter weg (siehe unten).
 
-Schlagworte: Übersetzungsfrage · Seltene Form
+**Für Profis**
+
+- **Zwei Wörter, die fehlen können**
+  - *Lesarten:* „Und man taste Finsternis“ (וימש חשך) haben der hebräische Text und fast ebenso der Samaritaner. In einer Rolle aus Qumran (4QpaleoExodᵐ) endet der Vers schon mit „im Land Mizrajim“. Alle alten Übersetzungen kennen die Worte, verstehen sie aber verschieden.
+  - *Wie kam es dazu?* Wenn sie ausfielen, sprang das Auge: „Und man taste“ (וימש) und das erste Wort von Vers 22, „und er streckte aus“ (ויט), beginnen mit denselben zwei Buchstaben. Wenn sie dazukamen, ist der Anlass auch für Propp unklar. „Finsternis“ steht ja kurz davor und danach schon.
+  - *Urteil:* Propp übersetzt nach der Rolle, weil er die beiden Wörter ohnehin nicht sicher deuten kann. Er gibt zu, dass das vielleicht zu bequem ist. Alter behält sie und findet das Bild besonders stark: Eine Finsternis, die man fühlen kann, bedrängt den Menschen.
+
+Schlagworte: Übersetzungsfrage · Seltene Form · Textvarianten
 
 ## Exodus 10,22
 
@@ -291,7 +339,7 @@ Schlagworte: Übersetzungsfrage · Seltene Form
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Dicke“ oder „dichte Finsternis“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Alles verhüllend“: Hirsch. Zwei Wörter nebeneinander: Buber-Rosenzweig („Finsternis, Düster“).
+- **Übersetzungen:** „Dichte“ Finsternis: die NJPS. „Pechschwarz“: Alter. „Alles verhüllend“: Hirsch. Zwei Wörter nebeneinander: Buber-Rosenzweig („Finsternis, Düster“). „Finsternis der *Düsternis*“, nah am Hebräischen: Propp. Drei Wörter hat die Septuaginta: „Finsternis, Dunkel, Sturm“ (σκότος γνόφος θύελλα).
 - **„Drei Tage“** (schloschet jamim, שְׁלֹשֶׁת יָמִים): Wörtlich „eine Dreiheit von Tagen“. So erklärt es Raschi mit einem altfranzösischen Wort. Buber-Rosenzweig bilden es nach: „ein Tagdritt“.
 
 Schlagworte: Steigerung
@@ -307,6 +355,7 @@ Schlagworte: Steigerung
 
 - **„Keiner stand auf“:** Raschbam versteht einfach: Niemand verließ sein Haus, denn man wusste nicht, wohin. Ein Midrasch bei Raschi nimmt die Worte streng: Wer saß, konnte nicht aufstehen, und wer stand, konnte sich nicht setzen.
 - **Gegensatz durch Wortstellung:** „*Allen Söhnen Jisraels* aber“ steht vor dem Verb. Dort, „in ihren Wohnsitzen“ (be-moschwotam, בְּמוֹשְׁבֹתָם), war *or*, „Licht“.
+- **Übersetzungen:** „Von seinem Platz“ oder „von seiner Stelle“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „Von *unter sich*“, ganz wörtlich: Propp. „Von seinem *Bett*“ (ἐκ τῆς κοίτης αὐτοῦ): die Septuaginta. Propp findet das zu genau.
 
 Schlagworte: Redewendung
 
@@ -332,7 +381,7 @@ Schlagworte: Kleine Wörter
 **Für Fortgeschrittene**
 
 - **„Auch *du*“** (gam atta, גַּם־אַתָּה): Mosche nimmt Pharaos „auch“ auf und dreht es um. Man kann es zweifach hören. Erstens: „*Sogar du* musst uns geben.“ So Raschi: Es genügt nicht, dass unser Vieh mitgeht, auch von deinem gibst du. Zweitens gehört das „auch“ zu dem in Vers 26: „*Sowohl* du gibst … *als auch* unser Vieh geht mit.“
-- **Übersetzungen:** „Du selbst“: Mendelssohn, Hirsch. „Sogar du“: Philippson, ähnlich Buber-Rosenzweig. „Sowohl … als auch“: Zunz-Bibel, Goldschmidt.
+- **Übersetzungen:** „Du selbst“: Hirsch, die NJPS. „Sogar du“: Buber-Rosenzweig, ähnlich Alter. „Sowohl … als auch“: Propp.
 
 Schlagworte: Kleine Wörter · Übersetzungsfrage
 
@@ -345,10 +394,16 @@ Schlagworte: Kleine Wörter · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Womit* wir dienen“** (ma naawod, מַה־נַּעֲבֹד): *Awad*, „dienen“, heißt hier „mit Opfern dienen“. *Ma* heißt sonst „was“. Raschi versteht: Wer weiß, wie *viel* Gott verlangt?
-- **Übersetzungen:** „Wie“: Mendelssohn, HALOT. „Womit“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **„*Womit* wir dienen“** (ma naawod, מַה־נַּעֲבֹד): *Awad*, „dienen“, heißt hier „mit Opfern dienen“. *Ma* heißt sonst „was“. HALOT versteht hier „wie“. Raschi versteht: Wer weiß, wie *viel* Gott verlangt?
 
-Schlagworte: Bildsprache
+**Für Profis**
+
+- **„Bleibt nicht zurück“ oder „lassen *wir* nicht zurück“?**
+  - *Lesarten:* „Keine Klaue *bleibt* zurück“ (תשאר) haben der hebräische Text und der Samaritaner. „*Wir lassen* keine Klaue zurück“ sagen eine Rolle aus Qumran (4QpaleoExodᵐ: נשאר) und die Septuaginta (οὐχ ὑπολειψόμεθα ὁπλήν).
+  - *Wie kam es dazu?* Der ganze Unterschied ist der erste Buchstabe, Taw oder Nun.
+  - *Urteil:* Offen. Ohne die Rolle, sagt Propp, würde man die Septuaginta für eine freie Übersetzung halten. Die Rolle beweist, dass sie wirklich so las. **Der eine Satz stellt fest, der andere klingt nach Mosches Entschluss.**
+
+Schlagworte: Bildsprache · Textvarianten
 
 ## Exodus 10,27
 
@@ -375,7 +430,7 @@ Schlagworte: Redewendung
 
 **Für Anfänger**
 
-- **„Recht hast du geredet“** (ken dibbarta, כֵּן דִּבַּרְתָּ): *Ken* heißt „so“, aber auch „richtig“. HALOT nennt hier beides: „So ist es, wie du sagst“ und „Du hast recht“. Raschi: „Schön hast du geredet, und zur rechten Zeit.“ Die sechs deutschen Übersetzungen wählen „recht“.
+- **„Recht hast du geredet“** (ken dibbarta, כֵּן דִּבַּרְתָּ): *Ken* heißt „so“, aber auch „richtig“. HALOT nennt hier beides: „So ist es, wie du sagst“ und „Du hast recht“. Raschi: „Schön hast du geredet, und zur rechten Zeit.“
 
 **Für Fortgeschrittene**
 

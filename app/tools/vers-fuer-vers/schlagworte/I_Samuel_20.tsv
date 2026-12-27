@@ -40,9 +40,9 @@ f9d2739747	halacha
 383377a02a	
 2e832cf8aa	
 350aedca41	sprache
-103f4a7b2a	text
+e274215e28	text
 c4811db5bc	
-f1e8511afa	
+f5883c5089	
 d70e18bdb6	sprache
 844e0d532b	
 54015eb900	kult
@@ -68,7 +68,7 @@ c81483f463
 c383b14145	
 02c0356033	midrasch
 421c696f22	aufbau
-f5e75cb03c	sprache,text
+ceeaffd662	sprache,text
 cbc7662b32	sprache
 af84ddc977	
 0d7d2bf5e5	person
@@ -78,7 +78,7 @@ dd12d6aa62
 b6f117ea13	
 ef8b1438a4	hist
 fab611ed1d	
-f9bdb12948	sprache,text
+6c26dfaf99	sprache,text
 e42c6b1573	
 d5626d6cac	ethik,person
 9aea921124	
@@ -92,12 +92,12 @@ c5900057cd	aufbau,sprache
 0da4f617bb	
 42ec515c14	
 648ff4e420	
-2cf8977eb0	text
+5a5d259fdc	text
 6aca9ffaf8	
 009fdc075d	ethik,midrasch
 e575525ebe	aufbau
 aefaa8b43b	person
-ab83309400	text
+0d339db3c9	text
 469851e657	
 d52a3f70cc	sprache,aufbau
 5316a1fdac	
@@ -110,7 +110,7 @@ a3cf18b276	sprache,ort
 897025ee28	
 95203c39df	sprache
 83edddc51e	ort
-94b8b74245	text
+ee86614836	text
 9323ef236b	
 58a7a36dc4	
 dead330c00	
@@ -126,7 +126,7 @@ c382be54db
 9f96a4ac21	ethik
 2bb4517280	person
 9c02170fe3	
-882f4f2352	ethik,aufbau
+733781f05e	ethik,aufbau
 c29f231d36	sprache
 4ff280cd95	
 a7477f27dc	
@@ -138,16 +138,16 @@ a7477f27dc
 62f4b3f808	
 0c7e41eb8b	
 8d726c4efc	
-f3016cd90c	text
+30845f6f64	text
 f7e0122494	
 91c2fb9589	kult,halacha
 34fe7dad3f	person,kult
 39deb5206f	midrasch,ethik
-69a892d249	
+ac1ef19737	
 fefb62eff8	
 5d2ace0bb9	halacha
 3323426824	
-cbbd9c2cd1	
+171a9a3797	
 12a09bceec	aufbau
 654ff1ce5e	
 6faaa1a944	
@@ -155,7 +155,7 @@ cbbd9c2cd1
 88e62d6aac	person
 e9e577daac	
 4a278f3bc6	
-d553f6ba1a	text
+8f456f401e	text
 666ad69f53	aufbau
 4b87a4bf29	aufbau
 7965e11955	sprache,aufbau
@@ -165,10 +165,10 @@ ae398b0b01
 375cf49450	sprache,antwort
 038788c8e0	antwort
 ae56987a7d	
-c7c524bbf5	text
-96267d84da	midrasch
+4bd1e9c1db	text
+5d6003bbee	midrasch
 269c70b164	sprache
-1eb7036823	
+81535e0ef5	
 f2dc369ce3	
 24aa70b2c0	person
 0fe1ceb22f	ethik
@@ -178,7 +178,7 @@ e1d9cec622	aufbau
 0d478fa013	midrasch,ethik
 42eb3fb921	
 cd6b77e1d5	person
-e3d98fc407	text
+4e062411fc	text
 7f34d1ca65	person
 8608d962aa	person
 f68bfb9736	person
@@ -186,7 +186,7 @@ f68bfb9736	person
 24a9d50fd5	
 cdf079da5c	
 3993f823f6	
-c6d8581680	text
+a10f698937	text
 bad4d0c3ff	aufbau
 5c3688f814	
 6d10342f05	
@@ -214,9 +214,9 @@ b60158d5c7	sprache
 0f3466b5b3	
 3c2d83bc76	
 5bca08c79f	person
-72b38176cd	text
+7a287170b8	text
 738be52055	
-1484d7eb49	text
+6364d87333	text
 624bbc77a3	
 892bda6681	person,frage
 bf043d3c80	

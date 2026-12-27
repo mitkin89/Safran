@@ -9,6 +9,7 @@
 
 - **„Vor allen, die *um ihn* standen“** (ha-nizzawim alaw, הַנִּצָּבִים עָלָיו): Wörtlich „die *auf* ihm standen“. *Al* heißt hier „bei“: Wer sitzt, wird von den Dienern überragt. Dazu passt „Führt alle *von mir weg*!“ (me'alai, מֵעָלָי).
 - **Ein w statt j:** Die Wurzel beginnt heute mit Jod. Im Hitpael kommt das ältere Waw zum Vorschein.
+- **Übersetzungen:** Er konnte sich nicht mehr *beherrschen*: Hirsch, Buber-Rosenzweig, Alter, Wenham. Er konnte seinen Gefühlen nicht *freien Lauf lassen*: Hamilton mit R. Gordis. Sein Grund: Die Diener standen dabei. Sie hinderten ihn nicht an der Beherrschung, sondern am Weinen. Darum schickt er sie hinaus.
 
 Schlagworte: Hitpael
 
@@ -60,6 +61,7 @@ Schlagworte: Kongruenz
 - **Zweimal *ki*, zweimal anders** (ki, כִּי): „Seid nicht zornig, *dass* ihr mich verkauft habt, *denn* Gott hat mich geschickt.“
 - **„Verkauft … geschickt“:** Zwei Verben für dasselbe Ereignis. Subjekt des ersten sind die Brüder, Subjekt des zweiten ist Gott.
 - **„Es glühe nicht in euren Augen“** (al jichar be-enechem, אַל־יִחַר בְּעֵינֵיכֶם): Bild für Zorn, hier auf sich selbst. Dieselbe Wendung gebraucht Rachel in 31,35 gegenüber Lawan. „Und es entbrenne nicht“ sagte auch Jehuda zu Josef (44,18).
+- **Übersetzungen:** Gott schickte ihn, um *Leben zu erhalten*: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. Um *Nahrung* zu beschaffen: Alter. Auch in Richter 17,10 heißt das Wort „Lebensunterhalt“.
 
 ## Genesis 45,6
 
@@ -85,9 +87,16 @@ Schlagworte: Masora
 
 **Für Fortgeschrittene**
 
-- **„Euch am Leben zu erhalten *zu* einer großen Rettung“** (li-fleta, לִפְלֵיטָה): Kann das Ziel meinen: „*damit* es eine große Rettung wird“. Der samaritanische Text hat kein *le-*. Dann ist „Rettung“ Objekt und meint die Geretteten: „euch eine große Schar von Entronnenen am Leben zu erhalten“.
-- **Übersetzungen:** Das *Ziel*, „zu großer Rettung“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Das *Mittel*, „durch große Rettung“: Mendelssohn, Zunz-Bibel.
+- **„Euch am Leben zu erhalten *zu* einer großen Rettung“** (li-fleta, לִפְלֵיטָה): Kann das Ziel meinen: „*damit* es eine große Rettung wird“. Oder das Wort meint die *Geretteten* selbst (siehe unten).
+- **Übersetzungen:** Das *Ziel*, „zu großer Rettung“: Hirsch, Buber-Rosenzweig. Das *Mittel*, „durch eine große Rettung“: NIV. Die geretteten *Menschen*, „viele Überlebende“: Wenham, Hamilton, ähnlich Alter („eine große Schar von Überlebenden“).
 - **„Vor euch her“** (lifnechem, לִפְנֵיכֶם): Wörtlich „vor eurem Gesicht“. Mit „schicken“ heißt es: vorausschicken.
+
+**Für Profis**
+
+- **„Zu großer Rettung“ oder „viele Gerettete“?**
+  - *Lesarten:* „*Zu* einer großen Rettung“ (לפליטה) steht im hebräischen Text. Beim Samaritaner fehlt der Buchstabe Lamed (פליטה). Dann heißt es: „euch *eine große Schar von Geretteten* am Leben zu erhalten“. Ähnlich übersetzt die Septuaginta (κατάλειψιν μεγάλην).
+  - *Wie kam es dazu?* Es geht um einen einzigen Buchstaben. Ohne ihn liest sich der Satz glatter, denn „am Leben erhalten“ bekommt dann ein klares Objekt.
+  - *Urteil:* Ein Urteil über den Buchstaben fällen Wenham und Hamilton nicht. Beide übersetzen aber „viele Überlebende“. Luzzatto versteht auch den hebräischen Text so: „Peleta“ meine Menschen, nicht die Rettung.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
 
@@ -140,7 +149,7 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„Damit du nicht verarmst“** (pen tiwwaresch, פֶּן־תִּוָּרֵשׁ): Nifal von ירשׁ, „in Besitz nehmen, erben“. Wörtlich also „dass du nicht um deinen Besitz kommst“. Die Masora zählt die Form zweimal und nennt als Stichwort „Schlaf“ (Vatikan, hebr. Hs. 14). Gemeint ist Sprüche 20,13: „Liebe den Schlaf nicht, damit du nicht *verarmst*.“ *Pen* nennt, was verhindert werden soll (vgl. Merwe S. 468).
-- **Übersetzungen:** „*Verarmen*“: Philippson, Hirsch, Goldschmidt, HALOT. Weiter gefasst, als *Untergang*: Targum Onkelos, Mendelssohn („verderbest“), Zunz-Bibel und Buber-Rosenzweig („verkümmern“).
+- **Übersetzungen:** „*Verarmen*“: Hirsch, HALOT, Wenham, ähnlich Hamilton. „*Alles verlieren*“: Alter. Er warnt, das Verb mit einem ähnlichen für „arm werden“ zu verwechseln. Eigentlich heiße es „beerbt werden“. Weiter gefasst, als *Untergang*: Targum Onkelos, ähnlich Buber-Rosenzweig („verkümmern“).
 
 ## Genesis 45,12
 
@@ -158,7 +167,7 @@ Schlagworte: Stil
 
 **Für Anfänger**
 
-- **„Meine Ehre“** (kewodi, כְּבוֹדִי): Gemeint ist seine hohe Stellung. Das Wort gehört zur Wurzel „schwer sein“ (כבד), wie der „schwere“ Hunger in 43,1.
+- **„Meine Ehre“** (kewodi, כְּבוֹדִי): Gemeint ist seine hohe Stellung. Das Wort gehört zur Wurzel „schwer sein“ (כבד), wie der „schwere“ Hunger in 43,1. Buber-Rosenzweig sagen deshalb „*Gewichtigkeit*“.
 
 **Für Fortgeschrittene**
 
@@ -237,6 +246,16 @@ Schlagworte: Seltene Wörter
 
 - **Von „du“ zu „ihr“:** „*Du* hast den Befehl: *Tut* dies.“ Zuerst ist Josef angeredet, dann über ihn die Brüder. Dazwischen muss man „sag ihnen“ ergänzen, wie in Vers 17.
 - **„Tragt euren Vater“** (u-nesatem, וּנְשָׂאתֶם): Das Verb heißt „heben, tragen“ und auch „mitnehmen“.
+- **Übersetzungen:** „*Dir* ist befohlen“: Hirsch, Buber-Rosenzweig („entboten“), Wenham, Hamilton. „*Befiehl ihnen*“: Alter (siehe unten).
+
+**Für Profis**
+
+- **Wer befiehlt wem?**
+  - *Lesarten:* „Und du, *dir ist befohlen*“ (צויתה) steht im hebräischen Text. „*Ich habe* befohlen“ (צויתי) hat der Samaritaner. „Du aber *befiehl*“ (σὺ δὲ ἔντειλαι) sagen die Septuaginta und ähnlich die Vulgata. Die Peschitta deutet „du bist bevollmächtigt“ und ergänzt „sage deinen Brüdern“.
+  - *Wie kam es dazu?* Der Satz springt von „du“ zu „ihr“. Das störte schon früh, und jeder Zeuge löst es anders.
+  - *Urteil:* Alter und E. A. Speiser neigen zur Septuaginta, weil der hebräische Satz sonst schlecht weitergeht. Hamilton und D. B. Redford behalten den hebräischen Text. Man müsse nur „zu sagen“ mitdenken: „Dir ist befohlen, ihnen zu sagen: Tut dies!“
+
+Schlagworte: Textvarianten
 
 ## Genesis 45,20
 
@@ -272,6 +291,15 @@ Schlagworte: Seltene Wörter
 - **„Dreihundert Silber“** (kesef, כֶּסֶף): Das Gewicht, wohl Schekel, wird nicht genannt, ebenso bei den „zwanzig Silber“ für Josef in 37,28.
 - **Wieder fünf für Binjamin:** Wie in 43,34. Damals ging es um Essen, hier um Kleider. Ein Kleid spielte schon beim Streit der Brüder in Kapitel 37 eine Rolle.
 
+**Für Profis**
+
+- **Silber oder Gold für Binjamin?**
+  - *Lesarten:* „Dreihundert *Silber*“ steht im hebräischen Text und beim Samaritaner. Die Septuaginta gibt ihm „dreihundert *Goldstücke*“ (τριακοσίους χρυσοῦς).
+  - *Wie kam es dazu?* Im Hebräischen sehen sich „Silber“ (כסף) und „Gold“ (זהב) nicht ähnlich. Ein Lesefehler ist das also nicht.
+  - *Urteil:* J. A. L. Lee (bei Hamilton) vermutet Absicht: Der Übersetzer wollte das Geschenk vielleicht noch wertvoller machen. **Mit „Silber“ erinnert der Satz an das Silber, für das Josef verkauft wurde (37,28). Bei „Gold“ geht das verloren.**
+
+Schlagworte: Textvarianten
+
 ## Genesis 45,23
 
 **Für Anfänger**
@@ -293,7 +321,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Regt euch nicht auf unterwegs“** (al tirgesu, אַל־תִּרְגְּזוּ): Das Verb heißt „beben, erregt sein“, vor Zorn oder vor Furcht. HALOT versteht hier allgemein „sich aufregen“. Raschi zur Stelle denkt nach dem einfachen Sinn an Streit: Sie könnten darüber streiten, wer am Verkauf schuld war. Möglich ist auch „habt keine Angst“. **Davon hängt ab, ob Josef vor Streit warnt oder Mut macht.**
-- **Übersetzungen:** *Streit*: Targum Onkelos, Philippson („streitet nicht“), auch die Peschitta. *Aufregung*: Goldschmidt („ereifert euch nicht“), Buber-Rosenzweig („erregt euch nicht“). *Angst*: Mendelssohn („fürchtet euch nicht“), Zunz-Bibel, Hirsch („ohne Sorge“).
+- **Übersetzungen:** *Streit*: Targum Onkelos, Peschitta, Hamilton, NIV. *Aufregung*: Buber-Rosenzweig („erregt euch nicht“), Wenham. *Angst*: Hirsch („ohne Sorge“), Alter („seid nicht beunruhigt“). Alter begründet es mit dem Grundsinn „beben“: Die Brüder sollen keine späte Rache fürchten.
 
 Schlagworte: Übersetzungsfrage
 
@@ -317,7 +345,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sein Herz erstarrte“** (wajafog libbo, וַיָּפָג לִבּוֹ): Ein seltenes Verb, viermal im Tanach: „kalt, matt werden“. Raschi zur Stelle versteht: Sein Herz ging davon weg, es zu glauben. Der Vers selbst gibt den Unglauben als Grund an.
-- **Übersetzungen:** Es blieb *kalt*, die Nachricht erreichte es nicht: Zunz-Bibel, Philippson. Es war *starr*: Goldschmidt, Buber-Rosenzweig. Es *stand still*: Hirsch.
+- **Übersetzungen:** Das Herz *stand still*: Hirsch, Alter, Wenham. Es blieb *starr*: Buber-Rosenzweig. Es wurde *taub*, ohne Gefühl: Hamilton, NJPS, Speiser. Alter findet das zu schwach. Er denkt an ein Herz, das vor Schreck wirklich aussetzt.
 - **„Und *dass* er herrscht“** (we-chi hu moschel, וְכִי־הוּא מֹשֵׁל): Die Rede beginnt wörtlich und geht mit „und dass“ weiter. *Ki* kann auch bekräftigen: „ja, *er* herrscht“.
 
 Schlagworte: Seltene Wörter
@@ -348,7 +376,7 @@ Schlagworte: Wortspiel
 
 - **„Ich will gehen und ihn sehen“** (elecha we-er'ennu, אֵלְכָה וְאֶרְאֶנּוּ): Die Wunschform der ersten Person drückt den Entschluss aus (Joüon S. 346, Waltke S. 573).
 - **„Josef, *mein Sohn*, lebt noch“:** Die Söhne hatten in Vers 26 auch von Macht über Ägypten gesprochen. Jaakow nimmt nur das eine auf und setzt „mein Sohn“ dazu.
-- **Übersetzungen zu „Genug!“** (raw, רַב): „*Genug*“, mehr braucht er nicht: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Zuviel*“, er fasst es kaum: Hirsch. „*Groß* ist mir die Freude“: Targum Onkelos. Ähnlich Septuaginta und Peschitta: „Groß ist das für mich.“
+- **Übersetzungen:** „*Genug*“, mehr braucht er nicht: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Zuviel*“, er fasst es kaum: Hirsch. „*Ich bin überzeugt*“: NIV. „*Groß* ist mir die Freude“: Targum Onkelos. Ähnlich Septuaginta und Peschitta: „Groß ist das für mich.“ (μέγα μοί ἐστιν)
 - **Der Name wechselt:** In Vers 27 lebte „Jaakow“ auf, hier spricht „Jisrael“.
 
 Schlagworte: Namen

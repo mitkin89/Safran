@@ -13,7 +13,7 @@ c82dd39c53	ort
 52b80398be	hist
 7afe2ddcea	
 5277049b37	text
-7793876bda	text,ort
+a7f02261e6	text,ort
 25726c1589	
 9866eafef0	
 50f8eeccb1	sprache,arch
@@ -51,7 +51,7 @@ bac09ddedf	hist,orient
 e3a5f1404f	ort
 5addb81d03	kult
 2c643ff6cd	sprache,ort
-2d7b6a8600	text
+cabed78f3f	text
 ce1bb10e5f	ort
 95070a30bc	ort
 e6cda47ccc	
@@ -71,9 +71,9 @@ a0d66a7845	ort
 5c1138593c	ort
 8379aefb85	
 dcb08246d6	
-82ee418f3a	text
+ce46e7905d	text
 8066a33c58	sprache
-82ffd44c19	sprache
+7c139a2c88	sprache
 6cf2ed578a	ort
 e6d061bbb2	ort
 797fc393b3	arch
@@ -89,7 +89,7 @@ a7349384c9	ort
 ecf199d93f	ort
 f2baeb226a	ort
 171f1e4df7	
-84e01ba1a3	ort,hist
+4082f050a8	ort,hist
 71c3e2c82b	ort
 724f246bf9	ort
 e987be932d	ort
@@ -103,7 +103,7 @@ e4c29e5415	ort
 1966d59452	aufbau
 31b75d3ef7	sprache
 fcd051e1e4	
-e0f24baf2a	
+d64a6549a5	
 5255660f14	text
 7a7514d439	hist
 7e57b2a9fc	ethik
@@ -131,4 +131,4 @@ da57f1b6a5	aufbau
 25fe495b71	aufbau
 0342d9aeed	
 5edf664ece	midrasch,halacha
-e68f561d53	text
+0a4955152e	text

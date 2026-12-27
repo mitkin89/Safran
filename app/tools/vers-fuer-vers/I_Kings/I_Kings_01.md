@@ -123,7 +123,7 @@ Der Mann, der Goliat besiegte, liegt im Bett und zittert. Alter sieht darin eine
 - *Was ist am ersten Wort besonders?* Das Buch beginnt mit „und“: *we-ha-melech Dawid* (וְהַמֶּלֶךְ דָּוִד), „Und der König David“. Das passt zu einer Geschichte, die schon läuft. Auch andere Bücher beginnen mit „und“, aber dort folgt ein Verb: „Und es geschah“. Ein „und“ vor einem Hauptwort eröffnet sonst kein Buch (Daʿat Mikra). Esra beginnt ähnlich, nimmt dort aber den Schluss der Chronik auf.
 
 **2 Seine Diener sagen zu ihm: „Man suche für meinen Herrn, den König, ein unberührtes Mädchen. Sie soll dem König zu Diensten stehen und ihn pflegen. Sie soll in deinem Schoß liegen, dann wird meinem Herrn, dem König, warm.“**
-- *Wer sind diese Diener?* Hohe Beamte seines Hofes. Josephus macht aus ihnen Ärzte (bei Daʿat Mikra, Cogan, Olam ha-Tanach).
+- *Wer sind diese Diener?* Hohe Beamte seines Hofes. Josephus macht aus ihnen Ärzte (ἰατροί) (bei Daʿat Mikra, Cogan, Olam ha-Tanach).
 - *War das damals eine Behandlung?* Ja. Ein kranker, kalter Körper sollte sich an einem gesunden wärmen. Alte ärztliche Texte kennen den Rat (Cogan). Koh 4,11 sagt: Wenn zwei beieinanderliegen, wird ihnen warm (Daʿat Mikra). Ralbag erklärt es genau: Decken wärmen nicht, sie halten nur die Wärme fest. Wer selbst keine mehr hat, braucht eine Wärmequelle.
   - Sogar ein Fachwort kommt von hier: Nach Awischags Heimatort Schunem nannten Ärzte diese Behandlung „Schunamitismus“ (Daʿat Mikra).
 - *David hatte doch Frauen. Warum eine Fremde?* Das fragt man sich seit langem.
@@ -166,7 +166,7 @@ Der Erzähler nennt drei Gründe, warum Adonija sich sicher fühlte: Der Vater s
   - Aus Liebe wurde Schwäche: So Olam ha-Tanach und Daʿat Mikra. Der Midrasch wendet den Spruch darauf an: „Wer mit der Rute spart, hasst seinen Sohn“ (Spr 13,24; Schemot Rabba 1,1). Raschi (bei Daʿat Mikra) sagt es noch schärfer: Wer sein Kind nicht zurechtweist, bringt es in den Tod.
   - Aus Schuldgefühl: So Alex Israel. Seit der Sache mit Batscheva konnte David seine Söhne nicht mehr zur Rede stellen. Auch bei Amnon war er nur zornig und tat nichts (2 Sam 13,21).
   - Ralbag zieht eine Lehre für alle Eltern daraus: Man soll sein Kind erziehen, auch wenn es wehtut.
-- *Lesart:* Die Septuaginta schreibt: Der Vater „hinderte ihn nie“. Im Hebräischen wäre der Unterschied nur ein Buchstabe, *azaro* statt *azawo* (עֲצָבוֹ; Alter, Olam ha-Tanach). Der hebräische Text spricht vom Gefühl: Ein Nein hätte dem Sohn wehgetan, und das wollte David vermeiden. Der griechische spricht vom Handeln: Er hielt ihn nicht auf.
+- *Lesart:* Die Septuaginta schreibt: Der Vater „hinderte ihn nie“ (οὐκ ἀπεκώλυσεν αὐτόν). Im Hebräischen wäre der Unterschied nur ein Buchstabe, *azaro* statt *azawo* (עֲצָבוֹ; Alter, Olam ha-Tanach). Der hebräische Text spricht vom Gefühl: Ein Nein hätte dem Sohn wehgetan, und das wollte David vermeiden. Der griechische spricht vom Handeln: Er hielt ihn nicht auf.
 - *Warum ist das Aussehen wichtig?* *Tow toar* (טוֹב־תֹּאַר) heißt „von schöner Gestalt“. Schön waren auch Schaul, David und Awschalom, und das Volk ließ sich davon beeindrucken. Schmuel musste lernen, dass Gott auf das Herz sieht (1 Sam 16,7; Cogan). Ralbag hält fest: Schlomo wurde gewählt, weil er weise war, nicht weil er schön war.
 - *Awschalom hatte doch eine andere Mutter?* Ja: Maacha (2 Sam 3,3). Wie kann Adonija dann „nach Awschalom geboren“ sein, *jaleda achare Awschalom* (יָלְדָה אַחֲרֵי אַבְשָׁלוֹם)?
   - Gemeint ist die Reihenfolge der Söhne: So Cogan und Daʿat Mikra. Er kam im Alter gleich nach ihm.
@@ -191,8 +191,8 @@ Zwei der ältesten Gefährten Davids sind dabei. Joaw führte sein Heer, seit er
 - *Wer ist Schimi?* *Schimi* (שִׁמְעִי) war ein häufiger Name. Gemeint ist kaum der Mann, der David verfluchte (Cogan). Vielleicht ist es der spätere Verwalter von Binjamin (4,18; Daʿat Mikra, Olam ha-Tanach).
 - *Und Rei?* *Rei* (רֵעִי) kommt nur hier vor.
   - Ein Name: So der hebräische Text.
-  - „Seine Freunde“: So eine Gruppe von Septuaginta-Handschriften: „Schimi und seine Gefährten, die Helden“ (bei Cogan, Alter, Olam ha-Tanach). Dann wäre Schimi ein Anführer der Truppe.
-  - Ein Titel: Josephus nennt Schimi den „Freund Davids“. „Freund des Königs“ war ein Amt am Hof (4,5). Manche denken deshalb an Chuschai, Davids alten Freund (bei Daʿat Mikra).
+  - „Seine Freunde“: So eine Gruppe von Septuaginta-Handschriften: „Schimi und seine Gefährten, die Helden“ (οἱ ἑταῖροι αὐτοῦ) (bei Cogan, Alter, Olam ha-Tanach). Dann wäre Schimi ein Anführer der Truppe.
+  - Ein Titel: Josephus nennt Schimi den „Freund Davids“ (φίλος). „Freund des Königs“ war ein Amt am Hof (4,5). Manche denken deshalb an Chuschai, Davids alten Freund (bei Daʿat Mikra).
 - *Was fehlt bei Adonija?* Ein Prophet. Er hat einen Priester, einen General und die Familie, aber niemanden, der in Gottes Namen spricht (Alex Israel, Helfgot). Nach der Tora soll das Volk einen König einsetzen, „den der Ewige erwählt“, *ascher jiwchar Adonai* (אֲשֶׁר יִבְחַר יְהוָה, Dtn 17,15). Alex Israel lässt offen, ob ihn das nicht kümmerte oder ob kein Prophet mitmachen wollte.
 
 **9–10 Adonija schlachtet Schafe, Rinder und Mastvieh am Stein Sochelet bei der Rogelquelle. Er lädt alle seine Brüder ein, die Söhne des Königs, und alle Männer Jehudas, die Diener des Königs. Den Propheten Natan aber, Benajahu, die Helden und seinen Bruder Schlomo lädt er nicht ein.**
@@ -260,7 +260,7 @@ Batscheva spricht nicht einfach nach, was Natan ihr vorgesagt hat. Sie macht es 
   - Sie beginnt vertraut: nur „mein Herr“, *adoni* (אֲדֹנִי), ohne „König“. Den Titel gebraucht sie erst, wo es um seine Macht geht.
   - Sie fragt nicht „Warum?“, denn das klänge nach einem Vorwurf. Sie nimmt an, dass David nichts weiß. Er hat sein Wort nicht gebrochen, er wurde hintergangen (Olam ha-Tanach).
 - *„Du weißt es nicht“:* Das ist höflich und zugleich eine Aufforderung. Wenn er es weiß, kann er es noch ändern (Daʿat Mikra).
-- *Lesart:* Im Hebräischen steht zweimal „und nun“, *we-ata* (וְעַתָּה). Viele Handschriften, die Septuaginta, das Targum und die Peschitta (die alte syrische Übersetzung) lesen beim zweiten Mal „und *du*“, *we-atta*, mit einem anderen Buchstaben, der fast gleich klang: „und du, mein Herr und König, weißt es nicht“. In V. 20 ist es ähnlich. Dort steht im hebräischen Text „und du“, *we-atta* (וְאַתָּה), und das Targum hat „und nun“. Schon Radak (bei Daʿat Mikra) klagt, dass die Schreiber hier oft irrten. Der Sinn bleibt fast gleich: Einmal liegt der Druck auf der Stunde, einmal auf dem König.
+- *Lesart:* Im Hebräischen steht zweimal „und nun“, *we-ata* (וְעַתָּה). Viele Handschriften, die Septuaginta, das Targum und die Peschitta (die alte syrische Übersetzung) lesen beim zweiten Mal „und *du*“ (καὶ σύ), *we-atta*, mit einem anderen Buchstaben, der fast gleich klang: „und du, mein Herr und König, weißt es nicht“. In V. 20 ist es ähnlich. Dort steht im hebräischen Text „und du“, *we-atta* (וְאַתָּה), und das Targum hat „und nun“. Schon Radak (bei Daʿat Mikra) klagt, dass die Schreiber hier oft irrten. Der Sinn bleibt fast gleich: Einmal liegt der Druck auf der Stunde, einmal auf dem König.
 
 **19 „Er hat Rinder, Mastvieh und Schafe in Menge geschlachtet und hat alle Söhne des Königs eingeladen, den Priester Ewjatar und Joaw, den Obersten des Heeres. Deinen Diener Schlomo aber hat er nicht eingeladen.“**
 Auch die Gästeliste hat sie verändert.
@@ -359,7 +359,7 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 - *Ist das nicht unhöflich?* Er wünscht dem Sohn mehr als dem Vater, und das vor dem Vater.
   - Kein Vater ist auf sein Kind neidisch: So der Talmud. Auf jeden kann man neidisch sein, nur nicht auf den eigenen Sohn und den eigenen Schüler. Der Beweis ist unser Kapitel (Sanhedrin 105b, zu V. 47).
   - Eine andere Stimme im Talmud meint, man könne so nicht mit einem König reden. Gemeint sei: *ähnlich* groß wie deiner (ebenda).
-- *Geschrieben und gelesen:* Im Text steht *jehi* (יהי), „er sei“, vorgelesen wird *jihje* (יִהְיֶה), „er wird sein“. Einmal ist es ein Wunsch, einmal eine Zuversicht. Die Qumran-Rolle 5Q2 hat hier „er wird sein“, die Septuaginta übersetzt den Wunsch.
+- *Geschrieben und gelesen:* Im Text steht *jehi* (יהי), „er sei“, vorgelesen wird *jihje* (יִהְיֶה), „er wird sein“. Einmal ist es ein Wunsch, einmal eine Zuversicht. Die Qumran-Rolle 5Q2 hat hier „er wird sein“, die Septuaginta übersetzt den Wunsch (εἴη).
 
 **38 Da gehen der Priester Zadok, der Prophet Natan und Benajahu, der Sohn Jehojadas, mit den Kreti und Pleti hinab. Sie setzen Schlomo auf das Maultier des Königs David und führen ihn zum Gichon.**
 - *Wer sind die Kreti und Pleti?* *Ha-Kereti we-ha-Peleti* (הַכְּרֵתִי וְהַפְּלֵתִי), Davids Leibwache (mehr zu 2 Sam 8,18). Sie hielten zu ihm, als fast alle zu Awschalom überliefen (2 Sam 15,18).
@@ -381,7 +381,7 @@ Von hier an liegt David nicht mehr nur da. Er befiehlt.
 - *Wie kann die Erde zerspringen?* *Wa-tibbaka ha-arez be-kolam* (וַתִּבָּקַע הָאָרֶץ בְּקוֹלָם). Es ist eine Übertreibung, wie man sie auch heute gebraucht. Mit demselben Verb öffnete sich der Boden unter Korachs Leuten (Num 16,31; Daʿat Mikra, Cogan).
 - *Wer hat die Musik bestellt?* Niemand. Salbung, Schofar und Ruf hatte David befohlen (V. 34), von Flöten sagte er nichts. Das Volk kam selbst darauf (Daʿat Mikra). Eine Flöte aus Knochen aus der Zeit des Ersten Tempels ist erhalten (Bild bei Daʿat Mikra).
 - *Wozu erzählt der Vers das?* Für die Handlung: So laut ist es, dass man es bis zur Rogelquelle hört. Und für die Politik: Das Volk steht hinter Schlomo (Alter).
-- *Lesart:* Statt „Sie spielten auf Flöten“, *mechallelim ba-chalilim* (מְחַלְּלִים בַּחֲלִלִים), sagt die Septuaginta: „Sie tanzten Reigen“. Im Hebräischen sehen beide Sätze fast gleich aus. Musik oder Tanz, die Freude ist dieselbe. Cogan bleibt bei den Flöten, weil es hier auf den Lärm ankommt.
+- *Lesart:* Statt „Sie spielten auf Flöten“, *mechallelim ba-chalilim* (מְחַלְּלִים בַּחֲלִלִים), sagt die Septuaginta: „Sie tanzten Reigen“ (ἐχόρευον ἐν χοροῖς). Im Hebräischen sehen beide Sätze fast gleich aus. Musik oder Tanz, die Freude ist dieselbe. Cogan bleibt bei den Flöten, weil es hier auf den Lärm ankommt.
 - *Freude als roter Faden:* Vom Jubel des Volkes ist im Buch fast nur bei Schlomo die Rede (4,20; 8,66), einmal bei König Chiram, der sich über Schlomo freut (5,21), und dann erst wieder, als der kleine Joasch gerettet auf dem Thron steht (2 Kön 11,14.20; Daʿat Mikra).
 
 **41 Adonija hört es und alle Gäste, die bei ihm sind. Sie sind gerade mit dem Essen fertig. Joaw hört den Klang des Schofars und sagt: „Warum ist die Stadt so laut und unruhig?“**
@@ -406,7 +406,7 @@ Genau in dem Augenblick, in dem der Tisch leer ist, kippt die Geschichte.
 - *Zwei Könige zugleich?* Ja. Schlomo regiert, während David noch lebt. Olam ha-Tanach nennt es das einzige sichere Beispiel einer Mitregentschaft in der Bibel. Aus anderen Ländern ist sie bekannt. Sie sollte Streit nach dem Tod des Königs verhindern. Bitter für Adonija: Genau so hatte er es sich für sich selbst gedacht (Helfgot).
 - *Warum verneigt sich David auf dem Bett?* *Wa-jischtachu ha-melech al ha-mischkaw* (וַיִּשְׁתַּחוּ הַמֶּלֶךְ עַל־הַמִּשְׁכָּב). Er dankt Gott, so gut er es im Liegen kann. So neigte sich auch Jaakow am Kopfende seines Bettes, als Josef ihm geschworen hatte (Gen 47,31; Cogan, Daʿat Mikra).
 - *Geschrieben und gelesen:* Im Text steht „*dein* Gott“, vorgelesen wird „Gott“, *elohim* (אֱלֹהִים).
-- *Lesart:* „Der heute *einen* gegeben hat, der auf meinem Thron sitzt“, *joschew* (יֹשֵׁב). Im hebräischen Text fehlt das Wort „Sohn“. Die Septuaginta ergänzt „aus meiner Nachkommenschaft“, das Targum und die Peschitta „einen Sohn“. Sie sprechen aus, was gemeint ist: David dankt nicht nur dafür, dass das Land einen König hat. Er dankt für sein Kind.
+- *Lesart:* „Der heute *einen* gegeben hat, der auf meinem Thron sitzt“, *joschew* (יֹשֵׁב). Im hebräischen Text fehlt das Wort „Sohn“. Die Septuaginta ergänzt „aus meiner Nachkommenschaft“ (ἐκ τοῦ σπέρματός μου), das Targum und die Peschitta „einen Sohn“. Sie sprechen aus, was gemeint ist: David dankt nicht nur dafür, dass das Land einen König hat. Er dankt für sein Kind.
 - *„Meine Augen sehen es“:* *We-enai root* (וְעֵינַי רֹאוֹת). Natan hatte David versprochen, dass sein Haus „vor dir“ Bestand haben werde (2 Sam 7,16). Jetzt darf er es noch erleben. Wie traurig das Buch auf diesen Satz antwortet, steht in der Einleitung.
 
 **49 Da erschrecken alle Gäste Adonijas. Sie stehen auf, und jeder geht seines Weges.**

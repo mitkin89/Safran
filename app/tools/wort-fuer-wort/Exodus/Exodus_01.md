@@ -9,7 +9,7 @@
 **Für Fortgeschrittene**
 
 - **„Mit Jaakow“** (et, אֵת): Hier ist *et* die Präposition „mit“ und nicht das Objektzeichen (siehe Karte „Das Objektzeichen et“). Die Akzente trennen nach „Mizrajim“. So gehört „mit Jaakow“ zum zweiten Satz.
-- **Übersetzungen:** „*Mit Jaakow* kamen sie, jeder“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Die nach Mizrajim kamen *mit Jaakow*“, also schon im ersten Satz: Mendelssohn, Goldschmidt.
+- **Übersetzungen:** „*Mit Jaakow* kamen sie, jeder“: Hirsch, Buber-Rosenzweig. „Die nach Mizrajim kamen *mit Jaakow*“, also schon im ersten Satz: Alter, die NJPS und Propp. Propp gibt den Grund an: Die Trennung der Akzente sei möglich, klinge aber nicht nach gutem Hebräisch.
 - **Zweimal „kommen“** (ha-ba'im, הַבָּאִים; ba'u, בָּאוּ): Erst ein Partizip mit Artikel, „die Kommenden“, dann das Perfekt. Es blickt zurück: „sie waren gekommen“.
 
 ## Exodus 1,2
@@ -52,7 +52,7 @@
 **Für Fortgeschrittene**
 
 - **„Josef aber war in Mizrajim“** (we-josef haja, וְיוֹסֵף הָיָה): Das Subjekt steht vorn, dann folgt das Perfekt. Der Satz trägt etwas nach, das schon vorher galt (siehe Karte „Das Subjekt vor dem Verb“).
-- **Übersetzungen:** „*Mit* Josef“, er ist mitgezählt: Mendelssohn, Zunz-Bibel, Buber-Rosenzweig. Ein eigener Satz, er war schon dort: Philippson, Hirsch, Goldschmidt.
+- **Übersetzungen:** „*Mit* Josef“, er ist mitgezählt: Buber-Rosenzweig. Ein eigener Satz, er war schon dort: Hirsch, Alter, Propp, die NJPS.
 - **Siebzig oder fünfundsiebzig?** Die Septuaginta zählt fünfundsiebzig, ebenso eine hebräische Handschrift aus Qumran. Genesis 46,27 nennt im hebräischen Text siebzig.
 
 **Für Profis**
@@ -105,7 +105,7 @@ Schlagworte: Segen · Wortwahl
 
 - **Wirklich „neu“?** (chadasch, חָדָשׁ) Raschi zur Stelle nennt zwei Meinungen: Es war ein anderer König, oder nur seine Erlasse waren neu. Sarna achtet auf das Verb: Es heißt nicht „er wurde König“, sondern „er stand auf“. Das bezeichne oft den Beginn einer neuen Zeit.
 - **„Er kannte Josef nicht“:** *Jada* heißt „kennen“, aber auch „sich jemandem verbunden fühlen“. So hört es Sarna. HALOT denkt an Wissen über die Vergangenheit. Raschi versteht: Er stellte sich, als kenne er ihn nicht. **Davon hängt ab, ob der König unwissend ist oder undankbar.**
-- **Übersetzungen:** Er hatte Josef *nicht gekannt*: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. Er *wusste nichts* von ihm: Zunz-Bibel, Hirsch. Er *hielt Josefs Erlass nicht aufrecht*: Targum Onkelos.
+- **Übersetzungen:** Er hatte Josef *nicht gekannt*: Buber-Rosenzweig, ähnlich Alter, Propp und die NJPS. Propp erklärt: Er missachtete, was Josef für das Land getan hatte. Er *wusste nichts* von ihm: Hirsch. Er *hielt Josefs Erlass nicht aufrecht*: Targum Onkelos.
 
 Schlagworte: Übersetzungsfrage
 
@@ -119,7 +119,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Als wir“ oder „für uns“?** (mimmennu, מִמֶּנּוּ) *Min* bildet den Vergleich: „zahlreicher *als* wir“. So übersetzt auch Merwe (S. 363). Es kann aber auch das Übermaß bezeichnen: „*zu* zahlreich für uns“. **Davon hängt ab, ob Pharao behauptet, Jisrael sei schon größer als Mizrajim, oder ob er nur sagt, es werde ihm zu viel.**
-- **Übersetzungen:** „*Als* wir“: Zunz-Bibel, Philippson, Goldschmidt. „*Zu* viel“ oder „*zu* zahlreich“: Mendelssohn, Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „*Als* wir“: Alter, Propp. „*Zu* viel“ oder „*zu* zahlreich“: Hirsch, Buber-Rosenzweig, die NJPS. Propp gibt zu, dass „zu viel für uns“ besser in die Szene passt. Er bleibt trotzdem beim Vergleich, wegen ähnlicher Stellen wie Numeri 14,12.
 
 Schlagworte: Vergleich · Übersetzungsfrage
 
@@ -133,13 +133,14 @@ Schlagworte: Vergleich · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Wenn Krieg eintritt“** (tikrena, תִקְרֶאנָה): Von קרא, „begegnen, eintreten“, einer Nebenform von קרה (Gesenius § 75rr). Schwierig ist die Endung -na. Sie sieht nach Mehrzahl aus, aber „Krieg“ steht in der Einzahl. Joüon sieht darin eine alte verstärkte Einzahl (S. 161). HALOT erwägt, dass „Krieg“ hier viele Kriege meint. Raschbam vergleicht Richter 5,26. Der samaritanische Text hat „wenn Krieg *uns* trifft“.
+- **Wie „klug“ ist gemeint?** Ohne Tadel: „mit Klugheit“, Hirsch. Als List: Buber-Rosenzweig („überlisten“), Alter und die NJPS („schlau“). Propp sagt „Lasst uns *weise* sein“. Er erwägt sogar „miteinander beraten“, denn der Hitpael kann „einander“ ausdrücken. Dann wäre ganz Mizrajim beteiligt.
 - **„Und zieht hinauf aus dem Land“** (we-ala min ha-arez, וְעָלָה מִן־הָאָרֶץ): *Ala*, „hinaufziehen“, ist das übliche Verb für den Weg von Mizrajim nach Kenaan. Es steht auch in 3,8. Dann fürchtet Pharao, Arbeiter zu verlieren. So erklärt es Raschbam. Der Satz klingt aber seltsam: Will er ein gefährliches Volk behalten? Raschi nennt daneben einen Midrasch: Pharao meint „*wir* müssen fort“, spricht das Unheil aber nicht über sich selbst aus. Sarna hält eine verlorene Redewendung für möglich, „die Oberhand gewinnen“. Der Ausdruck steht für ein Volk nur noch in Hosea 2,2. Alter findet solche Lösungen weit hergeholt. **Davon hängt ab, ob Pharao Jisraels *Auszug* fürchtet oder Jisraels *Herrschaft*.**
-- **Übersetzungen:** Alle sechs deutschen Übersetzungen lassen Jisrael wegziehen, ebenso HALOT und Targum Onkelos. „Sie werden *uns* hinauftreiben“: wohl die Peschitta.
+- **Übersetzungen:** Jisrael *zieht weg*: Hirsch, Buber-Rosenzweig, Alter, Propp, ebenso HALOT und Targum Onkelos. Es „*erhebt sich* vom Boden“: die NJPS. Es wird „*Herr* des Landes“: die REB. „Sie werden *uns* hinauftreiben“: wohl die Peschitta. Propp hält das Wegziehen für Absicht des Erzählers: Gerade das, was Pharao am meisten fürchtet, wird geschehen.
 
 **Für Profis**
 
 - **„Wenn Krieg eintritt“ oder „wenn Krieg *uns* trifft“?**
-  - *Lesarten:* Der hebräische Text hat *tikrena* (תִקְרֶאנָה). „Uns trifft“ sagen der Samaritaner (תקראנו), die Septuaginta, die Peschitta und Targum Onkelos.
+  - *Lesarten:* Der hebräische Text hat *tikrena* (תִקְרֶאנָה). „Uns trifft“ (συμβῇ ἡμῖν) sagen der Samaritaner (תקראנו), die Septuaginta, die Peschitta und Targum Onkelos.
   - *Wie kam es dazu?* Viele Ausleger ändern den hebräischen Text nach diesen Zeugen. Propp widerspricht: Ein Waw wird kaum mit einem He verwechselt. Eher hörten die Übersetzer in *-na* das aramäische „uns“, denn Aramäisch war ihre Alltagssprache.
   - *Urteil:* Propp bleibt beim hebräischen Text. Die vielen Zeugen zählen hier wenig, wenn alle dieselbe schwierige Form auf dieselbe Weise geglättet haben.
 
@@ -155,8 +156,8 @@ Schlagworte: Übersetzungsfrage · Seltene Formen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Fronaufseher“** (sare missim, שָׂרֵי מִסִּים): *Mas* ist im Tanach die Zwangsarbeit für einen Herrscher. Beide Wörter stehen in der Mehrzahl, gemeint ist einfach „Aufseher der Fron“ (HALOT). Im späteren Hebräisch heißt *mas* „Steuer“. Raschi verbindet beides: Die Abgabe bestand darin, die Städte zu bauen.
-- **Übersetzungen:** „Fron“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, HALOT. „Fiskalbeamte“, also Steuereinnehmer: Hirsch. „Zwangsvögte“: Buber-Rosenzweig.
-- **„Vorratsstädte“** (are miskenot, עָרֵי מִסְכְּנוֹת): HALOT leitet das Wort von einem akkadischen Wort für „Speicher“ ab und denkt an Militärlager mit Magazinen. Die Septuaginta sagt „befestigte Städte“. Ähnlich Sarna: „Garnisonsstädte“.
+- **Übersetzungen:** „Fron“: Alter, Propp, die NJPS, HALOT. „Fiskalbeamte“, also Steuereinnehmer: Hirsch. „Zwangsvögte“: Buber-Rosenzweig.
+- **„Vorratsstädte“** (are miskenot, עָרֵי מִסְכְּנוֹת): HALOT leitet das Wort von einem akkadischen Wort für „Speicher“ ab und denkt an Militärlager mit Magazinen. Die Septuaginta sagt „befestigte Städte“ (πόλεις ὀχυράς). Ähnlich Sarna: „Garnisonsstädte“.
 - **„Es baute“** (wajiwen, וַיִּבֶן): Einzahl, das Volk als Ganzes. Der samaritanische Text hat „sie bauten“.
 - **Herkunft von „Pharao“** (par'o, פַּרְעֹה): Ägyptisch „das große Haus“, also der Palast. Seit der 18. Dynastie heißt so der König selbst (HALOT). Ähnlich sagen wir „das Weiße Haus“ und meinen den Präsidenten.
 - **„Pitom und Ramses“** (פִּתֹם; רַעַמְסֵס): Pitom ist ägyptisch „Haus des Atum“, eines Gottes (HALOT). Ramses heißt in Genesis 47,11 eine Gegend, hier die Stadt.
@@ -164,7 +165,7 @@ Schlagworte: Übersetzungsfrage · Seltene Formen · Textvarianten
 **Für Profis**
 
 - **Eine dritte Stadt?**
-  - *Lesarten:* Die Septuaginta fügt hinzu: „und On, das ist Heliopolis“. In den hebräischen Texten steht das nicht.
+  - *Lesarten:* Die Septuaginta fügt hinzu: „und On, das ist Heliopolis“ (καὶ Ὤν, ἥ ἐστιν Ἡλίου πόλις). In den hebräischen Texten steht das nicht.
   - *Wie kam es dazu?* Die Septuaginta entstand in Ägypten. Propp vermutet einen Schreiber in Alexandria, der die Leistung seiner Vorfahren vergrößern wollte. Josephus geht noch weiter und lässt sie sogar an den Pyramiden bauen.
   - *Urteil:* Ein Zusatz. Pitom und Ramses sind echte ägyptische Ortsnamen, darum hält Propp den hebräischen Text für den besten.
 
@@ -181,7 +182,7 @@ Schlagworte: Ägypten · Ortsnamen · Textvarianten
 
 - **Pharaos Wort kehrt sich um:** In Vers 10 sagte er *pen jirbe* (פֶּן־יִרְבֶּה), „damit es sich nicht mehrt“. Jetzt antwortet der Erzähler *ken jirbe* (כֵּן יִרְבֶּה), „so mehrte es sich“. Beides klingt fast gleich. Schon der Midrasch, den Raschi zur Stelle anführt, stellt beide Worte gegeneinander.
 - **„Es graute ihnen“** (wajakuzu, וַיָּקֻצוּ): *Kuz* heißt „Überdruss haben, sich ekeln“, mit *mipne* „sich grauen vor“ (HALOT). In Numeri 22,3 empfindet Moab dasselbe vor Jisrael. Raschi und Raschbam ergänzen „ihr Leben“, wie in Genesis 27,46: Sie waren des Lebens überdrüssig.
-- **Übersetzungen:** Grauen oder Angst *vor Jisrael*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Überdruss *an allem*, wegen Jisrael: Hirsch.
+- **Übersetzungen:** Grauen oder Angst *vor Jisrael*: Buber-Rosenzweig, Propp, die NJPS. *Abscheu* vor Jisrael: Alter. Er nimmt einen Gedanken Propps auf: Die Ägypter ekeln sich, weil Jisrael „wimmelt“ wie Kriechtiere (Vers 7). Überdruss *an allem*, wegen Jisrael: Hirsch.
 
 **Für Profis**
 
@@ -201,7 +202,7 @@ Schlagworte: Wortspiel · Klang · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Mit Härte“** (be-farech, בְּפָרֶךְ): Das Nomen steht im Tanach sechsmal, immer mit *be-*. Raschi und Raschbam leiten es von einem Verb für „zerbrechen“ ab. In Levitikus 25,43 verbietet die Tora, einen verarmten Bruder „mit Härte“ zu beherrschen.
-- **Übersetzungen:** „Strenge“ oder „Härte“: Mendelssohn, Zunz-Bibel, Philippson. „*Brechende* Härte“, nach der Wurzel: Hirsch. „Schinderhaft“: Goldschmidt. „Verfronung“, also eine Art des Dienstes: Buber-Rosenzweig.
+- **Übersetzungen:** „*Brechende* Härte“, nach der Wurzel: Hirsch, ähnlich Alter („*zermalmende* Arbeit“). „Verfronung“, also eine Art des Dienstes: Buber-Rosenzweig. „Unter *Zwang*“: Propp. „Erbarmungslos“: die NJPS.
 
 Schlagworte: Wortwahl
 
@@ -215,7 +216,7 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **Ein *et* ohne Verb** (et kol awodatam, אֵת כָּל־עֲבֹדָתָם): „All ihre Arbeit“ steht mit Objektzeichen, aber kein Verb regiert es. Joüon versteht es als Zusammenfassung der Arbeiten davor: „… mit aller Feldarbeit, all ihrer Arbeit“ (S. 417). Raschbam liest *et* als „mit, samt“. Dann kommt zur Feldarbeit noch weitere Arbeit hinzu.
-- **Übersetzungen:** *Zusätzliche* Arbeit: Mendelssohn („nebst“), Zunz-Bibel („über alle andere Arbeit“). Ein zweites Objekt zu „verbittern“: Hirsch. Eine Zusammenfassung: Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** Ein zweites Objekt zu „verbittern“: Hirsch. Eine Zusammenfassung: Buber-Rosenzweig, Alter und Propp („*kurz*, all ihre Arbeit“). Die NJPS stellt um: Sie zieht den Schluss des Verses zu Vers 13 hinauf.
 - **Siebenmal Zwang:** In den Versen 13 und 14 steht die Wurzel „arbeiten“ fünfmal, „Härte“ zweimal. Cassuto hört das wie Hammerschläge.
 
 Schlagworte: Leitwort · Satzbau
@@ -230,7 +231,7 @@ Schlagworte: Leitwort · Satzbau
 **Für Fortgeschrittene**
 
 - **„Hebräische Hebammen“ oder „Hebammen der Hebräerinnen“?** (la-mejalledot ha-iwrijjot, לַמְיַלְּדֹת הָעִבְרִיֹּת) Das a in *la-* zeigt den Artikel an, „zu *den* Hebammen“. Ein Wort im Status constructus hätte keinen. Die Vokale sprechen also für ein Beiwort: „den hebräischen Hebammen“. So auch Raschbam. Man kann das Partizip aber als Verb hören: „denen, die die Hebräerinnen entbinden“. Luzzatto entscheidet sich dafür: Wie hätte der König Frauen aus Jisrael befehlen können, ihr eigenes Volk zu töten? Sarna lässt es offen, bemerkt aber, dass die Namen semitisch sind. Auch Joüon lässt offen, welchem Volk die Frauen angehören (S. 436). **Davon hängt ab, ob hier Jisraelitinnen dem König trotzen oder Ägypterinnen.**
-- **Übersetzungen:** „Hebräische Hebammen“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Hebammen der Ibrinnen“: Goldschmidt, ebenso die Septuaginta.
+- **Übersetzungen:** „Hebräische Hebammen“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, die NJPS, Propp. Propp nennt zwei Gründe: Die Namen sind nicht ägyptisch, und so mutig trotzen dem König wohl nur Frauen aus dem eigenen Volk. „Hebammen der Hebräerinnen“ (μαίαις τῶν Ἑβραίων): Septuaginta.
 - **Name und Glanz:** Die Masora merkt an, dass *schifra* „zweimal in zwei Bedeutungen“ steht (München, Cod. hebr. 2). In Ijob 26,13 ist es der heitere Himmel.
 
 Schlagworte: Namen · Übersetzungsfrage
@@ -245,14 +246,14 @@ Schlagworte: Namen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Auf die zwei Steine“** (al ha-ownajim, עַל־הָאָבְנָיִם): Eine Zweizahl, verwandt mit *ewen*, „Stein“. In Jeremia 18,3 ist es die Töpferscheibe. Hier ist der Sinn unsicher. Meist denkt man an die beiden Steine oder den Stuhl, auf dem die Gebärende sitzt. So auch Raschi. HALOT nennt daneben eine rabbinische Deutung: Das Wort umschreibt den Schoß der Frau. Der Auftrag bleibt derselbe: im Augenblick der Geburt hinsehen.
-- **Übersetzungen:** Ein Gebärstuhl: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Stützsteine“: Buber-Rosenzweig. „Der kreißende Schoß“: Hirsch. Die Septuaginta umschreibt: „und sie beim Gebären sind“. Die Peschitta sagt: „wenn sie niederknien“.
+- **Übersetzungen:** Ein Gebärstuhl: Targum Onkelos, Alter, die NJPS. „Stützsteine“: Buber-Rosenzweig. „Der kreißende Schoß“: Hirsch. „Die *zwei Steine*“: Propp. Er denkt dabei an die Geschlechtsteile des Kindes, denn an ihnen sieht man, ob es ein Junge oder ein Mädchen ist. Die Septuaginta umschreibt: „und sie beim Gebären sind“ (καὶ ὦσιν πρὸς τῷ τίκτειν). Die Peschitta sagt: „wenn sie niederknien“.
 - **Zwei Stellen, zwei Bedeutungen:** So kennzeichnet auch die Masora das Wort: „zweimal in zwei Bedeutungen“ (Vatikan, Urb. hebr. 1). Von der Töpferscheibe her lässt sich unsere Stelle also nicht einfach erklären.
-- **„Lebt sie“ oder „lasst sie leben“?** Die Peschitta und die Septuaginta sprechen wohl auch hier die Hebammen an: „so lasst sie am Leben“.
+- **„Lebt sie“ oder „lasst sie leben“?** Die Peschitta und die Septuaginta sprechen wohl auch hier die Hebammen an: „so lasst sie am Leben“ (περιποιεῖσθε).
 
 **Für Profis**
 
 - **„So soll sie leben“ oder „so lasst sie leben“?**
-  - *Lesarten:* Im hebräischen Text ist die Tochter das Subjekt: „sie lebt“. Septuaginta und Peschitta wenden sich an die Hebammen: „lasst sie leben“. In 4QExodᵇ sind nur die letzten Buchstaben erhalten. Sie passen zu einer Form wie „ihr sollt sie leben lassen“ (F. M. Cross, bei Propp).
+  - *Lesarten:* Im hebräischen Text ist die Tochter das Subjekt: „sie lebt“. Septuaginta und Peschitta wenden sich an die Hebammen: „lasst sie leben“ (περιποιεῖσθε). In 4QExodᵇ sind nur die letzten Buchstaben erhalten. Sie passen zu einer Form wie „ihr sollt sie leben lassen“ (F. M. Cross, bei Propp).
   - *Wie kam es dazu?* Vielleicht haben die Übersetzer nur frei formuliert. Vers 17 und Vers 22 sagen es ebenso. Der Rest aus Qumran macht aber denkbar, dass sie einen anderen hebräischen Text hatten.
   - *Urteil:* Offen. Der Sinn des Befehls bleibt gleich. **Es ändert sich nur, ob Pharao die Hebammen auch hier handeln lässt.**
 
@@ -292,7 +293,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Lebenskräftig“ oder „wie Tiere“?** (chajot, חָיוֹת) Das Beiwort steht nur hier. Es kommt von „leben“, HALOT übersetzt „lebhaft, kräftig“. „Tiere“ hieße *chajjot*, mit verdoppeltem Jod. Darauf weist die Masora hin: „einmalig, ohne Dagesch“ (Vatikan, hebr. Hs. 14). Die Rabbinen, die Raschi zur Stelle anführt, hören trotzdem „Tiere“: Diese brauchen keine Hebamme. Raschi selbst nennt zuerst eine dritte Deutung nach dem Aramäischen: „kundig *wie Hebammen*“. **Davon hängt ab, ob die Frauen gelobt oder mit Tieren verglichen werden.**
-- **Übersetzungen:** „Lebenskräftig“, „lebensvoll“, „lebendig“: Mendelssohn („lebhaft“), Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Beides zugleich: Buber-Rosenzweig („tierlebig“). „Klug, kundig“: Targum Onkelos. Die Septuaginta umschreibt: „denn sie gebären“.
+- **Übersetzungen:** „Lebendig“, „kräftig“, „zäh“: Hirsch, Propp, die NJPS, Alter. Beides zugleich: Buber-Rosenzweig („tierlebig“). Auch Alter hört die „Tiere“ leise mit. „Klug, kundig“: Targum Onkelos. Die Septuaginta umschreibt: „denn sie gebären“ (τίκτουσιν γάρ).
 - **Ein Wortspiel mit dem Leben:** *Chajot* nimmt „sie ließen leben“ aus den Versen 17 und 18 auf.
 
 Schlagworte: Nur hier im Tanach · Wortspiel
@@ -321,15 +322,15 @@ Schlagworte: Kongruenz
 **Für Fortgeschrittene**
 
 - **Wer baut, für wen, was?** Das Subjekt „er“ bleibt offen. „Ihnen“ (lahem, לָהֶם) ist männlich, obwohl von Frauen die Rede ist. Das kommt öfter vor, zum Beispiel in 2,17. HALOT versteht: Gott gab ihnen Familien. „Ein Haus machen“ steht so in 2 Samuel 7,11 und 1 Könige 2,24. Raschi zur Stelle denkt an die Häuser der Priester, Leviten und Könige, die von den Hebammen abstammen. Raschbam sieht Pharao am Werk: Er baute Häuser, um sie zu *bewachen*. Dem neigt Sarna zu. Luzzatto widerspricht: Der Ausdruck passe nicht dazu. **Davon hängt ab, ob Gott die Frauen belohnt oder Pharao sie einsperrt.**
-- **Übersetzungen:** Häuser *für die Hebammen*: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Neue Häuser *im Volk*: Mendelssohn („in der Nation“).
-- **Ein halber Satz?** (wajehi ki, וַיְהִי כִּי) „Und es geschah, weil …“ kann in diesem Vers enden oder erst in Vers 22: „*Als* die Hebammen Gott fürchteten …, *da* befahl Pharao.“ So bauen Mendelssohn, Hirsch und Buber-Rosenzweig den Satz.
+- **Übersetzungen:** „*Häuser*“, wörtlich: Hirsch, Buber-Rosenzweig, Propp. „*Hausstände*“, also eigene Familien: Alter, die NJPS. Auch Propp denkt an Familien. Sein Grund ist das Verb: Ein Gebäude würde man „bauen“, nicht „machen“.
+- **Ein halber Satz?** (wajehi ki, וַיְהִי כִּי) „Und es geschah, weil …“ kann in diesem Vers enden oder erst in Vers 22: „*Als* die Hebammen Gott fürchteten …, *da* befahl Pharao.“ So bauen Hirsch und Buber-Rosenzweig den Satz.
 
 **Für Profis**
 
 - **Wer baute die Häuser?**
-  - *Lesarten:* Im hebräischen Text „machte *er* ihnen Häuser“. In der Septuaginta machen die Hebammen sich selbst Häuser.
+  - *Lesarten:* Im hebräischen Text „machte *er* ihnen Häuser“. In der Septuaginta machen die Hebammen sich selbst (ἑαυταῖς) Häuser.
   - *Wie kam es dazu?* Zwischen „er machte“ (ויעש) und „sie machten“ (ויעשו) liegt nur ein Buchstabe. Vielleicht stand die Mehrzahl schon in der hebräischen Vorlage. Vielleicht hat der Übersetzer auch nur frei formuliert.
-  - *Urteil:* Propp entscheidet nicht ausdrücklich. Für den hebräischen Text spricht der Zusammenhang: In Vers 20 tut Gott den Hebammen Gutes, und hier folgt der Lohn.
+  - *Urteil:* Propp entscheidet nicht ausdrücklich.
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Textvarianten
 
@@ -344,13 +345,13 @@ Schlagworte: Übersetzungsfrage · Bildsprache · Textvarianten
 
 - **„Der geborene“** (ha-jillod, הַיִּלּוֹד): Eine seltene Form von „gebären“ mit passivem Sinn (Waltke S. 375). Wem geboren? Der hebräische Text sagt es nicht. Raschi zur Stelle folgert: Der Befehl galt auch für ägyptische Kinder.
 - **Herkunft von „Jeor“** (יְאֹר): Ein ägyptisches Lehnwort, zuerst nur für den Nil, dann für jeden Fluss (HALOT). Das gewöhnliche hebräische Wort für „Fluss“ ist *nahar*.
-- **Ergänzung:** Der samaritanische Text und die Septuaginta fügen „den Hebräern“ hinzu, Targum Onkelos „den Juden“. **Davon hängt ab, ob Pharao nur Jisrael trifft oder auch sein eigenes Volk.**
+- **Ergänzung:** Der samaritanische Text und die Septuaginta fügen „den Hebräern“ (τοῖς Ἑβραίοις) hinzu, Targum Onkelos „den Juden“. **Davon hängt ab, ob Pharao nur Jisrael trifft oder auch sein eigenes Volk.**
 - **Zwei Objekte vorn:** „Jeden Sohn … jede Tochter“ steht jeweils vor dem Verb. So prallen „werft“ und „lasst leben“ aufeinander. Beim Sohn nimmt „ihn“ das Objekt noch einmal auf (taschlichuhu, תַּשְׁלִיכֻהוּ).
 
 **Für Profis**
 
 - **Welche Söhne?**
-  - *Lesarten:* „Jeder Sohn, der geboren wird“ hat der hebräische Text. „*Den Hebräern* geboren wird“ sagen der Samaritaner, die Septuaginta und die Targume.
+  - *Lesarten:* „Jeder Sohn, der geboren wird“ hat der hebräische Text. „*Den Hebräern* geboren wird“ (τοῖς Ἑβραίοις) sagen der Samaritaner, die Septuaginta und die Targume.
   - *Wie kam es dazu?* Dafür, dass ein Schreiber „den Hebräern“ weggelassen hätte, sieht Propp keinen Grund. Leicht erklärt sich das Umgekehrte: Jemand wollte die Frage beantworten, ob der Befehl auch ägyptische Kinder traf.
   - *Urteil:* Die kürzere Lesart ist wohl älter. Der Zusatz ist eine frühe Auslegung.
 

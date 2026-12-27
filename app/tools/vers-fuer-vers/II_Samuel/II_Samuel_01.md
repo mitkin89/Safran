@@ -80,12 +80,12 @@ Erst hier, mitten in der Geschichte, erfährt man, wer der Bote ist (Alter).
 - *Geschrieben „er sagte“, gelesen „ich sagte“:* Im Text stehen die Buchstaben ויאמר, „und er sagte“. Gelesen wird *wa-omar* (וָאֹמַר), „und ich sagte“.
   - Er zögerte: Daʿat Mikra hört darin, wie der Mann mit sich ringt, ob er seine Herkunft verraten soll. Schaul hatte ja Amalekiter getötet.
   - Ein anderer sagte es Schaul: So erklärt Radak die geschriebene Form (bei Bazak). Der Mann selbst wollte es verschweigen.
-  - Ein Schreibversehen: So Olam ha-Tanach. Das Wort *wa-jomer* (וַיֹּאמֶר), „und er sagte“, steht schon am Anfang des Verses und ist hier noch einmal hineingerutscht. Auch die Septuaginta sagt „ich sagte“.
+  - Ein Schreibversehen: So Olam ha-Tanach. Das Wort *wa-jomer* (וַיֹּאמֶר), „und er sagte“, steht schon am Anfang des Verses und ist hier noch einmal hineingerutscht. Auch die Septuaginta sagt „ich sagte“ (εἶπα).
 
 **9 „Da sagte er zu mir: ‚Tritt zu mir und töte mich! Denn der Krampf hat mich gepackt, und noch ist mein Leben in mir.‘“**
 - *Was hat Schaul gepackt?* Das Wort *ha-schawaz* (הַשָּׁבָץ) kommt sonst nirgends in der Bibel vor.
   - Ein Krampf vor dem Tod: So Daʿat Mikra mit Radak. Verwandt sein könnte ein akkadisches Wort für Schwäche. Das Targum sagt „Zittern“.
-  - „Schreckliches Dunkel“: So die Septuaginta. Dann wird ihm schwarz vor den Augen.
+  - „Schreckliches Dunkel“ (σκότος δεινόν): So die Septuaginta. Dann wird ihm schwarz vor den Augen.
   - Ein Schlaganfall: Daran denkt Olam ha-Tanach. Todesangst und der Schmerz um die Söhne könnten ihn ausgelöst haben.
   - Sein gewebter Panzer: So Ralbag. Er denkt an Stoff mit eingearbeitetem Muster, der die Waffe aufgehalten habe.
   - Die Priester von Nov: So der Midrasch (Tanchuma, bei Daʿat Mikra). „Gewirkt“, *taschbez* (תַּשְׁבֵּץ, Ex 28,4), war das Gewand der Priester. In seiner letzten Stunde holt Schaul ein, was er in Nov getan hat.
@@ -123,8 +123,8 @@ Drei Verben hintereinander: sie klagten, *wa-jispedu* (וַיִּסְפְּדו�
 - *„Volk des Ewigen“ und „Haus Israel“: Ist das nicht dasselbe?*
   - Zwei Gruppen: „Das Volk“, *am* (עַם), sind die Kämpfer, „das Haus Israel“, *bet Jisrael* (בֵּית יִשְׂרָאֵל), die übrigen Opfer dieses Krieges (Daʿat Mikra). Olam ha-Tanach denkt an die Städte, die geplündert wurden.
   - Eine Gruppe, zweimal genannt: So Daʿat Mikra als andere Möglichkeit, ebenso Radak. Das doppelte Wort drückt den großen Schmerz aus.
-  - Jehuda und Israel: So liest die Septuaginta, „um das Volk Jehuda und um das Haus Israel“. Dann sind Süden und Norden genannt, die bald zwei Königreiche sein werden (Kap. 2). Im hebräischen Text trauert David um ein einziges Volk.
-- *„Gefallen“ oder „geschlagen“?* Unser Text hat *naflu* (נָפְלוּ), „sie sind gefallen“, wie im Refrain des Klagelieds. In der Handschrift 4Q51 aus Qumran steht *nukku* (נכו), „sie wurden geschlagen“. So übersetzt auch die Septuaginta. Der Sinn ist fast derselbe.
+  - Jehuda und Israel: So liest die Septuaginta, „um das Volk Jehuda (ἐπὶ τὸν λαὸν Ιουδα) und um das Haus Israel“. Dann sind Süden und Norden genannt, die bald zwei Königreiche sein werden (Kap. 2). Im hebräischen Text trauert David um ein einziges Volk.
+- *„Gefallen“ oder „geschlagen“?* Unser Text hat *naflu* (נָפְלוּ), „sie sind gefallen“, wie im Refrain des Klagelieds. In der Handschrift 4Q51 aus Qumran steht *nukku* (נכו), „sie wurden geschlagen“. So übersetzt auch die Septuaginta (ἐπλήγησαν). Der Sinn ist fast derselbe.
 - *Wie lange trauern sie?* Einen Tag, „bis zum Abend“, *ad ha-arew* (עַד־הָעָרֶב). Die Leute von Jawesch-Gilead fasteten sieben Tage (1 Sam 31,13).
 
 **13 David fragt den jungen Mann, der es ihm erzählt hat: „Woher bist du?“ Er antwortet: „Der Sohn eines Fremden, eines Amalekiters, bin ich.“**
@@ -209,7 +209,7 @@ Der Vers ist noch nicht das Lied. Darin sind sich Radak, Ralbag, Bazak, Daʿat M
   - Zierde, Stolz: So heißt etwas Kostbares, auf das man stolz ist (Jes 4,2; 13,19). Gemeint sind Schaul und Jonatan (Daʿat Mikra, ähnlich Alter und als eine Möglichkeit Bazak).
   - Gazelle: Ein schönes, schnelles Tier. In der Dichtung von Ugarit an der syrischen Küste ist „Gazelle“ auch ein Titel für vornehme Männer. Und Joaws Bruder Asael lief „wie eine der Gazellen“, *ke-achad ha-zewajim* (כְּאַחַד הַצְּבָיִם, 2,18; Olam ha-Tanach). Dann sieht man ein Bild: Auf dem Berg, wo sonst die Gazelle springt, liegt sie tot.
   - Das Land Israel: So Radak und Ralbag (bei Daʿat Mikra). Das Land heißt in der Bibel „Zierde“ (Ez 20,6). Dann klagt David: Du schönes Land, auf deinen Bergen liegen sie.
-- *Was lasen die alten Übersetzer?* Etwas ganz anderes. „Stell ein Denkmal auf, Israel, für die Toten auf deinen Höhen“, sagt die Septuaginta. Sie leitete das Wort *ha-zewi* (הַצְּבִי) von „hinstellen“ ab. Ähnlich taten es das Targum und Raschi: Israel, du standest fest auf deinen Höhen und bist gefallen.
+- *Was lasen die alten Übersetzer?* Etwas ganz anderes. „Stell ein Denkmal auf (στήλωσον), Israel, für die Toten auf deinen Höhen“, sagt die Septuaginta. Sie leitete das Wort *ha-zewi* (הַצְּבִי) von „hinstellen“ ab. Ähnlich taten es das Targum und Raschi: Israel, du standest fest auf deinen Höhen und bist gefallen.
 - *Welche „Höhen“?* *Bamotecha* (בָּמוֹתֶיךָ) sind hier Berge, also der Gilboa. Daʿat Mikra hört ein Gegenstück zu Mosches letzten Worten. Dort sagt er zu Israel, es werde auf die „Höhen“ der Feinde treten, *bamotemo* (בָּמוֹתֵימוֹ, Dtn 33,29). Jetzt liegen Israels eigene Helden auf Israels Höhen.
 - *Wer spricht sonst so von den Höhen?* Sieger. Assyrische Könige rühmen sich, das Blut ihrer Feinde über die Höhen von Feld und Berg vergossen zu haben (Daʿat Mikra). Hier klagt der Besiegte: Die Toten auf diesen Höhen sind unsere.
 - *Ist „Wie?“ eine Frage?* Nein. *Ech* (אֵיךְ) ist hier ein Ausruf, wie man ihn aus Klagen kennt. Die längere Form *echa* (אֵיכָה) eröffnet die Klagelieder (Klgl 1,1; Daʿat Mikra).
@@ -256,7 +256,7 @@ Das ist die Mitte des Liedes. Nur hier sagt David von beiden zusammen, wer sie w
 - *Wo gehört „in ihrem Leben“ hin?* Zu *be-chajjehem* (בְּחַיֵּיהֶם) gibt es zwei Lesungen (Bazak).
   - „Geliebt und freundlich in ihrem Leben. Und auch in ihrem Tod nicht getrennt.“ So teilen die Akzente des hebräischen Textes den Vers ein.
   - „In ihrem Leben und in ihrem Tod nicht getrennt.“ So führt man den Satz meistens an.
-  - Die Septuaginta sagt beides ausdrücklich: „Die Geliebten und Schönen, nicht getrennt“, und dann „auch in ihrem Tod nicht getrennt“.
+  - Die Septuaginta sagt beides ausdrücklich: „Die Geliebten und Schönen (οἱ ἠγαπημένοι καὶ ὡραῖοι), nicht getrennt“, und dann „auch in ihrem Tod nicht getrennt“ (οὐ διεχωρίσθησαν).
 - *Wer steht vorn?* In V. 22 kam Jonatan vor Schaul, hier kommt Schaul vor Jonatan. So bilden die Namen in der Mitte des Liedes ein Kreuz: Jonatan, Schaul, Schaul, Jonatan (Daʿat Mikra).
 - *„Freundlich“ und „geliebt“:* *Ha-neehawim* (הַנֶּאֱהָבִים), die Geliebten, und *weha-neimim* (וְהַנְּעִימִם), die Freundlichen, werden in V. 26 wiederkehren. Dort gelten beide Wörter Jonatan allein (Olam ha-Tanach).
 - *Wofür stehen Adler und Löwe?* Der Adler, *nescher* (hier *mi-nescharim*, מִנְּשָׁרִים), für das schnelle Verfolgen des Feindes, der Löwe, *arje* (hier *me-arajot*, מֵאֲרָיוֹת), für die Kraft im Kampf. Daʿat Mikra denkt an Schauls Sieg über Ammon (1 Sam 11) und an Jonatans Angriff bei Michmas (1 Sam 14).
@@ -269,7 +269,7 @@ Das ist die Mitte des Liedes. Nur hier sagt David von beiden zusammen, wer sie w
   - Es war der Frieden: So Ralbag. Weil Schaul die Philister zurückdrängte, raubte niemand mehr die Dörfer aus, und man konnte sich wieder etwas Schönes leisten.
   - Er half den Familien: So Rabbi Jehuda im Midrasch. Wenn die Männer im Krieg waren, versorgte Schaul die Frauen (Midrasch Schmuel 25, bei Radak).
 - *Hatte Schmuel nicht vor dem König gewarnt?* „Eure Töchter wird er nehmen“, *jikkach* (יִקָּח, 1 Sam 8,13). In Davids Lied hat dieser König den Töchtern etwas gegeben. Auch das gehört zu Schaul.
-- *Was ist „Schönes“?* *Schani* (שָׁנִי) ist leuchtend roter Stoff, der teuer war. *Im adanim* (עִם־עֲדָנִים) ist weniger klar: Köstliches, was den Menschen verwöhnt (Targum, Daʿat Mikra), oder Schmuck. Olam ha-Tanach nimmt dazu an, dass zwei Buchstaben vertauscht sind. Schon die Septuaginta übersetzt „Schmuck“.
+- *Was ist „Schönes“?* *Schani* (שָׁנִי) ist leuchtend roter Stoff, der teuer war. *Im adanim* (עִם־עֲדָנִים) ist weniger klar: Köstliches, was den Menschen verwöhnt (Targum, Daʿat Mikra), oder Schmuck. Olam ha-Tanach nimmt dazu an, dass zwei Buchstaben vertauscht sind. Schon die Septuaginta übersetzt „Schmuck“ (κόσμου).
 - *Hat das Wort weitergelebt?* Ja. Als Rabbi Jischmael starb, der armen jungen Frauen geholfen hatte, klagten die Frauen mit Davids Worten: „Töchter Israels, weint um Rabbi Jischmael!“ (Mischna Nedarim 9,10).
 
 **25 „Ach, wie sind die Helden gefallen mitten in der Schlacht! Jonatan, erschlagen auf deinen Höhen!“**

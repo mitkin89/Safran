@@ -75,7 +75,7 @@ Jetzt beginnt die Geschichte Jerusalems als Davids Stadt. Der Bericht ist kurz u
 - *Eine Reihenfolge, die sich dreht:* Zuerst heißt es „die Blinden und die Lahmen“, *ha-iwrim we-ha-pischim* (הַעִוְרִים וְהַפִּסְחִים). In V. 8 steht es erst umgekehrt, dann wieder wie am Anfang. Bazak erkennt darin ein Muster, das die Bibel auch sonst gebraucht, etwa in Gen 2,4.
 - *Was heißt der Satz genau?* *Ki im hesircha* (כִּי אִם־הֱסִירְךָ) ist schwierig. Man kann verstehen: „sondern die Blinden und Lahmen werden dich abhalten“ (so Ibn Esra). Oder: „es sei denn, du entfernst die Blinden und die Lahmen“ (so Alter).
   - 4Q51 aus Qumran: Dort steht ein anderes Verb, *hesit* (הסית), „aufhetzen“. Sein Ende ist beschädigt. Alter gibt den Satz so wieder: Die Blinden und die Lahmen hetzen auf und rufen, David werde nicht hereinkommen. Er findet den Satz glatter, fürchtet aber, dass jemand den schweren Text nur leichter machen wollte.
-  - Septuaginta: „denn die Blinden und die Lahmen leisteten Widerstand“.
+  - Septuaginta: „denn die Blinden und die Lahmen leisteten Widerstand“ (ἀντέστησαν).
 - *Wo hört man diesen Ton noch einmal?* Am Ende des Buches. Hier ruft der Jebusiter: „Du kommst nicht herein!“, *lo tawo* (לֹא־תָבוֹא). Dort verneigt sich der Jebusiter Arawna und fragt: „Warum kommt mein Herr, der König, zu seinem Knecht?“, *maddua ba* (מַדּוּעַ בָּא, 24,21). Daʿat Mikra stellt die beiden Szenen nebeneinander. Aus der Feindschaft ist Achtung geworden.
 - *Wie alt ist der Name Jerusalem?* Viel älter als David. *Jeruschalajim* (יְרוּשָׁלִַם) steht schon in ägyptischen Texten aus dem 19. und 18. Jh. v. In den Amarnabriefen, die Fürsten Kanaans im 14. Jh. v. an den Pharao schrieben, heißt die Stadt Urusalim (Olam ha-Tanach). Die Bedeutung ist unsicher. Manche übersetzen „Gründung des Schalem“, andere hören das Wort *schalom*, „Friede“, heraus (Daʿat Mikra). Die Bibel schreibt den Namen fast immer ohne ein zweites Jod. Nur fünfmal steht es da, zum Beispiel in Jer 26,18.
 
@@ -104,7 +104,7 @@ Davids Satz bricht mitten im Hebräischen ab. Was der Sieger bekommt, steht nich
   - Die Wasserversorgung: Olam ha-Tanach versteht das Verb *we-jigga* (וְיִגַּע) als „in Besitz nehmen“, wie *ha-nogim* (הַנֹּגְעִים) in Jer 12,14. Wer zuerst das Wasser in der Hand hat, hat die Stadt. Joaw könnte also erst in die Stadt eingedrungen sein und dann von innen die Quelle besetzt haben. Andere denken daran, den Belagerten das Wasser abzuschneiden (bei Daʿat Mikra).
   - Ein Turm: So Raschi und Radak. Sie erschließen es aus dem Zusammenhang. Gemeint sei die höchste, am besten befestigte Stelle.
   - Der Riegel des Stadttors: So Rabbi Jeschaja di Trani (bei Daʿat Mikra), nach dem Hebräisch der Mischna.
-  - Eine Waffe: ein Haken oder Dreizack. Das hat man aus dem Hebräisch der Rabbinen erschlossen (bei Daʿat Mikra und Olam ha-Tanach). Die Septuaginta schreibt „mit dem Dolch“.
+  - Eine Waffe: ein Haken oder Dreizack. Das hat man aus dem Hebräisch der Rabbinen erschlossen (bei Daʿat Mikra und Olam ha-Tanach). Die Septuaginta schreibt „mit dem Dolch“ (ἐν παραξιφίδι).
   - Ein Körperteil: Hals oder Gelenke, nach ähnlichen arabischen Wörtern. *Naga* bedeutet dann „verletzen“, wie *wa-jigga* (וַיִּגַּע) beim Kampf Jaakows mit dem Engel (Gen 32,26). Alter lehnt das ab: Im Hebräischen sei für das Wort nur „Wasserrinne“ oder „Rohr“ belegt.
 - *Kletterte Joaw durch den Warrenschacht?* 1867 entdeckte der Engländer Charles Warren unter der Davidsstadt eine Anlage im Fels. Ein Stufengang und ein langer Tunnel führen zu einem senkrechten Schacht von gut zwölf Metern Tiefe. Unten stand Wasser aus der Gichonquelle (Olam ha-Tanach). 1911 stieg ein junger Mann aus einer Forschergruppe mit Hilfe von drei Balken in einer halben Stunde hinauf. Der Forscher Louis-Hugues Vincent, der dabei war, sah darin den Weg Joaws (Olam ha-Tanach).
   - Der Schacht ist Natur: Geologen fanden, dass er eine natürliche Spalte im Kalkstein ist (Olam ha-Tanach).
@@ -115,13 +115,13 @@ Davids Satz bricht mitten im Hebräischen ab. Was der Sieger bekommt, steht nich
 - *Hasste David behinderte Menschen?* So klingt es, und schon die alten Ausleger haben sich daran gestoßen.
   - Er hasste den Spott: So Radak (bei Daʿat Mikra). Mit ihnen hatten die Jebusiter ihn verhöhnt.
   - Gemeint sind die Feinde: So das Targum. Es übersetzt „die Sünder und die Schuldigen“. Daʿat Mikra bezieht das auf die Jebusiter.
-  - Sie hassten ihn: Der Text wird *senue* (שְׂנֻאֵי) gelesen, „die David verhasst sind“. Geschrieben steht aber שנאו, und das kann heißen: „die David hassten“ (Daʿat Mikra). Auch die Septuaginta spricht von Menschen, „die Davids Seele hassen“.
+  - Sie hassten ihn: Der Text wird *senue* (שְׂנֻאֵי) gelesen, „die David verhasst sind“. Geschrieben steht aber שנאו, und das kann heißen: „die David hassten“ (Daʿat Mikra). Auch die Septuaginta spricht von Menschen, „die Davids Seele hassen“ (τοὺς μισοῦντας τὴν ψυχὴν Δαυιδ).
   - 4Q51: „Davids Seele hasst“ sie, *sanea* (שנאה). Das ist deutlicher als unser Text. Außerdem ist dort Davids Satz vollständig: „Wer einen Jebusiter schlägt, der soll an den Zinnor gelangen.“
   - Davids eigenes Verhalten: Mefiboschet, Jonatans Sohn, ist an beiden Füßen gelähmt. Ihn holt David in sein Haus, und er isst immer an seinem Tisch (9,13).
 - *Was bedeutet das Sprichwort am Ende?* Den Satz „Blinde und Lahme kommen nicht ins Haus“ kannte man offenbar, und hier wird erklärt, woher er stammt.
   - Es meint die Jebusiter: So Daʿat Mikra. Sie hatten David gesagt: „Du kommst nicht herein!“, *lo tawo* (לֹא־תָבוֹא). Nun kommen sie nicht in sein Haus, *lo jawo* (לֹא יָבוֹא). Maß für Maß.
   - Es meint die Burg: So Radak (bei Bazak). Zur Erinnerung an den Spott ließ man Blinde und Lahme nicht mehr in die Burg Zion.
-  - Es meint den Tempel: So liest die Septuaginta, „in das Haus des Ewigen“. Auch Olam ha-Tanach denkt daran, ähnlich Alter. Die Tora schließt allerdings nur Priester mit einem Gebrechen aus, und auch sie nur vom Dienst am Altar (Lev 21,17–23).
+  - Es meint den Tempel: So liest die Septuaginta, „in das Haus des Ewigen“ (εἰς οἶκον κυρίου). Auch Olam ha-Tanach denkt daran, ähnlich Alter. Die Tora schließt allerdings nur Priester mit einem Gebrechen aus, und auch sie nur vom Dienst am Altar (Lev 21,17–23).
   - Es ist eine Alltagsregel: So Raschi (bei Bazak). Wo Blinde und Lahme im Eingang stehen, kommt kein anderer hinein.
   - Es zielt auf Schauls Familie: Alter fragt sich, ob man dabei an den gelähmten Mefiboschet denken soll. Dann hieße es: Kein Enkel Schauls kommt mehr ins Königshaus.
 - *Und die Propheten?* Jirmejahu dreht das Sprichwort um. Wenn Gott sein Volk heimführt, sind gerade sie dabei: „Blinde und Lahme“, *iwwer u-fisseach* (עִוֵּר וּפִסֵּחַ, Jer 31,8; Daʿat Mikra).
@@ -133,11 +133,11 @@ Aus der fremden Festung wird die Stadt des Königs.
 - *Was ist der Millo?* *Ha-millo* (הַמִּלּוֹא) kommt wohl von „füllen“.
   - Aufgefüllter Boden: So viele (bei Daʿat Mikra und Olam ha-Tanach). Man glich eine Senke mit Erde und Steinen aus, um darauf bauen zu können. Einige suchen sie zwischen der Davidsstadt und dem Tempelberg.
   - Terrassen: So die Ausgräberin Kathleen Kenyon, die am steilen Osthang Stützmauern mit Füllungen aus Stein und Erde fand (bei Daʿat Mikra). Auch Kitchen denkt an Terrassen.
-  - Eine Festung auf einem solchen Unterbau: Das zieht Olam ha-Tanach vor. In Sichem gab es ein „Haus Millo“, *bet Millo* (בֵּית מִלּוֹא, Ri 9,6), und Chiskijahu verstärkte den Millo gegen eine Belagerung (2 Chr 32,5). Die Septuaginta schreibt „die Burg“. Vielleicht ist es die Steinfläche, die man oben am Hang ausgegraben hat (siehe zu V. 7).
+  - Eine Festung auf einem solchen Unterbau: Das zieht Olam ha-Tanach vor. In Sichem gab es ein „Haus Millo“, *bet Millo* (בֵּית מִלּוֹא, Ri 9,6), und Chiskijahu verstärkte den Millo gegen eine Belagerung (2 Chr 32,5). Die Septuaginta schreibt „die Burg“ (τῆς ἄκρας). Vielleicht ist es die Steinfläche, die man oben am Hang ausgegraben hat (siehe zu V. 7).
   - Ein Haus für die Offiziere: Daʿat Mikra führt auch diese Meinung an.
   - Ein Wassergraben: So Ralbag, weil man ihn „füllt“. Er dachte an die Burgen seiner Zeit.
 - *Gab es den Millo schon vor Schlomo?* In 1 Kön 9,15 baut Schlomo ihn. Entweder nennt unser Vers den Ort mit dem Namen, den die Leser kannten, oder Schlomo baute aus, was schon stand. Für ein altes Bauwerk spricht nach Olam ha-Tanach, dass die Funde am Hang älter sind als David.
-- *Was sagen die alten Textzeugen?* In 4Q51 heißt es „er baute eine Stadt“, *ir* (עיר), statt „David baute“, und auch die Septuaginta hat „die Stadt“. Am Ende lesen die Griechen nicht „nach innen“, sondern „und sein Haus“. David baute demnach die Stadt und seinen Palast.
+- *Was sagen die alten Textzeugen?* In 4Q51 heißt es „er baute eine Stadt“, *ir* (עיר), statt „David baute“, und auch die Septuaginta hat „die Stadt“ (τὴν πόλιν). Am Ende lesen die Griechen nicht „nach innen“, sondern „und sein Haus“ (καὶ τὸν οἶκον αὐτοῦ). David baute demnach die Stadt und seinen Palast.
 - *Was geschah mit den Jebusitern?* David hat nicht alle vertrieben. Einer der Angesehenen, Arawna, wohnt noch in 24,18–23 bei der Stadt. Manche halten ihn für den letzten König der Jebusiter. Daʿat Mikra hebt hervor, wie maßvoll David trotz des Spotts mit ihnen umging. Eine rabbinische Stimme tadelt es dagegen: Er führte Kriege im fernen Aram und ließ die Jebusiter neben seinem eigenen Palast wohnen (Sifre Dewarim 51, bei Daʿat Mikra; mehr in der Einleitung zu Kap. 8).
 - *Wann eroberte David die Stadt?*
   - Gleich nach der Salbung: So lesen es die meisten, denn so steht es hier.
@@ -149,7 +149,7 @@ Ein Satz zum Atemholen: Er fasst zusammen, was geschehen ist, und nennt den Grun
 - *Warum „Gott der Heerscharen“?* *Zewaot* (צְבָאוֹת) können die Heere des Himmels sein und auch die Israels.
   - Gott hilft im Kampf: So Radak (bei Daʿat Mikra). Der Herr aller Heere, oben und unten, gab David den Sieg.
   - Ein Hinweis auf die Lade: So Daʿat Mikra und Olam ha-Tanach. Sie trägt den Namen „der Ewige der Heerscharen“ (1 Sam 4,4). In Kap. 6 wird David sie nach Jerusalem holen, in die Stadt, die an die Stelle des zerstörten Schilo tritt.
-  - Andere Texte: In 4Q51, in der Septuaginta und in 1 Chr 11,9 steht nur „der Ewige der Heerscharen“, ohne das Wort „Gott“, *elohe* (אֱלֹהֵי).
+  - Andere Texte: In 4Q51, in der Septuaginta und in 1 Chr 11,9 steht nur „der Ewige der Heerscharen“ (κύριος παντοκράτωρ), ohne das Wort „Gott“, *elohe* (אֱלֹהֵי).
 - *Wie oft hört man „der Ewige ist mit ihm“?* Bei David immer wieder: Es gilt für den jungen Leierspieler (1 Sam 16,18), für den Offizier (1 Sam 18,12.14.28) und nun für den König. Von Schaul sagt der Erzähler es nie. Schmuel sagt ihm nur zu: „Gott ist mit dir“ (1 Sam 10,7), und Jonatan blickt darauf wie auf etwas Vergangenes (1 Sam 20,13). Für Olam ha-Tanach zeigt nichts so deutlich, dass David in diesem Buch über Schaul steht.
 - *Von wem sagt die Bibel es noch?* Von Josef in Ägypten (Gen 39,2) und vom jungen Schmuel: „Schmuel wurde groß, und der Ewige war mit ihm“ (1 Sam 3,19). Dieser Satz klingt fast wie unserer (Olam ha-Tanach).
 
@@ -260,7 +260,7 @@ Wer flieht, wirft weg, was schwer ist. Diesmal sind es die Götter selbst.
   - Ein Philister half: So der Talmud (Avoda Sara 44a). Götzenbilder darf man nicht nutzen, solange sie als heilig gelten. Diese Geltung kann ihnen nur ein Nichtjude nehmen. Das tat Ittai aus Gat, der zu David übergelaufen war (15,19). Was vorher schon brannte, war verbrannt. Den Rest nahm David mit.
   - Holz und Metall: So Rabbi Jose ben Chalafta im Jerusalemer Talmud (Avoda Sara 3,3, bei Daʿat Mikra). Die Figuren aus Holz verbrannte man. Die aus Metall verbog man und nahm sie mit.
   - Er brachte sie auf den Müll: So Josef Kaspi (bei Daʿat Mikra). Das müsse der Text nicht eigens sagen.
-- *Warum haben Soldaten Götter dabei?* Sie sollten beim Sieg helfen. Auch Israel hatte einmal die Lade in den Krieg mitgenommen und trotzdem verloren (1 Sam 4,3–11). „Ihre Götzen“, *azabbehem* (עֲצַבֵּיהֶם), nennt sie unser Text abschätzig. Die Septuaginta und 1 Chr 14,12 schreiben „ihre Götter“.
+- *Warum haben Soldaten Götter dabei?* Sie sollten beim Sieg helfen. Auch Israel hatte einmal die Lade in den Krieg mitgenommen und trotzdem verloren (1 Sam 4,3–11). „Ihre Götzen“, *azabbehem* (עֲצַבֵּיהֶם), nennt sie unser Text abschätzig. Die Septuaginta und 1 Chr 14,12 schreiben „ihre Götter“ (τοὺς θεοὺς αὐτῶν).
 
 **22 Die Philister ziehen noch einmal herauf und breiten sich in der Ebene Refaïm aus.**
 Derselbe Feind, derselbe Ort, fast dieselben Worte wie in V. 18. Man erwartet, dass David macht, was schon einmal geklappt hat.
@@ -277,7 +277,7 @@ Beim ersten Mal hieß es „Zieh hinauf!“, *ale* (עֲלֵה), jetzt „Zieh n
 - *Was sind die Bechaïm?* *Bechaim* (בְּכָאִים) kommt sonst nur in der Parallele in der Chronik vor.
   - Bäume oder Sträucher: So die meisten, denn in V. 24 haben sie „Wipfel“. Die Sorte ist unbekannt. Vorgeschlagen werden Maulbeerbäume (Radak), Weiden (so übersetzt Alter) oder Mastixsträucher. Der Botaniker Jehuda Feliks denkt an diese. Sie wachsen dicht an den Hängen um Jerusalem, und ihr Laub raschelt laut (Daʿat Mikra, Olam ha-Tanach).
   - Felsen: Das erwägt Bazak mit Sapir. In Ijob 28,11 steht *mibbechi* (מִבְּכִי) in der Nähe von Wörtern für harten Stein. Dann schlich sich David zwischen den Klippen heran.
-  - Ein Ort des Weinens: So die Septuaginta. Sie hört *bacha*, „weinen“. Ein „Tal des Bacha“, *emek ha-bacha* (עֵמֶק הַבָּכָא), kennt auch Ps 84,7. Pilger ziehen dort nach Jerusalem. Ob es derselbe Ort ist, weiß man nicht (Daʿat Mikra, Olam ha-Tanach). Nach einem Midrasch heißen die Bäume so, weil sie voller Dornen sind und jeder weint, der sie anfasst (bei Daʿat Mikra).
+  - Ein Ort des Weinens (τοῦ κλαυθμῶνος): So die Septuaginta. Sie hört *bacha*, „weinen“. Ein „Tal des Bacha“, *emek ha-bacha* (עֵמֶק הַבָּכָא), kennt auch Ps 84,7. Pilger ziehen dort nach Jerusalem. Ob es derselbe Ort ist, weiß man nicht (Daʿat Mikra, Olam ha-Tanach). Nach einem Midrasch heißen die Bäume so, weil sie voller Dornen sind und jeder weint, der sie anfasst (bei Daʿat Mikra).
 
 **24 „Wenn du in den Wipfeln der Bechaïm ein Geräusch wie von Schritten hörst, dann schlag los! Denn dann zieht der Ewige vor dir her, um das Lager der Philister zu schlagen.“**
 David bekommt kein Datum, sondern ein Geräusch. Er muss still sein und horchen.
@@ -292,7 +292,7 @@ David bekommt kein Datum, sondern ein Geräusch. Er muss still sein und horchen.
 **25 David macht es so, wie der Ewige es ihm befohlen hat. Er schlägt die Philister von Gewa bis nach Geser.**
 Aus dem ersten Durchbruch wird jetzt ein großer Sieg. Die Philister verlieren das Bergland, das sie seit Schauls Tod beherrscht hatten (Alter).
 - *Was ist hier das Wichtigste?* Dass David „so tat“, *wa-jaas Dawid ken* (וַיַּעַשׂ דָּוִד כֵּן). Er fing nicht an, bevor er das Zeichen hörte (Daʿat Mikra). Weil er gehorchte, siegte er.
-- *Gewa oder Gibeon?* Hier steht *mi-Gewa* (מִגֶּבַע). In 1 Chr 14,16 und in der Septuaginta steht „von Gibeon“.
+- *Gewa oder Gibeon?* Hier steht *mi-Gewa* (מִגֶּבַע). In 1 Chr 14,16 und in der Septuaginta steht „von Gibeon“ (ἀπὸ Γαβαων).
   - Zwei Punkte desselben Kampfes: So Daʿat Mikra. Gewa im Osten war die Stelle, bis zu der die Philister vorgedrungen waren. Bei Gibeon begann David, sie zu schlagen.
   - Zwei Absichten: So Olam ha-Tanach. Unser Buch erinnert mit Gewa an die Stadt, bei der schon Schaul und Jonatan gegen die Philister kämpften (1 Sam 13,3.16). Schaul siegte dort nur halb, David vertreibt sie ganz. Die Chronik erinnert mit Gibeon an Jehoschuas Sieg (Jos 10,10).
 - *Wie kommt der Kampf so weit nach Norden?* Die Ebene Refaïm liegt südwestlich von Jerusalem, Gewa und Gibeon liegen nördlich.

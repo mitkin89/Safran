@@ -46,7 +46,7 @@ f394078992	sprache
 50b0f82848	sprache,krieg
 f8899ce286	krieg
 0feadfc151	krieg
-c9f8fdb496	text
+d085a183d0	text
 f32f56cd39	sprache
 89e501cc1c	sprache,krieg,arch
 6d1645e63e	krieg
@@ -63,7 +63,7 @@ a47e547c5e	sprache
 e88abb7f63	
 18f1335341	sprache,person
 7a66c2e790	midrasch
-ba196d8706	text
+c7f4ea0b72	text
 037658bafb	krieg
 50ae92322f	orient,krieg
 b4812f1b93	
@@ -158,7 +158,7 @@ e8ac33e62e	sprache
 dc2a9daa67	
 7cf96a72f1	
 ac0e591d7a	sprache,person
-b408717a93	text
+d4ddf039f9	text
 a0b6033c70	
 d6a3f7aab2	
 a55b2ddb1f	aufbau
@@ -171,13 +171,13 @@ e3089d285c	hist
 e0cfef1fba	
 bc6d12b68a	sprache
 dfd7e01da2	ort
-92d69ca99a	sprache,text
+79a19a4d10	sprache,text
 70c6933ac7	arch,orient
 458d0ecaad	ethik,person
 76c43f961b	person
 5984fd6e9d	aufbau
 23589a930b	midrasch
-3eafda5d05	text
+55124379eb	text
 ebcf24df6b	aufbau
 a16171aaa6	ethik,aufbau
 3b317654c9	aufbau
@@ -188,11 +188,11 @@ c4d735992e
 6fa7598c0b	
 b87fe775be	
 cf3ad2ba25	midrasch
-253e7f26e0	text
+24abb1fff3	text
 c9315fa2d5	person
 52a13231ee	sprache
 45cfce36b0	
-4067bb9d4b	text
+4b25b0d974	text
 fc844ee1c0	midrasch,sprache
 dc0a55ee64	aufbau
 67b206c98a	person
@@ -208,7 +208,7 @@ e5984adeab	aufbau
 edef1a3225	sprache
 7f6f38cbbf	
 cb4bdeb292	midrasch
-9d95071651	text
+5a22e1b0e4	text
 194a6379fd	sprache
 ce9385c146	
 27093b07f3	midrasch
@@ -224,7 +224,7 @@ b02c4c313b	text
 971aff45a1	ethik
 b892ab1b04	krieg
 cb3563ecc4	ethik
-f99794597d	text
+314c4ed387	text
 29a134cda2	ethik
 ac6022d287	sprache
 46d5eb9777	aufbau,person
@@ -234,7 +234,7 @@ b965daf183	ethik,person
 326db96a3f	
 91268ea1bb	text
 11343594b7	aufbau
-860f31735e	
+e50e6f2610	
 ea77723b33	
 1f53d68ff5	wunder
 3b41461e93	sprache
@@ -252,7 +252,7 @@ c0ff0276e6	sprache
 8dd1151e88	aufbau
 f211015484	krieg
 637d3776d4	krieg
-3f9fc2c880	tradition
+87db749110	tradition
 6ff66fc4fe	tradition
 1ce1a23e94	tradition
 cc73cff4b8	tradition
@@ -265,7 +265,7 @@ d51f79271b
 db7ae2ea74	ort
 77e79c2755	ort
 52d00616ec	ort
-1589395887	text
+514c535a99	text
 8089a35db7	sprache
 70c5e48052	krieg
 a30e94ed09	hist

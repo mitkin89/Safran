@@ -52,7 +52,7 @@ Unter Jehoram, Amazjas Urgroßvater, war Edom abgefallen (8,20–22). Jetzt gewi
 - *Warum gerade Edom?* Durch Edom führen der Weg zum Roten Meer und die Handelsstraße nach Arabien. In der Nähe lagen Kupferminen. Bis Eilat kam Amazja nicht. Das gelang erst seinem Sohn (V. 22; Alex Israel, Olam ha-Tanach).
 - *Wo lag das Salztal?* „Im Salztal“, *be-ge melach* (בְּגֵיא־מֶלַח): Es war schon zu Davids Zeit ein Schlachtfeld (2 Sam 8,13). Daʿat Mikra sucht es in der nördlichen Arawa, der Senke südlich vom Toten Meer, McKenzie ebenso. Rabbiner Jaakow Medan (bei Alex Israel) denkt an die Gegend von Beerscheba.
 - *Was war Sela?* *Ha-sela* (הַסֶּלַע) heißt einfach „der Fels“, gemeint ist eine Festung auf einem Felsen.
-  - Petra: So dachte man lange. Auch „Petra“ heißt auf Griechisch „Fels“, und die Septuaginta übersetzt hier so. Eusebius setzt die Orte gleich (bei Daʿat Mikra). Dort hat aber vor dem 7. Jh. v. niemand gewohnt, soweit man weiß (McKenzie).
+  - Petra: So dachte man lange. Auch „Petra“ (πέτρα) heißt auf Griechisch „Fels“, und die Septuaginta übersetzt hier so (τὴν πέτραν). Eusebius setzt die Orte gleich (bei Daʿat Mikra). Dort hat aber vor dem 7. Jh. v. niemand gewohnt, soweit man weiß (McKenzie).
   - Es-Sela: So die meisten heutigen Forscher (Cogan/Tadmor, Olam ha-Tanach, McKenzie). Der steile Felsen liegt weiter im Norden Edoms, acht Kilometer südwestlich von Tafila. Ringsum fallen Schluchten ab, und nur eine versteckte Treppe führt hinauf (Alex Israel). Der alte Name ist geblieben.
   - An der Grenze Jehudas: So Medan (bei Alex Israel). Er denkt an das Sela aus Ri 1,36 beim Aufstieg der Skorpione. Dann hätte Edom sich in den Süden Jehudas ausgebreitet, und Amazja hätte eigenes Land zurückgeholt. Auch Daʿat Mikra hält diese Stelle für möglich.
 - *Warum ein neuer Name?* *Jokteʾel* (יָקְתְאֵל) heißt auch eine Stadt im Hügelland von Jehuda (Jos 15,38). Vielleicht siedelte man Leute von dort in der Festung an (Olam ha-Tanach). Der König wird seinen Grund gehabt haben, meint Ibn Kaspi (bei Daʿat Mikra) nur trocken.
@@ -193,7 +193,7 @@ Der Vers erklärt, was sonst unverständlich wäre: Warum hilft Gott einem Köni
   - Nur noch Wehrlose: So Cogan/Tadmor. Es gab niemanden mehr außer Eingesperrten und Verlassenen. Ähnlich versteht es die Septuaginta.
   - Ein Zitat: Dieselben Worte stehen in Mosches Lied. Gott erbarmt sich, wenn er sieht, dass alle Kraft geschwunden ist, *we-efes azur we-asuw* (וְאֶפֶס עָצוּר וְעָזוּב, Dtn 32,36; Alex Israel, Daʿat Mikra). Israels Rettung ist also in der Tora vorausgesagt.
 - *„Bitter“ oder „widerspenstig“?* Das Wort *more* (מֹרֶה) ist ungewöhnlich.
-  - „Bitter“: So Septuaginta, Peschitta, Cogan/Tadmor und Alter.
+  - „Bitter“ (πικράν): So Septuaginta, Peschitta, Cogan/Tadmor und Alter.
   - „Widerspenstig“: So Ralbag. Gott half, obwohl Israel sich gegen ihn auflehnte.
   - Beides zugleich: So McKenzie. Das Leid ist bitter, und es kommt vom Aufbegehren. Schon Samuel David Luzzatto (bei Daʿat Mikra) hielt die beiden Wörter für verwandt. Wer nicht hört, bereitet Kummer.
 
@@ -203,18 +203,18 @@ Der Vers erklärt, was sonst unverständlich wäre: Warum hilft Gott einem Köni
 - *Wozu dann diese guten Jahre?*
   - Ein Vorschuss: So Leibtag. Gott gibt zuerst und hofft auf Dank. Als der Dank ausblieb, schickte er Amos und Hoschea.
   - Eine Prüfung: So Daʿat Mikra. Auch Reichtum prüft den Menschen. Israel bestand sie nicht.
-- *Was heißt „auslöschen“ ursprünglich?* *Macha* (מָחָה) bedeutet „abwischen“. In Ägypten wusch man alte Papyrusrollen ab, um sie neu zu beschreiben (Cogan/Tadmor). Die Septuaginta sagt hier statt „Name“ „Same“, also: Israels Nachkommen.
+- *Was heißt „auslöschen“ ursprünglich?* *Macha* (מָחָה) bedeutet „abwischen“. In Ägypten wusch man alte Papyrusrollen ab, um sie neu zu beschreiben (Cogan/Tadmor). Die Septuaginta sagt hier statt „Name“ „Same“ (σπέρμα), also: Israels Nachkommen.
 
 **28 Was sonst noch von Jerowam zu sagen ist, alles, was er tat, und seine Kraft, wie er kämpfte und wie er Damaskus und Hamat an Jehuda in Israel zurückbrachte, das steht im Buch der Geschichte der Könige Israels.**
 - *Was soll „an Jehuda in Israel“ heißen?* *Li-Jehuda be-Jisrael* (לִיהוּדָה בְּיִשְׂרָאֵל) ist rätselhaft. Jerowam regierte ja nicht über Jehuda.
   - Es war einmal Davids Land: So Radak und Daʿat Mikra. David aus dem Stamm Jehuda hatte Damaskus besetzt, und Schlomo baute bei Hamat (2 Sam 8,6; 2 Chr 8,3–4). Rechtlich gehörten die Gebiete seinem Haus. Nun kommen sie „in Israel“ zurück, also unter der Macht des Nordens.
   - Beide Reiche kämpften gemeinsam: So Helfgot, Olam ha-Tanach und die Historiker Jawetz (bei Daʿat Mikra) und Haran (bei Alex Israel). Auch Daʿat Mikra rechnet mit einer solchen Zusammenarbeit. Dafür spricht, dass die Stämme östlich des Jordan „in den Tagen Jotams, des Königs von Jehuda, und Jerowams, des Königs von Israel“ gezählt wurden (1 Chr 5,17). Sicher ist es nicht.
   - Jehuda gehorchte dem Norden: So Malbim (bei Daʿat Mikra). Nach Amazjas Niederlage war es eine Zeit lang abhängig.
-  - „An Israel“: So liest die Peschitta. Jehuda kommt dort gar nicht vor. Alter und Cogan/Tadmor halten das für das Einfachste. Die Septuaginta und das Targum haben aber „Jehuda“ wie unser Text.
+  - „An Israel“: So liest die Peschitta. Jehuda kommt dort gar nicht vor. Alter und Cogan/Tadmor halten das für das Einfachste. Die Septuaginta und das Targum haben aber „Jehuda“ (τῷ Ἰούδᾳ) wie unser Text.
 - *Hat Jerowam Damaskus wirklich erobert?* Wie weit seine Macht dort ging, ist offen. Vielleicht setzte er einen Statthalter ein wie einst David, vielleicht zahlte Damaskus nur Abgaben (Olam ha-Tanach). Alter hält den Satz für übertrieben. Cogan/Tadmor meinen, Assyrien müsse still zugestimmt haben, weil auch ihm ein schwaches Damaskus recht war.
 
 **29 Jerowam legt sich zu seinen Vätern, zu den Königen Israels. Secharja, sein Sohn, wird König an seiner Stelle.**
 Noch einmal folgt im Norden ruhig ein Sohn auf den Vater. Danach gelingt das nur noch Menachem (15,22), sonst entscheidet der Mord.
-- *Ein Durcheinander in der Septuaginta:* Dort heißt es im Codex Vaticanus, nach Jerowam sei „Asarja, der Sohn Amazjas“ König geworden. Das passt nicht, denn Asarja regierte in Jerusalem. McKenzie erklärt es: Ein Schreiber ist in den nächsten Vers gerutscht (15,1).
+- *Ein Durcheinander in der Septuaginta:* Dort heißt es im Codex Vaticanus, nach Jerowam sei „Asarja, der Sohn Amazjas“ (Ἀζαρίας υἱὸς Ἀμεσσίου) König geworden. Das passt nicht, denn Asarja regierte in Jerusalem. McKenzie erklärt es: Ein Schreiber ist in den nächsten Vers gerutscht (15,1).
 - *Warum fehlt Amos in diesem Buch?* Unter Jerowam trat er auf, und das Königebuch nennt ihn mit keinem Wort. Cogan/Tadmor finden das merkwürdig. Amos selbst zeigt, was hinter dem Glanz war: Betten aus Elfenbein, Wein aus Schalen und niemand, dem das Unglück des Volkes wehtat (Am 6,4–6). Die Reichen verkauften Arme „für ein Paar Schuhe“ (Am 2,6). Das Königebuch achtet vor allem auf den Götzendienst. Amos zeigt das Unrecht zwischen den Menschen (Alex Israel).
 - *Warum treten gerade jetzt Propheten auf, deren Reden aufgeschrieben wurden?* Elijahu lebte in Dürre und Krieg, und seine Sorge war der Baal. Unter Jerowam und Usija war Frieden, und nun sah man, wer von ihm etwas hatte und wer nicht (Helfgot). Zur selben Zeit oder kurz danach sprachen Hoschea, Jeschajahu, Amos und Micha (Pessachim 87a). So viele Stimmen auf einmal sind ein Alarm (Alex Israel).

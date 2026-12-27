@@ -2,13 +2,24 @@
 
 **Für Anfänger**
 
-- **„Jetzt wirst du sehen“** (atta tir'e, עַתָּה תִרְאֶה): Das „jetzt“ antwortet auf Mosches Vorwurf: „Du hast nicht gerettet.“ Mit Ajin heißt *atta* „jetzt“, mit Alef „du“. Der samaritanische Text hat hier „*du*“ (אתה).
+- **„Jetzt wirst du sehen“** (atta tir'e, עַתָּה תִרְאֶה): Das „jetzt“ antwortet auf Mosches Vorwurf: „Du hast nicht gerettet.“ Mit Ajin heißt *atta* „jetzt“, mit Alef „du“. Beide werden verwechselt (siehe unten).
 - **„Er wird sie vertreiben“** (jegarschem, יְגָרְשֵׁם): Piel von גרשׁ. Es steigert „er wird sie wegschicken“ (jeschallechem, יְשַׁלְּחֵם). In 12,39 geschieht genau das: Mit demselben Verb heißt es, dass sie „vertrieben wurden“.
 
 **Für Fortgeschrittene**
 
-- **Wessen starke Hand?** (be-jad chasaka, בְיָד חֲזָקָה) Die Worte stehen zweimal, ein Fürwort fehlt. Erste Deutung: *Gottes* Hand zwingt Pharao. So HALOT und Sarna. Zweite Deutung: *Pharaos* Hand, mit der er Jisrael gewaltsam hinausdrängt. Cassuto teilt auf: zuerst Gottes Hand, dann Pharaos. Raschi zur Stelle erklärt ähnlich: „wegen *meiner* starken Hand“, und dann treibt er sie *gegen ihren Willen* hinaus. **Davon hängt ab, ob der Vers Gottes Macht zweimal nennt oder zeigt, wie der Zwang von Gott auf Pharao und von Pharao auf Jisrael übergeht.**
-- **Übersetzungen:** „*Durch* starke Hand“: Zunz-Bibel, Hirsch, Goldschmidt. „*Mit* starker Hand“: Mendelssohn, Philippson. „*Unter* starker Hand“: Buber-Rosenzweig. Septuaginta und Peschitta sagen beim zweiten Mal „mit erhobenem Arm“.
+- **Wessen starke Hand?** (be-jad chasaka, בְיָד חֲזָקָה) Die Worte stehen zweimal, ein Fürwort fehlt. Erste Deutung: *Gottes* Hand zwingt Pharao. So HALOT und Sarna. Zweite Deutung: *Pharaos* Hand, mit der er Jisrael gewaltsam hinausdrängt. So Raschbam, und Propp stimmt ihm zu: In 12,33 drängen die Ägypter das Volk mit derselben Wurzel „stark sein“. Cassuto teilt auf: zuerst Gottes Hand, dann Pharaos. Raschi zur Stelle erklärt ähnlich: „wegen *meiner* starken Hand“, und dann treibt er sie *gegen ihren Willen* hinaus. **Davon hängt ab, ob der Vers Gottes Macht zweimal nennt oder zeigt, wie der Zwang von Gott auf Pharao und von Pharao auf Jisrael übergeht.**
+- **Übersetzungen:** „*Durch* starke Hand“: Hirsch, Alter, Propp. „*Unter* starker Hand“: Buber-Rosenzweig. „*Wegen* einer größeren Macht“, also durch Gottes Zwang: NJPS.
+
+**Für Profis**
+
+- **„Jetzt“ oder „du“?**
+  - *Lesarten:* „*Jetzt* wirst du sehen“ (עתה) haben der hebräische Text, die Septuaginta (ἤδη) und die Peschitta. „*Du* wirst sehen“ (אתה) hat der Samaritaner.
+  - *Wie kam es dazu?* Ein Hörfehler: Alef und Ajin klangen damals für viele fast gleich. Propp verweist auf Rollen aus Qumran, in denen die beiden oft vertauscht sind.
+  - *Urteil:* Propp übersetzt „jetzt“.
+- **Zweimal „starke Hand“?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner wiederholen „mit starker Hand“. Die Septuaginta sagt beim zweiten Mal „mit erhobenem Arm“ (ἐν βραχίονι ὑψηλῷ), ebenso die Peschitta.
+  - *Wie kam es dazu?* Hand und Arm stehen auch sonst nebeneinander, etwa in Deuteronomium 4,34. Entweder hat jemand diese feste Formel eingesetzt, oder sie stand hier von Anfang an.
+  - *Urteil:* Offen. Propp hält „Arm“ für gut möglich, folgt aber dem hebräischen Text, weil keine hebräische Handschrift es bezeugt.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -22,7 +33,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 - **Selbstvorstellung oder Zusage?** Mosche kennt den Namen seit 3,15. Der Satz stellt also niemanden vor. Raschi zur Stelle hört eine Bürgschaft: Ich bin der, der sein Wort hält. Cassuto vergleicht Inschriften, in denen Könige so beginnen: „Ich bin …“ Auch ihren Namen kannte jeder.
 - **Von „Gott“ zu „der EWIGE“:** Der Erzähler sagt *elohim*, die Rede nennt den Namen. So tritt der Name stärker hervor. Der samaritanische Text hat schon am Anfang „der EWIGE sprach“.
-- **Übersetzungen:** Als eigener Satz: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („ICH bins“). Als Anfang des nächsten Satzes, „Ich der Ewige, ich erschien …“: Mendelssohn.
+- **Übersetzungen:** Als eigener Satz: Buber-Rosenzweig („ICH bins“), Alter, Propp, NJPS. Hirsch zieht ihn zu Vers 3: Gott war der EWIGE „*auch da*“, als er den Vätern nur als der „allgenügende Gott“ sichtbar wurde.
 
 Schlagworte: Gottesname
 
@@ -37,10 +48,17 @@ Schlagworte: Gottesname
 
 - **Der Satzbau:** Wörtlich steht da: „Und mein Name, der EWIGE, *ich* war ihnen nicht bekannt.“ „Mein Name“ ist nicht das Subjekt, denn das Verb steht in der ersten Person (nodati, נוֹדַעְתִּי, Nifal von „kennen“). Er sagt, *in welcher Hinsicht* Gott unbekannt war: „was meinen Namen betrifft“ (Joüon S. 428). Oder das *be-* von vorhin gilt weiter: „*als* El Schaddai …, *als* der EWIGE nicht“. So Ibn Esra.
 - **Das Problem:** In Genesis 15,7 sagt Gott zu Awram: „Ich bin der EWIGE.“ Das Wort selbst kannten die Väter also. Raschi zur Stelle achtet auf die Form: Es heißt nicht „ich habe *nicht mitgeteilt*“ (lo hodati), sondern „ich *wurde nicht erkannt*“. Die Väter bekamen Zusagen, erlebten aber deren Erfüllung nicht. Ähnlich Raschbam, Cassuto und Sarna: „Den Namen kennen“ heißt erfahren, wofür er steht. In Ezechiel 20,9 macht sich Gott mit demselben Verb durch den Auszug bekannt. **Davon hängt ab, ob den Vätern ein Wort fehlte oder eine Erfahrung.**
-- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich „bei“, „in“ oder mit meinem Namen: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. Mein *Wesen* wurde nicht erkannt: Mendelssohn, Hirsch. Ich habe den Namen *nicht mitgeteilt*: Targum Onkelos, Septuaginta, Peschitta.
-- **Übersetzungen zu „Schaddai“** (שַׁדָּי): „Allmächtig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Allgenügend“, nach *daj*, „genug“: Hirsch. „Gewaltig“: Buber-Rosenzweig.
+- **Übersetzungen:** *Ich* wurde nicht bekannt, nämlich mit oder nach meinem Namen: Buber-Rosenzweig, Alter. „*Ich*, mein Name“: Propp. Er lässt beides nebeneinander, denn der Name ist fast Gott selbst. Mein *Wesen* wurde nicht erkannt: Hirsch („der, den mein Name bedeutet“). Ich habe mich oder den Namen *nicht bekannt gemacht*: Targum Onkelos, Septuaginta (οὐκ ἐδήλωσα), Peschitta, NJPS.
+- **Übersetzungen zu „Schaddai“** (שַׁדָּי): „Allgenügend“, nach *daj*, „genug“: Hirsch. „Gewaltig“: Buber-Rosenzweig. Nur „ihr Gott“ (θεὸς ὢν αὐτῶν): Septuaginta. Als Name stehen gelassen: Alter, NJPS, Propp. Propp hält den Sinn des Namens für nicht mehr erkennbar. Er schreibt auch nicht „*als*“, sondern „*in* Gott Schaddai“: Die Väter sahen nur einen Teil von dem, was Gott ist.
 
-Schlagworte: Gottesname · Übersetzungsfrage
+**Für Profis**
+
+- **„Ich wurde nicht bekannt“ oder „ich habe nicht bekannt gemacht“?**
+  - *Lesarten:* Der hebräische Text hat „ich wurde nicht bekannt“ (*nodati*, נודעתי), ebenso der Samaritaner. „Ich habe *nicht bekannt gemacht*“ (οὐκ ἐδήλωσα) sagen die Septuaginta, die Peschitta und Targum Onkelos.
+  - *Wie kam es dazu?* Entweder haben die Übersetzer den schwierigen Satz vereinfacht. Oder sie lasen *hodati* (הודעתי). Der Unterschied ist ein Buchstabe, Nun oder He.
+  - *Urteil:* Propp zieht den hebräischen Text klar vor, weil er der schwierigere ist. **An dem einen Buchstaben hängt viel: Hat Gott den Namen verschwiegen, oder haben die Väter ihn nur nicht erfahren?**
+
+Schlagworte: Gottesname · Übersetzungsfrage · Textvarianten
 
 ## Exodus 6,4
 
@@ -51,7 +69,8 @@ Schlagworte: Gottesname · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Einen Bund *aufrichten*“** (hakimoti et beriti, הֲקִמֹתִי אֶת־בְּרִיתִי): Hifil von „aufstehen“ (קום). Der übliche Ausdruck für den Abschluss ist „einen Bund *schneiden*“. Cassuto unterscheidet: „Aufrichten“ heißt, einen bestehenden Bund *in Kraft halten*. Daʿat Mikra hört beides, Begründen und Bestätigen.
-- **„Und auch … und auch“** (we-gam, וְגַם): So beginnen die Verse 4 und 5. Zunz-Bibel und Philippson verbinden sie: „*sowohl* habe ich den Bund errichtet, *als auch* das Klagen gehört“. Sarna hört im *gam* eine Bekräftigung: „ja, gewiss“.
+- **„Und auch … und auch“** (we-gam, וְגַם): So beginnen die Verse 4 und 5. Propp verbindet sie: „*sowohl* habe ich den Bund aufgerichtet, *als auch* das Stöhnen gehört“. Sarna hört im *gam* eine Bekräftigung: „ja, gewiss“.
+- **Übersetzungen:** „*Geschlossen*“: Buber-Rosenzweig. „*Errichtet*“: Hirsch, Alter, NJPS. „*Stehen gemacht*“: Propp, ganz wörtlich. Er erklärt, dass das Wort beides umfasst: einen Bund begründen und ihn erfüllen.
 
 Schlagworte: Bund
 
@@ -64,8 +83,8 @@ Schlagworte: Bund
 
 **Für Fortgeschrittene**
 
-- **„Welche“ oder „wie“?** (ascher mizrajim maawidim otam, אֲשֶׁר מִצְרַיִם מַעֲבִדִים אֹתָם) *Ascher* kann sich auf die „Söhne Jisraels“ beziehen: „*welche* die Ägypter arbeiten lassen“. Es kann auch sagen, was Gott im Stöhnen hört: „*wie* die Ägypter sie knechten“. Das Fürwort *otam* am Ende passt zur ersten Lesung. Es nimmt die Söhne Jisraels wieder auf.
-- **Übersetzungen:** „*Welche*“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „*Wie*“: Mendelssohn, Goldschmidt.
+- **„Welche“ oder „wie“?** (ascher mizrajim maawidim otam, אֲשֶׁר מִצְרַיִם מַעֲבִדִים אֹתָם) *Ascher* kann sich auf die „Söhne Jisraels“ beziehen: „*welche* die Ägypter arbeiten lassen“. Es kann auch sagen, was Gott im Stöhnen hört: „*wie* die Ägypter sie knechten“. Oder es nennt den Grund: „*weil*“. Das Fürwort *otam* am Ende passt zur ersten Lesung. Es nimmt die Söhne Jisraels wieder auf.
+- **Übersetzungen:** „*Welche*“: Hirsch, Buber-Rosenzweig, Alter. „*Weil*“: Propp, NJPS. Propp hält „welche“ für möglich, aber für kein natürliches Hebräisch.
 
 Schlagworte: Satzbau
 
@@ -79,11 +98,22 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Auslösen“** (gaal, גאל): Ein Wort aus dem Familienrecht. Der nächste Verwandte löst einen Angehörigen aus, der in Knechtschaft geraten ist. Gott tritt also in die Rolle des Verwandten. Sarna hebt das hervor.
-- **„Darum“** (lachen, לָכֵן): Zieht die Folge aus dem Bund in Vers 5. Raschi zur Stelle hört einen Schwur: „aufgrund jenes Eides“. Die Septuaginta sagt „geh!“. Sie las wohl *lecha* (לכה).
+- **„Darum“** (lachen, לָכֵן): Zieht die Folge aus dem Bund in Vers 5. Raschi zur Stelle hört einen Schwur: „aufgrund jenes Eides“. Die Septuaginta hat ein anderes Wort (siehe unten).
 - **„Ich bin der EWIGE, *und so* führe ich heraus“:** Das „und“ macht aus dem Namen den Grund für alles, was folgt (Joüon S. 368, vgl. Waltke S. 534).
 - **„Mit großen Gerichten“** (bi-schfatim, בִּשְׁפָטִים): Von „richten“. Gemeint sind Strafen, die ein Urteil vollziehen.
 
-Schlagworte: Recht · Befreiung
+**Für Profis**
+
+- **„Darum“ oder „geh!“?**
+  - *Lesarten:* „Darum“ (לכן) hat der hebräische Text, ebenso der Samaritaner. Die Septuaginta sagt „geh!“ (βάδιζε).
+  - *Wie kam es dazu?* Der Übersetzer las wohl eine Form von „gehen“, etwa *lecha* (לכה). Die ersten beiden Buchstaben sind gleich.
+  - *Urteil:* Propp bleibt bei „darum“. „Darum sage …“ ist eine feste Einleitung, die auch in Numeri 25,12 und oft bei Ezechiel steht.
+- **„Strafgerichte“ oder „Gesetze“?**
+  - *Lesarten:* „Mit großen Strafgerichten“ (ובשפטים) haben der hebräische Text und eine Rolle aus Qumran (4QGen-Exodᵃ). Der Samaritaner hat das häufigere Wort *mischpatim* (ובמשפטים).
+  - *Wie kam es dazu?* Der Unterschied ist ein Mem. Ein seltenes Wort wurde durch ein bekanntes ersetzt.
+  - *Urteil:* Nach Propp trennt der hebräische Text genau: *Mischpatim* sind Gesetze, *schefatim* sind Strafen. Der Samaritaner verwischt den Unterschied.
+
+Schlagworte: Recht · Befreiung · Textvarianten
 
 ## Exodus 6,7
 
@@ -96,7 +126,7 @@ Schlagworte: Recht · Befreiung
 
 - **„Ich nehme euch“** (we-lakachti, וְלָקַחְתִּי): „Nehmen“ und „jemandem sein“ sagt man auch von der Heirat, etwa in Vers 20: „Amram nahm … sich zur Frau“. Sarna hört darum die Sprache der Ehe.
 - **„Der euch herausführt“** (ha-mozi, הַמּוֹצִיא): Partizip mit Artikel. Es nennt keine Zeit. Man kann „herausführen wird“ oder „herausgeführt hat“ verstehen. Das Erkennen kommt erst, wenn es geschehen ist.
-- **Übersetzungen:** „*Führt*“ oder „hervorzieht“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „*Geführt*“: Goldschmidt.
+- **Übersetzungen:** Der euch *führt*: Hirsch, Buber-Rosenzweig, Alter, Propp. Der euch *befreit hat*: NJPS.
 
 Schlagworte: Leitwort · Partizip
 
@@ -112,7 +142,14 @@ Schlagworte: Leitwort · Partizip
 - **Den Vätern versprochen, euch gegeben:** „Geben“ steht zweimal. Beim ersten Mal ist es der Inhalt des Schwurs an Awraham, Jizchak und Jaakow, beim zweiten die Tat an „euch“.
 - **Der Rahmen:** Die Botschaft an das Volk beginnt in Vers 6 mit „Ich bin der EWIGE“ und endet mit denselben Worten. Cassuto versteht sie am Ende als Bürgschaft.
 
-Schlagworte: Schwur · Rahmen
+**Für Profis**
+
+- **Hand erheben oder schwören?**
+  - *Lesarten:* „Ich habe meine Hand erhoben“ (נשאתי את ידי) haben der hebräische Text und der Samaritaner. In 4QGen-Exodᵃ steht dafür einfach „ich habe geschworen“ (נשבעתי).
+  - *Wie kam es dazu?* Der Schreiber ersetzte das Bild durch das, was es bedeutet. Das ist sonst eher Sache der Übersetzer: Auch die NJPS schreibt „geschworen“.
+  - *Urteil:* Propp nennt es eine unerwartete Umschreibung und bleibt beim hebräischen Text.
+
+Schlagworte: Schwur · Rahmen · Textvarianten
 
 ## Exodus 6,9
 
@@ -123,8 +160,15 @@ Schlagworte: Schwur · Rahmen
 **Für Fortgeschrittene**
 
 - **„Aus Kürze der *ruach*“** (mi-kozer ruach, מִקֹּצֶר רוּחַ): *Ruach* ist Atem, Wind und Geist. *Kozer*, „Kürze“, steht nur hier. Raschi zur Stelle versteht es körperlich: Wer bedrängt ist, atmet kurz. Cassuto denkt an die Stimmung: Verzagtheit. HALOT stellt den „langen Geist“ gegenüber, also Gelassenheit. Ähnlich wird in Numeri 21,4 dem Volk „die Seele kurz“, es verliert die Geduld. **Davon hängt ab, ob das Volk nicht hören *kann* oder nicht mehr hören *will*.**
-- **Übersetzungen:** „Kürze des Odems“: Mendelssohn. „Kleinmut“ oder „Unmut“: Zunz-Bibel, Philippson, Goldschmidt. „Kürze“ des *Geistes*: Hirsch, Buber-Rosenzweig.
-- **Ein längerer Text:** Im samaritanischen Text antwortet das Volk: „Lass ab von uns, wir wollen Mizrajim dienen.“ Diese Worte stehen im hebräischen Text erst in 14,12. Dort erinnert das Volk Mosche daran, dass es das schon in Mizrajim gesagt habe.
+- **Übersetzungen:** „Kürze“ des *Geistes*: Hirsch, Buber-Rosenzweig, Propp. Propp denkt an Verzweiflung, Ungeduld oder bloße Müdigkeit. „Kurzer *Atem*“: Alter, nach Raschi. Ihr Geist war *zerbrochen*: NJPS. Sarna erklärt: Ihr Wille war gelähmt.
+- **Ein längerer Text:** Im samaritanischen Text gibt das Volk eine Antwort (siehe unten).
+
+**Für Profis**
+
+- **Was antwortet das Volk?**
+  - *Lesarten:* Im hebräischen Text hört das Volk nicht, und mehr erfährt man nicht. Im Samaritaner spricht es: „Lass doch ab von uns, wir wollen Mizrajim dienen. Denn es ist besser für uns, Mizrajim zu dienen, als in der Wüste zu sterben.“ Die Septuaginta kennt den Satz nicht.
+  - *Wie kam es dazu?* Er stammt aus 14,12. Am Meer erinnert das Volk Mosche daran, dass es das schon in Mizrajim gesagt habe. Aber wo? Der Samaritaner trägt die Stelle hier nach.
+  - *Urteil:* Propp sieht darin eine Angleichung an 14,12, also einen Zusatz.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -156,7 +200,7 @@ Schlagworte: Befehlsform
 **Für Fortgeschrittene**
 
 - **„Unbeschnitten an Lippen“** (aral sefatajim, עֲרַל שְׂפָתָיִם): Gebaut wie „schwer von Mund“ in 4,10: ein Beiwort im Status constructus, und das Nomen sagt, woran es liegt. Was meint das Bild? Raschi: „Unbeschnitten“ heißt immer „verschlossen“. So ist in Jeremia 6,10 das *Ohr* unbeschnitten und kann nicht hören. Die Lippen geben die Worte also nicht frei. HALOT versteht: ungeübt im Reden. Alter hört mehr: Beschneidung macht fähig für Heiliges. Mosche hält seine Lippen für *untauglich*, Gottes Wort zu tragen. Er vergleicht die „unreinen Lippen“ in Jesaja 6,5. **Davon hängt ab, ob Mosche über seine Redekunst spricht oder über seine Würdigkeit.**
-- **Übersetzungen:** „Unbeschnitten“ oder „vorhautig“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Mendelssohn erklärt: „kann nicht gut sprechen“. „Ungefügig“: Hirsch. „Schwer im Reden“, wie in 4,10: Targum Onkelos, ähnlich die Peschitta.
+- **Übersetzungen:** „Unbeschnitten“ oder „vorhautig“: Buber-Rosenzweig, Alter, Propp. „Ungefügig“: Hirsch. *Gehemmt* im Reden: NJPS. „Schwer im Reden“, wie in 4,10: Targum Onkelos, ähnlich die Peschitta. „*Nicht rein* im Reden“ (οὐκ εἰμὶ καθαρὸς τῷ φθέγματι): Symmachus. Alter hält „gehemmt“ für falsch, weil dann die Würdigkeit verloren geht. Auch Propp denkt vor allem an sie: Diese Lippen lassen Gottes Wort nicht frei hindurch.
 - **„Und *ich* bin …“** (wa'ani, וַאֲנִי): Das „und“ hängt einen Umstand an: „wo ich doch …“. Der eigentliche Grund für Mosches Angst kommt erst hier, am Schluss. In Vers 30 steht er vorn.
 
 Schlagworte: Bild · Übersetzungsfrage
@@ -170,9 +214,16 @@ Schlagworte: Bild · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Er befahl sie an …“** (wajezawwem el, וַיְצַוֵּם אֶל): „Sie“ sind Mosche und Aharon. Was heißt aber „*zu* den Söhnen Jisraels und *zu* Pharao“? Man kann verstehen: Er schickte sie mit einem Auftrag *zu* ihnen. Oder: Er gab ihnen Befehle, die Jisrael und Pharao *betreffen*. Raschi zitiert daneben den Midrasch: Er gebot ihnen, das Volk geduldig zu führen und Pharao mit Achtung zu begegnen.
-- **Übersetzungen:** „Entbot sie an“ oder „zu“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „In bezug auf“: Hirsch. „Befehl an die Kinder Jisraels“, also zum Weitersagen: Mendelssohn.
+- **Übersetzungen:** „Entbot sie *zu*“: Buber-Rosenzweig. „*In bezug auf*“: Hirsch, Alter, NJPS. „Befahl sie *an* die Söhne Jisraels“: Propp. Er hält den Satz für verkürzt: Sie sollten Jisrael und Pharao Gottes Befehl *weitergeben*.
 
-Schlagworte: Präpositionen
+**Für Profis**
+
+- **Geht der Auftrag auch an Jisrael?**
+  - *Lesarten:* „Zu den Söhnen Jisraels und zu Pharao“ hat der hebräische Text, ebenso der Samaritaner. In der Septuaginta geht der Auftrag nur „zu Pharao“ (πρὸς Φαραώ).
+  - *Wie kam es dazu?* Das Auge sprang vom ersten „zu“ (אל) zum zweiten. Danach passte auch das Ende nicht mehr: Pharao kann das Volk nicht „herausführen“. Also schrieb der Übersetzer „entlassen“ (ἐξαποστεῖλαι).
+  - *Urteil:* Propp hält den kurzen Text für einen Schreibfehler, der wohl schon in der hebräischen Vorlage stand.
+
+Schlagworte: Präpositionen · Textvarianten
 
 ## Exodus 6,14
 
@@ -190,7 +241,7 @@ Schlagworte: Namen · Satzbau
 
 **Für Anfänger**
 
-- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Sarna vermutet, dass man solche Ehen missbilligte. Die Septuaginta sagt „der *Phönizierin*“, so hieß das Land zu ihrer Zeit.
+- **„Sohn der Kenaanit“** (ben ha-kenaanit, בֶּן־הַכְּנַעֲנִית): Eine Frau aus Kenaan. Nur bei Schaul wird die Mutter genannt. Sarna vermutet, dass man solche Ehen missbilligte. Die Septuaginta sagt „der *Phönizierin*“ (τῆς Φοινίσσης), so hieß das Land zu ihrer Zeit.
 
 **Für Fortgeschrittene**
 
@@ -208,7 +259,6 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **Warum Lewis Alter?** Lebensjahre stehen in der Liste nur bei Lewi, Kehat und Amram, also in der Linie zu Mosche und Aharon. So wird aus der Namensliste eine Zeitrechnung.
-- **Übersetzungen zu „nach ihrer Abstammung“:** Reihenfolge der Geburt oder der Geschlechter: Mendelssohn, Philippson, Hirsch, Goldschmidt. „*Mit* ihren Abkömmlingen“: Zunz-Bibel.
 
 Schlagworte: Zahlen
 
@@ -246,10 +296,20 @@ Schlagworte: Artikel
 
 **Für Fortgeschrittene**
 
-- **Eine später verbotene Ehe:** Levitikus 18,12 verbietet die Ehe mit der Schwester des Vaters. Septuaginta und Peschitta machen aus der Tante eine *Kusine*. Daʿat Mikra erklärt: Vor der Tora galt das Verbot noch nicht.
-- **Übersetzungen:** „Tante“ oder „Muhme“: Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso Targum Onkelos („Schwester seines Vaters“). „Base“: Mendelssohn, Zunz-Bibel, Philippson. Das Wort bezeichnete früher auch die Tante.
+- **Eine später verbotene Ehe:** Levitikus 18,12 verbietet die Ehe mit der Schwester des Vaters. Septuaginta und Peschitta machen aus der Tante eine *Kusine* (θυγατέρα τοῦ ἀδελφοῦ τοῦ πατρός). Targum Onkelos bleibt bei „Schwester seines Vaters“. Daʿat Mikra erklärt: Vor der Tora galt das Verbot noch nicht.
 - **Herkunft von „Jochewed“** (יוֹכֶבֶד): HALOT erklärt „der EWIGE ist Macht“, aus der Kurzform *Jo-* und der Wurzel כבד, „schwer, gewichtig sein“. Es wäre vielleicht der älteste Name mit dem Gottesnamen. Das ist für Vers 3 wichtig: Der Name war dann schon vor Mosche in Gebrauch.
-- **Mirjam:** Der samaritanische Text, die Septuaginta und die Peschitta fügen sie hinzu.
+- **Mirjam:** Mehrere alte Zeugen fügen sie hinzu (siehe unten).
+
+**Für Profis**
+
+- **Wo ist Mirjam?**
+  - *Lesarten:* Der hebräische Text nennt nur Aharon und Mosche. „Und Mirjam, ihre Schwester“ (ואת מרים אחותם, καὶ Μαριὰμ τὴν ἀδελφὴν αὐτῶν) fügen der Samaritaner und die Septuaginta hinzu, „und Mirjam“ die Peschitta.
+  - *Wie kam es dazu?* So steht es in Numeri 26,59. Wer die Stelle kannte, vermisste Mirjam hier.
+  - *Urteil:* Propp hält den kürzeren Text für ursprünglich. Alter erklärt das Fehlen: Die Liste interessiert sich nur für Söhne.
+- **Wie alt wurde Amram?**
+  - *Lesarten:* 137 Jahre hat der hebräische Text, 136 der Samaritaner, 132 die Septuaginta (ἑκατὸν τριάκοντα δύο).
+  - *Wie kam es dazu?* Sieben (שבע), sechs (שש) und zwei (שתים) beginnen alle mit Schin. Außerdem steht 137 schon in Vers 16 bei Lewi und konnte sich hier wiederholen.
+  - *Urteil:* Propp folgt dem Samaritaner und übersetzt „136“.
 
 Schlagworte: Namen · Textvarianten
 
@@ -302,7 +362,7 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **Zweimal „sich“** (lo, לוֹ): „Er nahm *sich* von den Töchtern Putiels, *sich* zur Frau.“ Hirsch bildet beide nach, die übrigen lassen eines weg.
+- **Zweimal „sich“** (lo, לוֹ): „Er nahm *sich* von den Töchtern Putiels, *sich* zur Frau.“ Hirsch und Propp bilden beide nach. Buber-Rosenzweig, Alter und die NJPS lassen eines weg.
 - **Herkunft von „Pinchas“ und „Putiel“** (פִּינְחָס; פּוּטִיאֵל): Pinchas ist ägyptisch, „der Nubier, der Dunkelhäutige“ (HALOT). Putiel verbindet ein ägyptisches „der, den … gegeben hat“ mit dem hebräischen *el*, „Gott“. Raschi zur Stelle deutet den Namen hebräisch und hört darin Jitro und Josef.
 - **„Häupter der Väter“** (rasche awot, רָאשֵׁי אֲבוֹת): Eine Abkürzung für „Häupter der *Vaterhäuser*“ aus Vers 14 (HALOT). Damit schließt sich der Rahmen um die Liste.
 
@@ -329,9 +389,16 @@ Schlagworte: Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Der Rahmen:** Der Vers beginnt mit „sie“ und endet mit „das ist Mosche und Aharon“ (hu, הוּא; Waltke S. 131). Mit Vers 26 zusammen stehen die Namen über Kreuz: Aharon und Mosche, Mosche und Aharon. Die Septuaginta behält wohl beide Male dieselbe Folge. Damit geht die Figur verloren.
+- **Der Rahmen:** Der Vers beginnt mit „sie“ und endet mit „das ist Mosche und Aharon“ (hu, הוּא; Waltke S. 131). Mit Vers 26 zusammen stehen die Namen über Kreuz: Aharon und Mosche, Mosche und Aharon. In der Septuaginta geht die Figur verloren (siehe unten).
 
-Schlagworte: Rahmen
+**Für Profis**
+
+- **Wer steht vorn?**
+  - *Lesarten:* Der hebräische Text wechselt: „Aharon und Mosche“ in Vers 26, „Mosche und Aharon“ in Vers 27. So hat es auch eine Rolle aus Qumran (4QpaleoExodᵐ). Die Septuaginta sagt beide Male „Aharon und Mosche“ (Ἀαρὼν καὶ Μωυσῆς). Die Peschitta stellt umgekehrt schon in Vers 26 Mosche voran.
+  - *Wie kam es dazu?* Beide Übersetzungen gleichen die zwei Verse aneinander an, nur in verschiedener Richtung.
+  - *Urteil:* Propp hält die Anordnung über Kreuz für ursprünglich.
+
+Schlagworte: Rahmen · Textvarianten
 
 ## Exodus 6,28
 
@@ -342,7 +409,7 @@ Schlagworte: Rahmen
 **Für Fortgeschrittene**
 
 - **Ein Satz ohne Ende?** „Es geschah am Tag, als der EWIGE redete …“ Was geschah? Raschi zur Stelle verbindet den Vers mit dem folgenden. Dann ist er ein Vordersatz, und Vers 29 setzt ihn fort: „… da redete er“. So nimmt der Text den Faden wieder auf, den die Liste unterbrochen hat.
-- **Übersetzungen:** Mit dem *nächsten* Vers verbunden: Mendelssohn, Philippson, Goldschmidt. Mit dem *vorigen* verbunden: Hirsch. Als eigener Satz: Buber-Rosenzweig.
+- **Übersetzungen:** Mit dem *nächsten* Vers verbunden: Alter, Propp, NJPS. Mit dem *vorigen* verbunden: Hirsch. Als eigener Satz: Buber-Rosenzweig.
 
 Schlagworte: Satzbau
 

@@ -19,14 +19,14 @@ Jetzt erfährt man, wozu die zwölf Männer aus 3,12 bereitstehen.
   - Weil ganz Israel an dem Wunder teilhatte: Die Zahl steht für das ganze Volk (Hattin, Shulman).
   - Damit niemand neidisch wird: So Ralbag. Wo alle dasselbe Recht haben, soll man keinen bevorzugen.
 - *Zwölf Steine kommen noch zweimal vor.* Mosche stellte am Sinai zwölf Steine neben den Altar, als Israel den Bund annahm (Ex 24,4). Elijahu baute auf dem Karmel aus zwölf Steinen einen Altar (1 Kön 18,31–32). Hattin vergleicht: Am Sinai stehen die Steine einzeln, denn aus Stämmen soll erst ein Volk werden. Elijahu fügt sie zusammen, denn zu seiner Zeit ist das Volk in zwei Reiche zerbrochen.
-- *Eine kürzere Fassung:* In der Septuaginta heißt es nur „aus der Mitte des Jordan“. Die Worte über die Füße der Priester (מִמַּצַּב רַגְלֵי הַכֹּהֲנִים) fehlen (Dozeman, Olam ha-Tanach). Dadurch unterscheiden sich diese Steine deutlicher von denen in V. 9.
+- *Eine kürzere Fassung:* In der Septuaginta heißt es nur „aus der Mitte des Jordan“ (ἐκ μέσου τοῦ Ἰορδάνου). Die Worte über die Füße der Priester (מִמַּצַּב רַגְלֵי הַכֹּהֲנִים) fehlen (Dozeman, Olam ha-Tanach). Dadurch unterscheiden sich diese Steine deutlicher von denen in V. 9.
 
 **4–5 Jehoschua ruft die zwölf Männer, die er bestimmt hat, und sagt: „Geht vor der Lade des Ewigen, eures Gottes, in die Mitte des Jordan! Jeder hebe einen Stein auf seine Schulter, nach der Zahl der Stämme Israels.“**
 Aus dem kurzen Befehl Gottes wird bei Jehoschua ein genaues Bild: ein Mann, ein Stein, eine Schulter.
 - *Waren die Männer nicht schon am anderen Ufer?*
   - Nein, sie warteten noch im Osten auf Jehoschuas Zeichen: So Daʿat Mikra mit Raschi. Auch Jehoschua gehörte zu den Letzten. Radak (bei Daʿat Mikra) nennt den Grund: Solange er noch nicht drüben war, fühlte sich das Volk sicherer.
   - Doch, und Jehoschua schickt sie noch einmal in das Flussbett zurück: So Olam ha-Tanach. Auch Daʿat Mikra führt diese Deutung an.
-- *„Angesehene Männer“:* So nennt die Septuaginta die zwölf (Dozeman). Im hebräischen Text erfährt man über sie nur, dass aus jedem Stamm einer kam.
+- *„Angesehene Männer“ (ἄνδρας τῶν ἐνδόξων):* So nennt die Septuaginta die zwölf (Dozeman). Im hebräischen Text erfährt man über sie nur, dass aus jedem Stamm einer kam.
 
 **6–7 „Das soll ein Zeichen in eurer Mitte sein. Wenn eure Kinder morgen fragen: ‚Was bedeuten euch diese Steine?‘, dann sagt ihnen: ‚Das Wasser des Jordan wurde abgeschnitten vor der Lade des Bundes des Ewigen. Als sie durch den Jordan zog, wurde das Wasser des Jordan abgeschnitten.‘ Diese Steine sollen den Israeliten für immer eine Erinnerung sein.“**
 Mit „morgen“ (מָחָר) ist nicht der nächste Tag gemeint. Es heißt „später einmal“ (Alter, Daʿat Mikra).
@@ -38,11 +38,11 @@ Mit „morgen“ (מָחָר) ist nicht der nächste Tag gemeint. Es heißt „s
 
 **8 Die Israeliten tun, was Jehoschua befohlen hat. Sie nehmen zwölf Steine aus dem Jordan, tragen sie hinüber zum Nachtlager und legen sie dort nieder.**
 Es waren nur zwölf Männer. Weil sie aber für alle handelten, heißt es: „die Israeliten“ (בְּנֵי יִשְׂרָאֵל; Daʿat Mikra, Olam ha-Tanach).
-- *Wer hat befohlen, Jehoschua oder Gott?* Der Vers sagt beides. Olam ha-Tanach erklärt: Niemand soll glauben, Jehoschua habe sich das ausgedacht. In der Septuaginta ist es gleich „der Ewige“, der befiehlt (Dozeman).
+- *Wer hat befohlen, Jehoschua oder Gott?* Der Vers sagt beides. Olam ha-Tanach erklärt: Niemand soll glauben, Jehoschua habe sich das ausgedacht. In der Septuaginta ist es gleich „der Ewige“ (κύριος), der befiehlt (Dozeman).
 
 **9 Zwölf Steine stellt Jehoschua auch mitten im Jordan auf, an der Stelle, wo die Füße der Priester gestanden haben. Sie sind dort bis heute.**
 Von diesen Steinen war bisher keine Rede.
-- *Sind es andere Steine als in V. 8?* Ja. Daʿat Mikra liest es daran ab, dass hier „zwölf Steine“ steht (אֲבָנִים) und nicht „*die* zwölf Steine“ (הָאֲבָנִים, so V. 20). Die Septuaginta schreibt ausdrücklich „andere“ (Dozeman, Olam ha-Tanach). Auch der Talmud zählt sie getrennt (Sota 35b).
+- *Sind es andere Steine als in V. 8?* Ja. Daʿat Mikra liest es daran ab, dass hier „zwölf Steine“ steht (אֲבָנִים) und nicht „*die* zwölf Steine“ (הָאֲבָנִים, so V. 20). Die Septuaginta schreibt ausdrücklich „andere“ (ἄλλους) (Dozeman, Olam ha-Tanach). Auch der Talmud zählt sie getrennt (Sota 35b).
 - *Hatte Gott das befohlen?* Davon steht nichts da. Radak nimmt an, dass Jehoschua auch dazu einen Auftrag hatte, der nur nicht erzählt wird (bei Daʿat Mikra und Hattin).
 - *Wozu ein Denkmal, das keiner sieht?*
   - Für die Menschen, die gerade hinübergingen: So Ralbag. Sie sollten sehen, dass das Wasser genau dort stehen blieb, wo die Priester standen.
@@ -70,7 +70,7 @@ Wörtlich heißt es „vor dem Volk“ (לִפְנֵי הָעָם). Man kann ver
 - *Wohin geht die Lade?* An ihren Platz ganz vorn. Schon beim Aufbruch ging sie voraus, um den Weg zu zeigen, denn eine Wolkensäule gab es nicht mehr. Nun ist es wieder so (Daʿat Mikra mit Jesaja di Trani).
 - *Und warum kommen die Priester dann in V. 15–17 noch einmal aus dem Fluss?* Weil V. 11 nur zusammenfasst. Ihr Weg aus dem Jordan ist so wichtig, dass er noch genau erzählt wird (Daʿat Mikra).
 - *Trug die Lade ihre Träger?* So erzählt es der Talmud (Sota 35a). Die Priester standen am Ostufer und traten dorthin zurück. Sogleich floss das Wasser, und sie waren von Israel getrennt. Da hob die Lade sie hoch und flog mit ihnen hinüber. Radak staunt: So ein Wunder hätte der Text doch erwähnt (bei Hattin). Hattin nimmt es als Bild. Menschen tragen Gottes Gegenwart in die Welt, das ist ihre Aufgabe. In Wahrheit ist es aber Gott, der sie trägt.
-- *Steine statt Priester:* In der Septuaginta gehen hier nicht die Priester vor dem Volk her, sondern die Steine (Dozeman).
+- *Steine statt Priester:* In der Septuaginta gehen hier nicht die Priester vor dem Volk her, sondern die Steine (οἱ λίθοι) (Dozeman).
 
 **12–13 Auch die Männer von Reuwen, Gad und dem halben Stamm Menasche ziehen gerüstet vor den Israeliten her, wie Mosche es ihnen gesagt hat. Etwa vierzigtausend zum Kampf Bereite gehen vor dem Ewigen hinüber in die Steppen von Jericho.**
 Ihr Land liegt im Osten, sie hätten nicht mehr hinübergehen müssen. Aber sie halten, was sie Mosche versprochen hatten (Num 32) und Jehoschua gegenüber bestätigten (1,16–18; Daʿat Mikra).
@@ -122,7 +122,7 @@ In V. 8 hatte man sie nur abgelegt. Jetzt bekommen sie ihre Ordnung, Stein auf S
 - *Was erzählt Josephus?* Bei ihm baut Jehoschua aus den zwölf Steinen im Lager bei Jericho einen Altar zur Erinnerung an das Zurückweichen des Flusses und opfert darauf (Altertümer 5,1,4). Im Buch Jehoschua steht von einem Altar in Gilgal nichts.
 - *Hätten sie nicht neben die Lade gehört, wie das Manna und Aharons Stab?* Ralbag nennt Unterschiede. Es waren zu viele und zu große Steine. Manna und Stab waren selbst wunderbar, an den Steinen war nichts Besonderes, sie erinnern nur. Außerdem sollte ein Abstand bleiben zwischen Mosches Wundern und denen eines anderen. In Gilgal, wo damals das Heiligtum stand, sah sie jeder, der zu den Festen kam.
 - *Verbietet die Tora nicht, Steinmale aufzustellen?* Verboten ist die *mazewa* (מַצֵּבָה), das Steinmal für den Gottesdienst (Lev 26,1; Dtn 16,22).
-  - Der Text vermeidet das Wort: Er spricht nur von „Steinen“ (אֲבָנִים; Olam ha-Tanach, Dozeman). In Ex 24,4 haben auch die Samaritaner und die Septuaginta „Steine“, wo unser Text *mazewa* (מַצֵּבָה) schreibt (Olam ha-Tanach).
+  - Der Text vermeidet das Wort: Er spricht nur von „Steinen“ (אֲבָנִים; Olam ha-Tanach, Dozeman). In Ex 24,4 haben auch die Samaritaner und die Septuaginta „Steine“ (λίθους), wo unser Text *mazewa* (מַצֵּבָה) schreibt (Olam ha-Tanach).
   - Hier wird nicht geopfert: So Shulman. Die Steine sollen nur erinnern.
   - Aufgestellte Steine waren im Land seit langem üblich: In Geser steht bis heute eine ganze Reihe hoher Steine aus der Bronzezeit (Olam ha-Tanach).
 - *Standen in Gilgal schon früher heilige Steine?* Alter vermutet es. Der Name Gilgal (גִּלְגָּל) bedeutet „Kreis“, also standen die Steine wohl im Kreis. Der Ort war später ein wichtiges Heiligtum und könnte vor Israel ein heidnisches gewesen sein. Dann wären die Steine zuerst Kultsteine gewesen, und die Erzählung hätte ihnen einen neuen Sinn gegeben, der zum Glauben an den einen Gott passt.

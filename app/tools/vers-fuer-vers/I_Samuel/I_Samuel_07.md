@@ -36,7 +36,7 @@ Der Satz gehört noch zu Kapitel 6 und beendet die Reise der Lade (Leibtag, Olam
   - Eine Stadt mit Aufgabe: Nach der Tosefta (Makkot 2,2) war Kirjat-Jearim schon in Jehoschuas Tagen vorläufig Asylstadt, bis Sichem erobert war. In eine Asylstadt konnte fliehen, wer ohne Absicht einen Menschen getötet hatte.
 - *Wo lag das?* Beim heutigen Abu Gosch, etwa fünfzehn Kilometer westlich von Jerusalem (Olam ha-Tanach, Daʿat Mikra). „Auf dem Hügel“, *ba-giwa* (בַּגִּבְעָה), meint die Höhe daneben. Sie heißt Deir el-Asar. Manche hören darin noch den Namen Elasar (Daʿat Mikra).
   - Wie hieß der Ort noch? Neben „Stadt Baals“ stehen in der Bibel *Baala* (בַּעֲלָה, Jos 15,9) und *Baale-Jehuda* (בַּעֲלֵי יְהוּדָה, 2 Sam 6,2). „Kirjat-Jearim“ nannten ihn wohl erst die Israeliten, nach den Wäldern der Umgebung (Olam ha-Tanach).
-  - Die Septuaginta liest: das Haus, „das auf dem Hügel ist“. In der beschädigten Qumran-Rolle 4Q51 sind an dieser Stelle noch zwei Buchstaben des Wortes „das“, *ascher* (אשר), erhalten. Sie hatte also wohl denselben Text. Am Sinn ändert das nichts, der Satz ist nur deutlicher.
+  - Die Septuaginta liest: das Haus, „das auf dem Hügel ist“ (τὸν ἐν τῷ βουνῷ). In der beschädigten Qumran-Rolle 4Q51 sind an dieser Stelle noch zwei Buchstaben des Wortes „das“, *ascher* (אשר), erhalten. Sie hatte also wohl denselben Text. Am Sinn ändert das nichts, der Satz ist nur deutlicher.
 - *Wer war Awinadaw?* Vermutlich ein angesehener Mann und ein Priester. Dafür sprechen die Namen: Elasar hieß auch ein Sohn Aharons, und in „Awinadaw“ klingen vielleicht zwei weitere Söhne an, Nadaw und Awihu. Josephus macht aus der Familie Leviten (alles bei Daʿat Mikra). Zwei weitere Söhne Awinadaws begleiten die Lade später nach Jerusalem (2 Sam 6,3).
 - *Was heißt „sie heiligten ihn“?* *Kiddeschu* (קִדְּשׁוּ) heißt: Sie sonderten ihn für diesen Dienst aus. Er sollte sich von allem Unreinen fernhalten, ähnlich wie Aharon und seine Söhne (Ex 29,1). Er hielt das Haus sauber und ließ keinen Unbefugten an die Lade (Daʿat Mikra, zum Teil mit Radak).
 - *Ging überhaupt jemand zu dieser Lade?* Nur wenige, vermutet Daʿat Mikra, und unter ihnen der junge David. Darauf könnte Ps 132,6 anspielen: „Wir fanden sie auf den Feldern von Jaar“, *bi-sde jaar* (בִּשְׂדֵי־יָעַר).
@@ -52,7 +52,7 @@ Hier beginnt etwas Neues. Nach der Niederlage und dem Verlust der Lade ändert s
   - Sie klagten: So der alte Wortforscher Menachem, den Raschi anführt, und Leibtag. In Mi 2,4 heißt „ein Klagelied klagen“ *naha nehi* (וְנָהָה נְהִי). Nach Menachem trauerten sie über ihre bösen Taten. Daʿat Mikra denkt an die Trauer um Schilo und um Gottes Nähe. Leibtag hört in dem Wort sogar das Weinen.
   - Sie wurden zu Gott hingezogen: So Raschis erste Erklärung. Daʿat Mikra stellt sie voran, und Alter übernimmt sie.
   - Sie versammelten sich: So das Targum. Alle kamen zusammen, um Gott zu dienen.
-  - Sie blickten zu Gott: So die Septuaginta.
+  - Sie blickten zu Gott (ἐπέβλεψεν): So die Septuaginta.
 - *Genügt es, wenn man trauert?* Nein, meint Leibtag. Ein Unglück rüttelt die Menschen wach, aber Kummer über eine verlorene Schlacht ist noch keine Umkehr. Es braucht jemanden, der die Stimmung aufgreift und etwas daraus macht. Das tut Schmuel, und zwar in drei Schritten: erst die Götter fort (V. 3–4), dann Fasten und Bekenntnis (V. 5–6), dann die Bitte um Rettung (V. 8–9).
 - *Woher kam der Wandel?* Raschi stellt sich vor, dass Schmuel schon in diesen Jahren von Stadt zu Stadt zog und die Leute ermahnte (bei Daʿat Mikra). Bazak sieht es ähnlich: Erzählt wird von den zwanzig Jahren nichts, aber man sieht, was Schmuel erreicht hat.
 
@@ -62,7 +62,7 @@ Im Hebräischen steht „mit eurem ganzen Herzen“, *be-chol lewawchem* (בְּ
 - *Ist das ein Handel: Umkehr gegen Sieg?* Leibtag verneint das. Schmuel nennt die Rettung erst ganz am Ende. Es geht ihm nicht darum, Gott als Helfer gegen die Philister zu gewinnen. Israel soll wieder Gottes Volk sein, und die Hilfe folgt daraus.
 - *Was war am Baal so verlockend?* Man diente ihm, um Regen und eine gute Ernte zu bekommen. Wie man lebte, spielte dabei keine Rolle. In der Tora hängt der Regen dagegen davon ab, wie Israel sich verhält (Dtn 11,13–17). Leibtag folgert: Wer nur betet, um etwas zu bekommen, behandelt auch den Gott Israels wie einen Baal. Darum gehören für ihn der Abschied von den Götzen und ein besseres Leben zusammen.
 - *Wer hat vor ihm schon so gesprochen?* „Schafft die fremden Götter fort“, *hasiru et elohe ha-nechar* (הָסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר), sagt auch Jehoschua in Sichem (Jos 24,23). Fast genauso redet Jaakow, ebenfalls bei Sichem (Gen 35,2). In den Tagen der Richter tat das Volk es, nachdem Gott ihm Vorwürfe gemacht hatte (Ri 10,16). Daʿat Mikra denkt dabei an Beutestücke der Feinde, an kleine Hausgötter oder an Götterzeichen auf Kleidern und Geräten.
-- *Wer waren die Aschtarot?* *Ha-aschtarot* (הָעַשְׁתָּרוֹת) ist eine Mehrzahl. Gemeint sind entweder viele Bilder der Göttin Astarte oder Göttinnen überhaupt (Alter, Daʿat Mikra; mehr zu Ri 2,13). Die Septuaginta schreibt hier „die Haine“ und denkt an heilige Bäume.
+- *Wer waren die Aschtarot?* *Ha-aschtarot* (הָעַשְׁתָּרוֹת) ist eine Mehrzahl. Gemeint sind entweder viele Bilder der Göttin Astarte oder Göttinnen überhaupt (Alter, Daʿat Mikra; mehr zu Ri 2,13). Die Septuaginta schreibt hier „die Haine“ (τὰ ἄλση) und denkt an heilige Bäume.
 - *Wie „richtet“ man sein Herz?* *Hachinu* (וְהָכִינוּ) kann heißen: Macht euer Herz bereit. So das Targum. Oder: Richtet es auf Gott aus, wie man etwas auf ein Ziel lenkt (beides bei Daʿat Mikra).
 
 **4 Da schaffen die Israeliten die Baalim und die Aschtarot fort und dienen dem Ewigen allein.**
@@ -92,7 +92,7 @@ Israel tut dreierlei: Es gießt Wasser aus, es fastet, und es bekennt seine Schu
   - Ein Zeichen der Reinigung: So Ralbag. Sie zeigen, dass sie sich von ihren Taten gewaschen haben.
   - Ein Bild für das Herz: Das Targum übersetzt, sie hätten ihr Herz ausgegossen wie Wasser. So redet auch Klgl 2,19: „Gieß dein Herz aus wie Wasser“, *schifchi cha-majim libbech* (שִׁפְכִי כַמַּיִם לִבֵּךְ).
   - Eine Gabe an Gott: Daʿat Mikra erinnert an David, der kostbares Wasser für Gott ausgießt (2 Sam 23,16), und an das Wasseropfer an Sukkot. Er zählt das Ausgießen zu den Bräuchen, die Schmuel selbst einführte. Bazak fragt ebenfalls nach dem Wasseropfer, warnt aber, dass Davids Tat einen eigenen Sinn hat.
-- *Wohin gossen sie es?* Auf die Erde (Daʿat Mikra). In der Septuaginta steht das ausdrücklich.
+- *Wohin gossen sie es?* Auf die Erde (Daʿat Mikra). In der Septuaginta steht das ausdrücklich (ἐπὶ τὴν γῆν).
 - *„Wir haben gesündigt“:* *Chatanu* (חָטָאנוּ) ist der Kern jedes Schuldbekenntnisses. So sprachen schon die Israeliten in der Wüste (Dtn 1,41) und zur Zeit der Richter (Ri 10,10), und so spricht später David (2 Sam 12,13; Daʿat Mikra).
 - *Was tut Schmuel, wenn er „richtet“?* Hier steht zum ersten Mal, dass er richtet, *wa-jischpot* (וַיִּשְׁפֹּט). Vielleicht hat man ihn erst in Mizpa zum Richter gemacht (Daʿat Mikra).
   - Er schlichtet Streit: So Raschi (bei Daʿat Mikra) und Ralbag. Zur Umkehr gehört auch, dass man das Unrecht untereinander in Ordnung bringt.
@@ -117,14 +117,14 @@ Das Volk ist zum Beten gekommen, und nun steht ihm ein Heer gegenüber.
 Wörtlich: „Sei nicht stumm von uns weg“, *al tacharesch mimmennu* (אַל־תַּחֲרֵשׁ מִמֶּנּוּ).
 - *Woran merkt man, dass das Volk sich verändert hat?* In 4,3 wollten sie die Lade ins Lager holen, damit sie rettet. Jetzt erwarten sie die Rettung von Gott selbst, *we-joschienu* (וְיֹשִׁעֵנוּ), und bitten um ein Gebet (Bazak, Daʿat Mikra).
 - *Warum „schreien“ und nicht „beten“?* Das Wort *mi-seok* (מִזְּעֹק) meint das Gebet eines Menschen in großer Not (Daʿat Mikra). So schreit Israel auch im Buch Schoftim immer wieder zu Gott (Ri 3,9; 10,10).
-- *„Unser“ oder „dein“ Gott?* Im hebräischen Text heißt es „unser Gott“, *Elohenu* (אֱלֹהֵינוּ). Die Septuaginta liest „dein Gott“. Dann klänge es so, als stehe nur Schmuel Gott nahe. In unserem Text spricht ein Volk, das sich wieder zu Gott zählt.
+- *„Unser“ oder „dein“ Gott?* Im hebräischen Text heißt es „unser Gott“, *Elohenu* (אֱלֹהֵינוּ). Die Septuaginta liest „dein Gott“ (θεόν σου). Dann klänge es so, als stehe nur Schmuel Gott nahe. In unserem Text spricht ein Volk, das sich wieder zu Gott zählt.
 
 **9 Schmuel nimmt ein Lamm, das noch Milch trinkt, und bringt es dem Ewigen ganz als Brandopfer dar. Er schreit zum Ewigen für Israel, und der Ewige antwortet ihm.**
 Schmuel tut, worum das Volk ihn gebeten hat. Er opfert und betet.
 - *Warum ein so junges Lamm?* *Tele chalaw* (טְלֵה חָלָב) heißt wörtlich „Milchlamm“. Ein solches Opfer kommt in der Bibel sonst nicht vor (Daʿat Mikra).
   - Ein Bild für Israel: So Daʿat Mikra als Möglichkeit. Das Volk wird mit einer Herde verglichen und Gottes Kinder genannt. Das kleine Tier soll Erbarmen wecken.
   - Ein Nachklang: Alter denkt an die säugenden Kühe, die die Lade zogen und geopfert wurden (6,7.14), und an Channa, die Schmuel stillte, bis er entwöhnt war (1,22–24).
-- *Was heißt „ganz“?* Beim *kalil* (כָּלִיל) wird alles verbrannt, und kein Mensch isst davon. Nach David Zwi Hoffmann, der Samson Raphael Hirsch folgt, sagt der Opfernde damit: Ich will mein ganzes Leben Gott widmen (bei Daʿat Mikra). Die Septuaginta liest statt dieses Wortes „mit dem ganzen Volk“. Dann opfert nicht Schmuel allein, sondern alle zusammen.
+- *Was heißt „ganz“?* Beim *kalil* (כָּלִיל) wird alles verbrannt, und kein Mensch isst davon. Nach David Zwi Hoffmann, der Samson Raphael Hirsch folgt, sagt der Opfernde damit: Ich will mein ganzes Leben Gott widmen (bei Daʿat Mikra). Die Septuaginta liest statt dieses Wortes „mit dem ganzen Volk“ (σὺν παντὶ τῷ λαῷ). Dann opfert nicht Schmuel allein, sondern alle zusammen.
 - *Durfte er das, ohne Priester und ohne Heiligtum?* Er war Levit und kein Priester. Schilo war zerstört, und die Lade stand in einem Privathaus.
   - Das war damals erlaubt: So Daʿat Mikra und Ralbag mit der rabbinischen Überlieferung. Seit dem Ende Schilos durfte man auf einem eigenen Altar opfern, und dafür brauchte man keinen Priester.
   - Vielleicht half ein Priester, oder es war eine Ausnahme für diese Stunde: Auch das erwägt Ralbag.
@@ -170,7 +170,7 @@ Schmuel setzt dem Sieg ein Denkmal und sagt gleich dazu, wem er zu verdanken ist
   - Ein Ort bei Mizpa: So Daʿat Mikra. Er hieß wohl nach einem Felsen.
   - Die Felszacken bei Michmas: *Schen ha-sela* (שֵׁן־הַסֶּלַע) heißen sie in 14,4. Den Vorschlag führt Olam ha-Tanach an. Die Philister flohen aber nach Westen, und Michmas liegt im Osten.
   - Der Felsen von Ras Karkar: Das erwägt Olam ha-Tanach. Dann stünde der Stein am Weg der Flucht (siehe zu V. 11).
-  - Jeschana: Septuaginta und Peschitta lesen einen Namen, der „die Alte“ bedeutet. Das passt zur Stadt *Jeschana* (יְשָׁנָה, 2 Chr 13,19). Sie liegt aber nördlich von Bet-El, weit weg von Mizpa (Daʿat Mikra).
+  - Jeschana: Septuaginta und Peschitta lesen einen Namen, der „die Alte“ (τῆς παλαιᾶς) bedeutet. Das passt zur Stadt *Jeschana* (יְשָׁנָה, 2 Chr 13,19). Sie liegt aber nördlich von Bet-El, weit weg von Mizpa (Daʿat Mikra).
 
 **13 Die Philister sind gedemütigt und kommen nicht mehr in das Gebiet Israels. Die Hand des Ewigen ist gegen die Philister, solange Schmuel lebt.**
 Der Vers fasst zusammen, wie im Buch Schoftim am Ende einer Rettung: „Sie wurden gebeugt“, *wa-jikkanu* (וַיִּכָּנְעוּ, vgl. Ri 3,30).
@@ -186,7 +186,7 @@ Der Vers fasst zusammen, wie im Buch Schoftim am Ende einer Rettung: „Sie wurd
   - Es geht um die Orte dazwischen: So versteht es Leibtag. Israel bekommt das Hügelland am Rand der Berge zurück, nicht die Küste.
   - Es geht um Dörfer, die zu diesen Städten gehörten: So Daʿat Mikra zu „ihrem Gebiet“, *gewulan* (גְּבוּלָן).
   - Es ist ein anderes Gat: Daʿat Mikra hält auch Gittajim für möglich, einen Ort weiter nördlich (2 Sam 4,3).
-  - Die Septuaginta hat andere Namen: „von Aschkelon bis Asow“. Den zweiten Ort kennt man nicht.
+  - Die Septuaginta hat andere Namen: „von Aschkelon bis Asow“ (ἀπὸ Ἀσκαλῶνος ἕως Αζοβ). Den zweiten Ort kennt man nicht.
 - *Was hat das mit der Umkehr zu tun?* Im Hebräischen ist es dasselbe Verb. Erst kehrt Israel zu Gott um, *schawim* (שָׁבִים, V. 3), dann kehren die Städte zu Israel zurück, *wa-taschowna* (וַתָּשֹׁבְנָה). Olam ha-Tanach vergleicht damit die Rückkehr der Lade: Beide Male schlägt Gott selbst die Philister, und sie müssen hergeben, was sie Israel genommen haben (6,21).
 - *Gehörten sie wirklich einmal Israel?* Ekron und Gat liegen im Gebiet, das Jehuda zugeteilt war. Nach Ri 1,18–19 nahm Jehuda dort Städte ein, konnte sich in der Ebene aber wegen der eisernen Wagen nicht halten (Daʿat Mikra).
 - *Was haben die Amoriter damit zu tun?* *Ha-Emori* (הָאֱמֹרִי) steht hier für die alten Bewohner des Landes, die noch da waren (Daʿat Mikra, Alter). Der Satz scheint nicht hierher zu gehören. Er erklärt aber die Lage:
@@ -205,7 +205,7 @@ So endet im Buch Schoftim oft die Geschichte eines Richters: „Er richtete Isra
 Die Verben zeigen, dass er es regelmäßig tat: „er ging“, *we-halach* (וְהָלַךְ), „er zog umher“, *we-sawaw* (וְסָבַב), „er richtete“, *we-schafat* (וְשָׁפַט; Olam ha-Tanach).
 - *Was ist daran neu?* Die Richter vor ihm blieben an ihrem Ort, und das Volk kam zu ihnen, wie zu Dewora unter der Palme (Ri 4,5). Schmuel geht selbst zu den Menschen (Daʿat Mikra, Leibtag). Er wollte ihnen keine Mühe machen, sagt Ralbag. In jeder Stadt trafen ihn die Leute aus der Umgebung. Zu einem Midrasch, der ihn deshalb mit Mosche vergleicht, siehe zu 3,10.
 - *Seine Söhne machten es anders:* Der Talmud lobt Schmuel, der alle Orte Israels aufsuchte und dort Recht sprach. Seine Söhne blieben zu Hause, damit ihre Schreiber und Gerichtsdiener mehr verdienten (Schabbat 55b–56a; bei Daʿat Mikra; mehr zu 8,3).
-- *Warum gerade diese drei Orte?* Alle drei waren dem Volk seit langem heilig: Bet-El seit den Vätern, Gilgal seit Jehoschua, Mizpa seit den Richtern (Daʿat Mikra, Olam ha-Tanach). Die Septuaginta übersetzt sogar „an allen diesen geheiligten Orten“. „Ort“, *makom* (מָקוֹם), kann im Hebräischen eine heilige Stätte meinen (Gen 12,6; Olam ha-Tanach, Daʿat Mikra).
+- *Warum gerade diese drei Orte?* Alle drei waren dem Volk seit langem heilig: Bet-El seit den Vätern, Gilgal seit Jehoschua, Mizpa seit den Richtern (Daʿat Mikra, Olam ha-Tanach). Die Septuaginta übersetzt sogar „an allen diesen geheiligten Orten“ (ἐν πᾶσι τοῖς ἡγιασμένοις τούτοις). „Ort“, *makom* (מָקוֹם), kann im Hebräischen eine heilige Stätte meinen (Gen 12,6; Olam ha-Tanach, Daʿat Mikra).
 - *War das nicht ein sehr kleiner Kreis?* Ja, nur rund dreißig Kilometer quer durch Binjamin und den Süden Efrajims, weit entfernt vom Gebiet aller Stämme (Alter, ähnlich Kitchen).
   - Er kam viel weiter herum: So Daʿat Mikra. Später reist er nach Betlehem (16,4), und seine Söhne richten in Beerscheba (8,2). Genannt werden hier nur die wichtigsten Orte.
   - Vielleicht sind andere Orte gleichen Namens gemeint: Daʿat Mikra stellt das zur Frage. Dann lägen Bet-El im Negev, Gilgal in Galiläa und Mizpa in Gilead, und Schmuel hätte jedes Jahr die Ränder des Landes besucht.

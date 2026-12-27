@@ -17,7 +17,7 @@ Geprüft werden die Jüngeren, die bei der Eroberung unter Jehoschua nicht dabei
 - *Was bedeutet „prüfen“?* *Lenassot* (לְנַסּוֹת) kann heißen: herausfinden, ob Israel seinem Glauben auch unter Bedrohung treu bleibt. So steht es in V. 4. Es kann auch heißen: üben, sich im Kämpfen erproben (beides bei Olam ha-Tanach).
 - *Muss man Krieg wirklich lernen?* Die Bibel spricht davon öfter wie von einem Unterrichtsfach. Hier steht *lelammedam milchama* (לְלַמְּדָם מִלְחָמָה), „sie Krieg zu lehren“. David lässt die Leute von Jehuda den Bogen „lehren“ (2 Sam 1,18), und das Hohelied kennt Männer, die „im Krieg geschult“ sind (Hld 3,8; Olam ha-Tanach).
 - *Nennt die Bibel noch andere Gründe, warum die Völker blieben?* Ja. In Ex 23,29–30 und Dtn 7,22 sollen sie nur langsam weichen, damit das Land nicht verödet und die wilden Tiere nicht überhandnehmen. In 2,3 sind sie eine Strafe (Sasson, Smith/Bloch-Smith). Mehr dazu zu 2,20–23.
-- *Wer ließ sie übrig, Gott oder Jehoschua?* Im hebräischen Text ist es Gott. Ein Teil der Septuaginta-Handschriften nennt Jehoschua. Vielleicht wollte man vermeiden, dass Gott selbst Israel in Versuchung führt (so eine Vermutung bei Smith/Bloch-Smith).
+- *Wer ließ sie übrig, Gott oder Jehoschua?* Im hebräischen Text ist es Gott. Ein Teil der Septuaginta-Handschriften nennt Jehoschua (Ἰησοῦς). Vielleicht wollte man vermeiden, dass Gott selbst Israel in Versuchung führt (so eine Vermutung bei Smith/Bloch-Smith).
 
 **3 Es sind die fünf Fürsten der Philister, alle Kanaaniter, die Sidonier und die Hiwiter im Libanongebirge, vom Berg Baal-Hermon bis dort, wo es nach Hamat geht.**
 Die Liste folgt dem Rand des Landes: von der Küste im Südwesten nach Norden bis nach Syrien. Was Israel wirklich besiedelte, war vor allem das felsige Bergland in der Mitte (Hattin). Ausführlicher steht dieses „übrige Land“ in Jos 13,2–6.
@@ -124,7 +124,7 @@ In einem einzigen Satz steht alles, was man für die Geschichte braucht. Vor all
 - *War Ehud Linkshänder oder behindert?* *Itter jad jemino* (אִטֵּר יַד־יְמִינוֹ) heißt wörtlich etwa „verschlossen an seiner rechten Hand“. Das verwandte Verb *tetar* (תֶּאְטַר) steht in Ps 69,16 für einen Brunnen, der seinen Mund schließt (Olam ha-Tanach, Sasson).
   - Ein Linkshänder: So Daʿat Mikra, Hattin und Smith/Bloch-Smith. Das Bild besagt, dass seine rechte Hand so ungeschickt war wie bei anderen die linke. Seine linke war dafür schnell und stark.
   - Ein Mann mit einer lahmen Hand: So einige Ausleger (bei Olam ha-Tanach und Shulman). Er hätte dann aus einem Nachteil einen Vorteil gemacht. Shulman überzeugt das nicht. Eine sichtbare Behinderung hätte Ehuds Plan auch gefährdet, denn jeder hätte auf die andere Hand geachtet (B. Lindars bei Smith/Bloch-Smith).
-  - Ein Elitesoldat: So Sasson. In 20,16 heißen siebenhundert ausgesuchte Schützen aus Binjamin genauso. Sasson hält sie nicht für geborene Linkshänder. Sie hatten gelernt, auch mit links zu kämpfen, wenn sie die rechte Hand nicht gebrauchen konnten. Die Septuaginta übersetzt sogar: „mit beiden Händen geschickt“.
+  - Ein Elitesoldat: So Sasson. In 20,16 heißen siebenhundert ausgesuchte Schützen aus Binjamin genauso. Sasson hält sie nicht für geborene Linkshänder. Sie hatten gelernt, auch mit links zu kämpfen, wenn sie die rechte Hand nicht gebrauchen konnten. Die Septuaginta übersetzt sogar: „mit beiden Händen geschickt“ (ἀμφοτεροδέξιον).
 - *Ein Linkshänder aus dem Stamm der rechten Hand?* *Binjamin* (בִּנְיָמִין) kann „Sohn der rechten Hand“ heißen (siehe zu Gen 35,18). Und hier steht der Stammesname in zwei Teilen, *ben ha-jemini* (בֶּן־הַיְמִינִי), gleich vor der gehemmten rechten Hand, *jemino* (יְמִינוֹ). Shulman hält das für einen beabsichtigten Witz. Er beobachtet auch, dass der Ausdruck in der ganzen Bibel nur Leute aus Binjamin meint, hier und in 20,16.
 - *Wer war Gera?* Ein Sohn oder Enkel Binjamins (Gen 46,21), nach dem eine große Familie hieß (Daʿat Mikra, Olam ha-Tanach). Auch Schimi, der David verfluchte, war ein „Sohn Geras“ aus Binjamin (2 Sam 19,17; Sasson).
 - *Was für eine Gabe war das?* *Mincha* (מִנְחָה) klingt freundlich, nach einem Geschenk. In Wahrheit war es eine Pflicht: Vieh und Ernte für den Unterdrücker (Daʿat Mikra). Unter David war es umgekehrt, da brachten die Moabiter Israel ihre *Mincha* (2 Sam 8,2). Das Wort bezeichnet auch eine Opfergabe, und nach Smith/Bloch-Smith klingt an, dass am Ende Eglon selbst geopfert wird.
@@ -136,7 +136,7 @@ Selten beschreibt die Bibel eine Waffe so genau. Jede Einzelheit wird gleich geb
 - *Wie lang ist ein Gomed?* *Gomed* (גֹּמֶד) kommt nur hier vor.
   - Eine Elle: So das Targum und Alter, also gut vierzig Zentimeter.
   - Eine kurze Elle: So Daʿat Mikra, der an dreißig bis vierzig Zentimeter denkt. Ähnlich Raschi, und Olam ha-Tanach stimmt ihm zu, weil es ja auf die Kürze ankommt.
-  - Eine Spanne: So die Septuaginta, so weit wie eine gespreizte Hand (Sasson).
+  - Eine Spanne (σπιθαμῆς): So die Septuaginta, so weit wie eine gespreizte Hand (Sasson).
 - *Warum an der rechten Hüfte?* Man zieht ein Schwert quer vor dem Körper. Ein Rechtshänder trägt es darum links. Dort hätten Wachen zuerst nachgesehen. Ehud greift mit der linken Hand nach rechts, und damit rechnet niemand (Daʿat Mikra, Hattin, Shulman).
 - *Fiel das unter der Kleidung nicht auf?* Er trug ein langes Obergewand, wie es sich für den Besuch bei einem Herrscher gehörte (Daʿat Mikra). Eine Dichtung aus Ugarit erzählt von einer Frau namens Pughat, die ebenso vorgeht. Sie versteckt einen Dolch unter ihrem Kleid und geht in das Lager des Mannes, der ihren Bruder getötet hat (Smith/Bloch-Smith).
 
@@ -144,7 +144,7 @@ Selten beschreibt die Bibel eine Waffe so genau. Jede Einzelheit wird gleich geb
 Die Bibel sagt selten, wie jemand aussieht. Wenn sie es tut, kommt es darauf an.
 - *Was heißt „bari“?* Im heutigen Hebräisch bedeutet *bari* (בָּרִיא) „gesund“.
   - Fett: So die meisten (Daʿat Mikra, Alter, Olam ha-Tanach). In der Bibel steht das Wort meist bei Tieren, etwa bei den wohlgenährten Kühen im Traum des Pharao, *u-wriot basar* (וּבְרִיאֹת בָּשָׂר, Gen 41,2).
-  - Stattlich: So Sasson. Er findet das Wort auch für schöne, gesunde Menschen, und die Septuaginta nennt Eglon „sehr gut aussehend“. So ein Mann braucht nicht dauernd Wachen um sich.
+  - Stattlich: So Sasson. Er findet das Wort auch für schöne, gesunde Menschen, und die Septuaginta nennt Eglon „sehr gut aussehend“ (ἀστεῖος σφόδρα). So ein Mann braucht nicht dauernd Wachen um sich.
 - *Was bedeutet der Name Eglon?* In *Eglon* (עֶגְלוֹן) hört man *egel* (עֵגֶל), „Kalb“. Alter und Olam ha-Tanach sehen darin Spott: Das gemästete Kalb wartet auf den Schlachter. Auch das Verb „er brachte dar“, *wa-jakrew* (וַיַּקְרֵב), gebraucht man sonst beim Opfer (Sasson, Smith/Bloch-Smith). Sasson mahnt zur Vorsicht. Tiernamen waren üblich. Kalew klingt nach „Hund“, und Dewora heißt „Biene“.
 - *Wo war Eglon gerade?* Darüber hängt viel, was danach kommt.
   - Östlich des Jordan: So Daʿat Mikra. Er hielt sich nahe am Fluss auf, in einer der Städte, die er Gad abgenommen hatte, etwa Schittim oder Bet-Haram.
@@ -164,7 +164,7 @@ Eglon entwaffnet sich selbst. Er schickt die einzigen Menschen fort, die ihn sch
   - Ein Steinbruch: So das Targum.
   - Behauene Steine, ähnlich denen, die Jehoschua in Gilgal aufgestellt hatte: Das erwägt Sasson. Vielleicht stellte man sich vor, dass Eglon Jehoschuas Steine zu seinem eigenen Siegesmal gemacht hatte. Dann läge darin Spott, denn die Steine erinnerten ja an Israels Zug durch den Jordan (Jos 4,20–24).
   - Ein Ort, an dem man Göttern begegnet: Sasson vergleicht Briefe aus Mari in Syrien (18. Jh. v.). Dort stellte man behauene Steine auf, opferte bei ihnen, und Untergebene schworen dort dem König Treue. Kommt Ehud gerade von einem solchen Platz, dann versteht man, warum Eglon eine Botschaft der Götter erwartet.
-- *Wer kehrt hier um?* Im Hebräischen steht nur „er“, *we-hu* (וְהוּא). Fast alle denken an Ehud. Die Septuaginta setzt Eglon ein: Der König war gerade von den Steinen zurückgekommen. Auch Sasson neigt dazu, lässt es aber offen.
+- *Wer kehrt hier um?* Im Hebräischen steht nur „er“, *we-hu* (וְהוּא). Fast alle denken an Ehud. Die Septuaginta setzt Eglon (Ἐγλώμ) ein: Der König war gerade von den Steinen zurückgekommen. Auch Sasson neigt dazu, lässt es aber offen.
 - *Warum kommt er ein zweites Mal?* Shulman vergleicht ihn mit einem Doppelagenten. Vor den anderen gehört er zur Abordnung Israels. Kaum sind sie fort, schleicht er zurück, als wolle er seine Leute verraten. So gewinnt er Eglons Vertrauen.
 - *Lügt Ehud?* Nicht ganz. *Dawar* (דְּבַר) heißt „Wort“, aber auch „Sache“. Er hat wirklich etwas Verborgenes, *seter* (סֵתֶר), für den König, nämlich das Schwert unter dem Gewand (Olam ha-Tanach, ähnlich Smith/Bloch-Smith).
 - *Wem gilt das „Still!“?* *Has* (הָס) klingt, wie es gemeint ist, etwa wie „Psst!“ (Alter). Der König will, dass Ehud wartet, bis sie allein sind (Daʿat Mikra). Nach Ralbag gilt es den Dienern. Sie verstehen, dass sie stören, und gehen.
@@ -204,7 +204,7 @@ Dieses Detail rettet Ehud das Leben. Von außen ist keine Waffe zu sehen und kau
 - *Was ist „parschedona“?* *Ha-parschedona* (הַפַּרְשְׁדֹנָה) steht nur hier.
   - Kot: So das Targum, Daʿat Mikra, Alter und Olam ha-Tanach. Man hört darin *peresch* (פֶּרֶשׁ), den Inhalt der Därme. Im Tod löst sich der Schließmuskel (Alter).
   - Die Eingeweide: Sasson hält das für möglich, weil bei Amasa dasselbe geschieht (2 Sam 20,10).
-  - Eine Öffnung: Ein ähnliches Wort aus Mesopotamien könnte „Loch, Fenster“ bedeuten. Dann ginge nicht der Unrat hinaus, sondern Ehud. Olam ha-Tanach nennt diese Deutung, hält sie aber für weniger wahrscheinlich. Schon ein Teil der Septuaginta dachte an einen Vorraum, durch den Ehud ging.
+  - Eine Öffnung: Ein ähnliches Wort aus Mesopotamien könnte „Loch, Fenster“ bedeuten. Dann ginge nicht der Unrat hinaus, sondern Ehud. Olam ha-Tanach nennt diese Deutung, hält sie aber für weniger wahrscheinlich. Schon ein Teil der Septuaginta dachte an einen Vorraum (προστάδα), durch den Ehud ging.
 - *Spielt der Vers mit dem Klang?* Das Fett, *ha-chelew* (הַחֵלֶב), die Klinge, *ha-lahaw* (הַלַּהַב), und das Schwert, *ha-cherew* (הַחֶרֶב), klingen fast gleich (Smith/Bloch-Smith). *Chelew* heißt sonst meist das Fett der Opfertiere (Sasson).
 - *Hat die Szene einen sexuellen Unterton?* Das wird vermutet, denn Ehud „kommt zu ihm“, *ba elaw* (בָּא אֵלָיו, V. 20), die beiden sind allein, und dann wird die Tür verriegelt. Alter hat es in einem früheren Buch vorsichtig erwogen, als Teil des Spotts über den König (bei Sasson).
   - Schwer zu entscheiden: So Smith/Bloch-Smith. Beweisen lasse es sich kaum, ausschließen auch nicht.
@@ -250,7 +250,7 @@ Ehud schreibt den Sieg Gott zu, noch bevor gekämpft wird. Von seiner eigenen Ta
 - *Was sind Furten?* *Maʿberot* (מַעְבְּרוֹת) sind flache Stellen, an denen man durch den Fluss waten kann. Auch später entscheidet sich an ihnen ein Kampf (12,5).
 - *„Verfolgt mich“?* *Ridfu acharai* (רִדְפוּ אַחֲרַי) heißt wörtlich genau das, und es klingt seltsam.
   - Eilt mir nach: So Daʿat Mikra. Das Verb kann auch „sich beeilen“ bedeuten.
-  - Steigt mir nach: So las die Septuaginta, die ein ähnliches Wort vor sich hatte. Alter schließt sich ihr an. Im selben Vers steht ja auch „sie stiegen hinab“, *wa-jeredu* (וַיֵּרְדוּ).
+  - Steigt mir nach (κατάβητε ὀπίσω μου): So las die Septuaginta, die ein ähnliches Wort vor sich hatte. Alter schließt sich ihr an. Im selben Vers steht ja auch „sie stiegen hinab“, *wa-jeredu* (וַיֵּרְדוּ).
 
 **29 Damals erschlagen sie von Moab etwa zehntausend Mann, lauter kräftige und tapfere Männer. Nicht einer entkommt.**
 Es waren die Moabiter, die sich bei Jericho niedergelassen hatten, und die Besatzung dort (Daʿat Mikra).
@@ -265,12 +265,12 @@ Moab verlor den Mut und zog sich offenbar hinter den Arnon in sein eigenes Land 
   - Weniger Friedensjahre: So Ralbag. Er rechnet die achtzehn Jahre unter Eglon mit ein. Es bleiben zweiundsechzig.
   - Zwei Retter: Das erwägt Shulman. Ein Midrasch nennt Ehud und Schamgar als Paar, so wie Dewora und Barak (Rut Rabba 1,1). Vielleicht stehen also zweimal vierzig Jahre für zwei Männer. Shulman nennt das selbst nur eine Vermutung, und auch Sasson hält es für möglich.
 - *Der Weg der „Hand“:* Fünfmal steht in Ehuds Geschichte das Wort *jad* (יַד). Es beginnt mit seiner gehemmten rechten Hand und der Hand, mit der Israel den Tribut schickt (V. 15). Dann stößt die linke Hand zu (V. 21). Danach ist Moab „in eurer Hand“, *be-jedchem* (בְּיֶדְכֶם, V. 28), und am Ende liegt es unter der Hand Israels (V. 30).
-- *Und wie endet Ehuds Leben?* Hier hört man davon nichts, erst 4,1 erwähnt seinen Tod. Die Septuaginta fügt an unserer Stelle hinzu: „Und Ehud richtete sie, bis er starb.“ Im hebräischen Text heißt er nirgends „Richter“, nur „Retter“, *moschia* (מוֹשִׁיעַ, V. 15).
+- *Und wie endet Ehuds Leben?* Hier hört man davon nichts, erst 4,1 erwähnt seinen Tod. Die Septuaginta fügt an unserer Stelle hinzu: „Und Ehud richtete (ἔκρινεν) sie, bis er starb.“ Im hebräischen Text heißt er nirgends „Richter“, nur „Retter“, *moschia* (מוֹשִׁיעַ, V. 15).
 
 **31 Nach ihm kommt Schamgar, der Sohn Anats. Er erschlägt die Philister, sechshundert Mann, mit einem Ochsenstachel. Auch er rettet Israel.**
 Ein einziger Vers, und jedes Wort wirft Fragen auf. Es fehlt fast alles: kein Abfall, kein Hilferuf, kein Stamm, keine Jahreszahl, kein Tod.
 - *Was ist ein Ochsenstachel?* Schamgar kämpft „mit dem Ochsenstachel“, *be-malmad ha-bakar* (בְּמַלְמַד הַבָּקָר). Das ist eine lange Stange mit einer Metallspitze. Damit trieb man die Rinder vor dem Pflug an (Daʿat Mikra). Auf einem ägyptischen Relief des 14. Jh. v. treibt ein kanaanäischer Hirte so seine Tiere (Olam ha-Tanach). In dem Wort steckt „lehren“, denn das Tier lernt damit gehorchen (Smith/Bloch-Smith). In V. 2 sollte Israel den Krieg „lernen“, *lelammedam* (לְלַמְּדָם), das ist dieselbe Wurzel.
-- *„Außer den Rindern“?* Ein Teil der griechischen Handschriften hat hier gar keine Waffe. Dort erschlägt Schamgar sechshundert Mann, „die Rinder nicht mitgezählt“ (Olam ha-Tanach, Sasson). Olam ha-Tanach denkt an ein anderes Wort in der hebräischen Vorlage: Statt *be-malmad* (בְּמַלְמַד), „mit dem Stachel“, stand dort eines, das „außer“ bedeutet und sich nur durch ein B statt M unterscheidet. Die beiden Buchstaben konnten leicht verwechselt werden, weil sie ähnlich aussehen oder ähnlich klingen.
+- *„Außer den Rindern“?* Ein Teil der griechischen Handschriften hat hier gar keine Waffe. Dort erschlägt Schamgar sechshundert Mann, „die Rinder nicht mitgezählt“ (ἐκτὸς μόσχων τῶν βοῶν) (Olam ha-Tanach, Sasson). Olam ha-Tanach denkt an ein anderes Wort in der hebräischen Vorlage: Statt *be-malmad* (בְּמַלְמַד), „mit dem Stachel“, stand dort eines, das „außer“ bedeutet und sich nur durch ein B statt M unterscheidet. Die beiden Buchstaben konnten leicht verwechselt werden, weil sie ähnlich aussehen oder ähnlich klingen.
 - *Sechshundert Mann, ganz allein?* So viele zählte eine übliche Truppe (18,11; Olam ha-Tanach).
   - Mit Helfern: So Daʿat Mikra. Er stellt sich vor, wie eine Bande gut bewaffneter Philister ein Dorf überfällt. Solche Überfälle endeten sonst mit Raub und Mord. Diesmal wehrten sich die Bauern unter Schamgar mit dem, was sie bei der Arbeit in der Hand hatten.
   - Allein: So wirkt es auf Sasson und Hattin. Bei Schimschon ist es ähnlich, der mit dem Kieferknochen eines Esels tausend Mann schlägt (15,15).

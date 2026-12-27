@@ -16,7 +16,14 @@
 - **Von „sie“ zu „ihr“:** Erst heißt es „sie sollen lagern“, dann „ihr sollt lagern“ (tachanu, תַחֲנוּ). Die Rede wendet sich nun direkt an das Volk.
 - **Herkunft der Ortsnamen:** *Pi* klingt nach „Mündung“. HALOT hält *Pi-Hachirot* (פִּי הַחִירֹת) in der Deutung „Mündung der Kanäle“ für eine nachträgliche Erklärung. Was der Name ägyptisch bedeutet, ist unbekannt. Raschi zur Stelle hört „frei“ darin: Hier wurden sie freie Menschen. *Migdol* (מִגְדֹּל) heißt „Turm, Festung“ und ist semitisch.
 
-Schlagworte: Ortsnamen
+**Für Profis**
+
+- **Ein Ortsname oder ein Gehöft?**
+  - *Lesarten:* Der hebräische Text nennt *Pi-Hachirot* (פי החירת). Die Septuaginta hat keinen Namen, sondern „gegenüber dem Gehöft“ (ἀπέναντι τῆς ἐπαύλεως).
+  - *Wie kam es dazu?* Propp sieht zwei Schritte. *Pi* (פי) fiel aus, weil das Wort davor auf fast dieselben Buchstaben endet: „vor“ (לפני). Und statt *Hachirot* wurde ein ähnliches Wort für „Hof“ gelesen, etwa חצרת. Vielleicht hat der Übersetzer den fremden Namen aber auch nur erraten.
+  - *Urteil:* Offen. Propp meint, erst der ägyptische Ortsname könnte die Frage klären, und den kennt man nicht sicher.
+
+Schlagworte: Ortsnamen · Textvarianten
 
 ## Exodus 14,3
 
@@ -28,9 +35,9 @@ Schlagworte: Ortsnamen
 **Für Fortgeschrittene**
 
 - **Verirrt oder eingeschlossen?** Raschi und Raschbam vergleichen „die Tiefen des Meeres“ (niwche jam) in Ijob 38,16. Sie verstehen: Das Volk ist eingeschlossen.
-- **Übersetzungen:** „Verirrt“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Gefangen“: Hirsch.
+- **Übersetzungen:** „Verirrt“: Buber-Rosenzweig, die NJPS. „*Verwirrt*“, also ratlos: Alter, Propp. Propp stützt sich auf Ester 3,15, wo die Stadt Schuschan ratlos ist. „Gefangen“: Hirsch.
 - **Wer versperrt?** (sagar, סָגַר) Das Subjekt „die Wüste“ kommt erst am Schluss. Man kann „die Wüste“ auch als Objekt hören. Dann schließt sie ein anderer zu.
-- **Übersetzungen:** *Die Wüste* hat sie umschlossen: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. *Baal-Zefon* hat die Wüste versperrt: Mendelssohn. „*Er* hat um sie die Wüste verschlossen“: Hirsch.
+- **Übersetzungen:** *Die Wüste* hat sie eingeschlossen: Buber-Rosenzweig, Alter, die NJPS. „*Er* hat um sie die Wüste verschlossen“: Hirsch. Propp übersetzt offener: Die Wüste ist „*gegen* sie verschlossen“. Dann wäre sie kein Gefängnis, sondern eine Sperre, die sie nicht hineinlässt.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -70,7 +77,7 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **Ein Wagen oder viele?** (richbo, רִכְבּוֹ) *Rechew* ist eine Einzahl. Das Wort meint einen Wagen, oft aber auch die ganze Wagentruppe. „Sein Volk“ (ammo, עַמּוֹ) heißt hier „seine Leute, sein Heer“.
-- **Übersetzungen:** „Seinen Wagen“: Mendelssohn, Philippson, Hirsch. „Seine Wagen“: Zunz-Bibel, Goldschmidt. „Sein Fahrzeug“, offen wie im Hebräischen: Buber-Rosenzweig.
+- **Übersetzungen:** „Seinen Wagen“, also den eigenen: Hirsch, Alter, die NJPS. Seine ganze *Wagentruppe*: Propp. „Sein Fahrzeug“, offen wie im Hebräischen: Buber-Rosenzweig. Für Propp spannt der König nicht selbst an, so wenig wie Schlomo den Tempel mit eigenen Händen baute.
 
 ## Exodus 14,7
 
@@ -81,7 +88,7 @@ Schlagworte: Wortwahl
 **Für Fortgeschrittene**
 
 - **„Schalischim“** (שָׁלִשִׁם): Das Wort hängt mit „drei“ zusammen. HALOT vergleicht ein akkadisches Wort für den „dritten Mann“ im Streitwagen und bemerkt: Hethiter und Assyrer fuhren zu dritt, Ägypter nicht. Vielleicht hieß so zuerst der dritte Mann und später jeder Offizier. Das erwägt Sarna. Raschi und Raschbam verstehen „Befehlshaber“.
-- **Übersetzungen:** Offiziere *über* das Ganze: Mendelssohn, Hirsch, ähnlich Targum Onkelos. Kämpfer *auf* jedem Wagen: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („Drittkämpfer“). Das kleine Wort *al* (עַל) erlaubt beides.
+- **Übersetzungen:** Offiziere *über* das Ganze: Hirsch, Alter, Propp, ähnlich Targum Onkelos. Kämpfer *auf* jedem Wagen: die NJPS, Buber-Rosenzweig („Drittkämpfer“). Das kleine Wort *al* (עַל) erlaubt beides. Propp übersetzt *Schalischim* einfach mit „Dritte“, weil die Herkunft unsicher ist.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -94,6 +101,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Ein Bild, zwei Wertungen:** Die Wendung steht noch zweimal im Tanach. In Numeri 33,3 zieht Jisrael wieder so aus. In Numeri 15,30 sündigt jemand „mit erhobener Hand“, also vorsätzlich. HALOT nennt für unseren Vers neben „zuversichtlich“ eine zweite Deutung: unter dem Schutz von *Gottes* erhobener Hand.
+- **Übersetzungen:** Wörtlich „mit erhobener *Hand*“: Hirsch, Buber-Rosenzweig, Alter. Mit erhobenem *Arm*: Propp. Die NJPS löst das Bild auf: „trotzig, kühn“. Sarna erklärt es von Götterbildern her, die in der erhobenen Rechten eine Waffe schwingen. Targum Onkelos wählt ein anderes Bild: „mit entblößtem Haupt“.
 - **Subjekt voran:** „Und die Söhne Jisraels *zogen aus*“ (jozim, יֹצְאִים) steht mit Partizip. Der Satz läuft neben der Verfolgung her: Der eine jagt, die anderen ziehen ahnungslos weiter. Raschbam bemerkt: Sie sorgten sich nicht, bis sie die Verfolger sahen.
 
 Schlagworte: Bildsprache
@@ -106,7 +114,7 @@ Schlagworte: Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Reiter“ oder „Gespannpferde“?** (u-faraschaw, וּפָרָשָׁיו) Das Wort kann beides heißen. HALOT versteht es neben „Wagen“ als das Pferdegespann. Sarna sagt, dass es eine kämpfende Reiterei damals noch nicht gab. Er denkt an Pferde oder Wagenlenker. Alle sechs deutschen Übersetzungen haben „Reiter“, „Reiterei“ oder „Reisige“.
+- **„Reiter“ oder „Gespannpferde“?** (u-faraschaw, וּפָרָשָׁיו) Das Wort kann beides heißen. HALOT versteht es neben „Wagen“ als das Pferdegespann. Sarna sagt, dass es eine kämpfende Reiterei damals noch nicht gab. Er denkt an Pferde oder Wagenlenker. Die Übersetzer bleiben trotzdem bei „Reitern“, auch Alter, Propp und die NJPS.
 - **Ein nachgeholtes Subjekt:** Erst „die Ägypter“, dann „alle Rosse, Wagen Pharaos …“. Die Liste führt aus, wer sie sind.
 
 ## Exodus 14,10
@@ -120,6 +128,7 @@ Schlagworte: Bildsprache
 
 - **„Mizrajim zieht heran“** (nosea, נֹסֵעַ): Eben standen die Verfolger in der Mehrzahl, jetzt in der Einzahl. Raschi zur Stelle hört daraus: „mit *einem* Herzen, wie ein Mann“. Der samaritanische Text hat die Mehrzahl.
 - **„Sie fürchteten sich sehr“** (wajir'u, וַיִּירְאוּ): Dieselbe Form kehrt in Vers 31 wieder. Dort fürchten sie den EWIGEN.
+- **Übersetzungen:** Pharao *kam* nahe: Buber-Rosenzweig, Alter, die NJPS. Er *führte sein Heer* heran: Hirsch („hatte näher rücken lassen“), Propp. Propp nimmt den Hifil beim Wort und ergänzt wie Ibn Esra das Heer als Objekt.
 
 Schlagworte: Einzahl und Mehrzahl
 
@@ -158,9 +167,16 @@ Schlagworte: Vergleich
 
 **Für Fortgeschrittene**
 
-- **„*Die* ihr heute seht“ oder „*wie* ihr sie heute seht“?** (ki ascher re'item, כִּי אֲשֶׁר רְאִיתֶם) *Ascher* heißt meist „der, die, das“. Raschi zur Stelle bleibt dabei: Nur heute seht ihr sie. HALOT versteht hier „so wie“. Der samaritanische Text hat ausdrücklich *ka-ascher*, „wie“. Auch die Masora merkt an, dass man hier *ka-ascher* erwartet (Vatikan, hebr. Hs. 14). **Davon hängt ab, ob sie die Ägypter überhaupt nie mehr sehen oder nie mehr *so*, als drohende Macht.** Zum zweiten passt, dass sie die Toten in Vers 30 noch einmal sehen.
-- **Übersetzungen:** „Wie“: Targum Onkelos, Mendelssohn, Goldschmidt, Buber-Rosenzweig. „Die“: Zunz-Bibel, Philippson, Hirsch.
+- **„*Die* ihr heute seht“ oder „*wie* ihr sie heute seht“?** (ki ascher re'item, כִּי אֲשֶׁר רְאִיתֶם) *Ascher* heißt meist „der, die, das“. Raschi zur Stelle bleibt dabei: Nur heute seht ihr sie. HALOT versteht hier „so wie“. Einige alte Texte schreiben das ausdrücklich (siehe unten). Auch die Masora merkt an, dass man hier *ka-ascher* erwartet (Vatikan, hebr. Hs. 14). **Davon hängt ab, ob sie die Ägypter überhaupt nie mehr sehen oder nie mehr *so*, als drohende Macht.** Zum zweiten passt, dass sie die Toten in Vers 30 noch einmal sehen.
+- **Übersetzungen:** „Wie“: Targum Onkelos, Buber-Rosenzweig, Alter, Propp. „Die“: Hirsch, die NJPS. Alter erklärt: Nie wieder wird Mizrajim so mächtig dastehen. Propp erwägt auch: Ihr werdet sie nie wieder *als Sklaven* sehen.
 - **„Ihr seht“:** Der Form nach Perfekt. Verben des Wahrnehmens stehen oft so für die Gegenwart (Joüon S. 331).
+
+**Für Profis**
+
+- **„Die ihr seht“ oder „wie ihr seht“?**
+  - *Lesarten:* „Die“ (אשר) hat der hebräische Text. „Wie“ (כאשר) haben der Samaritaner, eine Rolle aus Qumran mit bearbeitetem Toratext (4QReworked Pentateuchᶜ) und einige mittelalterliche hebräische Handschriften. Auch die Septuaginta übersetzt „wie“ (ὃν τρόπον).
+  - *Wie kam es dazu?* Den Unterschied macht ein einziges Kaf. „Wie“ liest sich leichter. Darum hat es wohl jemand verdeutlicht.
+  - *Urteil:* Propp hält den etwas sperrigen hebräischen Text für wahrscheinlich richtig. Den Sinn „wie“ findet er trotzdem darin, denn *ascher* ist vielseitig.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -173,9 +189,16 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Seid still“** (tacharischun, תַּחֲרִישׁוּן): Das -un ist eine volle, altertümliche Endung statt -u. Sie gibt dem Schluss Gewicht. Gemeint sein kann: Ihr braucht nicht zu kämpfen. So Daʿat Mikra. Oder: Hört auf zu klagen!
-- **Übersetzungen:** „Still sein“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Schweiget“: Philippson, Hirsch.
+- **Übersetzungen:** Eine *Zusage*, „ihr könnt ruhig bleiben“: Propp. Er begründet es mit dem Gegensatz: Der EWIGE kämpft, *ihr* bleibt ruhig. Ein *Befehl*: Hirsch („schweiget!“), Buber-Rosenzweig („seid still!“), ebenso die NJPS. Ganz sicher ist sich Propp nicht: Bis zum Lied am Meer klagt das Volk tatsächlich nicht mehr.
 
-Schlagworte: Alte Formen
+**Für Profis**
+
+- **Betete Mosche?**
+  - *Lesarten:* Die Peschitta fügt am Ende hinzu: „Und Mosche betete vor dem EWIGEN.“ Der hebräische Text und die Septuaginta haben den Satz nicht.
+  - *Wie kam es dazu?* In Vers 15 fragt Gott: „Was schreist du zu mir?“ Aber von einem Gebet Mosches war nicht die Rede. Der Zusatz füllt die Lücke. Dieselbe Frage beantwortet Raschi mit einer Auslegung (siehe Vers 15).
+  - *Urteil:* Propp versteht den Satz als Erklärung zu Vers 15, also als Zusatz. Er selbst neigt eher zu Ibn Esras Antwort: Mosche wird als Vertreter des Volkes angesprochen, auch wenn er selbst nicht geschrien hat.
+
+Schlagworte: Alte Formen · Textvarianten
 
 ## Exodus 14,15
 
@@ -209,7 +232,16 @@ Schlagworte: Alte Formen
 **Für Fortgeschrittene**
 
 - **„*An* seinen Wagen“** (be-richbo, בְּרִכְבּוֹ): Das kleine Wort *be-* bezeichnet, woran sich Gottes Größe zeigt.
-- **Übersetzungen:** „*An*“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Trotz* seiner Wagen“: Hirsch.
+- **Übersetzungen:** „*An*“ seinen Wagen: Buber-Rosenzweig. „*Durch*“ sie, sie sind das Mittel: Alter, die NJPS. „*Über*“ sie: Propp. „*Trotz* seiner Wagen“: Hirsch.
+
+**Für Profis**
+
+- **Wessen Herz wird fest?**
+  - *Lesarten:* „Das Herz *Mizrajims*“ hat der hebräische Text. „Das Herz *Pharaos und aller Ägypter*“ (Φαραὼ καὶ τῶν Αἰγυπτίων πάντων) hat die Septuaginta. 4QReworked Pentateuchᶜ sagt: „das Herz Pharaos und das Herz Mizrajims“.
+  - *Wie kam es dazu?* Sonst ist es immer Pharaos Herz, so in Vers 4 und 8. Jemand kann ihn hier vermisst haben. Oder das Auge sprang vom ersten „das Herz“ (את לב) zum zweiten, und Pharao fiel aus (D. N. Freedman, bei Propp).
+  - *Urteil:* Offen. Propp nennt den hebräischen Text den kürzesten und schwierigsten, was für ihn spricht. Einen Augensprung schließt er aber nicht aus.
+
+Schlagworte: Textvarianten
 
 ## Exodus 14,18
 
@@ -220,6 +252,15 @@ Schlagworte: Alte Formen
 **Für Fortgeschrittene**
 
 - **„Sie werden erkennen“** (we-jad'u, וְיָדְעוּ): Pharao hatte in 5,2 gesagt: „Ich kenne den EWIGEN nicht.“ Mit derselben Wurzel antwortet dieser Satz.
+
+**Für Profis**
+
+- **Ein ganzer Vers fehlt**
+  - *Lesarten:* In 4QReworked Pentateuchᶜ steht Vers 18 nicht. Der Samaritaner und die Peschitta haben ihn sogar länger: Nach „an Pharao“ folgt „und an seinem ganzen Heer“.
+  - *Wie kam es dazu?* Vers 17 und Vers 18 enden mit denselben Worten: „an seinen Wagen und an seinen Reitern“ (ברכבו ובפרשיו). Der Schreiber war am Ende von Vers 17, sein Auge sprang an das Ende von Vers 18. Das „ganze Heer“ stammt aus Vers 17.
+  - *Urteil:* Propp erklärt das Fehlen als Augensprung und den längeren Text wohl als Angleichung.
+
+Schlagworte: Textvarianten
 
 ## Exodus 14,19
 
@@ -242,8 +283,15 @@ Schlagworte: Alte Formen
 **Für Fortgeschrittene**
 
 - **Dunkel oder hell?** (wajehi he-anan we-ha-choschech, וַיְהִי הֶעָנָן וְהַחֹשֶׁךְ; wajaer, וַיָּאֶר) Der Satz ist sehr knapp: „Es war die Wolke und die Finsternis, *und er erhellte* die Nacht.“ Wie passt das zusammen? Raschi und Raschbam verteilen es: Dunkel war es für Mizrajim, hell für Jisrael. Sie ergänzen also zweimal ein „für“. Josua 24,7 erzählt von einer Finsternis zwischen beiden Lagern.
-- **Ein anderes Verb?** *Wajaer* kommt gewöhnlich von „Licht“ (אור). Speiser, dem Sarna folgt, leitet es von „verfluchen“ (ארר) ab: Die Wolke „bannte“ die Nacht. Die Masora stellt unser Wort dagegen zu Psalm 118,27, „er leuchtete uns“ (Valmadonna, Hs. 1). Die Septuaginta hat wohl anders gelesen: „und die Nacht *verging*“. **Davon hängt ab, ob die Säule zwei Seiten hat, eine dunkle und eine helle, oder ob sie die Nacht nur undurchdringlich macht.**
-- **Übersetzungen:** Hier dunkel, dort hell: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Die Finsternis *auch, da Er* die Nacht erleuchtete“: Hirsch. Bei ihm ist Gott das Subjekt.
+- **Ein anderes Verb?** *Wajaer* kommt gewöhnlich von „Licht“ (אור). Speiser, dem Sarna folgt, leitet es von „verfluchen“ (ארר) ab: Die Wolke „bannte“ die Nacht. Die Masora stellt unser Wort dagegen zu Psalm 118,27, „er leuchtete uns“ (Valmadonna, Hs. 1). Zur Septuaginta siehe unten. **Davon hängt ab, ob die Säule zwei Seiten hat, eine dunkle und eine helle, oder ob sie die Nacht nur undurchdringlich macht.**
+- **Übersetzungen:** Hier dunkel, dort hell: Targum Onkelos, wohl auch Buber-Rosenzweig („*Hier* war die Wolke … und *da* erleuchtete er“). Erst dunkel, *dann* hell: So erklärt Alter den Satz. Es wird Abend, und die Wolke wird zu Feuer. Auch Propp erwägt das. Sie legte einen *Bann* auf die Nacht: die NJPS. „Die Finsternis *auch, da Er* die Nacht erleuchtete“: Hirsch. Bei ihm ist Gott das Subjekt.
+
+**Für Profis**
+
+- **Was geschah in dieser Nacht?**
+  - *Lesarten:* Der hebräische Text hat: „Es war die Wolke und die Finsternis, und er erhellte (ויאר) die Nacht.“ In der Septuaginta leuchtet nichts: „Es wurde Finsternis und Dunkel, und die Nacht *ging vorüber*“ (διῆλθεν ἡ νύξ). In 4QReworked Pentateuchᶜ ist die Wolke selbst Finsternis. Symmachus verteilt wie die Targume: dunkel (σκότος) auf der einen Seite, leuchtend (φαίνουσα) auf der anderen.
+  - *Wie kam es dazu?* Licht aus einer finsteren Wolke war schwer zu verstehen. Propp hält die Septuaginta für geraten: Der Übersetzer schrieb, was in den Zusammenhang passt. Die Peschitta ergänzt „für die Söhne Jisraels“. Propp denkt dabei an die Plage der Finsternis: Auch in 10,23 hatte nur Jisrael Licht.
+  - *Urteil:* Propp vermutet, dass Wörter ihren Platz getauscht haben: „Es war Finsternis, und die Wolke erhellte die Nacht.“ In der Übersetzung bleibt er aber beim hebräischen Text.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -304,10 +352,17 @@ Schlagworte: Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Er entfernte“ oder „er band“?** (wajasar, וַיָּסַר) Im hebräischen Text ist es der Hifil von סור, „wegnehmen“, wie in 8,27. Der samaritanische Text hat ein Alef mehr: ויאסר, „er *band* das Rad“. So auch die Septuaginta und die Peschitta, und HALOT folgt ihnen. Dafür spricht, dass ein Wagen ohne Räder gar nicht fährt. Das Verb wäre dasselbe wie „anspannen“ in Vers 6. **Davon hängt ab, ob die Räder abfallen oder festsitzen.**
+- **„Er entfernte“ oder „er band“?** (wajasar, וַיָּסַר) Im hebräischen Text ist es der Hifil von סור, „wegnehmen“, wie in 8,27. Andere alte Texte lesen „er *band* das Rad“ (siehe unten), und HALOT folgt ihnen. Das Verb wäre dasselbe wie „anspannen“ in Vers 6. **Davon hängt ab, ob die Räder abfallen oder festsitzen.**
 - **Wer lenkt?** (wa-jenahagehu, וַיְנַהֲגֵהוּ) Meist gilt Gott als Subjekt: Er ließ sie mühsam fahren. Raschbam nimmt den Ägypter als Subjekt beider Verben: Er drehte die Räder um, wollte zurück und kam kaum voran.
-- **Übersetzungen:** Die Räder kommen *ab*: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Er *lockerte*“: Buber-Rosenzweig.
+- **Übersetzungen:** Die Räder kommen *ab*: Targum Onkelos, Hirsch, Alter. Alter stellt sich vor, dass sie im Schlamm stecken bleiben und brechen. „Er *lockerte*“: Buber-Rosenzweig. „Er *blockierte*“: die NJPS. Propp schreibt gleich drei Verben nebeneinander: „lenkte ab / band / entfernte“. *Ablenken* hieße: Die Fahrer verlieren die Herrschaft über ihre Wagen.
 - **„Gegen Mizrajim“** (be-mizrajim, בְּמִצְרָיִם): Raschi zur Stelle kennt auch die örtliche Deutung: Zugleich wurden die Zurückgebliebenen „*in* Mizrajim“ geschlagen.
+
+**Für Profis**
+
+- **Räder ab oder Räder fest?**
+  - *Lesarten:* „Er entfernte“ (ויסר) hat der hebräische Text, ebenso übersetzt Symmachus (μετέστησε). „Er *band*“ (συνέδησεν, ויאסר) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Es geht um ein Alef, das man kaum hört. Propp weist darauf hin, dass „binden“ manchmal auch ohne Alef geschrieben wird. Dann könnte schon der hebräische Text „er band“ meinen.
+  - *Urteil:* Offen. Propp entscheidet sich nicht. Gegen „entfernen“ nennt er mit A. Dillmann: Ein Wagen ohne Räder fährt nicht mühsam, er steht. In jedem Fall hört er Spott: In Vers 6 *spannt* Pharao seine Wagen *an*, hier trifft es dieselben Wagen. Sarna folgt der Lesart „er band“.
 
 Schlagworte: Textvarianten · Übersetzungsfrage
 
@@ -330,11 +385,18 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Zu seinem alten Stand“** (le-etano, לְאֵיתָנוֹ): *Etan* heißt „beständig“. In Deuteronomium 21,4 beschreibt es einen Bach, der immer Wasser führt. HALOT versteht hier den gewöhnlichen Stand des Meeres. Raschi zur Stelle: „seine frühere Kraft“. Die Übersetzer betonen also verschiedene Seiten desselben Wortes: das Fließen, die Kraft, die Dauer.
-- **Übersetzungen:** „Strömung“: Zunz-Bibel, Philippson, Goldschmidt. „Gewalt“ oder „Stärke“: Targum Onkelos, Mendelssohn. „Urstand“, „Urstatt“: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** Das *Fließen*: Alter („volle Strömung“), Propp („ursprünglicher Lauf“). Die *Kraft*: Targum Onkelos. Der *alte Zustand*: Hirsch („Urstand“), Buber-Rosenzweig („Urstatt“), die NJPS („normaler Zustand“).
 - **„Er schüttelte sie ab“** (wajena'er, וַיְנַעֵר): Piel von נער. In Nehemia 5,13 schüttelt Nehemia so sein Gewand aus. Die Verfolger fliegen ins Meer wie Krümel aus einem Tuch. Raschi zur Stelle denkt an einen Topf, den man rüttelt: Oberes kommt nach unten, Unteres nach oben.
-- **Übersetzungen:** „Stürzte“: Mendelssohn, Philippson. „Sprengte“: Zunz-Bibel. „Schüttete“: Hirsch. „Wirbelte“: Goldschmidt. „Schüttelte“: Buber-Rosenzweig.
+- **Übersetzungen:** „Schüttelte“: Buber-Rosenzweig, Alter. „Schüttete“: Hirsch. „Schleuderte“: die NJPS. Propp lässt sie *kopfüber purzeln*. Das kommt Raschis Topf nahe.
 
-Schlagworte: Bildsprache · Übersetzungsfrage
+**Für Profis**
+
+- **Flohen die Ägypter, oder zogen sie weiter?**
+  - *Lesarten:* „Fliehend“ (נסים) hat der hebräische Text, ebenso die Septuaginta (ἔφυγον). „*Aufbrechend*, heranziehend“ (נסעים) hat der Samaritaner.
+  - *Wie kam es dazu?* Der Unterschied ist ein Ajin. Als man die Kehllaute nicht mehr deutlich sprach, konnte es leicht ausfallen (D. N. Freedman, bei Propp). Dazu kommt: In Vers 25 sagen die Ägypter „ich will *fliehen*“. Das lag im Ohr.
+  - *Urteil:* Propp folgt dem Samaritaner: „Mizrajim zog ihm entgegen“. In Vers 10 steht dasselbe Verb. Alter bleibt bei „fliehend“ und erklärt: Sie fliehen zurück, und genau von dort kommt ihnen das Wasser entgegen. **Davon hängt ab, ob sie schon umkehren oder noch vorwärtsfahren.**
+
+Schlagworte: Bildsprache · Übersetzungsfrage · Textvarianten
 
 ## Exodus 14,28
 
@@ -346,14 +408,14 @@ Schlagworte: Bildsprache · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Ein überzähliges Lamed** (le-chol chel paro, לְכֹל חֵיל פַּרְעֹה): Nach „die Wagen und die Reiter“ folgt „*le-* das ganze Heer“. Raschi zur Stelle nennt das Lamed überflüssig und zeigt es an weiteren Versen. Es fasst zusammen: „kurz, das ganze Heer“. Merwe übersetzt ähnlich (S. 353).
-- **Übersetzungen:** Die Reiter *des* ganzen Heeres: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „*Mit* der ganzen Heeresmacht“: Philippson. Die Wasser kehrten „*für* das ganze Heer“ zurück: Hirsch.
+- **Übersetzungen:** Die Reiter *des* ganzen Heeres: Buber-Rosenzweig, Alter, Propp. „Das heißt: Pharaos ganzes Heer“, als Zusammenfassung: die NJPS. Die Wasser kehrten „*für* das ganze Heer“ zurück: Hirsch.
 
 ## Exodus 14,29
 
 **Für Fortgeschrittene**
 
 - **Fast wie Vers 22, aber mit vorangestelltem Subjekt** (u-wne jisrael halechu, וּבְנֵי יִשְׂרָאֵל הָלְכוּ): Das Voranstellen schafft den Gegensatz: Die einen versanken, *die Söhne Jisraels aber* gingen im Trockenen. Das Perfekt kann auch zurückblicken: Sie *waren* schon gegangen. So Raschbam.
-- **Übersetzungen:** „Waren gegangen“: Philippson, Buber-Rosenzweig. „Gingen“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
+- **Übersetzungen:** „*Waren* gegangen“: Buber-Rosenzweig, die NJPS, Propp. „Gingen“: Hirsch, Alter. Propp gibt zu bedenken: Gingen sie noch, während die anderen versanken, müsste sich das Meer von hinten her geschlossen haben wie ein Reißverschluss.
 
 Schlagworte: Satzbau
 

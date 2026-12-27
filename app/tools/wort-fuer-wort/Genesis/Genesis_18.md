@@ -28,13 +28,20 @@
 **Für Anfänger**
 
 - **„Gunst finden in den Augen von“** (maza chen be'ene, מָצָא חֵן בְּעֵינֵי): Höfliche Wendung, mit der eine Bitte beginnt. Auch von Noach heißt es so (6,8).
-- **„Geh doch nicht vorüber“** (al na ta'awor, אַל נָא תַעֲבֹר): *Al* verneint einen Wunsch oder Befehl (siehe Karte „Jussiv“).
+- **„Geh doch nicht vorüber“** (al na ta'awor, אַל נָא תַעֲבֹר): *Al* verneint einen Wunsch oder Befehl (siehe Karte „Jussiv: „es werde““).
 
 **Für Fortgeschrittene**
 
-- **Wen redet er an?** (adonaj, אֲדֹנָי): So vokalisiert, mit langem *a*, steht das Wort für Gott. So führt es auch HALOT an. Mit kurzem *a* hieße es „meine Herren“ wie in 19,2, mit *i* „mein Herr“. Raschi zur Stelle kennt zwei Deutungen: Awraham spricht den Obersten der drei an, oder er bittet Gott zu warten, bis die Gäste versorgt sind. Der samaritanische Text hat „in *euren* Augen“, dort sind alle drei angesprochen. **Davon hängt ab, ob Awraham schon jetzt zu Gott spricht oder nur zu einem Gast.**
-- **Übersetzungen:** Zu Gott: Targum Onkelos, Hirsch („Mein Gott“). „Mein Herr“ oder „Herr“, ohne Festlegung: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Wen redet er an?** (adonaj, אֲדֹנָי): So vokalisiert, mit langem *a*, steht das Wort für Gott. So führt es auch HALOT an. Mit kurzem *a* hieße es „meine Herren“ wie in 19,2, mit *i* „mein Herr“. Raschi zur Stelle kennt zwei Deutungen: Awraham spricht den Obersten der drei an, oder er bittet Gott zu warten, bis die Gäste versorgt sind. **Davon hängt ab, ob Awraham schon jetzt zu Gott spricht oder nur zu einem Gast.**
+- **Übersetzungen:** „*Mein Gott*“: Hirsch, ähnlich Targum Onkelos. „Mein *Herr*“, der Anführer der drei: Alter, Wenham, Hamilton. Hamilton begründet es so: Wer weiß, dass Gott vor ihm steht, bietet ihm kein Wasser für die Füße an. „Meine *Herren*“, alle drei: NJPS. „Mein Herr“, ohne Festlegung: Buber-Rosenzweig.
 - **Einzahl, dann Mehrzahl:** Hier heißt es „deine Augen“, ab Vers 4 „*eure* Füße“.
+
+**Für Profis**
+
+- **Einer oder drei?**
+  - *Lesarten:* Im hebräischen Text spricht Awraham *einen* an: „in *deinen* Augen“, „geh nicht vorüber“, „*dein* Knecht“. Der Samaritaner hat alles in der Mehrzahl: „in *euren* Augen“ (בעיניכם), „geht nicht vorüber“ (תעברו), „*euer* Knecht“ (עבדכם).
+  - *Wie kam es dazu?* In den Versen 4 und 5 redet Awraham alle drei an. Der Samaritaner macht Vers 3 passend dazu.
+  - *Urteil:* Wenham hält die Mehrzahl für eine Glättung, wie sie für den Samaritaner typisch ist. Er bleibt beim hebräischen Text: Zuerst wendet sich Awraham an den Anführer, dann an alle.
 
 Schlagworte: Übersetzungsfrage · Textvarianten · Anrede
 
@@ -42,7 +49,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Anrede
 
 **Für Anfänger**
 
-- **„Ein wenig Wasser“** (me'at majim, מְעַט מַיִם): Wörtlich „ein Weniges *von* Wasser“ (siehe Karte „Status constructus“).
+- **„Ein wenig Wasser“** (me'at majim, מְעַט מַיִם): Wörtlich „ein Weniges *von* Wasser“ (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
 - **„Lehnt euch an“** (wehischa'anu, וְהִשָּׁעֲנוּ): Nifal, „sich stützen“. Gemeint ist das Lagern im Schatten.
 
 **Für Fortgeschrittene**
@@ -59,7 +66,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Anrede
 **Für Fortgeschrittene**
 
 - **„Denn dazu seid ihr vorbeigekommen“** (ki al ken, כִּי עַל כֵּן): *Al ken* allein heißt „darum“. Alle drei Wörter zusammen bedeuten aber „da ja, weil nun einmal“ (Gesenius § 158d, Joüon S. 600).
-- **Übersetzungen:** „Nun einmal“: Mendelssohn („doch einmal“), Zunz-Bibel, Goldschmidt. „*Darum*“, das Bewirten ist der Zweck: Philippson, ähnlich Buber-Rosenzweig („Warum sonst“).
+- **Übersetzungen:** „*Nun*, da ihr einmal hier seid“: Hamilton, NIV, NJPS, ähnlich Hirsch („weil ihr … vorüber gekommen“). „*Dazu* seid ihr gekommen“: Wenham, ähnlich Buber-Rosenzweig („Warum sonst“). Wenham hört darin Awrahams Freude: Euer Besuch ist ein Geschenk für mich.
 - **„Danach“** (achar, אַחַר): Eigentlich ein Nomen, „Rückseite“. Hier ist es ein Zeitwort: „hinterher“ (Joüon S. 309).
 
 ## Genesis 18,6
@@ -87,7 +94,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Anrede
 - **„Zur *Herde* lief Awraham“:** Das Ziel steht vor dem Verb. Von Sara im Zelt wechselt der Blick zur Herde.
 - **„*Dem* Knecht“** (hanna'ar, הַנַּעַר): Der Artikel steht, obwohl der Knecht noch nicht genannt war. Er ist durch die Lage bestimmt, das Deutsche sagt „einem Knecht“ (Joüon S. 479).
 - **„Und er eilte, es zuzubereiten“:** Wer eilt, Awraham oder der Knecht? Beides ist möglich.
-- **Übersetzungen:** Awraham eilt: Zunz-Bibel, Hirsch. Der Knecht eilt: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** *Awraham* eilt: Hirsch. *Der Knecht* eilt: Buber-Rosenzweig, Alter, Wenham, Hamilton, NJPS.
 
 Schlagworte: Artikel · Wortstellung
 
@@ -127,8 +134,15 @@ Schlagworte: Masora · Auslassung
 
 - **Von „sie“ zu „er“:** In Vers 9 fragen alle, hier spricht einer. Vers 13 nennt ihn mit Namen.
 - **„Um die lebende Zeit“** (ka'et chajja, כָּעֵת חַיָּה): Die Wendung steht nur hier, in Vers 14 und in 2 Könige 4,16 und 17. Joüon übersetzt „um dieselbe Zeit im nächsten Jahr“ (S. 431). HALOT versteht sie ebenso und vergleicht einen akkadischen Ausdruck mit dem Wort „Leben“. Raschbam und Radak denken an die Monate der Schwangerschaft (angeführt bei Sarna).
-- **Übersetzungen:** „Übers Jahr“: Mendelssohn, Goldschmidt („Jährig um diese Zeit“). Die *Zeit* lebt: Zunz-Bibel, Hirsch („lebendige Zeit“), Buber-Rosenzweig („lebenspendende Zeit“). Die *Menschen* leben: Targum Onkelos („wenn ihr am Leben seid“), Peschitta („während *sie* lebt“, also Sara). „Im Laufe der Zeit“: Philippson.
-- **„Und *er* war hinter ihm“** (wehu, וְהוּא): Im masoretischen Text ist wohl der Eingang gemeint, der hinter dem Sprecher lag. Der samaritanische Text und die Septuaginta haben „und *sie*“, also Sara. Die Peschitta kehrt es um: „*er* war hinter *ihr*“.
+- **Übersetzungen:** „*Nächstes Jahr*“: Wenham, Hamilton, NJPS. „Genau um *diese Jahreszeit*“: Alter. Im *Frühling*, wenn alles wieder auflebt: Mathews. Die *Zeit* lebt: Hirsch („lebendige Zeit“), Buber-Rosenzweig („lebenspendende Zeit“). Die *Menschen* leben: Targum Onkelos („wenn ihr am Leben seid“), Peschitta („während *sie* lebt“, also Sara).
+- **„Und *er* war hinter ihm“** (wehu, וְהוּא): Im masoretischen Text ist wohl der Eingang gemeint, der hinter dem Sprecher lag. Andere Lesarten stehen unten.
+
+**Für Profis**
+
+- **Wer war hinter wem?**
+  - *Lesarten:* „Und *er* war hinter ihm“ (והוא אחריו) hat der hebräische Text. „Und *sie* war hinter ihm“ (οὖσα ὄπισθεν αὐτοῦ, והיא אחריו), also Sara, haben der Samaritaner und die Septuaginta. In der Peschitta steht: „und er war hinter *ihr*“.
+  - *Wie kam es dazu?* „Er“ und „sie“ unterscheiden sich nur in einem Buchstaben, Waw oder Jod. Beide sahen in alten Handschriften fast gleich aus. Außerdem ist gerade von Sara die Rede. Da liegt „sie“ nahe.
+  - *Urteil:* Wenham übersetzt den hebräischen Text, lässt die Frage aber offen. Wichtig ist ihm, was beide Lesarten sagen: Der Sprecher kann Sara nicht sehen. **Trotzdem weiß er, dass sie lacht.**
 
 Schlagworte: Infinitivus absolutus · Textvarianten
 
@@ -155,8 +169,8 @@ Schlagworte: Infinitivus absolutus · Textvarianten
 
 - **„Nachdem ich verbraucht bin“** (beloti, בְלֹתִי): Das Verb gilt sonst auch für abgetragene Kleider.
 - **„Lust“** (edna, עֶדְנָה): Das Wort steht nur hier. Es gehört zur Wurzel „angenehm leben“. HALOT übersetzt „Lust“. Luzzatto lehnt das ab: Gemeint sei, dass die Haut wieder weich und zart wird. Sarna versteht „Feuchtigkeit“, denn das ist der Gegensatz zu „verbraucht“.
-- **Übersetzungen:** „Wollust“ oder „Liebeslust“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Befriedigung“: Hirsch. „Üppigkeit“: Buber-Rosenzweig. „Jugend“: Targum Onkelos, ebenso die Peschitta.
-- **Ein anderer Satz in der Septuaginta:** Sara sagt dort, es sei ihr „noch nicht“ geschehen „bis jetzt“. Der Übersetzer las wohl עד הנה, „bis hierher“, statt עדנה.
+- **Übersetzungen:** „*Lust*“ oder „Genuss“: Alter, Wenham, Hamilton, NJPS. Hamilton denkt an die Liebe von Mann und Frau, Wenham auch an die Freude, Mutter zu sein. Hamilton und Alter hören dazu den Namen *Eden*. „*Befriedigung*“: Hirsch. „*Üppigkeit*“: Buber-Rosenzweig. „*Jugend*“: Targum Onkelos, ebenso die Peschitta.
+- **Ein anderer Satz in der Septuaginta:** Sara sagt dort, es sei ihr „noch nicht“ (οὔπω) geschehen „bis jetzt“ (ἕως τοῦ νῦν). Der Übersetzer las wohl עד הנה, „bis hierher“, statt עדנה.
 - **Frage ohne Fragewort:** „Mir wurde Lust zuteil“ steht im Perfekt. Joüon hört eine erstaunte Frage: „*Sollte* ich noch Lust erlebt haben?“ (S. 336).
 
 Schlagworte: Seltene Wörter · Frage
@@ -184,9 +198,10 @@ Schlagworte: Seltene Wörter · Frage
 **Für Fortgeschrittene**
 
 - **„Zu schwer *für* den EWIGEN“** (me-, מֵ): Der Vergleich mit *min* drückt „zu … für“ aus (Waltke S. 266, Merwe S. 311).
+- **Übersetzungen:** Zu *wunderbar*: Hirsch, NJPS. Zu *schwer*: Wenham, Hamilton. Hamilton begründet es mit der Verbform: „Wunderbar sein“ heiße das Verb fast nur in anderen Formen. *Außer Reichweite*: Buber-Rosenzweig („entrückt“), ähnlich Alter. Die NJB macht aus der Frage eine Aussage: „*Nichts* ist unmöglich.“
 - **Eine Frage, die „nein“ erwartet:** Sie antwortet auf Saras Frage in Vers 13. Dann wird die Zusage aus Vers 10 fast wörtlich wiederholt, dazu „zur festen Zeit“ aus 17,21.
 
-Schlagworte: Vergleich · Frage
+Schlagworte: Vergleich · Frage · Übersetzungsfrage
 
 ## Genesis 18,15
 
@@ -198,9 +213,16 @@ Schlagworte: Vergleich · Frage
 **Für Fortgeschrittene**
 
 - **Das vierte Lachen:** Dieselbe Wurzel steht in den Versen 12 und 13 je einmal und hier zweimal. Sie hält den Namen Jizchak im Ohr, obwohl er in diesem Kapitel nie fällt.
-- **Wer antwortet?** „Er sprach“ nennt kein Subjekt. Der Zusammenhang führt auf den EWIGEN aus Vers 13. Im samaritanischen Text steht „er sprach *zu ihr*“.
+- **Wer antwortet?** „Er sprach“ nennt kein Subjekt. Der Zusammenhang führt auf den EWIGEN aus Vers 13. Der samaritanische Text sagt, zu wem er spricht (siehe unten).
 
-Schlagworte: Wortspiel · Namen
+**Für Profis**
+
+- **„Nein“ oder „zu ihr“?**
+  - *Lesarten:* „Er sprach: *Nein*, doch du hast gelacht“ (לא כי) hat der hebräische Text. „Er sprach *zu ihr*: Doch, du hast gelacht“ (לה כי) hat der Samaritaner.
+  - *Wie kam es dazu?* Ein einziger Buchstabe ist anders: He statt Alef. „Nein“ (lo) und „zu ihr“ (la) klingen auch ähnlich.
+  - *Urteil:* Wenham und Hamilton bleiben beim „Nein“. Hamilton zeigt, dass *lo ki* eine feste Art ist zu widersprechen, so auch in 19,2 und 42,12. Der Sinn ändert sich kaum.
+
+Schlagworte: Wortspiel · Namen · Textvarianten
 
 ## Genesis 18,16
 
@@ -222,7 +244,7 @@ Schlagworte: Wortspiel · Namen
 **Für Fortgeschrittene**
 
 - **„Der EWIGE aber sprach“:** Das Subjekt steht vor dem Verb, die Erzählkette ist unterbrochen. Ein Zuhörer wird nicht genannt. „Sagen“ kann auch „denken“ heißen, wie in 17,17. Dann hören wir eine Überlegung.
-- **Übersetzungen:** Gott hatte *schon vorher* gesprochen: Hirsch, Buber-Rosenzweig („hatte zu sich gesprochen“). Er spricht *jetzt*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Gott hatte es *schon vorher* gesagt oder gedacht: Hirsch, Buber-Rosenzweig („hatte zu sich gesprochen“), Alter, NJPS. Mathews sieht das in der Wortstellung: Der Satz trägt etwas nach. Er denkt es *jetzt*: Wenham, Hamilton.
 - **Stellung des „ich“:** Es steht an zweiter Stelle, denn der Ton liegt auf „verbergen“ (Joüon S. 535).
 
 ## Genesis 18,18
@@ -234,8 +256,8 @@ Schlagworte: Wortspiel · Namen
 **Für Fortgeschrittene**
 
 - **„Wo doch Awraham …“:** Das „und“ knüpft an die Frage davor an. Es nennt, was gegen das Verbergen spricht (Joüon S. 602).
-- **„Gesegnet werden“ oder „sich segnen“?** (weniwrechu, וְנִבְרְכוּ): Der Nifal lässt beides zu. Die Septuaginta übersetzt passiv. HALOT versteht: Die Völker wünschen sich einen Segen, wie Awraham ihn hat. **Davon hängt ab, ob Awraham den Völkern Segen bringt oder ihnen als Vorbild des Segens gilt.** Dieselbe Form steht in 12,3 und 28,14.
-- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Gesegnet werden“: Philippson, Hirsch. Targum Onkelos: „um seinetwillen gesegnet“.
+- **„Gesegnet werden“ oder „sich segnen“?** (weniwrechu, וְנִבְרְכוּ): Der Nifal lässt beides zu. Die Septuaginta übersetzt passiv (ἐνευλογηθήσονται). HALOT versteht: Die Völker wünschen sich einen Segen, wie Awraham ihn hat. **Davon hängt ab, ob Awraham den Völkern Segen bringt oder ihnen als Vorbild des Segens gilt.** Dieselbe Form steht in 12,3 und 28,14.
+- **Übersetzungen:** „*Sich* segnen“: Buber-Rosenzweig, NJPS. „Segen *finden*“: Wenham. „Gesegnet *werden*“: Hirsch, Alter, Hamilton. Targum Onkelos: „um seinetwillen gesegnet“.
 
 Schlagworte: Nifal · Übersetzungsfrage
 
@@ -248,10 +270,19 @@ Schlagworte: Nifal · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Damit“ oder „dass“?** (lema'an ascher, לְמַעַן אֲשֶׁר): Der Ausdruck nennt ein Ziel (Waltke S. 639): Gott hat Awraham erwählt, *damit* er seine Kinder anweist. Im samaritanischen Text fehlt das „ihn“ bei „ich habe erkannt“. Raschi zur Stelle lehnt „ich weiß, dass er …“ ab: Dazu passe das Wort *lema'an* nicht.
-- **Übersetzungen:** „Erwählt, *damit* er“: Zunz-Bibel („ersehen“), Hirsch, Goldschmidt („gekoren“), Buber-Rosenzweig („erkannt“). „Ich liebe ihn, *weil* er“: Philippson. „Ich weiß, *dass* er“: Targum Onkelos, dazu Septuaginta und Peschitta. Beides zugleich: Mendelssohn. **Davon hängt ab, ob Awrahams Erziehung das *Ziel* der Erwählung ist oder ihr *Grund*.**
+- **„Damit“ oder „dass“?** (lema'an ascher, לְמַעַן אֲשֶׁר): Der Ausdruck nennt ein Ziel (Waltke S. 639): Gott hat Awraham erwählt, *damit* er seine Kinder anweist. Raschi zur Stelle lehnt „ich weiß, dass er …“ ab: Dazu passe das Wort *lema'an* nicht.
+- **Übersetzungen:** „Erkannt, *damit* er“: Buber-Rosenzweig. Andere sagen, was „erkennen“ hier meint: „*erwählt*“ (Wenham, NIV), „*herausgehoben*“ (NJPS, NJB, NAB), „in die Arme geschlossen“ (Alter), „mein besonderes Augenmerk auf ihn gerichtet“ (Hirsch), „einen *Bund* mit ihm geschlossen“ (Hamilton). Hamilton verweist auf alte Verträge: Dort „kennt“ ein Großkönig den, den er als seinen Diener anerkennt. „Ich weiß, *dass* er“: Targum Onkelos, dazu Septuaginta (ᾔδειν γὰρ ὅτι) und Peschitta. **Davon hängt ab, ob Awrahams Erziehung das *Ziel* der Erwählung ist oder ob Gott sie nur voraussieht.**
 - **„Den Weg bewahren, *indem* sie Recht tun“** (la'assot, לַעֲשׂוֹת): Der Infinitiv sagt nicht, wozu, sondern wie (Joüon S. 407).
 - **Zweimal „damit“:** Das erste gilt Awrahams Aufgabe, das zweite Gottes Zusage.
+
+**Für Profis**
+
+- **„Ihn erkannt“ oder „gewusst“?**
+  - *Lesarten:* „Ich habe *ihn* erkannt“ (ידעתיו) hat der hebräische Text. Nur „ich habe erkannt“ (ידעתי) hat der Samaritaner. Auch Septuaginta und Vulgata haben kein „ihn“; die Septuaginta sagt: „Ich wusste, dass er gebieten wird.“ (ᾔδειν γὰρ ὅτι συντάξει) Die Peschitta sagt: „Ich weiß *von ihm*, dass er gebieten wird.“
+  - *Wie kam es dazu?* Der Unterschied ist ein Waw am Wortende. Ohne „ihn“ wird aus dem Erwählen ein bloßes Wissen, und der Satz wird leichter.
+  - *Urteil:* Wenham übersetzt nach dem hebräischen Text: „Ich habe ihn erwählt.“ Er vergleicht Amos 3,2, wo „erkennen“ ebenfalls „erwählen“ heißt. **Es geht darum, ob Gott Awraham eine Aufgabe gibt oder nur sein Verhalten kennt.**
+
+Schlagworte: Textvarianten · Übersetzungsfrage
 
 ## Genesis 18,20
 
@@ -262,9 +293,9 @@ Schlagworte: Nifal · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Das Geschrei *Sedoms*“** (sa'akat sedom, זַעֲקַת סְדֹם): Gemeint ist nicht, dass Sedom schreit, sondern das Geschrei *über* Sedom (Gesenius § 128h, Waltke S. 152).
+- **„Das Geschrei *Sedoms*“** (sa'akat sedom, זַעֲקַת סְדֹם): Gemeint ist nicht, dass Sedom schreit, sondern das Geschrei *über* Sedom (Gesenius § 128h, Waltke S. 152). Hamilton widerspricht: „Schreien“ hat im Hebräischen kein Objekt. Also schreien die Städte und ihre Bewohner selbst.
 - **„*Ki*“ heißt hier nicht „weil“:** Es bekräftigt: „Das Geschrei, *ja*, es ist groß“ (Joüon S. 581). HALOT versteht es ebenso.
-- **Übersetzungen:** Bekräftigend: Goldschmidt („wahrlich“), Buber-Rosenzweig („wohl“). Begründend, „da“: Mendelssohn. Einräumend, „obwohl“: Zunz-Bibel, Hirsch. Dann ist das Geschrei groß, und trotzdem prüft Gott in Vers 21 erst nach.
+- **Übersetzungen:** *Bekräftigend*: Buber-Rosenzweig („wohl“), Wenham, NJPS, NRSV, REB. Die NRSV macht einen Ausruf daraus: „*Wie* groß ist das Geschrei!“ *Einräumend*, „wenngleich“: Hirsch. Dann ist das Geschrei groß, und trotzdem prüft Gott in Vers 21 erst nach.
 - **„Ist groß“ oder „ist groß geworden“?** (rabba, רָבָּה): Der Ton liegt auf der ersten Silbe. Das spricht für ein Verb: Das Geschrei ist *angewachsen*. Das Beiwort „groß“ wäre hinten betont. Die Masora hält fest: „einmalig, vorn betont“ (Codex Parma 3289).
 
 Schlagworte: Status constructus · ki
@@ -281,7 +312,9 @@ Schlagworte: Status constructus · ki
 - **„*Ihr* Geschrei“** (hakeza'akatah, הַכְּצַעֲקָתָהּ): Weiblich, Einzahl. Gemeint ist die Stadt.
 - **„Das gekommen *ist*“** (habba'a, הַבָּאָה): Der Betonung nach ist es ein Perfekt. Der Artikel vertritt dann „welches“. Ohne die Akzente könnte es ein Partizip sein, „das kommende“ (Joüon S. 504).
 - **„Haben sie es gänzlich getan?“** (assu kala, עָשׂוּ כָּלָה): *Kala* bedeutet „Vollendung“, oft „Vernichtung“. Zwischen den beiden Wörtern steht im hebräischen Text ein Trennstrich (Pasek). Raschi zur Stelle liest darum zwei Sätze: „Haben sie so getan? *Dann* Vernichtung!“ Luzzatto widerspricht: Dieser Strich sagt auch an vielen anderen Stellen nichts über den Satzbau. Er übersetzt „ganz und gar“. **Davon hängt ab, ob *kala* die Schuld der Stadt beschreibt oder Gottes Strafe.**
-- **Übersetzungen:** Die Strafe, als eigener Ausruf: Mendelssohn („Verderben über sie“), Zunz-Bibel, Philippson, Goldschmidt („Vernichtung“), Buber-Rosenzweig („Vertilgung“). Die *Leute* führen sie herbei: Hirsch. Targum Onkelos fügt an: „wenn sie nicht umkehren“.
+- **Übersetzungen:** Die *Strafe*, als eigener Ausruf: Buber-Rosenzweig („Vertilgung“). Ob sie die Strafe *verdienen*: Wenham. Das *Verderben*, das die Leute selbst anrichten: Alter, ähnlich Hirsch. Alter begründet es mit den Propheten, bei denen „*kala* machen“ klar „Verderben bringen“ heiße. „*Ganz und gar*“: NJPS. Mathews hört beides: Das Wort heißt hier „ganz“, lässt aber das Urteil schon ahnen. Targum Onkelos fügt an: „wenn sie nicht umkehren“.
+
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 18,22
 
@@ -293,8 +326,17 @@ Schlagworte: Status constructus · ki
 
 - **„Awraham aber, *noch er* stehend“** (odennu omed, עוֹדֶנּוּ עֹמֵד): „Noch“ mit der Endung „er“. Der Name steht voran und wird so noch einmal aufgenommen.
 - **Zwei Bewegungen:** Die Männer gehen, Awraham bleibt. Der Gegensatz liegt in der Wortstellung: erst Verb und Subjekt, dann Subjekt und Partizip.
-- **„Schreiberkorrektur“:** Nach alter Überlieferung (Tikkun Soferim) stand hier zuerst: „Der EWIGE aber stand noch vor Awraham.“ Aus Ehrfurcht habe man es umgestellt. Das sagen Bereschit Rabba (49,7) und Raschi zur Stelle.
+- **„Schreiberkorrektur“:** Nach alter Überlieferung (Tikkun Soferim) stand hier zuerst: „Der EWIGE aber stand noch vor Awraham.“ Aus Ehrfurcht habe man es umgestellt. Das sagen Bereschit Rabba (49,7) und Raschi zur Stelle. Mehr dazu unten.
 - **„Vor dem EWIGEN stehen“:** So steht man vor einem Höheren, zum Dienst oder zur Bitte.
+
+**Für Profis**
+
+- **Wer stand vor wem?**
+  - *Lesarten:* „*Awraham* stand noch vor dem EWIGEN“ haben der hebräische Text, der Samaritaner und alle alten Übersetzungen. In einem Rest aus Qumran (8Q1) ist gerade noch „vor“ und der erste Buchstabe des Gottesnamens zu lesen. „*Der EWIGE* stand noch vor Awraham“ steht in keinem dieser Zeugen. Nur die alten Listen der Schreiberkorrekturen und der Midrasch berichten davon.
+  - *Wie kam es dazu?* „Vor jemandem stehen“ heißt oft „ihm dienen“. Das wollte man von Gott nicht sagen. So erklärt es die Überlieferung selbst.
+  - *Urteil:* Umstritten. Alter übersetzt nach der Überlieferung: „während der EWIGE noch vor Awraham stand“. F. I. Andersen stimmt wegen des Satzbaus zu: Die Männer gehen, *der EWIGE* bleibt. Hamilton verteidigt den geschriebenen Text. Keine alte Übersetzung kennt den anderen, und in Exodus 17,6 blieb „ich stehe vor dir“ unverändert. Auch 19,27 sagt, dass *Awraham* vor dem EWIGEN stand; darauf verweist ebenso Wenham.
+
+Schlagworte: Textvarianten
 
 ## Genesis 18,23
 
@@ -307,6 +349,9 @@ Schlagworte: Status constructus · ki
 - **„Willst du *wirklich* wegraffen?“** (ha'af tispe, הַאַף תִּסְפֶּה): *Af* gibt der Frage Schärfe. In Vers 13 stand es in Saras Frage. „Wegraffen“ kehrt in 19,15 und 19,17 bei Lot wieder.
 - **„Wirklich“ oder „im Zorn“?** *Af* heißt auch „Zorn“, wie in 49,7. So hören es Targum Onkelos und die Peschitta: „Willst du *im Zorn* …?“ Raschi zur Stelle nennt beide Deutungen.
 - **„*Mit* dem Frevler“** (im, עִם): Nicht nur „zusammen mit“, sondern „genauso wie“.
+- **Übersetzungen:** *Zaddik* und *rascha* sind Wörter für das Leben und für das Gericht. „*Unschuldig*“ und „schuldig“: Alter, Hamilton, NJPS, NAB. „*Gerecht*“ und „frevelhaft“: Wenham, NIV, NRSV. Hirsch mischt: „den Gerechten mit dem *Schuldigen*“. „Den *Bewährten* mit dem Frevler“: Buber-Rosenzweig. Hamilton führt als Grund an: Gemeint sind keine vollkommenen Menschen, sondern solche, die im Vergleich mit den Leuten von Sedom ohne Schuld sind.
+
+Schlagworte: Übersetzungsfrage
 
 ## Genesis 18,24
 
@@ -318,13 +363,14 @@ Schlagworte: Status constructus · ki
 **Für Fortgeschrittene**
 
 - **„Dem Ort vergeben“** (tissa lammakom, תִשָּׂא לַמָּקוֹם): Wörtlich „dem Ort *tragen*“. Das Objekt „Schuld“ ist weggelassen. „Tragen“ stand schon in 4,13 neben „Schuld“.
+- **Übersetzungen:** „*Vergeben*“ oder „verzeihen“: Hirsch, NJPS, NRSV. „*Verschonen*“: Alter, Wenham, Hamilton, NIV. Wörtlich „*tragen*“: Buber-Rosenzweig. In Vers 26 sagt auch Alter „vergeben“.
 - **Was er verlangt:** Er bittet nicht, die Gerechten herauszuholen. Der *ganze Ort* soll ihretwegen verschont werden.
 
 ## Genesis 18,25
 
 **Für Anfänger**
 
-- **„Fern sei es dir!“** (chalila lecha, חָלִלָה לְּךָ): Ausruf der Abwehr. Er steht zweimal im Vers. Nach HALOT kommt er von „entweiht, profan“ (חלל). Hirsch übersetzt darum: „Entweihung wäre es dir“.
+- **„Fern sei es dir!“** (chalila lecha, חָלִלָה לְּךָ): Ausruf der Abwehr. Er steht zweimal im Vers. Nach HALOT kommt er von „entweiht, profan“ (חלל). Hirsch übersetzt darum: „Entweihung wäre es dir“. Ebenso Hamilton: „Fern sei es dir“ sei zu schwach.
 - **„Richter“ und „Recht“** (schofet, mischpat, שֹׁפֵט, מִשְׁפָּט): Beide Wörter kommen von derselben Wurzel. Wer Richter heißt, muss Recht tun.
 
 **Für Fortgeschrittene**
@@ -356,7 +402,7 @@ Schlagworte: Frage · Vergleich · Leitwort
 **Für Fortgeschrittene**
 
 - **„Ich habe mich unterfangen“** (ho'alti, הוֹאַלְתִּי): Hifil. Das Verb heißt „sich entschließen“. Hier hört man die Bescheidenheit mit: „sich erdreisten“.
-- **Übersetzungen:** Awraham *wagt* es: Zunz-Bibel („unterstehe mich“), Philippson, Goldschmidt, Buber-Rosenzweig („vorgewagt“). Er hat nun einmal *angefangen*: Mendelssohn, Hirsch.
+- **Übersetzungen:** Awraham *wagt* es: Buber-Rosenzweig („vorgewagt“), Alter, Hamilton, NJPS. Er hat nun einmal *angefangen*: Hirsch, ähnlich Wenham.
 - **„*Obwohl* ich Staub bin“** (we'anochi, וְאָנֹכִי): Ein einfaches „und“ kann einen Gegensatz ausdrücken (Joüon S. 602).
 - **„Zu meinem Herrn“** (adonaj, אֲדֹנָי): Dieselbe Form wie in Vers 3. Hier ist Gott gemeint.
 
@@ -383,8 +429,17 @@ Schlagworte: Zahlen · Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **„Ich werde es nicht *tun*“** (e'esse, אֶעֱשֶׂה): Was, wird nicht ausgesprochen. Der samaritanische Text hat hier und in Vers 30 „ich werde nicht *vernichten*“, wie in den Versen 28, 31 und 32. So übersetzen auch Septuaginta und Peschitta.
+- **„Ich werde es nicht *tun*“** (e'esse, אֶעֱשֶׂה): Was, wird nicht ausgesprochen. In den Versen 28, 31 und 32 sagt Gott dagegen „ich werde nicht *vernichten*“ (siehe unten).
 - **„Um *der* Vierzig willen“:** Mit Artikel, denn die Zahl war gerade genannt (Joüon S. 494).
+
+**Für Profis**
+
+- **„Nicht tun“ oder „nicht vernichten“?**
+  - *Lesarten:* „Ich werde es nicht *tun*“ (אעשה) hat der hebräische Text hier und in Vers 30. „Ich werde nicht *vernichten*“ (οὐ μὴ ἀπολέσω, אשחית) hat der Samaritaner an beiden Stellen, ebenso Septuaginta und Peschitta.
+  - *Wie kam es dazu?* In den Versen 28, 31 und 32 steht „vernichten“. Die anderen Zeugen gleichen die beiden abweichenden Antworten an.
+  - *Urteil:* Wenham hält „vernichten“ für eine solche Angleichung. Den Wechsel im hebräischen Text findet er sinnvoll: Erst sagt Gott das blasse „tun“, in Vers 31 kehrt das harte „vernichten“ zurück. Awraham merkt daran, dass er nicht mehr viel weiter bitten kann.
+
+Schlagworte: Textvarianten
 
 ## Genesis 18,30
 

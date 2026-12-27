@@ -25,7 +25,7 @@ Im Hebräischen heißt er meist mit der langen Form *Jehoasch* (יְהוֹאָש
 **3 Joasch tut, was in den Augen des Ewigen recht ist, alle seine Tage, da ihn der Priester Jehojada unterwies.**
 Von keinem anderen König steht hier ein Lehrer.
 - *Sein ganzes Leben oder nur, solange Jehojada lebte?* Der Satz lässt sich auf zwei Arten lesen. Es hängt daran, worauf sich *ascher horahu* (אֲשֶׁר הוֹרָהוּ), „da er ihn unterwies“, bezieht.
-  - Nur solange: So Radak, Ralbag, Daʿat Mikra und Abarbanel. „Alle seine Tage, *in denen* Jehojada ihn unterwies“. Die Septuaginta übersetzt so, und die Chronik sagt es offen: „alle Tage des Priesters Jehojada“, *kol jeme Jehojada ha-kohen* (כָּל־יְמֵי יְהוֹיָדָע הַכֹּהֵן, 2 Chr 24,2). Als der Lehrer starb, verließ der Schüler den Weg.
+  - Nur solange: So Radak, Ralbag, Daʿat Mikra und Abarbanel. „Alle seine Tage, *in denen* Jehojada ihn unterwies“ (ἃς ἐφώτισεν αὐτόν). Die Septuaginta übersetzt so, und die Chronik sagt es offen: „alle Tage des Priesters Jehojada“, *kol jeme Jehojada ha-kohen* (כָּל־יְמֵי יְהוֹיָדָע הַכֹּהֵן, 2 Chr 24,2). Als der Lehrer starb, verließ der Schüler den Weg.
   - Sein Leben lang: So lesen es die überlieferten Satzzeichen des hebräischen Textes. Sie setzen nach „alle seine Tage“, *kol jamaw* (כָּל־יָמָיו), eine Pause. Er tat das Rechte immer, *weil* Jehojada ihn gelehrt hatte. Dazu passt, dass auch sein Sohn Amazja später gelobt wird, er habe gehandelt „wie sein Vater Joasch“ (14,3; Cogan/Tadmor). Daʿat Mikra überlegt, wie das zur Chronik passt. Vielleicht steht „alle“ für „die meisten“. Oder Joaschs schweres Ende hatte seine Schuld gesühnt.
 - *Lob mit einem Haken:* Sonst werden Könige mit David oder mit ihrem Vater verglichen. Joasch wird an einem Priester gemessen. Alles Gute an ihm kommt von einem anderen (nach Olam ha-Tanach). Helfgot sieht darin sein Wesen: Er lässt sich leiten, zum Guten wie zum Schlechten.
 
@@ -44,11 +44,11 @@ Nun redet zum ersten Mal der König selbst. In Kap. 11 hatte er kein Wort gesagt
   - „Silber der Musterung“, *kesef over* (כֶּסֶף עוֹבֵר): der halbe Schekel. Ihn gab jeder, der zu den Gemusterten „hinübertrat“, *ha-over* (הָעֹבֵר, Ex 30,13).
   - „Silber nach dem Schätzwert“, *kesef nafschot erko* (כֶּסֶף נַפְשׁוֹת עֶרְכּוֹ): Man konnte Gott den „Wert“ eines Menschen versprechen. Für jedes Alter gab es eine feste Summe (Lev 27,1–8).
   - Freiwillige Gaben: „alles Silber, das jemandem in den Sinn kommt“.
-  - Eine andere Lesart: In der Septuaginta fehlt die Musterung. Dort ist nur vom Schätzwert die Rede.
+  - Eine andere Lesart: In der Septuaginta fehlt die Musterung. Dort ist nur vom Schätzwert (συντιμήσεως) die Rede.
 - *Gab es schon Münzen?* Nein. *Kesef* (כֶּסֶף) ist Silber in Stücken, das man wog. Münzen kamen erst in der persischen Zeit in Gebrauch (Alter, Olam ha-Tanach, McKenzie).
 - *Wer ist „sein Bekannter“?* Das Wort *makkaro* (מַכָּרוֹ) kommt nur hier und in V. 8 vor.
   - Jemand, den der Priester kennt: So Raschi, Ralbag, Daʿat Mikra und Cogan/Tadmor. Jeder Priester hatte Leute, die ihm regelmäßig ihre Gaben brachten.
-  - Ein Beamter am Tempel, der den Wert der Gaben schätzte: So McKenzie und als zweite Möglichkeit Olam ha-Tanach. Das Wort käme dann von „verkaufen“. In Listen aus Ugarit stehen solche *mkrm* neben den Priestern. Auch die Septuaginta dachte an „Verkauf“.
+  - Ein Beamter am Tempel, der den Wert der Gaben schätzte: So McKenzie und als zweite Möglichkeit Olam ha-Tanach. Das Wort käme dann von „verkaufen“. In Listen aus Ugarit stehen solche *mkrm* neben den Priestern. Auch die Septuaginta dachte an „Verkauf“ (πράσεως).
 - *Wie war das gedacht?* Die Priester bekommen das Geld und übernehmen dafür die Baukosten (Raschi, Daʿat Mikra). Nach der Chronik sollten sie dafür durch die Städte Jehudas ziehen, Jahr für Jahr und schnell (2 Chr 24,5). Alex Israel findet den Plan zunächst vernünftig. Unter den Baalskönigen hatte die Begeisterung für den Tempel nachgelassen. Wer hätte besser werben können als die Priester? Daʿat Mikra vermutet noch etwas: Viele Fromme hatten lange nichts gegeben, weil sie fürchteten, ihre Gaben würden beim Baal landen. Darum brauchte es eine eigene Sammlung.
 - *Und womit bezahlte man dann die täglichen Opfer?* Dafür war der halbe Schekel eigentlich da. Radak (bei Alex Israel und Daʿat Mikra) vermutet: In den schlimmen Jahren hatten Fromme ihre Abgabe zurückgelegt. Jetzt kam vieles nach, und so reichte es für beides.
 
@@ -178,7 +178,7 @@ Hier verweist das Buch auf eine andere Schrift. Wer Joaschs Ende verstehen will,
 - *Wo ist das Haus Millo?* *Bet Millo* (בֵּית מִלֹּא) war wohl ein befestigtes Gebäude auf der Aufschüttung in der Davidsstadt (Cogan/Tadmor, Olam ha-Tanach; mehr zu 1 Kön 9,15). *Silla* (סִלָּא) kommt nur hier vor. Daʿat Mikra nennt den Vorschlag, dass es das heutige Dorf Silwan am Hang gegenüber ist. Sicher ist das nicht.
 
 **22 Seine Diener Jozachar, der Sohn Schimats, und Jehosawad, der Sohn Schomers, schlagen ihn, und er stirbt. Man begräbt ihn bei seinen Vätern in der Davidsstadt. Sein Sohn Amazja wird König an seiner Stelle.**
-- *Heißt der erste Jozachar oder Josawad?* Die Handschriften gehen auseinander. In manchen, auch im berühmten Codex von Leningrad, steht *Josawad* (hier וְיוֹזָבָד), dann hätten beide Täter fast denselben Namen. Viele andere und das Targum haben „Jozachar“, und auch in der Septuaginta klingt es so.
+- *Heißt der erste Jozachar oder Josawad?* Die Handschriften gehen auseinander. In manchen, auch im berühmten Codex von Leningrad, steht *Josawad* (hier וְיוֹזָבָד), dann hätten beide Täter fast denselben Namen. Viele andere und das Targum haben „Jozachar“, und auch in der Septuaginta klingt es so (Ἰεζιχάρ).
   - Ein versteckter Hinweis? „Jozachar“ bedeutet „Der Ewige gedenkt“, genau wie „Secharja“. Daʿat Mikra überlegt, ob der Name an den ermordeten Propheten erinnern soll.
 - *Ammoniterin und Moabiterin:* In der Chronik sind Schimat und Schimrit die *Mütter* der Täter, eine aus Ammon und eine aus Moab (2 Chr 24,26).
   - Undank gegen Undank: So die Mechilta, ein alter Midrasch (Amalek 1; bei Alex Israel und Cogan/Tadmor). Ammon und Moab galten als undankbare Völker (vgl. Dtn 23,4–5). Undankbare sollen den Undankbaren bestrafen.

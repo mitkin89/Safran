@@ -10,7 +10,6 @@
 - **Zweimal das Subjekt vorn:** „*Awraham* war alt“, „*der EWIGE* hatte gesegnet“. Das ist Hintergrund. Die Handlung beginnt in Vers 2 (siehe Karte „Das Subjekt vor dem Verb“).
 - **„Er war alt geworden“** (saken, זָקֵן): Perfekt für einen Zustand, der eingetreten ist (Waltke S. 492).
 - **Was ist „alles“?** Das Wort bleibt offen. Der Talmud (Bawa Batra 16b) streitet darüber: Hatte Awraham eine Tochter oder gerade keine? Eine Meinung liest *Ba-kol* als ihren Namen.
-- **Übersetzungen:** „*In* allem“ oder „*mit* allem“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Ein *Ort*, „überall“: Mendelssohn, ähnlich Goldschmidt („allenthalben“).
 
 ## Genesis 24,2
 
@@ -46,8 +45,8 @@
 **Für Fortgeschrittene**
 
 - **Betontes Ziel:** „*In mein Land und zu meiner Verwandtschaft* sollst du gehen“. Das Ziel steht vor dem Verb, im Gegensatz zu den Töchtern Kenaans.
-- **Verwandte oder Geburtsort?** *Moledet* kann beides heißen. HALOT nimmt hier „Verwandte“. Die Septuaginta übersetzt das Wort gleich doppelt: „wo ich geboren wurde“ und „zu meinem Stamm“.
-- **Übersetzungen:** „Verwandtschaft“: Mendelssohn, Hirsch, Buber-Rosenzweig. „Geburtsort“: Zunz-Bibel, Philippson, ähnlich Goldschmidt („Geburtsstätte“). **Davon hängt ab, ob der Knecht eine Familie oder nur eine Gegend suchen soll.**
+- **Verwandte oder Geburtsort?** *Moledet* kann beides heißen. HALOT nimmt hier „Verwandte“. Die Septuaginta übersetzt das Wort gleich doppelt: „wo ich geboren wurde“ (οὗ ἐγενόμην) und „zu meinem Stamm“ (εἰς τὴν φυλήν μου).
+- **Übersetzungen:** „Verwandtschaft“ oder „Sippe“: Hirsch, Buber-Rosenzweig, Wenham, NIV. „Geburtsort“: Alter, Hamilton. **Davon hängt ab, ob der Knecht eine Familie oder nur eine Gegend suchen soll.**
 - **Nur *ki*, nicht *ki im*:** Das volle „sondern“ heißt *ki im* (כי אם). So hat es hier der samaritanische Text. Die Masora warnt vor genau dieser Änderung: Der Vers gehört zu denen, in denen man *im* erwartet, und es steht nicht da (Codex Parma 3289).
 
 ## Genesis 24,5
@@ -86,7 +85,7 @@
 - **„*Er* wird senden“** (hu, הוּא): Der Satz nennt den EWIGEN, fügt drei Nebensätze an und nimmt ihn mit „er“ wieder auf (vgl. Waltke S. 294 Anm. 22). Alles, was Gott schon getan hat, begründet so die Hoffnung.
 - **Ein Zitat:** „Deinem Samen gebe ich dieses Land“ steht wörtlich in 12,7.
 - **„Land meiner *moledet*“:** Hier passt „Heimat, Geburtsland“ besser als „Verwandtschaft“. HALOT versteht: das Land, aus dem man stammt.
-- **Übersetzungen:** Land der *Geburt*: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Land der *Verwandtschaft*: Mendelssohn, Buber-Rosenzweig.
+- **Übersetzungen:** Land der *Geburt*: Hirsch, Alter, Hamilton, NIV. Land der *Verwandtschaft* oder *Sippe*: Buber-Rosenzweig, Wenham.
 
 Schlagworte: Wortstellung · Zitat
 
@@ -116,14 +115,14 @@ Schlagworte: Wortstellung · Zitat
 
 **Für Anfänger**
 
-- **„Zehn Kamele“** (asara gemallim, עֲשָׂרָה גְמַלִּים): „Kamel“ ist aus dem Hebräischen *gamal* über das Griechische zu uns gekommen.
+- **„Zehn Kamele“** (asara gemallim, עֲשָׂרָה גְמַלִּים): „Kamel“ ist aus dem Hebräischen *gamal* über das Griechische (κάμηλος) zu uns gekommen.
 - **„Aram-Naharajim“** (אֲרַם נַהֲרַיִם): „Aram der Flüsse“, von *nahar*, „Fluss“.
 
 **Für Fortgeschrittene**
 
 - **Zwei Flüsse?** Die Endung *-ajim* sieht wie eine Zweizahl aus. HALOT versteht das Land im großen Bogen des Eufrat, bis zum Fluss Chabur. Targum Onkelos sagt „Aram am Eufrat“. Buber-Rosenzweig bleiben bei zwei Strömen: „Zwiestromland“. „Aram“ braucht den Zusatz, weil es mehrere Gebiete dieses Namens gibt (Joüon S. 451).
 - **„Allerlei Gut“** (kol tuw, כָל־טוּב): „Alles Gut seines Herrn“ oder „allerlei Kostbarkeiten“. HALOT wählt das Zweite. Luzzatto begründet es: *Tuw* ist nicht der Besitz überhaupt, sondern das Erlesene.
-- **Übersetzungen:** „*Allerlei*“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („allerart Gut“). „*Von allen* Gütern“: Mendelssohn. „*Alles beste*“: Hirsch.
+- **Übersetzungen:** „*Allerlei*“: Buber-Rosenzweig („allerart Gut“), Hamilton, Wenham, NIV. „*Alles Gut*“: Alter. „*Alles beste*“: Hirsch.
 
 ## Genesis 24,11
 
@@ -148,6 +147,7 @@ Schlagworte: Wortstellung · Zitat
 
 - **Kein Objekt:** *Was* Gott fügen soll, sagt der Knecht nicht. Man ergänzt „das Erwünschte“.
 - **Ein langer Ton:** Über „er sprach“ (wajomar, וַיֹּאמַר) steht das Lesezeichen Schalschelet. In der Tora gibt es das nur viermal: hier und in 19,16, 39,8 und Levitikus 8,23.
+- **Übersetzungen:** „*Füge* es“, also: Lass es geschehen: Hirsch, Buber-Rosenzweig. „Gib mir *Gelingen*“ oder „Glück“: Alter, Hamilton, NIV. „*Führe* mich“: Wenham, denn der Hifil zeigt für ihn, dass Gott das Geschehen lenkt.
 
 Schlagworte: Gebet · Lesezeichen
 
@@ -172,7 +172,7 @@ Schlagworte: Gebet · Lesezeichen
 
 - **„Du hast bestimmt“** (hochachta, הֹכַחְתָּ): Das Verb heißt sonst oft „zurechtweisen“ oder „entscheiden“. Mit *le-* heißt es „für jemanden bestimmen“.
 - **„Daran“ oder „durch sie“?** (bah, בָהּ): Weiblich steht oft für „dies“: „daran werde ich erkennen“ (Joüon S. 523, Waltke S. 305). Der Form nach kann auch das Mädchen gemeint sein.
-- **Übersetzungen:** „An *ihr*“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „*Daran*“: Goldschmidt.
+- **Übersetzungen:** „An *ihr*“: Hirsch, Buber-Rosenzweig, Hamilton. „*Daran*“: Alter, Wenham, NIV.
 - **Bitte und Zeichen:** Er bittet nur für sich. Dass sie von selbst auch die Kamele nennt, ist das Zeichen.
 
 ## Genesis 24,15
@@ -186,7 +186,13 @@ Schlagworte: Gebet · Lesezeichen
 
 - **Eine seltene Form nach *terem*:** Sonst folgt meist das Imperfekt, hier das Perfekt *killa* (כִּלָּה). Joüon (S. 342) und Gesenius (§ 107c) bezweifeln darum die Lesung. In Vers 45 steht das Imperfekt.
 - **„Und siehe, Riwka“:** Der Leser erfährt sofort Namen und Familie. Der Knecht sieht nur eine Frau mit einem Krug und muss in Vers 23 fragen.
-- **Variante:** Der samaritanische Text hat „zu reden *in seinem Herzen*“, wie in Vers 45. Auch die Septuaginta sagt es ähnlich.
+
+**Für Profis**
+
+- **Betete der Knecht laut oder leise?**
+  - *Lesarten:* Im hebräischen Text endet er einfach „zu reden“. Der Samaritaner fügt an: „zu seinem Herzen“ (אל לבו). Ähnlich hat die Septuaginta „in seinem Sinn“ (ἐν τῇ διανοίᾳ), und auch die Vulgata kennt den Zusatz.
+  - *Wie kam es dazu?* In Vers 45 erzählt der Knecht selbst, er habe „zu meinem Herzen“ geredet. Von dort wanderten die Worte hierher. Dasselbe geschah in umgekehrter Richtung: In Vers 45 ergänzen der Samaritaner und die Peschitta „ein wenig Wasser aus deinem Krug“ nach Vers 17.
+  - *Urteil:* Wenham sieht an beiden Stellen eine Angleichung, Mathews ebenso hier in Vers 15. **Im kürzeren Text erfährt der Leser erst spät, dass das Gebet still war.**
 
 Schlagworte: Zeitformen · Textvarianten
 
@@ -201,6 +207,7 @@ Schlagworte: Zeitformen · Textvarianten
 
 - **Doppelt gesagt:** „Jungfrau“ (betula, בְּתוּלָה) und „kein Mann hatte sie erkannt“. Der zweite Satz macht das erste Wort eindeutig. „Erkennen“ wie in 4,1.
 - **Drei kurze Verben:** Sie stieg hinab, füllte, stieg herauf. Der Knecht kommt noch nicht zu Wort.
+- **Übersetzungen:** *Betula* heißt „Jungfrau“: Hirsch, Buber-Rosenzweig, Alter, Hamilton, NIV. „Im heiratsfähigen Alter“: Wenham. Er versteht das Wort als Angabe des Alters, denn in Joel 1,8 trauert eine *Betula* um ihren Mann. Dass Riwka unberührt ist, sagt für ihn erst der zweite Satz.
 
 ## Genesis 24,17
 
@@ -235,7 +242,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Zwei Sätze für „als“:** „Sie beendete das Tränken, und sie sagte“ heißt: „*Als* sie ihn getränkt hatte, sagte sie“ (Gesenius § 164b, Joüon S. 585).
-- **„Bis sie fertig sind“** (ad im killu, עַד אִם־כִּלּוּ): Perfekt für etwas, das in der Zukunft abgeschlossen sein wird (vgl. Joüon S. 336, Merwe S. 158). Die Septuaginta hörte in *killu* das Wort *kol*, „alle“: „bis *alle* getrunken haben“.
+- **„Bis sie fertig sind“** (ad im killu, עַד אִם־כִּלּוּ): Perfekt für etwas, das in der Zukunft abgeschlossen sein wird (vgl. Joüon S. 336, Merwe S. 158). Die Septuaginta hörte in *killu* das Wort *kol*, „alle“: „bis *alle* getrunken haben“ (ἕως ἂν πᾶσαι πίωσιν).
 - **Mehr als das Zeichen:** In Vers 14 erwartete er „ich will tränken“. Sie sagt „ich will schöpfen, *bis sie genug getrunken haben*“.
 
 ## Genesis 24,20
@@ -260,7 +267,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Er betrachtete sie“** (mischta'e, מִשְׁתָּאֵה): In dieser Form steht das Verb nur hier. Die Herkunft ist unsicher. HALOT verbindet es mit „schauen“ (שׁעה) und übersetzt „genau hinsehen“, Waltke „unverwandt anschauen“ (S. 428).
-- **Übersetzungen:** Er *staunt*: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Er wartet und *betrachtet* sie: Targum Onkelos.
+- **Übersetzungen:** Er *staunt*: Hirsch, Buber-Rosenzweig. Er *starrt* sie an: Alter, Wenham, Hamilton. Er *beobachtet* sie genau: Targum Onkelos, NIV.
 - **Schauen oder trinken?** Im samaritanischen Text fehlt ein Alef (משתה). Dann klingt das Wort nach „trinken“ (שׁתה). Die Peschitta hat wohl beides nebeneinander: „trinken“ und „betrachten“.
 - **Er schweigt, um zu wissen:** „Schweigend“ (macharisch, מַחֲרִישׁ) steht ohne „und“ daneben. Das Zeichen ist erfüllt, aber er weiß noch nicht, wer sie ist.
 
@@ -276,8 +283,17 @@ Schlagworte: Seltene Wörter · Leitwort
 **Für Fortgeschrittene**
 
 - **„Zehn Gold“** (asara sahaw, עֲשָׂרָה זָהָב): „Schekel“ ist weggelassen (Waltke S. 278).
-- **„Er nahm“, aber gab er?** Ein Verb des Gebens fehlt. Der samaritanische Text ergänzt nach dem Ring: „und legte ihn an ihre Nase“.
+- **„Er nahm“, aber gab er?** Ein Verb des Gebens fehlt. Der samaritanische Text ergänzt eines (siehe unten).
 - **Gewicht als kleiner Satz:** „Ein Beka sein Gewicht“, ohne „dessen“ (Joüon S. 559).
+
+**Für Profis**
+
+- **Legt er ihr den Schmuck schon an?**
+  - *Lesarten:* Im hebräischen Text „nahm“ der Mann den Ring und die Armreife; was er damit tat, steht nicht da. Der Samaritaner ergänzt: „und er legte ihn an ihre Nase“ (וישם על אפה).
+  - *Wie kam es dazu?* So erzählt es der Knecht später in Vers 47. Der Zusatz gleicht den ersten Bericht an den zweiten an.
+  - *Urteil:* Wenham verweist auf Vers 47 als Vorbild. Mathews baut auf den kürzeren Text: Hier *nahm* der Mann den Schmuck nur hervor, und angelegt hat er ihn vielleicht erst nach der Frage. **Dann widersprechen sich die beiden Berichte nicht.**
+
+Schlagworte: Textvarianten
 
 ## Genesis 24,23
 
@@ -289,7 +305,7 @@ Schlagworte: Seltene Wörter · Leitwort
 **Für Fortgeschrittene**
 
 - **„*Im* Haus deines Vaters“** (bet awich, בֵּית־אָבִיךְ): „Im“ steht nicht da. Bei „Haus“ genügt oft das bloße Wort als Ortsangabe (Joüon S. 429, Waltke S. 170).
-- **Übersetzungen:** Platz *im* Haus: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Das Haus selbst *ist* der Platz: Hirsch.
+- **Übersetzungen:** Ist *im* Haus Platz? So fast alle, von Buber-Rosenzweig bis Alter. *Ist* das Haus selbst „eine Stätte für uns“? So Hirsch, der sich an den Wortlaut ohne „im“ hält.
 - **„Zu übernachten“** (lalin, לָלִין): Sonst heißt der Infinitiv *lalun*, so auch in Riwkas Antwort in Vers 25 (Gesenius § 73b).
 
 ## Genesis 24,24
@@ -333,9 +349,9 @@ Schlagworte: Seltene Wörter · Leitwort
 **Für Fortgeschrittene**
 
 - **„Ich, geführt hat mich der EWIGE“** (anochi, אָנֹכִי): „Ich“ steht frei voran und wird im Verb als „mich“ aufgenommen: „*Was mich betrifft* …“ (Waltke S. 77).
-- **Übersetzungen:** Ein Satz, „mich hat er geführt“: Zunz-Bibel, Buber-Rosenzweig („Ich da, geleitet“), Targum Onkelos. „*Ich bin* auf dem Weg“ als eigener Satz: Mendelssohn, Philippson, Hirsch, Goldschmidt („noch bin ich unterwegs“). **Davon hängt ab, ob der Knecht nur von Gottes Führung spricht oder auch staunt, dass er noch unterwegs ist und schon am Ziel.**
+- **Übersetzungen:** Ein Satz, „mich hat er geführt“: Buber-Rosenzweig („Ich da, geleitet“), Targum Onkelos, Alter, Wenham, Hamilton. „*Ich* — bin noch auf dem Wege“ als eigener Satz: Hirsch. **Davon hängt ab, ob der Knecht nur von Gottes Führung spricht oder auch staunt, dass er noch unterwegs ist und schon am Ziel.**
 - **„Güte und Treue“** (chasdo wa'amitto, חַסְדּוֹ וַאֲמִתּוֹ): Zwei Wörter für eines: verlässliche Güte. Die Bitte aus Vers 12 ist erhört.
-- **„Brüder“** (ache, אֲחֵי): Hier Verwandte. Mit denselben Buchstaben kann man auch *achi* lesen, „des *Bruders*“. So verstanden es Septuaginta und Peschitta. In Vers 48 steht wirklich *achi*. Die Masora stellt beide Stellen gegenüber: zuerst *ache*, dann *achi* (Vatikan, hebr. Hs. 14).
+- **„Brüder“** (ache, אֲחֵי): Hier Verwandte. Mit denselben Buchstaben kann man auch *achi* lesen, „des *Bruders*“. So verstanden es Septuaginta (τοῦ ἀδελφοῦ) und Peschitta, und so übersetzt auch Hamilton. In Vers 48 steht wirklich *achi*. Die Masora stellt beide Stellen gegenüber: zuerst *ache*, dann *achi* (Vatikan, hebr. Hs. 14).
 
 ## Genesis 24,28
 
@@ -394,7 +410,7 @@ Schlagworte: Infinitiv · Textvarianten
 **Für Fortgeschrittene**
 
 - **Wer handelt?** „Der Mann“ kam ins Haus. Wer band dann los und gab Wasser für „*seine* Füße“? Wahrscheinlich Lawan. Der Text wechselt die Person, ohne es zu sagen.
-- **Übersetzungen:** Der *Mann* selbst: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. Unbestimmt: Mendelssohn („man sattelte“). Geteilt: Buber-Rosenzweig. Der Mann zäumt ab, „man“ gibt Futter.
+- **Übersetzungen:** Der *Mann* selbst: Hirsch, Alter. *Lawans Leute* oder unbestimmt „man“: Wenham, Hamilton, NIV, NJPS, NAB, REB. Mathews hält die Unschärfe für Absicht: Es soll wirken, als sorge Lawan selbst für alles. Geteilt: Buber-Rosenzweig. Der Mann zäumt ab, „man“ gibt Futter.
 - **„Die Männer, die bei ihm waren“:** Erst hier erfahren wir, dass der Knecht Begleiter hat.
 
 ## Genesis 24,33
@@ -405,9 +421,9 @@ Schlagworte: Infinitiv · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Geschrieben und gelesen:** Im Text steht ויישם, gelesen wird *wajussam* (וַיּוּשַׂם), „es wurde hingestellt“. Die Form kann ein altes Passiv zum Kal sein (Gesenius § 73f, Joüon S. 206). Der samaritanische Text schreibt wie die Lesung. Die Septuaginta folgt wohl der Schreibung: „*er* setzte vor“.
+- **Geschrieben und gelesen:** Im Text steht ויישם, gelesen wird *wajussam* (וַיּוּשַׂם), „es wurde hingestellt“. Die Form kann ein altes Passiv zum Kal sein (Gesenius § 73f, Joüon S. 206). Der samaritanische Text schreibt wie die Lesung. Die Septuaginta folgt wohl der Schreibung: „*er* setzte vor“ (παρέθηκεν).
 - **„Meine Worte“** (dewaraj, דְּבָרָי): Das, was ich zu sagen *habe* (Joüon S. 436), also mein Auftrag.
-- **„Rede!“** (dabber, דַּבֵּר): Nach unserem Text antwortet *einer*: „und er sagte“. Septuaginta, Peschitta und der samaritanische Text haben die Mehrzahl: „und *sie* sagten“.
+- **„Rede!“** (dabber, דַּבֵּר): Nach unserem Text antwortet *einer*: „und er sagte“. Septuaginta, Peschitta und der samaritanische Text haben die Mehrzahl: „und *sie* sagten“ (καὶ εἶπαν).
 
 Schlagworte: Ketiv und Qere · Passiv
 
@@ -440,7 +456,15 @@ Schlagworte: Ketiv und Qere · Passiv
 **Für Fortgeschrittene**
 
 - **„Er gab ihm alles“:** Neu gegenüber dem Anfang des Kapitels. Der Erzähler selbst berichtet es erst in 25,5, mit fast denselben Worten.
-- **Variante:** Der samaritanische Text hat „nach *seinem* Altwerden“, also Awrahams. Ebenso die Septuaginta.
+
+**Für Profis**
+
+- **Wer war alt geworden?**
+  - *Lesarten:* „Nach *ihrem* Altwerden“ (זקנתה), also Saras, hat der hebräische Text. „Nach *seinem* Altwerden“ (μετὰ τὸ γηρᾶσαι αὐτόν, זקנתו), also Awrahams, haben der Samaritaner und die Septuaginta.
+  - *Wie kam es dazu?* Der Unterschied ist ein einziger Buchstabe am Wortende, He oder Waw. Wenham vergleicht 21,7: Dort sagt Sara, sie habe einen Sohn für *sein* Alter geboren.
+  - *Urteil:* Mathews zieht den hebräischen Text vor, weil das Kapitel die Mütter hervorhebt, Sara wie Milka. Die andere Lesart erklärt er aus dem nächsten Satz: „Er gab ihm alles“ meint Awraham, und darum sollte er schon vorher genannt sein.
+
+Schlagworte: Textvarianten
 
 ## Genesis 24,37
 
@@ -459,7 +483,6 @@ Schlagworte: Ketiv und Qere · Passiv
 
 - **Was anders ist als in Vers 4:** Aus „mein Land und meine *moledet*“ wird „das Haus meines Vaters und meine Familie“ (mischpachti, מִשְׁפַּחְתִּי). So hören die Gastgeber, dass sie gemeint sind.
 - **„Sondern“ oder ein Schwur?** (im lo, אִם־לֹא): Nach einer Verneinung kann es „sondern“ heißen. Sonst leitet *im lo* einen Schwur ein: „wahrlich, du sollst gehen“ (vgl. die Karte „Schwören mit „wenn““). Der samaritanische Text hat *ki im*, das gewöhnliche „sondern“.
-- **Übersetzungen:** „Sondern, vielmehr“: Targum Onkelos, Mendelssohn, Hirsch, Goldschmidt, HALOT, ähnlich Buber-Rosenzweig („nein!“). Ein Schwur, „wenn du *nicht* gehst“: Zunz-Bibel, Philippson.
 
 ## Genesis 24,39
 
@@ -516,7 +539,7 @@ Schlagworte: Schreibung · Nacherzählung
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen zu „junge Frau“** (ha-alma, הָעַלְמָה): „Mädchen“: Mendelssohn, Hirsch, ebenso Targum Onkelos. „Jungfrau“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Mädchen“ oder „junge Frau“: Hirsch, Targum Onkelos, Hamilton, Alter. „Jungfrau“ (παρθένος): Buber-Rosenzweig, ebenso die Septuaginta.
 - **Was anders ist als in Vers 14:** Statt „neige deinen Krug“ steht „gib mir ein wenig Wasser zu trinken“, fast wie in Vers 17. Das seltene „schlürfen“ ersetzt der Knecht durch das gewöhnliche Wort.
 - **Lange Kette:** „Die herauskommt …, *und* ich sage …, *und* sie sagt“. Nach dem Partizip führen Perfekte mit Waw in die Zukunft weiter (Gesenius § 112t).
 
@@ -574,7 +597,7 @@ Schlagworte: Nacherzählung · Reihenfolge
 **Für Fortgeschrittene**
 
 - **„Auf dem Weg der Wahrheit“** (be-derech emet, בְּדֶרֶךְ אֱמֶת): *Emet* heißt „Wahrheit“ und „Verlässlichkeit“. HALOT versteht „auf dem richtigen Weg“. In Vers 27 stand nur „auf dem Weg“.
-- **Übersetzungen:** Der *richtige* Weg: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Der *wahre* Weg: Hirsch, ähnlich Targum Onkelos. Der *treue* Weg: Buber-Rosenzweig („treuen Wegs“).
+- **Übersetzungen:** Der *richtige* Weg: Alter, NIV. Der *wahre* Weg: Hirsch, Hamilton, ähnlich Targum Onkelos. Der *treue* Weg: Buber-Rosenzweig („treuen Wegs“). „*Verlässlich* geführt“: Wenham. Er bezieht das Wort nicht auf den Weg, sondern auf Gottes Führung.
 - **„Tochter des Bruders meines Herrn“:** Genau genommen ist Riwka die *Enkelin* des Bruders Nachor. „Bruder“ kann jeden Verwandten meinen.
 
 ## Genesis 24,49
@@ -599,6 +622,7 @@ Schlagworte: Nacherzählung · Reihenfolge
 - **Einzahl, dann Mehrzahl:** „Es *antwortete* Lawan und Betuel, und sie *sagten*“. Das erste Verb richtet sich nur nach Lawan, der vor seinem Vater genannt wird.
 - **„Vom EWIGEN ist die Sache ausgegangen“** (me-, מֵ): Der Ursprung steht betont vorn (vgl. Merwe S. 361).
 - **„Reden“ ohne *le-*** (dabber, דַּבֵּר): Nach „können“ steht der Infinitiv auch allein (Waltke S. 602).
+- **Übersetzungen:** „Weder schlecht noch gut“, also *gar nichts*: Hirsch, Buber-Rosenzweig, Alter, ähnlich NIV. Wir können dir nicht *widersprechen*: Wenham. Wir können weder *abraten* noch *zuraten*: Hamilton.
 
 ## Genesis 24,51
 
@@ -654,11 +678,18 @@ Schlagworte: Nacherzählung · Reihenfolge
 
 **Für Fortgeschrittene**
 
-- **„Einige Tage oder zehn“** (jamim o assor, יָמִים אוֹ עָשׂוֹר): Die bloße Mehrzahl kann „ein paar“ heißen (Gesenius § 139h, Joüon S. 512, Waltke S. 654). Raschi zur Stelle versteht *jamim* als „ein Jahr“ und *assor* als zehn Monate. Für „ein Jahr“ verweisen Luzzatto und Daʿat Mikra auf Levitikus 25,29, wo „Tage“ dasselbe heißt. **Davon hängt ab, ob die Familie um ein paar Tage bittet oder um eine lange Frist.** Der samaritanische Text hat „Tage oder einen Monat“, ähnlich wohl die Peschitta.
-- **Übersetzungen:** „Ein *Jahr* oder zehn *Monate*“: Targum Onkelos, Mendelssohn, Philippson, Hirsch, ähnlich Zunz-Bibel. „Ein *Jahr* oder ein Zehend“: Goldschmidt. „Ein paar *Tage*“: Buber-Rosenzweig. HALOT schwankt zwischen „mindestens zehn Tagen“ und einer längeren Frist.
-- **„Dann mag sie gehen“ oder „dann magst du gehen“** (telech, תֵּלֵךְ): Beide Formen lauten gleich. Die sechs deutschen Übersetzer verstehen alle „sie“.
+- **„Einige Tage oder zehn“** (jamim o assor, יָמִים אוֹ עָשׂוֹר): Die bloße Mehrzahl kann „ein paar“ heißen (Gesenius § 139h, Joüon S. 512, Waltke S. 654). Raschi zur Stelle versteht *jamim* als „ein Jahr“ und *assor* als zehn Monate. Für „ein Jahr“ verweisen Luzzatto und Daʿat Mikra auf Levitikus 25,29, wo „Tage“ dasselbe heißt. **Davon hängt ab, ob die Familie um ein paar Tage bittet oder um eine lange Frist.** Andere Zeugen haben „Monat“ (siehe unten).
+- **Übersetzungen:** „Ein *Jahr* oder zehn *Monate*“: Targum Onkelos, Hirsch. „Ein *Jahr* oder so“: Wenham. „Ein paar *Tage*, etwa zehn“: Buber-Rosenzweig, Alter, Hamilton, NIV. HALOT schwankt zwischen „mindestens zehn Tagen“ und einer längeren Frist.
+- **„Dann mag sie gehen“ oder „dann magst du gehen“** (telech, תֵּלֵךְ): Beide Formen lauten gleich. „Sie“ verstehen Hirsch, Buber-Rosenzweig, Alter und Wenham, „du“ Hamilton und die NIV.
 
-Schlagworte: Übersetzungsfrage · Zeitangaben
+**Für Profis**
+
+- **„Zehn“ oder „ein Monat“?**
+  - *Lesarten:* „Tage oder zehn“ (עשור) hat der hebräische Text. „Tage oder einen *Monat*“ (חדש) hat der Samaritaner. Die Peschitta sagt „einen Monat an Tagen“; ob sie dasselbe las, ist unsicher.
+  - *Wie kam es dazu?* „Tage oder zehn“ ist ein ungewöhnlicher Ausdruck. Mit „Monat“ steht eine klare Frist da.
+  - *Urteil:* Luzzatto hält „Monat“ für eine absichtliche Änderung. Wenham schließt aus der Lesart, dass der Samaritaner an ein ganzes Jahr dachte: „ein Jahr oder einen Monat“. Darum nimmt er die lange Frist ernst. Er fragt aber, ob der Knecht je so lange geblieben wäre. Mathews versteht den Samaritaner lieber so: „ein paar Tage oder einen Monat“.
+
+Schlagworte: Übersetzungsfrage · Zeitangaben · Textvarianten
 
 ## Genesis 24,56
 
@@ -701,8 +732,16 @@ Schlagworte: Übersetzungsfrage · Zeitangaben
 **Für Fortgeschrittene**
 
 - **„*Ihre* Schwester“** (achotam, אֲחֹתָם): „Ihre“ ist Mehrzahl. Die ganze Familie redet, als sei sie der Bruder, so auch in Vers 60.
-- **Amme oder Habe?** Die Septuaginta sagt: „und *ihre Habe*“. Sie las wohl מקנתה statt מנקתה. Zwei Buchstaben sind vertauscht, und aus der Amme wird Besitz.
 - **Aus „meinem“ wird „seine“:** Der Knecht hat jetzt „*seine* Männer“ (anaschaw, אֲנָשָׁיו). In Vers 54 waren es „die Männer bei ihm“.
+
+**Für Profis**
+
+- **Amme oder Habe?**
+  - *Lesarten:* Der hebräische Text hat „ihre *Amme*“ (מנקתה), ebenso die griechischen Übersetzer Aquila (τίτθην) und Symmachus (τροφόν). Die Septuaginta sagt: „und ihre *Habe*“ (τὰ ὑπάρχοντα αὐτῆς). Sie las wohl מקנתה.
+  - *Wie kam es dazu?* Nun und Kof haben die Plätze getauscht. Ein solcher Tausch heißt *Metathese*. Beides gibt einen guten Sinn, denn auch Besitz konnte eine Braut mitbringen.
+  - *Urteil:* Mathews findet die Amme gerade hier passend: Gleich danach wünscht die Familie Riwka zahllose Kinder. Auch Wenham und Hamilton bleiben bei der Amme und verweisen auf 35,8, wo sie Dewora heißt.
+
+Schlagworte: Textvarianten
 
 ## Genesis 24,60
 
@@ -738,9 +777,18 @@ Schlagworte: Segen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Er kam vom Kommen“** (ba mi-bo, בָּא מִבּוֹא): Schwer zu verstehen. Meist: Er war eben von einem Gang zum Brunnen zurück. Der samaritanische Text hat stattdessen „in der Wüste“ (ba-midbar), ähnlich die Septuaginta: „durch die Wüste“.
-- **Übersetzungen:** Er war *beim* Brunnen gewesen: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Targum Onkelos. Nur eine *Gegend*, aus der man zum Brunnen kommt: Buber-Rosenzweig.
+- **„Er kam vom Kommen“** (ba mi-bo, בָּא מִבּוֹא): Schwer zu verstehen. Meist: Er war eben von einem Gang zum Brunnen zurück. Zu „in der Wüste“ siehe unten.
+- **Übersetzungen:** Er war *beim* Brunnen gewesen: Hirsch, Targum Onkelos, Wenham. Nur eine *Gegend*, aus der man zum Brunnen kommt: Buber-Rosenzweig, Alter. Er war vom Brunnen *weggezogen* und hatte sich im Negew niedergelassen: Hamilton.
 - **Neuer Schauplatz:** „Jizchak aber …“. Das Subjekt steht vorn, die Erzählung wechselt den Ort.
+
+**Für Profis**
+
+- **„Vom Kommen“ oder „in der Wüste“?**
+  - *Lesarten:* „Er kam *vom Kommen*“ (מבוא) hat der hebräische Text. Der Samaritaner hat „*in der Wüste*“ (במדבר). Die Septuaginta sagt „durch die Wüste“ (διὰ τῆς ἐρήμου) und las wahrscheinlich dasselbe.
+  - *Wie kam es dazu?* Der hebräische Ausdruck ist sperrig. „In der Wüste“ ist leicht zu verstehen und passt zum Negew.
+  - *Urteil:* Wenham kennt mehrere Vorschläge, den Text zu ändern, und findet keinen überzeugend. Er bleibt beim hebräischen Wortlaut. Mathews hält das doppelte „kommen“ für gewollt: Mit demselben Verb „bringt“ Jizchak in Vers 67 Riwka ins Zelt.
+
+Schlagworte: Textvarianten
 
 ## Genesis 24,63
 
@@ -751,8 +799,8 @@ Schlagworte: Segen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta. Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. Raschbam denkt ans Pflanzen: Jizchak suchte seine Arbeiter auf (angeführt bei Daʿat Mikra). **Davon hängt ab, ob Jizchak spazieren geht, nach der Arbeit sieht, nachdenkt oder betet.**
-- **Übersetzungen:** „Umhergehen“: Mendelssohn („sich erging“), Peschitta, HALOT. „Sinnen“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig, ähnlich Zunz-Bibel („seinen Gedanken nachzuhangen“). „Beten“: Targum Onkelos, ebenso Raschi zur Stelle.
+- **Ein ungeklärtes Verb** (la-suach, לָשׂוּחַ): Nur hier. Die Bedeutung ist unsicher. Die einen denken an *siach*, „Rede, Nachsinnen“, so auch die Septuaginta (ἀδολεσχῆσαι). Die anderen denken an „umhergehen“. HALOT hält das für wahrscheinlicher. Denn in Vers 65 heißt Jizchak „der Mann, der auf dem Feld *geht*“. Der Talmud (Berachot 26b) hört ein Gebet und leitet daraus das Nachmittagsgebet Jizchaks ab. Raschbam denkt ans Pflanzen: Jizchak suchte seine Arbeiter auf (angeführt bei Daʿat Mikra). **Davon hängt ab, ob Jizchak spazieren geht, nach der Arbeit sieht, nachdenkt oder betet.**
+- **Übersetzungen:** „Umhergehen“: Peschitta, HALOT, Alter, Hamilton, NRSV, NJB, NJPS. „Sinnen“: Hirsch, Buber-Rosenzweig, Wenham, NIV. „Beten“: Targum Onkelos, ebenso Raschi zur Stelle. Mathews nennt noch „klagen“, denn in Vers 67 trauert Jizchak um seine Mutter.
 - **„Und siehe“** (we-hinne, וְהִנֵּה): Wir sehen mit Jizchaks Augen (vgl. Joüon S. 427).
 
 Schlagworte: Seltene Wörter · Gebet · Übersetzungsfrage
@@ -766,7 +814,7 @@ Schlagworte: Seltene Wörter · Gebet · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sie fiel“ vom Kamel?** (wattippol, וַתִּפֹּל): *Nafal* heißt „fallen“. Mit „von … herab“ kann es auch „schnell absteigen“ heißen, wie in 2 Könige 5,21 vom Wagen. Raschi zur Stelle: Sie neigte sich zur Erde, ohne den Boden zu berühren.
-- **Übersetzungen:** Sie „*fiel*“: Mendelssohn. Sie ließ sich *hinab*: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Sie *neigte* sich nur: Targum Onkelos, Peschitta.
+- **Übersetzungen:** Sie ließ sich *hinab*: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Sie *sprang* herab: Wenham. Er hört in dem Verb ihre Eile. Sie *neigte* sich nur: Targum Onkelos, Peschitta.
 - **„*Das* Kamel“:** Das Tier, auf dem sie saß. Im Deutschen passt „*ihr* Kamel“ (Waltke S. 243).
 
 ## Genesis 24,65
@@ -801,8 +849,14 @@ Schlagworte: Seltene Wörter · Gebet · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„In das Zelt, Sara, seine Mutter“** (ha-ohela sara immo, הָאֹהֱלָה שָׂרָה אִמּוֹ): Man erwartet „das Zelt *Saras*“, aber mit Artikel und Endung *-a* kann „Zelt“ nicht verbunden sein. Gesenius findet dafür keine glatte Erklärung (§ 127f). Raschi nimmt die Worte ernst: Er brachte sie ins Zelt, und siehe, sie war wie *Sara, seine Mutter*.
-- **Übersetzungen:** „Zelt *seiner Mutter*“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Als* seine Mutter Sara“: Hirsch, nah an Raschi. Targum Onkelos: Er sah, dass ihre Taten recht waren wie die Taten Saras.
-- **Sara an anderer Stelle:** Die Septuaginta nennt den Namen nicht beim Zelt. Sie hat ihn am Ende: „getröstet über *Sara*, seine Mutter“. So verschwindet die Schwierigkeit.
+- **Übersetzungen:** „Zelt *seiner Mutter*“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Wenham folgt Ibn Esra und denkt sich ein Wort dazu: „in das Zelt, *das Zelt* Saras“. „*Als* seine Mutter Sara“: Hirsch, nah an Raschi. Targum Onkelos: Er sah, dass ihre Taten recht waren wie die Taten Saras.
 - **„Nach seiner Mutter“** (acharej immo, אַחֲרֵי אִמּוֹ): Kurz für „nach dem Tod seiner Mutter“. Das Wort „Tod“ spricht der Text nicht aus.
 
-Schlagworte: Übersetzungsfrage · Grammatik
+**Für Profis**
+
+- **Wo steht Saras Name?**
+  - *Lesarten:* Im hebräischen Text steht er beim Zelt: „in das Zelt, Sara, seine Mutter“. Die Septuaginta hat dort nur „seine Mutter“ (τῆς μητρὸς αὐτοῦ). Den Namen bringt sie erst am Ende: „getröstet über *Sara*, seine Mutter“ (περὶ Σάρρας τῆς μητρὸς αὐτοῦ). Aquila hat ihn wie der hebräische Text beim Zelt (εἰς τὴν σκηνὴν Σάρρας).
+  - *Wie kam es dazu?* Mit Saras Namen passt das Wort „Zelt“ sprachlich nicht glatt zusammen. In der Septuaginta ist die Schwierigkeit verschwunden.
+  - *Urteil:* Viele Ausleger halten „Sara, seine Mutter“ beim Zelt für eine Randbemerkung, die in den Text geriet. Wenham widerspricht: Der Ausdruck sei nur verkürzt. Alter will die Worte behalten, weil Riwka gerade Saras Platz einnimmt.
+
+Schlagworte: Übersetzungsfrage · Grammatik · Textvarianten

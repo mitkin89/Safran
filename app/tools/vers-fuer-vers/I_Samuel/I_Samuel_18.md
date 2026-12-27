@@ -77,7 +77,7 @@ Fünf Dinge gibt er weg. Dreimal steht davor *we-ad* (וְעַד), hier „sogar
 
 **6 Als sie heimkamen, als David vom Sieg über den Philister zurückkehrte, da zogen die Frauen aus allen Städten Israels singend und tanzend König Schaul entgegen, mit Handtrommeln, mit Jubel und mit Schalischim.**
 Frauen empfingen das siegreiche Heer mit Musik. So tat es Mirjam am Schilfmeer (Ex 15,20), so auch Jiftachs Tochter (Ri 11,34). Bei den Philistern war es nicht anders (2 Sam 1,20; Daʿat Mikra).
-- *Zu wem gehen sie hinaus?* Zu Schaul. Darum nennt ihn der Vers hier feierlich „den König“ (Daʿat Mikra). In der Septuaginta gehen die Tänzerinnen dagegen „David entgegen“. Dort gilt das Fest von Anfang an ihm, und Schauls Ärger ist leichter zu verstehen. Im hebräischen Text wollen die Frauen den König ehren und verletzen ihn trotzdem.
+- *Zu wem gehen sie hinaus?* Zu Schaul. Darum nennt ihn der Vers hier feierlich „den König“ (Daʿat Mikra). In der Septuaginta gehen die Tänzerinnen dagegen „David entgegen“ (εἰς συνάντησιν Δαυιδ). Dort gilt das Fest von Anfang an ihm, und Schauls Ärger ist leichter zu verstehen. Im hebräischen Text wollen die Frauen den König ehren und verletzen ihn trotzdem.
 - *Wo war das Fest?* „Aus allen Städten“, *mi-kol arei Jisrael* (מִכָּל־עָרֵי יִשְׂרָאֵל), kann heißen, dass sie alle in einer Stadt zusammenkamen, wohl in Giwa. Oder man feierte in jeder Stadt, durch die das Heer zog (beides bei Daʿat Mikra).
 - *Tanz oder Instrument?* Beides hat man in dem Wort *we-ha-mecholot* (וְהַמְּחֹלוֹת) gefunden.
   - Ein Instrument: So mittelalterliche Ausleger wie Radak (bei Bazak, Daʿat Mikra und Olam ha-Tanach). In Ps 150,4 steht *machol* (מָחוֹל) in einer Reihe von Instrumenten.
@@ -253,7 +253,7 @@ Bisher hat es der Erzähler gesagt (V. 12.14). Jetzt „erkennt“ es Schaul sel
   - Er kann David nun nicht mehr über Michal schaden: So Radak (bei Daʿat Mikra). Ralbag ergänzt: Vielleicht scheute Schaul auch den Schmerz seiner Tochter, und sie konnte David verraten, was ihr Vater vorhatte. Genau das geschieht in 19,11.
   - David rückt dem Thron näher: So Malbim (bei Daʿat Mikra), denn nun gehört er zur Königsfamilie.
   - Michal hält zu ihm, obwohl er der Feind ihres Vaters ist: So Daʿat Mikra. Darum steht hier noch einmal „die Tochter Schauls“, *bat Schaul* (בַּת־שָׁאוּל).
-- *Was liest die Septuaginta?* Dort steht statt Michal „und ganz Israel liebte ihn“. Dann hätte Schaul nicht die eigene Tochter verloren, sondern sein Volk.
+- *Was liest die Septuaginta?* Dort steht statt Michal „und ganz Israel liebte ihn“ (πᾶς Ισραηλ ἠγάπα αὐτόν). Dann hätte Schaul nicht die eigene Tochter verloren, sondern sein Volk.
 - *Warum gibt er dann nicht auf?* Leibtag vergleicht ihn mit einem Menschen, der nicht abergläubisch sein will und trotzdem nicht unter einer Leiter durchgeht. Im Innersten weiß Schaul, dass Schmuel recht hatte. Er kämpft trotzdem dagegen an.
 
 **29 Da fürchtete sich Schaul noch mehr vor David. Und Schaul war Davids Feind alle Tage.**

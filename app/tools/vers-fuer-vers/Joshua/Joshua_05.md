@@ -12,7 +12,7 @@ Was Rachaw den Kundschaftern erzählt hatte, gilt nun für alle Könige des Land
 - *Haben sie nicht schon vorher Angst gehabt?* Doch, seit dem Schilfmeer. Der Durchzug durch den Jordan macht es schlimmer. Er zeigt ihnen, dass das Wunder von damals kein einmaliges war und dass die Gefahr jetzt vor ihrer Tür steht (Olam ha-Tanach).
 - *Ein Wunder mit zwei Wirkungen:* Israel soll daraus Zuversicht lernen und die Wüste hinter sich lassen. Die Völker Kanaans soll es erschrecken (Hattin).
 - *Erzählten auch andere Völker, dass schon die Nachricht den Feind lähmte?* Ja. Dozeman beschreibt das an den Feldzugsberichten des assyrischen Königs Assurbanipal (7. Jh. v.). Tarku, der König von Ägypten, hört, dass das Heer anrückt. Da überwältigt ihn der Schreckensglanz der Götter Assur und Ischtar, und er verliert den Verstand. In einem anderen Feldzug bekommt ein Gegner namens Uaite Angst und verlässt sogar das Haus, in das er geflohen war. Der Schrecken geht dort vom König und seinen Göttern zugleich aus. In unserem Vers fürchten die Könige, was der Ewige am Jordan getan hat. Jehoschua wird nicht genannt.
-- *Wer sind Amoriter und Kanaaniter?* Hier wohl zwei große Gruppen nach ihrer Wohngegend: „Amoriter“ für alle im Bergland, „Kanaaniter“ für die Bewohner der Ebenen, vor allem an der Küste (Daʿat Mikra, ähnlich Olam ha-Tanach). In der Septuaginta heißen die Könige am Meer „Könige Phöniziens“ (Dozeman).
+- *Wer sind Amoriter und Kanaaniter?* Hier wohl zwei große Gruppen nach ihrer Wohngegend: „Amoriter“ für alle im Bergland, „Kanaaniter“ für die Bewohner der Ebenen, vor allem an der Küste (Daʿat Mikra, ähnlich Olam ha-Tanach). In der Septuaginta heißen die Könige am Meer „Könige Phöniziens“ (βασιλεῖς τῆς Φοινίκης) (Dozeman).
 - *Warum so viele Könige?* Kanaan war nie ein einziges Reich. Hattin erklärt das mit der Landschaft: Berge, Täler, Küste und Wüste liegen dicht nebeneinander, und jede Stadt beherrschte nur ihre Umgebung. Am Nil und in Mesopotamien, in den weiten Flussebenen, entstanden dagegen große Staaten. Für Israel war die Zersplitterung ein Vorteil.
 - *Wovon hört man in diesem Buch noch?* Mit „Und als … hörte“ (וַיְהִי כִשְׁמֹעַ) beginnen auch 9,1; 10,1 und 11,1. Dort greifen die Könige auf die Nachricht hin zu den Waffen oder schließen Bündnisse. Hier sind sie noch wie gelähmt.
 - *„Bis wir hinübergezogen waren“ oder „bis sie …“?* Geschrieben steht im hebräischen Text „wir“ (עברנו), gelesen wird „sie“ (עָבְרָם).
@@ -37,7 +37,7 @@ Der Befehl kommt überraschend. Das Volk ist am zehnten Nissan über den Jordan 
   - Weil sie sehr scharf sind: So Ralbag, der allerdings an Metallmesser denkt. *Zurim* (צֻרִים) heißt für ihn wie für das Targum einfach „scharf“. Gott wollte den Männern so viel Schmerz ersparen wie möglich.
 - *Wie stellte man solche Messer her?* Olam ha-Tanach zeigt ein Wandbild aus einem Grab in Beni Hasan in Ägypten: Handwerker spalten einen Block Feuerstein und schärfen die Klingen. Ein zweites ägyptisches Bild, eine Beschneidung mit einem Steinmesser, ist zu Gen 34 beschrieben.
 - *Dasselbe Wort wie „Schwerter“:* *Charwot* (חַרְבוֹת) sind sonst Schwerter. In V. 13 hält der Unbekannte wieder ein solches „Schwert“ (חֶרֶב) in der Hand (Daʿat Mikra, Dozeman, Olam ha-Tanach). Dozeman sieht darin einen Übergang: Zuerst geht es darum, wer Israel ist, danach um den Krieg.
-- *Eine andere Fassung in der Septuaginta:* Dort heißt es: „Setz dich und beschneide!“, und „zum zweiten Mal“ fehlt.
+- *Eine andere Fassung in der Septuaginta:* Dort heißt es: „Setz dich und beschneide!“ (καθίσας περίτεμε), und „zum zweiten Mal“ fehlt.
   - Der Unterschied ist im Hebräischen klein: „Wieder“ (שׁוּב) und „setz dich“ (שֵׁב) haben fast dieselben Buchstaben. Olam ha-Tanach hält für möglich, dass man sich an der „zweiten“ (שֵׁנִית) Beschneidung stieß.
   - Im Sitzen beschnitt man auch in Ägypten. Darauf weist L. Mazor hin (bei Dozeman).
   - In einer Jehoschua-Handschrift aus Qumran (4Q47) ist die Stelle beschädigt. Nach der Berechnung ihres Herausgebers war in der Lücke kein Platz für „zum zweiten Mal“ (bei Dozeman).
@@ -66,7 +66,7 @@ Der Text unterbricht die Handlung und erklärt sich selbst. In der Tora steht ni
 - *Woher weiß man, dass die Väter beschnitten waren?* Im Buch Exodus wird keine allgemeine Beschneidung erzählt (Dozeman). Man kann sie erschließen, weil nur Beschnittene vom Pessach essen durften (Ex 12,43–49; Hattin). Ausdrücklich sagt es erst unser Vers.
 - *Hatte man in Ägypten damit aufgehört?* Darauf kennt der Midrasch zwei Antworten, die Shulman anführt. Der Pharao habe es verboten, oder viele wollten nach Josefs Tod wie die Ägypter sein. Shulman meint, beides könne neben Treue bestanden haben: Ein großes Volk verhält sich nicht einheitlich.
 - *Ein wiederkehrendes Wort:* „Unterwegs“ (בַּדֶּרֶךְ) steht dreimal in V. 4–7. Genauso beginnt die Erzählung von Zippora, die ihren Sohn „unterwegs“ beschnitt (Ex 4,24; Alter).
-- *Eine andere Fassung in der Septuaginta:* Dort waren schon beim Auszug viele unbeschnitten, und Jehoschua beschneidet beide Gruppen. Außerdem heißt es, er habe das Volk „gereinigt“. Der Gedanke, dass die Beschneidung der Reinheit dient, ist auch von den Ägyptern bekannt (Herodot; Dozeman).
+- *Eine andere Fassung in der Septuaginta:* Dort waren schon beim Auszug viele unbeschnitten, und Jehoschua beschneidet beide Gruppen. Außerdem heißt es, er habe das Volk „gereinigt“ (περιεκάθαρεν). Der Gedanke, dass die Beschneidung der Reinheit dient, ist auch von den Ägyptern bekannt (Herodot; Dozeman).
 
 **6 Vierzig Jahre zog Israel durch die Wüste, bis alle Kämpfer des Auszugs gestorben waren. Sie hatten nicht auf den Ewigen gehört. Darum schwor er, sie das Land nicht sehen zu lassen, das er den Vätern zugeschworen hatte, ein Land, in dem Milch und Honig fließen.**
 Zwei Schwüre stehen gegeneinander, beide mit demselben Verb (נִשְׁבַּע). Den Vätern hatte Gott das Land zugeschworen, und dieser einen Generation schwor er, dass sie es nicht sehen werde (Num 14,21–23). Beide sind nun erfüllt.
@@ -90,7 +90,7 @@ Die Väter hatten gefürchtet, ihre Kinder würden in Kanaan zur Beute. Gerade d
 **9 Der Ewige sagt zu Jehoschua: „Heute habe ich die Schmach Ägyptens von euch abgewälzt.“ Darum heißt der Ort Gilgal bis auf diesen Tag.**
 *Galoti* (גַּלּוֹתִי), „ich habe abgewälzt“, klingt an Gilgal (גִּלְגָּל) an. Mit einem einzigen Satz deutet Gott, was gerade geschehen ist. Was genau er meint, ist umstritten.
 - *Was ist die „Schmach Ägyptens“ (חֶרְפַּת מִצְרַיִם)?*
-  - Die Sklaverei: So Daʿat Mikra. Solange Israel kein Land hatte, sahen die Ägypter in ihm noch immer ihre entlaufenen Knechte. Den Gedanken führt Daʿat Mikra auf Ibn Kaspi zurück. Auch Josephus erklärt den Namen Gilgal mit „Freiheit“ (Altertümer, Buch 5).
+  - Die Sklaverei: So Daʿat Mikra. Solange Israel kein Land hatte, sahen die Ägypter in ihm noch immer ihre entlaufenen Knechte. Den Gedanken führt Daʿat Mikra auf Ibn Kaspi zurück. Auch Josephus erklärt den Namen Gilgal mit „Freiheit“ (ἐλευθέριον) (Altertümer, Buch 5).
   - Die Vorhaut: So viele Ausleger. Auch Jaakows Söhne nennen es eine Schmach, unbeschnitten zu sein (Gen 34,14). R. Wolf Heidenheim (bei Daʿat Mikra) malt es aus: Die Ägypter spotteten, Israel wolle das Land der Väter erben und habe doch den Bund der Väter gebrochen, wie man an der Vorhaut sehe.
   - Beides: So Alter. Israel ist frei und wieder im Bund Awrahams. Unbeschnitten war die neue Generation ja nur, weil das Volk aus Ägypten fliehen und durch die Wüste ziehen musste.
   - Der Spott der Ägypter: So Abarbanel (bei Olam ha-Tanach). Sie konnten sagen, Gott habe sein Volk nur herausgeführt, um es in der Wüste umkommen zu lassen. Mosche hatte vor genau diesem Gerede gewarnt (Ex 32,12; Dtn 9,28). Mit dem Einzug ist es widerlegt. Olam ha-Tanach verbindet das mit V. 1: Jetzt zittern die Könige vor dem Volk, das eben noch verachtet war.
@@ -127,7 +127,7 @@ Zum ersten Mal schmeckt Israel, was in Kanaan gewachsen ist. Geröstete Körner 
   - Neue: So Daʿat Mikra. Die Mazzot für den Festabend buk man aus dem Getreide, das man als Reisevorrat bereitet hatte (1,11). Am Tag danach gab es neue Mazzot, nun aus frischem Korn von den Feldern um Jericho.
 - *Durften sie das einfach ernten?* Daʿat Mikra stellt sich vor, dass die Bewohner sich in die Stadt geflüchtet und ihre Felder aufgegeben hatten. Alter denkt an Israels Kämpfer, die in der Umgebung Vorräte holten.
 - *Was heißt* awur *(עֲבוּר)?* Getreide oder Ertrag. In der Bibel kommt das Wort nur in V. 11 und 12 vor. Verwandte Wörter gibt es im Akkadischen und Aramäischen (Daʿat Mikra, Olam ha-Tanach).
-- *Kürzer in der Septuaginta:* Dort fehlt „am Tag nach dem Pessach“, und statt von gerösteten ist von neuen Körnern die Rede. Pessach, neues Korn und das Ende des Manna fallen auf denselben Tag (Dozeman, ähnlich Olam ha-Tanach).
+- *Kürzer in der Septuaginta:* Dort fehlt „am Tag nach dem Pessach“, und statt von gerösteten ist von neuen Körnern (νέα) die Rede. Pessach, neues Korn und das Ende des Manna fallen auf denselben Tag (Dozeman, ähnlich Olam ha-Tanach).
 
 **12 Am Tag darauf hört das Manna auf, da sie nun vom Getreide des Landes essen. Die Israeliten haben kein Manna mehr. In jenem Jahr essen sie vom Ertrag des Landes Kanaan.**
 Vierzig Jahre lang lag an jedem Werktag Brot vor den Zelten. Nun endet das in einem einzigen Vers. In Ex 16,35 war es so angekündigt: Israel aß Manna, bis es in bewohntes Land kam (Daʿat Mikra).
@@ -168,7 +168,7 @@ Der Ton schlägt um. Eben noch verlangte Jehoschua eine Auskunft, jetzt liegt er
   - „Nein, nicht so, wie du denkst“: So Daʿat Mikra zuerst. Ich bin gar kein Mensch, der in deine Aufteilung passt.
   - „Die Frage ist falsch gestellt“: So Dozeman. Jehoschua teilt die Welt in Freund und Feind. Der Bote vertritt Gott und gehört zu keiner der beiden Seiten.
   - „Weder kämpfe ich gegen dich noch mit dir. Ich übernehme“: So Shulman. Die Schlacht um Jericho führt Gott allein.
-  - Die Septuaginta hat gar kein „Nein“. Dort steht: „Er sagte *zu ihm*.“ Beides klingt im Hebräischen gleich, *lo*: לֹא heißt „nein“, לוֹ „zu ihm“ (Dozeman).
+  - Die Septuaginta hat gar kein „Nein“. Dort steht: „Er sagte *zu ihm*.“ (εἶπεν αὐτῷ) Beides klingt im Hebräischen gleich, *lo*: לֹא heißt „nein“, לוֹ „zu ihm“ (Dozeman).
 - *Wer ist der „Oberste des Heeres“ (שַׂר־צְבָא)?* Mit diesem Titel nennt die Bibel sonst die höchsten Generäle, etwa Sisera, Awner und Joaw (Dozeman).
   - Der Engel, den Gott versprochen hat: So Daʿat Mikra. In Ex 23,23 und 33,2 kündigt Gott an, dass ein Engel vor Israel ins Land zieht.
   - Ein Offizier in Gottes himmlischem Heer: Alter nennt das einmalig. Oft heißt Gott „Herr der Heerscharen“, aber von einem Befehlshaber unter ihm liest man sonst nichts. Olam ha-Tanach verweist immerhin auf Dan 8,11.

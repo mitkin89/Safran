@@ -21,6 +21,15 @@
 - **Zweimal „hintere“** (acharonim, אַחֲרֹנִים): Lea und ihre Kinder stehen „dahinter“, Rachel und Josef ebenfalls „dahinter“. Gemeint ist eine Staffelung: hinter der vorigen Gruppe und zuletzt ganz hinten. Das Hebräische hat dafür nur dieses eine Wort. Raschi zur Stelle liest daraus: „Je weiter hinten, desto lieber.“
 - **Ein Name fällt auf:** Von den Kindern wird nur Josef mit Namen genannt.
 
+**Für Profis**
+
+- **Zweimal „hintere“?**
+  - *Lesarten:* Der hebräische Text sagt von Lea und von Rachel dasselbe Wort, „hintere“ (אחרנים). Die Septuaginta unterscheidet: Lea „dahinter“ (ὀπίσω), Rachel „zuletzt“ (ἐσχάτους).
+  - *Wie kam es dazu?* Vielleicht schrieb jemand das zweite „hintere“ versehentlich schon beim ersten Mal. Ursprünglich hieße es dann „hinter *ihnen*“ (אחריהם). Oder die Übersetzer glätteten nur.
+  - *Urteil:* Alter liest „hinter ihnen“, weil der Zusammenhang es verlangt. Wenham führt den Vorschlag nur als Vermutung an und bleibt beim hebräischen Text.
+
+Schlagworte: Textvarianten
+
 ## Genesis 33,3
 
 **Für Anfänger**
@@ -44,8 +53,16 @@
 
 - **Punkte über „er küsste ihn“** (wajischakehu, וַיִּשָּׁקֵהוּ): In der Tora steht über jedem Buchstaben dieses Wortes ein Punkt. Solche Punkte sollten wohl einmal Buchstaben zum Streichen kennzeichnen (Joüon S. 67). Raschi zur Stelle bringt zwei Deutungen: Der Kuss kam nicht von ganzem Herzen, oder gerade in dieser Stunde doch.
 - **„Küssen“ mit direktem Objekt:** Meist steht das Verb mit *le-*. Hier hängt das „ihn“ unmittelbar am Verb (Joüon S. 411).
+- **Übersetzungen:** „*Sie* weinten“: Hirsch, Buber-Rosenzweig, Alter, Wenham, ebenso die Septuaginta („beide“, ἀμφότεροι) und Targum Onkelos. „*Er* weinte“, nur Esaw: Hamilton, wie schon Speiser. Er hält das Waw am Wortende für verdoppelt, weil auch das nächste Wort mit Waw beginnt. Einen Textzeugen dafür gibt es nicht. Wenham nennt die Änderung grundlos.
 
-Schlagworte: Raschi · Schreibung
+**Für Profis**
+
+- **Was sagen die Punkte über dem Kuss?**
+  - *Lesarten:* In den Handschriften der Masoreten trägt jeder Buchstabe von „er küsste ihn“ (וישקהו) einen Punkt. Der Samaritaner und die Septuaginta haben den Kuss auch (ἐφίλησεν). In der Septuaginta steht er aber *vor* „er fiel ihm um den Hals“.
+  - *Wie kam es dazu?* Hamilton zählt die Möglichkeiten auf. Die Punkte könnten sagen: Dieses Wort ist zu streichen. Oder: Hier gibt es einen Zweifel. Oder gerade umgekehrt: Lass das Wort nicht weg!
+  - *Urteil:* E. Tov (bei Hamilton) hält die Punkte für Zeichen der Streichung. Hamilton entscheidet sich nicht. Die alten Rabbinen hörten eine Aufforderung zum Auslegen (siehe oben).
+
+Schlagworte: Raschi · Schreibung · Textvarianten
 
 ## Genesis 33,5
 
@@ -78,10 +95,17 @@ Schlagworte: Raschi · Schreibung
 **Für Fortgeschrittene**
 
 - **Einzahl, dann Mehrzahl:** „Es trat heran“ (wattiggasch, וַתִּגַּשׁ) steht in der Einzahl und richtet sich nach Lea, die zuerst genannt ist. Danach heißt es „und *sie* verneigten sich“ (Joüon S. 521).
-- **Vertauschte Reihenfolge:** In Vers 2 stand „Rachel und Josef“, jetzt „Josef und Rachel“. Das Verb davor (niggasch, נִגַּשׁ) ist männlich, passend zu Josef. Septuaginta und Peschitta nennen auch hier Rachel zuerst, wohl nach Vers 2.
+- **Vertauschte Reihenfolge:** In Vers 2 stand „Rachel und Josef“, jetzt „Josef und Rachel“. Das Verb davor (niggasch, נִגַּשׁ) ist männlich, passend zu Josef. Alte Übersetzungen haben die gewohnte Folge (siehe unten).
 - **Nifal statt Kal:** *Niggasch* ist Nifal. Bei diesem Verb dient er als Ersatz für das Perfekt des Kal, ohne Unterschied im Sinn.
 
-Schlagworte: Kongruenz · Wortstellung
+**Für Profis**
+
+- **Wer kommt zuerst, Josef oder Rachel?**
+  - *Lesarten:* „Josef und Rachel“ (יוסף ורחל) haben der hebräische Text, der Samaritaner und die Vulgata. „Rachel und Josef“ haben die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* In Vers 2 hieß es „Rachel und Josef“. Die Übersetzer glichen den Vers daran an.
+  - *Urteil:* Wenham und Hamilton bleiben beim hebräischen Text. Wenham nennt einen Beleg: Das Verb „er trat heran“ ist männlich. Es rechnet also damit, dass Josef als Erster folgt.
+
+Schlagworte: Kongruenz · Wortstellung · Textvarianten
 
 ## Genesis 33,8
 
@@ -105,7 +129,7 @@ Schlagworte: Kongruenz · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Viel“ oder „genug“?** *Raw* heißt „viel“. Es kann auch „genug“ bedeuten, so in 45,28. Jaakow sagt in Vers 11 dagegen „ich habe *alles*“.
-- **Übersetzungen:** „Genug“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Viel“: Targum Onkelos, Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „Viel“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Alter, ähnlich Wenham und Hamilton. „Genug“: die NJPS. Alter hält den Unterschied zu Jaakows „alles“ für wichtig. Die meisten englischen Übersetzer ebnen ihn ein.
 - **Was genau überlässt Esaw?** „Es sei dein, was dein ist“ ist zuerst eine höfliche Ablehnung der Herden. Der Satz ist aber so allgemein, dass man auch einen Verzicht auf alles heraushören kann, was Jaakow bekommen hat. So hört es Raschi zur Stelle: Esaw gesteht ihm hier den Segen zu.
 
 ## Genesis 33,10
@@ -119,9 +143,9 @@ Schlagworte: Kongruenz · Wortstellung
 
 - **Das „bitte“ im Wenn-Satz:** *Na* steht schon bei „wenn ich Gunst gefunden habe“. Es gehört dem Sinn nach zur Bitte, die erst folgt: „so nimm“ (Joüon S. 322).
 - **„Da ich nun einmal“ oder „denn darum“?** (ki al ken, כִּי עַל־כֵּן): Wörtlich „denn darum“. HALOT versteht: „da ja, wo doch“. So auch in 18,5 und 19,8.
-- **Übersetzungen:** „Da“ oder „weil ich nun einmal dein Gesicht sah“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Buber-Rosenzweig. „*Darum* habe ich es gesehen“: Goldschmidt. „*Deshalb* bitte ich darum“: Hirsch.
+- **Übersetzungen:** „Da ich *nun einmal* dein Antlitz sah“: Buber-Rosenzweig. „*Deshalb* bitte ich darum“: Hirsch. Einfach „denn“: Wenham, die NJPS. Eine Frage, „habe ich *nicht* …?“: Alter.
 - **„Wie man das Angesicht Gottes sieht“** (kirot, כִּרְאֹת): Der Infinitiv nennt keine Person (Joüon S. 409). Der samaritanische Text hat „wie *ich* sehe“. Der Vergleich erinnert an 32,31, wo Jaakow Gott „von Angesicht zu Angesicht“ gesehen hat.
-- **Übersetzungen zu „Angesicht Gottes“:** „Gottes“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig. „Eines göttlichen Wesens“: Mendelssohn. „Eines Engels“: Peschitta. „Der Großen“: Targum Onkelos. „Eines Richters“: Hirsch.
+- **Übersetzungen zu „Angesicht Gottes“:** „Gottes“: Alter, Wenham, Hamilton, die NJPS, ähnlich Buber-Rosenzweig („Gottheit“). „Eines Engels“: die Peschitta. „Der Großen“: Targum Onkelos. „Eines Richters“: Hirsch. Onkelos vermeidet damit sogar den Gedanken, dass man Gottes Gesicht sehen könnte (Hamilton).
 - **Ist das Schmeichelei?** Raschi zur Stelle denkt an einen Engel und hört eine Warnung: Esaw soll wissen, dass Jaakow Engel gesehen hat und heil davonkam.
 
 Schlagworte: Textvarianten · Infinitiv
@@ -138,6 +162,7 @@ Schlagworte: Textvarianten · Infinitiv
 - **„Nehmen“ und „Segen“:** In 27,36 klagte Esaw: „Er hat *meinen Segen genommen*.“ Jetzt sagt Jaakow mit denselben zwei Wörtern: „*Nimm meinen Segen*.“
 - **„Der gebracht wurde“** (huwat, הֻבָאת): Hofal von „kommen“ mit der alten weiblichen Endung -at statt -a (vgl. Gesenius § 74g). Der samaritanische Text hat „den *ich gebracht habe*“.
 - **Doppelter Grund:** „Denn Gott hat mich begnadet, *und denn* ich habe alles“ (we-chi, וְכִי).
+- **Übersetzungen:** „Mein *Segen*“: Hirsch, Alter, Wenham, ähnlich Buber-Rosenzweig („Segensgabe“). So bleibt Esaws Klage aus 27,36 hörbar. „*Geschenk*“: Hamilton und die NJPS. Auch Hamilton hört aber den gestohlenen Segen mit.
 
 Schlagworte: Wortspiel · Textvarianten · Raschi
 
@@ -150,7 +175,7 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 **Für Fortgeschrittene**
 
 - **„Dir gegenüber“** (le-negdecha, לְנֶגְדֶּךָ): Raschi zur Stelle erklärt: „dir gleich“, also in deinem langsamen Tempo. Dazu passt Jaakows Antwort: Er bittet Esaw, *vorauszugehen*, und will selbst langsam folgen.
-- **Übersetzungen:** „Neben dir“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Mit dir Schritt halten“: Hirsch, wie Raschi. Die Septuaginta hört nur eine Richtung: „geradeaus“.
+- **Übersetzungen:** „Neben dir“: Buber-Rosenzweig, Alter. „Mit dir *Schritt halten*“: Hirsch und die NJPS, wie Raschi. „*Vor* dir her“: Wenham. Dann will Esaw den Zug anführen. Die Septuaginta hört nur eine Richtung: „geradeaus“ (ἐπ’ εὐθεῖαν).
 - **Vom „wir“ zum „ich“:** Zwei Formen in der Mehrzahl, dann „ich will gehen“. So bietet Esaw seine Begleitung an.
 
 ## Genesis 33,13
@@ -164,9 +189,16 @@ Schlagworte: Wortspiel · Textvarianten · Raschi
 
 - **„Rinder“ mit weiblichem Partizip:** *Bakar* ist männlich. Hier sind aber Kühe gemeint, darum steht *alot* (Joüon S. 464, Waltke S. 107).
 - **„Sie liegen auf mir“** (alaj, עָלָי): Das heißt: Ich muss für sie sorgen.
-- **Ein Wenn-Satz ohne „wenn“:** „Und man treibt sie einen Tag, und alle Tiere sterben.“ Zwei Perfekte mit Waw stehen für Bedingung und Folge (Waltke S. 531). *Dafak* (וּדְפָקוּם) heißt sonst „an die Tür klopfen“, hier „hart antreiben“. Der samaritanische Text, die Septuaginta und die Peschitta haben „treibe *ich* sie“.
+- **Ein Wenn-Satz ohne „wenn“:** „Und man treibt sie einen Tag, und alle Tiere sterben.“ Zwei Perfekte mit Waw stehen für Bedingung und Folge (Waltke S. 531). *Dafak* (וּדְפָקוּם) heißt sonst „an die Tür klopfen“, hier „hart antreiben“. Wer treibt, ist umstritten (siehe unten).
 
-Schlagworte: Seltene Wörter · Satzbau
+**Für Profis**
+
+- **Wer treibt die Herde zu Tode?**
+  - *Lesarten:* „Man treibt sie“, wörtlich „*sie* treiben sie“ (ודפקום), hat der hebräische Text. „Treibe *ich* sie“ (καταδιώξω αὐτούς, ודפקתם) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Das unbestimmte „sie“ ist schwerer zu verstehen. Das „ich“ passt dagegen leicht zum Hirten Jaakow.
+  - *Urteil:* Wenham bleibt beim hebräischen Text und versteht „man“. Die anderen Zeugen hätten den Satz umformuliert. Hamilton berichtet, dass manche Forscher nach diesen Zeugen „ich“ lesen. Er selbst übersetzt ohne Person: „wenn sie getrieben *werden*“.
+
+Schlagworte: Seltene Wörter · Satzbau · Textvarianten
 
 ## Genesis 33,14
 
@@ -191,7 +223,7 @@ Schlagworte: Seltene Wörter · Satzbau
 **Für Fortgeschrittene**
 
 - **Ein Satz oder zwei?** „Wozu das? *Möge ich* Gunst finden“ oder „Wozu *finde ich* solche Gunst?“ Verben auf Alef haben keine eigene Wunschform. *Emza* (אֶמְצָא) kann also Wunsch oder Aussage sein. Waltke versteht es als Wunsch (S. 565 Anm.).
-- **Übersetzungen:** Ein *Wunsch*, „möge ich Gunst finden“: Mendelssohn, Hirsch, Buber-Rosenzweig. Eine *Bedingung*, „wenn ich nur Gunst finde“, dann brauche ich keine Leute: Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Ein *Wunsch*, „möge ich Gunst finden“: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. Eine *Frage*, „warum sollte ich solche Gunst finden?“: Alter. Die NJPS macht daraus eine Höflichkeit: „Mein Herr ist zu gütig zu mir.“
 
 Schlagworte: Übersetzungsfrage
 
@@ -231,9 +263,15 @@ Schlagworte: Namen
 **Für Fortgeschrittene**
 
 - **„Unversehrt“ oder „nach Schalem“?** (schalem, שָׁלֵם): Die Überlieferung ist geteilt. Raschi zur Stelle erklärt „unversehrt“ dreifach: am Körper, am Besitz und in der Tora. Raschbam zur Stelle liest einen Ortsnamen. HALOT stellt beides nebeneinander und verweist auf einen Ort Salim nahe dem alten Schechem. Alter versteht „in friedlicher Absicht“, wie *schelemim* in 34,21. Gegen den Ortsnamen wendet er ein: Dann müsste der Text erklären, dass Schalem und Schechem derselbe Ort sind. **Davon hängt ab, ob der Vers sagt, *wie* Jaakow ankam, oder *wo*.**
-- **Übersetzungen:** „Wohlbehalten“, „gesund“ oder „befriedet“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Ein *Ort*, „nach Salem“: Septuaginta und Peschitta.
-- **Samaritanischer Text:** Er hat *schalom*, „in Frieden“. Das erinnert an Jaakows Wunsch in 28,21, „in Frieden“ zurückzukehren.
+- **Übersetzungen:** „Wohlbehalten“: Targum Onkelos, Hirsch, Hamilton, die NJPS. „*Befriedet*“: Buber-Rosenzweig. „*In Frieden*“: Alter. Ein *Ort*, „nach Salem“ (εἰς Σαλήμ): Wenham, wie die Septuaginta und die Peschitta.
 - **„Stadt Schechem“** (ir schechem, עִיר שְׁכֶם): Der Name der Stadt oder „die Stadt *des* Schechem“. So heißt auch der Mann aus Vers 19.
+
+**Für Profis**
+
+- **Kam er heil an, oder kam er nach Salem?**
+  - *Lesarten:* Der hebräische Text hat *schalem* (שלם). Der Samaritaner hat *schalom* (שלום), „in Frieden“. Die Septuaginta, die Peschitta und die Vulgata verstehen einen Ort: „nach Salem“ (εἰς Σαλήμ).
+  - *Wie kam es dazu?* Hebräisch und Samaritaner trennt nur ein Waw. *Schalom* erinnert an Jaakows Wunsch in 28,21, „in Frieden“ heimzukehren. Die Übersetzer hatten dieselben Buchstaben vor sich wie wir und hielten sie für einen Namen.
+  - *Urteil:* Umstritten. Wenham liest einen Ort, wohl das heutige Salim. Denn *schalem* beschreibt sonst nie, wie jemand etwas tut. Und „die Stadt des X“ nennt meist einen Menschen, hier also Schechem, den Sohn Chamors. Hamilton liest „wohlbehalten“ und verweist auf einen Brief aus Lachisch, der das Wort so gebraucht. Auch Mathews zieht „wohlbehalten“ vor, weil so der Wunsch aus 28,21 in Erfüllung geht.
 
 Schlagworte: Übersetzungsfrage · Textvarianten · Namen
 
@@ -246,7 +284,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“. Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“. Luzzatto verweist auf S. Bochart, der die „Lämmer“ widerlegt und an eine Münze denkt. Sarna widerspricht: Geprägte Münzen nennt die Bibel erst nach der Königszeit.
+- **„Kesita“** (קְשִׂיטָה): Dieses Wort steht nur dreimal im Tanach, noch in Josua 24,32 und Ijob 42,11. HALOT denkt an ein Gewicht, das als Geld diente, vielleicht von „abmessen“. Sein Wert ist unbekannt. Septuaginta, Peschitta und Targum Onkelos verstanden „Lämmer“ (ἀμνῶν). Daran knüpfen Buber-Rosenzweig an: „hundert Lämmerwert“. Luzzatto verweist auf S. Bochart, der die „Lämmer“ widerlegt und an eine Münze denkt. Sarna widerspricht: Geprägte Münzen nennt die Bibel erst nach der Königszeit.
 - **Josua 24,32** nimmt den Vers fast wörtlich auf: Auf diesem Feld wird Josef begraben.
 
 Schlagworte: Seltene Wörter
@@ -260,8 +298,9 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **Wer oder was heißt so?** „Er nannte *ihn*“ (lo, לוֹ) bezieht sich am ehesten auf den Altar. Der Name ist dann ein kleiner Satz: „El *ist* der Gott Jisraels“ (el elohe jisrael, אֵל אֱלֹהֵי יִשְׂרָאֵל). Man kann ihn auch als Anrede verstehen: „El, Gott Jisraels“.
-- **Übersetzungen:** Der *Altar* heißt so: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Jaakow *ruft* oder verkündet diese Worte dort: Hirsch, Buber-Rosenzweig. Die Septuaginta sagt: Er „rief den Gott Jisraels *an*“. Targum Onkelos: Er diente Gott auf dem Altar.
+- **Übersetzungen:** Der *Altar* heißt so: Alter, Wenham, Hamilton, die NJPS. Jaakow *ruft* oder verkündet diese Worte dort: Hirsch, Buber-Rosenzweig. Die Septuaginta sagt: Er „rief den Gott Jisraels *an*“ (ἐπεκαλέσατο). Targum Onkelos: Er diente Gott auf dem Altar.
 - **„Jisrael“:** Der neue Name aus 32,29. Jaakow gebraucht ihn hier zum ersten Mal selbst.
 - **Raschi zur Stelle** betont, dass der Altar nicht selbst „Gott“ heißt. Der Name erinnert an das, was Gott dort getan hat.
+- **Altar oder Steinmal?** Weil „aufstellen“ besser zu einem Steinmal passt, wollen manche Forscher „Steinmal“ lesen. Einen Textzeugen gibt es nicht. Wenham lehnt es ab: Das Verb steht auch bei einem Steinhaufen (2 Samuel 18,17).
 
 Schlagworte: Namen · Raschi

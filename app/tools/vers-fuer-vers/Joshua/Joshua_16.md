@@ -16,7 +16,7 @@ Nach Jehuda kommt Josef an die Reihe. Seine Nachkommen bilden zwei Stämme, Efra
 
 **1 Das Los der Söhne Josefs beginnt am Jordan bei Jericho, an den Wassern von Jericho im Osten. Von dort geht es durch die Wüste ins Gebirge hinauf nach Bet-El.**
 Hier beginnt die Südgrenze der Josefstämme. Sie ist zugleich die Nordgrenze Binjamins und steht darum in 18,12–13 noch einmal, zum Teil genauer (Daʿat Mikra, Olam ha-Tanach).
-- *Was bedeutet „Los“?* Das Wort *ha-goral* (הַגּוֹרָל) meint das geworfene Los und das zugeloste Land (siehe 15,1). Hier klingt beides an (Daʿat Mikra, Alter). Alter bezieht den Satzanfang *wajeze* (וַיֵּצֵא), „es kam heraus“, auf den Wurf selbst. Die Septuaginta spricht nicht vom Los, sondern von der Grenze (Dozeman). Zum Losverfahren siehe Kap. 14 und 18.
+- *Was bedeutet „Los“?* Das Wort *ha-goral* (הַגּוֹרָל) meint das geworfene Los und das zugeloste Land (siehe 15,1). Hier klingt beides an (Daʿat Mikra, Alter). Alter bezieht den Satzanfang *wajeze* (וַיֵּצֵא), „es kam heraus“, auf den Wurf selbst. Die Septuaginta spricht nicht vom Los, sondern von der Grenze (τὰ ὅρια) (Dozeman). Zum Losverfahren siehe Kap. 14 und 18.
 - *Was sind die „Wasser von Jericho“ (מֵי יְרִיחוֹ)?*
   - Die Quellen nordwestlich der Stadt, deren Wasser in einem Bachtal zum Jordan abfließt: So Daʿat Mikra. Ein solches Tal gibt eine natürliche Grenze ab.
   - Die große Quelle am alten Stadthügel: So Olam ha-Tanach. Die Grenze umginge die Stadt dann im Norden.
@@ -28,7 +28,7 @@ Hier beginnt die Südgrenze der Josefstämme. Sie ist zugleich die Nordgrenze Bi
 - *Sind Bet-El und Lus nicht derselbe Ort?* In Gen 28,19 ist Lus der frühere Name von Bet-El. Hier aber geht die Grenze „von Bet-El nach Lus“ (מִבֵּית־אֵל לוּזָה), als wären es zwei Orte.
   - Zwei benachbarte Orte: So Daʿat Mikra. Lus war die alte Stadt. Bet-El hieß die neuere Siedlung, die an der Stelle von Jaakows Traum entstand.
   - Ein Ort mit zwei Namen: So Olam ha-Tanach, das versteht: „von Bet-El, *das ist* Lus“. In 18,13 steht es tatsächlich so. Auch Alter setzt beide Namen gleich.
-  - Die Septuaginta nennt Lus schon in V. 1, unmittelbar neben Bet-El (Dozeman).
+  - Die Septuaginta nennt Lus (Λουζά) schon in V. 1, unmittelbar neben Bet-El (Dozeman).
 - *Wer war der Arkiter?* Eine Sippe, nach der die Gegend hieß. Auch Chuschai, der treue Freund Davids, heißt „der Arkiter“ (2 Sam 15,32). Vielleicht kam er von hier. Daʿat Mikra hält die Sippe für ursprünglich kanaanäisch. Nach Olam ha-Tanach ist nicht klar, ob sie zu Binjamin oder zu Efrajim gehörte. Der Name *ha-Arki* (הָאַרְכִּי) könnte im Dorf Ein Arik im Bergland weiterleben (Daʿat Mikra).
 - *Warum heißen so viele Orte Atarot?* *Atarot* (עֲטָרוֹת) bedeutet „Kronen“. Vermutlich nannte man so Städte auf Hügeln, deren Mauern den Gipfel wie ein Kranz umgaben (Daʿat Mikra). Einen Ort dieses Namens gab es auch im Gebiet Gads (Num 32,34). Der moabitische König Mescha rühmt sich, ihn zerstört zu haben (Dozeman). Das Atarot unseres Verses vermutet man südlich von Ramallah, sicher ist das nicht (Daʿat Mikra, Olam ha-Tanach).
 
@@ -52,7 +52,7 @@ Damit reicht das Land Josefs auf dem Papier vom Jordan bis zum Mittelmeer. Der W
 **5 Das Gebiet Efrajims nach seinen Sippen: Im Osten verläuft die Grenze von Atrot-Addar bis zum oberen Bet-Horon.**
 Es ist noch einmal die Südgrenze aus V. 1–3, stark verkürzt und mit einzelnen neuen Angaben (Daʿat Mikra, Olam ha-Tanach).
 - *Warum „im Osten“?* Das Wort *misracha* (מִזְרָחָה) passt schlecht, denn Atrot-Addar liegt nicht am östlichen Rand. Olam ha-Tanach findet den Vers schwierig. Dozeman bezieht ihn auf das südlichste Stück des Landes.
-- *Woher kommt der Zusatz Addar?* Vermutlich ist es das Atarot aus V. 2. *Addar* (אַדָּר) hieß eine Familie in Binjamin (1 Chr 8,3), und bei Binjamin wird der Ort in 18,13 erwähnt. Wahrscheinlich nannte man ihn nach ihr (Daʿat Mikra, Olam ha-Tanach). In der Septuaginta sind daraus zwei verschiedene Orte geworden (Dozeman).
+- *Woher kommt der Zusatz Addar?* Vermutlich ist es das Atarot aus V. 2. *Addar* (אַדָּר) hieß eine Familie in Binjamin (1 Chr 8,3), und bei Binjamin wird der Ort in 18,13 erwähnt. Wahrscheinlich nannte man ihn nach ihr (Daʿat Mikra, Olam ha-Tanach). In der Septuaginta sind daraus zwei verschiedene Orte (Ἀταρώθ, Ἐρόκ) geworden (Dozeman).
 
 **6–7 Nach Westen kommt sie zum Michmetat im Norden. Dann wendet sie sich nach Osten über Taanat-Schilo und Janoach, steigt nach Atarot und Naara hinab, berührt Jericho und erreicht den Jordan.**
 Nun folgt die Nordgrenze. Sie beginnt ungefähr in der Mitte und läuft erst nach Osten zum Jordan. Das westliche Stück bis zum Meer kommt in V. 8 (Olam ha-Tanach).
@@ -79,7 +79,7 @@ Stammesgebiete waren nicht lückenlos voneinander getrennt. Ein Stamm konnte Ort
 Alle drei Teile der Josef-Kapitel schließen damit, dass noch Kanaaniter da sind: hier, in 17,12–13 und in 17,18 (Daʿat Mikra). Auch die Beschreibung Jehudas endete so (15,63).
 - *War Geser nicht schon besiegt?* Jehoschua schlug den König von Geser und dessen Heer, als sie Lachisch helfen wollten (10,33). Die Stadt selbst nahm er nicht ein.
 - *Bis zu welchem Tag?* Bis das Buch geschrieben wurde (Daʿat Mikra). Zur Zeit Schlomos eroberte ein Pharao die Stadt, tötete die Kanaaniter und gab sie seiner Tochter, Schlomos Frau, als Mitgift (1 Kön 9,16). Wahrscheinlich war es Siamun (Olam ha-Tanach). Unser Vers weiß davon noch nichts.
-- *Die Septuaginta erzählt weiter:* Dort wohnen die Kanaaniter in Efrajim, „bis der Pharao heraufzog“. Darauf folgt die Nachricht aus 1 Kön 9,16. Vom Frondienst steht dort nichts. So wird aus einem andauernden Zustand etwas längst Vergangenes (Dozeman).
+- *Die Septuaginta erzählt weiter:* Dort wohnen die Kanaaniter in Efrajim, „bis der Pharao heraufzog“ (ἕως ἀνέβη Φαραώ). Darauf folgt die Nachricht aus 1 Kön 9,16. Vom Frondienst steht dort nichts. So wird aus einem andauernden Zustand etwas längst Vergangenes (Dozeman).
 - *Was ist Frondienst?* *Mas-owed* (מַס־עֹבֵד) ist Pflichtarbeit für den Herrn des Landes. Zum ersten Mal fällt das Wort in Jaakows Segen für Jissachar (Gen 49,15; Daʿat Mikra). Shulman versteht: Efrajim hatte die Oberhand, konnte die Stadt aber nicht neu besiedeln. Alter bezweifelt, dass es wirklich so war. Dass alle übrig gebliebenen Kanaaniter dienen mussten, gehöre zu dem Bild, das die Erzähler zeigen wollen.
 - *Wird es von Stamm zu Stamm schlimmer?* Shulman vergleicht die Schlusssätze. Bei Jehuda bleibt eine Stadt übrig, Jerusalem (15,63). Bei Efrajim ist es Geser, wenigstens mit Frondienst. Bei Menasche ist es eine ganze Reihe von Städten samt Umland (17,11–13). Je weiter die Verteilung geht, desto weniger gelingt es.
 - *Widerspricht das dem Bericht vom Sieg über das ganze Land?* Nein, sagt Kitchen. Verse wie dieser zeigen, dass das Buch selbst zwischen gewonnenen Schlachten und besiedeltem Land unterscheidet. Mehr dazu bei 11,16–23 und 21,43–45.

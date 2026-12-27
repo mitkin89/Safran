@@ -32,7 +32,7 @@ Sie hören dasselbe wie die Könige und ziehen den entgegengesetzten Schluss (Da
 - *Gab es Gibeon schon zur Zeit Jehoschuas?* Hier gehen die Urteile auseinander.
   - Zweifel: Pritchard fand aus der Späten Bronzezeit (etwa 1550–1200 v.) weder Stadtmauern noch Häuser. Wenn die Stadt damals so groß war, hätte er sie erwartet. In ägyptischen Quellen taucht der Name erst im 10. Jh. v. auf, bei Pharao Schischak, ägyptisch Schoschenq (Dozeman).
   - Vorsicht mit dem Zweifel: So Kitchen. Aus dieser Zeit gibt es immerhin acht Gräber. Fünfundneunzig Prozent des Ortes sind noch nicht ausgegraben. Ob dort damals jemand wohnte, bleibt für ihn deshalb offen.
-- *Was hören sie in der Septuaginta?* Dort steht nicht „was Jehoschua getan hat“ (אֲשֶׁר עָשָׂה יְהוֹשֻׁעַ), sondern „was der Ewige getan hat“. Dozeman zeigt, wie sich damit ihr Beweggrund verschiebt. Im hebräischen Text wirkt ihre Entscheidung politisch: Sie fürchten den Sieger. In der griechischen Fassung haben sie von Anfang an Gottes Macht erkannt.
+- *Was hören sie in der Septuaginta?* Dort steht nicht „was Jehoschua getan hat“ (אֲשֶׁר עָשָׂה יְהוֹשֻׁעַ), sondern „was der Ewige getan hat“ (ὅσα ἐποίησεν κύριος). Dozeman zeigt, wie sich damit ihr Beweggrund verschiebt. Im hebräischen Text wirkt ihre Entscheidung politisch: Sie fürchten den Sieger. In der griechischen Fassung haben sie von Anfang an Gottes Macht erkannt.
 
 **4 Auch sie greifen zu einer List. Sie machen sich als Gesandte auf den Weg, mit abgenutzten Säcken auf ihren Eseln und mit alten Weinschläuchen, die gerissen und wieder abgebunden sind.**
 Das Wort für „List“, *orma* (עָרְמָה), ist nicht eindeutig. Im Buch der Sprüche ist es die Klugheit, die man jungen Leuten wünscht (Spr 1,4). In der Tora heißt so die Tücke eines Mörders (Ex 21,14; Dozeman). Der Erzähler lässt offen, wie er urteilt.
@@ -50,7 +50,7 @@ Das Wort für „List“, *orma* (עָרְמָה), ist nicht eindeutig. Im Buch 
   - Die Könige: Auch sie hatten etwas unternommen, nur eben Krieg statt List (Daʿat Mikra).
 - *Gesandte oder Reisende mit Proviant?* Das hebräische Verb *wajiztajaru* (וַיִּצְטַיָּרוּ) kommt nur hier vor.
   - „Sie gaben sich als Gesandte aus“: Dann kommt es von *zir* (צִיר), „Bote“ (Raschi bei Daʿat Mikra, Ralbag). Dozeman verweist auf ein verwandtes assyrisches Wort für ausländische Diplomaten.
-  - „Sie versorgten sich mit Proviant“: Manche hebräische Handschriften haben ein *d* statt des *r*, zwei Buchstaben, die sich sehr ähnlich sehen. So übersetzen auch Septuaginta und Targum. Dafür spricht, dass der Proviant, *zeda* (צֵידָה), in der Geschichte ständig vorkommt (V. 5, 11, 12, 14). Der mittelalterliche Ausleger Josef Kara neigte dazu, ebenso Alter und Olam ha-Tanach.
+  - „Sie versorgten sich mit Proviant“: Manche hebräische Handschriften haben ein *d* statt des *r*, zwei Buchstaben, die sich sehr ähnlich sehen. So übersetzen auch Septuaginta (ἐπεσιτίσαντο) und Targum. Dafür spricht, dass der Proviant, *zeda* (צֵידָה), in der Geschichte ständig vorkommt (V. 5, 11, 12, 14). Der mittelalterliche Ausleger Josef Kara neigte dazu, ebenso Alter und Olam ha-Tanach.
 - *Wie sahen die Schläuche aus?* Es waren Behälter aus Tierhaut, *nodot* (נֹאדוֹת). Wo sie gerissen waren, hatte man sie zusammengebunden, damit nichts auslief (Daʿat Mikra, Olam ha-Tanach).
 - *Wer verkleidet sich in der Bibel noch?* Olam ha-Tanach stellt einige Fälle zusammen, die verschieden ausgehen.
   - Jaakow holt sich in Esaws Kleidern den Segen (Gen 27). Später schiebt Lawan ihm Lea statt Rachel unter (Gen 29).
@@ -62,7 +62,7 @@ Das Wort für „List“, *orma* (עָרְמָה), ist nicht eindeutig. Im Buch 
 Viermal steht in V. 4–5 das Wort „abgenutzt“, *balim* (בָּלִים) oder *balot* (בָּלוֹת): bei den Säcken, den Schläuchen, den Schuhen und den Kleidern. Wer hinsieht, soll überall eine lange Reise sehen (Olam ha-Tanach).
 - *Woran hätte Israel denken können?* An sich selbst. Mosche hatte gesagt, dass ihre Kleider und Schuhe in vierzig Jahren Wüste nicht zerfielen (Dtn 8,4; Dtn 29,4). Olam ha-Tanach findet das bitter komisch: Die einen sind wirklich weit gewandert, und man sieht es ihnen nicht an. Die anderen kommen von nebenan und sehen aus wie nach einer Weltreise. Auch Daʿat Mikra, Dozeman und Shulman verweisen auf diese Verse.
 - *Ist der Trick nicht ziemlich durchsichtig?* Blenkinsopp (bei Dozeman) hört Humor heraus. Wer so lange unterwegs ist, kauft sich doch irgendwo frisches Brot. Dass Israel darauf hereinfällt, soll den Leser wohl erstaunen.
-- *Wie sah das Brot aus?* Das Wort *nikkudim* (נִקֻּדִים) beschreibt seinen Zustand. Die Septuaginta braucht dafür gleich zwei Wörter: schimmelig und zerfressen. Das passt zu beiden Deutungen, die folgen.
+- *Wie sah das Brot aus?* Das Wort *nikkudim* (נִקֻּדִים) beschreibt seinen Zustand. Die Septuaginta braucht dafür gleich zwei Wörter: schimmelig (εὐρωτιῶν) und zerfressen (βεβρωμένος). Das passt zu beiden Deutungen, die folgen.
   - Voller Schimmelpunkte: So Daʿat Mikra und Alter. Das Wort *nikkudim* (נִקֻּדִים) gehört dann zu „gepunktet“, wie Lawans Tiere in Gen 30,32. Dort stehen „gepunktet und gefleckt“, *nakod we-talu* (נָקֹד וְטָלוּא), beieinander. Hier kehren beide Wörter wieder. Das eine gehört zum Brot, das andere zu den geflickten Schuhen (Olam ha-Tanach).
   - So trocken, dass es in Krümel zerfällt: So Ralbag und Dozeman.
   - In 1 Kön 14,3 bezeichnet dasselbe Wort *nikkudim* (נִקֻּדִים) ein kleines Gebäck. Es ist ausgerechnet das Geschenk, das die verkleidete Frau Jerowams mitbringt (Olam ha-Tanach).
@@ -82,7 +82,7 @@ Der Verdacht stimmt, und er wird sofort ausgesprochen. Der Leser weiß es, denn 
 - *„Unter uns“?* Das Wort *bekirbi* (בְּקִרְבִּי) heißt „in meiner Mitte“. Israel besitzt aber bisher kaum etwas von dem Land. Trotzdem redet es schon so, als wohnten die anderen in *seiner* Mitte. Gemeint ist das Land, das Gott ihm bestimmt hat (Daʿat Mikra).
 - *Warum reden mehrere und sagen „ich“?* Geschrieben ist „sie sagten“ (וַיֹּאמְרוּ), gelesen wird „er sagte“ (וַיֹּאמֶר). Daʿat Mikra erklärt beides: Einer sprach, und er sprach für alle Fürsten.
 - *Wer sind die Hiwiter?* Eines der Völker Kanaans (Gen 10,17). Hiwiter waren auch Chamor und sein Sohn Schechem, denen die Stadt Sichem gehörte (Gen 34,2). In 2 Sam 21,2 heißen die Gibeoniter „vom Rest der Amoriter“. So nennt die Bibel manchmal alle Bewohner des Landes (Daʿat Mikra).
-- *Choriter statt Hiwiter:* Aus *Chiwwi* (הַחִוִּי) wird in der Septuaginta *Chori* (הַחֹרִי), hier und in Gen 34,2. Choriter lebten nach Gen 36,20 in Seïr, also außerhalb Kanaans (Dozeman). Olam ha-Tanach hält das für einen Lesefehler, denn die hebräischen Buchstaben für *w* und *r* sehen einander ähnlich.
+- *Choriter statt Hiwiter:* Aus *Chiwwi* (הַחִוִּי) wird in der Septuaginta *Chori* (Χορραῖον, הַחֹרִי), hier und in Gen 34,2. Choriter lebten nach Gen 36,20 in Seïr, also außerhalb Kanaans (Dozeman). Olam ha-Tanach hält das für einen Lesefehler, denn die hebräischen Buchstaben für *w* und *r* sehen einander ähnlich.
 - *Eine alte Rechnung?* Olam ha-Tanach vergleicht mit Gen 34 und hält unsere Geschichte möglicherweise für eine späte Antwort darauf. In Sichem täuschten Jaakows Söhne die Hiwiter, und am Ende waren alle Männer der Stadt tot. Hier täuschen Hiwiter Jaakows Nachkommen, und am Ende sind vier Städte gerettet.
 
 **8 Da sagen sie zu Jehoschua: „Deine Diener sind wir.“ Jehoschua fragt sie: „Wer seid ihr, und woher kommt ihr?“**
@@ -132,7 +132,7 @@ Mit einem kurzen Satz nennt der Erzähler den Fehler. Bisher konnte man noch gla
   - Es war nicht nötig: So Malbim (bei Daʿat Mikra). Mosche hatte Jehoschua beide Hände aufgelegt (Num 27,23) und ihm damit so viel Geist gegeben, dass Gott selbst zu ihm sprach.
   - Bei der Verteilung ist Elasar wieder da: Dafür hatte ihn die Tora ausdrücklich bestimmt (Num 34,17; Daʿat Mikra).
 - *Was war der eigentliche Fehler?* Sie verließen sich auf ihre Augen und ihr eigenes Urteil. Olam ha-Tanach nennt es ihre große Sünde und erinnert an die Klage in Jes 30,2 über Leute, die nach Ägypten ziehen, ohne Gott zu fragen.
-- *Und wer hat ihn begangen?* „Die Männer“ sind nach Daʿat Mikra die Fürsten; so übersetzt auch die Septuaginta. Shulman legt Wert darauf, dass Jehoschua hier nicht genannt ist. Er meint, Jehoschua hätte Gott gefragt, den Fürsten sei es gar nicht eingefallen. Olam ha-Tanach nimmt Jehoschua nicht aus: Er hat die Behauptungen nicht geprüft und ist hereingefallen. Seit der Sache mit Rachaw sei es das zweite Mal. Damals blieb eine Familie am Leben, diesmal sind es vier Städte.
+- *Und wer hat ihn begangen?* „Die Männer“ sind nach Daʿat Mikra die Fürsten (οἱ ἄρχοντες); so übersetzt auch die Septuaginta. Shulman legt Wert darauf, dass Jehoschua hier nicht genannt ist. Er meint, Jehoschua hätte Gott gefragt, den Fürsten sei es gar nicht eingefallen. Olam ha-Tanach nimmt Jehoschua nicht aus: Er hat die Behauptungen nicht geprüft und ist hereingefallen. Seit der Sache mit Rachaw sei es das zweite Mal. Damals blieb eine Familie am Leben, diesmal sind es vier Städte.
 - *War das im Alten Orient auch anderswo Pflicht?* In einem Fall ist es belegt. In einem Brief aus Mari in Syrien (Nr. 199) verlangt eine Göttin, mit dem unzuverlässigen Stamm der Mare-Jamina keinen Vertrag zu schließen, ohne sie vorher zu befragen. Kitchen stellt ihn neben unseren Vers. Die Texte aus Mari sind Jahrhunderte älter als Jehoschua.
 
 **15 Jehoschua gewährt ihnen Frieden und schließt mit ihnen einen Bund, dass sie am Leben bleiben. Die Fürsten der Gemeinde schwören es ihnen.**
@@ -197,7 +197,7 @@ Diese Lösung haben die Fürsten offenbar vorgeschlagen. Der Text sagt es erst i
 - *Hielten sie damit ihr Wort?* Ja, sagt Ralbag. Zugesagt war das Leben, und „Diener“ (עֲבָדֶיךָ) hatten die Gibeoniter sich selbst genannt. Hätten sie sich ehrlich ergeben, wäre es vielleicht bei einer Abgabe geblieben. Die harte Arbeit war der Preis für die Lüge.
 - *Mussten sie in den Häusern dienen?* Shulman versteht es so: Jede Familie hätte Gibeoniter als Knechte bekommen. Daʿat Mikra widerspricht. Sie blieben ja in ihren eigenen Städten wohnen (10,5–6) und arbeiteten für das Heerlager und das Heiligtum.
 - *Ein abgewandelter Vertrag?* Verbündete schickten ihrem Schutzherrn damals gewöhnlich Soldaten. Daʿat Mikra vermutet, dass die Fürsten daran anknüpften: Statt Truppen stellen die Gibeoniter Arbeiter.
-- *Gab die Gemeinde nach?* In manchen Handschriften der Septuaginta steht noch: „Und die ganze Gemeinde tat so.“ Olam ha-Tanach hält den Satz für ursprünglich. Ein Abschreiber könnte ihn übersprungen haben, weil zweimal „die ganze Gemeinde“ stand.
+- *Gab die Gemeinde nach?* In manchen Handschriften der Septuaginta steht noch: „Und die ganze Gemeinde tat so.“ (καὶ ἐποίησαν πᾶσα ἡ συναγωγή) Olam ha-Tanach hält den Satz für ursprünglich. Ein Abschreiber könnte ihn übersprungen haben, weil zweimal „die ganze Gemeinde“ stand.
 
 **22 Jehoschua ruft sie und fragt: „Warum habt ihr uns betrogen und gesagt: ‚Wir wohnen sehr weit von euch‘, und dabei wohnt ihr mitten unter uns?“**
 Nun redet Jehoschua selbst mit ihnen. In V. 16–21 kam er nicht vor (Shulman).
@@ -213,7 +213,7 @@ Nun redet Jehoschua selbst mit ihnen. In V. 16–21 kam er nicht vor (Shulman).
   - Er macht es strenger: So Dozeman. Von einem Fluch und von dauernder Knechtschaft war bei den Fürsten keine Rede.
   - Er fügt etwas hinzu: So Ralbag. Zur Arbeit für die Gemeinde kommt die für das Heiligtum.
   - Es ist kein Gegensatz: So Daʿat Mikra. Auch für das Heiligtum zu sorgen war Aufgabe der Gemeinde.
-- *Welches Haus?* Der Tempel stand noch lange nicht. Gemeint ist das Zelt der Begegnung, das damals in Gilgal war und später nach Schilo kam (18,1). Von einem „Haus Gottes“ in Schilo spricht die Bibel auch in Ri 18,31 (Daʿat Mikra). In der Septuaginta fehlt das Haus. Dort sagt Jehoschua: „für mich und meinen Gott“ (Dozeman).
+- *Welches Haus?* Der Tempel stand noch lange nicht. Gemeint ist das Zelt der Begegnung, das damals in Gilgal war und später nach Schilo kam (18,1). Von einem „Haus Gottes“ in Schilo spricht die Bibel auch in Ri 18,31 (Daʿat Mikra). In der Septuaginta fehlt das Haus. Dort sagt Jehoschua: „für mich und meinen Gott“ (ἐμοὶ καὶ τῷ θεῷ μου) (Dozeman).
 
 **24 Sie antworten Jehoschua: „Deinen Dienern wurde zuverlässig berichtet, was der Ewige, dein Gott, seinem Diener Mosche geboten hat: euch das ganze Land zu geben und alle seine Bewohner vor euch zu vernichten. Da fürchteten wir sehr um unser Leben. Deshalb haben wir das getan.“**
 Jetzt sagen sie die Wahrheit. In V. 9 redeten sie nur von Bewunderung, jetzt von Angst (Olam ha-Tanach).

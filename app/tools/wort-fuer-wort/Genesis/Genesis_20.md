@@ -23,7 +23,16 @@ Schlagworte: Wortspiel
 
 - **„*Über* Sara“ oder „*zu* Sara“** (el, אֶל): *El* heißt meist „zu“. Hier heißt es „über“ (Merwe S. 510). Das zeigt der Inhalt: Nicht Sara soll es hören, sondern die Leute von Gerar.
 - **„Sara, seine Frau“:** Der Erzähler nennt sie so, bevor Awraham sie „Schwester“ nennt. Der Leser weiß also mehr als Awimelech.
-- **Warum lügt Awraham?** Der hebräische Text schweigt hier und lässt den König erst in Vers 10 fragen. Die Septuaginta trägt den Grund sofort nach: Er fürchtete, man werde ihn ihretwegen töten. Der Satz klingt wie der über Jizchak in 26,7.
+- **Warum lügt Awraham?** Der hebräische Text schweigt hier und lässt den König erst in Vers 10 fragen. Die Septuaginta trägt den Grund sofort nach: Er fürchtete um sein Leben (siehe unten).
+
+**Für Profis**
+
+- **Ein Satz aus der Geschichte Jizchaks?**
+  - *Lesarten:* Nach „Meine Schwester ist sie“ geht es in der Septuaginta weiter: „Denn er fürchtete sich (ἐφοβήθη) zu sagen: Sie ist meine Frau, damit die Männer der Stadt ihn nicht ihretwegen töteten.“ Im hebräischen Text und beim Samaritaner fehlt das. Origenes versah die Worte mit dem Zeichen für Zusätze (bei Field).
+  - *Wie kam es dazu?* Fast dasselbe steht in 26,7 über Jizchak, der seine Frau ebenfalls als Schwester ausgibt. Wer beide Geschichten kannte, konnte die Lücke hier leicht füllen.
+  - *Urteil:* Wenham sieht eine Angleichung an 26,7.
+
+Schlagworte: Textvarianten
 
 ## Genesis 20,3
 
@@ -47,7 +56,17 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Awimelech aber *hatte* nicht …“:** Der Name steht vor dem Verb, das Verb im Perfekt. So blickt der Erzähler zurück. Waltke übersetzt mit Plusquamperfekt (S. 367).
-- **„Ein Volk, *auch wenn* es gerecht ist“** (hagoj gam zaddik, הֲגוֹי גַּם־צַדִּיק): *Gam* steht zwischen Nomen und Beiwort und steigert: „sogar ein gerechtes“. Die Frage erinnert an Awraham in 18,25. Die Septuaginta hat wohl „ein *unwissendes* und gerechtes Volk“. Sie nennt damit den Grund, den Awimelech in Vers 5 ausführt.
+- **„Ein Volk, *auch wenn* es gerecht ist“** (hagoj gam zaddik, הֲגוֹי גַּם־צַדִּיק): *Gam* steht zwischen Nomen und Beiwort und steigert: „sogar ein gerechtes“. Die Frage erinnert an Awraham in 18,25. Zur Septuaginta siehe unten.
+- **Übersetzungen:** „Volk“: Hirsch, Wenham, Alter, ähnlich Buber-Rosenzweig („Stamm“). „Leute“: Hamilton. Er bemerkt, dass *goj* sonst nirgends einzelne Personen meint, und denkt daneben auch an das Volk des Königs. **Davon hängt ab, ob Awimelech nur um sein Haus fürchtet oder um das ganze Land.**
+
+**Für Profis**
+
+- **„Ein *unwissendes* Volk“**
+  - *Lesarten:* Der hebräische Text und der Samaritaner haben „ein Volk, auch wenn es gerecht ist“ (גוי גם צדיק). In der Septuaginta steht wohl „ein unwissendes und gerechtes Volk“ (ἔθνος ἀγνοοῦν καὶ δίκαιον), ebenso in der Vulgata. Origenes kennzeichnete „unwissend“ (ἀγνοοῦν) als Zusatz (bei Field).
+  - *Wie kam es dazu?* Das Wort passt zu Vers 5: Dort erklärt Awimelech, dass man ihn getäuscht hat.
+  - *Urteil:* Offen. Hamilton führt die Lesart an, ohne über sie zu entscheiden. Umstritten ist etwas anderes: Manche möchten „Volk“ ganz streichen und lesen „Willst du auch einen Gerechten töten?“ Dafür gibt es keinen Zeugen. Wenham hält die Änderung für unnötig, Alter lehnt sie ab.
+
+Schlagworte: Textvarianten
 
 ## Genesis 20,5
 
@@ -81,13 +100,13 @@ Schlagworte: Wortspiel
 
 - **„Gib zurück“** (haschew, הָשֵׁב): Hifil von „zurückkehren“: zurückkehren lassen.
 - **„Prophet“** (nawi, נָבִיא): Hier zum ersten Mal, und in Genesis nur an dieser Stelle.
-- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Dieselben Worte wie in 2,17 (siehe Karte „Infinitivus absolutus“).
+- **„Sterben musst du“** (mot tamut, מוֹת תָּמוּת): Dieselben Worte wie in 2,17 (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
 - **„So bleibst du am Leben“** (wechje, וֶחְיֵה): Der Form nach ein Befehl: „und lebe!“ Nach „er wird für dich beten“ nennt er die sichere oder beabsichtigte Folge (Gesenius § 110i).
 - **„Denn er ist ein *Prophet*“:** Das Wort steht vor „er“ und ist damit betont. Der Text verbindet es hier mit der Fürbitte.
-- **Übersetzungen:** „Prophet“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Wahrsager“, also einer, der Verborgenes weiß: Mendelssohn. „Künder“, also einer, der etwas ausruft: Buber-Rosenzweig. HALOT hält „der Gerufene“ für die wahrscheinlichere Herkunft.
+- **Übersetzungen:** „Prophet“: Hirsch, Alter, Wenham, Hamilton. „Künder“, also einer, der etwas ausruft: Buber-Rosenzweig. HALOT hält „der Gerufene“ für die wahrscheinlichere Herkunft.
 
 Schlagworte: Imperativ · Seltene Wörter
 
@@ -128,7 +147,7 @@ Schlagworte: Imperfekt · Wiederholung
 **Für Fortgeschrittene**
 
 - **Absicht oder Erfahrung?** Waltke umschreibt: „Was war dein Grund?“ (S. 323). Auch HALOT versteht: „Was hast du *beabsichtigt*?“ Nimmt man das Verb wörtlich, fragt der König: Was hast du bei uns gesehen, dass du so handelst? Darauf passt Awrahams Antwort in Vers 11, denn er spricht über „diesen Ort“.
-- **Übersetzungen:** „Gesehen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Nach der Absicht gefragt („gezweckt“): Goldschmidt.
+- **Übersetzungen:** „Gesehen“: Hirsch, ähnlich Buber-Rosenzweig („ersahst“). Nach der Absicht gefragt: Wenham. Nach der Vorstellung, die Awraham sich machte: Alter. Hamilton hört Empörung: „Was ist in dich *gefahren*?“
 - **Noch einmal „und er sprach“:** Awimelech redete schon in Vers 9. Dass die Rede neu eingeleitet wird, kann eine Pause andeuten: Awraham hat nicht geantwortet.
 
 ## Genesis 20,11
@@ -141,7 +160,7 @@ Schlagworte: Imperfekt · Wiederholung
 **Für Fortgeschrittene**
 
 - **„Gewiss“** (rak, רַק): *Rak* heißt sonst „nur“. Hier bekräftigt es (Joüon S. 580, Merwe S. 456).
-- **Übersetzungen:** Sicher („sicherlich“, „gar keine“): Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. Vermutet („wohl keine“): Philippson. „Nur“: Hirsch. Die Peschitta schwächt noch mehr ab: „vielleicht“.
+- **Übersetzungen:** Sicher („gewiss keine“): Wenham, Hamilton, Alter, ähnlich Buber-Rosenzweig („gar keine“). „Nur“: Hirsch. Die Peschitta schwächt ab: „vielleicht“.
 - **„Und so werden sie mich töten“** (wa-haraguni, וַהֲרָגוּנִי): Perfekt mit „und“ für die Folge, die er daraus zieht (Joüon S. 368).
 - **Ein Satz ohne Anfang:** Awraham beginnt mit „weil“ (ki, כִּי). Der samaritanische Text ergänzt: „weil ich mich fürchtete“.
 
@@ -158,6 +177,7 @@ Schlagworte: Textvarianten
 
 - **„Und *auch* wirklich“** (we-gam, וְגַם): *Gam* fügt ein zweites Argument an (Merwe S. 393).
 - **„Doch *nicht* die Tochter meiner Mutter“** (ach lo, אַךְ לֹא): Die Verneinung trifft nur dieses eine Satzglied (Joüon S. 567). „Schwester“ kann im Hebräischen auch die Halbschwester sein.
+- **Übersetzungen:** „Wirklich, in Wahrheit“: Hirsch, Buber-Rosenzweig, Wenham. „Ich *bezeuge*“: Hamilton. Er folgt S. Talmon, nach dem das Wort eine rechtliche Erklärung einleitet.
 
 ## Genesis 20,13
 
@@ -168,9 +188,21 @@ Schlagworte: Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Als Gott mich umherirren *ließen*“** (hit'u, הִתְעוּ): Das Verb steht in der Mehrzahl. Gewöhnlich steht bei dem einen Gott die Einzahl (siehe Karte „Mehrzahlform für einen“). HALOT nennt weitere Stellen dieser Art, darunter 35,7. Raschi zur Stelle erklärt: Wörter für Gott und für Herrschaft stehen oft in der Mehrzahl. Er verweist auf 2 Samuel 7,23. Möglich ist auch, dass Awraham sich dem fremden König anpasst, für den es viele Götter gibt. Der samaritanische Text hat die Einzahl.
-- **Übersetzungen:** Der eine Gott: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Gottesmächte“: Buber-Rosenzweig. Targum Onkelos trennt die Mehrzahl ganz von Gott: Die *Völker* irrten ihren Machwerken nach, mich aber brachte Gott sich nahe. Septuaginta und Peschitta meiden das „Irren“: Gott „führte mich heraus“.
+- **„Als Gott mich umherirren *ließen*“** (hit'u, הִתְעוּ): Das Verb steht in der Mehrzahl. Gewöhnlich steht bei dem einen Gott die Einzahl (siehe Karte „Mehrzahlform für einen“). HALOT nennt weitere Stellen dieser Art, darunter 35,7. Raschi zur Stelle erklärt: Wörter für Gott und für Herrschaft stehen oft in der Mehrzahl. Er verweist auf 2 Samuel 7,23. Möglich ist auch, dass Awraham sich dem fremden König anpasst, für den es viele Götter gibt. Zum samaritanischen Text siehe unten.
+- **Übersetzungen:** Der eine Gott: Hirsch, Wenham, Hamilton, NJPS. „Gottesmächte“: Buber-Rosenzweig. „Die *Götter*“: Alter, weil Awraham zu einem König spricht, der vom einen Gott nichts weiß. Targum Onkelos trennt die Mehrzahl ganz von Gott: Die *Völker* irrten ihren Machwerken nach, mich aber brachte Gott sich nahe. Septuaginta und Peschitta meiden das „Irren“: Gott „führte mich heraus“ (ἐξήγαγέν με).
 - **„An *den* ganzen Ort“** (kol ha-makom, כָּל־הַמָּקוֹם): „Jeder Ort“ hat sonst keinen Artikel (Gesenius § 127e). Joüon erklärt ihn durch den folgenden Nebensatz, der den Ort näher bestimmt (S. 563).
+- **Übersetzungen:** *Chessed* ist „Güte“ oder „Huld“: Hirsch, Alter, Buber-Rosenzweig. Ein „Gefallen“: Wenham. Eine „Abmachung“: Hamilton. In dem Wort stecke hier die Treue, zu der Sara sich verpflichtet.
+
+**Für Profis**
+
+- **Eine Mehrzahl, die stört**
+  - *Lesarten:* Der hebräische Text sagt „sie ließen mich umherirren“ (התעו). Beim Samaritaner steht die Einzahl „er ließ“ (התעה).
+  - *Wie kam es dazu?* Nur der letzte Buchstabe ist anders. Die Einzahl ist bei „Gott“ das Übliche, sie glättet also den Satz.
+  - *Urteil:* Hamilton bleibt bei der Mehrzahl und verweist auf weitere Stellen, etwa 35,7. Ist sie ein Rest aus einer Zeit, die viele Götter kannte, wie Gesenius erwägt? Hamilton fragt dagegen: Warum hätte man dann gerade diese wenigen Stellen stehen lassen?
+- **Ein Nachklang von 12,1**
+  - *Lesarten:* Der Samaritaner fügt nach „aus dem Haus meines Vaters“ hinzu: „und aus dem Land meiner Verwandtschaft“ (ומארץ מולדתי).
+  - *Wie kam es dazu?* In 12,1 nennt Gott Land, Verwandtschaft und Vaterhaus nebeneinander. Die bekannten Worte flossen hier ein.
+  - *Urteil:* Wenham führt die Worte als Zusatz und verweist auf 12,1.
 
 Schlagworte: Plural · Gottesname · Textvarianten
 
@@ -184,7 +216,15 @@ Schlagworte: Plural · Gottesname · Textvarianten
 **Für Fortgeschrittene**
 
 - **Leicht zu verwechseln:** *Wajjaschew* (er gab zurück, von שׁוב) und *wajeschew* (er wohnte, von ישׁב, Vers 1) haben dieselben Buchstaben. Nur die Vokale trennen sie.
-- **Samaritanischer Text:** Er nennt schon hier „tausend Silber“, die im masoretischen Text erst in Vers 16 stehen.
+
+**Für Profis**
+
+- **Tausend Silberstücke, zu früh genannt**
+  - *Lesarten:* Der Samaritaner beginnt die Liste der Geschenke mit „tausend Silber“ (אלף כסף). Auch die Septuaginta nennt hier schon tausend Doppeldrachmen (χίλια δίδραχμα). Im hebräischen Text kommt das Silber erst in Vers 16 vor.
+  - *Wie kam es dazu?* Der Betrag wurde aus Vers 16 vorgezogen, damit die Liste vollständig ist.
+  - *Urteil:* Für Wenham ist es eine Angleichung an Vers 16.
+
+Schlagworte: Textvarianten
 
 ## Genesis 20,15
 
@@ -208,10 +248,10 @@ Schlagworte: Plural · Gottesname · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Decke der Augen“** (kesut enajim, כְּסוּת עֵינַיִם): Ein Bild, das nicht erklärt wird. Raschi zur Stelle versteht: Das Geschenk verdeckt den *anderen* die Augen, damit sie Sara nicht verachten. HALOT deutet ähnlich: Es bestätigt, dass ihr guter Ruf unversehrt ist. Als Gegenmeinung nennt HALOT einen wirklichen Schleier.
-- **Übersetzungen:** Ein Schutz vor den Leuten: Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Augenschleier“: Buber-Rosenzweig. Eine Ehrung: Mendelssohn („Ehrenerklärung“), Targum Onkelos und die Septuaginta („zur Ehre deines Angesichts“).
+- **Übersetzungen:** Ein Schutz vor den Leuten: Hirsch („Augenschutz“), Alter (ein Schild gegen tadelnde Blicke). Ein Zeichen, dass Sara entlastet ist: NJPS. Eine Entschädigung: Wenham. „Augenschleier“: Buber-Rosenzweig. Eine Ehrung: Targum Onkelos und die Septuaginta („zur Ehre deines Angesichts“, εἰς τιμὴν τοῦ προσώπου σου).
 - **„Es“ oder „er“?** (hu, הוּא): Die Decke kann das Silber sein oder Awraham selbst. Beides ist möglich.
 - **„Und bei allen bist du gerechtfertigt“** (we-nochachat, וְנֹכָחַת): Eine schwierige Form. So wie sie dasteht, ist sie ein Partizip ohne „du“. Gesenius liest stattdessen ein Perfekt, „du bist gerechtfertigt“ (§ 116s). Ibn Esra versteht „belehrt“. Ramban hört, dass Sara weiter mit dem König streitet. Die Masora schützt die seltene Form mit dem Vermerk „einmalig“ (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „Gerechtfertigt“: Philippson, Goldschmidt, ähnlich Mendelssohn („vertheidigt“) und HALOT. „Entgegentreten“, also anderen offen begegnen: Zunz-Bibel, ähnlich Hirsch. Als Mahnung an Sara hört es wohl die Septuaginta: „*Sei* in allem wahrhaftig!“
+- **Übersetzungen:** „Gerechtfertigt“: Wenham, Hamilton, Alter, ähnlich HALOT. Anderen offen begegnen: Hirsch. Als Mahnung hört es wohl die Septuaginta: „*Sei* in allem wahrhaftig!“ (πάντα ἀλήθευσον) Auch das *kol* (כֹּל) davor ist strittig. „Vor *allen Leuten*“ verstehen Hirsch, Alter und die NJPS, „in *allem*, was geschehen ist“ Wenham und Hamilton. Hamiltons Grund: Die Leute um Sara hat der Vers schon genannt.
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Masora
 

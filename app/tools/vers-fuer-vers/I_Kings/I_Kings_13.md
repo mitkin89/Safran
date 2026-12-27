@@ -100,7 +100,7 @@ Jerowam weiht in Bet-El seinen Altar ein. Da tritt ein unbekannter Mann Gottes a
 - *Warum war er nicht bei der Feier?*
   - Er war zu alt: So Daʿat Mikra zuerst. Allerdings steigt er gleich auf den Esel und reitet zweimal an einem Tag los.
   - Er hatte Zweifel: So Alex Israel und Helfgot. Einerseits hatte ein Prophet den König eingesetzt. Andererseits war dieser Altar verboten. Der alte Mann blieb weg, weil er nicht wusste, was er davon halten sollte. Auch Daʿat Mikra hält das in einer Anmerkung für möglich.
-- *Ein Sohn oder mehrere?* „Sein Sohn kommt“, *beno* (בְנוֹ), und dann „erzählen *sie*“. Vielleicht kam einer zuerst angerannt und die anderen folgten (Daʿat Mikra, Cogan). In der Septuaginta, der alten griechischen Übersetzung, kommen gleich „seine Söhne“.
+- *Ein Sohn oder mehrere?* „Sein Sohn kommt“, *beno* (בְנוֹ), und dann „erzählen *sie*“. Vielleicht kam einer zuerst angerannt und die anderen folgten (Daʿat Mikra, Cogan). In der Septuaginta, der alten griechischen Übersetzung, kommen gleich „seine Söhne“ (οἱ υἱοὶ αὐτοῦ).
 - *Was interessiert ihn?* Er fragt nicht, ob es wahr ist, und er sagt nicht, was er vorhat. Er fragt nur nach dem Weg.
 - *Lesart:* Im hebräischen Text „sahen“ die Söhne den Weg, *wa-jiru* (וַיִּרְאוּ). In den alten Übersetzungen „zeigten“ sie ihn dem Vater.
 
@@ -173,7 +173,7 @@ Nur zwei Wörter, *kichesch lo* (כִּחֵשׁ לוֹ), und der Leser weiß meh
 
 **31–32 Nachdem er ihn begraben hat, sagt er zu seinen Söhnen: „Wenn ich sterbe, dann begrabt mich in dem Grab, in dem der Mann Gottes begraben ist. Neben seine Knochen legt meine Knochen. Denn das Wort wird sich ganz gewiss erfüllen, das er durch das Wort des Ewigen gegen den Altar in Bet-El und gegen alle Höhenhäuser in den Städten Schomrons gerufen hat.“**
 - *Warum will er neben ihm liegen?*
-  - Um seine Knochen zu retten: So Ralbag, Alter, Olam ha-Tanach und Daʿat Mikra. Er glaubt jetzt, dass man hier Gräber öffnen und Gebeine verbrennen wird. An das Grab dieses Mannes wird sich niemand wagen. In der Septuaginta sagt er es selbst: „damit meine Knochen mit seinen Knochen gerettet werden“.
+  - Um seine Knochen zu retten: So Ralbag, Alter, Olam ha-Tanach und Daʿat Mikra. Er glaubt jetzt, dass man hier Gräber öffnen und Gebeine verbrennen wird. An das Grab dieses Mannes wird sich niemand wagen. In der Septuaginta sagt er es selbst: „damit meine Knochen mit seinen Knochen gerettet werden“ (ἵνα σωθῶσι).
   - Ein Brauch der Zeit: Zuerst legte man den Toten in die Grabhöhle. Später sammelte man die Gebeine und bewahrte sie dort gemeinsam auf. Vielleicht ist hier davon die Rede (Daʿat Mikra, ähnlich Olam ha-Tanach).
   - Aus Verbundenheit: So Alter als anderer Beweggrund und Helfgot. Er ehrt den, von dem er die Wahrheit gelernt hat.
 - *Hat es geholfen?* Ja. Dreihundert Jahre später öffnet König Joschijahu die Gräber von Bet-El. Er sieht einen Grabstein und fragt, wer dort liegt. Die Leute erzählen ihm die Geschichte. Da sagt er: Lasst ihn ruhen! So blieben auch die Knochen des Alten verschont (2 Kön 23,16–18). Womit hatte er das verdient? Mit dem, was er für den Toten tat, sagt Daʿat Mikra: Er holte ihn heim, begrub ihn und trauerte um ihn.

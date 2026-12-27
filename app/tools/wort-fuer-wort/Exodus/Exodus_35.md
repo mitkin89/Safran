@@ -7,7 +7,7 @@
 **Für Fortgeschrittene**
 
 - **Welche „Worte“?** (ele ha-dewarim, אֵלֶּה הַדְּבָרִים) *Dawar* heißt „Wort“ und „Sache“. Cassuto bezieht den Satz auf den Bau, denn es heißt „um sie zu *tun*“. Der Schabbat ist dann eine Einschaltung.
-- **Übersetzungen:** „Dinge“ oder „Gegenstände“: Mendelssohn, Hirsch. „Worte“ oder „Rede“: Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Dinge“ oder „Gegenstände“: Hirsch, Alter, die NJPS. „Worte“ oder „Rede“: Buber-Rosenzweig, Propp. Propp hört in *dawar* auch „Anweisung“, denn in Vers 4 beginnt der Auftrag zum Bau mit demselben Wort.
 
 Schlagworte: Stiftszelt · Übersetzungsfrage
 
@@ -21,7 +21,14 @@ Schlagworte: Stiftszelt · Übersetzungsfrage
 
 - **Die Reihenfolge spricht:** Raschi zur Stelle: Das Schabbatgebot steht *vor* dem Auftrag zum Bau. Also verdrängt der Bau den Schabbat nicht.
 
-Schlagworte: Schabbat
+**Für Profis**
+
+- **„Soll getan werden“ oder „sollst *du* tun“?**
+  - *Lesarten:* „Arbeit soll getan werden“ (*te'asse*, תעשה) hat der hebräische Text, ebenso Targum Onkelos. „*Du* sollst Arbeiten tun“ (ποιήσεις) sagt die Septuaginta, ähnlich die Peschitta. Der Samaritaner hat die männliche Form (יעשה), wie in 31,15.
+  - *Wie kam es dazu?* Septuaginta und hebräischer Text haben dieselben Buchstaben. *Te'asse* und *taase*, „du sollst tun“, unterscheiden sich nur in den Vokalen.
+  - *Urteil:* Propp folgt dem hebräischen Text, aber nur vorläufig. Seine Form ist grammatisch die glatteste. Gerade das macht sie ihm ein wenig verdächtig.
+
+Schlagworte: Schabbat · Textvarianten
 
 ## Exodus 35,3
 
@@ -35,6 +42,7 @@ Schlagworte: Schabbat
 - **Warum gerade das Feuer?** Raschi zur Stelle nennt zwei Meinungen aus dem Talmud (Schabbat 70). Die eine: Das Feuer ist herausgehoben, weil darauf nur ein einfaches Verbot steht, nicht die Todesstrafe aus Vers 2. Die andere: Es steht als Beispiel und trennt, denn jede verbotene Arbeit zählt für sich. Raschbam vergleicht die Festtage. Dort ist Feuer zum Kochen erlaubt (12,16), am Schabbat nicht einmal dafür. **Davon hängt ab, ob Feuer eine Ausnahme unter den Arbeiten ist oder ihr Muster.**
 - **Anzünden oder unterhalten?** In Levitikus 6,5 steht derselbe Piel für das Nachlegen von Holz auf ein Feuer, das schon brennt. Das Verb umfasst also mehr als den ersten Funken.
 - **Schreibung:** „Eure Wohnsitze“ ist ohne das erste Waw geschrieben. Das kommt dreimal vor, sonst nur in Levitikus 23,14 und 23,31. So zählt auch die Masora (Vatikan, hebr. Hs. 14).
+- **Übersetzungen:** „Anzünden“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Propp hält eine zweite Übersetzung für ebenso möglich: „nicht brennen *lassen*“. **Davon hängt ab, ob ein Licht, das schon vor dem Schabbat brennt, erlaubt ist.** Die Rabbinen erlaubten es, die Karäer verboten es. Aus dem Wort allein lässt sich der Streit nach Propp nicht entscheiden.
 
 Schlagworte: Schabbat · Wortwahl · Schreibung
 
@@ -47,7 +55,7 @@ Schlagworte: Schabbat · Wortwahl · Schreibung
 **Für Fortgeschrittene**
 
 - **Zweimal *lemor*** (לֵאמֹר): Das erste leitet Mosches Rede ein, wörtlich „um zu sagen“. Das zweite am Versende gehört zu „geboten“. Raschi zur Stelle versteht: Er hat *mir* geboten, es *euch* zu sagen.
-- **Übersetzungen:** „Euch zu sagen“: Mendelssohn, wie Raschi. „Indem er sprach“ oder „er sprach“, als Einleitung zu Gottes Worten: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Er sprach“ oder „sagend“, als Einleitung zu Gottes Worten: Buber-Rosenzweig, Alter, Propp. „Euch zu sagen“, wie Raschi: Propp nennt das als zweite Möglichkeit. Hirsch und die NJPS lassen das zweite *lemor* weg.
 
 ## Exodus 35,5
 
@@ -59,7 +67,8 @@ Schlagworte: Schabbat · Wortwahl · Schreibung
 **Für Fortgeschrittene**
 
 - **Vom Willigen zum Edlen:** Ohne „Herz“ bezeichnet *nadiw* oft den Vornehmen, so in 1 Samuel 2,8. HALOT erklärt: einer, der aus eigenem Willen austeilt.
-- **Das Objekt steht doppelt:** „Er bringe *sie*, *die Abgabe* des EWIGEN“ (jewi'eha et terumat, יְבִיאֶהָ אֵת תְּרוּמַת). Die Endung *-eha* greift vor, das Nomen folgt (Joüon S. 508). Der samaritanische Text und Philippson glätten zu „er bringe die Abgabe“. Die Masora hält die Form als „einmalig“ fest (Berlin, Ms. or. quart. 9).
+- **Das Objekt steht doppelt:** „Er bringe *sie*, *die Abgabe* des EWIGEN“ (jewi'eha et terumat, יְבִיאֶהָ אֵת תְּרוּמַת). Die Endung *-eha* greift vor, das Nomen folgt (Joüon S. 508). Der samaritanische Text, die Septuaginta und die Peschitta glätten: Sie lassen „sie“ weg. Die Masora hält die Form als „einmalig“ fest (Berlin, Ms. or. quart. 9).
+- **Übersetzungen:** „Willig“ oder „vom Herzen getrieben“: Buber-Rosenzweig, Hirsch, Alter, die NJPS. „Jeder, der *edlen* Herzens ist“: Propp. Er hört auch hier schon den Edlen.
 
 Schlagworte: Freiwillige Gabe · Satzbau
 
@@ -87,7 +96,7 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Anfänger**
 
-- **„Und Öl für die Leuchte“** (we-schemen la-ma'or, וְשֶׁמֶן לַמָּאוֹר): Wie 25,6, aber mit „und“ vor „Öl“ und vor „Duftstoffe“ (u-wesamim, וּבְשָׂמִים). In der Septuaginta fehlt der Vers, wie schon in 25,6.
+- **„Und Öl für die Leuchte“** (we-schemen la-ma'or, וְשֶׁמֶן לַמָּאוֹר): Wie 25,6, aber mit „und“ vor „Öl“ und vor „Duftstoffe“ (u-wesamim, וּבְשָׂמִים). In der Septuaginta fehlt der Vers, wie schon in 25,6. Zu ihren Kürzungen siehe Vers 15 und 36,8.
 
 **Für Fortgeschrittene**
 
@@ -111,7 +120,7 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Einzahl, dann Mehrzahl:** „Jeder Weise … *sie* sollen kommen“ (jawo'u, יָבֹאוּ). *Kol* meint viele, darum folgt das Verb dem Sinn. Der samaritanische Text gleicht an: „er komme und mache“. So übersetzt auch Goldschmidt.
+- **Einzahl, dann Mehrzahl:** „Jeder Weise … *sie* sollen kommen“ (jawo'u, יָבֹאוּ). *Kol* meint viele, darum folgt das Verb dem Sinn. Der samaritanische Text gleicht an: „er komme und mache“. Ebenso die Septuaginta.
 
 Schlagworte: Handwerk · Leitwort
 
@@ -154,6 +163,15 @@ Schlagworte: Stiftszelt · Schreibung
 
 - **Warum gehört das Öl zu den Arbeiten?** Raschi zur Stelle: Auch das Öl braucht Kunstfertige, denn es wird anders gewonnen als jedes andere (siehe 27,20).
 
+**Für Profis**
+
+- **Fehlten die Lampen?**
+  - *Lesarten:* „Und seine Lampen“ (ואת נרותיה) steht im hebräischen Text. Beim Samaritaner und in der Septuaginta fehlt es. Beide sagen dafür „*alle* seine Geräte“ (πάντα τὰ σκεύη αὐτῆς).
+  - *Wie kam es dazu?* „Und seine Geräte“ (ואת כליה) und „und seine Lampen“ (ואת נרותיה) beginnen und enden gleich. Auch das nächste Glied, „und das Öl“, beginnt mit ואת. Das Auge konnte leicht ein Glied überspringen (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Propp hält die Lampen für wahrscheinlich ausgefallen. Bei der Septuaginta allein würde er auf ihre Vorliebe für Kürze verweisen. Dass auch der Samaritaner sie nicht hat, spricht für einen alten Schreibfehler in einer gemeinsamen Vorlage.
+
+Schlagworte: Textvarianten
+
 ## Exodus 35,15
 
 **Für Anfänger**
@@ -163,6 +181,15 @@ Schlagworte: Stiftszelt · Schreibung
 **Für Fortgeschrittene**
 
 - **An der Ostseite:** Raschi zur Stelle erklärt, warum hier ein eigener Vorhang nötig ist: Im Osten gibt es weder Bretter noch Zeltbahnen.
+
+**Für Profis**
+
+- **Warum fehlt der Räucheraltar?**
+  - *Lesarten:* In der Septuaginta fehlt der ganze Vers. Salböl und Räucherwerk nennt sie an anderen Stellen der Liste, den Räucheraltar gar nicht. Auch der Bericht über seinen Bau fehlt dort (37,25 bis 37,28). In 40,5 und 40,26 steht der goldene Altar (τὸ θυσιαστήριον τὸ χρυσοῦν) aber auch bei ihr.
+  - *Wie kam es dazu?* Vers 15 und Vers 16 beginnen beide mit „den Altar“ (את מזבח). Ein Schreiber konnte vom einen zum anderen springen. Propp erwägt das, findet es aber wenig wahrscheinlich, weil die Septuaginta in diesen Kapiteln überall kürzt (siehe 36,8).
+  - *Urteil:* Offen. Propp stimmt im Kern P. Heger zu: Man stritt darüber, ob Räucherwerk ohne Opfer erlaubt sei. Deshalb sei der Altar in manchen Abschriften gestrichen und wieder eingefügt worden.
+
+Schlagworte: Textvarianten
 
 ## Exodus 35,16
 
@@ -201,7 +228,7 @@ Schlagworte: Seltenes Wort
 
 - **Die Serad-Kleider** (bigde ha-serad, בִּגְדֵי הַשְּׂרָד): Der Streit um das Wort ist in 31,10 erklärt. Der neue Zusatz stützt die Deutung „Dienstkleider“. Raschi und Raschbam bleiben bei Hüllen: Auch das Zudecken der Geräte auf der Reise ist ein Dienst.
 - **Ein „und“ fehlt:** In 31,10 hieß es „die Serad-Kleider *und* die heiligen Kleider“. Hier folgt das Zweite ohne „und“. Der samaritanische Text setzt es ein. **Davon hängt ab, ob „die heiligen Kleider“ ein weiteres Stück sind oder erklären, was „Serad-Kleider“ heißt.**
-- **Übersetzungen:** Mit „und“, also zweierlei: Goldschmidt. Mit Doppelpunkt, also dasselbe: Hirsch.
+- **Übersetzungen:** Mit Doppelpunkt, also dasselbe: Hirsch, Propp. Mit Strichpunkt, also eher zweierlei: Buber-Rosenzweig. Auch *serad* selbst wird verschieden übersetzt: „Dienst“ (Alter, die NJPS), „Auszeichnung“ (Hirsch), „Schongewänder“ (Buber-Rosenzweig), „Gewebe“ (Propp). Alter hört in *serad* und *scharet*, „dienen“, einen Gleichklang, vielleicht ein Wortspiel.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -225,9 +252,16 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Zweimal dasselbe oder zweierlei?** Cassuto und Daʿat Mikra hören in beiden Sätzen denselben Gedanken: innerer Antrieb zum Geben. Ibn Esra (bei Propp) unterscheidet: Das erhobene Herz haben die *Handwerker*, die ihr Können über andere erhebt. Dafür spricht Vers 26, denn dort steht der Ausdruck bei den Spinnerinnen. **Davon hängt ab, ob schon hier Könner neben den Spendern stehen.**
-- **Übersetzungen:** „Antrieb“, „trieb“ oder „anregte“: Mendelssohn, Philippson, Goldschmidt. „Trug“: Zunz-Bibel, Buber-Rosenzweig. „Erhoben“: Hirsch.
+- **Übersetzungen:** „Trug“: Buber-Rosenzweig. „Erhoben“: Hirsch. „Bewegte“: Alter. „Adelte“: Propp, in beiden Hälften, weil auch *nadiw* den Edlen meint. Die NJPS denkt beim ersten Satz an die Könner, wie Ibn Esra: „jeder, der sich durch *Können* auszeichnete“.
 
-Schlagworte: Freiwillige Gabe · Übersetzungsfrage
+**Für Profis**
+
+- **„Sie kamen“ oder „sie brachten“?**
+  - *Lesarten:* „Sie *kamen*“ (*wajawo'u*, ויבאו) hat der hebräische Text, mit ihm Targum Onkelos. „Sie *brachten*“ (ἤνεγκαν, ויביאו) sagen der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Der Unterschied ist ein einziges Jod. Beide Verben gehören zur selben Wurzel (בוא), und „bringen“ steht im Abschnitt immer wieder.
+  - *Urteil:* Propp hält „brachten“ für sehr wahrscheinlich richtig. Vers 21 begänne und schlösse dann mit demselben Verb. Trotzdem übersetzt er „kam“, weil es die schwierigere Lesart ist.
+
+Schlagworte: Freiwillige Gabe · Übersetzungsfrage · Textvarianten
 
 ## Exodus 35,22
 
@@ -239,12 +273,23 @@ Schlagworte: Freiwillige Gabe · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Die Männer *auf* die Frauen“** (al ha-naschim, עַל־הַנָּשִׁים): *Al* heißt meist „auf, über“. Drei Deutungen gibt es. Erstens „*zusammen mit* den Frauen“: So Raschi, Cassuto, HALOT und Waltke (S. 217). Genesis 32,12 stützt das: „die Mutter *samt* (al) den Kindern“. Zweitens „*zusätzlich zu* den Frauen“: Diese waren schon vorher da. So Alter. Drittens „*zu* den Frauen hin“: Die Männer holten den Schmuck bei ihnen. So Bechor Schor (bei Propp). **Davon hängt ab, ob alle gemeinsam kommen oder ob die Frauen den Anfang machen.**
-- **Übersetzungen:** „Sammt“ oder „nebst“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Nur „und“: Mendelssohn.
+- **Übersetzungen:** „Samt“ oder „nebst“: Hirsch, Buber-Rosenzweig. „Neben, außer“: Alter. „Zusätzlich zu“: Propp. In seiner Erklärung neigt er aber zu Bechor Schor: Die Männer gehen zu ihren Frauen und holen deren Schmuck. Nur „Männer *und* Frauen“: die NJPS.
 - **Was ist *kumas*?** Schmuck für Hals und Brust, sagt HALOT. Raschi folgt dem Talmud (Schabbat 64a): ein Schmuckstück für den Schoß der Frau.
-- **Übersetzungen zu „kumas“** (כוּמָז): „Armbänder“: Mendelssohn. „Schmuckkügelchen“: Zunz-Bibel. Am Hals: Philippson, Buber-Rosenzweig. „Halter“: Hirsch. „Reifen“: Goldschmidt.
+- **Übersetzungen zu „kumas“** (כוּמָז): Am Hals: Buber-Rosenzweig. „Anhänger“: Alter, die NJPS. „Halter“: Hirsch. Propp übersetzt gar nicht. Er nennt noch zwei alte Vorschläge: ein Armband (Ibn Esra) und einen Gürtel (Saadja).
 - **„Eine *tenufa* von Gold“** (tenufat sahaw, תְּנוּפַת זָהָב): Verb und Nomen von נוף, wie in 29,24. Hier ist es keine Opferbewegung, sondern eine feierliche Gabe.
 
-Schlagworte: Übersetzungsfrage · Schmuck · Seltenes Wort
+**Für Profis**
+
+- **Die Männer *mit* den Frauen oder *von* den Frauen?**
+  - *Lesarten:* Auch hier liest der hebräische Text „sie *kamen*“ (ויבאו). „Sie *brachten*“ (ויביאו) haben der Samaritaner, die Septuaginta, die Peschitta und diesmal auch Targum Onkelos. In der Septuaginta heißt der ganze Satz: „Die Männer brachten *von* den Frauen“ (παρὰ τῶν γυναικῶν).
+  - *Wie kam es dazu?* Wieder geht es um ein Jod, wie in Vers 21. Mit „bringen“ wird das schwierige *al* leichter: Die Männer liefern ab, was den Frauen gehört.
+  - *Urteil:* Propp bleibt beim hebräischen Text, „trotz erheblicher Zweifel“.
+- **Ein fünftes Schmuckstück?**
+  - *Lesarten:* Hinter dem Ring nennt der Samaritaner noch ein *agil* (עגיל), ebenfalls einen runden Schmuck. Die Septuaginta hat dort auch ein Wort mehr (ἐμπλόκια), einen Haarschmuck.
+  - *Wie kam es dazu?* In Numeri 31,50 steht *agil* in einer ganz ähnlichen Liste, neben dem *kumas*. Von dort kann es herübergekommen sein.
+  - *Urteil:* Offen. Propp hält das Wort für „vielleicht richtig“. Wenn es ein Zusatz ist, stammt es aus Numeri.
+
+Schlagworte: Übersetzungsfrage · Schmuck · Seltenes Wort · Textvarianten
 
 ## Exodus 35,23
 
@@ -255,6 +300,15 @@ Schlagworte: Übersetzungsfrage · Schmuck · Seltenes Wort
 **Für Fortgeschrittene**
 
 - **Lies „und“ als „oder“:** Raschi zur Stelle sagt es ausdrücklich: blaue *oder* purpurrote Wolle *oder* Felle, sie alle brachten es.
+
+**Für Profis**
+
+- **Brachten die Männer auch die Wolle?**
+  - *Lesarten:* Der hebräische Text zählt sieben Stoffe auf. In der Septuaginta fehlen die drei Farben und das Ziegenhaar. Es bleiben Byssus (βύσσος) und die Felle.
+  - *Wie kam es dazu?* Nach Vers 25 und 26 spinnen die *Frauen* die farbige Wolle und das Ziegenhaar. Das scheint Vers 23 zu widersprechen, wie J. W. Wevers bemerkt (bei Propp).
+  - *Urteil:* Propp vermutet eher eine spätere Glättung: Die Septuaginta kennt den Widerspruch nicht, weil jemand ihn beseitigt hat. In seiner Erklärung löst er ihn anders. Vielleicht springt Vers 25 in der Zeit zurück, und die Männer bringen, was die Frauen vorher gesponnen haben.
+
+Schlagworte: Textvarianten
 
 ## Exodus 35,24
 
@@ -279,6 +333,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Mit *ihren* Händen spannen *sie*“** (be-jadeha, בְּיָדֶיהָ): Die Endung meint eine einzelne Frau, das Verb viele. Raschbam: jede Einzelne mit ihren eigenen Händen.
+- **Übersetzungen:** Wer „brachte“ das Garn? Die *Frauen*: Hirsch, Buber-Rosenzweig, Alter, die NJPS. Die *Männer*: So erklärt es Propp, denn „sie brachten“ (wajawi'u, וַיָּבִיאוּ) hat die männliche Form. Auch *matwe* ist für ihn offen: das fertige Garn oder die gefärbte Wolle, die erst noch gesponnen wird.
 
 Schlagworte: Vokale · Seltenes Wort · Handwerk
 
@@ -325,7 +380,7 @@ Schlagworte: Schreibung
 **Für Fortgeschrittene**
 
 - **Zwei Anfänge:** „Jeder Mann und jede Frau“ steht voran, dann folgt ein langer Nebensatz. Beim Verb nennt der Satz sein Subjekt neu: „die Kinder Jisraels“.
-- **„Durch Mosche“** (be-jad mosche, בְּיַד־מֹשֶׁה): Wörtlich „durch die *Hand* Mosches“. Es steht hinter „zu machen“, gehört dem Sinn nach aber zu „geboten“: Gott gab die Gebote durch ihn. So lesen fünf der sechs deutschen Übersetzungen. Hirsch folgt der Wortstellung: „durch Mosche anzufertigen“.
+- **„Durch Mosche“** (be-jad mosche, בְּיַד־מֹשֶׁה): Wörtlich „durch die *Hand* Mosches“. Es steht hinter „zu machen“, gehört dem Sinn nach aber zu „geboten“: Gott gab die Gebote durch ihn. So lesen Buber-Rosenzweig und die NJPS. Hirsch stellt „durch Mosche“ vor „anzufertigen“ und lässt beides offen.
 
 Schlagworte: Freiwillige Gabe · Satzbau
 
@@ -355,6 +410,10 @@ Schlagworte: Freiwillige Gabe · Satzbau
 
 - **„Und Entwürfe zu entwerfen“** (we-lachschow machaschawot, וְלַחְשֹׁב מַחַשָׁבֹת): Wie 31,4, aber mit „und“ am Anfang. So wird das Entwerfen zu einem eigenen Glied der Reihe, neben Weisheit, Einsicht und Kenntnis.
 
+**Für Fortgeschrittene**
+
+- **Übersetzungen:** „Planen, entwerfen“: Buber-Rosenzweig, Alter, die NJPS, Propp. Hirsch versteht das Verb als „verbinden“: Bezalel verbindet *Ideen*. Propp hält auch „Erfindungen erfinden“ für möglich.
+
 ## Exodus 35,33
 
 **Für Anfänger**
@@ -376,7 +435,7 @@ Schlagworte: Handwerk
 **Für Fortgeschrittene**
 
 - **„In sein Herz, er und Oholiaw“** (be-libbo hu we-oholiaw, בְּלִבּוֹ הוּא וְאָהֳלִיאָב): Das Fürwort *hu*, „er“, nimmt die Endung „sein“ auf und macht Platz für den zweiten Namen. Beide bekommen also die Gabe zu lehren.
-- **Übersetzungen:** „*Ihm* und Oholiab“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. Neuer Satz, der erst in Vers 35 endet, „*Er* und Oholiab …, die erfüllte er“: Buber-Rosenzweig.
+- **Übersetzungen:** „*Ihm* und Oholiab“, noch zum Lehren gezogen: Hirsch. Ähnlich Alter: „er und Oholiab“. Neuer Satz, der bis in Vers 35 reicht: Buber-Rosenzweig („*Er* und Oholiab“, dann „die erfüllte er“), Propp, die NJPS. **Davon hängt ab, ob ausdrücklich beide lehren können oder ob nur ihr Können gemeinsam genannt ist.**
 
 Schlagworte: Satzbau · Handwerk
 
@@ -390,6 +449,13 @@ Schlagworte: Satzbau · Handwerk
 **Für Fortgeschrittene**
 
 - **Mehrzahl am Schluss:** „*Macher* jeder Arbeit und Ersinner von Entwürfen“ (ose, עֹשֵׂי; choschwe machaschawot, חֹשְׁבֵי מַחֲשָׁבֹת). Das passt nicht mehr zum „Weber“ in der Einzahl. Es fasst zusammen, entweder „sie“, die beiden Meister, oder alle genannten Berufe.
-- **Übersetzungen:** Eigener Satz mit „sie“: Hirsch. Die Berufe: Mendelssohn („aller Handwerker“), Zunz-Bibel („derer, die“).
+- **Übersetzungen:** Eigener Satz mit „sie“, den beiden Meistern: Hirsch. „*Als* Arbeiter in allen Handwerken“: die NJPS. Eine lose Reihe, „Macher“ und „Planer“: Buber-Rosenzweig, ähnlich Alter und Propp.
 
-Schlagworte: Handwerk · Satzbau
+**Für Profis**
+
+- **„Handwerker“ oder „Heiligtum“?**
+  - *Lesarten:* „Jede Arbeit eines *Handwerkers*“ (מלאכת חרש) hat der hebräische Text. Die Septuaginta sagt „die Werke des *Heiligtums*“ (τὰ ἔργα τοῦ ἁγίου), als stünde dort מלאכת הקדש.
+  - *Wie kam es dazu?* Propp achtet auf die Buchstaben: He und Chet sehen sich ähnlich, Dalet und Resch auch. So konnte aus חרש ein הקדש werden, zumal „die Arbeit des Heiligtums“ gleich in 36,1 folgt.
+  - *Urteil:* Propp bleibt beim hebräischen Text. Die griechische Lesart nimmt 36,1 vorweg. Eine kleine Möglichkeit lässt er offen: Einst stand beides da, und jeder Zeuge verlor ein Stück.
+
+Schlagworte: Handwerk · Satzbau · Textvarianten

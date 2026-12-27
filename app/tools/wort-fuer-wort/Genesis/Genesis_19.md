@@ -8,6 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„*Während* Lot saß“** (we-lot joschew, וְלוֹט יֹשֵׁב): „Und“ mit Subjekt und Partizip nennt einen Zustand, der gleichzeitig andauert (Gesenius § 141e, Joüon S. 382).
+- **Übersetzungen:** „*Engel*“: Hirsch, Wenham, NJPS, RSV. „*Boten*“: Buber-Rosenzweig, Alter, Hamilton. Hamilton begründet es so: Das Hebräische hat für beides nur *ein* Wort. Erst die lateinische Vulgata trennt zwischen Engeln Gottes und menschlichen Boten.
 - **„Das Gesicht zur Erde“** (appajim arza, אַפַּיִם אָרְצָה): Die Worte stehen ohne Präposition. Sie beschreiben die Haltung beim Verneigen (Gesenius § 156c, Joüon S. 428).
 
 ## Genesis 19,2
@@ -22,6 +23,7 @@
 
 - **„Nein, auf dem Platz“** (lo ki, לֹּא כִּי): *Lo* ersetzt einen ganzen Satz. *Ki* leitet das Gegenteil ein: „sondern“.
 - **„*Auf dem Platz* übernachten wir“:** Der Ort steht betont vor dem Verb. Er ist der Gegenvorschlag zu „Haus“ (Joüon S. 550, Merwe S. 504).
+- **Übersetzungen:** „Auf dem *Platz*“: Alter, Hamilton, NJPS, NIV. „Auf der *Straße*“: Hirsch, Buber-Rosenzweig, Wenham. Hamilton hält sich an den Wortsinn: *Rechow* (רְחוֹב) ist ein „breiter Ort“, also der Platz der Stadt.
 
 Schlagworte: Wortstellung
 
@@ -36,6 +38,7 @@ Schlagworte: Wortstellung
 
 - **„Und *Mazzot* buk er“:** Das Objekt steht vor dem Verb. Deshalb folgt das Perfekt (afa, אָפָה) statt der Erzählform. Das Backen gehört zum Mahl und ist kein weiterer Schritt.
 - **„Mahl“** (mischte, מִשְׁתֶּה): Von „trinken“ (שׁתה).
+- **Übersetzungen:** Ein *Festmahl*: Alter, Wenham, NJPS. Ein einfaches *Mahl*: Hirsch, Hamilton, NIV. Hamilton sieht nur schnell gebackene Fladen auf dem Tisch. Den Klang von „trinken“ bewahrt Buber-Rosenzweig: „*Trinkmahl*“.
 
 ## Genesis 19,4
 
@@ -60,7 +63,7 @@ Schlagworte: Wortstellung
 **Für Fortgeschrittene**
 
 - **„Wir wollen sie erkennen“** (we-nede'a, וְנֵדְעָה): Form der Absicht von „erkennen“ (ידע). Gemeint ist geschlechtlicher Umgang wie in 4,1. Vers 8 gebraucht das Verb eindeutig so. Der Zusammenhang zeigt, dass Gewalt gemeint ist.
-- **Übersetzungen:** Wörtlich „erkennen“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Verhüllend „näher kennen“ oder „kennen lernen“: Mendelssohn, Hirsch.
+- **Übersetzungen:** Wörtlich „*erkennen*“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Verhüllend „*kennen lernen*“: Hirsch, ähnlich die NJPS („vertraut werden“). Offen vom Verkehr spricht die NIV, von *Missbrauch* die JB. Hamilton widerspricht der JB: Das Verb selbst heiße nirgends „missbrauchen“.
 
 ## Genesis 19,6
 
@@ -98,19 +101,19 @@ Schlagworte: et · Wortstellung
 - **„*Nur* diesen Männern“** (rak, רַק): Schränkt das Gesagte ein (Waltke S. 669).
 - **„Diese“** (ha-el, הָאֵל): Seltene Kurzform für *ha-elle*, ebenso in Vers 25. Der samaritanische Text hat an beiden Stellen die lange Form.
 - **„Denn dazu“ oder „da nun einmal“?** (ki al ken, כִּי־עַל־כֵּן): Lot begründet mit dem Schutz, den ein Gast genießt. Die Wendung kann den Zweck nennen: Sie kamen *deshalb* unter mein Dach. Sie kann auch nur feststellen: Sie *sind* nun einmal da. HALOT führt die Stelle unter beiden Deutungen auf.
-- **Übersetzungen:** „Denn *darum*“: Philippson, ähnlich Buber-Rosenzweig („warum sonst“). Feststellend, „da sie doch“ oder „denn sie sind doch“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
+- **Übersetzungen:** „Denn *darum*“: Wenham, ähnlich Buber-Rosenzweig („warum sonst“). Feststellend, „*da* sie nun einmal“: Hirsch, Hamilton, NJPS.
 
 ## Genesis 19,9
 
 **Für Anfänger**
 
 - **„Tritt weg“** (gesch hal'a, גֶּשׁ־הָלְאָה): *Hal'a* heißt „weiter weg“. *Gesch* ist die Befehlsform von „herantreten“ (נגשׁ). Am Ende des Verses treten *sie* heran, mit demselben Verb.
-- **Übersetzungen:** „Geh weg“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Rückt weiter hinan“: Hirsch. Bei ihm steht die Mehrzahl, also feuern die Leute wohl einander an. Der hebräische Befehl steht in der Einzahl.
+- **Übersetzungen:** „Tritt *beiseite*“ oder „zurück“: Buber-Rosenzweig, Alter, Hamilton, NJPS. „Rückt weiter *hinan*“: Hirsch. Bei ihm steht die Mehrzahl, also feuern die Leute wohl einander an. Der hebräische Befehl steht in der Einzahl.
 - **„Um als Fremder zu wohnen“** (lagur, לָגוּר): Davon kommt *ger*, „der Fremde“.
 
 **Für Fortgeschrittene**
 
-- **„Und richtet, ja richtet“** (wajischpot schafot, וַיִּשְׁפֹּט שָׁפוֹט): Die Grundform steht hier *hinter* dem gebeugten Verb. Zusammen mit „*der eine* kam“ klingt es empört: „Und der spielt sich als Richter auf!“
+- **„Und richtet, ja richtet“** (wajischpot schafot, וַיִּשְׁפֹּט שָׁפוֹט): Die Grundform steht hier *hinter* dem gebeugten Verb. Zusammen mit „*der eine* kam“ klingt es empört: „Und der spielt sich als Richter auf!“ Die NJPS übersetzt: „Er spielt den *Herrscher*.“ Denn *schafat* kann auch „regieren“ heißen (Mathews).
 - **„Dir Böseres als ihnen“** (mehem, מֵהֶם): Vergleich mit *min*. „Böses tun“ (nara, נָרַע) greift Lots Wort aus Vers 7 auf.
 
 Schlagworte: Vergleich · Wiederaufnahme
@@ -137,7 +140,7 @@ Schlagworte: Vergleich · Wiederaufnahme
 **Für Fortgeschrittene**
 
 - **Volle Blindheit oder Blendung?** HALOT leitet das Wort von „Licht“ (נור) ab. Eigentlich hieße es „Erhellung“, als beschönigender Ausdruck. Hier versteht HALOT „Blendung, Täuschung“. Waltke denkt an getrübtes Sehen (S. 121), Joüon an eine Art Blindheit mit falschem Sehen (S. 471). Sarna denkt an einen plötzlichen grellen Lichtblitz, Luzzatto versuchsweise an eine Augenkrankheit, bei der man kein Licht erträgt. Zur Blendung passt, dass die Männer weiter nach dem Eingang suchen.
-- **Übersetzungen:** „Blindheit“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Blendung“: Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „*Blindheit*“: Hirsch, Wenham. „*Blendung*“ oder „blendendes Licht“: Buber-Rosenzweig, Alter, Hamilton, NJPS, NJB, NAB. Hamilton verweist auf 2 Könige 6: Auch dort können die Männer noch sehen, sie sehen nur falsch.
 - **„Mit *der* Blindheit“:** Der Artikel steht auch bei Zuständen und Gebrechen (Gesenius § 126n, Merwe S. 219).
 - **„Sie mühten sich ab“** (wajil'u, וַיִּלְאוּ): Sie wurden müde und fanden ihn doch nicht.
 
@@ -152,8 +155,17 @@ Schlagworte: Seltene Wörter · Artikel
 
 **Für Fortgeschrittene**
 
-- **Einzahl neben Mehrzahl:** „Ein Schwiegersohn und deine Söhne und deine Töchter.“ Die Einzahl ohne „dein“ zählt auf, wer in Frage käme. Die Septuaginta hat die Mehrzahl „Schwiegersöhne“, ebenso wohl die Peschitta. Das passt zu Vers 14.
+- **Einzahl neben Mehrzahl:** „Ein Schwiegersohn und deine Söhne und deine Töchter.“ Die Einzahl ohne „dein“ zählt auf, wer in Frage käme. Mehr dazu unten.
 - **Samaritanischer Text:** Er hat „die Boten“ statt „die Männer“ und am Ende „von *diesem* Ort“.
+
+**Für Profis**
+
+- **Woher kommt der „Schwiegersohn“?**
+  - *Lesarten:* Der hebräische Text hat „ein Schwiegersohn“ (חתן), Einzahl und ohne „dein“, noch vor den Söhnen. Auch der Samaritaner hat die Einzahl. „Schwiegersöhne“ (γαμβροί) in der Mehrzahl hat die Septuaginta, „*deine* Schwiegersöhne“ wohl die Peschitta.
+  - *Wie kam es dazu?* In Vers 14 spricht Lot mit *mehreren* Schwiegersöhnen. Die Übersetzer haben die Zahl hier wohl angepasst. Manche denken an mehr: Das Wort sei aus Vers 14 hierher geraten. Hamilton spricht von einzelnen Handschriften, die das stützen.
+  - *Urteil:* Alter und Speiser halten es für einen solchen Irrtum, und Alter lässt es weg. Wenham behält es: Ohne diese Frage wüsste man nicht, warum Lot in Vers 14 gerade zu den Schwiegersöhnen geht. Hamilton hört in der unebenen Aufzählung die Eile der Boten.
+
+Schlagworte: Textvarianten
 
 ## Genesis 19,13
 
@@ -177,7 +189,7 @@ Schlagworte: Seltene Wörter · Artikel
 **Für Fortgeschrittene**
 
 - **„Die seine Töchter nahmen“** (lokche, לֹקְחֵי): Das Partizip nennt keine Zeit. Es kann heißen „die sie genommen hatten“ oder „die sie nehmen sollten“. Gesenius hält das Zweite für wahrscheinlich (§ 116d). **Davon hängt ab, ob Lot außer den beiden Töchtern im Haus noch verheiratete Töchter hatte.**
-- **Übersetzungen:** Noch nicht verheiratet („nehmen sollten“, „Freier“): Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Schon verheiratet: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** *Noch nicht* verheiratet: Hamilton, NIV, Wenham in seiner Übersetzung. *Schon* verheiratet: Hirsch, Buber-Rosenzweig, Alter, NJPS. Schon die Alten waren uneins: Die Septuaginta wählt die Vergangenheit (τοὺς εἰληφότας), die Vulgata die Zukunft (Hamilton). Hamilton begründet „noch nicht“ damit, dass die Töchter noch beim Vater wohnen.
 
 Schlagworte: Partizip · Übersetzungsfrage
 
@@ -190,9 +202,9 @@ Schlagworte: Partizip · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt. Luzzatto verneint das: Nach den Akzenten gehört der Zusatz auch zur *Frau*, nicht nur zu den Töchtern. Targum Onkelos hört ein Lob: die Töchter, die sich als *treu* erwiesen haben.
+- **„Die sich hier finden“** (ha-nimza'ot, הַנִּמְצָאֹת): Die Töchter, die im Haus sind. Der Zusatz lässt offen, ob es noch andere gibt. Alter übersetzt „die dir *geblieben* sind“ und schließt auf weitere, verheiratete Töchter; auch Wenham hält das für wahrscheinlich. Luzzatto verneint es: Nach den Akzenten gehört der Zusatz auch zur *Frau*, nicht nur zu den Töchtern. Targum Onkelos hört ein Lob: die Töchter, die sich als *treu* erwiesen haben.
 - **„Durch die Schuld“ oder „durch die Strafe der Stadt“** (awon, עֲוֹן): Das Wort meint beides, wie bei Kajin in 4,13.
-- **Übersetzungen:** Die Tat („Sünde“, „Schuld“, „Verfehlung“): Mendelssohn, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Die Folge („Strafe“): Zunz-Bibel.
+- **Übersetzungen:** Die *Tat* („Sünde“, „Schuld“, „Verfehlung“): Hirsch, Buber-Rosenzweig, NJPS. Die *Folge* („Strafe“): Alter, Wenham, Hamilton.
 
 ## Genesis 19,16
 
@@ -204,7 +216,7 @@ Schlagworte: Partizip · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Weil der EWIGE ihn schonte“** (be-chemlat, בְּחֶמְלַת): Wörtlich „im Schonen des EWIGEN“. *Be-* gibt hier ausnahmsweise den Grund an (Joüon S. 601).
-- **Zögern oder Verwirrung?** Die Septuaginta erzählt es wohl anders: „*Sie* wurden *verwirrt*.“ Im Hebräischen zögert Lot allein.
+- **Zögern oder Verwirrung?** Die Septuaginta erzählt es wohl anders: „*Sie* wurden *verwirrt*.“ (ἐταράχθησαν) Im Hebräischen zögert Lot allein.
 - **Ein seltenes Lesezeichen:** Über „er zögerte“ steht das Schalschelet, ein lang gezogener Ton. In der Tora kommt es nur viermal vor. Hier steht es gerade über dem Zögern. Die Masora zählt im ganzen Tanach sieben Wörter mit diesem Ton (Vatikan, hebr. Hs. 14). Psalmen, Sprüche und Ijob haben eine eigene Vortragsweise und sind nicht mitgezählt.
 
 Schlagworte: Lesezeichen · Seltene Wörter · Masora
@@ -220,7 +232,16 @@ Schlagworte: Lesezeichen · Seltene Wörter · Masora
 **Für Fortgeschrittene**
 
 - **„Blick nicht um“** (al tabbit, אַל־תַּבִּיט): Nach *al* erwartet man die Kurzform. Hier steht die volle Form, was in Prosa selten ist (Gesenius § 107p, Joüon S. 568).
-- **„Als *sie* hinausführten, sagte *er*“:** Der Wechsel von der Mehrzahl zur Einzahl wird nicht erklärt. Es kann einer der Boten sein. Raschi (zu Vers 16) erklärt es so: Ein Bote sollte retten, der andere zerstören. Die Peschitta gleicht an: „*sie* sagten“, ebenso wohl die Septuaginta.
+- **„Als *sie* hinausführten, sagte *er*“:** Der Wechsel von der Mehrzahl zur Einzahl wird nicht erklärt. Es kann einer der Boten sein. Raschi (zu Vers 16) erklärt es so: Ein Bote sollte retten, der andere zerstören. Andere Lesarten stehen unten.
+
+**Für Profis**
+
+- **Spricht einer, oder sprechen beide?**
+  - *Lesarten:* „*Er* sagte“ (ויאמר) hat der hebräische Text. „*Sie* sagten“ (εἶπαν) haben Septuaginta, Peschitta und Vulgata.
+  - *Wie kam es dazu?* Der Satz beginnt mit „als *sie* hinausführten“, und in Vers 18 antwortet Lot „zu *ihnen*“. Die Mehrzahl macht alles glatt.
+  - *Urteil:* Mathews sieht darin eine Anpassung an die Umgebung. Er und Hamilton behalten die Einzahl: Einer der beiden führt das Wort. Mathews verweist auf die Verse 18 bis 21, in denen fast durchweg nur *einer* mit Lot spricht.
+
+Schlagworte: Textvarianten
 
 ## Genesis 19,18
 
@@ -231,7 +252,7 @@ Schlagworte: Lesezeichen · Seltene Wörter · Masora
 **Für Fortgeschrittene**
 
 - **„Meine Herren“ oder „mein Herr“?** (adonaj, אֲדֹנָי): Mit langem a am Ende wie die Anrede an Gott, anders als in Vers 2. Das lange a kann aber auch bloß vom Satzende kommen. HALOT versteht die Anrede an einen der Boten. Raschi zur Stelle führt dagegen die Ansicht der Rabbinen an, dass Gott gemeint ist. Für die Boten spricht „zu *ihnen*“ (alehem, אֲלֵהֶם). Für Gott spricht das „du“ in Vers 19. **Davon hängt ab, ob Lot die Boten bittet oder Gott.**
-- **Übersetzungen:** Mehrere Boten, „meine Herren“: Zunz-Bibel, Philippson, ebenso die Peschitta. *Ein* „Herr“: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig. Der Gottesname selbst: Targum Onkelos.
+- **Übersetzungen:** *Mehrere* Boten, „meine Herren“: NIV, ebenso die Peschitta. *Ein* Bote, „mein Herr“: Alter, Hamilton, NJPS. *Gott*: Wenham, ebenso Targum Onkelos. Wenham folgt den Vokalen und hält das Dunkel für gewollt: Wen Lot vor Sonnenaufgang zu erkennen glaubt, sagt der Text nicht. „Herr“, ohne Festlegung: Hirsch, Buber-Rosenzweig.
 
 Schlagworte: Gottesname · Übersetzungsfrage
 
@@ -308,6 +329,7 @@ Schlagworte: Gleichzeitigkeit · Wortstellung · Masora
 
 - **Das Subjekt steht vorn:** „Und *der EWIGE* ließ regnen.“ Damit setzt sich das Nebeneinander aus Vers 23 fort: Die Sonne geht auf, Lot kommt an, der Regen fällt.
 - **„Der EWIGE … *von dem EWIGEN*“:** Man erwartet „von sich her“. Der Text wiederholt den Namen statt eines Fürworts. Zusammen mit „vom Himmel“ unterstreicht das, woher der Regen kommt.
+- **Übersetzungen:** *Zwei* Dinge, „Schwefel und Feuer“: Hirsch, Buber-Rosenzweig, Alter, Wenham. *Ein* Ding, „brennender Schwefel“: Hamilton, NJPS, NIV, NAB. Sie verstehen die zwei verbundenen Wörter als Ausdruck für eine Sache, wie „unstet und flüchtig“ in 4,12.
 
 ## Genesis 19,25
 
@@ -320,6 +342,7 @@ Schlagworte: Gleichzeitigkeit · Wortstellung · Masora
 
 - **Vier Objekte:** Städte, Ebene, Bewohner, Gewächs. Lot hatte sich diese Ebene in 13,10 ausgesucht, weil sie bewässert war wie ein Garten.
 - **„Diese“ oder „der Gott“?** (ha-el, הָאֵל): Es ist die Kurzform aus Vers 8. Dieselben Buchstaben und Vokale heißen anderswo „der Gott“. Die Masora hält deshalb fest: Achtmal steht das Wort „im weltlichen Sinn“ (London, Add. Ms. 21160), also für „diese“.
+- **Übersetzungen:** „*Umgestürzt*“: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Umwandelt*“: Hirsch. „*Vernichtet*“: NJPS. Hamilton warnt davor, aus dem Verb ein Erdbeben abzuleiten: Es ist ein festes Bild für Gottes Gericht.
 
 ## Genesis 19,26
 
@@ -393,7 +416,7 @@ Schlagworte: Zusammenfassung
 **Für Fortgeschrittene**
 
 - **„Im Land“ oder „auf der Erde“?** (ba-arez, בָּאָרֶץ): Beides ist möglich. Raschi zur Stelle sagt: Sie meinten, die ganze Welt sei zerstört wie bei der Flut. **Davon hängt ab, ob die Töchter nur in ihrer Gegend keinen Mann sehen oder meinen, alle Menschen seien umgekommen.**
-- **Übersetzungen:** „Im Land“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Auf Erden“: Hirsch, Goldschmidt.
+- **Übersetzungen:** „Im *Land*“ oder „in der Gegend“: Buber-Rosenzweig, Wenham, NIV. „Auf *Erden*“: Hirsch, Alter, Hamilton, NJPS. Hamilton hört darin eine Übertreibung, denn Zoar stand ja noch.
 
 Schlagworte: Übersetzungsfrage
 
@@ -416,8 +439,15 @@ Schlagworte: Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„In jener Nacht“** (ballajla hu, בַּלַּיְלָה הוּא): Üblich wäre *ha-hu* wie in Vers 35. Joüon vermutet einen Schreibfehler (S. 483), auch Waltke traut dem Wortlaut nicht (S. 313). Der samaritanische Text hat den Artikel.
+- **„In jener Nacht“** (ballajla hu, בַּלַּיְלָה הוּא): Üblich wäre *ha-hu* wie in Vers 35. Warum fehlt hier das *ha-*? Siehe unten.
 - **Ein Punkt über dem Wort:** Über dem zweiten Waw von „bei ihrem Aufstehen“ (u-wekuma, וּבְקוּמָהּ) steht in der Tora ein Punkt. Raschi zur Stelle deutet ihn: Als sie *aufstand*, merkte Lot es doch. Dieses Waw ist auch sonst auffällig. In Vers 35 steht dasselbe Wort ohne es. Die Masora vermerkt beide Schreibungen als „einmalig“ (Berlin, Ms. or. quart. 9).
+
+**Für Profis**
+
+- **Ein He zu wenig?**
+  - *Lesarten:* „In jener Nacht“ heißt im hebräischen Text *ballajla hu* (בלילה הוא), ohne Artikel vor „jener“. Der Samaritaner hat das übliche *ballajla ha-hu* (בלילה ההוא).
+  - *Wie kam es dazu?* Das Wort „Nacht“ endet auf He, und mit He müsste das nächste Wort beginnen. Von zwei gleichen Buchstaben nebeneinander schreibt man leicht nur einen.
+  - *Urteil:* Joüon vermutet einen solchen Schreibfehler (S. 483), auch Waltke traut dem Wortlaut nicht (S. 313). Hamilton sieht keinen Fehler: Das eine He zähle für beide Wörter. Er folgt I. O. Lehman, der diese sparsame Schreibweise auch an anderen Stellen findet. Gesenius denkt an den Wohlklang. Der Sinn bleibt gleich.
 
 Schlagworte: Textvarianten · Schreibung · Masora
 
@@ -456,15 +486,22 @@ Schlagworte: Textvarianten · Schreibung · Masora
 
 **Für Anfänger**
 
-- **„Moaw“** (מוֹאָב): Moab. Der Name klingt wie „vom Vater“ (*me-aw*), siehe Vers 36. Der hebräische Text sagt das nicht ausdrücklich. Die Septuaginta ergänzt es: „indem sie sagte: Von meinem Vater.“
+- **„Moaw“** (מוֹאָב): Moab. Der Name klingt wie „vom Vater“ (*me-aw*), siehe Vers 36. Der hebräische Text sagt das nicht ausdrücklich. Die Septuaginta ergänzt es (siehe unten).
 
 **Für Fortgeschrittene**
 
 - **„Er ist der Vater Moaws“** (awi moaw, אֲבִי־מוֹאָב): Zuerst ist Moaw der Sohn, dann das Volk. „Vater“ heißt hier „Stammvater“.
-- **Klang oder Herkunft?** Nach HALOT ist die wirkliche Herkunft des Namens unsicher. Buber-Rosenzweig fügen dem Namen „Vaterswasser“ hinzu. Sie hören im Anfang also wohl das Wort für „Wasser“ (majim).
+- **Klang oder Herkunft?** Nach HALOT ist die wirkliche Herkunft des Namens unsicher. Buber-Rosenzweig fügen dem Namen „Vaterswasser“ hinzu. Sie hören im Anfang also wohl das Wort für „Wasser“ (majim). Auch Hamilton hält „Wasser des Vaters“, also seinen Samen, für möglich. „Vom Vater“ sei nur ein ähnlicher Klang.
 - **„Bis heute“** (ad ha-jom, עַד־הַיּוֹם): Der Erzähler spricht von seiner eigenen Zeit.
 
-Schlagworte: Namen · Wortspiel
+**Für Profis**
+
+- **Sagt die Mutter, was der Name bedeutet?**
+  - *Lesarten:* Im hebräischen Text gibt sie nur den Namen. Die Septuaginta fügt an: „indem sie sagte: *Von meinem Vater*.“ (λέγουσα ἐκ τοῦ πατρός μου)
+  - *Wie kam es dazu?* Bei vielen Geburten der Genesis folgt auf den Namen eine Erklärung. Wer sie hier vermisste, konnte sie aus Vers 36 gewinnen: „von ihrem Vater“.
+  - *Urteil:* Hamilton hält den Satz für einen Zusatz der Septuaginta. Niemand hätte einen Grund gehabt, etwas so Wichtiges wegzulassen. Y. Zakovitch (bei Hamilton) erklärt es ähnlich: Der Übersetzer spricht aus, was der hebräische Text nur andeutet.
+
+Schlagworte: Namen · Wortspiel · Textvarianten
 
 ## Genesis 19,38
 
@@ -476,6 +513,13 @@ Schlagworte: Namen · Wortspiel
 
 - **„*Auch sie* gebar“** (gam hi, גַם־הִוא): Das Subjekt steht vorn, deshalb folgt das Perfekt. Die beiden Geburten stehen nebeneinander.
 - **„Die Söhne Ammons“** (bene ammon, בְנֵי־עַמּוֹן): Das Volk heißt im Tanach meist so. Der Name Ben-Ammi enthält beide Teile: „Sohn“ und „Amm-“.
-- **Volk oder Verwandter?** „Sohn meines Volks“: Mendelssohn und die Septuaginta. „Sohn meiner Leute“: Buber-Rosenzweig. „Sohn meines Verwandten“: HALOT. Der letzte Vorschlag passt zur Geschichte, denn das Kind stammt von Lot selbst. Im Namen Ammon selbst vermutet HALOT „kleiner Onkel“, denn *am* war zuerst der Bruder des Vaters.
+- **Volk oder Verwandter?** „Sohn meines Volks“ (υἱὸς τοῦ γένους μου): die Septuaginta. „Sohn meiner Leute“: Buber-Rosenzweig. „Sohn meines *Verwandten*“: HALOT, Alter, Hamilton. Der letzte Vorschlag passt zur Geschichte, denn das Kind stammt von Lot selbst. Im Namen Ammon selbst vermutet HALOT „kleiner Onkel“, denn *am* war zuerst der Bruder des Vaters.
 
-Schlagworte: Namen · Übersetzungsfrage
+**Für Profis**
+
+- **„Ben-Ammi“ oder „Amman“?**
+  - *Lesarten:* Im hebräischen Text heißt das Kind Ben-Ammi (בן עמי). In der Septuaginta heißt es „*Amman*, Sohn meines Volkes“ (Ἀμμάν, υἱὸς τοῦ γένους μου).
+  - *Wie kam es dazu?* Das Volk heißt Ammon. Die Septuaginta gibt dem Kind gleich diesen Namen und macht aus „Ben-Ammi“ die Erklärung dazu.
+  - *Urteil:* Umstritten ist nur, ob mit Absicht. D. I. Block meint, der Übersetzer habe den Namen missverstanden. J. W. Wevers vermutet, dass er Vers 38 nach dem Muster von Vers 37 baute: erst der Name, dann seine Deutung (beide bei Mathews). Auch Hamilton sieht in beiden Versen den Übersetzer am Werk, der vom hebräischen Text abweicht.
+
+Schlagworte: Namen · Übersetzungsfrage · Textvarianten

@@ -144,7 +144,7 @@ Der Gruß trifft einen wunden Punkt, und alles bricht aus Gidon heraus.
 Gidon hat gefragt, wo Gottes Wunder bleiben. Die Antwort lautet: Du bist es, geh! (D. Olson bei Smith/Bloch-Smith).
 - *Wer spricht hier, Gott oder der Engel?* Im hebräischen Text steht auf einmal „der Ewige“.
   - Der Engel in Gottes Namen: So Daʿat Mikra und Shulman, der sich auf Ibn Esra und Chiskuni stützt. Ein Gesandter redet so, als spräche sein Auftraggeber. Dasselbe geschieht am Dornbusch: Erst erscheint ein Engel (Ex 3,2), dann spricht Gott (Ex 3,4).
-  - Durchgehend der Engel: So steht es in der Septuaginta, hier und in V. 16. Alter folgt ihr.
+  - Durchgehend der Engel (ὁ ἄγγελος κυρίου): So steht es in der Septuaginta, hier und in V. 16. Alter folgt ihr.
   - Beide zusammen: So Smith/Bloch-Smith. Den Engel kann Gidon sehen, Gott kann er nur hören. So bekommt er die Zusage doppelt.
 - *Welche Kraft ist „diese deine Kraft“, be-kochacha se (בְּכֹחֲךָ זֶה)?* Shulman stellt viele Antworten zusammen.
   - Die Kraft, die er schon hat: Geh, so wie du bist (Daʿat Mikra). Olam ha-Tanach denkt an die Kraft, mit der er den Weizen schlägt, oder an die Kraft seines Protests.
@@ -158,7 +158,7 @@ Gidon hat gefragt, wo Gottes Wunder bleiben. Die Antwort lautet: Du bist es, geh
 
 **15 Er sagt zu ihm: „Verzeih, mein Herr! Womit soll ich Israel retten? Sieh, meine Sippe ist die geringste in Menasche, und ich bin der Jüngste in meinem Vaterhaus.“**
 Dieselben Worte wie in V. 13, aber der Ton ist ein anderer. Gidon klagt nicht mehr an, er weicht zurück (Shulman).
-- *Weiß er nun, mit wem er spricht?* In V. 13 sagte er *adoni* (אֲדֹנִי), „mein Herr“, wie zu einem Menschen. Hier steht *adonai* (אֲדֹנָי), wie man zu Gott spricht. Die Überlieferung der Vokale versteht es also so: Er hat gemerkt, dass Gott ihn durch diesen Boten anredet (Daʿat Mikra, Shulman, Olam ha-Tanach). Ganz sicher ist er aber noch nicht, denn in V. 17 bittet er um ein Zeichen. Die griechische Übersetzung lässt keinen Unterschied erkennen (Sasson).
+- *Weiß er nun, mit wem er spricht?* In V. 13 sagte er *adoni* (אֲדֹנִי), „mein Herr“, wie zu einem Menschen. Hier steht *adonai* (אֲדֹנָי), wie man zu Gott spricht. Die Überlieferung der Vokale versteht es also so: Er hat gemerkt, dass Gott ihn durch diesen Boten anredet (Daʿat Mikra, Shulman, Olam ha-Tanach). Ganz sicher ist er aber noch nicht, denn in V. 17 bittet er um ein Zeichen. Die griechische Übersetzung lässt keinen Unterschied (κύριε) erkennen (Sasson).
 - *Stimmt das mit der armen Familie?*
   - Nicht ganz: Er kann zehn Knechte mitnehmen (V. 27), und sein Vater besitzt einen Altar. Sich klein zu machen gehört sich, wenn man berufen wird. Fast mit denselben Worten antwortet später Schaul (1 Sam 9,21; Alter, Sasson, Smith/Bloch-Smith).
   - Doch: Die Sippe Awieser war klein an Zahl (Daʿat Mikra).
@@ -242,8 +242,8 @@ Der erste Feind heißt nicht Midian. Er steht auf dem Grundstück des eigenen Va
 - *Ein Stier oder zwei?* Das ist die schwierigste Stelle des Kapitels. Der Text nennt „den Jungstier“, *par ha-schor* (פַּר־הַשּׁוֹר), und „den zweiten Stier“, *u-far ha-scheni* (וּפַר הַשֵּׁנִי). Später hört man nur noch vom zweiten.
   - Zwei Tiere, zwei Aufgaben: So Daʿat Mikra. Der erste Stier soll die Trümmer und das Holz wegschleppen, der zweite wird geopfert. S. Ackerman denkt an ein Gespann, das den Altar umreißt (bei Sasson).
   - Zwei Tiere für Baal: So Ralbag. Beide waren für den Götzendienst bestimmt. Den einen opfert Gidon dem Ewigen, den anderen nimmt er weg, damit ihn niemand mehr für Baal schlachten kann. Olam ha-Tanach erinnert an die zwei Stiere auf dem Karmel, einen für Baal und einen für den Ewigen (1 Kön 18,23).
-  - Nur ein Tier: „Und“ kann auch „nämlich“ heißen (bei Smith/Bloch-Smith). Ein Teil der Septuaginta sagt statt „der zweite“ „der gemästete“ Stier (Olam ha-Tanach, Smith/Bloch-Smith).
-- *Warum sieben Jahre alt?* Für ein Opfertier ist das alt. Nirgends sonst nennt der überlieferte Text das Alter eines Opferstiers. Nur in einer Qumran-Handschrift und in der Septuaginta bringt Channa einen dreijährigen Stier dar (zu 1 Sam 1,24; Olam ha-Tanach).
+  - Nur ein Tier: „Und“ kann auch „nämlich“ heißen (bei Smith/Bloch-Smith). Ein Teil der Septuaginta sagt statt „der zweite“ „der gemästete“ (τὸν σιτευτόν) Stier (Olam ha-Tanach, Smith/Bloch-Smith).
+- *Warum sieben Jahre alt?* Für ein Opfertier ist das alt. Nirgends sonst nennt der überlieferte Text das Alter eines Opferstiers. Nur in einer Qumran-Handschrift und in der Septuaginta bringt Channa einen dreijährigen (τριετίζοντι) Stier dar (zu 1 Sam 1,24; Olam ha-Tanach).
   - Er wurde eigens für Baal großgezogen: So Daʿat Mikra. Sieben galt als heilige Zahl.
   - Ein Vergleich: Auch in Mari mästete man im Palast Rinder für die Feste, und der König brachte sie als seine besondere Gabe dar. Sasson hält Joaschs Stier für ein solches Geschenk an Baal. Eine Wandmalerei aus dem Palast (18. Jh. v.) zeigt einen Priester, der einen Stier opfert (Olam ha-Tanach).
   - Er ist so alt wie die Not: Ralbag schließt daraus, dass der Götzendienst in Ofra und die Herrschaft Midians zur gleichen Zeit begannen. Auch andere sehen die sieben Jahre aus V. 1 gespiegelt (bei Sasson und Smith/Bloch-Smith).
@@ -254,7 +254,7 @@ Der erste Feind heißt nicht Midian. Er steht auf dem Grundstück des eigenen Va
 
 **26 „Dann bau dem Ewigen, deinem Gott, einen Altar oben auf dieser Bergfeste, an der hergerichteten Stelle. Nimm den zweiten Stier und bring ihn als Brandopfer dar mit dem Holz der Aschera, die du umhaust!“**
 Der heilige Baum Baals wird zu Brennholz für den Ewigen.
-- *Wo sollte der Altar stehen?* *Ha-maos* (הַמָּעוֹז) ist ein befestigter Gipfel bei Ofra, auf den man sich in Gefahr rettete (Daʿat Mikra). Nach Ralbag ist es der Felsen, auf dem das Fleisch und die Mazzot gelegen hatten. Dann bräuchte man auch nicht mehrere Altäre anzunehmen. V. 24 erzählt nach dieser Lesart kurz voraus, was V. 25–28 genau berichten (Shulman). Die Septuaginta hielt das Wort für einen Bergnamen (Sasson).
+- *Wo sollte der Altar stehen?* *Ha-maos* (הַמָּעוֹז) ist ein befestigter Gipfel bei Ofra, auf den man sich in Gefahr rettete (Daʿat Mikra). Nach Ralbag ist es der Felsen, auf dem das Fleisch und die Mazzot gelegen hatten. Dann bräuchte man auch nicht mehrere Altäre anzunehmen. V. 24 erzählt nach dieser Lesart kurz voraus, was V. 25–28 genau berichten (Shulman). Die Septuaginta hielt das Wort für einen Bergnamen (Μαουέκ) (Sasson).
 - *Was heißt „ba-maaracha“?* *Ba-maaracha* (בַּמַּעֲרָכָה) kommt von „ordnen“. Man denkt an eine ebene Stelle, auf der man die Steine aufschichten kann (Ralbag, Alter mit Radak), an die richtige Anordnung des Altars oder des Opfers (Sasson, Smith/Bloch-Smith) oder an den Namen einer damals bekannten Stelle (Daʿat Mikra).
 - *War das nicht alles verboten?* Der Talmud zählt acht Dinge, die in dieser Nacht ausnahmsweise erlaubt waren (Temura 28b). Unter anderem opferte Gidon außerhalb des Heiligtums, bei Nacht, ohne Priester zu sein, mit dem Holz eines Götzenbaums und mit einem Tier, das für einen Götzen bestimmt war. Es war ein einmaliger Befehl, aus dem man nichts für später ableiten darf (Ralbag, Shulman).
 - *Und warum gerade so?* Gidon soll genau das Gegenteil von dem tun, womit er aufgewachsen ist. Baals eigenes Tier und Baals eigenes Holz dienen jetzt dem Ewigen, und nichts Schlimmes geschieht. Das stärkt seinen Glauben (Ralbag, ähnlich Hattin).
@@ -330,7 +330,7 @@ Eben noch arbeitete Gidon nur im Schutz der Nacht. Jetzt ruft er mit lautem Horn
 **35 Er schickt Boten durch ganz Menasche, und auch Menasche sammelt sich hinter ihm. Er schickt Boten nach Ascher, Sewulun und Naftali, und sie ziehen herauf, ihnen entgegen.**
 Der Kreis wird weiter: die Sippe, der Stamm, die Nachbarn im Norden. Es sind die Stämme rings um die Ebene, die am meisten unter Midian litten (Olam ha-Tanach, Hattin).
 - *Wer fehlt?* Jissachar, obwohl die Ebene zu seinem Gebiet gehört (Smith/Bloch-Smith). Auch Efrajim wurde nicht gerufen und wird sich darüber heftig beschweren (8,1).
-- *Wem ziehen sie entgegen?* „Ihnen entgegen“, *li-kratam* (לִקְרָאתָם), kann sich auf die Feinde beziehen (Olam ha-Tanach) oder auf die Männer von Menasche, die von Süden kommen (Daʿat Mikra). Die Septuaginta sagt „ihm entgegen“, also Gidon (Olam ha-Tanach).
+- *Wem ziehen sie entgegen?* „Ihnen entgegen“, *li-kratam* (לִקְרָאתָם), kann sich auf die Feinde beziehen (Olam ha-Tanach) oder auf die Männer von Menasche, die von Süden kommen (Daʿat Mikra). Die Septuaginta sagt „ihm entgegen“ (εἰς συνάντησιν αὐτοῦ), also Gidon (Olam ha-Tanach).
 - *Geschah hier etwas, das der Text verschweigt?* Daʿat Mikra erschließt eine schwere Niederlage.
   - Der Hinweis: In 8,18–19 fragt Gidon die gefangenen Könige Midians nach den Männern, die sie am Tabor töteten, *be-Tawor* (בְּתָבוֹר). Es waren seine Brüder. Von einer Schlacht am Tabor hat das Buch aber nichts erzählt.
   - Der Plan: Menasche sollte von Süden angreifen, die drei Stämme aus Galiläa von Norden. Gidons Brüder führten sie an.

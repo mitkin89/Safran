@@ -10,22 +10,31 @@
 - **„*Dich* habe ich als gerecht gesehen“** (otecha ra'iti zaddik, אֹתְךָ רָאִיתִי צַדִּיק): Zwei Objekte: wen Gott sieht und als was er ihn sieht (Gesenius § 117h, Joüon S. 427). „Dich“ steht betont voran: „dich allein“ (Merwe S. 301).
 - **„Geh, *du* und dein Haus“:** Das „du“ hebt Noach als Hauptperson hervor (Waltke S. 294).
 - **„In *diesem* Geschlecht“** (ba-dor ha-se, בַּדּוֹר הַזֶּה): Einzahl. In 6,9 stand die Mehrzahl.
+- **Übersetzungen:** „Dich habe ich als gerecht *gesehen*“: Hirsch, Alter, Wenham. „Ich habe dich *ausgewählt*, einen Gerechten“: Hamilton. Er vergleicht 1 Samuel 16,1: Dort hat Gott sich unter Isais Söhnen einen König „ersehen“, mit demselben Verb. Wenham hält dagegen: Das Wort antwortet auf 6,12, wo Gott die verdorbene Erde „sah“. **Davon hängt ab, ob der Vers sagt, was Noach ist, oder wozu Gott ihn bestimmt.**
 
-Schlagworte: Wortstellung · Doppelter Akkusativ
+Schlagworte: Wortstellung · Doppelter Akkusativ · Übersetzungsfrage
 
 ## Genesis 7,2
 
 **Für Anfänger**
 
 - **„Rein“** (ha-tehora, הַטְּהוֹרָה): Hier zum ersten Mal in der Tora. Welche Tiere rein sind, steht erst in Levitikus 11.
-- **„Ein Mann und seine Frau“** (isch we'ischto, אִישׁ וְאִשְׁתּוֹ): Von Tieren gesagt: Männchen und Weibchen. Der samaritanische Text schreibt „männlich und weiblich“.
+- **„Ein Mann und seine Frau“** (isch we'ischto, אִישׁ וְאִשְׁתּוֹ): Von Tieren gesagt: Männchen und Weibchen.
 
 **Für Fortgeschrittene**
 
-- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare. HALOT sagt nur: „in Siebenergruppen“. **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.** Für Paare spricht der Zusatz „ein Mann und seine Frau“. Cassuto erklärt damit die Wortwahl: Bei „männlich und weiblich“ bliebe unklar, ob Tiere oder Paare gezählt werden. Mendelssohn schreibt es aus: „sieben Paar“. Die anderen deutschen Übersetzer lassen es offen.
+- **„Sieben sieben“** (schiw'a schiw'a, שִׁבְעָה שִׁבְעָה): Die wiederholte Zahl heißt „je sieben“ (Joüon S. 496). Aber je sieben *was*? Die einen verstehen sieben Tiere, die anderen sieben Paare. HALOT sagt nur: „in Siebenergruppen“. **Davon hängt ab, ob sieben oder vierzehn Tiere jeder Art mitkommen.** Für Paare spricht der Zusatz „ein Mann und seine Frau“. Cassuto erklärt damit die Wortwahl: Bei „männlich und weiblich“ bliebe unklar, ob Tiere oder Paare gezählt werden.
+- **Übersetzungen:** „Sieben *Paare*“: Alter, Wenham, Hamilton, die NJPS. „*Sieben*“ von jeder Art: die NIV. Hirsch und Buber-Rosenzweig lassen es offen („je sieben“).
 - **„Das nicht rein ist“** (lo tehora hi, לֹא טְהֹרָה הִוא): Kein eigenes Wort für „unrein“. Joüon hört in der Wortwahl eine Betonung, weil die reinen Tiere gegenüberstehen (S. 567).
 
-Schlagworte: Zahlen · Übersetzungsfrage
+**Für Profis**
+
+- **„Zwei“ oder „je zwei“?**
+  - *Lesarten:* Bei den nicht reinen Tieren steht im hebräischen Text nur „zwei“ (שנים). Der Samaritaner, die Septuaginta und die Peschitta haben „zwei zwei“ (δύο δύο, שנים שנים). Dieselben Zeugen sagen statt „ein Mann und seine Frau“ beide Male „männlich und weiblich“ (ἄρσεν καὶ θῆλυ, זכר ונקבה).
+  - *Wie kam es dazu?* Entweder sprang ein Schreiber über das doppelte Wort hinweg. Oder jemand glich an: „zwei zwei“ steht auch in Vers 9, „männlich und weiblich“ gleich in Vers 3.
+  - *Urteil:* Wenham hält „je zwei“ für möglicherweise ursprünglich. Dagegen ist „ein Mann und seine Frau“ für Cassuto mit Bedacht gewählt (siehe oben).
+
+Schlagworte: Zahlen · Übersetzungsfrage · Textvarianten
 
 ## Genesis 7,3
 
@@ -37,7 +46,14 @@ Schlagworte: Zahlen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Am Leben zu erhalten“** (lechajjot, לְחַיּוֹת): Piel. In 6,19 stand das Hifil. Hier geht es um den Fortbestand der Art. Dieselbe Wendung, „Samen am Leben erhalten“, sagen Lots Töchter in 19,32 und 19,34.
-- **Alle Vögel oder nur reine?** Der samaritanische Text ergänzt: „von den *reinen* Vögeln“. Der masoretische Text sagt es nicht. Die Septuaginta geht noch weiter: von den reinen Vögeln sieben, von den unreinen je zwei. Raschi zur Stelle hilft sich ohne Zusatz: Auch hier seien reine Vögel gemeint. Das Undeutliche lerne man aus dem Deutlichen in Vers 2.
+- **Alle Vögel oder nur reine?** Der Vers sagt nur „von den Vögeln“. Andere Fassungen ergänzen „rein“ (siehe unten). Raschi zur Stelle hilft sich ohne Zusatz: Auch hier seien reine Vögel gemeint. Das Undeutliche lerne man aus dem Deutlichen in Vers 2.
+
+**Für Profis**
+
+- **Wie wächst ein Vers?**
+  - *Lesarten:* „Von den Vögeln des Himmels“ hat der hebräische Text. Der Samaritaner fügt hinzu: „den *reinen*“ (הטהור). Die Septuaginta geht noch weiter: von den reinen Vögeln je sieben, „und von den *nicht* reinen (μὴ καθαρῶν) je zwei, männlich und weiblich“.
+  - *Wie kam es dazu?* Vers 2 unterscheidet reine und nicht reine Tiere. Bei den Vögeln vermisste man diese Unterscheidung und trug sie nach demselben Muster ein.
+  - *Urteil:* Wenham, Hendel und Cassuto sind sich einig: Die längeren Fassungen gleichen den Vers an Vers 2 an. Der kurze hebräische Text ist der ältere.
 
 Schlagworte: Textvarianten
 
@@ -87,8 +103,9 @@ Schlagworte: Partizip · Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Es *ging* Noach und seine Söhne“** (wajawo, וַיָּבֹא): Das Verb steht in der Einzahl. Es geht mehreren Subjekten voraus und richtet sich nach dem ersten (Gesenius § 146f).
+- **Übersetzungen:** Als *Grund*, „*wegen* der Wasser“: Alter, Wenham, Hamilton, die NJPS. Als *Flucht*: Hirsch („flüchtend“), die NIV („um den Wassern zu *entkommen*“). Buber-Rosenzweig lassen beides zu („vor den Wassern“). **Davon hängt ab, ob das Wasser schon steigt, als Noach einsteigt.**
 
-Schlagworte: Kongruenz
+Schlagworte: Kongruenz · Präpositionen · Übersetzungsfrage
 
 ## Genesis 7,8
 
@@ -137,11 +154,17 @@ Schlagworte: Zahlen · Textvarianten
 
 - **Das genaue Datum:** Jahr, Monat, Tag, vom Großen zum Kleinen (Waltke S. 286). Über zehn hat das Hebräische keine eigenen Ordnungszahlen. „Siebzehn Tag“ heißt „der siebzehnte Tag“ (Gesenius § 134o).
 - **Welcher Monat?** Zählt man das Jahr ab Herbst, ist der zweite Monat Cheschwan. Zählt man ab Frühling, ist es Ijar. Raschi zur Stelle nennt beide Ansichten aus dem Talmud (Rosch Haschana 11b).
-- **Siebzehn oder siebenundzwanzig?** Die Septuaginta lässt die Flut am *27.* beginnen. In 8,14 ist die Erde am 27. des zweiten Monats trocken. So dauert die Flut dort genau ein Jahr. Im masoretischen Text sind es ein Jahr und zehn Tage.
 - **Über Kreuz gebaut:** Verb und Quellen, dann Fenster und Verb. Von unten und von oben zugleich.
 - **Die Schöpfung läuft zurück:** In 1,7 trennte Gott die Wasser oben und unten. Jetzt kommen sie wieder zusammen.
 
-Schlagworte: Zahlen · Chiasmus · Artikel
+**Für Profis**
+
+- **Siebzehn oder siebenundzwanzig?**
+  - *Lesarten:* Am *17.* des zweiten Monats beginnt die Flut im hebräischen Text, beim Samaritaner und bei den jüngeren griechischen Übersetzern. Die Septuaginta nennt den *27*. Auch die Landung der Arche in 8,4 verschiebt sie vom 17. auf den 27.
+  - *Wie kam es dazu?* In 8,14 ist die Erde in allen Fassungen am 27. des zweiten Monats trocken. Mit der Zahl der Septuaginta dauert die Flut also genau ein Jahr. Im hebräischen Text sind es ein Jahr und zehn Tage.
+  - *Urteil:* Hendel: Die Septuaginta hat die Rechnung geglättet. Gerade das Unrunde spricht für die 17. Auch Cassuto hält sie fest: Zwölf Mondmonate und elf Tage, den ersten mitgezählt, ergeben ein Sonnenjahr. Die 27 erklärt er aus dem ägyptischen Kalender, der schon mit 365 Tagen rechnete.
+
+Schlagworte: Zahlen · Chiasmus · Artikel · Textvarianten
 
 ## Genesis 7,12
 
@@ -180,6 +203,15 @@ Schlagworte: Zahlen · Kongruenz
 - **Sechsmal „alle“, viermal „nach ihrer Art“:** Die Reihe klingt wie Kapitel 1. Was dort erschaffen wurde, zieht hier vollzählig in die Arche.
 - **„Sie“** (hemma, הֵמָּה): Das Fürwort nimmt Noachs Familie aus Vers 13 auf und schließt die Tiere an.
 
+**Für Profis**
+
+- **Ein Nachsatz über alles, was Flügel hat**
+  - *Lesarten:* „Jeder Vogel, jeder Flügel“ (כל צפור כל כנף) steht am Ende des hebräischen Verses und beim Samaritaner. In der Septuaginta fehlen die vier Wörter.
+  - *Wie kam es dazu?* Vielleicht ließ man sie weg, weil „alle Vögel nach ihrer Art“ gerade erst dasteht. Oder jemand fügte sie als Erklärung hinzu. Fast dieselben Worte stehen in Ezechiel 17,23.
+  - *Urteil:* Hendel hält sie für eine spätere Bemerkung, vielleicht aus Ezechiel. Sie sollte klären, *welche* fliegenden Tiere in der Arche waren. Wenham verzeichnet nur, dass sie im Griechischen fehlen, und übersetzt den hebräischen Text.
+
+Schlagworte: Textvarianten
+
 ## Genesis 7,15
 
 **Für Anfänger**
@@ -200,7 +232,7 @@ Schlagworte: Zahlen · Kongruenz
 **Für Fortgeschrittene**
 
 - **Schutz oder Trennung?** *Be'ad* kann auch „zugunsten von“ heißen, zum Beispiel in 20,7. Dann schließt Gott *für* ihn. Mitgehört wird beides: Noach ist sicher, und niemand kommt mehr hinein. Raschi zur Stelle nennt zuerst den Schutz: Gott hielt die Menschen ab, die Arche zu zerbrechen. Als einfachen Sinn nennt er: Gott verschloss sie gegen das Wasser.
-- **Übersetzungen:** „*Hinter* ihm“: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. „*Vor* ihm“: Zunz-Bibel. „Um ihn schützend“: Hirsch, ähnlich Targum Onkelos.
+- **Übersetzungen:** „*Hinter* ihm“: Buber-Rosenzweig. „*Um* ihn schützend“: Hirsch, ähnlich Targum Onkelos. „Er schloss ihn *ein*“: Alter, Wenham, Hamilton, die NJPS.
 - **Zwei Gottesnamen im Vers:** „Gott“ hat befohlen, „der EWIGE“ schließt zu.
 - **„Kommen“ zweimal:** „Die Kommenden … kamen“. Damit endet der Einzug.
 
@@ -228,7 +260,10 @@ Schlagworte: Gottesnamen · Präpositionen
 **Für Fortgeschrittene**
 
 - **Leitwort „stark sein“:** Es steht viermal, in den Versen 18, 19, 20 und 24. Nicht die Helden sind jetzt stark, sondern das Wasser.
+- **Übersetzungen:** Das Wasser „*wuchs*“ oder „*schwoll*“: Buber-Rosenzweig, Hirsch, die NJPS. Es „*triumphierte*“: Wenham. Er hört ein Wort aus dem Krieg: In Exodus 17,11 ist mit demselben Verb bald Jisrael, bald Amalek „stärker“.
 - **„Auf dem Gesicht des Wassers“** (al pene ha-majim, עַל פְּנֵי הַמָּיִם): Derselbe Ausdruck wie in 1,2.
+
+Schlagworte: Leitwort · Bildsprache
 
 ## Genesis 7,19
 
@@ -253,6 +288,15 @@ Schlagworte: Gottesnamen · Präpositionen
 
 - **Ein Maß ohne Präposition:** „Fünfzehn Ellen“ sagt, *wie hoch* das Wasser stieg (Waltke S. 171).
 - **Höhe worüber?** Der Satz nennt keinen Bezugspunkt. Weil die Berge folgen, versteht man meist: fünfzehn Ellen über den Bergen.
+
+**Für Profis**
+
+- **War das Wasser „stark“ oder „hoch“?**
+  - *Lesarten:* „Fünfzehn Ellen darüber wurde das Wasser *stark*“ (גברו) sagen der hebräische Text und der Samaritaner. Die Septuaginta sagt: Es „wurde *hoch*“ (ὑψώθη). Das gäbe *gawhu* (גבהו). Allerdings steht dasselbe griechische Wort auch in Vers 24, wo im Hebräischen „stark werden“ steht.
+  - *Wie kam es dazu?* Die beiden Wörter trennt ein Buchstabe, Resch oder He. „Stark“ steht schon in Vers 19 und konnte einem Schreiber noch im Ohr sein.
+  - *Urteil:* Hendel liest „es wurde hoch“, passend zur Angabe in Ellen. Wenham und Hamilton bleiben beim hebräischen Text.
+
+Schlagworte: Textvarianten
 
 ## Genesis 7,21
 
@@ -281,6 +325,15 @@ Schlagworte: Präpositionen · Kollektiver Singular
 - **„Nämlich alles, was“** (mi-kol, מִכֹּל): Erklärendes *min* wie in 6,2.
 - **Das letzte Wort** (metu, מֵתוּ): „Sie starben“. Nach der langen Beschreibung des Lebens folgt nur dieses eine Verb.
 
+**Für Profis**
+
+- **„Atem“ oder „Atem des Geistes“?**
+  - *Lesarten:* Der hebräische Text hat drei Wörter: „Atem des *Geistes* des Lebens“ (נשמת רוח חיים). So auch der Samaritaner, Targum Onkelos und die Peschitta. Die Septuaginta sagt nur „Atem des Lebens“ (πνοὴν ζωῆς), wie in 2,7.
+  - *Wie kam es dazu?* „Atem des Lebens“ (2,7) und „Geist des Lebens“ (6,17 und 7,15) bedeuten fast dasselbe. Hier könnten beide zusammengeflossen sein. Oder die Septuaginta kürzte die Doppelung.
+  - *Urteil:* Hendel hält „Geist“ für einen Zusatz nach 6,17. Alter verteidigt die Häufung: Auch 2 Samuel 22,16 stellt die beiden Wörter zusammen, um den Ausdruck zu verstärken.
+
+Schlagworte: Textvarianten
+
 ## Genesis 7,23
 
 **Für Anfänger**
@@ -291,7 +344,7 @@ Schlagworte: Präpositionen · Kollektiver Singular
 **Für Fortgeschrittene**
 
 - **„Er löschte aus“ oder „es wurde ausgelöscht“?** Gesenius liest die aktive Form (§ 75o). Ihr Subjekt, Gott, wird nicht genannt. Eine andere Lesart verdoppelt das Mem und ist passiv. Waltke hält das Passiv für möglich (S. 384 Anm.). Raschi zur Stelle besteht auf der aktiven Form. Auch der samaritanische Text hat ein aktives Verb. **Im ersten Fall handelt Gott ausdrücklich, im zweiten nennt der Satz nur das Geschehen.** Gleich danach steht sicher das Passiv: „sie wurden ausgelöscht“ (wajimmachu, וַיִּמָּחוּ). Cassuto erkennt darin eine alte Stilform: ein Verb erst aktiv, dann passiv. So auch Jeremia 17,14: „Heile mich, so werde ich geheilt.“
-- **Übersetzungen:** Aktiv: Targum Onkelos, Hirsch, Buber-Rosenzweig („Er wischte“), auch Mendelssohn, der aber „die Ueberschwemmung“ zum Subjekt macht. Passiv: Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Aktiv, „*er* löschte aus“ (ἐξήλειψεν): Septuaginta, Targum Onkelos, Buber-Rosenzweig, Alter, Wenham, Hamilton. Hirsch bleibt unbestimmt: „*es* löste … auf“. Passiv, „es *wurde* ausgelöscht“: die NJPS und die NIV. Wenham findet es unnötig, die Vokale dafür zu ändern.
 - **„Und was bei ihm war“** (wa'ascher itto, וַאֲשֶׁר אִתּוֹ): *Ascher* steht ohne Nomen: „die, welche“ (Waltke S. 334).
 - **Betonung:** In *wajischa'er* ist der Ton nach vorn gerückt (Gesenius § 51n). Auch der Masora fiel das auf: „einmalig mit diesem Akzent“ (Berlin, Ms. or. quart. 9).
 

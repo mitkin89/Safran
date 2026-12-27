@@ -20,7 +20,14 @@
 **Für Fortgeschrittene**
 
 - **„Es war nicht“ oder „er war nicht“?** (enennu, אֵינֶנּוּ): Die Endung steht in der Einzahl, „Gesicht“ ist aber Mehrzahl. Sie kann also Lawan selbst meinen: „*Er* war nicht mehr mit ihm wie früher“. Der samaritanische Text hat die Mehrzahl und bezieht das Wort damit klar auf das Gesicht.
-- **Übersetzungen:** „*Er*“, also Lawan: Zunz-Bibel, Hirsch, Buber-Rosenzweig. „*Es*“, also das Gesicht: Mendelssohn, Philippson, Goldschmidt, Targum Onkelos.
+- **Übersetzungen:** „*Er*“, also Lawan: Hirsch, Buber-Rosenzweig, Wenham. „*Es*“, also das Gesicht: Targum Onkelos, Alter. Hamilton löst das Bild auf: Lawans „Gefühle“ hatten sich geändert. Alter warnt davor. Jaakow schaut Lawan wirklich ins Gesicht und liest dort die Feindschaft.
+
+**Für Profis**
+
+- **Ein Buchstabe oder zwei?**
+  - *Lesarten:* „Er war nicht“ (איננו) hat der hebräische Text, hier und in Vers 5. Der Samaritaner hat beide Male „*sie* waren nicht“ (אינם), passend zur Mehrzahl „Gesicht“.
+  - *Wie kam es dazu?* Am Wortende steht einmal Nun mit Waw, einmal ein Schluss-Mem. Eng geschrieben sehen beide ähnlich aus. Hamilton verweist dafür auf eine Untersuchung von R. Weiss.
+  - *Urteil:* Hamilton stellt fest, dass der Samaritaner eine Unstimmigkeit beseitigt. Eine Entscheidung trifft er nicht. Offen.
 
 Schlagworte: Redewendung · Textvarianten
 
@@ -33,7 +40,7 @@ Schlagworte: Redewendung · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Verwandtschaft“ oder „Heimat“?** (moledet, מוֹלֶדֶת): Von „gebären“. Das Wort meint die Menschen, aus denen man stammt. HALOT versteht es hier als „Verwandte“, ebenso Buber-Rosenzweig. In der Verbindung „Land der *moledet*“ in Vers 13 meint es nach HALOT das Land, aus dem man stammt. Die übrigen deutschen Übersetzungen sagen schon hier „Geburtsort“.
+- **„Verwandtschaft“ oder „Heimat“?** (moledet, מוֹלֶדֶת): Von „gebären“. Das Wort meint die Menschen, aus denen man stammt. HALOT versteht es hier als „Verwandte“, ebenso Buber-Rosenzweig. In der Verbindung „Land der *moledet*“ in Vers 13 meint es nach HALOT das Land, aus dem man stammt. Hirsch, Alter und Hamilton sagen schon hier „Geburtsort“. Wenham sagt an beiden Stellen „Sippe“.
 - **„Ich werde mit dir sein“** (we-ehje, וְאֶהְיֶה): Das greift die Zusage aus 28,15 auf.
 
 ## Genesis 31,4
@@ -81,6 +88,7 @@ Schlagworte: Redewendung · Textvarianten
 - **„Betrogen, *indem* er änderte“:** Der zweite Satz erklärt den ersten. So versteht es Waltke (S. 540).
 - **„Er gab ihm nicht“** (lo netano, לֹא־נְתָנוֹ): „Geben“ mit einer Person und einem Infinitiv heißt „zulassen“: Gott ließ nicht zu, dass er mir schadet.
 - **„Gott“:** Der samaritanische Text hat hier und in den Versen 9 und 16 „der EWIGE“.
+- **Übersetzungen:** „Zehnmal“: Buber-Rosenzweig, Alter, Wenham, Hamilton. „Immer wieder“: die NJPS und die NAB, weil sie die Zehn für eine runde Zahl halten. „In zehn *Bestimmungen*“: Hirsch.
 
 Schlagworte: Seltene Wörter · Textvarianten
 
@@ -100,7 +108,7 @@ Schlagworte: Seltene Wörter · Textvarianten
 **Für Anfänger**
 
 - **„Er entriss“** (wajazzel, וַיַּצֵּל): Hifil von נצל. Dasselbe Verb heißt oft „retten“: jemanden aus einer Gewalt herausreißen. Sarna hört hier die Sprache der Verträge: Das Vieh geht rechtsgültig an Jaakow über. Im Hebräischen hat das Verb diesen Sinn sonst nicht, wohl aber in aramäischen Urkunden.
-- **Übersetzungen:** „Gott *rettete*“ das Vieh: Hirsch, Buber-Rosenzweig. „Er *entwandte*“ es: Goldschmidt. „Er sonderte ab“: Targum Onkelos, Mendelssohn. HALOT versteht einfach „wegnehmen“ und zeigt, dass das Paar „wegnehmen und geben“ auch im Aramäischen und Akkadischen vorkommt.
+- **Übersetzungen:** „Gott *rettete*“ das Vieh: Hirsch, Buber-Rosenzweig, Wenham, ähnlich Hamilton. „Er *holte* es *zurück*“: Alter. „Er sonderte ab“: Targum Onkelos. „Er nahm weg“: die NJPS und HALOT. HALOT zeigt, dass das Paar „wegnehmen und geben“ auch im Aramäischen und Akkadischen vorkommt.
 
 **Für Fortgeschrittene**
 
@@ -152,10 +160,17 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„*Der* Gott Bet-El“** (ha-el bet-el, הָאֵל בֵּית־אֵל): Vor einem Namen sollte „Gott“ in der verbundenen Form ohne Artikel stehen. Raschi zur Stelle hält den Artikel für überzählig und liest „der Gott *von* Bet-El“. Der Targum Onkelos ergänzt: „der Gott, der sich dir *in* Bet-El offenbarte“. Ähnlich die Septuaginta: „der dir erschienen ist“.
+- **„*Der* Gott Bet-El“** (ha-el bet-el, הָאֵל בֵּית־אֵל): Vor einem Namen sollte „Gott“ in der verbundenen Form ohne Artikel stehen. Raschi zur Stelle hält den Artikel für überzählig und liest „der Gott *von* Bet-El“. So übersetzen auch Hirsch, Wenham und Hamilton. Alte Übersetzungen haben hier einen längeren Satz (siehe unten).
 - **„Jetzt“** (atta, עַתָּה): Vor einem Befehl ist es keine bloße Zeitangabe, sondern treibt an: „Nun auf!“
 
-Schlagworte: Artikel · Übersetzungsfrage
+**Für Profis**
+
+- **„Der Gott von Bet-El“ oder „der Gott, der dir erschienen ist“?**
+  - *Lesarten:* „Ich bin der Gott Bet-El“ haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „der Gott, der dir *erschienen* ist am Ort Gottes“ (ὁ ὀφθείς σοι ἐν τόπῳ θεοῦ). Ähnlich Targum Onkelos: „der sich dir *in* Bet-El offenbarte“.
+  - *Wie kam es dazu?* Entweder fielen im Hebräischen Wörter aus. Oder die Übersetzer wollten nicht von einem Gott sprechen, der an einen Ort gebunden ist.
+  - *Urteil:* Alter hält Wörter für ausgefallen, weil der hebräische Satz holpert. Er übersetzt den längeren Text. Wenham sieht darin nur eine Auslegung. Er bleibt beim hebräischen Text und beruft sich auf den Samaritaner.
+
+Schlagworte: Artikel · Übersetzungsfrage · Textvarianten
 
 ## Genesis 31,14
 
@@ -167,6 +182,7 @@ Schlagworte: Artikel · Übersetzungsfrage
 
 - **„Es antwortete Rachel und Lea, und sie sagten“:** Das erste Verb steht in der Einzahl (watta'an, וַתַּעַן), das zweite in der Mehrzahl (wattomarna, וַתֹּאמַרְנָה). Vor zwei Subjekten kann das Verb sich nach dem ersten richten (Gesenius § 146g, Merwe S. 289).
 - **„Haben wir *noch*?“** (ha-od, הַעוֹד): „Noch“ ist nach vorn gezogen. Die Frage erwartet ein Nein.
+- **Übersetzungen:** Zwei Dinge, „Anteil *und* Erbe“: Hirsch, Buber-Rosenzweig. *Eine* Sache, „ein Anteil *am* Erbe“: Alter und die NJPS. Hamilton zieht beides zu einem Wort zusammen: „Erbteil“.
 
 ## Genesis 31,15
 
@@ -190,7 +206,7 @@ Schlagworte: Artikel · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Denn“ oder „vielmehr“?** (ki, כִּי): Nach der Klage in Vers 15 kann *ki* einen Gegensatz einleiten: „Nein, der ganze Reichtum gehört uns“.
-- **Übersetzungen:** „Denn“: Mendelssohn, Hirsch. „Ja“: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Nein, im Gegenteil“: HALOT.
+- **Übersetzungen:** „Denn“: Hirsch, Alter, Wenham. „Ja“: Buber-Rosenzweig. „Nein, im Gegenteil“: HALOT.
 - **„Der ganze Reichtum … uns *er*“:** Das Fürwort nimmt das lange Subjekt am Ende noch einmal auf (Waltke S. 298).
 
 ## Genesis 31,17
@@ -215,7 +231,14 @@ Schlagworte: Artikel · Übersetzungsfrage
 
 - **„Das er erworben hatte“ zweimal** (rachasch, רָכָשׁ): Dazu kommen drei Wörter für Besitz: *mikne*, *rechusch*, *kinjan*. Der Satz betont, dass alles rechtmäßig ihm gehört. Er klingt an Awrams Aufbruch in 12,5 an: „die Habe, die sie erworben hatten … ins Land Kenaan“.
 
-Schlagworte: Wiederholung · Leitwort
+**Für Profis**
+
+- **Vier Wörter weniger**
+  - *Lesarten:* Im hebräischen Text steht zweimal „das er erworben hatte“ (אשר רכש). Dazwischen liegt „das Vieh seines Erwerbs“. In der Septuaginta und der Peschitta fehlt der zweite Teil. Die Septuaginta hat etwas später dafür „und alles, was ihm gehörte“ (καὶ πάντα τὰ αὐτοῦ).
+  - *Wie kam es dazu?* Das Auge sprang vom ersten „das er erworben hatte“ zum zweiten. So fielen die Wörter dazwischen aus (Hamilton, Mathews).
+  - *Urteil:* Hamilton und Mathews erklären die kürzere Fassung als Versehen. Wenham zweifelt, ob die Septuaginta wirklich etwas ausließ, denn sie hat ja einen Ersatz. Den hebräischen Text ändert keiner von ihnen.
+
+Schlagworte: Wiederholung · Leitwort · Textvarianten
 
 ## Genesis 31,19
 
@@ -228,8 +251,9 @@ Schlagworte: Wiederholung · Leitwort
 
 - **„Lawan aber *war gegangen*“:** Das Subjekt steht vor dem Verb. Der Satz gibt den Hintergrund: Lawan war schon fort (Joüon S. 405).
 - **Woher kommt das Wort „Terafim“?** HALOT lässt es offen. Es nennt die Wurzel „heilen“ (רפא) und ein hethitisch-hurritisches Wort für „Geist, Dämon“. Als Gestalt kommen eine Figur oder eine Maske in Frage. Für unser Kapitel zieht HALOT die Figur vor, weil Lawan in Vers 30 „meine Götter“ sagt.
-- **Übersetzungen zu „Terafim“:** Das Wort bleibt stehen: Zunz-Bibel, Philippson, Goldschmidt. „Götzen“: Mendelssohn, Hirsch, ähnlich die Septuaginta und die Peschitta. „Bilder“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig.
+- **Übersetzungen:** „*Götzen*“: Hirsch, ähnlich die Septuaginta (τὰ εἴδωλα), die Peschitta und die NJPS („Hausgötzen“). „*Bilder*“: Targum Onkelos. „Wunschlarven“, also Masken: Buber-Rosenzweig. „*Hausgötter*“: Alter, Hamilton, die NRSV und die REB. Wenham lässt das hebräische Wort stehen.
 - **„Scheren“** (ligsos, לִגְזֹז): Die beiden gleichen Buchstaben bleiben getrennt. In 38,13 steht die kürzere Form *lagos* (Gesenius § 67cc).
+- **Onkelos schont Rachel:** Er schreibt nicht „sie stahl“, sondern „sie *nahm*“. Hamilton erklärt das mit der Achtung vor der Stammmutter.
 
 Schlagworte: Leitwort · Hintergrundsatz
 
@@ -244,7 +268,7 @@ Schlagworte: Leitwort · Hintergrundsatz
 
 - **Zwei Diebstähle nebeneinander:** Rachel stiehlt die Terafim, Jaakow das Herz. *Lew lawan* ist außerdem ein Gleichklang.
 - **„Weil er ihm nicht sagte“** (al beli, עַל־בְּלִי): *Beli* für „nicht“ ist in der Prosa ganz ungewöhnlich (Joüon S. 572). Der Satz sagt, worin die Täuschung besteht (Waltke S. 645, Merwe S. 461).
-- **Übersetzungen zu „dass er floh“** (ki, כִּי): Es ist das, was er verschwieg, „*dass* er floh“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig, HALOT. Es ist der Grund für das Schweigen, „*denn* er floh“: Philippson, Hirsch.
+- **Übersetzungen:** Das Wort *ki* (כִּי) nennt, was er verschwieg, „*dass* er floh“: Buber-Rosenzweig, Alter, Wenham, HALOT. Es nennt den Grund für das Schweigen, „*denn* er floh“: Hirsch.
 
 Schlagworte: Wortspiel · Verneinung
 
@@ -290,7 +314,7 @@ Schlagworte: Wortspiel · Verneinung
 **Für Fortgeschrittene**
 
 - **„Vom Guten bis zum Bösen“** (mi-tow ad ra, מִטּוֹב עַד־רָע): Oft stehen zwei Gegensätze für das Ganze, hier also „gar nichts“. Ähnlich sprach Lawan selbst in 24,50: „weder Böses noch Gutes“. Man kann aber auch eine Richtung hören: *vom* Guten *zum* Bösen übergehen.
-- **Übersetzungen:** „Weder Gutes noch Böses“: Mendelssohn, Zunz-Bibel, Goldschmidt, HALOT, ähnlich Hirsch. „Vom Guten *zum* Bösen“: Philippson, Buber-Rosenzweig. Die Septuaginta lässt das Gute weg und sagt nur „Böses“. **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
+- **Übersetzungen:** „Weder Gutes noch Böses“ reden: Alter, HALOT, ähnlich Hirsch. „Vom Guten weg *zum* Bösen hin“: Buber-Rosenzweig. Nichts gegen ihn *unternehmen*: die NJPS. Ihm nichts Böses *androhen*: Hamilton. Seine Begründung: Schweigen muss Lawan nicht, er darf nur nicht gegen Jaakow vorgehen. Die Septuaginta lässt das Gute weg und sagt nur „Böses“ (πονηρά). **Davon hängt ab, ob Lawan ganz schweigen soll oder nur nicht feindlich werden darf.**
 - **Wie wörtlich ist das gemeint?** Lawan redet danach sehr viel. Er versteht das Verbot offenbar so, dass er Jaakow nichts antun darf (Vers 29).
 
 Schlagworte: Redewendung · Gegensatzpaar
@@ -304,7 +328,7 @@ Schlagworte: Redewendung · Gegensatzpaar
 **Für Fortgeschrittene**
 
 - **Zweimal *et*, zweimal anders:** Bei Jaakow ist es das Objektzeichen: „er schlug *sein Zelt* auf“ (et oholo, אֶת־אָהֳלוֹ). Bei Lawan heißt es „mit“: „*mit* seinen Brüdern“ (et echaw, אֶת־אֶחָיו). „Zelt“ muss man dort ergänzen.
-- **Übersetzungen:** „*Mit* seinen Brüdern“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Hirsch und der Targum Onkelos sehen auch hier das Objektzeichen: Lawan stellte *seine Leute* dort auf.
+- **Übersetzungen:** „*Mit* seinen Brüdern“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Hirsch und der Targum Onkelos sehen auch hier das Objektzeichen: Lawan stellte *seine Leute* dort auf. Manche Forscher möchten „sein Zelt“ lesen. Dafür gibt es keinen Textzeugen (Wenham).
 - **Zwei Lager:** Beide Male steht der Name vor dem Verb. So stellt der Satz die Männer einander gegenüber.
 
 Schlagworte: et · Gegenüberstellung
@@ -331,7 +355,7 @@ Schlagworte: et · Gegenüberstellung
 
 - **„Du verstecktest dich zu fliehen“** (nachbeta liwroach, נַחְבֵּאתָ לִבְרֹחַ): Das erste Verb übersetzt man als Umstand: „*heimlich* fliehen“.
 - **„Du hast *mich* bestohlen“** (oti, אֹתִי): Das „Herz“ fehlt. Sprachlich kann es heißen „mich getäuscht“, so HALOT, oder „mich bestohlen“.
-- **Übersetzungen:** „Mich bestohlen“: Mendelssohn, Hirsch. „Mich hintergangen“: Goldschmidt. „*Dich* mir weggestohlen“: Zunz-Bibel, ebenso die Peschitta.
+- **Übersetzungen:** „Mich bestohlen“: Hirsch, Hamilton. „Mich getäuscht“: Alter, Wenham, die NJPS. *Heimlich* gegen mich gehandelt: Buber-Rosenzweig („verstohlen“). „*Dich* mir weggestohlen“: die Peschitta.
 - **„So dass ich dich begleitet hätte“** (wa'aschallechacha, וָאֲשַׁלֵּחֲךָ): Die Erzählform nennt hier die Folge, die ausblieb (Joüon S. 363).
 
 ## Genesis 31,28
@@ -369,7 +393,7 @@ Schlagworte: Infinitiv · Seltene Formen
 **Für Fortgeschrittene**
 
 - **Verständnis, dann Vorwurf:** Die beiden Verdoppelungen räumen Jaakows Grund ein: „Gut, gegangen bist du, weil du dich so gesehnt hast“. Umso härter trifft die Frage danach.
-- **„Meine Götter“** (elohai, אֱלֹהָי): Der Erzähler sagte in Vers 19 „Terafim“, Lawan sagt „meine Götter“. *Elohim* ist hier wohl eine echte Mehrzahl, denn in Vers 32 und 34 heißt es „*sie*“. Goldschmidt übersetzt trotzdem „meinen Gott“.
+- **„Meine Götter“** (elohai, אֱלֹהָי): Der Erzähler sagte in Vers 19 „Terafim“, Lawan sagt „meine Götter“. *Elohim* ist hier wohl eine echte Mehrzahl, denn in Vers 32 und 34 heißt es „*sie*“.
 
 ## Genesis 31,31
 
@@ -394,6 +418,7 @@ Schlagworte: Infinitiv · Seltene Formen
 
 - **„Bei wem du findest“** (im ascher, עִם אֲשֶׁר): Die Präposition steht vor „welcher“, gehört aber in den Nebensatz. Das ist sehr ungewöhnlich (Gesenius § 138f, Joüon S. 563). In 44,9 steht die gewöhnliche Form.
 - **„Dass Rachel sie *gestohlen hatte*“** (genawatam, גְּנָבָתַם): Das Perfekt meint etwas, das vor der Erzählzeit liegt (Joüon S. 333, Waltke S. 490, Merwe S. 157). Der Leser weiß mehr als Jaakow.
+- **Ein entschärfter Satz:** Targum Onkelos übersetzt: „*Der Ort*, an dem du deine Götter findest, soll nicht bestehen.“ Hamilton versteht den Grund: So spricht Jaakow kein Todesurteil über Rachel aus.
 
 Schlagworte: Vorzeitigkeit · Relativsatz
 
@@ -412,7 +437,7 @@ Schlagworte: Vorzeitigkeit · Relativsatz
 
 **Für Anfänger**
 
-- **„Kamelsattel“** (kar ha-gamal, כַר הַגָּמָל): Mit dieser Bedeutung steht *kar* nur hier. HALOT übersetzt „Satteltasche“ und vergleicht ein arabisches Wort für den Kamelsattel. Mendelssohn und Hirsch denken an ein Kissen.
+- **„Kamelsattel“** (kar ha-gamal, כַר הַגָּמָל): Mit dieser Bedeutung steht *kar* nur hier. HALOT übersetzt „Satteltasche“ und vergleicht ein arabisches Wort für den Kamelsattel. Ebenso Wenham. Hirsch und Alter denken an ein Kissen, Buber-Rosenzweig an einen Korb am Sattel.
 - **„Er betastete“** (wajemaschesch, וַיְמַשֵּׁשׁ): Dasselbe Verb, mit dem Jaakow in 27,12 fürchtet, sein Vater könnte ihn betasten.
 
 **Für Fortgeschrittene**
@@ -443,7 +468,7 @@ Schlagworte: Umschreibung · Höflichkeit
 
 **Für Fortgeschrittene**
 
-- **„Du hast mir hitzig nachgejagt“** (dalakta, דָלַקְתָּ): Das Verb heißt auch „brennen“. HALOT führt „brennen“ und „hitzig verfolgen“ unter einem Wort, nennt aber auch die Meinung, es seien zwei verschiedene. Philippson bewahrt das Bild: „hinter mir her brennest“. In Vers 23 stand das gewöhnliche Wort für „verfolgen“.
+- **„Du hast mir hitzig nachgejagt“** (dalakta, דָלַקְתָּ): Das Verb heißt auch „brennen“. HALOT führt „brennen“ und „hitzig verfolgen“ unter einem Wort, nennt aber auch die Meinung, es seien zwei verschiedene. In Vers 23 stand das gewöhnliche Wort für „verfolgen“.
 - **„*Dass* du mir nachgejagt bist“** (ki, כִּי): Nach einer Frage nennt *ki* die Folge: „Was habe ich getan, dass …?“
 
 ## Genesis 31,37
@@ -483,7 +508,8 @@ Schlagworte: Rechtssprache · Leitwort
 - **„Ich ersetzte es“** (achattenna, אֲחַטֶּנָּה): Piel von חטא, „fehlen, sündigen“. Hier heißt es „für das Fehlende aufkommen“. Das Alef ist ausgefallen (Gesenius § 74k). HALOT umschreibt: „den Verlust tragen“.
 - **„Musste ich ersetzen“:** Das Imperfekt drückt aus, was er jedes Mal zu tun hatte (Waltke S. 509).
 - **„Bei Tag gestohlen“** (genuwti jom, גְּנֻבְתִי יוֹם): Die Endung *-i* heißt nicht „mein“. Sie ist eine alte, angehängte Silbe. In Prosa ist das wohl der einzige Fall (Joüon S. 261). Der samaritanische Text hat die gewöhnliche Form ohne *-i*.
-- **Übersetzungen:** Lawan *forderte* das Gestohlene: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Mein* war das Gestohlene“, also mein Schaden: Hirsch. Er hört in der Endung doch das „mein“.
+- **Übersetzungen:** Lawan *forderte* das Gestohlene: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Mein* war das Gestohlene“, also mein Schaden: Hirsch. Er hört in der Endung doch das „mein“. Für „ersetzen“ sagen Buber-Rosenzweig „versühnt“: Sie lassen die Wurzel „sündigen“ mitklingen.
+- **Gar nicht von „sündigen“?** Hamilton hält auch eine andere Herkunft für möglich: ein Verb, das im Akkadischen „bezahlen, erstatten“ heißt. Dann ist auch kein Alef ausgefallen.
 
 Schlagworte: Rechtssprache · Seltene Formen
 
@@ -508,7 +534,7 @@ Schlagworte: Rechtssprache · Seltene Formen
 **Für Fortgeschrittene**
 
 - **„Dies *mir* zwanzig Jahre“** (se li, זֶה־לִּי): Eine knappe Wendung: „Das macht für mich nun zwanzig Jahre“ (Gesenius § 136d, Joüon S. 498).
-- **Die Rechnung:** Vierzehn und sechs ergeben zwanzig. Das „zehnmal“ aus Vers 7 sagt er jetzt Lawan ins Gesicht. Die Septuaginta verstand das seltene Wort *monim* nicht als „Male“, sondern als „Lämmer“: „für zehn Lämmer“.
+- **Die Rechnung:** Vierzehn und sechs ergeben zwanzig. Das „zehnmal“ aus Vers 7 sagt er jetzt Lawan ins Gesicht. Die Septuaginta verstand das seltene Wort *monim* nicht als „Male“, sondern als „Lämmer“: „für zehn Lämmer“ (δέκα ἀμνάσιν).
 
 ## Genesis 31,42
 
@@ -521,7 +547,7 @@ Schlagworte: Rechtssprache · Seltene Formen
 
 - **„Ja, dann“** (ki atta, כִּי עַתָּה): Leitet nach „wenn nicht“ den Hauptsatz ein (Joüon S. 594). Das Perfekt heißt hier „du *hättest* mich weggeschickt“ (Gesenius § 106p, Waltke S. 638).
 - **„Der Schrecken Jizchaks“** (pachad jizchak, פַחַד יִצְחָק): Ein Name für Gott. In Vers 53 kehrt er in der Form „der Schrecken seines Vaters Jizchak“ wieder. Die Bedeutung ist umstritten. HALOT nennt unter anderem zwei Wege: „der, den Jizchak fürchtet und verehrt“, oder „der Verwandte Jizchaks“, nach Wörtern für „Sippe“ in verwandten Sprachen. Daʿat Mikra nennt auch „Jizchaks *Lende*“, als Hinweis auf den Bund der Beschneidung. Raschi zur Stelle fragt, warum Jaakow nicht „der Gott Jizchaks“ sagt: Jizchak lebt noch, und Gott verbindet seinen Namen nicht mit Gerechten zu ihren Lebzeiten.
-- **Übersetzungen:** „Der, den Jizchak fürchtet“: Targum Onkelos, Zunz-Bibel. „Ehrfurcht“ oder „Furcht“ Jizchaks: Mendelssohn, Philippson. „Scheuwesen“: Goldschmidt. „Schrecken“: Buber-Rosenzweig. „Opferungsschauer“: Hirsch. Er denkt wohl an die Bindung Jizchaks in Kapitel 22.
+- **Übersetzungen:** „Der, den Jizchak *fürchtet*“: Targum Onkelos. „*Furcht*“ Jizchaks: Wenham, die NJPS. „*Schrecken*“: Buber-Rosenzweig, Alter. „Opferungsschauer“: Hirsch. Er denkt wohl an die Bindung Jizchaks in Kapitel 22. „Der *Verwandte* Jizchaks“: die NJB. Hamilton sagt „der Gefürchtete Jizchaks“ und meint den, der *anderen* Angst macht. Denn steht *pachad* vor einem Namen, so nennt der Name sonst immer den, der den Schrecken auslöst.
 - **„Er hat entschieden“** (wajochach, וַיּוֹכַח): Das Verb aus Vers 37. Raschi zur Stelle hört hier „zurechtweisen“. Das Urteil, das die Verwandten sprechen sollten, ist in der Nacht schon gefallen.
 
 Schlagworte: Gottesnamen · Bedingungssatz
@@ -546,10 +572,17 @@ Schlagworte: Gottesnamen · Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich. Das Verb passt also nicht zum Bund. Joüon übersetzt „es“ und fragt, ob „Er“, also Gott, gemeint ist (S. 370). Sarna erwägt, dass *ed* (עֵד) hier selbst „Abkommen“ heißt. So steht das Wort in aramäischen Verträgen aus Sfire. In der „Lade des Zeugnisses“ (aron ha-edut) lebe es fort. **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott. Auch Raschi zur Stelle sagt: Gott. Die Septuaginta fügt hier einen Satz an: „Siehe, niemand ist bei uns; sieh, Gott ist Zeuge.“ Im hebräischen Text steht er ähnlich in Vers 50.
-- **Übersetzungen:** Der *Bund*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „*Er*“ mit großem Anfang, also Gott: Hirsch. „Etwas“, noch offen: Buber-Rosenzweig.
+- **Was soll Zeuge sein?** „Und *er* sei Zeuge“ (we-haja, וְהָיָה) ist männlich, „Bund“ aber weiblich. Das Verb passt also nicht zum Bund. Joüon übersetzt „es“ und fragt, ob „Er“, also Gott, gemeint ist (S. 370). Sarna erwägt, dass *ed* (עֵד) hier selbst „Abkommen“ heißt. So steht das Wort in aramäischen Verträgen aus Sfire. In der „Lade des Zeugnisses“ (aron ha-edut) lebe es fort. **Davon hängt ab, ob der Vertrag selbst oder Gott der Zeuge ist.** In Vers 48 ist es der Steinhaufen, in Vers 50 Gott. Auch Raschi zur Stelle sagt: Gott. Die Septuaginta sagt es hier ausdrücklich (siehe unten).
+- **Übersetzungen:** Der *Bund*: Alter, Wenham. „*Er*“ mit großem Anfang, also Gott: Hirsch. *Jemand* oder *etwas*, noch offen: Buber-Rosenzweig („etwas“), Hamilton und die NJPS („damit es einen Zeugen gebe“). Ein *Abkommen*: die NJB. Sie liest wie Sarna das aramäische Wort.
 
-Schlagworte: Kongruenz · Übersetzungsfrage
+**Für Profis**
+
+- **Ein Satz am falschen Platz?**
+  - *Lesarten:* Die Septuaginta fügt an: „Und er sagte zu ihm: Siehe, niemand ist bei uns. Sieh, *Gott* ist Zeuge (ὁ θεὸς μάρτυς) zwischen mir und dir.“ Im hebräischen Text steht das ähnlich erst in Vers 50. Dort steht in der Septuaginta nur „Sieh, niemand ist bei uns“. Auch die Verse 48 bis 52 sind bei ihr anders geordnet.
+  - *Wie kam es dazu?* Zwei Wege nennt Hamilton. Jemand glich Vers 44 an Vers 50 an. Oder der Satz stand hier von Anfang an und fiel im Hebräischen versehentlich aus. Mathews denkt an Übersetzer, die einen schwierigen Text glätten wollten.
+  - *Urteil:* Umstritten. Hamilton rechnet damit, dass die Septuaginta einen anderen hebräischen Text vor sich hatte. Mathews hält sie für geglättet. Manche ergänzen ohne Zeugen „wir wollen einen Steinhaufen machen“, damit das männliche „er sei Zeuge“ ein Bezugswort hat (bei Wenham).
+
+Schlagworte: Kongruenz · Übersetzungsfrage · Textvarianten
 
 ## Genesis 31,45
 
@@ -561,7 +594,6 @@ Schlagworte: Kongruenz · Übersetzungsfrage
 
 - **„Er richtete ihn auf *als* Steinmal“** (wajerimeha, וַיְרִימֶהָ): Hifil von „hoch sein“. „Steinmal“ steht ohne „als“ daneben und sagt, wozu der Stein wird.
 - **Jaakow antwortet mit einer Handlung:** Lawan schlägt den Bund vor. Jaakow sagt dazu nichts und nimmt einen Stein.
-- **Übersetzungen zu „er richtete auf“:** *Jaakow* tut beides: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. Philippson wechselt die Person: „*jener* aber richtete eine Säule auf“, also Lawan. Das passt zu Vers 51, wo Lawan sagt: „das *ich* aufgeworfen habe“.
 
 ## Genesis 31,46
 
@@ -572,7 +604,7 @@ Schlagworte: Kongruenz · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Auf“ oder „bei“ dem Haufen?** (al, עַל): Beides ist sprachlich möglich.
+- **„Auf“ oder „bei“ dem Haufen?** (al, עַל): Beides ist sprachlich möglich. „Auf“ sagen Buber-Rosenzweig und Alter, „bei“ Hirsch, Wenham und Hamilton.
 - **Zwei Zeichen:** Jaakow stellt *einen* Stein auf, die Verwandten häufen *viele* Steine. Die Rede in den Versen 51 und 52 nennt beide nebeneinander.
 
 ## Genesis 31,47
@@ -609,7 +641,14 @@ Schlagworte: Aramäisch · Namen · Wortspiel
 **Für Fortgeschrittene**
 
 - **„Und die Mizpa, *weil* er sagte“** (ascher, אֲשֶׁר): Ein Satz ohne Verb schließt sich an: „… und *Mizpa* heißt er, weil …“. *Ascher* gibt hier den Grund an.
-- **Mizpa oder Mazzewa?** Der samaritanische Text hat „das Steinmal“ (ha-mazzewa). Dann wäre auch der Stein aus Vers 45 hier genannt. Das Wortspiel mit „spähen“ ginge verloren.
+- **Das Wortspiel:** *Mizpa* (מצפה) unterscheidet sich vom „Steinmal“, *mazzewa* (מצבה), nur durch einen Buchstaben (siehe unten).
+
+**Für Profis**
+
+- **„Die Warte“ oder „das Steinmal“?**
+  - *Lesarten:* „Die Mizpa“, also „die Warte“ (והמצפה), hat der hebräische Text. Der Samaritaner hat „das Steinmal“ (והמצבה), wie in Vers 45.
+  - *Wie kam es dazu?* Pe und Bet klingen ähnlich, und vom Steinmal war gerade die Rede. Mathews erwägt eine absichtliche Änderung. Denn der Artikel vor einem Ortsnamen fällt auf: „*die* Mizpa“.
+  - *Urteil:* Wenham bleibt beim hebräischen Text. Beim Samaritaner geht das Wortspiel mit „er spähe“ (jizef) verloren. Die Sache treffe er aber: Lawan spricht vom aufgerichteten Stein. Auch die Septuaginta setzt das Spiel mit dem Sehen (ὅρασις, ἐπίδοι) voraus (Mathews).
 
 Schlagworte: Namen · Textvarianten
 
@@ -623,7 +662,7 @@ Schlagworte: Namen · Textvarianten
 **Für Fortgeschrittene**
 
 - **Der Satz bricht ab:** Was bei einem Verstoß geschieht, sagt Lawan nicht. So klingen Schwur und Drohung (siehe Karte „Schwören mit „wenn““).
-- **Übersetzungen:** Der Satz bleibt offen: Buber-Rosenzweig. Er setzt sich fort, „*wenn* du …, so ist zwar kein Mensch bei uns“: Mendelssohn, Hirsch. Gott soll bezeugen, „*ob* du sie kränkst“ oder „quälst“: Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Der Satz bleibt offen: Buber-Rosenzweig. Er setzt sich fort, „*wenn* du …, so ist zwar kein Mensch bei uns“: Hirsch, ähnlich Alter. Er ist ein *Verbot*, „du darfst nicht“: Wenham. Er versteht das „wenn“ als Anfang eines Schwurs.
 - **„Kein Mensch ist bei uns“** (en isch immanu, אֵין אִישׁ עִמָּנוּ): Entweder „es ist niemand als Zeuge da“ oder „wenn einmal niemand dabei ist“. Beides führt zum selben Schluss: „Sieh, *Gott* ist Zeuge“.
 
 ## Genesis 31,51
@@ -634,7 +673,16 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Die *ich* …“:** In Vers 45 stellte *Jaakow* den Stein auf. Lawan schreibt das Mal sich selbst zu. Vielleicht gehört „ich habe aufgeworfen“ vor allem zum Haufen, denn dazu passt das Verb besser. So verstehen es Hirsch und HALOT. Der samaritanische Text hat eine andere Form, wohl „die *du* aufgestellt hast“.
+- **„Die *ich* …“:** In Vers 45 stellte *Jaakow* den Stein auf. Lawan schreibt das Mal sich selbst zu. Vielleicht gehört „ich habe aufgeworfen“ vor allem zum Haufen, denn dazu passt das Verb besser. So verstehen es Hirsch und HALOT.
+
+**Für Profis**
+
+- **Wer hat das Mal errichtet?**
+  - *Lesarten:* „Das *ich* aufgeworfen habe“ (יריתי) sagt Lawan im hebräischen Text. Der Samaritaner hat eine Form ohne die Endung für „ich“ (יראת), wohl „das *du* aufgestellt hast“. In der Septuaginta fehlt der Vers. „Das ich aufgestellt habe“ (ἣν ἔστησα) steht bei ihr schon in Vers 48.
+  - *Wie kam es dazu?* Nach Vers 45 stellte Jaakow den Stein auf. Das „du“ räumt den Widerspruch aus.
+  - *Urteil:* Wenham und Hamilton bleiben beim „ich“. Für Wenham zeigt Lawan damit, dass er Jaakows Tun zustimmt. Nach Hamilton nimmt er sich, was Jaakow gehört, wie schon in Vers 43.
+
+Schlagworte: Textvarianten
 
 ## Genesis 31,52
 
@@ -658,12 +706,23 @@ Schlagworte: Schwur · Verneinung
 
 **Für Fortgeschrittene**
 
-- **Ein Gott oder zwei?** Lawan nennt „den Gott Awrahams und den Gott Nachors“ und setzt die Mehrzahl. Der samaritanische Text, die Septuaginta und die Peschitta haben die Einzahl. Die Mehrzahl allein beweist noch nichts: In 20,13 und 35,7 steht sie auch, wo der eine Gott gemeint ist. Sarna schließt aus ihr dennoch auf zwei Gottheiten. Daʿat Mikra hört in ihr nur Ehrerbietung. **Davon hängt ab, ob Lawan zwei Götter anruft oder einen Gott, den beide Familien verehren.**
-- **„Der Gott *ihres* Vaters“** (awihem, אֲבִיהֶם): Damit ist wohl Terach gemeint, der Vater von Awraham und Nachor. Luzzatto und Sarna hören hier dagegen den Erzähler. Nach Luzzatto sagt er: Jeder schwor beim Gott *seines* Vaters. In der Septuaginta fehlen die Worte. Der samaritanische Text hat dafür „der Gott *Awrahams*“.
-- **Übersetzungen:** „Der *Gott* ihres Vaters“: Targum Onkelos, Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig. „Die *Götter*“: Mendelssohn, Philippson. Raschi zur Stelle trennt: Der „Gott Awrahams“ ist heilig, der „Gott Nachors“ und der „Gott ihres Vaters“ nicht.
+- **Ein Gott oder zwei?** Lawan nennt „den Gott Awrahams und den Gott Nachors“ und setzt die Mehrzahl. Alte Zeugen haben die Einzahl (siehe unten). Die Mehrzahl allein beweist noch nichts: In 20,13 und 35,7 steht sie auch, wo der eine Gott gemeint ist. Sarna schließt aus ihr dennoch auf zwei Gottheiten. Daʿat Mikra hört in ihr nur Ehrerbietung. **Davon hängt ab, ob Lawan zwei Götter anruft oder einen Gott, den beide Familien verehren.**
+- **„Der Gott *ihres* Vaters“** (awihem, אֲבִיהֶם): Damit ist wohl Terach gemeint, der Vater von Awraham und Nachor. Luzzatto und Sarna hören hier dagegen den Erzähler. Nach Luzzatto sagt er: Jeder schwor beim Gott *seines* Vaters.
+- **Übersetzungen:** „Der *Gott* ihres Vaters“: Targum Onkelos, Hirsch, Buber-Rosenzweig, Wenham. „Die *Götter* ihrer Väter“: Alter, Hamilton, ähnlich die NJPS („ihre *Ahnengötter*“). Raschi zur Stelle trennt: Der „Gott Awrahams“ ist heilig, der „Gott Nachors“ und der „Gott ihres Vaters“ nicht.
 - **Jaakow schwört anders:** Er übernimmt Lawans Formel nicht. Er schwört nur beim „Schrecken seines Vaters Jizchak“.
 
-Schlagworte: Schwur · Gottesnamen · Kongruenz
+**Für Profis**
+
+- **„*Sie* sollen richten“ oder „*er* soll richten“?**
+  - *Lesarten:* Die Mehrzahl (ישפטו) hat der hebräische Text. Die Einzahl (κρινεῖ, ישפט) haben der Samaritaner, die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Die Mehrzahl klingt nach mehreren Göttern. Wer den Vers abschrieb oder übersetzte, konnte daran Anstoß nehmen.
+  - *Urteil:* Wenham bleibt bei der Mehrzahl. Die anderen Zeugen wählten „aus naheliegenden Gründen“ die Einzahl. Er merkt aber an, dass die Mehrzahl in Gesprächen mit Fremden auch sonst vorkommt, so in 20,13.
+- **Gehört „der Gott ihres Vaters“ in den Text?**
+  - *Lesarten:* Die Worte (אלהי אביהם) stehen im hebräischen Text. In der Septuaginta fehlen sie. Der Samaritaner hat „der Gott *Awrahams*“, die Peschitta „der Gott *unserer* Väter“.
+  - *Wie kam es dazu?* „*Ihres* Vaters“ passt nicht in Lawans Mund. Vielleicht schrieb jemand eine Erklärung dazu. Oder die Zeugen glätteten eine schwierige Stelle.
+  - *Urteil:* Alter hält die Worte für einen Zusatz, der Awrahams Gott und Nachors Gott auseinanderhalten soll. Mathews hält sie für ursprünglich: Das ganze Kapitel erzählt, wie sich die beiden Sippen trennen.
+
+Schlagworte: Schwur · Gottesnamen · Kongruenz · Textvarianten
 
 ## Genesis 31,54
 
@@ -677,4 +736,4 @@ Schlagworte: Schwur · Gottesnamen · Kongruenz
 - **Zweimal „Brot“, zwei Vokale:** Erst *lachem*, dann *lechem* (לֶחֶם). Die erste Form steht am Einschnitt des Verses.
 - **Das Mahl gehört zum Bund:** Schon in Vers 46 aßen sie am Steinhaufen. Das gemeinsame Essen bekräftigt die Abmachung.
 - **Opfer oder Gastmahl?** (sewach, זֶבַח): HALOT versteht ein Opfer, das die Beteiligten gemeinsam essen. Raschi zur Stelle sagt: Er schlachtete Tiere für ein Festmahl.
-- **Übersetzungen zu „Schlachtopfer“:** Schlachtvieh oder Mahl, ohne an ein Opfer zu denken: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Schlachtmahl“: Buber-Rosenzweig.
+- **Übersetzungen:** Ein *Mahl*: Hirsch, Buber-Rosenzweig („Schlachtmahl“). Ein *Opfer*: Alter, Wenham, Hamilton, die NJPS.

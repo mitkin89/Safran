@@ -66,7 +66,7 @@ David häuft Namen für Gott. Alle sagen: Bei ihm bin ich sicher.
   - Ein Kraftwort mit Einschränkung: So Ralbag. Mit dem Horn kann ein Tier verteidigen und verletzen. David sagt darum genau „Horn meiner *Rettung*“. Gott will nicht schaden, sondern helfen.
   - Ein Blasinstrument: So Josef Kara (bei Daʿat Mikra). Krieger blasen vor der Schlacht ins Horn. David sagt: Gott ist mein Hornsignal.
 - *Was ist im Psalm anders?* Er beginnt mit einem Satz, der hier fehlt: „Ich liebe dich, Ewiger, meine Stärke“, *erchamcha* (אֶרְחָמְךָ, Ps 18,2). Dafür fehlt dort der Schluss von V. 3, die Rettung vor Gewalt, *chamas* (hier *me-chamas*, מֵחָמָס).
-- *Alte Textzeugen:* Die Septuaginta sagt in V. 3 statt „Fels“ ein Wort für „Hüter“. Sie erklärt das Bild, statt es zu übersetzen.
+- *Alte Textzeugen:* Die Septuaginta sagt in V. 3 statt „Fels“ ein Wort für „Hüter“ (φύλαξ). Sie erklärt das Bild, statt es zu übersetzen.
 
 **4 „Gepriesen! rufe ich den Ewigen, und von meinen Feinden werde ich gerettet.“**
 Das ist die Erfahrung in einem Satz: rufen und gerettet werden.
@@ -78,7 +78,7 @@ Das ist die Erfahrung in einem Satz: rufen und gerettet werden.
 **5–6 „Denn Brandungswellen des Todes umringten mich, Sturzbäche des Verderbens erschreckten mich. Stricke der Unterwelt umschlangen mich, Fallen des Todes kamen mir entgegen.“**
 David erzählt nicht, was geschah. Er sagt, wie es sich anfühlte: als ginge er unter und als säße er zugleich in einer Falle.
 - *Woher kommen die Bilder vom Wasser?* *Mischbere* (מִשְׁבְּרֵי) sind Wellen, die an der Küste brechen. *Nachale* (נַחֲלֵי) sind Bäche. In der Wüste Juda und im Negev liegen sie fast das ganze Jahr trocken. Nach einem Regen reißen sie plötzlich alles mit. Genau dort hatte David sich versteckt (Daʿat Mikra).
-- *Und die Stricke und Fallen?* Das ist die Sprache der Jäger. *Chewle* (חֶבְלֵי) sind Stricke, *mokesche* (מֹקְשֵׁי) sind Fallen. Der Tod stellt dem Menschen nach wie einem Tier (Daʿat Mikra). *Chewle* erinnert auch an das Wort für Schmerzen. So verstehen es Ralbag und die Septuaginta, die „Wehen des Todes“ schreibt.
+- *Und die Stricke und Fallen?* Das ist die Sprache der Jäger. *Chewle* (חֶבְלֵי) sind Stricke, *mokesche* (מֹקְשֵׁי) sind Fallen. Der Tod stellt dem Menschen nach wie einem Tier (Daʿat Mikra). *Chewle* erinnert auch an das Wort für Schmerzen. So verstehen es Ralbag und die Septuaginta, die „Wehen des Todes“ (ὠδῖνες θανάτου) schreibt.
 - *Warum beginnt der Vers mit „denn“?* *Ki* (כִּי) begründet hier nichts. Es leitet die Schilderung ein (Daʿat Mikra) oder verstärkt sie: „Ja, wirklich!“ So wurde das Wort auch in der Sprache von Ugarit gebraucht (Olam ha-Tanach). Im Psalm fehlt es (Ps 18,5).
 - *Wer oder was ist* Belijaal (בְלִיַּעַל)*?*
   - Ein Name für den Tod oder einen seiner Helfer: So Daʿat Mikra zu dieser Stelle.
@@ -125,7 +125,7 @@ Gott eilt herbei wie ein König, der mit dem Wagen in die Schlacht fährt. Sein 
 - *Kannten das auch andere Völker?* Ja. In Kanaan hieß Baal „Wolkenreiter“. Auf einem hethitischen Felsbild aus dem 13. Jh. v. stehen Götter auf dem Rücken von Tieren. Dort war das wörtlich gemeint. In Israel blieb es ein Bild der Dichter, meint Olam ha-Tanach.
 - *Wie deutet es ein Philosoph?* Ralbag versteht den Cherub als den Engel, durch den Gott für die Menschen sorgt. „Er flog“, *wa-jaof* (וַיָּעֹף), heißt dann: Die Hilfe kam schnell.
 - *Hört man ein Wortspiel?* „Er bestieg“, *wa-jirkaw* (וַיִּרְכַּב), und „Cherub“, *keruw* (כְּרוּב), bestehen aus denselben drei Konsonanten in anderer Reihenfolge (Daʿat Mikra, Olam ha-Tanach zum Gleichklang).
-- *„Er erschien“ oder „er schwebte“?* Hier steht *wa-jera* (וַיֵּרָא), „er wurde gesehen“, im Psalm *wa-jede* (וַיֵּדֶא), „er schoss herab“ wie ein Adler (Ps 18,11; vgl. Dtn 28,49). Die Buchstaben Resch und Dalet sehen fast gleich aus (Bazak, Alter, Olam ha-Tanach). Alter übersetzt nach dem Psalm, weil das Bild kräftiger ist. Die Septuaginta liest „er wurde gesehen“, stützt also unseren Text.
+- *„Er erschien“ oder „er schwebte“?* Hier steht *wa-jera* (וַיֵּרָא), „er wurde gesehen“, im Psalm *wa-jede* (וַיֵּדֶא), „er schoss herab“ wie ein Adler (Ps 18,11; vgl. Dtn 28,49). Die Buchstaben Resch und Dalet sehen fast gleich aus (Bazak, Alter, Olam ha-Tanach). Alter übersetzt nach dem Psalm, weil das Bild kräftiger ist. Die Septuaginta liest „er wurde gesehen“ (ὤφθη), stützt also unseren Text.
 
 **12–13 „Finsternis machte er rings um sich zu Hütten, geballtes Wasser, dichte Wolken. Aus dem Glanz vor ihm glühten feurige Kohlen.“**
 Gott hüllt sich in schwarze Gewitterwolken, und doch blitzt es daraus hervor.
@@ -134,7 +134,7 @@ Gott hüllt sich in schwarze Gewitterwolken, und doch blitzt es daraus hervor.
 - *Was ist* chaschrat majim (חַשְׁרַת־מַיִם)*?* Das erste Wort steht nur hier.
   - Ein Sieb: So Raschi (bei Daʿat Mikra). Die Wolken lassen den Regen fein durch wie ein Sieb.
   - Eine Ansammlung: So Olam ha-Tanach mit dem Akkadischen und dem Arabischen. In den Wolken staut sich viel Wasser.
-  - Im Psalm steht das leichtere Wort „Dunkelheit“, *cheschkat* (חֶשְׁכַת, Ps 18,12), und ebenso liest hier die Septuaginta.
+  - Im Psalm steht das leichtere Wort „Dunkelheit“, *cheschkat* (חֶשְׁכַת, Ps 18,12), und ebenso liest hier die Septuaginta (σκότος).
 
 **14 „Vom Himmel donnert der Ewige, der Höchste lässt seine Stimme hören.“**
 Auf das Licht folgt der Klang. Der Donner ist Gottes Stimme.
@@ -201,7 +201,7 @@ Olam ha-Tanach sieht hier die genaue Mitte und den Kern des Liedes (siehe Einlei
 - *Was stimmt mit der Grammatik nicht?* „Seine Satzungen“, *chukkotaw* (חֻקֹּתָיו), ist Mehrzahl. Danach steht wörtlich „ich weiche nicht von *ihr*“, *mimmenna* (מִמֶּנָּה).
   - Von jeder einzelnen: So Daʿat Mikra und Raschi (bei Bazak).
   - Von der Tora: So Ralbag. Oder von der Gerechtigkeit aus V. 21.
-  - Der Psalm umgeht das Problem: „Seine Satzungen stoße ich nicht von mir“, *lo asir menni* (לֹא־אָסִיר מֶנִּי, Ps 18,23; Bazak). Die Septuaginta schreibt glatt „von ihnen“.
+  - Der Psalm umgeht das Problem: „Seine Satzungen stoße ich nicht von mir“, *lo asir menni* (לֹא־אָסִיר מֶנִּי, Ps 18,23; Bazak). Die Septuaginta schreibt glatt „von ihnen“ (ἀπ’ αὐτῶν).
 
 **24 „Ich war ungeteilt mit ihm und hütete mich vor meiner Schuld.“**
 David spricht von zweierlei: von der Treue zu Gott und vom Kampf mit sich selbst.
@@ -215,7 +215,7 @@ David spricht von zweierlei: von der Treue zu Gott und vom Kampf mit sich selbst
 **25 „So vergalt mir der Ewige nach meiner Gerechtigkeit, nach meiner Reinheit vor seinen Augen.“**
 Der Satz wiederholt fast wörtlich V. 21. So bekommt der Abschnitt über Davids Treue einen Rahmen (Bazak).
 - *Was ist diesmal neu?* „Vor seinen Augen“, *le-neged enaw* (לְנֶגֶד עֵינָיו). Ob Hände rein sind, können Menschen falsch beurteilen. Gott sieht es (vgl. Daʿat Mikra). In V. 23 standen Gottes Gebote *David* vor Augen, *le-negdi* (לְנֶגְדִּי). Nun steht David *Gott* vor Augen.
-- *Alte Textzeugen:* Hier steht nur „nach meiner Reinheit“, *ke-wori* (כְּבֹרִי). Der Psalm und die Septuaginta haben wie in V. 21 „nach der Reinheit meiner Hände“. Alter übernimmt das, weil Hände und Augen gut zusammenpassen.
+- *Alte Textzeugen:* Hier steht nur „nach meiner Reinheit“, *ke-wori* (כְּבֹרִי). Der Psalm und die Septuaginta haben wie in V. 21 „nach der Reinheit meiner Hände“ (κατὰ τὴν καθαριότητα τῶν χειρῶν μου). Alter übernimmt das, weil Hände und Augen gut zusammenpassen.
 
 **26–27 „Dem Treuen zeigst du dich treu, dem ungeteilten Helden ungeteilt. Dem Reinen zeigst du dich rein, dem Verdrehten zeigst du dich gewunden.“**
 Aus Davids eigener Erfahrung wird eine Regel: Wie der Mensch, so begegnet ihm Gott. Die Weisen nennen das „Maß für Maß“ (Daʿat Mikra).
@@ -223,7 +223,7 @@ Aus Davids eigener Erfahrung wird eine Regel: Wie der Mensch, so begegnet ihm Go
 - *Und beim Verdrehten?* Da bricht das Muster. Der Mensch heißt *ikkesch* (עִקֵּשׁ), „krumm“, bei Gott steht ein anderes Wort, *tittappal* (תִּתַּפָּל), „du windest dich“. Gutes ahmt Gott nach, das Böse nicht. Darum wird er auch nicht „krumm“ genannt (Amos Chacham bei Daʿat Mikra). Alter hält den Wechsel einfach für einen schönen Abschluss der Reihe. In Mosches Lied stehen beide Wörter nebeneinander, *ikkesch u-ftaltol* (עִקֵּשׁ וּפְתַלְתֹּל, Dtn 32,5).
   - Ein Reim durch Umstellen: Eigentlich müsste das Verb „du windest dich“ *titpattal* (תִּתְפַּתָּל) heißen, und so steht es im Psalm (Ps 18,27). Hier sind die Laute umgestellt, damit es klingt wie *tittammam* und *tittawar* davor (Daʿat Mikra).
 - *Betrügt Gott also die Betrüger?* Gemeint ist: Wer andere mit Tricks hereinlegt, fällt am Ende selbst hinein (vgl. Daʿat Mikra).
-- *Warum ein „Held“?* *Gibbor tamim* (גִּבּוֹר תָּמִים) ist ungewöhnlich. Im Psalm steht nur „Mann“, *gewar* (גְּבַר), und auch die Septuaginta liest hier so. Daʿat Mikra erklärt unseren Text: David meint Krieger, die auch im Kampf aufrichtig bleiben.
+- *Warum ein „Held“?* *Gibbor tamim* (גִּבּוֹר תָּמִים) ist ungewöhnlich. Im Psalm steht nur „Mann“, *gewar* (גְּבַר), und auch die Septuaginta liest hier so (ἀνδρός). Daʿat Mikra erklärt unseren Text: David meint Krieger, die auch im Kampf aufrichtig bleiben.
 - *Warum verzieh Gott David, aber nicht Schaul?* Diese Frage stellt Ralbag zu „dem Treuen zeigst du dich treu“. Davids Schuld sei größer gewesen. Aber David war im Ganzen aufrichtig, erlag einmal seinem Trieb und sagte sofort: „Ich habe gesündigt“ (12,13). Schaul widersprach dem Propheten erst (1 Sam 15,20). Nicht die Größe der Sünde entscheidet für Ralbag, sondern was ein Mensch danach tut.
 
 **28 „Ein gebeugtes Volk rettest du, aber deine Augen sehen auf die Hohen, und du erniedrigst sie.“**
@@ -264,7 +264,7 @@ Nun kommen die Siege. Zuerst sagt David, wer ihn dafür ausgerüstet hat.
   - Auskundschaften: So eine weitere Deutung bei Daʿat Mikra. Gott ging voraus wie die Lade in der Wüste, die einen Rastplatz suchte (Num 10,33).
   - Im Psalm steht nur „er gab“, *wa-jitten* (וַיִּתֵּן, Ps 18,33). Alter vermutet, dass schon der Abschreiber das schwere Wort nicht mehr verstand.
 - *Mein Weg oder sein Weg?* Geschrieben steht „sein Weg“ (דרכו), gelesen wird „mein Weg“, *darki* (דַּרְכִּי). Radak (bei Daʿat Mikra) verbindet beides: Davids Weg war Gottes Weg, denn er kämpfte in Gottes Namen.
-- *Alte Textzeugen:* Die Qumran-Rolle 4Q51 liest wie der Psalm: „der mich mit Kraft gürtet“ (מאזרני). Auch die Septuaginta sagt „der mich stark macht“. Unser Text sagt „meine Festung“, *mauzi* (מָעוּזִּי). Alter hält ihn für verständlich, die andere Lesart aber für flüssiger. „Gürten“ steht auch in V. 40.
+- *Alte Textzeugen:* Die Qumran-Rolle 4Q51 liest wie der Psalm: „der mich mit Kraft gürtet“ (מאזרני). Auch die Septuaginta sagt „der mich stark macht“ (ὁ κραταιῶν με). Unser Text sagt „meine Festung“, *mauzi* (מָעוּזִּי). Alter hält ihn für verständlich, die andere Lesart aber für flüssiger. „Gürten“ steht auch in V. 40.
 
 **34 „Er macht meine Füße wie die der Hirschkühe und stellt mich auf meine Höhen.“**
 Schnelle Beine waren im Krieg lebenswichtig, zum Angreifen und zum Fliehen.
@@ -280,7 +280,7 @@ Gott als Trainer: David musste üben und kämpfen. Dass er es konnte, nennt er e
 - *Gab es Bögen aus Bronze?* Ein Bogen muss sich biegen. Wahrscheinlich ist das ein Bild für einen Bogen, der so hart ist, dass ihn kaum jemand spannen kann (vgl. Daʿat Mikra, Ralbag).
 - *Was tun die Arme mit dem Bogen?* *We-nichat* (וְנִחַת) ist schwer. Alter gibt offen zu, dass jeder hier nur rät.
   - Sie ziehen ihn herunter, also spannen ihn: So Ralbag, eine der Erklärungen bei Daʿat Mikra, und Alter.
-  - Sie zerbrechen ihn: So eine andere Erklärung bei Daʿat Mikra und die Septuaginta. Dann ist es der Bogen des Feindes. So sang schon Channa: „Der Bogen der Helden ist zerbrochen“ (1 Sam 2,4).
+  - Sie zerbrechen (κατάξας) ihn: So eine andere Erklärung bei Daʿat Mikra und die Septuaginta. Dann ist es der Bogen des Feindes. So sang schon Channa: „Der Bogen der Helden ist zerbrochen“ (1 Sam 2,4).
 - *Welcher Unterricht könnte gemeint sein?* Vielleicht die Schlacht in der Ebene Refaïm, bei der Gott David genau sagte, wo er angreifen soll (5,23–24; Daʿat Mikra).
 
 **36 „Du gabst mir den Schild deiner Rettung, und dein Zuruf macht mich groß.“**
@@ -291,7 +291,7 @@ Mitten im Kampf ist Gott so nah, dass David ihn wieder mit „du“ anredet.
   - Dein Schlachtruf: So Alter, ausdrücklich als Vermutung. David ruft Gottes Namen, und das macht seine kleine Schar so stark wie eine große.
   - Deine Bescheidenheit: So Raschi (bei Bazak). Der große Gott macht sich klein und kümmert sich um einen Menschen. So liest man auch das Wort im Psalm, *we-anwatcha* (וְעַנְוַתְךָ, Ps 18,36).
 - *Was ist im Psalm anders?* Er hat eine Zeile mehr: „Deine Rechte stützt mich“, *wi-minecha* (וִימִינְךָ).
-- *Alte Textzeugen:* In der Qumran-Rolle 4Q51 steht ein leichteres Wort: „deine *Hilfe* macht mich groß“ (ועזרתך). Die Septuaginta denkt an Hören oder Gehorsam.
+- *Alte Textzeugen:* In der Qumran-Rolle 4Q51 steht ein leichteres Wort: „deine *Hilfe* macht mich groß“ (ועזרתך). Die Septuaginta denkt an Hören oder Gehorsam (ἡ ὑπακοή σου).
 
 **37 „Du machst meinem Schritt Raum unter mir, und meine Knöchel wanken nicht.“**
 Wer kämpft, braucht festen Stand.
@@ -303,7 +303,7 @@ Die Sprache wird hart. Es ist ein altes Kriegslied, und es verschweigt nicht, wa
 - *Wer sprach früher so?* Der Feind am Schilfmeer: „Ich jage nach, ich hole ein“, *erdof assig* (אֶרְדֹּף אַשִּׂיג, Ex 15,9). Aus seinem Plan wurde nichts. David sagt *erdefa* (אֶרְדְּפָה), „ich jagte nach“, und es gelang (Daʿat Mikra). Im Psalm ist die Ähnlichkeit noch größer. Dort steht auch „ich holte sie ein“, *we-assigem* (וְאַשִּׂיגֵם, Ps 18,38).
 - *Tut David zu viel selbst?* Ein Midrasch vergleicht vier Könige (Eicha Rabba, Einleitung 30; ausführlich zu Jos 11,7). David sagt: „Ich jage meinen Feinden nach“, und Gott hilft ihm dabei. Die drei anderen trauen sich immer weniger zu, der letzte bleibt im Bett liegen. Gott hilft allen vier. Leibtag sieht daran, was David auszeichnet: Er tut alles, was in seiner Kraft steht, und dankt trotzdem Gott.
 - *Muss man das schön finden?* Das Lied verlangt es nicht. Es dankt für das Überleben in Kriegen, in denen es um Leben und Tod ging. Dass viel Blut an Davids Kriegen hing, sagt die Bibel selbst. Darum durfte er den Tempel nicht bauen (1 Chr 22,8; siehe die Einleitung zu Kap. 7).
-- *Alte Textzeugen:* In der Qumran-Rolle 4Q51 und in der Septuaginta beginnt V. 39 gleich mit „ich schlug sie“, ohne „ich machte ein Ende mit ihnen“, *wa-achallem* (וָאֲכַלֵּם). So hat es auch der Psalm.
+- *Alte Textzeugen:* In der Qumran-Rolle 4Q51 und in der Septuaginta beginnt V. 39 gleich mit „ich schlug sie“ (θλάσω αὐτούς), ohne „ich machte ein Ende mit ihnen“, *wa-achallem* (וָאֲכַלֵּם). So hat es auch der Psalm.
 
 **40–41 „Du hast mich mit Kraft zum Kampf gegürtet, du beugst unter mich, die gegen mich aufstehen. Du hast mir den Nacken meiner Feinde gegeben, meine Hasser habe ich vernichtet.“**
 David wechselt ständig zwischen „ich“ und „du“. *Ich* jagte ihnen nach, aber *du* hast mich gegürtet.
@@ -318,7 +318,7 @@ Ein Satz zum Erschrecken: Auch die Feinde beten, und es bleibt still.
   - Ihr Ruf war nicht ehrlich: So Daʿat Mikra. Gott ist denen nahe, die ihn „in Wahrheit“ rufen (Ps 145,18).
   - Sie kämpften gegen den, den Gott erwählt hatte: So eine weitere Erklärung bei Daʿat Mikra.
 - *Hört man ein Wortspiel?* „Sie blicken umher“, *jischu* (יִשְׁעוּ), klingt wie „Helfer“, *moschia* (מֹשִׁיעַ; Daʿat Mikra). Sie halten nach einem Helfer Ausschau, und im Hebräischen klingt schon ihr Umherblicken nach Rettung. Die Rettung selbst kommt aber nicht.
-- *Was ist im Psalm anders?* Dort „schreien“ sie, *jeschawweu* (יְשַׁוְּעוּ, Ps 18,42). Auch die Septuaginta liest hier „sie werden rufen“.
+- *Was ist im Psalm anders?* Dort „schreien“ sie, *jeschawweu* (יְשַׁוְּעוּ, Ps 18,42). Auch die Septuaginta liest hier „sie werden rufen“ (βοήσονται).
 
 **43 „Ich zerrieb sie wie Staub der Erde, wie Straßenschlamm zerstampfte und zertrat ich sie.“**
 Das ist der härteste Vers des Liedes. Danach ist vom Kämpfen nicht mehr die Rede.
@@ -329,7 +329,7 @@ Das ist der härteste Vers des Liedes. Danach ist vom Kämpfen nicht mehr die Re
 Aus dem Gejagten wird ein Herrscher über viele Völker (Kap. 8 und 10).
 - *Wer stritt mit David?* *Riwe ammi* (hier *me-riwe ammi*, מֵרִיבֵי עַמִּי).
   - Leute aus dem eigenen Volk: So Ralbag, der Schaul, Nawal, Achitofel und Awschalom nennt. Ähnlich Raschi und Radak (bei Daʿat Mikra).
-  - Fremde Völker: So die erste Erklärung in Daʿat Mikra und Alter. Der Psalm sagt nur „Streitigkeiten eines Volkes“, *am* (עָם, Ps 18,44), die Septuaginta hat hier die Mehrzahl „Völker“. Auch der Rest des Verses spricht von Fremden.
+  - Fremde Völker: So die erste Erklärung in Daʿat Mikra und Alter. Der Psalm sagt nur „Streitigkeiten eines Volkes“, *am* (עָם, Ps 18,44), die Septuaginta hat hier die Mehrzahl „Völker“ (λαῶν). Auch der Rest des Verses spricht von Fremden.
   - Beides: Der Psalm lässt nach Daʿat Mikra beide Deutungen zu.
 - *Welches Volk kannte er nicht?* Weit entfernte Aramäer wie die Könige, die zuvor Hadadeser dienten (10,19; Daʿat Mikra).
 - *Warum „bewahrst“?* *Tischmereni* (תִּשְׁמְרֵנִי) sagt: Gott hielt David am Leben, damit er dieses Amt antreten konnte. Der Psalm hat schlichter „du setzt mich ein“, *tesimeni* (תְּשִׂימֵנִי; Daʿat Mikra).
@@ -367,7 +367,7 @@ David dankt nicht im stillen Kämmerlein. Alle sollen es hören.
 
 **51 „Ein Turm der Rettung ist er für seinen König, Treue erweist er seinem Gesalbten, David und seinen Nachkommen, für immer.“**
 Zum ersten Mal fallen die Worte „König“ und „David“. Der Blick geht über das eigene Leben hinaus.
-- *„Turm“ oder „er macht groß“?* Hier liest man *migdol* (מִגְדּוֹל), „ein Turm“. Geschrieben steht מגדיל, und so liest auch der Psalm: *magdil* (מַגְדִּיל), „er macht die Rettung groß“ (Ps 18,51). Ebenso übersetzt die Septuaginta. Der Turm hat aber etwas für sich: Das Lied begann mit Fels und Burg und endet mit einem Turm (Alter, Daʿat Mikra).
+- *„Turm“ oder „er macht groß“?* Hier liest man *migdol* (מִגְדּוֹל), „ein Turm“. Geschrieben steht מגדיל, und so liest auch der Psalm: *magdil* (מַגְדִּיל), „er macht die Rettung groß“ (Ps 18,51). Ebenso übersetzt die Septuaginta (μεγαλύνων). Der Turm hat aber etwas für sich: Das Lied begann mit Fels und Burg und endet mit einem Turm (Alter, Daʿat Mikra).
 - *Woher kennt man den Satz?* Aus dem Tischgebet. An Wochentagen sagt man *magdil* (מַגְדִּיל), am Schabbat *migdol* (מִגְדּוֹל).
   - Ein Versehen: So die berühmte Erklärung von Baruch Epstein (bei Bazak). Am Rand habe eine Abkürzung aus drei Buchstaben gestanden, Bet, Schin und Bet. Gemeint war *bi-Schmuel bet*, „in 2 Schmuel“, denn dort liest man *migdol*. Jemand habe sie als *be-Schabbat*, „am Schabbat“, missverstanden.
   - Kein Versehen: So Bazak. Schon David Abudarham im 14. Jh. kennt den Brauch und begründet ihn. Am Schabbat sei David gleichsam ein größerer König. Außerdem stehe *magdil* in den Psalmen, aus der Zeit, bevor er König war. Die Einteilung in zwei Bücher Schmuel kannte man damals in jüdischen Bibeln noch gar nicht.

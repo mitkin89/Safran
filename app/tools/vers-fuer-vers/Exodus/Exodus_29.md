@@ -140,7 +140,7 @@ Der Satz geht von der Vorschrift in eine Verheißung über. Das „Zelt der Bege
 
 **43 Dort begegnet Gott den Israeliten, und der Ort wird durch seine Herrlichkeit geheiligt.**
 Alter hört eine Spannung. Sieben Tage lang wurde gewaschen, gesalbt und gesprengt, als ließe sich Heiligkeit herstellen. Nun heißt es, dass der Ort erst heilig wird, weil Gott aus freiem Willen kommt. Auch Daʿat Mikra sagt: Mosche handelt, die Heiligkeit aber kommt von Gott.
-- *Was wird geheiligt?* Das hebräische Verb (וְנִקְדַּשׁ) nennt kein Subjekt. Cassuto, Raschbam (bei Propp) und Daʿat Mikra denken an das Zelt. Propp neigt zum Altar und sieht die Erfüllung in Lev 9,24, wo Feuer von Gott das erste Opfer Aharons verzehrt. Die Septuaginta und aramäische Übersetzungen beziehen es auf Gott selbst: „Ich werde geheiligt werden“ (bei Propp).
+- *Was wird geheiligt?* Das hebräische Verb (וְנִקְדַּשׁ) nennt kein Subjekt. Cassuto, Raschbam (bei Propp) und Daʿat Mikra denken an das Zelt. Propp neigt zum Altar und sieht die Erfüllung in Lev 9,24, wo Feuer von Gott das erste Opfer Aharons verzehrt. Die Septuaginta und aramäische Übersetzungen beziehen es auf Gott selbst: „Ich werde geheiligt werden“ (ἁγιασθήσομαι) (bei Propp).
 - *Ein Midrasch* (bei Daʿat Mikra) liest statt „durch meine Herrlichkeit“ (בִּכְבֹדִי) „durch meine Geehrten“ (בִּמְכֻבָּדַי). Er findet hier den Tod von Nadaw und Awihu am Tag der Einweihung angedeutet (Lev 10,3).
 
 **44 Gott selbst heiligt das Zelt, den Altar, Aharon und seine Söhne.**

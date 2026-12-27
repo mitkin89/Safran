@@ -32,7 +32,8 @@
 **Für Fortgeschrittene**
 
 - **Gott steht vor dem Verb:** Bei einem Wunsch käme sonst eher das Verb zuerst. Joüon vermutet, dass Ehrfurcht den Gottesnamen nach vorn rückt (S. 547).
-- **Übersetzungen:** Ein Wunsch, „er segne dich“: Mendelssohn, Goldschmidt, Buber-Rosenzweig. Eine Zusage, „er wird dich segnen“: Zunz-Bibel, Philippson, Hirsch. Die Verbform lässt beides zu.
+- **Übersetzungen:** Ein Wunsch, „er *segne* dich“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Eine Zusage, „er *wird* dich segnen“: Hirsch. Die Verbform lässt beides zu.
+- **Übersetzungen:** *El Schaddaj*: „Der Gewaltige“ (Buber-Rosenzweig), „der Allgenügende“ (Hirsch), „der Allmächtige“ (Wenham). Alter und Hamilton lassen den Namen unübersetzt stehen.
 - **Vom Wunsch zum Ergebnis:** Auf drei Wunschformen folgt „und du wirst“ (we-hajita, וְהָיִיתָ), ein Perfekt mit Waw.
 - **„Eine Schar von Völkern“** (kehal ammim, קְהַל עַמִּים): *Kahal* ist eine Versammlung, später die Gemeinde. Die Wendung kehrt in 48,4 wieder.
 
@@ -61,7 +62,6 @@ Schlagworte: Status constructus · Textvarianten
 **Für Fortgeschrittene**
 
 - **Wer ist „der Aramäer“?** (ha-arammi, הָאֲרַמִּי): Das Wort folgt auf „Betuel“, kann aber auch zu Lawan gehören. In 25,20 heißen beide so.
-- **Übersetzungen:** Betuel: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Lawan: Mendelssohn, Goldschmidt.
 - **„Die Mutter Jaakows und Esaws“:** Der Jüngere wird zuerst genannt.
 
 ## Genesis 28,6
@@ -102,12 +102,21 @@ Schlagworte: Infinitiv · Waw
 
 **Für Anfänger**
 
-- **„Machalat“** (מָחֲלַת): Eine Tochter Jischmaels, also eine Verwandte. In 36,3 heißt die Tochter Jischmaels, die Schwester Newajots, dagegen Basemat. Zwei alte Texte gleichen das an, aber in entgegengesetzter Richtung: Die Peschitta schreibt schon hier Basemat, der samaritanische Text schreibt auch in 36,3 Machalat.
+- **„Machalat“** (מָחֲלַת): Eine Tochter Jischmaels, also eine Verwandte. In 36,3 heißt die Tochter Jischmaels, die Schwester Newajots, dagegen Basemat. Siehe unten.
 
 **Für Fortgeschrittene**
 
 - **„*Zu* seinen Frauen hinzu“** (al naschaw, עַל־נָשָׁיו): *Al*, „auf“, zählt hier etwas dazu. Esaw trennt sich also nicht von den ersten Frauen.
 - **„Er ging, er nahm“:** Dieselben Verben wie in dem Auftrag an Jaakow in Vers 2, „geh“ und „nimm“.
+
+**Für Profis**
+
+- **Machalat oder Basemat?**
+  - *Lesarten:* Der hebräische Text hat hier Machalat (מחלת) und in 36,3 Basemat (בשמת). Die Peschitta schreibt schon hier „Basemat“. Der Samaritaner schreibt umgekehrt auch in 36,3 „Machalat“.
+  - *Wie kam es dazu?* Beide Male heißt sie Tochter Jischmaels und Schwester Newajots. Schreiber wollten den Widerspruch beseitigen. Sie taten es in entgegengesetzter Richtung.
+  - *Urteil:* Hamilton bleibt beim hebräischen Text. Er erwägt, dass „Basemat“, „Duft“, ein Beiname war. Auch Mathews rechnet damit, dass eine Frau zwei Namen haben konnte, hält die Frage aber für ungelöst.
+
+Schlagworte: Textvarianten
 
 ## Genesis 28,10
 
@@ -129,10 +138,10 @@ Schlagworte: Infinitiv · Waw
 **Für Fortgeschrittene**
 
 - **„*An einen* Ort“ oder „an *den* Ort“?** (ba-makom, בַּמָּקוֹם): Joüon übersetzt den Artikel hier mit „ein gewisser“ (S. 479). HALOT denkt an eine heilige Stätte. Raschi zur Stelle versteht den „Ort“ aus 22,4, den Berg Morija. **Davon hängt ab, ob Jaakow zufällig irgendwo ankommt.**
-- **Übersetzungen:** „Einen Ort“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Den Ort“: Hirsch. „Jenen Ort“: Buber-Rosenzweig.
+- **Übersetzungen:** „*Einen* Ort“: Alter, Wenham, Hamilton, NJPS. „*Den* Ort“: Hirsch. „*Jenen* Ort“: Buber-Rosenzweig. Hamilton hört im Artikel trotzdem einen Wink des Erzählers: Dieser Platz ist mehr als ein Schlafplatz.
 - **Ein Verb auch für „bitten“:** In Jeremia 7,16 meint es das Dringen im Gebet. Darauf stützt der Talmud (Berachot 26b), dass Jaakow das Abendgebet begründete.
-- **„Von den Steinen“** (me-awne, מֵאַבְנֵי): Einer oder mehrere? Das *min* lässt es offen. In Vers 18 ist es „der Stein“. Hirsch übersetzt offen „von den Steinen“, die anderen fünf sagen „einen“.
-- **„Zu seinen Häupten“** (meraaschotaw, מְרַאֲשֹׁתָיו): Von *rosch*, „Kopf“. Meist versteht man eine Unterlage für den Kopf. Raschi zur Stelle denkt an einen Schutz rings um den Kopf. Ähnlich übersetzt Hirsch: „stellte seine Kopfumgebung zurechte“.
+- **„Von den Steinen“** (me-awne, מֵאַבְנֵי): Einer oder mehrere? Das *min* lässt es offen. In Vers 18 ist es „der Stein“. „Einen“ sagen Buber-Rosenzweig, Alter und Hamilton. Hirsch übersetzt offen „von den Steinen“, Wenham sagt „einige“.
+- **„Zu seinen Häupten“** (meraaschotaw, מְרַאֲשֹׁתָיו): Von *rosch*, „Kopf“. Meist versteht man eine Unterlage für den Kopf. Raschi zur Stelle denkt an einen Schutz rings um den Kopf. Ähnlich übersetzt Hirsch: „stellte seine Kopfumgebung zurechte“. Auch Wenham denkt an Steine *rings um* den Kopf und verweist auf 1 Samuel 26,11 und 1 Könige 19,6. Dort meint dasselbe Wort, was *neben* dem Kopf liegt.
 
 Schlagworte: Leitwort · Artikel · Talmud
 
@@ -146,8 +155,9 @@ Schlagworte: Leitwort · Artikel · Talmud
 **Für Fortgeschrittene**
 
 - **„Und siehe“, dreimal in den Versen 12 und 13** (we-hinne, וְהִנֵּה): Es lässt mit den Augen des Träumenden sehen. Danach stehen Partizipien: „aufgestellt, reichend, hinaufsteigend, hinabsteigend“. Das Bild bewegt sich, aber nichts wird abgeschlossen (vgl. Merwe S. 417).
+- **Übersetzungen:** „*Leiter*“: Hirsch, Buber-Rosenzweig, Wenham. „*Treppe*“: Hamilton, NJPS. „*Rampe*“: Alter. Alter denkt an die Stufentürme in Babylonien, deren Spitze ebenfalls „zum Himmel“ reichen sollte.
 - **Erst hinauf, dann hinab** (olim we-jordim, עֹלִים וְיֹרְדִים): Von Engeln erwartet man die umgekehrte Folge. Raschi zur Stelle erklärt: Die Engel des Landes steigen hinauf, die Engel für die Fremde kommen herab. Raschbam (bei Daʿat Mikra) sieht darin nichts Besonderes: So sagt man eben.
-- **„An ihr“ oder „an ihm“?** (bo, בּוֹ): *Sullam* ist männlich. Darum kann *bo* die Leiter meinen oder Jaakow. Hirsch übersetzt „wider ihn“, die anderen fünf beziehen es auf die Leiter.
+- **„An ihr“ oder „an ihm“?** (bo, בּוֹ): *Sullam* ist männlich. Darum kann *bo* die Leiter meinen oder Jaakow. Hirsch übersetzt „wider ihn“, die übrigen beziehen es auf die Leiter.
 
 Schlagworte: Seltene Wörter · Partizip · Raschi
 
@@ -161,11 +171,18 @@ Schlagworte: Seltene Wörter · Partizip · Raschi
 **Für Fortgeschrittene**
 
 - **„Auf ihr“ oder „bei ihm“?** (alaw, עָלָיו): „Leiter“ und „Jaakow“ sind beide männlich. HALOT versteht „vor jemandem stehen“, wie in 18,2. Schon in Bereschit Rabba 69,3 stehen beide Deutungen. **Davon hängt ab, ob der EWIGE oben auf der Leiter steht oder unten bei Jaakow.**
-- **Übersetzungen:** Auf oder über der Leiter: Mendelssohn, Zunz-Bibel, Philippson, ebenso die Septuaginta. Bei Jaakow: Hirsch („bei ihm“), Goldschmidt („vor ihm“), Buber-Rosenzweig („über ihm“).
+- **Übersetzungen:** *Auf* der Leiter (ἐπ’ αὐτῆς): Septuaginta, Wenham, NIV. *Bei* Jaakow: Hirsch („bei ihm“), Hamilton („neben ihm“), NJPS, ähnlich Buber-Rosenzweig und Alter („über ihm“). Wenham: In Vers 12 meint „ihr“ zweimal die Leiter, also auch hier. Hamilton: Gott „spricht“ zu Jaakow und ruft nicht vom Himmel. Und Jaakow sagt in Vers 16, der EWIGE sei „an *diesem* Ort“.
 - **„Das Land, … dir gebe ich *es*“:** Das Land steht vorn und wird am Verb wieder aufgenommen (ettenenna, אֶתְּנֶנָּה; Joüon S. 552).
 - **„Auf dem du liegst“:** Wörtlich „welches du liegst auf ihm“ (Waltke S. 333, Merwe S. 304).
 
-Schlagworte: Übersetzungsfrage · Wortstellung
+**Für Profis**
+
+- **„Fürchte dich nicht“**
+  - *Lesarten:* Nach den Worten „der Gott Awrahams, deines Vaters, und der Gott Jizchaks“ hat die Septuaginta zusätzlich: „Fürchte dich nicht“ (μὴ φοβοῦ). Im Hebräischen wäre das אל תירא. Im hebräischen Text und beim Samaritaner fehlt es.
+  - *Wie kam es dazu?* In 26,24 stellt Gott sich Jizchak fast genauso vor, und dort folgt „fürchte dich nicht“. Die Worte sind wohl aus der einen Erscheinung in die andere gewandert.
+  - *Urteil:* Offen. Wenham vermerkt den Zusatz, nimmt ihn aber nicht in seine Übersetzung auf.
+
+Schlagworte: Übersetzungsfrage · Wortstellung · Textvarianten
 
 ## Genesis 28,14
 
@@ -177,7 +194,7 @@ Schlagworte: Übersetzungsfrage · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Sich segnen“ oder „gesegnet werden“** (we-niwrechu, וְנִבְרֲכוּ): Die Streitfrage aus 12,3. Hier kommt am Ende „und durch deinen Samen“ hinzu, wie nachgetragen.
-- **Übersetzungen:** „Sich segnen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Gesegnet werden“: Philippson, Hirsch.
+- **Übersetzungen:** „Sich segnen“: Buber-Rosenzweig. „Gesegnet *werden*“: Hirsch, Alter, Hamilton. „Segen *finden*“: Wenham.
 - **Vom Samen zum Du:** „Dein Same wird sein“, dann „*du* wirst dich ausbreiten“. Jaakow und seine Nachkommen gelten als eins.
 
 Schlagworte: Nifal · Richtungsendung
@@ -247,7 +264,7 @@ Schlagworte: Doppeltes Objekt · Talmud
 
 **Für Fortgeschrittene**
 
-- **„Dagegen aber“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“. Es stellt den alten Namen gegen den neuen (Waltke S. 673, Merwe S. 386). Die Septuaginta erkannte das seltene Wort nicht und las mit „Lus“ zusammen einen einzigen Stadtnamen: „Ulamlus“.
+- **„Dagegen aber“** (we-ulam, וְאוּלָם): Ein seltenes, starkes „aber“. Es stellt den alten Namen gegen den neuen (Waltke S. 673, Merwe S. 386). Die Septuaginta erkannte das seltene Wort nicht und las mit „Lus“ zusammen einen einzigen Stadtnamen: „Ulamlus“ (Οὐλαμλούς).
 - **„Ort“ und „Stadt“:** Jaakow benennt den *Ort*. Lus heißt die *Stadt*. Ob beides genau dasselbe ist, sagt der Satz nicht. HALOT nimmt an: Lus lag nahe bei Bet-El, und der Name des Heiligtums ging später auf die Siedlung über.
 - **Derselbe Satz über eine andere Stadt:** Die Masora zählt *la-rischona* zweimal (Berlin, Ms. or. quart. 9). Die zweite Stelle ist Richter 18,29, über Dan: „Lajisch aber war früher der Name der Stadt“. Auch dort steht *we-ulam*.
 
@@ -276,20 +293,27 @@ Schlagworte: Bedingungssatz · Gleiche Wurzel
 **Für Fortgeschrittene**
 
 - **Wo endet das „wenn“?** (we-haja, וְהָיָה): „*Dann* wird der EWIGE mein Gott sein“, so beginnt Waltke hier den Hauptsatz (S. 527). Raschi zieht den Satz noch zur Bedingung und lässt das Gelübde erst mit dem Stein in Vers 22 beginnen. Das Waw lässt beides zu. **Davon hängt ab, ob Jaakow seine Bindung an Gott an Bedingungen knüpft oder ob sie Teil seiner Bitte ist.**
-- **Übersetzungen:** Der Hauptsatz beginnt hier, „so soll …“: Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Noch Bedingung, „und der Ewige mir … beistehen wird“: Mendelssohn.
+- **Übersetzungen:** Der Hauptsatz beginnt *hier*, „so soll der EWIGE …“: Hirsch, Buber-Rosenzweig, Alter, Wenham, NJPS. *Noch Bedingung*, „und wenn der EWIGE mein Gott sein wird“: Hamilton, wie Raschi. Hamilton achtet auf die Verben: Bis hierher haben alle dieselbe Form, erst in Vers 22 wechselt sie. Auch passe es nicht, dass Jaakow sich seinen Gott auswählt.
 - **„Mir zum Gott“** (li lelohim, לִי לֵאלֹהִים): „Sein“ mit doppeltem *le-*: jemandem zu etwas werden. In 17,8 sagt Gott es selbst: „Ich werde ihnen zum Gott sein“.
 
-Schlagworte: Bedingungssatz · Waw · Raschi
+**Für Profis**
+
+- **„Ich kehre zurück“ oder „du bringst mich zurück“?**
+  - *Lesarten:* Der hebräische Text hat „und *ich kehre* in Frieden *zurück*“ (ושבתי). Die Septuaginta hat „und er *bringt mich* in Frieden zurück“ (ἀποστρέψῃ με μετὰ σωτηρίας). Dahinter könnte eine Form wie והשיבני stehen.
+  - *Wie kam es dazu?* In Vers 15 sagt Gott: „Ich *bringe dich* zurück“. Jaakows Gelübde nimmt diese Zusage auf. Leicht konnte man auch das Verb angleichen. Dann handelt in allen Bedingungen Gott.
+  - *Urteil:* Hamilton kennt die griechische Fassung und zählt nach ihr Gott fünfmal als Subjekt statt viermal. Er übersetzt aber wie Wenham den hebräischen Text.
+
+Schlagworte: Bedingungssatz · Waw · Raschi · Textvarianten
 
 ## Genesis 28,22
 
 **Für Anfänger**
 
-- **„Verzehnten, ja verzehnten“** (asser a'asserennu, עַשֵּׂר אֲעַשְּׂרֶנּוּ): Von „zehn“ (eser): den zehnten Teil geben. Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus“).
+- **„Verzehnten, ja verzehnten“** (asser a'asserennu, עַשֵּׂר אֲעַשְּׂרֶנּוּ): Von „zehn“ (eser): den zehnten Teil geben. Das doppelte Verb verstärkt (siehe Karte „Infinitivus absolutus: das doppelte Verb“).
 
 **Für Fortgeschrittene**
 
 - **„Stein“ weiblich, „wird sein“ männlich** (jihje, יִהְיֶה): Das Verb richtet sich nach dem folgenden „Haus“, nicht nach „Stein“ (Joüon S. 520).
-- **Vom Er zum Du:** In Vers 21 redete Jaakow *von* dem EWIGEN. Jetzt spricht er ihn an: „alles, was *du* mir gibst“, „*dir*“ (lach, לָךְ). *Lach* ist hier männlich, die Form steht am Satzende (siehe Karte „Pausa“).
+- **Vom Er zum Du:** In Vers 21 redete Jaakow *von* dem EWIGEN. Jetzt spricht er ihn an: „alles, was *du* mir gibst“, „*dir*“ (lach, לָךְ). *Lach* ist hier männlich, die Form steht am Satzende (siehe Karte „Pausa: der gedehnte Vokal am Einschnitt“).
 
 Schlagworte: Kongruenz · Infinitivus absolutus

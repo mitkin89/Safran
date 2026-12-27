@@ -45,7 +45,7 @@ b31a67a009	ethik
 c07d2cbec8	orient
 a59c366c77	hist
 1f8076058e	arch
-617d53dcec	kult
+b816f10a27	kult
 498d04a0f1	ethik,kult,frage
 b876e6fb87	ethik
 17cd8de26d	midrasch
@@ -94,9 +94,9 @@ c0cc0df272
 c73451e7cb	
 2a43f7359c	ethik
 e5d4f2bcee	hist
-0757fdb35f	text
+0b5a140cac	text
 a40e11dc7c	
-5a7bf8b0d6	sprache
+d88d3add24	sprache
 9d98ee2fc9	aufbau
 c53206dc87	aufbau,ethik
 b50d26250b	hist
@@ -171,7 +171,7 @@ f4e15ff4a1
 1254230d23	aufbau,ort
 eeabadc0e0	
 7d3761d291	ort,krieg
-0de9e27db9	ort
+cffddb39de	ort
 53dd02d14c	sprache
 ed754a4b21	
 3119eba61e	
@@ -231,7 +231,7 @@ ad912ea1cb	tradition
 425ed1fa30	aufbau
 aa5cd96fa9	aufbau,sprache
 24a622b603	
-5f51b2becf	text
+9ba9b44dde	text
 991b7dd41a	sprache
 ed56112831	aufbau
 da107e4a4c	aufbau
@@ -255,7 +255,7 @@ a43165fec7	ethik
 e1ba60a5ae	
 53538f145c	ethik
 80b038c144	ethik
-c00dcff279	text
+f2656fe0d5	text
 6541370ab2	
 62ebbb50b5	halacha,midrasch
 0a937125b0	

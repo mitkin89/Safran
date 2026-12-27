@@ -56,7 +56,7 @@ Gemeint sind die Anführer über Tausend, Hundert, Fünfzig und Zehn, die Mosche
   - Er führt die Frau in seine Familie ein: So Ibn Esra. Milgrom hält diese Erklärung für die einfachste und denkt an eine Eheschließung.
   - Er will prahlen: So Luzzatto. Alle sollen sehen, dass er die Tochter eines Fürsten gewonnen hat. Danach geht er mit ihr zurück in ihr Zelt.
   - Er bringt sie zum Umgang mit ihr: So Raschbam, der das Verb (וַיַּקְרֵב) wie in Lev 18,6 versteht.
-  - Er will andere mitziehen: So die Septuaginta (bei Milgrom), die übersetzt, er habe seinen Bruder zu der Midianiterin geführt.
+  - Er will andere mitziehen: So die Septuaginta (bei Milgrom), die übersetzt, er habe seinen Bruder (τὸν ἀδελφὸν αὐτοῦ) zu der Midianiterin geführt.
   - Er will die Plage durch einen Ritus beenden: Auch das erwähnt Milgrom als Erklärung.
 - *Was sagen die Weisen?* Nach dem Talmud (Sanhedrin 82) kamen die Männer Schimons zu ihrem Fürsten: Uns droht der Tod, und du schweigst? (bei Ramban). Darauf trat er vor Mosche und fragte, ob ihm diese Frau erlaubt sei. Wenn nicht, wer habe Mosche dann die Tochter Jitros erlaubt? (bei Milgrom). Auch Alter bemerkt, dass Mosche selbst mit der Tochter eines midianitischen Priesters verheiratet ist. Dieser Priester aber hatte ihn nicht zu Baal geführt, sondern den Ewigen gepriesen.
 - *Warum tut Mosche nichts?* Der Text deutet für Milgrom leise Kritik an, denn Mosche ist Zeuge und müsste handeln. Josephus (bei Milgrom) entschuldigt ihn: Er wollte den Vorfall nicht durch einen Streit noch größer machen. Nach dem Midrasch war ihm die Vorschrift entfallen (bei Daʿat Mikra im Raschikommentar). Der Netziv sagt schlicht, dass er in diesem Augenblick keinen Weg fand.

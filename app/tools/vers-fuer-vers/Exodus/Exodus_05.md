@@ -51,7 +51,7 @@ Auf die Bitte geht er gar nicht ein (Cassuto). Schon die Aussicht auf ein Fest, 
 
 **6 Noch am selben Tag gibt der Pharao den Antreibern und den Aufsehern des Volkes einen Befehl.**
 Die Eile soll allen zeigen, dass Mosche und Aharon an der neuen Not schuld sind (Cassuto, Propp). Die Antreiber sind Ägypter, die Aufseher Israeliten, die für die Leistung ihrer Brüder haften (Daʿat Mikra, Cassuto, Alter, Luzzatto mit Raschi, Sarna).
-- *Zum Hintergrund:* Diese zwei Stufen sind in ägyptischen Quellen gut belegt: oben die ägyptischen Aufsichtsbeamten, darunter Vorarbeiter aus der eigenen Gruppe (Kitchen). Das Wort für „Aufseher“, *schoter* (שֹׁטֵר), kommt von einer Wurzel für „schreiben“, und die Septuaginta übersetzt „Schreiber“. Dazu passt, dass solche Vorarbeiter genau Buch führten. Einige ihrer Listen sind erhalten, manche aus der Zeit Ramses’ II. (Sarna).
+- *Zum Hintergrund:* Diese zwei Stufen sind in ägyptischen Quellen gut belegt: oben die ägyptischen Aufsichtsbeamten, darunter Vorarbeiter aus der eigenen Gruppe (Kitchen). Das Wort für „Aufseher“, *schoter* (שֹׁטֵר), kommt von einer Wurzel für „schreiben“, und die Septuaginta übersetzt „Schreiber“ (γραμματεῦσιν). Dazu passt, dass solche Vorarbeiter genau Buch führten. Einige ihrer Listen sind erhalten, manche aus der Zeit Ramses’ II. (Sarna).
 
 **7 Das Volk bekommt kein Stroh mehr für die Ziegel, es muss sich selbst Stoppeln suchen.**
 Ziegel wurden aus Nilschlamm geformt und in der Sonne getrocknet. Das gehackte Stroh diente nicht als Brennstoff, sondern wurde in den Lehm gemischt (Hoffmann) und gab ihm Halt (Cassuto, Daʿat Mikra, Luzzatto). Bisher kam es aus den Vorräten des Königs (Daʿat Mikra).
@@ -92,7 +92,7 @@ In Ägypten durfte sich offenbar jeder mit einer Klage an den König wenden (Da�
   - Die Schuld liegt bei den Ägyptern: So Alter, ähnlich Propp. Auch nach Luzzatto tun die Ägypter Unrecht, wenn sie die Aufseher schlagen und von den Arbeitern Unmögliches verlangen.
   - Eigentlich „du sündigst“: Aus Höflichkeit schieben sie es auf das Volk. So Ibn Esra (bei Luzzatto und Hoffmann) und Cassuto.
   - Dein Volk, die Israeliten, wird schuldig: So Hoffmann. Man zwingt sie, einen unerfüllbaren Befehl zu brechen, und wer das einmal tut, wird leicht auch Schlimmeres wagen. Ähnlich Daʿat Mikra: Sie bleiben die geforderte Menge schuldig, weil sie nicht anders können.
-  - „Du versündigst dich an deinem Volk“: So lesen Septuaginta und die syrische Übersetzung. Ob mit dem Volk Ägypter oder Israeliten gemeint sind, bleibt auch dort unklar (Sarna).
+  - „Du versündigst dich an deinem Volk“ (ἀδικήσεις οὖν τὸν λαόν σου): So lesen Septuaginta und die syrische Übersetzung. Ob mit dem Volk Ägypter oder Israeliten gemeint sind, bleibt auch dort unklar (Sarna).
 
 **17–18 Der Pharao bleibt hart: „Faul seid ihr, faul! Geht, arbeitet!“**
 Er sagt nur noch schärfer, was er schon in V. 8 behauptet hat. „Geben“ (יִנָּתֵן, תִּתֵּנּוּ) ist hier das Leitwort: Der König gibt nichts, die Sklaven aber sollen geben (Alter, Cassuto). „Stroh“ und „Menge“, *teven* (תֶּבֶן) und *tochen* (תֹּכֶן), klingen im Hebräischen ähnlich (Daʿat Mikra, Propp).

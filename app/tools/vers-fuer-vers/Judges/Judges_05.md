@@ -43,7 +43,7 @@ Für Daʿat Mikra steht hier schon das ganze Lied in drei Schritten: erst die No
   - Die Ordnung: So Daʿat Mikra, ähnlich Alter und Shulman. Es gab keine Sicherheit mehr, Banden plünderten das Land.
   - Die Vergeltung: So Radak (bei Olam ha-Tanach). Er vergleicht ein aramäisches Wort für „Strafe“. Dann beginnt das Lied mit der Abrechnung mit dem Feind.
   - Die Haare: So Smith/Bloch-Smith. Dasselbe Wort bezeichnet das lange, ungeschnittene Haar des Nasiräers, der sich Gott für eine Zeit geweiht hat, *pera* (פֶּרַע, Num 6,5). Vielleicht ließen Krieger ihr Haar wachsen, solange der Feldzug dauerte. Sasson führt an, dass diese Deutung auch als bloße Mode kritisiert wurde.
-  - Die Führung: So ein Teil der Septuaginta-Handschriften, und zögernd auch Sasson. Dann heißt es: „weil Führer in Israel vorangingen“.
+  - Die Führung: So ein Teil der Septuaginta-Handschriften, und zögernd auch Sasson. Dann heißt es: „weil Führer (ἀρχηγούς) in Israel vorangingen“.
   - Die Lähmung: So Ralbag. Israel war wie außer Kraft gesetzt. Umso erstaunlicher, dass sich trotzdem Freiwillige gegen Sisera meldeten.
 - *Wer stellte sich freiwillig?* *Hitnaddew* (הִתְנַדֵּב) bedeutet „sich von selbst anbieten“, ähnlich wie bei einer freiwilligen Gabe. Das Wort hängt mit *nadiw* (נָדִיב), „vornehm, edel“, zusammen. Alter stellt sich vor, dass die Angesehenen sich zuerst in den Kampf warfen und die anderen mitzogen.
 
@@ -69,7 +69,7 @@ Gott kommt seinem Volk zu Hilfe, und die ganze Natur gerät in Bewegung. Himmel 
   - Der Streit der Berge: Tabor und Karmel wollten beide, dass die Tora auf ihnen gegeben wird. Gott lehnte ab, weil man auf ihren Höhen Götzen verehrt hatte. Er wählte den Sinai, auf dem das nie geschehen war (Bereschit Rabba 99,1; bei Shulman). Im Targum steht der Streit sogar in unserem Vers. Dort streitet auch der Hermon mit, und Gott wählt den kleinsten Berg.
   - Der späte Lohn: Shulman fällt auf, dass Gott sich auf den abgewiesenen Bergen später doch zeigte, auf dem Tabor bei Dewora und auf dem Karmel bei Elijahu (1 Kön 18). Ein Midrasch, den Raschi zu V. 3 anführt, sagt es so: Am Sinai sprach Gott einmal „Ich“, *anochi* (אָנֹכִי, Ex 20,2). Der Tabor bekam es zum Ausgleich doppelt, denn Dewora singt zweimal „ich“, *anochi* (אָנֹכִי).
 - *Redet sie schon vom Wetter am Tag der Schlacht?* „Troffen“, *natafu* (נָטָפוּ, נָטְפוּ), und „zerflossen“, *naselu* (נָזְלוּ), sind Wörter für Wasser. Daʿat Mikra hört darin einen Hinweis auf das Unwetter, das den Krieg entschied (V. 20–21). Shulman malt es sich aus: Mitten im Sommer ziehen Wolken auf, und das Wasser läuft in Bächen von den Hängen, so dass es aussieht, als flössen die Berge selbst.
-- *Eine andere Lesart:* Die Septuaginta und das Targum haben statt „zerflossen“ (נָזְלוּ) „sie wankten“. Das passt gut zur bebenden Erde. Sasson bleibt beim hebräischen Text: Gerade dass Festes flüssig wird, zeigt, wie alles auf dem Kopf steht.
+- *Eine andere Lesart:* Die Septuaginta und das Targum haben statt „zerflossen“ (נָזְלוּ) „sie wankten“ (ἐσαλεύθησαν). Das passt gut zur bebenden Erde. Sasson bleibt beim hebräischen Text: Gerade dass Festes flüssig wird, zeigt, wie alles auf dem Kopf steht.
 - *Wo kommen dieselben Worte noch vor?* Fast gleich in Ps 68,8–9, nur steht dort „vor deinem Volk“ statt „von Seïr“, und die Wüste statt Edom. Shulman nimmt an, dass David das Deworalied anführt. Sasson lässt offen, wer von wem lernte. Vielleicht griffen beide auf bekannte Verse zurück. Auch Micha beginnt mit einem Gott, unter dem die Berge schmelzen (Mi 1,3–4; Shulman).
 
 **6 „In den Tagen Schamgars, des Sohnes Anats, in den Tagen Jaels ruhten die Wege. Wer unterwegs war, ging auf gewundenen Pfaden.“**
@@ -87,8 +87,8 @@ Auch das Leben auf dem Land kam zum Stillstand. Dann steht im Lied zum ersten Ma
 - *Was ist „perason“ (פְרָזוֹן)?* Das Wort steht nur hier und in V. 11.
   - Dörfer ohne Mauer: So Daʿat Mikra, Alter, Olam ha-Tanach und Ralbag. Jecheskel beschreibt ein solches Land: Alle wohnen ohne Mauer, Riegel und Tore, *perasot* (פְּרָזוֹת, Ez 38,11). In Kriegszeiten war das zu gefährlich. Die Bauern gaben ihre Dörfer auf und flohen in befestigte Städte.
   - Das offene Leben: So Shulman. Man konnte nicht mehr frei umhergehen, handeln und die Tür unverschlossen lassen.
-  - Die Männer, die das Dorf verteidigen: So Smith/Bloch-Smith. Sie waren dem Feind nicht gewachsen und gaben auf. Ein Teil der Septuaginta übersetzt „Mächtige“.
-- *„Bis ich aufstand“ oder „bis du aufstandest“?* *Schakkamti* (שַׁקַּמְתִּי) sieht aus wie „dass ich aufstand“, und so verstehen es Daʿat Mikra, Olam ha-Tanach, Ralbag und Shulman. Alter und Smith/Bloch-Smith halten die Endung für eine alte Form der Anrede an eine Frau: „bis du aufstandest“. Die Septuaginta hat „bis sie aufstand“. Sasson lässt Dewora selbst sprechen, will die Frage aber nicht für entschieden erklären. An ihr hängt viel, wie der nächste Punkt zeigt.
+  - Die Männer, die das Dorf verteidigen: So Smith/Bloch-Smith. Sie waren dem Feind nicht gewachsen und gaben auf. Ein Teil der Septuaginta übersetzt „Mächtige“ (δυνατοί).
+- *„Bis ich aufstand“ oder „bis du aufstandest“?* *Schakkamti* (שַׁקַּמְתִּי) sieht aus wie „dass ich aufstand“, und so verstehen es Daʿat Mikra, Olam ha-Tanach, Ralbag und Shulman. Alter und Smith/Bloch-Smith halten die Endung für eine alte Form der Anrede an eine Frau: „bis du aufstandest“. Die Septuaginta hat „bis sie aufstand“ (ἕως οὗ ἐξανέστη). Sasson lässt Dewora selbst sprechen, will die Frage aber nicht für entschieden erklären. An ihr hängt viel, wie der nächste Punkt zeigt.
 - *Lobt Dewora hier sich selbst?*
   - Ja, und das hatte Folgen: So liest es der Talmud (Pessachim 66b, bei Shulman). Einem Propheten, der sich rühmt, wird die Prophetie genommen. Darum muss Dewora in V. 12 rufen: „Wach auf, wach auf!“ Ihr war das Lied entglitten.
   - Nein, sie übernimmt Verantwortung: So widerspricht Sasson dem Talmud ausdrücklich. So handelt jede Mutter.
@@ -104,7 +104,7 @@ Das Lied fragt, wie es so weit kommen konnte.
 - *Wer wählt hier wen?* *Jiwchar elohim chadaschim* (יִבְחַר אֱלֹהִים חֲדָשִׁים) lässt sich auf zwei Arten lesen.
   - Israel wählt neue Götter: So Daʿat Mikra, Alter, Shulman und nach Olam ha-Tanach die meisten Ausleger. Mosches Lied nennt fremde Götter genauso „neue“, *chadaschim* (חֲדָשִׁים, Dtn 32,17). Das Lied sagt dann in sechs Wörtern, was das Buch Schoftim immer wieder erzählt: Erst kommt der Abfall, dann der Feind (2,11–14).
   - Gott wählt Neues: Sasson und Smith/Bloch-Smith denken vorsichtig an neue Anführer, also Dewora und Barak. Ralbag nennt beide Lesarten. Nach der zweiten wählte Gott einen neuen Weg zu retten: Er lockte den Feind bis vor Israels Tore, damit er dort falle.
-- *Was heißt „lachem schearim“ (לָחֶם שְׁעָרִים)?* *Lachem* (לָחֶם) hängt mit *milchama* (מִלְחָמָה), „Krieg“, zusammen: Der Krieg kam bis an die Stadttore. Banden warteten auf jeden, der hinausging, und jagten die Flüchtenden bis ans Tor (Daʿat Mikra). Das Wort sieht fast aus wie *lechem* (לֶחֶם), „Brot“. Ein Teil der Septuaginta las tatsächlich „Gerstenbrot“ (Sasson).
+- *Was heißt „lachem schearim“ (לָחֶם שְׁעָרִים)?* *Lachem* (לָחֶם) hängt mit *milchama* (מִלְחָמָה), „Krieg“, zusammen: Der Krieg kam bis an die Stadttore. Banden warteten auf jeden, der hinausging, und jagten die Flüchtenden bis ans Tor (Daʿat Mikra). Das Wort sieht fast aus wie *lechem* (לֶחֶם), „Brot“. Ein Teil der Septuaginta las tatsächlich „Gerstenbrot“ (ἄρτον κρίθινον) (Sasson).
 - *Warum gab es keine Waffen?* „Schild“, *magen* (מָגֵן), und „Speer“, *romach* (רֹמַח), stehen für Schutz und Angriff im Nahkampf (Daʿat Mikra). Die Frage bedeutet: Man sah weder das eine noch das andere.
   - Israel besaß kaum welche: So Olam ha-Tanach und Ralbag. Auch zur Zeit Schauls fehlten den Israeliten Waffen (1 Sam 13,19–22).
   - Es gab kein Heer, das sie trug: So Daʿat Mikra. Schild und Speer braucht, wer dem Feind im offenen Feld entgegentritt. Dazu fehlte Israel die Kraft. Man wehrte sich nur noch hinter den Stadtmauern.
@@ -128,7 +128,7 @@ Auf denselben Straßen, die leer waren (V. 6), sind wieder Menschen unterwegs. S
 - *Was ist an einer Eselin vornehm?* Pferde zogen in jener Zeit vor allem Streitwagen. Wer etwas galt, ritt auf einem Esel oder Maultier (vgl. 10,4; 12,14). In Briefen aus Mari in Syrien (18. Jh. v.) ist „Eselreiter“ ein Titel für hohe Herren (Sasson, Smith/Bloch-Smith). *Zechorot* (צְחֹרוֹת) heißt meist „weiß“. Helle Tiere waren selten und teuer (Olam ha-Tanach). Smith/Bloch-Smith denken an Gelbbraun oder Rötlich, Sasson an glänzendes Fell.
 - *Worauf sitzen sie?* *Middin* (מִדִּין) ist ein rätselhaftes Wort.
   - Auf Kleidern oder Decken: So Daʿat Mikra, Alter, Olam ha-Tanach und Smith/Bloch-Smith, nach dem Wort für „sein Gewand“, *middo* (מִדּוֹ, Lev 6,3). Zeltbewohner zogen den weiten Mantel aus und setzten sich darauf. Oder es waren Teppiche und Satteldecken. Die Endung *-in* statt *-im* klingt aramäisch.
-  - Zu Gericht: So ein Teil der Septuaginta, nach *din* (דִּין), „Recht“. Dann wären Richter gemeint.
+  - Zu Gericht (ἐπὶ κριτηρίου): So ein Teil der Septuaginta, nach *din* (דִּין), „Recht“. Dann wären Richter gemeint.
 
 **11 „Vom Ruf derer, die sich zwischen den Tränken verteilen: Dort sollen sie die gerechten Taten des Ewigen besingen, seine Taten für die offenen Dörfer in Israel. Da zog das Volk des Ewigen hinab zu den Toren.“**
 Am Wasser trifft man sich, dort macht jede Neuigkeit die Runde. So begegneten sich am Brunnen Riwka und Awrahams Knecht, Jaakow und Rachel, Mosche und die Töchter Jitros (Olam ha-Tanach).
@@ -161,7 +161,7 @@ Wenige sind übrig, und doch kommen sie. Und vor ihnen geht Gott.
   - Herrschen: So Ralbag, Sasson, Shulman und Smith/Bloch-Smith, von *rada* (רָדָה). Dann heißt es: Ein kleiner Rest besiegte die Mächtigen. Shulman hört ein Wortspiel: Erst zog man *hinab*, dann hatte man die *Oberhand*.
 - *Wer ist der „Rest“, und wer sind die „Edlen“?* *Sarid* (שָׂרִיד) ist einer, der übrig bleibt oder entkommt.
   - Beide gehören zu Israel: So Daʿat Mikra. Nach zwanzig Jahren Unterdrückung waren von den führenden Männern nur noch wenige da.
-  - Israel gegen Kanaan: So versteht es die Septuaginta (bei Olam ha-Tanach). Die Übriggebliebenen stiegen hinab zu den Mächtigen, *addirim* (אַדִּירִים), also gegen sie.
+  - Israel gegen Kanaan: So versteht es die Septuaginta (bei Olam ha-Tanach). Die Übriggebliebenen (κατάλειμμα) stiegen hinab zu den Mächtigen (τοῖς ἰσχυροῖς), *addirim* (אַדִּירִים), also gegen sie.
 - *Gott unter den Helden:* „Er zog für mich hinab“, *jerad li* (יְרַד־לִי). Daʿat Mikra erinnert an Deworas Worte: „Ist nicht der Ewige vor dir ausgezogen?“ (4,14). Der eigentliche Kämpfer ist Gott, die anderen gehen mit (Olam ha-Tanach).
 
 **14 „Aus Efrajim kamen sie, deren Wurzel in Amalek ist, dir folgte Binjamin mit deinen Scharen. Aus Machir zogen Führer hinab und aus Sewulun, die den Stab des Schreibers führen.“**
@@ -169,7 +169,7 @@ Wie bei einer Parade ziehen die Stämme vorbei, die gekommen sind.
 - *Was heißt „ihre Wurzel in Amalek“?* *Schorscham ba-Amalek* (שָׁרְשָׁם בַּעֲמָלֵק) klingt anstößig, denn Amalek ist Israels Erzfeind.
   - Eine Gegend: So Daʿat Mikra, ähnlich neuere Forscher bei Olam ha-Tanach. Im Bergland Efrajim gab es einen „Berg des Amalekiters“, *har ha-Amaleki* (הַר הָעֲמָלֵקִי, 12,15). Dort, südwestlich vom Garizim, hatte der Stamm damals seinen Mittelpunkt.
   - Ein Sieg: So das Targum, Ralbag und Shulman mit Josef Kara. Aus Efrajim stammte Jehoschua, der als Erster gegen Amalek kämpfte (Ex 17,13). Aus Binjamin wird Schaul kommen, der den Kampf fortsetzt (1 Sam 15).
-  - Eine Ebene: Ein Teil der Septuaginta las „im Tal“, *ba-emek* (בָּעֵמֶק). Die beiden Wörter unterscheiden sich im Hebräischen nur um einen Buchstaben.
+  - Eine Ebene: Ein Teil der Septuaginta las „im Tal“ (ἐν κοιλάδι), *ba-emek* (בָּעֵמֶק). Die beiden Wörter unterscheiden sich im Hebräischen nur um einen Buchstaben.
 - *„Hinter dir, Binjamin“: Wer geht hinter wem?* *Acharecha Winjamin* (אַחֲרֶיךָ בִנְיָמִין).
   - Binjamin folgt Efrajim: So Daʿat Mikra. Dewora sieht Efrajims Truppen von Süden kommen und dahinter ihre Nachbarn.
   - Die anderen folgen Binjamin: Das deutet Alter an. Der Stamm war für seine Krieger bekannt und führte die anderen vielleicht an. Bei Hoschea stehen dieselben Worte neben einem Alarmsignal (Hos 5,8). Vielleicht war es ein bekannter Kampfruf (bei Smith/Bloch-Smith).
@@ -199,7 +199,7 @@ Reuwen bekommt mehr Zeilen als jeder andere Stamm, der fehlte. Er war Jaakows Er
 - *Was sind die „Gruppen Reuwens“?* *Bi-flaggot* (בִּפְלַגּוֹת), „in den Gruppen“, hängt mit „teilen“ zusammen.
   - Die Sippen des Stammes: So Daʿat Mikra. Sie zogen mit ihren Herden weit in die syrische Wüste (1 Chr 5,9). Vielleicht klingt auch mit, dass der Stamm sich von den anderen *getrennt* hatte.
   - Wasserläufe: So übersetzt Shulman. Dasselbe Wort steht in Ijob 20,17 für Bäche.
-- *Was sind die „mischpetajim“ (הַמִּשְׁפְּתַיִם)?* Meist denkt man an Pferche für das Vieh (Daʿat Mikra, Alter). Ein Teil der Septuaginta versteht die beiden Lasten auf dem Rücken eines Esels. In Jaakows Segen liegt Jissachar an einem solchen Ort, „ein knochiger Esel“ (Gen 49,14). Dort klingt es gemütlich, hier wie ein Vorwurf.
+- *Was sind die „mischpetajim“ (הַמִּשְׁפְּתַיִם)?* Meist denkt man an Pferche für das Vieh (Daʿat Mikra, Alter). Ein Teil der Septuaginta versteht die beiden Lasten (διγομίας) auf dem Rücken eines Esels. In Jaakows Segen liegt Jissachar an einem solchen Ort, „ein knochiger Esel“ (Gen 49,14). Dort klingt es gemütlich, hier wie ein Vorwurf.
 - *Wer pfeift da?* „Pfeifen bei den Herden“, *scherikot adarim* (שְׁרִקוֹת עֲדָרִים).
   - Hirten, die ihre Tiere rufen: So Daʿat Mikra. Bei den anderen Stämmen blies man zum Kampf. Im Hebräischen häufen sich in dieser Zeile die Laute s und sch, so dass man das Pfeifen fast hört (Daʿat Mikra, Olam ha-Tanach).
   - Der Feind: So Ralbag. Reuwen hörte, wie die Feinde sich über Israels Herden hermachten, und rührte sich nicht.
@@ -367,7 +367,7 @@ So erklären sie sich die Verspätung: Die Sieger haben noch so viel aufzuteilen
 - *Handeln und Warten:* In Jaels Zelt folgte ein Verb auf das andere. Hier gibt es fast nur Hauptwörter. Dort handelt eine Frau, hier zählen Frauen auf, was sie gern hätten (Daʿat Mikra).
 - *Wessen Hälse sind gemeint?* „Für die Hälse der Beute“, *le-zawrei schalal* (לְצַוְּארֵי שָׁלָל), ist schwer zu verstehen.
   - Die gefangenen Mädchen: So Daʿat Mikra, Olam ha-Tanach und Hattin. Sie werden mit den geraubten Tüchern behängt.
-  - Sisera: So die Septuaginta, „für seinen Hals“.
+  - Sisera: So die Septuaginta, „für seinen Hals“ (τῷ τραχήλῳ αὐτοῦ).
   - Die Plünderer: So Smith/Bloch-Smith. Das Wort „Beute“ stünde dann für die, die Beute machen.
 - *Freut sich das Lied über Siseras Tod?* Hattin findet, es weide sich nirgends am Untergang der Feinde. Anders als viele Siegeslieder macht es den Gegner nicht zum Ungeheuer. Olam ha-Tanach hört in V. 28–30 dagegen deutlichen Spott.
 

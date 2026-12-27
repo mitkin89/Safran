@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Dass er mir Priester sei“** (le-chahano li, לְכַהֲנוֹ לִי): Infinitiv Piel von *kohen*, „Priester“, mit der Endung -o. Die Form steht nur in diesem Kapitel, in den Versen 1, 3 und 4. Ist -o das Subjekt, heißt es „damit *er* Priester ist“. Ist es das Objekt, heißt es „um *ihn* zum Priester zu machen“. Für das erste spricht: Das Verb bedeutet sonst „als Priester dienen“ (so auch HALOT). Luzzatto hält die Endung für eine bloße Nebenform wie im Aramäischen. Der samaritanische Text hat keine Endung.
-- **Übersetzungen:** Zum Priester *weihen*: Mendelssohn, Zunz-Bibel, Goldschmidt. Priester *sein*, als Priester dienen: Philippson, Hirsch, Buber-Rosenzweig, ähnlich Targum Onkelos.
+- **Übersetzungen:** Als Priester *dienen*: Hirsch, Buber-Rosenzweig, Propp, die NJPS, ähnlich Targum Onkelos. Alter übersetzt hier ebenso, in Vers 4 aber: „um ihn zum Priester *zu machen*“. Er hält wegen der Endung in diesem Kapitel beides für möglich.
 
 Schlagworte: Übersetzungsfrage · Namen
 
@@ -33,11 +33,18 @@ Schlagworte: Übersetzungsfrage · Namen
 
 **Für Fortgeschrittene**
 
-- **„Den ich gefüllt habe“** (milletiw, מִלֵּאתִיו): Piel von „voll sein“ (מלא) mit der Endung „ihn“. Zwei Objekte stehen ohne „mit“ nebeneinander: „*ihn* gefüllt *Geist* der Weisheit“. Merkwürdig ist die Einzahl, denn vorher stehen „alle Weisen“. Entweder ist jeder Einzelne gemeint, oder „ihn“ meint das Herz. Das Wort *lew* ist männlich, beides passt also. Der samaritanische Text glättet und setzt schon vorher die Einzahl: „jeden, der weisen Herzens ist“. **Davon hängt ab, ob Gott den Menschen füllt oder sein Herz.**
-- **Übersetzungen:** *Jeden*, den ich erfüllt habe: Mendelssohn, Zunz-Bibel, Buber-Rosenzweig („wen“). Alle zusammen, „die“: Philippson, Goldschmidt. Ihr *Herz*: Hirsch.
+- **„Den ich gefüllt habe“** (milletiw, מִלֵּאתִיו): Piel von „voll sein“ (מלא) mit der Endung „ihn“. Zwei Objekte stehen ohne „mit“ nebeneinander: „*ihn* gefüllt *Geist* der Weisheit“. Merkwürdig ist die Einzahl, denn vorher stehen „alle Weisen“. Entweder ist jeder Einzelne gemeint, oder „ihn“ meint das Herz. Das Wort *lew* ist männlich, beides passt also. Der samaritanische Text hat schon vorher die Einzahl (siehe unten). **Davon hängt ab, ob Gott den Menschen füllt oder sein Herz.**
+- **Übersetzungen:** *Jeden*, den ich erfüllt habe: Buber-Rosenzweig („wen“), Alter. Alle zusammen, „die“: Propp, NJPS. Ihr *Herz*: Hirsch. Den „Geist der Weisheit“ gibt die NJPS nüchtern wieder: „die Gabe des Könnens“.
 - **Zwei Infinitive, ein Ziel:** Die Kleider „heiligen“ Aharon, damit er Priester sei. Raschi zur Stelle erklärt: Man führt ihn *durch die Kleider* in das Priestertum ein. Er fügt hinzu, dass „Priestertum“ sprachlich „Dienst“ bedeutet.
 
-Schlagworte: Übersetzungsfrage · Wortwahl
+**Für Profis**
+
+- **„Alle Weisen“ oder „jeder Weise“?**
+  - *Lesarten:* Der hebräische Text hat die Mehrzahl, „alle, die weisen Herzens sind“ (כל חכמי לב). So auch die Septuaginta (πᾶσι τοῖς σοφοῖς). Der Samaritaner hat die Einzahl, „jeder, der weisen Herzens ist“ (כל חכם לב).
+  - *Wie kam es dazu?* Im Vers treffen Einzahl („ihn habe ich erfüllt“) und Mehrzahl („sie sollen machen“) aufeinander. Entweder hat der Samaritaner den Anfang an „ihn“ angepasst, oder der hebräische Text hat ihn an „sie“ angepasst.
+  - *Urteil:* Offen. Propp nennt beide Wege, übersetzt aber die Mehrzahl.
+
+Schlagworte: Übersetzungsfrage · Wortwahl · Textvarianten
 
 ## Exodus 28,4
 
@@ -47,8 +54,8 @@ Schlagworte: Übersetzungsfrage · Wortwahl
 
 **Für Fortgeschrittene**
 
-- **„Leibrock mit Muster“** (ketonet taschbez, כְתֹנֶת תַּשְׁבֵּץ): *Taschbez* steht nur hier im Tanach. In Vers 39 folgt das Verb dazu. HALOT hält den genauen Sinn für unsicher und nennt zwei Möglichkeiten: ein Rock mit besonderem Rand, so die Septuaginta, oder ein Gewebe mit Wabenmuster. Raschbam denkt an ein Muster aus lauter kleinen Vertiefungen.
-- **Übersetzungen:** „Gewürfelt“: Mendelssohn, Philippson, Goldschmidt. „Durchsteppt“: Zunz-Bibel. „Kassettenarbeit“: Hirsch. „Flechtmusterwerk“: Buber-Rosenzweig.
+- **„Leibrock mit Muster“** (ketonet taschbez, כְתֹנֶת תַּשְׁבֵּץ): *Taschbez* steht nur hier im Tanach. In Vers 39 folgt das Verb dazu. HALOT hält den genauen Sinn für unsicher und nennt zwei Möglichkeiten: ein Rock mit besonderem Rand, so die Septuaginta (κοσυμβωτόν), oder ein Gewebe mit Wabenmuster. Raschbam denkt an ein Muster aus lauter kleinen Vertiefungen.
+- **Übersetzungen:** „Kassettenarbeit“: Hirsch. „Flechtmusterwerk“: Buber-Rosenzweig. „Gewürfelt“: Alter. „Gewebt“: Propp, der das selbst unsicher nennt. „Mit Fransen“: NJPS, ähnlich wie die Septuaginta.
 - **Herkunft von „awnet“** (אַבְנֵט): Ein Lehnwort aus dem Ägyptischen, von „umwickeln“ (HALOT). Außerhalb des Priesterdienstes steht es nur in Jesaja 22,21, bei einem hohen Beamten.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -62,7 +69,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Das* Gold“** (ha-sahaw, הַזָּהָב): Jeder Stoff trägt hier den Artikel und das Objektzeichen *et*. Es sind die Dinge, die das Volk nach 25,3 und 25,4 spenden soll. Raschi zur Stelle erklärt „nehmen“ (jikchu, יִקְחוּ) deshalb als „in Empfang nehmen“, nämlich von den Spendern. So übersetzen auch Mendelssohn und Hirsch.
+- **„*Das* Gold“** (ha-sahaw, הַזָּהָב): Jeder Stoff trägt hier den Artikel und das Objektzeichen *et*. Es sind die Dinge, die das Volk nach 25,3 und 25,4 spenden soll. Raschi zur Stelle erklärt „nehmen“ (jikchu, יִקְחוּ) deshalb als „in Empfang nehmen“, nämlich von den Spendern. So übersetzen auch Hirsch und die NJPS.
 
 ## Exodus 28,6
 
@@ -73,11 +80,18 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Was ist ein Efod?** (ha-efod, הָאֵפֹד) Der Artikel klingt so, als kennten die Hörer das Stück schon (Sarna). Seine Form wird nicht beschrieben. Raschi zu Vers 4 gibt offen zu, dass er keine Überlieferung darüber gefunden hat. Er denkt an eine Art Schürze, wie sie vornehme Frauen beim Reiten hinten umbinden. Raschbam zu Vers 7 stellt sich ein halbes Gewand vor: Es umschließt den Leib von den Hüften abwärts, die Schulterstücke bedecken den Rücken. Die Septuaginta denkt eher an ein Schulterkleid (HALOT).
-- **Übersetzungen:** Unübersetzt: Targum Onkelos, Zunz-Bibel, Hirsch. „Mantel“: Mendelssohn. „Brustkleid“: Philippson. „Schulterlatz“: Goldschmidt. „Umschurz“: Buber-Rosenzweig.
+- **Was ist ein Efod?** (ha-efod, הָאֵפֹד) Der Artikel klingt so, als kennten die Hörer das Stück schon (Sarna). Seine Form wird nicht beschrieben. Raschi zu Vers 4 gibt offen zu, dass er keine Überlieferung darüber gefunden hat. Er denkt an eine Art Schürze, wie sie vornehme Frauen beim Reiten hinten umbinden. Raschbam zu Vers 7 stellt sich ein halbes Gewand vor: Es umschließt den Leib von den Hüften abwärts, die Schulterstücke bedecken den Rücken. Die Septuaginta denkt eher an ein Schulterkleid (ἐπωμίς) (HALOT).
+- **Übersetzungen:** Unübersetzt: Targum Onkelos, Hirsch, Alter, Propp, die NJPS. „Umschurz“: Buber-Rosenzweig.
 - **Dasselbe Wort an anderen Stellen:** In 1 Samuel 2,18 trägt der junge Schmuel einen Efod aus Leinen. HALOT stellt das Wort zu einem assyrischen Namen für ein kostbares Gewand. Das Verb „umbinden“ in 29,5 ist erst vom Nomen gebildet.
 
-Schlagworte: Übersetzungsfrage · Wortwahl
+**Für Profis**
+
+- **Ein Efod ohne Gold?**
+  - *Lesarten:* Im hebräischen Text besteht der Efod aus Gold, drei Farben Wolle und Leinen. In der Septuaginta ist er nur „aus gezwirntem Leinen“ (ἐκ βύσσου κεκλωσμένης).
+  - *Wie kam es dazu?* Die Septuaginta kennt die anderen Stoffe durchaus. Im Bericht über die Ausführung (39,2) zählt sie alle auf.
+  - *Urteil:* Propp: Hier ist zufällig Text verloren gegangen.
+
+Schlagworte: Übersetzungsfrage · Wortwahl · Textvarianten
 
 ## Exodus 28,7
 
@@ -102,7 +116,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Das Band seiner Umbindung“** (cheschew afuddato, חֵשֶׁב אֲפֻדָּתוֹ): *Cheschew* steht im Tanach achtmal und immer beim Efod. HALOT erklärt es als „Band“, aus *chawasch*, „umbinden“, mit vertauschten Lauten. So auch Sarna. Im Text klingt es an den *choschew* an, den Kunstweber aus Vers 6. *Afudda* kommt vom Wort Efod.
-- **Übersetzungen:** Ein Gürtel oder Gurt: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, ebenso Raschi. „Latz“: Hirsch. „Gewirk“, also etwas Gewebtes: Buber-Rosenzweig.
+- **Übersetzungen:** Ein Gürtel: Targum Onkelos, ebenso Raschi. „Latz“: Hirsch. Etwas Gewebtes: Buber-Rosenzweig („Gewirk“), Propp („Webband“). Ein Band zum Befestigen: Alter. Ein *verziertes* Band: NJPS.
 
 Schlagworte: Klang · Seltenes Wort
 
@@ -116,7 +130,8 @@ Schlagworte: Klang · Seltenes Wort
 **Für Fortgeschrittene**
 
 - **Ein *et* ohne Artikel** (et schte awne schoham, אֶת־שְׁתֵּי אַבְנֵי־שֹׁהַם): Das Objektzeichen steht sonst vor etwas Bestimmtem. Vor einer Zahl kann es auch bei Unbestimmtem stehen (Joüon S. 416). Der samaritanische Text setzt den Artikel.
-- **„Schoham“** (שֹׁהַם): Der Name bleibt bei den meisten Übersetzern stehen. Zur Deutung siehe 25,7. Wie unsicher er ist, zeigt die Septuaginta. Sie schwankt: hier „Smaragd“, in Vers 20 „Beryll“, in 25,7 ein roter Stein (HALOT).
+- **„Schoham“** (שֹׁהַם): Zur Deutung siehe 25,7. Wie unsicher er ist, zeigt die Septuaginta. Sie schwankt: hier „Smaragd“ (σμαράγδου), in Vers 20 „Beryll“ (βηρύλλιον), in 25,7 ein roter Stein (σαρδίου) (HALOT).
+- **Übersetzungen:** Hirsch lässt den Namen stehen. „Beryll“: Buber-Rosenzweig. „Karneol“, also ein roter Stein: Alter, Propp. „Lapislazuli“, also ein blauer: NJPS.
 
 Schlagworte: Edelsteine
 
@@ -139,10 +154,17 @@ Schlagworte: Edelsteine
 **Für Fortgeschrittene**
 
 - **„Eingefasst in Gold“** (mussabbot mischbezot sahaw, מֻסַבֹּת מִשְׁבְּצוֹת זָהָב): Passives Partizip von „umgeben“ (סבב). Es steht im Status constructus: „umgebene *von* Fassungen“. Das zweite Nomen nennt, was das Umgeben bewirkt (Joüon S. 388).
-- **„Fassungen“ oder „Geflecht“?** Goldschmidt und Buber-Rosenzweig denken an Flechtarbeit. „Einfassungen“ oder „Kasten“ sagen Mendelssohn, Zunz-Bibel, Philippson und Hirsch, ebenso HALOT.
+- **Übersetzungen:** „Einfassungen“ oder „Rahmen“: Hirsch, die NJPS, ebenso HALOT. Geflecht: Buber-Rosenzweig („Geflechte“), Propp („Flechtringe“). Feines Drahtwerk („Filigran“): Alter. Propp stellt sich einen Ring aus gedrehtem Golddraht vor.
 - **Herkunft von „chotam“** (Siegel, חֹתָם): Ein ägyptisches Lehnwort (HALOT). Siegel wurden mit sehr feiner Schrift in harten Stein geschnitten. Daran soll sich der Handwerker halten.
 
-Schlagworte: Status constructus
+**Für Profis**
+
+- **„Du“ oder „man“?**
+  - *Lesarten:* Der hebräische Text hat „*du* sollst eingravieren“ (תפתח). In einer Rolle aus Qumran (4QpaleoExodᵐ) steht „*er* soll eingravieren“ (יפתח).
+  - *Wie kam es dazu?* Es geht um einen Buchstaben am Wortanfang, Taw oder Jod. In der Umgebung heißt es immer „du sollst“. Daran kann ein Schreiber die Form angeglichen haben.
+  - *Urteil:* Propp folgt der Rolle, weil sie als einzige das Unerwartete hat. Er versteht „man graviere“, also: Die Steine sollen graviert werden, gleich von wem.
+
+Schlagworte: Status constructus · Textvarianten
 
 ## Exodus 28,12
 
@@ -173,7 +195,7 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Migbalot“** (מִגְבָּלֹת): Das Wort steht nur hier, sein Sinn ist unsicher. Raschi hört *gewul*, „Grenze, Rand“: Ketten, die an den Rand des Brustschilds kommen. Andere denken an eine Wurzel „drehen, zusammenfügen“. HALOT versteht „geschmiedet“, mit Fragezeichen.
-- **Übersetzungen:** Vom *Rand oder Ende*: Mendelssohn („Endknoten“), Hirsch („Endketten“). *Gedreht* oder verschlungen: Zunz-Bibel, Philippson, Goldschmidt. „Schnürungen“: Buber-Rosenzweig.
+- **Übersetzungen:** Vom *Rand* oder Ende: Hirsch („Endketten“). *Verflochten*: Alter, NJPS. „Schnürungen“: Buber-Rosenzweig. „Mit Blumen durchmischt“ (καταμεμιγμένα ἐν ἄνθεσιν): Septuaginta, nach Propp geraten. Er selbst lässt das Wort stehen.
 - **Zwei Mehrzahlen:** Mit der Endung -ot (awotot, עֲבֹתֹת) meint die Mehrzahl kunstvoll gearbeitete Schnüre, gewöhnliche Stricke haben meist die Endung -im (Joüon S. 249).
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
@@ -188,8 +210,8 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 - **„Choschen“** (חֹשֶׁן): Die Herkunft ist unbekannt. HALOT nennt mit Fragezeichen ein arabisches Wort für „schön sein“ und ein aramäisches für „aufbewahren“. Sicher ist nur, wie das Stück aussieht: Es wird nach Vers 16 doppelt gelegt und nimmt nach Vers 30 etwas auf. Darum erklärt Raschbam es als Beutel.
 - **„Choschen des *mischpat*“** (choschen mischpat, חֹשֶׁן מִשְׁפָּט): *Mischpat* kommt von „richten“ (שׁפט) und kann das Recht, den Prozess, das Urteil oder den Bescheid meinen. Raschbam erklärt aus Numeri 27,21: Durch die Urim kommt der *Bescheid* Gottes. Ähnlich Luzzatto und Cassuto. Raschi nennt zwei Deutungen: Der Brustschild sühnt für verdrehtes *Recht*, oder er macht Gottes Worte klar. **Davon hängt ab, ob der Name an das Gericht denkt oder an eine Antwort Gottes.**
-- **Übersetzungen zum Stück:** Ein Schild: Mendelssohn, Zunz-Bibel, Hirsch. „Brustschmuck“: Philippson. „Brusttasche“: Goldschmidt, ähnlich HALOT. „Gewappen“: Buber-Rosenzweig.
-- **Übersetzungen zu *mischpat*:** „Recht“: Philippson, Hirsch. „Rechtspruch“: Zunz-Bibel, Buber-Rosenzweig. „Ausspruch“: Mendelssohn. „Entscheidung“: Goldschmidt.
+- **Übersetzungen:** Das Stück ist ein Schild: Hirsch („Rechtsschild“). „Gewappen“: Buber-Rosenzweig. „Brustplatte“: Alter. „Bruststück“: NJPS, denn es ist keine Platte, sondern ein Beutel (Sarna). „Brusttasche“: HALOT. Propp lässt „Choschen“ stehen.
+- **Übersetzungen:** *Mischpat* ist das „Recht“: Hirsch. Das Urteil: Buber-Rosenzweig („Rechtspruch“), Alter, Propp. Die „Entscheidung“: NJPS.
 - **Ohne Artikel:** Die Masora nennt die Verbindung „einmalig“ (Berlin, Ms. or. quart. 9). In Vers 29 und 30 heißt es *choschen ha-mischpat*, mit Artikel. Beim ersten Mal ist das Stück noch unbekannt, danach vertraut.
 
 Schlagworte: Übersetzungsfrage · Recht
@@ -214,10 +236,10 @@ Schlagworte: Übersetzungsfrage · Recht
 
 **Für Fortgeschrittene**
 
-- **Zwölf Namen, kaum einer sicher:** Manche Namen richten sich nach Farbe oder Glanz, nicht nach dem Mineral. Wohl darum lassen Mendelssohn, Zunz-Bibel, Philippson und Hirsch fast alle Namen stehen. Nur Goldschmidt und Buber-Rosenzweig übersetzen, oft verschieden. Neun der zwölf Namen kehren in Ezechiel 28,13 wieder.
-- **„Odem“** (אֹדֶם): Von „rot sein“ (אדם). „Karneol“: Goldschmidt. „Rubin“: Buber-Rosenzweig. HALOT lässt beides zu. Propp wendet ein: Rubine kannte man noch nicht.
-- **„Pitda“** (פִּטְדָה): In Ijob 28,19 kommt sie aus Kusch. „Topas“: Septuaginta, Goldschmidt, HALOT. „Chrysolith“: Buber-Rosenzweig.
-- **„Bareket“** (בָרֶקֶת): Der Klang erinnert an „Blitz“ (barak). HALOT denkt an ein Fremdwort. „Smaragd“: Goldschmidt. „Beryll“: Buber-Rosenzweig. HALOT nennt beide.
+- **Zwölf Namen, kaum einer sicher:** Manche Namen richten sich nach Farbe oder Glanz, nicht nach dem Mineral. Wohl darum lässt Hirsch fast alle Namen stehen, Propp die Hälfte. Buber-Rosenzweig, Alter und die NJPS übersetzen, oft verschieden. Neun der zwölf Namen kehren in Ezechiel 28,13 wieder.
+- **„Odem“** (אֹדֶם): Von „rot sein“ (אדם). „Karneol“: NJPS. „Rubin“: Buber-Rosenzweig, Alter. HALOT lässt beides zu. Propp wendet ein: Rubine kannte man noch nicht.
+- **„Pitda“** (פִּטְדָה): In Ijob 28,19 kommt sie aus Kusch. „Topas“ (τοπάζιον): Septuaginta, Alter, HALOT. „Chrysolith“: Buber-Rosenzweig, NJPS.
+- **„Bareket“** (בָרֶקֶת): Der Klang erinnert an „Blitz“ (barak). HALOT denkt an ein Fremdwort. „Smaragd“ (σμάραγδος): Septuaginta, Propp, NJPS. „Beryll“: Buber-Rosenzweig. „Malachit“: Alter. HALOT nennt die ersten beiden.
 
 Schlagworte: Edelsteine · Übersetzungsfrage
 
@@ -225,9 +247,9 @@ Schlagworte: Edelsteine · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Nofech“** (נֹפֶךְ): Vielleicht ägyptisch. HALOT erwägt Türkis, Malachit oder Granat. „Rubin“: Goldschmidt. „Türkis“: Buber-Rosenzweig. Die Vorschläge reichen also von Rot bis Blaugrün.
-- **„Sappir“** (סַפִּיר): Unser Wort „Saphir“ kommt über das Griechische daher. Gemeint ist trotzdem wohl der blaue Lapislazuli (HALOT). Er lässt sich leichter schneiden als der Saphir. Das Wort steht auch in 24,10, wo der Boden unter Gottes Füßen damit verglichen wird.
-- **„Jahalom“** (יָהֲלֹם): Bedeutung und Herkunft sind unbekannt (HALOT). „Jaspis“: Goldschmidt. „Onyx“: Buber-Rosenzweig. Im heutigen Hebräisch heißt so der Diamant. Den kann die Tora kaum meinen.
+- **„Nofech“** (נֹפֶךְ): Vielleicht ägyptisch. HALOT erwägt Türkis, Malachit oder Granat. „Türkis“: Buber-Rosenzweig, Alter, Propp, NJPS. „Glühende Kohle“ (ἄνθραξ), also ein roter Stein: Septuaginta. Die Vorschläge reichen von Rot bis Blaugrün.
+- **„Sappir“** (סַפִּיר): Unser Wort „Saphir“ kommt über das Griechische (σάπφειρος) daher. Gemeint ist trotzdem wohl der blaue Lapislazuli (HALOT, Propp). Er lässt sich leichter schneiden als der Saphir. Das Wort steht auch in 24,10, wo der Boden unter Gottes Füßen damit verglichen wird.
+- **„Jahalom“** (יָהֲלֹם): Bedeutung und Herkunft sind unbekannt (HALOT). „Onyx“: Buber-Rosenzweig. „Amethyst“: Alter, NJPS. Im heutigen Hebräisch heißt so der Diamant. Den kann die Tora kaum meinen.
 
 Schlagworte: Edelsteine
 
@@ -236,9 +258,9 @@ Schlagworte: Edelsteine
 **Für Fortgeschrittene**
 
 - **Die seltenste Reihe:** Alle drei Steine kommen nur hier und in 39,12 vor. In Ezechiel 28,13 fehlen sie.
-- **„Leschem“** (לֶשֶׁם): Unsicher. HALOT zählt vier Vorschläge auf, vom Karneol bis zum bläulichen Feldspat. „Hyacinth“: Goldschmidt. „Opal“: Buber-Rosenzweig.
-- **„Schewo“** (שְׁבוֹ): Aus dem Akkadischen, wohl Achat (HALOT). „Achat“ sagen auch die Septuaginta, Goldschmidt und Buber-Rosenzweig. Das ist die einzige Übereinstimmung der beiden Übersetzer in dieser Reihe.
-- **„Achlama“** (אַחְלָמָה): „Amethyst“: Septuaginta, Goldschmidt. „Jaspis“: Buber-Rosenzweig, ähnlich HALOT, nach dem ägyptischen Namen eines roten oder braunen Steins. Alte Ausleger hörten *chalom*, „Traum“ (bei Daʿat Mikra).
+- **„Leschem“** (לֶשֶׁם): Unsicher. HALOT zählt vier Vorschläge auf, vom Karneol bis zum bläulichen Feldspat. „Opal“: Buber-Rosenzweig. „Hyazinth“: Alter, NJPS.
+- **„Schewo“** (שְׁבוֹ): Aus dem Akkadischen, wohl Achat (HALOT). „Achat“ (ἀχάτης) sagen auch die Septuaginta, Buber-Rosenzweig, Alter und die NJPS. Nur bei diesem Stein der Reihe sind sie sich einig.
+- **„Achlama“** (אַחְלָמָה): „Amethyst“ (ἀμέθυστος): Septuaginta. „Kristall“: Alter, NJPS. „Jaspis“: Buber-Rosenzweig, Propp, ähnlich HALOT, nach dem ägyptischen Namen eines roten oder braunen Steins. Alte Ausleger hörten *chalom*, „Traum“ (bei Daʿat Mikra).
 
 Schlagworte: Edelsteine · Seltenes Wort
 
@@ -250,9 +272,9 @@ Schlagworte: Edelsteine · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Tarschisch“** (תַּרְשִׁישׁ): So heißt auch ein fernes Land am Meer. Vielleicht kam der Stein von dort. HALOT denkt an Topas aus Spanien. „Chrysolith“, also „Goldstein“: Septuaginta, Goldschmidt. „Chalzedon“: Buber-Rosenzweig.
+- **„Tarschisch“** (תַּרְשִׁישׁ): So heißt auch ein fernes Land am Meer. Vielleicht kam der Stein von dort. HALOT denkt an Topas aus Spanien. „Chrysolith“, also „Goldstein“ (χρυσόλιθος): Septuaginta. „Beryll“: Alter, NJPS. „Chalzedon“: Buber-Rosenzweig.
 - **„Schoham“** (שֹׁהַם): Derselbe Stein wie in Vers 9. Hier übersetzen Buber-Rosenzweig „Karneol“, dort „Beryll“. So unsicher sind diese Namen.
-- **„Jaschfe“** (יָשְׁפֵה): Der Name wanderte durch viele Sprachen. Über das Griechische ist er unser „Jaspis“ (HALOT). „Onyx“: Goldschmidt. „Nephrit“: Buber-Rosenzweig.
+- **„Jaschfe“** (יָשְׁפֵה): Der Name wanderte durch viele Sprachen. Über das Griechische (ἴασπις) ist er unser „Jaspis“ (HALOT). So auch Alter und die NJPS. „Nephrit“, also Jade: Buber-Rosenzweig, Propp.
 
 Schlagworte: Edelsteine
 
@@ -289,7 +311,14 @@ Schlagworte: Seltenes Wort
 **Für Fortgeschrittene**
 
 - **Weiblich und männlich:** „*Zwei* Ringe“ heißt *schte* (שְׁתֵּי), „*zwei* Enden“ *schne* (שְׁנֵי). In Vers 25 steht vor „Enden“ aber *schte*. Das Wort *kazot* wird also in beiden Geschlechtern gebraucht.
-- **Ein langer Abschnitt fehlt:** Die Verse 23 bis 28 stehen nicht in der Septuaginta. Sie bringt dafür eine kurze Fassung bei Vers 29.
+- **Ein langer Abschnitt fehlt:** Die Verse 23 bis 28 stehen nicht in der Septuaginta (siehe unten).
+
+**Für Profis**
+
+- **Sechs Verse, die fehlen**
+  - *Lesarten:* Der hebräische Text und der Samaritaner beschreiben in den Versen 23 bis 28 ausführlich, wie Ringe, Ketten und Schnur den Brustschild halten. In der Septuaginta fehlt das alles. Dafür steht am Ende von Vers 29 eine kurze Fassung: Man befestigt die Ketten am Brustschild und die Fassungen an den Schultern.
+  - *Wie kam es dazu?* Ein Augensprung wäre möglich, denn viele Sätze beginnen hier mit „und“. Die kurze Fassung zeigt aber, dass der Übersetzer den Inhalt kannte.
+  - *Urteil:* Propp hält die Kürzung deshalb eher für Absicht. Ebenso fasst die Septuaginta in den Kapiteln 35 bis 40 zusammen.
 
 Schlagworte: Textvarianten
 
@@ -366,12 +395,23 @@ Schlagworte: Leitwort
 
 **Für Fortgeschrittene**
 
-- **Was heißen die Namen?** Man hört *or*, „Licht“, und *tam*, „vollkommen“. So erklärt der Talmud (Joma 73b): Sie erhellen ihre Worte, und sie führen sie vollständig aus. Ähnlich übersetzt die Peschitta: „Licht und Vollkommenheit“. Die Septuaginta sagt frei „Offenbarung und Wahrheit“. Sprachlich gesichert ist das nicht. HALOT nennt zwei andere Vermutungen: „verflucht“ und „unschuldig“ als Gegensatz, oder nur Zeichen für Alef und Taw, den ersten und den letzten Buchstaben. Cassuto hält alle Ableitungen für Vermutung.
+- **Was heißen die Namen?** Man hört *or*, „Licht“, und *tam*, „vollkommen“. So erklärt der Talmud (Joma 73b): Sie erhellen ihre Worte, und sie führen sie vollständig aus. Ähnlich übersetzt die Peschitta: „Licht und Vollkommenheit“. Die Septuaginta sagt frei „Offenbarung und Wahrheit“ (δήλωσιν … ἀλήθειαν). Sprachlich gesichert ist das nicht. HALOT nennt zwei andere Vermutungen: „verflucht“ und „unschuldig“ als Gegensatz, oder nur Zeichen für Alef und Taw, den ersten und den letzten Buchstaben. Cassuto hält alle Ableitungen für Vermutung.
 - **Was war es?** Raschi zur Stelle: der geschriebene Gottesname, in die Falten des Brustschilds gelegt. Raschbam: Beschwörungen mit Gottes Namen. Cassuto, Sarna und HALOT denken an zwei Lose. Sie stützen sich auf 1 Samuel 14, wo gelost wird. **Davon hängt ab, ob die Antwort aus Worten kam oder aus einem Ja und Nein.**
-- **Übersetzungen:** Nur Buber-Rosenzweig übersetzen: „die Lichtenden und die Schlichtenden“. Die anderen fünf lassen die Namen stehen.
-- **Der *mischpat* der Söhne Jisraels:** Der Bescheid, den sie *bekommen*: Mendelssohn, Zunz-Bibel („an die Kinder“). Ihr „Recht“: Philippson, Hirsch.
-- **Kein Befehl, sie herzustellen:** Es heißt nur „lege hinein“. Der samaritanische Text ergänzt: „und mache die Urim und die Tummim“.
+- **Übersetzungen:** Nur Buber-Rosenzweig übersetzen die Namen: „die Lichtenden und die Schlichtenden“. Hirsch, Alter, Propp und die NJPS lassen sie stehen.
+- **Übersetzungen:** Der *mischpat* der Söhne Jisraels ist ihr „Recht“: Hirsch. Das Urteil *für* sie: Alter. Das „*Werkzeug* der Entscheidung“, also der Brustschild selbst: NJPS. Propp schreibt „Urteil“ und erwägt auch „Schicksal“.
+- **Kein Befehl, sie herzustellen:** Es heißt nur „lege hinein“. Der samaritanische Text hat hier mehr (siehe unten).
 - **In dieser App** heißen nach den beiden Wörtern die Kommentare Urim und Tummim.
+
+**Für Profis**
+
+- **Wer machte die Urim und die Tummim?**
+  - *Lesarten:* Im hebräischen Text werden sie nur in den Brustschild gelegt. Der Samaritaner schickt einen Satz voraus: „Und du sollst die Urim und die Tummim machen“ (ועשית את הארים ואת התמים). Auch in Kapitel 39 berichtet er, dass man sie herstellte.
+  - *Wie kam es dazu?* Der Satz könnte ausgefallen sein, weil „und du sollst machen“ und „und du sollst geben“ ähnlich beginnen. Oder jemand störte sich daran, dass sie so plötzlich auftauchen.
+  - *Urteil:* Propp hält den Satz für einen Zusatz. Wäre er alt, würde er wohl auch sagen, woraus man sie machte. **Ohne ihn bleibt offen, woher sie kamen.** Ramban denkt an ein Geschenk des Himmels.
+- ***In* den Brustschild oder *auf* ihn?**
+  - *Lesarten:* Der hebräische Text hat „in“ (אל), der Samaritaner „auf“ (על), ebenso die Septuaginta (ἐπί).
+  - *Wie kam es dazu?* *El* und *al* klingen fast gleich und werden oft vertauscht.
+  - *Urteil:* Propp warnt davor, viel daraus zu schließen, denn manchmal bedeuten beide dasselbe. Nimmt man „auf“ aber wörtlich, liegen die Urim und Tummim außen. Dann wären sie wohl die zwölf Edelsteine selbst, wie Josephus es anscheinend verstand.
 
 Schlagworte: Urim und Tummim · Textvarianten
 
@@ -395,12 +435,19 @@ Schlagworte: Urim und Tummim · Textvarianten
 **Für Fortgeschrittene**
 
 - **„In seiner Mitte“ oder „nach innen“?** (be-tocho, בְּתוֹכוֹ) Raschbam versteht: Die Öffnung sitzt in der Mitte. Raschi folgt Targum Onkelos: Der Rand ist nach innen umgeschlagen und so verdoppelt.
-- **Übersetzungen:** „In der Mitte“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Einwärts“ oder „nach innen“: Targum Onkelos, Mendelssohn, Hirsch.
-- **„Tachra“** (תַחְרָא): Nur hier und in 39,23. Targum Onkelos sagt „Panzer“, und ihm folgen Raschi und die sechs deutschen Übersetzungen. HALOT nennt Sinn und Herkunft unsicher, rät aber auch zu „Panzer“. Propp findet dafür keinen sprachlichen Beleg. Nach HALOT hat die Septuaginta gar keinen Vergleich.
+- **Übersetzungen:** „In der Mitte“: Buber-Rosenzweig, Alter, Propp, die NJPS. „Nach innen“: Targum Onkelos, Hirsch.
+- **„Tachra“** (תַחְרָא): Nur hier und in 39,23. Targum Onkelos sagt „Panzer“, und ihm folgen Raschi, Hirsch, Buber-Rosenzweig, Alter und die NJPS. HALOT nennt Sinn und Herkunft unsicher, rät aber auch zu „Panzer“. Propp findet dafür keinen sprachlichen Beleg. Er wagt mit N. H. Tur-Sinai etwas ganz anderes: das Wort für den After, nach einer Wurzel für „Kot ausscheiden“ (חרא). Gemeint wäre eine Öffnung mit festem Rand. Er behält das nur bei, bis jemand etwas Besseres findet. Nach HALOT hat die Septuaginta gar keinen Vergleich.
 - **Zweck oder Verbot?** Der Satz schließt ohne „damit“ an. Der Talmud (Joma 72a) streitet genau darüber. Eine Stimme versteht den Zweck: *damit* es nicht reißt. Die andere entgegnet: Steht denn „*damit* es nicht reißt“ da? Also ist es ein Verbot, Priesterkleider zu zerreißen. Raschi nennt beides. **Davon hängt ab, ob der Satz den Saum begründet oder ein eigenes Gebot ist.**
-- **Übersetzungen:** *Zweck*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Eigener Satz, „soll“ oder „werde nicht“: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** *Zweck*, „damit es nicht reißt“: Septuaginta (ἵνα μὴ ῥαγῇ), NJPS. Eigener Satz, „soll“ oder „werde nicht“: Hirsch, Buber-Rosenzweig, Alter, Propp.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Fehlt ein „damit“?**
+  - *Lesarten:* Der hebräische Text sagt schroff: „Es soll nicht einreißen“ (לא יקרע). So steht es auch in einer Rolle aus Qumran (4QpaleoExodᵐ), wo das „nicht“ ohne „und“ erhalten ist. Die Septuaginta (ἵνα μὴ ῥαγῇ), die Peschitta und die Targume haben „*damit* es nicht einreißt“.
+  - *Wie kam es dazu?* Propp vermutet hinter ihnen ein hebräisches „und nicht“ (ולא), wie in den Versen 28 und 35. Das Wort davor endet auf Waw (לו). Ein zweites Waw daneben geht leicht verloren oder entsteht leicht doppelt.
+  - *Urteil:* Offen. Propp nennt beide Möglichkeiten und übersetzt nach dem hebräischen Text. **Ein einziges Waw entscheidet hier zwischen Begründung und Verbot.**
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 28,33
 
@@ -411,8 +458,8 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Zwischen ihnen“ oder „in ihnen“?** (be-tocham, בְּתוֹכָם) Wörtlich „in ihrer Mitte“. Raschi: Zwischen je zwei Granatäpfeln hängt ein Glöckchen. Raschbam ebenso: „nicht im Granatapfel“. Ramban setzt dagegen die Glöckchen in hohle Granatäpfel. Die sechs deutschen Übersetzungen haben „zwischen“. Dafür spricht auch Vers 34, der beide abwechselnd aufzählt.
-- **Mit Leinen:** Der samaritanische Text und die Septuaginta fügen nach den drei Farben „und gezwirntes feines Leinen“ hinzu, wie in Vers 6.
+- **„Zwischen ihnen“ oder „in ihnen“?** (be-tocham, בְּתוֹכָם) Wörtlich „in ihrer Mitte“. Raschi: Zwischen je zwei Granatäpfeln hängt ein Glöckchen. Raschbam ebenso: „nicht im Granatapfel“. Ramban setzt dagegen die Glöckchen in hohle Granatäpfel. „Zwischen“ übersetzen auch Hirsch, Buber-Rosenzweig und die NJPS, „in ihnen“ dagegen Alter. Propp wendet gegen Ramban ein: In einem Granatapfel aus Wolle wäre kein Glöckchen zu hören. Dafür spricht auch Vers 34, der beide abwechselnd aufzählt.
+- **Mit Leinen:** Der samaritanische Text und die Septuaginta fügen nach den drei Farben „und gezwirntes feines Leinen“ (καὶ βύσσου κεκλωσμένης) hinzu, wie in Vers 6.
 
 Schlagworte: Übersetzungsfrage
 
@@ -420,7 +467,16 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **Wiederholen heißt verteilen:** „Ein goldenes Glöckchen und ein Granatapfel, ein goldenes Glöckchen und ein Granatapfel“ (paamon sahaw we-rimmon, פַּעֲמֹן זָהָב וְרִמּוֹן): Das Hebräische sagt damit „immer abwechselnd“. Mendelssohn übersetzt: „immer eine goldene Schelle und ein Granatapfel“. Alter hört in der Wiederholung einen fast dichterischen Klang.
+- **Wiederholen heißt verteilen:** „Ein goldenes Glöckchen und ein Granatapfel, ein goldenes Glöckchen und ein Granatapfel“ (paamon sahaw we-rimmon, פַּעֲמֹן זָהָב וְרִמּוֹן): Das Hebräische sagt damit „immer abwechselnd“. Alter hört in der Wiederholung einen fast dichterischen Klang.
+
+**Für Profis**
+
+- **Auch goldene Granatäpfel?**
+  - *Lesarten:* Im hebräischen Text wechseln goldene Glöckchen und Granatäpfel aus Wolle. In der Septuaginta hängen drei Dinge am Saum: goldene Granatäpfel, Glöckchen und etwas „Blumiges“ (παρὰ ῥοίσκον χρυσοῦν κώδωνα καὶ ἄνθινον).
+  - *Wie kam es dazu?* Propp nimmt zwei Fassungen an, eine mit goldenen Glöckchen und eine mit goldenen Granatäpfeln. „Granatapfel“ (rimmon) und „Glöckchen“ (paamon) enden gleich. Wer aus dem Gedächtnis schrieb, konnte sie verwechseln. Die Septuaginta verband beide.
+  - *Urteil:* Propp hält den hebräischen Text für ursprünglich. Alles an der Septuaginta kann er nicht erklären.
+
+Schlagworte: Textvarianten
 
 ## Exodus 28,35
 
@@ -432,7 +488,7 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„*Sein* Klang“** (kolo, קוֹלוֹ): Die Endung kann das Gewand meinen oder Aharon. *Kol* ist beides, „Klang“ und „Stimme“.
-- **Übersetzungen:** Der Klang des *Gewandes*: Zunz-Bibel, Philippson („dessen Klang“). Aharons „Stimme“: Hirsch. Offen: Mendelssohn („sein Laut“), Buber-Rosenzweig („sein Schall“).
+- **Übersetzungen:** Der Klang des *Gewandes*: Alter, NJPS. Aharons „Stimme“: Hirsch. Das Geräusch, das *Aharon* beim Gehen macht: Propp. Er vergleicht Genesis 3,8, wo man den *kol* des EWIGEN im Garten hört. Offen: Buber-Rosenzweig („sein Schall“).
 - **Gehört werden und hören** (we-nischma, וְנִשְׁמַע): Mit kurzem a ist es Nifal, „es wird gehört“. Die Masora zählt das Wort dreimal, zweimal mit kurzem a und einmal mit langem (Vatikan, hebr. Hs. 14). Mit kurzem steht es noch in Ester 1,20. Mit langem steht es in 24,7. Dort sagt das Volk mit denselben Buchstaben: „wir wollen hören“.
 
 Schlagworte: Masora · Übersetzungsfrage
@@ -446,8 +502,9 @@ Schlagworte: Masora · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Ziz“** (צִּיץ): Sonst heißt das Wort „Blüte“, so in Numeri 17,23, wo Aharons Stab blüht. HALOT denkt an eine goldene Rosette. Raschi zur Stelle beschreibt ein Goldblech, zwei Finger breit, von Ohr zu Ohr. Raschbam leitet den Namen vom Verb „blicken“ ab, wie in Hohelied 2,9: Das Blech sitzt dort, wo alle hinsehen. **Davon hängt ab, ob der Name die Form meint oder den Platz.**
-- **Übersetzungen:** „Stirnblech“ oder „Stirnblatt“: Mendelssohn, Philippson, Goldschmidt. Vom *Schauen*: Zunz-Bibel („Schau-Blech“), Hirsch („Schauband“). „Blatt“: Buber-Rosenzweig. „Krone“: Peschitta.
+- **Übersetzungen:** Vom *Schauen*: Hirsch („Schauband“). „Blatt“ (πέταλον): Septuaginta, Buber-Rosenzweig. Stirnschmuck: NJPS. „Diadem“ oder „Krone“: Alter, Peschitta. „Blüte“: Propp. Er stellt sich ein Goldplättchen vor, in das eine Blüte und die Inschrift geritzt sind.
 - **„Heilig dem EWIGEN“** (kodesch la-, קֹדֶשׁ לַיהוָה): *Kodesch* ist ein Nomen, „Heiligkeit, Heiliges“, nicht das Beiwort *kadosch*. Es kann den Priester meinen, die Gaben oder das Volk. In Jeremia 2,3 heißt Jisrael selbst so. Darauf weist Sarna hin.
+- **Übersetzungen:** „Heilig“ als Beiwort: Alter, NJPS. Als Nomen: Buber-Rosenzweig („Heiligung IHM“), Hirsch („Gottes das Heiligtum“), Propp („ein Heiligtum“ Gottes). Propp versteht: Aharon ist Gottes Eigentum, wie eine Weihgabe.
 
 Schlagworte: Übersetzungsfrage · Gottesname
 
@@ -470,7 +527,7 @@ Schlagworte: Übersetzungsfrage · Gottesname
 **Für Fortgeschrittene**
 
 - **„Aharon trägt die Schuld“** (we-nasa … et awon, וְנָשָׂא … אֶת־עֲוֺן): *Nasa awon* hat zwei Seiten. Wer eigene Schuld „trägt“, muss für sie büßen, so in Vers 43. Wer fremde „trägt“, nimmt sie dem anderen ab. Raschi zur Stelle: Es bedeutet „vergeben“, verliert aber nicht seinen einfachen Sinn. Aharon hebt die Last auf, und dadurch ist sie von den Gaben fort.
-- **Übersetzungen:** *Tragen* oder übernehmen: Mendelssohn, Philippson, Buber-Rosenzweig. *Sühnen*: Zunz-Bibel („versöhnet“), Goldschmidt, ebenso HALOT. „Die Krümmung … aufheben“: Hirsch.
+- **Übersetzungen:** *Tragen*: Buber-Rosenzweig, Propp. Bei ihm nimmt Aharon die Schuld anderer auf sich und setzt dafür sein Leben ein. *Wegnehmen*: Septuaginta (ἐξαρεῖ), Alter, NJPS. „Die Krümmung … aufheben“: Hirsch. *Sühnen*: HALOT.
 - **„Schuld der heiligen Gaben“** (awon ha-kodaschim, עֲוֺן הַקֳּדָשִׁים): Welche Schuld? Raschi: ein Fehler am Opfer, nämlich Unreinheit. Raschbam: die Schuld der Menschen, für die das Opfer sühnen soll. **Davon hängt ab, ob das Stirnblatt das Opfer heilt oder dem Opfernden hilft.**
 
 Schlagworte: Leitwort · Übersetzungsfrage
@@ -485,7 +542,6 @@ Schlagworte: Leitwort · Übersetzungsfrage
 
 - **Kurze Form mit Artikel** (ha-ketonet, הַכְּתֹנֶת): *Ketonet* ist sonst die Form vor einem zweiten Nomen, wie in Vers 4. Allein erwartet man *kuttonet*. Hier steht die kurze Form trotzdem allein (vgl. Gesenius § 95r).
 - **„Arbeit des *rokem*“** (maase rokem, מַעֲשֵׂה רֹקֵם): Ein anderer Handwerker als der *choschew* in Vers 6. Raschbam zu 26,31 lässt ihn mit der Nadel arbeiten.
-- **Übersetzungen:** *Sticken*: Mendelssohn, Hirsch, Buber-Rosenzweig. *Bunt wirken*, also weben: Zunz-Bibel, Philippson, Goldschmidt.
 
 ## Exodus 28,40
 
@@ -506,7 +562,7 @@ Schlagworte: Leitwort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Fülle ihre Hand“** (u-milleta et jadam, וּמִלֵּאתָ אֶת־יָדָם): Eine feste Wendung für „in ein Amt einsetzen“. So handelt Micha in Richter 17,5 an seinem Sohn, der dann Priester wird. Womit gefüllt wird, bleibt offen. Cassuto kennt das Gleiche im Akkadischen und denkt an ein Werkzeug, das man dem Neuen in die Hand gab. Raschi zur Stelle beschreibt eine Sitte seines Landes: Der Herrscher gibt dem Beamten einen Lederhandschuh in die Hand. In 29,24 bekommen Aharon und seine Söhne wirklich Opferstücke auf die Hände. Targum Onkelos sagt gleich: „bringe ihr Opfer dar“.
-- **Übersetzungen:** Wörtlich „*Hand* füllen“: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. Nach dem Sinn: Philippson („setze sie ein“), Hirsch („bevollmächtige“).
+- **Übersetzungen:** Wörtlich „*Hand* füllen“: Buber-Rosenzweig, Propp. Nach dem Sinn: Hirsch („bevollmächtige“), Alter und die NJPS („setze ein“).
 - **Vier Schritte, eine Folge:** Bekleiden, salben, Hand füllen, heiligen. Das letzte Verb nennt wohl keinen eigenen Ritus. Es fasst zusammen, was die anderen bewirken (bei Sarna).
 
 Schlagworte: Redewendung · Übersetzungsfrage

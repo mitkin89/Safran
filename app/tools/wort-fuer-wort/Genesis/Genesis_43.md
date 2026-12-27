@@ -32,7 +32,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **Was das doppelte Verb leistet:** Gesenius hört „feierlich“ (§ 113n), Joüon eher „ausdrücklich“ (S. 394).
-- **Übersetzungen:** Mit *Nachdruck*: Goldschmidt („nachdrücklich“), Philippson („heilig betheurte“). *Mehrmals*: Zunz-Bibel („wieder und wieder“), Hirsch („wiederholt“).
+- **Übersetzungen:** Mit *Nachdruck*: Alter und Hamilton. *Feierlich*: Wenham. *Mehrmals*: Hirsch („wiederholt“).
 - **„Außer euer Bruder ist bei euch“** (bilti, בִּלְתִּי): Hier leitet das Wort einen ganzen Satz ohne Verb ein: „es sei denn, dass …“ (Joüon S. 603, Waltke S. 643, Merwe S. 462).
 
 ## Genesis 43,4
@@ -79,7 +79,7 @@ Schlagworte: Wortspiel
 
 - **„Wie *konnten* wir wissen, dass er sagen *würde*?“** Beide Verben stehen im Imperfekt, obwohl es um Vergangenes geht. Das erste drückt ein Können aus (Gesenius § 107t, Joüon S. 343). Das zweite blickt von damals aus in die Zukunft (Gesenius § 107k, Joüon S. 338).
 - **„Nach dem Mund dieser Worte“** (al pi, עַל־פִּי): *Al pi* heißt „gemäß“. Offen bleibt, *welche* Worte gemeint sind. Raschi zur Stelle versteht: wie es seine Fragen verlangten.
-- **Übersetzungen:** Nach den *Fragen* des Mannes: Hirsch, ähnlich Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („nach dem Geheiß dieser Reden“). Nach dem *Sachverhalt*: Mendelssohn, HALOT. **Davon hängt ab, womit sich die Söhne verteidigen: „Er hat uns gefragt“ oder „Wir haben nur die Wahrheit gesagt“.**
+- **Übersetzungen:** Nach den *Fragen* des Mannes: Hirsch, Hamilton, ähnlich Alter („als Antwort auf diese Worte“) und Buber-Rosenzweig („nach dem Geheiß dieser Reden“). Nach dem *Sachverhalt*: HALOT, ähnlich Wenham („wir erzählten ihm von diesen Dingen“). **Davon hängt ab, womit sich die Söhne verteidigen: „Er hat uns gefragt“ oder „Wir haben nur die Wahrheit gesagt“.**
 
 Schlagworte: Infinitiv · Übersetzungsfrage
 
@@ -131,8 +131,8 @@ Schlagworte: Bedingungssatz
 
 **Für Fortgeschrittene**
 
-- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Sarna stützt das mit Exodus 15,2 und mit Namen wie Simri. Die Septuaginta hat „Früchte“.
-- **Übersetzungen:** Was *gepriesen* wird: Targum Onkelos, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig („Preis des Landes“). Die *besten Früchte*: Mendelssohn, ähnlich HALOT.
+- **„Vom *Ertrag*“ oder „vom *Ruhm* des Landes“?** (simrat ha-arez, זִמְרַת הָאָרֶץ): *Simra* heißt sonst „Gesang, Klang“. Raschi zur Stelle bleibt dabei: das, was im Land gerühmt wird und wovon alle singen. HALOT leitet es von einer anderen Wurzel ab, „stark sein“: die *Kraft* des Landes, also seine besten Erzeugnisse. Sarna stützt das mit Exodus 15,2 und mit Namen wie Simri. Die Septuaginta hat „Früchte“ (καρπῶν).
+- **Übersetzungen:** Was *gepriesen* wird: Targum Onkelos, Hirsch, Buber-Rosenzweig („Preis des Landes“). Die *besten Erzeugnisse*: Alter, Wenham, Hamilton, HALOT. Alter hält auch ein Wort für „Zweig, Trieb“ für möglich. Die *Düfte* des Landes: Y. Avishur (bei Hamilton).
 - **Balsam, *nechot* und *lot*:** Dieselben drei Waren trugen in 37,25 die Kamele der Händler, die Josef mitnahmen. *Nechot* und *lot* stehen nur an diesen beiden Stellen. Beides sind duftende Pflanzenharze. Welche Pflanzen gemeint sind, ist unsicher. *Lot* gibt man oft mit „Ladanum“ wieder.
 - **„Honig“** (dewasch, דְּבַשׁ): Das Wort meint Bienenhonig, wohl aber auch eingekochten Sirup aus Datteln oder Trauben (HALOT).
 
@@ -148,7 +148,7 @@ Schlagworte: Seltene Wörter · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Doppeltes Geld“ oder „Geld zum zweiten Mal“?** (kesef mischne, כֶסֶף מִשְׁנֶה): Waltke versteht die doppelte Menge (S. 286), Raschi zur Stelle ebenso: zweimal so viel wie zuerst. Dann kommt das zurückgelegte Geld noch dazu. Man kann auch hören: Geld *zum zweiten Mal*, also das alte und dazu das neue. Luzzatto achtet auf die Vokale: *Mischne* mit Segol am Ende heißt „das Doppelte“, wie beim Brot in Exodus 16,22. Mit Zere, eng an ein folgendes Wort gebunden, heißt es „das Zweite, Entsprechende“. Hier steht Segol. **Davon hängt ab, ob sie insgesamt das Dreifache oder das Doppelte mitnehmen.**
-- **Übersetzungen:** Das zurückgelegte Geld ist schon *im* Doppelten enthalten: Mendelssohn („nämlich auch das Geld“), wohl auch Buber-Rosenzweig, die nach „zwiefältig nehmt“ einen Doppelpunkt setzen. Es kommt *dazu*: Zunz-Bibel („auch das Silber“), Goldschmidt („auch das Geld“). Offen: Philippson, Hirsch.
+- **Übersetzungen:** Das zurückgelegte Geld ist schon *im* Doppelten enthalten: Hamilton in der Erklärung, wohl auch Buber-Rosenzweig, die nach „zwiefältig nehmt“ einen Doppelpunkt setzen. Es kommt *dazu*: Alter. Er begründet es mit dem „und“ vor „das Geld“, das etwas Weiteres nennt. Offen: Hirsch, Wenham.
 - **„Ihr sollt zurückbringen“** (taschiwu, תָּשִׁיבוּ): Ein Imperfekt mitten unter Befehlen, mit demselben Sinn (vgl. Joüon S. 344).
 
 Schlagworte: Übersetzungsfrage · Seltene Wörter
@@ -172,8 +172,15 @@ Schlagworte: Übersetzungsfrage · Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Euren *anderen* Bruder“** (achichem acher, אֲחִיכֶם אַחֵר): Vor „andere“ erwartet man einen Artikel. Joüon vermutet, er fehle des Klanges wegen (S. 483). Der samaritanische Text und die Septuaginta haben „euren *einen* Bruder“ (ha-echad), also Schimon, wie in 42,33. Im Hebräischen sehen sich *acher* und *echad* sehr ähnlich.
+- **„Euren *anderen* Bruder“** (achichem acher, אֲחִיכֶם אַחֵר): Vor „andere“ erwartet man einen Artikel. Joüon vermutet, er fehle des Klanges wegen (S. 483). Andere alte Texte haben „euren *einen* Bruder“ (siehe unten).
 - **„Wie ich kinderlos werde, so werde ich kinderlos“** (schacholti schachalti, שָׁכֹלְתִּי שָׁכָלְתִּי): Zweimal dieselbe Form. Das zweite Mal wird das o in der Pause zu a (Gesenius § 29u). Gesenius hört darin verzweifelte Ergebung (§ 106o): Wenn es geschieht, dann geschieht es.
+
+**Für Profis**
+
+- **Der „andere“ oder der „eine“ Bruder?**
+  - *Lesarten:* „Euren *anderen* Bruder“ (אחר) steht im hebräischen Text. Der Samaritaner und die Septuaginta haben „euren *einen* Bruder“ (τὸν ἀδελφὸν ὑμῶν τὸν ἕνα, האחד), also Schimon.
+  - *Wie kam es dazu?* Resch und Dalet sehen sich sehr ähnlich. „Der eine“ klingt außerdem an 42,19 und 42,33 an, wo „einer“ als Pfand dableibt.
+  - *Urteil:* Hamilton hält „der eine“ für eine Glättung, weil bei „anderen“ der Artikel fehlt. Nötig sei sie nicht, denn „anderer“ ist schon von sich aus bestimmt. Er nennt auch M. Margalit: Man sagte „anderer“, wenn man einen bekannten Namen nicht aussprechen wollte. **Mit „anderer“ bleibt offen, wen Jaakow meint. So konnte der Midrasch an Josef denken.**
 
 Schlagworte: Textvarianten · Pausa
 
@@ -221,9 +228,17 @@ Schlagworte: Infinitiv · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Um sich auf uns zu wälzen“** (lehitgolel, לְהִתְגֹּלֵל): Bild für „überfallen“. Danach folgt gleich „sich auf uns werfen“ (lehitnappel, לְהִתְנַפֵּל). Beide Verben zeigen, wie die Angst wächst. Targum Onkelos hört in „wälzen“ das *Herrschen*: „um sich über uns zum Herrn zu machen“. Ähnlich Mendelssohn: „um sich unserer zu bemächtigen“.
+- **„Um sich auf uns zu wälzen“** (lehitgolel, לְהִתְגֹּלֵל): Bild für „überfallen“. Danach folgt gleich „sich auf uns werfen“ (lehitnappel, לְהִתְנַפֵּל). Beide Verben zeigen, wie die Angst wächst. Targum Onkelos hört in „wälzen“ das *Herrschen*: „um sich über uns zum Herrn zu machen“.
 - **„Das Geld, das *zurückkam*“** (ha-schaw, הַשָּׁב): Eine Kal-Form, als wäre das Geld von selbst zurückgekehrt. In Vers 12 hieß es „das zurück*gebrachte*“. So liest der samaritanische Text auch hier.
 - **„Und unsere Esel“:** Sie stehen ganz am Schluss, nach der Versklavung.
+- **Übersetzungen:** *Überfallen*, mit Gewalt: Alter, Wenham, Hamilton. Einen *Vorwand* gegen uns suchen: mehrere englische Übersetzungen (bei Alter), ähnlich die Septuaginta („falsch anklagen“, συκοφαντῆσαι). Alter hält auch das für möglich. Weil danach „sich auf uns werfen“ folgt, übersetzt er aber mit „überfallen“.
+
+**Für Profis**
+
+- **„Sie fürchteten sich“ oder „sie sahen“?**
+  - *Lesarten:* „Die Männer *fürchteten* sich“ (וייראו) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt: „Als die Männer *sahen*“ (ἰδόντες).
+  - *Wie kam es dazu?* Die beiden Verben unterscheiden sich fast nur durch ein Jod. In 42,35 stehen sie nebeneinander.
+  - *Urteil:* Alter und Hamilton bleiben bei der Furcht. A. Sperber (bei Hamilton) versteht auch den hebräischen Text als „sehen“, das zweite Jod sei nur eine Lesehilfe. Wenham übersetzt ebenfalls „als sie sahen“.
 
 Schlagworte: Passiv · Textvarianten
 
@@ -236,6 +251,7 @@ Schlagworte: Passiv · Textvarianten
 **Für Fortgeschrittene**
 
 - **„*Am* Eingang des Hauses“** (petach ha-bajit, פֶּתַח הַבָּיִת): Eine Ortsangabe ohne Präposition. Sie reden also noch vor der Tür.
+- **Übersetzungen:** „Am *Eingang*“: Hirsch, Buber-Rosenzweig („Einlaß“), Alter, Hamilton. „Im *Hof*“: Wenham. Er vergleicht die Opfergesetze, wo „Eingang“ auch den Vorhof des Heiligtums meint (Levitikus 1,3).
 
 ## Genesis 43,20
 
@@ -282,8 +298,17 @@ Schlagworte: Passiv · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Euer Geld ist zu mir gekommen“** (ba elai, בָּא אֵלָי): Er sagt nicht, wer das Geld in die Säcke legte. Der Leser weiß es: Josef hatte es in 42,25 befohlen.
-- **„Der Gott eures *Vaters*“:** Der samaritanische Text hat „eurer *Väter*“.
+- **„Der Gott eures *Vaters*“:** Andere alte Texte haben „eurer *Väter*“ (siehe unten).
 - **„Und er führte Schimon zu ihnen heraus“:** Nur ein kurzer Satz am Ende. Eine Rede Schimons steht nicht da.
+
+**Für Profis**
+
+- **„Gott eures Vaters“ oder „eurer Väter“?**
+  - *Lesarten:* „Eures *Vaters*“ (אביכם) steht im hebräischen Text, „eurer *Väter*“ (τῶν πατέρων ὑμῶν, אבותיכם) beim Samaritaner und in der Septuaginta.
+  - *Wie kam es dazu?* Es geht nur um wenige Buchstaben in der Wortmitte. G. R. Driver (bei Hamilton) vermutet, dass die Schreiber solche Buchstaben manchmal wegließen, um abzukürzen.
+  - *Urteil:* Offen. Alter und Hamilton übersetzen „eures Vaters“, Wenham „eurer Väter“, ohne es zu begründen. **Entweder meint der Verwalter Jaakow oder alle Vorfahren.**
+
+Schlagworte: Textvarianten
 
 ## Genesis 43,24
 
@@ -296,6 +321,15 @@ Schlagworte: Passiv · Textvarianten
 
 - **Der Satz aus Vers 17 noch einmal:** Der Verwalter bringt die Männer ins Haus. Dazwischen lag das Gespräch vor der Tür.
 - **„Und unsere Esel“:** In Vers 18 fürchteten sie, die Esel zu verlieren. Hier bekommen die Tiere Futter.
+
+**Für Profis**
+
+- **Eine lästige Wiederholung?**
+  - *Lesarten:* „Der Mann brachte die Männer ins Haus Josefs“ steht im hebräischen Text und beim Samaritaner. In der Septuaginta fehlt der Satz.
+  - *Wie kam es dazu?* Vers 17 sagt fast dasselbe. Dem Übersetzer kam die Wiederholung wohl überflüssig vor.
+  - *Urteil:* Hamilton verteidigt den Satz mit E. A. Speiser: In Vers 17 sind sie erst auf dem Weg ins Haus, hier kommen sie wirklich hinein.
+
+Schlagworte: Textvarianten
 
 ## Genesis 43,25
 
@@ -344,7 +378,14 @@ Schlagworte: Masora
 
 - **Verdoppelt am falschen Ort:** Zu erwarten wäre bei dieser Wurzel ein doppeltes d. Die Form verdoppelt stattdessen den ersten Buchstaben (Gesenius § 67g).
 - **Geschrieben und gelesen:** Geschrieben steht „er warf sich nieder“ (וישתחו), gelesen wird die Mehrzahl.
-- **Ein Satz mehr:** Nach „er lebt noch“ sagt Josef im samaritanischen Text und in der Septuaginta: „Gesegnet sei jener Mann von Gott.“ Dann erklärt sich die Verneigung als Dank.
+- **Ein Satz mehr:** Einige alte Texte lassen Josef hier den Vater segnen (siehe unten).
+
+**Für Profis**
+
+- **Segnet Josef den Vater?**
+  - *Lesarten:* Nach „er lebt noch“ haben der Samaritaner und die Septuaginta: „Und er sagte: Gesegnet sei jener Mann von Gott“ (εὐλογητὸς ὁ ἄνθρωπος ἐκεῖνος τῷ θεῷ, ברוך האיש ההוא לאלהים). Im hebräischen Text fehlt das.
+  - *Wie kam es dazu?* Mit dem Zusatz hat die Verneigung einen klaren Anlass: Die Brüder danken für den Segen. Und Josef übergeht den Vater nicht, während er gleich danach Binjamin segnet.
+  - *Urteil:* Luzzatto hält den Satz für eine Ergänzung von Lesern, denen Josefs Schweigen unhöflich schien. Wenham und Hamilton erwähnen ihn nur in den Anmerkungen und übersetzen ohne ihn.
 
 Schlagworte: Ketiv und Qere · Textvarianten
 
@@ -373,6 +414,7 @@ Schlagworte: Ketiv und Qere · Textvarianten
 - **„Sein Erbarmen glühte“** (nichmeru rachamaw, נִכְמְרוּ רַחֲמָיו): Ein seltenes Verb, viermal im Tanach. Raschi zur Stelle erklärt es mit „heiß werden“. Mit „Erbarmen“ steht es wieder in 1 Könige 3,26, bei der Mutter vor Schelomo (Salomo).
 - **Dasselbe Wort wie in Jaakows Gebet:** „Erbarmen“ hatte er in Vers 14 für seine Söhne erbeten.
 - **„Er beeilte sich“** (wajemaher, וַיְמַהֵר): Sonst folgt oft, *was* jemand eilig tut. Hier steht das Verb allein. Josef bricht ab.
+- **Übersetzungen:** Sein *Eingeweide* glühte: Buber-Rosenzweig, wie schon die griechischen Übersetzungen (ἔντερα, σπλάγχνα). Seine *Gefühle*: Hirsch, Alter. Seine *Zuneigung* kochte hoch: Wenham.
 
 Schlagworte: Seltene Wörter · Bildsprache
 
@@ -395,9 +437,10 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Sie *konnten* nicht“ oder „sie *durften* nicht“?** (lo juchlun, לֹא יוּכְלוּן): Das Verb kann beides heißen. „Du darfst nicht“ heißt es zum Beispiel in Deuteronomium 12,17. Hier verbietet es eine Sitte. So Goldschmidt: „dürfen“. Mendelssohn, Zunz-Bibel, Philippson, Hirsch und Buber-Rosenzweig bleiben bei „können“.
+- **„Sie *konnten* nicht“ oder „sie *durften* nicht“?** (lo juchlun, לֹא יוּכְלוּן): Das Verb kann beides heißen. „Du darfst nicht“ heißt es zum Beispiel in Deuteronomium 12,17. Hier verbietet es eine Sitte. Hirsch und Buber-Rosenzweig bleiben bei „können“. Alter sagt: Sie *wollten* nicht.
 - **„Ein *Gräuel* ist das“** (to'ewa hi, תוֹעֵבָה הִוא): Die Aussage steht vor dem Subjekt und bekommt so das Gewicht (Joüon S. 537). Dasselbe Wort steht in 46,34 von den Hirten.
-- **Was ist der Gräuel?** Das kleine „das“ nennt es nicht. Entweder das gemeinsame Essen: Hirsch, Goldschmidt, Buber-Rosenzweig. Oder die *Speise* der Hebräer: Zunz-Bibel, Philippson. Targum Onkelos gibt einen Grund an: Die Hebräer essen das Vieh, das die Ägypter verehren. Sarna und Daʿat Mikra beziehen das Wort auch auf die *Menschen*. Luzzatto wendet gegen die Speise ein: In Josefs Haus kochte man sicher nur Erlaubtes.
+- **Was ist der Gräuel?** Das kleine „das“ nennt es nicht. Entweder das gemeinsame Essen: Hirsch, Buber-Rosenzweig. Oder die *Speise* der Hebräer. Targum Onkelos gibt dafür einen Grund an: Die Hebräer essen das Vieh, das die Ägypter verehren. Sarna und Daʿat Mikra beziehen das Wort auch auf die *Menschen*. Luzzatto wendet gegen die Speise ein: In Josefs Haus kochte man sicher nur Erlaubtes.
+- **Übersetzungen:** Ein Gräuel „für die *Ägypter*“: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. „Für *Ägypten*“: Alter. Er folgt den Vokalen, denn gelesen wird *mizrajim*, das Land, und nicht *mizrim*, die Leute.
 
 ## Genesis 43,33
 
@@ -409,6 +452,7 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 - **„Sie staunten einer zum andern“** (wajitmehu … el, וַיִּתְמְהוּ … אֶל): Eine Bewegung ist mitgedacht: Sie *sahen* einander staunend *an* (Joüon S. 457).
 - **Worüber sie staunen:** Der Vers sagt es nicht ausdrücklich. Die Wortfolge legt nahe: über die richtige Sitzordnung.
+- **Übersetzungen:** „*Vor* ihm“ (lefanaw, לְפָנָיו): Hirsch, Buber-Rosenzweig, Alter, Wenham. „Auf *seine Anweisung*“: Hamilton mit E. A. Speiser. Sein Grund: Sonst bliebe unerklärt, wie die Brüder genau nach dem Alter zu sitzen kamen.
 
 ## Genesis 43,34
 
@@ -419,9 +463,9 @@ Schlagworte: Seltene Wörter · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“. Septuaginta und Peschitta haben wohl die Mehrzahl gelesen: „*sie* trugen auf“.
+- **„Er trug auf“** (wajissa, וַיִּשָּׂא): Einzahl. Entweder ließ Josef auftragen, oder es heißt allgemein „man trug auf“. Septuaginta und Peschitta haben wohl die Mehrzahl gelesen: „*sie* trugen auf“ (ἦραν).
 - **„Größer *als*“** (watterew … mi-, וַתֵּרֶב … מִ): Ein Verb „groß sein“ mit *min* ergibt den Vergleich (Joüon S. 490).
 - **„Sie wurden trunken“** (wajischkeru, וַיִּשְׁכְּרוּ): Dasselbe Verb wie bei Noach in 9,21. HALOT schwankt: Unter „trinken“ heißt es dort von dieser Stelle, dass sie fröhlich zechten, unter dem Verb selbst, dass sie betrunken wurden.
-- **Übersetzungen:** „*Trunken*“ oder „*berauscht*“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Milder: Goldschmidt („zechten“).
+- **Übersetzungen:** Sie wurden *betrunken*: Hirsch, Buber-Rosenzweig, Alter. Milder: Wenham („sie waren fröhlich“), Hamilton („sie feierten“). E. A. Speiser (bei Hamilton) denkt an ein heiteres, aber nicht unbedingt unanständiges Trinken.
 
 Schlagworte: Zahlen · Vergleich

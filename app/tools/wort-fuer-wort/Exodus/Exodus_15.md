@@ -8,11 +8,19 @@
 **Für Fortgeschrittene**
 
 - **„Damals *wird* Mosche singen“?** (as jaschir, אָז יָשִׁיר) *Jaschir* ist Imperfekt, die Form, die sonst oft die Zukunft meint. Nach *as*, „damals“, steht sie aber häufig für Vergangenes, so auch in Josua 10,12 (Gesenius § 107c, Waltke S. 513). Joüon hört darin den Beginn: Da hob Mosche an zu singen (S. 341). Raschi zur Stelle findet das Imperfekt bei einem einmaligen Ereignis auffällig. Er erklärt: Als Mosche das Wunder sah, *kam ihm in den Sinn*, zu singen, und dann tat er es. Ein Midrasch, den er daneben nennt, nimmt die Zukunft wörtlich und findet hier die Auferstehung der Toten angedeutet. Die Masora notiert, dass *as jaschir* zweimal vorkommt (London, Add. Ms. 21160). Die andere Stelle ist das Brunnenlied in Numeri 21,17.
-- **„Ross und seinen *Reiter*“** (we-rochewo, וְרֹכְבוֹ): *Rachaw* heißt „reiten“ und „im Wagen fahren“. Sarna denkt an den Mann im Wagen. Philippson übersetzt gleich „Wagen“.
+- **„Ross und seinen *Reiter*“** (we-rochewo, וְרֹכְבוֹ): *Rachaw* heißt „reiten“ und „im Wagen fahren“. Sarna denkt an den Mann im Wagen. „*Lenker*“ übersetzen deshalb die NJPS und Propp. Alter bleibt bei „Reiter“: Die Bibel erzähle auch sonst manches so, wie es erst später üblich war.
 - **„Er warf“** (rama, רָמָה): Ein seltenes Wort. Raschbam erklärt es aus dem Aramäischen. In Jeremia 4,29 bezeichnet es das Schießen mit dem Bogen.
-- **„Ich“ oder „wir“?** Septuaginta und Peschitta haben „lasst uns singen“, auch der samaritanische Text hat die Mehrzahl.
+- **Übersetzungen:** Er *stieg hoch*: Buber-Rosenzweig, ähnlich Hirsch („wie hoch“). Er *wogte* hoch wie eine Flut: Alter. Er hört ein Wortspiel, denn das Verb beschreibt auch das steigende Meer. Er *siegte* herrlich: die NJPS. Er *handelte* erhaben: Propp. Ihm geht es um eine Tat, nicht um eine Eigenschaft.
+- **„*Dem* EWIGEN“ oder „*von* dem EWIGEN“?** (la-, לַ) Fast alle übersetzen „dem EWIGEN will ich singen“. Propp übersetzt „*von* dem EWIGEN“. Sein Grund: Bis Vers 5 redet das Lied Gott nicht an, sondern erzählt von ihm.
 
-Schlagworte: Dichtung · Zeitformen
+**Für Profis**
+
+- **„*Ich* will singen“ oder „*wir* wollen singen“?**
+  - *Lesarten:* „Ich will singen“ (אשירה) hat der hebräische Text. „Lasst uns singen“ (ᾄσωμεν) haben die Septuaginta, die Peschitta und die Targume. Der Samaritaner hat eine eigene Form in der Mehrzahl (אשירו).
+  - *Wie kam es dazu?* Der Vers beginnt mit „Mosche *und die Söhne Jisraels*“. Dazu schien „ich“ nicht zu passen. Vielleicht wurde das Lied auch gemeinsam im Gottesdienst gesungen und dafür angepasst.
+  - *Urteil:* Propp geht vom hebräischen Text aus. „Ich“ muss nicht Mosche sein: Jeder Einzelne kann so singen. Sarna bezieht das „ich“ dagegen nur auf Mosche.
+
+Schlagworte: Dichtung · Zeitformen · Textvarianten
 
 ## Exodus 15,2
 
@@ -22,13 +30,20 @@ Schlagworte: Dichtung · Zeitformen
 
 **Für Fortgeschrittene**
 
-- **„Gesang“ oder „Kraft“?** (simrat, זִמְרָת) Das Wort steht nur dreimal im Tanach, immer in diesem Satz: hier, in Jesaja 12,2 und in Psalm 118,14. So zählt auch die Masora (London, Add. Ms. 15282). Gewöhnlich leitet man es von „musizieren“ (זמר) ab: „meine Kraft und mein Gesang“. HALOT versteht „Kraft“, von einer zweiten Wurzel mit denselben Buchstaben. Ähnlich Cassuto und Alter: „mein Schutz“. Alter und Sarna hören beides zugleich. Raschi zur Stelle geht von einem dritten Verb aus, „abschneiden“: „die Kraft und die *Vergeltung* Jahs“. **Davon hängt ab, ob der Satz sagt, was Gott für uns tut, oder auch, was wir für ihn tun.**
-- **Übersetzungen:** Alle sechs deutschen hören Gesang oder Saitenspiel, ebenso Targum Onkelos („mein Lobpreis“).
-- **Wo bleibt „mein“?** *Osi* (עָזִּי) sieht aus wie „meine Kraft“, *simrat* hat kein „mein“. Der samaritanische Text ergänzt es. Raschi und Raschbam schließen umgekehrt: Auch das i in *osi* ist nur eine alte Endung ohne „mein“.
+- **„Gesang“ oder „Kraft“?** (simrat, זִמְרָת) Das Wort steht nur dreimal im Tanach, immer in diesem Satz: hier, in Jesaja 12,2 und in Psalm 118,14. So zählt auch die Masora (London, Add. Ms. 15282). Gewöhnlich leitet man es von „musizieren“ (זמר) ab: „meine Kraft und mein Gesang“. HALOT versteht „Kraft“, von einer zweiten Wurzel mit denselben Buchstaben. Ähnlich Cassuto („mein Schutz“) und Alter („meine Macht“). Alter und Sarna hören beides zugleich. Raschi zur Stelle geht von einem dritten Verb aus, „abschneiden“: „die Kraft und die *Vergeltung* Jahs“. **Davon hängt ab, ob der Satz sagt, was Gott für uns tut, oder auch, was wir für ihn tun.**
+- **Übersetzungen:** *Gesang* oder Saitenspiel: Targum Onkelos („mein Lobpreis“), Hirsch, Buber-Rosenzweig. *Macht* oder *Schutz*: Alter, die NJPS, ebenso die Septuaginta („Beschützer“, σκεπαστής). Propp druckt beides nebeneinander: „Macht/Musik“. „Macht“ ist für ihn der erste Sinn, aber den Gesang soll man mithören.
+- **Wo bleibt „mein“?** *Osi* (עָזִּי) sieht aus wie „meine Kraft“, *simrat* hat kein „mein“. Hat der Text etwas verloren (siehe unten)? Raschi und Raschbam schließen umgekehrt: Auch das i in *osi* ist nur eine alte Endung ohne „mein“.
 - **„Ich will ihn rühmen“ oder „ihm eine Wohnung geben“?** (we-anwehu, וְאַנְוֵהוּ) Die Form steht nur hier. HALOT und Raschbam denken an „schön sein“: ihn preisen, verherrlichen. Dazu passt das folgende „ich will ihn erheben“ (וַאֲרֹמְמֶנְהוּ). Raschi nennt zuerst die andere Ableitung, von *nawe*, „Wohnstätte“, wie in Vers 13.
-- **Übersetzungen:** „Rühmen“, „preisen“: Mendelssohn, Zunz-Bibel („seine Schöne preisen“), Philippson, Goldschmidt, Buber-Rosenzweig. Eine Wohnung: Targum Onkelos („ein Heiligtum bauen“), Hirsch („ihm will ich Stätte sein“).
+- **Übersetzungen:** „Rühmen“, „erheben“: Buber-Rosenzweig, Alter, Propp. Eine *Wohnung*: Targum Onkelos („ein Heiligtum bauen“), Hirsch („ihm will ich Stätte sein“), die NJPS („ihm ein Heiligtum geben“). Propp denkt an eine Wurzel „hoch sein“, hört aber die Wohnung aus Vers 13 als Anklang mit.
 
-Schlagworte: Übersetzungsfrage · Seltenes Wort
+**Für Profis**
+
+- **Fehlt ein Jod?**
+  - *Lesarten:* Der hebräische Text hat „Gesang“ ohne „mein“, dann den Gottesnamen: *simrat jah* (וזמרת יה). Der Samaritaner schreibt beides als ein einziges Wort (וזמרתיה). Einzelne hebräische Handschriften haben ein Jod mehr und damit klar „*mein* Gesang“. In der Septuaginta fehlt der Gottesname: „Helfer und Beschützer wurde er mir“ (βοηθὸς καὶ σκεπαστής).
+  - *Wie kam es dazu?* Hier drängen sich die Buchstaben Jod, He und Waw. Jod und Waw sahen zeitweise fast gleich aus. Stießen zwei Jod aneinander, eines für „mein“ und eines für „Jah“, konnte leicht eines verschwinden.
+  - *Urteil:* Propp zieht die Fassung mit „mein“ vor. Er lässt auch eine andere Erklärung gelten: Das „mein“ von „meine Kraft“ könnte für beide Wörter gelten.
+
+Schlagworte: Übersetzungsfrage · Seltenes Wort · Textvarianten
 
 ## Exodus 15,3
 
@@ -38,8 +53,16 @@ Schlagworte: Übersetzungsfrage · Seltenes Wort
 
 **Für Fortgeschrittene**
 
-- **„Mann“ für Gott?** Raschi zur Stelle erklärt *isch* als „Herr über etwas“: Er ist Meister des Krieges. Andere Fassungen meiden das Wort. Der samaritanische Text hat „ein *Held* im Krieg“, die Peschitta ähnlich. Die Septuaginta kehrt den Sinn um: Er „zerschlägt Kriege“.
+- **„Mann“ für Gott?** Raschi zur Stelle erklärt *isch* als „Herr über etwas“: Er ist Meister des Krieges. Andere alte Fassungen meiden das Wort (siehe unten).
 - **„Der EWIGE ist sein Name“** (schemo, שְׁמוֹ): Der zweite Satz nennt keinen neuen Titel. Raschi hört: Er kämpft nicht mit Waffen, sondern mit seinem Namen.
+- **Übersetzungen:** Zwei Aussagen, „er ist ein Kriegsmann, der EWIGE ist sein Name“: Hirsch, Buber-Rosenzweig, Alter. Ein *Titel*: Propp. „Der EWIGE, der Kriegsmann“ ist für ihn als Ganzes der Name, der hier gerühmt wird. Denn „der EWIGE ist sein Name“ allein würde nichts Neues sagen. Auch die NJPS macht daraus einen Titel: „der Krieger“.
+
+**Für Profis**
+
+- **Kriegsmann, Held oder einer, der Kriege beendet?**
+  - *Lesarten:* „Ein *Mann* des Krieges“ (איש מלחמה) hat der hebräische Text. „Ein *Held* im Krieg“ (גיבור במלחמה) hat der Samaritaner. Die Peschitta verbindet beides: „Held und Krieger“. Die Septuaginta dreht den Sinn um: „der Kriege *zerschlägt*“ (συντρίβων πολέμους).
+  - *Wie kam es dazu?* „Mann“ von Gott zu sagen, konnte anstößig wirken. Für die Septuaginta erwägt Propp auch einen Lesefehler: „Held“ (גבר) und „zerbrechen“ (שבר) unterscheiden sich nur im ersten Buchstaben. War die Tinte abgerieben, konnte man in alter Schrift das eine für das andere halten.
+  - *Urteil:* Propp hält es für unmöglich, zwischen „Mann“ und „Held“ zu entscheiden, und vielleicht auch für unnötig. Ein Lied, das man mündlich weitergibt, kann beide Fassungen gehabt haben.
 
 Schlagworte: Bildsprache · Textvarianten
 
@@ -82,7 +105,7 @@ Schlagworte: Alte Formen · Klang
 **Für Fortgeschrittene**
 
 - **Wer ist „herrlich an Kraft“?** (nedari, נֶאְדָּרִי) Die Form ist männlich, „Rechte“ (jamin) aber weiblich. Nach der Grammatik passt sie zu Gott: „du Herrlicher“. Das i am Ende heißt nicht „mein“. Es ist eine alte Endung vor eng verbundenen Wörtern (Waltke S. 128, vgl. Gesenius § 90l). Raschi zur Stelle bezieht das Wort trotzdem auf die Hand.
-- **Übersetzungen:** Die *Hand* ist herrlich: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. *Gott* ist herrlich: Buber-Rosenzweig („Hehrer in der Kraft“).
+- **Übersetzungen:** Die *Hand* ist herrlich: Targum Onkelos, Hirsch, Alter, die NJPS. *Gott* ist herrlich: Buber-Rosenzweig („Hehrer in der Kraft“). Propp lässt offen, wer gemeint ist. Beim zweiten Verb redet er Gott an: „Deine Rechte, EWIGER, *du* zerschmetterst“. Die hebräische Form kann „sie“ und „du“ heißen.
 - **Ein Satz in zwei Anläufen:** „Deine Rechte, EWIGER … deine Rechte, EWIGER, zerschmettert.“ Raschbam beschreibt den Bau: Die erste Hälfte bricht ab und nennt nur den Angeredeten. Die zweite wiederholt sie und bringt den Satz zu Ende. Ebenso sind Vers 11 und Vers 16 gebaut.
 
 Schlagworte: Parallelismus · Übersetzungsfrage · Alte Formen
@@ -113,6 +136,7 @@ Schlagworte: Bildsprache
 - **„Sie türmten sich“** (neermu, נֶעֶרְמוּ): Das Verb steht nur hier. Raschbam und HALOT leiten es von „Haufen“ (arema) ab, wie ein Haufen Weizen. Targum Onkelos hört „klug, listig“: Die Wasser *wurden schlau*.
 - **„Wie ein Damm“** (kemo ned, כְמוֹ־נֵד): *Ned* ist etwas Aufgehäuftes. Es steht auch beim Durchzug durch den Jordan in Josua 3,13. Die Peschitta las *nod*, „Schlauch“. Raschi zur Stelle lehnt das ab: „Schlauch“ wird anders punktiert, und Schläuche stehen nicht aufrecht.
 - **„Sie gerannen“** (kaf'u, קָפְאוּ): In Ijob 10,10 gerinnt so der Käse. Raschi und Raschbam verweisen darauf. Ob an Eis gedacht ist, bleibt offen. HALOT nennt als Gegenmeinung „schäumen“. Luzzatto und Cassuto verstehen es als Bild: *als wäre* das Wasser fest.
+- **Übersetzungen:** „Gerannen“: Hirsch, Buber-Rosenzweig, Alter. „*Gefroren*“: die NJPS. Propp schreibt „gerannen“, denkt aber an Eis: Gottes erster Hauch lässt das Wasser erstarren, der zweite in Vers 10 schmilzt es. So verstand es schon Philo.
 - **Drei Verben, ein Wunder:** Häufen, stehen, gerinnen. Alles, was Wasser nicht tut, tut es hier. „Die Fließenden“ (noselim, נֹזְלִים) stehen still.
 
 Schlagworte: Bildsprache · Seltene Wörter
@@ -127,9 +151,10 @@ Schlagworte: Bildsprache · Seltene Wörter
 
 - **Kein einziges „und“:** Die Verben stoßen hart aneinander. Luzzatto hört darin die Prahlerei: Jeder Schritt scheint schon getan.
 - **„Meine Gier wird voll von ihnen“** (timla'emo nafschi, תִּמְלָאֵמוֹ נַפְשִׁי): *Nefesch* ist hier das Verlangen, vielleicht auch die Kehle. „Sie“ hängt direkt am Verb, gemeint ist „mit ihnen“. Raschi zur Stelle gibt viele Beispiele für solche verkürzten Endungen.
+- **Übersetzungen:** „Gier“, „Verlangen“: Hirsch, Buber-Rosenzweig, die NJPS. Die *Kehle*: Alter, Propp. Dann ist der Feind ein Raubtier, das seine Beute verschlingt. In Vers 12 wird er selbst verschlungen.
 - **„Ich leere mein Schwert“** (arik charbi, אָרִיק חַרְבִּי): Leer wird eigentlich die *Scheide*. So erklären es Raschi und Raschbam. Gemeint ist „ich zücke“.
 - **„Vertilgen“ oder „zurückgewinnen“?** (torischemo, תּוֹרִישֵׁמוֹ) Hifil von ירש, „in Besitz nehmen“. Es kann heißen, jemanden aus seinem Besitz zu treiben. So HALOT, ähnlich Luzzatto: vernichten. Raschi leitet es von „arm“ ab: sie arm machen. Cassuto und Sarna verstehen: Der Feind will seine Sklaven *wieder besitzen*. **Davon hängt ab, ob Pharao Jisraels Tod will oder seine Arbeitskraft.**
-- **Übersetzungen:** „Vertilgen“, „ausrotten“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Zurückerobern oder erben: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „Vertilgen“: Targum Onkelos. Ausplündern: Alter. *Enteignen*: Propp. Der Feind will Jisrael den Besitz und die Hoffnung auf das eigene Land nehmen. *Unterwerfen*, wieder zu Sklaven machen: die NJPS. „*Zurück*erobern“ oder erben: Hirsch, Buber-Rosenzweig. Propp wendet ein: „Wieder besitzen“ heißt das Verb sonst nie.
 
 Schlagworte: Klang · Übersetzungsfrage
 
@@ -143,7 +168,7 @@ Schlagworte: Klang · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Sie sanken“** (zalelu, צָלֲלוּ): In dieser Bedeutung steht das Verb nur hier. Raschi und HALOT verbinden es mit „Tiefe“ (mezola) aus Vers 5. Die Masora sammelt drei Stellen mit derselben Form (London, Add. Ms. 21160). In Habakuk 3,16 heißt sie „klingen, beben“, in Nehemia 13,19 „schattig werden“. Hirsch hört auch hier den Schatten: „schattig tief“.
-- **Übersetzungen:** „Sanken“: Mendelssohn, Hirsch, Goldschmidt. „Rollten“: Zunz-Bibel, Philippson, Buber-Rosenzweig.
+- **Übersetzungen:** „Sanken“: Hirsch, Alter, die NJPS, Propp. „Rollten“: Buber-Rosenzweig.
 - **„In mächtigen Wassern“** (addirim, אַדִּירִים): Von derselben Wurzel wie „herrlich“ in Vers 6 und 11. Auch das mächtige Wasser gehorcht dem Mächtigeren.
 
 Schlagworte: Seltenes Wort · Wortspiel
@@ -158,12 +183,24 @@ Schlagworte: Seltenes Wort · Wortspiel
 **Für Fortgeschrittene**
 
 - **Einmal *chamocha*, einmal *kamocha*** (כָמֹכָה, כָּמֹכָה): Nach dem Vokal von *mi* wird das Kaf gewöhnlich weich, wie beim ersten Mal. Beim zweiten Mal steht trotzdem ein hartes k. Gesenius verzeichnet das als Ausnahme (§ 20e). In der Synagoge hört man den Unterschied noch täglich.
-- **„Unter den Göttern“?** (ba-elim, בָּאֵלִם) *El* heißt „Gott“, nach Luzzatto eigentlich „Starker“. Raschi zur Stelle umgeht die Götter: „unter den *Starken*“. Sarna denkt an die Engel um Gottes Thron. Cassuto meint die Götter Mizrajims, die ihren Verehrern nicht halfen. Die Peschitta lässt das Wort aus. **Davon hängt ab, mit wem Gott verglichen wird.** Dass keiner ihm gleicht, sagt der Vers in jedem Fall.
-- **Übersetzungen:** „Mächte“: Mendelssohn, Zunz-Bibel. „Götzen“: Philippson. „Götter“: Hirsch, Goldschmidt. „Schutzgötter“: Buber-Rosenzweig.
-- **„In Heiligkeit“** (ba-kodesch, בַּקֹּדֶשׁ): HALOT erwägt mit der Septuaginta „unter den Heiligen“. Das ergäbe ein genaues Gegenstück zu „unter den *elim*“.
+- **„Unter den Göttern“?** (ba-elim, בָּאֵלִם) *El* heißt „Gott“, nach Luzzatto eigentlich „Starker“. Raschi zur Stelle umgeht die Götter: „unter den *Starken*“. Sarna denkt an die Engel um Gottes Thron. Cassuto meint die Götter Mizrajims, die ihren Verehrern nicht halfen. **Davon hängt ab, mit wem Gott verglichen wird.** Dass keiner ihm gleicht, sagt der Vers in jedem Fall.
+- **Übersetzungen:** „Götter“: Hirsch, Alter, Propp. „Schutzgötter“: Buber-Rosenzweig. „*Himmlische*“, also Engel: die NJPS. Alter findet die Scheu der Ausleger unnötig: Das alte Lied vergleiche Gott unbefangen mit anderen Göttern, die ihm weit unterlegen sind.
+- **„In Heiligkeit“** (ba-kodesch, בַּקֹּדֶשׁ): HALOT erwägt mit der Septuaginta „unter den *Heiligen*“ (siehe unten). Das ergäbe ein genaues Gegenstück zu „unter den *elim*“.
 - **„Furchtbar an Lobliedern“** (nora tehillot, נוֹרָא תְהִלֹּת): Zwei Begriffe, die sich zu stoßen scheinen. Raschi erklärt: Man scheut sich, Gottes Lob aufzuzählen, weil es immer zu wenig wäre.
+- **Übersetzungen:** *Lob* und Lieder: Hirsch („Tatenlieder“), Buber-Rosenzweig („Preisungen“), Alter. *Glanz* oder *Ruhm*: die NJPS, Propp. Die Wurzel kann „loben“ und „leuchten“ heißen.
 
-Schlagworte: Übersetzungsfrage · Parallelismus
+**Für Profis**
+
+- **„In Heiligkeit“ oder „unter den Heiligen“?**
+  - *Lesarten:* „In Heiligkeit“ (בקדש) hat der hebräische Text. „Unter den Heiligen“ (ἐν ἁγίοις) hat die Septuaginta.
+  - *Wie kam es dazu?* Für „unter den Heiligen“ müsste im Hebräischen ein Mem am Ende stehen. Es könnte vor dem nächsten Wort, das mit Nun beginnt, verschwunden sein. In der alten Schrift sahen die beiden Buchstaben ähnlich aus.
+  - *Urteil:* Propp glaubt eher, dass die Septuaginta denselben Text nur gedeutet hat. „Heiligkeit“ könne auch die himmlischen Wesen meinen. F. M. Cross und D. N. Freedman rechnen dagegen mit einem anderen hebräischen Text.
+- **Wo sind die Götter geblieben?**
+  - *Lesarten:* In der Peschitta heißt es nur: „Wer ist wie du, EWIGER?“ „Unter den Göttern“ (באלים) fehlt. Die Septuaginta hat die Worte (ἐν θεοῖς).
+  - *Wie kam es dazu?* Die Frage klang, als gäbe es andere Götter.
+  - *Urteil:* Propp vermutet, dass die Worte aus Glaubensgründen gestrichen wurden.
+
+Schlagworte: Übersetzungsfrage · Parallelismus · Textvarianten
 
 ## Exodus 15,12
 
@@ -189,8 +226,8 @@ Schlagworte: Klang · Wortspiel
 **Für Fortgeschrittene**
 
 - **Schon geschehen oder noch vor ihnen?** (nehalta, נֵהַלְתָּ) Beide Verben stehen im Perfekt, aber am Ziel ist das Volk noch nicht. Raschbam versteht: Du führst sie *jetzt*, um sie nach Kenaan zu bringen. Man kann das Perfekt auch als Zeichen der Gewissheit hören: so sicher wie geschehen.
-- **Übersetzungen:** Gegenwart: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. Vergangenheit: Goldschmidt, Hirsch.
-- **„Zu deiner heiligen Wohnung“** (newe kodschecha, נְוֵה קָדְשֶׁךָ): *Nawe* ist zuerst der Weideplatz einer Herde, dann allgemein die Wohnstätte. Auch „leiten“ ist ein Hirtenwort, wie in Psalm 23,2. Buber-Rosenzweig bleiben beim Bild: „Trift“. Raschbam denkt an das Land Kenaan.
+- **Übersetzungen:** *Gegenwart*: Buber-Rosenzweig, die NJPS. *Vergangenheit*: Hirsch, Alter, Propp. Propp versteht die Vergangenheit hier trotzdem als Blick in die Zukunft, denn der Weg hat eben erst begonnen.
+- **„Zu deiner heiligen Wohnung“** (newe kodschecha, נְוֵה קָדְשֶׁךָ): *Nawe* ist zuerst der Weideplatz einer Herde, dann allgemein die Wohnstätte. Auch „leiten“ ist ein Hirtenwort, wie in Psalm 23,2. Buber-Rosenzweig bleiben beim Bild: „Trift“. Propp stellt drei Wörter nebeneinander, „Weide/Lager/Zelt“, und erwägt zuerst den Sinai. Er lässt es aber offen. Raschbam denkt an das Land Kenaan.
 - **Drei Verben im Gleichklang:** *Natita* (Vers 12), *nachita*, *nehalta*. Alter weist darauf hin. Dieselbe Hand schlägt und führt.
 
 Schlagworte: Zeitformen · Bildsprache · Alte Formen
@@ -204,7 +241,8 @@ Schlagworte: Zeitformen · Bildsprache · Alte Formen
 
 **Für Fortgeschrittene**
 
-- **„Wehen“** (chil, חִיל): Eigentlich der Schmerz der Gebärenden. Hirsch und Goldschmidt behalten das Bild („kreißende Angst“, „Kreißen“).
+- **„Wehen“** (chil, חִיל): Eigentlich der Schmerz der Gebärenden.
+- **Übersetzungen:** Das Bild der *Geburt* bleibt: Hirsch („kreißende Angst“), Septuaginta (ὠδῖνες). „*Taumel*“: Buber-Rosenzweig. „*Krampf*“: Propp. Zittern: Alter. Qual: die NJPS.
 - **Perfekt, Imperfekt, Perfekt:** „Sie *hörten*, sie *zittern*, Wehen *ergriffen*.“ Das Lied springt zwischen den Formen, wie in Vers 5 und 12. Ob es Geschehenes schildert oder Kommendes schon vor sich sieht, sagt die Form allein nicht.
 
 Schlagworte: Zeitformen
@@ -218,7 +256,8 @@ Schlagworte: Zeitformen
 
 **Für Fortgeschrittene**
 
-- **„Die Starken Moaws“** (ele moaw, אֵילֵי מוֹאָב): *Ajil* ist der Widder. Der Leithammel wurde zum Bild für den Anführer (HALOT). Buber-Rosenzweig sagen „Leitwidder“. Luzzatto denkt an „stark“.
+- **„Die Starken Moaws“** (ele moaw, אֵילֵי מוֹאָב): *Ajil* ist der Widder. Der Leithammel wurde zum Bild für den Anführer (HALOT). Luzzatto denkt an „stark“.
+- **Übersetzungen:** Das *Tier* bleibt: Buber-Rosenzweig („Leitwidder“), Propp („Widder“). Propp verweist auf Moaws Reichtum an Schafen. Nur der *Rang*: Hirsch („Mächtige“), Alter („Herzöge“). Ganze *Stämme* statt ihrer Führer: die NJPS.
 - **„Sie zerfließen“** (namogu, נָמֹגוּ): Der stärkste Ausdruck trifft die Bewohner Kenaans, deren Land Jisrael bekommt. In Josua 2,9 sagt Rachaw es fast wörtlich so.
 - **„Bewohner“ oder „Herrscher“?** (joschewe, יֹשְׁבֵי) Wörtlich „die Sitzenden“. Sarna hält es für gut möglich, dass Könige auf ihren Thronen gemeint sind. Dafür spricht, dass Edom und Moaw durch ihre Führer vertreten sind.
 
@@ -234,9 +273,9 @@ Schlagworte: Bildsprache
 **Für Fortgeschrittene**
 
 - **„Sie verstummen“ oder „sie erstarren“?** (jiddemu, יִדְּמוּ) *Damam* heißt „still sein“, ohne Laut oder ohne Bewegung. Zum Stein passt beides. In Vers 5 *versanken* die Ägypter wie ein Stein, hier *stehen* die Völker wie Stein.
-- **Übersetzungen:** „Erstarren“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Verstummen“: Hirsch, Buber-Rosenzweig, ähnlich Targum Onkelos.
+- **Übersetzungen:** „Verstummen“: Targum Onkelos, Hirsch, Buber-Rosenzweig. *Regungslos*: die NJPS, Propp. „*Versteinert*“ (ἀπολιθωθήτωσαν): Septuaginta. „Sie *waren wie* Stein“: Alter. Er leitet das Wort von „gleichen“ ab. Propp widerspricht: Dieses Verb steht sonst nie mit *ke-*, „wie“.
 - **Hindurch, aber wo?** Der Vers nennt kein Ziel. Raschbam denkt an den Jordan. Targum Onkelos verteilt die beiden Sätze auf Arnon und Jordan.
-- **„Das du erworben hast“** (kanita, קָנִיתָ): *Kana* heißt „kaufen, erwerben“. Raschi zur Stelle hört die Liebe zu etwas teuer Bezahltem. Das Verb kann auch „hervorbringen“ heißen. So Alter, und Sarna verweist auf Deuteronomium 32,6. **Davon hängt ab, ob Jisrael freigekauft oder am Meer erst als Volk geschaffen wird.**
+- **„Das du erworben hast“** (kanita, קָנִיתָ): *Kana* heißt „kaufen, erwerben“. Raschi zur Stelle hört die Liebe zu etwas teuer Bezahltem. Das Verb kann auch „hervorbringen“ heißen. Das erwähnt Alter, und Sarna verweist auf Deuteronomium 32,6. Die NJPS übersetzt „*freigekauft*“. Propp hört beides, aber „erwerben“ stärker, wegen Psalm 78,54. **Davon hängt ab, ob Jisrael freigekauft oder am Meer erst als Volk geschaffen wird.**
 
 Schlagworte: Alte Formen · Übersetzungsfrage
 
@@ -250,11 +289,19 @@ Schlagworte: Alte Formen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Der Berg deines Erbes“** (har nachalatecha, הַר נַחֲלָתְךָ): Der Ausdruck steht nur hier. *Har* kann ein Berg sein oder ein ganzes Bergland. Luzzatto und Daʿat Mikra denken an das Land Jisrael, Alter an den Zion. In 1 Könige 8,13 sagt Schlomo über den Tempel fast dieselben Worte: „Stätte für dein Wohnen“ (machon le-schiwtecha, מָכוֹן לְשִׁבְתְּךָ). In Texten aus Ugarit nennt der Gott Baal so *seinen* Berg. Nach Sarna übernimmt das Lied eine geläufige Wendung. **Davon hängt ab, ob das Ziel das Land ist oder der Tempel.**
-- **Übersetzungen:** Ein Gebirge: Mendelssohn, Philippson, Hirsch. Ein Berg: Targum Onkelos, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Du *wirst* sie bringen“: Alter, die NJPS. „*Mögest* du sie bringen“, ein Wunsch: Propp. Gegenwart: Hirsch, Buber-Rosenzweig. Beim „Berg“ steht Hirsch allein: Er denkt an ein ganzes „Gebirge“.
+- **„Stätte zum Wohnen“ oder „Thron“?** (machon le-schiwtecha, מָכוֹן לְשִׁבְתְּךָ) *Jaschaw* heißt „wohnen“ und „sitzen“. Propp hört vor allem das Sitzen eines Königs: „fester Sitz“. Dazu passt Vers 18. Auch Sarna denkt an das Podest, auf dem Gottes Thron steht.
 - **Sätze ohne „das“:** „Stätte für dein Wohnen, *hast du gemacht*.“ Das Hebräische lässt in der Dichtung das „welche“ oft weg (Joüon S. 559).
 - **„Das Heiligtum, Herr“** (adonaj, אֲדֹנָי): Man könnte lesen „Heiligtum des Herrn“. Raschi zeigt am Trennakzent, dass „Herr“ Anrede ist. Ebenso versteht Waltke (S. 124).
 
-Schlagworte: Übersetzungsfrage · Akzente · Alte Formen
+**Für Profis**
+
+- **„Herr“ oder der Gottesname?**
+  - *Lesarten:* „Das Heiligtum, *Herr*“ (אדני) hat der hebräische Text. Den Gottesnamen (יהוה) haben hier 4QExodᶜ, der Samaritaner und viele mittelalterliche Handschriften. Die Septuaginta hilft nicht weiter: Sie sagt an beiden Stellen des Verses „Herr“ (κύριε).
+  - *Wie kam es dazu?* Seit alter Zeit sprach man den Gottesnamen nicht aus, sondern las dafür *Adonai*. So klangen beide Fassungen gleich, und wer nach Gehör oder aus dem Gedächtnis schrieb, konnte sie verwechseln.
+  - *Urteil:* Propp bleibt bei „Herr“, weil es die schwierigere Lesart ist. F. M. Cross zieht den Gottesnamen vor. Sarna findet einen Grund für „Herr“: So steht der Gottesname im Lied vielleicht genau zehnmal.
+
+Schlagworte: Übersetzungsfrage · Akzente · Alte Formen · Textvarianten
 
 ## Exodus 15,18
 
@@ -266,9 +313,16 @@ Schlagworte: Übersetzungsfrage · Akzente · Alte Formen
 **Für Fortgeschrittene**
 
 - **Wunsch oder Gewissheit?** Der Form nach könnte es auch „er sei König!“ heißen. Dann stünde aber das Verb eher vorn. Hier steht der Name voran. Darum versteht Luzzatto eine Aussage.
-- **Übersetzungen:** „Er *wird*“ König sein oder regieren: Mendelssohn, Zunz-Bibel, Hirsch, Buber-Rosenzweig. „Er *ist* König“, „regiert“: Targum Onkelos, Philippson, Goldschmidt.
+- **Übersetzungen:** „Er *wird*“ König sein: Hirsch, Buber-Rosenzweig, Alter, die NJPS, Propp. „Er *ist* König“: Targum Onkelos, ähnlich die Septuaginta (βασιλεύων). Propp begründet das „wird“: Wer schon König ist, wird im Hebräischen mit dem Perfekt ausgerufen. Den Namen vor dem Verb hört er als Betonung: *Er* und kein anderer.
 
-Schlagworte: Zeitformen
+**Für Profis**
+
+- **Ewig – und noch länger?**
+  - *Lesarten:* Der hebräische Text hat „*für* ewig und immer“ (לעלם ועד). In 4QExodᶜ und in 4QReworked Pentateuchᶜ fehlt das „für“ (עולם ועד). Der Samaritaner liest „ewig und *noch*“ (ועוד). Die Septuaginta reiht gleich drei Ausdrücke aneinander: „die Ewigkeit und auf ewig und noch weiter“ (καὶ ἔτι).
+  - *Wie kam es dazu?* „Immer“ (ועד) und „noch“ (ועוד) unterscheiden sich durch ein einziges Waw. Die Septuaginta kannte nach Propp beide Lesarten und übersetzte sie hintereinander.
+  - *Urteil:* Propp wählt den Text aus Qumran ohne „für“, weil er kürzer und seltener ist und in Psalm 10,16 ebenso steht. „Und noch“ hält er kaum für ursprünglich.
+
+Schlagworte: Zeitformen · Textvarianten
 
 ## Exodus 15,19
 
@@ -278,8 +332,7 @@ Schlagworte: Zeitformen
 
 **Für Fortgeschrittene**
 
-- **„Denn“ oder „als“?** (ki, כִּי) Mit „denn“ begründet der Vers das Lied davor. Raschi zur Stelle versteht „als“. Raschbam verbindet den Vers dann mit dem folgenden: *Als* Pharaos Rosse ins Meer kamen, *da* nahm Mirjam die Pauke. **Davon hängt ab, ob der Vers das Lied abschließt oder Mirjams Lied einleitet.**
-- **Übersetzungen:** „Denn“: Philippson, Hirsch, Buber-Rosenzweig. „Als“: Mendelssohn, Goldschmidt. „Also“: Zunz-Bibel.
+- **„Denn“ oder „als“?** (ki, כִּי) Mit „denn“ begründet der Vers das Lied davor. So versteht ihn auch Propp. Raschi zur Stelle versteht „als“. Raschbam verbindet den Vers dann mit dem folgenden: *Als* Pharaos Rosse ins Meer kamen, *da* nahm Mirjam die Pauke. **Davon hängt ab, ob der Vers das Lied abschließt oder Mirjams Lied einleitet.**
 - **Dreimal „Meer“ am Schluss:** Jeder der drei Sätze endet mit *hajam* oder *bajam*. Darauf macht Cassuto aufmerksam.
 
 Schlagworte: Satzbau
@@ -294,7 +347,7 @@ Schlagworte: Satzbau
 **Für Fortgeschrittene**
 
 - **„Aharons Schwester“** (achot aharon, אֲחוֹת אַהֲרֹן): Warum nicht Mosches? Raschbam erklärt es als Sitte: Man nennt eine Frau nach dem ältesten Bruder. Er vergleicht die Schwester Newajots in Genesis 28,9 und die Schwester Lotans in Genesis 36,22.
-- **„Mit Reigentänzen“ oder ein Instrument?** (u-wi-mecholot, וּבִמְחֹלֹת) HALOT versteht den Tanz im Kreis. Luzzatto und Cassuto halten es wegen der Pauken daneben für ein Instrument. Alle sechs deutschen Übersetzungen haben „Reigen“ oder „Tanz“.
+- **„Mit Reigentänzen“ oder ein Instrument?** (u-wi-mecholot, וּבִמְחֹלֹת) HALOT versteht den Tanz im Kreis. Luzzatto und Cassuto halten es wegen der Pauken daneben für ein Instrument. Die Übersetzer bleiben beim Tanz, auch Alter und die NJPS. Propp kennt den Einwand, hält es aber für wahrscheinlicher, dass die Frauen trommeln *und* tanzen.
 - **„Alle Frauen zogen aus“** (wattezena, וַתֵּצֶאןָ): Nach „alle“ (kol) richtet sich das Verb nach dem Wort, das folgt, hier also weibliche Mehrzahl (Joüon S. 520).
 
 Schlagworte: Namen · Musik
@@ -309,9 +362,20 @@ Schlagworte: Namen · Musik
 
 - **„Sie antwortete“ oder „sie stimmte an“?** (wattaan, וַתַּעַן) *Ana* heißt „antworten“. Ein gleichlautendes Verb bedeutet „singen, anstimmen“, wie in Numeri 21,17. HALOT setzt es hier an.
 - **Wem?** (lahem, לָהֶם) „Ihnen“ ist männlich. Dann antwortet Mirjam den *Männern*. So Cassuto. Raschi zur Stelle und Luzzatto beziehen es trotzdem auf die Frauen: Mosche sang den Männern vor, Mirjam den Frauen. **Davon hängt ab, ob zwei Chöre einander antworten oder ob Mirjam eine eigene Gruppe führt.**
-- **Übersetzungen:** „Antwortete“, „entgegnete“: Philippson, Hirsch. „Sang entgegen“: Mendelssohn. „Stimmte an“: Zunz-Bibel, Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** „Entgegnete“, „sang *zurück*“: Hirsch, Propp. „Stimmte an“, „sang vor“: Buber-Rosenzweig, Alter, die NJPS, ebenso die Septuaginta (ἐξῆρχεν). Propp stellt sich die Zeile als Kehrvers vor, mit dem die Frauen Mosche und den Männern antworten.
 
-Schlagworte: Übersetzungsfrage · Musik
+**Für Profis**
+
+- **Ein längeres Lied der Mirjam?**
+  - *Lesarten:* Im hebräischen Text singt Mirjam eine einzige Zeile. In 4QReworked Pentateuchᶜ geht ihr Lied weiter. Erhalten sind nur Reste.
+  - *Wie kam es dazu?* Wer die eine Zeile las, konnte fragen, ob das alles war. Die Rolle fügt auch sonst Text hinzu, so in Vers 19 die „Mauer“ aus Wasser aus 14,22.
+  - *Urteil:* Propp hält die Fortsetzung mit S. White für ziemlich sicher später gedichtet.
+- **Sang sie Männern oder Frauen?**
+  - *Lesarten:* „Ihnen“ ist im hebräischen Text männlich (להם). Weiblich haben es die Peschitta, einige griechische Handschriften und Aquila (αὐταῖς).
+  - *Wie kam es dazu?* Mem und Nun ähneln einander im Klang und in der alten Schrift. Außerdem ziehen gerade „alle Frauen“ hinter Mirjam her. Da lag „ihnen“ in der weiblichen Form nahe.
+  - *Urteil:* Propp hält die männliche Form für wohl richtig: Mirjam und die Frauen antworten den Männern.
+
+Schlagworte: Übersetzungsfrage · Musik · Textvarianten
 
 ## Exodus 15,22
 
@@ -359,11 +423,19 @@ Schlagworte: Ortsnamen · Wortspiel
 
 **Für Fortgeschrittene**
 
-- **„Er lehrte ihn ein Holz“** (wajorehu, וַיּוֹרֵהוּ): Man erwartet „er *zeigte* ihm“, und so hat es der samaritanische Text (ויראהו). Hier steht aber „er *wies* ihn an“, von ירה wie das Wort *Tora*. Cassuto sieht darin den Sinn der Geschichte: Kaum ist Jisrael frei, braucht es Gottes Weisung.
-- **Übersetzungen:** „Lehrte“: Targum Onkelos, Mendelssohn, Hirsch. „Zeigte“: Philippson, Goldschmidt. „Wies“, das beides offenhält: Zunz-Bibel, Buber-Rosenzweig.
+- **„Er lehrte ihn ein Holz“** (wajorehu, וַיּוֹרֵהוּ): Man erwartet „er *zeigte* ihm“, und so haben es andere Texte (siehe unten). Hier steht aber „er *wies* ihn an“, von ירה wie das Wort *Tora*. Cassuto sieht darin den Sinn der Geschichte: Kaum ist Jisrael frei, braucht es Gottes Weisung.
+- **„Holz“ oder „Baum“?** (ez, עֵץ) Das Wort heißt beides. Ein Stück Holz: Hirsch, Buber-Rosenzweig, die NJPS. Ein Baum: Alter, Propp. Propp vergleicht die heilenden Bäume am Wasser in Jecheskel 47.
+- **Übersetzungen:** „Lehrte“: Targum Onkelos, Hirsch, Propp. „Zeigte“: Alter, die NJPS. „Wies“, das beides offenhält: Buber-Rosenzweig.
 - **„Satzung und Recht“** (chok u-mischpat, חֹק וּמִשְׁפָּט): Einzahl, wie eine feste Formel. In Josua 24,25 tut Jehoschua mit denselben Worten dasselbe. Welche Gesetze es waren, sagt der Vers nicht. Raschi zur Stelle nennt nach dem Talmud (Sanhedrin 56) einige Abschnitte zum Lernen, darunter den Schabbat. Raschbam findet den Inhalt gleich in Vers 26: „Wenn du hörst …“
 - **Wer prüft wen?** (nissahu, נִסָּהוּ) „Er prüfte ihn“ nennt niemanden mit Namen. Meist versteht man: Gott prüfte das Volk. Auch Vers 26 redet das Volk in der Einzahl an.
-- **Übersetzungen:** Gott prüft das Volk: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Das Volk erprobt Gesetz und Recht: Hirsch („dort erprobte es sie“).
+- **Übersetzungen:** *Gott* prüft das Volk: die NJPS. Alter neigt auch dazu, lässt aber offen, ob „ihn“ Mosche oder Jisrael meint. Propp hält auch *Mosche* als den Prüfenden für möglich, denn in Josua 24,25 gibt ebenfalls ein Mensch „Satzung und Recht“. *Das Volk* erprobt Gesetz und Recht: Hirsch („dort erprobte es sie“).
+
+**Für Profis**
+
+- **Lehrte Gott, oder zeigte er?**
+  - *Lesarten:* „Er lehrte ihn“ (ויורהו) hat der hebräische Text, und so übersetzt Targum Onkelos. „Er ließ ihn *sehen*“ (ויראהו) hat der Samaritaner. „Er zeigte ihm“ (ἔδειξεν) sagen die Septuaginta und ähnlich die Peschitta.
+  - *Wie kam es dazu?* Beide hebräischen Wörter sehen ähnlich aus und klingen ähnlich. Ein Fehler ist in beide Richtungen denkbar. Das griechische Verb kann auch „lehren“ heißen. Darum ist nicht sicher, was die Septuaginta vor sich hatte.
+  - *Urteil:* Propp bleibt beim hebräischen Text. „Sehen lassen“ ist die leichtere Lesart. „Lehren“ sagt mehr: Gott zeigt den Baum *und* erklärt, wozu er gut ist. Und es lässt das Wort *Tora* anklingen.
 
 Schlagworte: Übersetzungsfrage · Textvarianten · Recht
 

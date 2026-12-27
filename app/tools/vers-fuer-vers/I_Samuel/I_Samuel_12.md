@@ -39,7 +39,7 @@ Zwei Männer, ein Ausdruck. Der König „geht vor euch her“, *mithallech* (מ
   - Sie sollen zuhören: So eine weitere Erklärung bei Daʿat Mikra. Niemand soll später zu ihnen sagen: Euer Vater wurde abgesetzt, weil er schlecht regierte. Darum lässt sich Schmuel vor König und Söhnen bescheinigen, dass es nicht so war.
   - Eine Antwort auf Kap. 8: So Daʿat Mikra. Dort sagten die Ältesten: „Du bist alt geworden“, *sakanta* (זָקַנְתָּ), und: „Deine Söhne“, *u-wanecha* (וּבָנֶיךָ), „gehen nicht auf deinen Wegen“ (8,5). Beides greift er jetzt auf: „Ich bin alt“, *sakanti* (זָקַנְתִּי), „und meine Söhne“, *u-wanai* (וּבָנַי), „sind bei euch“.
 - *Wie alt ist er?* Der Vers nennt zwei Stufen: „alt“, *sakanti* (זָקַנְתִּי), und „und grau geworden“, *wa-sawti* (וָשַׂבְתִּי). Nach der Mischna beginnt das Alter mit sechzig und das Greisenalter mit siebzig (Avot 5,21). Der Talmud rechnet anders und kommt auf nur zweiundfünfzig Jahre. Das Alter habe Schmuel plötzlich „angesprungen“ (Taanit 5b, nach Daʿat Mikra und Radak). Ein Midrasch nennt als Grund den Kummer über seine Söhne (Agadat Bereschit 41, bei Daʿat Mikra).
-- *Eine Lesart:* Die Septuaginta übersetzt: „Ich bin alt geworden und werde mich setzen.“ Der Übersetzer hat wohl statt „grau werden“ das ähnlich geschriebene Wort „sitzen“ gelesen, wie in *jaschawti* (יָשַׁבְתִּי, Ps 26,4). Schmuel spräche dann vom Ruhestand.
+- *Eine Lesart:* Die Septuaginta übersetzt: „Ich bin alt geworden und werde mich setzen (καθήσομαι).“ Der Übersetzer hat wohl statt „grau werden“ das ähnlich geschriebene Wort „sitzen“ gelesen, wie in *jaschawti* (יָשַׁבְתִּי, Ps 26,4). Schmuel spräche dann vom Ruhestand.
 
 **3 „Hier bin ich! Sagt gegen mich aus vor dem Ewigen und vor seinem Gesalbten: Wessen Rind habe ich genommen, und wessen Esel habe ich genommen? Wen habe ich übervorteilt, wen misshandelt? Aus wessen Hand habe ich Lösegeld genommen, um meine Augen damit zu verschließen? Ich gebe es euch zurück!“**
 Schmuel stellt sich selbst vor Gericht. Wer eine Klage hat, soll jetzt sprechen, vor Gott und vor dem König.
@@ -65,7 +65,7 @@ Schmuel stellt sich selbst vor Gericht. Wer eine Klage hat, soll jetzt sprechen,
 - *Was heißt „meine Augen damit verschließen“?* *We-alim enai bo* (וְאַעְלִים עֵינַי בּוֹ) ist nicht leicht zu deuten.
   - Wegschauen für Geld: So Raschi (bei Daʿat Mikra). Olam ha-Tanach malt das Bild aus: Das Geld liegt wie eine Decke auf den Augen, und der Richter sieht die Schuld nicht mehr. Bestechung macht blind, sagt auch die Tora (Ex 23,8; Dtn 16,19).
   - Wegschauen aus Rücksicht: So Radaks Vater, und Daʿat Mikra zieht das vor. Vielleicht schämt sich jemand, mir seine Klage ins Gesicht zu sagen. Dann will ich ihn nicht ansehen. Er soll es euch sagen, und ich zahle es zurück.
-- *Was haben Schuhe damit zu tun?* In der Septuaginta fragt Schmuel, von wem er „Lösegeld und Schuhwerk“ genommen habe. Von verschlossenen Augen steht dort nichts, sondern noch einmal: „Sagt gegen mich aus!“ Im Hebräischen sehen „ich verschließe“, *we-alim* (וְאַעְלִים), und „Schuhe“, *naalajim* (נַעֲלָיִם), einander ähnlich. Ebenso „meine Augen damit“, *enai bo* (עֵינַי בּוֹ), und „sagt gegen mich aus“, *anu wi* (עֲנוּ בִי).
+- *Was haben Schuhe damit zu tun?* In der Septuaginta fragt Schmuel, von wem er „Lösegeld und Schuhwerk“ (ἐξίλασμα καὶ ὑπόδημα) genommen habe. Von verschlossenen Augen steht dort nichts, sondern noch einmal: „Sagt gegen mich aus!“ Im Hebräischen sehen „ich verschließe“, *we-alim* (וְאַעְלִים), und „Schuhe“, *naalajim* (נַעֲלָיִם), einander ähnlich. Ebenso „meine Augen damit“, *enai bo* (עֵינַי בּוֹ), und „sagt gegen mich aus“, *anu wi* (עֲנוּ בִי).
   - Eine winzige Gabe: Schmuel sagt dann, dass er nicht einmal eine Kleinigkeit angenommen hat. Vielleicht hat auch Amos auf die Übersetzung eingewirkt, der Richter anklagt, weil sie Arme „für ein Paar Schuhe“ verkaufen (Am 2,6; beides bei Daʿat Mikra und Olam ha-Tanach).
   - Ein Stück Land: Wer Boden kaufte, bekam vom Verkäufer dessen Schuh (Rut 4,7). Dann hieße es: Ich habe mir keinen Besitz angeeignet. Olam ha-Tanach wendet ein, dass dabei nur *ein* Schuh übergeben wurde.
   - Eine heimliche Gabe: Das Buch Sirach lobt Schmuel, er habe „Lösegeld und Verborgenes“ von niemandem genommen (Sir 46,19). Gemeint ist wohl Bestechung im Geheimen (Daʿat Mikra, Olam ha-Tanach).
@@ -78,7 +78,7 @@ Das Volk nimmt Schmuels eigene Worte auf und antwortet Punkt für Punkt: *lo asc
 Aus dem Gespräch wird ein gültiges Zeugnis. Dreimal steht das Wort „Zeuge“, *ed* (עֵד).
 - *Wozu braucht er Zeugen, wenn alle einverstanden sind?* Für später. Behauptet jemand eines Tages doch etwas, dann bezeugen Gott und der König, dass er heute das Gegenteil gesagt hat (Daʿat Mikra).
 - *Wer ruft am Ende „Zeuge!“?* Im Hebräischen steht die Einzahl: „er sagte“, *wa-jomer* (וַיֹּאמֶר).
-  - Das ganze Volk wie ein Mann: So Radak (bei Daʿat Mikra). Septuaginta und Targum schreiben gleich „sie sagten“.
+  - Das ganze Volk wie ein Mann: So Radak (bei Daʿat Mikra). Septuaginta und Targum schreiben gleich „sie sagten“ (εἶπαν).
   - Schaul: So M. Seidel (bei Daʿat Mikra). Der König wurde gerade als Zeuge aufgerufen und bestätigt es.
   - Eine Stimme vom Himmel: So der Talmud (Makkot 23b) und ein Midrasch (bei Daʿat Mikra). Die Menschen können nur bezeugen, was sie gesehen haben. Für das, was im Verborgenen geschah, bürgt Gott selbst.
 - *Kennt man diese Antwort auch sonst?* Ja. Mit einem kurzen Ruf bestätigt man, dass man als Zeuge einsteht, so in Rut 4,11. Auch bei Jehoschua antwortet das Volk: „Zeugen!“, *edim* (עֵדִים, Jos 24,22; Daʿat Mikra). Dort bürgt es für sein eigenes Versprechen, hier für die Ehrlichkeit seines Führers.
@@ -91,7 +91,7 @@ Ein neuer Abschnitt beginnt. Bisher wurde über Schmuel geurteilt, nun geht es u
   - Er hat durch sie Wunder getan: So das Targum und die Mezudot (bei Bazak).
   - Schmuel ist in Gedanken schon weiter: So Bazak. Im nächsten Vers spricht er von allem, „was der Ewige getan hat“, *ascher asa* (אֲשֶׁר־עָשָׂה). Dieses „getan“ schiebt sich hier schon vor.
 - *Fehlt am Anfang ein Wort?* Der Satz hat im Hebräischen kein richtiges Verb. Wörtlich steht da: „Der Ewige, der … gemacht hat“.
-  - „*Zeuge ist* der Ewige“: So hat es die Septuaginta, und Alter übernimmt es. Damit schließt der Vers eng an V. 5 an. Auch Radak und Daʿat Mikra verstehen ihn so, ohne das Wort im Text zu haben.
+  - „*Zeuge ist* der Ewige“ (μάρτυς κύριος): So hat es die Septuaginta, und Alter übernimmt es. Damit schließt der Vers eng an V. 5 an. Auch Radak und Daʿat Mikra verstehen ihn so, ohne das Wort im Text zu haben.
   - Eine feierliche Aussage: So Ralbag, der das für richtiger hält. Schmuel erinnert daran, wie sehr sich Gott um Israel gekümmert hat, und das führt zum Folgenden.
   - Ein Übergang: So Olam ha-Tanach. Schmuel will mit einem neuen Thema anfangen, darum stockt der Satz.
 
@@ -103,17 +103,17 @@ Jetzt sind die Rollen vertauscht. Eben hat Schmuel sich dem Urteil gestellt, nun
   - Schmuel und das Volk streiten, und Gott entscheidet: So eine zweite Erklärung bei Daʿat Mikra. Wer hat recht, ich oder ihr? Das Urteil fällt in V. 18, mit Donner und Regen.
 - *Ist er damit noch Richter?* Mehr denn je, sagt Leibtag. „Richten“, *schafat* (שָׁפַט), kann heißen, jemandem sein Verhalten vorzuhalten. Die Männer im Buch Schoftim siegten vor allem in Schlachten. Schmuel tut, was das Wort eigentlich meint.
 - *Was sind „gerechte Taten“?* *Zidkot* (צִדְקוֹת) meint hier Gottes Güte. In Ps 36,11 stehen Gerechtigkeit und Güte nebeneinander (Daʿat Mikra). Dasselbe Wort gebraucht Dewora für Gottes Siege, *zidkot* (צִדְקוֹת, Ri 5,11). Daʿat Mikra nennt auch eine schärfere Deutung: Ich will euch beweisen, dass Gott im Recht ist und ihr im Unrecht.
-- *Ein Wort mehr in der Septuaginta:* „und ich will euch *verkünden* alle Gerechtigkeit des Ewigen“. Im Hebräischen hängt „alle gerechten Taten“ etwas lose am Satz. Alter hält die griechische Fassung hier für die bessere.
+- *Ein Wort mehr in der Septuaginta:* „und ich will euch *verkünden* (ἀπαγγελῶ) alle Gerechtigkeit des Ewigen“. Im Hebräischen hängt „alle gerechten Taten“ etwas lose am Satz. Alter hält die griechische Fassung hier für die bessere.
 
 **8 „Als Jaakow nach Ägypten gekommen war, schrien eure Väter zum Ewigen. Und der Ewige sandte Mosche und Aharon, und sie führten eure Väter aus Ägypten heraus und ließen sie an diesem Ort wohnen.“**
 Hunderte von Jahren in einem Satz.
 - *Schrien sie denn gleich nach der Ankunft?* Nein. Zuerst ging es ihnen gut, die Not kam erst unter einem neuen Pharao. Schmuel kürzt stark ab (Radak, bei Daʿat Mikra und Olam ha-Tanach).
-  - Ein längerer Text: In der Septuaginta steht dazwischen: „und Ägypten unterdrückte sie“. Dann versteht man sofort, warum sie schrien.
+  - Ein längerer Text: In der Septuaginta steht dazwischen: „und Ägypten unterdrückte sie“ (ἐταπείνωσεν αὐτούς). Dann versteht man sofort, warum sie schrien.
   - Was war zuerst da? Nach Olam ha-Tanach halten Forscher die längere Fassung für ursprünglich. Ein Abschreiber sei vom ersten „Ägypten“ gleich zum zweiten gesprungen. Alter hält es auch für möglich, dass die Übersetzer nur eine Lücke in der Erzählung füllten. (Ähnlich ist es in Jos 24,4.)
 - *Warum fängt er bei Jaakow an?* Jehoschua begann bei Terach und Awraham (Jos 24,2–3). Daʿat Mikra erklärt es so: Schmuel will von Rettungen erzählen, und die erste war der Auszug. Außerdem wurde Jaakows Familie erst in Ägypten zum Volk, wie Gott es versprochen hatte (Gen 46,3).
 - *Wie können Mosche und Aharon das Volk im Land angesiedelt haben?* Beide starben, bevor Israel den Jordan überquerte. Trotzdem steht die Mehrzahl da: „sie ließen sie wohnen“, *wa-joschiwum* (וַיֹּשִׁבוּם).
   - Jehoschua ist mitgemeint: So Daʿat Mikra. Mosche siedelte Stämme östlich des Jordan an, Jehoschua die übrigen im Westen.
-  - Gott tat es: So die Septuaginta. Dort steht die Einzahl: „er führte heraus“ und „er ließ sie wohnen“.
+  - Gott tat es: So die Septuaginta. Dort steht die Einzahl: „er führte heraus“ (ἐξήγαγεν) und „er ließ sie wohnen“ (κατῴκισεν).
   - Schmuel hat etwas ausgelassen: So Ralbag. Dass erst Jehoschua dem Volk das Land gab, sagt er nicht eigens, denn das wusste jeder.
 - *Was ist „dieser Ort“?* *Ha-makom ha-se* (הַמָּקוֹם הַזֶּה) ist hier das ganze Land, wie in Ex 23,20 (Daʿat Mikra).
 
@@ -126,7 +126,7 @@ Nun kommt das Buch Schoftim in Kurzform (vgl. Ri 2,11–19).
   - Sisera erinnert an Dewora und Barak.
   - Der König von Moab ist Eglon. An ihn knüpft sich die Tat Ehuds (Ri 3,15–30).
   - Die Philister lassen an Schamgar denken (Ri 3,31), nach Daʿat Mikra auch an Schimschon.
-- *Eine Lesart:* Bei Sisera heißt es in der Septuaginta genauer: „Heerführer Jawins, des Königs von Hazor“ (vgl. Ri 4,2).
+- *Eine Lesart:* Bei Sisera heißt es in der Septuaginta genauer: „Heerführer (ἀρχιστρατήγου) Jawins, des Königs von Hazor“ (vgl. Ri 4,2).
 
 **10 „Und sie schrien zum Ewigen und sagten: ‚Wir haben gesündigt, denn wir haben den Ewigen verlassen und den Baalim und den Aschtarot gedient. Und nun rette uns aus der Hand unserer Feinde, dann wollen wir dir dienen.‘“**
 - *Wann haben sie das gesagt?* Fast wörtlich in Ri 10,10: „Wir haben gesündigt, wir haben unseren Gott verlassen“, *chatanu* (חָטָאנוּ) und *asawnu* (עָזַבְנוּ). Dort folgt die Bitte: „Nur rette uns doch heute!“ (Ri 10,15; Daʿat Mikra). Meist erzählt das Buch Schoftim nur, dass sie schrien. Schmuel wählt für seinen Rückblick also gerade die Stelle, an der sie ihre Schuld zugaben.
@@ -138,7 +138,7 @@ Jedes Mal genügte es, zu Gott zu rufen. Dann kam Hilfe, ganz ohne König.
 - *Wer ist Bedan?* Im Buch Schoftim gibt es keinen Richter mit dem Namen *Bedan* (בְּדָן).
   - Schimschon: So der Talmud (Rosch Haschana 25a) und das Targum. *Bedan* höre sich an wie „aus Dan“, und Schimschon kam aus diesem Stamm. Er lebte allerdings nach Jiftach und steht hier vor ihm. Radak antwortet, er sei der Wichtigere gewesen (bei Bazak).
   - Awdon: So einige neuere Ausleger (bei Daʿat Mikra, Bazak und Olam ha-Tanach). *Bedan* wäre eine Kurzform von *Awdon* (עַבְדּוֹן, Ri 12,13). Von einem Krieg Awdons ist aber nichts bekannt (Daʿat Mikra), und auch er kam nach Jiftach (Bazak).
-  - Barak: So steht es in der Septuaginta. Im Hebräischen sehen die beiden Namen einander ähnlich. Daʿat Mikra zweifelt: Warum sollte jemand aus dem bekannten *Barak* (בָּרָק) einen Namen machen, den niemand kennt? Auch Bazak hält das eher für eine Deutung der Übersetzer.
+  - Barak (Βαρακ): So steht es in der Septuaginta. Im Hebräischen sehen die beiden Namen einander ähnlich. Daʿat Mikra zweifelt: Warum sollte jemand aus dem bekannten *Barak* (בָּרָק) einen Namen machen, den niemand kennt? Auch Bazak hält das eher für eine Deutung der Übersetzer.
   - Ein vergessener Richter: So Alter, und Bazak hält es für möglich. Das Buch Schoftim muss nicht alle aufgezählt haben. Den Namen gab es wirklich, ein Bedan steht im Stammbaum Menasches (1 Chr 7,17). Ob beide etwas miteinander zu tun haben, weiß man nicht (Olam ha-Tanach).
   - Auch hier ein Stolpern? Bazak fragt sich in einer Anmerkung, ob der rätselhafte Name zu den Stellen gehört, an denen man Schmuels Erregung hört (siehe die Einleitung zum Kapitel).
 - *Wie half sich die alte syrische Übersetzung?* Sie zählt fünf Namen auf: Dewora, Barak, Gidon, Jiftach und Schimschon. Alle kennt man aus dem Buch Schoftim. Bedan ist verschwunden, Schmuel aber auch.
@@ -178,7 +178,7 @@ Hier steht der wichtigste Gedanke der Rede: Mit einem König gelten dieselben Be
   - Der Schluss versteht sich von selbst: So Daʿat Mikra, und Olam ha-Tanach nennt es als eine Möglichkeit. Aus der Drohung in V. 15 kann man ihn ergänzen: Dann wird es euch gut gehen. Auch in Ex 32,32 und 2 Sam 5,8 fehlt so ein „dann“.
   - Der Schluss steht schon da: So Raschi. *Wi-hejitem* (וִהְיִתֶם) heiße „dann werdet ihr bestehen“, ihr und euer König, lange Zeit. Bazak wendet ein, dass das Wort diese Bedeutung nicht hat.
   - „Dann werdet ihr dem Ewigen folgen“: Diesen Weg zeigt Olam ha-Tanach. Gott geht voran und rettet euch vor den Feinden.
-  - „… dann wird er euch retten“: So ergänzt Alter und beruft sich auf die Septuaginta. In ihrem geläufigen Text stehen diese Worte aber nicht. Dort endet der Vers damit, dass Volk und König „hinter dem Ewigen hergehen“.
+  - „… dann wird er euch retten“ (καὶ ἐξελεῖται ὑμᾶς): So ergänzt Alter und beruft sich auf die Septuaginta. In ihrem geläufigen Text stehen diese Worte aber nicht. Dort endet der Vers damit, dass Volk und König „hinter dem Ewigen hergehen“.
 - *Was heißt „nach dem Ewigen sein“?* *Achar* (אַחַר) bedeutet „hinter“. Hinter jemandem zu stehen heißt, ihm treu zu sein. So hieß es später, dass Jehuda „hinter David“ stand (2 Sam 2,10; Olam ha-Tanach). Das Volk folgt dem König, und beide folgen Gott.
 - *Wo standen diese Bedingungen schon?* Leibtag verweist auf Ex 23,21–22. Dort verspricht Gott einen Boten, der Israel ins Land führt, und verlangt: Hör auf seine Stimme, *schema be-kolo* (שְׁמַע בְּקֹלוֹ), widersetz dich nicht, *al tammer* (אַל־תַּמֵּר). Hier heißt es ähnlich: Ihr hört auf seine Stimme, *u-schmatem be-kolo* (וּשְׁמַעְתֶּם בְּקֹלוֹ), und widersetzt euch nicht, *we-lo tamru* (וְלֹא תַמְרוּ).
 
@@ -189,7 +189,7 @@ Hier steht der wichtigste Gedanke der Rede: Mit einem König gelten dieselben Be
   - Gegen eure Ältesten: So eine weitere Deutung bei Daʿat Mikra. Sie leiteten das Volk auch neben dem König.
   - Gegen die Toten: So die Rabbinen (bei Bazak). Die Schuld der Lebenden bringt auch den Verstorbenen Schande.
   - Ein Versprecher in der Erregung: So Bazak. „Eure Väter“ hatte Schmuel in V. 7–8 mehrmals gesagt, und das Wort kommt ihm hier noch einmal auf die Zunge.
-- *Eine Lesart:* „gegen euch und gegen euren König“, sagt die Septuaginta. Das passt gut zu V. 14 und V. 25, wo Volk und König ebenfalls zusammenstehen, und Alter folgt ihr. Olam ha-Tanach glaubt eher, dass die Übersetzer eine schwierige Stelle nach dem Vorbild von V. 14 deuteten. Dann lag ihnen derselbe Text vor wie uns.
+- *Eine Lesart:* „gegen euch und gegen euren König“ (ἐπὶ τὸν βασιλέα ὑμῶν), sagt die Septuaginta. Das passt gut zu V. 14 und V. 25, wo Volk und König ebenfalls zusammenstehen, und Alter folgt ihr. Olam ha-Tanach glaubt eher, dass die Übersetzer eine schwierige Stelle nach dem Vorbild von V. 14 deuteten. Dann lag ihnen derselbe Text vor wie uns.
 - *Wem klingt das ähnlich?* „Wenn ihr aber nicht hört“ leitet auch die großen Strafreden der Tora ein (Lev 26,14; Dtn 28,15; Daʿat Mikra).
 
 **16 „Und nun stellt euch hin und seht dieses Große, das der Ewige vor euren Augen tut!“**
@@ -237,7 +237,7 @@ Er nimmt nichts zurück, und trotzdem tröstet er. Auch Mosche sagte am Sinai: �
 - *Warum ist der Satz im Hebräischen so schwierig?* Wörtlich steht da: „Weicht nicht ab, *denn* hinter dem Nichtigen her“. Das kleine Wort *ki* (כִּי) stört.
   - Der Satz ist verkürzt: So Daʿat Mikra, das Targum und andere. Weicht nicht ab, denn *wenn ihr abweicht*, lauft ihr dem Nichtigen nach. Zwischen Gott und dem Nichts gibt es kein Drittes.
   - Ein Stolpern in der Erregung: So Bazak. In V. 21–22 steht *ki* viermal, und beim ersten Mal ist es zu früh.
-  - Ohne das Wort: So die Septuaginta: „Weicht nicht ab hinter die nichtigen Dinge her.“ Alter folgt ihr.
+  - Ohne das Wort: So die Septuaginta: „Weicht nicht ab hinter die nichtigen Dinge (ὀπίσω τῶν μηθὲν ὄντων) her.“ Alter folgt ihr.
 
 **22 „Denn der Ewige wird sein Volk nicht verstoßen, um seines großen Namens willen. Denn es hat dem Ewigen gefallen, euch zu seinem Volk zu machen.“**
 Nach all den Vorwürfen fällt der stärkste Trost des Kapitels. Er hängt nicht daran, ob das Volk ihn verdient (Daʿat Mikra).
@@ -257,7 +257,7 @@ Schmuel ist kein Richter mehr. Aber er lässt sein Volk nicht allein.
 - *Warum „auch ich“?* *Gam anochi* (גַּם אָנֹכִי) schließt an V. 22 an. Gott übersieht die Kränkung und verlässt euch nicht. Wie könnte ich, sein Diener, dann beleidigt sein? So eine Erklärung bei Daʿat Mikra. Ähnlich Ralbag: Das Volk hat Schmuel mit seiner Bitte gleichsam verworfen. Trotzdem will er es weiter den guten Weg lehren.
 - *Ist das nur großzügig?* Alter ist misstrauischer. Kaum ist der König bestätigt, stellt Schmuel ihn schon in den Schatten: Einen König habt ihr nun, aber brauchen werdet ihr weiter mich.
 - *Was ist der „gute und gerade Weg“?* *Ha-towa we-ha-jeschara* (הַטּוֹבָה וְהַיְשָׁרָה) sind Wörter aus der Tora: „Tu, was gerade und gut ist in den Augen des Ewigen“, *ha-jaschar we-ha-tow* (הַיָּשָׁר וְהַטּוֹב, Dtn 6,18; Daʿat Mikra).
-- *Eine Lesart:* Die Septuaginta fügt ein: „und ich werde dem Ewigen dienen“. Dann verspricht Schmuel auch für sich selbst, was er vom Volk verlangt.
+- *Eine Lesart:* Die Septuaginta fügt ein: „und ich werde dem Ewigen dienen“ (δουλεύσω τῷ κυρίῳ). Dann verspricht Schmuel auch für sich selbst, was er vom Volk verlangt.
 
 **24 „Nur fürchtet den Ewigen und dient ihm in Wahrheit, mit eurem ganzen Herzen. Denn seht, was er Großes an euch getan hat!“**
 - *Warum „nur“?* *Ach* (אַךְ) setzt eine Grenze. Verlasst euch nicht bloß auf mein Gebet und auf Gottes Versprechen. Euren Teil müsst ihr selbst tun (Daʿat Mikra).

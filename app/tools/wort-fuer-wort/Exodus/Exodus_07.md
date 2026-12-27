@@ -8,8 +8,8 @@
 **Für Fortgeschrittene**
 
 - **Wie ist „Gott“ gemeint?** (elohim, אֱלֹהִים) Raschi zur Stelle erklärt: „Richter und Herrscher“, der Pharao mit Plagen straft. Luzzatto hört einen Vergleich: Mosche spricht durch Aharon wie Gott durch einen Propheten. Ähnlich klang schon 4,16. **Davon hängt ab, ob das Wort Mosches Macht über den König meint oder nur sein Verhältnis zu Aharon.**
-- **Übersetzungen:** „Herr, Meister“: Targum Onkelos. „Gott“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig.
-- **Herkunft von „Prophet“** (newi'echa, נְבִיאֶךָ): HALOT verbindet *nawi* mit einem akkadischen Verb für „nennen, rufen“. Es heiße „der Verkünder“ oder, eher, „der Berufene“. Raschi denkt an „die Frucht der Lippen“ (niw sefatajim) in Jesaja 57,19. Die Aufgabe steht im Vers selbst: Ein *nawi* spricht für einen anderen. Darum sagt Targum Onkelos „Dolmetscher“ und Goldschmidt „Sprecher“.
+- **Übersetzungen:** „Herr, Meister“: Targum Onkelos. „Gott“: Hirsch, Buber-Rosenzweig, Alter, Propp. In der *Rolle* Gottes: NJPS. Alter hört Spott: Pharao hält sich selbst für einen Gott, und nun bekommt er einen vorgesetzt.
+- **Herkunft von „Prophet“** (newi'echa, נְבִיאֶךָ): HALOT verbindet *nawi* mit einem akkadischen Verb für „nennen, rufen“. Es heiße „der Verkünder“ oder, eher, „der Berufene“. Raschi denkt an „die Frucht der Lippen“ (niw sefatajim) in Jesaja 57,19. Die Aufgabe steht im Vers selbst: Ein *nawi* spricht für einen anderen. Darum sagt Targum Onkelos „Dolmetscher“, und Sarna erklärt „Sprecher“. Buber-Rosenzweig sagen „Künder“.
 
 Schlagworte: Übersetzungsfrage · Herkunft
 
@@ -23,7 +23,7 @@ Schlagworte: Übersetzungsfrage · Herkunft
 **Für Fortgeschrittene**
 
 - **Zweimal „reden“:** Zu wem Mosche redet, sagt der Vers nicht. Raschi zur Stelle verteilt es so: Mosche spricht jeden Auftrag einmal aus, wie er ihn gehört hat, Aharon legt ihn Pharao verständlich dar.
-- **„Dass er ziehen lasse“** (we-schillach, וְשִׁלַּח): Der Form nach „und er wird ziehen lassen“. Raschbam versteht das als Inhalt der Rede: Aharon soll verlangen, *dass* Pharao das Volk wegschickt. So geben es auch die sechs deutschen Übersetzungen. Wörtlich genommen wäre es schon die Zusage, dass er es am Ende tut.
+- **„Dass er ziehen lasse“** (we-schillach, וְשִׁלַּח): Der Form nach „und er wird ziehen lassen“. Raschbam versteht das als Inhalt der Rede: Aharon soll verlangen, *dass* Pharao das Volk wegschickt. So geben es auch Hirsch, Buber-Rosenzweig, Propp und die NJPS. Alter bleibt wörtlich: „und er *wird* wegschicken“. Dann ist es schon die Zusage, dass Pharao es am Ende tut.
 
 ## Exodus 7,3
 
@@ -38,7 +38,7 @@ Schlagworte: Übersetzungsfrage · Herkunft
 - **Die zweite: „stark, fest“** (chasak, חזק): Entweder *ist* das Herz stark (zuerst 7,13), oder Gott *macht* es stark (angekündigt in 4,21, erzählt ab 9,12). Hoffmann: Es lässt sich nicht einschüchtern.
 - **Die dritte: „schwer“** (kawed, כבד): Es *ist* schwer (7,14; 9,7), Pharao *macht* es schwer (8,11; 8,28; 9,34), und einmal sagt Gott, *er* habe es getan (10,1). Ein schweres Herz ist stumpf und nimmt nichts auf.
 - **Wer handelt?** Raschi zur Stelle beobachtet: Bei den ersten fünf Plagen heißt es nicht „der EWIGE machte stark“, sondern „Pharaos Herz war stark“. Alter sieht zwischen den drei Verben kaum einen Unterschied. **Davon hängt ab, ob der Vers einen Zwang von Anfang an ankündigt oder etwas, das Gott erst später tut.**
-- **Übersetzungen:** Gott *verhärtet*: Mendelssohn („abhärten“), Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Er *lässt* das Herz hart *sein*: Hirsch.
+- **Übersetzungen:** Gott *verhärtet*: Buber-Rosenzweig, Alter, Propp, NJPS. Er *lässt* das Herz hart *sein*: Hirsch. Propp erklärt „hart“ aber nicht als grausam: Gott gibt Pharao den *Mut*, nicht nachzugeben.
 
 Schlagworte: Leitwort · Übersetzungsfrage
 
@@ -52,6 +52,7 @@ Schlagworte: Leitwort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Meine Heere“** (ziw'otaj, צִבְאֹתַי): So nennt Gott ein Volk von Zwangsarbeitern. Zwei weitere Namen erklären, wer gemeint ist: „mein Volk, die Söhne Jisraels“. Daʿat Mikra hört in „mein Volk“ die Antwort auf 1,9, wo Pharao sie „das Volk der Söhne Jisraels“ nannte.
+- **Übersetzungen:** Jisrael *ist* das Heer: Buber-Rosenzweig, Hirsch, Alter, Propp, NJPS. Alter hört Ironie: Die Heere Gottes sind ein Haufen elender Sklaven. Gott führt sein Volk „*mit* seinem Heer“ (σὺν δυνάμει μου) heraus: Septuaginta. Für sie sind Heer und Volk zweierlei.
 
 Schlagworte: Wortwahl
 
@@ -109,11 +110,18 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **Schlange oder Krokodil?** (tannin, תַּנִּין) In 4,3 wurde Mosches Stab zu einem *nachasch*, der gewöhnlichen Schlange. *Tannin* ist ein größeres Wort. In Genesis 1,21 sind es die großen Seetiere. Cassuto denkt an ein Krokodil: Es passe zum Nil wie die Schlange zur Wüste. Dazu kommt Ezechiel 29,3: Dort heißt Pharao selbst so, als Tier im Nil. Für die Schlange spricht Deuteronomium 32,33, wo vom Gift der *tanninim* die Rede ist. HALOT und Raschi (zu Vers 10) entscheiden sich dafür. **Davon hängt ab, ob sich das Zeichen aus 4,3 wiederholt oder ob Pharao sein eigenes Bild vor sich sieht.**
-- **Übersetzungen:** „Schlange“: Mendelssohn, Zunz-Bibel, Philippson. „Riesenschlange“: Goldschmidt. „Otter“: Buber-Rosenzweig. „Krokodil“: Hirsch. Targum Onkelos behält das Wort bei.
+- **Übersetzungen:** „Otter“: Buber-Rosenzweig. „Krokodil“: Hirsch. Ein gehobenes Wort für „Schlange“ (*serpent*): Alter, Propp, NJPS. Propp denkt mit B. Jacob an die Kobra, das Zeichen der ägyptischen Könige. „Drache“ (δράκων): Septuaginta. „Seeungeheuer“ (κῆτος): Aquila. Targum Onkelos behält das Wort bei.
 - **Herkunft von „Tannin“** (תַּנִּין): Unsicher. Schon im Ugaritischen bezeichnet das Wort ein Meerungeheuer (HALOT).
-- **„Er wird“ oder „er werde“?** Der Jussiv kann die Folge nennen: „Wirfst du ihn, *so wird er* zum Tannin“ (Gesenius § 159d, Joüon S. 356). So übersetzen alle außer Buber-Rosenzweig („er werde“). Cassuto und Hoffmann hören einen Beschluss Gottes, wie das „es werde“ der Schöpfung.
+- **„Er wird“ oder „er werde“?** Der Jussiv kann die Folge nennen: „Wirfst du ihn, *so wird er* zum Tannin“ (Gesenius § 159d, Joüon S. 356). So übersetzen Hirsch und die NJPS. Beim Wunsch „er werde“ bleiben Buber-Rosenzweig, Alter und Propp. Cassuto und Hoffmann hören einen Beschluss Gottes, wie das „es werde“ der Schöpfung.
 
-Schlagworte: Tiere · Übersetzungsfrage · Jussiv
+**Für Profis**
+
+- **„Gebt *euch* ein Wunder“?**
+  - *Lesarten:* „Gebt *euch*“ (לכם) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt „gebt *uns*“ (δότε ἡμῖν), die Peschitta „gebt *mir*“. Außerdem haben der Samaritaner und die Septuaginta „ein *Zeichen* oder ein Wunder“ (אות או מופת, σημεῖον ἢ τέρας).
+  - *Wie kam es dazu?* „Uns“ (ἡμῖν) und „euch“ (ὑμῖν) unterscheiden sich im Griechischen nur im ersten Buchstaben. Vielleicht verschrieb sich erst ein griechischer Schreiber. Möglich ist auch ein hebräisches „uns“ (לנו), das die letzten Buchstaben von „gebt“ (תנו) wiederholt.
+  - *Urteil:* Propp bleibt bei „euch“ und beim kürzeren „ein Wunder“. In „mir“ sieht er nur eine naheliegende Verbesserung. Das „euch“ klingt für ihn gleichgültig: Eure Künste interessieren mich nicht, aber bitte, führt sie vor.
+
+Schlagworte: Tiere · Übersetzungsfrage · Jussiv · Textvarianten
 
 ## Exodus 7,10
 
@@ -136,9 +144,9 @@ Schlagworte: Tiere · Übersetzungsfrage · Jussiv
 **Für Fortgeschrittene**
 
 - **Herkunft von „Chartummim“** (chartumme mizrajim, חַרְטֻמֵּי מִצְרַיִם): HALOT führt eine ägyptische Ableitung an: der Titel des Vorlesepriesters, der auch als Magier galt. So nennt sie auch Sarna. Das Wort steht im Tanach elfmal, nur in Genesis 41, im Exodus und in Daniel. In Genesis 41,8 versagen sie vor Pharaos Traum.
-- **Übersetzungen:** Leute der *Schrift*: Mendelssohn, Hirsch, Goldschmidt. „Zeichendeuter“: Zunz-Bibel. „Geheimdeuter“: Philippson. „Magier“: Buber-Rosenzweig.
+- **Übersetzungen:** Leute der *Schrift*: Hirsch. „Magier“: Buber-Rosenzweig, NJPS. „Wahrsager“: Alter. Unübersetzt: Propp, als ägyptischer Titel.
 - **„Mit ihren Geheimkünsten“** (be-lahatehem, בְּלַהֲטֵיהֶם): Diese Form steht nur hier. In Vers 22 fehlt das He. HALOT hält beide für dasselbe Wort, von „verhüllen“. Ibn Esra denkt an „Flamme“ (lahat), also an blitzschnelle Täuschung. Raschi zur Stelle vergleicht *lahat* in Genesis 3,24, das kreisende Schwert, und versteht einen Zauberspruch.
-- **Übersetzungen:** Etwas *Geheimes*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Blendwerke“: Hirsch. Beschwörungen: Targum Onkelos.
+- **Übersetzungen:** Etwas *Geheimes*: Buber-Rosenzweig, Propp. „Blendwerke“: Hirsch. Beschwörungen oder *Zaubersprüche*: Targum Onkelos, Alter, NJPS.
 
 Schlagworte: Ägypten · Seltenes Wort · Herkunft
 
@@ -167,7 +175,7 @@ Schlagworte: Schreibung
 
 - **Niemand wird genannt:** Das Herz selbst ist Subjekt. Das Verb nennt keinen, der es stark *macht*. Ein starkes Herz ist zunächst nichts Böses. Nach Propp heißt es „fest entschlossen“. Raschbam nennt den Grund: Pharao meinte, auch Aharon habe nur gezaubert.
 - **„Blieb“ oder „wurde“?** Die Erzählform kann beides bedeuten. *Blieb* es fest, hat das Wunder nichts bewirkt. *Wurde* es fest, hat das Wunder ihn erst trotzig gemacht. Merwe übersetzt den Zustand: „war hart“ (S. 156).
-- **Übersetzungen:** „*Blieb*“: Zunz-Bibel, Hirsch. „*Wurde*“ fest: Targum Onkelos, Mendelssohn, Philippson, Buber-Rosenzweig. „*War* verstockt“: Goldschmidt.
+- **Übersetzungen:** „*Blieb*“ fest: Hirsch. „*Wurde*“ fest oder stark: Targum Onkelos, Buber-Rosenzweig („erstarkte“), Alter, NJPS. „*War* stark“: Propp. Er lehnt „hart“ hier ab, weil es nach Grausamkeit klingt.
 - **Ein Refrain:** „Stark war Pharaos Herz“ steht mit diesem Verb noch in 7,22, 8,15 und 9,35.
 
 Schlagworte: Übersetzungsfrage · Leitwort
@@ -182,7 +190,7 @@ Schlagworte: Übersetzungsfrage · Leitwort
 **Für Fortgeschrittene**
 
 - **Beiwort oder Verb?** *Kawed* kann heißen „ist schwer“ oder „ist schwer geworden“. Beides lautet gleich. Raschi zur Stelle entscheidet sich für das Beiwort, wie in 18,18. Raschbam zählt es zu den Verben, die einen Zustand am Menschen ausdrücken, wie „alt sein“. Er versteht: Pharao macht es sich selbst schwer. **Davon hängt ab, ob Gott einen Zustand beschreibt oder etwas, das eben geschehen ist.**
-- **Übersetzungen:** „Verstockt“: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. „Starr“: Goldschmidt. „Schwer zu bewegen“: Hirsch. „Ist schwer *geworden*“: Targum Onkelos.
+- **Übersetzungen:** „Verstockt“: Buber-Rosenzweig, ähnlich die NJPS. „Schwer zu bewegen“: Hirsch. „Fest“: Propp. Er versteht ein Organ, das nichts mehr aufnimmt. „Hart“: Alter. Ein „schweres Herz“ klänge für ihn nach Kummer. „Ist schwer *geworden*“: Targum Onkelos.
 
 Schlagworte: Leitwort · Übersetzungsfrage
 
@@ -225,7 +233,7 @@ Schlagworte: Leitwort · Wortspiel
 **Für Fortgeschrittene**
 
 - **Wer ist „ich“?** „So spricht der EWIGE“, also redet Gott. Den Stab „in meiner Hand“ hält aber ein Mensch. Nach Cassuto, Hoffmann und Propp gehen Sender und Bote hier ineinander über. Auch später heißt es beides: In 17,5 hat *Mosche* den Nil geschlagen, in 7,25 der *EWIGE*.
-- **Übersetzungen:** „Ich *schlage*“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Ich *lasse* schlagen“: Buber-Rosenzweig.
+- **Übersetzungen:** „Ich *schlage*“: Hirsch, Alter, Propp, NJPS. „Ich *lasse* schlagen“: Buber-Rosenzweig.
 
 Schlagworte: Sprecherwechsel
 
@@ -239,8 +247,15 @@ Schlagworte: Sprecherwechsel
 **Für Fortgeschrittene**
 
 - **„Sie werden es müde sein“** (we-nil'u, וְנִלְאוּ): Nifal von לאה, „müde werden“. HALOT versteht hier: „nicht mehr können“. Ebenso Raschbam. Er verweist auf die Männer vor Lots Tür in Genesis 19,11, wo dieselbe Wurzel steht. Raschi zur Stelle: Sie mühen sich, das Wasser wieder trinkbar zu machen. Vers 21 sagt schlicht „sie konnten nicht“.
-- **Übersetzungen:** Sie *ekeln* sich: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. Sie *geben es auf*: Hirsch. Sie werden es *müde*: Goldschmidt.
-- **Zusatz:** Der samaritanische Text erzählt danach, wie Mosche und Aharon die Botschaft Wort für Wort ausrichten. Der hebräische Text lässt das erschließen.
+- **Übersetzungen:** Es *widert* sie an: Buber-Rosenzweig. Sie *geben es auf*: Hirsch. Sie *können nicht*: Septuaginta (οὐ δυνήσονται), Alter, Propp, NJPS.
+- **Ein längerer Text:** Im samaritanischen Text wird die Botschaft gleich ausgerichtet (siehe unten).
+
+**Für Profis**
+
+- **Befohlen und ausgeführt: der lange Text der Plagen**
+  - *Lesarten:* Im hebräischen Text gibt Gott den Auftrag, und schon folgt die Plage. Der Samaritaner und eine Rolle aus Qumran (4QpaleoExodᵐ) erzählen dazwischen, wie Mosche und Aharon zu Pharao gehen und die Botschaft Wort für Wort sagen. Die Septuaginta hat den Zusatz nicht.
+  - *Wie kam es dazu?* Jemand wollte zeigen, dass Mosche genau tat, was ihm befohlen war. Wie die Rolle zeigt, war der lange Text nicht nur bei den Samaritanern verbreitet. Dasselbe geschieht bei den nächsten Plagen, zum Beispiel nach 7,29; 8,19 und 9,5.
+  - *Urteil:* Propp hält den langen Text für eine Ergänzung und den knappen hebräischen für ursprünglich.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -254,10 +269,18 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Nil“ in der Mehrzahl:** *Je'or* ist der Name des Nils. Die Mehrzahl meint seine Arme und Kanäle im Norden des Landes (HALOT).
-- **„Und in Holz und in Stein“** (u-wa-ezim u-wa-awanim, וּבָעֵצִים וּבָאֲבָנִים): Das Hebräische nennt nur das Material. Ergänzt wird „Gefäße“. So verstehen es Targum Onkelos, Raschi, HALOT und alle sechs deutschen Übersetzungen. Cassuto erwägt eine andere Deutung: „Holz und Stein“ sind oft Götterbilder. **Davon hängt ab, ob die Plage bis in die Küchen reicht oder bis in die Tempel.**
+- **„Und in Holz und in Stein“** (u-wa-ezim u-wa-awanim, וּבָעֵצִים וּבָאֲבָנִים): Das Hebräische nennt nur das Material. Ergänzt wird „Gefäße“. So verstehen es Targum Onkelos, Raschi und HALOT. Cassuto erwägt eine andere Deutung: „Holz und Stein“ sind oft Götterbilder. **Davon hängt ab, ob die Plage bis in die Küchen reicht oder bis in die Tempel.**
 - **Ein Wort aus der Schöpfung:** „Ansammlung von Wasser“ (mikwe) steht auch in Genesis 1,10. Dort nennt Gott sie „Meere“.
+- **Übersetzungen:** In *Gefäßen* aus Holz und Stein: Hirsch, Buber-Rosenzweig, NJPS. In *Bäumen und Steinen*: Alter. Neben Strömen und Teichen erwartet er Natur und keinen Hausrat. In *Balken und Steinen*, also in den Häusern selbst: Propp. Sarna erwägt eine Redewendung für „überall“.
 
-Schlagworte: Wasser · Ergänzung
+**Für Profis**
+
+- **Befehl oder schon Bericht?**
+  - *Lesarten:* „Und Blut *wird sein*“ (והיה דם) hat der hebräische Text. Es gehört noch zu Gottes Rede. „Und das Blut *war*“ (ויהי הדם) hat der Samaritaner, ähnlich die Septuaginta (καὶ ἐγένετο αἷμα). Dort ist die Plage schon da, bevor Aharon den Stab hebt.
+  - *Wie kam es dazu?* Waw und Jod sahen sich in den Handschriften sehr ähnlich, und das He rutschte zum nächsten Wort. Dazu kommt Vers 21, wo genau dieser Satz steht: „Und das Blut war im ganzen Land Mizrajim.“
+  - *Urteil:* Propp hat kaum Zweifel, dass der hebräische Text richtig ist. Die andere Lesart bringt die Reihenfolge durcheinander.
+
+Schlagworte: Wasser · Ergänzung · Textvarianten
 
 ## Exodus 7,20
 
@@ -269,7 +292,7 @@ Schlagworte: Wasser · Ergänzung
 **Für Fortgeschrittene**
 
 - **„Er hob *mit* dem Stab“** (wajarem ba-matte, וַיָּרֶם בַּמַּטֶּה): Der Stab ist, was er hebt. Ist das Objekt ein Werkzeug, kann *be-* statt *et* stehen (Joüon S. 418). In 14,16 steht der Stab ohne *be-*.
-- **Wer ist „er“?** Eben waren es zwei. Nach Vers 19 ist es Aharon. So ergänzen die Peschitta und Mendelssohn.
+- **Wer ist „er“?** Eben waren es zwei. Nach Vers 19 ist es Aharon. So ergänzt die Peschitta, und so erklären es Alter und Propp.
 
 Schlagworte: Präposition be-
 
@@ -332,6 +355,7 @@ Schlagworte: Schreibung
 
 - **„Nachdem der EWIGE geschlagen hatte“** (achare hakkot, אַחֲרֵי הַכּוֹת): Infinitiv Hifil mit Subjekt *und* Objekt, ganz ohne gebeugtes Verb. Subjekt ist nun der EWIGE, obwohl der Stab in Vers 20 von Menschenhand geführt wurde.
 - **Vierzehnmal „Nil“:** Von Vers 14 bis 25 steht *je'or* vierzehnmal, also zweimal sieben. Das hat Cassuto beobachtet.
+- **Übersetzungen:** Ein eigener Satz: Hirsch, Buber-Rosenzweig, Alter. Mit Vers 26 verbunden, „*als* sieben Tage vergangen waren …, sprach der EWIGE“: NJPS. Auch Propp hält das für wahrscheinlicher. **Davon hängt ab, ob das Blut sieben Tage blieb oder ob nach sieben Tagen die nächste Plage kam.**
 
 ## Exodus 7,26
 
@@ -342,7 +366,7 @@ Schlagworte: Schreibung
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen zu „komm“** (bo, בֹּא): „Komm“: Hirsch, Buber-Rosenzweig. „Geh“, „geh hinein“, „begib dich“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen zu „komm“** (bo, בֹּא): „Komm“: Hirsch, Buber-Rosenzweig, Alter, Propp. „Geh“: NJPS. Propp erklärt den Unterschied zu 7,15: „Komm“ meint ein Treffen im Haus, „geh“ eines im Freien.
 - **Ein Muster:** Raschbam sieht, dass immer zwei Plagen angekündigt werden und die dritte ohne Warnung kommt: Blut und Frösche mit Warnung, *kinnim* ohne.
 
 Schlagworte: Aufbau
@@ -384,6 +408,13 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„An dir“, „über dich“ oder „in dich“?** *Be-* heißt zuerst „in“. Raschi zur Stelle nimmt es wörtlich: Die Frösche dringen in die Leiber ein und quaken dort (Sota 11). Cassuto lässt sie an den Menschen hochklettern.
-- **Übersetzungen:** „*An* dir“ oder „an dich“: Mendelssohn, Hirsch, Buber-Rosenzweig. „*Über* dich“: Zunz-Bibel, Goldschmidt. „*Auf* dich“: Philippson.
+- **Übersetzungen:** „*An* dir“ oder „an dich“: Hirsch, Buber-Rosenzweig. „*Auf* dich“: Alter, Propp, NJPS. Propp folgt Luzzatto: Die Frösche klettern an den Menschen hoch und bleiben vielleicht in den Kleidern hängen.
 
-Schlagworte: Präposition be-
+**Für Profis**
+
+- **Wer kommt zuerst, Volk oder Diener?**
+  - *Lesarten:* Der hebräische Text hat „an dir und an deinem Volk und an *allen* deinen Dienern“, ebenso der Samaritaner. Die Septuaginta stellt um und lässt „alle“ weg: „über dich und über deine Diener und über dein Volk“ (ἐπὶ τοὺς θεράποντάς σου καὶ ἐπὶ τὸν λαόν σου). Die Peschitta nennt nur „dein ganzes Volk“.
+  - *Wie kam es dazu?* Eine Liste, die in den Plagen oft wiederkehrt, gerät leicht durcheinander. Propp erwägt auch einen Sprung des Auges: „Und an“ (וב) steht vor jedem Glied. Ein ausgelassenes Glied wurde dann an der falschen Stelle nachgetragen.
+  - *Urteil:* Propp folgt hier der Septuaginta. Ihr Text ist kürzer, und die Reihenfolge Pharao, Diener, Volk ist auch sonst die übliche.
+
+Schlagworte: Präposition be- · Textvarianten

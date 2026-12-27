@@ -184,7 +184,7 @@ Nun beginnt eine Szene mit strengem Aufbau. Dreimal steht der Engel im Weg, drei
 **24–25 Der Engel steht in einem Hohlweg zwischen Weinbergen, mit einer Mauer auf jeder Seite. Die Eselin drückt sich an die Wand und quetscht Bilams Fuß. Er schlägt sie wieder.**
 Der Raum wird enger: von der Straße auf den Pfad, vom Pfad an eine Stelle ohne Ausweg. Alter liest das als Bild dafür, dass Mensch und Tier in Gottes Plan stecken und nicht herauskommen. Auch Bilam trifft es immer empfindlicher. Zuerst ist es ein Umweg, dann Schmerz, zuletzt geht nichts mehr. Die Mauern sind aus aufgeschichteten Steinen, wie sie in Weinbergen üblich waren (Alter, Milgrom). Raschbam verbindet die Verletzung mit 23,3: Seither habe Bilam gehinkt.
 - *Warum schlägt er diesmal?* Beim ersten Mal sollte der Schlag das Tier lenken. Jetzt nennt der Text keinen Zweck mehr, es ist Wut (Milgrom). Der Netziv unterscheidet feiner: erst ein Klaps, der gar nicht schmerzen sollte, dann ein harter Schlag, damit sie gerade geht.
-- *Wie schmal ist der Weg?* Das Wort *mischol* (מִשְׁעוֹל) steht in der Bibel nur hier. Man verbindet es meist mit *schaal*, „Fußsohle“ (שַׁעַל), oder mit *schoal*, „hohle Hand“ (שֹׁעַל). Dann wäre es ein Pfad, kaum breiter als ein Fuß oder eine Hand. Die Septuaginta denkt an Ackerfurchen, auf denen man geht (Olam ha-Tanach).
+- *Wie schmal ist der Weg?* Das Wort *mischol* (מִשְׁעוֹל) steht in der Bibel nur hier. Man verbindet es meist mit *schaal*, „Fußsohle“ (שַׁעַל), oder mit *schoal*, „hohle Hand“ (שֹׁעַל). Dann wäre es ein Pfad, kaum breiter als ein Fuß oder eine Hand. Die Septuaginta denkt an Ackerfurchen (αὔλαξιν), auf denen man geht (Olam ha-Tanach).
 
 **26–27 Der Engel geht noch einmal voraus und stellt sich an eine Stelle, wo man weder nach rechts noch nach links kann. Die Eselin legt sich unter Bilam hin. Er wird zornig und schlägt sie mit dem Stock.**
 „Zürnen“ (וַיִּחַר־אַף) stand in V. 22 von Gott, nun steht es von Bilam (Milgrom). Der eine hat Grund dazu, der andere nicht. Den Stock erwähnt die Tora erst jetzt. Vorher schlug er wohl mit einer Rute oder einem Riemen (Ibn Esra) oder mit der bloßen Hand (Netziv; auch Milgrom erwägt es). Der große Magier, der ein Volk mit Worten bezwingen soll, muss zum Knüppel greifen (Daʿat Mikra).
@@ -227,7 +227,7 @@ Der Vorwurf kommt überraschend, denn Bilam konnte den Engel nicht sehen. Sforno
   - Ins Verderben stürzen: So Luzzatto nach dem Arabischen.
   - Kopflos rennen: So der Netziv. Dein Weg führt dich immer schneller gegen meinen Willen.
   - Zittern machen: So Sforno. Mein Auftreten ließ alles ringsum beben, nur dich nicht.
-  - „Der Auftrag missfällt mir“: So die Übersetzung bei Milgrom, gestützt auf Onkelos. Septuaginta und Samaritanus lesen dazu passend „dein Weg“ (דַּרְכְּךָ).
+  - „Der Auftrag missfällt mir“: So die Übersetzung bei Milgrom, gestützt auf Onkelos. Septuaginta und Samaritanus lesen dazu passend „dein Weg“ (ἡ ὁδός σου, דַּרְכְּךָ).
 
 **33 „Die Eselin sah mich und wich mir dreimal aus. Wäre sie nicht ausgewichen, so hätte ich dich getötet und sie am Leben gelassen.“**
 Der Engel gibt Bilam die eigenen Worte zurück (V. 29). Der Reiter wollte die Eselin töten, dabei hat sie ihm das Leben gerettet (Alter, Milgrom). Ramban fasst es so: Ihr Ausweichen diente nur dir, und du hast Gutes mit Bösem vergolten. Die Wendung „dich töten, sie leben lassen“ (הָרַגְתִּי … הֶחֱיֵיתִי) erinnert Alter an Awrams Sorge in Ägypten (Gen 12,12). Das Verhältnis des Erzvaters und seiner Frau, übertragen auf den Seher und seine Eselin, hält er für bewussten Humor.

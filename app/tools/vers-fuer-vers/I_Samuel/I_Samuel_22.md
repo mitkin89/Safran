@@ -54,7 +54,7 @@ Mitten auf der Flucht sorgt David zuerst für seine Eltern. Jischai war schon fr
   - Weil es dem König nützte: David und seine Kämpfer waren für Moab ein Werkzeug gegen Schaul, meint Olam ha-Tanach. Ebenso nahm der Pharao später Hadad und Jerowam auf, zwei Gegner Schlomos (1 Kön 11,17–22.40).
 - *Was heißt „bis ich weiß, was Gott mit mir tun wird“?* David ist gesalbt (16,13). Trotzdem sagt er nicht: „bis ich König bin“. Leibtag hört hier einen Grundton der ganzen Fluchtgeschichte: Ob er König wird, ist Gottes Sache. Davids Sache ist es, richtig zu handeln. Auch Jaakow hatte Gottes Zusage und fürchtete doch, sie nicht mehr zu verdienen (Gen 32,11).
 - *Wo lag Mizpe?* *Mizpe Moab* (מִצְפֵּה מוֹאָב), „Ausblick von Moab“, kommt nur hier vor, und niemand kennt den Ort. Offenbar wohnte dort der König. Manche denken an Kir-Moab, die Hauptfestung im Süden des Landes, das heutige Kerak (Daʿat Mikra, Olam ha-Tanach).
-- *„Hinausgehen“ bei euch?* Wörtlich sagt David: „Mein Vater und meine Mutter mögen *hinausgehen* bei euch“, *jeze* (יֵצֵא). Gemeint ist: ihren Ort verlassen und bei euch leben. Oder: sich bei euch offen auf der Straße bewegen, denn in Jehuda mussten sie sich verstecken (beides Daʿat Mikra). Die Septuaginta sagt einfach „sie mögen bei dir *sein*“, die Peschitta „sie mögen bei euch *wohnen*“.
+- *„Hinausgehen“ bei euch?* Wörtlich sagt David: „Mein Vater und meine Mutter mögen *hinausgehen* bei euch“, *jeze* (יֵצֵא). Gemeint ist: ihren Ort verlassen und bei euch leben. Oder: sich bei euch offen auf der Straße bewegen, denn in Jehuda mussten sie sich verstecken (beides Daʿat Mikra). Die Septuaginta sagt einfach „sie mögen bei dir *sein*“ (γινέσθωσαν), die Peschitta „sie mögen bei euch *wohnen*“.
 
 **4 Er bringt sie vor den König von Moab, und sie bleiben bei ihm, solange David in der Bergfestung ist.**
 Der König ist einverstanden. *Wa-janchem* (וַיַּנְחֵם) heißt „er führte sie hin“, mit demselben Verb wie in Ex 13,17, wo Gott Israel nicht den kurzen Weg führte, *nacham* (נָחָם; Daʿat Mikra).
@@ -79,7 +79,7 @@ Ausgerechnet dorthin, wo Schaul herrscht, soll er zurück. Und David geht, ohne 
   - Manche denken an das Dorf Charas im Hügelland, etwa vier Kilometer östlich von Keïla. Dafür gibt es keinen Beleg (Olam ha-Tanach).
   - Es könnte derselbe Ort sein wie Chorscha bei Sif (23,15), wenn sch und t vertauscht wurden. Das schlägt Olam ha-Tanach vor. Daʿat Mikra führt es als Meinung anderer an, findet den Lautwechsel aber schwierig.
   - Vielleicht war es gar kein Wald: Daʿat Mikra erwägt, dass *jaar* (יַעַר) hier wie ein ähnliches arabisches Wort steiniges, unwegsames Gelände meint.
-  - Die Septuaginta hat keinen Wald, sondern eine *Stadt* „Sarich“. „Wald“, *jaar* (יַעַר), und „Stadt“, *ir* (עִיר), sehen im Hebräischen ähnlich aus.
+  - Die Septuaginta hat keinen Wald, sondern eine *Stadt* „Sarich“ (ἐν πόλει Σαριχ). „Wald“, *jaar* (יַעַר), und „Stadt“, *ir* (עִיר), sehen im Hebräischen ähnlich aus.
   - Josephus schreibt „Stadt Saris“. Daʿat Mikra überlegt, ob er einen Ort in der Gegend von Kirjat-Jearim meint, den die griechische Übersetzung von Jos 15 nennt.
 - *Was macht der Midrasch aus dem Namen?* Er hört in *Charet* (חָרֶת) das Wort für eine trockene Tonscherbe. Der Ort war ausgedörrt, und Gott machte ihn für David feucht und fruchtbar. So versteht der Midrasch die „grünen Auen“, *neot desche* (נְאוֹת דֶּשֶׁא), in Ps 23,2 (Midrasch Tehillim 23, bei Daʿat Mikra).
 
@@ -111,20 +111,20 @@ Schaul fühlt sich von allen verlassen. Der größte Schmerz ist sein eigener So
 - *Welches Wort kehrt wieder?* „Das Ohr aufdecken“, *gole et osni* (גֹּלֶה אֶת־אָזְנִי), also ein Geheimnis verraten. Schaul sagt es zweimal in diesem Vers und noch einmal in V. 17 (Daʿat Mikra). Alter erkennt darin seine tiefste Not: Immer glaubt er, dass man ihm das Entscheidende verschweigt.
 - *„Keinem tut es leid“:* Wörtlich: Keiner ist „krank“ meinetwegen, *chole* (חֹלֶה). Neben *gole* (גֹּלֶה), „der verrät“, ist das ein Wortspiel (Bazak).
 - *Wer „lauert auf“?* David, meint Schaul, um ihm die Herrschaft zu nehmen (Daʿat Mikra). Olam ha-Tanach denkt an Jonatan: Er horche heimlich, was Schaul plant, und melde es David. In der Tora beginnt so die Beschreibung eines Mordes: Jemand hasst einen anderen und „lauert ihm auf“, *we-araw lo* (וְאָרַב לוֹ, Dtn 19,11; Daʿat Mikra). Hier steht *le-orew* (לְאֹרֵב).
-- *Alte Textzeugen:* Die Septuaginta liest hier und in V. 13 statt „zum Auflauern“, *le-orew* (לְאֹרֵב), „zum *Feind*“. Im Hebräischen unterscheiden sich die beiden Wörter nur in einem Buchstaben, r (ר) oder j (י). Olam ha-Tanach hält den überlieferten Text für besser und meint, der Übersetzer habe sich einfacher ausdrücken wollen.
+- *Alte Textzeugen:* Die Septuaginta liest hier und in V. 13 statt „zum Auflauern“, *le-orew* (לְאֹרֵב), „zum *Feind*“ (εἰς ἐχθρόν). Im Hebräischen unterscheiden sich die beiden Wörter nur in einem Buchstaben, r (ר) oder j (י). Olam ha-Tanach hält den überlieferten Text für besser und meint, der Übersetzer habe sich einfacher ausdrücken wollen.
 
 **9 Da antwortet Doeg, der Edomiter, der bei den Dienern Schauls steht: „Ich habe den Sohn Jischais nach Nov kommen sehen, zu Achimelech, dem Sohn Achituws.“**
 Einer bricht das Schweigen. Doeg war in Nov gewesen, als David dort um Hilfe bat (21,8).
 - *Warum meldet er es erst jetzt?* Bazak zieht zwei Schlüsse. Offenbar wusste Doeg, dass Achimelech nichts Schlimmes getan hatte, sonst wäre er gleich zum König gegangen. Und jetzt hat er selbst Grund zur Angst: Er hat David zuletzt gesehen und nichts gesagt. Also lenkt er den Verdacht auf einen anderen.
 - *Welche Tricks benutzt er?*
   - Er redet wie Schaul: Auch er sagt „Sohn Jischais“ (Daʿat Mikra, Bazak, Olam ha-Tanach).
-  - Er lässt den Titel weg: Achimelech war „der Priester“, *ha-kohen* (הַכֹּהֵן, 21,2). Doeg erwähnt es nicht, damit der Mann kleiner wirkt (Daʿat Mikra, Bazak, Olam ha-Tanach). In der Septuaginta und in der Peschitta steht der Titel auch in unserem Vers.
+  - Er lässt den Titel weg: Achimelech war „der Priester“, *ha-kohen* (הַכֹּהֵן, 21,2). Doeg erwähnt es nicht, damit der Mann kleiner wirkt (Daʿat Mikra, Bazak, Olam ha-Tanach). In der Septuaginta und in der Peschitta steht der Titel (τὸν ἱερέα) auch in unserem Vers.
   - Er verschweigt das Wichtigste: David hatte behauptet, im Auftrag des Königs zu kommen (21,3). Achimelech half ihm also in gutem Glauben. Davon sagt Doeg kein Wort (Daʿat Mikra mit Malbim, Olam ha-Tanach).
 - *Welches Amt hatte Doeg?* *Nizzaw al awdei Schaul* (נִצָּב עַל־עַבְדֵי־שָׁאוּל) kann zweierlei heißen.
   - Er stand *über* den Dienern Schauls, war also ihr Vorgesetzter: So Daʿat Mikra mit Radak und der aramäischen Übersetzung.
   - Er stand *neben* ihnen: So Mezudot (bei Daʿat Mikra und Olam ha-Tanach). Für diese Deutung spricht, dass man einen Fremden kaum über alle gesetzt hätte (M. Z. Segal bei Olam ha-Tanach).
 - *Meinte er es vielleicht gut?* Daʿat Mikra nimmt es an. Doeg hielt David wohl ehrlich für einen Aufständischen, den man melden muss. Entschuldigt ist er damit nicht. In seinem Eifer für Schaul berichtete er ungenau: Dass David allein floh und Achimelech nichts davon wusste, sagte er nicht. So heizte er Schauls Eifersucht an (Einleitung).
-- *Alte Textzeugen:* In der Septuaginta ist Doeg hier und in V. 18 und 22 ein *Syrer*, also ein Aramäer, und er hat Schauls *Maultiere* unter sich. „Edomiter“, *ha-adomi* (הָאֲדֹמִי), und „Aramäer“ sind in hebräischer Schrift leicht zu verwechseln, weil d (ד) und r (ר) fast gleich aussehen.
+- *Alte Textzeugen:* In der Septuaginta ist Doeg hier und in V. 18 und 22 ein *Syrer* (ὁ Σύρος), also ein Aramäer, und er hat Schauls *Maultiere* (τὰς ἡμιόνους) unter sich. „Edomiter“, *ha-adomi* (הָאֲדֹמִי), und „Aramäer“ sind in hebräischer Schrift leicht zu verwechseln, weil d (ד) und r (ר) fast gleich aussehen.
 
 **10 „Der hat für ihn den Ewigen befragt. Wegzehrung hat er ihm gegeben, und auch das Schwert des Philisters Goliat hat er ihm gegeben.“**
 Drei Anklagen, die schwerste zuerst. „Er hat ihm gegeben“, *natan lo* (נָתַן לוֹ), sagt Doeg gleich zweimal, damit es nach viel klingt (Daʿat Mikra, Bazak, Olam ha-Tanach).
@@ -149,7 +149,7 @@ Sie kommen, ohne zu ahnen, was sie erwartet.
 Zwei kurze Sätze, zwei verschiedene Menschen.
 - *Was ist an der Anrede so grob?* Vor Schaul steht der oberste Priester des Landes. Er nennt ihn weder beim Namen noch beim Titel, nur „Sohn Achituws“, *ben Achituw* (בֶּן־אֲחִיטוּב). So hat er auch David zum „Sohn Jischais“ gemacht (Alter, Bazak, Daʿat Mikra).
 - *Heißt* na *nicht „bitte“?* *Schema na* (שְׁמַע־נָא) kann eine höfliche Bitte sein. Hier heißt es scharf: „Jetzt hör zu!“ Genauso begann Schaul bei seinen Leuten, *schimu na* (שִׁמְעוּ־נָא, V. 7; Daʿat Mikra, Bazak).
-- *Wie antwortet der Priester?* „Hier bin ich“, *hineni* (הִנְנִי), sagt auch Awraham, wenn Gott ihn ruft (Gen 22,1). Es ist ein Wort der Demut und der Bereitschaft (Raschi bei Daʿat Mikra). Mit „mein Herr“ dahinter steht es nur an dieser Stelle, und Daʿat Mikra hört darin Treue. In der Septuaginta sagt Achimelech sogar: „Hier bin ich, *sprich*, Herr.“
+- *Wie antwortet der Priester?* „Hier bin ich“, *hineni* (הִנְנִי), sagt auch Awraham, wenn Gott ihn ruft (Gen 22,1). Es ist ein Wort der Demut und der Bereitschaft (Raschi bei Daʿat Mikra). Mit „mein Herr“ dahinter steht es nur an dieser Stelle, und Daʿat Mikra hört darin Treue. In der Septuaginta sagt Achimelech sogar: „Hier bin ich, *sprich* (λάλει), Herr.“
 
 **13 Schaul sagt zu ihm: „Warum habt ihr euch gegen mich verschworen, du und der Sohn Jischais? Du hast ihm Brot und ein Schwert gegeben und Gott für ihn befragt, damit er sich gegen mich erhebt und mir auflauert, so wie heute!“**
 Schaul prüft nicht, ob es wahr ist. Er fragt nur noch, warum. Daʿat Mikra vergleicht es mit einem Verhör, bei dem man dem Beschuldigten sagt: Wir wissen schon alles, erkläre uns nur noch deine Gründe.
@@ -169,7 +169,7 @@ Achimelech verteidigt zuerst nicht sich, sondern David. Er sagt damit: Wie hätt
   - Geehrt in deinem Haus, *we-nichbad be-wetecha* (וְנִכְבָּד בְּבֵיתֶךָ).
 - *Was heißt das dritte Lob?*
   - „Er gehorcht dir“: So Raschi und Radak, ähnlich Daʿat Mikra. *Sar* kommt dann von „sich hinwenden“.
-  - „Er befehligt deine Leibwache“: So Alter und Olam ha-Tanach, erwogen auch bei Bazak. *Mischmaat* ist die Truppe, die dem König am nächsten steht. In 2 Sam 23,23 setzt David Benajahu über sie, *el mischmato* (אֶל־מִשְׁמַעְתּוֹ). Die Septuaginta und die aramäische Übersetzung verstehen *sar* als „Oberster“.
+  - „Er befehligt deine Leibwache“: So Alter und Olam ha-Tanach, erwogen auch bei Bazak. *Mischmaat* ist die Truppe, die dem König am nächsten steht. In 2 Sam 23,23 setzt David Benajahu über sie, *el mischmato* (אֶל־מִשְׁמַעְתּוֹ). Die Septuaginta und die aramäische Übersetzung verstehen *sar* als „Oberster“ (ἄρχων).
   - Das Wort *mischmaat* (hier *mischmatecha*, מִשְׁמַעְתֶּךָ) steht auch außerhalb der Bibel: König Mescha von Moab schreibt auf seinem Stein (9. Jh. v.), ganz Diwon sei *mischmaat*, also ihm gehorsam (Daʿat Mikra).
 - *Und wie erzählt es Josephus?* Bei ihm erklärt der Priester noch deutlicher: Hätte ich David eine Bitte abgeschlagen, dann hätte ich ja dir widersprochen, nicht ihm (Altertümer 6,12,5, bei Daʿat Mikra).
 
@@ -207,7 +207,7 @@ Ein ganzer Hof verweigert dem König den Gehorsam. Das ist der einzige Lichtblic
   - Er kommt nicht darum herum: Seine Leute wissen ja, wen sie da töten sollen. Darum liefert er gleich eine Begründung mit (Olam ha-Tanach).
   - Er spottet: So A. S. Hartom (bei Daʿat Mikra). Solche Leute verdienen den Namen „Priester des Ewigen“ gar nicht.
 - *Ist die Begründung wahr?* Nein. Dass David auf der Flucht war, wussten sie eben nicht (V. 15). Alter sieht einen Kranken, der überall Verschwörer findet: erst der Sohn, dann die Diener, nun „auch“, *gam* (גַם), die Priester.
-- *„Sein Ohr“ oder „mein Ohr“?* Geschrieben steht אזנו, „sein Ohr“, gelesen wird *osni* (אָזְנִי), „mein Ohr“: Sie haben es *mir* nicht verraten. So verstehen es auch Septuaginta, Targum und Peschitta.
+- *„Sein Ohr“ oder „mein Ohr“?* Geschrieben steht אזנו, „sein Ohr“, gelesen wird *osni* (אָזְנִי), „mein Ohr“: Sie haben es *mir* nicht verraten. So verstehen es auch Septuaginta (τὸ ὠτίον μου), Targum und Peschitta.
 
 **18 Da sagt der König zu Doeg: „Dann tritt du vor und stoß die Priester nieder!“ Und Doeg, der Edomiter, tritt vor und stößt die Priester nieder. Er tötet an jenem Tag fünfundachtzig Männer, die den leinenen Efod trugen.**
 Was kein Israelit tun will, tut der Fremde. *Du*, *atta* (אַתָּה), sagt Schaul betont, und der Erzähler betont zurück: *er*, *hu* (הוּא), hat es getan (Daʿat Mikra, ähnlich Alter).
@@ -257,7 +257,7 @@ Genau einer. In 2,33 hatte es geheißen: „Einen lasse ich dir“ (vgl. Daʿat 
 Für ihn ist nicht Doeg der Täter, sondern Schaul. Wer den Befehl gibt, der hat getötet.
 - *Welches Wort benutzt er?* Bisher hieß es „niederstoßen“, *paga* (hier *wa-jifga*, וַיִּפְגַּע, V. 18), und „schlagen“, *hikka* (הִכָּה, V. 19). Jetzt steht das nackte Wort „töten“, *harag* (הָרַג; Alter).
 - *Wen hat er getötet?* „Die Priester des Ewigen“, *kohanei Adonai* (כֹּהֲנֵי יְהוָה). So hatte Schaul selbst sie genannt (V. 17).
-- *Alte Textzeugen:* Die Septuaginta sagt „*alle* Priester des Ewigen“.
+- *Alte Textzeugen:* Die Septuaginta sagt „*alle* (πάντας) Priester des Ewigen“.
 
 **22 David sagt zu Ewjatar: „Ich wusste es schon an jenem Tag, als Doeg, der Edomiter, dort war: Er wird es Schaul ganz bestimmt sagen. Ich bin schuld am Tod aller aus der Familie deines Vaters.“**
 David hätte sagen können: Schaul war es, Doeg war es. Er sagt: *ich*, *anochi* (אָנֹכִי).
@@ -276,7 +276,7 @@ Auf das Schuldbekenntnis folgt die Tat. David kann die Toten nicht zurückbringe
 - *Wer trachtet wem nach dem Leben?*
   - Derselbe Mann verfolgt uns beide, nämlich Schaul: So Daʿat Mikra mit der aramäischen Übersetzung und Raschi.
   - Wer dich töten will, muss zuerst mich töten: So Radak als weitere Möglichkeit (bei Daʿat Mikra). Er dreht den Satz um. David verspricht, Ewjatar zu schützen wie sich selbst.
-  - In der Septuaginta geht es um ein Versteck: „Wo ich für mein Leben einen Ort suche, da suche ich auch einen für deines.“
+  - In der Septuaginta geht es um ein Versteck: „Wo ich für mein Leben einen Ort (τόπον) suche, da suche ich auch einen für deines.“
 - *Was heißt „in Hut“?* *Mischmeret* (מִשְׁמֶרֶת) ist etwas, das man aufbewahrt und bewacht. David sagt also: Du bist mir anvertraut (Daʿat Mikra).
 - *Hält David sein Wort?* Ja. Ewjatar bleibt bis zu Davids Tod sein Priester und teilt alles, was David durchmacht. Als er am Ende den falschen Thronfolger unterstützt, lässt Schlomo ihn deswegen leben: „Du hast alles mitgelitten, was mein Vater gelitten hat“ (1 Kön 2,26; Daʿat Mikra).
 - *Wer steht am Ende bei wem?* Schaul hat das Heer, die Beamten und das Land. David hat vierhundert Männer in Not, einen Propheten und einen geretteten Priester. Welcher von beiden der künftige König ist, sieht man hier schon.

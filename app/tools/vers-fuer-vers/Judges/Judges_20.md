@@ -74,7 +74,7 @@ Erst wenn die Sache erledigt ist, gehen sie heim. „Zelt“, *ohel* (אֹהֶל
 - *Wozu wird gelost?* Im Hebräischen stehen nur zwei Wörter ohne Verb: „gegen sie, mit dem Los“, *aleha be-goral* (עָלֶיהָ בְּגוֹרָל).
   - Um den ersten Stamm zu bestimmen: So Daʿat Mikra und wohl auch Olam ha-Tanach. In V. 18 wird genau danach gefragt. Das Wort „gegen sie“, *aleha* (עָלֶיהָ), ist nach Daʿat Mikra ein Schlachtruf: Auf, gegen die Stadt!
   - Um Gott zu fragen, ob man überhaupt gegen einen Bruderstamm kämpfen darf: Das hält Sasson für möglich. Die Antwort „ja“ setze der nächste Satz dann schon voraus.
-  - In der Septuaginta, der alten griechischen Übersetzung, ist der Satz vollständig: „Wir wollen gegen sie *hinaufziehen* nach dem Los“ (Olam ha-Tanach, Sasson).
+  - In der Septuaginta, der alten griechischen Übersetzung, ist der Satz vollständig: „Wir wollen gegen sie *hinaufziehen* (ἀναβησόμεθα) nach dem Los“ (Olam ha-Tanach, Sasson).
 - *Was macht der zehnte Mann?*
   - Er besorgt Essen: So Daʿat Mikra, Alter und Ralbag. *Laqachat zeda* (לָקַחַת צֵדָה) heißt „Verpflegung holen“. Vierzigtausend versorgen dann die übrigen, damit niemand nach Hause muss.
   - Nur er zieht in den Kampf: So Olam ha-Tanach. Auch gegen Ai schickte Jehoschua zuerst nur einen kleinen Teil (Jos 7,3–4).
@@ -97,7 +97,7 @@ An dieser Stelle hätte man den Krieg noch verhindern können.
 - *Warum weigert sich Binjamin?* Der Text nennt keinen Grund.
   - Alle waren mitschuldig: So Ralbag. Wer die Täter schützt, steht auf ihrer Seite. Er zieht daraus eine Lehre: Man darf keinem helfen, der Strafe verdient, auch dem eigenen Bruder nicht. Sonst fallen Helfer und Täter gemeinsam.
   - Der Vorwurf schien übertrieben: Das hält Sasson für wahrscheinlich. Dem Leviten selbst war nichts geschehen, und die Frau lebte noch, als die Männer sie gehen ließen. Als Rechtfertigung meint er das nicht. Er nennt Binjamin überheblich.
-- *Warum „durch alle* Stämme *Binjamins“?* Im Hebräischen steht die Mehrzahl, *schiwte Winjamin* (שִׁבְטֵי בִנְיָמִן). Gemeint sind wohl die Sippen (Daʿat Mikra). Septuaginta und Vulgata haben die Einzahl, „der Stamm Binjamin“ (Alter, Olam ha-Tanach).
+- *Warum „durch alle* Stämme *Binjamins“?* Im Hebräischen steht die Mehrzahl, *schiwte Winjamin* (שִׁבְטֵי בִנְיָמִן). Gemeint sind wohl die Sippen (Daʿat Mikra). Septuaginta und Vulgata haben die Einzahl, „der Stamm Binjamin“ (φυλῇ Βενιαμίν) (Alter, Olam ha-Tanach).
 - *Warum ist es so traurig, dass es gerade Binjamin trifft?* Leibtag erinnert an das Buch Bereschit. Als einziger der Brüder war Binjamin nicht am Verkauf Josefs beteiligt. Durch ihn fanden Josef und Jehuda wieder zueinander (Gen 43–45). Mosche segnete den Stamm als den, bei dem Gott wohnt: „Zwischen seinen Schultern ruht er“, *u-wen ketefaw schachen* (וּבֵין כְּתֵיפָיו שָׁכֵן, Dtn 33,12). Leibtag denkt dabei an den Tempel. Der Stamm, der Israel verbinden sollte, wird nun von einem geeinten Israel beinahe ausgelöscht.
   - Man kann noch etwas hinzufügen: Jehuda hatte sich einst für Binjamin verbürgt und wollte an seiner Stelle Sklave werden (Gen 43,9; 44,32–34). Jetzt zieht der Stamm Jehuda als erster gegen ihn (V. 18).
 - *Gelesen, aber nicht geschrieben:* In V. 13 steht im Text nur „Binjamin“. Beim Vorlesen ergänzt man „die Söhne“, *bene* (בְּנֵי). Viele Handschriften und die alten Übersetzungen haben das Wort auch im Text (Olam ha-Tanach).
@@ -115,7 +115,7 @@ Gegen vierhunderttausend ist das wenig, etwa einer gegen fünfzehn.
 - *Sind das dieselben siebenhundert wie in V. 15?* Nein, sagt Daʿat Mikra. Dort sind es die Männer aus Giwa, hier Schützen aus dem ganzen Heer. In der Septuaginta kommt die Zahl nur einmal vor, dort sind es dieselben (Sasson).
 - *Was heißt „die rechte Hand gehemmt“?* *Itter jad jemino* (אִטֵּר יַד־יְמִינוֹ) steht in der Bibel nur hier und bei Ehud, der ebenfalls aus Binjamin stammt (3,15). Dort wird der Ausdruck genauer erklärt.
   - Angeboren oder geübt? Alter hält beides für möglich, eine Veranlagung in diesem Stamm oder Training. Sasson denkt an Übung. Auch das genaue Zielen musste man lange lernen (Olam ha-Tanach).
-  - Mit beiden Händen: So übersetzt die Septuaginta.
+  - Mit beiden Händen (ἀμφοτεροδέξιοι): So übersetzt die Septuaginta.
 - *Wie gefährlich war eine Schleuder?* Sie war eine richtige Kriegswaffe, *kela* (קֶלַע, hier das Verb קֹלֵעַ).
   - Sie schoss weiter als ein Bogen: Ein Relief aus dem Palast Sanheribs in Ninive (7. Jh. v.) zeigt die Eroberung von Lachisch. Dort stehen die assyrischen Schleuderer in Paaren hinter den Bogenschützen und Speerträgern, weil ihre Steine weiter flogen (Olam ha-Tanach).
   - Sie war schwer: In Lachisch fand man Schleudersteine von fast einem viertel Kilo. Schleudern lagen auch im Grab des Pharao Tutanchamun (Sasson).
@@ -216,7 +216,7 @@ Wieder heißt es „wie die anderen Male“, *ke-faam be-faam* (כְּפַעַם
 
 **32 Die Leute von Binjamin sagen: „Sie sind vor uns geschlagen wie am Anfang.“ Die Israeliten aber haben gesagt: „Wir fliehen und locken sie von der Stadt weg auf die Straßen.“**
 Zwei Lager, zwei Gedanken, ein Vers. Binjamin zieht seinen Schluss aus den beiden ersten Tagen (Daʿat Mikra). Auf genau diesen Schluss hatte Israel gewartet. Auch die Männer von Ai dachten: „wie beim ersten Mal“, *ka-ascher ba-rischona* (כַּאֲשֶׁר בָּרִאשֹׁנָה, Jos 8,6). Hier heißt es *ke-wa-rischona* (כְּבָרִאשֹׁנָה).
-- *Warum gerade zu den Straßen?* Sie lagen unten am Hang. Von dort kam man nicht mehr schnell in die hoch gelegene Stadt zurück (Daʿat Mikra). In der Septuaginta steht nach einem Teil der Handschriften noch: „Und so taten sie“ (Sasson).
+- *Warum gerade zu den Straßen?* Sie lagen unten am Hang. Von dort kam man nicht mehr schnell in die hoch gelegene Stadt zurück (Daʿat Mikra). In der Septuaginta steht nach einem Teil der Handschriften noch: „Und so taten sie“ (καὶ ἐποίησαν οὕτως) (Sasson).
 
 **33 Alle Männer Israels erheben sich von ihrem Platz und stellen sich bei Baal-Tamar auf. Und der Hinterhalt Israels bricht aus seinem Platz hervor, aus Maare-Gewa.**
 Zwei weitere Gruppen erscheinen: die Hauptmacht und der Hinterhalt. Nach Olam ha-Tanach greifen beide jetzt ein. Nach Daʿat Mikra hatte die Hauptmacht ihren Platz schon vor dem Kampf bezogen, und nur der Hinterhalt bricht jetzt los. „Er bricht hervor“, *megiach* (מֵגִיחַ), sagt das Buch Ijob auch vom Jordan, der hervorströmt, *jagiach* (יָגִיחַ, Ijob 40,23; Daʿat Mikra).
@@ -227,7 +227,7 @@ Zwei weitere Gruppen erscheinen: die Hauptmacht und der Hinterhalt. Nach Olam ha
 - *Was ist Maare-Gewa?* Der Name steht ebenfalls nur hier, *mi-Maare Gawa* (מִמַּעֲרֵה־גָבַע), „aus Maare-Gewa“.
   - Eine kahle Fläche bei Giwa: So Daʿat Mikra, ohne Bäume und Häuser. Der Name gehört dann zu einem Verb für „entblößen“, *era* (עֵרָה, Jes 22,6).
   - Ein Tal, in dem sich das Wasser sammelt: So Ralbag. Dort konnte man sich verstecken, ohne gesehen zu werden.
-  - „Westlich von Giwa“: So verstehen es die Vulgata und eine Fassung der Septuaginta. Alter übersetzt ebenso.
+  - „Westlich von Giwa“ (ἀπὸ δυσμῶν τῆς Γαβαά): So verstehen es die Vulgata und eine Fassung der Septuaginta. Alter übersetzt ebenso.
 
 **34 Zehntausend ausgesuchte Männer aus ganz Israel kommen vor Giwa an. Der Kampf ist schwer. Sie aber wissen nicht, dass das Unheil sie gleich erreicht.**
 „Sie“, *we-hem* (וְהֵם), sind die Leute von Binjamin, auch wenn der Vers sie nicht nennt (Daʿat Mikra, Olam ha-Tanach). Der Leser weiß mehr als sie. So war es auch bei dem König von Ai: „Er wusste nicht“, *we-hu lo jada* (וְהוּא לֹא יָדַע, Jos 8,14).
@@ -285,7 +285,7 @@ Drei kurze Verben schlagen aufeinander: „sie umringten“, *kitteru* (כִּת
 - *Was heißt* menucha? *Menucha* (מְנוּחָה) bedeutet „Ruhe“ oder „Ruheplatz“.
   - Ein Ort: So Daʿat Mikra. Er denkt an Manachat (מָנָחַת, 1 Chr 8,6), das er im Südwesten des heutigen Jerusalem ansetzt. Ein Teil der Leute floh dann dorthin, ein anderer nach Osten in Richtung Wüste, und beide wurden eingeholt.
   - Keine Ruhe: Das Targum, die alte aramäische Übersetzung, versteht, dass man sie nicht zur Ruhe kommen ließ (Sasson).
-  - Ein Startpunkt: In einer Fassung der Septuaginta jagt man sie „von Nua“ her. Das könnte mit Nocha (נוֹחָה) zusammenhängen, einem Nachkommen Binjamins (1 Chr 8,2; Sasson). Sasson hält keine Lösung für sicher.
+  - Ein Startpunkt: In einer Fassung der Septuaginta jagt man sie „von Nua“ (ἀπὸ Νουά) her. Das könnte mit Nocha (נוֹחָה) zusammenhängen, einem Nachkommen Binjamins (1 Chr 8,2; Sasson). Sasson hält keine Lösung für sicher.
 
 **44 Von Binjamin fallen achtzehntausend Mann, lauter tüchtige Krieger.**
 „Tüchtige Krieger“, *ansche chajil* (אַנְשֵׁי־חָיִל), nennt der Text die Gefallenen auch in V. 46. Das klingt nach Achtung, obwohl sie auf der falschen Seite standen. Gezählt sind nur Soldaten. Die toten Bewohner der Städte kommen dazu (Daʿat Mikra).

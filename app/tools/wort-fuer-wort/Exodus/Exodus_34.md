@@ -59,7 +59,7 @@ Schlagworte: Verneinung
 **Für Fortgeschrittene**
 
 - **Wer stellt sich hin, und wer ruft?** Der Text nennt kein neues Subjekt. Nach der Grammatik läuft „der EWIGE“ weiter: Er kam herab, er stellte sich zu Mosche, er rief. Dafür spricht auch 33,19: „*Ich* werde rufen.“ Darauf verweist Raschbam, und so versteht es HALOT. „Mit dem Namen des EWIGEN rufen“ (wajikra we-schem, וַיִּקְרָא בְשֵׁם) ist aber sonst die Wendung für einen Menschen, der betet. Dann könnte auch Mosche rufen. **Davon hängt ab, ob Gott seinen Namen verkündet oder Mosche ihn anruft.**
-- **Übersetzungen:** *Gott* ruft: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Rief den Namen HaSchem *an*“, was eher nach Mosche klingt: Goldschmidt.
+- **Übersetzungen:** *Gott* ruft: Hirsch, Buber-Rosenzweig, Alter, die NJPS. *Mosche* stellt sich hin und ruft: Propp, ebenso das Targum Pseudo-Jonathan. Propps Grund: In 33,21 und 34,2 bekam Mosche den Auftrag „stell dich hin“, hier führt er ihn aus.
 
 Schlagworte: Subjektwechsel · Gottesname
 
@@ -73,10 +73,17 @@ Schlagworte: Subjektwechsel · Gottesname
 **Für Fortgeschrittene**
 
 - **Warum zweimal der Name?** (יְהוָה יְהוָה) Erstens: ein doppelter Ruf. Raschi zur Stelle verteilt ihn nach dem Talmud (Rosch ha-Schana 17): Gott ist barmherzig, bevor der Mensch sündigt, und wieder, wenn er danach umkehrt. Zweitens: ein Satz, „der EWIGE *ist* der EWIGE“. Drittens: Der erste Name ist Subjekt zu „rief“. So lasen Maimonides (nach Alter) und Saadja (nach Sarna). In Numeri 14,18 steht der Name nur einmal. Die Tonzeichen setzen aber *nach* „rief“ einen Einschnitt. **Davon hängt ab, ob der erste Name schon zum Ruf gehört.**
-- **Übersetzungen:** Doppelter Ruf: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Ein Satz: Mendelssohn, Hirsch („Gott bleibt immer Gott“).
-- **„Reich an Güte und Treue“** (raw chesed we-emet, רַב־חֶסֶד וֶאֱמֶת): *Chesed* ist Güte aus Verbundenheit. *Emet* ist Verlässlichkeit, daher auch „Wahrheit“. Sarna hört in beiden Wörtern *einen* Gedanken: Auf diese Güte ist Verlass. „Wahrheit“ sagen Philippson und Hirsch, „Treue“ die anderen vier.
+- **Übersetzungen:** Doppelter Ruf: Buber-Rosenzweig, Alter, die NJPS, Propp. Propp erklärt: Mit dem doppelten Namen ruft man an, wie „Awraham, Awraham“ in Genesis 22,11. Ein Satz: Hirsch („Gott bleibt immer Gott“).
+- **„Reich an Güte und Treue“** (raw chesed we-emet, רַב־חֶסֶד וֶאֱמֶת): *Chesed* ist Güte aus Verbundenheit. *Emet* ist Verlässlichkeit, daher auch „Wahrheit“. Sarna hört in beiden Wörtern *einen* Gedanken: Auf diese Güte ist Verlass. „Wahrheit“ hört Hirsch. „Treue“ oder „Verlässlichkeit“ sagen Buber-Rosenzweig, Alter, die NJPS und Propp.
 
-Schlagworte: Eigenschaften Gottes · Übersetzungsfrage
+**Für Profis**
+
+- **Einmal oder zweimal der Name?**
+  - *Lesarten:* Zweimal steht er im hebräischen Text und beim Samaritaner. Eine wichtige Handschrift der Septuaginta hat nur ein „Herr“ (κύριος), ebenso eine mittelalterliche hebräische Handschrift. Andere griechische Handschriften haben zwei.
+  - *Wie kam es dazu?* Wo ein Wort doppelt steht, schreibt man es leicht nur einmal. Das Umgekehrte kommt auch vor: Ein Wort wird versehentlich wiederholt.
+  - *Urteil:* Propp nennt beide Möglichkeiten. Er übersetzt den doppelten Namen und hält ihn für einen sinnvollen Anruf. Auch Ibn Esra (bei Sarna) sagt: Beim Rufen wird ein Name öfter wiederholt.
+
+Schlagworte: Eigenschaften Gottes · Übersetzungsfrage · Textvarianten
 
 ## Exodus 34,7
 
@@ -88,7 +95,7 @@ Schlagworte: Eigenschaften Gottes · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Aber freisprechen, freisprechen wird er nicht“** (we-nakke lo jenakke, וְנַקֵּה לֹא יְנַקֶּה): Piel von „rein, frei sein“ (נקה), verdoppelt (siehe Karte „Infinitivus absolutus: das doppelte Verb“). Unterstreicht das Doppelverb das „nicht“? Dann heißt es: *keinesfalls* freisprechen (Waltke S. 583). Oder wird gerade das *volle* Freisprechen verneint? Dann heißt es: nicht *ganz*. So Raschi zum einfachen Sinn: Gott erlässt nicht alles, sondern fordert nach und nach etwas ein. In Jeremia 30,11 steht dieselbe Wendung neben der Zusage, Jisrael nicht zu vernichten. **Davon hängt ab, ob Gott gar nichts erlässt oder einen Teil.**
-- **Übersetzungen:** *Keine* Straflosigkeit: Mendelssohn, Zunz-Bibel, Philippson, Hirsch. „Nicht *ganz*“: Goldschmidt.
+- **Übersetzungen:** *Keine* Straflosigkeit: Hirsch, Buber-Rosenzweig, Propp. „Nicht *ganz*“ oder „nicht *alle* Strafe“: Alter, die NJPS. Die Septuaginta ergänzt, wen es trifft: „Er spricht *den Schuldigen* nicht frei“ (τὸν ἔνοχον).
 - **Mitten im Satz geteilt:** Der Talmud (Joma 86, bei Raschi) trennt die beiden Verben: Er spricht *frei*, die umkehren, er spricht *nicht frei*, die nicht umkehren. So auch Targum Onkelos. Darum endet das Gebet mit den dreizehn Eigenschaften schon bei „und er spricht frei“.
 - **„Schuld, Auflehnung, Verfehlung“** (awon, עָוֺן; fescha, פֶשַׁע; chatta'a, חַטָּאָה): Raschi: Das erste ist Absicht, das zweite Trotz. Für Cassuto sagt die Reihe vielleicht einfach „alles“.
 
@@ -115,7 +122,7 @@ Schlagworte: Eigenschaften Gottes · Verdoppeltes Verb
 **Für Fortgeschrittene**
 
 - **„Denn“, „obwohl“ oder „wenn“?** (ki, כִּי) Mit demselben Satz „ein hartnäckiges Volk“ hatte Gott in 33,3 begründet, warum er *nicht* mitgeht. Mosche begründet damit, warum er mitgehen *soll*. Wie passt das? „Gerade *weil*“ es so ist, braucht es Gottes nahe Führung. So Alter und Daʿat Mikra. Raschbam: Weil du verzeihst, kannst *du* mit einem solchen Volk gehen. „*Obwohl*“, so Cassuto und Sarna. „*Wenn*“ es hartnäckig ist, dann verzeih, so Raschi zur Stelle: *Ki* könne für *im* stehen. **Davon hängt ab, ob die Schwäche des Volkes ein Hindernis ist oder ein Argument.**
-- **Übersetzungen:** „Denn“ oder „weil“: Zunz-Bibel, Hirsch, Goldschmidt. „Zwar … allein“: Mendelssohn. „Wenn“: Philippson. „Ja“: Buber-Rosenzweig.
+- **Übersetzungen:** „Weil“ oder „denn“: Hirsch, Alter. „Ja“: Buber-Rosenzweig. „*Obwohl*“: Propp, die NJPS.
 - **„Es“ und „unsere“:** „Hartnäckig ist *es*“ (hu, הוּא), aber „*unsere* Schuld“. Bei der Bitte um Vergebung schließt Mosche sich ein (Cassuto).
 - **„Verzeih“** (we-salachta, וְסָלַחְתָּ): *Salach* wird im Tanach nur von Gott gesagt.
 
@@ -139,12 +146,12 @@ Schlagworte: Bund · Seltene Verwendung
 
 **Für Anfänger**
 
-- **„Halte dir!“** (schemor lecha, שְׁמָר־לְךָ): Befehl von שׁמר, „hüten, bewahren“. Mendelssohn gibt „dir“ wieder mit „zu deinem eigenen Besten“.
+- **„Halte dir!“** (schemor lecha, שְׁמָר־לְךָ): Befehl von שׁמר, „hüten, bewahren“.
 - **„Ich vertreibe“** (hineni goresch, הִנְנִי גֹרֵשׁ): Partizip für das, was bald geschieht. Hier steht der Kal, in 33,2 der Piel, ohne deutlichen Unterschied.
 
 **Für Fortgeschrittene**
 
-- **Die Reihe der Völker:** Es sind dieselben sechs wie in 33,2, nur beginnt die Reihe mit den Emori. Der samaritanische Text und die Septuaginta ergänzen als siebtes Volk die Girgaschi.
+- **Die Reihe der Völker:** Es sind dieselben sechs wie in 33,2, nur beginnt die Reihe mit den Emori. Der samaritanische Text, 4QpaleoExodᵐ und die Septuaginta ergänzen als siebtes Volk die Girgaschi (Γεργεσαῖον).
 
 ## Exodus 34,12
 
@@ -155,7 +162,7 @@ Schlagworte: Bund · Seltene Verwendung
 
 **Für Fortgeschrittene**
 
-- **„Der Bewohner“** (joschew, יוֹשֵׁב): Einzahl für alle. Darum kann auch „er“ zur Falle werden. Gemeint ist der Bewohner selbst oder der Bund mit ihm. „*Er* möchte dir eine Schlinge werden“, übersetzt Mendelssohn, ähnlich die anderen.
+- **„Der Bewohner“** (joschew, יוֹשֵׁב): Einzahl für alle. Darum kann auch „er“ zur Falle werden. Gemeint ist der Bewohner selbst oder der Bund mit ihm. Vom Bewohner sprechen Buber-Rosenzweig, Hirsch, Alter und Propp.
 
 ## Exodus 34,13
 
@@ -168,7 +175,7 @@ Schlagworte: Bund · Seltene Verwendung
 
 - **„Ihre Altäre … *seine* Ascheren“** (ascheraw, אֲשֵׁרָיו): Erst „ihre“, dann „seine“. „Seine“ greift zurück auf „den Bewohner“ in Vers 12. Auch die Anrede springt von „du“ zu „ihr“ (Joüon S. 468). Hirsch bildet den Wechsel nach.
 - **Was ist eine Aschera?** Raschi zur Stelle: ein Baum, den man verehrt. HALOT: ein Kultpfahl neben dem Altar. Aschera heißt auch eine Göttin, die man aus Ugarit kennt. Das Verb „umhauen“ zeigt: Es war aus Holz.
-- **Übersetzungen:** „Haine“: Mendelssohn, Zunz-Bibel, Philippson. „Heilige Bäume“: Hirsch. „Ascherastämme“: Goldschmidt. „Pfahlbäume“: Buber-Rosenzweig.
+- **Übersetzungen:** „Heilige Bäume“: Hirsch, ähnlich die Septuaginta („Haine“, ἄλση). „Pfahlbäume“: Buber-Rosenzweig. „Kultpfähle“ oder „heilige Pfosten“: Alter, die NJPS. „Ihre Götzenbilder“: Peschitta. Propp lässt das Wort stehen, denn es meinte Baum, Pfahl *und* Göttin.
 - **Zweimal „schneiden“:** Mit demselben Verb (כרת) „schneidet“ man in Vers 12 einen Bund und hier die Ascheren um (tichrotun, תִּכְרֹתוּן). Das eine ist verboten, das andere geboten.
 
 Schlagworte: Wortspiel · Götzendienst
@@ -183,7 +190,7 @@ Schlagworte: Wortspiel · Götzendienst
 **Für Fortgeschrittene**
 
 - **„Der EWIGE, Eiferer ist sein Name“** (kanna schemo, קַנָּא שְׁמוֹ): Der Gottesname steht vorn, dann kommt ein eigener Satz über ihn. „Name“ meint hier das Wesen, so Cassuto. Raschi zur Stelle: Er eifert, um Rechenschaft zu fordern, und lässt nichts durchgehen. Alter hört den Eifer eines Ehemanns, denn gleich danach ist von „huren“ die Rede.
-- **Übersetzungen:** „Eiferer“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Ausschließend“, also: Er duldet keinen neben sich: Hirsch.
+- **Übersetzungen:** „Eiferer“: Buber-Rosenzweig. „Eifersüchtig“: Alter, Propp. „Leidenschaftlich“: die NJPS. „Ausschließend“, also: Er duldet keinen neben sich: Hirsch. Propp zieht beide Wörter zu *einem* Namen zusammen: „*Eifersüchtiger EWIGER* ist sein Name.“
 - **Ein großes Resch:** Die Masora verlangt am Ende von *acher* (אַחֵר), „ein anderer“, ein großes Resch, nennt die Überlieferung aber uneinheitlich (Berlin, Ms. or. quart. 9). Niemand soll *echad*, „einer“, lesen. Im „Höre, Jisrael“ (Deuteronomium 6,4) ist umgekehrt das Dalet von *echad* groß (Sarna).
 
 Schlagworte: Gottesname · Schreibung
@@ -199,6 +206,7 @@ Schlagworte: Gottesname · Schreibung
 
 - **Ein Satz ohne Hauptsatz:** Der Vers beginnt mit *pen*, „damit nicht“. Joüon ergänzt aus Vers 12: „*Hüte dich*, dass du nicht …“ (S. 597).
 - **Eine Kette von Schritten:** Es folgen lauter Perfektformen mit „und“: Sie huren, sie opfern, er lädt ein, du isst. In Vers 16 geht es weiter. Jeder Schritt zieht den nächsten nach sich. Unterwegs wechselt „sie“ zu „er“: Einladen wird *einer*, der Nachbar.
+- **Übersetzungen:** „Huren“: Buber-Rosenzweig, Alter, Propp. Das Bild vermeiden die Peschitta („in die Irre gehen“), Hirsch („abweichen“) und die NJPS („gelüsten nach“). Für Alter gehört es zum „eifersüchtigen“ Gott in Vers 14.
 
 Schlagworte: Satzbau · Bildrede
 
@@ -212,7 +220,14 @@ Schlagworte: Satzbau · Bildrede
 
 - **Vom Kal zum Hifil** (we-sanu, וְזָנוּ; we-hisnu, וְהִזְנוּ): Erst „huren“ die Töchter selbst, dann „*machen* sie huren“. Damit erreicht die Kette ihr letztes Glied: die eigenen Söhne. Alter, Cassuto und Daʿat Mikra erklären das Bild so: Jisrael gehört zu Gott wie eine Frau zu ihrem Mann.
 
-Schlagworte: Verbstämme
+**Für Profis**
+
+- **Gilt das Verbot auch für die eigenen Töchter?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner sprechen nur von *ihren* Töchtern für *deine* Söhne. Septuaginta und Peschitta fügen hinzu: „und von deinen Töchtern ihren Söhnen gibst“ (τῶν θυγατέρων σου δῷς τοῖς υἱοῖς αὐτῶν). Dann sind es auch „*deine* Töchter“, die fremden Göttern nachlaufen.
+  - *Wie kam es dazu?* Deuteronomium 7,3 verbietet die Ehe in beiden Richtungen. Von dort kann der Zusatz stammen. Er kann aber auch ausgefallen sein, wenn das Auge zwischen den ähnlichen Wörtern „ihren Söhnen“ und „deinen Söhnen“ sprang.
+  - *Urteil:* Propp folgt dem kurzen Text, weil nur er auf Hebräisch erhalten ist. Ganz sicher ist er nicht.
+
+Schlagworte: Verbstämme · Textvarianten
 
 ## Exodus 34,17
 
@@ -235,7 +250,7 @@ Schlagworte: Leitwort · Götzendienst
 **Für Fortgeschrittene**
 
 - **„Wie ich dir geboten habe“** (ascher ziwwiticha, אֲשֶׁר צִוִּיתִךָ): In 23,15 steht fast derselbe Satz mit *ka-ascher*, „*wie*“. Hier steht nur *ascher*. Das kann ebenfalls „wie“ heißen (HALOT). Der samaritanische Text hat „wie“. Die Masora vermerkt, dass man sich hier leicht irrt (Vatikan, hebr. Hs. 14).
-- **Übersetzungen:** „Wie“: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig. „Die“, also die Brote: Zunz-Bibel, Hirsch.
+- **Übersetzungen:** „Wie“: Septuaginta (καθάπερ), Buber-Rosenzweig, Alter, die NJPS. „Die“, also die Brote: Hirsch, Propp. Propp nennt „die“ die schwierigere Lesart, hält „wie“ aber für möglich.
 
 Schlagworte: Feste · Schreibung
 
@@ -248,8 +263,15 @@ Schlagworte: Feste · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Ein rätselhaftes Verb** (tissachar, תִּזָּכָר): Der Form nach Nifal, „sie (oder du) …“, von der Wurzel זכר. „Erinnert werden“ passt kaum. Man hört das Nomen *sachar*, „männlich“. Raschi erklärt das T- am Anfang als weiblich: Es meint das Muttertier, das „ein Männliches wirft“. „Dein Vieh“ (miknecha, מִקְנְךָ) ist aber männlich, das T- passt also nicht dazu. Die Septuaginta las wohl *ha-sachar*, „*das Männliche*“, mit H statt T. Dem folgt HALOT. Der samaritanische Text hat einen Hifil. Die Masora nennt die Form „einmalig“ (Berlin, Ms. or. quart. 9).
-- **Übersetzungen:** Das Vieh „*wirft*“ Männliches: Mendelssohn, Zunz-Bibel. Einfach „das Männliche“: Philippson, Goldschmidt, Buber-Rosenzweig. *Weihen*: Targum Onkelos. Hirsch hört beide Wurzeln: „Erinnerungsweihe durchs Männliche“.
+- **Ein rätselhaftes Verb** (tissachar, תִּזָּכָר): Der Form nach Nifal, „sie (oder du) …“, von der Wurzel זכר. „Erinnert werden“ passt kaum. Man hört das Nomen *sachar*, „männlich“. Raschi erklärt das T- am Anfang als weiblich: Es meint das Muttertier, das „ein Männliches wirft“. „Dein Vieh“ (miknecha, מִקְנְךָ) ist aber männlich, das T- passt also nicht dazu. HALOT liest darum *ha-sachar*, „*das Männliche*“, mit H statt T (siehe unten). Die Masora nennt die Form „einmalig“ (Berlin, Ms. or. quart. 9).
+- **Übersetzungen:** Das Vieh „*wirft*“ Männliches: die NJPS, ähnlich Alter. Einfach „das Männliche“: Septuaginta, Buber-Rosenzweig. *Weihen*: Targum Onkelos. Ähnlich Propp, der ein Verb „*männlichen*“ bildet: „als männlich erklären und weihen“. Hirsch hört beide Wurzeln: „Erinnerungsweihe durchs Männliche“.
+
+**Für Profis**
+
+- **„Das Männliche“ oder ein rätselhaftes Verb?**
+  - *Lesarten:* Der hebräische Text hat *tissachar* (תזכר), Handschriften des Samaritaners schreiben auch תזכיר. Die Septuaginta sagt „das Männliche“ (τὰ ἀρσενικά). Sie las wohl הזכר oder הזכרים. Die Worte „und all dein Vieh“ fehlen dort.
+  - *Wie kam es dazu?* In der jüngeren Quadratschrift sehen He (ה) und Taw (ת) ähnlich aus. In der althebräischen Schrift, bei der die Samaritaner blieben, sind sie verschieden. „Das Männliche“ könnte aber auch aus 13,12 stammen.
+  - *Urteil:* Propp vermutet, dass „das Männliche“ (הזכר) die ältere Lesart ist, und nennt das selbst ein Gefühl. In der Übersetzung bleibt er beim überlieferten Verb.
 
 Schlagworte: Seltene Formen · Textvarianten
 
@@ -263,7 +285,7 @@ Schlagworte: Seltene Formen · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Mein Gesicht soll nicht gesehen werden“** (lo jera'u fanaj, לֹא־יֵרָאוּ פָנַי): Nifal von „sehen“. Entweder ist „mein Gesicht“ das Subjekt. Oder es heißt: „*Sie* sollen nicht *vor* meinem Gesicht erscheinen.“ Beide Male steht das Verb in der Mehrzahl.
-- **Übersetzungen:** „Erscheinen“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Das Gesicht *sehen*: Hirsch („geschaut“), Buber-Rosenzweig („sehn“).
+- **Übersetzungen:** „Erscheinen“: Septuaginta (ὀφθήσῃ), Alter, die NJPS. Das Gesicht *sehen*: Hirsch („geschaut“), Buber-Rosenzweig („sehn“), Propp. Propp erklärt: „Das Gesicht sehen“ steht für Wallfahrt und Opfer.
 - **Gehört der Satz zur Erstgeburt?** Raschi zur Stelle: nein, er ist ein eigenes Gebot für die Wallfahrt. In 23,15 steht er beim Mazzotfest.
 
 Schlagworte: Feste · Recht
@@ -289,7 +311,7 @@ Schlagworte: Schabbat
 
 **Für Fortgeschrittene**
 
-- **„An der Wende des Jahres“** (tekufat ha-schana, תְּקוּפַת הַשָּׁנָה): *Tekufa* ist der Umlauf, der wieder an den Anfang führt. Das Wort steht ohne „an“, als bloße Zeitangabe. Mendelssohn denkt an das *Ende* des Jahres, Raschi an den *Anfang* des nächsten. In 23,16 hieß es „beim *Ausgang* des Jahres“. Cassuto: Es ist beides, der Herbst zwischen zwei Erntejahren.
+- **„An der Wende des Jahres“** (tekufat ha-schana, תְּקוּפַת הַשָּׁנָה): *Tekufa* ist der Umlauf, der wieder an den Anfang führt. Das Wort steht ohne „an“, als bloße Zeitangabe. Raschi denkt an den *Anfang* des nächsten Jahres. Die Septuaginta sagt „in der *Mitte* des Jahres“ (μεσοῦντος). Propp erklärt, warum beides geht: Zählt man vom Frühling an, liegt der Herbst in der Mitte. Zählt man vom Herbst an, steht er am Anfang. In 23,16 hieß es „beim *Ausgang* des Jahres“. Cassuto: Es ist beides, der Herbst zwischen zwei Erntejahren.
 
 Schlagworte: Feste · Zeitangabe
 
@@ -302,7 +324,14 @@ Schlagworte: Feste · Zeitangabe
 
 **Für Fortgeschrittene**
 
-- **„Vor dem Gesicht“** (et pene, אֶת־פְּנֵי): In 23,17 steht *el pene*, „*zum* Gesicht“. Hier steht *et*. Das kann „bei“ heißen, dann passt es zu „soll erscheinen“ (jera'e, יֵרָאֶה). Es kann auch das Objektzeichen sein, dann erwartet man „soll *sehen*“. Der samaritanische Text hat statt „des Herrn“ (האדון) „der *Lade*“ (הארון). Nur ein Buchstabe unterscheidet beides.
+- **„Vor dem Gesicht“** (et pene, אֶת־פְּנֵי): In 23,17 steht *el pene*, „*zum* Gesicht“. Hier steht *et*. Das kann „bei“ heißen, dann passt es zu „soll erscheinen“ (jera'e, יֵרָאֶה). Es kann auch das Objektzeichen sein, dann erwartet man „soll *sehen*“.
+
+**Für Profis**
+
+- **Vor dem *Herrn* oder vor der *Lade*?**
+  - *Lesarten:* „Vor dem Herrn, dem EWIGEN“ (האדן) hat der hebräische Text. Der Samaritaner hat „vor der *Lade* des EWIGEN“ (הארון). Ähnlich liest er in 23,17. In der Septuaginta steht nur einmal „Herr“ (κυρίου), wohl um „der Herr, der Herr“ zu vermeiden.
+  - *Wie kam es dazu?* Dalet und Resch sehen sich in jeder hebräischen Schrift ähnlich. Propp vermutet außerdem eine Absicht: Wer vor der *Lade* erscheint, muss Gott nicht *sehen*.
+  - *Urteil:* Propp hält „der Herr“ für die bessere Lesart. „Die Lade des EWIGEN“ dürfte im Hebräischen vorn keinen Artikel haben. Das He verrät noch, dass hier einmal „der Herr“ stand.
 
 Schlagworte: Feste · Textvarianten
 
@@ -314,7 +343,7 @@ Schlagworte: Feste · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Niemand wird dein Land begehren“** (lo jachmod, לֹא־יַחְמֹד): Dasselbe Verb wie im Verbot „du sollst nicht begehren“ in 20,14. Nach HALOT gehört dazu auch der Versuch, die Sache zu bekommen. So Hirsch: „lüstern antasten“. Hier ist es eine Zusage: Wer dreimal im Jahr fort ist, muss nicht um sein Feld fürchten. „Es *wird* niemand“ sagen darum Zunz-Bibel, Hirsch, Goldschmidt und Buber-Rosenzweig. „Es *soll* niemand“ sagen Mendelssohn und Philippson.
+- **„Niemand wird dein Land begehren“** (lo jachmod, לֹא־יַחְמֹד): Dasselbe Verb wie im Verbot „du sollst nicht begehren“ in 20,14. Nach HALOT gehört dazu auch der Versuch, die Sache zu bekommen. So Hirsch: „lüstern antasten“. Propp widerspricht: Das Verb meint ein Gefühl, das zum Nehmen erst führt. Hier ist es eine Zusage: Wer dreimal im Jahr fort ist, muss nicht um sein Feld fürchten.
 - **„Zu erscheinen“** (leraot, לֵרָאוֹת): Verkürzt aus *le-hera'ot*, Infinitiv Nifal. Das H ist verschwunden. Der samaritanische Text schreibt es aus.
 
 Schlagworte: Wortwahl · Seltene Formen
@@ -343,7 +372,8 @@ Schlagworte: Pessach · Opfer
 **Für Fortgeschrittene**
 
 - **„Ein Böckchen“** (gedi, גְּדִי): Das Wort meint ein Junges. Raschi zur Stelle schließt Kalb und Lamm ein: Wo nur die Ziege gemeint ist, sagt die Tora eigens „Ziegenböckchen“. Dreimal steht das Verbot in der Tora: gegen das Essen, den Nutzen und das Kochen.
-- **Übersetzungen:** „Böcklein“ oder „Böckchen“: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. Jedes Jungtier: Mendelssohn („junges Vieh“), Hirsch („ein Junges“). „Esst kein *Fleisch* mit Milch“: Targum Onkelos.
+- **Übersetzungen:** „Böcklein“: Buber-Rosenzweig, Alter, Propp, die NJPS. Jedes Jungtier: Hirsch („ein Junges“). „Lamm“: Septuaginta (ἄρνα). „Esst kein *Fleisch* mit Milch“: Targum Onkelos.
+- **Übersetzungen:** Das „*Beste*“ oder „Auserlesene“ der Erstlinge (reschit): Alter, die NJPS. Der „*Anfang*“ oder das „*Erste*“: Hirsch, Buber-Rosenzweig, Propp.
 
 Schlagworte: Speisegebote · Übersetzungsfrage
 
@@ -370,10 +400,16 @@ Schlagworte: Bund · Wortstellung
 
 **Für Fortgeschrittene**
 
-- **Wer schrieb?** (wajichtow, וַיִּכְתֹּב) Subjekt der Sätze davor ist Mosche: Er war dort, er aß nicht, er trank nicht. Nach dem Satzbau schriebe auch er, und in Vers 27 bekommt er den Befehl „schreib“. In Vers 1 aber sagt Gott: „*Ich* werde auf die Tafeln schreiben.“ Darauf verweist Raschbam. Deuteronomium 10,4 erzählt es ebenso. So auch Ibn Esra, Ramban und Sarna. Dann sind es zwei Schriftstücke: Mosche schreibt die Gebote auf, Gott die zehn Worte auf die Tafeln. Auch Cassuto denkt an Gott. Der Text lasse das Subjekt aber absichtlich offen, um ihm keine Handarbeit zuzuschreiben. **Davon hängt ab, ob auch die zweiten Tafeln Gottes Schrift tragen.**
-- **Übersetzungen:** „*Der Ewige* schrieb“: Mendelssohn. Derselbe wie zuvor, also Mosche: Zunz-Bibel, Philippson („und schrieb“). „Er“, offen: Hirsch, Goldschmidt, Buber-Rosenzweig.
+- **Wer schrieb?** (wajichtow, וַיִּכְתֹּב) Subjekt der Sätze davor ist Mosche: Er war dort, er aß nicht, er trank nicht. Nach dem Satzbau schriebe auch er, und in Vers 27 bekommt er den Befehl „schreib“. In Vers 1 aber sagt Gott: „*Ich* werde auf die Tafeln schreiben.“ Darauf verweist Raschbam. Deuteronomium 10,4 erzählt es ebenso. So auch Ibn Esra, Ramban, Sarna und Propp. Dann sind es zwei Schriftstücke: Mosche schreibt die Gebote auf, Gott die zehn Worte auf die Tafeln. Auch Cassuto denkt an Gott. Der Text lasse das Subjekt aber absichtlich offen, um ihm keine Handarbeit zuzuschreiben. **Davon hängt ab, ob auch die zweiten Tafeln Gottes Schrift tragen.**
 
-Schlagworte: Subjektwechsel · Übersetzungsfrage
+**Für Profis**
+
+- **Was steht auf den Tafeln?**
+  - *Lesarten:* Der hebräische Text: „Er schrieb auf die Tafeln *die Worte des Bundes*, die zehn Worte.“ Die Septuaginta: „Er schrieb *diese Worte* auf *die Tafeln des Bundes*, die zehn Worte“ (τὰ ῥήματα ταῦτα ἐπὶ τῶν πλακῶν τῆς διαθήκης). Am Versanfang nennt sie außerdem Mosche mit Namen (Μωυσῆς).
+  - *Wie kam es dazu?* In Vers 27 sind die Worte des Bundes die Gebote dieses Kapitels. Hier sind es die zehn Worte. Darin sieht Propp mit J. W. Wevers den Anlass: Wenn „Bund“ zu den Tafeln gehört, stoßen die beiden Verse nicht mehr zusammen.
+  - *Urteil:* Propp folgt dem hebräischen Text. Für ihn sind es zwei verschiedene Texte: „Diese Worte“ schreibt Mosche auf, die zehn Worte schreibt Gott.
+
+Schlagworte: Subjektwechsel · Textvarianten
 
 ## Exodus 34,29
 
@@ -384,11 +420,12 @@ Schlagworte: Subjektwechsel · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Von „Horn“ zu „Strahl“:** Das Verb gehört zu *keren*, „Horn“. Raschi zur Stelle erklärt, wie beides zusammenhängt: Das Licht tritt hervor wie ein Horn. In Habakuk 3,4 sind *karnajim* Lichtstrahlen. Darauf stützt sich Raschbam. Wer an die Hörner eines Wildstiers denkt, rede Unsinn. Auch Cassuto, Alter und Daʿat Mikra lehnen „Hörner“ ab. Auf der *Haut* des Gesichts wachsen keine. Targum Onkelos spricht vom „Glanz der Herrlichkeit“, die Septuaginta sagt „verherrlicht“. Alle sechs deutschen Übersetzungen verstehen „strahlen“.
-- **„Weil er mit ihm redete“** (be-dabbero itto, בְּדַבְּרוֹ אִתּוֹ): *Be-* kann den Grund nennen oder die Zeit. Und wer ist „er“? Mendelssohn („weil der Ewige mit ihm gesprochen hatte“) und Hirsch denken an Gott. Die anderen lassen „er“ offen.
+- **Von „Horn“ zu „Strahl“:** Das Verb gehört zu *keren*, „Horn“. Raschi zur Stelle erklärt, wie beides zusammenhängt: Das Licht tritt hervor wie ein Horn. In Habakuk 3,4 sind *karnajim* Lichtstrahlen. Darauf stützt sich Raschbam. Wer an die Hörner eines Wildstiers denkt, rede Unsinn. Auch Cassuto, Alter und Daʿat Mikra lehnen „Hörner“ ab. Auf der *Haut* des Gesichts wachsen keine. Targum Onkelos spricht vom „Glanz der Herrlichkeit“, die Septuaginta sagt „verherrlicht“ (δεδόξασται).
+- **Übersetzungen:** „Strahlen“ oder „glühen“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „*Gehörnt*“: Aquila und die Vulgata, die lateinische Übersetzung. Propp schreibt „gehörnt“ in Anführungszeichen und nennt eine dritte Möglichkeit: Die Haut wurde *hart wie Horn*, versengt von Gottes Feuer. Alter findet „strahlen“ sinnvoller. Er vergleicht den Lichtglanz um Götter und Könige in Mesopotamien.
+- **„Weil er mit ihm redete“** (be-dabbero itto, בְּדַבְּרוֹ אִתּוֹ): *Be-* kann den Grund nennen oder die Zeit. Und wer ist „er“? Hirsch denkt an Gott („indem Er mit ihm sprach“). Umgekehrt Alter und die NJPS: *Mosche* sprach mit Gott. Buber-Rosenzweig lassen „er“ offen.
 - **„Er wusste nicht“** (lo jada, לֹא יָדַע): In 33,12–17 stand „wissen, kennen“ sechsmal. Beim siebten Mal ist es Mosche, der etwas nicht weiß.
 
-Schlagworte: Seltenes Wort · Leitwort
+Schlagworte: Seltenes Wort · Leitwort · Übersetzungsfrage
 
 ## Exodus 34,30
 
@@ -448,10 +485,17 @@ Schlagworte: Seltenes Wort · Zeitfolge
 
 **Für Fortgeschrittene**
 
-- **Wieder Gewohnheit:** Vers 33 erzählte einmal. Jetzt folgen Imperfekt (jassir, יָסִיר) und Perfekt mit „und“ (we-jaza, וְיָצָא; we-dibber, וְדִבֶּר), wie in 33,7–11. Gemeint ist: jedes Mal (Joüon S. 373). Goldschmidt sagt „sooft“, ebenso Mendelssohn.
-- **„Was ihm geboten wird“** (jezuwwe, יְצֻוֶּה): Pual, das Passiv zum Piel „gebieten“. Wer gebietet, sagt die Form nicht. Der samaritanische Text hat stattdessen ein aktives Verb: „was *er* ihm gebietet“.
+- **Wieder Gewohnheit:** Vers 33 erzählte einmal. Jetzt folgen Imperfekt (jassir, יָסִיר) und Perfekt mit „und“ (we-jaza, וְיָצָא; we-dibber, וְדִבֶּר), wie in 33,7–11. Gemeint ist: jedes Mal (Joüon S. 373). So auch die NJPS: „*Sooft* Mosche hineinging“.
+- **„Was ihm geboten wird“** (jezuwwe, יְצֻוֶּה): Pual, das Passiv zum Piel „gebieten“. Wer gebietet, sagt die Form nicht. Andere Textzeugen sagen es (siehe unten).
 
-Schlagworte: Wiederholte Handlung
+**Für Profis**
+
+- **Wer gebietet?**
+  - *Lesarten:* „Was ihm *geboten wird*“ (יצוה) hat der hebräische Text. Der Samaritaner: „alles, was *er ihm gebietet*“ (יצוהו). Die Septuaginta sagt es ganz deutlich: „was *der Herr* ihm gebot“ (ἐνετείλατο αὐτῷ κύριος).
+  - *Wie kam es dazu?* Das nächste Wort beginnt mit Waw. Wer diesen Buchstaben doppelt schrieb, machte aus „geboten wird“ ein „er gebietet ihm“. Die Septuaginta oder ihre Vorlage nannte dann auch noch, wer gebietet.
+  - *Urteil:* Propp zieht den hebräischen Text vor: Er ist kürzer, und das Passiv ist die seltenere Form. Den umgekehrten Weg, vom langen zum kurzen Text, hält er für kaum möglich.
+
+Schlagworte: Wiederholte Handlung · Textvarianten
 
 ## Exodus 34,35
 

@@ -10,7 +10,14 @@
 - **Dreimal „Jahr“:** Das gezählte Wort steht nach jedem Teil der Zahl noch einmal (Joüon S. 494, Gesenius § 134h). Das ist eine übliche Art zu zählen. Raschi zur Stelle deutet die Wiederholung: Jeder Teil will für sich gelesen werden.
 - **„Die Jahre des Lebens Saras“** (schne chajje sara, שְׁנֵי חַיֵּי שָׂרָה): *Schne* kommt hier von „Jahre“. Genauso klingt und schreibt sich „zwei von“.
 
-Schlagworte: Zahlen · Wiederholung
+**Für Profis**
+
+- **Zweimal „Saras Leben“?**
+  - *Lesarten:* Der hebräische Text und der Samaritaner schließen mit „die Jahre des Lebens Saras“ (שני חיי שרה). In der Septuaginta fehlen die Worte; nur manche griechische Handschriften haben sie (ἔτη ζωῆς Σάρρας). Auch die Vulgata lässt sie weg.
+  - *Wie kam es dazu?* Am Anfang des Verses steht schon „das Leben Saras“. Die Wiederholung wirkte überflüssig.
+  - *Urteil:* Mathews nimmt an, dass man die Worte für versehentlich doppelt geschrieben hielt. Wenham vergleicht 47,28: Dort ist die Angabe über Jaakows Leben ähnlich doppelt gebaut.
+
+Schlagworte: Zahlen · Wiederholung · Textvarianten
 
 ## Genesis 23,2
 
@@ -23,10 +30,10 @@ Schlagworte: Zahlen · Wiederholung
 
 - **Zwei Verben, zwei Anschlüsse:** „Klagen“ steht mit *le-*: „*um* Sara“. „Weinen“ hat ein direktes Objekt: „sie *be*weinen“.
 - **„Er kam“** (wajawo, וַיָּבֹא): Woher, sagt der Text nicht. Raschi zur Stelle: aus Beer-Schewa.
-- **Übersetzungen:** Er *kam*: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. Er *ging hinein*: Buber-Rosenzweig. Er *zog sich zurück*, um zu trauern: Hirsch.
+- **Übersetzungen:** Awraham *ging hinein*, also zu der Toten: Buber-Rosenzweig, Hamilton, Wenham. Wenham stützt sich auf Vers 3, wo Awraham „vom Angesicht“ der Toten aufsteht. Er *kam*: Alter. Er *zog sich zurück*, um zu trauern: Hirsch.
 - **Ein kleines Kaf** (we-liwkota, וְלִבְכֹּתָהּ): In vielen Handschriften und Drucken ist das Kaf in „sie zu beweinen“ kleiner geschrieben. Die Masora nennt es einen der „kleinen Buchstaben“ (Vatikan, hebr. Hs. 14). Einen Grund nennt sie nicht.
 - **„Vier“ oder ein Mann namens Arba?** Josua 14,15 versteht *Arba* als Namen: der größte Mann unter den Anakim, einem Volk von Riesen. Die Peschitta übersetzt hier „Stadt der Riesen“. Raschi zur Stelle bleibt bei der Zahl: vier Riesen oder vier Paare, die dort begraben sind.
-- **Variante:** Der samaritanische Text hat beim Ortsnamen zusätzlich das Wort *emek*, „Tal“. Auch die Septuaginta ergänzt: „die im Tal liegt“.
+- **Variante:** Der samaritanische Text hat beim Ortsnamen zusätzlich das Wort *emek*, „Tal“. Auch die Septuaginta ergänzt: „die im Tal liegt“ (ἥ ἐστιν ἐν τῷ κοιλώματι).
 
 ## Genesis 23,3
 
@@ -38,7 +45,7 @@ Schlagworte: Zahlen · Wiederholung
 **Für Fortgeschrittene**
 
 - **Männliche Form für eine Frau:** *Met* bleibt männlich, obwohl Sara gemeint ist. Es geht um „den Leichnam, den Verstorbenen“ als Begriff. Im Gespräch mit den Hethitern fällt Saras Name nicht.
-- **Übersetzungen:** „Sein *Toter*“: Mendelssohn, Hirsch, Buber-Rosenzweig. „Seine *Tote*“: Goldschmidt. „Seine *Leiche*“: Zunz-Bibel, Philippson.
+- **Übersetzungen:** „Sein *Toter*“: Hirsch, Buber-Rosenzweig, ähnlich Hamilton. „Seine tote *Frau*“: Wenham, denn die männliche Form kann auch die Leiche einer Frau meinen (Gesenius § 122f).
 - **„Vom Angesicht … weg“** (me'al pne, מֵעַל פְּנֵי): Von der Seite der Toten weg, über der er geweint hat.
 
 ## Genesis 23,4
@@ -53,6 +60,7 @@ Schlagworte: Zahlen · Wiederholung
 - **Zwei Wörter oder ein Begriff?** Waltke fasst beide als eine Aussage auf: „ein ansässiger Fremder“ (S. 649 Anm. 5). Man kann sie auch getrennt hören: fremd *und* doch wohnhaft.
 - **„Grabbesitz“** (achusat kewer, אֲחֻזַּת־קֶבֶר): Das zweite Wort nennt die Art des Besitzes: Besitz in Form eines Grabes (Joüon S. 437, vgl. Waltke S. 153). Verlangt ist also Eigentum, keine Gefälligkeit.
 - **„Gebt mir“:** Von „kaufen“ und „verkaufen“ spricht im ganzen Gespräch niemand. Es heißt immer „geben“. HALOT versteht das Wort hier und in Vers 9 als „verkaufen“, in Vers 11 aber als „schenken“.
+- **Übersetzungen:** Als *zwei* Wörter: Hirsch, Buber-Rosenzweig („Gast und Ansasse“). Als *ein* Begriff: Alter, Wenham, Hamilton, NAB und NJPS. Alter meidet dabei den amtlichen englischen Ausdruck, weil er für die feierliche Rede zu trocken klinge. „Gebt mir“ übersetzt Hamilton mit „*verkauft* mir“, ebenso die NIV. Alter wählt mit Absicht ein Wort, das beides offenlässt.
 
 Schlagworte: Recht · Zwei Wörter, ein Begriff
 
@@ -65,8 +73,14 @@ Schlagworte: Recht · Zwei Wörter, ein Begriff
 **Für Fortgeschrittene**
 
 - **„Indem sie *zu ihm* sagten“** (lemor lo, לֵאמֹר לוֹ): Nach *lemor* folgt sonst gleich die Rede. Mit „zu ihm“ steht es nur hier und in Vers 14.
-- **Übersetzungen:** Die Söhne Chets reden selbst: Mendelssohn, Zunz-Bibel, Philippson, Buber-Rosenzweig. Sie lassen es ihm durch andere *sagen*: Hirsch („ihm sagen zu lassen“).
-- **Variante:** Der samaritanische Text schreibt *lo* mit Alef, „nein“. Dann gehört das Wort schon zur Rede: „*Nein*, höre uns, mein Herr!“ So beginnt auch Efrons Antwort in Vers 11. Auch die Septuaginta las hier und in Vers 14 „nein“.
+- **Übersetzungen:** Die Söhne Chets reden selbst: Buber-Rosenzweig. Sie lassen es ihm durch andere *sagen*: Hirsch („ihm sagen zu lassen“). Alter, Wenham und Hamilton ziehen das Wort zur Rede und hören eine höfliche Bitte: „*Bitte*, höre uns an!“ (siehe unten).
+
+**Für Profis**
+
+- **„Zu ihm“, „nein“ oder „bitte“?**
+  - *Lesarten:* Der hebräische Text hat in den Versen 5 und 14 „zu ihm“ (לו). Der Samaritaner hat an beiden Stellen „nein“ (לא), ebenso las die Septuaginta (μή). In Vers 11 beginnt auch im hebräischen Text Efrons Rede mit „nein“ (לא).
+  - *Wie kam es dazu?* Beide Wörter klingen gleich: *lo*. Mit anderem Vokal wird aus לו das Wunschwort *lu*, „bitte, ach doch“, das in Vers 13 steht.
+  - *Urteil:* Alter liest mit Speiser und einem alten Targum *lu*, „bitte“, und zieht das Wort zur Rede. Sein Grund: Nach *lemor* folgt sonst sofort, was gesagt wird. Wenham neigt zu C. Rabin: Die verschiedenen Formen geben eine fremde Silbe wieder, mit der die Hethiter ihre Bitten verstärkten. M. Sternberg verteidigt den überlieferten Text (bei Alter). Auch Mathews hält „nein“ und „bitte“ für spätere Erleichterungen: Sie beseitigen das überflüssige „zu ihm“.
 
 Schlagworte: Textvarianten
 
@@ -80,7 +94,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **„Fürst Gottes“ oder „mächtiger Fürst“?** (nesi elohim, נְשִׂיא אֱלֹהִים): „Gott“ kann ein Wort steigern. So verstehen es Waltke (S. 268) und Merwe (S. 271). Wörtlich bleibt „ein Fürst Gottes“ möglich. **Davon hängt ab, ob die Hethiter Awrahams Rang loben oder seine Nähe zu Gott.**
-- **Übersetzungen:** „Fürst *Gottes*“: Zunz-Bibel, Philippson, Buber-Rosenzweig, ähnlich Goldschmidt („Gottesfürst“) und Mendelssohn („göttlicher Fürst“). „Von Gott Geadelter“: Hirsch. „König von Gott“: Septuaginta. „Groß vor dem EWIGEN“: Targum Onkelos. Nur eine Steigerung: HALOT, mit Fragezeichen.
+- **Übersetzungen:** „Fürst *Gottes*“: Buber-Rosenzweig, Alter, NJB. Von Gott *erwählt* oder *erhoben*: Hirsch („von Gott Geadelter“), Hamilton, NAB, NJPS. Speiser leitet *nasi* dafür von *nasa*, „erheben“, ab. „König von Gott“ (βασιλεὺς παρὰ θεοῦ): Septuaginta. „Groß vor dem EWIGEN“: Targum Onkelos. Nur eine Steigerung, „mächtiger Fürst“: Wenham, NIV, NRSV, REB, mit Fragezeichen auch HALOT.
 - **„Niemand“** (isch … lo, אִישׁ … לֹא): „Ein Mann … nicht“ (Gesenius § 139d, § 152b).
 - **„Er wird verweigern“** (jichle, יִכְלֶה): Von *kala* mit Alef, „zurückhalten“. Die Form ist gebaut, als endete die Wurzel auf He (Gesenius § 75qq).
 
@@ -119,7 +133,7 @@ Schlagworte: Übersetzungsfrage · Steigerung
 **Für Fortgeschrittene**
 
 - **„Die ihm gehört“** (ascher lo, אֲשֶׁר־לוֹ): Nach einem Ortsnamen steht der Besitzer gern nicht direkt daneben. Dafür dient dieser Nebensatz (Joüon S. 446).
-- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“. Luzzatto und Daʿat Mikra verstehen einen Namen, und zwar den der *Gegend* (siehe Vers 17). HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
+- **Name oder Beschreibung?** *Machpela* trägt den Artikel. Septuaginta und Peschitta übersetzen ihn: „die *doppelte* Höhle“ (τὸ σπήλαιον τὸ διπλοῦν). Luzzatto und Daʿat Mikra verstehen einen Namen, und zwar den der *Gegend* (siehe Vers 17). HALOT nennt „Doppelhöhle“ oder „gespaltene Höhle“. Im Talmud (Eruwin 53a) sucht man den Grund für „doppelt“: zwei Räume oder die Paare, die dort begraben sind.
 - **Nur die Höhle:** Awraham bittet um die Höhle „am *Rand* seines Feldes“. Vom Feld selbst spricht erst Efron.
 
 Schlagworte: Namen · Preis
@@ -146,7 +160,7 @@ Schlagworte: Namen · Preis
 **Für Fortgeschrittene**
 
 - **„Hiermit gebe ich“:** Das Perfekt steht für eine Handlung, die im Aussprechen geschieht (Joüon S. 335). **Davon hängt ab, wie ernst man den Satz nimmt: als bindendes Geschenk vor Zeugen oder als höfliche Eröffnung.** Die Form allein entscheidet es nicht.
-- **Übersetzungen:** „Ich *gebe*“: Zunz-Bibel, Philippson, Buber-Rosenzweig. „Ich *schenke*“: Goldschmidt. „*Hiermit* gegeben“: Mendelssohn. „*Bereits* gegeben“: Hirsch. Bei ihm klingt der Satz, als sei alles schon geschehen.
+- **Übersetzungen:** „Ich *gebe*“: Buber-Rosenzweig, Alter. „*Hiermit* gebe ich“: Wenham. „*Bereits* gegeben“: Hirsch. Bei ihm klingt der Satz, als sei alles schon geschehen.
 - **Mehr als erbeten:** „*Das Feld* … und *die Höhle* darin“. Beide Objekte stehen vor dem Verb. Efron nennt das Feld zuerst.
 - **„Darin“** (bo, בּוֹ): In Vers 9 lag die Höhle „am Rand“, jetzt „im“ Feld.
 
@@ -167,15 +181,24 @@ Schlagworte: Sprechen als Handeln · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Ein Satz, der neu ansetzt:** „Nur, wenn du … ach, hörtest du mich doch!“ *Im* beginnt eine Bedingung, *lu* einen Wunsch. Joüon hört *lu* vor dem Befehl als inständiges „bitte doch!“ (S. 579 Anm.). Der samaritanische Text hat statt *lu* das Wort *li*, „mir“. Ähnlich las wohl die Septuaginta: „du stehst auf meiner Seite“.
+- **Ein Satz, der neu ansetzt:** „Nur, wenn du … ach, hörtest du mich doch!“ *Im* beginnt eine Bedingung, *lu* einen Wunsch. Joüon hört *lu* vor dem Befehl als inständiges „bitte doch!“ (S. 579 Anm.). Andere Zeugen lesen „mir“ (siehe unten).
 - **Dasselbe Wort zurück:** Efron sagt dreimal „ich gebe“. Awraham antwortet ebenfalls mit *natatti*, aber er gibt das Geld.
 - **„Damit ich begrabe“** (we'ekbera, וְאֶקְבְּרָה): Nach dem Befehl „nimm“ nennt die Form den Zweck (Waltke S. 578).
+
+**Für Profis**
+
+- **„Wenn du doch“ oder „wenn du für mich bist“?**
+  - *Lesarten:* Der hebräische Text hat *lu* (לו), „ach doch“. Der Samaritaner hat *li* (לי), „mir“. Die Septuaginta sagt: „weil du auf meiner Seite stehst“ (ἐπειδὴ πρὸς ἐμοῦ εἶ); wahrscheinlich las auch sie *li*.
+  - *Wie kam es dazu?* Waw und Jod sehen sich sehr ähnlich. Dazu kommt der holprige Satz: Nach „wenn du“ fehlt das Verb. Mit „mir“ wird er glatter.
+  - *Urteil:* Wenham bleibt beim hebräischen Text. Er folgt C. Rabin: Awraham bricht seinen Satz ab und wechselt in die höfliche Redeweise der Hethiter.
+
+Schlagworte: Textvarianten
 
 ## Genesis 23,14
 
 **Für Fortgeschrittene**
 
-- **Fast gleich wie Vers 5:** Wieder „indem er zu ihm sagte“ (lemor lo, לֵאמֹר לוֹ). Auch hier liest der samaritanische Text „nein“ statt „zu ihm“.
+- **Fast gleich wie Vers 5:** Wieder „indem er zu ihm sagte“ (lemor lo, לֵאמֹר לוֹ). Auch hier liest der samaritanische Text „nein“ statt „zu ihm“ (siehe Vers 5, „Für Profis“).
 
 ## Genesis 23,15
 
@@ -199,8 +222,7 @@ Schlagworte: Sprechen als Handeln · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Er hörte auf Efron“** (wajischma el, וַיִּשְׁמַע … אֶל): Der Ausdruck ist mehrdeutig. HALOT zählt auf: Er gehorchte, er hörte zu, er willigte ein, er verstand den Wink.
-- **Übersetzungen:** Er *verstand* ihn: Zunz-Bibel, Philippson, ähnlich Mendelssohn („merkte die Worte“). Er *hörte auf* ihn: Hirsch, Buber-Rosenzweig. Er *hörte* ihn: Goldschmidt. **Davon hängt ab, ob Awraham eine versteckte Forderung errät oder ein offenes Angebot annimmt.**
+- **„Er hörte auf Efron“** (wajischma el, וַיִּשְׁמַע … אֶל): Der Ausdruck ist mehrdeutig. HALOT zählt auf: Er gehorchte, er hörte zu, er willigte ein, er verstand den Wink. **Davon hängt ab, ob Awraham eine versteckte Forderung errät oder ein offenes Angebot annimmt.** Alter, Wenham und Hamilton verstehen: Er willigte ein.
 - **Efron mit und ohne Waw:** Beim zweiten Mal steht der Name ohne Waw (עֶפְרֹן). Raschi zur Stelle: Efron versprach viel und tat wenig, darum fehlt ein Buchstabe. Sprachlich ist es nur eine kürzere Schreibung. Die Masora zählt sie viermal (Vatikan, hebr. Hs. 14): hier, in 25,9, 49,30 und 50,13.
 
 Schlagworte: Wortspiel · Schreibung
@@ -216,7 +238,7 @@ Schlagworte: Wortspiel · Schreibung
 
 - **Der Satz reicht bis Vers 18:** „Es ging über das Feld …“, und erst dort „an Awraham“. Dazwischen steht alles, was dazugehört: Feld, Höhle, Bäume, Grenze. Das klingt wie eine Urkunde.
 - **„*In* der Machpela“** (ba-machpela, בַּמַּכְפֵּלָה): Hier ist der Name wohl die Gegend, in Vers 9 die Höhle.
-- **„Vor Mamre“** (lifne, לִפְנֵי): „Vor, gegenüber“. In Vers 19 steht dafür *al pne*. Manche verstehen „östlich von“. HALOT hält das für zweifelhaft.
+- **„Vor Mamre“** (lifne, לִפְנֵי): „Vor, gegenüber“. In Vers 19 steht dafür *al pne*. Wenham versteht „östlich von“. HALOT hält das für zweifelhaft.
 
 ## Genesis 23,18
 

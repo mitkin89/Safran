@@ -110,10 +110,10 @@ Er *sieht* es, *roe* (רֹאֶה). Damit ist die Bedingung erfüllt. Die fünfzi
 **14 Er nimmt den Mantel Elijahus, der ihm heruntergefallen ist, schlägt auf das Wasser und sagt: „Wo ist der Ewige, der Gott Elijahus?“ Auch er schlägt auf das Wasser, und es teilt sich nach beiden Seiten. Und Elischa geht hinüber.**
 Zum ersten Mal steht Elischa ohne seinen Lehrer da.
 - *Warum schlägt er zweimal?* „Er schlug“, *wa-jakke* (וַיַּכֶּה), steht zweimal im Vers.
-  - Beim ersten Mal geschah nichts: So Daʿat Mikra. Die meisten griechischen Handschriften schreiben es ausdrücklich: „und es teilte sich nicht“. Cogan/Tadmor halten das für eine erklärende Ergänzung. Erst als er Gott anruft, gelingt es. Der Mantel allein tut keine Wunder.
+  - Beim ersten Mal geschah nichts: So Daʿat Mikra. Die meisten griechischen Handschriften schreiben es ausdrücklich: „und es teilte sich nicht“ (καὶ οὐ διέστη). Cogan/Tadmor halten das für eine erklärende Ergänzung. Erst als er Gott anruft, gelingt es. Der Mantel allein tut keine Wunder.
   - Er schlug nur einmal: So Ralbag. Der Text erzählt dieselbe Handlung noch einmal, um hinzuzufügen, was Elischa dabei sagte.
 - *„Wo ist der Ewige?“* *Ajje* (אַיֵּה). Das ist kein Zweifel, sondern ein Gebet: Sei jetzt auch bei mir, so wie du bei ihm warst! (Daʿat Mikra mit dem Targum, Alter).
-- *„Auch er“:* *Af hu* (אַף־הוּא) steht im Hebräischen an einer schwierigen Stelle. Man kann übersetzen: „*Auch er*, Elischa, schlug“. Die Septuaginta verstand die beiden Wörter nicht mehr und schrieb sie einfach mit griechischen Buchstaben ab: *aphphō*.
+- *„Auch er“:* *Af hu* (אַף־הוּא) steht im Hebräischen an einer schwierigen Stelle. Man kann übersetzen: „*Auch er*, Elischa, schlug“. Die Septuaginta verstand die beiden Wörter nicht mehr und schrieb sie einfach mit griechischen Buchstaben ab: *aphphō* (ἀφφώ).
 
 **15 Die Prophetenschüler von Jericho sehen ihn von drüben und sagen: „Der Geist Elijahus ruht auf Elischa!“ Sie gehen ihm entgegen und verneigen sich vor ihm bis zur Erde.**
 - *Woran erkennen sie es?* Sie haben beide den Fluss teilen sehen, erst den Lehrer und dann den Schüler. „Er ruht“, *nacha* (נָחָה), sagt die Bibel auch vom Geist Mosches, der sich auf die Ältesten legte: *ke-noach* (כְּנוֹחַ, Num 11,25; Daʿat Mikra).

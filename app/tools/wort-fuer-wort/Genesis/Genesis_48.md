@@ -8,7 +8,7 @@
 **Für Fortgeschrittene**
 
 - **„Man sagte zu Josef“** (wajomer, וַיֹּאמֶר): Der Form nach „er sagte“, aber es wird niemand genannt. So drückt das Hebräische „man“ aus (Joüon S. 544, Merwe S. 312).
-- **Übersetzungen:** „Man“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Er ließ* Josef sagen“: Hirsch. **Davon hängt ab, ob Jaakow selbst nach Josef schickt oder ob andere die Nachricht bringen.**
+- **Übersetzungen:** „Man“ bringt die Nachricht: Buber-Rosenzweig, Alter, Wenham. „*Er ließ* Josef sagen“: Hirsch. **Davon hängt ab, ob Jaakow selbst nach Josef schickt oder ob andere die Nachricht bringen.**
 - **Menasche vor Efrajim:** Hier noch nach dem Alter. In Vers 5 dreht Jaakow die Reihenfolge um.
 - **„Nach diesen Dingen“** (achare, אַחֲרֵי): Mit *achare* steht die Eröffnung nur dreimal: hier, in 22,20 und in Josua 24,29. Die Masora hält das eigens fest (Vatikan, hebr. Hs. 14). Mit der kurzen Form *achar* steht sie fünfmal, zum Beispiel in 22,1 und 39,7.
 
@@ -75,7 +75,7 @@ Schlagworte: Wortstellung · Familienrecht
 
 - **Einzahl mit Mehrzahl:** *Moledet* ist ein Sammelwort, das Verb „sie werden sein“ (jihju, יִהְיוּ) steht in der Mehrzahl.
 - **„Gezeugt hast“ oder „zeugen wirst“?** (holadta, הוֹלַדְתָּ): Perfekt. Waltke übersetzt es als Vergangenheit (S. 109). Raschi zur Stelle versteht: „falls du noch zeugen wirst“. Alter lässt die Zukunft sprachlich nicht gelten, auch Sarna liest Vergangenheit. **Davon hängt ab, ob es weitere Kinder Josefs schon gibt.** Genannt werden keine.
-- **Übersetzungen:** Vergangenheit: Zunz-Bibel, Goldschmidt. Zukunft oder offen: Mendelssohn, Philippson, Buber-Rosenzweig. Bei Hirsch („erzeugt“) ist beides möglich.
+- **Übersetzungen:** Vergangenheit: Alter, Wenham. Zukunft oder offen: Buber-Rosenzweig („erzeugt haben wirst“), Hamilton, NIV. Bei Hirsch („erzeugt“) ist beides möglich.
 - **„Nach dem Namen ihrer Brüder“:** Sie erben unter Efrajim und Menasche und bilden keinen eigenen Stamm.
 
 Schlagworte: Übersetzungsfrage
@@ -84,14 +84,25 @@ Schlagworte: Übersetzungsfrage
 
 **Für Anfänger**
 
-- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“), die Peschitta ein Wegmaß („etwa eine Parasange“).
-- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“. Der samaritanische Text, die Septuaginta und die Peschitta ergänzen es. Buber-Rosenzweig hören gar keinen Namen: „aus der Flur“.
+- **„Eine Strecke Land“** (kiwrat erez, כִּבְרַת־אֶרֶץ): Ein altes Wegmaß. Wie lang es war, ist nicht bekannt. Es steht auch in 35,16, beim ersten Bericht von Rachels Tod. Schon die alten Übersetzer rieten: Die Septuaginta macht daraus einen Ortsnamen und eine Pferderennbahn („Hippodrom Chabrata“, ἱππόδρομον Χαβραθά), die Peschitta ein Wegmaß („etwa eine Parasange“).
+- **„Paddan“** (פַּדָּן): Nur hier ohne „Aram“ (siehe unten). Buber-Rosenzweig hören gar keinen Namen: „aus der Flur“.
 
 **Für Fortgeschrittene**
 
 - **„Sie starb *auf mir*“** (meta alaj, מֵתָה עָלַי): *Al* nennt den, den ein Verlust trifft: „Rachel starb mir weg, zu meinem Schmerz“ (Joüon S. 460, Waltke S. 217).
 - **„Efrat“** (אֶפְרָת): Im selben Vers steht auch *Efrata*. Joüon hält die kurze Form für einen Schreibfehler, denn das nächste Wort beginnt mit He, dem letzten Buchstaben von *Efrata* (S. 258). Die Masora bewahrt die kurze Form ausdrücklich. Sie zählt sie zweimal, in zwei Bedeutungen: hier als Ort und in 1 Chronik 2,19 als Name einer Frau (London, Add. Ms. 21160).
-- **Warum hier?** Der Übergang ist hart: „Ich aber“ (wa'ani, וַאֲנִי). Den Zusammenhang nennt der Text nicht. Möglich ist: Weil Rachel so früh starb, zählt Jaakow ihre Enkel als eigene Söhne. Der samaritanische Text sagt „Rachel, *deine Mutter*“.
+- **Warum hier?** Der Übergang ist hart: „Ich aber“ (wa'ani, וַאֲנִי). Den Zusammenhang nennt der Text nicht. Möglich ist: Weil Rachel so früh starb, zählt Jaakow ihre Enkel als eigene Söhne.
+
+**Für Profis**
+
+- **„Paddan-Aram“ und „deine Mutter“**
+  - *Lesarten:* „Paddan“ allein (פדן) haben der hebräische Text und eine Rolle aus Qumran (4QGenᶠ). „Paddan-Aram“ (פדן ארם) sagen der Samaritaner, die Septuaginta (Μεσοποταμίας τῆς Συρίας) und die Peschitta. Der Samaritaner und die Septuaginta nennen Rachel dazu „deine Mutter“ (ἡ μήτηρ σου, אמך). Auch das fehlt in der Rolle.
+  - *Wie kam es dazu?* Sonst heißt der Ort in der Genesis immer Paddan-Aram. Hamilton erklärt den Zusatz als Angleichung an diese Stellen.
+  - *Urteil:* Hamilton hält beide Zusätze für unnötig. Auch Wenham übersetzt ohne sie.
+- **Eine Zeile verloren**
+  - *Lesarten:* Im hebräischen Text steht: „… bis man nach Efrata kommt, *und ich begrub sie dort am Weg nach Efrat*, das ist Bet-Lechem.“ In 4QGenᶠ folgt auf „Efrata“ (אפרתה) sofort „das ist Bet-Lechem“. Das Begräbnis fehlt.
+  - *Wie kam es dazu?* Das Auge sprang wohl vom ersten „Efrata“ zum fast gleichen „Efrat“ (אפרת). Was dazwischen stand, blieb weg.
+  - *Urteil:* Offen. Wenham, Hamilton und Mathews gehen auf die Lücke nicht ein. Alle drei übersetzen den vollen Satz.
 
 Schlagworte: Präpositionen · Textvarianten
 
@@ -130,7 +141,14 @@ Schlagworte: Präpositionen · Textvarianten
 - **Eine Bemerkung am Rand:** Das Subjekt „die Augen Jisraels“ steht vor dem Verb. Der Satz gibt den Hintergrund für das, was folgt (Joüon S. 566). „Er konnte nicht sehen“ ist dann die Folge: „sodass“ (Joüon S. 340).
 - **Wie bei Jizchak:** Auch in 27,1 segnet ein Vater mit schwachen Augen. Auch dort bekommt der Jüngere den Vorzug.
 
-Schlagworte: Nur hier im Tanach · Rückbezug
+**Für Profis**
+
+- **Erst küssen oder erst umarmen?**
+  - *Lesarten:* Im hebräischen Text küsst Jaakow die Enkel und umarmt sie dann. In 4QGenᶠ umarmt er sie zuerst (ויחבק להם) und küsst sie danach (וישק להם).
+  - *Wie kam es dazu?* In 29,13 und 33,4 kommt die Umarmung vor dem Kuss. Die Rolle hat hier dieselbe Folge.
+  - *Urteil:* Offen. Die Kommentare erwähnen die Rolle nicht. Hamilton findet im hebräischen Text einen Sinn: Jaakow will die Enkel lange im Arm behalten.
+
+Schlagworte: Nur hier im Tanach · Rückbezug · Textvarianten
 
 ## Genesis 48,11
 
@@ -143,6 +161,7 @@ Schlagworte: Nur hier im Tanach · Rückbezug
 - **„Ich hatte nicht gedacht“** (lo fillalti, לֹא פִלָּלְתִּי): Von פלל. Die Wurzel kennt man aus „beten“ (hitpallel). Hier heißt sie „annehmen, vermuten“ (HALOT). „Vermuten“ ist vielleicht sogar die Grundbedeutung.
 - **„Zu sehen“** (re'o, רְאֹה): Eine seltene Nebenform. Der gewöhnliche Infinitiv *re'ot* steht in Vers 10. „Dein Gesicht“ ist hier Objekt: „*dein Gesicht* zu sehen“ (Gesenius § 115b).
 - **Mit He geschrieben:** Die Masora merkt zu *re'o* an: „einmalig, mit He geschrieben“ (Berlin, Ms. or. quart. 9). Die ungewöhnliche Form ist also kein Versehen des Schreibers.
+- **Übersetzungen:** Nicht *erwartet* oder nicht für möglich gehalten: Hirsch, Buber-Rosenzweig („vermeint“), Alter, Wenham. Nicht *mein Verdienst*: Hamilton. Er versteht das Verb vom Recht her, als „Verantwortung tragen“: Jaakow rechnet sich das Wiedersehen nicht selbst an. Die Septuaginta sagt: Dein Gesicht wurde mir nicht *geraubt* (ἐστερήθην).
 
 Schlagworte: Infinitiv · Seltene Formen
 
@@ -156,8 +175,14 @@ Schlagworte: Infinitiv · Seltene Formen
 **Für Fortgeschrittene**
 
 - **Wessen Knie?** „*Seine*“ meint nach dem Zusammenhang die Knie Jaakows, der die beiden eben umarmt hat.
-- **Wer verneigt sich?** Im masoretischen Text Josef allein. Der samaritanische Text, die Septuaginta und die Peschitta haben die Mehrzahl: „*Sie* verneigten sich“. Dann sind es die beiden Söhne. **Davon hängt ab, wer hier Jaakow ehrt: der Vater oder die Enkel.**
-- **Übersetzungen zu „sein Gesicht“** (le-appaw, לְאַפָּיו): Alle sechs deutschen Übersetzungen lassen Josef sich verneigen. *Jaakows* Gesicht, also „vor ihm“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. *Josefs* eigenes Gesicht: Hirsch („auf sein Angesicht“), Buber-Rosenzweig („seine Stirn“).
+- **Wer verneigt sich?** Im masoretischen Text Josef allein, in anderen alten Texten die beiden Söhne (siehe unten). **Davon hängt ab, wer hier Jaakow ehrt: der Vater oder die Enkel.**
+
+**Für Profis**
+
+- **Josef oder seine Söhne?**
+  - *Lesarten:* „*Er* verneigte sich“ (וישתחו) hat der hebräische Text. „*Sie* verneigten sich“ (προσεκύνησαν, וישתחוו) haben der Samaritaner, die Septuaginta und die Peschitta. Die Septuaginta und die Peschitta sagen dazu „vor *ihm*“ (αὐτῷ), also vor Jaakow.
+  - *Wie kam es dazu?* Der Unterschied ist ein einziges Waw am Ende. Zwei gleiche Buchstaben nebeneinander konnte man leicht einfach oder doppelt schreiben.
+  - *Urteil:* Hamilton und Wenham bleiben beim hebräischen Text. Die Wendung „mit seinem Gesicht zur Erde“ muss man nach Wenham nicht ändern, denn sie kommt auch in Numeri 22,31 vor. Für Mathews passt gerade Josef: Früher hatte er geträumt, dass die Familie sich vor ihm verneigt (37,10).
 
 Schlagworte: Textvarianten
 
@@ -183,7 +208,7 @@ Schlagworte: Stil
 **Für Fortgeschrittene**
 
 - **„Er kreuzte seine Hände“** (sikkel, שִׂכֵּל): In diesem Sinn nur hier. Raschi zur Stelle leitet es von שׂכל, „klug sein“, ab: Er lenkte seine Hände mit Einsicht. **Davon hängt ab, ob das Wort die Bewegung beschreibt oder die Absicht dahinter.**
-- **Übersetzungen:** „Kreuzen“: Septuaginta, Goldschmidt, Buber-Rosenzweig („querte“), HALOT. „Mit Bedacht“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
+- **Übersetzungen:** „Kreuzen“ (ἐναλλάξ): Septuaginta, Buber-Rosenzweig („querte“), Alter, Wenham, Hamilton, HALOT. „Mit Bedacht“: Targum Onkelos, Hirsch. Hamilton verweist auf ein arabisches Wort für das Zusammenbinden der Beine eines Tieres und für das Flechten von Haaren.
 - **„Denn“ oder „obwohl“?** (ki, כִּי): „*Denn* Menasche war der Erstgeborene“ begründet, warum er die Hände kreuzen musste. „*Obwohl*“ betont den Gegensatz.
 
 Schlagworte: Nur hier im Tanach · Übersetzungsfrage
@@ -197,11 +222,19 @@ Schlagworte: Nur hier im Tanach · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Er segnete den Josef“:** Die Hände liegen auf den Enkeln, und Vers 16 segnet „die Knaben“. In den Söhnen wird also der Vater gesegnet. Die Septuaginta glättet: „er segnete *sie*“.
+- **„Er segnete den Josef“:** Die Hände liegen auf den Enkeln, und Vers 16 segnet „die Knaben“. In den Söhnen wird also der Vater gesegnet.
 - **„Vor dem meine Väter wandelten“** (hithallechu, הִתְהַלְּכוּ): Hitpael von „gehen“, wie in 17,1.
 - **Eine Anrufung ohne Verb:** „Der Gott, der … der Gott, der …“. Das Verb „er segne“ kommt erst in Vers 16.
+- **Übersetzungen:** „Er segnete *Josef*“: Hirsch, Buber-Rosenzweig, Wenham. „Er segnete *sie*“: Alter, Hamilton, mit der Septuaginta (siehe unten).
 
-Schlagworte: Segen · Bildsprache
+**Für Profis**
+
+- **„Josef“ oder „sie“?**
+  - *Lesarten:* „Er segnete den Josef“ (את יוסף) haben der hebräische Text und der Samaritaner. Die Septuaginta sagt „er segnete *sie*“ (ηὐλόγησεν αὐτούς) (Alter nennt dafür auch die Peschitta und die Vulgata).
+  - *Wie kam es dazu?* Gleich danach heißt es „er segne die Knaben“. Dazu passt „sie“ besser. Entweder stand es so in der Vorlage, oder jemand hat den Sprung geglättet.
+  - *Urteil:* Alter und Hamilton ziehen „sie“ vor, weil Vers 16 von den Knaben spricht. Mathews hält „Josef“ für ursprünglich: Die Söhne werden gesegnet, weil sie *seine* Söhne sind. Wenham liest daraus, dass beide denselben Segen bekommen.
+
+Schlagworte: Segen · Bildsprache · Textvarianten
 
 ## Genesis 48,16
 
@@ -212,10 +245,17 @@ Schlagworte: Segen · Bildsprache
 
 **Für Fortgeschrittene**
 
-- **„Der Bote“** (ha-malach, הַמַּלְאָךְ): Das dritte Glied nach zweimal „der Gott“. „Er segne“ (jewarech, יְבָרֵךְ) steht in der Einzahl. **Davon hängt ab, ob mit dem Boten Gott selbst gemeint ist oder ein Engel, durch den er handelt.** Der samaritanische Text hat „der *König*“, ohne Alef.
-- **Übersetzungen:** „Der Engel“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Der Bote“: Buber-Rosenzweig. Das hebräische Wort steht auch für menschliche Boten, etwa in Numeri 20,14.
+- **„Der Bote“** (ha-malach, הַמַּלְאָךְ): Das dritte Glied nach zweimal „der Gott“. „Er segne“ (jewarech, יְבָרֵךְ) steht in der Einzahl. **Davon hängt ab, ob mit dem Boten Gott selbst gemeint ist oder ein Engel, durch den er handelt.** Zur Lesart „der *König*“ siehe unten.
+- **Übersetzungen:** „Der Engel“: Hirsch, Wenham, Hamilton. „Der Bote“: Buber-Rosenzweig, Alter. Das hebräische Wort steht auch für menschliche Boten, etwa in Numeri 20,14.
 - **„Sie sollen wimmeln“** (wejidgu, וְיִדְגּוּ): Nur hier im Tanach. Das Verb gehört vielleicht zu „Fisch“ (dag, דָּג): zahlreich wie die Fische. So auch Raschi zur Stelle.
-- **Übersetzungen:** Mit dem Bild der Fische: Hirsch, Buber-Rosenzweig („fischgleich“). Nur „sich mehren“ oder „wachsen“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Mit dem Bild der Fische: Targum Onkelos, Hirsch, Buber-Rosenzweig („fischgleich“), Wenham. Nur „sich mehren“ oder „wimmeln“: Alter, Hamilton, NIV.
+
+**Für Profis**
+
+- **Der Engel oder der König?**
+  - *Lesarten:* „Der Bote“ (המלאך) hat der hebräische Text. Der Samaritaner hat „der *König*“ (המלך).
+  - *Wie kam es dazu?* Es geht um ein Alef, das man kaum hört. Fällt es weg, wird aus dem Boten ein König.
+  - *Urteil:* Hamilton und Wenham behalten den Boten. Hamilton begründet es mit dem Bau des Segens: „Bote“ steht neben „Gott“ in Vers 15 und meint die Gestalt, in der Gott Jaakow erschien. Auch Luzzatto hält „König“ für eine spätere Änderung.
 
 Schlagworte: Nur hier im Tanach · Textvarianten · Segen
 
@@ -255,7 +295,7 @@ Schlagworte: Verbformen
 - **„Ich weiß, mein Sohn, ich weiß“** (jadati, יָדַעְתִּי): Perfekt mit Gegenwartssinn. Die Wiederholung zeigt: Er hat sich nicht geirrt.
 - **„Er … sein jüngerer Bruder aber“** (we-ulam, וְאוּלָם): *Ulam* ist ein starkes „aber, jedoch“ (Joüon S. 603). In beiden Sätzen steht das Subjekt vorn, um die Brüder gegenüberzustellen (Joüon S. 546).
 - **„Die Fülle der Völker“** (melo ha-gojim, מְלֹא־הַגּוֹיִם): Hier „eine Menge von Völkern“.
-- **Übersetzungen:** „Eine Fülle von Völkern“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Mendelssohn. „Stämme“ statt „Völker“: Hirsch („Ergänzung der Stämme“), Buber-Rosenzweig („Fülle der Stämme“). Hirsch denkt an die Stämme Jisraels, nicht an die Völker der Welt.
+- **Übersetzungen:** Eine Fülle oder Menge von Völkern: Alter, Hamilton, ähnlich Wenham („voll von Völkern“). „Ein ganzes Volk für sich“: REB. „Stämme“ statt „Völker“: Hirsch („Ergänzung der Stämme“), Buber-Rosenzweig („Fülle der Stämme“). Hirsch denkt an die Stämme Jisraels, nicht an die Völker der Welt. Targum Onkelos: Seine Nachkommen werden über Völker *herrschen*.
 
 Schlagworte: Gegensatz · Vergleich
 
@@ -272,7 +312,14 @@ Schlagworte: Gegensatz · Vergleich
 - **„Jisrael“** ist hier das Volk, nicht der Sprecher.
 - **Volle Schreibung:** Das erste „sagend“ (lemor, לֵאמוֹר) ist mit Waw geschrieben, das zweite ohne. Mit Waw kommt es im Tanach nur dreimal vor (Joüon S. 131). Die Masora nennt die beiden anderen Stellen: Jeremia 18,5 und 33,19. Eine Handschrift erklärt die volle Schreibung hier: „weil er sie mit einem vollen Segen segnete“ (Berlin, Ms. or. quart. 9).
 
-Schlagworte: Segen · Schreibung
+**Für Profis**
+
+- **Wird Jisrael segnen oder gesegnet werden?**
+  - *Lesarten:* „Mit *dir* wird Jisrael *segnen*“ (בך יברך) hat der hebräische Text. Die Septuaginta sagt: „In *euch* wird Jisrael *gesegnet werden*“ (ἐν ὑμῖν εὐλογηθήσεται).
+  - *Wie kam es dazu?* „Er segnet“ (jewarech) und „er wird gesegnet“ haben dieselben Buchstaben, nur andere Vokale. „Euch“ statt „dir“ passt zu den zwei Knaben.
+  - *Urteil:* Hamilton und Wenham bleiben beim hebräischen Text. „Dir“ meint nach Hamilton jeden der beiden einzeln. **Es geht darum, ob die Namen eine Segensformel werden oder ob ganz Jisrael durch die beiden Segen bekommt.**
+
+Schlagworte: Segen · Schreibung · Textvarianten
 
 ## Genesis 48,21
 
@@ -285,8 +332,9 @@ Schlagworte: Segen · Schreibung
 
 - **Von „du“ zu „ihr“:** Jaakow spricht zu Josef, sagt aber „mit euch“ (immachem, עִמָּכֶם) und „eure Väter“. Er meint die ganze Familie und die Späteren.
 - **Erfüllung offen:** Gott versprach in 46,4 „ich führe *dich* herauf“. Jaakow gibt die Zusage jetzt in der Mehrzahl weiter.
+- **Übersetzungen:** „Gott *wird* mit euch sein“: Hirsch, Buber-Rosenzweig, Hamilton. „Gott *sei* mit euch“: Wenham. Dann ist der Satz ein Wunsch und keine Ankündigung.
 
-Schlagworte: Partizip
+Schlagworte: Partizip · Übersetzungsfrage
 
 ## Genesis 48,22
 
@@ -298,9 +346,10 @@ Schlagworte: Partizip
 **Für Fortgeschrittene**
 
 - **„Schulter“, „Landstrich“ oder „Stadt“?** (schechem achad, שְׁכֶם אַחַד): *Schechem* heißt „Schulter“, hier übertragen „Bergrücken“. HALOT hält auch das wörtliche „Schulter, Schulterstück“ für möglich. Zugleich klingt der Name der Stadt Schechem an. Dort wird Josef nach Josua 24,32 begraben. Raschi zur Stelle nennt beide Deutungen. Sarna sieht für „Anteil“ keinen sprachlichen Beleg und denkt an ein Wortspiel mit der Stadt. Luzzatto hält dagegen: „*Ein* Schechem“ passt nicht zu einer Stadt. **Davon hängt ab, ob Josef einen zusätzlichen Anteil bekommt oder eine bestimmte Stadt.**
-- **Übersetzungen:** „Ein Teil mehr“: Mendelssohn, Philippson, Goldschmidt. „Einmütig“: Zunz-Bibel, nach dem Bild „mit *einer* Schulter“ wie in Zefanja 3,9. „Die Würde des *einen*“ über den Brüdern: Hirsch. Buber-Rosenzweig verbinden Bild und Sinn: „schulterhoch, ein Teil“. Die Stadt nennt keine der sechs.
+- **Übersetzungen:** „Ein Anteil mehr“: NRSV, NJPS. „Ein Bergrücken“: Hamilton, NIV, REB. Die *Stadt* Schechem: NAB. Beides zugleich: die NJB mit „*ein* Schechem“ und Buber-Rosenzweig mit „schulterhoch, ein Teil“. Kein Ort, sondern „mit *einem* festen Entschluss“: Alter, nach Zefanja 3,9. „Die Würde des … *einen*“ über den Brüdern: Hirsch.
 - **„Eins“** (achad, אַחַד): Die Form steht sonst vor einem abhängigen Wort. Hier folgt keins (Joüon S. 442).
 - **„Ich gebe dir hiermit“** (natatti, נָתַתִּי): Perfekt: Die Gabe geschieht, indem er sie ausspricht.
-- **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“. Die Peschitta versteht „einen Teil mehr“.
+- **Zwei alte Übersetzungen, zwei Antworten:** Die Septuaginta hört die Stadt: „Sikima“ (Σίκιμα). Die Peschitta versteht „einen Teil mehr“.
+- **„Genommen habe“ oder „nehmen muss“?** (lakachti, לָקַחְתִּי): Perfekt. Die meisten hören einen früheren Kampf. Buber-Rosenzweig denken an die Zukunft: „was ich dem Amoriter abnehmen *muß*“.
 
 Schlagworte: Wortspiel · Übersetzungsfrage

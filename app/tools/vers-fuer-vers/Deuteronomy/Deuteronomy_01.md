@@ -20,7 +20,7 @@ Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Ne
 **Die Namen des Buches**
 - *Wie heißt das Buch?*
   - *Sefer Dewarim* (סֵפֶר דְּבָרִים), „Buch der Worte“: Das ist die Kurzform der Anfangsworte „Das sind die Worte“ (אֵלֶּה הַדְּבָרִים). So benennt man auch die anderen Bücher der Tora nach einem der ersten Wörter (Tigay, Daʿat Mikra). Der Name passt besonders gut, findet Alter, denn kein anderes Buch der Bibel besteht so sehr aus gesprochener Rede.
-  - *Mischne Tora* (מִשְׁנֵה תּוֹרָה): So nennen es die Weisen, etwa in Megilla 31b. Der Ausdruck kommt aus dem Buch selbst. Der König soll sich eine *mischne ha-tora* (מִשְׁנֵה הַתּוֹרָה) schreiben (17,18), und Jehoschua schreibt sie auf die Steine am Ebal (Jos 8,32). Die griechische Übersetzung verstand darunter „zweites Gesetz“, *Deuteronomion*. Davon kommt der Name Deuteronomium.
+  - *Mischne Tora* (מִשְׁנֵה תּוֹרָה): So nennen es die Weisen, etwa in Megilla 31b. Der Ausdruck kommt aus dem Buch selbst. Der König soll sich eine *mischne ha-tora* (מִשְׁנֵה הַתּוֹרָה) schreiben (17,18), und Jehoschua schreibt sie auf die Steine am Ebal (Jos 8,32). Die griechische Übersetzung verstand darunter „zweites Gesetz“, *Deuteronomion* (δευτερονόμιον). Davon kommt der Name Deuteronomium.
 - *Was bedeutet „Mischne Tora“?* Das hebräische Wort (מִשְׁנֶה) kann „Abschrift“, „Verdoppelung“ und „Einübung“ heißen.
   - Abschrift: Das ist nach Tigay in 17,18 gemeint. Für das ganze Buch sei der Name also durch ein Missverständnis entstanden, passe aber trotzdem gut. Alter hält beides für möglich, Abschrift und Wiederholung.
   - Wiederholung für eine neue Generation: So Ramban in der Vorrede zu seinem Kommentar. Mosche erklärt denen, die ins Land ziehen, die Gebote, die ganz Israel braucht. Über Opfer und Priesterdienst sagt er nichts, denn die sind schon erklärt, und die Priester nehmen es ohnehin genau. Manches wiederholt er, um etwas hinzuzufügen, anderes nur, um davor zu warnen, vor allem vor dem Götzendienst. Einiges steht hier zum ersten Mal, etwa die Schwagerehe, die Scheidung und das Verfahren gegen falsche Zeugen. Neu sind auch diese Gebote nach Ramban nicht. Mosche hatte sie am Sinai oder im ersten Jahr im Zelt der Begegnung empfangen. Aufgeschrieben wurden sie erst jetzt, vielleicht weil sie erst im Land galten oder weil sie selten vorkommen. Neu sind in Moab nur die Worte des Bundes. Darum fehlt im Buch auch der Satz „Gott sprach zu Mosche: Befiehl den Israeliten“.
@@ -336,7 +336,7 @@ Auch diese Worte Mosches kennt Bamidbar nicht. Dort wirft er sich nur nieder (Nu
 Am Himmel über ihnen stand der Beweis, und sie sahen ihn nicht mehr (Tigay).
 - *„In dieser Sache“ (וּבַדָּבָר הַזֶּה):* In dem Punkt, dass er euch ins Land bringt. So Raschi, Luzzatto, Hoffmann und der Netziv, und Daʿat Mikra stellt es voran. Tigay versteht „trotz alledem“, was auch Daʿat Mikra kennt.
 - *Woran erinnert das „Suchen“?* Hebräisch steht *tur* (תּוּר), dasselbe Verb, das in Num 13 für die Arbeit der Kundschafter gebraucht wird. Dort sucht die Lade einen Ruheplatz (Num 10,33), hier Gott selbst. Von der Lade spricht Mosche nicht. Tigay beobachtet, dass Dewarim Gottes Nähe nirgends an einen Gegenstand bindet.
-- *Lagern oder leiten?* Die Septuaginta übersetzt nicht „damit ihr lagern könnt“ (לַחֲנֹתְכֶם), sondern „um euch zu leiten“. Im Hebräischen sind dafür nur zwei Buchstaben vertauscht, und „leiten“ steht auch in Ex 13,21 (לַנְחֹתָם; Olam ha-Tanach). Der überlieferte Text passt gut zum „Suchen“ davor.
+- *Lagern oder leiten?* Die Septuaginta übersetzt nicht „damit ihr lagern könnt“ (לַחֲנֹתְכֶם), sondern „um euch zu leiten“ (ὁδηγῶν ὑμᾶς). Im Hebräischen sind dafür nur zwei Buchstaben vertauscht, und „leiten“ steht auch in Ex 13,21 (לַנְחֹתָם; Olam ha-Tanach). Der überlieferte Text passt gut zum „Suchen“ davor.
 - *Warum folgt V. 33 erst nach dem Vorwurf?*
   - Als Schluss, der wirkt: So Hoffmann. Mosche brauchte nur zum Himmel zu zeigen, wo die Wolke stand. An dieser Stelle hört man den wirklichen Redner.
   - Als Antwort auf einen Einwand: So der Netziv. Man hätte sagen können: Früher liebte er uns, seit unseren Verfehlungen nicht mehr. Nein, sagt Mosche, die Säule geht ja noch immer vor euch her.
@@ -398,12 +398,12 @@ In Num 14,45 heißen die Gegner Amalekiter und Kanaaniter. Mehr dazu und zu Horm
   - Sie sterben, wenn sie gestochen haben: So Raschi. Auch die Amoriter hatten nichts von ihrem Sieg.
   - Sie verwunden, aber töten meist nicht: So der Netziv.
   - Dasselbe Bild kennt Homer: In der Ilias (2,87) strömen die Krieger zusammen wie Bienenschwärme, die aus einem hohlen Felsen kommen (Olam ha-Tanach).
-- *Wo liegt dieses Seïr?* Meist heißt so das Land Edoms. Hoffmann denkt an ein Bergland weiter westlich im Negev. Die Septuaginta liest „von Seïr bis Horma“.
+- *Wo liegt dieses Seïr?* Meist heißt so das Land Edoms. Hoffmann denkt an ein Bergland weiter westlich im Negev. Die Septuaginta liest „von Seïr bis Horma“ (ἀπὸ Σηὶρ ἕως Ἑρμά).
 - *Bis nach Horma (עַד־חָרְמָה)?* Olam ha-Tanach versteht hier keinen Ort, sondern „bis zu eurer Vernichtung“. „In Seïr“ heißt dann: an der Südgrenze Kanaans, wo Seïr beginnt. Zu beiden Deutungen siehe Num 14,45.
 
 **45 „Ihr kamt zurück und weintet vor dem Ewigen, aber der Ewige hörte nicht auf eure Stimme und neigte euch sein Ohr nicht zu.“**
 Davon erzählt nur Dewarim. Mit grundlosem Weinen hatte es in Num 14,1 angefangen, jetzt haben sie einen Grund.
-- *„Ihr kamt zurück“ (וַתָּשֻׁבוּ) oder „ihr saßt“ (וַתֵּשְׁבוּ)?* Die Septuaginta liest: „Ihr setztet euch und weintet.“ Die Buchstaben sind im Hebräischen dieselben, nur die Vokale ändern sich. So trauert man auch in Ri 20,26, an den Strömen Babels (Ps 137,1) und in Neh 1,4 (Olam ha-Tanach).
+- *„Ihr kamt zurück“ (וַתָּשֻׁבוּ) oder „ihr saßt“ (וַתֵּשְׁבוּ)?* Die Septuaginta liest: „Ihr setztet euch und weintet.“ (καθίσαντες ἐκλαίετε) Die Buchstaben sind im Hebräischen dieselben, nur die Vokale ändern sich. So trauert man auch in Ri 20,26, an den Strömen Babels (Ps 137,1) und in Neh 1,4 (Olam ha-Tanach).
 - *Warum hört Gott nicht?*
   - Es war keine Umkehr: So Hoffmann. Sie beklagten ihr Unglück und nicht ihre Schuld. Ähnlich Sforno: Sie bereuten nur aus Angst vor der Strafe.
   - Es kam zu spät: So Ramban. Mosche erzählt das Weinen zu ihren Gunsten, sie sahen ihre Schuld ein. Aber ein Urteil, das Gott beschworen hat, wird nicht mehr aufgehoben.

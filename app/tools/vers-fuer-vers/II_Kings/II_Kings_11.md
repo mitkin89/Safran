@@ -43,7 +43,7 @@ Von Trauer steht hier nichts (McKenzie).
   - Ein seltsames Wort in der Chronik: Dort steht *wa-tedabber* (וַתְּדַבֵּר, 2 Chr 22,10), sonst „sie redete“. Hier muss es etwas wie „niederwerfen“ heißen (Helfgot).
 - *Wirklich „alle“?* *Kol sera ha-mamlacha* (כָּל־זֶרַע הַמַּמְלָכָה) meint die männlichen Nachkommen, denn nur sie konnten König werden (Daʿat Mikra, McKenzie). Der nächste Vers nimmt das „alle“ sofort zurück.
 - *Wie erklärten sich die Rabbinen dieses Unglück?* Sie verbanden es mit einem anderen Blutbad. Wegen David ließ Schaul die Priester von Nob töten, und nur Ewjatar entkam (1 Sam 22,20). Dazu sagt Rav: Wäre von jener Familie nicht einer übrig geblieben, so wäre auch von Davids Nachkommen keiner übrig geblieben (Sanhedrin 95b; bei Daʿat Mikra).
-- *Eine andere Lesart:* In der Septuaginta sieht Atalja, dass „ihre *Söhne*“ gestorben sind. Dann hat sie mehr als ein Kind verloren.
+- *Eine andere Lesart:* In der Septuaginta sieht Atalja, dass „ihre *Söhne*“ (οἱ υἱοὶ αὐτῆς) gestorben sind. Dann hat sie mehr als ein Kind verloren.
 
 **2 Aber Jehoschewa, die Tochter des Königs Joram, die Schwester Achasjas, nimmt Joasch, den Sohn Achasjas. Sie stiehlt ihn aus der Mitte der Königssöhne, die getötet werden sollen, ihn und seine Amme, in der Bettenkammer. Man versteckt ihn vor Atalja, und er wird nicht getötet.**
 Eine Frau vernichtet, eine andere rettet. Beide gehören zum selben Haus.
@@ -97,7 +97,7 @@ Die Verse sind schwierig, weil wir die Gebäude und die Dienstpläne nicht mehr 
   - Drei Abteilungen von Soldaten: So Cogan/Tadmor und Olam ha-Tanach. Jede Woche hatte eine Abteilung Dienst. Jehojada teilt diese noch einmal in drei Gruppen: eine am Palast und zwei an den Toren. Die beiden anderen Abteilungen haben eigentlich frei. Sie schützen den König im Tempel (V. 7).
   - Die Wochengruppen der Priester und Leviten: So Daʿat Mikra, Radak und Ralbag, im Sinn der Chronik (2 Chr 23,4–8). Seit David wechselten sie sich jeden Schabbat ab. Dazu kamen die Soldaten.
 - *Wozu eine Wache am Palast?* Dort saß Atalja. Ihre Leute sollten nicht zum Tempel durchkommen (Daʿat Mikra, Olam ha-Tanach).
-- *Wo war das Tor Sur?* *Schaar Sur* (hier בְּשַׁעַר סוּר) wird sonst nirgends erwähnt. Die Chronik nennt es „Tor des Fundaments“, *schaar ha-jesod* (hier בְּשַׁעַר הַיְסוֹד, 2 Chr 23,5). In der Septuaginta ist es das „Tor der Straßen“.
+- *Wo war das Tor Sur?* *Schaar Sur* (hier בְּשַׁעַר סוּר) wird sonst nirgends erwähnt. Die Chronik nennt es „Tor des Fundaments“, *schaar ha-jesod* (hier בְּשַׁעַר הַיְסוֹד, 2 Chr 23,5). In der Septuaginta ist es das „Tor der Straßen“ (τῇ πύλῃ τῶν ὁδῶν).
   - Das Osttor: So der Jerusalemer Talmud (Eruvin 5,1; bei Daʿat Mikra). Es habe sieben Namen gehabt. „Sur“ höre man als „Weicht!“, *suru* (סוּרוּ), weil dort umkehren musste, wer unrein war.
 - *Ein rätselhaftes Wort:* Am Ende von V. 6 steht *massach* (מַסָּח). Es kommt nur hier vor, und in der Septuaginta fehlt es.
   - „Ohne euch ablenken zu lassen“: So Raschi (bei Daʿat Mikra).
@@ -155,7 +155,7 @@ Zuerst hört sie nur etwas und versteht es nicht. Erst als sie sieht, begreift s
   - Eine einflussreiche Gruppe: So Daʿat Mikra (Sippenhäupter und Grundbesitzer) und Olam ha-Tanach (ein kleiner Kreis in Jerusalem, dem Haus David treu ergeben). Eine feste Versammlung mit Vollmachten war das nicht. S. Talmon spricht von einem losen Kreis, der sich nur in Notlagen zusammenfand (bei Alex Israel).
   - Das ganze Volk von Jehuda: So Cogan/Tadmor. Den Ton gaben aber die Reichen an. Jecheskel wirft dem „Volk des Landes“ vor, die Armen zu unterdrücken (Ez 22,29).
   - Nicht verwechseln: Bei den Rabbinen bedeutet *am ha-arez* etwas ganz anderes, nämlich einen ungebildeten Menschen (Olam ha-Tanach).
-- *Oberste oder Sänger?* Im Hebräischen stehen „die Obersten“, *ha-sarim* (הַשָּׂרִים). Die Septuaginta las das Wort mit einem anderen Punkt als „die Sänger“. Die Chronik hat beide, Oberste und Sänger (2 Chr 23,13).
+- *Oberste oder Sänger?* Im Hebräischen stehen „die Obersten“, *ha-sarim* (הַשָּׂרִים). Die Septuaginta las das Wort mit einem anderen Punkt als „die Sänger“ (οἱ ᾠδοί). Die Chronik hat beide, Oberste und Sänger (2 Chr 23,13).
 
 **15–16 Der Priester Jehojada befiehlt den Hauptleuten, die das Heer befehligen: „Führt sie hinaus, zwischen den Reihen hindurch! Wer ihr folgt, den tötet mit dem Schwert!“ Denn der Priester hatte gesagt: „Sie soll nicht im Haus des Ewigen getötet werden.“ Man macht ihr Platz, und sie kommt durch den Eingang der Pferde in das Haus des Königs. Dort wird sie getötet.**
 - *Warum nicht im Tempel?* Blut würde ihn entweihen (Daʿat Mikra, Alter). Nicht einmal die Mörderin von Kindern darf dort sterben.
@@ -164,7 +164,7 @@ Zuerst hört sie nur etwas und versteht es nicht. Erst als sie sieht, begreift s
 - *„Sie machten ihr Hände“:* So wörtlich *wa-jasimu lah jadajim* (וַיָּשִׂמוּ לָהּ יָדַיִם). Das versteht man auf drei Arten.
   - Sie gaben ihr den Weg frei: So Radak, Ralbag, Daʿat Mikra und das Targum. *Jadajim* (יָדַיִם) kann „Platz“ heißen, etwa in Jos 8,20.
   - Sie hielten sich an den Händen und bildeten ein Spalier: So eine andere Erklärung bei Daʿat Mikra, ähnlich Olam ha-Tanach. So konnte niemand über sie herfallen.
-  - Sie packten sie: So die Septuaginta und Cogan/Tadmor.
+  - Sie packten sie (ἐπέθηκαν αὐτῇ χεῖρας): So die Septuaginta und Cogan/Tadmor.
 - *Warum durch den Eingang der Pferde?* *Mewo ha-susim* (מְבוֹא הַסּוּסִים) lag wohl auf dem Weg vom Tempel zum Palast oder zu den Ställen (Daʿat Mikra). Ein Königseingang war das nicht. Josephus lässt sie im Kidrontal sterben. Unser Text sagt zweimal: im Haus des Königs (V. 16.20).
 
 **17 Jehojada schließt den Bund zwischen dem Ewigen, dem König und dem Volk, dass sie das Volk des Ewigen sein sollen, und auch zwischen dem König und dem Volk.**

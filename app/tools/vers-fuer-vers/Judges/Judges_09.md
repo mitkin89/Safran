@@ -223,7 +223,7 @@ Mit der Verwandtschaft hatte Awimelech die Stadt gewonnen. Mit der Verwandtschaf
   - Zwei Herren, die beide nichts gelten: So Ralbag. Wenn man Chamors Nachkommen nicht dienen muss, dann erst recht nicht Awimelech, dessen ganzer Vorzug der Vater ist.
 - *„Wer ist Sichem?“* *U-mi Schechem* (וּמִי־שְׁכֶם) kann man verschieden hören.
   - Als Gegensatz: So Daʿat Mikra. Was hat diese vornehme Stadt mit so einem hergelaufenen Kerl zu schaffen?
-  - Als Name eines Menschen: In der Septuaginta steht in einer Handschrift „der Sohn Schechems“. Das spielt auf den Sohn Chamors aus Gen 34 an (bei Smith/Bloch-Smith).
+  - Als Name eines Menschen: In der Septuaginta steht in einer Handschrift „der Sohn Schechems“ (ὁ υἱὸς Συχέμ). Das spielt auf den Sohn Chamors aus Gen 34 an (bei Smith/Bloch-Smith).
 - *„Dient!“ oder „sie dienten“?* Im hebräischen Text steht eine Aufforderung, *iwdu* (עִבְדוּ). Dabei bleiben Daʿat Mikra und Smith/Bloch-Smith. Alter und Sasson übersetzen „sie dienten“, und so hat es auch die alte syrische Übersetzung (bei Smith/Bloch-Smith). Dann erinnert Gaal an früher: Einst gehorchten Jerubbaals Sohn und Sewul den Leuten Chamors.
 - *Lebten denn noch Nachkommen Chamors?* Jaakows Söhne hatten die Männer der Stadt getötet (Gen 34,25–26). Daʿat Mikra nimmt an, dass einige überlebten und zurückkehrten, als Jaakows Familie nach Ägypten zog. In den Amarnabriefen des 14. Jh. v. ist Sichem wieder eine bedeutende Stadt.
 - *Ein Wortspiel:* Dreimal sagt der „Sohn Eweds“ das Verb „dienen“: *naawdennu* (נַעַבְדֶנּוּ), „wir dienen ihm“, zweimal und dazwischen *iwdu* (עִבְדוּ), „dient“. *Ewed* (עֶבֶד) ist der Diener (Sasson).
@@ -233,7 +233,7 @@ Mit der Verwandtschaft hatte Awimelech die Stadt gewonnen. Mit der Verwandtschaf
 - *Wie kann er mit Awimelech reden, wenn der nicht da ist?*
   - Er prahlt vor den Feiernden: So Daʿat Mikra und Sasson. Am Ende seiner Rede ruft er den Abwesenden an, als stünde er vor ihm.
   - Vielleicht schickte er wirklich Boten: Das hält Olam ha-Tanach für möglich.
-  - Andere Fassungen: In der Septuaginta heißt es „ich würde sagen“, und so übersetzt Alter. In einer Handschrift aus Qumran steht „sie sagten“, dann rief es die Menge (bei Smith/Bloch-Smith).
+  - Andere Fassungen: In der Septuaginta heißt es „ich würde sagen“ (ἐρῶ), und so übersetzt Alter. In einer Handschrift aus Qumran steht „sie sagten“, dann rief es die Menge (bei Smith/Bloch-Smith).
 - *Was meint „mach dein Heer groß“?* *Rabbe zewaacha* (רַבֶּה צְבָאֲךָ) heißt: Bring alles mit, was du hast, mit dir werde ich fertig (Alter). Gidon hatte sein Heer verkleinert, damit Gott der Sieger ist (7,2). Gaal fordert den Gegner auf, seines zu vergrößern, damit der eigene Ruhm wächst.
   - Der Klang: In *zewaacha wa-zea* (צְבָאֲךָ וָצֵאָה), „dein Heer, und rück aus“, wiederholen sich fast dieselben Laute (Smith/Bloch-Smith).
 
@@ -264,7 +264,7 @@ Sewul denkt an alles: an den Weg bei Nacht, den Hinterhalt und den Angriff im er
 
 **37 Gaal redet noch einmal: „Da kommen Leute vom Nabel des Landes herab, und eine Abteilung kommt auf dem Weg vom Baum der Zeichendeuter!“**
 Nun lässt er sich nichts mehr ausreden. Er zählt sogar die Richtungen auf.
-- *Was ist der „Nabel des Landes“?* *Tabbur ha-arez* (טַבּוּר הָאָרֶץ) steht sonst nur in Ez 38,12. „Nabel“ heißt *tabbur* erst in späterem Hebräisch, und so übersetzt auch die Septuaginta.
+- *Was ist der „Nabel des Landes“?* *Tabbur ha-arez* (טַבּוּר הָאָרֶץ) steht sonst nur in Ez 38,12. „Nabel“ heißt *tabbur* erst in späterem Hebräisch, und so übersetzt auch die Septuaginta (ὀμφαλοῦ).
   - Die Mitte des Landes: So Daʿat Mikra, ähnlich Alter. Hier sei eine bestimmte Stelle am Hang des Garizim gemeint.
   - Eine ebene Fläche auf halber Höhe des Berges: So Olam ha-Tanach.
   - Ein Hügel: Nordöstlich der Stadt gibt es eine kleine Erhebung namens Ras Tabur (bei Smith/Bloch-Smith).

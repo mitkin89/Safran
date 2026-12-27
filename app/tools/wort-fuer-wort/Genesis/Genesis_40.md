@@ -37,7 +37,7 @@
 **Für Anfänger**
 
 - **„Einige Zeit“** (jamim, יָמִים): Wörtlich „Tage“. Das Wort kann eine unbestimmte Zeit meinen.
-- **Übersetzungen:** Unbestimmt „eine Zeitlang“: Zunz-Bibel, Philippson, Goldschmidt, ähnlich Buber-Rosenzweig („manche Tage“). „Ein ganzes Jahr“: Mendelssohn, ebenso Raschi zur Stelle („zwölf Monate“). HALOT schwankt zwischen „einige Zeit“ und einer Frist von etwa vier Monaten.
+- **Übersetzungen:** Unbestimmt: Buber-Rosenzweig („manche Tage“), die NIV. Ausdrücklich eine *lange* Zeit: Alter, Wenham, Hamilton. „Zwölf Monate“: Raschi zur Stelle. „Einen Kreis von Tagen“: Hirsch. HALOT schwankt zwischen „einige Zeit“ und einer Frist von etwa vier Monaten.
 
 **Für Fortgeschrittene**
 
@@ -67,7 +67,7 @@ Schlagworte: Seltene Wörter · Status constructus
 **Für Fortgeschrittene**
 
 - **„Verstimmt“** (soafim, זֹעֲפִים): Von זעף. Meist denkt man an das Verb „zürnen“: Dann sehen die beiden mürrisch aus. HALOT trennt davon ein zweites Verb, das zu einem arabischen Wort für „schwach sein“ gehört: Dann sehen sie elend aus. Die Masora merkt an, dass die Form zweimal vorkommt (Vatikan, hebr. Hs. 14). Die andere Stelle ist Daniel 1,10. Dort geht es um schmale, schlecht genährte Gesichter.
-- **Übersetzungen:** Ärger: Goldschmidt („verdrießlich“), Buber-Rosenzweig („verdrossen“). Schrecken oder Kummer: Mendelssohn („bestürzt“), Zunz-Bibel und Philippson („verstört“), Hirsch („betrübt“).
+- **Übersetzungen:** Ärger: Buber-Rosenzweig („verdrossen“). Kummer oder Unruhe: Hirsch („betrübt“), Hamilton, die NJPS. Sie sehen *krank* aus: Wenham, wie in Daniel 1,10. Sie *runzeln die Stirn*: Alter. Sein Grund: Josef liest es ihnen vom Gesicht ab, also ist der Ausdruck gemeint und nicht die Stimmung.
 - **Josefs Blick:** „Er sah … und siehe“: Der Leser sieht die beiden mit Josefs Augen.
 
 ## Genesis 40,7
@@ -116,11 +116,10 @@ Schlagworte: Stil
 
 **Für Fortgeschrittene**
 
-- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): *Ke-* mit Partizip, wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“. So Raschi zur Stelle und Mendelssohn („als wenn er grünte“).
+- **„Kaum trieb er aus“** (ke-forachat, כְפֹרַחַת): *Ke-* mit Partizip, wie „als er zurückzog“ in 38,29 (Gesenius § 164g). Man kann auch verstehen: „als ob er austriebe“. So Raschi zur Stelle.
 - **Ohne „und“:** „Seine Blüte ging auf, seine Trauben brachten Beeren zur Reife“ (alta, hiwschilu, עָלְתָה, הִבְשִׁילוּ). Im Traum geschieht in einem Augenblick, was sonst Monate braucht.
 - **„Seine Blüte“** (nizzah, נִצָּהּ): Die Endung ist auffällig kurz. Von *nizza* erwartet man *nizzatah*. Gesenius führt die Form als zweifelhaften Fall an (§ 91e). HALOT nimmt ein kürzeres Wort an, *nez*. Dann ist die Endung ganz regelmäßig. Die Masora schützt den Punkt im He, der „ihre“ anzeigt: „Einmalig mit Mappik“ (Vatikan, hebr. Hs. 14). In Jesaja 18,5 steht dasselbe Wort ohne ihn: „eine Blüte“.
 - **Stiel oder Traube?** (aschkelot, אַשְׁכְּלֹתֶיהָ): Nach HALOT meint *eschkol* zuerst den Stiel, an dem die Beeren wachsen, und erst dann die ganze Traube. Hier sei der Stiel gemeint.
-- **Übersetzungen:** Der Stiel: Philippson („Rebenkämme“), Goldschmidt („Kämme“). Die Traube: Mendelssohn, Hirsch, Buber-Rosenzweig.
 
 Schlagworte: Seltene Wörter · Stil
 
@@ -159,7 +158,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Der Pharao wird deinen Kopf *erheben*“** (jissa … et roschecha, יִשָּׂא … אֶת־רֹאשֶׁךָ): „Den Kopf jemandes erheben“ heißt „ihn wieder in Gnaden annehmen“. HALOT denkt an die Zeit nach einem Freispruch. In 2 Könige 25,27 wird damit ein König aus dem Gefängnis entlassen. **Vers 19 beginnt mit denselben Worten und meint das Gegenteil.**
-- **Übersetzungen:** Das Bild bleibt stehen: Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig („erhöht“). „Er wird deiner *gedenken*“: Targum Onkelos, ebenso die Peschitta. „Er wird dich *mitzählen*“: Hirsch. Auch in Numeri 1,2 heißt „den Kopf erheben“ zählen.
+- **Übersetzungen:** Das Bild bleibt stehen: Buber-Rosenzweig („erhöht“), Alter, Wenham. „Er wird deiner *gedenken*“: Targum Onkelos, ebenso die Peschitta. „Er wird dich *mitzählen*“: Hirsch. Auch in Numeri 1,2 heißt „den Kopf erheben“ zählen. „Er wird dich *begnadigen*“: Speiser, die NJPS. „Er wird dich *vorladen*“: Hamilton. Eine Vorladung kann gut oder schlecht ausgehen. Darum passt das Wort in den Versen 13, 19 und 20.
 - **„Nach der früheren Ordnung“** (ka-mischpat ha-rischon, כַּמִּשְׁפָּט הָרִאשׁוֹן): *Mischpat*, sonst „Recht, Urteil“, heißt hier „Brauch“.
 
 Schlagworte: Wortspiel
@@ -174,7 +173,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Nur gedenke meiner bei dir“** (ki im sechartani, כִּי אִם־זְכַרְתַּנִי): Ein Perfekt, wo man eine Bitte erwartet. *Ki im* hebt hier hervor: „nur“ oder „aber“. Gesenius denkt an ein Perfekt der Zuversicht: „Du wirst doch gewiss …“ (Gesenius § 106p). Joüon nennt die Form schwierig (S. 337).
-- **Übersetzungen:** Eine Bitte: Goldschmidt („Aber gedenke mein“), Buber-Rosenzweig („Mögest du“). Eine Bedingung, „wenn du meiner gedenkst, so tu …“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch.
+- **Übersetzungen:** Eine Bitte: Buber-Rosenzweig („Mögest du“), die NJPS; Wenham noch stärker: „*Versprich*, dass du an mich denkst“. Eine Bedingung, „*wenn* du dich erinnerst, so tu …“: Hirsch, Alter, Hamilton. Alter und Hamilton verstehen auch *ittecha* anders. Der Mundschenk soll sich nicht „bei sich“ erinnern, sondern daran, dass Josef *bei ihm war*.
 - **„Und tu doch“** (we-asita na, וְעָשִׂיתָ־נָּא): „Doch“ (na) macht aus der Aussage eine Bitte. Josef bittet um *chesed*, die Güte, die ihm in 39,21 der EWIGE gab.
 
 Schlagworte: Perfekt · Übersetzungsfrage
@@ -205,7 +204,7 @@ Schlagworte: Infinitivus absolutus · Leitwort
 
 - **„Auch *ich*, in meinem Traum“** (af ani, אַף־אֲנִי): „Ich“ steht frei am Anfang, und der Satz geht mit „und siehe“ anders weiter (Joüon S. 552, Waltke S. 301). Der Bäcker schließt sich eilig an.
 - **Unsicheres Wort** (chori, חֹרִי): In dieser Bedeutung steht es nur hier. Meist leitet man es von „weiß“ ab. HALOT vergleicht ein arabisches Wort für weißes Mehl. Raschi zur Stelle denkt an *chor*, „Loch“: Körbe aus geschälten Ruten mit vielen Lücken, wie die Verkäufer von Gebäck sie benutzen. Luzzatto und Sarna nennen noch eine dritte Ableitung: Kuchen, auf Kohlen gebacken. **Davon hängt ab, ob das Wort sagt, was *in* den Körben liegt, oder wie die Körbe *aussehen*.**
-- **Übersetzungen:** Der Inhalt, weißes Brot: Zunz-Bibel, Philippson („Semmelkörbe“), Goldschmidt, Buber-Rosenzweig. Der Korb: Mendelssohn („geflochtene“), Hirsch („von vornehmem Ansehen“).
+- **Übersetzungen:** Der Inhalt, *weißes* Brot: Buber-Rosenzweig, Wenham, Hamilton. Hamilton verweist auf einen Text aus Ebla in Syrien, der mit einem ähnlichen Wort „Bäcker von Weißbrot“ nennt. Der Inhalt, *Kuchen*: RSV. Der Korb, *geflochten* und durchbrochen: Alter, Speiser, die NJPS. Der Korb, „von *vornehmem* Ansehen“: Hirsch.
 
 Schlagworte: Seltene Wörter · Übersetzungsfrage
 
@@ -235,14 +234,21 @@ Schlagworte: Wiederholung
 
 - **„Er wird dich hängen“** (wetala, וְתָלָה): Von תלה.
 - **„An ein Holz“** (al ez, עַל־עֵץ): *Ez* heißt „Baum“ und „Holz“.
-- **Übersetzungen:** Ein „Baum“: Zunz-Bibel, Philippson, Hirsch. Ein „Galgen“: Mendelssohn, Goldschmidt, ebenso HALOT. „Ans Holz“: Buber-Rosenzweig.
+- **Übersetzungen:** Ein „Baum“: Hirsch, Wenham, die NIV. Ein „Galgen“: HALOT, NJB. „Ans Holz“: Buber-Rosenzweig. Ein *Pfahl*, auf den man den Toten spießt: Alter, die NJPS, Speiser. Alters Grund: Erhängen war im Alten Orient keine übliche Strafe. Speisers Grund: Wer keinen Kopf mehr hat, den hängt man nicht.
 
 **Für Fortgeschrittene**
 
 - **„Er wird deinen Kopf erheben, *von dir herab*“** (me-alecha, מֵעָלֶיךָ): Bis „deinen Kopf“ stimmt der Satz mit Vers 13 überein. Erst das eine Wort „von dir weg“ macht aus der Ehrung eine Hinrichtung. *Nasa* heißt „erheben“ und auch „wegnehmen“. Das Wortspiel hört Buber-Rosenzweig mit: „erhöht“ steht dort in beiden Versen.
 - **„Von dir herab“ zweimal:** Zuerst wird der Kopf „von dir“ genommen, am Ende fressen die Vögel das Fleisch „von dir“.
 
-Schlagworte: Wortspiel
+**Für Profis**
+
+- **Ist „von dir herab“ einmal zu viel?**
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner steht „von dir herab“ (מעליך) zweimal: hinter „Kopf“ und am Ende des Verses. An der ersten Stelle fehlt es in der Vulgata und in zwei hebräischen Handschriften. In den Rollen aus Qumran ist die Stelle nicht erhalten.
+  - *Wie kam es dazu?* Vielleicht geriet das Wort vom Versende aus Versehen schon nach vorn. Oder es wurde weggelassen, weil man einen Enthaupteten nicht mehr hängen kann.
+  - *Urteil:* Hamilton hält es an der ersten Stelle für einen Irrtum. Er übersetzt nur: Pharao wird dich vorladen und dich hängen. Alter behält das Wort: Erst dadurch wird aus der Ehrung eine Enthauptung. Mathews sieht einen dritten Weg: Das Wort bleibt, ist aber nur ein bitteres Wortspiel mit Vers 13. **Ohne dieses Wort ist von einer Enthauptung keine Rede mehr.**
+
+Schlagworte: Wortspiel · Textvarianten
 
 ## Genesis 40,20
 
@@ -254,7 +260,7 @@ Schlagworte: Wortspiel
 **Für Fortgeschrittene**
 
 - **„Den Pharao“ nach einem Passiv** (hulledet et paro, הֻלֶּדֶת אֶת־פַּרְעֹה): *Hulledet* ist ein Infinitiv Hofal von „gebären“ (Gesenius § 69w, Waltke S. 448). Der Geborene steht trotzdem mit dem Objektzeichen *et*. Die Masora zählt die Form dreimal (London, Add. Ms. 15282). Die beiden anderen Stellen sind Ezechiel 16,4 und 16,5. Dort ist es der „Tag der Geburt“ Jeruschalajims.
-- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
+- **„Er erhob den Kopf“ für beide** (wajissa, וַיִּשָּׂא): Der Erzähler fasst beide Bedeutungen in ein einziges Verb. Man kann auch neutral verstehen. Septuaginta, Peschitta und Targum Onkelos sagen: Er *gedachte* (ἐμνήσθη) ihrer. Raschi zur Stelle und Hirsch sagen: Er *zählte* sie unter seinen Dienern mit. Erst die Verse 21 und 22 trennen die Schicksale.
 
 Schlagworte: Wortspiel · Passiv
 

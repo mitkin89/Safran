@@ -58,11 +58,11 @@ Jehoschua kann vorhersagen, was der Gegner denkt, weil Israel wirklich einmal ge
 
 **7 „Dann brecht ihr aus dem Hinterhalt hervor und nehmt die Stadt in Besitz. Der Ewige, euer Gott, gibt sie in eure Hand.“**
 Mitten im Schlachtplan erinnert Jehoschua daran, wer den Sieg gibt. Er wiederholt für seine Männer, was Gott ihm in V. 1 zugesagt hat (Daʿat Mikra). Das stärkt ihnen den Mut (Olam ha-Tanach).
-- *Eine kürzere Fassung:* In der Septuaginta heißt es nur: „Geht zur Stadt.“ Der Satz über Gott und der Befehl, die Stadt anzuzünden (V. 8), fehlen dort. Olam ha-Tanach hält das eher für ein Versehen beim Abschreiben.
+- *Eine kürzere Fassung:* In der Septuaginta heißt es nur: „Geht zur Stadt.“ (πορεύσεσθε εἰς τὴν πόλιν) Der Satz über Gott und der Befehl, die Stadt anzuzünden (V. 8), fehlen dort. Olam ha-Tanach hält das eher für ein Versehen beim Abschreiben.
 
 **8 „Sobald ihr die Stadt eingenommen habt, steckt sie in Brand. Nach dem Wort des Ewigen sollt ihr handeln. Seht, ich habe es euch befohlen!“**
 Das Feuer hat hier zwei Aufgaben. Es vollzieht das Urteil über die Stadt, und der Rauch zeigt den anderen, dass sie gefallen ist (siehe V. 20–21).
-- *Wann hat Gott das Feuer befohlen?* Ausdrücklich steht es nirgends. Jehoschua schloss es wohl aus „wie du es mit Jericho getan hast“ (V. 2), denn Jericho wurde verbrannt (6,24). Oder Gott hatte es gesagt, und der Text erzählt es erst hier (beides bei Daʿat Mikra). In der Septuaginta steht statt „nach dem Wort des Ewigen“ (כִּדְבַר יְהוָה): „nach *diesem* Wort sollt ihr handeln“, also nach dem Befehl Jehoschuas.
+- *Wann hat Gott das Feuer befohlen?* Ausdrücklich steht es nirgends. Jehoschua schloss es wohl aus „wie du es mit Jericho getan hast“ (V. 2), denn Jericho wurde verbrannt (6,24). Oder Gott hatte es gesagt, und der Text erzählt es erst hier (beides bei Daʿat Mikra). In der Septuaginta steht statt „nach dem Wort des Ewigen“ (כִּדְבַר יְהוָה): „nach *diesem* Wort (κατὰ τὸ ῥῆμα τοῦτο) sollt ihr handeln“, also nach dem Befehl Jehoschuas.
 - *Was hat Jehoschua gelernt?* Er weist seine Leute so ausführlich an, weil Gottes Zusage ihm die Sorgfalt nicht erspart. Beim ersten Angriff hatte er sich auf die Zuversicht der Kundschafter verlassen (Olam ha-Tanach).
 
 **9 Jehoschua schickt sie los. Sie gehen in den Hinterhalt und lagern zwischen Bet-El und Ai, westlich von Ai. Er selbst übernachtet in dieser Nacht mitten unter dem Volk.**
@@ -81,7 +81,7 @@ Vor einer Schlacht prüfte man Zahl und Ordnung der Truppen (Olam ha-Tanach). Da
 **11 Das ganze Kriegsvolk, das bei ihm ist, zieht hinauf, rückt heran und kommt der Stadt gegenüber an. Sie lagern nördlich von Ai, das Tal liegt zwischen ihnen und der Stadt.**
 Diese Truppe versteckt sich nicht. Sie ist der Köder und soll gesehen werden (Olam ha-Tanach). Das Tal ist wohl eines der Seitentäler bei dem Ort Deir Dibwan (Daʿat Mikra).
 - *Warum lagern sie an einem Tal?* Unten im Tal ist man schwach. Genau das sollte der König von Ai sehen, erklärt Ralbag. Es machte ihm Mut, die sichere Stadt zu verlassen.
-- *Norden oder Osten?* In der Septuaginta steht Israel im Osten der Stadt, und von Lager und Tal ist keine Rede (Dozeman, Olam ha-Tanach).
+- *Norden oder Osten?* In der Septuaginta steht Israel im Osten der Stadt (ἀπ’ ἀνατολῶν), und von Lager und Tal ist keine Rede (Dozeman, Olam ha-Tanach).
 
 **12–13 Er nimmt etwa fünftausend Mann und legt sie zwischen Bet-El und Ai in den Hinterhalt, westlich der Stadt. So stellt man das Volk auf: das ganze Lager im Norden der Stadt, sein hinteres Ende im Westen. In dieser Nacht geht Jehoschua mitten in das Tal.**
 Der erste Teil von V. 13 fasst zusammen, wie die Truppen jetzt stehen (Daʿat Mikra). Schwierig ist, dass schon in V. 3–9 ein Hinterhalt an derselben Stelle lag.
@@ -129,7 +129,7 @@ Olam ha-Tanach sieht hier den Höhepunkt ihres Leichtsinns. Nicht einmal das Tor
 **18 Gott sagt zu Jehoschua: „Streck den *kidon* in deiner Hand gegen Ai aus, denn in deine Hand gebe ich es!“ Und Jehoschua streckt ihn gegen die Stadt aus.**
 In diesem Augenblick wendet sich die Schlacht. Gott wiederholt die Zusage von V. 1 (Olam ha-Tanach).
 - *Was bewirkt der ausgestreckte Arm?*
-  - Er ist das Zeichen für den Hinterhalt: So Olam ha-Tanach mit Abarbanel, ebenso Daʿat Mikra. Die Waffe war lang und von weitem zu sehen. In der Septuaginta sagt Gott es ausdrücklich dazu: Der Hinterhalt werde sich schnell erheben.
+  - Er ist das Zeichen für den Hinterhalt: So Olam ha-Tanach mit Abarbanel, ebenso Daʿat Mikra. Die Waffe war lang und von weitem zu sehen. In der Septuaginta sagt Gott es ausdrücklich dazu: Der Hinterhalt werde sich schnell erheben (ἐξαναστήσονται ἐν τάχει).
   - Er bestimmt den richtigen Moment: So Hattin. Zu früh, und die List fliegt auf. Zu spät, und aus der gespielten Flucht wird eine echte. Ein Beobachter sähe nur das Gespür eines großen Feldherrn. Der Leser weiß, dass Gott ihm die Sekunde genannt hat.
   - Er ist mehr als ein Signal: So Alter und Dozeman. Weil Jehoschua den Arm bis zum Ende nicht senkt (V. 26), gleicht die Geste dem erhobenen Stab Mosches. Durch sie wirkt Gottes Kraft.
 - *Was erinnert an den Kampf gegen Amalek (Ex 17,8–13)?* Damals kämpfte Jehoschua unten im Tal, und Mosche stand oben mit dem Stab in der Hand. Nun steht Jehoschua an Mosches Stelle (Daʿat Mikra, Olam ha-Tanach, Hattin, Shulman, Dozeman).
@@ -137,10 +137,10 @@ In diesem Augenblick wendet sich die Schlacht. Gott wiederholt die Zusage von V.
   - Ein bitterer Zug: So Shulman. Nach dem Schilfmeer hielt man Israel für unbesiegbar, bis Amalek angriff. Nach dem Jordan war es wieder so, bis Ai kam. Beide Gegner werden besiegt, aber der Schrecken vor Israel ist gebrochen. Von nun an wagen die Könige den Krieg (9,1–2; 10,1–5).
 - *Was für eine Waffe ist der* kidon (כִּידוֹן)*?*
   - Ein langer Speer: So Daʿat Mikra. Goliat trug seinen „zwischen den Schultern“ (1 Sam 17,6).
-  - Ein Wurfspieß: So übersetzt die Septuaginta (Dozeman).
+  - Ein Wurfspieß (γαῖσος): So übersetzt die Septuaginta (Dozeman).
   - Ein Krummschwert: Das erwägen Alter und Dozeman. Solche Sichelschwerter waren im 2. Jahrtausend v. verbreitet und wurden später vom geraden Schwert verdrängt. Ägyptische Bilder zeigen sie als Siegeszeichen in der Hand des Pharao (Dozeman).
   - Ein gerades, zweischneidiges Schwert: Diese Bedeutung hat das Wort (כִּידוֹן) in der Kriegsrolle aus Qumran (Olam ha-Tanach).
-- *Wie sah man die Szene später?* Ben Sira rühmt Jehoschua um 180 v. gerade für diesen Augenblick: Wie herrlich war er, als er die Hand ausstreckte und den *kidon* gegen die Stadt schwang (Sir 46,2)! Die griechische Übersetzung schreibt dort „Schwert“ (Olam ha-Tanach).
+- *Wie sah man die Szene später?* Ben Sira rühmt Jehoschua um 180 v. gerade für diesen Augenblick: Wie herrlich war er, als er die Hand ausstreckte und den *kidon* gegen die Stadt schwang (Sir 46,2)! Die griechische Übersetzung schreibt dort „Schwert“ (ῥομφαίαν) (Olam ha-Tanach).
 
 **19 Der Hinterhalt springt sofort auf, sobald er die Hand ausstreckt. Sie laufen, dringen in die Stadt ein, nehmen sie und stecken sie eilig in Brand.**
 Die Verben jagen einander. Alles geschieht so, wie es in V. 7–8 befohlen war, nur schneller: „sofort“ (מְהֵרָה), „sie liefen“ (וַיָּרוּצוּ), „sie beeilten sich“ (וַיְמַהֲרוּ; Olam ha-Tanach).
@@ -207,12 +207,12 @@ Der Hinterhalt hatte Feuer gelegt, jetzt brennt die Stadt ganz nieder (Daʿat Mi
 **29 Den König von Ai hängt er an ein Holz bis zum Abend. Bei Sonnenuntergang befiehlt Jehoschua, und man nimmt den Leichnam herunter, wirft ihn an den Eingang des Stadttors und errichtet darüber einen großen Steinhaufen, bis auf diesen Tag.**
 - *Wurde er lebend gehängt?*
   - Nein, zuerst getötet: So Daʿat Mikra. Die Tora spricht von einem, der hingerichtet und dann aufgehängt wird (Dtn 21,22). Ebenso ergeht es den fünf Königen in 10,26. Dozeman hält das ebenfalls für möglich.
-  - Er wurde gepfählt: Daran denken viele Forscher. Alter übersetzt so, hält aber auch das Hängen an einem Baum für gut möglich. Die Septuaginta spricht von einem gegabelten Holz (Dozeman).
+  - Er wurde gepfählt: Daran denken viele Forscher. Alter übersetzt so, hält aber auch das Hängen an einem Baum für gut möglich. Die Septuaginta spricht von einem gegabelten Holz (ξύλου διδύμου) (Dozeman).
 - *Warum nur bis zum Abend?* So verlangt es die Tora: Der Tote soll nicht über Nacht hängen, damit das Land nicht unrein wird (Dtn 21,23). Auch gegenüber einem feindlichen König hält Jehoschua sich daran (Daʿat Mikra, Alter, Olam ha-Tanach, Shulman). Mehr dazu bei Dtn 21,22–23.
 - *Ist das ein Begräbnis oder eine Schande?* Shulman spricht von einem ordentlichen Begräbnis mit einem Steinmal. Alter und Olam ha-Tanach hören in „sie warfen“ (וַיַּשְׁלִיכוּ) dagegen Verachtung. Ralbag denkt an die Wirkung: Der Steinhaufen sollte die anderen Könige abschrecken.
 - *Wie behandelte man damals besiegte Könige?* Oft grausam. Hattin fällt auf, was hier fehlt: Der König wird nicht gequält, sein Leichnam nicht verstümmelt, und noch am selben Abend wird er mit Steinen bedeckt. Auch im Krieg gelten also Grenzen.
 - *Warum am Tor?* Am Tor sprach man Recht, und dort kamen alle vorbei (Daʿat Mikra). Alter erinnert daran, dass in dieser Gegend beim ersten Angriff Israeliten gefallen waren (7,5).
-- *Tor oder Grube?* In der Septuaginta wirft man den Toten „in die Grube“. Im Hebräischen liegen *petach* (פֶּתַח, „Eingang“) und *pachat* (פַּחַת, „Grube“) nur zwei vertauschte Buchstaben auseinander. Olam ha-Tanach hält „Grube“ für ursprünglich. Auch Awschalom wirft man in eine Grube und häuft Steine darüber (2 Sam 18,17).
+- *Tor oder Grube?* In der Septuaginta wirft man den Toten „in die Grube“ (εἰς τὸν βόθρον). Im Hebräischen liegen *petach* (פֶּתַח, „Eingang“) und *pachat* (פַּחַת, „Grube“) nur zwei vertauschte Buchstaben auseinander. Olam ha-Tanach hält „Grube“ für ursprünglich. Auch Awschalom wirft man in eine Grube und häuft Steine darüber (2 Sam 18,17).
 - *Zwei Steinhaufen:* Über Achan errichtet man „einen großen Steinhaufen bis auf diesen Tag“ (7,26), über dem König von Ai ebenso. Damit enden beide Geschichten gleich (Daʿat Mikra). Erst als der Schuldige im eigenen Lager gestraft war, konnte die Stadt fallen (Olam ha-Tanach).
 
 **30 Damals baut Jehoschua dem Ewigen, dem Gott Israels, einen Altar auf dem Berg Ebal.**

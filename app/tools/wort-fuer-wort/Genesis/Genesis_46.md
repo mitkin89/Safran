@@ -3,7 +3,7 @@
 **Für Anfänger**
 
 - **„Er brach auf“** (wajisa, וַיִּסַּע): Von *nasa* (נסע), „weiterziehen“. Das Wort gehört zum Leben mit Zelten.
-- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“.
+- **„Nach Beer-Schewa“** (beera schawa, בְּאֵרָה שָּׁבַע): Die Endung *-a* heißt „nach“. Sie steht hier mitten im Namen, am ersten Teil (siehe Karte „Die Richtungsendung -a“). Die Septuaginta übersetzt den Ortsnamen: „Brunnen des Eides“ (φρέαρ τοῦ ὅρκου).
 
 **Für Fortgeschrittene**
 
@@ -19,7 +19,7 @@
 
 **Für Fortgeschrittene**
 
-- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl.
+- **Mehrzahl für eine Vision:** Wörter für Schlaf, Traum und Vision stehen im Hebräischen gern in der Mehrzahl (Joüon S. 472). Es müssen also nicht mehrere Gesichte gewesen sein. Septuaginta und Peschitta setzen die Einzahl (ἐν ὁράματι).
 - **„Jaakow, Jaakow“:** Der doppelte Anruf wie bei Awraham in 22,11 und bei Mosche in Exodus 3,4. Der Erzähler sagt im selben Satz „Jisrael“, Gott ruft den alten Namen.
 
 Schlagworte: Namen · Mehrzahl
@@ -35,8 +35,9 @@ Schlagworte: Namen · Mehrzahl
 
 - **„Hinabzuziehen“** (mereda, מֵרְדָה): *Min* mit Infinitiv: „sich fürchten *vor dem* Hinabziehen“. Der gewöhnliche Infinitiv von *jarad* ist *redet*. Die Form *reda* kommt nur hier vor (Gesenius § 69m). Die Masora vermerkt „einmalig“ (Vatikan, hebr. Hs. 14). Der samaritanische Text hat die gewöhnliche Form.
 - **„Ich bin der Gott, der Gott deines Vaters“** (ha-el elohe awicha, הָאֵל אֱלֹהֵי אָבִיךָ): Zwei Wörter für Gott nebeneinander. Das zweite erklärt das erste (Waltke S. 234).
+- **Übersetzungen:** Ein *Name* Gottes: „Ich bin *El*, der Gott deines Vaters“, so Wenham. Ein allgemeines Wort: „der Gott“ bei Hirsch und Hamilton, „die Gottheit“ bei Buber-Rosenzweig. Hamilton achtet auf den Artikel *ha-*: Er nimmt dem Wort wohl den Klang eines Namens.
 
-Schlagworte: Infinitiv · Seltene Formen
+Schlagworte: Infinitiv · Seltene Formen · Übersetzungsfrage
 
 ## Genesis 46,4
 
@@ -57,7 +58,7 @@ Schlagworte: Infinitiv · Gegensatz
 
 **Für Anfänger**
 
-- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“.
+- **„Wagen“** (agalot, עֲגָלוֹת): Lastkarren. Pharao hatte sie in 45,19 angeboten. In 45,27 heißt es, *Josef* habe sie geschickt. Die Septuaginta schreibt auch hier „Josef“ (Ἰωσήφ).
 - **„Ihre Kleinen“** (tappam, טַפָּם): *Taf* ist Einzahl und meint alle kleinen Kinder zusammen.
 
 **Für Fortgeschrittene**
@@ -136,7 +137,14 @@ Schlagworte: Namen · Listen
 
 **Für Fortgeschrittene**
 
-- **„Jow“ oder „Jaschuw“?** (יוֹב): Der samaritanische Text hat *Jaschuw*, ebenso die Septuaginta. So heißt dieser Sohn auch in Numeri 26,24. Im masoretischen Text fehlt ein Schin (ש).
+- **„Jow“** (יוֹב): In Numeri 26,24 heißt dieser Sohn *Jaschuw*. Hirsch und Buber-Rosenzweig bleiben hier bei der kurzen Form (siehe unten).
+
+**Für Profis**
+
+- **Jow oder Jaschuw?**
+  - *Lesarten:* „Jow“ (יוב) hat der hebräische Text, ähnlich wohl die Peschitta. „Jaschuw“ (Ἰασούβ, ישוב) haben der Samaritaner und die Septuaginta.
+  - *Wie kam es dazu?* Der Unterschied ist ein einziges Schin. Entweder fiel es hier aus, oder die anderen Zeugen glichen den Namen an Numeri 26,24 an.
+  - *Urteil:* Wenham und Hamilton folgen dem Samaritaner und der Septuaginta. Beide verweisen auf Numeri 26,24 und 1 Chronik 7,1. Wenham deutet den Namen als „Möge (Gott) sich wieder zuwenden“.
 
 Schlagworte: Textvarianten
 
@@ -208,9 +216,16 @@ Schlagworte: Passiv
 
 **Für Fortgeschrittene**
 
-- **Zehn Söhne Binjamins:** In Numeri 26,38–40 sieht die Liste anders aus. Dort stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים). Naaman und Ard sind in Numeri 26,40 Söhne *Belas*, also Enkel Binjamins. Auch die Septuaginta verteilt die Namen hier schon auf mehrere Generationen.
+- **Zehn Söhne Binjamins:** In Numeri 26,38–40 sieht die Liste anders aus. Dort stehen *Achiram*, *Schefufam* und *Chufam*, wo hier *Echi*, *Muppim* und *Chuppim* stehen (אֵחִי, מֻפִּים, חֻפִּים). Naaman und Ard sind in Numeri 26,40 Söhne *Belas*, also Enkel Binjamins. Auch die Septuaginta ordnet die Namen anders (siehe unten).
 
-Schlagworte: Namen
+**Für Profis**
+
+- **Söhne oder Enkel Binjamins?**
+  - *Lesarten:* Im hebräischen Text und beim Samaritaner sind alle zehn Söhne Binjamins. Die Septuaginta schiebt nach den ersten drei Namen ein: „Und die Söhne *Belas* waren …“ (υἱοὶ Βαλά) Gera, Naaman und die folgenden sind dort also Enkel. Ard ist ein Sohn Geras und damit Urenkel.
+  - *Wie kam es dazu?* Entweder ging im Hebräischen eine kleine Überschrift verloren, oder die Septuaginta passte den Vers an andere Listen an. In 1 Chronik 8,3 ist Gera ein Sohn Belas, in Numeri 26,40 sind es Naaman und Ard.
+  - *Urteil:* Wenham möchte die Worte „und die Söhne Belas waren“ wahrscheinlich ergänzen. Mathews kommt ohne Änderung aus: „Söhne“ kann auch allgemein „Nachkommen“ heißen. Ob *Echi*, *Muppim* und *Chuppim* andere Namen für Achiram, Schefufam und Chufam sind oder Schreibfehler, lässt er offen.
+
+Schlagworte: Namen · Textvarianten
 
 ## Genesis 46,22
 
@@ -218,9 +233,14 @@ Schlagworte: Namen
 
 - **„Wurde geboren“** (jullad, יֻלַּד): Passive Form in der Einzahl, obwohl von mehreren Söhnen die Rede ist.
 
-**Für Fortgeschrittene**
+**Für Profis**
 
-- **Aktiv im samaritanischen Text:** Dort steht „die *sie* dem Jaakow gebar“, wie bei Lea in Vers 15.
+- **„Wurde geboren“ oder „sie gebar“?**
+  - *Lesarten:* Der hebräische Text hat das Passiv: „die dem Jaakow *geboren wurden*“ (ילד). Der Samaritaner und die Peschitta sagen: „die *sie* dem Jaakow *gebar*“ (ילדה).
+  - *Wie kam es dazu?* Bei Lea in Vers 15 steht „die sie gebar“. Ein einziger Buchstabe, das He, macht Vers 22 ebenso.
+  - *Urteil:* Mathews sieht darin eine Angleichung an Vers 15. Auch Hamilton bemerkt, dass beide Verse erst dadurch gleich lauten. Er und Wenham übersetzen das Passiv.
+
+Schlagworte: Passiv · Textvarianten
 
 ## Genesis 46,23
 
@@ -269,9 +289,15 @@ Schlagworte: Kongruenz · Bildsprache
 
 - **Der Ton entscheidet:** In Vers 26 liegt er auf der letzten Silbe (*ha-ba'á*). Das ist ein Partizip. Hier liegt er auf der vorletzten (*ha-bá'a*, הַבָּאָה). Das ist ein Perfekt: „die gekommen ist“. Der Artikel steht dann für „die“ im Nebensatz, was selten ist. Waltke liest auch hier ein Partizip (S. 622). Dann stammt der Unterschied nur aus der Betonung.
 - **Von 66 zu 70:** Zu Josef und seinen zwei Söhnen fehlt noch einer. Man kann Jaakow selbst dazuzählen.
-- **Siebzig oder fünfundsiebzig?** Die Septuaginta zählt 75. Sie nennt in Vers 20 noch Kinder und Enkel von Menasche und Efrajim und kommt so auf neun Nachkommen Josefs. Auch eine Handschrift aus Qumran hat in Exodus 1,5 die Zahl 75.
 
-Schlagworte: Zahlen · Betonung
+**Für Profis**
+
+- **Siebzig oder fünfundsiebzig?**
+  - *Lesarten:* Siebzig haben der hebräische Text, der Samaritaner und auch Deuteronomium 10,22. Die Septuaginta zählt 75. Josef hat bei ihr nicht zwei, sondern *neun* Nachkommen in Ägypten. In Vers 20 nennt sie fünf davon zusätzlich mit Namen, Kinder und Enkel von Menasche und Efrajim. Auch eine Handschrift aus Qumran hat in Exodus 1,5 die Zahl 75.
+  - *Wie kam es dazu?* Die Rechnung geht auf: 66 aus Vers 26 und neun ergeben 75. Der hebräische Text kommt auf siebzig, wenn man zu den 66 Jaakow, Josef und dessen zwei Söhne zählt (Hamilton).
+  - *Urteil:* Mathews hält die 75 für das Werk der Übersetzer: Zwischen 66 und 75 fehlten neun, also gaben sie Josef neun Nachkommen. Sie rechneten damit ohne Jaakow und Josef (Hamilton).
+
+Schlagworte: Zahlen · Betonung · Textvarianten
 
 ## Genesis 46,28
 
@@ -283,8 +309,14 @@ Schlagworte: Zahlen · Betonung
 **Für Fortgeschrittene**
 
 - **„Um zu weisen“** (le-horot, לְהוֹרֹת): Infinitiv Hifil von ירה, „zeigen, unterweisen“. Daher kommt auch das Wort „Tora“. Wer hier wem etwas zeigt, ist nicht gesagt. **Davon hängt ab, ob Jehuda dem Vater den Weg bereiten oder Josef ihm den Weg zeigen soll.**
-- **Übersetzungen:** *Jehuda* geht voraus und zeigt den Weg: Zunz-Bibel, Goldschmidt. *Josef* soll dem Vater den Ort anweisen: Hirsch, wohl auch Mendelssohn. Jehuda soll ihn *ankündigen*: Philippson. Er soll *Platz schaffen*: Targum Onkelos. Ihm folgt Raschi zur Stelle. „*Weisung* gäbe“: Buber-Rosenzweig. Das passt zum Midrasch bei Raschi: Jehuda sollte ein Lehrhaus einrichten, aus dem Weisung kommt.
-- **Andere Lesart:** Der samaritanische Text hat „um vor ihm zu *erscheinen*“, von „sehen“. So las auch die Peschitta. Das passt zu „er erschien ihm“ in Vers 29.
+- **Übersetzungen:** *Jehuda* geht voraus und zeigt dem Vater den Weg: Alter, Hamilton, die NJPS. Er soll sich nach dem Weg oder dem Land *erkundigen*: Wenham, die NIV. Er soll Josef die Ankunft *melden*: die REB, ebenso Mathews. *Josef* soll dem Vater den Ort anweisen: Hirsch. Jehuda soll *Platz schaffen*: Targum Onkelos. Ihm folgt Raschi zur Stelle. „*Weisung* gäbe“: Buber-Rosenzweig. Das passt zum Midrasch bei Raschi: Jehuda sollte ein Lehrhaus einrichten, aus dem Weisung kommt.
+
+**Für Profis**
+
+- **„Weisen“, „erscheinen“ oder „begegnen“?**
+  - *Lesarten:* „Um zu weisen“ (להורת) hat der hebräische Text. Dasselbe Verb setzen Aquila („erleuchten“, φωτίζειν) und Symmachus („deutlich machen“, δηλῶσαι) wohl voraus. „Um vor ihm zu *erscheinen*“ (להראות) haben der Samaritaner und die Peschitta. Die Septuaginta sagt: „um ihm zu *begegnen*“ (συναντῆσαι αὐτῷ).
+  - *Wie kam es dazu?* „Weisen“ steht hier ohne Objekt, und das stört. Die anderen Lesarten erleichtern den Satz. Mathews sieht den Einfluss von Vers 29: „er erschien ihm“.
+  - *Urteil:* Umstritten. Wenham hält „erscheinen“ für vielleicht besser. Speiser und Westermann bevorzugen die Septuaginta, und Hamilton sieht in Vers 29 die stärkste Stütze dafür. Er übersetzt aber den hebräischen Text. Auch Mathews behält ihn: Er sei ungewöhnlich, aber nicht zu schwierig.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
@@ -299,7 +331,7 @@ Schlagworte: Übersetzungsfrage · Textvarianten
 
 - **„Er erschien ihm“** (wajera, וַיֵּרָא): Nifal von „sehen“. In der Genesis steht diese Form sonst nur von Gott, zum Beispiel in 12,7 und 17,1.
 - **Wer weint?** Nach „er erschien ihm“ kann „er“ Josef oder Jaakow sein. Raschi zur Stelle denkt an Josef, Ramban zur Stelle an den Vater. **Davon hängt ab, wer wem um den Hals fällt.**
-- **Übersetzungen zu „er erschien ihm“:** *Josef* zeigt sich dem Vater: Goldschmidt, wie Raschi. Der *Vater* zeigt sich Josef: Zunz-Bibel, Hirsch, ähnlich Philippson, Buber-Rosenzweig.
+- **Übersetzungen:** *Josef* zeigt sich dem Vater: Alter, Wenham, die NJPS, wie Raschi. Der *Vater* zeigt sich Josef: Hirsch. Josef *sieht* den Vater: Buber-Rosenzweig, Hamilton („als er ihn sah“). Alter begründet seine Wahl: Josef kommt im königlichen Gewand auf dem Wagen, und das wirkt auf Jaakow fast wie eine Erscheinung.
 - **„Immerzu“** (od, עוֹד): Sonst „noch“, hier „lange, anhaltend“. Hirsch bleibt bei „noch“ und verbindet es mit Vers 30: Er weinte noch, da sprach Jisrael schon.
 
 Schlagworte: Übersetzungsfrage · Nifal
@@ -315,8 +347,9 @@ Schlagworte: Übersetzungsfrage · Nifal
 
 - **„Jetzt will ich gern sterben“** (amuta, אָמוּתָה): Die Endung *-a* macht aus „ich werde sterben“ einen Wunsch oder ein Einverständnis. Joüon hört darin „gern“ (S. 346). Die Masora vermerkt die Form als einmalig (Vatikan, hebr. Hs. 14).
 - **Antwort auf 45,28:** Dort wollte er Josef sehen, „bevor ich sterbe“.
+- **Übersetzungen:** Ein *Wunsch*: „Jetzt möchte ich sterben“, so Hirsch. *Bereitschaft*: „nun kann ich sterben“, so Buber-Rosenzweig, Hamilton, die NJPS, ähnlich Wenham und Alter. Eine bloße *Annahme*: „Wenn ich jetzt stürbe, wäre ich getröstet“, so Targum Onkelos. Hamilton erklärt das so: Dass Jaakow sich den Tod wünscht, schien nicht passend.
 
-Schlagworte: Kohortativ
+Schlagworte: Kohortativ · Übersetzungsfrage
 
 ## Genesis 46,31
 
@@ -364,5 +397,6 @@ Schlagworte: Kohortativ
 - **„Ein Gräuel für Ägypten“** (toawat mizrajim, תוֹעֲבַת מִצְרַיִם): „Gräuel *Ägyptens*“ heißt „was die Ägypter verabscheuen“. In 43,32 galt dasselbe Wort dem gemeinsamen Essen.
 - **Wer sagt den letzten Satz?** Er kann noch zu Josefs Rede gehören. Er kann auch eine Erklärung des Erzählers sein.
 - **„Jeder Hirte“** (kol ro'e zon, כָּל־רֹעֵה צֹאן): Einzahl. Der samaritanische Text hat die Mehrzahl.
+- **Übersetzungen:** Verabscheut wird der *Mensch*, „jeder Hirte“: Hirsch, Alter, Wenham, Hamilton. Verabscheut wird der *Beruf*, „alles Schafhirtentum“: Buber-Rosenzweig. Targum Onkelos mildert: Die Ägypter *halten* Hirten von sich *fern*. So wird über die Väter Israels nichts Verächtliches gesagt (Hamilton).
 
 Schlagworte: Ägypten · Übersetzungsfrage

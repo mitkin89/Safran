@@ -24,7 +24,7 @@ Er begibt sich mitten unter seine Feinde. Gasa war eine der fünf Philisterstäd
 
 **2 Den Leuten von Gasa wird gesagt: „Schimschon ist hier!“ Sie sammeln sich und lauern ihm die ganze Nacht am Stadttor auf. Die ganze Nacht halten sie still und denken: „Wenn es Morgen wird, töten wir ihn.“**
 Die Stadt hat ihren gefährlichsten Gegner hinter verschlossenen Mauern. Trotzdem greift ihn niemand an.
-- *Was fehlt am Anfang des Verses?* Ein Verb. Im Hebräischen steht nur: „den Leuten von Gasa, um zu sagen“, *la-asatim lemor* (לַעַזָּתִים לֵאמֹר). Man ergänzt „es wurde berichtet“. So machen es schon die Septuaginta und das Targum, die alten Übersetzungen ins Griechische und ins Aramäische. Olam ha-Tanach hält es für möglich, dass die Septuaginta einen vollständigeren hebräischen Text vor sich hatte. Daʿat Mikra versteht den Satz einfach als verkürzte Redeweise.
+- *Was fehlt am Anfang des Verses?* Ein Verb. Im Hebräischen steht nur: „den Leuten von Gasa, um zu sagen“, *la-asatim lemor* (לַעַזָּתִים לֵאמֹר). Man ergänzt „es wurde berichtet“ (ἀπηγγέλη). So machen es schon die Septuaginta und das Targum, die alten Übersetzungen ins Griechische und ins Aramäische. Olam ha-Tanach hält es für möglich, dass die Septuaginta einen vollständigeren hebräischen Text vor sich hatte. Daʿat Mikra versteht den Satz einfach als verkürzte Redeweise.
 - *Was genau tun sie?* Drei Verben beschreiben es: *wa-jasobbu* (וַיָּסֹבּוּ), *wa-jeerwu* (וַיֶּאֶרְבוּ), *wa-jitchareschu* (וַיִּתְחָרְשׁוּ).
   - *Wa-jasobbu* (וַיָּסֹבּוּ) kann heißen, dass sie die Stadt nach ihm absuchten. Es kann auch heißen, dass sich einer nach dem anderen den Lauernden anschloss (beides Daʿat Mikra). Sasson denkt daran, dass sie das Haus umstellten.
   - *Wa-jeerwu* (וַיֶּאֶרְבוּ) heißt „sie lauerten“.
@@ -122,9 +122,9 @@ Zum ersten Mal spricht Schimschon von seinem Haar. Er nähert sich der Wahrheit 
 - *Warum gerade ein Webrahmen?* Weben war Frauenarbeit. Schimschon hängt also mit seinem Haar in Delilas Werkzeug fest. Alter sieht darin schon ein Bild dafür, wie er sich bei ihr verstrickt.
 - *Was macht Delila da?* *Ha-massachet* (הַמַּסָּכֶת) sind die Fäden, die auf dem Webrahmen gespannt sind (Daʿat Mikra, Olam ha-Tanach).
   - Ein Webrahmen am Boden: So stellt es sich Daʿat Mikra vor. Schimschon schläft auf einem niedrigen Lager, den Kopf am Rahmen. Sie befestigt die Zöpfe mit einem spitzen Holz am Boden, löst die Enden und webt sie quer zwischen die gespannten Fäden. So hängt sein Haar an zwei Stellen fest. Auch Sasson denkt an einen liegenden Rahmen.
-  - Ein Webrahmen an der Wand: So Olam ha-Tanach und Alter nach der Septuaginta. Der Pflock steckt dann in der Mauer.
+  - Ein Webrahmen an der Wand (εἰς τὸν τοῖχον): So Olam ha-Tanach und Alter nach der Septuaginta. Der Pflock steckt dann in der Mauer.
 - *Warum bricht Schimschons Satz ab?* Er sagt „wenn“, *im* (אִם), aber nicht, was dann geschieht. Delila handelt sofort.
-  - Etwas ist ausgefallen: Die Septuaginta liest mehr: Sie solle die Flechten noch mit einem Pflock an der Wand befestigen, „dann werde ich schwach und bin wie ein gewöhnlicher Mensch“. Danach lässt Delila ihn einschlafen und webt. Vielleicht sprang das Auge eines hebräischen Schreibers von einem Wort „Gewebe“ zum nächsten und übersah, was dazwischen stand (als Möglichkeit bei Olam ha-Tanach; auch Alter hält den hebräischen Text für unvollständig). Das Targum, wie es gewöhnlich gedruckt wird, hat den Zusatz nicht.
+  - Etwas ist ausgefallen: Die Septuaginta liest mehr: Sie solle die Flechten noch mit einem Pflock (τῷ πασσάλῳ) an der Wand befestigen, „dann werde ich schwach (ἀσθενής) und bin wie ein gewöhnlicher Mensch“. Danach lässt Delila ihn einschlafen und webt. Vielleicht sprang das Auge eines hebräischen Schreibers von einem Wort „Gewebe“ zum nächsten und übersah, was dazwischen stand (als Möglichkeit bei Olam ha-Tanach; auch Alter hält den hebräischen Text für unvollständig). Das Targum, wie es gewöhnlich gedruckt wird, hat den Zusatz nicht.
   - Der Text ist nur knapp: So Daʿat Mikra. Wer liest, ergänzt das Fehlende. Sasson findet die kurze Fassung weniger genau, aber stärker.
 - *Erinnert der Pflock an etwas?* „Sie schlug mit dem Pflock“, *wa-titka ba-jated* (וַתִּתְקַע בַּיָּתֵד). Mit denselben Wörtern wird von Jael und Sisera erzählt, *wa-titka et ha-jated* (וַתִּתְקַע אֶת־הַיָּתֵד, 4,21). Auch dort schläft ein starker Mann bei einer Frau ein. Diesmal kommt er noch davon (Alter).
 - *Wie das Stadttor:* Er „riss heraus“, *wa-jissa* (וַיִּסַּע), wie in V. 3 die Torflügel (Daʿat Mikra).
@@ -172,7 +172,7 @@ Dreimal in zwei Versen ist von seinem „ganzen Herzen“, *kol libbo* (כָּל
 **19 Sie lässt ihn auf ihren Knien einschlafen, ruft den Mann und schert die sieben Flechten seines Kopfes. So beginnt sie, ihn zu bezwingen, und seine Kraft weicht von ihm.**
 Der Mann, der ein Stadttor trug, liegt da wie ein kleines Kind (Daʿat Mikra, Alter).
 - *Wer schert ihn, Delila oder der Mann?* Im Hebräischen steht „sie schor“, *wa-tegallach* (וַתְּגַלַּח). Wozu dann der Mann, *la-isch* (לָאִישׁ)?
-  - Er schert in ihrem Auftrag: So Daʿat Mikra und Olam ha-Tanach. Es war ein Friseur, den sie vorher bestellt hatte, darum heißt es „*den* Mann“. In der Bibel tut jemand oft etwas, indem er es tun lässt. Die Septuaginta schreibt einfach „er schor“.
+  - Er schert in ihrem Auftrag: So Daʿat Mikra und Olam ha-Tanach. Es war ein Friseur, den sie vorher bestellt hatte, darum heißt es „*den* Mann“. In der Bibel tut jemand oft etwas, indem er es tun lässt. Die Septuaginta schreibt einfach „er schor“ (ἐξύρησεν).
   - Er bringt nur das Messer: So Alter. Delila kann nicht aufstehen, weil Schimschon auf ihren Knien schläft. Scheren will sie ihn selbst.
   - Der Mann ist Schimschon: So Sasson. Sie ruft ihn an, um zu prüfen, ob er fest schläft. Ein Dritter kommt gar nicht vor.
 - *Was heißt „sie begann, ihn zu bezwingen“?* *Wa-tachel le-annoto* (וַתָּחֶל לְעַנּוֹתוֹ) nimmt das Wort der Fürsten auf (V. 5).
@@ -237,7 +237,7 @@ Ein blinder Gefangener dient einer Festgesellschaft zum Lachen.
 - *Was musste er tun?* Man wollte, dass er „spielt“, *wi-sachek* (וִישַׂחֶק). Von dem, was er tat, heißt es *wa-jezachek* (וַיְצַחֵק).
   - Scherze und Kunststücke: So Daʿat Mikra. Er war bekannt für seine Kraft und für seinen Witz. *Wa-jezachek* (וַיְצַחֵק) klingt schon nach Klamauk. So steht *lezachek* (לְצַחֵק) auch beim Goldenen Kalb (Ex 32,6).
   - Tanzen, oder eher hilfloses Umhertappen: So Alter. Darüber lachten sie.
-  - Man schlug ihn dabei: So eine Fassung der Septuaginta (bei Sasson).
+  - Man schlug ihn dabei (ἐρράπιζον αὐτόν): So eine Fassung der Septuaginta (bei Sasson).
 - *Warum macht er mit?* Olam ha-Tanach sieht einen gebrochenen Mann, der keine Wahl hat. Daʿat Mikra versteht es anders. Er habe gern mitgespielt, denn er merkte, dass seine Stunde kam.
 - *Aus dem Gefängnis zum Aufstieg?* Josef kommt aus dem Kerker und wird der zweite Mann in Ägypten (Gen 41). Auch Daniel steigt in der Fremde auf. Bei Schimschon ist es umgekehrt: Aus dem Gefängnis führt der Weg in den Tod (Olam ha-Tanach).
 - *Wo stand er?* Vorgeführt hat man ihn wohl draußen im weiten Hof. Danach brachte man ihn unter das Dach zwischen die Säulen, *ben ha-ammudim* (בֵּין הָעַמּוּדִים). Die Leute wollten ihn aus der Nähe sehen, oder man ließ ihn im Schatten ausruhen (Daʿat Mikra).

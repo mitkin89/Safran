@@ -28,7 +28,7 @@ Schlagworte: Namen
 
 - **Weisheit, Einsicht, Kenntnis** (chochma, חָכְמָה; tewuna, תְּבוּנָה; daat, דַּעַת): *Chochma* ist hier nicht Lebensweisheit, sondern Können mit den Händen. HALOT versteht alle drei Wörter an dieser Stelle so. Raschi zur Stelle unterscheidet: *Chochma* lernt man von anderen, *tewuna* erschließt man daraus selbst, *daat* ist heiliger Geist. Cassuto denkt an Fertigkeit, an das Lösen neuer Aufgaben und an Erfahrung. Mit denselben drei Wörtern beschreibt 1 Könige 7,14 den Bronzemeister Schlomos.
 - **„*In* Weisheit“ oder „*mit* Weisheit“?** Vor jedem der drei Wörter steht *be-*, vor „Geist Gottes“ nicht. „Erfüllen“ braucht für seinen Inhalt kein *be-*. Darum gibt das *be-* wohl an, *worin* der Geist sich zeigt. So versteht es HALOT. **Davon hängt ab, ob das Können neben dem Geist Gottes steht oder ob es selbst dieser Geist ist.**
-- **Übersetzungen:** „In“ oder „an“ Weisheit, Kunst: Zunz-Bibel, Philippson, Buber-Rosenzweig. „*Mit* Weisheit“, als weitere Gabe: Mendelssohn, Hirsch, Goldschmidt. „Geist der *Prophetie*“ statt „Geist Gottes“: Targum Onkelos.
+- **Übersetzungen:** „In“ Weisheit: Buber-Rosenzweig, Alter, Propp. „*Mit* Weisheit“, als weitere Gabe: Hirsch. Beides in eins, ein göttlicher Geist *der* Weisheit oder des Könnens: Septuaginta (πνεῦμα θεῖον σοφίας), NJPS. „Geist der *Prophetie*“ statt „Geist Gottes“: Targum Onkelos.
 
 Schlagworte: Handwerk · Übersetzungsfrage
 
@@ -43,7 +43,14 @@ Schlagworte: Handwerk · Übersetzungsfrage
 - **Kunst oder List?** *Machaschawot* sind „Gedanken, Pläne“, hier künstlerische Entwürfe. In Jeremia 18,11 bezeichnet dieselbe Wendung einen Plan *gegen* jemanden. Erst das Folgende klärt die Bedeutung: „auszuführen in Gold“. Raschi zur Stelle denkt enger an kunstvolles Weben. Der Kunstweber heißt ja *choschew*, „der Denkende“ (35,35).
 - **Harte Silbe:** Es heißt *lach-schow*, nicht *la-chaschow*. Das Chet schließt die Silbe ohne Hilfsvokal (Gesenius § 63i).
 
-Schlagworte: Handwerk
+**Für Profis**
+
+- **Nur Metall oder auch Stoffe?**
+  - *Lesarten:* Im hebräischen Text arbeitet Bezalel „in Gold, in Silber und in Kupfer“. Die Septuaginta zählt weiter: blaue und purpurne Wolle, gesponnenes Karmesin und gezwirntes Leinen (καὶ τὴν βύσσον τὴν κεκλωσμένην).
+  - *Wie kam es dazu?* Eine Liste, in der jedes Glied mit „und in“ beginnt, verliert beim Abschreiben leicht ein Stück. Genauso gern füllen Schreiber eine Liste auf.
+  - *Urteil:* Offen. Propp nennt beides. Für den längeren Text spricht, dass man bei der Berufung alle Stoffe erwartet, für den kürzeren, dass solche Ergänzungen üblich sind.
+
+Schlagworte: Handwerk · Textvarianten
 
 ## Exodus 31,5
 
@@ -70,7 +77,14 @@ Schlagworte: Handwerk · Leitwort
 - **Weisheit für Weise?** Wer schon „weisen Herzens“ ist, bekommt Weisheit ins Herz. Cassuto erklärt: Sie heißen so im Vorgriff. Nach Daʿat Mikra kann Gott auch eine vorhandene Begabung steigern.
 - **Herkunft von „Oholiaw“** (אָהֳלִיאָב): *Ohel*, „Zelt“, und *aw*, „Vater“: „Zelt des Vaters“ oder „der Vater ist mein Zelt“, also mein Schutz (HALOT). Der Name passt zu einem, der das Zelt baut. Sarna erwägt ein Wortspiel.
 
-Schlagworte: Namen · Handwerk
+**Für Profis**
+
+- **Oholiaw oder Eliaw?**
+  - *Lesarten:* Der hebräische Text hat „Oholiaw“ (אהליאב). In der Septuaginta heißt der Mann „Eliaw“ (Ελιαβ, אליאב).
+  - *Wie kam es dazu?* Zwischen beiden Namen liegt ein He. „Eliaw“, „mein Gott ist Vater“, war der geläufigere Name.
+  - *Urteil:* Propp nimmt an, dass der bekannte Name den seltenen verdrängt hat. **Damit ging auch das „Zelt“ (ohel) im Namen des Zeltbauers verloren.**
+
+Schlagworte: Namen · Handwerk · Textvarianten
 
 ## Exodus 31,7
 
@@ -90,6 +104,15 @@ Schlagworte: Stiftszelt
 
 - **„Der reine Leuchter“** (ha-menora ha-tehora, הַמְּנֹרָה הַטְּהֹרָה): *Menora* ist weiblich, darum auch das Beiwort. „Rein“ sagt hier etwas über den Stoff: reines Gold. So Raschi zur Stelle und HALOT.
 
+**Für Profis**
+
+- **Eine geflickte Lücke**
+  - *Lesarten:* Der hebräische Text nennt am Ende von Vers 8 den Räucheraltar, am Anfang von Vers 9 den Altar des Ganzopfers. In der Septuaginta fehlt beides. Dafür stehen vor dem Tisch „die Altäre“ (τὰ θυσιαστήρια) in der Mehrzahl.
+  - *Wie kam es dazu?* Fast jedes Glied der Liste beginnt mit „und den“ (ואת). Das Auge sprang vom einen zum anderen, und zwei Altäre fielen aus. Jemand bemerkte es und trug sie mit einem einzigen Wort nach, aber an der falschen Stelle.
+  - *Urteil:* So erklärt es Propp. Er warnt deshalb davor, aus der Lücke zu schließen, der Räucheraltar sei erst spät in den Text gekommen.
+
+Schlagworte: Textvarianten
+
 ## Exodus 31,9
 
 **Für Anfänger**
@@ -105,7 +128,7 @@ Schlagworte: Stiftszelt
 **Für Fortgeschrittene**
 
 - **„Die Serad-Kleider“** (bigde ha-serad, בִּגְדֵי הַשְּׂרָד): Der Ausdruck steht viermal, nur in Exodus, und seine Bedeutung ist unsicher. Erste Deutung: *Hüllen* für die Geräte auf der Wanderung. Raschi zur Stelle vergleicht ein aramäisches Wort für „Netzgewebe“ und verweist auf die farbigen Tücher in Numeri 4. Nach 39,1 bestehen sie nur aus gefärbter Wolle. Bei den Priesterkleidern kommt immer Leinen dazu. Raschbam denkt ebenso an Hüllen. Zweite Deutung: *Kleider für den Dienst*, von שרת, „dienen“. Dafür spricht der Zusatz in 35,19 „um im Heiligtum zu dienen“. Das aramäische Wort bezeichnet auch ein Sieb. HALOT erwägt daher „gewebte“ oder „bestickte“ Kleider. **Davon hängt ab, ob Geräte oder Menschen diese Stoffe tragen.**
-- **Übersetzungen:** Hüllen: Mendelssohn („zum Einpacken“), Philippson, Buber-Rosenzweig („Schongewänder“). Dienst: Targum Onkelos, Zunz-Bibel („Amtskleider“), ebenso Septuaginta und Peschitta. „Gewänder der Auszeichnung“: Hirsch. „Umhängekleider“: Goldschmidt.
+- **Übersetzungen:** Hüllen: Buber-Rosenzweig („Schongewänder“). Dienst: Targum Onkelos, Septuaginta (λειτουργικάς), Peschitta, Alter, NJPS. Gewebtes: Propp („Textilgewänder“). Er versteht darunter mit M. Haran alle Priesterkleider zusammen, die des Aharon und die der Söhne. „Gewänder der Auszeichnung“: Hirsch.
 
 Schlagworte: Seltenes Wort · Übersetzungsfrage
 
@@ -135,10 +158,17 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Nur“, „doch“ oder „vor allem“?** (ach, אַךְ) Das kleine Wort kann einschränken, entgegensetzen oder bekräftigen. Raschi: Es *schränkt ein*. Auch die Arbeit am Heiligtum verdrängt den Schabbat nicht, so eifrig ihr seid. Ebenso Raschbam. Dafür spricht der Zusammenhang, denn eben noch ging es um Bau und Handwerker. HALOT hört eine *Bekräftigung*: „vor allem“. **Davon hängt ab, ob der Vers dem Bau eine Grenze setzt oder den Schabbat für sich hervorhebt.**
-- **Übersetzungen:** „Vor allen Dingen“: Mendelssohn. „Doch“, „aber“ oder „jedoch“: Targum Onkelos, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig. „Nur“: Philippson, Hirsch.
+- **Übersetzungen:** „Doch“, „jedoch“ oder „trotzdem“: Targum Onkelos, Buber-Rosenzweig, Alter, Propp, NJPS. „Nur“: Hirsch.
 - **„Der euch heiligt“** (mekaddischchem, מְקַדִּשְׁכֶם): Partizip Piel von קדש. Vor der Endung steht ein kurzes i statt des üblichen e (Joüon S. 159 Anm.). Der Satz lässt sich verschieden teilen: „dass ich *der EWIGE bin*, der euch heiligt“ oder „dass *ich*, der EWIGE, *euch heilige*“.
 
-Schlagworte: Schabbat · Übersetzungsfrage
+**Für Profis**
+
+- **Ein Augensprung zum Anschauen**
+  - *Lesarten:* In einer Rolle aus Qumran (4QpaleoExodᵐ) folgt auf „denn ein Zeichen ist er“ (אות הי) gleich „… euch; wer ihn entweiht“ (כם מחלל). Der Rest von Vers 13 und der Anfang von Vers 14 fehlen. Alle anderen Zeugen haben den ganzen Text.
+  - *Wie kam es dazu?* „Er ist“ steht in Vers 13 („ein Zeichen ist er“) und in Vers 14 („heilig ist er euch“). Der Schreiber schaute auf, fand beim zweiten „er ist“ wieder in die Zeile und ließ alles dazwischen aus (siehe Karte „Textzeugen und Abschreibfehler“).
+  - *Urteil:* Propp: ein Versehen. **Verloren gingen dabei gerade die Worte „dass ich der EWIGE bin, der euch heiligt“.**
+
+Schlagworte: Schabbat · Übersetzungsfrage · Textvarianten
 
 ## Exodus 31,14
 
@@ -180,7 +210,14 @@ Schlagworte: Schabbat · Steigerung
 
 - **„Um den Schabbat zu machen“** (laasot, לַעֲשׂוֹת): Der Infinitiv nennt hier keinen Zweck. Er erklärt das erste Verb: „halten, *indem* sie ihn begehen“ (Joüon S. 407). Für „machen“ steht dasselbe Verb wie bei der verbotenen Arbeit in Vers 15. Cassuto hört ein Wortspiel: Statt Arbeit „macht“ man den Schabbat.
 
-Schlagworte: Schabbat · Wortspiel · Bund
+**Für Profis**
+
+- **„Den Schabbat *für den EWIGEN*“**
+  - *Lesarten:* Eine Rolle aus Qumran (2QExodᵇ) hat nach „den Schabbat“ noch „für den EWIGEN“ (erhalten ist ליה). Ebenso die Peschitta. Im hebräischen Text, beim Samaritaner und in der Septuaginta fehlt es.
+  - *Wie kam es dazu?* „Für den EWIGEN“ und das nächste Wort, „zu machen“ (לעשות), beginnen beide mit Lamed. Da kann eines ausfallen. „Schabbat für den EWIGEN“ ist aber auch eine bekannte Wendung, so in 16,25 und 20,10, und wird leicht ergänzt.
+  - *Urteil:* Offen. Propp hätte es bei der Peschitta allein für eine übliche Ergänzung gehalten. Wegen der Rolle hält er für möglich, dass die Worte alt sind.
+
+Schlagworte: Schabbat · Wortspiel · Bund · Textvarianten
 
 ## Exodus 31,17
 
@@ -192,9 +229,9 @@ Schlagworte: Schabbat · Wortspiel · Bund
 **Für Fortgeschrittene**
 
 - **„Und er atmete auf“** (wajinnafasch, וַיִּנָּפַשׁ): Nifal von נפש, verwandt mit *nefesch*, „Atem, Leben“. Das Verb steht nur dreimal im Tanach: in 23,12 für den Sohn der Magd und den Fremden, in 2 Samuel 16,14 für den erschöpften David, und hier für Gott. HALOT versteht „frei atmen, sich erholen“. Raschi zur Stelle erklärt: Wer sich erholt, bringt seine *nefesch*, seinen Atem, zurück. Aber Gott wird nicht müde (Jesaja 40,28). Die Tora rede so, damit das Ohr es fassen kann. Olam ha-Tanach vergleicht ein akkadisches Verb und denkt nicht an Erholung, sondern an Zufriedenheit. **Davon hängt ab, ob der Satz Gott ein menschliches Ausruhen zuschreibt oder Zufriedenheit mit dem Werk.**
-- **Übersetzungen:** Aufatmen: Goldschmidt, Buber-Rosenzweig („eratmete“). Ruhen oder feiern: Targum Onkelos, Zunz-Bibel. Von *nefesch* als „Selbst, Wesen“ her: Philippson („war bei sich selbst“), Hirsch („in sein Wesen zurückzog“). „Sein Ziel erreicht“: Mendelssohn.
+- **Übersetzungen:** Aufatmen: Buber-Rosenzweig („eratmete“), Alter und Propp („schöpfte Atem“). Sich erfrischen: NJPS. Ruhen: Targum Onkelos, Septuaginta (κατέπαυσεν). Von *nefesch* als „Wesen“ her: Hirsch („in sein Wesen zurückzog“).
 - **Gedehnter Schluss:** Am Satzende steht ein a, in 2 Samuel 16,14 heißt es *wajinnafesch* (vgl. Gesenius § 29q, Joüon S. 138). Die Masora vermerkt das Patach eigens als „einmalig“ (Vatikan, hebr. Hs. 14).
-- **„Denn“ oder „dass“?** (ki, כִּי) „Dass“ macht die Schöpfung zum *Inhalt* des Zeichens, „denn“ zu seinem *Grund*. „Dass“: Zunz-Bibel, Hirsch, Goldschmidt. „Denn“: Mendelssohn, Philippson, Buber-Rosenzweig.
+- **„Denn“ oder „dass“?** (ki, כִּי) „Dass“ macht die Schöpfung zum *Inhalt* des Zeichens, „denn“ zu seinem *Grund*. „Dass“: Hirsch, Alter. „Denn“: Buber-Rosenzweig, Propp, NJPS.
 
 Schlagworte: Schabbat · Pausa · Übersetzungsfrage
 

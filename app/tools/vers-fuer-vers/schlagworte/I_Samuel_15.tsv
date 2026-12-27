@@ -61,10 +61,10 @@ b37619c700	ort,text
 19e3051725	
 f83a337462	
 64a251aca5	krieg
-4282cdf46a	text
-022d3cb982	sprache,hist
+2ec872d374	text
+03a7723f2e	sprache,hist
 ed25c9fb79	sprache
-ed56f2082c	krieg
+797f3ff35d	krieg
 7fe104b378	
 403582cf5f	midrasch
 685419bea4	sprache
@@ -106,7 +106,7 @@ ae15fe98c8	aufbau
 69581cca34	sprache
 0b23db3766	
 0f57f35d9c	sprache
-8761fc6f86	sprache,text
+5e8d689fe1	sprache,text
 7e6d51db05	ethik
 c4e37866c7	aufbau,ethik
 6f22dfb39e	person
@@ -126,7 +126,7 @@ a9c1035273	midrasch
 67e1fd37c2	aufbau,person
 f82cbd0990	ort
 ee04e4a9fe	aufbau
-7b705aca72	text
+19b33260be	text
 4db4ef9b4a	person
 1b50225b7e	
 0e19602b9a	person,ethik
@@ -143,7 +143,7 @@ f0851408f1	ethik,kult
 5bd4d39f73	
 270832d914	
 3a80f897a8	person
-707c528888	text
+cf6666a751	text
 a992f55b29	aufbau,person
 4666f74461	sprache
 b9b97be625	person
@@ -151,8 +151,8 @@ b9b97be625	person
 f3aa2fa2b7	aufbau
 c91042bcb0	ethik
 73ad35e4be	
-60052a6e0c	sprache,ethik
-6442560162	text
+fbdc065eb6	sprache,ethik
+dd4e6adadc	text
 79e32fe72d	sprache
 bf857c5ac1	aufbau
 6362c97030	
@@ -167,7 +167,7 @@ f6dde3fa85
 7facdaac01	halacha
 2106f825ef	
 909162d829	orient,arch
-53f0d479df	text
+ca0739ac21	text
 8f399ecc9e	aufbau
 169cead945	ethik,kult
 2b1a345060	ethik,kult
@@ -211,7 +211,7 @@ f41ba4bbcf
 9ad5537312	text
 8fc2c24bc1	midrasch
 2769c6c0eb	aufbau
-7b940f060f	text
+a11f431242	text
 0cb058121d	aufbau
 43c9039a16	aufbau
 d8c60bee84	aufbau
@@ -231,7 +231,7 @@ f99aa350ca	sprache
 2e55a37705	
 0b84ced019	midrasch
 90edefb0e0	sprache
-8841c8fa0a	text
+ca77f7db95	text
 6a882cfe5d	person,ethik
 c65e3189d0	person
 472e14a1ca	ethik
@@ -248,13 +248,13 @@ bc9a01bb69	sprache
 d3e7a089a8	midrasch,sprache
 ac611a1067	
 c5e854b84f	
-f0f94594df	text
+03adbcec55	text
 78c6acab29	person
 59d7402dd3	sprache
 3cb1638a5c	
 5453b3b520	
 bc1fc8920a	sprache
-d45a689f76	midrasch
+e28917e8a1	midrasch
 aec06423ec	
 8600019f50	
 d2d2253263	ethik
@@ -265,7 +265,7 @@ a3cd93dd7c	krieg
 604540d1bd	aufbau
 5e6ba3eabd	aufbau,person
 2a504812b6	
-24921f8358	
+6e4003074e	
 47bd8ef9bc	aufbau
 aa66c81dab	person
 583c76acd7	sprache

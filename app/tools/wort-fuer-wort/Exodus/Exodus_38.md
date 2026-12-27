@@ -7,7 +7,15 @@
 **Für Fortgeschrittene**
 
 - **„Altar des Brandopfers“** (misbach ha-ola, מִזְבַּח הָעֹלָה): In 27,1 hieß er nur „der Altar“. Inzwischen gibt es auch den Räucheraltar, darum braucht er einen Zusatz.
-- **Die Septuaginta** hat hier eine andere Überlieferung: Der Altar sei aus den kupfernen Pfannen der Leute Korachs gemacht. Von diesen Pfannen erzählt erst Numeri 17.
+
+**Für Profis**
+
+- **Der Altar aus Korachs Pfannen**
+  - *Lesarten:* Die Septuaginta nennt weder Holz noch Maße. Bei ihr ist der kupferne Altar „aus den kupfernen Pfannen“ (ἐκ τῶν πυρείων τῶν χαλκῶν) der Männer gemacht, die sich mit Korachs Leuten empörten. Der hebräische Text und der Samaritaner wissen davon nichts.
+  - *Wie kam es dazu?* Der Satz greift weit voraus. In Numeri 17,1 bis 17,5 werden die Pfannen der Aufrührer zu Blechen für den Altar gehämmert. Dort *ist* der Altar aber schon da.
+  - *Urteil:* Offen. Propp bespricht die griechische Lesart nicht eigens. Er bemerkt aber dieselbe Spannung im hebräischen Text: Schon Vers 2 überzieht den Altar mit Kupfer, und Numeri 17 erzählt von einem Überzug aus den Pfannen. Vielleicht, sagt er, wurde der Altar dort zum zweiten Mal überzogen.
+
+Schlagworte: Textvarianten
 
 ## Exodus 38,2
 
@@ -69,17 +77,33 @@
 
 **Für Fortgeschrittene**
 
-- **Was tun die Frauen am Eingang?** Erstens: Sie *versammeln* sich in Scharen. Zweitens: Sie *tun Dienst*, wie die Leviten. HALOT denkt daran, dass sie den Eingang sauber hielten. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten. Drittens: Sie kommen zum *Gebet*, so Targum Onkelos und Peschitta. Die Septuaginta sagt „die *fasteten*“ und las wohl eine Form von צום. Raschi hört *zewa'ot*, „Scharen“ von Kindern, die diese Frauen in Mizrajim zur Welt brachten. Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo. **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
-- **Übersetzungen:** „Sich versammeln, sich scharen“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Dienst tun“: Goldschmidt, HALOT.
+- **Was tun die Frauen am Eingang?** Erstens: Sie *versammeln* sich in Scharen. Zweitens: Sie *tun Dienst*, wie die Leviten. HALOT denkt daran, dass sie den Eingang sauber hielten. Luzzatto vergleicht Ijob 7,1, wo *zawa* eine feste Dienstzeit ist: Frauen verpflichteten sich, eine Zeit lang am Zelt zu arbeiten. Drittens: Sie kommen zum *Gebet*, so Targum Onkelos und Peschitta. Die Septuaginta sagt „die *fasteten*“ (αἳ ἐνήστευσαν; siehe unten). Raschi hört *zewa'ot*, „Scharen“ von Kindern, die diese Frauen in Mizrajim zur Welt brachten. Dieselbe Wendung steht in 1 Samuel 2,22 bei den Frauen in Schilo. **Davon hängt ab, ob der Vers eine Versammlung meint oder ein Amt der Frauen.**
+- **Übersetzungen:** „Sich versammeln, sich scharen“: Hirsch, Buber-Rosenzweig, Alter. „Dienst tun“: HALOT, die NJPS. Alter begründet die Schar so: Für das viele Kupfer brauchte man eine Menge Spenderinnen, nicht eine kleine Gruppe im Amt. Propp lässt das Wort unübersetzt.
 - **Welches Zelt?** Die Wohnung steht noch nicht. Luzzatto und Cassuto denken an das Zelt, das Mosche in 33,7 außerhalb des Lagers aufschlug. Es hieß auch „Zelt der Begegnung“.
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Frauen, die fasteten**
+  - *Lesarten:* „Die sich scharten“ (צבאו) hat der hebräische Text. Die Septuaginta sagt „die *fasteten*“ (ἐνήστευσαν). Aquila und Symmachus übersetzen dagegen wörtlich mit einem Wort für den Heeresdienst (στρατευσαμένων). Am Schluss fügt die Septuaginta hinzu: „an dem Tag, als er es aufschlug“ (ἐν ᾗ ἡμέρᾳ ἔπηξεν αὐτήν).
+  - *Wie kam es dazu?* „Sie scharten sich“ (צבאו) und „sie fasteten“ (צמו) klingen ähnlich. Vielleicht verlas sich der Übersetzer, vielleicht deutete er ein Wort, das er nicht verstand. Der Zusatz am Schluss antwortet auf die Frage, welches Zelt gemeint ist.
+  - *Urteil:* Offen. Propp stellt das Fasten zu den frommen Deutungen, wie das Gebet bei Onkelos und in der Peschitta. Er erinnert daran, dass die Wurzel sonst den Heeresdienst oder den Dienst der Leviten meint.
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 38,9
 
 **Für Anfänger**
 
 - **„Den Hof“** (et he-chazer, אֶת הֶחָצֵר): In 27,9 hieß es „den Hof *der Wohnung*“. Danach verbindet der Status constructus: „die Umhänge *des* Hofes“ (kal'e he-chazer, קַלְעֵי הֶחָצֵר). Dort stand „Umhänge *für* den Hof“ (siehe Karte „Status constructus: zwei Nomen in einem Zug“).
+
+**Für Profis**
+
+- **Hundert Ellen oder hundert mal hundert?**
+  - *Lesarten:* „Hundert nach der Elle“ (מאה באמה) hat der hebräische Text, auch in Vers 11. Die Septuaginta sagt beide Male „hundert zu hundert“ (ἑκατὸν ἐφ’ ἑκατόν), als stünde dort מאה במאה.
+  - *Wie kam es dazu?* Es sind dieselben Buchstaben. Nur Alef und Mem haben den Platz getauscht: באמה und במאה.
+  - *Urteil:* Propp folgt dem hebräischen Text. Mit „hundert zu hundert“ lasse sich kaum etwas anfangen.
+
+Schlagworte: Textvarianten
 
 ## Exodus 38,10
 
@@ -121,7 +145,7 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Die *eine*“ steht nicht da:** Der hebräische Vers sagt nur „die Schulter“. Dass es die erste ist, zeigt erst Vers 15 mit „die zweite“. Diese knappe Art zu zählen ist alt (Joüon S. 301). Mendelssohn, Zunz-Bibel, Philippson und Goldschmidt ergänzen „eine“.
+- **„Die *eine*“ steht nicht da:** Der hebräische Vers sagt nur „die Schulter“. Dass es die erste ist, zeigt erst Vers 15 mit „die zweite“. Diese knappe Art zu zählen ist alt (Joüon S. 301). Die NJPS ergänzt „die eine“. Hirsch und Buber-Rosenzweig lassen es wie im Hebräischen.
 
 ## Exodus 38,15
 
@@ -154,7 +178,8 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„Höhe in der Breite“** (koma we-rochaw, קוֹמָה בְרֹחַב): Ein seltsamer Ausdruck, der im Auftrag fehlt. Cassuto und Daʿat Mikra erklären ihn vom Stoff her: Hängt man die Bahn auf, so wird ihre *Breite* zur *Höhe*. Alter erwägt einen Schreibfehler, findet dafür aber in keiner alten Übersetzung eine Stütze. Buber-Rosenzweig sagen knapp: „die Höhe, also Breite“.
+- **„Höhe in der Breite“** (koma we-rochaw, קוֹמָה בְרֹחַב): Ein seltsamer Ausdruck, der im Auftrag fehlt. Cassuto und Daʿat Mikra erklären ihn vom Stoff her: Hängt man die Bahn auf, so wird ihre *Breite* zur *Höhe*. Alter erwägt einen Schreibfehler, findet dafür aber in keiner alten Übersetzung eine Stütze. Propp rechnet mit einzelnen Bahnen von fünf mal fünf Ellen.
+- **Übersetzungen:** „Die Höhe, also Breite“: Buber-Rosenzweig. „Höhe – oder Breite“: die NJPS. „Die Höhe *durch* die Breite“: Hirsch.
 
 ## Exodus 38,19
 
@@ -178,11 +203,18 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Was genau wird aufgenommen?** HALOT nennt den Sinn umstritten und zählt auf: meist die Berechnung der Kosten, daneben die genaue Prüfung des Gelieferten oder ein Verzeichnis. Ab Vers 24 folgen jedenfalls Gewichte.
-- **Übersetzungen:** „Berechnungen“ oder „Zählungen“: Targum Onkelos, Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Goldschmidt. „Das Verordnete“, also ein *Auftrag*: Buber-Rosenzweig.
+- **Übersetzungen:** Eine *Rechnung*, „Berechnungen“ oder „Zählungen“: Targum Onkelos, Hirsch, Alter, Propp. Eine *Bestandsliste*: Sarna, ähnlich die NJPS („Aufzeichnungen“). „Das Verordnete“, also ein *Auftrag*: Buber-Rosenzweig.
 - **„Die aufgenommen wurde“** (pukkad, פֻּקַּד): Dieselbe Wurzel, jetzt als Pual, also Passiv. Es steht in der Einzahl. Entweder bezieht es sich auf die Wohnung, oder es ist unpersönlich: „was man aufnahm“.
-- **„Dienst der Leviten“** (awodat ha-lewijim, עֲבֹדַת הַלְוִיִּם): Das steht ohne Anschluss da. Raschi versteht das Tragen, Ab- und Aufbauen, das den Leviten in Numeri 4 übertragen wird. Zunz-Bibel macht daraus einen Zweck („*zum* Dienst“). Hirsch bezieht es auf die Rechnung selbst: Sie war das Geschäft der Leviten. **Davon hängt ab, ob die Leviten hier rechnen oder ob für ihren späteren Dienst gerechnet wird.**
+- **„Dienst der Leviten“** (awodat ha-lewijim, עֲבֹדַת הַלְוִיִּם): Das steht ohne Anschluss da. Raschi versteht das Tragen, Ab- und Aufbauen, das den Leviten in Numeri 4 übertragen wird. Hirsch bezieht es auf die Rechnung selbst: Sie war das Geschäft der Leviten. So auch Propp: Ihr erster Dienst war das Sammeln und Buchführen. **Davon hängt ab, ob die Leviten hier rechnen oder ob für ihren späteren Dienst gerechnet wird.**
 
-Schlagworte: Leitwort · Übersetzungsfrage
+**Für Profis**
+
+- **Zweimal „Wohnung“**
+  - *Lesarten:* Der hebräische Text sagt „die Wohnung, die Wohnung des Zeugnisses“ (המשכן משכן העדת), ebenso der Samaritaner. In der Septuaginta steht nur „das Zelt des Zeugnisses“ (τῆς σκηνῆς τοῦ μαρτυρίου).
+  - *Wie kam es dazu?* F. M. Cross (bei Propp) denkt an zwei alte Fassungen: „die Wohnung“ und „die Wohnung des Zeugnisses“. Ein Schreiber kannte beide und stellte sie nebeneinander, damit keine verloren ging.
+  - *Urteil:* Propp findet die Wiederholung verdächtig und hält diese Erklärung für möglich. In seiner Übersetzung bleibt er beim hebräischen Text.
+
+Schlagworte: Leitwort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 38,22
 
@@ -215,6 +247,7 @@ Schlagworte: Leitwort · Übersetzungsfrage
 
 - **„Gold der *tenufa*“** (sehaw ha-tenufa, זְהַב הַתְּנוּפָה): *Tenufa* kommt von „schwingen“ oder „hochheben“ (29,24). Hier ist es einfach die geweihte Gabe, wie in 35,22. Die Masora stellt den Ausdruck neben das „Gold der *teruma*“ in Numeri 31,52 (Berlin, Ms. or. quart. 9).
 - **Die Rechnung:** Ein Talent hat 3000 Schekel. Das ergibt sich aus Vers 25 und 26. Beim Gold sind es zusammen 87 730 Schekel.
+- **Übersetzungen:** „29 Talente *und* 730 Schekel“: Hirsch, Buber-Rosenzweig, Propp, die NJPS. „29 Talente *oder* 730 Schekel“: Alter. Für ihn nennt die zweite Zahl dasselbe Gewicht in der bekannteren Einheit. Dann wäre ein Talent aber nur etwa 25 Schekel schwer und nicht 3000, wie die Rechnung in Vers 26 ergibt.
 
 ## Exodus 38,25
 
@@ -269,7 +302,16 @@ Schlagworte: Maße · Zahlen
 
 **Für Fortgeschrittene**
 
-- **Kupfer der *tenufa*** (nechoschet ha-tenufa, נְחֹשֶׁת הַתְּנוּפָה): Gebaut wie „Gold der *tenufa*“ in Vers 24. Die Wendung steht nur hier. „Nach dem Schekel des Heiligtums“ fehlt diesmal. Die Septuaginta zählt 1500 Schekel statt 2400.
+- **Kupfer der *tenufa*** (nechoschet ha-tenufa, נְחֹשֶׁת הַתְּנוּפָה): Gebaut wie „Gold der *tenufa*“ in Vers 24. Die Wendung steht nur hier. „Nach dem Schekel des Heiligtums“ fehlt diesmal.
+
+**Für Profis**
+
+- **Wie viel Kupfer?**
+  - *Lesarten:* „Siebzig Talente und 2400 Schekel“ haben der hebräische Text, der Samaritaner und die Peschitta. In einem Teil der griechischen Handschriften sind es nur 1500 (χίλιοι πεντακόσιοι). In der Vulgata sind es über 72 000.
+  - *Wie kam es dazu?* Zahlen verschreibt man leicht, weil der Satz daneben nicht hilft. Die Zahl der Vulgata erklärt Propp als Lesefehler: Aus „siebzig *Talente* und zweitausend“ wurde „siebzig*tausend* und zweitausend“.
+  - *Urteil:* Propp bleibt bei 2400. Die 1500 sind nach Wevers wahrscheinlich erst beim Abschreiben des griechischen Textes entstanden.
+
+Schlagworte: Textvarianten
 
 ## Exodus 38,30
 

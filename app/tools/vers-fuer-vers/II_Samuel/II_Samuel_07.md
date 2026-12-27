@@ -88,7 +88,7 @@ Die Berichtigung kommt nach wenigen Stunden.
 **5 „Geh und sag zu meinem Knecht, zu David: So spricht der Ewige: Willst du mir ein Haus bauen, damit ich darin wohne?“**
 Gott beginnt mit einer Frage. Sie meint: Nein, nicht du.
 - *Warum „mein Knecht“?* *Awdi* (עַבְדִּי) ist ein Ehrentitel, den Gott auch Mosche gibt (Num 12,7–8). Er steht noch vor dem Namen. David soll gleich hören, dass er Gott nicht verärgert hat (Daʿat Mikra).
-- *Ist es wirklich eine Frage?* Hier ja: *ha-atta* (הַאַתָּה), „Du etwa?“. In 1 Chr 17,4 steht ein klares „Nicht du“, *lo atta* (לֹא אַתָּה). Auch die Septuaginta und die alte syrische Übersetzung haben an unserer Stelle „Nicht du“.
+- *Ist es wirklich eine Frage?* Hier ja: *ha-atta* (הַאַתָּה), „Du etwa?“. In 1 Chr 17,4 steht ein klares „Nicht du“, *lo atta* (לֹא אַתָּה). Auch die Septuaginta und die alte syrische Übersetzung haben an unserer Stelle „Nicht du“ (οὐ σύ).
 - *Auf welchem Wort liegt der Ton?*
   - Auf „du“, *atta* (אַתָּה): So Abarbanel. Gott hat David gemacht, vom Hirten zum König. Der Beschenkte kann nicht zum Wohltäter dessen werden, der ihm alles gab. Sein Sohn dagegen kommt schon als Königssohn zur Welt.
   - Auf „wohnen“, *le-schiwti* (לְשִׁבְתִּי): So Olam ha-Tanach und Alter. Wohnt Gott denn in einem Haus? Davon handelt der nächste Vers.
@@ -145,7 +145,7 @@ David dachte an einen Ort für Gott. Gott denkt zuerst an einen Ort für die Men
 Hier dreht sich der Gedanke um. David wollte bauen, und nun wird für ihn gebaut.
 - *Was für ein Haus? David hat doch schon eines.* Einen Palast hat er. *Bajit* (בַּיִת) heißt aber auch „Familie“, und bei einem König „Königshaus“. Was der Sohn vom Vater übernimmt und fortführt, das heißt „Haus“ (Josef Kara, bei Daʿat Mikra). Awigajil hatte es David schon gewünscht (1 Sam 25,28).
 - *Warum baut Gott zuerst?* So ist die Reihenfolge richtig, sagt Bazak: Gott gibt dem Menschen ein Haus, dann kann der Mensch Gott eines bauen. Für Leibtag hängt beides aneinander: Ohne ein gefestigtes Königshaus kein Tempel.
-- *Was steht in der Septuaginta?* Das Gegenteil: Gott lässt sagen, „dass *du ihm* ein Haus bauen wirst“. Das passt schlecht zu V. 5 und V. 13, wo erst der Sohn baut. Im hebräischen Text, im Targum und in der syrischen Übersetzung baut Gott das Haus für David. So versteht es auch David in V. 27.
+- *Was steht in der Septuaginta?* Das Gegenteil: Gott lässt sagen, „dass *du ihm* ein Haus bauen wirst“ (οἶκον οἰκοδομήσεις αὐτῷ). Das passt schlecht zu V. 5 und V. 13, wo erst der Sohn baut. Im hebräischen Text, im Targum und in der syrischen Übersetzung baut Gott das Haus für David. So versteht es auch David in V. 27.
 - *Was haben die Richter damit zu tun?* Der Satz hängt lose am vorigen Vers. Daʿat Mikra gibt drei Erklärungen.
   - Es gab zwei Zeiten der Not: in Ägypten und danach in der Richterzeit (so Raschi).
   - Die Not war gerade die Zeit zwischen den Richtern: Kaum war einer tot, kam der nächste Feind (vgl. Ri 2,18–19).
@@ -198,7 +198,7 @@ Das ist der Unterschied zwischen den beiden ersten Königen, in einem Satz.
 **16 „Dein Haus und dein Königtum sollen vor dir Bestand haben für immer. Dein Thron soll feststehen für immer.“**
 Zweimal „für immer“ in einem Vers. Damit endet Gottes Rede.
 - *Woher kennt man das Wort „Bestand haben“?* *We-neman* (וְנֶאְמַן) kommt von derselben Wurzel wie „Amen“ und heißt: fest, zuverlässig. Ein „festes Haus“, *bajit neeman* (בַּיִת נֶאֱמָן), hatte Gott dem Priester angekündigt, der auf Eli folgt (1 Sam 2,35), und Awigajil hatte es für David erhofft (1 Sam 25,28; Olam ha-Tanach, Daʿat Mikra).
-- *Was heißt „vor dir“?* *Lefanecha* (לְפָנֶיךָ) meint: Du wirst es noch erleben. Tatsächlich sieht David am Ende seinen Sohn auf dem Thron und dankt dafür (1 Kön 1,48; Daʿat Mikra, Olam ha-Tanach). Oder: So wie dein Thron heute feststeht, bleibt er (Radak). Die Septuaginta liest „vor *mir*“, also vor Gott, und spricht dabei vom Haus und Thron des Sohnes: „sein Haus“, „sein Thron“.
+- *Was heißt „vor dir“?* *Lefanecha* (לְפָנֶיךָ) meint: Du wirst es noch erleben. Tatsächlich sieht David am Ende seinen Sohn auf dem Thron und dankt dafür (1 Kön 1,48; Daʿat Mikra, Olam ha-Tanach). Oder: So wie dein Thron heute feststeht, bleibt er (Radak). Die Septuaginta liest „vor *mir*“ (ἐνώπιον ἐμοῦ), also vor Gott, und spricht dabei vom Haus und Thron des Sohnes: „sein Haus“ (ὁ οἶκος αὐτοῦ), „sein Thron“ (ὁ θρόνος αὐτοῦ).
 - *Gibt es dazu ein Zeugnis außerhalb der Bibel?* Der Name „Haus Davids“, *bet Dawid* (בֵּית דָּוִד), steht auf einem Stein aus Dan. Ein König von Damaskus rühmt sich dort seiner Siege. Nach Kitchen geht es um Ereignisse des Jahres 841 v. Mehr als hundert Jahre nach David nannte also ein Feind das Reich Jehuda nach ihm. Mehr dazu in der Einleitung zu 1 Sam 1.
 - *Seit mehr als zweitausend Jahren sitzt niemand auf Davids Thron. Was ist mit dem „für immer“?* Schon in der Bibel wird das gefragt. Ps 89 wiederholt Natans Worte fast Satz für Satz und klagt dann: Du hast den Bund mit deinem Knecht verworfen (Ps 89,40). Bazak antwortet: „Für immer“, *ad olam* (עַד־עוֹלָם), heißt nicht „ohne Unterbrechung“.
   - Kein anderes Haus tritt an seine Stelle: Das ist zugesagt. Dass immer gerade ein König regiert, ist nicht zugesagt.
@@ -223,7 +223,7 @@ David geht in das Zelt, in dem die Lade steht (Alter, Daʿat Mikra). Über den T
 - *Wie sah ein betender Mensch damals aus?* Olam ha-Tanach zeigt eine kleine Figur aus vergoldeter Bronze aus Larsa in Mesopotamien (18. Jh. v.). Der Mann kniet auf einem Bein und hebt die rechte Hand vor das Gesicht. David dagegen sitzt.
 - *Woran erinnert das Wort „sitzen“?* An den Anfang. In V. 1 „sitzt“ der König in seinem Haus, *jaschaw ha-melech* (יָשַׁב הַמֶּלֶךְ). Jetzt sitzt er vor Gott. Mit demselben Verb beginnen beide Hälften des Kapitels (Alter).
 - *Was meint er mit „mein Haus“?* *Weti* (בֵיתִי) ist hier die Familie, aus der er kommt. So bescheiden sprach er schon, als er Schauls Schwiegersohn werden sollte: „Wer bin ich?“, *mi anochi* (מִי אָנֹכִי, 1 Sam 18,18). Dabei war sein Vater ein angesehener Mann (Daʿat Mikra). Leibtag sieht darin den Unterschied zu Schaul: David wurde groß und hielt sich weiter für klein.
-- *Was steht in der Septuaginta?* Statt „dass du mich bis hierher *gebracht* hast“, *hawiotani* (הֲבִיאֹתַנִי), liest sie: „dass du mich so sehr *geliebt* hast“.
+- *Was steht in der Septuaginta?* Statt „dass du mich bis hierher *gebracht* hast“, *hawiotani* (הֲבִיאֹתַנִי), liest sie: „dass du mich so sehr *geliebt* hast“ (ἠγάπηκάς με).
 - *Wie redet David Gott an?* „Mein Herr, Ewiger“ (אֲדֹנָי יְהוִה). Beim Vorlesen sagt man dafür *Adonai Elohim*. Diese Anrede steht siebenmal in seinem Gebet (V. 18–20.22.28–29). In manchen Ausgaben sind es nur sechs Stellen, denn dort steht in V. 22 „Ewiger, Gott“ (יְהוָה אֱלֹהִים). Vorgelesen klingt beides gleich. Wer sich zwölf Verse lang „Knecht“ nennt, sagt „mein Herr“.
 
 **19 „Und das war dir noch zu wenig, mein Herr, Ewiger. Du hast sogar über das Haus deines Knechts gesprochen, bis in ferne Zeit. Und das ist die Weisung für den Menschen, mein Herr, Ewiger!“**
@@ -258,15 +258,15 @@ Von sich selbst kommt David auf Gott zu sprechen und dann auf das Volk.
 Kein Gott ist wie du, also ist auch kein Volk wie deines (Radak, bei Daʿat Mikra).
 - *Warum ist der Satz so verworren?* David spricht zu Gott, dann plötzlich zum Volk, *lachem* (לָכֶם), „für euch“, dann wieder zu Gott. Das Ende hängt in der Luft.
   - Er ist überwältigt: So Bazak. Wer tief bewegt ist, redet durcheinander, und die Bibel hat Davids Worte so stehen lassen. Dasselbe beobachtet Bazak an Schmuels Abschiedsrede (1 Sam 12).
-  - Es fehlt ein Wort: So Raschi und Daʿat Mikra. Man soll „zu vertreiben“ hinzudenken: Völker und ihre Götter hast du vor deinem Volk vertrieben. In 1 Chr 17,21 steht das Wort, *legaresch* (לְגָרֵשׁ), wirklich da. Auch die Septuaginta liest „hinauszutreiben“.
-- *Was steht in Qumran?* In der Schriftrolle 4Q51 fehlt das störende „für euch“. Und am Schluss steht dort nicht „und seine Götter“, *we-elohaw* (וֵאלֹהָיו), sondern „und Zelte“ (ואהלים). Die Septuaginta übersetzt ebenso. Im Hebräischen sind dafür nur ein paar Buchstaben anders angeordnet. Dann hätte Gott Völker mitsamt ihren Zelten vertrieben.
+  - Es fehlt ein Wort: So Raschi und Daʿat Mikra. Man soll „zu vertreiben“ hinzudenken: Völker und ihre Götter hast du vor deinem Volk vertrieben. In 1 Chr 17,21 steht das Wort, *legaresch* (לְגָרֵשׁ), wirklich da. Auch die Septuaginta liest „hinauszutreiben“ (τοῦ ἐκβαλεῖν).
+- *Was steht in Qumran?* In der Schriftrolle 4Q51 fehlt das störende „für euch“. Und am Schluss steht dort nicht „und seine Götter“, *we-elohaw* (וֵאלֹהָיו), sondern „und Zelte“ (ואהלים). Die Septuaginta übersetzt ebenso (σκηνώματα). Im Hebräischen sind dafür nur ein paar Buchstaben anders angeordnet. Dann hätte Gott Völker mitsamt ihren Zelten vertrieben.
 - *Welche Völker und welche Götter sind gemeint?*
   - Die Völker Kanaans und ihre Götzen: So Daʿat Mikra und viele neuere Ausleger (bei Olam ha-Tanach).
   - Ägypten und seine Götter: So Olam ha-Tanach. An ihnen hielt Gott Gericht (Ex 12,12).
   - Israels eigener Gott: So ein Midrasch (bei Daʿat Mikra und Olam ha-Tanach). Als Israel frei wurde, wurde Gott sozusagen mit ihm befreit. Er litt ja auch mit ihm.
   - Derselbe Gedanke lebt in einem Gebet weiter: Am Laubhüttenfest ging man im Tempel um den Altar und rief nach Rabbi Jehuda *ani waho hoschia na* (Mischna Sukka 4,5). Der Jerusalemer Talmud versteht: „Ich und er, hilf doch!“ Olam ha-Tanach erklärt das so: Wenn Gott Israel rettet, wird sozusagen auch er gerettet.
 - *Warum steht das Verb in der Mehrzahl?* „Gott gingen“, *halchu Elohim* (הָלְכוּ־אֱלֹהִים), ist eine Form der Ehrfurcht wie in Jos 24,19 (Daʿat Mikra, Olam ha-Tanach). Die Chronik hat die Einzahl (1 Chr 17,21). Das Targum denkt an Gottes Boten, Raschi an Mosche und Aharon.
-- *Was heißt „das eine Volk“?* *Goi echad* (גּוֹי אֶחָד) bedeutet: einmalig, so wie Gott einer ist, *echad* (אֶחָד, Dtn 6,4; Daʿat Mikra). Der Talmud macht daraus ein Gespräch, in dem Gott und Israel einander loben (siehe zu Dtn 26,19). In der Septuaginta steht „ein *anderes* Volk“: Welches andere Volk auf der Erde wäre wie Israel? *Echad* (אֶחָד), „eins“, und *acher* (אַחֵר), „ein anderer“, sehen im Hebräischen fast gleich aus.
+- *Was heißt „das eine Volk“?* *Goi echad* (גּוֹי אֶחָד) bedeutet: einmalig, so wie Gott einer ist, *echad* (אֶחָד, Dtn 6,4; Daʿat Mikra). Der Talmud macht daraus ein Gespräch, in dem Gott und Israel einander loben (siehe zu Dtn 26,19). In der Septuaginta steht „ein *anderes* Volk“ (ἔθνος ἄλλο): Welches andere Volk auf der Erde wäre wie Israel? *Echad* (אֶחָד), „eins“, und *acher* (אַחֵר), „ein anderer“, sehen im Hebräischen fast gleich aus.
 
 **24 „Du hast dir dein Volk Israel gefestigt, dass es dir für immer zum Volk ist. Und du, Ewiger, bist ihr Gott geworden.“**
 David hört in dem Versprechen an ihn ein größeres: Das Volk bleibt.

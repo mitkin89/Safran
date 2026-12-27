@@ -67,7 +67,7 @@ Das ist kein Priesterdienst (Hoffmann, Daʿat Mikra, Milgrom). Zerlegt wird nach
 **7 Die Priester legen Feuer auf den Altar und ordnen Holz darüber.**
 Die Vorschrift steht beim Ganzopfer, weil das tägliche Ganzopfer den Altardienst eröffnet (Daʿat Mikra, ähnlich Hoffmann).
 - *Wie passt das zum Feuer, das nie erlöschen darf (6,6)?* Milgrom meint, es werde nur geschürt. Daʿat Mikra liest den Vers als Rückblick auf das am Morgen gerichtete Feuer. Auch als Feuer vom Himmel fiel, sollten nach den Weisen Menschen ihr eigenes dazulegen (Daʿat Mikra).
-- *Warum „Söhne Aharons, des Priesters“ (הַכֹּהֵן)?* Hoffmann: Der Dienst steht eigentlich dem Hohepriester zu, die Söhne vertreten ihn. Eine Qumran-Handschrift, der Samaritanus und die Septuaginta lesen wie in V. 5 und 8 „die Priester“ (הַכֹּהֲנִים, Milgrom); Hoffmann hält das für eine Angleichung.
+- *Warum „Söhne Aharons, des Priesters“ (הַכֹּהֵן)?* Hoffmann: Der Dienst steht eigentlich dem Hohepriester zu, die Söhne vertreten ihn. Eine Qumran-Handschrift, der Samaritanus und die Septuaginta lesen wie in V. 5 und 8 „die Priester“ (οἱ ἱερεῖς, הַכֹּהֲנִים, Milgrom); Hoffmann hält das für eine Angleichung.
 - *Welches Holz?* Die Mischna schließt Ölbaum und Weinstock aus. Ein Lehrer begründet das mit den Aststellen, die schlecht brennen, ein anderer mit der Besiedlung des Landes: Bäume, von denen die Bewohner leben, soll man schonen (Daʿat Mikra). Seit Nechemja brachten Familien reihum das Holz (Neh 10,35), später das ganze Volk am 9. und 15. Aw (Milgrom).
 
 **8 Die Priester legen die Stücke, den Kopf und das Fett auf das Holz.**

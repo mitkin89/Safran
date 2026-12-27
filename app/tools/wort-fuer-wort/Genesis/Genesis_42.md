@@ -3,13 +3,21 @@
 **Für Anfänger**
 
 - **„Getreide“** (schewer, שֶׁבֶר): Das Nomen zu dem Verb „Getreide kaufen“ in 41,57. Gemeint ist das Korn als Ware.
-- **Übersetzungen:** „Getreide“: Mendelssohn, Philippson, Goldschmidt. „Nahrung“: Zunz-Bibel. Der *Handel* damit: Hirsch („Einzelverkauf“), Buber-Rosenzweig („Markt“).
+- **Übersetzungen:** Etwas zum *Essen*: Alter („Vorräte“). Er denkt an „brechen“, das in dem Wort steckt: Das Korn bricht den Hunger. Der *Handel* damit: Hirsch („Einzelverkauf“), Buber-Rosenzweig („Markt“).
 - **„Es gibt“** (jesch, יֶשׁ): Das Gegenstück zu *en*, „es gibt nicht“.
 
 **Für Fortgeschrittene**
 
 - **„Jaakow *sah*“:** In Vers 2 sagt er selbst, er habe es *gehört*. „Sehen“ steht auch für „erfahren, begreifen“.
-- **„Warum seht ihr einander an?“** (titra'u, תִּתְרָאוּ): Hitpael von „sehen“. Hier heißt der Stamm „einander“, was selten ist (Waltke S. 431). Der samaritanische Text liest „Warum *fürchtet* ihr euch?“ Beide Verben klingen ähnlich. Auch die Peschitta hört „fürchten“: „Fürchtet euch nicht!“ Raschi zur Stelle versteht: Warum sollen alle auf euch schauen, weil ihr als Einzige kein Essen sucht?
+- **„Warum seht ihr einander an?“** (titra'u, תִּתְרָאוּ): Hitpael von „sehen“. Hier heißt der Stamm „einander“, was selten ist (Waltke S. 431). Andere alte Texte haben „fürchten“ (siehe unten). Raschi zur Stelle versteht: Warum sollen alle auf euch schauen, weil ihr als Einzige kein Essen sucht?
+- **Übersetzungen:** Einander *ansehen*: Hirsch, Buber-Rosenzweig, Wenham, Hamilton. „Warum *fürchtet* ihr euch?“: Alter. Sein Grund: Sonst steht bei dieser Form von „sehen“ immer das Wort „Gesicht“ dabei. Und untätiges Anstarren kenne die Bibel als Geste nicht.
+
+**Für Profis**
+
+- **Ansehen, fürchten oder zögern?**
+  - *Lesarten:* „Warum *seht* ihr einander an?“ (תתראו) hat der hebräische Text. „Warum *fürchtet* ihr euch?“ (תתיראו) hat der Samaritaner, und die Peschitta sagt „Fürchtet euch nicht!“ Die Septuaginta fragt, warum die Söhne *untätig* sind (ῥᾳθυμεῖτε).
+  - *Wie kam es dazu?* Zwischen „sehen“ und „fürchten“ liegt nur ein Jod. Bei der Septuaginta denkt Hamilton an ein Verb für „zögern“: Entweder stand es in ihrer Vorlage, oder sie verstand das Wort so.
+  - *Urteil:* Hamilton bleibt bei „einander ansehen“. Anderswo heißt die Form, dass sich zwei im Kampf gegenüberstehen; daraus erklärt er auch das bloße Ansehen. Alter entscheidet sich für „fürchten“, ohne einen Buchstaben zu ändern. Das Jod könne beim Schreiben wegfallen.
 
 Schlagworte: Hitpael · Textvarianten
 
@@ -106,6 +114,7 @@ Schlagworte: Wortspiel · Hitpael
 - **„*Kundschafter* seid ihr“:** Die Aussage steht vor dem „ihr“ und wird dadurch betont (Joüon S. 532, Merwe S. 497).
 - **„*Um zu sehen* seid ihr gekommen“:** Auch der Zweck steht vor dem Verb. Das ist bei solchen Angaben üblich (Joüon S. 551).
 - **„Die Blöße des Landes“** (erwat ha-arez, עֶרְוַת הָאָרֶץ): *Erwa* ist sonst die Nacktheit des Körpers. Bildlich sind es die ungeschützten Stellen des Landes.
+- **Übersetzungen:** Das Bild bleibt stehen: Hirsch, Buber-Rosenzweig, Alter. Die Spione vergehen sich dann am Land wie an einem Körper, erklärt Alter. Das Bild wird aufgelöst in „*Schwäche*“: Wenham, Hamilton.
 
 Schlagworte: Wortstellung · Bildsprache
 
@@ -156,7 +165,7 @@ Schlagworte: Seltene Formen
 
 - **„Zwölf sind deine Knechte, Brüder sind wir“:** Mitten im Satz wechselt die Rede von „deine Knechte“ zu „wir“ (Joüon S. 521).
 - **„Und der *eine* ist nicht mehr“:** Das Wort sagt nur, dass er fehlt. Es kann „ist tot“ heißen, muss es aber nicht. Die Brüder lassen offen, was sie wissen. Erst in 44,20 sagt Jehuda: „Sein Bruder ist tot.“
-- **Übersetzungen:** „Nicht mehr“ oder „nicht mehr da“: Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Verloren gegangen: Mendelssohn („hinweg gekommen“), Goldschmidt („verschollen“).
+- **Übersetzungen:** „Nicht *mehr*“ (da): Hirsch, Buber-Rosenzweig, Wenham, Alter. Alter hört darin ein schonendes Wort für „tot“. Nur „*fort*“: Hamilton. Sein Grund: Die Brüder sagen hier die Wahrheit, denn sie wissen nicht, ob Josef lebt.
 
 ## Genesis 42,14
 
@@ -193,7 +202,6 @@ Schlagworte: Schwur
 - **„Werdet gebunden!“** (he'asseru, הֵאָסְרוּ): Eine Befehlsform mit passivem Sinn: „Ihr aber sollt gefangen bleiben“ (Gesenius § 110c). Die Brüder können das gar nicht selbst ausführen (Joüon S. 350).
 - **„Wahrlich, Kundschafter seid ihr“** (ki, כִּי): Nach dem Schwur bekräftigt *ki* die Aussage (Merwe S. 436).
 - **„Und wenn nicht“** (we'im lo, וְאִם־לֹא): Es kann den Schwur einleiten: „Wenn nicht, beim Leben Pharaos …“ Es kann auch die Frage beenden: „… *oder nicht*“. So ordnet HALOT den Vers ein, wie in 18,21.
-- **Übersetzungen:** „*Wenn nicht*, beim Leben Pharaos“: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. „Ob die Wahrheit mit euch *oder nicht*“: Goldschmidt. Er setzt danach einen Punkt.
 - **Zusatz:** Im samaritanischen Text antworten die Brüder hier, der Knabe könne seinen Vater nicht verlassen, sonst werde dieser sterben. Das steht fast wörtlich in 44,22.
 
 Schlagworte: Imperativ · Textvarianten
@@ -254,10 +262,10 @@ Schlagworte: Artikel · Status constructus
 
 **Für Fortgeschrittene**
 
-- **„Fürwahr“** (awal, אֲבָל): Später heißt das Wort „aber“. Hier bekräftigt es: „wahrhaftig“. So hat es auch Targum Onkelos. Buber-Rosenzweig bleiben nah am späteren Sinn: „Dennoch“.
-- **„Schuldig“ oder „strafbar“?** (aschemim, אֲשֵׁמִים): Luzzatto hört nur: Wir verdienen Strafe. Für Reue stünde „wir haben gesündigt“. Nach Sarna umfasst das Wort beides, Schuld und Strafe.
+- **„Fürwahr“** (awal, אֲבָל): Später heißt das Wort „aber“. Hier bekräftigt es: „wahrhaftig“. So hat es auch Targum Onkelos. Buber-Rosenzweig bleiben nah am späteren Sinn: „Dennoch“. Auch Waltke hört einen Gegensatz (S. 671–672): Wir glaubten, wir seien davongekommen, *aber* nun sind wir schuldig.
+- **„Schuldig“ oder „strafbar“?** (aschemim, אֲשֵׁמִים): Luzzatto hört nur: Wir verdienen Strafe. Für Reue stünde „wir haben gesündigt“. Nach Sarna umfasst das Wort beides, Schuld und Strafe. „Schuldig“ sagen auch Hirsch, Buber-Rosenzweig, Alter und Wenham, „wir werden *bestraft*“ Hamilton und die NIV.
 - **„Die wir sahen“ oder „weil wir sahen“?** (ascher, אֲשֶׁר): Das Bezugswort bekommt hier einen begründenden Klang (Joüon S. 599).
-- **Übersetzungen:** „*Dessen* Seelenangst wir sahen“: Zunz-Bibel, Philippson, Goldschmidt („Seelenleid“). „*Dass* wir die Not sahen“: Mendelssohn, Hirsch. **Davon hängt ab, ob der Satz den Bruder beschreibt oder die Schuld nennt: das Zusehen.**
+- **Übersetzungen:** „Dessen“ Not: Alter. „*Dass*“ oder „*denn*“ wir sahen sie: Hirsch, Wenham. **Davon hängt ab, ob der Satz den Bruder beschreibt oder die Schuld nennt: das Zusehen.**
 - **„Not“ gegen „Not“** (ha-zara, הַצָּרָה): Die Not seiner Seele sahen sie, darum kam „*diese* Not“ über sie. Dasselbe Wort benennt Schuld und Folge. Von Josefs Flehen hatte Kapitel 37 nichts erzählt.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
@@ -344,6 +352,7 @@ Schlagworte: Seltene Wörter
 
 - **„Und siehe, in meinem Sack“:** Das „es“ fehlt. Nach *hinne* kann das Subjekt wegbleiben, wenn es klar ist. In Vers 27 stand es noch (Joüon S. 510).
 - **„Sie zitterten einer zum andern“** (wajecherdu, וַיֶּחֶרְדוּ): Verkürzt für „zitternd *wandten* sie sich einander zu“.
+- **Übersetzungen:** *Angst*: Wenham („das Herz sank ihnen“), Hamilton („das Herz blieb ihnen stehen“). *Sprachlos*: Alter. *Ratlos*: Targum Onkelos, „der Verstand ihres Herzens ging hinaus“. Wenham hält auch das für möglich, denn im Hebräischen denkt man mit dem Herzen.
 
 ## Genesis 42,29
 
@@ -364,8 +373,17 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Er *gab* uns wie Kundschafter“** (wajitten … ki-, וַיִּתֵּן … כִּמְרַגְּלִים): „Geben“ mit „wie“ bedeutet hier „behandeln als“ oder „halten für“.
-- **Übersetzungen:** „Hielt uns für“: Mendelssohn, Zunz-Bibel. „Behandelte uns wie“: Goldschmidt. „Gab uns aus für“: Philippson, Buber-Rosenzweig.
-- **Ein geglätteter Bericht:** Die Brüder erwähnen die harten Worte. Die drei Tage in Haft lassen sie weg. Die Septuaginta trägt sie wohl nach: „Er setzte uns *in Gewahrsam* wie Kundschafter“. In 40,3 steht „geben“ wirklich so mit „in Gewahrsam“.
+- **Übersetzungen:** „*Hielt* uns für“: Wenham. „*Gab uns aus* für“: Buber-Rosenzweig, ähnlich Alter und Hirsch. „*Setzte uns gefangen*, als ob“: Hamilton mit der Septuaginta (siehe unten).
+- **Ein geglätteter Bericht:** Die Brüder erwähnen die harten Worte. Die drei Tage in Haft lassen sie weg. Anders die Septuaginta (siehe unten).
+
+**Für Profis**
+
+- **Erzählen die Brüder doch von der Haft?**
+  - *Lesarten:* Im hebräischen Text heißt es nur: „Er gab uns wie Kundschafter“. Die Septuaginta hat: „Er setzte uns *in Gewahrsam* (ἐν φυλακῇ) wie Kundschafter“.
+  - *Wie kam es dazu?* Entweder fiel „in Gewahrsam“ (במשמר) aus. Oder jemand ergänzte es, denn in 40,3 steht „geben“ wirklich so zusammen mit „in Gewahrsam“, und in Vers 17 waren die Brüder in Haft.
+  - *Urteil:* Hamilton übersetzt mit der Septuaginta. Er räumt aber ein, dass man den hebräischen Text auch ohne Zusatz verstehen kann. Wenham und Alter folgen dem hebräischen Text. **Nach dem hebräischen Text verschweigen die Brüder dem Vater die Haft.**
+
+Schlagworte: Textvarianten
 
 ## Genesis 42,31
 
@@ -395,8 +413,17 @@ Schlagworte: Seltene Wörter
 
 **Für Fortgeschrittene**
 
-- **„Und den Hunger eurer Häuser nehmt“** (ra'awon, רַעֲבוֹן): Verkürzt. In Vers 19 stand noch „*Getreide für* den Hunger“ davor. Septuaginta und Peschitta ergänzen es auch hier.
+- **„Und den Hunger eurer Häuser nehmt“** (ra'awon, רַעֲבוֹן): Verkürzt. In Vers 19 stand noch „*Getreide für* den Hunger“ davor. Alte Übersetzungen haben es auch hier (siehe unten).
 - **Mildere Worte:** Josef hatte gesagt: „Er soll *gebunden* werden.“ Dem Vater berichten sie nur: „Lasst ihn bei mir.“
+
+**Für Profis**
+
+- **Fehlt das Wort „Getreide“?**
+  - *Lesarten:* „Und den Hunger eurer Häuser nehmt“ steht im hebräischen Text und beim Samaritaner. Septuaginta und Peschitta haben auch hier „*Getreide* für den Hunger“ (τὸν ἀγορασμὸν τῆς σιτοδοσίας).
+  - *Wie kam es dazu?* Das Wort (שבר) kann ausgefallen sein. Oder die Übersetzer glichen den Satz an Vers 19 an, wo es steht.
+  - *Urteil:* Hamilton übersetzt mit den beiden alten Übersetzungen. Alter behält den hebräischen Text und sieht darin eine verkürzte Redeweise.
+
+Schlagworte: Textvarianten
 
 ## Genesis 42,34
 
@@ -407,7 +434,7 @@ Schlagworte: Seltene Wörter
 **Für Fortgeschrittene**
 
 - **„Ihr dürft durch das Land ziehen“** (tis'charu, תִּסְחָרוּ): Das Verb heißt „umherziehen“, oft als Händler. „Kaufmann“ (socher) in 23,16 ist sein Partizip. **Davon hängt ab, ob den Brüdern freie Bewegung oder das Recht zum Handel versprochen wird.**
-- **Übersetzungen:** Freie Bewegung: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig, ebenso Raschi zur Stelle. HALOT denkt an Hirten, die durch das Land ziehen, und nennt den Handel als Gegenmeinung. Handel: Targum Onkelos. Beides lassen Zunz-Bibel und Philippson zu: „verkehren“.
+- **Übersetzungen:** Freie *Bewegung*: Hirsch, Buber-Rosenzweig, Wenham, Hamilton, ebenso Raschi zur Stelle. HALOT denkt an Hirten, die durch das Land ziehen, und nennt den Handel als Gegenmeinung. *Handel*: Targum Onkelos, Alter, NIV. Alter begründet es mit der Lage: Die Brüder reisen hin und her, um Getreide zu kaufen.
 - **Neu und verschwiegen:** Von diesem Versprechen stand in Vers 20 nichts. Dort hieß es „und ihr werdet nicht sterben“. Diese Drohung nennen die Brüder nicht.
 
 Schlagworte: Übersetzungsfrage
@@ -438,6 +465,7 @@ Schlagworte: Wortspiel · Partizip
 
 - **„*Mich* habt ihr … *auf mich* ist alles gekommen“** (oti, אֹתִי; alaj, עָלַי): Beide Male steht Jaakow selbst am Satzanfang.
 - **„Er ist nicht da“** (enennu, אֵינֶנּוּ): Über Josef und Schimon sagt er genau dasselbe. Es ist das Wort der Brüder aus Vers 13. Er zählt also auch Schimon zu den Verlorenen.
+- **Übersetzungen:** Was „auf mich“ heißt: *Mir* ist es geschehen: Wenham, ähnlich Hirsch. *Ich* muss es tragen: Alter. Alles ist *gegen* mich: NIV.
 
 Schlagworte: Wortstellung
 
@@ -451,7 +479,7 @@ Schlagworte: Wortstellung
 
 - **„Du *darfst* töten“** (tamit, תָּמִית): Das Imperfekt drückt hier eine Erlaubnis aus, keine Vorhersage (Joüon S. 342, Waltke S. 508).
 - **Die Folge vor der Bedingung:** „Meine zwei Söhne magst du töten, *wenn* ich ihn nicht bringe“ (Gesenius § 159r). Das Schreckliche steht zuerst.
-- **„Meine zwei Söhne“ oder „zwei von meinen Söhnen“?** (schene wanaj, שְׁנֵי בָנַי): In 46,9 hat Reuwen vier Söhne. Der Ausdruck selbst klingt nach „meine beiden“. So übersetzen Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt und Buber-Rosenzweig. „*Zwei meiner* Söhne“ hat Philippson.
+- **„Meine zwei Söhne“ oder „zwei von meinen Söhnen“?** (schene wanaj, שְׁנֵי בָנַי): In 46,9 hat Reuwen vier Söhne. Der Ausdruck selbst klingt nach „meine beiden“. So übersetzen Hirsch, Buber-Rosenzweig, Alter und Wenham. Hamilton erklärt es als „zwei beliebige von meinen Söhnen“.
 
 Schlagworte: Bedingungssatz
 

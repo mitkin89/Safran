@@ -110,7 +110,7 @@ Zwei Zeilen im Ton eines Gedichts. Zuerst redet Schlomo *von* Gott, dann redet e
 - *Ist da nicht viel „ich“?* „Gebaut, ja gebaut habe ich“, *bano waniti* (בָּנֹה בָנִיתִי), und im Gebet nennt Schlomo den Tempel noch viermal das Haus, „das ich gebaut habe“ (V. 27.43.44.48).
   - Darin steckt eine Gefahr: So Helfgot. Er erinnert an eine Erzählung im Talmud (Schabbat 30a). Als Schlomo die Lade hineinbringen wollte, blieben die Tore verschlossen, sooft er auch betete. Er rief: „Der König der Ehre soll einziehen!“ (Ps 24,7). Die Tore meinten, er rede von sich, und wollten ihn verschlingen. „Wer ist der König der Ehre?“, fragten sie. Er antwortete: „Der Ewige!“ Trotzdem gingen sie erst auf, als er Gott bat, an die Treue seines Vaters David zu denken (vgl. 2 Chr 6,42).
   - Dagegen spricht: Gleich darauf dankt Schlomo Gott und nennt immer wieder seinen Vater (V. 15–20).
-- *Was steht in der Septuaginta?* Dort kommen die Verse erst nach dem Gebet, hinter V. 53. Davor steht noch eine Zeile: Die Sonne habe der Ewige am Himmel erkennen lassen, er selbst aber wolle im Dunkel wohnen. Das ergibt einen schönen Gegensatz: Gott schafft das Licht und wohnt im Verborgenen (Cogan). Am Ende heißt es, das stehe „im Buch des Liedes“. Daʿat Mikra vermutet darin das „Buch des Aufrechten“, das auch in Jos 10,13 und 2 Sam 1,18 genannt wird.
+- *Was steht in der Septuaginta?* Dort kommen die Verse erst nach dem Gebet, hinter V. 53. Davor steht noch eine Zeile: Die Sonne (ἥλιον) habe der Ewige am Himmel erkennen lassen (ἐγνώρισεν), er selbst aber wolle im Dunkel (ἐν γνόφῳ) wohnen. Das ergibt einen schönen Gegensatz: Gott schafft das Licht und wohnt im Verborgenen (Cogan). Am Ende heißt es, das stehe „im Buch des Liedes“. Daʿat Mikra vermutet darin das „Buch des Aufrechten“, das auch in Jos 10,13 und 2 Sam 1,18 genannt wird.
 
 **14 Der König wendet sich um und segnet die ganze Versammlung Israels. Die ganze Versammlung Israels steht.**
 - *Warum dreht er sich um?* Bisher schaute er zum Allerheiligsten. Wer segnet, soll die Gesegneten ansehen. So machen es auch die Priester beim Priestersegen (Ralbag, bei Daʿat Mikra).
@@ -124,7 +124,7 @@ Zwei Zeilen im Ton eines Gedichts. Zuerst redet Schlomo *von* Gott, dann redet e
 - *Mund und Hand:* „Mit seinem Mund“, *be-fiw* (בְּפִיו), „mit seiner Hand“, *u-we-jado* (וּבְיָדוֹ). Was Gott sagt, das tut er auch. Der Kommentar Hoʾil Mosche hört noch mehr: Gott selbst hat es getan und keinem Boten überlassen (bei Daʿat Mikra).
 - *Wann hat Gott das gesagt?* Durch den Propheten Natan (2 Sam 7,4–16). Dort heißt es, Gott sei von Zelt zu Zelt gezogen und habe nie ein Haus verlangt. Schlomo gibt es frei wieder. Bei Natan klingt es, als brauche Gott kein Haus. Bei Schlomo hat Gott die Stadt nur noch nicht gewählt (Cogan).
 - *Zweierlei Wahl:* Der Satz ist überraschend gebaut. Er beginnt mit einer *Stadt*, die Gott nicht erwählt hat, und endet mit einem *Menschen*, den er erwählt hat. So klingt es, als sei Gott der Mensch zuerst wichtig gewesen und der Ort erst danach.
-- *Fehlt hier ein Satz?* Vielleicht. In der Chronik und in der Septuaginta steht zusätzlich: „Jerusalem habe ich erwählt, dass mein Name dort sei“ (2 Chr 6,6).
+- *Fehlt hier ein Satz?* Vielleicht. In der Chronik und in der Septuaginta steht zusätzlich: „Jerusalem habe ich erwählt (ἐξελεξάμην ἐν Ἱερουσαλήμ), dass mein Name dort sei“ (2 Chr 6,6).
   - Ein Fund aus Qumran: Auf einem kleinen Bruchstück einer Königerolle ist an dieser Stelle „… Fürst über mein Volk“ erhalten, *nagid* (נָגִיד). Diese Worte kennt man sonst nur aus der längeren Fassung der Chronik (2 Chr 6,5).
   - Was könnte geschehen sein? Die Worte „dass mein Name dort sei“ standen dann zweimal da. Ein Abschreiber wäre mit dem Auge vom ersten zum zweiten gesprungen und hätte den Satz dazwischen ausgelassen. Cogan berichtet diese Erklärung und lässt offen, ob sie zutrifft.
 - *Was heißt „für meinen Namen“?* *Schemi* (שְׁמִי), „mein Name“, bedeutet nach Daʿat Mikra Gottes Ehre und Ruhm. Der Ausdruck kommt aus Dtn 12,5.11. Cogan versteht ihn so: Nicht Gott selbst ist im Haus, sondern sein Name. Mehr dazu bei V. 27 und 29.
@@ -219,7 +219,7 @@ Der dritte Fall: Dürre.
 - *Warum ist Regen so wichtig?* Das Land hat keinen großen Fluss wie Ägypten. Alles hängt vom Himmel ab, und so steht es auch in der Tora: Wer fremden Göttern dient, dem „verschließt er den Himmel“ (Dtn 11,16–17; Daʿat Mikra). Das Buch wird davon noch erzählen, wenn unter König Achaw jahrelang kein Regen fällt (Kap. 17–18).
 - *„Weil du sie erhörst“ oder „weil du sie demütigst“?* *Ki taanem* (כִּי תַעֲנֵם) lässt sich verschieden verstehen.
   - „Du antwortest ihnen“: So liest der hebräische Text mit seinen Vokalen, ebenso das Targum und die Peschitta, die alte aramäische und die alte syrische Übersetzung.
-  - „Du demütigst sie“: So die Septuaginta. Dieselben Buchstaben, anders gelesen. Dann ist die Not selbst gemeint, die das Volk zum Nachdenken bringt. Das passt gut in die Reihenfolge, denn erhört wird erst später (Cogan).
+  - „Du demütigst sie“ (ταπεινώσῃς αὐτούς): So die Septuaginta. Dieselben Buchstaben, anders gelesen. Dann ist die Not selbst gemeint, die das Volk zum Nachdenken bringt. Das passt gut in die Reihenfolge, denn erhört wird erst später (Cogan).
   - „Du legst gegen sie Zeugnis ab“: So Ralbag. Die Dürre zeigt ihnen, dass etwas nicht stimmt.
 - *Was heißt „du zeigst ihnen den guten Weg“?* *Ki torem* (כִּי תוֹרֵם) kommt vom selben Stamm wie *Tora*.
   - Durch Propheten: So Daʿat Mikra. Als unter David drei Jahre Hunger herrschte, fragte er Gott, erfuhr den Grund, machte das Unrecht wieder gut, und erst dann fiel Regen (2 Sam 21,1–14).
@@ -234,7 +234,7 @@ Der vierte Fall ist eine ganze Liste.
   - Vergilbtes Korn, *jerakon* (יֵרָקוֹן): Das Getreide wird gelb und welkt zu früh. Cogan nennt eine andere Erklärung, zu viel Regen und Pilzbefall.
   - Heuschrecken, *arbe* (אַרְבֶּה), und Fresser, *chasil* (חָסִיל): Der zweite Name kommt vielleicht von einer Stufe im Leben der Heuschrecke, in der sie noch keine Flügel hat, vielleicht von einer eigenen Art.
   - Belagerung durch einen Feind.
-- *„In dem Land seiner Tore“:* So steht es wörtlich da, *be-erez schearaw* (בְּאֶרֶץ שְׁעָרָיו), und das klingt seltsam. „Tore“ steht oft für „Städte“. Septuaginta und Peschitta haben: „in einer seiner Städte“.
+- *„In dem Land seiner Tore“:* So steht es wörtlich da, *be-erez schearaw* (בְּאֶרֶץ שְׁעָרָיו), und das klingt seltsam. „Tore“ steht oft für „Städte“. Septuaginta und Peschitta haben: „in einer seiner Städte“ (ἐν μιᾷ τῶν πόλεων αὐτοῦ).
 - *„Der Schmerz seines eigenen Herzens“:* *Nega lewawo* (נֶגַע לְבָבוֹ). Vorher ging es um das ganze Volk. Jetzt steht ein einzelner Mensch da.
   - Was nur er weiß: So Radak (bei Daʿat Mikra). Jeder trägt etwas mit sich, das andere nicht sehen.
   - Sein Gewissen: So Hoʾil Mosche (bei Daʿat Mikra). Es sind die eigenen Fehler, die ihn anklagen.
@@ -371,7 +371,7 @@ Der siebte und schwerste Fall: die Verbannung.
 - *Welcher achte Tag ist es?*
   - Schemini Azeret: So Daʿat Mikra, der achte Tag nach dem Beginn des Hüttenfestes (Lev 23,36). Die Chronik sagt aber, Schlomo habe das Volk erst einen Tag später entlassen, am 23. des Monats (2 Chr 7,10).
   - Zweimal Abschied: So löst es der Midrasch (Bereschit Rabba 35; bei Daʿat Mikra). Am achten Tag nahmen sie Abschied, blieben noch und verabschiedeten sich am nächsten Tag wieder.
-- *Woran erinnert der achte Tag noch?* Auch die Weihe des Wohnzelts dauerte sieben Tage, und am achten segneten Mosche und Aharon das Volk (Lev 9,1.22–23; Alex Israel, Helfgot). Jetzt segnet auch das Volk den König, *wa-jewarachu* (וַיְבָרֲכוּ). In der Septuaginta ist es umgekehrt: Dort segnet er das Volk.
+- *Woran erinnert der achte Tag noch?* Auch die Weihe des Wohnzelts dauerte sieben Tage, und am achten segneten Mosche und Aharon das Volk (Lev 9,1.22–23; Alex Israel, Helfgot). Jetzt segnet auch das Volk den König, *wa-jewarachu* (וַיְבָרֲכוּ). In der Septuaginta ist es umgekehrt: Dort segnet er das Volk (εὐλόγησεν αὐτόν).
 - *Wohnten sie in Zelten?* Nein, in Häusern. „Zu ihren Zelten“, *le-oholehem* (לְאָהֳלֵיהֶם), ist eine alte Redensart aus der Zeit der Wanderung (Daʿat Mikra).
 - *„Fröhlich und guten Mutes“:* *Semechim we-towe lew* (שְׂמֵחִים וְטוֹבֵי לֵב). Vom ganzen Volk wird das in der Bibel nur hier und in der Parallele der Chronik gesagt (Daʿat Mikra). Der Talmud erklärt: Sie hatten den Glanz der göttlichen Gegenwart erlebt (Moed Katan 9a).
 - *Warum wird David genannt und nicht Schlomo?* Er hat dieses Fest nicht mehr erlebt, und doch steht sein Name am Anfang des Kapitels (V. 1) und am Ende (Daʿat Mikra, Einleitung). Die Chronik setzt Schlomos Namen dazu (2 Chr 7,10).

@@ -7,7 +7,7 @@
 **Für Fortgeschrittene**
 
 - **Noch Rede oder schon Bericht?** Die Form zeigt: Mosches Rede aus 35,30 läuft weiter, trotz der Kapitelgrenze. So Cassuto und Propp. Luzzatto hört keinen Befehl, sondern Zuversicht.
-- **Übersetzungen:** „Soll“, „sollen“ oder „mache“: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. „Machten“, als Bericht: Mendelssohn, Zunz-Bibel.
+- **Übersetzungen:** „Soll“ oder „mache“: Hirsch, Buber-Rosenzweig, Alter, die NJPS. „*Wird* machen“: Propp. „*Machte*“, als Bericht: Septuaginta (ἐποίησεν), Targum Onkelos, Peschitta. Propp hält das für ein Missverständnis und vermutet, dass deshalb hier ein neues Kapitel beginnt.
 - **Lange Form:** „In sie“ (ba-hemma, בָּהֵמָּה) statt *bahem*, wie in 30,4.
 
 Schlagworte: Zeitform · Übersetzungsfrage
@@ -22,7 +22,7 @@ Schlagworte: Zeitform · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Zweimal „Herz“:** Gott gab Weisheit „in sein Herz“ (be-libbo, בְּלִבּוֹ), und das Herz erhebt den Menschen. Zum Können gehört also der Wille. So Daʿat Mikra. Zwischen beiden Sätzen steht kein „und“. Es sind dieselben Menschen, zweimal beschrieben.
-- **Wozu gehört „heranzutreten“?** Zu „Mosche rief“: Er rief sie *herbei*. Oder zu „erhob“: Ihr Herz trieb sie, *sich an die Arbeit zu machen*. So versteht es Mendelssohn. **Davon hängt ab, ob der Infinitiv Mosches Ruf erklärt oder den Antrieb der Handwerker.**
+- **Wozu gehört „heranzutreten“?** Zu „Mosche rief“: Er rief sie *herbei*. Oder zu „erhob“: Ihr Herz trieb sie, *sich an die Arbeit zu machen*. So übersetzen Hirsch, Buber-Rosenzweig und Alter. **Davon hängt ab, ob der Infinitiv Mosches Ruf erklärt oder den Antrieb der Handwerker.**
 - **Ein Wort für den Altar:** Mit *karaw* tritt man in 40,32 auch an den Altar heran. HALOT stellt beide Stellen zusammen.
 
 Schlagworte: Leitwort · Seltene Formen · Satzbau
@@ -47,7 +47,7 @@ Schlagworte: Leitwort · Seltene Formen · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Einzahl und Mehrzahl:** „Jeder von *seiner* Arbeit, die *sie* machten“ (hemma, הֵמָּה). Das Hebräische springt vom Einzelnen zurück zur Gruppe. Mendelssohn und Goldschmidt gleichen an: „*er*“.
+- **Einzahl und Mehrzahl:** „Jeder von *seiner* Arbeit, die *sie* machten“ (hemma, הֵמָּה). Das Hebräische springt vom Einzelnen zurück zur Gruppe.
 
 ## Exodus 36,5
 
@@ -68,11 +68,18 @@ Schlagworte: Leitwort · Seltene Formen · Satzbau
 
 **Für Fortgeschrittene**
 
-- **Warum „Arbeit“, wenn sie nur spenden?** (melacha, מְלָאכָה) Raschbam zur Stelle nimmt das Wort genau: Sie spannen zu Hause, wie 35,25 sagt. Damit sollen sie aufhören. Alter versteht „Arbeit“ als das gebrachte *Material*. Auch HALOT gibt hier „Dinge“ an. **Davon hängt ab, ob der Ruf eine Tätigkeit verbietet oder das Bringen.**
+- **Warum „Arbeit“, wenn sie nur spenden?** (melacha, מְלָאכָה) Raschbam zur Stelle nimmt das Wort genau: Sie spannen zu Hause, wie 35,25 sagt. Damit sollen sie aufhören. Alter versteht „Arbeit“ als das gebrachte *Material*. Auch HALOT gibt hier „Dinge“ an, Buber-Rosenzweig sagen „Arbeitszeug“. **Davon hängt ab, ob der Ruf eine Tätigkeit verbietet oder das Bringen.**
 - **„Das Volk wurde zurückgehalten“** (wajikkale, וַיִּכָּלֵא): Nifal von כלא. Davon kommt *kele*, „Gefängnis“. Raschi: ein Ausdruck für „hindern“. In dieser Form steht das Verb nur noch in Genesis 8,2, dort wird der Regen der Flut angehalten. Die Masora stellt beide Verse zusammen (Vatikan, hebr. Hs. 14). Daʿat Mikra erwägt einen Anklang: Die Gaben strömten wie Wasser.
-- **Übersetzungen:** „Abgehalten“ oder „gehemmt“: Zunz-Bibel, Philippson, Buber-Rosenzweig. Von selbst, „hörte auf“ oder „hielt sich zurück“: Mendelssohn, Hirsch, Goldschmidt.
+- **Übersetzungen:** „Gehemmt“ oder „zurückgehalten“: Buber-Rosenzweig, Alter, Propp. Von selbst, „hielt sich zurück“ oder „hörte auf“: Hirsch, die NJPS.
 
-Schlagworte: Wortwahl · Übersetzungsfrage
+**Für Profis**
+
+- **Gehemmt oder fertig?**
+  - *Lesarten:* „Das Volk wurde *zurückgehalten*“ (*wajikkale*, ויכלא) hat der hebräische Text. Die Septuaginta sagt ebenso „es wurde gehindert“ (ἐκωλύθη). Beim Samaritaner steht ein kürzeres Wort (ויכל), „es kam *zum Ende*“.
+  - *Wie kam es dazu?* Zwischen beiden steht nur ein stummes Alef. Die Verben כלא, „hindern“, und כלה, „vollenden“, liegen auch im Sinn nah beieinander.
+  - *Urteil:* Propp schwankt. Er bleibt beim hebräischen Text. Die Lesart des Samaritaners findet er aber reicher: Mit „vollenden“, „Arbeit“ und „heilig“ klingt der Abschluss der Schöpfung in Genesis 2,2 und 2,3 an.
+
+Schlagworte: Wortwahl · Übersetzungsfrage · Textvarianten
 
 ## Exodus 36,7
 
@@ -84,7 +91,7 @@ Schlagworte: Wortwahl · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Genug für *sie*“?** (dajam, דַיָּם) *Daj* ist „das Genügende“, *-am* sieht aus wie „ihr“. Raschi versteht: genug *für die Handwerker*. Raschbam hält das *-am* für eine bloße Endung ohne „sie“, wie in *rekam*, „leer“. **Davon hängt ab, ob der Vers jemanden nennt, dem es genügt.**
-- **Übersetzungen:** „Ihnen“ oder „jenen“: Hirsch, Buber-Rosenzweig. Ohne Person: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt.
+- **Übersetzungen:** Genug für „sie“ oder „jene“: Hirsch, Buber-Rosenzweig, Propp. Ohne Person: Alter. Die NJPS bezieht den Satz auf die Spender: Ihre *Mühe* war mehr als genug.
 - **Infinitiv statt Erzählform:** Raschi vergleicht „und schwer machen“ in 8,11. Auch dort setzt ein Infinitiv die Erzählung fort. Der samaritanische Text hat ein gewöhnliches Verb: „und sie ließen übrig“.
 
 Schlagworte: Leitwort · Infinitiv · Übersetzungsfrage
@@ -97,9 +104,16 @@ Schlagworte: Leitwort · Infinitiv · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **Andere Reihenfolge:** Der Auftrag begann mit der Lade (25,10), der Bau beginnt mit der Wohnung. Raschbam zur Stelle: zuerst das Zelt, danach die Geräte.
+- **Andere Reihenfolge:** Der Auftrag begann mit der Lade (25,10), der Bau beginnt mit der Wohnung. Raschbam zur Stelle: zuerst das Zelt, danach die Geräte. Sarna sieht den Grund in der Praxis: Man baut erst das Haus und dann die Möbel. So argumentiert Bezalel schon im Talmud (Berachot 55a).
 
-Schlagworte: Stiftszelt
+**Für Profis**
+
+- **Warum ist die Septuaginta hier so anders?**
+  - *Lesarten:* Ab diesem Vers erzählt sie den Bau in anderer Reihenfolge und viel kürzer. Zuerst kommen die Kleider der Priester (hier Kapitel 39), dann Teppiche, Vorhänge und Hof, erst danach Lade, Tisch und Leuchter. Die Bretter und der Räucheraltar fehlen im Bericht ganz. Der Samaritaner geht mit dem hebräischen Text.
+  - *Wie kam es dazu?* Mit einzelnen Schreibfehlern lässt sich das nach Propp nicht erklären. Zwei Wege werden genannt: Der Übersetzer kürzte und stellte mit Absicht um (so D. W. Gooding und A. Aejmelaeus). Oder ab Kapitel 35 schrieb ein anderer (so J. W. Wevers, alle bei Propp).
+  - *Urteil:* Propp hält den Verfasser der griechischen Kapitel 35 bis 40 für einen anderen als den der Kapitel davor. Er habe gar keinen hebräischen Text übersetzt, sondern die griechischen Kapitel 25 bis 31 zusammengefasst. Propp nennt das selbst nur seinen Eindruck. **Es geht darum, ob die kurze Fassung ein eigener alter Text ist oder eine Zusammenfassung.**
+
+Schlagworte: Stiftszelt · Textvarianten
 
 ## Exodus 36,9
 
@@ -116,7 +130,7 @@ Schlagworte: Stiftszelt
 
 **Für Fortgeschrittene**
 
-- **Eine Lücke:** Von hier bis Vers 34 fehlt in der Septuaginta alles.
+- **Eine Lücke:** Von hier bis Vers 34 fehlt in der Septuaginta alles. Warum, ist umstritten (siehe zu Vers 8).
 
 ## Exodus 36,11
 
@@ -134,6 +148,15 @@ Schlagworte: Stiftszelt
 
 - **Das Objekt steht vorn:** „*Fünfzig Schlaufen* machte er … und *fünfzig Schlaufen* machte er.“ So rückt die gleiche Zahl auf beiden Seiten nach vorn. Darum steht *asa* (עָשָׂה) und nicht die Erzählform *wajaas*, die immer am Satzanfang steht.
 
+**Für Profis**
+
+- **Ein Sprung von Zeile zu Zeile**
+  - *Lesarten:* In der lateinischen Vulgata fehlt der Anfang des Verses, bis „am zweiten Gefüge“. Im hebräischen Text und beim Samaritaner steht er.
+  - *Wie kam es dazu?* Vers 11 endet mit „am zweiten Gefüge“ (במחברת השנית), und dieselben Worte stehen mitten in Vers 12. Das Auge sprang vom ersten zum zweiten. Was dazwischen stand, fiel weg.
+  - *Urteil:* Propp erklärt die Lücke so und folgt dem hebräischen Text. Hier ist also einmal der längere Text der bessere.
+
+Schlagworte: Textvarianten
+
 ## Exodus 36,13
 
 **Für Anfänger**
@@ -145,6 +168,10 @@ Schlagworte: Stiftszelt
 **Für Anfänger**
 
 - **„Elf Bahnen machte er *sie*“** (asa otam, עָשָׂה אֹתָם): „Sie“ ist überzählig, denn die Bahnen sind schon genannt. Die Endung ist männlich, *jeri'ot* aber weiblich. Beides war schon in 26,7 so. „Elf“ (aschte esre, עַשְׁתֵּי עֶשְׂרֵה) ist dort erklärt.
+
+**Für Fortgeschrittene**
+
+- **Übersetzungen:** „Zu einem Zelt“ (le-ohel, לְאֹהֶל): Hirsch, Buber-Rosenzweig, Alter, die NJPS. „Um über der Wohnung zu *zelten*“: Propp. Er versteht das Wort mit der Peschitta als Verb.
 
 ## Exodus 36,15
 
@@ -191,7 +218,7 @@ Schlagworte: Vokale
 **Für Fortgeschrittene**
 
 - **Was ist „stehend“?** (omdim, עֹמְדִים) Grammatisch passt das Wort zu „Brettern“ und zu „Hölzern“.
-- **Übersetzungen:** Die *Bretter* stehen aufrecht: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt. „Von *stehenden* Schittimhölzern“: Hirsch.
+- **Übersetzungen:** Die *Bretter* stehen aufrecht: Alter, die NJPS. Das *Holz* steht: Hirsch („von *stehenden* Schittimhölzern“), Propp. Buber-Rosenzweig sagen „standfest“.
 
 ## Exodus 36,21
 
@@ -211,7 +238,7 @@ Schlagworte: Vokale
 
 **Für Fortgeschrittene**
 
-- **„Wie Sprossen“** (meschullawot, מְשֻׁלָּבֹת): Der Streit um das Wort steht in 26,17. Die Zunz-Bibel übersetzt hier anders als dort. „Eingepasst“ wird zu „sprossenförmig“.
+- **„Wie Sprossen“** (meschullawot, מְשֻׁלָּבֹת): Der Streit um das Wort steht in 26,17. Buber-Rosenzweig bilden dafür ein eigenes Wort: „versproßt“.
 
 ## Exodus 36,23
 
@@ -263,15 +290,23 @@ Schlagworte: Zahlen
 
 **Für Fortgeschrittene**
 
-- **Zukunft mitten im Bericht** (we-haju, וְהָיוּ; jihju, יִהְיוּ): Beides heißt wörtlich „sie werden sein“. Propp erklärt: Hier blieb der Wortlaut des Befehls stehen. Die Masora hält zu *jihju* fest, dass man *haju*, „sie waren“, erwartet (Vatikan, hebr. Hs. 14). Hirsch bildet es nach: „sie *sollten* … ausgehen“.
+- **Zukunft mitten im Bericht** (we-haju, וְהָיוּ; jihju, יִהְיוּ): Beides heißt wörtlich „sie werden sein“. Propp erklärt: Hier blieb der Wortlaut des Befehls stehen. Die Masora hält zu *jihju* fest, dass man *haju*, „sie waren“, erwartet (Vatikan, hebr. Hs. 14).
+- **Übersetzungen:** Als Bericht, „sie waren“: Alter, die NJPS. „Sie *sollten*“: Hirsch. Als Zukunft mitten in der Erzählung, „sie *werden* sein“: Propp. Er will den Bruch hörbar lassen.
 
-Schlagworte: Zeitform
+**Für Profis**
+
+- **„Sie werden sein“ oder „sie waren“?**
+  - *Lesarten:* Der hebräische Text hat zweimal die Zukunft (והיו, dann יהיו). Der Samaritaner und viele hebräische Handschriften haben beim zweiten Mal „sie waren“ (היו). Die Peschitta lässt das zweite Verb weg.
+  - *Wie kam es dazu?* Propp denkt an ein Versehen: Wer den Befehl aus 26,24 in den Bericht übertrug, vergaß hier, die Verben zu ändern. Dazu kommt die Schrift. Das Wort davor (יחדו) endet auf Waw, und Waw und Jod sahen einmal fast gleich aus. So konnte ein Jod leicht dazukommen oder wegfallen.
+  - *Urteil:* Propp behält die schwierige Form. „Sie waren“ ist für ihn eine Verbesserung, die ein Schreiber leicht vornahm.
+
+Schlagworte: Zeitform · Textvarianten
 
 ## Exodus 36,30
 
 **Für Anfänger**
 
-- **„Zwei Sockel, zwei Sockel“** (schne adanim schne adanim, שְׁנֵי אֲדָנִים שְׁנֵי אֲדָנִים): Die Verdopplung heißt „*je* zwei“, wie „Mann für Mann“ in Vers 4. In 26,25 stand stattdessen der ganze Satz zweimal: „zwei Sockel unter dem einen Brett“. Fünf Übersetzungen sagen „je“ oder „immer zwei“, Buber-Rosenzweig wiederholen wörtlich.
+- **„Zwei Sockel, zwei Sockel“** (schne adanim schne adanim, שְׁנֵי אֲדָנִים שְׁנֵי אֲדָנִים): Die Verdopplung heißt „*je* zwei“, wie „Mann für Mann“ in Vers 4. In 26,25 stand stattdessen der ganze Satz zweimal: „zwei Sockel unter dem einen Brett“. Hirsch sagt „*je* zwei“, Buber-Rosenzweig und Propp wiederholen wörtlich.
 
 ## Exodus 36,31
 
@@ -297,7 +332,8 @@ Schlagworte: Zeitform
 
 **Für Fortgeschrittene**
 
-- **Kal statt Hifil:** In 26,28 stand das Partizip *mawriach*. Der Klang mit „Riegel“ (beriach, בְּרִיחַ) bleibt. Ob der Riegel *im* Holz läuft, ist wie dort offen. „Mitten durch die Bretter“: Zunz-Bibel, Goldschmidt. „*An* der Mitte“: Philippson.
+- **Kal statt Hifil:** In 26,28 stand das Partizip *mawriach*. Der Klang mit „Riegel“ (beriach, בְּרִיחַ) bleibt. Ob der Riegel *im* Holz läuft, ist wie dort offen.
+- **Übersetzungen:** Mitten *durch* die Bretter: Alter. *Innerhalb* der Bretter: Hirsch. Auf halber *Höhe* der Bretter: die NJPS. „Mitten *unter* den Brettern“: Propp.
 
 Schlagworte: Klang
 
@@ -332,7 +368,7 @@ Schlagworte: Klang
 
 **Für Fortgeschrittene**
 
-- **Kruwim auch am Eingang?** Die Septuaginta sagt hier „Webarbeit, Kruwim“. Sie gleicht an den inneren Vorhang in Vers 35 an.
+- **Kruwim auch am Eingang?** Die Septuaginta sagt hier „Webarbeit, Kruwim“ (ἔργον ὑφάντου Χερουβίμ). Sie gleicht an den inneren Vorhang in Vers 35 an.
 
 ## Exodus 36,38
 

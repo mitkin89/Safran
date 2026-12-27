@@ -41,7 +41,7 @@ David war zuletzt im Wald von Cheret in Jehuda (22,5; Daʿat Mikra). Die Nachric
 **3 Davids Männer sagen zu ihm: „Sieh, wir haben schon hier in Jehuda Angst. Und da sollen wir nach Keïla gehen, gegen die Schlachtreihen der Philister?“**
 Sie widersprechen offen, obwohl Gott geantwortet hat.
 - *Wovor haben sie Angst?* In Jehuda fürchten sie Schauls Soldaten (Daʿat Mikra). Jemand könnte sie verraten. Ziehen sie nach Keïla, wird es doppelt gefährlich: Dort stehen geübte Krieger. Und selbst ein Sieg spricht sich bis zum König herum (Olam ha-Tanach).
-- *Übertreiben sie?* David hatte von „diesen Philistern“ gesprochen. Sie machen daraus *maarchot pelischtim* (מַעַרְכוֹת פְּלִשְׁתִּים), geordnete Schlachtreihen. Olam ha-Tanach sieht darin Absicht: Sie wollen David umstimmen. In der Septuaginta sagen sie etwas anderes. Dort gehen sie „zur Beute der Philister“.
+- *Übertreiben sie?* David hatte von „diesen Philistern“ gesprochen. Sie machen daraus *maarchot pelischtim* (מַעַרְכוֹת פְּלִשְׁתִּים), geordnete Schlachtreihen. Olam ha-Tanach sieht darin Absicht: Sie wollen David umstimmen. In der Septuaginta sagen sie etwas anderes. Dort gehen sie „zur Beute der Philister“ (εἰς τὰ σκῦλα τῶν ἀλλοφύλων).
 - *Gehörte Keïla nicht zu Jehuda?* Doch, nach Jos 15,44. Als Grenzstadt kam sie den Männern aber viel gefährlicher vor als das Innere des Stammesgebiets. Einige Forscher vermuten, sie sei damals selbständig gewesen (beides bei Alter).
 - *Was waren das für Männer?* Leute in Not, verschuldet und verbittert (22,2). Es lag ihnen nicht viel daran, für andere ihr Leben zu wagen (Bazak).
 - *Eine Schlussform:* „Und da sollen wir gar …“, *we-af ki* (וְאַף כִּי), schließt vom Leichteren auf das Schwerere. Es ist eine der Stellen, an denen die Bibel selbst so folgert. Später wurde daraus eine Grundregel der Rabbinen, *kal wa-chomer* (Daʿat Mikra).
@@ -60,7 +60,7 @@ Leibtag hebt hervor, was David hier wagt. Er schützt sein Volk, während dessen
   - Es sollte das Korn wegtragen: Das hält Daʿat Mikra bei einem Teil der Tiere für möglich.
   - Es war selbst geraubt: So eine andere Möglichkeit in Olam ha-Tanach. Dann stammte es aus Dörfern der Umgebung.
   - David holte es erst später: So Radak (bei Bazak). Er jagte den Fliehenden bis in ihr Land nach und nahm dort ihre Herden.
-- *Warum kommt das Vieh vor dem Sieg?* David griff zuerst die Hirten an und dann die Soldaten (Daʿat Mikra). In einer Fassung der Septuaginta ist die Reihenfolge glatter: erst die Niederlage, dann das Vieh, dann die Rettung (Olam ha-Tanach). Die Septuaginta erwähnt außerdem, dass die Philister vor David flohen.
+- *Warum kommt das Vieh vor dem Sieg?* David griff zuerst die Hirten an und dann die Soldaten (Daʿat Mikra). In einer Fassung der Septuaginta ist die Reihenfolge glatter: erst die Niederlage, dann das Vieh, dann die Rettung (Olam ha-Tanach). Die Septuaginta erwähnt außerdem, dass die Philister vor David flohen (ἔφυγον).
 - *Wovon lebten Davids Leute?* Wahrscheinlich auch von solcher Beute. Mit dem Vieh konnte er seine Männer und ihre Familien ernähren (Daʿat Mikra).
 - *War das Davids einziger Kampf für Israel auf der Flucht?* Wohl nicht, meint Daʿat Mikra. Awigajil sagt bald darauf von ihm, er führe „die Kriege des Ewigen“, *milchamot* (מִלְחֲמוֹת, 25,28). Auch in Kap. 27 und 30 kämpft er gegen Feinde Israels.
 
@@ -68,7 +68,7 @@ Leibtag hebt hervor, was David hier wagt. Er schützt sein Volk, während dessen
 Der Erzähler unterbricht sich. Er erklärt, wie der Efod, das Gewand des Priesters für die Gottesbefragung, zu David kam.
 - *Floh Ewjatar nicht schon früher zu David?* Doch, gleich nach dem Mord in Nov (22,20–23). Damals war David noch nicht in Keïla.
   - Der Satz ist verkürzt: So Daʿat Mikra. Gemeint sei: Ewjatar floh zu David, und als er mit ihm nach Keïla zog, kam der Efod mit.
-  - So steht es in der Septuaginta: Als Ewjatar zu David floh, „zog er mit David nach Keïla hinab und hatte einen Efod in der Hand“. Dort gibt es die Schwierigkeit nicht.
+  - So steht es in der Septuaginta: Als Ewjatar zu David floh, „zog er mit David nach Keïla hinab und hatte einen Efod in der Hand“ (ἔχων εφουδ ἐν τῇ χειρὶ αὐτοῦ). Dort gibt es die Schwierigkeit nicht.
   - Es war das Gebiet von Keïla: So die Mezudot (bei Bazak). Ewjatar traf David in der Umgebung der Stadt.
 - *Warum erfahren wir es erst hier?* David hat ja schon zweimal gefragt.
   - Es soll Nov und Keïla verbinden (Olam ha-Tanach). In Nov ließ Schaul die Priester töten, in Keïla rettet ihr Efod den David.
@@ -86,7 +86,7 @@ Schaul hört nicht, dass eine Stadt gerettet wurde. Er hört nur, dass David in 
   - Gott hat ihn zum Fremden gemacht, also verstoßen und preisgegeben (Daʿat Mikra, ähnlich Raschi).
   - Gott hat bewirkt, dass ich ihn erkenne und finde (Daʿat Mikra als zweite Deutung, Olam ha-Tanach).
   - Gott hat ihm die Einsicht genommen: So Ralbag. Wäre David klug gewesen, dann wäre er nicht in eine Stadt mit Mauern gegangen.
-  - In der Septuaginta steht einfach: Gott hat ihn in meine Hände „verkauft“. Targum und Peschitta sagen „übergeben“.
+  - In der Septuaginta steht einfach: Gott hat ihn in meine Hände „verkauft“ (πέπρακεν). Targum und Peschitta sagen „übergeben“.
 - *Was ist an den Toren so schlimm?* *Delatajim u-wariach* (דְּלָתַיִם וּבְרִיחַ) sind zwei Torflügel und ein Balken, der sie von innen sperrt. Das schützt gegen Feinde. Bei einer Belagerung kommt aber auch niemand hinaus (Daʿat Mikra). Vielleicht fürchtete Schaul zugleich, David könne Keïla zu seiner Hauptstadt machen (Daʿat Mikra).
 - *Wollte David in Keïla bleiben?* Olam ha-Tanach nimmt es an. Er war die Verstecke in den Höhlen leid, und eine feste Stadt hätte der Mittelpunkt seiner Macht werden können. Außerdem gewann er die Menschen der Gegend für sich, wenn er sie vor den Philistern schützte. Die Antwort in V. 12 machte diesen Plan zunichte.
 
@@ -97,7 +97,7 @@ Das ganze Volk zieht aus, und der Gegner sind etwa sechshundert Israeliten (V. 1
 
 **9 David erfährt, dass Schaul Böses gegen ihn plant. Da sagt er zu dem Priester Ewjatar: „Bring den Efod her!“**
 - *Woher weiß er es?* David hatte wohl eigene Kundschafter. Vielleicht hatte Schaul sein Heer heimlich gesammelt, und David durchschaute, gegen wen es ging. *Alaw* (עָלָיו), „gegen ihn“, steht betont voran: gegen David und nicht gegen die Philister, die Keïla geplündert hatten (Daʿat Mikra).
-- *Was für ein Wort ist „planen“?* *Macharisch* (מַחֲרִישׁ) ist hier wohl mit „pflügen“ verwandt. So heißt es in den Sprüchen: „Schmiede nichts Böses gegen deinen Nächsten“, *al tacharosch* (אַל־תַּחֲרֹשׁ, Spr 3,29; Daʿat Mikra). Das Wort kann aber auch „schweigen“ bedeuten. Daran dachte der griechische Übersetzer. Bei ihm „verschweigt Schaul das Böse nicht“.
+- *Was für ein Wort ist „planen“?* *Macharisch* (מַחֲרִישׁ) ist hier wohl mit „pflügen“ verwandt. So heißt es in den Sprüchen: „Schmiede nichts Böses gegen deinen Nächsten“, *al tacharosch* (אַל־תַּחֲרֹשׁ, Spr 3,29; Daʿat Mikra). Das Wort kann aber auch „schweigen“ bedeuten. Daran dachte der griechische Übersetzer. Bei ihm „verschweigt Schaul das Böse nicht“ (οὐ παρασιωπᾷ).
 - *Warum wird Ewjatar hier „der Priester“ genannt?* Weil er mit dem Efod fragt wie ein Hohepriester (Num 27,21; Daʿat Mikra).
 
 **10 David sagt: „Ewiger, Gott Israels! Dein Knecht hat gehört, dass Schaul nach Keïla kommen will, um die Stadt meinetwegen zu vernichten.“**
@@ -121,7 +121,7 @@ David stellt zwei Fragen und bekommt zunächst nur eine Antwort, und zwar auf di
 - *Wer sind die „Herren von Keïla“?* *Baale Keïla* (בַעֲלֵי קְעִילָה) sind die Ältesten und Führer, die für die Stadt entscheiden. Ähnlich heißt es bei Jericho (Jos 24,11) und Sichem (Ri 9,2; Daʿat Mikra).
 - *Welches Wort verbindet David und Schaul?* Schaul freute sich, dass David „eingeschlossen“ sei, *nisgar* (נִסְגַּר, V. 7). David fragt mit demselben Wortstamm, ob man ihn „ausliefern“ werde, *ha-jasgiruni* (הֲיַסְגִּרֻנִי; Daʿat Mikra). Auch die Tora gebraucht dieses Verb. Sie verbietet, einen geflohenen Sklaven seinem Herrn auszuliefern, *lo tasgir* (לֹא־תַסְגִּיר, Dtn 23,16).
 - *Was steht in den alten Texten?* Die Doppelfrage hat auch sie beschäftigt.
-  - In der Septuaginta fehlt eine der beiden Antworten. David fragt, ob „eingeschlossen“ wird und ob Schaul kommt. Gott sagt nur: „Es wird eingeschlossen werden.“
+  - In der Septuaginta fehlt eine der beiden Antworten. David fragt, ob „eingeschlossen“ wird und ob Schaul kommt. Gott sagt nur: „Es wird eingeschlossen werden (ἀποκλεισθήσεται).“
   - In einer Rolle aus Qumran (4Q52) sind vom Ende der zweiten Antwort noch Reste zu lesen: „Der Ewige sagte: Sie werden ausliefern.“ Sie kannte die zweite Runde also.
   - In der Peschitta sagt Gott noch mehr: „Sie liefern dich aus. Auf, geh hinaus aus der Stadt!“
 
@@ -153,7 +153,7 @@ Hier steht die Antwort auf Schauls Jubel in V. 7. „Gott hat ihn mir in die Han
   - Ein Versteck: So eine weitere Deutung bei Daʿat Mikra, gestützt auf das Arabische.
   - Ein bewaldeter Berg: Das führt Olam ha-Tanach als Meinung anderer an. Sie vergleichen ein ähnliches Wort im Akkadischen, der Sprache Babyloniens.
   - Die Lage: Viele denken an Chirbet Chorisa, etwa drei Kilometer südlich von Tel Sif. Passende Funde fehlen aber bisher (Olam ha-Tanach, ähnlich Daʿat Mikra).
-  - In der Septuaginta wird daraus ein „neues“ Sif. Der Übersetzer las wohl *chadascha* (חֲדָשָׁה), „neu“, statt *chorscha* (חֹרְשָׁה). Die Buchstaben D und R sehen sich im Hebräischen sehr ähnlich.
+  - In der Septuaginta wird daraus ein „neues“ Sif (ἐν τῇ καινῇ Ζιφ). Der Übersetzer las wohl *chadascha* (חֲדָשָׁה), „neu“, statt *chorscha* (חֹרְשָׁה). Die Buchstaben D und R sehen sich im Hebräischen sehr ähnlich.
 - *Schaul ist ausgezogen, aber in V. 19 sitzt er zu Hause in Giwa. Wie passt das?*
   - Der Besuch Jonatans ist vorgezogen: So Radak, den Bazak ausführt. Zuerst verrieten die Sifiter David, dann zog Schaul aus, dann kam Jonatan. Der Zeit nach gehören V. 15–18 mitten in V. 25.
   - Warum erzählt das Buch es anders? Bazak nennt zwei Gründe. So wird die Jagd nicht unterbrochen. Und es entsteht der Eindruck, dass Jonatan mit dem Vater ausgezogen war. So tritt deutlicher hervor, dass er auf Schauls Seite blieb.
@@ -210,7 +210,7 @@ Eben hat Schauls Sohn zu David gehalten. Nun verraten ihn Männer aus Davids eig
 
 **20 „Und nun, wenn du herabkommen willst, König, dann komm herab! Unsere Sache ist es, ihn dem König auszuliefern.“**
 - *Warum sagen sie zweimal „König“?* *Ha-melech* (הַמֶּלֶךְ) soll zeigen, auf wessen Seite sie stehen (Daʿat Mikra). Bazak hört auch die Furcht heraus. Niemand soll sie für Verräter halten.
-- *Was bieten sie an?* „Ausliefern“, *hasgiro* (הַסְגִּירוֹ), also genau das, was Gott von Keïla vorausgesagt hatte (V. 12). Zumindest wollen sie dem Heer den Weg zeigen (Daʿat Mikra). In der Septuaginta sind sie schon weiter: „Sie haben ihn eingeschlossen in die Hände des Königs.“
+- *Was bieten sie an?* „Ausliefern“, *hasgiro* (הַסְגִּירוֹ), also genau das, was Gott von Keïla vorausgesagt hatte (V. 12). Zumindest wollen sie dem Heer den Weg zeigen (Daʿat Mikra). In der Septuaginta sind sie schon weiter: „Sie haben ihn eingeschlossen (κεκλείκασιν) in die Hände des Königs.“
 - *Sif liegt im Gebirge. Warum „herabkommen“?* *Laredet* (לָרֶדֶת) sagt man auch, wenn jemand nach Süden geht. Oder es meint wie in V. 4 das Ausrücken zum Kampf (Daʿat Mikra).
 
 **21 Schaul sagt: „Seid gesegnet vom Ewigen, dass ihr Mitleid mit mir habt!“**
@@ -231,7 +231,7 @@ Schaul redet wie jemand, der oft genug zu spät gekommen ist.
   - Schauls eigenes Herz: So eine Deutung Ralbags. Er meint: „Mein Gefühl sagt mir, dass er listig ist.“
 - *Ist „listig“ ein Lob oder ein Tadel?* *Arom jaarim* (עָרוֹם יַעְרִם) kann „schlau“ und „umsichtig“ heißen. In den Sprüchen ist es oft ein Lob (Spr 14,8). Heute hier, morgen dort: So blieb David am Leben (Daʿat Mikra).
 - *Warum zweimal dasselbe Wort?* In *arom jaarim* (עָרוֹם יַעְרִם) steht die Wurzel für „listig“ in zwei verschiedenen Verbformen nebeneinander. Vielleicht ist *jaarim* aber gar keine andere Form, sondern nur eine alte Aussprache (beides bei Daʿat Mikra).
-- *Was steht in der Septuaginta?* Ein eiliger Schaul. Statt „wer ihn dort gesehen hat“ heißt es, sein Fuß sei „in Eile dort“. „Wer sah ihn“, *mi raahu* (מִי רָאָהוּ), und „eilig“, *mehera* (מְהֵרָה), klingen im Hebräischen ähnlich.
+- *Was steht in der Septuaginta?* Ein eiliger Schaul. Statt „wer ihn dort gesehen hat“ heißt es, sein Fuß sei „in Eile dort“ (ἐν τάχει ἐκεῖ). „Wer sah ihn“, *mi raahu* (מִי רָאָהוּ), und „eilig“, *mehera* (מְהֵרָה), klingen im Hebräischen ähnlich.
 
 **23 „Seht euch alle Verstecke an, in denen er sich verbirgt, und kommt mit sicherer Nachricht zu mir zurück. Dann gehe ich mit euch. Und wenn er im Land ist, werde ich ihn suchen unter allen Tausendschaften Jehudas.“**
 - *Warum sagt er alles doppelt?* „Findet heraus und seht“, *u-deu u-reu* (וּדְעוּ וּרְאוּ), hieß es in V. 22. Hier steht es umgekehrt: *u-reu u-deu* (וּרְאוּ וּדְעוּ). Das Umdrehen ist eine beliebte Form der Bibel (Daʿat Mikra). Olam ha-Tanach spürt darin Schauls Unsicherheit. Er kann kaum glauben, dass ihm jemand hilft.
@@ -239,7 +239,7 @@ Schaul redet wie jemand, der oft genug zu spät gekommen ist.
   - „Mit sicherer Nachricht“: So die meisten Ausleger (Daʿat Mikra, Alter).
   - „Nach Nachon“: Das schlägt Bazak nach E. Samet als Möglichkeit vor. Dann wäre es ein Treffpunkt. Es würde erklären, warum Schaul in V. 24 schon unterwegs ist. In 26,4 kommt der Ausdruck noch einmal vor.
 - *Wer sind die „Tausendschaften Jehudas“?* *Alfe Jehuda* (אַלְפֵי יְהוּדָה) sind die Sippen des Stammes (10,19). Schaul rechnet damit, dass sie David decken (Daʿat Mikra mit Radak, Bazak). Radak versteht es noch schärfer (bei Daʿat Mikra): Schaul will die Führer zwingen, jeden in seiner Sippe suchen zu lassen.
-- *Was steht in der Septuaginta?* Dort ist der Auftrag viel kürzer: „Seht und findet es heraus, dann gehen wir mit euch.“ Von den Verstecken und der sicheren Nachricht ist nicht die Rede. In 4Q52 aus Qumran ist ein Rest des Wortes „Verstecke“ erhalten, *ha-machawoim* (הַמַּחֲבֹאִים). Diese Rolle hatte also wohl den längeren Text.
+- *Was steht in der Septuaginta?* Dort ist der Auftrag viel kürzer: „Seht und findet es heraus (ἴδετε καὶ γνῶτε), dann gehen wir mit euch.“ Von den Verstecken und der sicheren Nachricht ist nicht die Rede. In 4Q52 aus Qumran ist ein Rest des Wortes „Verstecke“ erhalten, *ha-machawoim* (הַמַּחֲבֹאִים). Diese Rolle hatte also wohl den längeren Text.
 - *Was heißt „wenn er im Land ist“?* *Ba-arez* (בָאָרֶץ) meint wohl das Land Jehuda. Oder Schaul rechnet damit, dass David ins Ausland geflohen ist (beides Daʿat Mikra).
 - *Wofür setzt Schaul seine Kraft ein?* Hier ist er wach, genau und entschlossen. Gegen die Philister in Keïla hatte er nichts unternommen. Er kann also noch handeln, sagt Bazak. Es treibt ihn nur noch die Angst vor David.
 
@@ -247,13 +247,13 @@ Schaul redet wie jemand, der oft genug zu spät gekommen ist.
 Während die Sifiter noch suchen, ist David schon nicht mehr dort, wo sie ihn vermuten.
 - *Haben sie Schaul noch Bericht erstattet?* Der Text sagt es nicht. Radak ergänzt es aus V. 25 (bei Daʿat Mikra). Oder Schaul war so ungeduldig, dass er gleich mitging (Daʿat Mikra).
 - *Wo liegt Maon?* Auf Tel Maon, etwa zwölf Kilometer südlich von Hebron und sieben südlich von Sif. Bald darauf begegnet uns dort Nawal (25,2; Daʿat Mikra).
-- *Was ist die „Ebene“?* *Ba-arawa* (בָּעֲרָבָה) ist der Name der langen, trockenen Senke am Jordan und am Toten Meer. Weil sie so groß ist, nennt der Vers die Stelle genauer (Daʿat Mikra). In der Septuaginta steht „gegen Abend“, denn *erew* (עֶרֶב), „Abend“, hat fast dieselben Buchstaben.
+- *Was ist die „Ebene“?* *Ba-arawa* (בָּעֲרָבָה) ist der Name der langen, trockenen Senke am Jordan und am Toten Meer. Weil sie so groß ist, nennt der Vers die Stelle genauer (Daʿat Mikra). In der Septuaginta steht „gegen Abend“ (καθ’ ἑσπέραν), denn *erew* (עֶרֶב), „Abend“, hat fast dieselben Buchstaben.
 
 **25 Schaul und seine Männer kommen, um ihn zu suchen. Man meldet es David. Er steigt zum Felsen hinab und bleibt in der Wüste Maon. Schaul hört davon und jagt David in die Wüste Maon nach.**
 Beide Seiten haben ihre Späher. Kaum weicht David aus, erfährt es Schaul (Olam ha-Tanach).
 - *Wer warnt David?* Leute aus Jehuda, die zu ihm hielten, oder seine eigenen Kundschafter (26,4; Daʿat Mikra). Nicht der ganze Stamm war also gegen ihn.
 - *Hinab zum Felsen oder vom Felsen herab?* *Wa-jered ha-sela* (וַיֵּרֶד הַסֶּלַע) lässt beides zu.
-  - Zum Felsen: David suchte an einer steilen Wand Schutz (Daʿat Mikra). Die Septuaginta sagt es deutlich: Er stieg „in den Felsen hinab, der in der Wüste Maon ist“.
+  - Zum Felsen: David suchte an einer steilen Wand Schutz (Daʿat Mikra). Die Septuaginta sagt es deutlich: Er stieg „in den Felsen (εἰς τὴν πέτραν) hinab, der in der Wüste Maon ist“.
   - Vom Felsen herab: So eine andere Deutung bei Daʿat Mikra. Dann verließ David den Felsen und blieb in der Wüste ringsum.
 
 **26 Schaul geht auf der einen Seite des Berges, David mit seinen Männern auf der anderen. David eilt, um Schaul zu entkommen. Schaul und seine Männer kreisen David und seine Männer schon ein, um sie zu ergreifen.**

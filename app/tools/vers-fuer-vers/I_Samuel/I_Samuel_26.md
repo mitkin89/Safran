@@ -29,7 +29,7 @@ Wieder verraten die Leute aus Sif, wo David steckt, und wieder zieht Schaul mit 
 **1 Die Leute aus Sif kommen zu Schaul nach Giwa und sagen: „David versteckt sich doch auf dem Hügel Chachila, gegenüber der Einöde.“**
 Sie haben ihn schon einmal verraten (23,19). Wann sie diesmal kommen, sagt der Text nicht.
 - *Was ist anders als beim ersten Mal?* Damals boten sie an, David auszuliefern, und Schaul bedankte sich und trug ihnen auf, ihn genauer auszuspähen. Hier melden sie nur, wo er ist (Olam ha-Tanach, Daʿat Mikra). So kurz kann der Vers sein, weil die Geschichte diesmal umgekehrt verläuft: Nicht Schaul entdeckt David, sondern David entdeckt Schaul (Alter).
-- *Warum fehlt „bei uns“?* In 23,19 sagten sie: „David versteckt sich bei uns“, *immanu* (עִמָּנוּ). Hier fehlt das Wort. Vielleicht hielt sich David nach dem ersten Verrat von ihnen fern. Oder er war inzwischen so stark geworden, dass er sie nicht mehr brauchte (beides bei Daʿat Mikra). Die Septuaginta hat „bei uns“ auch hier.
+- *Warum fehlt „bei uns“?* In 23,19 sagten sie: „David versteckt sich bei uns“, *immanu* (עִמָּנוּ). Hier fehlt das Wort. Vielleicht hielt sich David nach dem ersten Verrat von ihnen fern. Oder er war inzwischen so stark geworden, dass er sie nicht mehr brauchte (beides bei Daʿat Mikra). Die Septuaginta hat „bei uns“ (μεθ’ ἡμῶν) auch hier.
 - *Warum halten sie weiter zu Schaul?* Durch seine Heirat mit Awigajil und Achinoam hatte David in der Gegend Verwandte und Einfluss gewonnen (25,42–43). Die Leute aus Sif wollten ihn trotzdem nicht als Herrn und blieben dem König treu (Daʿat Mikra).
 - *Wo liegt der Ort?* Bei Sif, südöstlich von Hebron, am Rand der Einöde. „Gegenüber“, *al pene* (עַל פְּנֵי), meint hier wohl die Ostseite. In 23,19 hieß es „südlich“. Chachila ist demnach vielleicht nicht ein einzelner Hügel, sondern ein ganzes Hügelgebiet (Daʿat Mikra). Den Ort selbst kennt man nicht (siehe zu 23,19).
 
@@ -42,7 +42,7 @@ Sie haben ihn schon einmal verraten (23,19). Wann sie diesmal kommen, sagt der T
 Das Lager steht dort, wo eben noch Davids Versteck war. David ist schon weitergezogen (Daʿat Mikra).
 - *David hat Schaul doch „gesehen“. Wozu noch Kundschafter?* *Wa-jar* (וַיַּרְא) heißt hier „er merkte“. Seine Wachposten hatten ein Heer entdeckt, aber nicht erkannt, ob der König selbst dabei ist. Das sollten die Kundschafter klären (Daʿat Mikra).
 - *Woran erinnert „sicher“?* An Schauls Auftrag an die Leute aus Sif: Kommt mit sicherer Nachricht zurück, *el nachon* (אֶל־נָכוֹן, 23,23). Diese Nachricht hat jetzt David. Früher wurde er ausgespäht, nun späht er selbst (Alter, ähnlich Daʿat Mikra).
-- *Was genau erfährt er?* Nicht nur, dass Schaul gekommen ist, sondern vielleicht auch die genaue Stelle seines Lagers (Daʿat Mikra). In der Septuaginta steht etwas anderes: Schaul sei „gerüstet aus Keïla“ gekommen.
+- *Was genau erfährt er?* Nicht nur, dass Schaul gekommen ist, sondern vielleicht auch die genaue Stelle seines Lagers (Daʿat Mikra). In der Septuaginta steht etwas anderes: Schaul sei „gerüstet aus Keïla“ (ἕτοιμος ἐκ Κεϊλα) gekommen.
 
 **5 David macht sich auf und kommt zu dem Ort, an dem Schaul lagert. Er sieht die Stelle, wo Schaul und sein Feldherr Awner, der Sohn Ners, liegen. Schaul liegt in der Mitte des Lagers, und das Heer lagert rings um ihn.**
 David schickt niemanden vor. Er geht selbst dorthin, wo es gefährlich ist (Daʿat Mikra).
@@ -50,7 +50,7 @@ David schickt niemanden vor. Er geht selbst dorthin, wo es gefährlich ist (Daʿ
 - *Was ist der „maagal“?* *Ba-maagal* (בַּמַּעְגָּל) hängt mit „rund“ zusammen.
   - Das runde Lager: So Ralbag. Wer im Kreis lagert, sieht jeden kommen, gleich von welcher Seite. Schaul liegt in der Mitte (Daʿat Mikra).
   - Ein Schutzring: So das Targum, das hier von einem umschlossenen Platz spricht.
-  - Ein Wagen: So die Septuaginta. „Wagen“ heißt auf Hebräisch *agala* (עֲגָלָה) und klingt ähnlich. Vielleicht erklärt das die Übersetzung.
+  - Ein Wagen (ἐν λαμπήνῃ): So die Septuaginta. „Wagen“ heißt auf Hebräisch *agala* (עֲגָלָה) und klingt ähnlich. Vielleicht erklärt das die Übersetzung.
   - Ein Weg: So die Peschitta, die alte syrische Übersetzung. Dasselbe Wort kann auch „Spur, Bahn“ heißen, etwa in Ps 23,3: „Bahnen der Gerechtigkeit“, *be-magele zedek* (בְמַעְגְּלֵי־צֶדֶק).
 - *Wo kam dieses Wort schon vor?* Als David zum ersten Mal zum Heer kam, vor dem Kampf mit Goliat, betrat er das Lager, *ha-maagala* (הַמַּעְגָּלָה, 17,20). Dort sprachen er und Schaul freundlich miteinander, und Schaul segnete ihn. Jetzt begegnen sie sich zum letzten Mal, wieder an einem *maagal* (מַעְגָּל). Nur ist das Lager diesmal nicht gegen Israels Feinde aufgeschlagen, sondern gegen David. So schließt sich ein Kreis, aber mit umgekehrtem Sinn (Daʿat Mikra, Einleitung).
 - *Warum liegt das Heer nachts still?* Früher hatte Schaul gern bei Nacht gekämpft (11,11; 14,36). Einen einzelnen Mann findet man im Dunkeln aber schlecht (Daʿat Mikra).
@@ -161,7 +161,7 @@ Mitten in der Nacht schallt eine Stimme über das Tal.
   - „Neben dem König“: So Radak (bei Daʿat Mikra und Bazak). Hast du keine Angst, ihn mit deinem Geschrei zu wecken?
   - Awner spricht für den König: So eine Deutung bei Daʿat Mikra. Wer den obersten Diener ruft, ruft den König selbst. Ähnlich Bazak.
   - Zwei Rufe: So ein Einfall Bazaks. „Wer bist du, der da ruft?“ gilt David. „Zum König!“ ist der Befehl an die Soldaten, Schaul zu schützen.
-  - In der Septuaginta ist die Frage einfacher: „Wer bist du, der mich ruft?“
+  - In der Septuaginta ist die Frage einfacher: „Wer bist du, der mich ruft (ὁ καλῶν με)?“
 - *Warum heißt es „Antwortest du nicht“?* Der Midrasch hört Spott heraus: Was sagst du jetzt, Awner? In der Höhle, hast du behauptet, hätte ich nur Angst vor euch gehabt. Und nun? Awner wurde stumm (Midrasch Tehillim 58, bei Bazak).
 
 **15 David sagt zu Awner: „Bist du nicht ein Mann? Wer ist dir gleich in Israel? Warum hast du dann deinen Herrn, den König, nicht bewacht? Es ist nämlich einer aus dem Volk gekommen, um deinen Herrn, den König, umzubringen.“**
@@ -187,7 +187,7 @@ Schaul fragt mit denselben Worten wie nach der Höhle (24,17).
 - *Warum fragt er, wenn er die Stimme erkennt?* Es ist Nacht, er kann David nicht sehen (Daʿat Mikra, Alter). Vielleicht war er von der Stimme erst aufgewacht.
 - *Was bedeutet ihm diese Stimme?* Das Wort „Stimme“ kommt im Vers dreimal vor: *kol* (קוֹל), *ha-kolcha* (הֲקוֹלְךָ) und *koli* (קוֹלִי). Daʿat Mikra denkt an die Zeit, als David für ihn spielte und die Schwermut von ihm wich (16,23). In einem Augenblick, in dem sein Wahn nachlässt, spürt Schaul wieder, dass dieser Mann wie ein Sohn für ihn ist (Alter).
 - *Was fehlt in Davids Antwort?* Das Wort „Vater“. In 24,12 hatte er ihn *awi* (אָבִי) genannt, „mein Vater“. Jetzt sagt er nur noch „mein Herr, mein König“, *adoni ha-melech* (אֲדֹנִי הַמֶּלֶךְ). Schaul hatte ihm inzwischen Michal weggenommen und damit das Band zwischen ihnen zerschnitten (Daʿat Mikra).
-- *Was liest die Septuaginta?* Dort sagt David nicht „meine Stimme“, sondern: „Dein Knecht, mein Herr und König.“
+- *Was liest die Septuaginta?* Dort sagt David nicht „meine Stimme“, sondern: „Dein Knecht (δοῦλός σου), mein Herr und König.“
 
 **18 David sagt: „Warum jagt mein Herr seinem Knecht nach? Was habe ich denn getan? Was ist Böses in meiner Hand?“**
 - *Was sagt er damit?* Ein Aufständischer redet nicht von „meinem Herrn“, *adoni* (אֲדֹנִי), und von sich als „seinem Knecht“, *awdo* (עַבְדּוֹ). David erkennt Schaul weiter als König an (Daʿat Mikra).
@@ -204,7 +204,7 @@ Hier spricht einer, der weiß, dass er bald fort muss. Im nächsten Kapitel geht
 - *Was heißt „er rieche ein Opfer“?* Wörtlich steht da: *jarach mincha* (יָרַח מִנְחָה), „er möge eine Gabe riechen“. So roch Gott den Duft von Noachs Opfer, *wa-jarach* (וַיָּרַח, Gen 8,21).
   - David will ein Opfer bringen, damit Gott ihm verzeiht und Schauls Hass aufhört (Radak, bei Daʿat Mikra).
   - Bazak ist nicht wohl dabei. Es klingt, als könnte man alles mit einem Opfer regeln. Er erklärt es damit, wie sehr David unter Druck stand, und lässt die Frage offen.
-  - Die Septuaginta sagt „dein Opfer“. Dann müsste Schaul opfern und nicht David.
+  - Die Septuaginta sagt „dein Opfer“ (θυσίας σου). Dann müsste Schaul opfern und nicht David.
 - *Wer sind die „Menschen“?* *Bene ha-adam* (בְּנֵי הָאָדָם): David nennt keine Namen. Schon nach der Höhle sprach er vom „Gerede der Leute“ (24,10). Er kann Awner meinen (so nach Daʿat Mikra) oder Schauls Umgebung aus Binjamin (als Frage bei Olam ha-Tanach).
 - *Was ist das „Erbe des Ewigen“?* *Nachalat Adonai* (נַחֲלַת יְהוָה) ist das Land Israel (Daʿat Mikra, Alter; vgl. Ex 15,17). Olam ha-Tanach denkt genauer an das Königreich Israel, wie auch in 2 Sam 20,19 und 2 Sam 21,3. „Sich anschließen“, *me-histappeach* (מֵהִסְתַּפֵּחַ), sagt man von jemandem, der irgendwo dazugehören will, wie die verarmten Nachkommen Elis, *sefacheni* (סְפָחֵנִי, 2,36).
 - *Hat jemand David wirklich gesagt: „Diene fremden Göttern“?* Nein. Er sagt, was es bedeutet, wenn man ihn vertreibt.
@@ -228,7 +228,7 @@ Hier spricht einer, der weiß, dass er bald fort muss. Im nächsten Kapitel geht
   - David ist der Vogel: So Rabbi Jeschaja di Trani, ähnlich Radak (beide bei Daʿat Mikra). „Wie man ein Rebhuhn jagt.“
   - Schaul ist der Vogel: So Raschi (bei Daʿat Mikra). Der *kore* (הַקֹּרֵא) verjage andere Vögel und setze sich auf ihre Eier. Dann hieße das: Schaul verjagt David wie dieser Vogel die anderen. Auch bei Jirmejahu steht er für einen, der sich nimmt, was ihm nicht zusteht (Jer 17,11).
 - *Ein Wortspiel:* *Kore* (קֹרֵא) heißt auch „der Rufer“. Awner hatte gefragt: „Wer bist du, dass du rufst?“, *karata* (קָרָאתָ, V. 14). David steht auf einem Berg und ruft. Er ist selbst der „Rufer in den Bergen“ (Alter, Olam ha-Tanach).
-- *Was liest die Septuaginta?* Statt „einen Floh“ steht dort „mein Leben“. Es ist das ernstere Bild: Der König will mich töten. Und aus dem gejagten Huhn wird ein Nachtvogel, wohl eine Eule, der selbst jagt.
+- *Was liest die Septuaginta?* Statt „einen Floh“ steht dort „mein Leben“ (τὴν ψυχήν μου). Es ist das ernstere Bild: Der König will mich töten. Und aus dem gejagten Huhn wird ein Nachtvogel, wohl eine Eule, der selbst jagt.
 
 **21 Schaul sagt: „Ich habe gesündigt. Komm zurück, mein Sohn David! Ich tue dir nichts Böses mehr, weil dir heute mein Leben kostbar war. Ich bin ein Narr gewesen und habe mich sehr geirrt.“**
 Diesmal weint er nicht. Aber er sagt mehr als nach der Höhle.
@@ -248,7 +248,7 @@ Auf „Komm zurück“ antwortet David mit einem anderen Thema. Das sagt genug.
 **23 „Der Ewige vergilt jedem seine Gerechtigkeit und seine Treue. Heute hat der Ewige dich in meine Hand gegeben, aber ich wollte meine Hand nicht gegen den Gesalbten des Ewigen erheben.“**
 - *Von wem spricht er?* Von sich, aber bescheiden. Er sagt nur „dem Mann“, *la-isch* (לָאִישׁ; Daʿat Mikra).
 - *Was meint er mit „Gerechtigkeit“ und „Treue“?* Seine Gerechtigkeit, *zidkato* (צִדְקָתוֹ): Er hat kein Blut vergossen. Seine Treue, *emunato* (אֱמֻנָתוֹ): Er ist seinem König treu geblieben (Daʿat Mikra).
-- *In wessen Hand?* Im Hebräischen steht nur „in Hand“, *be-jad* (בְּיָד), ohne „meine“. Targum und Septuaginta sagen „in meine Hand“. Daʿat Mikra vermutet, dass David es absichtlich unbestimmt lässt. Er will sich nicht damit brüsten. Es könnte auch „in die Hand eines meiner Männer“ heißen (Radak, bei Daʿat Mikra). Das wäre Awischai.
+- *In wessen Hand?* Im Hebräischen steht nur „in Hand“, *be-jad* (בְּיָד), ohne „meine“. Targum und Septuaginta sagen „in meine Hand“ (εἰς χεῖράς μου). Daʿat Mikra vermutet, dass David es absichtlich unbestimmt lässt. Er will sich nicht damit brüsten. Es könnte auch „in die Hand eines meiner Männer“ heißen (Radak, bei Daʿat Mikra). Das wäre Awischai.
 
 **24 „Wie dein Leben heute in meinen Augen wertvoll war, so möge mein Leben wertvoll sein in den Augen des Ewigen. Er rette mich aus aller Not!“**
 David sagt nicht: „So möge mein Leben auch dir wertvoll sein.“ Er hofft auf Gott und nicht mehr auf Schaul.

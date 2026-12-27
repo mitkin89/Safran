@@ -47,7 +47,7 @@ Schlagworte: Partizip · Leitwort
 
 **Für Fortgeschrittene**
 
-- **„Alles, *was* er hatte“** (kol jesch lo, כָל־יֶשׁ־לוֹ): Das Wort „was“ (ascher) fehlt. Joüon erklärt das als Nebensatz ohne Einleitung (S. 443). Gesenius will *ascher* ergänzen (vgl. Gesenius § 155n). So steht es im samaritanischen Text und in den Versen 5 und 8.
+- **„Alles, *was* er hatte“** (kol jesch lo, כָל־יֶשׁ־לוֹ): Das Wort „was“ (ascher) fehlt. Joüon erklärt das als Nebensatz ohne Einleitung (S. 443). Gesenius will *ascher* ergänzen (vgl. Gesenius § 155n). So steht es im samaritanischen Text und in den Versen 5 und 8. Auch Wenham möchte es ergänzen. Hamilton hält das für unnötig.
 - **Wer ist „er“?** Subjekt und Objekt wechseln ohne Namen: Josef dient, der Herr setzt ihn ein.
 
 Schlagworte: Textvarianten · Relativsatz
@@ -76,6 +76,7 @@ Schlagworte: Kongruenz
 **Für Fortgeschrittene**
 
 - **„Er kümmerte sich *neben ihm* um nichts“** (lo jada itto, לֹא־יָדַע אִתּוֹ): „Wissen“ meint hier „sich kümmern“. „Neben ihm“: weil er Josef hatte.
+- **Übersetzungen:** Potifar kümmerte sich *neben* Josef um nichts mehr: Hirsch, Buber-Rosenzweig, Alter. Er dachte über *Josef* nicht weiter nach: Hamilton. Bei ihm nennt *itto* nicht den Helfer, sondern den, um den man sich keine Gedanken macht.
 - **„Außer um das Brot, das er aß“** (ha-lechem, הַלֶּחֶם): Wörtlich genommen sind es seine Mahlzeiten. Raschi zur Stelle versteht „Brot“ als schonendes Wort für seine Frau. Dazu passt Vers 9: „außer dir“.
 - **Rachels Sohn:** Dieselben beiden Ausdrücke für Schönheit stehen in 29,17 von Rachel.
 
@@ -103,7 +104,7 @@ Schlagworte: Bildsprache · Status constructus
 
 - **Ein seltenes Lesezeichen:** Über „er weigerte sich“ steht das Schalschelet, ein langer, mehrfach auf- und absteigender Ton. In der Tora kommt es nur viermal vor (19,16, 24,12, hier und Levitikus 8,23). Es trennt das Wort vom Rest des Satzes.
 - **„Er kümmert sich nicht, *was* im Haus ist“** (ma, מַה): Nach „nicht“ kann *ma* auch „irgend etwas“ heißen, also „um gar nichts“. So versteht es auch HALOT. Der samaritanische Text hat das gewöhnliche Wort *meuma*, wie Vers 6.
-- **Übersetzungen:** Er kümmert sich „um nichts“: Zunz-Bibel, Hirsch, Goldschmidt, Buber-Rosenzweig („um nichts mehr“). Er kümmert sich nicht darum, *was* im Haus geschieht: Mendelssohn, Philippson.
+- **Übersetzungen:** Er kümmert sich „um nichts“: Hirsch, Buber-Rosenzweig („um nichts mehr“), Hamilton und die jüdische NJPS. Er weiß nicht, *was* im Haus ist: Wenham, ähnlich Alter.
 
 Schlagworte: Akzente · Textvarianten
 
@@ -117,7 +118,7 @@ Schlagworte: Akzente · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Er ist nicht größer als ich“** (enennu gadol, אֵינֶנּוּ גָדוֹל): Die Form heißt „er ist nicht“. Manche übersetzen freier „niemand ist größer“. Joüon erwägt eine Frage: „Ist er nicht größer als ich?“ (S. 574). **Davon hängt ab, ob Josef seine hohe Stellung betont oder den Abstand zu seinem Herrn.**
-- **Übersetzungen:** *Niemand* steht höher: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, ebenso Targum Onkelos. „*Er* ist nicht größer“: Goldschmidt, Buber-Rosenzweig.
+- **Übersetzungen:** *Niemand* steht höher: Hirsch, Wenham, die NIV, ebenso Targum Onkelos. Hamilton erklärt das Targum: Es mildert ab, Josef misst sich nur mit den anderen Dienern. „*Er*“, also Potifar, ist nicht größer: Buber-Rosenzweig, Alter. Hamilton und die NJPS denken dabei an Befugnis: Er hat in diesem Haus nicht mehr zu sagen als ich.
 - **„Wie könnte ich?“** (we-ech e'ese, וְאֵיךְ אֶעֱשֶׂה): Die Frage meint: unmöglich (Waltke S. 528, Joüon S. 551).
 - **„Gegen Gott“** (lelohim, לֵאלֹהִים): Der Erzähler sagt in diesem Kapitel „der EWIGE“. Josef sagt zu der Ägypterin „Gott“.
 
@@ -132,7 +133,7 @@ Schlagworte: Übersetzungsfrage · Rhetorische Frage
 
 **Für Fortgeschrittene**
 
-- **„*Neben* ihr zu liegen, *mit* ihr zu sein“** (ezlah … immah, אֶצְלָהּ … עִמָּהּ): Sie hatte *immi* gesagt, wörtlich „mit mir“. Hier steht zuerst „neben“, dann „mit“. Der zweite Ausdruck folgt ohne „und“. Er kann den ersten erklären oder steigern: nicht einmal in ihrer Nähe sein. So Mendelssohn: „oder auch um sie wäre“.
+- **„*Neben* ihr zu liegen, *mit* ihr zu sein“** (ezlah … immah, אֶצְלָהּ … עִמָּהּ): Sie hatte *immi* gesagt, wörtlich „mit mir“. Hier steht zuerst „neben“, dann „mit“. Der zweite Ausdruck folgt ohne „und“. Er kann den ersten erklären oder steigern: nicht einmal in ihrer Nähe sein. So versteht es Hamilton: neben ihr zu liegen „*oder*“ bei ihr zu sein.
 
 ## Genesis 39,11
 
@@ -144,7 +145,7 @@ Schlagworte: Übersetzungsfrage · Rhetorische Frage
 **Für Fortgeschrittene**
 
 - **„Eines Tages“** (ke-ha-jom ha-se, כְּהַיּוֹם הַזֶּה): Sonst heißt der Ausdruck „wie heute“. Hier meint er „um diese Zeit, an einem bestimmten Tag“ (Gesenius § 35n und § 126s). HALOT übersetzt: „an einem jener Tage“.
-- **Übersetzungen:** Irgendein Tag: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt („eines Tages“). „An einem *solchen* Tag“, also einem wie in Vers 10: Hirsch, Buber-Rosenzweig.
+- **Übersetzungen:** „Eines Tages“: die NIV. „An einem *solchen* Tag“, also einem wie in Vers 10: Hirsch, Buber-Rosenzweig, Alter, Hamilton. „Um *diese Zeit*“: Wenham. Hamilton hört außerdem „wie gewöhnlich“: Josef ging nur seiner täglichen Arbeit nach und suchte die Begegnung nicht.
 - **„Seine Arbeit zu tun“** (melachto, מְלַאכְתּוֹ): Der Wortlaut meint seinen Dienst im Haus. Targum Onkelos wird genauer: Josef wollte die Rechnungen prüfen. Der Talmud überliefert dazu einen Streit (Sota 36b): Einer versteht wirkliche Arbeit, der andere eine Umschreibung, nämlich dass Josef beinahe nachgegeben hätte.
 - **„Und niemand *war* …“:** Kein neues Ereignis, sondern der Umstand, unter dem alles geschieht (Waltke S. 651).
 
@@ -160,7 +161,8 @@ Schlagworte: Zeitangabe
 **Für Fortgeschrittene**
 
 - **„Er *ließ* sein Kleid *in ihrer Hand*“** (wajaasow bigdo be-jadah, וַיַּעֲזֹב בִּגְדוֹ בְּיָדָהּ): Dieselben Worte wie in Vers 6. Dort *ließ* der Herr alles *in Josefs Hand*. Zum zweiten Mal wird Josef ein Kleidungsstück genommen (vgl. 37,23), und wieder dient es zu einer falschen Nachricht.
-- **„Hinaus“** (ha-chuza, הַחוּצָה): *Chuz* ist „draußen“ und auch „die Straße“. Er floh „auf die Straße“: Zunz-Bibel, Philippson, Goldschmidt, Targum Onkelos. Nur „hinaus“: Mendelssohn, Hirsch.
+- **„Hinaus“** (ha-chuza, הַחוּצָה): *Chuz* ist „draußen“ und auch „die Straße“. Er floh „auf die Straße“: Targum Onkelos. Nur „hinaus“: Hirsch, Wenham, ähnlich Buber-Rosenzweig („ins Freie“).
+- **Übersetzungen:** *Beged* ist ein allgemeines Wort für Kleidung. Ein *Mantel*: Speiser. Ein *Lendentuch*: die REB. Alter lehnt beides ab und bleibt bei „Gewand“, ebenso Hirsch und Buber-Rosenzweig. **Davon hängt ab, ob Josef fast nackt hinausläuft.**
 
 Schlagworte: Leitwort
 
@@ -184,11 +186,22 @@ Schlagworte: Leitwort
 **Für Fortgeschrittene**
 
 - **„Um *mit uns* seinen Mutwillen zu treiben“** (lezachek banu, לְצַחֶק בָּנוּ): Piel von „lachen“. Mit *et* heißt es in 26,8 „zärtlich sein“. Hier steht *be-*. Dafür nennt HALOT „sich lustig machen“, ebenso Merwe (S. 339). Vielleicht soll man die andere Bedeutung mithören.
-- **Übersetzungen:** „Mutwillen“ treiben: Mendelssohn, Philippson, Hirsch, Goldschmidt. „Spotten“: Zunz-Bibel. „Sein Spiel“ treiben: Buber-Rosenzweig.
+- **Übersetzungen:** *Schaden oder Spott:* „Mutwillen treiben“ (Hirsch), „beleidigen“ (NRSV), „zum Narren halten“ (NJB). *Liebesspiel:* „mit uns schlafen“ (Speiser), „schäkern“ (NJPS). *Beides:* „sein Spiel treiben“ (Buber-Rosenzweig), „spielen“ (Alter). *Harmlos:* Hamilton. Bei ihm holte der Mann Josef ins Haus, damit er alle *unterhält*. Erst Josef habe daraus etwas anderes gemacht.
 - **„Uns“:** Sie schließt die Dienerschaft ein. „Ein *hebräischer* Mann“ stellt den Fremden gegen alle.
 - **Die Reihenfolge ist vertauscht:** In Wirklichkeit fasste sie ihn, und er floh. Von einem Ruf war nicht die Rede.
 
-Schlagworte: Wortwahl · Übersetzungsfrage
+**Für Profis**
+
+- **„Ein hebräischer *Mann*“ oder „ein hebräischer *Knecht*“?**
+  - *Lesarten:* „Mann“ (איש) haben der hebräische Text, der Samaritaner und eine Rolle aus Qumran (4QGen-Exᵃ). „Knecht“ (παῖδα) sagen die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Wahrscheinlich eine Angleichung an Vers 17. Dort spricht die Frau vor ihrem Mann vom „hebräischen Sklaven“.
+  - *Urteil:* Die Lesart „Knecht“ bespricht keiner der Kommentare. Hamilton baut aber auf den hebräischen Text: Der Wechsel von „Mann“ zu „Sklave“ zeigt, wie die Frau ihre Worte wählt. Darum weist er auch Speisers Vorschlag ab, ohne Zeugen „mein Mann“ zu lesen. Auch Alter hält den Wechsel für Absicht.
+- **„Um bei mir zu liegen“ oder „und sagte: Lieg bei mir“?**
+  - *Lesarten:* „Er kam zu mir, um bei mir zu liegen“ (לשכב עמי) steht im hebräischen Text und in 4QGen-Exᵃ. In der Septuaginta legt die Frau Josef Worte in den Mund: Er kam „und sagte: Lieg bei mir“ (κοιμήθητι μετ’ ἐμοῦ).
+  - *Wie kam es dazu?* Entweder fiel im Hebräischen „sagend“ (לאמר) aus, weil es kurz davor schon einmal steht. So erklärt es H. M. Orlinsky. Oder jemand las das Lamed vor „liegen“ als Abkürzung für dieses Wort.
+  - *Urteil:* Hamilton hält die erste Erklärung für wahrscheinlicher, übersetzt aber den hebräischen Text. **In der Septuaginta schiebt die Frau Josef genau die Worte zu, die sie selbst zweimal gesagt hat.**
+
+Schlagworte: Wortwahl · Übersetzungsfrage · Textvarianten
 
 ## Genesis 39,15
 
@@ -198,7 +211,14 @@ Schlagworte: Wortwahl · Übersetzungsfrage
 
 **Für Fortgeschrittene**
 
-- **„*Neben* mir“** (ezli, אֶצְלִי): Der Erzähler sagte in den Versen 12 und 13 „in ihrer *Hand*“. Die Frau sagt „neben mir“. So klingt es, als habe Josef das Kleid selbst abgelegt. Der samaritanische Text hat hier „in *meiner Hand*“.
+- **„*Neben* mir“** (ezli, אֶצְלִי): Der Erzähler sagte in den Versen 12 und 13 „in ihrer *Hand*“. Die Frau sagt „neben mir“. So klingt es, als habe Josef das Kleid selbst abgelegt. Zu einer anderen Lesart siehe unten.
+
+**Für Profis**
+
+- **„Neben mir“ oder „in meiner Hand“?**
+  - *Lesarten:* „Neben mir“ (אצלי) haben der hebräische Text und 4QGen-Exᵃ. Der Samaritaner liest „in meiner Hand“ (בידי). Die Peschitta hat „in meinen Händen“ in Vers 18.
+  - *Wie kam es dazu?* Wahrscheinlich eine Angleichung an die Verse 12 und 13. Dort bleibt das Kleid „in ihrer Hand“.
+  - *Urteil:* Hamilton hält die Änderung für einen Verlust. Ein Kleid in ihrer Hand hätte gezeigt, dass *sie* es ihm abgenommen hat. Mit „neben mir“ schiebt sie die Schuld auf ihn.
 
 Schlagworte: Wortwahl · Textvarianten
 
@@ -222,10 +242,17 @@ Schlagworte: Wortwahl · Textvarianten
 **Für Fortgeschrittene**
 
 - **„Den *du* uns gebracht hast, um mit mir …“** (lezachek bi, לְצַחֶק בִּי): „Um … zu treiben“ kann zu „er kam“ gehören. Es kann auch direkt an „gebracht hast“ anschließen. **Im ersten Fall klagt sie nur Josef an, im zweiten auch ihren Mann.**
-- **Übersetzungen:** Er *kam*, um Mutwillen zu treiben: Mendelssohn, Hirsch, Goldschmidt, Buber-Rosenzweig. Offen wie im Hebräischen: Zunz-Bibel, Philippson.
+- **Übersetzungen:** Er *kam*, um Mutwillen zu treiben: Hirsch, Buber-Rosenzweig. Er wurde *gebracht*, um uns zu unterhalten, und kam stattdessen zu mir: Hamilton. Offen wie im Hebräischen: Alter, Wenham. Nach Alter kann der Ehemann so selbst wählen, ob er den Vorwurf hören will.
 - **Aus „uns“ wird „mir“:** In Vers 14 hieß es „mit *uns*“, jetzt „mit *mir*“.
 
-Schlagworte: Übersetzungsfrage
+**Für Profis**
+
+- **Fehlt ein Satz in ihrer Anklage?**
+  - *Lesarten:* Im hebräischen Text und in 4QGen-Exᵃ endet der Vers mit „um seinen Mutwillen mit mir zu treiben“ (לצחק בי). In der Septuaginta geht er weiter: „und er sagte zu mir: Ich will bei dir liegen“ (κοιμηθήσομαι μετὰ σοῦ).
+  - *Wie kam es dazu?* Entweder wurde der Satz nach Vers 14 ergänzt, oder er fiel im Hebräischen aus Versehen aus.
+  - *Urteil:* Orlinsky (bei Hamilton) hält ihn für echt und möchte ihn wieder einsetzen. Hamilton übersetzt ohne ihn. Sarna findet das Schweigen bedeutsam: Vor ihrem Mann sagt die Frau nicht offen, dass Josef mit ihr schlafen wollte. Vielleicht rettete ihm das das Leben.
+
+Schlagworte: Übersetzungsfrage · Textvarianten
 
 ## Genesis 39,18
 
@@ -258,10 +285,18 @@ Schlagworte: Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **„Der Ort, *wo*“** (mekom ascher, מְקוֹם אֲשֶׁר): „Ort“ steht in der verbundenen Form, obwohl ein ganzer Satz folgt (Gesenius § 130c, Joüon S. 443, Waltke S. 156).
+- **Übersetzungen:** „Gefängnis“: Hirsch, Wenham, Alter. „Zwinger“: Buber-Rosenzweig. „Das *runde* Haus“: Hamilton. Er übersetzt den Namen wörtlich und denkt an eine Festung, die auch als Gefängnis diente. In diese Richtung weist schon das Wort der Septuaginta (ὀχύρωμα).
 - **Geschrieben und gelesen:** Geschrieben steht *asure*, „die Gefesselten“. Gelesen wird *asire* (אֲסִירֵי), „die Gefangenen“. Beides kommt von „binden“ (אסר). Danach folgt noch *asurim* (אֲסוּרִים).
 - **„Und er war dort im Gefängnis“** (wajehi scham, וַיְהִי־שָׁם): Luzzatto, Alter und Sarna ziehen den Satz zu Vers 21: *Während* Josef dort war, stand der EWIGE ihm bei.
 
-Schlagworte: Ketiw und Qere · Status constructus
+**Für Profis**
+
+- **Ist das Gelesene eine Verbesserung des Geschriebenen?**
+  - *Lesarten:* Geschrieben ist *asure* (אסורי), mit Waw. So steht es auch in 4QGen-Exᵃ. Gelesen wird *asire* (אסירי), mit Jod.
+  - *Wie kam es dazu?* Waw und Jod sahen in alten Handschriften fast gleich aus.
+  - *Urteil:* Hamilton übersetzt nach dem Gelesenen, denn so heißt es auch in Vers 22. Eine Berichtigung sieht er darin aber nicht. In Richter 16,21 und 16,25 ist es nämlich umgekehrt: Dort ist die Form mit Jod geschrieben, und die mit Waw wird gelesen.
+
+Schlagworte: Ketiw und Qere · Status constructus · Textvarianten
 
 ## Genesis 39,21
 
@@ -273,6 +308,7 @@ Schlagworte: Ketiw und Qere · Status constructus
 
 - **„Er gab *seine Gunst*“** (chinno, חִנּוֹ): Nicht die Gunst, die Josef hat, sondern die, die man *ihm* entgegenbringt (Waltke S. 303, Joüon S. 438).
 - **Wie am Anfang:** „Der EWIGE war mit Josef“ steht wörtlich so in Vers 2. Der Aufstieg im Haus wiederholt sich im Gefängnis.
+- **Übersetzungen:** *Chesed* als Gefühl oder Geste: „Wohlwollen“ (Hirsch), „Huld“ (Buber-Rosenzweig), „Güte“ (Alter). Als Verlässlichkeit: „Er war ihm *treu*“ (Wenham). Wenham denkt an die Stellen, an denen Betende sich auf Gottes *chesed* berufen, etwa 24,12.
 
 Schlagworte: Wiederholung
 
@@ -286,7 +322,7 @@ Schlagworte: Wiederholung
 
 - **„Was *man* dort tat“** (osim, עֹשִׂים): Partizip in der Mehrzahl ohne Subjekt. Im Deutschen steht dafür „man“.
 - **„*Er* war es, der es tat“** (hu haja ose, הוּא הָיָה עֹשֶׂה): „Sein“ mit Partizip beschreibt etwas Andauerndes. Das betonte „er“ sagt, wer verantwortlich ist. Selbst getan haben muss er nicht alles.
-- **Übersetzungen:** Er *tat* es: Philippson („vollbrachte er“), Hirsch, Buber-Rosenzweig. Es geschah „durch ihn“: Zunz-Bibel, Goldschmidt. Es geschah „auf sein Wort“: Targum Onkelos.
+- **Übersetzungen:** Er *tat* es: Hirsch, Buber-Rosenzweig, Alter. Er war dafür *verantwortlich*: Wenham, die NIV. Es geschah „auf sein Wort“: Targum Onkelos.
 
 ## Genesis 39,23
 
@@ -297,7 +333,7 @@ Schlagworte: Wiederholung
 **Für Fortgeschrittene**
 
 - **„Weil der EWIGE mit ihm war“** (ba-ascher, בַּאֲשֶׁר): Dasselbe seltene „weil“ wie in Vers 9 (Waltke S. 641, Joüon S. 601).
-- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts, denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
+- **„Nicht das Geringste“** (et kol me'uma, אֶת־כָּל־מְאוּמָה): Targum Onkelos versteht: Der Aufseher sah an Josef keine *Verfehlung*. Die Septuaginta sagt: Er kümmerte sich um nichts (οὐθέν), denn alles lag in Josefs Hand. **Davon hängt ab, ob der Satz Josefs Unschuld meint oder das Vertrauen in ihn.**
 - **Der Rahmen schließt sich:** „Der EWIGE mit ihm“ und „lässt gelingen“ (mazliach, מַצְלִיחַ) stehen in Vers 3 und hier. Der Gottesname kommt achtmal im Kapitel vor: fünfmal bis Vers 5, dann erst wieder ab Vers 21. In der Szene mit der Frau fehlt er.
 
 Schlagworte: Leitwort · Rahmen

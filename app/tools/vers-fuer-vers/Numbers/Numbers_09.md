@@ -110,7 +110,7 @@ Die Wendung „auf Geheiß des Ewigen“ (עַל־פִּי יְהוָה) steht i
 - *Wie sind die Wiederholungen geordnet?* Olam ha-Tanach findet hinter ihnen einen Plan. Von den sieben Sätzen mit „auf Geheiß des Ewigen“ (עַל־פִּי יְהוָה) sprechen drei vom Lagern und drei vom Aufbrechen. Der siebte, am Ende von V. 23, nennt keines von beiden, sondern Mosche. Zu den sieben Stellen mit „Wohnung“, *mischkan* (מִשְׁכָּן), kommt dreimal das verwandte Verb „ruhen, wohnen“ (שָׁכַן; V. 17, 18 und 22). Zusammen sind es zehn.
 
 **19–22 Ob die Wolke lange bleibt oder nur wenige Tage, eine Nacht, einen Tag und eine Nacht, zwei Tage, einen Monat oder ein Jahr: Israel richtet sich nach ihr.**
-Die Aufzählung wirkt breit, doch die Ausleger lesen in jeder Zeitangabe eine eigene Prüfung. „Tage“ (יָמִים) am Ende der Aufzählung in V. 22 heißt „ein Jahr“, wie in Lev 25,29 (Raschi; ihm folgt der Netziv, ebenso Ibn Esra). Die Septuaginta und viele Handschriften lesen „einen vollen Monat“ (Milgrom).
+Die Aufzählung wirkt breit, doch die Ausleger lesen in jeder Zeitangabe eine eigene Prüfung. „Tage“ (יָמִים) am Ende der Aufzählung in V. 22 heißt „ein Jahr“, wie in Lev 25,29 (Raschi; ihm folgt der Netziv, ebenso Ibn Esra). Die Septuaginta und viele Handschriften lesen „einen vollen Monat“ (μηνὸς ἡμέρας) (Milgrom).
 - *Worin lag die Schwierigkeit?*
   - Lange Rast an einem schlechten Platz (V. 19): Das Volk wäre gern weitergezogen und blieb aus Ehrfurcht (Ramban, Sforno).
   - Kurze Rast (V. 20): Nach zwei oder drei Tagen waren die Menschen noch erschöpft (Ramban). Sforno denkt umgekehrt an einen guten Platz mit Weide, den sie wieder verlassen mussten.

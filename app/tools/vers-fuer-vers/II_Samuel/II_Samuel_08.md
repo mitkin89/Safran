@@ -40,7 +40,7 @@ Generationen lang waren die Philister Israels gefährlichster Feind. Von jetzt a
   - Eine Wasserleitung: Radak denkt an einen Kanal, der durch die Stadt führte (bei Bazak). Auch das aramäische Targum übersetzt in diese Richtung.
   - Ein Ort oder eine Straße: Manche denken an die große Handelsstraße am Meer, die durch das Land der Philister lief (bei Daʿat Mikra).
   - Ein altes Pfand: So ein Midrasch (Pirke de-Rabbi Elieser 36, bei Daʿat Mikra). Jizchak hatte dem Philisterkönig Awimelech Frieden geschworen und ihm als Zeichen eine Elle vom Zaum seines Esels gegeben. Solange die Philister das Stück besaßen, konnte David ihr Land nicht betreten. Erst musste er es ihnen abnehmen.
-- *Haben schon die alten Übersetzer gerätselt?* Ja. In der Septuaginta steht „das abgegrenzte Gebiet“. In der Schriftrolle 4Q51 aus Qumran sind von den beiden Wörtern gerade noch die letzten Buchstaben des ersten und das ganze zweite erhalten, *ha-amma* (הָאַמָּה). Sie passen genau zu unserem Text. Das schwierige Wort ist also alt.
+- *Haben schon die alten Übersetzer gerätselt?* Ja. In der Septuaginta steht „das abgegrenzte Gebiet“ (τὴν ἀφωρισμένην). In der Schriftrolle 4Q51 aus Qumran sind von den beiden Wörtern gerade noch die letzten Buchstaben des ersten und das ganze zweite erhalten, *ha-amma* (הָאַמָּה). Sie passen genau zu unserem Text. Das schwierige Wort ist also alt.
 - *Gehörte das Land der Philister nun David?* Der Text sagt es nicht. Von Moab, Aram und Edom heißt es, dass sie „Knechte“ wurden und Abgaben brachten oder Statthalter bekamen. Bei den Philistern fehlt das.
   - Sie blieben unabhängig: So Kitchen.
   - Sie standen unter Aufsicht, behielten aber ihre Fürsten: So Olam ha-Tanach und Daʿat Mikra. In den Tagen Schlomos ist Achisch noch König von Gat (1 Kön 2,39).
@@ -55,7 +55,7 @@ Das ist einer der härtesten Verse über David. Der Text erzählt ihn ohne Lob, 
   - Es war ein Los: So die andere Erklärung in Daʿat Mikra, auch bei Olam ha-Tanach. *Chewel* (חֶבֶל), „Schnur“, heißt auch „Anteil“, weil man Land mit der Schnur vermaß und dann verloste (vgl. Mi 2,5). Dann traf das Todeslos zwei Drittel.
   - Es war auch eine Erniedrigung: So Olam ha-Tanach. David behandelt Menschen wie Ackerboden, den man aufteilt.
 - *Wen traf es?* Darüber gehen die Ausleger auseinander. Daʿat Mikra spricht von den Kriegsgefangenen, Olam ha-Tanach von den Männern, Bazak von der Bevölkerung. Im Hebräischen steht nur „sie“, *otam* (אוֹתָם).
-- *Zwei Drittel oder die Hälfte?* Im hebräischen Text stehen zwei Schnüre gegen eine. Mit dem Wort „voll“, *melo ha-chewel* (מְלֹא הַחֶבֶל), ist wohl gemeint, dass bei den Verschonten nicht knapp gemessen wurde (vgl. Daʿat Mikra). In der Septuaginta stehen zwei Schnüre gegen zwei. Danach blieb die Hälfte am Leben.
+- *Zwei Drittel oder die Hälfte?* Im hebräischen Text stehen zwei Schnüre gegen eine. Mit dem Wort „voll“, *melo ha-chewel* (מְלֹא הַחֶבֶל), ist wohl gemeint, dass bei den Verschonten nicht knapp gemessen wurde (vgl. Daʿat Mikra). In der Septuaginta stehen zwei Schnüre (δύο σχοινίσματα) gegen zwei. Danach blieb die Hälfte am Leben.
 - *Warum ist David gerade zu Moab so hart?* Seine Urgroßmutter Rut war Moabiterin (Rut 4,21–22), und der König von Moab hatte seine Eltern aufgenommen (1 Sam 22,3–4). Umso mehr verlangt der Vers nach einer Erklärung.
   - Rache für die Eltern: So ein Midrasch (Bamidbar Rabba 14,1), dem Raschi folgt. Der Tanach sagt, dass die Eltern nach Moab kamen, aber nie, dass sie zurückkehrten. Also habe der König sie umgebracht. Ralbag erklärt, wie das zusammenpassen könnte: Geschützt waren sie nur, solange David in der Nähe war.
   - Dagegen Bazak: Ein so wichtiges Ereignis hätte der Tanach erzählen müssen. Und warum sollte ein König seine Gäste plötzlich töten?
@@ -118,7 +118,7 @@ Gold trägt man nicht, weil es im Kampf schützt. Es zeigt, wie reich und mächt
 - *Schilde oder Köcher?* *Schilte ha-sahaw* (שִׁלְטֵי הַזָּהָב) ist ein seltenes Wort.
   - Schilde: So Daʿat Mikra, Bazak und Olam ha-Tanach. In Hld 4,4 hängen „tausend Schilde“, *elef ha-magen* (אֶלֶף הַמָּגֵן), an einem Turm Davids, und gleich daneben steht *schilte ha-gibborim* (שִׁלְטֵי הַגִּבּוֹרִים). Im Akkadischen, der alten Sprache Mesopotamiens, bezeichnet ein ähnliches Wort einen Lederschild.
   - Köcher für Pfeile: So Raschi und Alter. In Jer 51,11 heißt es: „Schärft die Pfeile, füllt die *Schelatim*“ (הַשְּׁלָטִים). Einen Schild kann man nicht füllen.
-- *Was wurde aus dem Gold?* Die Septuaginta erzählt hier weiter: Später nahm es der ägyptische König Schoschenk mit, als er in den Tagen Rechawams, des Sohnes Schlomos, gegen Jerusalem zog. Auch in 4Q51 aus Qumran sind Reste dieses Satzes erhalten.
+- *Was wurde aus dem Gold?* Die Septuaginta erzählt hier weiter: Später nahm es der ägyptische König Schoschenk (Σουσακιμ) mit, als er in den Tagen Rechawams, des Sohnes Schlomos, gegen Jerusalem zog. Auch in 4Q51 aus Qumran sind Reste dieses Satzes erhalten.
   - Was ändert das? Der Sieg bekommt einen Schatten. Was David gewinnt, verliert schon sein Enkel.
   - Der hebräische Text erzählt an anderer Stelle vom Raub Schoschenks. Dort geht es um die goldenen Schilde, die Schlomo gemacht hatte (1 Kön 14,25–26).
   - Nicht alles ging verloren: Etwa hundert Jahre nach Schlomo gibt ein Priester Offizieren „die *Schelatim*, die dem König David gehörten“ aus dem Tempel (הַשְּׁלָטִים, 2 Kön 11,10; Daʿat Mikra).
@@ -141,7 +141,7 @@ Bisher war nur von Besiegten die Rede. Hier kommt zum ersten Mal ein König frei
   - Vorsicht: Vielleicht zieht David als Nächstes nach Hamat. Mit einem Geschenk beugt Toi vor (Alter).
   - Unterordnung: Alter nennt die Gaben halb Friedensgeschenk, halb Abgabe im Voraus. Olam ha-Tanach und Kitchen sehen Hamat von nun an als Verbündeten unter Davids Schutz. So reichte Davids Einfluss bis an den Eufrat, ohne dass er das Gebiet erobern musste (Kitchen).
 - *Was heißt hier „segnen“?* *U-lewaracho* (וּלְבָרֲכוֹ) heißt wörtlich „und um ihn zu segnen“. Gemeint ist: ihm zum Sieg gratulieren (Daʿat Mikra). „Nach dem Frieden fragen“, *lisch'ol lo le-schalom* (לִשְׁאָל־לוֹ לְשָׁלוֹם), ist ein Gruß. Hier kann es auch die Bitte um ein Bündnis sein (Daʿat Mikra).
-- *Wieso heißt ein Prinz aus Syrien Joram?* *Joram* (יוֹרָם) bedeutet: „Der Ewige ist erhaben.“ In der Chronik heißt er Hadoram (הֲדוֹרָם, 1 Chr 18,10), „Hadad ist erhaben“, nach dem Gott der Aramäer. Auch die Septuaginta hat hier mit „Jedduram“ eine Form, die eher dazu passt.
+- *Wieso heißt ein Prinz aus Syrien Joram?* *Joram* (יוֹרָם) bedeutet: „Der Ewige ist erhaben.“ In der Chronik heißt er Hadoram (הֲדוֹרָם, 1 Chr 18,10), „Hadad ist erhaben“, nach dem Gott der Aramäer. Auch die Septuaginta hat hier mit „Jedduram“ (Ιεδδουραν) eine Form, die eher dazu passt.
   - Toi änderte den Namen selbst, um David und dem Gott Israels Ehre zu erweisen (als Möglichkeit bei Bazak und Daʿat Mikra, ähnlich eine Ansicht in Olam ha-Tanach).
   - Israeliten änderten ihn: Das Buch vermeidet Namen fremder Götter. So wird auch aus „Eschbaal“ „Isch-Boschet“ (Bazak; siehe zu 4,4).
   - Der Name wurde beim Abschreiben entstellt (ein Beitrag in Olam ha-Tanach).
@@ -152,7 +152,7 @@ Ein siegreicher König füllt gewöhnlich seine eigene Schatzkammer. David gibt 
 - *Was heißt „weihen“?* *Hikdisch* (הִקְדִּישׁ) steht zweimal in V. 11. Was geweiht ist, gehört Gott und darf nicht mehr privat gebraucht werden. Es kam in einen Schatz für Gott, wie einst das Metall aus Jericho (Jos 6,19.24; Daʿat Mikra).
 - *Wofür war der Schatz bestimmt?* Für den Tempel, sagen Daʿat Mikra und Leibtag. David darf das Haus nicht bauen, aber seine Siege bezahlen es. Bazak merkt an, dass unser Text selbst keinen Zweck nennt. Den nennt erst die Chronik (siehe zu V. 8).
 - *Warum ist das nach Kap. 7 wichtig?* Gott hatte David den Bau abgeschlagen. Gekränkt zieht er sich nicht zurück, er sammelt für etwas, das er nicht mehr erleben wird. Daʿat Mikra liest aus der doppelten Wendung, dass der Tempel Davids größte Sorge blieb.
-- *Aram oder Edom?* In V. 12 steht am Anfang „aus Aram“, *me-Aram* (מֵאֲרָם). Die Chronik (1 Chr 18,11), die Septuaginta und die alte syrische Übersetzung haben „aus Edom“. Ohne Vokale geschrieben unterscheiden sich die beiden Namen kaum (ארם und אדום), denn *r* (ר) und *d* (ד) sehen fast gleich aus.
+- *Aram oder Edom?* In V. 12 steht am Anfang „aus Aram“, *me-Aram* (מֵאֲרָם). Die Chronik (1 Chr 18,11), die Septuaginta und die alte syrische Übersetzung haben „aus Edom“ (ἐκ τῆς Ιδουμαίας). Ohne Vokale geschrieben unterscheiden sich die beiden Namen kaum (ארם und אדום), denn *r* (ר) und *d* (ד) sehen fast gleich aus.
   - Für „Edom“ spricht: Es ist Moabs Nachbar, und Aram kommt mit Hadadeser am Schluss der Liste ohnehin vor (Alter).
   - Für „Aram“ spricht: Gemeint sind Damaskus und die kleineren Reiche der Aramäer, und Zowa wird am Ende eigens genannt (Daʿat Mikra).
 - *Wann besiegte David Amalek?* Wohl lange vorher, von Ziklag aus (1 Sam 30; Daʿat Mikra). Es ist also eine Liste über viele Jahre. Daʿat Mikra hält auch einen späteren Krieg für möglich oder Beute, die noch von Schaul stammte (vgl. 1 Chr 26,28).
@@ -161,7 +161,7 @@ Ein siegreicher König füllt gewöhnlich seine eigene Schatzkammer. David gibt 
 **13 David macht sich einen Namen, als er vom Sieg über Aram zurückkommt, im Salztal, achtzehntausend Mann.**
 Der Satz holpert, im Deutschen wie im Hebräischen. Wer liegt im Salztal, Aram oder Edom?
 - *Warum kann hier nicht einfach Aram gemeint sein?* Das Salztal, *Ge Melach* (גֵּיא־מֶלַח), liegt nach den meisten südlich des Toten Meeres, also bei Edom und weit weg von Aram. Und der nächste Vers redet von Edom.
-  - Andere Zeugen nennen Edom: In der Chronik schlägt Awischai „Edom im Salztal, achtzehntausend“ (1 Chr 18,12). In der Septuaginta steht: „Und als er zurückkehrte, schlug er Edom.“ Alter übersetzt danach.
+  - Andere Zeugen nennen Edom: In der Chronik schlägt Awischai „Edom im Salztal, achtzehntausend“ (1 Chr 18,12). In der Septuaginta steht: „Und als er zurückkehrte, schlug er Edom (τὴν Ιδουμαίαν).“ Alter übersetzt danach.
   - Der Satz ist verkürzt: So Daʿat Mikra, ähnlich Olam ha-Tanach. David kam aus Aram zurück *und schlug dann Edom* im Salztal. Das lässt sich mit unserem Text vereinbaren, man muss nur etwas mitdenken.
   - Es ging beim Abschreiben etwas verloren: Diese Erklärung führen Bazak und Olam ha-Tanach an. „Aram“, *Aram* (אֲרָם), und „Edom“, *Edom* (אֱדוֹם), sehen ähnlich aus, und das Auge springt leicht von einem zum anderen.
 - *Wer hat Edom besiegt?* Hier David, in der Chronik Awischai (1 Chr 18,12), in Ps 60,2 Joaw.
@@ -241,7 +241,7 @@ Schaul hatte nur wenige Beamte. Davids Reich ist größer und braucht mehr Ordnu
 **18 Benajahu, der Sohn Jehojadas, führt die Kreti und Pleti. Davids Söhne sind „Kohanim“.**
 Das Kapitel endet mit einem Rätsel. *Kohanim* (כֹּהֲנִים) heißt sonst „Priester“, und David kommt nicht aus einer Priesterfamilie.
 - *Wie können Davids Söhne Priester sein?* Sie stammen aus Jehuda. Priester konnten nur Nachkommen Aharons sein.
-  - Sie waren hohe Beamte: So Leibtag, Ralbag und die Ausleger bei Bazak. Die Chronik sagt an dieser Stelle: „die Ersten an der Seite des Königs“, *ha-rischonim le-jad ha-melech* (הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ, 1 Chr 18,17). Auch das Targum übersetzt „Große“, die Septuaginta „Hofbeamte“. *Kohen* bedeutet dann einfach: einer, der dem König dient.
+  - Sie waren hohe Beamte: So Leibtag, Ralbag und die Ausleger bei Bazak. Die Chronik sagt an dieser Stelle: „die Ersten an der Seite des Königs“, *ha-rischonim le-jad ha-melech* (הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ, 1 Chr 18,17). Auch das Targum übersetzt „Große“, die Septuaginta „Hofbeamte“ (αὐλάρχαι). *Kohen* bedeutet dann einfach: einer, der dem König dient.
   - Auch andere Könige des Alten Orients gaben ihren Söhnen Ämter. „Sohn des Königs“ wurde dabei zu einem Titel (A. F. Rainey, bei Daʿat Mikra).
   - Sie brachten wirklich Opfer dar: So der Kommentar „Ha-Rechassim le-Wik'a“ (bei Daʿat Mikra). Solange es keinen Tempel gab, durfte man auf örtlichen Altären opfern, und dort brauchte man keinen Priester aus Aharons Familie. Am Sinai taten es junge Männer aus Israel (Ex 24,5).
   - Sie waren Priester für den Hof: So Alter. Wie David sich eine Leibwache außerhalb des Volksheeres hielt, so gab er seinen Söhnen einen Dienst außerhalb der alten Priesterfamilien.

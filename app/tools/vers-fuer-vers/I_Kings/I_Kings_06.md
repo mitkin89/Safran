@@ -103,7 +103,7 @@ Zwei Wörter dieses kurzen Verses scheinen sich zu widersprechen: *schekufim atu
 - *Eine ganz andere Deutung:* M. Haran (bei Olam ha-Tanach und Cogan) hält *zelaot* (צְלָעוֹת) für hölzerne Wände und *jazia* (יָצִיעַ) für waagrechte Holzböden. Der Anbau wäre dann eine Hülle aus Zedernholz gewesen, die den unbehauenen Stein verdeckte. Cogan wendet ein: Für eine Verkleidung brauchte man keine drei Stockwerke.
 - *Körper und Gebäude:* *Zela* (צֵלָע) heißt eigentlich „Rippe“ oder „Seite“ (Gen 2,21). Auch andere Teile heißen wie Glieder des Leibes: Schulter, *ketef* (כֶּתֶף, V. 8), Bauch, *beten* (הַבֶּטֶן, 7,20), Lippe, *safa* (hier שְׂפָתוֹ, „seine Lippe“, 7,26), Mund, *pe* (hier וּפִיהוּ, „und sein Mund“, 7,31). Auch die Maße, Elle und Handbreite, nimmt man vom Körper (Daʿat Mikra).
 - *Eine alte Scherbe:* Das seltene Wort *jazia* (יָצִיעַ) fand man 1983 vielleicht auch auf einer zerbrochenen Inschrift aus Lachisch, aus dem 12. Jh. v. Sie ist zu kurz, um viel daraus zu schließen (Olam ha-Tanach).
-- *Ein Wort zum Text:* Die Septuaginta und das Targum sagen am Anfang von V. 6 nicht „der Anbau“, sondern „die Seitenkammer“. Das passt besser, denn „unterste“, *ha-tachtona* (הַתַּחְתֹּנָה), ist weiblich wie *zela* (צֵלָע), „Kammer“, während *jazia* (הַיָּצִיעַ, „der Anbau“) männlich ist (Cogan).
+- *Ein Wort zum Text:* Die Septuaginta und das Targum sagen am Anfang von V. 6 nicht „der Anbau“, sondern „die Seitenkammer“ (ἡ πλευρά). Das passt besser, denn „unterste“, *ha-tachtona* (הַתַּחְתֹּנָה), ist weiblich wie *zela* (צֵלָע), „Kammer“, während *jazia* (הַיָּצִיעַ, „der Anbau“) männlich ist (Cogan).
 
 **7 Das Haus wird aus ganzen Steinen gebaut, so wie man sie aus dem Bruch bringt. Hämmer, Axt oder irgendein eisernes Gerät hört man im Haus nicht, während es gebaut wird.**
 - *Waren die Steine behauen oder nicht?* In 5,31–32 behauen die Steinmetzen von Schlomo und Chiram die Steine. Hier heißt es „ganzer Stein“, *ewen schelema* (אֶבֶן־שְׁלֵמָה).
@@ -117,7 +117,7 @@ Zwei Wörter dieses kurzen Verses scheinen sich zu widersprechen: *schekufim atu
 
 **8 Der Eingang zur mittleren Seitenkammer liegt an der rechten Seite des Hauses. Auf Wendeltreppen steigt man zur mittleren hinauf und von der mittleren zur dritten.**
 - *Warum führt die Tür in die „mittlere“ Kammer und eine Treppe dann noch einmal dorthin?* Das klingt unmöglich.
-  - Es war die unterste: So steht es in der Septuaginta und im Targum. Dort heißt es „die untere Kammer“. Man betritt das Erdgeschoss und steigt von dort in den ersten und in den zweiten Stock. Daʿat Mikra versteht auch unseren Text so, Cogan nimmt einen Schreibfehler an.
+  - Es war die unterste: So steht es in der Septuaginta und im Targum. Dort heißt es „die untere Kammer“ (τῆς πλευρᾶς τῆς ὑποκάτωθεν). Man betritt das Erdgeschoss und steigt von dort in den ersten und in den zweiten Stock. Daʿat Mikra versteht auch unseren Text so, Cogan nimmt einen Schreibfehler an.
   - Der Tempel stand auf einem Sockel: So Malbim (bei Daʿat Mikra). Lag der Boden des großen Raums sechs Ellen hoch, dann war er auf einer Ebene mit dem mittleren Stockwerk. Eine Tür führte also wirklich vom Tempel in die Mitte des Anbaus.
   - Es ist die mittlere der Reihe nach: So der Gaon von Wilna (bei Daʿat Mikra). Nur eine Kammer in der Mitte hatte eine Tür nach draußen. Von ihr aus ging man in alle anderen.
 - *Welche Seite ist „rechts“?* Die südliche. Wer sich nach dem Himmel ausrichtet, schaut nach Osten und hat den Süden rechts (Daʿat Mikra). Wer vor dem Eingang steht und nach Westen blickt, käme auf Norden. So versteht es der Gaon von Wilna (vgl. zu 7,39).
@@ -164,7 +164,7 @@ Das stand fast wörtlich schon in V. 9. Dort war es das Ende, hier ist es ein ne
   - Ein Haus im Haus: So Daʿat Mikra. Der Text sagt nicht nur „er überzog“, sondern zuerst „er baute“, *wa-jiwen* (וַיִּבֶן). Die Bretter griffen ineinander und standen von selbst, ähnlich wie die Bretter des Wohnzelts. Innen im steinernen Haus stand gleichsam noch einmal das alte Zelt.
 - *Gab es das anderswo?* Holzwände waren in Palästen und Gräbern des Alten Orients seit rund zweitausend Jahren üblich, etwa in Ägypten, in Ebla und in Karkemisch. In Assyrien nannte man Teile eines Palastes sogar nach dem Holz ihrer Räume: Zeder, Buchsbaum, Zypresse (Kitchen).
 - *Warum am Boden ein anderes Holz?* *Beroschim* (בְּרוֹשִׁים) ist eher Wacholder als Zypresse (siehe zu 5,22). Dieses Holz war billiger als Zeder und nutzt sich beim Gehen nicht so leicht ab (Daʿat Mikra).
-- *„Bis zu den Wänden der Decke“:* So steht es wörtlich da, *kirot ha-sippun* (קִירוֹת הַסִּפֻּן). Das gibt wenig Sinn. Die Septuaginta hat „bis zu den Balken“ und danach auch noch „bis zu den Wänden“, in V. 16 nur „bis zu den Balken“. Im Hebräischen ist das nur ein Buchstabe Unterschied, und Jod und Waw sahen sich in alten Schriften sehr ähnlich. Der Übersetzer kannte offenbar beide Lesarten (vgl. Cogan). Nach Daʿat Mikra kommt beides auf dasselbe hinaus: bis dorthin, wo Wand und Decke sich treffen.
+- *„Bis zu den Wänden der Decke“:* So steht es wörtlich da, *kirot ha-sippun* (קִירוֹת הַסִּפֻּן). Das gibt wenig Sinn. Die Septuaginta hat „bis zu den Balken“ (ἕως τῶν δοκῶν) und danach auch noch „bis zu den Wänden“ (ἕως τῶν τοίχων), in V. 16 nur „bis zu den Balken“. Im Hebräischen ist das nur ein Buchstabe Unterschied, und Jod und Waw sahen sich in alten Schriften sehr ähnlich. Der Übersetzer kannte offenbar beide Lesarten (vgl. Cogan). Nach Daʿat Mikra kommt beides auf dasselbe hinaus: bis dorthin, wo Wand und Decke sich treffen.
 - *Die Kehrseite:* So viel trockenes Holz brennt gut. Alter denkt schon an das Jahr 586 v., als die Babylonier das Haus anzündeten (2 Kön 25,9).
 
 **16 Am hinteren Ende des Hauses verkleidet er zwanzig Ellen mit Zedernbrettern, vom Boden bis zu den Balken. Er baut es sich innen zum *dewir* aus, zum Allerheiligsten.**
@@ -214,7 +214,7 @@ Der heiligste Raum ist ein Würfel. Auch im Wohnzelt war er würfelförmig, dort
 - *Übertreibt der Text mit so viel Gold?* Kitchen findet es ganz gewöhnlich. Pharao Amenophis III. und Könige von Assyrien und Babylon rühmen sich, Tempelwände mit Gold überzogen zu haben, „als wäre es Putz“. An Säulen in Ägypten sieht man noch die Schlitze für die Bleche. In einem Palast Ramses’ II. lag Blattgold im Fußboden, das die Handwerker festgetreten hatten.
 - *Welcher Altar?* Der kleine für Weihrauch. Er stand nicht im Allerheiligsten, sondern davor, im großen Raum (V. 22; Daʿat Mikra, Cogan).
   - Warum nahm man nicht den goldenen Altar Mosches? Das fragt Raschi. Der Gaon von Wilna antwortet: Man nahm ihn. Er maß aber nur eine Elle im Quadrat, und in ein doppelt so großes Haus gehörte ein doppelt so großer. Darum umgab man ihn mit Zedernholz und überzog das Holz mit Gold (bei Daʿat Mikra).
-  - In der Septuaginta heißt es einfacher: „Er machte einen Altar.“
+  - In der Septuaginta heißt es einfacher: „Er machte einen Altar (θυσιαστήριον).“
 
 **21–22 Schlomo überzieht das Haus innen mit feinem Gold. Er zieht goldene Ketten vor dem Allerheiligsten vorbei und überzieht es mit Gold. Das ganze Haus überzieht er mit Gold, bis das ganze Haus fertig ist, und auch den ganzen Altar, der zum Allerheiligsten gehört, überzieht er mit Gold.**
 In zwei Versen fällt das Wort „Gold“, *sahaw* (זָהָב), fünfmal, im ganzen Kapitel elfmal.
@@ -256,7 +256,7 @@ Zwei geflügelte Gestalten, jede etwa fünf Meter hoch, füllen den Raum.
   - Halb und halb: So Onkelos an derselben Stelle. Sie standen schräg, wie ein Schüler, der sich von seinem Lehrer verabschiedet.
   - Nach innen und nach außen: So Alex Israel. Es waren einfach zwei verschiedene Paare. In der Wüste war Israel unter sich, also schauten die Cherubim nach innen. Der Tempel soll auch zu den Völkern sprechen, also schauen sie hinaus.
 - *Was erzählte man den Pilgern?* An den Festen zog man den Vorhang zur Seite und zeigte ihnen die Cherubim, eng umschlungen: „Seht, wie sehr Gott euch liebt, so wie Mann und Frau einander lieben“ (Rav Katina, Joma 54a; bei Alex Israel).
-- *„Man breitet ihre Flügel aus“:* Die Mehrzahl *wa-jifresu* (וַיִּפְרְשׂוּ) fällt auf. Waren die Flügel beweglich und wurden erst drinnen entfaltet? So Malbim. Oder setzte man sie erst im Raum an? Das nennt Daʿat Mikra als Möglichkeit. In der Septuaginta sind es die Cherubim selbst, die ihre Flügel ausbreiten.
+- *„Man breitet ihre Flügel aus“:* Die Mehrzahl *wa-jifresu* (וַיִּפְרְשׂוּ) fällt auf. Waren die Flügel beweglich und wurden erst drinnen entfaltet? So Malbim. Oder setzte man sie erst im Raum an? Das nennt Daʿat Mikra als Möglichkeit. Die Septuaginta hat die Einzahl: „Er breitete ihre Flügel aus“ (διεπέτασεν).
 
 **29–30 Alle Wände des Hauses ringsum schnitzt er mit eingeschnittenen Bildern aus: Cherubim, Palmen und offene Blüten, innen und außen. Auch den Boden des Hauses überzieht er mit Gold, innen und außen.**
 - *Was ist hier „innen“ und „außen“?* Innen, *mi-lifnim* (מִלִּפְנִים), ist das Allerheiligste. „Und außen“, *we-la-chizon* (וְלַחִיצוֹן), ist der große Raum davor, nicht der Hof (Daʿat Mikra). Olam ha-Tanach denkt an die Trennwand: Sie war auf beiden Seiten geschnitzt. So sah auch, wer im großen Raum stand, auf dieser Wand die Bilder des Allerheiligsten.
@@ -269,7 +269,7 @@ Zwei geflügelte Gestalten, jede etwa fünf Meter hoch, füllen den Raum.
 **31–32 Für den Eingang des Allerheiligsten macht er Türen aus Ölholz. Der Rahmen und die Pfosten bilden ein Fünftel. Auf die beiden Türflügel aus Ölholz schnitzt er Bilder von Cherubim, Palmen und offenen Blüten und überzieht sie mit Gold. Er hämmert das Gold über die Cherubim und über die Palmen.**
 - *Was heißt „ein Fünftel“?* Bei diesem Eingang steht *chamischit* (חֲמִשִׁית), „fünfte“ oder „fünffach“. Beim nächsten steht *rewiit* (רְבִעִית), „vierte“ oder „vierfach“ (V. 33). Was damit gemeint ist, erklären die Ausleger verschieden:
   - Fünfeckig: So Raschi und M. Z. Segal (bei Daʿat Mikra). Über der Tür lag kein gerader Balken, sondern ein Giebel mit einer Spitze.
-  - Fünf Rahmen ineinander: So eine Deutung Radaks und S. Jeivin (bei Daʿat Mikra). Der Rahmen sprang in Stufen zurück. Auch die Septuaginta sagt „fünffach“. Solche Türen und Fenster kennt man von alten Elfenbeinen (Cogan erwähnt es).
+  - Fünf Rahmen ineinander: So eine Deutung Radaks und S. Jeivin (bei Daʿat Mikra). Der Rahmen sprang in Stufen zurück. Auch die Septuaginta sagt „fünffach“ (πενταπλᾶς). Solche Türen und Fenster kennt man von alten Elfenbeinen (Cogan erwähnt es).
   - Ein Fünftel der Wand: So Cogan. Die Wand ist zwanzig Ellen breit, die Tür also vier. Das war wichtig, denn durch eine schmale Tür sieht man wenig.
   - Die fünfte Tür: So Ralbag und Malbim. Zählt man von draußen, kommt man durch den großen Hof, den Hof der Priester, die Vorhalle und den großen Raum. Die Tür ins Allerheiligste ist die fünfte, die in den großen Raum die vierte. Fünf Schwellen trennen den Alltag vom Heiligsten.
   - Olam ha-Tanach lässt es offen. Sicher scheint nur: Die innere Tür war kunstvoller als die äußere.
@@ -286,7 +286,7 @@ Zwei geflügelte Gestalten, jede etwa fünf Meter hoch, füllen den Raum.
 - *Wozu Holz in einer Steinmauer?* Auf drei Reihen Stein folgte jedes Mal eine Reihe Balken. Das Holz gab nach, wenn die Erde bebte, und hielt die Mauer zusammen. So baute man von der Ägäis bis Syrien, besonders deutlich zu sehen in Ugarit und in der Hauptstadt der Hethiter (Kitchen, Cogan). Freistehende Hofmauern brauchten das erst recht, weil kein Dach sie hielt (S. Jeivin und der Gaon von Wilna, bei Daʿat Mikra).
 - *Wurde später wieder so gebaut?* Ja. Als König Kyrus den zweiten Tempel erlaubt, schreibt er fast dasselbe Muster vor: drei Lagen Stein, eine Lage Holz (Esr 6,4; Cogan; ähnlich Daʿat Mikra zu Esr 5,8).
 - *Welcher Hof ist das?* „Der innere“, *ha-penimit* (הַפְּנִימִית), liegt unmittelbar um den Tempel. In der Chronik heißt er „Hof der Priester“ (2 Chr 4,9). Eine zweite Mauer umschloss Tempel und Palast zusammen (7,12; Daʿat Mikra, Cogan).
-- *Was hat die Septuaginta mehr?* Dort heißt es noch, er habe einen Vorhang für den Hof der Vorhalle gemacht.
+- *Was hat die Septuaginta mehr?* Dort heißt es noch, er habe einen Vorhang (καταπέτασμα) für den Hof der Vorhalle gemacht.
 
 **37–38 Im vierten Jahr, im Monat Siw, wird das Fundament des Hauses des Ewigen gelegt. Im elften Jahr, im Monat Bul, das ist der achte Monat, ist das Haus vollendet, in allem, was dazugehört und wie es sein soll. Sieben Jahre baut er daran.**
 Der Bericht endet, wie er begann, mit Jahr und Monat.

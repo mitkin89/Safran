@@ -39,7 +39,7 @@ Jeder der genannten Fälle verlangt ein eigenes Opfer (Hoffmann).
 - *Muss der Mensch seine Sünde erraten?* In der babylonischen Beschwörungsreihe *Schurpu* ist es so: Jemand ist krank oder leidet und schließt daraus, dass er die Götter verletzt hat. Womit, weiß er nicht. Der Priester liest ihm darum eine lange Liste möglicher Vergehen vor, darunter falsche Eide und Berührung mit Unreinem. Manche haben V. 1–5 danach erklärt. Olam ha-Tanach widerspricht mit dem Wortlaut: Vor dem Bekenntnis steht „und er weiß es“ (וְהוּא יָדַע, V. 3–4). Er bekennt, was er wirklich getan hat.
 
 **6 Wer es sich leisten kann, bringt ein weibliches Schaf oder eine Ziege als Sündopfer.**
-Es ist dasselbe Tier wie beim einfachen Israeliten in 4,28.32. Samaritanus und Septuaginta fügen am Ende die Zusage der Vergebung hinzu; im hebräischen Text gilt sie nach Milgrom von V. 13 her auch für diesen Fall.
+Es ist dasselbe Tier wie beim einfachen Israeliten in 4,28.32. Samaritanus und Septuaginta fügen am Ende die Zusage der Vergebung (ἀφεθήσεται αὐτῷ) hinzu; im hebräischen Text gilt sie nach Milgrom von V. 13 her auch für diesen Fall.
 - *Warum heißt die Gabe auch ascham (אָשָׁם)?* Ein Schuldopfer im Sinn von V. 14–26 ist sie nicht, denn der Vers nennt sie ausdrücklich *chattat* (חַטָּאת). Das Wort *ascham* meint hier die Schuld, die abzutragen ist (Hoffmann), das für sie gebrachte Opfer (Daʿat Mikra) oder die Buße (Milgrom). Hoffmann erklärt auch, warum das Wort gerade hier fällt: Falscher Eid und Vergehen am Heiligen kehren beim Schuldopfer wieder (V. 15 und 22). Dort überwiegt die Rechtsverletzung, hier der Schaden, den die Seele nimmt.
 
 **7 Wem das Geld für ein Schaf fehlt, der bringt zwei Tauben.**

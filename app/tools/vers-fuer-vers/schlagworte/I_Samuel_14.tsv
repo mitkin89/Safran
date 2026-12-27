@@ -53,7 +53,7 @@ d05ff495ef	ethik
 7258f48cca	sprache
 654f97e876	aufbau,person
 f9b8c7cb4a	sprache
-96e17d51e0	text
+4c8ff3988a	text
 9239061bf2	krieg
 caeed3f679	krieg
 b1e8e63211	krieg
@@ -91,7 +91,7 @@ e239da0410	sprache
 3d40e82bb0	sprache
 2f1c5aea1b	sprache
 c9505c408d	
-978118ad40	text
+0ab060ea7a	text
 60c90aa14d	aufbau
 62e0d06a25	
 2c7e99bd29	wunder
@@ -104,7 +104,7 @@ e1687853e5
 d090ae2ec9	
 3144cbae50	sprache
 f18e27c0ef	sprache
-5ec804bb2f	
+ee97597896	
 9efcae2ff6	sprache
 7639aa25e4	
 1127fa6397	
@@ -113,7 +113,7 @@ f18e27c0ef	sprache
 1360fa469e	kult
 18d16fbf42	kult
 b9439e57a3	
-83f577dbd8	text
+9764b2c30b	text
 6d01ac481d	text
 0e6db6ceba	text
 f3d1424481	
@@ -133,14 +133,14 @@ eb04f6affd
 ffdf0bee39	hist
 31b0323b15	
 849927600c	
-c3798cf1f1	text
+2aed23ba35	text
 97c37b1262	aufbau
 5c91f04a15	
 91f4987f75	aufbau
 1feacbf68c	sprache,aufbau
 842721811c	aufbau
 b41803b665	ort
-5f14b5387f	text
+45749ad980	text
 96729c1c60	
 341b9e48ef	sprache
 375c1a51f8	aufbau
@@ -153,7 +153,7 @@ f6ffabb2c5
 7a3d7930ba	person
 37db85fa4b	
 3b78eb4bc9	person
-10af718f61	text
+d1775f99a3	text
 2e6424d94a	sprache,aufbau
 7bdb1d4c75	
 7b0feacd3f	sprache
@@ -181,7 +181,7 @@ a3e66a04b7
 2c50d58db7	aufbau
 7f05af48b3	
 84086b3faf	ethik
-74a60bb7c1	text
+b8f63282f5	text
 22f046951f	
 22f9df1b1e	ort
 b9466d4040	ort
@@ -202,7 +202,7 @@ f5f8c00eae	ethik
 1e45b3d8a7	
 52bb2a7025	person
 31f7b80c61	sprache,ethik
-29e09bd755	text
+592c02d5c2	text
 cdbddd86cd	
 61164e2aee	halacha
 078cb3e5d3	
@@ -245,8 +245,8 @@ c029d92bf9	sprache
 18130362d1	
 1390e9e183	
 bcbfdd9282	
-7057d2bc5b	text
-181d63efdc	text
+6a907aa096	text
+435e0fea15	text
 59e27d66d3	text
 e629219805	text
 9c0c4c146a	text
@@ -267,7 +267,7 @@ a4d7ae9179	sprache,kult
 41082f9336	hist,prophetie
 f2e9106180	sprache,aufbau
 53ba060438	
-ad3db70a7b	text
+73f629f2d9	text
 9dbf729b8e	person,aufbau
 4463c9b68d	
 1ec3ac9162	
@@ -275,7 +275,7 @@ ad3db70a7b	text
 9a67884f9b	
 e475aeab53	
 f3fb6c266b	person
-2c2929d9e2	sprache,text
+029a1bb9b8	sprache,text
 02c348fd47	halacha
 dcd24a4012	aufbau
 8cf49d0602	
@@ -297,7 +297,7 @@ c21a205750	midrasch
 6b26df13a6	ethik
 8d55ebce21	midrasch
 7d16a7a97d	sprache
-63fe0985ab	text
+cc81a46feb	text
 f399dcc189	person
 c8824f5b23	sprache
 dcd8f4d366	
@@ -323,16 +323,16 @@ f3ffba13db
 e8290cdc2e	hist,krieg
 a5d2462071	aufbau
 559a01aba1	ort
-85e556a214	hist,text
+dc125440a9	hist,text
 c9fd20accc	hist
 dcf75ecbcb	hist
-b4ec67db64	text
+4c4749d8d3	text
 b42f029241	sprache
 af99fd0911	krieg
 412a1116f1	
 71942aa159	krieg,ethik
 d361e20866	sprache
-0eea295654	text
+0e1af3fb9d	text
 71293721ab	aufbau
 2ca607115a	
 61ab1a701e	sprache

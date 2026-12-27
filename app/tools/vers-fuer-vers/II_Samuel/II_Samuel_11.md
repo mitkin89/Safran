@@ -48,7 +48,7 @@ Der Krieg aus Kap. 10 geht weiter. Ammon hat keine Verbündeten mehr. Rabba, die
 - *Ist „David aber bleibt in Jerusalem“ ein Vorwurf?* Der Satz beschreibt einen Gegensatz: Alle ziehen aus, einer „sitzt“, *joschew* (יוֹשֵׁב).
   - Ja: So Daʿat Mikra, Bazak und Alter. Ein Anführer soll vor seinem Volk ausziehen (Num 27,17), und David hatte das immer getan. Vielleicht hielt er den Krieg für entschieden. Malbim sieht hier den Anfang der Schuld: Wäre er mitgezogen, wäre das alles nicht geschehen.
   - Nein: So Olam ha-Tanach. Der Vers erklärt nur die Lage. „Die Könige“ sind dann die Könige der Aramäer. Ein Jahr vorher waren sie Ammon zu Hilfe gekommen. Jetzt trauen sie sich nicht mehr, und David kann das Heer ruhig Joaw überlassen.
-- *Könige oder Boten?* Geschrieben steht *ha-malachim* (הַמַּלְאכִים) mit einem *Alef* (א). So sieht das Wort aus wie „die Boten“. In vielen Handschriften und in 1 Chr 20,1 steht *ha-melachim* (הַמְּלָכִים), „die Könige“. So übersetzen auch Septuaginta, Targum und Peschitta.
+- *Könige oder Boten?* Geschrieben steht *ha-malachim* (הַמַּלְאכִים) mit einem *Alef* (א). So sieht das Wort aus wie „die Boten“. In vielen Handschriften und in 1 Chr 20,1 steht *ha-melachim* (הַמְּלָכִים), „die Könige“. So übersetzen auch Septuaginta (τῶν βασιλέων), Targum und Peschitta.
   - Vielleicht ist es ein Wortspiel: R. Polzin (bei Alter) hört beides. In der Zeit, in der Könige ausziehen, bleibt dieser König daheim und schickt Boten. In V. 4 schickt er sie zu Batscheva, *malachim* (מַלְאָכִים).
 - *Gehört der Vers noch zu Kap. 10?* Er steht auf der Schwelle. In der überlieferten hebräischen Einteilung bildet er einen eigenen kleinen Abschnitt, vor V. 2 ist eine Lücke. Bazak sieht darin einen Sinn: Der Satz schließt den Krieg aus Kap. 10 ab und öffnet zugleich die Geschichte von Batscheva.
 - *Wer zieht mit?* „Seine Diener“, *awadaw* (עֲבָדָיו), sind wohl die Truppe der Helden unter Joaw. Zu ihnen gehört Urija (23,39). „Ganz Israel“, *kol Jisrael* (כָּל־יִשְׂרָאֵל), ist das Aufgebot des Volkes (Daʿat Mikra).
@@ -222,10 +222,10 @@ Joaw spielt das ganze Gespräch im Voraus durch.
   - Ein Lehrbeispiel für Soldaten: So Daʿat Mikra und Alter. Offiziere lernten aus alten Kriegen. Vielleicht erzählte David diese Geschichte selbst gern, und Joaw kannte sie von ihm.
   - Ein Hinweis auf Batscheva: So Alter. Auch hier steht für Joaw am Anfang des Unglücks eine Frau. Alter nennt das die Sicht eines Soldaten, nicht unbedingt die des Erzählers. Der Erzähler gibt ihr nirgends die Schuld.
   - Ein Spiegel für David: So Leibtag. Awimelech ist das abschreckende Beispiel eines Herrschers, der für seine Macht tötet. David hatte das bis dahin nie getan. Jetzt lässt er töten, um sein Ansehen zu retten. Der Name sagt dem Leser, wem er gerade ähnlich wird.
-- *Wer ist Jerubbeschet?* Gidon, der auch Jerubbaal hieß (Ri 6,32). *Jerubbeschet* (יְרֻבֶּשֶׁת) steht nur hier. Das Buch Schmuel ersetzt den Götzennamen Baal in Personennamen gern durch *boschet* (בֹּשֶׁת), „Schande“ (Daʿat Mikra, Bazak; vgl. Isch-Boschet, 2,8). Die Septuaginta schreibt auch hier „Jerubbaal“.
+- *Wer ist Jerubbeschet?* Gidon, der auch Jerubbaal hieß (Ri 6,32). *Jerubbeschet* (יְרֻבֶּשֶׁת) steht nur hier. Das Buch Schmuel ersetzt den Götzennamen Baal in Personennamen gern durch *boschet* (בֹּשֶׁת), „Schande“ (Daʿat Mikra, Bazak; vgl. Isch-Boschet, 2,8). Die Septuaginta schreibt auch hier „Jerubbaal“ (Ιεροβααλ).
 
 **22 Der Bote geht. Er kommt an und berichtet David alles, was Joaw ihm aufgetragen hat.**
-- *Was hat die Septuaginta mehr?* Dort wird David nach dem Bericht tatsächlich zornig auf Joaw. Er stellt dem Boten genau die Fragen, die Joaw vorausgesagt hat, auch die nach Awimelech.
+- *Was hat die Septuaginta mehr?* Dort wird David nach dem Bericht tatsächlich zornig auf Joaw (ἐθυμώθη). Er stellt dem Boten genau die Fragen, die Joaw vorausgesagt hat, auch die nach Awimelech.
   - Dann hätte Joaw den König richtig eingeschätzt, und die Szene wäre vollständig.
   - Im hebräischen Text bleibt der Zorn aus. Bazak meint, der griechische Text habe den Witz der Stelle nicht verstanden: Der Bote wartet den Zorn gar nicht erst ab. Daʿat Mikra verweist auf V. 25, wo David ganz ruhig ist.
 

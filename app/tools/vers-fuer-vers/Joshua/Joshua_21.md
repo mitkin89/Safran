@@ -66,7 +66,7 @@ Zwei dieser Stämme wohnen östlich des Jordan. Sewulun im Norden wird dazugenom
   - Kalew ging voran: So Daʿat Mikra. Er war der Erste, der sein Erbe in Besitz nahm, und er war auch der Erste, der davon abgab. Neben Hebron kam auch Debir aus seinem Gebiet (V. 15).
   - Beide wohnten dort: Nach den Stammtafeln lebten in Hebron Familien Kalews neben levitischen (1 Chr 2–4). Eine Familie von Kehat hieß sogar „die Hebroniter“ (Num 3,27; Olam ha-Tanach).
 - *Drei Wörter für das Land um die Stadt:* *migrasch*, hier *migrascheha* (מִגְרָשֶׁהָ), ist der Weidestreifen, *sade* (שְׂדֵה) das offene Feld weiter draußen, und *chazerim*, hier *chazereha* (חֲצֵרֶיהָ), sind nach Daʿat Mikra Dörfer ohne Mauer. Alter denkt beim dritten Wort eher an umzäuntes Weideland.
-- *Wer war Anok?* Sonst heißt der Name *Anak* (עֲנָק), hier steht *ha-Anok* (הָעֲנוֹק). Gemeint sind die riesenhaften Bewohner, die Kalew vertrieb (15,13–14), oder ihr Stammvater (Daʿat Mikra). Die Septuaginta nennt Hebron „Mutterstadt“ der Anakiter (Dozeman). Mehr zu 14,15.
+- *Wer war Anok?* Sonst heißt der Name *Anak* (עֲנָק), hier steht *ha-Anok* (הָעֲנוֹק). Gemeint sind die riesenhaften Bewohner, die Kalew vertrieb (15,13–14), oder ihr Stammvater (Daʿat Mikra). Die Septuaginta nennt Hebron „Mutterstadt“ (μητρόπολιν) der Anakiter (Dozeman). Mehr zu 14,15.
 
 **13–16 Die Nachkommen des Priesters Aharon erhalten die Asylstadt Hebron, dazu Libna, Jattir, Eschtemoa, Cholon, Debir, Ain, Jutta und Bet-Schemesch, jede mit ihrem Weideland: neun Städte von diesen beiden Stämmen.**
 Fast alle liegen dicht beieinander, südlich von Hebron und im Hügelland westlich davon. Nur Bet-Schemesch liegt weiter im Norden (Olam ha-Tanach).
@@ -77,7 +77,7 @@ Fast alle liegen dicht beieinander, südlich von Hebron und im Hügelland westli
   - Zwei levitische Familien heißen wie zwei Städte der Liste: die Hebroniter wie Hebron, die Libniter wie Libna (Num 3,21.27). Olam ha-Tanach schließt daraus, dass Leviten in dieser Gegend schon vor David lebten.
   - Als sich das Reich nach Schlomo teilte, verließen Leviten im Norden „ihr Weideland und ihren Besitz“ und zogen nach Jehuda. König Jerowam ließ sie nicht mehr als Priester dienen (2 Chr 11,13–14; Olam ha-Tanach).
 - *Wo lagen die Orte?* Bei einigen lebt der Name fort: Jattir in Chirbet Attir, Eschtemoa in es-Samua und Jutta in Jatta, alle südlich von Hebron. Bet-Schemesch ist Tell er-Rumeila. Cholon ist unbekannt, Libna unsicher (Olam ha-Tanach). Zu Debir siehe 15,15.
-- *Ain oder Aschan?* An dieser Stelle steht in 1 Chr 6,44 und in einer wichtigen Handschrift der Septuaginta *Aschan* (עָשָׁן) statt *Ain* (עַיִן). In 19,7 sind es zwei verschiedene Orte (Daʿat Mikra). Welcher Name hier ursprünglich stand, lässt sich nicht sicher sagen (Olam ha-Tanach).
+- *Ain oder Aschan?* An dieser Stelle steht in 1 Chr 6,44 und in einer wichtigen Handschrift der Septuaginta (Ἀσά) *Aschan* (עָשָׁן) statt *Ain* (עַיִן). In 19,7 sind es zwei verschiedene Orte (Daʿat Mikra). Welcher Name hier ursprünglich stand, lässt sich nicht sicher sagen (Olam ha-Tanach).
 
 **17–19 Von Binjamin kommen Gibeon, Gewa, Anatot und Almon, vier Städte. Zusammen haben die Priester dreizehn Städte mit ihrem Weideland.**
 Alle vier liegen nahe beieinander im Umland von Jerusalem.
@@ -110,7 +110,7 @@ Sie lagen im Westen, im Hügelland und in der Ebene. Dan konnte sich dort nicht 
 **25–26 Von halb Menasche kommen Taanach und Gat-Rimmon, zwei Städte. Zusammen sind es zehn Städte für die übrigen Familien Kehats.**
 - *Zweimal Gat-Rimmon?* Der Name stand schon in V. 24 bei Dan.
   - Zwei Orte mit gleichem Namen: So Daʿat Mikra. In den Amarnabriefen (14. Jh. v.) kommt ein Gat-Rimmon in dieser Gegend vor, bei Schunem. Vielleicht ist es gemeint.
-  - Ein Schreiber hat den Namen versehentlich wiederholt: So Olam ha-Tanach, auch Dozeman hält das für möglich. In 1 Chr 6,55 steht hier *Bilʿam* (בִּלְעָם), wohl die Stadt Jibleam (17,11). Auch die Septuaginta hat einen anderen Namen.
+  - Ein Schreiber hat den Namen versehentlich wiederholt: So Olam ha-Tanach, auch Dozeman hält das für möglich. In 1 Chr 6,55 steht hier *Bilʿam* (בִּלְעָם), wohl die Stadt Jibleam (17,11). Auch die Septuaginta hat einen anderen Namen (Ἰεβαθά).
 
 **27 Die Nachkommen Gerschons bekommen von halb Menasche im Osten die Asylstadt Golan im Baschan und Beeschtera, zwei Städte.**
 - *Was ist Beeschtera?* Der Name *Beʿeschtera* (בְּעֶשְׁתְּרָה) kommt nur hier vor. In 1 Chr 6,56 steht Aschtarot (עַשְׁתָּרוֹת), die Stadt, in der König Og regiert hatte (12,4). Wahrscheinlich ist sie gemeint. Manche halten das B am Anfang für den Rest von „Bet“, also „Haus der Aschtarot“ (bei Daʿat Mikra, ähnlich Olam ha-Tanach). Es könnte auch einfach „in“ bedeuten (Dozeman).
@@ -140,7 +140,7 @@ Alle vier lagen am Rand der Wüste (Olam ha-Tanach). In Jahza hatte Israel gegen
   - Warum sie trotzdem dazugehören müssen: V. 7 und V. 40 geben Merari zwölf Städte. Ohne Reuwen sind es nur acht, und auch die achtundvierzig in V. 41 gehen nicht auf.
   - Woher man sie kennt: aus der Septuaginta und aus 1 Chr 6,63–64. Von dort kamen sie in manche hebräische Ausgaben (Daʿat Mikra).
   - Wie sie verloren gehen konnten: Dozeman nennt eine einfache Erklärung. V. 35 und V. 37 enden beide mit „vier Städte“, *arim arba* (עָרִים אַרְבַּע). Ein Schreiber sprang vom einen Ende zum anderen. Daʿat Mikra lässt den Grund offen.
-- *Warum heißt Bezer hier nicht „Asylstadt“ (עִיר מִקְלַט)?* Nach 20,8 war sie eine. In der Septuaginta und in einigen hebräischen Ausgaben steht das Wort auch hier (Daʿat Mikra, Dozeman). Man sieht daran, dass die Verse in verschiedenen Fassungen umliefen.
+- *Warum heißt Bezer hier nicht „Asylstadt“ (עִיר מִקְלַט)?* Nach 20,8 war sie eine. In der Septuaginta und in einigen hebräischen Ausgaben steht das Wort (φυγαδευτήριον) auch hier (Daʿat Mikra, Dozeman). Man sieht daran, dass die Verse in verschiedenen Fassungen umliefen.
 
 **38–39 Von Gad kommen die Asylstadt Ramot in Gilead, Machanajim, Heschbon und Jaser, zusammen vier Städte.**
 - *Berühmte Namen:* In Machanajim begegneten Jaakow Engel (Gen 32,2–3). Heschbon war die Hauptstadt Sichons (Num 21,26). In Jaser fand David tüchtige Männer aus der levitischen Familie der Hebroniter und setzte sie über das Ostjordanland (1 Chr 26,31–32). Olam ha-Tanach sieht darin ein Zeugnis, dass dort tatsächlich Leviten lebten.

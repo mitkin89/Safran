@@ -150,7 +150,7 @@ Es war ein Mahlopfer. Ein Teil kam auf den Altar, einen bekamen die Priester, un
   - Einen Anteil zum Aussuchen: So Ralbag. Es waren fette und magere Stücke, damit sie wählen konnte. Oder Elkana saß ihr gegenüber, um zu sehen, ob sie aß.
   - Einen einzigen, mit Kummer gegeben: So Radaks Vater, denn *af* (אַף) heißt auch „Zorn, Verdruss“. Für Peninnas Kinder gab es viele Stücke. Für Channa gab es nur eines, und das tat ihm weh (bei Daʿat Mikra).
   - Auch einen Anteil: So Olam ha-Tanach mit dem Forscher N. H. Tur-Sinai. In aramäischen Papyri der jüdischen Gemeinde von Elefantine in Ägypten, 5. Jh. v., bedeutet ein ähnliches Wort „ebenfalls“.
-  - Die Septuaginta sagt es umgekehrt: Er gab ihr *einen* Anteil, weil sie kein Kind hatte. Trotzdem liebte er sie mehr als die andere.
+  - Die Septuaginta sagt es umgekehrt: Er gab ihr *einen* Anteil (μερίδα μίαν), weil sie kein Kind hatte. Trotzdem liebte er sie mehr als die andere.
 - *„Denn“ oder „obwohl“?* Im Hebräischen steht nur „und der Ewige hatte ihren Schoß verschlossen“. Das Bindewort „und“, *wa-* (in וַיהוָה), lässt beides zu. Bazak, Daʿat Mikra und Olam ha-Tanach verstehen es als „obwohl“: Seine Liebe hing nicht an Kindern.
 - *War die Geste klug?* Bazak hat Zweifel. Gerade der bevorzugte Teller zeigte jedes Jahr aufs Neue, wer geliebt wurde, und reizte Peninna.
 
@@ -177,13 +177,13 @@ Dreimal fragt er *lama* (לָמֶה), „warum“, und dabei kennt er den Grund.
   - Ja, eine liebevolle: So Daʿat Mikra. Er spricht sie mit Namen an. Der Text nennt ihn nicht *baal* (בַּעַל), „Herr“, sondern *ischah* (אִישָׁהּ), „ihr Mann“, und das klingt nach Nähe. Zehnmal steht in dem Vers der weiche Laut l.
   - Nur zur Hälfte: So Alter. Man hört seine Liebe und zugleich, dass er nicht begreift, warum ihn das nicht ersetzen kann.
   - Nein: So Bazak. Er hätte sagen sollen: „Bist *du* mir nicht mehr wert als zehn Söhne?“ Das hätte sie gestärkt. So redet er von sich und verlangt eigentlich, dass sie sich zufriedengibt.
-- *Warum antwortet Channa nicht?* Alter fällt auf, dass sie schweigt. Als sie endlich spricht, spricht sie zu Gott. Daʿat Mikra erklärt es so: Auch die größte Liebe tröstet sie nicht über das fehlende Kind hinweg. Ein Gespräch zwischen den beiden gibt der Text erst wieder, als der Sohn geboren ist (V. 22–23). In der Septuaginta antwortet sie immerhin, als er ihren Namen ruft: „Hier bin ich, Herr.“ Auf seine Fragen sagt sie auch dort nichts.
+- *Warum antwortet Channa nicht?* Alter fällt auf, dass sie schweigt. Als sie endlich spricht, spricht sie zu Gott. Daʿat Mikra erklärt es so: Auch die größte Liebe tröstet sie nicht über das fehlende Kind hinweg. Ein Gespräch zwischen den beiden gibt der Text erst wieder, als der Sohn geboren ist (V. 22–23). In der Septuaginta antwortet sie immerhin, als er ihren Namen ruft: „Hier bin ich, Herr.“ (ἰδοὺ ἐγώ, κύριε) Auf seine Fragen sagt sie auch dort nichts.
 - *Warum zehn?* Es ist eine runde Zahl für „viele“. Ein Midrasch nimmt sie wörtlich: So viele Söhne habe Peninna gehabt (beides bei Daʿat Mikra). Im Buch Rut sagen die Frauen zu Noomi, ihre Schwiegertochter sei ihr „besser als sieben Söhne“, *towa lach mi-schiwa banim* (טוֹבָה לָךְ מִשִּׁבְעָה בָּנִים, Rut 4,15).
 
 **9 Nachdem man in Schilo gegessen und getrunken hatte, stand Channa auf. Der Priester Eli saß auf dem Stuhl am Türpfosten des Tempels des Ewigen.**
 Mit *wa-takom* (וַתָּקָם), „da stand sie auf“, beginnt etwas Neues. Bisher hat Channa nur geweint und nicht gegessen. Jetzt unternimmt sie etwas.
 - *Hat sie nun doch gegessen?* In V. 7 heißt es, sie aß nicht, und in V. 15 sagt sie, sie habe keinen Wein getrunken.
-  - Nein: So Ralbag, Olam ha-Tanach und zuerst auch Daʿat Mikra. Die Verbformen *ochla* (אָכְלָה), „das Essen“, und *schato* (שָׁתֹה), „das Trinken“, sagen nicht, *wer* aß. Channa wartete nach Olam ha-Tanach, bis die anderen fertig waren. Auch die Septuaginta hat „nachdem *sie* gegessen hatten“, in der Mehrzahl.
+  - Nein: So Ralbag, Olam ha-Tanach und zuerst auch Daʿat Mikra. Die Verbformen *ochla* (אָכְלָה), „das Essen“, und *schato* (שָׁתֹה), „das Trinken“, sagen nicht, *wer* aß. Channa wartete nach Olam ha-Tanach, bis die anderen fertig waren. Auch die Septuaginta hat „nachdem *sie* gegessen hatten“ (μετὰ τὸ φαγεῖν αὐτούς), in der Mehrzahl.
   - Vielleicht doch: Das hält Daʿat Mikra daneben für möglich. So übersetzt auch das Targum: „nachdem *sie* gegessen hatte“, in der Einzahl. Elkanas Bitten hätten dann etwas bewirkt.
 - *Was für ein Stuhl war das?* *Ha-kisse* (הַכִּסֵּא), „*der* Stuhl“, war der bekannte Platz des Hohepriesters und Richters (Daʿat Mikra). Die Rabbinen erzählen, Eli sei genau an diesem Tag eingesetzt worden. Man wird ihn noch einmal auf einem Stuhl sehen: Er wartet auf Nachricht von der Lade und stürzt herunter (4,13.18; Daʿat Mikra).
   - Ein Vorzeichen: So Olam ha-Tanach. Mit *kisse* (כִּסֵּא) ist später auch der Thron gemeint, etwa „der Thron Davids“, *kisse Dawid* (כִּסֵּא דָוִד, 2 Sam 3,10). Schaul sitzt dagegen nur auf „seinem Sitz“, *moschawo* (מוֹשָׁבוֹ, 20,25). Eli wirkt hier also schon ein wenig wie ein Herrscher, und an ihm sieht man zuerst, wie ein Haus seine Stellung verliert.
@@ -215,7 +215,7 @@ Alter bewundert, wie schlicht das ist: Wenn du mir gibst, *natatta* (נָתַת�
   - Nein: So Rabbi Jose. Er liest *mora* (מוֹרָה) als „Furcht“: Schmuel soll sich vor keinem Menschen fürchten.
   - Auf besondere Weise: So Bazak. Das Haar ist die „Krone“ des Geweihten, *neser* (נֵזֶר, Num 6,7). Schmuel trägt diese Krone, muss sich aber nicht von der Welt zurückziehen, denn er soll mitten im Volk wirken.
   - Er wird etwas anderes: So Olam ha-Tanach. Von Schmuels Haar ist nie wieder die Rede. Die Weihe bereitet ihn darauf vor, Prophet zu sein. Beides nennt auch Amos nebeneinander: Aus Israels Söhnen habe Gott Propheten und Nasiräer gemacht (Am 2,11). Das Buch Ben Sira nennt Schmuel später „Nasiräer des Ewigen in der Prophetie“ (Sir 46,13; bei Olam ha-Tanach).
-- *Was steht in den alten Übersetzungen und in Qumran?* In der Septuaginta gelobt Channa ausdrücklich, dass ihr Sohn keinen Wein trinken wird, und zwar bis zu seinem Todestag. Von der Qumran-Rolle 4Q51 ist hier wenig erhalten. In V. 22 nennt sie ihn aber „Nasiräer für immer“. In diesen Fassungen ist die Frage also entschieden. Daʿat Mikra meint, man habe dort eine Erklärung in den Text geschrieben, die Rabbi Nehorai nur als Erklärung gab.
+- *Was steht in den alten Übersetzungen und in Qumran?* In der Septuaginta gelobt Channa ausdrücklich, dass ihr Sohn keinen Wein (οἶνον) trinken wird, und zwar bis zu seinem Todestag. Von der Qumran-Rolle 4Q51 ist hier wenig erhalten. In V. 22 nennt sie ihn aber „Nasiräer für immer“. In diesen Fassungen ist die Frage also entschieden. Daʿat Mikra meint, man habe dort eine Erklärung in den Text geschrieben, die Rabbi Nehorai nur als Erklärung gab.
 - *Darf eine Mutter das für ihr Kind geloben?* Nach der Mischna kann nur der Vater seinen Sohn zum Nasiräer bestimmen, nicht die Mutter (Nasir 4,6). Schon Radak wunderte sich darüber. Er fand bei den Rabbinen niemanden, der die Frage gestellt hätte (zu Schmuel als Nasiräer auch Num 6,5).
 
 **12–13 Sie betete lange vor dem Ewigen, und Eli beobachtete ihren Mund. Channa redete in ihrem Herzen. Nur ihre Lippen bewegten sich, ihre Stimme hörte man nicht. Da hielt Eli sie für betrunken.**
@@ -236,7 +236,7 @@ Wörtlich: „Tu deinen Wein von dir!“
 - *Warum klingt der Satz so feierlich?* Er besteht aus zwei Hälften, die dasselbe sagen: Hör auf, betrunken zu sein, und tu deinen Wein weg. So ist hebräische Dichtung gebaut, und so reden Propheten. Alter hört es: Eli spricht im hohen Ton eines Sehers und irrt sich dabei vollständig.
 - *Darf man jemanden so zurechtweisen?* Rabbi Elasar liest daraus sogar eine Pflicht: Wer bei einem anderen etwas Unrechtes sieht, soll es ihm sagen (Berachot 31b). Nur sah Eli kein Unrecht.
 - *Was ist daran bitter?* Channa fährt er grundlos an. Seine Söhne treiben es schlimm, und ihnen wehrt er nicht, *we-lo chiha bam* (וְלֹא כִהָה בָּם, 3,13; Bazak, Olam ha-Tanach).
-- *Eine andere Fassung:* In der Septuaginta redet nicht Eli, sondern sein Diener, und er schickt sie auch noch hinaus: „Geh weg vom Angesicht des Ewigen!“ Wollte man den Priester damit schonen? Bei Josephus gibt Eli selbst diesen Befehl (Olam ha-Tanach).
+- *Eine andere Fassung:* In der Septuaginta redet nicht Eli, sondern sein Diener (τὸ παιδάριον), und er schickt sie auch noch hinaus: „Geh weg (πορεύου) vom Angesicht des Ewigen!“ Wollte man den Priester damit schonen? Bei Josephus gibt Eli selbst diesen Befehl (Olam ha-Tanach).
 
 **15 Channa antwortete: „Nein, mein Herr! Ich bin eine Frau mit schwerem Herzen. Wein und Rauschtrank habe ich nicht getrunken. Ich habe mein Herz vor dem Ewigen ausgeschüttet.“**
 - *Was macht diese Antwort so besonders?* Channa hätte zurückschreien können. Sie hätte auch denken können: Wenn schon der Priester mich wegschickt, will Gott mein Gebet wohl nicht. Sie tut beides nicht. Höflich und fest erklärt sie, was wirklich war (Bazak).
@@ -266,7 +266,7 @@ Jetzt zeigt sich Elis gute Seite. Er hört zu, sieht seinen Irrtum ein und ände
 - *Was hat sich verändert?* Äußerlich gar nichts. Sie hat kein Kind und weiß nicht, ob sie je eines bekommt. Aber sie kann wieder essen. Daʿat Mikra erklärt: Sie glaubt, dass ihr Gebet angekommen ist. Nach Ralbag vertraut sie auf Elis Wort, und der Zorn in ihr ist still geworden.
 - *Was steht wörtlich da?* „Und ihr Gesicht hatte sie nicht mehr“, *u-faneha lo haju lah od* (וּפָנֶיהָ לֹא־הָיוּ־לָהּ עוֹד). „Gesicht“ meint hier das finstere Gesicht. So will auch Ijob „sein Gesicht lassen“ und wieder heiter werden (Ijob 9,27; Olam ha-Tanach, Daʿat Mikra).
 - *Was meint sie mit „Gunst“?* Sie dankt höflich, so wie Rut dem Boas (Rut 2,13; Daʿat Mikra). Oder sie bittet Eli, weiter für sie zu beten (Ralbag). Das Wort *chen* (חֵן), „Gunst“, gehört zu ihrem eigenen Namen.
-- *Wohin ging sie?* Zurück zu ihrer Familie in Schilo, denn aufgebrochen wird erst am nächsten Morgen (Daʿat Mikra). In der Septuaginta steht es ausführlicher: Sie ging in ihre Unterkunft und aß und trank mit ihrem Mann.
+- *Wohin ging sie?* Zurück zu ihrer Familie in Schilo, denn aufgebrochen wird erst am nächsten Morgen (Daʿat Mikra). In der Septuaginta steht es ausführlicher: Sie ging in ihre Unterkunft (τὸ κατάλυμα) und aß und trank mit ihrem Mann.
 
 **19 Früh am Morgen warfen sie sich vor dem Ewigen nieder und kehrten nach Hause zurück, nach Rama. Elkana schlief mit seiner Frau Channa, und der Ewige dachte an sie.**
 - *Warum blieben sie über Nacht?* So hielt man es nach einem Festopfer: Erst am Morgen geht man wieder nach Hause (Dtn 16,7; Daʿat Mikra).
@@ -288,7 +288,7 @@ Ein Jahr ist vergangen, und alles scheint wie immer. Nur eine fehlt (V. 22).
   - Einen Dank für das Kind: So Alter und Radak (bei Daʿat Mikra). Er hatte wohl für den Fall einer guten Geburt ein Opfer versprochen.
   - Was sich angesammelt hatte: So Raschi (bei Daʿat Mikra). Was man im Lauf des Jahres versprach, brachte man zum Fest mit (Dtn 12,5–6).
   - Channas Gelübde, das nun auch seines war: Das vermutet J. Milgrom in seinem Kommentar zum Buch Numeri. Ein Mann konnte dem Gelübde seiner Frau widersprechen. Elkana hatte es nicht getan (siehe zu Num 30,11–13). Auch Daʿat Mikra nennt diese Möglichkeit.
-- *Die Septuaginta* nennt noch „alle Zehnten seines Landes“.
+- *Die Septuaginta* nennt noch „alle Zehnten (πάσας τὰς δεκάτας) seines Landes“.
 
 **22 Channa zog nicht mit. Sie sagte zu ihrem Mann: „Erst wenn der Junge abgestillt ist, bringe ich ihn hin. Dann wird er vor dem Ewigen erscheinen und für immer dort bleiben.“**
 - *Schiebt sie ihr Versprechen hinaus?* Bazak sieht hier den zweiten stillen Streit zwischen den beiden. Dem Wortlaut nach hätte das Kind sofort nach Schilo gehört. Aber was hätte ein Säugling dort tun sollen? Channa hält ihr Gelübde so, dass es einen Sinn hat. Mitnehmen und wieder nach Hause bringen wollte sie ihn auch nicht, denn das hätte nach einem gebrochenen Wort ausgesehen. Beide Male, in V. 8 und hier, hält sich Elkana an das, was üblich ist. Channa fragt, welchen Sinn es hat.
@@ -303,25 +303,25 @@ Ein Jahr ist vergangen, und alles scheint wie immer. Nur eine fehlt (V. 22).
   - Elis Segen: So Daʿat Mikra und Olam ha-Tanach. Eli hatte im Namen Gottes geredet (V. 17). Einen Sohn hat Channa nun. Offen ist, ob er am Leben bleibt und Gott dienen wird.
   - Ein Gebet: So Ralbag. Der Junge möge leben, damit Channas Gelübde erfüllt werden kann.
 - *Hat Elkana Angst?* Bazak hört Sorge heraus. Elkana streitet nicht, aber wohl ist ihm nicht. Was, wenn Gott es übel nimmt, dass sie wartet, und dem Kind etwas zustößt? So versteht den Satz auch Olam ha-Tanach.
-- *Was steht in anderen Handschriften?* „Er mache wahr, was aus *deinem* Mund gekommen ist.“ So lesen die Qumran-Rolle 4Q51 und die Septuaginta. Dann geht es nicht um ein Wort Gottes, sondern um Channas Gelübde. Alter zieht das vor, weil Gott ja nichts versprochen hat.
+- *Was steht in anderen Handschriften?* „Er mache wahr, was aus *deinem* Mund (ἐκ τοῦ στόματός σου) gekommen ist.“ So lesen die Qumran-Rolle 4Q51 und die Septuaginta. Dann geht es nicht um ein Wort Gottes, sondern um Channas Gelübde. Alter zieht das vor, weil Gott ja nichts versprochen hat.
 - *Was sagt der Satz über die beiden?* Channa entscheidet, und Elkana lässt sie. „Tu, was in *deinen* Augen gut ist“, *asi ha-tow be-enajich* (עֲשִׂי הַטּוֹב בְּעֵינַיִךְ).
 
 **24 Als sie ihn entwöhnt hatte, nahm sie ihn mit hinauf, dazu drei Stiere, ein Efa Mehl und einen Krug Wein. Sie brachte ihn in das Haus des Ewigen nach Schilo. Und der Junge war noch klein.**
 Bisher hieß es, dass Elkana hinaufzog. Jetzt ist Channa die Handelnde: „Sie nahm ihn mit hinauf“, *wa-taalehu* (וַתַּעֲלֵהוּ).
 - *Drei Stiere oder ein dreijähriger?* Der überlieferte Text hat *be-farim scheloscha* (בְּפָרִים שְׁלֹשָׁה), „mit drei Stieren“. In V. 25 wird aber nur „der Stier“ geschlachtet, *ha-par* (הַפָּר).
   - Drei: So Daʿat Mikra und Ralbag. Einer war vielleicht ein Brandopfer, die anderen waren für das Dankopfer und das Festessen. V. 25 erzählt nur von dem einen, der für das Kind geschlachtet wurde.
-  - Einer, drei Jahre alt: So steht es in der Septuaginta. In der Qumran-Rolle 4Q51 ist „dreijährig“ ebenfalls erhalten. Beide nennen außerdem Brot. Alter folgt ihnen. Tiere dieses Alters galten als gute Opfer (Gen 15,9).
+  - Einer, drei Jahre alt (ἐν μόσχῳ τριετίζοντι): So steht es in der Septuaginta. In der Qumran-Rolle 4Q51 ist „dreijährig“ ebenfalls erhalten. Beide nennen außerdem Brot. Alter folgt ihnen. Tiere dieses Alters galten als gute Opfer (Gen 15,9).
   - Das Mehl passt zu dreien: Zu jedem Stier gehören drei Zehntel Efa (Num 15,9). Neun Zehntel wären also Opfer, und das letzte Zehntel blieb zum Essen (Radak, bei Daʿat Mikra).
 - *„Und der Junge war ein Junge“:* So steht es wörtlich da, *we-ha-naar naar* (וְהַנַּעַר נָעַר). Das klingt überflüssig.
   - Er war noch sehr klein: So Ralbag. Channa gab ihn trotzdem her, sobald sie konnte.
   - Das Wort hat hier vielleicht zwei Bedeutungen: So Leibtag und Daʿat Mikra. *Naar* (נַעַר) heißt „Kind“, aber auch „Diener, Lehrling“. So heißt Jehoschua bei Mosche (Ex 33,11). Dann sagt der Satz: Der Lehrling war noch ein Kind.
   - Es klingt nach Abschied: So Alter. Auch Jizchak heißt *ha-naar* (הַנַּעַר), als der Vater das Messer hebt (Gen 22,12), und Jischmael, als er in der Wüste fast verdurstet (Gen 21,17).
-  - In der Septuaginta steht einfach: „Und der Junge war bei ihnen.“
+  - In der Septuaginta steht einfach: „Und der Junge war bei ihnen (μετ’ αὐτῶν).“
 - *Wo kommt so ein Zug zum Heiligtum noch vor?* In 10,3. Da begegnen Schaul drei Männer auf dem Weg nach Bet-El, mit drei Böckchen, drei Broten und einem Krug Wein. Es ist eines der Zeichen, die Schmuel ihm angesagt hat (Daʿat Mikra).
 
 **25 Sie schlachteten den Stier und brachten den Jungen zu Eli.**
 Zwei kurze Sätze nebeneinander. Den Stier geben sie Gott und den Jungen auch. Für die Eltern ist das eine so schwer wie ein Opfer (Alter).
-- *Wer schlachtete?* „Sie“, also wohl die, deren Aufgabe das war. Der Text sagt es nicht (Daʿat Mikra). In der Septuaginta ist es der Vater, und danach bringt Channa den Jungen zu Eli. Auch in 4Q51 steht das Verb in der Einzahl: „Er schlachtete.“
+- *Wer schlachtete?* „Sie“, also wohl die, deren Aufgabe das war. Der Text sagt es nicht (Daʿat Mikra). In der Septuaginta ist es der Vater (ὁ πατὴρ αὐτοῦ), und danach bringt Channa den Jungen zu Eli. Auch in 4Q51 steht das Verb in der Einzahl: „Er schlachtete.“
 - *Wozu diente das Opfer?* Daʿat Mikra hält es für möglich, dass es für den Jungen gebracht wurde. Es sollte für ihn sühnen, bevor er im Heiligtum zu dienen begann.
 - *Warum bringen sie ihn gerade zu Eli?* Er soll den Jungen unterrichten (Radak). Oder er soll sehen, dass sein eigenes Wort aus V. 17 eingetroffen ist (Raschi; beide bei Daʿat Mikra).
 - *Was hat das Schlachten mit dem Jungen zu tun?* Das fragt Rabbi Elasar im Talmud und erzählt eine Geschichte dazu. Man suchte einen Priester zum Schlachten. Da sagte der kleine Schmuel: „Wozu? Das darf jeder!“ und bewies es aus der Tora (Lev 1,5). Eli gab ihm recht. Aber wer vor den Augen seines Lehrers das Recht auslegt, habe den Tod verdient. Da rief Channa: „Um *diesen* Jungen habe ich gebetet!“ (Berachot 31b).

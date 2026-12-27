@@ -36,7 +36,7 @@ Von dieser Tat hört der Leser hier zum ersten Mal. In der Geschichte Schauls st
   - Er betete: So das Targum. Vielleicht gehört beides zusammen: Er bat, durch die Urim eine Antwort zu bekommen (Daʿat Mikra).
   - Er bat um Audienz: So hört Alter das Bild. Man tritt vor einen Herrscher. Sonst heißt es im Buch einfach, dass jemand Gott „fragt“.
 - *Was heißt „Haus des Blutes“?* *Bet ha-damim* (בֵּית הַדָּמִים) ist ein Haus, das Blut vergossen hat. Schimi hatte David einen „Mann des Blutes“ genannt, *isch ha-damim* (אִישׁ הַדָּמִים, 16,7). Daʿat Mikra hört hier die Antwort: Nicht an Davids Haus klebt dieses Blut, sondern an Schauls.
-  - Die Septuaginta teilt die Wörter anders: „Auf Schaul und auf *seinem* Haus liegt Unrecht, Blutschuld.“ Der Sinn ist ähnlich, nur klarer: Die ganze Familie ist betroffen.
+  - Die Septuaginta teilt die Wörter anders: „Auf Schaul und auf *seinem* Haus (τὸν οἶκον αὐτοῦ) liegt Unrecht, Blutschuld.“ Der Sinn ist ähnlich, nur klarer: Die ganze Familie ist betroffen.
 - *Warum muss das Volk für den König leiden?* Daʿat Mikra (Einleitung) erklärt es aus dem Bund zwischen König und Volk. Wer sich einen König gibt, haftet für sein Tun mit. In Kap. 24 geschieht dasselbe mit Davids Fehler.
 - *Schaul hat gesündigt. Warum kommt der Hunger erst zu Davids Zeit?*
   - Gott wartete, bis das Volk es tragen konnte: So Rabbi Josef Kara (bei Daʿat Mikra). Zu Schauls Zeit gab es niemanden, auf den sich die Armen in einer Hungersnot hätten stützen können. Unter David gab es solche Menschen. Er folgt damit einem Midrasch (Bereschit Rabba 40,3). Leibtag gefällt daran, was der Ausleger wichtig findet: dass die Armen nicht verhungern.
@@ -96,7 +96,7 @@ Der Satz bricht ab. Was mit „dem Mann“ geschehen soll, kommt erst in V. 6 (D
   - „Er plante es gegen uns“: So Raschi (bei Bazak und Daʿat Mikra). So steht es in Ri 20,5: „Mich dachten sie zu töten“, *dimmu* (דִּמּוּ). Bazak wendet ein, dass dort das Wort „töten“ dabeisteht und hier nicht.
   - „Er schnitt uns ab“: So eine andere Erklärung (bei Bazak und Daʿat Mikra). Dasselbe Wort steht in Hos 10,7 für einen König, der untergeht, *nidme* (נִדְמֶה).
 - *Was wollte Schaul erreichen?* Nach diesem Satz das ganze Land ohne die alten Bewohner (Daʿat Mikra). Einige überlebten und mussten weg.
-- *Was sagt die Septuaginta?* Dort klingt der Satz noch härter. Schaul hat sie auch verfolgt, und sie sagen: „Wir wollen *ihn* vertilgen, damit er im ganzen Gebiet Israels nicht mehr bestehen kann.“ Im hebräischen Text klagen sie über das, was ihnen geschah. Im griechischen fordern sie, dass es seinem Haus ebenso ergeht.
+- *Was sagt die Septuaginta?* Dort klingt der Satz noch härter. Schaul hat sie auch verfolgt, und sie sagen: „Wir wollen *ihn* vertilgen (ἀφανίσωμεν αὐτόν), damit er im ganzen Gebiet Israels nicht mehr bestehen kann.“ Im hebräischen Text klagen sie über das, was ihnen geschah. Im griechischen fordern sie, dass es seinem Haus ebenso ergeht.
 
 **6 „– aus seinen Nachkommen sollen uns sieben Männer gegeben werden. Wir wollen sie aufhängen für den Ewigen in Giwat-Schaul, des Erwählten des Ewigen.“ Der König sagt: „Ich werde sie geben.“**
 Nun ist es ausgesprochen, und David sagt mit zwei Worten zu, *ani etten* (אֲנִי אֶתֵּן).
@@ -107,13 +107,13 @@ Nun ist es ausgesprochen, und David sagt mit zwei Worten zu, *ani etten* (אֲנ
   - Alle, die es gab: Olam ha-Tanach bemerkt, dass so viele Nachkommen bekannt sind, wenn man Mefiboschet, den Sohn Jonatans, nicht mitzählt.
 - *Was ist das für eine Strafe?* Das Verb *hokia*, hier *we-hokaanum* (וְהוֹקַעֲנוּם), ist selten. Es steht auch in Num 25,4, *we-hoka* (וְהוֹקַע). Die Toten wurden öffentlich gezeigt, so viel ist klar. Wie die Sieben starben, weiß man nicht genau (Alter). Der Talmud, das Targum und Daʿat Mikra verstehen: aufhängen. Dort wie hier geschieht es, damit ein Zorn aufhört (Bazak, Daʿat Mikra).
 - *Warum „für den Ewigen“?* *L-Adonai* (לַיהוָה) klingt fremd, wo es um Vergeltung geht. Raschi erklärt: damit Gottes Gericht bekannt wird (bei Daʿat Mikra). Alter hört darin die Sprache des Opfers. Die Peschitta übersetzt sogar: „Wir wollen sie opfern.“ Daʿat Mikra hält es für möglich, dass die Gibeoniter es wirklich so meinten, nach den alten Vorstellungen ihres Volkes. Menschenopfer verbietet die Tora allerdings streng (Dtn 12,31). Zu beachten ist auch, wer hier spricht: Es sind Worte der Gibeoniter.
-- *Warum in Giwat-Schaul?* Schauls eigene Stadt soll es sehen. Im Midrasch heißt es: Wenn Gott selbst einen König nicht schont, dann erst recht keinen anderen (Bamidbar Rabba 8,4, bei Daʿat Mikra). Die Septuaginta nennt stattdessen Gibeon, den Ort des Unrechts. Olam ha-Tanach hält das für wahrscheinlicher, denn mitten in Binjamin hätte David die Menschen dort sehr gereizt.
+- *Warum in Giwat-Schaul?* Schauls eigene Stadt soll es sehen. Im Midrasch heißt es: Wenn Gott selbst einen König nicht schont, dann erst recht keinen anderen (Bamidbar Rabba 8,4, bei Daʿat Mikra). Die Septuaginta nennt stattdessen Gibeon (ἐν Γαβαων), den Ort des Unrechts. Olam ha-Tanach hält das für wahrscheinlicher, denn mitten in Binjamin hätte David die Menschen dort sehr gereizt.
 - *Nennen Schauls Feinde ihn wirklich „den Erwählten des Ewigen“?* *Bechir Adonai* (בְּחִיר יְהוָה) ist ein Ehrentitel. In ihrem Mund überrascht er.
   - Spott: So Alter, und auch Daʿat Mikra erwägt es. Mit einem ähnlichen Wort begann einst Schauls Geschichte: Er war „jung und gut“, *bachur wa-tow* (בָּחוּר וָטוֹב, 1 Sam 9,2). Jetzt wird es bitter.
   - Ein Vorwurf: So Bazak. Gerade der Erwählte hat einen Eid gebrochen, der bei Gottes Namen geschworen war.
   - Eine Stimme vom Himmel: So die Rabbinen (Berachot 12b, bei Daʿat Mikra). Mitten in die Rede der Feinde ruft Gott selbst dazwischen: Er ist und bleibt mein Erwählter. Seine Schuld ist ihm vergeben.
   - Eine Anrede an David: So manche (bei Daʿat Mikra). Dann sagen die Gibeoniter zu ihm: Wir wollen es in Giwat-Schaul tun, du Erwählter des Ewigen!
-  - In der Septuaginta ist es die Mehrzahl, „Erwählte des Ewigen“. Dann sind die Sieben gemeint.
+  - In der Septuaginta ist es die Mehrzahl, „Erwählte des Ewigen“ (ἐκλεκτοὺς κυρίου). Dann sind die Sieben gemeint.
 - *Eine Lesart aus Qumran:* In 4Q51 ist statt „es sollen uns gegeben werden“, *juttan lanu* (יֻתַּן־לָנוּ), die Anrede „ihr sollt uns geben“ erhalten. Damit richtet sich die Forderung geradeheraus an David und die Seinen.
 - *Musste David zustimmen?* Hier beginnt die schwere Frage des Kapitels.
   - Er hatte keine Wahl: So Bazak. Gott selbst hatte den gebrochenen Eid als Grund genannt, und das Land verhungerte. Auch Daʿat Mikra sieht ihn gezwungen: Mit Geld hatte er es versucht, und Gottes Antwort in V. 1 schien den Gibeonitern recht zu geben.
@@ -219,7 +219,7 @@ Der letzte Satz löst den ersten: In V. 1 begann der Hunger, jetzt ist er zu End
 - *Was heißt das für die Frage nach der Hinrichtung?* Wer genau liest, hört Gottes Ja erst, nachdem Menschen einander Güte erwiesen haben. Auch der Midrasch sagt es so: Als Gott sah, dass ganz Israel Schaul Güte erwies, wurde er von Erbarmen erfüllt und gab Regen (bei Bazak und Daʿat Mikra).
 - *Was macht den gebrochenen Eid wieder gut?* Daʿat Mikra antwortet in seiner Zusammenfassung: Taten der Treue. David hält die Schwüre, die er selbst geleistet hat, und erweist Schaul und seinen Söhnen eine letzte Güte. Erst als das alles geschehen ist, erfährt auch Israel wieder Gottes Güte.
 - *Was hatte der König befohlen?* Vermutlich ein Begräbnis, wie es Königen zusteht (Daʿat Mikra). Nach Raschi sollte man in allen Städten um Schaul klagen. Ein Midrasch malt es aus: Man trug den Sarg durch das Gebiet jedes Stammes, und überall kamen Männer, Frauen und Kinder heraus. So holte ganz Israel nach, was es versäumt hatte (Jalkut Schimoni, bei Bazak).
-- *Wurden auch die Sieben dort begraben?* Der hebräische Text nennt nur Schaul und Jonatan. Daʿat Mikra und Ralbag nehmen an, dass die anderen dazugehören. Die Septuaginta sagt es ausdrücklich: „und die der Aufgehängten“.
+- *Wurden auch die Sieben dort begraben?* Der hebräische Text nennt nur Schaul und Jonatan. Daʿat Mikra und Ralbag nehmen an, dass die anderen dazugehören. Die Septuaginta sagt es ausdrücklich: „und die der Aufgehängten“ (τῶν ἡλιασθέντων).
 - *Wo liegt Zela?* *Zela* (צֵלָע) gehört zu den Städten Binjamins (Jos 18,28). Man sucht es bei Chirbet Salach, etwa drei Kilometer nordwestlich des alten Jerusalem (Daʿat Mikra). Schauls Vorfahren wohnten in Gibeon (1 Chr 8,29–33). Vielleicht lag Zela in der Nähe.
 - *Warum begräbt man den König nicht in seiner Hauptstadt Giwa?* Abarbanel erklärt: Schaul hatte das Königtum verloren und war wieder ein Mann wie seine Vorfahren. Darum liegt er bei ihnen. David dagegen wird in der Davidsstadt begraben, weil sein Königtum bleibt (1 Kön 2,10; vgl. Daʿat Mikra).
 - *Warum ist das Familiengrab so wichtig?* Es hielt die Familie über den Tod hinaus zusammen und zeigte, dass das Land ihr gehörte. In der Fremde begraben zu sein, empfand man wie eine Verbannung (Olam ha-Tanach). Auch der alte Barsillai möchte beim Grab seiner Eltern sterben (19,38).
@@ -246,12 +246,12 @@ Der Gegner erinnert stark an Goliat: ein Riese mit schweren Waffen, aus derselbe
 - *Was hatten Riesen bei den Philistern zu suchen?* Vermutlich dienten sie dort für Sold. Das nimmt Bazak an, denn die Refaïm waren kein Volk der Philister, sondern lebten einst östlich des Jordan (Dtn 2,11).
 - *Was bedeutet der Name?* *Jischbi be-Now* (וְיִשְׁבִּי בְּנֹב) ist rätselhaft. Alter hält den Text hier für schlecht überliefert. Im Midrasch wird der Name zu einem Satz: ein Mann, der „wegen Nov“ kommt. David war mitschuldig am Tod der Priester von Nov, und deshalb geriet er in Gefahr (bei Bazak und Daʿat Mikra; siehe zu 1 Sam 22,22).
 - *Hat der Kampf etwas mit der Geschichte davor zu tun?* Bazak meint ja. David hatte die Toten aus Schauls Familie vergessen und kam nun selbst fast um. Weil er das Versäumte nachgeholt hatte, wurde er gerettet. Der Text stellt die beiden Berichte nur nebeneinander.
-- *Was ist ein „kajin“?* Das Wort *keno* (קֵינוֹ) gibt es so nur hier. Meist denkt man an den Speer oder die Speerspitze (Daʿat Mikra, Bazak). So übersetzt auch die Septuaginta. Ralbag erwägt außerdem einen Helm. Dreihundert Schekel sind etwa dreieinhalb Kilogramm, halb so viel wie Goliats Speerspitze (1 Sam 17,7).
+- *Was ist ein „kajin“?* Das Wort *keno* (קֵינוֹ) gibt es so nur hier. Meist denkt man an den Speer oder die Speerspitze (Daʿat Mikra, Bazak). So übersetzt auch die Septuaginta (τοῦ δόρατος). Ralbag erwägt außerdem einen Helm. Dreihundert Schekel sind etwa dreieinhalb Kilogramm, halb so viel wie Goliats Speerspitze (1 Sam 17,7).
 - *Was war „neu“ an ihm?* Im Hebräischen steht nur „gegürtet mit einer neuen“, *chagur chadascha* (חָגוּר חֲדָשָׁה).
   - Ein neues Schwert: So Radak (bei Daʿat Mikra). Auch die Peschitta ergänzt „Schwert“.
   - Ein neuer Waffengürtel: Das nennt Daʿat Mikra als zweite Möglichkeit.
-  - Eine Keule: So die Septuaginta.
-- *Eine zweite griechische Fassung:* In der Septuaginta steht am Ende von V. 11 ein Satz, der dort nicht passt: Sie wurden müde, und es ergriff sie „Dan, der Sohn des Joa, von den Nachkommen der Riesen“. Das sieht aus wie eine andere Übersetzung von V. 15–16, die an die falsche Stelle geriet.
+  - Eine Keule (κορύνην): So die Septuaginta.
+- *Eine zweite griechische Fassung:* In der Septuaginta steht am Ende von V. 11 ein Satz, der dort nicht passt: Sie wurden müde, und es ergriff sie „Dan, der Sohn des Joa, von den Nachkommen der Riesen“ (ἐκ τῶν ἀπογόνων τῶν γιγάντων). Das sieht aus wie eine andere Übersetzung von V. 15–16, die an die falsche Stelle geriet.
 
 **17 Da half ihm Awischai, der Sohn Zerujas. Er schlug den Philister und tötete ihn. Damals schworen Davids Männer: „Du ziehst nicht mehr mit uns in den Kampf, damit du die Leuchte Israels nicht auslöschst!“**
 Zum ersten Mal muss ein anderer David retten.
@@ -265,7 +265,7 @@ Zum ersten Mal muss ein anderer David retten.
 **18 Danach gab es wieder Krieg mit den Philistern, in Gow. Damals erschlug Sibbechai aus Chuscha den Saf, einen von den Nachkommen des Rafa.**
 Ab jetzt kämpfen Davids Männer ohne ihn (Daʿat Mikra).
 - *Wer war Sibbechai?* *Sibbechai* (סִבְּכַי) kam aus Chuscha, einem Ort nahe bei Betlehem, also aus Davids engerer Heimat (Daʿat Mikra, Olam ha-Tanach). Später führte er eine von Davids zwölf Monatsabteilungen (1 Chr 27,11). In 23,27 heißt wohl derselbe Mann Mewunnai, *Mewunnai* (מְבֻנַּי).
-- *Wo lag Gow?* Das weiß niemand. *Gow* (hier בְּגוֹב, „in Gow“) kommt nur in V. 18–19 vor. In 1 Chr 20,4 steht dafür „in Geser“, *be-Geser* (בְּגֶזֶר). Vielleicht lag Gow in dessen Gebiet (Daʿat Mikra). Radak meint, der Ort habe zwei Namen gehabt. Die Septuaginta verlegt den Kampf nach Gat.
+- *Wo lag Gow?* Das weiß niemand. *Gow* (hier בְּגוֹב, „in Gow“) kommt nur in V. 18–19 vor. In 1 Chr 20,4 steht dafür „in Geser“, *be-Geser* (בְּגֶזֶר). Vielleicht lag Gow in dessen Gebiet (Daʿat Mikra). Radak meint, der Ort habe zwei Namen gehabt. Die Septuaginta verlegt den Kampf nach Gat (ἐν Γεθ).
 - *Heißt der Riese überall gleich?* Hier *Saf* (סַף), in 1 Chr 20,4 *Sippai* (סִפַּי). Mehr erfährt man über ihn nicht.
 
 **19 Wieder gab es Krieg mit den Philistern in Gow. Elchanan, der Sohn von Jaare-Orgim aus Betlehem, erschlug Goliat aus Gat. Dessen Speerschaft war wie ein Weberbaum.**
@@ -274,7 +274,7 @@ Einer der meistbesprochenen Sätze des Buches. Denn Goliat aus Gat hat doch Davi
 - *Hat man die Tat einfach auf David übertragen?* Das ist unter Forschern verbreitet. Ein Schreiber, der David rühmen wollte, habe ihm Elchanans Sieg gegeben. Olam ha-Tanach fragt dagegen: Warum hätte derselbe Verfasser dann Elchanans Tat stehen lassen? Er wird beide für wahr gehalten haben. Dazu passt, dass in 1 Sam 17 fast immer nur „der Philister“ steht und selten der Name Goliat.
 - *Was für ein Name ist Jaare-Orgim?* *Orgim* (אֹרְגִים) heißt „Weber“, und das Wort steht am Ende des Verses noch einmal.
   - Ein Beruf: So Daʿat Mikra. Die Familie webte. In Jehuda gab es ganze Sippen, die von feinen Stoffen lebten (1 Chr 4,21).
-  - Ein Versehen beim Abschreiben: So Alter und Olam ha-Tanach. Das Wort sei vom Versende nach vorn gerutscht. In 1 Chr 20,5 heißt der Vater nur Jair, *Jair* (יָעִיר). In der Septuaginta steht „Weber“ allerdings auch schon im Namen.
+  - Ein Versehen beim Abschreiben: So Alter und Olam ha-Tanach. Das Wort sei vom Versende nach vorn gerutscht. In 1 Chr 20,5 heißt der Vater nur Jair, *Jair* (יָעִיר). In der Septuaginta steht „Weber“ allerdings auch schon im Namen (Αριωργιμ).
 - *Was heißt Elchanan?* *Elchanan* (אֶלְחָנָן) bedeutet „Gott war gnädig“ (Daʿat Mikra). Unter Davids Helden steht noch ein Elchanan aus Betlehem. Dessen Vater heißt aber Dodo (23,24).
 - *Was hat ein Speer mit einem Weberbaum zu tun?* Der Weberbaum, *menor orgim* (hier כִּמְנוֹר אֹרְגִים), war ein dicker Stab am Webstuhl. Ralbag denkt an seine Dicke. Der Archäologe Yigael Yadin denkt an seine Schlaufen: Auch an den Speerschaft war eine Schnur gebunden, mit der man weiter werfen konnte. So machten es Krieger der ägäischen Welt (bei Olam ha-Tanach). Mehr zu 1 Sam 17,7.
 

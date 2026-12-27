@@ -34,7 +34,7 @@ Schlagworte: Schreibung · Verbstämme
 
 **Für Fortgeschrittene**
 
-- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage. Die Septuaginta sagt wohl „geschlagen vom“ Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
+- **„Durch die Hand des EWIGEN“** (be-jad, בְיַד): Raschbam denkt an einen natürlichen Tod im Alter, ohne Hunger. So auch Luzzatto, Cassuto und Sarna. Daʿat Mikra denkt eher an eine Plage. Die Septuaginta sagt wohl „geschlagen vom“ (πληγέντες ὑπό) Ewigen. **Davon hängt ab, ob sie sich einen ruhigen Tod wünschen oder lieber eine Plage als den Hunger.**
 - **„Bis wir satt waren“** (la-sowa, לָשֹׂבַע): Wörtlich „zur Sättigung“. Dieselbe Wurzel kehrt in den Versen 8 und 12 in der Antwort wieder.
 
 Schlagworte: Wunsch · Übersetzungsfrage
@@ -50,7 +50,8 @@ Schlagworte: Wunsch · Übersetzungsfrage
 
 - **„Ob es geht … oder nicht“** (ha-jelech … im lo, הֲיֵלֵךְ … אִם־לֹא): Eine abhängige Doppelfrage. *Ha-* leitet den ersten Teil ein, *im* den zweiten. So steht es nach „prüfen“ und „erkennen“ (Joüon S. 575).
 - **Worin besteht die Prüfung?** (anassennu, אֲנַסֶּנּוּ) Raschi zur Stelle: im Halten der Regeln für das Manna, also nichts übrig lassen und am Schabbat nicht sammeln. Raschbam: in der Abhängigkeit selbst. Weil sie jeden Tag auf Gott schauen müssen, lernen sie, ihm zu vertrauen.
-- **„Meine Weisung“** (torati, תוֹרָתִי): *Tora* ist hier noch kein Buchtitel, sondern „Weisung, Lehre“. So übersetzen Zunz-Bibel, Goldschmidt und Buber-Rosenzweig.
+- **„Meine Weisung“** (torati, תוֹרָתִי): *Tora* ist hier noch kein Buchtitel, sondern „Weisung, Lehre“. Sarna lässt offen, ob nur die Regeln für das Manna gemeint sind oder Gottes Gesetze überhaupt.
+- **Übersetzungen:** „Weisung“: Buber-Rosenzweig, ähnlich Propp. „Lehre“: Hirsch, Alter. „Anweisungen“, in der Mehrzahl: NJPS.
 
 Schlagworte: Frage
 
@@ -63,8 +64,8 @@ Schlagworte: Frage
 
 **Für Fortgeschrittene**
 
-- **Auftrag oder Wunder?** (we-haja mischne, וְהָיָה מִשְׁנֶה) Man kann hören: „es *soll* das Doppelte sein“. Dann sollen sie doppelt sammeln. Man kann auch hören: „es *wird* das Doppelte sein“. So Raschi zur Stelle: Sie sammeln wie immer, und erst beim Messen zu Hause zeigt sich die doppelte Menge. **Davon hängt ab, ob das Volk am sechsten Tag mehr sammelt oder mehr findet.**
-- **Übersetzungen:** „Soll“ oder „sei“: Philippson, Goldschmidt. „Wird“: Mendelssohn, Zunz-Bibel, Hirsch, Buber-Rosenzweig.
+- **Auftrag oder Wunder?** (we-haja mischne, וְהָיָה מִשְׁנֶה) Man kann hören: „es *soll* das Doppelte sein“. Dann sollen sie doppelt sammeln. Man kann auch hören: „es *wird* das Doppelte sein“. So Raschi zur Stelle: Sie sammeln wie immer, und erst beim Messen zu Hause zeigt sich die doppelte Menge. Sarna widerspricht: Der Satz sei verkürzt und verlange, doppelt zu sammeln und zuzubereiten. Für das Wunder müsste es *we-haja le-mischne* heißen. **Davon hängt ab, ob das Volk am sechsten Tag mehr sammelt oder mehr findet.**
+- **Übersetzungen:** Was tun sie am Freitag mit dem Manna? Sie „bereiten es zu“: Hirsch, Alter. Sie „richten es vor“: Buber-Rosenzweig, ähnlich Propp. Er betont, dass *hechin* nicht „kochen“ heißt, sondern „herrichten“. Sie „teilen es ein“: NJPS.
 
 Schlagworte: Übersetzungsfrage
 
@@ -92,8 +93,9 @@ Schlagworte: Betonung · Wortstellung
 **Für Fortgeschrittene**
 
 - **„Ihr murrt“ oder „ihr hetzt auf“?** Geschrieben steht תלונו, gelesen wird *tallinu* (תַלִּינוּ), Hifil. Raschi zur Stelle achtet auf den Unterschied. Der Hifil heiße: Ihr bringt *andere* zum Murren, eure Frauen und Kinder.
-- **Übersetzungen:** „Dass ihr murrt“ oder ähnlich: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „Murren *anregt*“: Hirsch.
-- **„Die Herrlichkeit des EWIGEN“** (kewod JHWH, כְּבוֹד יְהוָה): *Kawod* kommt von „schwer sein“. Hier ist wohl noch nicht die Erscheinung in der Wolke von Vers 10 gemeint, sondern das Manna am Morgen. So Raschi, Raschbam und Luzzatto.
+- **Übersetzungen:** „Murrt“ oder „klagt“: Buber-Rosenzweig, Alter, Propp, NJPS. „Murren *anregt*“: Hirsch.
+- **„Die Herrlichkeit des EWIGEN“** (kewod JHWH, כְּבוֹד יְהוָה): *Kawod* kommt von „schwer sein“. Hier ist wohl noch nicht die Erscheinung in der Wolke von Vers 10 gemeint, sondern das Manna am Morgen. So Raschi, Raschbam und Luzzatto. Propp widerspricht: Dasselbe Wort könne in Vers 7 und Vers 10 kaum zweierlei meinen.
+- **Übersetzungen:** „Herrlichkeit“: Hirsch, Alter, Propp. „Erscheinung“: Buber-Rosenzweig. „Gegenwart“: NJPS. Sarna begründet das: Der Sinn von *kawod* hänge vom Zusammenhang ab. Hier zeige sich Gott darin, wie er sein Volk versorgt.
 
 Schlagworte: Verbstämme · Schreibung
 
@@ -105,10 +107,17 @@ Schlagworte: Verbstämme · Schreibung
 
 **Für Fortgeschrittene**
 
-- **Ein Satz ohne Hauptsatz:** Der Vers beginnt „wenn der EWIGE euch gibt“ (be-tet, בְּתֵת), aber es folgt kein „dann“. Die Übersetzer helfen sich verschieden.
-- **Übersetzungen:** Ein Hauptsatz wird ergänzt, „dieses wird geschehen“: Mendelssohn. „Was sind wir?“ wird der Hauptsatz: „*Wenn* er euch gibt …, was sind *dann* wir“: Zunz-Bibel, Hirsch. Der Satz bleibt offen: Philippson, Goldschmidt, Buber-Rosenzweig.
+- **Ein Satz ohne Hauptsatz:** Der Vers beginnt „wenn der EWIGE euch gibt“ (be-tet, בְּתֵת), aber es folgt kein „dann“. Alter hört darin Mosches Erregung und verweist auf Benno Jacob. Propp hält auch einen alten Schreibfehler für möglich.
+- **Übersetzungen:** „Was sind wir?“ wird der Hauptsatz: „*Wenn* Gott euch gibt …, was sind *da* wir“: Hirsch, ähnlich die NJPS. Der Satz bleibt zerrissen, wie im Hebräischen: Buber-Rosenzweig, Alter, Propp.
 - **„Nicht gegen uns … sondern gegen den EWIGEN“** (lo alenu … ki al, לֹא־עָלֵינוּ … כִּי עַל): *Ki* nach einer Verneinung heißt „sondern“.
-- **„Gegen ihn“** (alaw, עָלָיו): Die Septuaginta las wohl *alenu*, „gegen *uns*“. Der hebräische Text sagt schon hier, wen das Murren wirklich trifft.
+- **„Gegen ihn“** (alaw, עָלָיו): Schon hier sagt der hebräische Text, wen das Murren wirklich trifft. Die Septuaginta liest anders (siehe unten).
+
+**Für Profis**
+
+- **Murren sie „gegen ihn“ oder „gegen uns“?**
+  - *Lesarten:* „Gegen ihn“, also gegen Gott (עליו), hat der hebräische Text. Die Septuaginta sagt „gegen *uns*“ (καθ’ ἡμῶν). Dahinter könnte עלינו stehen.
+  - *Wie kam es dazu?* „Gegen uns“ steht kurz davor in Vers 7 und noch einmal am Ende dieses Verses. Von dort ist es nach Propp wohl eingedrungen.
+  - *Urteil:* Propp bleibt beim hebräischen Text.
 
 Schlagworte: Satzbau · Textvarianten
 
@@ -136,6 +145,7 @@ Schlagworte: Wortwahl
 
 - **„Und siehe“** (we-hinne, וְהִנֵּה): *Hinne* zeigt, was die Menschen jetzt sehen.
 - **„Sie erschien in der Wolke“** (nira be-anan, נִרְאָה בֶּעָנָן): Nifal von „sehen“, also „sie ließ sich sehen“. „Wolke“ hat hier den Artikel, zu erkennen am Vokal nach dem Bet. Es ist also eher die schon bekannte Wolke aus 13,21 als irgendeine.
+- **Übersetzungen:** „In *der* Wolke“: Hirsch, Buber-Rosenzweig, Alter, Propp. „In *einer* Wolke“: Septuaginta (ἐν νεφέλῃ), NJPS. Die Konsonanten erlauben beides, nur die Vokale entscheiden. Sarna verbessert in seinem Kommentar die NJPS: Es sei *die* leuchtende Wolke, die Jisrael begleitet. **Davon hängt ab, ob das Volk etwas Bekanntes sieht oder etwas Neues.**
 
 Schlagworte: Artikel
 
@@ -154,7 +164,7 @@ Schlagworte: Artikel
 **Für Fortgeschrittene**
 
 - **„Zwischen den beiden Abenden“** (ben ha-arbajim, בֵּין הָעַרְבַּיִם): *Arbajim* ist eine Zweizahl von „Abend“. Dieselbe Angabe steht in 12,6 beim Pessachopfer. Mosche hatte in Vers 8 einfach „am Abend“ gesagt.
-- **Übersetzungen:** „*Zwischen*“ den Abenden: Hirsch, Buber-Rosenzweig. „*Gegen* Abend“: Mendelssohn, Zunz-Bibel, Philippson, ähnlich Goldschmidt. „Zwischen den Sonnen“: Targum Onkelos.
+- **Übersetzungen:** „*Zwischen*“ den Abenden: Hirsch, Buber-Rosenzweig, Propp. „Zwischen den Sonnen“: Targum Onkelos. „In der *Dämmerung*“: Alter, ebenso Sarna. „Am Abend“: NJPS.
 
 Schlagworte: Zeitangaben
 
@@ -182,10 +192,21 @@ Schlagworte: Tiere · Wortwahl
 **Für Fortgeschrittene**
 
 - **Ein Wort, das nur hier steht** (mechuspas, מְחֻסְפָּס): Die Form ist ein passives Partizip. Der letzte Wurzelbuchstabe ist verdoppelt, ein sehr seltener Bau. Gesenius leitet es von „schälen, schuppen“ ab (§ 55k). Dann ist es „schuppig, flockig“. So auch Sarna und Alter. HALOT vergleicht ein arabisches Verb für das Knistern von gefrorenem Schnee: „knisternd“. Luzzatto versteht „körnig“.
-- **Oder kein Bild vom Aussehen?** Raschi zur Stelle erklärt zuerst „aufgedeckt“: Der Tau ist fort, und das Manna liegt frei. Ähnlich Cassuto. Raschi erwägt auch „wie in einer Dose“, zwischen zwei Schichten Tau. Raschbam schließt nur aus dem Zusammenhang: „verstreut“. Die Septuaginta sagt „wie Koriander, weiß“, wohl nach Vers 31. **Davon hängt ab, ob das Wort beschreibt, wie das Manna *aussah*, oder nur, dass es *sichtbar wurde*.**
-- **Übersetzungen:** „Geschält“: Targum Onkelos. „Schuppig“: Zunz-Bibel, Philippson, Buber-Rosenzweig. „Gekörnt“ oder „körnig“: Mendelssohn, Goldschmidt. „Völlig Enthülltes“: Hirsch.
+- **Oder kein Bild vom Aussehen?** Raschi zur Stelle erklärt zuerst „aufgedeckt“: Der Tau ist fort, und das Manna liegt frei. Ähnlich Cassuto. Raschi erwägt auch „wie in einer Dose“, zwischen zwei Schichten Tau. Raschbam schließt nur aus dem Zusammenhang: „verstreut“. Die Septuaginta sagt „wie Koriander, weiß“ (ὡσεὶ κόριον λευκόν), wohl nach Vers 31. **Davon hängt ab, ob das Wort beschreibt, wie das Manna *aussah*, oder nur, dass es *sichtbar wurde*.**
+- **Übersetzungen:** „Geschält“: Targum Onkelos. „Schuppig“ oder „flockig“: Buber-Rosenzweig, Alter, NJPS. „Völlig Enthülltes“: Hirsch. „Fein wie Raureif“: Propp. Er folgt einer Rolle aus Qumran (siehe unten).
 
-Schlagworte: Seltenes Wort · Übersetzungsfrage
+**Für Profis**
+
+- **Fiel ein Satz aus?**
+  - *Lesarten:* Im hebräischen Text endet Vers 13 mit der „Tauschicht rings um das Lager“, und Vers 14 beginnt: „Die Tauschicht stieg auf.“ Die Septuaginta erwähnt den Tau nur einmal: Am Morgen, „als der Tau rings um das Lager aufhörte“ (καταπαυομένης τῆς δρόσου), lag da etwas Feines.
+  - *Wie kam es dazu?* „Tauschicht“ (שכבת הטל) steht zweimal kurz nacheinander. Das Auge eines Schreibers konnte vom ersten zum zweiten Mal springen. Oder der Übersetzer zog beide Sätze zusammen.
+  - *Urteil:* Propp hält mit J. W. Wevers das Zusammenziehen für wahrscheinlicher. Den Augensprung schließt er nicht aus.
+- **„Fein, schuppig“ oder „fein wie …“?**
+  - *Lesarten:* Der hebräische Text hat *mechuspas* (מחספס). In einer Rolle aus Qumran (1QExod) steht am Anfang ein Kaf statt des Mem (כחספס): „fein *wie* …“. Die Septuaginta sagt „fein wie Koriander, weiß“ (λεπτὸν ὡσεὶ κόριον λευκόν).
+  - *Wie kam es dazu?* Der Unterschied zur Rolle ist ein einziger Buchstabe. Mit „wie“ sind beide Hälften gleich gebaut: „fein wie Raureif, fein wie Frost“. Die Septuaginta umschreibt nach Vers 31 und Numeri 11,7 (Propp mit Wevers).
+  - *Urteil:* Propp folgt der Rolle, weil das Satzpaar so besser zusammenpasst. Er gibt aber zu, dass man sie auch für eine Erleichterung halten kann (siehe Karte „Textzeugen und Abschreibfehler“).
+
+Schlagworte: Seltenes Wort · Übersetzungsfrage · Textvarianten
 
 ## Exodus 16,15
 
@@ -198,7 +219,8 @@ Schlagworte: Seltenes Wort · Übersetzungsfrage
 
 - **„Man hu“** (מָן הוּא): „Was“ heißt sonst *ma*, so auch wenige Wörter später: *ma hu* (מַה־הוּא). *Man* mit diesem Sinn steht im Tanach nur hier. Waltke hält es für eine Form der Volkssprache (S. 329). HALOT nennt ähnliche Fragewörter in verwandten Sprachen.
 - **Die Begründung entscheidet mit:** „*Denn* sie wussten nicht, was es war.“ Das passt gut zu einer Frage. Raschbam erklärt: Mosche schrieb das fremde Wort so auf, wie das Volk es sagte, damit man versteht, woher der Name kommt. Raschi zur Stelle versteht dagegen eine Aussage: „Es ist eine *zubereitete Speise*.“ Er verweist auf *wajeman*, „er teilte zu“, in Daniel 1,5. Dann heißt der Nachsatz: Sie wussten den Namen nicht. **Davon hängt ab, ob der Name „Manna“ aus einer Frage entstand oder „Zuteilung, Gabe“ bedeutet.**
-- **Übersetzungen:** Eine Frage: Mendelssohn, Philippson, Goldschmidt, Buber-Rosenzweig, HALOT. Eine Aussage: Zunz-Bibel („Man ist das!“), Hirsch („Eine Gabe“).
+- **Übersetzungen:** Eine Frage: Buber-Rosenzweig, Alter, NJPS, HALOT. Eine Aussage: Hirsch („Eine Gabe“). Ein Scherz mit dem Fragewort: „Das ist *Was*“: Propp. Er vergleicht Odysseus, der sich „Niemand“ nennt.
+- **Und die wirkliche Herkunft?** Alter und Propp halten den Gleichklang mit „was“ für ein Wortspiel. Das Wort selbst komme eher von einer Wurzel, die im Arabischen „nähren, versorgen“ heißt.
 
 Schlagworte: Wortspiel · Übersetzungsfrage
 
@@ -245,8 +267,6 @@ Schlagworte: Verbstämme
 
 - **„Niemand lasse übrig!“** (isch al joter, אִישׁ אַל־יוֹתֵר): Wörtlich „ein Mann, nicht lasse er übrig“. „Mann“ mit Verneinung heißt „niemand“. *Joter* ist Hifil von יתר, „übrig lassen“, in der kurzen Form des Verbots (siehe Karte „Jussiv: „es werde““).
 
-**Für Fortgeschrittene**
-
 ## Exodus 16,20
 
 **Für Anfänger**
@@ -257,7 +277,7 @@ Schlagworte: Verbstämme
 **Für Fortgeschrittene**
 
 - **„Es wurde zu Würmern“** (wajarum tolaʿim, וַיָּרֻם תּוֹלָעִים): Die Form ist doppelt auffällig. Man könnte an *rum*, „sich erheben“, denken. HALOT nimmt aber eine eigene Wurzel רמם an, „verfaulen“. Das kurze u in der unbetonten Schlusssilbe gibt es bei solchen Verben sonst nicht (Gesenius § 67n). „Würmer“ steht ohne „von“ oder „zu“ daneben. Es nennt das Ergebnis: Das Manna verdarb, *so dass es Würmer wurde* (Gesenius § 121f). Raschi zur Stelle und Sarna hören *rimma*, „Made“, aus Vers 24.
-- **Übersetzungen:** „Würmer *krochen heraus*“: Mendelssohn, Philippson. Es „wimmelte“: Zunz-Bibel. Es „ward voll“: Goldschmidt. „Da *erhob* es sich in Würmer“, also von *rum*: Hirsch. „Es würmte Maden hervor“: Buber-Rosenzweig.
+- **Übersetzungen:** Es „brachte Würmer hervor“: Alter, Propp, ähnlich Buber-Rosenzweig („es würmte Maden hervor“). Es „wurde von Maden befallen“: NJPS. „Da *erhob* es sich in Würmer“, also von *rum*: Hirsch. Es „kochte Würmer aus“ (ἐξέζεσεν): Septuaginta.
 - **Verkehrte Reihenfolge:** Erst Würmer, dann Gestank. Raschi nennt das einen „umgekehrten Vers“, denn in Wirklichkeit stinkt es zuerst. Vers 24 hat die natürliche Folge.
 
 Schlagworte: Seltene Formen · Übersetzungsfrage
@@ -272,9 +292,16 @@ Schlagworte: Seltene Formen · Übersetzungsfrage
 **Für Fortgeschrittene**
 
 - **Einmal oder immer wieder?** (we-cham, וְחַם) Mit „sie sammelten“ (wajilketu, וַיִּלְקְטוּ) beginnt der Vers wie eine Erzählung. Dann folgen zwei Verben im Perfekt mit „und“. So beschreibt man, was sich wiederholt: „*Sooft* die Sonne heiß wurde, schmolz es.“
-- **„Sonne“** (schemesch, הַשֶּׁמֶשׁ): Hier mit männlichem Verb. Der samaritanische Text hat das weibliche *we-chamma*. Beides kommt bei diesem Wort vor.
+- **„Sonne“** (schemesch, הַשֶּׁמֶשׁ): Hier mit männlichem Verb. Das Wort kann auch weiblich sein (siehe unten).
 
-Schlagworte: Tempus · Wortgeschlecht
+**Für Profis**
+
+- **Ein He zu viel oder zu wenig?**
+  - *Lesarten:* „Und heiß wurde die Sonne“: Der hebräische Text hat das Verb männlich (וחם השמש). Der Samaritaner hat es weiblich (וחמה השמש).
+  - *Wie kam es dazu?* Das nächste Wort beginnt mit He. Zwei He nebeneinander schreibt man leicht nur einmal, eines schreibt man leicht doppelt. Beides kann hier geschehen sein.
+  - *Urteil:* Offen. Propp nennt beide Wege. Am Sinn ändert sich nichts, denn „Sonne“ kann männlich und weiblich sein.
+
+Schlagworte: Tempus · Wortgeschlecht · Textvarianten
 
 ## Exodus 16,22
 
@@ -286,6 +313,7 @@ Schlagworte: Tempus · Wortgeschlecht
 **Für Fortgeschrittene**
 
 - **„Zwei des Omer“** (schene ha-omer, שְׁנֵי הָעֹמֶר): Nach „zwei“ erwartet man die Mehrzahl. Gesenius umschreibt darum: „das Doppelte des Omer“ (§ 134e). Joüon hält die Wendung für wohl fehlerhaft (S. 492).
+- **Übersetzungen:** Zwei Omer „für den Einen“ (la-echad, לָאֶחָד): also je *Person*: Hirsch, Alter, NJPS. Für den einen *Tag*, also das Doppelte der Menge von gestern: Propp.
 - **Was melden die Fürsten?** Das Verb „sie meldeten“ (wajaggidu, וַיַּגִּידוּ) hat kein Objekt. Raschbam ergänzt: dass sie doppelt so viel *fanden*. Auch Raschi versteht „sie sammelten doppelt“ so: Erst beim Messen merkten sie es. Mosche hatte ihnen die Ankündigung aus Vers 5 nach beiden noch nicht weitergegeben.
 
 Schlagworte: Zahlen und Maße
@@ -300,7 +328,7 @@ Schlagworte: Zahlen und Maße
 **Für Fortgeschrittene**
 
 - **Schabbaton** (שַׁבָּתוֹן): Eine Ableitung von *schabbat*. HALOT versteht: ein besonders streng gehaltener oder festlich begangener Ruhetag. Sonst steht das Wortpaar umgekehrt: *schabbat schabbaton*, zum Beispiel in 31,15. Die Masora hält fest: Nur hier geht *schabbaton* voran (Berlin, Ms. or. quart. 9).
-- **Übersetzungen:** Zweimal dasselbe Wort, „Ruhetag“: Mendelssohn, Philippson. „Feier“: Zunz-Bibel, Buber-Rosenzweig. Zwei verschiedene Wörter: Goldschmidt („Ruhefeier“, „heiliger Sabbath“), Hirsch („Werkstillstand“, der einen Schabbat *begeht*).
+- **Übersetzungen:** Zweimal derselbe Wortstamm: Buber-Rosenzweig („ein Feiern, Feier“), Propp. Zwei verschiedene Wörter: Alter und NJPS („Ruhetag“, „heiliger Schabbat“), Hirsch („Werkstillstand“, der einen Schabbat *begeht*).
 - **Ein ungewöhnlicher Befehl** (efu, אֵפוּ): Der erste Vokal ist länger als sonst (Gesenius § 76d). Raschbam erklärt das mit dem trennenden Akzent. Er vergleicht *hewu* in Hosea 4,18.
 
 Schlagworte: Schabbat · Seltene Formen
@@ -329,7 +357,14 @@ Schlagworte: Wortwahl
 - **Dreimal „heute“** (ha-jom, הַיּוֹם): Wörtlich „der Tag“. Raschi zur Stelle fragt, wozu das dritte „heute“ dient. Seine Antwort: Nur *heute* findet ihr nichts, morgen fällt das Manna wieder.
 - **„Schabbat ist heute für den EWIGEN“** (schabbat ha-jom la-, שַׁבָּת הַיּוֹם לַיהוָה): Ein Satz ohne Verb. „Schabbat“ steht vorn, denn das ist die Neuigkeit.
 
-Schlagworte: Wiederholung · Schabbat
+**Für Profis**
+
+- **Ein „heute“ zu viel?**
+  - *Lesarten:* Dreimal „heute“ (היום) haben der hebräische Text und der Samaritaner. In der Septuaginta steht es nur zweimal (σήμερον). Der letzte Satz heißt dort: „Es wird auf dem Feld nicht gefunden werden.“
+  - *Wie kam es dazu?* Propp vermutet zwei alte Fassungen mit je zwei „heute“. In der einen stand das Wort vor „für den EWIGEN“, in der anderen danach. Der hebräische Text hätte beide vereint.
+  - *Urteil:* Offen. Wevers zieht den hebräischen Text vor. Propp hat seine Zweifel, übersetzt aber ebenfalls dreimal „heute“.
+
+Schlagworte: Wiederholung · Schabbat · Textvarianten
 
 ## Exodus 16,26
 
@@ -390,7 +425,7 @@ Schlagworte: Klang · Schabbat
 
 **Für Fortgeschrittene**
 
-- **Übersetzungen:** „Ruhte“: Mendelssohn, Philippson, Goldschmidt. „Feierte“: Zunz-Bibel, Buber-Rosenzweig. „Hielt mit aller Tätigkeit inne“, nach dem Grundsinn „aufhören“: Hirsch.
+- **Übersetzungen:** „Feierte“: Buber-Rosenzweig. „Hielt mit aller Tätigkeit inne“: Hirsch. Nach dem Grundsinn „aufhören“ auch Alter und Propp. Propp hört den Anklang an Genesis 2,2: Das Volk tut es Gott gleich. „Blieb untätig“: NJPS.
 
 Schlagworte: Schabbat
 
@@ -398,18 +433,25 @@ Schlagworte: Schabbat
 
 **Für Anfänger**
 
-- **„Man“** (man, מָן): Der Name greift auf die Frage in Vers 15 zurück. Das deutsche „Manna“ kommt über die griechische Form.
+- **„Man“** (man, מָן): Der Name greift auf die Frage in Vers 15 zurück. Das deutsche „Manna“ kommt über die griechische Form (μάννα).
 - **„Wie Koriandersamen“** (ke-sera gad, כְּזֶרַע גַּד): *Gad* ist hier eine Pflanze. In diesem Sinn steht das Wort nur noch in Numeri 11,7, wieder beim Manna.
 
 **Für Fortgeschrittene**
 
 - **Was ist „weiß“?** (lawan, לָבָן) Das Wort steht direkt hinter „Koriandersamen“. Raschi und Raschbam wenden ein, dass dieser Samen nicht weiß ist. Verglichen werde nur die runde Form: Das Manna war rund wie Koriander, *und* es war weiß.
-- **Übersetzungen:** „Wie *weißer* Koriandersamen“: Zunz-Bibel. „Wie Koriandersamen, weiß“, mit Komma getrennt: Mendelssohn, Philippson, Goldschmidt.
+- **Übersetzungen:** „Wie *weißer* Koriandersamen“: Propp. Koriander sei zwar nicht weiß, sähe aber wie Manna aus, wenn er es wäre. „Wie Koriandersamen, weiß“, mit Komma getrennt: Alter, NJPS.
 - **„Wie Zappichit in Honig“** (ke-zappichit bi-dwasch, כְּצַפִּיחִת בִּדְבָשׁ): Das Wort steht nur hier. HALOT, Luzzatto und Daʿat Mikra denken an einen dünnen, flachen Fladen. Raschi zur Stelle: Teig, in Honig gebraten. Sarna hält es für ungeklärt.
-- **Übersetzungen:** „Kuchen“: Mendelssohn, Zunz-Bibel, Philippson. „Scheibenkuchen“: Buber-Rosenzweig. „Honiggebäck“: Goldschmidt. „Feinstes Mehl“: Hirsch.
-- **„Haus Jisrael“** (bet jisrael, בֵית־יִשְׂרָאֵל): Septuaginta und Peschitta sagen „die *Söhne* Jisraels“. Cassuto hört in „Haus“ auch die späteren Generationen.
+- **Übersetzungen:** „Scheibenkuchen“: Buber-Rosenzweig. Eine dünne „Waffel“: Alter, Propp, NJPS. Propp denkt an eine Wurzel für „flach“. „Feinstes Mehl“: Hirsch.
+- **„Haus Jisrael“** (bet jisrael, בֵית־יִשְׂרָאֵל): Sonst heißt es im Kapitel „*Söhne* Jisraels“ (siehe unten). Cassuto hört in „Haus“ auch die späteren Generationen.
 
-Schlagworte: Seltenes Wort · Pflanzen
+**Für Profis**
+
+- **„Haus Jisrael“ oder „Söhne Jisraels“?**
+  - *Lesarten:* „Haus“ (בית) haben der hebräische Text, der Samaritaner und zwei Rollen aus Qumran (4QpaleoGen-Exodˡ, 4QpaleoExodᵐ). „Söhne“ (οἱ υἱοί, בני) sagen die Septuaginta, die Peschitta und einige hebräische Handschriften.
+  - *Wie kam es dazu?* „Söhne Jisraels“ ist im Kapitel die übliche Wendung. Ein Schreiber glich das seltene „Haus“ leicht daran an.
+  - *Urteil:* Propp zieht „Haus“ als die schwierigere Lesart vor. Ganz sicher ist er nicht.
+
+Schlagworte: Seltenes Wort · Pflanzen · Textvarianten
 
 ## Exodus 16,32
 
@@ -420,8 +462,19 @@ Schlagworte: Seltenes Wort · Pflanzen
 
 **Für Fortgeschrittene**
 
-- **„Ein Omer voll“** (melo ha-omer, מְלֹא הָעֹמֶר): „Die Fülle des Omer“, ein Nomen. Damit fehlt dem Satz ein Verb. Der samaritanische Text hat einen Befehl: *milʾu*, „*füllt* den Omer!“. Zunz-Bibel, Hirsch und Goldschmidt ergänzen „bleibe“, Mendelssohn und Philippson „sei“ oder „soll sein“.
-- **Wer ist „ich“?** Mosche redet, aber „ich gab euch zu essen“ sagt Gott. Mosche führt den Befehl wörtlich an. Die Septuaginta glättet: „das *ihr gegessen habt* …, als der Ewige euch herausführte“.
+- **„Ein Omer voll“** (melo ha-omer, מְלֹא הָעֹמֶר): „Die Fülle des Omer“, ein Nomen. Damit fehlt dem Satz ein Verb. Hirsch ergänzt „bleibe“, die NJPS „werde aufbewahrt“. Andere alte Texte haben einen Befehl (siehe unten).
+- **Wer ist „ich“?** Mosche redet, aber „ich gab euch zu essen“ sagt Gott. Mosche führt den Befehl wörtlich an. Die Septuaginta lässt Mosche selbst sprechen (siehe unten).
+
+**Für Profis**
+
+- **„Ein Omer voll“ oder „füllt den Omer“?**
+  - *Lesarten:* Der hebräische Text hat ein Nomen: „die Fülle“ (מלא). Einen Befehl in der Mehrzahl, „*füllt!*“, haben der Samaritaner (מלאו) und die Septuaginta (πλήσατε).
+  - *Wie kam es dazu?* Propp vermutet eine Zwischenstufe: die volle Schreibung מלוא. Vertauscht man darin zwei Buchstaben, wird daraus מלאו.
+  - *Urteil:* Propp bleibt beim hebräischen Text. Er ist schwieriger, aber nicht unmöglich.
+- **Wer gab zu essen?**
+  - *Lesarten:* Im hebräischen Text spricht Gott: „das *ich euch zu essen gab* …, als *ich* euch herausführte“. In der Septuaginta spricht Mosche: „das *ihr gegessen habt* …, als der *Ewige* euch herausführte“ (ὃν ἐφάγετε ὑμεῖς … ὡς ἐξήγαγεν ὑμᾶς κύριος).
+  - *Wie kam es dazu?* „Als ich herausführte“ (בהוציאי) endet auf ein Jod. Propp verweist auf S. Talmon: Ein Leser konnte dieses Jod für die Abkürzung des Gottesnamens halten.
+  - *Urteil:* Propp übersetzt nach dem hebräischen Text. **Es ändert sich, ob Mosche Gott wörtlich anführt oder von ihm erzählt.**
 
 Schlagworte: Textvarianten · Redewechsel
 
@@ -434,8 +487,8 @@ Schlagworte: Textvarianten · Redewechsel
 
 **Für Fortgeschrittene**
 
-- **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold. Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
-- **Übersetzungen:** „Flasche“: Targum Onkelos, Mendelssohn, Zunz-Bibel. „*Kühl*flasche“: Hirsch. „Krüglein“: Goldschmidt. „Kübel“: Buber-Rosenzweig. Nur „Gefäß“: Philippson.
+- **Was für ein Gefäß?** (zinzenet, צִנְצֶנֶת) Das Wort steht nur hier, seine Herkunft ist unsicher. HALOT nennt zwei Möglichkeiten: Korb oder Krug. Die alten Übersetzungen sprechen für den Krug. Raschi zur Stelle denkt an Ton, die Septuaginta sogar an Gold (στάμνον χρυσοῦν). Luzzatto wendet gegen den Korb ein, dass die Körnchen durchfallen würden.
+- **Übersetzungen:** „Flasche“: Targum Onkelos. „*Kühl*flasche“: Hirsch. Propp nennt den Anklang an „kühl sein“ ebenfalls, leitet das Wort aber von einem arabischen Verb für „aufbewahren“ ab und sagt „Behälter“. „Krug“: Alter, NJPS. „Kübel“: Buber-Rosenzweig.
 - **Vorgriff:** „Vor den EWIGEN“ setzt das Heiligtum voraus. Raschi und Raschbam erklären: Gesagt wurde es erst, als das Zelt stand. Aufgeschrieben ist es hier, beim Manna.
 
 Schlagworte: Seltenes Wort
@@ -450,7 +503,7 @@ Schlagworte: Seltenes Wort
 
 - **„Wie …, *und* er legte“:** Nach „wie der EWIGE geboten hatte“ (ka-ascher, כַּאֲשֶׁר) beginnt der Hauptsatz mit „und“. Bei *ka-ascher* gibt es das sonst nur in Numeri 1,19 (Joüon S. 604).
 - **„Vor das Zeugnis“** (lifne ha-edut, לִפְנֵי הָעֵדֻת): *Edut* sind die Tafeln des Bundes. Nach Raschbam meint das Wort hier die Lade, in der sie liegen.
-- **Übersetzungen:** Die Lade wird ergänzt: Mendelssohn, Zunz-Bibel, Goldschmidt, Buber-Rosenzweig („Schrein“). Nur „das Zeugnis“: Philippson, Hirsch.
+- **Übersetzungen:** Vor den „*Schrein*“, die Lade wird ergänzt: Buber-Rosenzweig. Vor das „Zeugnis“: Hirsch. Vor den „*Bund*“: Alter, Propp, ähnlich die NJPS („Vertrag“). Sarna erklärt, *edut* bedeute dasselbe wie *berit*, „Bund“. Propp leitet es von einer Wurzel für „versprechen“ ab, nicht von „Zeuge“.
 
 Schlagworte: Satzbau
 

@@ -27,7 +27,7 @@ Diese Linie ist zugleich die Südgrenze des ganzen Landes Kanaan, wie sie in Num
   - Ein Blick voraus: So Hattin. Am Ende der Königszeit bleibt von den Stämmen vor allem Jehuda übrig, und nach ihm heißen die Juden bis heute.
 - *Wie groß war das Gebiet?* Olam ha-Tanach schätzt es auf rund 13.000 Quadratkilometer. Alle übrigen Stämme westlich des Jordan hatten zusammen etwa 10.500. Ein großer Teil davon war allerdings Wüste. Später erhält Schimon Städte aus diesem Gebiet, „denn der Anteil der Söhne Jehudas war zu groß für sie“ (19,9).
 - *Haben sich Gott oder das Los also verrechnet?* Das fragt Ralbag. Wenn das Los von Gott gelenkt war, wie konnte Jehuda zu viel bekommen? Er antwortet: Innerhalb von Jehudas Grenzen lagen von Anfang an mehr Städte, als dem Stamm zustanden. Hier werden alle genannt, die in den Grenzen liegen. Welche davon Schimon gehören, sagt Kap. 19. So erfüllt sich auch Jaakows Wort, Schimon werde unter den anderen zerstreut (Gen 49,7).
-- *Heißt das hebräische Wort „Los“ oder „Anteil“?* Beides. *Goral* (גּוֹרָל) ist zuerst das Los, das man wirft, und dann das Stück Land, das einem dadurch zufällt (Alter). Hier meint es nach Olam ha-Tanach das Land. Die Septuaginta schreibt an dieser Stelle „die Grenzen“ (Dozeman). Wie das Los vor sich ging, steht zu Kap. 14 und 18.
+- *Heißt das hebräische Wort „Los“ oder „Anteil“?* Beides. *Goral* (גּוֹרָל) ist zuerst das Los, das man wirft, und dann das Stück Land, das einem dadurch zufällt (Alter). Hier meint es nach Olam ha-Tanach das Land. Die Septuaginta schreibt an dieser Stelle „die Grenzen“ (τὰ ὅρια) (Dozeman). Wie das Los vor sich ging, steht zu Kap. 14 und 18.
 - *Was ist die „Zunge“, die nach Süden zeigt?* Das Wort *laschon* (הַלָּשֹׁן) heißt „Zunge“ und kann eine Bucht oder eine Landzunge meinen.
   - Eine Meeresbucht: Daʿat Mikra erklärt es als Rand des Meeres. Der Zusatz „die nach Süden zeigt“ unterscheidet sie von der Zunge im Norden (V. 5).
   - Die Halbinsel, die von Osten in das Tote Meer ragt: Auf Arabisch heißt sie heute noch *lisan*, „Zunge“ (so manche bei Daʿat Mikra und Hattin). An dieser Stelle konnte man früher durch flaches Wasser hinüber.
@@ -50,7 +50,7 @@ Der Weg führt aus der Jordansenke ins Gebirge. Vom Toten Meer bis Jerusalem sin
   - Eine Familie aus Reuwen, die in dieser Gegend siedelte: So vermutet Olam ha-Tanach.
   - *Bohan* (בֹּהַן) bedeutet „Daumen“. Manche denken deshalb an einen Felsen mit dem Namen „Fingerstein“ bei Jericho (bei Daʿat Mikra).
 - *Gehört Bet-Arawa zu Jehuda oder zu Binjamin?* Zu beiden. V. 61 nennt es unter Jehudas Städten, 18,22 unter denen Binjamins. Daʿat Mikra schließt daraus, dass die Grenze mitten durch den Ort lief. Vielleicht gab es aber auch zwei Orte dieses Namens.
-- *Ist das die Stadt Debir von V. 15?* Nein, jenes Debir liegt weit im Süden. Hier steht *Devira* (דְּבִרָה), „nach Debir“. Daʿat Mikra denkt an einen Punkt in der Landschaft: ein Heiligtum, einen Bergpass oder Weideland. In der Septuaginta steht kein Ortsname, sondern „das vierte Stück des Tales Achor“ (Dozeman).
+- *Ist das die Stadt Debir von V. 15?* Nein, jenes Debir liegt weit im Süden. Hier steht *Devira* (דְּבִרָה), „nach Debir“. Daʿat Mikra denkt an einen Punkt in der Landschaft: ein Heiligtum, einen Bergpass oder Weideland. In der Septuaginta steht kein Ortsname, sondern „das vierte Stück (τὸ τέταρτον) des Tales Achor“ (Dozeman).
 - *Ist das Gilgal, wo Israel lagerte?* Nein, sagt Daʿat Mikra. Mehrere Orte hießen so, darum fügt der Vers hinzu, welches gemeint ist. In 18,17 heißt derselbe Punkt *Gelilot* (גְּלִילוֹת). Möglich ist, dass es gar keine Siedlung war, sondern ein Steinkreis (Olam ha-Tanach).
 - *Woher hat der Steig von Adummim seinen Namen?* *Adummim* (אֲדֻמִּים) kommt von „rot“. Dort liegt rötliches Gestein am alten Weg von Jericho nach Jerusalem (Daʿat Mikra, Dozeman). Das Tal Achor kennt der Leser aus der Geschichte Achans (7,24–26).
 - *Wo sind die beiden Quellen?* En-Schemesch, „Sonnenquelle“, sucht man östlich von Jerusalem am Weg nach Jericho. Die Quelle Rogel liegt wohl beim Hiobsbrunnen südlich der Davidsstadt, wo sich zwei Täler treffen (Daʿat Mikra, Olam ha-Tanach). Dort warteten Davids Boten auf Nachricht (2 Sam 17,17), und dort feierte Adonija seine voreilige Krönung (1 Kön 1,9).
@@ -89,7 +89,7 @@ Was Kalew in 14,6–15 erbeten hat, setzt er jetzt um. Zwischen Grenzen und Stä
 - *Warum sind gerade diese drei Männer wichtig?* Ihretwegen verzagten einst die Kundschafter (Num 13,22.28). Mit denselben Worten wie dort nennt der Vers sie noch einmal „die Nachkommen Enaks“, *jelide ha-Anak* (יְלִידֵי הָעֲנָק). So kann niemand überhören, dass sich hier ein Kreis schließt (Daʿat Mikra).
 - *Wer hat Hebron nun erobert?* In 10,36–37 ist es Jehoschua, hier Kalew, in Ri 1,10 der Stamm Jehuda. Daʿat Mikra verbindet die Angaben: Kalew kämpfte zusammen mit seinem Stamm und in Jehoschuas Auftrag. Die Riesen wurden erst gegen Ende des Krieges besiegt (11,21). Olam ha-Tanach findet solche Ausgleiche nicht überzeugend und spricht von einem offenen Widerspruch. Weitere Antworten stehen zu 10,36–37.
 - *Woher stammen die Namen der drei?* Das ist umstritten. Manche halten sie für nicht semitisch, andere leiten sie von semitischen Wurzeln ab (Olam ha-Tanach, Dozeman). Der Name Scheschai kommt auch bei einem König der Hyksos vor, der Fremdherrscher in Ägypten (bei Daʿat Mikra).
-- *Warum „Vater der Anakiter“ (אֲבִי הָעֲנָק)?* Nach 14,15 war Arba der Größte unter ihnen, und *Kirjat-Arba* (קִרְיַת אַרְבַּע) ist die „Stadt Arbas“. *Arba* heißt aber auch „vier“. Shulman zählt: Arba und seine drei Söhne sind vier. In der Septuaginta steht statt „Vater“ das Wort „Mutterstadt“ (Dozeman).
+- *Warum „Vater der Anakiter“ (אֲבִי הָעֲנָק)?* Nach 14,15 war Arba der Größte unter ihnen, und *Kirjat-Arba* (קִרְיַת אַרְבַּע) ist die „Stadt Arbas“. *Arba* heißt aber auch „vier“. Shulman zählt: Arba und seine drei Söhne sind vier. In der Septuaginta steht statt „Vater“ das Wort „Mutterstadt“ (μητρόπολιν) (Dozeman).
 
 **15–17 Von dort zieht Kalew hinauf gegen Debir, das früher Kirjat-Sefer hieß. Er sagt: „Wer Kirjat-Sefer schlägt und einnimmt, dem gebe ich meine Tochter Achsa zur Frau.“ Otniel, der Sohn des Kenas, Kalews Bruder, nimmt die Stadt ein und bekommt Achsa zur Frau.**
 Fast dieselbe Erzählung steht in Ri 1,11–15. Hier dient sie dazu, Kalews Erbe zu beschreiben, dort führt sie Otniel ein, den ersten Richter.
@@ -111,7 +111,7 @@ Zwei Verse genügen für eine der lebendigsten Frauen des Buches. Otniel hat die
   - Er wollte nicht: So Daʿat Mikra, und auch Hattin spricht von Otniels Zögern. Nach Daʿat Mikra fand er die Bitte wohl unpassend. Darauf deute schon das Verb *hesit* (וַתְּסִיתֵהוּ), das in der Bibel sonst „zu etwas Schlechtem verleiten“ heißt.
   - Er tat nicht genug: So Olam ha-Tanach. Als sie merkt, dass ihr Mann sie enttäuscht, nimmt sie die Sache selbst in die Hand.
   - Vielleicht hatte Kalew ihm die Bitte abgeschlagen: So Alter.
-  - In der Septuaginta geht es glatter. Dort sagt Achsa ihrem Mann, sie selbst werde ihren Vater um ein Feld bitten. In der griechischen Fassung von Ri 1,14 ist es sogar umgekehrt: Otniel drängt seine Frau (Dozeman). Alter bleibt trotzdem beim hebräischen Text, weil man die schwierigere Lesart bevorzugen soll.
+  - In der Septuaginta geht es glatter. Dort sagt Achsa ihrem Mann, sie selbst werde ihren Vater um ein Feld bitten (αἰτήσομαι). In der griechischen Fassung von Ri 1,14 ist es sogar umgekehrt: Otniel drängt (ἐπέσεισεν) seine Frau (Dozeman). Alter bleibt trotzdem beim hebräischen Text, weil man die schwierigere Lesart bevorzugen soll.
 - *Ein Wortspiel mit der Schlange?* Daʿat Mikra erwägt es vorsichtig. Achsas Name, *Achsa* (עַכְסָה), klingt an ein Wort an, das der Midrasch als „Schlange“ deutet. Und die Schlange war die Erste, die jemanden überredete (Gen 3).
 - *War die Bitte ungehörig?* Üblich war sie: Einer Braut gab der Vater etwas mit. Der Pharao schenkte seiner Tochter bei der Hochzeit mit Schlomo die Stadt Geser (1 Kön 9,16; Daʿat Mikra, Olam ha-Tanach).
 - *Wohin kommt sie, und woher?* Der Text sagt nur „als sie kam“, *be-voah* (בְּבוֹאָהּ).
@@ -121,7 +121,7 @@ Zwei Verse genügen für eine der lebendigsten Frauen des Buches. Otniel hat die
   - Aus Achtung vor dem Vater: So Olam ha-Tanach, als Möglichkeit auch Daʿat Mikra. Auch Riwka lässt sich vom Kamel gleiten, als sie Jizchak sieht (Gen 24,64).
   - Um aufzufallen: Mit dem heftigen Absteigen zwingt sie ihn zu fragen, was los ist (Ausleger bei Hattin).
   - Als Zeichen: Hattin sieht im Esel das Tier der wandernden Hirten. Wer so entschlossen absteigt, will nicht weiterziehen, sondern bleiben und das Land bebauen.
-  - Die Septuaginta liest etwas anderes: Sie „rief“ vom Esel herab (Dozeman).
+  - Die Septuaginta liest etwas anderes: Sie „rief“ (ἐβόησεν) vom Esel herab (Dozeman).
 - *Was meint sie mit „Geschenk“?* Wörtlich „Segen“, *beracha* (בְרָכָה). So nennt auch Jaakow sein Geschenk an Esaw (בִּרְכָתִי, Gen 33,11; Daʿat Mikra, Olam ha-Tanach). Daʿat Mikra hört daneben *berecha* (בְּרֵכָה), „Teich“. Sie sagt „Segen“ und denkt schon ans Wasser.
 - *Was war mit ihrem Land nicht in Ordnung?* Es war *erez ha-negev* (אֶרֶץ הַנֶּגֶב), „Südland“ oder „dürres Land“. In dem Wort steckt die Trockenheit (Alter). Ohne Wasser war das Geschenk wenig wert.
 - *Welche Quellen bekam sie?* *Gullot* (גֻּלֹּת) sind sprudelnde Quellen. Die oberen entsprangen am Hang, die unteren im Tal (Daʿat Mikra). Olam ha-Tanach denkt an ein fruchtbares Tal zwischen Hebron und Debir, in dem noch heute mindestens vierzehn Quellen fließen. Einen Beweis gibt es nicht. Daʿat Mikra erwähnt auch zwei große Brunnen nahe bei Chirbet Rabud.
@@ -166,7 +166,7 @@ Das Hügelland, die *Schefela* (בַּשְּׁפֵלָה), liegt zwischen dem Ge
   - Socho, Aseka und Schaarajim: Zwischen den ersten beiden lagerten die Philister, als Goliat vortrat (1 Sam 17,1). Auf dem Weg nach Schaarajim fielen sie auf der Flucht (1 Sam 17,52).
   - Adullam und Enam: Bei Adullam ließ sich Jaakows Sohn Jehuda nieder. „Am Eingang von Enajim“ wartete Tamar auf ihn (Gen 38,1.14), und dieses Enajim ist vermutlich unser Enam (Olam ha-Tanach, Daʿat Mikra mit dem Talmud).
 - *Gehören Zora und Eschtaol nicht zu Dan?* Doch, nach 19,41. Aus 1 Chr 2,53 geht aber hervor, dass dort auch Familien aus Jehuda wohnten. Daʿat Mikra nimmt an, dass die Grenzorte geteilt waren.
-- *Vierzehn oder fünfzehn?* Es sind fünfzehn Namen. Vielleicht meinen Gedera und Gederotajim einen einzigen Ort, oder Tappuach und Enam gehören zusammen (Ausleger bei Daʿat Mikra). Die Septuaginta liest statt des letzten Ortsnamens „und ihre Hürden“, also die Schafpferche von Gedera (Daʿat Mikra, Olam ha-Tanach). Dann geht die Rechnung auf.
+- *Vierzehn oder fünfzehn?* Es sind fünfzehn Namen. Vielleicht meinen Gedera und Gederotajim einen einzigen Ort, oder Tappuach und Enam gehören zusammen (Ausleger bei Daʿat Mikra). Die Septuaginta liest statt des letzten Ortsnamens „und ihre Hürden“ (καὶ αἱ ἐπαύλεις αὐτῆς), also die Schafpferche von Gedera (Daʿat Mikra, Olam ha-Tanach). Dann geht die Rechnung auf.
 - *Was bedeutet Schaarajim?* *Schaarajim* (שַׁעֲרַיִם) heißt „zwei Tore“. In der Ruine Kejafa oberhalb des Terebinthentals fand man eine Stadt mit zwei Toren. Darum setzt ihr Ausgräber Y. Garfinkel sie mit Schaarajim gleich (bei Dozeman).
 - *Ein sehr alter Name:* Zora kommt schon in den Amarnabriefen des 14. Jh. v. vor (Dozeman; zu diesen Briefen siehe 10,3–4).
 
@@ -199,7 +199,7 @@ Hier ändert sich der Ton. Es gibt keine Zahl und keine Einzelliste, nur drei gr
 Nun geht es hinauf ins Gebirge, von Süden nach Norden. Diese erste Gruppe liegt am Rand zum Negev.
 - *Hat Debir einen dritten Namen?* In V. 15 hieß es früher Kirjat-Sefer, hier *Kirjat-Sanna* (קִרְיַת־סַנָּה).
   - Es könnte der Name eines Stadtviertels sein: So Daʿat Mikra.
-  - Die Septuaginta schreibt auch hier „Stadt des Buches“. Olam ha-Tanach gibt dieser Lesart den Vorzug.
+  - Die Septuaginta schreibt auch hier „Stadt des Buches“ (πόλις γραμμάτων). Olam ha-Tanach gibt dieser Lesart den Vorzug.
 - *Liegt Goschen nicht in Ägypten?* *Goschen* (גֹּשֶׁן) hieß auch das Land, in dem Jaakows Familie wohnte (Gen 47,6). Hier ist es ein Ort im Süden Jehudas (Olam ha-Tanach; vgl. 10,41).
 - *Wer kam aus Gilo?* Vermutlich Achitofel, Davids Ratgeber, der zu Awschalom überlief (2 Sam 15,12; Daʿat Mikra).
 - *Was verbindet Jattir und Eschtemo mit David?* Er schickte ihren Ältesten Geschenke aus der Beute, die er Amalek abgenommen hatte (1 Sam 30,26–28). Beide wurden Priesterstädte (21,14). Eschtemo heißt dort Eschtemoa. Reste einer Synagoge zeigen, dass dort noch in der Zeit des Talmud Juden lebten (Daʿat Mikra).
@@ -223,7 +223,7 @@ Diese Orte liegen dort, wo das Gebirge zur Wüste abfällt. Es ist die Gegend, i
 
 **58–60 Nördlich von Hebron: Chalchul, Bet-Zur, Gedor, Maarat, Bet-Anot und Eltekon, „sechs Städte“. Dazu Kirjat-Baal, das ist Kirjat-Jearim, und Rabba, „zwei Städte mit ihren Gehöften“.**
 Die Liste nähert sich Jerusalem. Chalchul liegt ungefähr tausend Meter hoch (Daʿat Mikra).
-- *Wo ist Betlehem?* Es fehlt im hebräischen Text, ebenso Tekoa, die Heimat des Propheten Amos. In der Septuaginta steht nach V. 59 eine ganze Gruppe mehr: Tekoa, „Efrata, das ist Betlehem“, Peor, Etam und sieben weitere, „elf Städte mit ihren Dörfern“.
+- *Wo ist Betlehem?* Es fehlt im hebräischen Text, ebenso Tekoa, die Heimat des Propheten Amos. In der Septuaginta steht nach V. 59 eine ganze Gruppe mehr: Tekoa (Θεκώ), „Efrata, das ist Betlehem“ (Ἐφραθὰ αὕτη ἐστὶν Βαιθλεέμ), Peor (Φαγώρ), Etam (Αἰτάν) und sieben weitere, „elf Städte mit ihren Dörfern“.
   - Die Gruppe ging beim Abschreiben verloren: So viele Forscher (bei Dozeman, ebenso Olam ha-Tanach). Jede Gruppe endet mit „und ihre Gehöfte“, *we-chazrehen* (וְחַצְרֵיהֶן). Leicht springt das Auge von einem solchen Schluss zum nächsten.
   - Sie wurde nachgetragen: So Daʿat Mikra. Der Übersetzer vermisste die bekannten Orte und ergänzte sie aus einer alten Liste. Im hebräischen Text könnten sie fehlen, weil Jehuda sie zu Jehoschuas Zeit noch nicht besaß.
 - *Wo lagen die elf Orte, die nur in der Septuaginta stehen?* In der Gegend von Betlehem und Jerusalem. Die Lage bestimmen Daʿat Mikra und Olam ha-Tanach.
@@ -258,7 +258,7 @@ Nach 112 Städten endet das Kapitel mit der einen, die fehlt. Der König von Jer
 - *Bis zu welchem Tag?*
   - Bis das Buch geschrieben wurde: So Daʿat Mikra. In der Richterzeit gewannen Jehuda und Binjamin das Umland, nur die Festung blieb als fremde Insel.
   - Auch nach David: So Alter. Er vertrieb die Jebusiter nicht alle. Von Arauna, einem Jebusiter, kaufte er die Tenne, auf der später der Altar stand (2 Sam 24,18–24). Er bezahlte sie, statt sie sich als Sieger zu nehmen.
-  - Die Septuaginta hat den Satz kürzer: Die Jebusiter wohnten in Jerusalem „bis zu jenem Tag“. Vom Zusammenleben mit Jehuda sagt sie nichts (Dozeman).
+  - Die Septuaginta hat den Satz kürzer: Die Jebusiter wohnten in Jerusalem „bis zu jenem Tag“ (ἕως τῆς ἡμέρας ἐκείνης). Vom Zusammenleben mit Jehuda sagt sie nichts (Dozeman).
 - *Warum endet das Kapitel mit einer Niederlage?* Shulman sieht hier den Anfang einer Linie: Selbst Jehuda, der eifrigste Stamm, schafft es bei einer Stadt nicht. Bei Efrajim und Menasche geht es weiter (siehe 16,10). Erobern war leichter als sich festsetzen. Zum Ganzen siehe 21,43–45.
 - *Warum kommt Jehoschua im ganzen Buch nie nach Jerusalem?* Diese Frage beschäftigte schon Leser in der Zeit des Zweiten Tempels.
   - Eine Antwort steht in einer Handschrift aus Qumran (4Q522). Sie gehört nicht zur Bibel, sondern erzählt die Zeit Jehoschuas weiter. Das Blatt ist beschädigt, Teile der Sätze fehlen. Lesbar ist: Jischai, einem Nachkommen des Perez, wird ein Sohn geboren. Gemeint ist David. Genannt werden der „Felsen Zion“, die Amoriter, die von dort vertrieben werden, und der Bau eines Hauses für den Ewigen, also des Tempels. „Jetzt“ aber wohnen dort noch die Amoriter.

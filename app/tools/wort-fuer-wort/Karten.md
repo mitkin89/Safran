@@ -145,12 +145,12 @@
 
 - **Worum es geht:** Eine Übersetzung muss sich entscheiden. Wo die Übersetzer verschieden entscheiden, ist das hebräische Wort meist schwer oder mehrdeutig. Die Zeile „Übersetzungen“ ordnet sie nach ihrer Deutung.
 - **Targum Onkelos:** Die alte aramäische Übersetzung der Tora. In der Dichtung erklärt sie oft mehr, als sie übersetzt.
-- **Mendelssohn** (18. Jahrhundert): Er übersetzt frei und in flüssigem Deutsch.
-- **Zunz-Bibel** (19. Jahrhundert): Von mehreren Übersetzern unter der Leitung von Leopold Zunz. Sie bleibt nah am Wortlaut.
-- **Philippson** (19. Jahrhundert): Er übersetzt nah am Text und in gehobener Sprache.
 - **Samson Raphael Hirsch** (1867 bis 1878): Er sucht in jedem Wort die Wurzel und geht deshalb oft eigene Wege.
-- **Lazarus Goldschmidt** (1921): Er steht oft den Wörterbüchern seiner Zeit nahe.
 - **Buber-Rosenzweig** (Neubearbeitung ab 1954): Martin Buber und Franz Rosenzweig wollen das Hebräische im Deutschen hörbar machen. Dieselbe hebräische Wurzel bekommt möglichst dasselbe deutsche Wort. Angeführt werden nur einzelne Wörter.
+- **NJPS** (Tora zuerst 1962): Die englische Bibel der Jewish Publication Society. Sie überträgt den Sinn in heutiges Englisch und nicht Wort für Wort.
+- **Robert Alter** (2018): Er übersetzt den Tanach allein und achtet auf Rhythmus und Wortwiederholungen.
+- **Wenham, Hamilton (Genesis) und Propp (Exodus):** Sie übersetzen für ihren eigenen Kommentar und begründen dort, warum sie abweichen. Propp bildet das Hebräische oft bis in den Satzbau nach.
+- **Ältere deutsche Übersetzer** wie Mendelssohn oder die Zunz-Bibel kommen nur noch vor, wo sie etwas sagen, das sonst niemand sagt.
 - **HALOT** (1994 bis 2000): Das hebräische und aramäische Wörterbuch von Koehler und Baumgartner in englischer Fassung. Es vergleicht das Hebräische mit verwandten Sprachen, auch mit dem Ugaritischen. Dieses wurde erst im 20. Jahrhundert entdeckt. Auch HALOT ist eine Stimme in diesem Gespräch, nicht der Schiedsrichter.
 - **Die Mehrheit entscheidet nicht.** Übersetzer kannten einander und folgten einander.
 

@@ -28,12 +28,12 @@ Nach dem Blutvergießen unter Awimelech führen zwei Männer Israel, von denen m
 - *Kennt man die Familie?* Tola und Puwwa heißen auch zwei Söhne Jissachars, und Tola heißt eine seiner Sippen (Gen 46,13; Num 26,23). Solche Namen wiederholten sich in dem Stamm von alters her (Daʿat Mikra).
 - *„Sohn Dodos“ oder „Sohn seines Onkels“?* *Dodo* (דּוֹדוֹ) lässt beides zu.
   - Ein Name: So Daʿat Mikra, Olam ha-Tanach und Sasson. So heißen auch Männer aus der Umgebung von Davids Helden (2 Sam 23,9.24). Vermutlich ist es die Kurzform eines längeren Namens, der „Freund Gottes“ bedeutet (Olam ha-Tanach).
-  - „Sein Onkel“: So verstand es die Septuaginta. Dann wäre Tolas Familie mit Awimelech verwandt gewesen. Das passt schlecht, denn der eine gehörte zu Jissachar, der andere zu Menasche (bei Smith/Bloch-Smith). Undenkbar ist es nach Sasson nicht.
+  - „Sein Onkel“ (πατραδέλφου αὐτοῦ): So verstand es die Septuaginta. Dann wäre Tolas Familie mit Awimelech verwandt gewesen. Das passt schlecht, denn der eine gehörte zu Jissachar, der andere zu Menasche (bei Smith/Bloch-Smith). Undenkbar ist es nach Sasson nicht.
 - *Warum lebt ein Mann aus Jissachar im Bergland Efrajim?* „Bergland Efrajim“, *har Efrajim* (הַר אֶפְרָיִם), ist der Name einer Landschaft und nicht eines Stammesgebiets. Auch der Süden Jissachars gehörte dazu (Daʿat Mikra). Olam ha-Tanach nimmt an, dass Tolas Sippe damals wirklich in den Bergen wohnte und erst später in das Gebiet Jissachars zog.
 - *Wo lag Schamir?* Man weiß es nicht (Daʿat Mikra, Olam ha-Tanach, Sasson).
   - Im Nordosten, beim Gebirge Gilboa: So Daʿat Mikra.
   - Elf Kilometer südlich von Sichem: An Chirbet es-Sumara denken manche wegen des ähnlichen Namens (bei Smith/Bloch-Smith).
-  - Samaria: So einige griechische Handschriften. Sasson meint, sie hätten den unbekannten Ort durch einen bekannten ersetzt. Olam ha-Tanach lehnt es ab, weil Samaria zu Menasche gehört.
+  - Samaria (ἐν Σαμαρείᾳ): So einige griechische Handschriften. Sasson meint, sie hätten den unbekannten Ort durch einen bekannten ersetzt. Olam ha-Tanach lehnt es ab, weil Samaria zu Menasche gehört.
 - *Ein Name mit Nebenbedeutung:* *Schamir* (שָׁמִיר) bedeutet auch „Dornstrauch“ (Smith/Bloch-Smith). In der rabbinischen Überlieferung heißt so ein winziges Wesen, das Steine spalten konnte und Schlomo beim Bau des Tempels half. Sasson findet es merkwürdig, dass im selben Vers auch Tola nach einem Wurm heißt und dass *Dodo* (דּוֹדוֹ) an das arabische Wort für „Wurm“ erinnert. Eine Erklärung hat er nicht.
 - *Wohnte er dort, oder regierte er dort?* *Joschew* (יֹשֵׁב) heißt „er sitzt“ und lässt beides zu. Auch von Sisera wird so gesprochen (4,2). Olam ha-Tanach hält es für möglich, dass der Sitz eines Herrschers gemeint ist.
 
@@ -104,7 +104,7 @@ Zum ersten Mal nennt eine solche Formel im Buch zwei Unterdrücker auf einmal. Z
 - *„In jenem Jahr achtzehn Jahre“: Wie soll das gehen?* Der Satz ist im Hebräischen so holprig wie im Deutschen: *ba-schana ha-hi schmone esre schana* (בַּשָּׁנָה הַהִיא שְׁמֹנֶה עֶשְׂרֵה שָׁנָה).
   - Von jenem Jahr an: So Daʿat Mikra. Gemeint ist das Jahr, in dem Jair starb. So steht es auch in der syrischen Übersetzung (bei Olam ha-Tanach).
   - Erst ein Jahr, dann achtzehn: So Alter, ähnlich Hattin und Ralbag. Im ersten Jahr schlugen die Feinde mit voller Härte zu. Danach hielten sie Israel achtzehn Jahre lang nieder.
-  - Eine andere Lesart: Zwei berühmte Handschriften der Septuaginta haben das Problem nicht. Der Codex Vaticanus schreibt „zu jener Zeit“, der Codex Alexandrinus nach Olam ha-Tanach „Jahr für Jahr“.
+  - Eine andere Lesart: Zwei berühmte Handschriften der Septuaginta haben das Problem nicht. Der Codex Vaticanus schreibt „zu jener Zeit“ (ἐν τῷ καιρῷ ἐκείνῳ), der Codex Alexandrinus „in jenem Jahr“ (ἐν τῷ ἐνιαυτῷ ἐκείνῳ).
 - *Warum „Land der Amoriter“?* Vor Israel hatte dort der Amoriterkönig Sichon geherrscht (Num 21,21–31). Mit *be-erez ha-Emori* (בְּאֶרֶץ הָאֱמֹרִי) ist also gleich gesagt, wem Israel das Land abgenommen hatte: Sichon und nicht den Ammonitern. Genau darüber wird Jiftach mit dem König von Ammon streiten (11,12–28; Olam ha-Tanach, Sasson).
 - *Welches Gebiet ist gemeint?* Das Land zwischen den Flüssen Arnon und Jarmuk. Weiter nördlich, im Baschan, saßen damals überwiegend Aramäer (Daʿat Mikra).
 
@@ -139,7 +139,7 @@ Gott zählt sieben Völker auf, vor denen er Israel gerettet hat. Alter verweist
 - *Wer ist Maon?* *Maon* (וּמָעוֹן) kommt als Feind Israels sonst nicht vor.
   - Ein arabischer Stamm: So Daʿat Mikra. Er lebte vielleicht bei Maan, östlich des Gebirges Seïr.
   - Wandernde Hirten südwestlich von Jehuda: So Olam ha-Tanach. Als Meuniter begegnen sie noch in der Königszeit (1 Chr 4,41; 2 Chr 26,7).
-  - Midian: So die Septuaginta. Damit stünde auch Gidons Sieg in der Reihe. Sasson vermutet, dass den Übersetzern Maon zu unbedeutend erschien, denn sonst kennt man nur ein Städtchen dieses Namens in Jehuda.
+  - Midian (Μαδιάμ): So die Septuaginta. Damit stünde auch Gidons Sieg in der Reihe. Sasson vermutet, dass den Übersetzern Maon zu unbedeutend erschien, denn sonst kennt man nur ein Städtchen dieses Namens in Jehuda.
 - *Drei Namen in beiden Listen:* Ammon, die Philister und Sidon haben Israel bedrückt (V. 11–12), und Israel dient ihren Göttern (V. 6; Sasson).
 
 **13 „Ihr aber habt mich verlassen und anderen Göttern gedient. Darum rette ich euch nicht noch einmal.“**
@@ -177,7 +177,7 @@ Bis hierher redete Israel. Nun handelt es. Der letzte Satz ist der umstrittenste
 - *Was hängt an dieser Frage?* Wie man die nächsten Kapitel liest.
   - Hat Gott Erbarmen, dann kommt Jiftach, weil Gott hilft. Nach Daʿat Mikra steht hier der eigentliche Grund für alles, was folgt. Ab V. 17 sieht man nur noch die Außenseite, das Handeln der Menschen.
   - Hat Gott genug, dann entsteht eine Lücke, und Jiftach füllt sie (Sasson). Dafür spricht, dass kein „Der Ewige ließ einen Retter aufstehen“ folgt. Doch auch auf Jiftach kommt später „der Geist des Ewigen“, *ruach adonai* (רוּחַ יְהוָה, 11,29).
-- *Wie halfen sich die alten Übersetzer?* Das aramäische Targum übersetzt den Satz gar nicht und lässt ihn auf Hebräisch stehen, wohl aus Scheu, so menschlich von Gott zu reden. Eine griechische Fassung gibt ihn doppelt wieder und mit zwei verschiedenen Aussagen: Gott fand am Volk kein Gefallen, und Israels Not ging ihm nahe (Sasson).
+- *Wie halfen sich die alten Übersetzer?* Das aramäische Targum übersetzt den Satz gar nicht und lässt ihn auf Hebräisch stehen, wohl aus Scheu, so menschlich von Gott zu reden. Eine griechische Fassung gibt ihn doppelt wieder und mit zwei verschiedenen Aussagen: Gott fand am Volk kein Gefallen (οὐκ εὐηρέστησεν), und Israels Not ging ihm nahe (ὠλιγοψύχησεν) (Sasson).
 
 **17 Die Ammoniter werden zusammengerufen und lagern in Gilead. Die Israeliten versammeln sich und lagern in Mizpa.**
 Mit diesem Vers beginnt die Geschichte Jiftachs (Alter, Olam ha-Tanach).

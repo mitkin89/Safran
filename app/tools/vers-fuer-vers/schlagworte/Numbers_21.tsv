@@ -26,7 +26,7 @@ d66d487c13	ort,arch
 fab83dfb4b	krieg
 f33a049941	krieg,aufbau
 a10de22cff	orient
-09ecfac989	sprache
+30d033043e	sprache
 49f63b6904	hist
 55df494c8d	hist
 df53977427	tradition
@@ -117,7 +117,7 @@ b9eb44a29a
 4d1d33510c	
 d2be7916ed	ort
 4da94bc2c3	sprache
-fe7eb8f6e0	text
+a61b3c39d7	text
 0d940cbfe7	midrasch
 dbecfba4d3	midrasch
 758f0c61e8	
@@ -142,7 +142,7 @@ c1023eaab8	ort
 4510897f0f	
 77ac876c73	
 ad47afe441	
-0a9230ad35	text
+ad6be85ada	text
 ff210c7521	
 ad91a9a3b3	ort
 d8222b3251	hist
@@ -168,12 +168,12 @@ d15c427f70	ort
 48d2849688	
 60bebea810	
 58ea1c9a91	
-b545656671	sprache,text
+a296655bfe	sprache,text
 27add88168	orient,sprache
-53f7b183de	text
+227a4bb586	text
 6b8457d7c0	aufbau
 5215505566	
-63eec07ca6	ort
+404ae25511	ort
 09d0ce417b	midrasch
 c298e58a32	krieg
 6cc4507afd	ort,hist

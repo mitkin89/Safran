@@ -37,7 +37,7 @@ Der Vater ist verlegen, und das hört man.
 
 **3 Schimschon sagt zu ihnen: „Diesmal bin ich den Philistern gegenüber frei von Schuld, wenn ich ihnen Böses tue.“**
 Er antwortet nicht auf das Angebot. Er kündigt Rache an.
-- *Wer sind „sie“?* Bisher sprach nur der Vater. *Lahem* (לָהֶם), „zu ihnen“, setzt Zuhörer voraus: Leute aus Timna, die der Streit herbeigelockt hatte (Daʿat Mikra). Alter meint, Schimschon halte sie für mitschuldig. Die Septuaginta und die Vulgata, die alten Übersetzungen ins Griechische und Lateinische, schreiben „zu ihm“ (Olam ha-Tanach).
+- *Wer sind „sie“?* Bisher sprach nur der Vater. *Lahem* (לָהֶם), „zu ihnen“, setzt Zuhörer voraus: Leute aus Timna, die der Streit herbeigelockt hatte (Daʿat Mikra). Alter meint, Schimschon halte sie für mitschuldig. Die Septuaginta und die Vulgata, die alten Übersetzungen ins Griechische und Lateinische, schreiben „zu ihm“ (αὐτῷ) (Olam ha-Tanach).
 - *Was heißt „frei von Schuld“?* *Nikkeiti* (נִקֵּיתִי) gebraucht man, wenn niemand einem etwas vorwerfen kann (vgl. Num 32,22; Daʿat Mikra). Schimschon spricht sich also im Voraus frei. Auch Ralbag versteht ihn so: Nach dem, was man ihm angetan hat, ist er im Recht.
 - *Warum sagt er „diesmal“?* *Ha-paam* (הַפַּעַם) klingt für Daʿat Mikra fast froh. Endlich hat er einen gültigen Grund. In 14,4 hieß es ja, dass ein Anlass gegen die Philister gesucht wurde.
 - *Warum sollen alle büßen, wenn einer schuld ist?* Schimschon rächt sich nicht nur an der Frau und ihrem Vater. Er nimmt den privaten Streit zum Vorwand, um alle Philister zu treffen (Olam ha-Tanach). Der Text sagt nicht, ob das gerecht ist.
@@ -127,7 +127,7 @@ Der Mann, der ein Heer nicht fürchtet, verlangt von seinen Landsleuten einen Ei
 
 **13 Sie sagen: „Nein, wir binden dich nur und geben dich in ihre Hand. Töten werden wir dich nicht.“ Sie binden ihn mit zwei neuen Stricken und führen ihn vom Felsen hinauf.**
 Schimschon lässt alles geschehen. Kein anderer Richter wird vom eigenen Volk ausgeliefert.
-- *Haben sie geschworen?* Ja, sagt Daʿat Mikra. Im hebräischen Text steht nur ihre Zusage. Eine griechische Fassung ergänzt ausdrücklich: „Und sie schworen“ (Sasson).
+- *Haben sie geschworen?* Ja, sagt Daʿat Mikra. Im hebräischen Text steht nur ihre Zusage. Eine griechische Fassung ergänzt ausdrücklich: „Und sie schworen“ (καὶ ὤμοσαν) (Sasson).
 - *Warum neue Stricke?* *Awotim chadaschim* (עֲבֹתִים חֲדָשִׁים) sind nicht abgenutzt und reißen kaum (Alter, Hattin). Umso größer wird gleich das Wunder (Daʿat Mikra).
   - Sie sind gründlich: Olam ha-Tanach hört, wie froh Jehuda ist, ihn loszuwerden. Ein Strick genügt nicht, es müssen zwei sein, und alte genügen auch nicht.
   - Es kommt wieder: Auch Delila bindet ihn mit neuen Stricken (16,11–12).
@@ -152,7 +152,7 @@ Wieder kämpft Schimschon mit dem, was gerade daliegt. Aus dem toten Löwen holt
   - Die Zahl übertreibt: So Sasson. Er rechnet mit einem Augenzwinkern vor: Bei einem Mann alle zehn Sekunden hätte es fast drei Stunden gedauert.
 - *Wer siegte noch mit seltsamen Waffen?* Schamgar schlug die Philister mit einem Ochsenstachel (3,31), Gidon Midian mit Hörnern, Krügen und Fackeln (7,20), David den Goliat mit einer Schleuder (1 Sam 17,49–50; Sasson).
   - Der Unterschied: Von Schamgar heißt es, er habe Israel gerettet. Schimschon führt nach Olam ha-Tanach nur seinen eigenen Krieg.
-  - Noch ein Kampf in Lechi? Schamma, einer von Davids Helden, schlug allein die Philister auf einem Linsenfeld (2 Sam 23,11–12). Nach der Septuaginta geschah auch das in Lechi (Olam ha-Tanach).
+  - Noch ein Kampf in Lechi? Schamma, einer von Davids Helden, schlug allein die Philister auf einem Linsenfeld (2 Sam 23,11–12). Nach einer griechischen Fassung geschah auch das in Lechi (Olam ha-Tanach).
 
 **16 Schimschon sagt: „Mit dem Kiefer des Esels, einen Haufen, zwei Haufen, mit dem Kiefer des Esels erschlug ich tausend Mann.“**
 Schimschon dichtet gern, wie schon bei seinem Rätsel (14,14.18). Auch Lemech prahlte in Versen mit einem Totschlag (Gen 4,23; Alter, Sasson). Gott kommt in dem Lied nicht vor.
@@ -160,7 +160,7 @@ Schimschon dichtet gern, wie schon bei seinem Rätsel (14,14.18). Auch Lemech pr
   - „Haufen über Haufen“: So eine alte Deutung, auch bei Ralbag. In Ex 8,10 liegen die toten Frösche in Haufen, *chomarim chomarim* (חֳמָרִם חֳמָרִם). Dann klingt im „Esel“ das Wort für die Haufen der Erschlagenen mit. Die überlieferten Vokale passen dazu nicht genau (Alter).
   - „Ein Eselchen“: So Daʿat Mikra. Die zweite Form verkleinert, zärtlich und spöttisch zugleich: Mit dem Kiefer dieses Eselchens habe ich tausend Mann geschlagen. Ähnlich sei *racham rachamatajim* (רַחַם רַחֲמָתַיִם) in Deworas Lied gebaut (5,30).
   - „Ein Esel, so gut wie zwei“: Das erwägt Daʿat Mikra ebenfalls. Alter denkt an eine Steigerung, „ein Esel, ein Eselpaar“.
-  - „Ich habe sie erledigt“: Die Septuaginta las die Buchstaben als Verb (Olam ha-Tanach).
+  - „Ich habe sie erledigt“ (ἐξαλείφων ἐξήλειψα αὐτούς): Die Septuaginta las die Buchstaben als Verb (Olam ha-Tanach).
 - *Wie klingt der Spruch?* Viermal hört man *chamor* oder ein Wort daraus. Man kann sich fragen, ob ein Eselsschrei nachgeahmt wird (Sasson).
 
 **17 Als er ausgeredet hat, wirft er den Kiefer weg. Den Ort nennt man Ramat-Lechi.**

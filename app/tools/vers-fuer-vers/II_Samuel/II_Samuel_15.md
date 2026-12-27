@@ -126,7 +126,7 @@ Der klügste Kopf am Hof wechselt die Seite. Wahrscheinlich gab das dem Aufstand
 - *Warum verrät er David?* Der Text sagt es nicht. Man hat an Rache für seine mögliche Enkelin Batscheva gedacht, an gekränkten Ehrgeiz und an kalte Berechnung. Was für und was gegen diese Gründe spricht, steht zu 16,23.
 - *Warum war er nicht in Jerusalem?* Vielleicht war sein Verhältnis zu David schon gestört (Daʿat Mikra). Oder er hatte kein festes Amt und musste nicht am Hof wohnen (Olam ha-Tanach). Ralbag bemerkt: In Jerusalem hätte Awschalom ihn nicht gefragt, denn dort hätte Achitofel es David noch verraten können.
 - *Wo lag Gilo?* *Gilo* (hier מִגִּלֹה, „aus Gilo“) steht in Jos 15,51 unter den Städten im südlichen Bergland Jehudas. Man hat es bei Bet Dschala nahe Betlehem gesucht. Der Name würde passen, aber die Gegend nicht, und Funde aus jener Zeit fehlen (Daʿat Mikra, Olam ha-Tanach).
-- *Holte er ihn oder schickte er ihn?* Im Hebräischen steht wörtlich „Awschalom schickte den Achitofel“, *wa-jischlach* (וַיִּשְׁלַח). Daʿat Mikra hört beides: Er ließ ihn holen und sandte ihn dann zu den Ältesten anderer Städte, um sie zu gewinnen. Die Septuaginta schreibt glatter: „er schickte und rief“. Auch in der Qumran-Rolle 4Q53 stand wohl „und rief“. Erhalten sind davon nur zwei Buchstaben.
+- *Holte er ihn oder schickte er ihn?* Im Hebräischen steht wörtlich „Awschalom schickte den Achitofel“, *wa-jischlach* (וַיִּשְׁלַח). Daʿat Mikra hört beides: Er ließ ihn holen und sandte ihn dann zu den Ältesten anderer Städte, um sie zu gewinnen. Die Septuaginta schreibt glatter: „er schickte und rief“ (ἐκάλεσεν). Auch in der Qumran-Rolle 4Q53 stand wohl „und rief“. Erhalten sind davon nur zwei Buchstaben.
 - *Während er opfert?* Der Verrat geschieht mitten im Gottesdienst, *be-sowcho* (בְּזָבְחוֹ), „als er opferte“. Das Gelübde und die Verschwörung laufen nebeneinander her.
 
 **13 Ein Bote kommt zu David: „Das Herz der Männer Israels ist hinter Awschalom her.“**
@@ -171,7 +171,7 @@ Fast derselbe Satz wie eben. Die Erzählung nimmt den Faden wieder auf, nachdem 
   - Der Name eines Ortes am Bach Kidron: So Daʿat Mikra in der ersten Erklärung.
   - Ein Haus für Aussätzige, die außerhalb wohnen mussten (Lev 13,46): Das vermuten Daʿat Mikra und Bazak vorsichtig. Sie erinnern an einen Psalm Davids: „Meine Nächsten stehen in der Ferne“, *me-rachok* (מֵרָחֹק, Ps 38,12). Der König stünde dann gerade dort, wo die Ausgestoßenen leben.
 - *Warum halten sie an?* David lässt sein Gefolge an sich vorüberziehen, wie ein Feldherr seine Truppe mustert (Daʿat Mikra).
-- *Diener oder Volk?* Im hebräischen Text folgt ihm „das ganze Volk“, *kol ha-am* (כָל־הָעָם). In der Septuaginta sind es „alle seine Diener“. Sie fügt im nächsten Vers auch einen Ölbaum in der Wüste hinzu, bei dem man haltmacht.
+- *Diener oder Volk?* Im hebräischen Text folgt ihm „das ganze Volk“, *kol ha-am* (כָל־הָעָם). In der Septuaginta sind es „alle seine Diener“ (πάντες οἱ παῖδες αὐτοῦ). Sie fügt im nächsten Vers auch einen Ölbaum (ἐλαίας) in der Wüste hinzu, bei dem man haltmacht.
 
 **18 Alle seine Diener ziehen an ihm vorbei, alle Kreti und alle Pleti. Auch alle Gatiter, sechshundert Mann, die ihm aus Gat gefolgt waren, ziehen vor dem König vorbei.**
 Sehr viele von Davids Getreuen sind Fremde.
@@ -190,7 +190,7 @@ David hat jeden Mann nötig. Trotzdem will er einen seiner besten fortschicken.
   - Awschalom: So verstehen es die meisten Ausleger (Bazak). Es muss David geschmerzt haben, den Sohn so zu nennen. Er tut es, um Ittai zu überzeugen: Halte dich an den, der jetzt die Macht hat (Alter). Oder er stellt ihn auf die Probe, denn er braucht jetzt Leute, auf die er sich verlassen kann (so gibt Daʿat Mikra die Deutung mit Raschi und Radak wieder).
   - Der König von Gat: So liest Daʿat Mikra, und auch Bazak hält es für möglich. Geh nach Hause zu deinem eigenen König! Dann nennt David seinen Sohn hier gar nicht König.
 - *Was heißt „ein Fremder und weggezogen“?* *Nochri* (נָכְרִי) ist einer aus einem anderen Volk, *gole* (גֹּלֶה) einer, der seinen Ort verlassen musste (Daʿat Mikra). David sagt damit: Das ist nicht dein Streit. Du hast schon einmal alles verloren.
-- *Ein schwieriges Wort am Schluss:* Im hebräischen Text steht „*zu* deinem Ort“, *li-mekomecha* (לִמְקוֹמֶךָ). Daʿat Mikra verbindet es mit „kehr um“: Geh zurück an deinen Ort. In der Septuaginta heißt es: „weil du *von* deinem Ort weggezogen bist“. So verstand es auch Rabbi Jeschaja von Trani (bei Daʿat Mikra).
+- *Ein schwieriges Wort am Schluss:* Im hebräischen Text steht „*zu* deinem Ort“, *li-mekomecha* (לִמְקוֹמֶךָ). Daʿat Mikra verbindet es mit „kehr um“: Geh zurück an deinen Ort. In der Septuaginta heißt es: „weil du *von* deinem Ort (ἐκ τοῦ τόπου σου) weggezogen bist“. So verstand es auch Rabbi Jeschaja von Trani (bei Daʿat Mikra).
   - Geht es auch ohne andere Lesart? Vielleicht. Im Ugaritischen, einer Schwestersprache des Hebräischen, kann *l-* auch „von“ heißen. Dann bedeutet schon unser Text „weg von deinem Ort“ (Daʿat Mikra).
 
 **20 „Gestern bist du gekommen, und heute soll ich dich mit uns umherirren lassen? Ich gehe, wohin ich eben gehe. Kehr um und nimm deine Brüder mit dir zurück, in Güte und Treue!“**
@@ -199,7 +199,7 @@ David hat jeden Mann nötig. Trotzdem will er einen seiner besten fortschicken.
 - *Wer sind die „Brüder“?* Ittais Soldaten oder die Leute seiner Familie (Daʿat Mikra).
 - *Was bedeutet „Güte und Treue“?* *Chessed we-emet* (חֶסֶד וֶאֱמֶת) steht ohne Verb da. Man muss etwas ergänzen.
   - Ein Dank: Ich vergesse dir die Güte nicht, die du mir erwiesen hast (Raschi und Radak, bei Daʿat Mikra).
-  - Ein Segen: „Der Ewige tue dir Güte und Treue“, so steht es in der Septuaginta. Bazak hält das für gut möglich, denn mit einem ähnlichen Segen schickt Noomi ihre Schwiegertöchter heim (Rut 1,8).
+  - Ein Segen: „Der Ewige tue dir Güte und Treue“ (ἔλεος καὶ ἀλήθειαν), so steht es in der Septuaginta. Bazak hält das für gut möglich, denn mit einem ähnlichen Segen schickt Noomi ihre Schwiegertöchter heim (Rut 1,8).
   - Ein Rat: Tu deinen Brüdern Gutes und bring sie heim. So das Targum.
   - Eine Bitte: Wenn du mir Gutes tun willst, dann geh *nicht* mit. So Daʿat Mikra als weitere Möglichkeit.
 
@@ -217,7 +217,7 @@ Ein Mann aus Gat schwört beim Gott Israels und bleibt. Davids eigener Sohn ist 
 **22 David sagt zu Ittai: „Geh, zieh vorbei!“ Da zieht Ittai aus Gat vorbei mit allen seinen Männern und allen Kindern, die bei ihm sind.**
 David redet nicht weiter auf ihn ein. Er nimmt das Geschenk an.
 - *Warum werden die Kinder erwähnt?* *Ha-taf* (הַטַּף), „die Kleinen“, zeigt, dass diese Soldaten mit ihren Familien gekommen waren (Daʿat Mikra). Ittai setzt also nicht nur sein eigenes Leben ein.
-- *Geh mit mir oder reih dich ein?* „Zieh vorbei“, *awor* (עֲבֹר), kann beides heißen (Daʿat Mikra). Die Septuaginta sagt es deutlich: „Zieh mit mir hinüber!“
+- *Geh mit mir oder reih dich ein?* „Zieh vorbei“, *awor* (עֲבֹר), kann beides heißen (Daʿat Mikra). Die Septuaginta sagt es deutlich: „Zieh mit mir hinüber!“ (διάβαινε μετ’ ἐμοῦ)
 - *Vom Gehen zum Gehen:* „Warum *gehst* du mit?“, *telech* (תֵלֵךְ), so begann das Gespräch in V. 19. Mit „*geh*“, *lech* (לֵךְ), hört es auf. Daʿat Mikra nennt es unter den vielen Reden des Buches, die mit dem Wort enden, mit dem sie begonnen haben. Hier hat es seinen Sinn gewechselt: Erst sollte Ittai nicht gehen, nun darf er.
 
 **23 Das ganze Land weint mit lauter Stimme, während alles Volk vorbeizieht. Der König geht durch den Bach Kidron, und das ganze Volk zieht weiter auf dem Weg zur Wüste.**
@@ -261,7 +261,7 @@ Jetzt kommt der praktische Teil. Aus den Priestern werden Helfer im Rücken des 
 - *Was heißt „ha-roe atta“?* *Ha-roe atta* (הֲרוֹאֶה אַתָּה) ist wörtlich „Siehst du?“.
   - Verstehst du, dass es so besser ist? So Daʿat Mikra mit Raschi.
   - Ein Hinweis auf die Urim und Tummim, durch die der Priester Gott befragte: Zadok hatte dort „gesehen“, dass die Lade zurückgehört. Auch das hält Daʿat Mikra für möglich.
-  - „Seht!“ So die Septuaginta. Sie macht aus der Frage eine Aufforderung, wie am Anfang von V. 28.
+  - „Seht!“ (ἴδετε) So die Septuaginta. Sie macht aus der Frage eine Aufforderung, wie am Anfang von V. 28.
 - *Warum gerade diese beiden Söhne?* Boten müssen flink und klug sein. Ralbag vermutet, dass die Priester noch andere Söhne hatten und David die geschicktesten auswählte. Was sie leisten, erzählt 17,17–21.
 - *Darf man Priester als Spione einsetzen?* Der Text urteilt nicht. Awschalom sollte wohl keinen Verdacht schöpfen, denn sie bringen die Lade zurück und bleiben bei ihr.
 
@@ -291,7 +291,7 @@ Das ist wohl die schlimmste Nachricht des Tages.
 - *Was erbittet er?* *Sakkel* (סַכֶּל), „mach töricht“. Achitofel soll nicht sterben und nicht verstummen. Sein Rat soll nur nichts nützen. Wie das zugeht, erzählt 17,14.
 - *Wie nah standen sich die beiden?* Ps 55 klagt: „Nicht ein Feind beschimpft mich … Du bist es, ein Mensch wie ich, mein Vertrauter!“, *alluf* (hier אַלּוּפִי, Ps 55,13–15). Die Rabbinen bezogen das auf Achitofel. Danach hatte David ihn nicht nur als Ratgeber geschätzt, sondern ihm als Freund vertraut (mehr zu 16,23).
 - *Kluge Leute auf beiden Seiten:* Daʿat Mikra bemerkt, dass die Kapitel 13–17 zweimal ein Paar von Klugen zeigen. Der erste richtet mit seinem Rat Schaden an, Jonadaw (13,3–5) und Achitofel. Der zweite versucht, ihn wieder gutzumachen, die Frau aus Tekoa (Kap. 14) und Chuschai. Klugheit allein macht noch keinen guten Menschen.
-- *Wer meldet hier wem?* Der hebräische Text lautet wörtlich: „Und David meldete“, *we-Dawid higgid* (וְדָוִד הִגִּיד). Dann sagte David es seinen Leuten. So Daʿat Mikra in der ersten Erklärung. In der Qumran-Rolle 4Q51 ist fast das ganze Wort „*dem* David“ erhalten, und auch die Septuaginta schreibt: „Es wurde David gemeldet.“ So übersetzen die meisten.
+- *Wer meldet hier wem?* Der hebräische Text lautet wörtlich: „Und David meldete“, *we-Dawid higgid* (וְדָוִד הִגִּיד). Dann sagte David es seinen Leuten. So Daʿat Mikra in der ersten Erklärung. In der Qumran-Rolle 4Q51 ist fast das ganze Wort „*dem* David“ erhalten, und auch die Septuaginta schreibt: „Es wurde David gemeldet (ἀνηγγέλη Δαυιδ).“ So übersetzen die meisten.
 
 **32 Als David zum Gipfel kommt, wo man sich vor Gott niederwirft, da kommt ihm Chuschai der Arkiter entgegen, mit zerrissenem Gewand und Erde auf dem Kopf.**
 Eben hat David gebetet, und schon steht die Antwort vor ihm. *We-hinne* (וְהִנֵּה), „und siehe da“.
@@ -318,7 +318,7 @@ Achitofels Rat soll nicht durch ein Wunder scheitern, sondern durch einen Gegens
   - David findet die Worte nicht: So Bazak. Wie soll man Awschalom so einen Seitenwechsel erklären? Chuschai wird es später besser sagen (16,16–19).
   - Er gibt Chuschais Aufregung wieder: So hält es Daʿat Mikra für möglich. Wer fürchtet, dass man ihn durchschaut, stammelt.
   - Der Satz ist gebaut: Er beginnt mit „dein Diener ich“, *awdecha ani* (עַבְדְּךָ אֲנִי), und endet umgekehrt mit „ich dein Diener“, *ani awdecha* (אֲנִי עַבְדֶּךָ; Daʿat Mikra).
-- *Eine längere Fassung:* In der Septuaginta soll Chuschai noch mehr sagen: Deine Brüder sind weggezogen, und auch dein Vater ist hinter mir weggezogen. Nun bin ich dein Diener, o König, lass mich leben! Dort gibt er sich als einen, der zurückblieb und um sein Leben bittet.
+- *Eine längere Fassung:* In der Septuaginta soll Chuschai noch mehr sagen: Deine Brüder sind weggezogen (διεληλύθασιν), und auch dein Vater ist hinter mir weggezogen. Nun bin ich dein Diener, o König, lass mich leben (ἔασόν με ζῆσαι)! Dort gibt er sich als einen, der zurückblieb und um sein Leben bittet.
 - *David ist wieder hellwach:* Eben noch passiv, denkt er sich nun Zug um Zug einen Plan aus und gibt dem Freund sogar den Wortlaut vor (Alter).
 - *Ein Wort bekommt Antwort:* „Mach zunichte“, *we-hefarta* (וְהֵפַרְתָּה), trägt David hier Chuschai auf. In 17,14 heißt es, dass *Gott* beschlossen hatte, Achitofels Rat zunichtezumachen, mit demselben Verb, *lehafer* (לְהָפֵר). Chuschai tut es, und Gott tut es.
 

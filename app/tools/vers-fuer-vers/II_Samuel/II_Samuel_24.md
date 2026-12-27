@@ -91,7 +91,7 @@ Die Reise beginnt im Südosten und führt gegen den Uhrzeigersinn einmal um das 
   - Er zeigt, wie groß Davids Reich war: So Leibtag, Daʿat Mikra und Olam ha-Tanach.
 - *Wo lag Aroer?* *Aroer* (עֲרוֹעֵר) ist wohl Chirbet Araʿir, etwa fünf Kilometer südöstlich von Dibon, am Rand der tiefen Arnonschlucht (Daʿat Mikra, Olam ha-Tanach). Der Arnon war die Grenze zu Moab. Hier hatte einst auch die Eroberung unter Mosche begonnen (Dtn 2,36).
   - Andere Orte mit demselben Namen: Einer lag vor Rabba, der Stadt der Ammoniter (Jos 13,25), einer im Negev (1 Sam 30,28). Der Zusatz mit dem Tal soll zeigen, welcher gemeint ist (Daʿat Mikra).
-  - „Sie lagerten“ oder „sie begannen“? Ein Zweig der Septuaginta sagt, sie hätten bei Aroer angefangen. Olam ha-Tanach bleibt beim hebräischen *wa-jachanu* (וַיַּחֲנוּ), „sie lagerten“: Hier sind Soldaten unterwegs.
+  - „Sie lagerten“ oder „sie begannen“? Ein Zweig der Septuaginta sagt, sie hätten bei Aroer angefangen (ἤρξαντο). Olam ha-Tanach bleibt beim hebräischen *wa-jachanu* (וַיַּחֲנוּ), „sie lagerten“: Hier sind Soldaten unterwegs.
 - *Warum „rechts“?* *Jemin* (יְמִין) heißt hier „südlich“. Man bestimmte die Richtungen mit dem Blick nach Osten, und dann liegt rechts der Süden (Daʿat Mikra).
 - *Und das „Tal von Gad“?* *Ha-nachal ha-Gad* (הַנַּחַל הַגָּד) ist schwierig, denn Aroer gehörte zum Stamm Reuwen (Jos 13,16).
   - Der Stamm Gad hatte die Stadt gebaut (Num 32,34), daher vielleicht der Name (Daʿat Mikra).
@@ -101,7 +101,7 @@ Die Reise beginnt im Südosten und führt gegen den Uhrzeigersinn einmal um das 
 
 **6 Sie kommen nach Gilead und in das Land Tachtim-Chodschi. Sie kommen nach Dan-Jaan und biegen ab nach Sidon.**
 - *Wo ist Tachtim-Chodschi?* Man weiß es nicht (Daʿat Mikra, Alter, Olam ha-Tanach). Der Reihe nach muss *Erez Tachtim Chodschi* (אֶרֶץ תַּחְתִּים חָדְשִׁי) nördlich von Gilead liegen.
-  - Bei den Hethitern: Eine Fassung der Septuaginta hat hier „ins Land der Hethiter, nach Kadesch“, vielleicht Kadesch am Orontes (Daʿat Mikra).
+  - Bei den Hethitern: Eine Fassung der Septuaginta hat hier „ins Land der Hethiter, nach Kadesch“ (Χεττιειμ Καδης), vielleicht Kadesch am Orontes (Daʿat Mikra).
   - Das Land Tachasch: Manche Forscher denken an ein Gebiet im Libanontal, das auch in den Amarnabriefen vorkommt (Daʿat Mikra, Olam ha-Tanach).
   - Eine neue Siedlung: So Raschi (bei Daʿat Mikra), denn im Namen steckt *chadasch*, „neu“. Dort habe erst wenig Volk gelebt.
   - Am See Kinneret: Ein Midrasch nennt dafür Bet-Jerach am Südende des Sees (Bereschit Rabba 94,9). Dahinter steht wohl ein Wortspiel: *Jerach* (יֶרַח) und *chodesch* (חֹדֶשׁ) heißen beide „Monat“ (Daʿat Mikra).
@@ -174,14 +174,14 @@ Mit diesem Vers beginnt im aschkenasischen Gebetbuch das *Nefilat Appajim*, der 
 - *Was wählt David eigentlich?* Ausdrücklich lehnt er nur die Flucht vor Menschen ab. Zwischen Hunger und Pest entscheidet er sich dem Wortlaut nach nicht (Bazak, Alter).
   - Er meint die Pest: So Radak (bei Bazak). „Die Hand des Ewigen“, *be-jad Adonai* (בְיַד־יְהוָה), nennt die Tora schon die Viehpest in Ägypten, *jad Adonai* (יַד־יְהוָה, Ex 9,3). Und wer hungert, wird von Menschen abhängig: Man muss ins Ausland ziehen und um Brot bitten.
   - Er bringt es nicht über die Lippen: So Olam ha-Tanach. Ein so hartes Urteil über sein Volk kann er nicht selbst aussprechen.
-  - Die Septuaginta sagt es ausdrücklich: „Und David wählte für sich den Tod“, also die tödliche Seuche.
+  - Die Septuaginta sagt es ausdrücklich: „Und David wählte für sich den Tod“ (τὸν θάνατον), also die tödliche Seuche.
 - *Hat er richtig gewählt?* Hier gehen die Meinungen weit auseinander.
   - Ja, er vertraute Gott: So Daʿat Mikra. Menschen kennen oft kein Erbarmen, Gott schon. David bestand die Prüfung. Leibtag versteht ihn ähnlich: Zu Gott kann man beten, und tatsächlich endet die Pest auf sein Gebet hin. Er sagt aber auch, dass man über diese Wahl streiten kann.
   - Ja, er suchte Gleichheit: So ein Midrasch (Midrasch Schmuel 31, bei Bazak und Daʿat Mikra). Bei Hunger hätten die Leute gesagt: Der König hat volle Speicher. Bei Krieg: Er hat seine Helden. Vor der Pest sind alle gleich.
   - Nein, er versagte noch einmal: So Bazak. Zwei Strafen trafen das ganze Land, eine nur ihn. David wich gerade dieser einen aus. Er schützte sich, und das Volk musste sterben. Erst in V. 17 versteht er das.
   - Dafür spricht auch, dass er die Flucht schon kannte: Achitofel wollte ihn mit zwölftausend Mann verfolgen und „nur den König“ schlagen (17,1–2). In Ps 3, der David auf der Flucht vor Awschalom zeigt, klagt er über seine vielen Feinde, *zarai* (צָרָי). Mit demselben Wort droht Gad (V. 13; Bazak).
   - Er dachte zu schnell: So Olam ha-Tanach. Unter dem Druck des Propheten wählte er, ohne die Folgen zu Ende zu denken. Auch hier ist es nicht der König, der bezahlt, sondern das einfache Volk.
-- *Warum erst „wir“ und dann „ich“?* „Lass *uns* fallen“, *nippela-na* (נִפְּלָה־נָּא), aber „*ich* will nicht fallen“, *al eppola* (אַל־אֶפֹּלָה). Die Pest trifft alle, eine Niederlage im Krieg vor allem den König (Olam ha-Tanach). Chronik und Septuaginta haben beide Male „ich“. Olam ha-Tanach hält unseren Text für ursprünglich: Gerade der kleine Unterschied verrät, worum es geht.
+- *Warum erst „wir“ und dann „ich“?* „Lass *uns* fallen“, *nippela-na* (נִפְּלָה־נָּא), aber „*ich* will nicht fallen“, *al eppola* (אַל־אֶפֹּלָה). Die Pest trifft alle, eine Niederlage im Krieg vor allem den König (Olam ha-Tanach). Chronik und Septuaginta haben beide Male „ich“ (ἐμπεσοῦμαι … ἐμπέσω). Olam ha-Tanach hält unseren Text für ursprünglich: Gerade der kleine Unterschied verrät, worum es geht.
 - *Wer hat das schon einmal gesagt?* Schaul, in seiner letzten Nacht, mit genau denselben hebräischen Worten: *zar li meod* (צַר־לִי מְאֹד, 1 Sam 28,15), wörtlich „mir ist sehr eng“. Daʿat Mikra und Olam ha-Tanach stellen beide nebeneinander. Schaul wendet sich in seiner Angst an eine Totenbeschwörerin und fällt durch Menschen. Immer wieder steht dort das Verb „fallen“, zum Beispiel *nofelim* (נֹפְלִים, 1 Sam 31,8). David wirft sich in Gottes Hand, und sein Haus bleibt.
 
 **15 Der Ewige lässt eine Pest über Israel kommen, vom Morgen bis zur festgesetzten Zeit. Es sterben aus dem Volk von Dan bis Beerscheba siebzigtausend Mann.**
@@ -191,7 +191,7 @@ David zählte „von Dan bis Beerscheba“ (V. 2). Mit denselben Worten zählt m
 - *Wie lange dauerte es?* Angekündigt waren drei Tage. „Bis zur festgesetzten Zeit“, *ad et moed* (עַד־עֵת מוֹעֵד), ist aber unklar.
   - Kürzer als gedacht: So die Rabbinen, bei allem Streit im Einzelnen. Einer rechnet nur mit der Zeit, die das tägliche Morgenopfer dauert, Rabbi Jochanan mit einem halben Tag (Berachot 62b). Daʿat Mikra sieht den gemeinsamen Gedanken: Gottes Erbarmen war stärker.
   - Drei Tage waren vorgesehen: So Alter. Gott setzte die Pest in Gang, und Davids Gebet verkürzte sie.
-  - Bis Mittag: So die Septuaginta: „vom Morgen bis zur Stunde des Mittagessens“. Sie fügt hinzu, dass gerade Weizenernte war. Dazu passt, dass in der Chronik Arawna Weizen drischt (1 Chr 21,20).
+  - Bis Mittag: So die Septuaginta: „vom Morgen bis zur Stunde des Mittagessens“ (ἕως ὥρας ἀρίστου). Sie fügt hinzu, dass gerade Weizenernte (θερισμοῦ πυρῶν) war. Dazu passt, dass in der Chronik Arawna Weizen drischt (1 Chr 21,20).
 - *Warum stirbt das Volk für einen Fehler des Königs?* Diese Frage stellt David selbst in V. 17. Drei Antworten:
   - Auch das Volk war schuldig: So Bazak und Leibtag. Darum beginnt das Kapitel mit dem Zorn „gegen Israel“ und nicht gegen David.
   - Es hatte geschwiegen: So Daʿat Mikra. Man hätte dem König widersprechen können, wie Schauls Leibwache sich weigerte, die Priester zu töten (1 Sam 22,17).
@@ -227,13 +227,13 @@ Für Bazak und Daʿat Mikra ist das der Höhepunkt des Kapitels. Daʿat Mikra (E
   - Als Junge lief er einem Löwen nach, um ein einziges Lamm zu retten (1 Sam 17,34–35). Mit den Worten „Du sollst mein Volk weiden“, *tirʿe* (תִרְעֶה, 5,2), wurde er König. Jetzt erinnert er sich, wozu (Bazak, Daʿat Mikra).
   - Im Gleichnis Natans schonte der Reiche die eigenen Schafe und nahm dem Armen sein Lamm (12,4). Damals war David dieser Reiche. Jetzt will er selbst einstehen, damit die Herde verschont bleibt (Bazak).
   - Auch Schaul sprach einmal von Schafen: Das Volk habe das Beste vom Kleinvieh, *ha-zon* (הַצֹּאן), verschont (1 Sam 15,15). Er schob die Schuld auf das Volk und meinte wirkliche Tiere. David nimmt die Schuld vom Volk weg und nennt es seine Schafe, *ha-zon* (הַצֹּאן; Olam ha-Tanach).
-  - Könige nannten sich im ganzen Alten Orient „Hirte“, auch in Assyrien und Babylonien. Bei den Griechen nennt Homer König Agamemnon „Hirte der Völker“. Bei David wird daraus mehr als ein Titel: Ein Hirte haftet für seine Herde (Olam ha-Tanach).
+  - Könige nannten sich im ganzen Alten Orient „Hirte“, auch in Assyrien und Babylonien. Bei den Griechen nennt Homer König Agamemnon „Hirte der Völker“ (ποιμὴν λαῶν). Bei David wird daraus mehr als ein Titel: Ein Hirte haftet für seine Herde (Olam ha-Tanach).
   - Ein Lied aus Qumran, das man als Psalm 151 zählt, nimmt das Bild auf. David erzählt darin, wie Gott ihn von den Schafen seines Vaters holte und zum Fürsten über sein Volk machte (Olam ha-Tanach).
 - *Hatte das Volk nicht doch Schuld?* Nach V. 1 schon. David weiß davon nichts, oder er will nichts davon wissen. Vor Gott klagt er nur sich selbst an. So sprach auch Mosche für Israel (Ex 32,32; bei Daʿat Mikra).
 - *Und wenn er das gleich gesagt hätte?* Olam ha-Tanach fragt, ob der Text das andeuten will: Hätte David schon bei der Wahl für sein Volk gebeten, wären die siebzigtausend vielleicht am Leben geblieben.
 - *Darf er sein Vaterhaus mit anbieten?* Der Text sagt nichts dazu. David redet hier als König, und mit dem König steht und fällt sein Haus. Gott nimmt das Angebot nicht an. Statt eines Todesurteils kommt der Befehl, einen Altar zu bauen.
 - *Eine Lesart aus Qumran:* Unser Text hat „ich habe Unrecht getan“, *heeweti* (הֶעֱוֵיתִי), wörtlich „ich habe krumm gemacht, was gerade war“ (Daʿat Mikra). In 4Q51 steht *hrʿh hrʿti* (הרעה הרעתי). Man kann es auf zwei Arten lesen.
-  - „Ich, der Hirte, habe böse gehandelt“: So die Septuaginta und Alter. Das passt schön zu den Schafen. Alter lässt offen, ob es ursprünglich ist oder ob ein Schreiber das Bild verdeutlichen wollte.
+  - „Ich, der Hirte (ὁ ποιμήν), habe böse gehandelt“ (ἐκακοποίησα): So die Septuaginta und Alter. Das passt schön zu den Schafen. Alter lässt offen, ob es ursprünglich ist oder ob ein Schreiber das Bild verdeutlichen wollte.
   - „Ich habe sehr böse gehandelt“: So versteht es Daʿat Mikra nach der Chronik, die fast dieselben Buchstaben hat, *we-harea hareoti* (וְהָרֵעַ הֲרֵעוֹתִי, 1 Chr 21,17).
 
 **18 Gad kommt an jenem Tag zu David und sagt zu ihm: „Geh hinauf, errichte dem Ewigen einen Altar auf der Tenne Arawnas, des Jebusiters!“**
@@ -315,7 +315,7 @@ Kein Zögern und keine Frage (nach Daʿat Mikra). In V. 4 setzte David sein eige
 - *Warum verschweigt unser Buch, dass hier der Tempel stehen wird?*
   - Es denkt vom Menschen her: So Bazak. Jerusalem ist hier zuerst Davids Stadt. Den Hinweis auf Moria gibt das Buch nur versteckt, durch die Anklänge an Jizchak.
   - Es ist sehr alt: So Olam ha-Tanach. Wer lange nach dem Bau geschrieben hätte, hätte den Tempel hier wohl erwähnt. Das Schweigen spreche für eine frühe Erzählung.
-- *Was fügt die Septuaginta hinzu?* „Und Schlomo vergrößerte den Altar später, denn am Anfang war er klein.“ Sie spricht also aus, was der hebräische Text dem Leser überlässt.
+- *Was fügt die Septuaginta hinzu?* „Und Schlomo vergrößerte (προσέθηκεν) den Altar später, denn am Anfang war er klein (μικρὸν ἦν).“ Sie spricht also aus, was der hebräische Text dem Leser überlässt.
 - *Wie lauten die letzten Worte des Buches?* „Und die Plage wurde von Israel abgewehrt“, *wa-teazar ha-maggefa* (וַתֵּעָצַר הַמַּגֵּפָה). *Maggefa* hieß auch die Niederlage, in der die Lade verloren ging und nach der Schilo unterging, *maggefa gedola* (מַגֵּפָה גְדוֹלָה, 1 Sam 4,17). Daʿat Mikra hört in den letzten Worten beides: Die Pest ist zu Ende, und auch die alte Wunde vom Anfang des Buches beginnt zu heilen.
 
 **Bilanz: Was ist im Buch Schmuel geschehen?** Es begann mit einer Frau, die in Schilo weinte und um ein Kind bat. Es endet mit einem König, der in Jerusalem für sein Volk bittet. Beide Gebete werden erhört. Dazwischen ist aus zerstrittenen Stämmen ein Reich geworden. Zu den Grundfragen siehe die Einleitung zu 1 Sam 1, zu Schaul die Bilanz nach 1 Sam 31.

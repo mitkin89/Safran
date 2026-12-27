@@ -110,7 +110,7 @@ Schaul möchte nicht mit leeren Händen kommen.
 - *Wie viel war das?* Etwa drei Gramm Silber. Münzen gab es noch nicht, Silber wurde gewogen. Ausgegraben wurden zwei passende kleine Gewichte. Das eine hat die Form einer Schildkröte und trägt die Aufschrift „Viertelteil“ (2,63 Gramm). Auf dem anderen, aus Samaria, steht „Viertelschekel“ (2,54 Gramm; Olam ha-Tanach, Daʿat Mikra).
 - *Wer gibt es dem Gottesmann?*
   - Der Knecht: „Ich gebe es“, *we-natatti* (וְנָתַתִּי). Nach einem älteren Ausleger bei Daʿat Mikra nimmt er Rücksicht: Dir wäre ein so kleines Geschenk peinlich, also gebe ich es.
-  - Schaul: Die Septuaginta schreibt „*du* gibst es“.
+  - Schaul: Die Septuaginta schreibt „*du* gibst es“ (δώσεις).
   - Beide: Das Targum sagt „*wir* geben es“. Daʿat Mikra erklärt das als Höflichkeit gegenüber Schaul.
 - *Hat Schmuel es bekommen?* Davon steht nichts da (Daʿat Mikra). Stattdessen wird er die beiden bewirten.
 
@@ -148,7 +148,7 @@ Auf drei Wörter im Hebräischen folgt eine sehr lange Antwort. Schon die Rabbin
   - Sie redeten alle durcheinander: So Daʿat Mikra. Es heißt „sie sagten“, *wa-tomarna* (וַתֹּאמַרְנָה). Eine sagt: „Ja!“, die nächste: „Er ist vor dir!“, die dritte: „Schnell!“ Der Text hat alle Zurufe aneinandergereiht.
   - Gott hielt sie auf: So Rabbi Jochanan. Sobald Schmuel mit Schaul spricht, geht die Führung auf Schaul über. Dieser Augenblick war noch nicht da. Zwei Herrschaften dürfen sich nicht um Haaresbreite überschneiden. Bazak sieht darin denselben Gedanken wie im ganzen Kapitel: Nichts geschieht zu früh oder zu spät.
   - Frauen reden eben gern: So Rabbi Natan. Alter weist das als plumpes Vorurteil zurück.
-- *Zu wem sprechen sie?* Erst zu einem: „vor dir“, *lefanecha* (לְפָנֶיךָ), dann zu beiden: „wenn ihr kommt“, *ke-woachem* (כְּבֹאֲכֶם). Man sah, wer von beiden der Herr war (Radak bei Daʿat Mikra). Die Septuaginta schreibt durchgehend „ihr“.
+- *Zu wem sprechen sie?* Erst zu einem: „vor dir“, *lefanecha* (לְפָנֶיךָ), dann zu beiden: „wenn ihr kommt“, *ke-woachem* (כְּבֹאֲכֶם). Man sah, wer von beiden der Herr war (Radak bei Daʿat Mikra). Die Septuaginta schreibt durchgehend „ihr“ (ὑμῶν).
 - *Was ist die „Höhe“?* Eine *bama* (בָּמָה) ist ein Opferplatz außerhalb des Heiligtums, meist auf einem Hügel und unter freiem Himmel.
   - Hier gehörte ein Raum dazu, in dem man aß (V. 22). Vermutlich hatte Schmuel den Altar selbst gebaut (7,17; Daʿat Mikra).
   - Ausgegraben wurden solche Plätze in Megiddo, ein großer runder Steinbau aus der Bronzezeit, und in Dan (Olam ha-Tanach).
@@ -163,7 +163,7 @@ Auf drei Wörter im Hebräischen folgt eine sehr lange Antwort. Schon die Rabbin
 - *Wer findet hier wen?* Schmuel hatte den Auftrag, einen König einzusetzen (8,22). Seither hören wir von keinem einzigen Schritt in diese Richtung. Nun kommt ihm der künftige König einfach entgegen (Alter nach R. Polzin).
 - *In der Stadt oder im Tor?* Hier treffen sie ihn „mitten in der Stadt“, *be-toch ha-ir* (בְּתוֹךְ הָעִיר). In V. 18 spricht Schaul ihn „mitten im Tor“ an, *be-toch ha-schaar* (בְּתוֹךְ הַשָּׁעַר).
   - Beides ist dasselbe: So Daʿat Mikra. Das Tor war ein großes Gebäude mit Plätzen zum Sitzen und gehörte zur Stadt.
-  - Alte Textzeugen sagen auch in V. 18 „Stadt“: So die Septuaginta und die Qumran-Rolle 4Q51, bei der vom Wort die letzten Buchstaben erhalten sind.
+  - Alte Textzeugen sagen auch in V. 18 „Stadt“ (τῆς πόλεως): So die Septuaginta und die Qumran-Rolle 4Q51, bei der vom Wort die letzten Buchstaben erhalten sind.
 
 **15 Einen Tag vor Schauls Ankunft hatte der Ewige Schmuel ins Ohr gesagt:**
 Die Erzählung springt kurz zurück. Jetzt erfahren wir, was Schaul nicht weiß.
@@ -192,7 +192,7 @@ Schaul glaubt, er suche Eselinnen. Gott sagt: *Ich* schicke ihn, *eschlach* (א�
   - Weil es der kleinste Stamm ist: So Bazak. Der König soll wissen, dass er nicht aus eigener Größe König ist.
   - Weil Binjamin verbinden kann: So vermutet Leibtag. Der Stamm wohnt zwischen Jehuda und Efrajim. Von dort konnte die Einheit ausgehen. Und es ist der Stamm, den die anderen im Bürgerkrieg fast ausgelöscht hatten (Ri 20–21).
 - *Hatte Jaakow das Königtum nicht Jehuda versprochen?* „Das Zepter weicht nicht von Jehuda“ (Gen 49,10). Ramban (Nachmanides) antwortet, Schauls Königtum sei nur für eine Zeit gedacht gewesen. Hätte er nicht gesündigt, dann hätte er vielleicht über einen Teil der Stämme geherrscht oder unter einem König aus Jehuda (bei Bazak).
-- *Alte Textzeugen:* Der hebräische Text sagt „ich habe mein Volk gesehen“. Die Septuaginta schreibt „ich habe das *Elend* meines Volkes gesehen“, und ähnlich übersetzt das Targum. Damit klingt der Satz noch mehr nach Ex 3,7. Alter hält es aber für möglich, dass der hebräische Text absichtlich verkürzt.
+- *Alte Textzeugen:* Der hebräische Text sagt „ich habe mein Volk gesehen“. Die Septuaginta schreibt „ich habe das *Elend* (τὴν ταπείνωσιν) meines Volkes gesehen“, und ähnlich übersetzt das Targum. Damit klingt der Satz noch mehr nach Ex 3,7. Alter hält es aber für möglich, dass der hebräische Text absichtlich verkürzt.
 
 **17 Schmuel sieht Schaul, und sogleich sagt ihm der Ewige: „Das ist der Mann, von dem ich dir gesprochen habe. Er wird über mein Volk herrschen.“**
 Der Seher sieht, und Gott sagt ihm, wen er vor sich hat (Alter).
@@ -211,7 +211,7 @@ Er steht vor dem Mann, den er sucht, und merkt es nicht.
 - *Ist „Ich bin der Seher“ überheblich?* *Anochi ha-roe* (אָנֹכִי הָרֹאֶה).
   - Ja, ein wenig: So ein Midrasch (Sifre Dewarim 17). Gott habe gesagt: Du nennst dich Seher? Ich werde dir zeigen, dass du nicht siehst. So kam es bei Jischais Söhnen. Schmuel hielt den falschen für den künftigen König (16,6–7).
   - Nein: So Bazak. In unserem Kapitel verhält er sich tadellos. Der Midrasch will vor allem erklären, was in Kap. 16 geschieht. Schon Radak sagt: Wer nach dem Seher gefragt wird, muss ja antworten.
-  - Eine schlichtere Lesart: Die Septuaginta schreibt nur „Ich bin es“. Auch in 4Q51 scheint „er“ gestanden zu haben, erhalten ist nur das Ende des Wortes.
+  - Eine schlichtere Lesart: Die Septuaginta schreibt nur „Ich bin es“ (ἐγώ εἰμι αὐτός). Auch in 4Q51 scheint „er“ gestanden zu haben, erhalten ist nur das Ende des Wortes.
 - *Warum soll Schaul vorausgehen?* „Geh hinauf vor mir“, *ale lefanai* (עֲלֵה לְפָנַי), ist eine Ehre. Schmuel behandelt ihn schon wie einen Höhergestellten (Daʿat Mikra). Zugleich beginnt damit sein Aufstieg: Das Verb „hinaufgehen“ gilt jetzt ihm.
 - *Was hat Schaul „auf dem Herzen“?* Die Eselinnen kommen erst im nächsten Vers. Daʿat Mikra vermutet darum, dass ihn mehr bewegt: die Philister, die nahe bei seiner Stadt stehen, und die Ammoniter im Osten.
 
@@ -232,7 +232,7 @@ Niemand hatte Schmuel von den Tieren erzählt. Damit beweist er, dass er wirklic
   - Vor allem ist es Höflichkeit: So Alter. Binjamin war ein starker Stamm, und Kisch war reich. Wer große Ehre erhält, macht sich klein, so wie später David, als er den König zum Schwiegervater bekommen soll (18,18; Vergleich bei Daʿat Mikra).
 - *An wen erinnert die Antwort?* An Gidon: „Meine Tausendschaft ist die schwächste in Menasche, und ich bin der Jüngste im Haus meines Vaters“ (Ri 6,15). Von allen Richtern war Gidon dem Königtum am nächsten, und gerade er lehnte es ab (Ri 8,22–23; Bazak). Auch Mosche wollte zuerst nicht (Ex 3,11; Olam ha-Tanach).
 - *Bleibt er so?* Das Buch kommt darauf zurück. Nach dem Krieg gegen Amalek hält Schmuel ihm vor: „Auch wenn du in deinen Augen klein bist, *katon* (קָטֹן), bist du doch das Haupt der Stämme Israels“ (15,17). Was hier sympathisch klingt, wird dort zum Vorwurf (Olam ha-Tanach). Daʿat Mikra (Einleitung) beschreibt Schaul überhaupt als Menschen voller Gegensätze: einmal ganz bescheiden, dann wieder streng auf seine Ehre bedacht.
-- *Warum „Stämme Binjamins“?* Im Hebräischen steht die Mehrzahl, *schiwte Winjamin* (שִׁבְטֵי בִנְיָמִן). Nach Daʿat Mikra sind die Sippen gemeint, ebenso in Ri 20,12. Die Septuaginta hat die Einzahl. Alter vermutet, ein Schreiber habe die Mehrzahl aus „Stämme Israels“ wiederholt.
+- *Warum „Stämme Binjamins“?* Im Hebräischen steht die Mehrzahl, *schiwte Winjamin* (שִׁבְטֵי בִנְיָמִן). Nach Daʿat Mikra sind die Sippen gemeint, ebenso in Ri 20,12. Die Septuaginta hat die Einzahl (φυλῆς). Alter vermutet, ein Schreiber habe die Mehrzahl aus „Stämme Israels“ wiederholt.
 
 **22 Schmuel führt Schaul und seinen Knecht in den Saal und gibt ihnen den Platz oben an der Tafel. Etwa dreißig Männer sind eingeladen.**
 Der junge Mann, der eben noch nach dem Weg gefragt hat, sitzt am Ehrenplatz. Und sein Knecht sitzt neben ihm.
@@ -253,7 +253,7 @@ Die Worte Schmuels sind im Hebräischen dunkel, darum gehen die Erklärungen aus
 - *Und „was darauf ist“?* *We-he-aleha* (וְהֶעָלֶיהָ) ist eine ungewöhnliche Form.
   - Das Fleisch obenauf: Der Talmud schlägt den Fettschwanz vor, die Brust oder das Hüftstück (Avoda Sara 25a).
   - „Die obere“ Keule: So liest 4Q51, und das ist leicht verständlich.
-  - Die Septuaginta hat nur „die Keule“. Alter folgt ihr.
+  - Die Septuaginta hat nur „die Keule“ (τὴν κωλέαν). Alter folgt ihr.
 - *Bekommt der Ehrengast Reste?* *Ha-nischar* (הַנִּשְׁאָר) heißt gewöhnlich „das Übriggebliebene“.
   - Das Zurückbehaltene: So Daʿat Mikra mit Raschi. Alle hatten ihren Teil. Das beste Stück aber hatte der Koch noch bei sich.
   - Einfach „das Fleisch“: So Bazak. Reste setzt man keinem Ehrengast vor. Er vergleicht *scheer* (שְׁאֵר), „Fleisch“.
@@ -269,13 +269,13 @@ Sie gehen wohl in Schmuels Haus (Daʿat Mikra). Die Dächer waren flach. Abends 
 - *Worüber sprachen sie?* Der Text schweigt.
   - Über das Königsein: So Bazak und Daʿat Mikra. Schmuel erklärte ihm, was Gott gebietet, was ein König zu tun hat und was das Volk bedrückt. Raschi sagt: Er lehrte ihn, Gott zu achten.
   - Über den Kampf gegen die Philister: So Olam ha-Tanach.
-- *Alte Textzeugen:* Die Septuaginta erzählt etwas anderes: „Sie bereiteten Schaul ein Lager auf dem Dach, und er schlief.“ Von einem Gespräch steht dort nichts.
+- *Alte Textzeugen:* Die Septuaginta erzählt etwas anderes: „Sie bereiteten Schaul ein Lager (διέστρωσαν) auf dem Dach, und er schlief (ἐκοιμήθη).“ Von einem Gespräch steht dort nichts.
   - Alter zieht das vor. Er wundert sich, dass sonst ein Gespräch erwähnt würde, von dem wir nichts erfahren. „Er redete“, *wa-jedabber* (וַיְדַבֵּר), habe sich eingeschlichen. Das seltene Wort für „ein Lager bereiten“, zum Beispiel *rawadti* (רָבַדְתִּי, Spr 7,16), hat im Hebräischen fast dieselben Buchstaben, nur in anderer Reihenfolge.
   - Der überlieferte Text hat auch einen Sinn: Das Schweigen macht die Szene geheimnisvoller (Olam ha-Tanach).
 
 **26 Früh, als die Morgenröte aufsteigt, ruft Schmuel zu Schaul auf das Dach: „Steh auf, ich bringe dich auf den Weg!“ Sie gehen beide hinaus.**
 Schmuel hält Wort: Am Morgen, so hatte er gesagt, werde er ihn gehen lassen (V. 19).
-- *„Sie standen früh auf“, und dann muss Schmuel ihn wecken?* Diesen Widerspruch sieht Alter in *wa-jaschkimu* (וַיַּשְׁכִּמוּ). Darum folgt er auch hier der Septuaginta: „er schlief“.
+- *„Sie standen früh auf“, und dann muss Schmuel ihn wecken?* Diesen Widerspruch sieht Alter in *wa-jaschkimu* (וַיַּשְׁכִּמוּ). Darum folgt er auch hier der Septuaginta: „er schlief“ (ἐκοιμήθη).
   - Ohne Widerspruch: Daʿat Mikra vermutet mit Abarbanel, dass beide in dieser Nacht nicht schliefen. Zu groß war, was sie bewegte. Dann ist der Ruf kein Wecken, sondern ein Aufbruch.
 - *Ein neuer Tag für Israel?* „Als die Morgenröte aufstieg“, *ka-alot ha-schachar* (כַּעֲלוֹת הַשַּׁחַר), ist vielleicht mehr als eine Uhrzeit. Mit dem ersten König beginnt Israels Aufstieg (Daʿat Mikra). Dahinter steht Raschi zu Jaakows Segen: „Binjamin ist ein reißender Wolf, am Morgen frisst er Beute“ (Gen 49,27). Der „Morgen“ sei die Zeit Schauls, als Israel aufzublühen begann.
 

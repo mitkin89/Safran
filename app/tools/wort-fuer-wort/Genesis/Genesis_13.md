@@ -4,7 +4,6 @@
 
 - **„Er stieg hinauf“** (waja'al, וַיַּעַל): Von עלה. Das Gegenstück zu „er stieg hinab“ in 12,10.
 - **„In den Negew“** (ha-negba, הַנֶּגְבָּה): Sonst oft „nach Süden“. Von Ägypten aus liegt die Gegend aber im Nordosten. Hier ist also der Landstrich gemeint, nicht die Himmelsrichtung.
-- **Übersetzungen:** Die Himmelsrichtung, „gegen Mittag“: Mendelssohn, Zunz-Bibel. Die Landschaft: Philippson („Mittagsland“), Buber-Rosenzweig („Südstrich“).
 
 **Für Fortgeschrittene**
 
@@ -28,7 +27,7 @@
 **Für Anfänger**
 
 - **„Nach seinen Aufbrüchen“** (lemassa'aw, לְמַסָּעָיו): Von נסע, „die Zeltpflöcke herausziehen, aufbrechen“. Gemeint ist: von Lagerplatz zu Lagerplatz. Raschi zur Stelle hört in „*seinen*“ mehr: Awram übernachtete dort, wo er schon auf dem Hinweg übernachtet hatte. Luzzatto widerspricht: Dasselbe Wort steht in Exodus 17,1, und dort war Jisrael zum ersten Mal unterwegs.
-- **Übersetzungen:** Der *frühere* Weg zurück: Mendelssohn, Hirsch. Einfach „in Zügen“: Philippson, Goldschmidt („in Wandermärschen“).
+- **Übersetzungen:** Der *frühere* Weg zurück: Hirsch. Einfach „in Etappen“: Alter, Wenham, Hamilton.
 - **„Am Anfang“** (batechilla, בַּתְּחִלָּה): Das weist auf 12,8 zurück.
 
 **Für Fortgeschrittene**
@@ -45,7 +44,7 @@
 **Für Fortgeschrittene**
 
 - **„Und Awram rief dort“ oder „wo Awram gerufen hatte“?** Der letzte Satz kann die Erzählung fortführen. Dann betet Awram jetzt von neuem. Er kann auch noch zu „den er früher gemacht hatte“ gehören. Dann erinnert er an 12,8. Für die erste Deutung spricht, dass „Awram“ hier neu genannt wird. **Davon hängt ab, ob Awram nach der Rückkehr betet oder nur an den Ort seines früheren Gebets kommt.**
-- **Übersetzungen:** Awram ruft *jetzt*: Philippson, Hirsch, Goldschmidt, Buber-Rosenzweig. Er *hatte* dort gerufen: Mendelssohn, Zunz-Bibel. Zu „anrufen“ oder „ausrufen“ siehe 12,8.
+- **Übersetzungen:** Awram ruft *jetzt*: Hirsch, Buber-Rosenzweig, Alter, Wenham, Hamilton. Er *hatte* dort gerufen: Raschi zur Stelle, der auch das andere zulässt. Zu „anrufen“ oder „ausrufen“ siehe 12,8.
 
 Schlagworte: Übersetzungsfrage · Wajjiqtol
 
@@ -69,8 +68,15 @@ Schlagworte: Übersetzungsfrage · Wajjiqtol
 
 **Für Fortgeschrittene**
 
-- **Verb männlich, „Land“ weiblich:** Steht das Verb vor dem Subjekt, bleibt es manchmal in der männlichen Grundform. Der samaritanische Text hat die weibliche Form.
+- **Verb männlich, „Land“ weiblich:** Steht das Verb vor dem Subjekt, bleibt es manchmal in der männlichen Grundform. Der samaritanische Text hat die weibliche Form (siehe unten).
 - **Gerahmt:** „Zusammen wohnen“ steht am Anfang und am Schluss, dazwischen der Grund: „denn ihre Habe war groß“. Erst kann das Land nicht, dann können *sie* nicht.
+
+**Für Profis**
+
+- **Ein Schreiber verbessert die Grammatik**
+  - *Lesarten:* „Das Land trug“ hat im hebräischen Text ein männliches Verb (נשא), beim Samaritaner ein weibliches (נשאה). In Vers 7 ist es ähnlich. „Der Kenaani und der Perisi *wohnte*“ (ישב) steht im hebräischen Text, „*wohnten*“ (ישבים) beim Samaritaner.
+  - *Wie kam es dazu?* „Land“ ist weiblich, und zwei Völker sind Mehrzahl. Der samaritanische Text gleicht das Verb beide Male an sein Subjekt an.
+  - *Urteil:* Wenham behält den hebräischen Text. Solche Verbesserungen seien für den Samaritaner typisch. Er beruft sich dafür auf Waltke.
 
 Schlagworte: Kongruenz · Textvarianten
 
@@ -83,9 +89,9 @@ Schlagworte: Kongruenz · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Der Kenaani und der Perisi *wohnte*“** (joschew, יֹשֵׁב): Zwei Völker, aber das Partizip steht in der Einzahl. Beide werden als eine Bevölkerung gesehen. Der samaritanische Text hat die Mehrzahl.
+- **„Der Kenaani und der Perisi *wohnte*“** (joschew, יֹשֵׁב): Zwei Völker, aber das Partizip steht in der Einzahl. Beide werden als eine Bevölkerung gesehen. Der samaritanische Text hat die Mehrzahl (siehe Vers 6, Für Profis).
 - **Warum steht das hier?** Der Satz gleicht 12,6. Er erklärt, warum der Platz knapp ist: Das Land ist schon bewohnt. Raschi zur Stelle bezieht den Satz auf den Streit der Hirten: Das Land gehörte Awram damals noch nicht.
-- **Übersetzungen zu „damals“** (as, אָז): „Damals *schon*“: Mendelssohn, Hirsch. „Damals *noch*“: Goldschmidt. Nur „damals“: Philippson, Buber-Rosenzweig, ähnlich die Zunz-Bibel („dazumal“). Zur Frage dahinter siehe 12,6.
+- **Übersetzungen:** „Damals (as, אָז) *schon*“: Hirsch. Nur „damals“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Zur Frage dahinter siehe 12,6.
 
 ## Genesis 13,8
 
@@ -98,6 +104,7 @@ Schlagworte: Kongruenz · Textvarianten
 
 - **„Männer, Brüder“** (anaschim achim, אֲנָשִׁים אַחִים): Zwei Nomen nebeneinander. Das zweite sagt, was für Männer es sind (Joüon S. 449). „Bruder“ meint jeden nahen Verwandten. Lot ist Awrams Neffe.
 - **„Zwischen mir und dir“ zuerst:** In Vers 7 stritten nur die Hirten. Awram nennt sich und Lot an erster Stelle.
+- **Übersetzungen:** Das zweite Wort bestimmt das erste, „verwandte Männer“: Hirsch, ähnlich Buber-Rosenzweig („verbrüderte Männer“). Nur „Verwandte“: Alter, Hamilton. Beide Wörter zählen, „Männer *und* Brüder“: Wenham. Er hört eine Steigerung: Schon Männer sollen nicht streiten, Brüder erst recht nicht.
 
 Schlagworte: Jussiv · Apposition
 
@@ -127,7 +134,7 @@ Schlagworte: Bedingungssatz · Waw
 
 - **„Bevor der EWIGE verdarb“** (lifnej schachet, לִפְנֵי שַׁחֵת): Piel-Infinitiv nach „vor“. Der Erzähler greift auf Kapitel 19 voraus. Lot weiß davon nichts.
 - **„Bis du nach Zoar kommst“** (bo'acha, בֹּאֲכָה): Wörtlich „dein Kommen“. Das heißt: „wenn man nach Zoar kommt“. Der Ausdruck steht gleich hinter „wie das Land Mizrajim“. Zoar liegt aber am Toten Meer. Er gehört also zur Jordanebene, nicht zu Mizrajim. Die Peschitta löst die Schwierigkeit anders. Sie hat „Zoan“ (צען) statt „Zoar“ (צער). Zoan ist eine Stadt in Ägypten (Numeri 13,22).
-- **Übersetzungen:** Die Ebene reicht „bis“ Zoar: Mendelssohn, Zunz-Bibel, Philippson, Hirsch, Buber-Rosenzweig. Lots *Blick* geht „in der Richtung nach Zoar“: Goldschmidt.
+- **Übersetzungen:** „Bis nach Zoar“ steht am Schluss wie im Hebräischen: Hirsch, Buber-Rosenzweig, Alter, Hamilton. Wenham zieht die Worte nach vorn: „die ganze Jordanebene *bis nach Zoar*“. So kann niemand mehr Zoar in Mizrajim suchen.
 - **Zwei Vergleiche:** „Wie der Garten des EWIGEN“ erinnert an Eden, das mit seinem Strom ebenfalls „bewässert“ war (2,10). „Wie Mizrajim“ erinnert an das Land, aus dem beide eben kommen.
 
 Schlagworte: Vorausblick · Infinitiv
@@ -143,7 +150,7 @@ Schlagworte: Vorausblick · Infinitiv
 
 - **„Bruder“ wörtlich genommen:** Die Wendung ist ganz gewöhnlich. Nach „wir sind Brüder“ in Vers 8 hört man das Wort aber noch einmal: Die Brüder trennen sich.
 - **„Nach Osten“** (mi-kedem, מִקֶּדֶם): Der Form nach „von Osten“. Von Bet-El aus liegt der Jordan im Osten. Darum versteht man meist die Richtung (Merwe S. 363). Raschi zur Stelle bleibt beim Wortlaut: Lot zog von Awram fort, von Osten nach Westen. Siehe auch 11,2.
-- **Übersetzungen:** „Nach Osten“: Mendelssohn, Zunz-Bibel, Philippson, Goldschmidt, Buber-Rosenzweig. „*Von* Osten“: Hirsch, ebenso HALOT. „Zuerst“: Targum Onkelos. *Kedem* heißt auch „Vorzeit, früher“.
+- **Übersetzungen:** „Nach Osten“: Buber-Rosenzweig, Alter, Wenham, Hamilton. „*Von* Osten“: Hirsch, ebenso HALOT. „Zuerst“: Targum Onkelos. *Kedem* heißt auch „Vorzeit, früher“.
 
 Schlagworte: Gegenseitigkeit · min
 
@@ -157,6 +164,7 @@ Schlagworte: Gegenseitigkeit · min
 
 - **„*Awram* wohnte …, und *Lot* wohnte …“:** Beide Namen stehen vor dem Verb. So werden zwei Personen verglichen, nicht zwei Ereignisse gereiht (Waltke S. 129).
 - **Ein seltenes Verb, verschieden gedeutet:** HALOT nennt neben „zelten“ den Vorschlag „Weiderechte erhalten“. In der Peschitta steht „er nahm in Besitz bis Sedom“.
+- **Übersetzungen:** „Zelten“: Hirsch, Buber-Rosenzweig, Alter, Wenham. „Er erwarb *Weiderechte* bis Sedom“: Hamilton. Sein Grund: Sonst sagt der Vers zweimal fast dasselbe, „er wohnte“ und „er zeltete“. Außerdem geht es im ganzen Kapitel um Weideland.
 - **„Bis Sedom“** (ad, עַד־סְדֹם): Er zieht mit seinen Zelten bis an die Stadt heran. HALOT erwägt für *ad* hier auch „nahe bei“. In 19,1 sitzt er in ihrem Tor.
 
 Schlagworte: Gegenüberstellung
@@ -182,7 +190,8 @@ Schlagworte: Gegenüberstellung
 **Für Fortgeschrittene**
 
 - **„Der EWIGE aber sprach“:** Das Subjekt steht vor dem Verb. Das trennt Awrams Szene von der Lots.
-- **„*Na*“ in Gottes Mund:** Hier steht es in einem Befehl an einen, der unter dem Sprecher steht (Joüon S. 322). „Bitte“ passt kaum, eher „nun, doch“.
+- **Übersetzungen:** Gott „*hatte* gesprochen“: Hirsch, Alter. Alter begründet es mit der Wortstellung und der Verbform: Während Lot sich in der Ebene niederlässt, ist die Zusage an Awram schon ergangen. Gott „*sprach*“ danach: Buber-Rosenzweig, Wenham, Hamilton.
+- **„*Na*“ in Gottes Mund:** Hier steht es in einem Befehl an einen, der unter dem Sprecher steht (Joüon S. 322). „Bitte“ passt kaum, eher „nun, doch“. Hamilton übersetzt trotzdem „bitte“: Gott verlangt hier etwas, das schwer zu glauben ist.
 - **„Wa-“ statt „we-“** (wa-negba, וָנֶגְבָּה): Unmittelbar vor der betonten Silbe wird „und“ mit langem a gelesen (Gesenius § 104g). Dreimal hintereinander wirkt das feierlich.
 
 Schlagworte: na · Richtung
@@ -212,7 +221,7 @@ Schlagworte: Wortstellung
 
 - **„*So dass*, wenn jemand zählen könnte“** (ascher im, אֲשֶׁר אִם): *Ascher* leitet hier die Folge ein (Joüon S. 598).
 - **Eine unmögliche Bedingung:** *Im* steht sonst eher für das, was sein kann. Hier ist gemeint: Niemand kann es.
-- **Übersetzungen:** Die Unmöglichkeit hörbar gemacht, „vermöchte“: Philippson, Buber-Rosenzweig. Offen, „wenn jemand kann“: Mendelssohn, Zunz-Bibel, Hirsch, Goldschmidt.
+- **Übersetzungen:** Die Unmöglichkeit hörbar gemacht, „könnte“ oder „vermöchte“: Buber-Rosenzweig, Alter, Wenham, Hamilton. Offen, „wenn jemand kann“: Hirsch.
 - **„Zählen“ und „gezählt werden“** (limnot, לִמְנוֹת; jimmane, יִמָּנֶה): Kal und Nifal desselben Verbs in einem Satz.
 
 Schlagworte: Bedingungssatz · Bildsprache
@@ -238,8 +247,15 @@ Schlagworte: Hitpael · Imperativ
 
 **Für Fortgeschrittene**
 
-- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“.
-- **Übersetzungen:** Ein „Hain“: Mendelssohn, Philippson, Hirsch. Einzelne Bäume: Zunz-Bibel, Goldschmidt („Terebinthen“), Buber-Rosenzweig („Steineichen“). „Ebenen“: Targum Onkelos.
+- **Ein Baum oder mehrere?** Die Septuaginta übersetzt mit der Einzahl, „bei der Eiche“ (παρὰ τὴν δρῦν) (siehe unten).
+- **Übersetzungen:** „Haine“: Hirsch. Einzelne Bäume: Buber-Rosenzweig („Steineichen“), Wenham („Eichen“), Alter und Hamilton („Terebinthen“). „Ebenen“: Targum Onkelos.
 - **Der dritte Altar:** Nach 12,7 und 12,8 baut Awram hier wieder einen. Zuerst zeltet er, dann wohnt er, dann baut er dem EWIGEN einen Altar. Die Reihe der Verben schließt den Weg ab, der in 12,1 mit „Geh!“ begann.
+
+**Für Profis**
+
+- **Ein Ort oder ein Mann?**
+  - *Lesarten:* Die Peschitta schreibt „Mamre, *der Amoriter*“. Im hebräischen Text, beim Samaritaner und in der Septuaginta steht nur „Mamre“. Septuaginta (τὴν δρῦν) und Peschitta sprechen außerdem von *einem* Baum, der hebräische Text von mehreren.
+  - *Wie kam es dazu?* Der Zusatz steht so in 14,13. Dort ist Mamre ein Mann. Wer ihn hier einfügt, macht auch hier aus dem Ort einen Menschen.
+  - *Urteil:* Wenham verweist für den Zusatz auf 14,13 und bleibt beim hebräischen Text, auch bei den mehreren Bäumen. Zur Einzahl gibt er keinen Grund an.
 
 Schlagworte: Textvarianten

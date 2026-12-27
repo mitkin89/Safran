@@ -14,7 +14,7 @@ ec0d40f74c	orient,arch
 660f7e2bf4	arch
 c955d0e849	halacha
 237f61c090	arch
-84de526024	text
+eaad47cf69	text
 971d6c9e80	wunder,sprache
 2d5f00154f	arch
 bc95c3acc1	ort
@@ -66,10 +66,25 @@ bb3a8e2a5d	ort
 457f03dacf	person
 d26c1e7402	orient
 c22c83d8ac	aufbau,text
-fcfb78a9f5	text,sprache
+8165b0511e	text,sprache
 901b491983	ethik,midrasch
 8055a2d17e	
 2d477d4044	aufbau
 d260b1d6ef	
 60381e849f	hist
 018bf0dc8d	person
+2f985b455c	aufbau
+2be14325d1	aufbau
+5927f6092e	person
+25a74f4e09	kult
+ca334ef873	aufbau,sprache
+ec831ca014	person,aufbau
+8203c58f44	sprache,orient
+08dbe069fe	person
+1a39d71568	frage
+8abf57682c	ort,antwort
+03fe2812d5	aufbau,person
+2b6933c7ef	sprache,frage
+d038ed3f2b	ethik,sprache
+e614462d8f	aufbau
+586ddcacd2	antwort,person

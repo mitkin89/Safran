@@ -22,7 +22,7 @@ Seit mehr als einem Jahr lebt David unter dem Schutz des Philisterkönigs (27,7)
 - *Warum greifen die Philister gerade jetzt an?* Sie halten den Augenblick für günstig. Schmuel ist tot, und David, Schauls erfolgreichster Truppenführer, ist zu ihnen geflohen. Israel ist schwach und ratlos (Daʿat Mikra).
 - *Warum „ihre Lager“, in der Mehrzahl?* *Machanehem* (מַחֲנֵיהֶם): Jede Philisterstadt stellte ihre eigene Truppe (Daʿat Mikra). Vermutlich führte jeder der Fürsten seine eigene an, und eine davon war die des Achisch (Olam ha-Tanach).
 - *Ist das eine Bitte?* Nein, ein Befehl. Der Ton liegt auf „mit mir“, *itti* (אִתִּי), und das heißt: an meiner Seite (Daʿat Mikra). Achisch hat allen Grund zum Vertrauen. Er glaubt, David habe sich bei seinem Volk für immer verhasst gemacht (27,12; Olam ha-Tanach).
-- *Was steht in Qumran?* In der Schriftrolle 4Q51 sind am Ende des Verses noch „Krieg“ und „Jesreel“ zu lesen. Dort nannte Achisch also offenbar schon das Ziel des Feldzugs, die Gegend von Jesreel. Im hebräischen Bibeltext heißt es nur „ins Lager“, *ba-machane* (בַמַּחֲנֶה). Auch die Septuaginta schreibt „in den Krieg“, nennt aber keinen Ort.
+- *Was steht in Qumran?* In der Schriftrolle 4Q51 sind am Ende des Verses noch „Krieg“ und „Jesreel“ zu lesen. Dort nannte Achisch also offenbar schon das Ziel des Feldzugs, die Gegend von Jesreel. Im hebräischen Bibeltext heißt es nur „ins Lager“, *ba-machane* (בַמַּחֲנֶה). Auch die Septuaginta schreibt „in den Krieg“ (εἰς πόλεμον), nennt aber keinen Ort.
 
 **2 David sagt zu Achisch: „Gut, dann wirst du erfahren, was dein Knecht tun wird.“ Achisch sagt zu David: „Dann mache ich dich für alle Zeit zum Wächter meines Hauptes.“**
 David antwortet, ohne etwas zu versprechen. Was er tun wird, lässt er offen.
@@ -44,11 +44,11 @@ Der Schauplatz wechselt. Zwei Sätze liefern, was man für die folgende Geschich
   - Die Geister selbst: So Alter. Beide Wörter bezeichnen zuerst die Geister der Toten, dann auch die, die mit ihnen umgehen. In *jidoni* steckt „wissen“. Das passt zu Schaul, der sein Leben lang etwas wissen möchte und es nicht erfährt.
   - Ein Loch in der Erde: So führt es Daʿat Mikra an. Bei den Hethitern gab es ein ähnliches Wort für eine Grube, aus der die Geister der Toten heraufkommen sollten.
   - Der Wiederkehrende: So Olam ha-Tanach, nach einem arabischen Wort. *Ow* wäre dann der Tote, der ins Leben zurückkehrt.
-  - Eine Stimme aus dem Körper: So die Mischna. Beim *ow* kommt die Stimme aus der Achsel, beim *jidoni* aus dem Mund (Mischna Sanhedrin 7,7, bei Daʿat Mikra). Die Septuaginta übersetzt *ow* mit „Bauchredner“. Mehr dazu zu Lev 19,31 und Dtn 18,11.
-  - Ein griechischer Verwandter: Die Mischna erklärt den *ow* mit dem Wort *pitom*. Daʿat Mikra verbindet es mit dem griechischen *python*. So habe man einen Zauberer genannt und auch die berühmte Wahrsagerin von Delphi in Griechenland.
+  - Eine Stimme aus dem Körper: So die Mischna. Beim *ow* kommt die Stimme aus der Achsel, beim *jidoni* aus dem Mund (Mischna Sanhedrin 7,7, bei Daʿat Mikra). Die Septuaginta übersetzt *ow* mit „Bauchredner“ (ἐγγαστρίμυθος). Mehr dazu zu Lev 19,31 und Dtn 18,11.
+  - Ein griechischer Verwandter: Die Mischna erklärt den *ow* mit dem Wort *pitom*. Daʿat Mikra verbindet es mit dem griechischen *python* (πύθων). So habe man einen Zauberer genannt und auch die berühmte Wahrsagerin von Delphi in Griechenland.
 - *Gab es solche Verbote auch anderswo?* Ja. König Gudea von Lagasch in Mesopotamien berichtet, dass er beim Bau eines Tempels eine Frau aus der Stadt wies, die Zauberei trieb. Auch die Gesetze Ur-Nammus und Hammurabis und die der Hethiter schränken Zauberei ein (Olam ha-Tanach). Die Tora verbietet sie ganz.
 - *„In Rama und in seiner Stadt“?* So steht es wörtlich da, *ba-Rama u-we-iro* (בָרָמָה וּבְעִירוֹ).
-  - In Rama, also in seiner Stadt: So Daʿat Mikra. Das „und“ erklärt nur. In der Septuaginta fehlt es: „in Armatajim, in seiner Stadt“. Armatajim ist der griechische Name für Rama.
+  - In Rama, also in seiner Stadt: So Daʿat Mikra. Das „und“ erklärt nur. In der Septuaginta fehlt es: „in Armatajim (ἐν Αρμαθαιμ), in seiner Stadt“. Armatajim ist der griechische Name für Rama.
   - Innerhalb der Stadt: So eine der Erklärungen Radaks (bei Bazak). Man begrub ihn nicht draußen auf dem Feld. Auch Daʿat Mikra hört das in dem Wort „seine Stadt“ mit.
   - Jeder in seiner Stadt: So Raschi (bei Daʿat Mikra und Bazak). Man trauerte in Rama am Grab, und zugleich trauerte jeder in seinem eigenen Ort.
 - *Schmuel liegt in Rama. Wie kann ihn eine Frau in En-Dor rufen?* Wer an solche Künste glaubte, meinte offenbar, dass der Geist eines Toten nicht an sein Grab gebunden ist. Er kann überall umherziehen (Daʿat Mikra).
@@ -192,7 +192,7 @@ Zwei Dinge genügen, das Alter und der Mantel.
 - *Ein Prophet, den man am Gewand erkennt:* So geht es auch mit Elijahu. Der König Achasja hört von einem Mann mit einem Ledergürtel, *esor or* (אֵזוֹר עוֹר), und weiß sofort, wer das ist (2 Kön 1,8; Olam ha-Tanach).
 - *Warum sieht nur die Frau etwas?* Die Rabbinen beschreiben es so: Wer den Toten ruft, sieht ihn, hört ihn aber nicht. Wer ihn braucht, hört ihn, sieht ihn aber nicht. Wer nur dabeisteht, sieht und hört nichts (Wajikra Rabba 26,7, bei Daʿat Mikra). Für Ralbag passt das zu seiner Deutung: Jeder nahm wahr, worauf er seine Gedanken gerichtet hatte. Olam ha-Tanach erklärt es einfacher: Schaul stand in einer anderen Ecke oder in einem anderen Raum.
 - *Was heißt die Verneigung?* Er ehrt Schmuel (Daʿat Mikra). *Wa-jikkod appajim arza* (וַיִּקֹּד אַפַּיִם אַרְצָה), „er verneigte sich mit dem Gesicht zur Erde“: Fast genauso hatte David sich vor Schaul verneigt (24,9). Abarbanel dreht es um: Schmuel habe sich verneigt, vor dem König. Daran habe die Frau Schaul erkannt. Denn vor wem sonst sollte sich ein solcher Prophet beugen?
-- *Eine griechische Lesart:* In der Septuaginta sieht die Frau keinen „alten“, sondern einen „aufrechten“ Mann. Das hebräische Wort für „alt“, *saken* (זָקֵן), und das für „aufrecht“, *sakuf* (זָקוּף), sehen einander ähnlich. Vielleicht las der Übersetzer das zweite. Die griechische Fassung erinnert an den Midrasch, nach dem Schmuel aufrecht aufstieg (siehe zu V. 12).
+- *Eine griechische Lesart:* In der Septuaginta sieht die Frau keinen „alten“, sondern einen „aufrechten“ Mann (ὄρθιον). Das hebräische Wort für „alt“, *saken* (זָקֵן), und das für „aufrecht“, *sakuf* (זָקוּף), sehen einander ähnlich. Vielleicht las der Übersetzer das zweite. Die griechische Fassung erinnert an den Midrasch, nach dem Schmuel aufrecht aufstieg (siehe zu V. 12).
 
 **15 Schmuel sagt zu Schaul: „Warum hast du mich aufgestört und heraufgeholt?“ Schaul sagt: „Mir ist sehr eng! Die Philister kämpfen gegen mich, und Gott ist von mir gewichen. Er antwortet mir nicht mehr, weder durch Propheten noch durch Träume. Da habe ich dich gerufen, damit du mir sagst, was ich tun soll.“**
 Alles, was Schaul bedrückt, bricht in einem einzigen atemlosen Satz aus ihm heraus (Alter).
@@ -216,7 +216,7 @@ Schmuel nimmt Schauls eigene Worte auf. „Gott ist von mir gewichen“, *sar me
   - Dein Feind: So die meisten, auch Raschi, Radak und Ralbag (bei Bazak). In Dan 4,16 steht ein verwandtes aramäisches Wort neben „deine Hasser“.
   - Wie aus „zar“ „ar“ wird: Der gewöhnliche Feind heißt *zar* (צַר). Das Aramäische hat oft ein Ajin, wo im Hebräischen ein Zade steht. „Erde“ heißt hier *erez* (אֶרֶץ), dort *ara*. So kann *arecha* (עָרֶךָ) „dein Feind“ heißen (Daʿat Mikra, Bazak).
   - Wer ist dieser Feind? Nach Ralbag Gott selbst, der Schaul nun entgegensteht. Das Targum versteht: Gott hilft jetzt dem Mann, dessen Feind du bist, nämlich David (bei Daʿat Mikra).
-  - Dein Nächster: So erwägt es Bazak. *Arecha* (עָרֶךָ) und *reacha* (רֵעֲךָ), „dein Nächster“, haben dieselben Buchstaben in anderer Folge, und „dein Nächster“ steht gleich in V. 17. So liest auch die Septuaginta: „Gott ist mit deinem Nächsten“, ebenso die Peschitta, die alte syrische Übersetzung. Gott wäre dann nicht Schauls Feind geworden. Er stünde an Davids Seite.
+  - Dein Nächster: So erwägt es Bazak. *Arecha* (עָרֶךָ) und *reacha* (רֵעֲךָ), „dein Nächster“, haben dieselben Buchstaben in anderer Folge, und „dein Nächster“ steht gleich in V. 17. So liest auch die Septuaginta: „Gott ist mit deinem Nächsten“ (μετὰ τοῦ πλησίον σου), ebenso die Peschitta, die alte syrische Übersetzung. Gott wäre dann nicht Schauls Feind geworden. Er stünde an Davids Seite.
 
 **17 „Der Ewige hat getan, was er durch mich gesagt hat. Der Ewige hat das Königtum aus deiner Hand gerissen und es deinem Nächsten gegeben, David.“**
 Zum ersten Mal nennt Schmuel vor Schaul den Namen.
@@ -226,7 +226,7 @@ Zum ersten Mal nennt Schmuel vor Schaul den Namen.
   - Neu ist es für Schaul nicht: Er hatte David längst gesagt, dass er König wird (24,21; Daʿat Mikra).
 - *„Gerissen“:* Das Wort *wa-jikra* (וַיִּקְרַע) ruft den zerrissenen Mantel zurück (15,27–28). „Aus deiner Hand“, *mi-jadecha* (מִיָּדֶךָ), heißt es diesmal. Alter sieht dabei Schauls Hand vor sich, die damals nach dem Saum griff.
 - *Für wen hat Gott es getan?* Wörtlich steht da „ihm“, *lo* (לוֹ), wo man „dir“ erwartet.
-  - Gemeint ist Schaul: So Radak (bei Daʿat Mikra und Bazak). Die Bibel wechselt manchmal mitten in der Rede von „du“ zu „er“. In der Septuaginta steht wirklich „dir“.
+  - Gemeint ist Schaul: So Radak (bei Daʿat Mikra und Bazak). Die Bibel wechselt manchmal mitten in der Rede von „du“ zu „er“. In der Septuaginta steht wirklich „dir“ (σοι).
   - Gemeint ist David: So das Targum und die Mezudot (bei Bazak).
   - Gemeint ist Gott selbst: Er hat seinen Willen ausgeführt (eine Möglichkeit bei Daʿat Mikra und Bazak). Ähnlich heißt es in 13,14, Gott habe „sich“ einen Mann gesucht.
 
@@ -255,7 +255,7 @@ Das ist die Antwort, um die Schaul gebeten hatte. Einen Ausweg nennt sie nicht.
   - Zwei verschiedene Dinge: So Abarbanel. Zuerst geht es um die Schlacht, danach um die Städte, die Israel verlassen muss (31,7).
   - Schmuel legt noch einmal nach: So Alter. Es passt zu seiner strengen Art.
 - *Wie oft fällt Gottes Name?* Siebenmal in Schmuels kurzer Rede (V. 16–19). Schaul soll verstehen: Nicht Schmuel entscheidet das (Bazak).
-- *Was steht in der Septuaginta?* Dort fehlt „bei mir“. Es heißt: „Morgen werden du und deine Söhne mit dir fallen.“ Damit entfällt auch der Gedanke, dass Schaul zu Schmuel kommt.
+- *Was steht in der Septuaginta?* Dort fehlt „bei mir“. Es heißt: „Morgen werden du und deine Söhne mit dir fallen (πεσοῦνται).“ Damit entfällt auch der Gedanke, dass Schaul zu Schmuel kommt.
 - *Hat die Szene weitergewirkt?* Alter hält es für denkbar, dass Shakespeare an sie dachte, als er Macbeth zu den drei Hexen schickte. In der Bibel steht die Begegnung allerdings kurz vor dem Ende des Königs.
 
 **20 Da stürzt Schaul der Länge nach zu Boden. Er fürchtet sich sehr wegen der Worte Schmuels. Auch hat er keine Kraft mehr, denn er hat den ganzen Tag und die ganze Nacht nichts gegessen.**

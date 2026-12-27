@@ -14,7 +14,7 @@ Zwei Nachrichten treffen zusammen: eine Niederlage und ein Seitenwechsel. Zum Wo
   - Ein Titel: So Ralbag, Daʿat Mikra, Alter und Shulman. Wahrscheinlich trugen ihn alle Könige von Jerusalem, so wie jeder König von Ägypten Pharao hieß (Ralbag, Shulman).
   - Ein persönlicher Name: So behandelt ihn Kitchen. Er sei für das 2. Jahrtausend v. gut belegt, auch in der syrischen Handelsstadt Ugarit.
 - *Was steckt in „Zedek“?* Das Wort *zedek* (צֶדֶק) heißt „Gerechtigkeit“, hier vielleicht auch „Sieg“ (Alter). Olam ha-Tanach erkennt darin einen Gott, den auch die Phönizier verehrten: „Zedek ist Herr“. Später wird Jerusalem die „Stadt der Gerechtigkeit“ (עִיר הַצֶּדֶק, Jes 1,21.26). Und Zadok (צָדוֹק) hieß der Priester, der unter Schlomo im Tempel diente. Mehr dazu zu Gen 14,18.
-- *Ein anderer Name in der Septuaginta:* Dort heißt der König Adoni-Besek wie der Mann, den der Stamm Jehuda in Ri 1,5–7 besiegt und der in Jerusalem stirbt. Ob die griechische Fassung hier älter ist, ist umstritten. In einem Bruchstück aus Qumran (4Q47) stand möglicherweise „Adoni-Zedek“ wie in unserem Text (Dozeman).
+- *Ein anderer Name in der Septuaginta:* Dort heißt der König Adoni-Besek (Ἀδωνιβεζέκ) wie der Mann, den der Stamm Jehuda in Ri 1,5–7 besiegt und der in Jerusalem stirbt. Ob die griechische Fassung hier älter ist, ist umstritten. In einem Bruchstück aus Qumran (4Q47) stand möglicherweise „Adoni-Zedek“ wie in unserem Text (Dozeman).
 
 **2 Da fürchten sie sich sehr. Denn Gibeon ist eine große Stadt, wie eine der Königsstädte, größer als Ai, und alle ihre Männer sind Helden.**
 Der Satz häuft die Gründe zur Furcht. Ai war eine Königsstadt und ist gefallen. Gibeon ist noch größer und hat sich gar nicht erst gewehrt (Olam ha-Tanach).
@@ -46,7 +46,7 @@ Der Angriff gilt nicht Israel, sondern dem Überläufer.
 „Kommt herauf“, hatte der König gerufen, und sie ziehen hinauf. Zuerst wohl nach Jerusalem und von dort nach Gibeon (Daʿat Mikra).
 - *Warum werden alle fünf noch einmal aufgezählt?* Das vergrößert den Eindruck, wie weit der Einfluss Jerusalems reichte, und es steigert die Spannung vor der Schlacht (Olam ha-Tanach). In V. 23 kehrt die Liste ein drittes Mal wieder. Dort holt man die fünf aus der Höhle.
 - *Woran erinnert das?* An den Krieg der vier Könige gegen die fünf (Gen 14). Auch dort stehen die Namen der Könige und Städte am Anfang und werden danach wiederholt (Daʿat Mikra, Shulman). Shulman zieht den Vergleich weiter, siehe V. 9.
-- *Eine andere Fassung:* In der Septuaginta heißen die Könige nicht „Amoriter“, sondern „Jebusiter“. Statt Eglon nennt sie Adullam (Dozeman).
+- *Eine andere Fassung:* In der Septuaginta heißen die Könige nicht „Amoriter“, sondern „Jebusiter“ (Ἰεβουσαίων). Statt Eglon nennt sie Adullam (Ὀδολλάμ) (Dozeman).
 
 **6 Die Männer von Gibeon schicken zu Jehoschua ins Lager nach Gilgal: „Lass deine Diener nicht im Stich! Komm schnell zu uns herauf, rette uns und hilf uns! Alle Könige der Amoriter, die im Bergland wohnen, haben sich gegen uns gesammelt.“**
 Eine Bitte jagt die andere, so groß ist die Angst (Daʿat Mikra). „Zieh nicht deine Hände ab“, *al teref jadecha* (אַל־תֶּרֶף יָדֶיךָ), heißt es wörtlich.
@@ -87,12 +87,12 @@ Die Überraschung war Jehoschuas Werk. Dass daraus Panik wird, schreibt der Text
 - *Wo liegen Aseka und Makkeda?*
   - Aseka: der Tell Zakarija, ein hoher Hügel. Darin sind sich die Ausleger einig. Die Stadt selbst wird nicht angegriffen. Kitchen wundert das nicht: Verfolger und Verfolgte zogen unten vorbei, während die Einwohner von oben zusahen.
   - Makkeda: unsicher. Dozeman und Kitchen halten Chirbet el-Kom zwischen Lachisch und Hebron für gut begründet. Dort fand man beschriftete Scherben, die ein „Lagerhaus von Makkeda“ nennen. Daʿat Mikra führt andere Vorschläge an, darunter einen Ort etwa drei Kilometer nördlich von Aseka.
-- *Wer schlägt hier zu?* Im Hebräischen steht nur „er schlug sie“, *wajakkem* (וַיַּכֵּם). Gemeint ist Jehoschua oder Israel. In der Septuaginta ist es Gott (Dozeman).
+- *Wer schlägt hier zu?* Im Hebräischen steht nur „er schlug sie“, *wajakkem* (וַיַּכֵּם). Gemeint ist Jehoschua oder Israel. In der Septuaginta ist es Gott (κύριος) (Dozeman).
 
 **11 Als sie auf der Flucht vor Israel den Abstieg von Bet-Horon erreichen, wirft der Ewige große Steine vom Himmel auf sie, bis nach Aseka. An den Hagelsteinen sterben mehr, als Israel mit dem Schwert getötet hat.**
 Nun erfährt man, worin die Verwirrung bestand (Olam ha-Tanach). „Steige“, *maʿale* (מַעֲלֵה), in V. 10 und „Abstieg“, *morad* (בְּמוֹרַד), hier meinen dieselbe Straße, einmal von unten und einmal von oben gesehen (Alter). Daʿat Mikra unterscheidet: Die Steige ist das obere Stück, der Abstieg das untere.
 - *Was waren das für Steine?* Zuerst heißen sie „große Steine“ (אֲבָנִים גְּדֹלוֹת), dann „Hagelsteine“ (בְּאַבְנֵי הַבָּרָד).
-  - Hagel: So liest es Alter. Beim ersten Wort (אֲבָנִים גְּדֹלוֹת) denkt man an ein reines Wunder, das zweite (אַבְנֵי הַבָּרָד) erklärt es natürlich. Damit so viele daran sterben, müssten die Körner allerdings unwahrscheinlich groß gewesen sein. Die Septuaginta spricht gleich zu Anfang von Hagelsteinen (Dozeman).
+  - Hagel: So liest es Alter. Beim ersten Wort (אֲבָנִים גְּדֹלוֹת) denkt man an ein reines Wunder, das zweite (אַבְנֵי הַבָּרָד) erklärt es natürlich. Damit so viele daran sterben, müssten die Körner allerdings unwahrscheinlich groß gewesen sein. Die Septuaginta spricht gleich zu Anfang von Hagelsteinen (λίθους χαλάζης) (Dozeman).
   - Steine aus dem Weltall: Diese Möglichkeit erwägt Daʿat Mikra neben dem Hagel. Dann hieße „Hagel“ nur, dass sie in Massen herabfielen.
   - Felsblöcke nach einem Erdbeben: So der Geologe Dov Ginzburg in einem Anhang zu Daʿat Mikra. Bei Bet-Horon liegen große Feuersteinblöcke, die nicht von dort stammen. Sie könnten von den Höhen abgerutscht sein. Aus der Ferne sah es aus, als fielen sie vom Himmel. Auch Shulman hält einen Bergsturz für möglich.
 - *Gibt es einen Hinweis auf ein Beben?* Jeschajahu sagt, Gott werde aufstehen und toben „wie im Tal bei Gibeon“ (Jes 28,21). Das Verb *jirgas* (יִרְגָּז) kann auch „beben“ heißen. Daʿat Mikra hält das für eine wahrscheinliche Anspielung auf diesen Tag.
@@ -141,12 +141,12 @@ Ein Heer flieht, und der Tag hat nur so viele Stunden, wie er hat. Entkommen die
 - *Was hat Josef damit zu tun?* Jehoschua stammte aus Josefs Stamm Efrajim. Jaakow hatte gesagt, Efrajims Nachkommen würden „die Völker erfüllen“ (Gen 48,19). Der Talmud sieht das erfüllt, als die Sonne für Jehoschua stand und die ganze Welt davon hörte (Avoda Sara 25a, bei Hattin und Daʿat Mikra). Andere denken an Josefs Traum, in dem sich Sonne und Mond vor ihm verneigen (Gen 37,9; bei Daʿat Mikra).
 - *Was ist das „Buch des Aufrechten“?* Das hebräische *Sefer ha-Jaschar* (סֵפֶר הַיָּשָׁר) ist verloren. Die Bibel nennt es noch einmal: Auch Davids Klage über Schaul und Jehonatan stand darin (2 Sam 1,18).
   - Der Inhalt: Vermutlich waren es alte Lieder, vor allem über Kriege (Alter, Hattin, Shulman). Daʿat Mikra vergleicht das „Buch der Kriege des Ewigen“ (Num 21,14) und nimmt an, dass mehrere Generationen daran schrieben. Verloren ging es nach Ralbag im Exil.
-  - Der Name: „Aufrecht“, *jaschar* (הַיָּשָׁר), kann Gott heißen (Dtn 32,4) oder Israel, das den Ehrennamen Jeschurun (יְשֻׁרוּן) trägt, oder ein Held (Daʿat Mikra). S. Achituw (bei Alter) liest *jaschir* (יָשִׁיר), „er sang“. Dann hieße das Buch nach seinem ersten Wort. Dazu passt die syrische Übersetzung, die „Buch der Lobgesänge“ schreibt. Und die Septuaginta führt bei Schlomos Tempelweihe (1 Kön 8) Verse aus einem „Buch des Liedes“ an, in denen ebenfalls die Sonne vorkommt (Olam ha-Tanach).
+  - Der Name: „Aufrecht“, *jaschar* (הַיָּשָׁר), kann Gott heißen (Dtn 32,4) oder Israel, das den Ehrennamen Jeschurun (יְשֻׁרוּן) trägt, oder ein Held (Daʿat Mikra). S. Achituw (bei Alter) liest *jaschir* (יָשִׁיר), „er sang“. Dann hieße das Buch nach seinem ersten Wort. Dazu passt die syrische Übersetzung, die „Buch der Lobgesänge“ schreibt. Und die Septuaginta führt bei Schlomos Tempelweihe (1 Kön 8) Verse aus einem „Buch des Liedes“ (βιβλίῳ τῆς ᾠδῆς) an, in denen ebenfalls die Sonne vorkommt (Olam ha-Tanach).
   - Ein Buch der Bibel? Der Talmud denkt an Bereschit, Dewarim oder Schoftim (Avoda Sara 25a, bei Hattin).
   - Warum ist es verloren? Hattin erinnert mit Ibn Esra daran, dass Israel viel mehr schrieb, als in die Bibel kam. Bewahrt wurde, was den späteren Generationen etwas zu sagen hatte.
   - Nicht verwechseln: Das Erzählwerk „Sefer ha-Jaschar“, das man heute kaufen kann, ist ein viel späteres Buch.
 - *Wo endet das Zitat?* Darüber ist man uneins. Dozeman lässt es bei „an seinen Feinden“ enden. Alter rechnet auch das Folgende dazu, weil die Sprache feierlich bleibt. In der Septuaginta fehlt der Hinweis auf das Buch (Dozeman).
-- *Wer rächt sich an wem?* Im Hebräischen ist es „ein Volk“, *goi* (גּוֹי), also Israel. In der Septuaginta tut es Gott (Dozeman, Olam ha-Tanach).
+- *Wer rächt sich an wem?* Im Hebräischen ist es „ein Volk“, *goi* (גּוֹי), also Israel. In der Septuaginta tut es Gott (ὁ θεός) (Dozeman, Olam ha-Tanach).
 
 **14 Einen Tag wie diesen gab es nicht vorher und nicht nachher, dass der Ewige auf die Stimme eines Menschen hörte. Denn der Ewige kämpfte für Israel.**
 Das Staunen gilt nicht zuerst der Sonne. Es gilt Gott, der auf einen Menschen hört.

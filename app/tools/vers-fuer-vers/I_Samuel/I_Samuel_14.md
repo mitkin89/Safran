@@ -70,7 +70,7 @@ Für Olam ha-Tanach ist das der wichtigste Satz der ganzen Erzählung.
 **7 Sein Waffenträger sagt zu ihm: „Tu alles, was in deinem Herzen ist. Geh deinen Weg! Ich bin bei dir, ganz nach deinem Herzen.“**
 - *Wo hatten wir ein ähnliches Gespräch?* In Kap. 9 sucht der junge Schaul mit seinem Diener die Eselinnen. Dort hat der Diener die Einfälle, und Schaul lässt sich überreden (9,5–10). Hier hat Jonatan den Plan, und der Diener folgt ihm. Bazak und Daʿat Mikra stellen beide Szenen nebeneinander und sehen daran, wie verschieden Vater und Sohn sind.
 - *Was heißt „Geh deinen Weg“?* *Nete lach* (נְטֵה לָךְ) heißt „bieg ab, wohin du willst“. Vielleicht passt es zum Gelände: Zwischen den vielen Felsen konnte man nicht geradeaus gehen (Daʿat Mikra).
-- *Was steht in der Septuaginta?* Der Satz ist dort glatter: „Tu alles, wozu dein Herz neigt. Ich bin bei dir. Wie dein Herz, so ist mein Herz.“ Alter und Olam ha-Tanach ziehen diese Fassung vor. Gemeint ist in beiden Texten dasselbe: Der Mann steht ganz hinter ihm.
+- *Was steht in der Septuaginta?* Der Satz ist dort glatter: „Tu alles, wozu dein Herz neigt (ἐκκλίνῃ). Ich bin bei dir. Wie dein Herz, so ist mein Herz.“ Alter und Olam ha-Tanach ziehen diese Fassung vor. Gemeint ist in beiden Texten dasselbe: Der Mann steht ganz hinter ihm.
 
 **8–10 Jonatan sagt: „Wir gehen hinüber und zeigen uns ihnen. Rufen sie: ‚Halt! Wartet, bis wir bei euch sind!‘, dann bleiben wir stehen und gehen nicht hinauf. Rufen sie aber: ‚Kommt herauf zu uns!‘, dann gehen wir hinauf. Denn dann hat der Ewige sie in unsere Hand gegeben. Das soll unser Zeichen sein.“**
 - *Warum heißen die Philister jetzt einfach „Männer“?* Eben waren sie noch „die Unbeschnittenen“, *ha-arelim* (הָעֲרֵלִים, V. 6), nun sind sie „die Männer“, *ha-anaschim* (הָאֲנָשִׁים). Daʿat Mikra nennt zwei Gründe. Jetzt geht es um den Plan, und da ist kein Platz für Spott (Einleitung). Oder „Männer“ heißt „tüchtige Krieger“: Wer in den Kampf zieht, soll den Gegner nicht unterschätzen.
@@ -118,7 +118,7 @@ Zwanzig Gefallene entscheiden keinen Krieg (Bazak). Aber sie bringen alles ins R
   - *Zemed* (צֶמֶד) ist ein Gespann Ochsen und dann auch das Feld, das ein Gespann an einem Tag pflügt. Zwanzig Mann lagen auf etwa der halben Fläche (Daʿat Mikra, Olam ha-Tanach, Ralbag).
   - *Maana* (מַעֲנָה) ist die Furche oder die Linie, die der Pflüger zieht (Raschi und Jona ibn Dschanach bei Daʿat Mikra).
   - Raschi fügt hinzu: Die Feinde standen so dicht beieinander, dass sie einander hätten helfen können. Umso größer war die Tat.
-- *Was hat die Septuaginta?* Sie nennt Waffen statt eines Ackers: Die Männer fielen „durch Geschosse, Schleudersteine und Kiesel vom Feld“. Alter übersetzt danach, weil ihm die hebräischen Worte durcheinandergeraten scheinen. Dazu würde passen, dass Israel kaum Schwerter hatte (13,22).
+- *Was hat die Septuaginta?* Sie nennt Waffen statt eines Ackers: Die Männer fielen „durch Geschosse (ἐν βολίσι), Schleudersteine (πετροβόλοις) und Kiesel (κόχλαξιν) vom Feld“. Alter übersetzt danach, weil ihm die hebräischen Worte durcheinandergeraten scheinen. Dazu würde passen, dass Israel kaum Schwerter hatte (13,22).
 
 **15 Schrecken kommt über das Lager, über das Feld und über das ganze Volk. Auch der Posten und die Verwüster erschrecken, und die Erde bebt. Es wird ein Schrecken Gottes.**
 Bis jetzt hat Israel gezittert: „das ganze Volk zitterte“, *chardu* (חָרְדוּ, 13,7). Nun zittern die anderen, mit demselben Wort, *chardu* (חָרְדוּ). Dreimal steht dieser Wortstamm im Vers.
@@ -135,7 +135,7 @@ Bis jetzt hat Israel gezittert: „das ganze Volk zitterte“, *chardu* (חָר�
 Von der anderen Seite der Schlucht sieht man nur, dass drüben etwas geschieht. Warum, weiß niemand.
 - *Was heißt „zerfließt“?* *Namog* (נָמוֹג) ist das Wort für schmelzen. So „zerschmolzen“ die Bewohner Kanaans vor Angst, *namogu* (נָמֹגוּ, Ex 15,15; Daʿat Mikra, Olam ha-Tanach).
 - *Was heißt das letzte Wort im Vers?* *Wa-halom* (וַהֲלֹם) ist unklar.
-  - „Hin und her“: So die Septuaginta, ähnlich Alter.
+  - „Hin und her“ (ἔνθεν καὶ ἔνθεν): So die Septuaginta, ähnlich Alter.
   - „Und sie schlugen einander“: So Daʿat Mikra und Olam ha-Tanach. Das Verb steht auch bei Jael, die Sisera mit dem Hammer trifft, *we-halma* (וְהָלְמָה, Ri 5,26). Es würde schon auf V. 20 vorausweisen.
   - „Hierher“: So Raschi (bei Daʿat Mikra). Die Menge läuft auf Israel zu.
 
@@ -148,7 +148,7 @@ Endlich will Schaul Gott fragen.
 - *Die Lade? Stand die nicht in Kirjat-Jearim?* Dorthin hatte man sie nach ihrer Rückkehr von den Philistern gebracht (7,1–2). Und gefragt wurde sonst mit dem Efod.
   - Gemeint ist der Efod, den man *vor* der Lade gebraucht: So Daʿat Mikra. Der Priester stellte sich vor die Lade, wenn er die Urim befragte. Daʿat Mikra stützt sich auf Num 27,21 und den Talmud (Joma 73a). Unter Schaul war die Lade demnach nur dieses eine Mal im Feld (Daʿat Mikra, Einleitung).
   - Sie war mit dem Priester nach Gilgal gekommen: So Ralbag. Als das Volk davonlief, blieb der Priester mit ihr bei Schaul und zog mit ihm hinauf.
-- *Was steht in der Septuaginta?* „Bring den Efod her! Denn er trug an jenem Tag den Efod vor Israel.“
+- *Was steht in der Septuaginta?* „Bring den Efod (τὸ εφουδ) her! Denn er trug an jenem Tag den Efod vor Israel.“
   - Das ist der bessere Text: So Alter. Die Lade war kein Gerät zum Fragen. Ein Abschreiber habe bei einem Priester aus Schilo an die Lade gedacht.
   - Das ist geglättet: So Bazak, und auch Olam ha-Tanach neigt dazu. Eine alte Regel sagt: Von zwei Lesarten ist oft die schwierigere die echte. Denn Abschreiber machen einen Text eher leichter als schwerer.
 - *Warum könnte der Erzähler gerade die Lade nennen?*
@@ -174,7 +174,7 @@ Als Schaul ankommt, ist die Schlacht fast schon entschieden. Die Philister kämp
 - *Wer waren diese Hebräer?* *Ha-iwrim* (הָעִבְרִים) sind Israeliten, die unter den Philistern lebten und für sie arbeiten oder kämpfen mussten (Daʿat Mikra, Alter, Olam ha-Tanach). Der Erzähler unterscheidet sie von „Israel“ (siehe auch zu 13,3).
   - Freiwillig waren sie nicht dabei. Radak (bei Daʿat Mikra) schließt das aus dem Wort *sawiw* (סָבִיב), „ringsum“: Sie hielten sich am Rand des Lagers, um möglichst nicht gegen ihre Brüder kämpfen zu müssen.
 - *Eine andere Deutung:* Ralbag versteht den Vers so: Die Hebräer schlugen die Philister wieder „wie früher“, *ke-etmol schilschom* (כְּאֶתְמוֹל שִׁלְשׁוֹם), nämlich wie zur Zeit Schmuels. Und auch die Philister „halfen“ Israel, weil sie einander umbrachten.
-- *Was hat die Septuaginta?* Sie schreibt statt „Hebräer“ „die Knechte“. Im Hebräischen unterscheiden sich „Knechte“, *awadim* (עֲבָדִים), und „Hebräer“, *iwrim* (עִבְרִים), nur in einem Buchstaben, und diese Buchstaben sehen einander sehr ähnlich. Dasselbe geschah schon in 13,3.
+- *Was hat die Septuaginta?* Sie schreibt statt „Hebräer“ „die Knechte“ (οἱ δοῦλοι). Im Hebräischen unterscheiden sich „Knechte“, *awadim* (עֲבָדִים), und „Hebräer“, *iwrim* (עִבְרִים), nur in einem Buchstaben, und diese Buchstaben sehen einander sehr ähnlich. Dasselbe geschah schon in 13,3.
 - *Gibt es das später noch einmal?* Ja. Auch David wird mit seinen Männern im Heer der Philister gegen Israel ziehen. Die Fürsten der Philister schicken ihn aus genau dieser Sorge zurück: Er könnte in der Schlacht die Seite wechseln (29,4).
 
 **22 Alle Männer Israels, die sich im Bergland Efrajim versteckt hatten, hören, dass die Philister fliehen. Da jagen auch sie ihnen nach.**
@@ -185,7 +185,7 @@ Aus zwei Männern sind sechshundert geworden, dann kamen die Überläufer dazu, 
 **23 So rettete der Ewige an jenem Tag Israel. Der Kampf zog über Bet-Awen hinaus.**
 - *Woher kennt man diesen Satz?* Vom Schilfmeer: „Der Ewige rettete an jenem Tag Israel“, *wa-joscha Adonai ba-jom ha-hu et Jisrael* (וַיּוֹשַׁע יְהוָה בַּיּוֹם הַהוּא אֶת־יִשְׂרָאֵל, Ex 14,30). Nur dort steht er noch (Bazak). Daʿat Mikra sieht einen größeren Zusammenhang. Das Buch erzählt die Befreiung von den Philistern wie einen neuen Auszug aus Ägypten (vgl. 9,16).
 - *Wo ist Bet-Awen?* Michmas lag östlich davon (13,5). Der Kampf rückt also nach Westen, zur Küste hin, wo die Philister wohnten (Daʿat Mikra). Olam ha-Tanach nennt zwei Vorschläge, et-Tell im Norden oder Tell Maryam dicht bei Michmas. Danach richtet sich, auf welchem Weg man sich die Flucht vorstellt.
-- *Was fügt die Septuaginta hinzu?* „Das ganze Volk bei Schaul waren etwa zehntausend Mann, und der Kampf breitete sich über jede Stadt im Bergland Efrajim aus.“
+- *Was fügt die Septuaginta hinzu?* „Das ganze Volk bei Schaul waren etwa zehntausend Mann, und der Kampf breitete sich (διεσπαρμένος) über jede Stadt im Bergland Efrajim aus.“
 
 **24 Die Männer Israels sind an jenem Tag bedrängt. Schaul lässt das Volk schwören: „Verflucht ist, wer vor dem Abend etwas isst, bis ich mich an meinen Feinden gerächt habe!“ Und niemand im Volk kostet einen Bissen.**
 Eben hieß es, Gott habe gerettet. Und schon ist Israel wieder in Not. Bazak findet diesen Übergang auffällig.
@@ -200,7 +200,7 @@ Eben hieß es, Gott habe gerettet. Und schon ist Israel wieder in Not. Bazak fin
   - Schaul sagt *ich* und *meine* Feinde, *we-nikkamti me-ojewai* (וְנִקַּמְתִּי מֵאֹיְבַי). Daʿat Mikra nimmt ihn in Schutz: Er meint die Feinde Israels.
   - Der Schwur schwächt das Heer (V. 28.31), Jonatan tadelt ihn (V. 29–30), und das Volk vergeht sich zuletzt aus Hunger (V. 32).
 - *Noch eine Beobachtung:* In Gilgal klagte Schaul, dass ihm das Volk davonläuft (13,11). Hier gehorchen ihm alle, obwohl sie kaum noch stehen können. Er konnte sich also durchsetzen, wenn er wollte, folgert Bazak. Damals fehlte ihm nicht die Macht. Er hatte Angst.
-- *Was steht in der Septuaginta?* Dort beginnt der Vers ganz anders: „Schaul beging an jenem Tag einen großen Fehler.“ Diese Fassung sagt also offen, was der hebräische Text nur zeigt (Bazak, Olam ha-Tanach). In der Handschrift 4Q51 aus Qumran sind hier nur einzelne Buchstaben erhalten. Die Herausgeber ergänzen sie nach dem Griechischen.
+- *Was steht in der Septuaginta?* Dort beginnt der Vers ganz anders: „Schaul beging an jenem Tag einen großen Fehler (ἠγνόησεν ἄγνοιαν μεγάλην).“ Diese Fassung sagt also offen, was der hebräische Text nur zeigt (Bazak, Olam ha-Tanach). In der Handschrift 4Q51 aus Qumran sind hier nur einzelne Buchstaben erhalten. Die Herausgeber ergänzen sie nach dem Griechischen.
 - *„Verflucht“:* Mit *arur* (אָרוּר) beginnen die Flüche, die Israel am Ebal hörte (Dtn 27,15–26). Mit demselben Wort schworen die Stämme einst, keinem aus Binjamin eine Tochter zu geben (Ri 21,18; Daʿat Mikra). Auch jener Schwur brachte Israel in große Not.
 
 **25–26 Das ganze Land kommt in den Wald, und da ist Honig auf dem Boden. Das Volk kommt in den Wald, und der Honig fließt nur so. Aber keiner führt die Hand zum Mund, denn das Volk fürchtet den Schwur.**
@@ -236,7 +236,7 @@ Er erschrickt nicht und entschuldigt sich nicht. Er sagt, was er denkt.
   - Das Trübe steht gegen das Helle: Schaul trübt, Jonatans Augen leuchten (Alter).
 - *Hat er recht?* In der Sache ja, meinen Bazak, Daʿat Mikra und Olam ha-Tanach. Die weiteren Verse zeigen es.
 - *Durfte er so reden?* Nein, meint Ralbag, und Bazak folgt ihm. Er beschämt den König und Vater vor den Leuten, statt den eigenen Fehler zuzugeben. Ralbag fügt etwas hinzu, das Jonatan selbst am besten wissen musste: Der Sieg kam an diesem Tag gar nicht aus der Kraft des Heeres, sondern von Gott.
-- *Eine Lesart:* „Die Niederlage war *nicht* groß“, *lo rawta* (לֹא־רָבְתָה), steht im hebräischen Text. Daʿat Mikra liest es als Frage: Wäre sie dann nicht größer geworden? In der Septuaginta fehlt das „nicht“. Dort sagt Jonatan geradeheraus: Dann wäre die Niederlage größer geworden. So stand es wohl auch in 4Q51 aus Qumran. Erhalten sind dort die Worte „groß die Niederlage“, die Stelle unmittelbar davor ist zerstört. Der Sinn ist überall derselbe.
+- *Eine Lesart:* „Die Niederlage war *nicht* groß“, *lo rawta* (לֹא־רָבְתָה), steht im hebräischen Text. Daʿat Mikra liest es als Frage: Wäre sie dann nicht größer geworden? In der Septuaginta fehlt das „nicht“. Dort sagt Jonatan geradeheraus: Dann wäre die Niederlage größer (μείζων) geworden. So stand es wohl auch in 4Q51 aus Qumran. Erhalten sind dort die Worte „groß die Niederlage“, die Stelle unmittelbar davor ist zerstört. Der Sinn ist überall derselbe.
 
 **31 An jenem Tag schlagen sie die Philister von Michmas bis Ajalon. Das Volk ist völlig erschöpft.**
 Der Vers fasst den Tag zusammen (Alter).
@@ -263,7 +263,7 @@ Der Abend ist da, und der Schwur gilt nicht mehr. Nun halten sie sich nicht mehr
 Hier sieht man den anderen Schaul.
 - *Was ist gut an ihm?* Er greift sofort ein und findet eine Lösung, die jeder befolgen kann. Daʿat Mikra betont, wie sehr ihm Gottes Gebote am Herzen liegen, selbst mitten im Krieg. Später wird er auch die Totenbeschwörer aus dem Land treiben (28,3.9).
 - *Warum „treulos“?* *Begadtem* (בְּגַדְתֶּם) ist ein hartes Wort. Ramban (bei Daʿat Mikra) erklärt es als Vorwurf der Undankbarkeit: Gerade heute hat Gott euch gerettet, und ihr sucht Auskunft bei anderen Mächten!
-  - Die griechischen Übersetzer verstanden das Wort als Namen eines Ortes: „in Getthem“.
+  - Die griechischen Übersetzer verstanden das Wort als Namen eines Ortes: „in Getthem“ (ἐν Γεθθεμ).
 - *Wozu der große Stein?*
   - Das Blut läuft ab: So Radak (bei Bazak), ähnlich Alter. Auf einem erhöhten Stein blutet das Tier richtig aus.
   - Schlachten und Essen werden getrennt: So Ralbag und Daʿat Mikra. Alle schlachten an einem Ort und gehen zum Essen zurück an ihren Platz.
@@ -318,8 +318,8 @@ Der kurze Satz macht große Schwierigkeiten. Es sind nur zwei Wörter: *hawa tam
   - „Gib ein wahres Los!“: So Raschi und ähnlich Josef Kara (beide bei Daʿat Mikra). „Vollkommen“ und „wahr“ stehen auch sonst nebeneinander, *be-tamim u-we-emet* (בְּתָמִים וּבֶאֱמֶת, Jos 24,14).
   - „Gib Tummim!“: Das erwägt Daʿat Mikra als zweite Deutung. *Tamim* (תָמִים) und *ha-Tummim* (הַתֻּמִּים, Ex 28,30), „die Tummim“, haben bis auf den Artikel dieselben Buchstaben. Gemeint wäre das Orakel des Priesters, die Urim und Tummim.
 - *Warum „Gott Israels“?* So spricht man Gott oder von Gott an, wenn das Los oder der Efod entscheidet, *Elohe Jisrael* (אֱלֹהֵי יִשְׂרָאֵל): bei Achan (Jos 7,13.19), bei Schauls Wahl (10,18) und bei Davids Frage in Keïla (23,10; Daʿat Mikra).
-- *Was steht in der Septuaginta?* Dort ist das Gebet viel länger, dem Sinn nach: „Ewiger, Gott Israels, warum hast du deinem Knecht heute nicht geantwortet? Liegt die Schuld bei mir oder bei meinem Sohn Jonatan, Ewiger, Gott Israels, dann gib Urim. Liegt sie aber bei deinem Volk Israel, dann gib Tummim.“
-  - Die griechischen Übersetzer schreiben die beiden Namen nicht, sie übersetzen sie. In 28,6 steht dasselbe Wort, wo der hebräische Text „Urim“ hat.
+- *Was steht in der Septuaginta?* Dort ist das Gebet viel länger, dem Sinn nach: „Ewiger, Gott Israels, warum hast du deinem Knecht heute nicht geantwortet? Liegt die Schuld bei mir oder bei meinem Sohn Jonatan, Ewiger, Gott Israels, dann gib Urim (δήλους). Liegt sie aber bei deinem Volk Israel, dann gib Tummim (ὁσιότητα).“
+  - Die griechischen Übersetzer schreiben die beiden Namen nicht, sie übersetzen sie. In 28,6 steht dasselbe Wort (δήλοις), wo der hebräische Text „Urim“ hat.
 - *Welcher Text ist der ältere?*
   - Der lange: So Alter und Olam ha-Tanach. Ein Schreiber sprang mit den Augen von einem Wort zu einem gleichen weiter unten und ließ aus, was dazwischenstand. So etwas passiert leicht. Im langen Text steht „Israel“ dreimal.
   - Der kurze: So sieht es wohl Daʿat Mikra. Er schreibt, die griechische Übersetzung habe Erklärendes hinzugefügt. Trotzdem hält er sie für nützlich: Man könne aus ihr entnehmen, dass es zwei verschiedene Lose gab.
@@ -342,7 +342,7 @@ Der kurze Satz macht große Schwierigkeiten. Es sind nur zwei Wörter: *hawa tam
 
 **42 Schaul sagt: „Werft das Los zwischen mir und meinem Sohn Jonatan!“ Da trifft es Jonatan.**
 - *Hat Schaul gezögert?* Im hebräischen Text nicht. Vater und Sohn stehen einander gegenüber, und einer von beiden muss es sein.
-- *Was erzählt die Septuaginta zusätzlich?* Schaul sagt dort: „Wen der Ewige durch das Los trifft, der soll sterben!“ Das Volk widerspricht: „Das darf nicht sein!“ Aber Schaul setzt sich durch, und man lost. Nach dieser Fassung will das Volk Jonatan schon jetzt retten und nicht erst in V. 45.
+- *Was erzählt die Septuaginta zusätzlich?* Schaul sagt dort: „Wen der Ewige durch das Los trifft (κατακληρώσηται), der soll sterben!“ Das Volk widerspricht: „Das darf nicht sein!“ Aber Schaul setzt sich durch, und man lost. Nach dieser Fassung will das Volk Jonatan schon jetzt retten und nicht erst in V. 45.
 
 **43 Schaul sagt zu Jonatan: „Sag mir, was hast du getan?“ Jonatan sagt es ihm: „Ja, ich habe gekostet, mit der Spitze des Stabes in meiner Hand, ein wenig Honig. Hier bin ich, ich muss sterben.“**
 - *Wie gibt er es zu?* Offen und zugleich genau. *Taom taamti* (טָעֹם טָעַמְתִּי), „gekostet habe ich, ja“. Alter hört auf die Wortwahl: Er sagt „gekostet“ und nicht „gegessen“, und die paar Tropfen Honig nennt er erst ganz am Schluss.
@@ -354,7 +354,7 @@ Der kurze Satz macht große Schwierigkeiten. Es sind nur zwei Wörter: *hawa tam
 
 **44 Schaul sagt: „So soll Gott tun und noch mehr: Du musst sterben, Jonatan!“**
 Kein Zerreißen der Kleider, kein Wort des Schmerzes.
-- *Was für eine Formel ist das?* Eine Verwünschung gegen sich selbst: „Gott soll mir dies und das antun, wenn du nicht stirbst“ (Daʿat Mikra; siehe zu 3,17). Das „mir“ fehlt im hebräischen Text. In der Septuaginta und im Targum steht es.
+- *Was für eine Formel ist das?* Eine Verwünschung gegen sich selbst: „Gott soll mir dies und das antun, wenn du nicht stirbst“ (Daʿat Mikra; siehe zu 3,17). Das „mir“ fehlt im hebräischen Text. In der Septuaginta und im Targum steht es (μοι).
 - *Mit welchem Recht verurteilt er ihn?* Ramban (bei Daʿat Mikra und Bazak) denkt an Lev 27,29. Wenn ein König oder der Hohe Rat etwas vor ganz Israel mit einem Bann belegt, muss sterben, wer den Bann bricht. Schauls Schwur war ein solcher Bann. Ramban beruft sich dafür auf Rabbi Akiba, der im Midrasch Schwur und Bann gleichsetzt.
 - *Warum gleicht das der Geschichte Jiftachs?* Bazak vergleicht sie Punkt für Punkt, und auch Daʿat Mikra und Alter denken an sie.
   - Beide Male bindet sich ein Feldherr im Krieg mit Worten, die niemand verlangt hat.
@@ -378,7 +378,7 @@ Zweimal hatten sie gesagt: „Tu, was dir gut scheint“ (V. 36.40). Jetzt sagen
   - Mit Argumenten: So Ramban (bei Daʿat Mikra und Bazak). Das Volk zeigte, dass Jonatan aus Versehen gehandelt hatte. Gott hätte durch ihn kein Wunder getan, wenn er schuldig wäre.
   - Mit einem Opfer: So Pirke de-Rabbi Elieser (Kap. 38; bei Daʿat Mikra). Die Leute riefen: „Unser Herr und König, es war ein Versehen!“ Sie brachten für ihn ein Opfer dar.
   - Einfach gerettet: So Ralbag. Das Wort könne auch „in Sicherheit bringen“ meinen, wie in Ps 55,19.
-  - Durch Gebet: In der Septuaginta heißt es, das Volk habe an jenem Tag für Jonatan gebetet.
+  - Durch Gebet: In der Septuaginta heißt es, das Volk habe an jenem Tag für Jonatan gebetet (προσηύξατο).
 - *Hat Schaul damit verloren?* Er gibt nach. Daʿat Mikra sieht das freundlich: Er verzichtet auf seine Ehre, wie er schon in Mizpa zu den Spöttern geschwiegen hatte (10,27). Das Volk hatte aus dem Schicksal der Tochter Jiftachs gelernt, was der König nicht gelernt hatte.
 - *„Kein Haar“:* *Mi-saarat roscho* (מִשַּׂעֲרַת רֹאשׁוֹ), „kein Haar von seinem Kopf“, ist eine Redensart: Ihm soll gar nichts geschehen. So schwört auch David der Frau aus Tekoa für ihren Sohn (2 Sam 14,11; Daʿat Mikra).
 
@@ -408,16 +408,16 @@ Nach dem langen Bericht über Schauls Schwächen folgt in wenigen Zeilen sein Er
 - *Was war neu?* Schaul kämpft „ringsum gegen *alle* seine Feinde“, *sawiw be-chol ojewaw* (סָבִיב בְּכָל־אֹיְבָיו). Die Richter hatten Israel meist nur von einem Gegner befreit. Danach war Ruhe, bis der nächste kam. Ein König steht dauernd bereit und schützt nach allen Seiten. Olam ha-Tanach sieht darin den eigentlichen Unterschied zwischen Richter und König. David führte zu Ende, was Schaul begann.
 - *„Wohin er sich wandte“:* *Jifne* (יִפְנֶה) stand dreimal in 13,17–18. Dort waren es die Plünderer der Philister, die sich nach allen Seiten wandten, und Israel sah zu. Jetzt ist es der König Israels, der sich wendet und angreift. Auf diese Umkehrung macht Olam ha-Tanach aufmerksam.
 - *Wer sind die Könige von Zowa?* *Zowa* (צוֹבָה) war ein Land der Aramäer nordwestlich von Damaskus, in der Bekaa-Ebene zwischen Libanon und Antilibanon (Daʿat Mikra, Kitchen).
-  - Warum die Mehrzahl? Damals gab es dort noch mehrere kleine Häuptlinge. Erst zur Zeit Davids regierte ein einziger König, Hadadeser (2 Sam 8,3; Olam ha-Tanach, ähnlich Daʿat Mikra). Die Mehrzahl passt also gut in Schauls Zeit. In 4Q51 aus Qumran und in der Septuaginta steht die Einzahl, „der König von Zowa“.
+  - Warum die Mehrzahl? Damals gab es dort noch mehrere kleine Häuptlinge. Erst zur Zeit Davids regierte ein einziger König, Hadadeser (2 Sam 8,3; Olam ha-Tanach, ähnlich Daʿat Mikra). Die Mehrzahl passt also gut in Schauls Zeit. In 4Q51 aus Qumran und in der Septuaginta steht die Einzahl, „der König von Zowa“ (βασιλέα Σουβα).
   - Kitchen nennt dies den ersten bezeugten Angriff von Aramäern auf israelitisches Gebiet. Getroffen wurde wohl Gilead oder Galiläa.
   - Machte Schaul diesen Gegner erst groß? Olam ha-Tanach hält es für möglich. Nach den Niederlagen gegen ihn hätten sich die kleinen aramäischen Fürsten zusammengeschlossen. David stand dann einem starken Zowa gegenüber.
-  - Die Septuaginta nennt neben Zowa noch ein weiteres Land, wohl Bet-Rechow. Beide stehen auch in Davids Aramäerkrieg nebeneinander (2 Sam 10,6). Olam ha-Tanach vermutet, dass die Übersetzer von dort ergänzten.
+  - Die Septuaginta nennt neben Zowa noch ein weiteres Land, wohl Bet-Rechow (Βαιθεωρ). Beide stehen auch in Davids Aramäerkrieg nebeneinander (2 Sam 10,6). Olam ha-Tanach vermutet, dass die Übersetzer von dort ergänzten.
 - *„Er sprach schuldig“, was soll das heißen?* *Jarschia* (יַרְשִׁיעַ) ist ein Wort aus dem Gericht. So sprechen Richter den Schuldigen schuldig, *we-hirschiu* (וְהִרְשִׁיעוּ, Dtn 25,1). Für einen Krieg ist es ungewöhnlich.
   - Der König ist auch Richter der Völker: So Daʿat Mikra und Olam ha-Tanach. Er bestraft die, die Israel Unrecht tun. Alter denkt an Strafzüge: Schaul schlug die Feinde, eroberte ihre Länder aber nicht.
   - Er brachte sie durcheinander und erschreckte sie: So Radak (bei Bazak).
   - Es ging gegen die, die unrecht taten: So Ralbag. Schaul griff nur an, wer Israel zuerst überfallen hatte.
 - *Fehlt hier ein anderes Wort?* Man erwartet *joschia* (יוֹשִׁיעַ), „er rettete“. Die beiden Wörter klingen fast gleich.
-  - In der Septuaginta heißt es: Wohin er sich wandte, „wurde er gerettet“. Vom Verb ist in 4Q51 nichts erhalten.
+  - In der Septuaginta heißt es: Wohin er sich wandte, „wurde er gerettet“ (ἐσῴζετο). Vom Verb ist in 4Q51 nichts erhalten.
   - Der hebräische Text meint es so, wie es dasteht: So Bazak, Alter und Olam ha-Tanach. Schaul war gesalbt worden, um Israel zu „retten“, *we-hoschia* (וְהוֹשִׁיעַ, 9,16). Das Wort bekommt er nicht. Bazak zeigt, wo es steht: bei Jonatan (V. 45) und bei David (19,5; 23,5). Bei Schaul steht nur ein Wort, das so ähnlich klingt.
 
 **48 Er vollbrachte große Taten, schlug Amalek und rettete Israel aus der Hand seiner Plünderer.**

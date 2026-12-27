@@ -48,7 +48,7 @@ Gemeint ist Salmanassar V. (727–722 v.), der Nachfolger Tiglat-Pilesers.
 **4 Da entdeckt der König von Assyrien bei Hoschea eine Verschwörung: Er hat Boten zu So geschickt, dem König von Ägypten, und dem König von Assyrien keine Abgaben mehr gebracht wie Jahr für Jahr. Der König von Assyrien lässt ihn festnehmen und gefesselt ins Gefängnis werfen.**
 - *Was hatte Hoschea getan?* Zweierlei. Er verhandelte heimlich mit dem Feind, und er hörte auf zu zahlen. Beides war Aufstand. Wahrscheinlich hatte er dem Großkönig Treue geschworen (Daʿat Mikra).
   - „Er fand“, *wa-jimza* (וַיִּמְצָא): Also war es geheim gewesen (Helfgot). Daʿat Mikra denkt an den Nachrichtendienst der Assyrer.
-  - „Verschwörung“, *kescher* (קֶשֶׁר): Durch eine Verschwörung war Hoschea auf den Thron gekommen (15,30), durch eine andere verliert er ihn. In der Septuaginta steht hier „Unrecht“.
+  - „Verschwörung“, *kescher* (קֶשֶׁר): Durch eine Verschwörung war Hoschea auf den Thron gekommen (15,30), durch eine andere verliert er ihn. In der Septuaginta steht hier „Unrecht“ (ἀδικίαν).
 - *Warum gerade jetzt?* Der Text sagt es nicht.
   - Drei mögliche Anlässe: So Helfgot als Vermutung. Der neue Assyrerkönig wirkte schwächer als sein Vorgänger. Ägypten lockte. Und in Jerusalem regierte inzwischen Chiskijahu, der Assyrien ebenfalls nicht wohlgesinnt war (18,1.7).
   - Ein Vorbild: So Olam ha-Tanach, auch als Vermutung. Die Niederlage der assyrischen Schiffe vor Tyrus (siehe zu V. 3) könnte Mut gemacht haben.
@@ -95,7 +95,7 @@ Damit endet das Nordreich, etwa zweihundert Jahre nach Jerowam.
 - *Wohin kamen sie?*
   - *Chalach* (hier בַּחְלַח): eine Stadt und Gegend nordöstlich von Ninive.
   - *Chawor* (hier וּבְחָבוֹר): ein Nebenfluss des Eufrat im Norden des heutigen Syrien. An seinem Oberlauf lag die Stadt *Gosan* (גּוֹזָן), heute Tell Halaf.
-  - „Die Städte Mediens“, *are Madai* (עָרֵי מָדָי): im Bergland des heutigen Iran. In der Septuaginta sind es „Berge“ Mediens. Vielleicht schickte man Israels Soldaten dorthin, um die Grenze zu bewachen (Cogan/Tadmor).
+  - „Die Städte Mediens“, *are Madai* (עָרֵי מָדָי): im Bergland des heutigen Iran. In der Septuaginta sind es „Berge“ (ὄρη) Mediens. Vielleicht schickte man Israels Soldaten dorthin, um die Grenze zu bewachen (Cogan/Tadmor).
   - Der Talmud sucht die Orte in der Welt, die er kannte, und nennt zum Beispiel Hamadan im Iran (Kidduschin 72a; bei Daʿat Mikra).
 - *Hat man dort Spuren gefunden?* Ja.
   - In Gosan: Tontafeln nennen Namen wie Nerijahu und Paltijahu. Sie enthalten den Namen des Gottes Israels. Einige dieser Männer hatten Ämter in der Verwaltung (Olam ha-Tanach, Daʿat Mikra, Cogan/Tadmor). Im Jahr 700 v. verkauft ein Mann aus Schomron dort ein Badehaus (K. Radner).
@@ -156,7 +156,7 @@ Zwischen Schuld und Strafe steht die Warnung. Gott straft nicht, ohne vorher zu 
 **14 Aber sie hören nicht. Sie machen ihren Nacken hart wie den Nacken ihrer Väter, die dem Ewigen, ihrem Gott, nicht vertraut haben.**
 - *Was ist ein harter Nacken?* *Wa-jakschu et orpam* (וַיַּקְשׁוּ אֶת־עָרְפָּם). Ibn Esra (bei Daʿat Mikra) erklärt das Bild so: Jemand rennt seinen Weg, und hinter ihm ruft einer. Er dreht nicht einmal den Kopf. So sagte Gott es zuerst nach dem Goldenen Kalb (Ex 32,9).
 - *Wer sind „ihre Väter“?* Wohl das Geschlecht der Wüste (Alter). „Nicht vertraut“, *lo heeminu* (לֹא הֶאֱמִינוּ), meint nicht, dass sie Gott leugneten. Sie verließen sich nicht auf seine Hilfe, so wie damals, als sie nicht in das Land ziehen wollten (Dtn 1,32; Daʿat Mikra).
-- *Wurde es immer schlimmer?* Die Septuaginta und die Peschitta lesen: härter „*als* der Nacken ihrer Väter“. Dann ist jede Generation schlimmer als die vorige. Der hebräische Text sagt nur: genauso.
+- *Wurde es immer schlimmer?* Die Septuaginta und die Peschitta lesen: härter „*als* der Nacken ihrer Väter“ (ὑπὲρ τὸν νῶτον). Dann ist jede Generation schlimmer als die vorige. Der hebräische Text sagt nur: genauso.
 - *Ein neues Goldenes Kalb:* Helfgot sammelt die Anklänge an Ex 32 und Dtn 9: der harte Nacken (V. 14), das gegossene Kalb (V. 16), Gottes Zorn (V. 18) und die „große Sünde“ (V. 21). Einzeln stehen diese Wörter auch anderswo, zusammen ergeben sie ein Bild. Damals trat Mosche dazwischen und rettete das Volk. Jetzt kamen die Propheten, aber niemand hörte auf sie.
 
 **15 Sie verwerfen seine Satzungen und seinen Bund, den er mit ihren Vätern geschlossen hat, und seine Mahnungen. Sie laufen dem Nichts nach und werden selbst zu nichts, hinter den Völkern her, die um sie sind. Dabei hat der Ewige ihnen geboten, nicht so zu handeln wie sie.**
@@ -195,7 +195,7 @@ Hier kommt die Folge, auf die der lange Satz seit V. 7 zuläuft.
 
 **20 Der Ewige verwirft den ganzen Samen Israels. Er demütigt sie und gibt sie Plünderern in die Hand, bis er sie von seinem Angesicht weggeworfen hat.**
 - *Maß für Maß:* „Sie verwarfen“, *wa-jimʾasu* (וַיִּמְאֲסוּ), stand in V. 15. Jetzt steht *wa-jimʾas* (וַיִּמְאַס), „er verwarf“ (Alex Israel, Daʿat Mikra).
-  - Die Septuaginta liest es andersherum: „Sie verwarfen den Ewigen.“ Dann spricht auch dieser Satz noch von der Schuld. Andere griechische Handschriften haben beides nebeneinander: „Sie verwarfen den Ewigen“ und „der Ewige wurde zornig über den ganzen Samen Israels“.
+  - Die Septuaginta liest es andersherum: „Sie verwarfen den Ewigen (ἀπεώσαντο τὸν κύριον).“ Dann spricht auch dieser Satz noch von der Schuld. Andere griechische Handschriften haben beides nebeneinander: „Sie verwarfen den Ewigen“ und „der Ewige wurde zornig (ἐθυμώθη κύριος) über den ganzen Samen Israels“.
 - *Kam das Ende plötzlich?* Nein. Ralbag liest drei Stufen: Zuerst demütigte Gott sie durch Hunger und Not, dann gab er sie in die Hand von Plünderern, erst zuletzt kam die Verbannung. Jede Stufe hätte die letzte sein können. Vor Schomrons Fall hatten Aram und Moab das Land geplündert (13,3.20). Damals hieß es noch: Gott „warf sie bis jetzt nicht weg“ (13,23; Daʿat Mikra).
 - *„Plünderer“:* *Schossim* (שֹׁסִים). Das Wort steht sonst so nur am Anfang der Richterzeit (Ri 2,14.16; Cogan/Tadmor). Anfang und Ende klingen gleich.
 - *„Weggeworfen“:* *Hischlicham* (הִשְׁלִיכָם) ist ein hartes Bild. Man wirft ein Gefäß weg, das niemand mehr haben will (Jer 22,28). Mit demselben Wort hatte Mosche die Verbannung angekündigt: Gott „warf sie in ein anderes Land“ (Dtn 29,27; Daʿat Mikra).
@@ -205,7 +205,7 @@ Hier kommt die Folge, auf die der lange Satz seit V. 7 zuläuft.
 Die Rede geht zum Anfang zurück, zur Teilung des Reiches.
 - *Wer hat wen losgerissen?* *Kara* (קָרַע) heißt „er riss“. Das Wort erinnert an Achija, der seinen Mantel in zwölf Stücke riss (1 Kön 11,30–31).
   - Gott riss Israel los: So Cogan/Tadmor. Er selbst hatte es Schlomo angekündigt (1 Kön 11,11).
-  - Israel riss sich los: So Daʿat Mikra. Die Teilung war zwar Gottes Beschluss (1 Kön 12,24). Aber Achija hatte nur mit Jerowam allein gesprochen. Das Volk trennte sich aus eigenen Gründen und trägt darum die Verantwortung dafür. Ähnlich lesen das Targum und ein Zweig der griechischen Handschriften: „Israel riss sich los vom Haus David.“
+  - Israel riss sich los: So Daʿat Mikra. Die Teilung war zwar Gottes Beschluss (1 Kön 12,24). Aber Achija hatte nur mit Jerowam allein gesprochen. Das Volk trennte sich aus eigenen Gründen und trägt darum die Verantwortung dafür. Ähnlich lesen das Targum und ein Zweig der griechischen Handschriften: „Israel riss sich los (ἐρράγη ὁ Ἰσραήλ) vom Haus David.“
 - *Was war falsch daran, Jerowam zu wählen?* Ralbag sagt: Sie fragten keinen Propheten. Achija hatte Jerowam zwar einmal berufen. Inzwischen aber hatte sich dessen Herz zum Bösen gewandelt.
 - *Durften die Stämme sich trennen?* Ein eigenes Königreich war ihnen erlaubt, ein eigenes Heiligtum nicht (Helfgot).
 - *„Er trieb weg“:* Gelesen wird *wa-jaddach* (וַיַּדַּח). So nennt die Tora es, wenn jemand andere zum Götzendienst verführt (Dtn 13,6.11; Cogan/Tadmor, Daʿat Mikra). Geschrieben ist ein verwandtes Wort, das „entfernen“ bedeutet (Radak bei Daʿat Mikra).
@@ -256,7 +256,7 @@ Der Tausch ging in beide Richtungen: Die einen wurden fortgebracht, andere wurde
   - Das Land ist anders: So Radak (bei Alex Israel und Daʿat Mikra), ähnlich Nachmanides. Es erträgt solche Dinge nicht, gleich wer sie tut. Es hatte die Kanaaniter ausgespien und dann Israel (Lev 18,25.28).
   - Es ging um mehr als den Kult: So Daʿat Mikra. „Keine Gottesfurcht“ sagt Awraham von einem Ort, an dem man für seine Frau getötet werden kann (Gen 20,11). Wo sie fehlt, ist kein Mensch sicher.
 - *Löwen im Königebuch:* Zweimal zuvor tötete ein Löwe jemanden, der ein klares Gotteswort missachtet hatte (1 Kön 13,24; 20,36). Alle diese Geschichten spielen im Norden (Cogan/Tadmor). Hier aber hatten die Menschen noch gar kein Gebot gehört. Darum folgt keine zweite Strafe, sondern Unterricht.
-- *Ist das so geschehen?* Olam ha-Tanach hält einen wahren Kern für möglich. Bei Josephus ist es keine Löwenplage, sondern eine Seuche (Altertümer 9,14,3). Zugleich meint Olam ha-Tanach, der Verfasser erzähle die Geschichte, um sich über einen Glauben lustig zu machen, der nur aus Angst entstand.
+- *Ist das so geschehen?* Olam ha-Tanach hält einen wahren Kern für möglich. Bei Josephus ist es keine Löwenplage, sondern eine Seuche (λοιμός) (Altertümer 9,14,3). Zugleich meint Olam ha-Tanach, der Verfasser erzähle die Geschichte, um sich über einen Glauben lustig zu machen, der nur aus Angst entstand.
 
 **26 Man meldet dem König von Assyrien: „Die Völker, die du weggeführt und in den Städten Schomrons angesiedelt hast, kennen den Brauch des Gottes dieses Landes nicht. Da hat er Löwen auf sie losgelassen. Sie töten sie, weil sie den Brauch des Gottes dieses Landes nicht kennen.“**
 - *Wie redet man hier von Gott?* Für die Beamten ist er „der Gott des Landes“, *elohe ha-arez* (אֱלֹהֵי הָאָרֶץ). Jede Gegend, dachte man, hat ihren eigenen Gott, und wer dort lebt, muss sich nach ihm richten. Wenn der Erzähler selbst spricht, sagt er „der Ewige“ (V. 25.28; Olam ha-Tanach, Daʿat Mikra). Für ihn ist Gott nicht nur hier zuständig.
@@ -311,7 +311,7 @@ Der Tausch ging in beide Richtungen: Die einen wurden fortgebracht, andere wurde
   - Um die, die im Land geblieben waren: So Ralbag, Josef Ibn Kaspi und Daʿat Mikra. Der Untergang hatte sie nicht zum Nachdenken gebracht. Sie machten weiter wie vorher.
   - Um die Verschleppten: So Josef Kara (bei Alex Israel), Radak, der diese Deutung vorzieht, Cogan/Tadmor und Olam ha-Tanach. „Bis auf diesen Tag“ knüpft an V. 23 an. Auch in der Fremde änderten sie sich nicht.
 - *Was für ein Vergleich entsteht so?* Heiden lernen, den Ewigen wenigstens ein bisschen zu fürchten. Israel, das ihn kennt, tut es nicht. Jirmejahu fragt ebenso: Hat je ein Volk seine Götter getauscht? Mein Volk hat es getan (Jer 2,11; bei Daʿat Mikra).
-- *Die Septuaginta sagt das Gegenteil:* Im üblichen griechischen Text fehlt das „nicht“: „Sie fürchten, und sie handeln nach ihren Satzungen.“ Dann werden diese Leute hier nicht getadelt. Ein anderer Zweig der griechischen Handschriften hat das „nicht“ wie der hebräische Text. Dazu passt auch der Tadel in V. 40 besser.
+- *Die Septuaginta sagt das Gegenteil:* Im üblichen griechischen Text fehlt das „nicht“: „Sie fürchten (φοβοῦνται), und sie handeln (ποιοῦσιν) nach ihren Satzungen.“ Dann werden diese Leute hier nicht getadelt. Ein anderer Zweig der griechischen Handschriften hat das „nicht“ wie der hebräische Text. Dazu passt auch der Tadel in V. 40 besser.
 - *Warum wird an Jaakows neuen Namen erinnert?* Vor dem Zug nach Bet-El sagte Jaakow seinen Leuten: „Schafft die fremden Götter weg!“ Kurz danach bekam er den Namen Israel (Gen 35,2.10). Wer Israel heißen will, muss die fremden Götter loslassen (Daʿat Mikra, Radak). Es ist ein Ehrenname, und er verpflichtet.
 
 **35–36 Der Ewige hat mit ihnen einen Bund geschlossen und ihnen geboten: „Fürchtet keine anderen Götter! Werft euch vor ihnen nicht nieder, dient ihnen nicht und opfert ihnen nicht! Den Ewigen allein, der euch aus dem Land Ägypten heraufgeführt hat, mit großer Kraft und ausgestrecktem Arm, ihn sollt ihr fürchten, vor ihm euch niederwerfen und ihm opfern!“**

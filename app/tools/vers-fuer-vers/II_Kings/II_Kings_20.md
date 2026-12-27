@@ -89,7 +89,7 @@ Nach dem Wort kommt die Behandlung.
 - *Er ist gesund. Warum fragt er dann in V. 8, ob er gesund wird?* An dieser Stelle hakt die Erzählung.
   - Es ging ihm nur besser: So Alter, ähnlich Radak (bei Alex Israel) und Olam ha-Tanach. Die Schmerzen ließen nach, aber ganz gesund war er noch nicht. Er fürchtete, das Geschwür komme wieder.
   - Der Vers greift vor: Er erzählt gleich, wie es ausging. So verstehen ihn mehrere neue Übersetzungen (bei Cogan/Tadmor).
-  - Septuaginta und Peschitta haben die Frage nicht: Dort sagt Jeschajahu: „Sie sollen einen Feigenkuchen nehmen und auf das Geschwür legen, und er wird gesund werden.“ Das ist noch Teil seiner Rede und kein Bericht.
+  - Septuaginta und Peschitta haben die Frage nicht: Dort sagt Jeschajahu: „Sie sollen einen Feigenkuchen (παλάθην σύκων) nehmen und auf das Geschwür legen, und er wird gesund werden (ὑγιάσει).“ Das ist noch Teil seiner Rede und kein Bericht.
   - Jeschajahu ordnet anders: Dort steht der Vers erst am Ende (Jes 38,21). In der großen Jeschajahu-Rolle aus Qumran fehlte er zuerst ganz, und ein zweiter Schreiber trug ihn am Rand nach (Cogan/Tadmor).
 - *Das „Buch der Heilmittel“:* Nach dem Talmud versteckte Chiskijahu ein solches Buch, und die Weisen gaben ihm recht (Berachot 10b; Pessachim 56a). Warum nimmt man den Menschen ein Buch weg, das sie gesund macht?
   - Weil es zu leicht ging: So Raschi. Wer sofort geheilt ist, denkt in der Krankheit nicht mehr an Gott.
@@ -106,7 +106,7 @@ Nach dem Wort kommt die Behandlung.
 Der König darf wählen, und er wählt das Unmögliche.
 - *Was genau fragt der Prophet?* *Halach ha-zel* (הָלַךְ הַצֵּל) kann heißen „der Schatten ist gegangen“.
   - Er ist schon weit gelaufen: So Daʿat Mikra und Cogan/Tadmor. Der Tag geht zu Ende. Kann er wieder zum Morgen werden?
-  - Er soll wählen, vorwärts oder zurück: So Targum und Peschitta, ebenso Alter. Dann ist der ganze Satz eine Frage, und die Antwort des Königs passt besser dazu. Auch die Septuaginta übersetzt „er wird gehen“ und nicht „er ist gegangen“.
+  - Er soll wählen, vorwärts oder zurück: So Targum und Peschitta, ebenso Alter. Dann ist der ganze Satz eine Frage, und die Antwort des Königs passt besser dazu. Auch die Septuaginta übersetzt „er wird gehen“ (πορεύσεται) und nicht „er ist gegangen“.
 - *Was bedeutet das Zeichen?* Der Schatten ist ein altes Bild für das Leben, das vergeht. Dein Tag war fast vorbei, sagt es, und nun wird es noch einmal hell (Abarbanel, bei Cogan/Tadmor; ähnlich Daʿat Mikra, Alter). Ebenso geht es der Stadt: Die Feinde dachten, sie sei am Ende (Daʿat Mikra).
 - *Der längere Name:* Hier steht *Jechiskijahu* (יְחִזְקִיָּהוּ) statt *Chiskijahu* (חִזְקִיָּהוּ). So schreibt ihn meist die Chronik. Daʿat Mikra hört darin „er wird stärken“, *jechasek*: Gerade hier wird der König gestärkt.
 
@@ -114,7 +114,7 @@ Der König darf wählen, und er wählt das Unmögliche.
 Nicht der Prophet bewegt den Schatten. Er betet, und Gott tut es (Daʿat Mikra).
 - *Was sind die „Stufen des Achas“?* *Maalot Achas* (מַעֲלוֹת אָחָז). *Maalot* heißt „Stufen“ und kann auch „Grade“ heißen.
   - Eine Sonnenuhr: So das Targum und Raschi. Achas hatte sie aufstellen lassen, jeder in der Stadt kannte sie.
-  - Eine Treppe, an der man die Zeit ablas: So Josephus und die Septuaginta. Der Schatten wanderte Stufe um Stufe.
+  - Eine Treppe (ἐν τοῖς ἀναβαθμοῖς), an der man die Zeit ablas: So Josephus und die Septuaginta. Der Schatten wanderte Stufe um Stufe.
   - Beides in einem: So Jigael Jadin. In Ägypten fand man das Modell eines Hauses mit zwei Treppen, eine nach Osten und eine nach Westen, mit je einer Mauer am Rand. Am Morgen sinkt der Schatten auf der einen Treppe, am Nachmittag steigt er auf der anderen. Daʿat Mikra bildet es ab, und Alter und Olam ha-Tanach halten es für möglich.
   - Sie führten wohl zum Obergemach: In der Jeschajahu-Rolle aus Qumran heißt es „die Stufen des *Obergemachs* des Achas“ (zu Jes 38,8). Auf diesem Dach hatte Achas Altäre aufgestellt, die Joschijahu später abriss (23,12). Dann geschah das Wunder an einem Ort, an dem man die Sterne verehrt hatte (S. Iwry bei Cogan/Tadmor, Olam ha-Tanach).
 - *Stand die Sonne still oder nur der Schatten?*
@@ -139,7 +139,7 @@ Aus einem Land, das viele Wochen Reise entfernt ist, erkundigt sich ein König n
 
 **13 Chiskijahu hört sie an. Er zeigt ihnen sein ganzes Schatzhaus, das Silber, das Gold, die Gewürze und das gute Öl, sein Zeughaus und alles, was sich in seinen Vorratskammern findet. Es gibt nichts, was Chiskijahu ihnen nicht gezeigt hätte, in seinem Haus und in seinem ganzen Reich.**
 Der Satz zählt auf und zählt auf, bis klar ist: Er hat nichts zurückgehalten.
-- *Er hörte oder er freute sich?* Unser Text hat *wa-jischma* (וַיִּשְׁמַע), „er hörte auf sie“. In Jes 39,2 steht *wa-jismach* (וַיִּשְׂמַח), „er freute sich über sie“. So lesen auch hier Septuaginta, Peschitta und einige hebräische Handschriften. Im Hebräischen unterscheiden sich die Wörter nur im letzten Buchstaben. „Er freute sich“ zeigt den Fehler deutlicher: Der König fühlt sich geehrt.
+- *Er hörte oder er freute sich?* Unser Text hat *wa-jischma* (וַיִּשְׁמַע), „er hörte auf sie“. In Jes 39,2 steht *wa-jismach* (וַיִּשְׂמַח), „er freute sich über sie“ (ἐχάρη ἐπ’ αὐτοῖς). So lesen auch hier Septuaginta, Peschitta und einige hebräische Handschriften. Im Hebräischen unterscheiden sich die Wörter nur im letzten Buchstaben. „Er freute sich“ zeigt den Fehler deutlicher: Der König fühlt sich geehrt.
 - *Warum zeigt er alles?*
   - Um zu zeigen, was er beitragen kann: So Alex Israel, Helfgot und Olam ha-Tanach. Ein Krieg gegen Assyrien kostet Geld und Waffen. Umgekehrt sollten die Gesandten wohl prüfen, wie stark Jehuda ist.
   - Aus Stolz: So die Chronik (2 Chr 32,25). Im Midrasch öffnet er sogar die Lade und zeigt die Tafeln mit den Worten: „Damit führen wir Krieg und siegen“ (Pirke de-Rabbi Elieser 52).
@@ -197,7 +197,7 @@ Eben hat er gehört, dass seine Nachkommen verschleppt werden, und er nennt das 
   - Er denkt nur an sich: So Alter, Cogan/Tadmor und Helfgot. Der zweite Satz verrät, was er „gut“ findet: Mich trifft es nicht. Alter bemerkt, dass Jeschajahu ihm das gar nicht ausdrücklich gesagt hatte.
   - Er weist den Tadel zurück: Das hält Alex Israel für die einfachste Erklärung. Ein König muss die Gefahr abwenden, die jetzt da ist. Was in hundert Jahren kommt, müssen andere lösen.
   - Er weiß, dass es nicht so kommen muss: So Malbim (bei Alex Israel). Ein angedrohtes Unheil kann abgewendet werden, wenn das Volk sich bessert.
-  - Er betet: So der Kommentar Hoʾil Mosche und schon Josephus (bei Daʿat Mikra). Dann heißt der Satz: Möge wenigstens in meinen Tagen Friede sein, und mögen meine Söhne nicht vom Weg abkommen. Die Septuaginta übersetzt tatsächlich so: „Es sei Friede in meinen Tagen!“
+  - Er betet: So der Kommentar Hoʾil Mosche und schon Josephus (bei Daʿat Mikra). Dann heißt der Satz: Möge wenigstens in meinen Tagen Friede sein, und mögen meine Söhne nicht vom Weg abkommen. Die Septuaginta übersetzt tatsächlich so: „Es sei Friede (ἔστω εἰρήνη) in meinen Tagen!“
   - Er verspricht etwas: Auch das erwägt Daʿat Mikra. Der König sage dem Propheten, dass er sein Volk von nun an in „Frieden und Wahrheit“ regieren will (vgl. Sach 8,16.19).
 - *Dieselben Wörter, ein anderer Mensch:* In seinem Gebet stehen „Treue“, *emet* (בֶּאֱמֶת), „ganz“, *schalem* (שָׁלֵם), und „gut“, *ha-tow* (וְהַטּוֹב, V. 3). Hier stehen „gut“, *tow* (טוֹב), „Friede“, *schalom* (שָׁלוֹם), und wieder *emet* (וֶאֱמֶת), jetzt im Sinn von „Beständigkeit“. Damals gab er sich Gott ganz hin. Jetzt nimmt er hin, dass seine Kinder bezahlen (Alex Israel, Helfgot).
 - *Warum betet er diesmal nicht?* Jonatan Grossman (bei Alex Israel) hat vier Szenen nebeneinandergestellt.
@@ -230,7 +230,7 @@ Der Schlusssatz ist bei jedem König fast gleich. Bei Chiskijahu nennt er eine B
   - Ben Sira rühmt ihn: Chiskijahu machte seine Stadt fest, holte Wasser in ihre Mitte und spaltete Felsen mit Erz (Sir 48,17; bei Daʿat Mikra). Das Buch ist um 180 v. geschrieben. Da war der Bau über fünfhundert Jahre alt, und man staunte noch immer.
 
 **21 Chiskijahu legt sich zu seinen Vätern, und sein Sohn Menasche wird König an seiner Stelle.**
-- *Wo wurde er begraben?* Der übliche Satz „und wurde begraben in der Davidsstadt“ fehlt. Eine griechische Fassung (Lukian) ergänzt ihn. Die Chronik sagt, man habe ihn „am Aufstieg zu den Gräbern der Söhne Davids“ bestattet, und ganz Jehuda erwies ihm Ehre (2 Chr 32,33).
+- *Wo wurde er begraben?* Der übliche Satz „und wurde begraben in der Davidsstadt“ fehlt. Eine griechische Fassung (Lukian) ergänzt ihn (καὶ ἐτάφη ἐν πόλει Δαυίδ). Die Chronik sagt, man habe ihn „am Aufstieg zu den Gräbern der Söhne Davids“ bestattet, und ganz Jehuda erwies ihm Ehre (2 Chr 32,33).
   - Kein Zufall: So Olam ha-Tanach. Von Chiskijahu an nennt das Buch die Davidsstadt nie mehr als Königsgrab. Wahrscheinlich war dort kein Platz mehr. Das Buch deutet es hier nur an, indem es schweigt.
   - Der Letzte: Daʿat Mikra folgt der Chronik. Chiskijahu sei wohl der letzte König gewesen, der noch bei den Gräbern der Davidsfamilie lag.
 - *Der Name des Sohnes:* *Menasche* (מְנַשֶּׁה) hängt mit „vergessen“ zusammen. Josef nannte so seinen Ersten: „Gott hat mich all meine Mühe vergessen lassen“, *naschani* (נַשַּׁנִי, Gen 41,51). Vielleicht wollte Chiskijahu nach Belagerung und Krankheit dasselbe sagen (Daʿat Mikra). Eine andere Erklärung steht zu 21,1.

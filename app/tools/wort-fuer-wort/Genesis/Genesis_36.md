@@ -18,8 +18,16 @@ Schlagworte: Namen · Toledot
 
 **Für Fortgeschrittene**
 
-- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Das zweite Wort kann Oholiwama als Enkelin Ziwons meinen. So übersetzen Buber-Rosenzweig: „Enkeltochter“. Der samaritanische Text, die Septuaginta und die Peschitta haben „Tochter Anas, des *Sohnes* Ziwons“. Dazu passt Vers 24, wo Ana ein Sohn Ziwons ist.
-- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. In 34,2, wo der hebräische Text „Chiwiter“ hat, liest die Septuaginta „Choriter“.
+- **„Tochter Anas, Tochter Ziwons“** (bat ana bat ziw'on, בַּת עֲנָה בַּת צִבְעוֹן): Zweimal „Tochter“. Andere Textzeugen haben beim zweiten Mal „Sohn“ (siehe unten).
+- **Übersetzungen:** „Tochter Anas, *Enkelin* Ziwons“: Buber-Rosenzweig („Enkeltochter“), so versteht es auch Wenham. „Tochter Anas, des *Sohnes* Ziwons“: Hamilton, Alter. Beim Wortlaut „Tochter … Tochter“ bleibt Hirsch.
+- **„Der Chiwiter“** (ha-chiwwi, הַחִוִּי): In Vers 20 gehört ein Ziwon zu den Choritern (chori, חרי). Die beiden Wörter unterscheiden sich nur in einem Buchstaben, Waw oder Resch. In 34,2, wo der hebräische Text „Chiwiter“ hat, schwankt die Septuaginta zwischen beiden. Manche ändern deshalb auch hier in „Choriter“. Einen Textzeugen dafür gibt es nicht. Mathews traut dieser einfachen Lösung nicht: Man habe wohl verschiedene Gruppen „Choriter“ genannt.
+
+**Für Profis**
+
+- **War Ana Ziwons Tochter oder Sohn?**
+  - *Lesarten:* „Tochter Ziwons“ (בת) haben der hebräische Text, Targum Onkelos und die Vulgata. „*Sohn* Ziwons“ (υἱοῦ Σεβεγών, בן) haben der Samaritaner, die Septuaginta und die Peschitta. Dasselbe wiederholt sich in Vers 14.
+  - *Wie kam es dazu?* Nur ein Buchstabe ist anders, Taw oder Nun. In Vers 24 ist Ana ein Mann und Ziwons Sohn. Dazu passt „Sohn“ glatt. „Tochter“ steht direkt davor schon einmal.
+  - *Urteil:* Hamilton und Alter lesen „Sohn“, weil Ana ein Mann ist. Wenham behält „Tochter“. Das Wort meine hier die Enkelin, also Oholiwama selbst.
 
 Schlagworte: Textvarianten · Namen
 
@@ -31,7 +39,14 @@ Schlagworte: Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Basmat“** (בָּשְׂמַת): In 28,9 heißt die Tochter Jischmaels *Machalat*. *Basmat* heißt in 26,34 eine andere Frau Esaws, die Tochter Elons. Der samaritanische Text schreibt hier und in den Versen 4, 10, 13 und 17 „Machalat“ und gleicht so an 28,9 an.
+- **„Basmat“** (בָּשְׂמַת): In 28,9 heißt die Tochter Jischmaels *Machalat*. *Basmat* heißt in 26,34 eine andere Frau Esaws, die Tochter Elons. Zum samaritanischen Text siehe unten.
+
+**Für Profis**
+
+- **Basmat oder Machalat?**
+  - *Lesarten:* *Basmat* (Βασεμμάθ, בשמת) haben der hebräische Text, die Septuaginta, die Peschitta und Targum Onkelos. Der Samaritaner schreibt *Machalat* (מחלת), hier und in den Versen 4, 10, 13 und 17.
+  - *Wie kam es dazu?* In 28,9 heißt die Tochter Jischmaels Machalat. Wer beide Stellen kennt, stolpert hier.
+  - *Urteil:* Für Wenham ist die samaritanische Lesart eine Angleichung an 28,9. Er bleibt bei Basmat.
 
 Schlagworte: Textvarianten · Namen
 
@@ -67,7 +82,15 @@ Schlagworte: Ketiv und Kere
 **Für Fortgeschrittene**
 
 - **„Seine Frauen und seine Söhne und seine Töchter“:** Im Hebräischen muss „sein“ an jedem einzelnen Nomen stehen (Gesenius § 135m).
-- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir. Der samaritanische Text und die Septuaginta haben stattdessen „*aus dem* Land Kenaan“. Die Peschitta nennt das Ziel: „in das Land Seir“. Targum Onkelos ergänzt „ein *anderes* Land“, ebenso Mendelssohn, Hirsch und Goldschmidt.
+- **„In ein Land“** (el erez, אֶל־אֶרֶץ): Welches Land, sagt der Satz nicht. Erst Vers 8 nennt das Gebirge Seir.
+- **Übersetzungen:** „In ein *anderes* Land“: Targum Onkelos, Hirsch, Alter. „In das Land *Seir*“: Peschitta, Hamilton. „In ein Land, *weg von* Jaakow“: Buber-Rosenzweig, Wenham.
+
+**Für Profis**
+
+- **Wohin ging Esaw?**
+  - *Lesarten:* „In ein Land“ (אל ארץ) haben der hebräische Text und ein Stück aus der Wüste Juda (Sdeir). „*Aus dem* Land Kenaan“ (ἐκ γῆς Χαναάν, מארץ כנען) haben der Samaritaner und die Septuaginta. „In das Land Seir“ hat die Peschitta.
+  - *Wie kam es dazu?* Im hebräischen Text scheint etwas zu fehlen. Jeder Zeuge füllt die Lücke anders.
+  - *Urteil:* Wenham hält „in das Land Seir“ und „in ein anderes Land“ für Glättungen. „Aus dem Land Kenaan“ könne auch eine sein. Doch diese Lesart sei so alt, dass viel für sie spricht. Hamilton sieht in allen nur Versuche, einen lückenhaften Text zu füllen.
 
 Schlagworte: Textvarianten
 
@@ -171,6 +194,7 @@ Schlagworte: Wajjiqtol
 **Für Fortgeschrittene**
 
 - **„Der Erstgeborene Esaws“** (bechor esaw, בְּכוֹר עֵשָׂו): Bezieht sich auf Elifas, nicht auf „Söhne“. Der Beisatz schließt an das letzte Wort der Kette an.
+- **Übersetzungen:** *Alluf* ist ein *Mensch*: „Fürst“ (Hirsch), „Häuptling“ (Buber-Rosenzweig, Wenham, Alter). Wenham beruft sich auf die alten Übersetzungen und auf ein ähnliches Wort für „Anführer“ aus Ugarit. *Alluf* ist eine *Gruppe*, die „Sippe“: Hamilton, die NRSV, die NAB. Hamilton vergleicht Secharja 9,7.
 
 Schlagworte: Titel
 
@@ -182,7 +206,16 @@ Schlagworte: Titel
 
 **Für Fortgeschrittene**
 
-- **„Korach“** (קֹרַח): In Vers 11 fehlt er unter den Söhnen des Elifas. In Vers 14 und 18 ist Korach ein Sohn Oholiwamas. Das können zwei Männer gleichen Namens sein. Der Text klärt es nicht.
+- **„Korach“** (קֹרַח): In Vers 11 fehlt er unter den Söhnen des Elifas. In Vers 14 und 18 ist Korach ein Sohn Oholiwamas. Das können zwei Männer gleichen Namens sein (siehe unten).
+
+**Für Profis**
+
+- **Gehört Korach in diese Liste?**
+  - *Lesarten:* „Stammhaupt Korach“ (ἡγεμὼν Κορέ, אלוף קרח) steht im hebräischen Text, in der Septuaginta, in der Peschitta und bei Onkelos. Auch in einem Stück aus der Wüste Juda (Sdeir) ist der Name erhalten. Beim Samaritaner fehlt er.
+  - *Wie kam es dazu?* Entweder rutschte der Name aus Vers 18 hierher. Oder der Samaritaner ließ ihn weg, vielleicht weil Korach in Vers 11 nicht unter den Söhnen des Elifas steht.
+  - *Urteil:* Wenham rechnet mit einem Schreibfehler oder mit einer Randbemerkung: Korach aus Vers 18 zähle eigentlich zu Elifas. Hamilton hält beide Stellen für richtig. Ein Teil der Sippe Korach habe sich später Elifas angeschlossen.
+
+Schlagworte: Textvarianten
 
 ## Genesis 36,17
 
@@ -220,6 +253,7 @@ Schlagworte: Titel
 **Für Fortgeschrittene**
 
 - **„Seir“ als Person:** In Vers 8 war es ein Gebirge, hier ist es der Stammvater. Den Namen *Chori* leitet man oft von *chor*, „Höhle“, ab. HALOT bringt ihn dagegen mit den Hurritern zusammen, einem Volk des alten Vorderen Orients.
+- **Übersetzungen:** „Die *Bewohner* des Landes“: Hirsch, Buber-Rosenzweig („Insassen“), Wenham, Alter. „Die *Herrscher* des Landes“: Hamilton. Er folgt N. Gottwald. Das Wort heißt eigentlich „die Sitzenden“.
 
 Schlagworte: Namen
 
@@ -254,9 +288,16 @@ Schlagworte: Namen · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Maultiere heißen sonst aber *peradim*. Luzzatto antwortet: *Jemim* seien die selteneren Maulesel aus Eselin und Pferdehengst. Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Der samaritanische Text hat „die Emim“, das Volk aus Deuteronomium 2,10. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
-- **Übersetzungen:** „Maultiere“: Goldschmidt. „Sprudel“, also Quellen: Buber-Rosenzweig. Die Peschitta las „Wasser“ (המים). Das sind dieselben Buchstaben in anderer Folge. „Riesen“: Targum Onkelos, nah am samaritanischen Text. Unübersetzt bleibt das Wort bei Mendelssohn, Zunz-Bibel, Philippson und Hirsch.
+- **„Die Jemim“** (הַיֵּמִם): Das Wort steht nur hier im Tanach. Seine Bedeutung ist unsicher. Die jüdische Überlieferung versteht „Maultiere“ (Raschi zur Stelle). Maultiere heißen sonst aber *peradim*. Luzzatto antwortet: *Jemim* seien die selteneren Maulesel aus Eselin und Pferdehengst. Eine andere alte Erklärung ist „warme Quellen“. Neuere Forscher denken auch an Schlangen, wie HALOT berichtet. Zu den alten Textzeugen siehe unten. **Davon hängt ab, ob Ana eine Tierzucht erfand, Wasser fand oder auf ein Volk stieß.**
+- **Übersetzungen:** „*Maultiere*“: die NEB. „*Quellen*“: Buber-Rosenzweig („Sprudel“), Wenham, die NIV („heiße Quellen“). „*Wasser*“: Alter, die NAB. „*Seen*“: Hamilton. „*Riesen*“: Targum Onkelos. Unübersetzt bleibt das Wort bei Hirsch.
 - **„Und Ajja und Ana“** (we-ajja wa-ana, וְאַיָּה וַעֲנָה): Schon vor dem ersten Namen steht „und“. Das kann „sowohl … als auch“ heißen. So Hirsch und Buber-Rosenzweig. Raschi zur Stelle hält das „und“ für überzählig und nennt ähnliche Stellen. Im samaritanischen Text fehlt dieses erste „und“.
+
+**Für Profis**
+
+- **Maultiere, Wasser oder Riesen?**
+  - *Lesarten:* „Die *Jemim*“ (הימם) hat der hebräische Text. Der Samaritaner hat „die *Emim*“ (האימים), das Volk aus Deuteronomium 2,10. Dazu passen die „Riesen“ bei Onkelos. Die Peschitta übersetzt „Wasser“ (המים). Die Septuaginta kannte das Wort nicht und schrieb es nur ab: *Jamin* (Ἰαμίν).
+  - *Wie kam es dazu?* „Die Jemim“ und „das Wasser“ haben dieselben Buchstaben. Nur Jod und Mem haben den Platz getauscht.
+  - *Urteil:* Alter folgt E. A. Speiser und liest „Wasser“. Eine Quelle in der Wüste zu finden, war der Erinnerung wert. Wenham hält die Vertauschung für möglich. Hamilton nennt die beste Übersetzung weiterhin unsicher.
 
 Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 
@@ -270,7 +311,14 @@ Schlagworte: Übersetzungsfrage · Einmalige Wörter · Textvarianten
 
 **Für Fortgeschrittene**
 
-- **„Dischan“** (דִישָׁן): Nach Vers 25 erwartet man *Dischon*. So lesen der samaritanische Text, die Septuaginta, die Peschitta und 1 Chronik 1,41. Die Söhne Dischans folgen erst in Vers 28. Auch Philippson, Goldschmidt und Buber-Rosenzweig schreiben hier „Dischon“.
+- **„Dischan“** (דִישָׁן): Nach Vers 25 erwartet man *Dischon*, denn die Söhne Dischans folgen erst in Vers 28 (siehe unten).
+
+**Für Profis**
+
+- **Dischan oder Dischon?**
+  - *Lesarten:* *Dischan* (דישן) haben der hebräische Text und Targum Onkelos. *Dischon* (Δησών, דישון) haben der Samaritaner, die Septuaginta, die Peschitta und 1 Chronik 1,41.
+  - *Wie kam es dazu?* Beide Namen klingen fast gleich, und zwei Verse später steht wirklich *Dischan*. Auch der erste Sohn schwankt: *Chemdan* heißt in 1 Chronik 1,41 und in der Peschitta *Chamran*. Dalet und Resch sehen einander ähnlich.
+  - *Urteil:* Hamilton nennt „Dischan“ hier einen Fehler. Auch Wenham und Alter übersetzen „Dischon“, ebenso Buber-Rosenzweig. Hirsch bleibt bei „Dischan“.
 
 Schlagworte: Textvarianten
 
@@ -312,7 +360,7 @@ Schlagworte: Namen
 
 - **„Bevor ein König herrschte“** (lifne meloch melech, לִפְנֵי מְלָךְ־מֶלֶךְ): Nach *lifne* steht ein Infinitiv, „vor dem Herrschen eines Königs“.
 - **„Für die Söhne Jisraels“** (li-wne jisrael, לִבְנֵי יִשְׂרָאֵל): Meist versteht man: bevor Jisrael einen eigenen König hatte. Man kann auch hören: bevor ein König *aus* Jisrael herrschte. Dann kann die Herrschaft über Edom gemeint sein. Raschbam und Ibn Esra denken an Mosche als den König und vergleichen Deuteronomium 33,5. **Davon hängt ab, welche Zeit der Vers als Grenze nennt.**
-- **Übersetzungen:** Ein König *über* Jisrael: Zunz-Bibel, Philippson, Hirsch. Ein König *unter* den Kindern Jisraels: Goldschmidt. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“).
+- **Übersetzungen:** Ein König *über* Jisrael: Hirsch, Alter. Alter begründet es mit dem *le-*; für „aus“ stünde *min*. Ein König, der *aus* Jisrael kommt: Buber-Rosenzweig („von den Söhnen Jissraels“), ähnlich Hamilton in einer Anmerkung: „ein König *der* Israeliten herrschte (über Edom)“. Ein König *in* Jisrael (ἐν Ἰσραήλ): Septuaginta.
 
 Schlagworte: Übersetzungsfrage · Infinitiv
 
@@ -326,7 +374,14 @@ Schlagworte: Übersetzungsfrage · Infinitiv
 
 - **„Bela, Sohn Beors“** (bela ben beor, בֶּלַע בֶּן־בְּעוֹר): Der Name klingt an „Bileam, Sohn Beors“ in Numeri 22,5 an. Dass es derselbe Mann ist, sagt der Text nicht.
 
-Schlagworte: Namen
+**Für Profis**
+
+- **Bela oder Balak?**
+  - *Lesarten:* *Bela* (בלע) haben der hebräische Text, der Samaritaner, die Peschitta und Targum Onkelos. Die Septuaginta sagt *Balak* (Βαλάκ).
+  - *Wie kam es dazu?* Der Vater heißt Beor, genau wie der Vater Bileams in Numeri 22,5. Dort steht neben Bileam der König Balak.
+  - *Urteil:* Hamilton hält „Balak“ für einen Irrtum. Die Septuaginta gibt den Buchstaben Ajin in der Genesis nie mit *k* wieder. Der Name kam also nicht aus dem hebräischen Text, sondern aus der Bileam-Geschichte. Ähnlich urteilt Mathews.
+
+Schlagworte: Namen · Textvarianten
 
 ## Genesis 36,33
 
@@ -391,9 +446,21 @@ Schlagworte: Namen
 
 **Für Fortgeschrittene**
 
-- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35. So lesen hier auch der samaritanische Text und die Peschitta. Resch und Dalet sind leicht zu verwechseln. Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
+- **„Hadar“** (הֲדַר): In 1 Chronik 1,50 steht *Hadad*, wie der König in Vers 35 (siehe unten). Die Masora schützt das Resch: „einmalig als Personenname“ (Vatikan, hebr. Hs. 14).
 - **Kein „und er starb“:** Beim letzten König fehlt die Todesnotiz. In der Chronik steht sie (1,51).
 - **„Me-Sahaw“** (מֵי זָהָב): Wörtlich „Goldwasser“. Ob ein Mann oder eine Frau gemeint ist, bleibt offen. Manche halten es für einen Ortsnamen. HALOT vergleicht *Di-Sahaw* in Deuteronomium 1,1.
+- **Übersetzungen:** „*Hadar*“: Hirsch, Buber-Rosenzweig. „*Hadad*“: Wenham, Hamilton, Alter.
+
+**Für Profis**
+
+- **Hadar oder Hadad?**
+  - *Lesarten:* *Hadar* (הדר) haben der hebräische Text und Targum Onkelos. *Hadad* (הדד) haben der Samaritaner, die Peschitta und 1 Chronik 1,50. Die Septuaginta schreibt *Arad* (Ἀράδ).
+  - *Wie kam es dazu?* Resch und Dalet sehen einander sehr ähnlich.
+  - *Urteil:* Hamilton, Wenham und Alter lesen *Hadad*. Der Name ist gut bezeugt. Luzzatto entscheidet umgekehrt: Hadar sei echt, und man habe den bekannteren Namen eingesetzt.
+- **Matred, „Tochter“ oder „Sohn“ Me-Sahaws?**
+  - *Lesarten:* „Tochter“ (בת) haben der hebräische Text, der Samaritaner und Targum Onkelos. „Sohn“ (υἱοῦ, בן) haben die Septuaginta und die Peschitta.
+  - *Wie kam es dazu?* Mathews vermutet: Zwei Frauen hintereinander in einem Stammbaum waren ungewöhnlich. Darum machte der Übersetzer aus der zweiten einen Mann.
+  - *Urteil:* Umstritten. Hamilton liest „Sohn“, wie in Vers 2. Wenham, Alter und Mathews bleiben bei der „Tochter“.
 
 Schlagworte: Textvarianten · Namen
 
@@ -405,7 +472,8 @@ Schlagworte: Textvarianten · Namen
 
 **Für Fortgeschrittene**
 
-- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“. So übersetzen Buber-Rosenzweig, und so erklärt es Raschi zur Stelle: Sie heißen nach ihren Landschaften. Die anderen Übersetzer lassen Timna den Namen des Mannes sein.
+- **„Stammhaupt Timna“** (alluf timna, אַלּוּף תִּמְנָע): In Vers 12 war Timna eine Frau. „Nach ihren Orten“ spricht dafür, dass die Namen hier Gebiete oder Stämme meinen. *Alluf Timna* hieße dann „das Stammhaupt *von* Timna“. So erklärt es Raschi zur Stelle: Sie heißen nach ihren Landschaften.
+- **Übersetzungen:** „Das Stammhaupt *von* Timna“: Buber-Rosenzweig, Alter. „Die *Sippe* Timna“: Hamilton. Timna ist der Name des Mannes: Wenham, wohl auch Hirsch.
 
 Schlagworte: Übersetzungsfrage
 
