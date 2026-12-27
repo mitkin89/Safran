@@ -80,7 +80,12 @@ Die Schlacht ist verloren. Die Überlebenden wollen nur noch nach Hause, auf die
   - Als genaue Zahl kaum: So Alter und Sasson. Hätte man jede Minute einen Mann geprüft und getötet, dann hätte es Tag und Nacht einen vollen Monat gedauert. Die Zahl soll erschüttern (Sasson).
   - Nicht alle an den Furten: Daʿat Mikra rechnet auch die Toten der Schlacht und der Flucht dazu. Vielleicht gab es außerdem Strafzüge in Efrajims eigenem Land. So versteht es *ba-et ha-hi* (בָּעֵת הַהִיא), „in jener Zeit“.
   - Zum Vergleich: Bei den Zählungen in der Wüste hatte ganz Efrajim 40 500 und dann 32 500 wehrfähige Männer (Num 1,33; 26,37). So oder so sagt der Vers: Den Stamm traf ein furchtbarer Schlag.
-- *Ist das wirklich geschehen?* Olam ha-Tanach meint, das lasse sich nicht entscheiden. Die Geschichte könnte auch ein Gleichnis für eine Zeit sein, in der jeder tat, was er wollte. Sasson hält es für denkbar, dass die Probe eine gern erzählte Anekdote war. Der Text selbst stellt sie als Bericht dar und verliert kein Wort des Triumphs. Auch dass Gott hier geholfen habe, sagt er nicht.
+- *Ist das wirklich geschehen?* Der Text erzählt es als Bericht. Zweifel gibt es trotzdem.
+  - Vielleicht ist es ein Gleichnis: Olam ha-Tanach meint, man könne nicht mehr feststellen, ob ein geschichtlicher Kern dahintersteht. Die Geschichte könne auch nur ein Bild für eine Zeit ohne König sein, in der jeder tat, was er wollte.
+  - Vielleicht ist die Probe eine Anekdote: Das erwägt Sasson, denn so etwas erzählte man sich gern.
+  - Was dagegen spricht: Der Bericht nennt Orte, einen Stamm und einen Anlass. Den Unterschied in der Aussprache nimmt auch Olam ha-Tanach als wirklich an. Und Josephus erzählt den Bruderkrieg als Geschichte, mit derselben Zahl der Toten (Altertümer 5,7,11).
+  - Wie der Text urteilt: Er verliert kein Wort des Triumphs. Dass Gott hier geholfen habe, sagt er auch nicht.
+- *Wer lässt die Probe weg?* Josephus und Pseudo-Philo, zwei jüdische Nacherzähler der Antike, erwähnen das Wort Schibbolet nicht (Sasson). Einen Grund nennen sie nicht.
 
 **7 Jiftach richtet Israel sechs Jahre. Dann stirbt Jiftach der Gileaditer und wird in den Städten Gileads begraben.**
 Vom Rest seines Lebens erfährt man nichts. Keiner der Richter, deren Jahre das Buch nennt, hatte eine kürzere Zeit.
@@ -88,6 +93,7 @@ Vom Rest seines Lebens erfährt man nichts. Keiner der Richter, deren Jahre das 
 - *Wie kann man in mehreren Städten begraben sein?* Es steht wirklich die Mehrzahl da, *be-are Gilad* (בְּעָרֵי גִלְעָד).
   - In einer der Städte: So Daʿat Mikra und Olam ha-Tanach. In welcher, wusste man nicht mehr, als das Buch geschrieben wurde.
   - In seiner Stadt in Gilead: So steht es in der Septuaginta, und Alter folgt ihr. Man dachte dabei an Mizpa (Sasson).
+  - In Sebe: So nennt Josephus die Stadt (Altertümer 5,7,12). Einige griechische Handschriften haben einen ähnlichen Namen, *Sef* (Sasson).
   - Mit Absicht verteilt: So Ralbag. Jiftach hatte weder Sohn noch Tochter, die seinen Namen weitertragen konnten. Darum habe er verfügt, seine Gebeine auf alle Städte Gileads zu verteilen. So blieb an jedem Ort, den er gerettet hatte, eine Erinnerung.
   - Als Strafe: So ein Midrasch (Bereschit Rabba 60,3). Jiftach verlor durch eine Krankheit ein Glied nach dem anderen, und jedes wurde dort begraben, wo es abfiel. Er büßte so für den Tod seiner Tochter. Auch der Priester Pinchas wird dort bestraft, denn er hätte das Gelübde auflösen können. Keiner der beiden wollte zum anderen gehen.
 - *Was will der Midrasch mit diesem schlimmen Bild sagen?* Hattin fragt, ob der zerfallende Körper für das Volk steht. Jiftach hatte die Stämme gegeneinander gehetzt, statt sie zusammenzuhalten. Oder die Rabbinen dachten an die Tochter, die ja ein Teil von ihm war.
@@ -102,7 +108,7 @@ Es folgen drei Richter, von denen keine Taten berichtet werden. Schon vor Jiftac
 - *Was fällt an den drei Notizen auf?* Kein Feind, kein Abfall von Gott, kein Hilferuf. Zusammen sind es fünfundzwanzig Jahre. Für Sasson zeigt das nicht unbedingt gute Zeiten, sondern dass Gott weiter schweigt.
 - *Wann lebten sie?* Kitchen schlägt vorsichtig vor: Jiftach um 1073–1067 v., Ibzan bis 1060, Elon bis 1050, Awdon bis 1042. Danach wird Schaul König. Awdon wäre dann noch ein Zeitgenosse Schmuels gewesen. Es sind die spätesten Daten, die Kitchen für möglich hält. Er rechnet damit, dass andere Richter gleichzeitig in anderen Gegenden wirkten.
 - *Welches Betlehem ist gemeint?* *Bet Lachem* (בֵּית לָחֶם) gab es zweimal.
-  - In Sewulun, in Galiläa (Jos 19,15): So Daʿat Mikra und Olam ha-Tanach. Auch der nächste Richter kommt aus Sewulun. Im Jerusalemer Talmud heißt der Ort „das tyrische Betlehem“, weil die Gegend einmal zu Tyrus gehört hatte. In der Eisenzeit lag die Stadt vielleicht an einer Ruinenstätte ganz in der Nähe (Olam ha-Tanach).
+  - In Sewulun, in Galiläa (Jos 19,15): So Daʿat Mikra und Olam ha-Tanach. Auch der nächste Richter kommt aus Sewulun. Im Jerusalemer Talmud heißt der Ort „das tyrische Betlehem“, weil die Gegend einmal zu Tyrus gehört hatte. In dem Dorf, das den Namen bewahrt, fand man nur Reste aus römischer und byzantinischer Zeit. Die Stadt der Richterzeit lag vielleicht im nahen Chirbet Muscherife (Olam ha-Tanach).
   - In Jehuda, südlich von Jerusalem: So Josephus (bei Sasson), der Talmud und Kitchen. Hattin hält beides für möglich. Stimmt es, dann kommen nur Otniel und Ibzan aus Jehuda. Der Stamm steht am hoffnungsvollen Anfang der Reihe und noch einmal kurz vor ihrem Ende. Daran könne man messen, wie tief es inzwischen hinabgegangen ist.
 - *Ist Ibzan der Boas aus dem Buch Rut?* So überliefert es der Talmud im Namen von Rav (Bava Batra 91a). Boas wohnte in Betlehem in Jehuda, zur Zeit der Richter (Rut 1,1).
   - Dafür: Ralbag hält es für richtig. Boas tritt wie ein Richter auf, und aus Betlehem kommt in unserem Buch nur Ibzan.
@@ -118,12 +124,12 @@ Neunzig junge Leute kommen in diesem einen Vers vor.
 - *Ein Spiel mit Zahlen und Klängen:* Dreimal steht hier „dreißig“, *scheloschim* (שְׁלֹשִׁים). „Er schickte“, *schillach* (שִׁלַּח), klingt daran an. „Hinaus“ und „von draußen“ entsprechen einander. Mit solchen Mitteln würzt der Text auch eine trockene Notiz (vgl. Daʿat Mikra). Olam ha-Tanach hält die Zahlen für formelhaft.
 - *Was erzählte man sich später?*
   - Der Talmud, für den Ibzan Boas ist, berichtet von hundertzwanzig Festmählern, je zwei für jedes Kind. Den kinderlosen Manoach lud er nie ein, denn der könne sich ja nicht revanchieren. Und alle sechzig Kinder starben noch zu seinen Lebzeiten (Bava Batra 91a). Dieser Manoach wird im nächsten Kapitel der Vater Schimschons.
-  - Josephus findet sieben Jahre lang nichts, was sich aufzuschreiben lohne (Altertümer, Buch 5, § 271, bei Sasson).
+  - Josephus findet sieben Jahre lang nichts, was sich aufzuschreiben lohne. Bei ihm sind aber alle sechzig Kinder noch am Leben und verheiratet, als der Vater stirbt (Altertümer 5,7,13).
 
 **11–12 Nach ihm richtet Israel Elon aus Sewulun, zehn Jahre lang. Dann stirbt Elon aus Sewulun und wird in Ajalon im Land Sewulun begraben.**
 Kürzer geht es kaum: Name, Stamm, Jahre, Grab.
 - *Woher kommt der Name?* *Elon* (אֵילוֹן) hieß auch ein Sohn Sewuluns (Gen 46,14), und nach ihm eine Sippe des Stammes (Num 26,26). Der Richter trägt also den Namen eines Vorfahren, wie es damals üblich war (Daʿat Mikra). Der Name kann „Eiche“ bedeuten, vielleicht hängt er auch mit „Widder“ zusammen (Sasson).
-- *Ist das Ajalon, über dem der Mond stehen blieb?* Nein. Jenes lag im Gebiet von Dan (Jos 10,12; 19,42). Das Ajalon in Sewulun kommt nur hier vor (Daʿat Mikra, Olam ha-Tanach). Gefunden ist es nicht. Olam ha-Tanach nennt zwei Vorschläge in Galiläa. Der eine Ruinenhügel hat einen ähnlich klingenden arabischen Namen, der andere heißt nach der Terebinthe, *butma*. Das könnte eine Übersetzung sein, denn auch *Elon* (אֵלוֹן) klingt nach einem Baumnamen.
+- *Ist das Ajalon, über dem der Mond stehen blieb?* Nein. Jenes lag im Gebiet von Dan (Jos 10,12; 19,42). Das Ajalon in Sewulun kommt nur hier vor (Daʿat Mikra, Olam ha-Tanach). Gefunden ist es nicht. Olam ha-Tanach nennt zwei Vorschläge in Galiläa: Chirbet el-Lun, das ähnlich klingt, und Tell Butma im Tal Bet Netofa. Dieser Hügel heißt nach der Terebinthe, *butma*. Das könnte eine Übersetzung sein, denn auch *Elon* (אֵלוֹן) klingt nach einem Baumnamen.
 - *Der Richter und sein Grab:* *Elon* (אֵלוֹן) und *Ajalon* (אַיָּלוֹן) schreibt man fast gleich. Wahrscheinlich ist das ein Wortspiel, oder Ort und Name hängen zusammen (Sasson, Olam ha-Tanach). In einer griechischen Handschrift lauten beide genau gleich (Sasson).
 - *Konnte man es dabei belassen?* Einem alten jüdischen Nacherzähler, den man heute Pseudo-Philo nennt, war das zu wenig. Bei ihm nimmt Elon den Philistern zwölf Städte ab (bei Sasson). In der Bibel steht davon nichts.
 
@@ -133,6 +139,7 @@ Nun kommt der Richter aus Efrajim, dem Stamm, den Jiftach so hart geschlagen hat
 - *Geht die Rechnung auf?* Vierzig und dreißig sind siebzig, für jeden ein Tier (vgl. Daʿat Mikra). Siebzig Söhne hatte auch Gidon (8,30). Sasson wundert sich, dass es weniger Enkel als Söhne sind.
 - *Was bedeutet der Name?* *Awdon* (עַבְדּוֹן) kommt von *ewed*, „Diener“ oder „Verehrer“. Der Name war beliebt, in der Bibel tragen ihn mehrere Männer. Ibzan, Elon, Awdon und auch der nächste Richter, Schimschon, haben eine ähnliche Endung (Sasson).
 - *Hillel:* Der große Lehrer Hillel lebte rund tausend Jahre später. Hier trägt den Namen *Hillel* (הִלֵּל) nur der Vater des Richters. In den kurzen Notizen von Kap. 10 und 12 wird sonst nur bei Tola der Vater genannt (10,1; Sasson).
+- *Was weiß Josephus über Awdon?* Kriegstaten kann er nicht melden, denn es war Friede im Land. Dafür erzählt er, wie Awdon mit seinen Söhnen und Enkeln das Reiten übte (Altertümer 5,7,15).
 
 **15 Awdon, der Sohn Hillels, aus Piraton stirbt und wird in Piraton im Land Efrajim begraben, auf dem Berg des Amalekiters.**
 Mit diesem Grab enden die kurzen Notizen. Als Nächstes kommt Schimschon, und mit ihm rücken die Philister in den Mittelpunkt.

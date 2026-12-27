@@ -1,6 +1,6 @@
 # Jehoschua 18 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Volk zieht um. Bisher war Gilgal am Jordan der Mittelpunkt, jetzt steht das Zelt der Begegnung in Schilo, mitten im Bergland (V. 1). Fünf Stämme haben ihr Land, sieben noch nicht. Jehoschua fragt sie, wie lange sie noch warten wollen, und lässt das übrige Land beschreiben und in sieben Teile gliedern (V. 2–9). Dann wirft er in Schilo das Los (V. 10). Den ersten Anteil bekommt Binjamin, einen schmalen Streifen zwischen Jehuda und Josef. Das Kapitel zieht seine Grenzen (V. 11–20) und zählt seine Städte auf (V. 21–28).
 
@@ -19,6 +19,10 @@ Der Satz klingt beiläufig, verändert aber viel. Bis zu den Tagen Schmuels blei
   - Ja: So Rabbi Josef Kara (11./12. Jh.). Das Land ist erobert, also ist jetzt der Ort da, den Gott „erwählt“ (Dtn 12,10–11). Ähnlich Hoffmann: Wäre Israel treu geblieben, stünde das Heiligtum noch dort. Erst nach der Zerstörung trat Jerusalem an seine Stelle.
   - Nein, eine Station: So die Mischna. Schilo ist die „Ruhe“, Jerusalem das „Erbe“ aus Dtn 12,9 (Hattin; zum Streit darüber siehe dort).
   - Ein Notbehelf: So Shulman selbst. Eigentlich gehörte das Heiligtum nach Binjamin (siehe V. 12–20), aber dieses Gebiet war noch nicht verteilt.
+- *Wann durfte man auch an anderen Orten opfern?* Die Mischna zählt auf, wie das wechselte: In der Wüste war es verboten, in Gilgal erlaubt, in Schilo verboten, in Nob und Gibeon wieder erlaubt, seit Jerusalem für immer verboten (Sevachim 14,4–8). Hattin nennt die einfache Regel dahinter. Sie steht ähnlich schon im Jerusalemer Talmud (Megilla 1,12).
+  - Stehen Lade und Zelt zusammen, ist nur der eine Altar erlaubt. So war es in der Wüste, in Schilo und später im Tempel.
+  - Sind beide auf Dauer getrennt, sind auch andere Altäre erlaubt. Von Gilgal aus zog die Lade mit in den Krieg, das Zelt blieb zurück. Nach Schilo fiel sie den Philistern in die Hände (1 Sam 4,11), und das Zelt stand ohne sie in Nob und Gibeon.
+  - Was das bedeutet: Hattin sieht darin ein Abbild des Volkes. Solange Israel keinen festen Halt hat, sind auch Lade und Zelt getrennt. Kommt es zur Ruhe, finden sie zusammen.
 - *Ist das Land nun erobert oder nicht?* Hier heißt es *nichbescha* (נִכְבְּשָׁה), „es war unterworfen“. Gleich darauf fehlt sieben Stämmen ihr Land.
   - Der Krieg ist vorbei, nicht das Besiedeln: So Daʿat Mikra, das an 11,23 erinnert: Das Land hatte Ruhe vom Krieg. Mit dem Gaon von Wilna versteht es den größten Teil des Landes.
   - Nun wird es leichter: So Raschi. Seit das Zelt feststand, ließ sich das Land leichter erobern (bei Daʿat Mikra und Shulman).
@@ -31,6 +35,7 @@ Der Satz klingt beiläufig, verändert aber viel. Bis zu den Tagen Schmuels blei
   - Der Ort blühte im 12. und 11. Jh. v. Im Nordwesten standen Vorratshäuser. Um 1050 v. wurde der Ort gewaltsam zerstört. Das passt zu den Kriegen mit den Philistern in den Tagen Elis und zu den späteren Anspielungen in Jer 7,12–14 und Ps 78,60. In 1 Sam 4 wird der Untergang der Stadt selbst nicht erzählt.
   - Vom Heiligtum fand sich keine Spur. Der höchste Teil des Hügels ist durch spätere Bauten bis auf den Fels abgetragen. Manche suchen den Platz auf der ebenen Fläche nördlich der Siedlung. Andere Forscher, darunter der Ausgräber I. Finkelstein, lehnen das ab. Kitchen hält es für offen.
 - *Was wurde aus Schilo?* Weniger, als man hoffen konnte. Shulman sucht in den Büchern Jehoschua und Richter nach Menschen, die dorthin pilgern, und findet fast nur Versammlungen rund um einen Bruderkrieg (22,12; Ri 21,12). Als Channa kommt, um zu beten, dienen dort Elis verdorbene Söhne (1 Sam 2,12). Ein Fest des Ewigen in Schilo erwähnt immerhin Ri 21,19.
+- *Wo wird diese Geschichte in wenigen Versen erzählt?* In Ps 78, auf den Leibtag hinweist. „Er vertrieb Völker vor ihnen“ (וַיְגָרֶשׁ מִפְּנֵיהֶם גּוֹיִם, Ps 78,55) fasst die Kriege zusammen, also Kap. 1–12. Gleich danach teilt Gott ihnen das Land mit der Messschnur als Erbe zu. Das ist die Verteilung in Kap. 13–21. Dann folgen der Abfall, das Ende von Schilo (Ps 78,60) und zuletzt die Wahl Davids (Ps 78,70). Der Psalm sagt auch, wozu man das den Kindern erzählt: damit sie auf Gott vertrauen und nicht so widerspenstig werden wie ihre Vorfahren (Ps 78,7–8).
 
 **2 Sieben Stämme sind übrig, die ihr Erbteil noch nicht erhalten haben.**
 Fünf sind versorgt: Reuwen, Gad, Jehuda, Efrajim und Menasche, das auf beiden Seiten des Jordan wohnt. Levi bekommt kein Stammesgebiet (V. 7). Es fehlen Binjamin, Schimon, Sewulun, Jissachar, Ascher, Naftali und Dan (Alter, Shulman).
@@ -74,6 +79,10 @@ Jehoschua tadelt nicht nur, er gibt den Trägen etwas zu tun. Wer durch ein Land
 Er tut es nicht allein. Nach 19,51 sind der Priester Elasar und die Stammeshäupter dabei. Genannt wird hier nur er, weil er die anderen aufgerüttelt hat (Daʿat Mikra).
 - *Wie ging das vor sich?* Der Talmud malt es aus (Bava Batra 122a, bei Shulman). Elasar trägt die Urim und Tummim, Jehoschua und ganz Israel stehen vor ihm. Zwei Gefäße sind aufgestellt, eines mit den Namen der Stämme, eines mit den Gebieten. Durch den heiligen Geist sagt er an, welcher Stamm welches Gebiet bekommt, etwa Sewulun das Gebiet von Akko. Dann zieht er aus beiden Gefäßen, und genau das kommt heraus. Das Los bestätigt also, was Gott schon gesagt hat.
 - *Der zweite Satz* steht nicht in der Septuaginta (Dozeman).
+- *Welche Wörter tragen Kap. 18–19?* Daʿat Mikra zählt mit. Zwei Wörter kehren besonders oft wieder.
+  - „Los“, *goral* (גּוֹרָל), steht zwölfmal. Dreimal kündigt Jehoschua es an oder wirft es (V. 6.8.10). Dann eröffnet es den Abschnitt jedes der sieben Stämme, bei Binjamin gleich zweimal (V. 11). Zuletzt steht es im Schlusssatz (19,51).
+  - „Erbteil“, *nachala* (נַחֲלָה), kommt rund zwanzigmal vor. Meist steht es am Anfang oder am Ende eines Abschnitts.
+  - Was die Zahlen zeigen: Das eine Wort sagt, wer entscheidet, das andere, was der Stamm bekommt. Aus einem Los vor dem Ewigen wird Boden, den man an die Kinder weitergibt.
 
 **11 Das erste Los fällt auf Binjamin. Sein Gebiet liegt zwischen Jehuda und Josef.**
 - *Warum ist Binjamin zuerst an der Reihe?* In der Wüste zog er mit Efrajim und Menasche unter einem Banner (Num 2,18–24). Darum folgt er hier gleich auf sie. Daʿat Mikra nennt noch einen zweiten Grund: In seinem Land sollte einmal das Heiligtum stehen.

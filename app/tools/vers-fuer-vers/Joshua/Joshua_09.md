@@ -127,6 +127,10 @@ Mit einem kurzen Satz nennt der Erzähler den Fehler. Bisher konnte man noch gla
   - Sie prüfen die Geschichte: Das erwägt Dozeman mit T. C. Butler. Vielleicht wollten sie nur sehen, ob das Brot wirklich so alt war.
   - Sie glauben ihnen: So Raschi mit dem Targum (bei Daʿat Mikra). Aus dem, was sie sahen, schlossen sie, dass es stimmte.
 - *Wie hätte man Gott fragen können?* Durch den Priester Elasar mit den Urim und Tummim. Genau diesen Weg hatte Mosche für Jehoschua festgelegt (Num 27,21; Daʿat Mikra). Ralbag fügt hinzu, dass Jehoschua selbst Prophet war. Beide Wege standen offen.
+- *Hat Jehoschua den Priester Elasar je befragt?* Erzählt wird es nirgends. In allen Kriegskapiteln fehlt Elasars Name. Erst bei der Verteilung des Landes tritt er auf (14,1). Daʿat Mikra (Einleitung) sammelt Antworten:
+  - Es war eine Strafe für Elasar: So die Weisen. Nach dem Krieg gegen Midian hatte er dem Heer ein Gesetz erklärt, obwohl sein Lehrer Mosche dabei war (Num 31,21). Darum kam die Ehre, die ihm zugedacht war, nie zustande (Eruvin 63a).
+  - Es war nicht nötig: So Malbim (bei Daʿat Mikra). Mosche hatte Jehoschua beide Hände aufgelegt (Num 27,23) und ihm damit so viel Geist gegeben, dass Gott selbst zu ihm sprach.
+  - Bei der Verteilung ist Elasar wieder da: Dafür hatte ihn die Tora ausdrücklich bestimmt (Num 34,17; Daʿat Mikra).
 - *Was war der eigentliche Fehler?* Sie verließen sich auf ihre Augen und ihr eigenes Urteil. Olam ha-Tanach nennt es ihre große Sünde und erinnert an die Klage in Jes 30,2 über Leute, die nach Ägypten ziehen, ohne Gott zu fragen.
 - *Und wer hat ihn begangen?* „Die Männer“ sind nach Daʿat Mikra die Fürsten; so übersetzt auch die Septuaginta. Shulman legt Wert darauf, dass Jehoschua hier nicht genannt ist. Er meint, Jehoschua hätte Gott gefragt, den Fürsten sei es gar nicht eingefallen. Olam ha-Tanach nimmt Jehoschua nicht aus: Er hat die Behauptungen nicht geprüft und ist hereingefallen. Seit der Sache mit Rachaw sei es das zweite Mal. Damals blieb eine Familie am Leben, diesmal sind es vier Städte.
 - *War das im Alten Orient auch anderswo Pflicht?* In einem Fall ist es belegt. In einem Brief aus Mari in Syrien (Nr. 199) verlangt eine Göttin, mit dem unzuverlässigen Stamm der Mare-Jamina keinen Vertrag zu schließen, ohne sie vorher zu befragen. Kitchen stellt ihn neben unseren Vers. Die Texte aus Mari sind Jahrhunderte älter als Jehoschua.
@@ -144,7 +148,7 @@ Drei Handlungen stehen nebeneinander: Frieden, Bund und Eid. Keine davon lässt 
 - *Hat es so etwas schon gegeben?* Die Vorväter schlossen Verträge mit Nachbarn. Als Volk ging Israel nach Daʿat Mikra hier zum ersten Mal einen Bund mit einem anderen Volk ein.
 - *Passt die Geschichte in ihre Zeit?*
   - Ja: Kitchen verweist auf die Amarnabriefe (14. Jh. v.). Dort klagen Stadtfürsten immer wieder, dass Ortschaften zu den *Apiru* überlaufen, also zu umherziehenden Gruppen, und mit ihnen Abkommen schließen. Daʿat Mikra findet zu mehreren Ausdrücken unseres Kapitels Gegenstücke in Verträgen aus den Tagen der Eroberung. Mehr zu diesen Briefen in Kap. 10.
-  - Skeptisch ist Alter: Er hält das Ganze für eine Erzählung, die eine spätere Lage erklären soll. Kanaaniter lebten mitten in Israel und taten Dienst an einem Heiligtum, obwohl die Tora ihre Vernichtung verlangt.
+  - Skeptisch ist Alter: Er hält das Ganze für eine Erzählung, die eine spätere Lage erklären soll (siehe zu V. 27).
 
 **16 Drei Tage nach dem Bund hören sie, dass die Leute ganz nahe sind und mitten unter ihnen wohnen.**
 Schon wieder „hört“ jemand. Zuerst hörten die Könige und die Gibeoniter von Israel, jetzt hört Israel von den Gibeonitern (Olam ha-Tanach). Hätte man Gott gefragt, wäre die Nachricht früher gekommen.
@@ -240,6 +244,8 @@ Der Altar wird eigens genannt, weil man gerade dort Holz und Wasser brauchte (Da
   - Zum Teil: Dozeman folgt M. Haran. Die Gibeoniter seien wenigstens eine Gruppe unter ihnen.
   - Zweifelhaft: So Olam ha-Tanach, obwohl das Verb (נָתַן) übereinstimmt.
 - *Hielt der Eid?* Bis zu Schaul. Er wollte die Gibeoniter „in seinem Eifer für Israel und Jehuda“ ausrotten (2 Sam 21,2). Zur Zeit Davids kam deshalb eine dreijährige Hungersnot, und sieben Nachkommen Schauls mussten sterben. Der Eid aus unserem Kapitel band also noch Generationen später. Zu dieser Geschichte siehe auch Dtn 21,23; Dtn 24,16.
+- *Soll die Geschichte etwas Späteres erklären?* Das vermutet Alter. „Bis heute“, *ad hajom hase* (עַד־הַיּוֹם הַזֶּה), ist für ihn das Kennzeichen solcher Erzählungen: Wer sich wundert, dass Gibeoniter für Israel Holz hauen und Wasser schöpfen, bekommt hier die Antwort. Erklärt werden musste noch mehr. Das Buch Dewarim verlangt, die Völker Kanaans zu vernichten, und doch diente eine kanaanäische Gruppe an einem Heiligtum Israels.
+  - Was dagegen spricht: „Bis heute“ beweist nur, dass der Erzähler die Folgen vor Augen hatte. Dass er den Anlass erfand, folgt daraus nicht. Auch 2 Sam 21,2 setzt voraus, dass Israel den Gibeonitern einen Eid geleistet hatte. Und nach Kitchen und Daʿat Mikra passt ein solcher Vertrag gut in die Zeit der Eroberung (siehe zu V. 15).
 - *Wann tat Schaul das?* Erzählt wird es nirgends. Shulman trägt Antworten zusammen.
   - In Nob: Dort ließ Schaul die Priester töten (1 Sam 22,18–19). Nach dem Talmud (Jevamot 78b) verloren die Gibeoniter damit ihren Unterhalt, und das wog wie ein Mord. Der Jerusalemer Talmud und Radak meinen, dass einige von ihnen selbst umkamen.
   - Aus Eifer für sein Volk: So Ralbag und Josef Kara. Schaul wollte keine Fremden im Land dulden und fühlte sich an den alten Eid nicht gebunden.

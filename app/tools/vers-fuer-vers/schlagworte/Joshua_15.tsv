@@ -3,6 +3,11 @@ c9e072a244
 5db6760191	ort
 b203f62f34	ort
 e5fe66ce66	aufbau
+1abb9588bb	aufbau
+e66c88fe00	
+97b6d6483e	
+d7d0ae1837	
+dd7d0ab4bb	aufbau
 57dfe10817	orient
 7034b2d14b	orient
 c03bf972e1	orient
@@ -161,6 +166,7 @@ a325f26f96
 3236d8d551	arch
 73a0948bec	ort
 19a229a34b	text,ort
+53e3b7f431	text
 70b1c1da4e	sprache
 798e6e05f7	
 5466237039	ort
@@ -175,6 +181,17 @@ e7ba5ac6ab	ort
 2bbddd1072	text
 4cbeb9a0a9	text
 b365b4361b	text
+ad13b35f4e	ort
+77555cb667	ort
+5e606e7651	ort
+c29775b3ff	ort
+24878b1248	ort
+0edb46e161	ort
+8b03979873	ort
+1f38031e5d	ort
+8056caeedc	ort
+80909de4ff	ort,hist
+496761bcaa	ort
 9678d08487	
 b4831d3a3a	hist
 9f817278e5	ort
@@ -194,4 +211,7 @@ c761e0c2b0	hist
 1edd0ebd7b	hist
 f83c096780	text
 ed941b4eb4	krieg
+3cb75d7050	person
+5cc6894501	arch,midrasch
+af3e12ba78	midrasch,prophetie
 d84d75ee13	aufbau

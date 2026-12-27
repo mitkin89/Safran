@@ -1,5 +1,11 @@
 2b150c32bb	
 21057d2e78	aufbau
+77e4010941	aufbau
+db86c5f5ea	aufbau,person
+0a4a23fbfd	aufbau
+0b462d0ed3	aufbau,wunder
+2068bf849f	aufbau
+f905ff8c24	aufbau
 d42c961858	aufbau
 dd1b5459db	aufbau
 951dd4e0d8	aufbau
@@ -10,6 +16,10 @@ de7149f8bd	aufbau
 30760be4f6	hist
 b8c9956fed	orient,hist
 9ceea54188	sprache
+122b2d36e5	sprache
+39a4bbd94e	sprache
+835df640b8	sprache
+9df5c0317b	sprache
 dc6b96c2ad	ethik,aufbau
 99b3008edf	ethik
 c72010a659	ethik,midrasch
@@ -144,6 +154,7 @@ a00828f1c3	aufbau
 33769c282f	krieg
 ea2ab69a96	krieg
 18f17db4bb	sprache
+c6245a81ee	aufbau
 27912ce04a	sprache,aufbau
 4e9c4dbb15	
 6ef1eb4214	ethik,frage
@@ -166,6 +177,7 @@ f4beb75719	hist,sprache
 07a72be955	hist
 3515f609a9	
 16b0f2fc3c	aufbau
+db99d3935f	aufbau,sprache
 3707efb8d3	hist
 8958288dbd	hist
 987a5c68e9	hist
@@ -186,6 +198,7 @@ c2740596e1
 9e4b58d045	krieg
 18f0e2b5a3	ort
 0178c301ba	arch,hist
+823540794f	arch,hist
 bf83bbbc83	
 03aec54b2a	aufbau
 4b50d9ad82	
@@ -196,6 +209,10 @@ faae0a4369	aufbau
 da8799ab3e	wunder
 66336be4d0	wunder
 65120f3927	wunder
+0cf21e3d17	wunder
+1c92c746eb	
+3e9bd33609	krieg
+58d703064c	wunder
 bbca11b281	orient
 e7bbf93dae	ethik,aufbau
 8a1ad416ce	aufbau
@@ -230,6 +247,7 @@ b73101020e	ethik,frage
 c2f85a0cb4	midrasch
 27de240016	
 d041fb8536	aufbau
+7fc9736a11	aufbau
 2a317b3f57	aufbau
 531aa37ae6	aufbau
 cb808de0f4	sprache
@@ -252,7 +270,8 @@ d1138f5a93
 ac29f1f2ee	midrasch
 4cd86845ad	midrasch
 5a4ae8ad7c	
-bcc459ea8b	sprache
+0bd321cca2	
+2734b20241	sprache
 71d5060005	aufbau
 af112b2316	aufbau
 fab338e4ca	ethik
@@ -276,6 +295,7 @@ ee98e280cd
 2d3fa73c7b	person
 fa09892aaf	aufbau
 8b1a0a9b3a	aufbau
+6b60b7205f	krieg,orient
 e7ac1e1ebf	ethik
 de0615c786	sprache
 7c8dd6316d	ethik
@@ -298,3 +318,6 @@ fe8ae1ea74	aufbau,sprache
 c405327445	ethik,frage
 caf128bce6	hist
 627243b670	ethik
+f975f50f4a	midrasch,person
+b7a36dd703	midrasch,person
+6e7da2632f	midrasch

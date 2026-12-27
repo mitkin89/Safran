@@ -10,6 +10,9 @@ a34b330c91	aufbau
 910ed83721	krieg,hist
 906957cf63	sprache
 68bee1d190	hist
+01568e9839	hist
+b784cf6863	hist
+1531402f73	hist,sprache
 b312c859b9	aufbau
 ed01dad73e	sprache
 9a2a16bdb2	
@@ -104,6 +107,8 @@ a574974f29	sprache
 b20773f322	ethik
 f360738795	ethik,text
 1b88a2a322	ethik
+0741226c3a	ethik
+9b594d6337	ethik
 7668bec50f	aufbau
 8a9e010947	
 2d8999ff10	
@@ -117,12 +122,15 @@ f330f9a20d	ethik
 6446ea1b5e	krieg
 d4b9b91bd9	krieg
 219fcf078c	
+1f3e0af08d	aufbau
 d1133b7ae1	
 69048c6efd	ort
+751dc6b358	orient,krieg
 91505a8665	ort
 f084cf5bb0	arch
 1f34801800	arch,hist
 126c0267cc	arch
+767a1969e7	arch
 6f12eade70	arch
 f603a0f90c	arch
 0149e4212d	arch,hist,tradition
@@ -136,6 +144,7 @@ d2721c9dcc
 ea1534737b	ort,sprache
 143da31b97	hist
 79d7076ab8	arch,hist
+a2ccc3808e	arch,hist
 f56cc8b6e9	aufbau
 bdceb95b5a	text
 498b209312	text
@@ -162,3 +171,7 @@ ab23f0a650	kult,sprache
 07cc7ca5c2	hist
 a784cbb3ae	hist,ort
 ce9d6ee50f	kult,hist,arch
+d5e11c1fe8	hist,kult
+44acf4cca4	kult
+a7bc60fb26	hist
+b335443bfd	kult

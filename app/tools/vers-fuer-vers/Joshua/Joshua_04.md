@@ -12,6 +12,7 @@ Was bleibt von einem Wunder, wenn das Wasser wieder fließt? Darauf antwortet da
 Jetzt erfährt man, wozu die zwölf Männer aus 3,12 bereitstehen.
 - *Hatte Jehoschua die Männer nicht schon ausgesucht?* Daʿat Mikra versteht es so: Gott gab ihm den Auftrag, bevor der Fluss stillstand. Darum konnte Jehoschua die Männer schon vorher rufen lassen. Erzählt wird der Auftrag erst hier, weil erst jetzt die Zeit kam, ihn auszuführen.
 - *Eine Lücke mitten im Vers:* In den hebräischen Handschriften steht in V. 1 nach „hinübergegangen ist“ ein Zwischenraum, obwohl der Vers weitergeht. Daʿat Mikra sieht darin ein Zeichen: Die erste Hälfte ist die Überschrift für das, was folgt. Die zweite greift zurück.
+- *Warum beginnt das Kapitel mit denselben Worten, mit denen das vorige schließt?* In 3,17 und in 4,1 heißt es, dass „das ganze Volk“ den Übergang beendet hatte (תַּמּוּ כָּל־הַגּוֹי). Daʿat Mikra nennt das eine Verkettung: Das Ende des einen Abschnitts wird zum Anfang des nächsten. In Liedern der Bibel ist das häufig, besonders in den Stufenpsalmen (Ps 120–134).
 - *Wer hatte die Idee mit den Steinen?* Gott selbst. Jehoschua wird später erklären, was sie bedeuten (Olam ha-Tanach).
 - *Warum gerade von dort, wo die Priester standen?* Diese Steine lagen sonst unter Wasser. Shulman hält das für das Entscheidende: An sie kommt man nur heran, wenn der Fluss trocken ist. Darum können sie bezeugen, dass er es war.
 - *Warum ein Stein für jeden Stamm?*
@@ -123,7 +124,9 @@ In V. 8 hatte man sie nur abgelegt. Jetzt bekommen sie ihre Ordnung, Stein auf S
 - *Verbietet die Tora nicht, Steinmale aufzustellen?* Verboten ist die *mazewa* (מַצֵּבָה), das Steinmal für den Gottesdienst (Lev 26,1; Dtn 16,22).
   - Der Text vermeidet das Wort: Er spricht nur von „Steinen“ (אֲבָנִים; Olam ha-Tanach, Dozeman). In Ex 24,4 haben auch die Samaritaner und die Septuaginta „Steine“, wo unser Text *mazewa* (מַצֵּבָה) schreibt (Olam ha-Tanach).
   - Hier wird nicht geopfert: So Shulman. Die Steine sollen nur erinnern.
-  - Aufgestellte Steine waren im Land seit langem üblich: In Geser steht bis heute eine ganze Reihe hoher Steine aus der Bronzezeit (Olam ha-Tanach). Alter erwägt, ob auch in Gilgal schon früher ein heiliger Steinkreis stand, dem erst diese Erzählung einen neuen Sinn gab. Das ist eine Vermutung, der Text sagt nichts davon.
+  - Aufgestellte Steine waren im Land seit langem üblich: In Geser steht bis heute eine ganze Reihe hoher Steine aus der Bronzezeit (Olam ha-Tanach).
+- *Standen in Gilgal schon früher heilige Steine?* Alter vermutet es. Der Name Gilgal (גִּלְגָּל) bedeutet „Kreis“, also standen die Steine wohl im Kreis. Der Ort war später ein wichtiges Heiligtum und könnte vor Israel ein heidnisches gewesen sein. Dann wären die Steine zuerst Kultsteine gewesen, und die Erzählung hätte ihnen einen neuen Sinn gegeben, der zum Glauben an den einen Gott passt.
+  - Was der Text sagt: Er kennt keine älteren Steine in Gilgal. Diese hier kommen aus dem Jordan (V. 3 und 8). Er spricht auch nicht von Opfern, sondern von Kindern, die fragen (V. 21).
 - *Zwölf Steine und ein trockener Fluss, was hat das miteinander zu tun?* Shulman stellt die Frage, weil die Zahl doch die Stämme meint und nicht das Wasser. Er antwortet: Der Jordan könnte das Volk trennen, denn zweieinhalb Stämme wohnen auf der anderen Seite. Das Denkmal sagt: Wir sind zwölf und nicht neuneinhalb. Wie berechtigt die Sorge war, zeigt Kap. 22.
 
 **21–22 Er sagt zu den Israeliten: „Wenn eure Kinder später ihre Väter fragen: ‚Was bedeuten diese Steine?‘, dann lasst eure Kinder wissen: ‚Auf trockenem Boden ist Israel durch diesen Jordan gezogen.‘“**

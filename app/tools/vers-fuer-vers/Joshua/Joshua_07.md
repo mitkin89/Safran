@@ -21,6 +21,9 @@ Vor dem Fall Jerichos hatte Jehoschua gewarnt: Wer etwas vom Gebannten nimmt, br
 - *Warum so viele Vorfahren?*
   - Er stammte aus dem führenden Stamm: Darauf weist Daʿat Mikra hin. Jehuda zog beim Marsch durch die Wüste voran. Achan selbst war vermutlich ein angesehener Mann.
   - So bezeichnete man eine Person vollständig: Stamm, Sippe, Familie und der Mann mit seinem Vater. Kitchen vergleicht Datan und Awiram (Num 26,5–9). Solche Reihen müssen deshalb nicht jede Generation nennen.
+- *Richtet sich die Erzählung gegen den Stamm Jehuda?* Olam ha-Tanach vermutet darin eine Spitze: Der erste, der im Land sündigt, kommt ausgerechnet aus Jehuda, und erzählt werde das im Sinne des Hauses Josef. Umgekehrt habe man später versucht, einen Mann aus Bet-El zum ersten Sünder zu machen (siehe zum Zusatz der Septuaginta bei 6,26).
+  - Was die Erzählung selbst lehren will, sieht auch Olam ha-Tanach woanders: Gott hilft Israel nur, wenn es ihm treu ist.
+  - Im übrigen Buch wird Achans Tat keinem Stamm vorgehalten. In 22,20 steht sie als Warnung für alle, denn der Zorn traf die ganze Gemeinde.
 - *Achan oder Achar?* In 1 Chr 2,7 heißt er Achar, „der Israel ins Unglück stürzte“: *Achar* (עָכָר) und *ocher* (עוֹכֵר) klingen aneinander an. Auch die Septuaginta und die syrische Übersetzung (Peschitta) schreiben hier Achar.
   - Achar ist ein späterer Beiname: So Kitchen. Er spielt auf das schlimme Ende an. „Achan“ (עָכָן) gibt es in der Bibel sonst nicht, aber in anderen Texten, vom syrischen Alalach des 18. Jh. v. bis zu den Puniern. Der Name sei also nicht erfunden. Auch Olam ha-Tanach hält „Achan“ für ursprünglich.
   - Die Laute n (נ) und r (ר) wechseln in Namen manchmal: Das erwägt Daʿat Mikra. Luzzatto (bei Daʿat Mikra) dachte an einen vollen Namen Achran (עָכְרָן), der in Num 7,72 vorkommt.
@@ -97,6 +100,7 @@ Bisher hörten die Völker von Israels Siegen und erschraken (2,10; 5,1). Jetzt 
 - *Warum sorgt er sich um Gottes Namen?* Wird Israel vernichtet, werden die Völker sagen, sein Gott sei zu schwach gewesen (Daʿat Mikra, Alter). So hatte auch Mosche gebetet, nach dem Goldenen Kalb und nach den Kundschaftern (Ex 32,12; Num 14,15–16).
   - Hattin sieht darin die Wende des Gebets. Verschwindet Israel, trägt niemand mehr die Botschaft von dem einen Gott in die Welt. Die Klage endet also mit einem Grund zur Hoffnung.
   - Jehoschua deutet nur an, was Mosche aussprach: So Olam ha-Tanach.
+  - Schon die Niederlage entweiht den Namen: So Shulman. Bei diesem Ausdruck denkt man meist an Menschen, die sich schlecht benehmen. Jecheskel sagt es umfassender. Die Völker sehen die Verbannten und sagen: „Das Volk des Ewigen sind diese, und aus seinem Land mussten sie hinaus“ (Ez 36,20). Wird Gottes Volk besiegt, zweifeln die anderen an Gott selbst. Genau das fürchtet Jehoschua hier.
 - *Was fehlt in diesem Gebet?* Die Bitte um Vergebung. Mosche geht von solchen Gründen immer zur Bitte über. Dozeman erklärt es so: Hier kann nicht einfach verziehen werden, das Gebannte muss weg. Man darf ergänzen, dass Jehoschua noch gar nicht weiß, dass gesündigt wurde.
 
 **10 Der Ewige sagt zu Jehoschua: „Steh auf! Warum liegst du da auf deinem Gesicht?“**
@@ -142,6 +146,9 @@ Der Kreis wird immer enger: Stamm, Sippe, Haus, Mann. Die Wiederholung steigert 
 - *Zählt ein Los als Beweis?* Für Ralbag hier schon, denn Gott hatte es selbst angeordnet. Er führt Spr 16,33 an: Das Los wird im Schoß geworfen, aber die Entscheidung kommt vom Ewigen.
 - *Traten wirklich alle an?* Wohl nur die Häupter der Stämme, Sippen und Häuser, vermutet Daʿat Mikra. Frauen seien nicht dabei gewesen, weil sie nicht in Jericho gekämpft hatten und nichts nehmen konnten.
 - *Wo wird in der Bibel noch so ausgewählt?* Bei der Wahl Schauls zum König (1 Sam 10,20–21) und bei der Suche nach dem, der Schauls Schwur gebrochen hatte. Dort trifft es Jehonatan (1 Sam 14,40–42).
+- *Ist die Wahl Schauls eine Parodie auf Achans Entdeckung?* „Eine Art Parodie“, meint Olam ha-Tanach zu 1 Sam 10,19–21. In beiden Erzählungen treten die Stämme an, und das Verb *lachad* (לָכַד) nennt den, den es trifft.
+  - Die Gründe: Sonst wird auf diese Weise ein Schuldiger gesucht, und das Verb klingt für den Gefassten nie gut. Kurz zuvor wirft Schmuel dem Volk vor, dass es einen König will (1 Sam 10,18–19). So falle ein Schatten auf das Königtum: Der König wird ermittelt wie sonst ein Schuldiger.
+  - Was dagegensteht: Gleich danach verrät Gott selbst, wo Schaul sich versteckt. Schmuel stellt ihn als den vor, „den der Ewige erwählt hat“ (בָּחַר־בּוֹ יְהוָה), und das Volk jubelt (1 Sam 10,22–24). Dass diese Verse Schaul loben, sagt auch Olam ha-Tanach.
 
 **15 „Wer mit dem Gebannten gefasst wird, den soll man verbrennen, ihn und alles, was ihm gehört. Denn er hat den Bund des Ewigen übertreten und eine Schandtat in Israel begangen.“**
 Jericho wurde verbrannt (6,24). Wer sich etwas aus Jericho nimmt, teilt das Schicksal der Stadt.
@@ -149,6 +156,7 @@ Jericho wurde verbrannt (6,24). Wer sich etwas aus Jericho nimmt, teilt das Schi
 - *Strafte man so etwas auch anderswo?* Ja. In Mari in Syrien (18. Jh. v.) zahlte man für den Griff nach gebanntem Gut ein Bußgeld, auch wenn es in einem Fall hieß, der Mann verdiene nicht zu leben. Ein babylonischer Text aus etwa derselben Zeit droht einer Hohepriesterin, die wiederholt Weihgaben stiehlt, den Feuertod an (Kitchen). Mehr zu Mari bei Lev 27,28.
 - *Was ist eine* newala (נְבָלָה)*?* Eine Schandtat, die eine Gemeinschaft erschüttert. Das Wort fällt zuerst nach der Gewalt gegen Dina (Gen 34,7) und bezeichnet meist sexuelle Vergehen (Daʿat Mikra, Dozeman). Hier wiegt der Griff nach dem Gebannten ebenso schwer.
 - *Von allen zu einem:* Die Rede begann mit „Israel hat gesündigt“ (V. 11). Sie endet mit „*er* hat eine Schandtat begangen“. Am Schluss steht der Täter allein da (Daʿat Mikra, Olam ha-Tanach).
+- *Anfang und Ende passen zusammen:* Gottes Antwort beginnt damit, dass sein Bund übertreten wurde (עָבְרוּ אֶת־בְּרִיתִי, V. 11). Sie schließt mit demselben Vorwurf (עָבַר אֶת־בְּרִית יְהוָה, V. 15). Daʿat Mikra erkennt darin eine Regel: Viele Abschnitte der Bibel enden mit einem Anklang an ihren Anfang.
 
 **16–18 Früh am Morgen lässt Jehoschua Israel antreten. Gefasst wird der Stamm Jehuda, dann die Sippe der Serachiter, dann Sawdi. Dessen Haus tritt Mann für Mann heran, und gefasst wird Achan, der Sohn Karmis, des Sohnes Sawdis, des Sohnes Serachs, vom Stamm Jehuda.**
 Der Leser kennt den Namen seit V. 1. Jehoschua und das Volk erfahren ihn erst jetzt, und wieder steht die ganze Ahnenreihe da. Damit schließt sich der Kreis (Olam ha-Tanach).
@@ -179,6 +187,7 @@ Er redet sich nicht heraus. Gott hatte gesagt: „Israel hat gesündigt.“ Acha
   - Weil es sonst Blutvergießen gibt: So der Midrasch (Bamidbar Rabba 23; bei Daʿat Mikra). Achan sieht die Stämme streiten und will nicht, dass seinetwegen noch mehr Menschen sterben.
 - *Hat ihm die Reue geholfen?* Vor der Strafe rettete sie ihn nicht. Die Mischna aber hört in V. 25 einen Trost: „*An diesem Tag* stürzt der Ewige dich ins Unglück“, und nicht in der kommenden Welt (Sanhedrin 6,2; ähnlich bei Daʿat Mikra).
 - *„So und so“:* Mit dieser Wendung, *kasot wechasot* (כָזֹאת וְכָזֹאת), erspart man sich sonst Einzelheiten. Hier leitet sie ein, was er gleich genau aufzählt (Alter, Olam ha-Tanach).
+- *Ein seltenes Wort für „es ist wahr“:* Achan beginnt mit *omna* (אָמְנָה). In der Tora sagt es Awraham, als Awimelech ihn wegen Sara zur Rede stellt (Gen 20,12). Daʿat Mikra stellt beide Stellen nebeneinander. Awraham verteidigt sich damit, Achan gibt seine Schuld zu.
 
 **21 „Ich sah in der Beute einen schönen Mantel aus Schinar, zweihundert Schekel Silber und eine Goldzunge, fünfzig Schekel schwer. Ich begehrte sie und nahm sie. Sie sind in der Erde vergraben, mitten in meinem Zelt, das Silber darunter.“**
 Sehen, begehren, nehmen: So knapp beschreibt Achan, wie es dazu kam. Dieselben drei Schritte geht die Frau im Garten Eden (Gen 3,6), und auch die Verben „begehren“ (חָמַד) und „nehmen“ (לָקַח) stehen dort. „Begehre nicht und nimm nicht“ hatte Mosche gerade über Silber und Gold der Kanaaniter gesagt (Dtn 7,25; Olam ha-Tanach). Auch das Verbot des Begehrens in den Zehn Worten klingt an (Ex 20,14).

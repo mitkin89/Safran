@@ -1,6 +1,6 @@
 # Jehoschua 24 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zum letzten Mal ruft Jehoschua das Volk zusammen, diesmal nach Sichem (V. 1). Im Namen Gottes erzählt er, wie Israel von Awrahams Herkunft bis ins eigene Land gelangt ist (V. 2–13). Dann stellt er die Leute vor die Wahl, wem sie dienen wollen (V. 14–15). Sie entscheiden sich für Gott, und Jehoschua macht es ihnen nicht leicht (V. 16–24). Er schließt den Bund, schreibt ihn auf und stellt einen Stein als Zeugen auf (V. 25–28). Das Buch endet mit drei Gräbern: denen Jehoschuas, Josefs und Elasars (V. 29–33).
 
@@ -33,6 +33,7 @@ Zum letzten Mal ruft Jehoschua das Volk zusammen, diesmal nach Sichem (V. 1). Im
   - Hier warf Jaakows Familie fremde Götter weg (Gen 35,2–4). Dasselbe verlangt Jehoschua in V. 14 und 23 (Shulman mit Radak).
   - Hier hatte Israel schon Segen und Fluch gehört, an den Bergen Garizim und Ebal (8,30–35; Daʿat Mikra, Hattin).
   - Vielleicht hatte Gott es so befohlen: Auch das erwägt Radak (bei Daʿat Mikra und Shulman). Im Text steht davon nichts.
+  - Hier war etwas in Ordnung zu bringen: So Leibtag. Jaakows Söhne hatten Sichem geplündert (Gen 34,27–29), und gleich darauf mussten die fremden Götter weg (Gen 35,2–4). Auch Jehoschuas Leute haben Beute gemacht, und auch sie sollen fremde Götter ablegen (V. 23). Dieses Mal soll es besser ausgehen: Auf den Sieg soll ein Bund mit Gott folgen. Dazu passt für Leibtag, dass Jehoschua von Josef abstammt, dem Jaakow *schechem* (שְׁכֶם) gab (Gen 48,22). Wie das alles genau zusammenhängt, lässt er offen.
   - Als Gegenbild: Shulman gibt eine Deutung weiter, nach der Sichem für die Götter Kanaans steht. Wo sie verehrt wurden, sagt Israel sich von ihnen los. Ganz überzeugt ist er davon nicht.
 - *Hat Sichem keinen Widerstand geleistet?* Von einem Kampf um die Stadt erzählt das Buch nichts. Kitchen erklärt das aus den Grabungen auf dem Tell Balata: Im 13. Jh. v. war Sichem nur noch eine bescheidene Siedlung ohne eigenen König (mehr dazu zu 8,30 und 12,23–24).
 - *Was heißt „vor Gott“?* Mit „vor Gott“ (*lifne ha-elohim*, לִפְנֵי הָאֱלֹהִים) ist meist ein heiliger Ort gemeint. Das Zelt stand aber in Schilo (18,1).
@@ -79,6 +80,7 @@ Die zehn Plagen stecken in einem halben Satz. Jeder kannte sie, Jehoschua musste
 - *Warum erfährt man von Mosche und Aharon so wenig?* Der Rückblick will zeigen, was Gott getan hat (Olam ha-Tanach). In der Septuaginta werden die beiden gar nicht genannt (Dozeman, Olam ha-Tanach). Ähnlich knapp stehen ihre Namen bei Schmuel (1 Sam 12,8), und Micha nennt neben ihnen auch Mirjam (Mi 6,4).
 - *Was fehlt im Rückblick?* Vieles: die Sklaverei, das Manna, der Bau des Zeltes und vor allem der Sinai (Shulman).
   - Das Volk steht selbst vor einem neuen Sinai: So Shulman für den Fall, dass Jehoschua Menschen anspricht, die dort nicht dabei waren (siehe V. 2).
+  - Der Bund soll dieses Mal ohne Zwang geschlossen werden: So Leibtag. In der Wüste hing Israel bei Brot, Wasser und Schutz ganz von Gott ab. Wie hätte es am Sinai Nein sagen können? Jetzt hat es Felder, Brunnen und ein Heer. Erst jetzt ist sein Ja wirklich frei. Darum beruft Jehoschua sich nicht auf die alte Zusage, sondern lässt das Volk neu entscheiden (V. 15).
   - Der Sinai klingt durchaus an: Daʿat Mikra hört ihn in den Worten der zweiten Hälfte. Der „eifernde Gott“ (אֵל־קַנּוֹא, V. 19) erinnert an die Zehn Worte (אֵל קַנָּא), und die Antwort in V. 24 nimmt auf, was Israel damals sagte.
 
 **6 „Ich führte eure Väter aus Ägypten, und ihr kamt ans Meer. Die Ägypter jagten euren Vätern mit Wagen und Reitern bis zum Schilfmeer nach.“**
@@ -160,6 +162,11 @@ Ein solches Angebot macht in der Bibel sonst niemand. Gewöhnlich ist es Gott, d
   - Nur dem Anschein nach: So Daʿat Mikra mit den Mezudot. Der Bund lässt sich nicht kündigen. Aber die Leute sollen sich vorkommen, als läge es in ihrer Hand. Dann zeigt sich, was sie wirklich denken, und die Bindung wird fester.
   - Ja, aber nicht für die Stämme: So der gewagte Vorschlag, den Shulman weitergibt. Vor der Wahl stünden Leute aus Sichem, die nie am Sinai gestanden hatten (siehe V. 2).
 - *Hört man Spott?* Alter hört ihn deutlich: Wenn ihr unbedingt fremde Götter wollt, sucht euch aus, ob mesopotamische oder kanaanäische. Olam ha-Tanach vergleicht einen bitteren Satz aus dem Buch der Richter. Dort sagt Gott zu Israel, es solle doch die Götter um Hilfe rufen, die es sich ausgesucht hat (Ri 10,14).
+- *Warum gerade diese drei Möglichkeiten?* Leibtag fragt, welchem Gott ein Mensch damals diente, und findet drei Gründe. Jehoschua stellt zu jedem einen Gott zur Wahl.
+  - Dem Gott der Familie, weil es schon die Eltern taten: Das sind die Götter von jenseits des Stroms (אֲשֶׁר־עָבְדוּ אֲבוֹתֵיכֶם).
+  - Dem Gott, der einen gerettet hat: Das ist der Ewige, der Israel aus Ägypten geführt hat.
+  - Dem Gott des Landes, in dem man wohnt: Das sind die Götter der Amoriter (אֱלֹהֵי הָאֱמֹרִי). Wie verbreitet dieser Gedanke war, zeigt 2 Kön 17,26–27. Dort holen fremde Siedler einen Priester, der sie lehrt, was „der Gott des Landes“ verlangt.
+  - Der Rückblick in V. 2–13 hat die Antwort schon vorbereitet: Aus der alten Familie hat Gott Awraham herausgeholt, und die Amoriter hat er besiegt. Ihre Götter konnten ihnen nicht helfen. Übrig bleibt nur der, der gerettet hat.
 - *„Ich aber und mein Haus“:* Jehoschua macht seine Treue nicht von der Mehrheit abhängig (Daʿat Mikra). Er befiehlt nicht, er geht voran.
   - Olam ha-Tanach vergleicht das Goldene Kalb. Damals wollte Gott das Volk vernichten und mit Mosche neu beginnen (Ex 32,10). Hier bekommt das Volk selbst die Möglichkeit, sich von Jehoschua und seinem Haus zu trennen. Es schließt sich ihm an.
 - *Ein Gegenstück bei Elijahu:* Auf dem Karmel fragt er das Volk, wie lange es noch auf beiden Seiten hinken will: „Ist der Ewige Gott, dann folgt ihm nach“ (1 Kön 18,21; Daʿat Mikra). Dort schweigt das Volk zunächst. Hier antwortet es sofort.
@@ -238,6 +245,10 @@ Der Vers ist kurz und wirft viele Fragen auf. Daʿat Mikra zählt ihn zu den sch
 - *Ist es der Baum Jaakows?* Das nehmen Daʿat Mikra und Olam ha-Tanach an. Unter der Terebinthe von Sichem hatte Jaakow die fremden Götter vergraben (Gen 35,4). Bei Sichem stand auch Awrahams Baum von More (Gen 12,6). Dort hat ein Bund, der die fremden Götter ausschließt, einen passenden Platz.
   - Das Wort ist hier *alla* (אַלָּה) vokalisiert, in Gen 35,4 *ela* (אֵלָה). Die Septuaginta übersetzt „Terebinthe“. Olam ha-Tanach vermutet in den anderen Vokalen eine Absicht: Der Baum im Heiligtum sollte nicht der sein, unter dem Götzen lagen.
   - Kein Baum, sondern ein Türpfosten oder Türsturz: So eine andere Deutung (bei Daʿat Mikra). Ihr folgt Hattin in seiner Übersetzung.
+- *Will die Geschichte von Jaakow den Baum schlechtmachen?* Olam ha-Tanach vermutet es. Unser Vers ehrt den Baum: Er steht im Heiligtum des Ewigen. Gen 35,4 halte dagegen: Was dort in der Erde liegt, sind Götzen, also kann der Ort nicht heilig sein.
+  - Was dafür spricht: Beide Texte teilen den Baum und den Befehl, die fremden Götter wegzuschaffen (הָסִרוּ, Gen 35,2; הָסִירוּ, V. 23). Jaakow verbrennt die Figuren nicht, wie es Dtn 7,25 verlangt, er vergräbt sie. So bleiben sie an dem Ort.
+  - So benutzte man die Geschichte später wirklich: Rabbi Jischmael, der Sohn Rabbi Joses, will nach Jerusalem, um zu beten. Ein Samaritaner rät ihm, lieber auf dem Berg bei Sichem zu beten. Der Rabbi erwidert, die Samaritaner hingen nur an diesem Ort, weil sie wüssten, dass Jaakow dort Götzen vergraben hat (Bereschit Rabba 81,3; bei Olam ha-Tanach).
+  - Was dagegen spricht: Gen 35 sagt kein böses Wort über den Baum. Man kann beide Texte auch als Fortsetzung lesen. Wo Jaakows Familie sich von den Götzen trennte, tun es nun seine Nachkommen. Ähnlich erklärt Shulman mit Radak die Wahl des Ortes (siehe V. 1).
 - *Was für ein Heiligtum gab es in Sichem?* „Heiligtum des Ewigen“ (*mikdasch adonai*, מִקְדַּשׁ יְהוָה) steht im Buch nur hier.
   - Der Ort, an dem die Lade stand, solange sie in Sichem war: So Radak (bei Shulman) und Abarbanel (bei Daʿat Mikra).
   - Der alte Altar Awrahams oder Jaakows oder der Jehoschuas: Das hält Daʿat Mikra für möglich.
@@ -308,5 +319,11 @@ Mit Elasar geht der zweite Führer dieser Zeit. Er hatte neben Jehoschua das Lan
 - *Rückblick auf das Buch: Was ist erreicht?* Am Anfang stand Israel ohne Land am Jordan, und Mosche war tot. Am Ende geht jeder in sein Erbteil. Daʿat Mikra sieht den Kreis geschlossen: Das Buch beginnt mit dem Tod des „Dieners des Ewigen“ Mosche und endet mit dem Tod seines Schülers, der nun selbst so heißt. Israel hat das Land der Väter bekommen und Gott gedient.
 - *Rückblick auf das Buch: Was hat sich am Volk verändert?* Hattin nennt Jehoschua das zuversichtlichste Buch der Bibel. Er liest es als Geschichte eines Volkes, das erwachsen wird. Am Jordan und in Jericho tut Gott fast alles. Danach treten die offenen Wunder zurück, und Israel muss selbst planen, kämpfen und siedeln. Es darf auch scheitern, wie bei Achan, und daraus lernen. Am Schluss entscheidet es sich in Sichem mit eigenen Worten für Gott.
 - *Rückblick auf das Buch: Was bleibt offen?* Vieles. Nicht alle Gebiete sind erobert (13,1), und einen neuen Anführer gibt es nicht. Kitchen betont, dass das Buch keine schlagartige Besetzung des ganzen Landes behauptet. Es erzählt vom Einzug, von schnellen Feldzügen und von ersten Siedlungsgebieten. Darum schließt das Buch der Richter ohne Widerspruch an.
+- *Rückblick auf das Buch: Wie erinnern sich spätere Bücher an die Landnahme?* Daʿat Mikra stellt in der Einleitung viele Stellen zusammen. Jede hebt etwas anderes hervor.
+  - Gott hat gesiegt, nicht das Schwert: So singt Ps 44,2–4, fast mit Jehoschuas Worten aus V. 12. In Am 2,9 sagt Gott, er selbst habe die Amoriter vernichtet, obwohl sie hoch waren wie Zedern und stark wie Eichen.
+  - „Völker unter unseren Füßen“ (וּלְאֻמִּים תַּחַת רַגְלֵינוּ, Ps 47,4): Vielleicht spielt der Psalm auf die Szene bei Makkeda an, wo Jehoschuas Anführer den besiegten Königen den Fuß auf den Nacken setzen (10,24).
+  - Israel als Weinstock: Gott holt ihn aus Ägypten, macht ihm Platz und pflanzt ihn ein. Seine Ranken reichen bis zum Meer und bis zum Strom, dem Eufrat (Ps 80,9–12). Daʿat Mikra sieht darin einen Hinweis, dass die Eroberer wenigstens an einer Stelle so weit kamen.
+  - Der Zweck des Landes: Gott gab es ihnen, „damit sie seine Gesetze halten“ (בַּעֲבוּר יִשְׁמְרוּ חֻקָּיו, Ps 105,44–45). Mit dieser Bedingung beginnt das Buch Jehoschua (1,7–8), und mit ihr endet es (V. 27).
+  - Die Verteilung des Landes besingt Ps 78,55 (siehe 18,1).
 - *Rückblick auf das Buch: Was kann man von Jehoschua lernen?* Ralbag antwortet: Man soll das Gute tun, das möglich ist, auch wenn man das Ganze nicht mehr schafft. Jehoschua konnte die Eroberung nicht vollenden. Also verteilte er das Land, damit jeder Stamm wusste, was seine Aufgabe ist.
 - *Wie geht es nach dem Buch Jehoschua weiter?* Israel hat versprochen, was Jehoschua ihm kaum zutraute. Eine Generation lang hält es sein Wort. Das Buch der Richter erzählt, was geschieht, als niemand mehr lebt, der dabei war (Ri 2,7–10).

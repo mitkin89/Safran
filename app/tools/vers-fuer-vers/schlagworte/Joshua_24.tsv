@@ -26,6 +26,7 @@ c70537d2a4	aufbau
 07074de75e	
 68c40b3b28	
 ed3a32e5fd	
+b5b268fdb8	ort,aufbau
 d9b290122f	
 dcb1e6ffef	arch,krieg
 65d0b79617	kult
@@ -64,6 +65,7 @@ a4d60cbd23	text
 df7541f069	
 b839f063cb	aufbau
 2471e89451	
+0052c8029e	ethik
 cdebb9121e	
 c75dadb78f	aufbau
 deb72e0889	aufbau
@@ -125,6 +127,11 @@ e326f0abd9
 f615a034cb	
 e8f51312c2	
 99b0bcf82a	aufbau
+37e41a5c28	ethik
+7d1f74044b	
+0d3653f34c	
+2994ff3116	orient
+07e01b835f	aufbau
 dd424f2980	person
 aed6f93c50	aufbau
 03ffeb62c8	aufbau
@@ -181,6 +188,10 @@ fc3244d8aa	halacha
 60381f7153	aufbau
 73ba0b7322	sprache
 2cf2ca7f81	
+8c606ecdc1	aufbau
+b220d0751e	aufbau
+af630d952a	midrasch
+ae451c93ec	
 079f57082b	kult
 790ae32c71	
 6dbb58d4c5	
@@ -237,5 +248,11 @@ c9c6f69516
 678293a161	aufbau
 74069d8d93	ethik
 4691e0f214	krieg,tradition
+9320c61a6e	aufbau
+e598d373ec	ethik
+7caca9412c	aufbau
+59ff1a1655	ort
+b5565f31c3	krieg,ethik
+fe6ab3275e	
 8eed0e5dbd	ethik,person
 a40e2d46e4	

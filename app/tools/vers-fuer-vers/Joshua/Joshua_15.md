@@ -10,6 +10,11 @@ Beim ersten Lesen sieht das Kapitel wie ein trockenes Verzeichnis aus. Es verrä
 Diese Linie ist zugleich die Südgrenze des ganzen Landes Kanaan, wie sie in Num 34,3–5 steht (Daʿat Mikra, Olam ha-Tanach). Wo die einzelnen Orte liegen und was der „Bach Ägyptens“ ist, wird dort ausführlich besprochen.
 - *Warum beschreibt die Bibel Grenzen so umständlich?* Man hatte keine Landkarten. Wer sagen wollte, was wem gehört, musste Orte aufzählen: Punkte an der Grenze oder Städte im Inneren. Beides zusammen ersetzte die Karte (Shulman).
 - *Wie ist ein solches Verzeichnis gebaut?* Eine Überschrift, dann die Grenze von Punkt zu Punkt, dann die Städte und am Ende ein Schlusssatz. Jehuda ist das vollständigste Beispiel. Bei anderen Stämmen fehlt ein Teil. Schimon hat keine eigene Grenze, weil er innerhalb Jehudas wohnt, und bei Efrajim fehlt die Städteliste (Kitchen; Kap. 16–19).
+  - Erst die Grenze, dann die Städte: Jehuda (V. 1–12 und 20–62), Binjamin (18,11–28; dort hat jeder der beiden Teile eine eigene Überschrift und einen eigenen Schluss), Sewulun (19,10–16) und Naftali (19,32–39).
+  - Erst die Städte, dann die Grenze: Jissachar (19,17–23) und Ascher (19,24–31).
+  - Nur die Städte: Schimon (19,1–9) und Dan (19,40–48). Bei Dan ergaben sich Nord- und Südgrenze aus dem Gebiet der Nachbarn, und ein großer Teil des Stammes zog später fort (Kitchen).
+  - Nur die Grenze: Efrajim (16,5–10) und die westliche Hälfte von Menasche (17,1–13). Städte kommen dort nur nebenbei vor (16,9; 17,11).
+  - Was man daran sieht: Es gibt einen festen Bauplan, aber kein starres Formular. In Jehudas Verzeichnis ist sogar eine Familiengeschichte eingefügt, die von Kalew und Achsa (V. 13–19; Kitchen).
 - *Gab es so etwas auch bei anderen Völkern?* Ja, schon lange vor Jehoschua. Kitchen nennt mehrere Beispiele.
   - Ur-Nammu, König in Mesopotamien um 2100 v., ließ die Grenzen seiner Provinzen festhalten. Auch dort geht die Linie von einem Punkt zum nächsten, nach Himmelsrichtungen geordnet.
   - Die Hethiter schrieben Grenzen in ihre Verträge. Um 1400 v. legte ihr König so die Grenze zu Kizzuwatna fest, einem Land an der Südküste der heutigen Türkei. Ein Vertrag mit Ugarit aus dem 14. Jh. v. zählt 42 Punkte auf, ein Vertrag des 13. Jh. v. sechzig.
@@ -202,6 +207,7 @@ Nun geht es hinauf ins Gebirge, von Süden nach Norden. Diese erste Gruppe liegt
 **52–54 Weiter im Bergland, um Hebron: Araw, Ruma, Eschan, Janum, Bet-Tappuach, Afeka, Chumta, Kirjat-Arba, das ist Hebron, und Zior. „Neun Städte mit ihren Gehöften.“**
 Hebron ist die wichtigste Stadt im Gebirge Jehuda. Die Orte dieser Gruppe liegen westlich und südwestlich davon (Olam ha-Tanach).
 - *Heißt es Ruma oder Duma?* Unser Text liest *Ruma* (רוּמָה). Viele Ausleger setzen den Ort mit einer Ruine südwestlich von Hebron gleich, deren arabischer Name nach „Duma“ klingt. Die Buchstaben R und D sehen im Hebräischen fast gleich aus und wechseln öfter (Daʿat Mikra). Dozeman führt aber auch den Einwand an, dass die griechischen Handschriften „Duma“ kaum stützen.
+  - Was die Textzeugen haben: In den beiden berühmten Handschriften aus Aleppo und Leningrad steht *Ruma* (רוּמָה). Die große Bibelausgabe, die um 1525 in Venedig gedruckt wurde, hat *Duma* (דּוּמָה; Daʿat Mikra, Liste der Lesarten).
 - *Was erzählen die Namen?* *Bet-Tappuach* (וּבֵית־תַּפּוּחַ) ist das „Haus des Apfelbaums“ (Dozeman). *Afeka* (אֲפֵקָה) heißt nach den Wasserläufen in der Nähe (Daʿat Mikra).
 - *Gehörte Hebron nun Kalew oder Jehuda?* Beiden. Kalew bekam seinen Anteil „mitten unter den Söhnen Jehudas“ (V. 13). Nach 21,11–13 gehörte die Stadt selbst den Priestern, Kalew behielt Felder und Gehöfte.
 
@@ -220,6 +226,17 @@ Die Liste nähert sich Jerusalem. Chalchul liegt ungefähr tausend Meter hoch (D
 - *Wo ist Betlehem?* Es fehlt im hebräischen Text, ebenso Tekoa, die Heimat des Propheten Amos. In der Septuaginta steht nach V. 59 eine ganze Gruppe mehr: Tekoa, „Efrata, das ist Betlehem“, Peor, Etam und sieben weitere, „elf Städte mit ihren Dörfern“.
   - Die Gruppe ging beim Abschreiben verloren: So viele Forscher (bei Dozeman, ebenso Olam ha-Tanach). Jede Gruppe endet mit „und ihre Gehöfte“, *we-chazrehen* (וְחַצְרֵיהֶן). Leicht springt das Auge von einem solchen Schluss zum nächsten.
   - Sie wurde nachgetragen: So Daʿat Mikra. Der Übersetzer vermisste die bekannten Orte und ergänzte sie aus einer alten Liste. Im hebräischen Text könnten sie fehlen, weil Jehuda sie zu Jehoschuas Zeit noch nicht besaß.
+- *Wo lagen die elf Orte, die nur in der Septuaginta stehen?* In der Gegend von Betlehem und Jerusalem. Die Lage bestimmen Daʿat Mikra und Olam ha-Tanach.
+  - Tekoa: Chirbet Tekoa, südöstlich von Betlehem. Von dort kamen Amos (Am 1,1) und die kluge Frau, die Joaw zu David schickte (2 Sam 14,2).
+  - Efrata, das ist Betlehem: Auf dem Weg dorthin starb Rachel (Gen 35,19). Später war es Davids Heimat.
+  - Peor: Chirbet Faghur, südwestlich von Betlehem. In der hebräischen Bibel kommt der Ort nicht vor.
+  - Etam: Chirbet el-Choch bei einer Quelle südlich von Betlehem. König Rechawam baute es zusammen mit Betlehem und Tekoa zur Festung aus (2 Chr 11,6).
+  - Kulon und Tatam: Beide sind unbekannt (Daʿat Mikra). Olam ha-Tanach vermutet hinter Kulon das Kesalon aus V. 10, dessen Name entstellt wurde.
+  - Schoresch: beim Dorf Saris, westlich von Kirjat-Jearim.
+  - Kerem: wohl Bet-Kerem, wo man bei Gefahr ein Zeichen gab (Jer 6,1). Daʿat Mikra nennt zwei Vorschläge: En Kerem oder Ramat Rachel, das zwischen Jerusalem und Betlehem liegt. Olam ha-Tanach entscheidet sich für Ramat Rachel.
+  - Gallim: Heimat des Palti, dem Schaul seine Tochter Michal gab (1 Sam 25,44). Es lag wohl bei Anatot (Daʿat Mikra). Gesichert ist das nicht (Olam ha-Tanach).
+  - Betar: bei Battir, südwestlich von Jerusalem. Die Bibel nennt es nicht, wohl aber die Weisen. Dort endete der Aufstand Bar Kochbas gegen Rom (135 n.). Nach der Mischna fiel die Stadt am 9. Aw, dem Trauertag für den Tempel (Taanit 4,6).
+  - Manachat: das spätere Dorf Malcha im Südwesten von Jerusalem.
 - *Warum bilden zwei Städte eine eigene Gruppe?* Das Waldgebirge war kaum besiedelt (Daʿat Mikra). Zum alten Namen *Kirjat-Baal* (קִרְיַת־בַּעַל), „Baalsstadt“, siehe V. 9.
 - *Ist Rabba anderswo bekannt?* Vielleicht aus Ägypten. Eine Stadt mit ähnlichem Namen steht in der Ortsliste Thutmosis’ III. aus dem 15. Jh. v. und in den Amarnabriefen (Olam ha-Tanach, als Vermutung auch Daʿat Mikra). Das Rabba der Ammoniter (13,25) ist ein anderer Ort.
 
@@ -243,4 +260,7 @@ Nach 112 Städten endet das Kapitel mit der einen, die fehlt. Der König von Jer
   - Auch nach David: So Alter. Er vertrieb die Jebusiter nicht alle. Von Arauna, einem Jebusiter, kaufte er die Tenne, auf der später der Altar stand (2 Sam 24,18–24). Er bezahlte sie, statt sie sich als Sieger zu nehmen.
   - Die Septuaginta hat den Satz kürzer: Die Jebusiter wohnten in Jerusalem „bis zu jenem Tag“. Vom Zusammenleben mit Jehuda sagt sie nichts (Dozeman).
 - *Warum endet das Kapitel mit einer Niederlage?* Shulman sieht hier den Anfang einer Linie: Selbst Jehuda, der eifrigste Stamm, schafft es bei einer Stadt nicht. Bei Efrajim und Menasche geht es weiter (siehe 16,10). Erobern war leichter als sich festsetzen. Zum Ganzen siehe 21,43–45.
+- *Warum kommt Jehoschua im ganzen Buch nie nach Jerusalem?* Diese Frage beschäftigte schon Leser in der Zeit des Zweiten Tempels.
+  - Eine Antwort steht in einer Handschrift aus Qumran (4Q522). Sie gehört nicht zur Bibel, sondern erzählt die Zeit Jehoschuas weiter. Das Blatt ist beschädigt, Teile der Sätze fehlen. Lesbar ist: Jischai, einem Nachkommen des Perez, wird ein Sohn geboren. Gemeint ist David. Genannt werden der „Felsen Zion“, die Amoriter, die von dort vertrieben werden, und der Bau eines Hauses für den Ewigen, also des Tempels. „Jetzt“ aber wohnen dort noch die Amoriter.
+  - Wie Forscher das Stück verstehen: Jehoschua selbst hält diese Rede. Er sieht David und den Tempel voraus und rechtfertigt sich damit, dass er nicht nach Jerusalem gekommen ist (Dozeman mit E. Tov). In den erhaltenen Zeilen der Rede steht nicht, wer spricht. Das ist erschlossen. Die Namen Elasar und Jehoschua folgen erst danach, in zwei stark beschädigten Zeilen.
 - *Ein Schluss, der nach vorn zeigt:* Dem Leser der Königszeit war klar, wem es am Ende gelang (Olam ha-Tanach). So weist das Verzeichnis von Jehudas Land am Schluss auf David.

@@ -45,7 +45,8 @@ Awimelech tritt nicht selbst auf. Andere werben für ihn, und das öffentlich (S
 
 **4 Sie geben ihm siebzig Silberstücke aus dem Haus des Baal des Bundes. Damit wirbt Awimelech leere und zügellose Männer an, und sie folgen ihm.**
 - *Warum liegt Geld in einem Tempel?* Tempel waren Schatzkammer und Bank zugleich. Dort lagerte, was der Gemeinschaft gehörte, und in der Not griff man darauf zurück (Daʿat Mikra, Olam ha-Tanach, Sasson). Auch Könige von Jehuda nahmen Silber aus dem Haus Gottes, um Feinde abzukaufen (1 Kön 15,18).
-- *Wie viel war es?* Siebzig Schekel Silber wiegen etwa 800 bis 900 Gramm. Das Gewicht des Schekels schwankte (nach Angaben in Olam ha-Tanach und bei Smith/Bloch-Smith). Münzen gab es noch nicht, man wog Silberstücke ab.
+- *Wie viel war es?* Siebzig Schekel Silber wiegen etwa 800 bis 900 Gramm (nach Angaben in Olam ha-Tanach und bei Smith/Bloch-Smith). Das Gewicht des Schekels schwankte: Kurz vor der Richterzeit waren es rund 13 Gramm, im Königreich Jehuda des 8. bis 6. Jh. v. im Durchschnitt 11,4 (Olam ha-Tanach). Münzen gab es noch nicht, man wog Silberstücke ab.
+  - So sah solches Silber aus: Olam ha-Tanach zeigt einen Schatz aus Eschtemoa in Jehuda (10. bis 8. Jh. v.). Er besteht aus kleinen, abgehackten Silberstücken.
 - *Warum gerade siebzig?* *Schiwim* (שִׁבְעִים) ist die Zahl der Brüder. Für jedes Leben zahlt die Stadt einen einzigen Schekel (Daʿat Mikra, Hattin, Sasson). Hattin sieht darin, wie wenig Awimelech ein Menschenleben gilt. Josef war immerhin für zwanzig Silberstücke verkauft worden (Gen 37,28; Sasson).
 - *Wer ist der Baal des Bundes?* Mehr zu *Baal berit* (בַּעַל בְּרִית) steht zu 8,33. In V. 46 heißt der Gott *El berit* (אֵל בְּרִית). Olam ha-Tanach und Alter halten beide für denselben. Smith/Bloch-Smith lassen offen, ob ursprünglich der Gott El oder der Gott Baal gemeint war.
 - *Was sind „leere und zügellose“ Männer?*
@@ -93,6 +94,8 @@ Ein Einziger widerspricht. Er hat kein Heer, nur eine Geschichte.
 Hier beginnt die berühmteste Fabel der Bibel. Eine Fabel ist eine erfundene Geschichte, in der Pflanzen oder Tiere reden und in der sich Menschen wiedererkennen sollen.
 - *Wie ist sie gebaut?* Dreimal fragen die Bäume und bekommen eine Absage. Beim vierten Mal sagt jemand zu. Das Muster „drei und eins“ kennt man aus Märchen, und die Bibel verwendet es oft (Alter, Olam ha-Tanach). *Haloch halechu* (הָלוֹךְ הָלְכוּ), wörtlich „gehend gingen sie“, klingt für Alter wie „Es war einmal“.
 - *Gibt es noch andere Fabeln in der Bibel?* Eine, und auch sie handelt von einem stachligen Gewächs. König Joasch von Israel verspottet damit einen übermütigen König von Jehuda: Die Distel im Libanon verlangt von der Zeder deren Tochter als Frau für ihren Sohn. Da kommt ein wildes Tier und zertritt die Distel (2 Kön 14,9; Sasson, Smith/Bloch-Smith).
+- *„Sei König!“ in drei Formen:* Zum Ölbaum sagen die Bäume *molcha* (מָלְכָה), zu Feigenbaum und Weinstock *molchi* (מָלְכִי, V. 10 und 12), zum Dornbusch nur kurz *meloch* (מְלָךְ, V. 14). Im Hebräischen sind Feige und Weinstock weiblich, darum die Endung *-i*. Üblich wäre *milchi*. Die Form mit o ist seltener, kommt aber auch in Mi 1,16 vor (Daʿat Mikra).
+- *Wie erzählt Josephus die Fabel?* Er versetzt sie in eine Zeit, „als die Bäume noch menschliche Stimmen hatten“. Bei ihm wird zuerst der Feigenbaum gefragt, dann der Weinstock und erst als Dritter der Ölbaum (Altertümer 5,7,2).
 - *Erzählten auch andere Völker so?* Ja (Sasson, Smith/Bloch-Smith).
   - In Mesopotamien streiten Bäume darüber, wer wertvoller ist, zum Beispiel Tamariske und Palme.
   - In den aramäischen Sprüchen des Weisen Achikar fragt der Dornbusch den Granatapfelbaum, wozu er so viele Dornen habe. Der antwortet: Du bestehst ja nur aus Dornen!
@@ -117,6 +120,7 @@ Hier beginnt die berühmteste Fabel der Bibel. Eine Fabel ist eine erfundene Ges
 **10–11 „Da sagten die Bäume zum Feigenbaum: Komm du, sei König über uns! Der Feigenbaum sagte zu ihnen: Habe ich denn meine Süße aufgegeben und meinen guten Ertrag, dass ich gehe und über den Bäumen schwanke?“**
 - *Warum spricht er nicht von „Gott und Menschen“?* Öl und Wein kamen auf den Altar, Feigen nicht (Daʿat Mikra, Olam ha-Tanach). Daʿat Mikra verweist auf Lev 2,11: Süßes wie Honig durfte man dort nicht verbrennen. Der Feigenbaum lobt darum nur, was er wirklich hat: *motki* (מָתְקִי), „meine Süße“, und *tenuwati ha-towa* (תְּנוּבָתִי הַטּוֹבָה), „meinen guten Ertrag“.
 - *Hätte der Feigenbaum etwas zu bieten?* Ja, breiten Schatten. „Unter seinem Weinstock und seinem Feigenbaum sitzen“ ist in der Bibel das Bild für ein sicheres Leben (1 Kön 5,5; Sasson). Gerade wer schützen könnte, will nicht König sein.
+- *Hat man Feigen aus jener Zeit gefunden?* Ja, in der Philisterstadt Ekron. Bei einem Brand im frühen 12. Jh. v. blieb in einem Krug eine Schnur mit getrockneten Feigen erhalten. Auf einem jüngeren Vorratskrug aus Ekron stehen die Buchstaben *dbl* (Smith/Bloch-Smith). So heißen auch in der Bibel gepresste Feigen, *dewela* (דְּבֵלָה, 1 Sam 30,12).
 
 **12–13 „Da sagten die Bäume zum Weinstock: Komm du, sei König über uns! Der Weinstock sagte zu ihnen: Habe ich denn meinen Wein aufgegeben, der Gott und Menschen erfreut, dass ich gehe und über den Bäumen schwanke?“**
 - *Wie erfreut Wein Gott?* *Tiroschi* (תִּירוֹשִׁי) ist junger Wein. Man goss ihn als Trankopfer am Altar aus (Daʿat Mikra, Olam ha-Tanach, Ralbag). Bei Menschen macht er „das Herz froh“ (Ps 104,15).
@@ -167,6 +171,7 @@ Er verschwindet, und man hört nichts mehr von ihm. Seine Worte aber bleiben und
   - Beerot: Olam ha-Tanach erwägt die Stadt der Gibeoniter (Jos 9,17) oder einen Ort dieses Namens in Jissachar.
 - *Warum mehrere Verben für eine Flucht?* „Er floh“, *wa-janos* (וַיָּנָס), „er lief davon“, *wa-jiwrach* (וַיִּבְרַח), „er ging“, *wa-jelech* (וַיֵּלֶךְ), „er blieb“, *wa-jeschew* (וַיֵּשֶׁב). Daʿat Mikra erklärt: Das erste Verb fasst alles zusammen, die übrigen führen es aus.
 - *„Sein Bruder“:* Das letzte Wort des Verses ist *achiw* (אָחִיו). Vor dem eigenen Bruder muss man sich verstecken.
+- *Wie erging es anderen Vertriebenen?* In den Briefen aus Mari kommen Männer vor, denen man den Thron verwehrt hatte. Sie lebten an fremden Höfen und warteten auf ihre Stunde. Mit den meisten nahm es kein gutes Ende. Jotam hatte es besser, meint Sasson: Er verschwindet einfach.
 
 **22 Awimelech übt drei Jahre lang Gewalt über Israel aus.**
 - *Warum heißt es nicht „er war König“?* Dort steht *wa-jassar* (וַיָּשַׂר), verwandt mit *sar* (שַׂר), „Oberster“.
@@ -181,6 +186,7 @@ Zum ersten Mal in diesem Kapitel greift Gott ein, und der Erzähler sagt offen w
 - *Ist dann Gott schuld am Verrat?* Der Text sagt beides: Gott schickte den Geist, und die Herren „wurden untreu“, *wa-jiwgedu* (וַיִּבְגְּדוּ). Smith/Bloch-Smith bemerken, dass ein solcher Geist Menschen trifft, die schon im Unrecht sind. Ein Bündnis, das auf Mord gebaut war, trug den Verrat in sich.
 - *Warum diese Strafe?* Sie waren gemeinsam schuldig, also strafen sie einander. Das vergossene Blut fordert Vergeltung, wie beim ersten Brudermord: Das Blut Hewels schreit von der Erde (Gen 4,10; Sasson).
 - *Wer trägt die Schuld?* Beide. Awimelech hat gemordet, und Sichem hat „seine Hände gestärkt“, *chiseku et jadaw* (חִזְּקוּ אֶת־יָדָיו). Wer das Unrecht bezahlt und deckt, trägt es mit.
+- *Bereute die Stadt den Mord?* Der Text sagt nichts davon. Josephus füllt die Lücke: Schon bald habe es den Leuten von Sichem leidgetan, dass sie den Mord an Gidons Söhnen zugelassen hatten. Darum hätten sie Awimelech verjagt (Altertümer 5,7,3).
 - *Warum steht „ihr Bruder“ da?* *Achihem* (אֲחִיהֶם): Sichem hatte gesagt, er sei „unser Bruder“ (V. 3). Der Erzähler stellt klar, wessen Bruder er wirklich war.
 
 **25 Die Herren von Sichem legen ihm Hinterhalte auf den Gipfeln der Berge. Sie rauben jeden aus, der dort des Weges kommt, und es wird Awimelech gemeldet.**
@@ -190,6 +196,7 @@ Zum ersten Mal in diesem Kapitel greift Gott ein, und der Erzähler sagt offen w
   - Sie wollten ihn töten: So Ralbag. Die Männer warteten auf Awimelech. Die Reisenden plünderten sie nebenbei aus, denn vor einem König hatten sie keine Furcht. Er erfuhr davon und blieb fort.
 - *Was sagt das über Sichem?* Um gegen Awimelech zu kämpfen, muss man keine Reisenden ausrauben. Die Leute von Sichem sind genauso skrupellos wie er, sagt Alter. Vielleicht verrieten sie gerade dadurch ihre Verstecke.
 - *Ein schlechter Ruf:* Noch Hoschea vergleicht mit Räubern, die „auf dem Weg nach Sichem“ morden, *schechma* (שֶׁכְמָה, Hos 6,9; Smith/Bloch-Smith).
+- *Zwei Wörter, die zusammenklingen:* „Die auflauern“, *mearwim* (מְאָרְבִים), und „wer vorüberzieht“, *jaawor* (יַעֲבֹר), haben ähnliche Laute in vertauschter Folge (Smith/Bloch-Smith).
 
 **26 Da kommt Gaal, der Sohn Eweds, mit seinen Brüdern nach Sichem, und die Herren von Sichem vertrauen ihm.**
 Ein neuer Mann tritt auf, und wieder braucht es nicht viel, um die Stadt zu gewinnen.
@@ -228,6 +235,7 @@ Mit der Verwandtschaft hatte Awimelech die Stadt gewonnen. Mit der Verwandtschaf
   - Vielleicht schickte er wirklich Boten: Das hält Olam ha-Tanach für möglich.
   - Andere Fassungen: In der Septuaginta heißt es „ich würde sagen“, und so übersetzt Alter. In einer Handschrift aus Qumran steht „sie sagten“, dann rief es die Menge (bei Smith/Bloch-Smith).
 - *Was meint „mach dein Heer groß“?* *Rabbe zewaacha* (רַבֶּה צְבָאֲךָ) heißt: Bring alles mit, was du hast, mit dir werde ich fertig (Alter). Gidon hatte sein Heer verkleinert, damit Gott der Sieger ist (7,2). Gaal fordert den Gegner auf, seines zu vergrößern, damit der eigene Ruhm wächst.
+  - Der Klang: In *zewaacha wa-zea* (צְבָאֲךָ וָצֵאָה), „dein Heer, und rück aus“, wiederholen sich fast dieselben Laute (Smith/Bloch-Smith).
 
 **30–31 Sewul, der Oberste der Stadt, hört die Worte Gaals und wird zornig. Er schickt heimlich Boten zu Awimelech: „Gaal, der Sohn Eweds, und seine Brüder sind nach Sichem gekommen, und sie bringen die Stadt gegen dich auf.“**
 - *Warum lässt man Sewul im Amt?* Er war Awimelechs Mann, und doch schickt ihn niemand fort. Sasson erklärt es mit unsicheren Zeiten: Beamte überlebten, indem sie nach allen Seiten freundlich waren. Ralbag schließt daraus, dass nur ein Teil der Stadt zu Gaal hielt.
@@ -246,6 +254,7 @@ Sewul denkt an alles: an den Weg bei Nacht, den Hinterhalt und den Angriff im er
 **34 Awimelech und alle seine Leute brechen in der Nacht auf und legen sich in vier Abteilungen gegen Sichem in den Hinterhalt.**
 - *Befolgt er den Rat ganz?* Nur zum Teil, meint Daʿat Mikra. Er versteckt sich in den Bergen ringsum und schleicht nicht bis an die Stadt heran. Er sei zu stolz gewesen und habe den offenen Kampf im hellen Tageslicht gewollt. Sasson sieht eine Absicht: Weil die Truppe geteilt ist, wirkt sie klein, und Gaal traut sich heraus.
 - *Warum vier Gruppen?* *Arbaa raschim* (אַרְבָּעָה רָאשִׁים), „vier Köpfe“. Meist teilt man in drei (V. 43; 7,16). Zwei Forscher erklären die Vier mit dem Gelände: Um Sichem liegen vier Höhen, und von jeder konnte eine Gruppe kommen (bei Smith/Bloch-Smith).
+- *Kämpfte man damals in offener Schlacht?* Eher selten, sagt Sasson. Große Feldschlachten führten vor allem die Großmächte. Städte und Stämme bekämpften einander mit Überfällen und Hinterhalten. Belagerungen waren teuer, und im Sommer ging dabei oft das Wasser aus.
 
 **35–36 Gaal geht hinaus und stellt sich in das Stadttor, und Awimelech bricht mit seinen Leuten aus dem Hinterhalt hervor. Gaal sieht sie und sagt zu Sewul: „Da kommen Leute von den Gipfeln der Berge herab!“ Sewul sagt zu ihm: „Du siehst die Schatten der Berge für Menschen an.“**
 - *Was tut Gaal am Tor?* Dort sitzen die Ältesten und regeln, was die Stadt angeht. Er ist nun einer von ihnen und spielt den Herrn der Stadt. Sewul sitzt neben ihm und zeigt sich einverstanden (Daʿat Mikra).
@@ -280,6 +289,7 @@ Der große Redner läuft davon. Vom Kampf selbst erzählt der Vers fast nichts.
 - *Wie kann Sewul einen Mann vertreiben, für den die Stadt eben noch gekämpft hat?*
   - Die Stadt ließ den Verlierer fallen: So Daʿat Mikra. Die Bürger hofften, Awimelech so zu versöhnen. Sewul half ihnen dabei, freundlich wie immer, und nahm der Stadt damit ihren Anführer.
   - Er gab Gaal die Schuld an allem: So Ralbag. Damit überzeugte er sogar Awimelechs Gegner. Oder er tat es mit denen, die noch zu Awimelech hielten.
+  - Er warf ihm Feigheit vor: So Josephus. Gaal habe sich im Kampf ängstlich gezeigt, sagt Sewul den Bürgern, und damit bringt er sie gegen ihn auf (Altertümer 5,7,4).
 - *Was wird aus den beiden?* Sie kommen nicht mehr vor. Der Text sagt nicht, ob Sewul umkam, als die Stadt fiel.
 
 **42–43 Am nächsten Tag geht das Volk aufs Feld hinaus, und man meldet es Awimelech. Er nimmt seine Leute, teilt sie in drei Abteilungen und legt sich auf dem Feld in den Hinterhalt. Als er sieht, dass das Volk aus der Stadt kommt, überfällt er es und schlägt es nieder.**

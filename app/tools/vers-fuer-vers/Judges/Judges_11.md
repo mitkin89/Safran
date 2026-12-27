@@ -16,11 +16,13 @@ Zwei Dinge erfährt man sofort, und sie passen nicht zusammen: Der Mann taugt et
   - Gott öffnet den Schoß: Vielleicht hatte die Mutter lange auf ein Kind gewartet (Sasson, ähnlich Olam ha-Tanach). So heißt es von Rachel (Gen 30,22).
   - Gott öffnet seine Hand: Auch ein Wunsch für das Neugeborene ist denkbar, wie in Ps 104,28 (Olam ha-Tanach).
   - Gott öffnet den Mund: Das tut er bei Dichtern und Propheten (Ps 51,17; Ez 3,27; Sasson). In diesem Kapitel öffnet allerdings Jiftach selbst den Mund, und zwar zu weit (siehe zu V. 35).
+  - Der Name anderswo: Man kennt ihn auch aus Ugarit in Syrien und aus Inschriften arabischer Wüstenstämme (Olam ha-Tanach).
 - *Was ist ein „gibbor chajil“ (גִּבּוֹר חַיִל)?* Olam ha-Tanach versteht hier „Kriegsmann“. Nach Sasson bezeichnet der Ausdruck einen Mann von Ansehen, sei es durch Mut, Amt oder Besitz, wie bei Boas (Rut 2,1). Er übersetzt darum „aus guter Familie“. Dann prallen die beiden Hälften des Verses noch härter aufeinander: vornehm durch den Vater, verachtet wegen der Mutter.
 - *War die Mutter wirklich eine Dirne?* Im Text steht *ischa sona* (אִשָּׁה זוֹנָה).
   - Ja: So einfach Daʿat Mikra. Olam ha-Tanach betont vor allem, was das für den Sohn hieß: Er war außerhalb einer Ehe geboren und stand noch unter dem Sohn einer Nebenfrau, wie Awimelech einer war (8,31).
   - Eine Wirtin: So das Targum, das den Ausdruck mildert (bei Sasson).
   - Eine Frau aus einem anderen Stamm: So Ralbag. Wer außerhalb des Stammes heiratete, verschob Erbland von einem Stamm zum anderen. Deshalb habe man eine solche Frau abfällig so genannt. Jiftach wäre dann ein ganz normaler Erbe gewesen.
+  - Eine Fremde, die der Vater liebte: So Josephus. Jiftach selbst nennt er einen Mann aus altem, edlem Geschlecht (Altertümer 5,7,8).
 - *Wer ist „Gilead“?* Sonst ist *Gilad* (גִּלְעָד) eine Landschaft. Hier ist es ein Mann, wohl ein angesehener aus dem Stamm Menasche. Er trug den Namen eines Vorfahren (Num 27,1; Daʿat Mikra, Hattin).
 - *Warum wird der Vater eigens genannt?* „Gilead zeugte Jiftach“, *wa-joled* (וַיּוֹלֶד). An der Vaterschaft gab es also keinen Zweifel, und der Vater zog ihn sogar in seinem Haus auf (Daʿat Mikra). Umso größer ist das Unrecht, das nun folgt.
 - *Soll man auf Jiftach herabsehen?* Hattin gibt zwei Antworten und lässt beide stehen.
@@ -44,6 +46,7 @@ Er „floh“, *wa-jiwrach* (וַיִּבְרַח). Das Wort zeigt, dass man ihn
 - *Erinnert das nicht an David?* Ja. Auch er floh, und um ihn sammelten sich Bedrängte und Verschuldete, etwa vierhundert Mann (1 Sam 22,1–2; Daʿat Mikra, Alter, Olam ha-Tanach). Hattin sieht auch den Unterschied: Davids Leute lebten nicht vom Raub.
   - Wozu solche Jahre gut sein können: Wer selbst am Rand gelebt hat, weiß, was Schwache brauchen. Hattin meint, Gott lasse künftige Anführer deshalb manchmal durch solche Zeiten gehen.
 - *Wo lag das Land Tow?* Im Nordosten, am Rand der Wüste. Daʿat Mikra und Olam ha-Tanach denken an et-Tajjibe im südlichen Baschan, zwischen Edrei und Bozra. Die Rabbinen suchten es bei Susita östlich des Sees Kinneret (bei Daʿat Mikra). Ein Ort *Tubu* kommt in den Amarnabriefen vor, die kanaanäische Fürsten im 14. Jh. v. an den Pharao schrieben. Zu Davids Zeit stellte Tow den Ammonitern Söldner (2 Sam 10,6; Olam ha-Tanach, Sasson).
+  - Was man davon weiß: In et-Tajjibe fand man Reste aus der Bronze- und der Eisenzeit. Schon eine Städteliste des Pharao Thutmosis III. (15. Jh. v.) nennt Tow (Olam ha-Tanach).
   - Ein „gutes“ Land: *Tow* (טוֹב) heißt „gut“. Hattin hört darin Ironie. Während die Leute, die ihn vertrieben haben, in Not geraten, sitzt Jiftach im „guten Land“.
 
 **4–5 Nach einiger Zeit führten die Ammoniter Krieg gegen Israel. Da gingen die Ältesten von Gilead, um Jiftach aus dem Land Tow zu holen.**
@@ -99,6 +102,9 @@ Von einem Bandenführer hätte man einen Überfall erwartet. Jiftach verhandelt.
 Der König hat einen Grund, und er klingt nicht schlecht. Der Streit geht um Geschichte.
 - *Um welches Land geht es?* Um die Südhälfte von Gilead. Der *Arnon* (אַרְנוֹן) begrenzt sie im Süden, der *Jabbok* (הַיַּבֹּק) im Norden, der Jordan im Westen (Daʿat Mikra, Olam ha-Tanach).
 - *Hatte er recht?* Zum Teil. Vor langer Zeit hatte das Gebiet Moab und Ammon gehört. Dann eroberte es der Amoriterkönig Sichon, und erst ihm nahm Israel es ab (Num 21,24–26). Genau dieses Zwischenstück lässt der König weg (Hattin).
+- *Warum erfahren wir gerade hier, was der Feind zu sagen hat?* Womit die anderen Feinde ihre Kriege begründeten, verschweigt das Buch. Daʿat Mikra erklärt die Ausnahme so:
+  - Bei den Kanaanitern war die Frage entschieden: Auch Sisera und Jawin (Kap. 4) werden geklagt haben, Israel habe ihnen ihr Land genommen. Aber dieses Land einzunehmen war Israel geboten.
+  - Das Land von Ammon und Moab war geschützt: Gott hatte es den Nachkommen Lots gegeben und Israel verboten, es anzutasten (Dtn 2,9.19). Hätte der König recht, dann hätte Israel ein Gebot gebrochen. Darum prüft der Streit zugleich, ob Israel sich an die Tora gehalten hat. Jiftachs Antwort lautet ja, denn das Land gehörte damals schon dem Amoriter Sichon.
 - *Warum verlangt ein Ammoniter auch moabitisches Land?* Er sagt „gib *sie* zurück“, *etehen* (אֶתְהֶן), in der Mehrzahl. Daʿat Mikra denkt an zwei Länder, eines von Moab im Südwesten und eines von Ammon im Nordosten. Beide Völker stammen von Lot ab (Gen 19,37–38) und hielten meist zusammen. Der König spricht also für beide. Zu dieser Zeit war Ammon das stärkste Reich östlich des Jordan (Olam ha-Tanach).
 - *Ist „friedlich“ freundlich gemeint?* Kaum. Sein Heer steht schon in Gilead. *Be-schalom* (בְּשָׁלוֹם) heißt hier: ohne Widerstand. Es ist eine letzte Drohung (Sasson).
 
@@ -109,7 +115,7 @@ Es folgt eine der längsten Reden des Buches. Der Mann, den man für einen Raufb
   - Gott hat es uns gegeben: So wie jeder behält, was sein Gott ihm gibt (V. 23–24).
   - Der König von damals hat nichts gefordert: Balak wusste, warum (V. 25).
   - Ihr kommt zu spät: Dreihundert Jahre lang hat niemand Einspruch erhoben (V. 26).
-- *Warum nennt er zuerst Moab, wenn er mit Ammon redet?* Weil der König im Namen beider Völker fordert (Daʿat Mikra). Außerdem gehörte der Süden des umstrittenen Gebiets früher zu Moab (Num 21,26; Olam ha-Tanach).
+- *Warum nennt er zuerst Moab, wenn er mit Ammon redet?* Weil der König im Namen beider Völker fordert (Daʿat Mikra). Außerdem gehörte der Süden des umstrittenen Gebiets früher zu Moab (Num 21,26; Olam ha-Tanach). In seiner Einleitung nennt Daʿat Mikra noch einen Grund: Auch Moabs Land durfte Israel nach der Tora nicht antasten (Dtn 2,9).
 - *Warum „So spricht Jiftach“, ko amar Jiftach (כֹּה אָמַר יִפְתָּח)?* So beginnen amtliche Botschaften von Königen. Ralbag vermutet, der Name allein sollte den Gegner einschüchtern. Sasson hält die lange Rede eher für einen Brief als für eine mündliche Nachricht.
 - *Wollte Jiftach den König überzeugen?*
   - Ja: So Olam ha-Tanach und Hattin. Er suchte einen friedlichen Ausgang.
@@ -134,6 +140,9 @@ Der letzte Satz ist der entscheidende. Nördlich des Arnon hatte Moab schon nich
 **19 „Israel schickte Boten zu Sichon, dem König der Amoriter, der in Heschbon regierte: ‚Lass uns bitte durch dein Land zu meinem Ort ziehen!‘“**
 Nun kommt der Mann ins Spiel, den der König von Ammon verschwiegen hat. (Die Geschichte steht ausführlich in Num 21,21–25.)
 - *Welcher „Ort“ ist gemeint?* *Ad mekomi* (עַד־מְקוֹמִי) heißt: bis an den Jordan und in das Land Kanaan, das Israel versprochen war (Daʿat Mikra, Olam ha-Tanach). Auch von Sichon wollte Israel nichts als den Weg.
+- *Wie genau folgt Jiftach der Tora?* Sasson stellt seine Rede neben Num 21,21–25 und Dtn 2,26–36.
+  - Das Angebot: In Num 21,22 will Israel weder Felder noch Weinberge noch Brunnen anrühren, in Dtn 2,28 Essen und Wasser bezahlen. Jiftach erwähnt nur die Bitte um den Durchzug.
+  - Eine Lücke: Jiftach erklärt nicht, wie Sichon zu diesem Land gekommen war, nämlich durch einen Sieg über Moab (Num 21,26). Dabei hängt sein Beweis gerade daran.
 - *Wer war Sichon?* Ein Amoriter, dem die ganze Südhälfte Gileads gehörte. Seine Hauptstadt Heschbon lag nordöstlich des Berges Newo (Daʿat Mikra; zur Ausgrabung siehe zu Num 21,25).
 
 **20 „Sichon aber traute Israel nicht und ließ es nicht durch sein Gebiet. Er sammelte sein ganzes Volk, lagerte in Jahaz und kämpfte gegen Israel.“**
@@ -257,6 +266,7 @@ Sie antwortet ruhig und würdig. Sie greift seine Worte auf, geht aber auf die V
   - Aus Tapferkeit und Liebe: Daʿat Mikra nennt sie eine Heldin. Sie gibt ihr Leben hin für die Ehre ihres Vaters und für Israels Rettung. Auch Olam ha-Tanach nennt sie mutig: Sie bestärkt ihn.
   - Weil sie dasselbe Falsche glaubt: So Hattin. Ihr Einverständnis zeigt ihm, wie tief fremde Vorstellungen in Israel eingedrungen waren. Selbst sie hält das Gelübde für fromm.
   - Ein leiser Tadel: Den hört Sasson heraus. *Du* hast den Mund aufgetan, sagt sie, also trägst *du* die Verantwortung.
+  - Mit Freude: So stellt Josephus es dar. Sie gibt ihr Leben gern hin, weil ihr Vater gesiegt hat und ihr Volk frei ist (Altertümer 5,7,10).
 - *Was meint sie mit „Vergeltung“?* *Nekamot* (נְקָמוֹת) sind hier gerechte Urteile und keine blinde Rache, erklärt Daʿat Mikra. Jiftach hatte Gott gebeten, zwischen Israel und Ammon zu richten (V. 27). Die Tochter sagt: Das hat er getan.
 
 **37 Und sie sagte zu ihrem Vater: „Dies eine soll mir gewährt werden: Lass mir zwei Monate Zeit. Dann will ich auf die Berge gehen und um meine Jugend weinen, ich und meine Freundinnen.“**

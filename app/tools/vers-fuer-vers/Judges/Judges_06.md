@@ -14,6 +14,9 @@ Midianiter und andere Wüstenstämme fallen jedes Jahr zur Erntezeit ins Land ei
   - Ein Zweifler: Hattin und Shulman halten Zögern und Zweifel für den Grundzug seiner Laufbahn. Shulman sieht darin die Schwäche, an der er am Ende scheitert.
   - Ein Mann, der wächst: So Daʿat Mikra. Gerade die Prüfungen machten aus dem ängstlichen, bescheidenen Bauernsohn einen kühnen und klugen Anführer.
   - Ein gesunder Zweifler: Sasson findet diesen Zug an ihm liebenswert.
+- *Wo klingt in Gidons Berufung die Tora mit?* An vielen Stellen. Jehuda Kil hat in der Einleitung von Daʿat Mikra Verse aus Schoftim neben die Verse der Tora gestellt, an die sie erinnern. Die meisten Beispiele aus Kap. 6 stehen unten beim Vers: die Zehn Gebote (V. 7–8), Mosche (V. 16), Jaakow (V. 22) und Awraham (V. 39). Zwei weitere:
+  - Awraham: „Wenn ich Gunst in deinen Augen gefunden habe“, sagt auch er, als Gäste vor seinem Zelt stehen (V. 17; Gen 18,3).
+  - Josef: „Friede sei mit euch, fürchtet euch nicht“, so beruhigt sein Hausverwalter in Ägypten die Brüder (V. 23; Gen 43,23).
 
 **1 Die Israeliten tun, was in den Augen des Ewigen böse ist, und der Ewige gibt sie in die Hand Midians, sieben Jahre lang.**
 Worin das Böse bestand, sagt der Vers nicht. Aus 2,11–13 und 3,7 weiß man es: Israel lief den Göttern der Nachbarn nach. V. 25 bestätigt es, denn dort steht ein Baalsaltar mitten im Dorf.
@@ -42,6 +45,10 @@ Es war kein einzelner Krieg, sondern ein Unglück, das sich Jahr für Jahr wiede
   - *Amalek* (עֲמָלֵק) ist Israels alter Feind aus der Wüstenzeit (Ex 17,8–16). Er half auch schon Eglon von Moab (3,13).
   - Die „Söhne des Ostens“, *bene Kedem* (בְנֵי־קֶדֶם), sind Wanderstämme, die mit den Midianitern verwandt waren (Gen 25,6). Sie lebten in den Wüsten von Nordarabien bis in die Gegend des Eufrat (Daʿat Mikra). Schon die ägyptische Erzählung von Sinuhe kennt im Osten ein Land dieses Namens (Smith/Bloch-Smith).
 - *Taten sich Wüstenstämme öfter zusammen?* Ja. Ps 83,6–9 zählt ein ganzes Bündnis gegen Israel auf (Olam ha-Tanach).
+- *Warum kamen sie gerade in dieser Zeit so oft?* Überfälle aus der Wüste gab es schon immer. In der Richterzeit wurden sie nach Daʿat Mikra häufiger und heftiger, und vermutlich hatte ausgerechnet Israel das Vorbild geliefert.
+  - Was die Wüstenvölker sahen: Auch Israel war mit Zelten und Herden aus der Wüste gekommen. Es hatte aber ein bebautes Land erobert und war geblieben. Das wollten andere nachmachen.
+  - Was sie nicht verstanden: Israel trieb nicht die Beutelust. Es wollte in das Land, das Gott den Vätern zugeschworen hatte, und dort roden, bauen und säen (vgl. Jos 17,15; 19,50). Midian dagegen kam, um das Land „zu verderben“, *le-schachatah* (לְשַׁחֲתָהּ, V. 5).
+- *Wie erzählt es Josephus?* Bei ihm haben die Überfälle Methode. Im Winter ließen die Midianiter die Israeliten ungestört das Feld bestellen. Im Sommer kamen sie und vernichteten, was gewachsen war (Altertümer 5,6,1).
 - *Warum war gerade dieser Feind so demütigend?* Vor einem Weltreich darf man sich fürchten. Hier aber wird Israel von Leuten überwältigt, die keinen König, keine Hauptstadt und kein Reich haben. Man weiß nicht, wann sie kommen und wo man sie treffen kann. Shulman erinnert an Mosches Lied: Gott werde sein Volk durch ein „Nicht-Volk“ reizen, *be-lo am* (בְּלֹא־עָם, Dtn 32,21).
 - *Eine kürzere Fassung:* „Und sie zogen herauf gegen ihn“, *we-alu alaw* (וְעָלוּ עָלָיו), fehlt in einem Bruchstück aus Qumran (4QJudgᵃ) und in der lateinischen Übersetzung (Olam ha-Tanach, Sasson, Smith/Bloch-Smith).
 
@@ -50,7 +57,11 @@ Die Räuber rauben nicht im Vorbeireiten. „Sie lagern“, *wa-jachanu* (וַי
 - *Warum taten sie das?* In trockenen Jahren fanden die Hirten in den Bergen und Wüsten östlich des Jordan keine Weide. Dann kamen sie im Sommer auf Israels Felder, und wenn es bei ihnen wieder Gras gab, zogen sie heim (Olam ha-Tanach, ähnlich Hattin). Sasson traut ihnen mehr zu: Sie zerstörten mit Absicht und wollten sich im Land festsetzen. Smith/Bloch-Smith widersprechen, denn von Ansiedlung sei keine Rede.
 - *Was heißt „bis nach Gasa hin“?* *Ad boacha Asa* (עַד־בּוֹאֲךָ עַזָּה) bedeutet: durch das ganze Land. Gasa lag am äußersten Rand des besiedelten Gebiets, dahinter begann das Land der Hirten (Daʿat Mikra; vgl. Jos 10,41). Die Räuber überquerten den Jordan bei Bet-Schean, kamen in die Jesreelebene und verteilten sich von dort nach Norden, Süden und Westen (Daʿat Mikra).
 - *Was blieb den Bauern?* Schaf, *se* (שֶׂה), Rind, *schor* (שׁוֹר), und Esel, *chamor* (חֲמוֹר), sind Nahrung, Arbeitskraft und Transportmittel. Fehlen sie, dann bricht der ganze Hof zusammen (Sasson). Das erklärt, warum Gidon in V. 11 sein Getreide mit der Hand ausschlägt (Daʿat Mikra).
+- *Was hört man im Hebräischen?* „Sie ließen nicht übrig“, *lo jaschiru* (לֹא־יַשְׁאִירוּ), klingt an „in Israel“ an, *be-Jisrael* (בְּיִשְׂרָאֵל; Smith/Bloch-Smith).
+  - Ein zweiter Anklang: „Schwer lastete“ die Hand Midians, *wa-taas* (וַתָּעָז, V. 2), und nun reicht der Raubzug bis Gasa, *Asa* (עַזָּה; M. Garsiel bei Smith/Bloch-Smith).
+  - Dreimal drei: V. 2 nennt drei Verstecke, V. 3 drei Feinde und V. 4 drei Tiere (K. J. Murphy bei Smith/Bloch-Smith).
 - *Woran erinnert das?* An die Warnungen der Tora. Dort heißt es, dass Feinde die Saat und das Vieh verzehren werden, wenn Israel den Bund bricht (Lev 26,16; Dtn 28,33.51; Smith/Bloch-Smith).
+- *Gibt es aus alter Zeit eine ähnliche Klage?* Ja, aus dem Süden Mesopotamiens, etwa um 2000 v. Ischbi-Erra berichtet seinem König Ibbi-Sin von Ur, dass die Amoriter eingedrungen sind und einen Kornspeicher nach dem anderen besetzt haben. Zum Dreschen könne er darum kein Getreide mehr ausgeben (Smith/Bloch-Smith). Auch Gidon kann nur noch heimlich dreschen (V. 11).
 
 **5 Mit ihren Herden und Zelten kommen sie herauf, so zahlreich wie Heuschrecken. Sie und ihre Kamele sind nicht zu zählen. So kommen sie in das Land, um es zu verderben.**
 Es kommt nicht nur ein Heer, es kommen ganze Familien mit allem, was sie haben (Daʿat Mikra).
@@ -68,6 +79,10 @@ Es kommt nicht nur ein Heer, es kommen ganze Familien mit allem, was sie haben (
 **7–8 Als die Israeliten wegen Midian zum Ewigen schreien, schickt der Ewige ihnen einen Propheten. Der sagt: „So spricht der Ewige, der Gott Israels: Ich habe euch aus Ägypten heraufgeführt und euch aus dem Sklavenhaus herausgebracht.“**
 Nach 3,9 und 3,15 erwartet man jetzt: „Und der Ewige ließ ihnen einen Retter aufstehen.“ Stattdessen kommt ein Prophet, und er hat keine gute Nachricht (Shulman, Hattin).
 - *Warum erst ein Prophet?* Israel soll verstehen, warum es leidet. Das ist nach Shulman die Aufgabe jedes Propheten: Er zeigt, wie das, was in der Welt geschieht, mit der Treue zu Gott zusammenhängt.
+- *Kamen die Midianiter wegen der Götzen oder wegen der Dürre?* Daʿat Mikra stellt sich vor, wie die Propheten jener Zeit mit den Ältesten darüber stritten.
+  - Die Ältesten: Opfer sind eine Sache, Überfälle eine andere. In der Wüste ist Dürre, und unsere Dörfer am Rand des Landes sind schwach. Darum kommen sie.
+  - Der Prophet: Das weiß ich auch. Aber wer schickt den Regen, und wer hält ihn zurück? Wer macht Israel stark oder schwach?
+  - Was daraus folgt: Der Prophet bestreitet die Erklärung der Ältesten nicht. Er fragt nur weiter, bis zur eigentlichen Ursache: Israel hat Gott verlassen. (Zum Streit um den König siehe die Einleitung zu Kap. 1.)
 - *Wer war es?* Der Text nennt keinen Namen. Die Überlieferung denkt an Pinchas, den Enkel Aharons, der schon früher gegen Midian gezogen war (Num 25,7–8; 31,6; bei Sasson). Ralbag nimmt das an und fragt: Wenn Pinchas noch lebte, wozu brauchte man dann Dewora und Gidon? Seine Antwort: Vielleicht empfing er nur selten Gottes Wort, oder er war lange Zeit verschwunden, wie später Elijahu.
 - *Warum „ein Mann, ein Prophet“?* *Isch nawi* (אִישׁ נָבִיא) entspricht dem Ausdruck bei Dewora: *ischa newia* (אִשָּׁה נְבִיאָה, 4,4). Daʿat Mikra sieht noch einen Grund. In V. 11 kommt ein *malach* (מַלְאָךְ), ein Bote Gottes. „Mann“ soll klarmachen, dass hier ein Mensch redet und dort ein Engel.
 - *Woher stammen seine Worte?* Aus den Zehn Geboten. „Ich“, *anochi* (אָנֹכִי), „aus dem Sklavenhaus“, *mi-bet awadim* (מִבֵּית עֲבָדִים), so beginnt das erste (Ex 20,2; Daʿat Mikra, Shulman).
@@ -90,11 +105,13 @@ Der Blick geht vom ganzen Volk auf einen einzigen jungen Mann, der im Verborgene
   - So war es üblich: Gedroschen wurde auf der Tenne, einem flachen, windigen Platz vor dem Ort. Ein Tier zog einen schweren Schlitten über die Halme, und dann warf man das Korn in die Luft, damit der Wind die Spreu forttrug (Hattin, Sasson). Das sah man von weitem.
   - So macht es Gidon: Er schlägt die Halme mit einem Stock, *chowet* (חֹבֵט), wie arme Leute, die nur eine Handvoll Ähren haben (vgl. Rut 2,17). Tiere hat er dafür nicht mehr, die haben die Midianiter geraubt (Daʿat Mikra).
   - Der Ort: Die *gat* (גַּת) ist eine in den Fels gehauene Grube für Trauben. Sie lag tief und zwischen Weinbergen, und zur Zeit der Weizenernte brauchte sie niemand (Daʿat Mikra, Hattin, Sasson).
+  - Der Klang: „Er schlug Weizen aus“, *chowet chittim* (חֹבֵט חִטִּים), sind zwei Wörter mit fast denselben Lauten. Dasselbe Verb steht in Jes 27,12 im Bild für Gottes Eingreifen. Smith/Bloch-Smith hören darin schon den künftigen Krieger.
 - *Was für ein Baum war das?* *Ela* (אֵלָה) ist eine Terebinthe, ein breiter, nicht sehr hoher Baum mit dem Fachnamen Pistacia (Daʿat Mikra). Unter solchen Bäumen fanden Begegnungen mit Gott statt, und sie galten vielen als heilig (Olam ha-Tanach). Gidons Sohn Awimelech wird später bei einem ähnlichen Baum zum König gemacht (9,6; Sasson).
 - *Wo lag Ofra?* Im Gebiet von Menasche, mehr ist nicht sicher. Der Zusatz „der Awiesriter“, *awi ha-esri* (אֲבִי הָעֶזְרִי), unterscheidet es von dem Ofra in Binjamin (Jos 18,23; Radak bei Smith/Bloch-Smith).
   - Taijibe südlich von Tulkarm: So führt es Daʿat Mikra an.
   - Farʿata, südwestlich von Sichem: Das hält Olam ha-Tanach für möglich. Auf Tonscherben aus Samaria steht der Name der Sippe Awieser, und danach wohnte sie in dieser Gegend. Scherben aus der Zeit der Richter hatte man am Ort bis dahin aber nicht gefunden.
   - Chirbet Awfar: Sechs Kilometer südwestlich von Sichem gelegen, bewahrt dieser Ort den Klang des alten Namens (Smith/Bloch-Smith).
+  - Gleiche Namen unterscheiden: In den Briefen aus der Stadt Mari am Eufrat hält man zwei Städte namens Sippar ebenso auseinander, nämlich durch den Stamm, der dort wohnte (Sasson).
 - *Was bedeuten die Namen?*
   - *Gidon* (גִּדְעוֹן) kommt von einem Wort für „abhauen, umhauen“ (Alter, Sasson). Mit diesem Wort gebietet die Tora, heilige Bäume fremder Götter umzuhauen: *tegaddeun* (תְּגַדֵּעוּן, Dtn 7,5). Genau das wird er in der Nacht tun. Seltsamerweise benutzt V. 25 dort ein anderes Verb (siehe zu V. 25).
   - *Joasch* (יוֹאָשׁ) enthält den Namen des Ewigen: „Der Ewige hat gegeben“ oder „heilt“ (Sasson). Ausgerechnet dieser Mann besitzt einen Altar für Baal.
@@ -228,7 +245,11 @@ Der erste Feind heißt nicht Midian. Er steht auf dem Grundstück des eigenen Va
   - Nur ein Tier: „Und“ kann auch „nämlich“ heißen (bei Smith/Bloch-Smith). Ein Teil der Septuaginta sagt statt „der zweite“ „der gemästete“ Stier (Olam ha-Tanach, Smith/Bloch-Smith).
 - *Warum sieben Jahre alt?* Für ein Opfertier ist das alt. Nirgends sonst nennt der überlieferte Text das Alter eines Opferstiers. Nur in einer Qumran-Handschrift und in der Septuaginta bringt Channa einen dreijährigen Stier dar (zu 1 Sam 1,24; Olam ha-Tanach).
   - Er wurde eigens für Baal großgezogen: So Daʿat Mikra. Sieben galt als heilige Zahl.
+  - Ein Vergleich: Auch in Mari mästete man im Palast Rinder für die Feste, und der König brachte sie als seine besondere Gabe dar. Sasson hält Joaschs Stier für ein solches Geschenk an Baal. Eine Wandmalerei aus dem Palast (18. Jh. v.) zeigt einen Priester, der einen Stier opfert (Olam ha-Tanach).
   - Er ist so alt wie die Not: Ralbag schließt daraus, dass der Götzendienst in Ofra und die Herrschaft Midians zur gleichen Zeit begannen. Auch andere sehen die sieben Jahre aus V. 1 gespiegelt (bei Sasson und Smith/Bloch-Smith).
+- *Zwei Altäre, zwei Namen:* Sasson stellt die beiden Szenen nebeneinander. Beide erzählen von einem Altar und enden mit einem Namen, sonst haben sie wenig gemeinsam.
+  - V. 11–24: Es ist Tag. Gidon redet, klagt und widerspricht. Den Altar baut er aus eigenem Antrieb, und den Namen bekommt der Altar: „Der Ewige ist Friede“.
+  - V. 25–32: Es ist Nacht. Gott befiehlt, und Gidon gehorcht ohne ein Wort. Den Namen bekommt der Mann: Jerubbaal.
 - *Ein verpasstes Wortspiel?* „Hau um“ heißt hier *tichrot* (תִּכְרֹת). Hätte Gott das Verb aus Dtn 7,5 benutzt, *tegaddeun* (תְּגַדֵּעוּן), dann hätte man Gidons Namen darin gehört. Sasson bedauert das und vermutet Absicht: In dieser Geschichte soll es um den anderen Namen gehen, Jerubbaal.
 
 **26 „Dann bau dem Ewigen, deinem Gott, einen Altar oben auf dieser Bergfeste, an der hergerichteten Stelle. Nimm den zweiten Stier und bring ihn als Brandopfer dar mit dem Holz der Aschera, die du umhaust!“**
@@ -255,6 +276,7 @@ Wir sehen die Zerstörung mit den Augen der Bewohner. Darum steht nur da, was ge
 - *Woran erkannten sie den Stier?* Vielleicht waren Teile übrig, zum Beispiel die Hörner. Oder sie schlossen es daraus, dass er im Stall fehlte (Ralbag).
 - *Wurde so etwas sonst bestraft?* Ein assyrischer Beamter meldet im 8. Jh. v., dass ein gewisser Hiram in Sidon den heiligen Baum seines Tempels umhieb und nach Tyrus schaffen wollte. Man brachte ihn dafür außer Landes (Smith/Bloch-Smith).
 - *Hieß Zerstören, dass man an den Gott nicht glaubte?* Im alten Orient nicht. Wer den Tempel eines Feindes niederriss, wollte ihm die Hilfe seines Gottes nehmen. Er hielt diesen Gott also für wirklich und mächtig (Sasson). Gidons Tat sagt etwas anderes: Baal ist gar kein Gott.
+- *Zur Form der Verben:* *Nuttaz* (נֻתַּץ) und *korata* (כֹּרָתָה) sehen aus wie die verstärkte Form des Passivs, das Pual. Daʿat Mikra gibt auch eine andere Ansicht weiter: Es sei ein altes Passiv der einfachen Form. Denn in V. 30 steht für dieselbe Tat das einfache Aktiv, *nataz* (נָתַץ) und *charat* (כָרַת).
 
 **29–30 Sie sagen zueinander: „Wer hat das getan?“ Sie forschen und suchen und sagen: „Gidon, der Sohn Joaschs, hat das getan.“ Da sagen die Leute der Stadt zu Joasch: „Gib deinen Sohn heraus, er muss sterben! Denn er hat den Baalsaltar niedergerissen und die Aschera dabei umgehauen.“**
 Gidons Vorsicht hat nichts genützt.
@@ -266,6 +288,8 @@ Gidons Vorsicht hat nichts genützt.
 Der Besitzer des Altars rettet den, der ihn zerstört hat. Er tut es mit einem klugen Gedanken.
 - *Was ist der Kern seines Arguments?* Ein Gott soll Menschen retten, nicht umgekehrt. Wer für Baal kämpfen will, gibt zu, dass Baal es selbst nicht kann (Daʿat Mikra, Alter, Olam ha-Tanach). „Wollt ihr ihn retten?“, *toschiun* (תּוֹשִׁיעוּן), ist reiner Spott. Dasselbe Wort beschreibt sonst, was Gott für Israel tut.
 - *Warum soll der Verteidiger Baals sterben?* Joasch redet wie ein besonders frommer Baalsdiener. Sich ungefragt zum Beschützer eines Gottes zu machen, ist eine Beleidigung dieses Gottes, und darauf steht der Tod (Daʿat Mikra, Sasson). Hattin nennt es einen Geistesblitz: Joasch tritt für Baal ein und untergräbt zugleich den Glauben an ihn.
+- *Warum sagt Joasch nicht offen, dass Baal kein Gott ist?* Dann hätten sie ihm vielleicht nicht zugehört, meint Ralbag. Wer viele Menschen von einer Tat abbringen will, soll scheinbar zustimmen und von dem ausgehen, was sie selbst glauben. So sagt Joasch: Wenn Baal ein Gott ist, dann kränkt ihn, wer für ihn kämpfen will.
+  - Ein Vorgänger: Auch Reuwen verlangte nicht, dass seine Brüder Josef freilassen. Er schlug nur vor, kein Blut zu vergießen und ihn in die Grube zu werfen (Gen 37,21–22; Ralbag). Retten wollte er ihn später.
 - *Was heißt „bis zum Morgen“?* Darüber wird gestritten, denn es ist ja schon Morgen.
   - So lange darf das Urteil dauern: Wer Baal verteidigt, wird vor dem nächsten Morgen getötet. So lesen es Ralbag und Olam ha-Tanach.
   - So lange hat Baal Zeit: Wartet ab, bis morgen wird er sich selbst rächen, wenn er kann (Daʿat Mikra). Auch Mosche verschob eine Entscheidung auf den nächsten Morgen, als Korach sich auflehnte: *boker* (בֹּקֶר, Num 16,5).
@@ -300,6 +324,7 @@ Eben noch arbeitete Gidon nur im Schutz der Nacht. Jetzt ruft er mit lautem Horn
   - Ein Vergleich: In Mesopotamien sagte man, Götter und Könige seien von einem furchterregenden Glanz umhüllt (Sasson, Smith/Bloch-Smith).
 - *Was bewirkt dieser Geist?* Das Targum übersetzt „Geist der Stärke“. Ralbag erwägt auch prophetischen Geist. „Der Geist des Ewigen“, *ruach adonai* (רוּחַ יְהוָה), kommt im Buch auch über Otniel, Jiftach und Schimschon (3,10; 11,29; 13,25; 14,6.19; 15,14). Shulman nennt es einen Mut, der über das Gewöhnliche hinausgeht.
 - *Wozu das Schofar?* Auch Ehud rief so sein Heer zusammen (3,27), später Schaul (1 Sam 13,3). Der Prophet Jecheskel macht aus dem Horn des Wächters ein Bild für den Ruf zur Umkehr (Ez 33,1–9). Darum, meint Shulman, hört Maimonides auch im Schofar von Rosch Haschana einen Weckruf.
+  - Ein Bild dazu: Auf einem Basaltrelief aus Karkemisch am Eufrat (9. oder 8. Jh. v.) sieht man einen Mann, der ein solches Horn bläst (Olam ha-Tanach).
 - *Warum folgt gerade Awieser zuerst?* Es ist Gidons eigene Sippe. Nach Ralbag waren es die Bewohner von Ofra. Dann folgen ihm jetzt Leute, die eben noch seinen Tod verlangt hatten. Und die „geringste Sippe“ (V. 15) kommt auf den ersten Ruf. Gidon kann besser führen, als er zugeben wollte (Shulman).
 
 **35 Er schickt Boten durch ganz Menasche, und auch Menasche sammelt sich hinter ihm. Er schickt Boten nach Ascher, Sewulun und Naftali, und sie ziehen herauf, ihnen entgegen.**
@@ -347,4 +372,5 @@ Diese zweite Probe ist das größere Wunder. Wolle, die mitten im Tau trocken bl
 - *Ein kleiner Unterschied:* Beim ersten Mal hieß es nur „so geschah es“, *wa-jehi chen* (וַיְהִי־כֵן, V. 38). Jetzt steht da: „*Gott* tat es so“, *wa-jaas Elohim ken* (וַיַּעַשׂ אֱלֹהִים כֵּן).
   - Weil es das größere Wunder war: So Sasson.
   - Weil Gott Israel nicht austrocknet: So erklärten es die Rabbinen (bei Sasson). In der ersten Nacht blieb das Land trocken, und das schrieb man Gott nicht gern zu. Denn er verspricht: „Ich will für Israel sein wie der Tau“, *ka-tal* (כַטַּל, Hos 14,6).
+- *Ein Rahmen um das Geschehen:* „In jener Nacht“, *ba-laila ha-hu* (בַּלַּיְלָה הַהוּא), begann in V. 25 die Zerstörung des Baalsaltars. Mit denselben Worten schließt hier die letzte Probe (Olam ha-Tanach).
 - *Warum schweigt Gott?* In diesem Kapitel hat er mit Gidon gesprochen, ihn beruhigt und ihm Befehle gegeben. Beim Vlies handelt er nur (Smith/Bloch-Smith). Das nächste Wort kommt in 7,2, und es ist eine Überraschung. Wer so oft Sicherheit verlangt hat, muss nun fast sein ganzes Heer nach Hause schicken.

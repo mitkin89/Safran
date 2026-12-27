@@ -63,12 +63,18 @@ bc0189a6a2	sprache
 841f30cbe8	hist
 ac43bb5dda	hist
 2ba523c988	hist
-7a5a972b21	hist
+9b01c54bd3	hist
+b817a3e965	hist
+83268468d0	hist
+7eeeb4eed6	tradition
+d3d4754404	ethik
+8a5ec81e33	midrasch
 5db584f052	
 27d13b5d46	hist,text
 494aa237cb	sprache
 a2bd0c7d00	
 4ba585a245	text
+8bdce0cbc1	ort
 6b89643cd0	
 b8aa4f7ab3	midrasch
 e622b74314	midrasch
@@ -81,7 +87,7 @@ fdb1c4201f	person
 fad8868965	aufbau
 d0408b496f	hist
 5d49fd5271	ort
-d3526ed8b0	ort
+d0a4700e6a	ort,arch
 e99cd0318a	ort
 4ecb3a0b53	midrasch
 ea0dfe8ec5	
@@ -95,10 +101,10 @@ d6cbd1025b	hist
 dc4c4ee2e2	aufbau
 2401cc27e9	
 05b595237f	midrasch
-c313544f84	
+25b6b912b8	midrasch
 d6e8088946	
 eb9f631941	sprache
-a3c74d1732	ort
+1cf5b28666	ort
 b81b3a406d	aufbau
 0e2f2d0c17	midrasch
 a218ac863f	
@@ -106,6 +112,7 @@ e16bb4f033	hist
 0bf45c618c	
 935294f052	sprache
 7cafd52d1d	
+3e07089a87	midrasch
 b744c55c2b	
 870add135e	ort
 766ad3a96d	ort

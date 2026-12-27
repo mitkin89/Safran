@@ -19,6 +19,7 @@ Mit diesem Kapitel beginnt die Geschichte Schimschons (Kap. 13–16). Israel ist
   - Zufall war nichts davon: Seine Abenteuer sehen wie private Verwicklungen aus. Der Schlüssel steht in 14,4: Es kam vom Ewigen.
 - *Woran erinnert die Geschichte?* Vor allem an Schmuel. Auch seine Mutter war kinderlos, und auch auf sein Haupt sollte kein Schermesser kommen (1 Sam 1,11). Den Unterschied sehen Hattin und Olam ha-Tanach: Channa bat um das Kind und gelobte die Weihe selbst. Bei Manoach und seiner Frau kommt alles von Gott, ungefragt. Im Aufbau ähnelt das Kapitel auch der Berufung Gidons (6,11–24).
 - *Wer trägt die Handlung?* Eine Frau ohne Namen. „Manoach“ steht in diesem Kapitel siebzehnmal, sie heißt immer nur „die Frau“ oder „seine Frau“, zusammen vierzehnmal. Trotzdem kommt der Engel beide Male zu ihr, und sie versteht mehr als ihr Mann (Alter, Olam ha-Tanach). Für Alter ist das ein Vorspiel: Auch im Leben ihres Sohnes werden Frauen den Lauf der Dinge bestimmen.
+- *Wie viel Platz bekommt Schimschon?* Seine Geschichte hat 96 der 618 Verse des Buches. Nur Gidon hat mit 100 Versen (Kap. 6–8) etwas mehr. Dabei befreit Schimschon das Land gar nicht. Die Länge misst hier also nicht den Erfolg, sondern wie viel der Erzähler an diesem Leben zeigen will.
 
 **1 Wieder tun die Israeliten, was in den Augen des Ewigen böse ist. Da gibt sie der Ewige in die Gewalt der Philister, vierzig Jahre lang.**
 Mit diesem Satz eröffnet das Buch zum letzten Mal einen seiner Kreisläufe. Dass Israel „böse handelt“, *ha-ra* (הָרַע), stand vorher schon sechsmal da (2,11; 3,7.12; 4,1; 6,1; 10,6).
@@ -27,6 +28,7 @@ Mit diesem Satz eröffnet das Buch zum letzten Mal einen seiner Kreisläufe. Das
   - Gottes Zurückhaltung: So Sasson. In 10,13 hatte Gott gesagt, er werde Israel nicht mehr retten. Auch später bittet nur Schimschon um Hilfe, und zwar für sich selbst (15,18; 16,28).
   - Der Aufbau wechselt auch sonst: So Olam ha-Tanach. Nicht jede Richtergeschichte hat alle Teile. Wo man die Berufung des Retters erwartet, steht hier die Erzählung von seiner Geburt.
 - *Wie lang sind vierzig Jahre?* So lange dauert keine andere Bedrückung in diesem Buch. Die nächstlängste, unter Jawin, dauerte zwanzig Jahre (4,3). Unter Otniel, Dewora und Gidon hatte das Land vierzig Jahre *Ruhe* (3,11; 5,31; 8,28). Sasson sieht darin eine bittere Umkehrung.
+- *War die Not nach vierzig Jahren vorbei?* Nein. Nach Daʿat Mikra war das erst der Anfang der Philisterherrschaft. Zuerst traf es die Reste des Stammes Dan (14,4), dann das große Jehuda (15,11). Zur Zeit Schmuels und Schauls standen Posten der Philister sogar in den Städten Binjamins (1 Sam 10,5; 13,3). Darin unterscheiden sie sich von Moab oder Midian, deren Druck nach einer Generation endete. Das erklärt auch, warum es von Schimschon nur heißt, er werde „anfangen“ zu retten (V. 5).
 - *Wann in diesen vierzig Jahren lebte Schimschon?* Er richtete Israel zwanzig Jahre „in den Tagen der Philister“, *bi-me felischtim* (בִּימֵי פְלִשְׁתִּים, 15,20).
   - Mittendrin: So Olam ha-Tanach. Seine zwanzig Jahre liegen innerhalb der vierzig, und die Herrschaft der Philister überdauerte ihn.
   - In der zweiten Hälfte: Das hält Kitchen für wahrscheinlich, falls er früh in dieser Zeit geboren wurde. In seiner Tabelle steht Schimschon um 1070 v.
@@ -45,6 +47,8 @@ Mit diesem Satz eröffnet das Buch zum letzten Mal einen seiner Kreisläufe. Das
 - *Gab es nicht schon bei Awraham Philister?* Ja (Gen 21,32; 26,1). Daʿat Mikra unterscheidet zwei Gruppen. Die frühen lebten als Hirten und Bauern bei Gerar im Süden, und Israel hatte mit ihnen keinen großen Streit. Die späteren kamen als Eroberer. Mit ihnen rang Israel von Schimschon bis zu David und noch danach.
 - *Wie kam es zum Zusammenstoß?* Daʿat Mikra verfolgt die Spuren im Buch. Am Anfang werden an der Küste noch keine Philister erwähnt (1,18–19), und den Stamm Dan drängen Amoriter ab (1,34). Schamgar trifft auf erste Trupps (3,31). In Schimschons Tagen sitzen sie fest an der Küste und im Hügelland, und die Männer Jehudas sagen offen: „Die Philister herrschen über uns“ (15,11).
 - *Passt das zeitlich?* Ja. Kitchen setzt ihre Ankunft um 1180 v. an. Zwischen etwa 1175 und 1070 v. berichtet das Buch nach seiner Rechnung fast nur von Feinden aus dem Norden und Osten, von den Philistern kaum mehr als bei Schamgar. Zum Hauptgegner werden sie erst mit Schimschon. Das passt zu einem Volk, das eben erst an der Küste angekommen war und Zeit brauchte, um stark zu werden.
+- *Woher kommt der Name „Palästina“?* Er geht auf die Philister zurück. Hattin erinnert daran, dass Kaiser Hadrian im 2. Jh. n. nach dem Aufstand Bar Kochbas die Provinz Judäa umbenannte, in „Syria Palaestina“. Die Philister gab es damals schon lange nicht mehr. Nach Hattin sollte der Name an Israels alte Feinde erinnern und die Verbindung Israels mit dem Land vergessen machen.
+- *Hattins Vergleich mit heute:* Hattin vergleicht den frühen Zusammenstoß mit dem heutigen Konflikt zwischen Israel und den Palästinensern in Gasa. Dieser erinnere wenigstens dem Namen nach an jenen. Hattin spricht von einer Ironie der Geschichte. Dass die Palästinenser von den Philistern abstammen, sagt er nicht.
 
 **2 Da ist ein Mann aus Zora, aus der Sippe der Daniten, und er heißt Manoach. Seine Frau ist unfruchtbar und hat kein Kind geboren.**
 Eben ging es um ein ganzes Volk, jetzt um ein Ehepaar in einem Dorf am Rand des Philisterlandes.
@@ -93,6 +97,7 @@ In einem Satz stehen drei Dinge: das Kind, sein Haar und seine Aufgabe.
   - Tote werden nicht erwähnt: Nach den Rabbinen durfte Schimschon sich an ihnen verunreinigen. Darum sprechen sie von einer eigenen Art, der „Weihe Schimschons“ (Mischna Nasir 1,2; bei Daʿat Mikra; siehe zu Num 6,5).
 - *Galt für Schimschon also nur das Haarverbot?* Olam ha-Tanach nimmt das Gegenteil an: Alle drei Verbote aus Num 6 galten auch ihm, Wein, Schermesser und die Berührung mit Toten. Kap. 14 deute an, dass er zwei davon früh verletzte: Er ist im Weinberg und feiert ein Trinkgelage (14,5.10), und er greift in den toten Löwen (14,8–9). Sicher ist das nicht. Zu 14,10 schreibt derselbe Kommentar, das Fest beweise noch nicht, dass Schimschon Wein trank. Das Haar kam zuletzt (16,19), und das ist wohl kein Zufall: Es stand für die ganze Weihe.
 - *Kann man jemanden gegen seinen Willen weihen?* Diese Frage beschäftigt Hattin. Der Sinn der Weihe liegt ja darin, dass ein Mensch sich freiwillig beherrscht.
+  - Was das jüdische Recht dazu sagt: Nach der Mischna kann ein Vater seinen Sohn zum Nasiräer bestimmen. Widersprechen aber der Sohn oder seine Verwandten, so gilt es nicht (Nasir 4,6). Selbst dort kommt es also am Ende auf die Zustimmung an. Für eine Weihe wie die Schimschons, die vor der Geburt feststeht und bei der niemand gefragt wird, findet Hattin im Religionsgesetz kein Vorbild.
   - Als Schutz: So Ralbag. Gott wusste, dass Schimschon den Frauen nachlaufen würde. Wein macht das schlimmer, darum hielt Gott ihn von Anfang an davon fern. Hattin wendet ein, dass dieser Schutz dann nicht viel genützt hat.
   - Als Quelle der Kraft: Auch das findet Hattin bei mittelalterlichen Auslegern. Die Weihe war keine Last, sondern ein Geschenk. Er fragt zurück, warum dann andere Nasiräer nicht so stark waren und warum David die Philister ohne das alles besiegte.
   - Als Berufung wie bei Jirmejahu: Auch ihn hatte Gott vor der Geburt geheiligt (Jer 1,5). Der Vergleich hilft Hattin aber nur halb, denn ein Nasiräer war Jirmejahu nicht.
@@ -101,6 +106,7 @@ In einem Satz stehen drei Dinge: das Kind, sein Haar und seine Aufgabe.
   - Sie kommt von der Weihe: So Ralbag. Langes Haar kann nach seiner Meinung von Natur aus etwas zur Stärke beitragen. Solche Kraft verlöre man aber nach dem Scheren nur langsam. Schimschon verlor seine sofort. Also hatte Gott sie ihm wegen der Weihe zusätzlich gegeben.
   - Das Haar ist ein Zeichen, kein Zauber: So Olam ha-Tanach. Es zeigt, dass Schimschon Gott geweiht ist. Als es fällt, weicht Gott von ihm, und darum wird er schwach (16,20). Sobald es nachwächst, gilt er wieder als geweiht, und Gottes Geist kann wieder auf ihm ruhen (16,22; mehr zu 16,17).
 - *Was für ein Wort ist mora?* *Mora* (מוֹרָה) ist ein seltenes Wort für „Schermesser“. Es steht nur bei Schimschon (auch 16,17) und bei Schmuel. Die Tora sagt im Gesetz über den Nasiräer *taar* (תַּעַר, Num 6,5). Fast wörtlich wie hier gelobt es Channa für Schmuel: „Ein Schermesser soll nicht auf sein Haupt kommen“, *u-mora lo jaale al roscho* (וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ, 1 Sam 1,11).
+- *Eine seltene Form:* „Du wirst gebären“ heißt hier *we-joladt* (וְיֹלַדְתְּ), wörtlich etwa „und (du bist) eine Gebärende“. Daʿat Mikra erklärt es als alte, dichterische Form von *joledet* (יֹלֶדֶת), „gebärend“. Ähnlich gebildet ist *mekunnant* (מְקֻנַּנְתְּ), „nistend“, in Jer 22,23. Genau dasselbe *we-joladt* (וְיֹלַדְתְּ) hört Hagar vom Engel (Gen 16,11).
 - *Warum nur „anfangen“?* *Jachel* (יָחֵל) heißt „er wird beginnen“. Der Engel wählt seine Worte genau: Schimschons Siege bleiben unvollständig (Alter).
   - Ein Anfang mit langer Fortsetzung: Der Kampf ging unter Schmuel, Schaul und David weiter (Sasson, ähnlich Olam ha-Tanach). Schimschon sollte zeigen, dass die gefürchteten Philister überhaupt zu schlagen sind (Daʿat Mikra).
   - Dasselbe Wort bei Jiftach: Die Leute von Gilead suchten einen, „der anfängt, gegen die Ammoniter zu kämpfen“, *ascher jachel* (אֲשֶׁר יָחֵל, 10,18; Sasson).
@@ -112,6 +118,8 @@ Beim Engel schwieg sie. Erst jetzt hören wir ihre Stimme und merken, wie sehr d
 - *Warum hat sie nicht nachgefragt?* Aus Scheu (Olam ha-Tanach). Einen Fremden fragte man ohnehin nicht zuerst nach dem Namen. Höflicher war die Frage nach dem Weg oder dem Auftrag (Sasson).
 - *Eine andere Lesart:* In einer Fassung der Septuaginta, der alten griechischen Übersetzung, fehlt das „nicht“. Dort sagt sie: „Ich fragte ihn, woher er komme“, und seinen Namen nannte er ihr trotzdem nicht (Sasson).
 - *Was machten spätere Erzähler daraus?* Bei Josephus ist der Fremde groß und schön und Manoach eifersüchtig. Davon steht in der Bibel nichts. Sasson findet aber, dass die Frau in einer heiklen Lage war. Sie musste ihrem Mann erklären, dass ein Unbekannter ihr ein Kind angekündigt hatte.
+  - Bei Josephus erbittet die Frau selbst den zweiten Besuch des Engels, um ihren eifersüchtigen Mann zu beruhigen. Manoach bleibt misstrauisch und lässt sich alles noch einmal sagen (bei Sasson).
+  - Pseudo-Philo, eine jüdische Nacherzählung der Bibel aus dem 1. Jh. n., füllt die Lücken: Die Frau heißt Eluma, der Engel Fadahel, und Manoach bekommt sieben Generationen Vorfahren. Vor der Ankündigung streiten die Eheleute darüber, an wem die Kinderlosigkeit liegt (bei Sasson).
 
 **7 „Er sagte zu mir: ‚Du wirst schwanger und wirst einen Sohn gebären. Und nun trink keinen Wein und kein starkes Getränk und iss nichts Unreines. Denn ein Geweihter Gottes wird der Junge sein, vom Mutterleib an bis zum Tag seines Todes.‘“**
 Sie gibt die Botschaft weiter, aber nicht ganz so, wie sie sie gehört hat.
@@ -129,6 +137,7 @@ Manoach will nicht um einen Sohn bitten. Er will wissen, wie man ihn erzieht.
   - Er zweifelt noch: So Sasson. Er will es selbst hören. Dumm sei das nicht, denn vieles an der Sache muss ihm seltsam vorkommen.
 - *Wie betet er?* *Wa-jetar* (וַיֶּעְתַּר) heißt „er flehte“. Mit demselben Wort betet Jizchak für Riwka, die unfruchtbar ist (Gen 25,21; Daʿat Mikra). Die Anrede *bi adonai* (בִּי אֲדוֹנָי), „bitte, mein Herr“, kennt man von Gidon (6,15).
 - *Was heißt „lehren“ hier?* *We-jorenu* (וְיוֹרֵנוּ), „er soll uns unterweisen“, kommt von derselben Wurzel wie das Wort „Tora“ (Sasson).
+- *Eine Form aus alter Zeit:* „Der geboren wird“ heißt *ha-jullad* (הַיּוּלָּד). Nach Daʿat Mikra ist das der Rest einer sehr alten Passivform. Gemeint ist: der geboren werden soll. Dieselbe Bildung steht beim Dornbusch, der „nicht verzehrt wurde“, *ukkal* (אֻכָּל, Ex 3,2).
 
 **9 Gott hört auf Manoachs Stimme. Der Engel Gottes kommt noch einmal zu der Frau, als sie auf dem Feld sitzt. Ihr Mann Manoach ist nicht bei ihr.**
 Die Bitte wird erfüllt, nur anders als gedacht.
@@ -173,6 +182,12 @@ Manoach fragt nach dem Kind und bekommt eine Antwort über die Mutter.
   - Manoach: So Sasson für V. 13. Der Mann soll mit darauf achten, dass seine Frau es durchhält.
   - Das Volk, für das Manoach steht: So deutet es Hattin. Er liest „du“. Wer sich retten lassen will, muss auch selbst sein Leben ändern.
   - Der Sohn: Die Septuaginta lässt diese Lesart zu. Dort kann alles, was verboten ist, auf den Jungen bezogen werden (Sasson).
+- *Vier Fassungen nebeneinander:* Sasson stellt in einer Tabelle zusammen, was wer von den Vorschriften sagt.
+  - Der Engel zur Frau (V. 4–5): Sie soll auf Wein, starkes Getränk und Unreines verzichten. Dem Sohn soll kein Schermesser auf das Haupt kommen. Er wird Gott geweiht sein und anfangen, Israel zu retten.
+  - Die Frau zu Manoach (V. 7): Wein, starkes Getränk, Unreines und die Weihe. Neu ist „bis zum Tag seines Todes“. Schermesser und Rettung fehlen.
+  - Der Engel zu Manoach (V. 13–14): Wein, starkes Getränk, Unreines und neu alles, was vom Weinstock kommt. Weihe, Schermesser und Rettung fehlen.
+  - Schimschon zu Delila (16,17): nur das Schermesser und die Weihe.
+  - Was man daran sieht: Der Auftrag, Israel zu retten, wird nur ein einziges Mal ausgesprochen. Vom Haar ist nur in der ersten und in der letzten Fassung die Rede.
 - *Was kommt neu hinzu?* „Alles, was vom Weinstock kommt“, *mi-gefen ha-jajin* (מִגֶּפֶן הַיַּיִן). Gemeint sind auch Trauben, Rosinen und Essig, genau wie beim Nasiräer in Num 6,3–4 (Daʿat Mikra).
 
 **15 Manoach sagt zum Engel des Ewigen: „Wir möchten dich gern noch hier behalten und dir ein Ziegenböckchen zubereiten.“**
@@ -259,6 +274,11 @@ Den Namen gibt die Mutter, denn ihr war das Kind angekündigt worden (Olam ha-Ta
 - *Warum wird der Name nicht erklärt?* Bei Jizchak, Jaakow und Schmuel steht der Grund dabei. Hier fehlt er, und das fällt auf.
   - Der Erzähler schweigt mit Absicht: So Olam ha-Tanach. Die Kanaaniter verehrten einen Sonnengott gleichen Namens. Niemand sollte denken, der Junge sei nach ihm benannt. Ganz in der Nähe lag Bet-Schemesch, „Haus der Sonne“ (vgl. Jos 15,10).
   - Der Name passt nicht zum Auftrag: So Hattin. Der Engel hatte Großes angekündigt, aber der Name erzählt nichts davon. Dass er an einen heidnischen Gott erinnert, macht Hattin nachdenklich.
+- *Steckt hinter Schimschon eine Göttersage?* Das wird vermutet, aber auch bestritten.
+  - Ein Sonnengott: Alter berichtet von Forschern, die hinter der Gestalt Überlieferungen über einen Sonnengott annehmen. Selbst sagt er nur, dass Schimschon in manchem Herakles ähnelt.
+  - Alte Sagen: Olam ha-Tanach vermutet, dass seinen Taten Göttersagen zugrunde liegen, und verweist auf Herakles. Übrig sei davon vielleicht nur noch der Name, *Schimschon* (שִׁמְשׁוֹן).
+  - Was dagegen steht: Auch nach Olam ha-Tanach zeigt die Erzählung Gott als einzige Quelle der Kraft, und gerettet wird durch einen Menschen (vgl. 15,18). Sasson hält die Ableitung aus einer Sonnensage für schwach begründet (siehe zu 16,31).
+- *Woran erkannte man, was aus dem Kind wird?* Josephus schreibt, man habe es ihm angesehen: Er aß sehr mäßig und trug sein Haar lang. Daran habe man gemerkt, dass er ein Prophet wird (Altertümer, Buch 5, § 285, bei Sasson). Im Bibeltext steht das nicht.
 - *Worin bestand der Segen?* In Kraft, Mut und Klugheit, wie sich zeigen wird (Daʿat Mikra).
 - *Wächst Schimschon heran wie Schmuel?* Von Schmuel heißt es: „Der Junge wuchs heran bei dem Ewigen“, *im Adonai* (עִם־יְהוָה, 1 Sam 2,21).
   - Ja: So Olam ha-Tanach. Beide Sätze klingen ähnlich und zeigen, dass aus dem Kind etwas Großes werden soll.

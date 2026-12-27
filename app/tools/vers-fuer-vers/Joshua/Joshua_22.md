@@ -93,6 +93,7 @@ Trotz der Kriegsstimmung wird erst geredet. Man will kein Blut vergießen, bevor
 - *Warum gerade Pinchas?*
   - Weil er für Gott geeifert und damit das Volk gerettet hatte: So Daʿat Mikra. Er hatte dafür Gottes „Bund des Friedens“ erhalten (Num 25,11–13).
   - Eine gefährliche Wahl: So Shulman. Pinchas ist der Mann, der damals ohne Zögern zum Speer griff. Wer verhandeln will, schickt besser jemanden mit ruhigem Blut.
+- *Warum fragte man nicht einfach Jehoschua, den Propheten?* Er hätte von Gott erfahren können, wie der Altar gemeint war. Ralbag stellt diese Frage und antwortet: Es ging um eine Strafe. Darüber entscheidet man nach den Regeln der Tora, also mit einer Untersuchung, und nicht durch eine prophetische Auskunft.
 - *Warum zehn Fürsten?* Neun Stämme wohnen ganz im Westen, dazu kommt die westliche Hälfte von Menasche. Levi hat keinen Fürsten dabei, ihn vertritt der Priester Pinchas (Olam ha-Tanach). So saßen auch Männer aus Menasche auf beiden Seiten des Tisches.
 - *Was heißt „die Tausende Israels“?* *Alfe* (אַלְפֵי), von *elef*, bedeutet sonst „tausend“, hier aber eine Gruppe von Menschen: Sippe oder Stamm (Kitchen, Olam ha-Tanach). Daʿat Mikra hört auch das Militärische. Die Fürsten führen im Krieg die Truppen, und der Titel deutet an, was auf dem Spiel steht.
 
@@ -103,6 +104,10 @@ Gefragt wird nicht, das Urteil steht fest. Mit „So spricht“ beginnen sonst B
 - *Wie steigert sich die Anklage?* Treubruch (מַעַל), Abkehr (לָשׁוּב), Auflehnung (מֶרֶד): Mehrere Wörter für dieselbe Sache sollen zeigen, wie schwer sie wiegt (Olam ha-Tanach).
 - *„Ihr habt euch einen Altar gebaut“:* Olam ha-Tanach betont das „euch“, *lachem* (לָכֶם). Für euch selbst habt ihr gebaut, nicht für Gott.
 - *Woran merkt man die Aufregung?* Die Sätze sind kurz und fallen fast in Verse. Daʿat Mikra zerlegt die ganze Rede in solche Glieder. Gottes Name fällt in V. 16–20 zehnmal, und das hält Daʿat Mikra für eine mögliche Anspielung auf die zehn Fürsten.
+  - Aus der Anklage (V. 20): „Hat nicht Achan, der Sohn Serachs, Treubruch am Gebannten begangen / und über die ganze Gemeinde Israels kam der Zorn / und er, ein einzelner Mann, starb nicht allein an seiner Schuld.“
+  - Aus der Antwort (V. 22): „Der Gott der Götter ist der Ewige / der Gott der Götter ist der Ewige / er weiß es / und Israel soll es wissen / ob in Auflehnung / ob in Treubruch am Ewigen / rette uns heute nicht.“ Hier sind die Glieder noch kürzer, die Beschuldigten ringen um Worte.
+  - Auch Pinchas spricht am Ende in diesem Takt (V. 31): „Heute wissen wir / dass der Ewige unter uns ist / weil ihr nicht begangen habt am Ewigen / diesen Treubruch / so habt ihr gerettet / die Israeliten / aus der Hand des Ewigen.“
+- *Welche Vorwürfe kehren wieder?* Zwei Wörter samt ihren verwandten Formen. „Auflehnen“, *limrod* (לִמְרֹד), steht sechsmal: viermal bei den Gesandten (V. 16, V. 18 und zweimal in V. 19) und zweimal in der Antwort (V. 22 und 29). „Treubruch“, *maʿal* (מַעַל), steht siebenmal: viermal bei den Gesandten (je zweimal in V. 16 und 20), einmal in der Antwort (V. 22) und zweimal bei Pinchas (V. 31). Mit dem Wort, das die Anklage eröffnete, spricht er die Stämme am Ende frei.
 
 **17 „Reicht uns die Schuld von Peor nicht, von der wir uns bis heute nicht gereinigt haben, sodass die Plage über die Gemeinde des Ewigen kam?“**
 Bei Peor hatte Israel sich mit den Frauen Moabs und einem fremden Gott eingelassen, und vierundzwanzigtausend Menschen starben (Num 25,1–9). Pinchas hatte die Plage beendet, nun hält er sie den anderen vor.
@@ -162,6 +167,7 @@ Die Gesandten hatten von Opfern gar nicht gesprochen. Sie hielten es für selbst
 Jetzt ist das Motiv heraus. Die Ankläger fürchten zu viel Eigenständigkeit im Osten. Die Angeklagten fürchten, ausgestoßen zu werden.
 - *Wovor haben sie Angst?* Nicht vor den eigenen Zeitgenossen, sondern vor der nächsten Generation. Das Wort *deaga* (דְּאָגָה), „Sorge“, bedeutet in der Bibel auch Furcht (Daʿat Mikra mit Raschi).
 - *Wann ist „morgen“?* *Machar* (מָחָר) meint hier nicht den nächsten Tag, sondern eine spätere Zeit. Ebenso heißt es in Ex 13,14: Wenn dein Sohn dich „morgen“ fragt (Daʿat Mikra, Olam ha-Tanach).
+- *Warum sorgt man sich um etwas, das erst in ferner Zukunft droht?* Ralbag macht daraus eine Lehre: Einem Schaden soll man zuvorkommen, bevor er da ist. Dass er vielleicht erst nach langer Zeit eintritt, ist kein Grund zu warten. Ebenso handelt nach Ralbag Jehoschua in Kap. 24. Er sieht, dass die übrigen Völker Israel eines Tages zu ihren Göttern verführen könnten, und lässt das Volk den Bund schon jetzt neu bekräftigen.
 - *Was heißt hier „den Ewigen fürchten“?* Weniger ein Gefühl als das Mitmachen: am Heiligtum opfern und feiern (Alter, Daʿat Mikra, Olam ha-Tanach).
 - *„Ihr habt keinen Anteil“ (אֵין־לָכֶם חֵלֶק):* Mit fast denselben Worten sagen sich später Stämme von David und seinem Haus los (אֵין־לָנוּ חֵלֶק, 2 Sam 20,1; 1 Kön 12,16; Olam ha-Tanach). Es ist die Sprache der Trennung.
 - *Hängt der Glaube am Land?* David klagte, man habe ihn aus dem Erbteil Gottes vertrieben und damit gleichsam zu fremden Göttern geschickt (1 Sam 26,19; Olam ha-Tanach). Im Talmud heißt es: Wer außerhalb des Landes wohnt, ist, als hätte er keinen Gott (Ketubbot 110b, bei Daʿat Mikra). Auch der Talmud beruft sich dort auf Davids Klage. Gegen einen solchen Schluss wehren sich die Oststämme.

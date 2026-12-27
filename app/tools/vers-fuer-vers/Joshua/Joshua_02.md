@@ -1,6 +1,6 @@
 # Jehoschua 2 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jehoschua schickt zwei Männer über den Jordan, die sich das Land und besonders Jericho ansehen sollen (V. 1). Kaum sind sie dort, weiß es der König. Dass sie mit dem Leben davonkommen, verdanken sie einer Frau vom Rand der Stadt. Rachaw versteckt sie und lenkt die Verfolger ab (V. 2–7). Dann bekennt sie sich zum Gott Israels (V. 8–11) und verlangt einen Eid, der ihre Familie bei der Eroberung schützen soll (V. 12–21). Nach drei Tagen in den Bergen kehren die Männer zurück und melden, was sie von ihr gehört haben (V. 22–24).
 
@@ -46,6 +46,7 @@ Der Auftrag ist auffallend kurz. Mosche hatte seinen Leuten eine lange Liste von
 - *Warum gerade dieses Haus?*
   - Dort fragt keiner, wer man ist, und man hört, worüber die Leute reden (Daʿat Mikra, Hattin).
   - Es lag an der Stadtmauer und bot einen Fluchtweg. Hattin traut den Männern zu, dass sie das vorher bedacht hatten.
+  - Sie suchten Hilfe von innen: So Leibtag. Von einem Wunder weiß Jehoschua noch nichts, und das größte Hindernis ist die Mauer. Die Männer hätten deshalb gezielt jemanden gesucht, der in der Mauer wohnt und mit ihnen zusammenarbeitet. Die rote Schnur (V. 18) hätte den Angreifern dann auch gezeigt, auf wen sie sich in der Stadt verlassen können. Im Text steht das nicht. Dort schützt die Schnur nur Rachaw und ihre Familie (V. 18–19).
 - *Haben die Männer die Stadt überhaupt erkundet?* Im Text steht davon nichts, sie gehen geradewegs in Rachaws Haus. Olam ha-Tanach findet das sonderbar und zeigt, wie Josephus die Lücke füllt (Altertümer 5,1,2). Bei ihm sehen sich die Männer zuerst ungestört um. Sie prüfen, wo die Mauer stark und wo sie schwach ist. Erst am Abend kehren sie in einem Gasthaus nahe der Mauer ein.
 - *„Sie legten sich dort schlafen“:* Das hebräische Verb (וַיִּשְׁכְּבוּ) kann auch den Verkehr mit einer Frau meinen, ebenso „kommen zu“ (בָּאוּ אֵלַי) in V. 3 und 4. Für Alter spielt die Erzählung mit diesem Doppelsinn, auch wenn die Männer vielleicht nur übernachten. Nach Olam ha-Tanach geschieht zwischen Rachaw und ihnen nichts. Von Schimschon, der in Gasa bei einer Dirne einkehrt, heißt es dagegen ausdrücklich, dass er zu ihr kam (Ri 16,1–3).
 - *Was für eine Stadt war Jericho?* Der alte Hügel, Tell es-Sultan, liegt an einer starken Quelle, etwa zehn Kilometer westlich des Jordan (Daʿat Mikra). Jericho gehört zu den ältesten bekannten Städten der Welt, seine Anfänge reichen mehr als zehntausend Jahre zurück (Hattin). Wer von Osten ins Land wollte, kam hier vorbei. Der Midrasch nennt die Stadt den Riegel des Landes: Ist sie genommen, steht alles offen (bei Daʿat Mikra). Was die Grabungen zur Zeit der Eroberung ergeben, steht zu Kap. 6.
@@ -152,6 +153,9 @@ Erst hier sagen die beiden in der Geschichte überhaupt etwas (Olam ha-Tanach). 
 - *Und die Familie?* Rachaw bat für ihr Vaterhaus, die Männer sagen „*dir*“ (עִמָּךְ). Nach Olam ha-Tanach meinen sie trotzdem alle. Sie nennen Rachaw, weil sie nur sie kennen.
 - *In der Septuaginta spricht hier Rachaw:* Die Männer sagen dort nur: „Unser Leben für eures.“ Eine Bedingung fehlt. Darauf bittet Rachaw selbst, ihr Güte und Treue zu erweisen, wenn Gott ihnen die Stadt gibt (Dozeman).
 - *Eine ähnliche Geschichte in Bet-El:* Auch vor Bet-El versprechen Späher einem Einwohner Güte, und er kommt mit seiner Familie frei (Ri 1,22–26). Olam ha-Tanach zeigt die Unterschiede. Dort machen die Späher das Angebot, hier stellt Rachaw die Forderung. Der Mann aus Bet-El bleibt ohne Namen und zieht weit fort. Rachaw kennt man mit Namen, und sie lebt weiter in Israel (6,25).
+- *Will die Erzählung von Rachaw Jehoschua lächerlich machen?* Olam ha-Tanach vermutet es. Jehoschua stammte wie die Eroberer von Bet-El aus dem Haus Josef.
+  - Die Vermutung: Die Geschichte in Jericho stelle ihn und seine Späher bloß. Sie werden sofort entdeckt, eine Dirne muss sie retten, und von ihr lernt Jehoschua, was er längst wissen sollte. Die Geschichte von Bet-El (Ri 1,22–26) antworte darauf. Dort geht das Haus Josef vorsichtig und zielstrebig vor, und die Auskunft des Einwohners führt wirklich zur Eroberung.
+  - Was dagegen spricht: Der Text tadelt Jehoschua mit keinem Wort. Die Kundschafter bringen eine Botschaft voller Zuversicht heim (V. 24). Für Daʿat Mikra war genau das der Zweck der Sendung. Und Jehoschuas Ansehen wächst in den nächsten Kapiteln (4,14; 6,27).
 
 **15 Sie lässt sie an einem Seil durch das Fenster hinab, denn ihr Haus liegt in der Wand der Stadtmauer, und in der Mauer wohnt sie.**
 Das Tor ist zu, das Fenster führt ins Freie (Daʿat Mikra, Alter).
@@ -219,6 +223,7 @@ Es kommt genau so, wie Rachaw gesagt hatte. Während die beiden warten, bereitet
 - *Wer handelt hier eigentlich?* Die Männer tun Wort für Wort, was Rachaw ihnen gesagt hat. Olam ha-Tanach sieht daran, wie wenig sie aus eigenem Antrieb unternehmen.
 - *Dieselben Worte bei Davids Boten:* Auch von ihren Verfolgern heißt es: „Sie suchten und fanden nicht“ (וַיְבַקְשׁוּ וְלֹא מָצָאוּ, 2 Sam 17,20). „Auf dem ganzen Weg“ zeigt, wie gründlich man suchte, nur eben auf dem falschen Weg (Olam ha-Tanach).
 - *Eine kürzere Fassung:* In der Septuaginta fehlt die Bemerkung über die Rückkehr der Verfolger. Vielleicht störte die Frage, woher die Männer im Versteck davon wissen konnten (van der Louw bei Dozeman).
+- *Warum steht „sie gingen“ (וַיֵּלְכוּ) in V. 21 und gleich noch einmal in V. 22?* Dazwischen schiebt der Text ein, dass Rachaw die Schnur anband. Dann wiederholt er das Wort und nimmt den Faden wieder auf. Daʿat Mikra zeigt, dass das Buch öfter so erzählt, etwa in 8,3 und 8,9.
 
 **23 Die beiden steigen vom Gebirge herab, setzen über und kommen zu Jehoschua, dem Sohn Nuns. Sie erzählen ihm alles, was ihnen widerfahren ist.**
 Fünf Verben folgen aufeinander: umkehren, herabsteigen, übersetzen, ankommen, erzählen (וַיָּשֻׁבוּ, וַיֵּרְדוּ, וַיַּעַבְרוּ, וַיָּבֹאוּ, וַיְסַפְּרוּ). Daʿat Mikra hört daraus Eile und Erregung. Olam ha-Tanach sieht darin einen Umschwung: Auf einmal handeln die beiden selbst.
@@ -234,4 +239,5 @@ Es sind Rachaws eigene Worte aus V. 9, und Rachaw hatte das Lied am Schilfmeer a
   - Sie wiederholen nur Rachaw: Dozeman lässt offen, ob das die Frau ehren oder die Späher bloßstellen soll.
   - Jehoschua hätte es wissen können: So Olam ha-Tanach. Dass Gott ihm das Land gibt, war ihm schon zugesagt (1,2–4). Von der Angst der Kanaaniter sang Israel bereits am Schilfmeer. Nun muss er sich beides auf dem Umweg über eine Dirne aus Jericho sagen lassen. Trotzdem ist der Bericht zuversichtlich und ruht auf Glauben, nämlich auf Rachaws Glauben.
 - *Dieselbe Lage, ein anderer Ausgang:* Einst berichteten die Kundschafter, was sie selbst in den Augen der Riesen gewesen seien: Heuschrecken (Num 13,33). Diese zwei berichten, was in den Herzen der Bewohner vorgeht.
+- *Ein Leitwort:* „Das Land“ (הָאָרֶץ) steht in diesem Kapitel zehnmal (Daʿat Mikra). Der König fürchtet, dass man es auskundschaftet (V. 2–3). Rachaw weiß, dass Gott es Israel gegeben hat (V. 9). Mit diesem Satz kehren auch die Männer heim. So geht es von der ersten bis zur letzten Zeile um mehr als eine einzelne Stadt.
 - *Wann liest man das Kapitel?* Es ist die Haftara, die Prophetenlesung, zum Wochenabschnitt „Schlach“ (Num 13–15). So hört man am selben Schabbat von den Kundschaftern Mosches und von denen Jehoschuas (Daʿat Mikra).

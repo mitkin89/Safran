@@ -18,6 +18,7 @@ Eben hieß es, der Geist des Ewigen habe begonnen, ihn umzutreiben (13,25). Man 
   - Die Stadt: Sie war planmäßig angelegt, mit Häusern aus Lehmziegeln auf Steinfundamenten, und hing wohl von Ekron ab. Davor hatte hier eine kanaanäische Stadt gestanden. Sie wurde in etwa fünfhundert Jahren siebenmal zerstört und wieder aufgebaut.
   - Die Funde: Es gab schwarz und rot bemalte Gefäße und den Kopf einer Tonfigur. Ihr Stil erinnert an die Inseln und Küsten der Ägäis, die alte Heimat der Philister. Ein Siegel aus Stein zeigt einen Menschen, der sitzt und ein Saiteninstrument spielt.
   - Das Ende: Zu Beginn der Königszeit wurde die Stadt verlassen, vielleicht unter dem Druck Davids.
+  - Danach: Unter David und Schlomo wurde Timna als Stadt Jehudas neu gebaut und wohl vom Pharao Schischak zerstört. Im 8. Jh. v. bekam sie eine doppelte Mauer und ein starkes Tor. Im 7. Jh. v. presste man dort Olivenöl, vermutlich unter der Herrschaft Ekrons, bis die Babylonier die Stadt zerstörten (Olam ha-Tanach).
 - *Warum „hinab“?* Schimschon wohnt höher, in den Hügeln um Zora (Daʿat Mikra). Das Verb *wa-jered* (וַיֵּרֶד), „er ging hinab“, steht aber fünfmal im Kapitel (V. 1.5.7.10.19). Das fällt auf. Sasson beobachtet, dass Wege „hinab“ in der Bibel oft kein gutes Ende nehmen, besonders wenn jemand dabei eine Grenze überschreitet.
 - *Ging Jehuda nicht nach Timna „hinauf“?* Ja, von ihm heißt es *ole* (עֹלֶה), „er geht hinauf“ (Gen 38,13). Der Talmud fragt, wie beides stimmen kann (Sota 10a).
   - Zwei Orte: So Rabbi Schmuel bar Nachmani. Auch nach Daʿat Mikra war Jehudas Timna wahrscheinlich ein anderer Ort im Bergland (siehe zu Jos 15,57).
@@ -79,6 +80,7 @@ Die Eltern haben nachgegeben. Weshalb, erfährt man nicht (Olam ha-Tanach).
 - *Ein Nasiräer im Weinberg?* Alles, was vom Weinstock kommt, ist einem Nasiräer verboten (Num 6,3–4). Alter bemerkt den Schauplatz und fügt hinzu, dass Schimschon die Trauben nicht anrührt. Spätere jüdische Ausleger fragten, was er dort zu suchen hatte. Sie meinten, der Löwe habe ihn von dort vertreiben sollen (bei Sasson).
 - *Was ist ein „kefir arajot“ (כְּפִיר אֲרָיוֹת)?* Ein junger Löwe (Daʿat Mikra, Alter, Sasson). Harmlos ist er nicht. Olam ha-Tanach versteht darunter ein Tier in voller Kraft. Junge Männchen, die noch kein Rudel haben, sind besonders angriffslustig. Sasson findet, dass er gut zu Schimschon passt. Auch der ist jung, lässt sich nichts sagen und wagt alles.
 - *Gab es in Israel Löwen?* Ja, bis in die Zeit der Kreuzzüge (Sasson). Ein ägyptischer Text aus dem späten 2. Jahrtausend v. warnt Reisende in dieser Gegend vor Löwen, Leoparden und Bären. In Jafo fand man einen Löwenschädel. Die Bibel erzählt mehrmals, dass Löwen Menschen töten (1 Kön 13,24; 20,36; Olam ha-Tanach).
+- *Was tat man anderswo gegen Löwen?* Briefe aus Mari in Syrien (18. Jh. v.) berichten von Löwen, die bewohnte Orte bedrohten. Die Beamten fingen sie und hielten sie fest, bis der König sie tötete. Die Löwenjagd war lange ein Vorrecht der Könige (Sasson). Schimschon tut es allein und mit bloßen Händen.
 
 **6 Da kommt der Geist des Ewigen über ihn, und er zerreißt den Löwen, wie man ein Böckchen zerreißt. Dabei hat er nichts in der Hand. Seinem Vater und seiner Mutter sagt er nicht, was er getan hat.**
 Zum ersten Mal zeigt sich Schimschons Kraft. Außer uns weiß niemand davon.
@@ -150,6 +152,7 @@ Nach dem Hebräischen sind „sie“ die Leute von Timna.
   - Eine Aufgabe: So Daʿat Mikra. Sie sorgten für Stimmung. Dazu sollten sie sich genau erkundigen, wie das Paar zusammengekommen war und was es unterwegs erlebt hatte. Daraus machten sie Scherze und Anspielungen für die Gäste. Das wird beim Rätsel wichtig (V. 14).
   - Ein Titel? Awimelech, der König von Gerar, kommt mit „seinem Gefährten“, *mereehu* (מֵרֵעֵהוּ), zu Jizchak (Gen 26,26). Auch Gerar gehört dort den Philistern (Olam ha-Tanach).
 - *Oder waren es Aufpasser?* Statt „als sie ihn sahen“, *kirotam* (כִּרְאוֹתָם), liest eine Fassung der Septuaginta „weil sie ihn fürchteten“. Im Hebräischen unterscheiden sich „sehen“ und „fürchten“ kaum. Auch Josephus erzählt es so: Die dreißig sollten den starken Mann unter Kontrolle halten (bei Sasson und Olam ha-Tanach). Olam ha-Tanach verbindet beides: Das Wort „Gefährten“ zeige, dass sie nicht nur Wächter waren.
+- *Warum gerade dreißig?* Dreißig ist eine runde Zahl für eine feste Truppe, etwa bei Davids Helden (2 Sam 23,13). In Briefen aus der Stadt Mari in Syrien (18. Jh. v.) ist eine solche Gruppe als Geleitschutz unterwegs. In einem Brief aus Kanaan an den Pharao (Amarnabrief, 14. Jh. v.) geht es um eine Rettung (Sasson). Das passt zu beidem, zu Ehrenbegleitern und zu Wächtern.
 
 **12–13 Schimschon sagt zu ihnen: „Ich will euch ein Rätsel aufgeben. Wenn ihr es mir in den sieben Festtagen erklärt und es herausfindet, gebe ich euch dreißig Leinentücher und dreißig Festgewänder. Könnt ihr es nicht, so gebt ihr mir dreißig Leinentücher und dreißig Festgewänder.“ Sie sagen: „Gib dein Rätsel auf, wir hören!“**
 Auf Festen waren Rätsel ein beliebter Spaß (Daʿat Mikra, Olam ha-Tanach). Dieses hier wird bitterernst.
@@ -167,6 +170,7 @@ Auf Festen waren Rätsel ein beliebter Spaß (Daʿat Mikra, Olam ha-Tanach). Die
   - Er war gekränkt: So Daʿat Mikra. Die Gefährten hatten ihre Pflicht vernachlässigt. Sie waren ihm nicht entgegengekommen und hatten ihn nicht nach seinen Erlebnissen gefragt. Das Rätsel hält ihnen das vor.
   - Es gehörte zum Spaß: Neckereien und Wetten gab es bei solchen Gelagen überall (Sasson).
   - Er legte ihnen eine Falle: Auch das erwägt Sasson. Dann suchte er schon hier den Anlass, von dem V. 4 spricht.
+- *Wer wollte das Rätsel?* In der Bibel schlägt Schimschon es vor. Josephus gibt den Philistern mehr Anteil: Sie wollten ihn an Klugheit übertreffen und nahmen die Herausforderung deshalb gern an (Altertümer, Buch 5, § 290, bei Sasson).
 
 **14 Er sagt zu ihnen: „Vom Fresser kam Speise, und vom Starken kam Süßes.“ Drei Tage lang können sie das Rätsel nicht erklären.**
 Auf Hebräisch sind es nur sechs Wörter: *me-ha-ochel jaza maachal, u-me-as jaza matok* (מֵהָאֹכֵל יָצָא מַאֲכָל וּמֵעַז יָצָא מָתוֹק).
@@ -196,6 +200,7 @@ Aus dem Spiel wird Erpressung. Bedroht wird nicht Schimschon, sondern seine Frau
   - Runde Zahlen: Vielleicht wollen die Zahlen gar nicht genau sein (als Möglichkeit bei Olam ha-Tanach). Sasson hört vor allem heraus, wie lange Schimschon das Drängen aushielt, bis er nachgab.
 - *Was verlangen sie?* *Patti* (פַּתִּי) heißt „überrede, verlocke“. Das Wort wird für Überredung zwischen Mann und Frau gebraucht (Ex 22,15; Olam ha-Tanach). Mit demselben *patti* (פַּתִּי) schicken die Philister später Delila vor (16,5). Ihr bieten sie Geld, dieser Frau drohen sie mit dem Tod (Sasson).
 - *Ist die Drohung ernst gemeint?* Verbrennen, *nisrof* (נִשְׂרֹף), drohen auch die Männer von Efrajim dem Jiftach an (12,1; Daʿat Mikra). Dort bleibt es bei Worten. Hier nicht: In 15,6 sterben die Frau und ihr Vater wirklich im Feuer. Alter verfolgt das Feuer durch die ganze Geschichte Schimschons. Es beginnt mit der Flamme, in der der Engel aufstieg (13,20).
+- *Drohte man auch anderswo mit Verbrennen?* Ja. In Briefen aus Mari (18. Jh. v.) droht ein König einem Ankläger damit, falls sich dessen Vorwurf als falsch erweist. Ein Statthalter will die ganze Familie möglicher Verräter verbrennen. Ob es dazu kam, ist zweifelhaft. In anderen Fällen überlebten die so Bedrohten (Sasson).
 - *Was ärgert sie so?* Weniger die verletzte Ehre als das Geld (Olam ha-Tanach). *Ha-lejoreschenu* (הַלְיָרְשֵׁנוּ) heißt etwa „um uns auszuplündern“. In Dtn 28,42 frisst mit demselben Verb das Ungeziefer die Ernte weg (Daʿat Mikra). Sie werfen der Frau vor, mit Schimschon gemeinsame Sache zu machen, denn „ihr habt eingeladen“, *keratem* (קְרָאתֶם), steht in der Mehrzahl (Alter).
 - *Das letzte Wort:* Der Satz endet mit *halo* (הֲלֹא), „nicht wahr?“. Daʿat Mikra ergänzt etwas wie „haben wir dich nicht gewarnt?“. Einige hebräische Handschriften und das Targum, die alte aramäische Übersetzung, lesen „hierher“, *halom* (הֲלֹם): Habt ihr uns hierher eingeladen, um uns arm zu machen (Olam ha-Tanach)?
 
@@ -214,6 +219,9 @@ Von der Drohung sagt sie ihm nichts. Er hört nur den Vorwurf.
 **17 Sie weint an ihm die sieben Tage, an denen sie das Festmahl halten. Am siebten Tag erklärt er es ihr, weil sie ihm so zugesetzt hat. Und sie erklärt das Rätsel den Söhnen ihres Volkes.**
 Der Mann, der einen Löwen zerriss, hält Tränen nicht stand.
 - *„Sie setzte ihm zu“:* *Hezikathu* (הֱצִיקַתְהוּ) heißt „sie bedrängte ihn“, bis er es nicht mehr aushielt. Dasselbe Wort steht bei Delila, *heziqa* (הֵצִיקָה, 16,16; Sasson). Die Geschichte wiederholt sich dort, mit schlimmerem Ausgang.
+- *Womit setzte sie ihm zu?* Ralbag nennt zwei Möglichkeiten für *hezikathu* (הֱצִיקַתְהוּ).
+  - Mit Worten: Sie drängte so lange, bis er müde wurde und nicht mehr schweigen konnte.
+  - Mit Verweigerung: Vielleicht habe sie nicht mit ihm schlafen wollen, wenn er es verlangte. Im Text steht davon nichts, er nennt nur ihre Tränen. Und am siebten Tag droht man ihr selbst mit dem Tod (V. 15).
 - *Wann erzählte er es ihr?* Nach Daʿat Mikra wohl schon, bevor die Männer ihr drohten. Als die Drohung kam, kannte sie die Lösung bereits und gab sie aus Angst weiter. Andere denken, dass sie vom ersten Tag an aus eigenem Antrieb weinte und erst am letzten Tag wirklich in Not war (Ibn Esra, bei Sasson).
 - *Was genau hat er ihr verraten?* Der Text sagt es nicht.
   - Alles: So Josephus (Altertümer, Buch 5, Kap. 8, bei Sasson) und Daʿat Mikra. Er erzählte ihr die ganze Geschichte von Löwe und Honig.

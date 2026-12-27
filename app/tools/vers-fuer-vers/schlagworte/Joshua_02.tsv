@@ -39,6 +39,7 @@ df56cc83eb	person,aufbau
 bc1a8d9b16	krieg
 a4d833e068	
 452d10e6e7	
+e3a848487f	krieg
 52126aee2c	midrasch
 2df2373ca2	sprache,aufbau
 34500ad0bc	ort,arch
@@ -119,6 +120,9 @@ f3d03c6b14	text
 a907e5d53f	
 7791b8ab88	text
 85cd9d46f8	aufbau
+512e907270	aufbau,person
+773b997191	aufbau
+0113eafc57	person
 482e977afb	
 f4346433a1	arch
 4681511bd7	
@@ -174,6 +178,7 @@ be7956659f	text
 b163063c40	person
 15cf9f767e	aufbau
 8d359725b4	text
+35240ee8ce	aufbau
 5c8a2cc68e	aufbau
 269b6d21e5	
 62d7d3ab72	aufbau
@@ -185,4 +190,5 @@ e88bbdb05b	krieg
 8f39b1f5e8	
 e5ee61cf6d	ethik
 a87d2805f7	aufbau
+c04d88d7cb	aufbau
 80cabbe810	halacha

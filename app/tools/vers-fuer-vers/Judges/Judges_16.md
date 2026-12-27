@@ -43,6 +43,7 @@ Er öffnet das Tor nicht, er nimmt es mit.
 - *Warum nimmt er das Tor mit?*
   - Zum Spott: So Daʿat Mikra. Er will die Leute von Gasa lächerlich machen und ihnen seine Kraft zeigen.
   - Er entblößt die Stadt: So Alter, Sasson und Olam ha-Tanach. Ohne Tor ist Gasa schutzlos, und es ist weit, es zurückzuholen.
+- *Was machte eine alte Nacherzählung daraus?* Bei Pseudo-Philo, einer jüdischen Nacherzählung der Bibel aus dem 1. Jh. n., wird aus dem Streich eine Schlacht. Schimschon rüttelt das Tor aus der Mauer. Den einen Teil nimmt er als Schild, den anderen legt er sich auf die Schultern. Damit verfolgt er die Philister und tötet fünfundzwanzigtausend. Sasson meint, so sollte auch diese Nacht zu seinem Auftrag passen. Die Bibel erzählt von keinem einzigen Toten.
 - *Warum tötet er diesmal niemanden?* Er hätte es gekonnt. Olam ha-Tanach sieht darin eine Wende. Die Frau in Gasa wird nicht zum Anlass für einen Schlag gegen die Philister, und damit beginnt der Abstieg. Zugleich macht der Spott die Philister noch wütender und bereitet vor, was nun kommt.
 - *Wohin trug er es?*
   - In die Nähe von Hebron: So Olam ha-Tanach. Das wären etwa fünfzig Kilometer, nach Sasson sogar sechzig, und es geht bergauf. Hebron liegt rund neunhundert Meter hoch, Gasa fast auf Meereshöhe (Sasson).
@@ -67,6 +68,7 @@ Zum ersten Mal sagt der Erzähler, dass Schimschon liebt.
   - Ja: So Daʿat Mikra, Hattin und Ralbag.
   - Vielleicht eine Israelitin: So Alter und Sasson. Das Tal Sorek gehörte zu Israels Gebiet (Alter) oder grenzte daran, und Schimschons Heimat war nah (Sasson). Schon die Männer Jehudas hatten ihn ausgeliefert, also Leute aus dem eigenen Volk (15,13). Olam ha-Tanach hält eine Israelitin ebenfalls für möglich, daneben auch eine Kanaaniterin. Sicher sei nur, dass sie sich kaufen ließ.
 - *War sie mit Schimschon verheiratet?* Von einer Hochzeit steht nichts da. Ralbag nimmt mit den Rabbinen an, sie habe vorher den Glauben Israels angenommen (zu dieser Frage siehe zu 14,4). Sasson hält sie für eine unabhängige Frau mit eigenem Haus, zu der reiche Männer kamen. Weder ein Mann noch ein Vater oder ein Sohn wird erwähnt.
+  - Alte Nacherzähler: Pseudo-Philo macht sie zu Schimschons Frau (bei Sasson). Josephus schreibt vor dieser Szene, Schimschon habe schon die Gesetze der Väter übertreten und fremde Sitten angenommen. Damit habe sein Unglück angefangen (Altertümer, Buch 5, § 306, bei Sasson).
 - *Wo ist das Tal Sorek?* *Nachal Sorek* (נַחַל שֹׂרֵק) kommt aus den Bergen bei Jerusalem und läuft durch das Hügelland zwischen Zora und Ekron zum Meer. Gemeint ist nicht nur der Bach, sondern die ganze Gegend mit ihren Dörfern (Daʿat Mikra). *Sorek* (שֹׂרֵק) heißt auch eine edle Rebsorte (Jes 5,2). Hier wuchs also vermutlich viel Wein (Sasson). Ausgerechnet dorthin zieht es einen Nasiräer.
 
 **5 Die Fürsten der Philister kommen zu ihr herauf und sagen: „Überrede ihn und finde heraus, worin seine große Kraft liegt und womit wir ihn überwältigen können. Dann binden wir ihn, um ihn zu bezwingen. Jeder von uns gibt dir elfhundert Silberstücke.“**
@@ -138,6 +140,7 @@ Jetzt geht es nicht mehr um Stricke, sondern um seine Liebe.
 Was kein Strick geschafft hat, schaffen Worte.
 - *Wie lange dauerte das?* „Alle Tage“, *kol ha-jamim* (כָּל־הַיָּמִים). Bis hierher klang es, als folge ein Versuch gleich auf den anderen. Nun merkt man, dass sich alles über viele Tage hinzog (Olam ha-Tanach).
 - *Was tut sie ihm an?* Zwei Verben sagen fast dasselbe. *Heziqa* (הֵצִיקָה), „sie bedrängte“, kennen wir von der Frau in Timna, *hezikathu* (הֱצִיקַתְהוּ, 14,17). *Wa-tealezehu* (וַתְּאַלֲצֵהוּ), „sie setzte ihn unter Druck“, kommt nur hier vor (Daʿat Mikra, Sasson).
+  - Nur Worte? Der Vers nennt „ihre Worte“, *bi-dwareha* (בִדְבָרֶיהָ). Ein Rabbi im Talmud versteht das zweite Verb anders: Sie habe sich ihm entzogen, während sie miteinander schliefen (Sota 9b). Ralbag schließt sich dem an. Sie habe sich ihm verweigert, und auch das habe ihn zermürbt.
 - *„Zum Sterben“:* Seine Geduld ist am Ende, *wa-tikzar nafscho* (וַתִּקְצַר נַפְשׁוֹ), wörtlich „seine Seele wurde kurz“ (vgl. 10,16). *Lamut* (לָמוּת), „bis zum Tod“, ist eine starke Redensart, so wie wir sagen: Ich halte es nicht mehr aus. Ähnlich spricht Jona von einem Ärger „bis zum Tod“, *ad mawet* (עַד־מָוֶת, Jona 4,9; Daʿat Mikra).
 - *Warum geht er nicht einfach weg?* Die Tür stand ihm offen. Dass er bleibt, ist vielleicht das größte Rätsel der Geschichte. Die Antworten stehen beim nächsten Vers.
 
@@ -191,6 +194,8 @@ Der Text berichtet das in wenigen, nüchternen Worten.
 - *Warum die Augen?*
   - Man wollte ihn wehrlos machen: Ein Blinder kann weder kämpfen noch fliehen (Sasson). So grausam ging man in der Alten Welt mit Gefangenen um. Assyrische Bilder zeigen es, und dem König Zidkijahu taten es die Babylonier an (2 Kön 25,7; Daʿat Mikra, Alter).
   - Maß für Maß: So deutet es die Mischna. Schimschon ging seinen Augen nach, und an den Augen traf es ihn (Mischna Sota 1,8, bei Daʿat Mikra). Ähnlich Ralbag und Alter: Mit den Augen hatte jedes Mal das Unglück begonnen.
+  - So auch Pseudo-Philo: Dort sagt Gott, die Augen hätten Schimschon in die Irre geführt, darum solle er sie verlieren. In seiner Todesstunde aber werde er an ihn denken (bei Sasson).
+  - Ein Symbol? Ein Anhänger Sigmund Freuds, bemerkt Alter, würde in den ausgestochenen Augen ein Bild für die Entmannung sehen. Alter hält dagegen, was der Text selbst erzählt: Mit diesen Augen hatte Schimschon die Frauen gesehen, mit denen das Unglück begann.
   - Das hatten sie von Anfang an im Sinn: So Olam ha-Tanach. Jetzt sieht man, was „ihn bezwingen“ in V. 5 hieß.
 - *Warum gerade nach Gasa?* Es war die wichtigste Stadt der Philister (Daʿat Mikra). Die Rabbinen sehen auch darin eine Entsprechung: In Gasa fing sein Fehltritt an, in Gasa wurde er bestraft (Sota 9b, bei Daʿat Mikra).
 - *Was waren das für Ketten?* *Ba-nechuschtajim* (בַּנְחֻשְׁתַּיִם) heißt „in Fesseln“, und zwar aus Kupfer oder Bronze. Die Form bezeichnet ein Paar, weil man beide Füße ankettete (Daʿat Mikra).
@@ -217,6 +222,7 @@ Damit steht nicht mehr nur Schimschon gegen die Philister. Nun geht es darum, we
   - Nicht alles ist sicher: Sasson bezweifelt, dass der alte Gott Dagan und der Dagon der Philister derselbe waren. Er verweist auf eine Untersuchung, nach der außerhalb der Bibel kaum etwas die Verehrung Dagons in jener Zeit belegt.
 - *Was hat Schimschon mit einem Korngott zu tun?* Olam ha-Tanach erinnert an die Füchse. Als Schimschon das Getreide verbrannte (15,5), hatte er auch den Gott verhöhnt, der es wachsen lassen sollte. Umso lauter jubeln die Philister jetzt.
 - *Woran erkennt man, dass es um Gott geht?* Dass ein Feind „in die Hand gegeben“ wird, *natan … be-jadenu* (נָתַן … בְּיָדֵנוּ), sagt das Buch sonst vom Ewigen. In 13,1 hatte *er* Israel den Philistern in die Hand gegeben. Sie danken dem Falschen. Dasselbe Ringen folgt in 1 Sam 4–6. Dort liegt Dagons Bild zerbrochen vor der Lade (1 Sam 5,4; vgl. Olam ha-Tanach).
+- *Warum gehört ein gedemütigter Gefangener zum Gottesdienst?* Sieg, Opferfest und die Vorführung des Feindes bildeten in der alten Welt oft ein Ganzes, denn man dankte dem eigenen Gott für den Triumph. Sasson nennt ein viel späteres Beispiel aus Rom, das Josephus beschreibt (Jüdischer Krieg, Buch 7, § 153–155). Nach der Eroberung Jerusalems wurde Schimon bar Giora, ein Anführer des jüdischen Aufstands, im Triumphzug mitgeführt und dann hingerichtet. Erst als sein Tod gemeldet war und die Menge jubelte, begannen der Kaiser Vespasian und sein Sohn Titus mit den Opfern.
 
 **24 Das Volk sieht ihn, und sie preisen ihren Gott: „Unser Gott hat unseren Feind in unsere Hand gegeben, den Verwüster unseres Landes, der so viele von uns erschlagen hat.“**
 Hier hören wir, wie die Philister selbst Schimschon erlebt haben.
@@ -250,6 +256,7 @@ Der Erzähler hält die Handlung an. Erst sollen wir sehen, wer alles da ist (Da
   - Nur auf dem Dach: So Alter. Im Haus waren noch mehr. Darum war das Dach auch so schwer belastet.
   - Alle zusammen: So Daʿat Mikra. Gemeint sind die Zuschauer auf dem Dach, im Haus und ringsum.
   - Andere Überlieferung: Eine Fassung der Septuaginta nennt siebenhundert (Sasson).
+  - Nacherzähler: Josephus lässt die Frauen weg. Pseudo-Philo erhöht die Zahl auf vierzigtausend (beides bei Sasson). Schon in der Antike blieb man also nicht bei den Angaben des Textes.
 - *Konnte ein solcher Tempel wirklich einstürzen, wenn zwei Säulen fielen?* Kitchen hält das für denkbar. Kanaanäische Tempel hatten meist kaum Säulen im Innern. In Kition auf Zypern grub man aber Tempel des 12. Jh. v. aus, deren Dach auf schlanken Säulen ruhte, in einem davon auf Säulenpaaren. Die Philister kamen aus dem Raum der Ägäis. Darum könnten auch ihre Tempel solchen Vorbildern gefolgt sein. Stand in Gasa ein ähnlicher Bau und war das Dach voller Menschen, dann konnte ein Säulenpaar das Ganze mitreißen.
 - *Hat man einen Philistertempel mit zwei Säulen gefunden?* Ja.
   - Tell Qasile, an der Küste nördlich von Jafo: Dort trugen zwei Säulen aus Zedernholz das Dach. Sie standen aber fast drei Meter auseinander (A. Mazar, bei Sasson). Aus demselben Ort zeigt Olam ha-Tanach einen Ständer für den Kult aus dem 11. Jh. v., geschmückt mit tanzenden Figuren.

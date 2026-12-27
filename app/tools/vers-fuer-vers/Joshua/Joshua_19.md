@@ -27,6 +27,11 @@ Es sind Orte im Negev, dem trockenen Süden. Die meisten stehen, manchmal mit an
   - Eine der Städte hatte keine Mauer und zählt nicht mit: So ebenfalls Daʿat Mikra.
   - Scharuchen kam hinzu, ohne dass man die Summe änderte: So vermutet Olam ha-Tanach.
 - *„Haus der Wagen“ und „Pferdehof“:* Das bedeuten *Bet ha-Markawot* (בֵית־הַמַּרְכָּבוֹת) und *Chazar Susa* (חֲצַר סוּסָה). Vielleicht standen dort einmal Streitwagen und Pferde. Der zweite Ort steht wohl auch auf einer beschriebenen Tonscherbe aus Arad (Daʿat Mikra).
+- *Ortslagen:* Bei mehreren Orten dieser Gruppe gibt es nur Vermutungen. Die Vorschläge sammelt Daʿat Mikra.
+  - Bet-Markawot: Manche setzen es mit Madmanna aus Jehudas Liste gleich (15,31) und suchen es rund zwanzig Kilometer nordöstlich von Beerscheba. Andere denken an die Gegend südlich von Gasa oder an Tell Abu Hureira am Bach Besor.
+  - Chazar-Susa: Es heißt in 1 Chr 4,31 *Chazar Susim* (חֲצַר סוּסִים), „Hof der Pferde“. Vorgeschlagen werden Chirbet Susin, siebenundzwanzig Kilometer westlich von Beerscheba, und Chirbet Susija bei Eschtemoa im Bergland. Beide Male spricht vor allem der ähnliche Name dafür.
+  - Betul: *Betul* (בְתוּל) ist wohl das Bet-El im Negev, dem David einen Teil seiner Beute schickte (1 Sam 30,27). Mit dem bekannten Bet-El im Norden hat es nichts zu tun.
+  - Bet-Lewaot: *Bet Lewaot* (בֵית לְבָאוֹת) bedeutet „Haus der Löwinnen“. Der Gelehrte M. Seidel vermutet, dass in der Gegend Löwen lebten. Wo der Ort lag, ist unbekannt.
 - *Scharuchen, eine Festung der Ägypter:* Ägyptische Texte nennen die Stadt oft, sie war ein Stützpunkt des Heeres. Meist sucht man sie auf dem großen Tell el-Fara im Süden (Daʿat Mikra, Olam ha-Tanach). In Jehudas Liste steht an ihrer Stelle Schilchim (15,32).
 - *Horma, „Bann“:* Der Ort hieß früher Zefat. Jehuda und Schimon eroberten ihn gemeinsam und gaben ihm nach dem Bann den Namen *Chorma* (חָרְמָה; Ri 1,17; Daʿat Mikra). Zu einem älteren Anlass für den Namen siehe Num 21,3.
 - *Ziklag:* Diese Stadt schenkte der Philisterfürst Achisch von Gat später David (1 Sam 27,6; siehe 15,21–32).
@@ -112,6 +117,14 @@ Dan bekommt Land im Westen, vom Rand des Berglands bis fast ans Meer. Eine Summe
 - *Ekron und Gibbeton:* Beide waren später in der Hand der Philister. Gibbeton wurde von Israels Königen belagert (1 Kön 15,27).
 - *Bne-Brak:* Der Ort wurde durch das Lehrhaus Rabbi Akibas berühmt. Schon der assyrische König Sanherib nennt ihn unter den Städten, die er im Jahr 701 v. einnahm (Daʿat Mikra). Daneben führt er Asor auf (Dozeman). Nach Olam ha-Tanach stand Asor einst auch in unserer Liste, wie die Septuaginta zeigt.
 - *Bekam Dan auch Jafo?* Der Text sagt nur „gegenüber von Jafo“. Nach Olam ha-Tanach reichte Dan nicht bis ans Meer. Daʿat Mikra versteht dagegen den Küstenstreifen und das Meer davor mit. Im Deworalied wohnt Dan bei den Schiffen (Ri 5,17). Jafo war ein alter Hafen, von dem aus Jona floh (Jona 1,3).
+- *Ortslagen in V. 44–46:* Diese Orte liegen im Süden und Westen von Dans Gebiet. Über viele sind sich die Forscher uneins.
+  - Elteke: Assyrische Texte aus der Zeit Sanheribs nennen die Stadt. Olam ha-Tanach setzt sie mit Tell esch-Schallaf bei Rechovot gleich. Daʿat Mikra kennt mehrere Vorschläge und hält die Frage für schwer zu entscheiden.
+  - Gibbeton: Schon Texte aus der Zeit Sargons (spätes 8. Jh. v.) kennen den Namen. Meist sucht man den Ort auf dem Tell Melat, wenige Kilometer östlich des Dorfes Akir (Olam ha-Tanach, bei Daʿat Mikra auch andere).
+  - Baalat: Daʿat Mikra sucht es beim „Berg Baala“ in der Nähe von Jawne (15,11), Olam ha-Tanach in derselben Gegend bei el-Mughar. Der Jerusalemer Talmud erinnert daran, dass man dort einmal über das Kalenderjahr entschied. Er fragt auch, ob der Ort zu Jehuda oder zu Dan gehört, und antwortet: die Häuser zu Jehuda, die Felder zu Dan (Sanhedrin 1,2).
+  - Gat-Rimmon: Viele Forscher denken an Tell Dscherischa am Jarkon (bei Daʿat Mikra). Olam ha-Tanach sucht es weiter südöstlich, bei Ramla.
+  - Me-Jarkon, „Wasser des Jarkon“: Gemeint ist wohl der Fluss, der nördlich von Jafo ins Meer mündet (Olam ha-Tanach). Daʿat Mikra zieht Quellen bei einer Stadt namens Jarkon vor.
+  - Rakkon: Manche suchen es an der Küste nördlich der Jarkonmündung (bei Daʿat Mikra), Olam ha-Tanach am Bach Ajalon. *Ha-Rakkon* (הָרַקּוֹן) sieht dem Wort davor, *ha-Jarkon* (הַיַּרְקוֹן), sehr ähnlich. In der Septuaginta fehlt der Name. Darum hält Dozeman es für möglich, dass ein Abschreiber das Wort verdoppelt hat.
+- *Steckt eine Ordnung in der Liste?* V. 41–45 nennen in jedem Vers genau drei Orte. Olam ha-Tanach erkennt darin kleine Bezirke, zu denen jeweils benachbarte Städte gehörten.
 - *Schwieriges Gelände:* Kanaaniter und Philister beherrschten die Ebene mit Streitwagen, Israel hatte keine. Shulman findet darum Jaakows Bild passend, das Dan mit einer Schlange vergleicht, die das Pferd in die Ferse beißt (Gen 49,17): Wer schwächer ist, muss aus dem Hinterhalt kämpfen. Schimschon habe es so gemacht.
 
 **47–48 Das Gebiet der Söhne Dans ging ihnen verloren. Da zogen sie hinauf, kämpften gegen Leschem, nahmen es ein und wohnten dort. Sie nannten Leschem nun Dan, nach ihrem Vater Dan.**

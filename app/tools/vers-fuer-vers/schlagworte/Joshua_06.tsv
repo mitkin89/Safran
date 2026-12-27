@@ -21,6 +21,7 @@ e77500bc88	ethik
 ef445779b1	ethik
 a805c71c67	
 94b1c7d265	sprache
+df4f45f559	aufbau
 6a2bb0f414	text
 45ff5d0e34	halacha
 9100b59a40	aufbau
@@ -171,6 +172,7 @@ cbc8c129a3	kult
 bd1598b504	
 5be6fe6f54	sprache
 fc47401a15	hist
+325e64a85d	ethik,person
 30c1989834	ethik
 ff5a3f429a	aufbau
 45d7bc5ddb	aufbau
@@ -181,10 +183,12 @@ fd728c296b
 5f34d84cb8	
 44ab00cf36	orient
 f04e4a3d92	prophetie
+acb44c7767	hist
 5e430458d6	hist
 2fca32c501	
 3c3facfcce	text,midrasch
 ff109a5a84	text
+e4841e9b1d	text
 eb68e84498	aufbau
 5b7f83c71f	aufbau
 67d8059a07	sprache

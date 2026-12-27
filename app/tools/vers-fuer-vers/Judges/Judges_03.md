@@ -39,6 +39,7 @@ Drei Schritte: zusammen wohnen, *jaschewu* (יָשְׁבוּ), einander heiraten
 - *Warum eine zweite Liste von Völkern?* In V. 3 stehen die, die am Rand unabhängig blieben. In V. 5 stehen die, mit denen Israel Tür an Tür lebt. Diese zweite Gruppe ist gefährlicher, denn sie greift nicht an, sie nimmt Israel nach und nach in sich auf (Sasson). Sasson findet auch die Lage umgekehrt: Nicht mehr einzelne fremde Orte liegen in Israel, sondern Israel lebt in einem Meer von Fremden.
 - *Warum galt die Heirat als so gefährlich?* Es ging noch nicht um Fragen des Übertritts, sondern um den Zusammenhalt. Wer in eine Familie einheiratete, brachte seine Götter mit. Schlomos Frauen sind das bekannteste Beispiel (1 Kön 11,1–8; Sasson).
 - *Wie kam es dazu?* Hattin stellt es sich so vor: Man trieb Handel miteinander, lernte sich kennen und heiratete. Die Kanaaniter waren zahlreicher und angesehener, und ihre Religion verlangte weniger. In solchen Fällen gibt meist die kleinere Gruppe nach, zumal wenn sie selbst nicht ganz überzeugt ist.
+- *Gibt es das noch heute?* Hattin vergleicht damit das Judentum unserer Zeit in den Ländern der Zerstreuung. Auch dort lebt eine Minderheit neben einer größeren Kultur, die weniger verlangt. Bei Kindern aus gemischten Ehen setzt sich nach seiner Ansicht meist nur *eine* der beiden Welten durch, und zwar die bequemere. Seine eigene Art ernsthaft zu bewahren, falle heute ebenso schwer wie damals.
 - *Wer waren diese Völker?* Siehe zu Jos 3,10. Hier endet nach Daʿat Mikra der allgemeine Überblick über die Richterzeit. Von nun an wird sie Generation für Generation erzählt.
 
 **7 Die Israeliten tun, was in den Augen des Ewigen böse ist. Sie vergessen den Ewigen, ihren Gott, und dienen den Baalim und den Ascheren.**
@@ -85,7 +86,9 @@ Das Blatt hat sich gewendet, und dasselbe Wort zeigt es: In V. 8 war Israel „i
   - Zuerst brachte er das Volk in Ordnung: So Daʿat Mikra. Er sprach Recht, führte die Menschen zum Guten zurück und machte ihnen Mut.
   - Das Richten besteht im Kämpfen: So Olam ha-Tanach. Auch das Volk, das von Schmuel einen König verlangt, will jemanden, der es „richtet“ und in den Krieg führt (1 Sam 8,20). Ähnlich versteht Shulman das Wort als „anführen“. Zum Amt der Richter siehe die Einleitung zu Kap. 1 und zu 2,16.
 - *Hat er den Feind vernichtet?* Nein. „Er schlug“ und „er verfolgte“ steht nicht da, nur „seine Hand war stark“, *wa-taos jado* (וַתָּעָז יָדוֹ). Daʿat Mikra schließt daraus: Israel vertrieb die Truppen, die im Land standen. Bis in Kuschans fernes Reich konnte es ihnen nicht folgen.
+- *Wie malte man die knappe Geschichte später aus?* Josephus (1. Jh. n.) weiß viel mehr als die Bibel. Gott mahnt Otniel, der Not nicht länger zuzusehen. Nur wenige wagen mitzugehen. Zuerst überfällt er die Besatzung, die Kuschan im Land gelassen hat. Als das gelingt, schließen sich mehr Leute an, und sie treiben den Feind über den Eufrat zurück (bei Sasson).
 - *War ganz Israel daran beteiligt?* Wohl nicht. Hattin nimmt an, dass Otniel nur im Süden wirkte, bei seinem Stamm Jehuda. So war es bei fast allen Richtern: Ein Teil des Landes litt, und ein Mann aus der Gegend half. Dass der Text trotzdem immer „Israel“ sagt, ist nach Hattin Absicht. Was einem Stamm geschieht, geht alle an.
+  - Ein Vergleich mit heute: Hattin findet die Uneinigkeit der Stämme in der jüdischen Welt unserer Zeit wieder, im Staat Israel wie in der Diaspora. Alle rufen nach Einheit, aber viele Gruppen denken nur an sich. Ist der Ruf dann bloßer Hohn auf die Wirklichkeit? Oder bewahrt er ein altes Ideal, das gerade dieses Buch den Lesern eingeprägt hat? Hattin stellt es als Frage. Er hofft, dass das Ideal einmal wahr wird. Dafür müsse man daran festhalten.
 
 **11 Das Land hat vierzig Jahre Ruhe. Dann stirbt Otniel, der Sohn des Kenas.**
 „Ruhe“, *wa-tischkot* (וַתִּשְׁקֹט), bedeutet: kein Krieg und keine Fremdherrschaft (Daʿat Mikra).
@@ -109,6 +112,8 @@ Allein ist Moab zu klein für einen solchen Feldzug (Sasson).
   - Eine ganze Gegend: So Shulman. Gemeint ist die Oase bis hinunter nach Zoar. Darum stehe hier nicht einfach „Jericho“.
   - Vielleicht ein anderer Ort: Olam ha-Tanach gibt zu bedenken, dass am Toten Meer mehrere Orte so geheißen haben können.
 - *Warum war das so schlimm?* Um nach Jericho zu kommen, musste Eglon erst durch das Gebiet von Reuwen und Gad (Daʿat Mikra, Hattin, Shulman). Und ausgerechnet dort hatte Israels Eroberung des Landes begonnen. Nun sitzt an dieser Stelle der Feind (Sasson).
+- *Warum hört man nichts von Reuwen?* Moabs Heer musste durch sein ganzes Gebiet ziehen, vom Arnon bis gegenüber von Jericho. Trotzdem kommt der Stamm in der Erzählung nicht vor. Daʿat Mikra vermutet, dass dort nur wenige aus Reuwen lebten. Die meisten Sippen zogen mit ihren Herden weit draußen in der Steppe umher, bis zum Eufrat hin (1 Chr 5,9; siehe zu 5,15–16).
+  - Ein Hinweis aus Moab: König Mescha schreibt im 9. Jh. v. auf seiner Stele, im Land Atarot hätten „seit jeher“ die Leute von Gad gewohnt. Atarot lag mitten in dem Gebiet, das Reuwen zugeteilt war (Jos 13,15–23). Dazu passt die Tora: Gad hatte Atarot gebaut (Num 32,34).
 
 **14 Die Israeliten dienen Eglon, dem König von Moab, achtzehn Jahre.**
 Jericho war wie ein Riegel vor dem westlichen Land. Seit er offen war, konnten Moabs Trupps auch nach Binjamin und Efrajim ziehen und Abgaben eintreiben (Daʿat Mikra).
@@ -158,6 +163,7 @@ Eglon entwaffnet sich selbst. Er schickt die einzigen Menschen fort, die ihn sch
   - Götterbilder: Daʿat Mikra vermutet dort die Grenzwache Moabs mit Standbildern moabitischer Götter. Auch Alter und Olam ha-Tanach denken an eine Stätte des Kults.
   - Ein Steinbruch: So das Targum.
   - Behauene Steine, ähnlich denen, die Jehoschua in Gilgal aufgestellt hatte: Das erwägt Sasson. Vielleicht stellte man sich vor, dass Eglon Jehoschuas Steine zu seinem eigenen Siegesmal gemacht hatte. Dann läge darin Spott, denn die Steine erinnerten ja an Israels Zug durch den Jordan (Jos 4,20–24).
+  - Ein Ort, an dem man Göttern begegnet: Sasson vergleicht Briefe aus Mari in Syrien (18. Jh. v.). Dort stellte man behauene Steine auf, opferte bei ihnen, und Untergebene schworen dort dem König Treue. Kommt Ehud gerade von einem solchen Platz, dann versteht man, warum Eglon eine Botschaft der Götter erwartet.
 - *Wer kehrt hier um?* Im Hebräischen steht nur „er“, *we-hu* (וְהוּא). Fast alle denken an Ehud. Die Septuaginta setzt Eglon ein: Der König war gerade von den Steinen zurückgekommen. Auch Sasson neigt dazu, lässt es aber offen.
 - *Warum kommt er ein zweites Mal?* Shulman vergleicht ihn mit einem Doppelagenten. Vor den anderen gehört er zur Abordnung Israels. Kaum sind sie fort, schleicht er zurück, als wolle er seine Leute verraten. So gewinnt er Eglons Vertrauen.
 - *Lügt Ehud?* Nicht ganz. *Dawar* (דְּבַר) heißt „Wort“, aber auch „Sache“. Er hat wirklich etwas Verborgenes, *seter* (סֵתֶר), für den König, nämlich das Schwert unter dem Gewand (Olam ha-Tanach, ähnlich Smith/Bloch-Smith).
@@ -200,6 +206,9 @@ Dieses Detail rettet Ehud das Leben. Von außen ist keine Waffe zu sehen und kau
   - Die Eingeweide: Sasson hält das für möglich, weil bei Amasa dasselbe geschieht (2 Sam 20,10).
   - Eine Öffnung: Ein ähnliches Wort aus Mesopotamien könnte „Loch, Fenster“ bedeuten. Dann ginge nicht der Unrat hinaus, sondern Ehud. Olam ha-Tanach nennt diese Deutung, hält sie aber für weniger wahrscheinlich. Schon ein Teil der Septuaginta dachte an einen Vorraum, durch den Ehud ging.
 - *Spielt der Vers mit dem Klang?* Das Fett, *ha-chelew* (הַחֵלֶב), die Klinge, *ha-lahaw* (הַלַּהַב), und das Schwert, *ha-cherew* (הַחֶרֶב), klingen fast gleich (Smith/Bloch-Smith). *Chelew* heißt sonst meist das Fett der Opfertiere (Sasson).
+- *Hat die Szene einen sexuellen Unterton?* Das wird vermutet, denn Ehud „kommt zu ihm“, *ba elaw* (בָּא אֵלָיו, V. 20), die beiden sind allein, und dann wird die Tür verriegelt. Alter hat es in einem früheren Buch vorsichtig erwogen, als Teil des Spotts über den König (bei Sasson).
+  - Schwer zu entscheiden: So Smith/Bloch-Smith. Beweisen lasse es sich kaum, ausschließen auch nicht.
+  - Schwach begründet: So Sasson. So könne man jede Szene lesen, in der eine Waffe in einen Körper dringt.
 
 **23 Ehud geht hinaus in den Vorbau, schließt die Türen des Obergemachs hinter sich und verriegelt sie.**
 Dasselbe Wort wie eben: Das Fett „schloss sich“, *wa-jisgor* (וַיִּסְגֹּר), um die Klinge. Jetzt „schließt“ Ehud die Türen (Smith/Bloch-Smith). Beides verbirgt, was geschehen ist.
@@ -222,6 +231,7 @@ Dreimal steht in V. 24–25 „und siehe“, *we-hinne* (וְהִנֵּה). Man 
 - *Was heißt „bis zur Scham“?* *Ad bosch* (עַד־בּוֹשׁ) bedeutet eine sehr lange Zeit, so auch in 2 Kön 2,17 (Olam ha-Tanach). In der Wurzel stecken zugleich Beschämung und Enttäuschung: So fühlt sich, wer vergeblich wartet (Daʿat Mikra). Ähnlich heißt es, dass Mosche auf dem Berg „auf sich warten ließ“, *woschesch* (בֹשֵׁשׁ, Ex 32,1).
 - *Woher hatten sie einen Schlüssel?* Nach Daʿat Mikra gab es zwei. Den einen hatte Ehud mitgenommen, den anderen, *ha-mafteach* (הַמַּפְתֵּחַ), verwahrten die Diener.
 - *Merkten sie, dass es Mord war?* Zunächst wohl nicht. Es gab keine Waffe, und die Wunde war vom Fett verschlossen. Nach Daʿat Mikra glaubten sie, ihr Herr sei an seinem Gewicht und an einem Leiden im Bauch gestorben.
+- *Wie erzählt Josephus die Szene?* Bei ihm hat Ehud durch Geschenke längst Eglons Freundschaft gewonnen. Er trifft den König ins Herz, nicht in den Bauch. Die Diener glauben, ihr Herr schlafe, und stören ihn bis zum Abend nicht. So bleibt Ehud genug Zeit, seine Leute zu sammeln (bei Sasson). Das Derbe der biblischen Erzählung ist verschwunden.
 
 **26 Ehud aber ist entkommen, während sie zögerten. Er kommt an den Pesilim vorbei und rettet sich nach Seïra.**
 Der Erzähler springt zurück. Während oben gewartet wird, läuft Ehud. „Während sie zögerten“, *ad hitmahmeham* (עַד הִתְמַהְמְהָם), klingt selbst schon nach Trödeln (Sasson).
@@ -254,6 +264,7 @@ Moab verlor den Mut und zog sich offenbar hinter den Arnon in sein eigenes Land 
   - Zwei Generationen: Die Zahl ist wohl gerundet (Kitchen, Smith/Bloch-Smith). Kitchen lässt aber gelten, dass es wirklich so lange gewesen sein kann.
   - Weniger Friedensjahre: So Ralbag. Er rechnet die achtzehn Jahre unter Eglon mit ein. Es bleiben zweiundsechzig.
   - Zwei Retter: Das erwägt Shulman. Ein Midrasch nennt Ehud und Schamgar als Paar, so wie Dewora und Barak (Rut Rabba 1,1). Vielleicht stehen also zweimal vierzig Jahre für zwei Männer. Shulman nennt das selbst nur eine Vermutung, und auch Sasson hält es für möglich.
+- *Der Weg der „Hand“:* Fünfmal steht in Ehuds Geschichte das Wort *jad* (יַד). Es beginnt mit seiner gehemmten rechten Hand und der Hand, mit der Israel den Tribut schickt (V. 15). Dann stößt die linke Hand zu (V. 21). Danach ist Moab „in eurer Hand“, *be-jedchem* (בְּיֶדְכֶם, V. 28), und am Ende liegt es unter der Hand Israels (V. 30).
 - *Und wie endet Ehuds Leben?* Hier hört man davon nichts, erst 4,1 erwähnt seinen Tod. Die Septuaginta fügt an unserer Stelle hinzu: „Und Ehud richtete sie, bis er starb.“ Im hebräischen Text heißt er nirgends „Richter“, nur „Retter“, *moschia* (מוֹשִׁיעַ, V. 15).
 
 **31 Nach ihm kommt Schamgar, der Sohn Anats. Er erschlägt die Philister, sechshundert Mann, mit einem Ochsenstachel. Auch er rettet Israel.**
@@ -265,9 +276,11 @@ Ein einziger Vers, und jedes Wort wirft Fragen auf. Es fehlt fast alles: kein Ab
   - Allein: So wirkt es auf Sasson und Hattin. Bei Schimschon ist es ähnlich, der mit dem Kieferknochen eines Esels tausend Mann schlägt (15,15).
   - Ein Funken Erinnerung: Alter hält die Zahl für übertrieben. Gerade die seltsame Waffe könnte aber auf einen wirklichen Kämpfer zurückgehen.
 - *Was für ein Name ist Schamgar?* *Schamgar* (שַׁמְגַּר) klingt nicht hebräisch. Viele denken an die Hurriter oder Hethiter im Norden (Olam ha-Tanach, Daʿat Mikra). Das muss nicht heißen, dass er ein Fremder war. In jeder Zeit gab es in Israel Leute mit fremden Namen (Daʿat Mikra).
+  - Zwei Vorschläge: Ein König von Karkemisch in Syrien hieß im 9. Jh. v. Sangara, das klingt ähnlich. Oder im Namen steckt Schimigi, der Sonnengott der Hurriter. Dann hätte Schamgar etwas mit Schimschon gemeinsam, in dessen Namen das hebräische Wort für „Sonne“ steckt, *schemesch* (שֶׁמֶשׁ). Beide schlagen Philister ohne richtige Waffe (Olam ha-Tanach, zu den Namen auch Sasson).
 - *Und „Sohn Anats“?* *Anat* (עֲנָת) war eine kanaanäische Kriegsgöttin.
   - Ein gewöhnlicher Name: So Daʿat Mikra. In Kanaan und Syrien hießen Männer und Frauen so.
   - Ein Ehrenname für Krieger: Das vermutet Olam ha-Tanach. „Ben Anat“ steht auf einer Pfeilspitze des 12. oder 11. Jh. v. aus el-Chadr bei Betlehem. Auch ein Siegel aus Jehuda, etwa aus dem 7. Jh. v., trägt den Namen.
+  - Weitere Pfeilspitzen: Vier Stücke aus el-Chadr tragen die Aufschrift „Abdlabat“. Auf einem fünften steht „Abdlabat, Sohn Anats“. Vielleicht nannte sich so der Krieger, dem die Pfeile gehörten (Olam ha-Tanach).
   - Der Name des Vaters: So Kitchen. Auch ein Arzt in Ägypten hieß zu jener Zeit Bin-Anat. „Schamgar, Sohn des Ben-Anat“ sei einfach verkürzt worden.
   - Ein Ort: Manche denken an die Stadt Bet-Anat in Galiläa (1,33). Sasson wendet ein, dass man das anders ausgedrückt hätte.
 - *War er überhaupt ein Israelit?* Das ist offen.

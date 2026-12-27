@@ -87,8 +87,9 @@ Der Text nennt weder Ort noch Zahl der Toten.
   - Ein Griff beim Ringen: Das vermuten manche Ausleger (bei Sasson).
 - *Wen schlug er?* Vermutlich lauerte er mit einigen Gefährten den Trupps auf, die aus Timna in ihre Dörfer zurückkehrten (Daʿat Mikra). Von Helfern steht nichts im Text. Von Gottes Geist, der über ihn kommt, ist diesmal auch nicht die Rede, anders als in 14,19 und 15,14. Diese Gewalt scheint ganz sein eigener Wille zu sein (Sasson).
 - *Wo war der Fels Etam?* *Sela Etam* (סֶלַע עֵיטָם) lag in Jehuda.
-  - Bei Betlehem: So Daʿat Mikra. Die Stadt Etam lag südlich davon, an der Quelle En Atan bei den „Teichen Salomos“. Den Felsen sucht der Kommentar etwas östlich, wo das Gebirge zur Wüste Juda abfällt.
+  - Bei Betlehem: So Daʿat Mikra. Die Stadt Etam lag südlich davon, an der Quelle En Atan bei den „Teichen Salomos“. Heute ist es die Ruine Chirbet el-Chauch. Den Felsen sucht der Kommentar etwas östlich, wo das Gebirge zur Wüste Juda abfällt.
   - Unsicher: So Olam ha-Tanach. Es gab noch ein zweites Etam, in Schimon (1 Chr 4,32). Ob eine der beiden Städte gemeint ist, bleibt offen.
+  - Ein Name mit Vogel? *Etam* (עֵיטָם) erinnert an *ajit* (עַיִט), „Raubvogel“ (Gen 15,11). Sasson überlegt, ob solche Vögel in den Felsen nisteten.
 - *Was für ein Versteck ist das?* *Seif sela* (סְעִיף סֶלַע) deutet Olam ha-Tanach als Felsspalte, Daʿat Mikra als vorspringende Felszacke. Dasselbe Wort steht in Jes 2,21, wo Menschen sich in den Felsen verkriechen. Schimschon versteckt sich weniger, als dass er sich vor einem Überraschungsangriff schützt (Sasson).
 
 **9 Die Philister ziehen hinauf, lagern in Jehuda und breiten sich bei Lechi aus.**

@@ -12,6 +12,7 @@ Grundlage: Daʿat Mikra (J. Elitzur); R. Alter; Olam ha-Tanach; M. Hattin; J. M.
   - Israel ist geworden wie Kanaan: So Daʿat Mikra. Wer mit den Kanaanitern zusammenlebt, übernimmt mit der Zeit ihre Sitten. In der ersten Erzählung geschieht das beim Gottesdienst: Alle führen fromme Worte im Mund und betrügen und stehlen dabei. Der Ton ist spöttisch, aber traurig. Die zweite ist nur noch erschreckend. In Giwa geht es zu wie einst in Sodom (Gen 19).
   - Die drei schwersten Verbrechen kommen vor: So Hattin. Bei Dan ist es der Götzendienst, in Giwa sind es sexuelle Gewalt und Mord. Genau diese drei nennt der Talmud, wenn er fragt, was ein Mensch auch dann nicht tun darf, wenn man ihn sonst tötet (Sanhedrin 74a).
   - Ganz verloren ist das Volk nicht: Das betont wieder Daʿat Mikra. Über Giwa ist Israel entsetzt und steht auf, um das Böse aus seiner Mitte zu schaffen (19,30). Aber auch das gelingt nur unter furchtbarem Blutvergießen.
+- *Wie lang ist dieser Schluss?* Die Kapitel 17–21 haben 147 der 618 Verse, fast ein Viertel des Buches. So viel Platz bekommt eine Zeit, in der kein Richter auftritt.
 - *Was verbindet die beiden Erzählungen miteinander?* Olam ha-Tanach nennt mehrere Fäden.
   - Derselbe Satz: „In jenen Tagen gab es keinen König in Israel“ (17,6; 18,1; 19,1; 21,25; siehe zu V. 6).
   - Ein Levit, und dieselbe Strecke: Beide Male geht es um einen Leviten und um den Weg zwischen Betlehem und dem Bergland Efrajim. Der erste zieht von Betlehem hinauf und sucht Arbeit. Der zweite geht von Efrajim nach Betlehem hinunter und will seine Frau zurückholen.
@@ -115,6 +116,10 @@ Jetzt ist alles beisammen, was ein Heiligtum braucht. Nur hat Gott davon nichts 
 - *Wozu brauchte Micha das alles?*
   - Um die Zukunft zu erfahren: So Ralbag. Die Figuren sollten die Vorstellungskraft anregen. Als fremde Götter waren sie nach seiner Ansicht anfangs nicht gedacht. Ralbag hält nichts davon: Reden können sie nicht, und was man durch sie zu erfahren meint, ist meistens falsch.
   - Um daran zu verdienen: Das vermutet Alter. Wer in dem kleinen Gotteshaus Rat suchte, musste wohl bezahlen.
+- *Was machte eine alte Nacherzählung aus Micha?* Pseudo-Philo (1. Jh. n.) malt die Geschichte aus (bei Sasson).
+  - Die Mutter: Sie heißt dort Dedila und stiftet den Sohn an.
+  - Das Geschäft: Micha wird Wahrsager, arbeitet mit Bildern von Menschen und Tieren und verdient gut daran.
+  - Das Ende: Gott klagt lange über Israel und kündigt Micha und seiner Mutter einen qualvollen Tod an. In der Bibel kommt eine solche Strafe nicht vor.
 - *War das Heiligtum neu?* Im Hebräischen steht nicht, dass er es jetzt baute. Vielleicht hatte er es längst, mit Efod, Terafim und einem Sohn als Priester, und nun kam nur das Bild hinzu (so manche bei Daʿat Mikra). Dann war es ein angesehener Ort und er ein wichtiger Mann (vgl. Olam ha-Tanach).
 - *Was heißt „die Hand füllen“?* *Wa-jemalle et jad* (וַיְמַלֵּא אֶת־יַד) ist der feste Ausdruck dafür, jemanden in ein Amt einzusetzen. So geschah es auch mit Aharon und seinen Söhnen (Ex 28,41; 29,9). Auch in Mesopotamien redete man so. Vielleicht gab man dem Neuen früher wirklich etwas in die Hand, das zu seinem Amt gehörte (Sasson).
 - *Durfte der Sohn Priester sein?* Nein. Micha stammte nicht von Aharon ab, nicht einmal aus dem Stamm Levi (Daʿat Mikra). „Einen von seinen Söhnen“, *achad mi-banaw* (אַחַד מִבָּנָיו), klingt für Sasson abschätzig, als sei es gleich, welchen.

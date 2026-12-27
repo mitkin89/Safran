@@ -4,6 +4,7 @@
 4d538233a9	krieg
 a4258cd5a4	
 e55b45616c	wunder
+04e745181b	orient,krieg
 835521ff7a	ort
 a5a5bf1293	hist,ort
 563e18b347	aufbau
@@ -20,6 +21,7 @@ d7d36ed5fa
 a98a7cbbb8	orient
 574f387482	halacha,krieg
 d5e59e47d0	krieg
+746f0038a4	halacha
 451026b856	orient
 762f09fa1b	
 6662b9eaec	orient
@@ -82,6 +84,8 @@ b646992a39
 19c5e1477c	halacha
 68fe4f4dab	ethik
 e42a350ec6	midrasch
+b895e0c8d0	halacha,ethik
+559df5551f	midrasch,halacha
 d826fa8fff	aufbau,hist
 fd642559a6	halacha
 6c7136ca9c	kult
@@ -102,6 +106,8 @@ ba79a08956	sprache
 ceb125d7ec	
 b6aa2f2f5e	wunder
 b0d3409059	ethik
+fd245a4523	midrasch,wunder
+84ffbf185a	ethik
 fae90e1c2a	
 fe29980996	wunder
 096321cd04	midrasch

@@ -28,8 +28,12 @@ Gidon verteidigt sich nicht und macht keine Vorwürfe. Er macht sich klein und d
   - Die Lese ist die Schlacht, die Nachlese die Verfolgung. Efrajim kam erst zum Schluss dazu, fing aber zwei Fürsten. Dieser Rest, sagt Gidon, ist mehr wert als alles, was meine Sippe geleistet hat (Daʿat Mikra, Alter, Hattin).
   - Schwache und Starke: So Ralbag. Selbst die Schwächsten aus Efrajim seien besser als die Helden aus Gidons Familie.
   - Das Bild passt genau: Die Bibel sagt „nachlesen“ auch von der Jagd auf ein geschlagenes Heer, *wa-jeolluhu* (וַיְעֹלְלֻהוּ, 20,45; Daʿat Mikra). Und Seew war an einer Kelter gestorben (7,25; Smith/Bloch-Smith).
+  - Der Klang: In *mi-bezir Awieser* (מִבְצִיר אֲבִיעֶזֶר), „als die Weinlese Awiesers“, kehren b, r und ein Zischlaut wieder (Smith/Bloch-Smith).
+- *Ein Echo von Jaakows Segen?* Jehuda Kil stellt in der Einleitung von Daʿat Mikra Gen 48,19–20 daneben. Dort setzt Jaakow den jüngeren Efrajim vor Menasche. Nun sagt Gidon, ein Mann aus Menasche, dass Efrajims Nachlese seine eigene Weinlese übertrifft.
 - *Ist das ehrlich oder nur geschmeichelt?* Der Spruch ist geschickt übertrieben. Vermutlich wandelt Gidon ein bekanntes Sprichwort ab (Sasson). Alter bemerkt, dass Gidon hier eine neue Fähigkeit zeigt: Er kann mit Worten gewinnen. Für Hattin ist gerade das seine wahre Größe als Führer. Er stellt das eigene Verdienst zurück, um den Frieden zu wahren.
 - *Was ist das Geheimnis der Antwort?* „Eine sanfte Antwort wendet den Zorn ab“, heißt es in Spr 15,1. Daran erinnern Daʿat Mikra und Sasson. Der Vers geht weiter: Ein kränkendes Wort lässt den Zorn aufsteigen. Dieser zweite Teil zeigt sich bei Jiftach (Sasson). Auch Ägypter und Babylonier lobten das besänftigende Wort (Smith/Bloch-Smith).
+- *Ein ähnlicher Fall aus Mari:* Sasson führt einen Brief des 18. Jh. v. an. Mehrere Fürsten verhandeln, und einer verärgert die Gegenseite: Der König von Mari habe den Vorrang. Ein anderer rettet die Lage und erklärt, für alle großen Könige sei Platz.
+- *Was hebt Josephus hervor?* Mit dieser Antwort verhinderte Gidon einen Bürgerkrieg. Josephus rechnet ihm das höher an als seine Taten im Krieg (Altertümer 5,6,6).
 - *Was heißt „ihr Zorn legte sich“?* Wörtlich „ihr Geist wurde schlaff“, *rafta rucham* (רָפְתָה רוּחָם). *Ruach* kann Atem, Wind und Geist bedeuten, hier die Erregung (Smith/Bloch-Smith). Vorher hatten sie „heftig“ gestritten, *be-chozka* (בְּחָזְקָה), wörtlich „mit Stärke“. Nun lässt die Stärke nach (Daʿat Mikra).
 
 **4 Gidon kommt an den Jordan und überquert ihn, er und die dreihundert Mann bei ihm, erschöpft und doch auf der Jagd.**
@@ -139,6 +143,7 @@ Er tut, was er angekündigt hat. Wie es genau zuging, sagt der Vers nicht.
   - Es war Verrat im Krieg: So Alter (siehe zu V. 7).
   - Nur ein König dürfte es: So Shulman. Ein Richter bläst das Horn, und wer will, kommt. Zwingen kann er niemanden. Erst ein König darf Soldaten einziehen und Ungehorsam als Aufruhr bestrafen. Gidon straft also wie ein König, ohne einer zu sein. Shulman meint darum, dass er es nicht durfte.
   - Er wird dafür getadelt: So eine Stimme in Olam ha-Tanach. Der Erzähler zeige die Härte gegen israelitische Städte, um Gidon neben seinen Sohn Awimelech zu stellen.
+  - Was Briefe aus Mari zeigen: Ein Mann hatte seinen entlaufenen Sklaven geblendet und wollte ihn auch noch hinrichten lassen. Der Beamte verbot es ihm, bis der König entschieden habe. In einem anderen Brief heißt es, nur Könige drohten mit Krieg und schleiften Festungen. In Sukkot und Penuel nimmt Gidon sich also Rechte, die sonst Herrschern zustehen (Sasson).
 
 **17 Den Turm von Penuel reißt er nieder, und er tötet die Männer der Stadt.**
 Hier geht er weiter, als er gedroht hatte.
@@ -180,7 +185,8 @@ Plötzlich erfährt man von einer Tat, von der bisher nichts erzählt wurde.
 - *Was wollen sie mit dem Spruch sagen?* *Ki cha-isch gewurato* (כִּי כָאִישׁ גְּבוּרָתוֹ) klingt wie ein Sprichwort.
   - Lieber durch einen Helden sterben als durch ein Kind: So Daʿat Mikra. Kraft wächst mit den Jahren und dem Ansehen eines Mannes.
   - Ein geübter Krieger trifft beim ersten Schlag: Auch das könnte dahinterstehen (Alter).
-  - Eine letzte Spitze: So Sasson. Gidon soll beweisen, dass er ihrer würdig ist. Vielleicht rühmen sie auch ihren eigenen Mut.
+  - Eine letzte Spitze: So Sasson. Gidon soll beweisen, dass er ihrer würdig ist.
+  - Ein Lob auf sich selbst: Auch das hält Sasson für möglich. Dann rühmen die Könige ihren eigenen Mut. Er vergleicht einen assyrischen Bericht: Urtakku, ein Verwandter des Königs von Elam, liegt tödlich verwundet da und fordert selbst einen Assyrer auf, ihm den Kopf abzuschlagen und sich damit Ruhm zu holen. Überliefert ist Urtakkus Name, der des Assyrers nicht. Als der Tapfere galt also der Besiegte (Sasson mit K. Radner).
 - *Wer bittet später um etwas Ähnliches?* Awimelech. Er lässt sich von seinem Diener töten, damit es nicht heißt, eine Frau habe ihn umgebracht (9,54; Daʿat Mikra).
 - *Was sind die Halbmonde?* *Ha-saharonim* (הַשַּׂהֲרֹנִים) sind Schmuckstücke in Form des Mondes, nach Daʿat Mikra aus Gold. Auch die vornehmen Frauen Jerusalems trugen solche (Jes 3,18; Olam ha-Tanach). Sasson denkt an den Mondgott Sahar und an ein Amulett, das vor Neid und Unheil schützen sollte.
 - *Warum wird das hier erwähnt?* Der Satz bereitet vor, was kommt: Gleich geht es um das Gold der Beute (Alter).
@@ -209,6 +215,8 @@ Viermal steht in V. 22–23 das Verb *maschal*: einmal als Bitte, *meschol* (מ�
   - Ein Wendepunkt: Bis Gidon geht es im Großen und Ganzen gut, nach ihm immer schlechter. Erst in Schmuels Tagen bittet das Volk wieder um einen König.
   - War das Nein also falsch? Das behauptet Leibtag nicht. Er urteilt nur vom Ergebnis her: Ein König ist gefährlich, kein König ist es auch (der ganze Gedanke steht in der Einleitung zu Kap. 1).
 - *Wie ging der Streit weiter?* Als das Volk von Schmuel einen König verlangt, sagt Gott: „Mich haben sie verworfen, dass ich nicht König über sie sei“, *mi-meloch alehem* (מִמְּלֹךְ עֲלֵיהֶם, 1 Sam 8,7). Trotzdem erlaubt er es. Der Midrasch kennt zwei Meinungen dazu (Sifre Dewarim 156 zu Dtn 17,14). Rabbi Nehorai hält schon den Wunsch nach einem König für eine Schande. Rabbi Jehuda widerspricht: Einen König zu verlangen ist doch ein Gebot der Tora! Bestraft wurden sie in Schmuels Tagen nur, weil sie zu früh damit kamen. Daʿat Mikra folgt Rabbi Jehuda.
+- *Ein Echo vom Schilfmeer:* „Der Ewige soll herrschen“, *Adonai jimschol* (יְהוָה יִמְשֹׁל), erinnert an den Schluss von Mosches Lied: „Der Ewige wird König sein“, *Adonai jimloch* (יְהוָה יִמְלֹךְ, Ex 15,18; J. Kil in der Einleitung von Daʿat Mikra).
+- *Was macht Josephus daraus?* Dass man Gidon eine erbliche Herrschaft anbot, sagt er nicht. Bei ihm will Gidon sein Amt niederlegen, doch man drängt ihn zu bleiben, und er spricht noch vierzig Jahre lang Recht (Altertümer 5,6,7).
 - *Meint er es ehrlich?*
   - Ja: Der einfachste Sinn ist, dass er ablehnt (Smith/Bloch-Smith). So lesen es auch Daʿat Mikra, Hattin und Alter.
   - Es kommt spät: Aus dem Mund Mosches, Jehoschuas oder Deworas hätte Shulman den Satz sofort geglaubt. Gidon aber hatte sich gerade wie ein König benommen. Nun auf einmal so fromm zu reden, wirkt auf ihn unglaubwürdig.
@@ -230,6 +238,7 @@ Keiner fragt, wozu Gidon das Gold braucht. Das zeigt, wie sehr man ihn nun achte
   - Ohrgehänge, *we-ha-netifot* (וְהַנְּטִפוֹת): Anhänger aus Edelstein oder Metall, die aussehen wie ein Tropfen (Daʿat Mikra, Olam ha-Tanach).
   - Purpurkleider, *bigde ha-argaman* (בִגְדֵי הָאַרְגָּמָן): Die Farbe gewann man aus einer Meeresschnecke. Sie war so teuer, dass sie als Zeichen von Königen galt (Daʿat Mikra).
   - Ketten, *ha-anakot* (הָעֲנָקוֹת): Auf assyrischen Bildern sieht man Kamele mit geschmückten Halsbändern (Smith/Bloch-Smith).
+- *Wie verteilte man damals Beute?* In Mari ging es nach festen Regeln zu: Ein Anteil gehörte dem König, einer den Göttern, der Rest den Kämpfern. Verdiente Offiziere bekamen Goldringe dazu. Für besondere Zwecke konnte der König von den Anteilen seiner Leute etwas verlangen (Sasson). Etwas Ähnliches tut Gidon hier.
 - *Woran erinnert die Szene?* An das goldene Kalb. Auch Aharon bittet um „goldene Ringe“, *nisme ha-sahaw* (נִזְמֵי הַזָּהָב, Ex 32,2), und das Volk gibt sie sofort (mehr zu V. 27).
 
 **27 Gidon macht daraus einen Efod und stellt ihn in seiner Stadt auf, in Ofra. Ganz Israel läuft ihm dorthin untreu nach, und er wird für Gidon und sein Haus zur Falle.**
@@ -251,11 +260,15 @@ Der Mann, der den Altar des Baal zerstörte, schafft selbst einen Gegenstand, de
 - *Was lehrt die Geschichte?* Hattin sagt es allgemein: Wer für etwas Großes ein kostbares Zeichen schafft, kann es noch so gut meinen. Es finden sich immer Leute, die daraus etwas ganz anderes machen, weil es ihnen nützt.
 - *Für wen wurde er zur Falle?* *Mokesch* (מוֹקֵשׁ), „Falle“, hatte ein Bote Gottes die Götter Kanaans genannt (2,3). Diesmal hat Israel sie sich selbst gestellt (Sasson). Zum ersten Mal im Buch geht die Verführung nicht von fremden Völkern aus, sondern vom eigenen Anführer (Smith/Bloch-Smith). Das „Haus Gidons“ trifft es in Kap. 9. Alter fragt, ob der Untergang seiner Söhne die Strafe für den Efod ist.
 - *Merkte Gidon nichts davon?* Ralbag nimmt an, dass der Irrtum erst nach seinem Tod begann. Ein alter jüdischer Erzähler der römischen Zeit, den man Pseudo-Philo nennt, erklärt, warum Gott wartete: Hätte er Gidon gleich gestraft, so hätte man gesagt, Baal habe sich gerächt (bei Sasson).
+- *Wie gingen andere Erzähler mit dem Efod um?*
+  - Josephus verschweigt ihn: Sein Gidon ist ein Vorbild, maßvoll, gerecht und geachtet. Darum kommt bei ihm das Unglück mit Awimelech aus heiterem Himmel (Sasson).
+  - Pseudo-Philo macht es schlimmer: Bei ihm bekommt Gidon zwölf Talente Gold, mehr als dreihundert Kilogramm (Sasson), und stellt daraus richtige Götzenbilder her (bei Sasson und Smith/Bloch-Smith).
 
 **28 Midian ist vor den Israeliten gedemütigt und hebt den Kopf nicht wieder. Das Land hat vierzig Jahre Ruhe in den Tagen Gidons.**
 - *Was heißt „den Kopf heben“?* *Laset roscham* (לָשֵׂאת רֹאשָׁם) bedeutet, stolz und selbständig aufzutreten. In Ps 83,3 heben Gottes Feinde den Kopf. Midian tut es nie mehr. Gidon hatte es im eigenen Land geschlagen (Daʿat Mikra).
 - *Verschwand Midian wirklich?* Danach tritt es in der Bibel nicht mehr als handelndes Volk auf. Kitchen vergleicht das mit den Funden aus Nordwestarabien: Bald nach 1100 v. war auch Qurayya verlassen, der Hauptort der bemalten Keramik, die man den Midianitern zuschreibt (mehr zu 6,1).
 - *Sind es genau vierzig Jahre?* So lange hatte das Land auch nach Otniel und Dewora Ruhe (3,11; 5,31), nach Ehud doppelt so lange (3,30). Kitchen hält vierzig für eine runde Zahl, vielleicht für etwa dreißig Jahre.
+- *Wann war das ungefähr?* Kitchen setzt Gidons Zeit vorläufig auf 1179–1139 v. an, die sieben Jahre Midians direkt davor. (Alle Richter stehen in der Einleitung zu Kap. 1.)
 - *Warum ist der Satz so wichtig?* Es ist das letzte Mal, dass er im Buch steht. *Wa-tischkot ha-arez* (וַתִּשְׁקֹט הָאָרֶץ), „das Land hatte Ruhe“, wird von keinem späteren Richter gesagt (Shulman, Sasson, Smith/Bloch-Smith). Mit Gidon geht die bessere Zeit zu Ende.
 - *Wie erinnerte man sich an diesen Sieg?* Als an einen der größten. In Ps 83,10–12 bittet der Beter, Gott möge die Feinde behandeln wie Midian, Orew und Seew, Sewach und Zalmunna. Jeschajahu vergleicht die Befreiung von Assyrien mit diesem Sieg: *ke-jom Midjan* (כְּיוֹם מִדְיָן, „wie am Tag Midians“, Jes 9,3; vgl. Jes 10,26). Die Fehler Gidons treten dort zurück (Hattin).
 
@@ -273,6 +286,9 @@ Der Sieger wird wieder Privatmann, wie er es gesagt hatte. Kriege gab es für ih
 Mit einem Satz über eine einzelne Frau und einen einzelnen Sohn beginnt das nächste Drama.
 - *Was ist eine Nebenfrau?* *Pilegesch* (פִּילֶגֶשׁ) war eine Frau von geringerem Rang, aber keine Sklavin. Das Wort stammt wohl aus einer fremden Sprache. Den Unterschied zu einer Ehefrau erklärt im Talmud Rav: Eine Nebenfrau wird ohne Ehevertrag und ohne förmliche Trauung genommen (Sanhedrin 21a; auf die Stelle verweist Daʿat Mikra).
 - *Warum lebt sie in Sichem und nicht bei ihm?* Sie blieb im Haus ihres Vaters. Daʿat Mikra kennt eine solche Form der Ehe von den Völkern des Ostens. Die Kinder zählten dann zur Familie der Mutter. Darauf wird sich Awimelech in 9,2 berufen. Dem jüdischen Recht entspricht dieser Brauch nicht.
+- *Welche Aussichten hatte der Sohn einer Nebenfrau?* Um sein Recht auf die Nachfolge konnte es Streit geben. Smith/Bloch-Smith nennen zwei Beispiele.
+  - Ein hethitischer König: Urhi-Teschub (13. Jh. v.) wurde nach wenigen Jahren von seinem Onkel Hattuschili III. gestürzt. In dessen Rechtfertigungsschrift heißt der Neffe „Sohn einer Nebenfrau“.
+  - Eine griechische Erzählung: In Homers Odyssee erfindet Odysseus sich einen Lebenslauf. Er sei der Sohn eines reichen Mannes und einer Nebenfrau und habe sich als Krieger hochgearbeitet (14, 199–234).
 - *War sie Kanaaniterin?* Hattin hält das für wahrscheinlich, denn in Sichem lebten Nachkommen der alten Bewohner. Olam ha-Tanach lässt es offen. Ihre Familie war angesehen, und die Verbindung könnte auch politisch gewesen sein.
 - *Was bedeutet der Name Awimelech?* *Awimelech* (אֲבִימֶלֶךְ) besteht aus „mein Vater“ und „König“.
   - Ein üblicher Name: Mit dem „König“ war Gott gemeint, also „der König ist mein Vater“. So hieß auch der König von Gerar (Gen 20,2). Ein Herrscher von Tyrus trägt in den Amarnabriefen einen ähnlichen Namen (Olam ha-Tanach, Sasson).

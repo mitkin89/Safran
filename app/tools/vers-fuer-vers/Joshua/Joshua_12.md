@@ -132,4 +132,5 @@ Mit der Summe schließt das Lied und mit ihm der erste große Teil des Buches.
 - *Wer fehlt?* Große Städte wie Akko, Aschkelon, Gasa und Bet-Schean (Olam ha-Tanach). Am meisten wundert man sich über Sichem, denn dort versammelt Jehoschua das Volk (8,30–35; 24,1).
   - Sichem hatte keinen König mehr: So Kitchen. Im 13. Jh. v. war es nur noch eine bescheidene Siedlung, und das Sagen hatte Tirza (siehe 8,30).
   - Sichem leistete keinen Widerstand: Diese Ansicht führt Hattin (zu Kap. 10–11) an. Vielleicht half es Israel sogar.
+  - Sichem gehörte schon Jaakow: So Daʿat Mikra (Einleitung). Er hatte dort ein Feld gekauft und die Gegend mit Schwert und Bogen genommen (Gen 33,19; 48,22). Was dem Vater schon gehörte, brauchte Jehoschua nicht zu erobern. Mehr dazu und weitere Vermutungen zu 8,30.
 - *Neunundzwanzig statt einunddreißig:* So zählt die Septuaginta. In den meisten ihrer Handschriften fehlen Bet-El und der König von Scharon (Olam ha-Tanach). Auch Madon fehlt. Dafür werden Schimron und Meron als zwei Könige gezählt (Dozeman, Daʿat Mikra).

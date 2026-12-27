@@ -20,6 +20,7 @@ In 1,11 hatten dieselben Aufseher den Übergang „in drei Tagen“ angekündigt
 - *Trägt die Lade einen Zauber in sich?*
   - Sie ist heilig und zugleich ein Gegenstand voller Kraft: So Alter. Man nahm sie auch in die Schlacht mit (1 Sam 4).
   - Kein Zauber, sondern ein Zeichen: So Hattin. Gott wohnt nicht in dem Kasten. Die Lade zeigt, dass er mitgeht, und in ihr liegt nichts als die Tafeln mit den Geboten. Wer ihr folgt, übernimmt auch diese Verpflichtung.
+- *Warum bleiben die Tragstangen immer an der Lade?* Die Tora verbietet, sie herauszuziehen (Ex 25,15). Bei den übrigen Geräten des Heiligtums, sagt Hattin, steckte man sie nur für die Reise ein. An der Lade müssen sie also mehr bedeuten als ein Mittel zum Tragen. Die Cherubim breiten die Flügel aus, als wollten sie fliegen, und kommen doch nicht von der Stelle. Erst wenn Menschen die Stangen, *ha-baddim* (הַבַּדִּים), fassen, bewegt sich die Lade. Hattin liest daraus: Gott will den Menschen nahe sein, aber in die Welt tragen müssen sie seine Gegenwart selbst. Weitere Erklärungen stehen zu Ex 25,15.
 - *Zwei Dinge sind heute anders als sonst.* Darauf machen Daʿat Mikra und Shulman aufmerksam, und schon der Talmud hebt es hervor (Sota 33b).
   - Die Lade geht voran. In der Wüste zog sie gewöhnlich in der Mitte, zwischen den Stämmegruppen (Num 10,21).
   - Priester tragen sie. In der Wüste war das die Aufgabe der Leviten aus der Familie Kehat (Num 4,15).

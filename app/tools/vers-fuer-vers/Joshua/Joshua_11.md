@@ -1,6 +1,6 @@
 # Jehoschua 11 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; K. A. Kitchen; Shulman (Vorträge); Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach dem Süden erhebt sich der Norden. Jawin, der König von Hazor, sammelt ein riesiges Heer mit Pferden und Streitwagen (V. 1–5). Gott ermutigt Jehoschua, und der überrascht die Feinde an den Wassern von Merom (V. 6–9). Hazor wird erobert und verbrannt, die übrigen Städte bleiben stehen (V. 10–15). Dann zieht der Text Bilanz über den ganzen Krieg: wie weit er reichte, wie lange er dauerte und warum fast niemand Frieden schloss (V. 16–20). Zuletzt geht es um die Anakiter, die Riesen, vor denen Israel einst zurückgeschreckt war (V. 21–22). „Und das Land hatte Ruhe vom Krieg“ (V. 23).
 
@@ -141,11 +141,20 @@ Hier beginnt der Rückblick auf den ganzen Krieg, nicht nur auf den im Norden (D
 - *Wann war das alles?* Die Bibel nennt kein Jahr.
   - Um 1220 bis 1210 v.: So Kitchen. Sein fester Punkt ist eine Siegesstele des Pharaos Merenptah aus den Jahren 1209/1208. So datiert er sie, andere setzen sie um 1207 an. Sie nennt „Israel“ als Volksgruppe in Kanaan. Es muss also vorher angekommen sein, nach Kitchen in den Jahren kurz davor.
   - Im 15. Jh. v.: Das ergibt sich, wenn man die 480 Jahre aus 1 Kön 6,1 wörtlich nimmt. Was dafür und dagegen spricht, steht am Ende von Ex 12, dort auch mehr zur Stele.
+- *Steckt hinter den Feldzügen ein Plan?* Daʿat Mikra (Einleitung) erkennt ihn, wenn man die Orte der Reihe nach auf der Karte verfolgt:
+  - Gilgal und Jericho: Vom Lager in Gilgal aus beherrscht Jehoschua die südlichen Übergänge des Jordan. So bleibt er mit den zweieinhalb Stämmen auf der anderen Seite verbunden. Von dort konnten Nahrung und Waffen kommen. Mit Jericho gewinnt er die Araba, das Jordantal.
+  - Ai: Hier fasst er im Bergland Fuß und treibt einen Keil zwischen die Könige des Südens und des Nordens.
+  - Gibeon: Dieses Bündnis hatte er nicht geplant, aber es nützt ihm. Nun stehen ihm wichtige Straßen vom Hügelland ins Gebirge offen, und Jerusalem ist von drei Seiten umschlossen. Darum greift dessen König ein (siehe zu 10,2).
+  - Der Süden: Zuerst fallen die Städte im Hügelland, Makkeda, Libna, Lachisch und Eglon, erst danach Hebron und Debir im Gebirge (10,28–39). Damit sind die Bergstädte von der Küste abgeschnitten. Die Küstenstädte mit ihren eisernen Wagen können ihnen nicht mehr helfen.
+  - Der Norden: Er kommt zuletzt an die Reihe, als sich die Könige um Hazor sammeln.
+- *Mit welchen Mitteln kämpft Jehoschua?* Daʿat Mikra (Einleitung) zählt auf: Er schickt Kundschafter voraus (2,1; 7,2). Er marschiert bei Nacht und greift „plötzlich“ an, *pitom* (פִּתְאֹם; 10,9; 11,7). Er legt einen Hinterhalt (8,2–9). Den geschlagenen Feind verfolgt er ohne Pause (11,8). Am liebsten kämpft er auf offenem Feld und lockt den Gegner aus seinen Mauern. So erspart er sich lange Belagerungen.
 - *War es eine Eroberung auf einen Schlag?* Nein, sagt Kitchen. Man müsse lesen, was wirklich dasteht:
   - Jehoschua führt schnelle Züge von einem festen Lager aus. Er schlägt Heere und tötet Könige.
   - Danach kehrt er nach Gilgal zurück. Noch bei der Verteilung des Landes steht das Lager dort (14,6).
   - Von einer Ansiedlung ist erst später die Rede. Zunächst betrifft sie einen Streifen in der Mitte, von Gilgal über Schilo bis in die Gegend von Sichem, dazu Hebron und Debir.
   - Die großen Worte in V. 16–17 gehören zu dem Stil, in dem man damals Kriege zusammenfasste. Man soll sie an den Einzelberichten messen und nicht umgekehrt.
+  - Der Streit um das Buch der Richter: Viele Forscher sehen einen Gegensatz. Jehoschua erobere alles schnell und vollständig, in Ri 1 komme jeder Stamm nur mühsam voran. Kitchen bestreitet das. Schon das Buch Jehoschua erzählt von Überlebenden (10,20), von Städten, deren Bewohner blieben (15,63; 16,10; 17,12–13), und von Stämmen, die zögern (18,3). Ri 1 setze das einfach fort.
+- *Konnte ein Anführer in wenigen Jahren so viel erreichen?* Kitchen hält das für gut möglich und nennt ein Beispiel aus den Amarnabriefen (14. Jh. v.). Abdi-Aschirta und sein Sohn Asiru schufen sich in zehn bis fünfzehn Jahren ein eigenes Reich, Amurru im Norden des Libanon. Sie kämpften mit Hilfe der Apiru, brachten auch Hafenstädte an sich und mussten sich gegen Ägypten und die Hethiter behaupten. Das war mehr Land, als Israel nach Kitchens Lesart anfangs besiedelte. Zieht man die großen Worte des Siegesberichts ab, sieht er darum keinen Grund, den Bericht für erfunden zu halten.
 - *Was sagen die Ausgrabungen zur Landnahme?*
   - Die Städte gab es: Kitchen geht vierundzwanzig Orte aus dem Buch durch. Nur bei vieren fehlen klare Spuren der Späten Bronzezeit. Mehr zu einzelnen Städten in Kap. 12.
   - Neue Dörfer: Um 1200 v. entstanden im Bergland, das vorher dünn besiedelt war, viele kleine Siedlungen. Typisch sind Häuser mit vier Räumen und große Krüge mit einem Wulst am Hals. Beides kam auch anderswo vor, zusammen aber vor allem hier. Knochen von Schweinen fehlen in diesem Gebiet, während man bei den Philistern Schweine aß (Kitchen).
@@ -178,6 +187,10 @@ Zwei Sätze stehen hier hart nebeneinander. Der erste klingt, als hätten die St
   - Unser Kapitel löst die Spannung nicht auf. Wie die Ausleger Gottes Eingreifen und den freien Willen zusammendenken, steht zu Ex 4,21 und 7,3.
 - *Warum „keine Gnade“?* *Techinna* (תְּחִנָּה) bedeutet sonst oft „Flehen“, hier aber die Gnade, die man findet (Daʿat Mikra, Olam ha-Tanach). Das Wort greift das Gebot auf: „Schone sie nicht“ (לֹא תְחָנֵּם, Dtn 7,2). Auch Israel selbst lebt von solcher Gnade, als ihm nach dem Exil ein Rest bleibt (Esra 9,8).
 - *Ging es um ihre Herkunft?* Nein, sagt Hattin (zu Kap. 12). Die Tora begründet den Krieg mit den Taten der Bewohner, und sie droht Israel dasselbe an, wenn es so lebt wie sie (Lev 18,24–30). Daʿat Mikra nennt mit Malbim als Zweck, dass sie Israel nicht zur Sünde verleiten. Weitere Antworten, auch kritische, stehen zu 6,21.
+  - Ein Vergleich mit der Gegenwart: Hattin vergleicht die Gefahr, die er in Kanaans Lebensweise sieht, mit einer Erfahrung unserer Zeit. Man wisse heute gut, wie gefährlich Milde gegenüber Diktatoren und Regimen sei, die keine sittlichen Grundsätze anerkennen. Am Ende zerstörten sie sich selbst und andere. Namen oder Länder nennt er nicht. Es geht ihm darum, dass der Krieg sittliche Gründe hatte und sich nicht gegen eine Abstammung richtete.
+- *Warum kam Israel nicht schon früher?* Gott hatte es Awraham erklärt: Erst die vierte Generation kehrt zurück, „denn die Schuld der Amoriter ist noch nicht voll“ (Gen 15,16). Shulman liest daraus zweierlei:
+  - Gott hat Geduld: Vier Generationen lang wartet er, ob die Bewohner Kanaans umkehren.
+  - Israel hat kein Vorrecht: Bevor es kommen darf, müssen die anderen ihr Recht verloren haben, und es muss selbst würdig sein. Wird es unwürdig, verliert es das Land ebenso.
 - *Eine kürzere Fassung:* In der Septuaginta fehlt Gibeon. Dort heißt es nur, es habe keine Stadt gegeben, die Israel nicht einnahm (Dozeman).
 
 **21–22 Zu jener Zeit kommt Jehoschua und rottet die Anakiter im Bergland aus, in Hebron, Debir und Anab, im ganzen Bergland Jehuda und im ganzen Bergland Israel. Samt ihren Städten vollzieht er den Bann an ihnen. Im Land der Israeliten bleiben keine Anakiter übrig, nur in Gasa, Gat und Aschdod.**
@@ -204,6 +217,7 @@ Der Vers ist ein Scharnier. Er schließt die Eroberung ab und kündigt die Verte
   - Das Buch weiß es selbst: Nach 23,4–5 sind die Völker besiegt, und doch wird Gott sie erst noch vertreiben (Kitchen).
   - Ein Bild ohne Lücken: Olam ha-Tanach bemerkt, dass unser Vers von übrig gebliebenen Gebieten nichts sagt.
   - Ralbag sieht das Problem ebenfalls. Verteilt wurde alles, auch was noch nicht erobert war.
+  - Es geht um das Wie, nicht um das Wieviel: So Leibtag. „Wie der Ewige zu Mosche gesprochen hatte“, *kechol ascher dibber* (כְּכֹל אֲשֶׁר דִּבֶּר), sage, auf welche Weise Jehoschua das Land nahm: Überall, wohin er zog, half ihm Gott. Ausführlich bei 1,3.
 - *Hörte der Krieg wirklich auf?* Der große, gemeinsame Krieg ja. Das Bündnis der Kanaaniter war zerbrochen. Kleine Kämpfe führten die einzelnen Stämme noch lange (Daʿat Mikra; siehe Ri 1). Man griff einander nicht mehr an (Ralbag).
 - *Wo steht der Schlusssatz noch?* Wörtlich gleich (וְהָאָרֶץ שָׁקְטָה מִמִּלְחָמָה) in 14,15, nachdem Kalew Hebron bekommen hat. Daʿat Mikra folgert, dass beide Stellen dasselbe Ende meinen: Hier wird es im Ganzen erzählt, dort im Einzelnen. Im Buch der Richter „ruht“ (וַתִּשְׁקֹט) das Land dann immer wieder zwischen zwei Kriegen, etwa in Ri 3,11 (Olam ha-Tanach).
 - *Ein Wort zum Teilen:* *Machlekotam* (מַחְלְקֹתָם), „ihre Anteile“, kommt von „teilen“ (חָלַק). Gemeint ist hier einfach die Aufteilung des Landes (Daʿat Mikra). Im späteren Hebräisch bedeutet dasselbe Wort „Streit“.

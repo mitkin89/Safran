@@ -24,6 +24,7 @@ Die Boten des Leviten haben gewirkt (19,29–30). Der Vers häuft Wörter für d
   - Was der Vergleich zeigt: Einigkeit allein ist noch nichts Gutes. Es kommt darauf an, wozu man zusammenkommt. Hier geschieht es, um einen Bruderstamm zu bestrafen, bei Schmuel, um selbst umzukehren.
 - *Wo liegt Mizpa?* *Ha-Mizpa* (הַמִּצְפָּה) heißt „Ausguck“, und mehrere Orte trugen diesen Namen. Jiftachs Mizpa lag in Gilead (11,11). Dieses hier liegt in Binjamin selbst, auf dem Hügel Tell en-Nasbe, südlich von Ramallah (Daʿat Mikra, Olam ha-Tanach). Man konnte sich dort treffen, weil noch kein Krieg war (Sasson).
   - Der Fund: Ausgegraben wurde eine befestigte Stadt der Königszeit mit starker Mauer. Aus der Zeit davor blieb wenig, denn der Bau der Mauer hat die älteren Schichten zerstört (Olam ha-Tanach).
+  - Später: König Asa baute Mizpa zur Grenzfestung von Jehuda aus (1 Kön 15,22). Nach der Zerstörung Jerusalems regierte hier Gedaljahu über die im Land Gebliebenen (2 Kön 25,23; Olam ha-Tanach).
 - *Was heißt „vor dem Ewigen“?* Nach Daʿat Mikra braucht man bei *el Adonai* (אֶל־יְהוָה) nicht an ein Heiligtum zu denken. Jede große, feierliche Versammlung Israels wird so genannt. Sasson fällt auf, dass Israel in Mizpa Gott gar keine Frage stellt. Es zeigt dort nur, dass es zusammensteht.
 
 **2 Die Führer des ganzen Volkes, alle Stämme Israels, stellen sich in der Versammlung des Volkes Gottes auf, vierhunderttausend Mann zu Fuß, die das Schwert ziehen.**
@@ -78,6 +79,7 @@ Erst wenn die Sache erledigt ist, gehen sie heim. „Zelt“, *ohel* (אֹהֶל
   - Er besorgt Essen: So Daʿat Mikra, Alter und Ralbag. *Laqachat zeda* (לָקַחַת צֵדָה) heißt „Verpflegung holen“. Vierzigtausend versorgen dann die übrigen, damit niemand nach Hause muss.
   - Nur er zieht in den Kampf: So Olam ha-Tanach. Auch gegen Ai schickte Jehoschua zuerst nur einen kleinen Teil (Jos 7,3–4).
   - Wie wichtig der Nachschub war, zeigen Briefe aus der Stadt Mari in Syrien, die mehrere Jahrhunderte älter sind. Ständig geht es darin um Getreide und Öl für die Truppen (Sasson).
+- *Ging das so schnell?* Kaum, meint Sasson. In Mari dauerte es Monate, ein Heer zusammenzustellen. Beamte mussten erst alle zählen, die eine Waffe tragen konnten, und viele Sippen versuchten sich zu drücken. Die glatten Zahlen zehn, hundert und tausend gehören für ihn darum zur Erzählkunst. Sie sollen zeigen, wie ungleich der Kampf ist.
 - *Steht hier „Giwa“ oder „Gewa“?* Geschrieben ist *Gewa Binjamin* (גֶּבַע בִּנְיָמִן). Mehrere Orte in dieser Gegend klingen ähnlich, auch Gibeon gehört dazu.
   - Hier ist Giwa gemeint, nur kürzer geschrieben, und nicht das Gewa bei Michmas (Daʿat Mikra, ähnlich Olam ha-Tanach).
   - Wo Giwa lag und was man dort gefunden hat, steht zu 19,12–13. Sasson warnt, dass die Ausgräber ihre Funde sehr verschieden deuten. Später hieß die Stadt nach dem König „Giwa Schauls“ (Olam ha-Tanach, Kitchen).
@@ -106,6 +108,7 @@ Der Satz ist das Gegenstück zu V. 11. Dort „versammelt sich“ Israel, *wa-je
 **15 Am selben Tag mustert man Binjamin: sechsundzwanzigtausend Mann aus den Städten, die das Schwert ziehen. Dazu kommen die Bewohner von Giwa, siebenhundert ausgesuchte Männer.**
 Gegen vierhunderttausend ist das wenig, etwa einer gegen fünfzehn.
 - *Stimmen die Zahlen?* Binjamin hat hier zusammen 26 700 Kämpfer. In der Septuaginta sind es weniger, je nach Handschrift fünfundzwanzig- oder dreiundzwanzigtausend und dazu die siebenhundert (Sasson). Bei der Zählung am Ende der Wüstenzeit hatte der Stamm noch 45 600 Männer (Num 26,41). Wie das zu den Verlusten passt, steht bei V. 46.
+- *Eine seltene Form:* „Sie wurden gemustert“ heißt hier *wa-jitpakdu* (וַיִּתְפָּקְדוּ) und *hitpakdu* (הִתְפָּקְדוּ). Sonst hat diese Verbform in der Mitte einen verdoppelten Laut. Daʿat Mikra sieht darin den Rest einer alten Verbform, die im Hebräischen verloren ging. Auch von ihrem Passiv gibt es noch eine Spur: Die Leviten „wurden nicht gemustert“, *lo hotpakdu* (לֹא הָתְפָּקְדוּ, Num 2,33).
 - *Was ist ein „ausgesuchter Mann“?* *Isch bachur* (אִישׁ בָּחוּר) ist ein Elitekämpfer. Auch die Wagen, mit denen der Pharao Israel verfolgt, sind „ausgesucht“, *rechew bachur* (רֶכֶב בָּחוּר, Ex 14,7; Daʿat Mikra, Olam ha-Tanach).
 
 **16 Unter diesem ganzen Volk sind siebenhundert ausgesuchte Männer, deren rechte Hand gehemmt ist. Jeder von ihnen schleudert einen Stein auf ein Haar und verfehlt es nicht.**
@@ -138,6 +141,10 @@ Vor einem Krieg ein Orakel zu befragen, war im ganzen Alten Orient üblich (Alte
 **19–20 Am Morgen brechen die Israeliten auf und lagern bei Giwa. Die Männer Israels ziehen hinaus zum Kampf gegen Binjamin und stellen sich vor Giwa zur Schlacht auf.**
 Alle Stämme lagern vor der Stadt. Es greift aber nur ein Teil an, die Männer aus Jehuda (Daʿat Mikra).
 - *Welchen Plan haben sie?* Keinen. Daʿat Mikra nimmt an, dass sie das Wort aus Bet-El für eine Siegeszusage hielten und ohne Vorbereitung auf die Stadt losstürmten. Auch Sasson vermisst jede Planung: Von Belagerungsgerät ist keine Rede. Israel verlässt sich auf seine große Zahl.
+- *Wie griff man damals eine befestigte Stadt an?* Sasson vergleicht die Kämpfe dieses Kapitels mit Berichten aus Mari (18. Jh. v.).
+  - Am besten unbemerkt: Wer überraschend vor dem Tor stand, konnte gewinnen. War die Stadt gewarnt, legte sie Vorräte an Essen, Waffen, Steinen und Öl an und rief Verbündete zu Hilfe.
+  - Sonst mit Gerät: Dann brauchte man Rammen, Türme und Leitern, oder man untergrub die Mauer.
+  - Wie stark eine Stadt sein konnte: Mari selbst war von drei Ringen aus schrägen Wällen und einem Wassergraben umgeben.
 
 **21 Die Leute von Binjamin kommen aus Giwa heraus und strecken an diesem Tag zweiundzwanzigtausend Mann aus Israel zu Boden.**
 Die Belagerten warten nicht ab, sie überraschen den Gegner. Vermutlich brachen sie bis in das Lager der Stämme durch (Daʿat Mikra).
@@ -145,6 +152,7 @@ Die Belagerten warten nicht ab, sie überraschen den Gegner. Vermutlich brachen 
   - Sie haben falsch gefragt: So Ralbag, und so schon Rabbi Jehoschua im Talmud (Schewuot 35b; ähnlich Joma 73b). Rabbi Elieser hatte eingewandt: Verspricht Gott etwas und hält es dann nicht? Rabbi Jehoschua erwidert: Gott hat gehalten, was er sagte. Sie hatten nur nicht geklärt, ob sie siegen oder verlieren würden, weder beim ersten noch beim zweiten Mal. Hattin wendet ein: Sollen vierzigtausend Menschen sterben, weil eine Frage ungenau war?
   - Sie waren sich zu sicher: So Rabbi Josef Kara (bei Hattin). Bei dieser Übermacht dachten sie gar nicht daran, dass sie verlieren könnten. Deshalb fragten sie nur nach der Reihenfolge.
   - Sie haben zu Michas Götterbild geschwiegen: So der Talmud (Sanhedrin 103b), und ihm folgen Radak und Kara (bei Hattin). Im Talmud sagt Gott dem Sinn nach: Für meine Ehre habt ihr euch nicht gewehrt, für die Ehre eines Menschen tut ihr es. Hattin gefällt, dass so die beiden Erzählungen am Ende des Buches zusammenhängen (Kap. 17–18 und 19–21). Er vermisst aber einen Hinweis im Text. Nach der Niederlage bei Ai nannte Gott die Schuld offen (Jos 7,11–12), hier nicht.
+  - Ähnlich schon Pseudo-Philo (1. Jh. n.): Auch dort wirkt die Schuld Michas und seiner Mutter bis in das Verbrechen von Giwa und diesen Krieg nach (bei Sasson).
   - Sie sind mitverantwortlich: So Hattin selbst. Vor Ai hatte nur Achan gestohlen, und doch traf es alle (Jos 7). Denn eine Gesellschaft prägt den Einzelnen, der in ihr zum Täter wird. Auch die elf Stämme haben lange weggesehen, wenn Schwache litten. Ein leichter Sieg hätte so ausgesehen, als wären sie besser als Binjamin.
   - Sie haben schlecht gekämpft: So Daʿat Mikra. Zweimal stürmen sie geradewegs auf die Stadt zu und hoffen auf ein Wunder. Erst beim dritten Mal planen sie (V. 29).
 - *Was heißt „zu Boden strecken“?* Wörtlich steht da „sie verderbten zur Erde“, *wa-jaschchitu … arza* (וַיַּשְׁחִיתוּ … אָרְצָה). Diese seltene Wendung steht so ähnlich bei Onan, der keine Nachkommen zeugen will (Gen 38,9). Alter hält es für möglich, dass der Leser daran denken soll. Denn bald geht es darum, ob Binjamin überhaupt Nachkommen haben wird (Kap. 21).
@@ -287,6 +295,7 @@ Drei kurze Verben schlagen aufeinander: „sie umringten“, *kitteru* (כִּת
 - *Was ist das für ein Bild?* „Sie hielten Nachlese an ihnen“, *wa-jeolluhu* (וַיְעֹלְלֻהוּ). So sammelt man nach der Weinernte die letzten Trauben, eine nach der anderen (Daʿat Mikra, Olam ha-Tanach). Gidon hatte mit demselben Bild einen Bruderkrieg abgewendet: Die Nachlese Efrajims, *olelot* (עֹלְלוֹת), sei besser als seine eigene Ernte (8,2).
 - *Wo ist der Fels Rimmon?* *Sela ha-Rimmon* (סֶלַע הָרִמּוֹן) heißt „Granatapfelfels“.
   - Bei Rammun: Das Dorf liegt östlich von Bet-El am Rand der Wüste und klingt noch so ähnlich (Daʿat Mikra, Olam ha-Tanach).
+  - Ortslage: Rammun liegt etwa neun Kilometer nordöstlich von Ramallah bei et-Tajibe, dem biblischen Ofra (Olam ha-Tanach).
   - Bei Dschaba: P. M. Arnold (bei Sasson) schlägt eine große Höhle in der Schlucht Wadi es-Swenit vor. Ihre Wände sind voller kleiner Löcher und sehen aus wie ein aufgebrochener Granatapfel.
 - *Was ist Gidom?* *Gidom* (גִּדְעֹם) kommt nur hier vor.
   - Ein unbekannter Ort auf dem Weg zum Felsen: So Daʿat Mikra.

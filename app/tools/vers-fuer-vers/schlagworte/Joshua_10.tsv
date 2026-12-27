@@ -72,6 +72,7 @@ e10013b7b3	wunder
 cb286e9327	wunder
 4458823223	wunder
 fe823b5ff6	orient,wunder
+4435a72e55	wunder,aufbau
 91dacca7bc	aufbau
 b1be1183fa	
 9e8f6d2aa5	
@@ -101,6 +102,10 @@ c47e64d84a	wunder
 7f247a7cf8	aufbau
 c83190b238	midrasch,aufbau
 14d55f6907	midrasch
+567123ad23	midrasch,wunder
+e5203cabed	midrasch
+233ca940a3	wunder
+7383fcbf74	midrasch,sprache
 9cc6551a53	orient,wunder
 ecd0748d44	orient
 8a929718ad	orient
@@ -173,9 +178,15 @@ dcb903fe87	aufbau
 1ab3a3bfac	
 5bf4181e0c	aufbau
 591bd730ba	orient,tradition
+770bb7079c	orient
 87528d4966	aufbau
 5e1daa3611	orient
 ff634edc11	
+cc6966b17c	aufbau
+e1fcb75f22	
+c77ce8a9da	aufbau
+902b2291a6	aufbau
+c19e00f35f	orient,aufbau
 197cb04100	aufbau
 8e310a7d35	
 a6c3b7e2b6	
@@ -214,6 +225,8 @@ f31fc5b37c	tradition
 05514f7571	
 cad87a724e	ort
 c56a62aef7	ort
+b2db555533	aufbau,ort
+366432de57	aufbau,krieg
 297119fd1c	krieg,tradition
 66d64e567f	orient,tradition
 96071903aa	
