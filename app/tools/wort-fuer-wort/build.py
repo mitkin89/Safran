@@ -9,7 +9,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHAPE = json.load(open(os.path.join(ROOT, 'tools/ownlinks/tanakh_shape.json'), encoding='utf-8'))
 VERSION = 'KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert)'
-BOOKS = ['Genesis', 'Exodus']
+BOOKS = ['Genesis', 'Exodus', 'Leviticus']
+DE = {'Leviticus': 'Levitikus'}  # Buchname in den Überschriften der Markdown-Dateien
 
 
 def inline(t):
@@ -59,7 +60,7 @@ for book in BOOKS:
     text = [[''] * n for n in SHAPE[book]]
     for f in sorted(os.listdir(os.path.join(HERE, book))):
         c = int(re.search(r'_(\d+)\.md$', f)[1])
-        secs = sections(os.path.join(HERE, book, f), rf'^## {book} {c},(\d+)$')
+        secs = sections(os.path.join(HERE, book, f), rf'^## {DE.get(book, book)} {c},(\d+)$')
         assert [int(v) for v, _ in secs] == list(range(1, SHAPE[book][c - 1] + 1)), (f, [v for v, _ in secs])
         for v, lines in secs:
             for k in re.findall(r'siehe Karte „(.+?“?)“(?=[).])', '\n'.join(lines)): assert any(n == k or n.startswith(k) for n in names), (f, v, k)
