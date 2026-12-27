@@ -294,9 +294,6 @@ body.dock-open #tab-search { margin-right: calc(var(--dock-w, var(--cmt-w, 400px
 .cmt { margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .cmt h4 { margin: 0 0 4px; font-size: 13px; color: var(--accent); cursor: pointer; }
 .cmt .ct { font-size: var(--cmt-fs, 14px); line-height: 1.55; margin: 3px 0; }
-.tmPro { margin: 10px 0; padding: 6px 10px; border-left: 3px solid var(--accent, #5b7fb5); background: color-mix(in srgb, currentColor 4%, transparent); border-radius: 0 6px 6px 0; }
-.tmPro > summary { cursor: pointer; font-weight: 700; }
-.tmPro[open] > summary { margin-bottom: 6px; }
 .cmt .ct[dir=rtl] { font-family: var(--he-font); font-size: calc(var(--cmt-fs, 14px) + 3px); line-height: 1.8; }
 .cmt .none { color: var(--muted); font-size: 12px; }
 .row.cmtrow { box-shadow: inset 3px 0 0 var(--accent); }

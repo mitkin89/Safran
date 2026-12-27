@@ -329,7 +329,7 @@ Schlagworte: Kongruenz
 - **Wer baute die Häuser?**
   - *Lesarten:* Im hebräischen Text „machte *er* ihnen Häuser“. In der Septuaginta machen die Hebammen sich selbst Häuser.
   - *Wie kam es dazu?* Zwischen „er machte“ (ויעש) und „sie machten“ (ויעשו) liegt nur ein Buchstabe. Vielleicht stand die Mehrzahl schon in der hebräischen Vorlage. Vielleicht hat der Übersetzer auch nur frei formuliert.
-  - *Urteil:* Propp entscheidet nicht ausdrücklich. Für den hebräischen Text spricht der Zusammenhang: In Vers 20 tut Gott den Hebammen Gutes, und hier folgt der Lohn.
+  - *Urteil:* Propp entscheidet nicht ausdrücklich.
 
 Schlagworte: Übersetzungsfrage · Bildsprache · Textvarianten
 

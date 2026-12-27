@@ -163,7 +163,7 @@ window.LibraryCommentary = (() => {
             // Fußnoten im Kommentar-Bereich: Zeichen im Text, Fußnotentext direkt dahinter (Einstellung „Fußnoten“ wie im Lesetext)
             const sp = R.splitFootnotes(he ? stripHe(x) : x);
             const inl = R.cleanHtml(sp.main).replace(/<sup>.*?<\/sup>/g, '').replace(/<sup data-fn="(\d{1,4})">(.*?)<\/sup>/g, (m, i) => { const n = sp.notes[+i]; return n ? `${m}<span class="note" data-fn="${i}"><span class="nm">${esc(n.marker)}</span> ${R.cleanHtml(n.html)}</span>` : m; });
-            return `<div class="cmtSegment"><div class="ct" dir="${he ? 'rtl' : 'ltr'}">${foldPro(r, window.AutoRef.link(inl, { last: '', home: /^Urim /.test(r) ? r : '', trad: versOf({ entry: { rel: t.rel, title: g.book, versionTitle: t.versionTitle } }, 'cites'), note: versNoteText }))}</div><div class="cmtActions"><button type="button" class="cmtNote" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Notiz zu diesem Kommentarabschnitt hinzufügen oder öffnen">✎ Notiz</button><button type="button" class="cmtResearch" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Diesen Kommentarabschnitt ins Quellenblatt übernehmen">▤ Quellenblatt</button></div></div>`;
+            return `<div class="cmtSegment"><div class="ct" dir="${he ? 'rtl' : 'ltr'}">${window.AutoRef.link(inl, { last: '', home: /^Urim /.test(r) ? r : '', trad: versOf({ entry: { rel: t.rel, title: g.book, versionTitle: t.versionTitle } }, 'cites'), note: versNoteText })}</div><div class="cmtActions"><button type="button" class="cmtNote" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Notiz zu diesem Kommentarabschnitt hinzufügen oder öffnen">✎ Notiz</button><button type="button" class="cmtResearch" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Diesen Kommentarabschnitt ins Quellenblatt übernehmen">▤ Quellenblatt</button></div></div>`;
           }).join('');
         }).join('');
         const cl = cmtClosed.has(g.name);
@@ -173,13 +173,6 @@ window.LibraryCommentary = (() => {
       cmtRestoreTop();
       refreshFind(); // Suche im Kommentar-Bereich nach dem Neuaufbau erneuern
     }
-
-    // „Tummim“: der Abschnitt „Für Profis“ (Textzeugen) ist eingeklappt; auf- oder zugeklappt gilt für alle Verse
-    function foldPro(ref, html) {
-      if (!/^Tummim /.test(ref)) return html; let open = false; try { open = localStorage.getItem('tummimPro') === '1'; } catch { /* ohne Speicher: zu */ }
-      return html.replace(/(?:<br>)*<b>Für Profis<\/b><br>([\s\S]*?)(?=<br><br><i>Schlagworte:|$)/, (m, t) => `<details class="tmPro"${open ? ' open' : ''}><summary>Für Profis: alte Textzeugen</summary>${t}</details>`).replace('</details><br><br>', '</details>');
-    }
-    document.addEventListener('click', e => { const s = e.target.closest && e.target.closest('details.tmPro > summary'); if (s) try { localStorage.setItem('tummimPro', s.parentElement.open ? '0' : '1'); } catch { /* nur für diesmal */ } });
 
     return {
       render: renderCmt,

@@ -402,7 +402,7 @@ Schlagworte: Bund · Wortwahl
 - **Dieselben Buchstaben, ein anderer Satz**
   - *Lesarten:* „Und Gott wusste“ (וידע אלהים) hat der hebräische Text. Die Septuaginta sagt: „und er gab sich ihnen zu erkennen“. Dahinter steht wohl וידע אליהם. Eine mittelalterliche hebräische Handschrift hat ebenfalls „ihnen“.
   - *Wie kam es dazu?* „Gott“ (אלהים) und „ihnen“ (אליהם) bestehen aus denselben fünf Buchstaben, nur die Reihenfolge ist anders. Das Verb bleibt gleich, man spricht es nur anders aus.
-  - *Urteil:* Umstritten. Propp hält hier die Septuaginta für älter. Er vergleicht Jecheskel 20,5: Gott gab sich ihnen in Mizrajim zu erkennen. M. Greenberg und andere verteidigen den hebräischen Text. Für ihn spricht, dass der schwebende Schluss schwieriger ist und kaum aus einem glatten Satz entstand.
+  - *Urteil:* Umstritten. Propp hält hier die Septuaginta für älter. Er vergleicht Jecheskel 20,5: Gott gab sich ihnen in Mizrajim zu erkennen. M. Greenberg und andere verteidigen den hebräischen Text.
 
 Schlagworte: Übersetzungsfrage · Textvarianten
 
