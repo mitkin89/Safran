@@ -280,6 +280,7 @@
     "Alle Sprachen": "All languages",
     "Nur Kommentare": "Commentary only",
     "Anzeigen": "Show",
+    "Bild: {}": "Image: {}",
     "Vorschau anzeigen": "Show preview",
     "Vorschau wird geladen …": "Loading preview …",
     "Hinzufügen": "Add",

@@ -116,10 +116,13 @@ window.LibraryCommentary = (() => {
       const showAll = (selection.touched && selection.all) || (!selection.touched && !chosen.length); // „Alle“ (oder nichts Vorausgewähltes): alle in dieser Sprache vorhandenen Kommentare zeigen
       if (showAll) chosen = list.filter(g => avail.has(g.book));
       const ok0 = g => avail.has(g.book);
+      // Porträt wie in der Überschrift des Kommentars: nach Name, Fassung in der gewählten Sprache, Buchtitel
+      const chipPic = g => portraitOf(g.name) || ((titleToGroup(g.book) || {}).versions || []).filter(v => v.kind === selection.lang).map(v => portraitOf(v.versionTitle)).find(Boolean) || portraitOf(g.book);
       const chip = g => {
         const on = chosen.includes(g) && ok0(g), ok = avail.has(g.book);
         const why = ok ? g.book : local.has(g.book) ? I18N.t('{} – lokal vorhanden, aber nicht auf {}', g.book, LNm) : I18N.t('{} – nicht in deiner Bibliothek', g.book);
-        return `<button class="chip ${on ? 'on' : ''} ${ok ? '' : 'off'}" data-n="${esc(g.name)}" title="${esc(why)}${g.refs.length > 1 ? ' · ' + I18N.t('{#} Stellen zu diesem Vers', g.refs.length) : ''}">${esc(dispName(g.name))}${g.refs.length > 1 ? ` <small class="cx">×${g.refs.length}</small>` : ''}</button>`;
+        const pic = chipPic(g);
+        return `<button class="chip ${on ? 'on' : ''} ${ok ? '' : 'off'}${pic ? ' haspic' : ''}" data-n="${esc(g.name)}" title="${esc(why)}${pic && pic.name ? ' · ' + esc(I18N.t('Bild: {}', pic.name)) : ''}${g.refs.length > 1 ? ' · ' + I18N.t('{#} Stellen zu diesem Vers', g.refs.length) : ''}">${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" loading="lazy">` : ''}${esc(dispName(g.name))}${g.refs.length > 1 ? ` <small class="cx">×${g.refs.length}</small>` : ''}</button>`;
       };
       const localL = list.filter(g => avail.has(g.book)), noLangL = list.filter(g => local.has(g.book) && !hasLang(g.book)), remoteL = list.filter(g => !local.has(g.book));
       const sumTxt = !localL.length ? I18N.t('keiner auf {} vorhanden', LNm)
