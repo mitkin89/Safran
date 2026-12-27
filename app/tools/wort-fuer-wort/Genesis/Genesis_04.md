@@ -112,14 +112,14 @@ Schlagworte: Übersetzungsfrage · Kongruenz · Bildsprache · Textvarianten
 **Für Fortgeschrittene**
 
 - **Was sagte Kajin?** Nach „Kajin sprach zu Hewel“ (wajomer, וַיֹּאמֶר) folgt im masoretischen Text keine Rede. Der samaritanische Text hat: „Lass uns aufs Feld gehen.“ Ebenso die Septuaginta und ähnlich die Peschitta. HALOT urteilt: *Amar* heißt sonst nie „reden“, ohne dass der Inhalt folgt. Hier fehle also etwas.
-- **Übersetzungen:** Die Lücke bleibt: Buber-Rosenzweig und die NJPS, die drei Punkte setzt. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch. „Lass uns aufs Feld gehen“ ergänzt Alter. Hamilton braucht keine Ergänzung: „Kajin *hielt Ausschau* nach Hewel.“ Er folgt M. Dahood. Im Akkadischen und Ugaritischen heißt das verwandte Verb „sehen“.
+- **Übersetzungen:** Die Lücke bleibt: Buber-Rosenzweig („Kajin sprach zu Habel, seinem Bruder. Aber dann …“) und die NJPS, die drei Punkte setzt. Kajin „sagte *dies*“, nämlich Gottes Worte an ihn: Hirsch. „Lass uns aufs Feld gehen“ ergänzt Alter. Hamilton braucht keine Ergänzung: „Kajin *hielt Ausschau* nach Hewel.“ Er folgt M. Dahood. Im Akkadischen und Ugaritischen heißt das verwandte Verb „sehen“.
 - **„Als sie auf dem Feld waren“** (bihjotam, בִּהְיוֹתָם): *Be-* mit Infinitiv: während sie dort waren (Joüon S. 588, Waltke S. 604).
 - **„Hewel, sein Bruder“:** Der Name zuerst, dann der Bruder. In Vers 2 war es umgekehrt (Joüon § 131j).
 
 **Für Profis**
 
 - **Fehlen Kajins Worte?**
-  - *Lesarten:* „Lass uns aufs Feld gehen“ (נלכה השדה) haben der Samaritaner, die Septuaginta, die Peschitta („in die Ebene“) und zwei palästinische Targume. Im hebräischen Text und bei Onkelos fehlt der Satz. In 4QGenᵇ sind an dieser Stelle nur unsichere Buchstabenreste erhalten. Nach ihnen folgt auf „Hewel, sein Bruder“ gleich „und es geschah“. Dann fehlte der Satz auch dort.
+  - *Lesarten:* „Lass uns aufs Feld gehen“ (נלכה השדה) haben der Samaritaner, die Septuaginta, die Peschitta („in die Ebene“) und zwei palästinische Targume. Im hebräischen Text und bei Onkelos fehlt der Satz. In 4QGenᵇ sind an dieser Stelle nur unsichere Buchstabenreste erhalten. Nach ihnen folgt auf „Hewel, sein Bruder“ gleich „und es geschah“. Dann fehlte der Satz auch dort. Schon Origenes wusste, dass die Worte im Hebräischen nicht stehen (bei Field).
   - *Wie kam es dazu?* Wenn er ausfiel, sprang wohl das Auge: „Feld“ steht am Ende beider Sätze (Wenham). Oder „Kajin … Hewel, sein Bruder“, das im Vers zweimal vorkommt, führte in die Irre (Hendel). Wenn er ergänzt wurde, füllte jemand eine Lücke, die jeden Leser stört.
   - *Urteil:* Umstritten. Hendel hält den Satz für ursprünglich, weil so viele Zeugen ihn kennen und nach „er sagte“ sonst immer eine Rede folgt. Cassuto hält ihn für ergänzt, weil die Fassungen im Wortlaut schwanken. Auch Wenham kann sich gut vorstellen, dass Kajins Worte nie dastanden: Die Erzählung eilt zur Tat.
 
@@ -172,7 +172,7 @@ Schlagworte: Textvarianten · Infinitiv
 
 - **„Er wird nicht mehr geben“** (lo tosef tet, לֹא־תֹסֵף תֵּת): „Hinzufügen“ für „noch einmal“, wie in Vers 2. Die kurze Form *tosef* ist nach *lo* ungewöhnlich. Joüon hält sie für eine alte Kal-Form (S. 179), Gesenius denkt an einen Jussiv (§ 109h).
 - **„Du wirst … *sein*“:** „Sein“ mit Partizip drückt einen Dauerzustand aus (vgl. Joüon § 121e).
-- **Übersetzungen:** Hamilton, Wenham und Alter machen aus den zwei Wörtern *einen* Begriff: „ein ruheloser Wanderer“, „ein umherirrender Flüchtling“. Zwei verbundene Wörter für eine Sache nennt man *Hendiadyoin*.
+- **Übersetzungen:** Buber-Rosenzweig ahmen den Klang nach: „schwank und schweifend“. Hamilton, Wenham und Alter machen aus den zwei Wörtern *einen* Begriff: „ein ruheloser Wanderer“, „ein umherirrender Flüchtling“. Zwei verbundene Wörter für eine Sache nennt man *Hendiadyoin*.
 
 ## Genesis 4,13
 
@@ -244,7 +244,7 @@ Schlagworte: Textvarianten
 **Für Fortgeschrittene**
 
 - **Warum nicht einfach „er baute“?** Die Umschreibung betont die Dauer (Joüon § 121f). Der Unstete aus Vers 12 baut an etwas Bleibendem.
-- **Übersetzungen:** Hamilton und Alter machen daraus einen Beruf: Er war „ein *Städtebauer*“. Wenham widerspricht. Die Vokale zeigen eine Handlung an: „Er war dabei zu bauen.“
+- **Übersetzungen:** Buber-Rosenzweig, Hamilton und Alter machen daraus einen Beruf: Kajin wurde „*Erbauer* einer Stadt“. Wenham widerspricht. Die Vokale zeigen eine Handlung an: „Er war dabei zu bauen.“
 - **Wer baut?** Zuletzt genannt ist Chanoch. Erst die Fortsetzung „nach dem Namen *seines Sohnes*“ zeigt, dass Kajin gemeint ist.
 
 ## Genesis 4,18
@@ -329,7 +329,7 @@ Schlagworte: Textvarianten
 
 - **„Hört!“** (schemaan, שְׁמַעַן): Verkürzte weibliche Mehrzahl, zu erwarten wäre *schemaana* (Gesenius § 46f, Joüon S. 125).
 - **„Für meine Wunde“** (le-fiz'i, לְפִצְעִי): „*Meine*“ meint nicht die Wunde, die ich schlage, sondern die, die ich bekam: „weil er mich verwundete“ (Waltke S. 303).
-- **Übersetzungen:** Die Wunde ist der *Anlass*: Buber-Rosenzweig, Alter, ebenso HALOT. Die Tat wird Lemech selbst *zur* Wunde: wohl Hirsch. Noch ist nichts geschehen: Hamilton, „Ich *würde* einen Mann töten für meine Wunde“. Er bezieht das Perfekt auf einen gedachten Fall. Targum Onkelos verneint die Tat: „*Nicht* einen Mann habe ich getötet.“ **Davon hängt ab, ob Lemech prahlt, klagt, droht oder seine Unschuld beteuert.**
+- **Übersetzungen:** Die Wunde ist der *Anlass*: Alter, ebenso HALOT. Die Tat wird Lemech selbst *zur* Wunde: wohl Hirsch. Noch ist nichts geschehen: Buber-Rosenzweig („einen Mann *töt* ich für eine Wunde“) und Hamilton („Ich *würde* einen Mann töten“). Hamilton bezieht das Perfekt auf einen gedachten Fall. Targum Onkelos verneint die Tat: „*Nicht* einen Mann habe ich getötet.“ **Davon hängt ab, ob Lemech prahlt, klagt, droht oder seine Unschuld beteuert.**
 - **„Ich habe erschlagen“ oder „ich erschlage“?** (haragti, הָרַגְתִּי): Waltke übersetzt „I kill“ (S. 482). Dann wäre es keine Beichte, sondern Prahlerei.
 - **„Einen Mann … einen Jungen“:** Nach dem Bau des Verses können beide derselbe sein.
 
