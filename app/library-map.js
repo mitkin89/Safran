@@ -509,14 +509,14 @@ window.LibraryMap = (() => {
     return `<div class="sub"${tip ? ` title="${host.esc(I18N.t(tip))}"` : ''}><b>${host.esc(I18N.t(head))}</b> <span class="n">${items.length}</span></div><div class="mapTexts">${items.slice(0, 15).map(row).join('')}${items.length > 15 ? `<div class="muted">… ${items.length - 15}</div>` : ''}</div>`;
   }
   // Texte, die den Ort nennen, aber anderswo gefunden wurden (place-mentions.js, tools/entities/build_mentions.cjs)
-  const mapMentions = i => mapTextRows('Hier erwähnt', ((window.PLACE_MENTIONS || {})[i] || []).map(k => 'cos:' + k), 'Altorientalische Texte, die diesen Ort nennen, aber anderswo gefunden wurden. Die Liste ist nicht vollständig.');
+  const mapMentions = i => mapTextRows('Hier erwähnt', ((window.PLACE_MENTIONS || {})[i] || [[], []]).flatMap((l, n) => l.map(k => (n ? 'tuat:' : 'cos:') + k)), 'Altorientalische Texte, die diesen Ort nennen, aber anderswo gefunden wurden. Die Liste ist nicht vollständig.');
   // In der Ortsliste: Funde an den gezeigten Orten – bei einem einzigen Ort gleich die ganze Liste, sonst je Ort die Zahl
   function mapListFinds(list) {
     if (list.length === 1) return mapPlaceTexts(list[0].i);
     const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS; if (!P || !M) { mapPlaceTexts(-1); return ''; }
     const row = (head, tip, n) => { const xs = list.filter(c => n(c.i)); return xs.length ? `<div class="sub"><b>${host.esc(I18N.t(head))}</b></div><div class="chips">${xs.map(c => `<span class="chip" data-i="${c.i}" title="${host.esc(I18N.t(tip))}">${mapName(c.i)} <span class="n">${n(c.i)}</span></span>`).join('')}</div>` : ''; };
     return row('Funde an diesen Orten', 'Ort wählen, um die Funde zu sehen', i => { const e = P[i]; return e ? e[0].length + e[1].length + e[2].filter(k => !/ Einl\./.test(k)).length : 0; })
-      + row('In altorientalischen Texten erwähnt', 'Ort wählen, um die Texte zu sehen', i => (M[i] || []).length);
+      + row('In altorientalischen Texten erwähnt', 'Ort wählen, um die Texte zu sehen', i => (M[i] || []).reduce((s, l) => s + l.length, 0));
   }
   function mapOverTexts(i) {
     const xs = MP.over && MP.over.siteTexts && MP.over.siteTexts[i]; if (!xs || !xs.length) return mapPlaceTexts(i);
