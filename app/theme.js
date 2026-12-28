@@ -15,5 +15,8 @@
   const first = stored() || cookie(); if (first) keep(first); // bei jedem Öffnen erneuern
   apply(get());
   window.Theme = { get, set(t) { keep(t); apply(t); } };
-  window.addEventListener('storage', e => { if (e.key === 'theme') { now = valid(e.newValue) || now; apply(get()); } }); // das zweite Fenster folgt
+  // Das zweite Fenster (oder ein anderer Browser-Tab) folgt – samt Auswahlfeld, sonst steht dort „Dunkel“, während die Seite hell ist
+  const sync = () => { const t = get(), s = document.getElementById('uiTheme'); apply(t); if (s && s.value !== t) s.value = t; };
+  window.addEventListener('storage', e => { if (e.key === 'theme') { now = valid(e.newValue) || cookie() || now; sync(); } });
+  window.addEventListener('pageshow', () => setTimeout(() => { now = stored() || cookie() || now; sync(); }, 0)); // der Browser stellt nach dem Neuladen manchmal eine alte Auswahl wieder her
 })();

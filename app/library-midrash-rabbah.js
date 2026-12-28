@@ -671,7 +671,7 @@ window.MidrashRabbah = (() => {
     const chunks = await Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => get('l' + n).then(c => [n, c])));
     const C = new Map(chunks), rows = [], Morph = window.Morph, BM = window.BavliMorph;
     for (const li of ids) {
-      const [lemma, lang] = cat.lemmas[li];
+      const [lemma, lang] = cat.lemmas[li]; let nth = 0; // laufende Nummer der Stelle in l<n>.js, für die Wiedergaben (talmud-wiedergaben/)
       for (const [form, ci, packed] of C.get(li % cat.lch)?.[li] || []) {
         const [code, subj] = String(cat.codes[ci]).split('~'), f = {lemma:[lemma + (lang === 'A' ? ' (aram.)' : '')]};
         if (code && Morph) { const d = Morph.decode(code, '1'), sg = d.segs[BM ? BM.mainIndex(code) : d.main] || d.segs[d.main] || {};
@@ -684,7 +684,7 @@ window.MidrashRabbah = (() => {
           if (!byTier.has(tier)) byTier.set(tier, []);
           byTier.get(tier).push(b.corpus === 'tosefta' // Tosefta wie in der Mischna-Karte: Ort der Wortkarten-Daten, Kontext und Reihenfolge von dort
             ? {id:'tal-' + p, loc:s0[4], token, corpus:'Tosefta', title:b.title, version:b.version, rel:b.rel, n:1, targetForms:[form], path:[address[0]], label:String(address[1] + 1)}
-            : {id:'tal-' + p, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); }
+            : {id:'tal-' + p, li, nth, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); nth++; }
         for (const [tier, hits] of byTier) {
           const byCorpus = new Map(); for (const h of hits) { if (!byCorpus.has(h.corpus)) byCorpus.set(h.corpus, []); byCorpus.get(h.corpus).push(h); }
           for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code});
@@ -692,7 +692,13 @@ window.MidrashRabbah = (() => {
       }
     }
     const all = booksOf(acat), books = {bavli:all.bavli, yerushalmi:all.yerushalmi};
-    return {rows, rootRows:rows, root:null, books, names:{bavli:names.bavli, yerushalmi:names.yerushalmi}, talmud:true,
+    // Wiedergaben zu den Stellen laden (Bavli: Goldschmidt, Jeruschalmi: Guggenheimer): hit.tr = Wortlaut
+    let wording = null;
+    const renderings = () => wording ||= Promise.all([...new Set(ids.map(i => i % cat.lch))].map(n => lazy('talmud-wiedergaben/w' + n + '.js', () => window.TALMUD_WIEDERGABEN?.['w' + n]).then(w => [n, w]))).then(parts => {
+      const W = new Map(parts), seqs = new Map(ids.map(li => { const e = W.get(li % cat.lch)?.[li]; return [li, e && {dict:e[0], seq:e[1].split(',')}]; }));
+      for (const r of rows) for (const h of r.hits) { const e = seqs.get(h.li), k = e?.seq[h.nth]; if (k) h.tr = e.dict[parseInt(k, 36) - 1]; }
+    }).catch(e => { wording = null; throw e; });
+    return {rows, rootRows:rows, root:null, books, names:{bavli:names.bavli, yerushalmi:names.yerushalmi}, talmud:true, renderings,
       context:readSource && contextReader(talmudCat.ctx, readSource)};
   }
   function ensureTalmud(cat) {
@@ -710,7 +716,7 @@ window.MidrashRabbah = (() => {
   function mergeTalmud(a, t) {
     if (!t || !t.rows.length) return a; if (!a) return t;
     const keep = r => r.corpus !== 'bavli' && r.corpus !== 'yerushalmi';
-    return {...a, talmud:true, rows:[...a.rows.filter(keep), ...t.rows], rootRows:a.rootRows.filter(keep), books:{...a.books, ...t.books}, names:{...a.names, ...t.names},
+    return {...a, talmud:true, renderings:t.renderings, rows:[...a.rows.filter(keep), ...t.rows], rootRows:a.rootRows.filter(keep), books:{...a.books, ...t.books}, names:{...a.names, ...t.names},
       context:hit => String(hit.id).startsWith('tal-') ? t.context?.(hit) : a.context?.(hit)};
   }
   return {load, decorate, card, analysis, concordance, talmudConcordance, mergeTalmud, talmudSearchKit, loadLexicon, suggestion, collection};

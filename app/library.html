@@ -35,7 +35,6 @@
         <button id="updNow" title="Prüft, ob eine neuere Version von Safran auf GitHub veröffentlicht ist">Nach Updates suchen</button>
         <label class="chk" title="Safran fragt beim Start einmal bei GitHub nach einer neuen Version"><input type="checkbox" id="updAuto"> Beim Start nach Updates suchen</label>
         <div class="chk zoomrow" title="Größe der gesamten Oberfläche (Schrift und Bedienelemente)">Größe <input id="zoomRange" type="range" min="70" max="180" step="5" value="100"><span id="zoomVal">100%</span></div>
-        <label class="chk" title="Erscheinungsbild: automatisch (System), hell oder dunkel">Darstellung <select id="uiTheme"><option value="auto">Automatisch</option><option value="light">Hell</option><option value="dark">Dunkel</option></select></label>
         <label class="chk" title="Oberflächensprache">Sprache <select id="uiLang"><option value="de">Deutsch</option><option value="en">English</option><option value="he">עברית</option></select></label>
         <button id="reveal">Im Finder zeigen</button>
         <span id="stats" class="muted"></span>
@@ -584,6 +583,9 @@
   <div id="dispPanel" hidden>
     <div class="dhead"><b>Anzeige</b><button id="dispClose" type="button" title="Schließen (Esc)">✕</button></div>
     <div class="dbodyp">
+      <section class="dg">
+        <label class="drow dsel" title="Erscheinungsbild: automatisch (System), hell oder dunkel">Darstellung <select id="uiTheme" autocomplete="off"><option value="auto">Automatisch</option><option value="light">Hell</option><option value="dark">Dunkel</option></select></label>
+      </section>
       <section class="dg">
         <h4>Schriftgröße</h4>
         <div class="drow">Grundschrift <span class="dstep"><button id="fsMinus" type="button" title="Schrift kleiner">A−</button><button id="fsPlus" type="button" title="Schrift größer">A+</button></span><output id="fsV"></output></div>

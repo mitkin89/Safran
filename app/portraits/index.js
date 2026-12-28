@@ -46,6 +46,8 @@ window.PORTRAITS = [
   { match: 'Qumran', img: 'qumran.jpg', name: 'Schriftrolle vom Toten Meer (Qumran)' },
   { match: 'Septuaginta', img: 'septuaginta.jpg', name: 'Septuaginta – Codex Alexandrinus (5. Jh.), Gen. 10:19' },
   // Wörterbücher
+  { match: 'Encyclopaedia Judaica', img: 'judaica.jpg', name: 'Encyclopaedia Judaica (1928–1934) – Signet vom Einband' },
+  { match: 'Jüdisches Lexikon', img: 'juedisches_lexikon.jpg', name: 'Jüdisches Lexikon (1927–1930) – Signet vom Einband' },
   { match: 'Levy', img: 'levy.jpg', name: 'Jacob Levy (1819–1892)' },
   { match: 'Krauss', img: 'krauss.jpg', name: 'Samuel Krauss (1866–1948)' },
   { match: 'Löw, Die Flora', img: 'loew.jpg', name: 'Immanuel Löw (1854–1944)' },

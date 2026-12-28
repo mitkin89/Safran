@@ -128,6 +128,14 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   }
   S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(reference(h))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(caption)}</a>`;
   const refs=(list=hits)=>`<div class="fmRL">${academy&&list.length?`<div class="wcTrCx">${window.MishnahWordCard.contextToggle(esc,t)}</div>`:''}${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,reference(h))} · ${mishnah||index?.books[h.corpus]||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`+(mishnah?'':index?.books[h.corpus]?' · '+esc(I18N.t('Wort {}',h.token+1)):' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
+  // Wiedergaben im Talmud erst laden, wenn der Reiter offen ist
+  const talmudTab=academy&&index.renderings&&(scope==='bavli'||scope==='yerushalmi');
+  if(!talmudTab)S.wording=null;
+  else if(S.wordingLoaded)S.wording='da';
+  else if(tab==='card'&&S.wording!=='laedt'){
+   const first=S.wording!=='fehler';
+   if(first){S.wording='laedt';Promise.all([index.renderings(),load('mishnah-german-case.js',()=>window.MISHNAH_GERMAN_CAPITALISED).catch(()=>null)]).then(()=>{S.wordingLoaded=true;S.wording='da';},()=>{S.wording='fehler';}).then(()=>{if(state===S&&!body.hidden)render();});}
+  }
   S.hits=hits;S.refs=refs;S.selected=selected;S.portraitOf=portraitOf;S.featureLabel=label;S.dimensions=dimensions;
   if(mt&&tab!=='concordance'&&tab!=='forms'){body.innerHTML=window.MishnahWordCard.compare(S,esc,t);showSelectedForm();return;}
   const tosefta=scope==='Tosefta'&&selected.some(r=>r.morph); // Tosefta nach Safrans eigener Wortbestimmung: Formen wie in der Mischna

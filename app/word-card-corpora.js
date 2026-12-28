@@ -74,25 +74,36 @@ function create(D,{GM,Forms,Morph}){
   'nicht kein keine keinen keinem keiner nur noch schon wieder dann da auch so ja nein nun aber doch denn wenn ob dass daß als wie was wer wen wem welche welcher welches '+
   'der die das den dem des ein eine einen einem einer eines und oder zu zum zur im in an auf von vom bei mit für aus nach über unter vor durch …').split(' '));
  const verbStem=w=>{let x=w.toLowerCase().replace(/ß/g,'ss');if(x.length>5&&/^ge/.test(x)&&/(t|en)$/.test(x))x=x.slice(2);let y=x.replace(/(eten|etest|etet|ete|est|et|en|st|e|t)$/,'')||x;if(y.length>=4)y=y.replace(/t$/,'');return y.replace(/ss$/,'s');};  // heiratet, heirate, geheiratet, heiraten → heira; sagten, gesagt → sag
- const bundleKey=core=>{const ws=core.replace(/[.,;:!?·"“”„‚‘’«»()\[\]]/g,' ').split(/\s+/).filter(Boolean),content=ws.filter(w=>!BUNDLE_SKIP.has(w.toLowerCase()));
+ const germanKey=core=>{const ws=core.replace(/[.,;:!?·"“”„‚‘’«»()\[\]]/g,' ').split(/\s+/).filter(Boolean),content=ws.filter(w=>!BUNDLE_SKIP.has(w.toLowerCase()));
   if(!content.length)return core.toLowerCase();const last=content[content.length-1];
   if(/^[A-ZÄÖÜ]/.test(last)&&content.length===1)return 'N:'+last+'\u0001V:'+verbStem(last);   // groß: Substantiv oder Satzanfang
   return 'V:'+verbStem(last);};
- const bundleLabel=(variants)=>{const words=new Map();for(const[v,c]of variants){const ws=v.split(/\s+/).filter(w=>w&&!BUNDLE_SKIP.has(w.toLowerCase())&&w!=='…');const w=ws[ws.length-1];if(w)words.set(w,(words.get(w)||0)+c);}
+ const germanLabel=(variants)=>{const words=new Map();for(const[v,c]of variants){const ws=v.split(/\s+/).filter(w=>w&&!BUNDLE_SKIP.has(w.toLowerCase())&&w!=='…');const w=ws[ws.length-1];if(w)words.set(w,(words.get(w)||0)+c);}
   const all=[...words].sort((a,b)=>b[1]-a[1]||a[0].length-b[0].length);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
   return (inf&&inf[1]*2>=all[0][1]?inf:all[0])[0];};  // Infinitiv, wenn er mindestens halb so oft vorkommt wie die häufigste Form
- function mishnahRenderings(hits,edition,bundle=false){
+ // text: Wortlaut eines Belegs in einer Ausgabe (Talmud: hit.tr); english: Guggenheimers Englisch hat eigene Nebenwörter und Endungen
+ const EN_SKIP=new Set('the a an and or of to in on at by for from with as is are was were be been being am has have had having do does did will would shall should may might must can could not no he she it they we you i him her them us me his its their our your my this that these those who whom which what if when then than so but there one also about into upon up out off away forth down back'.split(' '));
+ const enKey=c=>{const ws=c.toLowerCase().replace(/[.,;:!?·"“”„‚‘’'«»()\[\]–—-]/g,' ').split(/\s+/).filter(Boolean),w=ws.filter(x=>x!=='…'&&!EN_SKIP.has(x)).pop();
+  if(!w)return c.toLowerCase();return 'E:'+(w.length>4?w.replace(/(ies|ied)$/,'y').replace(/(ings?|ed|es|s)$/,'').replace(/e$/,''):w.replace(/s$/,''));};
+ const enLabel=vs=>{const m=new Map();for(const[v,c]of vs){const w=v.replace(/[.,;:!?"“”()\[\]]/g,' ').split(/\s+/).filter(x=>x&&x!=='…'&&!EN_SKIP.has(x.toLowerCase())).pop();if(w)m.set(w,(m.get(w)||0)+c);}return [...m].sort((a,b)=>b[1]-a[1]||a[0].length-b[0].length)[0]?.[0]||'';};
+ // Trennbare Verben zusammenfügen („brachen sie auf“ → „aufbrachen“), damit sie bei „aufbrechen“ stehen und nicht als „brachen“
+ const PARTICLES=new Set('ab an auf aus ein vor nach mit um weiter weg fort los nieder hin her zurück heraus herab herauf herein herunter hervor hinab hinauf hinaus hinein vorbei vorüber zusammen'.split(' '));
+ const joinVerb=l=>{const ws=l.replace(/[.,;:!?·"“”„‚‘’«»()\[\]–—]/g,' ').split(/\s+/).filter(Boolean),p=ws.at(-1);if(ws.length<2||!PARTICLES.has(p))return l;
+  for(let i=ws.length-2;i>=0;i--)if(ws[i]!=='…'&&!BUNDLE_SKIP.has(ws[i].toLowerCase()))return ws[i]===ws[i].toLowerCase()?[...ws.slice(0,i),...ws.slice(i+1,-1),p+ws[i]].join(' '):l;return l;};
+ function mishnahRenderings(hits,edition,bundle=false,{text:textOf=(hit,i)=>D.mishnah.text[hit.renderings?.[i]],english=false,join=false}={}){
+  const coreOf=l=>core(join&&!english?joinVerb(l):l);
+  const bundleKey=english?enKey:germanKey,bundleLabel=english?enLabel:germanLabel;
   const groups=new Map();
   // Großgeschriebenes Wort am Satzanfang („Sagt“) zum Verb stellen, wenn dieselbe Form klein als Verb vorkommt
   // Genitiv eines Namens („Josephs“, „Josef’s“) zur Grundform stellen, wenn diese belegt ist
   // (auch in Wortgruppen wie „Vater Abrahams“ und bei Goldschmidts Großschrift, die klein gezählt wird)
-  const verbs=new Set(),keys=[];if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));keys.push(k);if(k.startsWith('V:'))verbs.add(k);}}
+  const verbs=new Set(),keys=[];if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=textOf(hit,i);if(part){const k=bundleKey(coreOf(renderingLabel(part,i)));keys.push(k);if(k.startsWith('V:'))verbs.add(k);}}
   const plain=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;},seen=new Map(keys.map(k=>[plain(k).slice(2).toLowerCase(),plain(k)]));
   const resolveKey=k=>{const r=plain(k),m=/^[NV]:(.+?)(?:['’]s|s|['’])$/i.exec(r),base=m&&m[1].toLowerCase();return base&&base.length>2&&seen.has(base)?seen.get(base):r;};
   for(const hit of hits){
-   const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
+   const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>textOf(hit,i));
    if(parts.some(part=>!part))continue;
-   const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),cores=labels.map(core);
+   const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),cores=labels.map(coreOf);
    const text=cores.join(' ⇄ '),key=bundle?cores.map(c=>resolveKey(bundleKey(c))).join(' ⇄ '):text.toLowerCase(),exact=labels.join(' ⇄ ');
    if(!groups.has(key))groups.set(key,{hits:[],labels:new Map(),variants:new Map()});
    const g=groups.get(key);g.hits.push(hit);g.labels.set(text,(g.labels.get(text)||0)+1);g.variants.set(exact,(g.variants.get(exact)||0)+1);
