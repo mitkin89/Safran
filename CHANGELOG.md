@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map: “Mentioned here”:** besides the texts found at a place, the map now lists ancient Near Eastern texts (COS) that name it but were found elsewhere, e.g. the letters of Labʾayu for Shechem; for 86 places so far.
 - **“Urim” on Genesis 12 and 33:** the mention of Shechem now names the right group of Egyptian Execration Texts (Brussels, E6; ANET p. 329) and no longer links to COS 1.32. In the ANET/COS/TUAT search, a number such as “1.32” no longer finds “11.32”.
 - **Copying from the comments on the phone:** only the text is selected, no longer the bars and buttons around it, and Safran’s own menu stays out of the way.
 - **After a restart** the comments open at the verse they were left at, not at the first one.

@@ -19,3 +19,10 @@ test('place-texts.js for the map: biblical place index -> finds, e.g. Lachish le
  for(const i of Object.keys(P))assert.ok(B[+i],i);
  const li=B.findIndex(p=>p[0]==='Lachish');assert.ok(P[li]&&P[li][0].includes('3.42A'),'Lachish');
 });
+test('place-mentions.js: up to date, every register keyword assigned, never repeats a find',()=>{
+ const M=require('../tools/entities/build_mentions.cjs'),r=M.build();assert.deepEqual(r.fehlt,[]);
+ assert.equal(fs.readFileSync(path.join(root,'place-mentions.js'),'utf8'),M.text(r.data),'node tools/entities/build_mentions.cjs');
+ const at=n=>r.data[r.places.findIndex(p=>p[0]===n)]||[];
+ assert.deepEqual(at('Shechem'),['3.92B','3.92F','3.92G']);assert.ok(at('Ashkelon').includes('1.32')&&at('Jerusalem').includes('1.32')&&!at('Lachish').includes('3.42C'));
+ assert.equal(Object.entries(r.data).filter(([i])=>r.places[i][0]==='Aphek').length,1);
+});
