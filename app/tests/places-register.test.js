@@ -17,12 +17,12 @@ test('place-texts.js for the map: biblical place index -> finds, e.g. Lachish le
  const c={window:{}};vm.createContext(c);for(const f of ['map/places.js','place-texts.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
  const B=c.window.BMAP.places,P=c.window.PLACE_TEXTS;
  for(const i of Object.keys(P))assert.ok(B[+i],i);
- const li=B.findIndex(p=>p[0]==='Lachish');assert.ok(P[li]&&P[li][0].includes('3.42A'),'Lachish');
+ const li=B.findIndex(p=>p[0]==='Lachish');assert.ok(P[li]&&P[li][0].includes('3.42A'),'Lachish');assert.ok(P[li][1].includes('T0212'),'TUAT-Text mit dem Fundort seiner COS-Entsprechung');
 });
 test('place-mentions.js: up to date, every register keyword assigned, never repeats a find',()=>{
  const M=require('../tools/entities/build_mentions.cjs'),r=M.build();assert.deepEqual(r.fehlt,[]);
  assert.equal(fs.readFileSync(path.join(root,'place-mentions.js'),'utf8'),M.text(r.data),'node tools/entities/build_mentions.cjs');
- const at=n=>r.data[r.places.findIndex(p=>p[0]===n)]||[];
- assert.deepEqual(at('Shechem'),['3.92B','3.92F','3.92G']);assert.ok(at('Ashkelon').includes('1.32')&&at('Jerusalem').includes('1.32')&&!at('Lachish').includes('3.42C'));
+ const at=n=>r.data[r.places.findIndex(p=>p[0]===n)]||[[],[]];
+ assert.deepEqual(at('Shechem'),[['3.92B','3.92F','3.92G'],['T0190','T1537','T1538','T1539','T1540','T1542']]);assert.ok(at('Ashkelon')[0].includes('1.32')&&at('Jerusalem')[0].includes('1.32')&&!at('Lachish')[0].includes('3.42C'));
  assert.equal(Object.entries(r.data).filter(([i])=>r.places[i][0]==='Aphek').length,1);
 });

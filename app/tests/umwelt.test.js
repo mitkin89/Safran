@@ -49,3 +49,12 @@ test('Kommentare: ein nicht geschlossenes <i> bleibt in seinem Abschnitt', () =>
   const w = {}; new Function('window', fs.readFileSync(path.join(root, 'library-commentary.js'), 'utf8'))(w); const c = w.LibraryCommentary.closeTags;
   assert.equal(c('<i>a <b>b</b><br>c'), '<i>a <b>b</b><br>c</i>'); assert.equal(c('a</i> b'), 'a b'); assert.equal(c('<b>a<i>b</b>c</i>'), '<b>a<i>b</b>c</i>'); assert.equal(c('<img src="x"><small class="g">x</small>'), '<img src="x"><small class="g">x</small>');
 });
+test('Hell/Dunkel: die Wahl überlebt einen vollen oder geleerten Speicher (Cookie)', () => {
+  const src = fs.readFileSync(path.join(root, 'theme.js'), 'utf8');
+  const open = (store, jar, full) => { const w = { addEventListener() {} }, d = { documentElement: { dataset: {} }, get cookie() { return jar.c || ''; }, set cookie(v) { jar.c = v.split(';')[0]; } };
+    new Function('window', 'document', 'localStorage', src)(w, d, { getItem: k => store[k] ?? null, setItem(k, v) { if (full) throw Error('voll'); store[k] = v; }, removeItem(k) { delete store[k]; } }); return [w.Theme, d.documentElement.dataset]; };
+  const store = {}, jar = {}; let [T, ds] = open(store, jar); assert.equal(T.get(), 'auto'); assert.equal(ds.theme, undefined); assert.equal(jar.c, undefined);
+  T.set('dark'); assert.equal(store.theme, 'dark'); [T, ds] = open({}, jar); assert.equal(ds.theme, 'dark'); // Speicher geleert
+  const old = { theme: 'dark' }; [T] = open(old, jar, true); T.set('light'); assert.equal(T.get(), 'light'); [T, ds] = open(old, jar, true); assert.equal(ds.theme, 'light'); // Speicher voll
+  T.set('auto'); [T, ds] = open({}, jar); assert.equal(ds.theme, undefined);
+});

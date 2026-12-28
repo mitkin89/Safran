@@ -72,6 +72,11 @@ if __name__ == '__main__':
     P = build()
     (HERE / 'places.json').write_text(json.dumps({'note': 'Erzeugt von tools/entities/build_places.py; biblische Orte nur bei gleichem Namen und passender Lage, Fundorte untereinander unter 1,5 km.', 'places': P}, ensure_ascii=False, separators=(',', ':')) + '\n')
     # Für die Karte: biblischer Ort (Index in map/places.js) -> hier gefundene Texte (COS, TUAT, Inschriften)
+    # TUAT-Texte ohne eigenen Fundort haben den ihrer COS-Entsprechung (wie library-anet.js, textSites); Zwischenüberschriften nicht
+    tt = js_obj('tuat-data.js', 'window.TUAT_DATA')['t']; ts = js_obj('tuat-sites.js', 'window.TUAT_SITES')
+    for v in P.values():
+        cs = set(v.get('cos', []))
+        if 'bmap' in v and cs: v['tuat'] = v.get('tuat', []) + [k for k, t in tt.items() if not t[5] and not ts.get(k) and cs & set(t[7])]
     pt = {str(v['bmap']): [v.get('cos', []), v.get('tuat', []), v.get('inscr', [])] for v in P.values() if 'bmap' in v and (v.get('cos') or v.get('tuat') or v.get('inscr'))}
     (ROOT / 'place-texts.js').write_text('// Erzeugt von tools/entities/build_places.py: biblischer Ort (Index in map/places.js) -> [COS, TUAT, Inschriften], die dort gefunden wurden.\n// Zuordnung nur bei gleichem Ortsnamen und passender Lage.\nwindow.PLACE_TEXTS=' + json.dumps(pt, ensure_ascii=False, separators=(',', ':')) + ';\n')
     shared = [k for k, v in P.items() if sum(1 for f in ('bible', 'cos', 'tuat', 'inscr') if v.get(f)) >= 2]

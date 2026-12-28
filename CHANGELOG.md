@@ -6,10 +6,13 @@
 - **Word cards, “How is the word translated?” for the Talmud:** for the whole Bavli after Goldschmidt and for Seder Zeraim of the Yerushalmi after Guggenheimer, from the word-by-word alignment.
 - **Word cards, order:** “Explained in Tummim” now stands directly above the dictionaries, “Word field” directly above Qumran.
 - **Encyclopaedia Judaica and Jüdisches Lexikon** show the emblem from their covers.
+- **Light or dark:** in the browser the choice is now also kept in a cookie, so it survives when the page’s storage is full or has been cleared.
+- **Toolbar:** the button “In book” is gone, because the reference field already offers the search in the open book.
+- **Map:** “Mentioned here” now stands at the very bottom, below the verses.
 - **The field in a new tab** offers the same as the one in the reading view: word card, people, places, subjects and searches; Enter searches the Tanakh when the text is not a passage.
 - **The book title looks like the input field it is:** frame, magnifier and, where there is room, the hint “passage, word, name …”.
 - **Comments:** an unclosed italic in one commentary no longer turns the following ones italic; in “Urim” this had hidden the subject tags, map buttons and pictures in places (e.g. Genesis 12).
-- **Map: “Mentioned here”:** besides the texts found at a place, the map now lists ancient Near Eastern texts (COS) that name it but were found elsewhere, e.g. the letters of Labʾayu for Shechem; for 86 places so far.
+- **Map: “Mentioned here”:** besides the texts found at a place, the map now lists ancient Near Eastern texts (COS and TUAT) that name it but were found elsewhere, e.g. the Amarna letters about Labʾayu for Shechem. “Found here” now also shows the TUAT translations of COS texts found there.
 - **“Urim” on Genesis 12 and 33:** the mention of Shechem now names the right group of Egyptian Execration Texts (Brussels, E6; ANET p. 329) and no longer links to COS 1.32. In the ANET/COS/TUAT search, a number such as “1.32” no longer finds “11.32”.
 - **Copying from the comments on the phone:** only the text is selected, no longer the bars and buttons around it, and Safran’s own menu stays out of the way.
 - **After a restart** the comments open at the verse they were left at, not at the first one.
