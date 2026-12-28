@@ -117,6 +117,8 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 .handy #cmtHead { flex-wrap: wrap; overflow: visible; } .handy #cmtHead > .bar { display: contents; } .handy #cmtHead #cmtSum { order: -2; flex: 1 1 150px; max-width: none; min-height: 42px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 15px; font-weight: 600; text-align: start; } .handy #cmtHead > .lhead { order: -1; } .handy #cmtHead > .bar > :not(#cmtSum) { flex: none; }
 /* Blatt ganz nach oben gezogen: füllt den Schirm bis über die obere Leiste */
 .handy.hVoll:not(.quer) body #hGriff { border-radius: 0 !important; box-shadow: none; }
+/* Beim Markieren bleiben Leisten, Knöpfe und Schlagworte außen vor */
+.handy :is(#hTop, #hTabs, #hNav, #hGriff, #dockTabs, #tabbar, #cmtHead, #cmtChips, #hMeldung, header), .handy aside.docked :is(button, select, .lhead, .vfTag, .vfCmtBar), .handy.hWahl body main { -webkit-user-select: none; user-select: none; }
 /* Kopf beim Lesen verborgen (handy.js): er rutscht nach oben aus dem Blatt, der Name des Kommentators rückt nach */
 .handy #cmtHead, .handy #cmtPanel .cmt h4 { transition: top .2s; } .handy #cmtPanel.hKopfWeg #cmtHead { top: calc(-4px - var(--cmt-head-h, 120px)); } .handy #cmtPanel.hKopfWeg .cmt h4 { top: 0; }
 @media (prefers-reduced-motion: reduce) { .handy #cmtHead, .handy #cmtPanel .cmt h4 { transition: none; } }

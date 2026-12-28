@@ -2,6 +2,9 @@
 
 ### Unreleased
 
+- **Copying from the comments on the phone:** only the text is selected, no longer the bars and buttons around it, and Safran’s own menu stays out of the way.
+- **After a restart** the comments open at the verse they were left at, not at the first one.
+- **On the phone, each reading tab keeps its sheet:** switch to another tab and back, and the comments (or overview, outline …) are open again at the same verse, height and place.
 - **On the phone, the sheet goes all the way up:** pull the handle to the top and comments, overview and the other panels fill the screen, covering the top bar; pull down to go back.
 - **New README and website:** the way to the browser version stands first, Urim, Tummim and the two encyclopaedias are shown, the English page is as complete as the German one, pictures can be enlarged, and phones are no longer offered an installer. New screenshots in German and English (`screenshots/2.11/`).
 

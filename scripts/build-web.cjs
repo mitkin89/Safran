@@ -17,7 +17,7 @@ if (process.env.WORKERS_CI) {
   // Wer die Tora-Fassung schon geöffnet hatte: ihr Zwischenspeicher räumt sich weg und die Seite wechselt zu Safran
   fs.writeFileSync(path.join(L, 'sw.js'), "self.addEventListener('install', () => self.skipWaiting());\nself.addEventListener('activate', e => e.waitUntil((async () => { for (const k of ['safran-seite', 'safran-daten']) await caches.delete(k); await self.registration.unregister(); for (const c of await self.clients.matchAll({ type: 'window' })) if (new URL(c.url).pathname.startsWith('/lesen')) c.navigate('/safran/'); })()));\n");
   // Die Startadresse öffnet gleich Safran; die Vorstellungsseite liegt dort unter /ueber/ und /ueber/en/ (Bilder und Stile bleiben, wo sie sind)
-  const up = (s, n) => s.replace(/(href|src|content)="((?:\.\.\/)?(?:img\/|style\.css|download\.js)[^"]*)"/g, (m, a, f) => `${a}="${'../'.repeat(n)}${f}"`);
+  const up = (s, n) => s.replace(/(href|src|content)="((?:\.\.\/)?(?:img\/|style\.css|download\.js|zoom\.js)[^"]*)"/g, (m, a, f) => `${a}="${'../'.repeat(n)}${f}"`);
   fs.mkdirSync(path.join(SITE, 'ueber', 'en'), { recursive: true }); for (const d of ['', 'en/']) fs.writeFileSync(path.join(SITE, 'ueber', d, 'index.html'), up(fs.readFileSync(path.join(SITE, d, 'index.html'), 'utf8'), 1));
   fs.writeFileSync(path.join(SITE, '_redirects'), ['/', '/index.html', '/lesen', '/lesen/', '/lesen/index.html'].map(a => `${a} /safran/ 302\n`).join('') + '/en /ueber/en/ 302\n/en/ /ueber/en/ 302\n');
   require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-web-safran.cjs')], { stdio: 'inherit' }); process.exit(0);

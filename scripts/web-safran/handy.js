@@ -148,10 +148,32 @@ function preview(a) {
 }
 addEventListener('click', e => { if (!on() || through) return; const a = e.target.closest?.(PV); if (!a || a.parentElement.classList.contains('off')) return; e.preventDefault(); e.stopImmediatePropagation(); preview(a); }, true);
 
+// ---------- Text markieren und kopieren: das Menü des Handys genügt; Safrans eigenes legte sich über die Griffe ----------
+addEventListener('contextmenu', e => { if (on() && e.target.closest?.('aside.docked, #tab-dict, #hBlatt') && !e.target.closest('h4[data-ref], a[data-ref]') && !getSelection().isCollapsed) e.stopImmediatePropagation(); }, true);
+document.addEventListener('selectionchange', () => { if (!on()) return; const s = getSelection(), a = s.isCollapsed ? null : s.anchorNode?.parentElement?.closest('aside.docked');
+  root.classList.toggle('hWahl', !!a); // im Blatt begonnen: der Text dahinter wird nicht mitmarkiert
+  if (a) try { CSS.highlights.delete('dictsrc'); } catch { /* ältere Engine */ } // Rest einer früheren Suche im Wörterbuch
+  const c = $('#ctxMenu'); if (c?.hidden) delete c.dataset.wahl; else if (c && c.dataset.wahl !== String(s)) { if (c.dataset.wahl != null) { c.hidden = true; delete c.dataset.wahl; } else c.dataset.wahl = String(s); } }); // wer im Text weiter markiert, braucht das Menü nicht mehr
+
 // ---------- Tabs: Leiste unter der Stelle, sobald zwei Texte offen sind; Wischen im Text wechselt zwischen ihnen ----------
 const tabEls = () => [...document.querySelectorAll('#tabbar .tab')], tabName = x => { const [b, ...r] = (x.querySelector('span')?.textContent || '…').split(' · '), d = lang() === 'de' && window.Refs?.deNames && String(window.Refs.deNames(b) || '').split(' / ')[0]; return [d || b, r.join(' · ').replace(/^(Kapitel|Chapter|פרק)\s+/, '')].filter(Boolean).join(' '); };
-function addTab() { from = null; toRead(); closeDock(); click('#tabNew'); scrollTo(0, 0); }
-function goTab(i) { const l = tabEls(); if (!l[i]) return; from = null; closeDock(); l[i].click(); later(); }
+// Jeder Lese-Tab behält sein Blatt: Werkzeug, Vers, Höhe und Leseposition; beim Zurückkommen geht es dort wieder auf
+const merk = new WeakMap(); let holNr = 0;
+function merke() { const v = window.__sicht?.(), d = dock(), k = $('#dockTabs [aria-selected=true]')?.dataset.panel; holNr++; if (!v) return; if (d && k) { follow(); merk.set(v, { k, id: d.id, vers, h: height, y: d.scrollTop }); } else merk.delete(v); for (const r of document.querySelectorAll('#rOut .row')) r.dataset.alt = ''; }
+async function hole() { // nach dem Wechsel: warten, bis der Text des neuen Tabs steht, dann das Blatt öffnen
+  const nr = ++holNr, bis = async (f, ms) => { for (const t0 = Date.now(); Date.now() - t0 < ms;) { if (nr !== holNr || !on()) return false; if (f()) return true; await new Promise(r => setTimeout(r, 60)); } return false; };
+  await new Promise(r => setTimeout(r, 0)); const v = window.__sicht?.(), m = v && merk.get(v); if (!m) return;
+  if (!await bis(() => window.__sicht() === v && $('#rOut .row[data-l]') && !$('#rOut .row[data-alt]'), 15000) || dock()) return;
+  const r = m.vers && $(`#rOut .row[data-l="${CSS.escape(m.vers)}"] .lab`); if (r) r.click(); else click('#cmtBtn');
+  if (!await bis(dock, 3000)) return; if (dock().id !== m.id) { $(`#dockTabs [data-panel="${m.k}"]`)?.click(); await bis(() => dock()?.id === m.id, 3000); }
+  if (nr !== holNr) return; sync(); setH(m.h); const d = dock(); if (!d || d.id !== m.id || !m.y) return;
+  let halt = false; const stop = () => { halt = true; }; d.addEventListener('touchstart', stop, { once: true, passive: true }); d.addEventListener('pointerdown', stop, { once: true });
+  const da = () => halt || (d.scrollHeight - d.clientHeight >= m.y && (m.id !== 'cmtPanel' || (!!$('#cmtBody .cmt') && (!m.vers || $('#cmtTitle').textContent.endsWith(':' + m.vers) || !/:\d+$/.test($('#cmtTitle').textContent)))));
+  if (await bis(da, 6000) && !halt) { d.scrollTop = m.y; await new Promise(r => setTimeout(r, 500)); if (!halt && nr === holNr && dock() === d) d.scrollTop = m.y; }
+  d.removeEventListener('touchstart', stop); d.removeEventListener('pointerdown', stop);
+}
+function addTab() { from = null; toRead(); merke(); closeDock(); click('#tabNew'); scrollTo(0, 0); }
+function goTab(i) { const l = tabEls(); if (!l[i]) return; from = null; if (l[i].classList.contains('active')) { l[i].click(); return later(); } merke(); closeDock(); l[i].click(); later(); hole(); }
 let stripKey = ''; function tabs() {
   const l = tabEls(), k = lang() + l.map(x => tabName(x) + (x.classList.contains('active') ? '*' : '')).join('|'); root.classList.toggle('hMehrTabs', l.length > 1); if (k === stripKey) return; stripKey = k; strip.zeigen(); setTimeout(strip.zeigen, 700);
   strip.innerHTML = l.map((x, i) => `<div class="hT" data-i="${i}" aria-current="${x.classList.contains('active')}"><button type="button">${esc(tabName(x))}</button><button type="button" data-x aria-label="${t('closeTab')}">✕</button></div>`).join('') + `<button type="button" data-neu aria-label="${t('addTab')}">＋</button>`;
@@ -163,7 +185,7 @@ let stripKey = ''; function tabs() {
 { const P = $('#cmtPanel'), H = $('#cmtHead'); let y = 0, sum = 0, halt = 0; const show = v => { if (v) sum = 0; P.classList.toggle('hKopfWeg', !v); };
   H.addEventListener('pointerdown', () => { halt = Date.now() + 1500; }); H.addEventListener('focusin', () => show(true)); // wer oben tippt (z. B. ▼ mehrmals), behält den Kopf
   P.addEventListener('scroll', () => { const n = Math.max(0, P.scrollTop), d = n - y; y = n; if (!on() || n < 40) return show(true); if (Date.now() < halt || n + P.clientHeight > P.scrollHeight - 4) { sum = 0; return; } sum = Math.sign(d) === Math.sign(sum) ? sum + d : d; if (sum > 24) show(false); else if (sum < -24) show(true); }, { passive: true }); }
-strip.addEventListener('click', e => { if (e.target.closest('[data-neu]')) return addTab(); const d = e.target.closest('.hT'); if (!d) return; if (e.target.closest('[data-x]')) { const x = tabEls()[+d.dataset.i]; if (d.getAttribute('aria-current') === 'true') closeDock(); x?.querySelector('[data-x]')?.click(); later(); } else goTab(+d.dataset.i); });
+strip.addEventListener('click', e => { if (e.target.closest('[data-neu]')) return addTab(); const d = e.target.closest('.hT'); if (!d) return; if (e.target.closest('[data-x]')) { const x = tabEls()[+d.dataset.i]; const war = d.getAttribute('aria-current') === 'true'; if (war) { merke(); closeDock(); } x?.querySelector('[data-x]')?.click(); later(); if (war) hole(); } else goTab(+d.dataset.i); });
 { let p = null; const wide = e => { for (let x = e; x && x !== document.body; x = x.parentElement) if (x.scrollWidth > x.clientWidth + 4 && /auto|scroll/.test(getComputedStyle(x).overflowX)) return true; return false; };
   document.addEventListener('touchstart', e => { const c = e.touches[0]; p = on() && e.touches.length === 1 && tab() === 'read' && !listOpen() && tabEls().length > 1 && e.target.closest?.('#reader') && !e.target.closest('input, select, aside, dialog') && c.clientX > 24 && c.clientX < innerWidth - 24 && !wide(e.target) ? { x: c.clientX, y: c.clientY, t: e.timeStamp } : null; }, { passive: true });
   document.addEventListener('touchcancel', () => { p = null; }, { passive: true });
