@@ -4,7 +4,7 @@
 // Formen stehen in den Grundform-Stücken. ((Segment · 4096 + Wort) · 4 + Stufe), je Liste aufsteigend, als Abstände in Basis 36.
 // Ein Code kann „~1cs“ tragen: Subjektklitikon des Bavli (Person, Genus, Numerus des Subjekts).
 // Stufe: 0 Grundform von Maʾagarim an derselben Stelle bestätigt · 1 KI im Satz · 2 maschinell übertragen · 3 unsicher.
-// Aufruf: node tools/talmud-index/build.cjs
+// Aufruf: node tools/talmud-index/build.cjs, danach node tools/talmud-index/wiedergaben.cjs (Wiedergaben je Stelle)
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '../..'), OUT = path.join(ROOT, 'talmud-index');

@@ -3,6 +3,9 @@
 ### Unreleased
 
 - **Appearance (automatic, light, dark)** has moved from the ⋯ menu to “Display”. When another tab switches between light and dark, the selection follows too; it could say “Dark” on a light page.
+- **Word cards, “How is the word translated?” for the Talmud:** for the whole Bavli after Goldschmidt and for Seder Zeraim of the Yerushalmi after Guggenheimer, from the word-by-word alignment.
+- **Word cards, order:** “Explained in Tummim” now stands directly above the dictionaries, “Word field” directly above Qumran.
+- **Encyclopaedia Judaica and Jüdisches Lexikon** show the emblem from their covers.
 - **The field in a new tab** offers the same as the one in the reading view: word card, people, places, subjects and searches; Enter searches the Tanakh when the text is not a passage.
 - **The book title looks like the input field it is:** frame, magnifier and, where there is room, the hint “passage, word, name …”.
 - **Comments:** an unclosed italic in one commentary no longer turns the following ones italic; in “Urim” this had hidden the subject tags, map buttons and pictures in places (e.g. Genesis 12).

@@ -53,7 +53,7 @@ window.MishnahWordCard = (() => {
    ${result.groups.length>state.reverseLimit?`<button type="button" data-m-reverse-more>${esc(t('Weitere Grundformen'))}</button>`:''}</section>`;
  }
  function translationGrammar(state,rows,esc,t){
-  const filters=state.translationFilters||{},facets=state.api.facets(rows,'Mishnah',filters);
+  const filters=state.translationFilters||{},facets=state.api.facets(rows,state.scope,filters);
   const primary=facets.stem||facets.tense?['stem','tense']:['pos','number'];
   const keys=Object.keys(facets).filter(k=>k!=='lemma');
   const more=keys.some(k=>!primary.includes(k));
@@ -91,6 +91,30 @@ window.MishnahWordCard = (() => {
    <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}" title="${esc(t('Formen eines deutschen Worts zusammenfassen (heiratet, geheiratet hat, darf … heiraten → heiraten); ausgeschaltet zählt jeder Wortlaut einzeln'))}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
    ${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}${reversePanel(state,esc,t)}</section>`;
  }
+ // Talmud: Goldschmidt (Bavli) und Guggenheimer (Jeruschalmi, Seder Seraim), nach der Wort-für-Wort-Zuordnung (talmud-wiedergaben/)
+ function talmudTranslations(state,esc,t){
+  const bavli=state.scope==='bavli',edition=bavli?'Goldschmidt':'Guggenheimer',title=t('Wie wird das Wort übersetzt?'),head=`<h4>${esc(title)} <small>${esc(edition)}</small></h4>`;
+  const wrap=html=>`<section class="wcSec mhCardTranslations">${head}${html}</section>`;
+  if(state.wording!=='da')return wrap(`<p class="muted">${esc(t(state.wording==='fehler'?'Die Wiedergaben konnten nicht geladen werden.':'Lädt …'))}</p>`);
+  const reviewed=state.selected.map(row=>({...row,hits:row.hits.filter(h=>h.tr)})).filter(row=>row.hits.length),known=state.hits.filter(h=>h.tr).length;
+  const seraim=bavli?'':' '+t('Guggenheimers Übersetzung ist bisher für den Seder Seraim zugeordnet.');
+  if(!known)return state.hits.length?wrap(`<p class="muted">${esc(t('Für diese Belege gibt es keine Einzelzuordnung.')+seraim)}</p>`):'';
+  const selected=new Set(state.api.unique(state.api.filter(reviewed,state.scope,state.translationFilters||{})).map(h=>h.id)),bundle=state.bundleRenderings!==false;
+  const groups=state.api.mishnahRenderings(state.hits.filter(h=>selected.has(h.id)),bavli?1:0,bundle,{text:h=>h.tr,english:!bavli,join:true}),total=selected.size,percent=n=>num(100*n/total)+' %';
+  const slices=groups.slice(0,7).map(([text,hits],i)=>({k:String(i),t:text,n:hits.length,c:i+1})),rest=total-slices.reduce((sum,g)=>sum+g.n,0);
+  if(rest)slices.push({k:'rest',t:t('Andere'),n:rest,c:0});
+  const lang=bavli?'de':'en';
+  const rows=(state.allRenderings?groups:groups.slice(0,10)).map(([text,hits,variants],i)=>{
+   const open=state.rendering===text,n=hits.length;
+   const more=variants.length>12?' · …':'';
+   const detail=open?`<div class="wcTrX">${variants.length>1||variants[0]?.[0]!==text?`<p class="muted mhVariants">${esc(t('Genauer Wortlaut'))}: ${variants.slice(0,12).map(([v,c])=>`<bdi lang="${lang}">${esc(v)}</bdi> ${num(c)}`).join(' · ')}${more}</p>`:''}${state.refs(hits)}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`:'';
+   return `<div class="wcTrR can c${i<7?i+1:0}${open?' open':''}"><button type="button" class="mhChevron" data-m-rendering="${esc(text)}" aria-label="${esc(t('Belege')+' · '+text)}" aria-expanded="${open}">${open?'▾':'›'}</button><i class="sw"></i><span class="f" lang="${lang}">${esc(text)}</span><span class="b"><i style="width:${100*n/groups[0][1].length}%"></i></span><small class="n">${num(n)}</small><small class="p">${percent(n)}</small></div>${detail}`;
+  }).join('');
+  const all=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
+  return wrap(`<p class="muted">${esc(I18N.t('{} von {} Belegen mit eindeutiger Einzelzuordnung.',num(known),num(state.hits.length))+seraim)}</p>
+   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
+   ${total?`<div class="wcTrBody"><div class="wcTrRingW">${window.WordCardChart.ring(slices,total,state.root||state.ctx.head,title,esc,num,percent)}</div><div class="wcTrL">${rows}${all}</div></div>`:''}`);
+ }
  // Hinweis im Mischna-Überblick: dasselbe Wort in der Tosefta, mit Sprung zum Vergleich
  function tosHint(state,esc,t){
   const rows=state.api.filter(state.rows||[],'Tosefta',{}),hs=state.api.unique(rows);if(!hs.length)return '';
@@ -113,7 +137,7 @@ window.MishnahWordCard = (() => {
    ${academy||tos?'':tosHint(state,esc,t)}<section class="wcSec"><h4>${esc(academy?t('Verteilung')+' · '+academy.name:t(tos?'Verteilung in der Tosefta':'Verteilung in der Mischna'))} <small>${esc(I18N.t(academy?'{} Belege in {} von {} Werken':'{} Belege in {} von {} Traktaten',num(hits.length),num(counts.size),num(books.length)))}</small><button type="button" class="wcLink" data-m-density aria-pressed="${!!state.density}">${esc(t(state.density?'Absolute Häufigkeit':'je 1000 Wörter'))}</button></h4>${chart}
    ${book?`<div class="wcRefBox"><strong>${esc(book.label)}</strong>${refs(hits.filter(h=>state.scope+'|'+h.title===book.key))}</div>`:''}</section>
    <section class="wcSec"><h4>${esc(t('Häufigste Formen'))} <button type="button" class="wcLink" data-m-tab="forms">${esc(I18N.t('alle {} Formen',num(formsList.length))+' →')}</button></h4>
-   <div class="wcFiltForms">${forms}</div><div class="wcRefBox" data-filt-refs></div></section>${academy||tos?'':translations(state,esc,t)}`;
+   <div class="wcFiltForms">${forms}</div><div class="wcRefBox" data-filt-refs></div></section>${academy?(state.wording?talmudTranslations(state,esc,t):''):tos?'':translations(state,esc,t)}`;
  }
  // Mischna und Tosefta nebeneinander: je Traktat ein Balken für die Mischna und dahinter einer für die Tosefta
  function compare(state,esc,t){
