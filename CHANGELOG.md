@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Appearance:** when another tab switches between light and dark, the selection in the menu follows too; it could say “Dark” on a light page.
 - **The field in a new tab** offers the same as the one in the reading view: word card, people, places, subjects and searches; Enter searches the Tanakh when the text is not a passage.
 - **The book title looks like the input field it is:** frame, magnifier and, where there is room, the hint “passage, word, name …”.
 - **Comments:** an unclosed italic in one commentary no longer turns the following ones italic; in “Urim” this had hidden the subject tags, map buttons and pictures in places (e.g. Genesis 12).
