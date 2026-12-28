@@ -2263,6 +2263,13 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 #cmtLang { width: auto; max-width: 125px; }
 #cmtHead #cmtSum { padding: 3px 4px; border: 0; background: none; font-size: 12px; flex: 0 1 auto; min-width: 3.5em; overflow: hidden; text-overflow: ellipsis; }
 #cmtSum:empty { display: none; }
+:root:not(.handy) body #cmtHead.oneline { display: flex; align-items: center; gap: 6px; }
+:root:not(.handy) body #cmtHead.oneline .lhead { display: contents; }
+:root:not(.handy) body #cmtHead.oneline #cmtTitle { flex: none; margin-inline-end: 6px; white-space: nowrap; }
+:root:not(.handy) body #cmtHead.oneline .bar { flex: none; flex-wrap: nowrap; padding: 0; margin: 0 auto 0 0; }
+:root:not(.handy) body #cmtHead.oneline #cmtSum { flex: none; }
+:root:not(.handy) body #cmtHead.oneline.tight .cl { display: none; }
+:root:not(.handy) body #cmtHead.oneline .lhead > button { order: 2; flex: none; margin: 0; white-space: nowrap; }
 #cmtChips:not([hidden]):not(:empty) { padding: 8px 0; border-bottom: 1px solid var(--line); }
 
 /* Apparatus rows: MT lemma at left, all witness readings at right. */

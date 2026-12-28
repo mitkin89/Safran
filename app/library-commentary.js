@@ -10,7 +10,10 @@ window.LibraryCommentary = (() => {
     const cmtClosed = new Set();
     let cmtToken = 0;
     // Höhe des festen Kopfes merken, damit die Kommentatornamen darunter hängen bleiben
-    try { let frame=0;new ResizeObserver(()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;$('#cmtPanel').style.setProperty('--cmt-head-h',$('#cmtHead').offsetHeight+'px');});}).observe($('#cmtHead')); } catch { /* egal */ }
+    // Kopf in einer Zeile (Vers, Leiste, Ganzes Kapitel, Schließen), sobald die Breite reicht; sonst zwei Zeilen
+    const oneLine = () => { const h = $('#cmtHead'); if (!h.clientWidth) return; const over = () => h.scrollWidth > h.clientWidth; h.classList.remove('tight'); h.classList.add('oneline'); if (over()) h.classList.add('tight'); if (over()) h.classList.remove('oneline', 'tight'); }; // tight: „Folgen“ nur als Zeichen
+    { const mo = new MutationObserver(oneLine); for (const id of ['#cmtTitle', '#cmtSum', '#cmtWhole']) mo.observe($(id), { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }); }
+    try { let frame=0;new ResizeObserver(()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;oneLine();$('#cmtPanel').style.setProperty('--cmt-head-h',$('#cmtHead').offsetHeight+'px');});}).observe($('#cmtHead')); } catch { /* egal */ }
     // Rechtsklick auf einen Kommentatornamen: im Tab, neuen Tab oder zweiten Fenster öffnen
     $('#cmtBody').addEventListener('contextmenu', e => {
       const h = e.target.closest('h4[data-ref]');

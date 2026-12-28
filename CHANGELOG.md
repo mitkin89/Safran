@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **More room for the comments:** when the panel is wide enough, the verse, the toolbar and “Whole chapter” share one line.
 - **Pictures for “Urim”:** 87 for Isaiah and 33 for chapters from Genesis to Kings that had none, all public domain or freely licensed.
 - **“Urim” and the map (Genesis to Kings and Isaiah, without Leviticus):** a 🗺 on about 1,680 paragraphs opens the map with exactly the places the paragraph is about, labelled as in the text; uncertain locations are marked.
 - **Jumping to a verse with interlinear on:** a tiny trackpad movement after the click no longer leaves the view above the verse (e.g. from the outline).
