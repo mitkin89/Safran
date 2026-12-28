@@ -1,6 +1,6 @@
 # Jeschajahu 44 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Berges; R. Alter; Blenkinsopp; Olam ha-Tanach; B. Lau und Y. Bin-Nun; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Berges; R. Alter; Blenkinsopp; J. N. Oswalt; Olam ha-Tanach; B. Lau und Y. Bin-Nun; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott gießt seinen Geist auf Jaakows Kinder wie Wasser auf trockenes Land (V. 1–5). Er ist der Erste und der Letzte, und Israel ist sein Zeuge (V. 6–8). Darauf folgt eine der schärfsten Satiren der Bibel: Ein Mann heizt mit der einen Hälfte seines Holzes den Ofen und betet zur anderen (V. 9–20). Israel dagegen wird nicht vergessen, und Himmel, Berge und Bäume jubeln (V. 21–23). Zuletzt fällt ein Name, mit dem niemand gerechnet hat: Koresch, der König von Persien (V. 24–28).
 
@@ -270,6 +270,7 @@ Gott gießt seinen Geist auf Jaakows Kinder wie Wasser auf trockenes Land (V. 1�
 - *Ein Name!* *Koresch* (כּוֹרֶשׁ, hier *le-Choresch*, לְכוֹרֶשׁ). Bisher war nur von einem Ungenannten „aus dem Osten“ die Rede (41,2.25). Jetzt fällt der Name, als wüsste jeder, wer das ist (Daʿat Mikra). Gemeint ist der persische König, der 539 v. Babel einnahm. In den Prophetenbüchern wird er nur hier und im nächsten Vers genannt (Daʿat Mikra). Mehr über ihn zu Kapitel 45.
 - *Wie kann Jeschajahu ihn kennen?* Er lebte rund hundertfünfzig Jahre früher. Das ist eine der schwierigsten Stellen des Buches.
   - Eine Vorhersage: So die alte Sicht, auch Bin-Nun. Er bemerkt, dass der wirkliche Koresch dem Bild nur zum Teil entsprach. Die Propheten zur Zeit Koreschs und seiner Nachfolger haben Persiens Könige auch nicht so gerühmt.
+  - Eine Vorhersage, und darauf kommt alles an: So John N. Oswalt. Fast überall, wo das Buch von Koresch spricht, geht es zugleich um den Streit mit den Götzen, die nichts vorhersagen können (41,25–26; 44,25–28; 46,10–11). Der Name ist der Beweis in diesem Streit. Wer ihn für nachträglich hält, nimmt nach Oswalt dem Kapitel sein stärkstes Argument.
   - Eine Vorhersage, die im Stillen blieb: So Daʿat Mikra. Jeschajahu vertraute sie seinen Schülern an (vgl. 8,16; 30,8), und die machten sie bekannt, als Koresch durch die Welt zog. Auch König Joschijahu wurde lange vor seiner Geburt mit Namen angekündigt (1 Kön 13,2).
   - Worte aus Koreschs Zeit: So Helfgot, Alter, Blenkinsopp und Berges.
   - Was bleibt schwierig? Der Vers setzt voraus, dass Jerusalem und der Tempel in Trümmern liegen. Zu Jeschajahus Zeit und unter Menasche stand der Tempel. Wer an eine Vorhersage glaubt, muss annehmen, dass der Prophet schon über die Zerstörung hinweg auf den Wiederaufbau blickt (so Raschi zu V. 7). Mehr dazu in der Einleitung zu Kapitel 40.

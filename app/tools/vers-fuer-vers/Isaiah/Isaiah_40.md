@@ -1,6 +1,6 @@
 # Jeschajahu 40 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Berges; B. Lau und Y. Bin-Nun; R. Alter; Olam ha-Tanach; Blenkinsopp; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak; Malbim. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Berges; B. Lau und Y. Bin-Nun; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak; Malbim. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mit diesem Kapitel ändert sich der Ton des Buches. Bisher überwogen Warnung und Gericht, jetzt beginnt der Trost. Darum steht hier zuerst eine Einleitung zu den Kapiteln 40–66. Sie fragt auch, von wem diese Kapitel stammen. Danach folgt die Einleitung zum Kapitel selbst.
 
@@ -46,6 +46,13 @@ Mit diesem Kapitel ändert sich der Ton des Buches. Bisher überwogen Warnung un
   - Warum gerade Sänger? Vieles klingt nach den Psalmen, besonders nach Ps 96 und 98. Schon der erste Satz antwortet auf die Klagelieder. In 52,11 sind Menschen angeredet, die Gottes Geräte tragen. Und vom Musizieren der Levitenfamilien Asaf, Heman und Jedutun sagt die Chronik, dass sie dabei „prophezeien“ (1 Chr 25,1).
   - Und Jeschajahu? Mit der Zeit verstanden sich die Sänger als seine Schüler (vgl. 8,16). Wer die ganze Rolle liest, soll nach Berges von Anfang bis Ende *seine* Stimme hören.
   - Wie nahe ist das an Bin-Nun? Beide denken an eine Gruppe, die Jeschajahus Wort weiterträgt. Bin-Nun sucht sie vor der Zerstörung des Tempels, Berges in den Jahren Koreschs und der Heimkehr.
+- *Oswalt: ein einziger Prophet, der weit vorausblickt.* Der christliche Ausleger John N. Oswalt verteidigt die alte Sicht. Er hält das Buch für eine Sammlung von Jeschajahus eigenen Reden, die der Prophet selbst ordnete. Kurze Zusätze von Helfern schließt er nicht aus.
+  - Ohne Vorhersage kein Beweis: Gott fordert die Götzen heraus: Wer hat es vorher gesagt? (41,22–26; 44,7–8) Wäre alles erst hinterher geschrieben, dann hätte Gott genau das nicht getan, was er hier als Beweis anführt. Oswalt sagt: Man kann nicht den Glauben dieser Kapitel bewundern und zugleich ihren Beweis für falsch halten.
+  - Kein Bild von Babel: Der Prophet redet lange zu den Verbannten und erzählt doch fast nichts Genaues von ihrem Leben. Ein Augenzeuge hätte das getan, meint Oswalt.
+  - Der zweite Teil gibt die Antwort auf den ersten: Bis Kapitel 39 heißt es: Verlasst euch auf Gott und nicht auf die Weltreiche. Dann wird die Verbannung nach Babel angekündigt (39,6–7). Hat Gott also doch verloren? Darauf musste schon Jeschajahu etwas sagen.
+  - Der andere Stil: Ein neues Thema und ein höheres Alter verändern auch die Sprache eines Menschen.
+  - Was gibt er zu? Eine Computerzählung von Y. Radday spricht gegen *einen* Verfasser. Oswalt nimmt sie ernst, zweifelt aber an der Methode (andere Zählungen ergaben das Gegenteil, siehe unten). Schwerer wiegt für ihn etwas anderes: Kein anderer Prophet redet so lange und so genau zu Menschen einer fernen Zeit. Das nennt er selbst den stärksten Einwand.
+  - Die Antwort der anderen: Auch wer an einen Propheten zur Zeit Koreschs denkt, muss nichts für gefälscht halten. Nach Blenkinsopp setzen diese Verse voraus, dass Koreschs Siege *früher* angekündigt wurden und jetzt eintreffen (siehe unten).
 - *Helfgot und Bazak: beides ist möglich.* Helfgot neigt zu zwei Propheten. Er beruft sich auf Amnon Bazak: Man müsse zwei Fragen trennen. Kann Gott einem Propheten die ferne Zukunft zeigen? Das glauben sie beide. Hat er es in diesem Fall getan? Das muss man am Text prüfen. Ob ein Buch einen oder zwei Verfasser hat, gehöre nicht zu den Grundlehren des Glaubens.
 - *Was spricht gegen Bin-Nun?* Einige Stellen machen es seiner Deutung schwer.
   - Die Stadt liegt in Trümmern: „Unser heiliges Haus ist im Feuer verbrannt“ (64,9–10; vgl. 44,26.28; 63,18). Bin-Nun bezieht diese Klage selbst auf die Zerstörung. Die Schule des Propheten lebte nach ihm bis dahin fort, und die späten Kapitel antworten auf das Unglück.
