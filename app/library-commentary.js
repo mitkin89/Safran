@@ -2,6 +2,16 @@
 // Navigation, aktuelle Leserposition und Auswahl werden ausdrücklich übergeben.
 window.LibraryCommentary = (() => {
   'use strict';
+  // Nicht geschlossene Auszeichnung in einem Abschnitt (z. B. ein <i> ohne Ende) würde der Browser durch alle folgenden Kommentare ziehen:
+  // offene Tags am Ende schließen, einzelne Schlusstags weglassen
+  const closeTags = h => {
+    const open = [];
+    const out = h.replace(/<(\/?)(i|b|em|strong|small|big|u|sup|sub)(?=[\s>])[^>]*>/gi, (m, end, t) => {
+      t = t.toLowerCase(); if (!end) { open.push(t); return m; }
+      const k = open.lastIndexOf(t); if (k < 0) return ''; open.splice(k, 1); return m;
+    });
+    return out + open.reverse().map(t => `</${t}>`).join('');
+  };
   function create({ $, $$, esc, R, selection, reader, format, navigation, refreshFind }) {
     const LK = window.links;
     const { CMT_PRIO, dispName, splitOther, libCmpGroups, titleCmp, secChapOf,
@@ -166,7 +176,7 @@ window.LibraryCommentary = (() => {
           return vh + (g.refs.length > 1 && !vh ? `<div class="cpart" data-k="${++partNo}"></div>` : '') + t.items.map((x,itemIndex) => {
             // Fußnoten im Kommentar-Bereich: Zeichen im Text, Fußnotentext direkt dahinter (Einstellung „Fußnoten“ wie im Lesetext)
             const sp = R.splitFootnotes(he ? stripHe(x) : x);
-            const inl = R.cleanHtml(sp.main).replace(/<sup>.*?<\/sup>/g, '').replace(/<sup data-fn="(\d{1,4})">(.*?)<\/sup>/g, (m, i) => { const n = sp.notes[+i]; return n ? `${m}<span class="note" data-fn="${i}"><span class="nm">${esc(n.marker)}</span> ${R.cleanHtml(n.html)}</span>` : m; });
+            const inl = closeTags(R.cleanHtml(sp.main).replace(/<sup>.*?<\/sup>/g, '').replace(/<sup data-fn="(\d{1,4})">(.*?)<\/sup>/g, (m, i) => { const n = sp.notes[+i]; return n ? `${m}<span class="note" data-fn="${i}"><span class="nm">${esc(n.marker)}</span> ${R.cleanHtml(n.html)}</span>` : m; }));
             return `<div class="cmtSegment"><div class="ct" dir="${he ? 'rtl' : 'ltr'}">${(x => /^Urim /.test(r) && window.UrimQuellen ? window.UrimQuellen.mark(x, window.UrimQuellen.bookOf(r)) : x)(window.AutoRef.link(inl, { last: '', home: /^Urim /.test(r) ? r : '', trad: versOf({ entry: { rel: t.rel, title: g.book, versionTitle: t.versionTitle } }, 'cites'), note: versNoteText }))}</div><div class="cmtActions"><button type="button" class="cmtNote" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Notiz zu diesem Kommentarabschnitt hinzufügen oder öffnen">✎ Notiz</button><button type="button" class="cmtResearch" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Diesen Kommentarabschnitt ins Quellenblatt übernehmen">▤ Quellenblatt</button></div></div>`;
           }).join('');
         }).join('');
@@ -185,5 +195,5 @@ window.LibraryCommentary = (() => {
       set keepName(name) { cmtKeepName = name; },
     };
   }
-  return { create };
+  return { closeTags, create };
 })();

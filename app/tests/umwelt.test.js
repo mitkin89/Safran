@@ -45,3 +45,7 @@ test('Orte zu „Urim“: vfv-orte.js ist aktuell, jeder Absatz und jeder Ort vo
   const tsv = fs.readdirSync(path.join(root, 'tools/vers-fuer-vers/orte')).flatMap(f => fs.readFileSync(path.join(root, 'tools/vers-fuer-vers/orte', f), 'utf8').split('\n').filter(l => l && l[0] !== '#'));
   assert.equal(n, tsv.length);
 });
+test('Kommentare: ein nicht geschlossenes <i> bleibt in seinem Abschnitt', () => {
+  const w = {}; new Function('window', fs.readFileSync(path.join(root, 'library-commentary.js'), 'utf8'))(w); const c = w.LibraryCommentary.closeTags;
+  assert.equal(c('<i>a <b>b</b><br>c'), '<i>a <b>b</b><br>c</i>'); assert.equal(c('a</i> b'), 'a b'); assert.equal(c('<b>a<i>b</b>c</i>'), '<b>a<i>b</b>c</i>'); assert.equal(c('<img src="x"><small class="g">x</small>'), '<img src="x"><small class="g">x</small>');
+});
