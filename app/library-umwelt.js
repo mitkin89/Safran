@@ -4,13 +4,15 @@ window.LibraryUmwelt = (() => {
 'use strict';
 const ANET = /\bANET(?:S|[²³]|[23](?=[\s,]))?[,:]?\s*(?:(?:pp?|S)\.\s*)?(\d{1,3})(?!\d)[a-dA-D]?(?:\s*[-–]\s*(\d{1,3})(?!\d))?/g, COS = /\bCOS\s+(?:(\d)\.(\d{1,3}[A-Z]?)|(I{1,3}|IV)[,:]?\s*(?:Nr\.|no\.)\s*(\d{1,3}[A-Z]?))(?![\d])/g;
 // [Muster, COS-Nummer, Bedingung für den Absatz]: ohne Bedingung ist der Name eindeutig
+// COS 1.32 bietet nach unserem Register die ältere Berliner Gruppe; Sichem steht nur in der jüngeren Brüsseler: dort kein Verweis
+const NOT_E6 = /^(?![^]*Brüsseler Gruppe)/;
 const LAW = /§|Gesetz|Kodex|Recht/, NAMES = [
   [/Enuma Elisch/, '1.111'], [/Gilgamesch/, '1.132'], [/Atrahasis/, '1.130'], [/Adapa/, '1.129'], [/A[qk]hat/, '1.103'], [/\bKeret\b/, '1.102'], [/Baal-Epos/, '1.86'],
   [/Hammurabis?\b/, '2.131', LAW], [/Eschnunna/, '2.130', LAW], [/Lipit-Ischtar/, '2.154', LAW], [/Ur-Nammu/, '2.153', LAW], [/hethitische[nrs]? (?:Gesetz|Recht)\w*/i, '2.19'], [/mittelassyrische[nrsm]? (?:Gesetz|Recht)\w*/i, '2.132'],
   [/Mescha\b/, '2.23', /Moab/], [/Schiloach-(?:Tunnel|Inschrift)|Siloa(?:m|h-Tunnel)/, '2.28'], [/Kalender von Geser/, '2.85'], [/Kuntillet Adschrud/, '2.47A', /Inschrift|Krug|Krüge|segne/], [/Ketef Hinnom/, '2.83'], [/Deir Alla/, '2.27', /Bile?am/], [/Tel Dan/, '2.39', /Inschrift|Stele/],
   [/Kadesch-Gedicht/, '2.5A'], [/Merenptahs?/, '2.6', /Stele|Inschrift/i], [/Sinuhe/, '1.38'], [/zwei Brüdern/, '1.40', /ägypt/i], [/Amenemope/, '1.47'], [/Anastasi VI\b/, '3.5'], [/Anastasi V\b/, '3.4'], [/Hymnus an den Sonnengott/, '1.28', /Echnaton|Aton\b|einen Nil/],
   [/Sfire/, '2.82'], [/Asarhaddons? /, '4.36', /Vertr[aä]g/], [/Assurniraris/, '4.34', /Vertr[aä]g/], [/Idrimi/, '1.148'], [/Mursilis?/, '1.60', /Gebet|Pest|Seuche/], [/Sargons? von Akkad/, '1.133', /Korb|Körbchen|Kästchen|Schilf/], [/Mutter des babylonischen Königs Nabonid/, '1.147'], [/assyrische[nr]? Königsliste/i, '1.135'], [/Ja[vw]ne-Jam|Mezad Chascha[vw]jahu/, '3.41'],
-  [/Ächtungstexten?/, '1.32'], [/Sanehat/, '1.38'], [/Neferti\b/, '1.45'], [/Anastasi III\b/, '3.3'], [/Anastasi I\b/, '3.2'], [/Totenbuchs?\b/, '2.12', /125|beteuert/], [/Hymnus auf den Sonnengott Schamasch/, '1.117'],
+  [/Ächtungstexten?/, '1.32', NOT_E6], [/Sanehat/, '1.38'], [/Neferti\b/, '1.45'], [/Anastasi III\b/, '3.3'], [/Anastasi I\b/, '3.2'], [/Totenbuchs?\b/, '2.12', /125|beteuert/], [/Hymnus auf den Sonnengott Schamasch/, '1.117'],
   [/Schöpfungsepos/, '1.111', /babylonisch/i], [/Enmerkar\b/, '1.170', /Aratta/], [/Urukaginas?\b/, '2.152'], [/Edikts? (?:des (?:babylonischen )?Königs )?Ammisaduqas?/, '2.134'], [/Nabonid\b/, '2.123A', /Haran/],
   [/Hohepriesterin/, '1.122', /Emar/], [/hethitische Dienstanweisung/, '1.83'], [/hethitisches Ritual, das eine Gottheit in ihr neues Heiligtum/, '1.70'], [/Kurunta\b/, '2.18'],
   [/Karatepe/, '2.31'], [/Zakkurs?\b/, '2.35'], [/Achirams?\b/, '2.55', /Byblos|Inschrift/], [/Panammuwas?\b/, '2.37', /siebzig|Bar-Zur/], [/Jaudi\b/, '2.37', /siebzig/], [/Arslan Tasch/, '2.86', /Amulett|Dämon|phönizischen Inschrift/],
@@ -43,7 +45,7 @@ function byPage(docs, from, to = from) {
 // Fundstellen in einem Textstück: [Anfang, Ende, COS-Nummern]
 function literal(text, docs) {
   const out = [];
-  for (const m of text.matchAll(ANET)) { const ids = byPage(docs, +m[1], m[2] ? +m[2] : +m[1]); if (ids.length) out.push([m.index, m.index + m[0].length, ids.slice(0, 5)]); }
+  for (const m of text.matchAll(ANET)) { const ids = byPage(docs, +m[1], m[2] ? +m[2] : +m[1]).filter(id => id !== '1.32' || NOT_E6.test(text)); if (ids.length) out.push([m.index, m.index + m[0].length, ids.slice(0, 5)]); }
   for (const m of text.matchAll(COS)) { const id = m[1] ? m[1] + '.' + m[2] : ROMAN[m[3]] + '.' + m[4], hit = docs[id] ? [id] : Object.keys(docs).filter(k => k.startsWith(id) && /^[A-Z]$/.test(k.slice(id.length))).sort().slice(0, 5); if (hit.length) out.push([m.index, m.index + m[0].length, hit]); }
   return out.sort((a, b) => a[0] - b[0]);
 }
