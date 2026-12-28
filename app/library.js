@@ -3729,6 +3729,7 @@
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
     available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]).hidden),
+    empty:key=>key==='map'&&$('#mapBtn').classList.contains('empty')?'Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen':'',
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
       link:()=>linksUI.renderLinkPanel(),topic:()=>{if($('#topicPanel').hidden)$('#tpBtn').click();},
@@ -3743,17 +3744,17 @@
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};
-  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn','inBtn','abBtn','vfBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn','inBtn','abBtn','vfBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled','class']});
   { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
     const tools = [['#mapBtn', 'Karte']]; // nur die Karte: Themen, Verknüpfungen und Apparatus gibt es fast überall
     const refresh = () => {
-      const have = tools.map(([sel, name]) => { const b = $(sel); if (!b || b.hidden || b.disabled) return null; const m = b.textContent.trim().match(/(\d+)$/); return name + (m ? ' (' + m[1] + ')' : ''); }).filter(Boolean);
+      const have = tools.map(([sel, name]) => { const b = $(sel); if (!b || b.hidden || b.disabled || b.classList.contains('empty')) return null; const m = b.textContent.trim().match(/(\d+)$/); return name + (m ? ' (' + m[1] + ')' : ''); }).filter(Boolean);
       dot.hidden = !have.length; // nur ein Punkt, die Zahl steht im Tooltip
       sb.title = have.length ? baseTitle + ' · ' + I18N.t('Für dieses Kapitel') + ': ' + have.map(x => x.replace(/^[^ (]+/, w => I18N.t(w))).join(', ') : baseTitle;
     };
-    for (const [sel] of tools) new MutationObserver(refresh).observe($(sel), { attributes: true, attributeFilter: ['hidden', 'disabled'], childList: true, characterData: true, subtree: true });
+    for (const [sel] of tools) new MutationObserver(refresh).observe($(sel), { attributes: true, attributeFilter: ['hidden', 'disabled', 'class'], childList: true, characterData: true, subtree: true });
     refresh();
   }
   $('#studyBtn').onclick=()=>dockTabs.toggle();

@@ -4039,6 +4039,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #mapPanel > .lhead { flex-wrap: wrap; row-gap: 4px; } #mapPanel > .lhead select { max-width: 100%; } /* Kopfzeile der Karte umbrechen statt überlaufen */
 #sChart.folded > :not(.chead), #sChart.folded .chead > :not(.cfold):not(b) { display: none; } #sChart .cfold { border: 0; background: none; padding: 0 4px; cursor: pointer; } /* eingeklapptes Verteilungsdiagramm */
 :is(#dockTabs,#leftDockTabs) button:disabled { opacity: .28; filter: grayscale(1); } :is(#dockTabs,#leftDockTabs) button:not(:disabled) { color: var(--fg); } :is(#dockTabs,#leftDockTabs) button:not(:disabled) .dock-tab-icon { font-size: 15px; } /* Werkzeugreiter: aktive kräftiger, deaktivierte deutlich grau */
+:is(#dockTabs,#leftDockTabs) button.none:not([aria-selected=true]) .dock-tab-icon { filter: grayscale(1); opacity: .45; } /* Karte ohne Orte im Kapitel: farblos, aber anklickbar */
 .tcLemma { cursor: pointer; text-decoration: underline dotted; }
 /* Befehlspalette */
 #palDlg { width: min(640px, 90vw); padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg, #fff); color: var(--fg); }

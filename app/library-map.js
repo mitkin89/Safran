@@ -131,7 +131,7 @@ window.LibraryMap = (() => {
     const m = MP.byChap.get(bi + '|' + ch); return m ? [...m].map(([i, vs]) => ({ i, vs })) : [];
   }
   function mapRefresh() {
-    if (!BM) return; MP.over = null; MP.grp = null; MP.vsel = null; MP.cur = mapChapPlaces(); host.$('#mapBtn').hidden = !MP.cur.length && host.$('#mapPanel').hidden; host.btnLbl('#mapBtn', '🗺', 'Karte', MP.cur.length);
+    if (!BM) return; MP.over = null; MP.grp = null; MP.vsel = null; MP.cur = mapChapPlaces(); host.$('#mapBtn').hidden = false; host.$('#mapBtn').classList.toggle('empty', !MP.cur.length); /* ohne Orte: Knopf farblos, die Karte lässt sich trotzdem öffnen */ host.btnLbl('#mapBtn', '🗺', 'Karte', MP.cur.length);
     if (!host.$('#mapPanel').hidden) { MP.sel = -1; mapRouteFill(); mapFit(); mapInfo(); mapDraw(); }
   }
   function mapSize() { const cv = host.$('#mapCv'), r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; const w = Math.max(50, Math.round(r.width * d)), h = Math.max(50, Math.round(r.height * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } return { w, h, d }; }

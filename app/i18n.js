@@ -1712,6 +1712,7 @@
     'Targum Jonathan zu den Propheten (Mikraot Gedolot), Wort für Wort durchgesehen; Zusätze bleiben ohne Zuordnung': 'Targum Jonathan on the Prophets (Mikraot Gedolot), reviewed word by word; additions stay unaligned',
     'Septuaginta': 'Septuagint',
     'Interlinear': 'Interlinear',
+    'Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen': 'No places in this chapter; the map can still be opened',
     'Interlinear steht unter dem Westminster-Text: dafür dort das Häkchen setzen.': 'The interlinear stands under the Westminster text: tick that version to use it.',
     'Wort für Wort': 'Word by word',
     'Interlinear unter dem Original zeigen oder ausblenden': 'Show or hide the interlinear line under the original',

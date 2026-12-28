@@ -1261,6 +1261,7 @@ window.I18N_HE = {
 "Targumim": "תרגומים",
 "Septuaginta": "תרגום השבעים",
 "Interlinear": "בין השורות",
+"Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen": "אין מקומות בפרק זה; אפשר בכל זאת לפתוח את המפה",
 "Interlinear steht unter dem Westminster-Text: dafür dort das Häkchen setzen.": "הטקסט שבין השורות מופיע מתחת לנוסח וסטמינסטר: יש לסמן אותו.",
 "Wort für Wort": "מילה במילה",
 "Interlinear unter dem Original zeigen oder ausblenden": "להציג או להסתיר בין השורות מתחת למקור",
