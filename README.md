@@ -2,7 +2,11 @@
 
 <h1 align="center">Safran <span dir="rtl">סַפְרָן</span></h1>
 
-<p align="center"><b>Study Tanakh, Talmud and Midrash offline — Hebrew word by word with German translation, dictionaries and commentaries.</b><br>A free desktop library for students, teachers, rabbis and scholars.</p>
+<p align="center"><b>Tanakh, Talmud and Midrash — Hebrew word by word, with translations, grammar, dictionaries and commentaries.</b><br>A free library for everyone who learns, teaches or does research.<br>Try it in your browser, on the phone too, or download it for Mac, Windows and Linux. Installed, Safran works without internet and without an account.</p>
+
+<p align="center">
+  <a href="https://safran.talmud.de"><img alt="Open in the browser" src="https://img.shields.io/badge/Open%20in%20the%20browser-1f4e8c?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/mitkin89/Safran/releases/latest"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-7b4b1f?style=for-the-badge&logo=apple&logoColor=white"></a>
@@ -20,31 +24,34 @@
 
 <p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-211">New in 2.11</a> · <a href="docs/FEATURES.md">All features</a></p>
 
-![Genesis 1 in Safran: Westminster Hebrew, S. R. Hirsch’s German translation and an interlinear line, with corresponding words highlighted.](screenshots/current/reading.png)
+[![Genesis 1 in Safran: the Hebrew text with the JPS translation on the left, Rashi in English and a choice of commentators on the right.](screenshots/2.11/commentaries.en.webp)](https://safran.talmud.de)
 
-<p align="center"><sub>Genesis 1: the Hebrew text, S. R. Hirsch’s German translation and a German line under every Hebrew word. A click on a word highlights its counterpart.</sub></p>
+<p align="center"><sub>Genesis 1 in the browser version: the Hebrew text with the JPS translation (1985, © The Jewish Publication Society, CC BY-NC via Sefaria), Rashi in English and the other commentators one click away.</sub></p>
 
 ## What you can do
 
-- 📖 **Read the Hebrew with help.** A German word stands under every Hebrew word of the whole Tanakh (Zunz, Philippson); further translators cover single books.
+- 📖 **Read the Hebrew with help.** A translation stands under every Hebrew word of the whole Tanakh: English (JPS 1985) or German (Zunz, Philippson and others), or the pronunciation in Latin letters.
 - 🔎 **Look up any word.** Double-click it to open the dictionaries (Jastrow, BDB, Gesenius, Levy and more); a single click shows its grammar, its forms and how translators render it.
-- 📚 **A library that is already there.** Over 50 German works come with the app: Bible translations and commentaries, Talmud and Midrash translations, Josephus, Graetz, Ginzberg. Sefaria’s library can be downloaded on top.
-- 🗺️ **See the world around the text.** Maps with places, routes and the findspots of ancient texts and inscriptions; a plant-name dictionary and plant profiles from Löw’s *Flora der Juden*.
+- 💬 **See what the commentators say.** Rashi, Ibn Ezra, Ramban, Radak, Malbim and many others beside the verse. In German there are also *Urim*, a summary of mainly modern commentaries on each verse, and *Tummim* on words and grammar *(both AI drafts, not yet edited by a person)*.
+- 📚 **A library to build on.** Over 50 German works come with the app: Bible, Talmud and Midrash translations, Josephus, Graetz, Ginzberg. Sefaria’s library with its English and Hebrew texts can be downloaded on top; much of it is built into the browser version.
+- 🗺️ **See the world around the text.** Maps with places and routes, ancient Near Eastern parallels, inscriptions and the plants of the Bible.
+- 🏺 **Browse the great German-Jewish encyclopaedias.** *Encyclopaedia Judaica* (1928–1934, Aach–Lyra) and *Jüdisches Lexikon* (1927–1930) with over 2,600 illustrations, straight from the word in the text.
 - ✍️ **Prepare a lesson.** Collect passages in notebooks and source sheets and export them as PDF or Word.
-- 🔒 **Everything stays on your computer.** No account; once installed, Safran works without internet.
 
-**For research:** ancient versions word by word (Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Onkelos, Targum Jonathan, Aleppo Codex), a textual apparatus, Masorah notes, and references to ancient Near Eastern parallels and to inscriptions and papyri. [Jump to the research tools](#for-research)
+**For research:** ancient versions word by word (Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Targumim, Aleppo Codex), a textual apparatus, Masorah notes, and references to ancient Near Eastern parallels and to inscriptions and papyri. [Jump to the research tools](#for-research)
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="screenshots/current/word-study.png" alt="Word card for אֶרֶץ: distribution in the Tanakh, frequent forms and German renderings"><br><sub><b>Word study</b> — forms, frequency and how translators render a word</sub></td>
-<td width="33%" valign="top"><img src="screenshots/current/ancient-versions.png" alt="Genesis 1 with interlinear lines of ancient versions and a Peshitta word analysis"><br><sub><b>Ancient versions</b> word by word under the Hebrew</sub></td>
-<td width="33%" valign="top"><img src="screenshots/current/map-findspots.png" alt="Map of the Near East with the findspots of the ancient texts referenced in the ANET panel"><br><sub><b>Maps</b> — places, routes and findspots of ancient texts</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/interlinear.en.webp"><img src="screenshots/2.11/interlinear.en.webp" alt="Isaiah 40 with JPS 1985, Septuagint and Targum Jonathan under every Hebrew word"></a><br><sub><b>Word by word</b> — Isaiah 40 with JPS 1985, Septuagint and Targum Jonathan</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/word-card.en.webp"><img src="screenshots/2.11/word-card.en.webp" alt="Word card for אֶרֶץ with its distribution in the Tanakh and most frequent forms"></a><br><sub><b>Word card</b> — forms, distribution, grammar and renderings of a word</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="screenshots/current/source-sheet.png" alt="Source-sheet editor for Bava Metzia 20a with two German translations in the margins"><br><sub><b>Source sheets</b> — text and translations side by side, ready to print</sub></td>
-<td width="33%" valign="top"><img src="screenshots/current/search.png" alt="Hebrew and Aramaic search results with distribution across books"><br><sub><b>Search</b> — words, phrases and dictionary forms across the library</sub></td>
-<td width="33%" valign="top"><img src="screenshots/current/apparatus.png" alt="Genesis 1:2 with Field’s Hexapla readings beside the Hebrew text"><br><sub><b>Textual apparatus</b> — Qumran, LXX, Hexapla, Peshitta</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/urim-map.en.webp"><img src="screenshots/2.11/urim-map.en.webp" alt="Map with Socoh and Azekah beside 1 Samuel 17"></a><br><sub><b>Maps</b> — the places of a passage, here Socoh and Azekah in 1 Samuel 17</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/search.en.webp"><img src="screenshots/2.11/search.en.webp" alt="Search for the dictionary form חסד in the Tanakh"></a><br><sub><b>Search</b> — a word in all its inflected forms, here חסד</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="screenshots/2.11/urim.en.webp"><img src="screenshots/2.11/urim.en.webp" alt="Urim on 1 Samuel 17:2 with a photograph of the Valley of Elah"></a><br><sub><b>Urim (AI draft, in German)</b> — modern commentators on each verse, with pictures. Photo: Davidbena, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/lexicon.en.webp"><img src="screenshots/2.11/lexicon.en.webp" alt="Article “Sabbatlampe” from the Jüdisches Lexikon with illustration"></a><br><sub><b>Encyclopaedias with pictures (in German)</b> — “Sabbath lamp” in the <i>Jüdisches Lexikon</i></sub></td>
 </tr>
 </table>
 
@@ -55,32 +62,19 @@
 - 📖 **Two great encyclopaedias (in German).** The *Encyclopaedia Judaica* (1928–1934, Aach–Lyra) and the *Jüdisches Lexikon* (1927–1930) with over 2,600 illustrations, one click away from the word in the text.
 - 🧩 **More word by word.** Targum Jonathan on all the Prophets, the Jerusalem Talmud (Seder Zeraim, English), Midrash Rabbah on Genesis to Leviticus, the Mekhilta and the Apocrypha; and Goldschmidt’s Talmud corrected in over 18,000 places.
 
-## New in 2.10
-
-- ❔ **Abarbanel’s questions.** All 2,628 questions with which Abarbanel opens the sections of the Torah and the Prophets, in German short and full versions, each with his own answer in one or two sentences. *Produced with Claude and checked against the Hebrew by sampling only.*
-- 👤 **Persons and things.** Who is meant at a passage, with family tree and name meanings; subject categories (animals, plants, implements, buildings, place names) for words in the Tanakh, Mishnah, Tosefta and both Talmuds, with a category search.
-- 📜 **Talmud word cards.** Every word in all 37 tractates of the Bavli and all 39 of the Yerushalmi opens a card with evidence, forms and grammar; grammar search now covers Mishnah, Tosefta and Talmud. *Work in progress: suggestions are labelled as such.*
-- 📚 **New works.** Wilhelm Bacher’s Agada volumes and Exegetische Terminologie, August Wünsche’s Midrash translations, Judah ha-Levi’s Kuzari in David Cassel’s German translation.
-
-## New in 2.9
-
-- 🏛 **Ancient Near Eastern parallels for every Bible chapter.** The new ANET panel is a reference index to *The Context of Scripture* (COS I–IV), ANET pages and the German TUAT/TUAT.NF. Its catalogue can be searched by name and by period (such as “9th c. BCE”) and shows findspots on the map and links to freely readable editions. *References only: the protected translations themselves are not included.*
-- 🪨 **Inscriptions and papyri.** A second panel lists the biblical, rabbinic, Josephus and Qumran passages cited in CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and *Halakhah in Light of Epigraphy*, with datings, persons named and findspots. In the margin, 🏛 and 🪨 mark the verses concerned.
-- 🌿 **New texts and tools.** Löw’s *Die Flora der Juden* I–IV, the Tosefta according to codex Vienna, a link search (which source refers to which target), and Kaufmann pointing for all six orders of the Mishnah (working editions, not yet fully verified against the manuscript).
-- 🔧 **2.9.1** repairs Sefaria downloads that failed with “Download does not belong to the requested edition” and adds an RPM package for Fedora and openSUSE.
-
-<table>
-<tr>
-<td width="50%" valign="top"><img src="screenshots/current/anet-panel.png" alt="2 Kings 3 in Hebrew and German with the ANET panel open at the Mesha inscription (COS 2.23): dating, persons, deities, keywords and the German location in TUAT"><br><sub><b>ANET panel</b> — 2 Kings 3 and the Mesha inscription: dating, persons, keywords, COS, ANET and TUAT locations</sub></td>
-<td width="50%" valign="top"><img src="screenshots/current/inscriptions-panel.png" alt="Deuteronomy 6 in Hebrew and German with the inscriptions panel listing the Nash Papyrus, mezuzah texts and Samaritan amulets that cite the Shema"><br><sub><b>Inscriptions and papyri</b> — Deuteronomy 6: the Shema on papyri, doorposts and amulets</sub></td>
-</tr>
-</table>
-
-All changes: [2.11.0](docs/releases/2.11.0.md) · [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
+What 2.10 and 2.9 brought, such as Abarbanel’s questions, persons and things, ancient Near Eastern parallels and inscriptions, is in the notes on [2.10.0](docs/releases/2.10.0.md), [2.9.1](docs/releases/2.9.1.md) and [2.9.0](docs/releases/2.9.0.md). All changes: [2.11.0](docs/releases/2.11.0.md) · [Changelog](CHANGELOG.md)
 
 ## Install
 
-Download the file for your system from the [latest release](https://github.com/mitkin89/Safran/releases/latest):
+**Without installing:** [safran.talmud.de](https://safran.talmud.de) opens Safran in the browser, on the computer and on the phone. It loads the texts from the web as you need them.
+
+<p>
+<img src="screenshots/2.11/phone.en.webp" width="240" alt="1 Samuel 17 on the phone: Hebrew and English one below the other">
+&nbsp;&nbsp;
+<img src="screenshots/2.11/phone-commentary.en.webp" width="240" alt="Commentaries on a verse on the phone">
+</p>
+
+**As an app that works offline:** Download the file for your system from the [latest release](https://github.com/mitkin89/Safran/releases/latest):
 
 | System | File | How to start |
 | --- | --- | --- |
@@ -111,95 +105,6 @@ Choose **More info → Run anyway**. The warning appears because the app is not 
 4. **Keep what you find.** Open **Notes** for a notebook, or use **＋ Source sheet** in the reader to collect a passage with its edition.
 
 Change the interface language under **⋯ → Language**.
-</details>
-
-## Read and compare
-
-- **Parallel editions:** Hebrew, English, German and ancient versions in columns, with tabs, passage navigation and a second reading pane.
-- **Follow the text:** select a word to highlight its counterparts, open footnotes in place and follow references into other books.
-- **Commentaries and context:** for a verse or chapter, Safran gathers commentaries, parallel passages, Talmud and Midrash links, halakhah, places and dictionary citations.
-- **Reading tools:** adjustable fonts, light and dark themes, outlines, Bible maps, a Jewish calendar and optional Hebrew audio.
-
-The **chapter overview** shows which words, roots, verb forms and names are unusually frequent in a chapter compared with its book or the whole Tanakh, highlights them in the text and finds similar chapters.
-
-![Genesis 1 chapter overview: unusually frequent words compared with the rest of Genesis and highlighted in the Hebrew text.](screenshots/current/chapter-overview.png)
-
-## Words, dictionaries and search
-
-The **word card** connects grammar, attested forms, translation choices and occurrences: see how a translator renders a word throughout the Bible and open the passages behind each rendering.
-
-The **dictionaries** work offline. Search by headword or inside the entries, or double-click a word in the reader:
-
-- **Biblical Hebrew:** Brown–Driver–Briggs (BDB) and Gesenius.
-- **Rabbinic Hebrew and Aramaic:** Jastrow and Levy, for Talmud and Midrash.
-- **Ancient Greek:** Liddell & Scott and Pape, for the Septuagint and other Greek texts.
-- **Jewish reference works:** Samuel Krauss (Greek and Latin loanwords; index of the *Talmudische Archäologie*), Jacob Hamburger’s *Real-Encyclopädie für Bibel und Talmud* and the German *Encyclopaedia Judaica* (1928–1934, vols. 1–10, Aach–Lyra) and the *Jüdisches Lexikon* (1927–1930, A–Z), both with illustrations; articles still in copyright appear with author and the date they become free.
-
-Abbreviations are explained when you hover over them, and cited passages open in the reader. You can add your own dictionaries in DSL format (the format of GoldenDict and ABBYY Lingvo).
-
-**Search** finds phrases, wildcards and nearby words, filtered by language and book. A search for a Hebrew or Greek dictionary form also finds its inflected forms. [Concordance](docs/concordance.md) · [Tanakh clause search](docs/bhsa-clause-search.md)
-
-## Notebooks and source sheets
-
-**Notes** holds your notebooks and source sheets. A note can contain formatted text, tags and passages from specific editions.
-
-A **source sheet** helps you prepare a lesson, a comparison or a study session:
-
-1. Take a passage from the reader, or add it by reference, such as `Deuteronomy 1:1–10` or `Deuteronomy 1:2,5,10`, and choose the edition.
-2. Add headings, your own text, commentaries and notes; place sources in the main text or in the margins.
-3. Preview the page and export it as PDF, DOCX or HTML, or share the whole project as a file.
-
-<table>
-<tr>
-<td width="50%"><img src="screenshots/current/notebooks.png" alt="Notes workspace with notebooks, a note list and two linked passages"></td>
-<td width="50%"><img src="screenshots/current/source-sheet-preview.png" alt="Print preview of a source sheet with the Hebrew and Aramaic text between two German translations"></td>
-</tr>
-</table>
-
-[Detailed workflow, formats and limits](docs/RESEARCH.md) (German)
-
-## For research
-
-<details>
-<summary><b>Ancient Near East (COS, ANET, TUAT)</b> — parallels for every Bible chapter; references and links only, the protected translations are not included</summary>
-
-The **ANET** panel lists, for the chapter or verse you are reading, the texts of *The Context of Scripture* (COS I–IV) that the volumes connect with it: keyword, kind of text, COS location and ANET page, plus the German location in TUAT and TUAT.NF. Datings, persons, deities and subject keywords come from the volumes’ introductions and indexes; findspots appear on the map, and where a text can be read freely online (ETCSL, Oracc, CDLI, hethiter.net, papyri.info, CAL, AOT², Sachau and others) a 📖 link opens it. The catalogue of all texts can be searched by name, by period such as “9th c. BCE” and with spelling variants (Mesha/Mescha). Verses with parallels are marked 🏛 in the margin.
-</details>
-
-<details>
-<summary><b>Inscriptions and papyri</b> — which passages ancient inscriptions and papyri cite</summary>
-
-The **Inscriptions** panel shows which biblical, rabbinic, Josephus and Qumran passages are cited by CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and *Halakhah in Light of Epigraphy*, with keywords, datings, persons named, findspots on the map and links to freely readable editions. Cited verses are marked 🪨 in the margin.
-</details>
-
-Also for research: image-based Kaufmann pointing for all six orders of the Mishnah (working editions, not yet fully verified against the manuscript) and a **link search** that shows which source — book or dictionary — refers to which target.
-
-<details>
-<summary><b>Textual apparatus</b> — compare the Hebrew text with manuscripts and ancient versions</summary>
-
-Read a verse or chapter, choose witnesses and inspect the source behind every variant.
-
-| Witness | Comparison | Coverage |
-| --- | --- | --- |
-| **MA** | Aleppo text against Leningrad: consonants, vowels and word division | 39 books; losses in the Aleppo Codex marked |
-| **SMR** | Samaritan Pentateuch, Tal–Florentin, with the original notes | Torah |
-| **DSS** | Biblical Qumran scrolls, with manuscript sigla and reconstruction marks | 36 books |
-| **LXX** | CATSS notes, retroversions (the Hebrew a Greek reading presupposes) and classified Septuagint readings | 38 books; Esther as a Rahlfs reading text |
-| **Hex** | Field’s Hexapla: Aquila, Symmachus, Theodotion and the other Greek revisers | 39 books |
-| **Syr** | Peshitta word alignment and Safran’s classified readings | 39 books |
-| **Ken** | Kennicott’s readings of medieval manuscripts | 39 books |
-
-Classifications, inferred Hebrew originals (*Vorlagen*) and explanations are study aids, not a critical edition; uncertain readings stay marked, and the source is always one click away. [Apparatus traditions](docs/apparatus-traditions.md)
-
-![Genesis 1:2 with Field’s Hexapla readings for Aquila, Symmachus and Theodotion and English explanations beside the Hebrew text.](screenshots/current/apparatus.png)
-</details>
-
-<details>
-<summary><b>Masorah</b> — 26,969 notes from 18 manuscripts with German working translations</summary>
-
-Browse **26,969 transcribed notes** from **1,550 published pages of 18 manuscripts**, imported from Corpus Masoreticum / BIMA. Filter by manuscript, follow verses and preview cited passages. Each Hebrew note appears together with a **German working translation**; damaged, ambiguous or incomplete places stay marked. The import covers the pages published so far, not complete editions. [Method and coverage](docs/masora-import.md) · [Source license](app/LICENSE-MASORA.md)
-
-![Masorah notes on Genesis 1:2 beside the Hebrew text, with cited passages and German working translations.](screenshots/current/masora.png)
 </details>
 
 ## What is in the library?
@@ -237,6 +142,109 @@ Safran bundles more than 50 German works: Bible translations and commentaries by
 </details>
 
 When an app update brings changed library texts, Safran asks before replacing them and backs up the old files.
+
+## In detail
+
+<details>
+<summary><b>Read and compare</b></summary>
+
+- **Parallel editions:** Hebrew, English, German and ancient versions in columns, with tabs, passage navigation and a second reading pane.
+- **Follow the text:** select a word to highlight its counterparts, open footnotes in place and follow references into other books.
+- **Commentaries and context:** for a verse or chapter, Safran gathers commentaries, parallel passages, Talmud and Midrash links, halakhah, places and dictionary citations.
+- **Reading tools:** adjustable fonts, light and dark themes, outlines, Bible maps, a Jewish calendar and optional Hebrew audio.
+
+The **chapter overview** shows which words, roots, verb forms and names are unusually frequent in a chapter compared with its book or the whole Tanakh, highlights them in the text and finds similar chapters.
+
+![Chapter overview of Genesis 1 with unusually frequent words compared with the book.](screenshots/2.11/overview.en.webp)
+</details>
+
+<details>
+<summary><b>Words, dictionaries and search</b></summary>
+
+The **word card** connects grammar, attested forms, translation choices and occurrences: see how a translator renders a word throughout the Bible and open the passages behind each rendering.
+
+The **dictionaries** work offline. Search by headword or inside the entries, or double-click a word in the reader:
+
+- **Biblical Hebrew:** Brown–Driver–Briggs (BDB) and Gesenius.
+- **Rabbinic Hebrew and Aramaic:** Jastrow and Levy, for Talmud and Midrash.
+- **Ancient Greek:** Liddell & Scott and Pape, for the Septuagint and other Greek texts.
+- **Jewish reference works:** Samuel Krauss (Greek and Latin loanwords; index of the *Talmudische Archäologie*), Jacob Hamburger’s *Real-Encyclopädie für Bibel und Talmud* and the German *Encyclopaedia Judaica* (1928–1934, vols. 1–10, Aach–Lyra) and the *Jüdisches Lexikon* (1927–1930, A–Z), both with illustrations; articles still in copyright appear with author and the date they become free.
+
+Abbreviations are explained when you hover over them, and cited passages open in the reader. You can add your own dictionaries in DSL format (the format of GoldenDict and ABBYY Lingvo).
+
+**Search** finds phrases, wildcards and nearby words, filtered by language and book. A search for a Hebrew or Greek dictionary form also finds its inflected forms. [Concordance](docs/concordance.md) · [Tanakh clause search](docs/bhsa-clause-search.md)
+</details>
+
+<details>
+<summary><b>Notebooks and source sheets</b></summary>
+
+**Notes** holds your notebooks and source sheets. A note can contain formatted text, tags and passages from specific editions.
+
+A **source sheet** helps you prepare a lesson, a comparison or a study session:
+
+1. Take a passage from the reader, or add it by reference, such as `Deuteronomy 1:1–10` or `Deuteronomy 1:2,5,10`, and choose the edition.
+2. Add headings, your own text, commentaries and notes; place sources in the main text or in the margins.
+3. Preview the page and export it as PDF, DOCX or HTML, or share the whole project as a file.
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/current/notebooks.png" alt="Notes workspace with notebooks, a note list and two linked passages"></td>
+<td width="50%"><img src="screenshots/current/source-sheet-preview.png" alt="Print preview of a source sheet with the Hebrew and Aramaic text between two German translations"></td>
+</tr>
+</table>
+
+[Detailed workflow, formats and limits](docs/RESEARCH.md) (German)
+</details>
+
+## For research
+
+<details>
+<summary><b>Ancient Near East (COS, ANET, TUAT)</b> — parallels for every Bible chapter; references and links only, the protected translations are not included</summary>
+
+The **ANET** panel lists, for the chapter or verse you are reading, the texts of *The Context of Scripture* (COS I–IV) that the volumes connect with it: keyword, kind of text, COS location and ANET page, plus the German location in TUAT and TUAT.NF. Datings, persons, deities and subject keywords come from the volumes’ introductions and indexes; findspots appear on the map, and where a text can be read freely online (ETCSL, Oracc, CDLI, hethiter.net, papyri.info, CAL, AOT², Sachau and others) a 📖 link opens it. The catalogue of all texts can be searched by name, by period such as “9th c. BCE” and with spelling variants (Mesha/Mescha). Verses with parallels are marked 🏛 in the margin.
+
+![2 Kings 3 with the ANET panel at the Mesha inscription.](screenshots/2.11/anet.en.webp)
+</details>
+
+<details>
+<summary><b>Inscriptions and papyri</b> — which passages ancient inscriptions and papyri cite</summary>
+
+The **Inscriptions** panel shows which biblical, rabbinic, Josephus and Qumran passages are cited by CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and *Halakhah in Light of Epigraphy*, with keywords, datings, persons named, findspots on the map and links to freely readable editions. Cited verses are marked 🪨 in the margin.
+
+![Deuteronomy 6 with the inscriptions and papyri panel.](screenshots/current/inscriptions-panel.png)
+</details>
+
+Also for research: image-based Kaufmann pointing for all six orders of the Mishnah (working editions, not yet fully verified against the manuscript) and a **link search** that shows which source — book or dictionary — refers to which target.
+
+<details>
+<summary><b>Textual apparatus</b> — compare the Hebrew text with manuscripts and ancient versions</summary>
+
+Read a verse or chapter, choose witnesses and inspect the source behind every variant.
+
+| Witness | Comparison | Coverage |
+| --- | --- | --- |
+| **MA** | Aleppo text against Leningrad: consonants, vowels and word division | 39 books; losses in the Aleppo Codex marked |
+| **SMR** | Samaritan Pentateuch, Tal–Florentin, with the original notes | Torah |
+| **DSS** | Biblical Qumran scrolls, with manuscript sigla and reconstruction marks | 36 books |
+| **LXX** | CATSS notes, retroversions (the Hebrew a Greek reading presupposes) and classified Septuagint readings | 38 books; Esther as a Rahlfs reading text |
+| **Hex** | Field’s Hexapla: Aquila, Symmachus, Theodotion and the other Greek revisers | 39 books |
+| **Syr** | Peshitta word alignment and Safran’s classified readings | 39 books |
+| **Ken** | Kennicott’s readings of medieval manuscripts | 39 books |
+
+Classifications, inferred Hebrew originals (*Vorlagen*) and explanations are study aids, not a critical edition; uncertain readings stay marked, and the source is always one click away. [Apparatus traditions](docs/apparatus-traditions.md)
+
+![Genesis 1:2 with Field’s Hexapla readings for Aquila, Symmachus and Theodotion and English explanations beside the Hebrew text.](screenshots/2.11/apparatus.en.webp)
+</details>
+
+<details>
+<summary><b>Masorah</b> — 26,969 notes from 18 manuscripts, plus the Leningrad Codex on all the Prophets</summary>
+
+Browse **26,969 transcribed notes** from **1,550 published pages of 18 manuscripts**, imported from Corpus Masoreticum / BIMA. Filter by manuscript, follow verses and preview cited passages. Each Hebrew note appears together with a **German working translation**; damaged, ambiguous or incomplete places stay marked. The import covers the pages published so far, not complete editions. [Method and coverage](docs/masora-import.md) · [Source license](app/LICENSE-MASORA.md)
+
+In addition there is Safran’s own reading of the Masorah of the **Leningrad Codex** on all the Prophets: **19,329 notes** with German translation. It was transcribed from photographs with AI; doubtful readings are marked, and no specialist has reviewed it yet.
+
+![Masorah notes on Genesis 1:2 beside the Hebrew text, with cited passages and German working translations.](screenshots/2.11/masorah.en.webp)
+</details>
 
 ## Open datasets
 

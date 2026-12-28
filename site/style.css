@@ -28,12 +28,20 @@ nav.main { margin-left: auto; display: flex; gap: 20px; font-size: 15px; }
 nav.main a { color: var(--muted); text-decoration: none; }
 nav.main a:hover { color: var(--ink); }
 .lang { font-size: 14px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; text-decoration: none; }
-@media (max-width: 760px) { nav.main { display: none; } .lang { margin-left: auto; } }
+@media (max-width: 760px) {
+  header.top .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; gap: 6px 14px; }
+  .lang { margin-left: auto; }
+  nav.main { order: 3; width: 100%; margin: 0 -24px; padding: 4px 24px 10px; box-sizing: content-box; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+}
+html { scroll-padding-top: 72px; }
+@media (max-width: 760px) { html { scroll-padding-top: 100px; } }
 
 /* Einstieg */
 .hero { padding: 72px 0 40px; text-align: center; }
-.hero img.logo { width: 84px; margin: 0 auto 14px; }
-.hero h1 { font: 700 clamp(38px, 6vw, 58px)/1.1 var(--serif); margin: 0; letter-spacing: -.01em; }
+.hero .name { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 14px; font: 700 26px/1 var(--serif); }
+.hero .name .he { font-weight: 400; color: var(--accent); }
+.hero img.logo { width: 52px; height: 52px; }
+.hero h1 { font: 700 clamp(32px, 5vw, 52px)/1.12 var(--serif); margin: 0 auto; max-width: 900px; letter-spacing: -.01em; text-wrap: balance; }
 .hero h1 .he { font-weight: 400; color: var(--accent); margin-left: .2em; }
 .hero p.lead { font-size: clamp(18px, 2.2vw, 22px); color: var(--muted); max-width: 760px; margin: 18px auto 0; }
 .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: 18px 0 0; color: var(--muted); font-size: 14.5px; }
@@ -57,7 +65,7 @@ h2 + p.sub { color: var(--muted); margin: 0 0 32px; max-width: 760px; }
 h3 { font-size: 19px; margin: 0 0 6px; }
 .grid { display: grid; gap: 22px; }
 .g3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.g2 { grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 section.alt .card { background: var(--bg); }
 .card .ico { font-size: 26px; line-height: 1; margin-bottom: 10px; }
@@ -73,6 +81,18 @@ section.alt .card { background: var(--bg); }
 .gallery figure { margin: 0; }
 .gallery .img { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .gallery figcaption { text-align: left; }
+
+.note { border-left: 3px solid var(--accent-2); background: var(--accent-soft); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 15px; }
+.small { color: var(--muted); font-size: 13.5px; }
+.zoom { display: block; cursor: zoom-in; }
+.phones { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px; align-items: center; }
+.phones > img { width: 100%; max-width: 270px; margin: 0 auto; border: 8px solid #2b2118; border-radius: 34px; box-shadow: var(--shadow); }
+@media (max-width: 760px) { .phones { grid-template-columns: 1fr 1fr; gap: 18px; } .phones .txt { grid-column: 1 / -1; } .phones > img { border-width: 5px; border-radius: 22px; } section { padding: 48px 0; } .hero { padding-top: 40px; } }
+dialog.lupe { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; overflow: auto; }
+dialog.lupe::backdrop { background: rgba(20, 14, 8, .85); }
+dialog.lupe img { margin: auto; max-width: none; width: max(100%, 1100px); cursor: zoom-out; }
+@media (min-width: 1100px) { dialog.lupe { display: grid; } dialog.lupe:not([open]) { display: none; } dialog.lupe img { width: auto; max-width: 96vw; max-height: 94vh; } }
+dialog.lupe button { position: fixed; top: 12px; right: 12px; font: 600 15px var(--sans); padding: 8px 14px; border: 0; border-radius: 999px; background: #fff; color: #2b2118; cursor: pointer; }
 
 /* Download */
 .dl { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }

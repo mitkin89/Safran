@@ -1,5 +1,9 @@
 # Changelog
 
+### Unreleased
+
+- **New README and website:** the way to the browser version stands first, Urim, Tummim and the two encyclopaedias are shown, the English page is as complete as the German one, pictures can be enlarged, and phones are no longer offered an installer. New screenshots in German and English (`screenshots/2.11/`).
+
 ### New in 2.11.0
 
 - **On the phone, more room to read comments:** the header with commentators, language and text size slides away while you scroll down and comes back when you scroll up.
