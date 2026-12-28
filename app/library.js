@@ -1326,7 +1326,7 @@
   $('#togglePanel').onclick = togglePanel;
   const closeListOutside = e => { // Klick außerhalb der Bücherliste schließt sie
     if (!panelOpen || (document.documentElement.dataset.tab || 'read') !== 'read') return;
-    if (e.target.closest('aside:not(#dictPanel):not(#cmtPanel):not(#linkPanel), nav, #togglePanel, #suggest, #ctxMenu, #tip, #dheadPop, #dictSelP, dialog')) return;
+    if (e.target.closest('aside:not(#dictPanel):not(#cmtPanel):not(#linkPanel), nav, #togglePanel, #titleBox, #suggest, #ctxMenu, #tip, #dheadPop, #dictSelP, dialog')) return; // im Titelfeld: sonst rückt es beim Drücken weg, und der Klick öffnet es nicht
     // Knöpfe, Links, Auswahlfelder: erst beim Klick schließen – sonst verschiebt sich das Layout schon beim Drücken und der Klick geht ins Leere
     if (e.type !== 'click' && e.target.closest('button, a, select, label, input, summary, [role=button], .chip, [data-ref]')) return;
     panelOpen = false; applyPanel();
@@ -1860,12 +1860,13 @@
   { let startVal = '';
     const open = () => {
       if (!view || !view.group) return;
+      if (!$('#jump').hidden) { $('#jump').focus(); return; }
       startVal = $('#rTitle').textContent.replace(/\s+/g, ' ').trim();
       $('#rTitle').hidden = true; $('#jump').hidden = false; $('#jump').value = startVal; $('#jump').dataset.start = startVal; $('#jump').classList.remove('bad');
       $('#jump').focus(); $('#jump').select(); $('#jump').dispatchEvent(new Event('suggest'));
     };
     const close = () => { $('#jump').hidden = true; $('#rTitle').hidden = false; delete $('#jump').dataset.start; };
-    $('#rTitle').addEventListener('click', open);
+    $('#titleBox').addEventListener('click', e => { if (e.target !== $('#jump')) open(); }); // auch Lupe und Hinweistext
     $('#rTitle').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     $('#jump').addEventListener('keydown', async e => {
       if (e.key === 'Escape') { close(); return; }
@@ -2206,11 +2207,18 @@
     const st = $('#stick'), hd = $('header');
     if (!st || !hd) return;
     const bar=st.querySelector('.bar.compact');
-    if(bar)window.LibraryDockTabs.fitLabels(bar,'.bl',()=>{
+    const box=$('#titleBox');
+    const fits=()=>{
       const children=[...bar.children].filter(e=>!e.classList.contains('spacer')&&e.getClientRects().length);
       const gap=parseFloat(getComputedStyle(bar).columnGap)||0;
       return children.reduce((w,e)=>w+e.getBoundingClientRect().width,0)+gap*Math.max(0,children.length-1)<=bar.clientWidth+1;
-    });
+    };
+    if(bar&&box){ // zuerst fällt der Hinweistext weg, dann die Beschriftungen, erst zuletzt wird der Titel gekürzt
+      box.classList.remove('hint');box.style.flexShrink='0';
+      window.LibraryDockTabs.fitLabels(bar,'.bl',fits);
+      if(!bar.querySelector('.icon-only')){box.classList.add('hint');if(!fits())box.classList.remove('hint');}
+      box.style.flexShrink='';
+    }
     const hh = document.body.classList.contains('hd-hidden') ? 0 : hd.offsetHeight;
     document.documentElement.style.setProperty('--hdh', hd.offsetHeight + 'px');
     // Abstand zwischen Kopf und Leiste im Fluss (Innenabstand von <main>): ausgeblendet ebenfalls einsparen, sonst steht die Leiste

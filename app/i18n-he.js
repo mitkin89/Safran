@@ -1185,6 +1185,7 @@ window.I18N_HE = {
 "Hell": "בהיר",
 "Dunkel": "כהה",
 "Klicken, um zu einem Buch oder einer Stelle zu springen": "לחץ למעבר לספר או למקור",
+"Stelle, Wort, Name …": "מקור, מילה, שם …",
 "Buch oder Stelle, z. B. gen. 2:3": "ספר או מקור, למשל gen. 2:3",
 "Alle Unterpunkte öffnen/schließen": "פתיחה/סגירה של כל תתי-הקטגוריות",
 "Letzte Suchen": "חיפושים אחרונים",

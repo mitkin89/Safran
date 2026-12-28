@@ -121,9 +121,15 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 #stick .bar.compact { display: flex; align-items: center; gap: 6px; margin: 0 0 4px; flex-wrap: nowrap; } /* immer eine Zeile */
 #stick h2#rTitle { font-size: 15px; margin: 0; white-space: nowrap; flex: 0 1 auto; min-width: 10ch; max-width: 28ch; overflow: hidden; text-overflow: ellipsis; }
 #stick button, #stick select, #stick input { padding: 3px 8px; font-size: 13px; }
-#titleBox { display: flex; align-items: center; flex: 0 1 auto; min-width: 10ch; overflow: hidden; }
-#titleBox #rTitle { cursor: text; border-radius: 6px; padding: 1px 4px; }
-#titleBox #rTitle:hover { background: var(--chip); }
+/* Buchtitel = Sprungfeld: Rahmen und Lupe zeigen, dass man hier tippen kann; der Hinweistext steht nur, wenn Platz ist */
+#titleBox { display: flex; align-items: center; gap: 7px; flex: 0 1 auto; min-width: 12ch; overflow: hidden; box-sizing: border-box; min-height: 28px; padding: 0 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); cursor: text; }
+#titleBox:hover, #titleBox:focus-within { border-color: var(--accent); }
+#titleBox:focus-within { box-shadow: 0 0 0 1px var(--accent); }
+#titleBox:has(#jump.bad:not([hidden])) { border-color: var(--warn); box-shadow: 0 0 0 1px var(--warn); }
+#titleBox::before { content: ''; flex: 0 0 13px; height: 13px; background: var(--muted); -webkit-mask: var(--lupe) center / contain no-repeat; mask: var(--lupe) center / contain no-repeat; --lupe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E"); }
+#titleBox #rTitle { cursor: text; padding: 1px 0; outline: none; }
+#stick #titleBox #jump { border: 0; outline: 0; background: none; box-shadow: none; padding: 3px 0; }
+#titleBox.hint:has(#jump[hidden])::after { content: attr(aria-label); flex: 0 0 auto; margin-inline-start: 6px; color: var(--muted); font-size: 12.5px; white-space: nowrap; }
 #stick #rTitle small { font-weight: 500; }
 #jump { width: 230px; flex: 0 1 230px; min-width: 120px; }
 .vi { font-size: 12px; }

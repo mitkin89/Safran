@@ -2325,7 +2325,7 @@
     'Reihenfolge der Notizen': 'Order of the notes', 'Reihenfolge: manuell': 'Order: manual', 'Neueste zuerst': 'Newest first', 'Nach Farbe': 'By color', 'Nach Buch': 'By book',
     'Nach Farbe filtern': 'Filter by color', 'Nach oben schieben': 'Move up', 'Nach unten schieben': 'Move down', '{#} von {#}': '{} of {}',
     'Darstellung': 'Appearance', 'Erscheinungsbild: automatisch (System), hell oder dunkel': 'Appearance: automatic (system), light or dark', 'Automatisch': 'Automatic', 'Hell': 'Light', 'Dunkel': 'Dark',
-        'Klicken, um zu einem Buch oder einer Stelle zu springen': 'Click to jump to a book or passage', 'Buch oder Stelle, z. B. gen. 2:3': 'Book or passage, e.g. gen. 2:3',
+        'Klicken, um zu einem Buch oder einer Stelle zu springen': 'Click to jump to a book or passage', 'Stelle, Wort, Name …': 'Passage, word, name …', 'Buch oder Stelle, z. B. gen. 2:3': 'Book or passage, e.g. gen. 2:3',
     'Alle Unterpunkte öffnen/schließen': 'Open/close all subcategories',
     'Ausgewählte Verse: {}': 'Selected verses: {}', 'Alle Verse zeigen': 'Show all verses',
     'Ausgewählte Stellen': 'Selected passages', 'Ereignisse': 'Events', 'Stellen zum Ort in der Nähe': 'Passages for the nearby place', 'Alle Stellen öffnen': 'Open all passages', 'Erwähnt in weiteren Abschnitten': 'Mentioned in further sections', 'Schrift kleiner': 'Smaller text', 'Schrift größer': 'Larger text', 'Im Leser öffnen': 'Open in reader', 'Mit Übersetzung': 'With translation', 'Alles kopieren': 'Copy all', 'Nicht gefunden: {}': 'Not found: {}', 'Zum Lesen öffnen': 'Open in reader',
