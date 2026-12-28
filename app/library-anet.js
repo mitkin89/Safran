@@ -105,6 +105,7 @@ function create(host) {
   // Einträge eines Kapitels (optional nur die, die einen Vers berühren); null = Daten noch nicht geladen
   function entries(key, v) { const d = data(); if (!d) return null; return (d.refs[key] || []).filter(e => covers(e, v)); }
   // Suchvergleich: ohne Diakritika, sch/sh/š → s, ß → ss, ä/ae usw. gleich
+  const has = (hay, q) => window.AnetExternal.has(hay, q);
   const fold = x => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u').replace(/sch|sh/g, 's').replace(/[ʾʿ'’`]/g, '').replace(/ḫ|kh/g, 'h');
   const docOf = id => (data()?.docs[id]) || ['', '', '', '', '', 0];
   const verseLabel = e => e[0] === 0 ? I18N.t('ganzes Kapitel') : e[1] === 999 ? I18N.t('ab V. {}', e[0]) : e[1] > e[0] ? `${e[0]}–${e[1]}` : String(e[0]);
@@ -234,10 +235,10 @@ function create(host) {
       // Zeitraum statt Text („9. Jh. v.“, „1200–1000 v.“): Texte, deren belegte Datierung sich damit überschneidet
       const span = /\d/.test(qCat) && /J[ht]\.|\bv\.|^\s*\d{3,4}\s*(?:[–-]\s*\d{1,4})?\s*$/.test(qCat) && window.Dating ? window.Dating.parse(qCat) : null;
       const inSpan = d => { const r = d && window.Dating.parse(d); return !!r && r[0] <= span[1] && r[1] >= span[0]; };
-      const hit = span ? ids.filter(id => inSpan(ctxOf('t', id)?.[0]) || tuText(id)[7].some(c => inSpan(ctxOf('c', c)?.[0]))) : exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], tuTitle(t), t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
+      const hit = span ? ids.filter(id => inSpan(ctxOf('t', id)?.[0]) || tuText(id)[7].some(c => inSpan(ctxOf('c', c)?.[0]))) : exact.length ? exact : ids.filter(id => { const t = tuText(id); return has(fold([t[0], t[1], t[2], tuTitle(t), t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')), qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
-      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && (span ? inSpan(ctxOf('c', c)?.[0]) : fold(cosHay(c)).includes(qf)));
+      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && (span ? inSpan(ctxOf('c', c)?.[0]) : has(fold(cosHay(c)), qf)));
       const n = hit.length + cosHit.length;
       const sig = ++onomaSig, m = matcher(qCat);
       if (window.LibraryOnomasticon && m) {
@@ -350,8 +351,8 @@ function create(host) {
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
     const q = qChap.toLowerCase();
     let list = entries(key, only ? v : null), tlist = tuEntries(key, only ? v : null);
-    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ctxHayAll('c', e[2]), ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
-    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], tuTitle(t), t[3], t[4], 'tuat', ctxHayAll('t', e[2]), ...(t[7] || []).map(c => ctxHayAll('c', c))].join(' ').toLowerCase().includes(q); });
+    if (q) list = list.filter(e => { const d = docOf(e[2]); return has([e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ctxHayAll('c', e[2]), ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase(), q); });
+    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return has([t[0], t[2], tuTitle(t), t[3], t[4], 'tuat', ctxHayAll('t', e[2]), ...(t[7] || []).map(c => ctxHayAll('c', c))].join(' ').toLowerCase(), q); });
     const arts = new Map(); for (const e of list) if (e[8]) arts.set(e[8], (arts.get(e[8]) || 0) + 1);
     if (art && !arts.has(art)) art = '';
     if (art) list = list.filter(e => e[8] === art);

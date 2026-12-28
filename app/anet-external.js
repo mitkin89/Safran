@@ -25,5 +25,7 @@ function current(value){
  }
  return u.href;
 }
-const api={allowed,current};if(typeof module==='object'&&module.exports)module.exports=api;else root.AnetExternal=api;
+// Suchwort im Text; eine COS-Nummer wie „1.32“ zählt nur als ganze Nummer, nicht als Teil von „11.32“
+function has(hay,q){return /^\d+\.\d+[a-z]?$/.test(q)?new RegExp('(?<!\\d|\\d\\.)'+q.replace('.','\\.')).test(hay):hay.includes(q);}
+const api={allowed,current,has};if(typeof module==='object'&&module.exports)module.exports=api;else root.AnetExternal=api;
 })(typeof window==='object'?window:globalThis);

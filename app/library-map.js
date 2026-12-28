@@ -496,22 +496,27 @@ window.LibraryMap = (() => {
   // Ohne Aufruf aus einem Reiter: was laut Ortsregister (place-texts.js, tools/entities) an diesem biblischen Ort gefunden wurde
   let placeTextsLoading = null;
   function mapPlaceTexts(i) {
-    const P = window.PLACE_TEXTS;
-    if (!P) { placeTextsLoading ||= window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS).then(() => { if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
-    const e = P[i]; if (!e) return '';
-    const items = [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)]; if (!items.length) return '';
+    const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS;
+    if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
+    const e = P[i], found = e ? [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)] : [];
+    return mapTextRows('Hier gefunden', found) + mapMentions(i);
+  }
+  function mapTextRows(head, items, tip = '') {
+    if (!items.length) return '';
     const X = window.Xref, pre = { cos: 'COS ', tuat: '', inscr: '' };
     const row = tg => { const [sch, key] = [tg.slice(0, tg.indexOf(':')), tg.slice(tg.indexOf(':') + 1)], l = X ? X.label(tg) : key, [sig, title] = l === key ? [pre[sch] + key, ''] : [l.split(' · ')[0], l.split(' · ').slice(1).join(' · ')];
       return `<div class="mapText" data-xref="${host.esc(tg)}" title="${host.esc(I18N.t('Im Reiter zeigen'))}"><b>${host.esc(sig)}</b> <i>${host.esc(title)}</i></div>`; };
-    return `<div class="sub"><b>${host.esc(I18N.t('Hier gefunden'))}</b> <span class="n">${items.length}</span></div><div class="mapTexts">${items.slice(0, 15).map(row).join('')}${items.length > 15 ? `<div class="muted">… ${items.length - 15}</div>` : ''}</div>`;
+    return `<div class="sub"${tip ? ` title="${host.esc(I18N.t(tip))}"` : ''}><b>${host.esc(I18N.t(head))}</b> <span class="n">${items.length}</span></div><div class="mapTexts">${items.slice(0, 15).map(row).join('')}${items.length > 15 ? `<div class="muted">… ${items.length - 15}</div>` : ''}</div>`;
   }
+  // Texte, die den Ort nennen, aber anderswo gefunden wurden (place-mentions.js, tools/entities/build_mentions.cjs)
+  const mapMentions = i => mapTextRows('Hier erwähnt', ((window.PLACE_MENTIONS || {})[i] || []).map(k => 'cos:' + k), 'Altorientalische Texte, die diesen Ort nennen, aber anderswo gefunden wurden. Die Liste ist nicht vollständig.');
   // In der Ortsliste: Funde an den gezeigten Orten – bei einem einzigen Ort gleich die ganze Liste, sonst je Ort die Zahl
   function mapListFinds(list) {
     if (list.length === 1) return mapPlaceTexts(list[0].i);
-    const P = window.PLACE_TEXTS; if (!P) { mapPlaceTexts(-1); return ''; }
-    const n = i => { const e = P[i]; return e ? e[0].length + e[1].length + e[2].filter(k => !/ Einl\./.test(k)).length : 0; };
-    const xs = list.filter(c => n(c.i)); if (!xs.length) return '';
-    return `<div class="sub"><b>${host.esc(I18N.t('Funde an diesen Orten'))}</b></div><div class="chips">${xs.map(c => `<span class="chip" data-i="${c.i}" title="${host.esc(I18N.t('Ort wählen, um die Funde zu sehen'))}">${mapName(c.i)} <span class="n">${n(c.i)}</span></span>`).join('')}</div>`;
+    const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS; if (!P || !M) { mapPlaceTexts(-1); return ''; }
+    const row = (head, tip, n) => { const xs = list.filter(c => n(c.i)); return xs.length ? `<div class="sub"><b>${host.esc(I18N.t(head))}</b></div><div class="chips">${xs.map(c => `<span class="chip" data-i="${c.i}" title="${host.esc(I18N.t(tip))}">${mapName(c.i)} <span class="n">${n(c.i)}</span></span>`).join('')}</div>` : ''; };
+    return row('Funde an diesen Orten', 'Ort wählen, um die Funde zu sehen', i => { const e = P[i]; return e ? e[0].length + e[1].length + e[2].filter(k => !/ Einl\./.test(k)).length : 0; })
+      + row('In altorientalischen Texten erwähnt', 'Ort wählen, um die Texte zu sehen', i => (M[i] || []).length);
   }
   function mapOverTexts(i) {
     const xs = MP.over && MP.over.siteTexts && MP.over.siteTexts[i]; if (!xs || !xs.length) return mapPlaceTexts(i);

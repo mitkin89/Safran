@@ -21,7 +21,9 @@ test('Namen in „Urim“: vorhandene COS-Nummern, je Absatz einmal, nur mit pas
   assert.deepEqual(run('Nach § 142 bei Hammurabi, so auch Hammurabi später.'), ['2.131']);
   assert.deepEqual(run('Hammurabi eroberte Mari.'), []); assert.deepEqual(run('von Mescha bis Sefar'), []);
   assert.deepEqual(run('König Mescha von Moab'), ['2.23']);
-  assert.deepEqual(run('in den Ächtungstexten (Kitchen)'), ['1.32']); assert.deepEqual(run('eine Festung bei Jawne-Jam'), ['3.41']); assert.deepEqual(run('Papyrus Anastasi III und VI'), ['3.3']); assert.deepEqual(run('Achiram, Sohn Binjamins'), []);
+  assert.deepEqual(run('in den Ächtungstexten (Kitchen)'), ['1.32']); assert.deepEqual(run('in den jüngeren Ächtungstexten (Brüsseler Gruppe, E6; ANET, S. 329)'), []); assert.deepEqual(ids('(Brüsseler Gruppe, E6; ANET, S. 329)'), []); assert.ok(ids('ANET, S. 329')[0][1].includes('1.32'));
+  assert.ok(E.has('cos 1.32 execration', '1.32') && E.has('1.32a', '1.32') && !E.has('p. 11.32', '1.32') && !E.has('2.1.32', '1.32') && E.has('gilgamesch', 'gilga'));
+  assert.deepEqual(run('eine Festung bei Jawne-Jam'), ['3.41']); assert.deepEqual(run('Papyrus Anastasi III und VI'), ['3.3']); assert.deepEqual(run('Achiram, Sohn Binjamins'), []);
   assert.deepEqual(run('In den hethitischen Staatsverträgen und in hethitischen Verträgen'), ['2.17B']); assert.deepEqual(run('Ein hethitischer Vertrag (Tudchalija IV. mit Ulmi-Teschup)'), []);
   assert.deepEqual(run('In Ugarit wird der Palast des Wettergottes aus Gold gebaut'), ['1.86']); assert.deepEqual(run('In Ugarit kennt man Befehlshaber über tausend'), []);
   assert.deepEqual(run('Auch phönizische und ammonitische Inschriften kennen die Wendung'), []); assert.deepEqual(run('Eine ammonitische Inschrift spricht vom König'), ['2.25']);
@@ -42,4 +44,8 @@ test('Orte zu „Urim“: vfv-orte.js ist aktuell, jeder Absatz und jeder Ort vo
   }
   const tsv = fs.readdirSync(path.join(root, 'tools/vers-fuer-vers/orte')).flatMap(f => fs.readFileSync(path.join(root, 'tools/vers-fuer-vers/orte', f), 'utf8').split('\n').filter(l => l && l[0] !== '#'));
   assert.equal(n, tsv.length);
+});
+test('Kommentare: ein nicht geschlossenes <i> bleibt in seinem Abschnitt', () => {
+  const w = {}; new Function('window', fs.readFileSync(path.join(root, 'library-commentary.js'), 'utf8'))(w); const c = w.LibraryCommentary.closeTags;
+  assert.equal(c('<i>a <b>b</b><br>c'), '<i>a <b>b</b><br>c</i>'); assert.equal(c('a</i> b'), 'a b'); assert.equal(c('<b>a<i>b</b>c</i>'), '<b>a<i>b</b>c</i>'); assert.equal(c('<img src="x"><small class="g">x</small>'), '<img src="x"><small class="g">x</small>');
 });
