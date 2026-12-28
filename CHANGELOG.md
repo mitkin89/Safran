@@ -1,5 +1,9 @@
 # Changelog
 
+### Unreleased
+
+- **On the phone, the sheet goes all the way up:** pull the handle to the top and comments, overview and the other panels fill the screen, covering the top bar; pull down to go back.
+
 ### New in 2.11.0
 
 - **On the phone, more room to read comments:** the header with commentators, language and text size slides away while you scroll down and comes back when you scroll up.
