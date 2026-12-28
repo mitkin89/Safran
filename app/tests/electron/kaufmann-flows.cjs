@@ -6,17 +6,17 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  async function choose(rels){
   await js("document.querySelector('#verBox').open=true");
   for(let n=0;n<12;n++){
-   const change=await js(`(()=>{const wanted=${JSON.stringify(rels)},a=[...document.querySelectorAll('#verList input')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)}));return a.find(x=>x.want&&!x.checked)||a.find(x=>!x.want&&x.checked);})()`);
+   const change=await js(`(()=>{const wanted=${JSON.stringify(rels)},a=[...document.querySelectorAll('#verList input[data-rel]')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)}));return a.find(x=>x.want&&!x.checked)||a.find(x=>!x.want&&x.checked);})()`);
    if(!change)break;
-   await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(change.rel)});c.click();}new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);
-   await waitFor("document.querySelectorAll('#rOut .row.head > div:not(.lab)').length===document.querySelectorAll('#verList input:checked').length",'version change loaded');
+   await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(change.rel)});c.click();}new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);
+   await waitFor("document.querySelectorAll('#rOut .row.head > div:not(.lab)').length===document.querySelectorAll('#verList input[data-rel]:checked').length",'version change loaded');
   }
   await js("document.querySelector('#verBox').open=false");
  }
  for(const d of sources){
   const rel=JSON.stringify(d.entry.rel);
   await book(d.title);
-  await waitFor(`document.querySelector('#rTitle')?.textContent.includes(${JSON.stringify(d.title)})&&[...document.querySelectorAll('#verList input')].some(c=>c.dataset.rel===${rel})`,'Kaufmann available '+d.title);
+  await waitFor(`document.querySelector('#rTitle')?.textContent.includes(${JSON.stringify(d.title)})&&[...document.querySelectorAll('#verList input[data-rel]')].some(c=>c.dataset.rel===${rel})`,'Kaufmann available '+d.title);
   await choose([d.entry.rel]);
   await waitFor(`document.querySelector('#rOut .cell[data-rel='+CSS.escape(${rel})+'] .txt')`,'Kaufmann selected');
   assert(await js("document.querySelector('#rOut .head').textContent.includes('Kaufmann A50')"),'named edition in header');

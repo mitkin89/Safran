@@ -7,9 +7,9 @@ module.exports=async({js,waitFor,book,win})=>{
  assert(await js("![...document.querySelector('#rOut .mgi-grid').querySelectorAll('.mgi-piece[data-mgi-he]')].some(g=>/verpflichtet/i.test(g.textContent))"),'permission is not linked as obligation');
  assert(await js("document.querySelector('#rOut').textContent.includes('Erlaubnis')&&document.querySelector('#rOut').textContent.includes('Randnachtrag')"),'context reasons remain visible in details');
  // Keep one image-pointed Hebrew edition for the interlinear reading layout.
- for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
+ for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input[data-rel]:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
  assert(await js("document.querySelectorAll('#rOut .mgi-grid .mgi-label').length>=2"));
- assert(await js("![...document.querySelectorAll('#verList input')].some(c=>/Be.eri/i.test(c.dataset.rel))"),'no Be’eri reading edition');
+ assert(await js("![...document.querySelectorAll('#verList input[data-rel]')].some(c=>/Be.eri/i.test(c.dataset.rel))"),'no Be’eri reading edition');
  const attribution='.mgi-grid[data-mgi-ref="1:1"] .mgi-piece[data-mgi-version="hoffmann"][data-mgi-display-he="14"].mgi-addition';
  assert(await js(`{const a=document.querySelector('${attribution}');a?.textContent==='(Dies sind die)'&&!a.hasAttribute('data-mgi-he')&&a.closest('.mgi-cell').querySelector('[data-mgi-he="14,15"]')?.textContent==='Worte des'}`),'The parenthesis is displayed with the attribution to Eliezer');
  await js(`document.querySelector('${attribution}').click()`);
@@ -49,11 +49,11 @@ module.exports=async({js,waitFor,book,win})=>{
   if(scope.name==='Kodashim'||scope.name==='Tahorot'){
    // These tractates can open multiple Hebrew editions. Check the image-pointed edition by itself.
    const imageEdition='pointing read from the manuscript images';
-   await js(`{const wanted=[...document.querySelectorAll('#verList input')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
-   const loadedSelection="([...document.querySelectorAll('#rOut .row.head [data-hv]')].flatMap(e=>JSON.parse(e.dataset.hv)).length===document.querySelectorAll('#verList input:checked').length)";
+   await js(`{const wanted=[...document.querySelectorAll('#verList input[data-rel]')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
+   const loadedSelection="([...document.querySelectorAll('#rOut .row.head [data-hv]')].flatMap(e=>JSON.parse(e.dataset.hv)).length===document.querySelectorAll('#verList input[data-rel]:checked').length)";
    await waitFor(loadedSelection,title+' loaded Hebrew editions');
-   for(const rel of await js(`[...document.querySelectorAll('#verList input:checked')].map(e=>e.dataset.rel).filter(rel=>!rel.includes(${JSON.stringify(imageEdition)}))`)){
-    await js(`[...document.querySelectorAll('#verList input:checked')].find(e=>e.dataset.rel===${JSON.stringify(rel)}).click()`);
+   for(const rel of await js(`[...document.querySelectorAll('#verList input[data-rel]:checked')].map(e=>e.dataset.rel).filter(rel=>!rel.includes(${JSON.stringify(imageEdition)}))`)){
+    await js(`[...document.querySelectorAll('#verList input[data-rel]:checked')].find(e=>e.dataset.rel===${JSON.stringify(rel)}).click()`);
     await waitFor(loadedSelection,title+' reloaded selected edition');
    }
    await waitFor(`document.querySelector('.mgi-grid[data-mgi-title="'+${JSON.stringify(title)}+'"]')`,title+' single image-pointed edition');

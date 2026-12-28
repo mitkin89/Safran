@@ -4,8 +4,8 @@ module.exports=async({docs,js,waitFor,book})=>{
  const requests=[],{ipcMain}=require('electron');ipcMain.removeHandler('dict:lookup');ipcMain.handle('dict:lookup',(_e,q,only)=>{requests.push({q,only});return {results:[]};});
  let total=0,chapters=0;
  for(const title of M.titles){const source=[...docs.values()].find(d=>d.entry.title===title&&d.entry.versionTitle===D.edition);assert(source);
- await book(title);await waitFor(`[...document.querySelectorAll('#verList input')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)})`,'Kaufmann edition '+title);
- await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)});if(!c.checked)c.click();}`);
+ await book(title);await waitFor(`[...document.querySelectorAll('#verList input[data-rel]')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)})`,'Kaufmann edition '+title);
+ await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)});if(!c.checked)c.click();}`);
  for(let c=0;c<D.sources[title].chapters.length;c++){
  await js(`document.querySelector('#rSection').value=${c};document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))`);
  await waitFor(`document.querySelectorAll('#rOut .cell[data-mishnah-morph][data-mci-vocalized][data-mishnah-morph-state=matched]').length===${D.sources[title].chapters[c].length}`,'decoration '+title+' '+(c+1));
@@ -27,7 +27,7 @@ module.exports=async({docs,js,waitFor,book})=>{
  let cardTitle=null,cardChapter=null;
  async function meaningAt(title,ch,m,token,expected){
   if(cardTitle!==title){await book(title);cardTitle=title;cardChapter=null;}const rel=D.sources[title].rel;
-  await waitFor(`[...document.querySelectorAll('#verList input')].some(e=>e.dataset.rel===${JSON.stringify(rel)})`,'context edition');
+  await waitFor(`[...document.querySelectorAll('#verList input[data-rel]')].some(e=>e.dataset.rel===${JSON.stringify(rel)})`,'context edition');
   if(cardChapter!==ch){await js(`document.querySelector('#rSection').value=${ch-1};document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))`);cardChapter=ch;}
   await waitFor(`document.querySelectorAll('#rOut .cell[data-mishnah-morph][data-mci-vocalized][data-mishnah-morph-state=matched]').length===${D.sources[title].chapters[ch-1].length}`,'context chapter');
   await js(`document.querySelector('#rOut .row[data-l="${m}"] .cell[data-mishnah-morph]').querySelectorAll('.mhw')[${token-1}].click()`);

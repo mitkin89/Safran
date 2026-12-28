@@ -3,7 +3,7 @@ const assert = require('node:assert/strict'), fs = require('node:fs/promises');
 module.exports = async ({win,js,waitFor,book}) => {
  assert.deepEqual(await js("[...document.querySelectorAll('#tree .lib-item')].map(a=>a.textContent).filter(t=>t.startsWith('Makkabäer')).map(t=>t.split('ספר')[0].trim())"), ['Makkabäer I','Makkabäer II','Makkabäer III','Makkabäer IV']);
  await book('Makkabäer I');
- await waitFor("document.querySelector('#rTitle').textContent.includes('Makkabäer I') && document.querySelectorAll('#verList input').length===4", 'Vier Fassungen in einem Werk');
+ await waitFor("document.querySelector('#rTitle').textContent.includes('Makkabäer I') && document.querySelectorAll('#verList input[data-rel]').length===4", 'Vier Fassungen in einem Werk');
  assert(await js("document.querySelector('#verList').textContent.includes('Standardtext · Kahana')"));
  await js("{const box=document.querySelector('#verBox');box.open=true;const greek=[...document.querySelectorAll('#verList .voption')].find(e=>e.textContent.includes('Septuaginta (Rahlfs)')).querySelector('input');if(!greek.checked)greek.click();}");
  await waitFor("(document.querySelector('.aligned-passages')||document.querySelector('.independent-columns')) && document.querySelector('#rOut').textContent.includes('Ἀλέξανδρος')", 'Griechisch und deutsche Quelle bleiben verfügbar');

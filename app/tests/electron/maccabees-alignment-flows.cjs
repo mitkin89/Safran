@@ -7,12 +7,12 @@ module.exports=async({win,js,waitFor,book})=>{
  async function choose(rels){
   await js("document.querySelector('#verBox').open=true");
   for(let n=0;n<16;n++){
-   const change=await js(`(()=>{const wanted=${JSON.stringify(rels)},options=[...document.querySelectorAll('#verList input')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)}));return options.find(x=>x.want&&!x.checked)||options.find(x=>!x.want&&x.checked);})()`);
+   const change=await js(`(()=>{const wanted=${JSON.stringify(rels)},options=[...document.querySelectorAll('#verList input[data-rel]')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)}));return options.find(x=>x.want&&!x.checked)||options.find(x=>!x.want&&x.checked);})()`);
    if(!change)break;
-   await js(`document.querySelectorAll('#verList input').forEach(c=>{if(c.dataset.rel===${JSON.stringify(change.rel)})c.click()});new Promise(resolve=>requestAnimationFrame(resolve))`);
-   await waitFor("document.querySelectorAll('#rOut .row.head > div:not(.lab)').length===document.querySelectorAll('#verList input:checked').length",'version load completed');
+   await js(`document.querySelectorAll('#verList input[data-rel]').forEach(c=>{if(c.dataset.rel===${JSON.stringify(change.rel)})c.click()});new Promise(resolve=>requestAnimationFrame(resolve))`);
+   await waitFor("document.querySelectorAll('#rOut .row.head > div:not(.lab)').length===document.querySelectorAll('#verList input[data-rel]:checked').length",'version load completed');
   }
-  await waitFor(`document.querySelector('#rOut .aligned-passages.canonical-verses') && document.querySelectorAll('#verList input:checked').length===${rels.length}`,'checked canonical source set');
+  await waitFor(`document.querySelector('#rOut .aligned-passages.canonical-verses') && document.querySelectorAll('#verList input[data-rel]:checked').length===${rels.length}`,'checked canonical source set');
   await js("document.querySelector('#verBox').open=false");
  }
  function coverage(sources){return sources.map(()=>new Map());}

@@ -6,10 +6,10 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  async function chapter(ch){await js(`document.querySelector('#rSection').value=${ch-1};document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))`);await waitFor(`document.querySelectorAll('#rOut .cell[data-mishnah-morph][data-mishnah-morph-ready]').length===${D.sources[title].chapters[ch-1].length}`,'source-bound word decoration '+ch);}
  async function word(ref){await chapter(ref.ch);await js(`document.querySelector('#rOut .row[data-l="${ref.m}"] .cell[data-mishnah-morph]').querySelectorAll('.mhw')[${ref.i}].click()`);await waitFor("document.querySelector('#mishnahMorphPopup')",'word popup');}
  function find(status){for(let c=0;c<D.sources[title].chapters.length;c++)for(let m=0;m<D.sources[title].chapters[c].length;m++)for(let i=0;i<D.sources[title].chapters[c][m].length;i++){const f=D.forms[D.sources[title].chapters[c][m][i]];if(f.status===status)return {ch:c+1,m:m+1,i,word:f.word,analyses:f.analyses};}return null;}
- await book(title);await waitFor(`[...document.querySelectorAll('#verList input')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)})`,'Mishnah editions');
- await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)});if(!c.checked)c.click();}`);
+ await book(title);await waitFor(`[...document.querySelectorAll('#verList input[data-rel]')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)})`,'Mishnah editions');
+ await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)});if(!c.checked)c.click();}`);
  await waitFor("document.querySelector('#rOut .cell[data-mishnah-morph]')",'named vocalized edition selected');
- for(let i=0;i<3;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>c.dataset.rel.startsWith('digital-mishnah/'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);}
+ for(let i=0;i<3;i++){const rel=await js("[...document.querySelectorAll('#verList input[data-rel]:checked')].find(c=>c.dataset.rel.startsWith('digital-mishnah/'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);}
  await waitFor("document.querySelector('#rOut .mhw')",'Mishnah morphology ready');
  let total=0;
  for(let c=0;c<D.sources[title].chapters.length;c++){

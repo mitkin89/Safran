@@ -6,9 +6,9 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  await book(title);await waitFor("document.querySelector('#rTitle').textContent.includes('Mishnah Berakhot')",'Berakhot');
  const rels=[derived.entry.rel,legacy.entry.rel];
  for(let n=0;n<8;n++){
-  const change=await js(`(()=>{const wanted=${JSON.stringify(rels)};return [...document.querySelectorAll('#verList input')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)})).find(x=>x.want&&!x.checked)||[...document.querySelectorAll('#verList input')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)})).find(x=>!x.want&&x.checked)})()`);
+  const change=await js(`(()=>{const wanted=${JSON.stringify(rels)};return [...document.querySelectorAll('#verList input[data-rel]')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)})).find(x=>x.want&&!x.checked)||[...document.querySelectorAll('#verList input[data-rel]')].map(c=>({rel:c.dataset.rel,checked:c.checked,want:wanted.includes(c.dataset.rel)})).find(x=>!x.want&&x.checked)})()`);
   if(!change)break;
-  await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(change.rel)});c.click();}new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))`);
+  await js(`{const c=[...document.querySelectorAll('#verList input[data-rel]')].find(c=>c.dataset.rel===${JSON.stringify(change.rel)});c.click();}new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))`);
  }
  async function chapter(c){await js(`document.querySelector('#rSection').value='${c-1}';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))`);await waitFor(`document.querySelectorAll('#rOut .cell[data-mishnah-morph-ready]').length===${D.sources[title].chapters[c-1].length*2}`,'both editions chapter '+c).catch(async e=>{console.error(await js("[...document.querySelectorAll('#rOut .cell')].map(c=>({rel:c.dataset.rel,state:c.dataset.mishnahMorphState,ready:c.dataset.mishnahMorphReady,edition:c.dataset.mciEdition,words:c.querySelectorAll('.mhw').length}))"));throw e;});}
  let units=0,cards=0,open=0,legacyCards=0;

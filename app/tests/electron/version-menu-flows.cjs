@@ -12,7 +12,7 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#verList .vname')].some(n=>n.getBoundingClientRect().height>parseFloat(getComputedStyle(n).lineHeight)*1.5)"),'Lange Namen brechen mehrzeilig um');
  assert(await js("!document.querySelector('#verList [data-csv],#verList [data-rl]')"),'Keine Dateiverwaltung im Versionsmenü');
  assert(await js("document.querySelector('#verSummary').textContent.trim().endsWith('/'+document.querySelectorAll('#verList input[data-rel]').length)"),'Versionszähler zählt die sichtbaren Ausgaben');
- assert(await js("![...document.querySelectorAll('#verList input')].some(b=>b.dataset.rel.endsWith('/merged.json'))"),'Zusammengeführte Fassungen durch Ausgaben ersetzt');
+ assert(await js("![...document.querySelectorAll('#verList input[data-rel]')].some(b=>b.dataset.rel.endsWith('/merged.json'))"),'Zusammengeführte Fassungen durch Ausgaben ersetzt');
  assert(await js("document.querySelector('#verList .voption .vname').textContent.startsWith('Westminster')"),'Westminster zuerst');
  assert(await js("document.querySelector('#verList .voption .vmorph')"),'Westminster mit Morphologie');
  assert(await js("[...document.querySelectorAll('#verList .voption')].filter(l=>/Aleppo|Qumran|Samaritanischer Pentateuch|Peshitta|Septuaginta/.test(l.querySelector('.vname').textContent)&&!l.textContent.includes('englische Übersetzung')).every(l=>l.querySelector('.vmorph'))"),'Morphologie in unterstützten Textzeugen gekennzeichnet');

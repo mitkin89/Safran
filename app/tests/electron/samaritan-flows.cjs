@@ -9,7 +9,7 @@ module.exports=async function run({docs,win,js,waitFor,book}){
   await waitFor("[...document.querySelectorAll('#tree .lib-item')].some(n=>n.dataset.key.endsWith('¦Genesis'))",'Bibliothek mit Samaritanus');
   await book('Genesis');
   const select=async(prefix='document')=>js(`{const d=${prefix};const c=[...d.querySelectorAll('#verList input[data-rel]')].find(n=>n.dataset.rel.includes('Samaritanischer Pentateuch'));if(!c)throw Error('Samaritanische Fassung fehlt');if(!c.checked){c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}));}}`);
-  await waitFor("[...document.querySelectorAll('#verList input')].some(n=>n.dataset.rel?.includes('Samaritanischer Pentateuch'))",'Samaritanische Fassungswahl');
+  await waitFor("[...document.querySelectorAll('#verList input[data-rel]')].some(n=>n.dataset.rel?.includes('Samaritanischer Pentateuch'))",'Samaritanische Fassungswahl');
   const clickWord=async(id,prefix='document')=>{
     // Programmatic clicks must wait for the word to be visible and layout scroll
     // events to finish, just as a real pointer click does after changing editions.
@@ -77,7 +77,7 @@ module.exports=async function run({docs,win,js,waitFor,book}){
   await js("document.querySelector('nav [data-tab=read]').click();if(document.querySelector('#pane2').hidden)document.querySelector('#splitBtn').click()");
   await waitFor("[...document.querySelector('#pane2').contentDocument.querySelectorAll('#tree .lib-item')].some(n=>n.dataset.key.endsWith('¦Genesis'))",'Zweites Fenster mit Samaritanus');
   await book('Genesis',"document.querySelector('#pane2').contentDocument");
-  await waitFor("[...document.querySelector('#pane2').contentDocument.querySelectorAll('#verList input')].some(n=>n.dataset.rel?.includes('Samaritanischer Pentateuch'))",'Fassungswahl im zweiten Fenster');
+  await waitFor("[...document.querySelector('#pane2').contentDocument.querySelectorAll('#verList input[data-rel]')].some(n=>n.dataset.rel?.includes('Samaritanischer Pentateuch'))",'Fassungswahl im zweiten Fenster');
   await select("document.querySelector('#pane2').contentDocument");
   await waitFor("document.querySelector('#pane2').contentDocument.querySelector('#rOut .w[data-l=\"sp:405429\"]')",'Samaritanischer Text im zweiten Fenster');
   await clickWord('sp:405429',"document.querySelector('#pane2').contentDocument");
