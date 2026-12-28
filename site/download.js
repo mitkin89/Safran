@@ -5,6 +5,9 @@
   var de = (document.documentElement.lang || 'de').slice(0, 2) === 'de';
   var ua = navigator.userAgent || '', plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
   var os = /Mac/i.test(plat) || /Mac OS X/.test(ua) ? 'mac' : /Win/i.test(plat) || /Windows/.test(ua) ? 'win' : /Linux|X11/i.test(plat + ua) ? 'linux' : '';
+  // Am Handy und Tablet lässt sich die App nicht installieren: dort führt der Knopf nur zum Abschnitt „Download“
+  var handy = /Android|iPhone|iPad|iPod/i.test(ua) || (os === 'mac' && navigator.maxTouchPoints > 1);
+  if (handy) os = '';
   var LABEL = { mac: 'macOS', win: 'Windows', linux: 'Linux' };
   // Welche Datei gehört zu welchem System (Reihenfolge = Empfehlung)
   var PICK = {
@@ -14,6 +17,7 @@
   };
   var size = function (b) { return (b / 1048576).toFixed(0) + ' MB'; };
   var main = document.getElementById('dl-main');
+  if (main && handy) { main.textContent = de ? 'Für den Computer herunterladen' : 'Download for your computer'; main.href = '#download'; }
   if (main && os) main.textContent = (de ? 'Download für ' : 'Download for ') + LABEL[os];
   fetch('https://api.github.com/repos/' + REPO + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })

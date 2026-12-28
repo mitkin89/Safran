@@ -1,5 +1,7 @@
 # Safran – all features
 
+Safran also runs in the browser, on the phone too: [safran.talmud.de](https://safran.talmud.de). What follows describes the desktop app; most of it works the same way in the browser.
+
 The short version is in the [README](../README.md). This page lists everything, grouped by area. Menu and button labels are given as they appear in the German interface, which is the original; the English and Hebrew interfaces translate them.
 
 ## Library and download
@@ -68,6 +70,18 @@ The short version is in the [README](../README.md). This page lists everything, 
 - A click on a commentator's heading folds the commentary; ↗ opens the book in a new tab; right-click opens a jump list and further options. A commentator with several passages on a verse shows which passage you are in ("2/3").
 - Where Sefaria's links have a gap, the entry is taken from the commentary text you downloaded.
 - Resizable (drag the edge, double-click resets) with A−/A+ text size, both remembered. Cmd+F also searches inside the panel.
+
+## Urim and Tummim (AI drafts, in German)
+
+Both are commentaries of Safran's own, written with AI and checked against the sources by further AI passes, **not yet edited by a person**; their names say *KI-Entwurf*. Sources and text versions: [SOURCES.md](../app/SOURCES.md).
+
+- **Urim** reports what mainly modern, but also classical, commentators say on every verse of the Torah, Joshua to 2 Kings, Isaiah and Jeremiah, in its own words and with every interpretation named. Main points and sub-points are set apart; Hebrew words stand in Hebrew script; Bible, Mishnah, Talmud and Midrash references open on click.
+- **Sources on hover:** rest the pointer on a commentator's name (on a phone, tap it) to see which work the interpretation comes from.
+- **Pictures:** more than 670 freely licensed pictures from Genesis to Isaiah, each with author, licence and source.
+- **Map:** 🗺 at almost 1,700 paragraphs opens the map with exactly the places the paragraph is about; uncertain locations are marked.
+- **Subjects:** 🔖 *Schlagworte* filters the paragraphs by subject (archaeology, history, ancient Near East, places, halakhah, midrash, textual variants and more), by commentator and by text, in the chapter or in all chapters. The same subjects stand at each paragraph.
+- **Tummim** explains words, forms and syntax in Genesis, Exodus and Leviticus in levels for beginners (*Für Anfänger*), advanced readers (*Für Fortgeschrittene*) and specialists (*Für Profis*, on the ancient textual witnesses), with topic cards on Hebrew grammar. With the German interface, the word card shows where Tummim explains a word.
+- Choose either of them above the comments; with English comments they are listed under *Also in German*.
 
 ## Dictionaries
 

@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **On the phone, the sheet goes all the way up:** pull the handle to the top and comments, overview and the other panels fill the screen, covering the top bar; pull down to go back.
+- **New README and website:** the way to the browser version stands first, Urim, Tummim and the two encyclopaedias are shown, the English page is as complete as the German one, pictures can be enlarged, and phones are no longer offered an installer. New screenshots in German and English (`screenshots/2.11/`).
 
 ### New in 2.11.0
 
