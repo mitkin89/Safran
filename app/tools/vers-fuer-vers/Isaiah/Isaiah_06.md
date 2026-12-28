@@ -1,6 +1,6 @@
 # Jeschajahu 6 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, die „heilig, heilig, heilig“ rufen (V. 1–4). Er erschrickt über sich selbst, und eine glühende Kohle macht seine Lippen rein (V. 5–7). Dann hört er die Frage: „Wen soll ich senden?“, und meldet sich. Aber der Auftrag, den er bekommt, ist schwer zu ertragen: Er soll zu Menschen reden, die nicht hören werden (V. 8–13).
 
@@ -10,6 +10,7 @@ Jeschajahu sieht Gott als König auf einem Thron, umgeben von feurigen Wesen, di
   - Ein neuer Auftrag: So Beuken. Mit Gott vertraut ist Jeschajahu längst, er kennt ja schon dessen Lied (5,1). Jetzt bekommt er eine besondere Aufgabe für die Zeit, die mit Achas beginnt. Ähnlich Blenkinsopp.
   - Erlebt und lange verschwiegen: So Luzzatto. Er habe es rund zwanzig Jahre für sich behalten. Hätte er den Leuten gleich gesagt, dass sie nicht hören werden, wozu dann noch reden? Erst als sie über ihn spotteten (5,19), erzählte er es.
 - *Warum erzählt er es gerade hier?* Kapitel 5 endete im Dunkeln (5,30). Die Mächtigen halten sich für groß, und ein übermächtiges Heer rückt an. Nun wird gezeigt, wer wirklich regiert. In Kapitel 7 folgt dann der erste König, der nicht hört (Daʿat Mikra, Beuken).
+  - Das Kapitel löst ein Rätsel: So der christliche Ausleger John N. Oswalt. In den Kapiteln 1–5 ist das Volk voller Schuld, und doch soll von Zion einmal die Weisung zu allen Völkern gehen (2,2–4). Wie soll das zugehen? So, wie es hier dem Propheten ergeht: Er sieht, wer Gott ist, erschrickt über sich, wird rein und lässt sich senden. Was einem aus diesem Volk geschah, kann einmal dem ganzen Volk geschehen. Auf dieses Kapitel folgt allerdings erst das Gericht, das gibt Oswalt selbst zu.
 - *Wann wird es gelesen?* Als Haftara zu „Jitro“, der Lesung mit den Zehn Geboten. Die Vision erinnert in vielem an den Sinai (Daʿat Mikra). Zu den verschiedenen Bräuchen siehe zu Kapitel 7.
   - Dort raucht der Berg, *aschan* (עָשַׁן, Ex 19,18), hier füllt sich das Haus mit Rauch, *aschan* (עָשָׁן, V. 4).
   - Dort fürchtet das Volk zu sterben (Ex 20,16), hier der Prophet (V. 5).

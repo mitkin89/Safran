@@ -1,6 +1,6 @@
 # Jeschajahu 45 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Berges; Blenkinsopp; R. Alter; Olam ha-Tanach; N. Helfgot (Vorträge); B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Berges; Blenkinsopp; J. N. Oswalt; R. Alter; Olam ha-Tanach; N. Helfgot (Vorträge); B. Lau und Y. Bin-Nun; K. A. Kitchen; B. Janowski und P. Stuhlmacher (Hrsg., Der leidende Gottesknecht); S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott spricht einen fremden König an und nennt ihn „seinen Gesalbten“: Koresch, den Perser. Er öffnet ihm die Tore der Welt, damit Israel frei wird und alle Menschen erkennen, wer die Geschichte lenkt (V. 1–8). Manchen in Israel gefällt dieser Weg nicht. Sie hören: Streitet der Ton mit dem Töpfer (V. 9–13)? Dann weitet sich der Blick auf die Völker. Sie kommen, bekennen den verborgenen Gott und werden eingeladen, sich retten zu lassen (V. 14–25).
 
@@ -8,7 +8,7 @@ Gott spricht einen fremden König an und nennt ihn „seinen Gesalbten“: Kores
   - Koresch hört gar nicht zu: So Berges und Daʿat Mikra. Die Rede an den König ist für Israels Ohren bestimmt. Sie klingt wie der Zuspruch eines Gottes an seinen Herrscher, soll aber die Verbannten trösten.
   - Vielleicht hörte er doch zu: So eine zweite Ansicht bei Daʿat Mikra. Die Schüler Jeschajahus könnten dem König diese Worte geschickt haben, als er sich zum Herrscher über Babel machte.
 - *Der Kehrreim:* „Ich bin der Ewige“, *ani Adonai* (אֲנִי יְהוָה), steht achtmal in diesem Kapitel, und sechsmal heißt es „und keiner sonst“, *we-en od* (וְאֵין עוֹד). Nirgends in der Bibel ist das so dicht. Berges versteht es als Gegengewicht: Je mehr man von Koresch schwärmt, desto lauter muss gesagt werden, wer hinter ihm steht.
-- *Dreimal „damit“:* *Le-maan* (לְמַעַן) nennt den Zweck des Ganzen (Helfgot, Berges). Koresch soll Gott erkennen (V. 3), Israel soll frei werden (V. 4), und die ganze Welt soll es wissen (V. 6). Helfgot erinnert an den Auszug aus Ägypten. Auch dort sollten Israel, der Pharao und ganz Ägypten etwas *erkennen*.
+- *Dreimal „damit“:* *Le-maan* (לְמַעַן) nennt den Zweck des Ganzen (Helfgot, Berges). Koresch soll Gott erkennen (V. 3), Israel soll frei werden (V. 4), und die ganze Welt soll es wissen (V. 6). Helfgot erinnert an den Auszug aus Ägypten. Auch dort sollten Israel, der Pharao und ganz Ägypten etwas *erkennen*. John N. Oswalt bemerkt, dass der Kreis dabei immer größer wird: erst ein Mann, dann ein Volk, dann die ganze Welt.
 - *Eine zweite Kette:* Gerechtigkeit und Rettung. Beide Wörter treten in V. 8 zum ersten Mal zusammen auf und ziehen sich dann bis zum Schluss durch (Berges). Der Sieg eines Königs ist also nur der Anfang. Das Ziel heißt Recht und Rettung.
 - *Die Mitte des großen Stücks:* Zusammen mit 44,24–28 ist das Kapitel für Berges der dritte Akt. Gott siegt über die Götter der Völker, und er tut es durch einen Perser.
   - Zwei Hälften: In 44,24–45,13 muss Gott sich vor allem vor seinem eigenen Volk rechtfertigen. Darf er so handeln? In V. 14–25 geht es um die Völker. Was bedeutet das alles für sie?
@@ -87,6 +87,11 @@ Gott spricht einen fremden König an und nennt ihn „seinen Gesalbten“: Kores
 - *Wer steht Gott näher?* Koresch heißt „Hirte“ und „Gesalbter“. „Mein Knecht“, *awdi* (עַבְדִּי), und „mein Erwählter“, *bechiri* (בְּחִירִי), heißt aber nur Israel. Der Prophet wählt diese Worte gerade hier. Niemand soll denken, die Liebe zu Israel sei auf den neuen König übergegangen (Daʿat Mikra, Berges).
   - Was Koresch *nicht* hört: Gott ruft auch ihn beim Namen und fasst auch ihn an der Hand. Aber der Satz „Mir gehörst du“ (43,1) bleibt aus. Und nur der Knecht sagt, dass Gott ihn schon im Mutterleib rief (49,1; Berges).
   - Zwei Aufgaben: Der König verändert die Lage der Welt und weiß nicht, in wessen Auftrag. Der Knecht weiß es und soll es allen sagen. Darum kann der eine den anderen nicht ersetzen (Berges).
+- *Wo bleibt der König aus Davids Haus?* Kapitel 11 hatte einen versprochen. In den Kapiteln 40–55 fehlt er. Hans-Jürgen Hermisson hat dafür eine Erklärung: Was sonst *ein* König tun sollte, verteilt der Prophet auf drei.
+  - Koresch besiegt die Völker, aber nur für eine gewisse Zeit.
+  - Israel erlebt die Rettung und ist dadurch Gottes Zeuge.
+  - Der Knecht bringt das Recht bis ans Ende der Erde, nur mit Worten und ohne Waffen (42,1–4; 49,6).
+  - Andere sehen es anders: In 55,3 kommt Davids Name doch noch vor, und Radak versteht ihn dort als den Messias (siehe dort).
 - *Welcher Ehrentitel?* *Achannecha* (אֲכַנְּךָ), „ich gebe dir einen Beinamen“. Gemeint sind wohl „mein Hirt“ (44,28) und „Gesalbter“ (V. 1; Berges).
 - *„Und du kanntest mich nicht“:* *We-lo jedatani* (וְלֹא יְדַעְתָּנִי).
   - Du warst noch gar nicht geboren: So Luzzatto.
