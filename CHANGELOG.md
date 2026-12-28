@@ -2,6 +2,9 @@
 
 ### Unreleased
 
+- **Light or dark:** in the browser the choice is now also kept in a cookie, so it survives when the page’s storage is full or has been cleared.
+- **Toolbar:** the button “In book” is gone, because the reference field already offers the search in the open book; ⌘/Ctrl+F still opens it.
+- **Map:** “Mentioned here” now stands at the very bottom, below the verses.
 - **The field in a new tab** offers the same as the one in the reading view: word card, people, places, subjects and searches; Enter searches the Tanakh when the text is not a passage.
 - **The book title looks like the input field it is:** frame, magnifier and, where there is room, the hint “passage, word, name …”.
 - **Comments:** an unclosed italic in one commentary no longer turns the following ones italic; in “Urim” this had hidden the subject tags, map buttons and pictures in places (e.g. Genesis 12).

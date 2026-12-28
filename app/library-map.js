@@ -443,7 +443,7 @@ window.LibraryMap = (() => {
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
-      mapOverTexts(MP.sel) + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
+      mapOverTexts(MP.sel) + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here) + mapMentions(MP.sel); // „Hier erwähnt“ steht ganz unten
   }
   // Stellen eines Ortes: nach Epoche und Korpus gegliedert, einklappbar und mit Zählern; das gerade gelesene Werk steht vorn und ist offen
   const MCORP = [['Mischna', /^Mishnah |^Pirkei Avot$/], ['Tosefta', /^Tosefta /], ['Jerusalemer Talmud', /^Jerusalem Talmud /], ['Targumim', /Targum|^Onkelos /], ['Kleine Traktate', /^Tractate |^Avot DeRabbi Natan/], ['Apokryphen', /^Book of /], ['Midraschim', /Rabbah|Midrash|Mekhilta|Sifr|Pesikta|Tanchuma|Seder Olam|Pirkei DeRabbi/]];
@@ -499,7 +499,7 @@ window.LibraryMap = (() => {
     const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS;
     if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
     const e = P[i], found = e ? [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)] : [];
-    return mapTextRows('Hier gefunden', found) + mapMentions(i);
+    return mapTextRows('Hier gefunden', found);
   }
   function mapTextRows(head, items, tip = '') {
     if (!items.length) return '';
@@ -512,7 +512,7 @@ window.LibraryMap = (() => {
   const mapMentions = i => mapTextRows('Hier erwähnt', ((window.PLACE_MENTIONS || {})[i] || [[], []]).flatMap((l, n) => l.map(k => (n ? 'tuat:' : 'cos:') + k)), 'Altorientalische Texte, die diesen Ort nennen, aber anderswo gefunden wurden. Die Liste ist nicht vollständig.');
   // In der Ortsliste: Funde an den gezeigten Orten – bei einem einzigen Ort gleich die ganze Liste, sonst je Ort die Zahl
   function mapListFinds(list) {
-    if (list.length === 1) return mapPlaceTexts(list[0].i);
+    if (list.length === 1) return mapPlaceTexts(list[0].i) + mapMentions(list[0].i);
     const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS; if (!P || !M) { mapPlaceTexts(-1); return ''; }
     const row = (head, tip, n) => { const xs = list.filter(c => n(c.i)); return xs.length ? `<div class="sub"><b>${host.esc(I18N.t(head))}</b></div><div class="chips">${xs.map(c => `<span class="chip" data-i="${c.i}" title="${host.esc(I18N.t(tip))}">${mapName(c.i)} <span class="n">${n(c.i)}</span></span>`).join('')}</div>` : ''; };
     return row('Funde an diesen Orten', 'Ort wählen, um die Funde zu sehen', i => { const e = P[i]; return e ? e[0].length + e[1].length + e[2].filter(k => !/ Einl\./.test(k)).length : 0; })
