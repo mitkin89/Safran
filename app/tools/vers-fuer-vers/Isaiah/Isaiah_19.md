@@ -1,6 +1,6 @@
 # Jeschajahu 19 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der Friede im Land (V. 1–4), der Nil und alle, die von ihm leben (V. 5–10), und zuletzt die berühmte Klugheit der Berater (V. 11–15). Ägypten zittert (V. 16–17). Dann wendet sich die Rede, wie es kaum jemand erwartet hätte. Ägypter lernen die Sprache Israels, bauen dem Ewigen einen Altar und werden erhört (V. 18–22). Eine Straße verbindet die beiden Weltmächte, die sich immer bekriegt haben (V. 23). Und am Ende sagt Gott: „mein Volk Ägypten“ (V. 24–25).
 
@@ -8,6 +8,9 @@ Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der F
   - Hinunter: Bürgerkrieg, Dürre, Ratlosigkeit, Angst (V. 1–17). Jeder Schritt ist ein eigenes Unglück.
   - Hinauf: Zuerst sprechen fünf Städte die Sprache Israels. Dann entsteht ein Ort für den Gottesdienst. Dann öffnet sich der Weg nach Assyrien. Zuletzt sind drei Völker zusammen ein Segen (V. 18–25).
   - Anfang und Ende: In V. 1 wanken „die Götzen Ägyptens“, *elile Mizrajim* (אֱלִילֵי מִצְרַיִם). In V. 25 heißt es „mein Volk Ägypten“, *ammi Mizrajim* (עַמִּי מִצְרַיִם). Darauf läuft alles zu: Die Götzen gehen, und die Menschen bleiben.
+- *Was sollte Jehuda daraus lernen?* In Jerusalem wollten manche bei Ägypten Schutz suchen (Kap. 30–31). Der christliche Ausleger John N. Oswalt findet in beiden Hälften des Kapitels eine Antwort darauf.
+  - Die erste sagt: Ägypten hat euch nichts zu geben. In drei fast gleich langen Strophen verliert es, worauf es stolz war: seine Religion (V. 1–4), den Nil (V. 5–10) und die Weisheit (V. 11–15).
+  - Die zweite sagt: Eines Tages wendet es sich selbst an euren Gott. Das Beste, was Ägypten einmal haben wird, habt ihr also schon.
 - *Ein zweiter Auszug aus Ägypten?* Das Kapitel ist voller Anklänge an das Buch Exodus (Daʿat Mikra). Nur geht die Geschichte diesmal anders aus.
   - Die Götter: „An allen Göttern Ägyptens halte ich Gericht“ (Ex 12,12). Hier wanken sie (V. 1).
   - Der Nil: Damals starben die Fische (Ex 7,18). Jetzt klagen die Fischer (V. 8).
@@ -19,6 +22,7 @@ Gott fährt auf einer Wolke nach Ägypten, und dort bricht alles zusammen: der F
   - Als Assyrien kam: So Ibn Esra, der beim „starken König“ (V. 4) an den König von Assyrien denkt. Assyrische Heere eroberten Ägypten 671 und 663 v. (bei Daʿat Mikra).
   - Als Persien kam: So Luzzatto. Kambyses, der Sohn des Koresch, machte Ägyptens Königtum um 525 v. ein Ende. Der Prophet habe das weit im Voraus gesehen.
   - Für seine Stunde und für alle Zeiten: So Daʿat Mikra. Bürgerkrieg, Kuschiten und Assyrer erfüllten den ersten Teil schon bald. Danach hätte auch der zweite Teil kommen können, doch jene Generation war nicht so weit. Er steht noch aus.
+  - Kein bestimmtes Ereignis: So Oswalt mit J. A. Alexander, einem Ausleger des 19. Jh. Die Rede malt in Bildern. So könnte jemand vom Ende Großbritanniens sagen, die Flotte sei gesunken und der Thron verlassen, und nichts davon wäre wörtlich gemeint. Aus dem Text allein lässt sich nach Oswalt darum weder beweisen noch widerlegen, dass die Drohrede von Jeschajahu stammt.
 - *Warum bleibt der Prophet so ungenau?* Weil er kein Wahrsager ist, antwortet Daʿat Mikra. Sterndeuter wollen den Lauf der Geschichte vorher aufschreiben. Ein Prophet will, dass Menschen etwas verstehen: Gott bringt über Gewalttäter ein Gericht, damit alle seine Macht sehen und zu ihm finden.
 - *Gehören die guten Worte ab V. 16 überhaupt dazu?* Viele Forscher halten sie für später hinzugefügt (so Olam ha-Tanach, Alter, Blenkinsopp). Luzzatto verteidigt sie.
   - Wenn Juden in Ägypten die Sätze erfunden hätten, um ihr Leben dort zu rechtfertigen: Warum sollte Jerusalem das in seine Bücher aufnehmen? Dort war Jeschajahus Buch längst bekannt.
@@ -49,6 +53,7 @@ Jetzt spricht Gott selbst, bis V. 4.
   - Mehrere Könige zugleich: So Daʿat Mikra als weitere Möglichkeit und Olam ha-Tanach. So war es im 8. Jh. v. wirklich. In Zoan, in Sais und im fernen Napata in Kusch regierten Könige nebeneinander.
   - Nord gegen Süd: So eine Deutung bei Alter. Das nördliche Reich kämpft gegen das südliche.
 - *Kein Feind von außen nötig:* Das ist das erste Unglück, und Ägypten bereitet es sich selbst. Der fremde Herr kommt erst in V. 4 (vgl. Daʿat Mikra). Ähnlich heißt es im Nordreich: Menasche frisst Efrajim, und Efrajim frisst Menasche (9,20).
+- *Viele Götter, kein Zusammenhalt:* In der ganzen Drohrede ist nur hier, in V. 1 und V. 3, von Ägyptens Religion die Rede. Oswalt fragt, ob der Prophet genau dort den Grund für den Bürgerkrieg sieht. Jeder der 42 Gaue hatte seinen eigenen Gott. Fehlte ein starker König, so zerfiel das Land, und das geschah in seiner langen Geschichte immer wieder. Es fehlte der eine Gott, der alle verbunden hätte.
 
 **3 „Ausgeleert wird Ägyptens Geist in ihm, und seinen Plan mache ich wirr. Dann fragen sie die Götzen und die Beschwörer, die Totengeister und die Wahrsager.“**
 - *Ein Wort wie eine leere Flasche:* *We-nawka* (וְנָבְקָה) kommt von „ausleeren“. Daʿat Mikra hört darin das Glucksen einer Flasche, *bak-bak-bak*, wenn der letzte Wein herausläuft. Daher heißt der Krug auch *bakbuk* (בַקְבֻּק). Mit einem solchen Krug und diesem Verb kündigt Jirmejahu Jerusalem das Unglück an (Jer 19,1.7).
@@ -74,6 +79,7 @@ Jetzt spricht Gott selbst, bis V. 4.
 **5–6 Da schwindet das Wasser aus dem Meer, der Strom versiegt und wird trocken. Die Flussarme stinken, seicht und trocken werden Ägyptens Kanäle, Rohr und Schilf verwelken.**
 - *Warum trifft das Ägypten so schwer?* In Ägypten regnet es kaum. Der Nil trat jeden Sommer über die Ufer, und Kanäle leiteten sein Wasser auf die Felder. Ohne ihn ist das Land Wüste. Herodot nannte Ägypten „ein Geschenk des Nils“ (bei Olam ha-Tanach). Alter hört auch ein wenig Neid: In Israel wartete man jedes Jahr bang auf Regen und blickte auf den Nachbarn, der immer Wasser hatte.
 - *Ein Gott trocknet aus:* Die Ägypter verehrten den Nil als göttliches Wesen und nannten ihn Hapi. Sie malten ihn als dicken, gut genährten Mann mit einem Tablett voller Gaben (Olam ha-Tanach). Wenn der Nil versiegt, ist also auch einer der „Götzen“ aus V. 1 betroffen.
+- *Pünktlich, aber nicht in eigener Hand:* Nach Oswalt begann die Flut jedes Jahr in derselben Woche. Das machte Ägypten satt und selbstsicher. Aber es hing ganz an diesem einen Fluss, und der liegt in der Hand des Gottes Israels. Warum sollte Jehuda sich auf ein solches Land stützen? Auch Jecheskel droht Ägypten mit trockenen Nilarmen (Ez 30,12; Blenkinsopp).
 - *Wirklich oder als Bild?*
   - Wirklich: So lesen es Daʿat Mikra und Blenkinsopp. Die Nilflut bleibt aus, wie es immer wieder geschah.
   - Ein Bild für Ägyptens Untergang: So Luzzatto. Der Nil war der ganze Stolz des Landes. Olam ha-Tanach lässt beides gelten.
@@ -86,7 +92,7 @@ Jetzt spricht Gott selbst, bis V. 4.
 - *Stinken die Flüsse?* *We-heesnichu* (וְהֶאֶזְנִיחוּ) kommt nur hier vor.
   - „Sie stinken“: So Luzzatto, Blenkinsopp und Olam ha-Tanach nach dem Arabischen. Auch bei der ersten Plage stank der Nil (Ex 7,21).
   - „Sie werden verlassen“: So Ibn Esra und Daʿat Mikra, ähnlich Alter. Keine Schiffe und keine Fische sind mehr darin.
-- *Wer ist* mazor *(מָצוֹר)?* Ein seltener dichterischer Name für Ägypten, sonst *Mizrajim* (מִצְרַיִם). Man hört darin auch „Belagerung“. Darum denkt Ibn Esra an Wassergräben, die eine Stadt schützen sollten.
+- *Wer ist* mazor *(מָצוֹר)?* Ein seltener dichterischer Name für Ägypten, sonst *Mizrajim* (מִצְרַיִם). Man hört darin auch „Belagerung“. Darum denkt Ibn Esra an Wassergräben, die eine Stadt schützen sollten. Oswalt versteht darunter nur den Norden, das Delta. *Mizrajim* dagegen hat die Form einer Zweizahl. Sie spiegelt wohl den ägyptischen Namen „die zwei Länder“ wider: Niltal und Delta.
 - *Eine Kette von Verben:* Stinken, seicht werden, austrocknen, verwelken: *we-heesnichu* (וְהֶאֶזְנִיחוּ), *dalelu* (דָּלֲלוּ), *we-charewu* (וְחָרְבוּ), *kamelu* (קָמֵלוּ). Es geht Schritt für Schritt, vom fließenden Wasser bis zum toten Halm.
 
 **7 Kahl liegt es am Nil, am Ufer des Nils, und alles, was am Nil gesät ist, verdorrt, verweht und ist nicht mehr.**
@@ -106,6 +112,7 @@ Nach den Pflanzen kommen die Menschen. Der Prophet geht von Beruf zu Beruf und s
 
 **9 Beschämt stehen die Leute, die Flachs verarbeiten, die Kämmerinnen und die Weber feiner weißer Stoffe.**
 - *Warum gerade die Leinenmacher?* Leinen aus Ägypten war weltberühmt. Flachs braucht viel Wasser, auf dem Feld und beim Verarbeiten. Man muss ihn waschen, bleichen, kämmen, spinnen und weben (Olam ha-Tanach). Ein Schüler Luzzattos bemerkte: Selbst wer noch Flachs vom Vorjahr hatte, konnte ohne Wasser nichts damit anfangen.
+- *Woher weiß der Prophet das alles?* Flachs muss man kämmen, damit sich die Fasern lösen und ein Faden entsteht. Oswalt schließt aus solchen Einzelheiten, dass der Verfasser Ägypten gut kannte. Er redet also nicht aus blindem Vorurteil, sondern ist überzeugt, dass dieser ganze Reichtum ein Geschenk Gottes ist.
 - *Warum „beschämt“?* *U-woschu* (וּבֹשׁוּ) heißt: Ihre Hoffnung hat sie getäuscht. Sie hatten mit Arbeit und Lohn gerechnet (Luzzatto, Daʿat Mikra).
 - *Gekämmter Flachs oder Frauen, die kämmen?* *Serikot* (שְׂרִיקוֹת) kann den „gekämmten“ Flachs meinen (Raschi) oder die Arbeiter, die ihn kämmen (Luzzatto). Olam ha-Tanach nennt die Deutung auf Frauen.
 - *Weiße Stoffe oder weiße Gesichter?* *Choraj* (חוֹרָי) hat drei Erklärungen.
@@ -133,10 +140,12 @@ Dieser Vers gehört zu den dunkelsten des Kapitels. Fast jedes Wort lässt sich 
   - Der Ratgeber: So Ibn Esra und Daʿat Mikra. Er rühmt sich seiner Herkunft, von Weisen und von alten Königen. In Ägypten galt Weisheit als Besitz vornehmer Familien.
   - Der Ratgeber schmeichelt: So Luzzatto nach dem Targum. „Ich stamme von Weisen, und du, Pharao, von uralten Königen.“ Das ist ein kleines Theaterstück bei Hof.
   - Pharao: So Radak. Er plappert nach, was die Weisen ihm vorsagen.
+  - Einer aus der Zunft: So Oswalt. „Sohn von Weisen“ muss nicht die Abstammung meinen. Auch die „Söhne der Propheten“ sind Mitglieder einer Prophetengruppe (2 Kön 2,3).
 - *Was hilft ein Stammbaum?* Wer klug ist, muss es jetzt zeigen. Der Ruhm der Großväter löst keine Krise. Das ist der Stich in der Frage: „*Wie* könnt ihr sagen …?“, *ech* (אֵיךְ).
 
 **12 Wo sind sie denn, deine Weisen? Sie sollen es dir doch melden und herausfinden, was der Ewige der Heerscharen über Ägypten geplant hat!**
 - *An wen geht die Frage?* An Pharao selbst. Der Prophet redet ihn direkt an und wartet spöttisch auf eine Antwort (Daʿat Mikra). Es kommt keine.
+- *Eine Prüfung wie später für die Götzen:* Oswalt hört hier denselben Ton wie in 41,21–23 und 43,8–9. Dort fordert Gott die Götter der Völker auf: Sagt doch, was kommt! Hier gilt die Aufforderung den Weisen am Hof. Beide Male bleibt es still.
 - *Rat gegen Rat:* „Raten, planen“ ist ein Leitwort des Kapitels.
   - Ägyptens Rat wird wirr: *wa-azato* (וַעֲצָתוֹ, V. 3).
   - Der Rat der Weisen ist dumm: *eza niwara* (עֵצָה נִבְעָרָה, V. 11).
@@ -184,10 +193,11 @@ Von hier an steht fünfmal am Anfang eines neuen Stücks *ba-jom ha-hu* (בַּ�
 Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִיר בְּעִיר). Jetzt schließen sich fünf Städte, *arim* (עָרִים), in einer Sprache zusammen (nach Daʿat Mikra).
 - *Was ist die „Sprache Kanaans“?* *Sefat Kenaan* (שְׂפַת כְּנַעַן) ist Hebräisch. So sagten es die Völker ringsum, denn in Tyrus und Sidon sprach man fast dasselbe. Ibn Esra lernt aus dem Vers, dass auch die Kanaaniter diese Sprache hatten. Im Tanach hat Hebräisch keinen festen eigenen Namen (Daʿat Mikra).
 - *Wer spricht sie?*
-  - Ägypter: So Daʿat Mikra. Sie wollen zu Gott beten und lernen dafür die Sprache seines Volkes. Radak findet das Wort „Kanaan“ sinnvoll: Ägypten und Kanaan waren Brüder, Söhne Chams. Ägypten kommt also zu Verwandten zurück.
+  - Ägypter: So Daʿat Mikra. Sie wollen zu Gott beten und lernen dafür die Sprache seines Volkes. Radak findet das Wort „Kanaan“ sinnvoll: Ägypten und Kanaan waren Brüder, Söhne Chams. Ägypten kommt also zu Verwandten zurück. Auch Oswalt betont: Der Abschnitt redet von Ägyptern, die sich Gott zuwenden, und nicht von Juden, die in Ägypten wohnen.
   - Juden, die in Ägypten leben: So Olam ha-Tanach und Blenkinsopp. Jirmejahu nennt solche Orte: Migdol, Tachpanches, Nof und das Land Patros (Jer 44,1).
 - *Warum fünf?*
   - Ein kleiner Anfang: So Daʿat Mikra. Zuerst sind es nur ein paar Städte, später das ganze Land (V. 21). Welche gemeint waren, wissen wir nicht mehr.
+  - Erstaunlich viele: So Oswalt. Die Ägypter blickten auf ihre semitischen Nachbarn herab und nannten sie „Sandbewohner“. Schon eine einzige Stadt, die deren Sprache annimmt, wäre kaum zu glauben. Und nun sind es fünf, darunter sogar die Stadt des Sonnengottes, wenn man „Stadt der Sonne“ liest (siehe unten). Das Bild zeigt, wie gründlich Ägypten sich ändert.
   - Eine runde Zahl oder ein Städtebund: Solche Fünfergruppen kennt man auch von den Philistern (Daʿat Mikra, ähnlich Blenkinsopp).
 - *Was heißt „dem Ewigen schwören“?* Man schwört bei dem Gott, den man fürchtet. Wer auf dem Markt oder vor Gericht den Ewigen nennt, bekennt sich öffentlich zu ihm (Daʿat Mikra). Am Ende tut es jede Zunge (45,23).
 - *Warum „Stadt der Zerstörung“ in einer guten Verheißung?* Das ist das Rätsel des Verses: *ir ha-heres* (עִיר הַהֶרֶס).
@@ -202,6 +212,8 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
 - *Und ein Denkstein?* *Mazzewa* (מַצֵּבָה) ist ein einzelner aufgestellter Stein. Einen Altar baut man aus vielen. Israel darf keinen solchen Stein aufrichten (Dtn 16,22). Jaakow tat es noch (Gen 28,18), und auch hier gilt das Verbot nicht (Daʿat Mikra).
   - Wozu an der Grenze? Der Stein sagt jedem Feind: Dieses Land steht unter Gottes Schutz (Daʿat Mikra). Auch der Stein zwischen Jaakow und Lawan sollte verhindern, dass einer in böser Absicht hinübergeht (Gen 31,52).
   - Mitte und Rand: Altar in der Mitte, Stein an der Grenze, das heißt: überall im Land (eine weitere Erklärung bei Daʿat Mikra).
+  - Wie bei den Stammvätern: So Oswalt. Awraham baute aus Dank einen Altar (Gen 12,8), und Jaakow stellte einen Stein auf, als er sich an Gott band (Gen 28,18–22). Ägypten wird also danken und mit Gott einen Bund eingehen. Ob es wörtlich ein Altar und ein Stein sind, ist für ihn nicht entscheidend.
+  - Kein bloßer Grenzstein: So Blenkinsopp. Der Stein steht für Gott selbst. Er ist ein Zeichen dafür, dass Gott hilft, wenn Menschen dort verfolgt werden (V. 20).
 - *Der Tempel des Onias:* Im 2. Jh. v. wurde aus dem Vers Geschichte. Onias, hebräisch Chonjo, stammte aus der Familie der Hohepriester. Er verlor sein Amt in Jerusalem und floh nach Ägypten. Dort baute er in Leontopolis, im Bezirk von Heliopolis, einen eigenen Tempel mit Altar.
   - Er berief sich auf Jeschajahu: So erzählt es Josephus. In seinem Brief an König Ptolemäus führt Onias unseren Vers an. Der König und die Königin wundern sich in ihrer Antwort, dass Gott sich an einem so unreinen Ort ein Haus wünscht. Weil es aber der Prophet vorhergesagt habe, erlauben sie es (Altertümer 13,62–71).
   - Götzendienst oder nicht? Darüber streiten die Weisen (Menachot 109b). Nach Rabbi Meir opferte Onias dort Götzen. Nach Rabbi Jehuda opferte er dem Himmel, und unser Vers beweist es. Daʿat Mikra gibt Rabbi Jehuda recht. Vielleicht wisse das auch Rabbi Meir und nenne den Tempel nur deshalb so, weil Opfer außerhalb Jerusalems verboten waren.
@@ -235,6 +247,7 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
 **23 An jenem Tag führt eine Straße von Ägypten nach Assyrien. Assyrien kommt nach Ägypten und Ägypten nach Assyrien, und Ägypten dient Gott gemeinsam mit Assyrien.**
 - *Warum ist eine Straße so etwas Großes?* Auf diesem Weg zogen sonst Heere, und das Land Israel lag mittendrin. Jetzt gehen dort Leute, die einander besuchen (nach Olam ha-Tanach und Daʿat Mikra).
   - *Mesilla* (מְסִלָּה), die gebahnte Straße, kommt im Buch immer wieder. In 11,16 führt sie Israels Verbannte heim, in 40,3 zieht Gott auf ihr durch die Wüste. Nur hier gehört sie zwei fremden Völkern.
+  - Ein Rat an Jehuda: So Oswalt. Baut keine Straße nach Ägypten, um Assyrien zu entkommen! Gott selbst kann die Schranken zwischen den Völkern wegräumen.
 - *Wem dient Ägypten?* *We-awdu Mizrajim et Aschur* (וְעָבְדוּ מִצְרַיִם אֶת־אַשּׁוּר). Das kleine Wort *et* (אֶת) kann „mit“ heißen oder das Objekt anzeigen.
   - *Mit* Assyrien dient es Gott: So Daʿat Mikra, Alter und Blenkinsopp. Dafür spricht der Zusammenhang, denn alles dreht sich um den Dienst des Ewigen.
   - Es dient Assyrien: So Ibn Esra, Luzzatto, die Septuaginta (δουλεύσουσιν οἱ αἰγύπτιοι τοῖς ἀσσυρίοις) und das Targum. Dann wäre es ein Friede unter assyrischer Herrschaft. Daʿat Mikra findet das schwer mit den Versen ringsum zu vereinen.
@@ -258,7 +271,7 @@ Hier dreht sich der Wind. In V. 2 kämpfte Stadt gegen Stadt, *ir be-ir* (עִי
   - „Werk meiner Hände“, *maasse jadai* (מַעֲשֵׂה יָדַי), für Assyrien: So heißt Israel in 60,21. Assyrien war „der Stock meines Zorns“ (10,5) und hielt sich für den, der alles selbst gemacht hat (10,13). Jetzt weiß es, wer *es* gemacht hat (vgl. Radak).
   - „Mein Erbe“, *nachalati* (נַחֲלָתִי), für Israel: So nennt es schon Mosche (Dtn 9,29; 32,9). Ein Erbe gibt man nicht her.
 - *Sind nun alle gleich?*
-  - Gleich: So Olam ha-Tanach. Das Bild der Zukunft gilt für alle drei in derselben Weise. Es gehört zu den weitesten Aussagen der Propheten überhaupt.
+  - Gleich: So Olam ha-Tanach. Das Bild der Zukunft gilt für alle drei in derselben Weise. Es gehört zu den weitesten Aussagen der Propheten überhaupt. Auch Oswalt findet keinen Beleg dafür, dass „mein Erbe“ Israel hier einen Vorrang gibt.
   - Gleich gesegnet, Israel am nächsten: So Ibn Esra, Luzzatto und Daʿat Mikra. Radak sagt: Israel war schon immer Gottes Erbe. Es wird zuletzt genannt, und das Letzte ist das Liebste (Daʿat Mikra).
 - *Viele wollten es nicht glauben:* Das Targum übersetzt: „Gesegnet sei mein Volk, das ich aus Ägypten geführt habe. Weil es sündigte, verbannte ich es nach Assyrien, und jetzt, da es umgekehrt ist, heißt es mein Volk und mein Erbe Israel.“ Dann ist nur von Israel die Rede.
   - Auch die Septuaginta liest so: „Gesegnet sei mein Volk in Ägypten und in Assyrien“ (εὐλογημένος ὁ λαός μου ὁ ἐν αἰγύπτῳ). Das klingt nach den jüdischen Gemeinden, die dort lebten. Zu ihnen gehörten die Übersetzer selbst (nach Blenkinsopp).

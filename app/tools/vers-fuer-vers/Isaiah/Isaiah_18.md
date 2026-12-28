@@ -1,28 +1,34 @@
 # Jeschajahu 18 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das Wasser (V. 1–2). Die ganze Welt soll hinsehen und hinhören (V. 3). Gott aber sitzt still da und schaut zu, wie die Sonne am Mittag (V. 4). Kurz vor der Ernte greift er plötzlich zum Messer (V. 5–6). Und am Ende kommen die Leute aus der Ferne noch einmal, diesmal mit einem Geschenk für Zion (V. 7).
 
 - *Was ist Kusch?* Das Land südlich von Ägypten, am oberen Nil, im heutigen Sudan und darüber hinaus. Griechen und Römer nannten es „Äthiopien“, heute sagt man auch „Nubien“. In Jeschajahus Zeit eroberten Könige aus Kusch ganz Ägypten. Man nennt sie heute die „schwarzen Pharaonen“. Sie herrschten etwa fünfundsiebzig Jahre (Lau und Bin-Nun).
 - *Worum geht es?* Das Kapitel ist eines der rätselhaftesten im Buch. Olam ha-Tanach meint: Es will auch rätselhaft klingen, wie ein Orakel. Die meisten denken an die Jahre vor 701 v. Assyrien drohte, und Ägypten mit seinen Königen aus Kusch war der einzige starke Gegner. Man schickte Gesandte hin und her und plante ein Bündnis. Der Prophet hielt nichts davon (Blenkinsopp; Hauptort des Themas ist Kap. 30).
+- *Wann kamen die Boten aus Kusch?* Zwei Zeiten kommen in Frage.
+  - Um 713–711 v.: Das hält der christliche Ausleger John N. Oswalt für möglich. Etwa 715 v. kam in Ägypten das Königshaus aus Kusch an die Macht. Vielleicht warben seine Gesandten in Jehuda, in Moab und bei den Philistern für den Aufstand von Aschdod (Kap. 20). Dann hätte Jeschajahu sie in Jerusalem selbst gesehen.
+  - Zwischen 705 und 701 v.: So Blenkinsopp. Am Aufstand von Aschdod war Ägypten nach allem, was man weiß, nicht tätig beteiligt. Erst nach dem Tod König Sargons 705 v. verhandelte man eifrig miteinander, und darauf folgte Sanheribs Feldzug.
 - *Wem gilt das Gericht in V. 5–6?*
   - Assyrien: So Ibn Esra, Luzzatto, Daʿat Mikra, Olam ha-Tanach und Blenkinsopp.
   - Kusch selbst: So Alter. Das Bild von den abgeschnittenen Ranken zeigt für ihn, wie Gott dieses mächtige Volk schwächt.
   - Gog und Magog, den Völkern am Ende der Tage: So Raschi. Daʿat Mikra verbindet beides: Sanheribs Untergang ist ein Vorbild für das, was noch kommt.
-- *Freund oder Feind?* Der Ton gegenüber Kusch ist schwer zu greifen. Blenkinsopp hört Abneigung und Spott, Alter Staunen über ein fremdes Volk. Bei Daʿat Mikra redet der Prophet die Gesandten höflich an und gibt ihnen eine gute Nachricht mit.
+- *Freund oder Feind?* Der Ton gegenüber Kusch ist schwer zu greifen. Blenkinsopp hört Abneigung und Spott. Der Verfasser habe von diesen Helfern nicht mehr gehalten als später Sanheribs Gesandter, der sie ein geknicktes Rohr nennt (36,6). Alter hört Staunen über ein fremdes Volk. Bei Daʿat Mikra redet der Prophet die Gesandten höflich an und gibt ihnen eine gute Nachricht mit.
 - *Wie gehört das Kapitel zum vorigen?* Es hat keine eigene Überschrift. Nach Daʿat Mikra läuft der „Spruch über Damaskus“ hier weiter: In 17,12–14 verschwinden die Völker über Nacht, und jetzt erfährt es die ganze Erde.
+  - Dasselbe erste Wort: Auch Oswalt nimmt das Kapitel mit 17,12–14 zusammen. Beide Stücke beginnen mit *hoj* (הוֹי) und sagen für ihn dasselbe in anderen Worten. Über Kusch selbst fällt seiner Meinung nach kein Urteil.
+  - Ein Abschluss wie Kapitel 11: Auch dort droht Assyrien, und am Ende kommen die Völker zu Gottes Ort (11,10). So endet hier der Abschnitt, der mit Damaskus begann, auf dem Berg Zion (Oswalt).
 - *Wo hört man es in der Synagoge?* V. 3 mit dem Schofar gehört zum Mussafgebet von Rosch Haschana (Daʿat Mikra; mehr zu V. 3).
 
 **1–2 Hoj, Land der schwirrenden Flügel jenseits der Ströme von Kusch! Du schickst Gesandte über das Meer, in Booten aus Papyrus über die Wasserfläche. „Geht, ihr schnellen Boten, zu dem hochgewachsenen, glatten Volk, zu dem Volk, das weit und breit gefürchtet ist, zur Nation mit der seltsamen Sprache, die alles niedertritt, deren Land von Strömen zerschnitten wird!“**
 - *Was sind „schwirrende Flügel“?* *Zilzal kenafajim* (צִלְצַל כְּנָפָיִם): Man hört es, bevor man es versteht. *Zilzal* summt.
   - Insekten: So Alter und Blenkinsopp und eine Deutung bei Daʿat Mikra. In Dtn 28,42 ist *ha-zelazal* (הַצְּלָצַל) ein Schädling, der alles kahl frisst. An den Flüssen im Süden wimmelt es von Insekten. In 7,18 pfiff Gott schon einmal „der Fliege“ vom Nil.
-  - Segel: So Radak nach dem Targum und ähnlich die Septuaginta (πλοίων πτέρυγες). Boote mit ausgespannten Segeln sehen aus wie fliegende Vögel.
+  - Segel: So Radak nach dem Targum und ähnlich die Septuaginta (πλοίων πτέρυγες). Boote mit ausgespannten Segeln sehen aus wie fliegende Vögel. Oswalt gibt zwei Gründe für diese Deutung: Flüsse und Boote folgen gleich darauf, und Seeleute reden fast überall von den „Flügeln“ ihrer Schiffe. Dass in einem so fernen Land viele Insekten schwirren, hätten die Hörer in Jerusalem dagegen kaum gewusst.
   - Vögel: So Raschi. In dem warmen Land sammeln sie sich, und die Luft ist voll von ihrem Flügelschlag.
   - Schatten: So Ibn Esra und Luzzatto, von *zel* (צֵל). Ibn Esra denkt an ein weites Land. Luzzatto sieht Kusch seine Flügel ausbreiten, und Schwächere suchen darunter Schutz. Dann klingt es bitter: Jehuda sucht Schatten am falschen Ort (vgl. 30,2).
   - Offen: So Daʿat Mikra. Man weiß es nicht sicher.
 - *Klage oder Gruß?* *Hoj* (הוֹי) heißt meist „weh!“. Hier ist es für Ibn Esra und Daʿat Mikra nur ein Ausruf: „He, du Land!“ Blenkinsopp und Alter hören ein „Wehe“.
 - *Was sind die „Ströme von Kusch“?* Der Blaue und der Weiße Nil und der Atbara (Daʿat Mikra). Der größte Teil des Nilwassers kommt aus dem Hochland Äthiopiens. Man hat den Blauen Nil sogar mit dem Gichon gleichgesetzt, einem der vier Flüsse von Eden, der „das ganze Land Kusch umfließt“ (Gen 2,13; Olam ha-Tanach).
+- *Warum gerade Kusch?* Es stand für das Ende der Welt. Oswalt überlegt: Wer der ganzen Erde etwas sagen will, ruft seine Boten vom Rand der Erde. So bereitet der Anfang schon V. 3 vor.
 - *Boote aus Papier?* Fast. *Gome* (גֹמֶא) ist die Papyrusstaude, aus der man auch Schreibblätter machte. Dicht geflochten trägt sie einen Menschen. Auch das Kästchen, in dem der kleine Mosche lag, war aus *gome* (Ex 2,3).
   - Der Vorteil: Saadja Gaon, der aus Ägypten stammte, erklärt es. Wo Felsen aus dem Nil ragen, zerbrechen Holzboote. Ein Boot aus Papyrus stößt an und bleibt ganz (bei Luzzatto).
   - Über welches „Meer“? Über das Schilfmeer oder über den Nil, der so breit ist, dass man ihn „Meer“ nannte (Daʿat Mikra). Blenkinsopp hält sogar Fahrten entlang der Mittelmeerküste für möglich.
@@ -30,6 +36,7 @@ Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das 
   - Kusch schickt Gesandte, und der Prophet schickt sie nach Hause: So Daʿat Mikra. Sie kamen zu Chiskijahu, um ihn für den Krieg zu gewinnen. Jeschajahu sagt: Geht heim! Ihr werdet dort bald eine große Nachricht erzählen können.
   - Jehuda schickt Gesandte nach Kusch: So Luzzatto und Blenkinsopp. Es sind Leute aus Jerusalem, die Hilfe holen wollen. Luzzatto lässt den Propheten ihnen zurufen: Bittet nicht um Hilfe, sondern erzählt dort, was Gott tun wird! Warum, fragt er, sollte sich ein so großer König an das schwache Jehuda wenden?
   - Zwei Gruppen von Boten: So Alter. Wohin die Gesandten aus Kusch unterwegs sind, bleibt unklar. Die „schnellen Boten“ kommen wohl aus Jehuda und sollen Kusch sein Unglück ankündigen.
+  - Ein Bild für die ganze Welt: So Oswalt. Zu echten Gesandten aus Kusch hätte der Prophet eher „kehrt zurück“ gesagt als „geht“. Kein Wort verbindet sie mit dem Volk, zu dem sie laufen sollen. Und so viel Lob für Kusch passt schlecht zu seinen scharfen Worten über fremde Helfer (30,1–5). Darum ist das „gefürchtete Volk“ für Oswalt kein bestimmtes, sondern der Inbegriff menschlicher Größe. Selbst dieses Volk wird am Ende Gott huldigen (V. 7).
 - *Wen beschreiben die seltsamen Wörter?* Die meisten Neueren denken an die Menschen von Kusch. Raschi und Ibn Esra denken an Israel, das von den Völkern „gezerrt und gerupft“ wurde.
   - *Memuschach* (מְמֻשָּׁךְ), „langgezogen“: hochgewachsen (Daʿat Mikra, Blenkinsopp, Alter). Olam ha-Tanach denkt an die berühmten Bogenschützen von Kusch, die den Bogen „ziehen“.
   - *U-morat* (וּמוֹרָט), „glatt“: mit glänzender Haut wie poliertes Metall (Daʿat Mikra) oder mit wenig Bart und Haar (Alter, Blenkinsopp, Luzzatto). Auffällig ist, dass der Text die dunkle Hautfarbe nicht erwähnt (Alter, Blenkinsopp).
@@ -40,6 +47,7 @@ Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das 
 
 **3 Ihr alle, die ihr die Welt bewohnt und auf der Erde zu Hause seid: Wird auf den Bergen das Zeichen gehoben, so seht hin! Wird das Schofar geblasen, so hört!**
 - *Warum plötzlich die ganze Welt?* Eben ging es um ein paar Boten in kleinen Booten. Luzzatto liest daraus: Ihr braucht gar keine Boten zu schicken. Was jetzt geschieht, erfährt jeder von selbst, so wie man eine Fahne auf dem Berg sieht und ein Schofar im ganzen Tal hört.
+  - Das Gegenstück zur Geheimpolitik: So überlegt Blenkinsopp. Die Gesandten planen und verhandeln im Verborgenen. Gottes Botschaft wird auf den Bergen angekündigt, mit Fahne und Horn.
 - *Was bedeuten Fahne und Horn?* *Nes* (נֵס), ein Zeichen auf einer Stange, und *schofar* (שׁוֹפָר) rufen ein Heer zusammen (Alter, Daʿat Mikra). In diesem Buch haben sie zwei Seiten.
   - Zum Krieg: In 5,26 und 13,2 ruft das Zeichen fremde Heere.
   - Zur Heimkehr: In 11,12 und 27,13 sammelt es die Verstreuten Israels.
@@ -52,9 +60,11 @@ Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das 
   - Er wartet auf den richtigen Augenblick: V. 5 sagt, wann er kommt.
   - Er wendet sich Zion zu: So Raschi. Wenn die Feinde ihren Lohn haben, lässt Gott alles andere ruhen und blickt gnädig auf sein Haus.
   - Der *Prophet* sitzt still: So Luzzatto. Wer selbst handelt, kann doch nicht nur zuschauen. Also soll Jeschajahu ruhig an seinem Ort bleiben und sehen, was kommt.
+- *Wo bleibt der Donnerschlag?* Oswalt zeigt, wie der Text Spannung aufbaut. Boten laufen, die Welt soll hinsehen, gleich muss etwas Gewaltiges geschehen. Und dann: „Ich will still sein.“ Das erinnert ihn an Elijahu am Berg Chorew. Dort war Gott nicht in Sturm und Feuer, sondern in einer leisen Stimme (1 Kön 19,11–12). Ein ruhiger Blick Gottes wiegt für Oswalt mehr als alle Beratungen der Mächtigen (vgl. Ps 33,13–17).
 - *Dasselbe Wort wie bei Achas:* „Bleib ruhig“, *haschket* (הַשְׁקֵט), sagte der Prophet dem zitternden König (7,4). Und später: „In Stille und Vertrauen liegt eure Kraft“ (30,15). Was er von Menschen verlangt, tut Gott hier selbst. Blenkinsopp hört hier dieselbe Botschaft wie in 30,15 und 7,9: Vertraut, statt Pläne zu schmieden!
 - *Hitze und Tau, was hat das mit Stille zu tun?* *Ke-chom zach* (כְּחֹם צַח), „wie klare Hitze“, und *ke-aw tal* (כְּעָב טַל), „wie eine Tauwolke“.
   - Beides ist lautlos: Ein Sommertag flimmert, ein Wölkchen steht am Himmel, und nichts bewegt sich. In dieser Zeit reift die Frucht (nach Alter und Olam ha-Tanach: Alle Bilder weisen auf die nahe Ernte).
+  - Beides wird langsam spürbar: So Oswalt. Die Hitze steigt leise an, bis man sie am Nachmittag kaum noch erträgt. Der Dunst zieht von der Küste die Täler herauf. So lässt Gott merken, dass er da ist.
   - Beides lädt zum Ausruhen ein: So Daʿat Mikra. Bei großer Hitze bleibt man im Haus. Und wenn sich der Himmel bei der Ernte kurz bewölkt, setzen sich die müden Schnitter hin.
   - Beides tut gut: So Raschi. Sonne nach dem Regen lässt alles wachsen, und Tau erfrischt die Schnitter, ohne dem Korn zu schaden.
   - Beides ist unerwartet: So Luzzatto und eine Erklärung bei Daʿat Mikra. Hitze am frühen Morgen und Wolken im trockenen Sommer kommen fast nie vor. So überraschend wird der Feind fallen.
@@ -71,6 +81,7 @@ Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das 
 
 **6 Liegen bleiben sie alle zusammen für den Raubvogel der Berge und für die Tiere der Erde. Den Sommer über sitzt der Raubvogel darauf, und den Winter über alle Tiere der Erde.**
 - *Was liegt da?* Das Bild kippt. Eben waren es noch abgeschnittene Zweige, jetzt sind es tote Soldaten (Olam ha-Tanach, Daʿat Mikra). Sie sind so viele, dass die Tiere ein ganzes Jahr davon leben.
+- *Blieben die Toten wirklich so lange liegen?* Oswalt hält den Vers für eine genaue Vorhersage dessen, was nach Sanheribs Abzug geschah. Von 185 000 Toten erzählt 37,36. So viele zu begraben, hätte sehr lange gedauert.
 - *Sommer und Winter als Verben:* Das Hebräische macht aus „Sommer“ und „Winter“ Tätigkeitswörter: *we-kaz* (וְקָץ), „er verbringt den Sommer“, und *techeraf* (תֶּחֱרָף), „es verbringt den Winter“. Gemeint sind beide für das ganze Jahr. Oder der Dichter teilt sie ein: Vögel sieht man eher im Sommer, Landtiere eher im Winter (Luzzatto).
 - *Warum so schrecklich?* Ein Toter ohne Grab war das Schlimmste, was man sich denken konnte. Die Tora droht es Israel an, wenn es den Bund bricht (Dtn 28,26). Hier trifft es die, die Israel vernichten wollten (Daʿat Mikra). Ähnlich beschreibt Jecheskel das Ende von Gog (Ez 39,4.17–20). Raschi verbindet unseren Vers mit der Überlieferung, dass Gogs Gericht zwölf Monate dauert.
 - *Welcher Vogel?* *Ajit* (עַיִט) bezeichnet Raubvögel, die auch Aas fressen. Einer von ihnen stürzte sich auf Awrahams Opferstücke, und Awraham scheuchte ihn weg (Gen 15,11). Bei diesen Toten scheucht ihn niemand fort.
@@ -87,6 +98,8 @@ Boten aus dem fernsten Land, das man kannte, gleiten in Papyrusbooten über das 
   - Zum Teil: So Daʿat Mikra. Als Sanheribs Niederlage bekannt wurde, werden auch in Kusch Menschen aufmerksam geworden sein. 2 Chr 32,23 erzählt, dass damals viele Gaben nach Jerusalem brachten. Manche fügen hinzu, dass es seither in Kusch und Ägypten immer Gemeinden gab, die dem Ewigen dienten. Doch das meiste steht noch aus, und darum sagt man V. 3 bis heute an Rosch Haschana.
   - Es kann gut sein: So Luzzatto. Das Königebuch erzählt davon nichts, weil es keine Folgen hatte. Von den Gesandten Babels erzählt es nur, weil daraus Unglück entstand (Kap. 39).
 - *Kam die Hilfe aus Kusch, auf die man hoffte?* Ja. 701 v. führte Taharqa, in der Bibel Tirhaka, damals noch Prinz, ein Heer nach Norden, um Chiskijahu beizustehen. Allein vom oberen Nil bis nach Memphis waren das fast dreitausend Kilometer (Kitchen; siehe zu 2 Kön 19,9). Gerettet wurde Jerusalem am Ende aber nicht durch ihn (37,36).
-- *Wer sagt es noch?* Zefanja, zwei oder drei Generationen später, fast mit denselben Worten: „Von jenseits der Ströme von Kusch … bringen sie meine Gabe“ (Zef 3,10). Und in Ps 68,32 streckt Kusch seine Hände zu Gott aus (Daʿat Mikra).
+- *Wer sagt noch, dass Kusch zu Gott kommt?* Zefanja, zwei oder drei Generationen später, fast mit denselben Worten: „Von jenseits der Ströme von Kusch … bringen sie meine Gabe“ (Zef 3,10). Und in Ps 68,32 streckt Kusch seine Hände zu Gott aus (Daʿat Mikra). Bei Zefanja klingen V. 1 und V. 7 zusammen an. Blenkinsopp schließt daraus: Er schöpfte wahrscheinlich aus Jeschajahu und nicht umgekehrt.
 - *Warum „Ort des Namens“?* *Mekom schem* (מְקוֹם שֵׁם): Gott wohnt nicht *in* einem Haus, aber sein Name ist dort. So betete Schlomo, als er den Tempel einweihte (1 Kön 8,27–29; Olam ha-Tanach). Daʿat Mikra hört auch die Lade mit, über der „der Name des Ewigen der Heerscharen“ ausgerufen ist (2 Sam 6,2).
+  - Ist der Ausdruck jünger als Jeschajahu? Manche Forscher meinen das. Er erinnert an das fünfte Buch der Tora (Dtn 12,11), und dessen Lehre setzen sie erst in das 7. Jh. v. Oswalt dreht den Schluss um: Könnte ein Vers wie dieser nicht zeigen, dass man diese Lehre schon früher kannte?
+  - Was der Name bedeutet: Er steht für Gottes Wesen und seinen Ruf. Darum kommen die Völker, sagt Oswalt: weil dieser Gott gerecht ist und doch liebt, weil er richtet und doch rettet.
 - *Der letzte Name:* Der ganze Spruch von Kapitel 17 an begann mit *Dammesek* (דַּמֶּשֶׂק), einer Stadt, die aufhört, eine Stadt zu sein. Er endet mit *Zijon* (צִיּוֹן), das bleibt (Daʿat Mikra). Dorthin gehen auch in 2,2–3 alle Völker. Selbst das Volk vom Ende der Welt findet den Weg.

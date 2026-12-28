@@ -3,6 +3,7 @@ b506d3ae6f
 015577eba3	
 7a787e59cd	prophetie
 677fa586eb	prophetie
+befe440d82	ethik
 eb3c007e7f	aufbau
 f4980cc3fb	aufbau
 7533833b46	aufbau
@@ -13,6 +14,8 @@ f4980cc3fb	aufbau
 f99f83d9f9	aufbau
 26fcf82e4f	aufbau
 45e2ea1e27	aufbau,sprache
+bebb35b483	aufbau
+f7f418b910	
 14093890fd	
 6d321be0ae	text
 eb61766e74	aufbau
@@ -44,11 +47,14 @@ bbf44b842b
 fc3930c9a4	sprache
 87b54aa194	aufbau
 363e03eaa2	person
+b17ef973d5	
 2f5bfa4434	ethik
+e3a7bb65e0	orient,aufbau
 60bd2451b9	text
 3d71494827	
 469ebb1545	
 a73325e23f	aufbau
+721e7adbe2	sprache
 80c5653df1	
 ce88004c93	sprache,ort
 f15d5899ab	aufbau
@@ -59,6 +65,7 @@ b5710ffb3a	kult,ethik
 4210af114e	halacha
 d249befa43	kult
 47e29d9aa8	hist,kult
+a643e3fd9f	
 a2152c76f1	ethik
 a2a601327c	text
 9c79a1b754	
@@ -72,19 +79,26 @@ ddc100cce4	sprache
 e48debb27f	prophetie
 9f04676175	prophetie,wunder
 7e86fbdce4	
+e29c4a25f8	
 da3c15fc0d	ethik
 38b96c4985	text
 bc17cf1319	text
 6a946d8b3b	hist,sprache
 89959d171a	
 4dea8fddc8	ethik
+c59431c613	ethik
 539a929f7f	
 d650054781	text
 5224ec930e	krieg
+929ca71044	orient,hist
+9fe8a6bad6	orient
 d06fe3feef	text
 d58935251e	
 8cb490fa8e	aufbau
 cf1b271a63	aufbau
+a94c2ab945	aufbau
+c1cdae681a	
+acec384fa2	
 2207a5f254	
 248bab1cbe	krieg
 1708528230	prophetie
@@ -99,6 +113,9 @@ f1c40d2a7e
 c1a39ae3e6	text
 360bad0fbb	aufbau
 66e653507c	aufbau
+afd02681b7	aufbau
+2484caec4f	
+24d9547e81	sprache
 7dbfcd882a	ethik
 27a761e2a3	ethik
 b965fdee40	aufbau
@@ -108,7 +125,7 @@ a51e87344b
 07b4778072	
 e296f94711	text
 9b9fcdc748	sprache
-f38ddf5a3e	ethik,frage
+b9e2172c28	ethik,sprache
 f8b7f5ca67	person
 2b1206b9bd	text
 c17bad3300	tradition

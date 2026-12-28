@@ -1,6 +1,12 @@
 9c121a41d8	
 b38838ec78	ethik
 6acf7c7916	aufbau
+a8e20832ff	aufbau
+7597772146	
+1a080827de	
+a20bc32cfc	ethik
+009489bfe9	aufbau,ethik
+129a99d95d	arch,hist
 e5409337f5	aufbau
 5fe6fa7a96	hist
 fdcd8cff6e	hist
@@ -51,6 +57,7 @@ ae0f58686e	aufbau
 765700baca	sprache
 b03369dcf9	
 3b087d534c	
+ab87e7fa81	
 1a82a01501	midrasch
 eb577a805d	aufbau
 7a6ed095c1	aufbau
@@ -61,7 +68,7 @@ ccc526f8e6	ethik
 90cc043c65	prophetie
 aa2a2d830e	sprache
 25fecbb315	sprache
-8964dec380	orient
+cfef6d7f7a	orient
 23adc29986	aufbau
 c9226543b2	aufbau
 ebbba0e995	sprache
@@ -82,6 +89,7 @@ d607cc73d9	sprache
 77241f6e48	sprache
 90856d2fde	
 89d65b4fdb	ethik
+1c046e6f00	sprache
 1c913f4964	sprache
 3714c441d0	ethik
 fa8c1c53dd	text
@@ -103,7 +111,7 @@ c999f9a48a	aufbau
 66187f47fa	ethik
 264384407c	
 393743e2f4	ethik
-92beac7faa	aufbau,sprache
+8b89c0e2cf	aufbau
 ca31c66ff5	
 a4706bbac1	sprache,ethik
 632af14342	ethik
@@ -128,12 +136,14 @@ ef36d9cc60	sprache
 42d080c599	sprache
 89656c96a8	
 7440dc2b07	
+710a4f0c2f	aufbau
 e6bb910dd7	sprache,aufbau
 c10486c77f	aufbau
 20ff0b05c8	aufbau
 b2f0746afc	ethik
 52ea43d56e	aufbau,ethik
 3ac2a3d8ce	aufbau
+8c0b181702	aufbau
 83b0f9e296	ethik
 c6c05c37e2	ethik
 f100dd1c34	kult
@@ -151,11 +161,12 @@ f51557a050	sprache
 990fbd4fa6	ethik
 dfbde45cbe	
 8dddcea078	text
+3a20158b1e	ethik
 b47caea132	hist
 6b2d7e1cf3	ethik,aufbau
 3ad1e1b02b	sprache
 22013b9581	
-b05bb011bc	ethik
+972240c75e	
 bd2c3b0d55	aufbau
 226d28f85f	ethik
 a83f11fa25	aufbau
@@ -187,7 +198,7 @@ d96018cbf8	krieg
 48f73c259b	ethik
 5d1e49095c	
 4ea19b0222	
-e59011e1cc	ethik
+f4381fa164	aufbau,ethik
 3498437336	
 0d3351e1c7	wunder
 51110babda	text
@@ -195,11 +206,13 @@ a53486f569	prophetie,ethik,frage
 6b309a387e	sprache
 7a558e6c00	sprache
 eafb21c8dd	sprache
+f4ec99f2fd	sprache
 cb5da7b808	midrasch,ethik
 7718efd95b	prophetie
 e50b426986	
 b6ead290e5	sprache
 3587a22f47	aufbau
+60e2e2c611	aufbau
 32a80bafb4	aufbau
 01495044fd	aufbau
 57c1abc5cf	aufbau
@@ -232,7 +245,7 @@ f8eeb454f7	sprache
 fc36a1550d	
 9c8e4a145b	
 b1c5d534e5	ethik,sprache
-f4cb8be3aa	sprache
+eef3665e1a	aufbau
 c962c51887	hist
 9b09e85746	text
 50eca7cc0f	ethik

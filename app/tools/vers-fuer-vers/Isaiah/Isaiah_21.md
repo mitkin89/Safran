@@ -1,26 +1,29 @@
 # Jeschajahu 21 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Schau über den Propheten hin und wirft ihn fast um. Ein Festmahl wird zum Alarm, ein Wächter starrt Tag und Nacht in die Ferne, und schließlich kommt die Nachricht: „Gefallen, gefallen ist Babel!“ (V. 1–10) Im zweiten ruft jemand mitten in der Nacht: „Wächter, wie spät ist es?“ (V. 11–12) Im dritten irren Karawanen durch das Gestrüpp Arabiens, durstig und auf der Flucht (V. 13–17).
 
 - *Warum ist hier alles so rätselhaft?* Schon die Überschriften klingen wie Rätsel. Olam ha-Tanach hält das für gewollt: Der Prophet redet hier wie ein Orakel, das andeutet und nicht erklärt. „Wüste des Meeres“ (V. 1) löst sich erst in V. 9 auf: Babel ist gemeint. „Duma“ (V. 11) bleibt bis zum Schluss offen.
-- *Welches Babel fällt hier, und wann?* Zur großen Frage, wie Jeschajahu vom Sturz Babels reden konnte, siehe die Einleitung zu Kapitel 13. Zu diesem Spruch gibt es drei Antworten:
+- *Welches Babel fällt hier, und wann?* Zur großen Frage, wie Jeschajahu vom Sturz Babels reden konnte, siehe die Einleitung zu Kapitel 13. Zu diesem Spruch gibt es vier Antworten:
   - Das Babel, das Koresch im Jahr 539 v. einnahm: So die meisten Ausleger, darunter Ibn Esra und Luzzatto. Dafür spricht, dass Elam und Medien angreifen (V. 2).
   - Das Babel, das Sanherib zerstörte: So einige neuere Ausleger (bei Daʿat Mikra). In Jeschajahus Tagen regierte dort Merodach-Baladan, ein Rebell gegen Assyrien, und Chiskijahu nahm seine Gesandten freundlich auf (Kap. 39). Im Jahr 689 v. machte Sanherib die Stadt dem Erdboden gleich und zerschlug ihre Götterbilder. Dann wäre der Spruch keine frohe Botschaft, sondern eine schlimme: Euer Verbündeter ist verloren, setzt nicht auf ihn!
   - Mehrere Male: Blenkinsopp zählt auf, wie oft Babel erobert wurde, von Sargon, von Sanherib, von Assurbanipal, von Koresch und von zwei späteren Perserkönigen. Ein solcher Spruch konnte bei jedem neuen Sturz wieder wahr werden. Er selbst denkt vor allem an die Jahre kurz vor Koresch, weil die Meder in assyrischer Zeit auf Babels Seite standen.
+  - Nah und fern in einer Schau: So der christliche Ausleger John N. Oswalt. Wer Vorhersage für möglich hält, kann den ganzen Spruch in Jeschajahus Jahrhundert setzen. Damals musste Jehuda hören: Babel kann euch nicht auf Dauer helfen. Aber die endgültige Niederlage Babels stand noch bevor, und der Prophet wusste, dass die Stadt erst noch mächtig wird (39,5–7). Darum fließen für Oswalt beide Bilder zusammen.
 - *Was verbindet die drei Sprüche?* Die Wüste im Osten und Süden (Olam ha-Tanach) und einer, der wacht. Im ersten steht ein Späher auf dem Turm (V. 6–8), im zweiten ein Wächter in der Nacht (V. 11–12; Daʿat Mikra, Blenkinsopp).
+  - Die Wege nach Babel: So Oswalt. Im Norden hielt Assyrien die Straßen fest in der Hand. Wollte Babel die kleinen Länder am Mittelmeer zum Aufstand ermuntern, blieb nur der Seeweg um Arabien oder der Weg durch die Wüste über die Oasen Duma und Tema. Dann handeln alle drei Sprüche von Babel und seinen Verbündeten.
 - *Wie klingt das Kapitel?* Atemlos. Viele Zeilen bestehen nur aus zwei Wörtern, und das „und“ zwischen den Sätzen fehlt fast ganz. Daʿat Mikra sieht darin ein Zeichen hoher Dichtung. Man hört es besonders in V. 2 und V. 5.
 
 **1 Ausspruch über die Wüste des Meeres. Wie Stürme, die durch den Negev jagen, kommt es aus der Wüste, aus einem furchtbaren Land.**
 - *Eine Wüste aus Meer?* *Midbar jam* (מִדְבַּר־יָם) klingt wie ein Widerspruch in sich. Dass Babel gemeint ist, sagt erst V. 9. Warum heißt es so?
   - Wüste und Wasser zugleich: So Daʿat Mikra und Olam ha-Tanach. Von Israel aus liegt Babel hinter der großen Wüste. Und es liegt am Eufrat, dessen Hochwasser das Land in ein Meer verwandelte. Jirmejahu nennt Babel die Stadt „an vielen Wassern“ (Jer 51,13).
   - Eine Ebene, die einmal Meer war: So Luzzatto. *Midbar* (מִדְבַּר) kann auch einfach „weites Land“ heißen. Er führt griechische Geschichtsschreiber an, nach denen die Gegend früher unter Wasser stand, bis man Dämme gegen den Eufrat baute.
-  - Ein wirklicher Name: Der sumpfige Süden Babyloniens am Persischen Golf hieß auf Akkadisch „Meerland“ (Blenkinsopp; auch Alter findet das am wahrscheinlichsten).
+  - Ein wirklicher Name: Der sumpfige Süden Babyloniens am Persischen Golf hieß auf Akkadisch „Meerland“ (Blenkinsopp; auch Alter findet das am wahrscheinlichsten). Oswalt hört darin vielleicht Spott: Wer dort Hilfe sucht, findet eine Wüste.
   - „Meer“ heißt hier Westen: So Ibn Esra. Babel liegt westlich von Medien und Persien, und dazwischen liegt Wüste.
 - *Was stürmt da heran?* Der Vers sagt nur: „es kommt“ oder „er kommt“, *ba* (בָּא).
   - Der Feind: So Ibn Esra, Luzzatto und Alter. Die Heere brechen über Babel herein, so plötzlich und heftig wie ein Sandsturm.
   - Die Prophetie selbst: So Daʿat Mikra, ähnlich Blenkinsopp. Der Prophet beschreibt, wie es ihn überfällt. So brausen im Negev die Stürme heran, wirbeln Staub auf, und der Mensch wird schwach davon. Von einem Wind, der über ihn hinfuhr, erzählt auch Elifas im Buch Ijob, als er nachts eine Stimme hörte (Ijob 4,15).
+  - Mit Absicht ungesagt: So Oswalt. Der Spruch will hier weniger erklären als erschüttern. Gerade weil das „Es“ keinen Namen hat, klingt es so bedrohlich.
 - *Warum „furchtbares Land“?* *Noraa* (נוֹרָאָה) nennt die Tora auch die Wüste, durch die Israel zog, „die große und furchtbare“ (Dtn 8,15; Daʿat Mikra). Radak meint, es sei einfach ein fernes Land: Was man nicht kennt, fürchtet man mehr. In der großen Jesajarolle schrieb der Schreiber tatsächlich zuerst *rechoka* (רחוקה), „fern“, strich es und setzte „furchtbar“ darüber (Blenkinsopp).
 - *Eine andere Lesart:* Die Septuaginta hat nur „Schau der Wüste“ (τὸ ὅραμα τῆς ἐρήμου), ohne „Meer“. In der großen Jesajarolle steht statt „Wüste des Meeres“ *dewar jam* (דבר ים), „Wort des Meeres“ oder „Wort vom Meer“. Vielleicht war die Überschrift schon damals ein Rätsel. Olam ha-Tanach verteidigt unseren Text: Das Wort „Wüste“ kommt im selben Vers noch einmal vor, und viele dieser Überschriften nehmen ein Wort aus ihrem Spruch auf.
 - *Daniel liest vor:* Nach einem Midrasch kamen in der Nacht, in der Babel fiel, die Israeliten zu Daniel und klagten: Alles Böse, das Jirmejahu ansagte, ist eingetroffen, nur das Gute nicht. Da ließ er sich das Buch Jeschajahu bringen und las, bis er zu diesem Vers kam (Schir ha-Schirim Rabba 3,4).
@@ -32,9 +35,12 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Elam und Medien sind die Treulosen: So Olam ha-Tanach. In assyrischer Zeit hatten sie Babel unterstützt, später wurden sie seine Feinde.
   - Jetzt ist noch Babel der Räuber: So Luzzatto. Der Prophet sieht zuerst, wie Babel ungehindert die Länder ausraubt. Das ist die „harte Schau“. Dann hält er es nicht mehr aus und ruft Elam und Medien herbei.
   - Dieselben beiden Wörter stehen in 33,1. Dort trifft den Verwüster, was er anderen getan hat.
-- *Wer waren Elam und Medien?* Zwei Völker östlich von Babylonien, im heutigen Iran. Mehr zu den Medern steht zu 13,17. Persien, das Babel am Ende eroberte, wird nicht genannt. Daʿat Mikra bemerkt: Von allen Propheten erwähnt nur Jecheskel dieses Volk.
+- *Wer waren Elam und Medien?* Zwei Völker östlich von Babylonien, im heutigen Iran. Mehr zu den Medern steht zu 13,17. Persien, das Babel am Ende eroberte, wird nicht genannt. Daʿat Mikra bemerkt: Von allen Propheten erwähnt nur Jecheskel dieses Volk. Elam wurde um 647 v. von Assyrien schwer verwüstet. Persische Reliefs zeigen Elamiter aber hundert Jahre später im Heer des Koresch. Dass sie mit ihm gegen Babel zogen, ist also gut denkbar (Blenkinsopp).
 - *Befehle an fremde Heere:* *Ali* (עֲלִי), „zieh hinauf“, und *zuri* (צוּרִי), „belagere“. Der Prophet ruft den Soldaten zu, als stünden sie vor ihm. So wird sichtbar, was erst noch kommt (Daʿat Mikra).
   - Oder ist es Spott? Wer an Sanheribs Feldzug denkt, hört den Ruf anders: Elam und Medien halfen damals Babel gegen Assyrien. „Zieht nur los! Es wird euch nichts nützen“ (bei Daʿat Mikra).
+- *Konnte man das um 700 v. verstehen?* Damals standen Elam und Medien auf Babels Seite. Darum setzen viele den Spruch erst in die Zeit des Koresch. Oswalt lässt das nicht gelten und nennt zwei Möglichkeiten.
+  - Beide Völker waren als Plünderer bekannt. Der Prophet konnte sie als Bild für Zerstörer überhaupt gebrauchen.
+  - Oder es ist bittere Ironie: Jeschajahu hielt nichts von Bündnissen. Nun ruft er ausgerechnet Babels Freunde auf, es zu verraten.
 - *Wessen Seufzen hört auf?* *Kol anchata hischbati* (כָּל־אַנְחָתָה הִשְׁבַּתִּי), „all ihr Seufzen habe ich beendet“. Es spricht wohl Gott.
   - Das Seufzen der Welt: So Luzzatto. Babel ließ alle seufzen, und damit ist es nun vorbei. „Es ruht, es rastet die ganze Erde“ (14,7).
   - Das Seufzen Babels selbst: So Daʿat Mikra. Keiner soll es hören, damit niemand Mitleid bekommt und die Feinde nicht nachlassen.
@@ -43,10 +49,11 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
 
 **3–4 Darum ist mein Leib voller Beben, Wehen packen mich wie die Wehen einer Gebärenden. Ich krümme mich vom Hören, bin entsetzt vom Sehen. Mein Herz irrt, Schauder überfällt mich. Der Abend, nach dem ich mich sehnte, ist mir zum Schrecken geworden.**
 - *Warum leidet er mit dem Feind?* Babel ist nicht sein Freund, und trotzdem bricht der Prophet fast zusammen.
-  - Weil er Mitleid hat: So ein Midrasch (bei Raschi, ihm folgt Luzzatto). Ein Prophet Israels trauert auch um das Unglück der Völker. So weinte er schon um Moab (15,5).
+  - Weil er Mitleid hat: So ein Midrasch (bei Raschi, ihm folgt Luzzatto). Ein Prophet Israels trauert auch um das Unglück der Völker. So weinte er schon um Moab (15,5). Auch Oswalt hört hier echtes Mitgefühl. In Kapitel 13–14 steht Babel für den menschlichen Hochmut, und mit einem Sinnbild leidet man nicht. Hier geht es um Menschen aus Fleisch und Blut, um Verwundete und zerrissene Familien.
   - Weil die Schau selbst so furchtbar ist: So Olam ha-Tanach. Er wünscht Babel den Untergang. Aber was er sieht, ist nicht auszuhalten. Hoffen und Entsetzen gehen zusammen.
   - Weil er in fremder Haut steckt: So Ibn Esra. Der Prophet redet, als wäre er ein Babylonier oder König Belschazzar selbst.
   - Alles drei zugleich: So Daʿat Mikra. Wer Gottes Wort empfängt, zittert. Wer das Unglück sieht, erschrickt. Und er spürt im eigenen Leib die Angst derer, die es treffen wird.
+  - Oder weil eine Hoffnung zerbricht? Um 700 v. verlor Jehuda mit Babel einen Helfer gegen Assyrien. Darum passt der Schmerz für Oswalt besser in Jeschajahus Tage. Von den Propheten der Verbannung sorgt sich sonst keiner so um Babel, und die meisten begrüßen seinen Sturz.
 - *Wie malt er die Angst?* Von den Hüften bis zum Herzen. Es bebt, es krampft, er krümmt sich, das Herz verläuft sich.
   - „Beben“, *chalchala* (חַלְחָלָה): Im Wort steckt dieselbe Silbe zweimal, und so zittert es selbst.
   - „Wehen“, *zirim* (צִירִים): In 13,8 hatten sie die Leute von Babel gepackt. Jetzt packen sie ihn.
@@ -65,6 +72,7 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Die Herren von Babel: So die meisten Ausleger. Viele denken an Belschazzars Fest (Dan 5). Auch der Grieche Herodot erzählt, dass Babel fiel, während drinnen gefeiert wurde (Blenkinsopp). Olam ha-Tanach vergleicht das Fest in 22,12–13: Auch dort isst und trinkt man, während das Unglück schon vor der Tür steht.
   - Leute in Jehuda: So die Ausleger, die an Sanheribs Sieg über Babel denken (bei Daʿat Mikra). Man feierte den Aufstand Merodach-Baladans, und dann kam die Nachricht von seiner Niederlage.
   - Der Prophet: Eine weitere Möglichkeit bei Daʿat Mikra. Er setzt sich zum Abendessen, und mitten in der Mahlzeit überfällt ihn die Schau.
+- *Warum merken sie nichts?* Unrecht stumpft ab, sagt Oswalt, bis man sich ein Gericht gar nicht mehr vorstellen kann. So hielten schon Lots Schwiegersöhne seine Warnung für einen Scherz (Gen 19,14). Der Prophet windet sich vor Entsetzen, und die, die es trifft, tafeln.
 - *Was heißt* zafo ha-zafit *(צָפֹה הַצָּפִית)?* Die Worte kommen nur hier vor.
   - „Man stellt den Leuchter auf“: So Daʿat Mikra. Ein Midrasch weiß noch, dass man an manchen Orten den Leuchter *zafita* (צפיתא) nannte (Bereschit Rabba 63,14). Und zum gedeckten Tisch gehört Licht.
   - „Man breitet Decken aus“, auf den Tisch oder zum Sitzen: So Blenkinsopp und zwei Erklärungen bei Daʿat Mikra.
@@ -81,9 +89,10 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Eine Art Engel, der ihn begleitet: So Daʿat Mikra.
   - Ein Mensch: So Daʿat Mikra als weitere Möglichkeit. Elijahu schickte seinen Diener auf den Berg, um nach einer Wolke zu sehen (1 Kön 18,43). Auch Alter denkt an einen wirklichen Wächter, der Reiter kommen sieht.
   - Ein späterer Prophet: So Raschi nach einem Midrasch. Es ist Chawakkuk, der einmal wissen will, warum es Babel so lange gut geht.
+- *Überfallen oder warten?* In V. 1–4 bricht die Schau über den Propheten herein. Jetzt hält er geduldig nach ihr Ausschau. Blenkinsopp bemerkt, wie verschieden diese beiden Erfahrungen sind. Weil Chawakkuk sein Warten fast ebenso beschreibt, vermutet er, dass dieser den Spruch hier vor Augen hatte.
 - *Was kommt da angefahren?* *Rechew zemed paraschim* (רֶכֶב צֶמֶד פָּרָשִׁים) kann ein Wagen mit zwei Pferden sein oder ein Zug von Reitern zu zweien. Danach folgen Esel, *chamor* (חֲמוֹר), und Kamel, *gamal* (גָּמָל).
   - Boten von überall: Daʿat Mikra stellt sich vor, dass die Nachricht auf allem reist, was laufen kann. Vielleicht sind es heimkehrende Soldaten oder Flüchtlinge, die nahmen, was sie bekamen.
-  - Das Heer der Angreifer: So Olam ha-Tanach. Koresch hatte wirklich Krieger auf Kamelen, und sie entschieden manche Schlacht. Die Esel trugen wohl das Gepäck.
+  - Das Heer der Angreifer: So Olam ha-Tanach. Koresch hatte wirklich Krieger auf Kamelen, und sie entschieden manche Schlacht. Die Esel trugen wohl das Gepäck. Nach Xenophon rückten die Perser zu zweien vor und verwirrten den Feind mit Eseln und Kamelen (bei Oswalt).
 - *Dreimal „lauschen“:* *We-hikschiw keschew raw kaschew* (וְהִקְשִׁיב קֶשֶׁב רַב־קָשֶׁב). Der Satz spitzt selbst die Ohren. Luzzatto hört darin den Verlauf: Erst *sieht* der Wächter etwas in der Ferne. Dann *hört* er es. Dann wird es immer lauter.
 
 **8 Da ruft er wie ein Löwe: „Auf der Warte, Herr, stehe ich immerzu am Tag, und auf meinem Posten halte ich aus, Nacht um Nacht.“**
@@ -114,11 +123,12 @@ Drei kurze Sprüche, alle dunkel, alle aus der Wüste. Im ersten stürmt eine Sc
   - Die Worte des Propheten: So Luzzatto. Er legt seinen Zuhörern vor, was er auf seiner Tenne gedroschen hat, als sagte er: „Das ist das reine Korn, mehr habe ich nicht.“
 - *Ein treuer Bote:* Am Anfang wurde *ihm* etwas gemeldet, *huggad* (הֻגַּד, V. 2). Der Späher sollte melden, *jaggid* (יַגִּיד, V. 6). Nun hat er es weitergemeldet, *higgadti* (הִגַּדְתִּי). Dreimal dasselbe Verb: Der Auftrag ist erfüllt (Daʿat Mikra).
 - *Zwei Namen Gottes:* „Der Ewige der Heerscharen“ kämpft gegen Babel. „Der Gott Israels“ tut es für sein Volk. Und er steht aufrecht, während die Götter der Stadt in Scherben liegen (Daʿat Mikra).
+- *Trost oder Bedauern?* Oft liest man den Vers als Trost: Euer Unterdrücker fällt. Für Oswalt kann er auch das Gegenteil sagen: Es tut dem Propheten leid, dass von Babel keine Hilfe gegen Assyrien kommt. Zwischen Kapitel 19–20 und 22 klingt der Spruch für ihn eher wie eine Warnung: Verlasst euch nicht auf die Völker, und fürchtet sie auch nicht!
 
 **11–12 Ausspruch über Duma. Man ruft zu mir aus Seïr: „Wächter, wie weit ist die Nacht? Wächter, wie weit ist sie?“ Der Wächter sagt: „Der Morgen kommt, und auch die Nacht. Wollt ihr fragen, so fragt! Kommt noch einmal wieder!“**
 Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. Man sieht nichts. Man hört nur eine Stimme aus der Finsternis und eine Antwort.
 - *Was ist Duma?*
-  - Eine Oase in Arabien: So Luzzatto und Daʿat Mikra. Duma ist ein Sohn Jischmaels (Gen 25,14). Der Ort liegt im Norden der arabischen Wüste und heißt arabisch Dumat al-Dschandal.
+  - Eine Oase in Arabien: So Luzzatto und Daʿat Mikra. Duma ist ein Sohn Jischmaels (Gen 25,14). Der Ort liegt im Norden der arabischen Wüste und heißt arabisch Dumat al-Dschandal. Auch Oswalt denkt an diese Oase. Dort kreuzten sich zwei Handelsstraßen. Fiel sie, so war Seïr vom Handel mit dem Osten abgeschnitten, und darum fragt man von dort so besorgt. Sanherib kam mit seinem Heer wirklich bis Duma.
   - Ein Name für Edom: So Olam ha-Tanach, ähnlich Blenkinsopp und Alter. Seïr liegt ja in Edom, und die Septuaginta übersetzt „Idumäa“ (ιδουμαίας).
   - „Stille“: *Duma* (דּוּמָה) heißt in den Psalmen das Schweigen der Toten (Ps 94,17; 115,17). Blenkinsopp vermutet ein Wortspiel: Edom, das Land des Schweigens. Olam ha-Tanach findet, dass der Klang gut zu dieser nächtlichen Szene passt.
 - *Wie klingt die Frage?* *Schomer ma mi-lajla, schomer ma mi-lel* (שֹׁמֵר מַה־מִלַּיְלָה שֹׁמֵר מַה־מִלֵּיל). Weiche Laute, m und l, kehren immer wieder, und beim zweiten Mal ist das Wort für „Nacht“ kürzer. So fragt einer, der es nicht erwarten kann (Daʿat Mikra). Alter nennt den Klang eindringlich und erinnert daran, dass spätere hebräische Dichter die Zeile oft aufgenommen haben.
@@ -127,6 +137,7 @@ Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. M
   - Wie lange das Unglück noch dauert: So Daʿat Mikra als den tieferen Sinn. „Nacht“ steht für Not. Vielleicht hatten die Assyrer Duma überfallen, und Flüchtlinge schickten von Seïr aus zum Propheten nach Jerusalem.
   - Ob der Wächter schläft: So Ibn Esra. Darum ruft man zweimal.
   - Sie machen sich lustig: So Luzzatto. „Na, du Wächter, der immer nur Schlimmes sieht, was gibt es denn heute Nacht?“
+- *Warum fragen Fremde einen Propheten Israels?* Oswalt hört hier schon einen Gedanken, der ab Kapitel 41 groß wird: Nur der Gott, der die Welt geschaffen hat, kann sagen, wohin sie geht (41,21–29). Die Leute aus Seïr scheinen das zu ahnen.
 - *Was ist das für eine Antwort?* *Ata woker we-gam lajla* (אָתָה בֹקֶר וְגַם־לָיְלָה), „Morgen kommt und auch Nacht“.
   - Das Unglück geht vorbei, aber ein neues kommt: So Daʿat Mikra. Mehr will der Prophet nicht verraten. Es reicht, wenn man die Not trägt, sobald sie da ist.
   - Nichts Neues: So Olam ha-Tanach und eine andere Erklärung bei Daʿat Mikra. Auf die Nacht folgt der Tag und auf den Tag die Nacht. Die Welt läuft, wie sie läuft.
@@ -161,6 +172,7 @@ Zwei Verse, einer der kürzesten Sprüche des Buches und einer der dunkelsten. M
 - *Wer war Kedar?* Ein großer Stamm von Zeltbewohnern mit Schafen und Kamelen, nach einem Sohn Jischmaels benannt (Gen 25,13). *Kedar* (קֵדָר) lebte in der Wüste zwischen Syrien und Arabien. Auch Assyrien führte gegen ihn Krieg.
   - Man hat etwas von ihnen gefunden: eine silberne Schale aus Ägypten, um 400 v. Darauf steht auf Aramäisch, sie sei das Geschenk von „Kainu, dem Sohn Geschems, König von Kedar“. Geschem ist wahrscheinlich der Araber, der Nechemja das Leben schwer machte (Neh 2,19; Daʿat Mikra, Kitchen).
 - *Warum gerade die Bogen?* Von ihrem Stammvater heißt es, er wurde „ein Bogenschütze“ (Gen 21,20; Raschi). *Kawod* (כָּבוֹד), „Pracht“, kann ihr Ansehen, ihr Reichtum oder ihre große Zahl sein (Daʿat Mikra).
+- *Wucht und Pracht:* Oswalt hört zwei verwandte Wörter zusammen, *koved* (כֹּבֶד), die „Wucht“ des Krieges (V. 15), und *kewod* (כְּבוֹד), die „Pracht“ Kedars. In beiden steckt „schwer“. Unter der einen bricht die andere zusammen. Auch der Satzbau von V. 17 malt das Ende: Lang und klangvoll zählt er Kedars Bogenschützen auf, dann bricht er mit einem einzigen Wort ab, *jimatu* (יִמְעָטוּ), „sie werden wenige sein“.
 - *Ein Jahr oder drei?* Wie ein Mietarbeiter seine Zeit zählt, steht zu 16,14. Der Spruch über Moab endet fast mit denselben Worten, nur sind es dort drei Jahre. Hier hat die große Jesajarolle ebenfalls „drei Jahre“. Der hebräische Text und die Septuaginta haben eines (ἐνιαυτὸς).
 - *Ging es in Erfüllung?* Wir wissen nicht, von welchem Jahr der Prophet zählt (Daʿat Mikra, Luzzatto). Kedar verschwand nicht. Hundert Jahre später spricht Jirmejahu wieder ein Gericht über den Stamm aus (Jer 49,28). Luzzatto findet das nicht seltsam: In hundert Jahren kann ein Volk fallen und wieder aufstehen. Und in 60,7 kommen die Herden Kedars als Geschenk nach Jerusalem.
 - *Was geht das Israel an?* Daʿat Mikra lässt mehrere Antworten stehen.

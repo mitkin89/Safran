@@ -9,6 +9,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
   - Assyrien wird immer frecher: Erst heißt es, Gott wolle nicht helfen, dann, er könne nicht, und zuletzt, er sei selbst der Betrüger (36,7.20; 37,10).
   - Chiskijahu kommt Gott immer näher: Erst bittet er den Propheten um ein Gebet (V. 4), dann betet er selbst (V. 15–20).
   - Gott antwortet Sanherib nicht direkt: Das Spottlied redet ihn zwar mit „du“ an, geschickt wird es aber an Chiskijahu. Auch am Ende wird der König nicht vom Engel getroffen, sondern von seinen Söhnen. Gott lässt sich auf keine Begegnung mit ihm ein.
+- *„Der lebendige Gott“:* Auf den Hohn Sanheribs antwortet Chiskijahu mit einem Namen. Zweimal nennt er Gott *Elohim chai* (אֱלֹהִים חַי, V. 4.17). Am Ende zeigt Gott, dass er ihn zu Recht trägt (V. 35; Beuken).
 - *König und Prophet finden zusammen:* Lange hatten sie über Ägypten gestritten. In der größten Not bittet der eine um Gebet, und der andere tröstet. Lau und Bin-Nun sehen in dieser Versöhnung den Höhepunkt für beide.
 - *Das Leitwort „hören“:* Das Verb *schama* (שָׁמַע) und das Hauptwort *schemua* (שְׁמוּעָה), „Nachricht“, ziehen sich durch beide Kapitel (Daʿat Mikra). Die Beamten verstehen (36,11), das Volk soll hören (36,13) und nicht hören (36,16). Chiskijahu hört (V. 1), Gott hat gehört (V. 4), und Sanherib hört eine Nachricht (V. 7.9). Der König bittet: „Höre!“ (V. 17) Und Gott fragt den Eroberer: „Hast du es nicht gehört?“ (V. 26)
 - *Sechs Worte des Propheten:* So viele enthält der Abschnitt Kapitel 36–39, und nur eines davon enthält ein Gedicht (Daʿat Mikra). Es reicht von V. 22 bis V. 32: Zuerst verspottet es Sanherib (V. 22–29), dann spricht es Chiskijahu Mut zu (V. 30–32).
@@ -20,6 +21,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 
 **2 Eljakim, den Vorsteher des Palastes, Schewna, den Schreiber, und die Ältesten der Priester schickt er, in Sackleinen gehüllt, zu Jeschajahu, dem Sohn des Amoz, dem Propheten.**
 - *Alle gemeinsam:* König, Beamte, Priester und Prophet, die ganze Führung des Volkes, bitten zusammen um Erbarmen (Daʿat Mikra). Joach fehlt. Vielleicht brauchte man ihn hier nicht, oder der Text ist gekürzt.
+- *Fragte man in der Not immer einen Propheten?* Im ganzen Alten Orient war das üblich, bezeugt schon in Mari am Eufrat im 18. Jh. v. (Blenkinsopp). Auch andere Könige Jehudas schickten eine solche Gesandtschaft mit Priestern: Joschijahu zur Prophetin Chulda (2 Kön 22,12–14), Zidkijahu zu Jirmejahu (Jer 21,1–2).
 - *„Der Prophet“:* Erst hier nennt das Buch Jeschajahu so, *ha-nawi* (הַנָּבִיא), und es tut es nur in diesen Erzählungen (V. 2; 38,1; 39,3; Beuken). In den Kapiteln davor hört man ihn reden und braucht kein Amt.
   - Warum so förmlich, mit Vater und Titel? Daʿat Mikra vermutet, dass der Abschnitt aus einem anderen Buch übernommen ist. Dort wurde der Prophet zum ersten Mal vorgestellt.
   - In 2 Kön 19,2 steht der Titel vor dem Namen des Vaters: „zu Jeschajahu, dem Propheten, dem Sohn des Amoz“.
@@ -28,7 +30,8 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 - *Drei Wörter für diesen Tag:* „Not“, *zara* (צָרָה), „Züchtigung“, *tochecha* (וְתוֹכֵחָה), und „Schmach“, *neaza* (וּנְאָצָה). Wer züchtigt hier, und wer wird geschmäht?
   - Jerusalem leidet: So Daʿat Mikra. Die Stadt wird geschlagen und verhöhnt, und dazu kommt der Hohn gegen Gott.
   - Der Feind sieht sich im Recht: So Raschi. Er nimmt seine Siege als Beweis, dass es keinen Gott gibt, der ihm standhält.
-  - Es ist Assyriens Tag: So Beuken. Er versteht die beiden letzten Wörter als das, was Gott jetzt mit dem Feind tun soll: ihn züchtigen und verwerfen.
+  - Es ist Assyriens Tag: So Beuken. Er versteht die beiden letzten Wörter als das, was Gott jetzt mit dem Feind tun soll: ihn züchtigen und verwerfen. Er begründet es mit den Wörtern. *Tochecha* ist sonst eine Strafe, die von Gott kommt (Hos 5,9; Ps 149,7). Und wo Gott das tut, was das Verb hinter *neaza* sagt, da verwirft er jemanden (Dtn 32,19; Jer 14,21).
+- *„Es fehlt die Kraft“:* *Koach* (וְכֹחַ). Der König von Assyrien hatte geprahlt: „Durch die Kraft meiner Hand habe ich es getan“, *be-choach jadi* (בְּכֹחַ יָדִי, 10,13). Jerusalem hat keine mehr, und gerade damit wendet es sich an Gott (nach Beuken).
 - *In der Sprache des Propheten:* Die Boten sprechen zu Jeschajahu in seiner eigenen, dichterischen Sprache (Alter). Das Bild steht auch in seinem Buch.
   - Vergebliche Wehen: „Wir waren schwanger, wir wanden uns, und als wir gebaren, war es Wind“ (26,17–18; Daʿat Mikra, Beuken).
   - Und die Antwort: Am Ende des Buches bringt Zion ihre Kinder zur Welt, noch ehe die Wehen kommen (66,7–9). Dort fragt Gott: „Sollte ich bis zum Durchbruch führen und nicht gebären lassen?“ Das Verb dort, *aschbir* (אַשְׁבִּיר), gehört zu demselben Stamm wie *maschber* (מַשְׁבֵּר) hier, die Stelle des Durchbruchs.
@@ -37,6 +40,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 **4 „Vielleicht hört der Ewige, dein Gott, die Worte des Raw-Schake, den der König von Assyrien, sein Herr, geschickt hat, um den lebendigen Gott zu verhöhnen, und straft ihn für die Worte, die der Ewige, dein Gott, gehört hat. So erhebe du ein Gebet für den Rest, der noch zu finden ist!“**
 - *Worum bittet er?* Nicht zuerst um Rettung. Er nennt die Lästerung. Haben wir selbst kein Verdienst, so hilft Gott vielleicht um seines Namens willen (Daʿat Mikra, ähnlich Beuken).
 - *Wer straft hier wen?* *We-hochiach* (וְהוֹכִיחַ) kann von Gott gesagt sein: Er wird ihn zur Rechenschaft ziehen. So verstehen es das Targum, Luzzatto, Alter und Beuken. Daʿat Mikra bezieht es auf den Raw-Schake, der mit seinen Siegen Beweise führen wollte.
+- *„Erhebe ein Gebet“:* *We-nasata tefilla* (וְנָשָׂאתָ תְפִלָּה). Für andere zu beten gehört zum Amt des Propheten. So taten es Awraham, Mosche und Schmuel (Gen 20,7; Num 11,2; 1 Sam 7,5; Beuken). Jirmejahu wird es mit denselben Wörtern verboten: „Erhebe für sie kein Flehen und kein Gebet“ (Jer 7,16).
 - *Der Rest:* *Scheerit* (הַשְּׁאֵרִית) ist ein Kernwort Jeschajahus. Es kann drohen, „*nur* ein Rest“, und es kann hoffen lassen, „ein Rest *bleibt*“ (7,3; 10,20–22; vgl. Beuken). Gott wird das Wort in V. 31–32 zum Versprechen machen.
 - *Kleine Unterschiede:* In 2 Kön 19,4 heißt es „*alle* Worte des Raw-Schake“. Hier fehlt „alle“, dafür steht es in Chiskijahus Gebet (V. 17), wo es im Königebuch fehlt. Die große Jesajarolle fügt am Ende hinzu: „die sich *in dieser Stadt* befinden“.
 
@@ -51,7 +55,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
   - Schrecken: So Daʿat Mikra und Alter. Eine Angst fällt auf ihn, und er bricht auf. Daʿat Mikra erwähnt auch eine einfachere Erklärung: der *Entschluss* heimzukehren.
   - Übermut: Daran denkt Beuken. Der Text lässt es offen, aber im Weiteren überschätzt sich Sanherib immer mehr.
 - *Welche Nachricht?* *Schemua* (שְׁמוּעָה) kann vieles meinen. Daʿat Mikra stellt drei Möglichkeiten nebeneinander.
-  - Der Schlag gegen sein Heer: Er war selbst nicht dort und hörte davon. So auch Beuken.
+  - Der Schlag gegen sein Heer: Er war selbst nicht dort und hörte davon. So auch Beuken, der es aus der Erzählung begründet. Als Sanherib von Tirhaka hört (V. 9), zieht er nicht heim, sondern droht nur noch mehr. Beim Schlag gegen das Heer aber kämpfte er vor Libna (V. 8). Er muss es also als Nachricht erfahren haben, auch wenn der Text das nicht eigens sagt.
   - Der Anmarsch Tirhakas (V. 9): Raschi teilt es auf. Wegen dieser Nachricht zog er zunächst nur von Jerusalem ab, und erst später kehrte er für immer heim.
   - Ein Aufstand in einem fernen Teil seines Reiches.
 - *Warum sagt der Prophet nichts vom Engel?* Man hatte ihn um etwas anderes gebeten: dass Sanherib abzieht. Das verspricht er. *Wie* es geschieht, mussten sie nicht wissen (Daʿat Mikra). Luzzatto sieht es ähnlich und fügt hinzu: Ein so großes Wunder hätten sie vielleicht nicht geglaubt.
@@ -66,6 +70,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
   - Eines treibt das andere: Kaum hört er es, da schickt er (Daʿat Mikra).
   - Zwei Bedeutungen: Raschi liest das zweite als „er nahm es an“. Man riet ihm, erst gegen Kusch zu ziehen, und das leuchtete ihm ein.
   - Beides zusammen: Die große Jesajarolle und die Septuaginta haben „er hörte und kehrte um“ (ἀκούσας ἀπέστρεψεν). Eine andere Jesajarolle aus Qumran, die hier beschädigt ist, hatte wohl nur eines der beiden Wörter (Beuken).
+- *Zweimal unterschätzt:* Ein anderer König macht ihm die Herrschaft streitig, und Sanherib verspottet ausgerechnet jetzt den Gott Israels, schlimmer als vorher der Raw-Schake. Beuken sieht einen Zusammenhang: Wie er Kusch nicht ernst nimmt, so nimmt er auch Gott nicht ernst. Und sich selbst überschätzt er.
 - *War Tirhaka schon König?* 701 v. noch nicht. Er führte wohl das Heer und wird nach dem Titel genannt, den er später trug (Kitchen; siehe zu 2 Kön 19,9).
 - *Was hofften die Leute in Jerusalem?* Lange hatten sie auf ein Heer aus dem Süden gewartet. Jetzt kommt es, und die Rettung bringt trotzdem ein anderer (Daʿat Mikra).
 
@@ -105,6 +110,7 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 
 **18–19 „Es ist wahr, Ewiger: Die Könige von Assyrien haben alle Länder verwüstet samt ihrem Boden und ihre Götter dem Feuer übergeben. Doch das waren keine Götter, sondern Werk von Menschenhänden, Holz und Stein. Darum konnten sie sie vernichten.“**
 - *„Es ist wahr“:* *Omnam* (אָמְנָם). Er gibt zu, was stimmt, und bestreitet nur die Folgerung. Assyrien hat gesiegt, aber noch nie gegen einen Gott (Daʿat Mikra). Das macht den Riesen auch kleiner: Er hat bisher nur Holz verbrannt (Beuken).
+- *Taten die Assyrer, was die Tora verlangt?* Götterbilder zu verbrennen ist dort Israels Aufgabe (Dtn 7,5.25). Beuken stellt es nur als Frage: Macht der Erzähler die Assyrer hier zum Beispiel, ohne dass sie es wollen? An ihnen sähe man dann, dass man dieses Gebot halten kann und kein Gott sich dafür rächt.
 - *Warum warfen sie Götterbilder ins Feuer?* Luzzatto unterscheidet. Besiegten Völkern ließen die Assyrer sonst ihre Götter (2 Kön 17,29–33). Wo sich aber eine Stadt lange gewehrt hatte, verbrannten sie auch die Götter, weil diese den Leuten Mut gemacht hatten. Zu den assyrischen Quellen siehe zu 2 Kön 19,17–18.
 - *Was heißt „alle Länder und ihr Land“?* *Et kol ha-arazot we-et arzam* (אֶת־כָּל־הָאֲרָצוֹת וְאֶת־אַרְצָם) klingt doppelt. In 2 Kön 19,17 steht es glatter: „die *Völker*“, *ha-gojim* (הַגּוֹיִם), „und ihr Land“.
   - Länder heißt hier ihre Bewohner: So Daʿat Mikra.
@@ -124,6 +130,8 @@ Chiskijahu geht in den Tempel und schickt zum Propheten. Der antwortet: Fürchte
 
 **22 „Dies ist das Wort, das der Ewige über ihn spricht: Dich verachtet, dich verlacht die Jungfrau, Tochter Zion! Hinter dir her schüttelt den Kopf die Tochter Jerusalem.“**
 Hier beginnt das Spottlied. Zuerst sieht und hört man eine Frau, die lacht. Am Anfang des Gedichts stehen „Tochter Zion“ und „Tochter Jerusalem“, am Ende „Jerusalem“ und „Berg Zion“ (V. 32). So umschließt die Stadt das ganze Gedicht (nach Daʿat Mikra).
+- *Wie ist das Spottlied gebaut?* Beuken sieht zwei Hälften, die einander antworten. Jede hat eine Frage: „Wen hast du verhöhnt?“ (V. 23) und „Hast du es nicht gehört?“ (V. 26). Auf die erste folgt, was Sanherib sagt (V. 24–25), auf die zweite, was Gott mit ihm vorhat (V. 26–27). Am Anfang steht das Lachen Zions (V. 22), am Ende das Urteil (V. 28–29).
+  - Er klagt sich selbst an: Die Propheten lassen Mächtige gern mit eigenen Worten auftreten (10,8–11; 14,13; 28,15). So stellen sie sich selbst bloß (Beuken).
 - *Wie klingt der Hohn?* *Basa lecha laaga lecha betulat bat Zijon* (בָּזָה לְךָ לָעֲגָה לְךָ בְּתוּלַת בַּת־צִיּוֹן): Die Wörter beginnen mit b, l, l, l, b, b, und fast überall klingt ein a (Beuken). Kurz und spitz, wie wenn jemand mit dem Finger zeigt.
 - *Wer ist sie?* „Tochter Zion“ ist die Stadt mit ihren Menschen. *Betula* (בְּתוּלַת), „Jungfrau“, hebt ihre Würde hervor (Olam ha-Tanach).
   - Ein abgewiesener Verehrer: Blenkinsopp malt das Bild aus. Der Eroberer wirbt plump um die Stadt, und sie lässt ihn stehen.
@@ -133,6 +141,7 @@ Hier beginnt das Spottlied. Zuerst sieht und hört man eine Frau, die lacht. Am 
 
 **23 „Wen hast du verhöhnt und gelästert? Gegen wen hast du die Stimme erhoben und deine Augen in die Höhe gerichtet? Gegen den Heiligen Israels!“**
 - *Ein Verhör:* „Wen?“, „gegen wen?“, *mi* (מִי). Die Fragen rücken immer näher, und die Antwort kommt erst mit den letzten Wörtern: *el Kedosch Jisrael* (אֶל־קְדוֹשׁ יִשְׂרָאֵל; nach Beuken).
+- *Zwei Wörter für den Hohn:* Chiskijahu hatte von „verhöhnen“ gesprochen, *charef* (לְחָרֵף, V. 4.17), Gott von „lästern“, *giddef* (גִּדְּפוּ, V. 6). Hier stehen beide nebeneinander, *cherafta we-giddafta* (חֵרַפְתָּ וְגִדַּפְתָּ). Die Anklage nimmt also das Wort des Königs und das Wort Gottes zusammen auf (nach Beuken).
 - *„Der Heilige Israels“:* So nennt Jeschajahu Gott am liebsten. Der Name sagt zugleich, was Sanherib verletzt hat: etwas Heiliges (Daʿat Mikra).
 - *„In die Höhe“:* *Marom* (מָרוֹם) hat hier zwei Seiten. Er schaut zum Himmel hinauf, und er schaut hochmütig (Daʿat Mikra). Das Wort kehrt im nächsten Vers zweimal wieder.
 
@@ -164,6 +173,7 @@ Hier beginnt das Spottlied. Zuerst sieht und hört man eine Frau, die lacht. Am 
   - Noch schärfer: Daʿat Mikra erwägt auch, dass die Trümmer Sanheribs *eigene* Städte sind. Früher traf es andere Frevler, jetzt bist du an der Reihe.
 - *Woher hätte er es hören können?* Von den Propheten. Raschi nennt Amos, der Israels Verbannung ansagte, lange bevor sie kam (Am 7,11).
   - Ein Gedanke für später: „Hast du es nicht gehört?“ fragt der Prophet in den Trostreden wieder (40,21.28). Dass Gott vorher sagt, was er tut, wird dort zum Beweis, dass er allein Gott ist (Beuken, Blenkinsopp).
+- *Plan gegen Plan:* Der Raw-Schake hatte gespottet, Chiskijahu habe keinen „Rat“ für den Krieg (36,5). Nun erfährt Sanherib, dass es längst einen Plan gibt, älter als er selbst (Blenkinsopp).
 - *Machen und bilden:* *Asa* (עָשִׂיתִי) und *jazar* (וִיצַרְתִּיהָ), „formen wie ein Töpfer“. Dasselbe Paar steht in 22,11. Dort wirft der Prophet Jerusalem vor, bei allen Kriegsvorbereitungen nicht auf den geachtet zu haben, der es „von fern her“ gebildet hat. Was Jerusalem vergaß, vergisst auch Sanherib (Olam ha-Tanach verweist auf die Stelle).
 - *Trümmer:* *Le-haschot* (לְהַשְׁאוֹת) kommt vom Wort für „verwüsten“. Es stand schon in der Berufung: „bis Städte verwüstet sind“ (6,11; Daʿat Mikra, Beuken).
 
@@ -186,6 +196,7 @@ Hier beginnt das Spottlied. Zuerst sieht und hört man eine Frau, die lacht. Am 
 - *Lärm oder Ruhe?* *Schaanancha* (וְשַׁאֲנַנְךָ) kann von „lärmen“ kommen oder von „sorglos sein“. Daʿat Mikra hört beides: Du wütest gegen mich und fühlst dich dabei ganz sicher. Vor falscher Sicherheit hatte der Prophet auch die Frauen Jerusalems gewarnt (32,9–11).
 - *Wie ein Tier:* Der Ring, *chach* (hier חַחִי), kommt in die Nase, der Zaum, *meteg* (hier וּמִתְגִּי), ans Maul. Der sich für einen Gott hielt, wird geführt wie ein Ochse (Alter, Olam ha-Tanach).
   - Kein bloßes Bild: Herrscher des Alten Orients ließen besiegte Feinde so darstellen. Olam ha-Tanach zeigt ein Felsbild vom Ende des dritten Jahrtausends v. Eine Göttin führt dort Gefangene an einem Nasenring.
+  - Zur Schau gestellt: Beuken führt an, was Asarhaddon, Sanheribs Sohn, von einem König namens Asuchili erzählt. Er brachte ihn nach Ninive und stellte ihn am Stadttor aus, neben einem Bären, einem Hund und einem Schwein.
   - Ein Echo aus Kapitel 30: Dort legt Gott „einen Zaum an die Kinnbacken der Völker“ (30,28; Daʿat Mikra).
 - *Nase und Lippen:* Beuken sieht darin Maß für Maß. Mit der Nase, *af* (hier בְּאַפֶּךָ), bezeichnet das Hebräische auch den Zorn, und mit den Lippen hatte er geprahlt.
 
@@ -209,6 +220,7 @@ Von Sanherib wendet sich das Wort zu Chiskijahu. „Für dich“, *lecha* (לְ�
 **32 „Denn aus Jerusalem geht ein Rest hervor und Entronnene vom Berg Zion. Der Eifer des Ewigen der Heerscharen wird das tun.“**
 - *Hinaus:* *Teze* (תֵּצֵא), „er geht hervor“. Der Raw-Schake hatte gerufen: „Kommt heraus zu mir!“ (36,16) Jetzt werden sie herauskommen, aber um das ganze Land wieder aufzubauen (vgl. Daʿat Mikra).
   - Fast derselbe Satz: „Denn von Zion geht Weisung aus und das Wort des Ewigen von Jerusalem“ (2,3). In der großen Jesajarolle sind die beiden Namen hier vertauscht: „Denn von *Zion* geht ein Rest aus und Entronnene von *Jerusalem*.“ So stimmt die Reihenfolge mit 2,3 überein.
+- *Wieso ein Rest, wenn die Stadt gar nicht fällt?* Beuken fällt auf, dass das Wort nicht recht zur Geschichte passt. Jerusalem bleibt unversehrt. Übrig bleibt am Ende eher ein Rest des assyrischen Heeres. Wer den Vers aber nach der Zerstörung Jerusalems liest, findet darin ein Versprechen: So wie die Stadt damals gerettet wurde, wird sie auch wieder bewohnt werden (vgl. 4,2–3).
 - *Der gleiche Schluss wie beim Königskind:* „Der Eifer des Ewigen der Heerscharen wird das tun“, *kinat Adonai zewaot taase sot* (קִנְאַת יְהוָה צְבָאוֹת תַּעֲשֶׂה־זֹּאת), steht Wort für Wort am Ende von 9,6. Blenkinsopp vermutet, dass dort an Chiskijahu gedacht ist, und der wird hier angesprochen.
   - Was heißt das? Rabbi Jochanan liest aus 9,6: Seit Chiskijahus Tagen steht Israel nicht mehr das Verdienst der Väter bei, nur noch Gottes eigener Eifer (Schabbat 55a). Raschi führt das zu unserem Vers an.
 

@@ -14,10 +14,13 @@ König Chiskijahu liegt im Sterben. Er betet, und Gott schenkt ihm fünfzehn Jah
   - Zwei Rettungen nebeneinander: Dieselben Worte gelten der Stadt und dem König, „ich beschirme diese Stadt“ (37,35; 38,6; Daʿat Mikra, Beuken).
 - *Vater und Sohn:* Achas wollte kein Zeichen, obwohl er eines wählen durfte, „tief unten oder hoch oben“ (7,11–12). Sein Sohn bekommt eines, und es geschieht an den Stufen seines Vaters (V. 8). Aus der Tiefe, an die Achas nicht denken wollte, kommt Chiskijahu lebend zurück (nach Beuken).
 - *Steht der König auch für sein Volk?* So lesen es Beuken und Blenkinsopp. Vom kranken Volk spricht das Buch schon am Anfang: „Der ganze Kopf ist krank“ (1,5–6). Später verspricht es: „Kein Einwohner sagt: Ich bin krank“ (33,24). Der König, der schon an den Toren der Totenwelt stand und wieder singen kann, wird so zum Bild der Hoffnung für alle.
+  - Ein Aufschub, keine Garantie: Nach Kapitel 37 könnte man meinen, Jerusalem könne nie etwas geschehen. Beuken liest dieses Kapitel als Dämpfer. Der gerettete König bekommt fünfzehn Jahre, keine Ewigkeit. So hat auch die Stadt nur eine Frist bekommen.
+  - Krank wie das verbannte Volk: Einige Bilder des Liedes findet Beuken bei Jirmejahu und in den Klageliedern wieder, etwa den Löwen (V. 13; Klgl 3,10). So deute das Lied die Krankheit des Königs als Bild für die Verbannung.
 
 **1 In jenen Tagen wird Chiskijahu todkrank. Der Prophet Jeschajahu, der Sohn des Amoz, kommt zu ihm und sagt: „So spricht der Ewige: Bestelle dein Haus, denn du stirbst und wirst nicht leben.“**
 Der Satz ist hart, und der Prophet mildert ihn nicht. Warum der König krank wurde, sagt der Text nicht.
 - *Eine Frage um Leben und Tod:* „Du wirst nicht leben“, *we-lo tichje* (וְלֹא תִחְיֶה). „Leben“ heißt bei Kranken auch „gesund werden“. Das Wort zieht sich durch das ganze Kapitel. Es steht in der Überschrift des Liedes, „er lebte wieder auf“, *wa-jechi* (וַיְחִי, V. 9), im Dank, „der Lebende, der Lebende“, *chai chai* (חַי חַי, V. 19), und im letzten Rat des Propheten, „damit er lebt“, *we-jechi* (וְיֶחִי, V. 21). Die Botschaft vom Tod wird Wort für Wort zurückgenommen (nach Beuken).
+- *Ist das eine Strafpredigt?* Nein, sagt Beuken. Es fehlen Vorwurf und Begründung. Hier redet Gott als der, der jedem Menschenleben ein Ende setzt. Auch die letzte Aufgabe ist für alle dieselbe, nämlich das eigene Haus zu ordnen, wie es Awraham, Jizchak und Jaakow taten (Gen 25,5–6; 27,1–4; 49).
 - *Warum wurde er krank?* Eine Schuld nennt der Text nicht.
   - Vielleicht vor Sorge: So Daʿat Mikra. Der Krieg gegen Sanherib hatte ihn aufgerieben.
   - Weil er keine Kinder wollte: So der Talmud (Berachot 10a). Diese Erzählung, den Streit, wer wen besuchen muss, und andere Gründe findet man zu 2 Kön 20,1.
@@ -34,6 +37,7 @@ Er bittet den Propheten nicht, für ihn zu beten. Er tut es selbst (Daʿat Mikra
 **4–6 Da ergeht das Wort des Ewigen an Jeschajahu: „Geh und sag zu Chiskijahu: So spricht der Ewige, der Gott deines Vorfahren David: Ich habe dein Gebet gehört, ich habe deine Tränen gesehen. Ich füge deinen Tagen fünfzehn Jahre hinzu. Aus der Hand des Königs von Assyrien rette ich dich und diese Stadt, und ich beschirme diese Stadt.“**
 Eben brachte der Prophet den Tod, jetzt bringt er das Leben. Wie ein Gotteswort zurückgenommen werden kann, steht zu 2 Kön 20,5.
 - *Das Gegenstück zum ersten Kapitel:* Dort sagte Gott zum Volk: „Ich verhülle meine Augen vor euch, und wenn ihr noch so viel betet, ich höre nicht“ (1,15). Hier sagt er: „Ich habe gehört“, *schamati* (שָׁמַעְתִּי), „ich habe gesehen“, *raiti* (רָאִיתִי). Daʿat Mikra stellt die beiden Stellen gegenüber: Was dort verweigert wird, geschieht hier.
+- *„Der Gott deines Vorfahren David“:* Chiskijahu hatte nur an sein eigenes Leben erinnert. Auf David berief er sich nicht. Gott tut es für ihn. Für Beuken liegt darin zweierlei: Gott erkennt an, dass dieser König nach Davids Vorbild gelebt hat, und er nennt den Grund, warum er hilft.
 - *Warum antwortet Gott nicht dem König selbst?* Chiskijahu ist kein Prophet. Und wer das erste Wort überbracht hat, soll es auch selbst widerrufen (Daʿat Mikra). Ähnlich ging es dem Propheten Natan: Eben hatte er David zum Bau des Tempels ermuntert, da musste er noch einmal hin und das Gegenteil sagen (2 Sam 7,3–5; Daʿat Mikra, Blenkinsopp).
 - *Warum ist von Assyrien und der Stadt die Rede?* Darum hatte der König gar nicht gebeten.
   - Angst macht kranker, und eine gute Nachricht beruhigt: So Daʿat Mikra. Zur Heilung gehört, dass der Kranke den Feind nicht mehr fürchten muss. Die Stadt nennt Gott eigens, damit niemand meint, nur der König werde gerettet.
@@ -47,6 +51,8 @@ Die erste Hälfte von V. 8 spricht Gott, die zweite berichtet, dass es so gescha
   - Es ist ein Bild für das Leben des Königs: Sein Tag war fast zu Ende. Nun steht er wieder in der Mitte (Daʿat Mikra).
   - Es ist ein Bild für den Feind: „Rückwärts“, *achorannit* (אֲחֹרַנִּית), geht auch Sanherib, zurück in sein Land (Daʿat Mikra).
   - Es bereitet das Lied vor: Der Schatten war „hinabgestiegen“, *jarda* (יָרְדָה). Im Lied heißen die Toten „die in die Grube hinabsteigen“, *jorde wor* (יוֹרְדֵי־בוֹר, V. 18). Beide Male dasselbe Verb. Gott kann den Abstieg umkehren (Beuken).
+- *Wie ging das vor sich?* Der Erzähler erklärt es nicht, und Beuken rät, das zu beachten. Ein solches Zeichen soll vor allem das Versprechen verbürgen und den König einladen, ihm zu glauben. Es ist außergewöhnlich, sogar mehr als bei Jehoschua, denn dort *stand* die Sonne nur still (Jos 10,12–13). Aber für die Bibel ist auch die Sonne nur ein Geschöpf und tut, was Gott sagt.
+  - Alle reden, nur die Sonne nicht: In der Erzählung spricht jeder, der etwas tut, Gott, der Prophet und der König. Allein die Sonne handelt stumm. Was ihr Rückweg bedeutet, sagt nach Beuken erst das Lied.
 - *Ein Zeichen, um das er nicht bitten musste:* Im Königebuch fragt Chiskijahu danach (2 Kön 20,8). Hier bekommt er es ungefragt, wie einst Achas. So lassen sich Vater und Sohn noch besser vergleichen (Blenkinsopp, Beuken). Erst V. 22 erwähnt eine Frage des Königs.
 - *Geht das auch ohne Wunder am Himmel?* Luzzatto meint wie andere vor ihm, die Sonne selbst sei in ihrer Bahn geblieben. Dunst und Wolken können das Licht brechen und den Schatten verschieben. In der Stadt Metz soll er einmal um anderthalb Stunden falsch gestanden haben. Dass der Prophet es vorher wusste und sogar die Zahl der Stufen nannte, konnte er nur von Gott haben.
 - *Woher hatte Achas so etwas?* Achas ahmte gern nach, was er bei fremden Völkern sah, so wie den Altar aus Damaskus (2 Kön 16,10). Luzzatto denkt, er habe auch diese Schattenuhr nach fremdem Muster bauen lassen, vielleicht nach dem der sternkundigen Chaldäer.
@@ -79,7 +85,7 @@ Hier beginnt das Lied. Es gleicht einem Psalm, und wie viele Psalmen hat es eine
   - In der ruhigen Zeit: So Beuken und eine Ansicht bei Daʿat Mikra. *Dmi* heißt auch „Stille“. Der Tod kommt, als das Leben gerade ruhig lief.
   - Als meine Tage verstummten: So Raschi. Auch er hört „Stille“, aber eine erschrockene.
 - *„Ich muss fort“:* *Elecha* (אֵלֵכָה), „ich gehe“, ist ein leises Wort für „sterben“ (Alter, Beuken). In V. 3 sagte er: „Ich bin vor dir *gegangen*“, *hithallachti* (הִתְהַלַּכְתִּי). Es klingt, als führe der treue Weg nun ausgerechnet dorthin (Beuken).
-- *Die Totenwelt hat Tore:* *Schaare scheol* (שַׁעֲרֵי שְׁאוֹל). Man denkt sich die Scheol wie eine Stadt, in die man hineingeht und nicht wieder heraus (Blenkinsopp vergleicht Ijob 7,9). Mehr dazu zu 14,9.
+- *Die Totenwelt hat Tore:* *Schaare scheol* (שַׁעֲרֵי שְׁאוֹל). Man denkt sich die Scheol wie eine Stadt, in die man hineingeht und nicht wieder heraus (Blenkinsopp vergleicht Ijob 7,9). Tore hat die Unterwelt auch in der alten mesopotamischen Dichtung vom Abstieg der Göttin Ischtar (Blenkinsopp; siehe zu 26,19). Mehr zur Scheol zu 14,9.
 - *„Gestrichen“:* *Pukkadti* (פֻּקַּדְתִּי) heißt hier „mir fehlt etwas“. So meldeten die Offiziere Mosche nach dem Krieg, kein Mann „fehle“, *nifkad* (נִפְקַד, Num 31,49; Daʿat Mikra). Der Beter hat nachgezählt, und die Jahre, die ihm noch zustanden, sind weg. Beuken hört eher: „Ich bin dorthin abkommandiert.“
 - *Eine andere Lesart:* In der großen Jesajarolle steht statt „der Rest meiner Jahre“ „und bitter sind meine Jahre“ (ומר שנותי). Das Wort „bitter“ kommt im Lied noch in V. 15 und 17.
 
@@ -103,7 +109,7 @@ Was fürchtet er am Tod? Nicht die Schmerzen, sondern das Alleinsein. Er verlier
 **12 Mein Zelt ist abgebrochen und mir weggezogen wie ein Hirtenzelt. Ich habe mein Leben zusammengerollt wie ein Weber sein Tuch, vom Webstuhl schneidet er mich ab. Ehe aus dem Tag Nacht wird, machst du mir ein Ende.**
 Zwei Bilder aus dem Alltag: ein Zelt und ein Stück Stoff. Beide sagen dasselbe. Eben war noch etwas da, und mit einem Griff ist es weg.
 - *Das Zelt:* Ein Hirte bleibt nur, solange es Gras gibt. Dann reißt er die Pflöcke heraus und zieht weiter (Daʿat Mikra). Zurück bleibt eine leere Stelle im Gras. *Dori* (דּוֹרִי) kann verschieden gemeint sein.
-  - „Meine Wohnung“: So Ibn Esra, Beuken und Alter. Das Leben auf der Erde ist nur ein Lagerplatz.
+  - „Meine Wohnung“: So Ibn Esra, Beuken und Alter. Das Leben auf der Erde ist nur ein Lagerplatz. Beuken hört im Wort den Kreis: Zelte, die im Rund aufgeschlagen sind (vgl. *ka-dur*, כַדּוּר, „ringsum“, 29,3).
   - „Meine Lebenszeit“: So Daʿat Mikra und Luzzatto. Der Dichter redet von der Zeit, als wäre sie ein Zelt.
   - „Meine Altersgenossen“: So Olam ha-Tanach. Alle, mit denen ich jung war, ziehen weiter, und ich bleibe zurück.
 - *Ein Wort mit drei Farben:* *We-nigla* (וְנִגְלָה) kann heißen „es wurde weggeführt“, wie in die Verbannung, oder „es wurde zusammengerollt“ (Daʿat Mikra). Luzzatto übersetzt „es wurde aufgedeckt“. Sind die Pflöcke heraus, dann liegt offen, was das Zelt bedeckte.
@@ -127,6 +133,7 @@ Die Nacht eines Schwerkranken. Am Abend hofft er auf den Morgen, am Morgen rechn
   - Er schrie: So Alter mit dem Targum. Dort brüllt der Kranke selbst wie ein Löwe. Man müsste dafür *schiwwaʿti* (שִׁוַּעְתִּי) lesen, mit einem Buchstaben mehr.
 - *Heißt „bis zum Morgen“ wirklich die ganze Nacht?* Luzzatto fällt auf, dass von einer Nacht noch gar nicht die Rede war. Er versteht *ad boker* (עַד־בֹּקֶר) als Redensart: ehe es Morgen wird, also im Nu (vgl. Ri 6,31).
 - *Wer ist der Löwe?* Der Vergleich, *ka-ari* (כָּאֲרִי), geht wohl auf Gott: So Daʿat Mikra und Beuken. Eben war er der Weber, der ruhig abschneidet. Jetzt ist er das Raubtier. So wagen auch andere Beter zu reden, etwa in Klgl 3,10 und Ijob 10,16. Ibn Esra denkt lieber an die Krankheit.
+  - Zu nah und zu fern: Beuken hört zwei Vorwürfe zugleich. Gott fällt über ihn her wie ein Raubtier, und Gott lässt ihn im Stich. Denn *taschlimeni* (תַּשְׁלִימֵנִי), hier mit „du machst mir ein Ende“ übersetzt, heißt für ihn wahrscheinlich „du gibst mich preis“. So verstand es schon die Septuaginta: „Ich wurde ausgeliefert“ (παρεδόθην). Beuken nennt selbst auch andere Erklärungen. Für ihn halten sich Angriff und Verlassenheit in diesem Vers die Waage.
 - *Warum die Knochen?* Sie halten den Menschen aufrecht. Olam ha-Tanach warnt davor, hier eine bestimmte Krankheit zu suchen. So reden Leidende in den Psalmen und bei Ijob ganz allgemein von ihrem Schmerz.
 - *Warum kommt derselbe Satz noch einmal?* „Vom Tag bis zur Nacht machst du mir ein Ende“ stand schon in V. 12. Daʿat Mikra hört darin den Nachdruck. Beuken spürt, wie es kein Ende nimmt: Tag und Nacht dasselbe.
 
@@ -139,6 +146,7 @@ Eben war von einem Löwen die Rede, jetzt hört man ein Vogelstimmchen. In V. 13
 - *Was ist mit den Augen?* *Dallu enai* (דַּלּוּ עֵינַי).
   - Sie sind schwach geworden vom Hinaufsehen: So Beuken und Alter.
   - Sie sind emporgehoben: So das Targum und Daʿat Mikra. Luzzatto gibt zu, dass die Form des Wortes eher zu „schwach“ passt, zieht aber diesen Sinn vor. Das Wort erinnert an *deli* (דְּלִי), den Eimer, den man aus dem Brunnen zieht. Aus der Tiefe werden die Augen heraufgezogen.
+  - Zwei Sätze in einem: Beuken hört „meine Augen sind matt“ und „ich sehe zur Höhe“. Matt heißt niedergedrückt, und doch geht der Blick nach oben. So sagt eine einzige Zeile, wie schlecht es ihm geht, und bittet schon ohne Worte um Hilfe.
 - *Ein Bild aus der Welt der Schulden:* „Bürge für mich“, *arweni* (עָרְבֵנִי). Ein Bürge verspricht: Wenn er nicht zahlt, zahle ich. Luzzatto malt es aus. Die Gläubiger haben einen Mann gepackt, und er ruft jemandem unter den Umstehenden zu: Steh du für mich ein!
   - So hat auch Jehuda für Binjamin gebürgt, *eerwennu* (אֶעֶרְבֶנּוּ, Gen 43,9). Als Josef den Jungen als Sklaven behalten wollte, stellte er sich davor (Daʿat Mikra).
   - Ein Psalm bittet mit denselben zwei Wörtern: „Bürge für deinen Knecht … die Frechen sollen mich nicht bedrängen“ (Ps 119,122; Olam ha-Tanach, Beuken).
@@ -166,6 +174,8 @@ Das ist der dunkelste Vers des Liedes. Alter hat sich entschieden, ihn so rätse
   - Die Jahre: So Raschi. Du kannst einen Menschen über die Zeit hinaus leben lassen, die ihm bestimmt ist. In diesen geschenkten Jahren lebt mein Geist.
   - Deine Worte und Taten: So Ibn Esra. Von ihnen leben alle Menschen.
   - Die Toten: So das Targum. Du hast versprochen, alle Toten zu beleben, und mich hast du vor ihnen allen lebendig gemacht. Dann ist diese Heilung ein kleiner Vorgriff auf die Auferstehung (siehe zu 26,19).
+- *„Lebt man“:* *Jichju* (יִחְיוּ) ist Mehrzahl, „sie leben“. Der König hält sich nicht für einen Sonderfall. Er hat etwas erfahren, was für Menschen überhaupt gilt. Damit bereitet sich das „Wir“ von V. 20 vor (Beuken).
+- *Gesund, lebendig, im Frieden:* Beuken hört hier eine Steigerung, die in den nächsten Vers hineinreicht: „Du machst mich gesund“, *we-tachalimeni* (וְתַחֲלִימֵנִי), „lass mich leben“, *we-hachajeni* (וְהַחֲיֵנִי), „zum Frieden“, *le-schalom* (לְשָׁלוֹם, V. 17). Das letzte Wort meint sein Wohlergehen, erinnert aber auch an den Frieden, der dem Haus David versprochen ist (9,6).
 - *Gesund werden und träumen:* *We-tachalimeni* (וְתַחֲלִימֵנִי) heißt „du machst mich gesund und stark“. Es klingt aber wie „träumen“, *chalom* (חֲלוֹם). Malbim hört beides. Alles kommt mir jetzt vor wie ein Traum: Mir war, als läge ich schon bei den Toten, und du hast mich lebendig gemacht.
 - *Er ist gesund und bittet trotzdem weiter?* „Lass mich leben“, *we-hachajeni* (וְהַחֲיֵנִי), ist eine Bitte. So danken Beter oft, erklärt Daʿat Mikra. Wer sagt „du hast mir geholfen“, fügt hinzu: „Hilf mir auch morgen.“
 
@@ -184,6 +194,7 @@ Hier dreht sich das Lied. Bisher hieß es „ich“, jetzt heißt es betont „d
 - *Welche Sünden?* In V. 3 hatte er nur von seiner Treue gesprochen, und die Erzählung nennt keine Schuld.
   - Er wusste es selbst nicht: So Ibn Esra. Wer vor dem zweiundfünfzigsten Jahr stirbt, bei dem dachte man an eine schwere Schuld. Das bedrückte ihn, denn er wusste von keiner.
   - Es muss keine bestimmte sein: So Beuken. In der Bibel hängen Krankheit und Schuld zusammen, aber nicht wie Ursache und Wirkung in einer Rechnung. Wo Gott nahe kommt, verlieren alle zerstörenden Mächte ihren Griff: Krankheit, Schuld und Tod.
+  - Sie kommt nur am Rand vor: Blenkinsopp vergleicht Ps 107,17–22. Dort werden Menschen durch ihre Schuld krank, beten, werden geheilt und danken. Hier ist es ähnlich, nur fehlt ein ausdrückliches Bekenntnis. Den Gedanken an Schuld hört er trotzdem im Hintergrund.
 
 **18 Denn nicht die Scheol dankt dir, nicht der Tod lobt dich. Die in die Grube hinabsteigen, hoffen nicht auf deine Treue.**
 - *Will er Gott überreden?* In manchen Psalmen klingt es so: Wenn ich sterbe, verlierst du einen Sänger (Ps 6,6; 30,10). Blenkinsopp hört das auch hier. Beuken liest den Vers anders. Der König ist schon gerettet und muss niemanden überzeugen. Er denkt daran, was er beinahe verloren hätte: nicht nur das Atmen, sondern das Danken.
@@ -192,6 +203,7 @@ Hier dreht sich das Lied. Bisher hieß es „ich“, jetzt heißt es betont „d
   - Die Seele ist da, aber sie schweigt: So Luzzatto. Die Antwort mit dem Körper überzeugt ihn nicht, denn wer erwartet schon Dank von einem Körper? In alter Zeit habe man geglaubt, dass die Seele weiterlebt, aber weder Freude noch Schmerz spürt, bis Gott sie bei der Auferstehung in den Körper zurückbringt. Wer nichts empfängt, dankt auch nicht. Er selbst glaubt, dass die Seele auch ohne den Körper fühlen und loben kann.
   - Dort gibt es kein Staunen: So ein Schüler Luzzattos, Jizchak Pardo. In dieser Welt sieht die Seele Gott nur wie durch trübes Glas und wundert sich über jede seiner Taten. In jener Welt ist seine Größe allen bekannt. Da überrascht nichts mehr.
   - Die Versprechen gelten den Lebenden: So Daʿat Mikra. Was Gott auf der Erde wirkt, erreicht die Toten nicht, und darum warten sie auch nicht darauf.
+- *Blieb es bei diesem Bild vom Tod?* Nein. Beim Beten im Tempel erlebte man Gottes Nähe sehr stark. Blenkinsopp hält es für möglich, dass diese Erfahrung half, anders über das zu denken, was nach dem Tod kommt (vgl. Ps 73,16–28).
 - *Das Wort „Treue“:* *Amittecha* (אֲמִתֶּךָ), „deine Treue“, beendet diesen und den nächsten Vers. In V. 3 stand dasselbe Wort, *emet* (hier בֶּאֱמֶת), für die Treue des Königs. Jetzt redet er nicht mehr von seiner eigenen. Er verlässt sich auf die Treue Gottes (Beuken).
 
 **19 Der Lebende, der Lebende, er dankt dir, so wie ich heute. Der Vater erzählt den Kindern von deiner Treue.**
@@ -222,6 +234,8 @@ Erst hier erfährt man, welche Krankheit es war: ein *schechin* (hier הַשְּ
   - Es ist die Unterschrift unter dem Lied: So Daʿat Mikra. Oben steht eine Überschrift, unten stehen zwei Verse, die das Lied erklären. „Er lebte wieder auf“ (V. 9) und „der Lebende, der Lebende“ (V. 19): Wie kam es dazu? So.
   - Die Arznei wird zur Nebensache: So Olam ha-Tanach. Geheilt wird er, weil Gott es versprochen hat.
   - Das Ende bleibt offen: So Beuken. Im Königebuch steht: „und er wurde gesund“ (2 Kön 20,7). Hier sagt der Prophet nur, *wozu* man das Pflaster auflegt. Dass es wirkte, wird erst in 39,1 erwähnt. Der Leser hört vorher das Lied eines Menschen, der vertraut.
+- *Heilen mit etwas, das schadet?* Gepresste Feigen verderben sogar gesundes Fleisch, sagt der Midrasch (siehe zu 2 Kön 20,7). Rabban Schimon ben Gamliel sieht darin Gottes Art: Menschen heilen Bitteres mit Süßem, Gott heilt Bitteres mit Bitterem. So war es mit dem Holz in Mara (Ex 15,25), mit diesen Feigen und mit dem Salz, das Elischa in die Quelle warf (2 Kön 2,21; Mechilta, Wajassa 1).
+  - Ein Bild für das Volk: Beuken führt den Gedanken als Möglichkeit weiter. Dann käme Heilung gerade durch etwas, das wie Zerstörung aussieht, für den König und für das Volk in der Verbannung.
 - *Eine Wunde, die versorgt wird:* Im ersten Kapitel hat das Volk Wunden, „nicht ausgedrückt, nicht verbunden, nicht mit Öl gelindert“ (1,6). Niemand kümmert sich darum. Hier wird endlich eine Wunde versorgt. Beuken sieht darin ein Zeichen für die Heilung, die das Buch dem ganzen Volk verspricht (30,26; 33,24).
 - *„Streichen“:* *We-jimrechu* (וְיִמְרְחוּ). Das Wort steht in der Bibel fast nur hier (Olam ha-Tanach vergleicht Lev 21,20). Das Königebuch sagt einfach „legen“.
 - *Am Rand nachgetragen:* In der großen Jesajarolle fehlten V. 21 und 22 zuerst. Jemand hat sie später ergänzt. Eine zweite Jesajarolle aus Qumran (1Q8) hat sie im Text, ebenso die Septuaginta.

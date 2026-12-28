@@ -3,6 +3,7 @@ f7fb42a743	aufbau
 3d94408c9f	aufbau
 daa6763aa2	hist
 7838234f65	ethik
+a5ab1bb996	aufbau
 1107d136e6	prophetie,hist
 e7e618fb08	aufbau
 807b200e12	aufbau
@@ -19,9 +20,11 @@ a8a43aeb47	sprache
 f3556dd8d5	midrasch,kult
 c77164852a	arch,sprache
 064d3d9510	aufbau
+46c8e7ab3e	aufbau
 65567dc106	sprache
 a46b101cb4	sprache
 3bbf24a285	text,sprache
+671fc20900	
 f3c9c6daef	sprache
 d0d16d0aa1	
 90d895f6c2	ethik
@@ -29,6 +32,7 @@ d0d16d0aa1
 f3a92be610	
 3701bd9fbe	text
 63c5d1bd3d	sprache
+15be031e40	aufbau
 d9c576a8d9	aufbau
 a5aee0726c	
 67d8086ef7	sprache
@@ -54,9 +58,10 @@ c853203d4b	sprache
 52312b2a0f	sprache,text
 ba383187f9	aufbau
 03169c0db2	sprache
-a4882f4cee	
+3171da545c	
 4fea61d565	
 d0718aad9e	
+237f8bb9d7	sprache
 2f93b45387	sprache,aufbau
 e203db9e55	wunder
 2ed6c6e451	
@@ -70,9 +75,11 @@ d02458a8fa	ethik
 0221b1e20e	sprache,aufbau
 bd1bea03a2	ethik
 2e65d89761	sprache
+75a6abf06b	text,aufbau
 8f2aeb6b28	aufbau,ethik
 760d489d2f	sprache,aufbau
 fbae746e28	sprache,midrasch
+276d9287bc	aufbau
 53ee2168d5	prophetie
 953ec7e161	prophetie
 5f80c61d9f	prophetie
@@ -83,6 +90,8 @@ b55c037496	ethik
 8e6be92e6b	hist
 f94d44fd40	ethik
 4e2849aaa9	ethik,frage
+c513d8202d	ethik
+c0070162c3	prophetie
 dcdb570ff0	prophetie
 1906e874eb	
 55034d3555	prophetie
@@ -93,6 +102,7 @@ fc22882f44	sprache,ethik
 642d27a1b7	ethik
 8cafd693da	ethik,hist
 337237f84c	ethik
+08cfaf76d6	ethik
 77e1e37f66	ethik,frage
 24882ecfec	ethik
 b38c4b48cd	ethik
@@ -111,10 +121,11 @@ c4f05bda3b	ethik
 4fd8203e46	aufbau
 eb07649a7c	sprache
 018a6f51a0	ethik
+f0e3e062ff	ethik
 4a690c393e	ethik
 6bde7ea8b3	orient,aufbau
 a02bc19812	
-de98b38392	aufbau
+b17a418993	aufbau
 811b3f52c8	sprache
 0ccbe3b852	
 5df11a0ef2	
@@ -127,6 +138,7 @@ f7fbf68be6	aufbau
 939b810332	wunder
 6ef3082dff	
 7a3eaa6d4f	ethik
+cd7e21996e	ethik
 e24827f6aa	aufbau
 46e56f9336	sprache,ethik
 05544a999d	sprache,aufbau
@@ -144,6 +156,8 @@ bcb1115fba	sprache
 7a2a73046d	midrasch
 60769dc442	
 7deddf923e	
+a413273967	midrasch
+dc88612435	ethik
 2849a486a9	midrasch,sprache
 6dc78e10cc	midrasch
 4438d6afe7	midrasch

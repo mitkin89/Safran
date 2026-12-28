@@ -6,6 +6,12 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 
 - *Worum geht es im Kern?* Um die Frage, wo man sicher ist, wenn ein Unwetter kommt. Die einen verlassen sich auf ihren Reichtum, die anderen auf ihre Schlauheit. Der Prophet sagt: Halten wird nur, was mit Recht und Vertrauen gebaut ist (Daʿat Mikra, Beuken).
 - *Wer redet hier mit wem?* Das Kapitel ist ein Streitgespräch. Der Prophet zitiert seine Gegner zweimal (V. 9–10 und V. 15) und schlägt sie dann mit ihren eigenen Worten (V. 13 und V. 18). Dabei legt er ihnen auch Dinge in den Mund, die sie so nie gesagt hätten (Olam ha-Tanach).
+- *Die Rede rückt immer näher:* Beuken zeigt, wie der Prophet seinen Hörern Schritt für Schritt auf den Leib rückt.
+  - V. 1–6 sprechen in lauter Bildern. Die Hauptstadt hat keinen Namen, der Feind auch nicht.
+  - In V. 7–13 stehen Menschen da, Priester und Propheten. Sie sprechen selbst, und Gott antwortet ihnen.
+  - Ab V. 14 heißt es „ihr“, und die Herrscher in Jerusalem sind gemeint. So stehen am Ende alle drei in einer Reihe: die Trinker im Norden, die Priester und Propheten und die Herrscher. Die Schuld wiegt dabei immer schwerer, denn wer Gott so nahe war, hätte es besser wissen müssen.
+- *Worauf läuft das Kapitel hinaus?* Nach Beuken auf den Bauern am Schluss. Er ist das Gegenbild zu allen, die vorher auftreten: Sie lassen sich nichts sagen, er lässt sich von „seinem Gott“ belehren (V. 26). Von ihm her sieht man auch das Unglück anders. Es ist kein Vernichten, sondern ein Dreschen, und dabei geht es um das Korn. Beuken hört darin ein Wort an alle späteren Leser: Der Streit des Propheten mit den Herrschern ist ein Beispiel, das sich wiederholen kann, und jede Generation kann neu darauf hören.
+- *Woher das große Selbstvertrauen?* Blenkinsopp verweist auf Ausgrabungen. Zur Zeit Chiskijahus wuchs Jerusalem stark, an Fläche und an Einwohnern. Handel, eingeführte Luxuswaren und eigenes Gewerbe nahmen zu, und der Staat wurde fester gefügt. Das könne erklären helfen, warum die Führung so sicher auftrat. Dass solche Leute den Rat des Propheten naiv fanden, wundert ihn nicht.
 - *Warum beginnt er mit dem Nordreich?* Weil man in Jehuda gern hört, wie schlecht es bei den Nachbarn steht. Kaum nicken alle, heißt es: „Und auch diese hier“ (V. 7; Daʿat Mikra). Luzzatto sieht es ähnlich: Efrajim ist nur die Einleitung, gemeint ist Jehuda.
 - *Wann spricht er das?* Die Worte über Efrajim gehören in die Zeit, bevor Schomron um 722 v. fiel (Olam ha-Tanach). Für die Worte an Jerusalem gibt es zwei Antworten.
   - Unter Chiskijahu: So Luzzatto und Blenkinsopp. Man bereitet den Aufstand gegen Assyrien vor und hofft auf Ägypten.
@@ -68,6 +74,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 - *„Zum Tor“?* *Schaʿera* (שָׁעְרָה).
   - Sie stehen am eigenen Tor und drängen den Feind zurück: So Luzzatto, Alter und Beuken.
   - Sie treiben ihn bis an die Tore *seiner* Stadt: So Daʿat Mikra.
+- *Um welche Stadt geht es?* Auch hier fällt kein Name. Beuken bemerkt: Der Vers redet nicht von einem König aus Davids Haus wie 9,5–6 und 11,1–5, sondern von einer bedrängten Stadt, die Gott beschenkt statt bestraft. Ist es noch Schomron? Dahinter taucht für ihn schon Jerusalem auf, das erst in V. 14 genannt wird.
 - *Der Kampf im Lehrhaus:* Der Talmud liest den Vers als Lob der Lernenden. „Krieg“ ist der Streit um die Tora, und „am Tor“ sind die, die früh kommen und spät gehen (Megilla 15b).
 
 **7 Und auch diese hier taumeln vom Wein und irren vom Rauschtrank. Priester und Prophet taumeln vom Rauschtrank, vom Wein verschluckt, vom Rauschtrank verirrt. Sie taumeln beim Schauen und schwanken beim Richten.**
@@ -80,7 +87,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 - *War der Prophet ein falscher?* Radak meint ja: Es sind Leute, die sagen, was man hören will. Daʿat Mikra ist vorsichtiger: Weder wahrer noch falscher Prophet, sondern jemand mit einer Begabung, den man um Rat fragt. Das Targum sagt „Schreiber“.
 - *Worin irren sie?* *Schagu ba-roe* (שָׁגוּ בָּרֹאֶה) kann heißen: Sie taumeln „beim Schauen“, also wenn der Prophet Verborgenes sehen soll (Daʿat Mikra, Beuken). Alter hört dagegen den „Seher“, der mit ihnen torkelt.
 - *Was ist* schechar *(שֵׁכָר)?* Daʿat Mikra versteht darunter einfach Wein. Alter denkt an einen stärkeren Trank aus Trauben, etwas wie Grappa.
-- *Nur ein Bild oder wirklich betrunken?* In 29,9 heißt es: „Sie sind berauscht, doch nicht vom Wein.“ Hier riecht man den Wein. Blenkinsopp denkt an Opferfeste oder Totenmähler, bei denen viel getrunken wurde (vgl. Am 2,8; 6,7).
+- *Nur ein Bild oder wirklich betrunken?* In 29,9 heißt es: „Sie sind berauscht, doch nicht vom Wein.“ Hier riecht man den Wein. Blenkinsopp denkt an Opferfeste oder Totenmähler, bei denen viel getrunken wurde (vgl. Am 2,8; 6,7). Für solche Totenmähler gab es ein eigenes Wort, *marseach* (מַרְזֵחַ, Jer 16,5; vgl. Am 6,7). Man kennt den Brauch weit über Israel hinaus und über mehr als tausend Jahre: aus Ugarit, von den Phöniziern, von den Juden der Nilinsel Elephantine und noch aus Palmyra im 3. Jh. n.
 
 **8 Alle Tische sind voll von schmutzigem Erbrochenen, kein sauberer Fleck mehr.**
 - *Warum so eklig?* Der Ekel ist gewollt. In V. 1 sah man Glanz und Blumen, jetzt sieht man, wie das Fest endet (nach Beuken).
@@ -107,6 +114,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Geduldiger Unterricht: So Ibn Esra und Radak, denn für sie spricht der Prophet. Man baut eine Mauer Reihe um Reihe an der gespannten Schnur, und so muss man diesen Leuten alles stückweise beibringen.
   - Gebot gegen Gebot: So Raschi. Der Prophet bringt ein Gebot, und sie halten ihm das ihrer Götzen entgegen.
   - Lauter Einzelstücke: So Luzzatto. Sie tun hier ein Gebot und dort eines, aber ohne Herz und ohne Zusammenhang. Dasselbe werfe ihnen 29,13 vor.
+- *Hört man schon eine Drohung?* Beuken warnt davor, hinter den Silben immer neue Geheimnisse zu suchen. Es soll verdrehte Rede sein, und wer sie glatt mit „Gebot um Gebot“ übersetzt, nimmt ihr das Alberne. Wenn überhaupt etwas mitklingt, dann für ihn eher eine Drohung: *Kaw* (קַו), die Messschnur, steht bei den Propheten oft für Gottes Eingreifen. Er spannt sie, um eine Stadt niederzureißen (34,11; 2 Kön 21,13) oder neu zu bauen (Jer 31,39). In V. 17 kommt das Wort zurück.
 - *Ein bisschen hier, ein bisschen da:* *Seʿer scham* (זְעֵיר שָׁם). Der Prophet predigt an jeder Ecke ein wenig, und das geht ihnen auf die Nerven (Daʿat Mikra, Olam ha-Tanach). Oder er ist wie ein Lehrer, der von Ort zu Ort zieht und die Kinder dort jeweils ein wenig unterrichtet. Oder *seʿer* ist ein Tupfen, und der Lehrer sagt: Setzt hier einen Punkt und da einen Punkt, damit der Buchstabe schön wird (beides bei Daʿat Mikra).
 - *Was stört sie an ihm?* Nicht, dass er Unsinn redet, sondern dass seine Antworten ihnen zu schlicht sind. Das beleidigt ihre Bildung (Blenkinsopp).
 - *Eine andere Lesart:* Die Septuaginta hört andere Wörter heraus: „Bedrängnis auf Bedrängnis, Hoffnung auf Hoffnung, noch ein wenig, noch ein wenig“ (θλῖψιν ἐπὶ θλῖψιν … ἐλπίδα ἐπ’ ἐλπίδι … ἔτι μικρὸν).
@@ -134,7 +142,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Sie haben Gottes Wort zum Gelalle gemacht, und so bleibt es für sie Gelalle. Es kann ihnen nicht mehr helfen (Alter, Daʿat Mikra).
   - Gott spricht wirklich so zu ihnen, durch die Fremden, und was sie für Unsinn hielten, zerstört sie (Beuken).
   - Schlag um Schlag: So Radak. Stück für Stück wollten sie nicht lernen, Stück für Stück kommt das Unglück.
-- *Fünf Schritte ins Verderben:* Sie gehen, *jelchu* (יֵלְכוּ), straucheln, *we-chaschelu* (וְכָשְׁלוּ), zerbrechen, *we-nischbaru* (וְנִשְׁבָּרוּ), verfangen sich, *we-nokeschu* (וְנוֹקְשׁוּ), und sind gefangen, *we-nilkadu* (וְנִלְכָּדוּ). Die letzten vier standen schon in 8,15, in der Zeit des Achas. Es hat sich nichts geändert (vgl. Blenkinsopp).
+- *Fünf Schritte ins Verderben:* Sie gehen, *jelchu* (יֵלְכוּ), straucheln, *we-chaschelu* (וְכָשְׁלוּ), zerbrechen, *we-nischbaru* (וְנִשְׁבָּרוּ), verfangen sich, *we-nokeschu* (וְנוֹקְשׁוּ), und sind gefangen, *we-nilkadu* (וְנִלְכָּדוּ). Die letzten vier standen schon in 8,15, in der Zeit des Achas. Blenkinsopp sieht darin eine Brücke: Unter Achas hörte man nicht auf den Propheten, unter Chiskijahu wieder nicht. Neu sind hier „sie gehen“ und „rückwärts“, *achor* (אָחוֹר). Beuken findet beides passend: Der Vers malt eine Flucht, die misslingt. Statt am Ruheplatz zu bleiben (V. 12), laufen sie los, und zwar torkelnd wie in V. 7.
 - *Warum „rückwärts“?* Wer nach hinten fällt, verletzt sich schwerer. Oder der Vers denkt an Betrunkene, die rückwärts gehen und die Fallen nicht sehen, die ihnen der Feind wie ein Jäger gestellt hat (beides bei Daʿat Mikra).
 - *Will Gott, dass sie fallen?* *Lemaan* (לְמַעַן) heißt meist „damit“. Daʿat Mikra versteht es hier als „mit der Folge, dass“: Niemand wollte das, aber es kommt dabei heraus.
 - *Verkehrte Klassenzimmer:* Lau und Bin-Nun sehen eine lärmende Schulklasse, die ihren Lehrer auslacht. Kindisch ist nicht der Unterricht. Kindisch sind die, die lachen.
@@ -163,6 +171,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Ein Schriftstück, das man vorzeigen kann: So Luzzatto und eine Meinung bei Daʿat Mikra. Auch das spätere hebräische Wort für „Beleg“ kommt von „sehen“.
   - Eine Grenze, die der Tod nicht überschreiten darf: So Raschi.
   - Ein Bund, den ein Seher vermittelt: So Ibn Esra.
+- *Ein Gegenbild zum Sinai?* Blenkinsopp macht einen Vorschlag, den er selbst nur eine Möglichkeit nennt. *Chose* (חֹזֶה) kommt vom „Schauen“. Am Sinai schauten die Ältesten Gott, aßen und tranken und besiegelten so den Bund (Ex 24,9–11). Hier wird wieder geschaut, gegessen und getrunken, aber der Partner heißt Tod. Auch die Geißel passe dazu, denn den Sturmgott Baal stellte man mit Blitz oder Peitsche dar.
 - *Eine Geißel, die flutet?* *Schot schotef* (שׁוֹט שׁוֹטֵף). Eine Peitsche schlägt, Wasser reißt mit, und beides zusammen kann man sich nicht vorstellen. Aber man hört es zischen. Gemeint ist das Heer Assyriens, das der Prophet schon früher mit einer Flut verglich (8,7–8; Daʿat Mikra, Beuken).
 - *Das haben sie doch nie gesagt!* Niemand rühmt sich seiner Lügen.
   - Der Prophet tauscht die Wörter aus: So Luzzatto und eine Meinung bei Daʿat Mikra. Sie sagten vielleicht „ein fester Fels ist unsere Zuflucht“, und er setzt ein, was es in Wahrheit ist: *kasaw* (כָזָב), „Lüge“, und *schaker* (שֶׁקֶר), „Trug“.
@@ -171,6 +180,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 
 **16 Darum, so spricht Gott, der Ewige: „Seht, ich habe in Zion einen Stein gelegt, einen bewährten Stein, einen kostbaren Eckstein, fest gegründet. Wer vertraut, muss nicht wanken.“**
 - *Stein gegen Lüge:* Sie sitzen in einem Versteck aus Worten. Gott hat etwas, worauf man bauen kann. Man hört die Festigkeit: *ewen ewen* (אָבֶן אֶבֶן), „Stein, Stein“, *musad mussad* (מוּסָד מוּסָּד), „gegründet, gegründet“.
+- *Der Satz in der Mitte:* V. 15–18 sind nach Beuken wie Ringe gebaut. Außen steht der Bund mit dem Tod (V. 15 und 18), weiter innen die Zuflucht aus Lüge (V. 15 und 17), dann Gottes Bauwerk mit Stein und Messschnur (V. 16 und 17). Ganz innen bleibt ein einziger kurzer Satz übrig: „Wer vertraut, muss nicht wanken.“
 - *Was ist der Stein?*
   - Gott selbst schützt Zion: So Daʿat Mikra. Die Stadt wird vor Sanherib gerettet, aber nicht durch die Tricks der Politiker.
   - Zion mit dem Tempel, längst gegründet: So Beuken. Gott legt nichts Neues, er erinnert: Das Fundament ist da, ihr habt nur daneben gebaut. Schon in 14,32 hieß es: „Der Ewige hat Zion gegründet.“
@@ -188,13 +198,14 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Er hat es nicht eilig: So Raschi und Ibn Esra. Er drängt Gott nicht: „Wenn es wahr ist, soll es schnell kommen!“ So hatten die Spötter in 5,19 geredet.
   - Keiner wird es so schnell glauben: So Luzzatto. Die Rettung wird so erstaunlich sein, dass niemand die Nachricht gleich glaubt.
   - „Er wird nicht beschämt“ (οὐ μὴ καταισχυνθῇ): So liest die Septuaginta.
+- *Vertrauen – worauf?* Der Satz sagt es nicht, der Hörer muss es ergänzen. Beuken meint: nicht den Stein allein, sondern alles, was Gott mit der Gründung Zions getan hat. Der Vers verspricht auch kein ruhiges Gemüt und schreibt keine bestimmte Politik vor. Er sagt nur: Wer Gottes Zusage ernst nimmt und danach handelt, dem bricht dieser Ort nicht weg. Auffällig ist die Einzahl. Beuken überlegt, ob damit auch der Prophet selbst gemeint ist, den sie eben noch verspottet haben (V. 9).
 - *Eine Inschrift?* Manche denken, der Satz habe auf dem Stein gestanden. In alter Zeit schrieb man auf Grundsteine, was der Bauherr sich wünschte (bei Daʿat Mikra; vgl. Sach 3,9).
 - *Gleicher Gedanke wie bei Achas:* „Wenn ihr nicht vertraut, habt ihr keinen Bestand“ (7,9). Dort hört man *taaminu* (תַאֲמִינוּ), hier *ha-maamin* (הַמַּאֲמִין), „wer vertraut“. Damals wurde gedroht, hier wird es zugesagt (nach Beuken).
 
 **17 „Und ich mache das Recht zur Messschnur und die Gerechtigkeit zum Lot. Hagel fegt die Zuflucht der Lüge weg, und Wasser spült das Versteck fort.“**
 - *Gott als Baumeister:* Die Messschnur, *kaw* (קָו), zeigt, ob die Mauer gerade läuft, das Lot, *le-mischkalet* (לְמִשְׁקָלֶת), ob sie senkrecht steht (Daʿat Mikra).
   - Beim Bauen: Die neue Stadt soll nach diesen Maßen entstehen (Luzzatto).
-  - Beim Prüfen: Man legt sie auch an alte Häuser, um zu entscheiden, was abgerissen wird (Beuken, Blenkinsopp; vgl. 2 Kön 21,13).
+  - Beim Prüfen: Man legt sie auch an alte Häuser, um zu entscheiden, was abgerissen wird (Beuken, Blenkinsopp; vgl. 2 Kön 21,13). Beuken denkt sich die Lage so: Gott hat das Fundament gelegt, und die Herrscher sollten darauf weiterbauen. Nun kommt der Bauherr, misst nach und verwirft ihre Arbeit.
 - *Das verspottete Wort:* *Kaw la-kaw* (קַו לָקָו), hatten sie gelallt. Jetzt liegt die Schnur in Gottes Hand. Olam ha-Tanach verbindet beide Stellen: Der Prophet misst die Taten des Volkes.
 - *Recht statt Geheimbund:* Gegen das Unwetter helfen weder Beziehungen noch Zauber, sondern *mischpat* (מִשְׁפָּט), „Recht“, und *zedaka* (צְדָקָה), „Gerechtigkeit“ (Beuken).
 - *Der Hagel kommt wieder:* *Barad* (בָרָד) fiel in V. 2 auf Efrajim. Jerusalem dachte, das gelte nur den anderen.
@@ -234,7 +245,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Weil er die Seite wechselt: So Radaks Vater, Alter, Beuken und eine Deutung bei Daʿat Mikra. Damals kämpfte Gott *für* Israel. Jetzt steht er auf wie damals, aber gegen Jerusalem. Wer mit den alten Siegen prahlt, soll erschrecken.
   - Weil es ein Wunder ist: So Daʿat Mikra zuerst und Blenkinsopp. Wenn Gott eingreift, sieht es nie aus, wie man es geplant hat.
   - Weil es so hart ist: So Olam ha-Tanach. Es kommt ihnen vor wie das Werk eines Fremden, der kein Mitleid kennt.
-- *Ein trauriges Wort:* Sie haben Gott wie einen Fremden behandelt, und nun lernen sie ihn als Fremden kennen (Beuken).
+- *Gottes Werk und das Werk der Menschen:* „Sein Werk“, *maasehu* (מַעֲשֵׂהוּ), ist für Beuken ein roter Faden im Buch. Schon im Weinberglied fragte Gott, was er noch hätte tun sollen (5,4). Die Zecher übersahen sein Werk (5,12), und Spötter riefen, er solle sich damit beeilen (5,19). Nur hier heißt es „fremd“. Beuken erklärt es aus Israels eigenem Verhalten: Man machte gemeinsame Sache mit Fremden (2,6) und pflanzte fremde Ranken (17,10). Gott ist nicht launisch geworden. Sie haben ihn wie einen Fremden behandelt, und nun lernen sie ihn als Fremden kennen.
 - *Oder doch Trost?* Luzzatto und eine Meinung bei Daʿat Mikra beziehen den Vers auf Sanheribs Heer. Dann schlägt Gott wie früher Israels Feinde.
 - *Bebte die Erde?* *Jirgas* (יִרְגָּז) heißt „toben“ und „beben“. Daʿat Mikra vermutet, der Prophet habe eine Überlieferung gekannt, dass bei beiden Schlachten die Erde bebte (siehe auch zu 2 Sam 5,20).
 - *Eine andere Lesart:* Die große Jesajarolle hat „*am* Berg Perazim“ statt „*wie* am Berg“.
@@ -244,6 +255,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 - *Welche Fesseln?* *Mosrechem* (מוֹסְרֵיכֶם).
   - Die Stricke am Joch: So Daʿat Mikra und Luzzatto. Wer sich gegen Assyrien noch schlauer anstellt, wird nur enger angebunden. Luzzatto denkt an ein störrisches Pferd: Gott zieht die Zügel nur an, wenn es nicht hört.
   - Leiden, die erziehen: So Raschi. Er hört *mussar* (מוּסָר), „Zucht“, heraus.
+- *Wieder das Wort „stark“:* „Fester werden“, *jechseku* (יֶחְזְקוּ), kommt von *chasak* (חָזָק). So hieß in V. 2 der „Starke“, der über Efrajim herfällt. Beuken hört den Anklang und lässt offen, woran sie gebunden sind: an ihre Schuld, die sie wie mit Stricken hinter sich herziehen (5,18), an Assyrien oder an ihren Bund mit dem Tod. Vielleicht an alles zugleich: Wer politisch gefesselt ist, sucht Hilfe bei dunklen Mächten.
 - *Warum ist Spott so gefährlich?* Die Rabbinen bemerken, dass zwei Große davor warnten: Schlomo (Spr 1,22) und Jeschajahu. Spott beginnt mit Leid, „damit eure Fesseln nicht fester werden“, und endet mit Vernichtung (Pesikta de-Rav Kahana 13). Wer über alles lacht, den erreicht keine Warnung mehr.
 - *„Habe ich gehört“:* *Schamati* (שָׁמַעְתִּי). Sie hatten sich über „das Gehörte“ lustig gemacht (V. 9). Er bleibt dabei: Ich habe mir das nicht ausgedacht (Beuken).
 - *Schon einmal gesagt:* Fast derselbe Satz über die beschlossene Vernichtung steht in 10,23 (siehe dort).
@@ -251,6 +263,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
 
 **23 Spitzt die Ohren und hört meine Stimme! Gebt acht und hört, was ich sage!**
 - *Ein neuer Ton:* Vier Aufforderungen hintereinander: *haasinu* (הַאֲזִינוּ), „spitzt die Ohren“, *schimu* (שִׁמְעוּ), „hört“, *hakschiwu* (הַקְשִׁיבוּ), „gebt acht“, und noch einmal „hört“. So beginnt ein Weisheitslehrer (Beuken, Blenkinsopp). Nach dem Geschrei wird es still, und jemand erzählt von der Feldarbeit.
+- *Fragen, auf die jeder die Antwort weiß:* „Pflügt denn der Pflüger den ganzen Tag?“ Blenkinsopp erkennt darin die Art der Lehrer: Man stimmt bei lauter Selbstverständlichem zu und hat am Ende auch dem Schluss zugestimmt. Amos macht es ebenso (Am 3,3–8). Beispiele aus der Landwirtschaft waren dafür beliebt, von einem sumerischen Lehrtext für Bauern bis zum römischen Dichter Vergil. Das Gleichnis hat zwei Hälften, Säen und Dreschen, und jede endet bei Gott (V. 26 und 29).
 - *Warum ein Gleichnis?* Sie hatten Sprüche der Lüge gemacht. Er antwortet mit einem Spruch der Wahrheit (Daʿat Mikra).
 - *Ein Prophet, der etwas vom Acker versteht:* Kein anderer Prophet kennt die Landwirtschaft so gut wie Jeschajahu, sagt Olam ha-Tanach. In Kap. 5 beschrieb er die Arbeit im Weinberg, hier Pflügen, Säen und Dreschen, jeweils mit den Fachwörtern.
 - *Und was soll es bedeuten?* Der Prophet sagt es nicht. Alter nennt es rätselhaft, warum ein solches Stück gerade hier steht. Es gibt gute Antworten:
@@ -293,7 +306,7 @@ Eine schöne Stadt trägt ihren Kranz wie eine Zecherin, und er welkt schon (V. 
   - Das Korn kommt später in die Mühle: So Daʿat Mikra und Luzzatto. Zum Mahlen ist der Dreschplatz nicht da. Man hört also auf, sobald die Körner frei liegen.
   - Eine Frage: „Wird Brotkorn etwa zermalmt?“ So Beuken. Die Antwort ist nein: Man drischt es, aber nicht ohne Ende.
 - *Nicht für immer:* *Lo la-nezach* (לֹא לָנֶצַח) ist der Satz, auf den es ankommt. Beuken bemerkt, dass man so sonst von Gottes Zorn spricht (vgl. 57,16; Ps 103,9). Auch der härteste Schlag hat ein Ende.
-- *Pferde wie im Krieg:* *Paraschaw* (פָּרָשָׁיו) sind die Pferde vor dem Wagen (Daʿat Mikra, Luzzatto, Beuken). Pferde und Wagen klingen zugleich nach Krieg.
+- *Pferde wie im Krieg:* *Paraschaw* (פָּרָשָׁיו) sind die Pferde vor dem Wagen (Daʿat Mikra, Luzzatto, Beuken). Pferde und Wagen klingen zugleich nach Krieg. Beuken findet noch mehr solche Wörter. Mit dem Verb in *jeduschennu* (יְדוּשֶׁנּוּ), „drischt man es“, sagt man auch, dass ein Heer ein Land zerschlägt (Am 1,3), und „Brot“, *lechem* (לֶחֶם), gehört bei Jeschajahu zu dem, was in Krieg und Not fehlt (3,1). So merkt der Hörer, dass längst nicht mehr nur vom Dreschplatz die Rede ist.
 - *Israel wird nicht zermalmt:* Daʿat Mikra erwägt, dass der Prophet schon an Sanherib denkt. Er fährt wie ein Dreschwagen durchs Land, aber zu Mehl wird Israel nicht.
 - *Eine andere Lesart:* Die Septuaginta erklärt das Bild gleich selbst: „Denn nicht für immer werde ich euch zürnen“ (οὐ γὰρ εἰς τὸν αἰῶνα ἐγὼ ὑμῖν ὀργισθήσομαι).
 

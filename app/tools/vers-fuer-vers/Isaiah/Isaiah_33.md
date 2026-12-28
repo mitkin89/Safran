@@ -8,10 +8,13 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau u
   - Ein Gottesdienst: So vermutet es Daʿat Mikra. Eine große Menge kam in den Tempel, um in der Not zu beten. Der Prophet redet, das Volk antwortet, Boten kommen dazu und klagen, Gott antwortet durch den Propheten. Liest man das Kapitel mit verteilten Stimmen, fügt es sich zusammen.
   - Nur wie ein Psalm: So Blenkinsopp und Beuken. Das Kapitel benutzt Formen aus dem Tempel. Einen solchen Gottesdienst kennen wir aber nicht.
   - Lose Stücke: Olam ha-Tanach bezweifelt, dass alles von Anfang an zusammengehörte. So, wie das Kapitel jetzt dasteht, hat es aber einen Faden, nämlich Not und Rettung.
+- *Ein Spiegel des ganzen Buches:* So erklärt Beuken die bunte Mischung. Auffällig viele Verse nehmen Wörter aus anderen Kapiteln auf: aus Kapitel 1 (V. 24), Kapitel 2 (V. 10), Kapitel 24 (V. 8–9) und Kapitel 30 (V. 2). Andere weisen voraus auf Kapitel 35 und 40. Der Weg des Buches vom Gericht zur Rettung ist hier wie in einem kleinen Spiegel zu sehen.
+- *Wer spricht zu wem?* Nach Beuken redet der Prophet zweimal (V. 1–9 und 14–24). Er wendet sich an den Feind, an Gott, an die Völker und an Zion. Dazwischen steht Gottes eigenes Wort (V. 10–13) als Höhepunkt. Es bestätigt, was der Prophet gesagt hat. So hören zwei Gruppen dasselbe Urteil: die Unterdrücker von außen und „die Sünder in Zion“ (V. 14). Für Beuken hat das einen einzigen Grund: Gott allein ist König auf dem Zion und duldet keinen Missbrauch der Macht.
 - *Wer ist der Verwüster?*
   - Sanherib, der König von Assyrien: So Ibn Esra, Luzzatto und Daʿat Mikra. Alter hält das für möglich. Für Daʿat Mikra ist er zugleich das Urbild des letzten großen Feindes, Gog und Magog.
   - Sanherib oder der letzte Feind: Radak lässt beides zu und erklärt viele Verse doppelt. Am Ende entscheidet er sich für Chiskijahus Zeit.
   - Kein bestimmter Mensch: So Blenkinsopp. Der Verwüster ist das Gegenbild zum gerechten König am Anfang und am Ende der beiden Kapitel (32,1; 33,17).
+  - Mehrere Weltmächte in einer Gestalt: So Beuken. Von Kapitel 28 her denkt man an Assyrien, von 21,2 her an Babel und seine Eroberer (siehe zu V. 1). Weil kein Name dasteht, verschmelzen die Mächte zu einem einzigen Feind.
 - *Das letzte „Wehe“:* Seit Kapitel 28 begann eine Rede nach der anderen mit „Wehe“, *hoj* (הוֹי), und traf das eigene Volk. Das sechste „Wehe“ trifft den Feind (Daʿat Mikra, Beuken).
 - *Wie klingt es?* Sehr nach den Psalmen. Daʿat Mikra hat zu fast jedem Vers eine Parallele gefunden. Besonders nah ist Psalm 48, der ebenfalls die Türme Zions zählt.
 - *Verwandt mit Kapitel 32:* Dort sollen Frauen um das verwüstete Land klagen (32,9–14), hier weinen die Friedensboten (V. 7–9). Dort wie hier wird beschrieben, wer ein guter und wer ein schlechter Mensch ist (32,6–8; V. 15–16). Und beide Male endet es an einem ruhigen Wohnort (32,18; V. 20; Daʿat Mikra).
@@ -24,6 +27,7 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau u
 - *Warum darf er erst „fertig“ werden?* Raschi: Er kommt an sein Ende, wenn er an denen gehandelt hat, über die es beschlossen war. Beuken hört darin auch einen Trost: Es gibt ein Ende. Zu Assyrien als Werkzeug Gottes siehe Kapitel 10.
 - *Räuber oder Verräter?* *Boged*, hier *u-woged* (וּבוֹגֵד), heißt sonst „treulos“. Das Targum und Luzzatto verstehen hier „gewaltsam rauben“. Alter und Daʿat Mikra bleiben bei der Treulosigkeit. Dann denkt man an V. 8: „Er hat den Bund gebrochen.“
 - *Ein Echo:* Dasselbe Wortpaar steht in 21,2 über Babels Fall. Beuken meint, dass hier darauf angespielt wird.
+- *Und was kommt nach dem Verwüster?* Beuken und Blenkinsopp verweisen auf 16,4–5. Dort stehen dieselben Wörter: der „Verwüster“, *schoded* (שׁוֹדֵד), und zwei Verben für „zu Ende sein“, *kala* (כָּלָה) und *tammu* (תַּמּוּ). Das erste steht in unserem Vers allerdings nur in der großen Jesajarolle, *ke-challotcha* (ככלתך). Gleich danach steht in Davids Zelt ein Thron fest, und darauf sitzt einer, der Recht sucht. Auch hier steht dem Verwüster (V. 1) ein guter König gegenüber (V. 17).
 
 **2 Ewiger, sei uns gnädig, auf dich hoffen wir. Sei ihr Arm an jedem Morgen, ja, unsere Rettung in der Zeit der Not!**
 Plötzlich betet jemand. Der Feind ist noch nicht weg.
@@ -34,6 +38,7 @@ Plötzlich betet jemand. Der Feind ist noch nicht weg.
   - Der Arm der *Feinde*: So Luzzatto. „Du warst bis heute ihr Arm, denn nur durch dich konnten sie siegen. Nun sei *unsere* Rettung!“
 - *Warum am Morgen?* *La-bekarim* (לַבְּקָרִים) heißt „Morgen für Morgen“, also immer (Daʿat Mikra). Blenkinsopp denkt an das Gefühl, das jeder kennt: Nachts ist die Angst groß, am Morgen fängt etwas Neues an.
 - *Wie in den Psalmen:* „Sei uns gnädig“, *chonnenu* (חָנֵּנוּ), und „wir hoffen“, *kiwinu* (קִוִּינוּ), sind Gebetsworte (Daʿat Mikra, Blenkinsopp).
+- *Vom Hoffen des Propheten zum Hoffen aller:* Beuken folgt dem Verb „hoffen“ durch das Buch. In 8,17 hofft Jeschajahu noch als Einzelner, während Gott sein Gesicht verbirgt: *we-kiweti lo* (וְקִוֵּיתִי־לוֹ). In 25,9 jubeln am Ende alle: „Wir haben auf ihn gehofft“, *kiwinu* (קִוִּינוּ). Hier steht dieselbe Form mitten in der Not. Was dort ein Danklied ist, ist hier noch eine Bitte.
 
 **3 Vor tosendem Lärm fliehen Völker, vor deiner Hoheit stieben Nationen auseinander.**
 - *Wer macht den Lärm?* *Hamon* (הָמוֹן) ist das Tosen einer Menge.
@@ -65,6 +70,7 @@ Plötzlich betet jemand. Der Feind ist noch nicht weg.
   - Ein Schatz, den Gott hütet: So Daʿat Mikra. Das Bild: Ein König hat im Keller unter seinem Palast die Schatzkammer. Gott wohnt oben, und unter ihm liegt Zion. Was dort aufbewahrt wird, sind Menschen, die ihn ehren.
   - Der Schatz des Menschen: So Radak. Auf einen Schatz verlässt man sich in der Not. Dieser versagt nicht.
 - *Die spitze Seite:* „Schätze“ suchte man sonst woanders. In 2,7 war das Land voll davon, in 30,6 schleppte man sie nach Ägypten (Beuken).
+- *Um diese Wörter wurde gestritten:* Beuken erinnert an die klugen Räte am Hof. Sie hielten sich selbst für weise (5,21), doch ihre Weisheit sollte vergehen (29,14). Umstritten war auch, vor wem man sich fürchten soll, vor dem Feind (7,4) oder vor Gott. Unser Vers gibt darauf eine Antwort: Weisheit, Erkenntnis und Ehrfurcht vor dem Ewigen gehören zusammen, wie bei dem König in 11,2.
 - *Zwei berühmte Auslegungen im Talmud:*
   - Resch Lakisch findet in den sechs Wörtern die sechs Ordnungen der Mischna: *emunat* (אֱמוּנַת) ist Saaten, *ittecha* (עִתֶּיךָ) Festzeiten, *chosen* (חֹסֶן) Frauen, *jeschuot* (יְשׁוּעֹת) Schäden, *chochmat* (חָכְמַת) Heiliges, *daat* (דָעַת) Reinheit. Und doch ist die Ehrfurcht der Schatz (Schabbat 31a).
   - Rawa hört darin die Fragen, die ein Mensch nach dem Tod gestellt bekommt. Die erste ist nicht, ob er gebetet hat, sondern: Hast du ehrlich gehandelt? Dann: Hast du feste Zeiten zum Lernen gehabt? Hast du auf Rettung gehofft? Ohne Ehrfurcht ist alles wie Getreide, in das man kein Mittel gegen Würmer gemischt hat (Schabbat 31a).
@@ -75,7 +81,7 @@ Eben noch Trost, jetzt Jammer. Daʿat Mikra hört hier einen Einwand der Zuhöre
   - Helden: So Luzzatto und Daʿat Mikra. Es hängt dann mit *ariel* zusammen, einem Wort für starke Krieger (2 Sam 23,20). Selbst die Stärksten weinen, und zwar auf offener Straße.
   - Boten: So Ibn Esra, weil in der zweiten Hälfte „Boten“, *malʾache* (מַלְאֲכֵי), steht. *Malʾach* heißt aber auch „Engel“. Darum nennt die jüdische Dichtung eine Schar von Engeln *Erelim*. Schon im Talmud meldet Bar Kappara so den Tod von Rabbi Jehuda ha-Nasi: Engel, *Erelim*, und Menschen hielten die heilige Lade fest, und die Engel siegten (Ketubot 104a).
   - Menschen aus Jerusalem: So Alter und Blenkinsopp, denn in 29,1 heißt die Stadt „Ariel“. Helden, sagt ein Ausleger bei Blenkinsopp, schreien nicht auf der Straße um Hilfe.
-  - Zwei Wörter: So lesen das Targum und andere alte Übersetzungen, und so steht es wohl auch in der großen Jesajarolle: *ere lam* (ארא למ). Das Targum übersetzt: „wenn ich ihnen erscheine“. Dann spricht Gott. Beuken versteht „ich sehe sie“, und der Prophet spricht.
+  - Zwei Wörter: So lesen das Targum und andere alte Übersetzungen, und so steht es wohl auch in der großen Jesajarolle: *ere lam* (ארא למ). Das Targum übersetzt: „wenn ich ihnen erscheine“. Dann spricht Gott. Beuken versteht „ich sehe sie“, und der Prophet spricht. Er sieht das Unglück, das er selbst ankündigen musste, und beklagt es. In V. 10 antwortet Gott darauf.
 - *Warum weinen Friedensboten?*
   - Weil der Friede gescheitert ist: Chiskijahu hatte Gesandte zu Sanherib geschickt, doch der lehnte ab oder stellte grausame Bedingungen (Daʿat Mikra, vgl. 2 Kön 18,14).
   - Weil sie Schlimmes gesehen haben: So Luzzatto. Boten, die sonst Gutes meldeten, kommen aus den Städten Jehudas und berichten, dass alles gefallen ist.
@@ -130,6 +136,7 @@ Eben noch Trost, jetzt Jammer. Daʿat Mikra hört hier einen Einwand der Zuhöre
   - Das Feuer auf dem Altar, das nie ausgehen darf (Lev 6,6): So Daʿat Mikra und Beuken als zweite Bedeutung. Wer neben dem Tempel lebt, wohnt neben diesem Feuer.
   - Das assyrische Heer: So Radak. Die Sünder, der Beamte Schewna und sein Anhang, fragen, wer sie davor schützt. Chiskijahu und seine Leute haben auch Angst, aber sie vertrauen und fragen nicht so. Zu Schewna siehe Kapitel 22.
 - *Woher kennt man diese Frage?* So fragten nach Daʿat Mikra Pilger die Wächter am Tempeltor: „Wer darf in deinem Zelt wohnen?“, *jagur* (יָגוּר, Ps 15,1), oder: „Wer darf auf den Berg des Ewigen steigen?“ (Ps 24,3) Dort fragen Fromme. Hier fragen erschrockene Sünder, mit demselben Wort *jagur* (יָגוּר), und sie rechnen damit, dass die Antwort „niemand“ heißt (Beuken).
+- *Wer antwortet den Sündern?* In V. 15 wird kein neuer Sprecher genannt. Beuken gewinnt daraus den Eindruck, dass die Sünder sich selbst antworten. Sie wissen, was richtig gewesen wäre, aber die Einsicht kommt zu spät. Er zieht daraus einen Gedanken über das ganze Kapitel: Der Untergang der Bösen wird ihren Opfern nicht als Genugtuung vorgeführt. Er soll ihnen zeigen, welches Leben am Ende glücklich macht.
 
 **15 Wer in Gerechtigkeit geht und aufrichtig redet, wer Gewinn aus Erpressung verschmäht, wer die Hände schüttelt, damit kein Bestechungsgeld daran hängen bleibt, wer sein Ohr verstopft vor Blutplänen und die Augen schließt, um das Böse nicht anzusehen:**
 - *Was fehlt in der Liste?* Opfer, Reinheit, Geschenke für den Tempel. Verlangt wird nur, wie man mit Menschen umgeht (Daʿat Mikra, Blenkinsopp). Zur Kritik am Opfer ohne Recht siehe Kapitel 1.
@@ -147,7 +154,7 @@ Eben noch Trost, jetzt Jammer. Daʿat Mikra hört hier einen Einwand der Zuhöre
 - *An wen richtet sich das?* An Menschen mit Macht. Wer arm ist, wird nicht bestochen (nach Beuken). Radak bezieht den Vers sogar ganz auf den König Chiskijahu: Ein König braucht Geld für sein Heer, aber er nimmt nur, was ihm zusteht. Er könnte töten lassen, doch wenn man ihm sagt, jemand habe den Tod verdient, hört er nicht einfach darauf.
 - *613 Gebote in sechs Sätzen:* Rabbi Simlai lehrte, Mosche habe 613 Gebote empfangen, David habe sie auf elf gestellt (Ps 15) und Jeschajahu auf diese sechs (Makkot 24a). Später stellt er sie auf zwei (56,1).
   - Der Talmud nennt Vorbilder: „Wer in Gerechtigkeit geht“ ist Awraham. „Aufrichtig redet“, wer niemanden öffentlich beschämt. „Er schüttelt die Hände“ wie Rabbi Jischmael, der Sohn des Rabbi Jose: Er lehnte es ab, einen Fall zu richten, weil sein eigener Pächter daran beteiligt war.
-- *Ähnliche Listen:* In ägyptischen Totenbüchern versichert ein Verstorbener: Ich habe nicht getötet, ich habe niemanden zum Weinen gebracht. Auch Ijob schwört so, dass er unschuldig ist (Ijob 31). Blenkinsopp vergleicht beides, sieht aber einen Unterschied: Dort verteidigt sich jemand wie vor Gericht. Hier erfährt man, wie man leben soll.
+- *Ähnliche Listen:* In ägyptischen Totenbüchern versichert ein Verstorbener: Ich habe nicht getötet, ich habe niemanden zum Weinen gebracht. Auch Ijob schwört so, dass er unschuldig ist (Ijob 31). Blenkinsopp vergleicht beides, sieht aber einen Unterschied: Dort verteidigt sich jemand wie vor Gericht. Hier erfährt man, wie man leben soll. Er vergleicht auch Ez 18,5–9. Dort folgt auf eine Liste guter Taten die Zusage „Er wird leben“. Jecheskel nennt aber auch Götzendienst und verbotene Beziehungen, unser Vers nur den gerechten Umgang miteinander.
 - *Auch die Zehn Gebote?* Fünf davon findet Daʿat Mikra hier wieder: kein falsches Zeugnis, kein Diebstahl, kein Begehren, kein Mord, kein Ehebruch.
 
 **16 Der wohnt auf Höhen, Felsenburgen sind seine Zuflucht. Sein Brot ist ihm gegeben, sein Wasser versiegt nicht.**
@@ -168,6 +175,8 @@ Eben noch Trost, jetzt Jammer. Daʿat Mikra hört hier einen Einwand der Zuhöre
   - Ein großes Land: So Alter und Beuken. Man sieht weit, ohne dass irgendwo ein Feind steht.
   - Ein Land, von dem man weit weg spricht: So Daʿat Mikra. Es ist Jehuda.
   - Menschen aus fernen Ländern, die kommen und staunen: So Luzzatto nach seinem Schüler Jizchak Pardo.
+- *Ein altes Versprechen:* „Das Land sehen“ erinnert Beuken an die Väter. Awraham sollte sich umschauen, denn alles Land, das er sah, sollte ihm gehören (Gen 13,14–15). Mosche durfte es am Ende seines Lebens sehen (Dtn 34,1–4). Wer so lebt wie in V. 15, sieht es nun auch, und zwar weit und ohne Feind.
+- *Ein stiller Vorwurf an Chiskijahu?* Das vermutet Blenkinsopp. Auf die Kapitel, die immer wieder die Politik des Hofes tadeln, folgt das Bild eines guten Königs, der unter Gottes Herrschaft Sicherheit bringt. Daran kann man messen, was dem wirklichen König fehlte.
 
 **18–19 Dein Herz denkt an den Schrecken zurück: „Wo ist der, der zählte? Wo ist der, der abwog? Wo ist der, der die Türme zählte?“ Das freche Volk siehst du nicht mehr, das Volk, dessen Sprache zu dunkel zum Verstehen ist, dessen Zunge stammelt, ohne Sinn.**
 - *Wer hat da gezählt?* Dreimal „Wo ist?“, *ajje* (אַיֵּה).
@@ -199,6 +208,7 @@ Nach der Zählung der Masoreten ist dieser Vers die Mitte des ganzen Buches (Da�
   - Luzzatto erklärt es aus der Seefahrt: Auf breitem Wasser kentern kleine Boote im Sturm, und große Schiffe laufen an seichten Stellen auf Grund.
 - *Ruderboot oder Räuberschiff?* *Oni schajit* (אֳנִי־שַׁיִט) verstehen die meisten als Schiff mit Rudern. Luzzatto denkt an Seeräuber, die umherfahren und plündern. Dann passt V. 23 gut dazu: Dort werden die Räuber selbst ausgeraubt.
 - *Wer ist hier „mächtig“?* Zweimal steht *addir* (אַדִּיר): zuerst von Gott, dann vom Schiff. Wo der eine Mächtige ist, kommt der andere nicht durch (Daʿat Mikra). Beuken hört Ironie: In Wahrheit verdient nur einer das Wort.
+- *Der Name kehrt zurück:* Seit V. 10 war der Gottesname nicht mehr gefallen. Beuken hält das nicht für Zufall. Solange von Sündern, Steuereinnehmern und Fremden die Rede war, fehlte er. Jetzt geht es um das neue Zion, und der Name gehört in seine Stadt. Gleich darauf steht er dreimal in V. 22.
 
 **22 Denn der Ewige ist unser Richter, der Ewige gibt uns das Gesetz, der Ewige ist unser König. Er wird uns retten.**
 - *Ein Ruf der Menge?* Dreimal der Gottesname, dreimal die Endung „unser“: *schoftenu* (שֹׁפְטֵנוּ), „unser Richter“, *mechokekenu* (מְחֹקְקֵנוּ), „unser Gesetzgeber“, *malkenu* (מַלְכֵּנוּ), „unser König“. Vielleicht rief das Volk so im Gebet oder im Krieg (Daʿat Mikra). Der Ruf antwortet auf die beiden anderen Dreierreihen des Kapitels: Gottes dreimal „jetzt“ (V. 10) und das dreimal „wo ist?“ (V. 18).
@@ -206,6 +216,7 @@ Nach der Zählung der Masoreten ist dieser Vers die Mitte des ganzen Buches (Da�
   - Er kämpft für sein Volk: „Richter“ waren in alter Zeit auch Anführer im Krieg (Daʿat Mikra, Blenkinsopp).
   - Er führt: *Mechokek* ist auch der Anführer eines Stammes (Ri 5,14; Gen 49,10).
   - Er entscheidet statt der fremden Herren: So Ibn Esra. Kein Beamter Assyriens sagt mehr, wer wie viel Steuern zahlt.
+- *Gottes Königtum im Buch:* Bei der Berufung sah Jeschajahu allein „den König, den Ewigen der Heerscharen“, *ha-melech* (הַמֶּלֶךְ, 6,5). In 24,23 wird angekündigt, dass Gott auf dem Berg Zion als König herrscht. Hier bekennt es das Volk. Beuken sieht darin auch eine Vorbereitung auf Kapitel 36. Dort tritt Assyriens Herrscher als „der große König“ auf (36,4), und am Ende ist sein Königtum nichts wert.
 - *Gestern, heute, morgen:* Das Targum verteilt die drei Titel auf die Geschichte. Der Richter führte uns aus Ägypten. Der Lehrer gab uns am Sinai die Tora. Der König wird uns befreien und an Gogs Heer Recht üben.
 - *Wozu braucht man dann noch Menschen, die regieren?* Für Lau und Bin-Nun fasst dieser Satz Jeschajahus politische Überzeugung zusammen: Eigentlich soll nur Gott herrschen. So dachte schon Schmuel, als das Volk einen König wollte. Aber die Bibel weiß auch, dass ohne Regierung jeder tut, was er will (Ri 21,25). Darum müssen menschliche Herrscher sein, die nach Recht und Gerechtigkeit regieren.
 - *„Er wird uns retten“:* *Hu joschienu* (הוּא יוֹשִׁיעֵנוּ). In diesem Verb steckt der Name des Propheten: *Jeschajahu*, „der Ewige rettet“ (Beuken). Das Gebet aus V. 2, „unsere Rettung“, *jeschuatenu* (יְשׁוּעָתֵנוּ), ist damit beantwortet.
@@ -214,9 +225,9 @@ Nach der Zählung der Masoreten ist dieser Vers die Mitte des ganzen Buches (Da�
 - *Wessen Schiff ist das?*
   - Assyriens Schiff: So Ibn Esra, Daʿat Mikra und Alter. In V. 21 hieß es, dass kein mächtiges Schiff durchkommt. Hier sieht man, warum: Es treibt hilflos, und die Leute vom Ufer holen sich die Ladung.
   - Zions Schiff: So Olam ha-Tanach in einer Bildunterschrift. Jehuda gleicht einem vernachlässigten Boot. Trotzdem wird es gerettet.
-  - Gar kein Schiff: So Beuken. *Nes* (נֵס) ist sonst ein Feldzeichen, und *toren* (hier תָּרְנָם) seine Stange. Dann heißt es: Zion ist so sicher, dass es keine Signalstange mehr aufrichten und keine Truppen rufen muss.
+  - Gar kein Schiff: So Beuken. *Nes* (נֵס) ist sonst ein Feldzeichen, und *toren* (hier תָּרְנָם) seine Stange. Dann heißt es: Zion ist so sicher, dass es keine Signalstange mehr aufrichten und keine Truppen rufen muss. Beide Wörter stehen auch in 30,17. Dort bleibt nach der Flucht des Heeres nur eine einsame Stange auf dem Berg übrig, *toren* (תֹּרֶן) und *nes* (נֵס). Damals war sie ein Zeichen der Niederlage. Jetzt braucht man sie nicht mehr. So erklärt Beuken auch die Anrede: „*Deine* Seile“ richtet sich an Zion, von dem in V. 20 die Rede war.
 - *Seeleute, die nicht aufpassen:* Luzzatto liest „deine Matrosen“ statt „deine Taue“. Sie sitzen an Deck, essen und trinken von der alten Beute und kümmern sich nicht um das Schiff, bis es im Schlick steckt. Dann werden die Räuber ausgeraubt.
-- *Seile hier und Seile dort:* In V. 20 reißt keines von Zions Seilen, *chawalaw* (חֲבָלָיו). Hier hängen die Seile des anderen lose, *chawalajich* (חֲבָלָיִךְ). Dasselbe Wort zeigt zwei Schicksale (nach Beuken).
+- *Seile hier und Seile dort:* In V. 20 reißt keines von Zions Seilen, *chawalaw* (חֲבָלָיו). Hier hängen Seile lose, *chawalajich* (חֲבָלָיִךְ). Denkt man an das feindliche Schiff, zeigt dasselbe Wort zwei Schicksale. Beuken bezieht beide Bilder auf Zion: Das Zelt steht fest, und das Feldzeichen wird nicht mehr gebraucht. Beide versprechen Sicherheit.
 - *Warum gerade Lahme?* *Pischim* (פִּסְחִים) kommen sonst zu spät. Diesmal liegt so viel da, dass auch für sie noch etwas bleibt (Daʿat Mikra). Oder sie sind geheilt, wie es der nächste Vers und 35,6 andeuten. Manche denken an die Lahmen und Blinden, die beim Kampf um Jerusalem zu Davids Zeit vorkommen (2 Sam 5,6–8; Beuken, vorsichtig Olam ha-Tanach). Vielleicht spielt auch die Flucht der Assyrer hinein, nach der man das leere Lager plündern konnte (Alter; vgl. 37,36–37).
 
 **24 Und kein Bewohner sagt mehr: „Ich bin krank.“ Dem Volk, das darin wohnt, ist die Schuld vergeben.**

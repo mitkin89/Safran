@@ -1,9 +1,9 @@
 'use strict';
-// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings, Isaiah): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge (Isaiah: siehe unten)
+// „Urim (KI-Entwurf) on …“ (Genesis bis II Kings, Isaiah, Jeremiah): vollständig, als Entwurf gekennzeichnet, nur einfache Auszeichnung, ohne christliche Bezüge (Isaiah und Jeremiah: siehe unten)
 const assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const root = path.join(__dirname, '..', 'bundled'), manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8')).items;
 const shapes = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
-for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah']) {
+for (const name of ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah']) {
 const items = manifest.filter(x => x.title === 'Urim (KI-Entwurf) on ' + name);
 assert.equal(items.length, 1);
 const buf = fs.readFileSync(path.join(root, items[0].rel)), book = JSON.parse(buf);
@@ -14,8 +14,8 @@ for (const [c, ch] of book.text.entries()) for (const [v, t] of ch.entries()) {
   const at = `${name} ${c + 1}:${v + 1}`;
   assert.ok(t.trim(), at); assert.doesNotMatch(t.replace(/<\/?(?:b|i|br)>/g, ''), /[<>*]/, at);
   assert.doesNotMatch(t, /HERR\b|Neue[sn]? Testament|Hieronymus|Seitenbild|OCR/, at);
-  // Bei Jeschajahu nennt der Kommentar das Christentum offen beim Namen, wo er auf dessen Deutung antwortet (Wunsch vom 27.12.2026)
-  if (name !== 'Isaiah') assert.doesNotMatch(t, /Jesus|Christ(?:us|en|lich)/, at);
+  // Bei Jeschajahu und Jirmejahu nennt der Kommentar das Christentum offen beim Namen, wo er auf dessen Deutung antwortet (Wunsch vom 27.12.2026)
+  if (!['Isaiah', 'Jeremiah'].includes(name)) assert.doesNotMatch(t, /Jesus|Christ(?:us|en|lich)/, at);
   else assert.doesNotMatch(t, /ander(?:e|en|er) Religion\b/, at);
 }
 }

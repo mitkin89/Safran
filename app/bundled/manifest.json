@@ -15220,7 +15220,7 @@
     "Kommentare"
    ],
    "kind": "de",
-   "hash": "f35c9375d2f8f0d669acbc946b927b60cad57dc8"
+   "hash": "9f5542b5441096eccb7e3b218c221a010de15b51"
   },
   {
    "rel": "own/Tummim (KI-Entwurf) on Leviticus/de/KI-Kommentar zu Wörtern und Grammatik nach Gesenius-Kautzsch, Joüon-Muraoka, Waltke-O’Connor und van der Merwe (Entwurf, noch nicht redigiert).json",
@@ -15234,6 +15234,19 @@
    ],
    "kind": "de",
    "hash": "cb87b6769e806848070e5c28e22777366c640f7b"
+  },
+  {
+   "rel": "own/Urim (KI-Entwurf) on Jeremiah/de/KI-Zusammenfassung aus Daʿat Mikra, Lundbom, Maier, Alter, Olam ha-Tanach und Lau (Entwurf, noch nicht redigiert).json",
+   "title": "Urim (KI-Entwurf) on Jeremiah",
+   "heTitle": "",
+   "language": "English",
+   "versionTitle": "KI-Zusammenfassung aus Daʿat Mikra, Lundbom, Maier, Alter, Olam ha-Tanach und Lau (Entwurf, noch nicht redigiert)",
+   "categories": [
+    "Eigene Texte",
+    "Kommentare"
+   ],
+   "kind": "de",
+   "hash": "dd9bed1a0e4e0f9c988e50c8105aead4f54debde"
   }
  ]
 }

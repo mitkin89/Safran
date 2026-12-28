@@ -14,9 +14,10 @@ Zuerst ruft der Prophet Wehe über die eigenen Leute: über Beamte, die das Unre
 - *Durfte Assyrien das nicht wissen?* Konnten die Assyrer denn ahnen, dass sie nur ein Werkzeug sind? Olam ha-Tanach lässt die Ausrede nicht gelten. Jeder Mensch kann spüren, dass er nicht das Recht hat, zu vernichten und zu morden.
 - *Was hilft der Gedanke den Opfern?* Beuken nennt drei Einsichten.
   - Kein Weltreich ist göttlich: Wer den Riesen als Stock in einer fremden Hand sieht, ist von ihm nicht mehr gelähmt.
-  - Das Leid ist nicht sinnlos: Israel kann es als Spiegel nehmen und die eigene Schuld darin erkennen.
-  - Der Stock ist nicht das letzte Wort: Es zählt nur Gott, und der heißt noch immer „der Heilige Israels“.
+  - Das Leid ist nicht sinnlos: Wer unterdrückt wird, ergibt sich meist in sein Schicksal oder flieht in Träume. Israel lernte bei Jeschajahu etwas Drittes. Es kann das Leid als Spiegel nehmen, die eigene Schuld darin erkennen und umkehren.
+  - Der Stock ist nicht das letzte Wort: Es zählt nur Gott, und der wird im Zorn kein anderer. Er heißt noch immer „der Heilige Israels“, und dazu kommt ein neuer Name, „das Licht Israels“ (V. 17).
 - *Wer hat das weitergedacht?* Der Prophet Chawakkuk stellt dieselbe Frage bei den Babyloniern (Hab 1). Auch Mosches Lied fragt danach. Dort könnten die Feinde sagen: „Unsere Hand ist erhoben“ (Dtn 32,27; Olam ha-Tanach verweist auf das Lied).
+- *Wird die Geschichte noch einmal erzählt?* Ja, in Kapitel 36 und 37, als Sanherib vor Jerusalem steht. Blenkinsopp zählt auf, was sich entspricht: Assyrien prahlt mit gefallenen Städten und ihren Göttern (V. 9–11; 36,18–20; 37,12–13). Der Prophet sagt „Fürchte dich nicht“ (V. 24; 37,6). Ein Rest bleibt übrig (V. 20–22; 37,31–32). Was hier Rede ist, wird dort Ereignis. Als später Babel an Assyriens Stelle trat, konnte Israel auch dessen Aufstieg und Fall mit diesem Kapitel verstehen (Beuken).
 - *Ein Bild wandert durch das Kapitel:* Holz.
   - Stock und Stab: Damit schlägt Gott (V. 5).
   - Axt und Säge: Sie prahlen gegen den Mann, der sie führt (V. 15).
@@ -24,6 +25,7 @@ Zuerst ruft der Prophet Wehe über die eigenen Leute: über Beamte, die das Unre
   - Libanon: Gott haut die Kronen herunter, und alles fällt (V. 33–34).
   - Reis: Im nächsten Vers wächst aus einem abgehauenen Stamm ein neuer Trieb (11,1).
 - *Und die Hand:* Sechsmal steht im Kapitel „Hand“, *jad* (יָד). Es fragt immer dasselbe: Wessen Hand handelt hier? Gottes Hand ist ausgestreckt (V. 4), sein Zorn liegt in der Hand Assyriens (V. 5). Der König sagt dreimal „meine Hand“ (V. 10, 13, 14) und winkt am Ende mit ihr gegen Zion (V. 32).
+- *Mit wem redet Gott, mit wem nicht?* An Assyrien richtet er im ganzen Kapitel kein einziges Wort, nicht einmal, als er es losschickt. Israel dagegen spricht er an, tröstet es und erklärt ihm, was er vorhat (V. 22–27; Beuken).
 - *Wird genau vorhergesagt, wie Assyrien fällt?* Nein, sagt Daʿat Mikra, und das ist Absicht. Der Prophet malt die Niederlage immer wieder anders: als Krankheit (V. 16), als Feuer (V. 17), als verlorene Schlacht und als Schlag am Meer (V. 26), als gefällten Wald (V. 33–34). Im Kern traf es ein, als das Heer Sanheribs vor Jerusalem unterging (37,36). Doch vollständig war diese Rettung nicht, denn wenige Jahre später diente Jehuda wieder Assyrien.
 - *Welcher König Assyriens spricht hier?* Er wird nicht genannt.
   - Sanherib: So Ibn Esra und Luzzatto. Er zog 701 v. gegen Jerusalem.
@@ -37,17 +39,19 @@ Die Verse 1–4 sind die letzte Strophe des Gedichts, das in 9,7 begann. Jede St
   - Sie machen schlechte Gesetze: So Olam ha-Tanach. Das ist schlimmer als ein bestochener Richter. Denn hier zwingt das Gesetz selbst den Richter, ungerecht zu urteilen.
   - Sie wenden das Recht gegen die Armen an: So Beuken. Er denkt an Schuldscheine, Kaufverträge und Besitzurkunden. An die Schreiber kamen die Reichen leichter heran als die Armen.
   - Sie fälschen: So Raschi, der an gefälschte Urkunden denkt.
+  - Sie machen den Raub legal: So Blenkinsopp. Beamte des Königs nutzten das Recht, um Bauern ihr Land abzunehmen. Was ein Gesetz erlaubt, ist für den Propheten aber noch nicht gerecht.
   - Einer diktiert, einer schreibt: So Ibn Esra. Die Richter befehlen, und die Schreiber führen es aus. Schuldig sind beide.
 - *Einritzen und schreiben:* *Ha-chokekim chikeke awen* (הַחֹקְקִים חִקְקֵי־אָוֶן) klingt hart, als hörte man den Meißel. Das Wort bedeutet „einritzen“ und auch „Gesetze geben“. Die ältesten Texte ritzte man in Stein (Luzzatto). Das zweite Verb, *mechattewim* (מְכַתְּבִים), steht in einer verstärkten Form, die es nur hier gibt. Beuken hört den Eifer der Schreiber heraus: Sie können gar nicht aufhören.
 - *Vom Recht weggedrängt:* Sonst sagt man, jemand „beugt das Recht“. Hier werden die Armen selbst gebeugt, weg von ihrem eigenen Recht (Daʿat Mikra, Alter).
-- *Warum „Beute“?* *Schelalam* (שְׁלָלָם), „ihre Beute“, und *jawosu* (יָבֹזּוּ), „sie plündern“, sind Wörter aus dem Krieg. Die eigenen Beamten behandeln Witwen wie eine eroberte Stadt (Beuken).
+- *Wörter aus dem Gebet der Opfer:* „Unheil“, *awen* (אָוֶן), und „Qual“, *amal* (עָמָל), stehen in den Psalmen nebeneinander, wenn Verfolgte vor Gott klagen (Ps 10,7; 55,11). Der Prophet sieht das Unrecht also mit den Augen derer, die darunter leiden (Beuken).
+- *Warum „Beute“?* *Schelalam* (שְׁלָלָם), „ihre Beute“, und *jawosu* (יָבֹזּוּ), „sie plündern“, sind Wörter aus dem Krieg. Die eigenen Beamten behandeln Witwen wie eine eroberte Stadt (Beuken). Witwen waren besonders schutzlos, weil sie nach dem Gesetz nicht von ihrem Mann erbten (Blenkinsopp).
 - *„Meines Volkes“:* Dieses eine Wort, *ammi* (עַמִּי), zeigt, auf wessen Seite Gott steht (vgl. Daʿat Mikra). Die Armen sind nicht irgendwer, sie gehören ihm.
 - *Klingt da Dewora mit?* Luzzatto fällt auf, dass seltene Wörter aus dem Dewora-Lied wiederkehren: *chikeke* (חִקְקֵי, Ri 5,15), *middin* (מִדִּין, Ri 5,10) und in V. 4 das Paar „knien“ und „fallen“, *kara* (כָּרַע) und *nafal* (נָפַל, Ri 5,27).
 
 **3 Und was macht ihr am Tag der Abrechnung, wenn der Sturm von fern her kommt? Zu wem flieht ihr um Hilfe, und wo lasst ihr euren Glanz?**
 - *Wer redet hier?* Bis eben hat der Prophet *über* die Beamten geredet. Jetzt dreht er sich um und fragt sie selbst. Es sind drei Fragen, und auf keine gibt es eine Antwort.
 - *Alles kehrt sich um:* Eben noch waren sie sehr beschäftigt: einritzen, schreiben, wegdrängen, rauben. Jetzt können sie nichts mehr tun, nirgendwohin fliehen und nichts mitnehmen (Beuken).
-- *Welcher „Tag“?* *Jom pekudda* (יוֹם פְּקֻדָּה) ist der Tag, an dem jemand nachsieht und Rechenschaft verlangt. Gemeint ist nicht das Ende der Welt, sondern ein Tag in der Geschichte (Beuken).
+- *Welcher „Tag“?* *Jom pekudda* (יוֹם פְּקֻדָּה) ist der Tag, an dem jemand nachsieht und Rechenschaft verlangt. Gemeint ist nicht das Ende der Welt, sondern ein Tag in der Geschichte (Beuken). Anders als die Schläge in den ersten drei Strophen steht er noch aus. Man kann den falschen Weg also noch verlassen (nach Beuken).
 - *Welcher Sturm?* *Schoa* (שׁוֹאָה) bedeutet Unwetter und Verwüstung. „Von fern“ deutet auf ein fremdes Heer.
 - *Was ist ihr „Glanz“?* *Kewodchem* (כְּבוֹדְכֶם) meint hier den Reichtum, den sie den Witwen abgenommen haben. Wo wollen sie ihn verstecken? (Daʿat Mikra) Alter denkt an Häuser und Felder, die auf der Flucht zurückbleiben. Luzzatto hört Spott: Wo stellt ihr denn euren Hochmut ab, wenn ihr rennt?
 
@@ -57,6 +61,7 @@ Die Verse 1–4 sind die letzte Strophe des Gedichts, das in 9,7 begann. Jede St
   - Man wird zertreten: So Alter. Im Zug der Gefangenen stürzen manche unter die Füße der anderen.
   - Wer überleben will, muss sich verstecken: So Ibn Esra. Man kauert unter Gefangenen oder legt sich zu den Toten und stellt sich tot.
   - Nicht im eigenen Land: So das Targum. In der Fremde werdet ihr gefesselt.
+- *Wer am Ende allein ist:* Die Armen, denen sie alles nahmen, gehören immer noch dazu. Sie heißen „mein Volk“ (V. 2). Die Täter dagegen werden aus jeder Gemeinschaft gerissen, als Gefangene ohne Rechte oder als Tote unter Toten (Beuken).
 - *Stehen hier fremde Götter?* Im 19. Jahrhundert wollte ein Gelehrter die Buchstaben anders abteilen und las die Namen zweier Gottheiten Ägyptens heraus. Beuken nennt das reine Spekulation, und auch Blenkinsopp lehnt es ab. Die große Jesajarolle aus Qumran hat dieselben Wörter wie unser Text, nur steht dort „Gefesselter“ statt „Gefangener“.
 - *Warum schon wieder „noch ist seine Hand ausgestreckt“?* Der Satz ist der Kehrreim des Gedichts (siehe zu 9,11). Hier steht er zum letzten Mal, und diesmal öffnet er eine Tür. Der nächste Vers zeigt, was in der Hand liegt: ein Stock namens Assyrien (Daʿat Mikra).
 
@@ -72,7 +77,7 @@ Die Verse 1–4 sind die letzte Strophe des Gedichts, das in 9,7 begann. Jede St
 - *Welches Volk ist gemeint?* *Goj chanef* (גּוֹי חָנֵף), „ein ruchloses Volk“.
   - Das Nordreich: Lau und Bin-Nun denken an sündige Völker überhaupt, vor allem aber an dieses Reich. So hatte der Prophet Efrajim in 9,16 genannt.
   - Jehuda: So Luzzatto. Er verweist auf Kapitel 1, wo der Prophet die Sünden zur Zeit Chiskijahus aufzählt.
-  - Beide: So Beuken. Wer das Kapitel liest, hört zuerst den Norden, muss sich aber bald selbst angesprochen fühlen.
+  - Beide: So Beuken. Wer das Kapitel liest, hört zuerst den Norden, muss sich aber bald selbst angesprochen fühlen. Jerusalem steht ja als Nächstes auf Assyriens Liste (V. 11).
 - *Ein Kindername wird wahr:* „Beute zu erbeuten, Raub zu rauben“, *lischlol schalal we-lawos bas* (לִשְׁלֹל שָׁלָל וְלָבֹז בַּז). Das ist der Name von Jeschajahus Sohn, *Maher Schalal Chasch Bas* (מַהֵר שָׁלָל חָשׁ בַּז, 8,3; Daʿat Mikra, Beuken, Blenkinsopp).
 - *Und die Witwen?* In V. 2 raubten die Mächtigen die Schwachen aus. Nun werden sie selbst ausgeraubt, und der Vers nimmt dafür dieselben Wörter: *schalal* (שָׁלָל), „Beute“, und *bas* (בַּז), „Raub“.
 - *Warum Lehm?* *Chomer* (חֹמֶר) ist der Ton, aus dem ein Töpfer Gefäße macht. Was er nicht mehr braucht, wirft er auf die Straße, und jeder tritt darauf. So geht Assyrien mit Völkern um: Erst nutzt es sie aus, dann zertritt es sie (Daʿat Mikra).
@@ -80,6 +85,7 @@ Die Verse 1–4 sind die letzte Strophe des Gedichts, das in 9,7 begann. Jede St
 **7 Er aber denkt es sich nicht so, und sein Herz plant es nicht so. Nein, Vernichten hat er im Herzen, Völker auszurotten, und nicht wenige.**
 - *Was genau weiß er nicht?* Dass er geschickt ist. Der König meint, er handle aus eigenem Antrieb. Zweimal sagt der Vers „nicht so“, *lo chen* (לֹא־כֵן).
 - *Auftrag und Wunsch:* Raschi stellt beide nebeneinander. Geschickt wurde er, um Besitz zu nehmen. Im Herzen aber will er alles zerstören. Daʿat Mikra erklärt es als Gier: Er erobert, um eine Lust zu stillen.
+- *Plan gegen Plan:* Mächtige machen ihre eigenen Pläne, und Gott kommt trotzdem ans Ziel. Das zieht sich durch das ganze Buch (14,24; 30,1; 55,8–11; Beuken). Der König will hier nicht Stock sein, sondern selbst Richter.
 - *„Nicht wenige“:* *Lo meat* (לֹא מְעָט) ist eine Untertreibung, die einen frieren lässt. Radak liest es anders: Von den vielen Ländern ist nur noch ein kleiner Rest frei, und das ist Jerusalem. Auch dieses „Wenige“ will er nicht übrig lassen.
 - *Warum ist das Ausrotten so schlimm?* Olam ha-Tanach denkt auch an die Verschleppungen. Die Assyrer vermischten die Völker, damit sich niemand mehr gegen sie zusammentat. So verschwanden Völker, ohne dass man jeden Einzelnen töten musste.
 - *Und der Raw-Schake?* Später behauptet ein Gesandter Assyriens vor Jerusalem, Gott selbst habe ihn geschickt (36,10). Weiß Assyrien also doch Bescheid? Nein, sagt Luzzatto: Das hat er sich ausgedacht, damit man ihm die Tore öffnet.
@@ -107,7 +113,7 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 
 **10–11 „Meine Hand hat nach den Reichen der Götzen gegriffen, und die hatten mehr Bilder als Jerusalem und Schomron. Was ich Schomron und seinen Götzen tat, sollte ich das nicht Jerusalem und seinen Bildern tun?“**
 - *Was ist seine Rechnung?* Für ihn beschützen die Götterbilder eine Stadt. Viele Bilder heißt viel Schutz. Andere Reiche hatten mehr davon und fielen trotzdem. Dann hat Jerusalem mit seinen wenigen erst recht keine Chance (Daʿat Mikra).
-- *Wo liegt der Fehler?* Er glaubt, der Gott Israels sei einer von vielen. Als Schomron fiel, dachte er: Diesen Gott habe ich also schon einmal besiegt (Daʿat Mikra). Beuken nennt das Lästerung und Dummheit zugleich.
+- *Wo liegt der Fehler?* Er glaubt, der Gott Israels sei einer von vielen. Als Schomron fiel, dachte er: Diesen Gott habe ich also schon einmal besiegt (Daʿat Mikra). Beuken nennt das Lästerung und Dummheit zugleich. Der König weiß nicht einmal, dass auf dem Zion Gott selbst wohnt (8,18).
 - *Trotzdem eine peinliche Lektion:* Jerusalem hatte ja wirklich Bilder. Ausgerechnet ein Heide sagt, was sie wert sind, nämlich nichts. Was soll man dann von Israeliten halten, die vor ihnen knien? (Beuken, vgl. 2,8)
 - *Was sind „Reiche des* elil*“?* *Mamlechot ha-elil* (מַמְלְכֹת הָאֱלִיל) kann zweierlei heißen.
   - Reiche von Götzendienern: So Ibn Esra und Daʿat Mikra. Die große Jesajarolle schreibt die Mehrzahl, „der Götzen“.
@@ -126,7 +132,8 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 **13 Denn er sagt: „Mit der Kraft meiner Hand habe ich es getan und mit meiner Weisheit, denn ich bin klug. Ich wische die Grenzen der Völker weg, ich plündere ihre Schätze, ich stürze wie ein Held, die hoch thronen.“**
 - *Woran erkennt man die Prahlerei?* Zählt man mit, was „ich“, „mein“ und „meine“ ist, hört man nichts anderes. Von einem Gott ist keine Rede, nicht einmal von seinem eigenen. Ähnliche Sätze stehen in vielen Inschriften der Könige von Assyrien (Daʿat Mikra).
 - *Kraft, Weisheit, Reichtum:* Genau diese drei nennt auch Jirmejahu. Der Weise, der Starke und der Reiche sollen sich nicht rühmen (Jer 9,22). Der König tut alles auf einmal (Daʿat Mikra).
-- *Was heißt „Grenzen wegwischen“?* Er macht aus vielen Ländern eines. Und er verpflanzt die Völker, bis niemand mehr weiß, wer woher kommt (Daʿat Mikra, Olam ha-Tanach).
+- *Woher hat man Weisheit?* In diesem Buch ist sie ein Geschenk Gottes (11,2; 33,6). Wer sie sich selbst zuschreibt, über den ruft der Prophet Wehe: „Weh denen, die in ihren eigenen Augen weise sind!“ (5,21) Gerade wo er am klügsten sein will, verrät er sich (Beuken).
+- *Was heißt „Grenzen wegwischen“?* Er macht aus vielen Ländern eines. Und er verpflanzt die Völker, bis niemand mehr weiß, wer woher kommt (Daʿat Mikra, Olam ha-Tanach). Beuken sieht darin einen Angriff auf die Schöpfung selbst. In Mosches Lied ist es Gott, der die Grenzen der Völker festgesetzt hat, *gewulot ammim* (גְּבֻלֹת עַמִּים, Dtn 32,8). Mit denselben beiden Wörtern sagt der König, dass er sie abschafft.
 - *Ein Vers verändert ein Leben:* Jehuda, ein Proselyt aus Ammon, wollte in die Gemeinde aufgenommen werden. Die Tora verbietet das bei Ammonitern (Dtn 23,4). Rabban Gamliel sagte Nein. Rabbi Jehoschua aber zitierte unseren Vers: Sanherib hat alle Völker durcheinandergebracht, und niemand weiß mehr, wer ein Ammoniter ist. Man nahm Jehuda auf (Mischna Jadajim 4,4). Ausgerechnet die Prahlerei des Tyrannen öffnete einem Menschen die Tür.
 - *Schätze oder Leitböcke?* Geschrieben steht ein Wort für „Bereitgelegtes“. Gelesen wird *atudotehem* (עֲתוּדוֹתֵיהֶם).
   - Schätze: So Daʿat Mikra und Ibn Esra. Man legt sie für später zurück.
@@ -140,6 +147,7 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 - *Warum ein Nest?* Nester liegen hoch, auf Bäumen und Felsen, und trotzdem kommt er hin. Daʿat Mikra denkt an die Bergfestungen, die Assyrien erstieg.
 - *Vögel in den Inschriften:* Das Bild passt zu Assyrien. Tiglat-Pileser III. rühmt sich, er habe einen König in seiner Stadt eingeschlossen „wie einen Käfigvogel“ (bei Beuken). Dasselbe schreibt Sanherib später über Chiskijahu in Jerusalem (bei Lau und Bin-Nun; siehe zu 2 Kön 18,13).
 - *„Die ganze Erde“:* *Kol ha-arez* (כָּל־הָאָרֶץ). In 6,3 riefen die Serafim, die ganze Erde sei voll von *Gottes* Glanz. Der König hat sie sich in die Tasche gesteckt (nach Beuken).
+- *Wo landet der Reichtum am Ende?* Der König rafft ihn aus allen Völkern zusammen. Nach 60,5 kommt der Reichtum der Völker zuletzt nach Jerusalem, also in genau die Stadt, die er plündern will (nach Beuken).
 
 **15 Rühmt sich die Axt gegen den, der mit ihr schlägt? Macht sich die Säge groß gegen den, der sie zieht? Als schwänge der Stock die, die ihn heben! Als höbe der Stab den, der nicht aus Holz ist!**
 - *Was ist die Antwort auf die Prahlerei?* Ein Lachen. Der Prophet widerlegt den König nicht, er stellt ihn in die Werkzeugkiste.
@@ -147,7 +155,7 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 - *Vier Werkzeuge:* die Axt, *garsen* (גַּרְזֶן), die Säge, *massor* (מַשּׂוֹר), der Stock, *schewet* (שֵׁבֶט), und der Stab, *matte* (מַטֶּה). Mit den beiden letzten kehrt der Text zu V. 5 zurück. Beuken achtet auf den Unterschied: Mit einem Stock straft man, mit Axt und Säge macht man kaputt. So hat Assyrien seinen Auftrag verstanden.
 - *Wer ist „Nicht-Holz“?* *Lo ez* (לֹא־עֵץ) klingt seltsam, und das soll es auch.
   - Der Mensch, der den Stab hält: So Daʿat Mikra und Alter. Er lebt, das Holz ist tot.
-  - Gott: Er steht hinter dem Bild. Beuken erinnert daran, wie das Buch über Götzen spottet: Sie sind nur Holz (vgl. 37,19; 44,19). Der Gott Israels ist das Gegenteil, „kein Holz“.
+  - Gott: Er steht hinter dem Bild. Beuken erinnert daran, wie das Buch über Götzen spottet: Sie sind nur Holz (vgl. 37,19; 44,19). Der Gott Israels ist das Gegenteil, „kein Holz“. Das Holz in dieser Geschichte ist Assyrien, und gleich wird es brennen (V. 16–19).
   - Die Säge: So Luzzatto. Wer sie führt, schwingt sie so leicht wie einen Stecken, als wäre sie gar kein Holz. Von einem Menschen würde man nie sagen, er sei „kein Holz“.
 - *Kommt das Bild aus dem Leben?* Vielleicht. Wer mit aller Kraft ausholt, wird vom Schwung mitgerissen und taumelt. Da könnte ein Stock schon glauben, er bewege den Mann (Daʿat Mikra).
 
@@ -156,6 +164,8 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 - *Fett und dünn:* *Mischmannaw* (מִשְׁמַנָּיו), „seine fetten Teile“, und *rason* (רָזוֹן), „Magersucht“, stoßen hart aufeinander. Wer ist mit dem „Fett“ gemeint?
   - Die Macht und die Schätze des Königs: So Daʿat Mikra. Wer dick war, galt als gesund und stark.
   - Seine besten Krieger: So Ibn Esra. In 2 Chr 32,21 tötet der Engel tatsächlich die Helden und Anführer.
+  - Seine Selbstzufriedenheit: So Beuken. „Fett“ nennt die Bibel oft Menschen, die so satt sind, dass sie auf Gott nicht mehr hören (Dtn 32,15; Jes 6,10).
+- *Dreimal „schicken“:* „Wen soll ich schicken?“, hatte Gott gefragt, und der Prophet meldete sich (6,8). Dann „schickte“ er Assyrien, *aschallechennu* (אֲשַׁלְּחֶנּוּ, V. 6), und Assyrien begriff es nicht. Jetzt „schickt“ er wieder, *jeschallach* (יְשַׁלַּח), diesmal die Schwindsucht gegen den, den er losgeschickt hatte (nach Beuken).
 - *Man hört das Feuer:* *Jekad jekod kikod esch* (יֵקַד יְקֹד כִּיקוֹד אֵשׁ). Dreimal dieselbe Wurzel, dreimal der harte k-Laut: Es knistert.
 - *Drei Titel gegen einen:* „Der Herr, der Ewige der Heerscharen“, *ha-adon* (הָאָדוֹן). So voll klingt Gottes Name hier und wieder in V. 33. Wer sich für den Herrn über Heere hält, bekommt gesagt, wer es ist (Daʿat Mikra).
 - *Was ist „unter seinem Glanz“?* *Kewodo* (כְּבֹדוֹ) heißt „sein Glanz“ oder „seine Ehre“. Im Talmud streitet man darüber (Sanhedrin 94a).
@@ -165,7 +175,7 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 
 **17 Das Licht Israels wird zum Feuer und sein Heiliger zur Flamme. Sie brennt und frisst seine Disteln und seine Dornen an einem einzigen Tag.**
 - *Wer ist „das Licht Israels“?* *Or Jisrael* (אוֹר־יִשְׂרָאֵל) ist Gott. So heißt er in der ganzen Bibel nur hier (vgl. Beuken).
-- *Ein Licht, zwei Wirkungen:* Dasselbe Licht wärmt die einen und verbrennt die anderen. Radak denkt an das Volk, das im Dunkeln ging und ein großes Licht sah (9,1). Für Israel ist es Rettung, für das Heer Assyriens Feuer.
+- *Ein Licht, zwei Wirkungen:* Dasselbe Licht wärmt die einen und verbrennt die anderen. Radak denkt an das Volk, das im Dunkeln ging und ein großes Licht sah (9,1). Für Israel ist es Rettung, für das Heer Assyriens Feuer. Beides ist *eine* Tat: Indem er Assyrien richtet, befreit er Israel (Beuken).
 - *Der Heilige als Flamme:* *Kedoscho* (קְדוֹשׁוֹ), „sein Heiliger“. In der Bibel verbrennt Feuer oft, was dem Heiligen zu nahe kommt. Wer das Volk des Heiligen angreift, greift in dieses Feuer (Daʿat Mikra).
 - *Oder ist das Licht die Tora?* Raschi denkt an die Tora, die Chiskijahu lernte. An ihr verbrannte sich Sanherib.
 - *Warum Dornen?* *Schito u-schmiro* (שִׁיתוֹ וּשְׁמִירוֹ), „seine Disteln und seine Dornen“.
@@ -183,7 +193,7 @@ Nun redet der König selbst, von V. 8 bis V. 11 und noch einmal in V. 13–14.
 - *Ein Rätselwort:* *Kimsos noses* (כִּמְסֹס נֹסֵס) kommt nur hier vor, und schon die alten Übersetzer rieten.
   - Wie ein Kranker, der dahinschwindet: So Alter, Blenkinsopp und andere. Im Aramäischen gibt es ein ähnliches Wort für „krank“.
   - Wie Holz, das der Wurm zu Mehl macht: So Raschi, von *sas* (סָס), „Motte, Wurm“ (51,8). Nach dem Feuer zerfällt der Rest von selbst.
-  - Wie wenn der Fahnenträger zusammenbricht: So Beuken, von *nes* (נֵס), „Banner“. Fällt die Fahne, läuft das Heer auseinander.
+  - Wie wenn der Fahnenträger zusammenbricht: So Beuken, von *nes* (נֵס), „Banner“. Fällt die Fahne, läuft das Heer auseinander. Zum Wald passt das Bild, denn Banner und Bäume ragen beide in die Höhe. Im nächsten Kapitel wird ein anderes Banner aufgerichtet, und dort sammelt man sich (11,10.12).
   - Wie ein Flüchtling, der vor Flammen flieht: So die Septuaginta (ὡς ὁ φεύγων ἀπὸ φλογὸς καιομένης).
 - *Warum ein Junge?* Kinder lernten schreiben, indem sie Namenslisten abschrieben, vermutet Daʿat Mikra. In Ri 8,14 schreibt ein Junge für Gidon siebenundsiebzig Namen auf. Hier sind es so wenige, dass schon ein Anfänger fertig wird.
 - *Wie viele also?* Zehn, sagt Rav. Der kleinste Buchstabe ist das *Jud* (י), es ist auch das Zahlzeichen für zehn, und das kann jedes Kind schreiben. Rabbi Jochanan zählt nur fünf Überlebende (Sanhedrin 95b).
@@ -197,9 +207,11 @@ Der „Rest“ aus V. 19 gibt das Stichwort. Fünfmal steht das Wort *schear* (�
   - Ägypten: So Raschi. Dort wurde Israel zuerst geschlagen, und trotzdem suchte man dort immer wieder Hilfe.
 - *Warum tut man so etwas?* Radak gibt eine nüchterne Antwort. Ein Mächtiger hilft nicht umsonst. Er will bedient und bezahlt werden, und wer nicht mehr zahlt, bekommt Schläge. Gott verlangt nur, dass man sich ehrlich auf ihn stützt.
 - *Ein Echo aus Kapitel 9:* Dort hieß es: „Das Volk kehrte nicht um zu dem, der es schlug“, *ha-makkehu* (הַמַּכֵּהוּ, 9,12). Dort war Gott gemeint. Israel hatte sich also den falschen Schläger ausgesucht: Es lief zu dem, der nur wehtut, und nicht zu dem, der heilen will (vgl. Olam ha-Tanach).
+- *Die Antwort auf den Kehrreim:* Viermal hieß es, Gottes Zorn „wende sich nicht“, *lo schaw* (לֹא־שָׁב, 9,11–10,4). In V. 21 „wendet“ sich endlich jemand, *jaschuw* (יָשׁוּב), nämlich der Rest Israels. Der Knoten löst sich von der anderen Seite (nach Beuken).
 - *„In Wahrheit“:* *Be-emet* (בֶּאֱמֶת).
   - Von ganzem Herzen und nicht nur mit den Lippen (vgl. 29,13; eine Erklärung bei Daʿat Mikra).
   - Auf festem Grund: So Luzzatto und Daʿat Mikra. Es geht nicht darum, wie ehrlich Israel ist, sondern darum, dass diese Stütze nicht bricht.
+  - Eine Treue, die Israel wieder lernen muss: So Beuken. *Emet* (אֱמֶת) ist verwandt mit dem Wort für „glauben“ in 7,9: „Glaubt ihr nicht, so bleibt ihr nicht.“ Dahin findet der Rest zurück.
 
 **21 Ein Rest kehrt um, der Rest Jaakows, zu Gott, dem Helden.**
 - *Das kennen wir doch:* *Schear jaschuw* (שְׁאָר יָשׁוּב) ist der Name von Jeschajahus Sohn, der in 7,3 mit zu König Achas ging. Dort blieb offen, ob der Name tröstet oder droht. Hier erklärt der Prophet ihn selbst: Es geht um Umkehr (Ibn Esra, Daʿat Mikra).
@@ -211,8 +223,9 @@ Der „Rest“ aus V. 19 gibt das Stichwort. Fünfmal steht das Wort *schear* (�
 **22–23 Denn wäre dein Volk, Israel, auch wie der Sand am Meer: Nur ein Rest darin kehrt um. Das Ende ist beschlossen, es flutet heran mit Gerechtigkeit. Ja, Untergang und festen Beschluss vollstreckt der Herr, der Ewige der Heerscharen, mitten auf der ganzen Erde.**
 - *Ist die Zusage an Awraham gebrochen?* „Wie der Sand am Meer“, *ke-chol ha-jam* (כְּחוֹל הַיָּם), sollte seine Familie werden (Gen 22,17). Und jetzt nur ein Rest?
   - Es kommt darauf an, wer umkehrt: So Ibn Esra und Daʿat Mikra. Zahlen allein retten niemanden.
-  - Der Rest ist ein Anfang: So Beuken. Er ersetzt das große Volk nicht, sondern aus ihm wird es wieder groß.
+  - Der Rest ist ein Anfang: So Beuken. Er ersetzt das große Volk nicht, sondern aus ihm wird es wieder groß. Beuken liest den ersten Satz darum als Zusage: „Wenn dein Volk, Israel, wie der Sand am Meer sein *wird*“.
   - Erst der Verlust macht hellhörig: So Luzzatto. Wären alle noch da, so zahlreich wie der Sand, dann kehrte niemand um.
+- *Awraham und Sodom:* Beuken erinnert an Gen 18,17–21. Awraham soll zu einem großen Volk werden, und sein Haus soll Gerechtigkeit üben, *zedaka* (צְדָקָה). Zur Zusage gehörte also von Anfang an ein Auftrag: Das große Volk sollte gerecht leben.
 - *Zu wem sagt er „dein Volk“?* *Ammecha* (עַמְּךָ).
   - Zu Chiskijahu: So Raschi.
   - Zum Propheten: So Daʿat Mikra. Gott sagt „dein Volk“, wenn er tadelt. In V. 24 heißt es wieder zärtlich „mein Volk“, *ammi* (עַמִּי).
@@ -237,7 +250,7 @@ Der „Rest“ aus V. 19 gibt das Stichwort. Fünfmal steht das Wort *schear* (�
 
 **25 „Nur noch eine kleine, winzige Weile, dann ist der Grimm zu Ende, und mein Zorn geht auf ihre Vernichtung.“**
 - *Wie kurz?* *Meat misar* (מְעַט מִזְעָר) sind zwei Wörter für „wenig“ nebeneinander, als wollte man die Zeit zwischen zwei Fingern zeigen.
-- *Der Zorn dreht sich um:* In V. 5 waren „Zorn“, *af* (אַף), und „Grimm“, *saam* (זַעַם), gegen Israel gerichtet. Nun hört der Grimm gegen Israel auf, und der Zorn trifft Assyrien (Beuken).
+- *Der Zorn dreht sich um:* In V. 5 waren „Zorn“, *af* (אַף), und „Grimm“, *saam* (זַעַם), gegen Israel gerichtet. Nun hört der Grimm gegen Israel auf, und der Zorn trifft Assyrien. Israel wird geschlagen und lebt weiter, Assyrien verschwindet (Beuken).
 - *Ein Wort, das es nur einmal gibt:* *Tawlitam* (תַּבְלִיתָם).
   - Ihr Ende: So Beuken, von einem Wort für „zerfallen, alt werden“.
   - Ihre Schande: So Daʿat Mikra, von *tewel* (תֶּבֶל), das in der Tora eine schwere Verirrung nennt (Lev 20,12). Der Zorn gilt dann den Lästerungen Assyriens.
@@ -246,10 +259,12 @@ Der „Rest“ aus V. 19 gibt das Stichwort. Fünfmal steht das Wort *schear* (�
 
 **26 Der Ewige der Heerscharen schwingt über ihm die Peitsche wie beim Schlag gegen Midian am Felsen Orew. Und seinen Stab über dem Meer, den hebt er wie auf dem Weg Ägyptens.**
 - *Stock gegen Peitsche:* Assyrien schlug mit dem Stock, *schewet* (שֵׁבֶט). Gott antwortet mit der Peitsche, *schot* (שׁוֹט). Mit dem Stock straft man Menschen, mit der Peitsche treibt man Tiere (Spr 26,3). Darin liegt auch Verachtung (Daʿat Mikra).
+- *Gott „weckt“ die Peitsche:* „Er schwingt“ heißt wörtlich „er weckt auf“, *we-orer* (וְעוֹרֵר). So ruft man später Gottes Arm: „Wach auf, wach auf, wie in den Tagen der Vorzeit!“ (51,9; nach Beuken). „Peitsche“ heißt in 28,15.18 der Feind selbst. Womit er schlug, damit wird er geschlagen (vgl. Blenkinsopp).
 - *Und Stab gegen Stab:* Assyrien „hebt seinen Stab auf dem Weg Ägyptens“ (V. 24), Gott hebt seinen „auf dem Weg Ägyptens“. Der hebräische Text wiederholt sich absichtlich: Maß gegen Maß (Daʿat Mikra).
 - *Zwei alte Rettungen:* Der Prophet holt zwei Geschichten hervor, die jeder kannte.
   - Midian: Gidon siegte mit dreihundert Mann über ein riesiges Heer, und der Fürst Orew starb am Felsen (Ri 7,25). Auch das Lied vom Licht im Dunkel erinnert daran (9,3). Beuken nennt die Gemeinsamkeit: Midian und Assyrien fielen beide von Osten her ein.
   - Das Meer: Mosche hob seinen Stab, *matte* (מַטֶּה), und streckte die Hand aus (Ex 14,16). In V. 5 lag ein Stab in der Hand Assyriens. Jetzt sieht man, wer den richtigen hat.
+  - Warum gerade diese beiden? Nach Beuken gehören sie zusammen. Bei Midian wurde ein Eindringling aus dem Land *hinausgeworfen*. Am Meer kam ein Volk aus der Fremde *heraus*. Beides soll wieder geschehen: Assyrien muss gehen, und die Verschleppten dürfen heimkommen (11,15–16).
 - *Was wird „gehoben“?* *U-nesao* (וּנְשָׂאוֹ), „und er hebt ihn“. Meist denkt man an den Stab. Man kann auch lesen: Gott hebt Assyrien selbst hoch und schleudert es ins Verderben, wie einst die Ägypter (Daʿat Mikra). Das Heer muss dafür nicht wirklich im Meer ertrinken, sagt Daʿat Mikra. Gemeint ist: Es verschwindet genauso vollständig.
 - *Warum der Felsen und nicht die Schlacht?* Raschi erklärt es aus dem, was mit Sanherib geschah. Orew entkam vom Schlachtfeld und starb erst danach. Auch Sanherib kam nach Hause und wurde dort getötet (37,38). Daʿat Mikra vermutet, der Prophet habe von Orews Felsen noch mehr gewusst, als im Buch der Richter steht.
 - *Wer ist die Peitsche?* Luzzatto denkt an einen Menschen, Tirhaka, den König von Kusch. Als Sanherib von ihm hörte (37,9), wollte er sich von Jerusalem entfernen. Da traf Gottes Schlag sein Lager.
@@ -298,7 +313,7 @@ Hier beginnt der Marsch auf Jerusalem (V. 28–32). Er ist eines der spannendste
   - Gar kein Kriegsbericht, sondern eine Vision: So Olam ha-Tanach. Für zwei Heere Sanheribs fehlt jeder Beleg. Zerstörte Orte aus dieser Zeit hat man auf der Strecke nicht gefunden. Und ein Feldherr hätte die bequeme Straße genommen. Der Prophet lässt den Feind von Norden kommen, weil dort schon Assyrien herrschte.
 - *Warum zählt er dann jeden Ort auf?* Vielleicht will er gar keine Karte zeichnen. Man soll spüren, wie schnell es geht und wie ein Dorf nach dem anderen erschrickt (Daʿat Mikra). Luzzatto fügt hinzu: Je unaufhaltsamer der Marsch wirkt, desto größer ist das Wunder am Ende.
 - *Wie viele Stationen sind es?* Daʿat Mikra kommt auf vierzehn, zweimal sieben. Dazu zählt es die „Furt“ und *Anija* (V. 29–30) als Orte mit. Sieben Städte hatte auch der König in V. 9–11 genannt, mit Jerusalem als letzter. Vielleicht ist das Absicht.
-- *Was weiß ein Kind aus Israel von diesen Orten?* Sehr viel. Beuken macht darauf aufmerksam, dass der Feind durch die ganze Geschichte marschiert: Ai und Jehoschua, Michmas und Jonatans Mut (1 Sam 14), Rama und Schmuel, Giwa und Schaul, Nov und die ermordeten Priester (1 Sam 22), Anatot, die Priesterstadt. Mit jedem Schritt geht ein Stück davon verloren.
+- *Was weiß ein Kind aus Israel von diesen Orten?* Sehr viel. Beuken macht darauf aufmerksam, dass der Feind durch die ganze Geschichte marschiert: Ai und Jehoschua, Michmas und Jonatans Mut (1 Sam 14), Rama und Schmuel, Giwa und Schaul, Nov und die ermordeten Priester (1 Sam 22), Anatot, die Priesterstadt. Mit jedem Schritt geht ein Stück davon verloren. Es sind nicht nur ruhmreiche Orte. Bei Ai scheiterte Israel zum ersten Mal im Land, weil einer sich nicht an Gottes Wort hielt (Jos 7). Aus Giwa kam die Schandtat, nach der die Stämme gegeneinander kämpften (Ri 19–21).
 
 **29 Sie ziehen durch die Schlucht: „Gewa sei unser Nachtlager!“ Rama zittert, Giwa Schauls flieht.**
 - *Welche Schlucht?* *Maabara* (מַעְבָּרָה) ist der Übergang von Michmas, ein tiefes, steiles Tal, heute Wadi Suwenit. Hier war einst Schauls Sohn Jonatan mit seinem Waffenträger hinaufgeklettert (1 Sam 13,23; 14,4–5; Daʿat Mikra, Olam ha-Tanach).
@@ -366,13 +381,13 @@ Hier beginnt der Marsch auf Jerusalem (V. 28–32). Er ist eines der spannendste
 
 **34 Er haut das Dickicht des Waldes mit Eisen um, und der Libanon stürzt, der gewaltige.**
 - *Wer ist der Wald?*
-  - Assyrien: So Ibn Esra, Luzzatto, Daʿat Mikra und Beuken. Schon in V. 18–19 war sein Heer ein Wald. Und nur dieser König hatte sich zu Gott aufgespielt.
+  - Assyrien: So Ibn Esra, Luzzatto, Daʿat Mikra, Beuken und Blenkinsopp. Schon in V. 18–19 war sein Heer ein Wald. Und nur dieser König hatte sich zu Gott aufgespielt. Eine Rede, die mit „Weh, Assyrien“ beginnt, muss auch mit Assyriens Ende schließen (Beuken).
   - Jehuda und das Haus David: So andere Ausleger (bei Olam ha-Tanach und Beuken). Dann fällt der eigene Königsbaum, und aus seinem Stumpf wächst in 11,1 das Reis.
   - Der Hochmut überhaupt: Olam ha-Tanach hält fest, dass der Vers keinen Namen nennt. Alles Große fällt.
 - *Wie passend:* Die Könige von Assyrien rühmten sich, Zedern vom Libanon geschlagen zu haben. Auch Sanherib wird das von sich sagen (37,24). Jetzt ist er der Libanon (nach Blenkinsopp).
 - *Was heißt „der gewaltige“?* *Be-addir* (בְּאַדִּיר) lässt viel offen.
   - Mit gewaltigem Krachen: So Luzzatto, ähnlich Alter. Wer die Axt führt, wissen wir schon. Jetzt soll man noch den Lärm hören.
-  - In seiner ganzen Pracht: So Beuken und Blenkinsopp. Er fällt nicht alt und morsch, sondern auf der Höhe seiner Macht.
+  - In seiner ganzen Pracht: So Beuken und Blenkinsopp. Er fällt nicht alt und morsch, sondern auf der Höhe seiner Macht. *Addir* (אַדִּיר) heißt aber auch Gott selbst (33,21; Ps 93,4). Daran sieht man, wem Assyrien sich gleichstellte (Beuken).
   - Durch einen Gewaltigen: So Raschi. Das ist der Engel, der in der Nacht durch das Lager ging (37,36).
 - *Ein Vers rettet einen Gelehrten:* Jahrhunderte später belagert Vespasian Jerusalem. Rabban Jochanan ben Sakkai lässt sich aus der Stadt schmuggeln und begrüßt den Feldherrn als „König“. Das ist er nicht, noch nicht. Der Rabbi begründet es mit unserem Vers: „Der Libanon fällt durch einen Gewaltigen.“ „Libanon“ sei der Tempel, und „gewaltig“ heiße nur ein König (Gittin 56b). So wurde aus dem Trost über Assyriens Ende eine Vorahnung des eigenen Unglücks.
 - *Und dann?* Die Kapitelgrenze sollte man hier überlesen, denn der nächste Satz gehört dazu: „Und ein Reis geht hervor aus dem Stumpf Jischais“ (11,1). Von Assyriens stolzem Wald bleibt nichts, aus dem kleinen Stumpf in Jehuda wächst etwas. Daʿat Mikra bemerkt noch, dass dieses Reis, *choter* (חֹטֶר), im Aramäischen „Stock“ bedeutet. Der Stock des Zorns ist zerbrochen, und ein anderer wächst nach.

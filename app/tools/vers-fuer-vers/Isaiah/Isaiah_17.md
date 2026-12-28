@@ -1,6 +1,6 @@
 # Jeschajahu 17 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 „Spruch über Damaskus“ steht über dem Kapitel. Doch schon in V. 3 kommt Efrajim dazu, das Nordreich Israel, und von V. 4 an geht es nur noch um Israel. Zwei Reiche haben sich verbündet, und zusammen gehen sie unter (V. 1–6). Aus dem kleinen Rest wird etwas Neues: Menschen, die wieder zu ihrem Schöpfer aufschauen (V. 7–8). Dazwischen steht ein Vorwurf: Du hast vergessen, wer dich rettet (V. 9–11). Zum Schluss brausen viele Völker heran wie ein Meer, und über Nacht sind sie verschwunden (V. 12–14).
 
@@ -8,6 +8,9 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bi
 - *Warum ein Spruch über Damaskus, der von Israel handelt?*
   - Es war ein Bündnis: So Luzzatto. Wer sich mit Aram verbindet, teilt auch Arams Schicksal. Von den Völkern spricht der Prophet vor allem dort, wo sie Israel berühren (Luzzatto).
   - Die Überschrift passt nur zum Anfang: So Olam ha-Tanach. Das Kapitel führt vom Krieg jener Jahre immer weiter in die Ferne, bis zum Sturm aller Völker.
+- *Warum steht ein Wort aus so früher Zeit erst hier?* In 14,28 ist Achas schon gestorben, und nun geht es noch einmal um seine Feinde.
+  - Eine Zusammenfassung in der Mitte: So der christliche Ausleger John N. Oswalt. Die Kapitel 17 und 18 erinnern noch einmal an das, was die Kapitel 7–12 gelehrt haben. Israel vergisst Gott, die Völker verwüsten das Land, ein Rest bleibt, und am Ende hält Gott auch die Völker auf.
+  - Ein Muster für alles Spätere: So Blenkinsopp. An der Krise von 734 v. zeigt das Buch, wie Politik und Gottvertrauen zusammenhängen. Babel, Philistäa, Moab und Damaskus sind weitere Beispiele für dieselbe Einsicht.
 - *Wo endet der Spruch?* Nach Daʿat Mikra erst am Ende von Kapitel 18, denn eine neue Überschrift folgt erst in 19,1. Die beiden Kapitel bilden acht kleine Abschnitte, die wie Kettenglieder ineinandergreifen. Der erste beginnt mit einer Stadt, die in Trümmern liegt, Damaskus. Der letzte schließt mit einem Berg, der bleibt, Zion (18,7).
 - *Was verbindet den Spruch mit dem über Moab davor?* Moabs Schlussvers (16,14) klingt hier weiter (Daʿat Mikra).
   - „Herrlichkeit“, *kewod* (כְּבוֹד): erst die Moabs, jetzt die Israels (V. 3 und 4).
@@ -23,10 +26,11 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bi
 - *Hör auf den Buchstaben* mem *(מ):* Siebenmal kommt er in dem kurzen Vers vor (Daʿat Mikra). Dazu das Klangspiel *me-ir* (מֵעִיר), „keine Stadt mehr“, und *mei mappala* (מְעִי מַפָּלָה), „Trümmerhaufen“. Von der Stadt zum Schutt ist es im Hebräischen nur ein kleiner Schritt.
 - *Ein seltsames Wort:* *Mei* (מְעִי) gibt es so nur hier. Sonst heißt „Trümmerhaufen“ einfach *i* (עי), wie in *le-i ha-sade* (לְעִי הַשָּׂדֶה, Mi 1,6). Der Prophet hat vorn einen Buchstaben hinzugefügt, wohl wegen des Klangs (Daʿat Mikra, Olam ha-Tanach).
 - *Wurde Damaskus wirklich zerstört?* Die Assyrer nahmen es 732 v. ein, töteten König Rezin und führten Bewohner fort (2 Kön 16,9).
+  - Vielleicht blickt der Vers schon zurück: So Blenkinsopp. Er übersetzt nicht „wird gestrichen“, sondern „hat aufgehört, eine Stadt zu sein“. Dann ist Damaskus bereits gefallen, Schomron aber noch nicht, und das Wort könnte in die zehn Jahre dazwischen gehören (732–722 v.). Erst V. 3 schaut nach vorn.
   - Es verlor seinen Rang, aber nicht seine Häuser: So Olam ha-Tanach. Es war keine Königsstadt mehr, doch die Assyrer verwalteten von dort ihre Provinz. Später scheiterte ein Versuch, es zum Aufstand zu bewegen.
   - Es floss viel Blut: So Blenkinsopp nach den Berichten Tiglat-Pilesers. Die Sprache von „Trümmern“ sei zugleich eine feste Redeweise.
   - Der hebräische Wortlaut lässt den Streit fast offen: Damaskus wird „entfernt davon, Stadt zu sein“, *musar me-ir* (מוּסָר מֵעִיר). Luzzatto versteht: Es verliert den *Rang* einer Stadt. Mit demselben Verb setzt König Asa seine Großmutter Maacha als Herrin ab (1 Kön 15,13).
-- *Warum gerade Damaskus?* In 7,8 hieß es: „Das Haupt von Aram ist Damaskus.“ Fällt das Haupt, fällt alles (Radak).
+- *Warum gerade Damaskus?* In 7,8 hieß es: „Das Haupt von Aram ist Damaskus.“ Fällt das Haupt, fällt alles (Radak). Auch die Lage machte die Stadt mächtig. Im Norden versperrt der Hermon den Weg, im Süden liegen Hochebenen aus Basalt. Wer mit Karawanen zwischen Mesopotamien und Ägypten unterwegs war, kam an Damaskus kaum vorbei. Darum hatte es mehr Einfluss als andere Städte seiner Größe (Oswalt).
 
 **2 Verlassen sind die Städte von Aroer. Sie gehören den Herden. Die lagern dort, und niemand schreckt sie auf.**
 - *Ein Bild mit zwei Gesichtern:* Schafe liegen friedlich im Gras, und kein Mensch stört sie. Es wäre ein schöner Anblick, wenn man nicht wüsste, dass sie zwischen den Mauern einer Stadt liegen. „Niemand schreckt auf“, *we-en macharid* (וְאֵין מַחֲרִיד), ist sonst ein Segenswort (Lev 26,6). Hier gilt der Segen nur noch den Tieren.
@@ -53,6 +57,7 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bi
 - *Wie kann „Herrlichkeit“ abmagern?* *Kewod* (כְּבוֹד) kommt von „schwer sein“. Das Wort kann darum das Gewicht eines Menschen meinen und auch seine Ehre.
   - „Gewicht“: So Blenkinsopp, und Daʿat Mikra hört es mit.
   - „Herrlichkeit“: So Alter. Man soll das Bild nicht glattbügeln. Dichtung darf eine Herrlichkeit dünn werden lassen.
+  - Glanz ohne Gewicht: So Oswalt. *Kawod* meint etwas, das Bestand und Gehalt hat, und solche Herrlichkeit erfüllt in 6,3 die Erde, weil sie von Gott kommt. Was Israel sich selbst geschaffen hat, sieht nur so aus. Jetzt wird sichtbar, wie hohl es ist.
 - *Was schwindet?* Menschen, Wohlstand und Ansehen (Daʿat Mikra).
 
 **5–6 Es wird sein, wie wenn der Schnitter das stehende Korn packt und sein Arm die Ähren mäht, wie wenn jemand Ähren aufliest im Tal Refaim. Nur eine Nachlese bleibt, wie beim Abschlagen der Oliven: zwei, drei Beeren hoch oben im Wipfel, vier, fünf in den Zweigen des fruchtbaren Baumes – so spricht der Ewige, der Gott Israels.**
@@ -73,6 +78,10 @@ Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bi
 
 **7–8 An jenem Tag schaut der Mensch auf zu dem, der ihn gemacht hat, und seine Augen sehen auf den Heiligen Israels. Er schaut nicht mehr auf die Altäre, das Werk seiner Hände. Was seine Finger machten, sieht er nicht an, nicht die heiligen Bäume und nicht die Räucheraltäre.**
 Mitten in der Gerichtsrede geht der Blick nach oben.
+- *Gehören die beiden Verse überhaupt hierher?* Viele Forscher meinen, sie störten den Zusammenhang und seien viel später entstanden. Oswalt verteidigt ihren Platz.
+  - Sie bilden die Mitte: Erst kommt das Gericht (V. 1–6), dann die Umkehr (V. 7–8), dann wieder das Gericht (V. 9–11). Dass jemand zu Gott aufschaut, wenn alles andere wegbricht, liegt an dieser Stelle nahe.
+  - „Der ihn gemacht hat“ ist kein spätes Wort: Schon Hoschea, der etwa zur selben Zeit lebte, sagt es: „Israel vergaß den, der es gemacht hat“, *osehu* (עֹשֵׂהוּ, Hos 8,14). Derselbe Vers spricht auch von festen Städten in Jehuda, die Gott niederbrennt. Um starke Städte und um das Vergessen geht es hier in V. 9–10.
+  - Wer behauptet, jemand habe die Verse eingeschoben, müsste sagen, warum gerade hier. Gibt es dafür einen guten Grund, dann kann ihn ebenso gut der Prophet selbst gehabt haben.
 - *Wer hat wen gemacht?* Darauf beruhen beide Verse. Der Mensch soll zu *osehu* (עֹשֵׂהוּ) schauen, „dem, der ihn gemacht hat“. Bisher schaute er auf *maase jadaw* (מַעֲשֵׂה יָדָיו), „das Werk seiner Hände“. Beide Wörter kommen vom selben Verb, *asa* (עָשָׂה), „machen“. Götzendienst heißt: Der Mensch kniet vor etwas, das kleiner ist als er selbst (nach Daʿat Mikra).
 - *Zweimal ja, zweimal nein:* Im ersten Vers „er schaut auf“, *jische* (יִשְׁעֶה), und „sie sehen“, *tirena* (תִּרְאֶינָה). Im zweiten dieselben Verben mit „nicht“: *lo jische* (לֹא יִשְׁעֶה), *lo jire* (לֹא יִרְאֶה). Man kann nicht in zwei Richtungen zugleich schauen. Olam ha-Tanach hört auch den Klang: *jische – osehu* (יִשְׁעֶה – עֹשֵׂהוּ).
 - *„Der Heilige Israels“:* *Kedosch Jisrael* (קְדוֹשׁ יִשְׂרָאֵל) ist der Gottesname, den dieses Buch besonders liebt. Was er bedeutet, steht zu 1,4.
@@ -92,19 +101,24 @@ Mitten in der Gerichtsrede geht der Blick nach oben.
 
 **9 An jenem Tag gleichen seine starken Städte den verlassenen Orten in Wald und Wipfel, die man einst vor den Kindern Israel verließ. Alles wird Ödnis.**
 - *Eine bittere Wiederholung:* Als Israel unter Jehoschua ins Land kam, flohen Bewohner aus ihren Städten, und wo sie gewohnt hatten, wuchs Wald. Jetzt sind es Israels eigene Festungen, in denen der Wald wächst (Luzzatto, Daʿat Mikra). Das Land hat schon einmal ein Volk verloren. Die Tora warnte davor: Es könnte euch „ausspeien“ wie die Völker vor euch (Lev 18,28; Daʿat Mikra hält eine Anspielung für möglich).
+- *Hilft die Umkehr aus V. 7 nicht mehr?* Die Städte fallen trotzdem. Oswalt achtet darauf, dass beide Verse mit „an jenem Tag“ beginnen, *ba-jom ha-hu* (בַּיּוֹם הַהוּא). Die Einsicht kommt erst mit der Zerstörung und kann sie darum nicht mehr aufhalten. Gott hatte vorher oft genug gerufen (Hos 11,1–2). Aber sie zeigt, dass der alte Weg falsch war.
 - *Wald und Wipfel?* *Ha-choresch we-ha-amir* (הַחֹרֶשׁ וְהָאָמִיר).
   - Verwilderte Städte: So Daʿat Mikra und Olam ha-Tanach. Wo keiner mehr pflügt, kommen erst Unkraut, dann Büsche und zuletzt Bäume. Olam ha-Tanach erklärt daraus auch, warum es bei den Propheten kein gutes Zeichen ist, wenn der Wald wächst. Er nimmt sich zurück, was die Bauern gerodet haben.
   - Namen von Völkern: Die Septuaginta übersetzt „die Amoriter und die Hiwiter“ (οἱ αμορραῖοι καὶ οἱ ευαῖοι), und ihr folgt Blenkinsopp.
   - Ortsnamen: So Alter.
+  - Verlassene Opferstätten: So Oswalt als Möglichkeit. Auf Höhen und unter Bäumen verehrten die Kanaaniter ihre Götter. Israel war einst stärker als sie, solange es seinem Gott folgte. Dann übernahm es ihren Kult, und nun teilt es ihr Los.
 - *Was wurde aus den Geflohenen?* Ein Midrasch erzählt, ein Volk Kanaans habe sein Land freiwillig verlassen und sei nach Afrika gezogen (Daʿat Mikra).
 - *Warum „starke“ Städte?* *Are mauso* (עָרֵי מָעֻזּוֹ), „die Städte seiner Zuflucht“. Im nächsten Vers steht dasselbe Wort noch einmal, und dort meint es Gott. Der Mensch hat sich an die falsche Festung gehalten. Vielleicht standen in den Festungen auch Götterbilder, die sie schützen sollten (Daʿat Mikra). Dann schließt der Vers eng an V. 8 an, wo es um solche Götzen geht.
 
 **10 Denn du hast den Gott deiner Rettung vergessen und nicht an den Fels deiner Zuflucht gedacht. Darum pflanzt du liebliche Gärten und steckst fremde Ranken.**
 - *Wer ist „du“?* Im Hebräischen eine Frau: das Volk Israel als Person (Daʿat Mikra).
+- *Wie kann man Gott „vergessen“?* Oswalt erinnert an das Buch Dewarim, wo Mosche immer wieder davor warnt (Dtn 8,11–20). Dort ist Erinnern mehr als ein Gedanke im Kopf. Wer sich erinnert, handelt danach, und wer nicht danach handelt, hat vergessen, ganz gleich, was er sagt. Wahrscheinlich hielten sich diese Leute weiter für fromm. Aber was Gott für sie getan hatte, änderte nichts mehr an ihrem Leben.
 - *Fels gegen Setzling:* Gott heißt hier *zur mausech* (צוּר מָעֻזֵּךְ), „Fels deiner Zuflucht“. Der Fels steht fest und war immer da. Dagegen setzt der Vers ein paar zarte Pflänzchen (Alter).
 - *Was wird da gepflanzt?* *Nite naamanim* (נִטְעֵי נַעֲמָנִים), „liebliche Pflanzen“.
   - Luxus: So Daʿat Mikra an erster Stelle und Luzzatto. Reiche Leute legen sich Ziergärten mit Bäumen aus fernen Ländern an und vergessen darüber, von wem sie alles haben. Luzzatto sagt: Sie tauschten das Gute gegen das Angenehme.
   - Götterkult: *Naaman* (נַעֲמָן), „der Liebliche“, war wohl ein Name des Gottes Tammus, der jedes Jahr mit den Pflanzen stirbt und wieder auflebt. Die Griechen nannten ihn Adonis. Für ihn zog man schnell wachsende Pflanzen in Töpfen, die ebenso schnell verwelkten (Blenkinsopp, ähnlich Alter und Olam ha-Tanach; auch Daʿat Mikra führt es an). In Jerusalem weinten Frauen um diesen Tammus (Ez 8,14). Alter findet den Namen „Adonis“ hier aber zu griechisch.
+  - Ist der Brauch mit den Töpfen alt genug? Von ihm erzählen zwar vor allem griechische und römische Schriftsteller, etwa Platon. Blenkinsopp hält ihn aber für viel älter und verweist auf Namen in der Bibel wie Naaman, Awinoam und Achinoam.
+  - Zweifel am Götterkult: Manche warnen, die Ähnlichkeit sei nur allgemein (bei Oswalt). Und *sar* (זָר) heißt für Oswalt hier eher einfach „fremd“ als „eines fremden Gottes“. An der Aussage ändert der Streit für ihn nichts: Die Menschen wollen sich selbst verschaffen, was Gott ihnen geben wollte.
   - Ein Kraut, das schnell aufschießt: So Ibn Esra nach dem Arabischen. Das passt zu V. 11, wo alles über Nacht blüht.
   - Ein Gleichnis: So Raschi. Gott selbst hatte liebliche Setzlinge gepflanzt, die zwölf Söhne Jaakows, und daraus wurde ein wilder Wuchs.
 - *Und die „fremde Ranke“?* *U-semorat sar* (וּזְמֹרַת זָר): die Sitten und Götter anderer Völker oder das Bündnis mit Aram (Luzzatto). Es klingt mit *tisraennu* (תִּזְרָעֶנּוּ), „du säst sie“, zusammen: *sar* (זָר) steckt fast darin.
@@ -126,10 +140,11 @@ Ein neues Bild beginnt, eingeleitet mit *hoj* (הוֹי), „weh!“.
   - Spott: So Daʿat Mikra. Lasst sie nur brausen, so viel sie wollen!
   - Kraftlos: So Alter. Für ihn sind Bilder und Wiederholung abgenutzt, und er bezweifelt darum, dass Jeschajahu selbst hier spricht.
   - Die Peschitta lässt die Wiederholung weg. In den Rollen aus Qumran steht sie.
+- *Kann ein Prophet der Königszeit so über alle Völker reden?* Der Ausleger Otto Kaiser meint, so weite Bilder gebe es erst nach dem Exil. Oswalt widerspricht: Damit setzt man schon voraus, was man beweisen will. Die meisten Ausleger, sagt er, trauen Jeschajahu diese Verse zu.
 - *Ein einziges Wort genügt:* Auf so viel Lärm folgt nur *we-gaar bo* (וְגָעַר בּוֹ), „er fährt ihn an“. Und sofort ist Stille. So scheucht man ein Tier weg. Dasselbe Wort steht dort, wo Gott das Schilfmeer zurechtweist und es trocken wird (Ps 106,9; Daʿat Mikra, Olam ha-Tanach). Wer es ist, sagt der Vers gar nicht. Jeder weiß es.
 - *Wie weit fliehen sie?* Wörtlich steht da „aus der Ferne“, *mi-merchak* (מִמֶּרְחָק), nicht „in die Ferne“. Daʿat Mikra malt es aus: Fragt man den Flüchtling in seinem Versteck, woher er kommt, sagt er: „Von weit her.“ Für Radak rennen sie noch, als sie schon weit weg sind, so tief sitzt die Angst.
 - *Eine alte Geschichte klingt mit:* Bei Israels Nachbarn erzählte man, wie ein Gott das wilde Meer besiegte. Der Prophet kennt das Bild und macht es kleiner. Es gibt hier keinen Kampf, nur einen Ruf (vgl. Blenkinsopp und Olam ha-Tanach). Mehr dazu zu 27,1.
-- *Vom Meer zum Staub:* Eben noch waren sie das Schwerste, das man sich denken kann, gewaltige Wassermassen. Jetzt sind sie das Leichteste.
+- *Vom Meer zum Staub:* Eben noch waren sie das Schwerste, das man sich denken kann, gewaltige Wassermassen. Jetzt sind sie das Leichteste. Oswalt zieht daraus: Ihre Übermacht war nur Schein. Spreu und Distel haben kein eigenes Leben. Eine fremde Kraft treibt sie, und wohin, das bestimmen sie nicht.
   - „Wie Spreu“, *ke-moz* (כְּמֹץ): die leeren Hülsen beim Dreschen. Auf den Bergen weht der Wind am stärksten (Daʿat Mikra). Mit demselben Bild vergehen in 29,5 die Feinde vor Jerusalem.
   - „Wie Distelballen“, *u-che-galgal* (וּכְגַלְגַּל): eine Distel, die im Sommer vertrocknet, abbricht und als Ball über das Land rollt (Daʿat Mikra, Olam ha-Tanach). Alter übersetzt „Steppenläufer“. Beide Bilder stehen auch in Ps 1,4 und 83,14.
 - *Wer sind die Völker?*

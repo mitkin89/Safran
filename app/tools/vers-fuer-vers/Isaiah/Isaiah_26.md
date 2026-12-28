@@ -1,11 +1,12 @@
 # Jeschajahu 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten um Einlass (V. 1–7). Sie erzählen von ihrer Sehnsucht nach Gott und davon, dass die Frevler nichts begreifen (V. 8–12). Dann wird aus dem Dank eine Klage. Fremde haben über uns geherrscht, wir lagen in Wehen und brachten nur Wind zur Welt (V. 13–18). Die Antwort darauf ist einer der kühnsten Sätze der Bibel: „Deine Toten werden leben!“ (V. 19) Bis es so weit ist, soll das Volk noch einen Augenblick in seinen Kammern warten (V. 20–21).
 
 - *Ein Lied mit verteilten Rollen:* Daʿat Mikra liest V. 1–19 als ein einziges Lied und stellt sich vor, wer singt. Pilger kommen auf die Stadt zu und sehen die Mauern (V. 1). Vor dem Tor rufen sie: „Öffnet!“ (V. 2) Die Torwächter öffnen und wünschen ihnen Frieden (V. 3). Die Pilger antworten (V. 4), und dann singen alle zusammen (V. 5–7). Auf dem Weg zum Tempel sprechen sie von ihrer Sehnsucht (V. 8–12), und dort angekommen, schütten sie ihr Herz aus (V. 13–19).
 - *Ist es wirklich ein einziges Lied?* Daran zweifeln viele. Die Stimmung schlägt um, und die Themen springen. Olam ha-Tanach findet Danklied, Klage und Lebensweisheit nebeneinander und teilt nach V. 6. Daʿat Mikra hält dagegen: Auch Psalmen danken oft zuerst für die alte Rettung und bitten dann um eine neue. So ist es auch im letzten Psalm des Hallel, der diesem Lied in vielem gleicht (Ps 118).
+- *Warum springt die Zeit hin und her?* Der christliche Ausleger John N. Oswalt sieht darin einen Plan. Das Kapitel beginnt in der erhofften Zukunft (V. 1–6). Dann blickt es nüchtern auf die Gegenwart, in der noch niemand gerettet ist (V. 7–19). Am Ende kehrt es zur Zukunft zurück (26,20–27,1). So merkt man: Die Verheißung ist kein schöner Traum. Der Prophet kennt das Elend genau und hofft trotzdem.
 - *Ein Lied gegen ein versäumtes Lied:* Lau und Bin-Nun setzen es in die Zeit nach Sanheribs Abzug im Jahr 701 v. Der Prophet hatte Danklieder. Aber die Freude über Jerusalem mischte sich mit der Trauer um die zerstörten Städte Jehudas. Chiskijahu brachte kein Lied zustande (siehe zu 24,16). Dieses Hin und Her zwischen Jubel und Schmerz spürt man in den Kapiteln 24–27.
 - *Wie ist das Lied gewebt?* Aus Wiederholungen. Immer wieder kehrt ein Wort nach ein, zwei Versen zurück: Vertrauen (V. 3–4), Weg (V. 7–8), Gerechtigkeit (V. 9–10), „leben“ und „aufstehen“ (V. 14 und 19). Daʿat Mikra hat eine lange Liste davon gesammelt. Drei Verse hintereinander beginnen mit dem Ruf „Ewiger!“ (V. 11, 12, 13).
 
@@ -26,13 +27,14 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Amen:* Ab wann hat ein Kind Anteil an der kommenden Welt? Sobald es „Amen“ sagen kann, lehrte Rabbi Meir. Er las statt *schomer emunim* mit einem kleinen Wortspiel *sche-omer amen*, „das Amen sagt“. Ihm öffnen sich die Tore (Sanhedrin 110b).
 
 **3 „Wessen Sinn fest gegründet ist, dem bewahrst du Frieden, Frieden, denn auf dich vertraut er.“**
-- *Was ist hier „der Sinn“?* *Jezer* (יֵצֶר) ist das, was sich im Herzen formt, Gedanken und Neigungen. Man kennt das Wort vom „guten“ und vom „bösen Trieb“. Hier ist er *samuch* (סָמוּךְ), „gestützt“. Wer sich an etwas Festem anlehnt, wankt nicht (Daʿat Mikra).
+- *Was ist hier „der Sinn“?* *Jezer* (יֵצֶר) ist das, was sich im Herzen formt, Gedanken und Neigungen. Man kennt das Wort vom „guten“ und vom „bösen Trieb“. Hier ist er *samuch* (סָמוּךְ), „gestützt“. Wer sich an etwas Festem anlehnt, wankt nicht (Daʿat Mikra). Unruhig macht nach Oswalt gerade das Halbe: ein wenig auf Gott bauen und ein wenig auf sich selbst. *Schalom* (שָׁלוֹם) heißt eigentlich „ganz sein“, und ganz ist nur ein ungeteiltes Herz.
 - *Warum zweimal Schalom?* Die Verdopplung heißt: vollkommener Friede. Und sie ist auch der Gruß der Torwächter an die Pilger (beides Daʿat Mikra).
 - *Wie eine Kette:* Das letzte Wort *batuach* (בָּטוּחַ), „vertrauend“, gibt das erste Wort des nächsten Verses: *bitchu* (בִּטְחוּ), „vertraut!“
 
 **4 „Vertraut auf den Ewigen für alle Zeit, denn in Jah, dem Ewigen, ist ein Fels für alle Zeiten.“**
 - *Warum zwei Gottesnamen?* Der kurze Name *Jah* (יָהּ) steht neben dem langen. Das macht den Satz feierlich und schwer, passend zu einem Vertrauen, das bis auf den Grund geht (Daʿat Mikra).
 - *Warum ein Fels?* *Zur* (צוּר) ist ein Felsen, auf den man flieht. Eben ging es um Mauern, die Menschen bauen. Dieser Halt ist nicht gebaut und zerfällt nicht (vgl. Alter). *Olamim* (עוֹלָמִים) sind alle Zeiten. Menschen sind heute da und morgen im Grab. Wer etwas Bleibendes sucht, braucht einen, der bleibt (Daʿat Mikra).
+- *Die Frage hinter dem halben Buch:* Auf wen verlässt sich Jehuda, auf die Weltmächte oder auf Gott? Um diese Frage geht es für Oswalt in allen Kapiteln von 7 bis 39 (siehe die Einleitung zu Kapitel 13). „In Stille und Vertrauen liegt eure Kraft“, sagt der Prophet, als man in Ägypten Hilfe sucht (30,15). „Was ist das für eine Zuversicht?“, höhnt der Assyrer vor der Mauer (36,4). Hier singt ein ganzes Volk die Antwort.
 - *Im Gebet:* Nach aschkenasischem Brauch, auch dem der Chassidim, gehört der Vers zu den Sätzen des Vertrauens am Schluss von „U-wa le-Zion“. In anderen Fassungen fehlt er (Daʿat Mikra).
 
 **5–6 „Denn er beugt, die in der Höhe wohnen, die ragende Stadt. Er drückt sie nieder, drückt sie nieder bis zur Erde, stößt sie bis in den Staub. Füße treten auf sie, die Füße des Armen, die Schritte der Geringen.“**
@@ -43,6 +45,8 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 **7 Der Weg des Gerechten ist gerade, du ebnest die Bahn des Gerechten.**
 - *Weg oder Lebensweg?* Beides. Zuerst sieht man Pilger auf einer glatten Straße, auf der keine Festung mehr den Weg versperrt. Dann wird der Weg zum Bild für ein Leben (Daʿat Mikra). Olam ha-Tanach findet hier die Sprache der Weisheitsbücher wie in Psalm 1.
 - *Hat es der Gerechte also leicht?* Der Vers sagt etwas anderes: Er geht aufrecht, und Gott räumt vor ihm auf. Radak verweist auf einen Satz der Weisen: Wer sich reinigen will, dem hilft man dabei.
+- *Ein Weg ohne Fallen:* Eben ist, was nicht krumm und nicht hinterhältig ist. Der Weg kann schwer sein, aber er täuscht nicht. Man weiß vorher, was verlangt wird und wohin er führt (Oswalt). In 24,17–18 war es umgekehrt: Dort lagen auf jedem Fluchtweg Grube und Netz.
+- *Ein Lieblingswort des Buches:* *Orach* (אֹרַח), „Weg, Pfad“, gehört sonst zu den Psalmen und den Sprüchen. Jeschajahu verwendet es in beiden Hälften des Buches (2,3; 3,12; 26,7–8; 30,11; 33,8; 40,14; 41,3). Bei den anderen Propheten steht es fast nie, nur bei Joel (Joel 2,7) und in dem Spruch vom Berg Zion, den auch Micha hat (Mi 4,2). Für Oswalt, der hier J. Jensen folgt, spricht das stark dafür, dass das Buch zusammengehört.
 - *Zwei Lesarten von „gerade“:* *Jaschar* (יָשָׁר) kann die Bahn beschreiben oder Gott anreden: „Du Gerader!“ (Raschi, Radak).
 - *Gerade und krumm:* In V. 10 geschieht das Gegenteil. Der Frevler verdreht selbst dort das Recht, wo alles gerade ist.
 
@@ -50,6 +54,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Wer sehnt sich nach einem Urteil?* Wer unterdrückt wird. *Mischpatecha* (מִשְׁפָּטֶיךָ), „deine Urteile“, sind Gottes Eingreifen gegen Unrecht. Die Beter wollen sehen, dass es Gerechtigkeit gibt (Daʿat Mikra).
   - Oder sie sprechen vom eigenen Leid: So Radak. Selbst als deine Urteile *uns* trafen, haben wir die Hoffnung nicht aufgegeben.
   - Oder es sind Gottes Gebote: So eine weitere Deutung bei Daʿat Mikra. Die Pilger wollen im Tempel lernen. Dazu passt die große Jesajarolle. Sie schreibt statt „Gedenken an dich“ *toratecha* (תורתך), „deine Tora“.
+- *Worauf hoffen sie eigentlich?* Auf Gott selbst und nicht nur auf seine Hilfe, sagt Oswalt. Deshalb stehen hier „dein Name“ und „dein Gedenken“. Auch der gute Weg ist kein Mittel, mit dem man Gott herbeiholt. Man geht ihn und wartet darauf, dass Gott einem dort entgegenkommt.
 - *Was ist ein „Gedenken“?* *Secher* (זֵכֶר) ist der Name, sofern man ihn ausspricht. Beim Dornbusch sagte Gott: „Das ist mein Name für immer und mein Gedenken von Geschlecht zu Geschlecht“ (Ex 3,15). Für viele im alten Israel, vermutet Blenkinsopp, war es der Höhepunkt des Gottesdienstes, wenn dieser Name erklang.
 
 **9 Meine Seele verlangt nach dir in der Nacht, auch mit dem Geist in mir suche ich dich. Denn wenn deine Urteile die Erde treffen, lernen die Bewohner der Welt Gerechtigkeit.**
@@ -57,12 +62,13 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
 - *Ein verstecktes Wort:* „Ich suche dich“, *aschacharecka* (אֲשַׁחֲרֶךָּ), klingt nach *schachar*, „Morgendämmerung“. Zusammen mit *ba-laila* (בַּלַּיְלָה), „in der Nacht“, ergibt sich: vom Abend bis zum Morgen (Daʿat Mikra).
 - *Wofür steht die Nacht?* Für die Verbannung, sagt Raschi. Wer im Dunkeln ist, denkt anders an Gott als einer, der alles hat.
 - *Warum lernt die Welt nur durch Strafe?* Der Vers behauptet es nicht als Wunsch, sondern als Erfahrung. Solange Unrecht sich lohnt, hält man es für klug. Erst wenn der Gewalttäter fällt, begreifen die anderen, dass es ein Recht gibt (nach Daʿat Mikra). Der nächste Vers schränkt das gleich ein: Einer lernt es nie.
+- *Ist „Urteil“ immer Strafe?* Nein. *Mischpat* (מִשְׁפָּט) meint auch, dass jemand gut regiert und Ordnung schafft. Die „Richter“ im Buch Schoftim sitzen ja meist nicht zu Gericht, sie bringen das Land in Ordnung. Wo man sieht, dass Recht wirklich gilt, da lernt man es auch (Oswalt).
 
 **10 Verschont man den Frevler, so lernt er nicht, was gerecht ist. Im Land des geraden Rechts tut er krummes Unrecht und sieht die Hoheit des Ewigen nicht.**
 - *Darf man einem Frevler gnädig sein?* *Juchan rascha* (יֻחַן רָשָׁע), „er wird verschont, der Frevler“.
   - Es hilft ihm nicht: So Daʿat Mikra. Gott hat Geduld, damit er umkehrt. Er aber fragt sich gar nicht, warum es ihm noch gut geht.
   - Eine empörte Frage: So Radak: Soll man ihn etwa verschonen, da er doch nichts gelernt hat? Er sagt, alles sei Zufall, es gebe kein Gericht und keinen Richter.
-- *Was sieht er nicht?* *Geut* (גֵּאוּת), Gottes „Hoheit“. Daʿat Mikra hat dafür eine schöne Erklärung: Gottes Größe zeigt sich gerade darin, dass er seinen Zorn beherrscht. Der Frevler hält das für Schwäche.
+- *Was sieht er nicht?* *Geut* (גֵּאוּת), Gottes „Hoheit“. Daʿat Mikra hat dafür eine schöne Erklärung: Gottes Größe zeigt sich gerade darin, dass er seinen Zorn beherrscht. Der Frevler hält das für Schwäche. Auch Oswalt beobachtet, dass Menschen Güte gern als Schwäche deuten und ausnutzen. Und er achtet auf das Wort: *Geut* hat dieselbe Wurzel wie *gaawa* (גַּאֲוָה), „Hochmut“. Der eigene Hochmut verstellt dem Frevler den Blick auf Gottes Hoheit.
 - *Ein schlechter Mensch in guter Umgebung:* *Be-erez nechochot* (בְּאֶרֶץ נְכֹחוֹת), „im Land des Geraden“. Auch unter lauter ehrlichen Leuten bleibt er, wie er ist (Ibn Esra).
 - *Ein Vater bittet für seinen Sohn:* Im Talmud macht Rabbi Jizchak aus dem Vers ein Gespräch. Jizchak bittet: „Esaw möge verschont werden!“ Gott antwortet: „Er ist ein Frevler.“ Jizchak: „Kann denn niemand etwas zu seinen Gunsten sagen?“ Gott: „Er wird das Land des geraden Rechts zerstören.“ Da gibt der Vater nach: „Dann soll er die Hoheit des Ewigen nicht sehen“ (Megilla 6a).
 
@@ -97,6 +103,7 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
   - Tora, Größe und Ehre: So Raschi. Je mehr das Volk bekam, desto mehr dankte es.
   - Strafen: So Ibn Esra. Selbst in der Verbannung hat das Volk Gott geehrt.
   - Menschen und Land: So Alter und Blenkinsopp. Das Volk wuchs, und seine Grenzen wurden weiter. Blenkinsopp hört darin die Verheißung an Awraham (Gen 12,2).
+  - Eine Zukunft, die schon feststeht: So Oswalt. Propheten reden vom Kommenden manchmal so, als wäre es schon geschehen. In V. 12 steht das Verb noch in der Form für das, was erst kommt. Hier sieht der Beter das Land bereits voll und weit.
 
 **16 Ewiger, in der Not suchten sie dich, ein Flüstern ergoss sich, als deine Zucht sie traf.**
 - *Ein Vers wie ein Flüstern:* *Zakun lachasch* (צָקוּן לַחַשׁ) ist so knapp, dass Alter seine eigene Übersetzung ein Raten nennt. Die klassischen Ausleger leiten das Verb von „gießen“ ab: Sie schütteten ein leises Gebet aus (Ibn Esra, Daʿat Mikra). *Lachasch* ist das Flüstern. So betete auch Channa (1 Sam 1,13).
@@ -109,8 +116,9 @@ Ein Lied für die Zukunft: Menschen stehen vor den Toren Jerusalems und bitten u
   - Wie eine falsche Hoffnung: So Josef Kimchi, Radaks Vater. Die Schmerzen hören auf, aber die Frau freut sich nicht. Sie weiß, dass sie das alles noch einmal vor sich hat. So ging es Israel nach jeder Gefahr, der es entkam.
   - Wie eine Scheinschwangerschaft: So Ausleger bei Daʿat Mikra. Die Frau spürt Schmerzen, als wäre ein Kind da, und es ist nur Luft.
   - Eine kleine Erzählung in drei Zeilen: So Alter. Erst ist die Frau hochschwanger, dann liegt sie in Wehen, und die dritte Zeile deutet: So waren *wir*.
+- *Was hätte geboren werden sollen?* Rettung, *jeschuot* (יְשׁוּעֹת), und zwar für die ganze Erde (V. 18). Nach Oswalt schmerzt die Beter nicht nur das eigene Leid. Sie wollten der Welt zeigen, was Gott kann, und haben es nicht geschafft. Dahinter steht noch eine Frage: Was ist mit all den Treuen, die gestorben sind und nichts davon sahen? Darauf antwortet V. 19.
 - *Schmerz und Liebe:* Josef Kimchi verbindet das Bild mit dem Gebet in V. 16. Eine Gebärende weiß, dass sie durch ihren Mann in diese Schmerzen kam, und hasst ihn doch nicht, sie liebt ihn. So wendet sich Israel gerade in der Not Gott zu (bei Radak).
-- *Warum hilft das Volk sich nicht selbst?* Auch Chiskijahu sagt in der Stunde der Gefahr: „Die Kinder sind bis zum Muttermund gekommen, aber zum Gebären fehlt die Kraft“ (37,3). Lau und Bin-Nun sehen hier Jeschajahus Haltung: Rettung kommt von Gott, und der Mensch wartet. Micha, sein Zeitgenosse, nimmt dasselbe Bild und zieht den entgegengesetzten Schluss: „Winde dich, Tochter Zion“, und bald darauf: „Steh auf und drisch!“ (Mi 4,10.13)
+- *Warum hilft das Volk sich nicht selbst?* Auch Chiskijahu sagt in der Stunde der Gefahr: „Die Kinder sind bis zum Muttermund gekommen, aber zum Gebären fehlt die Kraft“ (37,3). Lau und Bin-Nun sehen hier Jeschajahus Haltung: Rettung kommt von Gott, und der Mensch wartet. Oswalt schließt aus dieser Parallele, dass die Jahre um Sanheribs Feldzug auch hinter unserem Kapitel stehen könnten. Das Gefühl, vergeblich gelitten zu haben, gab es nicht erst nach der Verbannung. Micha, Jeschajahus Zeitgenosse, nimmt dasselbe Bild und zieht den entgegengesetzten Schluss: „Winde dich, Tochter Zion“, und bald darauf: „Steh auf und drisch!“ (Mi 4,10.13)
 - *Das Gegenbild am Ende des Buches:* Dort gelingt die Geburt. Zion bringt ihr Kind zur Welt, noch ehe die Wehen kommen (66,7–9).
 - *Was heißt „sie fallen nicht“?* *U-wal jippelu* (וּבַל־יִפְּלוּ).
   - Die Mächtigen bleiben an der Macht: So Daʿat Mikra und Alter.
@@ -130,7 +138,10 @@ Kaum ein Vers der Bibel sagt so unmittelbar, dass Tote aufstehen.
   - Unentschieden: So Maimonides. In seinem Brief über die Auferstehung schreibt er, die Verse der Bibel klängen im Ganzen nicht nach einer Auferstehung. Nur Jeschajahus Worte nimmt er davon aus. Doch auch bei ihnen bleibe bei genauem Hinsehen offen, ob sie ein Bild sind oder wörtlich gelten (bei Daʿat Mikra). Am Glauben selbst rüttelt das für ihn nicht.
   - Daʿat Mikra hört zuerst eine Bitte: „*Mögen* deine Toten leben!“ Verzweifelte Menschen stehen im Tempel, fühlen sich wie tot und spüren auf einmal wieder Leben. So sprechen auch Psalmen (Ps 30,4).
 - *Heraus aus dem Totenreich:* In 14,9 sind dieselben „Schatten“, *refaim* (רְפָאִים), unten in der Scheol. Sie reden dort und spotten, aber keiner kommt herauf. Auch Ijob sagt, dass niemand von dort zurückkehrt (Ijob 7,9). Hier muss die Erde sie hergeben. Was die Bibel sonst über die Scheol sagt, steht zu 14,9.
+- *Staub oder Tau?* In einem babylonischen Gedicht steigt die Göttin Ischtar in die Unterwelt hinab. Von dort kommt keiner zurück. Es ist dunkel, die Toten essen Staub, und Staub liegt auf Tür und Riegel. Vor diesem Hintergrund klingt der Vers noch kühner: Statt Stille hört man Jubel, und auf den trockenen Staub fällt frischer Tau (Oswalt).
 - *Wie alt ist diese Hoffnung?* Meist heißt es, man habe in Israel erst spät daran geglaubt, denn deutlich steht es bei Daniel: „Viele von denen, die im Staub schlafen, werden erwachen“ (Dan 12,2). Daniel nimmt aber gerade unseren Vers auf, mit denselben Wörtern „Staub“, *afar* (עָפָר), und „erwachen“ (Daʿat Mikra). Auch Blenkinsopp warnt vor schnellen Schlüssen. Dass etwas selten gesagt wird, heiße nicht, dass niemand es dachte. Schon Channa singt, dass Gott in die Unterwelt hinabführt und wieder herauf (siehe zu 1 Sam 2,6).
+  - Muss ein großer Gedanke jung sein? Oswalt sagt Nein. Auch Psalmen mit hohen Gedanken hielt man lange für spät. Dann fand man in Ugarit Dichtung aus dem 14. Jh. v., die ihnen in Stil und Sprache deutlich ähnelt. Das Alter eines Glaubens könne man nicht nach einem fertigen Schema berechnen.
+  - Woraus wächst der Glaube? Oswalt denkt ihn so: Gott ist das Leben, er ist treu, und sein Weg bringt Segen. Nun sterben Menschen, die ihm treu waren, und haben von diesem Segen nichts gesehen. Dann war entweder das Vertrauen falsch, oder Gottes Treue ist mit dem Tod noch nicht zu Ende. Israel hatte seine Treue oft genug erlebt, um das Zweite zu glauben.
 - *„Deine Toten“, „meine Leichen“:* Wer spricht? Das Wort *newelati* (נְבֵלָתִי) heißt wörtlich „meine Leiche“ in der Einzahl, das Verb dahinter steht in der Mehrzahl.
   - Der Prophet meint auch sich selbst: So Radak. „Wenn ich aufstehe, stehen die anderen Gerechten mit auf.“
   - Das Volk spricht von seinen Toten: So Daʿat Mikra.
@@ -146,7 +157,7 @@ Kaum ein Vers der Bibel sagt so unmittelbar, dass Tote aufstehen.
 - *Im täglichen Gebet:* Der zweite Segen des Achtzehngebets nennt Gott den, „der den im Staub Schlafenden die Treue hält“. Darin sind Jeschajahu und Daniel verbunden. Auch dass man in diesem Segen den Tau erwähnt, bringt Daʿat Mikra mit unserem Vers zusammen.
 
 **20 „Geh, mein Volk, geh in deine Kammern und schließ deine Tür hinter dir zu. Versteck dich einen kleinen Augenblick, bis der Zorn vorüber ist.“**
-- *Kein Vorwurf, sondern Fürsorge:* *Ammi* (עַמִּי), „mein Volk“, ist hier zärtlich gesagt (Daʿat Mikra). Nach der ganzen Klage kommt endlich eine Antwort.
+- *Kein Vorwurf, sondern Fürsorge:* *Ammi* (עַמִּי), „mein Volk“, ist hier zärtlich gesagt (Daʿat Mikra). Nach der ganzen Klage kommt endlich eine Antwort. In V. 13 sagten sie „unser Gott“, nun sagt er „mein Volk“ (vgl. Oswalt).
 - *Die Nacht in Ägypten:* Dort durfte niemand vor die Tür gehen bis zum Morgen, denn draußen ging der Verderber um (Ex 12,22–23). So wird es wieder sein (Daʿat Mikra, Olam ha-Tanach). Das Verb *jaawor* (יַעֲבָר), „er geht vorüber“, stand schon damals da: *we-awar* (וְעָבַר, Ex 12,23).
 - *Wie lange?* *Kimat rega* (כִמְעַט־רֶגַע), „fast nur einen Augenblick“. Wer mitten darin steckt, dem kommt es länger vor.
 - *Was sind die Kammern?*

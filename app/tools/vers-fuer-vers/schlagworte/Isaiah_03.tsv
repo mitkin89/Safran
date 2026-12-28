@@ -1,8 +1,10 @@
 c30f7d53d9	
+0659cdbce2	aufbau,ethik
 5fc9baa731	aufbau
 995308ad93	aufbau
 e013ee9fa8	aufbau
 d24fea99cb	aufbau
+0b553f0978	
 16f3816521	aufbau
 4aadac51d5	aufbau
 26bf15455f	aufbau
@@ -18,13 +20,14 @@ c9c652b269
 b154576fa0	
 ab144d587d	
 7b43e2263b	
+9847ef32dc	
 78e5245872	ethik
 592fede148	aufbau
 2f6f7d2dc1	
 bf7dddb6d4	krieg,sprache
 ab9c048720	sprache
 e69982e42f	sprache
-6d4e128857	sprache
+a218c039d7	sprache
 0f67c9a439	wunder
 8c62217d1b	wunder
 a6cbacb145	wunder
@@ -43,17 +46,20 @@ c47237ba94	sprache
 1429072cfd	hist
 eb603285be	ethik
 597f4d1346	ethik,sprache
+17e98f41f2	sprache
 c2aaa3bf27	sprache
 b508af8c3d	
 c297ff914b	
-39419353d1	
+6a5147f345	hist
 e403e47045	
-52d1d0dee9	sprache,aufbau
+9732c9395f	hist
+eec4089869	sprache,aufbau
 22b4b6749f	midrasch
 426aaa8d23	sprache
 4370d01042	aufbau
 6ab8600bc6	
 aec99e847b	sprache
+8ad6b87838	aufbau
 da4574b566	
 af5948b383	
 a3c2c0b722	
@@ -62,10 +68,12 @@ a3c2c0b722
 ebfef888a5	
 11f13c57c4	prophetie
 fea3c90fd3	
+a7755935b2	hist
 8d595f0008	aufbau
 1e4816d40b	sprache
 166f27e566	ethik
 81bee2f397	ethik
+2f0b086800	
 cedd36028c	text
 b0ce030a12	sprache
 e7e6469d3a	
@@ -76,9 +84,12 @@ a3d8fcb264	midrasch
 8256e62db9	ethik
 3c15f537f2	ethik
 5e81e6f726	
+d7eb3b2dae	aufbau
 56965d6d35	ethik
 910b99d2c4	sprache
 b9492a02dd	ethik,frage
+748d206fff	aufbau
+6c5879cc7f	ethik
 54c5ebabfd	midrasch,ethik
 7a52690fff	text
 1b71c645e7	text
@@ -89,15 +100,18 @@ bde1f6198e	ethik
 080fa369a7	
 933c2a57ca	
 7e10a90cf9	text,sprache
+9326263eb4	sprache
 55207760ca	sprache
 4a63eb327e	
 12943d6a7d	prophetie
 6594326426	sprache,aufbau
 ef1a982126	aufbau,ethik
+a6113ad289	aufbau,ethik
 08ff3b0593	
 a3b9b23f35	aufbau
 61bf5a76e8	
 bc40f90085	ethik
+2dd32a13ac	
 19cdadc322	text
 34eaf1de9a	aufbau
 8dd3a6a25f	
@@ -106,12 +120,16 @@ f9eaed2892
 fe469ca298	sprache
 3c4889fa9f	
 b9bec3a8ae	ethik,sprache
+39fccfd6b0	
 0d87f66e42	ethik
+b7f83a57f4	ethik
 a7603bb53a	midrasch,ethik,frage
 04a5e36d85	text,sprache
 9a47b9f116	ethik
 19c78f3384	ethik
 3be99f61f2	ethik
+0301dd1a7b	ethik
+df44d71c9c	ethik
 ce573e5d1a	aufbau
 3cae126172	
 18f5959786	
@@ -120,6 +138,7 @@ a1ce5de23b	sprache
 b5f759d1ae	
 12c23a8d39	aufbau
 fc3902c6a9	midrasch
+58acbd5a3f	aufbau
 39d6be16ae	
 c39610f6d4	sprache
 303599fe19	sprache
@@ -158,14 +177,15 @@ b53de0f2ec
 707f802702	
 b024be4ac3	
 abfcc215f6	aufbau
+eb89720f0f	aufbau
 ce231787a2	aufbau
-fa333efccc	
+73c8b7fbb8	krieg
 75a2fb65a9	
 6d3e318eb1	
 de90770199	sprache
 1772786dbf	
 f0f56722d3	sprache
-53d1396e29	sprache,midrasch
+0bfaa787bb	sprache,midrasch
 a9951e7493	
 a094d6515c	
 f9b9a545c3	text
@@ -174,6 +194,8 @@ dd907fb790	aufbau
 0601a540f6	sprache
 0898d724f3	aufbau
 3d7fb10be9	aufbau
+7150a3138a	sprache
+87a0733298	aufbau
 958437bb4a	sprache
 2f766335d5	aufbau
 e49b24ee4d	aufbau

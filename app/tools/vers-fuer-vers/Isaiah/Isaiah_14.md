@@ -1,6 +1,6 @@
 # Jeschajahu 14 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein Lied an, eines der kunstvollsten der ganzen Bibel: eine Totenklage, die in Wahrheit ein Spottlied ist (V. 4–21). Ein König, der über die Sterne steigen wollte, liegt auf Würmern. Gott bestätigt das Urteil über Babel (V. 22–23) und schwört, auch Assyrien zu zerbrechen (V. 24–27). Den Schluss macht ein kurzes, rätselhaftes Wort an die Philister (V. 28–32).
 
@@ -10,7 +10,8 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *Welcher König ist gemeint?* Das Lied nennt keinen Namen.
   - Sargon II. von Assyrien: So Lau und Bin-Nun. Er nannte sich auch Herrscher Babels, fiel 705 v. auf einem Feldzug im Norden, und sein Leichnam war verloren. Eine Tafel seines Sohnes Sanherib fragt, warum er „nicht in seinem Haus begraben“ wurde. Das Lied sagt: Alle Könige ruhen „in ihrem Haus“, nur du nicht (V. 18–19). Blenkinsopp wendet ein: Nicht im eigenen Haus begraben heißt noch nicht unbegraben, und dass Sargon sein eigenes Volk bekriegte (V. 20), ist nicht bekannt.
   - Nebukadnezar, der Zerstörer des Tempels: So Raschi und Ibn Esra. Auf ihn passt die Weltherrschaft. Nur starb er, soviel wir wissen, friedlich. Luzzatto löst das so: Gott zeigte dem Propheten Nebukadnezars Siege und Babels Ende. Von den schwachen Königen dazwischen zeigte er ihm nichts, denn sie waren nicht der Rede wert.
-  - Kein bestimmter: So eine Ansicht bei Daʿat Mikra. Das Lied passt auf jeden Welteroberer. Auch Blenkinsopp prüft die Kandidaten der Reihe nach und findet bei jedem etwas, das nicht stimmt.
+  - Sanherib oder Nabonid? Beide prüft Blenkinsopp. Sanherib wurde von den eigenen Söhnen ermordet (37,38) und hatte Babel zerstört. Aber dass man seine Leiche geschändet hätte, ist nicht überliefert. Nabonid, der letzte König Babels, war bei seinem Volk unbeliebt. Wer an ihn denkt, muss aber annehmen, dass das Lied sein Ende voraussagte und sich darin irrte. Dabei klingt V. 7 eher so, als sei der Tyrann schon tot.
+  - Kein bestimmter: So eine Ansicht bei Daʿat Mikra. Das Lied passt auf jeden Welteroberer. Auch Blenkinsopp findet bei jedem Kandidaten etwas, das nicht stimmt. Der christliche Ausleger John N. Oswalt geht noch einen Schritt weiter: Der König ist der Stolz selbst in Menschengestalt. Darum steht in V. 5 die Mehrzahl, „der Stock der Herrscher“, *moschelim* (מֹשְׁלִים), und darum gilt das Urteil am Ende ganz Babel (V. 22–23). Als Vorbild konnten Jeschajahu die Könige Assyriens dienen, die sich auch „König von Babel“ nannten.
 - *Das Gegenstück:* In Kapitel 47 steht ein zweites Spottlied. Dort sitzt Babel selbst als gestürzte Königin im Staub.
 - *Gehört das Lied in Jeschajahus Zeit?* Darüber steht das Nötige in der Einleitung zu Kapitel 13.
 
@@ -19,6 +20,9 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *„Aufs Neue erwählt“: War Israel denn nicht mehr erwählt?* Doch. Was fehlte, waren die sichtbaren Zeichen dafür, etwa das Wohnen im eigenen Land in Gottes Nähe (Daʿat Mikra). „Aufs Neue“, *od* (עוֹד), meint: Jetzt sieht man es wieder. Raschi teilt den Satz auf zwei Zeiten auf: Das Erbarmen gilt der Rückkehr aus Babel, die neue Erwählung der künftigen, vollständigen Erlösung.
 - *Was tut der Fremde hier?* *Ha-ger* (הַגֵּר), „der Fremde“, war in der Tora meist jemand, der ohne eigenes Land in Israel lebte und den man schützen musste. Olam ha-Tanach macht auf den Unterschied aufmerksam. Hier schließen sich Menschen einem Volk ohne Land an, weit weg von Israel. Sie haben nichts davon als die Zugehörigkeit selbst. Schon beim Auszug aus Ägypten zog „viel gemischtes Volk“ mit (Ex 12,38; Daʿat Mikra).
   - Dasselbe Verb, *nilwa* (נִלְוָה), „sich anschließen“, steht später von den Fremden, die zu Gott kommen, *ha-nilwa* (הַנִּלְוָה, 56,3). Dort ist das Thema ausführlich behandelt.
+- *Kann Jeschajahu so gesprochen haben?* Die Verse klingen wie eine kurze Fassung der Kapitel 40–66: Erbarmen, Heimkehr, Völker, die sich anschließen. Deshalb hält Blenkinsopp sie für viel später. Oswalt widerspricht.
+  - Fremde, die sich anschließen, kennt schon der erste Teil des Buches (2,2–4; 11,10). Auch Rachaw (Jos 6,25), Rut und Schlomos Gebet für den Fremden (1 Kön 8,41–43) gehören hierher.
+  - Ohne diese Verse fehlte das Ziel. Dann wäre nur ein Reich gestürzt. So aber erfährt man, wozu: Wer auf die Völker baut, gerät in Gefangenschaft, und wer auf Gott baut, wird frei.
 
 **2 Völker nehmen sie und bringen sie an ihren Ort. Das Haus Israel erhält sie zum Besitz auf dem Boden des Ewigen, als Knechte und Mägde. So nehmen sie gefangen, die sie gefangen hielten, und herrschen über ihre Antreiber.**
 - *Ein schöner Anfang und ein hartes Ende.* Erst tragen die Völker Israel nach Hause (vgl. 49,22–23; 60,9–10). Dann werden sie dort Knechte. Darf Israel anderen antun, worunter es gelitten hat? Daʿat Mikra stellt diese Frage selbst.
@@ -26,6 +30,7 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
   - Sie tun es freiwillig: So Ibn Esra. Die Völker sehen, wie Koresch Israel ehrt, und wollen ihm dienen. Eine Möglichkeit bei Daʿat Mikra geht noch weiter: Sie erkennen, wessen Land das ist, und wollen etwas gutmachen.
   - Es sind Diener, die man mitgab: So Luzzatto. Als Israel aus Babel zurückkehrte, unterstützten die Nachbarn die Heimkehrer mit Geschenken (Esr 1,6).
   - Es spricht von der Zeit des Messias: So Radak, denn nach der Rückkehr aus Babel geschah nichts dergleichen.
+  - Es ist ein Bild für die große Wende: So Oswalt. Was jetzt oben ist, bleibt nicht oben. Den Vorwurf, hier rede enger Nationalstolz, weist er zurück, denn dasselbe Buch lädt die Völker auch herzlich ein (2,3; 56,6–8). Und er fragt, wie es ausging: Babels Gott Marduk und Moabs Gott Kemosch verehrt niemand mehr, Assyrien und Babel sind verschwunden. Das Volk Israel lebt.
 - *Sie werden nicht zu Antreibern.* Für die Feinde steht das Wort *be-nogsehem* (בְּנֹגְשֵׂיהֶם), „über ihre Antreiber“. Für Israel wählt der Prophet ein anderes, *we-radu* (וְרָדוּ), „sie herrschen“. Vielleicht ist das Absicht, meint Daʿat Mikra: Israel soll nicht so grausam sein, wie jene es waren.
 - *Eine andere Lesart:* In der großen Jesajarolle aus Qumran sind es „viele Völker“, und sie bringen Israel „auf ihren Boden und an ihren Ort“.
 
@@ -34,6 +39,11 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *Vom Zittern zur Ruhe:* „Von deinem Zittern“, *u-merogsecha* (וּמֵרָגְזֶךָ). Dieselbe Wurzel kehrt im Lied zweimal wieder. Das Totenreich „zittert“, *ragsa* (רָגְזָה, V. 9), und der König war es, der die Erde „zittern ließ“, *margis* (מַרְגִּיז, V. 16). Israels Angst wandert hinab zu denen, die sie gemacht haben.
 - *Was ist ein* maschal *(מָשָׁל)?* Meist heißt das „Gleichnis“ oder „Sprichwort“. Hier ist es ein Spottlied (Olam ha-Tanach).
 - *Klage oder Jubel?* Das Lied beginnt mit *ech* (אֵיךְ), „wie!“. So fangen im alten Israel Totenklagen an. David sang um Schaul: „Wie sind die Helden gefallen“, *ech naflu* (אֵיךְ נָפְלוּ, 2 Sam 1,19). Hier heißt es in V. 12: „Wie bist du gefallen“, *ech nafalta* (אֵיךְ נָפַלְתָּ). Auch der hinkende Rhythmus der Klagelieder ist da, drei Schläge und dann zwei (Blenkinsopp). Man erwartet Tränen und hört Gelächter (Alter, Olam ha-Tanach).
+- *Wie dreht das Lied eine Totenklage um?* Blenkinsopp zeigt an Davids Lied über Schaul und Jehonatan (2 Sam 1,19–27), was dazugehört. Fast alles kehrt hier verdreht wieder.
+  - Die Feinde sollen nichts erfahren, damit sie nicht jubeln (2 Sam 1,20). Hier jubelt die ganze Erde (V. 7).
+  - Die Natur soll mittrauern (2 Sam 1,21). Hier freuen sich die Bäume (V. 8).
+  - Man zählt die großen Taten des Helden auf. Hier zählt man auf, was er zerstört hat (V. 16–17).
+  - Man wünscht dem Toten, dass sein Name weiterlebt. Hier soll der Name ausgelöscht werden (V. 20–21; Oswalt).
 - *Was hat ein Ende?* *Madhewa* (מַדְהֵבָה) kommt nur hier vor.
   - Das Gold: Auf Aramäisch heißt Gold *dehaw*. Ibn Esra hört darin einen Namen für Babel, das von allen Völkern Gold eintrieb, ähnlich Daʿat Mikra. Andere verstehen „Habgier“ (bei Olam ha-Tanach). Der Talmud hört sogar den Steuereintreiber rufen: *medod we-hawe*, „miss ab und bring her!“ (Schabbat 149b–150a).
   - Das Bedrängen oder die Anmaßung: So liest die große Jesajarolle aus Qumran, *marhewa* (מרהבה). Die Buchstaben ד und ר sehen sich ähnlich. Luzzatto berichtet schon lange vor dem Fund der Rolle, dass sie in einem Druck aus Saloniki stehen soll. Dafür spricht nach ihm, dass beide Wurzeln auch in 3,5 zusammenstehen: „drängen“, *we-niggas* (וְנִגַּשׂ), und „frech werden“, *jirhawu* (יִרְהֲבוּ). Er räumt aber ein, dass schon der Talmud das Wort mit ד las.
@@ -50,10 +60,12 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 
 **7–8 Nun ruht sie, still ist die ganze Erde, sie brechen in Jubel aus. Sogar die Zypressen freuen sich über dich, die Zedern des Libanon: „Seit du daliegst, steigt keiner mehr zu uns herauf, um uns zu fällen.“**
 - *Erst Stille, dann Jubel.* Wenn ein langer Lärm aufhört, merkt man erst, wie laut es war. „Sie ruht“, *nacha* (נָחָה), hat dieselbe Wurzel wie die Ruhe, die Gott in V. 3 schenkt, *haniach* (הָנִיחַ). Nicht nur Israel atmet auf, sondern alle. Rabbi Jochanan schließt daraus: Solange dieser Frevler lebte, hat kein Geschöpf gelacht (Schabbat 149b).
+- *Ein Ausdruck, der nur in diesem Buch vorkommt:* „In Jubel ausbrechen“, *pazchu rinna* (פָּצְחוּ רִנָּה). Oswalt nennt dazu 44,23 und 49,13; auch in 54,1 und 55,12 steht er. In 44,23 und 55,12 freuen sich wie hier sogar die Bäume mit. Dass auf die Rettung Gesang folgt, ist nach Oswalt eine Besonderheit dieses Buches, im vorderen Teil wie im hinteren (vgl. 26,1; 26,19).
 - *Warum freuen sich Bäume?* Die Könige des Zweistromlandes ließen im Libanon Holz schlagen, für ihre Paläste und für Belagerungsgeräte (Ibn Esra, Daʿat Mikra). Sanherib prahlte, er habe die höchsten Zedern gefällt (37,24), und auch Nebukadnezar rühmte sich in einer Inschrift im Libanon damit (Blenkinsopp).
   - Es ist wörtlich gemeint: Krieg zerstört auch die Natur. Luzzatto: Es gab nichts auf der Welt, dem dieser König nicht geschadet hätte.
   - Die Bäume sind Könige: So Targum und Radak. Selbst die Großen, die keine Fronarbeit leisten mussten, sind froh.
   - Beides: So Alter. Die hohen Bäume sind Bäume und zugleich die Hohen der Erde, die er gefällt hat.
+  - Zwei Arten zu herrschen: Die Könige des Alten Orients zeigten ihre Macht über die Natur, indem sie Löwen töteten und Wälder fällten, und sie rühmten sich damit. Oswalt stellt die Tora daneben. Dort soll der Mensch den Garten bebauen *und bewahren* (Gen 2,15), und selbst im Krieg darf man Obstbäume nicht umhauen (Dtn 20,19).
 - *Welcher Baum ist gemeint?* *Beroschim* (בְּרוֹשִׁים) heißen im heutigen Hebräisch die Zypressen. In der Bibel ist damit vielleicht ein hoher Wacholder gemeint (siehe zu 41,19 und 55,13).
 - *Der Holzfäller liegt am Boden.* *Schachawta* (שָׁכַבְתָּ), „du hast dich hingelegt“, sagt man vom Schlafenden und vom Toten. In V. 12 bekommt er noch das Wort für gefällte Bäume: „Du bist zur Erde *gehauen*“, *nigdata* (נִגְדַּעְתָּ). Was er den Zedern tat, geschieht ihm (nach Olam ha-Tanach und Alter).
 
@@ -95,12 +107,14 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *Steckt eine alte Sage dahinter?* Wahrscheinlich kannten die Hörer Geschichten von einem, der zu hoch hinauswollte.
   - Aus Ugarit an der syrischen Küste: Der Gott Aschtar setzt sich auf den Thron des Baal. Aber er ist zu klein für diesen Thron und muss wieder herunter (Olam ha-Tanach). Auch einen Gott „Schachar“, die Morgenröte, kennt man dort.
   - Aus Griechenland: Phaeton lenkt den Sonnenwagen, verliert die Gewalt darüber und wird vom Blitz erschlagen (Blenkinsopp).
-  - Der Prophet braucht die Sage nur als Bild. Er macht aus dem gefallenen Gott einen gefallenen Menschen.
+  - Eines ist in Israel anders: Oswalt hat die alten Geschichten verglichen. Überall ist es ein *Gott*, der einem anderen Gott den Platz streitig macht. Hier ist es ein *Mensch*. Auch drängt Aschtar sich gar nicht auf Baals Thron. Man setzt ihn darauf, und er geht freiwillig wieder. Beim Propheten kämpfen nicht Götter miteinander, sondern das Geschöpf lehnt sich gegen seinen Schöpfer auf.
+  - Der Prophet braucht die Sage also nur als Bild. Er macht aus dem gefallenen Gott einen gefallenen Menschen.
 - *Ist hier vom Teufel, einem gestürzten Engel, die Rede?* So haben ihn viele christliche Ausleger gelesen. Aus dem lateinischen Wort für den Morgenstern, *lucifer*, wurde so ein Name des Teufels. Der Text selbst sagt etwas anderes:
   - Er nennt den Angesprochenen: Es ist ein Lied „auf den König von Babel“ (V. 4).
   - Er nennt ihn einen Menschen: „Ist das der *Mann*?“, *ha-isch* (הָאִישׁ, V. 16). Er hat ein Land, ein Volk, Söhne und sollte ein Grab haben (V. 19–21).
   - Im Himmel war dieser König nur in Gedanken. Er *wollte* dorthin steigen (V. 13).
   - Die jüdischen Ausleger bleiben dabei: Es ist ein König, der sich für einen Stern hielt. Raschi denkt daneben auch an den himmlischen Schutzgeist Babels, der mit seinem Reich fällt, so wie jedes Volk nach alter Vorstellung einen hat (Dan 10,13). Eine Macht gegen Gott ist auch er nicht.
+  - Auch unter Christen gibt es Widerspruch: Oswalt, selbst Christ, berichtet, dass die großen Ausleger der Reformationszeit die Deutung auf den Teufel einhellig ablehnten, weil der Zusammenhang sie nicht trägt. Er schließt sich ihnen an. Es gehe um den Hochmut eines Menschen, nicht eines Engels.
 - *„Bezwinger“ oder „Würfler“?* *Cholesch* (חוֹלֵשׁ).
   - Er besiegt sie: So Ibn Esra, wie bei Jehoschua und Amalek, *wa-jachalosch* (וַיַּחֲלֹשׁ, Ex 17,13).
   - Er wirft Lose über sie: So Luzzatto und Daʿat Mikra nach dem Sprachgebrauch der Mischna (Schabbat 23,2). Raschi malt es aus: Das Los entschied, welcher König ihn an welchem Tag bedienen musste.
@@ -109,7 +123,7 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *Fünfmal „ich will“:* „Ich steige“, *eʿele* (אֶעֱלֶה), „ich erhebe“, *arim* (אָרִים), „ich sitze“, *we-eschew* (וְאֵשֵׁב), noch einmal „ich steige“, *eʿele* (אֶעֱלֶה), „ich gleiche“, *eddamme* (אֶדַּמֶּה). Jede Stufe liegt höher, und ganz oben steht Gott selbst. Dann folgt ein einziges Verb im Passiv: „Du wirst hinabgestürzt“, *turad* (תּוּרָד, V. 15).
 - *Was sind „Gottes Sterne“?* *Kochewe el* (כוֹכְבֵי־אֵל). Es sind die höchsten Sterne (Daʿat Mikra). Raschi hört ein Bild für Israel: Über dieses Volk wollte er sich erheben.
 - *Was will er auf den Wolken?* Raschi legt ihm einen spöttischen Gedanken in den Mund: Unter Menschen zu wohnen, ist unter meiner Würde. Ich mache mir eine kleine Wolke und setze mich darauf. Daʿat Mikra erinnert daran, dass man in Ugarit von einem Gott erzählte, der auf den Wolken reitet, und dass die Bibel so von Gott spricht (19,1; Ps 104,3).
-- *Woher kennt man das?* Aus Babel selbst. Dort wollte man einen Turm bauen, „dessen Spitze im Himmel ist“ (Gen 11,4; Alter). Eine enge Parallele ist der König von Tyrus, der sagt: „Ein Gott bin ich“ (Ez 28,2).
+- *Wer wollte sonst noch sein wie Gott?* Schon die Leute von Babel. Dort wollte man einen Turm bauen, „dessen Spitze im Himmel ist“ (Gen 11,4; Alter). Eine enge Parallele ist der König von Tyrus, der sagt: „Ein Gott bin ich“ (Ez 28,2). Weiter hinten in unserem Buch sagt die Stadt Babel: „Ich, und sonst keine“, *ani we-afsi od* (אֲנִי וְאַפְסִי עוֹד, 47,8). So darf nur einer reden: „Ich bin der Ewige, und keiner sonst“ (45,6). Blenkinsopp erkennt darin denselben Anspruch wie in unserem Lied.
 - *Was ist der Berg im Norden?* *Har moed* (הַר־מוֹעֵד), „Berg der Versammlung“, und *jarkete zafon* (יַרְכְּתֵי צָפוֹן), „äußerster Norden“.
   - Der Götterberg der Kanaaniter: So Alter, Blenkinsopp, Olam ha-Tanach und Daʿat Mikra. Der Berg Zafon, rund 1770 Meter hoch, ragt nördlich von Ugarit am Meer auf. Dort oben wohnte nach der Sage Baal. *Zafon* wurde dann das hebräische Wort für „Norden“. Luzzatto hatte schon um 1821 vermutet, dass hier ein Götterberg wie der griechische Olymp gemeint ist, gut hundert Jahre, bevor man die Tafeln von Ugarit fand.
   - Der Tempelberg: So Ibn Esra. In Ps 48,3 heißt Zion „äußerster Norden“, *jarkete zafon* (יַרְכְּתֵי צָפוֹן). Der König wollte sich also auf Gottes eigenen Berg setzen.
@@ -121,6 +135,7 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 
 **15 „Doch in die Scheol wirst du gestürzt, in die tiefste Grube!“**
 - *Die Worte des Königs, umgedreht:* Er wollte in die *jarkete zafon* (יַרְכְּתֵי צָפוֹן), den äußersten Norden. Er kommt in die *jarkete wor* (יַרְכְּתֵי־בוֹר), den äußersten Winkel der Grube. Er wollte hinaufsteigen, *eʿele* (אֶעֱלֶה), und wird hinabgestürzt, *turad* (תּוּרָד). An das äußerste Ende gelangt er also doch, nur an das andere (nach Luzzatto, Alter).
+- *Das erinnert an den Garten Eden:* „Ihr werdet sein wie Gott“, versprach die Schlange (Gen 3,5). Was der Mensch bekam, war der Tod (Gen 3,19.22). Oswalt hört in unserem Lied dieselbe Wahrheit. Wer Gott gleichen will, erfährt gerade daran, dass er sterblich ist.
 - *Hochmut bestraft sich selbst:* Ein alter Midrasch zieht daraus eine Regel. Womit sich ein Mensch brüstet, damit wird er bestraft (Mechilta zu Ex 15,1).
 
 **16–17 Die dich sehen, starren dich an, sie betrachten dich genau: „Ist das der Mann, der die Erde erschütterte, Königreiche beben ließ? Der den Erdkreis zur Wüste machte und seine Städte niederriss, der seinen Gefangenen nie das Haus öffnete?“**
@@ -135,9 +150,10 @@ Babel fällt, und Israel darf heim (V. 1–3). Dann stimmt das befreite Volk ein
 - *Was ist „sein Haus“?* *Be-weto* (בְּבֵיתוֹ).
   - Das Grab: So Targum, Ibn Esra und Daʿat Mikra. In Koh 12,5 heißt es „ewiges Haus“. Luzzatto verweist auf eine phönizische Grabinschrift aus Malta mit demselben Ausdruck.
   - Das wirkliche Haus: So ein Schüler Luzzattos, ähnlich Alter. Andere Könige sterben in ihrem Bett, und nicht einmal im Grab findet dieser Ruhe.
+  - Ein Echo auf V. 17: So Oswalt. Eben hieß es, dass er die Gefangenen nicht „nach Hause“ ließ, *bajta* (בָּיְתָה). Jetzt hat jeder König sein „Haus“, und nur er ist heimatlos.
 - *Warum ist es so schlimm, nicht begraben zu werden?* Kaum ein Los galt damals als schlimmer (Blenkinsopp). Auf Königssärgen aus Byblos stehen Warnungen und Flüche gegen jeden, der sie öffnet (Olam ha-Tanach). Wer das Grab verlor, verlor auch das letzte Andenken (Luzzatto).
 - *Wurde er ausgegraben oder nie begraben?* *Hoschlachta mi-kiwrecha* (הָשְׁלַכְתָּ מִקִּבְרְךָ), „du bist hingeworfen, weg von deinem Grab“.
-  - Er kam nie hinein: So Luzzatto und Daʿat Mikra. Das passt zu Sargon, dessen Leiche nicht heimkam (Lau und Bin-Nun).
+  - Er kam nie hinein: So Luzzatto und Daʿat Mikra. Das kleine Wort *mi-* (מִ) heißt dann nicht „aus“, sondern „ohne“ (Oswalt). Das passt zu Sargon, dessen Leiche nicht heimkam (Lau und Bin-Nun).
   - Man holte ihn heraus: So die alte Zeitrechnung Seder Olam (Kap. 28) und Raschi. Nach Seder Olam wollte Ewil-Merodach, Nebukadnezars Sohn, damit die Befehle seines Vaters aufheben. Raschi erzählt es anders: Der Sohn wollte erst König werden, als er mit eigenen Augen sah, dass der Vater wirklich tot war. Denn schon einmal war dieser wiedergekommen (vgl. Dan 4). Daʿat Mikra hält das nicht für den einfachen Sinn.
   - Er wurde aus seinem Palast vertrieben: So eine zweite Erklärung bei Radak, die er für schlichter hält. Als Nebukadnezar den Verstand verlor, musste er sein Haus verlassen und bei den Tieren leben (Dan 4).
 - *Ein verabscheuter Trieb:* *Nezer nitaw* (נֵצֶר נִתְעָב).
@@ -186,6 +202,8 @@ Das Lied ist zu Ende. Jetzt unterschreibt Gott das Urteil, und zwar dreimal: *ne
   - Es ist eine eigene Rede: So Luzzatto. Sie spricht vom Untergang des assyrischen Heeres vor Jerusalem. Neu ist darin vor allem der Ort: in *meinem* Land.
   - Es ging von Anfang an um Assyrien: So Lau und Bin-Nun mit Y. Kaufmann.
   - Es zeigt, wie alles zusammenhängt: So Blenkinsopp. Die Babylonier traten an die Stelle der Assyrer. Für den Propheten macht das keinen Unterschied, denn jedes Weltreich steht unter demselben Urteil.
+  - Vom Bild zur Wirklichkeit: So Oswalt. Babel stand für die Macht und den Glanz der Welt. Nun fragt man: Gilt das auch für die Macht, die uns heute bedroht? Ja, sagt der Vers und nennt sie beim Namen. Darum fehlt hier auch eine neue Überschrift: Die Verse gehören noch zum Spruch über Babel.
+- *Ein Schwur, dessen Ende fehlt:* Wörtlich beginnt Gott: „*Wenn nicht* geschieht, was ich gedacht habe …“, *im lo* (אִם־לֹא). So schwor man in Israel: Man rief Unheil auf sich herab für den Fall, dass man sein Wort bricht, und sprach diesen Teil nicht aus. Gott hat niemanden über sich, bei dem er schwören könnte. Er steht mit sich selbst dafür ein (nach Oswalt).
 - *Warum ausgerechnet in Israels Bergen?* Assyrien schien überall unbesiegbar. Aber *be-arzi* (בְּאַרְצִי), „in meinem Land“, hat es einen anderen Gegner. Gedacht ist an das Jahr 701 v., als Sanheribs Heer vor Jerusalem scheiterte (Luzzatto; ausführlich zu 2 Kön 19,35). Nicht nur ein Volk verteidigt sein Land, sondern Gott das seine.
 - *Zerbrechen und abnehmen:* „Ich zerbreche“, *lischbor* (לִשְׁבֹּר), so wie Gott in V. 5 den Stab zerbrach, *schawar* (שָׁבַר). „Joch“, *ullo* (עֻלּוֹ), und „Last“, *we-subbolo* (וְסֻבֳּלוֹ), sind Bilder vom Ochsen. Das hatte Gott schon in 10,27 versprochen.
 - *Einmal Vergangenheit, einmal Zukunft?* Wörtlich heißt es: „So *war* es“, *hajata* (הָיָתָה), und „so *wird* es zustande kommen“, *takum* (תָקוּם).
@@ -212,6 +230,7 @@ Der Prophet verdirbt den Philistern ein Fest. Jemand ist gestorben, den sie für
   - Das Haus David: So Ibn Esra und Luzzatto. Der zerbrochene Stock ist die Macht Jehudas, die einst unter Usijahu die Philister schlug (2 Chr 26,6). Aus dieser Wurzel kommt Chiskijahu, und er schlug sie bis nach Gaza (2 Kön 18,8).
   - Der Messias: So das Targum. Aus den Nachkommen Jischais wird er kommen, und seine Taten treffen die Philister wie eine fliegende Schlange.
   - Achas selbst: So Daʿat Mikra. Auch ein schwacher Feind hat einem im Krieg geschadet, und sein Tod war den Philistern ein Fest wert. Sein Sohn ist die Viper. Daʿat Mikra sagt aber offen, dass man die Lage nicht mehr sicher bestimmen kann.
+  - Kein bestimmter Toter: Dahin neigt Oswalt. Vielleicht starb Achas erst um 715 v. (nach 2 Kön 18,13). Damals war Assyrien noch geschwächt, und die Philister bereiteten einen Aufstand vor (vgl. Kap. 20). Sie sagten wohl: Der Stock ist zerbrochen, macht mit! Dann wären die Boten in V. 32 ihre Gesandten, die Jehuda für das Bündnis gewinnen wollten.
 - *Darf man Davids Haus mit einer Schlange vergleichen?* Blenkinsopp hält das für undenkbar. Luzzatto verweist auf Jaakows Segen: „Dan sei eine Schlange am Weg“, *nachasch* (נָחָשׁ, Gen 49,17). Es ist als Lob gemeint: gefährlich für den Feind.
 - *Dreimal schlimmer:* Schlange, *nachasch* (נָחָשׁ), Viper, *zefa* (צֶפַע), fliegende Feuerschlange, *saraf meofef* (שָׂרָף מְעוֹפֵף). Das Bild mischt Tier und Pflanze: Ein Stock zerbricht, aber die Wurzel lebt und treibt aus, und die Früchte sind Schlangen. Daʿat Mikra vergleicht Mosches Stab, der zur Schlange wurde (Ex 7,15).
 - *Gibt es fliegende Schlangen?*

@@ -1,25 +1,29 @@
 # Jeschajahu 22 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusalem. Auf den Dächern wird gefeiert, und der Prophet weint (V. 1–4). Er sieht das feindliche Heer, die geflickten Mauern, die vollen Wasserbecken, und dass bei alldem keiner an Gott gedacht hat (V. 5–11). „Lasst uns essen und trinken, denn morgen sterben wir!“ rufen die Leute (V. 12–14). Dann wendet sich die Rede an einen einzelnen Mann: Schewna, den Verwalter des Palastes, der sich gerade ein Grab in den Fels hauen lässt (V. 15–19). Sein Amt bekommt Eljakim. Aber auch ihm wird etwas gesagt, das jeder Mächtige hören sollte (V. 20–25).
 
 - *Warum steht Jerusalem unter den Völkern?* Alle anderen Sprüche dieser Sammlung gelten Fremden. Nur dieser gilt der eigenen Stadt (Daʿat Mikra). Auch Amos zählt erst die Nachbarn auf und nennt dann Jehuda und Israel (Am 1–2; Olam ha-Tanach). Wer sich über das Unglück der anderen freut, ist auf einmal selbst gemeint.
+  - Blind wie die anderen: So der christliche Ausleger John N. Oswalt. Die Stadt heißt „Tal der Schau“, und gerade das Sehen fehlt allen. Die Feiernden sehen das Unglück nicht, die Führer nicht den besseren Schutz, Schewna nicht seine Aufgabe. Wer die Welt so ansieht wie die Völker, steht unter demselben Gericht.
 - *Wann war das?*
-  - Unter Chiskijahu, als Assyrien drohte: So Luzzatto, Daʿat Mikra, Olam ha-Tanach, Lau und Bin-Nun, auch Blenkinsopp. Im Buch der Chronik steht, wie der König damals Mauern ausbesserte und das Wasser umleitete (2 Chr 32,2–8). Das passt Punkt für Punkt zu V. 8–11.
+  - Unter Chiskijahu, als Assyrien drohte: So Luzzatto, Daʿat Mikra, Olam ha-Tanach, Lau und Bin-Nun und Blenkinsopp. Im Buch der Chronik steht, wie der König damals Mauern ausbesserte und das Wasser umleitete (2 Chr 32,2–8). Das passt Punkt für Punkt zu V. 8–11. Für das Jahr 701 v. spricht nach Blenkinsopp, dass damals das ganze Land verwüstet wurde. Zehn Jahre zuvor war Jehuda noch davongekommen.
+  - Schon 711 v.: Das hält Oswalt für wahrscheinlicher. Assyrien kämpfte gegen Aschdod (Kap. 20), nahm auch Aseka in Jehuda ein und zog wieder ab. Da mag Jerusalem gejubelt haben. Von einem Heer rings um die Stadt sagt das Kapitel nichts, und 701 v. war schon Eljakim Palastvorsteher und nicht mehr Schewna (36,3). In V. 2–3 blickt der Prophet nach Oswalt zugleich weit voraus auf den Untergang der Stadt.
   - Bei der Zerstörung des Ersten Tempels: So Raschi und Ibn Esra nach dem Midrasch. Dann ist es Vorhersage: Fürsten fliehen aus der Stadt, wie später König Zidkijahu in der Nacht (2 Kön 25,4).
 - *Feiern sie vor der Gefahr oder nach ihr?* Das ist schwer zu entscheiden, denn Gegenwart und Zukunft gehen ineinander über (Olam ha-Tanach).
   - Davor: So Daʿat Mikra, Lau und Bin-Nun. Mauer und Wasser sind fertig, Waffen sind da, was soll jetzt noch passieren?
   - Danach: So Blenkinsopp, auch Olam ha-Tanach als Möglichkeit. Das Heer Assyriens ist abgezogen, und Jerusalem jubelt. Aber das Land liegt in Trümmern: Sanherib rühmt sich, sechsundvierzig Städte Jehudas erobert zu haben.
 - *Darf man sich denn nicht schützen?* Doch. Daʿat Mikra wird hier sehr deutlich. Wer meint, ein frommer Mensch solle keine Waffen bereithalten und die Hände in den Schoß legen, der irrt und verdreht die Worte der Tora und der Propheten. Falsch ist nicht das Bauen, sondern das Vergessen: Ihr habt an alles gedacht, nur nicht an Gott. Lau und Bin-Nun hören den Tadel strenger: Der Prophet habe die ganze hektische Vorbereitung auf den Aufstand abgelehnt.
+  - Auf die Reihenfolge kommt es an: So Oswalt. Die Vorsorge war klug, und der Prophet verurteilt sie nicht. Aber der erste Blick galt den Waffen und nicht Gott. Später machte Jehuda es besser: Chiskijahu ging mit dem Drohbrief in den Tempel und betete (37,14–20).
 - *Hat jemand zugehört?* Ja, der König. Lau und Bin-Nun verstehen Chiskijahus Rede im Buch der Chronik als Antwort auf dieses Kapitel: Mit Sanherib ist „ein Arm aus Fleisch“, mit uns aber ist der Ewige (2 Chr 32,8). Er baute weiter, aber er lenkte den Blick seiner Leute auf Gott. Auch Schewna wurde abgesetzt. Daʿat Mikra hält für möglich, dass Chiskijahu nach solchen Mahnungen überhaupt schlechte Minister entließ und gute an ihre Stelle setzte.
-- *Das Gegenstück zu Kapitel 21:* Dort hieß Babel „Wüste des Meeres“, hier heißt Jerusalem „Tal der Schau“. In beiden Reden leidet der Prophet, während andere tafeln. Und viele Wörter kehren wieder: Elam, Schild, Reiter, „essen und trinken“ (21,2; 21,5; 21,7; Daʿat Mikra). Die fremde Hauptstadt und die eigene bekommen denselben Spiegel vorgehalten.
+- *Das Gegenstück zu Kapitel 21:* Dort hieß Babel „Wüste des Meeres“, hier heißt Jerusalem „Tal der Schau“. In beiden Reden leidet der Prophet, während andere tafeln. Und viele Wörter kehren wieder: Elam, Schild, Reiter, „essen und trinken“ (21,2; 21,5; 21,7; Daʿat Mikra). Die fremde Hauptstadt und die eigene bekommen denselben Spiegel vorgehalten. Oswalt vermutet noch einen Grund für die Nachbarschaft: Babel, auf das man damals hoffte, wurde am Ende Jerusalems schlimmster Feind (vgl. 39,5–7).
 - *Wo wird es gelesen?* Auf der Insel Dscherba in Tunesien liest man am Schabbat vor dem Neunten Aw diesen Spruch als Haftara und nicht Kapitel 1 wie in den anderen Gemeinden (Daʿat Mikra).
 
 **1 Ausspruch über das Tal der Schau. Was ist mit dir, dass du hinaufgestiegen bist, alles, was in dir lebt, auf die Dächer?**
 - *Was ist das „Tal der Schau“?* *Ge chissajon* (גֵּיא חִזָּיוֹן) steht nur in diesem Kapitel (V. 1; V. 5). Gemeint ist Jerusalem, das zeigen V. 9–10. Aber warum „Tal“, wo die Stadt doch auf Bergen liegt?
   - Weil ringsum höhere Berge stehen: So Daʿat Mikra und Olam ha-Tanach (Ps 125,2). Olam ha-Tanach denkt an ein großes Theater. Unten im Tal liegt die Bühne, und dort spielt sich ab, was der Prophet sieht.
   - Weil sie gesunken ist: So Radak. Eigentlich ist sie ein Berg. Ihre Bewohner haben sie zum Tal gemacht.
+  - Weil man dort nichts sieht: So Oswalt. Von einem Berg aus blickt man weit, aus einem Tal nicht. Für die Stadt auf dem Berg Zion ist der Name dann bitterer Spott.
 - *Und warum „Schau“?*
   - Hier wird Gottes Wort geschaut: So Ibn Esra und Luzzatto. Es ist die Stadt der Propheten. Dann ist der Name bitter: Ausgerechnet hier will keiner etwas sehen.
   - Alle kommen, um ihre Schönheit zu sehen: So Daʿat Mikra zuerst.
@@ -33,6 +37,7 @@ Zwischen den Sprüchen über fremde Völker steht plötzlich einer über Jerusal
 
 **2–3 Voll Lärm, du brausende Stadt, du fröhliche Burg! Deine Toten sind nicht vom Schwert erschlagen, nicht im Kampf gefallen. All deine Führer sind miteinander geflohen, ohne Bogen gebunden. Alle, die man in dir fand, sind miteinander gebunden, weit weg sind sie gelaufen.**
 - *Jubel oder Spott?* *Teschuot* (תְּשֻׁאוֹת), „Lärm“, *homija* (הוֹמִיָּה), „brausend“, und *alisa* (עַלִּיזָה), „fröhlich“. Man hört die Stadt, bevor man sie sieht. Daʿat Mikra hört in jedem Wort Hohn. Luzzatto hört Wehmut: So lebendig warst du *früher*!
+- *Fröhliche Leute im Takt der Totenklage:* Die ersten Verse stehen im Rhythmus des Klagelieds, drei betonte Silben und dann zwei. Erzählt wird aber von einem Fest am falschen Tag. Blenkinsopp sieht in diesem Gegensatz Absicht.
 - *Wenn nicht im Kampf, woran starben sie dann?*
   - An Hunger: So Raschi. In einer belagerten Stadt stirbt man langsam. „Besser hatten es die vom Schwert Erschlagenen“ (Klgl 4,9).
   - An Hunger, Seuchen und den Folgen des Krieges: So vermutet Daʿat Mikra. Die Leute freuen sich, dass das Schwert sie verschont hat, und denken nicht daran, dass der Krieg auch anders tötet.
@@ -80,9 +85,11 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
   - Das Wasser: Sie leiteten es in die Stadt, damit man bei einer Belagerung zu trinken hatte und der Feind draußen nichts fand (2 Chr 32,3–4). Vom Tunnel, der wohl dazugehört, handelt 2 Kön 20,20. Wo der untere und der alte Teich lagen, weiß man nicht sicher (Daʿat Mikra).
   - Das Becken: *U-mikwa* (וּמִקְוָה), „und eine Sammlung von Wasser“. Vielleicht war es auch ein Hindernis für Angreifer, eine Art Wassergraben zwischen den Mauern (Daʿat Mikra).
 - *Häuser für die Mauer?* Eine Mauer baut man, um Häuser zu schützen. Hier reißt man Häuser ein, um die Mauer zu schützen. Luzzatto sieht darin, wie groß die Angst war. Lau und Bin-Nun fragen nach den Menschen, die darin gewohnt hatten.
+  - Warum zählen? Nach Oswalt prüfte man wohl, welche Häuser man entbehren konnte. Der Schutt füllte die Mauern und ihre Lücken. Vielleicht schuf man auch freie Wege, damit die Verteidiger schnell an jede Stelle kamen. Gut hundert Jahre später, vor dem Heer Babels, riss man wieder Häuser ein (Jer 33,4; Blenkinsopp).
 - *Wer ist es, „der es tat“?* Gott. *Oseha* (עֹשֶׂיהָ), „der sie macht“, und *we-jozrah* (וְיֹצְרָהּ), „der sie formt“.
   - „Sie“ ist die Not: So Ibn Esra, Luzzatto und Daʿat Mikra. Hinter dem Heer steht einer, der es kommen ließ, damit ihr aufwacht. So sagt Gott später auch von Sanheribs Zug: „Von fern her habe ich es getan, … es geformt“ (37,26).
   - „Sie“ ist die Stadt: So Radak. Er hat Jerusalem erwählt und bisher bewahrt.
+  - Der Schöpfer: Oswalt hört hier einen Grundgedanken des Buches. Wer alles gemacht hat, der hat auch einen Plan damit. Wer ohne ihn plant, handelt töricht (vgl. 37,26; 40,21; 40,28).
 - *Was heißt „von fern“?* *Me-rachok* (מֵרָחוֹק).
   - Vor langer Zeit beschlossen: So Luzzatto und eine Erklärung bei Daʿat Mikra.
   - Vom Himmel aus: So Daʿat Mikra. Und er zieht daraus einen schönen Gedanken: Ihr seht nur, was nah ist, die Risse vor eurer Nase. Alles hat eine nahe Ursache, die jeder sieht, hier die Bosheit des Feindes. Und es hat eine ferne, die man leicht übersieht. So verkauften die Brüder Josef aus Hass, und doch führte Gott damit seinen Plan aus. Und Schaul suchte nur entlaufene Eselinnen und fand dabei den Propheten, der ihn zum König salbte (1 Sam 9).
@@ -92,6 +99,7 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 - *Zwei Listen gegeneinander:* Gott ruft zu viererlei auf: zum Weinen, *li-wchi* (לִבְכִי), zur Klage, *u-le-misped* (וּלְמִסְפֵּד), zur Glatze, *u-le-korcha* (וּלְקָרְחָה), und zum Trauersack, *we-la-chagor sak* (וְלַחֲגֹר שָׂק). Dann kommt *we-hinne* (וְהִנֵּה), „und sieh da!“, als zeigte er mit dem Finger (Daʿat Mikra). Und man sieht das genaue Gegenteil.
 - *Weint auch Gott?* Der Talmud liest den Vers so: Als der Tempel zerstört wurde, weinte Gott selbst, und sogar die Engel weinten mit (Chagiga 5b).
 - *Warum ist das Fest so unvernünftig?* Eben haben sie Wasser gesammelt und Mauern gestützt, um eine lange Belagerung zu überstehen. Und jetzt essen sie ihre eigenen Vorräte auf (Olam ha-Tanach).
+- *Selbst Ninive hat es anders gemacht:* Dort fasteten König und Volk und zogen den Sack an, als ein Prophet sie warnte (Jona 3,5–9). Jerusalem antwortet mit einem Festessen, und das mit viel Fleisch, das sonst wahrscheinlich nur selten auf den Tisch kam (Oswalt).
 - *Essen im Takt:* *Harog bakar we-schachot zon, achol basar we-schatot jajin* (הָרֹג בָּקָר וְשָׁחֹט צֹאן אָכֹל בָּשָׂר וְשָׁתוֹת יָיִן). Kurz, gleichmäßig, immer weiter, wie beim Tischeklopfen. Kein Wort sagt, *wer* isst. Man sieht nur noch das Kauen. Für die Rinder steht *harog* (הָרֹג), „töten“. Das sagt man sonst eher von Menschen, und Daʿat Mikra hört darin Verachtung.
 - *„Morgen sind wir tot“, wie ist das gemeint?*
   - Als Spott: So Radak. Die Propheten drohen uns mit dem Tod? Gut, dann feiern wir bis dahin!
@@ -103,6 +111,8 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 **14 Da wurde es offenbart in meinen Ohren vom Ewigen der Heerscharen: „Diese Schuld wird euch nicht vergeben, bis ihr sterbt!“ Der Herr, der Ewige der Heerscharen, hat es gesagt.**
 - *Hat Gott das Lied gehört?* Vielleicht antwortet er direkt darauf (Olam ha-Tanach). Sie singen: „Morgen sterben wir“, *namut* (נָמוּת). Er sagt: „Ja, bis ihr sterbt“, *ad temutun* (עַד־תְּמֻתוּן). Was als Witz gemeint war, wird Ernst.
 - *Warum ist gerade das so schlimm?* Daʿat Mikra zählt drei Gründe auf. Sie trauern nicht um die vielen Toten in ihrer Stadt. Sie betrinken sich in der Stunde der Gefahr. Und sie zeigen mit ihrem Fest, dass sie sich auf Mauern und Waffen verlassen und nicht auf Gott.
+- *Ein halber Schwur:* *Im jechuppar* (אִם־יְכֻפַּר) heißt wörtlich „*wenn* diese Schuld gesühnt wird …“. So klingt im Hebräischen ein Eid. Die Verwünschung, die dazugehört, ließ man meist weg, etwa: „Dies und das soll mir geschehen, wenn …“ Gemeint ist also: ganz bestimmt nicht (Oswalt).
+- *Das Gegenbild zum Propheten:* Jeschajahu hatte seine Schuld bekannt, und sie wurde gesühnt, *techuppar* (תְּכֻפָּר, 6,7). Diese Leute sind bei jedem neuen Wort Gottes nur blinder und tauber geworden. Oswalt sieht damit eingetroffen, was bei der Berufung gesagt wurde (6,9–10).
 - *Gibt es keine Vergebung mehr?*
   - Der Tod sühnt: So der Talmud. Wer Gottes Namen vor anderen in den Schmutz zieht, dem helfen Umkehr, Jom Kippur und Leiden noch nicht ganz. Erst mit dem Tod ist die Schuld getilgt, und das leiten die Weisen aus diesem Vers ab (Joma 86a).
   - Es ist unwiderruflich: So Blenkinsopp. „Bis ihr sterbt“ heißt einfach: nie.
@@ -110,6 +120,7 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
   - Es trifft die Prasser, nicht die Stadt: So Daʿat Mikra und Olam ha-Tanach. Dass Jerusalem fällt, sagt der Prophet hier nicht. Die Stadt wurde gerettet. Luzzatto lässt ihn sagen: Ihr werdet morgen gar nicht sterben. Aber eure Schuld bleibt aufgeschrieben.
 
 **15–16 So spricht der Herr, der Ewige der Heerscharen: „Geh hinein zu diesem Verwalter da, zu Schewna, der über das Haus gesetzt ist: Was hast du hier, und wen hast du hier, dass du dir hier ein Grab ausgehauen hast? Der hoch oben sein Grab aushaut, in den Fels eine Wohnung für sich meißelt!“**
+- *Was hat Schewna mit dem Fest zu tun?* Der Vers nennt Gott mit genau denselben Namen wie das Ende von V. 14. Schon darum gehören die beiden Reden für Oswalt zusammen. Schewna ist das Beispiel für die ganze Stadt: Er baut an seinem Grab, während große Fragen des Landes auf ihn warten. Für seinen Tod plant er, für das Leben seines Volkes nicht.
 - *Ein Prophet greift einen Beamten an?* Das ist selten. Daʿat Mikra kennt keine zweite Rede, die einem einzelnen Mann mit Namen *und* Amt gilt wie diese. Ähnlich sprechen Amos zu dem Priester Amazja (Am 7,17) und Jirmejahu zu Paschchur (Jer 20,6; Olam ha-Tanach).
 - *Was war sein Amt?* „Der über das Haus gesetzt ist“, *ascher al ha-bajit* (אֲשֶׁר עַל־הַבָּיִת), war einer der höchsten Männer nach dem König, vielleicht der höchste. Er verwaltete den Palast und wohl noch mehr. In Lachisch fand man einen Siegelabdruck: „Gehört Gedaljahu, der über dem Haus ist“ (Olam ha-Tanach). „Dieser Verwalter *da*“, *ha-sochen ha-se* (הַסֹּכֵן הַזֶּה), klingt nach Geringschätzung. Erst danach fällt der Name.
 - *Dreimal „hier“:* *Po* (פֹה, פֹּה). Was hast du *hier*? Wen hast du *hier*? Warum *hier* ein Grab? In V. 18 folgt die Antwort: „*dort* wirst du sterben“. Daʿat Mikra stellt sich vor, dass der Prophet ihn direkt an der Baustelle antraf. Mit denselben Worten hatte er die Stadt gefragt: „Was ist mit dir?“, *ma lach* (מַה־לָּךְ, V. 1). Jetzt heißt es *ma lecha* (מַה־לְּךָ).
@@ -145,7 +156,7 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
   - Der zweite ist der König: So Luzzatto. Gott beschließt es, und Chiskijahu führt es aus. Daʿat Mikra stimmt zu und meint: Vor Gott und vor den Menschen ist Schewna erledigt.
   - Es ist beide Male Gott: So Radak. Hebräische Dichtung wechselt gern die Person.
 - *Ist es so gekommen?* Teilweise. Als Assyrien vor der Stadt stand, war Eljakim Palastvorsteher, und ein Schewna war nur noch Schreiber (36,3; 2 Kön 18,18).
-  - Ein und derselbe Mann: So Olam ha-Tanach. Der König setzte ihn herab, aber er blieb einflussreich.
+  - Ein und derselbe Mann: So Olam ha-Tanach. Der König setzte ihn herab, aber er blieb einflussreich. Auch Oswalt denkt so. Vielleicht war es ein Kompromiss, ohne den Eljakim nicht an die Spitze gekommen wäre.
   - Zwei Männer: So Luzzatto. Wie könnte der König einem Mann, den er gerade gestürzt hat, noch vertrauen und ihn sogar zum Propheten schicken (37,2)? Schon die Tosafisten stritten darüber. Für Daʿat Mikra lässt es sich nicht entscheiden.
 - *Und die Verbannung?* Davon berichtet die Bibel nichts. Daʿat Mikra nennt zwei Antworten. Vielleicht verlor Schewna später auch das Amt des Schreibers und starb in der Fremde. Oder er kehrte um, und nur ein Teil der Strafe traf ihn. Sollte das Grab in Silwan wirklich seines sein (siehe zu V. 16), spräche das für die zweite Antwort: Dann wurde er doch zu Hause begraben.
 
@@ -172,5 +183,6 @@ Ein langer Atem: Ihr habt gesehen, gesammelt, gezählt, eingerissen, gebaut. Fü
 - *Welcher Pflock fällt?* Eben noch wurde einer für immer eingeschlagen. Zwei Verse später kracht er herunter.
   - Schewna: So Ibn Esra und Luzzatto. Auch er hielt sich für unverrückbar. „An jenem Tag“ meint dann den Tag seines Sturzes.
   - Eljakim: Dazu neigt Daʿat Mikra. Von Schewna war seit V. 19 keine Rede mehr. Und die Worte sind dieselben wie in V. 23: Pflock, feste Stelle, daran hängen. Es ist eine Bedingung: *Wenn* du dein Amt für die Familie ausnutzt, wird die Last zu schwer. Auch Alter bezieht den Vers auf Eljakim und findet, er widerspreche dem Lob davor.
+  - Eljakim, und das Lob stimmt trotzdem: So Oswalt. Der Mann war treu, aber er war nur ein Mensch. Hängt ein ganzes Volk seine Hoffnung an einen Einzelnen, so muss sie zerbrechen. Sie gehört zu Gott.
 - *Was lernt man daraus?* Daʿat Mikra sieht hier die Lehre für alle Zeiten. Der Mann war gut, der Platz war fest, und trotzdem kann es brechen. Nicht nur der Eitle stürzt, sondern auch der Beliebte, der seinen Leuten nichts abschlägt.
 - *Ein letztes Wort mit doppeltem Klang:* Die „Last“ heißt *ha-massa* (הַמַּשָּׂא). So hieß in V. 1 auch der „Ausspruch“, *massa* (מַשָּׂא). Der Spruch, der als *massa* begann, endet mit einem *massa*, das zu Boden fällt.

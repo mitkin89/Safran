@@ -15,8 +15,12 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Ein Bild für das Land Israel, das ohne seine Bewohner zur Wüste geworden war: So Ibn Esra und Luzzatto. Raschi denkt besonders an Jerusalem, das in 64,9 „Wüste“ heißt. Auch Blenkinsopp denkt an das verwüstete Land Jehuda und nicht an den Heimweg.
   - Die Wüste auf dem Weg: So Daʿat Mikra und Olam ha-Tanach. Zwischen Babel und Israel liegt eine lange trockene Strecke. Wer sie zu Fuß gehen soll, denkt zuerst an Wasser.
   - Beides: Man darf es auch als Bild für die Tora verstehen, die sich in der Welt ausbreitet, sagt Daʿat Mikra. Dadurch wird aber der einfache Sinn nicht aufgehoben. Das Land soll wirklich blühen.
+- *Der Garten ist nicht das Ziel:* Darauf legt Beuken Wert. So schön die Wüste wird, niemand soll dort bleiben. Sie ist kein neues Eden, sondern der Ort, an dem der Weg beginnt. Das Kapitel endet nicht unter Blumen, sondern in Zion (V. 10). Die Heimkehr fängt für Beuken dort an, wo Menschen gerade die Wüste als den Ort annehmen, an dem Gott sich zeigt. Dann finden Schwache Mut, und Hindernisse verschwinden.
+- *Wer spricht zu wem?* Gott redet hier nirgends mit „ich“. Es spricht der Prophet. In V. 2 sagt er „*unser* Gott“, denn er teilt das Los seines Volkes. In V. 4 lässt er „*euer* Gott“ ausrufen, denn er bringt eine Botschaft. Wer sie weitersagen soll, bleibt ungenannt. Beuken hört Worte für Menschen, denen Gott fern vorkommt.
 - *Wie beim Auszug aus Ägypten, nur mehr:* Damals gab es hier und da Wasser aus dem Felsen, und das Volk irrte vierzig Jahre umher. Diesmal ist die ganze Wüste ein Garten, und der Weg ist gerade (Olam ha-Tanach). Von einem neuen Auszug sprechen auch 11,15–16, 43,16–21 und 51,9–11.
 - *Schluss und Brücke:* Kapitel 35 schließt die Reden des ersten Buchteils ab, so wie 12,6 und 27,13 frühere Teile abschließen, jedes Mal mit einem Blick nach Zion (Daʿat Mikra). Zugleich klingt schon Kapitel 40 an, wo ebenfalls eine Straße durch die Wüste gebaut wird. Dazwischen stehen die Erzählungen über Chiskijahu (36–39).
+- *Was hier noch fehlt:* Beuken vergleicht mit Kapitel 40. Dort zieht Gott selbst auf der Straße nach Zion, und „alles Fleisch“ sieht seine Herrlichkeit (40,3–5). Hier kommt er zwar, um zu retten (V. 4), aber auf der Straße gehen nur die Menschen, und seine Herrlichkeit sieht zuerst das öde Land. Kapitel 35 bereitet also vor, nimmt aber nicht vorweg.
+- *Kein Name, kein Datum:* Blenkinsopp fällt auf, dass weder Koresch noch der Fall Babels vorkommt, anders als in Kapitel 40–48. Er vergleicht 62,10–12. Auch dort gibt es eine Straße, Befreite und das Wort „heilig“. An beiden Stellen ist die Straße für ihn ein Bild: Sie führt in eine neue Zeit.
 
 **1–2 Wüste und Dürre freuen sich, die Steppe jubelt und blüht auf wie eine Lilie. Sie blüht und blüht und jubelt, ja, sie jauchzt und singt. Die Herrlichkeit des Libanon ist ihr geschenkt, die Pracht des Karmel und des Scharon. Sie sehen die Herrlichkeit des Ewigen, die Pracht unseres Gottes.**
 - *Was hört man?* Lauter Wörter für Freude: *jesusum* (יְשֻׂשׂוּם), „sie freuen sich“, *we-tagel* (וְתָגֵל), „sie jubelt“, *gilat we-rannen* (גִּילַת וְרַנֵּן), „jauchzen und singen“. Einige dieser Wörter stehen bis heute im Segen für Braut und Bräutigam (Daʿat Mikra).
@@ -24,14 +28,17 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Blumen sind ihr Festkleid: So Daʿat Mikra (vgl. Ps 65,13).
   - Man hört sie singen: Vielleicht ist es das Rauschen des Windes in neuen Bäumen (Daʿat Mikra).
   - Sie freut sich, dass die Schakale fort sind: So eine Erklärung Radaks. Die wilden Tiere sind ja nach Edom umgezogen.
-  - Beuken bemerkt: Zuerst freut sich die Natur, erst am Ende freuen sich die Menschen (V. 10). Sie macht es ihnen vor.
+- *Erst die Freude, dann die Blumen:* Beuken achtet auf die Folge der Verben: freuen, jubeln, blühen, blühen, jubeln, singen. Das Blühen steht innen, die Freude umschließt es. Die Natur macht den Menschen vor, was sie selbst erst am Ende tun: Sie freut sich (V. 10).
 - *Welche Blume ist es?* *Ka-chawazelet* (כַּחֲבַצָּלֶת), „wie eine *Chawazelet*“: Das Wort kommt sonst nur im Hohelied vor (Hld 2,1).
   - Die weiße Strandlilie: So Olam ha-Tanach und Daʿat Mikra. Sie blüht im Sand.
   - Die Narzisse: So Luzzatto nach alten Übersetzern.
   - Die Rose: So Alter. Er übersetzt so, weil es vertraut klingt, hält die Pflanze aber für ungewiss. Vorgeschlagen werden auch Krokus und Affodill.
 - *Die ganze Steppe eine Blume:* Es heißt nicht, dass hier und da etwas blüht. Die Steppe selbst blüht „*wie* eine Lilie“ (Daʿat Mikra).
 - *Drei Landschaften kommen zurück:* In 33,9 waren der Libanon, der Scharon und der Karmel verwelkt, und der Scharon glich der „Steppe“, *ka-arawa* (כָּעֲרָבָה). Jetzt bekommt die „Steppe“, *arawa* (עֲרָבָה), selbst deren Schönheit (Beuken, Daʿat Mikra).
-- *Woher hat sie ihren Glanz?* Zweimal stehen dieselben zwei Wörter. Der Libanon hat „Herrlichkeit“, *kewod* (כְּבוֹד), und der Karmel „Pracht“, *hadar* (הֲדַר). Dann heißen Gottes eigene Herrlichkeit und Pracht genauso. Die Wüste leuchtet, weil etwas von ihm auf sie fällt (Daʿat Mikra, Beuken).
+- *Zwei Erinnerungen in den Namen* (nach Beuken):
+  - „Wüste“, *midbar* (מִדְבָּר): In 32,15–16 hieß es, der Geist aus der Höhe mache sie fruchtbar und das Recht wohne darin. Daran knüpft der Anfang hier an.
+  - „Steppe“, *arawa* (עֲרָבָה): So heißt auch die Senke am Toten Meer, in der Sodom lag. Mit Sodoms Untergang war Edom in Kapitel 34 verglichen worden. Vielleicht ist die Steppe deshalb eigens genannt.
+- *Woher hat sie ihren Glanz?* Zweimal stehen dieselben zwei Wörter. Der Libanon hat „Herrlichkeit“, *kewod* (כְּבוֹד), und der Karmel „Pracht“, *hadar* (הֲדַר). Dann heißen Gottes eigene Herrlichkeit und Pracht genauso. Die Wüste leuchtet, weil etwas von ihm auf sie fällt (Daʿat Mikra, Beuken). Beuken ergänzt: Von Pflanzen sagt man diese Wörter kaum. Gott krönt damit den Menschen (Ps 8,6) und den König (Ps 21,6). Darum heißt es auch nicht, dass die Pracht wächst, sondern dass sie „geschenkt“ wird, *nittan* (נִתַּן).
 - *Wer sind „sie“, die ihn sehen?*
   - Die Wüste selbst: So Luzzatto, Daʿat Mikra und Beuken. Beuken findet das erstaunlich. Sonst sehen nur Menschen Gottes Herrlichkeit. Hier sieht das öde Land sie zuerst.
   - Die Heimkehrer oder die Bewohner Jerusalems: So Ibn Esra. Schon das Targum ergänzt „das Haus Israel“ und die Septuaginta „mein Volk“ (ὁ λαός μου).
@@ -43,12 +50,14 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Jeder, der es kann: So Luzzatto. Wer noch Kraft hat, soll sie weitergeben.
 - *Andere stark machen, selbst stark sein:* Raschi hört genau hin. In V. 3 heißt es *chasseku* (חַזְּקוּ), „macht *andere* stark“. In V. 4 heißt es *chisku* (חִזְקוּ), „seid *selbst* stark“. Zuerst hilft einer dem anderen, dann steht jeder auf eigenen Beinen.
 - *Hände, Knie, Herz:* Wer mutlos ist, spürt es im ganzen Körper. Die Hände, *jadajim rafot* (יָדַיִם רָפוֹת), können nichts mehr halten, die Knie, *u-wirkajim koschlot* (וּבִרְכַּיִם כֹּשְׁלוֹת), tragen nicht mehr. Ibn Esra fügt hinzu: Knie braucht man für den langen Weg.
+- *Mut wie vor einem Kampf:* „Schlaffe Hände“ hat man in der Bibel fast immer, wenn Krieg und Gefahr drohen, zum Beispiel beim Fall Babels (13,7). Beuken schließt daraus, dass auch die Heimkehr Kraft und Mut verlangt.
 - *Was ist ein „eilendes Herz“?* *Le-nimhare lew* (לְנִמְהֲרֵי־לֵב).
   - Es klopft vor Angst: So Daʿat Mikra und Olam ha-Tanach.
   - Es ist ungeduldig: So Raschi. Diese Menschen wollen die Erlösung sofort und leiden daran, dass sie auf sich warten lässt.
   - Es kann nicht glauben, dass so etwas geschieht: So Ibn Esra.
+  - Es sind die „Übereilten“ aus 32,4, *nimharim* (נִמְהָרִים): So verbindet Beuken die beiden Stellen, obwohl das Wort nicht genau dasselbe bedeutet. Dort wird den Führenden geholfen, hier den Schwachen.
 - *Dieselben Worte an Jehoschua:* „Sei stark und fest“ wurde ihm gesagt, bevor er ins Land zog, *chasak we-emaz* (חֲזַק וֶאֱמָץ, Jos 1,6). Hier kommen beide Verben wieder, *chasseku* (חַזְּקוּ) und *ammezu* (אַמֵּצוּ). Auch jetzt geht es um den Weg ins Land (Beuken).
-- *Warum gehört „Vergeltung“ zum Trost?* *Nakam* (נָקָם) heißt für den, der festgehalten wird: Der Mächtige behält nicht das letzte Wort (vgl. 34,8). Und der Satz bleibt nicht dabei stehen. Sein letztes Wort ist „er rettet euch“, *we-joschaachem* (וְיֹשַׁעֲכֶם; Beuken).
+- *Warum gehört „Vergeltung“ zum Trost?* *Nakam* (נָקָם) heißt für den, der festgehalten wird: Der Mächtige behält nicht das letzte Wort (vgl. 34,8). Und der Satz bleibt nicht dabei stehen. Sein letztes Wort ist „er rettet euch“, *we-joschaachem* (וְיֹשַׁעֲכֶם). Beuken liest den Vers als Übergang vom Dunklen zum Hellen. „Vergeltung“ blickt noch auf Edom. „Was Gott erstattet“, *gemul* (גְּמוּל), kann Strafe oder Lohn sein. Dann heißt es: „*Er selbst* kommt.“ Vergeltung ist also keine blinde Macht in der Geschichte. Sie gehört zu Gottes Kommen, und er kommt, um zu retten.
 - *„Seht, euer Gott!“* Fast derselbe Ruf steht am Anfang des zweiten Buchteils (40,9). Dort soll ihn Zion allen Städten Jehudas zurufen (Beuken).
 
 **5–6 Dann gehen den Blinden die Augen auf, und die Ohren der Tauben öffnen sich. Dann springt der Lahme wie ein Hirsch, und die Zunge des Stummen jubelt.**
@@ -57,6 +66,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Das Volk in der Verbannung: So Luzzatto. Es war blind für Gott und stumm, wenn man es beschimpfte. Raschi verweist auf 42,18, wo Israel selbst „blind und taub“ heißt.
   - Eine Übertreibung: So Olam ha-Tanach. Der Weg ist so leicht, dass sogar die Schwächsten ihn gehen.
 - *Der große Bogen im Buch:* Alles begann mit „Verklebe seine Augen“ (6,10). In 29,18 und 32,3 hieß es: Einmal werden sie wieder sehen. Hier geschieht es (Beuken, Daʿat Mikra). Daʿat Mikra zieht beides zusammen: Der Körper wird geheilt *und* die Einsicht.
+- *Warum auch Lahme?* In 29,18 waren es nur Blinde und Taube. Beuken erklärt den Zusatz mit dem Weg. Auch in Jer 31,8 sind unter den Heimkehrern „Blinde und Lahme“, *iwwer u-fisseach* (עִוֵּר וּפִסֵּחַ). Sie stehen für alle, denen die Reise am schwersten fällt. Nun haben gerade sie einen Vorsprung: Der eine springt, der andere stimmt den Jubel an.
 - *Zwei Paare:* Blinde, *iwrim* (עִוְרִים), und Taube, *chereschim* (חֵרְשִׁים), nehmen nichts auf. Lahme, *pisseach* (פִּסֵּחַ), und Stumme, *illem* (אִלֵּם), können nicht antworten. Zuerst können die Menschen also wieder wahrnehmen, was um sie herum geschieht. Dann können sie selbst losgehen und reden (nach Daʿat Mikra).
 - *Zwei Verben, die fast gleich klingen:* Augen „gehen auf“, *tippakachna* (תִּפָּקַחְנָה), und Ohren „öffnen sich“, *tippatachna* (תִּפָּתַחְנָה). Ein einziger Laut ist anders (Daʿat Mikra).
 - *Warum gleich springen?* Gehen hätte gereicht. Aber der Lahme springt, *jedalleg* (יְדַלֵּג), wie ein Hirsch über Hindernisse. Vielleicht tanzt er auch (Daʿat Mikra).
@@ -64,6 +74,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 
 **6b–7 Denn Wasser bricht in der Wüste hervor und Bäche in der Steppe. Die flimmernde Glut wird zum Teich, der durstige Boden zu sprudelnden Quellen. Wo Schakale lagerten, ist ein Platz für Schilf und Binsen.**
 - *Warum „denn“?* Das Wasser, *majim* (מַיִם), gehört zum Jubel des Stummen: Er singt, weil es fließt. Daʿat Mikra erinnert an das Brunnenlied der Wüstenzeit (Num 21,17). Es könnte aber auch heilendes Wasser sein.
+- *Wasser, das nicht mehr droht:* Bisher war Wasser im Buch meist ein Bild für Gericht, etwa der Strom Assyriens (8,7) oder die Flut in 28,17. Selten stand es für Segen (12,3; 30,25). Ab Kapitel 41 ist es vor allem ein Zeichen dafür, dass Gott hilft. Unser Vers gehört schon zu dieser neuen Sprache (Beuken).
 - *Was ist* scharaw*?* *Ha-scharaw* (הַשָּׁרָב) ist die Gluthitze.
   - Eine Luftspiegelung: So Luzzatto, Blenkinsopp und manche bei Daʿat Mikra. Ein ähnliches Wort hat im Arabischen diesen Sinn. In der Mittagshitze sieht der Sand von fern aus wie ein See. Luzzatto zitiert einen Bericht von Napoleons Soldaten in Ägypten: Nichts macht den Durst so quälend wie dieses Bild von Wasser, das keines ist. Dann verspricht der Vers etwas Großes: Was bisher immer nur Täuschung war, ist diesmal wirklich da.
   - Der glühende Boden: So Alter.
@@ -84,6 +95,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 - *Wer ist „der Unreine“?* *Tame* (טָמֵא).
   - Der Feind: So Ibn Esra und Daʿat Mikra. Niemand überfällt die Reisenden.
   - Wer den Tempel nicht betreten dürfte: So Daʿat Mikra als zweite Bedeutung. Der ganze Weg ist schon wie der Tempelberg.
+  - Was man zurücklassen muss: So Beuken. „Unrein“ heißen im Buch die Götzenbilder (30,22), die Lippen des Propheten und des Volkes (6,5) und das Land der Verbannung (52,11). Nichts davon kommt mit auf den Weg zur heiligen Stadt.
 - *Was ist mit den „Toren“?* *Ewilim* (אֱוִילִים). Der Satz ist sehr knapp. Alter hält ihn für beschädigt.
   - Auch wer sich nicht auskennt, findet hin: So Luzzatto und Daʿat Mikra. So gerade ist der Weg. Radak betont: Gemeint sind nicht Dumme, sondern Leute, die das Reisen nicht gewohnt sind.
   - Toren laufen dort nicht herum: So Beuken und Alter. Dann schließt der Vers sie aus, wie den Unreinen. Beuken denkt an die „törichten“ Fürsten Ägyptens (19,11–13) und an alle, die ihre Rettung dort suchten. Wer nach Ägypten will, ist hier falsch.
@@ -98,6 +110,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
   - Luzzatto verweist auf Esra. Als dieser mit den Heimkehrern loszog, bewahrte Gott sie „vor Feind und Hinterhalt auf dem Weg“ (Esr 8,31).
 - *Dreimal „nicht“, dann „aber“:* Kein Löwe, kein Raubtier, keines gefunden. Dann ist die Straße frei, und Menschen kommen, *we-halchu geulim* (וְהָלְכוּ גְּאוּלִים).
 - *Wer sind „Befreite“?* *Geulim* (גְּאוּלִים) kommt aus dem Familienrecht. Wer in fremde Hände geraten war, den löste ein naher Verwandter aus (Lev 25,48). Das Wort erscheint hier zum ersten Mal in diesem Buch. Ab Kapitel 41 heißt Gott immer wieder „dein Erlöser“ (Beuken; siehe zu 41,14).
+- *Und wer sind die „Freigekauften“?* *U-feduje* (וּפְדוּיֵי, V. 10) stammt aus dem Handel: Man bekommt einen Menschen oder eine Sache gegen einen Preis. Bei Gott ist von keinem Preis mehr die Rede, nur von Befreiung. Beuken hört in den beiden Wörtern zusammen einen Streit zwischen zwei Seiten. Eine fremde Macht hält Israel fest und hat kein Recht dazu. Gott hat ein Recht auf sein Volk, denn er steht ihm nahe wie ein Verwandter.
 
 **10 Die vom Ewigen Freigekauften kehren zurück und kommen nach Zion mit Jubel, ewige Freude über ihrem Haupt. Wonne und Freude holen sie ein, und Kummer und Seufzen fliehen.**
 - *Was ist „Freude auf dem Kopf“?* *Simchat olam al roscham* (שִׂמְחַת עוֹלָם עַל־רֹאשָׁם).
@@ -109,6 +122,7 @@ Eben war ein Land verbrannt, jetzt blüht eine Wüste (V. 1–2). Müden Mensche
 - *Eine Verfolgungsjagd:* Auf Reisen holt einen sonst der Feind ein. Hier holt die Freude die Menschen ein, *jassigu* (יַשִּׂיגוּ), und die Traurigkeit läuft davon, *we-nasu* (וְנָסוּ). Daʿat Mikra sagt es im Bild der Straße: Unterwegs begegnen ihnen nur noch Wonne und Freude.
   - Man kann auch umgekehrt lesen: Die Menschen laufen der Freude nach und erreichen sie (bei Ibn Esra).
 - *Der Kreis schließt sich:* Am Anfang jubelte die Wüste, *we-rannen* (וְרַנֵּן, V. 2), dann der Stumme, *we-taron* (וְתָרֹן, V. 6), und nun die Heimkehrer, *be-rinna* (בְּרִנָּה). Auch „Wonne“, *sason* (שָׂשׂוֹן), nimmt das erste Wort des Kapitels auf, *jesusum* (יְשֻׂשׂוּם, V. 1; Alter, Beuken).
+- *Zum ersten Mal „zurück nach Zion“:* „Zurückkehren“ hieß im Buch bisher, zu Gott umzukehren (1,27; 6,10). Jetzt kehren Menschen auch zu dem Ort zurück. Dass man sich auf den Weg nach Zion macht, kennt man vom Anfang des Buches. In 2,3 „gehen“ die Völker dorthin, *we-halchu* (וְהָלְכוּ), mit demselben Wort wie die Befreiten in V. 9 (Beuken).
 - *Dieser Vers steht zweimal:* Fast wörtlich kommt er in 51,11 wieder. Radak gibt sogar eine Merkhilfe für die winzigen Unterschiede. Hier heißt es *jassigu we-nasu* (יַשִּׂיגוּ וְנָסוּ), dort *jassigun nasu* (יַשִּׂיגוּן נָסוּ).
 - *Auch die Toten der Wüste:* Rabbi Schimon ben Menasja bezieht den Vers auf das Geschlecht, das nach dem Auszug in der Wüste starb. Auch sie werden noch nach Zion kommen (Sanhedrin 110b).
 - *Und dann?* Das Kapitel endet mit der Ankunft in Zion. Im nächsten Kapitel steht dort ein assyrisches Heer (36,1–2). Damit beginnt nach langen Reden in Versen eine Erzählung.

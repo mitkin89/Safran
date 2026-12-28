@@ -21,6 +21,7 @@ BOOKS = {
     'I Kings': 'KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan, Helfgot und Leibtag (Entwurf, noch nicht redigiert)',
     'II Kings': 'KI-Zusammenfassung aus Daʿat Mikra, Alex Israel, Alter, Olam ha-Tanach, Cogan und Tadmor, Helfgot und Leibtag (Entwurf, noch nicht redigiert)',
     'Isaiah': 'KI-Zusammenfassung aus Daʿat Mikra, Alter, Olam ha-Tanach, Beuken, Berges, Blenkinsopp, Lau und Bin-Nun, Luzzatto und Helfgot (Entwurf, noch nicht redigiert)',
+    'Jeremiah': 'KI-Zusammenfassung aus Daʿat Mikra, Lundbom, Maier, Alter, Olam ha-Tanach und Lau (Entwurf, noch nicht redigiert)',
 }
 
 

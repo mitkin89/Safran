@@ -5,24 +5,34 @@ d092842def	aufbau
 603ab280b1	hist
 1157e41354	hist
 8bfaf62c9a	hist
-76f536f4e4	hist
+385f32002f	hist
+9a60f7d288	ethik
 4c277504f9	aufbau
 1e0bfbebde	
 ad3e84c646	aufbau
 a9cdb18406	ethik
 39118a0b3c	sprache,ethik
 5e9a0a33a9	aufbau
+72464410e9	tradition
+e7bcd73390	tradition
+7595a89332	ethik
 e8e67a02bd	ethik,frage
 2b73c761cc	ethik
 53f86669da	
 b09b63ff46	hist
 9791036ef6	prophetie
+e2d221534c	ethik
 07818082b1	ethik,sprache
 71e237d7ea	text
 024d1136c6	aufbau
 62818bb3fa	aufbau
 1b17729b8d	sprache
 74c83013d2	aufbau
+6bcab70391	aufbau
+ef1b45e7a6	
+3a4e71ef51	
+f210cb8a65	
+4911e322f0	
 a884aaadf7	sprache
 a5d4ac7d2a	sprache
 f13245d643	text
@@ -35,10 +45,12 @@ c169241a00
 9c9866db6b	
 51a868022f	
 9d3bc5fad2	aufbau
+b50801edab	aufbau,tradition
 f870332c38	orient
 4f1838e9e2	krieg
 453f937f27	
 f922b8b1f6	aufbau
+33291f6168	orient,ethik
 76df774ed5	sprache,ort
 248d097be3	aufbau
 a0547bdf04	
@@ -72,19 +84,21 @@ d030230c42
 150d5b9fe7	orient
 b575dadb52	orient
 72aa82f44e	orient
-b99df55559	aufbau
+c3512ee9d7	orient,ethik
+98554324d2	aufbau
 eb123bde24	antwort
 5030efc487	antwort
 bdfde0ab30	antwort
 9207e77704	antwort
 472d23365d	antwort
+22e3b2c02d	
 d4e08c78d5	sprache
 29b9d81034	sprache
 54e95e7672	sprache
 42f7246ff1	aufbau
 9d37638ece	
 51c830891a	orient
-40ab5f03ff	aufbau
+55d333c286	ethik,aufbau
 5352cda096	sprache
 054db541b7	orient,ort
 be78f4d76f	
@@ -94,6 +108,7 @@ bef4613553	orient
 7e94473f70	midrasch
 6491c2a8fc	midrasch,ethik
 c8588389bc	aufbau
+79f0881105	ethik
 e6e4fa9c1d	midrasch,ethik
 e28cecc554	
 1ead5d3036	aufbau
@@ -104,9 +119,10 @@ a874a49486
 a662b854d2	sprache
 ca4323f63c	arch,sprache
 bb52f872dc	
+7e62235783	
 530b12785e	arch
 a4f36b0e57	
-75b666d880	hist
+7a0e5ba557	sprache
 822a9da582	midrasch
 33df24a91a	
 2226ec0f81	sprache
@@ -147,6 +163,8 @@ ac010b29f7	aufbau
 4288ebbaf7	
 2b77f7b67b	hist
 3f4ee9bea9	ethik
+35a4b21046	aufbau
+f94652aefe	sprache
 e5eaedc98e	hist
 b6479f1d98	aufbau
 c8df18ce35	sprache
@@ -167,6 +185,7 @@ bf8c907982	hist
 3708b4686b	hist
 e714c86b0b	midrasch,prophetie
 21d5583f42	hist
+86d567a74e	hist
 26667e80b1	
 614e7ebf92	aufbau
 cb88b2eb94	wunder

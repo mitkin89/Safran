@@ -1,13 +1,16 @@
 # Jeschajahu 24 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Blenkinsopp; J. N. Oswalt; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die ganze Erde. Gott leert sie aus wie ein Gefäß, und alle Unterschiede zwischen den Menschen fallen (V. 1–6). Die Musik verstummt, die Stadt liegt in Trümmern (V. 7–13). Von den Rändern der Welt hört man plötzlich Gesang, aber der Prophet kann nicht mitsingen (V. 14–16). Fallen schnappen zu, die Erde taumelt und stürzt (V. 17–20). Am Ende steht nur noch einer fest: der König auf dem Berg Zion (V. 21–23).
 
 - *Was sind die Kapitel 24 bis 27?* Ein eigener Block, in dem sich zwei Dinge abwechseln: Bilder vom Untergang und Lieder des Dankes.
   - Der Abschluss der Völkersprüche: So Daʿat Mikra. Auf zehn Sprüche über einzelne Völker folgt, wie ein Anhang, einer über alle Völker zusammen. Als Feind wird nur Moab noch einmal mit Namen genannt (25,10). Auch Blenkinsopp liest es so: Was in 13 bis 23 einzelnen Städten geschah, war das Vorspiel.
+  - Das große Finale: So der christliche Ausleger John N. Oswalt nach Franz Delitzsch. Wie der Schluss eines Musikstücks nimmt der Block die Themen von vorher auf und steigert sie. In Kapitel 13–23 standen die Völker vorn, und man konnte meinen, Gott antworte nur auf sie. Jetzt steht Gott vorn. Er handelt, und die Völker antworten.
+  - Alte Worte, neu gesagt: Was der Prophet über einzelne Völker sprach, gilt jetzt allen. Der verstummte Weinberg gehörte erst Moab (16,10; hier V. 7–9). Die abgeernteten Oliven waren erst das Bild für Israel (17,6; hier V. 13). „Der Treulose übt Verrat“ stand im Spruch über Babel (21,2; hier V. 16). Darauf weist Blenkinsopp hin.
   - Verlust und Heimkehr: Der Block beginnt damit, dass Gott die Bewohner der Erde zerstreut (V. 1). Er schließt damit, dass die Verlorenen nach Jerusalem kommen (27,13). Was am Anfang zerbricht, wird am Ende heil (Daʿat Mikra).
   - Zwei Städte: Immer wieder ist von einer Stadt ohne Namen die Rede, die zerstört wird (V. 10; 25,2; 26,5; 27,10). Ihr steht eine andere gegenüber, die starke Stadt mit den offenen Toren (26,1–2). Um dieses Gegenüber dreht sich für Blenkinsopp alles.
+  - Zwei Arten von Liedern: Zum Gegensatz der Städte kommt nach Oswalt ein Gegensatz der Lieder. Die Trinklieder verstummen (V. 8–9; 25,5). Dafür hört man Lieder, die keinen Wein brauchen (V. 14–16; 26,1.19; 27,2). Ihre Freude kommt aus dem Vertrauen und hängt nicht davon ab, wie gut die Ernte war.
   - Sieben Mal „an jenem Tag“: Die Worte *ba-jom ha-hu* (בַּיּוֹם הַהוּא) stehen in 24,21; 25,9; 26,1; 27,1; 27,2; 27,12 und 27,13. So hält eine Formel die vier Kapitel zusammen.
 - *Welche Stadt ist gemeint, und wann soll das alles geschehen?* Darüber wird seit dem Mittelalter gestritten.
   - Die Verbannung Israels: So Raschi. Der Prophet sagt dem Volk: Ehe der Trost kommt, von dem ich sprach, müsst ihr durch großes Leid.
@@ -18,7 +21,10 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
 - *Warum fehlen Name und Datum?* Vielleicht mit Absicht. Erst der allerletzte Vers nennt Assyrien und Ägypten, und auch das nur als Länder der Verbannung (27,13). Darum konnte jede Zeit ihre eigene Unterdrückerstadt darin erkennen (Blenkinsopp). Olam ha-Tanach gibt zu: Wer das Kapitel genau datiert, stützt sich vor allem auf sein Gefühl.
 - *„Jesaja-Apokalypse“?* So nennen viele Forscher die vier Kapitel. Eine Apokalypse enthüllt den geheimen Fahrplan der letzten Zeit, wie in den Gesichten des Buches Daniel. Manches passt dazu: gefangene Himmelsmächte (V. 22), das Ende des Todes (25,8), auferstehende Tote (26,19).
   - Darum halten viele Forscher, auch Alter und Blenkinsopp, den Text für jünger als Jeschajahu.
-  - Olam ha-Tanach nennt Gegengründe. Es fehlt gerade das Typische: Kein Engel erklärt etwas, keine Zeitalter werden gezählt, es gibt keine feste Reihenfolge. Also muss man die Kapitel Jeschajahu nicht absprechen. Auch Blenkinsopp hält den Namen „Apokalypse“ für irreführend. Mehr zur Verfasserfrage steht bei Kapitel 40.
+  - Olam ha-Tanach nennt Gegengründe. Es fehlt gerade das Typische: Kein Engel erklärt etwas, keine Zeitalter werden gezählt, es gibt keine feste Reihenfolge. Also muss man die Kapitel Jeschajahu nicht absprechen. Oswalt fügt hinzu: Gott siegt hier *in* der Geschichte und nicht erst jenseits der Zeit. Auch Blenkinsopp hält den Namen „Apokalypse“ für irreführend. Mehr zur Verfasserfrage steht bei Kapitel 40.
+- *Wie gut sind die Gründe für ein spätes Datum?* Oswalt hält sie für schwach. Er behauptet nicht, dass jedes Wort in genau dieser Reihenfolge von Jeschajahu stammt. Ihm liegt daran, dass man die vier Kapitel als Ganzes liest, denn so haben sie ihre Kraft.
+  - Ein Kreisschluss: Die Hoffnung auf Leben nach dem Tod (25,8; 26,19) gilt vielen als spät, also müsse auch der Text spät sein. Aber woher weiß man, dass sie spät ist? Leicht setzt man voraus, was man beweisen will. Mehr dazu steht zu 26,19.
+  - Kein Name, kein Datum: Man hat die zerstörte Stadt in Ninive, Babel oder Schomron gesucht. Keiner der Vorschläge hat sich durchgesetzt. Die Zerstörung Schomrons im Jahr 107 v., an die B. Duhm dachte, scheidet aus, denn die große Jesajarolle ist älter und enthält die Kapitel schon.
 - *Man muss es hören:* Olam ha-Tanach findet kaum ein anderes Stück im Buch, in dem Klang und Inhalt so gut zusammenpassen.
   - Gleiche Wurzeln prallen aufeinander, etwa in V. 3, 16, 19 und 20. Ähnlich klingende Wörter stehen dicht beieinander, etwa in V. 1, 4, 6 und 17.
   - Das Wort „Erde“, *erez* (אֶרֶץ), kehrt sechzehnmal wieder. Es wird herumgeworfen wie die Erde selbst.
@@ -30,6 +36,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
   - Die Erde wird menschenleer: So Olam ha-Tanach.
   - Die Erde bebt: So Daʿat Mikra. In *bokek* (בּוֹקֵק) klingt vielleicht *bokea* (בּוֹקֵעַ) mit, „spaltend“. Es entstehen Risse im Boden. „Er entstellt ihr Gesicht“, *we-iwwa faneha* (וְעִוָּה פָנֶיהָ): Häuser stürzen ein, Bäume werden entwurzelt, die Oberfläche sieht anders aus als vorher.
 - *Ist die Erde gemeint oder nur das Land Israel?* *Erez* (אֶרֶץ) kann beides heißen. Raschi denkt an das Land Israel. Alter entscheidet sich für die Erde. Sein Beweis steht in V. 4: Dort ist das Gegenstück *tewel* (תֵּבֵל), und das heißt immer „die bewohnte Welt“.
+- *Warum klingt es nach Jehuda, wenn die ganze Erde gemeint ist?* Entweihtes Land, gebrochener Bund, ein kleiner Rest: So sprechen die Propheten sonst von Israel. Oswalt sieht darin eine Absicht. Wie Gott mit Israel umgeht, so geht er mit der ganzen Welt um. Was er von dem einen Volk erwartet, erwartet er im Grunde von allen.
 - *„Er zerstreut“:* *We-hefiz* (וְהֵפִיץ) erinnert an den Turm von Babel. Dort zerstreute Gott die Menschen über die ganze Erde, *wa-jafez* (וַיָּפֶץ, Gen 11,8). Blenkinsopp findet in diesem Kapitel noch mehr aus den ersten Seiten der Tora: den ewigen Bund (V. 5), die Fenster des Himmels (V. 18) und die Leere, *tohu* (תֹּהוּ, V. 10). Es ist, als liefe die Schöpfung rückwärts.
 
 **2 Dann geht es dem Volk wie dem Priester, dem Knecht wie seinem Herrn, der Magd wie ihrer Herrin, dem Käufer wie dem Verkäufer, dem Verleiher wie dem Borger, dem Gläubiger wie seinem Schuldner.**
@@ -44,6 +51,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
   - Dem Feind ist es egal: So erklärt es ein Zusatz in Raschis Kommentar. Unterwegs trägt sonst der Knecht dem Herrn das Gepäck. In einer Kolonne von Gefangenen laufen beide gleich.
   - Geschäfte verlieren ihren Sinn: Wer gekauft hat, braucht sich nicht zu freuen, und wer verkaufen musste, nicht zu trauern. Beide haben morgen nichts mehr (ebenda). Schulden wird niemand mehr bezahlen (Daʿat Mikra).
 - *Woher kommt der Anfang?* „Dem Volk wie dem Priester“ steht genauso bei Hoschea (Hos 4,9). Dort galt es für Israel. Hier wird es zum Anfang einer langen Reihe, die alle Menschen einschließt (nach Blenkinsopp).
+- *Warum fehlt der König?* Manche schließen daraus, dass es keinen König mehr gab, der Text also aus der Zeit nach der Verbannung stammt. Oswalt hält dagegen: Auch der Vers bei Hoschea nennt keinen König, und Hoschea lebte ganz sicher in der Königszeit.
 - *Auch anderswo gefürchtet:* Eine ägyptische Klage beschreibt die verkehrte Welt so: Arme besitzen auf einmal Schätze, und vornehme Damen lesen Ähren auf (die Mahnworte des Ipuwer, bei Blenkinsopp). Jeschajahu selbst malte Ähnliches für Jerusalem (3,4–7). Dort tauschten Oben und Unten die Plätze. Hier gibt es kein Oben und Unten mehr.
 
 **3 Leer, völlig leer wird die Erde, geraubt, völlig ausgeraubt. Denn der Ewige hat dieses Wort gesprochen.**
@@ -52,6 +60,7 @@ Bis Kapitel 23 sprach der Prophet über einzelne Völker. Jetzt geht es um die g
 
 **4 Es trauert und welkt die Erde, es verkümmert und welkt die Welt, es verkümmern die Hohen im Volk der Erde.**
 - *Eine Pflanze ohne Wasser:* Drei Verben malen, wie etwas Lebendiges schlaff wird: *awla* (אָבְלָה), „sie trauert, verdorrt“, *nawla* (נָבְלָה), „sie welkt“, und *umlela* (אֻמְלְלָה), „sie verkümmert“. Die ersten beiden unterscheiden sich nur durch einen Laut. Die Erde ist zugleich ein Feld und eine Trauernde.
+- *Wer lässt es nicht regnen?* Die Nachbarvölker erzählten von einem Gott der Fruchtbarkeit, der in der Trockenzeit stirbt, und sie trauerten um ihn (vgl. Ez 8,14). Oswalt vermutet, dass der Vers darauf anspielt. Hier kämpft aber nicht der Tod gegen das Leben. Dürre und Fülle kommen beide von demselben Gott, und entschieden wird im Herzen der Menschen: Hochmut oder Vertrauen.
 - *Wer sind „die Hohen“?* *Merom am ha-arez* (מְרוֹם עַם־הָאָרֶץ) sind die Vornehmen. Warum trifft es gerade sie? Daʿat Mikra zählt drei Gründe auf: Mit der Ordnung endet ihre Macht. Plünderer kommen zuerst zu den Reichen. Und bei einem Beben fallen die hohen Paläste am leichtesten.
 - *Eine andere Lesart:* In der großen Jesajarolle steht „die Höhe der Erde“, und über der Zeile ist „Volk“ nachgetragen. Blenkinsopp liest „mit der Erde“, *im ha-arez*, statt „Volk der Erde“, *am ha-arez*. Ohne Vokale schreibt man beides gleich (עם הארץ). Dann verkümmert der Himmel zusammen mit der Erde.
 
@@ -61,7 +70,7 @@ Hier steht der Grund für alles.
   - Die Erde betrügt zurück: So Raschi. Er hört im Wort den „Heuchler“. Es wächst Halm, aber keine Ähre, es wächst eine Ähre, aber es ist kein Korn darin.
   - Wie eine zerbrochene Ehe: So Daʿat Mikra. Das Verb kann auch Untreue bedeuten. Zwischen den Menschen und dem Boden bestand ein Bund: Sie halten ihn rein, und er trägt und ernährt sie. Die einen haben ihn gebrochen, also hält auch der andere nicht mehr. Er gibt keine Ernte und bietet nicht einmal mehr festen Stand.
 - *Welcher „ewige Bund“?* *Berit olam* (בְּרִית עוֹלָם).
-  - Der Bund mit Noach: Dort stehen dieselben zwei Worte (Gen 9,16). So Olam ha-Tanach und Blenkinsopp, als Möglichkeit auch Daʿat Mikra. Sein Kern ist das Verbot, Blut zu vergießen (Gen 9,5–6). Gott hatte versprochen, keine Flut mehr zu schicken. In V. 18 gehen die Fenster des Himmels wieder auf.
+  - Der Bund mit Noach: Dort stehen dieselben zwei Worte (Gen 9,16). So Olam ha-Tanach und Blenkinsopp, als Möglichkeit auch Daʿat Mikra. Sein Kern ist das Verbot, Blut zu vergießen (Gen 9,5–6). Gott hatte versprochen, keine Flut mehr zu schicken. In V. 18 gehen die Fenster des Himmels wieder auf. Blenkinsopp erklärt, wie das zusammenpasst: Der Prophet liest die Gebote an Noach als Bedingung. Wird überall Blut vergossen, gilt auch das Versprechen nicht mehr.
   - Die Grundregeln, die jeder kennt: So Ibn Esra. Er denkt an das, was der Verstand allen Menschen sagt. Luzzatto spricht von den Pflichten, die ein Mensch dem anderen schuldet, einfach weil er ein Mensch ist.
   - Die Tora: So Raschi, der den Abschnitt auf Israel bezieht. Luzzatto wendet ein, dass die Tora Mosches nie einfach „Weisungen“, *torot* (תוֹרֹת), in der Mehrzahl und ohne Zusatz heißt. Eine der Rollen aus Qumran hat hier allerdings die Einzahl, „Weisung“.
   - Brüderlichkeit: So Radak. Die Völker haben Israel in der Verbannung weit härter behandelt, als ihnen zustand, obwohl manche mit ihm verwandt waren.
@@ -73,7 +82,7 @@ Hier steht der Grund für alles.
   - Sie verdorren oder verbrennen: So Ibn Esra.
   - Sie werden bleich: So Alter nach der großen Jesajarolle, die einen Buchstaben mehr hat, *chawru* (חורו). Zum Schrecken passe Blässe besser als Hitze.
   - Sie werden arm: So übersetzt die Septuaginta (πτωχοὶ ἔσονται).
-- *Bleibt jemand?* Ja, *enosch misar* (אֱנוֹשׁ מִזְעָר), „wenige Menschen“. Der Rest, das große Thema dieses Propheten (siehe zu 4,3), gilt hier für die ganze Menschheit.
+- *Bleibt jemand?* Ja, *enosch misar* (אֱנוֹשׁ מִזְעָר), „wenige Menschen“. Der Rest, das große Thema dieses Propheten (siehe zu 4,3), gilt hier für die ganze Menschheit. Blenkinsopp hört darin auch das Gegenteil des Segens an Noach: „Seid fruchtbar und mehrt euch und füllt die Erde“ (Gen 9,1).
 
 **7 Es trauert der junge Wein, der Weinstock verkümmert, es seufzen alle, die frohen Herzens waren.**
 - *Warum so viel über Wein?* Von hier bis V. 11 kommt er immer wieder vor.
@@ -99,6 +108,7 @@ Hier steht der Grund für alles.
   - Sie heißt nach dem, was aus ihr wird: So Raschi. Als sie zerbrach, wurde sie leer.
   - Sie heißt nach dem, was in ihr war: So Ibn Esra und Daʿat Mikra. Ihre Bewohner liefen nichtigen Dingen nach.
   - Sie heißt nach dem Chaos: So Blenkinsopp. Wo alles gleich ist wie in V. 2, bricht jede Ordnung zusammen.
+  - Vielleicht beides, vorher und nachher: So Oswalt nach Delitzsch. Die Stadt lebte davon, Gottes Ordnung umzustoßen. Nun fällt sie selbst in die Unordnung zurück, die vor der Schöpfung war. Oswalt nennt *tohu* ein Lieblingswort des Propheten: Elfmal steht es in diesem Buch, nur neunmal in der übrigen Bibel.
 - *Welche Stadt?* Der Prophet sagt es nicht, und Alter spottet freundlich, die Suche nach der „vergeblichen Stadt“ sei selbst vergeblich geblieben. Daʿat Mikra versteht darunter alle Großstädte der Welt: Je mehr Menschen, desto mehr Unrecht.
 - *Wer hat die Häuser verschlossen?* Vielleicht versperren Trümmer die Türen. Oder es ist einfach niemand mehr da, der öffnen könnte (Daʿat Mikra).
 - *Wie bei Tyrus:* Fast mit denselben Worten hieß es dort, es gebe „kein Haus mehr, keine Einfahrt“, *mi-bajit mi-bo* (מִבַּיִת מִבּוֹא, 23,1). Hier steht *kol bajit mi-bo* (כָּל־בַּיִת מִבּוֹא). Was einer Stadt geschah, geschieht nun überall (nach Daʿat Mikra).
@@ -132,7 +142,7 @@ Das ist wohl das Lied der Geretteten selbst (Daʿat Mikra).
 - *Ein Brauch am Rand:* Weise fanden hier die Lichter, mit denen man Synagogen festlich erleuchtet. Daʿat Mikra führt es an und sagt dazu, dass es nicht der einfache Sinn ist.
 
 **16 Vom Saum der Erde hören wir Gesänge: „Herrlichkeit dem Gerechten!“ Ich aber sage: Ich vergehe, ich vergehe, weh mir! Treulose üben Verrat, ja, Verrat üben die Treulosen.**
-- *Warum singt der Prophet nicht mit?* Die Welt jubelt, und er stöhnt. Er sieht, was die Sänger nicht sehen: Es ist noch nicht vorbei. Solange so viel Treulosigkeit herrscht, kommt noch Schweres (Daʿat Mikra). Blenkinsopp urteilt schärfer: Der Prophet traut den Jubelnden selbst nicht.
+- *Warum singt der Prophet nicht mit?* Die Welt jubelt, und er stöhnt. Er sieht, was die Sänger nicht sehen: Es ist noch nicht vorbei. Solange so viel Treulosigkeit herrscht, kommt noch Schweres (Daʿat Mikra). Blenkinsopp urteilt schärfer: Der Prophet traut den Jubelnden selbst nicht. Oswalt hält den Gesang dagegen für echt. Der Prophet weiß, dass dieser Tag kommt. Er sieht aber auch, wie viel Verrat und Raub vorher noch geschieht. So erschrickt auch Daniel über das, was er schaut, obwohl es gut endet (Dan 7,28; 8,27).
 - *Wer ist „der Gerechte“?* *Zewi la-zaddik* (צְבִי לַצַּדִּיק).
   - Gott, der kommt, um gerecht zu richten: So Daʿat Mikra.
   - Die Gerechten unter den Menschen: So Olam ha-Tanach. Blenkinsopp hält dagegen, *zaddik* (צַדִּיק) bedeute hier wohl „der Siegreiche“, und das sei Gott.
@@ -189,4 +199,5 @@ Das ist wohl das Lied der Geretteten selbst (Daʿat Mikra).
 - *Wer sind die „Ältesten“?* *Sekenaw* (זְקֵנָיו), „seine Ältesten“. Ein König zeigt sich im Kreis seiner Ratgeber (Daʿat Mikra). Man denkt an den Sinai: Dort sahen Mosche, Aharon und siebzig Älteste etwas von Gottes Glanz, und danach aßen und tranken sie (Ex 24,9–11). Auch hier folgt ein Festmahl (25,6; Blenkinsopp).
 - *Dieselbe Folge bei Joel:* Auch dort werden Sonne und Mond dunkel, und danach gibt es Rettung auf dem Berg Zion und in Jerusalem (Joel 3,3–5; Olam ha-Tanach).
 - *Was bleibt also stehen?* Das ist der Bogen des Kapitels: Erde, Himmel, Könige und Sterne wanken. Fest ist nur einer (Olam ha-Tanach). Und er regiert nicht irgendwo über den Trümmern, sondern in einer Stadt, die man auf der Karte findet.
+- *Der König aus Kapitel 6:* Oswalt wundert sich nicht, dass dieses Buch so oft von Gott als König spricht. Bei seiner Berufung hatte Jeschajahu gesagt: „Den König, den Ewigen der Heerscharen, haben meine Augen gesehen“ (6,5). Blenkinsopp sieht darin auch ein Gegenbild zu Weltreichen wie Assyrien und Babel, so wie der Stadt ohne Namen die Stadt Gottes gegenübersteht.
 - *Eine andere Lesart:* Die Septuaginta las andere Vokale. Aus dem Mond wurde ein „Ziegel“, *lewena* (לְבֵנָה), und aus der Sonne eine „Mauer“, *choma* (חוֹמָה). Bei ihr „schmilzt der Ziegel, und die Mauer fällt“ (τακήσεται ἡ πλίνθος καὶ πεσεῖται τὸ τεῖχος).

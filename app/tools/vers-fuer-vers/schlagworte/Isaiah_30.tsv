@@ -14,8 +14,12 @@ ee2fbfabe8	krieg,prophetie
 a5853b997f	aufbau
 76040d2b22	aufbau
 e73eeb4b23	aufbau
+e07c79c29a	aufbau
+d3b0adda1d	
+b21b5fa060	
 40d4433f3d	aufbau,sprache
 35f69656f1	sprache
+2ccd9d6a16	ethik
 717bbfd96b	sprache
 a7b7883575	sprache
 bc2ffb5ae3	sprache,text
@@ -25,6 +29,7 @@ f2f0550639	sprache
 9f700b84d2	
 75958e7d8d	
 befb2c1f9b	ethik
+1dc46d3420	hist
 603052e2b2	prophetie
 f9404ae4e2	prophetie
 4bdf1ac9d8	
@@ -58,6 +63,7 @@ dd8537f2ce	sprache
 02d0148b64	sprache,orient
 9299587124	sprache
 b4d3fee1ad	sprache
+5d9c336bff	orient
 cfee716148	aufbau
 f046d7fec7	text
 3957ca70ba	antwort,halacha
@@ -77,6 +83,8 @@ f686ec2097	sprache,ethik
 1bcb1ec6b2	ethik
 5efb292360	prophetie
 20ef09f8b0	aufbau
+b95274c90e	prophetie
+9a17fa3bea	prophetie
 e8c7382e5b	sprache
 36cc25ba0e	ethik,sprache
 d9139c1365	midrasch,hist
@@ -84,6 +92,7 @@ d9139c1365	midrasch,hist
 9cdef2775f	
 cfcd2f3bd7	
 79fbf6a9f0	aufbau,sprache
+166bff8d7d	aufbau
 e44b5d5018	aufbau
 13665e1db8	ethik
 558fd58672	aufbau
@@ -106,6 +115,7 @@ c2783ee085	sprache
 a3a17e8912	sprache
 b589f8a3a8	sprache
 146e83741b	ethik
+b89a0e006d	ethik,aufbau
 f103c4cabd	ethik,frage
 127a5e0d4f	aufbau
 fa98ec1c2c	sprache
@@ -125,6 +135,7 @@ b6ef233b9e	sprache
 da0536c155	
 327cfece17	aufbau
 99af4be6a7	
+fd8b7d1016	hist
 502a652cbd	aufbau
 67fb259d4b	
 ccc08c693d	ethik
@@ -132,6 +143,7 @@ ccc08c693d	ethik
 99834cf17b	
 d05998b1cb	ethik,sprache
 c7baabab6e	ethik,sprache
+42a7f51dc4	ethik
 d740746a6d	midrasch,ethik
 102e0a3216	midrasch
 bcb18d9b44	aufbau
@@ -157,6 +169,7 @@ b65fad0222	ethik
 415b48bcec	
 68d6c10f30	ethik
 fd8e96f35d	
+d0f506476f	aufbau
 7ad46664d4	aufbau
 e7a5b3a823	midrasch,ethik
 26c66027ae	text
@@ -189,6 +202,7 @@ cf0ccd4ba1	midrasch
 0eb15a6e47	sprache
 1b1b4854f2	midrasch,wunder
 dfd7c9a7f9	kult,hist
+d0c4fab7e7	prophetie
 4d6009772d	midrasch,prophetie
 034ad06969	aufbau,ethik
 ace51d3725	text,tradition
@@ -208,6 +222,7 @@ be3d9db4d2	sprache
 8f76eedeea	sprache
 891b77a36c	sprache
 37b17b4eff	aufbau
+5e0ae49fa6	aufbau
 6dd136f910	
 bb4cf187de	
 8491494bd1	hist
@@ -216,6 +231,7 @@ db445476a1
 e6c0600fd6	halacha,midrasch
 86235daa3c	kult,arch
 b31e77dbd8	aufbau
+21bfda4e77	kult
 ebd76a85f6	sprache,aufbau
 1d3ae2e2d8	person,ethik
 fa3ca0eca1	wunder,sprache
@@ -238,6 +254,7 @@ cb7b499a14	aufbau
 62885a3575	ethik
 c14c7092aa	midrasch,kult
 4d4433eed0	ort,kult
+9ae541af22	
 f9e14c28a7	aufbau
 157f2f11d7	
 93d7e5a8d3	
