@@ -18,7 +18,7 @@
   <a href="#open-datasets"><img alt="Open datasets on Zenodo" src="https://img.shields.io/badge/open%20datasets-8%20on%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-210">New in 2.10</a> · <a href="docs/FEATURES.md">All features</a></p>
+<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-211">New in 2.11</a> · <a href="docs/FEATURES.md">All features</a></p>
 
 ![Genesis 1 in Safran: Westminster Hebrew, S. R. Hirsch’s German translation and an interlinear line, with corresponding words highlighted.](screenshots/current/reading.png)
 
@@ -48,6 +48,13 @@
 </tr>
 </table>
 
+## New in 2.11
+
+- ✨ **Urim.** A verse-by-verse commentary in German on the Torah, Joshua to 2 Kings, Isaiah and Jeremiah: what modern and classical commentators say, every interpretation named, with more than 670 pictures, maps and subject tags. *Written and checked with AI, not yet edited by a person.*
+- 🔤 **Tummim.** Words and grammar of Genesis, Exodus and Leviticus (in German), for beginners, advanced readers and specialists. *Also an AI draft.*
+- 📖 **Two great encyclopaedias (in German).** The *Encyclopaedia Judaica* (1928–1934, Aach–Lyra) and the *Jüdisches Lexikon* (1927–1930) with over 2,600 illustrations, one click away from the word in the text.
+- 🧩 **More word by word.** Targum Jonathan on all the Prophets, the Jerusalem Talmud (Seder Zeraim, English), Midrash Rabbah on Genesis to Leviticus, the Mekhilta and the Apocrypha; and Goldschmidt’s Talmud corrected in over 18,000 places.
+
 ## New in 2.10
 
 - ❔ **Abarbanel’s questions.** All 2,628 questions with which Abarbanel opens the sections of the Torah and the Prophets, in German short and full versions, each with his own answer in one or two sentences. *Produced with Claude and checked against the Hebrew by sampling only.*
@@ -69,7 +76,7 @@
 </tr>
 </table>
 
-All changes: [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
+All changes: [2.11.0](docs/releases/2.11.0.md) · [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
 
 ## Install
 

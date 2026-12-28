@@ -18,7 +18,7 @@
   <a href="#offene-datensätze"><img alt="Offene Datensätze auf Zenodo" src="https://img.shields.io/badge/offene%20Datens%C3%A4tze-8%20auf%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="#neu-in-210">Neu in 2.10</a> · <a href="docs/FEATURES.md">Alle Funktionen</a> (englisch)</p>
+<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="#neu-in-211">Neu in 2.11</a> · <a href="docs/FEATURES.md">Alle Funktionen</a> (englisch)</p>
 
 ![Genesis 1 in Safran: Westminster auf Hebräisch, S. R. Hirsch auf Deutsch und eine Interlinearzeile mit markierten Wortentsprechungen.](screenshots/current/reading.png)
 
@@ -48,6 +48,13 @@
 </tr>
 </table>
 
+## Neu in 2.11
+
+- ✨ **Urim.** Ein deutscher Kommentar Vers für Vers zur Tora, zu Jehoschua bis 2 Könige, Jeschajahu und Jirmejahu: was moderne und klassische Ausleger sagen, jede Deutung mit Namen, dazu über 670 Bilder, Karten und Schlagworte. *Mit KI erstellt und geprüft, noch nicht von einem Menschen redigiert.*
+- 🔤 **Tummim.** Wörter und Grammatik zu Genesis, Exodus und Leviticus, für Anfänger, Fortgeschrittene und Profis. *Ebenfalls ein KI-Entwurf.*
+- 📖 **Zwei große Lexika.** Die *Encyclopaedia Judaica* (1928–1934, Aach–Lyra) und das *Jüdische Lexikon* (1927–1930) mit über 2600 Abbildungen, direkt vom Wort im Text aus erreichbar.
+- 🧩 **Mehr Wort für Wort.** Targum Jonathan zu allen Propheten, Jerusalemer Talmud (Seder Seraim, englisch), Midrasch Rabba zu Genesis bis Leviticus, Mechilta und Apokryphen; dazu Goldschmidts Talmud an über 18 000 Stellen berichtigt.
+
 ## Neu in 2.10
 
 - ❔ **Abarbanels Fragen.** Alle 2628 Fragen, mit denen Abarbanel die Abschnitte von Tora und Propheten eröffnet, auf Deutsch in Kurz- und Vollfassung, jeweils mit seiner eigenen Antwort in ein bis zwei Sätzen. *Mit Claude erstellt und nur stichprobenweise am hebräischen Text geprüft.*
@@ -69,7 +76,7 @@
 </tr>
 </table>
 
-Alle Änderungen: [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md) (englisch)
+Alle Änderungen: [2.11.0](docs/releases/2.11.0.md) · [2.10.0](docs/releases/2.10.0.md) · [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md) (englisch)
 
 ## Installation
 
