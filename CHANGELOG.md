@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **The field in a new tab** offers the same as the one in the reading view: word card, people, places, subjects and searches; Enter searches the Tanakh when the text is not a passage.
 - **Copying from the comments on the phone:** only the text is selected, no longer the bars and buttons around it, and Safran’s own menu stays out of the way.
 - **After a restart** the comments open at the verse they were left at, not at the first one.
 - **On the phone, each reading tab keeps its sheet:** switch to another tab and back, and the comments (or overview, outline …) are open again at the same verse, height and place.

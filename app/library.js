@@ -295,10 +295,11 @@
 
   $('#rOut').addEventListener('keydown', async e => {
     if (e.key !== 'Enter' || e.target.id !== 'ntIn') return;
-    const q = e.target.value.trim();
+    const q = e.target.value.trim(), say = s => { const m = $('#ntMsg'); if (m) m.textContent = s; };
     if (!q) return;
-    let ok = await jumpTo(inputRef(q));
-    if (!ok) { const m = $('#ntMsg'); if (m) m.textContent = 'Nicht gefunden – nur Bücher aus deiner Bibliothek sind möglich.'; }
+    say('');
+    const r = await enterRef(q, e.shiftKey || e.metaKey || e.ctrlKey);
+    if (r.missing) say(I18N.t('Diese Stelle gibt es nicht: {}', r.missing)); else if (!r.ok) say(I18N.t('Nicht gefunden – nur Bücher aus deiner Bibliothek sind möglich.'));
   });
 
   // gemerkte Sprachauswahl (he/en/de), wird beim Umschalten der Versionen aktualisiert
@@ -1772,7 +1773,7 @@
   }
   function attachSuggest(input, opts = {}) {
     if (!suggEl) { suggEl = document.createElement('div'); suggEl.id = 'suggest'; suggEl.hidden = true; document.body.appendChild(suggEl); document.addEventListener('mousedown', e => { if (!e.target.closest('#suggest')) suggEl.hidden = true; }); }
-    let list = [], sel = -1;
+    let list = [], sel = -1; const full = input.id === 'jump' || input.id === 'ntIn'; // Sprungfeld und Feld im neuen Tab zeigen dasselbe
     const hide = () => { suggEl.hidden = true; sel = -1; };
     const split = v => { const ld = v.match(/^\s*([1-5]|i{1,3})\.?\s*(?=\p{L})/iu); if (ld) { const r = split0(v.slice(ld[0].length)); return { book: (ld[1] + ' ' + r.book).trim(), rest: r.rest }; } return split0(v); };
     const split0 = v => { const m = v.match(/^(.*?)(\s*(?:\b(?:daf|kapitel|chapter|kap)\s*)?\d.*)?$/i); return { book: (m[1] || '').trim(), rest: m[2] || '' }; };
@@ -1788,14 +1789,14 @@
       const { book, rest } = split(input.value);
       const q = normT(book);
       if (!q || rest.trim()) { hide(); return; } // Vorschläge nur, solange noch kein Kapitel eingegeben ist
-      const pars = input.id === 'jump' && window.Parashot ? window.Parashot.suggest(input.value, 4).map(p => ({ parasha: p })) : [];
+      const pars = full && window.Parashot ? window.Parashot.suggest(input.value, 4).map(p => ({ parasha: p })) : [];
       const hits = groups.filter(g => titleHit(g.title, q) || (g.heTitle && g.heTitle.includes(book)));
       const byAuthor = groups.filter(g => !hits.includes(g)).map(g => { const a = authorHit(g, q); return a ? { title: g.title, heTitle: g.heTitle, cats: g.cats, by: a[0] } : null; }).filter(Boolean).slice(0, 6);
       const extra = opts.extra ? opts.extra(q).slice(0, 6) : [];
       hits.sort((a, b) => (normT(a.title).startsWith(q) ? 0 : 1) - (normT(b.title).startsWith(q) ? 0 : 1));
       const first = hits.filter(g => normT(g.title).startsWith(q)), other = hits.filter(g => !normT(g.title).startsWith(q));
       list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra);
-      if (input.id === 'jump' && /\p{L}/u.test(book)) { // Wortkarte, Personen, Orte, ANET; immer wählbar: das Wort im Tanach suchen
+      if (full && /\p{L}/u.test(book)) { // Wortkarte, Personen, Orte, ANET; immer wählbar: das Wort im Tanach suchen
         const tg = jumpTargets(book, show, input);
         if (tg.length && list.length > 5) list = list.slice(0, 5 + pars.length); // bei vielen Titeln sonst unten außer Sicht
         list.push(...tg, { search: book }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length ? 3 : 6));
@@ -1840,17 +1841,19 @@
   // getippte oder eingefügte Stelle: Sefaria-Link, Kürzel (bBer, m. Ber, Thren), deutsche Kommaschreibung (Jes 53,1-12) – siehe Refs.normalizeInputRef
   const inputRef = q => window.Refs.normalizeInputRef(q, window.AutoRef ? { titleOf: window.AutoRef.titleOf, tractate: window.AutoRef.tractate } : {});
   const looksLikeLink = q => /^\s*(?:https?:\/\/|www\.)/i.test(q);
+  // Enter im Sprungfeld und im neuen Tab: Stelle öffnen, sonst die Wörter im Tanach suchen; search = immer suchen (Umschalt/Cmd+Enter)
+  async function enterRef(raw, search) {
+    if (search && jumpSearch(raw)) return { ok: true };
+    const norm = inputRef(raw);
+    if (await jumpTo(norm)) return { ok: true };
+    // erkanntes Buch mit Zahl, aber die Stelle gibt es nicht (Gen 60): nicht still suchen, sondern melden
+    if (/\d/.test(String(norm || '')) && groups.some(g => String(norm).startsWith(g.title + ' '))) return { ok: false, missing: norm };
+    return { ok: !looksLikeLink(raw) && !!jumpSearch(raw) }; // ein Link wird nie gesucht
+  }
   $('#jump').addEventListener('keydown', async e => {
     if (e.key !== 'Enter') return;
-    if ((e.shiftKey || e.metaKey || e.ctrlKey) && jumpSearch($('#jump').value)) { $('#jump').classList.remove('bad'); return; } // Umschalt/Cmd+Enter: immer suchen
-    const raw = $('#jump').value;
-    const norm = inputRef(raw);
-    let ok = await jumpTo(norm);
-    // erkanntes Buch mit Zahl, aber die Stelle gibt es nicht (Gen 60): nicht still suchen, sondern rot markieren
-    const knownBook = !ok && /\d/.test(String(norm || '')) && groups.some(g => String(norm).startsWith(g.title + ' '));
-    if (knownBook) { $('#jump').classList.add('bad'); $('#jump').title = I18N.t('Diese Stelle gibt es nicht: {}', norm); return; }
-    if (!ok && !looksLikeLink(raw)) ok = jumpSearch(raw); // kein Buch und keine Stelle: die Wörter im Tanach suchen (ein Link wird nie gesucht)
-    $('#jump').classList.toggle('bad', !ok);
+    const r = await enterRef($('#jump').value, e.shiftKey || e.metaKey || e.ctrlKey);
+    $('#jump').classList.toggle('bad', !r.ok); if (r.missing) $('#jump').title = I18N.t('Diese Stelle gibt es nicht: {}', r.missing);
   });
   $('#jump').addEventListener('input', () => { $('#jump').classList.remove('bad'); $('#jump').title = ''; });
   // Der Titel links ist zugleich das Sprungfeld: ein Klick macht daraus ein Eingabefeld (alles markiert, Tippen ersetzt es)
