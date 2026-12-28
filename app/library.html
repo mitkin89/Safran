@@ -93,7 +93,7 @@
                 <button id="apBtn" title="Alles zu dieser Stelle: Kommentare, Parallelstellen, Orte, Themen und Notizen zum ganzen Kapitel – ein Klick auf eine Versnummer zeigt nur diesen Vers (Cmd+I)">✦<span class="bl">Überblick</span></button>
                 <button id="lkBtn" title="Verknüpfungen zu diesem Abschnitt anzeigen" hidden>🔗<span class="bl">Verknüpfungen</span></button>
                 <button id="olBtn" title="Gliederung dieses Buches (Wochenabschnitte, Kapitel, Absätze)">☰ <span class="bl">Gliederung</span></button>
-                <button id="ilBtn" title="Interlinear: Übersetzungen (Zunz, Breuer, Philippson, Herxheimer) und die Septuaginta Wort für Wort unter dem hebräischen Text – Werke auswählen" aria-haspopup="true" aria-expanded="false" hidden>א<span class="bl">Interlinear</span></button>
+                <button id="ilBtn" tabindex="-1" aria-hidden="true" hidden>א</button>
                 <button id="tpBtn" title="Themen (Sefaria Topics) zu diesem Abschnitt" hidden>🏷<span class="bl">Themen</span></button>
                 <button id="anBtn" title="Altorientalische Parallelen zum Kapitel (The Context of Scripture, ANET)" hidden>🏛<span class="bl">ANET</span></button>
                 <button id="inBtn" title="Inschriften und Papyri, deren Edition diesen Abschnitt nennt (CIIP, JIGRE, JIWE, CPJ), Beiträge aus „Halakhah in Light of Epigraphy“ und Katalog" hidden>🪨<span class="bl">Inschriften</span></button>
@@ -711,7 +711,7 @@
   <div id="splitter" hidden title="Ziehen, um die Breite zu ändern"></div>
   <iframe id="pane2" hidden title="Zweites Lesefenster"></iframe>
   <script src="portraits/index.js"></script>
-  <div id="ilPop" class="ilpop" role="dialog" aria-label="Interlinear" hidden></div>
+  <div id="ilPop" class="ilpop" role="group" aria-label="Nur Wort für Wort" hidden></div>
   <script src="rendering-search.js"></script>
   <script src="word-card-hebrew.js"></script>
   <script src="concordance-preview.js"></script>

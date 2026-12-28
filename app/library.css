@@ -1728,8 +1728,8 @@ body.il .cell[data-k="he"] .il-extra .il-plus { padding: 0 .25em; font-style: no
 body.il .cell[data-k="he"] .il-extra .il-plus::before { content: none; }
 .illc[data-tr="Jonathan"], .ilpR:has(input[value="Jonathan"]) { --c: var(--il6); }
 /* Interlinear: Auswahl der Werke (Häkchen mit Bild) */
-.ilpop { position: fixed; z-index: 60; width: min(360px, calc(100vw - 16px)); max-height: 70vh; overflow: auto; padding: 8px; background: var(--bg); color: var(--fg, inherit); border: 1px solid var(--line, #8886); border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); font: 13px var(--ui-font, system-ui, sans-serif); }
-.ilpop[hidden] { display: none; }
+.ilpop { font: 13px var(--ui-font, system-ui, sans-serif); }
+.ilpop[hidden], #ilBtn, .ilpop :is(.ilpH, .ilpB, p), .ilpop .ilpR.ilIn { display: none; } /* „Alle/Keine“ und die Erklärung stehen oben in der Versionenliste, Werke mit eigener Zeile dort */
 .ilpH { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 4px 8px; }
 .ilpH span { display: flex; gap: 4px; }
 .ilpH button { font: inherit; font-size: .9em; padding: 2px 10px; border: 1px solid var(--line, #8886); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
@@ -2607,7 +2607,30 @@ body.has-dock-tabs .pinp .pinB { display: none; }
 /* The edition picker must stay above docked and floating study tools. */
 #verList[popover] { margin: 0; inset: auto; color: var(--fg); }
 #verList[popover]:not(:popover-open) { display: none; }
-#verList .vil { font-size: 10.5px; color: var(--accent); border: 1px solid color-mix(in srgb,var(--accent) 40%,var(--line)); border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
+#verList button.vil { --c: var(--accent); display: inline-flex; align-items: center; gap: 4px; font: inherit; font-size: 11px; color: var(--fg); background: transparent; border: 1px solid color-mix(in srgb,var(--c) 55%,var(--line)); border-radius: 10px; padding: 1px 8px; white-space: nowrap; cursor: pointer; }
+#verList button.vil:hover { background: color-mix(in srgb,var(--c) 16%,transparent); }
+#verList button.vil[aria-pressed=true] { background: var(--c); border-color: var(--c); color: var(--bg); font-weight: 600; }
+#verList button.vil[data-i="1"] { --c: var(--il1); }
+#verList button.vil[data-i="2"] { --c: var(--il2); }
+#verList button.vil[data-i="3"] { --c: var(--il3); }
+#verList button.vil[data-i="4"] { --c: var(--il4); }
+#verList button.vil[data-i="5"] { --c: var(--il5); }
+#verList button.vil[data-i="6"] { --c: var(--il6); }
+#verList button.vil[data-i="7"] { --c: var(--il7); }
+#verList button.vil[data-i="8"] { --c: var(--il8); }
+#verList button.vil[data-i="9"] { --c: var(--il9); }
+#verList button.vil[data-i="10"] { --c: var(--il10); }
+#verList button.vil[data-i="11"] { --c: var(--il11); }
+#verList button.vil[data-i="12"] { --c: var(--il12); }
+#verList button.vil[data-i="13"] { --c: var(--il13); }
+#verList button.vil[data-i="14"] { --c: var(--il14); }
+#verList button.vil[data-i="15"] { --c: var(--il15); }
+#verList button.vil[data-i="16"] { --c: var(--il16); }
+#verList button.vil[data-il="Jonathan"] { --c: var(--il6); } #verList button.vil[data-i="17"] { --c: var(--fg); }
+#verList .ilBar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px 5px 8px; font-size: 12px; color: var(--muted); } #verList .ilBar b { color: var(--fg); font-weight: 600; }
+#verList .ilNeed { margin: 2px 5px 8px; font-size: 12px; } #verList .ilNeed[hidden] { display: none; }
+#verList .ilAcc { display: flex; gap: 4px; flex: none; } #verList .ilAcc button { font: inherit; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--fg); cursor: pointer; } #verList .ilAcc button:disabled { opacity: .45; cursor: default; }
+#verList .ilBar[hidden], #verList .ilOnly[hidden], #verSummary .ilCnt[hidden] { display: none; } #verSummary .ilCnt { color: var(--accent); font-weight: 600; }
 
 /* SEDRA dictionary: lexical candidates remain distinct from corpus morphology. */
 .sedra-entry .sedra-lemma { font-size: 1.15em; margin-bottom: .45em; }

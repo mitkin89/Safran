@@ -544,18 +544,55 @@
     document.addEventListener('scroll', hideH, true); document.addEventListener('mousedown', hideH, true);
   }
   const portraitOf = t => { const s = String(t || '').toLowerCase(); if (!/^(?:urim|tummim) /.test(s) && /ki-(?:zusammenfassung|entwurf|kommentar)/.test(s)) return null; /* nennt mehrere Ausleger, stammt von keinem */ return (window.PORTRAITS || []).find(p => p.match && p.img && s.includes(String(p.match).toLowerCase())) || null; };
-  function versionInterlinear(v){
-    const available=interlinearUI.availableSources,t=v.versionTitle||'',name=ilName(t);
-    return !!(name&&available.includes(name)||/^Tanakh:? The Holy Scriptures,? published by JPS/.test(t)&&available.includes('JPS1985')||/^Westminster/.test(t)&&available.length||v.rel===ilLxxVer(view.group)?.rel&&available.includes('LXX')||t==='Qumran-Rollen (ETCBC DSS)'&&available.includes('Qumran')||v.kind==='he'&&/^Samaritanischer Pentateuch/.test(t)&&available.includes('Samaritan')||v.language==='Syriac'&&/^ETCBC Peshitta/.test(t)&&available.includes('Peshitta'));
+  // Wort für Wort: Welche Zeile des Interlinears (Wert in #ilPop) gehört zu dieser Fassung?
+  const IL_GUEST=[['de:hoffmann',/^Mischnajot mit deutscher/],['de:goldschmidt',/^Mischna aus dem Babylonischen Talmud/],['P',/^Parma, de Rossi 138/],['C',/^Cambridge Add\. 470/],['goldschmidt',/Goldschmidt/],['guggenheimer',/translation and commentary by Heinrich W\. Guggenheimer/],['wuensche',/W(?:ü|ue)nsche/]];
+  function versionInterlinear(v,values){
+    const t=v.versionTitle||'',name=ilName(t);
+    if(name&&values.includes(name))return name;
+    if(/^Tanakh:? The Holy Scriptures,? published by JPS/.test(t)&&values.includes('JPS1985'))return 'JPS1985';
+    if(/^Aleppo-Kodex/.test(t)&&values.includes('Aleppo'))return 'Aleppo';
+    if(v.rel===ilLxxVer(view.group)?.rel&&values.includes('LXX'))return 'LXX';
+    if(t==='Qumran-Rollen (ETCBC DSS)'&&values.includes('Qumran'))return 'Qumran';
+    if(v.kind==='he'&&/^Samaritanischer Pentateuch/.test(t)&&values.includes('Samaritan'))return 'Samaritan';
+    if(v.language==='Syriac'&&/^ETCBC Peshitta/.test(t)&&values.includes('Peshitta'))return 'Peshitta';
+    return IL_GUEST.find(([n,re])=>values.includes(n)&&re.test(t))?.[0]||'';
   }
+  const ilPop=$('#ilPop'); // steht in der Versionenliste; renderVersions hängt es nach jedem Neubau wieder ein
   function updateVersionInterlinear(){
     if(!view?.group)return;
-    for(const row of $$('#verList .voption')){const v=view.group.versions.find(v=>v.rel===row.querySelector('input').dataset.rel),badge=row.querySelector('.vil');if(v&&versionInterlinear(v)){if(!badge)row.querySelector('.vmeta').insertAdjacentHTML('beforeend',`<span class="vil" title="${esc(I18N.t('Wortweise Zuordnung zum Westminster-Text verfügbar'))}">↔ ${esc(I18N.t('Interlinear'))}</span>`);}else badge?.remove();}
+    const inputs=ilPop.hidden?[]:[...ilPop.querySelectorAll('input[type=checkbox]')],values=inputs.map(i=>i.value),placed=new Set(['K']); // K = Lesetext der Mischna selbst: das ist die Spalte
+    for(const row of $$('#verList .voption')){
+      const v=view.group.versions.find(v=>v.rel===row.querySelector('input').dataset.rel);let badge=row.querySelector('.vil');
+      const n=v&&versionInterlinear(v,values);if(!n||placed.has(n)){badge?.remove();continue;}
+      placed.add(n);
+      if(!badge){badge=document.createElement('button');badge.type='button';badge.className='vil';badge.title=I18N.t('Wort für Wort unter dem Original zeigen oder ausblenden');badge.textContent='↔ '+I18N.t('Wort für Wort');row.querySelector('.vmeta').append(badge);}
+      const own=inputs[values.indexOf(n)];badge.dataset.il=n;badge.dataset.i=own.closest('.ilpR')?.dataset.i||'';badge.setAttribute('aria-pressed',String(own.checked));
+    }
+    let rest=0;for(const i of inputs){const inList=placed.has(i.value);i.closest('label').classList.toggle('ilIn',inList);if(!inList)rest++;}
+    const on=inputs.filter(i=>i.checked&&i.value!=='K').length,bar=$('#verList .ilBar'),only=$('#verList .ilOnly');
+    // Die Tanach-Zeilen hängen am Westminster-Text; ist er abgewählt, sagt es die Kopfzeile
+    const west=view.group.versions.filter(v=>/^Westminster/.test(v.versionTitle||'')),off=west.length>0&&!west.some(v=>view.selected.has(v.rel)),need=$('#verList .ilNeed');
+    if(need)need.hidden=!off;
+    if(bar){bar.hidden=!inputs.length||off;bar.querySelector('[data-ilall=none]').disabled=!on;}
+    if(only)only.hidden=!rest;
+    const c=$('#verSummary .ilCnt');if(c){c.hidden=!on;c.textContent=on?' · ↔ '+on:'';c.title=I18N.t('Wort für Wort: {} eingeschaltet',on);}
+  }
+  new MutationObserver(updateVersionInterlinear).observe(ilPop,{childList:true});
+  ilPop.addEventListener('change',()=>updateVersionInterlinear());
+  // Klick auf „↔ Wort für Wort“ und auf „Alle/Keine“: schaltet das Häkchen in #ilPop
+  async function toggleInterlinear(button){
+    if(button.dataset.ilall){ilPop.querySelector(`button[data-a=${button.dataset.ilall}]`)?.click();return;}
+    const input=[...ilPop.querySelectorAll('input[type=checkbox]')].find(i=>i.value===button.dataset.il);if(!input)return;
+    input.checked=!input.checked;button.setAttribute('aria-pressed',String(input.checked));
+    // Die Zeilen stehen unter dem Westminster-Text: ist er nicht zu sehen, kommt er dazu
+    const base=input.checked&&ilPop.querySelector('.ilpN')&&view.group.versions.filter(v=>/^Westminster/.test(v.versionTitle||''));
+    input.dispatchEvent(new Event('change',{bubbles:true}));
+    if(base&&base.length&&!base.some(v=>view.selected.has(v.rel))){view.selected.add(base[0].rel);rememberKinds();view.key=view.sections[view.idx]?view.sections[view.idx].k:null;await loadView();}
   }
   const westminsterFirst = (a,b) => Number(/^Westminster/.test(b.versionTitle||''))-Number(/^Westminster/.test(a.versionTitle||''));
   function renderVersions() {
     const g = view.group,versions=g.versions.filter(v=>window.LibraryWorks.visibleVersion(v,g.versions));
-    $('#verSummary').innerHTML = `<span class="vi">📚</span> Versionen ${versions.filter(v=>view.selected.has(v.rel)).length}/${versions.length}`;
+    $('#verSummary').innerHTML = `<span class="vi">📚</span> Versionen ${versions.filter(v=>view.selected.has(v.rel)).length}/${versions.length}<span class="ilCnt" hidden></span>`;
     const KN = { he: 'Hebräisch', en: 'Englisch', de: 'Deutsch', other: 'Andere' };
     const pic = v => { const p = portraitOf(v.versionTitle); return p ? `<img class="vpic" src="portraits/${encodeURIComponent(p.img)}" alt="" data-title="${esc(p.name || '')}" loading="lazy">` : ''; };
     const hasMorph = v => {
@@ -574,10 +611,12 @@
     // Group these textual witnesses with the Septuagint in the menu only.
     // Their actual language/kind still controls text rendering and morphology.
     const menuKind = v => /^The Samaritan Pentateuch/.test(v.versionTitle||'')?'en':/^(?:Qumran-Rollen\b|Samaritanischer Pentateuch\b|The Samaritan Pentateuch\b)/.test(v.versionTitle || '') ? 'other' : (KN[v.kind] ? v.kind : 'other');
-    $('#verList').innerHTML = ['he', 'en', 'de', 'other'].map(k => {
+    const wfw=esc(I18N.t('Wort für Wort'));
+    $('#verList').innerHTML = `<p class="ilNeed muted" hidden>${esc(I18N.t('„Wort für Wort“ steht unter dem Westminster-Text: dafür dort das Häkchen setzen.'))}</p><div class="ilBar" hidden><span>${esc(I18N.t('Häkchen: eigene Spalte'))} · <b>↔ ${wfw}</b>: ${esc(I18N.t('unter den Wörtern des Originals'))}</span><span class="ilAcc"><button type="button" data-ilall="all" title="${esc(I18N.t('Alle Wort-für-Wort-Zeilen einschalten'))}">↔ ${esc(I18N.t('Alle'))}</button><button type="button" data-ilall="none" title="${esc(I18N.t('Alle Wort-für-Wort-Zeilen ausschalten'))}">↔ ${esc(I18N.t('Keine'))}</button></span></div>` + ['he', 'en', 'de', 'other'].map(k => {
       const vs = versions.filter(v => menuKind(v) === k).sort(westminsterFirst);
       return vs.length ? `<div class="vgrp ${k}">${esc(I18N.t(k==='other'?'Textzeugen & weitere Sprachen':KN[k]))}</div>` + vs.map(itemH).join('') : '';
-    }).join('');
+    }).join('') + `<div class="vgrp ilOnly" hidden>${esc(I18N.t('Nur Wort für Wort'))}</div>`;
+    $('#verList').append(ilPop);
     updateVersionInterlinear();
   }
   function placeVersions(){
@@ -602,6 +641,7 @@
   }
   O.onEditionRemoved(() => refreshAfterEditionRemoval().catch(err => alert(err.message)));
   $('#verList').addEventListener('click', async e => {
+    const il = e.target.closest('button[data-il], button[data-ilall]'); if (il) { e.preventDefault(); e.stopPropagation(); await toggleInterlinear(il); return; }
     const button = e.target.closest('[data-remove-edition]');
     if (!button || button.disabled) return;
     button.disabled = true;
@@ -3344,7 +3384,7 @@
   function applyDisp(rerender) { return displayUI.apply(rerender); }
   // Klick außerhalb schließt aufgeklappte Menüs (Versionen, ⋯)
   document.addEventListener('click', e => {
-    for (const id of ['#verBox', '#moreMenu']) { const d = $(id); if (d && d.open && !e.target.closest(id)) d.open = false; }
+    for (const id of ['#verBox', '#moreMenu']) { const d = $(id); if (d && d.open && !e.composedPath().includes(d)) d.open = false; } // composedPath: gilt auch, wenn der Klick die Liste neu aufgebaut hat
   });
   // Dialoge: ✕ oben rechts; Klick auf den Hintergrund außerhalb schließt Export- und Notizfenster
   for (const dlg of document.querySelectorAll('dialog')) {

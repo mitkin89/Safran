@@ -94,12 +94,12 @@
 .handy .hForm { display: flex; gap: 8px; } .handy .hForm input { flex: 1; min-width: 0; min-height: 46px; } .handy .hForm button { min-height: 46px; padding: 0 16px; } .handy .hWahl { display: flex; gap: 6px; } .handy .hWahl button { min-width: 48px; min-height: 44px; }
 .handy .hKap { display: grid; grid-template-columns: repeat(auto-fill, minmax(50px, 1fr)); gap: 6px; } .handy .hKap button { min-height: 46px; padding: 0; font-size: 16px; } .handy .hKap button[aria-current=true], .handy .hWahl button[aria-pressed=true] { background: var(--accent, #1f4e8c); color: var(--bg, #fff); border-color: transparent; }
 /* Fenster der App, die am Rechner an ihren Knöpfen hängen */
-.handy :is(#verList, #ilPop, #dispPanel):not([hidden]) { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto !important; max-width: none !important; max-height: 78dvh !important; margin: 0 !important; overflow-y: auto; border-radius: 18px 18px 0 0 !important; border-width: 1px 0 0 !important; box-sizing: border-box; padding: 16px 16px calc(20px + env(safe-area-inset-bottom)) !important; z-index: 95 !important; box-shadow: 0 -6px 30px #0004; }
-.handy :is(#verList, #ilPop, #dispPanel) :is(label, button) { min-height: 42px; }
+.handy :is(#verList, #dispPanel):not([hidden]) { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto !important; max-width: none !important; max-height: 78dvh !important; margin: 0 !important; overflow-y: auto; border-radius: 18px 18px 0 0 !important; border-width: 1px 0 0 !important; box-sizing: border-box; padding: 16px 16px calc(20px + env(safe-area-inset-bottom)) !important; z-index: 95 !important; box-shadow: 0 -6px 30px #0004; }
+.handy :is(#verList, #dispPanel) :is(label, button) { min-height: 42px; }
 .handy #suggest { max-width: calc(100vw - 16px) !important; z-index: 99 !important; } .handy #suggest .si { min-height: 42px; display: flex; align-items: center; }
 .handy dialog { max-width: calc(100vw - 16px) !important; }
 
-.handy #verList .version-row > :not(.voption) { display: none !important; } .handy #verList .voption { flex: 1; } /* Löschen bleibt der Rechneransicht */
+.handy #verList .version-row > :not(.voption) { display: none !important; } .handy #verList .voption { flex: 1; } .handy #verList button.vil { min-height: 34px; padding: 2px 14px; border-radius: 17px; font-size: 13px; } /* Löschen bleibt der Rechneransicht */
 /* ---------- Suche und Wörterbuch ---------- */
 .handy #tab-search { padding-top: 0; } .handy #hTop:is([data-tab=search], [data-tab=notes], [data-tab=dict]) { display: none; } .handy:is([data-tab=search], [data-tab=notes], [data-tab=dict]) { --hOben: calc(8px + env(safe-area-inset-top)); }
 .handy:is([data-tab=search], [data-tab=notes], [data-tab=dict]) #hTop { display: none; }

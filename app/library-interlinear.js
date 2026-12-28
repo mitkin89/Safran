@@ -167,20 +167,16 @@ window.LibraryInterlinear = (() => {
       const head = $('#rOut .row.head'); // die Legende klebt unter den Spaltenköpfen (Versionsnamen), nicht darüber
       if (head) { head.after(leg); leg.style.setProperty('--headh', head.offsetHeight + 'px'); } else $('#rOut').prepend(leg);
     }
-    // Auswahlfenster am Interlinear-Knopf: ein Häkchen je Werk (mit Bild), dazu „Alle“ und „Keine“
+    // Auswahl der Wort-für-Wort-Zeilen: #ilPop liegt in der Versionenliste (library.js, renderVersions). Werke, die dort eine eigene Zeile haben, werden über deren Knopf „↔ Wort für Wort“ geschaltet;
+    // hier sichtbar bleiben nur die übrigen (z. B. die Umschrift). Der frühere Knopf #ilBtn ist unsichtbar: sein „hidden“ sagt weiter, ob es Zeilen gibt, sein Klick öffnet die Liste.
     function ilPopRender() {
-      const pop = $('#ilPop'); if (!pop || pop.hidden) return;
+      const pop = $('#ilPop'); if (!pop) return;
+      pop.hidden = $('#ilBtn').hidden; if (pop.hidden) { pop.innerHTML = ''; return; }
       const own=guest();if(own){pop.innerHTML=own.menu();return;}
       const row = n => { const pic = portraitOf(ilPic(n)), on = ilPick.includes(n);
         return `<label class="ilpR" data-i="${IL_ORDER.indexOf(n) + 1}"><input type="checkbox" value="${n}"${on ? ' checked' : ''}>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${esc(pic.name || '')}">` : (n === 'JPS1985' ? '<span class="ilpPh" lang="en">EN</span>' : n === 'LXX' ? `<span class="ilpPh" lang="grc">Α</span>` : `<span class="ilpPh" lang="he">א</span>`)}<span class="ilpT"><b>${esc(I18N.t(IL_LABEL[n]))}</b><small>${esc(I18N.t(ilSub(n)))}</small></span><i class="ilpDot"></i></label>`; };
       pop.innerHTML = `<div class="ilpH"><b>${esc(I18N.t('Interlinear'))}</b><span><button type="button" data-a="all">${esc(I18N.t('Alle'))}</button><button type="button" data-a="none">${esc(I18N.t('Keine'))}</button></span></div>${ilAvail.map(row).join('')}<p class="muted ilpN">${esc(I18N.t('Die gewählten Werke stehen Wort für Wort unter dem hebräischen Text (Westminster).'))}</p>`;
     }
-    function ilPopPlace() {
-      const pop = $('#ilPop'), r = $('#ilBtn').getBoundingClientRect(); if (pop.hidden) return;
-      pop.style.top = Math.round(r.bottom + 4) + 'px';
-      pop.style.left = Math.round(Math.max(8, Math.min(r.left, innerWidth - pop.offsetWidth - 8))) + 'px';
-    }
-    function ilPopToggle(show = $('#ilPop').hidden) { const pop = $('#ilPop'); pop.hidden = !show; $('#ilBtn').setAttribute('aria-expanded', String(show)); if (show) { ilPopRender(); ilPopPlace(); } }
     $('#ilPop').addEventListener('change', e => {
       const c = e.target.closest('input[type=checkbox]'); if (!c) return;
       const own=guest();if(own){own.choose(c.value,c.checked);return;}
@@ -191,9 +187,6 @@ window.LibraryInterlinear = (() => {
       const own=guest();if(own){own.choose(a.dataset.a,true);return;}
       ilPick = a.dataset.a === 'all' ? [...new Set([...ilPick, ...ilAvail])] : ilPick.filter(x => !ilAvail.includes(x)); ilSave(); ilPopRender(); ilRefresh();
     });
-    document.addEventListener('pointerdown', e => { const pop = $('#ilPop'); if (pop && !pop.hidden && !e.target.closest('#ilPop, #ilBtn')) ilPopToggle(false); }, true);
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#ilPop').hidden) ilPopToggle(false); });
-    addEventListener('resize', () => ilPopPlace());
     let ilTok = 0;
     async function ilSourceChecks(names, title, snapshot = getView()) {
       const checked = new Set(), warnings = [];
@@ -332,7 +325,7 @@ window.LibraryInterlinear = (() => {
       ilAvail = IL_ORDER.filter(n => n === 'Aleppo' ? !!al.data : n === 'Peshitta' ? !!ps.data : n === 'Samaritan' ? !!smr.data : n === 'LXX' ? lxx : n === 'Qumran' ? qHas : IL_TG[n] ? tgHas(n) : sourceChecks.checked.has(n));
       const has = ilAvail.length > 0, use = ilAvail.filter(n => ilPick.includes(n)), on = use.length > 0;
       b.hidden = !has; b.classList.toggle('on', has && on);
-      if (!has && !$('#ilPop').hidden) ilPopToggle(false); else ilPopRender();
+      ilPopRender();
       document.body.classList.toggle('il', has && on);
       ilClear();
       $$('#rOut .smr-open, #rOut .ps-unlinked, #rOut .ps-notice').forEach(n=>n.remove());
@@ -384,7 +377,7 @@ window.LibraryInterlinear = (() => {
     }
     $('#rOut').addEventListener('click',e=>{const word=e.target.closest('.smr-word');if(word&&!String(window.getSelection()))openSamaritan(word);});
     $('#rOut').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.smr-word')){e.preventDefault();e.target.click();}});
-    $('#ilBtn').onclick = () => ilPopToggle();
+    $('#ilBtn').onclick = e => { e.stopPropagation(); $('#verBox').open = !$('#verBox').open; };
 
 
     async function exportRenderer(snapshot) {
