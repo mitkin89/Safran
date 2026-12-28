@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-- **One list for versions and interlinear:** the separate “Interlinear” button is gone. In “Versions” the check mark shows a work in its own column and “↔ Word by word” shows it under the words of the original; both can be on. What exists only word by word (e.g. the transliteration) stands in its own group at the end, and the button shows how many lines are on. On the phone both are under “Translations and editions”.
+- **One list for versions and interlinear:** the separate “Interlinear” button is gone. In “Versions” the check mark shows a work in its own column and “↔ Interlinear” shows it under the words of the original; both can be on. What exists only as an interlinear line stands in its own group at the end, and the button shows how many lines are on. On the phone both are under “Translations and editions”.
 - **Light or dark:** in the browser the choice is now also kept in a cookie, so it survives when the page’s storage is full or has been cleared.
 - **Toolbar:** the button “In book” is gone, because the reference field already offers the search in the open book.
 - **Map:** “Mentioned here” now stands at the very bottom, below the verses.

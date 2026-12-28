@@ -18,7 +18,7 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#verList .voption')].filter(l=>/Aleppo|Qumran|Samaritanischer Pentateuch|Peshitta|Septuaginta/.test(l.querySelector('.vname').textContent)&&!l.textContent.includes('englische Übersetzung')).every(l=>l.querySelector('.vmorph'))"),'Morphologie in unterstützten Textzeugen gekennzeichnet');
  assert(await js("(()=>{const l=[...document.querySelectorAll('#verList .voption')].find(l=>l.textContent.includes('englische Übersetzung'));return l&&!l.querySelector('.vmorph')})()"),'Englische Samaritanus-Übersetzung klar beschriftet und ohne falsches Morphologie-Badge');
  assert(await js("(()=>{const row=[...document.querySelectorAll('#verList .voption')].find(l=>l.textContent.includes('englische Übersetzung'));let h=row.previousElementSibling;while(h&&!h.classList.contains('vgrp'))h=h.previousElementSibling;return h?.classList.contains('en')})()"),'Englische Samaritanus-Übersetzung unter Englisch');
- await waitFor("document.querySelector('#verList .voption button.vil[aria-pressed]')",'Knopf „Wort für Wort“ in der Versionenliste');
+ await waitFor("document.querySelector('#verList .voption button.vil[aria-pressed]')",'Knopf „Interlinear“ in der Versionenliste');
  assert(await js("![...document.querySelectorAll('#verList .voption')].find(l=>l.textContent.includes('englische Übersetzung')).querySelector('.vil')"),'Kein Interlinear-Badge an englischer Samaritanus-Übersetzung');
  await js("document.querySelector('#verBox').open=false;document.querySelector('#studyBtn').click()");
  await waitFor("!document.querySelector('#dockTabs').hidden",'Seitenpane neben Versionsauswahl');

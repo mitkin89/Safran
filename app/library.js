@@ -565,7 +565,7 @@
       const v=view.group.versions.find(v=>v.rel===row.querySelector('input').dataset.rel);let badge=row.querySelector('.vil');
       const n=v&&versionInterlinear(v,values);if(!n||placed.has(n)){badge?.remove();continue;}
       placed.add(n);
-      if(!badge){badge=document.createElement('button');badge.type='button';badge.className='vil';badge.title=I18N.t('Wort für Wort unter dem Original zeigen oder ausblenden');badge.textContent='↔ '+I18N.t('Wort für Wort');row.querySelector('.vmeta').append(badge);}
+      if(!badge){badge=document.createElement('button');badge.type='button';badge.className='vil';badge.title=I18N.t('Interlinear unter dem Original zeigen oder ausblenden');badge.textContent='↔ '+I18N.t('Interlinear');row.querySelector('.vmeta').append(badge);}
       const own=inputs[values.indexOf(n)];badge.dataset.il=n;badge.dataset.i=own.closest('.ilpR')?.dataset.i||'';badge.setAttribute('aria-pressed',String(own.checked));
     }
     let rest=0;for(const i of inputs){const inList=placed.has(i.value);i.closest('label').classList.toggle('ilIn',inList);if(!inList)rest++;}
@@ -575,7 +575,7 @@
     if(need)need.hidden=!off;
     if(bar){bar.hidden=!inputs.length||off;bar.querySelector('[data-ilall=none]').disabled=!on;}
     if(only)only.hidden=!rest;
-    const c=$('#verSummary .ilCnt');if(c){c.hidden=!on;c.textContent=on?' · ↔ '+on:'';c.title=I18N.t('Wort für Wort: {} eingeschaltet',on);}
+    const c=$('#verSummary .ilCnt');if(c){c.hidden=!on;c.textContent=on?' · ↔ '+on:'';c.title=I18N.t('Interlinear: {} eingeschaltet',on);}
   }
   new MutationObserver(updateVersionInterlinear).observe(ilPop,{childList:true});
   ilPop.addEventListener('change',()=>updateVersionInterlinear());
@@ -611,11 +611,11 @@
     // Group these textual witnesses with the Septuagint in the menu only.
     // Their actual language/kind still controls text rendering and morphology.
     const menuKind = v => /^The Samaritan Pentateuch/.test(v.versionTitle||'')?'en':/^(?:Qumran-Rollen\b|Samaritanischer Pentateuch\b|The Samaritan Pentateuch\b)/.test(v.versionTitle || '') ? 'other' : (KN[v.kind] ? v.kind : 'other');
-    const wfw=esc(I18N.t('Wort für Wort'));
-    $('#verList').innerHTML = `<p class="ilNeed muted" hidden>${esc(I18N.t('„Wort für Wort“ steht unter dem Westminster-Text: dafür dort das Häkchen setzen.'))}</p><div class="ilBar" hidden><span>${esc(I18N.t('Häkchen: eigene Spalte'))} · <b>↔ ${wfw}</b>: ${esc(I18N.t('unter den Wörtern des Originals'))}</span><span class="ilAcc"><button type="button" data-ilall="all" title="${esc(I18N.t('Alle Wort-für-Wort-Zeilen einschalten'))}">↔ ${esc(I18N.t('Alle'))}</button><button type="button" data-ilall="none" title="${esc(I18N.t('Alle Wort-für-Wort-Zeilen ausschalten'))}">↔ ${esc(I18N.t('Keine'))}</button></span></div>` + ['he', 'en', 'de', 'other'].map(k => {
+    const wfw=esc(I18N.t('Interlinear'));
+    $('#verList').innerHTML = `<p class="ilNeed muted" hidden>${esc(I18N.t('Interlinear steht unter dem Westminster-Text: dafür dort das Häkchen setzen.'))}</p><div class="ilBar" hidden><span>${esc(I18N.t('Häkchen: eigene Spalte'))} · <b>↔ ${wfw}</b>: ${esc(I18N.t('unter den Wörtern des Originals'))}</span><span class="ilAcc"><button type="button" data-ilall="all" title="${esc(I18N.t('Alle Interlinear-Zeilen einschalten'))}">↔ ${esc(I18N.t('Alle'))}</button><button type="button" data-ilall="none" title="${esc(I18N.t('Alle Interlinear-Zeilen ausschalten'))}">↔ ${esc(I18N.t('Keine'))}</button></span></div>` + ['he', 'en', 'de', 'other'].map(k => {
       const vs = versions.filter(v => menuKind(v) === k).sort(westminsterFirst);
       return vs.length ? `<div class="vgrp ${k}">${esc(I18N.t(k==='other'?'Textzeugen & weitere Sprachen':KN[k]))}</div>` + vs.map(itemH).join('') : '';
-    }).join('') + `<div class="vgrp ilOnly" hidden>${esc(I18N.t('Nur Wort für Wort'))}</div>`;
+    }).join('') + `<div class="vgrp ilOnly" hidden>${esc(I18N.t('Nur interlinear'))}</div>`;
     $('#verList').append(ilPop);
     updateVersionInterlinear();
   }
