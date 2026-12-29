@@ -3116,6 +3116,19 @@
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);
+  // Rechtsklick auf eine Stellenangabe – in Kommentaren, Lesetext und allen Fenstern (das Wörterbuch hat sein eigenes Menü): hier, im neuen Tab, im Hintergrund oder im zweiten Fenster öffnen
+  document.addEventListener('contextmenu', e => {
+    const a = e.target.closest?.('a.aref[data-sref], .dsrc[data-sref], a[data-ref]');
+    if (!a || a.closest('#dictOut, dialog')) return;
+    e.stopPropagation(); linksUI.hovApi?.hide();
+    const full = a.dataset.sref || a.dataset.ref, ref = full.replace(/(\d[ab]?)-.*$/, '$1'), alt = a.dataset.alt, sel = String(window.getSelection()).trim();
+    const go = how => () => { if (!how) navigationUI.navRemember(a); jumpTo(ref, how).then(ok => ok || !alt ? ok : jumpTo(alt, how)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); };
+    const items = [{ title: full }, { icon: 'open', label: 'Öffnen', fn: go(false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: go(true) }, { icon: 'tabs', label: I18N.t('Im Hintergrund öffnen'), fn: go('bg') }];
+    if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
+    items.push({ sep: true }, { icon: 'copy', label: I18N.t('Stellenangabe kopieren'), fn: () => navigator.clipboard.writeText(full).catch(() => {}) });
+    if (sel) items.push({ icon: 'copy', label: I18N.t('Markierten Text kopieren'), fn: () => navigator.clipboard.writeText(sel).catch(() => {}) });
+    ctxShow(e, items);
+  }, true);
   // Bacher: ein Seitenzeichen „[S. 45]“ / „[II, S. 45]“ im Lesetext öffnet die Scan-Seite auf archive.org (zum Prüfen der Transkription)
   const BACHER_SCANS = { 'Agada der Tannaiten': { I: 'dieagadadertanna0000bach', II: 'dieagadadertanna0002bach_z3f7' },
     'Agada der palästinensischen Amoräer': { I: 'dieagadaderpal01bach', II: '11838573bsb', III: '11838574bsb' },

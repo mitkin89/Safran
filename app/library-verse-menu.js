@@ -12,7 +12,7 @@ window.LibraryVerseMenu = (() => {
     sheet: '<path d="M6 3h9l4 4v14H6zM12 11v6M9 14h6"/>', external: '<path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/>',
     card: '<rect x="4" y="5" width="16" height="14" rx="2.5"/><path d="M8 10h8M8 14h5"/>', dict: '<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12"/>',
     search: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>', form: '<path d="M5 9h14M5 15h14"/>', list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
-    pane: '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M12 5v14"/>', open: '<path d="M5 12h14M13 6l6 6-6 6"/>', tab: '<path d="M4 9h16v10H4zM4 9V5h7v4"/>', trash: '<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>',
+    pane: '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M12 5v14"/>', open: '<path d="M5 12h14M13 6l6 6-6 6"/>', tab: '<path d="M4 9h16v10H4zM4 9V5h7v4"/>', tabs: '<path d="M8 8h12v11H8zM4 15V4h12"/>', trash: '<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>',
   };
   const icon = name => PATHS[name] ? `<svg class="cm-ic" viewBox="0 0 24 24" aria-hidden="true">${PATHS[name]}</svg>` : '';
   const KINDS = ['de', 'en', 'he', 'other'], KIND = { de: 'Deutsch', en: 'Englisch', he: 'Hebräisch', other: 'Andere' };
