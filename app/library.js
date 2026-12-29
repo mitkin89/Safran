@@ -3773,6 +3773,7 @@
   const setLeftWidth=w=>{leftPanelWidth=w;applyLeftWidth();try{localStorage.setItem('studyLeftWidth',String(w));}catch{}};
   for(const k in PINS)for(const event of ['pointerdown','focusin'])$(PINS[k][0]).addEventListener(event,()=>focusStudySide(panelSide(k)));
   const updateDockWidths=()=>{
+    if($('#mapPanel').classList.contains('mapFull'))return; // Karte im ganzen Fenster: der Text dahinter behält seine Breite
     for(const side of ['left','right']){
       const shown=Object.keys(PINS).map(k=>$(PINS[k][0])).filter(el=>!el.hidden&&el.classList.contains('docked')&&(el.dataset.studySide||'right')===side);
       const width=Math.max(0,...shown.map(el=>el.getBoundingClientRect().width));

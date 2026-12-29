@@ -157,7 +157,21 @@ window.LibraryMap = (() => {
     MP.s = Math.min(Math.max(Math.min(aw / Math.max(x1 - x0, 1e-9), ah / Math.max(y1 - y0, 1e-9)), all), cap);
     MP.tx = mL + aw / 2 - (x0 + x1) / 2 * MP.s; MP.ty = mT + ah / 2 - (y0 + y1) / 2 * MP.s;
   }
-  function mapFit() {
+  // Aufteilung: im breiten Fenster steht der Text links neben der Karte, sonst darunter. Eingeklappt (wird gemerkt) kommt er für jeden neu gewählten Ort wieder.
+  const LAY = { fold: false, at: -1 }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; } catch { /* egal */ }
+  function mapLay() {
+    const P = host.$('#mapPanel'); if (!P || P.hidden) return;
+    const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = !phone && LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
+    b.textContent = wide ? (off ? '▸' : '◂') : (off ? '▴' : '▾'); b.title = I18N.t(off ? 'Text einblenden' : 'Text ausblenden'); b.setAttribute('aria-label', b.title);
+    if (P.classList.contains('mapWide') === wide && P.classList.contains('mapOff') === off) return;
+    const cv = host.$('#mapCv'), d = window.devicePixelRatio || 1, r0 = cv.getBoundingClientRect(), fitted = mapFitted(); P.classList.toggle('mapWide', wide); P.classList.toggle('mapOff', off);
+    const r1 = cv.getBoundingClientRect(); if (MP.ok && r0.width) { MP.tx -= (r1.left - r0.left) * d; MP.ty -= (r1.top - r0.top) * d; mapClamp(); if (fitted) MP.fit = [MP.s, MP.tx, MP.ty]; } // das Gelände bleibt am Bildschirm stehen
+  }
+  function mapFull(on) { const P = host.$('#mapPanel'), b = host.$('#mapFull'); if (P.classList.contains('mapFull') === on) return; P.classList.toggle('mapFull', on); b.classList.toggle('on', on); b.title = I18N.t(on ? 'Zurück zur normalen Größe (Esc)' : 'Karte im ganzen Fenster (Esc: zurück)');
+    if (P.hidden) return; mapLay(); MP.sel >= 0 ? mapSelect(MP.sel, true) : mapFit(); mapDraw(); }
+  const mapFitted = () => !!MP.fit && MP.fit[0] === MP.s && MP.fit[1] === MP.tx && MP.fit[2] === MP.ty; // seit dem Einpassen nicht bewegt
+  function mapFit() { mapLay(); mapFit0(); MP.fit = [MP.s, MP.tx, MP.ty]; }
+  function mapFit0() {
     let pl = mapCur().map(c => BM.places[c.i]).filter(mapInMap);
     const inJ = pl.filter(p => p[2] > JER_BOX[0] && p[2] < JER_BOX[2] && p[3] > JER_BOX[1] && p[3] < JER_BOX[3]);
     if (inJ.length >= 4 && inJ.length >= pl.length * 0.6) pl = inJ; // die meisten Orte liegen in Jerusalem (z. B. Neh 3): dorthin einpassen, Ausreißer bleiben außerhalb des Bildes
@@ -208,7 +222,7 @@ window.LibraryMap = (() => {
     g.textAlign = 'start'; g.textBaseline = 'middle'; g.lineJoin = 'round';
     // Hindernisse für Namen: Bedienelemente auf der Karte, Maßstab, Marker
     const boxes = [], hit = a => boxes.some(q => a.x < q.x + q.w && a.x + a.w > q.x && a.y < q.y + q.h && a.y + a.h > q.y), inside = b => b.x >= 3 * r && b.y >= 2 * r && b.x + b.w <= w - 3 * r && b.y + b.h <= h - 2 * r;
-    { const cb = cv.getBoundingClientRect(); ['#mapZoomB', '#mapJer', '#mapRuler', '#mapLegend'].forEach(s => { const el = host.$(s); if (!el || el.hidden) return; const b = el.getBoundingClientRect(); if (b.width) boxes.push({ x: (b.left - cb.left) * d - 3 * r, y: (b.top - cb.top) * d - 3 * r, w: b.width * d + 6 * r, h: b.height * d + 6 * r }); }); }
+    { const cb = cv.getBoundingClientRect(); ['#mapZoomB', '#mapJer', '#mapRuler', '#mapLegend', '#mapEb', '#mapOpts', '#mapFold'].forEach(s => { const el = host.$(s); if (!el || el.hidden) return; const b = el.getBoundingClientRect(); if (b.width) boxes.push({ x: (b.left - cb.left) * d - 3 * r, y: (b.top - cb.top) * d - 3 * r, w: b.width * d + 6 * r, h: b.height * d + 6 * r }); }); }
     const sbar = mapScale(w, h, r); boxes.push(sbar.box);
     const txt = (t, x, y, fill, lw, halo) => { g.lineWidth = (lw || 3.5) * r; g.strokeStyle = halo || 'rgba(255,255,255,.9)'; g.strokeText(t, x, y); g.fillStyle = fill; g.fillText(t, x, y); };
     // Kandidaten für einen Namen: rechts, links, oben, unten – nur wo frei und ganz im Bild
@@ -412,7 +426,7 @@ window.LibraryMap = (() => {
   // Knöpfe 🏛 / 🪨 / Jerusalem zeigen, ob ihre Auswahl gerade auf der Karte liegt
   function mapSelBtns() { const L = MP.over?.label || '', on = (id, lab) => { const b = host.$(id); if (b) { const x = L === I18N.t(lab); b.classList.toggle('on', x); b.setAttribute('aria-pressed', x ? 'true' : 'false'); } };
     on('#mapAnetAll', 'ANET · alle Fundorte (COS, TUAT)'); on('#mapInscrAll', 'Inschriften · alle Fundorte'); const j = host.$('#mapJerB'); if (j) { j.classList.toggle('on', !!MP.jer); j.setAttribute('aria-pressed', MP.jer ? 'true' : 'false'); } }
-  function mapInfo() { mapSelBtns(); MP.rhov = null; mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); }
+  function mapInfo() { mapLay(); mapSelBtns(); MP.rhov = null; mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); }
   // Zahl der Orte je Epoche in der aktuellen Ansicht auf den Epochen-Knöpfen (die Knöpfe sind zugleich die Farblegende)
   function mapPerCounts() {
     const n = [0, 0, 0, 0], add = i => { const m = mapPm(i); for (let k = 0; k < 4; k++) if (m >> k & 1) n[k]++; };
@@ -535,7 +549,8 @@ window.LibraryMap = (() => {
     return `<div class="sub" title="${host.esc(I18N.t('Sicherheit der Zuordnung nach der Forschung des neuesten Jahrzehnts (OpenBible.info)'))}">${host.esc(I18N.t('Mögliche Lage'))}${mapConf(p) < 500 ? ' · ' + host.esc(I18N.t('Zuordnung unsicher')) : ''}</div><div class="alts">${rows}</div>`;
   }
   function mapSelect(i, center) {
-    MP.sel = i; MP.alt = -1;
+    MP.sel = i; MP.alt = -1; mapLay();
+    if (i >= 0 && !center) { const x = mapPx(BM.places[i])[0] * MP.s + MP.tx, m = 40 * (window.devicePixelRatio || 1); if (x < m) MP.tx += m - x; } // der eben erschienene Text soll den Ort nicht verdecken
     if (i >= 0 && center && mapInMap(BM.places[i])) { // auf den Ort und seine möglichen Lagen einpassen
       const pl = BM.places[i], { w, h } = mapSize(), pts = [mapPx(pl), ...(pl[6] || []).slice(1).map(a => mapXY(a[1], a[2]))];
       const x0 = Math.min(...pts.map(q => q[0])), x1 = Math.max(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), y1 = Math.max(...pts.map(q => q[1]));
@@ -828,7 +843,7 @@ window.LibraryMap = (() => {
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;
   function mapOpen() {
-    if (!BM) return; host.$('#topicPanel').hidden = true; host.$('#outlinePanel').hidden = true; host.$('#mapPanel').hidden = false; host.$('#mapOl').hidden = true; mapElevLoad();
+    if (!BM) return; host.$('#topicPanel').hidden = true; host.$('#outlinePanel').hidden = true; host.$('#mapPanel').hidden = false; host.$('#mapOl').hidden = true; mapLay(); mapElevLoad();
     if (!MP.img) { MP.img = new Image(); MP.img.onload = () => { MP.ok = true; mapFit(); mapDraw(); }; MP.img.src = 'map/relief.jpg'; }
     MP.cur = mapChapPlaces(); MP.sel = -1; MP.grp = null; MP.vsel = null; mapRouteFill(); requestAnimationFrame(() => { mapFit(); mapDraw(); mapInfo(); });
   }
@@ -839,13 +854,13 @@ window.LibraryMap = (() => {
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
-    const perPaint = () => host.$$('#mapPer button').forEach(b => { b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
+    const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
     perPaint();
-    host.$('#mapPer').addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (MPER.has(k)) { if (MPER.size > 1) MPER.delete(k); } else MPER.add(k); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } if (MP.sel >= 0 && !mapPlaceOk(BM.places[MP.sel])) MP.sel = -1; mapDraw(); mapInfo(); }); // die Epochen filtern auch die Orte des Kapitels; „alle Orte“ bleibt ein eigener Schalter
+    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (MPER.has(k)) { if (MPER.size > 1) MPER.delete(k); } else MPER.add(k); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } if (MP.sel >= 0 && !mapPlaceOk(BM.places[MP.sel])) MP.sel = -1; mapDraw(); mapInfo(); }); // die Epochen filtern auch die Orte des Kapitels; „alle Orte“ bleibt ein eigener Schalter
     ['mapTowns', 'mapRoads'].forEach(id => { const el = host.$('#' + id); try { el.checked = localStorage.getItem(id) !== '0'; } catch { el.checked = true; } el.onchange = () => { try { localStorage.setItem(id, el.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); }; });
     host.$('#mapBord').onchange = () => { try { localStorage.setItem('mapBord', host.$('#mapBord').checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); };
     document.addEventListener('mousedown', e => { const p = host.$('#mapPanel'); if (p.hidden || p.classList.contains('docked') || !e.target.closest || e.target.closest('#mapPanel, #mapBtn, #suggest, #audioBar, #ctxMenu, #lkHover, #tip, #undoBar, dialog')) return; p.hidden = true; });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !host.$('#mapPanel').hidden && !document.querySelector('dialog[open]')) { if (MP.rul) { mapRulToggle(false); e.stopPropagation(); return; } host.$('#mapPanel').hidden = true; e.stopPropagation(); } }, true);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !host.$('#mapPanel').hidden && !document.querySelector('dialog[open]')) { if (MP.rul) { mapRulToggle(false); e.stopPropagation(); return; } if (!host.$('#mapOpts').hidden) { ebenen(false); e.stopPropagation(); return; } if (host.$('#mapPanel').classList.contains('mapFull')) { if (host.$('#mapQList').hidden) mapFull(false); else host.$('#mapQList').hidden = true; e.preventDefault(); e.stopImmediatePropagation(); return; } host.$('#mapPanel').hidden = true; e.stopPropagation(); } }, true);
     window.addEventListener('resize', () => { if (!host.$('#mapPanel').hidden) mapDrawSoon(); });
     const cv = host.$('#mapCv'), mc = (e) => { const b = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; return [(e.clientX - b.left) * d, (e.clientY - b.top) * d]; };
     // Mausrad zoomt; Zwei-Finger-Wischen auf dem Trackpad verschiebt, Pinch (Strg) bzw. Cmd/Alt + Rad zoomt. Maus oder Trackpad entscheidet das erste Ereignis einer Geste:
@@ -859,6 +874,12 @@ window.LibraryMap = (() => {
     host.$('#mapZout').onclick = () => { const { w, h } = mapSize(); mapZoom(1 / 1.8, w / 2, h / 2); };
     host.$('#mapZfit').onclick = () => { mapFit(); mapDraw(); };
     host.$('#mapRulB').onclick = () => mapRulToggle();
+    const ebenen = on => { const o = host.$('#mapOpts'); if (o.hidden === !on) return; o.hidden = !on; host.$('#mapEbB').classList.toggle('on', on); host.$('#mapEbB').setAttribute('aria-expanded', String(on)); mapDraw(); };
+    host.$('#mapEbB').onclick = () => ebenen(host.$('#mapOpts').hidden); host.$('#mapCv').addEventListener('mousedown', () => ebenen(false));
+    host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
+    host.$('#mapFull').onclick = () => mapFull(!host.$('#mapPanel').classList.contains('mapFull'));
+    host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]')) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
+    new MutationObserver(() => { if (host.$('#mapPanel').hidden) mapFull(false); }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });
     host.$('#mapJerB').onclick = mapJerGo;
     host.$('#mapLegB').onclick = () => { const l = host.$('#mapLegend'); l.hidden = !l.hidden; host.$('#mapLegB').classList.toggle('on', !l.hidden); mapDraw(); };
     { const jb = host.$('#mapJer'), set = () => jb.classList.toggle('min', !!JER.opt.min); set(); jb.querySelector('b').onclick = () => { JER.opt.min = JER.opt.min ? 0 : 1; try { localStorage.setItem('jerOpt', JSON.stringify(JER.opt)); } catch { /* egal */ } set(); mapDraw(); }; } // Kasten der Jerusalem-Ebenen einklappbar
@@ -869,6 +890,7 @@ window.LibraryMap = (() => {
     if (BM.alma && BM.alma.size) host.$('#mapCredit').textContent += ' · Orte in der rabbinischen Literatur: ALMA (Ido Wachtel, Hebrew University GIS)';
     host.$('#mapCredit').textContent += ' · Jerusalem: Ordnance Survey of Jerusalem (Wilson 1865, gemeinfrei, Wikimedia Commons) · heutige Stadt: © OpenStreetMap-Mitwirkende (ODbL)';
     host.$('#mapCredit').textContent += ' · ' + I18N.t('Bäche und Wadis, heutige Orte: © OpenStreetMap-Mitwirkende (ODbL), Natural Earth · Römische Straßen: Itiner-e (de Soto, Pažout, Brughmans u. a. 2025, CC BY 4.0, itiner-e.org)');
+    { const c = document.createElement('div'); c.className = 'lh'; c.textContent = host.$('#mapCredit').textContent; host.$('#mapLegend').append(c); } // die Quellen bleiben erreichbar, wenn der Text eingeklappt ist
     // Vorschau der Verse beim Überfahren: Verslinks in der Info und Orte auf der Karte
     host.$('#mapInfo').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref], .olr[data-ref]'); if (!a || !host.hovApi || a.dataset.ref === host.hovApi.current()) return; host.hovApi.start(a, a.dataset.ref, false, false); });
     host.$('#mapInfo').addEventListener('mouseout', e => { if (host.hovApi && e.target.closest('a[data-ref], .olr[data-ref]')) host.hovApi.hide(); });
@@ -877,13 +899,16 @@ window.LibraryMap = (() => {
     { const P = host.$('#mapPanel'), W = host.$('#mapWrap'); let mw = 0, mh = 0; try { mw = +localStorage.getItem('mapW') || 0; mh = +localStorage.getItem('mapH2') || 0; } catch { /* egal */ }
       const setW = w => { if (!w) { P.style.width = ''; return; } P.style.width = Math.max(360, Math.min(window.innerWidth - 120, w)) + 'px'; };
       const setH = h => { if (!h) { W.style.flex = ''; return; } W.style.flex = `0 0 ${Math.max(140, Math.min(P.clientHeight - 160, h))}px`; };
-      setW(mw); setH(mh);
+      const setS = w => { if (w) P.style.setProperty('--map-side', Math.max(200, Math.min(P.clientWidth * 0.6 || 600, w)) + 'px'); else P.style.removeProperty('--map-side'); }; // Breite der Textspalte neben der Karte
+      let ms = 0; try { ms = +localStorage.getItem('mapSide') || 0; } catch { /* egal */ }
+      setW(mw); setH(mh); if (ms) P.style.setProperty('--map-side', Math.max(200, ms) + 'px');
+      const wide = () => P.classList.contains('mapWide');
       const drag = (el, move, done) => el.addEventListener('mousedown', ev => { ev.preventDefault(); const rt = document.documentElement; rt.classList.add('cmt-dragging'); const mv = e2 => move(e2), up = () => { rt.classList.remove('cmt-dragging'); document.removeEventListener('mousemove', mv); document.removeEventListener('mouseup', up); done(); }; document.addEventListener('mousemove', mv); document.addEventListener('mouseup', up); });
       drag(host.$('#mapResize'), e2 => { const r = P.getBoundingClientRect(); setW(r.right - e2.clientX); mapDrawSoon(); }, () => { try { localStorage.setItem('mapW', String(parseInt(P.style.width) || 0)); } catch { /* egal */ } });
-      drag(host.$('#mapSplit'), e2 => { setH(e2.clientY - W.getBoundingClientRect().top); mapDrawSoon(); }, () => { try { localStorage.setItem('mapH2', String(parseInt(W.style.flex.split(' ')[2]) || 0)); } catch { /* egal */ } });
+      drag(host.$('#mapSplit'), e2 => { if (wide()) setS(e2.clientX - P.getBoundingClientRect().left); else setH(e2.clientY - W.getBoundingClientRect().top); mapDrawSoon(); }, () => { try { if (wide()) { localStorage.setItem('mapSide', String(parseInt(P.style.getPropertyValue('--map-side')) || 0)); return; } localStorage.setItem('mapH2', String(parseInt(W.style.flex.split(' ')[2]) || 0)); } catch { /* egal */ } });
       host.$('#mapResize').addEventListener('dblclick', () => { setW(0); try { localStorage.removeItem('mapW'); } catch { /* egal */ } mapDraw(); });
-      host.$('#mapSplit').addEventListener('dblclick', () => { setH(0); try { localStorage.removeItem('mapH2'); } catch { /* egal */ } mapDraw(); });
-      if (window.ResizeObserver) new ResizeObserver(() => { if (!P.hidden) mapDrawSoon(); }).observe(W); }
+      host.$('#mapSplit').addEventListener('dblclick', () => { const k = wide() ? (setS(0), 'mapSide') : (setH(0), 'mapH2'); try { localStorage.removeItem(k); } catch { /* egal */ } mapDraw(); });
+      if (window.ResizeObserver) { new ResizeObserver(() => { if (P.hidden) return; requestAnimationFrame(() => { if (!P.hidden && mapFitted()) mapFit(); mapDrawSoon(); }); }).observe(W); new ResizeObserver(() => requestAnimationFrame(mapLay)).observe(P); } }
     if (!BR.length) host.$('#mapRoute').hidden = true;
     host.$('#mapRuler').addEventListener('mousemove', e => { const c = e.target.closest && e.target.closest('#mapRulProf'), R = MP.rul; if (!c || !R || !R.prof || !R.profX) return; const bx = c.getBoundingClientRect(), x = e.clientX - bx.left, tot = R.prof[R.prof.length - 1].km || 1, km = Math.max(0, Math.min(tot, (x - 34) / (bx.width - 38) * tot)); let k = R.prof.findIndex(p => p.km >= km); if (k < 0) k = R.prof.length - 1; mapProfDraw(k); mapDraw(); });
     host.$('#mapRuler').addEventListener('mouseleave', () => { const R = MP.rul; if (R && R.hov) { R.hov = null; mapProfDraw(null); mapDraw(); } });

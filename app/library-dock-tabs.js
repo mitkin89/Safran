@@ -87,6 +87,7 @@ function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=
  // Handle pane dismissal before the individual controllers' Escape handlers.
  window.addEventListener('keydown',e=>{
   if(e.key!=='Escape'||e.defaultPrevented||e.isComposing||!visible().length||document.documentElement.dataset.tab==='dict')return;
+  if(document.querySelector('#mapPanel.mapFull:not([hidden]),#mapPanel:not([hidden]) #mapOpts:not([hidden])'))return; // Karte im ganzen Fenster oder ihre Ebenen offen: Esc gehört der Karte
   if(document.querySelector('dialog[open],#wpop,#tcHover,#kenWitness,#tcSettings[open],#masoraSettings[open],#masoraWitnessOptions:not([hidden])'))return;
   if(['#findBar','#dispPanel','#dictSug','#fmFind','#suggest','#ctxMenu','#dictSelP'].some(s=>{const el=$(s);return el&&!el.hidden&&el.getClientRects().length;}))return;
   if(peerVisible()&&focusSide()!==side)return;

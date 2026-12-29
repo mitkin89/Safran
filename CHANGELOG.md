@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, more room:** in a wide panel the text stands beside the map instead of below it (drag to size) and can be folded away; it returns when you choose a place. Periods, borders, modern towns and roads are now under “Layers” on the map, with the coloured dots of the periods beside it. ⛶ shows the map in the whole window, Esc leads back.
 - **Urim and Tummim** are now the standard commentaries: selected everywhere until you deselect them, and at the top of the list of commentators. At first the comments open in the language of the interface.
 - **Phone, choosing a passage:** the sheet behind the title now offers the books of the Tanakh (Torah, Prophets, Writings) above the chapters, so another book is a few taps away without typing. “Recently read” lists the last passages in other books.
 - **On the phone (browser version):** pulling down at the very top of the page no longer reloads it.

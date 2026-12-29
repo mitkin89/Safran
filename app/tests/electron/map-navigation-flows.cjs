@@ -14,6 +14,18 @@ module.exports=async({win,js,waitFor})=>{
  try{
   await js("if(document.querySelector('#mapPanel').hidden)document.querySelector('#mapBtn').click()");
   await waitFor("window.__MP?.ok",'Kartenrelief');
+  // Ebenen auf der Karte, Text einklappen, ganzes Fenster; Esc führt schrittweise zurück und schließt die Karte nicht
+  const esc="document.body.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}))",has=c=>js(`document.querySelector('#mapPanel').classList.contains('${c}')`);
+  await js("document.querySelector('#mapEbB').click()");assert(await js("!document.querySelector('#mapOpts').hidden"),'Ebenen offen');
+  const hoch=await js("document.querySelector('#mapWrap').getBoundingClientRect().height*document.querySelector('#mapWrap').getBoundingClientRect().width");
+  await js("document.querySelector('#mapFold').click()");assert(await has('mapOff'),'Text eingeklappt');
+  assert(await js("document.querySelector('#mapWrap').getBoundingClientRect().height*document.querySelector('#mapWrap').getBoundingClientRect().width")>hoch,'eingeklappt ist die Karte größer');
+  await js("document.querySelector('#mapFull').click()");assert(await has('mapFull'),'ganzes Fenster');
+  assert(await js("(b=>b.left===0&&b.top===0&&Math.round(b.width)===document.documentElement.clientWidth&&Math.round(b.height)===innerHeight)(document.querySelector('#mapPanel').getBoundingClientRect())"),'Karte füllt das Fenster');
+  assert(await js("(b=>document.elementFromPoint(b.left+b.width/2,b.top+b.height/2)?.id==='mapQ')(document.querySelector('#mapQ').getBoundingClientRect())"),'Ortssuche im ganzen Fenster erreichbar');
+  await js(esc);assert(await js("document.querySelector('#mapOpts').hidden")&&await has('mapFull'),'Esc schließt zuerst die Ebenen');
+  await js(esc);assert(!(await has('mapFull'))&&await js("!document.querySelector('#mapPanel').hidden"),'Esc verlässt das ganze Fenster');
+  await js("document.querySelector('#mapFold').click()");assert(!(await has('mapOff')),'Text wieder da');
   // Ortssuche: „Lachish“ / hebräisch
   await js("{const q=document.querySelector('#mapQ');q.focus();q.value='lachi';q.dispatchEvent(new Event('input'))}");
   await waitFor("document.querySelector('#mapQList .mq[data-i]')",'Ortssuche: Treffer');
