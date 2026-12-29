@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור).",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Lange Abschnitte in Unterpunkte geteilt, die Grenzen am Text und, wo dort Zwischenüberschriften stehen, an „Da'at Mikra“ geprüft.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Long sections divided into sub-points, checked against the text and, where it has subheadings, Da'at Mikra.",
  "sections": [
   {
    "head": "פרשת במדבר",
@@ -16,7 +16,27 @@
      "ref": "1:1-46",
      "text": "מנין בני ישראל",
      "text_de": "Zählung der Kinder Israels",
-     "text_en": "Census of the Israelites"
+     "text_en": "Census of the Israelites",
+     "sub": [
+      {
+       "ref": "1:1-4",
+       "text": "הציווי",
+       "text_de": "Der Auftrag",
+       "text_en": "The instruction"
+      },
+      {
+       "ref": "1:17-43",
+       "text": "מניין השבטים",
+       "text_de": "Die Zahlen der Stämme",
+       "text_en": "The numbers of the tribes"
+      },
+      {
+       "ref": "1:44-46",
+       "text": "סך הכול",
+       "text_de": "Die Gesamtzahl",
+       "text_en": "The total"
+      }
+     ]
     },
     {
      "ref": "1:5-16",
@@ -34,7 +54,45 @@
      "ref": "2",
      "text": "סדר מחנה ישראל",
      "text_de": "Ordnung des Lagers Israels",
-     "text_en": "Arrangement of the camp of Israel"
+     "text_en": "Arrangement of the camp of Israel",
+     "sub": [
+      {
+       "ref": "2:3-9",
+       "text": "מזרח: יהודה",
+       "text_de": "Osten: Juda",
+       "text_en": "East: Judah"
+      },
+      {
+       "ref": "2:10-16",
+       "text": "דרום: ראובן",
+       "text_de": "Süden: Ruben",
+       "text_en": "South: Reuben"
+      },
+      {
+       "ref": "2:17",
+       "text": "באמצע: הלוויים",
+       "text_de": "Mitte: die Leviten",
+       "text_en": "Centre: the Levites"
+      },
+      {
+       "ref": "2:18-24",
+       "text": "מערב: אפרים",
+       "text_de": "Westen: Ephraim",
+       "text_en": "West: Ephraim"
+      },
+      {
+       "ref": "2:25-31",
+       "text": "צפון: דן",
+       "text_de": "Norden: Dan",
+       "text_en": "North: Dan"
+      },
+      {
+       "ref": "2:32-34",
+       "text": "סך הכול",
+       "text_de": "Die Gesamtzahl",
+       "text_en": "The total"
+      }
+     ]
     },
     {
      "ref": "3:1-4",
@@ -58,7 +116,33 @@
      "ref": "3:14-39",
      "text": "מנין הלויים ומשמרתם",
      "text_de": "Zählung der Leviten und ihr Dienst",
-     "text_en": "Census of the Levites and their duties"
+     "text_en": "Census of the Levites and their duties",
+     "sub": [
+      {
+       "ref": "3:21-26",
+       "text": "גרשון",
+       "text_de": "Gerschon",
+       "text_en": "Gershon"
+      },
+      {
+       "ref": "3:27-32",
+       "text": "קהת",
+       "text_de": "Kehat",
+       "text_en": "Kohath"
+      },
+      {
+       "ref": "3:33-37",
+       "text": "מררי",
+       "text_de": "Merari",
+       "text_en": "Merari"
+      },
+      {
+       "ref": "3:38-39",
+       "text": "משה, אהרן וסך הכול",
+       "text_de": "Mose, Aharon und die Gesamtzahl",
+       "text_en": "Moses, Aaron and the total"
+      }
+     ]
     },
     {
      "ref": "3:40-51",
@@ -161,7 +245,27 @@
      "ref": "6:1-21",
      "text": "דיני נזיר",
      "text_de": "Gesetze des Nasiräers",
-     "text_en": "Laws of the Nazirite"
+     "text_en": "Laws of the Nazirite",
+     "sub": [
+      {
+       "ref": "6:1-8",
+       "text": "איסורי הנזיר",
+       "text_de": "Was dem Nasiräer verboten ist",
+       "text_en": "What is forbidden to the nazirite"
+      },
+      {
+       "ref": "6:9-12",
+       "text": "נזיר שנטמא",
+       "text_de": "Verunreinigung",
+       "text_en": "Defilement"
+      },
+      {
+       "ref": "6:13-21",
+       "text": "סיום הנזירות",
+       "text_de": "Ende der Nasiräerzeit",
+       "text_en": "End of the nazirite period"
+      }
+     ]
     },
     {
      "ref": "6:3",
@@ -250,7 +354,27 @@
      "ref": "7",
      "text": "קרבנות נשיאי ישראל",
      "text_de": "Opfer der Fürsten Israels",
-     "text_en": "Offerings of the princes of Israel"
+     "text_en": "Offerings of the princes of Israel",
+     "sub": [
+      {
+       "ref": "7:1-11",
+       "text": "פתיחה: העגלות והבקר",
+       "text_de": "Eröffnung: Wagen und Rinder",
+       "text_en": "Opening: wagons and oxen"
+      },
+      {
+       "ref": "7:12-83",
+       "text": "קרבנות שנים־עשר הנשיאים",
+       "text_de": "Die Opfer der zwölf Fürsten",
+       "text_en": "The offerings of the twelve princes"
+      },
+      {
+       "ref": "7:84-89",
+       "text": "סיום",
+       "text_de": "Abschluss",
+       "text_en": "Conclusion"
+      }
+     ]
     },
     {
      "ref": "7:9",
@@ -365,7 +489,33 @@
      "ref": "11:4-35",
      "text": "פרשת המתאווים לבשר ועונשם",
      "text_de": "Die nach Fleisch Gelüstenden und ihre Strafe",
-     "text_en": "Those craving meat and their punishment"
+     "text_en": "Those craving meat and their punishment",
+     "sub": [
+      {
+       "ref": "11:4-9",
+       "text": "התאווה לבשר",
+       "text_de": "Das Verlangen nach Fleisch",
+       "text_en": "The craving for meat"
+      },
+      {
+       "ref": "11:10-15",
+       "text": "תלונת משה",
+       "text_de": "Moses Klage",
+       "text_en": "Moses' complaint"
+      },
+      {
+       "ref": "11:16-23",
+       "text": "תשובת ה'",
+       "text_de": "Die Antwort des Ewigen",
+       "text_en": "The Lord's answer"
+      },
+      {
+       "ref": "11:31-35",
+       "text": "השלו והעונש",
+       "text_de": "Wachteln und Strafe",
+       "text_en": "Quail and punishment"
+      }
+     ]
     },
     {
      "ref": "11:24-30",
@@ -390,7 +540,21 @@
      "ref": "13:1-20",
      "text": "שילוח המרגלים",
      "text_de": "Aussendung der Kundschafter",
-     "text_en": "Sending out the spies"
+     "text_en": "Sending out the spies",
+     "sub": [
+      {
+       "ref": "13:1-16",
+       "text": "שמות המרגלים",
+       "text_de": "Die Namen der Kundschafter",
+       "text_en": "The names of the scouts"
+      },
+      {
+       "ref": "13:17-20",
+       "text": "הוראות משה",
+       "text_de": "Moses Anweisungen",
+       "text_en": "Moses' instructions"
+      }
+     ]
     },
     {
      "ref": "13:21-26",
@@ -584,7 +748,21 @@
      "ref": "18:8-32",
      "text": "מתנות כהונה ולויה",
      "text_de": "Priester- und Levitengaben",
-     "text_en": "Gifts of the priesthood and the Levites"
+     "text_en": "Gifts of the priesthood and the Levites",
+     "sub": [
+      {
+       "ref": "18:8-20",
+       "text": "מתנות הכהנים",
+       "text_de": "Die Gaben der Priester",
+       "text_en": "The priests' gifts"
+      },
+      {
+       "ref": "18:21-32",
+       "text": "מתנות הלוויים",
+       "text_de": "Die Gaben der Leviten",
+       "text_en": "The Levites' gifts"
+      }
+     ]
     },
     {
      "ref": "18:15",
@@ -762,7 +940,39 @@
      "ref": "23-24",
      "text": "ברכות בלעם ע\"פ ה'",
      "text_de": "Bileams Segnungen auf Geheiß des Ewigen",
-     "text_en": "Balaam's blessings at the Lord's command"
+     "text_en": "Balaam's blessings at the Lord's command",
+     "sub": [
+      {
+       "ref": "23:1-12",
+       "text": "המשל הראשון",
+       "text_de": "Erster Spruch",
+       "text_en": "First oracle"
+      },
+      {
+       "ref": "23:13-26",
+       "text": "המשל השני",
+       "text_de": "Zweiter Spruch",
+       "text_en": "Second oracle"
+      },
+      {
+       "ref": "23:27-24:9",
+       "text": "המשל השלישי",
+       "text_de": "Dritter Spruch",
+       "text_en": "Third oracle"
+      },
+      {
+       "ref": "24:10-19",
+       "text": "המשל הרביעי",
+       "text_de": "Vierter Spruch",
+       "text_en": "Fourth oracle"
+      },
+      {
+       "ref": "24:20-25",
+       "text": "המשלים על העמים",
+       "text_de": "Sprüche über die Völker",
+       "text_en": "Oracles on the nations"
+      }
+     ]
     },
     {
      "ref": "25:1-3",
@@ -799,7 +1009,87 @@
      "ref": "26:1-51",
      "text": "מנין בני ישראל",
      "text_de": "Zählung der Kinder Israels",
-     "text_en": "Census of the Israelites"
+     "text_en": "Census of the Israelites",
+     "sub": [
+      {
+       "ref": "26:5-11",
+       "text": "ראובן",
+       "text_de": "Ruben",
+       "text_en": "Reuben"
+      },
+      {
+       "ref": "26:12-14",
+       "text": "שמעון",
+       "text_de": "Simeon",
+       "text_en": "Simeon"
+      },
+      {
+       "ref": "26:15-18",
+       "text": "גד",
+       "text_de": "Gad",
+       "text_en": "Gad"
+      },
+      {
+       "ref": "26:19-22",
+       "text": "יהודה",
+       "text_de": "Juda",
+       "text_en": "Judah"
+      },
+      {
+       "ref": "26:23-25",
+       "text": "יששכר",
+       "text_de": "Issachar",
+       "text_en": "Issachar"
+      },
+      {
+       "ref": "26:26-27",
+       "text": "זבולון",
+       "text_de": "Sebulun",
+       "text_en": "Zebulun"
+      },
+      {
+       "ref": "26:28-34",
+       "text": "מנשה",
+       "text_de": "Manasse",
+       "text_en": "Manasseh"
+      },
+      {
+       "ref": "26:35-37",
+       "text": "אפרים",
+       "text_de": "Ephraim",
+       "text_en": "Ephraim"
+      },
+      {
+       "ref": "26:38-41",
+       "text": "בנימין",
+       "text_de": "Benjamin",
+       "text_en": "Benjamin"
+      },
+      {
+       "ref": "26:42-43",
+       "text": "דן",
+       "text_de": "Dan",
+       "text_en": "Dan"
+      },
+      {
+       "ref": "26:44-47",
+       "text": "אשר",
+       "text_de": "Ascher",
+       "text_en": "Asher"
+      },
+      {
+       "ref": "26:48-50",
+       "text": "נפתלי",
+       "text_de": "Naftali",
+       "text_en": "Naphtali"
+      },
+      {
+       "ref": "26:51",
+       "text": "סך הכול",
+       "text_de": "Die Gesamtzahl",
+       "text_en": "The total"
+      }
+     ]
     },
     {
      "ref": "26:52-56",
@@ -938,7 +1228,27 @@
      "ref": "30",
      "text": "דיני נדרים",
      "text_de": "Gesetze der Gelübde",
-     "text_en": "Laws of vows"
+     "text_en": "Laws of vows",
+     "sub": [
+      {
+       "ref": "30:2-3",
+       "text": "נדרי איש",
+       "text_de": "Der Mann",
+       "text_en": "A man"
+      },
+      {
+       "ref": "30:4-6",
+       "text": "הבת בבית אביה",
+       "text_de": "Die Tochter im Haus des Vaters",
+       "text_en": "The daughter in her father's house"
+      },
+      {
+       "ref": "30:7-16",
+       "text": "האישה הנשואה, האלמנה והגרושה",
+       "text_de": "Ehefrau, Witwe und Geschiedene",
+       "text_en": "Wife, widow and divorced woman"
+      }
+     ]
     },
     {
      "ref": "30:2-17",
@@ -958,7 +1268,21 @@
      "ref": "31:1-18",
      "text": "מלחמת מדין",
      "text_de": "Der Krieg gegen Midian",
-     "text_en": "The war against Midian"
+     "text_en": "The war against Midian",
+     "sub": [
+      {
+       "ref": "31:1-12",
+       "text": "המלחמה",
+       "text_de": "Der Feldzug",
+       "text_en": "The campaign"
+      },
+      {
+       "ref": "31:13-18",
+       "text": "קצף משה",
+       "text_de": "Moses Zorn",
+       "text_en": "Moses' anger"
+      }
+     ]
     },
     {
      "ref": "31:19-24",
@@ -970,13 +1294,53 @@
      "ref": "31:25-54",
      "text": "חלוקת שלל המלחמה",
      "text_de": "Verteilung der Kriegsbeute",
-     "text_en": "Division of the spoils of war"
+     "text_en": "Division of the spoils of war",
+     "sub": [
+      {
+       "ref": "31:25-47",
+       "text": "חלוקת המלקוח",
+       "text_de": "Die Teilung der Beute",
+       "text_en": "The division of the spoil"
+      },
+      {
+       "ref": "31:48-54",
+       "text": "קרבן שרי הצבא",
+       "text_de": "Die Weihgabe der Hauptleute",
+       "text_en": "The officers' offering"
+      }
+     ]
     },
     {
      "ref": "32",
      "text": "הנחלת גד וראובן וחצי המנשה בעבר הירדן",
      "text_de": "Zuteilung des Erbes an Gad, Ruben und den halben Stamm Manasse jenseits des Jordans",
-     "text_en": "Allotment of inheritance to Gad, Reuben and half the tribe of Manasseh across the Jordan"
+     "text_en": "Allotment of inheritance to Gad, Reuben and half the tribe of Manasseh across the Jordan",
+     "sub": [
+      {
+       "ref": "32:1-5",
+       "text": "הבקשה",
+       "text_de": "Die Bitte",
+       "text_en": "The request"
+      },
+      {
+       "ref": "32:6-15",
+       "text": "תוכחת משה",
+       "text_de": "Moses Vorwurf",
+       "text_en": "Moses' rebuke"
+      },
+      {
+       "ref": "32:16-32",
+       "text": "ההסכם",
+       "text_de": "Die Einigung",
+       "text_en": "The agreement"
+      },
+      {
+       "ref": "32:33-42",
+       "text": "חלוקת הארץ",
+       "text_de": "Die Zuteilung des Landes",
+       "text_en": "The allotment of the land"
+      }
+     ]
     }
    ]
   },
@@ -989,7 +1353,27 @@
      "ref": "33:1-49",
      "text": "מסעות ישראל במדבר",
      "text_de": "Die Züge Israels in der Wüste",
-     "text_en": "The journeys of Israel in the wilderness"
+     "text_en": "The journeys of Israel in the wilderness",
+     "sub": [
+      {
+       "ref": "33:1-15",
+       "text": "ממצרים עד סיני",
+       "text_de": "Von Ägypten zum Sinai",
+       "text_en": "From Egypt to Sinai"
+      },
+      {
+       "ref": "33:16-36",
+       "text": "מסיני עד קדש",
+       "text_de": "Vom Sinai nach Kadesch",
+       "text_en": "From Sinai to Kadesh"
+      },
+      {
+       "ref": "33:37-49",
+       "text": "מקדש עד ערבות מואב",
+       "text_de": "Von Kadesch in die Steppen Moabs",
+       "text_en": "From Kadesh to the plains of Moab"
+      }
+     ]
     },
     {
      "ref": "33:38-39",
@@ -1032,7 +1416,27 @@
      "ref": "35:9-30",
      "text": "דיני רוצח בשוגג ובמזיד ועיר מקלט",
      "text_de": "Gesetze über den unabsichtlichen und den vorsätzlichen Mörder und die Zufluchtsstadt",
-     "text_en": "Laws of the unintentional and intentional murderer and the city of refuge"
+     "text_en": "Laws of the unintentional and intentional murderer and the city of refuge",
+     "sub": [
+      {
+       "ref": "35:9-15",
+       "text": "ערי המקלט",
+       "text_de": "Die Zufluchtsstädte",
+       "text_en": "The cities of refuge"
+      },
+      {
+       "ref": "35:16-21",
+       "text": "הרוצח במזיד",
+       "text_de": "Der vorsätzliche Mörder",
+       "text_en": "The deliberate murderer"
+      },
+      {
+       "ref": "35:22-29",
+       "text": "הרוצח בשגגה",
+       "text_de": "Der unabsichtliche Totschläger",
+       "text_en": "The unintentional killer"
+      }
+     ]
     },
     {
      "ref": "35:12",

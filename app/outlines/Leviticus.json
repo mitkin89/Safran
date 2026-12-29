@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור).",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Lange Abschnitte in Unterpunkte geteilt, die Grenzen am Text und, wo dort Zwischenüberschriften stehen, an „Da'at Mikra“ geprüft.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Long sections divided into sub-points, checked against the text and, where it has subheadings, Da'at Mikra.",
  "sections": [
   {
    "head": "פרשת ויקרא",
@@ -16,7 +16,27 @@
      "ref": "1",
      "text": "דיני קרבן עולה",
      "text_de": "Gesetze des Ganzopfers",
-     "text_en": "Laws of the burnt offering"
+     "text_en": "Laws of the burnt offering",
+     "sub": [
+      {
+       "ref": "1:1-9",
+       "text": "מן הבקר",
+       "text_de": "Vom Rind",
+       "text_en": "From the herd"
+      },
+      {
+       "ref": "1:10-13",
+       "text": "מן הצאן",
+       "text_de": "Vom Kleinvieh",
+       "text_en": "From the flock"
+      },
+      {
+       "ref": "1:14-17",
+       "text": "מן העוף",
+       "text_de": "Vom Geflügel",
+       "text_en": "From the birds"
+      }
+     ]
     },
     {
      "ref": "1",
@@ -29,7 +49,33 @@
      "ref": "2",
      "text": "דיני מנחות",
      "text_de": "Gesetze der Speiseopfer",
-     "text_en": "Laws of the meal offerings"
+     "text_en": "Laws of the meal offerings",
+     "sub": [
+      {
+       "ref": "2:1-3",
+       "text": "סולת",
+       "text_de": "Feinmehl",
+       "text_en": "Fine flour"
+      },
+      {
+       "ref": "2:4-10",
+       "text": "מאפה",
+       "text_de": "Gebackenes",
+       "text_en": "Baked offerings"
+      },
+      {
+       "ref": "2:11-13",
+       "text": "שאור, דבש ומלח",
+       "text_de": "Sauerteig, Honig und Salz",
+       "text_en": "Leaven, honey and salt"
+      },
+      {
+       "ref": "2:14-16",
+       "text": "מנחת ביכורים",
+       "text_de": "Erstlingsgabe",
+       "text_en": "First-fruits offering"
+      }
+     ]
     },
     {
      "ref": "2",
@@ -63,7 +109,27 @@
      "ref": "3",
      "text": "דיני קרבן שלמים",
      "text_de": "Gesetze des Heilsopfers",
-     "text_en": "Laws of the peace offering"
+     "text_en": "Laws of the peace offering",
+     "sub": [
+      {
+       "ref": "3:1-5",
+       "text": "מן הבקר",
+       "text_de": "Vom Rind",
+       "text_en": "From the herd"
+      },
+      {
+       "ref": "3:6-11",
+       "text": "כבש",
+       "text_de": "Schaf",
+       "text_en": "Sheep"
+      },
+      {
+       "ref": "3:12-17",
+       "text": "עז",
+       "text_de": "Ziege",
+       "text_en": "Goat"
+      }
+     ]
     },
     {
      "ref": "4:1-12",
@@ -417,7 +483,27 @@
      "ref": "8",
      "text": "עבודת שבעת ימי המילואים",
      "text_de": "Der Dienst während der sieben Einweihungstage",
-     "text_en": "The service during the seven days of inauguration"
+     "text_en": "The service during the seven days of inauguration",
+     "sub": [
+      {
+       "ref": "8:1-13",
+       "text": "הרחיצה, ההלבשה והמשיחה",
+       "text_de": "Waschung, Einkleidung und Salbung",
+       "text_en": "Washing, robing and anointing"
+      },
+      {
+       "ref": "8:14-30",
+       "text": "הקרבנות",
+       "text_de": "Die Opfer",
+       "text_en": "The offerings"
+      },
+      {
+       "ref": "8:31-36",
+       "text": "שבעת הימים בפתח האוהל",
+       "text_de": "Sieben Tage am Eingang des Zeltes",
+       "text_en": "Seven days at the entrance of the tent"
+      }
+     ]
     }
    ]
   },
@@ -430,7 +516,33 @@
      "ref": "9",
      "text": "קרבנות אהרן ביום השמיני",
      "text_de": "Die Opfer Aharons am achten Tag",
-     "text_en": "Aaron's sacrifices on the eighth day"
+     "text_en": "Aaron's sacrifices on the eighth day",
+     "sub": [
+      {
+       "ref": "9:1-7",
+       "text": "הציווי",
+       "text_de": "Der Auftrag",
+       "text_en": "The instruction"
+      },
+      {
+       "ref": "9:8-14",
+       "text": "קרבנות אהרן",
+       "text_de": "Aharons Opfer",
+       "text_en": "Aaron's offerings"
+      },
+      {
+       "ref": "9:15-21",
+       "text": "קרבנות העם",
+       "text_de": "Die Opfer des Volkes",
+       "text_en": "The people's offerings"
+      },
+      {
+       "ref": "9:22-24",
+       "text": "הברכה והאש",
+       "text_de": "Der Segen und das Feuer",
+       "text_en": "The blessing and the fire"
+      }
+     ]
     },
     {
      "ref": "10:1-7",
@@ -649,7 +761,39 @@
      "ref": "13:1-46",
      "text": "דיני נגעי אדם",
      "text_de": "Gesetze der Hautmale beim Menschen",
-     "text_en": "Laws of skin afflictions of a person"
+     "text_en": "Laws of skin afflictions of a person",
+     "sub": [
+      {
+       "ref": "13:1-17",
+       "text": "נגע בעור",
+       "text_de": "Male auf der Haut",
+       "text_en": "Marks on the skin"
+      },
+      {
+       "ref": "13:18-28",
+       "text": "שחין ומכווה",
+       "text_de": "Geschwür und Brandwunde",
+       "text_en": "Boil and burn"
+      },
+      {
+       "ref": "13:29-37",
+       "text": "נתק בראש ובזקן",
+       "text_de": "Kopf und Bart",
+       "text_en": "Head and beard"
+      },
+      {
+       "ref": "13:38-44",
+       "text": "בוהק וקרחת",
+       "text_de": "Blasse Flecken und Glatze",
+       "text_en": "Pale spots and baldness"
+      },
+      {
+       "ref": "13:45-46",
+       "text": "בדד ישב",
+       "text_de": "Außerhalb des Lagers",
+       "text_en": "Outside the camp"
+      }
+     ]
     },
     {
      "ref": "13:1-44",
@@ -696,7 +840,27 @@
      "ref": "14:1-32",
      "text": "סדר טהרת מצורע וקרבנותיו",
      "text_de": "Ordnung der Reinigung des Aussätzigen und seiner Opfer",
-     "text_en": "Procedure for the purification of the leper and his offerings"
+     "text_en": "Procedure for the purification of the leper and his offerings",
+     "sub": [
+      {
+       "ref": "14:1-9",
+       "text": "הטהרה הראשונה",
+       "text_de": "Die erste Reinigung",
+       "text_en": "The first purification"
+      },
+      {
+       "ref": "14:10-20",
+       "text": "קרבנות היום השמיני",
+       "text_de": "Die Opfer am achten Tag",
+       "text_en": "The offerings on the eighth day"
+      },
+      {
+       "ref": "14:21-32",
+       "text": "קרבן העני",
+       "text_de": "Das Opfer des Armen",
+       "text_en": "The offering of the poor"
+      }
+     ]
     },
     {
      "ref": "14:1-5",
@@ -730,7 +894,21 @@
      "ref": "14:33-57",
      "text": "דיני נגעי בתים וסדר טהרתם",
      "text_de": "Gesetze der Male an Häusern und die Ordnung ihrer Reinigung",
-     "text_en": "Laws of afflictions of houses and the procedure of their purification"
+     "text_en": "Laws of afflictions of houses and the procedure of their purification",
+     "sub": [
+      {
+       "ref": "14:33-53",
+       "text": "נגע הבית וטהרתו",
+       "text_de": "Das Mal am Haus und die Reinigung",
+       "text_en": "The mark in a house and its purification"
+      },
+      {
+       "ref": "14:54-57",
+       "text": "חתימה",
+       "text_de": "Abschluss",
+       "text_en": "Conclusion"
+      }
+     ]
     },
     {
      "ref": "14:33-53",
@@ -829,7 +1007,33 @@
      "ref": "16:3-28",
      "text": "סדר קרבנות וקטורת ביום הכיפורים",
      "text_de": "Ordnung der Opfer und des Räucherwerks am Jom Kippur",
-     "text_en": "Order of the sacrifices and incense on Yom Kippur"
+     "text_en": "Order of the sacrifices and incense on Yom Kippur",
+     "sub": [
+      {
+       "ref": "16:3-10",
+       "text": "ההכנה והגורלות",
+       "text_de": "Vorbereitung und Lose",
+       "text_en": "Preparation and lots"
+      },
+      {
+       "ref": "16:11-19",
+       "text": "העבודה בקודש",
+       "text_de": "Der Dienst im Heiligtum",
+       "text_en": "The service in the sanctuary"
+      },
+      {
+       "ref": "16:20-22",
+       "text": "השעיר לעזאזל",
+       "text_de": "Der Bock für Asasel",
+       "text_en": "The goat for Azazel"
+      },
+      {
+       "ref": "16:23-28",
+       "text": "סיום העבודה",
+       "text_de": "Abschluss des Dienstes",
+       "text_en": "End of the service"
+      }
+     ]
     },
     {
      "ref": "16:3-34",
@@ -886,7 +1090,33 @@
      "ref": "18",
      "text": "איסורי עריות",
      "text_de": "Verbotene Geschlechtsbeziehungen (Arajot)",
-     "text_en": "Forbidden sexual relations (arayot)"
+     "text_en": "Forbidden sexual relations (arayot)",
+     "sub": [
+      {
+       "ref": "18:1-5",
+       "text": "פתיחה",
+       "text_de": "Eröffnung",
+       "text_en": "Opening"
+      },
+      {
+       "ref": "18:6-18",
+       "text": "קרובי משפחה",
+       "text_de": "Verwandte",
+       "text_en": "Relatives"
+      },
+      {
+       "ref": "18:19-23",
+       "text": "איסורים נוספים",
+       "text_de": "Weitere Verbote",
+       "text_en": "Further prohibitions"
+      },
+      {
+       "ref": "18:24-30",
+       "text": "אזהרה",
+       "text_de": "Warnung",
+       "text_en": "Warning"
+      }
+     ]
     },
     {
      "ref": "18:6",
@@ -2546,10 +2776,30 @@
      "ref": "26:14-41",
      "text": "קללות אם לא ישמרו המצוות",
      "text_de": "Flüche, wenn sie die Gebote nicht halten",
-     "text_en": "Curses if they do not keep the commandments"
+     "text_en": "Curses if they do not keep the commandments",
+     "sub": [
+      {
+       "ref": "26:14-26",
+       "text": "העונשים בשלביהם",
+       "text_de": "Strafen in Stufen",
+       "text_en": "Punishments in stages"
+      },
+      {
+       "ref": "26:27-39",
+       "text": "חורבן וגלות",
+       "text_de": "Zerstörung und Exil",
+       "text_en": "Destruction and exile"
+      },
+      {
+       "ref": "26:40-41",
+       "text": "הווידוי",
+       "text_de": "Das Bekenntnis der Schuld",
+       "text_en": "The confession of guilt"
+      }
+     ]
     },
     {
-     "ref": "26:42-45",
+     "ref": "26:42-46",
      "text": "גם בקללתם יזכרם ה'",
      "text_de": "Auch in ihrer Verfluchung gedenkt der Ewige ihrer",
      "text_en": "Even amid their curse, the Lord remembers them"

@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור). · פרק א הורחב בחלוקת דעת מקרא.",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Kapitel 1 (bis 2,3) mit der Einteilung von „Da'at Mikra“ in Unterpunkten verfeinert; sechster Tag weiter unterteilt.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Chapter 1 (to 2:3) refined with the Da'at Mikra division as sub-points; the sixth day subdivided further.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Kapitel 1 (bis 2,3) mit der Einteilung von „Da'at Mikra“ in Unterpunkten verfeinert; sechster Tag weiter unterteilt. Weitere lange Abschnitte des Buches ebenfalls in Unterpunkte geteilt.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Chapter 1 (to 2:3) refined with the Da'at Mikra division as sub-points; the sixth day subdivided further. Other long sections of the book are likewise divided into sub-points.",
  "sections": [
   {
    "head": "פרשת בראשית",
@@ -140,7 +140,7 @@
      "text_en": "The command to man not to eat from the Tree of Knowledge"
     },
     {
-     "ref": "2:19-20",
+     "ref": "2:18-20",
      "text": "קריאת האדם שמות לבעלי החיים",
      "text_de": "Der Mensch gibt den Tieren Namen",
      "text_en": "Man names the animals"
@@ -215,7 +215,69 @@
      "ref": "5",
      "text": "עשרת הדורות שמאדם ועד נח ובניו ומנין שנותיהם",
      "text_de": "Die zehn Generationen von Adam bis Noach und seine Söhne und die Zahl ihrer Lebensjahre",
-     "text_en": "The ten generations from Adam to Noah and his sons, and the count of their years"
+     "text_en": "The ten generations from Adam to Noah and his sons, and the count of their years",
+     "sub": [
+      {
+       "ref": "5:1-5",
+       "text": "אדם",
+       "text_de": "Adam",
+       "text_en": "Adam"
+      },
+      {
+       "ref": "5:6-8",
+       "text": "שת",
+       "text_de": "Set",
+       "text_en": "Seth"
+      },
+      {
+       "ref": "5:9-11",
+       "text": "אנוש",
+       "text_de": "Enosch",
+       "text_en": "Enosh"
+      },
+      {
+       "ref": "5:12-14",
+       "text": "קינן",
+       "text_de": "Kenan",
+       "text_en": "Kenan"
+      },
+      {
+       "ref": "5:15-17",
+       "text": "מהללאל",
+       "text_de": "Mahalalel",
+       "text_en": "Mahalalel"
+      },
+      {
+       "ref": "5:18-20",
+       "text": "ירד",
+       "text_de": "Jered",
+       "text_en": "Jared"
+      },
+      {
+       "ref": "5:21-24",
+       "text": "חנוך",
+       "text_de": "Chanoch",
+       "text_en": "Enoch"
+      },
+      {
+       "ref": "5:25-27",
+       "text": "מתושלח",
+       "text_de": "Metuschelach",
+       "text_en": "Methuselah"
+      },
+      {
+       "ref": "5:28-31",
+       "text": "למך",
+       "text_de": "Lemech",
+       "text_en": "Lamech"
+      },
+      {
+       "ref": "5:32",
+       "text": "נח",
+       "text_de": "Noach",
+       "text_en": "Noah"
+      }
+     ]
     },
     {
      "ref": "6:1-8",
@@ -324,7 +386,27 @@
      "ref": "10",
      "text": "תולדות בני נח",
      "text_de": "Die Nachkommen der Söhne Noachs",
-     "text_en": "The descendants of Noah's sons"
+     "text_en": "The descendants of Noah's sons",
+     "sub": [
+      {
+       "ref": "10:2-5",
+       "text": "בני יפת",
+       "text_de": "Jafet",
+       "text_en": "Japheth"
+      },
+      {
+       "ref": "10:6-20",
+       "text": "בני חם",
+       "text_de": "Cham",
+       "text_en": "Ham"
+      },
+      {
+       "ref": "10:21-31",
+       "text": "בני שם",
+       "text_de": "Schem",
+       "text_en": "Shem"
+      }
+     ]
     },
     {
      "ref": "11:1-4",
@@ -342,7 +424,63 @@
      "ref": "11:10-28",
      "text": "עשרה דורות מנח לאברם",
      "text_de": "Zehn Generationen von Noach bis Abram",
-     "text_en": "Ten generations from Noah to Abram"
+     "text_en": "Ten generations from Noah to Abram",
+     "sub": [
+      {
+       "ref": "11:10-11",
+       "text": "שם",
+       "text_de": "Schem",
+       "text_en": "Shem"
+      },
+      {
+       "ref": "11:12-13",
+       "text": "ארפכשד",
+       "text_de": "Arpachschad",
+       "text_en": "Arpachshad"
+      },
+      {
+       "ref": "11:14-15",
+       "text": "שלח",
+       "text_de": "Schelach",
+       "text_en": "Shelah"
+      },
+      {
+       "ref": "11:16-17",
+       "text": "עבר",
+       "text_de": "Ewer",
+       "text_en": "Eber"
+      },
+      {
+       "ref": "11:18-19",
+       "text": "פלג",
+       "text_de": "Peleg",
+       "text_en": "Peleg"
+      },
+      {
+       "ref": "11:20-21",
+       "text": "רעו",
+       "text_de": "Reu",
+       "text_en": "Reu"
+      },
+      {
+       "ref": "11:22-23",
+       "text": "שרוג",
+       "text_de": "Serug",
+       "text_en": "Serug"
+      },
+      {
+       "ref": "11:24-25",
+       "text": "נחור",
+       "text_de": "Nachor",
+       "text_en": "Nahor"
+      },
+      {
+       "ref": "11:26-28",
+       "text": "תרח",
+       "text_de": "Terach",
+       "text_en": "Terah"
+      }
+     ]
     },
     {
      "ref": "11:29-30",
@@ -473,7 +611,7 @@
      "text_en": "The change of Sarai's name to Sarah, the promise that she will bear a son and that he shall be called Isaac"
     },
     {
-     "ref": "17:24-27",
+     "ref": "17:23-27",
      "text": "מילת אברהם וכל אנשי ביתו",
      "text_de": "Die Beschneidung Abrahams und aller Männer seines Hauses",
      "text_en": "The circumcision of Abraham and all the men of his household"
@@ -525,7 +663,27 @@
      "ref": "19:12-29",
      "text": "הצלת לוט ומשפחתו והימלטו לצוער והפיכת הערים",
      "text_de": "Die Rettung Lots und seiner Familie, ihre Flucht nach Zoar und die Zerstörung der Städte",
-     "text_en": "The rescue of Lot and his family, their escape to Zoar and the overthrow of the cities"
+     "text_en": "The rescue of Lot and his family, their escape to Zoar and the overthrow of the cities",
+     "sub": [
+      {
+       "ref": "19:12-16",
+       "text": "המלאכים מאיצים בלוט",
+       "text_de": "Die Engel drängen Lot zum Aufbruch",
+       "text_en": "The angels urge Lot to leave"
+      },
+      {
+       "ref": "19:17-23",
+       "text": "המנוסה לצוער",
+       "text_de": "Die Flucht nach Zoar",
+       "text_en": "The flight to Zoar"
+      },
+      {
+       "ref": "19:24-29",
+       "text": "הפיכת הערים",
+       "text_de": "Die Zerstörung der Städte",
+       "text_en": "The destruction of the cities"
+      }
+     ]
     },
     {
      "ref": "19:30-38",
@@ -598,7 +756,33 @@
      "ref": "23",
      "text": "מיתת שרה וקניית אברהם מערת המכפלה לקבורתה",
      "text_de": "Saras Tod und Abrahams Kauf der Höhle Machpela für ihre Bestattung",
-     "text_en": "Sarah's death and Abraham's purchase of the Cave of Machpelah for her burial"
+     "text_en": "Sarah's death and Abraham's purchase of the Cave of Machpelah for her burial",
+     "sub": [
+      {
+       "ref": "23:1-2",
+       "text": "מות שרה",
+       "text_de": "Saras Tod",
+       "text_en": "Sarah's death"
+      },
+      {
+       "ref": "23:3-9",
+       "text": "בקשת אברהם מבני חת",
+       "text_de": "Abrahams Bitte an die Söhne Chets",
+       "text_en": "Abraham's request to the sons of Heth"
+      },
+      {
+       "ref": "23:10-16",
+       "text": "המקח עם עפרון",
+       "text_de": "Der Kauf von Ephron",
+       "text_en": "The purchase from Ephron"
+      },
+      {
+       "ref": "23:17-20",
+       "text": "הקבורה במכפלה",
+       "text_de": "Das Begräbnis in Machpela",
+       "text_en": "The burial at Machpelah"
+      }
+     ]
     },
     {
      "ref": "24:1-9",
@@ -616,13 +800,41 @@
      "ref": "24:15-32",
      "text": "קיום הסימן ברבקה והליכתם לביתה",
      "text_de": "Die Erfüllung des Zeichens an Rebekka und ihr Gang zu ihrem Haus",
-     "text_en": "The fulfillment of the sign through Rebekah and their going to her house"
+     "text_en": "The fulfillment of the sign through Rebekah and their going to her house",
+     "sub": [
+      {
+       "ref": "24:15-27",
+       "text": "רבקה על הבאר",
+       "text_de": "Rebekka am Brunnen",
+       "text_en": "Rebekah at the well"
+      },
+      {
+       "ref": "24:28-32",
+       "text": "לבן מזמין את העבד",
+       "text_de": "Laban lädt den Knecht ein",
+       "text_en": "Laban invites the servant"
+      }
+     ]
     },
     {
      "ref": "24:33-61",
      "text": "בקשת אליעזר לקחת את רבקה והסכמתה לילך",
      "text_de": "Eliesers Bitte, Rebekka mitzunehmen, und ihre Zustimmung mitzugehen",
-     "text_en": "Eliezer's request to take Rebekah and her consent to go"
+     "text_en": "Eliezer's request to take Rebekah and her consent to go",
+     "sub": [
+      {
+       "ref": "24:33-49",
+       "text": "סיפור העבד",
+       "text_de": "Eliesers Bericht",
+       "text_en": "Eliezer's account"
+      },
+      {
+       "ref": "24:50-61",
+       "text": "ההסכמה והפרידה",
+       "text_de": "Zustimmung und Abschied",
+       "text_en": "Consent and farewell"
+      }
+     ]
     },
     {
      "ref": "24:62-67",
@@ -662,7 +874,7 @@
    "head_en": "Parashat Toldot",
    "items": [
     {
-     "ref": "25:19-25",
+     "ref": "25:19-28",
      "text": "הריון ולידת יעקב ועשו וגדילתם",
      "text_de": "Schwangerschaft und Geburt von Jakob und Esau und ihr Heranwachsen",
      "text_en": "The pregnancy and birth of Jacob and Esau and their growing up"
@@ -810,13 +1022,41 @@
      "ref": "30:25-43",
      "text": "חלוקת הצאן בשכרו של יעקב",
      "text_de": "Die Verteilung der Herde als Jakobs Lohn",
-     "text_en": "The division of the flock as Jacob's wages"
+     "text_en": "The division of the flock as Jacob's wages",
+     "sub": [
+      {
+       "ref": "30:25-36",
+       "text": "ההסכם עם לבן",
+       "text_de": "Die Abmachung mit Laban",
+       "text_en": "The agreement with Laban"
+      },
+      {
+       "ref": "30:37-43",
+       "text": "מעשה המקלות",
+       "text_de": "Die Stäbe und Jakobs Reichtum",
+       "text_en": "The rods and Jacob's wealth"
+      }
+     ]
     },
     {
      "ref": "31:1-21",
      "text": "בריחת יעקב עם נשותיו וילדיו",
      "text_de": "Jakobs Flucht mit seinen Frauen und Kindern",
-     "text_en": "Jacob's flight with his wives and children"
+     "text_en": "Jacob's flight with his wives and children",
+     "sub": [
+      {
+       "ref": "31:1-16",
+       "text": "יעקב נועץ ברחל ובלאה",
+       "text_de": "Jakob berät sich mit Rachel und Lea",
+       "text_en": "Jacob consults Rachel and Leah"
+      },
+      {
+       "ref": "31:17-21",
+       "text": "הבריחה",
+       "text_de": "Der heimliche Aufbruch",
+       "text_en": "The secret departure"
+      }
+     ]
     },
     {
      "ref": "31:22-24",
@@ -828,7 +1068,27 @@
      "ref": "31:25-44",
      "text": "דברים שבין יעקב ללבן וגניבת התרפים",
      "text_de": "Die Auseinandersetzung zwischen Jakob und Laban und der Diebstahl der Teraphim",
-     "text_en": "The dispute between Jacob and Laban and the theft of the teraphim"
+     "text_en": "The dispute between Jacob and Laban and the theft of the teraphim",
+     "sub": [
+      {
+       "ref": "31:25-30",
+       "text": "תוכחת לבן",
+       "text_de": "Labans Vorwürfe",
+       "text_en": "Laban's reproaches"
+      },
+      {
+       "ref": "31:31-35",
+       "text": "חיפוש התרפים",
+       "text_de": "Die Suche nach den Teraphim",
+       "text_en": "The search for the teraphim"
+      },
+      {
+       "ref": "31:36-44",
+       "text": "תשובת יעקב",
+       "text_de": "Jakobs Antwort",
+       "text_en": "Jacob's answer"
+      }
+     ]
     },
     {
      "ref": "31:45-32:1",
@@ -890,7 +1150,21 @@
      "ref": "33:1-17",
      "text": "פגישת יעקב ועשו ודברים שביניהם",
      "text_de": "Die Begegnung Jakobs und Esaus und ihre Gespräche",
-     "text_en": "The meeting of Jacob and Esau and their conversations"
+     "text_en": "The meeting of Jacob and Esau and their conversations",
+     "sub": [
+      {
+       "ref": "33:1-11",
+       "text": "הפיוס",
+       "text_de": "Die Versöhnung",
+       "text_en": "The reconciliation"
+      },
+      {
+       "ref": "33:12-17",
+       "text": "הפרידה",
+       "text_de": "Die Wege trennen sich",
+       "text_en": "The brothers part"
+      }
+     ]
     },
     {
      "ref": "33:18-20",
@@ -962,7 +1236,33 @@
      "ref": "36:9-43",
      "text": "תולדות עשו בהר שעיר ואלופים שיצאו מזרעו",
      "text_de": "Die Nachkommen Esaus auf dem Gebirge Seir und die Fürsten, die aus seinem Samen hervorgingen",
-     "text_en": "The descendants of Esau on Mount Seir and the chiefs who came from his seed"
+     "text_en": "The descendants of Esau on Mount Seir and the chiefs who came from his seed",
+     "sub": [
+      {
+       "ref": "36:9-19",
+       "text": "בני עשו ואלופיהם",
+       "text_de": "Esaus Söhne und ihre Fürsten",
+       "text_en": "Esau's sons and their chiefs"
+      },
+      {
+       "ref": "36:20-30",
+       "text": "בני שעיר החורי",
+       "text_de": "Die Söhne Seirs",
+       "text_en": "The sons of Seir"
+      },
+      {
+       "ref": "36:31-39",
+       "text": "מלכי אדום",
+       "text_de": "Die Könige von Edom",
+       "text_en": "The kings of Edom"
+      },
+      {
+       "ref": "36:40-43",
+       "text": "אלופי עשו למקומותם",
+       "text_de": "Die Fürsten nach ihren Orten",
+       "text_en": "The chiefs by their places"
+      }
+     ]
     }
    ]
   },
@@ -1162,7 +1462,21 @@
      "ref": "43:16-34",
      "text": "הזמנתם לבית יוסף ופחדם ודיבורם ואכילתם עמו",
      "text_de": "Ihre Einladung in das Haus Josefs, ihre Furcht, ihr Gespräch und ihr Mahl mit ihm",
-     "text_en": "Their invitation to Joseph's house, their fear, their conversation and their meal with him"
+     "text_en": "Their invitation to Joseph's house, their fear, their conversation and their meal with him",
+     "sub": [
+      {
+       "ref": "43:16-25",
+       "text": "יראת האחים",
+       "text_de": "Die Furcht der Brüder",
+       "text_en": "The brothers' fear"
+      },
+      {
+       "ref": "43:26-34",
+       "text": "הסעודה עם יוסף",
+       "text_de": "Das Mahl mit Josef",
+       "text_en": "The meal with Joseph"
+      }
+     ]
     },
     {
      "ref": "44:1-2",
@@ -1235,7 +1549,39 @@
      "ref": "46:8-27",
      "text": "פירוט שבעים נפש הבאים למצרים",
      "text_de": "Aufzählung der siebzig Seelen, die nach Ägypten kamen",
-     "text_en": "The listing of the seventy souls who came to Egypt"
+     "text_en": "The listing of the seventy souls who came to Egypt",
+     "sub": [
+      {
+       "ref": "46:8-15",
+       "text": "בני לאה",
+       "text_de": "Leas Kinder",
+       "text_en": "Leah's children"
+      },
+      {
+       "ref": "46:16-18",
+       "text": "בני זלפה",
+       "text_de": "Silpas Kinder",
+       "text_en": "Zilpah's children"
+      },
+      {
+       "ref": "46:19-22",
+       "text": "בני רחל",
+       "text_de": "Rachels Kinder",
+       "text_en": "Rachel's children"
+      },
+      {
+       "ref": "46:23-25",
+       "text": "בני בלהה",
+       "text_de": "Bilhas Kinder",
+       "text_en": "Bilhah's children"
+      },
+      {
+       "ref": "46:26-27",
+       "text": "סך הכול",
+       "text_de": "Die Gesamtzahl",
+       "text_en": "The total"
+      }
+     ]
     },
     {
      "ref": "46:28-30",
@@ -1290,13 +1636,65 @@
      "ref": "48",
      "text": "דברי יעקב ליוסף וברכת יעקב למנשה ואפרים בני יוסף",
      "text_de": "Jakobs Worte an Josef und Jakobs Segen für Menasse und Ephraim, die Söhne Josefs",
-     "text_en": "Jacob's words to Joseph and Jacob's blessing of Manasseh and Ephraim, Joseph's sons"
+     "text_en": "Jacob's words to Joseph and Jacob's blessing of Manasseh and Ephraim, Joseph's sons",
+     "sub": [
+      {
+       "ref": "48:1-7",
+       "text": "אפרים ומנשה כבני יעקב",
+       "text_de": "Jakob nimmt Ephraim und Menasse an",
+       "text_en": "Jacob adopts Ephraim and Manasseh"
+      },
+      {
+       "ref": "48:8-20",
+       "text": "הברכה",
+       "text_de": "Der Segen",
+       "text_en": "The blessing"
+      },
+      {
+       "ref": "48:21-22",
+       "text": "המתנה ליוסף",
+       "text_de": "Die Gabe an Josef",
+       "text_en": "The gift to Joseph"
+      }
+     ]
     },
     {
      "ref": "49:1-28",
      "text": "דברים וברכות שאמר יעקב לכל אחד מבניו",
      "text_de": "Worte und Segnungen, die Jakob zu jedem seiner Söhne sprach",
-     "text_en": "The words and blessings Jacob spoke to each of his sons"
+     "text_en": "The words and blessings Jacob spoke to each of his sons",
+     "sub": [
+      {
+       "ref": "49:3-7",
+       "text": "ראובן, שמעון ולוי",
+       "text_de": "Ruben, Simeon und Levi",
+       "text_en": "Reuben, Simeon and Levi"
+      },
+      {
+       "ref": "49:8-12",
+       "text": "יהודה",
+       "text_de": "Juda",
+       "text_en": "Judah"
+      },
+      {
+       "ref": "49:13-21",
+       "text": "זבולון עד נפתלי",
+       "text_de": "Sebulun bis Naftali",
+       "text_en": "Zebulun to Naphtali"
+      },
+      {
+       "ref": "49:22-26",
+       "text": "יוסף",
+       "text_de": "Josef",
+       "text_en": "Joseph"
+      },
+      {
+       "ref": "49:27",
+       "text": "בנימין",
+       "text_de": "Benjamin",
+       "text_en": "Benjamin"
+      }
+     ]
     },
     {
      "ref": "49:29-33",
