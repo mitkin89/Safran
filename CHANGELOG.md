@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **New right-click menu** on verses and words, with icons and quick buttons. New in it: copy the verse (Hebrew, a translation, or everything, always with its reference), compare all translations of one verse, open its comments, add the verse to a source sheet, listen, open it in the second window, and all places of a word in the Tanakh.
 - **Urim:** 44 chapters from the Torah and the Prophets now also draw on Joshua Berman’s *Inconsistency in the Torah* (2017): how Hittite kings retold the past when they renewed a treaty (Deuteronomy 1–3), Ramses II’s Kadesh inscriptions beside Exodus 14–15, how ancient law collections were used (Exodus 21), and how the Prophets combine laws from several books of the Torah.
 - **Map:** it can now be opened in every chapter. Where a chapter names no places the map icon stays colorless.
 - **Word cards:** Bavli (green) and Yerushalmi (orange) have their own colour dot, like the Tanakh, Mishnah and Tosefta.
