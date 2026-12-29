@@ -522,8 +522,8 @@ window.LibraryOutline = (() => {
     if (!a || (window.getSelection() + '')) return;
     const ref = a.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
     host.hovApi && host.hovApi.hide();
-    const items = [{ label: 'Öffnen', fn: () => host.jumpTo(ref, false) }, { label: 'Im neuen Tab öffnen', fn: () => host.jumpTo(ref, true) }];
-    if (!host.IS_PANE2) items.push({ label: 'Im zweiten Fenster öffnen', fn: () => host.openInPane2(null, { jump: ref }) });
+    const items = [{ icon: 'open', label: 'Öffnen', fn: () => host.jumpTo(ref, false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => host.jumpTo(ref, true) }];
+    if (!host.IS_PANE2) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => host.openInPane2(null, { jump: ref }) });
     host.ctxShow(e, items);
   });
   host.$('#tpBody').addEventListener('toggle', e => { if (e.target.id === 'tpBooks') tpS.booksOpen = e.target.open; }, true);

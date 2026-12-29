@@ -2802,12 +2802,17 @@
       });
     }
     e.preventDefault();
+    items = items.flatMap(it => it.quick ? [{ row: it.quick.length, slim: it.slim }, ...it.quick.map(q => ({ ...q, quick: true })), { rowEnd: true }] : [it]); // Schnellknöpfe als eigene Einträge
     ctxEl._items = items;
     const rich = items.some(it => it.mark != null); // Liste mit Markierungsspalte: alle Zeilen bündig setzen
     ctxEl.innerHTML = items.map((it, i) => {
       if (it.sep) return '<hr>';
       if (it.head) return `<div class="cm-head">${esc(it.head)}</div>`;
+      if (it.row) return `<div class="cm-quick${it.slim ? ' slim' : ''}" style="--n:${it.row}">`; if (it.rowEnd) return '</div>';
+      if (it.quick) return `<button data-n="${i}" title="${esc(it.title || it.label)}">${window.LibraryVerseMenu.icon(it.icon)}<span>${esc(it.label)}</span></button>`;
+      if (it.title && !it.fn) return `<div class="cm-title${it.word ? ' word' : ''}"><b dir="auto">${esc(it.title)}</b>${it.note ? `<span>${esc(it.note)}</span>` : ''}</div>`;
       const pic = it.pic ? `<img class="vpic" src="portraits/${encodeURIComponent(it.pic.img)}" alt="" data-title="${esc(it.pic.name || '')}">` : it.ph ? '<span class="vpic ph"></span>' : '';
+      if (it.icon) return `<button data-n="${i}" class="cm-i">${window.LibraryVerseMenu.icon(it.icon)}<span>${esc(it.label)}</span>${it.count ? `<small>${it.count}</small>` : ''}</button>`;
       if (it.mark == null) return `<button data-n="${i}">${pic}${esc(it.label)}</button>`;
       return `<button data-n="${i}" class="cm-row${it.cur ? ' cur' : ''}"${it.cur ? ' aria-current="true"' : ''}${it.title ? ` title="${esc(it.title)}"` : ''}><span class="cm-mark" aria-hidden="true">${esc(it.mark)}</span>${pic}<span class="cm-lab" dir="auto">${esc(it.label)}</span>${it.add ? `<span class="cm-add" role="button" title="${esc(I18N.t('Als weitere Spalte daneben anzeigen ({}-Klick)', (window.platform && window.platform.mod) || 'Strg'))}">+</span>` : rich ? '<span class="cm-add none"></span>' : ''}</button>`;
     }).join('');
@@ -2824,12 +2829,12 @@
     const g = groupsByKey.get(key);
     if (!g) return;
     const items = [
-      { label: 'Öffnen', fn: () => openGroup(g, target, false) },
-      { label: 'Im neuen Tab öffnen', fn: () => openGroup(g, target, true) },
+      { icon: 'open', label: 'Öffnen', fn: () => openGroup(g, target, false) },
+      { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => openGroup(g, target, true) },
     ];
-    if (!IS_PANE2) items.push({ label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(key, target) });
+    if (!IS_PANE2) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(key, target) });
     const nOwn = g.versions.filter(v => v.own).length;
-    if (nOwn) items.push({ label: nOwn > 1 ? I18N.t('Eigene Texte ({#}) entfernen …', nOwn) : I18N.t('Eigenen Text entfernen …'), fn: () => removeOwnGroup(g) });
+    if (nOwn) items.push({ icon: 'trash', label: nOwn > 1 ? I18N.t('Eigene Texte ({#}) entfernen …', nOwn) : I18N.t('Eigenen Text entfernen …'), fn: () => removeOwnGroup(g) });
     ctxShow(e, items);
   }
   // im zweiten Fenster öffnen: Fenster bei Bedarf einblenden; ist dort schon ein Buch offen, entsteht ein neuer Tab
@@ -2848,7 +2853,17 @@
     const a = e.target.closest('a[data-i]'); const h = a && navigationUI.history[+a.dataset.i];
     if (h) bookMenu(e, h.key, { sectionPath: JSON.parse(h.sk), rowLabel: h.row || undefined });
   });
-  // Rechtsklick auf einen Vers: Referenz kopieren / auf sefaria.org öffnen
+  const verseMenu = window.LibraryVerseMenu.create({
+    $, esc, R, cache, IS_PANE2, shortVer, kindKey, kindOf: langKind, cellHtml: (...a) => cellHtml(...a), ctxShow, openInPane2, getView: () => view,
+    versionsOf: g => g.versions.filter(v => window.LibraryWorks.visibleVersion(v, g.versions)), portraitOf: v => portraitOf(v),
+    read: async entry => { const d = entry.mishnahWitness ? await mishnahReaderUI.read(entry) : await O.read(entry.rel); await versReady; applyVers(d); return d; },
+    addColumn: async (v, rel, label) => { if (view !== v) return; v.selected.add(rel); await loadView({ rowLabel: label }); },
+    openWord: el => el.classList.contains('mhw') ? el.click() : dblWord({ target: el }), openDict: w => openDict(w), search: w => jumpSearch(w), searchForm: o => searchUI.searchForm(o),
+    commentCount: label => commentaryUI.count(label), openComments: label => { cmtWhole = false; setCmtRow(label); toggleCmt(true); },
+    showAll: label => apToggle(true, label), toSheet: label => researchUI.captureSelection({ labels: [label] }), openExternal: ref => window.api.openExternal(sefariaUrl(ref)),
+    places: label => { try { return mapUI.mapVerseN(+String(label).split(':').pop()) || 0; } catch { return 0; } }, showPlaces: label => mapUI.mapVerseShow(+String(label).split(':').pop()),
+  });
+  // Rechtsklick auf einen Vers oder ein Wort (library-verse-menu.js); bei markiertem Text: Nachschlagen, Kopieren, Suchen
   $('#rOut').addEventListener('contextmenu', e => {
     const row = e.target.closest('.row[data-l]');
     dictCtxRow = row;
@@ -2856,33 +2871,21 @@
     const word = selTxt && selTxt.length <= 60 && !/\n/.test(selTxt) ? selTxt : (selTxt ? '' : wordAt(e));
     if (selTxt) { // markierter Text: Nachschlagen und Kopieren anbieten
       const items = [];
-      if (word) items.push({ label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) });
-      items.push({ label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
-      if (selTxt.length <= 200) items.push({ label: I18N.t('In der Bibliothek suchen: „{}“', selTxt.length > 40 ? selTxt.slice(0, 40) + '…' : selTxt), fn: () => jumpSearch(selTxt) });
-      if (row?.querySelector('.lab .bm')) items.push({ label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() });
+      if (word) items.push({ icon: 'dict', label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) });
+      items.push({ icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
+      if (selTxt.length <= 200) items.push({ icon: 'search', label: I18N.t('In der Bibliothek suchen: „{}“', selTxt.length > 40 ? selTxt.slice(0, 40) + '…' : selTxt), fn: () => jumpSearch(selTxt) });
+      if (row?.querySelector('.lab .bm')) items.push({ icon: 'note', label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() });
       const selection=researchUI?.getReaderSelection();
-      if(selection?.labels?.length)items.push({label:I18N.t('Zum Quellenblatt hinzufügen …'),fn:()=>researchUI.captureSelection(selection)});
+      if(selection?.labels?.length)items.push({icon:'sheet',label:I18N.t('Zum Quellenblatt hinzufügen …'),fn:()=>researchUI.captureSelection(selection)});
       ctxShow(e, items); return;
     }
     if (!row || !view || !view.group) return;
     const sec = view.sections[view.idx];
     if (!sec) return;
-    const ref = `${view.group.title} ${String(sec.label).replace(/^\D+/, '') || sec.label}:${row.dataset.l}`.replace(/\s+/g, ' ');
-    const url = sefariaUrl(ref);
-    // Wort unter dem Mauszeiger: Wortkarte, gleiche Form (Tanach), Suche, Notiz
+    // Wort unter dem Mauszeiger: Wortkarte, gleiche Form (Tanach), Suche
     const wEl = e.target.closest('.w[data-m],.wa[data-m],.wt[data-m],.wq[data-m],.syw[data-si],.smr-word,.mhw');
-    const sameForm = (() => { const el = e.target.closest('.w[data-m]'); if (!el) return null; try { const d = window.Morph.decode(el.dataset.m, el.dataset.l), m = d.segs[d.main], l = m?.lemma && (window.OSHB_LEMMAS || {})[m.lemma]; return l ? { lemma: l[0], code: el.dataset.m } : null; } catch { return null; } })();
-    ctxShow(e, [
-      ...(wEl ? [{ label: I18N.t(wEl.classList.contains('mhw') ? 'Wortbestimmung' : 'Wortkarte öffnen'), fn: () => wEl.classList.contains('mhw') ? wEl.click() : dblWord({ target: wEl }) }] : []),
-      ...(word ? [{ label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) }] : []),
-      ...(sameForm ? [{ label: I18N.t('Gleiche Form suchen'), fn: () => searchUI.searchForm(sameForm) }] : []),
-      ...(word ? [{ label: I18N.t('In der Bibliothek suchen: „{}“', word), fn: () => jumpSearch(word) }] : []),
-      ...(row.querySelector('.lab .bm') ? [{ label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() }] : []),
-      { label: I18N.t('Alles zu dieser Stelle'), fn: () => apToggle(true, row.dataset.l) },
-      { label: I18N.t('Referenz kopieren: {}', ref), fn: () => navigator.clipboard.writeText(ref).catch(() => {}) },
-      { label: 'Auf sefaria.org öffnen', fn: () => window.api.openExternal(url) },
-      ...((() => { try { const v = +String(row.dataset.l).split(':').pop(), n = mapUI.mapVerseN(v); return n ? [{ label: I18N.t('Orte dieses Verses auf der Karte ({#})', n), fn: () => mapUI.mapVerseShow(v) }] : []; } catch { return []; } })()),
-    ]);
+    const sameForm = (() => { const el = e.target.closest('.w[data-m]'); if (!el) return null; try { const d = window.Morph.decode(el.dataset.m, el.dataset.l), m = d.segs[d.main], l = m?.lemma && (window.OSHB_LEMMAS || {})[m.lemma]; return l ? { lemma: l[0], code: el.dataset.m, gloss: I18N.lang === 'de' && l[2] || (I18N.lang === 'he' ? '' : l[1]) || '' } : null; } catch { return null; } })();
+    verseMenu.show(e, { row, word, wordEl: wEl, sameForm: sameForm && { lemma: sameForm.lemma, code: sameForm.code }, gloss: sameForm?.gloss });
   });
 
   // ---------- Wörterbuch (DSL) ----------
@@ -3113,6 +3116,19 @@
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);
+  // Rechtsklick auf eine Stellenangabe – in Kommentaren, Lesetext und allen Fenstern (das Wörterbuch hat sein eigenes Menü): hier, im neuen Tab, im Hintergrund oder im zweiten Fenster öffnen
+  document.addEventListener('contextmenu', e => {
+    const a = e.target.closest?.('a.aref[data-sref], .dsrc[data-sref], a[data-ref]');
+    if (!a || a.closest('#dictOut, dialog')) return;
+    e.stopPropagation(); linksUI.hovApi?.hide();
+    const full = a.dataset.sref || a.dataset.ref, ref = full.replace(/(\d[ab]?)-.*$/, '$1'), alt = a.dataset.alt, sel = String(window.getSelection()).trim();
+    const go = how => () => { if (!how) navigationUI.navRemember(a); jumpTo(ref, how).then(ok => ok || !alt ? ok : jumpTo(alt, how)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); };
+    const items = [{ title: full }, { icon: 'open', label: 'Öffnen', fn: go(false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: go(true) }, { icon: 'tabs', label: I18N.t('Im Hintergrund öffnen'), fn: go('bg') }];
+    if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
+    items.push({ sep: true }, { icon: 'copy', label: I18N.t('Stellenangabe kopieren'), fn: () => navigator.clipboard.writeText(full).catch(() => {}) });
+    if (sel) items.push({ icon: 'copy', label: I18N.t('Markierten Text kopieren'), fn: () => navigator.clipboard.writeText(sel).catch(() => {}) });
+    ctxShow(e, items);
+  }, true);
   // Bacher: ein Seitenzeichen „[S. 45]“ / „[II, S. 45]“ im Lesetext öffnet die Scan-Seite auf archive.org (zum Prüfen der Transkription)
   const BACHER_SCANS = { 'Agada der Tannaiten': { I: 'dieagadadertanna0000bach', II: 'dieagadadertanna0002bach_z3f7' },
     'Agada der palästinensischen Amoräer': { I: 'dieagadaderpal01bach', II: '11838573bsb', III: '11838574bsb' },
@@ -3328,9 +3344,9 @@
     if (!g) return;
     const target = { rel: r.rel, sectionPath: r.loc && r.loc.path, rowLabel: r.loc ? r.loc.label : undefined };
     ctxShow(e, [
-      { label: 'Öffnen', fn: () => openGroup(g, target, false) },
-      { label: 'Im neuen Tab öffnen', fn: () => openGroup(g, target, true) },
-      { label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(keyOf(entry), target) },
+      { icon: 'open', label: 'Öffnen', fn: () => openGroup(g, target, false) },
+      { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => openGroup(g, target, true) },
+      { icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(keyOf(entry), target) },
     ]);
   });
   $('#sOut').addEventListener('click', e => {

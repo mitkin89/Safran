@@ -33,10 +33,10 @@ window.LibraryCommentary = (() => {
       const selTxt = (window.getSelection() + '').trim();
       if (h) {
         const ref = h.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
-        items.push({ label: 'Öffnen', fn: () => jumpTo(ref, false) }, { label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
-        if (!IS_PANE2) items.push({ label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
+        items.push({ icon: 'open', label: 'Öffnen', fn: () => jumpTo(ref, false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
+        if (!IS_PANE2) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
       }
-      if (selTxt) items.push({ label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
+      if (selTxt) items.push({ icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
       // eine Zeile pro angezeigtem Kommentar: springt dorthin (klappt ihn bei Bedarf auf)
       const cs = [...$$('#cmtBody .cmt')];
       if (cs.length) {
@@ -191,7 +191,17 @@ window.LibraryCommentary = (() => {
       refreshFind(); // Suche im Kommentar-Bereich nach dem Neuaufbau erneuern
     }
 
+    // Kommentatoren zu einer Zeile, die in der gewählten Sprache in der Bibliothek liegen (Zahl im Rechtsklick-Menü)
+    function count(label) {
+      const v = rowVerse(label), books = new Set(), s = reader.view?.sections?.[reader.view.idx]; if (!(v > 0)) return 0;
+      const by = new Map(reader.groups.map(g => [g.title, g])), group = b => by.get(b) || by.get(String(b).split(', ')[0]), add = b => { const g = group(b); if (g?.cats?.[0] === 'Tanakh' && !/ on /.test(b)) return; if (g?.versions.some(x => x.kind === selection.lang)) books.add(b.replace(/ on .*$/i, '')); };
+      for (const x of reader.links) if (x.type === 'commentary' && x.v1 > 0 && v >= x.v1 && v <= x.v2) add(splitOther(x.other));
+      if (!reader.linksReady && s && secChapOf(s) != null) for (const g of reader.groups) if (g.title.endsWith(' on ' + reader.view.group.title)) add(g.title);
+      return books.size;
+    }
+
     return {
+      count,
       render: renderCmt,
       topName: cmtTopName,
       get keepName() { return cmtKeepName; },

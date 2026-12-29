@@ -4051,3 +4051,41 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #palDlg .palItem kbd { margin-inline-start: auto; }
 #palDlg .palIcon { width: 1.4em; text-align: center; }
 #palDlg .palKeys td { padding: 3px 10px 3px 0; }
+
+/* ---------- Rechtsklick-Menü (library-verse-menu.js) ---------- */
+#ctxMenu { background: var(--card); color: var(--fg); border-color: var(--line); border-radius: 13px; box-shadow: 0 12px 36px #0004, 0 2px 8px #0002; padding: 6px; }
+#ctxMenu button { padding: 7px 10px; border-radius: 8px; }
+#ctxMenu button:hover, #ctxMenu button:focus-visible { background: color-mix(in srgb, var(--accent) 17%, transparent); }
+#ctxMenu hr { border-top-color: var(--line); margin: 5px 8px; }
+.cm-ic { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+#ctxMenu button.cm-i { display: flex; align-items: center; gap: 11px; text-align: start; }
+#ctxMenu .cm-i .cm-ic { color: var(--muted); }
+#ctxMenu .cm-i:hover .cm-ic { color: var(--accent); }
+#ctxMenu .cm-i > span { flex: 1 1 auto; min-width: 0; }
+#ctxMenu .cm-i > small { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+#ctxMenu .cm-title { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 6px 10px; cursor: default; }
+#ctxMenu .cm-title span { color: var(--muted); font-size: .88em; text-align: end; max-width: 22ch; overflow-wrap: anywhere; }
+#ctxMenu .cm-title.word b { font-weight: 500; font-size: 1.5em; line-height: 1.35; }
+#ctxMenu .cm-title:not(:first-child) { padding-block: 4px; color: var(--muted); font-size: .9em; }
+#ctxMenu .cm-quick { display: grid; grid-template-columns: repeat(var(--n), minmax(66px, 1fr)); gap: 5px; padding: 2px 4px 6px; }
+#ctxMenu .cm-quick button { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 8px 4px 6px; border-radius: 9px; font-size: 11.5px; line-height: 1.2; text-align: center; background: var(--chip); }
+#ctxMenu .cm-quick button:hover, #ctxMenu .cm-quick button:focus-visible { background: color-mix(in srgb, var(--accent) 22%, var(--chip)); }
+#ctxMenu .cm-quick.slim button { padding-block: 6px 5px; gap: 3px; }
+/* Übersetzungen vergleichen */
+#vcDlg { width: min(720px, calc(100vw - 24px)); max-height: min(84vh, 900px); padding: 0; box-sizing: border-box; }
+#vcDlg[open] { display: flex; flex-direction: column; }
+#vcDlg header { position: static; background: none; border: 0; box-shadow: none; display: flex; align-items: center; gap: 8px; padding: 16px 46px 8px 20px; }
+#vcDlg h3 { margin: 0 auto 0 0; font-size: 18px; }
+#vcDlg .vcTabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 20px 12px; border-bottom: 1px solid var(--line); }
+#vcDlg .vcTabs button[aria-pressed=true] { background: color-mix(in srgb, var(--accent) 20%, transparent); border-color: var(--accent); }
+#vcDlg .vcTabs small { color: var(--muted); }
+#vcDlg .vcList { overflow-y: auto; overscroll-behavior: contain; padding: 4px 20px 18px; }
+#vcDlg article { padding: 12px 0; border-bottom: 1px solid var(--line); }
+#vcDlg article:last-child { border-bottom: 0; }
+#vcDlg h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+#vcDlg h4 span { flex: 1 1 auto; min-width: 0; }
+#vcDlg h4 .vpic { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+#vcDlg h4 button, #vcDlg h4 small { flex: none; white-space: nowrap; }
+#vcDlg h4 button { font-size: 12px; padding: 2px 9px; min-height: 0; }
+#vcDlg article p { margin: 0; font-size: 16px; line-height: 1.55; }
+#vcDlg article p.he { font-size: 23px; line-height: 1.7; font-family: var(--he-font, "SBL Hebrew", "Ezra SIL", "Times New Roman", serif); }

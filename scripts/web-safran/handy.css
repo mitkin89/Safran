@@ -128,3 +128,7 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 /* Schlagworte: Leiste in einer Zeile zum Wischen, am Absatz klein */
 .handy #cmtBody .vfCmtBar { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; } .handy #cmtBody .vfCmtBar .vfTag { flex: none; min-height: 34px; padding: 0 12px; border-radius: 17px; font-size: 13px; } .handy #cmtBody .vfSeg .vfTag, .handy #vfBody .vfTag { min-height: 24px; padding: 0 8px; font-size: 12px; }
 .handy #vfTags { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; } .handy #vfTags .vfTog { flex: none; }
+
+/* Menü nach langem Drücken: über der unteren Leiste, damit auch die letzten Einträge erreichbar sind */
+.handy #ctxMenu { z-index: 2000; }
+.handy #ctxMenu button.cm-i { padding-block: 10px; }
