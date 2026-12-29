@@ -2,7 +2,7 @@
 window.LibraryTabs = (() => {
   'use strict';
   function create({ $, esc, state, isPane2, showTab, showView, saveSession,
-    resetCalendar, loadView, jumpTo }) {
+    resetCalendar, loadView, jumpTo, leave = () => {} }) {
     // Fenstertitel: zeigt, wo man gerade liest („Mishneh Torah, Foundations of the Torah · Kapitel 1“); in den anderen Reitern der App-Name
     function updateTitle(name) {
       if (isPane2()) return;
@@ -39,7 +39,7 @@ window.LibraryTabs = (() => {
       showTab('read');
       showView();
     }
-    function saveScroll() { if (state.view) { state.view.scroll = window.scrollY; saveSession(); } }
+    function saveScroll() { if (state.view) { state.view.scroll = window.scrollY; leave(state.view); saveSession(); } }
     async function switchTab(i) {
       if (!state.tabs[i]) return;
       if (i === state.tabIdx) { if (document.documentElement.dataset.tab !== 'read') showTab('read'); return; }
@@ -93,11 +93,11 @@ window.LibraryTabs = (() => {
     async function loadTabView() {
       const serial = ++loadSerial;
       const V = state.view;
-      const sc = V.scroll || 0, tg = V.target || {}; V.target = null;
+      const sc = V.posAt ? null : V.scroll || 0, tg = V.target || {}; V.target = null;
       await loadView({ noKeep: true, ...tg });
       if (state.view !== V || serial !== loadSerial) return; // Ein inzwischen gewählter Tab behält seine Stelle.
       if (tg.jumpRef) { await jumpTo(tg.jumpRef, false); return; } // Verweis (z. B. „Gen. 1:3“): im geladenen Tab an die Stelle springen
-      if (!tg.sectionPath && tg.rowLabel == null) window.scrollTo(0, sc);
+      if (sc != null && !tg.sectionPath && tg.rowLabel == null) window.scrollTo(0, sc);
     }
 
     return { render: renderTabs, add: addTab, newTab, saveScroll, switchTab, closeTab, reopenTab, load: loadTabView };

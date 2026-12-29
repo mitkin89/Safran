@@ -245,7 +245,7 @@
   // ---------- Tabs ----------
   const tabs = [];
   let tabIdx = -1;
-  const tabsUI = window.LibraryTabs.create({
+  const tabsUI = window.LibraryTabs.create({ leave: v => cmtLeave(v),
     $, esc, isPane2: () => IS_PANE2,
     state: {
       tabs,
@@ -910,6 +910,7 @@
       const f = rows.find(r => r.label.startsWith(rowLabel + ':'));
       if (f) rowLabel = f.label;
     }
+    const asked = rowLabel != null && !quiet; // Sprung zu einem Vers, nicht bloß Rückkehr in den Tab
     // der gesuchte Vers bleibt markiert (auch nach Tab-Wechseln), bis man das Kapitel wechselt
     if (rowLabel != null && !quiet) view.hit = { k: s.k, label: rowLabel };
     else if (rowLabel == null) { if (view.hit && view.hit.k === s.k && rows.some(r => r.label === view.hit.label)) rowLabel = view.hit.label; else view.hit = null; }
@@ -969,13 +970,22 @@
     decorateBavliReader(); wordPopupUI.decorateTargumJonathan();
     linksUI.loadLinks(s).then(apSoon, apSoon); // „Alles zu dieser Stelle“ folgt in den neuen Abschnitt
     if (window.__refind) setTimeout(window.__refind, 0);
-    { const ck = view.group.key + '|' + s.k; if (ck !== lastCmtKey) { if (lastCmtKey) cmtRow = null; lastCmtKey = ck; } } // beim Start bleibt der gemerkte Vers
+    { // beim Start bleibt der gemerkte Vers; beim Zurückkommen in einen Tab gilt der Vers, bei dem man ihn verlassen hat
+      const ck = view.group.key + '|' + s.k, at = view.cmtAt; view.cmtAt = null;
+      if (ck !== lastCmtKey || view !== lastCmtView) {
+        const back = at && at.k === ck && !asked ? at : null;
+        if (lastCmtKey) cmtRow = back ? back.row : null;
+        lastCmtKey = ck; lastCmtView = view; if (back) cmtReturn(back.top);
+      } }
     applyCmtRowSoon();
     textcritUI.refresh();
     masoraUI.refresh();
     const hit = $('#rOut .row.hit') || (quiet && rowLabel != null ? [...$$('#rOut .row[data-l]')].find(x => x.dataset.l === rowLabel) : null);
-    if (hit) hit.scrollIntoView({ block: quiet ? 'start' : 'center' }); else window.scrollTo(0, 0);
-    if(hit&&!quiet){
+    // zurück in einem Tab: dieselbe Zeile wieder an dieselbe Höhe, nicht zum zuletzt gesuchten Vers
+    const pos = view.posAt; view.posAt = null;
+    const backRow = pos && pos.k === view.group.key + '|' + s.k && !asked && !quiet ? [...$$('#rOut .row[data-l]')].find(x => x.dataset.l === pos.l) : null;
+    if (backRow) window.scrollBy(0, backRow.getBoundingClientRect().top - pos.y); else if (hit) hit.scrollIntoView({ block: quiet ? 'start' : 'center' }); else window.scrollTo(0, 0);
+    if(backRow||hit&&!quiet){
       // Wer selbst weiterblättert, wird nicht zurückgeholt. Ein Zucken auf dem Trackpad nach dem Klick (wenige Pixel) und alles in
       // einer Seitenleiste (Gliederung, Kommentare) zählt nicht dazu – sonst blieb die Ansicht über dem gesuchten Vers stehen
       let cancelled=false,moved=0;
@@ -989,7 +999,7 @@
       events.forEach(type=>window.addEventListener(type,cancel,{passive:true}));
       // Interlinear, Wortkarten-Markierungen und Schriften ändern die Zeilenhöhen noch nach dem Sprung (auch durch einen
       // zweiten, späteren Interlinear-Aufbau): bis zu 3 s jede Größenänderung des Textes mit erneutem Zentrieren beantworten
-      const center=()=>{if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read'&&!window.__versSichtbar?.(hit))hit.scrollIntoView({block:'center'});}; // __versSichtbar: am Handy über dem Blatt (handy.js)
+      const center=()=>{if(backRow){if(!cancelled&&backRow.isConnected&&document.documentElement.dataset.tab==='read'){const by=backRow.getBoundingClientRect().top-pos.y;if(Math.abs(by)>1)window.scrollBy(0,by);}return;}if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read'&&!window.__versSichtbar?.(hit))hit.scrollIntoView({block:'center'});}; // __versSichtbar: am Handy über dem Blatt (handy.js)
       const ro=window.ResizeObserver?new ResizeObserver(()=>requestAnimationFrame(center)):null;ro?.observe($('#rOut'));
       Promise.allSettled([layoutReady,document.fonts.ready]).then(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))).then(center)
         .then(()=>new Promise(resolve=>setTimeout(resolve,3000))).finally(()=>{ro?.disconnect();events.forEach(type=>window.removeEventListener(type,cancel));});
@@ -3610,7 +3620,28 @@
     getLinks: (v, section) => { const chap = linksUI.secChapOf(section); return chap == null ? [] : linksUI.LK.section(linksUI.secBook(v.group, section), chap); },
   });
 
-  let cmtTimer = null, lastCmtKey = '';
+  let cmtTimer = null, lastCmtKey = '', lastCmtView = null;
+  function cmtLeave(v) {
+    v.posAt = null;
+    if (v.group && v.key != null && v === lastCmtView && document.documentElement.dataset.tab === 'read') { // oberste sichtbare Zeile und ihre Höhe
+      const under = Math.max(0, $('#stick').getBoundingClientRect().bottom), r = $$('#rOut .row[data-l]').find(x => x.getBoundingClientRect().bottom > under + 4);
+      if (r) v.posAt = { k: v.group.key + '|' + v.key, l: r.dataset.l, y: r.getBoundingClientRect().top };
+    }
+    v.cmtAt = v.group && v.key != null && cmtRow != null && v === lastCmtView ? { k: v.group.key + '|' + v.key, row: cmtRow, top: cmtOpen ? $('#cmtPanel').scrollTop : 0 } : null;
+  }
+  // Leseposition im Kommentar nach dem Tabwechsel: warten, bis der Vers wieder ganz da steht; wer selbst scrollt oder klickt, behält seine Stelle
+  function cmtReturn(top) {
+    if (!top || !cmtOpen) return;
+    const P = $('#cmtPanel'), v = view, row = cmtRow, t0 = Date.now(), ev = ['wheel', 'touchstart', 'pointerdown', 'keydown']; let last = -1, calm = 0;
+    const end = () => { clearInterval(iv); ev.forEach(t => P.removeEventListener(t, end)); };
+    ev.forEach(t => P.addEventListener(t, end, { passive: true }));
+    const iv = setInterval(() => {
+      if (view !== v || cmtRow !== row || P.hidden || Date.now() - t0 > 6000) return end();
+      const h = P.scrollHeight; calm = h === last ? calm + 1 : 0; last = h;
+      if (h - P.clientHeight >= top && P.scrollTop !== top) P.scrollTop = top;
+      if (calm > 15) end();
+    }, 100);
+  }
   function applyCmtRowSoon() { clearTimeout(cmtTimer); cmtTimer = setTimeout(() => { if (cmtOpen) applyCmtRow(); }, 0); }
   // ---------- Kommentar-Bereich: Kommentare zum gewählten Vers direkt untereinander ----------
   // Kommentarleiste: Breite (Strich am linken Rand ziehen) und Textgröße (A−/A+) werden gemerkt
