@@ -9,31 +9,49 @@ e9ae9f275d
 24f626e7a0	
 d22a34b764	
 bc5049cc82	midrasch
+498f1f934b	sprache,person
 101e80ca48	aufbau
 089041d288	midrasch
 0f17db4a4e	orient,sprache
+fb0e6c74b6	hist
 252adde00b	
 aa271494ee	person,midrasch
+833462b0b5	person,tradition
+44150f1216	sprache
+8853072ee0	aufbau,sprache
 477f8f0bf0	
 3738156b63	person
+8b3c861cc2	sprache,aufbau
 4891cadff0	midrasch
 e5f4e07b3f	orient
+c6687e37b6	sprache,antwort
 7268141420	orient
 db85773edc	person
 a185b7a075	midrasch,ethik,frage
 1ca4914f0f	ethik
+770e8260e4	person,antwort
 4f5b41387b	midrasch
 c02566b2de	
+f75ca1c026	ethik
+4a4dcb5e7c	sprache
+222e485198	antwort
 ffa7406375	person
 b99f3238bd	midrasch
+493dcef622	antwort,person
+7c2ebe840a	person,ethik
 8774f0506b	sprache
 35f1beef65	arch
 87c5efde88	ort
 43a870bc2d	
 bb848af1c5	person
+7780972fd6	sprache,antwort
 27e4a67539	
 eb9ef15fe3	aufbau
+cc1b195610	person
 93ea11496b	person,ethik
+df9d43de77	ethik
+dcdbf913e8	aufbau
+a2a9ab3e80	
 4fc48cc600	aufbau
 6401d3def6	ethik
 9a3840504a	midrasch,ethik
@@ -41,15 +59,23 @@ eb9ef15fe3	aufbau
 7902e6606c	
 00c345cfd0	wunder
 ea2b0b8125	sprache
+bb4ba4c898	ethik
 0a139f8c3f	ort
+1db60aa727	person,hist
+7379b14863	midrasch
+1924f78bb6	midrasch,hist
+9871647f44	midrasch
+eba98e1f13	
 f21f8212ba	
 ea0a87789a	midrasch
+e3f88dc1c7	frage
 86886b14ff	sprache,hist
 79d4c8bd6a	orient
 5d08bbae4a	sprache
 d349434cff	
 153dbf35cc	sprache
 de49dbff18	
+acf898922b	ethik,person
 0e869639af	sprache,orient
 2de9b511d9	ethik
 1120479f85	
@@ -60,6 +86,7 @@ a79d49858b	krieg,midrasch
 acf878d453	orient,tradition
 11b6ace7e5	krieg
 bbe3fa812e	
+83180ffc15	hist
 de842cd0d7	orient,tradition
 6f3b2b63e9	midrasch
 e064d36962	orient
@@ -72,25 +99,10 @@ c952472de4	tradition,hist
 e217c590eb	ort
 f3176f25ed	ort
 6824997957	
+a5f094c3d9	ort,person
 8a0d9818d8	midrasch,ethik
 1221867b96	sprache,orient,arch
 7aa09dee74	ethik,antwort
 5ba9703a0f	arch
 feaeef2722	ort
 56b376ed90	
-498f1f934b	sprache,person
-fb0e6c74b6	hist
-833462b0b5	person,tradition
-8853072ee0	aufbau,sprache
-8b3c861cc2	sprache,aufbau
-c6687e37b6	sprache,antwort
-770e8260e4	person,antwort
-493dcef622	antwort,person
-7c2ebe840a	person,ethik
-7780972fd6	sprache,antwort
-cc1b195610	person
-1db60aa727	person,hist
-e3f88dc1c7	frage
-acf898922b	ethik,person
-83180ffc15	hist
-a5f094c3d9	ort,person

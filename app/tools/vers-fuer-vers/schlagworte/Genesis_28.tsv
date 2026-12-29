@@ -8,13 +8,17 @@ ed5c0b6538	tradition,hist
 70a0e284a2	
 2d4f54bf9f	
 f08c7b183d	orient
+82c59cfb9c	hist,person
 c7c8142956	aufbau
 1f789f9ee7	aufbau
 d41c33851c	tradition
 b8092ddcc3	ethik
+8355fcc640	sprache,person,tradition
+4cd85676e4	
 a14cea1bc7	person
 4bb9ac5de7	
 db6e194640	person
+06a772d800	aufbau,person
 8dd195b7e7	
 5c1f1404cf	aufbau
 721f2ead8e	sprache
@@ -23,12 +27,17 @@ e99c374994
 499d59f9ef	aufbau
 2d2e5b089d	ort
 913af6c309	aufbau
+ad3b29a07e	ort,aufbau
+b4a3beec52	aufbau
 ede64efa6c	aufbau
 be942bdeb9	arch,kult
 0438f21132	midrasch,ort
 96889bfe3b	orient,prophetie
 6ed2a6566a	midrasch,halacha
+29aa958fed	midrasch,sprache
+6eda1a0a79	halacha
 12c86d25e5	aufbau
+d410803ff5	hist,person
 74de128a71	sprache
 df0f9d4db3	orient
 2c85f9acc9	orient,sprache
@@ -39,16 +48,24 @@ f899ccf5ff	midrasch,prophetie
 d0741dc99a	kult
 da65813af6	
 2f2f19cf07	prophetie
+6520993c13	midrasch
 f51c738584	
+47774e8ab3	aufbau,sprache
+409b0a63c6	wunder,midrasch
 bc32238d8b	ethik
 0e616977fd	
 6d04aed17f	krieg
+817e586eb2	ethik,frage
 f57058c635	
 9009506796	ethik
+5136a695a7	aufbau,ort
 23d532920c	ethik
+3a4d5a5cf5	sprache,tradition
 7814f9a1a7	person,ethik
 21ba472914	
+f3f28307a5	sprache
 59c85a5f26	aufbau
+0cff2a6914	aufbau,person
 05ac0b2445	orient
 cef3101898	orient
 dc68823da6	
@@ -64,6 +81,7 @@ f1d87c58e4	kult
 c8b0654b7e	
 bdb9ea4740	arch
 1da0373ca5	orient
+dfcdd9120c	sprache,kult
 6874708f5c	sprache
 90e1b76c54	ort
 7728e93367	ort
@@ -74,22 +92,9 @@ f8cfe7dafe	orient,aufbau,tradition
 633ddf64b5	ethik,frage
 0cb95d7876	ethik
 bc667d9d53	
+295efcd0f1	antwort,kult
 36c24221a3	orient,kult
 ec031e5c4c	orient
 e1a6da8375	halacha,orient
 940236556b	halacha,orient
-82c59cfb9c	hist,person
-8355fcc640	sprache,person,tradition
-06a772d800	aufbau,person
-ad3b29a07e	ort,aufbau
-b4a3beec52	aufbau
-d410803ff5	hist,person
-47774e8ab3	aufbau,sprache
-409b0a63c6	wunder,midrasch
-817e586eb2	ethik,frage
-5136a695a7	aufbau,ort
-3a4d5a5cf5	sprache,tradition
-0cff2a6914	aufbau,person
-dfcdd9120c	sprache,kult
-295efcd0f1	antwort,kult
 d8489b8e85	kult,ort

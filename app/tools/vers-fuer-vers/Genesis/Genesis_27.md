@@ -1,6 +1,6 @@
 # Genesis 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jizchak will Esaw segnen, doch durch Riwkas List erhält Jaakow den Segen. Die Erzählung läuft bis 28,5 in sieben Szenen ab, in denen immer nur zwei Personen auftreten. Die beiden Brüder begegnen sich dabei nie, ebenso wenig Riwka und Esaw (Alter, Sarna). Das Kapitel zeigt den Schmerz des Betrogenen und lässt die Frage nach dem Recht des Betrugs zunächst offen. Bis 28,4 steht „Segen“ (בְּרָכָה) siebenmal, das Verb „segnen“ (בֵּרֵךְ) bis 28,6 einundzwanzigmal (Sarna, Daʿat Mikra).
 
@@ -121,6 +121,12 @@ Im Sommer fällt kein Regen, daher ist der Tau für die Pflanzen lebenswichtig (
 **29 Völker sollen ihm dienen, und er soll über seine Brüder herrschen.**
 Dem Wohlstand folgt die politische Macht. Die Mehrzahl „Brüder“ (לְאַחֶיךָ) ist für Sarna dichterischer Stil; „Brüder“ und „Söhne der Mutter“ (בְּנֵי אִמֶּךָ) bilden auch in Ugarit ein festes Paar. Für Daʿat Mikra meint sie Esaw und seine Nachkommen. Der Schluss nimmt die Zusage an Awraham auf (12,3; Daʿat Mikra).
 - *Warum fehlen Land und zahlreiche Nachkommen?* Jizchak glaubt, Esaw vor sich zu haben. Awrahams Segen gehörte nach seiner Meinung beiden Söhnen, deshalb erwähnt er ihn hier nicht (Luzzatto). Grumet vermutet eher bewusste Zurückhaltung: Jizchak traut dem eigenen Urteil in diesem Augenblick nicht und spart den Segen Awrahams auf, bis er klarer sieht. Jaakow erhält ihn später ausdrücklich (28,3–4).
+- *Brauchte Jaakow diesen Segen überhaupt?* Was Grumet nur erwägt (zu V. 4), vertritt J. Sacks entschieden: Die Täuschung war unnötig. Er legt die beiden Segen nebeneinander.
+  - Hier geht es um Wohlstand und Herrschaft: Tau, Korn und Wein, Völker, die dienen, Brüder, die sich verneigen. In 28,3–4 geht es um Kinder und um das Land, also um das, was den Bund mit Awraham ausmacht. Diesen zweiten Segen gibt Jizchak, als er genau weiß, dass Jaakow vor ihm steht. Verkleiden musste sich dafür niemand.
+  - Nach Sacks kannte Jizchak seine Söhne. Er liebte Esaw so, wie er war, einen starken Mann des Feldes, und wollte ihm geben, was zu ihm passt. Dass der Bund über Jaakow weitergeht, wusste er. Zwei verschiedene Kinder sollten zwei verschiedene Segen bekommen.
+  - Warum griff Jaakow dann zu? Sacks folgt einem Gedanken von R. Girard: Streit entsteht oft, weil einer haben will, was der andere hat, und zuletzt sein will wie er. Jaakow hält die Ferse des Bruders fest, kauft dessen Erstgeburt, trägt dessen Kleider und sagt: „Ich bin Esaw.“ Esaw ist stark, er ist der Erste, und ihn liebt der Vater. So nimmt Jaakow einen Segen, der für einen anderen gedacht war.
+  - Gegen Sacks lässt sich manches im Text anführen. Der Schluss des Verses greift Gottes Worte an Awraham auf (12,3), und vor Esaw klagt Jizchak, ihm sei kaum etwas zu geben geblieben (V. 37).
+  - Wie Jaakow sich von diesem Wunsch löst, erzählen die Kapitel 32 und 33. Dort bittet er Esaw: „Nimm doch meinen Segen“ (33,11).
 - *Hat sich der Segen an Jaakow erfüllt?* An ihm selbst nicht, sagt Daʿat Mikra. Zwanzig Jahre dient er Lawan. Bei der Heimkehr verneigt er sich siebenmal vor Esaw (33,3) und nennt sich dessen Diener. Erfüllt habe sich der Segen erst an den Nachkommen, unter David und Schlomo.
 - *Was ist anders als bei Awraham?* In 12,3 sagt Gott selbst: „*Ich* will segnen, die dich segnen.“ Hier heißt es ohne „ich“: „verflucht“ (אָרוּר) und „gesegnet“ (בָּרוּךְ). Auch steht der Fluch jetzt vorn. Wenham hört daraus mehr Abstand zu Gott und erklärt es damit, dass die Worte für Esaw gedacht waren.
 
@@ -164,6 +170,9 @@ Herrschaft, Korn und Wein sind vergeben. In „Was kann ich für dich tun, mein 
 **38 Esaw bittet noch einmal und weint.**
 - *Was hofft er?* Daʿat Mikra nennt mehrere Lesarten: Esaw fragt, ob Jizchak wirklich nur einen Segen hat, oder er bittet um einen Segen anderer Art. Reggio versteht: Segne mich, womit du noch kannst.
 - *Was bewirken die Tränen?* Daʿat Mikra führt Awraham, den Sohn des Maimonides, an: Esaw weint nicht mehr aus Zorn, sondern aus Kummer, und das bringt ihm doch noch einen Segen ein.
+- *Warum lässt uns die Tora mit Esaw fühlen?* Sonst verrät sie wenig über Gefühle. Hier hören wir den Schrei, die Bitte, die Ratlosigkeit des Vaters und das Weinen. J. Sacks kennt in der Tora nur eine Szene, die ähnlich nahegeht: Hagar, die in der Wüste die Stimme erhebt und um Jischmael weint (siehe zu 21,16). Beide Male gilt das Mitgefühl denen, die den Bund nicht weitertragen.
+  - Sacks sieht darin Absicht. Einer wird erwählt, und der andere ist damit nicht verstoßen. Esaw bekommt seine eigene Zusage (V. 39–40), sein eigenes Land, das Israel nicht antasten darf (Dtn 2,5), und Könige (36,31). „Verabscheue den Edomiter nicht, denn er ist dein Bruder“, gebietet die Tora später (Dtn 23,8).
+  - Andersgläubige Ausleger bezogen die Zwillinge auf sich und die Juden: Der Jüngere sei die Kirche, der verstoßene Ältere das jüdische Volk. Die Erzählung gibt das nicht her. Israel ist hier Jaakow, und nicht einmal Esaw wird von Gott verstoßen.
 
 **39 Jizchak spricht von fruchtbarem Boden und Tau.**
 Das Wort „Segen“ (בְּרָכָה) fällt nicht, und Gott wird nicht genannt (Daʿat Mikra). Daʿat Mikra findet dennoch fünf Teile: guten Boden, Tau, das Leben vom Schwert, den Dienst am Bruder und den Rat, wie er davon loskommt.

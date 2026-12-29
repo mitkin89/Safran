@@ -1,6 +1,9 @@
 937f149fcc	aufbau
 f2a8cfab55	aufbau
 7c5e66d7ed	person
+fdb28c3ffe	aufbau
+e1302e28bc	aufbau
+ae3b0c8b9d	aufbau,frage
 f5110ccfe3	
 ad2a02101e	hist
 e1d21084ee	hist
@@ -10,6 +13,7 @@ f560a2ba35	hist,tradition
 8898e93d09	
 b274052d78	
 eb538a85d2	arch
+f4c82922ad	person,antwort
 322dfa9c1e	ethik
 bedd1b73ba	midrasch
 f549ad40c3	
@@ -17,7 +21,9 @@ f549ad40c3
 9aaac94feb	
 a61e6e17de	ort
 737873bb39	
+2b94f5134e	sprache,aufbau
 1c12dc8005	ethik
+e1e9135d57	sprache,person
 e3716d52a9	ethik
 87990df572	halacha,sprache
 ca0a7f8a8d	orient
@@ -26,32 +32,41 @@ db0ac37276
 6768d6b68a	ethik
 dc22f0d128	person
 f584123bde	aufbau
+b04f9d18f0	aufbau,ethik
 630091fd3a	aufbau
 e0732c7aea	sprache
 0d6afcc628	
 7ec1eef038	
+0cee0097bf	sprache,person
 7606e95b60	ethik,sprache
 291244c4cb	
+7d47f8c904	sprache,ethik
 4490a3f801	sprache
+e3e14463a8	sprache
 c8d043774a	person
 414834fecc	
 ccc60c8f10	text,ort
 18f6979606	ort,hist
 1180e7ff9f	ort
 c169fff77f	aufbau
+6aac475043	aufbau
 2fdf627dba	
 9799e2a369	sprache
 d0b172f444	
 2b358ad741	ort
 7d7e9cead4	
 754489516f	krieg
+4c979e8d3b	ethik
 ad979bfcd2	
 c458452eb2	aufbau,midrasch
+259647af99	ethik
 94ffb24d92	ort
 cbe6ce0d82	ort
 354ae5c0af	ort,arch,text
+c80c9b61d4	aufbau,sprache
 a206ce4ba3	person
 90a0bc1c65	
+f8e7e1892c	aufbau,halacha
 dc3cce005b	
 34870976fa	sprache
 5122d4d102	
@@ -64,14 +79,19 @@ aed053051d
 1db0d2aaaf	ethik
 272f88f846	tradition,orient,hist
 23f6ac84e7	kult
+9ac656ab9c	aufbau,frage
 306fd05492	orient
 db3c3bb90f	sprache
 957fb1c466	
+8965a1fb9f	orient,sprache
+ce2672c34a	sprache,person
 a6dcc7a7ed	ethik,person
 87f6e51669	
 1574656587	orient,tradition
+d084821642	person
 45d4f87756	
 dd0ebd950a	midrasch
+ebaf64e66d	ethik,orient
 8382917784	ethik
 dd9522dc5f	sprache,orient
 ef9a056598	
@@ -79,28 +99,10 @@ ff9b155fa0	sprache,aufbau
 67e9a453d5	
 0680c25c66	person
 b7a8ab0d4c	arch,tradition
+691322c751	aufbau
 44ac540718	person
 98993e43d7	midrasch
+a779015809	person,ethik,frage
 b5cf8798d0	sprache
 59a995ea65	sprache
-fdb28c3ffe	aufbau
-e1302e28bc	aufbau
-ae3b0c8b9d	aufbau,frage
-f4c82922ad	person,antwort
-2b94f5134e	sprache,aufbau
-e1e9135d57	sprache,person
-b04f9d18f0	aufbau,ethik
-0cee0097bf	sprache,person
-7d47f8c904	sprache,ethik
-e3e14463a8	sprache
-6aac475043	aufbau
-c80c9b61d4	aufbau,sprache
-f8e7e1892c	aufbau,halacha
-9ac656ab9c	aufbau,frage
-8965a1fb9f	orient,sprache
-ce2672c34a	sprache,person
-d084821642	person
-ebaf64e66d	ethik,orient
-691322c751	aufbau
-a779015809	person,ethik,frage
 7ad564dfe2	sprache

@@ -1,12 +1,16 @@
 14ce20310c	aufbau
+f2c00f8985	aufbau
 236c0a3977	arch,orient
 b932b6d2f7	
 0efe4aca58	antwort
 69a41c58df	
+2c6a5e29f5	ort,wunder
+4951be9da4	frage,ethik
 68fe078c70	aufbau
 0d3a0db519	
 eec10a17aa	midrasch
 ae515e2252	arch,sprache
+99602e7867	aufbau,ethik
 bbe242cf4e	
 cf83c39a72	person,ethik
 08af96e05f	aufbau
@@ -14,33 +18,41 @@ cf83c39a72	person,ethik
 2c0e26b0c1	
 b604b242b5	ethik
 c214c0e0cc	aufbau
+7d8c609c71	sprache,antwort
 178c2c0c34	ethik
 1bde6bfd48	
 65871c6a3a	ethik,person
 5943de5f9c	orient
 2c3b5c0cfe	orient
+91e7d32574	orient,ethik
 b44549fa42	aufbau
 2620db590c	
 e6f96ae476	sprache,wunder
 55d5f382cd	sprache
+7660efe39f	aufbau,sprache
+fec8ef4cab	ethik,frage
 1ae0931e7b	ethik
 5e93ca91a0	
 c907dce7b8	
 7ba0ba11f0	ethik
 f2f77bb371	
+52b92020e6	person
 e75577c72a	
 ae381680b3	person
 6faef91b0d	sprache
 7679226001	ethik,frage
+3704370cae	person
 07ad9aeb53	midrasch
 c83b10a36a	
 e993f177a2	aufbau
 8dde4505f3	sprache
 10683d8d7c	person
 087bc7d1d6	
+93948e9da8	aufbau,person
 fb73a6b3ed	
 d703d07e8e	
 669adeea28	ort
+c805797482	aufbau
 a3cdeda52a	aufbau
 e651ed5713	person
 8a8e7e89ea	ethik
@@ -59,11 +71,14 @@ ae4a26809c	wunder,ort
 71d581e989	
 44dc6932e9	person
 890f4ff257	halacha
+db538e8c81	text,person
 da5cde3f84	aufbau
 326031e9ed	ethik
+a581a21d1e	aufbau,tradition
 e26649a444	
 c79586f1f0	
 a66f1be760	
+f21d9498fb	person,ethik
 957d4645ae	
 30ca665ebc	
 e8254e10a0	
@@ -71,10 +86,12 @@ a8ce2d9c66	person,midrasch
 92c22f5617	midrasch
 37da8222ff	
 015e67d467	aufbau,person
+ad7e8db28c	ethik,halacha
 5e7dc964d6	aufbau,text,midrasch
 2fc751d12d	sprache
 bea77e2bc7	orient,tradition,arch
 35706c6ed7	text,sprache
+9475402828	sprache
 4603074f83	sprache,arch
 02ceb284b0	tradition
 0a112bb190	tradition
@@ -84,19 +101,3 @@ b7cd6a30d4
 7332ac18e5	hist
 af136e8681	midrasch,aufbau
 9113597dd4	sprache
-f2c00f8985	aufbau
-2c6a5e29f5	ort,wunder
-4951be9da4	frage,ethik
-99602e7867	aufbau,ethik
-7d8c609c71	sprache,antwort
-91e7d32574	orient,ethik
-7660efe39f	aufbau,sprache
-fec8ef4cab	ethik,frage
-52b92020e6	person
-93948e9da8	aufbau,person
-c805797482	aufbau
-db538e8c81	text,person
-a581a21d1e	aufbau,tradition
-f21d9498fb	person,ethik
-ad7e8db28c	ethik,halacha
-9475402828	sprache

@@ -1,6 +1,6 @@
 # Genesis 17 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Dreizehn Jahre nach Jischmaels Geburt erneuert Gott seinen Bund mit Awram und erweitert ihn. Awram und Sarai erhalten neue Namen, die Beschneidung wird zum Zeichen des Bundes, und zum ersten Mal wird Sara ausdrücklich als Mutter des Erben genannt. Das Kapitel setzt den Bund „zwischen den Stücken“ aus Kapitel 15 voraus und ergänzt ihn (Sarna, Daʿat Mikra). Fünfmal setzt Gott zum Reden an, damit Awraham jeden Teil bedenken kann. Awraham selbst sagt laut nur einen kurzen Satz (V. 18) und antwortet dann durch die Tat (Daʿat Mikra).
 - *Aufbau:* Sarna erkennt vier Teile, die sich paarweise entsprechen. Awraham wird Stammvater von Völkern und Königen und erhält einen neuen Namen (V. 1–8), ebenso Sara (V. 15–22). Auf das Gebot der Beschneidung (V. 9–14) antwortet die Ausführung (V. 23–27).
@@ -119,6 +119,7 @@ Es sind die einzigen Worte, die Awraham in diesem Kapitel an Gott richtet (Daʿa
 **20 Auch Jischmael wird gesegnet.**
 „Ich habe dich erhört“ (שְׁמַעְתִּיךָ) spielt auf seinen Namen an (Alter, Daʿat Mikra). Er wird der Vater von zwölf Fürsten und eines großen Volkes. Die Zahl entspricht den zwölf Stämmen Israels (Sarna) und steht für Vollständigkeit; auch Nachor hat zwölf Söhne (22,20–24; Daʿat Mikra). Jischmael erbt den Bund nicht, hat aber eine eigene Zukunft unter Gottes Segen (Sarna).
 - *Hat Jischmael etwas falsch gemacht?* Nein, sagt Hamilton. Kein Wort des Kapitels nennt eine Schuld, und die Zusagen an ihn sind groß. Dass der Bund an Jizchak geht, entscheidet Gott, noch bevor dieser geboren ist.
+- *Wie nah kommt sein Segen dem Awrahams?* Fast bis in die Worte hinein, zeigt J. Sacks. „Über alle Maßen“ (בִּמְאֹד מְאֹד) will Gott Jischmael mehren, ebenso wie Awraham in V. 2 und 6. „Ein großes Volk“ (גוֹי גָּדוֹל) war die erste Zusage an Awram (12,2). An Größe und Macht muss Jischmael also nicht hinter seinem Bruder zurückstehen. Jizchak bekommt etwas anderes, nämlich die Aufgabe, den Bund weiterzutragen (siehe zu 21,13).
 
 **21 Der Bund geht auf Jizchak über, der in einem Jahr geboren wird.**
 Die Wiederholung bekräftigt die Zusage (Daʿat Mikra). Jetzt hat sie auch einen Zeitpunkt. Für das Erbe des Bundes entscheidet hier die Mutter (Sarna). Grumet achtet auch auf die Reihenfolge: Das Zeichen des Bundes wird vor Jizchaks Geburt eingeführt. So ist er der Erste, der schon in den Bund hineingeboren wird.

@@ -1,6 +1,6 @@
 # Genesis 45 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jehudas Rede hat Josef erreicht. Er gibt sich seinen Brüdern zu erkennen, nimmt ihnen die Angst und deutet ihre Tat als Teil eines göttlichen Plans. Er und der Pharao laden die ganze Familie nach Ägypten ein. Am Ende erfährt Jaakow, dass sein Sohn lebt.
 - *Was hält das Kapitel zusammen?* Am Anfang fragt der Sohn: „Lebt mein Vater noch?“ (הַעוֹד אָבִי חָי, V. 3). Am Ende sagt der Vater: „Josef, mein Sohn, lebt noch“ (עוֹד־יוֹסֵף בְּנִי חָי, V. 28). Mathews sieht darin den Rahmen der ganzen Erzählung.
@@ -30,6 +30,9 @@ Die Wiederholung passt zur Lage: Die Brüder sind erstarrt, und er muss ein zwei
 **5 Sie sollen sich nicht quälen, denn Gott hat ihn vorausgeschickt.**
 Josef leugnet die Schuld nicht. Er stellt ihr eine zweite Ebene gegenüber: Gott hat aus der bösen Tat Rettung werden lassen (Sarna). Daʿat Mikra beobachtet, dass Josef hier erstmals ausspricht, welcher Sinn hinter den Ereignissen steht. Das Wort „schicken“ (שְׁלָחַנִי) führt zurück zum Anfang: Jaakow hatte Josef zu den Brüdern geschickt (37,13–14), nun nennt Josef Gott als den Sendenden (nach Daʿat Mikra). Mit „vor euch her“ (לִפְנֵיכֶם) deutet er erstmals an, dass die ganze Familie folgen soll (Alter).
 - *Spricht nur Frömmigkeit aus ihm?* Alter verneint das. In der Bibel wirken Gott und Mensch zugleich, und Josef weiß sehr wohl um seine eigene Leistung.
+- *Verzeiht Josef, ohne dass ihn jemand darum bittet?* Ja, und J. Sacks beachtet, was er alles nicht erwähnt: weder den Mordplan noch die Jahre als Sklave und Gefangener. Auch Maimonides nennt es fromm, einem Menschen im Herzen zu verzeihen, von dem keine Einsicht zu erwarten ist (Hilchot Deʿot 6,9). Zwei Dinge gehen dem Verzeihen hier nach Sacks aber voraus:
+  - Die Brüder sind andere geworden. Solange jemand das Unrecht weiter tut oder dazu bereit ist, wäre es sinnlos, ihm zu vergeben. Darum spricht Josef erst nach Jehudas Angebot.
+  - Auch Josef hat sich verändert. Er sieht sein Leben nicht mehr nur als das, was man ihm angetan hat, sondern fragt, wofür es gut war: „um Leben zu erhalten“ (לְמִחְיָה). Damit wird auch er selbst frei von dem alten Groll.
 - *Kannten auch andere Völker diesen Gedanken?* Hamilton führt die Lehre des ägyptischen Weisen Amenemope an. Der Mensch wisse nicht, was der nächste Tag bringt, und was Menschen reden, sei etwas anderes als das, was Gott tut. Ähnlich steht es in Spr 19,21: Viele Pläne hat der Mensch im Herzen, doch bestehen bleibt der Rat des Ewigen.
 - *Seit wann weiß Josef das?* Der Text verrät es nicht. Hamilton glaubt nicht, dass schon der Siebzehnjährige auf dem Weg nach Ägypten so dachte. Er habe Gottes Hand wohl erst nach und nach erkannt.
 

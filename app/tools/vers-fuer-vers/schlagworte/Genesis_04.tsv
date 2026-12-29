@@ -8,8 +8,10 @@
 ffc388a209	sprache
 06274cba33	
 9d1eb5f4ba	sprache
+75940470dd	sprache,aufbau
 53c44bafa3	orient
 f0694b1b23	sprache
+67b2355e94	orient,sprache
 f93488ae45	
 b29d7c9925	midrasch
 2c2265aeba	sprache
@@ -22,6 +24,7 @@ fe1a1a4215
 71c064a51c	person
 7cfcf466c3	kult
 24c2461f10	midrasch
+180a62bcf4	sprache,kult
 d3534d7f75	sprache,kult
 30fdff6bea	arch
 189fcf5ebd	kult
@@ -32,6 +35,7 @@ d49e097da2	ethik
 d445508624	ethik
 abd1c95d0b	aufbau
 0e71b5ac91	orient
+180df5f045	kult,ethik
 ca97b58413	
 2a30b08523	person
 bb3a0b421d	ethik
@@ -41,12 +45,14 @@ bbeb1e360f	ethik
 c518ef9a33	ethik
 bbc0bff551	sprache
 7e7774432b	arch,orient
+1c5853a94d	sprache,person
 591954e2b5	ethik
 ce8b7dd764	aufbau
 3f4fe7433c	ethik
 f9fd9f65a7	text,person
 5038bf3c09	text
 8dabf412d8	text
+ef7e0e14d2	sprache
 fb6bb81351	halacha,aufbau
 0d1a7df979	aufbau
 7c6051d9de	midrasch,ethik,krieg
@@ -56,6 +62,7 @@ f36dc0f686	ethik,aufbau
 0ed12fe8d9	
 cdb1c69ba3	person
 da01ee2437	ethik,sprache
+8f5c40dd72	ethik,frage
 a79a672b9b	ethik
 37b60649e9	midrasch
 753f371822	
@@ -79,12 +86,14 @@ fff2873c63	midrasch,ethik
 c40592307c	aufbau
 411c164ffa	
 eb3a77ae50	
+6ccf7428e4	aufbau
 f63b5b86e9	halacha
 9d552e80cf	sprache
 1bd9a75ce1	hist,sprache
 484f26ecbc	ethik
 7623e69f08	sprache
 7cfe488140	
+11376dec8b	midrasch,sprache
 2132cb9f22	orient,midrasch
 1a5e2c8c51	orient
 1d4f929535	midrasch
@@ -116,10 +125,12 @@ cfca81dc14	sprache
 c3145f494a	
 ad0960da63	orient
 3dfdbf4529	
+0619f9f3a5	hist,sprache
 67fc94acd2	orient
 fee98d5bce	arch
 bc722e2174	person
 b707e27a3b	sprache
+bcd20ff0cb	sprache
 725923fc6d	orient,arch
 e9e92ac881	arch
 6423e1b8bb	orient
@@ -139,8 +150,10 @@ a92c4be9d1	orient,tradition
 14f63218f6	person
 49e0eba710	orient
 18a41f5d06	aufbau
+a28872e83d	sprache
 0d64c620ce	aufbau
 e0651b9fc0	ethik,aufbau
+17de4da400	halacha,ethik
 8b646f2069	
 5a4a79d09d	midrasch
 a5d5283fa7	aufbau
@@ -157,14 +170,3 @@ a31b1dfb7e	sprache
 1c67d83598	kult,orient
 62146009ae	orient
 52618a4c62	tradition
-67b2355e94	orient,sprache
-180a62bcf4	sprache,kult
-1c5853a94d	sprache,person
-ef7e0e14d2	sprache
-8f5c40dd72	ethik,frage
-6ccf7428e4	aufbau
-11376dec8b	midrasch,sprache
-0619f9f3a5	hist,sprache
-bcd20ff0cb	sprache
-a28872e83d	sprache
-17de4da400	halacha,ethik

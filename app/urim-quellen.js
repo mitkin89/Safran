@@ -10,6 +10,7 @@ const Q = [
   ['mikra', 'Daʿat Mikra', 'Daʿat Mikra: hebräischer Kommentar zum ganzen Tanach (Mossad HaRav Kook, Jerusalem)'],
   ['kil', '(?:J\\.|Jehuda) Kil', 'Jehuda Kil: Verfasser mehrerer Bände von Daʿat Mikra (Mossad HaRav Kook, Jerusalem)'],
   ['berman', '(?:J\\. |Joshua )?Berman', 'Joshua A. Berman, „Inconsistency in the Torah“ (Oxford, 2017), „Created Equal“ (Oxford, 2008) und „Ani Maamin“ (Maggid, 2020)'],
+  ['sacks', '(?:J\\. |Jonathan |Rabbi )?Sacks', 'Rabbi Jonathan Sacks (1948–2020): „Covenant & Conversation“ (Maggid) und „Not in God’s Name“ (2015)'],
   ['olam', 'Olam ha-Tanach', 'Olam ha-Tanach: hebräischer Bild- und Sachkommentar zum ganzen Tanach; Geschichte, Funde, Orte'],
   ['bloch', 'M\\. S\\. Smith und E\\. Bloch-Smith|Smith(?:/| und )Bloch-Smith|Bloch-Smith', 'Mark S. Smith und Elizabeth Bloch-Smith: Judges 1 (Hermeneia), zu Schoftim 1–10'],
   ['cogan', '(?:M\\. |Mordechai )?Cogan(?:(?:/| und )(?:H\\. )?Tadmor)?', 'Mordechai Cogan, Kommentare zu Könige (Anchor Bible; 2 Könige zusammen mit Hayim Tadmor)', KON],
