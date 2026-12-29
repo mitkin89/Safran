@@ -60,12 +60,13 @@ async function start() {
 addEventListener('keydown', e => { if (!veil) return; if (e.key === 'Tab') { const b = [...card.querySelectorAll('button')], i = b.indexOf(document.activeElement); e.preventDefault(); b[(i + (e.shiftKey ? -1 : 1) + b.length) % b.length]?.focus(); } }, true);
 window.__tour = { start, esc: () => !!veil && (stop(), true), // Escape: page.js, vor den Fenstern der App
    text: () => L(T.menu) };
-// Angebot auf der Startseite: nur beim ersten Besuch, nicht über einen Vers-Link; verschwindet, sobald ein Text offen ist
+// Angebot auf der Startseite bzw. beim ersten Besuch über Bereschit 1: nur beim ersten Besuch, nicht über einen Vers-Link; verschwindet, sobald ein Text offen ist
 async function offer() {
-  if (get('tour') || location.hash.length > 1 || (await until(() => $('#tree .lib-item'), 60000)) == null) return; await wait(500); if ($('#recent')?.children.length || $('#rOut .row')) { set('tour', '0'); return; }
+  if (get('tour') || location.hash.length > 1 || (await until(() => $('#tree .lib-item'), 60000)) == null) return; await wait(500); const neu = window.__erstbesuch; if (neu) await until(() => $('#rOut .row'), 20000); if (!neu && ($('#recent')?.children.length || $('#rOut .row'))) { set('tour', '0'); return; }
   const d = document.createElement('div'); d.id = 'tourAngebot'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', L(T.askT)); d.dir = lang() === 2 ? 'rtl' : 'ltr'; d.innerHTML = `<b></b><p></p><div><button type="button" class="primary">${L(T.go)}</button><button type="button">${L(T.no)}</button></div>`; d.querySelector('b').textContent = L(T.askT); d.querySelector('p').textContent = L(T.askP);
   const [a, b] = d.querySelectorAll('button'); a.onclick = start; b.onclick = () => { set('tour', '0'); d.remove(); }; document.body.append(d);
-  const w = setInterval(() => { if (!d.isConnected) clearInterval(w); else if ($('#rOut .row')) { d.remove(); clearInterval(w); const n = +(get('tourGesehen') || 0) + 1; set('tourGesehen', n); if (n > 2) set('tour', '0'); } }, 500);
+  const da = () => $('#tabbar .tab.active')?.textContent, von = da(); // beim ersten Besuch steht schon Bereschit 1 da: erst beim Weiterblättern ausblenden
+  const w = setInterval(() => { if (!d.isConnected) clearInterval(w); else if ($('#rOut .row') && (!neu || da() !== von)) { d.remove(); clearInterval(w); const n = +(get('tourGesehen') || 0) + 1; set('tourGesehen', n); if (n > 2) set('tour', '0'); } }, 500);
 }
 // Link, der den Rundgang gleich startet
 async function fromHash() { if (!/^#(rundgang|tour)$/i.test(location.hash)) return; history.replaceState(history.state, '', location.pathname + location.search); if (await until(() => $('#tree .lib-item') && $('#tabbar .tab'), 120000)) { await wait(400); start(); } }

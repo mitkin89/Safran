@@ -212,6 +212,11 @@ async function fromLink() {
   if (x.k) window.__teilenOeffnen?.(x); // …&k=Urim&a=…: Kommentar daneben, Absatz hervorgehoben (library-share.js)
 }
 addEventListener('hashchange', () => fromLink().catch(() => {}));
+// Erster Besuch (start.js): statt der leeren Startseite gleich Bereschit 1,1
+if (window.__erstbesuch) { const u = Date.now(), i = setInterval(async () => {
+  if (Date.now() - u > 120000) return clearInterval(i); if (!$('#tree .lib-item') || !$('#tabbar .tab') || !window.__springe) return; clearInterval(i);
+  try { if ($('.newtab input') && !$('.newtab input').value && location.hash.length < 2) await window.__springe('Genesis 1:1'); localStorage.removeItem('erstbesuch'); } catch { /* Startseite bleibt */ }
+}, 80); }
 if (location.hash.length > 1) { const u = Date.now(), i = setInterval(() => { if ($('#tree .lib-item') && $('#tabbar .tab')) { clearInterval(i); setTimeout(() => fromLink().catch(() => {}), 400); } else if (Date.now() - u > 120000) clearInterval(i); }, 80); }
 
 // ---------- Karte: kennt nur Maus und Mausrad; Finger werden übersetzt (gilt auch für Tablets) ----------

@@ -5,6 +5,8 @@ const GR = __GR__, t0 = performance.now(), ready = {}; let sum = 0, shown = 0, o
 for (const k in GR) sum += GR[k];
 const TXT = { de: ['Safran wird geladen', 'noch etwa {} Sekunden', 'gleich fertig', 'Das Laden dauert ungewöhnlich lange oder ist fehlgeschlagen.', 'Neu laden'], en: ['Loading Safran', 'about {} seconds left', 'almost done', 'Loading is taking unusually long or has failed.', 'Reload'], he: ['Safran נטען', 'עוד כ־{} שניות', 'כמעט מוכן', 'הטעינה נמשכת זמן רב מהרגיל או נכשלה.', 'טעינה מחדש'] };
 let lang = 'de'; try { lang = localStorage.getItem('uiLang') || (/^de/i.test(navigator.language) ? 'de' : /^(he|iw)/i.test(navigator.language) ? 'he' : 'en'); } catch { /* ohne Speicher */ } const T = TXT[lang] || TXT.en;
+// Erster Besuch ohne Link: Bereschit 1,1 mit Interlinear in der Sprache der Oberfläche (handy.js springt dorthin). „erstbesuch“ bleibt stehen, bis der Sprung geklappt hat.
+try { const s = localStorage; if (location.hash.length < 2 && (!s.getItem('session') || s.getItem('erstbesuch'))) { s.setItem('erstbesuch', '1'); window.__erstbesuch = true; if (!s.getItem('interlinPick')) s.setItem('interlinPick', JSON.stringify([{ de: 'Zunz', he: 'Onkelos' }[lang] || 'JPS1985'])); } } catch { /* ohne Speicher */ }
 const done = () => { let n = 0; for (const k in ready) n += GR[k] || 0; return n / sum; }, box = () => document.getElementById('webLaden');
 const mark = k => { if (GR[k] && !ready[k]) { ready[k] = 1; last = performance.now(); } };
 document.addEventListener('load', e => { const s = e.target; if (s.tagName === 'SCRIPT') mark(s.getAttribute('src')); }, true);
