@@ -1,6 +1,6 @@
 # 1 Schmuel 15 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Maimonides. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Maimonides; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Schmuel überbringt Schaul einen Befehl Gottes: Er soll Amalek vernichten und nichts behalten (V. 1–3). Schaul siegt, lässt aber den König Agag leben, und das beste Vieh wird mitgenommen (V. 4–9). Gott bereut, dass er ihn zum König gemacht hat, und Schmuel schreit die ganze Nacht (V. 10–11). In Gilgal kommt es zu einem langen Streitgespräch. Am Ende reißt ein Mantel, und mit ihm das Königtum (V. 12–31). Schmuel vollstreckt das Urteil an Agag. Danach gehen Prophet und König auseinander (V. 32–35).
 
@@ -43,6 +43,13 @@ Der Überfall auf Israel in der Wüste liegt Jahrhunderte zurück. Zu den Einzel
   - Es geht um Schuld von heute: So Leibtag. Schmuel nennt die Amalekiter „die Sünder“ (V. 18) und hält Agag seine eigenen Morde vor (V. 33). Bestraft wird, wer weiter so handelt. Auch Daʿat Mikra zählt alles dazu, was Amalek seitdem getan hat (Num 14,45; Ri 6,3; 1 Sam 14,48).
   - Der Text betont trotzdem die Vergangenheit: So Olam ha-Tanach, das darin eine Absicht vermutet. Hätte Schmuel nur von der Sicherheit des Landes gesprochen, wäre es vielleicht Sache des Königs gewesen, wie er den Krieg führt. Weil es um ein altes Gotteswort geht, darf der Prophet es bestimmen.
 - *Was war an der alten Tat so schlimm?* Amalek griff keine Krieger an, sondern die Müden am Ende des Zuges, und „fürchtete Gott nicht“, *we-lo jare elohim* (וְלֹא יָרֵא אֱלֹהִים, Dtn 25,18). Leibtag versteht unter Gottesfurcht hier das, was man von jedem Menschen erwarten darf: dass er Schwache nicht ausnutzt (vgl. Gen 20,11). Auch später noch lässt ein Amalekiter seinen kranken Sklaven einfach auf dem Feld liegen (30,13). Bazak sieht es ähnlich: Während Ex 17 von einer offenen Schlacht erzählt, hebt Dtn 25 hervor, wie unmenschlich dieser Angriff war.
+- *Wer soll gegen Amalek kämpfen, Gott oder Israel?* Die Tora spricht zweimal davon, und es klingt verschieden. J. Berman zeigt, dass unser Vers beides verbindet.
+  - Gott kämpft: „Auslöschen, ja auslöschen will *ich* das Andenken Amaleks“, *macho emche* (מָחֹה אֶמְחֶה, Ex 17,14). Ein Auftrag an Israel für die Zukunft steht dort nicht.
+  - Israel kämpft: „*Du* sollst das Andenken Amaleks auslöschen“, *timche* (תִּמְחֶה, Dtn 25,19).
+  - Die Worte des Verses kommen aus Dtn 25,17: „was Amalek getan hat“, *et ascher asa Amalek* (אֵת אֲשֶׁר־עָשָׂה עֲמָלֵק, dort אֵת אֲשֶׁר־עָשָׂה לְךָ עֲמָלֵק), „auf dem Weg“, *ba-derech* (בַּדֶּרֶךְ), und „aus Ägypten“, *mi-Mizrajim* (מִמִּצְרָיִם).
+  - Der Gedanke am Anfang aber passt zu Ex 17: „So spricht der Ewige der Heerscharen: *Ich* habe bedacht“, *pakadti* (פָּקַדְתִּי). Der Krieg geht von Gott aus (Berman nach M. Garsiel). Führen soll ihn Israel (V. 3).
+  - Ist das ein Widerspruch? Vielleicht sah der Erzähler gar keinen, meint Berman. Vielleicht verstand er den Auftrag an Israel so: Wenn Israel gegen Amalek kämpft, führt es Gottes eigenen Kampf.
+  - Was heißt das für Schaul? Leibtag betont zu V. 9: Dieser Krieg gehört Gott. Dann darf der König nicht selbst bestimmen, wen er verschont.
 - *„Er stellte sich ihm in den Weg“:* Im Hebräischen steht nur „was er ihm legte auf dem Weg“, *ascher sam lo* (אֲשֶׁר־שָׂם לוֹ). Das Targum ergänzt einen Hinterhalt. Daʿat Mikra nennt daneben die Deutung „er griff ihn an“, denn das Verb kann auch bedeuten, dass ein Heer Stellung bezieht (1 Kön 20,12).
 
 **3 „Nun geh und schlage Amalek! Vollstreckt den Bann an allem, was ihm gehört, und verschone ihn nicht. Töte Mann und Frau, Kind und Säugling, Rind und Schaf, Kamel und Esel.“**

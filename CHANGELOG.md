@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Urim:** 44 chapters from the Torah and the Prophets now also draw on Joshua Berman’s *Inconsistency in the Torah* (2017): how Hittite kings retold the past when they renewed a treaty (Deuteronomy 1–3), Ramses II’s Kadesh inscriptions beside Exodus 14–15, how ancient law collections were used (Exodus 21), and how the Prophets combine laws from several books of the Torah.
 - **Map:** it can now be opened in every chapter. Where a chapter names no places the map icon stays colorless.
 - **Word cards:** Bavli (green) and Yerushalmi (orange) have their own colour dot, like the Tanakh, Mishnah and Tosefta.
 - **One list for versions and interlinear:** the separate “Interlinear” button is gone. In “Versions” the check mark shows a work in its own column and “↔ Interlinear” shows it under the words of the original; both can be on. What exists only as an interlinear line stands in its own group at the end, and the button shows how many lines are on. On the phone both are under “Translations and editions”.

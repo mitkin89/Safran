@@ -1,6 +1,6 @@
 # Schoftim 5 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Elitzur); R. Alter; Olam ha-Tanach; M. Hattin; J. M. Sasson; M. S. Smith und E. Bloch-Smith; K. A. Kitchen; Shulman (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Elitzur); R. Alter; Olam ha-Tanach; M. Hattin; J. M. Sasson; M. S. Smith und E. Bloch-Smith; K. A. Kitchen; Shulman (Vorträge); Ralbag; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach dem Sieg am Kischon singt Dewora, und Barak singt mit. Sie rühmt Gott, der vom Süden her heranzieht (V. 1–5), und erinnert an die Not vor dem Krieg (V. 6–8). Sie dankt denen, die freiwillig kamen (V. 9–13), und nennt die Stämme: wer kämpfte und wer fehlte (V. 14–18). In der Schlacht greifen Sterne und Wasser ein (V. 19–22). Auf den Fluch über Meros folgt der Segen für Jael, die Sisera tötet (V. 23–27). Zuletzt sieht man Siseras Mutter am Fenster auf ihren Sohn warten (V. 28–30). Ein Wunsch schließt das Lied ab (V. 31).
 
@@ -10,6 +10,7 @@ Nach dem Sieg am Kischon singt Dewora, und Barak singt mit. Sie rühmt Gott, der
   - Die Gegner und die Stämme: In Kap. 4 kämpft Jawins Feldherr gegen zwei Stämme. Im Lied kämpfen „Kanaans Könige“ (V. 19), und zehn Stämme werden genannt, einige davon mit Tadel (V. 14–18).
   - Die Schlacht: In Kap. 4 beginnt der Angriff am Tabor, und Gott verwirrt das Heer. Das Lied nennt Taanach und Megiddo. Dort kämpfen die Sterne, und der Kischon reißt die Feinde fort (V. 19–21).
   - Siseras Tod: In Kap. 4 trifft es ihn im Schlaf, im Lied vielleicht im Stehen (V. 26–27).
+  - Gottes Eingreifen: J. Berman achtet darauf, wer handelt. In der Schlacht von Kap. 4 greift Gott nur an einer Stelle ein, als er Siseras Heer verwirrt (4,15). Das Lied nennt ihn immer wieder: Er zieht heran, und die Erde bebt (V. 4–5). Ihm soll man zu Hilfe kommen (V. 23), und ihm gilt das Lob (V. 2.3.9). Denselben Unterschied findet Berman am Schilfmeer. In Ex 14 haben auch Mosche und das Volk ihre Rolle. Im Lied (Ex 15) kämpft Gott allein, und die Menschen bezeugen es. Dass Deworas Lied daneben auch Menschen rühmt, steht weiter unten.
   - Welcher Text ist der ältere? Sasson hält das nicht für wichtig. Weder ein Lied noch eine Erzählung will ein Protokoll der Ereignisse sein.
 - *Wie ist das Lied gebaut?* Es erzählt nicht der Reihe nach, sondern springt von Bild zu Bild.
   - Bilder mit Kennwörtern: So Daʿat Mikra. Die Prophetin sieht die Schlacht noch einmal vor sich. Zu jedem Bild gehört ein Wort, das sich wiederholt: „sie hörten auf“, *chadlu* (חָדְלוּ), für die Not (V. 6–7), „sie zogen hinab“, *jardu* (יָרְדוּ), für den Aufbruch (V. 11–14), „sie kämpften“, *nilchamu* (נִלְחָמוּ), für die Schlacht (V. 19–20), „Bach“, *nachal* (נַחַל), für den Untergang (V. 21) und „Beute“, *schalal* (שָׁלָל), für den falschen Traum der Feinde (V. 30).

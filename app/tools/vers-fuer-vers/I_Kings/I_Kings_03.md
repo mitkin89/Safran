@@ -1,6 +1,6 @@
 # 1 Könige 3 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; Leibtag (Vorträge); K. A. Kitchen; Ralbag; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Schlomos Rivalen sind ausgeschaltet, sein Thron steht fest (2,46). Jetzt zeigt das Buch, was für ein König er sein will. Er heiratet eine Tochter Pharaos (V. 1). In Gibeon erscheint ihm Gott im Traum und stellt ihm einen Wunsch frei. Schlomo bittet um ein Herz, das zuhören kann, und bekommt mehr, als er erbeten hat (V. 2–15). Gleich darauf stehen zwei Frauen mit einem Kind vor ihm, und niemand kann beweisen, wessen Kind es ist (V. 16–28).
 
@@ -189,6 +189,11 @@ Die andere geht auf die lange Rede gar nicht ein. Sie sagt nicht „mein Herr“
 Wer die Geschichte zum ersten Mal hört, erschrickt genauso wie die Mutter (Alex Israel).
 - *Meinte er das ernst?* Die meisten Ausleger sagen: Es war eine List. Er rechnete damit, dass die Mutter ihr Kind retten will und lieber darauf verzichtet (Ralbag, Olam ha-Tanach, Alex Israel). Cogan gibt zu bedenken, wie viel an der Frau hing. Hätte sie geschwiegen, wäre es vielleicht anders ausgegangen.
 - *Worin liegt hier die Weisheit?* Schlomo sucht keinen Beweis, denn es gibt keinen. Er sorgt dafür, dass die Wahrheit sich selbst zeigt (Helfgot, Ralbag).
+- *Warum schlägt Schlomo nicht in der Tora nach?* Kein Gesetz wird angeführt, von keinem Buch ist die Rede. J. Berman führt die Szene als Beispiel an: Wo die Bibel von einem Urteil erzählt, beruft sich der Richter nicht auf ein geschriebenes Gesetz. Das passe zum Alten Orient.
+  - Wie wir es uns meist vorstellen: Der Richter sucht den passenden Paragrafen und muss sich an dessen Wortlaut halten.
+  - Wie es damals war: Der Richter urteilte nach dem, was in seinem Volk als recht galt. Gesetzessammlungen wie die Hammurabis waren Vorbilder, an denen man gerechtes Urteilen lernte. In den Tausenden von Gerichtsurkunden aus Mesopotamien beruft sich keine auf sie.
+  - Und in der Tora? Auch sie weist die Richter nach Berman nirgends an, in einem Buch nachzusehen. Ihre Gesetze und ihre Erzählungen zeigen gemeinsam, was Gott unter Recht versteht. Daraus fand man das Urteil für den einzelnen Fall. Mehr dazu zu Ex 21,1.
+  - Was passt dazu im Kapitel? Schlomo hat um ein Herz gebeten, das hört und unterscheidet (V. 9), und nicht um ein Gesetzbuch. Die Rabbinen sind strenger: Bei ihnen erinnert ihn eine Stimme vom Himmel an die Tora, die zwei Zeugen verlangt (siehe unten).
 - *Wusste er es schon vorher?*
   - Nein: So Ralbag und Alex Israel. Erst das Schwert brachte die Lösung.
   - Ja, er las es in den Gesichtern: So Abarbanel. Schlomo achtete auf Mienen, Worte und Bewegungen der Frauen. Das Schwert sollte nur die Zuschauer überzeugen. Sonst wäre es kein so großes Kunststück gewesen, denn dass eine Mutter ihr Kind liebt, weiß jeder. Der Radbaz, Rabbi David ibn Abi Simra (bei Daʿat Mikra), ergänzt: Schlomo verglich auch die Gesichter der Kinder mit denen der Frauen. Und er sah, welche der beiden behutsam und welche nachlässig war.

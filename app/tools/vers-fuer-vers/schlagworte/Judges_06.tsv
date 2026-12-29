@@ -91,6 +91,7 @@ c8b4b24abe	ort
 0384247d9f	orient,ort
 d0b1a99a5f	sprache
 8367dd2029	sprache
+d062cb72f8	sprache
 4606126388	sprache
 089bd12fc0	
 929bf0ab1e	midrasch,person
@@ -207,6 +208,9 @@ bea0ef5a55	aufbau,sprache
 8979dcf31b	sprache
 9a83b63639	halacha,kult
 4635f5a2c4	ethik
+b3e710016e	halacha,kult
+b622024619	halacha
+06fc81c069	halacha,sprache
 2178ede734	
 31e71f4181	ethik,frage
 9e2e27fab4	ethik
@@ -221,6 +225,12 @@ bea0ef5a55	aufbau,sprache
 97b3fb1386	
 4ef7c57a42	orient
 6b0b670985	orient,ethik
+1b47131db3	sprache
+efc8ae9cc4	sprache
+4bd1eae128	sprache
+7fa963c34d	sprache
+9a2cdea6de	halacha
+db9995e929	
 33541327da	sprache
 c1b198665d	
 0871852650	

@@ -1,6 +1,6 @@
 # Genesis 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nach der Flut erhält die Menschheit eine neue Ordnung. Gott segnet Noach und seine Söhne, erlaubt Fleisch, schützt das menschliche Leben und verspricht, dass keine Flut mehr die Erde vernichten wird (V. 1–17). Darauf folgt eine kurze, dunkle Erzählung: Noach betrinkt sich, Cham vergeht sich an ihm, und Noach spricht Fluch und Segen über seine Nachkommen (V. 18–29). Der erste Teil gliedert sich nochmals: „Seid fruchtbar“ (פְּרוּ) rahmt die Verse 1–7, der Bund die Verse 8–17 (Sarna).
 
@@ -104,6 +104,7 @@ Das hebräische Wort (קֶשֶׁת) bezeichnet sonst fast immer die Waffe (Sarna
 **14–15 Erscheint der Bogen in den Wolken, denkt Gott an den Bund.**
 Dunkle Wolken lassen an die Flut denken, der farbige Bogen an die Zusage (Daʿat Mikra). Regen wird es weiter geben, aber nicht mehr in einem Maß, das zur Flut führt (Luzzatto).
 - *Muss Gott erinnert werden?* Luzzatto und Cassuto verneinen das: Das Zeichen soll vor allem den Menschen Vertrauen geben. Cassuto wendet gegen Raschis Deutung ein, dass der Bogen erst nach dem Regen erscheint und als Warnung zu spät käme. Er vergleicht die Schaufäden (Num 15,39): Auch dort bewirkt das ständige Sehen, dass man dauernd an etwas denkt. Daʿat Mikra zieht denselben Vergleich zu Vers 16.
+- *Welcher Satz von früher wird hier zurückgenommen?* Die Ankündigung in 6,17. Dort bringt Gott die Flut, „um alles Fleisch zu verderben“ (לְשַׁחֵת כָּל־בָּשָׂר). In V. 15 sagt er mit denselben Worten, dass das Wasser nie mehr dazu werden soll. J. Berman zählt die beiden Verse zu den fünfzehn Paaren, in denen die zweite Hälfte der Fluterzählung die erste aufhebt (siehe die Einleitung zu Kapitel 6).
 - *Wo „sieht“ Gott noch ein Zeichen und verschont dann?* In der Nacht des Auszugs. Das Blut an den Türen ist ein „Zeichen“ (אוֹת), und wenn Gott es „sieht“, geht er vorüber (Ex 12,13). Hamilton vergleicht beides. Gott wusste auch ohne Blut, wer in den Häusern wohnte, und er vergisst auch ohne Bogen nichts. Er bindet sich an etwas Sichtbares, damit man sich auf sein Wort verlassen kann.
 
 **16 Gott sieht den Bogen und gedenkt des ewigen Bundes.**

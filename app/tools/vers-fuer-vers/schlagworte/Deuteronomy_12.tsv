@@ -1,6 +1,11 @@
 08f178e7c3	aufbau,kult
 5faf03c580	aufbau,ethik
 ae45da9675	aufbau,tradition
+e9e8e29e2d	halacha,tradition
+e8fe3ee841	sprache,tradition
+ff96d6a514	tradition
+68ee8b24b3	tradition
+de937678f4	halacha
 baf30634f6	aufbau
 a364e12e3c	aufbau
 0a1cbaea44	aufbau
@@ -59,6 +64,7 @@ fb3d8e85fe	arch,kult
 87a79bd36b	sprache
 c2e7e91ace	
 714cf5997c	text
+ef2cdfd1f7	halacha
 41c5211c76	kult
 554754d710	kult,hist
 ddcd438c17	arch,orient
@@ -138,6 +144,10 @@ a5ac57b7a2	ethik
 972a1fcc21	halacha,prophetie
 d59cd90aa8	ethik
 bdd04e1113	kult
+92492f53e3	halacha
+c730bf02bd	orient
+8053faf83e	halacha
+9027fb67ec	halacha
 7fee58983e	midrasch
 111d49fab4	halacha
 564c7ac0e9	halacha

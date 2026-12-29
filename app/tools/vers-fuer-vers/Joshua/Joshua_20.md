@@ -1,6 +1,6 @@
 # Jehoschua 20 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; Shulman (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); R. Alter; Olam ha-Tanach; M. Hattin; T. B. Dozeman; Shulman (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Land ist verteilt. Nun ist die Zeit für ein Gebot gekommen, das Mosche für genau diesen Augenblick hinterlassen hatte (Num 35,9–34; Dtn 19,1–13): Sechs Städte sollen jeden aufnehmen, der ohne Absicht einen Menschen getötet hat. Gott erinnert Jehoschua daran (V. 1–2). Es folgt eine kurze Beschreibung, wie die Zuflucht arbeitet (V. 3–6). Dann werden die Städte bestimmt, drei westlich und drei östlich des Jordan (V. 7–9).
 
@@ -25,6 +25,10 @@ Es ist das letzte Mal im Buch, dass Gott sich an Jehoschua wendet (Dozeman).
 **3 „Dorthin soll fliehen, wer einen Menschen aus Versehen, ohne Wissen erschlagen hat. Sie sollen euch Zuflucht vor dem Bluträcher sein.“**
 Der Bluträcher ist der nächste Verwandte des Toten. Mehr zu ihm steht bei Num 35,12.
 - *Warum zweimal dasselbe?* „Aus Versehen“, *bischgaga* (בִּשְׁגָגָה), ist das Wort aus Num 35,11. „Ohne Wissen“, *biwli daʿat* (בִּבְלִי־דָעַת), ist das Wort aus Dtn 19,4. Unser Vers stellt sie nebeneinander und verbindet damit beide Gesetze (Alter, Dozeman, Daʿat Mikra, Olam ha-Tanach). Sachlich meint beides: ohne Absicht. Der Talmud findet trotzdem einen Unterschied. „Ohne Wissen“ schließe den aus, der ein Tier töten wollte und einen Menschen traf (Makkot 7b, bei Daʿat Mikra).
+- *Was stammt noch aus welchem Gesetz?* J. Berman nennt V. 1–9 ein Gewebe aus Num 35 und Dtn 19. Zwei Fäden aus Num 35 hebt er hervor: den Namen „Asylstädte“ und den Tod des Hohepriesters. Legt man die Stellen nebeneinander, findet man diese beiden und noch mehr:
+  - Aus Num 35: der Name „Asylstädte“, *are ha-miklat* (עָרֵי הַמִּקְלָט, V. 2; dort עָרֵי מִקְלָט, Num 35,11), das Gericht „vor der Gemeinde“, *lifne ha-eda* (לִפְנֵי הָעֵדָה, V. 6; Num 35,12), und der „Tod des Hohepriesters“, *mot ha-kohen ha-gadol* (מוֹת הַכֹּהֵן הַגָּדוֹל, V. 6; Num 35,25). In Dtn 19 fehlt das alles.
+  - Aus Dtn 19: die Flucht „in eine dieser Städte“, *el achat* (אֶל־אַחַת, V. 4; Dtn 19,5), die Verfolgung durch den Bluträcher, *jirdof* (יִרְדֹּף, V. 5; Dtn 19,6), und dass er seinen Nächsten vorher nicht hasste, *lo sone* (לֹא־שֹׂנֵא, V. 5; Dtn 19,4; siehe zu V. 5).
+  - Was bringt das? Dtn 19 beschreibt die Flucht vor dem Rächer. Num 35 sagt, wer über den Geflohenen urteilt und wann er heimkehrt. Hier steht beides in einem Ablauf. Für Berman zeigen solche Stellen, dass man die Gesetze der Tora als Ergänzung zueinander verstand. Er erwähnt auch, dass viele Forscher die Verbindung in unserem Kapitel für jung halten, weil die griechische Fassung kürzer ist (siehe zu V. 6).
 - *Warum heißt auch er „Mörder“?* Das hebräische *rozeach* (רוֹצֵחַ) bezeichnet sonst meist den, der mit Absicht tötet. Alter vermutet, der Text wolle zeigen, wie schwer es wiegt, wenn ein Leben vernichtet wird, selbst ungewollt.
 - *Warum „Löser des Blutes“?* So heißt der Bluträcher wörtlich, *goel ha-dam* (גֹּאֵל הַדָּם).
   - Alter erklärt das Bild: Vergossenes Blut ist der Familie verloren gegangen. Der Verwandte holt es zurück, so wie er sonst verlorenen Besitz zurückkauft.

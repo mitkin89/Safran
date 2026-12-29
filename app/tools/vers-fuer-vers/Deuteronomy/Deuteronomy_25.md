@@ -1,6 +1,6 @@
 # Dewarim 25 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Mit diesem Kapitel endet die lange Reihe der einzelnen Gesetze. Es begrenzt die Prügelstrafe (V. 1–3), schützt den dreschenden Ochsen (V. 4), ordnet die Schwagerehe (V. 5–10), behandelt einen seltsamen Fall aus einer Schlägerei (V. 11–12), fordert ehrliche Gewichte (V. 13–16) und schließt mit dem Gebot, Amalek nicht zu vergessen (V. 17–19). In Kap. 26 folgen nur noch die Worte, die der Bauer beim Darbringen der Erstlinge und des Zehnten spricht.
 
@@ -50,6 +50,9 @@ Diese Ehe heißt Schwagerehe, hebräisch *jibbum* (יִבּוּם), von *jawam* 
   - Es geht nur um Verlobte: So die Samaritaner. Sie lasen „die Frau draußen“, also eine, die noch nicht im Haus des Mannes war. Hoffmann weist das zurück, denn das Wort (הַחוּצָה) heißt „nach draußen“.
   - Die „Brüder“ (אַחִים) sind nur Verwandte: So manche Karäer, die sich auf Boas beriefen. Ibn Esra antwortet: Im Buch Rut geht es um das Auslösen des Besitzes, das Wort für Schwagerehe steht dort nicht. Bei Jehudas Söhnen dagegen steht es (וְיַבֵּם), und das waren wirkliche Brüder.
 - *Für eine Nacht oder für immer?* Bei den Hindus dauert die Verbindung nach den Gesetzen des Manu nur, bis ein Sohn geboren ist. Hier wird die Witwe eine Ehefrau auf Dauer (Tigay). Hoffmann übernimmt aus einem Aufsatz die Vermutung, dass es vor der Tora auch in Israels Familie anders war: Der Verwandte zeugte nur einen einzigen Sohn, danach war ihm die Frau verboten. Das würde Onans Weigerung und Tamars Verhalten erklären. Unser Vers hätte den Brauch dann zu einer richtigen Ehe gemacht. Der Netziv liest beim einfachen Sinn zwei Möglichkeiten: Der Schwager nimmt sie dauerhaft zur Frau, oder er erfüllt nur einmal die Pflicht und gibt sie danach frei.
+- *Warum läuft es im Buch Rut anders als hier?* Boas ist nicht der Bruder des Toten. Den Schuh zieht nicht die Witwe dem Mann aus, sondern ein näherer Verwandter, der auf Rut verzichtet, zieht ihn sich selbst aus (Rut 4,8). Niemand spuckt vor ihm aus. Das Ziel aber klingt gleich: Der Name des Toten soll nicht verschwinden (V. 6; Rut 4,10). Für Ibn Esra ist es gar keine Schwagerehe (siehe oben).
+  - J. Berman sieht eine lebendige Anwendung: Das Buch kennt unser Gesetz und lässt sogar seinen Aufbau davon mitbestimmen (siehe Kap. 24, Einleitung). In den Einzelheiten geht es eigene Wege.
+  - Warum stört das den Erzähler nicht? Nach Berman las er unser Gesetz nicht wie einen Paragraphen, von dem kein Wort abweichen darf. Er fand darin göttliche Weisheit, die man auf neue Verhältnisse anwandte.
 
 **6 „Der Erstgeborene, den sie gebiert, soll auf den Namen seines verstorbenen Bruders treten, damit dessen Name nicht aus Israel ausgelöscht wird.“**
 Der Vers nennt den Zweck der ganzen Einrichtung, und doch ist fast jedes Wort umstritten.

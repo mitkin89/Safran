@@ -1,6 +1,6 @@
 # 1 Schmuel 14 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Kap. 13 endete hoffnungslos: Schaul hat sechshundert Mann, fast keine Waffen und keinen Rat vom Propheten. Nun schleicht sich sein Sohn Jonatan davon und greift mit einem einzigen Begleiter den Posten der Philister an (V. 1–14). Im Lager der Feinde bricht Panik aus, und Israel siegt (V. 15–23). Aber Schaul hat sein Heer schwören lassen, bis zum Abend nichts zu essen. Jonatan weiß davon nichts und kostet Honig (V. 24–30). Die ausgehungerten Männer essen am Abend Fleisch, wie man es nicht essen darf (V. 31–35). Gott antwortet Schaul nicht. Das Los trifft Jonatan, und sein Vater will ihn töten. Das Volk rettet ihn (V. 36–46). Zum Schluss zählt das Kapitel Schauls Kriege und seine Familie auf (V. 47–52).
 
@@ -426,6 +426,7 @@ Nach dem langen Bericht über Schauls Schwächen folgt in wenigen Zeilen sein Er
 - *Also hat Schaul Israel doch gerettet?* Ja, aber mit einem anderen Wort. Hier steht *wa-jazzel* (וַיַּצֵּל), „er entriss“. Das Wort *hoschia* (הוֹשִׁיעַ), das zu seinem Auftrag gehörte (9,16), steht auch hier nicht (siehe zu V. 47).
 - *Wer sind „seine Plünderer“?* *Schosehu* (שֹׁסֵהוּ) meint vor allem Amalek. Diese Wüstenstämme überfielen das Land und nahmen, was sie fanden, wie in Ri 6,3–5. Die Ägypter hatten für die Zeltbewohner der Wüste einen ähnlich klingenden Namen: Schasu (Daʿat Mikra).
 - *Eine Brücke zum nächsten Kapitel:* Israel soll Amalek erst bekämpfen, wenn Gott ihm Ruhe vor allen Feinden „ringsum“ gegeben hat, *mi-sawiw* (מִסָּבִיב, Dtn 25,19). In V. 47 hat Schaul „ringsum“, *sawiw* (סָבִיב), gekämpft. Nun ist die Zeit dafür gekommen. So verbindet Leibtag die beiden Stellen.
+  - Auch Sch. Bar-Efrat (bei J. Berman) sieht hier die Bedingung des Gebots erfüllt. Nicht nur „ringsum“ kehrt wieder, sondern auch „alle Feinde“: „ringsum gegen alle seine Feinde“, *sawiw be-chol ojewaw* (סָבִיב בְּכָל־אֹיְבָיו, V. 47), und „vor allen deinen Feinden ringsum“, *mi-kol ojewecha mi-sawiw* (מִכָּל־אֹיְבֶיךָ מִסָּבִיב, Dtn 25,19).
 
 **49 Die Söhne Schauls waren Jonatan, Jischwi und Malki-Schua. Von seinen beiden Töchtern hieß die ältere Merav und die jüngere Michal.**
 Erst hier wird die Familie vorgestellt. Bei anderen Königen geschieht das am Anfang (Bazak; siehe zu 13,2).

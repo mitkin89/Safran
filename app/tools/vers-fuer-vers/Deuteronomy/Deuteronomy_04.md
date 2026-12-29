@@ -1,6 +1,6 @@
 # Dewarim 4 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Bis hierher hat Mosche erzählt, wie Israel an die Grenze des Landes kam. Jetzt zieht er den Schluss daraus. Aus dem Bericht wird eine Predigt. Kein anderes Kapitel in Dewarim geht nach Tigay so tief in die Lehre von Gott, denn es begründet die beiden Grundsätze, auf denen alles Weitere ruht: Es gibt nur einen Gott, und niemand darf sich ein Bild von ihm machen. Mosche befiehlt das nicht nur. Er wirbt darum mit allem, was seine Zuhörer überzeugen kann: Die Gesetze sind gerecht, sie bringen Gott nahe, andere Völker werden sie bewundern, und was Israel selbst gesehen und gehört hat, spricht für sie (Tigay).
 
@@ -27,6 +27,9 @@ Mit einem ähnlichen Satz schließt in 13,1 das Kapitel über den einen Ort des 
   - Man muss kenntlich machen, was von wem stammt: So Maimonides (bei Hoffmann). Der Gerichtshof darf Verordnungen erlassen, sie aber nicht als Gebote der Tora ausgeben. Ramban sagt Ähnliches über die Schutzzäune der Weisen. Sie zu errichten ist sogar geboten, solange jeder weiß, dass sie nur Schutz sind.
   - Auswählen darf nicht der Einzelne: So versteht es Leibtag im einfachsten Sinn. Die Tora ist ein Ganzes. Wer sie hält, sucht sich nicht aus, was ihm zusagt.
   - Selbst Purim war ein Problem: Ramban erinnert an den Jerusalemer Talmud. Fünfundachtzig Älteste, darunter auch Propheten, quälten sich, als Mordechai und Esther einen neuen Feiertag wünschten. Mosche hatte doch gesagt, kein Prophet werde etwas Neues bringen. Sie berieten, bis Gott ihnen die Augen öffnete und sie in der Schrift einen Hinweis fanden.
+- *Darf man nach diesem Satz eine Geschichte neu erzählen?* J. Berman vergleicht ähnliche Sätze aus dem Alten Orient. Sie schützen den Wortlaut eines Textes. So beteuert ein hethitischer König in einem Gebet, er habe auf einer Vertragstafel kein Wort hinzugefügt und keines gestrichen.
+  - Ein Beispiel dazu: Zwei hethitische Verträge mit demselben König von Ugarit drohen am Ende jedem, der die Tafel verändert. Trotzdem erzählen sie die Vorgeschichte verschieden, wie Berman an anderer Stelle zeigt.
+  - Was könnte daraus folgen? Berman selbst zieht den Schluss für unseren Vers nicht, aber er liegt nahe: Verboten war, am geschriebenen Text etwas zu ändern. Eine neue Tafel danebenzustellen, war es offenbar nicht. Dann stünde auch Mosches Rückblick in Kap. 1–3 nicht im Widerspruch zu unserem Vers (siehe die Einleitung zu Kap. 1).
 
 **3–4 „Eure Augen haben gesehen, was der Ewige bei Baal Peor getan hat.“ Wer dem Baal nachlief, ist umgekommen. „Ihr aber, die ihr am Ewigen festgehalten habt, seid heute alle am Leben.“**
 Vierundzwanzigtausend starben (Num 25,1–9, siehe dort). Noch immer lagert das Volk gegenüber von Bet Peor (3,29). Mosche muss nichts beweisen: Dass seine Zuhörer atmen, ist der Beweis (Alter). „Nachlaufen“ (הָלַךְ אַחֲרֵי) ist auch ein Wort der Politik; im Alten Orient folgte man so seinem Oberherrn. Wer einem anderen Gott nachläuft, wechselt die Seite (Tigay).

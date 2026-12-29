@@ -12,9 +12,14 @@ ea9d8709e3	aufbau
 64d0672ea1	aufbau
 ec4d2f3395	aufbau
 e230e5c838	aufbau
-adcc8fd6d7	orient,hist
+c569b8771f	orient,hist
 3b398ef07d	tradition,ethik
 339dc4c208	tradition
+a29fa4d313	orient,aufbau
+120eca13bb	orient,krieg
+67692c27e9	orient
+7b5cf43017	aufbau
+15fd9c45da	orient
 4331854198	halacha
 2728b69288	hist,tradition
 3337ffb889	sprache
@@ -54,6 +59,7 @@ e5f4d11978	midrasch,halacha
 8d43169aaa	
 ee9006b4f6	midrasch
 4760620ca4	ethik,krieg
+0a38bf609d	orient,sprache
 a14f8ac75b	ethik
 218658feac	
 aa76cff773	ethik
@@ -65,6 +71,7 @@ d39e9fd082	sprache
 2a3f61f597	aufbau
 f0287e519f	sprache
 50faed210f	aufbau,orient
+3fd3a9094f	orient,arch
 7b04a353d9	
 4832e55e9d	aufbau
 29264b7d16	aufbau
@@ -75,6 +82,7 @@ d8ef629eca	tradition
 701dd7563e	aufbau
 78657267b4	sprache,aufbau
 9f669006cb	sprache
+a6e8884e11	orient
 20cfbc5da9	
 d62dbccc23	aufbau
 a479358273	aufbau
@@ -141,6 +149,7 @@ a5ff64cb16	orient
 2e06d38d02	orient
 991b4b4b47	orient
 900980df24	orient
+4c96d117ed	orient
 829e07b7ff	aufbau
 075a4a307e	aufbau
 652e113b6a	text

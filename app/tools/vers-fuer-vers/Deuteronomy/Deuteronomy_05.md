@@ -1,6 +1,6 @@
 # Dewarim 5 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Hier beginnt Mosches große Rede, die bis zum Ende von Kap. 26 reicht. Bevor er Gesetze vorträgt, erklärt er, woher er sie hat. Er erinnert an den Bund am Horeb (V. 1–5), wiederholt die Zehn Worte (V. 6–18) und erzählt, wie das erschrockene Volk ihn bat, künftig allein mit Gott zu sprechen (V. 19–30). Für Tigay liegt darin der Zweck des ganzen Kapitels. Die Zehn Worte hatte Israel selbst gehört, an ihrer Herkunft zweifelte niemand. Die übrigen Gesetze aber hört es erst jetzt, vierzig Jahre später, und nur aus Mosches Mund. Darum muss feststehen: Auch sie kommen von Gott, auch sie gehören zu jenem Bund, und das Volk selbst hat Mosche zum Vermittler bestimmt. Eine nachbiblische Sekte ließ tatsächlich nur die Zehn Worte als Offenbarung vom Sinai gelten. Aus biblischer Zeit ist diese Meinung nicht bezeugt. Tigay hält es aber für denkbar, dass Mosche schon auf Zweifel dieser Art antwortet; jedenfalls beugt er ihnen vor.
 
@@ -30,6 +30,7 @@ Der Satz häuft die Wörter: mit uns, wir, diese, hier, heute, wir alle, lebend 
   - Mit denen, die damals Kinder waren: Ibn Esra nennt als zweite Möglichkeit, dass viele im Lager den Bund noch aus Gottes Mund gehört hatten.
   - Mit allen Generationen: So der Netziv. Ein Teil der Zuhörer war erst nach dem Sinai geboren. Für sie gilt der Bund trotzdem und ebenso für alle, die noch kommen (siehe 29,14).
 - *Banden auch andere Verträge die Nachkommen?* Ja. Asarhaddon von Assyrien schließt seinen Vertrag (672 v.) mit einem Vasallen, mit dessen Söhnen und Enkeln und mit allen, die künftig leben werden. Der aramäische Vertrag aus Sfire zwischen Bar-Gaja von KTK und Matiel von Arpad nennt auf beiden Seiten auch die Nachkommen (Olam ha-Tanach). Mosche geht noch weiter: Er redet die Späteren an, als wären sie selbst dabei gewesen.
+  - Der Nachfolger schwor noch einmal selbst: Darauf weist J. Berman bei den hethitischen Verträgen hin. Kam beim Vasallen ein neuer König auf den Thron, so erbte er die Pflichten seines Vaters. Gewöhnlich wurde der Vertrag trotzdem erneuert, und der Sohn band sich mit einem eigenen Eid. Ähnlich versteht Berman die Reden in Moab: Der Bund vom Horeb wird mit der neuen Generation erneuert.
 - *Was folgt daraus?* Sforno hört einen Auftrag: Ihr habt den Bund geschlossen und zieht ins Land. Richtet euer Leben so ein, dass auch die Späteren halten, was ihr übernehmt.
 
 **4 „Von Angesicht zu Angesicht hat der Ewige auf dem Berg mit euch geredet, mitten aus dem Feuer.“**
@@ -238,6 +239,7 @@ Für Tigay ist das ein entscheidender Augenblick. Freiwillig verzichtet das Volk
 **25 „Der Ewige hörte eure Worte und sprach zu mir: Ich habe gehört, was dieses Volk zu dir geredet hat. Gut ist alles, was sie geredet haben.“**
 Zweimal spricht der hebräische Vers von der „Stimme“ (קוֹל) der Worte. Schon im Ton lag Ehrfurcht (Daʿat Mikra). Der Netziv erklärt, warum das wichtig ist: Man hätte ihnen unterstellen können, sie wollten sich nur vor der Last drücken. Gott aber wusste, dass ihre Angst echt war.
 - *Was heißt „alles“ (כָּל)?* Hoffmann zählt drei Dinge: die Furcht, den Vorschlag, Mosche vorzuschicken, und den Entschluss, zu gehorchen. In 18,17 fehlt das Wort „alles“, weil dort nur einer dieser Sätze angeführt ist.
+- *Warum erfährt man von diesem Lob erst hier?* In Ex 20,16–18 bittet das Volk ebenfalls, dass Mosche mit ihm redet (ob es dieselbe Bitte ist, siehe zu V. 20). Eine Antwort Gottes steht dort nicht. J. Berman sieht darin eine Absicht des ganzen Rückblicks. Mosche zeichnet nicht nur Israels Schuld schärfer als die früheren Bücher (Kap. 1 und 9), sondern auch Israels Gehorsam. Die neue Generation soll beides vor Augen haben: wohin Auflehnung führt und dass Gott sich über ein Volk freut, das hören will.
 
 **26 „Wer gäbe, dass dieses ihr Herz ihnen bliebe, mich zu fürchten und alle meine Gebote zu halten alle Tage, damit es ihnen und ihren Kindern gut geht für immer.“**
 Gott wünscht sich etwas. Darin klingt schon die Sorge mit, dass die Ehrfurcht mit der Erinnerung verblassen könnte (Tigay).

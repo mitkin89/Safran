@@ -1,6 +1,6 @@
 # Schemot 22 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt die Rechtssätze aus Kap. 21 weiter und schlägt in der Mitte einen anderen Ton an. Zuerst geht es um Eigentum: Diebstahl und Einbruch (V. 1–3), Schaden durch Vieh und Feuer (V. 4–5), anvertrautes und geliehenes Gut (V. 6–14), Verführung (V. 15–16). „Erstatten“ (שִׁלֵּם) ist hier das Leitwort; es steht in V. 2–14 vierzehnmal. Dann folgen drei todeswürdige Vergehen (V. 17–19), der Schutz der Schwachen (V. 20–26) und die Ehrfurcht vor Gott, Obrigkeit und dem eigenen Rang als heiliges Volk (V. 27–30).
 
@@ -28,6 +28,9 @@ Nun ist auch der Dieb geschützt: Wer ihn tötet, gilt als Mörder (Cassuto, Hof
   - Der bei Tag ertappte Einbrecher: So Cassuto und Daʿat Mikra. Er büßt mit seinem Besitz, nicht mit dem Leben. Luzzatto denkt an den, der mit der Beute entkommt und dabei gesehen wird.
 - *Wann wird der Dieb verkauft?* Nur wenn er das Gestohlene selbst nicht ersetzen kann, nicht wegen der zusätzlichen Buße (Hoffmann, Daʿat Mikra). Eine Frau wurde nach der Überlieferung nicht verkauft; Daʿat Mikra vermutet, dass die Tora auch die Würde der Diebin schützen wollte.
 - *Zum Vergleich:* Auch das babylonische Recht von Eschnunna trennt: Wer tagsüber in einem fremden Haus ergriffen wird, zahlt zehn Schekel, wer nachts, stirbt. Dort geht es aber nur um den Schutz des Besitzes, nicht um das Leben des Täters (Sarna). Ähnlich unterschieden Solon in Athen und das römische Zwölftafelgesetz (Propp). Kann ein Viehdieb nicht zahlen, muss er bei Hammurabi (§ 8) sterben (Alter, Propp, Sarna). Die Tora kennt für ihn nur Ersatz oder Dienst.
+- *Warum droht Hammurabi dem Dieb von Tempelgut einmal den Tod und einmal nur eine Zahlung?* Wer Besitz des Tempels oder des Palastes stiehlt, muss sterben (§ 6). Zwei Gesetze später zahlt der Dieb das Dreißigfache, wenn Rind, Schaf, Esel, Schwein oder Boot dem Tempel oder Palast gehört (§ 8). Sarna denkt an eine Milderung im Lauf der Zeit (siehe Einleitung). J. Berman folgt einer anderen Erklärung von B. L. Eichler.
+  - Zwei verschiedene Diebe: Tiere und Boote sind draußen und oft unbewacht. Wer sie nimmt, weiß vielleicht gar nicht, wem sie gehören. In § 6 dagegen vergreift sich jemand bewusst am Heiligen oder am König.
+  - Wo bleibt eine Schwäche? Ausdrücklich sagt § 6 das nicht. Erst wer § 8 dazunimmt, versteht den ersten Satz enger. Nach Berman ist das Absicht: Am Anfang der Diebstahlgesetze steht eine laute Warnung, die Einzelheiten folgen. Ebenso liest er in der Tora 21,12 und 21,13.
 
 **3 Findet man das gestohlene Tier lebend bei ihm, erstattet er doppelt.**
 Hat er es geschlachtet oder verkauft, zahlt er nach 21,37 das Vier- oder Fünffache. „Lebend“ (חַיִּים) und „in seiner Hand“ (בְיָדוֹ) sind die genauen Gegenstücke zu „schlachten“ (וּטְבָחוֹ) und „verkaufen“ (מְכָרוֹ; Luzzatto, Daʿat Mikra, Propp).

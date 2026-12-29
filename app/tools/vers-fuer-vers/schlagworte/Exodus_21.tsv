@@ -29,6 +29,20 @@ fe5bd1b4e3	aufbau,orient
 1053019364	orient,ethik
 931bf5046a	orient
 1c464c2a46	halacha,orient
+c650166942	orient
+49dcbc3774	orient,hist
+f21f7cbe0f	orient,arch
+f043f516de	orient
+889da17bbc	orient
+c52738fb12	halacha
+eddd4b02c0	halacha
+ce7d2825b9	orient
+6cb5ece3da	orient
+2edbbabd13	orient
+e44c0f0fd1	halacha,orient
+3ef3244f9e	orient
+5a89af882e	orient
+c85f67d3da	halacha,tradition
 9af421ca83	ethik,halacha,frage
 530909edc7	ethik
 60183f9f47	ethik,orient
@@ -44,6 +58,7 @@ b9ef54bb0e	orient,arch
 7218113608	
 6e46f8b185	
 c6a3323027	
+a275f2a22d	halacha
 cb9f3df860	halacha
 6837f9b26a	sprache
 586e8597b0	orient
@@ -109,6 +124,10 @@ a7becdd9b7	orient
 c1d87c9e88	halacha
 5170fb3938	ethik
 f99e661421	halacha
+eab14c05f4	halacha,tradition
+44deec48f3	orient,halacha
+d9a70d163f	sprache
+944e151453	orient,tradition
 f26529ed60	ethik
 b45ee49e44	halacha
 f837582a78	orient,ethik

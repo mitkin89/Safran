@@ -1,20 +1,32 @@
 71ab090022	aufbau
+9dadae5daf	aufbau
+daac58f6bb	sprache
+480d5f7703	
+e7570b866d	sprache
+63f1be826b	
+cc448640fd	
+e92c06cf64	
+c8de0344fc	aufbau
 651d115ebf	
 ffe908251c	sprache
 82c26f7110	aufbau
 5fd408a8ca	
 dcb0b3eb20	text
 1dda821d82	ethik
+4848e90c30	aufbau
 a2e05be8d5	midrasch,ethik
 e6b63ec0f0	orient,wunder
+ac52477bec	wunder
 3666a0c977	orient,aufbau
 ac0153be5b	orient
+1ea5db8e57	sprache,orient
 d020ce8803	
 6687fb29da	orient
 5a9c15707d	aufbau
 c8a01e6cc0	
 25400e33e7	wunder
-f38344b247	
+3613eabeca	
+cb28491a74	wunder,sprache
 e089dc58cc	aufbau
 e670f295c6	ort
 c0fa809c20	ort,hist
@@ -41,9 +53,11 @@ c075fdd79e
 a1e44953dc	tradition
 5cee5f32ee	aufbau
 3552a8c43e	sprache
+30d592c4d9	frage,antwort
 44bbc1f631	aufbau
 91261daf23	orient
 b91891550d	aufbau
+5cf783c362	person,frage
 239ccc2ede	orient,tradition
 8d916e8f73	text
 2b026d752f	orient
@@ -55,14 +69,20 @@ e76b785587	aufbau
 cfcabf4005	orient
 2664e0ed67	orient
 58f2437df4	aufbau
+cc74400b69	antwort
+bb7ff03ef6	tradition
+d2430d936e	antwort
 2b993fba37	person
 08b3adefba	ort
 566bf80dc2	tradition
 955a330117	
+2bf758fbb1	sprache
 bc1295dd66	ethik
 931cc6f5ae	ort
 0673fbb786	tradition,orient
 c06c082304	aufbau
+0fd862ffc7	ethik
+52a54f6127	ethik
 937da89d6a	ort
 58dae1d7b0	sprache
 3db9d5f127	midrasch
@@ -70,6 +90,7 @@ e5c2a66871	ort
 8bbebe3462	arch
 5d4efe1f2d	
 93be5437d3	aufbau
+0084f811a1	sprache,aufbau
 84160492ec	
 6a1b1f86ab	
 fee1bb8dc8	
@@ -97,16 +118,21 @@ c4e20473b7	orient,kult
 57e92e2f25	tradition
 681aa5b0ec	aufbau,kult
 215e67586f	kult,sprache
+9a833b8579	aufbau
 1e6e08d2e4	orient,kult
 0134ad69a4	person
 0d69f9a6b7	aufbau
 4e6b29f96c	ethik,orient
+24cfb9c459	kult
 0c3b8f2a95	tradition
 e414f5c5e2	ethik,frage
+3e598db663	ethik
 248e7f552c	ethik
 4877efc285	
 c3720312c2	aufbau
+fe1e10b7dd	kult,ethik
 9acb3be2bb	sprache,ethik
+50292c3643	sprache
 25e2a3a6ce	aufbau,sprache
 1682fdc202	orient,ethik
 6308ca4dce	ethik
@@ -114,21 +140,6 @@ a250067b4a	wunder
 80919fc852	ort
 04b77e32af	aufbau
 91c977acca	orient
-a82d6e0330	midrasch
-ac52477bec	wunder
-1ea5db8e57	sprache,orient
-cb28491a74	wunder,sprache
-30d592c4d9	frage,antwort
-5cf783c362	person,frage
-cc74400b69	antwort
-d2430d936e	antwort
-2bf758fbb1	sprache
-0fd862ffc7	ethik
-52a54f6127	ethik
-9a833b8579	aufbau
-50292c3643	sprache
-3e598db663	ethik
-24cfb9c459	kult
-fe1e10b7dd	kult,ethik
 84da97bece	orient,kult
 8dd57b29b4	orient,kult
+a82d6e0330	midrasch

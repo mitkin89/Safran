@@ -1,6 +1,6 @@
 # Jirmejahu 34 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Lundbom; R. Alter; Olam ha-Tanach; B. Lau; K. A. Kitchen; Raschi; Radak; Malbim; Mezudot. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Lundbom; R. Alter; Olam ha-Tanach; B. Lau; K. A. Kitchen; Raschi; Radak; Malbim; Mezudot; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das babylonische Heer steht im Land. Zuerst hört König Zidkijahu, was aus ihm persönlich wird (V. 1–7). Dann erzählt das Kapitel von einem großen Versprechen: Alle hebräischen Sklaven in Jerusalem kommen frei. Kurz darauf holt man sie zurück (V. 8–11). Jirmejahu antwortet mit einem seiner schärfsten Worte (V. 12–22).
 
@@ -136,6 +136,8 @@ Das babylonische Heer steht im Land. Zuerst hört König Zidkijahu, was aus ihm 
   - „Nach Ablauf von sieben Jahren“ stammt aus dem Erlassjahr in Dtn 15,1 (Olam ha-Tanach).
   - „Freiheit ausrufen“ in V. 8, 15 und 17 stammt aus dem Jowel in Lev 25,10 (Olam ha-Tanach).
   - Wer so zitiert, setzt voraus, dass die Hörer die Worte kennen.
+  - Passen die Gesetze denn zusammen? In Dtn 15 wird jeder nach seinen eigenen sechs Jahren frei, im Jowel alle auf einmal. Jirmejahu führt beides an, ohne eines gegen das andere zu stellen. J. Berman erklärt es so: Der Prophet nimmt zusammen, was die Tora über die Freilassung sagt, damit seine Mahnung mehr Gewicht hat. Auch sonst, bemerkt Berman, streitet in der Bibel kein Prophet, Priester oder König ausdrücklich dafür, dass nur eine Fassung eines Gesetzes gilt. Er schließt daraus, dass man sie als Ergänzung zueinander verstand.
+  - Hat hier später jemand ergänzt? Manche Forscher halten V. 15 mit dem Wort aus dem Jowel für den Zusatz eines Schreibers, der dieses Gesetz bevorzugte. Berman hält mit D. Carr dagegen: Von einigen Werken des Alten Orients, etwa dem Gilgamesch-Epos, kennen wir ältere und jüngere Fassungen. Wer dort einen Text im Sinn einer neuen Ansicht umschrieb, fügte nicht nur hinzu, sondern strich auch, was störte. Dann hätte man hier auch V. 14 streichen können.
 - *Seit wann hielt man sich nicht daran?* Seit den Vätern, sagt V. 14. Daʿat Mikra wundert sich, dass andere Propheten zwar über die Unterdrückung der Armen klagen, aber nie diesen Punkt nennen. Vielleicht wurde es erst unter Jehojakim richtig schlimm, als hohe Abgaben das Land arm machten.
 - *„Sie neigten ihr Ohr nicht“:* *Hittu et osnam* (הִטּוּ אֶת־אָזְנָם). Wer etwas verstehen will, dreht das Ohr zum Sprechenden hin. Sie gaben sich nicht einmal diese Mühe (Daʿat Mikra).
 

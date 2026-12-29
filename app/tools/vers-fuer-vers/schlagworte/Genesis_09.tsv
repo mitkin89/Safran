@@ -4,14 +4,17 @@ c4191a4e1a	aufbau
 9e41bc7d8f	aufbau
 34b132c1fb	ethik
 f755b04d99	aufbau
+8bad4a72cd	krieg,sprache
 5e33151c7d	arch
 11be27f1a7	orient
 c5d0f06e23	
 412442526b	halacha,ethik,frage
 ff2a92ff32	
+6a88de6fcb	halacha
 643f3eabf3	orient
 e0101b0ac2	halacha
 ae10d473fa	halacha
+847a1abe96	aufbau
 445c71d5f3	halacha
 64c1fd7d50	halacha,orient
 5deb2a30e4	
@@ -29,6 +32,7 @@ a4852ad5e7	sprache
 93f69928d5	ethik
 369d662060	aufbau
 73b4b43023	sprache,halacha
+92d67e3f0f	antwort
 26046f8e38	halacha
 2ef59657c9	
 93241c226a	text,aufbau
@@ -40,9 +44,11 @@ d6b86212ed	sprache
 37f9071a46	sprache
 999ddddef9	aufbau
 5121efe9d1	ethik
+773552351c	aufbau
 d358d44cd5	sprache
 4879b7846c	
 e0bcb006c6	
+7518c554ae	antwort
 513803ee89	text
 c462dc34a8	midrasch
 73f9273130	
@@ -52,6 +58,7 @@ c462dc34a8	midrasch
 2d32c5deb2	sprache
 c0927da349	person
 f8103c06dd	aufbau
+9893d04059	aufbau
 84db73a7d8	
 f9084e1aff	sprache
 753002a11e	wunder
@@ -62,10 +69,13 @@ f9084e1aff	sprache
 e019773b96	orient
 8b4208c1a8	orient
 b10d60baaa	ethik
+b2e76afe28	antwort
 3e6fcea286	
 c841c6f2ae	orient
 56f571b8c4	
 6c46fd7500	ethik
+050454e2bc	sprache,aufbau
+d5210e1c9b	wunder,frage
 cb7230568f	
 dc73d07b78	
 0c22cc078d	aufbau
@@ -80,6 +90,7 @@ df49ed2dd0	orient,arch
 4b1310a4ee	orient
 994c3dd403	sprache
 36e83e41b5	aufbau
+9f00f8ee53	aufbau
 993c38e02a	ethik
 37935325d7	orient
 bce18f8086	
@@ -94,6 +105,7 @@ f5d01d6a50
 cf0dc62e47	
 6f09d33b50	
 da2b52fbec	orient
+c1f0fe6a6e	ethik
 b44417caa3	
 1a1cbecb21	sprache
 c9228f1d8a	ethik
@@ -102,6 +114,7 @@ c9228f1d8a	ethik
 defa63a5ea	sprache,midrasch
 92667f3df8	orient
 2f3dca8b77	aufbau
+e2f8843f80	ethik
 99fc0e4dc9	
 f70e723d1b	
 e73a2d3672	sprache
@@ -120,36 +133,24 @@ a2c7b6fe53	aufbau
 441d82939c	aufbau
 dee9113a7b	sprache
 4de4d96c1e	ethik
+7024a292e9	ethik,text
+371dc35dc6	ethik,text
 d226eed823	krieg
 2f744553a5	ethik
 8f177606d2	
 37a66a208c	midrasch
 9b0dbfde71	aufbau
 6fd30b43df	sprache,aufbau
+83d825e992	sprache
 574c1f6e74	sprache
 dddab7796f	midrasch
 b0cb281813	aufbau
+71708bd7ef	antwort
+317638ca0b	antwort
 f349a4994d	aufbau
 877750529c	hist
 4a1faa1e58	hist
 3c31503dc4	aufbau
 3f2b853a92	hist
-201725cfd5	person,midrasch
-8bad4a72cd	krieg,sprache
-6a88de6fcb	halacha
-847a1abe96	aufbau
-92d67e3f0f	antwort
-773552351c	aufbau
-7518c554ae	antwort
-9893d04059	aufbau
-b2e76afe28	antwort
-d5210e1c9b	wunder,frage
-9f00f8ee53	aufbau
-c1f0fe6a6e	ethik
-e2f8843f80	ethik
-7024a292e9	ethik,text
-371dc35dc6	ethik,text
-83d825e992	sprache
-71708bd7ef	antwort
-317638ca0b	antwort
 c67e505182	orient
+201725cfd5	person,midrasch

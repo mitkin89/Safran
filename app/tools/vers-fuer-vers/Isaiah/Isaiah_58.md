@@ -1,6 +1,6 @@
 # Jeschajahu 58 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Berges; R. Alter; Olam ha-Tanach; B. Lau und Y. Bin-Nun; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Berges; R. Alter; Olam ha-Tanach; B. Lau und Y. Bin-Nun; N. Helfgot (Vorträge); S. D. Luzzatto; Raschi; Ibn Esra; Radak; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Leute fasten, beten und fragen: Warum sieht Gott das nicht? (V. 1–3) Der Prophet antwortet: Weil ihr am selben Tag eure Arbeiter antreibt und euch prügelt (V. 3–5). Das Fasten, das Gott gefällt, sieht anders aus: Fesseln lösen, Brot teilen, Menschen ins Haus holen (V. 6–7). Dann wird es hell, und Gott sagt: „Hier bin ich“ (V. 8–12). Am Schluss steht ein ganz anderer Tag, an dem man nicht hungert, sondern sich freut: der Schabbat (V. 13–14).
 
@@ -12,6 +12,7 @@ Die Leute fasten, beten und fragen: Warum sieht Gott das nicht? (V. 1–3) Der P
 - *Geht es um Jom Kippur?*
   - Ursprünglich wohl nicht: So Daʿat Mikra und Olam ha-Tanach. An Jom Kippur sitzt man nicht in Sack und Asche. Gemeint ist ein Fasttag, den die Gemeinde selbst ausruft, vielleicht wegen einer Dürre, denn V. 11 verspricht Wasser.
   - Doch vieles klingt daran an: So Helfgot und Berges. Der Schofar (V. 1; Lev 25,9), das „Sich-Demütigen“ (V. 3; Lev 16,31) und vielleicht die Freilassung (V. 6), denn im Jobeljahr werden am Jom Kippur die Knechte frei (Daʿat Mikra).
+  - Die Gebote klingen an, geändert werden sie nicht: So M. Fishbane (bei J. Berman). Hinter der Rede stehen die Gesetze für den Jom Kippur (Lev 16; 23,26–32). Der Prophet will sie nicht neu auslegen. Er nimmt ihre Worte und kehrt sie um, damit seine Predigt trifft.
 - *Wo wird es gelesen?* Am Morgen des Jom Kippur, von 57,14 bis 58,14. Schon der Talmud nennt diese Lesung (Megilla 31a; zu ihrem Anfang siehe zu Kapitel 57). Wer gerade fastet, hört also: Das allein genügt nicht. Im Schlussgebet des Tages, in der Neʿila, kommt der Gedanke wieder. Dort heißt es, Gott habe uns diesen Tag gegeben, „damit wir aufhören, uns an fremdem Gut zu vergreifen“ (Daʿat Mikra).
 - *Wann wurde es gesagt?* Berges und Olam ha-Tanach denken an die Zeit nach der Rückkehr aus Babel. Damals waren viele enttäuscht, und man fragte, ob die alten Fasttage noch nötig seien (Sach 7,3). Bin-Nun hält dagegen: Fasttage sind viel älter. Schon Isewel missbrauchte einen, um Nawot umzubringen (1 Kön 21,9). Alter meint, für dieses Kapitel sei die Zeit fast gleichgültig. Ausbeutung gibt es überall.
 - *Dreimal sieben:* „Tag“, *jom* (יוֹם), „fasten“, *zom* (צוֹם), als Haupt- und Tätigkeitswort zusammen, und der Name des Ewigen kommen in diesem Kapitel je siebenmal vor (Berges).
