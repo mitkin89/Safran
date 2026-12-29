@@ -94,7 +94,6 @@ window.LibraryShare = (() => {
       const c = await until(() => [...body.querySelectorAll('.cmt')].find(x => same(nameOf(x), k) && x.querySelector('.ct')), 20000); if (!c) return false;
       if (c.classList.contains('closed')) c.querySelector('h4')?.click();
       await new Promise(r => setTimeout(r, 350));
-      if (document.documentElement.classList.contains('handy')) { const row = document.querySelector(`#rOut .row[data-l="${lab}"]`), top = $('#hTop')?.getBoundingClientRect().bottom || 56; if (row) window.scrollBy(0, row.getBoundingClientRect().top - top - 6); } // am Handy: Vers über dem Blatt sichtbar
       const ps = a ? all(c) : [], i = a ? find(ps.map(p => p.id), a) : -1, p = ps[i]; let el = c;
       if (p) { if (p.el) el = p.el; else { el = document.createElement('span'); p.nodes[0].before(el); el.append(...p.nodes); } el.classList.add('shHit'); }
       // Bilder laden nach und verschieben den Text: nachfassen, bis jemand selbst scrollt

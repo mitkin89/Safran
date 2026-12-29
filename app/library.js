@@ -989,7 +989,7 @@
       events.forEach(type=>window.addEventListener(type,cancel,{passive:true}));
       // Interlinear, Wortkarten-Markierungen und Schriften ändern die Zeilenhöhen noch nach dem Sprung (auch durch einen
       // zweiten, späteren Interlinear-Aufbau): bis zu 3 s jede Größenänderung des Textes mit erneutem Zentrieren beantworten
-      const center=()=>{if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read')hit.scrollIntoView({block:'center'});};
+      const center=()=>{if(!cancelled&&hit.isConnected&&document.documentElement.dataset.tab==='read'&&!window.__versSichtbar?.(hit))hit.scrollIntoView({block:'center'});}; // __versSichtbar: am Handy über dem Blatt (handy.js)
       const ro=window.ResizeObserver?new ResizeObserver(()=>requestAnimationFrame(center)):null;ro?.observe($('#rOut'));
       Promise.allSettled([layoutReady,document.fonts.ready]).then(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))).then(center)
         .then(()=>new Promise(resolve=>setTimeout(resolve,3000))).finally(()=>{ro?.disconnect();events.forEach(type=>window.removeEventListener(type,cancel));});
