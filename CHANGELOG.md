@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map:** place names are larger and stand out more clearly from the terrain; the chapter's own places are bold, and two suggested sites of the same place close together carry one name. Genesis 34 now shows Shechem: in that chapter the name always means the man, the town is only called “the city”.
 - **Search:** “exact word / with prefixes / parts of words too” now stands visibly below the search field instead of under “Advanced”, and a result found with whole words only offers “Search in parts of words too”. The selected corpus is readable in dark mode again.
 - **Word cards, Bavli and Yerushalmi:** occurrences now show their sentence as in the Mishnah, with Goldschmidt's German (Bavli) or Guggenheimer's English (Yerushalmi, Seder Zeraim) and the word highlighted; clicking and hovering a reference work again where the library has no merged edition. The Yerushalmi chart is divided into orders, forms are pointed, and a single occurrence reads “1 Beleg”.
 - **First visit (browser version):** Safran now opens at Genesis 1:1 with the interlinear switched on (Zunz in German, JPS 1985 in English, Onkelos in Hebrew) instead of an empty start page. Shared links and returning readers are not affected.

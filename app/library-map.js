@@ -4,6 +4,9 @@ window.LibraryMap = (() => {
   function create(host) {
   // ---------- Karte: Orte des Kapitels (OpenBible.info) auf einem Relief aus dem Copernicus-Höhenmodell ----------
   const BM = window.BMAP, BB = window.BBORD;
+  // Schauplatz ohne Ortsnamen: In Genesis 34 ist „Schechem“ immer der Mann, die Stadt heißt nur „die Stadt“ (vgl. 33:18). [Buch, Kapitel, Verse, Ort, Länge]
+  const SCENES = [['Genesis', 34, [20, 24, 25, 27, 28], 'Shechem', 35.282]];
+  if (BM) for (const [book, c, vs, name, lon] of SCENES) { const b = BM.books.indexOf(book), p = BM.places.find(x => x[0] === name && x[2] === lon); if (b >= 0 && p && !p[4].some(q => q[0] === b && q[1] === c)) p[4].push(...vs.map(v => [b, c, v])); }
   // Orte der Werke des Josephus (ToposText, ODC-BY) werden zu den Bibelorten hinzugefügt; „Kapitel“ = Buch*1000+Kapitel (0 = Vorwort)
   if (BM && window.BMJOS) {
     BM.nOrig = BM.books.length; BM.j3 = new Set(); const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), nn = s => String(s).replace(/\(.*?\)/g, '').split('/')[0].toLowerCase().replace(/[^a-z]/g, ''), seen = new Map();
@@ -219,9 +222,9 @@ window.LibraryMap = (() => {
     let so = null;
     if (MP.sel >= 0) { so = MP.lay.find(o => o.i === MP.sel && !o.bub); if (!so) { const [x, y] = mapPx(BM.places[MP.sel]); so = { i: MP.sel, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: false }; }
       if (so.x < -20 || so.y < -20 || so.x > w + 20 || so.y > h + 20) so = null;
-      else { if (!so.chap) boxes.push({ x: so.x - 9 * r, y: so.y - 9 * r, w: 18 * r, h: 18 * r }); g.font = `700 ${13 * r}px ${FONT}`; so.name = mapLabel(so.i); so.tw = mapTextWidth(g, so.name); so.lb = spot(so, so.tw, 16 * r, 12 * r, true); boxes.push(so.lb); } }
+      else { if (!so.chap) boxes.push({ x: so.x - 9 * r, y: so.y - 9 * r, w: 18 * r, h: 18 * r }); g.font = `700 ${15 * r}px ${FONT}`; so.name = mapLabel(so.i); so.tw = mapTextWidth(g, so.name); so.lb = spot(so, so.tw, 18 * r, 12 * r, true); boxes.push(so.lb); } }
     // Flächen (Gebiete, Gewässer, Völker): kursiver Name auf der Lage statt eines Punktes; wo dafür kein Platz ist, bleibt es beim Marker
-    const areaFont = `italic 600 ${12.5 * r}px ${FONT}`; g.font = areaFont;
+    const areaFont = `italic 600 ${13.5 * r}px ${FONT}`; g.font = areaFont;
     chap.filter(isArea).sort((a, b) => b.n - a.n).forEach(o => { const name = mapLabel(o.i), tw = mapTextWidth(g, name), bb = { x: o.x - tw / 2 - 3 * r, y: o.y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (inside(bb) && !hit(bb)) { o.area = true; o.lb = bb; o.name = name; boxes.push(bb); } else boxes.push({ x: o.x - R0 - 2 * r, y: o.y - R0 - 2 * r, w: 2 * R0 + 4 * r, h: 2 * R0 + 4 * r }); });
     // Grundbeschriftung (Gewässer, Landschaften), dezent und nur wo nichts anderes liegt
@@ -232,7 +235,7 @@ window.LibraryMap = (() => {
     mapRouteDraw(g, r); // Routen liegen unter Markern und Namen
     // übrige Orte („alle Orte“): kleine Punkte in der Farbe der frühesten Epoche
     const colc = {}, col1 = i => { const k = mapPm(i); return colc[k] || (colc[k] = mapCols(i)[0] || MPCOL.B); };
-    g.globalAlpha = 0.72; MP.lay.forEach(o => { if (o.chap || o.x < -4 || o.y < -4 || o.x > w + 4 || o.y > h + 4) return; g.beginPath(); g.arc(o.x, o.y, 2.6 * r, 0, 7); g.fillStyle = col1(o.i); g.fill(); }); g.globalAlpha = 1;
+    g.globalAlpha = 0.85; g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = r; MP.lay.forEach(o => { if (o.chap || o.x < -4 || o.y < -4 || o.x > w + 4 || o.y > h + 4) return; g.beginPath(); g.arc(o.x, o.y, 3 * r, 0, 7); g.fillStyle = col1(o.i); g.fill(); g.stroke(); }); g.globalAlpha = 1;
     chap.filter(o => o.spread).forEach(o => { g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 1.5 * r; g.beginPath(); g.moveTo(o.cx, o.cy); g.lineTo(o.x, o.y); g.stroke(); });
     // Marker: Kreis (Ort), Dreieck (Berg), Pfeil (außerhalb der Karte); unsichere Zuordnung als hohler Ring; mehrere Epochen als mehrfarbiger Ring
     const marker = (o, on) => {
@@ -260,15 +263,16 @@ window.LibraryMap = (() => {
         const t = a[0] + ' · ' + Math.round(a[3] / 10) + ' %', bb = spot({ x: X, y: Y }, mapTextWidth(g, t), 14 * r, R + 4 * r, on); if (bb) { boxes.push(bb); txt(t, bb.x + 2 * r, bb.y + 7 * r, '#222', 3); } });
     }
     // Namen der Kapitelorte, die wichtigsten (meiste Stellen) zuerst; was nirgends Platz findet, bleibt ohne Namen (Hover/Klick zeigt ihn)
-    g.font = `${12 * r}px ${FONT}`;
+    g.font = `600 ${13.5 * r}px ${FONT}`;
     chap.filter(o => !o.bub && !o.area && o.i !== MP.sel).sort((a, b) => fade(a) - fade(b) || b.n - a.n).forEach(o => {
-      const name = mapLabel(o.i), bb = spot(o, mapTextWidth(g, name), 14 * r, R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 7 * r, '#222'); g.globalAlpha = 1; });
+      const name = mapLabel(o.i), bb = spot(o, mapTextWidth(g, name), 16 * r, R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 8 * r, '#000', 4.5, '#fff'); g.globalAlpha = 1; });
     g.font = areaFont; chap.forEach(o => { if (!o.area) return; g.globalAlpha = fade(o) ? 0.35 : mapConf(BM.places[o.i]) < 500 ? 0.7 : 1; txt(o.name, o.lb.x + 3 * r, o.y, col1(o.i), 3.5); g.globalAlpha = 1; });
     // übrige Orte: die meistgenannten beschriften, soweit Platz ist
-    if (host.$('#mapAll').checked) { let left = chap.length ? 24 : 45, tries = 0; const rest = MP.lay.filter(o => !o.chap && o.i !== MP.sel && o.x > 0 && o.y > 0 && o.x < w && o.y < h).sort((a, b) => b.n - a.n);
-      for (const o of rest) { if (!left || ++tries > 260) break; const p = BM.places[o.i]; g.font = `${MAREA.test(p[1]) ? 'italic ' : ''}${10.5 * r}px ${FONT}`; const bb = spot(o, mapTextWidth(g, p[0]), 12 * r, 5 * r); if (!bb) continue; boxes.push(bb); left--; txt(p[0], bb.x + 2 * r, bb.y + 6 * r, '#333', 2.6, 'rgba(255,255,255,.8)'); } }
+    if (host.$('#mapAll').checked) { let left = chap.length ? 24 : 45, tries = 0; const same = new Map(); // zwei Vorschläge für denselben Ort dicht beieinander: ein Name genügt
+       const rest = MP.lay.filter(o => !o.chap && o.i !== MP.sel && o.x > 0 && o.y > 0 && o.x < w && o.y < h).sort((a, b) => b.n - a.n);
+      for (const o of rest) { if (!left || ++tries > 260) break; const p = BM.places[o.i], q = same.get(p[0]); if (q && Math.hypot(q.x - o.x, q.y - o.y) < 60 * r) continue; g.font = `${MAREA.test(p[1]) ? 'italic ' : ''}500 ${12 * r}px ${FONT}`; const bb = spot(o, mapTextWidth(g, p[0]), 14 * r, 6 * r); if (!bb) continue; same.set(p[0], o); boxes.push(bb); left--; txt(p[0], bb.x + 2 * r, bb.y + 7 * r, '#111', 3.8, 'rgba(255,255,255,.95)'); } }
     mapBackLabels(g, r, w, h, { boxes, hit, inside, shown }); g.textAlign = 'start'; g.textBaseline = 'middle';
-    if (so) { marker(so, true); g.font = `700 ${13 * r}px ${FONT}`; txt(so.name, so.lb.x + 2 * r, so.lb.y + 8 * r, '#111', 4.5, 'rgba(255,255,255,.96)'); }
+    if (so) { marker(so, true); g.font = `700 ${15 * r}px ${FONT}`; txt(so.name, so.lb.x + 2 * r, so.lb.y + 9 * r, '#000', 5.5, '#fff'); }
     try { const noted = new Set(host.notesAll.filter(n => n.place).map(n => n.place)); if (noted.size) { g.font = `${12 * r}px -apple-system, sans-serif`; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; MP.lay.forEach(o => { if (!o.bub && noted.has(BM.places[o.i][0])) { g.lineWidth = 3 * r; g.strokeStyle = 'rgba(255,255,255,.95)'; g.strokeText('✎', o.x + 5 * r, o.y - 5 * r); g.fillStyle = '#b8570a'; g.fillText('✎', o.x + 5 * r, o.y - 5 * r); } }); g.textBaseline = 'middle'; } } catch { /* Notizen noch nicht geladen */ }
     if (MP.hov >= 0 && MP.hov !== MP.sel) { const o = MP.lay.find(q => q.i === MP.hov && !q.bub) || MP.lay.find(q => q.bub && q.bub.includes(MP.hov)); // Ort unter dem Mauszeiger bzw. dessen Chip in der Liste
       if (o) { const R = o.area ? 0 : (o.bub ? o.R : o.chap ? R0 : 2.6 * r) + 4 * r; g.beginPath(); if (o.area) g.rect(o.lb.x, o.lb.y, o.lb.w, o.lb.h); else g.arc(o.x, o.y, R, 0, 7); g.lineWidth = 4 * r; g.strokeStyle = 'rgba(255,255,255,.9)'; g.stroke(); g.lineWidth = 1.6 * r; g.strokeStyle = '#222'; g.stroke(); } }
@@ -708,7 +712,7 @@ window.LibraryMap = (() => {
           const t = (ll === 'de' ? T[1] : ll === 'he' ? T[2] : '') || T[0], tw = mapTextWidth(g, t), c = [[px + q + 3 * r, py - 7 * r], [px - q - 3 * r - tw, py - 7 * r], [px - tw / 2, py - q - 15 * r], [px - tw / 2, py + q + 1 * r]].map(([bx, by]) => ({ x: bx - 2 * r, y: by, w: tw + 4 * r, h: 14 * r }));
           const bb = c.find(b => E.inside(b) && !E.hit(b) && !onDot(b)); if (!bb) continue; E.boxes.push(bb, mb); n++;
           g.globalAlpha = 0.9; g.beginPath(); g.rect(px - q + 0.5 * r, py - q + 0.5 * r, 2 * q - r, 2 * q - r); g.fillStyle = 'rgba(255,255,255,.55)'; g.fill(); g.lineWidth = 1.1 * r; g.strokeStyle = 'rgba(90,90,90,.8)'; g.stroke();
-          g.lineWidth = 2.4 * r; g.strokeStyle = 'rgba(255,255,255,.5)'; g.strokeText(t, bb.x + 2 * r, bb.y + 7 * r); g.fillStyle = 'rgba(78,78,78,.92)'; g.fillText(t, bb.x + 2 * r, bb.y + 7 * r); g.globalAlpha = 1; } } }
+          g.lineWidth = 3 * r; g.strokeStyle = 'rgba(255,255,255,.7)'; g.strokeText(t, bb.x + 2 * r, bb.y + 7 * r); g.fillStyle = 'rgba(78,78,78,.92)'; g.fillText(t, bb.x + 2 * r, bb.y + 7 * r); g.globalAlpha = 1; } } }
   }
   function mapJerGo() { if (MP.jer) { mapBack(); return; } mapPush(); MP.jer = true; const { w, h } = mapSize(), s = Math.min(w, h) / 2.44, [x, y] = mapXY(35.2345, 31.7770); MP.s = Math.min(6000, s); MP.tx = w / 2 - x * MP.s; MP.ty = h / 2 - y * MP.s; mapJerBtn(); mapDraw(); }
   // Verlauf der Karte für „Zurück“: Ansicht und gezeigte Orte vor Jerusalem, Zählblase, Fundorten von außen
