@@ -2,6 +2,9 @@
 a3f1dffaf8	orient
 d6f7ae8380	orient,ethik
 a97c91e3bf	orient,ethik,kult
+5e02502bf9	kult,sprache
+13366cbef0	kult
+467bfb787a	kult
 128b47d87e	halacha
 ebfcd30c70	sprache,text
 9c9d2d77f4	halacha
@@ -26,6 +29,9 @@ b40a3564bd	kult
 a8410908b3	kult
 d875292165	kult,midrasch
 edc3d782c5	
+51de91c375	kult
+40a0f4d9ff	kult,ethik
+936c59dcb5	midrasch
 24a6f1f367	orient,kult
 0c15aea20f	kult
 f1dd16c5fe	ethik,kult

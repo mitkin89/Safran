@@ -1,6 +1,6 @@
 # Schemot 32 – Zusammenfassung aus Kommentaren
 
-Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Während Mosche auf dem Sinai die Tafeln erhält, lässt sich das Volk am Fuß des Berges ein goldenes Kalb machen (V. 1–6). Gott will Israel vernichten, und Mosche wendet das ab (V. 7–14). Er zerbricht die Tafeln, zerstört das Kalb, stellt Aharon zur Rede und lässt Schuldige töten (V. 15–29). Dann bittet er ein zweites Mal für das Volk (V. 30–35). Erst in Kap. 34 ist der Bund erneuert.
 
@@ -125,6 +125,7 @@ Er beschönigt nichts und behauptet nicht, das Volk sei unschuldig (Cassuto). Au
 
 **14 Den Ewigen reut das Unheil, das er seinem Volk angedroht hat.**
 Der Erzähler sagt wieder „sein Volk“ (עַמּוֹ; Cassuto, Propp). Nach Cassuto lehrt die Tora hier, was ein hartes Urteil abwenden kann: Gottes Liebe zu seinen Geschöpfen, die Ehre seines Namens und das Verdienst der Väter. Ps 106,23 rühmt Mosche dafür, dass er in die Bresche trat und die Vernichtung abwandte (Sarna).
+- *Hat Gott hier verloren?* Der Midrasch wagt diesen Gedanken (Pesikta Rabbati 9, bei J. Sacks). Er liest die Psalmüberschrift „dem Chorleiter“ (לַמְנַצֵּחַ) als „dem Sieger“ und meint damit einen Sieger, der sich gern besiegen lässt. Gott sagt dort: Beim Geschlecht der Flut habe ich gesiegt und doch verloren, denn ich habe meine eigene Welt zerstört. Zur Zeit Mosches wurde ich besiegt und habe gewonnen, denn Israel blieb am Leben. Sacks sieht deshalb in Mosches Erfolg auch Gottes eigenen Sieg.
 - *Ist damit alles vergeben?* Nein. Aufgehoben ist nur die Vernichtung. Der Zorn bleibt (Daʿat Mikra, ähnlich Propp), und auf die Bitte um das Land hat Gott noch nicht geantwortet (Cassuto).
 - *Betete Mosche wirklich schon auf dem Berg?* Ibn Esra (bei Leibtag) setzt das Gebet später an, nach der Bestrafung; hier stehe es nur vorweg. Cassuto, Daʿat Mikra und Propp folgen der Reihenfolge des Textes. Sarna legt das Problem offen: V. 14 klingt abschließend, und doch bittet Mosche in V. 30–34 noch einmal. Nach Dtn 9 steigt er sofort hinab und betet erst später. Viele Forscher erklären das mit verschiedenen Überlieferungen. Ibn Esra denkt genauer an die Zeit nach V. 31; vorgezogen seien die Verse, weil sie auf den Wink „Lass mich“ (הַנִּיחָה לִּי) antworten (bei Sarna). Ramban (bei Sarna) lässt alles an seinem Platz und zählt zwei Gebete: Das erste wendet die Vernichtung ab, das zweite sucht Vergebung. Dtn fasse zusammen, weil es in anderem Zusammenhang und zu anderem Zweck erzählt.
 

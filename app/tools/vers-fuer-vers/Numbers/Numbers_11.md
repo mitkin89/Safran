@@ -1,6 +1,6 @@
 # Bamidbar 11 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zehn Kapitel lang wurde der Aufbruch vorbereitet, und in 10,35–36 stand Mosches Ruf an die Lade. Mit dem nächsten Satz kippt alles. In Tavera brennt Feuer im Lager (V. 1–3). Dann verlangt das Volk Fleisch und verachtet das Manna (V. 4–9). Mosche bricht unter seiner Last fast zusammen (V. 10–15). Gott gibt zwei Antworten, siebzig Helfer für Mosche und Fleisch für das Volk (V. 16–23), und beide treffen ein: Der Geist kommt auf die Ältesten (V. 24–30), der Wind bringt die Wachteln und mit ihnen den Tod (V. 31–35).
 
@@ -101,6 +101,10 @@ Ein kühner Vergleich: Mosche fragt, ob er die Mutter all dieser Menschen sei (A
 - *Vater oder Mutter?* Onkelos deutet das erste Verb (הָרִיתִי) auf den Vater und das zweite (יְלִדְתִּיהוּ) auf die Mutter; Ibn Esra umgekehrt. Ramban bezieht beides auf die Mutter: Sie erträgt die Mühe mit den Kindern, weil sie weiß, was sie seit der Schwangerschaft für sie gelitten hat.
 - *Warum ein Wärter (אֹמֵן) und keine Amme?* Wohlhabende Familien hatten einen Mann, der die Kinder betreute (2 Kön 10,1; Alter, Milgrom). Der Netziv führt den Vergleich aus. Die Mutter kann stillen, und das Kind hängt an ihr. Der Vater hat wenigstens die natürliche Liebe, die Amme wenigstens die Milch. Ein fremder Wärter hat nichts von alledem. Auch Daʿat Mikra fühlt mit ihm: Wie quälend, einen hungrigen Säugling zu halten und nichts für ihn zu haben!
 - *Warum gelingt es einem Vater eher?* Kinder mögen streiten, aber sie vertrauen darauf, dass er ihr Bestes will. „Diese aber trauen mir nicht und stellen mich auf die Probe“, so gibt Sforno Mosches Gedanken wieder.
+- *Warum verzweifelt Mosche gerade jetzt?* Schon in Ex 16 hatte das Volk nach Ägyptens Fleischtöpfen gerufen, und damals blieb er ruhig. J. Sacks sieht den Unterschied in dem, was inzwischen geschehen ist.
+  - Eine andere Aufgabe: Bisher fehlte etwas, Mosche bat Gott, und Gott gab es. Dabei musste sich niemand ändern. Jetzt soll das Volk selbst Verantwortung übernehmen und ein Land aufbauen. Das kann ihm kein Wunder abnehmen.
+  - Eine Enttäuschung: Israel hat am Sinai Gottes Stimme gehört und das Heiligtum gebaut. Trotzdem klagt es wie vorher, und diesmal hungert es nicht einmal. Wenn all das die Menschen nicht verändert hat, was soll sie dann verändern?
+  - Ein Bild, das ihn überfordert: Dass er Israel wie einen Säugling tragen soll, hat Gott nach Sacks nirgends verlangt. Mosche legt sich diese Last selbst auf. Wer sich als Vater und Mutter eines Volkes versteht, muss alles allein lösen. Und die anderen bleiben Kinder. Die siebzig Ältesten (V. 16) helfen ihm auch aus diesem Bild heraus.
 - *Zum Text:* Im Samaritanus steht „das Land, das *ich* geschworen habe“ (נשבעתי statt נִשְׁבַּעְתָּ). Dann reicht die angeführte Gottesrede bis zum Ende des Verses (Milgrom).
 
 **13 „Woher nehme ich Fleisch für dieses ganze Volk? Sie weinen mich an: Gib uns Fleisch!“**
@@ -199,6 +203,9 @@ Nun bestätigt Gott die Männer, die Mosche ausgesucht hat.
   - Sie sagten, was Gott gerade zu Mosche sprach: So Ramban und der Netziv.
   - Sie redeten dem Volk mit großer Kraft ins Gewissen: So Luzzatto.
   - Sie erklärten, was Gott will: So Leibtag. Von Verzückung weiß er bei Schaul, für das Wesen des Propheten hält er sie nicht. Ein *nawi* (נָבִיא) ist Sprecher eines anderen, so wie Aharon für Mosche sprach (Ex 7,1).
+- *Was hat Mosche davon, wenn die Ältesten nur einmal so reden?* Fleisch beschaffen sie nicht, Richter gab es schon (Ex 18), und von weiteren Taten erzählt das Kapitel nichts. Mosche aber ist danach wie verwandelt. Eben wollte er sterben, nun freut er sich über Eldad und Medad (V. 29) und schweigt, als die Geschwister ihn angreifen (12,3).
+  - J. Sacks erklärt es so: Mosche hatte geglaubt, seine Mühe sei vergeblich. Jetzt sieht er mit eigenen Augen, dass etwas von seinem Geist in anderen lebt. Mehr brauchte er nicht. Gewöhnlich erfährt ein Mensch kaum, was er in anderen bewirkt hat.
+  - Sacks fällt auch auf, was kurz vorher steht. Mosche hatte seinen Verwandten Chobab gebeten zu bleiben, und der wollte heimgehen (10,30). Danach klagt Mosche, er sei allein (לְבַדִּי, V. 14). Vielleicht hängt beides zusammen, so wie Sacks es auch nach Mirjams Tod vermutet (siehe zu 20,10). Ob Chobab wirklich ging, lässt der Text allerdings offen (siehe zu 10,32).
 - *„Und sie fuhren nicht fort“ oder „und sie hörten nicht auf“ (וְלֹא יָסָפוּ)?*
   - Es blieb bei diesem einen Mal: So Ibn Esra, Alter und Milgrom.
   - Es hörte nie auf: So Onkelos (bei Raschi). Er leitet das Verb von einer anderen Wurzel (סוּף) ab. Daʿat Mikra stellt beides nebeneinander.

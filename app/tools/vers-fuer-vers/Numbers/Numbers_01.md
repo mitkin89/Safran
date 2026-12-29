@@ -1,6 +1,6 @@
 # Bamidbar 1 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 ## Einleitung in das Buch
 
@@ -43,6 +43,11 @@ Vor genau einem Monat war das Zelt aufgestellt worden (Ex 40,17), und neunzehn T
   - Weil sich der Ort des Redens geändert hat: So Raschbam und Luzzatto, ähnlich Ibn Esra. Seit das Zelt steht, steigt Mosche nicht mehr auf den Berg. Gott spricht nun aus dem Zelt, wo immer es steht.
   - Weil das Buch Wajikra zuletzt am Berg war: So Ramban. Das Gesetz über Schabbat- und Joveljahr war dort gegeben worden (Lev 25,1). Nun kehrt der Text zum Zelt zurück. Und „in der Wüste Sinai“ hält fest, dass Israel während der Zählung noch nicht aufgebrochen war.
   - Weil der Ort den Anlass erklärt: So der Netziv. Vor Israel liegt die große Wüste. Dort soll Gottes Gegenwart mit dem Volk ziehen wie ein König an der Spitze seines Heeres, und ein König zieht nicht ohne ein würdiges Heer.
+- *Warum bekam Israel seine Gebote gerade in der Wüste?*
+  - Weil sie niemandem gehört: Der Midrasch hört, dass die Tora allen offensteht, umsonst wie Feuer und Wasser. Wer sie lernen will, soll selbst so offen sein wie dieses freie Land (Bamidbar Rabba 1,7). Eine andere Stelle sagt: In Israels eigenem Land gegeben, hätte sie so ausgesehen, als gehe sie die Völker nichts an (Mechilta zu Ex 19,2; beide bei J. Sacks).
+  - Weil es dort still ist: Sacks achtet darauf, wie ähnlich „Wüste“ (מִדְבָּר) und „Wort“ (דָּבָר) klingen. In den Ländern am Nil und am Eufrat zog die Natur den Blick auf sich, in den Städten taten es Bauten und Götterbilder. Hier gab es wenig zu sehen. Umso deutlicher wurde, was Israel am Sinai erfuhr: Gott zeigt keine Gestalt, man hört ihn (Dtn 4,12).
+  - Weil die Gebote dann nicht am Boden hängen: Andere Völker haben zuerst ein Land und danach Gesetze, Israel hat zuerst den Bund (dazu Ex 19,5). Das Land wird dadurch für Sacks nicht nebensächlich, denn viele Gebote lassen sich nur dort erfüllen. Zum Bund im Exil siehe Lev 26,44.
+- *Erinnert sich die Bibel an die Wüste nur als Ort des Murrens?* Nein. Beim Propheten Hoschea will Gott sein Volk noch einmal in die Wüste führen und ihm dort zu Herzen reden, wie einer, der um seine Frau wirbt (Hos 2,16–17). J. Sacks liest die Wüstenjahre von dort her auch als Zeit der Liebe.
 - *Ist mit „Wüste Sinai“ die ganze Halbinsel gemeint?* Nein. In der Bibel heißt so nur ein kleines Gebiet beim Berg Sinai. Die Halbinsel im Ganzen nennt sie Wüste Paran (Olam ha-Tanach). Wo Berg und Wüste genau lagen, ist nicht geklärt (siehe Ex 19).
 - *Ein Berg, der mitwandert:* Ramban erkennt im Zelt den Sinai wieder. Wie dort der Berg, wird nun das Heiligtum abgegrenzt: Wer unbefugt herantritt, stirbt, die Priester haben eigene Regeln, und das Volk bleibt auf Abstand. Milgrom führt das weiter. Zum Gipfel gelangte nur Mosche, ein Stück weit die Priester und Ältesten, das Volk stand unten. Ebenso gibt es im Zelt den innersten Raum, den vorderen Raum und den Hof.
 

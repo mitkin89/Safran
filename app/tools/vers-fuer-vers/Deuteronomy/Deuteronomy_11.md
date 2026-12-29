@@ -1,6 +1,6 @@
 # Dewarim 11 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Hier endet der große Teil der Rede, der von Liebe, Ehrfurcht und Treue handelt. Ab Kap. 12 folgen die einzelnen Gesetze. Mosche fasst noch einmal zusammen, warum es sich lohnt, auf Gott zu hören, und beruft sich dabei auf zwei Dinge: auf das, was seine Zuhörer selbst gesehen haben (V. 1–9), und auf die Natur des Landes, in das sie ziehen (V. 10–12). Dieses Land lebt vom Regen, und den kann kein Mensch machen. Daraus ergibt sich der Abschnitt, der im täglichen Gebet auf das erste Stück des Schma folgt (V. 13–21). Danach geht es um die Eroberung (V. 22–25). Am Ende legt Mosche Segen und Fluch zur Wahl vor und nennt zwei Berge, an denen beides ausgerufen werden soll (V. 26–32).
 
@@ -83,6 +83,9 @@ In Ägypten regnet es kaum, alles hängt am Nil. Wenn im Sommer und Herbst die F
 Berge kann man nicht mit Kanälen bewässern. Selbst wenn es hier einen Strom wie den Nil gäbe, bemerkt Luzzattos Schüler A. Ch. Mainster, könnte er nicht die Hänge hinauffließen.
 - *Hat 8,7 nicht Bäche und Quellen gerühmt?* Ja, aber sie reichen nicht für die Felder, vor allem nicht in trockenen Jahren (Hoffmann, ähnlich Tigay und Sforno).
 - *Sind Berge ein Vorteil?* Raschi rechnet es mit dem Sifre vor: Ein Berg bietet auf derselben Grundfläche fünf Felder, vier Hänge und einen Gipfel. Nach Daʿat Mikra eignen sich die Berge für Früchte, die Täler für Getreide und Datteln.
+- *Wohin blickt der Bauer?* In Ägypten hinab zum Fluss, im Land Israel hinauf zum Himmel. So fasst J. Sacks den Unterschied. Er erinnert an die Mischna über den Kampf gegen Amalek: Israel siegte, solange es nach oben blickte (Rosch Haschana 3,8; siehe Ex 17,11).
+  - Die Väter kannten das schon: Hunger im Land erlebten Awraham (Gen 12,10), Jizchak (Gen 26,1) und Jaakow (Gen 42,5). „Milch und Honig“ heißt also nicht, dass man dort sorglos lebt.
+  - Was es vom Volk verlangt: Das Land ist klein und seine Lage nie ganz sicher. Ein Volk hält dort nach Sacks nur zusammen, wenn jeder zählt und die Schwachen nicht im Elend bleiben.
 - *Wussten die Ägypter von diesem Unterschied?* Tigay nennt zwei Zeugnisse. Ein Hymnus an den Sonnengott sagt, er habe den fremden Völkern „einen Nil an den Himmel“ gesetzt, der auf ihre Berge herabkommt. Und nach Herodot sagten ägyptische Priester den Griechen Schlimmes voraus: Schickt Gott ihnen einmal keinen Regen, dann verhungern sie, denn sie haben nichts anderes. Für die Priester ist das ein Mangel. Mosche schließt aus derselben Tatsache, dass Gott sich um dieses Land besonders kümmert (V. 12).
 
 **12 „Ein Land, um das der Ewige, dein Gott, sich kümmert; beständig sind die Augen des Ewigen, deines Gottes, darauf, vom Anfang des Jahres bis zum Ende des Jahres.“**

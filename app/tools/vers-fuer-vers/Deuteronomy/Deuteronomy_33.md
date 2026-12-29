@@ -1,6 +1,6 @@
 # Dewarim 33 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Lied in Kap. 32 hat dem Volk Untreue und Strafe vorausgesagt. Nun, unmittelbar vor seinem Tod, segnet Mosche. Nach Raschbam gehören beide Reden zusammen: Auf die Zurechtweisung folgt der Segen, bevor Mosche auf den Berg steigt. Tigay bemerkt den neuen Ton: Nach Lehre, Tadel und Warnung kommen zum Abschied gute Wünsche. Von Bedingungen und Strafen ist nicht mehr die Rede. Der Segen hat drei Teile (Tigay). Eine Einleitung spricht vom ganzen Volk (V. 2–5). Es folgen zehn Sprüche für zwölf Stämme (V. 6–25), denn Josef steht für Efrajim und Menasche, und Sewulun und Jissachar teilen sich einen Spruch. Der Schluss gilt wieder ganz Israel (V. 26–29). Die Namen „der Ewige“, „Jaakow“ und „Jeschurun“ stehen am Anfang (V. 2, 4, 5) und kehren am Ende in umgekehrter Folge wieder (V. 26, 28, 29). So umschließt das eine Volk die einzelnen Stämme.
 
@@ -48,6 +48,11 @@ Tigay hält den Vers für nicht sicher deutbar, Alter für beschädigt. Das Verb
   - Die Stämme Israels: So Ibn Esra, Ramban, Luzzatto und Alter, der auf den Zusammenhang verweist. Das Wort (עַמִּים) wird auch sonst so gebraucht (Gen 28,3; Ri 5,14).
   - Wirklich die Völker: Raschbam denkt an die Menschen aus vielen Nationen, die mit Israel aus Ägypten zogen und die Tora annahmen. Auch sie nahm Gott liebevoll auf. Sforno geht weiter. Alle Menschen sind Gott teuer. So lehrt es die Mischna: „Geliebt ist der Mensch, denn er ist im Bild geschaffen“ (Avot 3). Israel hat er sich daneben zu einer besonderen Aufgabe bestimmt. Ähnlich unterscheidet der Netziv zwischen Gottes Liebe zu allen und seiner besonderen Liebe zu Israel. Daʿat Mikra versteht: Auch wenn Gott den Völkern Macht und Größe schenkt, bleibt Israel in seiner Hand.
 - *Was heißt* chowew (חֹבֵב)*?* Meist „er liebt“, nach dem Aramäischen. Ramban leitet das Wort von „verbergen“ (לְהֵחָבֵא) ab: Gott birgt Israel in seiner Hand. Luzzatto denkt an den Busen (בְּחֻבִּי), in dem man trägt, was man lieb hat.
+- *Was hörten andere Ausleger in „er liebt die Völker“?* J. Sacks stellt mehrere Deutungen nebeneinander. Manchmal erkennt man daran die Zeit, in der jemand schrieb.
+  - Die Völker lieben die Tora: So der Karäer Benjamin Nahawandi (9. Jh.), den die alte Sammlung *Pitron Tora* zitiert. Auch unter den anderen Völkern gibt es Heilige. Andersgläubige haben für ihre eigenen Schriften aus der Tora geschöpft und tragen einen Teil ihrer Worte weiter. Das Erbe aber hat die Gemeinde Jaakows (V. 4).
+  - Gott lässt die Völker eine Zeit lang gewähren: So Chiskuni (13. Jh.). Selbst wenn er ihnen Israel ausliefert, bleiben seine Heiligen in seiner Hand und halten an seinem Wort fest. Sacks hört hier die Erfahrung der Verfolgung.
+  - Gott erzieht die Völker: So S. R. Hirsch (19. Jh.), der im Verb (חֹבֵב) das Wort für „Pflicht“ (חוֹב) hört. Israel soll dabei zeigen, wie ein Leben nach Gottes Willen aussieht.
+  - Sacks selbst entnimmt dem Vers mit Sforno: Gott hat Israel erwählt und liebt doch alle Völker, denn alle sind sein Werk.
 - *Wer sind „seine Heiligen“ (קְדֹשָׁיו)?* Ganz Israel (Ramban, Luzzatto, Daʿat Mikra), die Leviten, die um die Lade lagern (Ibn Esra), oder die Engel, die Gott begleiten (eine Möglichkeit bei Tigay).
 - *Was tun sie zu Gottes Füßen?*
   - Sie folgen ihm: So Ibn Esra, der an die Lade denkt.

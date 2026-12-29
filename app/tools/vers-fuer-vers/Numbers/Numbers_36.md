@@ -1,6 +1,6 @@
 # Bamidbar 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Töchter Zelofchads sollen das Land ihres Vaters erben (27,1–11). Nun melden sich die Häupter ihrer eigenen Sippe. Heiraten die Schwestern in einen anderen Stamm, so geht dieses Land dem Stamm Menasche verloren. Gott gibt auch ihnen recht: Eine Erbin soll innerhalb ihres Stammes heiraten (V. 1–9). Die fünf Schwestern halten sich daran (V. 10–12), und mit einer Unterschrift unter die Gebote aus Moab endet das Buch (V. 13). Daʿat Mikra stellt beide Kapitel nebeneinander. In beiden tritt jemand mit einer Bitte vor Mosche, bekommt mit demselben Wort (כֵּן) recht, und der Einzelfall wird zum Gesetz für alle. Es fehlen hier aber der Priester Elasar, die Vorlage vor Gott und der Ausdruck „Rechtssatzung“ (חֻקַּת מִשְׁפָּט). Das Wort für Erbe (נַחֲלָה) steht in den dreizehn Versen siebzehnmal. Umstritten ist vor allem, ob die Vorschrift für immer gilt und ob sie für die Schwestern Gesetz war oder nur ein Rat.
 - *Warum steht das am Ende des Buches und nicht gleich nach Kap. 27?*
@@ -41,6 +41,9 @@ Mit demselben Wort *ken* (כֵּן) hatte Gott den Töchtern recht gegeben (27,7
   - Ja: Die Weisen sehen hier keinen Unterschied zwischen beiden Fällen, und „auf das Wort des Ewigen“ (עַל־פִּי יְהוָה) bestätigt es (Daʿat Mikra).
   - Vielleicht hatte Gott die Schwierigkeit vorausgesehen. Schon als er den Schwestern das Land zusprach, hätte er ihnen dann gesagt, wen sie heiraten sollen, und Mosche gibt es erst jetzt weiter. Milgrom stellt das neben die erste Antwort.
   - Alter findet kein Zeichen für eine neue Anfrage. Mosche legt das frühere Gotteswort für einen Fall aus, an den niemand gedacht hatte, und auch diese Auslegung gilt als Gottes Wort. Darin sieht Alter im Kleinen, wie die Weisen später ihre eigene Lehre verstanden, als Weisung, die auf Mosche am Sinai zurückgeht.
+- *Wie können beide recht haben?* J. Sacks liest Kap. 27 und Kap. 36 als zwei Hälften einer Antwort. In beiden „treten“ Menschen heran (וַתִּקְרַבְנָה, 27,1; וַיִּקְרְבוּ, 36,1), in beiden droht jemandem ein Verlust, und beide hören, dass sie recht haben.
+  - *Wer spricht jeweils?* Zuerst einzelne Frauen, denen Unrecht geschähe, wenn man sie überginge. Dann ein Stamm, der als Gemeinschaft bestehen will. Die Schwestern behalten ihr Land und geben etwas von ihrer freien Wahl beim Heiraten ab.
+  - *Warum genügt eine Seite allein nicht?* Zählt nur der Einzelne, so zerfallen Familie und Stamm, und mit ihnen das, wozu er gehört. Zählt nur die Gruppe, so werden Menschen wie diese fünf überhört. Sacks findet es passend, dass das Buch damit schließt. Es begann mit einer Zählung, die jeden Mann einzeln und doch nach Stämmen erfasst (1,2).
 
 **6 „Das hat der Ewige für die Töchter Zelofchads befohlen: Sie sollen heiraten, wer ihnen gefällt; nur soll es jemand aus einer Sippe im Stamm ihres Vaters sein.“**
 Die Schwestern wählen selbst. Ihre Freiheit hat nur eine Grenze, den eigenen Stamm (Daʿat Mikra).

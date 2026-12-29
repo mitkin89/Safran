@@ -1,6 +1,6 @@
 # Schemot 24 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Israel und Gott schließen am Sinai den Bund, auf den die Erzählung seit Kap. 19 zuläuft. Mosche erhält Anweisungen für den Aufstieg (V. 1–2), das Volk stimmt zu, und mit Opferblut wird der Bund besiegelt (V. 3–8). Seine Vertreter dürfen Gott schauen und essen (V. 9–11). Danach steigt Mosche allein in die Wolke, um die Steintafeln zu empfangen, und bleibt vierzig Tage (V. 12–18). Für Daʿat Mikra ist dieser Bund vielleicht die Mitte aller Bundesschlüsse: Die mit Noach und den Vätern bereiten ihn vor, die späteren unter Mosche, Jehoschua und den Königen Jehudas bekräftigen ihn. Sarna sieht zugleich den ersten Schritt auf dem Weg zur Heiligen Schrift: Worte Gottes werden aufgeschrieben, öffentlich verlesen und vom ganzen Volk als verbindlich angenommen.
 
@@ -81,6 +81,9 @@ Zwischen den beiden Blutsprengungen steht die Zustimmung des Volkes. So wird deu
   - Jetzt und künftig: Wir tun, was schon befohlen ist, und hören auf alles, was noch kommt. So Raschbam und Ibn Esra; Propp findet das ansprechend.
   - Gebote und Verbote: „Tun“ (נַעֲשֶׂה) gilt dem, was zu tun ist, „hören“ (נִשְׁמָע) dem, was man unterlassen soll. So Luzzatto, der dasselbe später bei Radak fand.
   - Den Bund annehmen: So Grumet. „Wir wollen tun“ (נַעֲשֶׂה) sagte das Volk schon zweimal (19,8; 24,3) und meinte Befehle. Erst als Mosche ihm den Bund eigens vorliest, kommt „und hören“ (וְנִשְׁמָע) hinzu. Darauf hat Mosche gewartet, und erst jetzt sprengt er die zweite Hälfte des Blutes.
+- *Wozu fragt Gott, wenn er doch befehlen könnte?* Dreimal stimmt das Volk zu: vor den Zehn Worten (19,8), nach Mosches Bericht (V. 3) und hier. J. Sacks findet darin einen kühnen Gedanken: Selbst der Schöpfer der Welt will nicht über Menschen herrschen, die nicht eingewilligt haben. Darin unterscheidet sich der Dienst für Gott von der Knechtschaft beim Pharao.
+  - *Wer stimmt zu?* Alle. Sonst verpflichtete ein Herrscher sein Volk; hier kann nicht einmal Mosche an seiner Stelle Ja sagen. Sacks hat nachgezählt: Das Wort „Volk“ (עַם) steht in Kap. 19 siebzehnmal, in diesem Kapitel fünfmal.
+  - *Was folgt daraus?* Wer mit versprochen hat, trägt auch Verantwortung, und zwar für das Ganze. Sacks verbindet damit den Satz der Weisen, dass in Israel alle füreinander bürgen (Schevuot 39a).
 - *Musste wirklich das ganze Volk dabei sein?* Bei einem Eid nahm man das auch anderswo genau. Olam ha-Tanach nennt Beispiele.
   - Hethiter: Hohe Beamte wurden öffentlich vereidigt. Der Eid galt ausdrücklich auch für die, die an diesem Tag fehlten.
   - Assyrer: Asarhaddon erzählt, wie sein Vater ihn zum Nachfolger machte. Er versammelte die Assyrer, „klein und groß“, und ließ sie schwören. Ähnlich steht es bei Joschijas Bund (2 Kön 23,2).

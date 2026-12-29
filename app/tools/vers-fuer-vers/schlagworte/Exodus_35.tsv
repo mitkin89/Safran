@@ -20,8 +20,15 @@ d184fa2c49	text
 2ffe668a66	hist
 7a9d76459d	
 c9304cd26c	
+67886b9407	sprache
+b2823cc9f3	sprache
+4ae8b7f6c1	sprache
+b12aca20ef	ethik
 dcb9a0f415	halacha
 dccbe0931d	aufbau
+872032fd6d	halacha,midrasch
+820d21faed	aufbau
+a5ef2c4ea1	ethik
 881b9d247d	sprache,halacha
 e80d9c7cf7	person,aufbau
 0f26137d11	kult
@@ -66,5 +73,6 @@ e02839d273	orient
 417e1053d8	
 4513efddd1	
 9e49998e14	ethik,midrasch
+48c1269737	kult,ethik
 f0c6652cac	hist,tradition
 d1b317c3ab	ethik
