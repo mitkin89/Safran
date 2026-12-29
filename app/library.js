@@ -29,11 +29,12 @@
   }
   const fmtSize = b => (b >= 1073741824 ? (b / 1073741824).toFixed(2) + ' GB' : (b / 1048576).toFixed(1) + ' MB');
   const kaufmannLabel = v => v === 'Kaufmann A50 (Digital Mishnah), diplomatic scaffold' ? I18N.t('Digital Mishnah · Kaufmann · ohne ergänzte Punktierung') : v === 'Kaufmann A50 (Digital Mishnah), provisional Accordance pointing' ? I18N.t('Digital Mishnah · vorläufige Accordance-Punktierung') : v === "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri" ? I18N.t('Kaufmann A50 · vokalisiert (Dan Be’eri)') : null;
+  const morphName = s => String(s).replace(', mit Morphologie)', I18N.t(', mit Morphologie)')); // nur die Anzeige: der Name selbst ist die Kennung der Fassung
   const shortVer = v => {
     if (kaufmannLabel(v)) return kaufmannLabel(v);
     if (v === 'merged') return 'zusammengeführt';
     const s = String(v || '').replace(/\s*\[[a-z]{2,3}\]\s*$/i, '');
-    return s.length > 90 ? s.slice(0, 90) + '…' : s;
+    return morphName(s.length > 90 ? s.slice(0, 90) + '…' : s);
   };
   // Vorschau-Blasen und -Zeilen: jede Fassung mit ihrem Namen kennzeichnen, damit klar ist, woher der Text kommt
   const pvVer = vt => vt ? `<span class="pvVer">${esc(vt === 'merged' ? I18N.tr('zusammengeführte Fassung') : shortVer(vt))}</span>` : '';
@@ -532,7 +533,7 @@
       let vs = []; try { vs = JSON.parse(c.dataset.hv); } catch { /* egal */ }
       if (!hp) { hp = document.createElement('div'); hp.id = 'headPop'; document.body.appendChild(hp); }
       const k = c.dataset.hk || '';
-      hp.innerHTML = vs.map(v => { const p = portraitOf(v); return `<div class="hpv">${p ? `<img src="portraits/${encodeURIComponent(p.img)}" alt="">` : ''}<div><div class="hpt">${esc(k)} · ${esc(v)}</div>${p && p.name ? `<div class="hpn">${esc(p.name)}</div>` : ''}</div></div>`; }).join('')
+      hp.innerHTML = vs.map(v => { const p = portraitOf(v); return `<div class="hpv">${p ? `<img src="portraits/${encodeURIComponent(p.img)}" alt="">` : ''}<div><div class="hpt">${esc(k)} · ${esc(morphName(v))}</div>${p && p.name ? `<div class="hpn">${esc(p.name)}</div>` : ''}</div></div>`; }).join('')
         + `<div class="hph">${esc(I18N.t('Klicken: verfügbare Texte dieser Sprache auswählen'))}</div>`;
       hp.hidden = false;
       const r = c.getBoundingClientRect(), W = Math.min(420, innerWidth - 16);
@@ -603,7 +604,7 @@
       const annotated=node=>typeof node==='string'?/data-m=["']/.test(node):Array.isArray(node)?node.some(annotated):!!node&&typeof node==='object'&&Object.values(node).some(annotated);
       return !!doc&&annotated(doc.text);
     };
-    const versionName=v=>/^The Samaritan Pentateuch/.test(v.versionTitle||'')?I18N.t('Samaritanischer Pentateuch — englische Übersetzung (Florentin und Tal, 2024)'):kaufmannLabel(v.versionTitle)||window.LibraryWorks.versionLabel(v);
+    const versionName=v=>/^The Samaritan Pentateuch/.test(v.versionTitle||'')?I18N.t('Samaritanischer Pentateuch — englische Übersetzung (Florentin und Tal, 2024)'):kaufmannLabel(v.versionTitle)||morphName(window.LibraryWorks.versionLabel(v));
     const mishnahCandidate=v=>window.LibraryMishnahMorph?.supports(v.title,v.versionTitle);
     const localEditions = new Set(entries.map(e => e.rel));
     const itemH = v => `<div class="version-row"><label class="voption${portraitOf(v.versionTitle)?' haspic':''}"><input type="checkbox" data-rel="${esc(v.rel)}" ${view.selected.has(v.rel)?'checked':''}>${pic(v)||'<span class="vpic-gap" aria-hidden="true"></span>'}<span class="vtext"><span class="vname" dir="auto">${esc(versionName(v))}</span><span class="vmeta">${v.own?'<span class="badge own">eigen</span>':''}${hasMorph(v)?`<span class="vmorph" title="${esc(I18N.t('Wortformen und grammatische Bestimmungen verfügbar'))}">✓ ${esc(I18N.t('Morphologie'))}</span>`:''}${mishnahCandidate(v)?`<span class="vmorph mhm-version-candidate">${esc(I18N.t('Wortbestimmung · maschinell'))}</span>`:''}</span></span></label>${localEditions.has(v.rel)?`<button type="button" class="version-remove" data-remove-edition="${esc(v.rel)}" aria-label="${esc(I18N.t('Ausgabe entfernen: {}',versionName(v)))}">${esc(I18N.t('Entfernen …'))}</button>` : ''}</div>`;

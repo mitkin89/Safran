@@ -11,7 +11,7 @@ if (top0 === window) {
   w.postMessage({ base: new URL('.', location.href).href }); window.__safranKern = () => { const c = new MessageChannel(); w.postMessage({ port: c.port2, frame: ++n }, [c.port2]); return c.port1; };
 }
 const port = top0.__safranKern(), wait = new Map(), on = new Map(); let seq = 0;
-const L = (de, en, he) => ({ de, en, he }[(() => { try { return localStorage.getItem('uiLang') || localStorage.getItem('lang'); } catch { return 'de'; } })()] || (/^de/i.test(navigator.language) ? de : en));
+const L = (de, en, he) => ({ de, en, he }[(() => { try { return localStorage.getItem('uiLang') || localStorage.getItem('lang'); } catch { return 'de'; } })()] || (/^de/i.test(navigator.language) ? de : /^(he|iw)/i.test(navigator.language) && he || en));
 port.onmessage = async ({ data: m }) => {
   if (m.ask) { let r; try { r = await ASK[m.ask](m.data); } catch (e) { console.warn(e); } port.postMessage({ answer: m.id, data: r }); return; }
   if (m.ch) { for (const f of on.get(m.ch) || []) f({}, ...m.a); return; }
