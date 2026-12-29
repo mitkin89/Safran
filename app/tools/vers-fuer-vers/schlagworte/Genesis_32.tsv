@@ -4,7 +4,9 @@
 475d287c98	aufbau
 7f65d41468	aufbau
 e05b18186c	
+eaa3921427	frage,sprache
 a4f87f3273	sprache
+b16001a4b5	sprache,ort
 255aac9126	ort
 378921d0c0	ort
 0d5b2886de	
@@ -17,30 +19,39 @@ e737df8b15
 fc05078cfd	person
 b0a6196fc5	orient
 56b7761dd1	
+cac5a0dda3	sprache
 e8def0bfe0	
 ede425bf2f	
 a99dc5af86	krieg
 73553f7999	person,frage
+5a25e585ab	person
 e615b64d25	
 253f725c28	ethik
 83fd0e401f	ethik,midrasch
 9e793675b9	ethik
 f8077d0af2	midrasch,ethik
+23a7a0939b	ethik
+2b25f78406	halacha,ethik
+05887b2843	ethik
 590b20aee1	midrasch
 ceb75cef54	hist
 feafeead77	orient
 6456284779	ethik
+be01c6d510	aufbau
 a5244ee875	person
 212a9b2e97	ethik
+80db89bf09	sprache,person
 525080ba1c	ort
 d3d94a7ec6	
 a01ed0aeb9	sprache
 ad366237d0	ethik
 5af1a32e00	midrasch
+ab7f217e96	aufbau,ethik
 00c83cc994	ethik
 b7bc1f9783	ethik
 dabd030f04	
 a6876e5c51	sprache
+69ff8ee77d	person,aufbau
 9977e77418	
 fcf74515b7	orient
 ad8d1303ad	halacha
@@ -48,6 +59,10 @@ ad8d1303ad	halacha
 d3f36f76b4	
 2bba12b56f	
 a9b58f73f0	sprache,aufbau
+419e261be8	kult,ethik
+cfb8444739	sprache
+9b96300dec	
+ab63a3c562	aufbau
 d9413ac833	sprache,orient
 bc657c22a7	
 dbd9fb05c6	
@@ -55,6 +70,7 @@ a0638bdb47
 f7e09db9b6	sprache
 75b1eee4a6	
 5c0faf5ff1	
+dcf6d2ffbb	person
 ab1b4ea484	orient,sprache
 c23814be1b	ort
 31b46acfc7	
@@ -82,17 +98,25 @@ f16c6063ad
 b328648ee2	ethik
 43ddd6f1da	midrasch
 5284b4368a	person
+c02bc431c4	midrasch
 c9893be5a1	
 56c7d3d569	person
+78d40effa4	sprache,person
 fbe4839fcf	aufbau
 884f243437	sprache
+37886763e2	antwort,sprache
 89ee953bad	
+1419b1697b	person
+d520ff529e	person
+dbb75dc803	
+0e56babc31	ethik
 5a43f50eb7	sprache,orient
 b6f61cdc0e	aufbau
 498881b40e	
 770e57fd76	arch,hist
 ea0ef0c5d8	
 3555b9d7d6	ethik
+070d97fd24	antwort
 ecea15d705	
 05494b0ec6	ethik
 320825dac7	sprache
@@ -103,24 +127,9 @@ ecea15d705
 38fa4b9f7a	prophetie
 0a430e0901	
 0bf72aea80	halacha,sprache
+1c71267cc2	sprache,ort
 f6a25c0187	wunder
 d9c61f8f16	halacha
 88793cd758	halacha
 9d1d13bbe3	halacha
 5f055a69ec	hist
-eaa3921427	frage,sprache
-b16001a4b5	sprache,ort
-cac5a0dda3	sprache
-5a25e585ab	person
-be01c6d510	aufbau
-80db89bf09	sprache,person
-ab7f217e96	aufbau,ethik
-69ff8ee77d	person,aufbau
-419e261be8	kult,ethik
-dcf6d2ffbb	person
-c02bc431c4	midrasch
-78d40effa4	sprache,person
-37886763e2	antwort,sprache
-1419b1697b	person
-070d97fd24	antwort
-1c71267cc2	sprache,ort

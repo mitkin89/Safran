@@ -1,6 +1,7 @@
 eee061ddfc	aufbau
 1adc6ed3cd	person
 013425de27	ethik
+173f19d39f	person,aufbau
 d2b93ab3d6	midrasch
 f56132d10c	midrasch,aufbau
 f28f31cdba	tradition,hist,orient
@@ -9,6 +10,8 @@ b41002a01a	tradition
 b6baf8069a	aufbau,tradition
 351af723cf	aufbau
 6cf9639b7c	sprache
+986e312840	midrasch
+d406af1f7b	frage,person
 9cfdedbbb2	sprache
 471326e9ea	ethik
 85c272540e	
@@ -16,10 +19,14 @@ b6baf8069a	aufbau,tradition
 9664e9518e	aufbau
 4a96af359e	
 9635d09a07	
+6acc70ede4	sprache
 027e7ac9d6	
+844a5404bc	orient,text
 f091d9995a	sprache
+4fdf30ce1e	sprache,aufbau
 6bc3fa473c	ethik
 b1991cdb79	sprache
+a1f89c15b6	text,sprache
 de4a3fefa0	ethik,sprache
 f19535bb34	person
 138c430559	person
@@ -47,6 +54,7 @@ a1053b1448	sprache
 062ec25066	arch
 a6b8eaf78b	krieg
 6ffd9971ae	sprache
+b09bca5325	aufbau,ethik
 be14190314	prophetie
 597f3a420e	ort,krieg
 e0661b58ec	kult,krieg
@@ -59,10 +67,12 @@ a7576a82df	kult
 0c3415ee9d	arch
 cfcf827eb7	
 6cdae1e17d	sprache
+fb8f3b1f53	kult
 6f323d86bf	sprache
 83adaa3c29	ort
 8afbcce8c6	ethik
 7b91a7d3cc	ethik,frage
+bb0d44dafe	frage,person
 7731e1ee73	aufbau
 6389e0aa6e	
 06b6506d39	
@@ -75,13 +85,17 @@ faa0a0cfbf
 c9fbeb07ee	orient
 5687bb0ba1	ethik
 399c84e081	hist,arch
+154cf673eb	orient,hist
 add34db2a8	midrasch
 326c50de9a	
+ba23b57f19	person,antwort
 93b88f21c8	sprache
 be828697eb	
 162f39abe4	
 2e9fdc2770	orient,sprache
+4e2c9389f6	orient,antwort
 2e950269d0	person
+573d9886b9	text,person
 0f7f3da719	ethik,person
 b257da5582	
 ea3c5a187d	
@@ -107,24 +121,12 @@ faf9e02e65	ethik
 b300b0f5ed	midrasch
 9648497818	
 a535c4b3cf	
+7b551b7cc6	aufbau,text
 9f4cb4f530	aufbau
 2858b0babd	
+7da8ed8461	halacha,ethik
 09918a379d	person
 f7b8afa557	aufbau
 517de4d682	sprache
 ba682adc5f	orient
-d406af1f7b	frage,person
-6acc70ede4	sprache
-844a5404bc	orient,text
-4fdf30ce1e	sprache,aufbau
-a1f89c15b6	text,sprache
-b09bca5325	aufbau,ethik
-fb8f3b1f53	kult
-154cf673eb	orient,hist
-bb0d44dafe	frage,person
-ba23b57f19	person,antwort
-4e2c9389f6	orient,antwort
-573d9886b9	text,person
-7b551b7cc6	aufbau,text
-7da8ed8461	halacha,ethik
 c0c721acca	hist,person

@@ -2,14 +2,17 @@
 aa52385043	aufbau
 138c323e39	person
 6258e74cf0	person
+192a8e9c5f	sprache,person
 2d51649d70	
 20e20a255e	orient
 d28e27792d	orient
 903ffccaf4	orient
 1407ed8c99	orient
+72f45b36d9	sprache,orient
 159b0e4329	arch
 734d7d1106	
 e88bf753de	halacha,orient
+fcf705181c	frage,sprache
 679c5df3d4	orient
 6f607555b0	
 484250940a	person
@@ -17,52 +20,69 @@ e88bf753de	halacha,orient
 5e6be44c62	tradition
 9325e7bcf4	midrasch
 3e962742e9	
+450f9047f8	person
 df2511bb96	orient
 f80500040b	sprache
 b37bbeeeaa	
 f5a6a2dbc0	orient,arch
+80b0c4ee34	aufbau,sprache
 0a6851da07	
 cce73a3c23	halacha,orient
+b25c13fd78	halacha,aufbau
 bd3c710cb3	ort,arch
 920f88f0a6	ort
+21a5b0f06c	ort,antwort
 6557faf24a	midrasch
 461b401a71	sprache
 4b6f5f9a1d	arch
 4e8d01c07c	ort
 c16462be03	
+df74fefaed	sprache,ort
 756bc0b1d1	
 8643dc7314	arch
 5008019f7e	
 227d4bb30e	ethik
 3bb4d0c23c	midrasch
+5b0debb01b	person,text
+5b08543f28	aufbau,sprache
 530c17c4ec	
 4ff5d5e2bf	sprache
 8c990dd130	midrasch
 7ec1f69e14	ethik,midrasch,frage
+9ff4e7a818	ethik,midrasch
+7361268675	text
 9b66002572	ethik
 a00b91ed01	person
+71ded74fcd	person
 31c1edde70	ethik,halacha
+0ce32490a5	sprache,ethik
 d6450927e3	
 756ea6a6ee	
 cd58227066	ethik
 c6abefd0ad	aufbau
+c7c0c9808f	aufbau,ethik
 1b4001e131	ethik
 f5dec776f5	ethik,frage
+67e2c62bfa	ethik,midrasch
 c7307a0ca3	
 a7b7be3f02	
 0f46178e96	
 7092370ae0	aufbau
 2e56843122	orient
+583b4d2f9e	aufbau
+8276cc41d2	person,aufbau
 5048df7ef2	orient,hist
 ce31e58662	
 9c64e70747	
 bbd5515ff9	orient
 8ba04c93dc	sprache
+e0e307df6f	sprache,person
 cd019e557c	aufbau
 9021f12ce6	aufbau
 21ca82e10b	
 6ed6be9c94	
 c684efc3c7	person
+2b834eee0d	prophetie,person
 75e02bc95b	midrasch
 c297c0cf47	
 cc2b109a8e	orient
@@ -71,23 +91,11 @@ ef1ce55f99	arch
 c8323d6eb4	sprache,orient
 e41529061a	aufbau
 84aed445ee	midrasch
-891ffe818a	aufbau,ethik
-192a8e9c5f	sprache,person
-72f45b36d9	sprache,orient
-fcf705181c	frage,sprache
-450f9047f8	person
-80b0c4ee34	aufbau,sprache
-b25c13fd78	halacha,aufbau
-21a5b0f06c	ort,antwort
-df74fefaed	sprache,ort
-5b0debb01b	person,text
-5b08543f28	aufbau,sprache
-7361268675	text
-0ce32490a5	sprache,ethik
-71ded74fcd	person
-c7c0c9808f	aufbau,ethik
-583b4d2f9e	aufbau
-8276cc41d2	person,aufbau
-e0e307df6f	sprache,person
-2b834eee0d	prophetie,person
 e8bd6ef18d	aufbau,person
+891ffe818a	aufbau,ethik
+a7b3a6ee59	aufbau
+3dea571cbe	
+d67bcfe3c4	
+493f93291f	
+5bb77202b7	
+c4141f0d09	

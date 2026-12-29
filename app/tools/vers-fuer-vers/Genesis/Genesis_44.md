@@ -1,6 +1,6 @@
 # Genesis 44 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Josef stellt die Brüder ein letztes Mal auf die Probe. Sein Silberbecher wird in Binjamins Sack gefunden, und Binjamin soll als Sklave in Ägypten bleiben. Nun muss sich zeigen, ob die Brüder auch Rachels zweiten Sohn im Stich lassen. Jehuda antwortet mit einer langen Rede und bietet sich selbst als Ersatz an.
 
@@ -127,6 +127,9 @@ Er wiederholt seine Zusage aus 43,9. Zugleich begründet er, warum gerade er spr
 **33 Er bietet sich an Binjamins Stelle als Sklave an.**
 Auf diese Bitte zielt die ganze Rede. Das Angebot, alle zu behalten, hatte Josef abgelehnt, weil es Unschuldige getroffen hätte. Nun schlägt Jehuda einen Tausch vor: Der Bürge tritt ein, wo der andere nicht zahlen kann (Luzzatto). Von ihm kam einst der Rat, Josef zu verkaufen (37,26–27). Jetzt wählt er für sich das Los, das er dem Bruder zugedacht hatte (Alter, Sarna).
 - *Ist Jehuda wirklich ein anderer geworden?* G. W. Coats bezweifelt es: Er habe keine Wahl, denn sein Versprechen bindet ihn. Hamilton fragt zurück: Warum hat er dieses Versprechen überhaupt gegeben? Schon darin zeige sich der Wandel.
+- *Wann ist eine Umkehr vollständig?* Maimonides antwortet: wenn ein Mensch wieder in dieselbe Lage kommt, die Tat wiederholen könnte und es lässt, weil er umgekehrt ist, und nicht aus Angst oder Schwäche (Hilchot Teschuwa 2,1). Genau so eine Lage hat Josef nach J. Sacks hergestellt. Wieder geht es um einen Sohn Rachels. Wieder wird er sichtbar bevorzugt, diesmal durch die fünffache Portion statt durch das Gewand (43,34). Wieder kämen die anderen ohne ihn frei davon (V. 17).
+  - *Drei Schritte:* Sacks findet in der Erzählung vorgebildet, was später zur Umkehr gehört. Die Brüder gestehen ihre Schuld ein (42,21). Jehuda verspricht, dass es nicht wieder geschieht (43,9). Hier hält er stand.
+  - *Wer steht höher, der Gerechte oder wer umgekehrt ist?* Josef heißt in der Überlieferung „der Gerechte“, das Königshaus Davids aber stammt von Jehuda ab. Sacks verbindet das mit einem Satz Rabbi Abbahus: Wo Menschen stehen, die umgekehrt sind, können selbst vollkommen Gerechte nicht stehen (Berachot 34b). Rabbi Jochanan sieht es dort anders. Für Sacks spricht Jehuda für Rabbi Abbahu: Mehr als eine gute Anlage zählt, dass jemand sich ändern kann.
 
 **34 „Wie könnte ich zu meinem Vater hinaufziehen ohne den Knaben?“**
 Es geht nicht um den Weg, sondern darum, ob er dem Leid des Vaters standhalten könnte (Daʿat Mikra). Luzzatto verbindet den Schluss mit Vers 33: Lass mich hierbleiben, damit ich dieses Unglück nicht sehen muss.

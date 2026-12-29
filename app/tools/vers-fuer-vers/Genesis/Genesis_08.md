@@ -1,6 +1,6 @@
 # Genesis 8 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Wasser geht zurück, Noach erkundet mit Vögeln die Lage und verlässt auf Gottes Wort die Arche. Er bringt ein Opfer dar, und Gott beschließt, die Welt nicht noch einmal zu vernichten. Vieles erinnert an die Schöpfung: der Wind über dem Wasser, das trockene Land, der Segen für die Tiere. Grumet findet die Schöpfungstage der Reihe nach wieder: Die oberen und unteren Wasser werden getrennt (V. 2, zweiter Tag), das Land taucht auf und Noach sucht nach Bewuchs (V. 3–8, dritter Tag), der Vogel bleibt draußen (V. 12, fünfter Tag), Landtiere und Menschen treten hinaus (V. 18–19, sechster Tag). Zum fehlenden vierten Tag siehe V. 22.
 
@@ -142,6 +142,10 @@ Zwei Verben (חָרְבוּ und יָבְשָׁה) bezeichnen zwei Stufen: Zuerst
 Der Auftrag entspricht dem zum Einzug (7,1). In den mesopotamischen Sagen geht der Held aus eigenem Entschluss von Bord (Sarna). Eingeleitet wird die Rede (וַיְדַבֵּר … לֵאמֹר) wie später Gottes Worte an Mosche (Cassuto, Daʿat Mikra). Diese volle Form gebraucht die Bibel nach Daʿat Mikra nur bei fünf Menschen: Noach, Awraham, Mosche, Aharon und Jehoschua.
 - *Warum stehen Mann und Frau jetzt nebeneinander?* Beim Einzug wurden zuerst die Männer genannt. Die Weisen schließen daraus, dass eheliches Zusammenleben in der Arche verboten war und nun wieder erlaubt ist (Luzzatto und Sarna führen es an, Daʿat Mikra folgt dem). Cassuto sieht nur einen Wechsel im Stil.
 - *Wozu die Vögel, wenn Gott ohnehin den Auszug befiehlt?* Manche finden hier zwei verschiedene Erzählungen. Cassuto widerspricht: Die Vögel gehörten fest zur Überlieferung, und zum Befehl beim Einzug gehört einer beim Auszug. Zudem sagt Gott kein Wort davon, dass die Erde trocken ist. Das weiß Noach bereits, so ergänzen beide Abschnitte einander.
+- *Hätte Noach auf den Befehl warten müssen?* Der Midrasch ist geteilter Meinung.
+  - Dafür: Noach sagt sich, er sei nur mit Erlaubnis hineingegangen, also gehe er auch nur mit Erlaubnis hinaus. Das wird mit einem Vers aus Kohelet gestützt (Koh 10,4; Bereschit Rabba 34,4).
+  - Dagegen: Rabbi Jehuda bar Ilai ruft: „Wäre ich dort gewesen, ich hätte die Arche zerbrochen und wäre hinausgegangen!“ (Tanchuma Buber, Noach 14).
+  - J. Sacks hört die Ungeduld schon im Tempo des Kapitels. Die Flut kam schnell. Jetzt folgen Rabe, Taube und immer neue Wochen, das Land liegt trocken da, und Noach bleibt sitzen. Wer eine zerstörte Welt wieder aufbauen kann, meint Sacks, soll nicht erst auf Erlaubnis warten. Was Noach ungefragt tut, steht zu V. 20.
 - *Führt auch in Babylonien ein Gott den Helden hinaus?* In einem späten Bruchstück der Sage ja. Ausgerechnet Enlil, der die Flut geschickt hat, steigt ins Schiff und führt den Geretteten an der Hand heraus. Enki tadelt ihn und verlangt, dass es nie wieder eine Flut gibt und die Menschen für immer bestehen (Hendel).
 
 **17 Auch die Tiere sollen hinaus und sich vermehren.**

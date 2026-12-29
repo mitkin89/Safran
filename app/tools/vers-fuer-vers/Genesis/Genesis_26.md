@@ -1,6 +1,6 @@
 # Genesis 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; N. M. Sarna; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Nur in diesem Kapitel steht Jizchak als Handelnder im Mittelpunkt (Alter). Vieles erinnert an Awraham: die Hungersnot, die als Schwester ausgegebene Frau, der Streit um Brunnen und der Vertrag mit dem König. Jizchak wird so als Erbe der Verheißung bestätigt. Er allein unter den Erzvätern darf das Land nie verlassen (Daʿat Mikra). Mit 180 Jahren lebt er dort auch am längsten (35,28; Daʿat Mikra).
 
@@ -89,10 +89,12 @@ Dreimal steht das Wort für „groß werden“ (גָּדַל). Es umfasst Besitz
 Ohne Wasser kann ein Hirte nicht leben. Die Winterfluten verschlammten solche Brunnen ohnehin; man kleidete sie mit Stein aus und musste sie immer wieder reinigen (Sarna).
 - *Warum zerstören sie, was sie selbst brauchen könnten?* Um Jizchak zu vertreiben, sagt Sarna: Da der König Gewalt gegen ihn verboten hat, bleibt ihnen die Schikane. Daʿat Mikra führt ältere Erklärungen an. Die Weisen nennen die Angst vor feindlichen Truppen, denen die Brunnen nützen würden. Nach Chiskuni sollte Jizchak keinen Besitzanspruch erwerben. Alter erkennt schlichte Missgunst: Was man selbst nicht haben kann, soll keiner haben.
 - *Richtet sich die Tat gegen Awrahams Andenken?* So sieht es Grumet. Die Brunnen zeigten jedem Reisenden, dass Awraham hier gewesen war, ähnlich wie seine Altäre. Solange er lebte, wagte niemand, sie zuzuschütten. Nach seinem Tod soll mit ihnen auch sein Anspruch verschwinden, entgegen dem Bund aus 21,27–33.
+- *Wem schadet das Zuschütten am meisten?* Den Philistern selbst, meint J. Sacks. In einem trockenen Land vernichten sie Wasser, das ihnen nach Jizchaks Fortgang zugefallen wäre. Rabbi Schimon bar Jochai sagt, Liebe und Hass brächten beide die gewohnte Ordnung durcheinander (Bereschit Rabba 55,8). In Ägypten wird es ebenso gehen: Die eigenen Diener müssen den Pharao fragen, ob er denn nicht sehe, dass das Land zugrunde geht (Ex 10,7).
 
 **16 Awimelech fordert Jizchak auf, zu gehen.**
 - *Schutz oder Vertreibung?* Luzzatto liest die Worte freundlich: Jizchak soll nur die Hauptstadt verlassen, weil die Großen ihn beneiden und der König ihn nicht schützen kann. Ähnlich urteilt Sarna. Daʿat Mikra sieht eine Ausweisung, mit der der König den Vertrag aus Kapitel 21 praktisch aufhebt. Dieser sollte für drei Generationen gelten (21,23).
 - *„Du bist uns zu mächtig geworden“ (עָצַמְתָּ־מִמֶּנּוּ מְאֹד):* Fast mit denselben Worten begründet später der Pharao die Unterdrückung Israels (Ex 1,9; Daʿat Mikra). Der Midrasch hört einen Vorwurf heraus: Deine Stärke hast du von uns.
+- *Warum trifft es gerade Jizchak?* J. Sacks findet hier Bedingungen, unter denen Neid auf eine Minderheit in Hass umschlägt. Jizchak fällt auf, denn er ist fremd. Er hat Erfolg. Und er steht mit seiner Familie allein unter vielen (nach A. Chua). Dazu kommt ein Widerspruch, den H. Arendt an der Judenfeindschaft beobachtet hat: Gefährlich wird sie, wo Juden wohlhabend sind, aber keine Macht haben. Man redet dann von ihrer Stärke und kann doch ohne Gefahr gegen sie vorgehen. So auch hier: „Zu mächtig“ nennt der König einen Mann, den er mit einem Satz fortschicken kann.
 
 **17 Jizchak lagert im Tal von Gerar.**
 Er fügt sich ohne Widerspruch (Sarna), bleibt aber im weiteren Gebiet von Gerar. Gemeint ist ein Bachtal (נַחַל), das nur in der Regenzeit Wasser führt. Darunter kann es Grundwasser geben (Alter).

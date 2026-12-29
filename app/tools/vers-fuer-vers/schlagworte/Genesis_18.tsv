@@ -1,4 +1,5 @@
 7a93c89d6e	aufbau
+073cfe91ea	aufbau,frage
 a45063b4c4	midrasch
 e6414fcbad	orient
 6747e921a4	prophetie
@@ -7,20 +8,26 @@ fb6581eec7
 acf57d6ccd	orient
 7914cc39da	orient
 3b951988c3	
+988a85369e	text,frage
 adcecca198	
 fe52568b09	midrasch,ethik
+587f9ded65	ethik
 5e6cdf82c9	text
+b93dc9da8d	sprache,aufbau
 363a6309b9	midrasch,ethik
 ec3270f158	
 8c359ab3c0	aufbau
 2c2e79dfba	
 70cf9e879a	
 e2506c8bc3	arch
+7257735433	sprache
 b6e65d2d61	person,midrasch
 623f4ba2c6	
 ad8b13ee94	sprache,orient
 c92c36339e	halacha
 0f348760d4	midrasch
+ca29c61ac5	orient
+9db3403ba9	sprache
 e9ae7602e6	person
 16cdeb76b4	
 0248103a1a	text
@@ -32,21 +39,27 @@ fbb78fc84b
 780be2ae58	
 29810833e0	sprache
 8334fbf100	person
+fe031c9b8d	person,ethik
 e944beb0e9	ethik
 98f7f6054f	aufbau
 b4db03cebd	sprache
 f41f9a3ea9	person
 16fa48cb84	
 ce13e028df	person
+e3e4cbccbf	sprache,person
 b467bb5e60	
 4773ad1909	ethik,prophetie
 f4d5913bc6	ethik
 5212447d9b	
+4307fad3a4	prophetie,ethik
 c78fd8cbd5	ethik
 be6288e5be	ethik
 adbc9c9d52	sprache,ethik
 2848cc916f	ethik
+4231e3ec37	aufbau,sprache
+598bba6b84	sprache,ethik
 d4b37817b4	ethik
+edd7b2978e	orient,ethik
 fbd75af38c	ethik,halacha
 55744bffba	
 a7a8c7b934	sprache
@@ -56,16 +69,24 @@ d28e1ca9e2	text
 2049ba9f6c	ethik,sprache
 3fe3c0c9c7	aufbau
 22d9b475af	ethik,arch
+6492933848	prophetie,person
+dff9014628	ethik
+dd8dcbc448	halacha,ethik
+7b715cbcf9	halacha
+eacc757606	prophetie
 31f6703af8	ethik
 7596eebd69	ethik,frage
 912f05b738	
+c2325a8c28	antwort,hist
 240e1acd5b	ethik,orient
 477ca3e98c	midrasch
 02a5b39239	orient,ethik
+8a01867f87	aufbau,halacha
 646ec662de	
 52063d08f6	ethik,tradition
 31b131cec3	
 15194d5436	
+fdab7d11f7	prophetie,ethik
 901e98f6d1	ethik
 60a4252158	sprache
 c6d51dcf9e	sprache
@@ -73,20 +94,5 @@ c6d51dcf9e	sprache
 09ec137145	
 b07314565f	ethik
 7bc9a05023	person
-21e45897b5	aufbau
-073cfe91ea	aufbau,frage
-988a85369e	text,frage
-b93dc9da8d	sprache,aufbau
-7257735433	sprache
-ca29c61ac5	orient
-fe031c9b8d	person,ethik
-e3e4cbccbf	sprache,person
-4307fad3a4	prophetie,ethik
-4231e3ec37	aufbau,sprache
-598bba6b84	sprache,ethik
-edd7b2978e	orient,ethik
-6492933848	prophetie,person
-c2325a8c28	antwort,hist
-8a01867f87	aufbau,halacha
-fdab7d11f7	prophetie,ethik
 646069389e	aufbau,antwort
+21e45897b5	aufbau

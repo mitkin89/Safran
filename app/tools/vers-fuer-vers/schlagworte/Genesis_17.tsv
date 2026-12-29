@@ -1,5 +1,7 @@
 dba709d041	
 855d122d90	aufbau
+37f5ef24a1	aufbau,prophetie
+55b2b32edb	aufbau
 676dadbf0b	tradition
 24237958fb	aufbau
 aea937baec	aufbau
@@ -8,17 +10,22 @@ af0ffe85cf	sprache
 06ecfa3fae	hist,tradition
 058a5e5102	orient,ethik
 1a9a290bb1	midrasch
+dfdfefd504	sprache,kult
 ed16cfd8f9	aufbau
 3c304e3b53	ethik
+a1cd88f39c	ethik,antwort,frage
+02d3542517	sprache
 670189997a	person
 580a344dd0	orient
 4d90ce2ae4	sprache,midrasch
 e052d0e81d	
 73640bfa50	halacha
 ac60f59d06	
+66ccc8d190	aufbau,sprache
 99f05d6dbe	orient
 20d7561b55	
 e8c0679ca0	krieg
+f205e9abc9	orient,halacha,hist
 9066bfd020	
 926564fd79	halacha
 8e6c14c3a3	
@@ -31,11 +38,14 @@ ce235b3396	hist
 2b2b610b0f	halacha
 bb628f295c	orient
 50f87e0068	orient
+c429c8b44d	arch
 2c86c6de2e	ethik
 4455228ce8	ethik
 1167b1fa94	ethik
 84201a0421	midrasch,ethik,antwort
 d479acee59	antwort
+b3caa5e79a	ethik
+859a7d4754	frage,sprache
 ff601a80c5	sprache
 26abe62483	midrasch
 c40421533a	halacha
@@ -43,44 +53,35 @@ c40421533a	halacha
 86fcb1920e	ethik
 9a00a2ae9f	hist
 2fc4258c18	arch
+254406e0d0	midrasch
 0d97fabcf3	halacha
 33a5e46734	halacha
 f4857474f7	halacha
+3da73b5657	sprache
 7a3764f946	
 c57c897abc	sprache,midrasch
 0c7ae23bb9	sprache
 3ba4e1b789	
 9e43456f3f	person
 f5aef7c4c2	person
+e4311896ba	person
 8736cd161f	text
 5a1a4eb3ff	
 9f569b7290	person,frage
+617aaf40f2	antwort
 2f33813934	
 b825bce50e	person
+3d0025af13	person
 be072f4f33	sprache
 540ab2b7e1	orient,sprache
 82e8bb174b	sprache
 a88506951d	
+2ec9f3cd1b	ethik,antwort
+e0d1dd5f7f	sprache
 cd98a88feb	
 0641d69ec3	
 2bffa316d4	
 988aef3783	halacha
 0c2a45e846	midrasch
-55b2b32edb	aufbau
-37f5ef24a1	aufbau,prophetie
-dfdfefd504	sprache,kult
-a1cd88f39c	ethik,antwort,frage
-02d3542517	sprache
-66ccc8d190	aufbau,sprache
-f205e9abc9	orient,halacha,hist
-c429c8b44d	arch
-859a7d4754	frage,sprache
-b3caa5e79a	ethik
-254406e0d0	midrasch
-3da73b5657	sprache
-e4311896ba	person
-617aaf40f2	antwort
-3d0025af13	person
-2ec9f3cd1b	ethik,antwort
 d41fc608b7	aufbau,sprache
 8c1f517856	antwort,hist
