@@ -1,6 +1,6 @@
 # Jeschajahu 30 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau und Y. Bin-Nun; K. A. Kitchen; S. D. Luzzatto; Raschi; Ibn Esra; Radak; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will dort Hilfe gegen Assyrien kaufen, und Jeschajahu ruft Wehe über den Plan (V. 1–7). Weil niemand hören will, soll er seine Worte aufschreiben, und er sagt, wie die Sache endet: mit einer einstürzenden Mauer und einem Heer auf der Flucht (V. 8–17). Dann schlägt der Ton um. Gott wartet nur darauf, seinem Volk wieder gut zu sein (V. 18–26). Zuletzt kommt er selbst im Sturm, und Assyrien vergeht (V. 27–33).
 
@@ -87,6 +87,9 @@ Eine Karawane mit Schätzen zieht durch die Wüste nach Ägypten. Jehuda will do
 
 **8 Jetzt geh, schreib es vor ihnen auf eine Tafel und ritze es in ein Buch! Es soll bleiben für einen späteren Tag, für immer, bis in Ewigkeit.**
 - *Warum schreiben?* Die Leute von heute wollen nicht hören. Also redet der Prophet mit denen von morgen (Daʿat Mikra). Wenn alles eingetroffen ist, soll niemand behaupten können, das habe keiner gewusst (Olam ha-Tanach). So war es schon einmal: Nachdem Achas nicht gehört hatte, versiegelte Jeschajahu seine Worte bei den Schülern (8,16; Blenkinsopp).
+- *Was kann Schrift, was das Gedächtnis nicht kann?* Was man nur weitererzählt, passt sich der Gegenwart an, und was gerade keiner braucht, geht verloren. Das haben die Völkerkundler J. Goody und C. Lévi-Strauss beobachtet. J. Berman wendet es auf Israel an.
+  - Aufgeschriebenes widerspricht: Spätere können ihre eigene Zeit an der alten Warnung messen. So erschrickt König Joschijahu, als man ihm das gefundene Buch vorliest (2 Kön 22,11).
+  - Aufgeschriebenes übersteht die Verbannung: Land und Tempel können verloren gehen. Ein Volk ohne Schrift hätte sie in der Fremde wohl bald vergessen. Nach der Heimkehr führt nicht zufällig ein Schreiber das Volk, nämlich Esra, und immer wieder beruft man sich auf die Tora Mosches.
 - *Was genau wird geschrieben?*
   - Die ganze Rede gegen das Bündnis: So Luzzatto und Daʿat Mikra.
   - Nur der Spottname aus V. 7: So Beuken, und auch Blenkinsopp erwägt es. Auch „Maher Schalal Chasch Bas“ schrieb der Prophet auf eine Tafel, bevor es eintraf (8,1).

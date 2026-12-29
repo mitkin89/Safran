@@ -1,6 +1,6 @@
 # Dewarim 29 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; Abarbanel; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; Abarbanel; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die Gesetze sind gelehrt, Segen und Fluch sind ausgesprochen (Kap. 28). Jetzt ruft Mosche das Volk noch einmal zusammen, damit es in den Bund eintritt. Er beginnt mit dem, was Israel seit Ägypten erlebt hat (V. 1–8). Dann nennt er alle, die vor Gott stehen, vom Stammesführer bis zum Wasserträger, und auch die, die nicht da sind (V. 9–14). Er warnt den Einzelnen, der sich heimlich ausnehmen will (V. 15–20), und lässt spätere Generationen und fremde Völker vor dem zerstörten Land fragen, wie es dazu kam (V. 21–27). Ein kurzer, schwieriger Satz über Verborgenes und Offenbares schließt die Warnung ab (V. 28). „Bund“ (בְּרִית) steht im Kapitel fünfmal, ebenso oft *ala* (אָלָה), das Wort für den Eid und den Fluch, der an ihm hängt.
 
@@ -63,6 +63,12 @@ Für „stehen“ (נִצָּבִים) verwendet Mosche ein feierliches Wort: Si
   - Kanaaniter, die sich Israel anschlossen: So die Weisen (Jevamot 79a, bei Ramban). Wie später die Leute von Gibeon kamen sie zu Mosche. Nur ließ er sich nicht täuschen und teilte sie gleich zu diesen Diensten ein.
   - Alle bis zum Geringsten: So Sforno, der die Wendung (מֵחֹטֵב עֵצֶיךָ עַד שֹׁאֵב מֵימֶיךָ) mit „vom Kind bis zum Säugling“ vergleicht, und Daʿat Mikra. Niemand fehlt.
 - *Haften alle gleich?* Der Netziv findet vier Gruppen: Führer, Gelehrte, das übrige Volk, dazu Frauen, Kinder und Dienende. Jede wird nach dem gefragt, was sie konnte und was ihr aufgetragen war. „Alle“ (כֻּלְּכֶם) steht trotzdem da, denn mit seinem Tun kann jeder für das Ganze den Ausschlag geben. Der Midrasch Tanchuma vergleicht Israel mit einem Bündel Schilfrohr. Zusammengebunden kann es niemand brechen, einzeln zerbricht jeden Halm ein Kind.
+- *Stehen wirklich alle auf derselben Stufe?* Vor Gott stehen hier alle, vom Stammesführer bis zum Wasserschöpfer. J. Berman hält die Tora für den ersten Entwurf einer Gesellschaft, in der nicht eine Oberschicht von der Arbeit der anderen lebt. Weder in den Reichen ringsum noch bei Platon und Aristoteles findet er dieses Ziel. Er sagt aber auch offen, wo die Gleichheit endet.
+  - Frauen: Spricht die Tora das ganze Volk mit „ihr“ an, sind sie vielleicht ebenso gemeint wie die Männer. Gericht, Opferdienst, Heer und Landbesitz sind aber weithin Männersache. Dass Frauen den Männern untergeordnet sind, setzt die Tora nach Berman wie ihre ganze Umwelt voraus.
+  - Sklaven: Es gibt sie weiter. Die Gesetze verringern jedoch den Abstand zwischen Knecht und Freiem.
+  - Fremde: Ihre Stellung müsste man nach Berman eigens untersuchen. Seine These gilt zunächst den freien Israeliten.
+  - König, Priester und Leviten: Sie behalten Vorrechte, doch viel weniger als anderswo.
+  - Ziel und Alltag: Die Tora beschreibt, wie Israel leben soll. Dass es oft anders lebte, schließt Berman aus den Klagen der Propheten.
 - *Zum Streitgespräch geladen?* Abarbanel erwägt eine ungewöhnliche Deutung. *Nizzawim* (נִצָּבִים), „ihr steht“, kann auch heißen, dass sich jemand zum Wortstreit hinstellt, wie Datan und Awiram in Num 16,27. Mosche hätte dann alle gerufen, vom Fürsten bis zum Kind, damit jeder seine Zweifel offen ausspricht und eine Antwort bekommt. Erst danach sollte man aus freiem Entschluss in den Bund eintreten.
 
 **11 „Damit du eintrittst in den Bund des Ewigen, deines Gottes, und in seinen Eid, den er heute mit dir schließt.“**

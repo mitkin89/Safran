@@ -1,6 +1,6 @@
 # Jirmejahu 36 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; Lundbom; R. Alter; Olam ha-Tanach; B. Lau; K. A. Kitchen; Raschi; Radak; Malbim; Mezudot. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; Lundbom; R. Alter; Olam ha-Tanach; B. Lau; K. A. Kitchen; Raschi; Radak; Malbim; Mezudot; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Dieses Kapitel erzählt, wie aus gesprochenen Worten ein Buch wird. Jirmejahu diktiert, Baruch schreibt (V. 1–8). An einem Fasttag im Winter wird die Rolle dreimal vorgelesen: dem Volk, den Beamten und dem König (V. 9–21). Der König schneidet sie in Stücke und verbrennt sie (V. 22–26). Danach entsteht eine neue Rolle, und sie wird länger als die erste (V. 27–32).
 
@@ -13,6 +13,8 @@ Dieses Kapitel erzählt, wie aus gesprochenen Worten ein Buch wird. Jirmejahu di
   - Möglich ist es jedenfalls: So Alter. Er erinnert an den russischen Dichter Ossip Mandelstam. Unter Stalin wagte der nicht, seine Gedichte aufzuschreiben. Er und seine Frau lernten sie auswendig.
   - Einiges war schon früher aufgeschrieben: So Olam ha-Tanach, und auch Alter denkt an kurze Notizen. Dass ein Mensch alles behält, was er in so vielen Jahren gesagt hat, hält Olam ha-Tanach für ausgeschlossen. Neu war nicht das Schreiben selbst, sondern die Sammlung.
   - Der Text selbst sagt nur, dass Jirmejahu diktierte (V. 4 und 18). Darauf besteht Lundbom gegen einen Forscher, der Baruch hier bloß Älteres auf *eine* Rolle zusammenschreiben lässt.
+- *Haben nicht Schüler die Worte der Propheten bewahrt?* Das nehmen manche an: Kreise von „Prophetensöhnen“ hätten die Reden auswendig gelernt und erst später aufgeschrieben. J. Berman nennt das reine Vermutung. Wo die Bibel erzählt, dass Prophetenworte aufgeschrieben werden, schreibt oder diktiert der Prophet selbst, wie hier. Von den „Prophetensöhnen“ hört man dabei nie.
+  - Warum schrieben sie überhaupt? Mit der Stimme allein erreicht einer nicht das ganze Volk. Berman schließt daraus, dass Schreiben und öffentliches Vorlesen für Propheten nichts Ungewöhnliches war. Chawakkuk soll sein Gesicht auf Tafeln schreiben, damit einer damit „läuft“ (Hab 2,2). Berman versteht darunter mit J. Schaper einen Ausrufer, der es unter die Leute bringt.
 - *Was stand auf der ersten Rolle?* Niemand weiß es genau. Es gibt aber Anhaltspunkte.
   - Vor allem Mahnungen: So Olam ha-Tanach. Gott will, dass sie „das ganze Unheil“ hören (V. 3), und nur harte Worte erklären die Wut des Königs. Persönliche Klagen und Tröstendes gehörten wohl nicht dazu. Olam ha-Tanach denkt an Reden wie die vom Feind aus dem Norden (Kap. 1) und an Kapitel 2 und 5.
   - Auch Worte über andere Völker: So ausdrücklich V. 2. Manche Forscher wollten das streichen, weil Jirmejahu nur zu Jehuda geredet habe. Kein Textzeuge gibt ihnen recht, und schon seine Berufung nennt ihn „Prophet für die Völker“ (1,5; Lundbom).

@@ -42,6 +42,11 @@ c018d3e2b0	orient
 99435ff41d	orient,aufbau
 b1cf2ef43b	orient
 c58a5d3492	orient,ethik
+c919d15488	orient,tradition
+491d1271c9	orient
+79f5d35ab4	orient
+97b6228b98	tradition
+7bdcddceae	tradition
 176901ccbf	
 f43c4139b9	hist,tradition
 805ab23a93	hist,tradition
@@ -58,6 +63,9 @@ d36513f4b1	hist
 1628185c7b	midrasch
 d25df05d65	prophetie
 6a1753b9db	
+5bd396d1f9	tradition,halacha
+ad1d42c1a3	halacha
+011c2ec0fb	tradition
 9aa5e8f3f0	midrasch
 cd5d290a5b	aufbau
 f48402a654	frage,aufbau
@@ -68,6 +76,13 @@ f48402a654	frage,aufbau
 72670ab046	aufbau
 984d0a2911	aufbau,tradition
 42c0baf326	aufbau,tradition
+d88cf0ce58	aufbau
+e0161dc6f8	
+7f1ddf92ed	person
+b17157974a	tradition,hist
+82d2a1e313	hist
+86402ad4e4	orient,krieg
+1685d55d69	tradition
 44c19ca9ad	aufbau
 4b98126026	ort
 1c380e44b4	sprache

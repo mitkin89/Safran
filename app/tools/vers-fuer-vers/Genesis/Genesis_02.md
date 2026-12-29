@@ -1,6 +1,6 @@
 # Genesis 2 – Zusammenfassung aus Kommentaren
 
-Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; R. Hendel; N. M. Sarna; U. Cassuto; K. A. Kitchen; Z. Grumet; G. J. Wenham; V. P. Hamilton; K. A. Mathews; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Die ersten drei Verse schließen die Schöpfungswoche ab. Danach geht es um den Menschen: Er bekommt einen Garten, eine Aufgabe, ein Verbot und eine Gefährtin. Alter spricht von zwei Schöpfungsberichten, die einander ergänzen; Sarna und Cassuto sehen hier keinen zweiten Bericht, sondern eine nähere Ausführung, die Kapitel 1 voraussetzt.
 
@@ -200,6 +200,7 @@ Die Erzählung knüpft an Vers 8 an. Für Sarna ist der Garten ein Geschenk, das
 - *Müßiggang war auch im Garten nicht vorgesehen:* Die Weisen sagen, Adam habe nichts gekostet, bevor er gearbeitet hatte (Daʿat Mikra führt es an).
 - *Warum steht hier ein anderes Verb als in Vers 8?* Dort „setzte“ Gott den Menschen in den Garten (וַיָּשֶׂם), hier „ließ er ihn ruhen“ (וַיַּנִּחֵהוּ). Mit demselben Verb verspricht die Tora Israel Ruhe vor seinen Feinden im Land (Dtn 3,20; 12,10). Mathews hört deshalb mit: Der Garten ist ein Ort der Sicherheit. Trotzdem wird dort gearbeitet.
 - *Wozu braucht man in Babylonien Menschen?* Im Atrahasis-Epos müssen die niederen Götter Flüsse und Kanäle graben. Sie legen die Arbeit nieder und bedrohen den Gott Enlil. Da schlägt Enki vor, den Menschen zu erschaffen, damit er ihnen das Joch abnimmt. Hendel sieht in unserem Vers einen Nachklang, aber stark gemildert: Der Mensch hat im Garten eine leichte Aufgabe, bei der er nicht ins Schwitzen kommt. Auch das Paar „bebauen und hüten“ (לְעָבְדָהּ וּלְשָׁמְרָהּ) hat ein babylonisches Gegenstück: Tempelsklaven wurden eingeteilt, im Garten des Heiligtums zu arbeiten und zu wachen.
+  - Gleicher Stoff, anderer Zweck: J. Bottéro (bei J. Berman) vergleicht die Erschaffung selbst. Beide Male wird Erde mit etwas Göttlichem verbunden, dort mit Fleisch und Blut eines Gottes, hier mit dem Lebensatem (V. 7). Damit endet für ihn die Ähnlichkeit. Der babylonische Mensch arbeitet für die Götter. Der Mensch im Garten bebaut den Boden, und was dort wächst, ist zu seiner eigenen Nahrung und Freude da.
 
 **16 Von allen Bäumen darf er essen.**
 Vor dem Verbot steht die Erlaubnis, wie auch sonst in der Tora (Luzzatto). Der Baum des Lebens ist an dieser Stelle nicht verboten (Sarna, Cassuto, Daʿat Mikra). Von Fleisch ist keine Rede, wie schon in 1,29 (Sarna).

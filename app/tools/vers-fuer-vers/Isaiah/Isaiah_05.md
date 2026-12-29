@@ -1,6 +1,6 @@
 # Jeschajahu 5 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; R. Alter; Olam ha-Tanach; Beuken; Blenkinsopp; B. Lau und Y. Bin-Nun; S. D. Luzzatto; Raschi; Ibn Esra; Radak; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg seines Freundes. Es klingt nach Liebe und nach Wein. Am Ende merken die Zuhörer, dass sie selbst der Weinberg sind (V. 1–7). Sechsmal ruft er dann „Wehe!“ und nennt beim Namen, welche schlechten Trauben hier wachsen (V. 8–23). Zuletzt hört man ein fremdes Heer kommen, schnell, wach und ohne Mitleid (V. 24–30).
 
@@ -104,6 +104,11 @@ Ein Prophet stellt sich vor die Leute und singt ein Lied über den Weinberg sein
 
 **8 Wehe euch, die Haus an Haus reihen und Feld an Feld rücken, bis kein Platz mehr bleibt und nur noch ihr allein im Land wohnt!**
 - *Was tun diese Leute?* Sie kaufen dem armen Nachbarn erst das Haus ab, dann das Feld, dann das nächste. So verschwinden die Wege und Grenzsteine zwischen den Grundstücken, und bald weiß niemand mehr, dass hier einmal jemand anders lebte (Daʿat Mikra).
+- *Wie verliert ein freier Bauer sein Land?* J. Berman beschreibt den Weg nach unten, den im Alten Orient viele gingen. Auf jeder Stufe stellt sich die Tora dazwischen.
+  - Eine Missernte, eine Krankheit oder zu hohe Abgaben, und er muss borgen. Bei den Nachbarn Israels nahm man oft ein Fünftel bis ein Drittel Zins. Die Tora verbietet ihn (Ex 22,24; Dtn 23,20).
+  - Die Schuld wächst, er kann nicht zahlen. Alle sieben Jahre soll sie erlassen werden (Dtn 15,1–2).
+  - Er gibt Söhne und Töchter in Dienst (2 Kön 4,1; Neh 5,5). Nach sechs Jahren sollen Knechte frei sein (Ex 21,2; Dtn 15,12).
+  - Zuletzt verkauft er das Feld an den Nachbarn, der ein gutes Jahr hatte. Der wird noch größer, und er selbst arbeitet nun für ihn. Im Jowel soll das Feld zurückkommen (Lev 25,10).
 - *Was ist daran verboten?* Der Prophet wirft ihnen nicht einmal vor, das Gesetz gebrochen zu haben.
   - Erlaubt oder nicht: Luzzatto lässt es offen. Er denkt an Achaw, der Nawots Weinberg wollte, weil er neben seinem Palast lag (1 Kön 21).
   - Druck und Tricks: Radak denkt an Reiche, die den Armen mit krummen Mitteln überrumpeln.
