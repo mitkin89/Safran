@@ -2,6 +2,8 @@
 // Jeder Leser besitzt seine eigene Instanz; die Auswahl wird pro Sprache gespeichert.
 window.LibraryCommentSelection = (() => {
   'use strict';
+  const OWN = ['Urim (KI-Entwurf)', 'Tummim (KI-Entwurf)']; // Safrans eigene Kommentare: immer gewählt, bis man sie abwählt, und ganz oben
+  const ownFirst = (a, b) => { const r = n => (OWN.indexOf(n) + OWN.length + 1) % (OWN.length + 1); return r(a) - r(b); };
   function create({ $, $$, CMT_PRIO, renderCmt }) {
     // Umbenannt im Dezember 2026: „Vers für Vers“ heißt Urim, „Wort für Wort“ heißt Tummim; eine gemerkte Auswahl gilt weiter
     try { for (const k of ['cmtSel', 'cmtByLang']) { const v = localStorage.getItem(k); if (v && /(?:Vers für Vers|Wort für Wort) \(KI-Entwurf\)/.test(v)) localStorage.setItem(k, v.replaceAll('Vers für Vers (KI-Entwurf)', 'Urim (KI-Entwurf)').replaceAll('Wort für Wort (KI-Entwurf)', 'Tummim (KI-Entwurf)')); } } catch { /* egal */ }
@@ -11,9 +13,12 @@ window.LibraryCommentSelection = (() => {
     let cmtChipsOpen = true;
     try { cmtChipsOpen = localStorage.getItem('cmtAuswahlZu') !== '1'; } catch { /* egal */ }
     let cmtSel = new Set();
-    let cmtLang = 'en';
-    try { cmtSel = new Set(JSON.parse(localStorage.getItem('cmtSel') || '[]')); cmtLang = localStorage.getItem('cmtLang') || 'en'; } catch { /* egal */ }
-    if (!['en', 'de', 'he'].includes(cmtLang)) cmtLang = 'en';
+    let ownOff = new Set(); // ausdrücklich abgewählte eigene Kommentare, in jeder Sprache
+    try { ownOff = new Set(JSON.parse(localStorage.getItem('cmtEigeneAb') || '[]')); } catch { /* egal */ }
+    const lang0 = ['en', 'de', 'he'].includes(window.I18N?.lang) ? window.I18N.lang : 'en'; // am Anfang die Sprache der Oberfläche
+    let cmtLang = lang0;
+    try { cmtSel = new Set(JSON.parse(localStorage.getItem('cmtSel') || '[]')); cmtLang = localStorage.getItem('cmtLang') || lang0; } catch { /* egal */ }
+    if (!['en', 'de', 'he'].includes(cmtLang)) cmtLang = lang0;
     $('#cmtLang').value = cmtLang;
     // „Alle“ ist jetzt ein eigener Zustand (früher bedeutete eine leere Auswahl „alle“); ältere Einstellungen werden übernommen
     let cmtAll = false;
@@ -27,7 +32,7 @@ window.LibraryCommentSelection = (() => {
     const saveCmt = () => { try {
       cmtByLang[cmtLang] = { sel: [...cmtSel], all: cmtAll, touched: cmtTouched };
       localStorage.setItem('cmtByLang', JSON.stringify(cmtByLang));
-      localStorage.setItem('cmtSel', JSON.stringify([...cmtSel])); localStorage.setItem('cmtLang', cmtLang); localStorage.setItem('cmtAll', cmtAll ? '1' : '0');
+      localStorage.setItem('cmtSel', JSON.stringify([...cmtSel])); localStorage.setItem('cmtLang', cmtLang); localStorage.setItem('cmtAll', cmtAll ? '1' : '0'); localStorage.setItem('cmtEigeneAb', JSON.stringify([...ownOff]));
     } catch { /* egal */ } };
     $('#cmtLang').onchange = () => {
       saveCmt(); // Auswahl der bisherigen Sprache sichern
@@ -51,15 +56,16 @@ window.LibraryCommentSelection = (() => {
       const n = c.dataset.n;
       cmtTouch();
       if (cmtAll) { cmtAll = false; cmtSel = new Set(cmtAvailNames); }
-      if (cmtSel.has(n)) cmtSel.delete(n); else cmtSel.add(n);
+      if (selected().has(n)) { cmtSel.delete(n); if (OWN.includes(n)) ownOff.add(n); } else { cmtSel.add(n); ownOff.delete(n); }
       saveCmt(); renderCmt();
     });
+    const selected = () => new Set([...OWN.filter(n => !ownOff.has(n)), ...cmtSel]);
     function cmtTouch() { if (!cmtTouched) { cmtTouched = true; cmtSel = new Set(cmtLastChosen); try { localStorage.setItem('cmtTouched', '1'); } catch { /* egal */ } } }
     // Schnellauswahl: Alle / Keine / Klassische; Filterfeld für die Namen
     $('#cmtChips').addEventListener('click', e => {
       const q = e.target.closest('button[data-q]');
       if (!q) return;
-      cmtTouch();
+      cmtTouch(); ownOff = new Set(q.dataset.q === 'all' ? [] : OWN); // „Keine“ und „Klassische“ wählen auch die eigenen ab
       if (q.dataset.q === 'all') { cmtAll = true; cmtSel = new Set(); }
       else if (q.dataset.q === 'none') { cmtAll = false; cmtSel = new Set(); }
       else { cmtAll = false; cmtSel = new Set(cmtAvailNames.filter(n => CMT_PRIO.includes(n))); }
@@ -75,7 +81,7 @@ window.LibraryCommentSelection = (() => {
       get touched() { return cmtTouched; },
       get lang() { return cmtLang; },
       get all() { return cmtAll; },
-      get selected() { return cmtSel; },
+      get selected() { return selected(); }, own: OWN,
       get chipsOpen() { return cmtChipsOpen; }, chipsAway,
       get filter() { return cmtFilterV; },
       get lastChosen() { return cmtLastChosen; },
@@ -87,5 +93,5 @@ window.LibraryCommentSelection = (() => {
       applyFilter: applyCmtFilter,
     };
   }
-  return { create };
+  return { create, ownFirst };
 })();

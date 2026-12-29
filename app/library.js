@@ -4557,7 +4557,7 @@
     const ent = (x, text, tag, pic = true) => { const loc = isLocal(linksUI.splitOther(x.other)); return `<div class="ent${loc ? '' : ' off'}">${pic ? apPic(linksUI.splitOther(x.other)) : ''}<a data-ref="${esc(x.other)}"${x.v1 > 0 ? ` data-v1="${x.v1}"` : ''}${loc ? '' : ` title="${esc(I18N.t('nicht in deiner Bibliothek'))}"`}>${text || esc(apRefLabel(x.other))}</a>${loc ? ` <button type="button" data-pv="${esc(x.other)}" title="Vorschau">▸</button>` : ''}${tag ? ` <small class="muted">${esc(tag)}</small>` : ''}</div>`; };
     const boxes = {};
     { // Kommentare: je Kommentator eine Zeile (vorhandene zuerst, dann die bekanntesten)
-      const cs = P.commentators(cl.commentary).sort((a, b) => { const ia = CMT_PRIO.indexOf(a.name), ib = CMT_PRIO.indexOf(b.name); return (isLocal(b.book) - isLocal(a.book)) || ((ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)) || linksUI.titleCmp(a.book, b.book); });
+      const cs = P.commentators(cl.commentary).sort((a, b) => { const ia = CMT_PRIO.indexOf(a.name), ib = CMT_PRIO.indexOf(b.name); return (isLocal(b.book) - isLocal(a.book)) || window.LibraryCommentSelection.ownFirst(a.name, b.name) || ((ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)) || linksUI.titleCmp(a.book, b.book); });
       boxes.commentary = cs.map(c => ent({ other: c.refs[0] }, esc(dispName(c.name)), c.refs.length > 1 ? '×' + c.refs.length : '', false).replace('<div class="ent">', '<div class="ent">' + apPic(c.book)).replace('<div class="ent off">', '<div class="ent off">' + apPic(c.book)));
     }
     { const TAG = x => { const q = P.sourceOf(x); return q.k === 'etcbc' ? 'ETCBC ' + q.sim : q.k === 'josephus' ? 'Josephus' : q.k === 'second' ? I18N.t('2. Tempel') : q.k === 'targum' ? 'Targum' : ''; };

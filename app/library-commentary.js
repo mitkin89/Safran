@@ -127,7 +127,7 @@ window.LibraryCommentary = (() => {
       // Anzeige in der Reihenfolge der Bibliotheksliste links; die Rangfolge oben gilt nur für die Vorauswahl
       const byT = new Map(reader.groups.map(g => [g.title, g]));
       const titleToGroup = t => byT.get(t) || byT.get(String(t).split(', ')[0]) || null;
-      const list = [...listPrio].sort((a, b) => libCmpGroups(titleToGroup(a.book), titleToGroup(b.book)) || titleCmp(a.book, b.book) || String(a.name).localeCompare(String(b.name)));
+      const list = [...listPrio].sort((a, b) => window.LibraryCommentSelection.ownFirst(a.name, b.name) || libCmpGroups(titleToGroup(a.book), titleToGroup(b.book)) || titleCmp(a.book, b.book) || String(a.name).localeCompare(String(b.name)));
       if (!list.length) { $('#cmtChips').innerHTML = ''; $('#cmtSum').innerHTML = ''; $('#cmtBody').innerHTML = '<p class="muted">Zu diesem Vers gibt es keine Kommentare in den Verknüpfungen.</p>'; return; }
       // Nur Kommentatoren zählen als „vorhanden“, die lokal in der gewählten Sprache vorliegen (sonst wirkt die Liste vollständiger, als sie ist)
       const byTitle = byT;
@@ -137,7 +137,7 @@ window.LibraryCommentary = (() => {
       // Auswahl: gemerkte Kommentatoren; beim ersten Mal die bekanntesten vorhandenen
       selection.availableNames = list.filter(g => avail.has(g.book)).map(g => g.name);
       let chosen = selection.all ? list.filter(g => avail.has(g.book)) : list.filter(g => selection.selected.has(g.name) && avail.has(g.book));
-      if (!selection.touched) { const pre = new Set(listPrio.filter(g => avail.has(g.book)).slice(0, 2)); chosen = list.filter(g => pre.has(g)); }
+      if (!selection.touched) { const own = listPrio.filter(g => avail.has(g.book) && selection.selected.has(g.name)), pre = new Set(own.length ? own : listPrio.filter(g => avail.has(g.book)).slice(0, 2)); chosen = list.filter(g => pre.has(g)); }
       selection.lastChosen = chosen.map(g => g.name);
       if (extra.size) {
         const x = extraLang && list.find(g => isExtra(g.name) && local.has(g.book) && !hasLang(g.book)); extraLang = false; // liegt der verlinkte Kommentar nur in einer anderen Sprache vor: für diese Sitzung dorthin wechseln

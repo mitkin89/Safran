@@ -27,6 +27,9 @@ module.exports=async function run({docs,win,js,waitFor,book}){
   await waitFor("document.querySelector('#rOut .row[data-l=\"1\"] .verse-tool')",'Verknüpfte Kommentare');
   await js("document.querySelector('#rOut .row[data-l=\"1\"] .verse-tool').click()");
   await waitFor("!document.querySelector('#cmtPanel').hidden && document.querySelectorAll('#cmtBody .cmt').length===2",'Vorausgewählte klassische Kommentatoren');
+  assert.equal(await js("document.querySelector('#cmtLang').value===I18N.lang"),true,'Kommentare beginnen in der Sprache der Oberfläche');
+  await js("document.querySelector('#cmtLang').value='en';document.querySelector('#cmtLang').dispatchEvent(new Event('change',{bubbles:true}))");
+  await waitFor("document.querySelectorAll('#cmtBody .cmt').length===2 && document.querySelector('#cmtBody').textContent.includes('Rashi en')",'Englische Kommentare');
   assert.equal(await js("document.querySelector('#cmtTitle').textContent"),'Genesis 1:1','Kurze Stellenüberschrift');
   assert(await js("document.querySelector('#cmtSum').tagName==='BUTTON' && document.querySelector('#cmtSum').closest('.bar') && document.querySelector('#cmtLang').getBoundingClientRect().height>0"),'Sprache und Kommentatorenauswahl direkt in der Leiste');
   assert(await js("Math.abs(document.querySelector('#cmtSum').getBoundingClientRect().top-document.querySelector('#cmtLang').getBoundingClientRect().top)<3"),'Bedienung in einer gemeinsamen Zeile');
