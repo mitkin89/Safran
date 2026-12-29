@@ -439,18 +439,23 @@ window.MidrashRabbah = (() => {
     async function words(hit) {
       const [book, ...address] = catalog.units[hit.unit];
       const check = catalog.checks[hit.unit];
-      if (!pending.has(book)) {
-        pending.set(book, Promise.resolve().then(() => readSource(hit)).finally(() => pending.delete(book)));
+      // Passt eine Fassung nicht (Prüfwert), die nächste versuchen
+      for (let n = 0, last = null; n < 3; n++) {
+        const id = book + '|' + n;
+        if (!pending.has(id)) pending.set(id, Promise.resolve().then(() => readSource(hit, n)).finally(() => pending.delete(id)));
+        const doc = await pending.get(id);
+        if (!doc || doc === last) return null;
+        last = doc;
+        if (doc.entry?.kind !== 'he' || doc.entry.title !== catalog.books[book].title) continue;
+        const html = address.reduce((node, part) => node?.[part], doc.text);
+        if (typeof html !== 'string') continue;
+        // Parse in an inert template. Only escaped words reach the card.
+        const template = document.createElement('template');
+        template.innerHTML = html;
+        const tokens = checkedTokens(template.content, check, catalog.books[book].corpus === 'qumran');
+        if (tokens) return tokens.map(({word, key}) => ({word, key}));
       }
-      const doc = await pending.get(book);
-      if (doc?.entry?.kind !== 'he' || doc.entry.title !== catalog.books[book].title) return null;
-      const html = address.reduce((node, part) => node?.[part], doc.text);
-      if (typeof html !== 'string') return null;
-      // Parse in an inert template. Only escaped words reach the card.
-      const template = document.createElement('template');
-      template.innerHTML = html;
-      const tokens = checkedTokens(template.content, check, catalog.books[book].corpus === 'qumran');
-      return tokens?.map(({word, key}) => ({word, key}));
+      return null;
     }
     return async function context(hit, radius = 4) {
       if (!catalog.checks?.[hit.unit]) return null;
@@ -463,7 +468,7 @@ window.MidrashRabbah = (() => {
       if (i < start || !tokens?.[i] || !hit.targetForms.includes(tokens[i].key)) return null;
       const a = Math.max(start, i - radius), b = Math.min(tokens.length, i + radius + 1);
       const he = tokens.slice(a, b).map(({word}, j) => ({t:word, on:a + j === i}));
-      return {he, de:[], before:a > start, after:b < tokens.length};
+      return {he, de:[], before:a > start, after:b < tokens.length, at:{address:catalog.units[hit.unit].slice(1), token:i, from:a, to:b, count:tokens.length}};
     };
   }
 
@@ -684,7 +689,7 @@ window.MidrashRabbah = (() => {
           if (!byTier.has(tier)) byTier.set(tier, []);
           byTier.get(tier).push(b.corpus === 'tosefta' // Tosefta wie in der Mischna-Karte: Ort der Wortkarten-Daten, Kontext und Reihenfolge von dort
             ? {id:'tal-' + p, loc:s0[4], token, corpus:'Tosefta', title:b.title, version:b.version, rel:b.rel, n:1, targetForms:[form], path:[address[0]], label:String(address[1] + 1)}
-            : {id:'tal-' + p, li, nth, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); nth++; }
+            : {id:'tal-' + p, li, nth, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, shown:form, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); nth++; }
         for (const [tier, hits] of byTier) {
           const byCorpus = new Map(); for (const h of hits) { if (!byCorpus.has(h.corpus)) byCorpus.set(h.corpus, []); byCorpus.get(h.corpus).push(h); }
           for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code});

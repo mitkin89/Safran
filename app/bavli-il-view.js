@@ -286,6 +286,33 @@
     });
     return { active, refresh, pointer: () => pointer($('#rOut')), menu, choose, invalidate: () => { generation++; } };
   }
-  const api = { yerushalmi, jerusalem, chapterPage, greekTitle, greekVersions, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
+  // Ausschnitt der Übersetzung zu einer Talmudstelle (Wortkarte): Stücke in Lesereihenfolge, die zu den Wörtern from … to gehören.
+  // at: { address, token, from, to, count } vom Kontextleser; nur wenn die Wortzahl des Abschnitts übereinstimmt.
+  const WORD = /[א-ת][א-ת\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'’׳״"]*/gu;
+  function cut(row, at, recase) {
+    if (!row || !row[1]) return null;
+    const wordOf = []; row[0].split(' ').filter(Boolean).forEach((w, i) => { for (const m of w.matchAll(WORD)) wordOf.push(i + 1); });
+    if (wordOf.length !== at.count) return null;
+    const near = new Set(wordOf.slice(at.from, at.to)), here = wordOf[at.token];
+    let groups = row[1].split('|').map((g, i) => { const k = g.indexOf(':'), key = g.slice(0, k); return { de: g.slice(k + 1), free: key === '-', nums: key.split(',').filter(n => /^\d+$/.test(n)).map(Number), order: i }; });
+    if (recase) groups = recase(groups);
+    const use = groups.map(g => g.nums.some(n => near.has(n))), first = use.indexOf(true), last = use.lastIndexOf(true);
+    if (first < 0 || !groups.some(g => g.nums.includes(here))) return null;
+    const de = []; let gap = false;
+    for (let i = first; i <= last; i++) { const g = groups[i];
+      if (!use[i] && !(g.free && !gap)) { gap = true; continue; }
+      if (gap) { de.push({ t: '…', on: false }); gap = false; }
+      if (g.de.trim()) de.push({ t: g.de.trim(), on: g.nums.includes(here) }); }
+    return { he: [], de, before: first > 0, after: last < groups.length - 1 };
+  }
+  async function excerpt(load, title, at) {
+    const jt = jerusalem(title), a = at.address;
+    if (jt) { const name = jt.replace(/ /g, '_'), raw = await load('yerushalmi-guggenheimer/' + name + '.js', () => g.GUGGENHEIMER_IL && g.GUGGENHEIMER_IL[name]);
+      const part = cut(raw.pages[(a[0] + 1) + ':' + (a[1] + 1)]?.[a[2]], at); return part && { ...part, lang: 'en' }; }
+    if (!tractates[title]) return null;
+    const name = file(title), [raw] = await Promise.all([load('bavli-goldschmidt/' + name + '.js', () => g.GOLDSCHMIDT_IL && g.GOLDSCHMIDT_IL[name]), load('mishnah-german-case.js', () => g.MISHNAH_GERMAN_CAPITALISED).catch(() => null)]);
+    const part = cut(raw.pages[g.Reader.dafLabel(a[0])]?.[a[1]], at, g.MishnahGermanInterlinear?.recaseGroups); return part && { ...part, lang: 'de' };
+  }
+  const api = { cut, excerpt, yerushalmi, jerusalem, chapterPage, greekTitle, greekVersions, tractates, mekhilta, midrash, apocrypha, file, expand, indexPage, visible, statusLabel, rowsOf, blocks, split, create };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else g.BavliInterlinear = api;
 })(typeof window !== 'undefined' ? window : globalThis);
