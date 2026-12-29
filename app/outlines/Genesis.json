@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור). · פרק א הורחב בחלוקת דעת מקרא.",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Kapitel 1 (bis 2,3) mit der Einteilung von „Da'at Mikra“ in Unterpunkten verfeinert; dritter und sechster Tag weiter unterteilt.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Chapter 1 (to 2:3) refined with the Da'at Mikra division as sub-points; the third and sixth days subdivided further.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Kapitel 1 (bis 2,3) mit der Einteilung von „Da'at Mikra“ in Unterpunkten verfeinert; sechster Tag weiter unterteilt.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Chapter 1 (to 2:3) refined with the Da'at Mikra division as sub-points; the sixth day subdivided further.",
  "sections": [
   {
    "head": "פרשת בראשית",
@@ -29,68 +29,54 @@
       },
       {
        "ref": "1:2-5",
-       "text": "מעשה יום אחד: יהי אור",
-       "text_de": "Tag eins: „Es werde Licht!“",
-       "text_en": "Day one: “Let there be light!”",
+       "text": "יום אחד",
+       "text_de": "Erster Tag",
+       "text_en": "First day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3"
       },
       {
        "ref": "1:6-8",
-       "text": "מעשה יום שני: יהי רקיע",
-       "text_de": "Zweiter Tag: „Es werde eine Wölbung!“",
-       "text_en": "Second day: “Let there be an expanse!”",
+       "text": "יום שני",
+       "text_de": "Zweiter Tag",
+       "text_en": "Second day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3"
       },
       {
        "ref": "1:9-13",
-       "text": "מעשה יום שלישי: יקוו המים, ותראה היבשה, תדשא הארץ",
-       "text_de": "Dritter Tag: Das Wasser sammelt sich, das Trockene erscheint, die Erde grünt",
-       "text_en": "Third day: the waters gather, dry land appears, the earth sprouts",
+       "text": "יום שלישי",
+       "text_de": "Dritter Tag",
+       "text_en": "Third day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
-       "blk_en": "The work of the seven days of Creation 1:1–2:3",
-       "sub": [
-        {
-         "ref": "1:9-10",
-         "text": "הים והיבשה",
-         "text_de": "Meer und trockenes Land",
-         "text_en": "Sea and dry land"
-        },
-        {
-         "ref": "1:11-13",
-         "text": "הצמחים",
-         "text_de": "Die Pflanzen",
-         "text_en": "The plants"
-        }
-       ]
+       "blk_en": "The work of the seven days of Creation 1:1–2:3"
       },
       {
        "ref": "1:14-19",
-       "text": "מעשה יום רביעי: יהי מאורות ברקיע השמים",
-       "text_de": "Vierter Tag: „Es werden Lichter an der Wölbung des Himmels!“",
-       "text_en": "Fourth day: “Let there be lights in the expanse of the sky!”",
+       "text": "יום רביעי",
+       "text_de": "Vierter Tag",
+       "text_en": "Fourth day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3"
       },
       {
        "ref": "1:20-23",
-       "text": "מעשה יום חמישי: ישרצו המים, ועוף יעופף על הארץ",
-       "text_de": "Fünfter Tag: Wassertiere und Vögel",
-       "text_en": "Fifth day: water creatures and birds",
+       "text": "יום חמישי",
+       "text_de": "Fünfter Tag",
+       "text_en": "Fifth day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3"
       },
       {
        "ref": "1:24-31",
-       "text": "מעשה יום הששי: תוצא הארץ נפש חיה, נעשה אדם",
-       "text_de": "Sechster Tag: Landtiere und Mensch",
-       "text_en": "Sixth day: land animals and man",
+       "text": "יום הששי",
+       "text_de": "Sechster Tag",
+       "text_en": "Sixth day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3",
@@ -132,9 +118,9 @@
      "sub": [
       {
        "ref": "2:1-3",
-       "text": "חתימה: יום השביעי, ברכתו וקידושו",
-       "text_de": "Abschluss: der siebte Tag, sein Segen und seine Heiligung",
-       "text_en": "Conclusion: the seventh day, its blessing and its sanctification",
+       "text": "יום השביעי",
+       "text_de": "Siebter Tag",
+       "text_en": "Seventh day",
        "blk": "מעשה שבעת ימי בראשית 1:1–2:3",
        "blk_de": "Das Werk der sieben Schöpfungstage 1:1–2:3",
        "blk_en": "The work of the seven days of Creation 1:1–2:3"
