@@ -3,6 +3,8 @@
 #hTop, #hNav, #hGriff, #hBlatt, #hSchleier, #hTabs, #hWorte { display: none; }
 .handy { --hKopf: calc(48px + env(safe-area-inset-top)); --hOben: var(--hKopf); --hUnten: calc(56px + env(safe-area-inset-bottom)); --hBlatt: 44dvh; -webkit-tap-highlight-color: transparent; }
 .handy body { padding: 0 !important; margin: 0 !important; overflow-x: hidden; }
+/* ganz oben weiterziehen lädt die Seite nicht neu (Android liest es je nach Fassung an html oder body, iPhone ab iOS 16) */
+html.handy, .handy body { overscroll-behavior-y: none; }
 .handy :is(input:not([type=checkbox], [type=radio], [type=range]), select, textarea) { font-size: 16px !important; min-height: 40px; }
 .handy > body > header { display: none !important; }
 .handy main { padding: var(--hOben) 12px calc(var(--hUnten) + 24px) !important; }

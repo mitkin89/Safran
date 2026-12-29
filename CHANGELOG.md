@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **On the phone (browser version):** pulling down at the very top of the page no longer reloads it.
 - **Switching between reading tabs:** coming back, the comments stay at the verse and place where you left them instead of jumping to verse 1, and the text stands at the same line.
 - **Map:** place names are larger and stand out more clearly from the terrain; the chapter's own places are bold, and two suggested sites of the same place close together carry one name. Genesis 34 now shows Shechem: in that chapter the name always means the man, the town is only called “the city”.
 - **Search:** “exact word / with prefixes / parts of words too” now stands visibly below the search field instead of under “Advanced”, and a result found with whole words only offers “Search in parts of words too”. The selected corpus is readable in dark mode again.
