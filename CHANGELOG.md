@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Phone, choosing a passage:** Mishnah, Bavli and Yerushalmi now have the same picker as the Tanakh, with orders, tractates and chapters or folios; switching work keeps the tractate. In German the title bar shows German tractate names.
 - **Word cards, Talmud:** the sentence was missing where the word is followed by a closing quotation mark; the bare word number next to a reference is gone while sentences are shown.
 - **Urim and Tummim** are now the standard commentaries: selected everywhere until you deselect them, and at the top of the list of commentators. At first the comments open in the language of the interface.
 - **Phone, choosing a passage:** the sheet behind the title now offers the books of the Tanakh (Torah, Prophets, Writings) above the chapters, so another book is a few taps away without typing. “Recently read” lists the last passages in other books.
