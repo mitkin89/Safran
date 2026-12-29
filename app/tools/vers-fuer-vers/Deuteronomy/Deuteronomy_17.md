@@ -1,6 +1,6 @@
 # Dewarim 17 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; Raschbam; Abarbanel; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; Raschbam; Abarbanel; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Seit 16,18 ordnet Mosche die Ämter, die das Volk im Land braucht: Richter, König, Priester und Propheten (bis Kap. 18). Leibtag sieht darin, was diese Gesetze von den früheren unterscheidet. In Wajikra 19 geht es darum, wie der einzelne Mensch leben soll. Hier geht es um das Leben eines ganzen Volkes: um sein Gericht, seine Führung, seine Wirtschaft und seine Kriege. Tigay hört in allen diesen Gesetzen denselben Grundton. Keiner, der Macht hat, soll zu viel davon haben, und am König zeigt sich das am stärksten.
 
@@ -77,6 +77,7 @@ Auch gute Richter kommen an eine Grenze. In der Wüste gingen die schweren Fäll
   - Die Menschen vertrauen ihnen als Dienern Gottes: So Tigay, ähnlich Hoffmann. Wer das Recht aus dem Mund des Priesters hört, merkt leichter, dass es nicht von Menschen stammt.
   - Unerlässlich sind sie nicht: Der Sifre wünscht Priester und Leviten im Gericht, doch es ist auch ohne sie gültig. Was zählt, ist das Wissen und nicht die Abstammung (Hoffmann).
   - Eine Arbeitsteilung sieht Daʿat Mikra: Die Priester erklären, was geschrieben steht, die Richter, was mündlich überliefert und erschlossen wird.
+- *Befragen die Priester hier ein Orakel?* Manche nehmen es an. J. Berman hält dagegen, dass davon nichts dasteht. Es fehlen die Urim und Tummim (Ex 28,30), der Eid vor Gott (Ex 22,7.10) und die Probe mit dem bitteren Wasser (Num 5). Das Gericht legt das Gesetz aus und wendet es an, und neben den Priestern sitzt „der Richter“. Den Unterschied hält Berman für groß. Was ein Orakel sagt, kann niemand nachprüfen. Ein Urteil nach einem Text, den alle kennen, lässt sich an diesem Text messen. So bekommt auch der Priester keine Macht ohne Aufsicht.
 - *Wer ist „der Richter“ (הַשֹּׁפֵט)?*
   - Der Vorsitzende des Gerichts: So Hoffmann und Daʿat Mikra. Oft wird es der Hohepriester sein, doch verdankt er den Platz seinem Können und nicht seinem Stand. Auch ein anderer kann ihn einnehmen.
   - Der König: So Ibn Esra.
@@ -128,6 +129,12 @@ Das Wort „vermessen“ (בְזָדוֹן, יְזִידוּן) aus V. 12 kehrt 
 
 **14 „Wenn du in das Land kommst … und darin wohnst und sagst: Ich will einen König über mich setzen wie alle Völker rings um mich“,**
 Das Volk redet, bevor der König auftritt, denn von ihm geht das Amt aus. Der Vergleich mit den Nachbarn zeigt, wie anders hier gedacht wird. In Mesopotamien führte man das Königtum auf die Götter zurück und konnte sich ein geordnetes Leben ohne König kaum denken. Er war es, der die Gesetze gab. In Ägypten war er selbst ein Gott und sein Wille das Recht. In Israel kommt der König erst spät, auf Wunsch der Menschen, und das Gesetz steht über ihm (Tigay). Die Tora erwähnt nicht einmal, was er regieren soll. Sie nennt drei Dinge, die er nicht im Übermaß haben darf, und ein Buch, das er schreiben muss.
+- *Was fehlt diesem König?* Fast alles, was anderswo einen König ausmachte. J. Berman nennt vier Bereiche und stützt sich dabei auf B. Levinson. Man muss das ganze Buch lesen, auch dort, wo vom König *nicht* die Rede ist.
+  - Das Heer: Das Land soll erobert sein, bevor man nach einem König fragt. Die Kriegsgesetze kennen Priester, Beamte und Heerführer, aber keinen König (siehe zu 20,1).
+  - Der Gottesdienst: In Ägypten, in Mesopotamien und bei den Hethitern war der König zugleich oberster Priester. Tempel zu bauen gehörte zu seinem Ruhm. Hammurabi zählt im Vorwort seiner Gesetze auf, für welche Heiligtümer er gesorgt hat. In Kap. 12 geht der Auftrag an ganz Israel. Ein König als Bauherr kommt nicht vor.
+  - Der Schuldenerlass: In Mesopotamien war er ein Geschenk des Herrschers, oft beim Antritt seiner Regierung, und machte ihn beliebt (siehe zu 15,1). Hier kommt der Erlass alle sieben Jahre, und Knechte gehen nach sechs Dienstjahren frei (15,1–18). Dafür braucht niemand die Gnade eines Königs.
+  - Das Gesetz: Hammurabi rühmt sich, der Sonnengott Schamasch habe ihm den Sinn für das Recht gegeben, und nennt die Gesetze sein Werk. Israels König erlässt keine. Er schreibt das Gesetz ab, das schon für ihn gilt (V. 18).
+  - Wo die Grenze liegt: So streng ist nur Dewarim. Schlomo baut den Tempel und opfert (1 Kön 6–8), und niemand tadelt ihn dafür. Dass ein König am Altar nichts zu suchen hat, wird nach Berman außerhalb der Tora nur Usijahu gesagt: Priester stellen sich ihm entgegen, als er im Tempel räuchern will (2 Chr 26,16–20). Auch Schaul wird nach einem Opfer hart getadelt (1 Sam 13,8–14). Schmuel wirft ihm dort aber vor, dass er Gottes Befehl nicht hielt, und nicht, dass er als König opferte.
 - *Pflicht oder Erlaubnis?* Schon die Weisen waren uneins.
   - Pflicht: So Rabbi Jehuda (Sifre; Sanhedrin 20b). Drei Gebote erhielt Israel für die Zeit nach dem Einzug: einen König einsetzen, Amalek vernichten und den Tempel bauen. Rabbi Jose leitet auch diese Reihenfolge aus der Schrift ab. Ramban erklärt den Vers in diesem Sinn. „Und du sagst“ (וְאָמַרְתָּ) ist selbst schon Befehl: Das Volk soll zu den Priestern und zum Richter gehen und einen König verlangen.
   - Zugeständnis: So Rabbi Nehorai. Die Tora sah voraus, dass Israel murren und einen König wollen würde, und setzte dem Wunsch wenigstens Grenzen.
@@ -167,11 +174,13 @@ Wie der Ort des Heiligtums, so wird auch der König „erwählt“ (יִבְחַ
   - Sie verführen dazu, sich auf Macht zu verlassen statt auf Gott: So Ramban, Daʿat Mikra, Tigay und Leibtag. „Die einen denken an Wagen, die anderen an Pferde, wir aber an den Namen des Ewigen“ (Ps 20,8).
   - Sie dienen der Prunksucht: Abschalom und Adonija umgaben sich mit Wagen und Reitern, als sie nach dem Thron griffen (Tigay).
   - Sie nützen wenig: So Luzzatto. Das Land ist ein Bergland, für Streitwagen schlecht geeignet.
+  - Sie schaffen eine neue Oberschicht: So J. Berman, mit R. Nelson und N. Gottwald. Ein Heer aus Fußsoldaten ist ein Heer aus Bürgern. Stützt sich das Land auf königliche Streitwagen, so werden deren Kämpfer zu einem bevorzugten Stand. In Athen gab Solon den Reitern wirklich einen höheren Rang. In Dewarim zählt nur, dass jemand zum Bund gehört, und das gilt für alle.
   - Was erlaubt bleibt: Pferde für das Heer. Verboten sind nach dem Sifre die, die müßig im Stall stehen.
 - *Was hat Ägypten damit zu tun?* Von dort kamen die Pferde (1 Kön 10,28–29).
   - Handelsreisen: So Raschi. Wer viele Pferde will, schickt ständig Leute nach Ägypten.
   - Eine Niederlassung: So Ramban. Der Handel selbst ist nach dem Jerusalemer Talmud erlaubt. Verboten ist, Israeliten dort dauerhaft wohnen zu lassen, wie es Schlomos Pferdehändler taten. Hoffmann bleibt bei Raschi, denkt aber ebenfalls an eine Art Kolonie, die den Handel erleichtern soll.
   - Menschen als Bezahlung: Diese Möglichkeit nennt Tigay. Der König könnte Israeliten als Sklaven oder Söldner gegen Pferde tauschen.
+    - Dafür spricht nach J. Liver (bei J. Berman) der Wortlaut. Um Pferde zu holen, reichen ein paar Händler. Hier heißt es aber, dass der König „das Volk“ (הָעָם) zurückführt. Wer Israeliten nach Ägypten verkauft, macht den Auszug rückgängig.
   - Zustände wie in Ägypten: So erwägt Alter. Wer sein Volk für seinen Aufwand mit Abgaben erdrückt, versklavt es von neuem.
   - Bündnisse: So Luzzatto. Auf den Handel folgt der Vertrag mit dem Pharao, und das Volk lernt ägyptische Sitten.
   - Waffenhilfe: Das erwägt Olam ha-Tanach, das den Sinn für unklar hält. Der Vers warne vielleicht davor, sich auf Ägypten zu stützen und dort Wagen und Reiter zu holen. So wandte sich Hoschea, der letzte König des Nordreichs, an Ägypten (2 Kön 17,4), und Jeschajahu verurteilte solche Hoffnungen (Jes 30,2–5; 31). „Das Volk“ (הָעָם) kann im Hebräischen auch das Heer sein, wie in 2 Kön 13,7. Die Tempelrolle aus Qumran fügt entsprechend „zum Krieg“ hinzu.
@@ -191,6 +200,7 @@ Viele Frauen bedeuteten im Altertum auch viele Bündnisse, denn Könige heiratet
 - *Wohin weicht das Herz ab (יָסוּר)?*
   - Zu fremden Göttern: So geschah es Schlomo (1 Kön 11,4) und Achaw mit Isewel (Alter, Tigay).
   - Von der Arbeit: Der Text spricht nicht nur von Ausländerinnen und nicht nur von Götzen, bemerkt Tigay. Er kennt einen alten Fall. Schamschi-Adad I. von Assyrien tadelte im 18. Jh. v. seinen Sohn, den König von Mari, weil er bei Frauen lag und das Heer vernachlässigte. Auch S. R. Hirsch (bei Daʿat Mikra) denkt an die Pflichten des Königs.
+  - Zu den Familien seiner Frauen: So J. Berman, der P. Dutcher-Walls und R. Nelson folgt. Der Vers begrenzt *alle* Ehen des Königs, auch die mit Israelitinnen. In alten Gesellschaften heiratete ein Herrscher in die mächtigen Häuser des eigenen Landes ein und band sie so an sich. Diese Häuser hätten dann sein Ohr, die einfachen Familien nicht. So verstanden, soll das Verbot Vetternwirtschaft am Hof verhindern.
   - Vom Verstand: So Luzzatto nach einer ähnlichen Wendung (וְסָרַת טָעַם) in Spr 11,22.
 - *Wie viele sind zu viele?* Achtzehn sind erlaubt, sagt die Mischna (Sanhedrin 2,4). Rabbi Jehuda erlaubt mehr, solange sie ihn nicht verführen. Rabbi Schimon verbietet schon eine einzige, die ihn verführt, und viele selbst dann, wenn jede so klug und fromm ist wie Awigajil. Die Tempelrolle aus Qumran lässt nur eine zu (Tigay).
 - *Warum begrenzt die Tora das Geld?*
@@ -234,6 +244,15 @@ Nach drei Verboten kommt die einzige Aufgabe, die das Gesetz dem König ausdrüc
 Hier steht das Ziel des ganzen Gesetzes. Die Untertanen heißen „Brüder“ (אֶחָיו): Der König ist ihnen im Rang voraus, aber nicht von anderer Art (Tigay, Alter).
 - *Was bewahrt ihn vor Hochmut?* Das tägliche Lesen, sagt der Netziv. Wer frei von Geboten ist, überhebt sich leicht (Ibn Esra). Daʿat Mikra und Tigay beziehen den Satz auch auf die Pferde, die Frauen und das Gold. Hoffmann erwägt noch einen feineren Hochmut: Der König könnte meinen, manche Gebote seien nur für das einfache Volk.
 - *Gilt das nur für Könige?* Nein, sagt Ramban. Hier verbietet die Tora den Stolz überhaupt. Wenn sie ihn sogar dem untersagt, der Grund dazu hätte, dann erst recht allen anderen. Größe gehört allein Gott. Rühmen soll man sich nur, dass man ihn kennt (Jer 9,23).
+- *Was muss ein guter König können?* Dasselbe wie jeder gute Israelit, antwortet J. Berman. Er legt das Königsgesetz neben die Worte, die Mosche an alle richtet:
+  - Gott fürchten lernen, „damit er lernt, zu fürchten“ (יִלְמַד לְיִרְאָה, V. 19): Das sollen alle, die alle sieben Jahre die Tora hören (31,12–13).
+  - Das Herz nicht erheben (רוּם־לְבָבוֹ): So warnt 8,14 jeden, der satt geworden ist (וְרָם לְבָבֶךָ).
+  - Nicht nach rechts oder links abweichen (יָמִין וּשְׂמֹאול): So steht es für ganz Israel in 5,29 und 28,14.
+  - Lange Tage (יַאֲרִיךְ יָמִים): Auch der Lohn ist der gleiche (6,2).
+  - Die Würde teilt er ebenfalls: Bei den Nachbarn galt der König als Sohn eines Gottes. Hier heißt es zu allen: „Kinder seid ihr dem Ewigen“ (14,1; vgl. 32,6). Was sonst nur Königen zukam, gilt nun dem ganzen Volk (Berman mit Levinson).
+  - Wer König werden kann: Jeder Mann aus Israel, denn verlangt wird nur ein „Bruder“ (V. 15). Von Stamm, Haus oder Vermögen steht nichts da.
+  - Zwei Einschränkungen macht Berman selbst: Anderswo in der Bibel ist der König aus Davids Haus durchaus Gottes „Sohn“, und seine Familie ist erwählt (2 Sam 7,14–16; Ps 2,7). Und die Gleichheit, von der er spricht, gilt vor allem den Männern. Frauen bleiben von vielen Ämtern ausgeschlossen.
+  - Wie er regieren soll: Das Gesetz sagt es nicht. Berman findet einen Hinweis bei Mosche selbst. Er erzählt in Kap. 1, wie er zweimal mit dem Volk beriet. Beim ersten Mal schlug er Helfer vor, und das Volk stimmte zu (1,9–14). Beim zweiten Mal kam der Vorschlag vom Volk, Kundschafter zu schicken, und Mosche war einverstanden (1,22–23). Wenn sogar er so führte, dann soll auch ein König nicht über die Köpfe hinweg entscheiden.
 - *Wie hat man das Königsgesetz weitergeschrieben?* Die Tempelrolle aus Qumran enthält ein langes eigenes Gesetz für den König (Olam ha-Tanach).
   - Der Rat: Zwölf Fürsten, zwölf Priester und zwölf Leviten sitzen mit dem König zusammen. Ohne sie darf er nichts tun.
   - Der Besitz: Er darf kein Geschenk nehmen, um das Recht zu beugen, und weder Feld noch Weinberg, Haus oder andere Güter in Israel begehren und rauben.

@@ -1,6 +1,6 @@
 # Dewarim 21 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; Chiskuni; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; Chiskuni; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Fünf Gesetze stehen in diesem Kapitel, und in jedem geht es um eine Lage, in der schon etwas zerbrochen ist: ein Toter auf dem Feld, dessen Mörder niemand kennt; eine Frau, die im Krieg gefangen wurde; ein Erstgeborener, dessen Mutter der Vater nicht liebt; ein Sohn, an den die Eltern nicht mehr herankommen; der Leichnam eines Hingerichteten. Einige der Texte sind hart, und die Ausleger haben das auch empfunden. Zugleich zieht jedes Gesetz eine Grenze: Kein Mord darf übergangen, die Gefangene nicht verkauft, der Erstgeborene nicht betrogen, der Sohn nicht vom Vater allein gerichtet, der Tote nicht hängen gelassen werden.
 
@@ -190,6 +190,10 @@ Kaum ein Gesetz der Tora hat die Leser so beunruhigt. Der Wortlaut ist eindeutig
 **19 „so sollen sein Vater und seine Mutter ihn ergreifen und zu den Ältesten seiner Stadt und zum Tor seines Ortes bringen“**
 Vater und Mutter handeln gemeinsam. Will einer von beiden nicht, gibt es kein Verfahren. Die Eltern dürfen ihm auch noch verzeihen (Sifre, bei Daʿat Mikra). Daʿat Mikra folgert: Solange einer ihm vergeben kann und die Hoffnung besteht, dass er sich noch bessert, wird es schwerlich zur Hinrichtung kommen. Tigay sieht im Einspruch der Mutter noch einen Schutz. Nach V. 15–17 könnte ein Vater versuchen, den ungeliebten Erstgeborenen durch eine falsche Anklage loszuwerden. Die Mutter würde das verhindern.
 - *Warum die Ältesten „seiner“ Stadt (עִירוֹ)?* Olam ha-Tanach hört darin einen Schutz. Es sind die Ältesten des Sohnes, er steht unter ihrer Obhut. Sie sind nicht im Zorn wie die gekränkten Eltern. Man darf annehmen, dass sie eher nach einem Weg suchen, ihn zu retten.
+- *Warum die Ältesten der Stadt und nicht die der Sippe oder des Stammes?* J. Berman sieht darin einen Wandel gegenüber der Wüstenzeit (siehe zu 16,18).
+  - Was sie noch entscheiden: Nach J. Milgrom und M. Weinfeld (bei Berman) vor allem Fragen von Familie und Sippe: der widerspenstige Sohn, die beschuldigte Braut (22,15–18), die Schwagerehe (25,7–9) und die Übergabe eines Mörders an den Bluträcher (19,12). Davon verstehen die Älteren etwas. Beim Mord ohne bekannten Täter (V. 1–9) stehen sie für ihre Stadt ein. Bei Götzendienst (17,2–7) und bei gewöhnlichem Streit (25,1–3) kommen sie nicht vor.
+  - Auch hier zählt der Ort: Die Schwagerehe berührt die ganze Verwandtschaft, denn es geht um Namen und Erbe. Trotzdem tritt die Witwe vor die Ältesten der Stadt und nicht vor ein Gericht des Stammes.
+  - Die kleine Familie wird wichtiger: Die Angelegenheiten der Stämme regelt Dewarim nicht eigens. Dafür hat es viele Gesetze für Eltern, Kinder und Eheleute (Kap. 21–22; 24,1–5).
 
 **20 „Dieser unser Sohn ist störrisch und widerspenstig, er hört nicht auf unsere Stimme, ein Prasser und Säufer.“**
 Die Verbindung (זוֹלֵל וְסֹבֵא) kennt auch Spr 23,20–21: Wer Wein säuft und Fleisch verschlingt, endet in Lumpen.

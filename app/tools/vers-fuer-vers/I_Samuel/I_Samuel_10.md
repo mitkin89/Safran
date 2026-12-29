@@ -1,6 +1,6 @@
 # 1 Schmuel 10 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); A. Bazak; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Schmuel salbt Schaul heimlich und kündigt ihm drei Zeichen an (V. 1–8). Sie treffen noch am selben Tag ein, und Schaul gerät mitten unter die Propheten (V. 9–13). Zu Hause verschweigt er, dass er König werden soll (V. 14–16). Dann ruft Schmuel das Volk nach Mizpa. Das Los fällt auf Schaul, aber der hat sich versteckt (V. 17–24). Die einen jubeln und begleiten ihn, die anderen spotten (V. 25–27).
 
@@ -275,6 +275,7 @@ Aus dem Versteck kommt der größte Mann im Land. Schon bei seinem ersten Auftri
   - Weil es still war: So stellt Bazak es sich vor. Man hatte einen König hinter dem Gepäck hervorgezogen, und er stand wohl verlegen da. Die Leute waren sprachlos. Erst nach Schmuels Worten jubeln sie.
   - Werbung: So nennt es Alter. Schmuel zeigt auf den stattlichen Mann und lässt das Gepäck vergessen.
 - *Hat Schmuel sich vom Aussehen täuschen lassen?* Als er später Davids ältesten Bruder sieht, denkt er wieder: Das ist er! Gott antwortet: „Schau nicht auf sein Aussehen und seinen hohen Wuchs“, *gewoah komato* (גְּבֹהַּ קוֹמָתוֹ, 16,7). Leibtag sieht die beiden Szenen aufeinander bezogen. Alter fragt sogar, ob Schmuel seine eigene Wahl für Gottes Wahl hielt. Der Text sagt allerdings mehrmals, dass Gott Schaul bestimmte (9,16–17; 10,22).
+- *Woran erkennt man, wen Gott erwählt?* Die Tora verlangt einen König, „den der Ewige erwählt“ (יִבְחַר, Dtn 17,15), und erklärt nicht, wie man das erfährt. Schmuel gebraucht hier dasselbe Verb, „erwählt“ (בָּחַר). Ebenso wird es sein, wenn er unter den Söhnen Jischais sucht (16,8–10). J. Milgrom und J. H. Tigay (bei J. Berman) schließen daraus: Gottes Wahl wird durch einen Propheten bekannt. Für Berman hat das Folgen. Der König verdankt sein Amt auch dem Wort eines anderen, und der Prophet wird zum Gegengewicht seiner Macht. Allein entscheidet aber auch der Prophet nicht, denn nach der Tora muss das Volk den König wollen und einsetzen (Dtn 17,14–15).
 - *„Es lebe der König“:* *Jechi ha-melech* (יְחִי הַמֶּלֶךְ) steht hier zum ersten Mal. So ruft man später auch bei Schlomo (1 Kön 1,39; Daʿat Mikra). Und zum ersten Mal in dieser Geschichte heißt Schaul offen *melech* (מֶלֶךְ), „König“.
 - *Eine Lesart:* Statt „sie jubelten“, *wa-jariu* (וַיָּרִעוּ), hat die Septuaginta „sie erkannten“ (ἔγνωσαν), etwa *wa-jedeu* (וַיֵּדְעוּ, wie in 4,6). Im Hebräischen unterscheiden sich die beiden Verben kaum, denn die Buchstaben R (ר) und D (ד) sehen fast gleich aus. Demnach hätten die Leute eingesehen, dass Schmuel recht hat.
 

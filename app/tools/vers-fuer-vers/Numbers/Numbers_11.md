@@ -1,6 +1,6 @@
 # Bamidbar 11 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zehn Kapitel lang wurde der Aufbruch vorbereitet, und in 10,35–36 stand Mosches Ruf an die Lade. Mit dem nächsten Satz kippt alles. In Tavera brennt Feuer im Lager (V. 1–3). Dann verlangt das Volk Fleisch und verachtet das Manna (V. 4–9). Mosche bricht unter seiner Last fast zusammen (V. 10–15). Gott gibt zwei Antworten, siebzig Helfer für Mosche und Fleisch für das Volk (V. 16–23), und beide treffen ein: Der Geist kommt auf die Ältesten (V. 24–30), der Wind bringt die Wachteln und mit ihnen den Tod (V. 31–35).
 
@@ -128,6 +128,12 @@ Auch Elijahu wünscht sich in der Wüste den Tod (1 Kön 19,4), und Milgrom sieh
 **16 Der Ewige sagt: „Versammle mir siebzig Männer von den Ältesten Israels, die du als Älteste und Aufseher des Volkes kennst, und bring sie zum Zelt der Begegnung.“**
 Gott antwortet zuerst Mosche und dann dem Volk. Bei den Ältesten geht er auf die Bitte ein. Auch das Volk bekommt sein Fleisch, aber Gott wendet sich dabei von ihm ab, und das Essen wird zur Strafe (Daʿat Mikra).
 - *Wen soll Mosche wählen?* Männer, die schon führen. Darauf legt Leibtag Gewicht. Mosche erreicht das Volk nicht, aber er kann vielleicht siebzig begeistern, die ihre Leute und deren Sprache kennen, und diese dann das Volk. Dieselbe Hoffnung steht nach Leibtag hinter den zwölf Kundschaftern (Kap. 13): Auch sie sind angesehene Männer ihrer Stämme, und dort scheitert sie endgültig. Die „Aufseher“ (שֹׁטְרִים) sind für den Midrasch (bei Raschi) und Daʿat Mikra jene, die sich in Ägypten für ihre Brüder schlagen ließen (Ex 5,14). Wer damals mitlitt, soll jetzt mitführen. Der Netziv liest drei Eigenschaften heraus: Größe vor Gott, Ansehen beim Volk und die Fähigkeit, sich durchzusetzen.
+- *Wie wurde Israel in der Wüste regiert?* Durch die Häupter seiner Stämme und Sippen. J. Berman stellt zusammen, was die Ältesten und die Fürsten (נְשִׂיאִים) alles tun.
+  - Sie vermitteln: Die Ältesten bringen Mosches Worte zum Volk (Ex 3,16; 12,21).
+  - Sie vertreten das Volk am Heiligtum (7,2; Lev 9,1).
+  - Sie verwalten: Fürsten zählen das Volk (1,4–16) und verteilen später das Land (34,16–29). Die siebzig Ältesten hier tragen mit an der Führung.
+  - Warum das gut hielt: Wer in der Sippe älter wird, steigt von selbst auf. Er muss sich gegen niemanden auflehnen. Berman fällt auf, dass die Tora von keinem Streit um die Führung eines Stammes erzählt, während man sich gegen Mosche und Aharon immer wieder auflehnt.
+  - Was sich ändert: Für das Leben im Land setzt Dewarim andere Akzente. Das Wort „Fürst“ (נָשִׂיא) kommt dort gar nicht vor. Das Volk setzt sich Richter ein, und die Ältesten haben nur noch wenige feste Aufgaben (siehe zu Dtn 16,18 und 21,19).
 - *Gab es nicht schon Richter (Ex 18)?*
   - Es geht um etwas anderes: So Leibtag. Jitro riet zu Männern, die Recht sprechen und Gottes Gesetz lehren, und Mosche sollte sie selbst aussuchen. Hier rät Gott, und es geht um die Klagen des Volkes. Auf unser Kapitel, nicht auf Jitro, blicke darum Dtn 1,9–15 zurück. Die Hauptfrage steht bei Exodus 18,24–26.
   - Die Not ist dieselbe: Alter hört in Mosches Wort von der Last (מַשָּׂא) einen Anklang an Ex 18. Auch dort ist die Aufgabe für einen allein zu schwer.

@@ -1,6 +1,6 @@
 # Wajikra 27 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel regelt, was Menschen dem Heiligtum geloben oder weihen und was sie davon wieder auslösen, also zurückkaufen dürfen. Milgrom findet darin eine einfache Regel: Opfertiere sind unauslösbar, weil sie auf den Altar gehören; unreine Tiere, Häuser, Felder und Feldfrüchte sind auslösbar, sofern sie nicht als „Bann“ (חֵרֶם) geweiht wurden (V. 28). Weil Segen und Fluch in Kap. 26 mit ihrer Unterschrift (26,46) schon wie ein Schluss wirken, sehen Hoffmann, Alter und Milgrom in Kap. 27 einen Anhang.
 - *Warum steht das Kapitel am Ende?* Mehrere Gründe werden genannt:
@@ -122,6 +122,10 @@ Hier geht es um ein Todesurteil. Kein Einzelner verhängt es, sondern das Volk, 
 
 **31 Wer seinen Zehnten auslöst, zahlt ein Fünftel mehr.**
 Das gilt nur für den Eigentümer (Hoffmann). Nach der Deutung auf den zweiten Zehnten bringt er das Geld statt der Früchte nach Jerusalem und kauft dort Speisen (Dtn 14,24–26; Daʿat Mikra). Milgrom wendet ein: Wer auslöst, will die Sache selbst zurück, und Dtn 14 nennt keinen Aufschlag. Für Daʿat Mikra ist gerade der Aufschlag das Neue, das unser Vers zu Dtn 14 hinzufügt.
+- *Und wenn jemand den Zehnten nicht zahlt?* Eine Strafe nennt die Tora nicht. J. Berman hält babylonische Urkunden daneben, die Milgrom gesammelt hat.
+  - Ein Schuldner musste dem Tempel seine Kinder überlassen, bis die Schuld abgearbeitet war.
+  - Im 6. Jh. v. mussten Säumige ihr Land verpfänden, jemanden aus dem Haus in Dienst geben oder später mit Zinsen zahlen.
+  - Was machte der Tempel mit dem Überschuss? Er verlieh ihn, und zwar zu hohen Zinsen.
 
 **32 Jedes zehnte Tier von Rindern und Kleinvieh, das unter dem Hirtenstab hindurchgeht, ist heilig.**
 Die Mischna beschreibt das Zählen: Die Jungtiere verlassen einzeln durch eine enge Öffnung den Pferch, und jedes zehnte wird rot gekennzeichnet (Hoffmann, Daʿat Mikra, Milgrom). Nach dem Talmud stehen die Muttertiere draußen und locken die Jungen durch ihr Rufen (Milgrom). Das Bild vom Zählen unter dem Stab (תַּחַת הַשָּׁבֶט) gebrauchen auch Jer 33,13 und Ez 20,37 (Hoffmann, Daʿat Mikra).

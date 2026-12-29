@@ -1,6 +1,6 @@
 # Bamidbar 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. Milgrom; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Sforno; R. Alter; Olam ha-Tanach; K. A. Kitchen; M. Leibtag (Vorträge); J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 In den Steppen Moabs wird Israel zum zweiten Mal gezählt: die Stämme nach ihren Sippen (V. 1–51) und zuletzt die Leviten (V. 57–62). Dazwischen steht, wozu die Zahlen dienen, nämlich um das Land zu verteilen (V. 52–56). Am Schluss heißt es, dass von den Männern der ersten Zählung nur noch Kalew und Jehoschua leben (V. 63–65). Zwei Zählungen rahmen so die Wüstenzeit (Milgrom, Alter). Auf die erste folgte die Ordnung des Lagers, darum ging es um Stämme; auf die zweite folgt das Erbe, darum geht es um Sippen (Milgrom). Für Leibtag beginnt hier der dritte Teil des Buches: Eine neue Generation macht sich bereit, und von ihr wird kein Scheitern mehr erzählt. Umstritten ist, warum die Zählung gerade hier steht und wie sich eine Verteilung nach Größe mit einer durch das Los verträgt.
 
@@ -117,6 +117,13 @@ Die vier Sippen stimmen mit Gen 46,24 überein. Der Stamm hat 8.000 Männer weni
 
 **51 Zusammen sind es 601.730.**
 Nach vierzig Jahren und dem Tod einer ganzen Generation fehlen nur 1.820 Mann. Für Daʿat Mikra ist das kein Zufall. Gezählt ist nicht die Bevölkerung, sondern das Heer, und dessen Stärke von sechshunderttausend war wohl eine feste Größe. Alter spricht von einer überlieferten runden Zahl, die auch hier nur wenig überschritten wird.
+- *Zeigen die Zahlen, wie die Stämme dastehen?* J. Berman hält sie nicht für Kopfzahlen, sondern für Zeichen von Rang (zu den Gründen siehe 1,20–46). Er stellt sie neben Jaakows Segen (Gen 49).
+  - Oben stehen die am höchsten Gesegneten: Jehuda hat 76.500. Josef kommt mit Menasche und Efrajim auf 85.200. Kein anderer erreicht 65.000.
+  - Unten stehen zwei, die Jaakow tadelte: Schimon mit 22.200 und Levi mit 23.000.
+  - Reuwen, der dritte Getadelte, hat 43.730, fast doppelt so viel wie Schimon. Dem Erstgeborenen steht ein doppelter Anteil zu. Berman liest: Reuwen behält ihn, aber gemessen am kleinsten Stamm.
+  - Warum fällt Schimon so tief, und warum wächst Menasche so stark? Den Grund nennt die Tora nicht. Berman verweist auf die Erzählungen. Aus Schimon kam Simri (25,14), aus Menasche kommen die Töchter Zelofchads (27,1–7) und Jaïr, der Dörfer erobert (32,41). Vielleicht wird der eine Stamm in der Zahl herabgesetzt und der andere erhöht.
+  - Wo es nicht glatt aufgeht: Rechnet man nach, so ist Gad mit 40.500 noch kleiner als Reuwen, obwohl Jaakow ihn nicht tadelt. Und Levi ist anders gezählt, nämlich ab einem Monat (V. 62). Darauf geht Berman nicht ein.
+  - Wie sicher ist sich Berman? Er bietet es als Möglichkeit an. Selbst wenn sie nicht überzeugt, bleibt für ihn bestehen, dass die Tora an anderen Stellen von einem kleinen Volk spricht (zu Ex 12,37).
 
 **52–54 „An diese soll das Land als Erbe verteilt werden nach der Zahl der Namen. Dem Großen gib viel, dem Kleinen wenig, jedem nach seinen Gemusterten.“**
 „Diese“ (לָאֵלֶּה) sind die eben Gezählten. Wer erst während der Eroberung zwanzig wird, erhält nach Raschi (bei Milgrom) keinen eigenen Teil.
