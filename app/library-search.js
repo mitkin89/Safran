@@ -92,17 +92,20 @@ window.LibrarySearch = (() => {
       $('#sMode').value = sModeSel[slot];
       const m = $('#sMode').value, cc = isConcordance();
       $('#sMode').disabled = false; $('#sMode').closest('label').hidden = false;
-      $('#sAdv').hidden = cc;
+      $('#sAdv').hidden = cc; $('#sWordModeRow').hidden = cc;
       $('#sWordMode option[value="prefix"]').disabled = slot !== 'he';
       $('#sWordMode option[value="prefix"]').hidden = slot !== 'he';
       if (slot !== 'he' && $('#sWordMode').value === 'prefix') $('#sWordMode').value = 'exact';
+      const wm = $('#sWordMode').value;
+      for (const b of $('#sWordModeRow').querySelectorAll('[data-wm]')) { b.setAttribute('aria-pressed', String(b.dataset.wm === wm)); b.hidden = b.dataset.wm === 'prefix' && slot !== 'he'; }
+      $('#sWordModeEx').textContent = wm === 'part' ? (slot === 'he' ? I18N.t('z. B. {} auch in {}', 'מלך', 'מלכות') : I18N.t('z. B. {} auch in {}', I18N.t('Licht'), I18N.t('Lichter'))) : wm === 'prefix' ? I18N.t('z. B. {} auch in {}', 'מלך', 'והמלך') : '';
       const exactLemma = m === 'lemma' && concordanceLemma;
       $('#sHint').textContent = m === 'root'
         ? I18N.t('Wurzelsuche nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon (Westminster).')
         : exactLemma ? I18N.t('Belege für das ausgewählte Lemma (Strong {}).', exactLemma)
         : m === 'lemma' ? I18N.t('Lemma-Suche: nur Fassungen mit nutzbaren Lemma-Zuordnungen und nur belegte Lemmata. Für andere Werke die Wortformsuche verwenden.')
-        : I18N.t('Wortformsuche in den rechts ausgewählten Werken. Erweiterte Optionen erlauben Vorsilben, Wortteile und Wortfolgen.');
-      const act = +$('#sOrd').checked + +$('#sFuzzy').checked + +!$('#sWlc').checked + +(+$('#sDist').value !== 10) + +($('#sWordMode').value !== 'exact');
+        : I18N.t('Wortformsuche in den rechts ausgewählten Werken. Mehrere Wörter: Abstand und Reihenfolge unter „Erweitert“.');
+      const act = +$('#sOrd').checked + +$('#sFuzzy').checked + +!$('#sWlc').checked + +(+$('#sDist').value !== 10);
       $('#sAdvN').textContent = act ? ' ' + I18N.t('({#} aktiv)', act) : '';
     }
     O.onSearchProgress(p => {
@@ -474,6 +477,11 @@ window.LibrarySearch = (() => {
         b.onclick = () => { const f = $('#sq'); f.value = f.value.split(/\s+/).filter(Boolean).map(w => res.names.some(x => w.toLowerCase().includes(x.w.toLowerCase())) && !/["„“”]/.test(w) ? `"${w}"` : w).join(' '); manualFind(); };
         p.append(b); $('#sInfo').append(p);
       }
+      if (!syntax && !cc && !gram && sp.exact && !sp.fuzzy && !res.cancelled && !onlyTitle && !/[*?"„“”]/.test(q)) { // nur ganze Wörter gesucht: mit einem Klick auch in Wortteilen
+        const p = document.createElement('span'), b = document.createElement('button');
+        p.className = 'sNames'; p.textContent = ' · '; b.type = 'button'; b.className = 'apMoreB'; b.id = 'sPartOn'; b.textContent = I18N.t('Auch in Wortteilen suchen');
+        b.onclick = () => setWordMode('part'); p.append(b); $('#sInfo').append(p);
+      }
       if (res.concordance) $('#sLemmaCoverage').innerHTML = concordanceCoverageHtml(res);
       sSumState = { res, onlyTitle, n: 40 };
       renderSum();
@@ -603,6 +611,9 @@ window.LibrarySearch = (() => {
       sRefresh(); renderSearchSaved();
     });
     $('#sAdv').addEventListener('change', sRefresh);
+    // Genau dieses Wort / mit Vorsilben / auch Wortteile: sichtbar unter dem Suchfeld; steht schon ein Ergebnis da, wird gleich neu gesucht
+    function setWordMode(m) { $('#sWordMode').value = m; sRefresh(); if (sSumState && $('#sq').value.trim()) manualFind(); }
+    $('#sWordModeRow').addEventListener('click', e => { const b = e.target.closest('[data-wm]'); if (b && b.dataset.wm !== $('#sWordMode').value) setWordMode(b.dataset.wm); });
     // „Erweitert“: auf-/zugeklappt merken
     try { $('#sAdv').open = localStorage.getItem('searchAdvOpen') === '1'; } catch { /* egal */ }
     $('#sAdv').addEventListener('toggle', e => { if (e.target.id === 'sAdv') try { localStorage.setItem('searchAdvOpen', e.target.open ? '1' : '0'); } catch { /* egal */ } });

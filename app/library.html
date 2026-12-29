@@ -155,15 +155,16 @@
         </select></label>
         <label id="sConcordanceCrossLabel"><input type="checkbox" id="sConcordanceCross"> Sprachübergreifende Entsprechungen</label>
       </div>
+      <div id="sWordModeRow" role="group" aria-labelledby="sWordModeLabel">
+        <span id="sWordModeLabel">Gesucht wird</span>
+        <button type="button" data-wm="exact" aria-pressed="true">Genau dieses Wort</button><button type="button" data-wm="prefix" aria-pressed="false">Wort mit Vorsilben</button><button type="button" data-wm="part" aria-pressed="false">Auch Wortteile</button>
+        <small id="sWordModeEx" class="muted"></small>
+        <select id="sWordMode" hidden aria-hidden="true" tabindex="-1"><option value="exact"></option><option value="prefix"></option><option value="part"></option></select>
+      </div>
       <p id="sHint" class="muted"></p>
       <details id="sAdv">
         <summary>Erweitert<span id="sAdvN"></span></summary>
         <div class="bar" id="advBar">
-          <label id="sWordModeLabel">Wortform-Abgleich <select id="sWordMode">
-            <option value="exact">Genau dieses Wort</option>
-            <option value="prefix">Wort mit Vorsilben</option>
-            <option value="part">Auch Wortteile</option>
-          </select></label>
           <label title="Gilt, wenn mehrere Wörter im Suchfeld stehen">Abstand <select id="sDist" title="Wie weit dürfen die Wörter höchstens auseinander stehen? Gezählt werden die Wörter dazwischen, innerhalb eines Verses bzw. Absatzes.">
             <option value="-1">beliebig im Vers</option>
             <option value="0">direkt nebeneinander</option>
