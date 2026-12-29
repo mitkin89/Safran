@@ -172,7 +172,7 @@ Herrschaft, Korn und Wein sind vergeben. In „Was kann ich für dich tun, mein 
 - *Was bewirken die Tränen?* Daʿat Mikra führt Awraham, den Sohn des Maimonides, an: Esaw weint nicht mehr aus Zorn, sondern aus Kummer, und das bringt ihm doch noch einen Segen ein.
 - *Warum lässt uns die Tora mit Esaw fühlen?* Sonst verrät sie wenig über Gefühle. Hier hören wir den Schrei, die Bitte, die Ratlosigkeit des Vaters und das Weinen. J. Sacks kennt in der Tora nur eine Szene, die ähnlich nahegeht: Hagar, die in der Wüste die Stimme erhebt und um Jischmael weint (siehe zu 21,16). Beide Male gilt das Mitgefühl denen, die den Bund nicht weitertragen.
   - Sacks sieht darin Absicht. Einer wird erwählt, und der andere ist damit nicht verstoßen. Esaw bekommt seine eigene Zusage (V. 39–40), sein eigenes Land, das Israel nicht antasten darf (Dtn 2,5), und Könige (36,31). „Verabscheue den Edomiter nicht, denn er ist dein Bruder“, gebietet die Tora später (Dtn 23,8).
-  - Andersgläubige Ausleger bezogen die Zwillinge auf sich und die Juden: Der Jüngere sei die Kirche, der verstoßene Ältere das jüdische Volk. Die Erzählung gibt das nicht her. Israel ist hier Jaakow, und nicht einmal Esaw wird von Gott verstoßen.
+  - Christliche Ausleger bezogen die Zwillinge auf sich und die Juden: Der Jüngere sei die Kirche, der verstoßene Ältere das jüdische Volk. Die Erzählung gibt das nicht her. Israel ist hier Jaakow, und nicht einmal Esaw wird von Gott verstoßen.
 
 **39 Jizchak spricht von fruchtbarem Boden und Tau.**
 Das Wort „Segen“ (בְּרָכָה) fällt nicht, und Gott wird nicht genannt (Daʿat Mikra). Daʿat Mikra findet dennoch fünf Teile: guten Boden, Tau, das Leben vom Schwert, den Dienst am Bruder und den Rat, wie er davon loskommt.

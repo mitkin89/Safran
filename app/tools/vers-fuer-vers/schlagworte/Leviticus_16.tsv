@@ -37,6 +37,9 @@ a976a7705b	kult
 5136aa27ad	orient
 ed13c7bc66	
 4d1738e392	kult
+08ee5b7f62	midrasch,sprache
+a96a780829	person
+fc76862d42	ethik
 d46eb371e8	ethik
 9930226dac	
 d7b083001e	
@@ -91,6 +94,7 @@ dd9533f016
 456e96c3ad	halacha
 c4f13161fb	kult,sprache
 8f15b55291	ethik,frage
+dd52a16c9e	ethik,kult
 a191065e8d	sprache
 a1a2e6edb6	orient,tradition
 af28b29010	orient
@@ -122,6 +126,10 @@ f7cf8fd1d9	aufbau
 fdb7eaafb4	ethik
 cfbb2e6cb7	ethik,midrasch
 cd8840e900	ethik,halacha,midrasch
+dbc1af7156	sprache,kult
+c6c7e847a4	ethik
+24c9681a6a	ethik
+06c2bcaa13	kult
 02929caa4a	ethik
 f739389afd	halacha
 078bec928b	aufbau

@@ -56,6 +56,12 @@ c78938c131	aufbau,orient
 16be258789	orient,tradition
 7cf93f9bbd	ethik
 ffd34e569f	person
+164411afbc	person,midrasch
+b54e753d14	ethik
+ea988e1c62	ethik
+be4ec07a39	sprache
+bcb6b33be6	ethik
+f415a4e0a4	midrasch
 f7d7da0364	aufbau
 40f758bf0b	
 5b041a225c	
@@ -164,7 +170,7 @@ f2f9a01687
 ef58148056	
 081f166aff	ort
 1c702abfe4	sprache
-7e97bce84d	sprache,ethik,antwort
+885c9c88dd	sprache,ethik,antwort
 012e014c69	ethik,antwort,frage
 8811fcd95d	ethik
 6c3f98f62e	

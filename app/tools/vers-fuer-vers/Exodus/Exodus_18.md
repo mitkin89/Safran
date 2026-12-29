@@ -1,6 +1,6 @@
 # Schemot 18 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge); Z. Grumet; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; M. Leibtag (Vorträge); Z. Grumet; J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jitro, Mosches Schwiegervater, kommt zum Gottesberg. Am ersten Tag bringt er Mosche dessen Familie, hört vom Auszug, preist den Ewigen und feiert ein Opfermahl mit den Ältesten (V. 1–12). Am zweiten Tag sieht er, wie Mosche allein Recht spricht, und rät ihm, Richter einzusetzen (V. 13–27). Cassuto liest das Kapitel als Vorspiel zur Offenbarung: Ein angesehener Mann aus einem anderen Volk begrüßt Israel im Kreis der Völker, gleich danach wird Israel zum besonderen Volk Gottes berufen (19,5–6). Für Propp schließt das Kapitel eine Lücke. Israel kann sich jetzt verteidigen, hat aber noch keine geordnete Rechtspflege; danach fehlen nur noch die Gesetze selbst. Auch Daʿat Mikra sieht darin eine Bedingung: Ein Volk muss erst gerecht miteinander leben, bevor es die Tora empfangen kann. Die große Streitfrage ist, ob Jitro vor oder nach der Offenbarung am Sinai kam (V. 5).
 
@@ -122,6 +122,7 @@ Er begründet, warum es ohne ihn nicht geht: Die Menschen wollen eine Antwort vo
 
 **17–18 „Es ist nicht gut, was du tust. Du wirst dich aufreiben, du und das Volk.“**
 Das hebräische Wort (נָבֹל תִּבֹּל) bedeutet „welken“ (Alter, Hoffmann, Daʿat Mikra). Mosche könnte einwenden, dass er sich gern für sein Volk aufopfert. Darum fügt Jitro hinzu, dass auch das Volk leidet; so hilft das Opfer niemandem (Daʿat Mikra). „Zu schwer für dich“ (כָבֵד מִמְּךָ): Ähnlich klagt Mosche später selbst (Num 11,14).
+- *Wo sagt die Tora noch „nicht gut“ (לֹא־טוֹב)?* Nur ein einziges Mal: „Es ist nicht gut, dass der Mensch allein ist“ (Gen 2,18). J. Sacks stellt beide Sätze nebeneinander, denn beide Male geht es ums Alleinsein. Der Mensch soll nicht allein leben, und er soll auch nicht allein führen.
 
 **19–20 Mosche soll das Volk vor Gott vertreten und es den rechten Weg lehren.**
 Zuerst bestätigt Jitro, was Mosche behalten soll, und erst danach kommt das Neue. Daʿat Mikra lobt diese Höflichkeit. Sarna vergleicht ihn mit Josef: Was dieser für den Pharao war, ein Ratgeber für die Verwaltung, das ist Jitro für Mosche.
@@ -147,6 +148,10 @@ Nun findet jeder zu jeder Zeit einen Richter (Hoffmann, Daʿat Mikra). Das Geric
 **23 „Tust du das und gebietet es dir Gott, so kannst du bestehen, und das ganze Volk kommt in Frieden an seinen Ort.“**
 - *Was heißt „gebietet es dir Gott“ (וְצִוְּךָ אֱלֹהִים)?* Jitro stellt seinen Rat unter Gottes Zustimmung (Cassuto, Propp). Luzzatto versteht es anders: Dann hast du die Kraft zu tun, was Gott dir künftig befiehlt.
 - *Welcher Ort (עַל־מְקֹמוֹ)?* Das eigene Zelt, in das man ohne ungelösten Streit zurückkehrt (Alter; Hoffmann an erster Stelle; ähnlich Daʿat Mikra). Der nächste zuständige Richter, zu dem man ohne Gedränge gelangt (Luzzatto, ähnlich Cassuto). Oder das verheißene Land (Propp; Hoffmann und Daʿat Mikra als andere Möglichkeit). Sarna erwägt einen weiteren Sinn: Gute Gerichte sichern den Frieden im Volk.
+- *Warum kommt gerade so Frieden ins Volk?* Erschöpft war ja vor allem Mosche. Was haben die anderen davon, wenn ein Geringerer sie richtet? J. Sacks gibt die überraschende Antwort des Netziv wieder (Harchev Davar zu unserem Vers).
+  - *Recht oder Vergleich:* Der Talmud (Sanhedrin 6b) kennt zwei Wege. Beim Urteil gewinnt einer, und der andere verliert. Beim Vergleich geben beide nach und können danach miteinander leben. Rabbi Jehoschua ben Korcha hält den Vergleich sogar für geboten. Er ist aber nur erlaubt, solange der Richter noch nicht weiß, wer recht hat.
+  - *Mosches Grenze:* Von Mosche heißt es dort, er habe auf dem strengen Recht bestanden. Der Netziv erklärt, warum: Mosche durchschaute einen Fall sofort. Damit war ihm der Weg zum Vergleich versperrt.
+  - *Der Vorzug der anderen:* Gewöhnliche Richter brauchen länger. Sie müssen beide Seiten geduldig anhören, und in dieser Zeit können sie vermitteln. Sacks folgert: Auch der größte Prophet kann nicht alles, was ein Volk braucht.
 
 **24–26 Mosche hört auf seinen Schwiegervater und setzt die Richter ein.**
 Mosche nimmt den Rat eines Außenstehenden an, ohne gekränkt zu sein. Auch der Größte kann ein Volk nicht allein führen (Daʿat Mikra). Daʿat Mikra zieht daraus eine Lehre für später: Israel darf Gutes auch von den Weisen anderer Völker lernen. Mosche kannte die Weisheit Ägyptens und lernte von einem Priester aus Midian, wie man ein Volk verwaltet; erst dann empfing er die Tora.

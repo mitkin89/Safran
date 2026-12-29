@@ -1,6 +1,6 @@
 # Schemot 22 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; U. Cassuto; Daʿat Mikra; S. D. Luzzatto; R. Alter; Olam ha-Tanach; N. M. Sarna; W. H. C. Propp; K. A. Kitchen; M. Leibtag (Vorträge); Z. Grumet; J. Berman; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel führt die Rechtssätze aus Kap. 21 weiter und schlägt in der Mitte einen anderen Ton an. Zuerst geht es um Eigentum: Diebstahl und Einbruch (V. 1–3), Schaden durch Vieh und Feuer (V. 4–5), anvertrautes und geliehenes Gut (V. 6–14), Verführung (V. 15–16). „Erstatten“ (שִׁלֵּם) ist hier das Leitwort; es steht in V. 2–14 vierzehnmal. Dann folgen drei todeswürdige Vergehen (V. 17–19), der Schutz der Schwachen (V. 20–26) und die Ehrfurcht vor Gott, Obrigkeit und dem eigenen Rang als heiliges Volk (V. 27–30).
 
@@ -180,6 +180,9 @@ Der Fremde hat keine Verwandten, die für ihn eintreten (Luzzatto, Propp), und k
   - Mitgefühl: Wer selbst gelitten hat, fühlt mit dem Leidenden. So Cassuto, Daʿat Mikra und Luzzatto mit Mendelssohn. Luzzatto entwickelt daraus einen Grundgedanken der Tora: Sie stützt ihre Gebote auf zwei Pfeiler, auf Lohn und Strafe durch Gott und auf das Mitleid, das jedem Menschen angeboren ist. Dieses kann durch Übung wachsen oder verkümmern, und viele Gebote sollen es stärken.
   - Warnung: Gott hat damals die Unterdrücker gestraft und wird es wieder tun. So Ramban (bei Daʿat Mikra und Propp).
   - Beschämung (תוֹנֶה): Verspotte den Fremden nicht, er könnte dasselbe über deine Herkunft sagen. So Raschi (bei Daʿat Mikra).
+- *Womit kränkt man einen Fremden?* Der Talmud (Bava Mezia 58b; bei J. Sacks) nennt ein Beispiel. Zu einem, dessen Eltern sich Israel angeschlossen haben, soll man nicht sagen: Denk daran, was deine Vorfahren getan haben!
+  - *Warum wiegt das schwerer als Betrug?* Betrug trifft das Geld, sagt Rabbi Elasar, ein solches Wort den Menschen selbst. Und Geld kann man zurückgeben, ergänzt Rabbi Schmuel bar Nachmani, ein Wort nicht. Sacks fügt hinzu: Wer fremd ist, weiß ohnehin, dass er nicht von Anfang an dazugehört. Darum tut es ihm besonders weh, wenn man ihn daran erinnert.
+  - *Woher kommt solcher Hochmut?* Nach Chajim ibn Attar (Or ha-Chajim; bei Sacks) vielleicht gerade daraus, dass Israel sich als Volk der Väter heilig weiß und auf andere herabsieht. Dagegen steht der Schluss des Verses: Denkt daran, wie tief ihr selbst in Ägypten gesunken wart.
 - Nach dem Talmud (bei Propp) kommt kein Gebot in der Tora so oft vor wie das gerechte Verhalten gegen Fremde: sechsunddreißigmal.
 - *Mitleid oder Pflicht?* Beides, sagt Sarna. In V. 20–26 stellt Gott Fremde, Witwen, Waisen und Arme unter seinen Schutz. Wer sie quält, verstößt daher auch gegen Gott. Der Wechsel zwischen „du“ und „ihr“ nimmt den Einzelnen und die Gesellschaft gleichermaßen in die Verantwortung.
 

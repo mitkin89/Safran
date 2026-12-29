@@ -1,6 +1,6 @@
 # Wajikra 26 – Zusammenfassung aus Kommentaren
 
-Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: D. Z. Hoffmann; S. D. Luzzatto; Daʿat Mikra; R. Alter; Olam ha-Tanach; J. Milgrom; M. Leibtag (Vorträge); K. A. Kitchen; J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Kapitel 26 stellt Israel vor Segen und Fluch und schließt damit den Bund vom Sinai ab. Mit Kapitel 25 bildet es eine einzige Gottesrede (Daʿat Mikra, Milgrom, Leibtag). Das Wort „Bund“ (בְּרִית) steht hier achtmal (Daʿat Mikra, Leibtag). Leibtag verweist auf eine Lehre Rabbi Jischmaels, nach der das „Buch des Bundes“ (Ex 24,7) eben diese Kapitel enthielt. Auch Daʿat Mikra sieht in Kap. 25–26 den Schluss dieses Buches: Die Gesetzesreihe in Ex 20–23 endet ohne Unterschrift, unser Kapitel hat sie (V. 46), und Dtn 28,69 setzt voraus, dass schon der Bund am Horeb mit Segen und Fluch schloss. Hoffmann und Milgrom zählen fünf Segnungen und fünf Stufen des Fluches. Die Strafen steigern sich nur, wenn das Volk nicht umkehrt; sie sollen es erziehen, und am Ende steht der Trost.
 - *Zum Hintergrund:* Segen und Fluch am Ende eines Rechtstextes kennt auch der Alte Orient, etwa Hammurabi (Hoffmann, Milgrom). Dort werden die Götter gebeten zu handeln, hier sagt Gott selbst, was er tun wird (Milgrom).
@@ -168,6 +168,11 @@ Der Vers schließt an V. 33 an und beschreibt die Verbannten (Hoffmann, Milgrom)
 
 **37 Auf der Flucht stolpert einer über den anderen, und niemand hält dem Feind stand.**
 In der Panik achtet keiner auf den anderen (Daʿat Mikra). Die Weisen lesen auch: Einer strauchelt durch die Schuld seines Bruders (אִישׁ־בְּאָחִיו), denn in Israel bürgt jeder für den anderen (Daʿat Mikra). Das Wort für „Standhalten“ (תְּקוּמָה) ist mit „aufrecht“ (קוֹמְמִיּוּת) in V. 13 verwandt und nimmt den Schluss des Segens zurück (Hoffmann, Alter, Milgrom).
+- *Warum lernen die Weisen gerade hier, dass in Israel jeder für den anderen bürgt?* Der Vers beschreibt ja Menschen auf der Flucht, die übereinander fallen. Dass ein Volk gemeinsam leidet und gedeiht, steht anderswo deutlicher (etwa Dtn 11,13–17). J. Sacks erklärt die Wahl aus der Zeit nach der Zerstörung des Zweiten Tempels.
+  - Im eigenen Land versteht sich die Gemeinschaft von selbst: Regen, Dürre, Krieg und Frieden treffen alle. Was aber verbindet Menschen, die in viele Länder zerstreut sind?
+  - Andere Stellen, die vom gemeinsamen Schicksal reden, setzen nach Sacks das Leben im Land voraus. Diese spricht vom Exil. Hier hinein lesen die Weisen ihre Antwort: Ihr seid noch immer ein Volk, denn der Bund gilt weiter.
+  - Ein Bild dafür: Im Boot bohrt einer ein Loch unter seinem eigenen Sitz und sagt, das gehe die anderen nichts an. Aber das Wasser kommt zu allen (Rabbi Schimon ben Jochai, Wajikra Rabba 4,6).
+  - Büßt man für alles, was andere tun? Der Talmud begrenzt es auf die, die hätten widersprechen können und es nicht taten (Sanhedrin 27b).
 
 **38 Israel geht unter den Völkern verloren, und das Land der Feinde verzehrt es.**
 - *Untergang oder Zerstreuung?* Milgrom versteht „verloren gehen, umherirren“ (אָבַד), weil der nächste Vers noch Überlebende kennt. Daʿat Mikra denkt an den Tod vieler und erwähnt auch das Umherirren. Hoffmann führt Rabbi Akiba an, der den Satz auf die zehn verlorenen Stämme bezieht; sie kehren nach ihm nicht zurück. Rabbi Elieser widerspricht.
@@ -205,6 +210,13 @@ Der Vers unterbricht den Trost noch einmal: Die Erlösung kommt nicht vor der be
 Israel hat Gottes Gesetze verabscheut, aber Gott vergilt nicht mit gleichem Maß (Hoffmann, Milgrom). Der Bund bleibt bestehen, auch wenn das Volk ihn gebrochen hat (Milgrom). Alter hört in der Wiederkehr des Wortes „Bund“ (בְּרִית) am Anfang und am Ende eine Beruhigung: Die Zusage überdauert den Zorn. Milgrom weist damit auch das Urteil zurück, die priesterlichen Gesetze kennten keine göttliche Barmherzigkeit.
 - *Widerspricht das V. 30?* Nein. Es gibt Grade der Verwerfung (Hoffmann). Gott weist das Volk wohl zurück, aber nicht bis zur Vernichtung (Daʿat Mikra). Die Verwerfung soll bessern (Hoffmann).
 - *Kann ein anderes Volk an Israels Stelle treten?* Nein, sagt Or ha-Chajim. Eben darin bestehe der Bund, dass Gott Israel nicht gegen eine andere Nation eintauscht; darum schließt der Vers mit „denn ich bin der Ewige, *ihr* Gott“ (כִּי אֲנִי יְהוָה אֱלֹהֵיהֶם). Ibn Esra hört den Gegensatz: Sie haben den Bund gebrochen, ich breche ihn nicht. Der Sifra fragt, was Israel im Exil denn geblieben sei, da ihm doch alle guten Gaben genommen wurden, und antwortet: die Tora. Ohne sie wäre es von den Völkern nicht zu unterscheiden.
+- *Steht dieser Satz in der Tora allein?* J. Sacks findet in ihr eine ganze Linie: Gott weist zurück, aber nie für immer.
+  - Die Menschheit: Nach der Flut will Gott nicht noch einmal alles Lebende schlagen, obwohl das Herz des Menschen nicht besser geworden ist (Gen 8,21).
+  - Die Brüder, die den Bund nicht erben: Gott hört Jischmaels Stimme (Gen 21,17). Den Edomiter, einen Nachkommen Esaws, soll Israel nicht verabscheuen, „denn er ist dein Bruder“ (כִּי אָחִיךָ הוּא; Dtn 23,8).
+  - Levi: Jaakow verflucht seinen Zorn (Gen 49,7). Aus seinem Stamm kommen Mosche, Aharon und Mirjam.
+  - Israel im Exil: Im Talmud wenden Verbannte ein, ein Herr habe doch keinen Anspruch mehr auf einen Knecht, den er verkauft hat, und ein Mann keinen auf die Frau, von der er geschieden ist. Gott lässt fragen: „Wo ist der Scheidebrief eurer Mutter?“ (אֵי זֶה סֵפֶר כְּרִיתוּת אִמְּכֶם; Jes 50,1; Sanhedrin 105a). Es gibt keinen.
+  - Was folgt daraus? Christen lehrten lange, Gott habe Israel verstoßen und durch die Kirche ersetzt. Aus der Verbannung lässt sich das nach Sacks nicht ableiten, denn gerade von ihr spricht dieser Vers.
+  - Ein Gleichklang: „Verabscheuen“ (גָּעַל) klingt fast wie „lösen“ (גָּאַל) und meint beinahe das Gegenteil. Das eine steht in Kap. 26 fünfmal, das andere in Kap. 25 neunzehnmal und in Kap. 27 zwölfmal. So ist das Kapitel vom Verstoßen von zwei Kapiteln über das Zurückholen umgeben (Sacks).
 
 **45 Gott gedenkt ihnen zugute des Bundes mit den Früheren, die er vor den Augen der Völker aus Ägypten führte.**
 Zum Bund mit den Vätern tritt der Bund vom Sinai (Hoffmann, Milgrom). Die Völker haben den Auszug gesehen; bliebe Israel im Exil, würde Gottes Name entweiht (Hoffmann, Daʿat Mikra). So endet der Fluch wie der Segen (V. 13) mit der Befreiung aus Ägypten (Milgrom).

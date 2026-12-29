@@ -434,6 +434,7 @@ window.MidrashRabbah = (() => {
   }
 
   function contextReader(catalog, readSource) {
+    const bare = k => String(k).replace(/["'״׳]+$/, ''); // schließendes Anführungszeichen am Wort (וְהַטַּף״) gehört nicht zur Form
     // One library read per work in a batch. Keep only the recent passages on this card.
     const pending = new Map(), passages = new Map();
     async function words(hit) {
@@ -465,7 +466,7 @@ window.MidrashRabbah = (() => {
       }
       const tokens = await passages.get(hit.unit);
       const i = hit.token, start = catalog.checks[hit.unit][2] || 0;
-      if (i < start || !tokens?.[i] || !hit.targetForms.includes(tokens[i].key)) return null;
+      if (i < start || !tokens?.[i] || !hit.targetForms.some(f => bare(f) === bare(tokens[i].key))) return null;
       const a = Math.max(start, i - radius), b = Math.min(tokens.length, i + radius + 1);
       const he = tokens.slice(a, b).map(({word}, j) => ({t:word, on:a + j === i}));
       return {he, de:[], before:a > start, after:b < tokens.length, at:{address:catalog.units[hit.unit].slice(1), token:i, from:a, to:b, count:tokens.length}};

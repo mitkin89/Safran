@@ -1,6 +1,6 @@
 # Dewarim 32 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra; J. H. Tigay; S. D. Luzzatto; Ramban; Netziv; Ibn Esra; Raschbam; Sforno; R. Alter; Olam ha-Tanach; M. Leibtag (Vorträge); J. Sacks. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Vor seinem Tod trägt Mosche dem ganzen Volk ein Lied vor. Nach dem ersten Wort heißt es *Haʾasinu* (הַאֲזִינוּ), „Hört hin“. Gott selbst hat es aufschreiben lassen, damit Israel es auswendig lernt (31,19–22). Es soll als Zeuge dienen, wenn das Volk eines Tages untreu wird und Unglück es trifft. Das Lied erzählt darum die Geschichte Israels von ihrem Anfang an und blickt weit über Mosche hinaus. Gott wählt sich ein Volk, trägt es durch die Wüste und gibt ihm ein reiches Land. Satt geworden, vergisst es ihn und läuft neuen Göttern nach. Gott verbirgt sein Angesicht und lässt die Feinde kommen. Vernichten wird er Israel aber nicht. Am Ende hilft er ihm auf und zieht die Feinde zur Rechenschaft. Nach dem Lied mahnt Mosche ein letztes Mal, und noch am selben Tag ruft Gott ihn auf den Berg Nebo.
 
@@ -39,6 +39,7 @@ Größere Zuhörer gibt es nicht. Was nun folgt, geht die ganze Schöpfung an (L
 **2 „Wie Regen ströme meine Lehre, wie Tau riesele meine Rede, wie Schauer auf junges Grün, wie Tropfen auf das Kraut.“**
 Viermal vergleicht Mosche seine Worte mit Wasser, das vom Himmel kommt. Sie sollen in die Hörer eindringen und in ihnen etwas wachsen lassen (Ibn Esra, Luzzatto, ähnlich Tigay). „Lehre“ heißt hier *lekach* (לֶקַח), eigentlich das, was man annimmt. Das Wort gehört in die Sprache der Weisheit (Tigay, Ibn Esra).
 - *Warum Regen und Tau?* Sforno denkt an zwei Arten von Hörern. Wer vorbereitet ist, bekommt einen Strom von Einsicht. Die Übrigen erhalten wenig, aber dieses Wenige tut ihnen gut wie Tau. Der Netziv sieht zwei Weisen des Lernens. Die Mühe um das Recht gleicht dem Platzregen, unter dem sich das Gras erst beugt und dann umso kräftiger wächst. Mahnung und Erzählung gleichen dem Tau, der sanft einzieht.
+- *Macht dieselbe Lehre alle gleich?* So wenig wie der Regen, sagt der Sifre (306). Es ist überall derselbe, und doch bekommt jeder Baum davon seinen eigenen Geschmack, der Weinstock, der Ölbaum und der Feigenbaum. Von den Kräutern werden manche rot, andere grün, schwarz oder weiß. So wachsen aus der einen Tora Bibel, Mischna, Recht und Erzählung, und sie bringt Gelehrte, Aufrechte, Gerechte und Fromme hervor. J. Sacks hört darin eine Antwort auf den Vorwurf, so viele Gebote drückten alle in dieselbe Form. Der Regen macht aus dem Ölbaum keinen Weinstock. Er lässt ihn werden, was in ihm steckt.
 - *Was sind* seʿirim (שְׂעִירִם)*?* Das Wort steht nur hier. Es meint irgendeinen Niederschlag, mehr ist nicht sicher (Alter). Ibn Esra denkt an feinen Regen, andere leiten es vom Sturm ab. Tigay vergleicht ein ugaritisches Wort für aufsteigendes Wasser.
 
 **3 „Denn den Namen des Ewigen rufe ich aus. Gebt unserem Gott die Ehre!“**
@@ -54,6 +55,10 @@ Das ist der erste Hauptsatz des Liedes. Er steht mit Absicht vor allem, was von 
   - Weil er bleibt: So Ibn Esra. Sforno ergänzt: Er ändert sich nicht.
   - Weil er formt: So die Weisen und der Netziv, die im Wort *zur* (צוּר) das Verb „bilden“ (יָצַר) hören. Wer die Welt gestaltet hat, dessen Werk ist ganz. Ibn Esra kennt die Deutung und zieht die erste vor.
 - *Wie kann ein Tun vollkommen sein, das auch zerstört?* Der Netziv erklärt es am Gericht. Nimmt der Richter einem Räuber die Beute ab, so fügt er ihm keinen Schaden zu, er stellt etwas wieder her.
+- *Kann auch Gott vertrauen?* „Gott der Treue“ (אֵל אֱמוּנָה) lässt sich auch „Gott des Vertrauens“ verstehen. Der Sifre (307) sagt dazu: Er vertraute der Welt und erschuf sie. J. Sacks hält das für einen der kühnsten Gedanken der Weisen.
+  - Wieso braucht Gott Vertrauen? Weil er ein Wesen schuf, das Nein sagen kann. Er warnte Kajin vor der Tat, und Kajin tat sie doch (Gen 4,6–8). Freiheit, die bei jedem Missbrauch aufgehoben wird, wäre keine.
+  - Hat sich das Vertrauen gelohnt? Engel hatten von der Erschaffung des Menschen abgeraten (siehe Lev 12,6). Als die Flut kam und Babel gebaut wurde, hielten andere Engel das Gott vor. Er antwortete mit Jes 46,4: Bis ins Alter trage ich euch (Sanhedrin 38b).
+  - Im Lied folgt gleich die Klage über Israels Untreue. Mit dieser Auslegung beginnt sie bei einem Gott, der seinen Geschöpfen etwas zugetraut hat.
 - *Wen nannte man sonst „gerecht und gerade“ (צַדִּיק וְיָשָׁר)?* Den guten König. Mit diesem Wortpaar rühmt eine phönizische Inschrift einen Herrscher vor den heiligen Göttern von Byblos, und die Psalmen beschreiben so den idealen Menschen (Olam ha-Tanach). Hier gilt es Gott.
 
 **5 „Verdarb er sie? Nein, seiner Kinder ist der Makel, ein verkehrtes und verdrehtes Geschlecht.“**
@@ -226,6 +231,10 @@ Dass die Sieger noch ungestraft leben, heißt nicht, dass es vergessen ist (Daʿ
 - *Was liegt da?* Der giftige Wein aus V. 33, den die Feinde trinken werden (Ibn Esra, Ramban, Tigay). Oder ihre überheblichen Reden (Raschbam) oder die Vergeltung selbst (Luzzatto).
 - *Warum wartet Gott?* Bis ihr Maß voll ist, wie bei den Amoritern (Gen 15,16; Ramban, Sforno). Wenn sie dann fallen, sagt nicht, das sei Zufall gewesen (Luzzatto).
 - *Verbietet der Satz, sich selbst zu rächen?* Als Sprichwort wird er oft so gebraucht. Im Lied geht es darum nicht, wendet Tigay ein, denn Israel könnte sich hier gar nicht wehren. „Rache“ (נָקָם) meint außerdem gerechte Vergeltung, wie das Wort „Lohn“ (שִׁלֵּם) daneben zeigt. Samaritanus und Septuaginta haben „für den Tag der Vergeltung“ (ἐν ἡμέρᾳ ἐκδικήσεως, לְיוֹם statt לִי), was gut zu „für die Zeit“ passt.
+- *Spricht hier ein „Gott der Rache“?* Christen haben ihn oft so genannt und ihm einen Gott der Liebe gegenübergestellt. J. Sacks antwortet mit dem Verbot der Rache in derselben Tora (siehe Lev 19,18) und mit unserem Lied.
+  - Wem gehört die Vergeltung? „Mir“ (לִי), sagt Gott, also keinem Menschen. In den Reichen ringsum galt der Zorn des Königs als Zorn seines Gottes, und so war seine Gewalt durch die Religion gerechtfertigt. Die Bibel trennt den König von Gott und nimmt ihm diese Rechtfertigung (J. Assmann, bei Sacks).
+  - Macht der Gedanke an Gottes Gericht nicht gewalttätig? Eher umgekehrt, meint Sacks mit M. Volf, der einen Bürgerkrieg aus der Nähe kannte. Wer erlebt hat, dass seine Angehörigen ermordet wurden, kann auf Rache leichter verzichten, wenn er glaubt, dass Unrecht nicht für immer ungestraft bleibt.
+  - Tigays Einwand bleibt bestehen: Das Lied selbst will hier trösten und kein Verbot aussprechen. Sacks beschreibt, was aus dem Satz für das Verhalten der Menschen folgt.
 - *Ist es eingetroffen?* Der Netziv denkt an Babel. Das Weltreich fiel nach nur siebzig Jahren, und das in einer Nacht (Dan 5).
 
 **36 „Denn der Ewige wird seinem Volk Recht schaffen und sich seiner Diener erbarmen, wenn er sieht, dass die Kraft geschwunden und niemand mehr da ist, nicht Gebundene noch Freie.“**
@@ -268,7 +277,7 @@ Gott schwört. Menschen heben dabei die Hand und rufen den an, der lebt. Er kann
 - **Die Zusage des Liedes nach Ramban.** Zu V. 40 hält Ramban inne und blickt auf das Ganze.
   - Alles darin ist eingetroffen: Gott wählte Israel, führte es durch die Wüste und gab ihm ein reiches Land. Aus dem Überfluss kam der Abfall, darauf Seuche, Hunger und Schwert und schließlich die Zerstreuung in alle Richtungen.
   - Eine Zusage fehlt noch: dass die Völker Gottes Volk zujubeln, dass er vergilt und sein Land entsühnt. Beim Bau des Zweiten Tempels war das nicht so. Damals verspotteten die Nachbarn die „ohnmächtigen Juden“ (Neh 3,34), und das Volk stand unter fremder Herrschaft. Also spricht das Lied von einer Erlösung, die noch kommt.
-  - Sie hängt an keiner Bedingung: Das Lied verlangt weder Umkehr noch Dienst. Es ist eine Urkunde. Darin steht, dass wir Böses tun und Gott uns schwer straft, dass er uns aber nicht auslöscht, sondern sich uns wieder zuwendet und um seines Namens willen vergibt. Das sei eine klare Zusage, auch wenn Andersgläubige es bestreiten.
+  - Sie hängt an keiner Bedingung: Das Lied verlangt weder Umkehr noch Dienst. Es ist eine Urkunde. Darin steht, dass wir Böses tun und Gott uns schwer straft, dass er uns aber nicht auslöscht, sondern sich uns wieder zuwendet und um seines Namens willen vergibt. Das sei eine klare Zusage, auch wenn die *Minim* es bestreiten; gemeint sind bei Ramban wohl Christen.
   - Warum man ihr trauen darf: Selbst wenn ein Sterndeuter das geschrieben hätte, müsste man ihm glauben, weil bis jetzt jedes Wort in Erfüllung ging. Umso mehr darf man es bei Mosche.
   - *Wie passt das zu Kap. 30, wo die Umkehr am Anfang steht (30,1–10)?* Leibtag betont beides. Der Bund endet nie, und Gott kann einen neuen Anfang schenken. Vergebung verdient sich aber nur, wer sich ändert. Er nennt das Lied ein Netz, das auffängt, wenn sonst nichts mehr hält. Tigay stellt schlicht fest, dass die Umkehr hier fehlt, und sieht darin ein Zeichen des Alters.
 
@@ -279,7 +288,7 @@ Die Völker, deren Grenzen in V. 8 gezogen wurden, stehen auch am Ende. Israels 
   - Gott loben und ihm dienen: So Raschbam. Sie sehen, was er für Israel tut, und sollen sich ihm anschließen. Dann wird er es mit ihnen ebenso halten.
   - Anerkennen, dass Gott gerecht ist: So Sforno mit Ps 67,5.
   - Gemeint ist Israel selbst: So Luzzatto. In der Verbannung lebt es verstreut in vielen Ländern und heißt darum „Völker“. Der Vers sagt: Jubelt, ihr Zerstreuten, denn ihr seid sein Volk!
-- *Sind die Völker hier zu Gottes Volk geworden?* So lesen Andersgläubige den Vers: „Jubelt, ihr Völker, die ihr nun sein Volk seid.“ Luzzatto antwortet aus dem Vers heraus. An wem sollte Gott dann vergelten, und wer wären seine Gegner?
+- *Sind die Völker hier zu Gottes Volk geworden?* So lesen Christen den Vers: „Jubelt, ihr Völker, die ihr nun sein Volk seid.“ Luzzatto antwortet aus dem Vers heraus. An wem sollte Gott dann vergelten, und wer wären seine Gegner?
 - *Was lesen die anderen Zeugen?*
   - Die Handschrift aus Qumran (4QDeut-q) beginnt: „Jubelt, ihr Himmel, mit ihm, werft euch vor ihm nieder, all ihr *elohim* (אֱלֹהִים)!“ Sie hat „Söhne“ (בָּנָיו) statt „Diener“ (עֲבָדָיו) und eine Zeile mehr („denen, die ihn hassen, vergilt er“).
   - Die Septuaginta ist noch länger. Bei ihr jubeln zuerst die Himmel (οὐρανοί) und dann auch die Völker, „mit seinem Volk“ (μετὰ τοῦ λαοῦ αὐτοῦ).

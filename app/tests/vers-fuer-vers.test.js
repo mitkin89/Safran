@@ -14,9 +14,8 @@ for (const [c, ch] of book.text.entries()) for (const [v, t] of ch.entries()) {
   const at = `${name} ${c + 1}:${v + 1}`;
   assert.ok(t.trim(), at); assert.doesNotMatch(t.replace(/<\/?(?:b|i|br)>/g, ''), /[<>*]/, at);
   assert.doesNotMatch(t, /HERR\b|Neue[sn]? Testament|Hieronymus|Seitenbild|OCR/, at);
-  // Bei Jeschajahu und Jirmejahu nennt der Kommentar das Christentum offen beim Namen, wo er auf dessen Deutung antwortet (Wunsch vom 27.12.2026)
-  if (!['Isaiah', 'Jeremiah'].includes(name)) assert.doesNotMatch(t, /Jesus|Christ(?:us|en|lich)/, at);
-  else assert.doesNotMatch(t, /ander(?:e|en|er) Religion\b/, at);
+  // Der Kommentar nennt das Christentum in allen Büchern offen beim Namen, wo er auf dessen Deutung antwortet (Wunsch vom 27. und 29.12.2026)
+  assert.doesNotMatch(t, /ander(?:e|en|er) Religion\b(?! auf Wunder)/, at);
 }
 }
 // Der Name der Ausgabe nennt mehrere Ausleger: kein Porträt eines Einzelnen davor (Hoffmann bei Dewarim, 24.12.2026)

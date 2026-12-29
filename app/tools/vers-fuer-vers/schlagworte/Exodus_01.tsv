@@ -1,6 +1,7 @@
 fd0eabc956	aufbau
 fd07d69fa2	
 e6910a3606	aufbau,ethik
+ca0e2ec3c7	aufbau
 4bbc0516bc	person,ethik
 3cf8d02587	ethik,frage
 90d827223b	aufbau
@@ -78,6 +79,7 @@ bb322dd3f6	sprache,orient
 7c4a565b4e	orient
 c256d138f1	orient,arch
 66027478a8	ethik
+b5253e3ee3	halacha,ethik
 c871e5eb62	aufbau
 aebd5078d9	sprache
 4020b3d760	sprache
@@ -114,6 +116,10 @@ dfb7030e9d	aufbau
 3fa7e41b85	ethik
 65fd17b55a	midrasch
 322901e8dc	ethik
+e63e0fa203	ethik
+35da4df2d8	halacha
+0f9b9204d1	ethik
+5d4ce6f385	ethik
 a42adee3e0	person
 5448108ce5	
 40acfdac9c	sprache

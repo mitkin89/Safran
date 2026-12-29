@@ -106,12 +106,15 @@ e309ded590	sprache,ethik
 74a40d4a08	orient
 8b8a2a1097	sprache
 1ccc10bc19	ethik
+f962162020	sprache
+d23d1bbabc	hist
 67c12a5dba	halacha
 ad088b63fe	halacha
 7bc56050de	orient
 1944e9c488	person,halacha,frage
 904e11c50c	person
 22c62236a1	hist
+0188167478	halacha
 1e53f53c70	halacha
 f7a1e10804	halacha
 50080478d9	halacha
@@ -136,6 +139,9 @@ fc88aea21a	midrasch,ethik
 09d830d60d	ethik
 21ab6b8dc4	orient,ethik
 4dff67d686	ethik
+a7af55abf3	midrasch
+68248b6e75	ethik,aufbau
+e2fb608ddd	ethik,midrasch
 da4b8e0cc0	ethik,hist
 3dc72efcb4	orient
 9bff359355	orient

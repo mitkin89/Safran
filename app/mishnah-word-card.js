@@ -30,7 +30,7 @@ window.MishnahWordCard = (() => {
    }
    const ref=state.hitLink(hit,[hit.path[0]+1,hit.label].join(','));
    const sameSection=other=>other?.title===hit.title&&other.path[0]===hit.path[0]&&other.label===hit.label;
-   const position=sameSection(hits[index-1])||sameSection(hits[index+1])?` <small class="muted">${esc(I18N.t('Wort {}',num(hit.token+1)))}</small>`:'';
+   const position=!ctxOn()&&(sameSection(hits[index-1])||sameSection(hits[index+1]))?` <small class="muted">${esc(I18N.t('{}. Wort im Abschnitt',num(hit.token+1)))}</small>`:'';
    const de=sources.map(i=>`<bdi class="de" lang="de">${esc(state.api.mishnahWording(hit,i))}</bdi>`).join('');
    html+=`<div class="ln${sources.length===2?' mhPair':''}" data-token="${hit.token}">${ref}<span><bdi class="he" lang="he">${esc(hit.targetForms[0])}</bdi>${position}</span>${de}${ctxOn()?context(state,hit,sources,esc):''}</div>`;
   }
