@@ -132,3 +132,5 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 /* Menü nach langem Drücken: über der unteren Leiste, damit auch die letzten Einträge erreichbar sind */
 .handy #ctxMenu { z-index: 2000; }
 .handy #ctxMenu button.cm-i { padding-block: 10px; }
+
+.handy #cmtBody .shPar { padding: 7px 9px; margin: -7px 0; opacity: .7; } .handy #cmtBody .shPar .cm-ic { width: 17px; height: 17px; }

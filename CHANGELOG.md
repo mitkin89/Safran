@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Share commentaries:** “Share” and “Copy” under every commentary and in its right-click menu. The link opens the verse with the commentary next to it, without changing the reader’s own selection. In “Urim” and “Tummim” single paragraphs can be shared too: the link goes to the paragraph and highlights it. Copied text carries its source and link. (Sharing links: in the browser version.)
 - **Tour in the browser:** the card is readable in dark mode; two more stops, “Urim and Tummim” (German interface) and the map; the link …/safran/#rundgang (or #tour) starts it directly.
 - **Map:** “Found here” now stands directly above “Mentioned here”, below the verses. Opened from the ANET or inscriptions tab, the finds stay at the top.
 - **Right-click on a reference** in the comments, the text and the other panels: open it here, in a new tab, in the background or in the second window, or copy the reference.

@@ -82,6 +82,8 @@ window.LibraryCommentSelection = (() => {
       set lastChosen(names) { cmtLastChosen = names; },
       get availableNames() { return cmtAvailNames; },
       set availableNames(names) { cmtAvailNames = names; },
+      // andere Sprache nur für diese Sitzung (geteilter Link), ohne die Wahl zu merken
+      useLang(l) { const s0 = cmtByLang[l] || { sel: [], all: false, touched: false }; cmtLang = l; $('#cmtLang').value = l; cmtSel = new Set(s0.sel || []); cmtAll = !!s0.all; cmtTouched = !!s0.touched; cmtLastChosen = []; },
       applyFilter: applyCmtFilter,
     };
   }

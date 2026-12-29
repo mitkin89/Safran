@@ -194,18 +194,20 @@ strip.addEventListener('click', e => { if (e.target.closest('[data-neu]')) retur
 
 
 // ---------- Link zu einem Vers: …/safran/#Isaiah_7:14 (am Handy über das Blatt, am Rechner im Rechtsklick-Menü) ----------
-async function share(ref) {
-  const url = location.origin + location.pathname.replace(/[^/]*$/, '') + '#' + encodeURI(ref.trim().replace(/\s+/g, '_')).replace(/#/g, '%23'), name = nice(ref);
+const linkTo = (ref, x) => location.origin + location.pathname.replace(/[^/]*$/, '') + window.LibraryShare.hash(ref, x);
+async function share(ref, x, label) { // x: { k: Kommentar, a: Absatz }, library-share.js
+  const url = linkTo(ref, x), name = label || nice(ref);
   if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: `${name} – Safran`, text: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
   try { await navigator.clipboard.writeText(url); say(t('copied').replace('{}', name)); } catch { prompt(t('share'), url); }
 }
-window.__teilen = Object.assign(share, { text: () => t('share') });
+window.__teilen = Object.assign(share, { text: () => t('share'), url: linkTo });
 async function fromLink() {
-  let ref = ''; try { ref = decodeURIComponent(location.hash.slice(1)).replace(/_/g, ' ').trim(); } catch { /* kein gültiger Link */ } if (!/ \d/.test(ref) || ref.length > 200) return;
+  const x = window.LibraryShare.parse(location.hash), ref = x.ref; if (!/ \d/.test(ref) || ref.length > 200) return;
   history.replaceState(history.state, '', location.pathname + location.search);
   const known = (await window.offline.library()).some(e => ref.startsWith(e.title + ' ')); if (!known) return say(t('notIn').replace('{}', nice(ref)));
   toRead(); if (!$('.newtab input')) { click('#tabNew'); await new Promise(f => setTimeout(f, 150)); }
   if (on()) list(false); if (!window.__springe || await window.__springe(ref) === false) go(ref); for (const ms of [150, 600, 1500]) setTimeout(() => { const x = $('#suggest'); if (x) x.hidden = true; }, ms);
+  if (x.k) window.__teilenOeffnen?.(x); // …&k=Urim&a=…: Kommentar daneben, Absatz hervorgehoben (library-share.js)
 }
 addEventListener('hashchange', () => fromLink().catch(() => {}));
 if (location.hash.length > 1) { const u = Date.now(), i = setInterval(() => { if ($('#tree .lib-item') && $('#tabbar .tab')) { clearInterval(i); setTimeout(() => fromLink().catch(() => {}), 400); } else if (Date.now() - u > 120000) clearInterval(i); }, 80); }

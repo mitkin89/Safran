@@ -106,6 +106,7 @@ function create(host) {
       return { ct, segs };
     });
     if (host.paragraphs) host.paragraphs(cts.flatMap(c => c.segs.map(s => [s, s.vfUnit ? plain(s.vfUnit[1]) : ''])), title(), chapOf()); // Verweise auf altorientalische Texte und Bilder (library-umwelt.js)
+    document.dispatchEvent(new CustomEvent('safran:absaetze')); // Teilen-Knopf je Absatz (library-share.js)
     const units = cts.flatMap(c => c.segs.map(s => s.vfUnit).filter(Boolean)), cnt = D.tags.map((_, k) => units.filter(u => u[2].includes(k)).length);
     if (!units.length) return;
     let bar = box.querySelector('.vfCmtBar'); if (!bar) { bar = document.createElement('div'); bar.className = 'vfCmtBar'; box.querySelector('h4').after(bar); }

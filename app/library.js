@@ -2778,6 +2778,7 @@
   // Einträge: { label, fn(ev) } · { sep: true } · { head: 'Überschrift' }; dazu wahlweise mark (Zeichen in fester Spalte davor: ●/✓), pic (Porträt),
   // ph (gleich breiter Platzhalter, wenn das Porträt fehlt), cur (hervorgehoben), title, add (Funktion für das „+“ am Zeilenende)
   let ctxEl = null;
+  let shareUI = null; // Teilen von Kommentaren (library-share.js)
   function ctxShow(e, items) {
     if (!ctxEl) {
       ctxEl = document.createElement('div'); ctxEl.id = 'ctxMenu'; ctxEl.hidden = true; document.body.appendChild(ctxEl);
@@ -2863,6 +2864,11 @@
     showAll: label => apToggle(true, label), toSheet: label => researchUI.captureSelection({ labels: [label] }), openExternal: ref => window.api.openExternal(sefariaUrl(ref)),
     places: label => { try { return mapUI.mapVerseN(+String(label).split(':').pop()) || 0; } catch { return 0; } }, showPlaces: label => mapUI.mapVerseShow(+String(label).split(':').pop()),
   });
+  shareUI = window.LibraryShare.create({ $, esc, ctxShow, dispName: n => dispName(n), get row() { return cmtRow; },
+    refOf: label => { const s = view?.sections?.[view.idx]; return s ? `${view.group.title} ${String(s.label).replace(/^\D+/, '') || s.label}:${label}`.replace(/\s+/g, ' ') : ''; },
+    versionTitle: rel => { for (const g of groupsByKey.values()) { const v = g.versions.find(v => v.rel === rel); if (v) return v.versionTitle || ''; } return ''; },
+    showComment: (k, label) => { commentaryUI.addExtra(k); cmtWhole = false; setCmtRow(label); toggleCmt(true); } });
+  if (!IS_PANE2) window.__teilenOeffnen = x => shareUI.open(x);
   // Rechtsklick auf einen Vers oder ein Wort (library-verse-menu.js); bei markiertem Text: Nachschlagen, Kopieren, Suchen
   $('#rOut').addEventListener('contextmenu', e => {
     const row = e.target.closest('.row[data-l]');
@@ -3628,7 +3634,7 @@
   const dispName = n => n === 'German Commentary' && I18N.lang === 'de' ? 'Berliner Mischna-Kommentar' : String(n).replace(/, [^,]+$/, ''); // „Bekhor Shor, Genesis“ → „Bekhor Shor“
   const CMT_PRIO = ['Rashi', 'Ibn Ezra', 'Ramban', 'Rashbam', 'Sforno', 'Or HaChaim', 'Chizkuni', 'Radak', 'Kli Yakar', 'Bekhor Shor', 'Onkelos'];
   const commentSelection = window.LibraryCommentSelection.create({ $, $$, CMT_PRIO, renderCmt });
-  const commentaryUI = window.LibraryCommentary.create({
+  const commentaryUI = window.LibraryCommentary.create({ getShare: () => shareUI,
     $, $$, esc, R, selection: commentSelection,
     reader: { get view() { return view; }, get open() { return cmtOpen; },
       get row() { return cmtRow; }, get whole() { return cmtWhole; },

@@ -3909,6 +3909,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #cmtBody a.umMore::before { content: " " attr(data-l); font-size: .72em; vertical-align: super; color: var(--accent, #6aa0ff); }
 #cmtBody .vfOrt { border: 0; background: none; padding: 0 2px; margin: 0; font-size: .95em; line-height: 1; cursor: pointer; opacity: .75; vertical-align: baseline; }
 #cmtBody .vfOrt:hover, #cmtBody .vfOrt:focus-visible { opacity: 1; }
+/* Teilen: Knopf am Absatz (am Rechner erst beim Überfahren deutlich), über einen Link geöffneter Absatz */
+#cmtBody .shPar { border: 0; background: none; padding: 0 3px; margin: 0; line-height: 1; cursor: pointer; color: var(--muted); opacity: .45; vertical-align: -2px; } #cmtBody .shPar .cm-ic { width: 13px; height: 13px; } #cmtBody .shPar:hover, #cmtBody .shPar:focus-visible { color: var(--accent); opacity: 1; }
+#cmtBody .cmtActions .cm-ic { width: 12px; height: 12px; }
+#cmtBody .shHit { background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 3px; }
 #cmtBody figure.vfBild { margin: 10px 0 14px; }
 #cmtBody figure.vfBild img { display: block; max-width: 100%; max-height: 480px; width: auto; height: auto; border-radius: 6px; }
 #cmtBody figure.vfBild figcaption { font-size: .88em; margin-top: 5px; }

@@ -12,7 +12,8 @@ window.LibraryCommentary = (() => {
     });
     return out + open.reverse().map(t => `</${t}>`).join('');
   };
-  function create({ $, $$, esc, R, selection, reader, format, navigation, refreshFind }) {
+  function create({ $, $$, esc, R, selection, reader, format, navigation, refreshFind, getShare = () => null }) {
+    let share = null;
     const LK = window.links;
     const { CMT_PRIO, dispName, splitOther, libCmpGroups, titleCmp, secChapOf,
       rowVerse, stripHe, versOf, versNoteText, portraitOf } = format;
@@ -21,6 +22,14 @@ window.LibraryCommentary = (() => {
     let cmtToken = 0;
     let probe = null; // vom Rundgang (tour.js) kurz gezeigte Kommentare
     window.__cmtProbe = names => { probe = names; if (!$('#cmtPanel').hidden) renderCmt(); };
+    // Über einen geteilten Link geöffnete Kommentare (library-share.js): in dieser Sitzung zusätzlich gezeigt, die gemerkte Auswahl bleibt
+    const extra = new Set(); let extraLang = false; const isExtra = n => [...extra].some(k => window.LibraryShare.same(n, k));
+    $('#cmtChips').addEventListener('click', e => {
+      if (e.target.closest('button[data-q]')) { extra.clear(); return; }
+      const c = e.target.closest('.chip'), n = c?.dataset.n; if (!n || !c.classList.contains('on') || !isExtra(n)) return;
+      for (const k of [...extra]) if (window.LibraryShare.same(n, k)) extra.delete(k);
+      if (!(selection.touched ? selection.all || selection.selected.has(n) : selection.lastChosen.includes(n))) { e.stopImmediatePropagation(); renderCmt(); } // war nur über den Link da
+    }, true);
     // Höhe des festen Kopfes merken, damit die Kommentatornamen darunter hängen bleiben
     // Kopf in einer Zeile (Vers, Leiste, Ganzes Kapitel, Schließen), sobald die Breite reicht; sonst zwei Zeilen
     const oneLine = () => { const h = $('#cmtHead'); if (!h.clientWidth) return; const over = () => h.scrollWidth > h.clientWidth; h.classList.remove('tight'); h.classList.add('oneline'); if (over()) h.classList.add('tight'); if (over()) h.classList.remove('oneline', 'tight'); }; // tight: „Folgen“ nur als Zeichen
@@ -31,6 +40,7 @@ window.LibraryCommentary = (() => {
       const h = e.target.closest('h4[data-ref]');
       const items = [];
       const selTxt = (window.getSelection() + '').trim();
+      if (!selTxt) items.push(...(share?.items(e.target) || []), ...(h ? [{ sep: true }] : []));
       if (h) {
         const ref = h.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
         items.push({ icon: 'open', label: 'Öffnen', fn: () => jumpTo(ref, false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
@@ -75,6 +85,7 @@ window.LibraryCommentary = (() => {
       P.scrollTop = Math.max(0, top);
     }
     async function renderCmt() {
+      share ||= getShare();
       if (!reader.open) return;
       { const n = cmtTopName(); if (n !== undefined) cmtKeepName = n; }
       const token = ++cmtToken;
@@ -128,6 +139,11 @@ window.LibraryCommentary = (() => {
       let chosen = selection.all ? list.filter(g => avail.has(g.book)) : list.filter(g => selection.selected.has(g.name) && avail.has(g.book));
       if (!selection.touched) { const pre = new Set(listPrio.filter(g => avail.has(g.book)).slice(0, 2)); chosen = list.filter(g => pre.has(g)); }
       selection.lastChosen = chosen.map(g => g.name);
+      if (extra.size) {
+        const x = extraLang && list.find(g => isExtra(g.name) && local.has(g.book) && !hasLang(g.book)); extraLang = false; // liegt der verlinkte Kommentar nur in einer anderen Sprache vor: für diese Sitzung dorthin wechseln
+        const l = x && ['de', 'en', 'he'].find(k => (byTitle.get(x.book) || byTitle.get(String(x.book).split(', ')[0]))?.versions.some(v => v.kind === k)); if (l) { selection.useLang(l); return renderCmt(); }
+        const mine = new Set(chosen); chosen = list.filter(g => mine.has(g) || (isExtra(g.name) && avail.has(g.book)));
+      }
       if (probe) chosen = list.filter(g => probe.includes(g.name) && avail.has(g.book)); // Rundgang: kurz vorgeführt, die eigene Auswahl bleibt
       const showAll = !probe && ((selection.touched && selection.all) || (!selection.touched && !chosen.length)); // „Alle“ (oder nichts Vorausgewähltes): alle in dieser Sprache vorhandenen Kommentare zeigen
       if (showAll) chosen = list.filter(g => avail.has(g.book));
@@ -180,7 +196,7 @@ window.LibraryCommentary = (() => {
             // Fußnoten im Kommentar-Bereich: Zeichen im Text, Fußnotentext direkt dahinter (Einstellung „Fußnoten“ wie im Lesetext)
             const sp = R.splitFootnotes(he ? stripHe(x) : x);
             const inl = closeTags(R.cleanHtml(sp.main).replace(/<sup>.*?<\/sup>/g, '').replace(/<sup data-fn="(\d{1,4})">(.*?)<\/sup>/g, (m, i) => { const n = sp.notes[+i]; return n ? `${m}<span class="note" data-fn="${i}"><span class="nm">${esc(n.marker)}</span> ${R.cleanHtml(n.html)}</span>` : m; }));
-            return `<div class="cmtSegment"><div class="ct" dir="${he ? 'rtl' : 'ltr'}">${(x => /^Urim /.test(r) && window.UrimQuellen ? window.UrimQuellen.mark(x, window.UrimQuellen.bookOf(r)) : x)(window.AutoRef.link(inl, { last: '', home: /^Urim /.test(r) ? r : '', trad: versOf({ entry: { rel: t.rel, title: g.book, versionTitle: t.versionTitle } }, 'cites'), note: versNoteText }))}</div><div class="cmtActions"><button type="button" class="cmtNote" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Notiz zu diesem Kommentarabschnitt hinzufügen oder öffnen">✎ Notiz</button><button type="button" class="cmtResearch" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Diesen Kommentarabschnitt ins Quellenblatt übernehmen">▤ Quellenblatt</button></div></div>`;
+            return `<div class="cmtSegment"><div class="ct" dir="${he ? 'rtl' : 'ltr'}">${(x => /^Urim /.test(r) && window.UrimQuellen ? window.UrimQuellen.mark(x, window.UrimQuellen.bookOf(r)) : x)(window.AutoRef.link(inl, { last: '', home: /^Urim /.test(r) ? r : '', trad: versOf({ entry: { rel: t.rel, title: g.book, versionTitle: t.versionTitle } }, 'cites'), note: versNoteText }))}</div><div class="cmtActions"><button type="button" class="cmtNote" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Notiz zu diesem Kommentarabschnitt hinzufügen oder öffnen">✎ Notiz</button><button type="button" class="cmtResearch" data-ref="${esc(r)}" data-rel="${esc(t.rel)}" data-item-index="${itemIndex}" title="Diesen Kommentarabschnitt ins Quellenblatt übernehmen">▤ Quellenblatt</button>${share?.bar() || ''}</div></div>`;
           }).join('');
         }).join('');
         const cl = cmtClosed.has(g.name);
@@ -202,6 +218,7 @@ window.LibraryCommentary = (() => {
 
     return {
       count,
+      addExtra: k => { extra.add(k); extraLang = true; },
       render: renderCmt,
       topName: cmtTopName,
       get keepName() { return cmtKeepName; },
