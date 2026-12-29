@@ -4,7 +4,7 @@ window.I18N_HE = {
     "Verteilung in der Mischna": "התפלגות במשנה",
     "Beleg": "מופע",
     "{} Belege in {} von {} Traktaten": "{} מופעים ב־{} מתוך {} מסכתות",
-    "Wort {}": "מילה {}",
+    "{}. Wort im Abschnitt": "מילה {} בקטע",
     "Rückübersetzung": "תרגום הפוך",
     "{} Belege in der Mischna · {} mögliche Grundformen": "{} מופעים במשנה · {} ערכים אפשריים",
     "Weitere Grundformen": "ערכים נוספים",

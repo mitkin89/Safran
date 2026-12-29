@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word cards, Talmud:** the sentence was missing where the word is followed by a closing quotation mark; the bare word number next to a reference is gone while sentences are shown.
 - **Urim and Tummim** are now the standard commentaries: selected everywhere until you deselect them, and at the top of the list of commentators. At first the comments open in the language of the interface.
 - **Phone, choosing a passage:** the sheet behind the title now offers the books of the Tanakh (Torah, Prophets, Writings) above the chapters, so another book is a few taps away without typing. “Recently read” lists the last passages in other books.
 - **Urim:** where a commentator answers Christians, the text now says so in all books (so far only in Isaiah and Jeremiah).

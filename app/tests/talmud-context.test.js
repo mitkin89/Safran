@@ -15,3 +15,8 @@ test('Wortkarte Talmud: Keritot 6a und Jeruschalmi Berakhot 2:9 aus den Zuordnun
  assert.equal(e.lang,'en');assert.match(e.de.find(d=>d.on).t,/saffron/);
  assert.equal(await B.excerpt(load,'Jerusalem Talmud Niddah',{address:[1,6,3],token:1,from:0,to:5,count:9}),null);
 });
+test('Wortkarte Talmud: schließendes Anführungszeichen am Wort verhindert den Satz nicht',()=>{
+ const src=fs.readFileSync(path.join(__dirname,'..','library-midrash-rabbah.js'),'utf8'),m=/const bare = (k => [^;]+);/.exec(src);assert.ok(m);
+ const bare=new Function('return '+m[1])();assert.equal(bare('והטף"'),bare('והטף'));assert.equal(bare("ר'"),bare('ר'));assert.notEqual(bare('אמ"ר'),bare('אמר'));
+ assert.match(src,/targetForms\.some\(f => bare\(f\) === bare\(tokens\[i\]\.key\)\)/);
+});

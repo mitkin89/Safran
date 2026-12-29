@@ -255,7 +255,7 @@
     "📚 Wörterbücher ▾": "📚 Dictionaries ▾",
     "Verteilung in der Mischna": "Distribution in the Mishnah",
     "{} Belege in {} von {} Traktaten": "{} occurrences in {} of {} tractates",
-    "Wort {}": "Word {}",
+    '{}. Wort im Abschnitt': 'word {} in the passage',
     "Rückübersetzung": "Reverse lookup",
     "{} Belege in der Mischna · {} mögliche Grundformen": "{} occurrences in the Mishnah · {} possible lemmas",
     "Weitere Grundformen": "More lemmas",
