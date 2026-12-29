@@ -4,6 +4,7 @@
 
 - **Urim and Tummim** are now the standard commentaries: selected everywhere until you deselect them, and at the top of the list of commentators. At first the comments open in the language of the interface.
 - **Phone, choosing a passage:** the sheet behind the title now offers the books of the Tanakh (Torah, Prophets, Writings) above the chapters, so another book is a few taps away without typing. “Recently read” lists the last passages in other books.
+- **Urim:** where a commentator answers Christians, the text now says so in all books (so far only in Isaiah and Jeremiah).
 - **On the phone (browser version):** pulling down at the very top of the page no longer reloads it.
 - **Urim (Exodus to Deuteronomy):** 86 more chapters now draw on Rabbi Jonathan Sacks: Pharaoh’s hardened heart, consent at Sinai, shame and guilt on Yom Kippur, from hatred to love of neighbour, Moses after Miriam’s death, joy and *tzedaka* in Deuteronomy, “I will not reject them” (Leviticus 26:44).
 - **Switching between reading tabs:** coming back, the comments stay at the verse and place where you left them instead of jumping to verse 1, and the text stands at the same line.

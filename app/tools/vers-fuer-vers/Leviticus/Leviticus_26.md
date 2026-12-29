@@ -215,7 +215,7 @@ Israel hat Gottes Gesetze verabscheut, aber Gott vergilt nicht mit gleichem Maß
   - Die Brüder, die den Bund nicht erben: Gott hört Jischmaels Stimme (Gen 21,17). Den Edomiter, einen Nachkommen Esaws, soll Israel nicht verabscheuen, „denn er ist dein Bruder“ (כִּי אָחִיךָ הוּא; Dtn 23,8).
   - Levi: Jaakow verflucht seinen Zorn (Gen 49,7). Aus seinem Stamm kommen Mosche, Aharon und Mirjam.
   - Israel im Exil: Im Talmud wenden Verbannte ein, ein Herr habe doch keinen Anspruch mehr auf einen Knecht, den er verkauft hat, und ein Mann keinen auf die Frau, von der er geschieden ist. Gott lässt fragen: „Wo ist der Scheidebrief eurer Mutter?“ (אֵי זֶה סֵפֶר כְּרִיתוּת אִמְּכֶם; Jes 50,1; Sanhedrin 105a). Es gibt keinen.
-  - Was folgt daraus? Andersgläubige lehrten, Gott habe Israel verstoßen und ersetzt. Aus der Verbannung lässt sich das nach Sacks nicht ableiten, denn gerade von ihr spricht dieser Vers.
+  - Was folgt daraus? Christen lehrten lange, Gott habe Israel verstoßen und durch die Kirche ersetzt. Aus der Verbannung lässt sich das nach Sacks nicht ableiten, denn gerade von ihr spricht dieser Vers.
   - Ein Gleichklang: „Verabscheuen“ (גָּעַל) klingt fast wie „lösen“ (גָּאַל) und meint beinahe das Gegenteil. Das eine steht in Kap. 26 fünfmal, das andere in Kap. 25 neunzehnmal und in Kap. 27 zwölfmal. So ist das Kapitel vom Verstoßen von zwei Kapiteln über das Zurückholen umgeben (Sacks).
 
 **45 Gott gedenkt ihnen zugute des Bundes mit den Früheren, die er vor den Augen der Völker aus Ägypten führte.**

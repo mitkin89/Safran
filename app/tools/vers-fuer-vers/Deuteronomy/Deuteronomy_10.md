@@ -104,7 +104,7 @@ Das Bild kommt aus dem Zeichen des Bundes mit Awraham (Gen 17), an den V. 15 eri
   - Mangelndes Verstehen: So Luzzatto und Ramban. Bisher, sagt Ramban mit 29,3, hattet ihr kein Herz, um zu erkennen. Sforno denkt an Irrtümer, die man durch Nachdenken ablegen muss.
   - Grobe Begierden: So Ibn Esras erste Erklärung. Seine zweite: das Herz reinigen, bis es die Wahrheit begreift.
 - *Kann der Mensch das selbst?* Hier wird es ihm befohlen. In 30,6 verspricht Gott, es selbst zu tun. Auch Jirmejahu gebraucht das Bild, für das Herz (Jer 4,4) und für Ohren, die nicht hören können (Jer 6,10; Daʿat Mikra).
-- *Verlangt die Tora nur äußere Taten?* Das hielt ein andersgläubiger Gelehrter Josef Albo vor. Unser Vers gehört zu denen, mit denen Albo antwortete (siehe Lev 19,18).
+- *Verlangt die Tora nur äußere Taten?* Das hielt ein christlicher Gelehrter Josef Albo vor. Unser Vers gehört zu denen, mit denen Albo antwortete (siehe Lev 19,18).
 
 **17 „Denn der Ewige, euer Gott, ist der Gott der Götter und der Herr der Herren, der große, starke und furchtbare Gott, der niemanden bevorzugt und keine Bestechung nimmt.“**
 „Herr der Herren“ (אֲדֹנֵי הָאֲדֹנִים) war im Alten Orient ein Titel für Könige (Tigay). Hier heißt es: Über ihm steht niemand.

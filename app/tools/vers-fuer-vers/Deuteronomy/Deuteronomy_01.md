@@ -273,7 +273,7 @@ Es war alter Brauch, Richter bei der Einsetzung so zu ermahnen. Ägyptische und 
 - *Wer ist „sein Fremder“ (גֵּרוֹ)?* Ein Nichtisraelit, der im Land lebt und von einem Einheimischen abhängt (Tigay, Hoffmann). Gerade gegen den, von dem er lebt, soll er sein Recht bekommen. In der Wüste denkt Tigay an das „Völkergemisch“, das mit ausgezogen war (Ex 12,38). Eine Auslegung im Sifre versteht „Nachbar“.
 - *Was heißt „gerecht“ (צֶדֶק) mehr als „nach dem Gesetz“?* J. Sacks hört in dem Wort und dem verwandten *zedaka* (צְדָקָה) Recht und Mitgefühl zugleich.
   - Ein Beispiel: Ein Armer hat seinen einzigen Mantel verpfändet. Der Gläubiger dürfte ihn behalten, bis die Schuld bezahlt ist. Trotzdem soll er ihn abends zurückgeben, und das heißt *zedaka* (צְדָקָה, 24,13). Beim selben Fall in Schemot nennt Gott sich „gnädig“ (חַנּוּן, Ex 22,26). Was hier Gerechtigkeit ist, ist dort Gnade.
-  - Was daraus folgt: Andersgläubige haben den Juden oft vorgehalten, ihre Tora kenne nur strenges Recht und keine Barmherzigkeit. Nach Sacks geht das schon am Wort vorbei, denn das Hebräische fasst beides in einem Begriff.
+  - Was daraus folgt: Christen haben den Juden oft vorgehalten, ihre Tora kenne nur strenges Recht und keine Barmherzigkeit. Nach Sacks geht das schon am Wort vorbei, denn das Hebräische fasst beides in einem Begriff.
   - Die Grenze: Dem Richter verbietet die Tora trotzdem, aus Mitleid falsch zu urteilen (siehe V. 17). Zu *zedaka* als Gabe an Arme siehe 15,11.
 
 **17 „Bevorzugt niemanden im Gericht! Hört den Kleinen wie den Großen. Fürchtet euch vor keinem Menschen, denn das Recht ist Gottes Sache. Was euch zu schwer ist, bringt vor mich, und ich höre es.“**

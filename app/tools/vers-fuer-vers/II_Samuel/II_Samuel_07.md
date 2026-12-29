@@ -171,7 +171,7 @@ Im ersten Satz steht die Antwort auf Davids Wunsch: Das Haus wird kommen.
 **14 „Ich will ihm ein Vater sein, und er soll mir ein Sohn sein. Wenn er sich verfehlt, weise ich ihn zurecht mit der Rute von Menschen und mit Schlägen, wie Menschen sie bekommen.“**
 Der Sohn verliert seinen Vater David. Allein bleibt er nicht (Olam ha-Tanach).
 - *Was heißt es, dass Gott der Vater des Königs ist?* Es ist ein Vergleich. Gott sorgt für den König, liebt ihn, leitet ihn an und weist ihn zurecht, wie ein Vater es tut (Daʿat Mikra, Olam ha-Tanach). Das Targum sagt es ausdrücklich: „Ich will ihm *wie* ein Vater sein, und er wird vor mir *wie* ein Sohn sein.“
-- *Ist der König dann mehr als ein Mensch?* Nein. Andersgläubige haben solche Sätze manchmal so gelesen. Im Vers selbst spricht alles dagegen.
+- *Ist der König dann mehr als ein Mensch?* Nein. Christen haben solche Sätze auf Jesus bezogen und so gelesen. Im Vers selbst spricht alles dagegen.
   - Er kann sündigen: Der zweite Halbsatz rechnet fest damit und kündigt Strafe an.
   - Er ist ein bestimmter Mensch: Davids leiblicher Sohn, der den Tempel baut. David selbst bezieht den Satz auf Schlomo (1 Chr 22,10; 28,6; Daʿat Mikra).
   - So heißen auch andere: Ganz Israel nennt Gott „meinen erstgeborenen Sohn“, *beni wechori* (בְּנִי בְכֹרִי, Ex 4,22), und die Tora sagt: „Kinder seid ihr dem Ewigen“, *banim atem* (בָּנִים אַתֶּם, Dtn 14,1; Daʿat Mikra). Rabbi Akiba sah darin ein Zeichen, wie sehr Gott Israel liebt (Avot 3,14).
