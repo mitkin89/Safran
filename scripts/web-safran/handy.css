@@ -134,3 +134,8 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 .handy #ctxMenu button.cm-i { padding-block: 10px; }
 
 .handy #cmtBody .shPar { padding: 7px 9px; margin: -7px 0; opacity: .7; } .handy #cmtBody .shPar .cm-ic { width: 17px; height: 17px; }
+/* Stellenblatt: zuletzt gelesen, Bücher des Tanach */
+.handy .hZul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; } .handy .hZul button { flex: none; min-height: 40px; padding: 0 12px; font-size: 14.5px; white-space: nowrap; }
+.handy #hBlatt .hKurz { margin: 12px 0 14px; } .handy #hBlatt .hKurz button { min-height: 40px; padding: 0 8px; font-size: 14.5px; }
+.handy .hBuch { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; scrollbar-width: none; } .handy .hBuch:not(.alle) button { flex: none; padding: 0 11px; } .handy .hBuch.alle { display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr)); } .handy .hBuch button { min-width: 0; min-height: 42px; padding: 0 2px; font-size: 13.5px; line-height: 1.15; overflow-wrap: anywhere; }
+.handy .hBuch button[aria-current=true] { background: var(--accent, #1f4e8c); color: #fff; border-color: transparent; }
