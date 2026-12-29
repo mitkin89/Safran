@@ -1,4 +1,4 @@
-window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed,readAcademySource}){
+window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed,readAcademySource,academyVersion}){
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
@@ -50,6 +50,9 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   }
   return {forms:rows,sections,total:sum(items)};
  }
+ // Übersetzungen (je Traktat eine Datei) erst laden, wenn die Stelle ins Bild kommt
+ const waiting=new WeakMap(),seen=window.IntersectionObserver?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){seen.unobserve(e.target);waiting.get(e.target)?.();waiting.delete(e.target);}},{rootMargin:'300px'}):null;
+ function whenSeen(el,fn){if(!seen){fn();return;}waiting.set(el,fn);seen.observe(el);}
  // Fill only the references actually shown, including mixed lists and form drill-downs.
  function showContexts(box){
   const S=state,card=window.MishnahWordCard;
@@ -58,7 +61,12 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
    const hit=S.linkedHits[link.dataset.hit];
    if(!S.index.books[hit.corpus])continue;
    S.index.context(hit).then(part=>{
-    if(part&&state===S&&body.contains(link))link.parentElement.insertAdjacentHTML('beforeend',card.contextLines([part],esc));
+    if(!part||state!==S||!body.contains(link))return;
+    const ref=link.parentElement;ref.insertAdjacentHTML('beforeend',card.contextLines([part],esc));
+    if((hit.corpus==='bavli'||hit.corpus==='yerushalmi')&&part.at&&window.BavliInterlinear?.excerpt)whenSeen(ref,async()=>{
+     const tr=await window.BavliInterlinear.excerpt(load,hit.title,part.at).catch(()=>null);
+     if(tr&&state===S&&ref.isConnected)ref.querySelector('.wcCx')?.insertAdjacentHTML('beforeend',card.translationLine(tr,esc));
+    });
    });
   }
  }
@@ -126,8 +134,10 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
    if(h.corpus==='bavli')parts[0]=window.Reader.dafLabel(h.path[0]);
    return h.title+' '+[...parts,h.label].join(':');
   }
-  S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(reference(h))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(caption)}</a>`;
-  const refs=(list=hits)=>`<div class="fmRL">${academy&&list.length?`<div class="wcTrCx">${window.MishnahWordCard.contextToggle(esc,t)}</div>`:''}${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,reference(h))} · ${mishnah||index?.books[h.corpus]||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`+(mishnah?'':index?.books[h.corpus]?' · '+esc(I18N.t('Wort {}',h.token+1)):' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
+  const versionOf=h=>h.version==='merged'&&academyVersion?.(h)||h.version; // wirklich vorhandene Fassung, für die Vorschau
+  S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(reference(h))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:versionOf(h),corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(versionOf(h))}">${esc(caption)}</a>`;
+  const samePlace=(a,b)=>!!b&&a.title===b.title&&a.unit===b.unit; // zwei Belege im selben Abschnitt: Wortnummer unterscheidet sie
+  const refs=(list=hits)=>`<div class="fmRL">${academy&&list.length?`<div class="wcTrCx">${window.MishnahWordCard.contextToggle(esc,t)}</div>`:''}${list.slice(0,S.limit).map((h,i)=>`<div class="wcCorpusRef">${S.hitLink(h,reference(h))} · ${mishnah||index?.books[h.corpus]||h.corpus==='Tosefta'?`<bdi lang="he">${esc(h.shown||h.targetForms[0])}</bdi>`+(mishnah?'':index?.books[h.corpus]?(samePlace(h,list[i-1])||samePlace(h,list[i+1])?` <small class="muted">${esc(I18N.t('Wort {}',h.token+1))}</small>`:''):scope==='Tosefta'?'':' · '+esc(t(names[h.corpus]))):esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}${window.MishnahWordCard?.refContext(S,h,esc)||''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
   // Wiedergaben im Talmud erst laden, wenn der Reiter offen ist
   const talmudTab=academy&&index.renderings&&(scope==='bavli'||scope==='yerushalmi');
   if(!talmudTab)S.wording=null;

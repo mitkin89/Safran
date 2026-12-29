@@ -1224,12 +1224,17 @@
       showTab('search'); searchUI.clearSelection(); searchUI.apply({ q: String(q || '').replace(/[\u0591-\u05C7]/g, ''), l: 'auto' }); searchUI.run();
     },
     syntaxSection: context => wordPopupUI.syntaxSection(context),
-    readAcademySource(hit){
-      const entry=entries.find(e=>e.kind==='he' && e.title===hit.title && (hit.rel ? e.rel===hit.rel : e.versionTitle===hit.version));
+    // Fassung zu einer Belegstelle; „merged“ (Sammelfassung) fehlt oft, dann eine andere hebräische. n: nächste Fassung, wenn die Wörter nicht passen
+    academyEntries(hit){
+      const he=entries.filter(e=>e.kind==='he'&&e.title===hit.title),exact=he.filter(e=>hit.rel?e.rel===hit.rel:e.versionTitle===hit.version);
+      return hit.rel||hit.version!=='merged'?exact:[...exact,...mergedInstead(he)];
+    },
+    readAcademySource(hit,n=0){
+      const entry=this.academyEntries(hit)[n];
       if(entry)return cache.get(entry.rel) || O.read(entry.rel);
     },
     openCorpusRef(hit,mode){
-      const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version));
+      const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version))||(hit.version==='merged'?mergedInstead(entries.filter(e=>e.kind==='he'&&e.title===hit.title))[0]:null);
       if(!entry)return;
       return openGroup(groupsByKey.get(keyOf(entry)),{rel:entry.rel,sectionPath:hit.path,rowLabel:hit.label},mode);
     },
@@ -2778,6 +2783,7 @@
   // Einträge: { label, fn(ev) } · { sep: true } · { head: 'Überschrift' }; dazu wahlweise mark (Zeichen in fester Spalte davor: ●/✓), pic (Porträt),
   // ph (gleich breiter Platzhalter, wenn das Porträt fehlt), cur (hervorgehoben), title, add (Funktion für das „+“ am Zeilenende)
   let ctxEl = null;
+  const mergedInstead = list => { const r = e => /vocalized|vokalisiert/i.test(e.versionTitle) ? 0 : 1; return list.filter(e => e.versionTitle !== 'merged').sort((a, b) => r(a) - r(b)); }; // hebräische Fassungen statt der Sammelfassung, punktierte zuerst
   let shareUI = null; // Teilen von Kommentaren (library-share.js)
   function ctxShow(e, items) {
     if (!ctxEl) {

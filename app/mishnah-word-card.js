@@ -4,16 +4,19 @@ window.MishnahWordCard = (() => {
  const orders=['Seraim','Moed','Naschim','Nesikin','Kodaschim','Toharot'];
  const editions=['Mischnajot','Goldschmidt'];
  const num=n=>n.toLocaleString(I18N.loc,{maximumFractionDigits:2});
+ const belege=(n,t)=>num(n)+' '+t(n===1?'Beleg':'Belege');
  // Kontextzeile unter einem Beleg: Nachbarwörter der Handschrift, darunter ihre Wiedergaben je Ausgabe; das Wort hervorgehoben
  const ctxOn=()=>{try{return localStorage.getItem('wcTrCtx')!=='0';}catch{return true;}};
  function context(state,hit,sources,esc){
   return contextLines(sources.map(i=>state.api.mishnahContext?.(hit,i)).filter(Boolean),esc);
  }
+ const contextLine=(xs,before,after,esc)=>(before?'… ':'')+xs.map(x=>x.on?`<mark>${esc(x.t)}</mark>`:esc(x.t)).join(' ').replace(/\s+([,.;:!?])/g,'$1')+(after?' …':'');
+ const translationLine=(c,esc)=>c.de.length?`<span class="wcCxDe" lang="${c.lang||'de'}" dir="ltr">${contextLine(c.de,c.before,c.after,esc)}</span>`:'';
  function contextLines(parts,esc){
   if(!parts.length)return '';
-  const line=(xs,before,after)=>(before?'… ':'')+xs.map(x=>x.on?`<mark>${esc(x.t)}</mark>`:esc(x.t)).join(' ').replace(/\s+([,.;:!?])/g,'$1')+(after?' …':'');
+  const line=(xs,before,after)=>contextLine(xs,before,after,esc);
   const he=parts[0].he.length?`<span class="wcCxHe" lang="he" dir="rtl">${line(parts[0].he,parts[0].before,parts[0].after)}</span>`:'';
-  const de=parts.map(c=>c.de.length?`<span class="wcCxDe" lang="de" dir="ltr">${line(c.de,c.before,c.after)}</span>`:'').join('');
+  const de=parts.map(c=>translationLine(c,esc)).join('');
   return he||de?`<div class="wcCx">${he}${de}</div>`:'';
  }
  const contextToggle=(esc,t)=>`<div class="cxT"><button type="button" class="wcTrCtxT" aria-pressed="${ctxOn()}">${esc(t(ctxOn()?'Kontext ausblenden':'Kontext zeigen'))}</button></div>`;
@@ -88,7 +91,7 @@ window.MishnahWordCard = (() => {
   }).join('');
   const more=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
   return `<section class="wcSec mhCardTranslations"><h4>${esc(title)}</h4><div class="wcTrTabs">${tabs}</div><p class="muted">${esc(I18N.t('{} von {} Belegen mit wortweise geprüfter Einzelzuordnung',num(counts[edition]),num(state.hits.length)))}</p>
-   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}" title="${esc(t('Formen eines deutschen Worts zusammenfassen (heiratet, geheiratet hat, darf … heiraten → heiraten); ausgeschaltet zählt jeder Wortlaut einzeln'))}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
+   <strong>${esc(total===1?belege(1,t):I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}" title="${esc(t('Formen eines deutschen Worts zusammenfassen (heiratet, geheiratet hat, darf … heiraten → heiraten); ausgeschaltet zählt jeder Wortlaut einzeln'))}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
    ${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}${reversePanel(state,esc,t)}</section>`;
  }
  // Talmud: Goldschmidt (Bavli) und Guggenheimer (Jeruschalmi, Seder Seraim), nach der Wort-für-Wort-Zuordnung (talmud-wiedergaben/)
@@ -112,7 +115,7 @@ window.MishnahWordCard = (() => {
   }).join('');
   const all=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
   return wrap(`<p class="muted">${esc(I18N.t('{} von {} Belegen mit eindeutiger Einzelzuordnung.',num(known),num(state.hits.length))+seraim)}</p>
-   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
+   <strong>${esc(total===1?belege(1,t):I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
    ${total?`<div class="wcTrBody"><div class="wcTrRingW">${window.WordCardChart.ring(slices,total,state.root||state.ctx.head,title,esc,num,percent)}</div><div class="wcTrL">${rows}${all}</div></div>`:''}`);
  }
  // Hinweis im Mischna-Überblick: dasselbe Wort in der Tosefta, mit Sprung zum Vergleich
@@ -124,19 +127,22 @@ window.MishnahWordCard = (() => {
  function overview(state,formsList,esc,t){
   const {api,hits,refs}=state,counts=new Map();
   for(const h of hits)counts.set(h.title,(counts.get(h.title)||0)+1);
+  const plain=x=>x.replace(/^Mishnah |['’]/g,''),seder=state.scope==='yerushalmi'?new Map(Object.entries(api.mishnahBooks||{}).map(([k,b])=>[plain(k),b.order[0]])):null; // Jeruschalmi: Ordnungen wie in der Mischna
+  const sederOf=name=>seder?.has(plain(name||''))?t(orders[seder.get(plain(name))-1]):'';
+  const talmud=state.scope==='bavli'||state.scope==='yerushalmi';
   const academy=state.academy,tos=!academy&&state.scope==='Tosefta'&&!!api.toseftaBooks; // Tosefta: eigene Traktate und Überschrift
   const books=academy?academy.books.map(b=>[b.title,b]):Object.entries(tos?api.toseftaBooks:api.mishnahBooks).sort((a,b)=>a[1].order[0]-b[1].order[0]||a[1].order[1]-b[1].order[1]);
   const bars=books.map(([title,{order,words,group,name:short}])=>{
    const name=short||title.replace(/^(Mishnah|Tosefta) | \(Lieberman\)$/g,''),count=counts.get(title)||0,rate=words?1000*count/words:0;
-   return {key:state.scope+'|'+title,corpus:state.scope,group:group||t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+num(count)+' '+t('Belege')+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};
+   return {key:state.scope+'|'+title,corpus:state.scope,group:sederOf(short)||group||t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+belege(count,t)+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};
   });
   const chart=window.WordCardChart.render(bars,esc,{},true);
   const forms=formsList.slice(0,12).map(([form,rows])=>`<button type="button" class="fmF" data-f="${esc(form)}"><span lang="he" dir="rtl">${esc(form)}</span><small>${num(api.count(rows))}×</small></button>`).join('');
   const book=state.book?bars.find(b=>b.key===state.book):null;
   return `<div class="wcAct"><button type="button" class="wcAll" data-m-tab="concordance">${esc(t(state.root?'Alle Stellen dieser Wurzel':'Alle Stellen dieses Wortes'))} <small>${num(hits.length)}</small></button><button type="button" data-m-copy>${esc(t('Als Text kopieren'))}</button></div>
-   ${academy||tos?'':tosHint(state,esc,t)}<section class="wcSec"><h4>${esc(academy?t('Verteilung')+' · '+academy.name:t(tos?'Verteilung in der Tosefta':'Verteilung in der Mischna'))} <small>${esc(I18N.t(academy?'{} Belege in {} von {} Werken':'{} Belege in {} von {} Traktaten',num(hits.length),num(counts.size),num(books.length)))}</small><button type="button" class="wcLink" data-m-density aria-pressed="${!!state.density}">${esc(t(state.density?'Absolute Häufigkeit':'je 1000 Wörter'))}</button></h4>${chart}
+   ${academy||tos?'':tosHint(state,esc,t)}<section class="wcSec"><h4>${esc(academy?t('Verteilung')+' · '+academy.name:t(tos?'Verteilung in der Tosefta':'Verteilung in der Mischna'))} <small>${esc(hits.length===1?belege(1,t):I18N.t(academy&&!talmud?'{} Belege in {} von {} Werken':'{} Belege in {} von {} Traktaten',num(hits.length),num(counts.size),num(books.length)))}</small><button type="button" class="wcLink" data-m-density aria-pressed="${!!state.density}">${esc(t(state.density?'Absolute Häufigkeit':'je 1000 Wörter'))}</button></h4>${chart}
    ${book?`<div class="wcRefBox"><strong>${esc(book.label)}</strong>${refs(hits.filter(h=>state.scope+'|'+h.title===book.key))}</div>`:''}</section>
-   <section class="wcSec"><h4>${esc(t('Häufigste Formen'))} <button type="button" class="wcLink" data-m-tab="forms">${esc(I18N.t('alle {} Formen',num(formsList.length))+' →')}</button></h4>
+   <section class="wcSec"><h4>${esc(t('Häufigste Formen'))} ${formsList.length>1?`<button type="button" class="wcLink" data-m-tab="forms">${esc(I18N.t('alle {} Formen',num(formsList.length))+' →')}</button>`:''}</h4>
    <div class="wcFiltForms">${forms}</div><div class="wcRefBox" data-filt-refs></div></section>${academy?(state.wording?talmudTranslations(state,esc,t):''):tos?'':translations(state,esc,t)}`;
  }
  // Mischna und Tosefta nebeneinander: je Traktat ein Balken für die Mischna und dahinter einer für die Tosefta
@@ -145,7 +151,7 @@ window.MishnahWordCard = (() => {
   for(const h of hits){const k=h.corpus+'|'+h.title;counts.set(k,(counts.get(k)||0)+h.n);}
   const tosOf=new Map();for(const [title,b] of Object.entries(T))if(b.mishnah){if(!tosOf.has(b.mishnah))tosOf.set(b.mishnah,[]);tosOf.get(b.mishnah).push(title);}
   const bar=(corpus,title,order,words)=>{const name=title.replace(/^(Mishnah|Tosefta) | \(Lieberman\)$/g,''),count=counts.get(corpus+'|'+title)||0,rate=words?1000*count/words:0;
-   return {key:corpus+'|'+title,corpus,group:t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+t(corpus==='Tosefta'?'Tosefta':'Mischna')+' · '+num(count)+' '+t('Belege')+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};};
+   return {key:corpus+'|'+title,corpus,group:t(orders[order[0]-1]),name,n:state.density?rate:count,label:name+' · '+t(corpus==='Tosefta'?'Tosefta':'Mischna')+' · '+belege(count,t)+(state.density?' · '+num(rate)+' '+t('je 1000 Wörter'):'')};};
   const bars=[];for(const [title,b] of Object.entries(M).sort((a,c)=>a[1].order[0]-c[1].order[0]||a[1].order[1]-c[1].order[1])){bars.push(bar('Mishnah',title,b.order,b.words));for(const tt of (tosOf.get(title)||[]).sort((a,c)=>T[a].order[1]-T[c].order[1]))bars.push(bar('Tosefta',tt,b.order,T[tt].words));}
   const sum=c=>{const xs=hits.filter(h=>h.corpus===c);return [xs.reduce((n,h)=>n+h.n,0),new Set(xs.map(h=>h.title)).size];},[mn,mb]=sum('Mishnah'),[tn,tb]=sum('Tosefta');
   const book=state.book?bars.find(b=>b.key===state.book):null;
@@ -170,5 +176,5 @@ window.MishnahWordCard = (() => {
  }
  // Kontext unter einem Beleg der Stellenlisten (Mischna mit beiden Ausgaben, Tosefta nur hebräisch)
  function refContext(state,hit,esc){return hit?.token!=null&&ctxOn()?context(state,hit,hit.corpus==='Mishnah'?[0,1]:[0],esc):'';}
- return {overview,copyText,refContext,compare,contextLines,contextToggle,ctxOn};
+ return {overview,copyText,refContext,compare,contextLines,translationLine,contextToggle,ctxOn};
 })();

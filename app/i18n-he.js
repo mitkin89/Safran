@@ -2,6 +2,7 @@
 window.I18N_HE = {
 "exact": {
     "Verteilung in der Mischna": "התפלגות במשנה",
+    "Beleg": "מופע",
     "{} Belege in {} von {} Traktaten": "{} מופעים ב־{} מתוך {} מסכתות",
     "Wort {}": "מילה {}",
     "Rückübersetzung": "תרגום הפוך",
