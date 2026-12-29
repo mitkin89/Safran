@@ -19,6 +19,8 @@ window.LibraryCommentary = (() => {
     const { jumpTo, openInPane2, ctxShow, panelScrollTo, IS_PANE2 } = navigation;
     const cmtClosed = new Set();
     let cmtToken = 0;
+    let probe = null; // vom Rundgang (tour.js) kurz gezeigte Kommentare
+    window.__cmtProbe = names => { probe = names; if (!$('#cmtPanel').hidden) renderCmt(); };
     // Höhe des festen Kopfes merken, damit die Kommentatornamen darunter hängen bleiben
     // Kopf in einer Zeile (Vers, Leiste, Ganzes Kapitel, Schließen), sobald die Breite reicht; sonst zwei Zeilen
     const oneLine = () => { const h = $('#cmtHead'); if (!h.clientWidth) return; const over = () => h.scrollWidth > h.clientWidth; h.classList.remove('tight'); h.classList.add('oneline'); if (over()) h.classList.add('tight'); if (over()) h.classList.remove('oneline', 'tight'); }; // tight: „Folgen“ nur als Zeichen
@@ -126,7 +128,8 @@ window.LibraryCommentary = (() => {
       let chosen = selection.all ? list.filter(g => avail.has(g.book)) : list.filter(g => selection.selected.has(g.name) && avail.has(g.book));
       if (!selection.touched) { const pre = new Set(listPrio.filter(g => avail.has(g.book)).slice(0, 2)); chosen = list.filter(g => pre.has(g)); }
       selection.lastChosen = chosen.map(g => g.name);
-      const showAll = (selection.touched && selection.all) || (!selection.touched && !chosen.length); // „Alle“ (oder nichts Vorausgewähltes): alle in dieser Sprache vorhandenen Kommentare zeigen
+      if (probe) chosen = list.filter(g => probe.includes(g.name) && avail.has(g.book)); // Rundgang: kurz vorgeführt, die eigene Auswahl bleibt
+      const showAll = !probe && ((selection.touched && selection.all) || (!selection.touched && !chosen.length)); // „Alle“ (oder nichts Vorausgewähltes): alle in dieser Sprache vorhandenen Kommentare zeigen
       if (showAll) chosen = list.filter(g => avail.has(g.book));
       const ok0 = g => avail.has(g.book);
       // Porträt wie in der Überschrift des Kommentars: nach Name, Fassung in der gewählten Sprache, Buchtitel

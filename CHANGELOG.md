@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Tour in the browser:** the card is readable in dark mode; two more stops, “Urim and Tummim” (German interface) and the map; the link …/safran/#rundgang (or #tour) starts it directly.
 - **Urim:** 44 chapters from the Torah and the Prophets now also draw on Joshua Berman’s *Inconsistency in the Torah* (2017): how Hittite kings retold the past when they renewed a treaty (Deuteronomy 1–3), Ramses II’s Kadesh inscriptions beside Exodus 14–15, how ancient law collections were used (Exodus 21), and how the Prophets combine laws from several books of the Torah.
 - **Urim:** two more books by Joshua Berman in 50 chapters, *Created Equal* (2008) and *Ani Maamin* (2020): every Israelite in the place of the treaty king (Exodus 19), what Israel’s king lacks compared with his neighbours (Deuteronomy 17), land and debt (Leviticus 25, Deuteronomy 15), Moses and Sargon (Exodus 2), and his critical questions about the 600,000 (Exodus 12, Numbers 1), Rahab’s speech (Joshua 2) and change in halakha (Deuteronomy 4 and 12), each with his reasons.
 - **Map:** it can now be opened in every chapter. Where a chapter names no places the map icon stays colorless.

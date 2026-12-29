@@ -752,6 +752,7 @@ window.LibraryMap = (() => {
   // Orte eines Absatzes aus „Urim“ (vfv-orte.js): [[deutscher Name, „Name|Länge|Breite“ aus map/places.js]]; die Karte beschriftet sie mit den Namen aus dem Text
   const urimIdx = k => { if (!MP.byKey) { MP.byKey = new Map(); BM.places.forEach((p, i) => { const q = `${p[0]}|${p[2]}|${p[3]}`; if (!MP.byKey.has(q)) MP.byKey.set(q, i); }); } return MP.byKey.get(k); };
   window.__mapUrimUnsure = k => { const i = BM && urimIdx(k); return i != null && mapConf(BM.places[i]) < 500; };
+  window.__mapReset = () => { if (!BM) return; MP.over = null; MP.cur = mapChapPlaces(); MP.sel = -1; }; // nach dem Rundgang wieder das geöffnete Kapitel
   window.__mapOpenUrim = (label, orte) => {
     if (!BM) return 0; const names = {}, list = []; for (const [n, k] of orte) { const i = urimIdx(k); if (i != null && !names[i]) { names[i] = n; list.push({ i, vs: [] }); } } if (!list.length) return 0;
     mapPush(); MP.over = { label, list, names }; mapOpen(); MP.over = { label, list, names }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = true;
