@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Language (browser version):** the “New to Safran?” card offers Deutsch · English · עברית; choosing one restarts Genesis 1 with the matching translation. The last stop of the tour says where to change the language later. With a Hebrew browser or system the interface now starts in Hebrew, and the Westminster text no longer carries a German label in the English and Hebrew interface.
 - **Phone, choosing a passage:** Mishnah, Bavli and Yerushalmi now have the same picker as the Tanakh, with orders, tractates and chapters or folios; switching work keeps the tractate. In German the title bar shows German tractate names.
 - **Word cards, Talmud:** the sentence was missing where the word is followed by a closing quotation mark; the bare word number next to a reference is gone while sentences are shown.
 - **Urim and Tummim** are now the standard commentaries: selected everywhere until you deselect them, and at the top of the list of commentators. At first the comments open in the language of the interface.

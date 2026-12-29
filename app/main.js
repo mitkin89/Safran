@@ -242,8 +242,9 @@ function openOffline() {
 
 // ---------- Oberflächensprache (die Oberfläche meldet ihre Wahl; wird für Menü und Dialoge gemerkt) ----------
 const langFile = () => path.join(app.getPath('userData'), 'ui-lang.txt');
+const localeLang = () => { const l = app.getLocale(); return /^de/i.test(l) ? 'de' : /^(he|iw)/i.test(l) ? 'he' : 'en'; };
 let UI_LANG = 'de';
-try { const l = require('fs').readFileSync(langFile(), 'utf8').trim(); if (l === 'en' || l === 'de' || l === 'he') UI_LANG = l; else if (!/^de/i.test(app.getLocale())) UI_LANG = 'en'; } catch { if (!/^de/i.test(app.getLocale())) UI_LANG = 'en'; }
+try { const l = require('fs').readFileSync(langFile(), 'utf8').trim(); if (l === 'en' || l === 'de' || l === 'he') UI_LANG = l; else UI_LANG = localeLang(); } catch { UI_LANG = localeLang(); }
 const M = (de, en) => (UI_LANG === 'de' ? de : en);
 // Chromium-Oberfläche (Bestätigungsdialoge „OK / Abbrechen“, Kontextmenüs) in der Sprache der Oberfläche; gilt ab dem nächsten Start
 try { if (!app.isReady()) app.commandLine.appendSwitch('lang', UI_LANG === 'he' ? 'he' : UI_LANG === 'en' ? 'en-US' : 'de'); } catch { /* egal */ }

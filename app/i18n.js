@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   let lang = 'de';
-  try { lang = localStorage.getItem('uiLang') || (/^de\b/i.test(navigator.language || '') ? 'de' : 'en'); } catch { /* egal */ }
+  try { lang = localStorage.getItem('uiLang') || (/^de\b/i.test(navigator.language || '') ? 'de' : /^(he|iw)\b/i.test(navigator.language || '') ? 'he' : 'en'); } catch { /* egal */ }
   if (lang !== 'de' && lang !== 'en' && lang !== 'he') lang = 'de';
   const fill = (s, args) => { let i = 0; return String(s).replace(/\{#?\}/g, () => (i < args.length ? args[i++] : '')); };
   const api = { lang, loc: lang === 'de' ? 'de-DE' : lang === 'he' ? 'he-IL' : 'en-US', t: (s, ...a) => fill(s, a), tr: s => s, set(l) { try { localStorage.setItem('uiLang', l); } catch { /* egal */ } location.reload(); } };
@@ -14,6 +14,7 @@
   if (lang === 'de') return;
 
   const EN = {
+    ', mit Morphologie)': ', with morphology)',
     'Zählung nach Zuckermandel (ALMA); im Text: {}': 'Zuckermandel numbering (ALMA); in the text: {}',
     'ungefähr': 'approximately',
     // Nachgetragen 2026-12-04: Wortbestimmung, Masora, Leser, Notizbuch, Apparatus, Link-Suche

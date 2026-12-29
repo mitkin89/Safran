@@ -237,6 +237,7 @@ window.I18N_HE = {
 "Klick auf einen Balken zeigt die Stellen des Buches": "לחיצה על עמודה מציגה את הפסוקים בספר",
 "Häufigste Formen": "הצורות הנפוצות",
 "alle {} Formen": "כל {} הצורות",
+", mit Morphologie)": ", עם מורפולוגיה)",
 "Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.": "מופעים וצורות לפי כתר לנינגרד (OSHB); נספרות מילים מנוקדות עם הלמה הזאת. החיפוש „כל המופעים“ נעשה לפי כתיב הלמה ועשוי למצוא גם מילים הנכתבות באותו אופן.",
 "Kein Eintrag in den Wörterbüchern.": "אין ערך במילונים.",
 "Im Reiter „Wörterbuch“ öffnen": "פתיחה בלשונית „מילון“",

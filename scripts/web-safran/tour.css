@@ -6,3 +6,4 @@
 #tourKarte .tZu { position: absolute; top: 4px; inset-inline-end: 4px; width: 40px; height: 40px; border: 0; background: none; color: inherit; font-size: 15px; }
 #tourKarte .tFuss, #tourAngebot div { display: flex; align-items: center; gap: 8px; } #tourKarte .tFuss .muted { margin-inline-end: auto; font-size: 13px; } #tourKarte .tFuss button, #tourAngebot button { min-height: 40px; padding: 0 14px; font-size: 15px; }
 #tourAngebot { z-index: 40; right: 18px; bottom: 18px; } .handy #tourAngebot { left: 10px; right: 10px; bottom: calc(var(--hUnten) + 10px); width: auto; }
+#tourAngebot .tSprachen { margin-top: 10px; padding-top: 6px; border-top: 1px solid var(--line, #8883); gap: 2px; } #tourAngebot .tSprachen button { border: 0; background: none; color: inherit; padding: 0 10px; } #tourAngebot .tSprachen button[aria-pressed=true] { font-weight: 600; color: var(--accent, #1f4e8c); }
