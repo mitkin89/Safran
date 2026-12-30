@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline** (menu “…”, on phones under “More”): from Abraham to Nehemiah, with kings, judges, prophets, powers and events. Dates follow K. A. Kitchen; the patriarchs are given with approximate years. A click shows verses, a short explanation, the source, the map and related ancient texts. It opens at the time of the current chapter.
 - **Urim, 1 and 2 Kings:** new notes on excavations (Samaria, Jezreel, Megiddo, Tirzah, Dan, Hazor, Tel Rehov) after Omer Sergi’s book of 2026, with dissenting views.
 - **Book field at the top left:** below the recently opened places it also lists your last search terms; a click repeats the search. Searches started from this field are now remembered under “Recent searches” as well.
 - The “…” menu now names Safran’s author, Igor Mendel Itkin.

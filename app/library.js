@@ -3243,6 +3243,10 @@
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
   window.__safranSearchForm = o => searchUI.searchForm(o); // Wort-Popup → Wortmerkmal-Suche
+  // Zeitleiste (⋯, am Handy unter „Mehr“): springt beim Öffnen zu der Zeit, von der das offene Kapitel erzählt
+  const chronUI = window.LibraryChronologie.create({ $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { showTab('read'); window.__mapShowPlace(i); },
+    current: () => { const ch = view?.group && linksUI.TANAKH_BOOKS.has(view.group.title) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
+  $('#openChron').onclick = () => { $('#moreMenu').open = false; chronUI.open(); }; window.__zeitleiste = () => chronUI.open();
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),
@@ -3250,6 +3254,7 @@
       { icon: '💬', label: 'Kommentare', key: (/Mac/.test(navigator.platform) ? '⌘' : 'Strg') + '+K', run: () => $('#cmtBtn')?.click() },
       { icon: '✦', label: 'Alles zu dieser Stelle', key: (/Mac/.test(navigator.platform) ? '⌘' : 'Strg') + '+I', run: () => apToggle(true) },
       { icon: '🗺', label: 'Karte', run: () => mapUI.mapOpen?.() },
+      { icon: '⏳', label: 'Zeitleiste', run: () => chronUI.open() },
       { icon: '🔎', label: 'Suche', run: () => document.querySelector('nav button[data-tab=search]')?.click() },
       { icon: 'א', label: 'Suche nach Wortmerkmalen', run: () => { document.querySelector('nav button[data-tab=search]')?.click(); $$('#sModes [role="tab"]').find(b => b.dataset.mode === 'syntax')?.click(); } },
       { icon: '📕', label: 'Wörterbuch', run: () => document.querySelector('nav button[data-tab=dict]')?.click() },
