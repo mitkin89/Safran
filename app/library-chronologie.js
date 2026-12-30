@@ -1,11 +1,13 @@
-// Zeitleiste: von Awraham bis Nechemja, Daten nach Kitchen (chronologie-data.js, wird erst beim Öffnen geladen).
+// Zeitleiste: von Awraham bis Raw Hai Gaon, bis 430 v. nach Kitchen (chronologie-data.js), danach nach der Encyclopaedia Judaica (chronologie-spaet.js);
+// beide werden erst beim Öffnen geladen. Jahre n. sind negative Zahlen.
 // Die Zeit läuft von oben nach unten: Spalten mit Regierungszeiten, rechts die Ereignisse. Ein Klick zeigt Verse, Erklärung und Quelle.
 window.LibraryChronologie = (() => {
 'use strict';
 const BOOK = { Genesis: 'Gen', Exodus: 'Ex', Numbers: 'Num', Deuteronomy: ['Dtn', 'Deut'], Joshua: ['Jos', 'Josh'], Judges: ['Ri', 'Judg'], 'I Samuel': ['1 Sam', '1 Sam'], 'II Samuel': ['2 Sam', '2 Sam'], 'I Kings': ['1 Kön', '1 Kgs'], 'II Kings': ['2 Kön', '2 Kgs'], Isaiah: ['Jes', 'Isa'], Jeremiah: ['Jer', 'Jer'], Ezekiel: ['Ez', 'Ezek'], Hosea: ['Hos', 'Hos'], Amos: 'Am', Micah: ['Mi', 'Mic'], Nahum: 'Nah', Zephaniah: ['Zef', 'Zeph'], Haggai: ['Hag', 'Hag'], Zechariah: ['Sach', 'Zech'], Esther: ['Est', 'Esth'], Daniel: 'Dan', Ezra: ['Esra', 'Ezra'], Nehemiah: ['Neh', 'Neh'], 'II Chronicles': ['2 Chr', '2 Chr'] };
 const URIM = new Set(['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah']);
-const parse = ref => { const m = /^(.*) (\d+):(\d+)$/.exec(ref); return { book: m[1], ch: +m[2], v: +m[3] }; };
-const refLabel = (ref, de) => { const { book, ch, v } = parse(ref), b = BOOK[book]; return `${Array.isArray(b) ? b[de ? 0 : 1] : b || book} ${ch}${de ? ',' : ':'}${v}`; };
+const EINE = new Set(['j', 'i', 'k', 'r', 'ho', 'ha', 'gs', 'gp']), SCHMAL = new Set(['p', 'g', 'ge', 'ei', 'bb', 'pe']); // Spalten mit Nachfolgern; schmale Spalten mit senkrechten Namen
+const parse = ref => { const m = /^(.*) (\d+):(\d+)$/.exec(ref); return m ? { book: m[1], ch: +m[2], v: +m[3] } : { book: ref, ch: 0, v: 0 }; };
+const refLabel = (ref, de) => { const { book, ch, v } = parse(ref), b = BOOK[book]; if (!b) return de && window.Refs?.deRef?.(ref) || ref; return `${Array.isArray(b) ? b[de ? 0 : 1] : b || book} ${ch}${de ? ',' : ':'}${v}`; };
 // Balken einer Spalte: gleichzeitige nebeneinander (Teilspalten), sehr kurze Zeiten mindestens min hoch, der nächste rückt nach
 function pack(list, y, min, single) { // single: Könige folgen aufeinander, also immer eine Spalte
   const cols = [];
@@ -56,9 +58,14 @@ function outlineItems(ranges, outlines) {
 }
 function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
+  const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
-  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.').replace('Herbst', 'autumn').replace('August', 'August').replace('Oktober', 'October').replace('Dezember', 'December').replace('Februar ', 'February ');
-  const era = s => t('{} v.', L() === 'he' ? when(s).replace(/(late |early )?(\d+)th(?:–(\d+)th)? c\./, (_, w, a, b) => `${w ? w[0] === 'l' ? 'סוף ' : 'ראשית ' : ''}המאה ה־${a}${b ? '–' + b : ''}`) : when(s));
+  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d)\. Hälfte /g, (_, n) => n === '1' ? 'first half of the ' : 'second half of the ').replace(/(\d+)\.(?=[– ])/g, (_, n) => n + (['th', 'st', 'nd', 'rd'][n] || 'th')).replace('Jh.', 'c.').replace('Herbst', 'autumn').replace('August', 'August').replace('Oktober', 'October').replace('Dezember', 'December').replace('Februar ', 'February ').replace('Mitte ', 'mid-').replace(/bis (?=\d)/, 'until ').replace(/ab (?=\d)/, 'from ');
+  const HEW = { 'late ': 'סוף ', 'early ': 'ראשית ', 'mid-': 'אמצע ', 'first half of the ': 'מחצית ראשונה של ', 'second half of the ': 'מחצית שנייה של ' };
+  const wann = s => L() !== 'he' ? when(s) : when(s).replace(/(late |early |mid-|first half of the |second half of the )?(\d+)(?:th|st|nd|rd)(?:–(\d+)(?:th|st|nd|rd))? c\.(?!\d)/, (_, w, a, b) => `${HEW[w] || ''}המאה ה־${a}${b ? '–' + b : ''}`).replace('until c. ', 'עד בערך ').replace('from c. ', 'מבערך ').replace('until ', 'עד ').replace('from ', 'מ־').replace('after ', 'אחרי ').replace(/c\. (?=\d)/, 'בערך ').replace('August ', 'אוגוסט ').replace('December ', 'דצמבר ');
+  // „63 v.“, „70 n.“, „4 v.–6 n.“; ohne Zusatz ist v. gemeint. Nur die Jahre, wo der Abschnitt den Zusatz schon trägt
+  const era = s => / [vn]\./.test(s) ? s.split(/(?<= [vn]\.)–|(?<=Jh\.)–(?=\D)/).map((p, i, l) => { const z = / n\.$/.test(p) ? '{} n.' : / v\.$/.test(p) ? '{} v.' : ''; p = wann(p.replace(/ [vn]\.$/, '')); return z ? t(z, p) : p; }).join('–') : t('{} v.', wann(s));
+  const kurz = s => (s.match(/ v\./g) || []).length && / n\./.test(s) ? era(s) : / [vn]\./.test(s) ? wann(s.replace(/ [vn]\.$/, '')) : when(s);
   let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
@@ -75,35 +82,35 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   function keep(fn) { const b = box(), k = b.scrollHeight ? b.scrollTop / b.scrollHeight : 0; fn(); b.scrollTop = k * b.scrollHeight; }
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
-    dlg.querySelector('.zlSrc').textContent = t('Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr');
+    dlg.querySelector('.zlSrc').dir = 'auto'; dlg.querySelector('.zlSrc').textContent = t('Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr');
     dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
     // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
     dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
     const min = 19;
     box().innerHTML = D.sec.map(s => {
-      const [id, , , , from, to, px, step, ln] = s, y = v => (from - v) * px, H = (from - to) * px, lanes = ln.filter(k => !hidden.has(k)), inSec = it => it[2] <= from && it[2] >= to && (it[2] > to || id === 'exil');
-      const own = k => D.it.filter(it => it[1] === k && inSec(it));
+      const [id, , , , from, to, px, step, ln] = s, y = v => (from - v) * px, H = (from - to) * px, lanes = ln.filter(k => !hidden.has(k)), hier = it => inSec(s, it);
+      const own = k => D.it.filter(it => it[1] === k && hier(it));
       const fz = 36, fn = innerWidth < 720 ? 1 : 2; // Funde: Größe der Bilder, Teilspalten
-      const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="top:${y(v)}px"><b>${v}</b></i>`);
+      const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="top:${y(v)}px"><b>${Math.abs(v)}</b></i>`);
       const cols = lanes.map(k => {
-        if (k === 'f') { const l = packFinds(D.fu.filter(inSec), y, fz, fn), cut = v => Math.min(H, Math.max(0, y(v)));
+        if (k === 'f') { const l = packFinds(D.fu.filter(hier), y, fz, fn), cut = v => Math.min(H, Math.max(0, y(v)));
           return { w: `${fn * (fz + 3) + 6}px`, k, html: `<div class="zlLane zl-f">${l.map(({ it, c, top }) => { const x = it[11], i = D.fu.indexOf(it); return `${x.a ? `<i class="zlSpan" data-id="${it[0]}" style="top:${cut(x.a)}px;height:${cut(x.z) - cut(x.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${esc(pick(it, 5) + ', ' + era(it[4]))}" title="${esc(pick(it, 5) + ', ' + era(it[4]))}" style="top:${top}px;inset-inline-start:${6 + c * (fz + 3)}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join('')}</div>` }; }
-        const bars = pack(own(k), y, min, 'jikr'.includes(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = k === 'p' || k === 'g';
-        return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
+        const bars = pack(own(k), y, min, EINE.has(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = SCHMAL.has(k);
+        return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(kurz(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
       });
       const ev = own('e').sort((a, b) => b[2] - a[2]);
       // am Handy bekommen die Ereignisse genug Platz für „ca. 1260–1250“; reicht die Breite nicht für alle Spalten, lässt sich der Abschnitt seitlich schieben
       const eng = innerWidth < 720, wMin = eng ? 58 : 0, evMin = eng ? 112 : 0, breit = eng ? 32 + evMin + 5 * (cols.length + 1) + cols.reduce((n, c) => n + (c.w === '1fr' ? wMin : parseFloat(c.w)), 0) : 0;
       const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? `minmax(${wMin}px,var(--zlB))` : c.w).join(' ')} minmax(${evMin}px,1fr)`;
-      return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : `${from}–${to}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(when(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
-    }).join('') + `<p class="zlEnd muted">${esc(t('Regierungszeiten: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
+      return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : to < 0 ? `${Math.max(1, -from)}–${-to} n.` : `${from}–${Math.max(1, to)}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(kurz(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
+    }).join('') + `<p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
     place(); if (sel) mark(sel);
   }
   // Ereignisse stehen auf der Höhe ihres Jahres; wo es eng wird, rücken sie nach unten, und ein Strich zeigt auf das Jahr
   function place() {
     for (const g of box().querySelectorAll('.zlGrid')) {
       let end = -11; for (const e of g.querySelectorAll('.zlE')) { const y = +e.dataset.y, top = Math.max(y - 11, end); e.style.top = top + 'px'; e.style.setProperty('--zug', `${y - top}px`); end = top + e.offsetHeight + 3; }
-      for (const e of g.querySelectorAll('.zlFund')) end = Math.max(end, parseFloat(e.style.top) + e.offsetHeight);
+      for (const e of g.querySelectorAll('.zlFund, .zlBar')) end = Math.max(end, parseFloat(e.style.top) + e.offsetHeight);
       const h = parseFloat(g.style.height); if (end > h) g.style.height = end + 'px';
     }
   }
@@ -114,14 +121,14 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     const fund = x.b ? it : D.fu.find(f => f[11].zu?.includes(id)), pic = fund && bild.get(fund[11].b); // eigenes Bild oder das eines Fundes, der dazugehört
     const credit = pic && `<small>${pic.l ? esc(pic.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(pic.l)}">${m}</a>`) : esc(pic.q)} · <a class="anExt" data-url="${esc(pic.u)}">${esc(t('Quelle'))}</a></small>`;
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
-    const src = x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
+    const src = x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
     a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
     a.scrollTop = 0; mark(id); place(); alle = false; more(it);
   }
   // Unter der Erklärung: Zeitgenossen, Abschnitte der Gliederung, Lexikon und Thema
   async function more(it) {
     const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
-    const zeit = ['j', 'i', 'k', 'r', 'w', 'p', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
+    const zeit = ['j', 'i', 'k', 'r', 'w', 'ho', 'ha', 'p', 'ge', 'ei', 'bb', 'gs', 'gp', 'pe', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
     const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id];
     q.insertAdjacentHTML('afterend', `<div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
     const W = words(D, it), dazu = it[1] !== 'p';
@@ -174,7 +181,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   document.addEventListener('safran:absaetze', () => { urim().catch(() => {}); });
   document.addEventListener('click', e => { const b = e.target.closest?.('.vfZeit'); if (!b) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.zeit); }, true);
   async function load() {
-    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
+    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
     D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
   }
   async function open(id) {

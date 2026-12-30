@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline to the Geonim:** eight new periods lead from the last Persian kings to Rav Hai Gaon (430 BCE – 1040 CE): high priests, Hasmoneans, Herod, sages of the Mishnah, Amoraim in the Land of Israel and Babylonia, every gaon of Sura and Pumbedita, emperors and caliphs, and about 60 events, among them Hanukkah, the destruction of the Temple, Bar Kokhba, both Talmuds, and the beginnings of Christianity and Islam. Years follow the *Encyclopaedia Judaica* (2nd ed.), whose article is named with every entry; the texts are our own. A click opens the passages in the Talmud, Josephus and Maccabees, the older encyclopaedias and the topic page.
 - **Timeline, both ways:** ⏳ in the word card, the word popup, the encyclopaedia articles and the topic pages opens the timeline at that person or event; in *Urim* it shows the date of the chapter and leads from a picture to the find.
 - **Timeline, dated words:** the passages that Isaiah, Jeremiah, Ezekiel, Haggai and Zechariah date themselves, in the order of time, as dots on the prophet’s bar and as a list for the prophet and the king of that time.
 - **Timeline:** column headings and pictures of finds no longer lie on top of the details on the phone. Prophets, great powers and finds are now switches in a row of their own, clearly different from the periods you jump to; dates of events have more room on narrow screens, and with all columns shown the table can be moved sideways.

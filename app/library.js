@@ -3824,7 +3824,7 @@
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
     available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn',abarb:'#abBtn',vfv:'#vfBtn'}[key]).hidden),
-    launchers:[{after:'map',icon:'⏳',label:'Zeitleiste',title:'Zeitleiste von Awraham bis Nechemja: Könige, Propheten, Großmächte und Ereignisse, Daten nach Kitchen',run:()=>chronUI.open()}],
+    launchers:[{after:'map',icon:'⏳',label:'Zeitleiste',title:'Zeitleiste von Awraham bis zu den Geonim: Könige, Propheten, Gelehrte, Großmächte und Ereignisse',run:()=>chronUI.open()}],
     empty:key=>key==='map'&&$('#mapBtn').classList.contains('empty')?'Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen':'',
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
