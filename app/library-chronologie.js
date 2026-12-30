@@ -30,7 +30,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
   const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.');
-  const era = s => t('{} v.', when(s));
+  const era = s => t('{} v.', L() === 'he' ? when(s).replace(/(late |early )?(\d+)th(?:–(\d+)th)? c\./, (_, w, a, b) => `${w ? w[0] === 'l' ? 'סוף ' : 'ראשית ' : ''}המאה ה־${a}${b ? '–' + b : ''}`) : when(s));
   let dlg = null, D = null, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
