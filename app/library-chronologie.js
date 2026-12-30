@@ -63,7 +63,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button></div><div class="zlNav" role="group"></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
     dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
@@ -76,7 +76,9 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').textContent = t('Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr');
-    dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('') + '<span class="zlSp"></span>' + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" data-lane="${k}" aria-pressed="${!hidden.has(k)}">${esc(pick(D.lanes[k]))}</button>`).join('');
+    dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
+    // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
+    dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
     const min = 19;
     box().innerHTML = D.sec.map(s => {
       const [id, , , , from, to, px, step, ln] = s, y = v => (from - v) * px, H = (from - to) * px, lanes = ln.filter(k => !hidden.has(k)), inSec = it => it[2] <= from && it[2] >= to && (it[2] > to || id === 'exil');
@@ -90,8 +92,10 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
         return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
       });
       const ev = own('e').sort((a, b) => b[2] - a[2]);
-      const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? 'minmax(0,var(--zlB))' : c.w).join(' ')} minmax(0,1fr)`;
-      return `<section id="zl-${id}" class="zlSec"><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : `${from}–${to}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(when(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
+      // am Handy bekommen die Ereignisse genug Platz für „ca. 1260–1250“; reicht die Breite nicht für alle Spalten, lässt sich der Abschnitt seitlich schieben
+      const eng = innerWidth < 720, wMin = eng ? 58 : 0, evMin = eng ? 112 : 0, breit = eng ? 32 + evMin + 5 * (cols.length + 1) + cols.reduce((n, c) => n + (c.w === '1fr' ? wMin : parseFloat(c.w)), 0) : 0;
+      const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? `minmax(${wMin}px,var(--zlB))` : c.w).join(' ')} minmax(${evMin}px,1fr)`;
+      return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : `${from}–${to}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(when(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
     }).join('') + `<p class="zlEnd muted">${esc(t('Regierungszeiten: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
     place(); if (sel) mark(sel);
   }

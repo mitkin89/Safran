@@ -1863,6 +1863,7 @@
     "Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.": "Searches the Mishnah (Kaufmann manuscript) by Safran's morphology.",
     "Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.": "Searches the Tosefta (Vienna manuscript). Base forms according to Maʾagarim; part of speech, stem and tense only for verbs, proper names and particles.",
     "Belegte Kaufmann-Formen nach grammatischer Analyse. Vorsilben wie ו, ש, ב, כ, ל, מ sind abgetrennt, der Artikel steht in eigener Spalte. Mehrdeutige Formen können in mehreren Gruppen vorkommen. Klick auf eine Form zeigt ihre Stellen.": "Attested Kaufmann forms by grammatical analysis. Prefixes such as ו, ש, ב, כ, ל, מ are split off; the article has a column of its own. Ambiguous forms may appear in several groups. Click a form to see its passages.",
+"Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",
 "mit angehängtem Subjektpronomen": "with attached subject pronoun",

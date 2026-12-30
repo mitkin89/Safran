@@ -313,6 +313,7 @@ window.I18N_HE = {
 "Durchsucht die Mischna (Handschrift Kaufmann) nach Safrans Morphologie.": "מחפש במשנה (כתב יד קאופמן) לפי המורפולוגיה של ספרן.",
 "Durchsucht die Tosefta (Wiener Handschrift). Grundformen nach Maʾagarim; Wortart, Stamm und Zeitform nur bei Verben, Eigennamen und Partikeln.": "מחפש בתוספתא (כתב יד וינה). צורות היסוד לפי מאגרים; חלק דיבר, בניין וזמן רק בפעלים, בשמות פרטיים ובמיליות.",
 "Belegte Kaufmann-Formen nach grammatischer Analyse. Vorsilben wie ו, ש, ב, כ, ל, מ sind abgetrennt, der Artikel steht in eigener Spalte. Mehrdeutige Formen können in mehreren Gruppen vorkommen. Klick auf eine Form zeigt ihre Stellen.": "צורות מתועדות בכתב יד קאופמן לפי ניתוח דקדוקי. תחיליות כגון ו, ש, ב, כ, ל, מ הופרדו; ליידוע טור משלו. צורות רב־משמעיות עשויות להופיע בכמה קבוצות. לחיצה על צורה מציגה את מקומותיה.",
+"Einblenden:": "הצגה:",
 "Form unbestimmt": "צורה לא נקבעה",
 "Stamm unbestimmt": "בניין לא נקבע",
 "mit angehängtem Subjektpronomen": "עם כינוי נושא חבור",
