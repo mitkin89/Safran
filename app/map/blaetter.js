@@ -1,5 +1,5 @@
 // Themenblätter zur Zeitleiste auf der Karte: Listen aus dem Text, die man erst auf der Karte versteht. st: Einträge der Zeitleiste, bei denen das Blatt angeboten wird.
-// g: Gruppen { c: Farbe des Stammes, z: Zeichen auf der Karte, n: Name [de, en], r: Stelle, m: Lage des Zeichens, o: [[Lage, deutsch, englisch]] }; Lage = „Name|Länge“ aus places.js oder [Länge, Breite].
+// ref: Stelle, bei der die Karte das Blatt anbietet; nah: größter Zoom; w: Weg. g: Gruppen { c: Farbe des Stammes, z: Zeichen auf der Karte, n: Name [de, en], r: Stelle, m: Lage des Zeichens, o: [[Lage, deutsch, englisch]] }; Lage = „Name|Länge“ aus places.js oder [Länge, Breite].
 window.KARTEN_BLAETTER = (() => {
 const M = ['Megiddo|35.184', 'Megiddo', 'Megiddo'], T = ['Taanach|35.219', 'Taanach', 'Taanach'], B = ['Beth-shan|35.503', 'Bet-Schean', 'Beth-shean'], D = ['Dor|34.916', 'Dor', 'Dor'], A = ['Aijalon|35.024', 'Ajalon', 'Aijalon'], S = ['Shaalbim|34.987', 'Schaalbim', 'Shaalbim'], G = ['Gaza|34.464', 'Asa', 'Gaza'], SO = ['Socoh|35.032', 'Socho', 'Socoh'];
 return [
@@ -31,5 +31,23 @@ return [
   q: ['Kitchen, S. 33–34 und Tafel VI; Tübinger Bibelatlas, Blatt B IV 5.', 'Kitchen, pp. 33–34 and plate VI; Tübingen Bible Atlas, sheet B IV 5.'],
   g: [{ n: ['Hauptweg des Königs', 'The king’s main route'], o: [G, A, ['Upper Beth-horon|35.114', 'Bet-Choron', 'Beth-horon'], ['Gibeon|35.183', 'Giwon', 'Gibeon'], ['Zemaraim|35.212', 'Zemarajim', 'Zemaraim'], ['Tirzah|35.338', 'Tirza', 'Tirzah'], M] },
     { n: ['Über den Jordan und zurück', 'Across the Jordan and back'], o: [['Adam|35.547', 'Adam', 'Adam'], ['Succoth|35.621', 'Sukkot', 'Succoth'], ['Penuel|35.692', 'Penuel', 'Penuel'], ['Mahanaim|35.687', 'Machanajim', 'Mahanaim'], [[35.498, 32.457], 'Rechow', 'Rehob'], B, ['Shunem|35.334', 'Schunem', 'Shunem'], T] },
-    { n: ['Rückweg an der Küste', 'Return along the coast'], o: [[[35.078, 32.505], 'Aruna', 'Aruna'], SO, [[34.25, 31.29], 'Rafiach', 'Raphia']] }, { n: ['In den Negew', 'Into the Negev'], o: [['Arad|35.125', 'Arad', 'Arad']] }] }];
+    { n: ['Rückweg an der Küste', 'Return along the coast'], o: [[[35.078, 32.505], 'Aruna', 'Aruna'], SO, [[34.25, 31.29], 'Rafiach', 'Raphia']] }, { n: ['In den Negew', 'Into the Negev'], o: [['Arad|35.125', 'Arad', 'Arad']] }] },
+{ id: 'jes10', st: ['sanherib-e'], n: ['Der Marsch auf Jerusalem', 'The march on Jerusalem'], ref: 'Isaiah 10:28', nah: 22,
+  t: ['Jeschajahu ruft Ort um Ort aus, und jeder liegt näher an der Stadt. Rot ist das Heer, blau sind die Dörfer, die erschrecken. Durch die blauen muss es nicht gezogen sein. Der Feind meidet die bequeme Straße über den Bergrücken und nimmt die Schlucht bei Michmas.', 'Isaiah calls out place after place, each one closer to the city. Red is the army, blue are the villages in fear. The army need not have passed through the blue ones. The enemy avoids the easy road along the ridge and takes the gorge at Michmash.'],
+  u: ['Wer hier marschiert, ist umstritten: ein zweites Heer Sanheribs (701 v.), Sargon II. (720 v.) oder ein Feind, den der Prophet nur in einer Vision sieht. Mehr dazu steht in Urim zu Jes 10,28. Hohle Punkte: Die Lage ist unsicher. Der gestrichelte Weg ist vermutet.', 'Who is marching is disputed: a second army of Sennacherib (701 BCE), Sargon II (720 BCE), or an enemy the prophet sees only in a vision. More in Urim on Isa 10:28. Hollow dots: the location is uncertain. The dashed route is a guess.'],
+  q: ['Jes 10,28–32; Tübinger Bibelatlas, Blatt B IV 5 (Nebenkarte Jerusalem); Urim. Lagen: OpenBible.info, Migron nach dem Atlas.', 'Isa 10:28–32; Tübingen Bible Atlas, sheet B IV 5 (inset map of Jerusalem); Urim. Locations: OpenBible.info, Migron after the atlas.'],
+  w: [{ p: [[35.261, 31.917], [35.281, 31.88], [35.277, 31.873], [35.261, 31.858]] }, { p: [[35.261, 31.858], [35.244, 31.793]], s: 1 }],
+  g: [{ z: '1', c: 4, n: ['Der Feind kommt', 'The enemy arrives'], r: 'Isaiah 10:28', o: [['Aiath|35.261', 'Ajat', 'Aiath']] },
+    { z: '2', c: 4, n: ['Er zieht durch', 'He passes through'], r: 'Isaiah 10:28', o: [['Migron|35.281', 'Migron', 'Migron']] },
+    { z: '3', c: 4, n: ['Der Tross bleibt zurück', 'The baggage stays behind'], r: 'Isaiah 10:28', o: [['Michmash|35.277', 'Michmas', 'Michmash']] },
+    { z: '4', c: 4, n: ['Nachtlager jenseits der Schlucht', 'Night camp beyond the gorge'], r: 'Isaiah 10:29', o: [['Geba|35.261', 'Gewa', 'Geba']] },
+    { z: '5', c: 1, n: ['zittert', 'trembles'], r: 'Isaiah 10:29', o: [['Ramah|35.232', 'Rama', 'Ramah']] },
+    { z: '6', c: 1, n: ['flieht', 'flees'], r: 'Isaiah 10:29', o: [['Gibeah|35.231', 'Giwat Schaul', 'Gibeah of Saul']] },
+    { z: '7', c: 1, n: ['soll schreien', 'is to cry out'], r: 'Isaiah 10:30', o: [['Gallim|35.251', 'Gallim', 'Gallim']] },
+    { z: '8', c: 1, n: ['soll lauschen', 'is to listen'], r: 'Isaiah 10:30', o: [['Laishah|35.248', 'Lajscha', 'Laishah']] },
+    { z: '9', c: 1, n: ['das arme', 'the poor one'], r: 'Isaiah 10:30', o: [['Anathoth|35.258', 'Anatot', 'Anathoth']] },
+    { z: '10', c: 1, n: ['irrt davon', 'wanders off'], r: 'Isaiah 10:31', o: [['Madmenah|35.223', 'Madmena', 'Madmenah']] },
+    { z: '11', c: 1, n: ['bringt sich in Sicherheit', 'seeks shelter'], r: 'Isaiah 10:31', o: [[null, 'Gewim (Lage unbekannt)', 'Gebim (location unknown)']] },
+    { z: '12', c: 4, n: ['Letzter Halt vor der Stadt', 'Last halt before the city'], r: 'Isaiah 10:32', o: [['Nob|35.244', 'Now', 'Nob']] },
+    { c: 6, n: ['Er schwingt die Hand gegen', 'He shakes his fist at'], r: 'Isaiah 10:32', o: [['Jerusalem|35.234', 'Jerusalem', 'Jerusalem']] }] }];
 })();

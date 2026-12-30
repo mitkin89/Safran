@@ -249,7 +249,7 @@ window.LibraryMap = (() => {
     const shown = new Set(MP.lay.map(o => BM.places[o.i][0]));
     MBASE.forEach(b => { if (MP.s < b[5] || MP.s >= b[6] || shown.has(b[0])) return; const t = ll === 'de' ? b[1] : ll === 'he' ? b[2] : b[0], [x, y] = mapXY(b[3], b[4]), X = x * MP.s + MP.tx, Y = y * MP.s + MP.ty, tw = mapTextWidth(g, t), bb = { x: X - tw / 2 - 3 * r, y: Y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (!inside(bb) || hit(bb)) return; boxes.push(bb); g.globalAlpha = 0.85; txt(t, X - tw / 2, Y, b[7] ? '#1f4f7a' : '#5a4524', 2.5, 'rgba(255,255,255,.55)'); g.globalAlpha = 1; });
-    mapRouteDraw(g, r); // Routen liegen unter Markern und Namen
+    blattWeg(g, r); mapRouteDraw(g, r); // Routen liegen unter Markern und Namen
     // übrige Orte („alle Orte“): kleine Punkte in der Farbe der frühesten Epoche
     const colc = {}, col1 = i => { const k = mapPm(i); return colc[k] || (colc[k] = mapCols(i)[0] || MPCOL.B); };
     g.globalAlpha = 0.85; g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = r; MP.lay.forEach(o => { if (o.chap || o.x < -4 || o.y < -4 || o.x > w + 4 || o.y > h + 4) return; g.beginPath(); g.arc(o.x, o.y, 3 * r, 0, 7); g.fillStyle = col1(o.i); g.fill(); g.stroke(); }); g.globalAlpha = 1;
@@ -421,6 +421,7 @@ window.LibraryMap = (() => {
   function mapRouteBox() {
     const R = MP.route, t = I18N.t.bind(I18N); let h = '';
     if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="sub">${mapRefLinkTxt(R.ref)} · ${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})<br>${R.lines.map((l, k) => `<span class="chip" data-rl="${k}" title="${host.esc(t('Als Messung übernehmen (Länge, Höhenprofil)'))}">📏 ${k + 1} · ${Math.round(tot[k])} km</span>`).join(' ')}</div><div class="sub rcred">${host.esc(t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle und Richtung von Safran zugeordnet, ungefähr.'))}</div></div>`; }
+    const bh = host.view?.group ? (window.KARTEN_BLAETTER || []).filter(b => b.ref.startsWith(`${host.view.group.title} ${host.auChapter()}:`)) : []; if (bh.length) h += `<div class="sub blatt">${bh.map(b => `<button type="button" class="blB" data-blauf="${b.id}">🗂 ${host.esc(gebSpr(b.n))}</button>`).join('')}</div>`;
     const here = mapRoutesHere().filter(r => !R || r.id !== R.id);
     if (here.length) h += `<div class="sub">${host.esc(t('Routen in diesem Kapitel'))}: ${here.map(r => `<span class="chip" data-rt="${host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>`;
     return h;
@@ -519,7 +520,7 @@ window.LibraryMap = (() => {
   let placeTextsLoading = null;
   function mapPlaceTexts(i) {
     const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS;
-    if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.over?.zeit) { if (MP.sel === i) mapInfo(); } else if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
+    if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.over?.zeit) { if (MP.sel === i) mapInfo(); } else if (MP.sel === i || MP.sel < 0) mapInfo(); }).catch(() => {}); return ''; }
     const e = P[i], found = e ? [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)] : [];
     return mapTextRows('Hier gefunden', found);
   }
@@ -907,13 +908,20 @@ window.LibraryMap = (() => {
   const blaetter = s => (window.KARTEN_BLAETTER || []).filter(b => b.st.includes(s.id)), blattAn = () => MP.over?.blatt || null;
   function blattZeigen(id) {
     const s = ZT.list[ZT.k], B = blaetter(s).find(b => b.id === id); if (!B || blattAn() === B) { zeitGo(ZT.k, true); return; }
-    zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = zeitIdx(o[0]); if (i >= 0 && !names[i]) { names[i] = gebSpr(o.slice(1)); farbe[i] = blFarbe(x, k); if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
+    zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = o[0] ? zeitIdx(o[0]) : -1; if (i >= 0 && !names[i]) { names[i] = (x.z && !x.m ? x.z + ' ' : '') + gebSpr(o.slice(1)); farbe[i] = blFarbe(x, k); if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
     const list = Object.keys(names).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, farbe, zeit: true, blatt: B }; MP.cur = list; MP.vsel = null; MP.vnum = 0; MP.sel = -1; MP.grp = null; MP.route = null; host.$('#mapRoute').value = '';
     cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
   }
+  function blattWeg(g, r) { // Weg eines Blattes (w: [{ p: Punkte, s: 1 = nur vermutet }]): Pfeil am Ende jedes Stücks
+    const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round'; const f = '#a4161a';
+    for (const l of B.w) { const P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
+      g.setLineDash([]); g.lineWidth = 6 * r; g.strokeStyle = 'rgba(255,255,255,.8)'; zug(); g.lineWidth = 3 * r; g.strokeStyle = f; if (l.s) g.setLineDash([7 * r, 7 * r]); zug(); g.setLineDash([]);
+      for (let k = 1; k < P.length; k++) { const [a, b] = [P[k - 1], P[k]]; if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 34 * r) continue; const w = Math.atan2(b[1] - a[1], b[0] - a[0]), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, q = (d, n) => [x + Math.cos(w + d) * n * r, y + Math.sin(w + d) * n * r]; g.beginPath(); g.moveTo(...q(0, 8)); g.lineTo(...q(2.5, 7)); g.lineTo(...q(-2.5, 7)); g.closePath(); g.fillStyle = f; g.fill(); g.lineWidth = r; g.strokeStyle = '#fff'; g.stroke(); } }
+    g.restore();
+  }
   function blattZahlen(g, r, { boxes, inside }, malen) { // Nummer der Gruppe an ihrer Lage
     const B = blattAn(); if (!B) return; g.save(); g.font = `700 ${12.5 * r}px Georgia, serif`;
-    B.g.forEach((x, k) => { if (!x.z) return; const [X, Y] = mapXY(...x.m), cx = X * MP.s + MP.tx, cy = Y * MP.s + MP.ty, tw = mapTextWidth(g, x.z), b = { x: cx - tw / 2 - 6 * r, y: cy - 10 * r, w: tw + 12 * r, h: 20 * r }; if (!inside(b)) return; if (!malen) { boxes.push(b); return; }
+    B.g.forEach((x, k) => { if (!x.z || !x.m) return; const [X, Y] = mapXY(...x.m), cx = X * MP.s + MP.tx, cy = Y * MP.s + MP.ty, tw = mapTextWidth(g, x.z), b = { x: cx - tw / 2 - 6 * r, y: cy - 10 * r, w: tw + 12 * r, h: 20 * r }; if (!inside(b)) return; if (!malen) { boxes.push(b); return; }
       g.beginPath(); g.roundRect(b.x, b.y, b.w, b.h, 10 * r); g.fillStyle = blFarbe(x, k); g.fill(); g.lineWidth = 2 * r; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#fff'; g.fillText(x.z, cx - tw / 2, cy + 0.5 * r); });
     g.restore();
   }
@@ -924,7 +932,7 @@ window.LibraryMap = (() => {
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
     const s = ZT.list[ZT.k], B = blattAn(), px = [...(B ? MP.cur.map(c => c.i) : s.i).filter(i => i >= 0).map(i => BM.places[i]).filter(mapInMap).map(mapPx), ...(MP.route ? MP.route.lines.flat().map(c => mapXY(c[0], c[1])) : []), ...(B ? B.g.filter(x => x.m).map(x => mapXY(...x.m)) : [])];
-    const { d } = mapSize(); mapFitPts(px, (px.length > 1 ? 3 : 1.5) * d); mapClamp();
+    const { d } = mapSize(); mapFitPts(px, B?.nah || (px.length > 1 ? 3 : 1.5) * d); mapClamp();
   }
   function zeitGo(k, sanft) {
     k = Math.max(0, Math.min(ZT.list.length - 1, k)); const s = ZT.list[k], names = {}, set = new Set(); ZT.k = k; MP.jer = false; mapJerBtn();
@@ -955,11 +963,11 @@ window.LibraryMap = (() => {
   }
   function zeitLauf(on) { clearInterval(ZT.run); ZT.run = 0; if (on) ZT.run = setInterval(() => { if (ZT.k >= ZT.list.length - 1 || !MP.over?.zeit) zeitLauf(false); else if (MP.sel < 0) zeitGo(ZT.k + 1, true); }, 4000); const b = host.$('#mapZeit [data-z="lauf"]'); if (b) { b.textContent = on ? '⏸' : '▶'; b.title = I18N.t(on ? 'Anhalten' : 'Abspielen'); b.setAttribute('aria-label', b.title); } }
   function zeitAus() { cancelAnimationFrame(ZT.raf); if (!MP.over?.zeit) { zeitLauf(false); return; } MP.over = null; MP.vsel = null; MP.route = null; zeitStand(); }
-  async function zeitAn(id) {
+  async function zeitAn(id, blatt) {
     if (!BM) return; try { await zeitLaden(); } catch { return; } const c = window.__zeitStationen.hier();
     id ||= c && window.__zeitStationen.zu(c.book, c.ch); const k = ZT.list.findIndex(s => s.id === id), offen = !host.$('#mapPanel').hidden;
     if (offen) mapPush(); else { mapHistClear(); mapOpen(); } host.$('#mapOl').hidden = true;
-    requestAnimationFrame(() => requestAnimationFrame(() => zeitGo(k >= 0 ? k : Math.max(0, ZT.k), offen)));
+    requestAnimationFrame(() => requestAnimationFrame(() => { zeitGo(k >= 0 ? k : Math.max(0, ZT.k), offen); if (blatt) blattZeigen(blatt); }));
   }
   window.__mapZeit = BM ? zeitAn : null;
   function mapOpen() {
@@ -1054,6 +1062,7 @@ window.LibraryMap = (() => {
     host.$('#rOut').addEventListener('click', e => { if (host.$('#mapPanel').hidden || MP.over) return; const rw = e.target.closest('.row[data-l]'); if (!rw || (window.getSelection() + '').trim()) return; const v = +String(rw.dataset.l).split(':').pop(); if (v) mapVerseSet(v); });
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
+      const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
       const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else { host.$('#mapGeb').click(); mapInfo(); } return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }

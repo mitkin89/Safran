@@ -53,6 +53,9 @@ for a in rows:
     if not vs: continue
     t = (a.get('types') or [best[2] or ''])[0]
     places.append([re.sub(r' \d+$', '', a['friendly_id']), t, round(x, 3), round(y, 3), sorted(vs), HE.get(a['friendly_id'], ''), [al[:4] for al in sorted(alts, key=lambda q: -q[4])[:6]]]); fids.append(a['friendly_id'])
+# Eigene Korrektur: Das Migron von Jes 10,28 liegt vor Michmas, also nördlich der Schlucht (Tübinger Bibelatlas, Blatt B IV 5: Tell el-Askar). OpenBible setzt es mit dem Migron von 1 Sam 14,2 gleich.
+for p in places:
+    if p[0] == 'Migron' and any(v[:2] == (IDX['Isa'], 10) for v in p[4]): p[1:4] = ['settlement', 35.281, 31.88]; p[6].sort(key=lambda q: q[0] != 'Tell el Askar')
 data = {'W0': 24, 'N0': 42, 'ppd': 150, 'k': 0.84, 'w': 3528, 'h': 2700, 'books': BOOKS, 'places': places}
 open(out, 'w', encoding='utf8').write('// Orte: OpenBible.info Bible Geocoding Data (CC BY 4.0, https://www.openbible.info/geo); Verse auf hebräische Zählung umgerechnet\nwindow.BMAP = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 json.dump(fids, open(out + '.fids.json', 'w'), ensure_ascii=False)

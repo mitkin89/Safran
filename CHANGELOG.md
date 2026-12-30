@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, the march on Jerusalem:** a new theme sheet follows Isa 10:28–32 village by village. Theme sheets can now also be opened from the map while reading their chapter (1 Kgs 4, Judg 1, 1 Kgs 14, Isa 10). Migron of Isa 10:28 now lies north of Michmash (Tell el-Askar), as the text requires.
 - **Map, tribal areas:** from the entry into the land to the last judges, ⏳ Time on the map now shows the areas of the tribes after Josh 13–19, with Simeon inside Judah, Manasseh on both sides of the Jordan and the later Dan in the north. Each name in the legend opens its passage.
 - **Timeline, horizontal:** on wide screens a button (↔) lays the timeline on its side: the years run from left to right, with kings, prophets, powers and finds as rows above the events. The mouse wheel moves through time; the choice is remembered.
 - **Map, theme sheets:** in the timeline on the map, Solomon now offers his twelve districts (1 Kgs 4), the entry into the land the cities Israel did not conquer (Judg 1), and Shishak the places of his list at Karnak. Each group has its own colour and leads to its verse.

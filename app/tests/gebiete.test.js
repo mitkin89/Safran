@@ -24,3 +24,8 @@ test('Stämme: die Orte aus Jos 13–19 liegen im Gebiet ihres Stammes', () => {
     assert.deepEqual([...new Set(O.filter(p => !G.some(x => x.n[0] === n && drin(x.p, [p[2], p[3]]))).map(p => p[0]))].sort(), aus.split('|').sort(), n); }
   for (const p of P.places) { const T = G.filter(x => !x.e && drin(x.p, [p[2], p[3]])); assert.ok(T.length < 2, `${p[0]}: ${T.map(x => x.n[0])}`); }
 });
+test('Der Marsch auf Jerusalem: zwölf Stationen in der Reihenfolge des Textes, Migron liegt zwischen Ajat und Michmas', () => {
+  const B = window.KARTEN_BLAETTER.find(b => b.id === 'jes10'), lat = n => +ort(...B.g.flatMap(g => g.o).find(o => o[1] === n)[0].split('|'))[1];
+  assert.deepEqual(B.g.filter(g => g.z).map(g => +g.z), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]); const V = B.g.map(g => +g.r.split(':')[1]); assert.deepEqual(V, [...V].sort((a, b) => a - b));
+  assert.ok(lat('Ajat') > lat('Migron') && lat('Migron') > lat('Michmas') && lat('Michmas') > lat('Gewa') && lat('Gewa') > lat('Now') && lat('Now') > lat('Jerusalem'));
+});
