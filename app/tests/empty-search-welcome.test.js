@@ -5,7 +5,7 @@ function harness({results=[],body='',active=true}={}){
  const V={sres:{q:'ia 53',he:true,params:{lemma:false},res:{results,stats:results.length?[{title:'Genesis',n:1}]:[]}}};
  const nodes=new Map();const $=selector=>{if(!nodes.has(selector))nodes.set(selector,{innerHTML:'',style:{setProperty(){}},classList:{toggle(){}}});return nodes.get(selector);};
  let mounts=0;
- const ctx={V,view:active?V:{},tabs:[V],$,esc:x=>String(x),I18N:{t:x=>x},buildReadHtml:async()=>body,disp:{},mountNewTab:()=>mounts++,navigationUI:{saveSession(){},updateNav(){}},outlineUI:{olBtnRefresh(){}},renderTabs(){},runSres(){throw Error('Cached search must not run again');}};
+ const ctx={V,view:active?V:{},tabs:[V],$,esc:x=>String(x),I18N:{t:x=>x},buildReadHtml:async()=>body,disp:{},mountNewTab:()=>mounts++,navigationUI:{saveSession(){},updateNav(){}},outlineUI:{olBtnRefresh(){}},renderTabs(){},window:{LibraryRegister:{topicStrip:async()=>''}},runSres(){throw Error('Cached search must not run again');}};
  const html=source.slice(source.indexOf('  function newTabHtml()'),source.indexOf('  function mountNewTab()'));
  const render=source.slice(source.indexOf('  async function renderSres(V)'),source.indexOf('  // Klicks im Suchtab:'));
  const show=source.slice(source.indexOf('  function showView()'),source.indexOf('  function addTab('));

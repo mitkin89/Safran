@@ -136,3 +136,16 @@ test('Aufnahme: ohne Speicher keine ▶, mit Speicher Kapitel samt Versmarken; T
   assert.deepEqual(await (await go('index.json')).json(), ['Genesis_01.mp3']); assert.equal((await go('index.json', {}, {})).status, 404); assert.equal((await go('geheim.txt')).status, 404); assert.equal((await go('Genesis_01.mp3', {}, { AUDIO }, 'POST')).status, 405);
   const r = await go('Genesis_01.mp3', { Range: 'bytes=2-4' }); assert.equal(r.status, 206); assert.equal(r.headers.get('content-range'), 'bytes 2-4/10'); assert.equal(await r.text(), '234'); assert.equal((await go('Genesis_01.mp3')).status, 200);
 });
+
+test('Ladebildschirm: Pause im Hintergrund ist kein Fehler, die Meldung verschwindet, wenn der Rest doch noch kommt', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/start.js'), 'utf8').replace('__GR__', '{"a.js":10}');
+  let now = 0, next = null, ready = false, gone = false; const el = () => ({ style: {}, textContent: '', innerHTML: '', firstElementChild: { style: {} }, setAttribute() {}, append() {} }), parts = {};
+  const box = { querySelector: q => parts[q] ||= el(), classList: { add: c => { gone = c === 'weg'; } }, remove() {} }, ses = { neuGeholt: '3' };
+  const store = o => ({ getItem: k => o[k] ?? null, setItem: (k, v) => { o[k] = String(v); }, removeItem: k => { delete o[k]; } });
+  const g = { performance: { now: () => now }, localStorage: store({ uiLang: 'de', session: '1' }), sessionStorage: store(ses), navigator: { language: 'de' }, location: { hash: '', href: 'http://x/' }, addEventListener() {}, setTimeout: f => { next = f; }, clearTimeout() {}, URL,
+    document: { addEventListener() {}, getElementById: () => box, querySelector: () => ready ? {} : null, createElement: el } }; g.window = g;
+  require('node:vm').runInNewContext(src, g); const step = ms => { now += ms; const f = next; next = null; f && f(); }, text = () => parts['.wlText'].textContent;
+  step(100); step(120000); step(100); assert.match(text(), /^Safran wird geladen/);
+  for (let i = 0; i < 500; i++) step(100); assert.match(text(), /fehlgeschlagen/);
+  ready = true; step(100); assert.equal(gone, true); assert.equal(ses.neuGeholt, undefined);
+});
