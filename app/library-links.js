@@ -34,6 +34,16 @@ window.LibraryLinks = (() => {
     return rows;
   };
   const verseOf = lab => (/^\d+$/.test(lab) ? +lab : null);
+  // Auswahl im Verknüpfungs-Fenster: Vers (5) oder bei dreistufiger Zählung die Zeile „Kapitel:Absatz“ („10:5“, z. B. Josephus)
+  const rowOf = lab => { const v = verseOf(lab); return v != null ? v : /^\d+:\d+$/.test(lab || '') ? String(lab) : null; };
+  const hitsRow = (x, r) => {
+    if (r == null || x.v1 === 0) return true;
+    if (typeof r === 'number') return r >= x.v1 && r <= x.v2;
+    const [c, p] = r.split(':').map(Number);
+    return x.sub ? c === x.sub[0] && p >= x.sub[1] && p <= x.sub[2] : c >= x.v1 && c <= x.v2;
+  };
+  // Pfad ohne den namenlosen Hauptteil von Werken mit eigenem Vorwort (['', 12] = Buch 13 der „Altertümer“)
+  const numPath = s => (s && s.path || []).filter(x => x !== '');
   // ---------- Mischna ↔ Talmud: kleiner Sprung „→ Talmud“ an jeder Mischna, „→ Mischna 1:1“ im Daf, wo eine Mischna beginnt ----------
   // Quelle: mitgelieferte Tabelle (bundled/mishnah_talmud.json) und, wenn heruntergeladen, Sefarias Verknüpfungen vom Typ „mishnah in talmud“.
   // Der Sprung geht über jumpTo – dort gilt die übliche Fassungswahl (deutsche Fassung, wenn vorhanden und eingestellt).
@@ -203,8 +213,9 @@ window.LibraryLinks = (() => {
     host.$('#lkBtn').hidden = true;
     if (!host.view) return;
     const first = s.label.split(' › ')[0];
-    let m = s.path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
-    if (!m && s.path.length === 2 && s.path.every(x => typeof x === 'number')) m = [null, (s.path[0] + 1) + ':' + (s.path[1] + 1)]; // Band:Kapitel (z. B. Ginzbergs Legenden)
+    const np = numPath(s);
+    let m = np.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
+    if (!m && np.length === 2 && np.every(x => typeof x === 'number')) m = [null, (np[0] + 1) + ':' + (np[1] + 1)]; // Band:Kapitel (z. B. Ginzbergs Legenden)
     if (!m && secNode(s)) m = [null, String(s.path[1] + 1)]; // Knoten:Kapitel (z. B. Mechiltha)
     if (!m) return;
     const token = host.view.idx + ':' + host.view.group.key;
@@ -231,8 +242,8 @@ window.LibraryLinks = (() => {
   });
   host.$('#lkBtn').onclick = () => { lkVerse = null; renderLinkPanel(); };
   host.$('#lkWhole').onclick = () => {
-    const rows=host.$$('#rOut .row[data-l]').filter(r=>verseOf(r.dataset.l)!=null),row=rows.find(r=>r.classList.contains('cmtrow'))||rows[0];
-    lkVerse=lkVerse==null?verseOf(row?.dataset.l):null;renderLinkPanel();
+    const rows=host.$$('#rOut .row[data-l]').filter(r=>rowOf(r.dataset.l)!=null),row=rows.find(r=>r.classList.contains('cmtrow'))||rows[0];
+    lkVerse=lkVerse==null?rowOf(row?.dataset.l):null;renderLinkPanel();
   };
   host.$('#lkClose').onclick = () => { host.$('#linkPanel').hidden = true; };
   // Klick außerhalb des Verknüpfungen-Fensters schließt es (Klick auf die Verknüpfungs-Knöpfe, Menüs und Vorschau zählt nicht)
@@ -294,8 +305,9 @@ window.LibraryLinks = (() => {
   const secBook = (g, s) => g.title + (secNode(s) ? ', ' + secNode(s) : '');
   const secChapOf = s => { // wie apChap: „3“, „2a“ oder „1:2“
     if (!s || !s.label || !s.path) return null; const first = s.label.split(' › ')[0];
-    let m = s.path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
-    if (!m && s.path.length === 2 && s.path.every(x => typeof x === 'number')) m = [null, (s.path[0] + 1) + ':' + (s.path[1] + 1)];
+    const np = numPath(s);
+    let m = np.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
+    if (!m && np.length === 2 && np.every(x => typeof x === 'number')) m = [null, (np[0] + 1) + ':' + (np[1] + 1)];
     if (!m && secNode(s)) m = [null, String(s.path[1] + 1)];
     return m ? m[1] : null;
   };
@@ -312,10 +324,10 @@ window.LibraryLinks = (() => {
     // eigene Wörterbücher
     const s = host.view && host.view.sections && host.view.sections[host.view.idx], chap = secChapOf(s), title = host.view && host.view.group && host.view.group.title;
     if (title && chap && !host.view.sres) {
-      const key = title + '|' + chap + '|' + (lkVerse == null ? 0 : lkVerse);
+      const dv = typeof lkVerse === 'number' ? lkVerse : 0, key = title + '|' + chap + '|' + dv;
       if (!lkCites.has(key)) {
         lkCites.set(key, null);
-        host.O.dictCites(title, chap, lkVerse == null ? 0 : lkVerse).then(r => { lkCites.set(key, (r && r.list) || []); if (lkCites.size > 60) lkCites.delete(lkCites.keys().next().value); if (!host.$('#linkPanel').hidden) renderLinkPanel(); }).catch(() => lkCites.set(key, []));
+        host.O.dictCites(title, chap, dv).then(r => { lkCites.set(key, (r && r.list) || []); if (lkCites.size > 60) lkCites.delete(lkCites.keys().next().value); if (!host.$('#linkPanel').hidden) renderLinkPanel(); }).catch(() => lkCites.set(key, []));
       }
       for (const x of lkCites.get(key) || []) put('d:' + x.dictId, { name: x.dict, id: x.dictId, local: true }, x.head, { exact: x.exact, sef: false });
     }
@@ -347,7 +359,7 @@ window.LibraryLinks = (() => {
     if (host.view.sres && !virt) return;
     const s = virt ? { label: virt.label } : host.view.sections[host.view.idx];
     const f = host.$('#lkFilter').value.trim().toLowerCase();
-    let list = secLinks.filter(x => lkVerse == null ? true : (x.v1 === 0 || (lkVerse >= x.v1 && lkVerse <= x.v2)));
+    let list = secLinks.filter(x => hitsRow(x, lkVerse));
     if (f) list = list.filter(x => (x.other + ' ' + x.cat + ' ' + x.type + (x.other.startsWith(LEG + ' ') ? ' legenden ginzberg ' + legLabel(x.other).full : '')).toLowerCase().includes(f));
     host.$('#lkTitle').textContent = `${virt ? virt.title : host.view.group.title} · ${s ? s.label : ''}${lkVerse != null ? ':' + lkVerse : ''} – ${list.length} Verknüpfungen`;
     { const wb = host.$('#lkWhole'); wb.hidden = !s; wb.textContent = I18N.t(lkVerse==null?'Ausgewählter Vers':/[ab]$/i.test(secChapOf(s) || '') ? 'Ganze Seite' : 'Ganzes Kapitel'); wb.title = wb.textContent;wb.setAttribute('aria-pressed',String(lkVerse==null)); }
@@ -730,6 +742,7 @@ window.LibraryLinks = (() => {
       get TANAKH_BOOKS() { return TANAKH_BOOKS; },
       get titleCmp() { return titleCmp; },
       get verseOf() { return verseOf; },
+      get rowOf() { return rowOf; },
       get versNote() { return versNote; },
     };
   }

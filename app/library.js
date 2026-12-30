@@ -3737,7 +3737,7 @@
     inscrUI.select(label);
     abarbUI.select(label); vfvUI.select(label);
     masoraUI.refresh();
-    if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
+    if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.rowOf(label);linksUI.renderLinkPanel();}
   }
   function applyCmtRow() {
     const rows = $$('#rOut .row[data-l]');
@@ -3966,7 +3966,7 @@
     AP.whole=false;cmtWhole=false;
     let tool=lastVerseTool;
     if(!dockOptions.available(tool))tool='cmt';
-    if(tool==='link')linksUI.lkVerse=linksUI.verseOf(row.dataset.l);
+    if(tool==='link')linksUI.lkVerse=linksUI.rowOf(row.dataset.l);
     if(tool==='masora')$('#masoraScope').value='verse';
     if(tool==='textcrit')textcritUI.select(row.dataset.l,true);
     setCmtRow(row.dataset.l);

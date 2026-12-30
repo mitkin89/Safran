@@ -94,13 +94,14 @@ class LinkStore {
       const p = parseTail(tail);
       if (!p) continue;
       let a = map.get(p.chap); if (!a) map.set(p.chap, (a = []));
-      a.push([p.v1, p.v2, other, type, cat]);
+      const e1 = [p.v1, p.v2, other, type, cat]; a.push(e1);
       // dreistufige Zählung (z. B. „Legends of the Jews 1:2:5“ = Band:Kapitel:Absatz): zusätzlich unter „1:2“ mit Absatz 5 ablegen
       const t3 = String(tail).trim().match(/^(\d+):(\d+):(\d+)(?:-(?:(\d+):(\d+):)?(\d+))?$/);
       if (t3) {
         const k = t3[1] + ':' + t3[2], v1 = +t3[3], v2 = t3[6] ? (t3[4] && (t3[4] !== t3[1] || t3[5] !== t3[2]) ? Infinity : +t3[6]) : v1;
         let b = map.get(k); if (!b) map.set(k, (b = []));
         b.push([v1, v2, other, type, cat]);
+        e1[5] = [+t3[2], v1, v2]; // Abschnitt = erste Stufe (z. B. Josephus, Buch 13): Kapitel und Absatz merken, damit auch die Zeile „10:5“ ihre Verknüpfungen findet
       }
     }
     if (this.opts.xref !== false && this.xref === undefined) { try { this.xref = JSON.parse(await fs.readFile(path.join(__dirname, 'xref.json'), 'utf8')); } catch { this.xref = null; } }
@@ -192,7 +193,7 @@ class LinkStore {
   // alle Links eines Abschnitts (Kapitel/Daf) als [{v1,v2,other,type,cat}]
   async forSection(book, chap) {
     const map = await this.load(book);
-    return (map.get(String(chap).toLowerCase()) || []).map(([v1, v2, other, type, cat]) => ({ v1, v2: v2 === Infinity ? 99999 : v2, other, type, cat }));
+    return (map.get(String(chap).toLowerCase()) || []).map(([v1, v2, other, type, cat, sub]) => Object.assign({ v1, v2: v2 === Infinity ? 99999 : v2, other, type, cat }, sub ? { sub: [sub[0], sub[1], sub[2] === Infinity ? 99999 : sub[2]] } : null));
   }
 }
 
