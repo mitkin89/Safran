@@ -591,7 +591,7 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #rOut .w, #rOut .wt, #rOut .wq, #rOut .wg { cursor: pointer; border-radius: 3px; }
 #rOut .w:hover, #rOut .wt:hover, #rOut .wq:hover, #rOut .wg:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 #rOut .w.sel, #rOut .wt.sel, #rOut .wg.sel { background: color-mix(in srgb, var(--accent) 32%, transparent); }
-#wpop { position: fixed; z-index: 60; width: 300px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; background: var(--card); color: var(--fg); border: 1px solid var(--accent); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.25); padding: 8px 10px; font-size: 13px; line-height: 1.45; }
+#wpop { position: fixed; z-index: 60; width: 340px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; background: var(--card); color: var(--fg); border: 1px solid var(--accent); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.25); padding: 12px 14px; font-size: 14px; line-height: 1.45; }
 #rOut.syntax-jump { padding-bottom: 50vh; }
 #rOut .w.macula-mark { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 2px; }
 #rOut :is(.w,.mhw,.tosefta-word).ref-mark { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; }
@@ -668,21 +668,38 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #refMarkStatus .rmE[data-slot="2"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot="2"]{--rm-c:color-mix(in srgb,#4fb36b 32%,transparent)}
 #rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot]{background:var(--rm-c)}
 #rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot][data-ref-kind="p"],#rOut :is(.w,.mhw,.tosefta-word).ref-mark[data-ref-slot][data-ref-kind="s"]{background:color-mix(in srgb,var(--rm-c) 60%,transparent)}
-#wpop .refSec .refLine { margin: 2px 0; }
-#wpop .refSec .refMarkBtn { margin-inline-start: 4px; font-size: 12px; }
 .macula-roles h4 { margin: 0 0 4px; }
 .macula-roles > div + div { margin-top: 3px; }
 .macula-roles small { color: var(--muted); font-weight: normal; }
 .macula-target { margin-inline-start: .35em; }
-#wpop .wtop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-#wpop .wword { font-family: "HeDict", serif; font-size: 22px; }
-#wpop .wx { border: 0; background: none; cursor: pointer; color: inherit; font-size: 14px; }
-#wpop .wseg { padding: 4px 0; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
-#wpop .wseg.main { background: color-mix(in srgb, var(--accent) 10%, transparent); margin: 0 -4px; padding: 4px; border-radius: 4px; }
+/* Wortfenster: Wort mit Umschrift, Bedeutung an der Stelle, Zeilen „Grundform – Form – Wer?“, eine Knopfgruppe, der Rest zugeklappt */
+#wpop .wtop { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+#wpop .wwh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; min-width: 0; }
+#wpop .wword { font-family: "HeDict", serif; font-size: 26px; line-height: 1.35; }
+#wpop .wx, .mhm-close { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 14px; padding: 4px 6px; }
+.whier { font-size: 1.3em; font-weight: 600; line-height: 1.35; margin: 0 0 8px; text-align: start; }
+.wkv { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); gap: 0 8px; align-items: baseline; margin: 3px 0; }
+.mhm-analysis .mhm-meaning:not(.whier):has(> .muted:first-child) { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); gap: 0 8px; align-items: baseline; margin: 3px 0; } .mhm-analysis .mhm-meaning > small { grid-column: 2; }
+.wkv > .wk { color: var(--muted); font-size: .92em; }
+.wkv .wv { min-width: 0; }
+.wkv .wpart { white-space: normal; }
+#wpop .wseg { padding: 0; }
+#wpop .wacts, .mhm-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+#wpop .wacts button, .mhm-actions button { flex: 1 1 auto; width: auto; margin: 0; padding: 5px 9px; font: inherit; font-size: .95em; color: inherit; background: none; border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
+#wpop .wacts button:hover, .mhm-actions button:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+#wpop .wacts .wprim, .mhm-actions [data-mhm-card] { flex: 1 1 100%; color: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 600; }
+/* Verweise in den Zeilen: schlichte Links statt Knöpfe */
+:is(#wpop, #mishnahMorphPopup) .rgWord { margin: 0; } :is(#wpop, #mishnahMorphPopup) .rgRow { gap: 1px 10px; margin: 0; font-size: 1em; }
+:is(#wpop, #mishnahMorphPopup) .rgRow :is(.rgGo, .wthref), #wpop .wthing { border: 0; border-radius: 3px; padding: 0; background: none; font: inherit; color: var(--accent); text-align: start; cursor: pointer; }
+:is(#wpop, #mishnahMorphPopup) .rgRow :is(.rgGo, .wthref):hover, #wpop .wthing:hover { background: none; text-decoration: underline; }
+#wpop .rgWord .rgRow:only-child > span:first-child { display: none; } #wpop .rgWord .rgRow > span:first-child { flex-basis: 100%; }
+#wpop .wkv :is(.refMarkBtn, .macula-target, .bhsa-context button) { font: inherit; font-size: .88em; padding: 0 8px; margin: 0 2px 0 0; line-height: 1.6; border: 1px solid var(--line); border-radius: 9px; background: none; color: var(--accent); cursor: pointer; }
+:is(#wpop, #mishnahMorphPopup) > .wmore { margin: 10px 0 0; margin-inline: 0; font-size: 1em; }
+.wmore { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 6px; } .wmore[hidden] { display: none; }
+.wmore > summary { cursor: pointer; color: var(--muted); font-size: .92em; }
+.wmore .wsrc { margin: 6px 0 0; font-size: .85em; }
 #wpop .wlem { font-family: "HeDict", serif; font-size: 20px; }
 #wpop .wpre { color: var(--muted, #777); font-size: 12px; }
-#wpop .wdict { margin-top: 6px; width: 100%; padding: 5px; cursor: pointer; border: 1px solid var(--accent); background: none; color: inherit; border-radius: 5px; }
-#wpop .wdict:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
 /* Reiter „Wörterbuch“: volle Breite */
 html[data-tab=dict] #dictPanel { left: 0; right: 0; width: auto; max-width: none; border-left: 0; padding: 0 max(14px, 12vw) 0; }
@@ -902,7 +919,7 @@ img.g, #rOut img.g, #cmtBody img.g, .sres img.g { display: inline; height: 1.35e
 .gram select, .gram input { font-size: 12.5px; max-width: 150px; }
 
 #wpop .wgh { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-#wpop .wgh .wdict { font-family: var(--he-font); font-size: 1.15em; margin: 0; width: auto; padding: 3px 10px; }
+#wpop .wgh .wdict { font-family: var(--he-font); font-size: 1.15em; margin: 0; width: auto; padding: 3px 10px; color: inherit; background: none; border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
 
 /* Septuaginta (CATSS) interlinear: das hebräische Wort steht über seiner griechischen Wortgruppe */
 #rOut[data-ilin="1"] .wg { display: inline-block; vertical-align: top; margin: 0 .3em .5em 0; text-align: center; }
@@ -1436,8 +1453,6 @@ html.split #formsPanel { right: var(--p2w); }
 :is(#fmBody,#fmCorpusBody) .fmRL a, #wcBody .fmRL a { cursor: pointer; color: var(--accent); text-decoration: none; }
 :is(#fmBody,#fmCorpusBody) .fmRL a:hover, #wcBody .fmRL a:hover { text-decoration: underline; }
 :is(#fmBody,#fmCorpusBody) .fmNote, #wcBody .fmNote { margin-top: 16px; color: var(--muted); font-size: 12px; }
-#wpop .wforms { margin-top: 6px; width: 100%; padding: 5px; cursor: pointer; border: 1px solid var(--accent); background: none; color: inherit; border-radius: 5px; }
-#wpop .wforms:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
 /* Alles zu dieser Stelle: Fächer zum gewählten Vers */
 #allPanel { width: var(--cmt-w, 400px); z-index: 29; font-size: calc(13px * var(--ap-scale, 1)); line-height: 1.45; padding-top: 0; }
@@ -1581,7 +1596,6 @@ html.split #formsPanel { right: var(--p2w); }
 #wcBody .wcLxR .b > i { display: block; height: 100%; background: var(--accent); opacity: .82; border-radius: 0 4px 4px 0; }
 #wcBody .wcLxR small { text-align: end; font-variant-numeric: tabular-nums; }
 #wcBody .wcLxN { margin: 6px 0 0; font-size: 12px; }
-#wpop .wforms + .wforms { margin-top: 4px; }
 :is(#wcBody,#wcDict) .wcDH .vpic { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; flex: none; }
 #wcBody .wcForms { gap: 4px 6px; }
 #wcBody .wcForms .fmF { border-color: var(--line); background: var(--card); margin: 0; padding: 0 7px; direction: ltr; }
@@ -1998,7 +2012,7 @@ body.il .cell[data-k="he"] .ilt[data-i="13"] { color: var(--il13); }
 @media (prefers-color-scheme: light) { :root:not([data-theme=dark]) { --il14: #4c5d17; } }
 body.il .cell[data-k="he"] .ilt[data-i="14"] { color: var(--il14); }
 .illc[data-i="14"], .ilpR[data-i="14"] { --c: var(--il14); }
-#wpop .wphon { margin: -2px 0 6px; color: var(--muted); font-size: .95em; letter-spacing: .01em; }
+#wpop .wphon { color: var(--muted); font-size: 1.05em; letter-spacing: .01em; }
 
 /* Wolf: Samuel, eigene beständige Quellenfarbe. */
 :root { --il15: #b6c27b; }
@@ -3375,9 +3389,8 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #mishnahNotesPopup,#mishnahMorphPopup { position:fixed; z-index:70; width:360px; max-width:calc(100vw - 16px); max-height:calc(100vh - 16px); box-sizing:border-box; overflow:auto; padding:12px; border:1px solid var(--accent); border-radius:8px; background:var(--card); color:var(--fg); box-shadow:0 6px 24px #0004; font-size:14px; line-height:1.5; }
 .mhm-top,.mhm-dialog-head { display:flex; align-items:start; justify-content:space-between; gap:12px; }
 .mhm-word { font-family:"HeDict",serif; font-size:25px; }
-.mhm-close { border:0; background:none; color:inherit; cursor:pointer; padding:2px 6px; }
 .mhm-badge { display:inline-block; color:var(--muted); font-size:12px; margin-block:4px 8px; }
-.mhm-analysis { border-top:1px solid var(--line); padding-block:7px; }
+.mhm-analysis { padding-block:2px; } .mhm-analysis + .mhm-analysis { border-top:1px solid var(--line); margin-top:6px; padding-top:6px; } .mhm-actions > div { display:contents; }
 .mhm-analysis bdi { font-family:"HeDict",serif; font-size:20px; }
 .mhm-analysis p { margin:3px 0 0; }
 .mhm-hints { color:var(--muted); font-size:12px; }
@@ -3390,10 +3403,6 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .mhm-grammar ul { margin:7px 0; padding-inline-start:19px; font-size:12px; }
 .mhm-grammar li { margin-bottom:7px; }
 .mhm-grammar small { display:block; color:var(--muted); }
-.mhm-actions,.mhm-actions > div { display:flex; flex-wrap:wrap; gap:6px; }
-.mhm-actions { margin-top:8px; }
-.mhm-actions > div { width:100%; }
-.mhm-actions button { font-size:13px; padding:4px 8px; }
 #mishnahMorphForms { width:min(760px,calc(100vw - 32px)); max-height:calc(100vh - 32px); box-sizing:border-box; border:1px solid var(--line); border-radius:10px; padding:16px; color:var(--fg); background:var(--card); font-size:14px; }
 #mishnahMorphForms::backdrop { background:#0007; }
 .mhm-dialog-head h3 { margin:0; }

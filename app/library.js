@@ -1224,6 +1224,7 @@
     loadForms: (...args) => wordCardsUI.loadForms(...args), openSForms: (...args) => wordCardsUI.openSForms(...args), openForms: (...args) => wordCardsUI.openForms(...args), openGForms: (...args) => wordCardsUI.openGForms(...args), openTForms: (...args) => wordCardsUI.openTForms(...args),
     gSearchAll: (...args) => wordCardsUI.gSearchAll(...args), jumpTo,
     getHover: () => linksUI.hovApi, jumpSyntax,
+    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(ilName).filter(Boolean),
     openThings: code => apThingsOpen(code),
     showPlace: i => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); },
   });

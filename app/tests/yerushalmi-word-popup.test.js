@@ -21,7 +21,7 @@ test('Jeruschalmi Bava Kamma 1:1:3, Wort 13 verbindet רִיפּוּי mit genau
     addEventListener(){}, querySelectorAll:()=>[word],
     body:{append(node){ popup = node; }},
     createElement:()=>({
-      style:{}, offsetWidth:300, offsetHeight:350, setAttribute(){},
+      style:{}, offsetWidth:300, offsetHeight:350, setAttribute(){}, addEventListener(){},
       remove(){ popup = null; }
     })
   };
@@ -50,9 +50,9 @@ test('Jeruschalmi Bava Kamma 1:1:3, Wort 13 verbindet רִיפּוּי mit genau
   assert.equal((html.match(/>Grundform</g)||[]).length, 1);
   const analysis = html.split('class="mhm-analysis"')[1].split('class="mhm-maagarim"')[0];
   const text = analysis.replace(/<[^>]+>/g, '');
-  assert.match(text, /Grundform\s+רִפּוּי/);
-  assert.match(text, /Wurzel\s+רפא/);
-  assert.match(text, /Bedeutung\s+Behandlung/);
+  assert.match(text, /Grundform\s*רִפּוּי/);
+  assert.match(text, /Wurzel\s*רפא/);
+  assert.match(text, /Bedeutung\s*Behandlung/);
   assert.match(text, /Substantiv/);
   const source = html.match(/<a href="([^"]+)"[^>]*>Wortbeleg 3830568/);
   assert.ok(source);
