@@ -1725,7 +1725,7 @@
     const body = await buildReadHtml(res.results, () => tabs.includes(V), !S.he && !!verSel);
     S.running = false;
     if (body == null) return;
-    const books = res.stats.length, hits = res.results.length, topicRow = await window.LibraryRegister.topicStrip(S.q);
+    const books = res.stats.length, hits = res.results.length, topicRow = await globalThis.LibraryRegister?.topicStrip(S.q) || '';
     const chips = res.stats.map(x => `<button class="chip" data-jb="${esc(x.title)}" title="${esc(I18N.t('Zu diesem Buch springen'))}">${esc(x.title)} (${x.n})</button>`).join(' ');
     S.html = `<div class="sread sresv"><div class="sresHead" id="sresTop"><b>${esc(I18N.t('Suche'))}: <span dir="auto">${esc(S.q)}</span></b> · ${esc(I18N.t('{#} Verse in {#} Büchern', hits + (res.truncated ? '+' : ''), books))}${S.params.lemma ? ' · ' + esc(I18N.t('alle Formen des Wortes')) : ''} ${verSel}${res.truncated ? ` <button id="sresMore">${esc(I18N.t('Weitere laden'))}</button>` : ''}</div>${topicRow}${books > 1 ? `<div class="sresBooks">${chips}</div>` : ''}${res.syntaxCoverage?window.SyntaxCoverage.render(res.syntaxCoverage,{esc,t:(...args)=>I18N.t(...args)}):''}${body || `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>${newTabHtml()}`}</div>`;
     if (view === V) { $('#rOut').innerHTML = S.html; mountNewTab(); ['he', 'en', 'de'].forEach(k => $('#rOut').style.setProperty('--' + k + 'f', disp[k])); }
@@ -4108,7 +4108,7 @@
     if (!m && linksUI.secNode(s)) m = [null, String(s.path[1] + 1)];
     return m ? m[1] : null;
   };
-  const apRefLabel = ref => { const bk = linksUI.splitOther(ref), de = I18N.lang === 'de' ? deNames(bk).split(' / ')[0] : ''; return (de || bk) + String(ref).slice(bk.length).replace(/-/g, '–'); };
+  const apRefLabel = ref => { const bk = linksUI.splitOther(ref), de = I18N.lang === 'de' ? window.Refs.deWork(bk) : ''; return (de || bk) + String(ref).slice(bk.length).replace(/-/g, '–'); };
   function apSoon() { if (!AP || !AP.open) return; clearTimeout(AP.t); AP.t = setTimeout(apRender, 40); }
   function apPickRow() { // gewählter Vers, sonst der markierte, sonst der gerade gelesene
     const rows = $$('#rOut .row[data-l]'); if (!rows.length) return null;

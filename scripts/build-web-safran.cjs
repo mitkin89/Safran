@@ -11,6 +11,8 @@ const ROOT = path.join(__dirname, '..'), APP = path.join(ROOT, 'app'), SRC = pat
 const SKIP = /^(tools|tests|build|node_modules|dist)\/|^(main|preload)\.js$|^(package|package-lock)\.json$|^(index|offline|library)\.html$|\.(md|d\.ts|map)$|^\.|^test/;
 // David Dawidowicz: Schutzfrist nicht geklärt. Joseph Breuer († 1980) erscheint mit ausdrücklicher Erlaubnis der Breuer Foundation (SOURCES.de.md)
 const PROTECTED = /Dawidowicz/, EJ = new Set(['0a08d56b8c91', '4c0e72b934f4']); // Encyclopaedia Judaica, Jüdisches Lexikon
+// Auszüge aus Artikeln mit ungeklärter Schutzfrist (vierter Wert 1) kommen wie die Artikel selbst nicht ins Netz
+const openExcerpts = buf => Buffer.from(String(buf).replace(/^(".*?"):(\[.*\])(,?)$/gm, (_m, k, l, c) => k + ':' + JSON.stringify(JSON.parse(l).filter(x => x[3] !== 1)) + c));
 const NOTE = '<p>Für diesen Artikel ist die Schutzfrist noch ungeklärt. Der Text steht deshalb nicht im Netz.</p><p lang="en">The copyright term of this article has not been settled yet, so its text is not online.</p><p lang="he" dir="rtl">זכויות היוצרים של ערך זה טרם הובררו, ולכן הטקסט אינו מוצג ברשת.</p>';
 const list = execFileSync('git', ['ls-files', '-z', '.'], { cwd: APP, maxBuffer: 1 << 28 }).toString().split('\0').filter(f => f && !SKIP.test(f));
 // Kleine Änderungen an Skripten der App, nur für den Browser: Bilder aus b/ zulassen; am Handy keine 9 MB Wortkartendaten auf Vorrat laden
@@ -100,7 +102,7 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
     if (f.startsWith('bundled/own/') && !shown.has(k)) continue; if (/^bundled\/dict\//.test(f)) { if (f.endsWith('manifest.json')) T.f[k] = store(read(f)); continue; }
     if (/^bundled\/(judaica|juedisches-lexikon)\//.test(f)) { if (images.has(f)) put(f, read(f)); continue; }
     if (/^\.(js|cjs|json|tsv|txt|gz|csv)$/.test(ext)) {
-      const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
+      const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : f === 'register-auszuege.js' ? openExcerpts(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
       if (now.has(f)) direct(f, buf); T.f[k] = store(buf, ext === '.gz' ? 2 : 1); if (ext === '.js' && !now.has(f)) JS[k] = T.f[k][0];
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));

@@ -10,8 +10,9 @@ const w = world({ list: async () => [{ s: 'aaron', n: 5 }, { s: 'shabbat', n: 9 
 test('Themen: jede Zuordnung trifft ein Thema, einen Registereintrag und Grundformen', () => {
   const id = new Set(w.REGISTER.map(n => n[0])), seen = new Set();
   assert.ok(w.REGISTER_THEMEN.length > 1300);
-  for (const [slug, de, , , reg, lems] of w.REGISTER_THEMEN) {
-    assert.ok(!seen.has(slug), slug); seen.add(slug); assert.equal(de, names[slug]); assert.ok(reg || lems.length, slug);
+  const extra = new Set([...fs.readFileSync(path.join(app, 'tools/register/themen-siehe.txt'), 'utf8').matchAll(/^([^#\n].*?)\+[je123]\//gm)].map(m => m[1]));
+  for (const [slug, de, , , reg, lems, rel] of w.REGISTER_THEMEN) {
+    assert.ok(!seen.has(slug), slug); seen.add(slug); assert.equal(de, names[slug]); assert.ok(reg || lems.length || rel?.length || extra.has(slug), slug);
     if (reg) assert.ok(id.has(reg), slug + ' ' + reg); for (const l of lems) assert.ok(w.OSHB_LEMMAS[l], slug + ' ' + l);
   }
 });
@@ -38,4 +39,20 @@ test('Themen: Kurztext ohne Auszeichnung, höchstens zwei Sätze', () => {
   assert.equal(T({ desc: { de: '*Zimzum* ist [die Einschränkung](/topics/x-(y)) des Lichts. Mehr im 2. Jh. v. dazu.' } }).slice(0, 47), 'Zimzum ist die Einschränkung des Lichts. Mehr i');
   assert.equal(T({ desc: { en: 'Only English here, nothing in German.' } }), ''); assert.equal(T(null), '');
   for (const v of Object.values(require('../themen-texte-de.json'))) { const x = T({ desc: { de: v } }); assert.ok(x.length <= 340); assert.doesNotMatch(x, /\]\(|\*/); }
+});
+test('Themenseite: Auszüge aus den Lexika, nur freie Texte, Artikel stimmen mit dem Wörterbuch überein', async () => {
+  const { auszug, DICT, FREMD } = require('../tools/register/auszuege.cjs'), zlib = require('zlib'), W = world({ list: async () => [{ s: 'king-david', n: 5 }] });
+  vm.runInContext(fs.readFileSync(path.join(app, 'register-auszuege.js'), 'utf8'), W);
+  const A = J(W.REGISTER_AUSZUEGE), D = Object.fromEntries(Object.entries(DICT).map(([k, d]) => [k, JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(app, 'bundled/dict', d + '.json.gz')))).html]));
+  const id = new Set(W.REGISTER.map(n => n[0])), slugs = new Set(W.REGISTER_THEMEN.map(t => t[0])); assert.ok(Object.keys(A).length > 1100);
+  for (const [k, l] of Object.entries(A)) {
+    assert.ok(id.has(k) || (k.startsWith('t:') && slugs.has(k.slice(2))), k);
+    for (const [w, n, text, u] of l) { assert.equal(text, auszug(D[w][n]), k + ' ' + w + n); assert.equal(u === 1, /data-ej="u"/.test(D[w][n]), k); assert.doesNotMatch(text, FREMD); assert.doesNotMatch(text, /noch geschützt|<|undefined/); assert.ok(text.length <= 335); }
+  }
+  for (const [, , , , , , rel] of W.REGISTER_THEMEN) for (const r of rel || []) assert.ok(id.has(r), r);
+  W.offline = { dictList: async () => ({ list: Object.values(DICT).map(d => ({ id: d, name: d })) }) };
+  const x = J((await W.LibraryRegister.topicExcerpts('king-david')).map(a => a.werk)); assert.ok(x.includes('Jüdisches Lexikon') && x.includes('Hamburger I'));
+  assert.ok((await W.LibraryRegister.topicExcerpts('laws-of-mourning')).length); assert.equal((await W.LibraryRegister.topicExcerpts('gibt-es-nicht')).length, 0);
+  // Themen, die nur verwandte Stichwörter haben, erscheinen nicht am Wort
+  assert.ok(!W.LibraryRegister.byId('t:laws-of-mourning'));
 });

@@ -22,3 +22,10 @@
 #webLaden button { font: inherit; padding: 6px 16px; border-radius: 8px; border: 1px solid #8888; background: transparent; color: inherit; cursor: pointer; }
 :root[data-theme=dark] #webLaden { background: #1c1c1e; color: #eee; } :root[data-theme=dark] #webLaden .wlBalken { background: #ffffff22; } :root[data-theme=dark] #webLaden .wlBalken i { background: #7fa8dc; } :root[data-theme=dark] #webLaden img { filter: invert(1); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) #webLaden { background: #1c1c1e; color: #eee; } :root:not([data-theme=light]) #webLaden .wlBalken { background: #ffffff22; } :root:not([data-theme=light]) #webLaden .wlBalken i { background: #7fa8dc; } :root:not([data-theme=light]) #webLaden img { filter: invert(1); } }
+/* Neuer Tab: Hinweis auf die App für den Computer (page.js) */
+#rOut .newtab .offlineCard { position: relative; display: flex; gap: 14px; align-items: flex-start; margin: 16px 0 0; padding: 14px 44px 14px 14px; border: 1px solid var(--line); border-radius: 10px; background: color-mix(in srgb, var(--accent) 9%, var(--bg)); font-size: .95em; }
+#rOut .newtab .offlineCard[dir=rtl] { padding: 14px 14px 14px 44px; }
+.offlineCard svg { flex: 0 0 34px; width: 34px; height: 34px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.offlineCard p { margin: 2px 0 10px; color: var(--muted); }
+#rOut .offlineCard .ocGo { font: inherit; font-weight: 600; padding: 6px 16px; border: 0; border-radius: 8px; background: var(--accent); color: var(--bg); cursor: pointer; }
+#rOut .offlineCard .ocX { position: absolute; top: 4px; inset-inline-end: 4px; width: 40px; height: 40px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; }

@@ -47,7 +47,8 @@ window.LibraryRegister = (() => {
     }
     // Themen: am Registereintrag; ohne Eintrag als eigener Eintrag „t:…“ an der Grundform
     for (const T of TH) {
-      const [slug, de, , he, reg, lems] = T, n = x.id.get(reg) || ['t:' + slug, de, he ? [he] : [], { l: lems[0] }];
+      const [slug, de, , he, reg, lems] = T; if (!reg && !lems.length) { x.th.set(slug, T); continue; } // nur verwandte Einträge: Verweis allein auf der Themenseite
+      const n = x.id.get(reg) || ['t:' + slug, de, he ? [he] : [], { l: lems[0] }];
       x.th.set(slug, T); if (!x.ofTh.has(n[0])) x.ofTh.set(n[0], []); x.ofTh.get(n[0]).push(T);
       if (n[0][0] === 't') { x.id.set(n[0], n); const c = cons(he); if (c) { if (!x.he.has(c)) x.he.set(c, []); x.he.get(c).push(n); } }
       for (const l of lems) { if (!x.l.has(l)) x.l.set(l, []); if (!x.l.get(l).includes(n)) x.l.get(l).push(n); }
@@ -66,7 +67,7 @@ window.LibraryRegister = (() => {
   };
   // Verweise eines Eintrags als Liste { label, title, run }; skip = der gerade gezeigte Artikel („Wörterbuch:Nummer“)
   function links(n, { skip = '', have = null, bacher = null, card = true, map = true, lemma = null } = {}) {
-    const o = n[3], t = I18N.t, out = [], art = (id, k, head, label, title) => { if (id + ':' + k !== skip && (!have || have.has(id))) out.push({ art: true, label, title: title || head, run: () => openArticle(id, k, head, have && have.get(id)) }); };
+    const o = n[3], t = I18N.t, out = [], art = (id, k, head, label, title) => { if (id + ':' + k !== skip && (!have || have.has(id))) out.push({ art: true, key: id + ':' + k, label, title: title || head, run: () => openArticle(id, k, head, have && have.get(id)) }); };
     if (o.e) art(EJ, o.e[0], n[1], 'Encyclopaedia Judaica');
     for (const [k, h] of o.j || []) art(JL, k, h, 'Jüdisches Lexikon');
     // mehrere Hamburger-Artikel: Band dazu, im selben Band auch das Stichwort („Hamburger II: Parabel“)
@@ -146,7 +147,8 @@ window.LibraryRegister = (() => {
     try { await load(); } catch { return []; }
     const T = ix.th.get(slug), t = I18N.t; let n = T && ix.id.get(T[4] || 't:' + slug);
     if (!n) { const S = await window.loadScript('rabbis-data.js', () => window.RABBIS).then(() => window.RABBIS, () => null), i = S ? S.findIndex(r => r[0] === slug) : -1; n = i >= 0 ? ix.r.get(i) : null; }
-    if (!n) return [];
+    const rel = (T?.[6] || []).map(x => ix.id.get(x)).filter(x => x && x[0][0] === 'o' && placeOf(x) != null).map(x => ({ label: t('Karte') + ': ' + x[1], title: t('Auf der Karte zeigen'), run: () => host.showPlace(placeOf(x)) }));
+    if (!n) return rel;
     let have; try { have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { have = new Map(); }
     const B = n[3].b != null ? await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null) : null;
     const l = T?.[5][0] ?? n[3].l, out = links(n, { skip: 'thema', have, bacher: B, card: false });
@@ -154,7 +156,19 @@ window.LibraryRegister = (() => {
     const name = l != null && /^[A-Z]/.test((window.OSHB_LEMMAS || {})[l]?.[1] || '');
     if (name && !out.some(x => x.label === t('Karte')) && window.__mapPlacesForHe) { const p = window.__mapPlacesForHe(window.OSHB_LEMMAS[l][0])[0]; if (p != null) out.push({ label: t('Karte'), title: t('Auf der Karte zeigen'), run: () => host.showPlace(p) }); }
     if (l != null && !name && !out.some(x => x.label === t('Sachkategorie')) && window.LibraryThings?.categoriesOf) { const c = (await window.LibraryThings.categoriesOf(l).catch(() => []))[0]; if (c) out.push({ label: t('Sachkategorie') + ': ' + (c.fine || c.top), title: t('Alle Wörter dieser Kategorie im Tanach'), run: () => host.openThings(c.code) }); }
+    out.push(...rel);
     return out;
+  }
+  // Auszüge aus den Lexika für die Themenseite (register-auszuege.js): erst der eigene Eintrag, dann die verwandten Stichwörter
+  const WERK = { e: [EJ, 'Encyclopaedia Judaica'], j: [JL, 'Jüdisches Lexikon'], 1: [HB[1], 'Hamburger I'], 2: [HB[2], 'Hamburger II'], 3: [HB[3], 'Hamburger Suppl.'] };
+  async function topicExcerpts(slug) {
+    try { await load(); } catch { return []; }
+    const T = ix.th.get(slug); if (!T) return [];
+    let A, have; try { [A, have] = await Promise.all([window.loadScript('register-auszuege.js', () => window.REGISTER_AUSZUEGE).then(() => window.REGISTER_AUSZUEGE), window.offline.dictList().then(r => new Map(r.list.map(d => [d.id, d.name])))]); } catch { return []; }
+    const seen = new Set(), one = (l, name) => (l || []).filter(x => have.has(WERK[x[0]][0]) && !seen.has(x[0] + ':' + x[1]) && seen.add(x[0] + ':' + x[1])).map(([w, k, text, , h]) => { const head = h || name, [id, werk] = WERK[w]; return { key: id + ':' + k, head, werk, text, run: () => openArticle(id, k, head, have.get(id)) }; });
+    const own = [...one(A[T[4]], ix.id.get(T[4])?.[1]), ...one(A['t:' + slug], '')], rel = (T[6] || []).map(r => one(A[r], ix.id.get(r)?.[1]));
+    // von verwandten Stichwörtern zuerst je einen Artikel, damit beide vorkommen
+    return [...own, ...rel.flatMap(l => l.slice(0, 1)), ...rel.flatMap(l => l.slice(1))];
   }
   const hasTopic = slug => !!avail?.has(slug);
   function openArticle(id, k, head, name) { want = { id, k }; host.openDict(head, { id, name: name || '' }); }
@@ -192,5 +206,5 @@ window.LibraryRegister = (() => {
       links(n, { skip: el.dataset.art, have, bacher: B, card: !el.querySelector('.dhead .dwk') })[+b.dataset.j]?.run();
     });
   }
-  return { init, load, decorate, links, openArticle, topicLinks, hasTopic, openTopic: slug => host.openTopic(slug), findTopics, topicStrip, hitName, teaser, topicName, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
+  return { init, load, decorate, links, openArticle, topicLinks, topicExcerpts, hasTopic, openTopic: slug => host.openTopic(slug), findTopics, topicStrip, hitName, teaser, topicName, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
 })();

@@ -45,6 +45,16 @@ const unpack = id => { if (!made.has(id)) made.set(id, fetch(`s/${id}.gz`).then(
 Object.defineProperty(HTMLScriptElement.prototype, 'src', { ...src, set(v) { const id = JS[String(v).replace(/^\.\//, '').replace(/\?.*$/, '')]; if (!id) return src.set.call(this, v); this.dataset.src = v; unpack(id).then(u => src.set.call(this, u), () => this.dispatchEvent(new Event('error'))); } });
 // ---------- Vorstellungsseite: im Menü ⋯ (am Handy unter „Mehr“, handy.js) ----------
 document.addEventListener('DOMContentLoaded', () => { const at = document.getElementById('addOwn'); if (!at) return; const b = document.createElement('button'); b.id = 'ueberSafran'; b.textContent = L('Über Safran und Download', 'About Safran and download', 'על Safran והורדה'); b.onclick = () => window.open('../ueber/' + L('', 'en/', 'en/'), '_blank', 'noopener'); at.after(b); const r = document.createElement('button'); r.id = 'tourStart'; r.textContent = L('Rundgang starten', 'Take the tour', 'סיור היכרות'); r.onclick = () => window.__tour?.start(); at.after(r); });
+// ---------- Neuer Tab: unter dem Kalender Hinweis auf die App für den Computer (das × blendet ihn auf diesem Gerät dauerhaft aus) ----------
+const offlineCard = () => {
+  const n = document.querySelector('#rOut > .newtab'); if (!n || n.querySelector('.offlineCard')) return; try { if (localStorage.getItem('offlineCardOff')) return; } catch { /* ohne Speicher */ }
+  const d = document.createElement('div'); d.className = 'offlineCard ut'; d.dir = L('ltr', 'ltr', 'rtl');
+  d.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20M12 7.5v5.5M9.5 10.8 12 13.2l2.5-2.4"/></svg><div><b>${L('Safran offline', 'Safran offline', 'Safran ללא אינטרנט')}</b><p>${L('Die App für Mac, Windows und Linux. Kostenlos, ohne Konto und auch ohne Internet nutzbar.', 'The app for Mac, Windows and Linux. Free, no account, and it works without the internet.', 'היישום ל־Mac, ל־Windows ול־Linux. חינם, ללא חשבון, ופועל גם בלי אינטרנט.')}</p><button type="button" class="ocGo">${L('Zum Download', 'Download', 'להורדה')}</button></div><button type="button" class="ocX" aria-label="${L('Hinweis ausblenden', 'Hide this note', 'הסתרת ההודעה')}">×</button>`;
+  d.querySelector('.ocGo').onclick = () => window.open('../ueber/' + L('', 'en/', 'en/') + '#download', '_blank', 'noopener');
+  d.querySelector('.ocX').onclick = () => { try { localStorage.setItem('offlineCardOff', '1'); } catch { /* ohne Speicher */ } d.remove(); };
+  n.append(d);
+};
+document.addEventListener('DOMContentLoaded', () => { const o = document.getElementById('rOut'); if (!o || top0 !== window) return; new MutationObserver(offlineCard).observe(o, { childList: true }); offlineCard(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && window.__tour?.esc()) { e.preventDefault(); e.stopImmediatePropagation(); } }, true); // Rundgang beenden (tour.js)
 // ---------- Tasten, die am Rechner das Menü auslöst ----------
 addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f' && on.get('find:open')) { e.preventDefault(); for (const f of on.get('find:open')) f({}); } });
