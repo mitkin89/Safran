@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Outline panel:** A− and A+ change the text size; the setting is remembered.
 - **Outlines, Torah:** Genesis 1 is divided day by day, and 53 other long sections (genealogies, narratives, laws, songs) now have short sub-headings, checked against the text and Daʿat Mikra.
 - **Map, more room:** in a wide panel the text stands beside the map instead of below it (drag to size) and can be folded away; it returns when you choose a place. Periods, borders, modern towns and roads are now under “Layers” on the map, with the coloured dots of the periods beside it. ⛶ shows the map in the whole window, Esc leads back.
 - **Language (browser version):** the “New to Safran?” card offers Deutsch · English · עברית; choosing one restarts Genesis 1 with the matching translation. The last stop of the tour says where to change the language later. With a Hebrew browser or system the interface now starts in Hebrew, and the Westminster text no longer carries a German label in the English and Hebrew interface.

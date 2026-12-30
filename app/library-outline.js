@@ -293,6 +293,14 @@ window.LibraryOutline = (() => {
   function auChapterSafe() { const ch = typeof host.auChapter === 'function' ? host.auChapter() : null; if (ch == null || !host.view) return null; const l = host.$('#rOut .row.hit[data-l]') || host.$('#rOut .row[data-l]'); return { ch, v: l && /^\d+$/.test(l.dataset.l) ? +l.dataset.l : 1 }; }
   const olPlace = () => { const h = document.querySelector('header'); const t = (h ? h.getBoundingClientRect().bottom : 44) + 'px'; host.$('#outlinePanel').style.top = t; host.$('#tpResize').style.top = t; };
   host.$('#olBtn').onclick = () => { if (!host.$('#outlinePanel').hidden) { host.$('#outlinePanel').hidden = true; return; } host.$('#topicPanel').hidden = true; host.$('#mapPanel').hidden = true; olPlace(); host.$('#outlinePanel').hidden = false; renderOutline(); };
+  // Schriftgröße der Gliederung (A−/A+), gemerkt wie in den anderen Leisten
+  let olFs = 1; try { olFs = +localStorage.getItem('olFs') || 1; } catch { /* ohne Speicher */ }
+  const setOlFs = v => { olFs = Math.min(1.8, Math.max(0.8, Math.round(v * 10) / 10)); for (const s of ['#olBody', '#olSearch']) host.$(s).style.zoom = olFs === 1 ? '' : olFs; host.$('#olBody').classList.toggle('gross', olFs > 1.1); host.$('#olFsM').disabled = olFs <= 0.8; host.$('#olFsP').disabled = olFs >= 1.8; };
+  // Die Zeile, die man gerade sieht (aktuelle Stelle, sonst die oberste), bleibt beim Ändern der Größe an ihrem Platz
+  const stepOlFs = d => { const all = host.$$('#olBody .olc'), box = host.$('#olBody'), seen = el => { const r = el.getBoundingClientRect(), q = host.$('#outlinePanel').getBoundingClientRect(); return r.height && r.bottom > q.top + 60 && r.top < q.bottom; };
+    const el = box.offsetParent && (all.find(x => x.classList.contains('cur') && !x.classList.contains('olsub') && seen(x)) || all.find(seen)), top = el && el.getBoundingClientRect().top; let sc = box; while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight + 2 && /auto|scroll/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
+    setOlFs(olFs + d); if (el && sc) sc.scrollTop += el.getBoundingClientRect().top - top; try { localStorage.setItem('olFs', String(olFs)); } catch { /* ohne Speicher */ } };
+  setOlFs(olFs); host.$('#olFsM').onclick = () => stepOlFs(-0.1); host.$('#olFsP').onclick = () => stepOlFs(0.1);
   host.$('#olClose').onclick = () => { host.$('#outlinePanel').hidden = true; };
   // Klick außerhalb oder Esc schließt die Gliederung
   document.addEventListener('mousedown', e => { const p = host.$('#outlinePanel'); if (p.hidden || p.classList.contains('docked') || e.target.closest('#outlinePanel, #olBtn, #tpResize, #suggest, #audioBar')) return; p.hidden = true; });
