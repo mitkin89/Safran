@@ -11,7 +11,7 @@ window.LibraryInterlinear = (() => {
     const ls = l.split('/'), i = ls.findIndex(x => /^\d/.test(x)); if (i < 0) return null;
     return /^[NVA]/.test((m.replace(/^[HA]/, '').split('/')[i] || '')) ? 'w:' + ls[i] : null;
   }
-  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [], lemmaTotal = async () => 0 }) {
+  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [], lemmaTotal = async () => null }) {
     const O = window.offline;
     const { loadIL, resetPrivateIL, IL_TG, IL_QK, ilName,
       loadTgIL, tgVer, tgSegs, tgDoc, tgPlain, loadQIL, qVer,
@@ -47,7 +47,7 @@ window.LibraryInterlinear = (() => {
       const here = kind === 'mhw' ? I18N.t('{}× auf dieser Seite', n) : I18N.t('{}× in diesem Kapitel', n); lemText.textContent = here;
       lemBar.style.left = Math.max(8, $('#rOut').getBoundingClientRect().left + 8) + 'px'; lemBar.hidden = false;
       const other = document.getElementById('passageMarkStatus'); lemBar.classList.toggle('up', !!other && !other.hidden);
-      if (ids.length === 1) lemmaTotal(ids[0]).then(t => { if (t && lemSrc === src) lemText.textContent = here + ' · ' + I18N.t('{}× im Tanach', t.toLocaleString(I18N.loc)); }).catch(() => {});
+      if (ids.length === 1) lemmaTotal(ids[0], getView()?.group?.title).then(t => { if (t?.total && lemSrc === src) lemText.textContent = [here, t.book && I18N.t('{}× im Buch', t.book.toLocaleString(I18N.loc)), I18N.t('{}× im Tanach', t.total.toLocaleString(I18N.loc))].filter(Boolean).join(' · '); }).catch(() => {});
     }
     let lemSrc = null; // angeklicktes Wort, dessen Lemma im Kapitel markiert ist
     function ilClear() {

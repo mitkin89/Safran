@@ -1153,7 +1153,7 @@
     open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,only:true,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
-  const interlinearUI = window.LibraryInterlinear.create({ rabbinicLemma: w => mishnahMorphUI.lemmaOf(w), lemmaTotal: async id => window.Forms.model(await wordCardsUI.loadForms(), id)?.total || 0,
+  const interlinearUI = window.LibraryInterlinear.create({ rabbinicLemma: w => mishnahMorphUI.lemmaOf(w), lemmaTotal: async (id, book) => { const D = await wordCardsUI.loadForms(), m = window.Forms.model(D, id); return m ? { total: m.total, book: window.Forms.refsIn(D, m, book).reduce((n, r) => n + r.n, 0) } : null; },
     $, $$, esc, cache, getView: () => view, portraitOf, mishnah: mishnahReaderUI, bavli: bavliInterlinearUI,
     afterRefresh:()=>{displayUI.taamLayout();updateVersionInterlinear();},
     openSamaritan: w => wordPopupUI.openSamaritanWord(w),
