@@ -85,10 +85,18 @@ function create(host) {
   }
   // ---------- Fragen aus Urim ----------
   const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const allChip = () => `<button type="button" class="apChip" data-ab="all" title="${esc(t('Zwischen diesem Kapitel und allen Fragen Abarbanels (Suche über Tora und Propheten) wechseln'))}">${esc(t('Abarbanel: alle'))}</button>`;
+  // Schalter im Kopf wie bei Masora und Kommentaren: ganzes Kapitel oder ausgewählter Vers; aus „Abarbanel: alle“ führt er zurück
+  function syncWhole(title, chap) {
+    const b = $('#abWhole'), pt = point(chap, host.cmtRow), verse = !!pt && pt[0] === +chap;
+    b.hidden = all ? !has(title) : !verse; // ohne gewählten Vers steht ohnehin das ganze Kapitel da
+    b.textContent = b.title = t(all ? 'Dieses Kapitel' : whole ? 'Ausgewählter Vers' : 'Ganzes Kapitel');
+    b.setAttribute('aria-pressed', String(!all && whole));
+  }
   function urimHtml(book, c, v, q) { // v = null: ganzes Kapitel
     const S = window.LibrarySchlagworte; if (!S?.BOOKS.includes(book)) return '';
     const head = n => `<h4 class="abSrc">${esc(t(v == null ? 'Zu diesem Kapitel' : 'Zu diesem Vers'))} · Urim (KI-Entwurf) <small class="muted">${n ? esc(t(n === 1 ? '1 Frage' : '{} Fragen', n)) : ''}</small></h4>`;
-    const bar = `<div class="abChips"><button type="button" class="apChip" data-ab="whole" aria-pressed="${v == null}">${esc(t('Ganzes Kapitel'))}</button><button type="button" class="apChip" data-ab="talk" aria-pressed="${talkOnly}" title="${esc(t('Nur Fragen aus Urim, die sich gut für ein Gespräch eignen'))}">${esc(t('Nur gute Diskussionsfragen'))}</button></div>`;
+    const bar = `<div class="abChips"><button type="button" class="apChip" data-ab="talk" aria-pressed="${talkOnly}" title="${esc(t('Nur Fragen aus Urim, die sich gut für ein Gespräch eignen'))}">${esc(t('Nur gute Diskussionsfragen'))}</button>${allChip()}</div>`;
     if (!S.has(book)) { S.loadBook(book).then(render).catch(() => { const e = $('#abBody .abUrimWait'); if (e) e.textContent = t('Konnte nicht geladen werden.'); }); return head(0) + bar + `<p class="muted abUrimWait">${esc(t('Lädt …'))}</p>`; }
     const D = window.VFV_TAGS, home = book + ' ' + c, tag = D.tags.findIndex(g => g[0] === 'frage');
     const fmt = h => { try { h = window.AutoRef ? window.AutoRef.link(h, { last: '', home }) : h; return window.UrimQuellen ? window.UrimQuellen.mark(h, book) : h; } catch { return h; } };
@@ -106,8 +114,7 @@ function create(host) {
     if (!data()) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Konnte nicht geladen werden.'))}</p>`; }); return; }
     const v = host.view, title = v && v.group ? normBook(v.group.title) : '', s0 = v && v.sections ? v.sections[v.idx] : null, chap = s0 ? host.apChap(s0) : null;
     if (!has(title) || !/^\d+$/.test(String(chap ?? ''))) all = true;
-    $('#abAll').textContent = t(all ? 'Dieses Kapitel' : 'Abarbanel: alle');
-    $('#abAll').hidden = !has(title);
+    syncWhole(title, chap);
     const q = (all ? qAll : qSec).trim().toLowerCase();
     let html = '';
     if (!all) {
@@ -117,7 +124,7 @@ function create(host) {
       $('#abTitle').textContent = where;
       if (shown && shown !== where) $('#abarbPanel').scrollTop = 0; shown = where;
       const urim = urimHtml(title, +chap, vs, q);
-      html = urim + `<h4 class="abSrc">${esc(t(vs == null ? 'Zu den Abschnitten' : 'Zu diesem Abschnitt'))} · Abarbanel</h4>` + `<p class="abNote muted">${esc(NOTE())}</p>` + xs.map(([i, s]) => secHtml(i, s, q)).join('') || `<p class="muted">${esc(t(q ? 'Keine Treffer.' : 'Zu diesem Kapitel stellt Abarbanel keine eigenen Fragen.'))}</p>`;
+      html = (urim || `<div class="abChips">${allChip()}</div>`) + `<h4 class="abSrc">${esc(t(vs == null ? 'Zu den Abschnitten' : 'Zu diesem Abschnitt'))} · Abarbanel</h4>` + `<p class="abNote muted">${esc(NOTE())}</p>` + xs.map(([i, s]) => secHtml(i, s, q)).join('') || `<p class="muted">${esc(t(q ? 'Keine Treffer.' : 'Zu diesem Kapitel stellt Abarbanel keine eigenen Fragen.'))}</p>`;
     } else {
       $('#abTitle').textContent = t('Abarbanel · alle Fragen');
       if (q.length < 2) { // Übersicht: alle Abschnitte je Buch
@@ -137,7 +144,9 @@ function create(host) {
   function available() { const v = host.view; return !!(v && v.group && !v.sres && has(v.group.title)); }
   function select(label) { // anderer Vers gewählt: seine Fragen zeigen
     const p = $('#abarbPanel'); if (!p || p.hidden || all || !data()) return;
-    if (whole) markCurrent(label); else render();
+    if (!whole) return render();
+    const v = host.view, s0 = v?.sections?.[v.idx]; if (s0 && v.group) syncWhole(normBook(v.group.title), host.apChap(s0));
+    markCurrent(label);
   }
   function markCurrent(label) {
     if (all || !data()) return;
@@ -175,7 +184,8 @@ function create(host) {
   if ($('#abarbPanel')) {
     $('#abBtn').onclick = () => { if (!$('#abarbPanel').hidden) { $('#abarbPanel').hidden = true; return; } openPanel(); };
     $('#abClose').onclick = () => { $('#abarbPanel').hidden = true; };
-    $('#abAll').onclick = () => { all = !all; $('#abFilter').value = all ? qAll : qSec; render(); $('#abarbPanel').scrollTop = 0; };
+    const setAll = on => { all = on; $('#abFilter').value = all ? qAll : qSec; render(); $('#abarbPanel').scrollTop = 0; };
+    $('#abWhole').onclick = () => { if (all) return setAll(false); whole = !whole; render(); };
     $('#abOpenAll').onclick = () => { const ds = host.$$('#abBody details'), o = !ds.every(d => d.open); ds.forEach(d => { d.open = o; const k = d.closest('.abQ').dataset.k; if (o) open.add(k); else open.delete(k); }); };
     $('#abFilter').addEventListener('input', () => { const v = $('#abFilter').value; if (all) qAll = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('abFontSize') || 1; } catch { /* ohne Speicher */ }
@@ -186,7 +196,7 @@ function create(host) {
     $('#abBody').addEventListener('click', e => {
       const bg = e.metaKey || e.ctrlKey;
       const a = e.target.closest('a.aref[data-sref]'); if (a) { e.preventDefault(); Promise.resolve(host.jumpTo(a.dataset.sref, bg)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); return; }
-      const chip = e.target.closest('button[data-ab]'); if (chip) { if (chip.dataset.ab === 'whole') whole = !whole; else { talkOnly = !talkOnly; try { localStorage.setItem('fragenDiskussion', talkOnly ? '1' : '0'); } catch { /* ohne Speicher */ } } render(); return; }
+      const chip = e.target.closest('button[data-ab]'); if (chip) { if (chip.dataset.ab === 'all') return setAll(true); talkOnly = !talkOnly; try { localStorage.setItem('fragenDiskussion', talkOnly ? '1' : '0'); } catch { /* ohne Speicher */ } render(); return; }
       const he = e.target.closest('.abHe[data-ref]'); if (he) { e.preventDefault(); const r = he.dataset.ref; Promise.resolve(host.jumpTo(r, bg)).then(ok => { if (!ok) window.api?.openExternal?.(window.Refs.sefariaUrl(r)); }); return; }
       const go = e.target.closest('.abGo[data-i]'); if (go) { e.preventDefault(); goto(+go.dataset.i, bg); }
     });

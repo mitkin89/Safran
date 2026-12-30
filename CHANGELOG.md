@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Word card, translations:** the chosen version is now filled in colour and clearly stands out; the gold frames of the ancient versions are fainter.
+- **“Questions” tab:** the switch between the whole chapter and the selected verse now sits in the header next to ✕, as in the Masora and Comments tabs. “Abarbanel: all” moved to the buttons below.
 - **Copying from the reader:** the symbols in the left margin are no longer selected or copied. Several verses are copied one below the other with their verse numbers. If more than one column is marked, the right-click menu offers each column on its own or all together.
 - **Questions tab** (formerly “Abarbanel”): it now also shows the questions from Urim on the verse you select, with the answer folded away so you can think first; “Whole chapter” lists them all, and a switch keeps only good discussion questions. Abarbanel’s questions on the section follow below.
 - **Urim and Tummim:** the share icon after every paragraph is gone when you work with a mouse; right-click a paragraph to copy or share it, also when a word is selected. Phones and tablets keep the icon.
