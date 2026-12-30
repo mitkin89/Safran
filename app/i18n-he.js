@@ -319,7 +319,7 @@ window.I18N_HE = {
 "Familie": "משפחה",
 "Frei lesbar": "פתוח לקריאה",
 "Ganzen Artikel lesen": "לקריאת הערך המלא",
-"Archäologische Perioden": "תקופות ארכאולוגיות", "Die Perioden beruhen auf der Keramik, nicht auf Jahreszahlen. Wann die Eisenzeit IIA beginnt, war lange umstritten; andere rechnen etwas anders.": "התקופות מבוססות על כלי החרס ולא על שנים. תחילתה של תקופת הברזל 2א הייתה שנויה במחלוקת זמן רב, ואחרים מונים מעט אחרת.", "Mehrere mit diesem Namen": "כמה בשם זה", "{} weitere, Text noch geschützt": "עוד {}, הטקסט עדיין מוגן", "ein weiterer, Text noch geschützt": "עוד אחד, הטקסט עדיין מוגן", "{} weitere": "עוד {}", "Alle Stellen zeigen": "הצגת כל המקומות", "Meinten Sie:": "האם התכוונתם ל:", "In anderen Wörterbüchern – meinten Sie:": "במילונים אחרים – האם התכוונתם ל:", "Einblenden:": "הצגה:",
+"Archäologische Perioden": "תקופות ארכאולוגיות", "Die Perioden beruhen auf der Keramik, nicht auf Jahreszahlen. Wann die Eisenzeit IIA beginnt, war lange umstritten; andere rechnen etwas anders.": "התקופות מבוססות על כלי החרס ולא על שנים. תחילתה של תקופת הברזל 2א הייתה שנויה במחלוקת זמן רב, ואחרים מונים מעט אחרת.", "Mehrere mit diesem Namen": "כמה בשם זה", "{} weitere, Text noch geschützt": "עוד {}, הטקסט עדיין מוגן", "ein weiterer, Text noch geschützt": "עוד אחד, הטקסט עדיין מוגן", "{} weitere": "עוד {}", "Karte vergrößern, Zeitleiste senkrecht daneben": "הגדלת המפה, עם ציר הזמן לצידה", "Alle Stellen zeigen": "הצגת כל המקומות", "Meinten Sie:": "האם התכוונתם ל:", "In anderen Wörterbüchern – meinten Sie:": "במילונים אחרים – האם התכוונתם ל:", "Einblenden:": "הצגה:",
 "Form unbestimmt": "צורה לא נקבעה",
 "Stamm unbestimmt": "בניין לא נקבע",
 "mit angehängtem Subjektpronomen": "עם כינוי נושא חבור",
