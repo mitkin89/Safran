@@ -47,6 +47,18 @@ test('geschützte Übersetzungen und Lexikonartikel mit ungeklärter Schutzfrist
 test('Dateien: keine über 25 MB, unter 20.000 (Grenze von Cloudflare)', () => {
   let n = 0; (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { n++; assert.ok(fs.statSync(p).size < 25 * 1024 * 1024, p); } } })(OUT); assert.ok(n < 19500, String(n));;
 });
+test('Handyansicht: Blatt „Ansicht“ endet mit Zeichen und Urheberzeile aus dem Menü der großen Ansicht', () => {
+  const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), html = fs.readFileSync(path.join(ROOT, 'app/library.html'), 'utf8');
+  assert.match(html, /id="moreList"[\s\S]*class="logo small"[\s\S]*class="credit"/); assert.match(js, /#moreList \.credit/); assert.match(js, /\$\{fuss\(\)\}/);
+});
+test('Handyansicht: „Stelle öffnen“ mit Werk als Umschalter, Gruppe als Reiter und aufklappbarer Buchwahl', () => {
+  const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), css = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.css'), 'utf8');
+  for (const id of ['hWerk', 'hGruppe', 'hKopf', 'hKapT', 'hArt', 'hBuecher']) assert.ok(js.includes(`id="${id}"`), id);
+  assert.match(js, /data-a="klapp"/); assert.match(js, /aria-expanded/); assert.match(css, /input:placeholder-shown \+ button \{ display: none; \}/);
+});
+test('Handyansicht: Trefferleiste („4× auf dieser Seite“) verschwindet, solange ein Blatt der Seitenleiste offen ist', () => {
+  assert.match(fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.css'), 'utf8'), /:has\(aside\.docked:not\(\[hidden\]\)\) :is\(#lemMarkStatus[^{]*\{ display: none !important; \}/);
+});
 test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur vorhandene Knöpfe', () => {
   const S = f => fs.readFileSync(path.join(ROOT, 'scripts/web-safran', f), 'utf8'), js = S('handy.js'), css = S('handy.css').replace(/\/\*[\s\S]*?\*\//g, ''), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
   assert.match(html, /<script src="j\/handy-\w+\.js">/); assert.ok(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8').includes('#hNav'));
