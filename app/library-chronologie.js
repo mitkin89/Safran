@@ -15,6 +15,11 @@ function pack(list, y, min, single) { // single: Könige folgen aufeinander, als
     const t = Math.max(top, cols[c] || 0), h = Math.max(min, end - t); cols[c] = t + h; return { it, c, top: t, h };
   }).map((x, _, all) => ({ ...x, n: cols.length }));
 }
+// Funde: runde Bilder auf der Höhe ihres Jahres, bei Enge abwechselnd in den Teilspalten und nach unten gerückt
+function packFinds(list, y, size, cols) {
+  const end = Array(cols).fill(-size / 2);
+  return list.slice().sort((a, b) => b[2] - a[2]).map(it => { const at = y(it[2]) - size / 2, c = end.reduce((m, e, i) => Math.max(at, e) < Math.max(at, end[m]) ? i : m, 0), top = Math.max(at, end[c]); end[c] = top + size + 3; return { it, c, top }; });
+}
 // Eintrag, der am besten zum offenen Kapitel passt: derselbe Abschnitt, sonst der letzte davor im selben Buch
 function forChapter(items, book, ch) {
   let best = null; const rank = (it, r) => (it[1] === 'e' ? 2 : 0) + (it[8][0] === r ? 1 : 0); // Ereignisse vor Personen, Hauptstelle vor Nebenstelle
@@ -24,9 +29,9 @@ function forChapter(items, book, ch) {
 function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
-  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ');
+  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.');
   const era = s => t('{} v.', when(s));
-  let dlg = null, D = null, byId = null, sel = null, hidden = new Set(), widthT = 0;
+  let dlg = null, D = null, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
@@ -43,13 +48,16 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').textContent = t('Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr');
-    dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('') + '<span class="zlSp"></span>' + ['p', 'g'].map(k => `<button type="button" class="zlTog" data-lane="${k}" aria-pressed="${!hidden.has(k)}">${esc(pick(D.lanes[k]))}</button>`).join('');
+    dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('') + '<span class="zlSp"></span>' + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" data-lane="${k}" aria-pressed="${!hidden.has(k)}">${esc(pick(D.lanes[k]))}</button>`).join('');
     const min = 19;
     box().innerHTML = D.sec.map(s => {
       const [id, , , , from, to, px, step, ln] = s, y = v => (from - v) * px, H = (from - to) * px, lanes = ln.filter(k => !hidden.has(k)), inSec = it => it[2] <= from && it[2] >= to && (it[2] > to || id === 'exil');
       const own = k => D.it.filter(it => it[1] === k && inSec(it));
+      const fz = 36, fn = innerWidth < 720 ? 1 : 2; // Funde: Größe der Bilder, Teilspalten
       const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="top:${y(v)}px"><b>${v}</b></i>`);
       const cols = lanes.map(k => {
+        if (k === 'f') { const l = packFinds(D.fu.filter(inSec), y, fz, fn), cut = v => Math.min(H, Math.max(0, y(v)));
+          return { w: `${fn * (fz + 3) + 6}px`, k, html: `<div class="zlLane zl-f">${l.map(({ it, c, top }) => { const x = it[11], i = D.fu.indexOf(it); return `${x.a ? `<i class="zlSpan" data-id="${it[0]}" style="top:${cut(x.a)}px;height:${cut(x.z) - cut(x.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${esc(pick(it, 5) + ', ' + era(it[4]))}" title="${esc(pick(it, 5) + ', ' + era(it[4]))}" style="top:${top}px;inset-inline-start:${6 + c * (fz + 3)}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join('')}</div>` }; }
         const bars = pack(own(k), y, min, 'jikr'.includes(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = k === 'p' || k === 'g';
         return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}</button>`).join('')}</div>`, k };
       });
@@ -63,6 +71,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   function place() {
     for (const g of box().querySelectorAll('.zlGrid')) {
       let end = -11; for (const e of g.querySelectorAll('.zlE')) { const y = +e.dataset.y, top = Math.max(y - 11, end); e.style.top = top + 'px'; e.style.setProperty('--zug', `${y - top}px`); end = top + e.offsetHeight + 3; }
+      for (const e of g.querySelectorAll('.zlFund')) end = Math.max(end, parseFloat(e.style.top) + e.offsetHeight);
       const h = parseFloat(g.style.height); if (end > h) g.style.height = end + 'px';
     }
   }
@@ -70,18 +79,23 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   function info(id) {
     const it = byId.get(id), x = it[11], a = dlg.querySelector('.zlInfo'), he = it[7], first = it[8][0], ort = x.p ? placeIndex(x.p) : null;
     const refs = it[8].map(r => `<button type="button" data-ref="${esc(r)}">${esc(refLabel(r, de()))}</button>`).join(' '), u = it[8].find(r => URIM.has(parse(r).book));
-    const src = [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
-    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p><p>${esc(it[de() ? 9 : 10])}</p>${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p><p class="muted zlQ">${esc(src)}</p>`;
+    const fund = x.b ? it : D.fu.find(f => f[11].zu?.includes(id)), pic = fund && bild.get(fund[11].b); // eigenes Bild oder das eines Fundes, der dazugehört
+    const credit = pic && `<small>${pic.l ? esc(pic.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(pic.l)}">${m}</a>`) : esc(pic.q)} · <a class="anExt" data-url="${esc(pic.u)}">${esc(t('Quelle'))}</a></small>`;
+    const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
+    const src = x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
+    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
     a.scrollTop = 0; mark(id); place();
   }
   function shut() { dlg.querySelector('.zlInfo').hidden = true; mark(null); place(); }
   function placeIndex(p) { const [n, lon] = p.split('|'), i = (window.BMAP?.places || []).findIndex(x => x[0] === n && String(x[2]).startsWith(lon)); return i < 0 ? null : i; }
+  function toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.zu) dlg.close();
     else if (d.info) shut();
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
-    else if (d.lane) { hidden.has(d.lane) ? hidden.delete(d.lane) : hidden.add(d.lane); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
+    else if (d.lane) toggle(d.lane);
+    else if (d.fund) { if (hidden.has('f')) toggle('f'); info(d.fund); scrollTo(dlg.querySelector(`.zlFund[data-id="${d.fund}"]`), box().clientHeight * 0.3, true); }
     else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else info(d.id); }
     else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
     else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
@@ -90,12 +104,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
   }
   async function open() {
     await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
-    D = window.CHRONOLOGIE; byId ||= new Map(D.it.map(x => [x[0], x])); const neu = !dlg; if (neu) build();
+    D = window.CHRONOLOGIE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x])); bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
     if (!dlg.open) dlg.showModal(); render();
     const c = current?.(), it = c && c.book && forChapter(D.it, c.book, c.ch);
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
   return { open };
 }
-return { create, pack, forChapter, refLabel, parse };
+return { create, pack, packFinds, forChapter, refLabel, parse };
 })();

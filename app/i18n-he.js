@@ -712,6 +712,8 @@ window.I18N_HE = {
 "Zuletzt geöffnet": "נפתחו לאחרונה",
 "Zuletzt gesucht": "חיפושים אחרונים",
 "Zeitleiste": "ציר הזמן",
+"Zum Fund": "אל הממצא",
+"Deutung umstritten": "הפירוש שנוי במחלוקת",
 "Zeitleiste von Awraham bis Nechemja: Könige, Propheten, Großmächte und Ereignisse, Daten nach Kitchen": "ציר הזמן מאברהם עד נחמיה: מלכים, נביאים, מעצמות ואירועים, תאריכים לפי קיצ׳ן",
 "Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr": "תאריכים לפי ק״א קיצ׳ן (2003) · כל השנים לפנה״ס · ‎c. = בערך",
 "{} v.": "{} לפנה״ס",

@@ -4187,6 +4187,11 @@ body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; } /* so
 #zlDlg .zlBar.kurz { padding-block: 1px; font-size: 12px; white-space: nowrap; } #zlDlg .zlBar.kurz span { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 #zlDlg .zlBar.slim { padding: 5px 0; align-items: center; border-inline-start-width: 2px; font-size: 12px; } #zlDlg .zlBar.slim span { writing-mode: vertical-rl; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 100%; }
 #zlDlg .zlBar.offen { -webkit-mask-image: linear-gradient(#000 calc(100% - 16px), #0003); mask-image: linear-gradient(#000 calc(100% - 16px), #0003); }
+#zlDlg .zlFund { position: absolute; width: 36px; height: 36px; padding: 0; border: 2px solid var(--bg); outline: 1px solid color-mix(in srgb, var(--fg) 28%, transparent); outline-offset: -1px; border-radius: 50%; background: url(vfv-bilder/funde-zeitleiste.jpg) 0 0 / 800% auto; cursor: pointer; }
+#zlDlg .zlFund:hover, #zlDlg .zlFund.on { outline: 3px solid var(--accent); outline-offset: -1px; z-index: 1; }
+#zlDlg .zlSpan { position: absolute; inset-inline-start: 0; width: 4px; border-radius: 2px; background: color-mix(in srgb, var(--accent) 16%, transparent); } #zlDlg .zlSpan.on { background: var(--accent); }
+#zlDlg .zlPic { margin: 10px 0; } #zlDlg .zlPic button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; } #zlDlg .zlPic img { display: block; width: 100%; max-height: 300px; object-fit: contain; border-radius: 6px; background: color-mix(in srgb, var(--fg) 6%, transparent); }
+#zlDlg .zlPic figcaption { margin-top: 4px; font-size: 12.5px; line-height: 1.4; } #zlDlg .zlPic small { display: block; font-size: 11px; color: var(--muted); }
 #zlDlg .zlE { position: absolute; left: 0; right: 0; padding: 2px 6px 2px 14px; border: 0; border-radius: 5px; background: none; color: var(--fg); text-align: start; font-size: 13px; line-height: 1.35; cursor: pointer; }
 #zlDlg .zlE b { color: var(--accent); font-variant-numeric: tabular-nums; }
 #zlDlg .zlE::before { content: ""; position: absolute; inset-inline-start: 0; top: calc(var(--zug) - 3px); width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
@@ -4202,5 +4207,5 @@ body:has(#mapPanel.mapFull:not([hidden])) > header { visibility: hidden; } /* so
   #zlDlg { --zlA: 32px; --zlB: 78px; width: 100% !important; max-width: 100% !important; height: 100dvh; max-height: 100dvh !important; inset: 0; margin: 0; padding: 0 !important; border: 0; border-radius: 0; }
   #zlDlg .zlHead { padding: 10px 44px 4px 12px; } #zlDlg .zlNav { flex-wrap: nowrap; overflow-x: auto; padding: 4px 12px 8px; scrollbar-width: none; } #zlDlg .zlNav button { flex: none; padding: 7px 12px; } #zlDlg .zlSp { flex: 0 0 6px; }
   #zlDlg .zlScroll { padding: 0 10px 45vh; } #zlDlg .zlCols, #zlDlg .zlGrid { column-gap: 5px; } #zlDlg .zlBar { padding-inline: 4px; font-size: 12px; } #zlDlg .zlBar small { font-size: 9.5px; }
-  #zlDlg .zlInfo { position: absolute; inset: auto 0 0; max-height: 52%; border-inline-start: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -6px 24px #0003; } #zlDlg .zlInfo p button { padding: 7px 12px; }
+  #zlDlg .zlPic img { max-height: 170px; }   #zlDlg .zlInfo { position: absolute; inset: auto 0 0; max-height: 52%; border-inline-start: 0; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; box-shadow: 0 -6px 24px #0003; } #zlDlg .zlInfo p button { padding: 7px 12px; }
 }
