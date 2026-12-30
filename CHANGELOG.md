@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline, archaeological periods:** a narrow band beside the years shows the periods from the Middle Bronze Age to Iron Age III after Omer Sergi (Cambridge 2026); a tap explains the period and lists all of them. The band can be switched off like prophets and finds.
 - **Timeline, search:** Cmd/Ctrl+F or the magnifier finds names, events and years in German, English and Hebrew, then words in the explanations; Enter goes to the next hit.
 - **Timeline, more events:** 29 events fill long stretches without an entry, from the fall of Judah Maccabee to the Leningrad Codex.
 - **Names of persons (German):** person card, timeline and “At this passage” now write biblical names as *Urim* does, close to the Hebrew: Jischai, Riwka, Awschalom. The familiar form (Isai, Rebekka) stands beside the name in the person card and in the tooltip.

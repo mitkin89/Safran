@@ -126,3 +126,8 @@ test('Karte: Orte und Wege der Zeitleiste gibt es wirklich, Fundorte nur bei Fun
 test('Neue Abschnitte: keine Strecke von mehr als 60 Jahren ohne Ereignis ab den Makkabäern, bis zu den Geonim', () => {
   const l = D.it.filter(x => x[1] === 'e' && x[2] <= 167).map(x => x[2]).sort((a, b) => b - a); for (let i = 1; i < l.length; i++) assert.ok(l[i - 1] - l[i] <= 60, `${l[i - 1]} bis ${l[i]}`);
 });
+test('Archäologische Perioden: lückenlos nach Sergi, Tabelle 1', () => {
+  const ids = new Set([...D.it, ...D.fu].map(x => x[0]));
+  assert.deepEqual(D.ar.map(x => x[4]), ['ca. 1950–1600', 'ca. 1600–1400', 'ca. 1400–1300', 'ca. 1300–1200', 'ca. 1200–1100', 'ca. 1100–1000/980', 'ca. 1000/980–900', 'ca. 900–800/780', 'ca. 800/780–700/680', 'ca. 700/680–550']);
+  D.ar.forEach((x, i) => { assert.ok(!ids.has(x[0]), x[0]); assert.ok(x[2] > x[3] && x[5] && x[6] && x[7] && x[9] && x[10]); if (i) { assert.equal(x[2], D.ar[i - 1][3]); assert.deepEqual(x[11].v, D.ar[i - 1][11].z); } });
+});
