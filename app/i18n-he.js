@@ -1393,6 +1393,7 @@ window.I18N_HE = {
 "Link zu diesem Absatz teilen": "שיתוף קישור לפסקה",
 "Kommentar mit Quelle kopieren": "העתקת הפירוש עם המקור",
 "Link zu Vers und Kommentar teilen": "שיתוף קישור לפסוק ולפירוש",
+"Kontakt": "יצירת קשר", "E-Mail an Igor Mendel Itkin": "דוא״ל לאיגור מנדל איטקין",
 "Absatz teilen oder kopieren": "שיתוף או העתקה של הפסקה",
 "Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen": "אין מקומות בפרק זה; אפשר בכל זאת לפתוח את המפה",
 "Interlinear steht unter dem Westminster-Text: dafür dort das Häkchen setzen.": "הטקסט שבין השורות מופיע מתחת לנוסח וסטמינסטר: יש לסמן אותו.",

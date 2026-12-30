@@ -343,6 +343,7 @@ ipcMain.handle('api:get', async (_e, p) => {
 });
 ipcMain.handle('api:post', (_e, p, b) => request('POST', p, b));
 ipcMain.handle('open:external', (_e, url) => {
+  if (url === 'mailto:safran@talmud.de?subject=Safran') return shell.openExternal(url); // Kontakt im Menü
   if (isSefaria(url) || isEdition(url) || isMaagarim(url) || isEncyclopedia(url)) return shell.openExternal(url);
 });
 ipcMain.handle('open:kennicott', async (_e, value) => {
