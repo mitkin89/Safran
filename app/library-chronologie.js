@@ -61,6 +61,34 @@ function outlineItems(ranges, outlines) {
   }
   return out;
 }
+// Welcher Eintrag gehört zu einem Punkt der Gliederung („26:7–24“)? Der Reihe nach: ein datiertes Prophetenwort darin, ein Ereignis darin,
+// der engste Abschnitt eines Königs, Richters oder Ereignisses, der ihn umfasst, sonst der Prophet, dessen Buch es ist.
+// -> { id, wann, name: [deutsch, englisch, hebräisch], genau } oder null; genau: das Ereignis oder Wort steht in diesem Abschnitt selbst
+const NEBENBEI = new Set(['geser', 'tirza-ende', 'omri-palaeste', 'hasael-norden', 'norden-zurueck', 'megiddo-pferde', 'schomron-ausbau', 'finsternis', 'abfall-705', 'menasche-e', 'menasche-heer', 'taanach', 'schilo', 'tunnel', 'theben', 'wegfuehrung3', 'jesus', 'kreuzigung', 'jakobus', 'paulus']); // Zeitumstände und Funde: die Stelle erzählt etwas anderes; Christliches bleibt der Zeitleiste selbst vorbehalten
+const GEBURT = new Set(['jizchak', 'jaakow']); // ihr Datum ist die Geburt, nicht das ganze Leben
+const PROPHET = new Set(['Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi']);
+const ZEITBUCH = new Set([...PROPHET, 'Genesis', 'Exodus', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Daniel', 'Ezra', 'Nehemiah', 'Esther', 'II Chronicles', 'The Book of Maccabees I', 'The Antiquities of the Jews', 'The War of the Jews']);
+// Stelle als Zahl: 26:7 -> 26007, dreistufig (Josephus) 12:7:4 -> 12007004
+const zahl = ref => { const m = /^(.*?) (\d+):(\d+)(?::(\d+))?$/.exec(ref); return m ? { book: m[1], n: m[4] ? +m[2] * 1e6 + m[3] * 1e3 + +m[4] : +m[2] * 1e3 + +m[3] } : { book: '', n: 0 }; };
+function span(ref, bis, stufen) { // bis: Anfang des nächsten Punkts, wenn die Gliederung nur Anfänge nennt; stufen 2: Buch:Kapitel
+  const m = /^\s*(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+)(?::(\d+))?)?/.exec(String(ref)); if (!m) return null; const c = +m[1], v = +(m[2] || 1);
+  if (stufen === 2) return [c * 1e6 + v * 1e3, c * 1e6 + v * 1e3 + 999];
+  const [d, w] = m[4] ? [+m[3], +m[4]] : m[3] ? (m[2] ? [c, +m[3]] : [+m[3], 999]) : [c, m[2] ? v : 999], n = !m[3] && bis ? zahl('x ' + bis).n : 0;
+  return [c * 1e3 + v, Math.max(d * 1e3 + w, n - 1)];
+}
+function forSection(D, V, book, ref, bis, stufen) {
+  const s = ZEITBUCH.has(book) && span(ref, bis, stufen); if (!s) return null; const inside = r => { const p = zahl(r); return p.book === book && p.n >= s[0] && p.n <= s[1]; };
+  const out = (it, genau) => ({ id: it[0], wann: it[4], name: it.slice(5, 8), genau }), w = D.wo.filter(x => inside(x[3])); if (w.length === 1) return { id: w[0][0], wann: w[0][2], name: w[0].slice(4, 7), genau: true };
+  const ev = D.it.filter(it => it[1] === 'e' && !NEBENBEI.has(it[0]) && it[8].some(inside)), haupt = ev.filter(it => zahl(it[8][0]).book === book && (!GEBURT.has(it[0]) || inside(it[8][0])));
+  let eng = null; for (const [id, l] of Object.entries(V.gl)) for (const [b, c1, v1, c2, v2] of l) {
+    const a = c1 * 1e3 + v1, z = c2 * 1e3 + v2; if (b !== book || a > s[0] || z < s[0] || s[1] % 1e3 !== 999 && z < s[1]) continue; // „20“ = ganzes Kapitel, sein Ende steht dort nicht
+    const it = D.it.find(x => x[0] === id); if (it && (!eng || z - a < eng.n || z - a === eng.n && ev.includes(it))) eng = { n: z - a, it };
+  }
+  if (haupt.length === 1 || haupt.length && !eng) return out(haupt[0], true);
+  if (eng) return out(eng.it, ev.includes(eng.it));
+  if (ev.length) return out(ev[0], true);
+  if (!PROPHET.has(book)) return null; const l = D.it.filter(it => it[1] === 'p' && it[8].some(r => zahl(r).book === book)), stand = x => Math.max(0, ...x[8].map(zahl).filter(p => p.book === book && p.n <= s[1]).map(p => p.n)), it = l.reduce((m, x) => !m || stand(x) > stand(m) ? x : m, null); return it ? out(it, false) : null;
+}
 // Link zum Teilen: …/safran/#Zeitleiste, #Zeitleiste=chiskijahu (Eintrag oder Fund) oder #Zeitleiste=exil (Abschnitt)
 const WEB = 'https://safran.talmud.de/safran/';
 const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
@@ -357,6 +385,16 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   }
   document.addEventListener('safran:absaetze', () => { urim().catch(() => {}); });
   document.addEventListener('click', e => { const b = e.target.closest?.('.vfZeit'); if (!b) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.zeit); }, true);
+  // Gliederung und Ereignisse der Karte: Platzhalter <span class="zeitS" data-zs="Buch|Stelle|nächste Stelle|Stufen"> mit dem passenden Eintrag füllen.
+  // Karte: an jeder Zeile. Gliederung (data-folge): Ereignisse und datierte Worte immer, Könige und Propheten nur, wo sie beginnen
+  let fuellT = 0;
+  function stellen() { if (!fuellT) fuellT = setTimeout(async () => { fuellT = 0; if (!document.querySelector('.zeitS')) return; await load(); const da = new Map();
+    for (const el of document.querySelectorAll('.zeitS')) {
+      const [book, ref, bis, st] = el.dataset.zs.split('|'), z = forSection(D, V, book, ref, bis, +st), wo = el.closest('#olBody'); if (wo && !da.has(wo)) da.set(wo, new Set([...wo.querySelectorAll('.olzeit')].map(x => x.dataset.zeit + x.dataset.w)));
+      const seen = wo && da.get(wo); if (!z || seen && seen.has(z.id + z.wann)) { el.remove(); continue; } seen?.add(z.id + z.wann);
+      const name = z.name[de() ? 0 : L() === 'he' ? 2 : 1], text = !z.genau && GEBURT.has(z.id) ? '' : ' ' + era(z.wann); // z. B. Jaakows Flucht: das Geburtsdatum passt hier nicht
+      el.outerHTML = `<button type="button" class="vfZeit ${wo ? 'evZeit olzeit' : 'evZeit'}" data-zeit="${esc(z.id)}" data-w="${esc(z.wann)}" title="${esc(t('In der Zeitleiste zeigen') + ': ' + name)}">⏳${esc(text)}</button>`;
+    } }, 0); }
   // Für die Personenkarte: Jahre, Erklärung und Fund zur Person mit dieser Nummer in tipnr-data.js; null, wenn sie in der Zeitleiste fehlt
   async function person(i) {
     await load(); const ids = Object.keys(V.ps).filter(id => V.ps[id][0] === i), it = ids.map(id => byId.get(id)).filter(Boolean).sort((a, b) => (a[1] === 'e') - (b[1] === 'e'))[0]; if (!it) return null;
@@ -413,7 +451,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, find: () => { if (!dlg?.open) return false; find(); return true; }, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, find: () => { if (!dlg?.open) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
-return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse };
+return { create, forSection, ZEITBUCH, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse };
 })();

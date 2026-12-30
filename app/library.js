@@ -3260,7 +3260,7 @@
     openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
     current: () => chronHier() });
   window.__zeitStationen = { liste: () => chronUI.stationen(), zu: (b, c) => chronUI.stationZu(b, c), text: id => chronUI.stationText(id), hier: () => chronHier() };
-  window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
+  window.__zeitleiste = id => chronUI.open(id); window.__zeitStellen = () => chronUI.stellen(); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
   if (!IS_PANE2) window.__wortkarte = hash => wordCardsUI.openShared(hash); // geteilter Link zu einer Wortkarte
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,

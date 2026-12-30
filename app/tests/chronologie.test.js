@@ -135,3 +135,13 @@ test('Archäologische Perioden: lückenlos nach Sergi, Tabelle 1', () => {
 test('Waagerecht: Texte in einer Zeile überlappen sich nicht', () => {
   const l = C.packRows([{ a: 0, z: 80 }, { a: 10, z: 60 }, { a: 90, z: 120 }, { a: 100, z: 130 }]); assert.deepEqual(l.map(x => x.row), [0, 1, 0, 1]); assert.ok(l.every(x => x.rows === 2));
 });
+
+test('Gliederung und Karte: zu einem Abschnitt gehört der passende Eintrag', () => {
+  const z = (b, r, bis, st) => C.forSection(D, w.CHRONOLOGIE_VERWEISE, b, r, bis, st), id = (...a) => z(...a)?.id;
+  assert.deepEqual([z('Jeremiah', '26:1-6').wann, z('Jeremiah', '26:1-6').genau], ['um 609/608', true]); // datiertes Wort
+  assert.equal(id('Jeremiah', '26:7–24'), 'jehojakim'); assert.equal(id('Micah', '1:1-9'), 'micha');
+  assert.equal(id('II Kings', '25:8-21'), 'zerstoerung'); assert.equal(id('II Kings', '18:1-8'), 'chiskijahu'); assert.equal(id('Isaiah', '7:1-17'), 'krieg-aram');
+  assert.equal(z('Genesis', '29:1-9').genau, false); assert.equal(z('Judges', '17'), null); assert.equal(z('Leviticus', '1'), null);
+  assert.equal(id('The Book of Maccabees I', '4:35', '5:1'), 'chanukka'); assert.equal(id('The Antiquities of the Jews', '14:4', '', 2), 'pompejus');
+  for (const b of C.ZEITBUCH) for (const s of JSON.parse(fs.readFileSync(path.join(ROOT, 'outlines', b + '.json'), 'utf8')).sections) for (const i of s.items) { const x = z(b, i.ref); assert.ok(!x || !['jesus', 'kreuzigung', 'jakobus'].includes(x.id)); }
+});

@@ -1057,6 +1057,7 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .olr:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 #mapInfo .olr .rf { color: var(--muted); font-size: 11.5px; margin-inline-end: 4px; }
 #mapInfo .olr.ev { padding: 3px 4px; }
+#olBody .evZeit, .olr.ev .evZeit { border: 0; background: none; padding: 0 2px; min-height: 0; height: auto; font: inherit; font-size: 11.5px; color: var(--accent); white-space: nowrap; cursor: pointer; } #olBody .evZeit:hover, .olr.ev .evZeit:hover { text-decoration: underline; }
 #mapInfo .olr .evm { display: block; color: var(--muted); font-size: 11.5px; padding-inline-start: 1.2em; }
 #mapInfo .evall { font-size: 12px; margin-inline-start: 8px; cursor: pointer; color: var(--accent); }
 #mapInfo .evseen > summary { cursor: pointer; color: var(--muted); font-size: 12.5px; margin: 6px 0 2px; }

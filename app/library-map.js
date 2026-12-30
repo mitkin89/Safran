@@ -509,7 +509,8 @@ window.LibraryMap = (() => {
         (inPlace ? here : seen).push({ ref: book + ' ' + String(it.ref).replace('–', '-'), show: String(it.ref).replace('-', '–'), book, text: T(it, 'text'), time: T(it, 'time'), place: T(it, 'place') }); }));
     }
     if (!here.length && !seen.length) return '';
-    const t = I18N.t.bind(I18N), row = o => `<div class="olr ev" data-ref="${host.esc(o.ref)}"><span class="rf">${host.esc(t(o.book) + ' ' + o.show)}</span> ${host.esc(o.text)}${o.time || o.place ? `<span class="evm">${host.esc([o.time, o.place].filter(Boolean).join(' · '))}</span>` : ''}</div>`;
+    window.__zeitStellen?.(); // füllt nach dem Einsetzen die Platzhalter .zeitS mit dem Eintrag der Zeitleiste
+    const t = I18N.t.bind(I18N), row = o => `<div class="olr ev" data-ref="${host.esc(o.ref)}"><span class="rf">${host.esc(t(o.book) + ' ' + o.show)}</span> ${host.esc(o.text)}${window.LibraryChronologie?.ZEITBUCH.has(o.book) ? ` <span class="zeitS" data-zs="${host.esc(o.book + '|' + o.show + '||')}"></span>` : ''}${o.time || o.place ? `<span class="evm">${host.esc([o.time, o.place].filter(Boolean).join(' · '))}</span>` : ''}</div>`;
     const all = l => `<a class="evall" data-refs="${host.esc(l.map(o => o.ref).join('; '))}">${host.esc(t('Alle Stellen öffnen'))}</a>`;
     return `<div class="sub"><b>${host.esc(t('Ereignisse'))}</b>${here.length > 1 ? ' ' + all(here) : ''}</div>` + (here.length ? `<div class="olrs">${here.map(row).join('')}</div>` : '') +
       (seen.length ? `<details class="evseen"${here.length ? '' : ' open'}><summary>${host.esc(t('Erwähnt in weiteren Abschnitten'))} <span class="n">${seen.length}</span></summary>${seen.length > 1 ? `<div class="sub">${all(seen)}</div>` : ''}<div class="olrs">${seen.map(row).join('')}</div></details>` : '');
