@@ -105,6 +105,16 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));
   }
+  { // Gliederungen für die buchübergreifende Suche: Bündel 0 alles außer dem Talmud, danach der Talmud; nur die Felder, die outline-store.js durchsucht und zeigt
+    const pick = (o, ks) => Object.fromEntries(ks.flatMap(k => [k, k + '_de', k + '_en']).filter(k => o[k]).map(k => [k, o[k]])), item = i => ({ ...(i.ref != null && { ref: i.ref }), ...(i.mz && { mz: i.mz }), ...pick(i, ['text', 'desc']), ...(i.sub && { sub: i.sub.map(item) }) });
+    const zeilen = [[]], namen = {}; let size = 0;
+    for (const f of list.filter(f => /^outlines\/[^/]+\.json$/.test(f)).sort()) {
+      const o = JSON.parse(read(f)), n = nfc(f.slice(9)), s = JSON.stringify({ book: o.book, levels: o.levels, sections: (o.sections || []).map(x => ({ ...pick(x, ['head', 'desc']), items: (x.items || []).map(item) })) });
+      const spaet = /^Aufbau der Sugjot/.test(o.title_de || '') && !s.includes('"mz"'); if (spaet && (zeilen.length === 1 || size > 7e6)) { zeilen.push([]); size = 0; } if (spaet) size += s.length;
+      namen[n] = spaet ? zeilen.length - 1 : 0; zeilen[namen[n]].push(n + '\t' + s);
+    }
+    T.gliederung = { namen, packs: zeilen.map(z => store(Buffer.from(z.join('\n')))) };
+  }
   const main = read('main.js').toString().replace('  try { base = await fillCommentaryGaps(book, chap, base); } catch { /* Ergänzung ist nur ein Zusatz */ }\n', ''); // schon beim Bauen erledigt
   if (main.length === read('main.js').toString().length) throw new Error('main.js: links:section hat sich geändert'); MODULES.push(['main.js', main]);
   // ---------- Kern und Seite ----------

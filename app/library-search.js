@@ -109,6 +109,7 @@ window.LibrarySearch = (() => {
       $('#sAdvN').textContent = act ? ' ' + I18N.t('({#} aktiv)', act) : '';
     }
     O.onSearchProgress(p => {
+      if (p.outline) return; // Gliederungssuche (library-outline.js)
       if (!sBusy()) return;
       const total = Math.max(0, Number(p.total) || 0), scanned = Math.min(total, Math.max(0, Number(p.scanned) || 0));
       const bar = $('#sProgressBar');

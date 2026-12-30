@@ -5,7 +5,7 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
-const { getOutline, searchOutlines } = require('../outline-store');
+const { getOutline, searchOutlines, useSource } = require('../outline-store');
 
 const bundled = path.join(__dirname, '..', 'outlines');
 
@@ -66,4 +66,24 @@ test('outline wildcards match whole words while plain terms still match word par
   assert.deepEqual(await refs('auf* famili'), ['1']);
   assert.deepEqual(await refs('m?er'), ['6']);
   assert.deepEqual(await refs('ברא*'), ['5']);
+});
+
+test('a bundled source (web version) gives the same results, reports early matches and leaves later files unread for mitzvot', async t => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'safran-outline-source-'));
+  t.after(() => { useSource(null); return fs.rm(dir, { recursive: true, force: true }); });
+  const data = {
+    'Genesis.json': { book: 'Genesis', sections: [{ items: [{ ref: '25:19', text_de: 'Geburt von Jakob' }, { ref: '1:28', mz: 1, text_de: 'Fortpflanzung' }] }] },
+    'Berakhot.json': { book: 'Berakhot', sections: [{ items: [{ ref: '13a', text_de: 'Jakob und Israel' }] }] },
+  };
+  for (const [name, outline] of Object.entries(data)) await fs.writeFile(path.join(dir, name), JSON.stringify(outline));
+  const options = { query: 'jakob', kind: 'outlines', lang: 'de' };
+  const direct = await searchOutlines([dir], options);
+  const read = [], partial = [];
+  useSource({ dir, later: new Set(['Berakhot.json']), read: async name => { read.push(name); return JSON.stringify(data[name]); } });
+  assert.deepEqual(await searchOutlines([dir], options, undefined, result => partial.push(result.total)), direct);
+  assert.deepEqual(partial, [1]);
+  assert.equal(direct.total, 2);
+  read.length = 0;
+  assert.equal((await searchOutlines([dir], { query: '', kind: 'mitzvot' })).total, 1);
+  assert.deepEqual(read, ['Genesis.json']);
 });
