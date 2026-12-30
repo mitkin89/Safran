@@ -1903,7 +1903,7 @@
 "Familie": "Family",
 "Frei lesbar": "Free to read",
 "Ganzen Artikel lesen": "Read the whole article",
-"Einblenden:": "Show:",
+"Mehrere mit diesem Namen": "Several with this name", "{} weitere, Text noch geschützt": "{} more, text still in copyright", "ein weiterer, Text noch geschützt": "one more, text still in copyright", "Meinten Sie:": "Did you mean:", "In anderen Wörterbüchern – meinten Sie:": "In other dictionaries – did you mean:", "Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",
 "mit angehängtem Subjektpronomen": "with attached subject pronoun",

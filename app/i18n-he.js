@@ -319,7 +319,7 @@ window.I18N_HE = {
 "Familie": "משפחה",
 "Frei lesbar": "פתוח לקריאה",
 "Ganzen Artikel lesen": "לקריאת הערך המלא",
-"Einblenden:": "הצגה:",
+"Mehrere mit diesem Namen": "כמה בשם זה", "{} weitere, Text noch geschützt": "עוד {}, הטקסט עדיין מוגן", "ein weiterer, Text noch geschützt": "עוד אחד, הטקסט עדיין מוגן", "{} weitere": "עוד {}", "Meinten Sie:": "האם התכוונתם ל:", "In anderen Wörterbüchern – meinten Sie:": "במילונים אחרים – האם התכוונתם ל:", "Einblenden:": "הצגה:",
 "Form unbestimmt": "צורה לא נקבעה",
 "Stamm unbestimmt": "בניין לא נקבע",
 "mit angehängtem Subjektpronomen": "עם כינוי נושא חבור",

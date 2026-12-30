@@ -56,3 +56,11 @@ test('Angaben für die Zeitleiste: Familie, Stellen je Buch, Unsicheres gekennze
   const y = await f('jaakow'); assert(y.verse < 400, 'Volk Israel nicht mitgezählt'); assert(!y.kennz.some(([l]) => /name von/.test(l)));
   for (const id in V) { const x = await f(id); assert(x, id); for (const r of [...x.eltern, ...x.geschwister, ...x.kinder, ...x.partner]) assert(r.name, id); }
 });
+
+test('Namen wie in Urim: Riwka, Jischai, Awschalom, Schallum, auch in den Kurzbeschreibungen', () => {
+  require('../persons-namen.js'); global.I18N = window.I18N; const { umschrift } = require('../tools/tipnr/namen.cjs'), N = window.PERSONS_NAMEN, of = en => N[T.p.find(p => p[0].some(f => f[1] === en))[0].find(f => f[1] === en)[0]];
+  for (const [en, de] of Object.entries({ Rebekah: 'Riwka', Jesse: 'Jischai', Absalom: 'Awschalom', Solomon: 'Schlomo', Shallum: 'Schallum', Issachar: 'Jissachar', Ahaziah: 'Achasja', Hezekiah: 'Chiskijahu', Abner: 'Awner', Phinehas: 'Pinchas' })) assert.equal(of(en), de);
+  for (const [he, n] of Object.entries(N)) assert.match(n, /^[A-Z][a-z]+(-[A-Z][a-z]+)*$/, he);
+  assert.equal(umschrift('בֶּן־הֲדַד'), 'Ben-Hadad'); const j = T.p.findIndex(p => p[0].some(f => f[1] === 'Jacob')); assert(P.labels(j).some(x => x[0].includes('Jizchak') && x[0].includes('Riwka')));
+  for (const i in window.PERSONS_DAHPN) for (const [l] of P.labels(+i)) assert(!/Isaak|Rebekka|Isai\b/.test(l), l);
+});
