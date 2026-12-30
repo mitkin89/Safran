@@ -1,0 +1,101 @@
+// Zeitleiste: von Awraham bis Nechemja, Daten nach Kitchen (chronologie-data.js, wird erst beim Öffnen geladen).
+// Die Zeit läuft von oben nach unten: Spalten mit Regierungszeiten, rechts die Ereignisse. Ein Klick zeigt Verse, Erklärung und Quelle.
+window.LibraryChronologie = (() => {
+'use strict';
+const BOOK = { Genesis: 'Gen', Exodus: 'Ex', Numbers: 'Num', Deuteronomy: ['Dtn', 'Deut'], Joshua: ['Jos', 'Josh'], Judges: ['Ri', 'Judg'], 'I Samuel': ['1 Sam', '1 Sam'], 'II Samuel': ['2 Sam', '2 Sam'], 'I Kings': ['1 Kön', '1 Kgs'], 'II Kings': ['2 Kön', '2 Kgs'], Isaiah: ['Jes', 'Isa'], Jeremiah: ['Jer', 'Jer'], Ezekiel: ['Ez', 'Ezek'], Hosea: ['Hos', 'Hos'], Amos: 'Am', Micah: ['Mi', 'Mic'], Nahum: 'Nah', Zephaniah: ['Zef', 'Zeph'], Haggai: ['Hag', 'Hag'], Zechariah: ['Sach', 'Zech'], Esther: ['Est', 'Esth'], Daniel: 'Dan', Ezra: ['Esra', 'Ezra'], Nehemiah: ['Neh', 'Neh'], 'II Chronicles': ['2 Chr', '2 Chr'] };
+const URIM = new Set(['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah']);
+const parse = ref => { const m = /^(.*) (\d+):(\d+)$/.exec(ref); return { book: m[1], ch: +m[2], v: +m[3] }; };
+const refLabel = (ref, de) => { const { book, ch, v } = parse(ref), b = BOOK[book]; return `${Array.isArray(b) ? b[de ? 0 : 1] : b || book} ${ch}${de ? ',' : ':'}${v}`; };
+// Balken einer Spalte: gleichzeitige nebeneinander (Teilspalten), sehr kurze Zeiten mindestens min hoch, der nächste rückt nach
+function pack(list, y, min, single) { // single: Könige folgen aufeinander, also immer eine Spalte
+  const cols = [];
+  return list.slice().sort((a, b) => b[2] - a[2] || b[3] - a[3]).map(it => {
+    const top = y(it[2]), end = Math.max(y(it[3]), top + 2);
+    let c = single && cols.length ? 0 : cols.findIndex(x => x <= top + min); if (c < 0) { c = cols.length; cols.push(0); }
+    const t = Math.max(top, cols[c] || 0), h = Math.max(min, end - t); cols[c] = t + h; return { it, c, top: t, h };
+  }).map((x, _, all) => ({ ...x, n: cols.length }));
+}
+// Eintrag, der am besten zum offenen Kapitel passt: derselbe Abschnitt, sonst der letzte davor im selben Buch
+function forChapter(items, book, ch) {
+  let best = null; const rank = (it, r) => (it[1] === 'e' ? 2 : 0) + (it[8][0] === r ? 1 : 0); // Ereignisse vor Personen, Hauptstelle vor Nebenstelle
+  for (const it of items) for (const r of it[8]) { const p = parse(r); if (p.book !== book || p.ch > ch) continue; if (!best || p.ch > best.ch || p.ch === best.ch && rank(it, r) > best.r) best = { ch: p.ch, it, r: rank(it, r) }; }
+  return best && best.it;
+}
+function create({ $, esc, jumpTo, showCos, showPlace, current }) {
+  const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
+  const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
+  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ');
+  const era = s => t('{} v.', when(s));
+  let dlg = null, D = null, byId = null, sel = null, hidden = new Set(), widthT = 0;
+  try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
+  function build() {
+    dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button></div><div class="zlNav" role="group"></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    document.body.append(dlg);
+    dlg.addEventListener('click', onClick);
+    dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
+    addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
+  }
+  const box = () => dlg.querySelector('.zlScroll');
+  // nur die Liste rollen; scrollIntoView würde auch den Rahmen des Fensters verschieben
+  function scrollTo(el, off, smooth) { if (!el) return; const b = box(); b.scrollTo({ top: b.scrollTop + el.getBoundingClientRect().top - b.getBoundingClientRect().top - off, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); }
+  function keep(fn) { const b = box(), k = b.scrollHeight ? b.scrollTop / b.scrollHeight : 0; fn(); b.scrollTop = k * b.scrollHeight; }
+  function render() {
+    dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
+    dlg.querySelector('.zlSrc').textContent = t('Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr');
+    dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('') + '<span class="zlSp"></span>' + ['p', 'g'].map(k => `<button type="button" class="zlTog" data-lane="${k}" aria-pressed="${!hidden.has(k)}">${esc(pick(D.lanes[k]))}</button>`).join('');
+    const min = 19;
+    box().innerHTML = D.sec.map(s => {
+      const [id, , , , from, to, px, step, ln] = s, y = v => (from - v) * px, H = (from - to) * px, lanes = ln.filter(k => !hidden.has(k)), inSec = it => it[2] <= from && it[2] >= to && (it[2] > to || id === 'exil');
+      const own = k => D.it.filter(it => it[1] === k && inSec(it));
+      const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="top:${y(v)}px"><b>${v}</b></i>`);
+      const cols = lanes.map(k => {
+        const bars = pack(own(k), y, min, 'jikr'.includes(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = k === 'p' || k === 'g';
+        return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}</button>`).join('')}</div>`, k };
+      });
+      const ev = own('e').sort((a, b) => b[2] - a[2]);
+      const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? 'minmax(0,var(--zlB))' : c.w).join(' ')} minmax(0,1fr)`;
+      return `<section id="zl-${id}" class="zlSec"><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : `${from}–${to}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(when(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
+    }).join('') + `<p class="zlEnd muted">${esc(t('Regierungszeiten: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
+    place(); if (sel) mark(sel);
+  }
+  // Ereignisse stehen auf der Höhe ihres Jahres; wo es eng wird, rücken sie nach unten, und ein Strich zeigt auf das Jahr
+  function place() {
+    for (const g of box().querySelectorAll('.zlGrid')) {
+      let end = -11; for (const e of g.querySelectorAll('.zlE')) { const y = +e.dataset.y, top = Math.max(y - 11, end); e.style.top = top + 'px'; e.style.setProperty('--zug', `${y - top}px`); end = top + e.offsetHeight + 3; }
+      const h = parseFloat(g.style.height); if (end > h) g.style.height = end + 'px';
+    }
+  }
+  function mark(id) { sel = id; for (const x of dlg.querySelectorAll('[data-id]')) x.classList.toggle('on', x.dataset.id === id); }
+  function info(id) {
+    const it = byId.get(id), x = it[11], a = dlg.querySelector('.zlInfo'), he = it[7], first = it[8][0], ort = x.p ? placeIndex(x.p) : null;
+    const refs = it[8].map(r => `<button type="button" data-ref="${esc(r)}">${esc(refLabel(r, de()))}</button>`).join(' '), u = it[8].find(r => URIM.has(parse(r).book));
+    const src = [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
+    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p><p>${esc(it[de() ? 9 : 10])}</p>${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p><p class="muted zlQ">${esc(src)}</p>`;
+    a.scrollTop = 0; mark(id); place();
+  }
+  function shut() { dlg.querySelector('.zlInfo').hidden = true; mark(null); place(); }
+  function placeIndex(p) { const [n, lon] = p.split('|'), i = (window.BMAP?.places || []).findIndex(x => x[0] === n && String(x[2]).startsWith(lon)); return i < 0 ? null : i; }
+  function onClick(e) {
+    const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.zu) dlg.close();
+    else if (d.info) shut();
+    else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
+    else if (d.lane) { hidden.has(d.lane) ? hidden.delete(d.lane) : hidden.add(d.lane); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
+    else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else info(d.id); }
+    else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
+    else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
+    else if (d.ort) { dlg.close(); showPlace(+d.ort); }
+    else if (d.cos) { dlg.close(); showCos(d.cos); }
+  }
+  async function open() {
+    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
+    D = window.CHRONOLOGIE; byId ||= new Map(D.it.map(x => [x[0], x])); const neu = !dlg; if (neu) build();
+    if (!dlg.open) dlg.showModal(); render();
+    const c = current?.(), it = c && c.book && forChapter(D.it, c.book, c.ch);
+    if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
+  }
+  return { open };
+}
+return { create, pack, forChapter, refLabel, parse };
+})();
