@@ -3,6 +3,14 @@
 // und Vorschauen zugänglich und werden über eine explizite Schnittstelle übergeben.
 window.LibraryInterlinear = (() => {
   'use strict';
+  // Schlüssel für „dasselbe Wort“: das Lemma (OSHB-Strong-Nummer, bei Targum und Qumran die Lexemkennung), nicht die Schreibung: כִּנָּם und כִּנִּים gehören
+  // zusammen, כֵּן „Mücke“ und כֵּן „so“ nicht. Nur Nomen, Verben, Adjektive, Zahlen und Namen; Partikeln wie אֵת oder אֶל würden das ganze Kapitel einfärben.
+  function lemmaKey(cls, l, m) {
+    if (!l || !m) return null;
+    if (cls === 'wt' || cls === 'wq') return /^(subs|verb|adjv|nmpr|numr)\b/.test(m) ? cls + ':' + l : null;
+    const ls = l.split('/'), i = ls.findIndex(x => /^\d/.test(x)); if (i < 0) return null;
+    return /^[NVA]/.test((m.replace(/^[HA]/, '').split('/')[i] || '')) ? 'w:' + ls[i] : null;
+  }
   function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe }) {
     const O = window.offline;
     const { loadIL, resetPrivateIL, IL_TG, IL_QK, ilName,
@@ -21,7 +29,8 @@ window.LibraryInterlinear = (() => {
     };
     // Jede deutsche Übersetzung steht als eigene Zeile unter dem Wort (bzw. unter der Wortgruppe); Segmente mit mehreren Wörtern („als die Richter richteten“) stehen einmal unter der zusammengehörigen Wortgruppe.
     // Mit mehreren Übersetzungen werden die Gruppen aller Übersetzungen zusammengefasst, jede Übersetzung hat ihre Zeile (Farbe + Kürzel).
-    const ilHlClear = () => $$('#rOut .ilhl').forEach(x => x.classList.remove('ilhl'));
+    const ilHlClear = () => $$('#rOut .ilhl').forEach(x => x.classList.remove('ilhl')), lemClear = () => { lemSrc = null; $$('#rOut .illem').forEach(x => x.classList.remove('illem')); };
+    let lemSrc = null; // angeklicktes Wort, dessen Lemma im Kapitel markiert ist
     function ilClear() {
       ilHlClear();
       $$('#rOut .taam-break').forEach(e=>e.remove());
@@ -133,9 +142,27 @@ window.LibraryInterlinear = (() => {
       if(mtRef)$$('#rOut .syw.ilx[data-mt-ref]').forEach(x=>{if(x.dataset.mtRef===mtRef&&x.dataset.ix.split(',').some(i=>set.has(+i)))x.classList.add('ilhl');});
       src.classList.add('ilhl');
     }
+    // Alle weiteren Stellen desselben Lemmas im geöffneten Kapitel, schwächer markiert, dazu ihre Entsprechung in den Übersetzungsspalten
+    const LEM = '.w[data-l], .wa[data-l], .wt[data-l], .wq[data-l]', keyOf = x => lemmaKey(['wt', 'wq'].find(c => x.classList.contains(c)) || 'w', x.dataset.l, x.dataset.m);
+    function lemMark(src) {
+      const from = src.matches(LEM) ? [src] : [...$$('#rOut .w.ilhl[data-l]')], keys = new Set(from.map(keyOf).filter(Boolean)); if (!keys.size) return;
+      $$('#rOut .row').forEach(row => {
+        const hc = [...row.querySelectorAll('.cell[data-k="he"]')].find(c => c.querySelector('.w')), ws = hc ? [...hc.querySelectorAll('.w')] : [], ix = new Set();
+        row.querySelectorAll(LEM).forEach(x => { if (!keys.has(keyOf(x))) return; if (x !== src && !x.classList.contains('ilhl')) x.classList.add('illem'); const i = ws.indexOf(x); if (i >= 0) ix.add(i + 1); });
+        if (ix.size) row.querySelectorAll('.ilx:not([data-mt-ref])').forEach(x => { if (!x.classList.contains('ilhl') && x.dataset.ix.split(',').some(i => ix.has(+i))) x.classList.add('illem'); });
+      });
+    }
+    let popWas = false; window.addEventListener('pointerdown', () => { popWas = !!$('#wpop'); }, true); // vor dem Schließen durch library-word-popup.js
     $('#rOut').addEventListener('click', e => {
       const src = e.target.closest('.ilx, .w, .wg');
-      if (src && (src.classList.contains('ilx') || src.closest('.row') && src.closest('.row').querySelector('.ilx'))) ilLink(src); else if ($('#rOut .ilhl')) ilHlClear();
+      const open = popWas; popWas = false;
+      if (!src && open && !e.target.closest('.wa, .wt, .wq, a, button')) return; // dieser Klick hat nur das Wortfenster geschlossen: Markierungen bleiben, erst der nächste löscht sie
+      if (src && !open && src === lemSrc && !src.classList.contains('ilx')) return; // Fenster war schon zu: dasselbe Wort öffnet es wieder, markiert bleibt es
+      const was = lemSrc; lemClear();
+      const linked = src && (src.classList.contains('ilx') || src.closest('.row') && src.closest('.row').querySelector('.ilx'));
+      if (linked) ilLink(src); else if ($('#rOut .ilhl')) ilHlClear();
+      const word = src || e.target.closest('.wa, .wt, .wq');
+      if (word && (linked ? word.classList.contains('ilhl') : word !== was)) { lemSrc = word; if (word.matches(LEM)) word.classList.add('ilhl'); lemMark(word); } // auch das angeklickte Wort bleibt nach dem Schließen markiert
     });
     // Feste Reihenfolge = feste Farbe je Werk (--il1 … --il16); „LXX“ = Septuaginta (CATSS), Wort für Wort unter dem Westminster-Text
     const IL_ORDER = ['Zunz', 'Breuer', 'Philippson', 'Herxheimer', 'LXX', 'Onkelos', 'Pseudo-Jonathan', 'Neofiti', 'Goldschmidt', 'Hirsch', 'JuliusHirsch', 'Qumran', 'BuberRosenzweig', 'Umschrift', 'Wolf', 'Mendelssohn', 'Samaritan', 'Peshitta', 'Aleppo', 'JPS1985', 'Jonathan'];
@@ -425,5 +452,5 @@ window.LibraryInterlinear = (() => {
     }
     return { refresh: ilRefresh, tagCell: ilTagCell, exportRenderer, get selectedSources(){return ilPick.filter(n=>ilAvail.includes(n));}, get availableSources(){return ilAvail;} };
   }
-  return { create };
+  return { create, lemmaKey };
 })();

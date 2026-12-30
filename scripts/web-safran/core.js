@@ -154,6 +154,10 @@ const requireFrom = from => Object.assign(id => {
   const fn = MODULES[f.slice(5)] || new Function('module', 'exports', 'require', '__dirname', '__filename', new TextDecoder().decode(loadSync(TAB.f[f.slice(5)])) + '\n//# sourceURL=' + f);
   try { fn.call(m.exports, m, m.exports, requireFrom(f), path.dirname(f), f); } catch (e) { loaded.delete(f); throw e; }
   if (f === '/app/searchcore.js' && TAB.suche) m.exports.useSource(VENDOR.suchindex.quelle({ kopf: TAB.suche, holen: id => load([id, 0, 1]), fremd: rel => mem.has(LIB + rel) || gone.has(LIB + rel) || !shipped(LIB + rel), S: requireFrom(f)('./search') }));
+  if (f === '/app/outline-store.js' && TAB.gliederung) { // Suche in den Gliederungen: wenige Bündel statt rund 200 Dateien nacheinander
+    const G = TAB.gliederung, got = [], pack = i => (got[i] ||= load(G.packs[i]).then(b => new Map(new TextDecoder().decode(b).split('\n').map(z => { const t = z.indexOf('\t'); return [z.slice(0, t), z.slice(t + 1)]; }))).catch(e => { delete got[i]; throw e; }));
+    m.exports.useSource({ dir: '/app/outlines', later: new Set(Object.keys(G.namen).filter(n => G.namen[n])), async read(n) { const i = G.namen[n]; if (i == null) return undefined; if (i) for (let k = 1; k < G.packs.length; k++) pack(k).catch(() => {}); return (await pack(i)).get(n); } });
+  }
   if (f === '/app/dsl.js') webDicts(m.exports.Dictionaries, m.exports.norm);
   return m.exports;
 }, { resolve: id => resolve(from, id) });

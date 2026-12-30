@@ -8,7 +8,8 @@ window.LibraryOutline = (() => {
     if (getKind) field('kind').remove();
     controls.append(field('form'));
     root.append(content);
-    let page = null, searchId = 0, pending = false;
+    let page = null, searchId = 0, pending = false, partialResult = null;
+    window.offline.onSearchProgress?.(p => { if (p.outline) partialResult?.(p.outline); });
     function setBusy(value) {
       pending = value;
       field('go').textContent = I18N.t(value ? 'Abbrechen' : 'Suchen');
@@ -30,19 +31,30 @@ window.LibraryOutline = (() => {
         return;
       }
       const id = ++searchId;
+      let shown = '';
+      partialResult = partial => { if (id === searchId && pending && partial.total) show(partial, true); };
       setBusy(true);
       info.textContent = I18N.t('Suche läuft …');
       let response;
       try { response = await window.offline.search({ outline: options }, root.id); }
       catch { response = null; }
       if (id !== searchId) return;
+      partialResult = null;
       setBusy(false);
       if (response?.cancelled) { info.textContent = I18N.t('– abgebrochen'); return; }
       if (!response || response.error) { info.textContent = I18N.t('Die Suche ist fehlgeschlagen.'); return; }
-      const { results, total, previous, next } = response;
+      show(response, false);
+      function show({ results, total, previous, next }, partial) {
       page = { options, results, previous, next };
       const end = options.offset + results.length;
-      info.textContent = total ? I18N.t('Treffer {}–{} von {}', options.offset + 1, end, total) : I18N.t('Keine Treffer.');
+      info.textContent = partial ? I18N.t('Bisher {} Treffer – der Talmud wird noch durchsucht …', total)
+        : total ? I18N.t('Treffer {}–{} von {}', options.offset + 1, end, total) : I18N.t('Keine Treffer.');
+      field('pages').hidden = partial || (previous == null && next == null);
+      field('prev').disabled = previous == null;
+      field('next').disabled = next == null;
+      const key = JSON.stringify(results);
+      if (key === shown) return; // gleiche Treffer nach dem Talmud: Liste und Rollstand bleiben
+      shown = key;
       const books = getGroups().map(g => g.title);
       field('out').innerHTML = results.map((result, i) => {
         const { book, ref, text, section, number, description } = result;
@@ -55,9 +67,7 @@ window.LibraryOutline = (() => {
           ${available ? `<button type="button" data-outline-hit="${i}">${esc(I18N.t('Im Lesen öffnen'))}</button>`
             : `<small class="muted">${esc(I18N.t('Buch nicht in der lokalen Bibliothek'))}</small>`}</article>`;
       }).join('');
-      field('pages').hidden = previous == null && next == null;
-      field('prev').disabled = previous == null;
-      field('next').disabled = next == null;
+      }
     }
     field('form').addEventListener('submit', event => {
       event.preventDefault();

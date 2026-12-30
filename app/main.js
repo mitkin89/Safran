@@ -722,8 +722,13 @@ function warmSearchCache(lib) {
 ipcMain.handle('off:search', async (e, o = {}) => {
   const job = searchJobs.begin(ownerOf(e), o.requestId);
   try {
+    const progress = p => {
+      if (!searchJobs.current(job) || e.sender.isDestroyed()) return;
+      try { if (e.senderFrame) e.senderFrame.send('off:searchProgress', { ...p, requestId: job.requestId }); }
+      catch { searchJobs.cancel(job.owner, job.requestId); } // Lesefenster während der Suche geschlossen
+    };
     if (o.outline && typeof o.outline === 'object') {
-      return await runSearchWorker({ outline: o.outline, dirs: outlineDirs() }, job, () => {});
+      return await runSearchWorker({ outline: o.outline, dirs: outlineDirs() }, job, progress);
     }
     const pattern = o.syntax != null && Object.hasOwn(o.syntax, 'pattern')
       ? require('./syntax-pattern').clean(o.syntax.pattern) : undefined;
@@ -740,11 +745,6 @@ ipcMain.handle('off:search', async (e, o = {}) => {
       limit: Math.min(5000, +o.limit || 1000), perFile: Math.min(500, +o.perFile || 25),
     };
     const entries = lib.entriesFor({ kinds: Array.isArray(o.kinds) ? o.kinds : [], category: str(o.category), categories: Array.isArray(o.categories) ? o.categories.map(str) : [], titles: Array.isArray(o.titles) ? o.titles.map(str) : [] });
-    const progress = p => {
-      if (!searchJobs.current(job) || e.sender.isDestroyed()) return;
-      try { if (e.senderFrame) e.senderFrame.send('off:searchProgress', { ...p, requestId: job.requestId }); }
-      catch { searchJobs.cancel(job.owner, job.requestId); } // Lesefenster während der Suche geschlossen
-    };
     try {
       return await runSearchWorker({ dir: lib.dir, entries, params, cacheDir: cacheDirOf(lib) }, job, progress);
     } catch (err) {
