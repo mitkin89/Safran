@@ -31,6 +31,7 @@ Object.assign(ctx, {
   wcVerseWords: new Map([['Genesis 31:25', words]]), wcTrCtxLoad: async () => {},
   ilName: vt => vt === 'Philippson' ? 'philippson' : null,
   ilTagCell: (_, segs) => { tagged.splice(0); for (const [idx, text] of segs) tagged.push({ text, dataset: { ix: idx.join(',') }, classList: { add() { marks.push(text); } } }); },
+  pvJps: async () => {}, // JPS 1985: eigene Markierung, hier nicht geprüft
   NodeFilter: { SHOW_TEXT: 4 }, document: {
     createTreeWalker: el => { let i = 0; return { nextNode: () => el.nodes[i++] || null }; },
     createElement: () => ({ append() {} }),
