@@ -1778,9 +1778,8 @@ body.head-stick .illeg { position: sticky; top: calc(var(--stick-top, 40px) + va
 :is(#wcBody,#fmCorpusBody) .wcTrSrc small, :is(#wcBody,#fmCorpusBody) .wcTrHm small { color: var(--muted, #888); font-variant-numeric: tabular-nums; }
 :is(#wcBody,#fmCorpusBody) .wcTrSrc:hover, :is(#wcBody,#fmCorpusBody) .wcTrHm:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
 /* Emphasize the selected ancient witnesses without masking selection. */
-#wcBody .wcTrSrc:is([data-src="Peshitta"], [data-src="LXX"], [data-src="O"], [data-src="Samaritan"], [data-src="Aquila"], [data-src="Symmachus"], [data-src="Theodotion"]) { font-weight: 600; }
-#wcBody .wcTrSrc:is([data-src="Peshitta"], [data-src="LXX"], [data-src="O"], [data-src="Samaritan"], [data-src="Aquila"], [data-src="Symmachus"], [data-src="Theodotion"]):not(.on):not(.cmp) { border-color: #b99a51; background: color-mix(in srgb, #b99a51 10%, transparent); }
-#wcBody .wcTrSrc:is([data-src="Peshitta"], [data-src="LXX"], [data-src="O"], [data-src="Samaritan"], [data-src="Aquila"], [data-src="Symmachus"], [data-src="Theodotion"]):not(.on):not(.cmp):hover { background: color-mix(in srgb, #b99a51 20%, transparent); }
+/* alte Übersetzungen: nur ein zarter Goldrand, damit allein die gewählte Fassung auffällt */
+#wcBody .wcTrSrc:is([data-src="Peshitta"], [data-src="LXX"], [data-src="O"], [data-src="Samaritan"], [data-src="Aquila"], [data-src="Symmachus"], [data-src="Theodotion"]):not(.on):not(.cmp) { border-color: color-mix(in srgb, #b99a51 50%, transparent); }
 :is(#wcBody,#fmCorpusBody) .wcTrSrc.on, :is(#wcBody,#fmCorpusBody) .wcTrHm.on { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 #wcBody .wcTrSrc.few:not(.on), #wcBody .wcTrHm.few:not(.on) { opacity: .55; border-style: dashed; }
 :is(#wcBody,#fmCorpusBody) .wcTrF { display: grid; gap: 4px; margin: 0 0 10px; }
@@ -1879,6 +1878,11 @@ body.head-stick .illeg { position: sticky; top: calc(var(--stick-top, 40px) + va
 :is(#fmBody,#fmCorpusBody) .wcTrSrc { font: inherit; font-size: 12px; padding: 1px 9px; border: 1px solid var(--line, #8886); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
 :is(#fmBody,#fmCorpusBody) .wcTrSrc.on { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 :is(#fmBody,#fmCorpusBody) .wcTrSrc.few:not(.on) { opacity: .55; border-style: dashed; }
+:is(#wcBody,#fmCorpusBody) .wcTrTabs { align-items: center; } /* Knöpfe mit und ohne Bild auf einer Höhe */
+/* gewählte Fassung: volle Fläche; zweite Fassung im Vergleich: kräftiger Rand */
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrSrc.on, :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrSrc.on:hover, :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrHm.on, :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrHm.on:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrSrc.on small, :is(#wcBody,#fmBody,#fmCorpusBody) .wcTrHm.on * { color: inherit; }
+#wcBody .wcTrSrc.cmp { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 :is(#fmBody,#fmCorpusBody) .fmTrBar .fmTrN { flex-basis: 100%; font-size: 11.5px; margin: 2px 0 0; }
 /* die Wiedergabe richtet sich nach der hebräischen Form (20px): .62em, zwei Zeilen statt abgeschnitten */
 #fmBody.fmTrOn .fmF { flex-wrap: wrap; justify-content: center; vertical-align: top; font-size: 20px; max-width: 100%; }
