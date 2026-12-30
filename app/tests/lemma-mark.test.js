@@ -25,3 +25,8 @@ test('Rabbinische Wörter: Grundform ohne Vorsilben und Punktierung, Verb und No
 test('Rabbinische Partikeln werden nicht markiert', () => {
   for (const a of [{lemma: 'את', morph: 'HTo'}, {lemma: 'מן/אימתי', morph: 'HR/Pi'}, {lemma: 'אנן', description: 'Aram. · Personalpronomen 1. Pl.'}, {lemma: 'אֵת', description: 'Schreibvariante'}, {lemma: 'גַּם', description: ''}, {}]) assert.deepEqual(rab(a), []);
 });
+test('Die Leiste mit der Anzahl erscheint auch im frisch geöffneten Fenster, das noch kein data-tab hat', () => {
+  const css = fs.readFileSync(path.join(__dirname, '../library.css'), 'utf8');
+  assert.match(css, /html\[data-tab\]:not\(\[data-tab=read\]\) #lemMarkStatus/);
+  assert.doesNotMatch(css, /html:not\(\[data-tab=read\]\) #lemMarkStatus/);
+});
