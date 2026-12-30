@@ -3860,6 +3860,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .row .lab .abMk:hover, .row .lab .abMk:focus-visible { opacity: 1; transform: scale(1.15); }
 #abarbPanel .lhead #abTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #abarbPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }
+#abarbPanel .lhead .wholeBtn { margin-inline-start: 8px; }
 #abarbPanel .abNote { font-size: .85em; margin: 0 0 10px; }
 #abarbPanel .abSec { margin: 0 0 14px; padding: 6px 8px; border-radius: 6px; border-inline-start: 3px solid transparent; }
 #abarbPanel .abSec.cur { border-inline-start-color: var(--accent, #6aa0ff); background: color-mix(in srgb, var(--accent, #6aa0ff) 8%, transparent); }
