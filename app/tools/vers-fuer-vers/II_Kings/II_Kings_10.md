@@ -1,6 +1,6 @@
 # 2 Könige 10 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; R. Alter; Olam ha-Tanach; McKenzie; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; R. Alter; Olam ha-Tanach; McKenzie; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Jehus Umsturz geht weiter. Mit zwei Briefen bringt er die Oberen von Schomron dazu, die siebzig Nachkommen Achaws zu töten (V. 1–11). Unterwegs sterben zweiundvierzig Verwandte des Königs von Jehuda (V. 12–14). Ein Mann namens Jehonadaw steigt zu ihm in den Wagen (V. 15–17). Dann lockt er die Diener des Baal in ihren Tempel und lässt sie töten, und der Tempel wird zerstört (V. 18–28). Am Ende stehen Lob und Tadel nebeneinander, dazu große Verluste an Aram (V. 29–36).
 
@@ -169,6 +169,10 @@ Lob und Tadel stehen direkt nebeneinander. Beide reden vom Herzen: „nach *mein
 - *Wer hatte das vorausgesehen?* Elischa. Er hatte geweint, als er Hasael begegnete (8,12). Auch am Horeb wurden Hasael und Jehu zusammen genannt (1 Kön 19,17). Der Prophet Amos klagt Damaskus später an, weil es in Gilead so grausam gewütet hat (Am 1,3; Daʿat Mikra).
 - *Wann war das?* Wohl erst in Jehus späteren Jahren und unter seinem Sohn. Anfangs hatte Hasael selbst mit den Assyrern zu kämpfen. Als diese nach 838 v. fortblieben, griff er Israel an (Cogan/Tadmor, Olam ha-Tanach).
   - In En-Gew am See Kinneret und in Tell er-Rumeith, das man für Ramot-Gilead hält, fand man Zerstörungen, die Archäologen in diese Zeit setzen (Olam ha-Tanach).
+  - Sergi setzt das Ende dieser Stadt in En-Gew später an und denkt an Israel als Eroberer (siehe zu 13,25).
+- *Traf es nur das Ostjordanland?* Der Vers sagt zuerst „im ganzen Gebiet Israels“, *be-chol gewul Jisrael* (בְּכָל־גְּבוּל יִשְׂרָאֵל), nennt dann aber nur Gegenden im Osten.
+  - Auch der Westen war betroffen: So Sergi, wie andere Archäologen. In der Jesreelebene und im Tal von Bet-Schean enden zwischen etwa 840 und 820 v. viele Orte. Tel Rechow verbrannte. Megiddo und der Königssitz in Jesreel wurden verlassen.
+  - Wie sicher ist das? Dass Hasael dahintersteckt, schließen die Forscher aus der Zeit der Funde und aus dem, was Bibel und Inschriften über ihn erzählen. Am Ort selbst steht sein Name nicht.
 - *Umfasst das wirklich alles?* Der Vers beschreibt das ganze Ostjordanland gleich mehrfach. Olam ha-Tanach hält das für zugespitzt, denn der Süden gehörte da schon Mescha von Moab (siehe zu 3,5). Aroer am Arnon war die alte Südgrenze (Dtn 2,36).
 
 **34–36 Was sonst von Jehu zu sagen ist, alles, was er tat, und all seine Tapferkeit, das ist im Buch der Geschichte der Könige von Israel aufgeschrieben. Jehu legte sich zu seinen Vätern, und man begrub ihn in Schomron. Jehoachas, sein Sohn, wurde König an seiner Stelle. Die Zeit, die Jehu über Israel in Schomron regierte, waren achtundzwanzig Jahre.**
@@ -183,4 +187,7 @@ Lob und Tadel stehen direkt nebeneinander. Beide reden vom Herzen: „nach *mein
   - Es sollte ihm nützen: So vermutet McKenzie. Der Assyrer erkannte ihn damit als rechtmäßigen Nachfolger an.
 - *Warum unterwarf er sich?* Er brauchte Hilfe gegen Hasael (Daʿat Mikra, Kitchen, Olam ha-Tanach). Achaw hatte zwölf Jahre vorher noch im Bündnis gegen diesen Salmanassar gekämpft (siehe zu 1 Kön 22,1). Jehu war allein und zahlte. McKenzie erwägt, ob schon die Vernichtung von Achaws Haus ein Zeichen an Assyrien sein sollte: Mit euren alten Gegnern habe ich nichts gemein. Lange half es nicht.
 - *Warum steht davon nichts in der Bibel?* Sie will keine vollständige Geschichte schreiben, sagt Alex Israel. Sie wählt aus, was zu ihrer Frage gehört, und verweist für alles andere auf die Chronik der Könige.
+- *Warum bleibt Schomron die Hauptstadt?* Omri hatte die Stadt gegründet (1 Kön 16,24), und Jehu stürzt Omris Haus. Trotzdem regiert er von dort.
+  - Als einziger Königssitz blieb sie übrig: So vermutet Sergi. Megiddo und Jesreel lagen bald verlassen da. Im Bergland um Schomron fand man aus dieser Zeit keinen solchen Bruch, und Omris Palast stand weiter.
+  - Und Omris Andenken? Jehus Nachkommen bauten Schomron später um. Dabei verschwand die hohe Felskante, auf der Omris Palast weithin zu sehen war, unter einer Aufschüttung. Sergi hält es für möglich, dass man so an die gestürzte Familie nicht mehr erinnern wollte. Andere Archäologen sehen in beiden Bauten einen einzigen Plan.
 - *Was fehlt in der Schlussformel?* „Und die Verschwörung, die er anzettelte“, so steht es bei Simri (1 Kön 16,20). Bei Jehu fehlt es im hebräischen Text. Die Septuaginta fügt es hinzu.
