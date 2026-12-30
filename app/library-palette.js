@@ -23,6 +23,12 @@ function create({ $, esc, jumpTo, inputRef, jumpSearch, openBook, books, openWor
     out.push(...(!s || t('Tastenkürzel').toLowerCase().includes(lc) ? [{ icon: '⌨', label: t('Tastenkürzel'), key: '?', run: () => keys() }] : []));
     return out.slice(0, 14);
   }
+  // Themen kommen aus dem Hauptprozess nach: vor die Suche einfügen, solange die Eingabe dieselbe ist
+  async function topics(inp) {
+    const v = inp.value, l = await (window.LibraryRegister?.findTopics(v, { max: 3 }) || []); if (!l.length || !inp.isConnected || inp.value !== v) return;
+    const at = items.findIndex(x => x.icon === '🔎'), cur = items[sel]; items.splice(at < 0 ? items.length : at, 0, ...l.map(x => ({ icon: '🏷', label: t('Thema') + ': ' + window.LibraryRegister.hitName(x) + (x.he ? ' · ' + x.he : ''), run: () => window.LibraryRegister.openTopic(x.s) })));
+    if (sel) sel = Math.max(0, items.indexOf(cur)); render();
+  }
   function render() {
     const list = dlg.querySelector('.palList'); if (!list) return;
     list.innerHTML = items.map((x, i) => `<button type="button" class="palItem" role="option" aria-selected="${i === sel}" data-i="${i}"><span class="palIcon">${esc(x.icon)}</span><span>${esc(x.label)}</span>${x.key ? `<kbd>${esc(x.key)}</kbd>` : ''}</button>`).join('') || `<p class="muted">${esc(t('Keine Treffer.'))}</p>`;
@@ -32,7 +38,7 @@ function create({ $, esc, jumpTo, inputRef, jumpSearch, openBook, books, openWor
   function open() {
     mode = 'pal'; dlg.innerHTML = `<input class="palIn" type="search" placeholder="${esc(t('Stelle, Buch, Wort oder Befehl …'))}" aria-label="${esc(t('Befehlspalette'))}"><div class="palList" role="listbox"></div><p class="muted palHint">${esc(t('↑↓ wählen · Enter ausführen · Esc schließen'))}</p>`;
     const inp = dlg.querySelector('.palIn'); items = build(''); sel = 0; render();
-    inp.addEventListener('input', () => { items = build(inp.value); sel = 0; render(); });
+    inp.addEventListener('input', () => { items = build(inp.value); sel = 0; render(); topics(inp); });
     inp.addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(items.length - 1, sel + 1); render(); } else if (e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, sel - 1); render(); } else if (e.key === 'Enter') { e.preventDefault(); run(sel); } });
     dlg.querySelector('.palList').addEventListener('click', e => { const b = e.target.closest('.palItem'); if (b) run(+b.dataset.i); });
     if (!dlg.open) dlg.showModal(); inp.focus();

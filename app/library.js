@@ -1725,9 +1725,9 @@
     const body = await buildReadHtml(res.results, () => tabs.includes(V), !S.he && !!verSel);
     S.running = false;
     if (body == null) return;
-    const books = res.stats.length, hits = res.results.length;
+    const books = res.stats.length, hits = res.results.length, topicRow = await window.LibraryRegister.topicStrip(S.q);
     const chips = res.stats.map(x => `<button class="chip" data-jb="${esc(x.title)}" title="${esc(I18N.t('Zu diesem Buch springen'))}">${esc(x.title)} (${x.n})</button>`).join(' ');
-    S.html = `<div class="sread sresv"><div class="sresHead" id="sresTop"><b>${esc(I18N.t('Suche'))}: <span dir="auto">${esc(S.q)}</span></b> · ${esc(I18N.t('{#} Verse in {#} Büchern', hits + (res.truncated ? '+' : ''), books))}${S.params.lemma ? ' · ' + esc(I18N.t('alle Formen des Wortes')) : ''} ${verSel}${res.truncated ? ` <button id="sresMore">${esc(I18N.t('Weitere laden'))}</button>` : ''}</div>${books > 1 ? `<div class="sresBooks">${chips}</div>` : ''}${res.syntaxCoverage?window.SyntaxCoverage.render(res.syntaxCoverage,{esc,t:(...args)=>I18N.t(...args)}):''}${body || `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>${newTabHtml()}`}</div>`;
+    S.html = `<div class="sread sresv"><div class="sresHead" id="sresTop"><b>${esc(I18N.t('Suche'))}: <span dir="auto">${esc(S.q)}</span></b> · ${esc(I18N.t('{#} Verse in {#} Büchern', hits + (res.truncated ? '+' : ''), books))}${S.params.lemma ? ' · ' + esc(I18N.t('alle Formen des Wortes')) : ''} ${verSel}${res.truncated ? ` <button id="sresMore">${esc(I18N.t('Weitere laden'))}</button>` : ''}</div>${topicRow}${books > 1 ? `<div class="sresBooks">${chips}</div>` : ''}${res.syntaxCoverage?window.SyntaxCoverage.render(res.syntaxCoverage,{esc,t:(...args)=>I18N.t(...args)}):''}${body || `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>${newTabHtml()}`}</div>`;
     if (view === V) { $('#rOut').innerHTML = S.html; mountNewTab(); ['he', 'en', 'de'].forEach(k => $('#rOut').style.setProperty('--' + k + 'f', disp[k])); }
   }
   // Klicks im Suchtab: Vers wählen (Kommentare, Verknüpfungen), Kapitel öffnen, weitere laden
@@ -1787,6 +1787,11 @@
       const m = /^(.*) (\d+):(\d+)$/.exec(rs[0] || ''), place = m ? { book: m[1], chap: m[2], verse: +m[3] } : null;
       out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { lemma: id, place }, 'card') });
     }
+  }
+  let jumpTp = { q: null, l: [] }; // Themen zum Eingetippten (kommen aus dem Hauptprozess, danach werden die Vorschläge neu gebaut)
+  function jumpTopics(q, again, input) {
+    if (jumpTp.q !== q) { const p = window.LibraryRegister.findTopics(q, { max: 4 }).then(l => { jumpTp = { q, l }; }); jumpLater(p, again, input); return []; }
+    return jumpTp.l.map(x => ({ act: 'topic', html: `🏷 ${esc(window.LibraryRegister.hitName(x))}${x.he && I18N.lang !== 'he' ? ` <span lang="he" dir="rtl">${esc(x.he)}</span>` : ''}`, sub: I18N.t(x.n === 1 ? '1 Quelle' : '{} Quellen', x.n), run: () => window.LibraryRegister.openTopic(x.s) }));
   }
   function jumpTargets(q, again, input) {
     const out = [], f = jumpFold(q).trim(), he = /[\u05D0-\u05EA]/.test(q);
@@ -1868,11 +1873,12 @@
       if (full && /\p{L}/u.test(book)) { // Wortkarte, Personen, Orte, ANET; immer wählbar: das Wort im Tanach suchen
         const tg = jumpTargets(book, show, input);
         if (tg.length && list.length > 5) list = list.slice(0, 5 + pars.length); // bei vielen Titeln sonst unten außer Sicht
-        list.push(...tg, { search: book }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length ? 3 : 6));
+        const tp = jumpTopics(book, show, input); if (tp.length) { tp[0].head = I18N.t('Themen'); if (list.length > 5) list = list.slice(0, 5 + pars.length); }
+        list.push(...tg, ...tp, { search: book, head: tp.length ? I18N.t('Suchen') : '' }, ...jumpSearches(book), ...byAuthor.slice(0, tg.length || tp.length ? 3 : 6));
       } else list.push(...byAuthor);
       if (!list.length) { hide(); return; }
       sel = -1;
-      suggEl.innerHTML = list.map((g, i) => g.act ? `<div class="si" data-i="${i}">${g.html}${g.sub ? `<span class="muted">${esc(g.sub)}</span>` : ''}</div>` : g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
+      suggEl.innerHTML = list.map((g, i) => (g.head ? `<div class="sh">${esc(g.head)}</div>` : '') + (g.act ? `<div class="si" data-i="${i}">${g.html}${g.sub ? `<span class="muted">${esc(g.sub)}</span>` : ''}</div>` : g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`)).join('');
       place();
     };
     function place() {
@@ -3083,7 +3089,7 @@
   });
   dictionaryCardsUI=window.LibraryDictionaryCards.create({$,esc,cards:wordCardsUI,submit:dictionaryUI.search,loadRoots:()=>loadPassageStats(),loadGreek:loadGM});
   window.LibraryRegister?.init({ root: $('#dictOut'), esc, jumpTo, openDict, openForms: (...x) => wordCardsUI.openForms(...x), openThings: code => apThingsOpen(code),
-    openTopic: slug => { if (document.documentElement.dataset.tab === 'dict') showTab('read'); outlineUI.openTopic(slug, false); },
+    openTopic: slug => { if (['dict', 'search'].includes(document.documentElement.dataset.tab)) showTab('read'); outlineUI.openTopic(slug, false); },
     showPlace: i => { // die Karte gehört zum Leser: aus dem Wörterbuch-Reiter erst dorthin wechseln, sonst verdeckt das angedockte Wörterbuch sie wieder
       if (!mapUI.BM) return; if (document.documentElement.dataset.tab === 'dict') showTab('read');
       setTimeout(() => { if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); }, 60); } });

@@ -426,6 +426,7 @@ window.LibrarySearch = (() => {
       sSetBusy();
       $('#sProgress').hidden = false; $('#sProgressBar').removeAttribute('value'); $('#sProgressLabel').textContent = I18N.t('Suche läuft …');
       $('#sInfo').textContent = 'Suche läuft …';
+      $('#sTopics').innerHTML = ''; if (q && !syntax && !gram) window.LibraryRegister?.topicStrip(q).then(h => { if (id === searchId) $('#sTopics').innerHTML = h; });
       $('#sOut').innerHTML = ''; $('#sSum').innerHTML = ''; $('#sSumPanel').hidden = true; $('#sExport').hidden = true; if (!only || typeof only !== 'string' || only === 'restore') $('#sChart').hidden = true;
       $('#sLemmaCoverage').innerHTML = '';
       $('#sSyntaxCoverage').innerHTML = '';

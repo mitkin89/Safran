@@ -1159,6 +1159,7 @@ body:has(#findBar:not([hidden])) #olBody { padding-bottom: 56px; }
 .gcell .vlab:not(:first-child) { margin-top: 10px; }
 
 /* Suche: Treffer pro Vers zusammengefasst */
+.tpHits { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 10px; font-size: 14px; }
 .sgsum { margin: 2px 0 6px; font-size: 13px; }
 .sgrp { border-bottom: 1px solid var(--line); }
 .sgrp > .sres { border-bottom: 0; padding-bottom: 2px; }

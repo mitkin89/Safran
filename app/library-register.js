@@ -174,8 +174,16 @@ window.LibraryRegister = (() => {
       el.querySelector('.dhead').after(row);
     });
   }
+  // Themen zu einem Suchwort: für die Vorschläge beim Tippen (findTopics) und als Zeile über den Treffern (topicStrip)
+  const findTopics = async (q, opts) => { try { return (await window.topics?.find?.(q, opts)) || []; } catch { return []; } };
+  const hitName = x => I18N.lang === 'de' ? x.de || x.en : I18N.lang === 'he' ? x.he || x.en : x.en;
+  async function topicStrip(q) {
+    const l = await findTopics(q, { max: 6, whole: true }), esc = host.esc; if (!l.length) return '';
+    return `<div class="tpHits"><span class="muted">🏷 ${esc(I18N.t('Themen'))}</span>` + l.map(x => `<button type="button" class="chip" data-topic="${esc(x.s)}" title="${esc(I18N.t('Themenseite öffnen'))}">${esc(hitName(x))}${x.he && I18N.lang !== 'he' ? ` <span lang="he" dir="rtl" class="muted">${esc(x.he)}</span>` : ''} <span class="muted">(${x.n})</span></button>`).join('') + '</div>';
+  }
   function init(h) {
     host = h;
+    document.addEventListener('click', e => { const b = e.target.closest?.('.tpHits [data-topic]'); if (b) { e.stopPropagation(); host.openTopic(b.dataset.topic); } });
     host.root.addEventListener('click', async e => { // auch nach dem Wiederherstellen eines Tabs (HTML ohne Zustand) gültig
       const b = e.target.closest('.rgGo'); if (!b) return;
       e.preventDefault(); e.stopPropagation(); await load();
@@ -184,5 +192,5 @@ window.LibraryRegister = (() => {
       links(n, { skip: el.dataset.art, have, bacher: B, card: !el.querySelector('.dhead .dwk') })[+b.dataset.j]?.run();
     });
   }
-  return { init, load, decorate, links, openArticle, topicLinks, hasTopic, openTopic: slug => host.openTopic(slug), teaser, topicName, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
+  return { init, load, decorate, links, openArticle, topicLinks, hasTopic, openTopic: slug => host.openTopic(slug), findTopics, topicStrip, hitName, teaser, topicName, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
 })();

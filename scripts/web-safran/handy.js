@@ -337,7 +337,7 @@ const LAYERS = [
 ];
 const layer = () => LAYERS.find(l => l[1]());
 // Aus Suche oder Wörterbuch geöffnete Stelle: „Zurück“ führt wieder dorthin
-let from = null; document.addEventListener('click', e => { if (!on()) return; const b = e.target.closest?.('#sOut') ? 'search' : e.target.closest?.('#dictOut .dsrc, #dictOut a[data-ref]') ? 'dict' : ''; if (!b || tab() !== b) return; const f = { tab: b, y: scrollY }, before = place() + location.hash; let n = 0; const i = setInterval(() => { if (tab() === 'read') { clearInterval(i); from = f; sync(); } else if (b === 'dict' && place() !== before) { clearInterval(i); toRead(); from = f; setTimeout(sync, 60); } else if (++n > 50) clearInterval(i); }, 100); }, true);
+let from = null; document.addEventListener('click', e => { if (!on()) return; const b = e.target.closest?.('#sOut, #sTopics') ? 'search' : e.target.closest?.('#dictOut .dsrc, #dictOut a[data-ref]') ? 'dict' : ''; if (!b || tab() !== b) return; const f = { tab: b, y: scrollY }, before = place() + location.hash; let n = 0; const i = setInterval(() => { if (tab() === 'read') { clearInterval(i); from = f; sync(); } else if (b === 'dict' && place() !== before) { clearInterval(i); toRead(); from = f; setTimeout(sync, 60); } else if (++n > 50) clearInterval(i); }, 100); }, true);
 try { history.scrollRestoration = 'manual'; } catch { /* alt */ }
 let guard = !!(history.state && history.state.safran), ignore = 0;
 function guardSync() { if (!on()) return; const l = layer(); if (l && !guard) { history.pushState({ safran: 1 }, ''); guard = true; } }
