@@ -187,7 +187,7 @@ window.LibraryPersons = (() => {
     const kinder = new Map(); for (const c of p[5]) { const o = T.p[idx(c)][2].map(idx).find(j => j !== i) ?? -1; if (!kinder.has(o)) kinder.set(o, []); kinder.get(o).push(who(c)); }
     const partner = [...new Set([...kinder.keys(), ...p[4].map(idx)])].filter(j => j !== -1).map(j => ({ ...who(p[4].find(x => idx(x) === j) ?? j), kinder: kinder.get(j) || [] }));
     const volk = p[0].length > 1 && p[0].some(f => f[2] === 3478), alle = volk ? [...new Set(p[0].filter(f => f[2] !== 3478).flatMap(f => formRefsOf.get(i + '|' + f[2]) || []))].sort(cmpRef) : R.get(i) || []; // „Israel“ meint meist das Volk: für Jaakow zählen nur die Stellen mit seinem ersten Namen
-    const buch = new Map(); for (const r of alle) { const b = r.slice(0, r.lastIndexOf(' ')); if (!buch.has(b)) buch.set(b, { ref: r, n: 0 }); buch.get(b).n++; }
+    const buch = new Map(); for (const r of alle) { const b = r.slice(0, r.lastIndexOf(' ')); if (!buch.has(b)) buch.set(b, { ref: r, n: 0, refs: [] }); buch.get(b).n++; buch.get(b).refs.push(r); }
     const nm = [...new Set(p[0].flatMap(f => [f[1], glosse(f)]).filter(x => /^\p{Lu}/u.test(x)))].map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), re = nm.length && new RegExp('(^|[^\\p{L}])(' + nm.join('|') + ')s?(?=[^\\p{L}]|$)', 'u');
     const GEN = /\b(Sohn|Tochter|Frau|Mann|Vater|Mutter|Bruder|Schwester|Enkel|Nachfahre|Nachkomme|Vorfahre|Großvater|Ahn)/;
     return { sex: p[1], kennz: lang === 'de' ? labels(i).filter(([l]) => !/[Nn]ame (von|der|des) /.test(l)).sort((a, b) => GEN.test(a[0]) - GEN.test(b[0])).map(([l, id]) => [l, id ? DURL(id) : '']) : [], eltern: p[2].map(who), geschwister: p[3].map(who), partner, kinder: kinder.get(-1) || [],

@@ -1914,7 +1914,7 @@
 "Familie": "Family",
 "Frei lesbar": "Free to read",
 "Ganzen Artikel lesen": "Read the whole article",
-"Archäologische Perioden": "Archaeological periods", "Die Perioden beruhen auf der Keramik, nicht auf Jahreszahlen. Wann die Eisenzeit IIA beginnt, war lange umstritten; andere rechnen etwas anders.": "The periods are based on pottery, not on calendar years. When Iron Age IIA begins was long disputed; others reckon slightly differently.", "Mehrere mit diesem Namen": "Several with this name", "{} weitere, Text noch geschützt": "{} more, text still in copyright", "ein weiterer, Text noch geschützt": "one more, text still in copyright", "Meinten Sie:": "Did you mean:", "In anderen Wörterbüchern – meinten Sie:": "In other dictionaries – did you mean:", "Einblenden:": "Show:",
+"Archäologische Perioden": "Archaeological periods", "Die Perioden beruhen auf der Keramik, nicht auf Jahreszahlen. Wann die Eisenzeit IIA beginnt, war lange umstritten; andere rechnen etwas anders.": "The periods are based on pottery, not on calendar years. When Iron Age IIA begins was long disputed; others reckon slightly differently.", "Mehrere mit diesem Namen": "Several with this name", "{} weitere, Text noch geschützt": "{} more, text still in copyright", "ein weiterer, Text noch geschützt": "one more, text still in copyright", "Karte vergrößern, Zeitleiste senkrecht daneben": "Enlarge the map, with the timeline as a list beside it", "Alle Stellen zeigen": "Show all passages", "Meinten Sie:": "Did you mean:", "In anderen Wörterbüchern – meinten Sie:": "In other dictionaries – did you mean:", "Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",
 "mit angehängtem Subjektpronomen": "with attached subject pronoun",
