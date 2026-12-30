@@ -149,9 +149,11 @@ function sheetPlace() {
   }).catch(() => {});
 }
 const shown2 = s => { const e = $(s); return !!e && !e.hidden && !e.disabled; }; // Knopf der App vorhanden und für diesen Text gedacht (die Leiste selbst ist am Handy unsichtbar)
+// Zeichen und Urheberzeile aus dem Menü der großen Ansicht: dort geändert, hier mit geändert
+const fuss = () => { const l = $('#moreList .logo'), c = $('#moreList .credit'); return c ? `<div class="hFuss">${l ? l.outerHTML : ''}${c.outerHTML}</div>` : ''; };
 function sheetView() {
   const th = $('#uiTheme'), fs = d => () => click(d > 0 ? '#fsPlus' : '#fsMinus');
-  openSheet(t('view'), `<h4>${t('size')}</h4><div class="hWahl"><button type="button" data-a="kl" data-keep="1" aria-label="A−">A−</button><button type="button" data-a="gr" data-keep="1" aria-label="A+">A+</button></div><h4></h4>${row('ver', t('vers'), $('#verSummary').textContent.replace(/^\D+/, ''))}${row('disp', t('disp'))}<h4>${t('theme')}</h4><div class="hWahl">${[...th.options].map(o => `<button type="button" data-a="th" data-keep="1" data-v="${o.value}" aria-pressed="${o.selected}">${esc(o.textContent)}</button>`).join('')}</div>`,
+  openSheet(t('view'), `<h4>${t('size')}</h4><div class="hWahl"><button type="button" data-a="kl" data-keep="1" aria-label="A−">A−</button><button type="button" data-a="gr" data-keep="1" aria-label="A+">A+</button></div><h4></h4>${row('ver', t('vers'), $('#verSummary').textContent.replace(/^\D+/, ''))}${row('disp', t('disp'))}<h4>${t('theme')}</h4><div class="hWahl">${[...th.options].map(o => `<button type="button" data-a="th" data-keep="1" data-v="${o.value}" aria-pressed="${o.selected}">${esc(o.textContent)}</button>`).join('')}</div>${fuss()}`,
     { kl: fs(-1), gr: fs(1), ver: () => { const d = $('#verBox'); if (d.open) d.open = false; click('#verSummary'); }, disp: () => click('#dispBtn'), th: b => { th.value = b.dataset.v; th.dispatchEvent(new Event('change', { bubbles: true })); for (const x of sheet.querySelectorAll('[data-a=th]')) x.setAttribute('aria-pressed', String(x === b)); } });
 }
 function sheetMore() {
