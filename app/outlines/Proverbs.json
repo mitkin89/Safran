@@ -72,15 +72,17 @@
      "sub": [
       {
        "ref": "2:1-11",
-       "text": "הַתְּנַאי וְהַתּוֹצָאָה; הַפִּסְקָה פּוֹתַחַת בִּשְׁלוֹשָׁה מִשְׁפְּטֵי תְנַאי (׳אִם׳) (א, ג, ד) וְחוֹתֶמֶת בִּשְׁנֵי מִשְׁפְּטֵי הַתּוֹצָאָה (׳אָז׳) (ה, ט)",
-       "text_de": "Bedingung und Folge; der Abschnitt beginnt mit drei Bedingungssätzen („wenn“) (V. 1, 3, 4) und schließt mit zwei Folgesätzen („dann“) (V. 5, 9)",
+       "text": "הדרך אל החכמה",
+       "text_de": "Der Weg zur Weisheit",
+       "text_en": "The way to wisdom",
        "blk": "בְּשֶׁבַח הַחָכְמָה וְתוֹעַלְתָּהּ לִמְבַקְשֶׁיהָ 2",
        "blk_de": "Lob der Weisheit und ihr Nutzen für die, die sie suchen 2"
       },
       {
        "ref": "2:12-22",
-       "text": "הַתּוֹעָלוֹת הַבָּאוֹת בְּעִקְּבוֹת בַּקָּשַׁת הַחָכְמָה — תַּצִּיל אוֹתוֹ מֵאִישׁ רָע (יב-טו); וְתַצִּיל אוֹתוֹ מִסַּכָּנוֹת אִשָּׁה רָעָה (טז-יט) וְתַדְרִיךְ אוֹתוֹ בְּדֶרֶךְ טוֹבִים וִישָׁרִים (כ-כב).",
-       "text_de": "Der Nutzen, der aus dem Streben nach Weisheit folgt: Sie bewahrt vor dem bösen Menschen (V. 12–15), bewahrt vor den Gefahren einer bösen Frau (V. 16–19) und leitet auf dem Weg der Guten und Rechtschaffenen (V. 20–22)",
+       "text": "ממה שומרת החכמה",
+       "text_de": "Wovor die Weisheit bewahrt",
+       "text_en": "What wisdom protects from",
        "blk": "בְּשֶׁבַח הַחָכְמָה וְתוֹעַלְתָּהּ לִמְבַקְשֶׁיהָ 2",
        "blk_de": "Lob der Weisheit und ihr Nutzen für die, die sie suchen 2"
       }
@@ -94,36 +96,41 @@
      "sub": [
       {
        "ref": "3:1-12",
-       "text": "הַבְּרָכָה וְהַתּוֹעֶלֶת בְּתוֹרַת הֶחָכָם וּבְמִצְוֹתָיו: הַבְּרָכָה (א-ב), מִדּוֹת טוֹבוֹת, חֶסֶד וֶאֱמֶת (ג), בִּטָּחוֹן בַּה׳ (ה), דַּעַת ה׳ (ו), יִרְאַת ה׳ (ז), כִּבּוּד ה׳ (ט), מוּסַר ה׳ (יא-יב). הַפִּסְקָה פּוֹתַחַת בַּמִּלָּה ׳בְּנִי׳ וְחוֹתֶמֶת בַּמִּלָּה ׳בֵּן׳;",
-       "text_de": "Der Segen und der Nutzen der Lehre des Weisen und seiner Gebote: der Segen (V. 1–2), gute Eigenschaften, Güte und Treue (V. 3), Vertrauen auf den EWIGEN (V. 5), Erkenntnis des EWIGEN (V. 6), Furcht des EWIGEN (V. 7), Ehrung des EWIGEN (V. 9), Zucht des EWIGEN (V. 11–12); der Abschnitt beginnt mit dem Wort „mein Sohn“ und schließt mit dem Wort „Sohn“",
+       "text": "ברכת המצוות",
+       "text_de": "Der Segen der Gebote",
+       "text_en": "The blessing of the commandments",
        "blk": "הַדְרָכוֹת, עֵצוֹת וְאַזְהָרוֹת 3",
        "blk_de": "Anweisungen, Ratschläge und Warnungen 3"
       },
       {
        "ref": "3:13-18",
-       "text": "בְּשֶׁבַח הַחָכְמָה וְהַתְּבוּנָה וּמַתְּנוֹתֶיהָ: אֹרֶךְ יָמִים, עֹשֶׁר וְכָבוֹד, נֹעַם וְשָׁלוֹם — אֹשֶׁר (טו-יח). הַפִּסְקָה פּוֹתַחַת בַּמִּלָּה ׳אַשְׁרֵי׳ וְחוֹתֶמֶת בַּמִּלָּה ׳מְאֻשָּׁר׳;",
-       "text_de": "Lob der Weisheit und der Einsicht und ihrer Gaben: langes Leben, Reichtum und Ehre, Anmut und Frieden, Glück (V. 15–18); der Abschnitt beginnt mit dem Wort „Glücklich“ und schließt mit dem Wort „glücklich gepriesen“",
+       "text": "שבח החכמה",
+       "text_de": "Lob der Weisheit",
+       "text_en": "Praise of wisdom",
        "blk": "הַדְרָכוֹת, עֵצוֹת וְאַזְהָרוֹת 3",
        "blk_de": "Anweisungen, Ratschläge und Warnungen 3"
       },
       {
        "ref": "3:19-26",
-       "text": "גְּדוֹלָה מַעֲלַת הַחָכְמָה, שֶׁבָּהּ יָסַד ה׳ שָׁמַיִם וָאָרֶץ וְיַמִּים, וְהִיא מְטִיבָה עִם אָדָם הַשּׁוֹמֵר אוֹתָהּ, הִיא מְבִיאָה לוֹ בִּטָּחוֹן בַּיּוֹם וּבַלַּיְלָה, וְגַם ה׳ שׁוֹמֵר עָלָיו (כג-כו). הַפִּסְקָה פּוֹתַחַת בְּשֵׁם הֲוָיָה וְחוֹתֶמֶת: כִּי ה׳ וגו׳;",
-       "text_de": "Groß ist der Vorzug der Weisheit: Durch sie hat der EWIGE Himmel, Erde und Meere gegründet; sie erweist dem Menschen Gutes, der sie bewahrt, bringt ihm Sicherheit bei Tag und bei Nacht, und auch der EWIGE behütet ihn (V. 23–26); der Abschnitt beginnt mit dem Gottesnamen und schließt: „denn der EWIGE …“ usw.",
+       "text": "החכמה והבריאה",
+       "text_de": "Weisheit und Schöpfung",
+       "text_en": "Wisdom and creation",
        "blk": "הַדְרָכוֹת, עֵצוֹת וְאַזְהָרוֹת 3",
        "blk_de": "Anweisungen, Ratschläge und Warnungen 3"
       },
       {
        "ref": "3:27-31",
-       "text": "חֲמִשָּׁה לָאוִין כְּדֻגְמָה לְאִישׁ חֶסֶד, כָּל אַחַת מֵחָמֵשׁ הָאַזְהָרוֹת פּוֹתַחַת בַּמִּלָּה ׳אַל׳.",
-       "text_de": "Fünf Verbote als Beispiel für einen gütigen Menschen; jede der fünf Warnungen beginnt mit dem Wort „nicht“",
+       "text": "חמש אזהרות",
+       "text_de": "Fünf Verbote",
+       "text_en": "Five prohibitions",
        "blk": "הַדְרָכוֹת, עֵצוֹת וְאַזְהָרוֹת 3",
        "blk_de": "Anweisungen, Ratschläge und Warnungen 3"
       },
       {
        "ref": "3:32-35",
-       "text": "הַחֲתִימָה: גּוֹרַל הָרְשָׁעִים לְעֻמַּת גּוֹרַל הַצַּדִּיקִים (נְלוֹזִים וִישָׁרִים, מְאֵרָה וּבְרָכָה, לֵצִים וַעֲנָוִים, חֲכָמִים וּכְסִילִים).",
-       "text_de": "Der Schluss: das Los der Frevler im Gegensatz zum Los der Gerechten (Verkehrte und Rechtschaffene, Fluch und Segen, Spötter und Demütige, Weise und Toren)",
+       "text": "רשעים וצדיקים",
+       "text_de": "Frevler und Gerechte",
+       "text_en": "The wicked and the righteous",
        "blk": "הַדְרָכוֹת, עֵצוֹת וְאַזְהָרוֹת 3",
        "blk_de": "Anweisungen, Ratschläge und Warnungen 3"
       }
@@ -137,22 +144,25 @@
      "sub": [
       {
        "ref": "4:1-9",
-       "text": "הָאָב־הֶחָכָם מְזָרֵז אֶת בָּנָיו לִרְכֹּשׁ חָכְמָה וְהוּא מְסַפֵּר, שֶׁהַמּוּסָר וְהַלֶּקַח שֶׁהוּא קִבֵּל מֵאָבִיו מוֹרֵהוּ. הַפִּסְקָה פּוֹתַחַת בִּפְנִיָּה שֶׁל הֶחָכָם לַחֲנִיכָיו: שִׁמְעוּ בָנִים... וְהַקְשִׁיבוּ",
-       "text_de": "Der weise Vater spornt seine Söhne an, Weisheit zu erwerben, und erzählt, dass er Zucht und Lehre von seinem Vater, seinem Lehrer, empfangen hat; der Abschnitt beginnt mit der Anrede des Weisen an seine Schüler: „Hört, Söhne … und merkt auf“",
+       "text": "קניין החכמה",
+       "text_de": "Weisheit erwerben",
+       "text_en": "Acquiring wisdom",
        "blk": "מוּסַר אָב 4",
        "blk_de": "Zucht des Vaters 4"
       },
       {
        "ref": "4:10-19",
-       "text": "הוּא מַזְהִירוֹ מִפְּנֵי חֲבוּרַת רְשָׁעִים, וְהַפִּסְקָה פּוֹתַחַת, דֻּגְמַת הַפִּסְקָה הָרִאשׁוֹנָה, בִּלְשׁוֹן ׳שְׁמַע בְּנִי׳",
-       "text_de": "Er warnt ihn vor der Gesellschaft von Frevlern; der Abschnitt beginnt, wie der erste Abschnitt, mit den Worten „Höre, mein Sohn“",
+       "text": "אזהרה מפני הרשעים",
+       "text_de": "Warnung vor den Frevlern",
+       "text_en": "Warning against the wicked",
        "blk": "מוּסַר אָב 4",
        "blk_de": "Zucht des Vaters 4"
       },
       {
        "ref": "4:20-27",
-       "text": "הוּא מְצַוֶּה עַל שְׁמִירָה מוּסָרִית שֶׁל הַלֵּב (—הַמַּחֲשָׁבָה), שֶׁל הַפֶּה (—הַדִּבּוּר), שֶׁל הָעֵינַיִם (—הַבּוֹחֲנוֹת אֶת הַדֶּרֶךְ) וְהָרַגְלַיִם (—הַמְסַלְּלוֹת אֶת הַהֲלִיכָה בַּדֶּרֶךְ שֶׁבָּחַר). גַּם פִּסְקָה זוֹ פּוֹתַחַת בִּלְשׁוֹן: בְּנִי... הַקְשִׁיבָה",
-       "text_de": "Er gebietet sittliche Behütung des Herzens (= des Denkens), des Mundes (= des Redens), der Augen (= die den Weg prüfen) und der Füße (= die den gewählten Weg bahnen); auch dieser Abschnitt beginnt mit den Worten: „Mein Sohn … merke auf“",
+       "text": "לב, פה, עיניים ורגליים",
+       "text_de": "Herz, Mund, Augen und Füße",
+       "text_en": "Heart, mouth, eyes and feet",
        "blk": "מוּסַר אָב 4",
        "blk_de": "Zucht des Vaters 4"
       }
@@ -166,36 +176,41 @@
      "sub": [
       {
        "ref": "5:1-6",
-       "text": "פְּתִיחָה וּבָהּ פְּנִיָּה לְיָחִיד",
-       "text_de": "Einleitung mit Anrede an den Einzelnen",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "text_en": "Introduction",
        "blk": "אַזְהָרָה מִפְּנֵי הַזָּרָה וּבְשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת נְעוּרִים 5",
        "blk_de": "Warnung vor der fremden Frau und Lob der Treue zur Frau der Jugend 5"
       },
       {
        "ref": "5:7-11",
-       "text": "תֵּאוּר הַסַּכָּנָה הַצְּפוּיָה לַמִּתְפַּתֶּה לְזָרָה, אָבְדַן חֵרוּתוֹ וּבְרִיאוּתוֹ",
-       "text_de": "Schilderung der Gefahr, die dem droht, der sich von einer fremden Frau verführen lässt: Verlust seiner Freiheit und seiner Gesundheit",
+       "text": "הסכנה",
+       "text_de": "Die Gefahr",
+       "text_en": "The danger",
        "blk": "אַזְהָרָה מִפְּנֵי הַזָּרָה וּבְשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת נְעוּרִים 5",
        "blk_de": "Warnung vor der fremden Frau und Lob der Treue zur Frau der Jugend 5"
       },
       {
        "ref": "5:12-14",
-       "text": "וִדּוּיוֹ שֶׁל הַמִּתְחָרֵט בְּעוֹד מוֹעֵד",
-       "text_de": "Das Bekenntnis dessen, der noch rechtzeitig Reue empfindet",
+       "text": "החרטה",
+       "text_de": "Die späte Reue",
+       "text_en": "The late regret",
        "blk": "אַזְהָרָה מִפְּנֵי הַזָּרָה וּבְשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת נְעוּרִים 5",
        "blk_de": "Warnung vor der fremden Frau und Lob der Treue zur Frau der Jugend 5"
       },
       {
        "ref": "5:15-19",
-       "text": "בְּשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת הַנְּעוּרִים",
-       "text_de": "Lob der Treue zur Frau der Jugend",
+       "text": "נאמנות לאשת הנעורים",
+       "text_de": "Treue zur Frau der Jugend",
+       "text_en": "Faithfulness to the wife of one's youth",
        "blk": "אַזְהָרָה מִפְּנֵי הַזָּרָה וּבְשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת נְעוּרִים 5",
        "blk_de": "Warnung vor der fremden Frau und Lob der Treue zur Frau der Jugend 5"
       },
       {
        "ref": "5:20-23",
-       "text": "חֲתִימָה — מוּסַר הַשֵּׂכֶל עַל הַחֵטְא וְעָנְשׁוֹ",
-       "text_de": "Schluss – Lehre der Einsicht über die Sünde und ihre Strafe",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "text_en": "Conclusion",
        "blk": "אַזְהָרָה מִפְּנֵי הַזָּרָה וּבְשֶׁבַח הַנֶּאֱמָנוּת לְאֵשֶׁת נְעוּרִים 5",
        "blk_de": "Warnung vor der fremden Frau und Lob der Treue zur Frau der Jugend 5"
       }
@@ -205,31 +220,13 @@
      "ref": "6:1-5",
      "text": "נגד מתן ערבות",
      "text_de": "Gegen das Bürgen",
-     "text_en": "Against standing surety",
-     "sub": [
-      {
-       "ref": "6:1-5",
-       "text": "אַזְהָרָה מִפְּנֵי עַרְבוּת לְזָר (א-ה), וְהִיא מְחֻבֶּרֶת לַפָּרָשָׁה שֶׁקְּדָמָה לָהּ עַל יְדֵי הַנּוֹשֵׂא ׳זָר׳;",
-       "text_de": "Warnung vor der Bürgschaft für einen Fremden (V. 1–5); er ist mit dem vorangehenden Abschnitt durch das Stichwort „fremd“ verbunden",
-       "blk": "אַזְהָרָה מִפְּנֵי עַרְבוּת לְזָר, בִּגְנוּת הֶעָצֵל וּבֶן־הַבְּלִיַּעַל, וְעַל דְּבָרִים שֶׁהֵם תּוֹעֲבַת ה׳ 6:1-19",
-       "blk_de": "Warnung vor der Bürgschaft für einen Fremden, Tadel des Faulen und des Nichtswürdigen und Dinge, die dem EWIGEN ein Gräuel sind 6:1-19"
-      }
-     ]
+     "text_en": "Against standing surety"
     },
     {
      "ref": "6:6-11",
      "text": "נגד עצלות",
      "text_de": "Gegen die Faulheit",
-     "text_en": "Against laziness",
-     "sub": [
-      {
-       "ref": "6:6-11",
-       "text": "בִּגְנוּת הֶעָצֵל וְהָעַצְלוּת (ו-יא), הִיא מְחֻבֶּרֶת לַקּוֹדֶמֶת עַל־יְדֵי הַמִּלִּים: ׳לֵךְ׳ (ג, ו), ׳שֵׁנָה׳ (ד, ט) וְעַל יְדֵי הַנּוֹשֵׂא ׳זְרִיזוּת בַּעֲלֵי הַחַיִּים׳;",
-       "text_de": "Tadel des Faulen und der Faulheit (V. 6–11); er ist mit dem vorangehenden durch die Wörter „geh“ (3, 6) und „Schlaf“ (4, 9) sowie durch das Thema „Fleiß der Lebewesen“ verbunden",
-       "blk": "אַזְהָרָה מִפְּנֵי עַרְבוּת לְזָר, בִּגְנוּת הֶעָצֵל וּבֶן־הַבְּלִיַּעַל, וְעַל דְּבָרִים שֶׁהֵם תּוֹעֲבַת ה׳ 6:1-19",
-       "blk_de": "Warnung vor der Bürgschaft für einen Fremden, Tadel des Faulen und des Nichtswürdigen und Dinge, die dem EWIGEN ein Gräuel sind 6:1-19"
-      }
-     ]
+     "text_en": "Against laziness"
     },
     {
      "ref": "6:12-19",
@@ -239,15 +236,17 @@
      "sub": [
       {
        "ref": "6:12-15",
-       "text": "בִּגְנוּת אָדָם בְּלִיַּעַל, הַגָּרוּעַ מִן הֶעָצֵל (יב-טו);",
-       "text_de": "Tadel des nichtswürdigen Menschen, der schlimmer ist als der Faule (V. 12–15)",
+       "text": "אדם בליעל",
+       "text_de": "Der nichtswürdige Mensch",
+       "text_en": "The worthless man",
        "blk": "אַזְהָרָה מִפְּנֵי עַרְבוּת לְזָר, בִּגְנוּת הֶעָצֵל וּבֶן־הַבְּלִיַּעַל, וְעַל דְּבָרִים שֶׁהֵם תּוֹעֲבַת ה׳ 6:1-19",
        "blk_de": "Warnung vor der Bürgschaft für einen Fremden, Tadel des Faulen und des Nichtswürdigen und Dinge, die dem EWIGEN ein Gräuel sind 6:1-19"
       },
       {
        "ref": "6:16-19",
-       "text": "דְּבָרִים שֶׁהֵם תּוֹעֲבַת ה׳ (טז-יט) וְהַמְאַפְיְנִים אָדָם בְּלִיַּעַל.",
-       "text_de": "Dinge, die dem EWIGEN ein Gräuel sind (V. 16–19) und den nichtswürdigen Menschen kennzeichnen",
+       "text": "תועבות ה'",
+       "text_de": "Was dem EWIGEN ein Gräuel ist",
+       "text_en": "What the Lord abhors",
        "blk": "אַזְהָרָה מִפְּנֵי עַרְבוּת לְזָר, בִּגְנוּת הֶעָצֵל וּבֶן־הַבְּלִיַּעַל, וְעַל דְּבָרִים שֶׁהֵם תּוֹעֲבַת ה׳ 6:1-19",
        "blk_de": "Warnung vor der Bürgschaft für einen Fremden, Tadel des Faulen und des Nichtswürdigen und Dinge, die dem EWIGEN ein Gräuel sind 6:1-19"
       }
@@ -259,6 +258,12 @@
      "text_de": "Warnung vor der Frau eines anderen",
      "text_en": "Keeping away from another man's wife",
      "sub": [
+      {
+       "ref": "6:20-35",
+       "text": "אזהרה מניאוף",
+       "text_de": "Warnung vor dem Ehebruch",
+       "text_en": "Warning against adultery"
+      },
       {
        "ref": "7:1-5",
        "text": "הַפְּתִיחָה: שְׁמֹר מִצְוֹתַי",
@@ -412,58 +417,7 @@
      "ref": "15",
      "text": "ענייני דיבור, תוכחה, השגחת ה', לב טוב, עצלות, שמחה, עניינים שונים",
      "text_de": "Reden, Zurechtweisung, Vorsehung des EWIGEN, ein gutes Herz, Faulheit, Freude, verschiedene Themen",
-     "text_en": "Speech, reproof, the providence of the Lord, a good heart, laziness, joy, various subjects",
-     "sub": [
-      {
-       "ref": "15:15-16",
-       "text": "ארבעה שאינם שבעים",
-       "text_de": "Vier, die nie satt werden",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:17",
-       "text": "ענשו של מקלה אביו ואמו",
-       "text_de": "Strafe für den, der Vater und Mutter verflucht",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:18-20",
-       "text": "ארבעה נפלאים",
-       "text_de": "Vier wunderbare Dinge",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:21-23",
-       "text": "ארבעה שאינם נסבלים",
-       "text_de": "Vier unerträgliche Dinge",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:24-28",
-       "text": "חכמת הממשל של ארבעה קטני ארץ",
-       "text_de": "Die Regierungsweisheit der vier Kleinen der Erde",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:29-31",
-       "text": "ארבעה מיטיבי לכת",
-       "text_de": "Vier mit stattlichem Gang",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      },
-      {
-       "ref": "15:32-33",
-       "text": "בגנותה של גסות־רוח ושל הריב הבא בעקבותיה",
-       "text_de": "Gegen Hochmut und den Streit, der daraus folgt",
-       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 15-33",
-       "blk_de": "Die Worte der Egel und ihre Rätsel 15-33"
-      }
-     ]
+     "text_en": "Speech, reproof, the providence of the Lord, a good heart, laziness, joy, various subjects"
     },
     {
      "ref": "16",
@@ -473,31 +427,33 @@
      "sub": [
       {
        "ref": "16:1-9",
-       "text": "הנושא הוא ה' ואדם. בשמונה מהם נזכר שם הוי\"ה. יוצא מכלל זה פסוק ח, שאינו שיך לנושא, והוא מקשר חטיבה זו לבאה אחריה על ידי המלה 'משפט';",
-       "text_de": "Das Thema ist der EWIGE und der Mensch. In acht davon wird der Gottesname genannt. Ausgenommen ist V. 8, der nicht zum Thema gehört und diese Gruppe durch das Wort „Recht“ mit der folgenden verbindet",
-       "blk": "טז 16",
-       "blk_de": "Kap. 16 16"
+       "text": "ה' והאדם",
+       "text_de": "Der EWIGE und der Mensch",
+       "text_en": "The Lord and man"
       },
       {
        "ref": "16:10-15",
-       "text": "הנושא הוא מלך. בכל פסוק נזכר השם 'מלך' - מלכים', חוץ מפסוק יא, השיך לנושא של פסוק שלפניו ומשלים אותו. הוא גם מקשר את שתי החטיבות על ידי המלה 'משפט';",
-       "text_de": "Das Thema ist der König. In jedem Vers kommt das Wort „König“ bzw. „Könige“ vor, außer in V. 11, der zum Thema des vorangehenden Verses gehört und ihn ergänzt. Er verbindet auch die beiden Gruppen durch das Wort „Recht“",
-       "blk": "טז 16",
-       "blk_de": "Kap. 16 16"
+       "text": "המלך",
+       "text_de": "Der König",
+       "text_en": "The king"
       },
       {
-       "ref": "16:16",
-       "text": "הנושא: חכמה; היא נפסקת על ידי הפסוקים יז-כ, שהם משלימים לפסוקים שונים;",
-       "text_de": "Das Thema: Weisheit; sie wird durch V. 17–20 unterbrochen, die verschiedene andere Verse ergänzen",
-       "blk": "טז 16",
-       "blk_de": "Kap. 16 16"
+       "ref": "16:16-24",
+       "text": "חכמה ודיבור",
+       "text_de": "Weisheit und rechte Rede",
+       "text_en": "Wisdom and right speech"
       },
       {
        "ref": "16:25-30",
-       "text": "הנושא: דרך שאחריתה מות. פסוקים כד-ל מונים דגמאות לסיסמה זאת.",
-       "text_de": "Das Thema: ein Weg, dessen Ende der Tod ist. V. 24–30 zählen Beispiele für diesen Leitsatz auf",
-       "blk": "טז 16",
-       "blk_de": "Kap. 16 16"
+       "text": "דרך שאחריתה מוות",
+       "text_de": "Der Weg, der zum Tod führt",
+       "text_en": "The way that leads to death"
+      },
+      {
+       "ref": "16:31-33",
+       "text": "ארך אפיים",
+       "text_de": "Langmut",
+       "text_en": "Patience"
       }
      ]
     },
@@ -567,67 +523,19 @@
      "ref": "20:2-30",
      "text": "כעס המלך, איש, תמים, משפט המלך, ערך החפצים, ערבות וחבלה, נחלת אבות, השגחת ה'",
      "text_de": "Zorn des Königs, der Mensch, der Lautere, Urteil des Königs, Wert der Dinge, Bürgschaft und Pfand, väterliches Erbe, Vorsehung des EWIGEN",
-     "text_en": "The king's wrath, man, the blameless, the king's judgment, the value of things, surety and pledge, ancestral inheritance, the providence of the Lord",
-     "sub": [
-      {
-       "ref": "20:2-7",
-       "text": "פותחת בלשון 'נהם ככפיר אימת מלך' וגו' (ב) וחותמת: מתהלך בתמו צדיק אשרי בניו אחריו (ז).",
-       "text_de": "Beginnt mit den Worten „Das Drohen des Königs ist wie das Brüllen des Löwen“ usw. (V. 2) und schließt: „Wer in seiner Lauterkeit wandelt als Gerechter, glücklich seine Söhne nach ihm“ (V. 7)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      },
-      {
-       "ref": "20:8-27",
-       "text": "פותחת בלשון 'מלך יושב על-כסא-דין מזרה בעיניו כל-רע (ח), וחותמת במעין פתיחתה: מזרה רשעים מלך חכם וישב עליהם אופן (כו).",
-       "text_de": "Beginnt mit den Worten „Ein König, der auf dem Richterstuhl sitzt, zerstreut mit seinen Augen alles Böse“ (V. 8) und schließt in Anlehnung an den Anfang: „Ein weiser König zerstreut die Frevler und lässt das Rad über sie kommen“ (V. 26)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      },
-      {
-       "ref": "20:28-30",
-       "text": "פותחת בלשון 'חסד ואמת יצרו-מלך וסעד בחסד כסאו' (כח). והיא מעין הפתיחה של הפסקה שלפניה: מלך יושב על-כסא-דין וגו' (ח). והיא חותמת בלשון המזכירה את הפסקה שלפניה: ומכות חדרי-בטן (ל) = חפש כל-חדרי-בטן (כז).",
-       "text_de": "Beginnt mit den Worten „Güte und Treue behüten den König, und durch Güte stützt er seinen Thron“ (V. 28). Das ist gewissermaßen der Anfang des vorangehenden Abschnitts: „Ein König, der auf dem Richterstuhl sitzt“ usw. (V. 8). Er schließt mit Worten, die an den vorangehenden Abschnitt erinnern: „und Schläge, die das Innerste treffen“ (V. 30) = „durchforscht alle Kammern des Leibes“ (V. 27)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      }
-     ]
+     "text_en": "The king's wrath, man, the blameless, the king's judgment, the value of things, surety and pledge, ancestral inheritance, the providence of the Lord"
     },
     {
      "ref": "21",
      "text": "מחשבות ה' ומעשי האדם, רכוש, הרשעים ופורענותם, השכלה, צדיק וצדקה, שמירת הלשון, תאוות העצל, עדות אמת, תשועת ה'",
      "text_de": "Gedanken des EWIGEN und Taten des Menschen, Besitz, die Frevler und ihr Unheil, Einsicht, der Gerechte und die Gerechtigkeit, die Zunge hüten, Begierde des Faulen, wahres Zeugnis, Hilfe des EWIGEN",
-     "text_en": "The thoughts of the Lord and the deeds of man, possessions, the wicked and their calamity, understanding, the righteous and righteousness, guarding the tongue, the craving of the lazy, true testimony, the Lord's deliverance",
-     "sub": [
-      {
-       "ref": "21:1-21",
-       "text": "פותחת בלשון 'פלגי-מים לב-מלך ביד-ה'' וגו' (כא א), וחותמת בלשון המזכירה את חובת המלך: רדף צדקה וחסד ימצא חיים צדקה וכבוד (להלן פסוק כא והשווהו לפתיחת הפסקה שלפניה, כ כח).",
-       "text_de": "Beginnt mit den Worten „Wie Wasserbäche ist das Herz des Königs in der Hand des EWIGEN“ usw. (21,1) und schließt mit Worten, die an die Pflicht des Königs erinnern: „Wer Gerechtigkeit und Güte nachjagt, findet Leben, Gerechtigkeit und Ehre“ (unten V. 21; vergleiche den Anfang des vorangehenden Abschnitts, 20,28)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      },
-      {
-       "ref": "21:22-31",
-       "text": "פותחת בלשון 'עיר גברים עלה חכם' (כא כב) וחותמת במעין הפתיחה: סוס מוכן ליום מלחמה ולה' התשועה (שם לא).",
-       "text_de": "Beginnt mit den Worten „Eine Stadt von Helden erstieg der Weise“ (21,22) und schließt gewissermaßen mit dem Anfang: „Das Ross wird gerüstet für den Tag der Schlacht, doch beim EWIGEN ist der Sieg“ (ebd. 31)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      }
-     ]
+     "text_en": "The thoughts of the Lord and the deeds of man, possessions, the wicked and their calamity, understanding, the righteous and righteousness, guarding the tongue, the craving of the lazy, true testimony, the Lord's deliverance"
     },
     {
      "ref": "22:1-16",
      "text": "עושר וזהירות ממכשולים, זרע עוולה, צדקה, כסילות, שכר הצדיקים והרשעים",
      "text_de": "Reichtum und Vorsicht vor Stolpersteinen, Saat des Unrechts, Wohltätigkeit, Torheit, Lohn der Gerechten und der Frevler",
-     "text_en": "Wealth and caution against pitfalls, the seed of injustice, charity, folly, the reward of the righteous and the wicked",
-     "sub": [
-      {
-       "ref": "22:1-16",
-       "text": "פותחת: נבחר שם (השווה ש\"ב ז ט) וחותמת מעין הענין והלשון של הפתיחה: עשק דל להרבות לו נתן לעשיר אך-למחסור (טז).",
-       "text_de": "Beginnt mit „Ein guter Name ist erwählt“ (vergleiche 2 Sam 7,9) und schließt mit einem Gedanken und einer Wendung, die dem Anfang ähneln: „Wer den Geringen bedrückt, um sein Gut zu mehren, gibt dem Reichen nur zum Mangel“ (V. 16)",
-       "blk": "מִשְׁלֵי מֶלֶךְ וּמַלְכוּת 20:2-22:16",
-       "blk_de": "Sprüche über König und Königtum 20:2-22:16"
-      }
-     ]
+     "text_en": "Wealth and caution against pitfalls, the seed of injustice, charity, folly, the reward of the righteous and the wicked"
     }
    ],
    "head_de": "Sprüche Salomos: „Ein weiser Sohn erfreut den Vater“",
@@ -647,31 +555,27 @@
      "sub": [
       {
        "ref": "22:17-21",
-       "text": "פונה בקריאה, שיש בה הבעת חשיבות: 'הט אזנך ושמע דברי חכמים ולבך תשית לדעתי'; ועקרה הלקח האמוני: להיות בה' מבטחך (פסוק יט).",
-       "text_de": "Wendet sich mit einem Aufruf an den Leser, der Gewicht ausdrückt: „Neige dein Ohr und höre die Worte der Weisen und richte dein Herz auf meine Erkenntnis“; ihr Kern ist die Lehre des Glaubens: dass dein Vertrauen auf dem EWIGEN ruhe (V. 19)",
-       "blk": "'דִּבְרֵי חֲכָמִים' 22:17-24:34",
-       "blk_de": "„Worte der Weisen“ 22:17-24:34"
+       "text": "קריאה לשמוע",
+       "text_de": "Aufruf zum Hören",
+       "text_en": "Call to listen"
       },
       {
        "ref": "22:22-23:11",
-       "text": "באו עשרה ענינים, ומהם תשעה בצורה של אזהרות.",
-       "text_de": "Es kommen zehn Themen vor, davon neun in Form von Warnungen",
-       "blk": "'דִּבְרֵי חֲכָמִים' 22:17-24:34",
-       "blk_de": "„Worte der Weisen“ 22:17-24:34"
+       "text": "אזהרות",
+       "text_de": "Warnungen",
+       "text_en": "Warnings"
       },
       {
        "ref": "23:12-24:14",
-       "text": "באו שנים-עשר ענינים, המדברים ברבם בעניני חנוך ובשבח החכמה.",
-       "text_de": "Es kommen zwölf Themen vor, die größtenteils von Erziehung und vom Lob der Weisheit handeln",
-       "blk": "'דִּבְרֵי חֲכָמִים' 22:17-24:34",
-       "blk_de": "„Worte der Weisen“ 22:17-24:34"
+       "text": "חינוך ושבח החכמה",
+       "text_de": "Erziehung und Lob der Weisheit",
+       "text_en": "Education and praise of wisdom"
       },
       {
        "ref": "24:15-22",
-       "text": "באו ארבע אזהרות.",
-       "text_de": "Es kommen vier Warnungen vor",
-       "blk": "'דִּבְרֵי חֲכָמִים' 22:17-24:34",
-       "blk_de": "„Worte der Weisen“ 22:17-24:34"
+       "text": "אזהרות נוספות",
+       "text_de": "Weitere Warnungen",
+       "text_en": "Further warnings"
       }
      ]
     }
@@ -692,11 +596,16 @@
      "text_en": "Justice and witnesses, work in the field, the vineyard and the house, laziness",
      "sub": [
       {
-       "ref": "24:23-34",
-       "text": "פותחת בלשון 'גם-אלה לחכמים', ויש לה דמיון ללשון הפתיחה של הפרשה: הט אזנך ושמע דברי חכמים (כב יז).",
-       "text_de": "Beginnt mit den Worten „Auch diese sind von den Weisen“ und ähnelt in der Wendung dem Anfang des Abschnitts: „Neige dein Ohr und höre die Worte der Weisen“ (22,17)",
-       "blk": "'דִּבְרֵי חֲכָמִים' 22:17-24:34",
-       "blk_de": "„Worte der Weisen“ 22:17-24:34"
+       "ref": "24:23-29",
+       "text": "משפט ועדות",
+       "text_de": "Recht und Zeugnis",
+       "text_en": "Judgment and testimony"
+      },
+      {
+       "ref": "24:30-34",
+       "text": "שדה העצל",
+       "text_de": "Der Acker des Faulen",
+       "text_en": "The field of the sluggard"
       }
      ]
     }
@@ -758,15 +667,17 @@
      "sub": [
       {
        "ref": "30:2-6",
-       "text": "במפלא ממך אל תדרש ואל תוסיף על דברי ה'",
-       "text_de": "Was dir zu wunderbar ist, erforsche nicht, und füge nichts zu den Worten des EWIGEN hinzu",
+       "text": "גבולות הדעת",
+       "text_de": "Die Grenzen des Wissens",
+       "text_en": "The limits of knowledge",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי אָגוּר בִּן־יָקֶה 30:1-14",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Agurs, des Sohnes Jakes 30:1-14"
       },
       {
        "ref": "30:7-9",
-       "text": "בקשה־תפלה על פרנסה בהתר",
-       "text_de": "Bitte und Gebet um rechtmäßigen Lebensunterhalt",
+       "text": "שתי בקשות",
+       "text_de": "Zwei Bitten",
+       "text_en": "Two requests",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי אָגוּר בִּן־יָקֶה 30:1-14",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Agurs, des Sohnes Jakes 30:1-14"
       },
@@ -776,6 +687,55 @@
        "text_de": "Vier Arten von Frevlern",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי אָגוּר בִּן־יָקֶה 30:1-14",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Agurs, des Sohnes Jakes 30:1-14"
+      },
+      {
+       "ref": "30:15-16",
+       "text": "ארבעה שאינם שבעים",
+       "text_de": "Vier, die nie satt werden",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:17",
+       "text": "ענשו של מקלה אביו ואמו",
+       "text_de": "Strafe für den, der Vater und Mutter verflucht",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:18-20",
+       "text": "ארבעה נפלאים",
+       "text_de": "Vier wunderbare Dinge",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:21-23",
+       "text": "ארבעה שאינם נסבלים",
+       "text_de": "Vier unerträgliche Dinge",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:24-28",
+       "text": "חכמת הממשל של ארבעה קטני ארץ",
+       "text_de": "Die Regierungsweisheit der vier Kleinen der Erde",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:29-31",
+       "text": "ארבעה מיטיבי לכת",
+       "text_de": "Vier mit stattlichem Gang",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
+      },
+      {
+       "ref": "30:32-33",
+       "text": "בגנותה של גסות־רוח ושל הריב הבא בעקבותיה",
+       "text_de": "Gegen Hochmut und den Streit, der daraus folgt",
+       "blk": "דִּבְרֵי עֲלוּקָה וְחִידוֹתָיו 30:15-33",
+       "blk_de": "Die Worte der Egel und ihre Rätsel 30:15-33"
       }
      ]
     }
@@ -797,73 +757,51 @@
      "sub": [
       {
        "ref": "31:2-5",
-       "text": "אל למלך להיות שטוף באהבת נשים ובשתית יין",
-       "text_de": "Ein König soll sich nicht der Liebe zu Frauen und dem Weingenuss hingeben",
+       "text": "אזהרה מנשים ומיין",
+       "text_de": "Warnung vor Frauen und Wein",
+       "text_en": "Warning against women and wine",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי לְמוּאֵל 31:1-9",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Lemuëls 31:1-9"
       },
       {
        "ref": "31:6-7",
-       "text": "החובה לעודד כל אובד ומר נפש",
-       "text_de": "Die Pflicht, jeden Verlorenen und Verbitterten aufzurichten",
+       "text": "חיזוק מרי הנפש",
+       "text_de": "Trost für die Verbitterten",
+       "text_en": "Comfort for the bitter",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי לְמוּאֵל 31:1-9",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Lemuëls 31:1-9"
       },
       {
        "ref": "31:8-9",
-       "text": "החובה לדון בצדק ולריב ריב כל עני ואביון",
-       "text_de": "Die Pflicht, gerecht zu richten und für jeden Armen und Bedürftigen einzutreten",
+       "text": "משפט לעניים",
+       "text_de": "Recht für die Armen",
+       "text_en": "Justice for the poor",
        "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › דִּבְרֵי לְמוּאֵל 31:1-9",
        "blk_de": "Der Schluss des Buches 30-31 › Die Worte Lemuëls 31:1-9"
       },
       {
        "ref": "31:10-12",
-       "text": "פתיחה: אשרי האיש, שמצא לו אשה, אשת חיל",
-       "text_de": "Einleitung: Glücklich der Mann, der eine Frau gefunden hat, eine tüchtige Frau",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
+       "text": "אשת חיל",
+       "text_de": "Die tüchtige Frau",
+       "text_en": "The woman of valour"
       },
       {
-       "ref": "31:13-14",
-       "text": "פעלתנותה וחריצותה בימי עניה",
-       "text_de": "Ihre Betriebsamkeit und ihr Fleiß in den Tagen der Armut",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
+       "ref": "31:13-18",
+       "text": "חריצותה",
+       "text_de": "Ihr Fleiß",
+       "text_en": "Her diligence"
       },
       {
-       "ref": "31:15-18",
-       "text": "פעלתנותה וחריצותה בימי עשרה",
-       "text_de": "Ihre Betriebsamkeit und ihr Fleiß in den Tagen des Reichtums",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
-      },
-      {
-       "ref": "31:19-20",
-       "text": "מעשי החסד שלה",
-       "text_de": "Ihre Wohltaten",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
-      },
-      {
-       "ref": "31:21-25",
-       "text": "דאגתה לבעלה ולבניה",
-       "text_de": "Ihre Sorge für ihren Mann und ihre Kinder",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
-      },
-      {
-       "ref": "31:26-27",
-       "text": "תורת החסד שבפיה והליכותיה",
-       "text_de": "Die Lehre der Güte auf ihren Lippen und ihr Wandel",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
+       "ref": "31:19-27",
+       "text": "דאגתה לאחרים",
+       "text_de": "Ihre Fürsorge",
+       "text_en": "Her care for others"
       },
       {
        "ref": "31:28-31",
-       "text": "חתימה: אשרי אשת החיל",
-       "text_de": "Schluss: Glücklich die tüchtige Frau",
-       "blk": "הַחֲתִימָה לַסֵּפֶר 30-31 › שִׁיר שֶׁבַח לְאֵשֶׁת-חָיִל 31:10-31",
-       "blk_de": "Der Schluss des Buches 30-31 › Lobgesang auf die tüchtige Frau 31:10-31"
+       "text": "שבחה",
+       "text_de": "Ihr Lob",
+       "text_en": "Her praise"
       }
      ]
     }
@@ -876,6 +814,6 @@
  ],
  "title_de": "Inhalt des Buches der Sprüche",
  "title_en": "Contents of the Book of Proverbs",
- "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt.",
- "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation."
+ "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt. Lange Unterpunkte zu kurzen Überschriften gekürzt.",
+ "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation. Long sub-points shortened to brief headings."
 }

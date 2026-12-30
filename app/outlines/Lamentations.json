@@ -20,24 +20,27 @@
      "sub": [
       {
        "ref": "1:1-10",
-       "text": "בחלק הראשון של הקינה (א-י) המקונן הוא המדבר. דבריו נסבים על הצרה שמצאה את ירושלם, והוא מדמה את בדידותה אל ההדרה שבעבר.",
-       "text_de": "Im ersten Teil des Klagelieds (V. 1-10) spricht der Klagende. Seine Worte handeln von dem Unglück, das Jerusalem getroffen hat, und er vergleicht seine Verlassenheit mit der früheren Pracht.",
+       "text": "דברי המקונן",
+       "text_de": "Der Klagende spricht",
        "blk": "הַקִּינָה הָרִאשׁוֹנָה: יְרוּשָׁלַםִ בִּבְדִידוּתָהּ 1",
-       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1"
+       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1",
+       "text_en": "The mourner speaks"
       },
       {
        "ref": "1:11-21",
-       "text": "בחלק השני (יא-כא) ירושלם מדברת, ומקוננת על עצמה (חוץ מפסוק יז). היא פונה אל כל באי עולם ומתנה לפניהם את סבלותיה.",
-       "text_de": "Im zweiten Teil (V. 11-21) spricht Jerusalem und klagt über sich selbst (außer in V. 17). Es wendet sich an alle, die die Welt bewohnen, und trägt ihnen seine Leiden vor.",
+       "text": "דברי ירושלים",
+       "text_de": "Jerusalem spricht",
        "blk": "הַקִּינָה הָרִאשׁוֹנָה: יְרוּשָׁלַםִ בִּבְדִידוּתָהּ 1",
-       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1"
+       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1",
+       "text_en": "Jerusalem speaks"
       },
       {
        "ref": "1:22",
-       "text": "בחתום הקינה (כב) חוזר המקונן ומדבר, ומבקש מאת ה' שיקם מן הגוים על מה שעוללו לישראל.",
-       "text_de": "Am Schluss des Klagelieds (V. 22) spricht wieder der Klagende und bittet den EWIGEN, an den Völkern zu vergelten, was sie Israel angetan haben.",
+       "text": "חתימה",
+       "text_de": "Schluss",
        "blk": "הַקִּינָה הָרִאשׁוֹנָה: יְרוּשָׁלַםִ בִּבְדִידוּתָהּ 1",
-       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1"
+       "blk_de": "Das erste Klagelied: Jerusalem in seiner Verlassenheit 1",
+       "text_en": "Conclusion"
       }
      ]
     }
@@ -100,7 +103,7 @@
      "speaker_en": "The lamenter speaks in the name of the Community of Israel (vv. 1–38)",
      "sub": [
       {
-       "ref": "3:1-21",
+       "ref": "3:1-20",
        "text": "היסורים",
        "text_de": "Die Leiden",
        "blk": "הַקִּינָה הַשְּׁלִישִׁית: יִסּוּרֵי 'הַגֶּבֶר' וּגְאֻלָּתוֹ 3",
@@ -118,7 +121,7 @@
      "speaker_en": "The lamenter speaks in the name of the Community of Israel (vv. 1–38)",
      "sub": [
       {
-       "ref": "3:22-39",
+       "ref": "3:21-38",
        "text": "ההתבוננות בדרכי השגחת ה'",
        "text_de": "Die Betrachtung der Wege der Vorsehung des EWIGEN",
        "blk": "הַקִּינָה הַשְּׁלִישִׁית: יִסּוּרֵי 'הַגֶּבֶר' וּגְאֻלָּתוֹ 3",
@@ -136,7 +139,7 @@
      "speaker_en": "The lamenter speaks in the name of the Community of Israel (vv. 39–54), and in her name to God (vv. 55–66)",
      "sub": [
       {
-       "ref": "3:40-63",
+       "ref": "3:39-66",
        "text": "התפלה והגאולה",
        "text_de": "Das Gebet und die Erlösung",
        "blk": "הַקִּינָה הַשְּׁלִישִׁית: יִסּוּרֵי 'הַגֶּבֶר' וּגְאֻלָּתוֹ 3",

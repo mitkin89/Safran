@@ -25,7 +25,27 @@
      "ref": "2",
      "text": "נפילת אשור במלחמתה עם בבל",
      "text_de": "Assurs Untergang im Krieg mit Babel",
-     "text_en": "The fall of Assyria in its war with Babylon"
+     "text_en": "The fall of Assyria in its war with Babylon",
+     "sub": [
+      {
+       "ref": "2:1-3",
+       "text": "הבשורה ליהודה",
+       "text_de": "Die Botschaft an Juda",
+       "text_en": "The message to Judah"
+      },
+      {
+       "ref": "2:4-11",
+       "text": "ההתקפה על נינוה",
+       "text_de": "Der Sturm auf Ninive",
+       "text_en": "The assault on Nineveh"
+      },
+      {
+       "ref": "2:12-14",
+       "text": "משל האריות",
+       "text_de": "Das Gleichnis vom Löwen",
+       "text_en": "The parable of the lions"
+      }
+     ]
     },
     {
      "ref": "3:1-4",
@@ -37,7 +57,33 @@
      "ref": "3:5-19",
      "text": "מפלת אשור, שמחת האומות לאידה",
      "text_de": "Der Fall Assurs, die Freude der Völker über seinen Untergang",
-     "text_en": "The fall of Assyria, the nations' joy at its ruin"
+     "text_en": "The fall of Assyria, the nations' joy at its ruin",
+     "sub": [
+      {
+       "ref": "3:5-7",
+       "text": "חרפת נינוה",
+       "text_de": "Die Schande Ninives",
+       "text_en": "The shame of Nineveh"
+      },
+      {
+       "ref": "3:8-11",
+       "text": "נא אמון",
+       "text_de": "No-Amon als Warnung",
+       "text_en": "No-amon as a warning"
+      },
+      {
+       "ref": "3:12-17",
+       "text": "המבצרים לא יעמדו",
+       "text_de": "Die Befestigungen helfen nicht",
+       "text_en": "The fortresses will not help"
+      },
+      {
+       "ref": "3:18-19",
+       "text": "אין מרפא",
+       "text_de": "Das Ende Assurs",
+       "text_en": "The end of Assyria"
+      }
+     ]
     }
    ],
    "head_de": "Der Fall Assurs",
@@ -46,6 +92,6 @@
  ],
  "title_de": "Inhalt des Buches Nahum",
  "title_en": "Contents of the Book of Nahum",
- "note_de": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt.",
- "note_en": "Transcribed from photos of an overview table. Chapter and verse numbering as well as dates (Jewish reckoning) as printed in the source."
+ "note_de": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt. Lange Abschnitte in kurze Unterpunkte geteilt, am Text geprüft.",
+ "note_en": "Transcribed from photos of an overview table. Chapter and verse numbering as well as dates (Jewish reckoning) as printed in the source. Long sections divided into short sub-points, checked against the text."
 }

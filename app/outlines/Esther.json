@@ -13,16 +13,7 @@
      "text_de": "Reichtum und Pracht des Königs und die Gelage",
      "text_en": "His wealth and splendor, and the banquets",
      "time_de": "Nisan 3395 – Tischri 3396",
-     "time_en": "Nisan 3395 – Tishrei 3396",
-     "sub": [
-      {
-       "ref": "1",
-       "text": "משתה אחשורוש ואשר ארע בו",
-       "text_de": "Das Gelage des Ahasveros und was dabei geschah",
-       "blk": "כֵּיצַד נִהְיְתָה אֶסְתֵּר לְמַלְכָּה 1:1-2:23",
-       "blk_de": "Wie Ester Königin wurde 1:1-2:23"
-      }
-     ]
+     "time_en": "Nisan 3395 – Tishrei 3396"
     }
    ],
    "head_de": "Größe des Ahasveros",
@@ -41,11 +32,16 @@
      "time_en": "Tishrei 3396–3398",
      "sub": [
       {
-       "ref": "2",
-       "text": "אסתר נבחרת למלכה",
-       "text_de": "Ester wird zur Königin erwählt",
-       "blk": "כֵּיצַד נִהְיְתָה אֶסְתֵּר לְמַלְכָּה 1:1-2:23",
-       "blk_de": "Wie Ester Königin wurde 1:1-2:23"
+       "ref": "1:10-22",
+       "text": "סירוב ושתי",
+       "text_de": "Waschti weigert sich",
+       "text_en": "Vashti refuses"
+      },
+      {
+       "ref": "2:1-4",
+       "text": "חיפוש מלכה",
+       "text_de": "Die Suche nach einer Königin",
+       "text_en": "The search for a queen"
       }
      ]
     }
@@ -66,7 +62,27 @@
      "par_de": "Mordechai aus dem Geschlecht Sauls und sein Kampf gegen Haman – Sauls Krieg gegen Amalek (1 Samuel 15)",
      "par_en": "Mordecai, a descendant of Saul, and his war against Haman – Saul's war against Amalek (I Samuel 15)",
      "time_de": "Krönung Esthers: Tewet 3399",
-     "time_en": "Coronation of Esther: Tevet 3399"
+     "time_en": "Coronation of Esther: Tevet 3399",
+     "sub": [
+      {
+       "ref": "2:5-11",
+       "text": "אסתר נלקחת לבית המלך",
+       "text_de": "Esther kommt in den Palast",
+       "text_en": "Esther is taken to the palace"
+      },
+      {
+       "ref": "2:12-18",
+       "text": "אסתר נעשית מלכה",
+       "text_de": "Esther wird Königin",
+       "text_en": "Esther becomes queen"
+      },
+      {
+       "ref": "2:19-23",
+       "text": "קשר בגתן ותרש",
+       "text_de": "Die Verschwörung von Bigtan und Teresch",
+       "text_en": "The plot of Bigthan and Teresh"
+      }
+     ]
     }
    ],
    "head_de": "Aufstieg Mordechais und Krönung Esthers",
@@ -82,7 +98,21 @@
      "text_de": "Hamans Aufstieg und das Vernichtungsdekret",
      "text_en": "Haman's rise to power and the decree of annihilation",
      "time_de": "Hamans Aufstieg: 3399\nDekret: Nisan 3404,\nDie Briefe wurden am 13. desselben Monats geschrieben",
-     "time_en": "Haman's rise: 3399\nThe decree: Nisan 3404,\nThe letters were written on the 13th of that month"
+     "time_en": "Haman's rise: 3399\nThe decree: Nisan 3404,\nThe letters were written on the 13th of that month",
+     "sub": [
+      {
+       "ref": "3:1-7",
+       "text": "מרדכי לא יכרע",
+       "text_de": "Mordechai verneigt sich nicht",
+       "text_en": "Mordecai does not bow"
+      },
+      {
+       "ref": "3:8-15",
+       "text": "הגזרה",
+       "text_de": "Der Erlass",
+       "text_en": "The decree"
+      }
+     ]
     }
    ],
    "head_de": "Haman und seine Dekrete",
@@ -110,7 +140,27 @@
      "par_de": "Ihr Gebet aus jener Zeit: Psalmen 22\nerwähnt: Sprüche 9:2 (nach manchen), Sprüche 25:21–22 (nach manchen)",
      "par_en": "Her prayer at that time: Psalms 22\nMentioned: Proverbs 9:2 (according to some), Proverbs 25:21–22 (according to some)",
      "time_de": "15.–16. Nisan 3404",
-     "time_en": "15–16 Nisan 3404"
+     "time_en": "15–16 Nisan 3404",
+     "sub": [
+      {
+       "ref": "4:4-17",
+       "text": "מרדכי פונה לאסתר",
+       "text_de": "Mordechai bittet Esther",
+       "text_en": "Mordecai appeals to Esther"
+      },
+      {
+       "ref": "5:1-8",
+       "text": "אסתר מזמינה את המלך",
+       "text_de": "Esthers Einladung",
+       "text_en": "Esther's invitation"
+      },
+      {
+       "ref": "5:9-14",
+       "text": "המן מכין עץ",
+       "text_de": "Haman errichtet den Galgen",
+       "text_en": "Haman prepares the gallows"
+      }
+     ]
     },
     {
      "ref": "6-7",
@@ -119,7 +169,21 @@
      "text_de": "Hamans Demütigung, das zweite Mahl und Hamans Erhängung",
      "text_en": "Haman's humiliation, the second banquet and Haman's hanging",
      "time_de": "15.–17. Nisan 3404",
-     "time_en": "15–17 Nisan 3404"
+     "time_en": "15–17 Nisan 3404",
+     "sub": [
+      {
+       "ref": "6",
+       "text": "המן מרכיב את מרדכי",
+       "text_de": "Haman muss Mordechai ehren",
+       "text_en": "Haman has to honour Mordecai"
+      },
+      {
+       "ref": "7",
+       "text": "המשתה השני ותליית המן",
+       "text_de": "Das zweite Mahl und Hamans Ende",
+       "text_en": "The second banquet and Haman's end"
+      }
+     ]
     },
     {
      "ref": "8",
@@ -134,32 +198,28 @@
      "time_en": "Writing of the second letters:\n23 Sivan 3404",
      "sub": [
       {
-       "ref": "8:3-6",
-       "text": "אסתר מוסיפה להתחנן לפני המלך",
-       "text_de": "Ester fährt fort, den König anzuflehen",
-       "blk": "'וְנַהֲפוֹךְ הוּא' בִּטּוּל מַחֲשֶׁבֶת הָמָן וְנִצְחוֹן הַיְּהוּדִים עַל שׂוֹנְאֵיהֶם 8:3-9:18",
-       "blk_de": "„Es wendete sich vielmehr“: Die Vereitelung von Hamans Plan und der Sieg der Juden über ihre Feinde 8:3-9:18"
+       "ref": "8:1-2",
+       "text": "בית המן",
+       "text_de": "Hamans Haus",
+       "text_en": "Haman's house"
       },
       {
-       "ref": "8:7-8",
-       "text": "אחשורוש נותן רשות לכתב על היהודים כטוב בעיני מרדכי ואסתר",
-       "text_de": "Ahasveros erlaubt, über die Juden zu schreiben, wie es Mordechai und Ester gefällt",
-       "blk": "'וְנַהֲפוֹךְ הוּא' בִּטּוּל מַחֲשֶׁבֶת הָמָן וְנִצְחוֹן הַיְּהוּדִים עַל שׂוֹנְאֵיהֶם 8:3-9:18",
-       "blk_de": "„Es wendete sich vielmehr“: Die Vereitelung von Hamans Plan und der Sieg der Juden über ihre Feinde 8:3-9:18"
+       "ref": "8:3-8",
+       "text": "תחנוני אסתר",
+       "text_de": "Esthers Bitte",
+       "text_en": "Esther's plea"
       },
       {
        "ref": "8:9-14",
-       "text": "הספרים של מרדכי מבטלים את־הסכנה שבגזרת המן",
-       "text_de": "Die Schreiben Mordechais heben die Gefahr von Hamans Erlass auf",
-       "blk": "'וְנַהֲפוֹךְ הוּא' בִּטּוּל מַחֲשֶׁבֶת הָמָן וְנִצְחוֹן הַיְּהוּדִים עַל שׂוֹנְאֵיהֶם 8:3-9:18",
-       "blk_de": "„Es wendete sich vielmehr“: Die Vereitelung von Hamans Plan und der Sieg der Juden über ihre Feinde 8:3-9:18"
+       "text": "אגרות מרדכי",
+       "text_de": "Mordechais Schreiben",
+       "text_en": "Mordecai's letters"
       },
       {
        "ref": "8:15-17",
-       "text": "ליהודים היתה אורה ושמחה",
-       "text_de": "Die Juden hatten Licht und Freude",
-       "blk": "'וְנַהֲפוֹךְ הוּא' בִּטּוּל מַחֲשֶׁבֶת הָמָן וְנִצְחוֹן הַיְּהוּדִים עַל שׂוֹנְאֵיהֶם 8:3-9:18",
-       "blk_de": "„Es wendete sich vielmehr“: Die Vereitelung von Hamans Plan und der Sieg der Juden über ihre Feinde 8:3-9:18"
+       "text": "אורה ושמחה",
+       "text_de": "Licht und Freude",
+       "text_en": "Light and joy"
       }
      ]
     }
@@ -180,11 +240,22 @@
      "time_en": "Killing of the enemies:\n13 Adar 3405\nRest of the villagers, killing of the enemies in Shushan:\n14 Adar 3405\nRest of the Jews in Shushan:\n15 Adar 3405",
      "sub": [
       {
-       "ref": "9:19",
-       "text": "פורים של יושבי הפרזים",
-       "text_de": "Purim der Bewohner der offenen Landstädte",
-       "blk": "תַּקָּנַת יְמֵי הַפּוּרִים 9:19-32",
-       "blk_de": "Die Einsetzung der Purimtage 9:19-32"
+       "ref": "9:1-10",
+       "text": "י\"ג באדר",
+       "text_de": "Der dreizehnte Adar",
+       "text_en": "The thirteenth of Adar"
+      },
+      {
+       "ref": "9:11-15",
+       "text": "יום נוסף בשושן",
+       "text_de": "Ein weiterer Tag in Schuschan",
+       "text_en": "Another day in Shushan"
+      },
+      {
+       "ref": "9:16-19",
+       "text": "ימי המנוחה",
+       "text_de": "Die Tage der Ruhe",
+       "text_en": "The days of rest"
       }
      ]
     }
@@ -208,18 +279,16 @@
      "time_en": "3406",
      "sub": [
       {
-       "ref": "9:20-32",
-       "text": "מכתב מרדכי שיקבלו היהודים את חג הפורים",
-       "text_de": "Mordechais Brief, dass die Juden das Purimfest annehmen sollen",
-       "blk": "תַּקָּנַת יְמֵי הַפּוּרִים 9:19-32",
-       "blk_de": "Die Einsetzung der Purimtage 9:19-32"
+       "ref": "9:20-28",
+       "text": "איגרת מרדכי",
+       "text_de": "Mordechais Brief",
+       "text_en": "Mordecai's letter"
       },
       {
        "ref": "9:29-32",
-       "text": "אסתר מצטרפת אל מרדכי בקביעת חג הפורים",
-       "text_de": "Ester schließt sich Mordechai bei der Festsetzung des Purimfestes an",
-       "blk": "תַּקָּנַת יְמֵי הַפּוּרִים 9:19-32",
-       "blk_de": "Die Einsetzung der Purimtage 9:19-32"
+       "text": "איגרת אסתר",
+       "text_de": "Esthers Brief",
+       "text_en": "Esther's letter"
       }
      ]
     }
@@ -243,6 +312,6 @@
  ],
  "title_de": "Inhalt des Buches Esther",
  "title_en": "Contents of the Book of Esther",
- "note_de": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt.",
- "note_en": "Transcribed from photos of a summary table. Chapter and verse numbering and dates (Jewish reckoning) as printed in the source. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation."
+ "note_de": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt. Lange Abschnitte in kurze Unterpunkte geteilt, am Text geprüft.",
+ "note_en": "Transcribed from photos of a summary table. Chapter and verse numbering and dates (Jewish reckoning) as printed in the source. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation. Long sections divided into short sub-points, checked against the text."
 }
