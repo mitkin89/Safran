@@ -24,16 +24,18 @@
       {
        "ref": "1:1-20",
        "text": "יהודה ושמעון ממשיכים בכבוש הארץ.",
-       "text_de": "Juda und Simeon setzen die Eroberung des Landes fort.",
+       "text_de": "Juda und Simeon setzen die Eroberung fort",
        "blk": "הַחֵלֶק הָרִאשׁוֹן: עֲוֹון הַבְּרִית עִם הַכְּנַעֲנִי 1:1-2:5",
-       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5"
+       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5",
+       "text_en": "Judah and Simeon continue the conquest"
       },
       {
        "ref": "1:22-26",
        "text": "כבוש בית-אל בידי בית-יוסף.",
-       "text_de": "Die Eroberung von Bet-El durch das Haus Josef.",
+       "text_de": "Das Haus Josef erobert Bet-El",
        "blk": "הַחֵלֶק הָרִאשׁוֹן: עֲוֹון הַבְּרִית עִם הַכְּנַעֲנִי 1:1-2:5",
-       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5"
+       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5",
+       "text_en": "The house of Joseph conquers Bethel"
       }
      ]
     },
@@ -49,16 +51,18 @@
       {
        "ref": "1:27-36",
        "text": "יתר כל המבלעות הכנעניות נשארות ושבטי ישראל (פרט ליהודה ושמעון) כורתים ברית עם יושביהן.",
-       "text_de": "Alle übrigen kanaanäischen Enklaven bleiben bestehen, und die Stämme Israels (außer Juda und Simeon) schließen einen Bund mit ihren Bewohnern.",
+       "text_de": "Die übrigen Stämme schließen Bünde mit den Kanaanäern",
        "blk": "הַחֵלֶק הָרִאשׁוֹן: עֲוֹון הַבְּרִית עִם הַכְּנַעֲנִי 1:1-2:5",
-       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5"
+       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5",
+       "text_en": "The other tribes make covenants with the Canaanites"
       },
       {
        "ref": "2:1-5",
        "text": "תוכחת הנביא בבוכים.",
-       "text_de": "Die Mahnrede des Propheten in Bochim.",
+       "text_de": "Die Mahnrede in Bochim",
        "blk": "הַחֵלֶק הָרִאשׁוֹן: עֲוֹון הַבְּרִית עִם הַכְּנַעֲנִי 1:1-2:5",
-       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5"
+       "blk_de": "Der erste Teil: Die Schuld des Bundes mit dem Kanaaniter 1:1-2:5",
+       "text_en": "The rebuke at Bochim"
       }
      ]
     },
@@ -140,7 +144,21 @@
      "place_de": "Jericho, Land Moab",
      "place_en": "Jericho, land of Moab",
      "time_de": "2574–2636",
-     "time_en": "2574–2636"
+     "time_en": "2574–2636",
+     "sub": [
+      {
+       "ref": "3:15-26",
+       "text": "הריגת עגלון",
+       "text_de": "Die Tötung Eglons",
+       "text_en": "The killing of Eglon"
+      },
+      {
+       "ref": "3:27-30",
+       "text": "הניצחון על מואב",
+       "text_de": "Der Sieg über Moab",
+       "text_en": "The victory over Moab"
+      }
+     ]
     }
    ],
    "head_de": "Ehud",
@@ -193,7 +211,27 @@
      "par_de": "Erwähnung: Psalm 83:10–13; Sprüche 31:19 (nach einigen Auslegern) · Segen darüber: Genesis 49:21",
      "par_en": "Mention: Psalms 83:10–13; Proverbs 31:19 (according to some commentators) · Blessing about it: Genesis 49:21",
      "time_de": "2656–2676",
-     "time_en": "2656–2676"
+     "time_en": "2656–2676",
+     "sub": [
+      {
+       "ref": "4:4-10",
+       "text": "דבורה קוראת לברק",
+       "text_de": "Debora ruft Barak",
+       "text_en": "Deborah summons Barak"
+      },
+      {
+       "ref": "4:11-16",
+       "text": "הקרב",
+       "text_de": "Die Schlacht",
+       "text_en": "The battle"
+      },
+      {
+       "ref": "4:17-24",
+       "text": "יעל וסיסרא",
+       "text_de": "Jaël und Sisera",
+       "text_en": "Jael and Sisera"
+      }
+     ]
     },
     {
      "ref": "5",
@@ -202,7 +240,45 @@
      "text_de": "Lied von Debora und Barak",
      "text_en": "The song of Deborah and Barak",
      "place_de": "Berg Tabor, Bach Kischon",
-     "place_en": "Mount Tabor, Kishon brook"
+     "place_en": "Mount Tabor, Kishon brook",
+     "sub": [
+      {
+       "ref": "5:1-5",
+       "text": "פתיחה",
+       "text_de": "Eröffnung",
+       "text_en": "Opening"
+      },
+      {
+       "ref": "5:6-13",
+       "text": "המצוקה והקריאה",
+       "text_de": "Die Not und der Aufruf",
+       "text_en": "The distress and the call"
+      },
+      {
+       "ref": "5:14-18",
+       "text": "השבטים",
+       "text_de": "Die Stämme",
+       "text_en": "The tribes"
+      },
+      {
+       "ref": "5:19-23",
+       "text": "הקרב",
+       "text_de": "Die Schlacht",
+       "text_en": "The battle"
+      },
+      {
+       "ref": "5:24-27",
+       "text": "ברכת יעל",
+       "text_de": "Jaël",
+       "text_en": "Jael"
+      },
+      {
+       "ref": "5:28-31",
+       "text": "אם סיסרא",
+       "text_de": "Siseras Mutter",
+       "text_en": "Sisera's mother"
+      }
+     ]
     }
    ],
    "head_de": "Debora und Barak",
@@ -254,7 +330,27 @@
      "ref": "7",
      "text": "מלחמתו במדין",
      "text_de": "Sein Krieg gegen Midian",
-     "text_en": "His war against Midian"
+     "text_en": "His war against Midian",
+     "sub": [
+      {
+       "ref": "7:1-8",
+       "text": "בחירת הלוחמים",
+       "text_de": "Die Auswahl der Kämpfer",
+       "text_en": "The choice of the fighters"
+      },
+      {
+       "ref": "7:9-15",
+       "text": "החלום במחנה מדין",
+       "text_de": "Der Traum im Lager Midians",
+       "text_en": "The dream in the camp of Midian"
+      },
+      {
+       "ref": "7:16-25",
+       "text": "ההתקפה והמרדף",
+       "text_de": "Überfall und Verfolgung",
+       "text_en": "Attack and pursuit"
+      }
+     ]
     },
     {
      "ref": "8:1-3",
@@ -266,7 +362,27 @@
      "ref": "8:4-23",
      "text": "מריבתו עם אנשי סוכות ופנואל",
      "text_de": "Streit mit den Männern von Sukkot und Penuël",
-     "text_en": "Quarrel with the men of Succoth and Penuel"
+     "text_en": "Quarrel with the men of Succoth and Penuel",
+     "sub": [
+      {
+       "ref": "8:4-12",
+       "text": "המרדף",
+       "text_de": "Die Verfolgung",
+       "text_en": "The pursuit"
+      },
+      {
+       "ref": "8:13-21",
+       "text": "העונש",
+       "text_de": "Die Strafe",
+       "text_en": "The punishment"
+      },
+      {
+       "ref": "8:22-23",
+       "text": "גדעון מסרב למלוך",
+       "text_de": "Gideon lehnt die Herrschaft ab",
+       "text_en": "Gideon refuses to rule"
+      }
+     ]
     },
     {
      "ref": "8:24-28",
@@ -315,7 +431,27 @@
      "text_de": "Aufstand Sichems gegen Abimelech und ihre Tötung",
      "text_en": "Shechem's revolt against Abimelech and their killing",
      "place_de": "Sichem, Ofra, Tebez",
-     "place_en": "Shechem, Ophrah, Thebez"
+     "place_en": "Shechem, Ophrah, Thebez",
+     "sub": [
+      {
+       "ref": "9:22-25",
+       "text": "הקרע",
+       "text_de": "Der Bruch",
+       "text_en": "The breach"
+      },
+      {
+       "ref": "9:26-41",
+       "text": "מרד געל",
+       "text_de": "Gaals Aufstand",
+       "text_en": "Gaal's revolt"
+      },
+      {
+       "ref": "9:42-49",
+       "text": "חורבן שכם",
+       "text_de": "Die Zerstörung Sichems",
+       "text_en": "The destruction of Shechem"
+      }
+     ]
     },
     {
      "ref": "9:50-57",
@@ -520,7 +656,27 @@
      "par_de": "Gesetze des Nasiräers: Numeri 6:1–21",
      "par_en": "Laws of the Nazirite: Numbers 6:1–21",
      "time_de": "2813–2832",
-     "time_en": "2813–2832"
+     "time_en": "2813–2832",
+     "sub": [
+      {
+       "ref": "13:2-7",
+       "text": "הבשורה לאישה",
+       "text_de": "Die Verheißung an die Frau",
+       "text_en": "The promise to the woman"
+      },
+      {
+       "ref": "13:8-23",
+       "text": "המלאך ומנוח",
+       "text_de": "Der Engel und Manoach",
+       "text_en": "The angel and Manoah"
+      },
+      {
+       "ref": "13:24-25",
+       "text": "לידת שמשון",
+       "text_de": "Simsons Geburt",
+       "text_en": "Samson's birth"
+      }
+     ]
     },
     {
      "ref": "14",
@@ -529,7 +685,21 @@
      "text_de": "Seine Heirat mit einer Philisterin und der Streit mit ihr",
      "text_en": "His marriage to a Philistine woman and the quarrel with her",
      "place_de": "Timna, Aschkelon, Spalte des Felsens Etam, Ramat-Lechi",
-     "place_en": "Timnah, Ashkelon, cleft of the rock of Etam, Ramath-lehi"
+     "place_en": "Timnah, Ashkelon, cleft of the rock of Etam, Ramath-lehi",
+     "sub": [
+      {
+       "ref": "14:1-9",
+       "text": "האריה והדבש",
+       "text_de": "Der Löwe und der Honig",
+       "text_en": "The lion and the honey"
+      },
+      {
+       "ref": "14:10-20",
+       "text": "המשתה והחידה",
+       "text_de": "Das Festmahl und das Rätsel",
+       "text_en": "The feast and the riddle"
+      }
+     ]
     },
     {
      "ref": "15",
@@ -538,7 +708,27 @@
      "text_de": "Seine Rache an den Philistern",
      "text_en": "His vengeance on the Philistines",
      "place_de": "Timna, Aschkelon, Spalte des Felsens Etam, Ramat-Lechi",
-     "place_en": "Timnah, Ashkelon, cleft of the rock of Etam, Ramath-lehi"
+     "place_en": "Timnah, Ashkelon, cleft of the rock of Etam, Ramath-lehi",
+     "sub": [
+      {
+       "ref": "15:1-8",
+       "text": "השועלים",
+       "text_de": "Die Füchse",
+       "text_en": "The foxes"
+      },
+      {
+       "ref": "15:9-17",
+       "text": "לחי החמור",
+       "text_de": "Der Eselskinnbacken",
+       "text_en": "The donkey's jawbone"
+      },
+      {
+       "ref": "15:18-20",
+       "text": "עין הקורא",
+       "text_de": "Der Durst und die Quelle",
+       "text_en": "The thirst and the spring"
+      }
+     ]
     },
     {
      "ref": "16:1-3",
@@ -559,7 +749,21 @@
      "place_de": "Bach Sorek, Gaza",
      "place_en": "Sorek valley, Gaza",
      "par_de": "Segen darüber: Genesis 49:16–18",
-     "par_en": "Blessing about it: Genesis 49:16–18"
+     "par_en": "Blessing about it: Genesis 49:16–18",
+     "sub": [
+      {
+       "ref": "16:4-14",
+       "text": "שלושת הניסיונות",
+       "text_de": "Drei vergebliche Versuche",
+       "text_en": "Three failed attempts"
+      },
+      {
+       "ref": "16:15-22",
+       "text": "גילוי הסוד",
+       "text_de": "Das Geheimnis wird verraten",
+       "text_en": "The secret is revealed"
+      }
+     ]
     },
     {
      "ref": "16:23-31",
@@ -593,11 +797,16 @@
      "time_en": "2524–2556",
      "sub": [
       {
-       "ref": "17-18",
-       "text": "פרשת פסל מיכה (ומשלבות בה קורות התנחלותו של שבט דן בצפון) - נאמרה בנעימה של תוכחה עטופה בלגלוג נוגה. במרכז העלילה 'בית אלהים' (יז ה) שעבודת ה' ומנהגי כנען משמשים בו בערבוביה. רוממות דברי קדש בפיהם של האנשים, ומעשי גנבה, גזלה ואמונה תפלה בידיהם.",
-       "text_de": "Die Geschichte vom Götterbild Michas (mit eingeflochtenen Berichten über die Landnahme des Stammes Dan im Norden) - vorgetragen im Ton einer Zurechtweisung, die in wehmütigen Spott gehüllt ist. Im Mittelpunkt der Handlung steht das „Gotteshaus“ (17,5), in dem der Dienst des EWIGEN und kanaanäische Bräuche durcheinander gehen. Erhabene heilige Worte im Mund der Menschen, doch Diebstahl, Raub und Aberglaube in ihren Händen.",
-       "blk": "הַחֵלֶק הַשְּׁלִישִׁי: פֶּסֶל מִיכָה וּפִילֶגֶשׁ בַּגִּבְעָה 17-21",
-       "blk_de": "Der dritte Teil: Das Götterbild Michas und die Nebenfrau in Gibea 17-21"
+       "ref": "17:1-6",
+       "text": "הפסל",
+       "text_de": "Das Götzenbild",
+       "text_en": "The idol"
+      },
+      {
+       "ref": "17:7-13",
+       "text": "הלוי",
+       "text_de": "Der Levit",
+       "text_en": "The Levite"
       }
      ]
     },
@@ -614,7 +823,27 @@
      "par_de": "Erweiterung zu: Josua 19:47 · Segen darüber: Deuteronomium 33:22",
      "par_en": "Expansion of: Joshua 19:47 · Blessing about it: Deuteronomy 33:22",
      "time_de": "2524–2556",
-     "time_en": "2524–2556"
+     "time_en": "2524–2556",
+     "sub": [
+      {
+       "ref": "18:1-10",
+       "text": "המרגלים",
+       "text_de": "Die Kundschafter",
+       "text_en": "The scouts"
+      },
+      {
+       "ref": "18:11-26",
+       "text": "לקיחת הפסל",
+       "text_de": "Der Raub des Götzenbildes",
+       "text_en": "The taking of the idol"
+      },
+      {
+       "ref": "18:27-31",
+       "text": "כיבוש ליש",
+       "text_de": "Die Eroberung Lajischs",
+       "text_en": "The conquest of Laish"
+      }
+     ]
     }
    ],
    "head_de": "Michas Götzenbild",
@@ -636,11 +865,22 @@
      "par_en": "Mention: Hosea 9:9 and 10:9 (according to some commentators)",
      "sub": [
       {
-       "ref": "19-21",
-       "text": "מעשה פילגש בגבעה - כלה חרדה ותוכחה מרה. תחלת המעשה גלוי עריות אכזרי בנוסח אנשי סדום המקלקלין שבכנענים, וסופה שפיכות דמים נוראה במלחמת אחים.",
-       "text_de": "Die Geschichte von der Nebenfrau in Gibea - eine Braut voller Schrecken und bittere Zurechtweisung. Der Anfang der Geschichte ist eine grausame Schändung nach Art der Leute von Sodom, der verdorbensten unter den Kanaanitern, ihr Ende ein furchtbares Blutvergießen im Bruderkrieg.",
-       "blk": "הַחֵלֶק הַשְּׁלִישִׁי: פֶּסֶל מִיכָה וּפִילֶגֶשׁ בַּגִּבְעָה 17-21",
-       "blk_de": "Der dritte Teil: Das Götterbild Michas und die Nebenfrau in Gibea 17-21"
+       "ref": "19:1-9",
+       "text": "בבית אבי הנערה",
+       "text_de": "Im Haus des Vaters der Frau",
+       "text_en": "In the house of the woman's father"
+      },
+      {
+       "ref": "19:10-21",
+       "text": "הדרך לגבעה",
+       "text_de": "Der Weg nach Gibea",
+       "text_en": "The journey to Gibeah"
+      },
+      {
+       "ref": "19:22-30",
+       "text": "הפשע",
+       "text_de": "Das Verbrechen",
+       "text_en": "The crime"
       }
      ]
     },
@@ -654,7 +894,39 @@
      "place_de": "Bet-El, Gibea, Mizpa, Fels Rimmon",
      "place_en": "Bethel, Gibeah, Mizpah, rock of Rimmon",
      "time_de": "2524–2556",
-     "time_en": "2524–2556"
+     "time_en": "2524–2556",
+     "sub": [
+      {
+       "ref": "20:1-11",
+       "text": "האספה במצפה",
+       "text_de": "Die Versammlung in Mizpa",
+       "text_en": "The assembly at Mizpah"
+      },
+      {
+       "ref": "20:12-17",
+       "text": "סירוב בנימין",
+       "text_de": "Benjamins Weigerung",
+       "text_en": "Benjamin's refusal"
+      },
+      {
+       "ref": "20:18-28",
+       "text": "שתי תבוסות",
+       "text_de": "Zwei Niederlagen",
+       "text_en": "Two defeats"
+      },
+      {
+       "ref": "20:29-48",
+       "text": "תבוסת בנימין",
+       "text_de": "Der Sieg über Benjamin",
+       "text_en": "The defeat of Benjamin"
+      },
+      {
+       "ref": "21:1-5",
+       "text": "הבכי והשבועה",
+       "text_de": "Die Klage und der Eid",
+       "text_en": "The weeping and the oath"
+      }
+     ]
     },
     {
      "ref": "21:6-25",
@@ -666,7 +938,21 @@
      "place_de": "Mizpa, Bet-El, Schilo",
      "place_en": "Mizpah, Bethel, Shiloh",
      "par_de": "Prophezeiung darüber: Genesis 49:27",
-     "par_en": "Prophecy about it: Genesis 49:27"
+     "par_en": "Prophecy about it: Genesis 49:27",
+     "sub": [
+      {
+       "ref": "21:6-14",
+       "text": "בנות יבש גלעד",
+       "text_de": "Die Frauen aus Jabesch-Gilead",
+       "text_en": "The women of Jabesh-gilead"
+      },
+      {
+       "ref": "21:15-25",
+       "text": "בנות שילה",
+       "text_de": "Die Töchter Schilos",
+       "text_en": "The daughters of Shiloh"
+      }
+     ]
     }
    ],
    "head_de": "Die Nebenfrau in Gibea",
@@ -675,6 +961,6 @@
  ],
  "title_de": "Inhalt des Buches der Richter",
  "title_en": "Contents of the Book of Judges",
- "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Jahre nach der jüdischen Zählung (seit der Erschaffung der Welt), wie in der Vorlage gedruckt; die Vorlage rechnet teils nach Seder Olam, Raschi u. a. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt.",
- "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Years follow the Jewish count (from the creation of the world) as printed in the source; the source partly follows Seder Olam, Rashi and others. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation."
+ "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Jahre nach der jüdischen Zählung (seit der Erschaffung der Welt), wie in der Vorlage gedruckt; die Vorlage rechnet teils nach Seder Olam, Raschi u. a. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt. Kapitel 3 bis 21: lange Abschnitte in kurze Unterpunkte geteilt, am Text und an Da'at Mikra geprüft.",
+ "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Years follow the Jewish count (from the creation of the world) as printed in the source; the source partly follows Seder Olam, Rashi and others. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation. Chapters 3 to 21: long sections divided into short sub-points, checked against the text and Da'at Mikra."
 }

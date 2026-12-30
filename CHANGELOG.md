@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Outline, Judges:** long sections now have short sub-headings; two whole paragraphs that stood in place of headings (chapters 17 and 19) are gone.
 - **Outline panel:** A− and A+ change the text size; the setting is remembered.
 - **Outlines, Torah:** Genesis 1 is divided day by day, and 53 other long sections (genealogies, narratives, laws, songs) now have short sub-headings, checked against the text and Daʿat Mikra.
 - **Map, more room:** in a wide panel the text stands beside the map instead of below it (drag to size) and can be folded away; it returns when you choose a place. Periods, borders, modern towns and roads are now under “Layers” on the map, with the coloured dots of the periods beside it. ⛶ shows the map in the whole window, Esc leads back.
