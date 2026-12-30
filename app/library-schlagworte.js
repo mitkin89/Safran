@@ -68,7 +68,7 @@ function create(host) {
     if (!xs.length) html = `<p class="muted">${esc(t('Dieses Kapitel ist noch nicht verschlagwortet.'))}</p>`;
     else if (!html) html = `<p class="muted">${esc(t('Keine Treffer.'))}</p>`;
     $('#vfCount').textContent = act ? t('{} von {} Abschnitten', n, units.length) : t('{} Abschnitte', units.length);
-    body.innerHTML = html; select(host.cmtRow);
+    body.innerHTML = html; select(host.cmtRow); host.refreshFind?.(); // Cmd+F-Markierungen in der neuen Liste
   }
   function select(label) {
     const p = $('#vfvPanel'); if (!p || p.hidden || all) return;
@@ -135,7 +135,7 @@ function create(host) {
     $('#vfClose').onclick = close;
     $('#vfAll').onclick = () => { all = !all; render(); $('#vfvPanel').scrollTop = 0; };
     $('#vfReset').onclick = () => { f.tags.clear(); f.name = -1; f.q = ''; $('#vfFilter').value = ''; render(); };
-    $('#vfFilter').addEventListener('input', () => { f.q = query($('#vfFilter').value); render(); });
+    $('#vfFilter').addEventListener('input', () => { f.q = query($('#vfFilter').value); render(); $('#vfvPanel').scrollTop = 0; });
     $('#vfBook').addEventListener('change', () => { book = $('#vfBook').value; render(); });
     $('#vfName').addEventListener('change', () => { f.name = +$('#vfName').value; render(); });
     $('#vfvPanel').addEventListener('click', e => {

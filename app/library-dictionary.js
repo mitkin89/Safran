@@ -86,17 +86,21 @@ window.LibraryDictionary = (() => {
       window.LibraryRegister?.decorate(r.results, $('#dictOut'), () => token === dictLookupToken);
       judaicaOnline(token);
     }
-    // Encyclopaedia Judaica (1928–34): unter dem Artikel Link zum Artikel der neuen Ausgabe auf encyclopedia.com (judaica-online.js, nur die Adressen)
+    // Encyclopaedia Judaica (1928–34) und Jüdisches Lexikon: unter dem Artikel Links zur neuen Judaica auf encyclopedia.com (nur die Adressen)
+    const ONLINE = { '0a08d56b8c91': ['judaica-online.js', 'JUDAICA_ONLINE'], '4c0e72b934f4': ['lexikon-online.js', 'LEXIKON_ONLINE'] };
     async function judaicaOnline(token) {
-      const cards = [...$('#dictOut').querySelectorAll('.dentry[data-art^="0a08d56b8c91:"]')]; if (!cards.length) return;
-      try { await window.loadScript('judaica-online.js', () => window.JUDAICA_ONLINE); } catch { return; }
-      if (token !== dictLookupToken) return;
-      for (const c of cards) {
-        const s = window.JUDAICA_ONLINE[c.dataset.art.split(':')[1]]; if (!s || c.querySelector('.ejOnline')) continue;
-        const p = document.createElement('div'), a = document.createElement('a'); p.className = 'ejOnline muted'; a.className = 'anExt';
-        a.dataset.url = 'https://www.encyclopedia.com' + (s[0] === '/' ? s : '/religion/encyclopedias-almanacs-transcripts-and-maps/' + s);
-        a.textContent = '↗ ' + I18N.t(s[0] === '/' ? 'Themenseite auf encyclopedia.com' : 'Neue Encyclopaedia Judaica (2007, englisch)'); a.title = I18N.t('Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.');
-        p.append(a); c.append(p);
+      for (const [id, [file, name]] of Object.entries(ONLINE)) {
+        const cards = [...$('#dictOut').querySelectorAll(`.dentry[data-art^="${id}:"]`)]; if (!cards.length) continue;
+        try { await window.loadScript(file, () => window[name]); } catch { continue; }
+        if (token !== dictLookupToken) return;
+        for (const c of cards) {
+          const v = window[name][c.dataset.art.split(':')[1]]; if (!v || c.querySelector('.ejOnline')) continue;
+          const link = (s, text) => `<a class="anExt" data-url="${esc('https://www.encyclopedia.com' + (s[0] === '/' ? s : '/religion/encyclopedias-almanacs-transcripts-and-maps/' + s))}" title="${esc(I18N.t('Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.'))}">${esc(text)}</a>`;
+          const label = s => '↗ ' + I18N.t(s[0] === '/' ? 'Themenseite auf encyclopedia.com' : 'Neue Encyclopaedia Judaica (2007, englisch)'), p = document.createElement('div'); p.className = 'ejOnline muted ut';
+          // Familienartikel: je Person ein Link
+          p.innerHTML = typeof v === 'string' ? link(v, label(v)) : `${esc(label(''))}: ${v.map(([n, s]) => link(s, n || I18N.t('Familie'))).join(' · ')}`;
+          c.append(p);
+        }
       }
     }
     $('#dictOut').addEventListener('click', e => { const a = e.target.closest('.ejOnline a'); if (a) { e.preventDefault(); e.stopPropagation(); window.api.openExternal(a.dataset.url); } });

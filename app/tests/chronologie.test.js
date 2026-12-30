@@ -88,3 +88,9 @@ test('Jeder biblische König hat auch die Jahre der Judaica, höchstens 26 Jahre
   const l = D.it.filter(x => 'jik'.includes(x[1])); assert.deepEqual(Object.keys(D.ej).sort(), l.map(x => x[0]).sort());
   for (const x of l) if (x[0] !== 'achas2') assert.ok(Math.abs(+/\d{3,4}/.exec(D.ej[x[0]])[0] - x[2]) <= 26, x[0]);
 });
+test('Personenkarte: jede Verbindung führt zur richtigen Person, Gleichnamige bleiben getrennt', () => {
+  const V = w.CHRONOLOGIE_VERWEISE, P = {}; for (const f of ['tipnr-data.js', 'oshb-lemmas.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(P);
+  for (const [id, [i, key, ref, name]] of Object.entries(V.ps)) { assert.ok(D.it.some(x => x[0] === id), id); const { book, ch, v } = C.parse(ref); assert.ok(P.TIPNR.r[book][ch + ':' + v].some(x => x[1] === i && x[0] === parseInt(key, 10)), id); assert.ok(P.TIPNR.p[i][0].some(f => f[1] === name), id); assert.ok(!P.TIPNR.r[book][ch + ':' + v].some(x => x[1] !== i && x[0] === parseInt(key, 10)), id + ': zwei Gleichnamige in ' + ref); assert.ok(P.OSHB_LEMMAS[key], id); }
+  const vater = id => P.TIPNR.p[V.ps[id][0]][2].map(x => P.TIPNR.p[[].concat(x)[0]][0][0][1]); assert.ok(vater('jehoram-i').includes('Ahab')); assert.ok(vater('jehoram-j').includes('Jehoshaphat')); assert.ok(vater('joasch-i').includes('Jehoahaz')); assert.ok(vater('joasch-j').includes('Ahaziah')); assert.ok(vater('nadaw').includes('Jeroboam'));
+  assert.notEqual(V.ps.jerowam1[0], V.ps.jerowam2[0]); assert.equal(V.ps.achas[0], V.ps.achas2[0]);
+});

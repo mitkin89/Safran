@@ -2277,7 +2277,7 @@
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.anMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="anet"]')?.scrollIntoView({ block: 'start' }), 120); });
   const abarbUI = window.LibraryAbarbanel.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow || readingRow($$('#rOut .row[data-l]').filter(r => /^(\d+:)?\d+$/.test(r.dataset.l)))?.dataset.l; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt) });
   const umweltUI = window.LibraryUmwelt.create({ esc: s => esc(s), t: (x, ...a) => I18N.t(x, ...a), $$: s => $$(s), show: target => window.Xref.show(target) });
-  const vfvUI = window.LibrarySchlagworte.create({ paragraphs: (...a) => umweltUI.paragraphs(...a), esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt) });
+  const vfvUI = window.LibrarySchlagworte.create({ refreshFind: () => { if (!fb.hidden && fTerm) runFind(fTerm, true); }, paragraphs: (...a) => umweltUI.paragraphs(...a), esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt) });
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.abMk'); if (!b) return; e.stopPropagation(); e.preventDefault(); dockTabs.activate('abarb'); abarbUI.open(+b.dataset.ab); });
   $('#apBody').addEventListener('click', e => { const a = e.target.closest('.abGoOv[data-i]'); if (!a) return; e.preventDefault(); e.stopImmediatePropagation(); dockTabs.activate('abarb'); abarbUI.open(+a.dataset.i); });
   $('#rOut').addEventListener('click', e => { const b = e.target.closest('.inMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="inscr"]')?.scrollIntoView({ block: 'start' }), 120); });
@@ -2444,6 +2444,7 @@
     if (!$('#cmtPanel').hidden) roots.push($('#cmtBody')); // auch der Kommentar-Bereich wird durchsucht
     if (!$('#dictPanel').hidden) roots.push($('#dictOut')); // ebenso die Wörterbuch-Treffer
     if (!$('#outlinePanel').hidden) roots.push($('#olBody').hidden ? $('#olSearch [data-so=out]') : $('#olBody'));
+    if (!$('#vfvPanel').hidden) roots.push($('#vfBody')); // Schlagworte zu „Urim“
     if (!$('#allPanel').hidden) roots.push($('#apBody')); // und die Seitenleiste „Alles zu dieser Stelle“
     if (!$('#outlinePanel').hidden && !$('#olBody').hidden) $$('#olBody .olsubs[hidden]').forEach(w => { if (hasQ(w.textContent, q)) outlineUI.olToggle(w, true, true, 'find'); }); outlineUI.olChips(); // zugeklappte Unterpunkte mit Treffer aufklappen
     }
@@ -3253,8 +3254,9 @@
   // Zeitleiste (Werkzeugleiste neben der Karte, am Handy auch unter „Mehr“): springt beim Öffnen zu der Zeit, von der das offene Kapitel erzählt
   const chronUI = window.LibraryChronologie.create({ $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { showTab('read'); window.__mapShowPlace(i); },
     openArticle: (id, k, head) => window.LibraryRegister.openArticle(id, k, head), openTopic: slug => window.LibraryRegister.openTopic(slug),
+    openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
     current: () => { const ch = view?.group && linksUI.TANAKH_BOOKS.has(view.group.title) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
-  window.__zeitleiste = id => chronUI.open(id);
+  window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i);
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),

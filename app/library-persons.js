@@ -150,6 +150,8 @@ window.LibraryPersons = (() => {
       const ps = list.slice(0, 40).map(person);
       sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Wer ist gemeint?'))}${list.length > 1 ? ` <small>${esc(I18N.t('{} Personen dieses Namens', list.length))}</small>` : ''}<span class="wcSrc">STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>`
         + ps[0] + (ps.length > 1 ? `<div class="psOthersH muted">${esc(t('Weitere Namensträger'))}</div>` + ps.slice(1).join('') : '');
+      // Zeitleiste: Jahre, Erklärung und Fund oben in die Karte der Person (library-chronologie.js)
+      if (window.__zeitPerson) sec.querySelectorAll('.psPerson').forEach((el, k) => window.__zeitPerson(list[k].i).then(h => { if (h) el.querySelector('.psBody')?.insertAdjacentHTML('afterbegin', h); }).catch(() => {}));
       sec.addEventListener('click', e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
         const ro = e.target.closest('.psRoute'); if (ro) { window.__safranShowRoute?.(ro.dataset.route); return; }

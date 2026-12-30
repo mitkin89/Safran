@@ -56,7 +56,7 @@ function outlineItems(ranges, outlines) {
   }
   return out;
 }
-function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, current }) {
+function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, openPerson, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -144,6 +144,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
     const zeit = ['j', 'i', 'k', 'r', 'w', 'ho', 'ha', 'p', 'ge', 'ei', 'bb', 'gs', 'gp', 'pe', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
     const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id];
+    if (V.ps[id] && openPerson) q.insertAdjacentHTML('afterbegin', `<button type="button" data-person="${esc(id)}" title="${esc(t('Verwandte und Stellen dieser Person'))}">👤 ${esc(t('Personenkarte'))}</button>`);
     q.insertAdjacentHTML('afterend', `<div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
     const W = words(D, it), dazu = it[1] !== 'p';
     if (W.length) a.querySelector('.zlGl').insertAdjacentHTML(dazu ? 'afterend' : 'beforebegin', row(t(dazu ? 'Prophetenworte aus dieser Zeit' : 'Datierte Worte'), `<ul>${W.map(w => `<li><button type="button" class="zlLink" data-ref="${esc(w[3])}"><b>${esc(when(w[2]))}</b> ${esc(refLabel(w[3], de()))}: ${esc(w[de() ? 4 : L() === 'he' ? 6 : 5])}</button></li>`).join('')}</ul>`));
@@ -172,6 +173,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     else if (d.lane) toggle(d.lane);
     else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
     else if (d.lex) { const [k, n, head] = V.lx[sel][+d.lex]; dlg.close(); openArticle(V.dict[k], n, head); }
+    else if (d.person) { const [, key, ref] = V.ps[d.person], p = parse(ref); dlg.close(); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
     else if (d.thema) { dlg.close(); openTopic(d.thema); }
     else if (d.hin) { const x = byId.get(d.hin); if (hidden.has(x[1])) toggle(x[1]); info(d.hin); scrollTo(dlg.querySelector(`.zlScroll [data-id="${d.hin}"]`), box().clientHeight * 0.2, true); }
     else if (d.fund) { if (hidden.has('f')) toggle('f'); info(d.fund); scrollTo(dlg.querySelector(`.zlFund[data-id="${d.fund}"]`), box().clientHeight * 0.3, true); }
@@ -194,6 +196,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   }
   document.addEventListener('safran:absaetze', () => { urim().catch(() => {}); });
   document.addEventListener('click', e => { const b = e.target.closest?.('.vfZeit'); if (!b) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.zeit); }, true);
+  // Für die Personenkarte: Jahre, Erklärung und Fund zur Person mit dieser Nummer in tipnr-data.js; null, wenn sie in der Zeitleiste fehlt
+  async function person(i) {
+    await load(); const ids = Object.keys(V.ps).filter(id => V.ps[id][0] === i), it = ids.map(id => byId.get(id)).filter(Boolean).sort((a, b) => (a[1] === 'e') - (b[1] === 'e'))[0]; if (!it) return null;
+    const f = D.fu.find(x => x[11].zu?.some(z => ids.includes(z))), n = D.fu.indexOf(f), title = esc(t('In der Zeitleiste zeigen'));
+    return `<div class="psZeit">${f ? `<button type="button" class="vfZeit psFund" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><button type="button" class="vfZeit psJahr" data-zeit="${it[0]}" title="${title}">⏳ ${esc(era(it[4]))}</button> ${esc(it[de() ? 9 : 10])}</div></div>`;
+  }
   async function load() {
     await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
     D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
@@ -206,7 +214,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
-  return { open };
+  return { open, person };
 }
 return { create, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();
