@@ -84,3 +84,7 @@ test('Zweiter Teil: Abschnitte schließen an, Jahre und Zusatz stimmen überein,
   const of = id => Object.fromEntries(Object.entries(C.sameTime(D, D.it.find(x => x[0] === id))).map(([k, l]) => [k, l.map(x => x[0])]));
   assert.ok(of('kreuzigung').ha.includes('pilatus')); assert.ok(of('jannai').ge.includes('schimon-schetach')); assert.equal(C.refLabel('Shabbat 21b', false), 'Shabbat 21b');
 });
+test('Jeder biblische König hat auch die Jahre der Judaica, höchstens 26 Jahre neben Kitchen', () => {
+  const l = D.it.filter(x => 'jik'.includes(x[1])); assert.deepEqual(Object.keys(D.ej).sort(), l.map(x => x[0]).sort());
+  for (const x of l) if (x[0] !== 'achas2') assert.ok(Math.abs(+/\d{3,4}/.exec(D.ej[x[0]])[0] - x[2]) <= 26, x[0]);
+});

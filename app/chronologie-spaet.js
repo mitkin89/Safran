@@ -312,5 +312,14 @@ for (const [id, lane, from, to, wann, de, en, he, ref, tde, ten, ej, x] of IT) {
   if (lane === 'e') { eintrag(0, from, 0); continue; }
   let n = 0; for (const s of SEC) { if (!s[8].includes(lane)) continue; const a = Math.min(from, s[4]), b = Math.max(to, s[5]); if (a > b) eintrag(n++, a, b); }
 }
+// Regierungsjahre der biblischen Könige nach der Judaica, die anders rechnet als Kitchen: meist nach dem Artikel über den König, sonst nach dem Überblick
+// „Kingdoms of Judah and Israel“; David aus den Artikeln über Schaul und Schlomo, Amazja aus „Lachish“, Achaw aus denen über Omri und Achasja
+C.ej = {
+  schaul: 'ca. 1029–1005', david: 'ca. 1005–965', schlomo: '967/965–928',
+  rechawam: 'ca. 928–911', awijam: '911–908', asa: '908–867', jehoschafat: 'ca. 870–846', 'jehoram-j': '851–843', 'achasja-j': 'ca. 842–841', atalja: '842–836', 'joasch-j': '835–798', amazja: '798–769', usija: 'ca. 785–734', jotam: 'ca. 758–743', achas: '743–727', achas2: '743–727',
+  chiskijahu: '727–698', menasche: '698–643', amon: '642–640', joschijahu: '640–609', joachas: '609', jehojakim: '609–598', jehojachin: '597', zidkijahu: '597/596–587/586',
+  jerowam1: 'ca. 928–907', nadaw: '907–906', bascha: '906–883', ela: 'ca. 883–882', simri: '885/884', omri: 'ca. 882–871', achaw: 'ca. 871–853', 'achasja-i': 'ca. 853–852', 'jehoram-i': '851/850–842', jehu: 'ca. 842–814', 'jehoachas-i': 'ca. 814–800', 'joasch-i': '801–785', jerowam2: '789–748',
+  'secharja-i': '748/747', schallum: '747', menachem: 'ca. 747/746–737/736', pekachja: 'ca. 737/736–735/734', pekach: '735–732', 'hoschea-k': '732–724',
+};
 C.it.push(...NEU);
 })();

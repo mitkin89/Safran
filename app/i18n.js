@@ -1508,6 +1508,7 @@
     "Zeitleiste von Awraham bis zu den Geonim: Könige, Propheten, Gelehrte, Großmächte und Ereignisse": "Timeline from Abraham to the Geonim: kings, prophets, sages, powers and events",
     "Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr": "Dates to 430 BCE after K. A. Kitchen (2003), then after the Encyclopaedia Judaica (2nd ed. 2007) · “c.” = about",
     "{} v.": "{} BCE",
+    "nach der Encyclopaedia Judaica: {}": "according to the Encyclopaedia Judaica: {}",
     "{} n.": "{} CE",
     "Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.": "Reigns to 586 BCE: Kitchen, pp. 30–32. Not every year is certain: kings counted their years in different ways, and some reigned for a time beside their fathers.",
     "Kitchen, S. {}": "Kitchen, p. {}",

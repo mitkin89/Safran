@@ -728,6 +728,7 @@ window.I18N_HE = {
 "Zeitleiste von Awraham bis zu den Geonim: Könige, Propheten, Gelehrte, Großmächte und Ereignisse": "ציר הזמן מאברהם עד הגאונים: מלכים, נביאים, חכמים, מעצמות ואירועים",
 "Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr": "תאריכים עד 430 לפנה״ס לפי ק״א קיצ׳ן (2003), ואחר כך לפי Encyclopaedia Judaica (מהדורה שנייה, 2007)",
 "{} v.": "{} לפנה״ס",
+"nach der Encyclopaedia Judaica: {}": "לפי Encyclopaedia Judaica: {}",
 "{} n.": "{} לספירה",
 "Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.": "שנות המלכים עד 586 לפנה״ס: קיצ׳ן, עמ׳ 30–32. לא כל שנה ודאית: המלכים מנו את שנותיהם בדרכים שונות, ואחדים מלכו זמן מה לצד אביהם.",
 "Kitchen, S. {}": "קיצ׳ן, עמ׳ {}",
