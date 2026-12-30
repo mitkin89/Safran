@@ -102,7 +102,7 @@ let pics = 0; const liftPics = buf => { const t = buf.toString(); if (t.length <
     if (f.startsWith('bundled/own/') && !shown.has(k)) continue; if (/^bundled\/dict\//.test(f)) { if (f.endsWith('manifest.json')) T.f[k] = store(read(f)); continue; }
     if (/^bundled\/(judaica|juedisches-lexikon)\//.test(f)) { if (images.has(f)) put(f, read(f)); continue; }
     if (/^\.(js|cjs|json|tsv|txt|gz|csv)$/.test(ext)) {
-      const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : f === 'register-auszuege.js' ? openExcerpts(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
+      const buf = f === 'bundled/manifest.json' ? json(man) : f.startsWith('bundled/own/') ? liftPics(read(f)) : f === 'register-auszuege.js' || f === 'register-ersatz.js' ? openExcerpts(read(f)) : read(f), small = ext !== '.json' && ext !== '.gz' && buf.length < 150000;
       if (now.has(f)) direct(f, buf); T.f[k] = store(buf, ext === '.gz' ? 2 : 1); if (ext === '.js' && !now.has(f)) JS[k] = T.f[k][0];
       if (small && /^\.c?js$/.test(ext) && !f.includes('/')) MODULES.push([k, buf.toString()]);
     } else put(f, read(f));

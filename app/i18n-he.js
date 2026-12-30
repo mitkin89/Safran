@@ -317,6 +317,8 @@ window.I18N_HE = {
 "Neue Encyclopaedia Judaica (2007, englisch)": "Encyclopaedia Judaica החדשה (2007, באנגלית)",
 "Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.": "נפתח בדפדפן באתר encyclopedia.com. השיוך לפי השם.",
 "Familie": "משפחה",
+"Frei lesbar": "פתוח לקריאה",
+"Ganzen Artikel lesen": "לקריאת הערך המלא",
 "Einblenden:": "הצגה:",
 "Form unbestimmt": "צורה לא נקבעה",
 "Stamm unbestimmt": "בניין לא נקבע",

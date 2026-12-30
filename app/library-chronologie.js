@@ -277,7 +277,17 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
-  return { open, person, rabbi, vers };
+  // Steckbrief über einem Lexikonartikel: Jahre, Kurztext, Stellen, Fund. Texte mit christlichem Bezug bleiben der Zeitleiste vorbehalten, hier stehen dann nur die Jahre
+  async function brief(ids) {
+    await load(); const l = ids.map(id => byId.get(id)).filter(Boolean), doppelt = new Set(l.map(it => pick(it, 5))).size < l.length;
+    return l.map(it => {
+      const f = D.fu.find(x => x[11].zu?.includes(it[0])), n = D.fu.indexOf(f), text = L() === 'he' || /Christ|Paulus|Apostel|Kirche/.test(it[9]) ? '' : it[de() ? 9 : 10];
+      return { id: it[0], name: pick(it, 5) + (doppelt && D.lanes[it[1]] ? ` (${pick(D.lanes[it[1]])})` : ''), ereignis: 'ev'.includes(it[1]), wann: era(it[4]), text, refs: it[8].map(r => [r, refLabel(r, de())]),
+        fund: f && { id: f[0], name: pick(f, 5), wann: era(f[4]), pos: `${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%` }, karte: !!V.ps[it[0]] };
+    });
+  }
+  async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
+  return { open, person, rabbi, vers, brief, karte };
 }
 return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();

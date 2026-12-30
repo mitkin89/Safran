@@ -1884,6 +1884,8 @@
 "Neue Encyclopaedia Judaica (2007, englisch)": "New Encyclopaedia Judaica (2007)",
 "Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.": "Opens encyclopedia.com in the browser. Matched by name.",
 "Familie": "Family",
+"Frei lesbar": "Free to read",
+"Ganzen Artikel lesen": "Read the whole article",
 "Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",

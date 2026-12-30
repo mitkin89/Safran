@@ -175,6 +175,26 @@ window.LibraryRegister = (() => {
   const hasTopic = slug => !!avail?.has(slug);
   function openArticle(id, k, head, name) { want = { id, k }; host.openDict(head, { id, name: name || '' }); }
   // Nach dem Zeichnen der Artikelliste: gewünschten Artikel (bei Gleichnamigen) zeigen und die Registerzeilen einsetzen
+  // Steckbrief: eine Zeile mit Jahren und Kurztext aus der Zeitleiste, sonst die Generation des Gelehrten; aufgeklappt Stellen, Fund und Personenkarte
+  async function brief(n) {
+    const t = I18N.t, e = host.esc, art = `<span class="muted">${e(t(KIND[n[0][0]]))}</span>`, ids = (window.CHRONOLOGIE_VERWEISE?.rg[n[0]] || []).map(z => z[0]);
+    const l = ids.length && window.__zeitBrief ? await window.__zeitBrief(ids).catch(() => []) : [];
+    if (!l.length) {
+      if (n[3].r == null || !window.__rbGenLabel) return ''; const S = await window.loadScript('rabbis-data.js', () => window.RABBIS).then(() => window.RABBIS, () => null), g = window.__rbGenLabel(S?.[n[3].r]?.[3]);
+      return g ? `<div class="rgBrief ut">${art} · ${e(g)}</div>` : '';
+    }
+    const nenn = x => l.length > 1 || x.ereignis ? `<b>${e(x.name)}</b> ${e(x.wann)}` : `<b>${e(x.wann)}</b>`;
+    const mehr = x => (x.fund ? `<button type="button" class="vfZeit rgFund" data-zeit="${e(x.fund.id)}" title="${e(x.fund.name + ', ' + x.fund.wann)}"><i style="background-position:${x.fund.pos}"></i>${e(x.fund.name)}</button>` : '') + x.refs.map(([r, s]) => `<button type="button" class="rgRef" data-ref="${e(r)}">${e(s)}</button>`).join('') + (x.karte ? `<button type="button" class="rgKarte" data-id="${e(x.id)}">${e(t('Personenkarte'))}</button>` : '');
+    const kopf = l.length > 1 ? l.map(nenn).join(' · ') : nenn(l[0]) + (l[0].text ? ' · ' + e(l[0].text) : ''), body = l.map(x => (l.length > 1 && x.text ? `<p>${nenn(x)} · ${e(x.text)}</p>` : '') + (mehr(x) ? `<p class="rgMehr">${mehr(x)}</p>` : '')).join('');
+    return body ? `<details class="rgBrief ut"><summary><span>${art} · ${kopf}</span></summary>${body}</details>` : `<div class="rgBrief ut">${art} · ${kopf}</div>`;
+  }
+  // Geschützter Artikel ohne Text: Anfang eines freien Artikels über dieselbe Person oder Sache (register-ersatz.js), wenn er nicht ohnehin unter den Treffern steht
+  async function ersatz(key, have, shown) {
+    const A = await window.loadScript('register-ersatz.js', () => window.REGISTER_ERSATZ).then(() => window.REGISTER_ERSATZ, () => null);
+    const x = (A?.[key] || []).find(([w, k]) => have.has(WERK[w][0]) && !shown.has(WERK[w][0] + ':' + k)); if (!x) return '';
+    const [w, k, text, , head] = x, e = host.esc;
+    return `<div class="rgErsatz ut"><span class="muted">${e(I18N.t('Frei lesbar'))}: <b>${e(WERK[w][1])}</b>${w === 'j' ? ' (1927–1930)' : w === 'e' ? ' (1928–1934)' : ''}, „${e(head)}“</span><p lang="de" dir="ltr">${e(text)}</p><button type="button" class="rgLies" data-d="${e(WERK[w][0])}" data-k="${k}" data-head="${e(head)}">${e(I18N.t('Ganzen Artikel lesen'))}</button></div>`;
+  }
   async function decorate(results, root, current) {
     const w = want; want = null;
     if (w) { const i = results.findIndex(x => x.dictId === w.id && x.k === w.k); if (i > 0) root.querySelector('#dentry' + i)?.scrollIntoView({ block: 'start' }); }
@@ -182,9 +202,12 @@ window.LibraryRegister = (() => {
     let have, B; try { await load(); have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { return; }
     if (results.some(x => ix.art.get(x.dictId + ':' + x.k)?.[3].b != null)) B = await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null);
     if (!current()) return;
+    const shown = new Set(results.map(x => x.dictId + ':' + x.k)), kurz = new Set(); // Steckbrief nur über dem ersten Artikel zur selben Person
     results.forEach((x, i) => {
       const key = x.dictId + ':' + x.k, n = ix.art.get(key), el = n && root.querySelector('#dentry' + i); if (!el || el.querySelector('.rgRow')) return;
-      const ls = links(n, { skip: key, have, bacher: B, card: !el.querySelector('.dhead .dwk') }); if (!ls.length) return;
+      const ls = links(n, { skip: key, have, bacher: B, card: !el.querySelector('.dhead .dwk') }); if ((x.dictId === EJ || x.dictId === JL) && !el.querySelector('.ejp')) ersatz(key, have, shown).then(h => { if (h && current() && !el.querySelector('.rgErsatz')) el.querySelector('.dbody').insertAdjacentHTML('afterend', h); }).catch(() => {});
+      if (!kurz.has(n[0]) && kurz.add(n[0])) brief(n).then(h => { if (!h || !current() || el.querySelector('.rgBrief')) return; el.querySelector('.dhead').insertAdjacentHTML('afterend', h); const s = el.querySelector('.rgRow > span.muted'); if (s) s.textContent = I18N.t('auch in'); }).catch(() => {}); // die Art steht dann im Steckbrief
+      if (!ls.length) return;
       const row = document.createElement('div'); row.className = 'rgRow'; row.dataset.rg = n[0];
       row.innerHTML = `<span class="muted" title="${host.esc(I18N.t('Register') + ': ' + n[0])}">${host.esc(I18N.t(KIND[n[0][0]]))} · ${host.esc(I18N.t('auch in'))}</span> ` + ls.map((l, j) => `<button type="button" class="rgGo" data-j="${j}" title="${host.esc(l.title)}">${host.esc(l.label)}</button>`).join('');
       el.querySelector('.dhead').after(row);
@@ -201,6 +224,7 @@ window.LibraryRegister = (() => {
     host = h;
     document.addEventListener('click', e => { const b = e.target.closest?.('.tpHits [data-topic]'); if (b) { e.stopPropagation(); host.openTopic(b.dataset.topic); } });
     host.root.addEventListener('click', async e => { // auch nach dem Wiederherstellen eines Tabs (HTML ohne Zustand) gültig
+      const z = e.target.closest('.rgRef, .rgKarte, .rgLies'); if (z) { e.preventDefault(); e.stopPropagation(); if (z.dataset.ref) host.jumpTo(z.dataset.ref); else if (z.dataset.id) window.__zeitKarte(z.dataset.id); else openArticle(z.dataset.d, +z.dataset.k, z.dataset.head, (await window.offline.dictList()).list.find(d => d.id === z.dataset.d)?.name); return; }
       const b = e.target.closest('.rgGo'); if (!b) return;
       e.preventDefault(); e.stopPropagation(); await load();
       const el = b.closest('.dentry'), n = ix.id.get(b.closest('.rgRow').dataset.rg); if (!n || !el) return;

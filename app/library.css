@@ -50,6 +50,15 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 /* Gemeinsames Register: unter dem Stichwort, wo dieselbe Person/Sache sonst vorkommt */
 .rgRow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin: 0 0 6px; font-size: .88em; }
 .rgRow .rgGo { font: inherit; padding: 1px 8px; border: 1px solid var(--line, #8886); border-radius: 10px; background: none; color: var(--accent); cursor: pointer; }
+/* Steckbrief über dem Artikel: zugeklappt eine Zeile */
+.rgBrief { margin: 0 0 6px; font-size: .92em; line-height: 1.45; } .rgBrief b { font-variant-numeric: tabular-nums; }
+.rgBrief summary { display: flex; align-items: baseline; gap: 6px; cursor: pointer; list-style: none; } .rgBrief summary::-webkit-details-marker { display: none; }
+.rgBrief summary > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .rgBrief summary::after { content: '▾'; flex: none; color: var(--accent); } .rgBrief[open] summary::after { content: '▴'; } .rgBrief[open] summary > span { white-space: normal; }
+.rgBrief p { margin: 4px 0; } .rgBrief .rgMehr { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.rgBrief button, .rgErsatz button { font: inherit; padding: 2px 10px; border: 1px solid var(--line, #8886); border-radius: 12px; background: none; color: var(--accent); cursor: pointer; } .rgBrief button:hover, .rgErsatz button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.rgBrief .rgFund { display: inline-flex; align-items: center; gap: 7px; padding-inline-start: 3px; border-radius: 20px; } .rgBrief .rgFund i { width: 34px; height: 34px; border-radius: 50%; background: url(vfv-bilder/funde-zeitleiste.jpg) 0 0 / 800% auto; }
+.rgErsatz { margin: 8px 0 4px; padding-inline-start: 10px; border-inline-start: 2px solid var(--line); font-size: .95em; } .rgErsatz p { margin: 3px 0 6px; }
+.handy .rgBrief :is(.rgRef, .rgKarte), .handy .rgErsatz button { padding: 7px 12px; border-radius: 18px; }
 .ejOnline { margin: 6px 0 2px; font-size: .88em; } .ejOnline .anExt { color: var(--accent); cursor: pointer; } .ejOnline .anExt:hover { text-decoration: underline; }
 .rgRow .rgGo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .rgWord { margin: 6px 0 2px; }
