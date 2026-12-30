@@ -4,16 +4,28 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { sortTitles } = require('./order');
 const { compileTerm } = require('./search');
+const { variantenWeit } = require('./namen-varianten');
 
 const fileKey = book => book.replace(/[^\p{L}\p{N} .'’-]/gu, '_').replace(/\.{2,}/g, '_');
 const PAGE_SIZE = 60;
+const TALMUD = new Set(['Berakhot', 'Shabbat', 'Eruvin', 'Pesachim', 'Shekalim', 'Rosh Hashanah', 'Yoma', 'Sukkah', 'Beitzah', 'Taanit', 'Megillah', 'Moed Katan', 'Chagigah',
+  'Yevamot', 'Ketubot', 'Nedarim', 'Nazir', 'Sotah', 'Gittin', 'Kiddushin', 'Bava Kamma', 'Bava Metzia', 'Bava Batra', 'Sanhedrin', 'Makkot', 'Shevuot', 'Avodah Zarah', 'Horayot',
+  'Zevachim', 'Menachot', 'Chullin', 'Bekhorot', 'Arakhin', 'Temurah', 'Keritot', 'Meilah', 'Tamid', 'Niddah']);
 
-async function readOutline(dir, name, filter) {
+// Webfassung: die mitgelieferten Gliederungen liegen für die Suche gebündelt bereit (scripts/build-web-safran.cjs), statt einzeln vom Server.
+// source: { dir, later: Set der Dateinamen, die erst danach geladen werden (Talmud, ohne Mizwot), read(name) → Text oder undefined }
+let source = null;
+const useSource = value => { source = value; };
+
+async function readOutline(dir, name, filter, searching) {
   try {
-    const text = await fs.readFile(path.join(dir, name), 'utf8');
+    const text = (searching && source && dir === source.dir && await source.read(name)) || await fs.readFile(path.join(dir, name), 'utf8');
     if (filter && !text.includes('\\u')) {
       if (filter.mitzvotOnly && !text.includes('"mz"')) return null;
-      if (filter.needle && !text.toLowerCase().includes(filter.needle) && !fold(text).includes(filter.needle)) return null;
+      if (filter.needle) {
+        const has = text => filter.needle.some(word => text.includes(word));
+        if (!has(text.toLowerCase()) && !has(fold(text))) return null;
+      }
     }
     const outline = JSON.parse(text);
     return Array.isArray(outline?.sections) ? outline : null;
@@ -82,7 +94,7 @@ function* outlineEntries(sections) {
   }
 }
 
-async function searchOutlines(dirs, options, isCancelled = () => false) {
+async function searchOutlines(dirs, options, isCancelled = () => false, onPartial = null) {
   const query = String(options.query ?? '').trim().slice(0, 256);
   const kind = options.kind, lang = ['he', 'de', 'en'].includes(options.lang) ? options.lang : 'de';
   const offset = Number.isSafeInteger(options.offset) ? Math.max(0, options.offset) : 0;
@@ -95,21 +107,36 @@ async function searchOutlines(dirs, options, isCancelled = () => false) {
       wildcardTerms.push(compileTerm(term));
     } else plainTerms.push(term);
   }
-  const needles = [...plainTerms, ...wildcardTerms.map(term => term.literal)];
+  // Andere Schreibweisen eines Namens gelten als ganzes Wort („Jakob“ findet auch „Yaakov“ und „Jacob“)
+  const needles = [...plainTerms, ...wildcardTerms.map(term => term.literal)].map((word, i) => ({ word, also: i < plainTerms.length ? variantenWeit(word) : [] }));
   const prefilter = {
     mitzvotOnly: kind === 'mitzvot' || mitzvah !== null,
-    needle: mitzvah === null && needles.find(term => /^[\p{L}\p{N}-]{3,}$/u.test(term)),
+    needle: mitzvah === null && needles.filter(term => /^[\p{L}\p{N}-]{3,}$/u.test(term.word)).map(term => [term.word, ...term.also])[0],
   };
   const languages = [...new Set([lang, 'de', 'en', 'he'])];
-  const results = [];
+  if (!terms.length && kind !== 'mitzvot') return { results: [], total: 0, also: [], previous: null, next: null };
+  // Der Talmud (feiner gegliedert als alles andere) steht hinten, sonst verdrängt er die übrigen Bücher von der ersten Seite
+  const sorted = await outlineFiles(dirs), isTalmud = candidates => TALMUD.has(candidates[0].title);
+  const files = [...sorted.filter(candidates => !isTalmud(candidates)), ...sorted.filter(isTalmud)];
+  const isLater = candidates => candidates.length === 1 && candidates[0].dir === source.dir && source.later.has(candidates[0].name);
+  const first = source ? files.filter(candidates => !isLater(candidates)) : files;
+  if (first.length === files.length) return run(files);
+  if (prefilter.mitzvotOnly) return run(first);
+  if (onPartial && offset === 0) {
+    const partial = await run(first);
+    if (!isCancelled()) onPartial(partial);
+  }
+  return run(files);
+
+  async function run(files) {
+  const results = [], also = new Map();
   let total = 0;
-  if (!terms.length && kind !== 'mitzvot') return { results, total, previous: null, next: null };
-  for (const candidates of await outlineFiles(dirs)) {
+  for (const candidates of files) {
     if (isCancelled()) break;
     let outline, selected;
     for (const [index, candidate] of candidates.entries()) {
       // A valid local file overrides the bundled one, even if it has no matches.
-      outline = await readOutline(candidate.dir, candidate.name, index === candidates.length - 1 ? prefilter : null);
+      outline = await readOutline(candidate.dir, candidate.name, index === candidates.length - 1 ? prefilter : null, true);
       if (outline) { selected = candidate; break; }
     }
     if (!outline) continue;
@@ -127,10 +154,18 @@ async function searchOutlines(dirs, options, isCancelled = () => false) {
           if (text === previous) return false;
           previous = text;
           const searchable = fold(text);
-          if (!needles.every(term => searchable.includes(term))) return false;
-          if (!wildcardTerms.length) return true;
-          const words = searchable.match(/[\p{L}\p{N}]+/gu) || [];
-          return wildcardTerms.every(term => words.some(term.test));
+          let words;
+          const wordList = () => (words ||= searchable.match(/[\p{L}\p{N}]+/gu) || []);
+          const found = [];
+          if (!needles.every(term => {
+            if (searchable.includes(term.word)) return true;
+            const other = term.also.length && term.also.find(word => searchable.includes(word) && wordList().includes(word));
+            if (other) found.push(other);
+            return !!other;
+          })) return false;
+          if (!wildcardTerms.every(term => wordList().some(term.test))) return false;
+          for (const word of found) also.set(word, (also.get(word) || 0) + 1);
+          return true;
         });
         if (!matchedLang) continue;
       }
@@ -142,8 +177,9 @@ async function searchOutlines(dirs, options, isCancelled = () => false) {
         text, description, section: heading ? '' : localized(section, 'head', lang), number });
     }
   }
-  return { results, total, previous: offset ? Math.max(0, offset - PAGE_SIZE) : null,
+  return { results, total, also: [...also].sort((a, b) => b[1] - a[1]).map(([word]) => word), previous: offset ? Math.max(0, offset - PAGE_SIZE) : null,
     next: offset + PAGE_SIZE < total ? offset + PAGE_SIZE : null };
+  }
 }
 
-module.exports = { getOutline, searchOutlines };
+module.exports = { getOutline, searchOutlines, useSource };

@@ -32,7 +32,21 @@
      "par_de": "Erwähnt: Sprüche 31:29–31 (nach manchen)",
      "par_en": "Mentioned: Proverbs 31:29–31 (according to some)",
      "time_de": "14. / 15. Nisan 2797",
-     "time_en": "14 / 15 Nisan 2797"
+     "time_en": "14 / 15 Nisan 2797",
+     "sub": [
+      {
+       "ref": "1:6-18",
+       "text": "רות דבקה בנעמי",
+       "text_de": "Rut bleibt bei Noomi",
+       "text_en": "Ruth stays with Naomi"
+      },
+      {
+       "ref": "1:19-22",
+       "text": "השיבה לבית לחם",
+       "text_de": "Die Ankunft in Betlehem",
+       "text_en": "The arrival in Bethlehem"
+      }
+     ]
     }
    ],
    "head_de": "Rückkehr von Noomi und Rut nach Erez Israel",
@@ -51,7 +65,27 @@
      "par_de": "Gaben für die Armen: Levitikus 19:9–10, Deuteronomium 24:19–21",
      "par_en": "Gifts for the poor: Leviticus 19:9–10, Deuteronomy 24:19–21",
      "time_de": "Mitte Nisan bis Mitte Tammus 2797",
-     "time_en": "Mid-Nisan to mid-Tammuz 2797"
+     "time_en": "Mid-Nisan to mid-Tammuz 2797",
+     "sub": [
+      {
+       "ref": "2:1-7",
+       "text": "רות בשדה",
+       "text_de": "Rut auf dem Feld",
+       "text_en": "Ruth in the field"
+      },
+      {
+       "ref": "2:8-16",
+       "text": "חסדי בועז",
+       "text_de": "Boas' Fürsorge",
+       "text_en": "Boaz's kindness"
+      },
+      {
+       "ref": "2:17-23",
+       "text": "הדיווח לנעמי",
+       "text_de": "Der Bericht an Noomi",
+       "text_en": "The report to Naomi"
+      }
+     ]
     },
     {
      "ref": "3",
@@ -60,7 +94,27 @@
      "text_de": "Das Geschehen auf der Tenne in der Nacht und Boas' Zusage",
      "text_en": "The night scene on the threshing floor and Boaz's promise",
      "time_de": "Nacht des 17. Tammus 2797",
-     "time_en": "Night of 17 Tammuz 2797"
+     "time_en": "Night of 17 Tammuz 2797",
+     "sub": [
+      {
+       "ref": "3:1-5",
+       "text": "עצת נעמי",
+       "text_de": "Noomis Rat",
+       "text_en": "Naomi's advice"
+      },
+      {
+       "ref": "3:6-15",
+       "text": "הלילה בגורן",
+       "text_de": "Die Nacht auf der Tenne",
+       "text_en": "The night at the threshing floor"
+      },
+      {
+       "ref": "3:16-18",
+       "text": "השיבה לנעמי",
+       "text_de": "Die Rückkehr zu Noomi",
+       "text_en": "The return to Naomi"
+      }
+     ]
     }
    ],
    "head_de": "Rut kommt zu Boas",
@@ -79,7 +133,27 @@
      "par_de": "Erhaltung des Namens und Leviratsehe: Deuteronomium 25:6–7 · Auslösung des Feldes durch Verwandte: Levitikus 25:25 · Schädigung des Erbes bei Ammoniter und Moabiter: Deuteronomium 23:4–7 · Erwähnt: 1 Chronik 8:8–9 (nach manchen)",
      "par_en": "Preserving the name and levirate marriage: Deuteronomy 25:6–7 · Redemption of a field by relatives: Leviticus 25:25 · Damage to the inheritance regarding the Ammonite and Moabite: Deuteronomy 23:4–7 · Mentioned: 1 Chronicles 8:8–9 (according to some)",
      "time_de": "17. Tammus 2797",
-     "time_en": "17 Tammuz 2797"
+     "time_en": "17 Tammuz 2797",
+     "sub": [
+      {
+       "ref": "4:1-6",
+       "text": "הגואל מוותר",
+       "text_de": "Der nähere Löser verzichtet",
+       "text_en": "The nearer redeemer declines"
+      },
+      {
+       "ref": "4:7-12",
+       "text": "בועז קונה לפני העדים",
+       "text_de": "Der Erwerb vor den Zeugen",
+       "text_en": "The purchase before witnesses"
+      },
+      {
+       "ref": "4:13-17",
+       "text": "לידת עובד",
+       "text_de": "Die Geburt Obeds",
+       "text_en": "The birth of Obed"
+      }
+     ]
     }
    ],
    "head_de": "Die Lösung durch Boas",
@@ -107,6 +181,6 @@
  ],
  "title_de": "Inhalt des Buches Rut",
  "title_en": "Contents of the Book of Ruth",
- "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Daten nach der jüdischen Zählung, wie in der Vorlage gedruckt.",
- "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Dates follow the Jewish count, as printed in the source."
+ "note_de": "Abgeschrieben aus einer Übersichtstabelle (SifreiKodesh) und übersetzt. Daten nach der jüdischen Zählung, wie in der Vorlage gedruckt. Lange Abschnitte in kurze Unterpunkte geteilt, am Text geprüft.",
+ "note_en": "Transcribed from an overview table (SifreiKodesh) and translated. Dates follow the Jewish count, as printed in the source. Long sections divided into short sub-points, checked against the text."
 }

@@ -249,4 +249,103 @@ function varianten(word) {
   const w = String(word || ''), l = MAP.get(w); if (l) return l;
   const g = w.length > 4 && w.endsWith('s') && MAP.get(w.slice(0, -1)); return g ? g.map(x => x.endsWith('s') ? x : x + 's') : [];
 }
-module.exports = { varianten, LISTE };
+// Nur für die Suche in den Gliederungen: Die des Talmuds sind englisch (talmud.dev) und schreiben „Yaakov“, „Yochanan“, „Reish Lakish“.
+// Zeilen, die ein Wort mit LISTE teilen, gehören zum selben Namen; die mit „!“ gesperrten englischen Formen zählen hier mit.
+const ENGLISCH = `
+jakob yaakov yaacov
+jochanan yochanan yohanan
+juda yehuda yehudah
+joseph yosef
+jose josse yosei yose yosi yossi
+isaak jizchak yitzchak yitzhak
+simeon schimon shimon simon
+samuel schmuel shmuel
+josua jehoschua yehoshua
+eleasar elasar elazar
+ismael yishmael
+jeremia jirmeja yirmeya yirmeyah yirmiyah
+jesaja yeshayahu
+hesekiel yechezkel
+sacharja zecharya zecharyah
+hiskia chizkiya chizkiyah
+josia yoshiya yoshiyah josiah
+nehemia nechemya nechemyah nehemya nechemiah nehemiah
+elia eliyahu
+jona yona yonah
+mose moshe
+aaron aharon
+abraham awraham avraham
+rebekka rivka rebecca
+ruben reuven
+benjamin binyamin
+issachar yissachar
+manasse menashe menasheh
+saul shaul
+jonathan yonatan yehonatan
+zadok tzadok
+asarja azarya azaryah azariah
+israel yisrael
+jerusalem yerushalayim
+silo shiloh
+sichem shechem
+hanina chanina
+chisda hisda
+chija chijja chiya chiyya hiyya
+nachman nahman
+acha aha
+aschi ashi
+abaje abbaje abaji abaye
+raba rawa rava
+rabba rabbah
+rabina rawina ravina
+raw rav rab
+resch resh reish
+lakisch lakish
+sera seira zera zeira
+schammai schamai shammai
+scheschet scheschesch sheshet sheishet
+chama hama
+jannai yannai
+hoschaja oschaja hoshaya oshaya
+jochai yochai
+papa pappa
+dossa dosa
+jawne jabne yavneh yavne
+schabbat sabbat schabbes shabbat sabbath
+pessach pesach passover
+schawuot schebuot shavuot
+chanukka channuka chanukah hanukkah
+rosch rosh
+haschana haschanah hashanah
+jom yom
+tischa tisha
+mischna mishnah mishna
+baraita baraitha barajta
+tora thora torah
+aggada haggada aggadah haggadah
+halacha halakha halakhah
+schechina schekhina shekhinah shechinah
+schma schema shema
+schofar shofar
+lulaw lulav
+mesusa mezuzah mezuza
+mikwe mikveh mikvah
+eruw erub eruv
+sukka sukkah
+nasir nasiraer nazir nazirite
+`;
+const NICHT_ENGLISCH = new Set(['set', 'eve']); // Alltagswörter
+let weit = null;
+function variantenWeit(word) {
+  if (!weit) {
+    weit = new Map();
+    for (const z of (LISTE + ENGLISCH).split('\n')) {
+      const w = z.replace(/!/g, '').split(' ').filter(Boolean), g = new Set(w);
+      for (const x of w) for (const y of weit.get(x) || []) g.add(y);
+      for (const x of g) weit.set(x, g);
+    }
+  }
+  const w = String(word || ''), g = weit.get(w) || (w.length > 4 && w.endsWith('s') && weit.get(w.slice(0, -1))) || [];
+  return [...g].filter(x => x !== w && !NICHT_ENGLISCH.has(x));
+}
+module.exports = { varianten, variantenWeit, LISTE };

@@ -50,6 +50,8 @@ window.I18N_HE = {
     "Buchübergreifend suchen, z. B. auf*": "חיפוש בכל הספרים, למשל ברא*",
     "Gib einen Suchbegriff oder eine Mizwa-Nummer ein.": "יש להזין מונח לחיפוש או מספר מצווה.",
     "Treffer {}–{} von {}": "תוצאות {}–{} מתוך {}",
+    "auch: {}": "גם: {}",
+    "Bisher {} Treffer – der Talmud wird noch durchsucht …": "{} תוצאות עד כה – החיפוש בתלמוד נמשך …",
     "Mizwa Nr. {}": "מצווה מס׳ {}",
     "Vorherige Treffer": "תוצאות קודמות",
     "Weitere Treffer": "תוצאות נוספות",
