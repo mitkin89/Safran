@@ -11,7 +11,7 @@ window.LibraryInterlinear = (() => {
     const ls = l.split('/'), i = ls.findIndex(x => /^\d/.test(x)); if (i < 0) return null;
     return /^[NVA]/.test((m.replace(/^[HA]/, '').split('/')[i] || '')) ? 'w:' + ls[i] : null;
   }
-  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [] }) {
+  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [], lemmaTotal = async () => 0 }) {
     const O = window.offline;
     const { loadIL, resetPrivateIL, IL_TG, IL_QK, ilName,
       loadTgIL, tgVer, tgSegs, tgDoc, tgPlain, loadQIL, qVer,
@@ -29,7 +29,26 @@ window.LibraryInterlinear = (() => {
     };
     // Jede deutsche Übersetzung steht als eigene Zeile unter dem Wort (bzw. unter der Wortgruppe); Segmente mit mehreren Wörtern („als die Richter richteten“) stehen einmal unter der zusammengehörigen Wortgruppe.
     // Mit mehreren Übersetzungen werden die Gruppen aller Übersetzungen zusammengefasst, jede Übersetzung hat ihre Zeile (Farbe + Kürzel).
-    const ilHlClear = () => $$('#rOut .ilhl').forEach(x => x.classList.remove('ilhl')), lemClear = () => { lemSrc = null; $$('#rOut .illem').forEach(x => x.classList.remove('illem')); };
+    const ilHlClear = () => $$('#rOut .ilhl').forEach(x => x.classList.remove('ilhl')), lemClear = () => { lemSrc = null; lemHits = []; lemBar.hidden = true; $$('#rOut .illem').forEach(x => x.classList.remove('illem')); };
+    // Leiste wie bei „Seltene Wörter“ im Überblick: wie oft das Wort im geöffneten Kapitel und im Tanach steht, mit ▲▼ von Stelle zu Stelle
+    let lemHits = [], lemPos = 0; const lemBar = document.createElement('div'), lemWord = document.createElement('bdi'), lemText = document.createElement('span'), lemNav = document.createElement('span');
+    lemBar.id = 'lemMarkStatus'; lemBar.hidden = true; lemWord.dir = 'rtl'; lemText.setAttribute('role', 'status'); lemNav.className = 'pmCnt';
+    const lemBtn = (txt, title, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = txt; b.title = I18N.t(title); b.setAttribute('aria-label', b.title); b.onclick = fn; return b; };
+    const lemGo = k => { const n = lemHits.length; if (!n) return; lemPos = (k + n) % n; const x = lemHits[lemPos]; x.scrollIntoView({ block: 'center' }); x.classList.add('lemflash'); setTimeout(() => x.classList.remove('lemflash'), 900); lemNav.textContent = (lemPos + 1) + '/' + n; };
+    lemBar.append(lemWord, lemText, lemBtn('▲', 'Vorherige Stelle', () => lemGo(lemPos - 1)), lemNav, lemBtn('▼', 'Nächste Stelle', () => lemGo(lemPos + 1)), lemBtn('✕', 'Wortmarkierungen entfernen', () => { lemClear(); ilHlClear(); }));
+    document.body.append(lemBar); new MutationObserver(() => { if (lemSrc && !lemSrc.isConnected) lemClear(); }).observe($('#rOut'), { childList: true, subtree: true });
+    function lemStatus(src, from) {
+      const w = from[0], kind = ['mhw', 'wt', 'wq', 'wa'].find(c => w.classList.contains(c)) || 'w', rel = w.closest('.cell')?.dataset.rel; // nur in derselben Fassung zählen, nicht Leningrad und Aleppo doppelt
+      lemHits = $$('#rOut .ilhl, #rOut .illem').filter(x => x.matches(LEM) && (['mhw', 'wt', 'wq', 'wa'].find(c => x.classList.contains(c)) || 'w') === kind && x.closest('.cell')?.dataset.rel === rel && keysOf(x).length);
+      const n = lemHits.length; if (!n) return; lemPos = Math.max(0, lemHits.indexOf(w)); lemNav.textContent = (lemPos + 1) + '/' + n;
+      const keys = [...new Set(from.flatMap(x => keysOf(x).slice(0, 1)))], ids = kind === 'w' || kind === 'wa' ? keys.map(k => k.slice(2)) : [];
+      const fin = s => s.replace(/[כמנפצ]$/, c => 'ךםןףץ'['כמנפצ'.indexOf(c)]);
+      lemWord.textContent = kind === 'mhw' ? keys.map(k => fin(k.split(':')[1])).join(' · ') : kind === 'wq' ? keys.map(k => k.slice(3)).join(' · ') : ids.map(i => window.OSHB_LEMMAS?.[i]?.[0]).filter(Boolean).join(' · ') || w.textContent;
+      const here = kind === 'mhw' ? I18N.t('{}× auf dieser Seite', n) : I18N.t('{}× in diesem Kapitel', n); lemText.textContent = here;
+      lemBar.style.left = Math.max(8, $('#rOut').getBoundingClientRect().left + 8) + 'px'; lemBar.hidden = false;
+      const other = document.getElementById('passageMarkStatus'); lemBar.classList.toggle('up', !!other && !other.hidden);
+      if (ids.length === 1) lemmaTotal(ids[0]).then(t => { if (t && lemSrc === src) lemText.textContent = here + ' · ' + I18N.t('{}× im Tanach', t.toLocaleString(I18N.loc)); }).catch(() => {});
+    }
     let lemSrc = null; // angeklicktes Wort, dessen Lemma im Kapitel markiert ist
     function ilClear() {
       ilHlClear();
@@ -151,6 +170,7 @@ window.LibraryInterlinear = (() => {
         row.querySelectorAll(LEM).forEach(x => { if (x === src || !keysOf(x).some(k => keys.has(k))) return; if (!x.classList.contains('ilhl')) x.classList.add('illem'); const i = ws.indexOf(x); if (i >= 0) ix.add(i + 1); });
         if (ix.size) row.querySelectorAll('.ilx:not([data-mt-ref])').forEach(x => { if (!x.classList.contains('ilhl') && x.dataset.ix.split(',').some(i => ix.has(+i))) x.classList.add('illem'); });
       });
+      lemStatus(src, from);
     }
     let popWas = false; window.addEventListener('pointerdown', () => { popWas = !!$('#wpop, #mishnahMorphPopup'); }, true); // vor dem Schließen durch library-word-popup.js und library-mishnah-morph.js
     $('#rOut').addEventListener('click', e => {

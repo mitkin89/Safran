@@ -2465,6 +2465,9 @@ body .pinp.panel-sized:not(.docked){left:var(--panel-x)!important;top:var(--pane
 #rOut .w[data-passage-mark],#apBody .apW[data-passage-mark]{background:color-mix(in srgb,var(--passage-mark) 22%,transparent);text-decoration-line:underline;text-decoration-color:var(--passage-mark);text-decoration-thickness:3px;text-underline-offset:5px;border-radius:4px}
 #passageMarkStatus{position:fixed;bottom:12px;z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
 #passageMarkStatus[hidden]{display:none}
+#lemMarkStatus{position:fixed;bottom:calc(12px + var(--hUnten,0px));z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
+#lemMarkStatus.up{bottom:calc(58px + var(--hUnten,0px))} #lemMarkStatus[hidden],html:not([data-tab=read]) #lemMarkStatus{display:none} #lemMarkStatus bdi{font-size:17px;line-height:1.1} #lemMarkStatus button{padding:1px 6px;font:inherit} #lemMarkStatus .pmCnt{color:var(--muted);font-variant-numeric:tabular-nums}
+#rOut .lemflash{outline:2px solid var(--accent)!important;outline-offset:2px}
 #passageMarkStatus[data-mode=rare]{border-inline-start:4px solid #c49b53}
 #passageMarkStatus[data-mode=lead]{border-inline-start:4px solid #69add7}
 #passageMarkStatus button{padding:1px 6px;font:inherit}

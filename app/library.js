@@ -1146,7 +1146,7 @@
     open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,only:true,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
-  const interlinearUI = window.LibraryInterlinear.create({ rabbinicLemma: w => mishnahMorphUI.lemmaOf(w),
+  const interlinearUI = window.LibraryInterlinear.create({ rabbinicLemma: w => mishnahMorphUI.lemmaOf(w), lemmaTotal: async id => window.Forms.model(await wordCardsUI.loadForms(), id)?.total || 0,
     $, $$, esc, cache, getView: () => view, portraitOf, mishnah: mishnahReaderUI, bavli: bavliInterlinearUI,
     afterRefresh:()=>{displayUI.taamLayout();updateVersionInterlinear();},
     openSamaritan: w => wordPopupUI.openSamaritanWord(w),

@@ -1278,6 +1278,7 @@ window.I18N_HE = {
 "Alle Antworten auf- oder zuklappen": "פתיחה או סגירה של כל התשובות",
 "Fragen zum Text: aus Urim zum Vers, von Abarbanel zum Abschnitt (deutsch)": "שאלות על הטקסט: מ„אורים“ על הפסוק, מאברבנאל על הקטע (בגרמנית)",
 "Zwischen diesem Kapitel und allen Fragen Abarbanels (Suche über Tora und Propheten) wechseln": "מעבר בין פרק זה לכל שאלות אברבנאל (חיפוש בתורה ובנביאים)",
+"{}× in diesem Kapitel": "{}× בפרק זה", "{}× auf dieser Seite": "{}× בדף זה", "{}× im Tanach": "{}× בתנ״ך", "Vorherige Stelle": "המקום הקודם", "Nächste Stelle": "המקום הבא", 
 "heutige Grenzen": "גבולות של היום",
 "heutige Orte": "יישובים של היום",
 "römische Straßen": "דרכים רומיות",
