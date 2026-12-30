@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline, finds:** with the mouse over a find, the whole picture appears enlarged beside it.
 - **Timeline, both ways:** ⏳ in the word card, the word popup, the encyclopaedia articles and the topic pages opens the timeline at that person or event; in *Urim* it shows the date of the chapter and leads from a picture to the find.
 - **Timeline, dated words:** the passages that Isaiah, Jeremiah, Ezekiel, Haggai and Zechariah date themselves, in the order of time, as dots on the prophet’s bar and as a list for the prophet and the king of that time.
 - **Timeline:** column headings and pictures of finds no longer lie on top of the details on the phone. Prophets, great powers and finds are now switches in a row of their own, clearly different from the periods you jump to; dates of events have more room on narrow screens, and with all columns shown the table can be moved sideways.
