@@ -134,14 +134,15 @@ window.LibraryMap = (() => {
     const m = MP.byChap.get(bi + '|' + ch); return m ? [...m].map(([i, vs]) => ({ i, vs })) : [];
   }
   function mapRefresh() {
-    if (!BM) return; MP.over = null; MP.grp = null; MP.vsel = null; MP.cur = mapChapPlaces(); host.$('#mapBtn').hidden = false; host.$('#mapBtn').classList.toggle('empty', !MP.cur.length); /* ohne Orte: Knopf farblos, die Karte lässt sich trotzdem öffnen */ host.btnLbl('#mapBtn', '🗺', 'Karte', MP.cur.length);
+    if (!BM) return; if (MP.over?.zeit && !host.$('#mapPanel').hidden) { const o = MP.over; MP.over = null; const n = mapChapPlaces().length; MP.over = o; host.$('#mapBtn').classList.toggle('empty', !n); host.btnLbl('#mapBtn', '🗺', 'Karte', n); return; } // Zeitregler offen: die Karte bleibt bei ihrem Ereignis
+    MP.over = null; MP.grp = null; MP.vsel = null; MP.cur = mapChapPlaces(); host.$('#mapBtn').hidden = false; host.$('#mapBtn').classList.toggle('empty', !MP.cur.length); /* ohne Orte: Knopf farblos, die Karte lässt sich trotzdem öffnen */ host.btnLbl('#mapBtn', '🗺', 'Karte', MP.cur.length);
     if (!host.$('#mapPanel').hidden) { MP.sel = -1; mapRouteFill(); mapFit(); mapInfo(); mapDraw(); }
   }
   function mapSize() { const cv = host.$('#mapCv'), r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; const w = Math.max(50, Math.round(r.width * d)), h = Math.max(50, Math.round(r.height * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } return { w, h, d }; }
   const MAPZ = 14; // größter Zoom außerhalb von Jerusalem und der feinen Kacheln (das Relief hat 150 Pixel je Grad; darüber ist nur noch Unschärfe zu sehen)
   const mapNearJer = (lon, lat) => Math.abs(lon - 35.235) < 0.2 && Math.abs(lat - 31.775) < 0.17;
   const mapInMap = p => { const [x, y] = mapPx(p); return x >= 0 && y >= 0 && x <= BM.w && y <= BM.h; }; // Rom u. a. liegen außerhalb des Reliefs
-  const mapCur = () => MPER.size === 4 ? MP.cur : MP.cur.filter(c => mapPlaceOk(BM.places[c.i])); // Orte des Kapitels, die der Epochenfilter durchlässt
+  const mapCur = () => MPER.size === 4 || MP.over?.zeit ? MP.cur : MP.cur.filter(c => mapPlaceOk(BM.places[c.i])); // Orte des Kapitels, die der Epochenfilter durchlässt
   // Die Karte darf nicht aus dem Bild rutschen: ist sie kleiner als die Fläche, wird sie zentriert; sonst bleibt höchstens ein Rand von 30 % frei
   function mapClamp() {
     const { w, h } = mapSize(), lo = Math.min(w / BM.w, h / BM.h); if (MP.s < lo) MP.s = lo;
@@ -152,7 +153,7 @@ window.LibraryMap = (() => {
   function mapFitPts(pts, cap) {
     const { w, h, d } = mapSize(), all = Math.min(w / BM.w, h / BM.h);
     if (!pts.length) { MP.s = all; MP.tx = (w - BM.w * all) / 2; MP.ty = (h - BM.h * all) / 2; return; }
-    const mL = Math.min(44 * d, w * 0.1), mR = Math.min(118 * d, w * 0.24), mT = Math.min(34 * d, h * 0.1), mB = Math.min(40 * d, h * 0.12), aw = w - mL - mR, ah = h - mT - mB;
+    const mL = Math.min(44 * d, w * 0.1), mR = Math.min(118 * d, w * 0.24), mT = MP.over?.zeit ? Math.min(66 * d, h * 0.28) : Math.min(34 * d, h * 0.1), mB = Math.min(40 * d, h * 0.12), aw = w - mL - mR, ah = h - mT - mB;
     const x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
     MP.s = Math.min(Math.max(Math.min(aw / Math.max(x1 - x0, 1e-9), ah / Math.max(y1 - y0, 1e-9)), all), cap);
     MP.tx = mL + aw / 2 - (x0 + x1) / 2 * MP.s; MP.ty = mT + ah / 2 - (y0 + y1) / 2 * MP.s;
@@ -172,6 +173,7 @@ window.LibraryMap = (() => {
   const mapFitted = () => !!MP.fit && MP.fit[0] === MP.s && MP.fit[1] === MP.tx && MP.fit[2] === MP.ty; // seit dem Einpassen nicht bewegt
   function mapFit() { mapLay(); mapFit0(); MP.fit = [MP.s, MP.tx, MP.ty]; }
   function mapFit0() {
+    if (MP.over?.zeit) { zeitFit(); return; }
     let pl = mapCur().map(c => BM.places[c.i]).filter(mapInMap);
     const inJ = pl.filter(p => p[2] > JER_BOX[0] && p[2] < JER_BOX[2] && p[3] > JER_BOX[1] && p[3] < JER_BOX[3]);
     if (inJ.length >= 4 && inJ.length >= pl.length * 0.6) pl = inJ; // die meisten Orte liegen in Jerusalem (z. B. Neh 3): dorthin einpassen, Ausreißer bleiben außerhalb des Bildes
@@ -182,7 +184,7 @@ window.LibraryMap = (() => {
   function mapLayout() {
     const { d, w, h } = mapSize(), lay = [], inCh = new Set(MP.cur.map(c => c.i)), e = 14 * d;
     const pts = mapCur().map(c => { const p = BM.places[c.i], [x, y] = mapPx(p), o = { i: c.i, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: true, n: p[4].length };
-      if (x < 0 || y < 0 || x > BM.w || y > BM.h) { o.off = Math.atan2(o.y - h / 2, o.x - w / 2); o.x = Math.min(w - e, Math.max(e, o.x)); o.y = Math.min(h - 36 * d, Math.max(e, o.y)); } // außerhalb des Reliefs: Pfeil am Bildrand
+      if (x < 0 || y < 0 || x > BM.w || y > BM.h) { o.off = Math.atan2(o.y - h / 2, o.x - w / 2); o.x = Math.min(w - e, Math.max(e, o.x)); o.y = Math.min(h - 36 * d, Math.max(MP.over?.zeit ? 66 * d : e, o.y)); } // außerhalb des Reliefs: Pfeil am Bildrand
       return o; });
     const vis = pts.filter(o => o.x > 0 && o.y > 0 && o.x < w && o.y < h).length, dense = vis > 40, near = (dense ? 8 : 13) * d, used = new Array(pts.length).fill(false);
     MP.dense = dense;
@@ -426,7 +428,7 @@ window.LibraryMap = (() => {
   // Knöpfe 🏛 / 🪨 / Jerusalem zeigen, ob ihre Auswahl gerade auf der Karte liegt
   function mapSelBtns() { const L = MP.over?.label || '', on = (id, lab) => { const b = host.$(id); if (b) { const x = L === I18N.t(lab); b.classList.toggle('on', x); b.setAttribute('aria-pressed', x ? 'true' : 'false'); } };
     on('#mapAnetAll', 'ANET · alle Fundorte (COS, TUAT)'); on('#mapInscrAll', 'Inschriften · alle Fundorte'); const j = host.$('#mapJerB'); if (j) { j.classList.toggle('on', !!MP.jer); j.setAttribute('aria-pressed', MP.jer ? 'true' : 'false'); } }
-  function mapInfo() { mapLay(); mapSelBtns(); MP.rhov = null; mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); }
+  function mapInfo() { mapLay(); mapSelBtns(); MP.rhov = null; if (MP.over?.zeit && MP.sel < 0) { mapPerCounts(); host.$('#mapInfo').innerHTML = zeitInfo(); return; } mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); else if (MP.over?.zeit) host.$('#mapInfo').insertAdjacentHTML('afterbegin', `<div class="sub"><span class="chip" data-i="-1">← ${host.esc(MP.over.label)}</span></div>`); }
   // Zahl der Orte je Epoche in der aktuellen Ansicht auf den Epochen-Knöpfen (die Knöpfe sind zugleich die Farblegende)
   function mapPerCounts() {
     const n = [0, 0, 0, 0], add = i => { const m = mapPm(i); for (let k = 0; k < 4; k++) if (m >> k & 1) n[k]++; };
@@ -516,7 +518,7 @@ window.LibraryMap = (() => {
   let placeTextsLoading = null;
   function mapPlaceTexts(i) {
     const P = window.PLACE_TEXTS, M = window.PLACE_MENTIONS;
-    if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
+    if (!P || !M) { placeTextsLoading ||= Promise.all([window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS), window.loadScript?.('place-mentions.js', () => window.PLACE_MENTIONS)]).then(() => { if (MP.over?.zeit) { if (MP.sel === i) mapInfo(); } else if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
     const e = P[i], found = e ? [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)] : [];
     return mapTextRows('Hier gefunden', found);
   }
@@ -735,7 +737,7 @@ window.LibraryMap = (() => {
   function mapBackBtn() { const b = host.$('#mapBack'); if (b) b.disabled = !(MHIST && MHIST.length); }
   function mapJerBtn() { host.$('#mapJerB')?.classList.toggle('on', !!MP.jer); }
   function mapPush() { if (host.$('#mapPanel').hidden) return; MHIST.push({ s: MP.s, tx: MP.tx, ty: MP.ty, jer: !!MP.jer, over: MP.over, cur: MP.cur, sel: MP.sel, grp: MP.grp, vsel: MP.vsel, vnum: MP.vnum, ol: !host.$('#mapOl').hidden }); if (MHIST.length > 30) MHIST.shift(); mapBackBtn(); }
-  function mapBack() { const h = MHIST.pop(); mapBackBtn(); if (!h) return; Object.assign(MP, { s: h.s, tx: h.tx, ty: h.ty, jer: h.jer, over: h.over, cur: h.cur, sel: h.sel, grp: h.grp, vsel: h.vsel, vnum: h.vnum }); host.$('#mapOl').hidden = !h.ol; mapJerBtn(); mapDraw(); mapInfo(); }
+  function mapBack() { const h = MHIST.pop(); mapBackBtn(); if (!h) return; if (MP.over?.zeit && !h.over?.zeit) MP.route = null; Object.assign(MP, { s: h.s, tx: h.tx, ty: h.ty, jer: h.jer, over: h.over, cur: h.cur, sel: h.sel, grp: h.grp, vsel: h.vsel, vnum: h.vnum }); host.$('#mapOl').hidden = !h.ol; mapJerBtn(); zeitStand(); mapDraw(); mapInfo(); }
   function mapHistClear() { MHIST.length = 0; mapBackBtn(); }
   function mapZoom(f, mx, my) { if (MP.jer && f < 1 && MP.s * f < JER_T * 0.6) { MP.jer = false; mapJerBtn(); } // nicht weiter hinaus, als die ganze Karte passt; hinein bis MAPZ, im Ausschnitt der feinen Kacheln bis MAPZH, nur in Jerusalem (Detailkarte) weiter
     const { w, h } = mapSize(), lo = Math.min(w / BM.w, h / BM.h), [lon, lat] = mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), hi = MP.jer && mapNearJer(lon, lat) ? 6000 : mapInHi((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s) ? MAPZH : MAPZ; let ns = Math.max(lo, MP.s * f); if (ns > hi) ns = Math.max(hi, Math.min(MP.s, ns)); MP.tx = mx - (mx - MP.tx) * ns / MP.s; MP.ty = my - (my - MP.ty) * ns / MP.s; MP.s = ns; mapClamp(); mapDrawSoon(); }
@@ -842,8 +844,79 @@ window.LibraryMap = (() => {
   host.$('#mapAnetAll')?.addEventListener('click', () => window.__anetMapAll?.());
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;
+  // ===== Zeitleiste auf der Karte: ein Regler über alle Ereignisse und Funde mit Ort; jeder Schritt zeigt Orte, Weg und Erklärung =====
+  const ZT = { list: null, k: -1, raf: 0, run: 0, hoch: false }; try { ZT.hoch = localStorage.getItem('mapZeitHoch') === '1'; } catch { /* egal */ }
+  const zeitIdx = key => { // „Name|Länge“ aus places.js oder [Länge, Breite]: vorhandener Ort in der Nähe, sonst neuer Punkt
+    ZT.idx ||= new Map(); const id = String(key); if (ZT.idx.has(id)) return ZT.idx.get(id); let i = -1;
+    if (typeof key === 'string') { const [n, lon] = key.split('|'); i = BM.places.findIndex(p => p[0] === n && String(p[2]).startsWith(lon)); }
+    else { let best = 1.5; BM.places.forEach((p, k) => { const d = Math.hypot((p[2] - key[0]) * 95, (p[3] - key[1]) * 111); if (d < best) { best = d; i = k; } }); if (i < 0) { i = BM.places.push(['', 'Fundort', key[0], key[1], [], '', []]) - 1; MP.byBook = null; MP.byChap = null; MP.pm = null; } }
+    ZT.idx.set(id, i); return i;
+  };
+  async function zeitLaden() {
+    if (ZT.list && ZT.lang === I18N.lang) return; const l = await window.__zeitStationen.liste();
+    l.forEach(s => { s.i = s.orte.map(o => { const i = zeitIdx(o.key); if (i >= 0) { o.n ||= (I18N.lang === 'he' && mapHe(BM.places[i])) || BM.places[i][0]; if (!BM.places[i][0]) BM.places[i][0] = o.n; } return i; }); });
+    ZT.list = l.filter(s => s.i.some(i => i >= 0)); ZT.lang = I18N.lang; zeitBau();
+  }
+  function zeitBau() {
+    const t = I18N.t.bind(I18N), b = host.$('#mapZeit'), L = ZT.list, secs = [...new Map(L.map((s, k) => [s.sec, { s, k }]).reverse()).values()].sort((a, c) => a.k - c.k);
+    b.innerHTML = `<div class="mzOben"><b aria-live="polite"></b><select aria-label="${host.esc(t('Zeit'))}">${secs.map(x => `<option value="${x.k}" data-s="${x.s.sec}">${host.esc(x.s.secName)}</option>`).join('')}</select><button type="button" data-z="hoch"></button><button type="button" data-z="x" title="${host.esc(t('Schließen'))}" aria-label="${host.esc(t('Schließen'))}">✕</button></div>
+      <div class="mzUnten"><button type="button" data-z="-1" title="${host.esc(t('Vorheriges Ereignis'))}" aria-label="${host.esc(t('Vorheriges Ereignis'))}">‹</button><span class="mzSpur"><input type="range" min="0" max="${L.length - 1}" step="1" dir="ltr" aria-label="${host.esc(t('Zeitleiste'))}">${secs.slice(1).map(x => `<i style="--p:${x.k / (L.length - 1)}"></i>`).join('')}</span><button type="button" data-z="1" title="${host.esc(t('Nächstes Ereignis'))}" aria-label="${host.esc(t('Nächstes Ereignis'))}">›</button><button type="button" data-z="lauf"></button></div><div class="mzListe">${L.map((s, k) => `${secs.some(x => x.k === k) ? `<h5>${host.esc(s.secName)}</h5>` : ''}<button type="button" data-k="${k}"><small>${host.esc(s.wann)}</small><span>${host.esc(s.name)}</span></button>`).join('')}</div>`;
+    b.querySelector('input').oninput = e => { zeitLauf(false); zeitGo(+e.target.value, false); };
+    b.querySelector('select').onchange = e => { zeitLauf(false); zeitGo(+e.target.value, true); };
+    b.onclick = e => { const l = e.target.closest('[data-k]'); if (l) { zeitLauf(false); zeitGo(+l.dataset.k, true); return; } const z = e.target.closest('[data-z]')?.dataset.z; if (!z) return; if (z === 'hoch') { ZT.hoch = !ZT.hoch; try { localStorage.setItem('mapZeitHoch', ZT.hoch ? '1' : '0'); } catch { /* egal */ } zeitForm(); zeitGo(ZT.k, false); } else if (z === 'x') { zeitAus(); mapRefresh(); } else if (z === 'lauf') zeitLauf(!ZT.run); else { zeitLauf(false); zeitGo(ZT.k + +z, true); } };
+    b.querySelector('.mzListe').onkeydown = e => { const n = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (!n) return; e.preventDefault(); zeitLauf(false); zeitGo(ZT.k + n, true); b.querySelector(`[data-k="${ZT.k}"]`).focus({ preventScroll: true }); };
+    zeitLauf(false); zeitForm();
+  }
+  // Leiste unter der Karte oder (nur bei genug Platz, wird gemerkt) senkrecht als Liste neben ihr
+  function zeitForm() {
+    const W = host.$('#mapWrap'), b = host.$('#mapZeit [data-z="hoch"]'); if (!b) return; const geht = !document.documentElement.classList.contains('handy') && W.clientWidth >= 620 && W.clientHeight >= 300, an = geht && ZT.hoch && !!MP.over?.zeit;
+    b.hidden = !geht; b.textContent = an ? '⬓' : '◨'; b.title = I18N.t(an ? 'Zeitleiste unter der Karte' : 'Zeitleiste senkrecht neben der Karte'); b.setAttribute('aria-label', b.title);
+    if (W.classList.contains('hoch') === an) return; W.classList.toggle('hoch', an); if (an) zeitRoll();
+  }
+  function zeitRoll() { const l = host.$('#mapZeit .mzListe'), x = l?.querySelector('.on'); if (x && l.clientHeight) l.scrollTop += x.getBoundingClientRect().top - l.getBoundingClientRect().top - l.clientHeight * 0.4; }
+  const zeitWeg = id => BR.find(r => r.id === id) || null;
+  function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
+    const s = ZT.list[ZT.k], px = [...s.i.filter(i => i >= 0).map(i => BM.places[i]).filter(mapInMap).map(mapPx), ...(MP.route ? MP.route.lines.flat().map(c => mapXY(c[0], c[1])) : [])];
+    const { d } = mapSize(); mapFitPts(px, (px.length > 1 ? 3 : 1.5) * d); mapClamp();
+  }
+  function zeitGo(k, sanft) {
+    k = Math.max(0, Math.min(ZT.list.length - 1, k)); const s = ZT.list[k], names = {}, set = new Set(); ZT.k = k; MP.jer = false; mapJerBtn();
+    ZT.list.forEach(x => { if (x.sec === s.sec && x !== s) x.i.forEach((i, n) => { if (i >= 0) names[i] ||= x.orte[n].n; }); }); s.i.forEach((i, n) => { if (i >= 0) { names[i] = s.orte[n].n; set.add(i); } });
+    const list = Object.keys(names).map(i => ({ i: +i, vs: [] })), label = `${s.wann} · ${s.name}`;
+    MP.over = { label, list, names, zeit: true }; MP.cur = list; MP.vsel = set; MP.vnum = 0; MP.sel = -1; MP.grp = null; if (MP.rul?.fromRoute) mapRulToggle(false); MP.route = zeitWeg(s.wege[0]); host.$('#mapRoute').value = MP.route ? MP.route.id : '';
+    zeitStand(); mapInfo(); host.$('#mapScroll').scrollTop = 0; cancelAnimationFrame(ZT.raf); if (!MP.ok) return;
+    const a = [MP.s, MP.tx, MP.ty]; zeitFit(); const z = [MP.s, MP.tx, MP.ty], fertig = () => { [MP.s, MP.tx, MP.ty] = z; MP.fit = z.slice(); mapDraw(); };
+    if (!sanft || matchMedia('(prefers-reduced-motion: reduce)').matches) { fertig(); return; }
+    const { w, h } = mapSize(), mx = [w / 2, h / 2], c = v => [(mx[0] - v[1]) / v[0], (mx[1] - v[2]) / v[0]], ca = c(a), cz = c(z); let t0 = 0; [MP.s, MP.tx, MP.ty] = a; MP.fit = null; // Kartenmitte und Zoom gleitend zum Ziel
+    const schritt = ts => { t0 ||= ts; const q = Math.min(1, (ts - t0) / 450), e = q < .5 ? 2 * q * q : 1 - (2 - 2 * q) ** 2 / 2; if (q >= 1 || !MP.over?.zeit) { if (MP.over?.zeit) fertig(); return; } const sc = a[0] * (z[0] / a[0]) ** e; MP.s = sc; MP.tx = mx[0] - (ca[0] + (cz[0] - ca[0]) * e) * sc; MP.ty = mx[1] - (ca[1] + (cz[1] - ca[1]) * e) * sc; mapDraw(); ZT.raf = requestAnimationFrame(schritt); };
+    ZT.raf = requestAnimationFrame(schritt);
+  }
+  // blasser Ort eines anderen Ereignisses derselben Zeit: dorthin springen (das nächstgelegene Ereignis an diesem Ort)
+  function zeitVon(i) { if (!MP.over?.zeit || MP.sel >= 0 || !MP.vsel || MP.vsel.has(i)) return null; const sec = ZT.list[ZT.k].sec; let best = null; ZT.list.forEach((s, k) => { if (s.sec === sec && s.i.includes(i) && (best == null || Math.abs(k - ZT.k) < Math.abs(best - ZT.k))) best = k; }); return best; }
+  function zeitInfo() {
+    const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fo = s.orte.filter(o => o.f).map(o => o.n), W = s.wege.map(zeitWeg).filter(Boolean);
+    return window.__zeitStationen.text(s.id) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
+      (W.length ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>${MP.route ? `<div class="sub rcred">${host.esc(t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle von Safran zugeordnet, ungefähr.'))}</div>` : ''}` : '');
+  }
+  function zeitStand() { // Leiste passend zum Zustand der Karte
+    const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); host.$('#mapZeitB').setAttribute('aria-pressed', String(on)); zeitForm(); if (!on) { zeitLauf(false); return; }
+    const k = ZT.list.findIndex(s => `${s.wann} · ${s.name}` === MP.over.label); if (k >= 0) ZT.k = k; const s = ZT.list[ZT.k];
+    b.querySelector('.mzOben b').innerHTML = `<span>${host.esc(s.wann)}</span> ${host.esc(s.name)}`; const r = b.querySelector('input'); r.value = ZT.k; r.setAttribute('aria-valuetext', MP.over.label); b.querySelector(`option[data-s="${s.sec}"]`).selected = true;
+    b.querySelector('[data-z="-1"]').disabled = !ZT.k; b.querySelector('[data-z="1"]').disabled = ZT.k === ZT.list.length - 1;
+    b.querySelectorAll('.mzListe .on').forEach(x => { x.classList.remove('on'); x.removeAttribute('aria-current'); }); const l = b.querySelector(`[data-k="${ZT.k}"]`); l.classList.add('on'); l.setAttribute('aria-current', 'true');
+    const q = l.parentElement.getBoundingClientRect(), y = l.getBoundingClientRect(); if (y.top < q.top + 30 || y.bottom > q.bottom - 30) zeitRoll();
+  }
+  function zeitLauf(on) { clearInterval(ZT.run); ZT.run = 0; if (on) ZT.run = setInterval(() => { if (ZT.k >= ZT.list.length - 1 || !MP.over?.zeit) zeitLauf(false); else if (MP.sel < 0) zeitGo(ZT.k + 1, true); }, 4000); const b = host.$('#mapZeit [data-z="lauf"]'); if (b) { b.textContent = on ? '⏸' : '▶'; b.title = I18N.t(on ? 'Anhalten' : 'Abspielen'); b.setAttribute('aria-label', b.title); } }
+  function zeitAus() { cancelAnimationFrame(ZT.raf); if (!MP.over?.zeit) { zeitLauf(false); return; } MP.over = null; MP.vsel = null; MP.route = null; zeitStand(); }
+  async function zeitAn(id) {
+    if (!BM) return; try { await zeitLaden(); } catch { return; } const c = window.__zeitStationen.hier();
+    id ||= c && window.__zeitStationen.zu(c.book, c.ch); const k = ZT.list.findIndex(s => s.id === id), offen = !host.$('#mapPanel').hidden;
+    if (offen) mapPush(); else { mapHistClear(); mapOpen(); } host.$('#mapOl').hidden = true;
+    requestAnimationFrame(() => requestAnimationFrame(() => zeitGo(k >= 0 ? k : Math.max(0, ZT.k), offen)));
+  }
+  window.__mapZeit = BM ? zeitAn : null;
   function mapOpen() {
-    if (!BM) return; host.$('#topicPanel').hidden = true; host.$('#outlinePanel').hidden = true; host.$('#mapPanel').hidden = false; host.$('#mapOl').hidden = true; mapLay(); mapElevLoad();
+    if (!BM) return; zeitAus(); host.$('#topicPanel').hidden = true; host.$('#outlinePanel').hidden = true; host.$('#mapPanel').hidden = false; host.$('#mapOl').hidden = true; mapLay(); mapElevLoad();
     if (!MP.img) { MP.img = new Image(); MP.img.onload = () => { MP.ok = true; mapFit(); mapDraw(); }; MP.img.src = 'map/relief.jpg'; }
     MP.cur = mapChapPlaces(); MP.sel = -1; MP.grp = null; MP.vsel = null; mapRouteFill(); requestAnimationFrame(() => { mapFit(); mapDraw(); mapInfo(); });
   }
@@ -852,6 +925,7 @@ window.LibraryMap = (() => {
     try { host.$('#mapBord').checked = localStorage.getItem('mapBord') === '1'; } catch { /* egal */ }
     host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapHistClear(); MP.jer = false; mapJerBtn(); mapOpen(); };
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
+    host.$('#mapZeitB').onclick = () => { if (MP.over?.zeit) { zeitAus(); mapRefresh(); } else zeitAn(); };
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
@@ -879,7 +953,7 @@ window.LibraryMap = (() => {
     host.$('#mapFold').onclick = () => { const off = !host.$('#mapPanel').classList.contains('mapOff'); LAY.fold = off; LAY.at = off ? MP.sel : -1; try { localStorage.setItem('mapFold', off ? '1' : '0'); } catch { /* egal */ } mapLay(); mapDraw(); };
     host.$('#mapFull').onclick = () => mapFull(!host.$('#mapPanel').classList.contains('mapFull'));
     host.$('#mapInfo').addEventListener('click', e => { if (e.target.closest('a[data-ref], .olr[data-ref], .evall, .plsearch, .mapText[data-text]')) mapFull(false); }); // Stelle öffnen: der Text soll zu sehen sein
-    new MutationObserver(() => { if (host.$('#mapPanel').hidden) mapFull(false); }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });
+    new MutationObserver(() => { if (host.$('#mapPanel').hidden) { mapFull(false); zeitLauf(false); } }).observe(host.$('#mapPanel'), { attributes: true, attributeFilter: ['hidden'] });
     host.$('#mapJerB').onclick = mapJerGo;
     host.$('#mapLegB').onclick = () => { const l = host.$('#mapLegend'); l.hidden = !l.hidden; host.$('#mapLegB').classList.toggle('on', !l.hidden); mapDraw(); };
     { const jb = host.$('#mapJer'), set = () => jb.classList.toggle('min', !!JER.opt.min); set(); jb.querySelector('b').onclick = () => { JER.opt.min = JER.opt.min ? 0 : 1; try { localStorage.setItem('jerOpt', JSON.stringify(JER.opt)); } catch { /* egal */ } set(); mapDraw(); }; } // Kasten der Jerusalem-Ebenen einklappbar
@@ -908,14 +982,14 @@ window.LibraryMap = (() => {
       drag(host.$('#mapSplit'), e2 => { if (wide()) setS(e2.clientX - P.getBoundingClientRect().left); else setH(e2.clientY - W.getBoundingClientRect().top); mapDrawSoon(); }, () => { try { if (wide()) { localStorage.setItem('mapSide', String(parseInt(P.style.getPropertyValue('--map-side')) || 0)); return; } localStorage.setItem('mapH2', String(parseInt(W.style.flex.split(' ')[2]) || 0)); } catch { /* egal */ } });
       host.$('#mapResize').addEventListener('dblclick', () => { setW(0); try { localStorage.removeItem('mapW'); } catch { /* egal */ } mapDraw(); });
       host.$('#mapSplit').addEventListener('dblclick', () => { const k = wide() ? (setS(0), 'mapSide') : (setH(0), 'mapH2'); try { localStorage.removeItem(k); } catch { /* egal */ } mapDraw(); });
-      if (window.ResizeObserver) { new ResizeObserver(() => { if (P.hidden) return; requestAnimationFrame(() => { if (!P.hidden && mapFitted()) mapFit(); mapDrawSoon(); }); }).observe(W); new ResizeObserver(() => requestAnimationFrame(mapLay)).observe(P); } }
+      if (window.ResizeObserver) { new ResizeObserver(() => { if (P.hidden) return; requestAnimationFrame(() => { zeitForm(); if (!P.hidden && mapFitted()) mapFit(); mapDrawSoon(); }); }).observe(W); new ResizeObserver(() => requestAnimationFrame(mapLay)).observe(P); } }
     if (!BR.length) host.$('#mapRoute').hidden = true;
     host.$('#mapRuler').addEventListener('mousemove', e => { const c = e.target.closest && e.target.closest('#mapRulProf'), R = MP.rul; if (!c || !R || !R.prof || !R.profX) return; const bx = c.getBoundingClientRect(), x = e.clientX - bx.left, tot = R.prof[R.prof.length - 1].km || 1, km = Math.max(0, Math.min(tot, (x - 34) / (bx.width - 38) * tot)); let k = R.prof.findIndex(p => p.km >= km); if (k < 0) k = R.prof.length - 1; mapProfDraw(k); mapDraw(); });
     host.$('#mapRuler').addEventListener('mouseleave', () => { const R = MP.rul; if (R && R.hov) { R.hov = null; mapProfDraw(null); mapDraw(); } });
     host.$('#mapRuler').addEventListener('click', e => { const x = e.target.dataset && e.target.dataset.x; if (x === 'undo' && MP.rul) MP.rul.pts.pop(); else if (x === 'clr' && MP.rul) MP.rul.pts = []; else return; MP.rul.cur = null; mapRulInfo(); mapDraw(); });
     cv.addEventListener('mousedown', e => { if (!(MP.rul && MP.rul.on)) cv.style.cursor = ''; host.$('#mapHint').style.display = 'none'; MP.drag = { x: e.clientX, y: e.clientY, tx: MP.tx, ty: MP.ty, moved: false }; cv.classList.add('drag'); });
     window.addEventListener('mousemove', e => { if (!MP.drag) return; const d = window.devicePixelRatio || 1; if (Math.abs(e.clientX - MP.drag.x) + Math.abs(e.clientY - MP.drag.y) > 3) MP.drag.moved = true; MP.tx = MP.drag.tx + (e.clientX - MP.drag.x) * d; MP.ty = MP.drag.ty + (e.clientY - MP.drag.y) * d; mapClamp(); mapDrawSoon(); });
-    window.addEventListener('mouseup', e => { if (!MP.drag) return; const mv = MP.drag.moved; MP.drag = null; cv.classList.remove('drag'); if (!mv && e.target === cv) { if (MP.rul && MP.rul.on) { const i = mapPick(e), [mx, my] = mc(e); let pt; if (i >= 0) { const [x, y] = mapPx(BM.places[i]); pt = [...mapLL(x, y), BM.places[i][0]]; } else pt = [...mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), null]; MP.rul.pts.push(pt); mapRulInfo(); mapDraw(); } else { const o = mapPickO(e, true)[0]; if (o && o.bub) mapBubble(o); else { if (!o) MP.grp = null; mapSelect(o ? o.i : -1, false); } } } });
+    window.addEventListener('mouseup', e => { if (!MP.drag) return; const mv = MP.drag.moved; MP.drag = null; cv.classList.remove('drag'); if (!mv && e.target === cv) { if (MP.rul && MP.rul.on) { const i = mapPick(e), [mx, my] = mc(e); let pt; if (i >= 0) { const [x, y] = mapPx(BM.places[i]); pt = [...mapLL(x, y), BM.places[i][0]]; } else pt = [...mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), null]; MP.rul.pts.push(pt); mapRulInfo(); mapDraw(); } else { const o = mapPickO(e, true)[0]; if (o && o.bub) mapBubble(o); else { if (!o) MP.grp = null; const z = o && zeitVon(o.i); if (z != null) zeitGo(z, true); else mapSelect(o ? o.i : -1, false); } } } });
     // Hinweis am Mauszeiger (Name, hebräisch, Typ, Zahl der Stellen); der Ort bekommt einen Ring, sein Chip in der Liste wird hervorgehoben
     const hovSet = i => { if (i === MP.hov) return; MP.hov = i; host.$$('#mapInfo .chip.hov').forEach(c => c.classList.remove('hov')); if (i >= 0) { const c = host.$(`#mapInfo .chip[data-i="${i}"]`); if (c) c.classList.add('hov'); } mapDrawSoon(); };
     cv.addEventListener('mousemove', e => { if (MP.drag) return;
@@ -933,6 +1007,7 @@ window.LibraryMap = (() => {
     host.$('#rOut').addEventListener('click', e => { if (host.$('#mapPanel').hidden || MP.over) return; const rw = e.target.closest('.row[data-l]'); if (!rw || (window.getSelection() + '').trim()) return; const v = +String(rw.dataset.l).split(':').pop(); if (v) mapVerseSet(v); });
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
+      const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
       const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }
       const rl = e.target.closest('[data-rl]'); if (rl && MP.route) { const ln = MP.route.lines[+rl.dataset.rl]; mapElevLoad(); MP.rul = { on: true, pts: ln.map(c => [c[0], c[1], null]), cur: null, fromRoute: true }; host.$('#mapRulB').classList.add('on'); host.$('#mapCv').style.cursor = 'crosshair'; mapRulInfo(); mapDraw(); return; }

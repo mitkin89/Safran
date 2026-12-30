@@ -60,7 +60,7 @@ function outlineItems(ranges, outlines) {
 const WEB = 'https://safran.talmud.de/safran/';
 const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
 const fromHash = h => { const m = /^#Zeitleiste(?:=([\w-]*))?$/i.exec(h || ''); return m && (m[1] || ''); }; // null: kein Link zur Zeitleiste
-function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, openPerson, openSage, current }) {
+function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, openTopic, openPerson, openSage, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -153,7 +153,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     const credit = pic && `<small>${pic.l ? esc(pic.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(pic.l)}">${m}</a>`) : esc(pic.q)} · <a class="anExt" data-url="${esc(pic.u)}">${esc(t('Quelle'))}</a></small>`;
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
     const src = x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
-    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><button type="button" class="zlTeil" data-teil="${esc(id)}" title="${esc(t('Link zu diesem Eintrag teilen'))}" aria-label="${esc(t('Link zu diesem Eintrag teilen'))}">${teilIcon()}</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
+    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><button type="button" class="zlTeil" data-teil="${esc(id)}" title="${esc(t('Link zu diesem Eintrag teilen'))}" aria-label="${esc(t('Link zu diesem Eintrag teilen'))}">${teilIcon()}</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${window.__mapZeit && kartenOrt(it) ? `<button type="button" data-station="${esc(id)}" title="${esc(t('Orte und Wege dieser Zeit auf der Karte'))}">🗺 ${esc(t('Karte'))}</button>` : ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
     a.scrollTop = 0; mark(id); place(); alle = false; return more(it);
   }
   // Gelehrte: Bachers Kapitel mit seinen Themen, Lehrer und Schüler (wer selbst in der Leiste steht, führt dorthin, sonst zu Bacher oder zum Thema)
@@ -224,7 +224,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
   function toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-    if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.cos) merken(!d.zu);
+    if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.station || d.cos) merken(!d.zu);
     if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
@@ -242,6 +242,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
     else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
     else if (d.ort) { dlg.close(); showPlace(+d.ort); }
+    else if (d.station) { dlg.close(); showStation(d.station); }
     else if (d.cos) { dlg.close(); showCos(d.cos); }
   }
   // In „Urim“: über dem Vers die Zeit des Kapitels, unter einem Bild der Weg zum Fund
@@ -274,7 +275,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
   }
   async function open(id) {
-    await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
+    await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {}), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE).catch(() => {})]);
     bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
     const m = !dlg.open && (!id || stand?.id === id) && stand; if (!dlg.open) dlg.showModal(); render();
     if (m && (id || m.link || m.kap === kapitel())) return zurueck(m); // sonst wurde inzwischen ein anderes Kapitel aufgeschlagen: dorthin
@@ -297,8 +298,23 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
         fund: f && { id: f[0], name: pick(f, 5), wann: era(f[4]), pos: `${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%` }, karte: !!V.ps[it[0]] };
     });
   }
+  // Zeitleiste auf der Karte (library-map.js): alle Ereignisse, Funde und Personen, denen ein Ort zugeordnet ist, der Zeit nach
+  const kartenOrt = (it, K = window.CHRONOLOGIE_KARTE || {}) => K[it[0]] || (it[1] === 'e' && it[11].p ? { o: [[it[11].p, '', '']] } : null);
+  async function stationen() {
+    await Promise.all([load(), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE)]);
+    return [...D.it, ...D.fu].filter(it => kartenOrt(it)).sort((a, b) => b[2] - a[2]).map(it => { const k = kartenOrt(it), s = D.sec.find(x => inSec(x, it)) || D.sec[0];
+      return { id: it[0], fund: it[1] === 'f', wann: era(it[4]), name: pick(it, 5), sec: s[0], secName: pick(s, 1), orte: k.o.map(o => ({ key: o[0], n: (L() === 'he' && o[3]) || o[de() ? 1 : 2], f: o[4] === 'f' })), wege: k.r || [] }; });
+  }
+  // Station, die zum offenen Kapitel passt
+  function stationZu(book, ch) { return forChapter(D.it.filter(it => kartenOrt(it)), book, ch)?.[0]; }
+  // Text unter der Karte: Bild, Erklärung, Stellen und wer damals regierte
+  function stationText(id) {
+    const it = byId.get(id), f = it[1] === 'f' ? it : D.fu.find(x => x[11].zu?.includes(id)), n = D.fu.indexOf(f), S = sameTime(D, it);
+    const wer = ['j', 'i', 'k', 'r', 'ho', 'ha', 'p', 'ge', 'g'].filter(k => S[k]).map(k => `<span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].slice(0, 4).map(x => `<button type="button" class="mzLink" data-zeit="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}`).join(' · ');
+    return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
+  }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, person, rabbi, vers, brief, karte };
+  return { open, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
 return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();

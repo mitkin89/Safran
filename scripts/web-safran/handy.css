@@ -155,3 +155,5 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 /* Leiste „4× auf dieser Seite“: gehört zum Text; liegt ein Blatt der Seitenleiste darüber, verschwindet sie und kommt danach wieder */
 .handy:not(.quer) body:has(aside.docked:not([hidden])) :is(#lemMarkStatus, #passageMarkStatus, #refMarkStatus) { display: none !important; }
 .handy #vfFilter { -webkit-user-select: text; user-select: text; } /* steht in der Kopfzeile, soll aber beschreibbar und markierbar bleiben */
+.handy #mapEb #mapZeitB { height: 40px; min-height: 0; font-size: 14px; } .handy #mapZeit button { width: 42px; height: 38px; font-size: 18px; } .handy #mapZeit select { height: 38px; font-size: 14px; } .handy #mapZeit .mzOben b { font-size: 14.5px; } .handy #mapInfo .mzLink { min-height: 0; min-width: 0; }
+.handy #mapWrap.zeit #mapZoomB button:is(#mapRulB, #mapJerB, #mapLegB) { display: none; } .handy #mapPanel #mapZeit select { max-width: 30%; }

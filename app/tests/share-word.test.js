@@ -16,3 +16,7 @@ test('Fremde Links: kein HTML, nichts Unbekanntes, kaputte Links werden abgewies
   assert.doesNotMatch(JSON.stringify(x.info.mishnah), /[<>&]/); for (const l of ['#Wort=', '#Wort=z:1', '#Wort=h:%3Cb%3E', '#Wort=h:%E0%A4%A', '#Genesis_1:1', '']) assert.equal(S.wordParse(l), null, l);
   assert.equal(S.wordParse('#Wort=h:1285&t=boese&c=%3Cx%3E').corpus, null); assert.equal(S.wordParse('#Wort=h:1285&t=boese').tab, 'card');
 });
+test('Einstiege von außen sind wirklich gesetzt, nicht im Kommentar verschwunden', () => {
+  const code = fs.readFileSync(path.join(__dirname, '../library.js'), 'utf8').split('\n').map(z => z.replace(/(^|[\s;])\/\/ .*$/, '')).join('\n');
+  for (const n of ['__zeitleiste', '__zeitPerson', '__zeitVers', '__zeitRabbi', '__zeitBrief', '__zeitKarte', '__zeitStationen', '__wortkarte']) assert.match(code, new RegExp('window\\.' + n + ' = '), n);
+});
