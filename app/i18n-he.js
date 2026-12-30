@@ -753,6 +753,8 @@ window.I18N_HE = {
 "einblenden": "הצגה",
 "ganz zeigen": "להציג הכול",
 "Reiche und ihre Gebiete zur Zeit des gewählten Ereignisses (nur mit ⏳ Zeit)": "ממלכות ושטחיהן בזמן האירוע הנבחר (רק עם ⏳ זמן)",
+"Gebiete": "שטחים",
+"Gebiete der Stämme und Reiche auf der Karte zeigen, auch ohne Zeitleiste": "הצגת נחלות השבטים ושטחי הממלכות במפה, גם בלי ציר הזמן",
 "Zur selben Zeit": "באותו זמן",
 "Was das Buch erzählt": "מה מספר הספר",
 "Alle {} zeigen": "להציג את כל ה־{}",

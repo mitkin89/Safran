@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, areas without the timeline:** the tribal areas and the realm of David and Solomon can now be switched on under ☰ Layers, and the map offers them while reading Josh 13–19, 2 Sam 8 and 10, 1 Kgs 4–5. The borders on the coast now follow the shore.
 - **Map, the march on Jerusalem:** a new theme sheet follows Isa 10:28–32 village by village. Theme sheets can now also be opened from the map while reading their chapter (1 Kgs 4, Judg 1, 1 Kgs 14, Isa 10). Migron of Isa 10:28 now lies north of Michmash (Tell el-Askar), as the text requires.
 - **Word card, dictionary articles:** the footnotes in Hamburger and other works now fold in and out as in the dictionary window and follow the same setting (click, all, off); before, they stood open in the running text.
 - **Map, tribal areas:** from the entry into the land to the last judges, ⏳ Time on the map now shows the areas of the tribes after Josh 13–19, with Simeon inside Judah, Manasseh on both sides of the Jordan and the later Dan in the north. Each name in the legend opens its passage.

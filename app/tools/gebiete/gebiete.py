@@ -1,18 +1,25 @@
 #!/usr/bin/env python3
 # Reiche und Grenzen je Zeit → map/gebiete.js. Aufruf in app/: python3 tools/gebiete/gebiete.py
 # Eigene, vereinfachte Linien: Sie laufen so, dass die Orte auf der Seite liegen, die die Literatur ihnen zuweist (Orte und Lagen: map/places.js). Keine Karte ist abgezeichnet.
-# Stand „David und Schlomo“: Zuordnung der Länder nach Tübinger Bibelatlas, Blatt B IV 5 (1985), und K. A. Kitchen, Reliability (2003), S. 101–102; 2 Sam 8; 1 Kön 4–5. Küste aus map/relief.jpg.
+# Stand „David und Schlomo“: Zuordnung der Länder nach Tübinger Bibelatlas, Blatt B IV 5 (1985), und K. A. Kitchen, Reliability (2003), S. 101–102; 2 Sam 8; 1 Kön 4–5. Küste aus map/hi.
 import json
 from PIL import Image
 B = dict(W0=24, N0=42, ppd=150, k=.84)
-im = Image.open('map/relief.jpg').convert('RGB'); W, H = im.size
-def meer(x, y): r, g, b = im.getpixel((x, y)); return b > r + 25 and b > g + 5
-def kueste(la0, la1, n):  # Punkte der Küste von Nord nach Süd (oder umgekehrt), knapp auf dem Land
-    out = []
+# Küste aus dem feinen Relief (map/hi, Stufe 1: 1200 Punkte je Grad); fehlende Kacheln sind Meer
+import os
+HI = json.loads(open('map/hi/meta.js', encoding='utf8').read().split('window.BMAPHI =')[1].strip().rstrip(';')); F = HI['lv'][1]['f']; KA = {}
+def land(x, y):
+    k = (x // HI['ts'], y // HI['ts'])
+    if k not in KA: p = f'map/hi/1/{k[0]}_{k[1]}.jpg'; KA[k] = Image.open(p).convert('RGB').load() if os.path.exists(p) else None
+    if not KA[k]: return False
+    try: r, g, b = KA[k][x % HI['ts'], y % HI['ts']]
+    except IndexError: return False
+    return not (b > r + 25 and b > g + 5)
+def kueste(la0, la1, n):  # Punkte der Küste von Nord nach Süd (oder umgekehrt), etwa 200 m vor dem Strand, damit Hafenorte im Land liegen
+    out = []; n *= 3
     for i in range(n + 1):
-        la = la0 + (la1 - la0) * i / n; y = int((B['N0'] - la) * B['ppd']); x = int((36.6 - B['W0']) * B['ppd'] * B['k'])
-        xs = [x0 for x0 in range(int((33.9 - B['W0']) * B['ppd'] * B['k']), x) if all(meer(x0 - d, y) for d in range(1, 7)) and not any(meer(x0 + d, y) for d in range(0, 5))]
-        if xs: out.append([round(B['W0'] + (xs[0] - 1) / (B['ppd'] * B['k']), 3), round(la, 3)])
+        la = la0 + (la1 - la0) * i / n; y = round(((B['N0'] - la) * B['ppd'] - HI['y0']) * F)
+        x = next(x for x in range(0, HI['lv'][1]['w'] - 40) if all(land(x + d, y) for d in range(0, 24, 2))); out.append([round(B['W0'] + (HI['x0'] + (x - 2) / F) / (B['ppd'] * B['k']), 3), round(la, 3)])
     return out
 def glatt(p, n=2):  # Chaikin, Enden bleiben
     for _ in range(n): p = [p[0]] + [q for a, b in zip(p, p[1:]) for q in ([a[0]*.75+b[0]*.25, a[1]*.75+b[1]*.25], [a[0]*.25+b[0]*.75, a[1]*.25+b[1]*.75])] + [p[-1]]
@@ -40,7 +47,7 @@ def flaeche(*n):
     out = []
     for x in n: p = L[x[1:]][::-1] if x[0] == '-' else L[x]; out += p[1:] if out else p
     return [[round(a, 3), round(b, 3)] for a, b in out]
-G = [dict(id='david-schlomo', von=1003.5, bis=931, auch=['david'], wann=['um 1000–931 v.', 'c. 1000–931 BCE', 'בערך 1000–931 לפנה״ס'],
+G = [dict(id='david-schlomo', name=['Reich Davids und Schlomos', 'Realm of David and Solomon', 'ממלכת דוד ושלמה'], lesen={'II Samuel': [8, 10], 'I Kings': [4, 5]}, von=1003.5, bis=931, auch=['david'], wann=['um 1000–931 v.', 'c. 1000–931 BCE', 'בערך 1000–931 לפנה״ס'],
   t=['David verbindet Jehuda und Israel, unterwirft die Nachbarn im Osten und setzt in Damaskus Statthalter ein. Unter Schlomo gehen Edom und Damaskus zum Teil wieder verloren (1 Kön 11,14–25). Dor, Megiddo, Bet-Schean und Geser waren kanaanäische Städte innerhalb des Landes.',
      'David joins Judah and Israel, subdues the neighbours in the east and puts governors in Damascus. Under Solomon, Edom and Damascus are partly lost again (1 Kgs 11:14–25). Dor, Megiddo, Beth-shean and Gezer were Canaanite cities inside the land.'],
   u=['Der Umfang ist umstritten: Andere Forscher, etwa Finkelstein und Sergi, halten das Reich für viel kleiner.', 'The extent is disputed: other scholars, such as Finkelstein and Sergi, think the kingdom was much smaller.'],
@@ -76,7 +83,7 @@ for k, v in Z.items(): L['z' + k] = glatt(v)
 L.update(zkJ=kJ, zkD=kD, zkM=kM, zkA=kA2, zkE=kE)
 def fl(t): return flaeche(*[('-z' + x[1:]) if x[0] == '-' else 'z' + x for x in t.split()])
 def stamm(c, n, m, r, p, **k): return dict(a='z', c=c, n=n, m=m, r=r, p=fl(p), **k)
-G.insert(0, dict(id='staemme', von=1215, bis=1045, auch=[], titel=['Stammesgebiete', 'Tribal areas'], wann=['Jos 13–19', 'Josh 13–19', 'יהושע יג–יט'],
+G.insert(0, dict(id='staemme', name=['Stammesgebiete', 'Tribal areas', 'נחלות השבטים'], lesen={'Joshua': [13, 14, 15, 16, 17, 18, 19]}, von=1215, bis=1045, auch=[], titel=['Stammesgebiete', 'Tribal areas'], wann=['Jos 13–19', 'Josh 13–19', 'יהושע יג–יט'],
   t=['So teilt das Buch Jehoschua das Land zu. Es ist der Anspruch, nicht der Besitz: Vieles ist noch nicht erobert (Jos 13,1–6; Ri 1). Schimon wohnt mitten in Jehuda (Jos 19,9). Menasche hat Land auf beiden Seiten des Jordans. Dan verliert sein Gebiet und zieht in den Norden (Jos 19,47; Ri 18). Levi bekommt kein Land, sondern Städte (Jos 21).',
      'This is how the book of Joshua allots the land. It is the claim, not the possession: much is not yet conquered (Josh 13:1–6; Judg 1). Simeon lives within Judah (Josh 19:9). Manasseh has land on both sides of the Jordan. Dan loses its area and moves north (Josh 19:47; Judg 18). Levi receives no land, but cities (Josh 21).'],
   u=['Die Linien sind ungefähr. Genau beschreibt der Text nur die Grenzen von Jehuda und Binjamin. Bei Jissachar, Dan und Schimon nennt er nur Orte. Einige Orte stehen bei zwei Stämmen, zum Beispiel Ekron und Kirjat-Jearim.', 'The lines are approximate. The text describes only the borders of Judah and Benjamin in detail. For Issachar, Dan and Simeon it only lists places. Some places are named for two tribes, for example Ekron and Kiriath-jearim.'],
