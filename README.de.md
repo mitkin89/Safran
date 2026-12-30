@@ -26,7 +26,7 @@
 
 [![1 Samuel 17 in Safran: links der hebräische Text mit Zunz’ Übersetzung, rechts der Kommentar Urim mit einem Foto des Tals Ela.](screenshots/2.11/urim.de.webp)](https://safran.talmud.de)
 
-<p align="center"><sub>1 Samuel 17, David und Goliat: Text und Übersetzung, daneben <b>Urim</b>, ein Kommentar zu jedem Vers mit Bildern, Karten und Schlagworten. <i>Urim ist ein KI-Entwurf: mit KI geschrieben und geprüft, noch nicht von einem Menschen redigiert.</i> Foto des Tals Ela: Davidbena, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, zugeschnitten.</sub></p>
+<p align="center"><sub>1 Samuel 17, David und Goliat: Text und Übersetzung, daneben <b>Urim</b>, ein Kommentar zu jedem Vers mit Bildern, Karten und Schlagworten. <i>Urim ist mit KI aus Büchern zusammengestellt und geprüft, noch nicht von einem Menschen redigiert.</i> Foto des Tals Ela: Davidbena, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, zugeschnitten.</sub></p>
 
 ## Was kann Safran?
 
@@ -50,7 +50,7 @@
 <td width="50%" valign="top"><a href="screenshots/2.11/lexicon.de.webp"><img src="screenshots/2.11/lexicon.de.webp" alt="Artikel „Sabbatlampe“ aus dem Jüdischen Lexikon mit Abbildung"></a><br><sub><b>Lexika mit Bildern</b> – „Sabbatlampe“ im <i>Jüdischen Lexikon</i></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="screenshots/2.11/tummim.de.webp"><img src="screenshots/2.11/tummim.de.webp" alt="Tummim zu Genesis 1,1 mit Abschnitten für Anfänger und Fortgeschrittene"></a><br><sub><b>Tummim (KI-Entwurf)</b> – Wörter und Grammatik zu Genesis 1,1</sub></td>
+<td width="50%" valign="top"><a href="screenshots/2.11/tummim.de.webp"><img src="screenshots/2.11/tummim.de.webp" alt="Tummim zu Genesis 1,1 mit Abschnitten für Anfänger und Fortgeschrittene"></a><br><sub><b>Tummim (KI aus Büchern)</b> – Wörter und Grammatik zu Genesis 1,1</sub></td>
 <td width="50%" valign="top"><a href="screenshots/2.11/search.de.webp"><img src="screenshots/2.11/search.de.webp" alt="Suche nach der Grundform חסד im Tanach"></a><br><sub><b>Suche</b> – ein Wort in allen gebeugten Formen, hier חסד</sub></td>
 </tr>
 </table>
@@ -58,7 +58,7 @@
 ## Neu in 2.11
 
 - ✨ **Urim.** Ein deutscher Kommentar Vers für Vers zur Tora, zu Jehoschua bis 2 Könige, Jeschajahu und Jirmejahu: was moderne und klassische Ausleger sagen, jede Deutung mit Namen, dazu über 670 Bilder, Karten und Schlagworte. *Mit KI erstellt und geprüft, noch nicht von einem Menschen redigiert.*
-- 🔤 **Tummim.** Wörter und Grammatik zu Genesis, Exodus und Leviticus, für Anfänger, Fortgeschrittene und Profis. *Ebenfalls ein KI-Entwurf.*
+- 🔤 **Tummim.** Wörter und Grammatik zu Genesis, Exodus und Leviticus, für Anfänger, Fortgeschrittene und Profis. *Ebenfalls mit KI aus Büchern zusammengestellt.*
 - 📖 **Zwei große Lexika.** Die *Encyclopaedia Judaica* (1928–1934, Aach–Lyra) und das *Jüdische Lexikon* (1927–1930) mit über 2600 Abbildungen, direkt vom Wort im Text aus erreichbar.
 - 🧩 **Mehr Wort für Wort.** Targum Jonathan zu allen Propheten, Jerusalemer Talmud (Seder Seraim, englisch), Midrasch Rabba zu Genesis bis Leviticus, Mechilta und Apokryphen; dazu Goldschmidts Talmud an über 18 000 Stellen berichtigt.
 

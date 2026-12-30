@@ -1548,6 +1548,7 @@
   // Eine Stelle in einem anderen Buch öffnet erst dessen Anfang und dann die Stelle: der Zwischenschritt kommt nicht in den Verlauf,
   // damit „Zurück“ direkt zur vorigen Stelle führt (z. B. ↗ bei Ähnliche Kapitel: Jes 53 → Ps 51 → zurück zu Jes 53).
   async function jumpTo(q, inNewTab = false) {
+    if (typeof q === 'string') q = window.OwnNames.real(q); // angezeigter Name von Urim/Tummim
     const nav0 = view && view.nav, pos0 = nav0 ? nav0.pos : -1;
     const ok = await jumpToRef(q, inNewTab);
     const nav = view && view.nav;
@@ -1590,6 +1591,7 @@
     return m[1] + ' (Lieberman) ' + (to || (m[3] ? m[2] + ':' + m[3] : m[2]));
   }
   async function jumpToRef(q, inNewTab = false) {
+    if (typeof q === 'string') q = window.OwnNames.real(q);
     q = await toseftaVilnaRef(q);
     const q0 = q;
     // dreistufige Stelle „Titel 1:2:5“ (Band:Kapitel:Absatz, Buch:Kapitel:Abschnitt): Abschnitt [1, 2] öffnen, Zeile 5
@@ -3148,7 +3150,7 @@
     const go = how => () => { if (!how) navigationUI.navRemember(a); jumpTo(ref, how).then(ok => ok || !alt ? ok : jumpTo(alt, how)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); };
     const items = [{ title: full }, { icon: 'open', label: 'Öffnen', fn: go(false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: go(true) }, { icon: 'tabs', label: I18N.t('Im Hintergrund öffnen'), fn: go('bg') }];
     if (!IS_PANE2 && !document.documentElement.classList.contains('handy')) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
-    items.push({ sep: true }, { icon: 'copy', label: I18N.t('Stellenangabe kopieren'), fn: () => navigator.clipboard.writeText(full).catch(() => {}) });
+    items.push({ sep: true }, { icon: 'copy', label: I18N.t('Stellenangabe kopieren'), fn: () => navigator.clipboard.writeText(window.OwnNames.show(full)).catch(() => {}) });
     if (sel) items.push({ icon: 'copy', label: I18N.t('Markierten Text kopieren'), fn: () => navigator.clipboard.writeText(sel).catch(() => {}) });
     ctxShow(e, items);
   }, true);

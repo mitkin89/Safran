@@ -46,7 +46,8 @@ window.LibraryShare = (() => {
       let s = el.closest('.cmtSegment'), l = null; while (s && l == null) { s = s.previousElementSibling; if (s?.classList.contains('cvn')) l = s.dataset.l; }
       return host.refOf(l ?? host.row);
     }
-    const label = (c, ref) => t('{} zu {}', host.dispName(nameOf(c)), ref);
+    const shown = s => window.OwnNames ? window.OwnNames.show(s) : s;
+    const label = (c, ref) => shown(t('{} zu {}', host.dispName(nameOf(c)), ref));
     const source = (c, seg) => { const b = seg?.querySelector('.cmtNote'), v = b && !own(nameOf(c)) ? host.versionTitle(b.dataset.rel) : ''; return v ? `, ${v.replace(/\s*\[[a-z]{2}\]$/, '')}` : ''; };
     const linkOf = (ref, x) => window.__teilen ? window.__teilen.url(ref, x) : own(x.k + ' ') ? WEB + hash(ref, x) : '';
     const write = (text, done) => navigator.clipboard.writeText(text).then(() => done?.(), () => {});

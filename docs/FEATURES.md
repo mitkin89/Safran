@@ -71,9 +71,9 @@ The short version is in the [README](../README.md). This page lists everything, 
 - Where Sefaria's links have a gap, the entry is taken from the commentary text you downloaded.
 - Resizable (drag the edge, double-click resets) with A−/A+ text size, both remembered. Cmd+F also searches inside the panel.
 
-## Urim and Tummim (AI drafts, in German)
+## Urim and Tummim (compiled from books with AI, in German)
 
-Both are commentaries of Safran's own, written with AI and checked against the sources by further AI passes, **not yet edited by a person**; their names say *KI-Entwurf*. Sources and text versions: [SOURCES.md](../app/SOURCES.md).
+Both are commentaries of Safran's own, compiled from published commentaries and grammars with AI and checked against the sources by further AI passes, **not yet edited by a person**; Safran shows them as *KI aus Büchern* (AI, from books), while files and links keep the older name *KI-Entwurf*. Sources and text versions: [SOURCES.md](../app/SOURCES.md).
 
 - **Urim** reports what mainly modern, but also classical, commentators say on every verse of the Torah, Joshua to 2 Kings, Isaiah and Jeremiah, in its own words and with every interpretation named. Main points and sub-points are set apart; Hebrew words stand in Hebrew script; Bible, Mishnah, Talmud and Midrash references open on click.
 - **Sources on hover:** rest the pointer on a commentator's name (on a phone, tap it) to see which work the interpretation comes from.

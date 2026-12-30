@@ -45,7 +45,7 @@ function bars() {
   const cur = listOpen() ? 'books' : { search: 'search', dict: 'dict', notes: 'more' }[tab()] || 'read'; for (const b of nav.children) b.setAttribute('aria-current', String(b.dataset.h === cur));
   if (vers) grip.querySelector('b').textContent = `${name}${/\d$/.test(name) ? (lang() === 'de' ? ',' : ':') : ' '}${vers}`; else grip.querySelector('b').textContent = name;
 }
-const book = () => $('#rTitle')?.firstChild?.textContent.trim() || '';
+const book = () => window.OwnNames.real($('#rTitle')?.firstChild?.textContent.trim() || '');
 const deName = b => String(window.Refs?.deNames?.(b) || b).split(' / ')[0];
 // Tanach fürs Stellenblatt: [Titel, Kapitelzahl, hebräischer Name]
 const TANACH = { tora: [['Genesis', 50, 'בראשית'], ['Exodus', 40, 'שמות'], ['Leviticus', 27, 'ויקרא'], ['Numbers', 36, 'במדבר'], ['Deuteronomy', 34, 'דברים']],
