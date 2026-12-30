@@ -703,6 +703,7 @@ window.I18N_HE = {
 "Du hast die neueste Version ({}).": "יש לך את הגרסה העדכנית ({}).",
 "Update-Suche fehlgeschlagen: {}": "בדיקת העדכונים נכשלה: {}",
 "Zuletzt geöffnet": "נפתחו לאחרונה",
+"Zuletzt gesucht": "חיפושים אחרונים",
 "Ein-/ausklappen": "פתיחה/סגירה",
 "Liste leeren": "ניקוי הרשימה",
 "Liste „Zuletzt geöffnet“ leeren": "ניקוי הרשימה „נפתחו לאחרונה“",

@@ -1683,6 +1683,7 @@
     q = String(q || '').trim();
     if (!q || !/\p{L}/u.test(q)) return false;
     const he = /[֐-׿]/.test(q);
+    searchUI.remember(q, titles);
     saveScroll();
     const nv = { group: null, sres: { q, he, limit: 300, html: null, params: { query: q, extra: [], distance: -1, ordered: false, fuzzy: false, prefix: false, kinds: he ? ['he'] : ['de', 'en'], categories: [], titles: titles || [...linksUI.TANAKH_BOOKS], wlc: true, lemma: he } } };
     if (view && !view.group && tabs[tabIdx] === view) tabs[tabIdx] = nv; // „Neuer Tab“ oder alte Suche wird ersetzt
@@ -1844,11 +1845,13 @@
     const split0 = v => { const m = v.match(/^(.*?)(\s*(?:\b(?:daf|kapitel|chapter|kap)\s*)?\d.*)?$/i); return { book: (m[1] || '').trim(), rest: m[2] || '' }; };
     const show = () => {
       if (input.id === 'jump' && input.dataset.start && input.value.trim() === input.dataset.start) { // nur angeklickt: zuletzt geöffnete Stellen
-        const hist = (navigationUI.history || []).filter(h => groupsByKey.has(h.key)).slice(0, 10);
-        list = hist.map(h => ({ hist: h }));
+        const recent = searchUI.recent().slice(0, 8); // darunter die letzten Suchbegriffe
+        const hist = (navigationUI.history || []).filter(h => groupsByKey.has(h.key)).slice(0, recent.length ? 8 : 10);
+        list = [...hist.map(h => ({ hist: h })), ...recent.map(r => ({ recent: r }))];
         if (!list.length) { hide(); return; }
         sel = -1;
-        suggEl.innerHTML = `<div class="sh">${esc(I18N.t('Zuletzt geöffnet'))}</div>` + list.map((g, i) => `<div class="si" data-i="${i}">↺ ${esc(g.hist.title)}${deNames(g.hist.title) ? ` <small>(${esc(deNames(g.hist.title))})</small>` : ''}<span class="muted">${esc(g.hist.label)}${g.hist.row ? ' · ' + esc(g.hist.row) : ''}</span></div>`).join('');
+        suggEl.innerHTML = (hist.length ? `<div class="sh">${esc(I18N.t('Zuletzt geöffnet'))}</div>` : '') + list.slice(0, hist.length).map((g, i) => `<div class="si" data-i="${i}">↺ ${esc(g.hist.title)}${deNames(g.hist.title) ? ` <small>(${esc(deNames(g.hist.title))})</small>` : ''}<span class="muted">${esc(g.hist.label)}${g.hist.row ? ' · ' + esc(g.hist.row) : ''}</span></div>`).join('')
+          + (recent.length ? `<div class="sh">${esc(I18N.t('Zuletzt gesucht'))}</div><div class="sq">${recent.map((r, i) => `<div class="si" data-i="${hist.length + i}" title="${esc(r.title)}">🔍 <span dir="auto">${esc(r.q)}</span></div>`).join('')}</div>` : '');
         place(); return;
       }
       const { book, rest } = split(input.value);
@@ -1879,6 +1882,11 @@
     const pick = i => {
       const g = list[i]; if (!g) return;
       if (g.hist) { hide(); const grp = groupsByKey.get(g.hist.key); if (grp) openGroup(grp, { sectionPath: JSON.parse(g.hist.sk), rowLabel: g.hist.row || undefined }); input.blur(); return; }
+      if (g.recent) { // aus dem Sprungfeld gesucht: wieder als Trefferliste; aus dem Reiter „Suche“: dort mit denselben Einstellungen
+        const e = g.recent.entry; hide(); input.blur();
+        if (e.jump) jumpSearch(g.recent.q, e.titles || null); else { showTab('search'); searchUI.runEntry(e); }
+        return;
+      }
       if (g.act) { hide(); input.classList.remove('bad'); input.blur(); g.run(); return; }
       if (g.search) { hide(); const ok = jumpSearch(g.search); input.classList.toggle('bad', !ok); if (ok && input.id === 'jump') input.dispatchEvent(new Event('blur')); return; }
       if (g.parasha) { input.value = g.parasha.name; hide(); input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); return; }

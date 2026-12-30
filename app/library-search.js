@@ -587,6 +587,8 @@ window.LibrarySearch = (() => {
       $('#sConcordanceCross').checked = previous.unified ? !!previous.cx : previous.cc ? previous.cx !== false : false;
       sRefresh();
     }
+    // Suche aus dem Sprungfeld merken (jump) – sie steht dann auch unter „Letzte Suchen“
+    function remember(q, titles) { syncSS(); sRecent = [{ q, jump: 1, ...(titles ? { titles } : {}) }, ...sRecent.filter(x => sEntQ(x) !== q)].slice(0, 30); lsSet('searchRecent', sRecent); renderSearchSaved(); }
     const manualFind = () => {
       const q = $('#sq').value.trim();
       if (q) { syncSS(); sRecent = [sEntNow(), ...sRecent.filter(x => sEntQ(x) !== q)].slice(0, 30); lsSet('searchRecent', sRecent); }
@@ -669,6 +671,9 @@ window.LibrarySearch = (() => {
       },
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,
+      remember,
+      recent: () => { syncSS(); return sRecent.filter(e => sEntQ(e)).map(e => ({ q: sEntQ(e), title: e.jump ? (e.titles ? e.titles.join(', ') : I18N.t('im Tanach')) : [I18N.t('Suche'), sEntTitle(e)].filter(Boolean).join(' · '), entry: e })); },
+      runEntry(e) { sEntApply(e); renderSearchSaved(); runSearch(); },
       selectedDicts: () => [...sDicts],
       clearSelection() { sCats.clear(); sTitles.clear(); sDicts.clear(); renderSCats(true); },
       // angekreuzte Bücher (ausdrücklich oder über eine Kategorie), als Titelliste

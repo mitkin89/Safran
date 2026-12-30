@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Book field at the top left:** below the recently opened places it also lists your last search terms; a click repeats the search. Searches started from this field are now remembered under “Recent searches” as well.
 - **Word card, translations:** the chosen version is now filled in colour and clearly stands out; the gold frames of the ancient versions are fainter.
 - **“Questions” tab:** the switch between the whole chapter and the selected verse now sits in the header next to ✕, as in the Masora and Comments tabs. “Abarbanel: all” moved to the buttons below.
 - **Copying from the reader:** the symbols in the left margin are no longer selected or copied. Several verses are copied one below the other with their verse numbers. If more than one column is marked, the right-click menu offers each column on its own or all together.
