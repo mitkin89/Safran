@@ -1522,6 +1522,8 @@
     "Link zur Zeitleiste teilen": "Share a link to the timeline",
 "Link zu diesem Eintrag teilen": "Share a link to this entry",
 "Link kopiert": "Link copied",
+"In der Zeitleiste suchen": "Search the timeline",
+"Name, Ereignis oder Jahr …": "Name, event or year …",
 "Link zu dieser Wortkarte oder Tabelle teilen": "Share a link to this word card or table",
 "Link": "Link",
 "Gelehrtenkarte": "Sage card",

@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Timeline, search:** Cmd/Ctrl+F or the magnifier finds names, events and years in German, English and Hebrew, then words in the explanations; Enter goes to the next hit.
+- **Timeline, more events:** 29 events fill long stretches without an entry, from the fall of Judah Maccabee to the Leningrad Codex.
 - **Word card, sharing:** a share button for the word card, the table of all forms and the concordance. The link opens the same word with the same tab, the same texts (Tanakh, Mishnah, Talmud …) and the chosen translation.
 - **Timeline on the phone:** names are no longer cut off; they wrap, are shortened (*Zemach b. Paltoi*) or show just the first name where a reign was brief. The header takes far less room, the columns are narrower, and the note on sources is now at the end.
 - **Timeline, persons:** the details of a biblical person now also give a short description, the family (parents, siblings, spouses and children), the passages by book, and the routes on the map. Relatives who are in the timeline themselves (in bold) lead there, the others to their person card.

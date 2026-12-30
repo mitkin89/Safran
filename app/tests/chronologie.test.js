@@ -123,3 +123,6 @@ test('Karte: Orte und Wege der Zeitleiste gibt es wirklich, Fundorte nur bei Fun
     for (const r of k.r || []) assert.ok(wege.has(r), `${id}: Weg ${r}`);
   }
 });
+test('Neue Abschnitte: keine Strecke von mehr als 60 Jahren ohne Ereignis ab den Makkabäern, bis zu den Geonim', () => {
+  const l = D.it.filter(x => x[1] === 'e' && x[2] <= 167).map(x => x[2]).sort((a, b) => b - a); for (let i = 1; i < l.length; i++) assert.ok(l[i - 1] - l[i] <= 60, `${l[i - 1]} bis ${l[i]}`);
+});

@@ -75,9 +75,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
+    const f = dlg.querySelector('.zlFind input'); f.addEventListener('input', () => { suche(f.value); if (treffer.length) zuTreffer(0); });
+    f.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (treffer.length) zuTreffer(ti + (e.shiftKey ? -1 : 1), true); } else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); findZu(); } });
+    dlg.addEventListener('cancel', e => { if (document.activeElement === f) { e.preventDefault(); findZu(); } }); // Esc schließt zuerst die Suche
     if (matchMedia('(hover: hover)').matches) { // Maus über einem Fund: das ganze Bild größer daneben
       dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
       dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
@@ -103,6 +106,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').dir = 'auto'; dlg.querySelector('.zlSrc').textContent = t('Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr');
+    { const mac = /Mac/.test(navigator.platform), l = dlg.querySelector('.zlLupeB'), f = dlg.querySelector('.zlFind input'); l.textContent = '🔍'; l.title = t('In der Zeitleiste suchen') + ` (${mac ? 'Cmd' : 'Strg'}+F)`; l.setAttribute('aria-label', l.title); f.placeholder = t('Name, Ereignis oder Jahr …'); f.setAttribute('aria-label', t('In der Zeitleiste suchen')); }
     { const b = dlg.querySelector('.zlHead .zlTeil'); b.innerHTML = teilIcon(); b.title = t('Link zur Zeitleiste teilen'); b.setAttribute('aria-label', b.title); }
     dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
     // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
@@ -126,7 +130,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? `minmax(${wMin}px,var(--zlB))` : c.w).join(' ')} minmax(${evMin}px,1fr)`;
       return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : to < 0 ? `${Math.max(1, -from)}–${-to} n.` : `${from}–${Math.max(1, to)}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(kurz(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
     }).join('') + `<p class="zlEnd muted zlSrcH">${esc(dlg.querySelector('.zlSrc').textContent)}</p><p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
-    fit(); place(); if (sel) mark(sel);
+    fit(); place(); if (sel) mark(sel); if (treffer.length) malTreffer();
   }
   // Ereignisse stehen auf der Höhe ihres Jahres; wo es eng wird, rücken sie nach unten, und ein Strich zeigt auf das Jahr
   // Namen brechen um, statt abgeschnitten zu werden: so viele ganze Zeilen, wie der Balken fasst; reicht es nicht auch für die Jahre, bleiben die weg (sie stehen im Detailblatt)
@@ -146,6 +150,24 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       const h = parseFloat(g.style.height); if (end > h) g.style.height = end + 'px';
     }
   }
+  // Suche (Cmd/Strg+F oder Lupe): Namen und Jahre in allen drei Sprachen, danach die Erklärungen; ↵ zum nächsten Treffer, auch in ausgeblendeten Spalten
+  let treffer = [], ti = -1;
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7'’ʾʿ]/g, '').replace(/ß/g, 'ss');
+  function suchListe(q, liste = [...D.it, ...D.fu]) {
+    const w = norm(q).split(/\s+/).filter(Boolean); if (!w.length) return []; const all = s => w.every(x => s.includes(x)), seen = new Set(), A = [], B = [];
+    for (const it of liste.slice().sort((a, b) => b[2] - a[2])) { const n = norm([it[4], it[5], it[6], it[7]].join(' ')), k = it[1] + bare(it[5]) + it[4]; if (seen.has(k)) continue; if (all(n)) { A.push(it[0]); seen.add(k); } else if (all(n + ' ' + norm(it[9] + ' ' + it[10]))) { B.push(it[0]); seen.add(k); } }
+    return [...A, ...B];
+  }
+  function malTreffer() { const S = new Set(treffer); for (const x of dlg.querySelectorAll('.zlScroll [data-id]')) x.classList.toggle('treffer', S.has(x.dataset.id)); }
+  function suche(q) { treffer = suchListe(q); ti = -1; malTreffer(); dlg.querySelector('.zlFind output').textContent = q.trim() ? (treffer.length ? `1/${treffer.length}` : t('keine Treffer')) : ''; }
+  function zuTreffer(i, auf) { // auf: auch das Detailblatt zeigen (↵ und Pfeile), beim Tippen nur hinrollen
+    ti = (i + treffer.length) % treffer.length; const id = treffer[ti], x = byId.get(id); if (hidden.has(x[1])) toggle(x[1]);
+    dlg.querySelector('.zlFind output').textContent = `${ti + 1}/${treffer.length}`; if (auf) info(id); else mark(id); malTreffer();
+    scrollTo(dlg.querySelector(`.zlScroll [data-id="${id}"]`), box().clientHeight * (auf && innerWidth < 720 ? 0.15 : 0.3));
+  }
+  function find() { const f = dlg.querySelector('.zlFind'), i = f.querySelector('input'); f.hidden = false; i.focus(); i.select(); if (i.value) suche(i.value); }
+  function findZu() { const f = dlg.querySelector('.zlFind'); f.hidden = true; treffer = []; ti = -1; malTreffer(); box().focus({ preventScroll: true }); }
+  document.addEventListener('keydown', e => { if (dlg?.open && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f') { e.preventDefault(); e.stopImmediatePropagation(); find(); } }, true);
   function mark(id) { sel = id; for (const x of dlg.querySelectorAll('[data-id]')) x.classList.toggle('on', x.dataset.id === id); }
   function info(id) {
     const it = byId.get(id), x = it[11], a = dlg.querySelector('.zlInfo'), he = it[7], first = it[8][0], ort = x.p ? placeIndex(x.p) : null;
@@ -244,6 +266,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
+    else if (d.find) { if (d.find === 'auf') find(); else if (d.find === 'zu') findZu(); else if (treffer.length) zuTreffer(ti + +d.find, true); }
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
     else if (d.lane) toggle(d.lane);
     else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
@@ -332,7 +355,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, find: () => { if (!dlg?.open) return false; find(); return true; }, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
 return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();
