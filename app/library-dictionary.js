@@ -70,7 +70,7 @@ window.LibraryDictionary = (() => {
       }
       const dictSrc = getSource();
       const onlyBar = (dictSrc && dictSrc.q === q && document.documentElement.dataset.tab !== 'dict' ? `<div class="dsrc muted">aus <a href="#" title="Zur Stelle im Text">${esc(dictSrc.ref)}</a></div>` : '')
-        + (dictOnly ? `<div class="donly muted">Nur in: <b>${esc(dictOnly.name)}</b> · <a class="dall">alle Wörterbücher</a></div>` : '');
+        + (dictOnly ? `<div class="donly muted">Nur in: <b>${esc(dictOnly.name || r.results.find(x => x.dictId === dictOnly.id)?.dict || '')}</b> · <a class="dall">alle Wörterbücher</a></div>` : '');
       // pro Wörterbuch ein eigener Abschnitt mit Titelleiste und Farbe; jeder Treffer als eigene Karte
       const hue = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
       const cnt = {}; r.results.forEach(x => { cnt[x.dictId] = (cnt[x.dictId] || 0) + 1; });

@@ -81,6 +81,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
       dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
       dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
     }
+    dlg.addEventListener('cancel', () => merken(false)); // Esc
     dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
     addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
   }
@@ -142,7 +143,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
     const src = x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
     a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><button type="button" class="zlTeil" data-teil="${esc(id)}" title="${esc(t('Link zu diesem Eintrag teilen'))}" aria-label="${esc(t('Link zu diesem Eintrag teilen'))}">${teilIcon()}</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
-    a.scrollTop = 0; mark(id); place(); alle = false; more(it);
+    a.scrollTop = 0; mark(id); place(); alle = false; return more(it);
   }
   // Gelehrte: Bachers Kapitel mit seinen Themen, Lehrer und Schüler (wer selbst in der Leiste steht, führt dorthin, sonst zu Bacher oder zum Thema)
   async function sage(R, el, row, still) {
@@ -198,11 +199,21 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
   }
   // Vers zu einem geteilten Eintrag, der hinter der Zeitleiste aufgeschlagen wird
   async function vers(id) { await load(); return byId.get(id)?.[8].find(r => BOOK[parse(r).book]) || null; }
+  // Stand beim Verlassen: Wer über einen Link (Lexikon, Vers, Karte …) hinausgeht und die Zeitleiste wieder öffnet, kommt an dieselbe Stelle zurück
+  let stand = null;
+  const kapitel = () => { const c = current?.(); return c && c.book ? c.book + ' ' + c.ch : ''; };
+  function merken(link) { const b = box(), a = dlg.querySelector('.zlInfo'); stand = { link, kap: kapitel(), id: a.hidden ? null : sel, alle, oben: b.scrollHeight ? b.scrollTop / b.scrollHeight : 0, links: b.scrollLeft, blatt: a.scrollTop }; }
+  function zurueck(m) {
+    const b = box(), a = dlg.querySelector('.zlInfo'), hin = () => { b.scrollTop = m.oben * b.scrollHeight; b.scrollLeft = m.links; };
+    if (m.id) { const p = info(m.id); alle = m.alle; a.scrollTop = m.blatt; p.then(() => { if (sel === m.id && a.scrollTop < m.blatt) a.scrollTop = m.blatt; }, () => {}); } else shut(); // „Was das Buch erzählt“ kommt erst nach und nach dazu
+    hin(); requestAnimationFrame(hin);
+  }
   function shut() { dlg.querySelector('.zlInfo').hidden = true; mark(null); place(); }
   function placeIndex(p) { const [n, lon] = p.split('|'), i = (window.BMAP?.places || []).findIndex(x => x[0] === n && String(x[2]).startsWith(lon)); return i < 0 ? null : i; }
   function toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.cos) merken(!d.zu);
     if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
@@ -254,7 +265,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
   async function open(id) {
     await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
     bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
-    if (!dlg.open) dlg.showModal(); render();
+    const m = !dlg.open && (!id || stand?.id === id) && stand; if (!dlg.open) dlg.showModal(); render();
+    if (m && (id || m.link || m.kap === kapitel())) return zurueck(m); // sonst wurde inzwischen ein anderes Kapitel aufgeschlagen: dorthin
     const sec = D.sec.find(s => s[0] === id); if (sec) { if (!dlg.querySelector('.zlInfo').hidden) shut(); scrollTo(dlg.querySelector('#zl-' + id), 0); return; }
     const c = current?.(), ba = !id && c && V.bk[c.book]?.[c.ch], gen = /^gen-(\w+)$/.exec(id || ba || '')?.[1];
     if (gen && V.gen[gen] != null) { // Generation: zur ungefähren Zeit rollen und sie kurz bezeichnen
