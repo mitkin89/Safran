@@ -41,7 +41,7 @@ const ctx = vm.createContext({ document, window: { BavliMorph: B, Morph: M, BAVL
   Q_GN: { m: 'maskulin', f: 'feminin', c: 'gemeinsam' }, Q_NU: { s: 'Singular', p: 'Plural' },
   lazyScript: async (_src, get) => get(), alert: message => { throw new Error(message); },
   apChap: s => s.label, verseOf: s => +s, view: { sections: [{ label: '2a' }], idx: 0 },
-  openDict: q => { dictQuery = q; }, showBavliForms: (...args) => { formCall = args; }
+  openDict: q => { dictQuery = q; }, showBavliForms: (...args) => { formCall = args; }, dress() {}
 });
 vm.runInContext('var gTok=0,wpop=null; function closeWpop(){gTok++;if(wpop)wpop.remove();wpop=null; $$(".sel").forEach(n=>n.classList.remove("sel"));}', ctx);
 ctx.reader = { get view() { return ctx.view; } };

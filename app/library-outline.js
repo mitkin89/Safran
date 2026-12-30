@@ -496,6 +496,7 @@ window.LibraryOutline = (() => {
     body.innerHTML = `<button data-act="back">←</button>
       ${d.he && I18N.lang !== 'he' ? `<div class="he" lang="he"><b>${host.esc(d.he)}</b></div>` : ''}
       ${text ? `<p class="tpDesc">${tpMd(text, x => slugs.has(x))}</p>` : ''}
+      <div id="tpLex" hidden></div>
       ${chips}
       <div id="tpReg" class="rgRow" hidden></div>
       <input id="tpSq" class="tpSq" value="${host.esc(tpS.sq)}" placeholder="${host.esc(I18N.t('Quellen filtern (z. B. Rashi, Genesis) …'))}">
@@ -512,7 +513,13 @@ window.LibraryOutline = (() => {
   }
   // Wo dieselbe Person, derselbe Ort oder dieselbe Sache in Safran sonst steht (gemeinsames Register)
   async function topicRegister(slug) {
-    const ls = await (window.LibraryRegister?.topicLinks(slug) || []), box = host.$('#tpReg'); if (!ls.length || !box || tpS.slug !== slug) return;
+    const lex = await (window.LibraryRegister?.topicExcerpts(slug) || []), lx = host.$('#tpLex'); if (tpS.slug !== slug) return;
+    if (lex.length && lx) {
+      const art = (x, i) => `<div class="tpArt"><p>${host.esc(x.text)}</p><button type="button" class="rgGo" data-i="${i}" title="${host.esc(I18N.t('Ganzen Artikel im Wörterbuch lesen'))}">${host.esc(x.werk)}: ${host.esc(x.head)} →</button></div>`;
+      lx.innerHTML = `<h4>${host.esc(I18N.t('Im Lexikon'))}</h4>` + lex.slice(0, 2).map(art).join('') + (lex.length > 2 ? `<details><summary>${host.esc(I18N.t(lex.length === 3 ? '1 weiterer Artikel' : '{} weitere Artikel', lex.length - 2))}</summary>${lex.slice(2).map((x, i) => art(x, i + 2)).join('')}</details>` : '');
+      lx.onclick = e => { const b = e.target.closest('.rgGo'); if (b) { e.stopPropagation(); lex[+b.dataset.i].run(); } }; lx.hidden = false;
+    }
+    const shown = new Set(lex.map(x => x.key)), ls = (await (window.LibraryRegister?.topicLinks(slug) || [])).filter(l => !shown.has(l.key)), box = host.$('#tpReg'); if (!ls.length || !box || tpS.slug !== slug) return;
     box.innerHTML = `<span class="muted">${host.esc(I18N.t('In Safran:'))}</span>` + ls.map((l, i) => `<button type="button" class="rgGo" data-i="${i}" title="${host.esc(l.title)}">${host.esc(l.label)}</button>`).join('');
     box.onclick = e => { const b = e.target.closest('.rgGo'); if (b) { e.stopPropagation(); ls[+b.dataset.i].run(); } }; box.hidden = false;
   }

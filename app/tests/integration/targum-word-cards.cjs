@@ -4,7 +4,7 @@ const repoRoot = require('node:path').resolve(__dirname, '../..');
 const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert'), crypto = require('crypto'), os = require('os'), zlib = require('zlib');
 const F = require('../../targum-forms-core'), DSL = require('../../dsl');
 const ctx = vm.createContext({ window: { TargumForms: F, OSHB_LEMMAS: { '1': ['אמר', 'Hebrew homograph'] } }, console });
-ctx.host = ctx;
+ctx.host = ctx; ctx.row = (k, h) => '<div class="wkv"><span class="wk">' + k + '</span><div class="wv">' + h + '</div></div>'; ctx.dress = () => {}; ctx.more = h => h;
 ctx.window.WordCardChart = require('../../word-card-chart');
 ctx.dictToken = -1; ctx.fmTab = 'card';
 vm.runInContext(fs.readFileSync(path.join(repoRoot, 'targum-forms.js'), 'utf8'), ctx);

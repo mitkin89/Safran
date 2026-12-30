@@ -55,6 +55,9 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 .rgWord .rgLab { display: block; font-size: .85em; margin-bottom: 2px; }
 .rgWord .rgRow { margin: 0 0 4px; }
 .rgWord .rgDesc { margin: 0 0 6px; font-size: .88em; line-height: 1.45; color: var(--muted); max-width: 70ch; text-align: start; }
+#tpLex { margin: 10px 0; } #tpLex[hidden] { display: none; } #tpLex h4 { margin: 0 0 4px; font-size: .88em; font-weight: 600; color: var(--muted); }
+#tpLex .tpArt { border-inline-start: 2px solid var(--line); padding-inline-start: 10px; margin: 0 0 10px; } #tpLex .tpArt p { margin: 0 0 3px; font-size: .95em; line-height: 1.45; }
+#tpLex .rgGo { font: inherit; font-size: .88em; border: 0; background: none; padding: 0; color: var(--accent); cursor: pointer; text-align: start; } #tpLex .rgGo:hover { text-decoration: underline; } #tpLex summary { cursor: pointer; color: var(--muted); font-size: .88em; margin: 0 0 8px; }
 #tpReg { margin: 8px 0; } #tpReg[hidden] { display: none; }
 /* Encyclopaedia Judaica (tools/judaica) */
 .dbody .dl.ejp { margin: 0 0 .55em; line-height: 1.55; }
