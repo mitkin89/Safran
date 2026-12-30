@@ -27,3 +27,11 @@ test('renderings: conjunction set apart, capitals and punctuation ignored', () =
   assert.equal(E.n, 3); assert.equal(E.cores.length, 1); assert.equal(E.cores[0].t, 'du willst'); assert.equal(E.cores[0].cj, 'wenn');
   const R = T.renderings(r, { groups: [['Wenn du willst', r[0].hits.slice(0, 1)], ['du aber willst', r[0].hits.slice(1)]], clean: s => s }); assert.equal(R.labels[R.entry([0]).groups[0][0]].forms[0], 'wollen'); assert.equal(R.entry([0]).groups.length, 1);
 });
+const mi = (form, morph, lemma, n = 1) => ({ form, morph, corpus: 'Mishnah', features: { lemma: [lemma] }, hits: Array.from({ length: n }, () => ({ id: 'x' + id++, n: 1 })) });
+test('Mishnah: prefixes follow from head word and stem, attested spelling is kept', () => {
+  const f = (...r) => T.items(r).map(x => [x.f, x.art]);
+  assert.deepEqual(f(mi('שָׁמַע', 'HVqp3ms', 'שמע|V'), mi('וְשָׁמַע', 'HVqp3ms', 'שמע|V'), mi('שֶׁיִּשְׁמַע', 'HVqi3ms', 'שמע|V')), [[nfd('שָׁמַע'), false], [nfd('שָׁמַע'), false], [nfd('יִשְׁמַע'), false]]);
+  assert.deepEqual(f(mi('וְהַכֹּהֲנִים', 'HNcmpa', 'כהנ|N')), [[nfd('הַכֹּהֲנִים'), true]]); // Artikel bleibt
+  assert.deepEqual(f(mi('בְּבֵית', 'HNcmsc', 'בית|N'), mi('ובית', 'HNcmsc', 'בית|N'), mi('בֵית', 'HNcmsc', 'בית|N', 5)).map(x => x[0]), [nfd('בֵית'), nfd('בּית'), nfd('בֵית')]);
+  assert.deepEqual(f(mi('מִסְפָּר', 'HNcmsa', 'מספר|N'), mi('לִשְׁמוֹעַ', 'HVqc', 'שמע|V'), mi('בִּימֵי', 'HNcmpc', 'יומ|N'), mi('מְסַפֵּר', 'HVprmsa', 'ספר|V')).map(x => x[0]), ['מִסְפָּר', 'לִשְׁמוֹעַ', 'בִּימֵי', 'מְסַפֵּר'].map(nfd));
+});
