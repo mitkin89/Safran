@@ -11,7 +11,7 @@ window.LibraryInterlinear = (() => {
     const ls = l.split('/'), i = ls.findIndex(x => /^\d/.test(x)); if (i < 0) return null;
     return /^[NVA]/.test((m.replace(/^[HA]/, '').split('/')[i] || '')) ? 'w:' + ls[i] : null;
   }
-  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe }) {
+  function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [] }) {
     const O = window.offline;
     const { loadIL, resetPrivateIL, IL_TG, IL_QK, ilName,
       loadTgIL, tgVer, tgSegs, tgDoc, tgPlain, loadQIL, qVer,
@@ -143,26 +143,26 @@ window.LibraryInterlinear = (() => {
       src.classList.add('ilhl');
     }
     // Alle weiteren Stellen desselben Lemmas im geöffneten Kapitel, schwächer markiert, dazu ihre Entsprechung in den Übersetzungsspalten
-    const LEM = '.w[data-l], .wa[data-l], .wt[data-l], .wq[data-l]', keyOf = x => lemmaKey(['wt', 'wq'].find(c => x.classList.contains(c)) || 'w', x.dataset.l, x.dataset.m);
+    const LEM = '.w[data-l], .wa[data-l], .wt[data-l], .wq[data-l], .mhw', keysOf = x => x.classList.contains('mhw') ? rabbinicLemma(x) : [lemmaKey(['wt', 'wq'].find(c => x.classList.contains(c)) || 'w', x.dataset.l, x.dataset.m)].filter(Boolean); // .mhw: Mischna, Tosefta, Talmud, Midrasch
     function lemMark(src) {
-      const from = src.matches(LEM) ? [src] : [...$$('#rOut .w.ilhl[data-l]')], keys = new Set(from.map(keyOf).filter(Boolean)); if (!keys.size) return;
+      const from = src.matches(LEM) ? [src] : [...$$('#rOut .w.ilhl[data-l]')], keys = new Set(from.flatMap(keysOf)); if (!keys.size) return;
       $$('#rOut .row').forEach(row => {
         const hc = [...row.querySelectorAll('.cell[data-k="he"]')].find(c => c.querySelector('.w')), ws = hc ? [...hc.querySelectorAll('.w')] : [], ix = new Set();
-        row.querySelectorAll(LEM).forEach(x => { if (!keys.has(keyOf(x))) return; if (x !== src && !x.classList.contains('ilhl')) x.classList.add('illem'); const i = ws.indexOf(x); if (i >= 0) ix.add(i + 1); });
+        row.querySelectorAll(LEM).forEach(x => { if (x === src || !keysOf(x).some(k => keys.has(k))) return; if (!x.classList.contains('ilhl')) x.classList.add('illem'); const i = ws.indexOf(x); if (i >= 0) ix.add(i + 1); });
         if (ix.size) row.querySelectorAll('.ilx:not([data-mt-ref])').forEach(x => { if (!x.classList.contains('ilhl') && x.dataset.ix.split(',').some(i => ix.has(+i))) x.classList.add('illem'); });
       });
     }
-    let popWas = false; window.addEventListener('pointerdown', () => { popWas = !!$('#wpop'); }, true); // vor dem Schließen durch library-word-popup.js
+    let popWas = false; window.addEventListener('pointerdown', () => { popWas = !!$('#wpop, #mishnahMorphPopup'); }, true); // vor dem Schließen durch library-word-popup.js und library-mishnah-morph.js
     $('#rOut').addEventListener('click', e => {
       const src = e.target.closest('.ilx, .w, .wg');
       const open = popWas; popWas = false;
-      if (!src && open && !e.target.closest('.wa, .wt, .wq, a, button')) return; // dieser Klick hat nur das Wortfenster geschlossen: Markierungen bleiben, erst der nächste löscht sie
-      if (src && !open && src === lemSrc && !src.classList.contains('ilx')) return; // Fenster war schon zu: dasselbe Wort öffnet es wieder, markiert bleibt es
+      if (!src && open && !e.target.closest('.wa, .wt, .wq, .mhw, a, button')) return; // dieser Klick hat nur das Wortfenster geschlossen: Markierungen bleiben, erst der nächste löscht sie
+      const word = src || e.target.closest('.wa, .wt, .wq, .mhw');
+      if (word && !open && word === lemSrc && !word.classList.contains('ilx')) return; // Fenster war schon zu: dasselbe Wort öffnet es wieder, markiert bleibt es
       const was = lemSrc; lemClear();
       const linked = src && (src.classList.contains('ilx') || src.closest('.row') && src.closest('.row').querySelector('.ilx'));
       if (linked) ilLink(src); else if ($('#rOut .ilhl')) ilHlClear();
-      const word = src || e.target.closest('.wa, .wt, .wq');
-      if (word && (linked ? word.classList.contains('ilhl') : word !== was)) { lemSrc = word; if (word.matches(LEM)) word.classList.add('ilhl'); lemMark(word); } // auch das angeklickte Wort bleibt nach dem Schließen markiert
+      if (word && (linked ? word.classList.contains('ilhl') : word !== was)) { lemSrc = word; if (word.matches(LEM)) word.classList.add('ilhl'); if (word.classList.contains('mhw')) setTimeout(() => { if (lemSrc === word && word.isConnected) lemMark(word); }, 20); else lemMark(word); } // auch das angeklickte Wort bleibt nach dem Schließen markiert
     });
     // Feste Reihenfolge = feste Farbe je Werk (--il1 … --il16); „LXX“ = Septuaginta (CATSS), Wort für Wort unter dem Westminster-Text
     const IL_ORDER = ['Zunz', 'Breuer', 'Philippson', 'Herxheimer', 'LXX', 'Onkelos', 'Pseudo-Jonathan', 'Neofiti', 'Goldschmidt', 'Hirsch', 'JuliusHirsch', 'Qumran', 'BuberRosenzweig', 'Umschrift', 'Wolf', 'Mendelssohn', 'Samaritan', 'Peshitta', 'Aleppo', 'JPS1985', 'Jonathan'];

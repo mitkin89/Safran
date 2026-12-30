@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-- **Click a word:** all other places of the same lemma in the open chapter are marked too, more lightly, together with their counterparts in the aligned translations. It works from the Hebrew and from the translation; particles such as אֵת are left out. The marks stay when the word window or word card is closed; a further click beside the words clears them.
+- **Click a word:** all other places of the same lemma in the open chapter are marked too, more lightly, together with their counterparts in the aligned translations. It works from the Hebrew and from the translation; particles such as אֵת are left out. The marks stay when the word window or word card is closed; a further click beside the words clears them. In the Mishnah, Tosefta, both Talmuds and the midrashim the base form of the word card decides.
 - **Outline panel:** A− and A+ change the text size; the setting is remembered.
 - **Outlines, Torah:** Genesis 1 is divided day by day, and 53 other long sections (genealogies, narratives, laws, songs) now have short sub-headings, checked against the text and Daʿat Mikra.
 - **Map, more room:** in a wide panel the text stands beside the map instead of below it (drag to size) and can be folded away; it returns when you choose a place. Periods, borders, modern towns and roads are now under “Layers” on the map, with the coloured dots of the periods beside it. ⛶ shows the map in the whole window, Esc leads back.

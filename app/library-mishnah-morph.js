@@ -60,6 +60,22 @@ window.LibraryMishnahMorph=(()=>{
   });
   return rows.length?`<section class="mhm-interlinear"><h4>${esc(t('Deutsche Interlinearzuordnung'))}</h4>${rows.join('')}</section>`:'';
  }
+ const plainLemma=s=>String(s).normalize('NFD').replace(/[^\u05d0-\u05ea]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
+ // Schlüssel für „dasselbe Wort“ (Markierung im Kapitel, library-interlinear.js): Grundform ohne Vorsilben und Punktierung plus Wortart (n Nomen, v Verb).
+ // Ohne bekannte Wortart passt beides; Partikeln, Pronomina, Präpositionen und Adverbien ergeben nichts.
+ const FUNCTION_WORDS=new Set('את של על אל עד כי מן עם לא אין אינ יש אמ או גמ אפ אבל אלא הוא היא הנ המ זה זו זאת אלו אלה מה מי כל כדי כמ כמה לפי בינ אצל אחר תחת מאימתי אימתי אשר לכ הרי הא דא האי הני מאי אי לה לו'.split(' ').map(plainLemma));
+ function lemmaKeys(a){
+  const lemma=plainLemma(String(a?.head||a?.lemma||'').split('/').at(-1));
+  if(!lemma)return [];
+  const text=String(a.description||''),parts=String(a.morph||'').replace(/^[HA]/,'').split('/').filter(x=>x&&!/^S/.test(x)),main=parts.at(-1)||'';
+  let kind='';
+  if(main)kind=/^V/.test(main)?'v':/^[NA]/.test(main)?'n':'-';
+  else if(/\b(Verb|Qal|Partizip|Infinitiv|Imperativ|Perfekt|Imperfekt)\b|Pi[ʿʾ]el|Pu[ʿʾ]al|Nif[ʿʾ]al|Hif[ʿʾ]il|Hof[ʿʾ]al|Hitpa|Pe[ʿʾ]al|Pa[ʿʾ]el|Af[ʿʾ]el|Itp/.test(text))kind='v';
+  else if(/Substantiv|Nomen|Name|name|Titel|Adjektiv|Zahlwort/.test(text))kind='n';
+  else if(/Partikel|Präposition|Konjunktion|pronomen|Pronomen|Fragewort|Adverb|Artikel/.test(text))kind='-';
+  if(kind==='-'||!kind&&FUNCTION_WORDS.has(lemma))return [];
+  return (kind?[kind]:['n','v','x']).map(k=>'r:'+lemma+':'+k);
+ }
  function create({$,esc,getView,load,openDict,closeOther,openExternal,openPassage,openWordCard,openBavliAnchor,openQumranWord}){
   let data=null,dictionaryData=null,selectedImages=null,generation=0,popup=null,anchor=null,formsDialog=null,formsAnchor=null;
   const pending=new Map(),records=new WeakMap(),t=(s,...args)=>window.I18N?.t(s,...args)??s;
@@ -337,7 +353,8 @@ window.LibraryMishnahMorph=(()=>{
   addEventListener('resize',position);document.addEventListener('scroll',position,{capture:true,passive:true});
   new MutationObserver(()=>{if(anchor&&!anchor.isConnected)closePopup();if(formsAnchor&&!formsAnchor.isConnected)closeForms();}).observe($('#rOut'),{childList:true,subtree:true});
   new MutationObserver(()=>{if(document.documentElement.dataset.tab!=='read')close();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
-  return {refresh,close,bindAcademy};
+  function lemmaOf(word){const r=records.get(word);if(!r)return [];return lemmaKeys((r.resolve?.()||api().form(r.data,r.id))?.analyses?.find(a=>a.head||a.lemma));}
+  return {refresh,close,bindAcademy,lemmaOf};
  }
- return {dictionaries:rabbinicScope,create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,germanInterlinearSection,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
+ return {dictionaries:rabbinicScope,create,lemmaKeys,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,germanInterlinearSection,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
 })();

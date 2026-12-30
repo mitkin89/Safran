@@ -1146,7 +1146,7 @@
     open:(title,chapter,version)=>{const rel=entries.find(e=>e.title===title&&e.versionTitle===version)?.rel,g=groups.find(x=>x.versions.some(v=>v.rel===rel));return g&&openGroup(g,{rel,only:true,sectionPath:[chapter-1]});},
     reload:async expected=>{if(view===expected)await loadView();},
   });
-  const interlinearUI = window.LibraryInterlinear.create({
+  const interlinearUI = window.LibraryInterlinear.create({ rabbinicLemma: w => mishnahMorphUI.lemmaOf(w),
     $, $$, esc, cache, getView: () => view, portraitOf, mishnah: mishnahReaderUI, bavli: bavliInterlinearUI,
     afterRefresh:()=>{displayUI.taamLayout();updateVersionInterlinear();},
     openSamaritan: w => wordPopupUI.openSamaritanWord(w),
@@ -3015,7 +3015,7 @@
   const clickMark = e => {
     if (!window.Highlight || !CSS.highlights) return;
     CSS.highlights.delete('wsel');
-    if (e.target.closest('a, button, select, input, textarea, .lab, .bm, .w[data-m], .wa[data-m], .wt[data-m], .wq[data-m], .wg, #wpop, .head')) return;
+    if (e.target.closest('a, button, select, input, textarea, .lab, .bm, .w[data-m], .wa[data-m], .wt[data-m], .wq[data-m], .wg, .mhw, #wpop, .head')) return;
     if (String(window.getSelection())) return;
     try {
       const r = document.caretRangeFromPoint(e.clientX, e.clientY);
@@ -3027,6 +3027,7 @@
       while (b < t.length && ok(t[b])) b++;
       if (b - a < 1) return;
       const rg = document.createRange(); rg.setStart(r.startContainer, a); rg.setEnd(r.startContainer, b);
+      if (![...rg.getClientRects()].some(q => e.clientX >= q.left - 3 && e.clientX <= q.right + 3 && e.clientY >= q.top - 6 && e.clientY <= q.bottom + 6)) return; // der Browser meldet manchmal ein Wort anderswo
       CSS.highlights.set('wsel', new Highlight(rg));
     } catch { /* egal */ }
   };
