@@ -1494,6 +1494,8 @@
     'Alle in der Septuaginta belegten Formen dieses Wortes als Tabelle': 'All forms of this word attested in the Septuagint, as a table',
     'Zuletzt geöffnet': 'Recently opened', 'Zuletzt gesucht': 'Recent searches',
     "Zeitleiste": "Timeline",
+    "Zum Fund": "Show the find",
+    "Deutung umstritten": "Interpretation debated",
     "Zeitleiste von Awraham bis Nechemja: Könige, Propheten, Großmächte und Ereignisse, Daten nach Kitchen": "Timeline from Abraham to Nehemiah: kings, prophets, powers and events, dates after Kitchen",
     "Daten nach K. A. Kitchen (2003) · alle Jahre v. · „ca.“ = ungefähr": "Dates after K. A. Kitchen (2003) · all years BCE · “c.” = about",
     "{} v.": "{} BCE",
