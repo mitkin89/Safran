@@ -61,6 +61,8 @@ function parseVerse(ref) {
 
 class TopicStore {
   constructor(libDir, fetchBuffer) { this.dir = path.join(libDir, 'topics'); this.fetchBuffer = fetchBuffer; this.cache = new Map(); }
+  // Deutsche Namen (n) und Beschreibungen (t) liegen Safran bei; Themen ohne Eintrag bleiben englisch
+  german(kind) { const f = kind === 't' ? 'themen-texte-de.json' : 'themen-de.json'; return (this['_' + kind] ||= fs.readFile(path.join(__dirname, f), 'utf8').then(JSON.parse).catch(() => ({}))); }
   get stateFile() { return path.join(this.dir, 'state.json'); }
   async status() {
     try { const j = JSON.parse(await fs.readFile(this.stateFile, 'utf8')); return { complete: !!j.complete, count: j.count || 0, total: j.total || 0, approxMB: 60 }; }
@@ -135,13 +137,13 @@ class TopicStore {
     return { verses };
   }
   async _read(rel) { if (this.cache.has(rel)) return this.cache.get(rel); const v = JSON.parse(await fs.readFile(path.join(this.dir, rel), 'utf8')); this.cache.set(rel, v); if (this.cache.size > 60) this.cache.delete(this.cache.keys().next().value); return v; }
-  async list() { try { return await this._read('index.json'); } catch { return []; } }
+  async list() { try { const [l, de] = await Promise.all([this._read('index.json'), this.german('n')]); return l.map(x => (de[x.s] ? { ...x, de: de[x.s] } : x)); } catch { return []; } }
   async topic(slug) {
     const t = await this._read('t/' + safe(slug) + '.json');
-    const idx = await this.list(), by = new Map(idx.map(x => [x.s, x]));
+    const [idx, texts] = await Promise.all([this.list(), this.german('t')]), by = new Map(idx.map(x => [x.s, x]));
     const links = {};
-    for (const [k, arr] of Object.entries(t.links || {})) { const l = arr.filter(x => by.has(x.t)).map(x => ({ ...x, en: by.get(x.t).en || x.t, he: by.get(x.t).he || '' })); if (l.length) links[k] = l; }
-    return { ...t, links };
+    for (const [k, arr] of Object.entries(t.links || {})) { const l = arr.filter(x => by.has(x.t)).map(x => ({ ...x, en: by.get(x.t).en || x.t, de: by.get(x.t).de || '', he: by.get(x.t).he || '' })); if (l.length) links[k] = l; }
+    return { ...t, de: (by.get(slug) || {}).de || '', desc: texts[slug] ? { ...t.desc, de: texts[slug] } : t.desc, links };
   }
   // Themen eines Abschnitts: Kapitel (und optional Verse) -> [{slug,en,he,verse}]
   async forSection(book, chap, verse) {
@@ -151,7 +153,7 @@ class TopicStore {
     for (const [cv, slugs] of Object.entries(m)) {
       const [c, v] = cv.split(':');
       if (c !== String(chap) || (verse && +v !== +verse)) continue;
-      for (const s of slugs) { const e = out.get(s) || { slug: s, en: (by.get(s) || {}).en || s, he: (by.get(s) || {}).he || '', verses: [] }; e.verses.push(+v); out.set(s, e); }
+      for (const s of slugs) { const e = out.get(s) || { slug: s, en: (by.get(s) || {}).en || s, de: (by.get(s) || {}).de || '', he: (by.get(s) || {}).he || '', verses: [] }; e.verses.push(+v); out.set(s, e); }
     }
     return [...out.values()].sort((a, b) => b.verses.length - a.verses.length);
   }

@@ -176,6 +176,7 @@ html.split #tpResize { right: calc(var(--p2w) + var(--cmt-w, 400px)); }
 #tpBody .verlist { max-height: 240px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; margin-top: 4px; }
 #tpBody .verlist .cleg { display: block; margin: 3px 0; cursor: pointer; }
 #tpBody .tpSrc { margin: 8px 0; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+#tpBody .tpDesc a, #tpBody .tpD a { cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
 #tpBody .tpSrc a { cursor: pointer; font-weight: bold; }
 #tpBody .tpSrc .tpD { margin-top: 3px; font-size: .92em; }
 #tpBody .tpChips button { margin: 2px; padding: 2px 8px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: inherit; cursor: pointer; }
