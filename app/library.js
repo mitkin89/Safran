@@ -324,9 +324,15 @@
   } catch { /* egal */ }
   function saveBookVersions() { try { localStorage.setItem(bookVersionsKey, JSON.stringify(bookVersions)); } catch { /* egal */ } }
   const kindKey = v => (['he', 'en', 'de'].includes(v.kind) ? v.kind : 'other');
+  // Deutsche und englische Übersetzungen, die im Tanach gerade im Lesetext stehen (Reihenfolge der Spalten)
+  const shownTranslations = (V = view) => V && /^Tanakh\//.test(V.group?.key || '')
+    ? [...V.selected].map(rel => V.group.versions.find(v => v.rel === rel)).filter(v => v && (v.kind === 'de' || v.kind === 'en') && v.versionTitle !== 'merged').map(v => ({ title: v.versionTitle, kind: v.kind })) : [];
   function rememberVersions() {
     if (!view || !view.group) return;
     navigationUI.saveSession();
+    const shown = shownTranslations();
+    if (window.WordTranslation.remember(localStorage, shown, view.shownBefore)) wordCardsUI.followText();
+    view.shownBefore = shown.map(x => x.title);
     for (const k of new Set(view.group.versions.map(kindKey))) {
       // in der Reihenfolge der Spalten (view.selected), damit Ersetzen/Tauschen im Spaltenmenü auch im nächsten Buch gilt
       const titles = [...new Set([...view.selected].map(rel => view.group.versions.find(v => v.rel === rel)).filter(v => v && kindKey(v) === k).map(v => v.versionTitle))];
@@ -421,6 +427,7 @@
   async function loadView(target = {}) {
     const V = view; // Tab, für den geladen wird (der Nutzer kann inzwischen woanders sein)
     const tok = V.loadTok = (V.loadTok || 0) + 1;
+    V.shownBefore = shownTranslations(V).map(x => x.title);
     for(const rel of [...V.selected]){const old=V.group.versions.find(v=>v.rel===rel);if(!old||window.LibraryWorks.visibleVersion(old,V.group.versions))continue;const replacement=V.group.versions.filter(v=>v.kind===old.kind&&v.versionTitle!=='merged'&&window.LibraryWorks.sameSource(v,old)).sort((a,b)=>heRank(a.versionTitle)-heRank(b.versionTitle))[0];if(replacement){V.selected.delete(rel);V.selected.add(replacement.rel);}}
     // Versionen ändern: an derselben Stelle bleiben (markierter Vers, sonst der oberste sichtbare), statt zu Vers 1 zurückzuspringen
     let keepRow = null;
@@ -1254,7 +1261,7 @@
       if(!entry)return;
       return openGroup(groupsByKey.get(keyOf(entry)),{rel:entry.rel,sectionPath:[Number(chapter)-1],rowLabel:String(verse)},mode);
     },
-    getBibleTranslation: () => disp.pvDe==='*'?'':disp.pvDe||'Zunz',
+    getBibleTranslations: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe==='*'?'':disp.pvDe||'Zunz'),
     get $() { return $; },
     get $$() { return $$; },
     get BG() { return BG; },
@@ -3399,7 +3406,7 @@
     $, $$, esc, shortVer, getView: () => view, getGroups: () => groups,
     renderSection, olInlineOn: outlineUI.olInlineOn, olInline: outlineUI.olInline, withAnchor,
     onBibleVersionsChanged: id => {
-      if(id==='dPvDe')try{localStorage.removeItem('wcTrSrc');localStorage.removeItem('fmTrSrc');}catch{}
+      if(id==='dPvDe')window.WordTranslation.forget(localStorage);
       // Explicit Bible defaults replace remembered choices; ordinary startup does not.
       for (const key of Object.keys(bookVersions)) if (/^Tanakh\//.test(key)) delete bookVersions[key];
       saveBookVersions();

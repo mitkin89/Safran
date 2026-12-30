@@ -457,10 +457,17 @@ window.LibraryWordCards = (() => {
   // erst die Wiedergabe ohne Bindewort („und“, „da“, „so“ stehen für das ו und erscheinen grau), bei Gleichstand die Grundform statt einer Zufallsform,
   // bei schwacher Mehrheit (< 40 %) der Anteil dazu; die graue Zeile darunter nennt die Verteilung. Klick auf die Wiedergabe: alle Wiedergaben und Stellen.
   // Septuaginta/Targumim: häufigstes Lemma in den Versen der Form (über die Bestimmung zugeordnet).
-  let fmTrData = null, fmTrPick = null; try { fmTrPick = localStorage.getItem('fmTrSrc') === 'off' ? 'off' : localStorage.getItem('wcTrSrc') || localStorage.getItem('fmTrSrc'); } catch { /* egal */ }
+  // fmTrPick: „aus“ oder die hier selbst angeklickte Fassung; ohne eigene Wahl gilt die Übersetzung im Lesetext (wcDefaultSource)
+  const wcTrStored = () => { try { return localStorage.getItem('wcTrSrc') || null; } catch { return null; } };
+  let fmTrData = null, fmTrPick = wcTrStored(); try { if (localStorage.getItem('fmTrSrc') === 'off') fmTrPick = 'off'; } catch { /* egal */ }
   function fmTrSelect(k) {
     fmTrPick=k;
     try { localStorage.setItem('fmTrSrc',k); if(k!=='off')localStorage.setItem('wcTrSrc',k); } catch { /* egal */ }
+    fmTrApply();
+  }
+  function followText() { // andere Übersetzung im Lesetext gewählt: eine offene Karte geht mit
+    const S = wcTrLive(); if (fmTrPick !== 'off') fmTrPick = null;
+    if (S) { const k = wcDefaultSource(S.keys); if (k !== S.cur) { S.cur = k; S.cmp = null; S.pick = false; S.open = null; S.same = null; S.sameLimits = {}; S.allRows = false; S.refLim = 12; wcTrRender(); } }
     fmTrApply();
   }
   async function fmTrInit(token) {
@@ -928,7 +935,10 @@ window.LibraryWordCards = (() => {
   // Vers-Vorschau in der Wortkarte: Text aus der dort gewählten Fassung (Tabelle: „Übersetzung unter den Formen“, Überblick: Quell-Chip der Übersetzungsstatistik);
   // der Versionstitel wird wie in der Interlinear-Ansicht über IL_VT erkannt. „aus“ oder keine Auswahl: wie überall (null)
   const WC_TR_VT = { JPS1985: /^Tanakh:? The Holy Scriptures,? published by JPS/, O: host.IL_VT.Onkelos, PJ: host.IL_VT['Pseudo-Jonathan'], N: host.IL_VT.Neofiti, TJ: host.IL_VT.Jonathan, LXX: /^Septuaginta \(CATSS(?:, Judges A \(Codex Alexandrinus\))?\)$/, Q: /^Qumran-Rollen \(ETCBC DSS\)/, Peshitta:/^ETCBC Peshitta/, Samaritan:/^Samaritanischer Pentateuch/ };
-  function wcDefaultSource(keys){const title=host.getBibleTranslation?.()||'';return keys.find(k=>(host.IL_VT[k]||WC_TR_VT[k])?.test(title))||keys[0];}
+  function wcDefaultSource(keys) {
+    for (const title of host.getBibleTranslations?.() || []) { const key = keys.find(k => (host.IL_VT[k] || WC_TR_VT[k])?.test(title)); if (key) return key; }
+    return keys[0];
+  }
   const RTL = l => l === 'arc' || l === 'he' || l === 'syr';
   function wcHovPick(a) {
     // Hebrew equivalents need the annotated MT even when opened from a Greek card.
@@ -1038,11 +1048,11 @@ window.LibraryWordCards = (() => {
     const LEM = window.OSHB_LEMMAS || {}, ids = (!family && LEM[lemma] && host.lemIdsFor(LEM[lemma][0])) || [], sis = [{ id: lemma, ...R }];
     for (const id of ids) { if (id === lemma) continue; const r = await wcTrSources(id); if (r.keys.length) sis.push({ id, ...r }); }
     const box = host.$('#wcTr'); if (token !== wcToken || !box) return;
-    let pick = null; try { pick = localStorage.getItem('wcTrSrc'); } catch { /* egal */ }
+    const pick = wcTrStored();
     wcTrState = { src: R.src, keys: R.keys, cur: R.keys.includes(pick) ? pick : wcDefaultSource(R.keys), open: null, IR: R.IR, f: {}, lemma, family, sis: sis.length > 1 ? sis : [], allRows: false, refLim: 12, base: lemma, tok: token };
     const wasRest = !!(fmRest && fmRest.token === token);
     if (fmRest && fmRest.token === token) { fmRestTr(fmRest.h); fmRest = null; } // Zurück/Vor: Fassung, Homonym, Filter und aufgeklappte Zeile des Verlaufseintrags
-    if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
+    if (!wasRest && fmTrPick !== 'off') { fmTrPick = pick; fmTrApply(); } // ein Ersatz für dieses eine Wort wird nicht gemerkt
     box.hidden = false;
     wcTrRender(); wcOverview(token, R);
   }
@@ -1772,7 +1782,8 @@ window.LibraryWordCards = (() => {
     const S = wcTrState, t = h.tr; if (!S || !t) return;
     if (t.lemma !== S.lemma) { const x = S.sis.find(s => s.id === t.lemma); if (x) { S.lemma = x.id; S.src = x.src; S.keys = x.keys; S.IR = x.IR; } }
     S.cur = S.keys.includes(t.cur) ? t.cur : S.keys[0]; S.cmp = t.cmp && t.cmp !== S.cur && S.keys.includes(t.cmp) ? t.cmp : null; S.pick = false; S.f = { ...t.f }; S.open = t.open; S.allRows = !!t.allRows; S.refLim = t.refLim || 12;S.same=t.same??null;S.sameLimits={...t.sameLimits};
-    fmTrSelect(S.cur);
+    if (fmTrPick !== 'off') fmTrPick = S.cur; // nur für diese Karte
+    fmTrApply();
   }
   function fmScrollHold(top) { // Scrollposition halten, bis die nachgeladenen Abschnitte (Wörterbücher, Stellen …) stehen oder man selbst scrollt
     fmHold = { top, token: wcToken, until: Date.now() + 5000 }; host.$('#formsPanel').scrollTop = top;
@@ -2142,6 +2153,7 @@ window.LibraryWordCards = (() => {
       get loadForms() { return loadForms; },
       get loadTForms() { return loadTForms; },
       async matchSyriacAnalysis(query,part){if(!part)return null;try{return (await loadSyriacCards()).matchAnalysis(query,part);}catch{return null;}},
+      get followText() { return followText; },
       get canOpenCard(){return canOpenCard;},
       get openTextCard(){return openTextCard;},
       get corpusModel(){return corpora.model;},
