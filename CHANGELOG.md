@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Click a word:** all other places of the same lemma in the open chapter are marked too, more lightly, together with their counterparts in the aligned translations. It works from the Hebrew and from the translation; particles such as אֵת are left out. The marks stay when the word window or word card is closed; a further click beside the words clears them.
 - **Map, more room:** in a wide panel the text stands beside the map instead of below it (drag to size) and can be folded away; it returns when you choose a place. Periods, borders, modern towns and roads are now under “Layers” on the map, with the coloured dots of the periods beside it. ⛶ shows the map in the whole window, Esc leads back.
 - **Language (browser version):** the “New to Safran?” card offers Deutsch · English · עברית; choosing one restarts Genesis 1 with the matching translation. The last stop of the tour says where to change the language later. With a Hebrew browser or system the interface now starts in Hebrew, and the Westminster text no longer carries a German label in the English and Hebrew interface.
 - **Phone, choosing a passage:** Mishnah, Bavli and Yerushalmi now have the same picker as the Tanakh, with orders, tractates and chapters or folios; switching work keeps the tractate. In German the title bar shows German tractate names.
