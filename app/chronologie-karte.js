@@ -7,8 +7,12 @@ const J = ['Jerusalem|35.234', 'Jerusalem', 'Jerusalem', 'ירושלים'], BA =
   DA = ['Damascus|36.306', 'Damaskus', 'Damascus', 'דמשק'], GO = ['Goshen|31.834', 'Goschen', 'Goshen', 'גושן'], RA = ['Rameses|31.834', 'Ramses', 'Rameses', 'רעמסס'], BS = ['Beersheba|34.841', 'Beer Schewa', 'Beersheba', 'באר שבע'], TH = [[32.61, 25.72], 'Theben', 'Thebes', 'נא אמון'],
   RG = ['Ramoth-gilead|36.015', 'Ramot Gilad', 'Ramoth-gilead', 'רמות גלעד'], KM = ['Carchemish|38.015', 'Karkemisch', 'Carchemish', 'כרכמיש'], TI = [[35.541, 32.772], 'Tiberias', 'Tiberias', 'טבריה'], SU = [[44.45, 31.883], 'Sura', 'Sura', 'סורא'], PU = [[43.78, 33.35], 'Pumbedita', 'Pumbedita', 'פומבדיתא'],
   BG = [[44.37, 33.33], 'Bagdad', 'Baghdad', 'בגדאד'], MA = [[44.58, 33.09], 'Machosa', 'Mahoza', 'מחוזא'], AL = [[29.92, 31.2], 'Alexandria', 'Alexandria', 'אלכסנדריה'], BE = [[35.14, 31.73], 'Betar', 'Betar', 'ביתר'], RO = [[12.49, 41.89], 'Rom', 'Rome', 'רומא'];
+const RE = [[35.498, 32.457], 'Tel Rechow', 'Tel Rehov', 'תל רחוב'];
 const f = p => [p[0], p[1], p[2], p[3], 'f'];
 return {
+  // Ausgrabungen im Norden (Sergi)
+  'norden-ende': { o: [ME, ['Jokneam|35.108', 'Jokneam', 'Jokneam', 'יקנעם'], RE] }, 'omri-palaeste': { o: [ME, [[35.328, 32.558], 'Jesreel', 'Jezreel', 'יזרעאל'], SO] },
+  'hasael-norden': { o: [RE, ME, [[35.328, 32.558], 'Jesreel', 'Jezreel', 'יזרעאל'], ['Hazor|35.569', 'Hazor', 'Hazor', 'חצור'], DA] }, adschrud: { o: [[[34.428, 30.186], 'Kuntillet Adschrud', 'Kuntillet Ajrud', 'כונתילת עג׳רוד']] },
   // Väter und Auszug
   awraham: { o: [['Haran|39.033', 'Charan', 'Haran', 'חרן'], SI, HE], r: ['003', '001', '005', '019'] }, jizchak: { o: [BS, ['Gerar|34.606', 'Gerar', 'Gerar', 'גרר']], r: ['025', '026'] }, jaakow: { o: [['Beer-lahai-roi|34.333', 'Beer Lachai Roi', 'Beer-lahai-roi', 'באר לחי ראי'], ['Haran|39.033', 'Charan', 'Haran', 'חרן']], r: ['027', '028', '029'] },
   josef: { o: [HE, ['Dothan|35.24', 'Dotan', 'Dothan', 'דותן'], GO], r: ['031', '034'] }, 'jaakow-aegypten': { o: [BS, GO], r: ['035'] }, unterdrueckung: { o: [RA], r: ['039', '040'] }, 'auszug-e': { o: [RA], r: ['042', '043'] },
