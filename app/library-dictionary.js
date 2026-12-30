@@ -84,7 +84,22 @@ window.LibraryDictionary = (() => {
       for (const el of $('#dictOut').querySelectorAll('[data-ej]')) el.textContent = I18N.t(el.textContent);
       $('#dictOut').scrollTop = 0;
       window.LibraryRegister?.decorate(r.results, $('#dictOut'), () => token === dictLookupToken);
+      judaicaOnline(token);
     }
+    // Encyclopaedia Judaica (1928–34): unter dem Artikel Link zum Artikel der neuen Ausgabe auf encyclopedia.com (judaica-online.js, nur die Adressen)
+    async function judaicaOnline(token) {
+      const cards = [...$('#dictOut').querySelectorAll('.dentry[data-art^="0a08d56b8c91:"]')]; if (!cards.length) return;
+      try { await window.loadScript('judaica-online.js', () => window.JUDAICA_ONLINE); } catch { return; }
+      if (token !== dictLookupToken) return;
+      for (const c of cards) {
+        const s = window.JUDAICA_ONLINE[c.dataset.art.split(':')[1]]; if (!s || c.querySelector('.ejOnline')) continue;
+        const p = document.createElement('div'), a = document.createElement('a'); p.className = 'ejOnline muted'; a.className = 'anExt';
+        a.dataset.url = 'https://www.encyclopedia.com' + (s[0] === '/' ? s : '/religion/encyclopedias-almanacs-transcripts-and-maps/' + s);
+        a.textContent = '↗ ' + I18N.t(s[0] === '/' ? 'Themenseite auf encyclopedia.com' : 'Neue Encyclopaedia Judaica (2007, englisch)'); a.title = I18N.t('Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.');
+        p.append(a); c.append(p);
+      }
+    }
+    $('#dictOut').addEventListener('click', e => { const a = e.target.closest('.ejOnline a'); if (a) { e.preventDefault(); e.stopPropagation(); window.api.openExternal(a.dataset.url); } });
     $('#dictOut').addEventListener('click', async e => {
       const b = e.target.closest('.dwk'); if (!b) return;
       beforeCard?.(b.closest('.dentry')?.querySelector('.dhead > b')?.textContent||$('#dictQ').value);

@@ -29,3 +29,10 @@ test('Judaica: Bilder vorhanden, keine überzähligen', () => {
   for (const f of used) assert.ok(fs.existsSync(path.join(app, f)), f);
   for (const f of fs.readdirSync(path.join(app, 'bundled/judaica'))) assert.ok(used.has('bundled/judaica/' + f), f);
 });
+test('Judaica: Links zur neuen Ausgabe zeigen auf vorhandene, passende Artikel und nur auf Adressen', () => {
+  const w = {}; new Function('window', fs.readFileSync(path.join(app, 'judaica-online.js'), 'utf8'))(w); const o = w.JUDAICA_ONLINE, n = Object.keys(o);
+  assert.ok(n.length > 3000); assert.equal(new Set(Object.values(o)).size, n.length);
+  for (const i of n) { assert.ok(d.heads[i], i); assert.match(o[i], /^(\/[a-z-]+\/[a-z\/-]+|[a-z0-9-]+)$/); }
+  const s = h => o[d.heads.findIndex(x => x[0] === h)];
+  assert.equal(s('Klatzkin, Jakob'), 'klatzkin-jacob'); assert.equal(s('Freimann, Aron'), 'freimann-aron'); assert.equal(s('Kaplan, Josef'), undefined); // dort ein jüngerer Namensvetter
+});

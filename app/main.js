@@ -79,6 +79,8 @@ const isSefaria = url => {
 const isEdition = require('./anet-external').allowed;
 // Ma’agarim (Akademie für die hebräische Sprache): Stellenlinks in der Mischna-Wortkarte
 const isMaagarim = url => { try { const u = new URL(url); return u.protocol === 'https:' && u.hostname === 'maagarim.hebrew-academy.org.il'; } catch { return false; } };
+// Neue Encyclopaedia Judaica: Links unter den Artikeln der alten (judaica-online.js)
+const isEncyclopedia = url => { try { const u = new URL(url); return u.protocol === 'https:' && u.hostname === 'www.encyclopedia.com'; } catch { return false; } };
 // Wie ein normaler Browser auftreten: "Electron/x" und App-Name aus dem User-Agent entfernen
 const cleanUA = ua => ua.replace(/\s?Electron\/[\d.]+/, '').replace(/\s?(?:sefaria-mac|talmud-de-reader|safran)\/[\d.]+/i, '');
 
@@ -341,7 +343,7 @@ ipcMain.handle('api:get', async (_e, p) => {
 });
 ipcMain.handle('api:post', (_e, p, b) => request('POST', p, b));
 ipcMain.handle('open:external', (_e, url) => {
-  if (isSefaria(url) || isEdition(url) || isMaagarim(url)) return shell.openExternal(url);
+  if (isSefaria(url) || isEdition(url) || isMaagarim(url) || isEncyclopedia(url)) return shell.openExternal(url);
 });
 ipcMain.handle('open:kennicott', async (_e, value) => {
   const url = KennicottExternal.approved(value);

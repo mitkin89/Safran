@@ -50,6 +50,7 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 /* Gemeinsames Register: unter dem Stichwort, wo dieselbe Person/Sache sonst vorkommt */
 .rgRow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin: 0 0 6px; font-size: .88em; }
 .rgRow .rgGo { font: inherit; padding: 1px 8px; border: 1px solid var(--line, #8886); border-radius: 10px; background: none; color: var(--accent); cursor: pointer; }
+.ejOnline { margin: 6px 0 2px; font-size: .88em; } .ejOnline .anExt { color: var(--accent); cursor: pointer; } .ejOnline .anExt:hover { text-decoration: underline; }
 .rgRow .rgGo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .rgWord { margin: 6px 0 2px; }
 .rgWord .rgLab { display: block; font-size: .85em; margin-bottom: 2px; }
