@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline, excavations in the north:** eight events after Omer Sergi (2026), from the end of the old towns about 1000 to Samaria, Megiddo and Kuntillet Ajrud in the time of Jeroboam II, with their places on the map.
 - **Map, direction of routes:** the arrows now follow the biblical story. The source stores its lines without a direction, so 52 of 437 ran backwards (Abram from Damascus to Shechem, Jacob to Bethel, Elijah to Sinai). Where the text gives no direction, a line has no arrows.
 - **Timeline, archaeological periods:** a narrow band beside the years shows the periods from the Middle Bronze Age to Iron Age III after Omer Sergi (Cambridge 2026); a tap explains the period and lists all of them. The band can be switched off like prophets and finds.
 - **Timeline, search:** Cmd/Ctrl+F or the magnifier finds names, events and years in German, English and Hebrew, then words in the explanations; Enter goes to the next hit.
