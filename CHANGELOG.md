@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **Book field at the top left:** below the recently opened places it also lists your last search terms; a click repeats the search. Searches started from this field are now remembered under “Recent searches” as well.
+- The “…” menu now names Safran’s author, Igor Mendel Itkin.
 - **JPS 1985** now has its own small picture beside the version: the title from the cover.
 - **Word card, translations:** the chosen version is now filled in colour and clearly stands out; the gold frames of the ancient versions are fainter.
 - **“In the encyclopaedias” (*Im Lexikon*):** the *Jüdisches Lexikon* (1927–1930) is now part of the shared register, with about 1,900 articles on persons, places and things. They appear in the word card, in the word popup and under the articles of the other encyclopaedias; *Emunah*, for example, now leads to Hamburger and to the *Jüdisches Lexikon*. About 50 older entries (*Ahab*, *Gideon*, *Satan* …) are now also linked to their Bible word. Mere cross-references and articles still under copyright are left out.

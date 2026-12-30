@@ -761,6 +761,7 @@ html:not(.pane2) #togglePanel { display: none !important; }
 nav button.sideopen .tabIcon { opacity: 1; }
 #moreList .credit { text-align: center; font-size: 11px; line-height: 1.4; color: var(--muted); padding: 2px 10px 6px; }
 #moreList .credit b { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; font-weight: 600; color: var(--fg); letter-spacing: .01em; }
+#moreList .credit b span { display: block; margin-top: 2px; font-weight: normal; }
 #moreList .zoomrow { gap: 8px; }
 #moreList .zoomrow input[type=range] { width: 110px; }
 #moreList .zoomrow #zoomVal { min-width: 4ch; text-align: center; }
