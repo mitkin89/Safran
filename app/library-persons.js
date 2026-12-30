@@ -57,6 +57,7 @@ window.LibraryPersons = (() => {
   const ANL = c => /[AEIOUÄÖÜJYH]/.test(c) ? 'V' : /[KCQ]/.test(c) ? 'K' : /[SZTX]/.test(c) ? 'S' : /[VWFP]/.test(c) ? 'F' : c;
   const deOk = (de, en) => !!de && ANL(de[0].toUpperCase()) === ANL(en[0].toUpperCase()) && !(de.toLowerCase().startsWith(en.toLowerCase()) && de.length > en.length + 2);
   const cleanGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
+  const haupt = p => p[0].find(f => f[2] === 3290) || p[0][0]; // Jaakow heißt unter Verwandten Jaakow, nicht Israel
   // Deutscher Name in der Schreibweise von „Urim“ (persons-namen.js): Jischai, Riwka; f = Namensform aus TIPNR
   const eigen = f => (window.PERSONS_NAMEN || {})[f[0]] || '';
   // dieselben Namen in den Kurzbeschreibungen („Sohn des Jizchak und der Riwka“): geläufige Form → eigene; bei Gleichnamigen gilt die häufigere Person
@@ -74,7 +75,7 @@ window.LibraryPersons = (() => {
       const list = personsFor(T, lemma, place); if (!list.length) return null;
       const R = personRefs(T), t = s => I18N.t(s);
       // Namen deutsch (OSHB-Glosse ohne „Vergleiche …“), sonst englisch (TIPNR); das Hebräische steht im Tooltip
-      const name = i => { const f = T.p[i][0][0], key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key];
+      const name = i => { const f = haupt(T.p[i]), key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key];
         const de = I18N.lang === 'de' && l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : '';
         return { he: f[0], en: f[1], alt: deOk(de, f[1]) ? de : '', show: I18N.lang === 'de' && eigen(f) || (deOk(de, f[1]) ? de : f[1]), key }; };
       const rel = x => { const i = Array.isArray(x) ? x[0] : x, flag = Array.isArray(x) ? x[1] : '', n = name(i);
@@ -182,7 +183,7 @@ window.LibraryPersons = (() => {
   async function facts(i) {
     const [T] = await Promise.all([load(), window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null)]); if (!T || !T.p[i]) return null;
     const R = personRefs(T), p = T.p[i], idx = x => Array.isArray(x) ? x[0] : x, lang = I18N.lang;
-    const who = x => { const j = idx(x), f = T.p[j][0][0], de = lang === 'de' ? glosse(f) : ''; return { i: j, he: f[0], name: lang === 'he' ? f[0] : lang === 'de' && eigen(f) ? eigen(f) : deOk(de, f[1]) ? de : f[1].split(';')[0], key: lemmaKey(f[2], f[0], f[3]), ref: (formRefsOf.get(j + '|' + f[2]) || R.get(j) || [])[0], flag: Array.isArray(x) ? FLAG[x[1]] || x[1] : '' }; };
+    const who = x => { const j = idx(x), f = haupt(T.p[j]), de = lang === 'de' ? glosse(f) : ''; return { i: j, he: f[0], name: lang === 'he' ? f[0] : lang === 'de' && eigen(f) ? eigen(f) : deOk(de, f[1]) ? de : f[1].split(';')[0], key: lemmaKey(f[2], f[0], f[3]), ref: (formRefsOf.get(j + '|' + f[2]) || R.get(j) || [])[0], flag: Array.isArray(x) ? FLAG[x[1]] || x[1] : '' }; };
     const kinder = new Map(); for (const c of p[5]) { const o = T.p[idx(c)][2].map(idx).find(j => j !== i) ?? -1; if (!kinder.has(o)) kinder.set(o, []); kinder.get(o).push(who(c)); }
     const partner = [...new Set([...kinder.keys(), ...p[4].map(idx)])].filter(j => j !== -1).map(j => ({ ...who(p[4].find(x => idx(x) === j) ?? j), kinder: kinder.get(j) || [] }));
     const volk = p[0].length > 1 && p[0].some(f => f[2] === 3478), alle = volk ? [...new Set(p[0].filter(f => f[2] !== 3478).flatMap(f => formRefsOf.get(i + '|' + f[2]) || []))].sort(cmpRef) : R.get(i) || []; // „Israel“ meint meist das Volk: für Jaakow zählen nur die Stellen mit seinem ersten Namen
