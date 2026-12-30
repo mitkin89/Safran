@@ -3911,6 +3911,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #abarbPanel .abChips { display: flex; flex-wrap: wrap; gap: 4px; }
 /* Schlagworte zu „Urim“ (library-schlagworte.js) */
 #vfvPanel .lhead #vfTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#vfvPanel .lhead { flex-wrap: wrap; row-gap: 6px; } #vfvPanel .lhead #vfFilter { flex: 1 0 100%; margin: 0; } /* Suchfeld in der Kopfzeile: bleibt beim Scrollen stehen */
 #vfvPanel .vfBar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
 #vfvPanel .vfBar select { flex: 1 1 110px; min-width: 0; }
 #vfvPanel .vfBar [hidden] { display: none; }

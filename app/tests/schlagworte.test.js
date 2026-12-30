@@ -28,3 +28,9 @@ test('Filter: Schlagworte, Ausleger und Text gelten zusammen; Fragen und Unterpu
 });
 
 test('Suche: deutsche Namen führen zu den hebräischen im Kommentar', () => { assert.equal(S.query(' Mose '), 'mosche'); assert.equal(S.query('Rebekka'), 'riwka'); assert.equal(S.query('Hethiter'), 'hethiter'); });
+
+test('Schlagworte: Cmd+F durchsucht das Fenster, das Suchfeld steht in der festen Kopfzeile', () => {
+  const rd = f => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
+  assert.match(rd('library.js'), /if \(!\$\('#vfvPanel'\)\.hidden\) roots\.push\(\$\('#vfBody'\)\)/);
+  assert.match(rd('library.html'), /<div class="lhead"><b id="vfTitle">[^\n]*<input id="vfFilter"[^\n]*<\/div>/);
+});
