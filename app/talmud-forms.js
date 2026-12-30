@@ -27,8 +27,50 @@
   }
   // ohne Genusangabe („3. Pl.“) dieselbe Zeile wie „3. c. Pl.“; die 1. Person hat kein Genus
   const person = main => /^V.[pqiwjh]/.test(main) ? main.replace(/^(V..)(1)[mfx]/, '$1$2c').replace(/^(V.[pq])3x/, '$13c') : main;
+  // Mischna: Die Bestimmung nennt nur das Wort selbst (HVqp3ms für וְשָׁמַע). Vorsilben ergeben sich daraus, womit die Form beginnen muss:
+  // Imperfekt mit א י נ ת, Hif‘il mit ה bzw. im Partizip מ, sonst mit dem ersten Buchstaben der Grundform.
+  function begins(main, lem) {
+    if (main[0] !== 'V') return lem[0] || '';
+    const s = main[1], tn = main[2], pre = !/[qpPQ]/.test(s);
+    if (/[ijwh]/.test(tn)) return 'אינת';
+    if (tn === 'r' || tn === 's') return s === 'q' || tn === 's' && s === 'q' ? lem[0] : s === 'N' ? 'נ' : 'מ';
+    return !pre ? lem[0] : s === 'N' ? 'נה' : /[hH]/.test(s) ? 'ה' : 'הנ';
+  }
+  function unprefix(ls, main, lem, known) {
+    const need = begins(main, lem), inf = /^V.c/.test(main), nominal = !/^V.[^rs]/.test(main), same = a => known.has(fold(a.join('')));
+    if (/^V.[wq]/.test(main)) return { ls, art: false }; // wajjiqtol und wᵉqatal mit ihrem ו
+    let a = ls, art = false, last = '';
+    while (a.length > 2) {
+      const c = a[0][0], rest = a.slice(1), ok = need.includes(c);
+      if (ok && !(need.includes(rest[0][0]) && !fold(a.join('')).startsWith(lem.slice(0, 2)) && (same(rest) || fold(rest.join('')).startsWith(lem.slice(0, 2))))) break;
+      if (inf && !/[ושד]/.test(c)) break; // Infinitiv mit Präposition bleibt zusammen
+      if (nominal && c === 'ה' && last !== 'ה') { if (same(rest) || need.includes(rest[0][0])) art = true; break; } // Artikel bleibt wie im Tanach stehen
+      if (!(/[ושד]/.test(c) || nominal && /[בכלמ]/.test(c) || /[כלמ]/.test(c) && rest[0][0] === 'ש') || c === last && c !== 'ש') break;
+      a = rest; last = c;
+    }
+    if (a === ls) return { ls, art };
+    // Handschrift oft nur teilweise punktiert (ובית): ohne eigenen Vokal nur, wenn er nicht in der Vorsilbe steckt (בִּימֵי)
+    const fine = a.length > 1 && (readable(a) || !/[\u05b4\u05b5]/.test(ls[ls.length - a.length - 1])) && (art || inf || same(a) || need.includes(a[0][0]));
+    return fine ? { ls: a, art, cut: true } : { ls, art: false };
+  }
   // rows: Zeilen des Talmud-Index ({ form, morph, subj, features, hits }) → Einträge für Forms.tabulate; i = Nummer der Zeile
+  function mishnahItems(rows) {
+    const known = new Map(), skel = f => nfd(f).replace(/^([\u05d0-\u05ea][\u0591-\u05c7]*)/, x => x.replace(DAGESH, '')), spell = new Map();
+    const pre = rows.map((r, i) => {
+      const code = String(r.morph || 'HT'), main = person(code.slice(1).split('/')[mainOf(code)] || 'T'), lem = r.features?.lemma?.[0] || '', k = lem + '|' + main, n = r.hits.reduce((s, h) => s + (h.n || 1), 0);
+      if (!known.has(k)) known.set(k, new Set()); known.get(k).add(fold(r.form));
+      const s = k + '|' + skel(r.form), e = spell.get(s); if (!e || n > e.n) spell.set(s, { f: nfd(r.form), n });
+      return { i, r, k, main, lem, n, lang: code[0] === 'A' ? 'A' : 'H' };
+    });
+    return pre.map(x => {
+      const u = unprefix(letters(x.r.form), x.main, fold(x.lem.split('|')[0]), known.get(x.k));
+      let f = nfd(x.r.form); // belegte Form bleibt, wie die Handschrift sie hat
+      if (u.cut) { const b = u.art ? u.ls.join('').normalize('NFD') : bare(u.ls, true); f = spell.get(x.k + '|' + skel(b))?.f || b; }
+      return { i: x.i, f, n: x.n, pre: false, waw: false, lang: x.lang, code: x.main, art: u.art, suf: '', lem: x.lem, key: x.lang + x.main + (u.art ? '*' : '') };
+    });
+  }
   function items(rows) {
+    if (rows[0]?.corpus === 'Mishnah') return mishnahItems(rows);
     const known = new Map(), pre = rows.map((r, i) => {
       const code = String(r.morph || 'Tx'), segs = code.slice(1).split('/'), m = mainOf(code), main = person(segs[m] || 'T'), lem = r.features?.lemma?.[0] || '';
       let cut = m; const art = segs.slice(0, m).includes('Td') && main[0] !== 'V' || segs[m - 1] === 'Td';
@@ -60,7 +102,7 @@
     return { forms: rows, total: sum(all), sections: groups.flatMap(([lem, a]) => F.tabulate(a, t).map(s => (groups.length > 1 ? { ...s, lemma: lem } : s))) };
   }
   // ---------- Wiedergaben ----------
-  const CJ = { de: /^((?:und|denn|daß|dass|wenn|weil|so|da) )+(?=\p{L})/iu, en: /^((?:and|but|for|that|because|if|when|since) )+(?=\p{L})/iu };
+  const CJ = { de: /^((?:und|denn|daß|dass|wenn|weil|so|da) )+(?=(?:… )?\p{L})/iu, en: /^((?:and|but|for|that|because|if|when|since) )+(?=(?:… )?\p{L})/iu };
   const SMALL = { de: new Set('er sie es ich wir ihr du man der die das den dem des ein eine einer eines einen einem ist sind war waren wird werden hat haben und so da wenn als wie nicht dies dieses diese dieser zu in im von vom mit für'.split(' ')), en: new Set('he she it we you they the a an is are was were will and if when that this not to in of for with'.split(' ')) };
   const EMPTY = { de: new Set('und als auch so da daß dass denn wie die der das den dem des wenn aber nämlich'.split(' ')), en: new Set('and but the a an of to that for if as'.split(' ')) };
   // „wenn du aber willst“ enthält nur Nebenwörter und ein Modalverb: Grundform ist dann das Modalverb
@@ -68,12 +110,12 @@
   const SIDE = new Set('aber doch ja nämlich auch noch nur nun also mich dich sich mir dir ihn ihm ihnen man daß dass weil denn'.split(' '));
   const modal = s => { const w = (s.toLowerCase().match(/\p{L}+/gu) || []), m = w.map(x => MODAL.find(([, re]) => re.test(x))?.[0]), i = m.findLastIndex(Boolean); return i >= 0 && w.every((x, j) => m[j] || SMALL.de.has(x) || SIDE.has(x)) ? m[i] : ''; };
   // groups: [[Grundwort, Stellen], …] aus der Bündelung des Überblicks; clean: Randzeichen und Großschrift wie dort
-  function renderings(rows, { groups, clean, lang = 'de' }) {
+  function renderings(rows, { groups, clean, lang = 'de', text = h => h.tr }) {
     const labels = [], of = new Map(), lower = new Set();
     groups.forEach(([label, hits]) => { const mv = lang === 'de' && modal(label); if (mv) label = mv; const same = mv ? labels.findIndex(l => l?.forms[0] === mv) : -1, g = same >= 0 ? same : labels.push(/\p{L}/u.test(label) ? { forms: [label] } : null) - 1; for (const h of hits) of.set(h.id, g); });
     const texts = new Map();
-    for (const r of rows) for (const h of r.hits) if (h.tr) {
-      const s = clean(h.tr).replace(/^[\s.,;:!?–—\-[\]…]+|[\s.,;:!?–—\-[\]…]+$/g, ''); if (!s) continue;
+    for (const r of rows) for (const h of r.hits) if (text(h)) {
+      const s = clean(text(h)).replace(/^[\s.,;:!?–—\-[\]…]+|[\s.,;:!?–—\-[\]…]+$/g, ''); if (!s) continue;
       texts.set(h.id, s); for (const w of s.match(/\p{L}+/gu) || []) if (w[0] === w[0].toLowerCase()) lower.add(w);
     }
     const down = s => { const w = s.match(/^\p{L}+/u)?.[0]; if (!w) return s; const l = w.toLowerCase(); return w !== l && w !== 'I' && (SMALL[lang].has(l) || lower.has(l)) ? l + s.slice(w.length) : s; };
@@ -83,7 +125,7 @@
       for (const i of indices) for (const h of rows[i]?.hits || []) {
         const full = texts.get(h.id); if (!full) continue;
         if ((full.match(/\p{L}+/gu) || []).every(w => EMPTY[lang].has(w.toLowerCase()))) continue; // nur das Bindewort zugeordnet
-        const m = full.match(CJ[lang]), cj = m && m[0].length < full.length ? m[0].trim().toLowerCase() : '', t = down(m ? full.slice(m[0].length) : full), g = of.get(h.id) ?? -1;
+        const m = full.match(CJ[lang]), cj = m && m[0].length < full.length ? m[0].trim().toLowerCase() : '', t = down((m ? full.slice(m[0].length) : full).replace(/^… /, '')), g = of.get(h.id) ?? -1;
         n++; let x = cm.get(t); if (!x) cm.set(t, x = { t, c: 0, g, cjs: new Map() }); x.c++;
         if (cj) x.cjs.set(cj, (x.cjs.get(cj) || 0) + 1);
         gm.set(g, (gm.get(g) || 0) + 1);

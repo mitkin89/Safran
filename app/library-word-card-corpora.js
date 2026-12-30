@@ -154,10 +154,10 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,trLines,tr
    if(tab==='concordance')body.innerHTML=`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b></p>`+refs();
    else if(tab==='forms'){
     // Talmud und Tosefta nach Safrans Wortbestimmung: Tabelle wie im Tanach (talmud-forms.js)
-    S.own=!!selected.length&&selected.every(r=>r.morph&&String(r.hits[0]?.id||'').startsWith('tal-'));
+    S.own=!!selected.length&&(mishnah||selected.every(r=>r.morph&&String(r.hits[0]?.id||'').startsWith('tal-')));
     S.table=S.own?window.TalmudForms.model(selected,forms(),t):semiticModel(selected,api);
-    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy&&index?.talmud&&(scope==='bavli'||scope==='yerushalmi')?t('Belegte Formen nach Safrans Wortbestimmung des Talmud. Vorsilben wie ו, ד, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt. Klick auf eine Form zeigt ihre Stellen.'):academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):tosefta?t('Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.')})+'<div class="wcRefBox" data-form-refs></div>';
-    if(S.own){formTranslations(S,talmudTab);showFormRow(S);}
+    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy&&index?.talmud&&(scope==='bavli'||scope==='yerushalmi')?t('Belegte Formen nach Safrans Wortbestimmung des Talmud. Vorsilben wie ו, ד, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt. Klick auf eine Form zeigt ihre Stellen.'):academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):tosefta?t('Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Vorsilben wie ו, ש, ב, כ, ל, מ sind abgetrennt, der Artikel steht in eigener Spalte. Mehrdeutige Formen können in mehreren Gruppen vorkommen. Klick auf eine Form zeigt ihre Stellen.')})+'<div class="wcRefBox" data-form-refs></div>';
+    if(S.own){formTranslations(S,talmudTab,mishnah);showFormRow(S);}
     else if(S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
    }else {body.innerHTML=window.MishnahWordCard.overview(S,formsList,esc,t);showSelectedForm();}
    return;
@@ -169,13 +169,16 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,trLines,tr
  }
  // Wiedergabe unter jeder Form wie im Tanach: Bavli nach Goldschmidt, Jeruschalmi nach Guggenheimer
  let trOff=false;try{trOff=localStorage.getItem('fmTrTalmud')==='off';}catch{/* ohne Speicher */}
- function formTranslations(S,talmudTab){
-  S.tr=null;if(!talmudTab||S.wording!=='da')return;
-  const bavli=S.scope==='bavli',lang=bavli?'de':'en',name=bavli?'Goldschmidt':'Guggenheimer',ed=bavli?1:0;
-  const R=window.TalmudForms.renderings(S.selected,{lang,clean:x=>S.api.renderingLabel(x,ed),groups:S.api.mishnahRenderings(S.hits,ed,true,{text:h=>h.tr,english:!bavli,join:true})});
-  if(!R.total)return;
-  const pic=portraitOf?.(name);
-  body.insertAdjacentHTML('afterbegin',`<div class="fmTrBar"><span class="muted">${esc(t('Übersetzung unter den Formen:'))}</span><button type="button" class="wcTrSrc${trOff?'':' on'}" data-tal-tr="on">${pic?`<img class="wcTrPic" src="portraits/${encodeURIComponent(pic.img)}" alt="" loading="lazy">`:''}${name} <small>${R.total.toLocaleString(I18N.loc)}</small></button><button type="button" class="wcTrSrc${trOff?' on':''}" data-tal-tr="off">${esc(t('aus'))}</button>${trOff?'':`<span class="fmTrN muted" dir="auto">${esc(t('Wort für Wort zugeordnet: Subjekt und Hilfsverb stehen oft bei einem anderen Wort. Grau: Bindewort für die Vorsilbe. Klick auf eine Form zeigt alle Wiedergaben und die Stellen.'))}</span>`}</div>`);
+ // Mischna: Hoffmann und Goldschmidt zur Wahl, dieselbe Ausgabe wie im Überblick
+ function formTranslations(S,talmudTab,mishnah){
+  S.tr=null;if(!mishnah&&(!talmudTab||S.wording!=='da'))return;
+  if(mishnah&&!window.MISHNAH_GERMAN_CAPITALISED&&!S.caseAsked){S.caseAsked=true;load('mishnah-german-case.js',()=>window.MISHNAH_GERMAN_CAPITALISED).then(()=>{if(state===S&&!body.hidden)render();},()=>{});}
+  const bavli=S.scope==='bavli',lang=bavli||mishnah?'de':'en',ed=mishnah?(S.edition===1?1:0):bavli?1:0,name=mishnah?['Mischnajot','Goldschmidt'][ed]:bavli?'Goldschmidt':'Guggenheimer',text=mishnah?h=>S.api.mishnahWording(h,ed):h=>h.tr;
+  const R=window.TalmudForms.renderings(S.selected,{lang,text,clean:x=>S.api.renderingLabel(x,ed),groups:S.api.mishnahRenderings(S.hits,ed,true,{text,english:lang==='en',join:true})});
+  if(!R.total&&!mishnah)return;
+ const pic=portraitOf?.(name),face=p=>p?`<img class="wcTrPic" src="portraits/${encodeURIComponent(p.img)}" alt="" loading="lazy">`:'';
+  const pick=mishnah?['Mischnajot','Goldschmidt'].map((nm,i)=>`<button type="button" class="wcTrSrc${!trOff&&i===ed?' on':''}" data-tal-tr="on" data-ed="${i}">${face(portraitOf?.(i?nm:'Hoffmann'))}${nm} <small>${S.hits.filter(h=>h.renderings?.[i]).length.toLocaleString(I18N.loc)}</small></button>`).join(''):`<button type="button" class="wcTrSrc${trOff?'':' on'}" data-tal-tr="on">${face(pic)}${name} <small>${R.total.toLocaleString(I18N.loc)}</small></button>`;
+  body.insertAdjacentHTML('afterbegin',`<div class="fmTrBar"><span class="muted">${esc(t('Übersetzung unter den Formen:'))}</span>${pick}<button type="button" class="wcTrSrc${trOff?' on':''}" data-tal-tr="off">${esc(t('aus'))}</button>${trOff?'':`<span class="fmTrN muted" dir="auto">${esc(t('Wort für Wort zugeordnet: Subjekt und Hilfsverb stehen oft bei einem anderen Wort. Grau: Bindewort für die Vorsilbe. Klick auf eine Form zeigt alle Wiedergaben und die Stellen.'))}</span>`}</div>`);
   if(trOff)return;
   S.tr={R,lang,name};body.classList.add('fmTrOn');
   for(const chip of body.querySelectorAll('.fmT .fmF[data-i]')){
@@ -262,7 +265,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,trLines,tr
   const corpus={all:'',Tanach:'',Mishnah:'mishnah',Tosefta:'tosefta',bavli:'bavli',yerushalmi:'yerushalmi'}[state.scope]??'';
   window.__safranSearchForm({lemma:state.ctx.head||state.ctx.heads?.[0]||'',fields,corpus});return;}
  if(e.target.closest('[data-clear]')&&state){state.filters={};state.scope=state.ctx.only||state.ctx.greek?'all':'Tanach';state.book=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
- const trB=e.target.closest('[data-tal-tr]');if(trB&&state){trOff=trB.dataset.talTr==='off';try{localStorage.setItem('fmTrTalmud',trOff?'off':'on');}catch{/* ohne Speicher */}render();return;}
+ const trB=e.target.closest('[data-tal-tr]');if(trB&&state){trOff=trB.dataset.talTr==='off';if(trB.dataset.ed){state.edition=Number(trB.dataset.ed);state.rendering=null;state.reverse=null;}try{localStorage.setItem('fmTrTalmud',trOff?'off':'on');}catch{/* ohne Speicher */}render();return;}
  if(state&&e.target.closest('[data-all-cores]')){state.allCores=true;showContexts(showFormRow(state)||body);return;}
  if(state?.own&&e.target.closest('.fmRX')){state.formIndices=null;showFormRow(state);return;}
  const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table&&state.own){

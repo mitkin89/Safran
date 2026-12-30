@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-- **Word card, tables of forms in the Talmud** now look like those of the Tanakh: rows with pronouns (*1. c. Sg. – ich*), the same order of tenses and states, object suffixes folded, prefixes (ו, ד, ב, ל …) split off so that equal forms are counted together, and under every form Goldschmidt’s rendering (Yerushalmi: Guggenheimer) with percentages. A click shows all renderings and the passages directly below the row.
+- **Word card, tables of forms in the Talmud** now look like those of the Tanakh: rows with pronouns (*1. c. Sg. – ich*), the same order of tenses and states, object suffixes folded, prefixes (ו, ד, ב, ל …) split off so that equal forms are counted together, and under every form Goldschmidt’s rendering (Yerushalmi: Guggenheimer) with percentages. A click shows all renderings and the passages directly below the row. The Mishnah tables work the same way, with a choice between the *Mischnajot* (Hoffmann and others) and Goldschmidt.
 - **Urim, 1 and 2 Kings:** new notes on excavations (Samaria, Jezreel, Megiddo, Tirzah, Dan, Hazor, Tel Rehov) after Omer Sergi’s book of 2026, with dissenting views.
 - **Book field at the top left:** below the recently opened places it also lists your last search terms; a click repeats the search. Searches started from this field are now remembered under “Recent searches” as well.
 - The “…” menu now names Safran’s author, Igor Mendel Itkin.
