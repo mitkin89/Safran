@@ -1,6 +1,6 @@
 # 1 Könige 15 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusalem regiert zuerst Awijam, nur drei Jahre lang und nicht gut (V. 1–8). Sein Sohn Asa räumt mit den Götzen auf. Als Bascha, der König von Israel, ihm die Straße sperrt, kauft er sich die Hilfe des Königs von Aram (V. 9–24). Im Norden wird Jerowams Sohn Nadaw von Bascha erschlagen, und Jerowams ganze Familie stirbt (V. 25–34).
 
@@ -232,6 +232,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
 
 **27 Bascha, der Sohn Achijas aus dem Haus Jissachar, verschwört sich gegen ihn. Er erschlägt ihn bei Gibbeton, das den Philistern gehört, während Nadaw und ganz Israel Gibbeton belagern.**
 - *Wer war Bascha?* Ein Mann aus dem Stamm Jissachar. Sein Vater hieß zufällig wie der Prophet, war aber ein anderer. Dass sein Stamm genannt wird und nicht sein Ort, ist ungewöhnlich (Cogan, Daʿat Mikra). Das Königtum wandert nun von Efrajim zu einem anderen Stamm (Olam ha-Tanach).
+  - Woher kam seine Macht? Jissachar wohnte im Osten der Jesreelebene (Jos 19,17–23). Sergi vermutet, dass Bascha sich auf reiche Familien dieser Ebene stützte. Omri, der spätere König, stammte nach ihm aus dem Bergland und diente ihnen als Heerführer (16,16).
 - *Warum bringt er den König um?* Das sagt der Text nicht.
   - Unzufriedene Soldaten: So Cogan und Olam ha-Tanach. Der Krieg mit Jehuda war nicht gewonnen, im Westen drängten die Philister. Ähnlich Daʿat Mikra: Nach Jerowams Niederlage gegen Awijam und ohne Erfolg vor Gibbeton hatte die Familie ihr Ansehen verloren.
   - Er wollte selbst König sein: So Alex Israel und Helfgot mit Ralbag.
@@ -263,6 +264,7 @@ Das Reich ist geteilt, und zwischen Jehuda und Israel herrscht Krieg. In Jerusal
   - Alle waren einverstanden: So überlegt Daʿat Mikra. Vielleicht stand das ganze Volk hinter dem Sturz von Jerowams Haus.
   - Ein Vorzeichen: Cogan fragt, ob das Wort auf den Streit nach Baschas Tod vorausweist, wenn das Volk in zwei Hälften zerfällt (16,21). In der Septuaginta fehlt „ganz“.
 - *Lange, aber leer:* Bascha regiert länger als Jerowam. Trotzdem erzählt das Buch aus dieser ganzen Zeit fast nur, was ihm misslang.
+- *Was sagen die Ausgrabungen?* Sie zeigen Jahre, in denen es aufwärtsging. Auf dem Hügel, den man für Tirza hält, wurde um 900 v. aus einem Dorf schnell eine Stadt. Zur selben Zeit wuchsen auch Megiddo, Jokneam und Hazor wieder. Sergi hält es für gut möglich, dass dies Baschas Reich war. Beweisen lässt es sich nicht, denn sein Name steht auf keinem Fund.
 
 **34 Er tut, was in den Augen des Ewigen böse ist, und geht den Weg Jerowams und in dessen Sünde, zu der er Israel verführt hatte.**
 - *Was hat der Umsturz also gebracht?* Einen neuen König auf dem alten Weg (Leibtag). Derselbe Satz stand über Nadaw (V. 26), den er erschlagen hat. Wer nur ein zweiter Jerowam ist, hat kein besseres Recht auf den Thron als der erste (Helfgot mit Abarbanel). Darum kommt nun ein Prophet zu ihm (16,1).

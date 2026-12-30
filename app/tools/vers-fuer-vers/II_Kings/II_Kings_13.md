@@ -1,6 +1,6 @@
 # 2 Könige 13 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; Cogan/Tadmor; Olam ha-Tanach; N. Helfgot (Vorträge); McKenzie; R. Alter; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; Cogan/Tadmor; Olam ha-Tanach; N. Helfgot (Vorträge); McKenzie; R. Alter; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Wir sind wieder im Nordreich. Aram hat Israel fast zerschlagen. Da betet König Jehoachas, und Gott schafft Luft (V. 1–9). Sein Sohn Joasch wird König (V. 10–13). Er steht weinend am Bett des sterbenden Elischa und schießt auf dessen Wort einen Pfeil nach Osten (V. 14–19). Elischa stirbt, und selbst sein Grab schenkt noch Leben (V. 20–21). Zum Schluss heißt es, warum Israel überlebt hat: wegen des Bundes mit den Vätern (V. 22–25).
 
@@ -27,6 +27,8 @@ Wir sind wieder im Nordreich. Aram hat Israel fast zerschlagen. Da betet König 
 - *Wie mächtig war Hasael?* Er schuf ein Reich, das von den Philistern bis weit nach Nordsyrien reichte (Olam ha-Tanach). Das weiß man nicht nur aus der Bibel.
   - Ein bronzener Pferdeschmuck: Er kam im Heiligtum der Hera auf der griechischen Insel Samos ans Licht. Die Inschrift sagt, der Gott Hadad habe ihn „unserem Herrn Hasael“ gegeben, in dem Jahr, als er den Fluss überquerte (Olam ha-Tanach).
   - Ein Elfenbein: Auf einer Schnitzerei aus Arslan Tasch in Nordsyrien steht „für unseren Herrn Hasael“. Vermutlich hatten es die Assyrer erbeutet oder als Tribut bekommen (Olam ha-Tanach).
+  - Der Stein von Tel Dan: Er feiert einen Sieg über Israel, und die meisten schreiben ihn Hasael zu (siehe zu 8,28). Sergi schließt daraus: Dan gehörte damals ihm, und er machte es zu einem königlichen Heiligtum. Auch Hazor sei in dieser Zeit seine Stadt gewesen, mit großen Lagerhäusern.
+  - Darüber wird gestritten: Der Ausgräber A. Ben-Tor setzt dieses Hazor früher an, in die erste Hälfte des 9. Jh. v. Andere sehen in Dan und Hazor nichts, was eindeutig aramäisch wäre. Sergi antwortet: An Töpfen und Mauern erkennt man nicht, welchem König eine Stadt gehorchte.
 - *Wer ist dieser Ben-Hadad?* Der dritte König dieses Namens (Daʿat Mikra, Cogan/Tadmor). Er trägt den Namen des Königs, den sein Vater ermordet hatte (8,15). Man kennt ihn auch aus der Inschrift des Königs Sakkur von Hamat.
 - *Und Elischa?* Von ihm hört man seit Jehus Salbung (9,1–3) über vierzig Jahre lang nichts. Daʿat Mikra (Einleitung) vermutet eine Absicht: Der Prophet schwieg, weil er mit der Art, *wie* Jehu gemordet hatte, nicht einverstanden war.
 
@@ -63,6 +65,7 @@ Der Vers blickt zurück und erklärt, wie groß die Not in V. 4 war (Radak).
 - *Wie wenig sind zehn Wagen?* Achaw hatte einige Jahrzehnte vorher nach einer assyrischen Inschrift zweitausend Wagen in die Schlacht von Karkar geschickt (siehe zu 1 Kön 22,1). Jetzt ist Israel praktisch entwaffnet, und zehn Wagen reichen gerade für eine Ehrenwache (Alex Israel, Alter, Daʿat Mikra, Olam ha-Tanach).
   - Und die zehntausend zu Fuß? Das klingt nach viel. Aber damals entschieden Wagen und Reiter die Schlacht. Ohne sie war ein Fußheer gegen Aram machtlos (Cogan/Tadmor).
 - *Welches Bild steckt dahinter?* „Wie Staub beim Dreschen“, *ke-afar la-dusch* (כֶּעָפָר לָדֻשׁ). Beim Dreschen fährt ein schwerer Schlitten über das Korn. Amos wirft Damaskus vor, es habe Gilead „mit eisernen Dreschschlitten gedroschen“, *al duscham* (עַל־דּוּשָׁם, Am 1,3). Auch der assyrische König Tiglat-Pileser prahlt, er habe Feinde wie mit einem Dreschschlitten zermalmt (Cogan/Tadmor).
+- *Wie sah es im Land aus?* Die Jesreelebene und das Tal von Bet-Schean, sonst dicht besiedelt, blieben nach den Grabungen einige Jahrzehnte lang fast leer. Erst im 8. Jh. v. baute man dort wieder Städte. Sergi folgert: Jehu und Jehoachas regierten wohl nur noch das Bergland um Schomron.
 - *Ein schwacher König und ein starker Prophet:* Gleich wird Joasch Elischa „Wagen Israels und seine Reiter“ nennen (V. 14). Reiter, *paraschim* (פָּרָשִׁים), und Wagen, *rechew* (רֶכֶב), sind genau das, was er nicht mehr hat (Daʿat Mikra).
 
 **8–9 Was sonst noch von Jehoachas zu sagen ist, alles, was er getan hat, und seine Heldentaten, das steht im Buch der Geschichte der Könige von Israel. Jehoachas legt sich zu seinen Vätern, und man begräbt ihn in Schomron. Sein Sohn Joasch wird König an seiner Stelle.**
@@ -164,6 +167,10 @@ Der Erzähler hält an und sagt, warum es Israel noch gibt.
 **24–25 Hasael, der König von Aram, stirbt, und sein Sohn Ben-Hadad wird König an seiner Stelle. Da nimmt Jehoasch, der Sohn des Jehoachas, Ben-Hadad, dem Sohn Hasaels, die Städte wieder ab, die der seinem Vater Jehoachas im Krieg genommen hatte. Dreimal schlägt ihn Joasch und bringt die Städte Israels zurück.**
 - *Dreimal, genau wie gesagt:* „Dreimal“, *schalosch peamim* (שָׁלֹשׁ פְּעָמִים), hatte Joasch auf die Erde geschlagen, dreimal siegt er (V. 18–19; Alter, Daʿat Mikra). Das ist mehr, als man nach V. 7 hoffen durfte, und weniger, als möglich war.
 - *Welche Städte waren das?* Vor allem im Ostjordanland (Daʿat Mikra) oder eher westlich des Jordan (Cogan/Tadmor). Den Osten hatte Hasael nämlich schon Jehu abgenommen (10,32–33). Ganz stellt erst Jerowam II. die alten Grenzen wieder her (14,25).
+- *Sieht man die Wende auch in der Erde?* Sergi meint: ja, im Norden, in Dan.
+  - Der zerschlagene Stein: Um 800 v. wurde Dan gewaltsam zerstört. Wer es wieder aufbaute, benutzte Stücke von Hasaels Siegesstein als Baumaterial. Für Sergi waren das Israeliten: Das Denkmal des Feindes sollte verschwinden.
+  - Namen auf Krügen: Auf gestempelten Henkeln aus Dan stehen Namen wie *Secharjaw* (זכריו). So, mit *-jaw* am Ende, schrieb man den Gottesnamen vor allem im Nordreich. Ähnliche Stempel kennt man sonst nur aus Schomron und aus et-Tell am See Kinneret. Ein sicherer Beweis ist das auch für Sergi nicht.
+  - Joasch oder sein Sohn? Das lässt sich nicht trennen. Sergi schreibt die Rückkehr nach Norden beiden zu, Joasch und Jerowam II., ebenso die Zerstörungen in En-Gew und et-Tell. Unser Vers nennt keine Stadt mit Namen.
 - *Was weiß man aus Assyrien?* Auf einem Denkmal Adad-Niraris III. aus Tell er-Rima im heutigen Nordirak steht: Er empfing den Tribut „Joaschs von Schomron“, dazu den von Tyrus und Sidon. Der König von Damaskus musste viel mehr zahlen, zweitausend Talente Silber (Cogan/Tadmor, Anhang).
   - Der Preis der Freiheit: Israel war Aram los und zahlte nun an Assyrien. Vorerst dauerte das nicht lange, denn die Assyrer hatten bald andere Sorgen (Olam ha-Tanach). Aber sie werden wiederkommen.
   - Der Bibeltext erwähnt den Tribut nicht.

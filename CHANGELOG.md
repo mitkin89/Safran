@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Urim, 1 and 2 Kings:** new notes on excavations (Samaria, Jezreel, Megiddo, Tirzah, Dan, Hazor, Tel Rehov) after Omer Sergi’s book of 2026, with dissenting views.
 - **Book field at the top left:** below the recently opened places it also lists your last search terms; a click repeats the search. Searches started from this field are now remembered under “Recent searches” as well.
 - The “…” menu now names Safran’s author, Igor Mendel Itkin.
 - **JPS 1985** now has its own small picture beside the version: the title from the cover.

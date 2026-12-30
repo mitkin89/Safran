@@ -1,6 +1,6 @@
 # 2 Könige 14 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; McKenzie; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; McKenzie; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Zwei Könige stehen in diesem Kapitel nebeneinander. In Jerusalem beginnt Amazja gut. Er straft die Mörder seines Vaters und schont ihre Kinder, und er besiegt Edom (V. 1–7). Dann fordert er den König von Israel heraus und verliert alles: das Heer, die Freiheit, ein Stück der Stadtmauer und den Tempelschatz (V. 8–14). Am Ende wird er in Lachisch ermordet (V. 15–22). Im Norden regiert danach Jerowam II. einundvierzig Jahre lang. Er tut Böses, und doch wird Israel unter ihm so groß wie zu Schlomos Zeit (V. 23–29).
 
@@ -167,6 +167,9 @@ Kein König des Nordens regierte länger (Daʿat Mikra).
   - Ein Siegel aus Megiddo mit einem brüllenden Löwen: „Dem Schema, dem Diener Jerowams“. Kitchen, Olam ha-Tanach und Daʿat Mikra weisen es diesem Jerowam zu. Zu einer anderen Ansicht siehe 1 Kön 14,19.
   - Beschriftete Tonscherben aus Schomron, eine Art Lieferscheine für Wein und Öl. Viele gehören wohl in diese Jahre (Kitchen, Alex Israel). Manche setzen sie früher an (siehe zu 13,6).
   - Große Bauten in Dan, Hazor, Megiddo und Schomron, dazu Schmuck aus Elfenbein (Alex Israel, Olam ha-Tanach). In Tirza standen ein neuer Palast und schöne Häuser (Kitchen).
+  - Pferde in Megiddo: Wo Omris Familie ihre Paläste gehabt hatte, standen jetzt große Ställe. Sergi denkt mit anderen an Zucht und Ausbildung von Kriegspferden, die Israel auch verkaufte. Dazu passt für ihn, dass das Siegel des Schema gerade hier lag.
+  - Eine Station in der Wüste: Kuntillet Adschrud liegt weit im Süden, am Rand des Sinai. Sergi versteht es als Posten des Königs von Israel an der Straße, auf der kostbare Waren aus Südarabien kamen. Ein Wandbild dort zeigt vielleicht sogar den König.
+- *Wer bezahlte den Glanz?* Die kleinen Leute, sagt Sergi. Sie arbeiteten auf den Gütern des Königs, auf seinen Baustellen und in den Ställen. Oben wuchs der Reichtum, unten die Not. Gegen dieses Unrecht redet Amos (Am 2,6–8; 5,11).
 
 **24 Er tut, was in den Augen des Ewigen böse ist. Er lässt nicht ab von allen Sünden Jerowams, des Sohnes Newats, der Israel zur Sünde verführt hat.**
 - *Sonst nichts?* Das Buch hat für einundvierzig glänzende Jahre nur sieben Verse. Olam ha-Tanach vermutet Absicht: Einem König, der Böses tut, soll man nicht zu viele Komplimente machen. Schon Omri ging es so (1 Kön 16,21–28).
@@ -174,6 +177,7 @@ Kein König des Nordens regierte länger (Daʿat Mikra).
 
 **25 Er ist es, der die Grenze Israels wiederherstellt, von Lebo-Hamat bis zum Meer der Arawa, nach dem Wort des Ewigen, des Gottes Israels, das er durch seinen Diener Jona gesprochen hatte, den Sohn Amittais, den Propheten aus Gat-Hefer.**
 - *Wie groß ist das?* So groß wie unter Schlomo, als ganz Israel „von Lebo-Hamat“ zur Einweihung des Tempels kam (1 Kön 8,65). *Lewo Hamat* (לְבוֹא חֲמָת) liegt im Norden. Meist denkt man an Lebwe in der Libanonebene (Cogan/Tadmor, Olam ha-Tanach). Daʿat Mikra sucht es viel weiter nördlich, bei Antiochia. Das „Meer der Arawa“, *jam ha-arawa* (יָם הָעֲרָבָה), ist das Tote Meer.
+- *Reichte Israel wirklich so weit?* Olam ha-Tanach und Daʿat Mikra nehmen die Grenzen beim Wort. Sergi hält sie für wohl übertrieben, das Wachstum selbst aber für echt. In Dan und Hazor sieht er in dieser Zeit wieder Israel herrschen (siehe zu 13,25), und das Reich sei größer gewesen als unter Omris Haus.
 - *Warum „wiederherstellen“ und nicht „erobern“?* *Heschiw* (הֵשִׁיב) heißt „zurückbringen“. Das Buch erzählt keinen Raubzug. Es erzählt, wie etwas Verlorenes heimkommt. Bei Eilat im Süden stand dasselbe Verb (V. 22). Beide Reiche zusammen haben nun fast die alten Grenzen (Daʿat Mikra, Olam ha-Tanach).
 - *Wer antwortet auf diesen Vers?* Der Prophet Amos. Die Leute jubelten: „Haben wir nicht aus eigener Kraft Karnajim genommen?“ Da kündigte er ein Volk an, das Israel bedrängen wird „von Lebo-Hamat bis zum Bach der Arawa“ (Am 6,13–14). Es sind fast dieselben Grenzen wie hier. So weit wie das Glück wird auch das Unglück reichen (Daʿat Mikra, Olam ha-Tanach).
 - *Ist das der Jona mit dem großen Fisch?* *Jona ben Amittai* (יוֹנָה בֶן־אֲמִתַּי) kommt nur hier und in seinem eigenen Buch vor.

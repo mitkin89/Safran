@@ -1,6 +1,6 @@
 # 1 Könige 16 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; McKenzie; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; McKenzie; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Das Kapitel bleibt im Nordreich und eilt durch fünf Könige. Ein Prophet kündigt Bascha an, dass es seinem Haus wie dem Haus Jerowam ergehen wird (V. 1–7). Sein Sohn Ela wird betrunken erschlagen, sein Mörder Simri hält sich sieben Tage (V. 8–20). Danach kämpfen Omri und Tiwni jahrelang um den Thron. Omri siegt und baut die neue Hauptstadt Schomron (V. 21–28). Sein Sohn Achaw heiratet Isewel und baut dem Baal einen Tempel. Am Ende steht der Wiederaufbau Jerichos (V. 29–34).
 
@@ -94,6 +94,7 @@ Das Kapitel bleibt im Nordreich und eilt durch fünf Könige. Ein Prophet kündi
 - *Warum nehmen sie Simri nicht an?* Er hatte nur seine Wagentruppe, die Masse der Soldaten stand hinter ihrem eigenen General (Alter, McKenzie). Man wollte schnell Tatsachen schaffen (Olam ha-Tanach). So wird später auch Jehu im Feldlager zum König ausgerufen (2 Kön 9,13).
 - *Wer war Omri?* Auch bei ihm fehlen Vater und Stamm.
   - Aus Jissachar: So vermutet es Daʿat Mikra, und Cogan erwähnt es. Die Familie hatte Land in Jesreel (21,1), und zu Davids Zeit gab es einen Fürsten Omri aus diesem Stamm (1 Chr 27,18). Vielleicht hatte Bascha ihn als Stammesgenossen befördert.
+  - Aus dem Bergland um Schomron: So Sergi, wegen der Funde unter dem Palast (siehe zu V. 24).
   - Ein Fremder: Manche Forscher schlossen das aus seinem Namen. Cogan und McKenzie halten es für überzogen.
   - Der Name: *Omri* (עָמְרִי) hängt vielleicht mit „leben“ oder „dienen“ zusammen (Olam ha-Tanach, Daʿat Mikra). Sicher ist es nicht.
 
@@ -108,6 +109,7 @@ Das Kapitel bleibt im Nordreich und eilt durch fünf Könige. Ein Prophet kündi
   - Eine Heldentat ist es nicht: So McKenzie. Der Text rühmt dieses Ende nirgends. Der nächste Vers spricht nur von Simris Sünden.
 - *Was ist die „Burg“?* *Armon* (אַרְמוֹן) heißt sonst „Palast“, hier wohl der befestigte Teil davon (Daʿat Mikra, McKenzie). In den erzählenden Büchern kommt das Wort hier zum ersten Mal vor (Alter).
 - *Was zeigt der Spaten?* Auf dem Hügel, den man für Tirza hält, fand man eine Schicht aus dieser Zeit, die zerstört wurde. Kitchen überlegt, ob das Simris Feuer war. Darüber begann jemand ein großes Gebäude und ließ es offenbar unfertig liegen. Das würde zu Omri passen, der die Stadt nach sechs Jahren verließ (V. 23).
+  - Auch Sergi setzt diese Zerstörung an, wohl ins frühe 9. Jh. v. Die Stadt hatte da erst kurze Zeit bestanden.
 
 **19–20 Er stirbt wegen seiner Sünden, die er begangen hatte, indem er tat, was in den Augen des Ewigen böse ist, und den Weg Jerowams ging und dessen Sünde tat, Israel zu verführen. Was sonst von Simri zu sagen ist und die Verschwörung, die er anzettelte, das ist im Buch der Geschichte der Könige von Israel aufgeschrieben.**
 - *Wie kann man in sieben Tagen ein Volk verführen?* Diese Frage stellt schon Radak (bei Daʿat Mikra), ähnlich Cogan.
@@ -149,6 +151,10 @@ Das Kapitel bleibt im Nordreich und eilt durch fünf Könige. Ein Prophet kündi
 - *Hieß der Berg schon vorher so?* Der Vers nennt ihn gleich am Anfang „den Berg Schomron“.
   - Ja: So Ralbag, Radak und Daʿat Mikra. Es gab dort schon eine Siedlung. Bei Grabungen fand man ältere Anlagen für Wein und Öl (Cogan). Vielleicht stammt der Name von der Sippe Schimron aus dem Stamm Jissachar (1 Chr 7,1; Daʿat Mikra).
   - Die Erklärung kam später dazu: So Cogan. Viele Bergnamen enden auf *-on*, etwa Hermon und Lebanon. Mit *Schemer* (שֶׁמֶר) habe man den Namen *Schomron* (שֹׁמְרוֹן) erst nachträglich verbunden.
+- *Wie sah Omris Palast aus?* Den Gipfel ließ der König zu einer Plattform abarbeiten. Rundherum schlug man den Fels ab, sodass eine etwa vier Meter hohe Kante stehen blieb. Darauf stand der Palast aus glatt behauenen Steinen, und man sah ihn von Weitem (Sergi).
+- *Gehörte der Berg schon Omris Familie?*
+  - Ja: So Sergi. Vor dem Palast lag hier ein Landgut mit Anlagen, die in den Fels gehauen waren. Der Bauherr ließ es bestehen. Sergi schließt daraus, dass Omris Familie durch dieses Land reich geworden war.
+  - Nein: So unser Vers. Omri kauft den Berg von einem anderen, und der Preis steht dabei. Auch ein Käufer kann ein Gut weiter nutzen.
 - *Ein Gegenstück zu Jerusalem:* Omri kauft einen Berg und baut die Stadt, sein Sohn baut darin ein „Haus“, aber für den Baal (V. 32). Genauso hatten David und Schlomo gehandelt, der Vater für die Stadt, der Sohn für das Haus Gottes (Leibtag). Auch Schomron war an keinen Stamm und keine alte Überlieferung gebunden, wie Jerusalem zur Zeit Davids (Helfgot, Olam ha-Tanach). Man fand dort feine Mauern, wie phönizische Meister sie bauten. Die hatten auch in Jerusalem gearbeitet (Cogan).
 - *Ein Lob im Talmud:* „Warum wurde Omri für würdig befunden, König zu sein? Weil er dem Land Israel eine Stadt hinzufügte“, sagt Rabbi Jochanan (Sanhedrin 102b). Es ist das einzige Gute, das die Rabbinen in diesem ganzen Abschnitt finden (Daʿat Mikra).
 - *Wie wichtig wurde die Stadt?* Nach ihr nannte man bald das ganze Reich „Schomron“. Hoch über einem fruchtbaren Tal gelegen, war sie stolz und reich. Jeschajahu verspottet sie als „stolze Krone der Betrunkenen Efrajims“ (Jes 28,1). Herodes baute sie später neu und nannte sie zu Ehren des Kaisers Sebaste. Das Dorf heißt noch heute Sebastia (Daʿat Mikra).

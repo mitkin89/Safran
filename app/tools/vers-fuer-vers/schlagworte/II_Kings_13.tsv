@@ -18,6 +18,8 @@ ba7e19730a
 ef4a792b7a	hist
 0d57c28de1	arch
 6f7bc83683	arch
+ea67943fa4	arch,hist
+577aa45100	arch,hist
 66efdae97f	hist
 4eeab640f9	prophetie
 dc120b3aa4	
@@ -46,6 +48,7 @@ f332b4781e
 f84f9b0e5f	krieg,hist
 eecf7fcc35	krieg
 a489ab2985	sprache,orient
+05bea838d8	arch,krieg
 d26c114e7c	aufbau
 977e7942b6	sprache
 78ea00ea50	sprache
@@ -127,6 +130,10 @@ d7836d46e1	midrasch,ethik
 b521cfc3c0	tradition
 6fc08b3883	prophetie
 f39d558ab4	ort
+4623ef139b	arch
+acfd530b72	arch,krieg
+8e22d93bd4	arch,sprache
+7cc7e90fa6	hist
 2708d41d7d	arch,hist
 eef8b11c42	hist
 c808260ddb	

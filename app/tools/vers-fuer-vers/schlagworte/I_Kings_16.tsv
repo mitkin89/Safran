@@ -63,6 +63,7 @@ dd9cfdb4ab	krieg,hist
 92d17c568c	hist
 8391c867f7	person
 870deb8ca5	person
+9aca1f21ef	person,arch
 813cd0a42c	sprache
 4e360d0a31	sprache
 a2a80b7795	krieg
@@ -73,6 +74,7 @@ fdfe5c6cc7	sprache,ort
 6746ed2199	
 7992928104	sprache
 45bac01930	arch
+a53733f874	arch,hist
 3bc2b402fc	ethik
 1e9494c953	ethik
 8b47d2cbc0	ethik
@@ -104,6 +106,10 @@ d216b55fc2	ethik
 57258f871c	sprache
 0950b78c01	arch,sprache
 55794197d3	sprache
+1f08fb360f	arch
+378396bd1a	arch,hist
+a805587144	arch,hist
+e517ac6f60	tradition
 2b558eba6d	aufbau,arch
 46effa9c39	midrasch
 6b0fe08d67	hist,ort

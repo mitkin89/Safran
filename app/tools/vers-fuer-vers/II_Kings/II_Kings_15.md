@@ -1,6 +1,6 @@
 # 2 Könige 15 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; McKenzie; R. Alter; Olam ha-Tanach; K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; McKenzie; R. Alter; Olam ha-Tanach; K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Sieben Könige in achtunddreißig Versen. Am Anfang und am Ende steht je ein König aus Davids Haus: Asarja, der auch Usija heißt, und sein Sohn Jotam (V. 1–7.32–38). Dazwischen folgen fünf Könige Israels aufeinander, und vier von ihnen werden ermordet (V. 8–31). Von außen rückt eine neue Großmacht heran, Assyrien. Unter Menachem nimmt sie Geld, unter Pekach nimmt sie Land und Menschen. Nur zehn Jahre später ist das Nordreich verschwunden (Kap. 17).
 
@@ -194,6 +194,9 @@ Das ist die erste Vertreibung von Israeliten aus ihrem Land, von der die Bibel b
   - *Kedesch* (קֶדֶשׁ) war eine der Asylstädte (Jos 20,7).
   - *Chazor* (חָצוֹר) war die größte Stadt im Norden. Die Ausgräber fanden dort eine Schicht schwarzer Asche, einen Meter dick (Kitchen).
 - *Was schreibt Tiglat-Pileser selbst?* Seine Texte sind zerbrochen, aber einiges lässt sich lesen. Er nennt Orte in Galiläa, darunter Hannaton, Jotba und Merom, und zählt die Gefangenen: 625 aus der einen Stadt, 650 aus der nächsten. Als Summe stehen 13 520 da (Cogan/Tadmor, Olam ha-Tanach). Ein Bild aus seinem Palast zeigt, wie Gefangene aus der Stadt Aschtarot im Baschan weggeführt werden (Daʿat Mikra). Viele Dörfer in Galiläa standen danach leer (Kitchen). Der Historiker Tadmor (bei Daʿat Mikra) betont, dass trotzdem Israeliten dort zurückblieben.
+- *Sieht man den Feldzug in der Erde?* In Hazor, Megiddo, Jokneam und Tel Rechow endeten die Städte in diesen Jahren. Die meisten Archäologen schreiben das Tiglat-Pileser zu (Sergi).
+  - War das Reich schon vorher krank? Sergi meint: ja. Dan und Awel-Bet-Maacha seien nach den Tongefäßen schon etwas früher zerstört oder verlassen worden, auch Dor an der Küste. Nach Jerowams Tod habe Schomron die Ränder nicht mehr halten können. Dazu passen die vielen Königsmorde in diesem Kapitel.
+  - Was spricht dagegen? Unser Vers nennt Awel-Bet-Maacha ausdrücklich unter den Städten, die Tiglat-Pileser nahm. Und Tongefäße lassen sich selten auf wenige Jahre genau datieren.
 - *Welcher Stamm ging zuerst in die Verbannung?* Darüber streiten im Midrasch zwei Rabbinen. Der eine sagt Reuwen und Gad, nach 1 Chr 5,26. Der andere sagt Sewulun und Naftali, nach Jes 8,23. Beides stimmt, meint Daʿat Mikra. Die Bibel berichtet von zwei Wegführungen.
 - *Was wurde aus dem goldenen Kalb in Dan?* Auch Dan lag im eroberten Gebiet. Nach Seder Olam (Kap. 22) nahm Tiglat-Pileser das Kalb mit. Daʿat Mikra führt dazu Hoschea an: „Auch das wird nach Assyrien gebracht“ (Hos 10,6), dort über das Kalb von Bet-El.
 - *Wer hatte dieselben Städte schon einmal genommen?* Ben-Hadad von Aram, von Asa mit Tempelgold gekauft (1 Kön 15,20). Damals kam das Land zurück. Diesmal nicht.
