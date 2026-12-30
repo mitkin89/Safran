@@ -1,6 +1,6 @@
 # 1 Könige 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; K. A. Kitchen; R. Alter; Leibtag (Vorträge); Ralbag; zu den Grabungen L. Webster u. a. (2023), A. Ben-Tor (2013), I. Finkelstein u. a. (2019). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; K. A. Kitchen; R. Alter; Leibtag (Vorträge); Ralbag; zu den Grabungen L. Webster u. a. (2023), A. Ben-Tor (2013), I. Finkelstein u. a. (2019); Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Gott erscheint Schlomo zum zweiten Mal. Er nimmt den Tempel an und sagt zugleich, wann er ihn wieder aufgeben wird (V. 1–9). Dann folgen kurze Berichte aus der Verwaltung des Reiches: zwanzig Städte für Chiram, den König von Tyrus (V. 10–14), Festungen und Fronarbeit (V. 15–23), das Haus der Tochter Pharaos (V. 24), die Opfer an den Festen (V. 25) und eine Flotte, die Gold holt (V. 26–28).
 
@@ -123,6 +123,7 @@ Zur Frage, was die Ausgrabungen zeigen:
 - *Was wird dagegen eingewandt?*
   - Tore dieser Art gab es auch anderswo, zum Beispiel in Aschdod und Lachisch, und zum Teil später (Olam ha-Tanach).
   - Einige Forscher, vor allem Israel Finkelstein, setzen die Bauten rund hundert Jahre später an, in die Zeit der Könige Omri und Achaw. Besonders über das Tor von Megiddo wird gestritten (Olam ha-Tanach, Cogan, Kitchen).
+  - Sergi geht weiter: Er findet in den Schichten kein großes gemeinsames Reich. Israel im Norden und Jehuda im Süden seien getrennt entstanden, auf verschiedenen Wegen. Kitchen vertritt das Gegenteil (siehe die nächste Frage).
 - *Was spricht für Schlomos Zeit?* Kitchen nennt Gründe, die ohne die Bibel auskommen.
   - Die Schichten: In Hazor liegen zwischen diesem Tor und der Zerstörung durch die Assyrer (732 v.) mehrere Bauphasen. Beginnt man erst mit Achaw, müsste die Stadt alle sechzehn bis zwanzig Jahre umgebaut worden sein.
   - Die Entwicklung: Vorher gab es fast nur Dörfer. Plötzlich entstehen große, geplante Bauten. Das passt zu einem neuen, starken Königreich.
@@ -130,9 +131,11 @@ Zur Frage, was die Ausgrabungen zeigen:
 - *Was ergaben neuere Grabungen?* Der Streit dauert an, und er steht nicht bei jeder Stadt gleich.
   - Geser: Lyndelle Webster, Samuel Wolff, Steven Ortiz und andere maßen 2023 das Alter organischer Reste mit der Radiokarbonmethode. Danach entstand die Stadt mit dem Sechskammertor in der ersten Hälfte des 10. Jh. v. Das passt der Zeit nach zu Schaul, David oder Schlomo. Wer der Bauherr war, zeigt die Messung nicht.
   - Hazor: Amnon Ben-Tor, der nach Jadin dort grub, bleibt nach neuen Funden beim 10. Jh. v. (2013).
+  - Noch einmal Hazor: Sergi setzt den Bau dieser Stadt um 900 v. an, also einige Jahrzehnte nach Schlomo.
   - Megiddo: Finkelstein und seine Mitarbeiter setzen das Tor nach neuen Grabungen in die Zeit von Omris Familie, also ins 9. Jh. v. (2019). David Ussishkin widerspricht ihrer Deutung der Schichten (2020).
 - *Was verraten die Bauten über das Leben damals?* Die Tore waren sehr stark, die Mauern eher dünn. Olam ha-Tanach schließt daraus: Die Städte waren nicht nur Festungen, sie dienten auch der Verwaltung. In den Räumen der Mauer konnte man lagern und wohnen.
 - *Und die berühmten „Ställe Schlomos“ in Megiddo?* Ihre Ausgräber schrieben sie Schlomo zu. Heute gelten sie meist als Bauten aus der Zeit Achaws, und manche halten sie für Lagerhäuser (Olam ha-Tanach).
+  - Noch später: So Sergi. Die Ställe stehen dort, wo vorher die Paläste von Omris Familie waren, also gehören sie erst ins 8. Jh. v. Er denkt an Pferdezucht unter Jerowam II. (siehe zu 2 Kön 14,23).
 
 **16 Pharao, der König von Ägypten, war heraufgezogen, hatte Geser eingenommen und verbrannt und die Kanaaniter, die in der Stadt wohnten, getötet. Dann gab er sie seiner Tochter, der Frau Schlomos, als Mitgift.**
 Der Vers erklärt nebenbei, wie Geser zu Schlomos Reich kam.

@@ -1,6 +1,6 @@
 # 1 Könige 22 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; McKenzie; K. A. Kitchen; Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; McKenzie; K. A. Kitchen; Leibtag (Vorträge); Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 König Achaw will Ramot-Gilead von den Aramäern zurückholen. Jehoschafat, der König von Jehuda, zieht mit, möchte aber erst Gott fragen (V. 1–5). Vierhundert Propheten versprechen den Sieg. Nur einer, Michajehu, sieht das Unglück kommen, und dafür wird er geschlagen und eingesperrt (V. 6–28). Achaw verkleidet sich, wird trotzdem getroffen und stirbt (V. 29–40). Danach berichtet das Buch kurz über Jehoschafat (V. 41–51) und über Achaws Sohn Achasja (V. 52–54). Am Schluss steht hier eine Bilanz des ganzen ersten Teils der Könige.
 
@@ -212,8 +212,11 @@ Einen solchen Blick in eine Beratung bei Gott gibt es bei den Propheten sonst ka
 
 **39–40 Was sonst noch von Achaw zu sagen ist, alles, was er tat, das Elfenbeinhaus, das er baute, und alle Städte, die er baute, das steht im Buch der Geschichte der Könige Israels. Achaw legt sich zu seinen Vätern, und Achasja, sein Sohn, wird König an seiner Stelle.**
 - *Ein Haus aus Elfenbein?* *Bet ha-schen* (hier וּבֵית הַשֵּׁן), „Haus des Zahns“. Aus Elfenbein kann man kein Haus bauen. Wände und Möbel waren mit geschnitzten Täfelchen geschmückt. In Schomron fand man über fünfhundert Stücke im phönizischen Stil, mit Sphingen, Palmen und ägyptischen Göttern. Ob alle aus Achaws Zeit stammen, ist umstritten (Olam ha-Tanach, Cogan).
+  - Eher jünger: Sergi setzt den Fund mit C. Uehlinger wahrscheinlich ins 8. Jh. v., also näher an die Zeit des Amos. Dass Achaw ein solches Haus hatte, ist damit nicht widerlegt.
   - Amos dachte an solche Häuser: Hundert Jahre später klagt er über „Häuser aus Elfenbein“, *batte ha-schen* (בָּתֵּי הַשֵּׁן, Am 3,15), und über Reiche, die auf Elfenbeinbetten liegen, während das Volk leidet (Am 6,4).
 - *Welche Städte?* In Schomron, Megiddo, Hazor und Dan stammen große Mauern und Bauten aus dieser Zeit, dazu wohl die großen Wasseranlagen in Hazor und Megiddo (Cogan, Olam ha-Tanach). Nur von Achaw sagt das Buch, dass er „alle Städte“ baute (Daʿat Mikra).
+  - Welche davon sicher? Sergi nennt Schomron, Megiddo und Jesreel. Hazor stand nach ihm schon vorher, und in Dan findet er aus Achaws Zeit nichts Sicheres.
+  - Wovon lebte der Hof? In Chorvat Tewet, am Nordostrand der Jesreelebene, fand man Hunderte Vorratskrüge, viel mehr, als ein Dorf braucht. Von dort gingen Getreide, Öl und Vieh in die Städte. Sergi, der dort selbst grub, hält es für ein Gut des Königs. In Schiqmona an der Küste stellte man Purpur her, nach den Ausgräbern ebenfalls für Omris Haus.
 - *Warum nur ein halber Satz dafür?* Das Buch weiß, wie erfolgreich er war. Es hält das nur nicht für das Entscheidende (Leibtag).
 - *„Er legte sich zu seinen Vätern“:* Das sagt man sonst nur von Königen, die friedlich starben. Bei Achaw passt es nicht recht. Cogan bemerkt den Widerspruch. Nach Daʿat Mikra steht der Satz bei Königen, die ein Grab bekamen. McKenzie hält eine andere Erklärung für gut: Der Satz sagt nichts über die Art des Todes. Er sagt, dass der Thron in der Familie blieb.
 - *Wie soll man Achaw sehen?*

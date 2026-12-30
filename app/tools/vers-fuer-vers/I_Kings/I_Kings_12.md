@@ -1,6 +1,6 @@
 # 1 Könige 12 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; R. Alter; Olam ha-Tanach; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht zu werden. Das Volk bittet um weniger Fronarbeit (V. 1–5). Die alten Ratgeber raten zum Nachgeben, die jungen zur Härte, und Rechawam folgt den jungen (V. 6–15). Darauf sagen sich die Stämme im Norden von Davids Haus los und machen Jerowam zu ihrem König (V. 16–20). Ein Prophet verhindert den Bürgerkrieg (V. 21–24). Jerowam aber fürchtet um seine Macht. Er stellt in Bet-El und Dan goldene Kälber auf, setzt eigene Priester ein und verlegt das Fest (V. 25–33).
 
@@ -251,6 +251,8 @@ Schlomo ist tot. Sein Sohn Rechawam geht nach Sichem, um dort zum König gemacht
 - *Hat man die Kälber gefunden?* Nein. In Bet-El fand sich bisher nichts, was zu diesem Heiligtum gehört. In Dan sieht es besser aus (Kitchen, Olam ha-Tanach, Cogan).
   - Der Bezirk: Im Norden der Stadt, bei der Quelle, lag ein heiliger Bezirk. Er war vom Ende des 10. Jh. v. bis in die Römerzeit in Gebrauch.
   - Das älteste Podest: Zwei Lagen großer Steinblöcke, etwa neunzehn Meter lang. Der Ausgräber A. Biran schreibt sie Jerowam zu. Dazu fand man große Krüge mit Schlangenbildern, Räucherständer und ein Wasserbecken. Alles ging nach ein, zwei Generationen im Feuer unter, vielleicht beim Angriff Ben-Hadads (15,20).
+  - Eine andere Datierung: Der Archäologe E. Arie setzt diese Schicht rund hundert Jahre später an, und Sergi folgt ihm. Zu Jerowams Zeit sei Dan kaum bewohnt gewesen. Das große Heiligtum habe zuerst Hasael von Aram gehört (siehe zu 2 Kön 13,3) und dann Jerowam II. Das Podest selbst sei wohl noch viel jünger, aus der Perserzeit (nach L. Tsfania-Zias, 2025).
+  - Widerlegt das den Vers? Er sagt nur, dass ein Kalb nach Dan kam. Von einem großen Bau an diesem Ort spricht er nicht. Und unter Archäologen ist der Streit offen: Biran, der dort jahrzehntelang grub, sah hier das Heiligtum Jerowams I.
   - Der Name: Auf einer Tafel aus dem 2. Jh. v. steht griechisch und aramäisch ein Gelübde für den „Gott, der in Dan ist“ (θεῷ τῷ ἐν Δάνοις). Damit ist gesichert, dass der Hügel wirklich Dan ist.
   - In Israel gefunden: Kleine Stiere aus Bronze kennt man aus Hazor und aus dem Bergland von Schomron (Daʿat Mikra, Cogan).
 - *Zwei Verben:* „Er stellte“, *wa-jasem* (וַיָּשֶׂם), in Bet-El und „er gab“, *natan* (נָתַן), nach Dan. Daʿat Mikra sieht darin nur Abwechslung im Ausdruck.

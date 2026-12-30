@@ -1,6 +1,6 @@
 # 2 Könige 17 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; Olam ha-Tanach; R. Alter; K. A. Kitchen; Leibtag (Vorträge); Ralbag; zu den Funden und den Verschleppten R. E. Tappy und K. Radner (2018); zu den Samaritanern R. Pummer (2015) und G. Knoppers (2013). In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; Olam ha-Tanach; R. Alter; K. A. Kitchen; Leibtag (Vorträge); Ralbag; zu den Funden und den Verschleppten R. E. Tappy und K. Radner (2018); zu den Samaritanern R. Pummer (2015) und G. Knoppers (2013); Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Hoschea ist der letzte König des Nordreichs. Er zahlt Assyrien Abgaben, wendet sich dann heimlich an Ägypten und landet im Gefängnis. Schomron wird drei Jahre belagert und fällt, ein Teil des Volkes wird verschleppt (V. 1–6). Nun hält das Buch an und fragt: Warum musste es so kommen? (V. 7–23) Danach erzählt es, wer an die Stelle der Verschleppten kam. Die neuen Siedler lernen, den Gott des Landes zu fürchten, und behalten doch ihre alten Götter (V. 24–33). Am Ende steht eine zweite Mahnrede über den Bund und das Vergessen (V. 34–41).
 
@@ -86,6 +86,7 @@ Damit endet das Nordreich, etwa zweihundert Jahre nach Jerowam.
   - Die Götter: Auf dem Prisma rechnet er zur Beute auch „die Götter, auf die sie vertrauten“. So redete jeder assyrische Sieger. Ob er wirklich Kultbilder aus Schomron mitnahm, weiß man nicht.
   - Danach: Er baute die Stadt wieder auf, siedelte Menschen aus anderen Ländern an und setzte einen Statthalter ein. Aus dem Königreich wurde die Provinz Samerina.
 - *Lag Schomron in Trümmern?* Daʿat Mikra nimmt an, dass Sargon die Stadt bis auf den Grund zerstörte. Es beruft sich auf den Propheten Micha: „Ich mache Schomron zum Steinhaufen im Feld“ (Mi 1,6). Der Archäologe R. E. Tappy (2018) hat die alten Grabungsberichte neu geprüft. Eine zusammenhängende Schicht der Zerstörung aus diesen Jahren findet er nicht. Vielleicht riegelten die Assyrer die Hauptstadt nur ab und verwüsteten das Land ringsum.
+  - Auch Sergi schreibt, dass die Stadt verschont wurde. Die Assyrer machten sie zum Sitz ihrer Provinz.
   - Deutlicher ist das Ende in Tirza, der alten Hauptstadt. Sie wurde in diesen Jahren zerstört (Kitchen).
 - *Wurden wirklich alle verschleppt?* Der Vers klingt so (Olam ha-Tanach). Sargons Zahl ist aber viel kleiner als die Bevölkerung des Landes. Helfgot und Alex Israel unterscheiden mehrere Gruppen, und auch Daʿat Mikra, Olam ha-Tanach und Kitchen gehen davon aus, dass viele blieben.
   - Schon früher verschleppt: die Menschen aus Galiläa und dem Ostjordanland (15,29).

@@ -1,6 +1,6 @@
 # 2 Könige 9 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; R. Alter; Olam ha-Tanach; McKenzie; Leibtag (Vorträge); K. A. Kitchen; Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan/Tadmor; R. Alter; Olam ha-Tanach; McKenzie; Leibtag (Vorträge); K. A. Kitchen; Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 Elischa schickt einen jungen Propheten an die Front. Er soll den Offizier Jehu heimlich zum König salben (V. 1–10). Die anderen Offiziere rufen Jehu sofort zum König aus (V. 11–15). Er rast nach Jesreel und tötet dort Jehoram, den König Israels, und Achasja, den König Jehudas (V. 16–29). Zuletzt stirbt die Königinmutter Isewel (V. 30–37). In Kap. 10 geht der Umsturz weiter.
 
@@ -33,6 +33,7 @@ In diesem Augenblick liegt König Jehoram verwundet in Jesreel, und Achasja von 
   - Sein Name: *Jehu* (יֵהוּא) bedeutet etwa „Er ist es, der Ewige“. Der Mann, der den Baal beseitigen wird, trägt das Bekenntnis schon im Namen (Olam ha-Tanach, McKenzie). Helfgot hört, wie ähnlich *Jehu* und *Elijahu* klingen.
   - Seine Familie: Meist heißt er einfach „Sohn Nimschis“, *ben Nimschi* (בֶּן־נִמְשִׁי), nach dem Großvater. Dieser war wohl bekannter als der Vater, oder die ganze Sippe hieß so (Cogan/Tadmor, Olam ha-Tanach). Vielleicht wollte man auch eine Verwechslung vermeiden, denn ein König von Jehuda hieß Jehoschafat.
   - Drei Funde: Auf Vorratskrügen aus dem 10. und 9. Jh. v. steht in alter Schrift derselbe Name, ohne Vokale (נמש). Zwei fand man in Tel Rechow im Tal von Bet-Schean, einen nicht weit davon in Tel Amal. Die Ausgräber um A. Mazar halten es darum für möglich, dass Jehus Familie aus dieser Gegend kam. Beweisen lässt es sich nicht.
+  - Eine mächtige Familie: Auf einem der Krüge aus Tel Rechow steht „dem Mundschenk Nimschis“ (לשקינמש). Wer einen Mundschenk hat, ist ein großer Herr. Tel Rechow war damals die reichste Stadt der Gegend. Sergi vermutet, dass Omris Haus im Tal von Bet-Schean nur mit Hilfe dieser Familie regieren konnte. Das würde erklären, warum gerade ein Nimschi den Thron übernehmen konnte.
   - Sein Stamm: Raschi zählt ihn zu Menasche. Im Hebräischen hat *Nimschi* (נִמְשִׁי) dieselben Buchstaben wie *menaschi* (hier וְהַמְנַשִּׁי, 10,33), „aus Menasche“. Daʿat Mikra hält das für möglich.
 - *Kannte er die Propheten schon?* Als Gott am Horeb seinen Namen nennt, fragt Elijahu nicht, wer das sei (1 Kön 19,16). Später beruft Jehu sich dauernd auf Elijahu. Alex Israel (mit Rozenson) überlegt darum, ob er den Prophetenschülern nahestand. Beweisen lässt es sich nicht.
 - *Zwei Besuche:* Achasja kommt, um Jehoram zu „sehen“, *lirʾot* (לִרְאוֹת, 8,29). Der Prophetenschüler soll nach Jehu „sehen“, *u-rʾe* (וּרְאֵה). Der eine besucht den alten König, der andere sucht den neuen (Daʿat Mikra).

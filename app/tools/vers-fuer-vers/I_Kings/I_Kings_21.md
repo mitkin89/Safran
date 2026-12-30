@@ -1,6 +1,6 @@
 # 1 Könige 21 – Zusammenfassung aus Kommentaren
 
-Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; McKenzie; Leibtag (Vorträge); Ralbag. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
+Grundlage: Daʿat Mikra (J. Kil); Alex Israel; N. Helfgot (Vorträge); Cogan; Olam ha-Tanach; R. Alter; McKenzie; Leibtag (Vorträge); Ralbag; Sergi. In eigenen Worten, mit KI erstellt, durch weitere KI-Agenten gegen die Quellen geprüft, noch nicht von einem Menschen redigiert.
 
 König Achaw hätte gern den Weinberg neben seinem Palast in Jesreel. Nawot, der Besitzer, verkauft das Erbe seiner Väter nicht (V. 1–4). Achaw schmollt, und Königin Isewel nimmt die Sache in die Hand. Sie lässt Nawot mit falschen Zeugen anklagen und hinrichten (V. 5–14). Achaw nimmt den Weinberg in Besitz. Dort steht plötzlich Elijahu: „Hast du gemordet und auch noch geerbt?“ (V. 15–24). Der König fastet und trauert, und Gott schiebt einen Teil der Strafe auf (V. 25–29).
 
@@ -28,6 +28,8 @@ König Achaw hätte gern den Weinberg neben seinem Palast in Jesreel. Nawot, der
   - Er braucht das Grundstück nicht: So Daʿat Mikra mit Malbim. Regiert wird in Schomron. In Jesreel hat Achaw nur ein Haus für sich, wohl für den Winter (vgl. Am 3,15). Es geht um keinen Nutzen für das Reich, nur um einen Wunsch des Königs.
   - Der Vater machte es anders: Daʿat Mikra vermutet einen Seitenblick auf Omri. Der hatte den Berg von Schomron ehrlich gekauft und bezahlt (16,24).
 - *Wo liegt Jesreel?* Auf einem Hügel am Rand der großen Ebene, etwa fünfzehn Kilometer östlich von Megiddo. Man blickt weit nach Osten, woher die Aramäer kamen. Ausgrabungen fanden eine große befestigte Anlage mit Türmen und Tor aus dem 9. Jh. v., also aus Achaws Zeit (Cogan), und einen etwa sechs Meter breiten Graben um die Stadt (Olam ha-Tanach).
+  - Ein Plan für drei Orte: Sergi vergleicht die Bauten in Jesreel, Schomron und Megiddo. Sie haben ähnliche Steine und dieselbe Bauweise, und alle sind weithin zu sehen. So zeigte eine neue Königsfamilie, wem das Land gehört.
+  - Nur kurz bewohnt: Nach wenigen Jahrzehnten lag die Anlage verlassen da, und man holte sich die guten Steine (Sergi; mehr zu 2 Kön 10,32).
 - *Was für ein Name ist Nawot?* *Nawot* (נָבוֹת) heißt in der Bibel sonst niemand. Einige denken an „sprießen“ (Olam ha-Tanach). Helfgot hört ein Wortspiel mit *nachalat awotai* (נַחֲלַת אֲבֹתַי), „Erbe meiner Väter“ (V. 3): Der Mann heißt fast so wie das, wofür er stirbt.
 - *Ein Weinberg beginnt manche Geschichte:* Mit denselben Worten *kerem haja* (כֶּרֶם הָיָה), „ein Weinberg gehörte …“, beginnt Jeschajahus Lied (Jes 5,1). Auch dort geht es darum, dass aus Recht Unrecht wird (Daʿat Mikra zur Sprache).
 - *Eine andere Lesart:* Die Septuaginta sagt „neben der *Tenne* Achaws“ (παρὰ τῷ ἅλῳ) statt „neben dem Palast“. Olam ha-Tanach hält das für einen Versuch, den Vers an 2 Kön 9 anzugleichen. In V. 2 sagt Achaw ja selbst: „neben meinem Haus“.
