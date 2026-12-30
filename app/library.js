@@ -1406,7 +1406,7 @@
   // ---------- Mehrere Stellen in einem Fenster: „gen 1:3, ex 7:9“, „gen 1:30-2:3“, „gen 1-3“ ----------
   const { normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, deHit, deNames } = window.Refs;
   // Titel passt zur Eingabe: Anfang des Titels, Anfang eines Titelworts oder – bei mehreren Wörtern („rashi genesis“) – jedes Eingabewort beginnt ein Titelwort
-  const titleHit = (title, b) => { const t = normT(title), aliasHit = window.LibraryWorks.titlesFor(title).some(a => normT(a) === b); return aliasHit || deHit(title, b) || t.startsWith(b) || t.split(' ').some(w => w.startsWith(b)) || (b.includes(' ') && b.split(' ').every(k => t.split(' ').some(w => w.startsWith(k)))); };
+  const titleHit = (title, b) => { const t = normT(title), aliasHit = window.LibraryWorks.titlesFor(title).some(a => normT(a) === b); return aliasHit || deHit(title, b) || window.Refs.deTitleHit?.(title, b) || t.startsWith(b) || t.split(' ').some(w => w.startsWith(b)) || (b.includes(' ') && b.split(' ').every(k => t.split(' ').some(w => w.startsWith(k)))); };
   const bestGroup = book => {
     const b = normT(book);
     const c = groups.filter(x => titleHit(x.title, b));
@@ -1867,8 +1867,9 @@
       const hits = groups.filter(g => titleHit(g.title, q) || (g.heTitle && g.heTitle.includes(book)));
       const byAuthor = groups.filter(g => !hits.includes(g)).map(g => { const a = authorHit(g, q); return a ? { title: g.title, heTitle: g.heTitle, cats: g.cats, by: a[0] } : null; }).filter(Boolean).slice(0, 6);
       const extra = opts.extra ? opts.extra(q).slice(0, 6) : [];
-      hits.sort((a, b) => (normT(a.title).startsWith(q) ? 0 : 1) - (normT(b.title).startsWith(q) ? 0 : 1));
-      const first = hits.filter(g => normT(g.title).startsWith(q)), other = hits.filter(g => !normT(g.title).startsWith(q));
+      const starts = g => normT(g.title).startsWith(q) || normT(window.Refs.deWork?.(g.title) || '').startsWith(q); // „Schabbat“ wie „Shabbat“
+      hits.sort((a, b) => (starts(a) ? 0 : 1) - (starts(b) ? 0 : 1));
+      const first = hits.filter(starts), other = hits.filter(g => !starts(g));
       list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra);
       if (full && /\p{L}/u.test(book)) { // Wortkarte, Personen, Orte, ANET; immer wählbar: das Wort im Tanach suchen
         const tg = jumpTargets(book, show, input);
@@ -1919,7 +1920,7 @@
   }
   attachSuggest($('#jump'));
   // getippte oder eingefügte Stelle: Sefaria-Link, Kürzel (bBer, m. Ber, Thren), deutsche Kommaschreibung (Jes 53,1-12) – siehe Refs.normalizeInputRef
-  const inputRef = q => window.Refs.normalizeInputRef(q, window.AutoRef ? { titleOf: window.AutoRef.titleOf, tractate: window.AutoRef.tractate } : {});
+  const inputRef = q => window.Refs.normalizeInputRef(window.Refs.fromDe ? window.Refs.fromDe(q) : q, window.AutoRef ? { titleOf: window.AutoRef.titleOf, tractate: window.AutoRef.tractate } : {});
   const looksLikeLink = q => /^\s*(?:https?:\/\/|www\.)/i.test(q);
   // Enter im Sprungfeld und im neuen Tab: Stelle öffnen, sonst die Wörter im Tanach suchen; search = immer suchen (Umschalt/Cmd+Enter)
   async function enterRef(raw, search) {

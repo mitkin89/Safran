@@ -50,6 +50,39 @@ function deRef(ref) {
   else rest = rest.map(s => has(TEIL, s) ? TEIL[s] : bibel(s) || (has(TRAKTAT, s) ? TRAKTAT[s] : s));
   const base = (/ on (.+)$/.exec(head) || [0, head])[1]; return [de, ...rest].join(', ') + (bibel(base) ? num.replace(/:/g, (x, i, s) => s.slice(s.lastIndexOf('-', i) + 1, i).includes(':') ? x : ',') : num);
 }
-R.deWork = deWork; R.deRef = deRef;
-if (typeof module !== 'undefined' && module.exports) module.exports = { deWork, deRef };
+// ---------- Eingabe: deutsche (und gemischte) Schreibweise → Sefaria-Titel ----------
+// Lautschlüssel: Eruwin = Eruvin, Awoda Sara = Avodah Zarah, Qidduschin = Kiddushin, Baba Mezia = Bava Metzia
+const laut = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[-.]/g, ' ').replace(/sch|sh|tz|ts|z/g, 's').replace(/kh|ch/g, 'h').replace(/ph/g, 'f').replace(/th/g, 't').replace(/[wv]/g, 'b').replace(/y/g, 'j').replace(/ck|q|c/g, 'k').replace(/ei/g, 'e').replace(/([a-hj-z])\1+/g, '$1').replace(/([aeiou])h(?![a-z])/g, '$1').replace(/\s+/g, ' ').trim();
+const back = (...os) => { const m = new Map(); for (const o of os) for (const [t, d] of Object.entries(o)) { m.set(laut(d), t); m.set(laut(t), t); } return m; };
+const ZU_TRAKTAT = back(TRAKTAT), ZU_WERK = back(WERK), ZU_KOMM = back(KOMM), ZU_TEIL = back(Object.fromEntries(Object.entries(TEIL).reverse())), ZU_RAMBAM = new Map(Object.entries(RAMBAM).map(([t, d]) => [laut(d), t]));
+for (const [d, t] of [['Pirke Abot', 'Pirkei Avot'], ['Sprüche der Väter', 'Pirkei Avot'], ['Baba Qamma', '-Bava Kamma'], ['Beza', '-Beitzah'], ['Bezah', '-Beitzah'], ['Schwuot', '-Shevuot'], ['Yalkut Schimoni Tora', 'Yalkut Shimoni on Torah'], ['Awot de-Rabbi Natan', 'Avot DeRabbi Natan']]) (t[0] === '-' ? ZU_TRAKTAT : ZU_WERK).set(laut(d), t.replace(/^-/, ''));
+const PRE = [[/^(?:mischnah?|mishnah?)\s+/i, 'Mishnah '], [/^(?:talmud\s+)?(?:jeruschalmi|yerushalmi|jerusalemer talmud|jerusalem talmud|talmud jeruschalmi)\s+/i, 'Jerusalem Talmud '], [/^tos+ef[ft]?ta\s+/i, 'Tosefta '], [/^(?:(?:talmud\s+)?(?:bavli|babli)|talmud|traktat|masechet)\s+/i, '']];
+// Werkname ohne Stelle; null, wenn die Eingabe kein deutscher Werkname ist
+function fromDeWork(s) {
+  s = s.trim();
+  for (const [re, p] of PRE) if (re.test(s)) { const t = ZU_TRAKTAT.get(laut(s.replace(re, ''))); if (t) return p === 'Mishnah ' && t === 'Avot' ? 'Pirkei Avot' : p + t; }
+  const m = /^(.+?)\s+(?:zu|zum|zur|on)\s+(.+)$/i.exec(s);
+  if (m && ZU_KOMM.has(laut(m[1]))) { const w = R.canonBook?.(m[2]) || fromDeWork(m[2]); if (w) return ZU_KOMM.get(laut(m[1])) + ' on ' + w; }
+  return ZU_WERK.get(laut(s)) || ZU_TRAKTAT.get(laut(s)) || null;
+}
+// Eingabe mit Stelle („Mischna Schabbat 7,2“) in die Sefaria-Schreibung bringen; alles andere bleibt unverändert
+function fromDe(q) {
+  return String(q || '').split(';').map(c => {
+    if (/^\s*(?:https?:|www\.)/i.test(c)) return c;
+    const m = /^\s*(\p{L}.*?)\s+(\d+[ab]?(?:[\s:.,–-].*)?)$/u.exec(c); if (!m) return c;
+    let [head, ...rest] = m[1].split(/,\s*/), num = m[2];
+    const zu = /^(.*\s(?:zu|on))$/i.exec(head) && /^([1-5]\.?\s*\p{L}+)\s+(\d.*)$/u.exec(num); if (zu) { head += ' ' + zu[1]; num = zu[2]; } // „Raschi zu 1 Mose 22,1“
+    const w = fromDeWork(head); if (!w) return c;
+    if (w === 'Mishneh Torah') { const r = ZU_RAMBAM.get(laut(rest.join(', '))); if (r) rest = [r]; } else rest = rest.map(s => ZU_TEIL.get(laut(s)) || s);
+    return [w, ...rest].join(', ') + ' ' + num;
+  }).join(';');
+}
+// Vorschläge beim Tippen: deutscher Titel beginnt mit der Eingabe, oder ein Wort darin
+const hitCache = new Map();
+function deTitleHit(title, b) {
+  const q = laut(b); if (q.length < 3) return false; let k = hitCache.get(title); if (k === undefined) { const d = deWork(title); hitCache.set(title, k = d ? laut(d) : ''); }
+  return !!k && (k.startsWith(q) || k.includes(' ' + q));
+}
+R.deWork = deWork; R.deRef = deRef; R.fromDe = fromDe; R.deTitleHit = deTitleHit;
+if (typeof module !== 'undefined' && module.exports) module.exports = { deWork, deRef, fromDe, fromDeWork, deTitleHit, laut, TRAKTAT, WERK };
 })();
