@@ -117,7 +117,8 @@ window.LibraryWordCards = (() => {
     const bacherBtns=p=>p.bacher==null?'':B.p[p.bacher][2].slice(0,1).map(([ref,lab])=>` <button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(t('Bachers Kapitel über den Gelehrten'))}">${e(lab)}</button>`).join('');
     // Artikel über denselben Gelehrten nach dem gemeinsamen Register (Encyclopaedia Judaica, Hamburger)
     const regOf=p=>(p.bacher!=null&&RG?.byBacher(p.bacher))||(p.sef!=null&&RG?.byRabbi(p.sef))||null,regLinks=n=>RG.links(n).filter(l=>/^(Encyclopaedia|Hamburger)/.test(l.label));
-    const regBtns=p=>{const n=regOf(p);return n?regLinks(n).map((l,j)=>` <button type="button" class="fmCat fmCatReg" data-rg="${e(n[0])}" data-j="${j}" title="${e(l.title)}">${e(l.label)}</button>`).join(''):'';};
+    const topicBtn=p=>p.sef!=null&&RG?.hasTopic(S[p.sef][0])?` <button type="button" class="fmCat fmCatTopic" data-slug="${e(S[p.sef][0])}" title="${e(t('Thema öffnen: Beschreibung und Quellen'))}">${e(t('Thema'))}</button>`:'';
+    const regBtns=p=>{const n=regOf(p);return (n?regLinks(n).map((l,j)=>` <button type="button" class="fmCat fmCatReg" data-rg="${e(n[0])}" data-j="${j}" title="${e(l.title)}">${e(l.label)}</button>`).join(''):'')+topicBtn(p);};
     // Sefaria-Person → Bachers Kapitel (über die hebräischen Namen): deutscher Name nach Bacher, Klick öffnet das Kapitel
     let bIx=null;const bOf=i=>{if(!B)return null;if(!bIx){bIx=new Map();for(const [he,j] of B.he)if(!bIx.has(key(he)))bIx.set(key(he),j);}const r=S[i];for(const n of [r[1],...r[4]]){const j=bIx.get(key(n));if(j!=null)return j;}return null;};
     const nm=i=>{const r=S[i],j=bOf(i),g=r[3]?` <small class="muted">${e(r[3])}</small>`:'';
@@ -132,6 +133,7 @@ window.LibraryWordCards = (() => {
     const shown=own.slice(0,8),rest=own.length-shown.length;
     const sonsHtml=sons.length?`<div class="rbItem muted">${e(t('als Vatersname'))}: ${sons.slice(0,6).map(p=>e(p.name)+bacherBtns(p)).join('<span class="psSep">·</span>')}${sons.length>6?' '+e(t('+{} weitere',sons.length-6)):''}</div>`:'';
     head_.insertAdjacentHTML('beforeend',`<div class="fmBacher rbList"><div class="fmCatSrc" title="${e(t('Generation nach Sefarias Personendaten, sonst nach Bachers Band und Kapitel; Lehrer, Schüler und Familie nach Sefaria'))}">${e(t(own.length>1?'Gelehrte dieses Namens, nach der Zeit':'Der Gelehrte'))}:</div>${shown.map(item).join('')}${rest?`<div class="muted">${e(t('+{} weitere',rest))}</div>`:''}${sonsHtml}</div>`);
+    for(const b of head_.querySelectorAll('.fmBacher .fmCatTopic'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();RG.openTopic(b.dataset.slug);});
     for(const b of head_.querySelectorAll('.fmBacher .fmCatReg'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();regLinks(RG.byId(b.dataset.rg))[+b.dataset.j]?.run();});
     for(const b of head_.querySelectorAll('.fmBacher .fmCat:not(.fmCatReg), .fmBacher .rbLink'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();host.jumpTo(b.dataset.sref);});
   }

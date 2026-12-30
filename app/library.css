@@ -54,6 +54,8 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 .rgWord { margin: 6px 0 2px; }
 .rgWord .rgLab { display: block; font-size: .85em; margin-bottom: 2px; }
 .rgWord .rgRow { margin: 0 0 4px; }
+.rgWord .rgDesc { margin: 0 0 6px; font-size: .88em; line-height: 1.45; color: var(--muted); max-width: 70ch; text-align: start; }
+#tpReg { margin: 8px 0; } #tpReg[hidden] { display: none; }
 /* Encyclopaedia Judaica (tools/judaica) */
 .dbody .dl.ejp { margin: 0 0 .55em; line-height: 1.55; }
 .dbody .ejs { letter-spacing: .12em; }

@@ -1,10 +1,11 @@
 // Gemeinsames Register (register-data.js, tools/register/build.py): Personen, Orte und Dinge mit fester Kennung („p:akiba“),
 // daran Encyclopaedia Judaica, Jüdisches Lexikon, Hamburger, Bacher, Krauss, Löw, Wortkarte, Karte und Sachkategorie.
+// Dazu Sefarias Themen (register-themen.js, tools/register/themen.cjs): am Eintrag, an der Grundform und von der Themenseite zurück.
 // Im Wörterbuch steht unter jedem Artikel, wo dieselbe Person, derselbe Ort oder dieselbe Sache sonst noch vorkommt.
 window.LibraryRegister = (() => {
   'use strict';
   const EJ = '0a08d56b8c91', HB = { 1: '400f4b85d271', 2: '81da38b78f57', 3: 'f8c81259efeb' }, JL = '4c0e72b934f4', KR = 'a165571fb5cb', LO = '1642ad43f5b7';
-  const KIND = { p: 'Person', o: 'Ort', d: 'Sache' };
+  const KIND = { p: 'Person', o: 'Ort', d: 'Sache', t: 'Thema' };
   let host = null, loading = null, ix = null, want = null;
   const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
   const cons = s => String(s || '').normalize('NFD').replace(/־/g, ' ').replace(/[^א-ת ]/g, '').replace(/[ךםןףץ]/g, c => FIN[c]).replace(/\s+/g, ' ').trim();
@@ -21,8 +22,8 @@ window.LibraryRegister = (() => {
     return w.slice(a, b + 1).map((x, j) => j ? x : x.replace(/^[ודלבשכ](?=רבי$|רבנ$|ר$)/, '')).join(' ');
   }
   // Nachschlagetabellen: Artikel (Wörterbuch:Nummer), Bacher-Kapitel, Sefaria-Gelehrter, Kartenort, Wortkarte, Kennung → Eintrag
-  function index(R) {
-    const x = { id: new Map(), art: new Map(), b: new Map(), r: new Map(), p: new Map(), l: new Map(), he: new Map(), first: new Map(), name: new Map(), meist: new Map() };
+  function index(R, TH = []) {
+    const x = { id: new Map(), art: new Map(), b: new Map(), r: new Map(), p: new Map(), l: new Map(), he: new Map(), first: new Map(), name: new Map(), meist: new Map(), th: new Map(), ofTh: new Map() };
     for (const n of R) {
       const o = n[3]; x.id.set(n[0], n);
       for (const k of o.e || []) x.art.set(EJ + ':' + k, n);
@@ -44,11 +45,27 @@ window.LibraryRegister = (() => {
       for (const l of [o.l, ...(o.m || [])]) if (l != null) { if (!x.l.has(l)) x.l.set(l, []); x.l.get(l).push(n); }
       for (const h of o.c || []) { const c = cons(h); if (!x.he.has(c)) x.he.set(c, []); if (!x.he.get(c).includes(n)) x.he.get(c).push(n); }
     }
+    // Themen: am Registereintrag; ohne Eintrag als eigener Eintrag „t:…“ an der Grundform
+    for (const T of TH) {
+      const [slug, de, , he, reg, lems] = T, n = x.id.get(reg) || ['t:' + slug, de, he ? [he] : [], { l: lems[0] }];
+      x.th.set(slug, T); if (!x.ofTh.has(n[0])) x.ofTh.set(n[0], []); x.ofTh.get(n[0]).push(T);
+      if (n[0][0] === 't') { x.id.set(n[0], n); const c = cons(he); if (c) { if (!x.he.has(c)) x.he.set(c, []); x.he.get(c).push(n); } }
+      for (const l of lems) { if (!x.l.has(l)) x.l.set(l, []); if (!x.l.get(l).includes(n)) x.l.get(l).push(n); }
+    }
     return x;
   }
-  const load = () => ix ? Promise.resolve(ix) : (loading ||= window.loadScript('register-data.js', () => window.REGISTER).then(() => (ix = index(window.REGISTER)), e => { loading = null; throw e; }));
+  let avail = null; // eingerichtete Themen: Kennung → Zahl der Quellen
+  async function loadTopics() {
+    if (avail?.size || !window.topics?.list) return;
+    try { avail = new Map((await window.topics.list()).map(t => [t.s, t.n || 0])); } catch { avail = null; }
+  }
+  const topicName = T => I18N.lang === 'de' ? T[1] : I18N.lang === 'he' ? T[3] || T[2] : T[2], topicsOf = n => avail ? (ix?.ofTh.get(n[0]) || []).filter(T => avail.has(T[0])) : [];
+  const load = async () => {
+    if (!ix) await (loading ||= Promise.all([window.loadScript('register-data.js', () => window.REGISTER), window.loadScript('register-themen.js', () => window.REGISTER_THEMEN).catch(() => null)]).then(() => { ix = index(window.REGISTER, window.REGISTER_THEMEN || []); }, e => { loading = null; throw e; }));
+    await loadTopics(); return ix;
+  };
   // Verweise eines Eintrags als Liste { label, title, run }; skip = der gerade gezeigte Artikel („Wörterbuch:Nummer“)
-  function links(n, { skip = '', have = null, bacher = null, card = true, map = true } = {}) {
+  function links(n, { skip = '', have = null, bacher = null, card = true, map = true, lemma = null } = {}) {
     const o = n[3], t = I18N.t, out = [], art = (id, k, head, label, title) => { if (id + ':' + k !== skip && (!have || have.has(id))) out.push({ art: true, label, title: title || head, run: () => openArticle(id, k, head, have && have.get(id)) }); };
     if (o.e) art(EJ, o.e[0], n[1], 'Encyclopaedia Judaica');
     for (const [k, h] of o.j || []) art(JL, k, h, 'Jüdisches Lexikon');
@@ -57,6 +74,10 @@ window.LibraryRegister = (() => {
     for (const [k, h] of (o.w || []).slice(0, 3)) art(LO, k, h, 'Löw', h);
     for (const [k, h] of (o.k || []).slice(0, 3)) art(KR, k, h, 'Krauss' + (o.k.length > 1 ? ': ' + h : ''), h);
     const B = o.b != null && bacher && bacher.p[o.b]; if (B) for (const [ref, lab] of B[2].slice(0, 2)) out.push({ art: true, label: B[2].length > 1 ? 'Bacher: ' + lab.replace(/^Ag\. d\. /, '') : 'Bacher', title: lab, run: () => host.jumpTo(ref) });
+    let ths = skip === 'thema' ? [] : topicsOf(n);
+    if (lemma != null && ths.some(T => T[5].includes(lemma))) ths = ths.filter(T => T[5].includes(lemma)); // am Wort nur das Thema dieses Wortes (Licht: אור, nicht נגה)
+    const lab = T => topicName(T) + (I18N.lang !== 'he' && T[3] && ths.some(U => U !== T && topicName(U) === topicName(T)) ? ' ' + T[3] : '');
+    for (const T of ths.slice(0, 3)) out.push({ art: true, topic: T[0], label: (ths.length > 1 ? t('Thema') + ': ' + lab(T) : t('Thema')) + (avail.get(T[0]) ? ` (${avail.get(T[0])})` : ''), title: topicName(T) + (avail.get(T[0]) ? ' · ' + t('{} Quellen', avail.get(T[0])) : ''), run: () => host.openTopic(T[0]) });
     if (card && o.l != null) out.push({ label: t('Wortkarte'), title: t('Wortkarte öffnen'), run: () => host.openForms(o.l, { lemma: o.l }, 'card') });
     const pl = placeOf(n); if (map && pl != null) out.push({ label: t('Karte'), title: t('Auf der Karte zeigen'), run: () => host.showPlace(pl) });
     if (o.t) out.push({ label: t('Sachkategorie'), title: t('Alle Dinge dieser Kategorie'), run: () => host.openThings(o.t[0]) });
@@ -86,8 +107,10 @@ window.LibraryRegister = (() => {
       if (m) return [m, ...l.filter(n => n !== m)].slice(0, 3);
       if (l.length) return l.slice(0, 3);
     }
-    return (ix.he.get(c) || []).filter(n => n[0][0] === 'o' ? names : n[0][0] === 'd' ? nouns && !names && (n[3].c ? n[3].c.some(h => cons(h) === c) || n[3].w : n[3].l != null || n[3].w || !biblical(c)) : false);
+    return (ix.he.get(c) || []).filter(n => n[0][0] === 't' ? nouns && !names && !/^[A-Z]/.test((window.OSHB_LEMMAS || {})[n[3].l]?.[1] || 'A') && single(c) : n[0][0] === 'o' ? names : n[0][0] === 'd' ? nouns && !names && (n[3].c ? n[3].c.some(h => cons(h) === c) || n[3].w : n[3].l != null || n[3].w || !biblical(c)) : false);
   }
+  // nur ein Tanach-Wort mit diesen Konsonanten (עם „Volk“ ist im Talmud meist „mit“)
+  function single(c) { const L = window.OSHB_LEMMAS; if (!L) return false; if (!single.n) { single.n = new Map(); for (const v of Object.values(L)) { const k = cons(v[0]); single.n.set(k, (single.n.get(k) || 0) + 1); } } return single.n.get(c) === 1; }
   function biblical(c) { const L = window.OSHB_LEMMAS; if (!L) return true; if (!biblical.s) biblical.s = new Set(Object.values(L).map(v => cons(v[0]))); return biblical.s.has(c); }
   // Zeile „Nachschlagen“ für Wort-Popup und Wortkarte: je Eintrag Name, Art und die Artikel; people = weitere Gelehrte dieses Namens in der Judaica
   async function wordRow(q, { before = null, max = 4 } = {}) {
@@ -95,17 +118,45 @@ window.LibraryRegister = (() => {
     const list = forWord(q), t = I18N.t, e = host.esc, usual = q.full ? meist(q.full) : null; let have;
     try { have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { return null; }
     const B = list.some(n => n[3].b != null) ? await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null) : null;
-    const rows = list.map(n => [n, links(n, { have, card: false, bacher: B }).filter(l => l.art)]).filter(r => r[1].length).sort((a, b) => (b[0] === usual) - (a[0] === usual) || b[1].length - a[1].length);
+    const rows = list.map(n => [n, links(n, { have, card: false, bacher: B, lemma: q.lemma }).filter(l => l.art)]).filter(r => r[1].length).sort((a, b) => (b[0] === usual) - (a[0] === usual) || b[1].length - a[1].length);
     const all = q.names && q.lemma == null && have.has(EJ) ? ix.first.get(cons(q.he)) || [] : [];
     // deutsche Namensform dazu (יהודה → Jehuda); schreibt die Judaica den Namen verschieden (Eleasar/Elieser), die beiden häufigsten
     const de = all.length > 1 ? [...all.reduce((m, n) => { const w = n[1].split(/[ ,(]/)[0]; return m.set(w, (m.get(w) || 0) + 1); }, new Map())].sort((a, b) => b[1] - a[1]).filter((x, i, l) => x[1] > 1 && x[1] >= l[0][1] * .15).slice(0, 2) : [];
     if (!rows.length && !de.length) return null;
     const div = document.createElement('div'); div.className = 'rgWord';
-    div.innerHTML = (q.label ? `<span class="muted rgLab">${e(t(q.label))}</span>` : '') + rows.slice(0, max).map(([n, ls], i) => `<div class="rgRow"><span title="${e(n[0])}"><b>${e(n[1])}</b> <span class="muted">${e(t(n === usual && rows.length + all.length > 1 ? 'meist gemeint' : KIND[n[0][0]]))}</span></span>${ls.map((l, j) => `<button type="button" class="rgGo" data-i="${i}" data-j="${j}" title="${e(l.title)}">${e(l.label)}</button>`).join('')}</div>`).join('')
+    div.innerHTML = (q.label ? `<span class="muted rgLab">${e(t(q.label))}</span>` : '') + rows.slice(0, max).map(([n, ls], i) => `<div class="rgRow"><span title="${e(n[0])}"><b>${e(n[0][0] === 't' ? topicName(ix.th.get(n[0].slice(2))) : n[1])}</b> <span class="muted">${e(t(n === usual && rows.length + all.length > 1 ? 'meist gemeint' : KIND[n[0][0]]))}</span></span>${ls.map((l, j) => `<button type="button" class="rgGo" data-i="${i}" data-j="${j}" title="${e(l.title)}">${e(l.label)}</button>`).join('')}</div>`).join('')
       + (de.length ? `<div class="rgRow">${de.map((d, i) => `<button type="button" class="rgGo rgAll" data-n="${i}" title="${e(t('Alle Artikel der Encyclopaedia Judaica, die mit diesem Namen beginnen'))}">${e(t('{} in der Encyclopaedia Judaica: alle Artikel', d[0]))}</button>`).join('')}</div>` : '');
+    if (q.label) for (const [i, [, ls]] of rows.slice(0, max).entries()) { // Wortkarte: Anfang der Beschreibung des ersten Themas
+      const l = ls.find(x => x.topic); if (!l) continue;
+      const text = teaser(await window.topics.get(l.topic).catch(() => null)); if (!text) continue;
+      const p = document.createElement('div'); p.className = 'rgDesc'; p.textContent = text; div.querySelectorAll('.rgRow')[i].after(p); break;
+    }
     div.addEventListener('click', ev => { const b = ev.target.closest('.rgGo'); if (!b) return; ev.preventDefault(); ev.stopPropagation(); before?.(); if (b.classList.contains('rgAll')) host.openDict(de[+b.dataset.n][0] + '*', { id: EJ, name: have.get(EJ) }); else rows[+b.dataset.i][1][+b.dataset.j].run(); });
     return div;
   }
+  // die ersten ein, zwei Sätze einer Themenbeschreibung ohne Auszeichnung (nur in der Sprache der Oberfläche)
+  function teaser(d) {
+    const s = String(d?.desc?.[I18N.lang] || '').split(/\n\s*\n/)[0].replace(/\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)/g, '$1').replace(/\*/g, '').replace(/<[^>]+>/g, '').trim();
+    if (s.length < 20) return '';
+    let out = ''; for (const m of s.matchAll(/.*?(?:(?<=[\p{L}\d)”“"]{3})[.!?](?=\s|$)|$)/gsu)) { if (out && (out + m[0]).length > 230) break; out += m[0]; if (out.length > 150) break; }
+    return out.length > 330 ? out.slice(0, out.lastIndexOf(' ', 300)) + ' …' : out.trim();
+  }
+  // Rückweg von der Themenseite: Artikel, Wortkarte, Karte und Sachkategorie zu einem Thema
+  async function topicLinks(slug) {
+    try { await load(); } catch { return []; }
+    const T = ix.th.get(slug), t = I18N.t; let n = T && ix.id.get(T[4] || 't:' + slug);
+    if (!n) { const S = await window.loadScript('rabbis-data.js', () => window.RABBIS).then(() => window.RABBIS, () => null), i = S ? S.findIndex(r => r[0] === slug) : -1; n = i >= 0 ? ix.r.get(i) : null; }
+    if (!n) return [];
+    let have; try { have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { have = new Map(); }
+    const B = n[3].b != null ? await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null) : null;
+    const l = T?.[5][0] ?? n[3].l, out = links(n, { skip: 'thema', have, bacher: B, card: false });
+    if (l != null) out.push({ label: t('Wortkarte'), title: t('Wortkarte öffnen'), run: () => host.openForms(l, { lemma: l }, 'card') });
+    const name = l != null && /^[A-Z]/.test((window.OSHB_LEMMAS || {})[l]?.[1] || '');
+    if (name && !out.some(x => x.label === t('Karte')) && window.__mapPlacesForHe) { const p = window.__mapPlacesForHe(window.OSHB_LEMMAS[l][0])[0]; if (p != null) out.push({ label: t('Karte'), title: t('Auf der Karte zeigen'), run: () => host.showPlace(p) }); }
+    if (l != null && !name && !out.some(x => x.label === t('Sachkategorie')) && window.LibraryThings?.categoriesOf) { const c = (await window.LibraryThings.categoriesOf(l).catch(() => []))[0]; if (c) out.push({ label: t('Sachkategorie') + ': ' + (c.fine || c.top), title: t('Alle Wörter dieser Kategorie im Tanach'), run: () => host.openThings(c.code) }); }
+    return out;
+  }
+  const hasTopic = slug => !!avail?.has(slug);
   function openArticle(id, k, head, name) { want = { id, k }; host.openDict(head, { id, name: name || '' }); }
   // Nach dem Zeichnen der Artikelliste: gewünschten Artikel (bei Gleichnamigen) zeigen und die Registerzeilen einsetzen
   async function decorate(results, root, current) {
@@ -133,5 +184,5 @@ window.LibraryRegister = (() => {
       links(n, { skip: el.dataset.art, have, bacher: B, card: !el.querySelector('.dhead .dwk') })[+b.dataset.j]?.run();
     });
   }
-  return { init, load, decorate, links, openArticle, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
+  return { init, load, decorate, links, openArticle, topicLinks, hasTopic, openTopic: slug => host.openTopic(slug), teaser, topicName, byBacher: i => ix && ix.b.get(i), byRabbi: i => ix && ix.r.get(i), byPlace, placeOf, forWord, wordRow, nameAt, nameKey, byLemma: k => (ix && ix.l.get(k)) || [], byArticle: (id, k) => ix && ix.art.get(id + ':' + k), byId: id => ix && ix.id.get(id), index };
 })();

@@ -497,6 +497,7 @@ window.LibraryOutline = (() => {
       ${d.he && I18N.lang !== 'he' ? `<div class="he" lang="he"><b>${host.esc(d.he)}</b></div>` : ''}
       ${text ? `<p class="tpDesc">${tpMd(text, x => slugs.has(x))}</p>` : ''}
       ${chips}
+      <div id="tpReg" class="rgRow" hidden></div>
       <input id="tpSq" class="tpSq" value="${host.esc(tpS.sq)}" placeholder="${host.esc(I18N.t('Quellen filtern (z. B. Rashi, Genesis) …'))}">
       <div class="tpTabs">
         ${allN.length ? `<button data-tab="notable" class="${tab === 'notable' ? 'on' : ''}">${host.esc(I18N.t('Ausgewählte Quellen'))} (${notable.length})</button>` : ''}
@@ -507,6 +508,13 @@ window.LibraryOutline = (() => {
         const de = x.d && (x.d[lang] || x.d.en || x.d.he);
         return `<div class="tpSrc"><a data-ref="${host.esc(x.r)}">${host.esc(tpRef(x.r))}</a>${de ? `<div class="tpD">${de.t ? `<b>${host.esc(de.t)}</b><br>` : ''}${tpMd(de.p)}</div>` : ''}</div>`;
       }).join('') + (!list.length ? `<p class="muted">${host.esc(I18N.t('Keine Quellen für diesen Filter.'))}</p>` : '') + (list.length > tpS.n ? `<button data-act="more">${host.esc(I18N.t('Mehr anzeigen'))} (${list.length - tpS.n})</button>` : '');
+    topicRegister(d.slug);
+  }
+  // Wo dieselbe Person, derselbe Ort oder dieselbe Sache in Safran sonst steht (gemeinsames Register)
+  async function topicRegister(slug) {
+    const ls = await (window.LibraryRegister?.topicLinks(slug) || []), box = host.$('#tpReg'); if (!ls.length || !box || tpS.slug !== slug) return;
+    box.innerHTML = `<span class="muted">${host.esc(I18N.t('In Safran:'))}</span>` + ls.map((l, i) => `<button type="button" class="rgGo" data-i="${i}" title="${host.esc(l.title)}">${host.esc(l.label)}</button>`).join('');
+    box.onclick = e => { const b = e.target.closest('.rgGo'); if (b) { e.stopPropagation(); ls[+b.dataset.i].run(); } }; box.hidden = false;
   }
   function openTopic(slug, push = true) {
     if (push && tpS.slug) tpS.stack.push(tpS.slug);
