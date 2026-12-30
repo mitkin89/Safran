@@ -11,6 +11,7 @@ EJ,H1,H2,H3='0a08d56b8c91','400f4b85d271','81da38b78f57','f8c81259efeb'; KR,LO='
 ej=dic(EJ); TJ=json.load(open(f'{HERE}/judaica-typen.json')); TYP=TJ['t']; JL=TJ['l']; assert len(TYP)==len(ej['heads'])
 ORT=PER=None
 src=open(f'{HERE}/typen.py',encoding='utf-8').read(); exec('\n'.join(l for l in src.split('\n') if re.match(r'(ORT|PER)=',l)))
+BIBJ=re.compile(r'\b(?:Gen|Ex|Lev|Num|Deut|Dt|Jos|Ri|Richt|Sam|Kön|Jes|Jer|Ez|Hos|Am|Mi|Sach|Ps|Hi|Ruth?|Est|Dan|Esra|Neh|Chr|Chron)\.? \d')
 AUS=re.compile(r'^(Jesus|Johannes|Bar-Jesus|Apollos|Abendmahl|Antichrist|Christent|Christen\b|Apostel|Apostolische|Apokalypse Joh|Evangeli|Jakobus|Judas Isch|Kirchenv)')
 text=lambda h:re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',h)).strip('\u200e ')
 # ---------- Namen vergleichbar machen ----------
@@ -234,6 +235,91 @@ for l in dop.values(): # mehrere Artikel für denselben Gelehrten: der eigene Ar
     e=[n for n in l if n.s!='w' and n.e] or l
     for n in l:
         if len(e)>1 or n is not e[0]: n.r=None
+# ---------- 3b. Jüdisches Lexikon ----------
+# Nur lesbare Artikel (keine Verweise, keine noch geschützten). Personen müssen in den Lebensdaten übereinstimmen, sonst im hebräischen Namen oder als Gestalt derselben Zeit.
+JX='4c0e72b934f4'; jl=dic(JX); exec(src[src.index('def art(a,h):'):src.index('# nach Durchsicht der 420')])
+AUSJ=re.compile(r'(Paulus|Petrus|Neues Testament|Taufe\b|Judenmission|Judenchristen|Bergpredigt|Kreuz|Papst|Päpste|Messiasse?,? christ|Trinit|Hebräerbrief|Mission\b)')
+# durchgesehen: ähnlicher Name oder gleiches Wort, aber etwas anderes (Jüdisches Lexikon, Register)
+GLEICHJ={'Maimonides':'Maimonides, Moses ben Maimon','Juda (ben Samuel) Halevi':'Jehuda Halevi','Elia Wilna':'Elijahu ben Salomo Salman','Noa':'Noah','Jeremias':'Jeremia','Sĕcharja':'Sacharia'}
+NICHTJ={tuple(x.split('=')) for x in 'Achare Mot — Kĕdoschim=Kodaschim|Kĕdoschim=Kodaschim|Ahron=Aaron (Mar Aaron)|Berr=Beer|Haus=Bet|Heilig=Kiddusch|Istar=Astarte|Jobeljahr=Sabbath|Woche=Sabbath|Lamm=Lahm|Levy=Levi (Leviten)|Mar=Myrrhe|Mensch=Urmensch|Sée=Meer|Seder=Gan Eden, Seder|Wüste=Araba|Rama=Raamah|Hammat=Hamath|Gad=Gad|Dan=Dan|Wa·era=Baara(S)|Sukkot=Succoth|Pinchas=Hophni|Noach=Noah'.split('|')}
+# christlicher Bezug bzw. bloße Aussprachevarianten: nicht ins Register
+OHNEJ=set('Golgata|Heiliger Geist|Gottessohn|Menschensohn|Nazarener|Tolĕdot Jeschu|Eissew|Avigdor, Abigdor|Dan|Gad'.split('|'))
+ARTJ={x:t for t,l in {'pb':'Abner oder Abiner|Achior|Ahasverus|Barsillaj|Hilkija|Hur|Husaj der Arachite|Jeremias|Mordĕchaj|Nabot|Nachschon|Potifar|Poti Fera|Sĕcharja|Sisak|Susanna|Wasti|Zĕlofchad','ps':'Choni Hamĕaggel','pp':'Bĕrechja ben Natronaj Hanakdan|Jakob ben Moses halevi|Malbim|Me·ir ben Samuel|Nachmanides',
+ 'oo':'Bĕ·er Lachaj Ro·i|Kadesch|Machpela|Negew|Ölberg|Zion|Zorfat|Ur Kassdim|Sodom und Gomorrha|Sin·ar|Rama|Totes Meer|Jabes Gilead|Pĕor',
+ 'dd':'Amalek, Amalekiter|Bet Din|Bet Hamidrasch|Bet Hillel und Bet Schammaj|Bewegliches Gut|Chatan Bĕreschit|Eiferwasser|El Melech Joschew|En Ja·akow|En Kelohenu|En-Sof|Ernte|Fensterpurim|Gabbaj|Galut|Haschpa·a|Jad Charuzim|Jezer Hara|Kĕlal Jisrael|Kinot|Kutim|Lĕdawid Baruch|Mĕlammed|Minjan|Nĕdarim|Parnass|Pea|Pĕlugta|Pidjon Haben|Sawim|Schacharit|Schiw·a Assar Bĕtammus|Schomĕrim|Wasser'}.items() for x in l.split('|')}
+rumpf=lambda h:text(re.sub(r'^<div class="dl dl-src">.*?</div>','',h)); JHD=re.compile(r'(?<!\d)(1[0-9]{3})(?!\d)')
+GES=re.compile(r'[–-] Text noch geschützt.*?frei ab 1\.1\.\d{4}')
+def jahre(t): # Geburts- und Sterbejahr stehen am Artikelanfang (nicht das Todesjahr des Verfassers im Schutzvermerk)
+    t=GES.sub(' ',t)
+    m=re.search(r'geb\.[^;,.]{0,40}?(1\d{3})',t[:400]) or re.search(r'\((?:ca\. |um |etwa |geb\. |gest\. )?(1\d{3})',t[:260]); g=re.search(r'gest\.[^;]{0,60}?(1\d{3})',t[:320]) or re.search(r'1\d{3}\s?[—–-]\s?(1\d{3})',t[:300])
+    return (int(m.group(1)) if m else None,int(g.group(1)) if g else None)
+glatt=lambda n:n.replace('·','').replace('’','').replace('\u02d8','')
+def formen(x):
+    r=[key(glatt(x))]
+    if ',' in x and not re.search(r', (Sohn|Tochter|Vater|Schwiegervater)',x): a,b=x.split(',',1); r.append(key(glatt(b.strip()+' '+a)))
+    return [k for k in r if k]
+namen=collections.defaultdict(list); HDE={(v,k):teile(hs)[0] for v,i in enumerate((H1,H2,H3),1) for k,hs in enumerate(dic(i)['heads'])}
+for n in nodes:
+    n.j=[]
+    for x in [n.n]+n.al+[y for v,k in n.h for y in HDE[(v,k)][:3]]:
+        for k in formen(x):
+            if n not in namen[k]: namen[k].append(n)
+def zeit(n): return jahre(rumpf(ej['html'][n.e[0]])) if n.e else jahre(text(HTM[n.h[0][0]][n.h[0][1]])) if n.h else (None,None)
+HTM={v:dic(i)['html'] for v,i in enumerate((H1,H2,H3),1)}
+JB=re.compile(r'\b(?:Tannaite?|Amoräer|Mischnalehrer|Zeitgenosse des R\.)'); jneu=[]; jz=collections.defaultdict(list); JP=[]
+for k,hs in enumerate(jl['heads']):
+    b=rumpf(jl['html'][k]); de,he=teile(hs)
+    if not de or 'noch geschützt' in b[:300] or len(b)<330 and re.search(r'\bs\. ',b): continue
+    if de[0] in OHNEJ or AUS.match(de[0]) or AUSJ.match(de[0]) or len(b)<60: st['JL ausgelassen']+=1; continue
+    m=re.search(r'<b>(.*?)</b>',jl['html'][k]); kopf=text(m.group(1)) if m else de[0]
+    t=art({'kopf':kopf,'t':[{'txt':b}]},hs); t='d' if t=='v' else t
+    if t=='p' and JB.search(b[:260]): so='s'
+    elif t=='p' and BIBJ.search(b[:420]) and not jahre(b)[0]: so='b'
+    else: so=t
+    if t!='p' and jahre(b)[0] and ',' in de[0] and re.search(r'geb\. ',b[:120]): t=so='p'
+    if de[0] in ARTJ: t,so=ARTJ[de[0]]
+    c=[n for x in de[:1] for q in formen(x) for n in namen.get(q,())]; c=[n for n in dict.fromkeys(c) if (de[0],n.n) not in NICHTJ]
+    hk={hkey(h) for h in he}; teilt=lambda n:bool(hk&{hkey(h) for h in n.he}); y=jahre(b)
+    familie=re.match(r'[^a-z]{2,40}, 1\. ',b) is not None # „LANDSBERG, 1. Ernst …“: mehrere Träger eines Familiennamens
+    def eindeutig(n,gleich,fremd): return (gleich or key(glatt(de[0]))==key(n.n)) and not fremd and not familie and y==(None,None) and len(c)==1 and len(de[0])>4 and not re.search('Famili|Vorname|Personenname|Name mehrerer',b[:160])
+    def passt(n):
+        gleich=any(flach(glatt(de[0]))==flach(x) for x in [n.n]+n.al); fremd=bool(he and n.he) and not teilt(n) and not any(__import__('difflib').SequenceMatcher(None,hkey(a),hkey(x)).ratio()>.6 for a in he for x in n.he)
+        if t=='p' or n.a=='p':
+            if n.a!='p': return teilt(n) and so!='p' or eindeutig(n,gleich,fremd)
+            if n.s=='b': return teilt(n) or so in 'bd' and not fremd
+            if familie and ',' not in de[0]: return n.a=='p' and gleich and not n.he and zeit(n)==(None,None)
+            z=zeit(n)
+            if y[0] and z[0]: return abs(y[0]-z[0])<=1 or bool(y[1] and y[1]==z[1])
+            if y[1] and z[1]: return abs(y[1]-z[1])<=1
+            mehrw=len(key(glatt(de[0])).split())>1
+            if y[0] or y[1] or z[0] or z[1]: return mehrw and (gleich or ',' in de[0] or len(key(glatt(de[0])).split())>2) # voller Name gleich; das andere Werk nennt kein Jahr oder ist noch geschützt
+            if fremd: return False
+            if so=='b' and n.s=='p' and gleich and ',' not in n.n: return True
+            return teilt(n) or mehrw or n.s in 'sbw' and so in (n.s,'d','s' if n.s=='w' else n.s)
+        if fremd and not (gleich and n.a==t=='d'): return False
+        if n.a!=t: return teilt(n) or eindeutig(n,gleich,fremd)
+        return True
+    g=[n for n in c if passt(n)]
+    if de[0] in GLEICHJ: g=sorted((n for n in nodes if n.a=='p' and n.n==GLEICHJ[de[0]]),key=lambda n:n.s!='b')[:1]
+    if len(g)>1 and so in 'bd' and sum(n.s=='b' for n in g)==1 and any(teilt(n) for n in g if n.s=='b'): g=[n for n in g if n.s=='b']
+    if len(g)>1: g=[n for n in g if flach(n.n)==flach(glatt(de[0]))] if sum(flach(n.n)==flach(glatt(de[0])) for n in g)==1 else [n for n in g if teilt(n)] if sum(map(teilt,g))==1 else []; mehr=not g
+    else: mehr=False
+    if not g and not c and he and (t!='p' or so=='b'): # anderer deutscher Name, gleiches hebräisches Wort und ähnliche Umschrift
+        q=[n for n in dict.fromkeys(n for h in he for n in hix.get((t,hkey(h)),())) if (t!='p' or n.s=='b') and (de[0],n.n) not in NICHTJ and (aehn(key(glatt(de[0])),key(n.n)) or any(umschrift(n.n,h) for h in he))]
+        if len(q)==1: g=q
+    if g: jz[id(g[0])].append((k,g[0],len(b),de[0],he)); st['JL zugeordnet']+=1; JP.append((t,de[0],g[0].a,g[0].n,b[:90]))
+    elif mehr or c: st['JL mehrdeutig']+=1; JP.append(('?',de[0],t+so,[(n.a+n.s,n.n,zeit(n) if n.a=='p' else n.he) for n in c][:3],str(y)+b[:80]+'|'+' '.join(he)))
+    elif he and (t!='p' or so in 'sb') and not re.search(r'Name (?:der|einer|des) (?:\d+\. )?(?:Sidra|Wochenabschnitt)|\bSidra des\b|Buchstabe des',b[:160]): jneu.append((k,t,so,de[0],he,b[:90])); JP.append(('+',de[0],t+so,he,b[:90]))
+for l in jz.values(): # zwei Artikel zum selben Eintrag: der längere
+    k,n,_,_,he=max(l,key=lambda x:x[2]); n.j.append(k); st['JL doppelt']+=len(l)-1
+    for h in he: # bei Personen und Orten nur, wenn noch keine hebräische Form da ist: sonst würden Wortkarte und Kartenort mehrdeutig
+        if h not in n.he and (n.a=='d' or not n.he): n.he.append(h); hebr(n,h)
+gesehen=set()
+for k,t,so,name,he,b in jneu:
+    q=(t,key(name)); 
+    if q in gesehen: st['JL gleichnamig']+=1; continue
+    gesehen.add(q); n=neu(t,name,he,so,f'jl:{name}'); n.j=[k]; eintragen(n,name); st['JL neu']+=1
+    for h in he: hebr(n,h)
 # ---------- 4. Bibel: Wortkarte des Namens ----------
 lk=collections.defaultdict(list); eig=set()
 for forms,_ in D['tipnr']:
@@ -297,7 +383,7 @@ for n in nodes:
 def nomen(k):
     p=D['pos'].get(k); return (p is None or p[0]=='N') and re.match('[a-z]',D['lemmas'][k][1] or 'A')
 stamm=lambda x:re.sub(r'(en|er|e|n|s)$','',flach(x)).replace('ae','a').replace('oe','o').replace('ue','u').replace('th','t')
-OHNE={'Baer (Bähr, Beer, Behr)','Asphalt','Lilie','Katze','Jugend','Agada, Hagada','Leiche','Körper','Blitz','Brandopfer','Salbe','Sage, Legende, Sagenkunde'} # durchgesehen: falsches Wort
+OHNE={'Baer (Bähr, Beer, Behr)','Asphalt','Lilie','Katze','Jugend','Agada, Hagada','Leiche','Körper','Blitz','Brandopfer','Salbe','Sage, Legende, Sagenkunde','Para'} # durchgesehen: falsches Wort
 for n in nodes:
     if n.a!='d' or n.l is not None or n.n in OHNE: continue
     for h in n.he[:3]:
@@ -307,6 +393,8 @@ for n in nodes:
         g=[k for k in no if any(len(stamm(w))>2 and (stamm(w)==stamm(x) or (len(stamm(x))>3 and stamm(x) in stamm(w))) for w in re.split(r'[^\wäöüß]+',D['lemmas'][k][2] or '') for x in [n.n]+[a for a in n.al if len(a)<20])]
         # sonst: das Wort gibt es nur einmal, und der Artikel heißt wie seine Umschrift (Keduscha) oder der Titel nennt genau dieses eine Wort
         if not g and len(al)==1 and no and h==n.he[0] and not umschrift(n.n,h) and n.h and len(n.he)<=2: g=no
+        # Begriff nur aus dem Jüdischen Lexikon, dessen Stichwort die Umschrift eines einmaligen Bibelworts ist (Schofar = שופר)
+        if not g and n.q.startswith('jl:') and len(no)==1 and h==n.he[0] and umschrift(n.n.replace('·',''),h): g=no
         if g: n.l=min(g,key=lambda k:(len(k),k)); break
 # von Hand: hebräische Wörter zu einem Ding (woerter.tsv); „=“ dahinter: vieldeutig, nur das Bibelwort, dessen Bedeutung das Ding nennt
 # gleich geschriebene Bibelwörter anderer Bedeutung (Ding, deutsche Bedeutung), nach Durchsicht ausgeschlossen
@@ -327,7 +415,7 @@ for n in nodes:
     for h in WG[n.n]: n.m+=[k for k in alle.get(cons(h),()) if nomen(k) and k!=n.l and k not in n.m and any(stamm(g.strip())==stamm(n.n) for g in re.split('[,;/]',D['lemmas'][k][2] or ''))]
     if n.l is None and n.m: n.l=n.m.pop(0)
     zeigt.append(f"{n.n}: "+', '.join(f"{D['lemmas'][k][0]} {D['lemmas'][k][2]}" for k in ([n.l] if n.l else [])+n.m))
-if '--woerter' in sys.argv: print(' | '.join(GR)); print('ohne Eintrag:',sorted(k for k,v in WT.items() if v and k not in da)); print(' | '.join(zeigt)); sys.argv.remove('--woerter')
+if '--woerter' in sys.argv: print(' | '.join(GR)); print('ohne Eintrag:',sorted(k for k,v in WT.items() if v and k not in da)); print(' | '.join(zeigt)); json.dump(JP,open('/tmp/jl-paare.json','w'),ensure_ascii=False); sys.argv.remove('--woerter')
 # ---------- Kennungen ----------
 KF=f'{HERE}/kennungen.tsv'; alt={}
 if os.path.exists(KF):
@@ -335,10 +423,14 @@ if os.path.exists(KF):
         a,b=l.rstrip('\n').split('\t'); alt[b]=a
 used=set(alt.values()); zq=collections.Counter()
 # Biblische Namen, deren Wort im Tanach sich nicht von selbst fand (Abraham hing nur an Abram, אַבְרָם)
-LEMMA={('p','Abraham'):['85','87'],('p','Esau'):['6215'],('d','Pharao'):['6547'],('d','Philister'):['6430'],('d','Israel'):['3478'],('o','Sichem'):['7927'],('p','Lemech (Lamech)'):['3929'],('p','Abel'):['1893'],('p','Hebel'):['1893'],('p','Kain'):['7014 b','7014 a'],('p','Sarah'):['8283','8297'],('o','Jabbok'):['2999'],('o','Succoth'):['5523'],('o','Penuel'):['6439'],
+# gleich geschriebenes Bibelwort anderer Bedeutung (Melammed „Lehrer“ ≠ „Ochsenstachel“): keine Wortkarte
+OHNEWORT=set('Aulem|Gallach|Go·el|Kasche|Mĕlammed|Mĕschullach|Para|Pĕrat|Pĕschat|Rafe|Rĕchasch|Safek|Schĕtar|SchUM|Sĕtam|Tarbut|Sukkot'.split('|'))
+for n in nodes:
+    if n.q.startswith('jl:') and n.n in OHNEWORT: n.l=None; n.m=[]
+LEMMA={('o','Zion'):['6726'],('p','Abraham'):['85','87'],('p','Esau'):['6215'],('d','Pharao'):['6547'],('d','Philister'):['6430'],('d','Israel'):['3478'],('o','Sichem'):['7927'],('p','Lemech (Lamech)'):['3929'],('p','Abel'):['1893'],('p','Hebel'):['1893'],('p','Kain'):['7014 b','7014 a'],('p','Sarah'):['8283','8297'],('o','Jabbok'):['2999'],('o','Succoth'):['5523'],('o','Penuel'):['6439'],
  ('o','Sidon'):['6721'],('o','Moria'):['4179'],('p','Amrafel'):['569'],('o','Kelach'):['3625'],('p','Keniter'):['7017'],('p','Gerson'):['1648'],('p','Korach'):['7141']}
 for (a,name),ls in LEMMA.items():
-    n=next(n for n in nodes if n.a==a and n.n==name and (n.h or n.e)); n.l=ls[0]; n.m=[*dict.fromkeys(ls[1:]+[k for k in getattr(n,'m',[]) or [] if k not in ls])]
+    n=next(n for n in nodes if n.a==a and n.n==name and (n.h or n.e or n.j)); n.l=ls[0]; n.m=[*dict.fromkeys(ls[1:]+[k for k in getattr(n,'m',[]) or [] if k not in ls])]
 def slug(s):
     s=s.replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('Ä','Ae').replace('Ö','Oe').replace('Ü','Ue').replace('Ł','L').replace('ł','l'); return re.sub('[^a-z0-9]+','-',flach(s)).strip('-')[:60].strip('-') or 'x'
 for n in nodes:
@@ -349,6 +441,13 @@ for n in nodes:
         alt[q]=i; used.add(i)
     n.id=alt[q]
 open(KF,'w',encoding='utf-8').write(''.join(f'{i}\t{q}\n' for q,i in sorted(alt.items(),key=lambda x:x[1])))
+# Von Hand: Wortkarte zu Einträgen, deren Wort die Wortliste anders schreibt (שֹׁפָר, nicht שופר) oder mehrfach führt
+WORT='''p:abigajil-2=26|p:absalom=53|p:achab=256|p:achan=5912|d:achusa=272|o:afek-afeka=663|d:amen=543|d:amoriter=567|p:amos=5986|p:asasel=5799|o:aschdod=795|d:beza=1000|d:choriter=2752|p:eli=5941|d:eschkol=812|o:ezjon-geber=6100|p:gabriel=1403|p:gideon=1439|d:girgaschi=1622|p:habakkuk=2265|p:haman=2001|p:immanuel=6005|p:isebel=348|p:jehojakim=3079|d:jeschurun=3484|p:joel=3100|d:kohelet=6953|d:levi-leviten=3881|d:aaron=175|d:abisai=52|d:bescheidenheit=6038|d:bestechung=7810|d:eingeweide=7130|d:erloesung=1353|d:erndte=7105 a|d:esther=635|d:gesetz=2706|d:goliath=1555|o:jabbok-2=2999|d:jabin=2985|d:jojada=3077|d:michael=4317|d:moloch=4432|d:naechster=7453|d:nethinim=5411|o:pithom=6619|d:proselyt=1616|d:rabsake=7262|d:satan=7854|o:tigris=2313|o:tyrus=6865|d:nassi=5387 a|d:raphael=7501
+|d:aehrenlese=3951|o:aj=5857|d:allerheiligstes=1687|d:beracha=1293|d:chacham=2450|d:chamez-chomez=2557 a|d:chiwiter=2340|d:chochma=2451|d:din=1779|d:echa=349 b|d:ei=1000|d:einhorn=7214|d:gelehrtenstreit=4256|d:geullagebet=1353|d:gewura=1369|d:hechal=1964|d:het-hetiter=2850|p:isaj=3448|d:jom=3117|p:joseba=3089|d:leichenbestattung=6900|d:maschal=4912|d:megilla=4039|d:midjan-midjaniter=4080|d:mikwe=4723 c,4724|d:mincha=4503|d:misrach=4217|d:mitternacht=2676|d:mo-ed=4150|d:nidda=5079|o:nob-nobe=5011|d:ohola-oholiba=170|d:omer=6016 b,6016 a|d:pea=6285|d:perisi=6522|d:pinchas=6372|d:saba-sabaeer=7614|d:schear-jaschuw=7610|d:scheol=7585|d:schofar=7782|d:sefardim=5614|d:segan=5461|d:siegel=2368|p:sisak=7895|o:sukkot=5523|d:tefilla=8605|d:tifla=8604|d:tora=8451|d:unbeschnittener=6189|d:uri-el=222|d:verlust=9|d:verwahrung=6487|d:kinot=7015|d:mizwa=4687|d:erstlinge=1061|d:seman=2165'''
+for z in WORT.replace('\n','').split('|'):
+    i,ls=z.split('='); n=next((n for n in nodes if n.id==i),None); ls=ls.split(',')
+    if n is None or any(l not in D['lemmas'] for l in ls): print('WORT ohne Ziel:',z); continue
+    n.m=[l for l in dict.fromkeys(ls[1:]+([n.l] if n.l else [])+(getattr(n,'m',None) or [])) if l!=ls[0]]; n.l=ls[0]
 # Bloßer Name im Text → wer damit gewöhnlich gemeint ist (überlieferte Konvention); in der Anzeige als „meist gemeint“ gekennzeichnet
 GEMEINT={'רבי אליעזר':'p:elieser-ben-hyrkanos','רבי יהושע':'p:josua-ben-chananja','רבי יהודה':'p:jehuda-be-rabbi-ilai','רבי שמעון':'p:simon-b-jochai','רבי מאיר':'p:mair-r','רבי יוסי':'p:josse-ben-chalafta','רבי עקיבא':'p:akiba','רבי טרפון':'p:tarphon-r','רבי ישמעאל':'p:ismael-2',
  'רבי יוחנן':'p:jochanan-4','ריש לקיש':'p:simon-b-lakisch','רב':'p:abba-rab','שמואל':'p:samuel-2','רבי':'p:jehuda-ha-nassi','רבא':'p:raba','אביי':'p:abbaje','רב יהודה':'p:jehuda-bar-ezechiel','רב הונא':'p:huna','רב חסדא':'p:chisda','רב יוסף':'p:josef-2','רב אשי':'p:aschi','הלל':'p:hillel','שמאי':'p:samai','רבן גמליאל':'p:gamliel-ii'}
@@ -372,6 +471,7 @@ def roh(n):
     for f in 'ehkwt': 
         if getattr(n,f): o[f]=getattr(n,f)
     if n.h: o['h']=[[v,k,HD[v]['heads'][k][0]] for v,k in n.h]
+    if getattr(n,'j',None): o['j']=[[k,jl['heads'][k][0]] for k in n.j]
     if n.k: o['k']=[[k,kr['heads'][k][0]] for k in n.k]
     if n.w: o['w']=[[k,lo['heads'][k][0]] for k in n.w]
     for f in 'brlp':
@@ -380,10 +480,10 @@ def roh(n):
     return [n.id,n.n,n.he[:4],o]
 HD={v:dic(i) for v,i in enumerate((H1,H2,H3),1)}
 out=[roh(n) for n in nodes]
-open(f'{APP}/register-data.js','w',encoding='utf-8').write('// Gemeinsames Register (tools/register/build.py): [Kennung, Name, [hebräisch], {e Judaica, h Hamburger [Band, Nr., Stichwort], b Bacher, r Sefaria-Gelehrte, l Wortkarte, p Kartenort, k Krauss, w Löw, t Kategorie, a Namensformen}]\nwindow.REGISTER='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
+open(f'{APP}/register-data.js','w',encoding='utf-8').write('// Gemeinsames Register (tools/register/build.py): [Kennung, Name, [hebräisch], {e Judaica, h Hamburger [Band, Nr., Stichwort], b Bacher, r Sefaria-Gelehrte, l Wortkarte, p Kartenort, k Krauss, w Löw, j Jüdisches Lexikon, t Kategorie, a Namensformen}]\nwindow.REGISTER='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 print(len(nodes),collections.Counter(n.a for n in nodes),dict(st),'Verweise als Namensform',nv)
-for f,l in (('h','Hamburger'),('b','Bacher'),('r','Sefaria-Gelehrte'),('l','Wortkarte'),('p','Karte'),('k','Krauss'),('w','Löw'),('t','Kategorie')): print(l,sum(1 for n in nodes if getattr(n,f) not in (None,[])))
-print('mit ≥2 Quellen',sum(1 for n in nodes if sum(bool(x) if x!=0 else 1 for x in (n.e,n.h,n.b if n.b is not None else [],n.r if n.r is not None else [],n.l,n.p if n.p is not None else [],n.k,n.w))>1))
+for f,l in (('h','Hamburger'),('j','Jüdisches Lexikon'),('b','Bacher'),('r','Sefaria-Gelehrte'),('l','Wortkarte'),('p','Karte'),('k','Krauss'),('w','Löw'),('t','Kategorie')): print(l,sum(1 for n in nodes if getattr(n,f,None) not in (None,[])))
+print('mit ≥2 Quellen',sum(1 for n in nodes if sum(bool(x) if x!=0 else 1 for x in (n.e,n.h,n.b if n.b is not None else [],n.r if n.r is not None else [],getattr(n,'j',[]),n.l,n.p if n.p is not None else [],n.k,n.w))>1))
 if len(sys.argv)>1:
     import random; random.seed(int(sys.argv[1]))
     for f in 'hbrlpkwt':

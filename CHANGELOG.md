@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **Word card, translations:** the chosen version is now filled in colour and clearly stands out; the gold frames of the ancient versions are fainter.
+- **“In the encyclopaedias” (*Im Lexikon*):** the *Jüdisches Lexikon* (1927–1930) is now part of the shared register, with about 1,900 articles on persons, places and things. They appear in the word card, in the word popup and under the articles of the other encyclopaedias; *Emunah*, for example, now leads to Hamburger and to the *Jüdisches Lexikon*. About 50 older entries (*Ahab*, *Gideon*, *Satan* …) are now also linked to their Bible word. Mere cross-references and articles still under copyright are left out.
 - **“Questions” tab:** the switch between the whole chapter and the selected verse now sits in the header next to ✕, as in the Masora and Comments tabs. “Abarbanel: all” moved to the buttons below.
 - **Copying from the reader:** the symbols in the left margin are no longer selected or copied. Several verses are copied one below the other with their verse numbers. If more than one column is marked, the right-click menu offers each column on its own or all together.
 - **Questions tab** (formerly “Abarbanel”): it now also shows the questions from Urim on the verse you select, with the answer folded away so you can think first; “Whole chapter” lists them all, and a switch keeps only good discussion questions. Abarbanel’s questions on the section follow below.
