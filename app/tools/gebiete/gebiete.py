@@ -51,5 +51,42 @@ G = [dict(id='david-schlomo', von=1003.5, bis=931, auch=['david'], wann=['um 100
      dict(a='t', n=['Aram-Zowa', 'Aram-Zobah', 'ארם צובה'], m=[36.7, 34.4], p=flaeche('zoR')), dict(a='t', n=['Geschur', 'Geshur', 'גשור'], m=[35.88, 33.05], p=flaeche('-bas', 'gesR', '-dan', '-jor')),
      dict(a='f', n=['Zor (Tyros)', 'Tyre', 'צור'], m=[35.22, 33.27], p=flaeche('kT', 'tyR')), dict(a='f', n=['Chamat', 'Hamath', 'חמת'], m=[36.72, 35.25], p=flaeche('haR')),
      dict(a='u', n=['Philister', 'Philistines', 'פלשתים'], m=[34.66, 31.62], p=flaeche('kP', 'suedP', '-west'))])]
+# Stand „Stämme“: Grenzlinien und Ortslisten in Jos 13–19 (Lagen: map/places.js); Verlauf und offene Stellen nach T. B. Dozeman, Joshua 13–24 (Anchor Yale). Einschlüsse (Schimon, Dan im Norden) liegen über dem Nachbarn.
+MU, T1, N0_, SEE = [35.55, 31.768], [35.07, 31.816], [35.075, 31.883], [35.575, 32.688]
+kJ, kD, kM, kA2 = kueste(31.875, GAZ, 10), kueste(32.15, 31.875, 6), kueste(32.665, 32.2, 10), kueste(33.5, 32.665, 18)
+kE = [kM[-1], kD[0]]
+JS, JB, JM = [35.545, 31.9], [35.56, 32.53], [35.095, 32.648]  # Jordan bei Jericho, bei Bet-Schean; Karmel
+ME, MI, MN, NW, GE, HU, RG, GM = [35.46, 31.905], [35.22, 32.625], [35.235, 32.81], [35.36, 33.25], [35.37, 32.715], [35.63, 33.17], [35.87, 31.822], [35.93, 32.14]
+Z = dict(
+ judN=[MU, [35.5, 31.812], [35.36, 31.812], [35.27, 31.772], [35.236, 31.765], [35.222, 31.772], [35.197, 31.787], [35.16, 31.785], [35.13, 31.803], [35.105, 31.819], T1],
+ judD=[T1, [35.045, 31.798], [35.02, 31.77], [34.99, 31.76], [34.96, 31.762], [34.92, 31.775], [34.87, 31.788], [34.84, 31.793], [34.81, 31.818], [34.775, 31.828], [34.74, 31.862], kJ[0]],
+ judW=[kJ[-1], [34.3, 31.36], [34.2, 31.31], [34.05, 31.225], [33.81, 31.14]], judS=[[33.81, 31.14], [33.83, 31.0], [34.0, 30.85], [34.22, 30.66], [34.42, 30.58], [34.75, 30.57], [34.95, 30.78], [35.13, 30.89], [35.32, 30.92], DS],
+ meer=[DS, [35.45, 31.2], AM], su=[AM, [35.5, 31.6], MU], jor1=[MU, [35.54, 31.83], JS], jor2=[JS, [35.53, 32.05], [35.555, 32.2], [35.57, 32.35], JB], jor3=[JB, [35.57, 32.6], SEE],
+ beO=[JS, ME], beN=[ME, [35.44, 31.882], [35.36, 31.9], [35.335, 31.97], [35.25, 31.985], [35.2, 31.975], [35.193, 31.91], [35.17, 31.885], [35.12, 31.873], N0_], beW=[N0_, [35.068, 31.85], T1],
+ daN=[N0_, [35.03, 31.885], [34.98, 31.892], [34.95, 31.87], [34.943, 31.835], [34.9, 31.832], [34.89, 31.87], [34.9, 31.95], [34.925, 32.03], [34.92, 32.08], [34.86, 32.12], [34.8, 32.147], kD[0]],
+ eO=[ME, [35.445, 31.95], [35.43, 32.05], [35.41, 32.17], [35.37, 32.195], [35.27, 32.187], [35.215, 32.128], [35.1, 32.15], [34.95, 32.142], [34.88, 32.17], kM[-1]],
+ mI=[JB, [35.47, 32.53], [35.4, 32.51], [35.32, 32.52], [35.26, 32.56], MI], mS=[MI, [35.17, 32.635], JM], mA=[JM, [35.0, 32.65], kM[0]],
+ sA=[JM, [35.1, 32.675], [35.14, 32.692], [35.15, 32.74], [35.17, 32.79], MN], sN=[MN, [35.3, 32.81], [35.37, 32.8], [35.365, 32.75], GE], sI=[GE, [35.35, 32.685], [35.3, 32.67], [35.25, 32.64], MI],
+ iN=[GE, [35.42, 32.707], [35.48, 32.702], [35.53, 32.697], SEE], aN=[MN, [35.24, 32.86], [35.25, 32.92], [35.28, 33.0], [35.31, 33.06], [35.35, 33.12], NW], aO=[NW, [35.4, 33.35], [35.42, 33.5], kA2[0]],
+ nN=[NW, [35.46, 33.275], [35.57, 33.28], [35.59, 33.19], HU], nO=[HU, [35.63, 33.05], [35.62, 32.9], [35.6, 32.8], SEE],
+ ruS=[AM, [35.7, 31.43], [35.9, 31.44], [35.98, 31.47], [35.95, 31.6], [35.9, 31.75], RG], ruN=[MU, [35.6, 31.8], [35.66, 31.802], [35.75, 31.815], RG], gaO=[RG, [35.86, 31.88], [35.9, 31.93], [35.895, 32.02], GM],
+ gaN=[GM, [35.8, 32.17], [35.7, 32.2], [35.64, 32.27], [35.62, 32.45], [35.625, 32.65], SEE], moO=[GM, [36.05, 32.3], [36.2, 32.5], [36.2, 32.78], [36.1, 33.0], [35.95, 33.15], [35.78, 33.22], HU],
+ simR=[[34.63, 31.44], [34.89, 31.43], [35.0, 31.28], [35.0, 31.12], [34.95, 30.93], [34.76, 30.96], [34.55, 31.2], [34.63, 31.44]], danR=[[35.57, 33.28], [35.64, 33.32], [35.73, 33.27], [35.71, 33.2], HU, [35.59, 33.19], [35.57, 33.28]])
+for k, v in Z.items(): L['z' + k] = glatt(v)
+L.update(zkJ=kJ, zkD=kD, zkM=kM, zkA=kA2, zkE=kE)
+def fl(t): return flaeche(*[('-z' + x[1:]) if x[0] == '-' else 'z' + x for x in t.split()])
+def stamm(c, n, m, r, p, **k): return dict(a='z', c=c, n=n, m=m, r=r, p=fl(p), **k)
+G.insert(0, dict(id='staemme', von=1215, bis=1045, auch=[], titel=['Stammesgebiete', 'Tribal areas'], wann=['Jos 13–19', 'Josh 13–19', 'יהושע יג–יט'],
+  t=['So teilt das Buch Jehoschua das Land zu. Es ist der Anspruch, nicht der Besitz: Vieles ist noch nicht erobert (Jos 13,1–6; Ri 1). Schimon wohnt mitten in Jehuda (Jos 19,9). Menasche hat Land auf beiden Seiten des Jordans. Dan verliert sein Gebiet und zieht in den Norden (Jos 19,47; Ri 18). Levi bekommt kein Land, sondern Städte (Jos 21).',
+     'This is how the book of Joshua allots the land. It is the claim, not the possession: much is not yet conquered (Josh 13:1–6; Judg 1). Simeon lives within Judah (Josh 19:9). Manasseh has land on both sides of the Jordan. Dan loses its area and moves north (Josh 19:47; Judg 18). Levi receives no land, but cities (Josh 21).'],
+  u=['Die Linien sind ungefähr. Genau beschreibt der Text nur die Grenzen von Jehuda und Binjamin. Bei Jissachar, Dan und Schimon nennt er nur Orte. Einige Orte stehen bei zwei Stämmen, zum Beispiel Ekron und Kirjat-Jearim.', 'The lines are approximate. The text describes only the borders of Judah and Benjamin in detail. For Issachar, Dan and Simeon it only lists places. Some places are named for two tribes, for example Ekron and Kiriath-jearim.'],
+  q=['Jos 13–19; Dozeman, Joshua 13–24. Lagen: OpenBible.info. Linien von Safran.', 'Josh 13–19; Dozeman, Joshua 13–24. Locations: OpenBible.info. Lines by Safran.'],
+  g=[stamm(11, ['Schimon', 'Simeon', 'שמעון'], [34.8, 31.17], 'Joshua 19:1', 'simR', e=1), stamm(6, ['Dan (später)', 'Dan (later)', 'דן (אחר כך)'], [35.66, 33.25], 'Joshua 19:47', 'danR', e=1),
+     stamm(1, ['Jehuda', 'Judah', 'יהודה'], [34.98, 31.56], 'Joshua 15:1', 'judN judD kJ judW judS meer su'), stamm(0, ['Binjamin', 'Benjamin', 'בנימין'], [35.32, 31.86], 'Joshua 18:11', '-judN jor1 beO beN beW'),
+     stamm(6, ['Dan', 'Dan', 'דן'], [34.86, 31.95], 'Joshua 19:40', 'daN kD -judD -beW'), stamm(2, ['Efrajim', 'Ephraim', 'אפרים'], [35.17, 32.05], 'Joshua 16:5', '-beN eO kE -daN'),
+     stamm(3, ['Menasche', 'Manasseh', 'מנשה'], [35.2, 32.36], 'Joshua 17:1', '-beO jor2 mI mS mA kM -eO'), stamm(5, ['Jissachar', 'Issachar', 'יששכר'], [35.43, 32.6], 'Joshua 19:17', '-mI jor3 -iN sI'),
+     stamm(9, ['Sewulun', 'Zebulun', 'זבולן'], [35.27, 32.74], 'Joshua 19:10', 'sA sN sI mS'), stamm(10, ['Ascher', 'Asher', 'אשר'], [35.18, 33.0], 'Joshua 19:24', '-mA sA aN aO kA'),
+     stamm(7, ['Naftali', 'Naphtali', 'נפתלי'], [35.46, 32.98], 'Joshua 19:32', 'iN -nO -nN -aN sN'), stamm(8, ['Ruwen', 'Reuben', 'ראובן'], [35.76, 31.62], 'Joshua 13:15', 'ruS -ruN -su'),
+     stamm(4, ['Gad', 'Gad', 'גד'], [35.74, 32.02], 'Joshua 13:24', 'ruN gaO gaN -jor3 -jor2 -jor1'), stamm(3, ['Menasche (Ost)', 'Manasseh (east)', 'מנשה'], [35.9, 32.62], 'Joshua 13:29', '-gaN moO nO')]))
 open('map/gebiete.js', 'w', encoding='utf8').write('// Reiche und Grenzen je Zeit, erzeugt von tools/gebiete/gebiete.py\nwindow.GEBIETE=' + json.dumps(G, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(L['kA']), len(L['kP']), len(L['kT']), 'Küstenpunkte', L['kA'][0], L['kA'][-1], L['kP'][-1], L['kT'])

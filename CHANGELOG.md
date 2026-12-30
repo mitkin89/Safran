@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, tribal areas:** from the entry into the land to the last judges, ⏳ Time on the map now shows the areas of the tribes after Josh 13–19, with Simeon inside Judah, Manasseh on both sides of the Jordan and the later Dan in the north. Each name in the legend opens its passage.
 - **Map, theme sheets:** in the timeline on the map, Solomon now offers his twelve districts (1 Kgs 4), the entry into the land the cities Israel did not conquer (Judg 1), and Shishak the places of his list at Karnak. Each group has its own colour and leads to its verse.
 - **Map, realms of the time (first stage):** with ⏳ Time the map now shows the realm of David and Solomon: the core land, the lands under governors, tributary and friendly states, and the Philistines, each in its own colour, with a short explanation, the scholarly dispute and the sources. The territories can be hidden and shown as a whole.
 - **Timeline, excavations in the north:** eight events after Omer Sergi (2026), from the end of the old towns about 1000 to Samaria, Megiddo and Kuntillet Ajrud in the time of Jeroboam II, with their places on the map.

@@ -877,43 +877,47 @@ window.LibraryMap = (() => {
   function zeitRoll() { const l = host.$('#mapZeit .mzListe'), x = l?.querySelector('.on'); if (x && l.clientHeight) l.scrollTop += x.getBoundingClientRect().top - l.getBoundingClientRect().top - l.clientHeight * 0.4; }
   // Reiche und Gebiete zur Zeit des gewählten Ereignisses (map/gebiete.js): Kernland mit fester Linie, alles andere gestrichelt, weil die Ränder ungefähr sind
   const GEB = { k: ['#1d4ed8', 0.34, 'Kernland'], s: ['#1d4ed8', 0.25, 'unter Statthaltern'], t: ['#6d3fd0', 0.24, 'tributpflichtig'], f: ['#0b7a5c', 0.28, 'befreundet'], u: ['#b3263e', 0.26, 'besiegt, aber selbständig'] };
+  const gebFarbe = x => x.a === 'z' ? [BLF[x.c], x.e ? 0.42 : 0.26, !x.e, 1.6] : [GEB[x.a][0], GEB[x.a][1], x.a === 'k', x.a === 'k' ? 2.2 : 1.3]; // 'z' = Zuteilung an einen Stamm, eigene Farbe je Stamm; e = Stück im Gebiet eines anderen
   const gebStand = () => { const s = MP.over?.zeit && ZT.list?.[ZT.k]; return s ? (window.GEBIETE || []).find(x => x.auch.includes(s.id) || s.jahr <= x.von && s.jahr > x.bis) : null; };
   const gebAn = () => host.$('#mapGeb').checked ? gebStand() : null, gebSpr = a => a[I18N.lang === 'de' ? 0 : I18N.lang === 'he' && a[2] ? 2 : 1];
   function gebDraw(g, r) {
     const G = gebAn(); if (!G) return; g.save(); g.lineJoin = 'round';
-    for (const x of [...G.g].reverse()) { const [f, a] = GEB[x.a]; g.beginPath(); x.p.forEach(([lo, la], k) => { const [X, Y] = mapXY(lo, la), px = X * MP.s + MP.tx, py = Y * MP.s + MP.ty; if (k) g.lineTo(px, py); else g.moveTo(px, py); }); g.closePath();
-      g.globalAlpha = a; g.fillStyle = f; g.fill(); g.globalAlpha = x.a === 'k' ? 0.9 : 0.6; g.strokeStyle = f; g.lineWidth = (x.a === 'k' ? 2.2 : 1.3) * r; g.setLineDash(x.a === 'k' ? [] : [6 * r, 5 * r]); g.stroke(); }
+    for (const x of [...G.g].reverse()) { const [f, a, fest, lw] = gebFarbe(x); g.beginPath(); x.p.forEach(([lo, la], k) => { const [X, Y] = mapXY(lo, la), px = X * MP.s + MP.tx, py = Y * MP.s + MP.ty; if (k) g.lineTo(px, py); else g.moveTo(px, py); }); g.closePath();
+      g.globalAlpha = a; g.fillStyle = f; g.fill(); g.globalAlpha = fest ? 0.9 : 0.6; g.strokeStyle = f; g.lineWidth = lw * r; g.setLineDash(fest ? [] : [6 * r, 5 * r]); g.stroke(); }
     g.restore();
   }
+  const gebDrin = (x, px, py) => { let d = false; const q = x.p.map(p => { const [X, Y] = mapXY(...p); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }); q.forEach(([a, b], i) => { const [c, e] = q[(i || q.length) - 1]; if ((b > py) !== (e > py) && px < (c - a) * (py - b) / (e - b) + a) d = !d; }); return d; }; // Punkt der Zeichenfläche im Gebiet?
   function gebNamen(g, r, { boxes, hit, inside, txt }) {
     const G = gebAn(); if (!G) return; g.save(); g.lineJoin = 'round';
     for (const x of G.g) { const t = gebSpr(x.n), px = (x.a === 'k' ? 15 : 13) * r; g.font = `700 ${px}px -apple-system, system-ui, sans-serif`; const tw = mapTextWidth(g, t), [X, Y] = mapXY(...x.m), cx = X * MP.s + MP.tx, cy = Y * MP.s + MP.ty;
-      const b = [0, -22, 22, -44, 44].map(d => ({ x: cx - tw / 2 - 3 * r, y: cy + d * r - px / 2 - 2 * r, w: tw + 6 * r, h: px + 4 * r })).find(q => inside(q) && !hit(q)); if (!b) continue; boxes.push(b); txt(t, b.x + 3 * r, b.y + b.h / 2, GEB[x.a][0], 4, 'rgba(255,255,255,.88)'); }
+      if (x.a === 'z') { const q = x.p.map(p => mapXY(...p)[0]); if ((Math.max(...q) - Math.min(...q)) * MP.s < tw * 0.55) continue; } // Name viel breiter als das Gebiet: weglassen
+      const b = [0, -22, 22, -44, 44].map(d => ({ x: cx - tw / 2 - 3 * r, y: cy + d * r - px / 2 - 2 * r, w: tw + 6 * r, h: px + 4 * r })).find(q => inside(q) && !hit(q) && (x.a !== 'z' || gebDrin(x, cx, q.y + q.h / 2))); if (!b) continue; boxes.push(b); txt(t, b.x + 3 * r, b.y + b.h / 2, gebFarbe(x)[0], 4, 'rgba(255,255,255,.88)'); }
     g.restore();
   }
   function gebInfo() {
     const G = gebStand(); if (!G) return ''; const t = I18N.t.bind(I18N), an = host.$('#mapGeb').checked, arten = [...new Set(G.g.map(x => x.a))];
-    return `<div class="geb"><h5>${host.esc(t('Reiche der Zeit'))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => `<div class="gebZ"><i style="--gc:${GEB[a][0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${host.esc(gebSpr(G.t))}</p><p class="muted">${host.esc(gebSpr(G.u))}</p><p class="rcred">${host.esc(gebSpr(G.q))}</p>` : ''}</div>`;
+    return `<div class="geb"><h5>${host.esc(G.titel ? gebSpr(G.titel) : t('Reiche der Zeit'))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => a === 'z' ? `<div class="gebS">${[...G.g].sort((x, y) => (x.e || 0) - (y.e || 0)).map(x => `<a data-ref="${host.esc(x.r)}" style="--gc:${BLF[x.c]}"><i></i>${host.esc(gebSpr(x.n))}</a>`).join('')}</div>` : `<div class="gebZ"><i style="--gc:${GEB[a][0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${host.esc(gebSpr(G.t))}</p><p class="muted">${host.esc(gebSpr(G.u))}</p><p class="rcred">${host.esc(gebSpr(G.q))}</p>` : ''}</div>`;
   }
   function gebGanz() { const G = gebStand(); if (!G) return; mapFitPts(G.g.flatMap(x => x.p).map(p => mapXY(...p)), MAPZ); mapClamp(); MP.fit = null; mapDraw(); }
   // Themenblätter (map/blaetter.js): Listen aus dem Text wie die Gaue Schlomos, je Gruppe eine Farbe
   const BLF = ['#c2410c', '#1d4ed8', '#15803d', '#a21caf', '#b91c1c', '#0e7490', '#a16207', '#4338ca', '#0f766e', '#be185d', '#4d7c0f', '#6b21a8'];
+  const blFarbe = (x, k) => BLF[(x.c ?? k) % 12]; // c: feste Farbe, etwa die des Stammes wie in map/gebiete.js
   const blaetter = s => (window.KARTEN_BLAETTER || []).filter(b => b.st.includes(s.id)), blattAn = () => MP.over?.blatt || null;
   function blattZeigen(id) {
     const s = ZT.list[ZT.k], B = blaetter(s).find(b => b.id === id); if (!B || blattAn() === B) { zeitGo(ZT.k, true); return; }
-    zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = zeitIdx(o[0]); if (i >= 0 && !names[i]) { names[i] = gebSpr(o.slice(1)); farbe[i] = BLF[k % 12]; if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
+    zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = zeitIdx(o[0]); if (i >= 0 && !names[i]) { names[i] = gebSpr(o.slice(1)); farbe[i] = blFarbe(x, k); if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
     const list = Object.keys(names).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, farbe, zeit: true, blatt: B }; MP.cur = list; MP.vsel = null; MP.vnum = 0; MP.sel = -1; MP.grp = null; MP.route = null; host.$('#mapRoute').value = '';
     cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
   }
   function blattZahlen(g, r, { boxes, inside }, malen) { // Nummer der Gruppe an ihrer Lage
     const B = blattAn(); if (!B) return; g.save(); g.font = `700 ${12.5 * r}px Georgia, serif`;
     B.g.forEach((x, k) => { if (!x.z) return; const [X, Y] = mapXY(...x.m), cx = X * MP.s + MP.tx, cy = Y * MP.s + MP.ty, tw = mapTextWidth(g, x.z), b = { x: cx - tw / 2 - 6 * r, y: cy - 10 * r, w: tw + 12 * r, h: 20 * r }; if (!inside(b)) return; if (!malen) { boxes.push(b); return; }
-      g.beginPath(); g.roundRect(b.x, b.y, b.w, b.h, 10 * r); g.fillStyle = BLF[k % 12]; g.fill(); g.lineWidth = 2 * r; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#fff'; g.fillText(x.z, cx - tw / 2, cy + 0.5 * r); });
+      g.beginPath(); g.roundRect(b.x, b.y, b.w, b.h, 10 * r); g.fillStyle = blFarbe(x, k); g.fill(); g.lineWidth = 2 * r; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#fff'; g.fillText(x.z, cx - tw / 2, cy + 0.5 * r); });
     g.restore();
   }
   function blattInfo(s) {
     const l = blaetter(s), B = blattAn(), e = host.esc; if (!l.length) return '';
-    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${e(gebSpr(B.t))}</p><ol>${B.g.map((x, k) => `<li style="--gc:${BLF[k % 12]}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length ? ' ' : ''}${x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${e(gebSpr(B.u))}</p><p class="rcred">${e(gebSpr(B.q))}</p>` : ''}</div>`;
+    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${e(gebSpr(B.t))}</p><ol>${B.g.map((x, k) => `<li style="--gc:${blFarbe(x, k)}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length ? ' ' : ''}${x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${e(gebSpr(B.u))}</p><p class="rcred">${e(gebSpr(B.q))}</p>` : ''}</div>`;
   }
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
