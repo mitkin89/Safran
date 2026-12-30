@@ -441,6 +441,7 @@ window.LibraryWordCards = (() => {
     if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label) }).then(sec => {
       if (!sec || token !== wcToken) return;
       wcSlot(card, 'person', sec);
+      if (info?.person) setTimeout(() => { if (token === wcToken) sec.scrollIntoView({ block: 'start' }); }, 250); // aus der Zeitleiste geöffnet: gleich zur Person
     });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {

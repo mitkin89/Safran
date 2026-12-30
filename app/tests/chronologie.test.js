@@ -84,3 +84,9 @@ test('Zweiter Teil: Abschnitte schließen an, Jahre und Zusatz stimmen überein,
   const of = id => Object.fromEntries(Object.entries(C.sameTime(D, D.it.find(x => x[0] === id))).map(([k, l]) => [k, l.map(x => x[0])]));
   assert.ok(of('kreuzigung').ha.includes('pilatus')); assert.ok(of('jannai').ge.includes('schimon-schetach')); assert.equal(C.refLabel('Shabbat 21b', false), 'Shabbat 21b');
 });
+test('Personenkarte: jede Verbindung führt zur richtigen Person, Gleichnamige bleiben getrennt', () => {
+  const V = w.CHRONOLOGIE_VERWEISE, P = {}; for (const f of ['tipnr-data.js', 'oshb-lemmas.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(P);
+  for (const [id, [i, key, ref, name]] of Object.entries(V.ps)) { assert.ok(D.it.some(x => x[0] === id), id); const { book, ch, v } = C.parse(ref); assert.ok(P.TIPNR.r[book][ch + ':' + v].some(x => x[1] === i && x[0] === parseInt(key, 10)), id); assert.ok(P.TIPNR.p[i][0].some(f => f[1] === name), id); assert.ok(!P.TIPNR.r[book][ch + ':' + v].some(x => x[1] !== i && x[0] === parseInt(key, 10)), id + ': zwei Gleichnamige in ' + ref); assert.ok(P.OSHB_LEMMAS[key], id); }
+  const vater = id => P.TIPNR.p[V.ps[id][0]][2].map(x => P.TIPNR.p[[].concat(x)[0]][0][0][1]); assert.ok(vater('jehoram-i').includes('Ahab')); assert.ok(vater('jehoram-j').includes('Jehoshaphat')); assert.ok(vater('joasch-i').includes('Jehoahaz')); assert.ok(vater('joasch-j').includes('Ahaziah')); assert.ok(vater('nadaw').includes('Jeroboam'));
+  assert.notEqual(V.ps.jerowam1[0], V.ps.jerowam2[0]); assert.equal(V.ps.achas[0], V.ps.achas2[0]);
+});

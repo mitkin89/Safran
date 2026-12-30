@@ -1503,6 +1503,8 @@
     "Datierte Worte": "Dated words",
     "Prophetenworte aus dieser Zeit": "Prophetic words from this time",
     "In der Zeitleiste zeigen": "Show in the timeline",
+    "Personenkarte": "Person card",
+    "Verwandte und Stellen dieser Person": "Relatives and passages of this person",
     "Zum Fund": "Show the find",
     "Deutung umstritten": "Interpretation debated",
     "Zeitleiste von Awraham bis zu den Geonim: Könige, Propheten, Gelehrte, Großmächte und Ereignisse": "Timeline from Abraham to the Geonim: kings, prophets, sages, powers and events",

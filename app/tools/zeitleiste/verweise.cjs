@@ -80,9 +80,22 @@ const lm = {}, kons = s => String(s || '').normalize('NFD').replace(/[^א-ת]/g,
 const spaet = new Set(w.CHRONOLOGIE.neu.map(x => x[0])); // die Späteren heißen oft wie biblische Personen
 const namen = new Map(); for (const x of w.CHRONOLOGIE.it) if (!spaet.has(x[0]) && (x[1] !== 'e' || /^(awraham|jizchak|jaakow|josef|ester|esra|nechemja)$/.test(x[0])) && x[7] && !/^(wueste|zeit-vaeter)$/.test(x[0])) for (const h of x[0] === 'chaggai' ? ['חגי', 'זכריה'] : x[0] === 'nabonid' ? ['בלשאצר'] : [x[7]]) { const k = kons(h), l = namen.get(k) || namen.set(k, []).get(k); if (!l.some(y => y[1] === x[1] && bare(y[5]) === bare(x[5]))) l.push(x); }
 for (const [k, v] of Object.entries(w.OSHB_LEMMAS)) { const l = !an.has(k) && !['357', '7585', '8009', '2291', '5623', '2174 b'].includes(k) && /^[A-ZÄÖÜ]/.test(v[1]) && /^[A-ZÄÖÜ]/.test(v[2]) && namen.get(kons(v[0])); if (l) { lm[k] = Object.keys(rg).filter(n => /^[pdot]:/.test(n) && rg[n].some(y => l.some(x => x[0] === y[0]))).slice(0, 3); console.log('Grundform', k, v.join(' '), '→', lm[k].join(', ')); } }
+// Personenkarte (tipnr-data.js): Eintrag → [Nummer der Person, Grundform, Stelle, englischer Name]; die Stelle legt bei Gleichnamigen fest, wer gemeint ist
+global.window = w; new Function('window', fs.readFileSync('tipnr-data.js', 'utf8'))(w); const PS = require('../../library-persons.js'), TP = w.TIPNR, ps = {}, refsVon = new Map();
+for (const [b, cs] of Object.entries(TP.r)) for (const [cv, l] of Object.entries(cs)) for (const [s, i] of l) { if (!refsVon.has(i)) refsVon.set(i, []); refsVon.get(i).push([b + ' ' + cv, s]); }
+const PF = { jehoschua: 1544, elon: 756, 'jehoram-j': 1327, 'jehoachas-i': 1307, 'joasch-i': 1465, schischak: 2421, hasael: 1002, mescha: 1777, jecheskel1: 798, jecheskel2: 798, nebukadnezar: 1920, nebukadnezar2: 1920, daniel: 566, chaggai: 885, nabonid: 431, artaxerxes: 267, esra: 805, sargon: 0, rueckkehr: 0 }; // sargon: in TIPNR mit Sanherib zusammengelegt
+for (const x of w.CHRONOLOGIE.it) {
+  let i = PF[x[0]]; if (i === 0 || i === undefined && !x[7]) continue;
+  if (i === undefined) { const c = [...new Set(x[8].flatMap(r => { const m = /^(.*) (\d+:\d+)$/.exec(r); return m ? ((TP.r[m[1]] || {})[m[2]] || []).map(y => y[1]) : []; }))].filter(j => TP.p[j][0].some(f => kons(f[0]) === kons(x[7]))); if (c.length !== 1) { if (x[1] !== 'e' && x[2] > 430) console.log('ohne Person:', x[0], c.join()); continue; } i = c[0]; }
+  const allein = ([r, s]) => { const m = /^(.*) (\d+:\d+)$/.exec(r); return !TP.r[m[1]][m[2]].some(y => y[0] === s && y[1] !== i); }; // Vers, in dem kein anderer desselben Namens steht
+  const R = (refsVon.get(i) || []).filter(allein), own = R.filter(([r]) => x[8].includes(r)), same = R.filter(([r]) => x[8].some(y => y.replace(/ \d+:\d+$/, '') === r.replace(/ \d+:\d+$/, '')));
+  const treffer = [...own, ...same, ...R].map(([r, s]) => { const f = TP.p[i][0].find(y => y[2] === s), k = f && PS.lemmaKey(f[2], f[0], f[3]); return k && [i, k, r, f[1]]; }).find(Boolean);
+  if (treffer) ps[x[0]] = treffer; else console.log('ohne Wortkarte:', x[0]);
+}
+console.log(Object.entries(ps).map(([k, v]) => k + '→' + v[3] + ' ' + v[2] + ' #' + v[0]).join('; '));
 const obj = o => '{\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)},`).join('\n') + '\n}';
 fs.writeFileSync('chronologie-verweise.js', `// Erzeugt von tools/zeitleiste/verweise.cjs – nicht von Hand ändern.
-// lx: Lexikonartikel [Buchstabe, Nummer, Stichwort]; th: Thema; gl: Abschnitte der Gliederungen [Buch, von Kapitel, Vers, bis Kapitel, Vers]; rg: Register → Zeitleiste; lm: Grundform → Register, wo dort keine steht
-window.CHRONOLOGIE_VERWEISE = { dict: ${JSON.stringify(DICT)},\nlx: ${obj(lx)},\nth: ${obj(th)},\ngl: ${obj(gl)},\nrg: ${obj(rg)},\nlm: ${obj(lm)} };\n`);
+// lx: Lexikonartikel [Buchstabe, Nummer, Stichwort]; th: Thema; gl: Abschnitte der Gliederungen [Buch, von Kapitel, Vers, bis Kapitel, Vers]; rg: Register → Zeitleiste; lm: Grundform → Register, wo dort keine steht; ps: Personenkarte [Nummer in tipnr-data.js, Grundform, Stelle, Name]
+window.CHRONOLOGIE_VERWEISE = { dict: ${JSON.stringify(DICT)},\nlx: ${obj(lx)},\nth: ${obj(th)},\ngl: ${obj(gl)},\nrg: ${obj(rg)},\nlm: ${obj(lm)},\nps: ${obj(ps)} };\n`);
 for (const [n, l] of Object.entries(rg)) if (l.length > 1) console.log(n, l.map(x => x[1]).join(', '));
 console.log(Object.keys(rg).length, 'Registereinträge;', Object.keys(lx).length, 'mit Lexikon,', Object.keys(th).length, 'mit Thema,', Object.keys(gl).length, 'mit Gliederung, von', ids.size);

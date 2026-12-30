@@ -723,6 +723,8 @@ window.I18N_HE = {
 "Datierte Worte": "דברים מתוארכים",
 "Prophetenworte aus dieser Zeit": "דברי נבואה מאותו זמן",
 "In der Zeitleiste zeigen": "להציג בציר הזמן",
+"Personenkarte": "כרטיס האישיות",
+"Verwandte und Stellen dieser Person": "קרובים ומקומות של אדם זה",
 "Zum Fund": "אל הממצא",
 "Deutung umstritten": "הפירוש שנוי במחלוקת",
 "Zeitleiste von Awraham bis zu den Geonim: Könige, Propheten, Gelehrte, Großmächte und Ereignisse": "ציר הזמן מאברהם עד הגאונים: מלכים, נביאים, חכמים, מעצמות ואירועים",
