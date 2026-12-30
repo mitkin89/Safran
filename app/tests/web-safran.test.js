@@ -51,6 +51,9 @@ test('Handyansicht: Blatt „Ansicht“ endet mit Zeichen und Urheberzeile aus d
   const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), html = fs.readFileSync(path.join(ROOT, 'app/library.html'), 'utf8');
   assert.match(html, /id="moreList"[\s\S]*class="logo small"[\s\S]*class="credit"/); assert.match(js, /#moreList \.credit/); assert.match(js, /\$\{fuss\(\)\}/);
 });
+test('Handyansicht: Trefferleiste („4× auf dieser Seite“) verschwindet, solange ein Blatt der Seitenleiste offen ist', () => {
+  assert.match(fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.css'), 'utf8'), /:has\(aside\.docked:not\(\[hidden\]\)\) :is\(#lemMarkStatus[^{]*\{ display: none !important; \}/);
+});
 test('Handyansicht: eigene Schicht, Beschriftungen in drei Sprachen, bedient nur vorhandene Knöpfe', () => {
   const S = f => fs.readFileSync(path.join(ROOT, 'scripts/web-safran', f), 'utf8'), js = S('handy.js'), css = S('handy.css').replace(/\/\*[\s\S]*?\*\//g, ''), html = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
   assert.match(html, /<script src="j\/handy-\w+\.js">/); assert.ok(fs.readFileSync(path.join(OUT, 'web.css'), 'utf8').includes('#hNav'));

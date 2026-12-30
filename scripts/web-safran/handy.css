@@ -148,3 +148,5 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 .handy .hFuss .logo { display: block; width: 64px; height: auto; margin: 0 auto 6px; }
 .handy .hFuss .credit b { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; color: var(--fg); }
 .handy .hFuss .credit b span { display: block; font-weight: normal; }
+/* Leiste „4× auf dieser Seite“: gehört zum Text; liegt ein Blatt der Seitenleiste darüber, verschwindet sie und kommt danach wieder */
+.handy:not(.quer) body:has(aside.docked:not([hidden])) :is(#lemMarkStatus, #passageMarkStatus, #refMarkStatus) { display: none !important; }
