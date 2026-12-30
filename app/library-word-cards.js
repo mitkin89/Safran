@@ -840,7 +840,7 @@ window.LibraryWordCards = (() => {
     if (greek) { const b = host.$('#fmHead .wdict'); if (b) b.hidden = false; } // „Im Wörterbuch nachschlagen“ nur, wenn ein eingebundenes Wörterbuch das griechische Wort kennt
     const by = new Map(); for (const x of res) { if (!by.has(x.dictId)) by.set(x.dictId, { id: x.dictId, name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
     const hue = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
-    const snip = h => { const t = String(h).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 190 ? t.slice(0, 190).replace(/\s+\S*$/, '') + ' …' : t; };
+    const snip = h => { const t = String(h).replace(/<sup class="dfn">.*?<\/sup>|<span class="dnote">.*?<\/span>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 190 ? t.slice(0, 190).replace(/\s+\S*$/, '') + ' …' : t; };
     const entry = x => `<details class="wcDE"><summary><b dir="auto"${/[\u0710-\u074f]/u.test(x.head)?' lang="syr"':''}>${host.esc(x.head)}</b> <span class="snip" dir="ltr">${host.heFix(snip(x.html))}</span></summary><div class="dbody" dir="ltr">${host.heFix(/Gesenius/.test(x.dict || '') && window.GAbk ? window.GAbk.mark(x.html) : window.GreekAbbreviations?window.GreekAbbreviations.mark(x.html,x.dict):x.html)}</div></details>`;
     const myNum = !greek && !targum && !syriac ? parseInt(String(fmCur.lemma || '').replace(/^\D+/, ''), 10) : NaN;
     const strongOf = x => { const m = /^\s*H(\d+)/.exec(String(x.head || '').replace(/<[^>]+>/g, '')); return m ? +m[1] : null; };

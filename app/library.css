@@ -46,7 +46,7 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 #cmtBody[data-notes="click"] .ct sup[data-fn]:hover, #cmtBody[data-notes="all"] .ct sup[data-fn]:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
 /* Wörterbuch-Fußnoten (Hamburger): gleiche Einstellung wie bei den Haupttexten (Klick / alle anzeigen / aus) */
-#dictOut .dnote { font-size: .9em; line-height: 1.5; color: inherit; padding: 1px 8px; margin: 0 4px; background: color-mix(in srgb, var(--accent) 20%, transparent); border-inline-start: 3px solid var(--accent); border-radius: 4px; }
+:is(#dictOut,#wcDict,#wcBody) .dnote { font-size: .9em; line-height: 1.5; color: inherit; padding: 1px 8px; margin: 0 4px; background: color-mix(in srgb, var(--accent) 20%, transparent); border-inline-start: 3px solid var(--accent); border-radius: 4px; }
 /* Gemeinsames Register: unter dem Stichwort, wo dieselbe Person/Sache sonst vorkommt */
 .rgRow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin: 0 0 6px; font-size: .88em; }
 .rgRow .rgGo { font: inherit; padding: 1px 8px; border: 1px solid var(--line, #8886); border-radius: 10px; background: none; color: var(--accent); cursor: pointer; }
@@ -86,12 +86,12 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 .dbody .ejb figcaption { font-size: .85em; opacity: .8; margin-top: 3px; }
 .dbody .ejt { border-collapse: collapse; margin: .5em 0; font-size: .92em; }
 .dbody .ejt td { border: 1px solid var(--line, #8885); padding: 2px 6px; vertical-align: top; }
-#dictOut sup.dfn { color: var(--accent); font-weight: 700; }
-#dictOut[data-notes="click"] .dnote { display: none; }
-#dictOut[data-notes="click"] .dnote.open, #dictOut[data-notes="all"] .dnote { display: inline; }
-#dictOut[data-notes="off"] .dnote, #dictOut[data-notes="off"] sup.dfn { display: none; }
-#dictOut sup.dfn { cursor: pointer; padding: 0 3px; border-radius: 4px; text-decoration: underline dotted; }
-#dictOut sup.dfn:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+:is(#dictOut,#wcDict,#wcBody) sup.dfn { color: var(--accent); font-weight: 700; }
+:is(#dictOut,#wcDict,#wcBody)[data-notes="click"] .dnote { display: none; }
+:is(#dictOut,#wcDict,#wcBody)[data-notes="click"] .dnote.open, :is(#dictOut,#wcDict,#wcBody)[data-notes="all"] .dnote { display: inline; }
+:is(#dictOut,#wcDict,#wcBody)[data-notes="off"] .dnote, :is(#dictOut,#wcDict,#wcBody)[data-notes="off"] sup.dfn { display: none; }
+:is(#dictOut,#wcDict,#wcBody) sup.dfn { cursor: pointer; padding: 0 3px; border-radius: 4px; text-decoration: underline dotted; }
+:is(#dictOut,#wcDict,#wcBody) sup.dfn:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
 /* Bücherliste links ein-/ausklappbar */
 .layout.collapsed { grid-template-columns: 1fr; }

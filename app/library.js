@@ -1208,7 +1208,7 @@
   });
 
   // Wörterbuch-Fußnoten: Klick auf das Zeichen öffnet/schließt die Fußnote
-  $('#dictOut').addEventListener('click', e => {
+  for (const box of [$('#dictOut'), $('#wcDict'), $('#wcBody')]) box.addEventListener('click', e => { // auch in den Wörterbuchartikeln der Wortkarte
     const sup = e.target.closest('sup.dfn');
     if (!sup) return;
     const note = sup.nextElementSibling && sup.nextElementSibling.classList.contains('dnote') ? sup.nextElementSibling : null;
@@ -1366,7 +1366,7 @@
   let noteMode = 'click';
   try { noteMode = localStorage.getItem('noteMode') || 'click'; } catch { /* egal */ }
   if (!['click', 'all', 'off'].includes(noteMode)) noteMode = 'click';
-  const applyNoteMode = () => { $('#rOut').dataset.notes = noteMode; $('#dictOut').dataset.notes = noteMode; $('#cmtBody').dataset.notes = noteMode; if ($('#dictNoteMode')) $('#dictNoteMode').value = noteMode; $('#noteMode').value = noteMode; try { localStorage.setItem('noteMode', noteMode); } catch { /* egal */ } };
+  const applyNoteMode = () => { $('#rOut').dataset.notes = noteMode; $('#dictOut').dataset.notes = noteMode; $('#cmtBody').dataset.notes = noteMode; $('#wcDict').dataset.notes = noteMode; $('#wcBody').dataset.notes = noteMode; if ($('#dictNoteMode')) $('#dictNoteMode').value = noteMode; $('#noteMode').value = noteMode; try { localStorage.setItem('noteMode', noteMode); } catch { /* egal */ } };
   $('#noteMode').onchange = () => { noteMode = $('#noteMode').value; applyNoteMode(); };
   if ($('#dictNoteMode')) $('#dictNoteMode').onchange = () => { noteMode = $('#dictNoteMode').value; applyNoteMode(); };
   applyNoteMode();
