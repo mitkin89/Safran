@@ -396,8 +396,9 @@ window.LibraryOutline = (() => {
   let topicsReady = false, tpIdx = null, tpSec = [], tpSecKey = '';
   const tpS = { slug: null, data: null, tab: 'notable', sort: 'rel', n: 60, q: '', sq: '', books: new Set(), booksOpen: false, stack: [] };
   const tpBookOf = ref => ref.replace(/\s+[\dIVXLC][\dabIVXLC:.,\- ]*$/, '').split(', ')[0];
-  const tpLang = () => (I18N.lang === 'he' ? 'he' : 'en');
-  const tpName = t => (I18N.lang === 'he' && t.he) ? t.he : (t.en || t.slug || t.s);
+  const tpLang = () => (['he', 'de'].includes(I18N.lang) ? I18N.lang : 'en');
+  const tpName = t => t[tpLang()] || t.en || t.slug || t.s;
+  const tpRef = r => { if (I18N.lang !== 'de' || !window.Refs?.deNames) return r; const b = window.Refs.bookOf(r), de = window.Refs.deNames(b).split(' / ')[0]; return de && de !== b && r.startsWith(b) ? de + r.slice(b.length).replace(':', ',') : r; };
   async function refreshTopicStatus() {
     const st = await TPS.status();
     topicsReady = st.complete;
@@ -439,11 +440,23 @@ window.LibraryOutline = (() => {
     if (tpS.sort === 'chrono') return A.d === B.d ? (A.id < B.id ? -1 : A.id > B.id ? 1 : 0) : A.d - B.d;
     const i = lang === 'he' ? 1 : 0;
     if (A.cp[i] > 0 || B.cp[i] > 0) return B.cp[i] - A.cp[i];
-    if (lang === 'en' && A.al.length !== B.al.length) return A.al.includes('en') ? -1 : B.al.includes('en') ? 1 : 0;
+    if (lang !== 'he' && A.al.length !== B.al.length) return A.al.includes('en') ? -1 : B.al.includes('en') ? 1 : 0;
     if (A.pr !== B.pr) return B.pr - A.pr;
     return B.s - A.s;
   };
-  const tpPara = s => host.esc(s || '').trim().replace(/\n\s*\n/g, '<br><br>');
+  // Sefarias Beschreibungen sind Markdown: [Text](Adresse) führt zum Thema oder zur Stelle in Safran, *kursiv*
+  const tpMd = (s, has = () => true) => {
+    const plain = x => host.esc(x).replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])[*_]([^*_\n]+)[*_](?![\w*])/g, '$1<i>$2</i>');
+    const src = String(s || '').replace(/&amp;/g, '&').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
+    let out = '', at = 0;
+    for (const m of src.matchAll(/\[((?:[^\[\]]|\[[^\[\]]*\])+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g)) {
+      out += plain(src.slice(at, m.index)); at = m.index + m[0].length;
+      const tp = m[2].match(/^(?:https?:\/\/(?:www\.)?sefaria\.org(?:\.il)?)?\/topics\/([^?#/]+)/i), ref = !tp && window.Refs.sefariaLinkRef(m[2]);
+      let slug = ''; try { slug = tp ? decodeURIComponent(tp[1]) : ''; } catch { slug = tp[1]; }
+      out += slug && has(slug) ? `<a data-slug="${host.esc(slug)}">${plain(m[1])}</a>` : ref && /\d/.test(ref) && !/^(sheets|collections|person|search|texts|community)\b/.test(ref) ? `<a data-ref="${host.esc(ref)}">${plain(m[1])}</a>` : plain(m[1]);
+    }
+    return (out + plain(src.slice(at))).replace(/\*/g, '').replace(/\n\s*\n/g, '<br><br>');
+  };
   const REL = { 'is-a': 'Ist ein', 'parent-of': 'Übergeordnet zu', 'child-of': 'Untergeordnet zu', 'related-to': 'Verwandt', 'member-of': 'Gehört zu', 'has-role': 'Rolle', 'participates-in': 'Beteiligt an', 'person-participates-in-event': 'Beteiligte', 'spouse-of': 'Ehepartner', 'sibling-of': 'Geschwister', 'opposed': 'Gegensatz', 'has-relationship': 'Beziehungen' };
   async function renderTopicPanel() {
     const body = host.$('#tpBody'); const fl = host.$('#tpFilter'); fl.hidden = !!tpS.slug; fl.placeholder = I18N.t('Thema suchen (z. B. Abraham, Pessach) …'); if (fl.value !== tpS.q) fl.value = tpS.q;
@@ -453,16 +466,16 @@ window.LibraryOutline = (() => {
       if (tpS.q) {
         if (!tpIdx) tpIdx = await TPS.list();
         const q = tpS.q.toLowerCase();
-        rows = tpIdx.filter(x => (x.en || '').toLowerCase().includes(q) || (x.he || '').includes(tpS.q)).sort((a, b) => (b.n - a.n)).slice(0, 80).map(x => ({ slug: x.s, en: x.en, he: x.he, n: x.n }));
+        rows = tpIdx.filter(x => (x.en || '').toLowerCase().includes(q) || (x.de || '').toLowerCase().includes(q) || (x.he || '').includes(tpS.q)).sort((a, b) => (b.n - a.n)).slice(0, 80).map(x => ({ slug: x.s, en: x.en, de: x.de, he: x.he, n: x.n }));
         head = `<p class="muted">${host.esc(I18N.t('{} Treffer', rows.length))}</p>`;
       } else {
-        rows = tpSec; head = `<p class="muted">${host.esc(tpSecKey ? I18N.t('Themen in {}', tpSecKey) : I18N.t('Gib einen Namen ein, um ein Thema zu suchen.'))}</p>`;
+        rows = tpSec; head = `<p class="muted">${host.esc(tpSecKey ? I18N.t('Themen in {}', tpRef(tpSecKey)) : I18N.t('Gib einen Namen ein, um ein Thema zu suchen.'))}</p>`;
         if (tpSecKey && !rows.length) head += `<p class="muted">${host.esc(I18N.t('Keine Themen zu diesem Abschnitt.'))}</p>`;
       }
       body.innerHTML = head + rows.map(r => `<button class="tpItem" data-slug="${host.esc(r.slug)}"><b>${host.esc(tpName(r))}</b>${r.he && I18N.lang !== 'he' ? ` <span class="he muted" lang="he">${host.esc(r.he)}</span>` : ''}${r.verses ? ` <span class="muted">· ${host.esc(I18N.t('V. {}', r.verses.slice(0, 6).join(', ') + (r.verses.length > 6 ? ' …' : '')))}</span>` : ''}</button>`).join('');
       return;
     }
-    if (!tpS.data || tpS.data.slug !== tpS.slug) { body.innerHTML = `<p class="muted">…</p>`; tpS.data = await TPS.get(tpS.slug); }
+    if (!tpS.data || tpS.data.slug !== tpS.slug) { body.innerHTML = `<p class="muted">…</p>`; tpS.data = await TPS.get(tpS.slug); tpIdx ||= await TPS.list(); }
     const d = tpS.data;
     if (!d) { body.innerHTML = `<p class="muted">${host.esc(I18N.t('Thema nicht gefunden.'))}</p><button data-act="back">←</button>`; return; }
     host.$('#tpTitle').textContent = tpName(d);
@@ -471,27 +484,28 @@ window.LibraryOutline = (() => {
     const bookList = [...bookCount.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
     tpS.bookList = bookList.map(x => x[0]);
     const sqq = tpS.sq.toLowerCase();
-    const keep = x => (!tpS.books.size || tpS.books.has(tpBookOf(x.r))) && (!sqq || x.r.toLowerCase().includes(sqq) || JSON.stringify(x.d || '').toLowerCase().includes(sqq));
+    const keep = x => (!tpS.books.size || tpS.books.has(tpBookOf(x.r))) && (!sqq || x.r.toLowerCase().includes(sqq) || tpRef(x.r).toLowerCase().includes(sqq) || JSON.stringify(x.d || '').toLowerCase().includes(sqq));
     const notable = allN.filter(keep), others = allO.filter(keep);
     const tab = tpS.tab === 'notable' && !allN.length ? 'sources' : tpS.tab;
-    if (tpS.auto !== d.slug + '|' + tab) { tpS.auto = d.slug + '|' + tab; tpS.sort = tab === 'sources' ? 'chrono' : 'rel'; } // „Alle Quellen“ zuerst chronologisch, „Notable Sources“ nach Relevanz
+    if (tpS.auto !== d.slug + '|' + tab) { tpS.auto = d.slug + '|' + tab; tpS.sort = tab === 'sources' ? 'chrono' : 'rel'; } // „Alle Quellen“ zuerst chronologisch, „Ausgewählte Quellen“ nach Relevanz
     const notableSorted = notable.slice().sort(tpSort), othersSorted = others.slice().sort(tpSort);
     const list = tab === 'notable' ? notableSorted : notable.concat(others).sort(tpSort);
+    const slugs = new Set((tpIdx || []).map(x => x.s));
     const text = d.desc && (d.desc[lang] || d.desc.en || d.desc.he);
-    const chips = Object.entries(d.links || {}).map(([k, arr]) => `<div><span class="muted">${host.esc(I18N.t(REL[k] || k))}:</span> <span class="tpChips">${arr.slice(0, 14).map(x => `<button data-slug="${host.esc(x.t)}">${host.esc(I18N.lang === 'he' && x.he ? x.he : x.en)}</button>`).join('')}</span></div>`).join('');
+    const chips = Object.entries(d.links || {}).map(([k, arr]) => `<div><span class="muted">${host.esc(I18N.t(REL[k] || k))}:</span> <span class="tpChips">${arr.slice(0, 14).map(x => `<button data-slug="${host.esc(x.t)}">${host.esc(tpName(x))}</button>`).join('')}</span></div>`).join('');
     body.innerHTML = `<button data-act="back">←</button>
       ${d.he && I18N.lang !== 'he' ? `<div class="he" lang="he"><b>${host.esc(d.he)}</b></div>` : ''}
-      ${text ? `<p>${tpPara(text)}</p>` : ''}
+      ${text ? `<p class="tpDesc">${tpMd(text, x => slugs.has(x))}</p>` : ''}
       ${chips}
       <input id="tpSq" class="tpSq" value="${host.esc(tpS.sq)}" placeholder="${host.esc(I18N.t('Quellen filtern (z. B. Rashi, Genesis) …'))}">
       <div class="tpTabs">
-        ${allN.length ? `<button data-tab="notable" class="${tab === 'notable' ? 'on' : ''}">${host.esc(I18N.t('Notable Sources'))} (${notable.length})</button>` : ''}
+        ${allN.length ? `<button data-tab="notable" class="${tab === 'notable' ? 'on' : ''}">${host.esc(I18N.t('Ausgewählte Quellen'))} (${notable.length})</button>` : ''}
         <button data-tab="sources" class="${tab === 'sources' ? 'on' : ''}">${host.esc(I18N.t(allN.length ? 'Alle Quellen' : 'Quellen'))} (${notable.length + others.length})</button>
         <span class="spacer"></span>
         <select data-act="sort"><option value="rel"${tpS.sort === 'rel' ? ' selected' : ''}>${host.esc(I18N.t('Relevanz'))}</option><option value="chrono"${tpS.sort === 'chrono' ? ' selected' : ''}>${host.esc(I18N.t('Chronologisch'))}</option></select>
       </div>` + list.slice(0, tpS.n).map(x => {
         const de = x.d && (x.d[lang] || x.d.en || x.d.he);
-        return `<div class="tpSrc"><a data-ref="${host.esc(x.r)}">${host.esc(x.r)}</a>${de ? `<div class="tpD">${de.t ? `<b>${host.esc(de.t)}</b><br>` : ''}${tpPara(de.p)}</div>` : ''}</div>`;
+        return `<div class="tpSrc"><a data-ref="${host.esc(x.r)}">${host.esc(tpRef(x.r))}</a>${de ? `<div class="tpD">${de.t ? `<b>${host.esc(de.t)}</b><br>` : ''}${tpMd(de.p)}</div>` : ''}</div>`;
       }).join('') + (!list.length ? `<p class="muted">${host.esc(I18N.t('Keine Quellen für diesen Filter.'))}</p>` : '') + (list.length > tpS.n ? `<button data-act="more">${host.esc(I18N.t('Mehr anzeigen'))} (${list.length - tpS.n})</button>` : '');
   }
   function openTopic(slug, push = true) {
