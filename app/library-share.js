@@ -40,7 +40,7 @@ window.LibraryShare = (() => {
       return out;
     }
     const all = c => [...c.querySelectorAll('.ct')].flatMap(paras);
-    const paraAt = el => { const ct = el.closest?.('.ct'), c = el.closest?.('.cmt'); if (!ct || !c || !own(nameOf(c))) return null; return paras(ct).find(p => (p.el ? p.el.contains(el) : p.nodes.some(n => n === el || n.contains?.(el)))) || null; };
+    const paraAt = el => { const E = el.nodeType === 3 ? el.parentElement : el, ct = E.closest?.('.ct'), c = E.closest?.('.cmt'); if (!ct || !c || !own(nameOf(c))) return null; return paras(ct).find(p => (p.el ? p.el.contains(el) : p.nodes.some(n => n === el || n.contains?.(el)))) || null; };
     // Vers, zu dem der Abschnitt gehört: im ganzen Kapitel die Zwischenüberschrift davor, sonst der gewählte Vers
     function refFor(el) {
       let s = el.closest('.cmtSegment'), l = null; while (s && l == null) { s = s.previousElementSibling; if (s?.classList.contains('cvn')) l = s.dataset.l; }
@@ -62,9 +62,10 @@ window.LibraryShare = (() => {
     }
     const quick = (x, a, b) => ({ quick: [{ icon: 'copy', label: t('Kopieren'), title: t(a), fn: x.copy }, x.share && { icon: 'share', label: t('Teilen'), title: t(b), fn: x.share }].filter(Boolean) });
     // Einträge für das Rechtsklick-Menü im Kommentar und für den Knopf am Absatz
-    function items(el) {
+    // at: Mausereignis; steht der Text ohne eigenes Element da, entscheidet die Stelle unter dem Zeiger
+    function items(el, at) {
       const c = cmtOf(el); if (!c) return [];
-      const p = paraAt(el), x = actions(el, p && !p.head ? p : null), out = [];
+      const n = at && document.caretRangeFromPoint?.(at.clientX, at.clientY)?.startContainer, p = paraAt(el) || (n?.parentElement && el.contains(n) ? paraAt(n) : null), x = actions(el, p && !p.head ? p : null), out = [];
       if (x.one) out.push({ title: t('Dieser Absatz'), note: p.text.length > 60 ? p.text.slice(0, 58).replace(/\s+\S*$/, '') + ' …' : p.text }, quick(x.one, 'Absatz mit Quelle kopieren', 'Link zu diesem Absatz teilen'));
       out.push({ title: label(c, x.ref) }, quick(x.whole, 'Kommentar mit Quelle kopieren', 'Link zu Vers und Kommentar teilen'));
       return out;

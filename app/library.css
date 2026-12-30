@@ -3921,6 +3921,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #cmtBody .vfOrt:hover, #cmtBody .vfOrt:focus-visible { opacity: 1; }
 /* Teilen: Knopf am Absatz (am Rechner erst beim Überfahren deutlich), über einen Link geöffneter Absatz */
 #cmtBody .shPar { border: 0; background: none; padding: 0 3px; margin: 0; line-height: 1; cursor: pointer; color: var(--muted); opacity: .45; vertical-align: -2px; } #cmtBody .shPar .cm-ic { width: 13px; height: 13px; } #cmtBody .shPar:hover, #cmtBody .shPar:focus-visible { color: var(--accent); opacity: 1; }
+/* Mit der Maus reicht der Rechtsklick auf den Absatz; das Zeichen bleibt für Handy und Tablet */
+@media (hover: hover) and (pointer: fine) { html:not(.handy) #cmtBody .shPar { display: none; } }
 #cmtBody .cmtActions .cm-ic { width: 12px; height: 12px; }
 #cmtBody .shHit { background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 3px; }
 #cmtBody figure.vfBild { margin: 10px 0 14px; }
