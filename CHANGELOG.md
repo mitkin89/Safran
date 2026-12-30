@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, direction of routes:** the arrows now follow the biblical story. The source stores its lines without a direction, so 52 of 437 ran backwards (Abram from Damascus to Shechem, Jacob to Bethel, Elijah to Sinai). Where the text gives no direction, a line has no arrows.
 - **Names of persons (German):** person card, timeline and “At this passage” now write biblical names as *Urim* does, close to the Hebrew: Jischai, Riwka, Awschalom. The familiar form (Isai, Rebekka) stands beside the name in the person card and in the tooltip.
 - **Dictionary, namesakes:** when an encyclopaedia has several articles under the same name (Hillel, Eleasar, Josua …), a row of buttons above the results tells them apart – by the addition in the headword or the opening words of the article – and jumps to the right one.
 - **Word card, sharing:** a share button for the word card, the table of all forms and the concordance. The link opens the same word with the same tab, the same texts (Tanakh, Mishnah, Talmud …) and the chosen translation.

@@ -1,0 +1,14 @@
+'use strict';
+// Wege auf der Karte: Die Linien laufen in der Richtung, die der Text erzählt (tools/map/richtung.cjs)
+const test = require('node:test'), assert = require('node:assert/strict');
+global.window = global.window || {}; require('../map/routes.js'); require('../map/places.js'); const { UM, OHNE } = require('../tools/map/richtung.cjs');
+const R = new Map(window.BROUTES.map(r => [r.id, r])), ort = (n, lon) => window.BMAP.places.find(p => p[0] === n && (!lon || String(p[2]).startsWith(lon))), km = (a, b) => Math.hypot((a[0] - b[2]) * 95, (a[1] - b[3]) * 111);
+test('Anfang und Ende bekannter Wege', () => {
+  for (const [id, n, a, b] of [['002', 1, 'Haran', 'Damascus'], ['003', 1, 'Damascus', 'Shechem'], ['023', 1, 'Beersheba', 'Haran'], ['027', 1, 'Beersheba', 'Bethel'], ['028', 1, 'Haran', 'Mizpah'], ['040', 1, 'Ezion-geber', 'Mount Sinai'], ['108', 1, 'Tirzah', 'Shiloh'], ['116', 1, 'Beersheba', 'Mount Sinai'], ['140', 1, 'Lebo-hamath', 'Samaria'], ['155', 4, 'Gath-hepher', 'Joppa']]) {
+    const l = R.get(id).lines[n - 1], A = ort(a), B = ort(b); assert.ok(km(l[0], A) < km(l[l.length - 1], A), `${id}: beginnt bei ${a}`); assert.ok(km(l[l.length - 1], B) < km(l[0], B), `${id}: endet bei ${b}`);
+  }
+});
+test('Tabellen passen zu den Linien; ohne Richtung heißt ohne Pfeile', () => {
+  for (const id in UM) for (const n of UM[id]) { assert.ok(R.get(id).lines[n - 1], id); assert.ok(!OHNE[id]?.includes(n), id); }
+  for (const id in OHNE) assert.deepEqual(R.get(id).o, OHNE[id].map(n => n - 1), id); assert.ok(window.BROUTES.every(r => r.g === 1));
+});
