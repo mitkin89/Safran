@@ -44,11 +44,12 @@ window.LibraryOutline = (() => {
       if (response?.cancelled) { info.textContent = I18N.t('– abgebrochen'); return; }
       if (!response || response.error) { info.textContent = I18N.t('Die Suche ist fehlgeschlagen.'); return; }
       show(response, false);
-      function show({ results, total, previous, next }, partial) {
+      function show({ results, total, also = [], previous, next }, partial) {
       page = { options, results, previous, next };
       const end = options.offset + results.length;
       info.textContent = partial ? I18N.t('Bisher {} Treffer – der Talmud wird noch durchsucht …', total)
         : total ? I18N.t('Treffer {}–{} von {}', options.offset + 1, end, total) : I18N.t('Keine Treffer.');
+      if (also.length) info.textContent += ' · ' + I18N.t('auch: {}', also.slice(0, 4).map(word => word[0].toUpperCase() + word.slice(1)).join(', '));
       field('pages').hidden = partial || (previous == null && next == null);
       field('prev').disabled = previous == null;
       field('next').disabled = next == null;

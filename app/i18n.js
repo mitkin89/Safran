@@ -1366,6 +1366,7 @@
     "Buchübergreifend suchen, z. B. auf*": "Search across books, e.g. creat*",
     "Gib einen Suchbegriff oder eine Mizwa-Nummer ein.": "Enter a search term or mitzvah number.",
     "Treffer {}–{} von {}": "Matches {}–{} of {}",
+    "auch: {}": "also: {}",
     "Bisher {} Treffer – der Talmud wird noch durchsucht …": "{} matches so far – still searching the Talmud …",
     "Mizwa Nr. {}": "Mitzvah no. {}",
     "Vorherige Treffer": "Previous matches",

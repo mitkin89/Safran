@@ -87,3 +87,19 @@ test('a bundled source (web version) gives the same results, reports early match
   assert.equal((await searchOutlines([dir], { query: '', kind: 'mitzvot' })).total, 1);
   assert.deepEqual(read, ['Genesis.json']);
 });
+
+test('other spellings of a name count as whole words, and the Talmud comes last', async t => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'safran-outline-names-'));
+  t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const write = (book, ...texts) => fs.writeFile(path.join(dir, book + '.json'), JSON.stringify({ book, sections: [{ items: texts.map((text_en, i) => ({ ref: String(i + 1), text: text_en, text_en })) }] }));
+  await write('Berakhot', 'Rabbi Eliezer ben Yaakov', 'Jacob\'s name', 'Rava and Abaye', 'Travail');
+  await write('Pirkei Avot', 'Rabbi Yaakov says');
+  await write('Genesis', 'Jacob and Esau');
+  const find = query => searchOutlines([dir], { query, kind: 'outlines', lang: 'de' });
+  const jakob = await find('Jakob');
+  assert.deepEqual(jakob.results.map(hit => hit.book), ['Genesis', 'Pirkei Avot', 'Berakhot', 'Berakhot']);
+  assert.deepEqual(jakob.also.sort(), ['jacob', 'yaakov']);
+  assert.deepEqual((await find('Raba')).results.map(hit => hit.ref), ['3']); // nicht „Travail“
+  assert.deepEqual((await find('Jakob Elieser')).results.map(hit => hit.ref), ['1']);
+  assert.deepEqual((await find('Esau')).also, []);
+});
