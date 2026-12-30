@@ -656,6 +656,9 @@ window.LibraryWordCards = (() => {
   }
   const TANAKH_PARTS = [['Tora', 5], ['Propheten', 21], ['Schriften', 13]];
   const wcNum = n => n.toLocaleString(I18N.loc);
+  // Beschriftung über dem höchsten Balken: Buch und Zahl zusammen, damit sie sich nicht überdecken; am Rand bündig statt mittig, sonst wäre sie abgeschnitten
+  const wcPeakHtml = (book, value, i, n) => `<span class="wcPeak${i < n * 0.12 ? ' l' : i > n * 0.88 ? ' r' : ''}">${host.esc(fmBook(book))} <b>${host.esc(value)}</b></span>`;
+  function wcPeakSet(card, book, value) { const l = [...card.querySelectorAll('#wcDist .wcBar')], i = l.findIndex(b => b.dataset.b === book); l.forEach(b => b.querySelector('.wcPeak')?.remove()); if (i >= 0) l[i].insertAdjacentHTML('beforeend', wcPeakHtml(book, value, i, l.length)); }
   function wcRender(token, cur) {
     const { D, mdl, F, greek, targum, family } = fmCur, card = host.$('#wcBody');
     const ds = F.dist(D, mdl), max = Math.max(1, ...ds.map(x => x.n)), nb = ds.filter(x => x.n).length;
@@ -663,13 +666,13 @@ window.LibraryWordCards = (() => {
     let k = 0;
     const groups = (greek || targum ? D.groups : TANAKH_PARTS).map(([name, cnt]) => { const part = ds.slice(k, k + cnt); k += cnt; return { name, part }; });
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
-    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? `<span class="wcPeak">${host.esc(fmBook(x.book))}</span>` : ''}</button>`;
+    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? wcPeakHtml(x.book, wcNum(x.n), ds.indexOf(x), ds.length) : ''}</button>`;
     const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4);
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}×</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
     card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button>${greek || targum ? '' : `<button type="button" class="wcCopy" title="${host.esc(I18N.t('Kopiert Kopf, Verteilung, Formen und Übersetzungen als Text, z. B. für ein Arbeitsblatt'))}">${host.esc(I18N.t('Als Text kopieren'))}</button>`}</div>
       <section class="wcSec" id="wcDist"><h4>${host.esc(I18N.t(targum ? 'Verteilung in den Targumim' : greek ? 'Verteilung in der Septuaginta' : 'Verteilung im Tanach'))} <small>${host.esc(greek || targum ? I18N.t('{} Belege in {} von {} Büchern', wcNum(mdl.total), nb, ds.length) : I18N.t('{} Belege in {} von 39 Büchern', wcNum(mdl.total), nb))}</small></h4>
-        <div class="wcChart">${window.WordCardChart.controls()}<div class="wcChartViewport"><div class="wcPlot"><span class="wcMax">${wcNum(max)}</span>${groups.map(g => `<div class="wcGrp" style="flex:${g.part.length}"><div class="wcBars">${g.part.map(bar).join('')}</div><div class="wcAx">${host.esc(I18N.t(g.name))}</div></div>`).join('')}</div></div><div class="wcTip" hidden></div></div>
+        <div class="wcChart">${window.WordCardChart.controls()}<div class="wcChartViewport"><div class="wcPlot">${groups.map(g => `<div class="wcGrp" style="flex:${g.part.length}"><div class="wcBars">${g.part.map(bar).join('')}</div><div class="wcAx">${host.esc(I18N.t(g.name))}</div></div>`).join('')}</div></div><div class="wcTip" hidden></div></div>
         <div class="wcTop"><span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span></div>
         <div class="wcRefs" id="wcBookRefs"></div></section>
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
@@ -698,7 +701,7 @@ window.LibraryWordCards = (() => {
           const on = btn.getAttribute('aria-pressed') !== 'true'; btn.setAttribute('aria-pressed', String(on)); btn.classList.toggle('on', on);
           const ds = wcDistNow(), max = Math.max(1, ...ds.map(x => x.n)), rel = relOf(ds), mx = Math.max(1e-9, ...rel);
           card.querySelectorAll('.wcBar').forEach(b => { const i = ds.findIndex(x => x.book === b.dataset.b); if (i < 0) return; b.style.setProperty('--h', (on ? rel[i] / mx * 100 : ds[i].n / max * 100).toFixed(1)); b.setAttribute('aria-label', fmBook(ds[i].book) + ': ' + (on ? rel[i].toFixed(2) + ' ' + I18N.t('je 1000 Wörter') : ds[i].n)); });
-          const m = card.querySelector('.wcMax'); if (m) m.textContent = on ? mx.toFixed(1) + ' ‰' : wcNum(max);
+          const pi = on ? rel.indexOf(Math.max(...rel)) : ds.findIndex(x => x.n === max); wcPeakSet(card, ds[pi]?.n ? ds[pi].book : '', on ? mx.toFixed(1).replace('.', I18N.lang === 'de' ? ',' : '.') + ' ‰' : wcNum(max));
         };
       }, () => {});
     }
@@ -760,9 +763,8 @@ window.LibraryWordCards = (() => {
     const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
     const nb0 = card.querySelector('.wcNormB[aria-pressed=true]'); if (nb0) { nb0.setAttribute('aria-pressed', 'false'); nb0.classList.remove('on'); }
     card.querySelectorAll('.wcBar').forEach(b => { const x = ds.find(q => q.book === b.dataset.b); if (!x) return;
-      b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n);
-      b.querySelector('.wcPeak')?.remove(); if (x === peak) b.insertAdjacentHTML('beforeend', `<span class="wcPeak">${host.esc(fmBook(x.book))}</span>`); });
-    const m = card.querySelector('.wcMax'); if (m) m.textContent = wcNum(max);
+      b.style.setProperty('--h', (x.n / max * 100).toFixed(1)); b.classList.toggle('zero', !x.n); b.setAttribute('aria-label', fmBook(x.book) + ': ' + x.n); });
+    wcPeakSet(card, peak?.book || '', wcNum(max));
     const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4), tp = card.querySelector('.wcTop');
     if (tp) tp.innerHTML = `<span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span>`;
     const h4 = card.querySelector('#wcDist h4'), sm = h4?.querySelector(':scope > small'); if (sm) sm.textContent = I18N.t('{} Belege in {} von 39 Büchern', wcNum(total), nb);
