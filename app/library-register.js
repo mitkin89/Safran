@@ -195,6 +195,22 @@ window.LibraryRegister = (() => {
     const [w, k, text, , head] = x, e = host.esc;
     return `<div class="rgErsatz ut"><span class="muted">${e(I18N.t('Frei lesbar'))}: <b>${e(WERK[w][1])}</b>${w === 'j' ? ' (1927–1930)' : w === 'e' ? ' (1928–1934)' : ''}, „${e(head)}“</span><p lang="de" dir="ltr">${e(text)}</p><button type="button" class="rgLies" data-d="${e(WERK[w][0])}" data-k="${k}" data-head="${e(head)}">${e(I18N.t('Ganzen Artikel lesen'))}</button></div>`;
   }
+  // Gleichnamige: über den Treffern je Person, Ort oder Sache ein Knopf, der zum Artikel springt (dict-homonyme.js)
+  async function gleichnamige(results, root, current, have) {
+    await window.loadScript('dict-homonyme.js', () => window.DictHomonyme);
+    const q = document.querySelector('#dictQ')?.value || '', rg = window.CHRONOLOGIE_VERWEISE?.rg || {}, gleich = new Map();
+    // zwei Registereinträge mit demselben Eintrag der Zeitleiste sind dieselbe Person
+    const id = x => { const r = ix.art.get(x.dictId + ':' + x.k)?.[0] || '', z = r && rg[r]?.length === 1 && rg[r][0][0]; return z ? gleich.get(z) || gleich.set(z, r).get(z) : r; }, l = window.DictHomonyme.gruppen(results, q, id); if (l.length < 2) return;
+    const t = I18N.t, e = host.esc, werk = g => (Object.values(WERK).find(w => w[0] === g.items[0].dictId)?.[1] || have.get(g.items[0].dictId) || '').replace(/ (?:I|II|Suppl\.)$/, '');
+    // ohne eigene Kennzeichnung: Jahre und Kurztext aus der Zeitleiste
+    for (const g of l) if (!g.label && window.__zeitBrief) { const ids = (rg[g.id] || []).map(z => z[0]), b = ids.length === 1 && (await window.__zeitBrief(ids).catch(() => []))[0]; if (b) g.label = [b.wann, String(b.text || '').split(/[.;,](?:\s|$)/)[0]].filter(Boolean).join(' · ').slice(0, 80); }
+    if (!current() || root.querySelector('.rgGleich')) return;
+    const knopf = (g, s) => `<button type="button" class="rgSprung" data-i="${g.i}" title="${e(g.items.map(x => x.head.split(' · ')[0] + ' – ' + x.dict).join('\n'))}">${s}</button>`;
+    const zu = l.filter(g => !g.label && !g.frei), B = l.filter(g => g.label || g.frei).map(g => knopf(g, g.label ? `<bdi>${e(g.label)}</bdi>` + (g.lex ? ` <span class="muted">${e(werk(g))}</span>` : '') : `<bdi>${e(g.items[0].head.split(' · ')[0])}</bdi> <span class="muted">${e(werk(g))}</span>`));
+    if (zu.length) B.push(knopf(zu[0], `<span class="muted">${e(t(zu.length > 1 ? '{} weitere, Text noch geschützt' : 'ein weiterer, Text noch geschützt', zu.length))}</span>`));
+    if (B.length < 2) return;
+    root.insertAdjacentHTML('afterbegin', `<div class="rgGleich ut"><span class="muted">${e(t('Mehrere mit diesem Namen'))}:</span><div>${B.slice(0, 8).join('')}</div>${B.length > 8 ? `<details><summary>${e(t('{} weitere', B.length - 8))}</summary><div>${B.slice(8).join('')}</div></details>` : ''}</div>`);
+  }
   async function decorate(results, root, current) {
     const w = want; want = null;
     if (w) { const i = results.findIndex(x => x.dictId === w.id && x.k === w.k); if (i > 0) root.querySelector('#dentry' + i)?.scrollIntoView({ block: 'start' }); }
@@ -202,6 +218,7 @@ window.LibraryRegister = (() => {
     let have, B; try { await load(); have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { return; }
     if (results.some(x => ix.art.get(x.dictId + ':' + x.k)?.[3].b != null)) B = await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null);
     if (!current()) return;
+    gleichnamige(results, root, current, have).catch(() => {});
     const shown = new Set(results.map(x => x.dictId + ':' + x.k)), kurz = new Set(); // Steckbrief nur über dem ersten Artikel zur selben Person
     results.forEach((x, i) => {
       const key = x.dictId + ':' + x.k, n = ix.art.get(key), el = n && root.querySelector('#dentry' + i); if (!el || el.querySelector('.rgRow')) return;
@@ -225,6 +242,7 @@ window.LibraryRegister = (() => {
     document.addEventListener('click', e => { const b = e.target.closest?.('.tpHits [data-topic]'); if (b) { e.stopPropagation(); host.openTopic(b.dataset.topic); } });
     host.root.addEventListener('click', async e => { // auch nach dem Wiederherstellen eines Tabs (HTML ohne Zustand) gültig
       const z = e.target.closest('.rgRef, .rgKarte, .rgLies'); if (z) { e.preventDefault(); e.stopPropagation(); if (z.dataset.ref) host.jumpTo(z.dataset.ref); else if (z.dataset.id) window.__zeitKarte(z.dataset.id); else openArticle(z.dataset.d, +z.dataset.k, z.dataset.head, (await window.offline.dictList()).list.find(d => d.id === z.dataset.d)?.name); return; }
+      const s = e.target.closest('.rgSprung'); if (s) { e.preventDefault(); e.stopPropagation(); const d = host.root.querySelector('#dentry' + s.dataset.i); if (d) { d.scrollIntoView({ block: 'start' }); d.classList.remove('rgZiel'); void d.offsetWidth; d.classList.add('rgZiel'); } return; }
       const b = e.target.closest('.rgGo'); if (!b) return;
       e.preventDefault(); e.stopPropagation(); await load();
       const el = b.closest('.dentry'), n = ix.id.get(b.closest('.rgRow').dataset.rg); if (!n || !el) return;

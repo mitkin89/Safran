@@ -256,6 +256,9 @@ window.__teilen = Object.assign(share, { text: () => t('share'), url: linkTo });
 async function fromLink() {
   const z = window.LibraryChronologie?.fromHash(location.hash); // …/#Zeitleiste=chiskijahu: Zeitleiste beim Eintrag, dahinter sein Vers, falls noch nichts offen ist
   if (z != null && window.__zeitleiste) { history.replaceState(history.state, '', location.pathname + location.search); const r = $('.newtab input') && window.__springe && await window.__zeitVers(z).catch(() => null); if (r) await window.__springe(r); await window.__zeitleiste(z); return; }
+  if (/^#Wort=/.test(location.hash) && window.__wortkarte) { // …/#Wort=h:1285&t=forms: Wortkarte oder Formentabelle; dahinter Bereschit 1, falls noch nichts offen ist
+    const h = location.hash; history.replaceState(history.state, '', location.pathname + location.search); toRead(); if ($('.newtab input') && window.__springe) await window.__springe('Genesis 1:1'); window.__wortkarte(h); return;
+  }
   const x = window.LibraryShare.parse(location.hash), ref = x.ref; if (!/ \d/.test(ref) || ref.length > 200) return;
   history.replaceState(history.state, '', location.pathname + location.search);
   const known = (await window.offline.library()).some(e => ref.startsWith(e.title + ' ')); if (!known) return say(t('notIn').replace('{}', nice(ref)));

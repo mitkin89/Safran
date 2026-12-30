@@ -3260,6 +3260,7 @@
     current: () => chronHier() });
   window.__zeitStationen = { liste: () => chronUI.stationen(), zu: (b, c) => chronUI.stationZu(b, c), text: id => chronUI.stationText(id), hier: () => chronHier() };
   window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
+  if (!IS_PANE2) window.__wortkarte = hash => wordCardsUI.openShared(hash); // geteilter Link zu einer Wortkarte
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),
@@ -3736,7 +3737,7 @@
     inscrUI.select(label);
     abarbUI.select(label); vfvUI.select(label);
     masoraUI.refresh();
-    if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
+    if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.rowOf(label);linksUI.renderLinkPanel();}
   }
   function applyCmtRow() {
     const rows = $$('#rOut .row[data-l]');
@@ -3965,7 +3966,7 @@
     AP.whole=false;cmtWhole=false;
     let tool=lastVerseTool;
     if(!dockOptions.available(tool))tool='cmt';
-    if(tool==='link')linksUI.lkVerse=linksUI.verseOf(row.dataset.l);
+    if(tool==='link')linksUI.lkVerse=linksUI.rowOf(row.dataset.l);
     if(tool==='masora')$('#masoraScope').value='verse';
     if(tool==='textcrit')textcritUI.select(row.dataset.l,true);
     setCmtRow(row.dataset.l);

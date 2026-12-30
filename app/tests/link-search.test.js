@@ -16,3 +16,12 @@ test('Link-Suche: Quelle → Ziel und Ziel allein (mitgelieferte Links eigener B
   assert.ok(c.total > 1000 && c.rows.length <= 500 && c.byBook.length > 1);
   assert.deepEqual(await store.search({}), { rows: [], total: 0, byBook: [] });
 });
+
+test('Josephus (Buch:Kapitel:Absatz): Verknüpfungen eines Buchs tragen Kapitel und Absatz', async () => {
+  const store = new LinkStore(path.join(os.tmpdir(), 'safran-lk-test'), null, { xref: false });
+  const rows = await store.forSection('The Antiquities of the Jews', '13');
+  assert.ok(rows.length > 100);
+  const r = rows.find(x => x.other === 'The War of the Jews 1:2:8' && x.sub && x.sub[1] === 5);
+  assert.deepEqual(r.sub, [10, 5, 5]);
+  assert.ok((await store.forSection('Berakhot', '2a')).every(x => !x.sub));
+});
