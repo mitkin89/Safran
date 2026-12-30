@@ -2551,6 +2551,7 @@
   const openFind = () => { if (document.documentElement.dataset.tab === 'notes') { const f = $('#nFilter'); f.focus(); f.select(); return; } fb.hidden = false; fin.focus(); fin.select(); }; // im Notizen-Reiter: Cmd+F = Notizen filtern
   const closeFind = () => { fb.hidden = true; clearFind(false); };
   O.onFindOpen(() => {
+    if (chronUI.find()) return; // Zeitleiste offen: Suche in ihr
     if (wordCardsUI.wcFindWanted()) { wordCardsUI.wcFindOpen(); return; } // Wortkarte aktiv (Fokus oder Maus darüber): Suche im Fenster der Wortkarte
     const p2 = $('#pane2');
     if (p2 && !p2.hidden && document.activeElement === p2 && p2.contentWindow) p2.contentWindow.postMessage({ type: 'find' }, '*'); // Cmd+F gilt für das Fenster, in dem man gerade arbeitet

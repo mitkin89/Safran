@@ -37,7 +37,7 @@ function people(D) {
 }
 function sameTime(D, it) {
   const all = people(D), me = all.find(p => p.ids.includes(it[0])), at = it[2], out = {};
-  if (it[1] === 'v' || it[11].a) return out; // Funde, von denen nur die Spanne bekannt ist: keine Zeitgenossen
+  if (it[1] === 'v' || it[1] === 'ar' || it[11].a) return out; // Funde, von denen nur die Spanne bekannt ist: keine Zeitgenossen
   for (const p of all) if (p !== me && (me ? Math.min(me.from, p.from) - Math.max(me.to, p.to) > 0 : p.from >= at && p.to <= at)) (out['smr'.includes(p.lane) ? 'r' : p.lane] ||= []).push(p.parts.find(x => me ? Math.min(me.from, x[2]) > Math.max(me.to, x[3]) : x[2] >= at && x[3] <= at) || p.it);
   return out;
 }
@@ -75,9 +75,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
+    const f = dlg.querySelector('.zlFind input'); f.addEventListener('input', () => { suche(f.value); if (treffer.length) zuTreffer(0); });
+    f.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (treffer.length) zuTreffer(ti + (e.shiftKey ? -1 : 1), true); } else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); findZu(); } });
+    dlg.addEventListener('cancel', e => { if (document.activeElement === f) { e.preventDefault(); findZu(); } }); // Esc schließt zuerst die Suche
     if (matchMedia('(hover: hover)').matches) { // Maus über einem Fund: das ganze Bild größer daneben
       dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
       dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
@@ -103,10 +106,11 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').dir = 'auto'; dlg.querySelector('.zlSrc').textContent = t('Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr');
+    { const mac = /Mac/.test(navigator.platform), l = dlg.querySelector('.zlLupeB'), f = dlg.querySelector('.zlFind input'); l.textContent = '🔍'; l.title = t('In der Zeitleiste suchen') + ` (${mac ? 'Cmd' : 'Strg'}+F)`; l.setAttribute('aria-label', l.title); f.placeholder = t('Name, Ereignis oder Jahr …'); f.setAttribute('aria-label', t('In der Zeitleiste suchen')); }
     { const b = dlg.querySelector('.zlHead .zlTeil'); b.innerHTML = teilIcon(); b.title = t('Link zur Zeitleiste teilen'); b.setAttribute('aria-label', b.title); }
     dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
     // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
-    dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
+    dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f', 'ar'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
     const min = 19, handy = innerWidth < 720, st = handy ? 24 : 30; // st: Breite einer schmalen Teilspalte
     const kurzName = (k, n) => handy && (EINE.has(k) || SCHMAL.has(k)) ? n.replace(/ (ben|bar) /g, ' b. ') : n; // am Handy „Zemach b. Paltoi“
     box().innerHTML = D.sec.map(s => {
@@ -120,13 +124,17 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
         const bars = pack(own(k), y, min, EINE.has(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = SCHMAL.has(k);
         return { w: slim ? `${Math.max(handy ? 46 : 66, n * st)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * st}px;width:${st - 1}px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(kurzName(k, pick(b.it, 5)))}</span>${!slim && b.h >= 34 ? `<small>${esc(kurz(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
       });
+      // Archäologische Perioden: schmales Band neben den Jahren; Grenzen, die Sergi als Spanne angibt (1000/980), als Verlauf
+      if (to >= 430 && !hidden.has('ar')) { const cut = v => Math.min(H, Math.max(0, y(v))), P = D.ar.filter(it => it[2] > to && it[3] < from);
+        cols.unshift({ w: '22px', k: 'ar', html: `<div class="zlLane zl-ar">${P.map(it => { const x = it[11], a = cut(it[2]), h = cut(it[3]) - a, weich = (v, d) => v[0] === v[1] ? 0 : d * (y(v[1]) - y(v[0])) / 2;
+          return `<button type="button" class="zlPer zlPer-${x.t}" data-id="${it[0]}" style="--pi:${D.ar.indexOf(it) % 2};top:${a - weich(x.v, a > 0)}px;height:${h + weich(x.v, a > 0) + weich(x.z, a + h < H)}px;--va:${2 * weich(x.v, a > 0)}px;--vz:${2 * weich(x.z, a + h < H)}px" title="${esc(pick(it, 5) + ', ' + era(it[4]))}"><span>${esc(h > 118 ? pick(it, 5) : h > 60 ? pick(it, 5).replace(/^(Mittel|Spät)bronzezeit/, '$1bronze').replace(/^(Middle|Late) Bronze Age/, '$1 Bronze').replace(/Iron Age/, 'Iron').replace(/Eisenzeit/, 'Eisen').replace(/^תקופת /, '') : '')}</span></button>`; }).join('')}</div>` }); }
       const ev = own('e').sort((a, b) => b[2] - a[2]);
       // am Handy bekommen die Ereignisse genug Platz für „ca. 1260–1250“; reicht die Breite nicht für alle Spalten, lässt sich der Abschnitt seitlich schieben
       const eng = innerWidth < 720, wMin = eng ? 62 : 0, evMin = eng ? 104 : 0, breit = eng ? 32 + evMin + 5 * (cols.length + 1) + cols.reduce((n, c) => n + (c.w === '1fr' ? wMin : parseFloat(c.w)), 0) : 0;
       const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? `minmax(${wMin}px,var(--zlB))` : c.w).join(' ')} minmax(${evMin}px,1fr)`;
       return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : to < 0 ? `${Math.max(1, -from)}–${-to} n.` : `${from}–${Math.max(1, to)}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(kurz(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
-    }).join('') + `<p class="zlEnd muted zlSrcH">${esc(dlg.querySelector('.zlSrc').textContent)}</p><p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))}</p>`;
-    fit(); place(); if (sel) mark(sel);
+    }).join('') + `<p class="zlEnd muted zlSrcH">${esc(dlg.querySelector('.zlSrc').textContent)}</p><p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))} ${esc(t('Archäologische Perioden'))}: O. Sergi, A Historical Archaeology of the Kingdom of Israel (2026), ${de() ? 'S.' : 'p.'} 11.</p>`;
+    fit(); place(); if (sel) mark(sel); if (treffer.length) malTreffer();
   }
   // Ereignisse stehen auf der Höhe ihres Jahres; wo es eng wird, rücken sie nach unten, und ein Strich zeigt auf das Jahr
   // Namen brechen um, statt abgeschnitten zu werden: so viele ganze Zeilen, wie der Balken fasst; reicht es nicht auch für die Jahre, bleiben die weg (sie stehen im Detailblatt)
@@ -146,6 +154,24 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       const h = parseFloat(g.style.height); if (end > h) g.style.height = end + 'px';
     }
   }
+  // Suche (Cmd/Strg+F oder Lupe): Namen und Jahre in allen drei Sprachen, danach die Erklärungen; ↵ zum nächsten Treffer, auch in ausgeblendeten Spalten
+  let treffer = [], ti = -1;
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7'’ʾʿ]/g, '').replace(/ß/g, 'ss');
+  function suchListe(q, liste = [...D.it, ...D.fu, ...(D.ar || [])]) {
+    const w = norm(q).split(/\s+/).filter(Boolean); if (!w.length) return []; const all = s => w.every(x => s.includes(x)), seen = new Set(), A = [], B = [];
+    for (const it of liste.slice().sort((a, b) => b[2] - a[2])) { const n = norm([it[4], it[5], it[6], it[7]].join(' ')), k = it[1] + bare(it[5]) + it[4]; if (seen.has(k)) continue; if (all(n)) { A.push(it[0]); seen.add(k); } else if (all(n + ' ' + norm(it[9] + ' ' + it[10]))) { B.push(it[0]); seen.add(k); } }
+    return [...A, ...B];
+  }
+  function malTreffer() { const S = new Set(treffer); for (const x of dlg.querySelectorAll('.zlScroll [data-id]')) x.classList.toggle('treffer', S.has(x.dataset.id)); }
+  function suche(q) { treffer = suchListe(q); ti = -1; malTreffer(); dlg.querySelector('.zlFind output').textContent = q.trim() ? (treffer.length ? `1/${treffer.length}` : t('keine Treffer')) : ''; }
+  function zuTreffer(i, auf) { // auf: auch das Detailblatt zeigen (↵ und Pfeile), beim Tippen nur hinrollen
+    ti = (i + treffer.length) % treffer.length; const id = treffer[ti], x = byId.get(id); if (hidden.has(x[1])) toggle(x[1]);
+    dlg.querySelector('.zlFind output').textContent = `${ti + 1}/${treffer.length}`; if (auf) info(id); else mark(id); malTreffer();
+    scrollTo(dlg.querySelector(`.zlScroll [data-id="${id}"]`), box().clientHeight * (auf && innerWidth < 720 ? 0.15 : 0.3));
+  }
+  function find() { const f = dlg.querySelector('.zlFind'), i = f.querySelector('input'); f.hidden = false; i.focus(); i.select(); if (i.value) suche(i.value); }
+  function findZu() { const f = dlg.querySelector('.zlFind'); f.hidden = true; treffer = []; ti = -1; malTreffer(); box().focus({ preventScroll: true }); }
+  document.addEventListener('keydown', e => { if (dlg?.open && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f') { e.preventDefault(); e.stopImmediatePropagation(); find(); } }, true);
   function mark(id) { sel = id; for (const x of dlg.querySelectorAll('[data-id]')) x.classList.toggle('on', x.dataset.id === id); }
   function info(id) {
     const it = byId.get(id), x = it[11], a = dlg.querySelector('.zlInfo'), he = it[7], first = it[8][0], ort = x.p ? placeIndex(x.p) : null;
@@ -153,7 +179,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     const fund = x.b ? it : D.fu.find(f => f[11].zu?.includes(id)), pic = fund && bild.get(fund[11].b); // eigenes Bild oder das eines Fundes, der dazugehört
     const credit = pic && `<small>${pic.l ? esc(pic.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(pic.l)}">${m}</a>`) : esc(pic.q)} · <a class="anExt" data-url="${esc(pic.u)}">${esc(t('Quelle'))}</a></small>`;
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
-    const src = x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
+    const src = it[1] === 'ar' ? `Omer Sergi, A Historical Archaeology of the Kingdom of Israel (Cambridge 2026), ${de() ? 'S.' : 'p.'} ${x.s}` : x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
     a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><button type="button" class="zlTeil" data-teil="${esc(id)}" title="${esc(t('Link zu diesem Eintrag teilen'))}" aria-label="${esc(t('Link zu diesem Eintrag teilen'))}">${teilIcon()}</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${window.__mapZeit && kartenOrt(it) ? `<button type="button" data-station="${esc(id)}" title="${esc(t('Orte und Wege dieser Zeit auf der Karte'))}">🗺 ${esc(t('Karte'))}</button>` : ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
     a.scrollTop = 0; mark(id); place(); alle = false; return more(it);
   }
@@ -187,6 +213,9 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   // Unter der Erklärung: Zeitgenossen, Abschnitte der Gliederung, Lexikon und Thema
   async function more(it) {
     const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
+    if (it[1] === 'ar') { // alle Perioden als Übersicht, auch die, die zwischen zwei Abschnitten der Leiste liegen
+      q.insertAdjacentHTML('afterend', row(t('Archäologische Perioden'), `<ul class="zlPerL">${D.ar.map(p => `<li${p[0] === id ? ' class="da"' : ''}><button type="button" class="zlLink" data-hin="${p[0]}">${esc(pick(p, 5))}</button> <span class="muted">${esc(wann(p[4]))}</span></li>`).join('')}</ul><p class="muted">${esc(t('Die Perioden beruhen auf der Keramik, nicht auf Jahreszahlen. Wann die Eisenzeit IIA beginnt, war lange umstritten; andere rechnen etwas anders.'))}</p>`)); return;
+    }
     const zeit = ['j', 'i', 'k', 'r', 'w', 'ho', 'ha', 'p', 'ge', 'ei', 'bb', 'gs', 'gp', 'pe', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
     const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger', i: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id] || V.rb[id]?.r;
     if (V.ps[id] && openPerson) q.insertAdjacentHTML('afterbegin', `<button type="button" data-person="${esc(id)}" title="${esc(t('Verwandte und Stellen dieser Person'))}">👤 ${esc(t('Personenkarte'))}</button>`);
@@ -244,6 +273,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
+    else if (d.find) { if (d.find === 'auf') find(); else if (d.find === 'zu') findZu(); else if (treffer.length) zuTreffer(ti + +d.find, true); }
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
     else if (d.lane) toggle(d.lane);
     else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
@@ -290,7 +320,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   }
   async function load() {
     await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
-    D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
+    D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu, ...D.ar].map(x => [x[0], x]));
   }
   async function open(id) {
     await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {}), window.loadScript('chronologie-karte.js', () => window.CHRONOLOGIE_KARTE).catch(() => {})]);
@@ -332,7 +362,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, find: () => { if (!dlg?.open) return false; find(); return true; }, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
 return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();
