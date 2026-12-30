@@ -26,12 +26,33 @@ function forChapter(items, book, ch) {
   for (const it of items) for (const r of it[8]) { const p = parse(r); if (p.book !== book || p.ch > ch) continue; if (!best || p.ch > best.ch || p.ch === best.ch && rank(it, r) > best.r) best = { ch: p.ch, it, r: rank(it, r) }; }
   return best && best.it;
 }
-function create({ $, esc, jumpTo, showCos, showPlace, current }) {
+// Wer lebte oder regierte zur selben Zeit? Einträge, die über zwei Abschnitte laufen (Achas, Jeschajahu), zählen als einer
+const bare = s => s.replace(/ \(.*\)$/, '');
+function people(D) {
+  const l = []; for (const it of D.it) { if (it[1] === 'e' || it[1] === 'v') continue; const o = l.find(x => x.lane === it[1] && bare(x.it[5]) === bare(it[5]) && x.from >= it[2] && x.to <= it[2]); if (o) { o.to = it[3]; o.ids.push(it[0]); o.parts.push(it); } else l.push({ lane: it[1], from: it[2], to: it[3], it, ids: [it[0]], parts: [it] }); }
+  return l;
+}
+function sameTime(D, it) {
+  const all = people(D), me = all.find(p => p.ids.includes(it[0])), at = it[2], out = {};
+  if (it[1] === 'v' || it[11].a) return out; // Funde, von denen nur die Spanne bekannt ist: keine Zeitgenossen
+  for (const p of all) if (p !== me && (me ? Math.min(me.from, p.from) - Math.max(me.to, p.to) > 0 : p.from >= at && p.to <= at)) (out['smr'.includes(p.lane) ? 'r' : p.lane] ||= []).push(p.parts.find(x => me ? Math.min(me.from, x[2]) > Math.max(me.to, x[3]) : x[2] >= at && x[3] <= at) || p.it);
+  return out;
+}
+// Punkte der Gliederung, die in den Bereichen beginnen: [[Buch, Punkt, Kapitel, Vers]]; Mizwot-Punkte bleiben weg
+function outlineItems(ranges, outlines) {
+  const out = [];
+  for (const [book, c1, v1, c2, v2] of ranges) for (const s of outlines[book]?.sections || []) for (const i of s.items || []) {
+    const m = !i.mz && /^(\d+)(?::(\d+))?/.exec(i.ref); if (!m) continue; const c = +m[1], v = +(m[2] || 1);
+    if ((c > c1 || c === c1 && v >= v1) && (c < c2 || c === c2 && v <= v2)) out.push([book, i, c, v]);
+  }
+  return out;
+}
+function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
   const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.');
   const era = s => t('{} v.', L() === 'he' ? when(s).replace(/(late |early )?(\d+)th(?:–(\d+)th)? c\./, (_, w, a, b) => `${w ? w[0] === 'l' ? 'סוף ' : 'ראשית ' : ''}המאה ה־${a}${b ? '–' + b : ''}`) : when(s));
-  let dlg = null, D = null, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
+  let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
@@ -84,7 +105,27 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
     const src = x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
     a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
-    a.scrollTop = 0; mark(id); place();
+    a.scrollTop = 0; mark(id); place(); alle = false; more(it);
+  }
+  // Unter der Erklärung: Zeitgenossen, Abschnitte der Gliederung, Lexikon und Thema
+  async function more(it) {
+    const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
+    const zeit = ['j', 'i', 'k', 'r', 'w', 'p', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
+    const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id];
+    q.insertAdjacentHTML('afterend', `<div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
+    const still = () => !a.hidden && sel === id;
+    if (V.gl[id]) {
+      const O = Object.fromEntries(await Promise.all([...new Set(V.gl[id].map(r => r[0]))].map(async b => [b, await window.outline.get(b).catch(() => null)]))); if (!still()) return;
+      const l = outlineItems(V.gl[id], O), text = i => (de() ? i.text_de : L() === 'he' ? i.text : i.text_en) || i.text;
+      const li = ([b, i, c, v]) => `<li><button type="button" class="zlLink" data-ref="${esc(`${b} ${c}:${v}`)}"><b>${esc(refLabel(`${b} 1:1`, de()).replace(/ 1[,:]1$/, ''))} ${esc(de() ? i.ref.replace(/:/g, ',').replace(/-/g, '–') : i.ref.replace(/-/g, '–'))}</b> <span${text(i) === i.text && L() !== 'he' ? ' lang="he" dir="rtl"' : ''}>${esc(text(i))}</span></button></li>`;
+      const zeig = () => { a.querySelector('.zlGl').innerHTML = l.length ? row(t('Was das Buch erzählt'), `<ul>${(alle || l.length <= 7 ? l : l.slice(0, 5)).map(li).join('')}</ul>${!alle && l.length > 7 ? `<p class="zlDo"><button type="button" data-alle="1">${esc(t('Alle {} zeigen', l.length))}</button></p>` : ''}`) : ''; };
+      a._zeig = zeig; zeig();
+    }
+    if (th && window.topics?.list) {
+      topics ||= new Set((await window.topics.list().catch(() => [])).map(x => x.s)); if (!still() || !topics.has(th)) return;
+      const b = `<button type="button" data-thema="${esc(th)}">🏷 ${esc(t('Thema'))}</button>`, z = a.querySelector('.zlLex');
+      if (z.querySelector('.zlDo')) z.querySelector('.zlDo').insertAdjacentHTML('beforeend', b); else z.innerHTML = row(t('Nachschlagen'), `<p class="zlDo">${b}</p>`);
+    }
   }
   function shut() { dlg.querySelector('.zlInfo').hidden = true; mark(null); place(); }
   function placeIndex(p) { const [n, lon] = p.split('|'), i = (window.BMAP?.places || []).findIndex(x => x[0] === n && String(x[2]).startsWith(lon)); return i < 0 ? null : i; }
@@ -95,6 +136,10 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
     else if (d.info) shut();
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
     else if (d.lane) toggle(d.lane);
+    else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
+    else if (d.lex) { const [k, n, head] = V.lx[sel][+d.lex]; dlg.close(); openArticle(V.dict[k], n, head); }
+    else if (d.thema) { dlg.close(); openTopic(d.thema); }
+    else if (d.hin) { const x = byId.get(d.hin); if (hidden.has(x[1])) toggle(x[1]); info(d.hin); scrollTo(dlg.querySelector(`.zlScroll [data-id="${d.hin}"]`), box().clientHeight * 0.2, true); }
     else if (d.fund) { if (hidden.has('f')) toggle('f'); info(d.fund); scrollTo(dlg.querySelector(`.zlFund[data-id="${d.fund}"]`), box().clientHeight * 0.3, true); }
     else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else info(d.id); }
     else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
@@ -103,13 +148,13 @@ function create({ $, esc, jumpTo, showCos, showPlace, current }) {
     else if (d.cos) { dlg.close(); showCos(d.cos); }
   }
   async function open() {
-    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
-    D = window.CHRONOLOGIE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x])); bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
+    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
+    D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x])); bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
     if (!dlg.open) dlg.showModal(); render();
     const c = current?.(), it = c && c.book && forChapter(D.it, c.book, c.ch);
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
   return { open };
 }
-return { create, pack, packFinds, forChapter, refLabel, parse };
+return { create, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();

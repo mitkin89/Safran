@@ -1,7 +1,7 @@
 'use strict';
 // Zeitleiste: Daten lückenlos und in der richtigen Reihenfolge, Verse vorhanden, Verweise auf Karte und COS gültig
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), ROOT = path.join(__dirname, '..');
-const w = {}; for (const f of ['chronologie-data.js', 'library-chronologie.js', 'map/places.js', 'anet-data.js', 'vfv-bilder.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(w);
+const w = {}; for (const f of ['chronologie-data.js', 'chronologie-verweise.js', 'library-chronologie.js', 'map/places.js', 'anet-data.js', 'vfv-bilder.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(w);
 const D = w.CHRONOLOGIE, C = w.LibraryChronologie, SHAPE = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/ownlinks/tanakh_shape.json'), 'utf8'));
 test('Einträge: Kennung einmalig, Felder vollständig, jeder Balken und jedes Ereignis liegt in einem Abschnitt', () => {
   assert.equal(new Set(D.it.map(x => x[0])).size, D.it.length);
@@ -39,4 +39,17 @@ test('Funde: Bild, Verse, Umwelttext und zugehörige Einträge vorhanden, Bogen 
   }
   const j = fs.readFileSync(path.join(ROOT, 'vfv-bilder/funde-zeitleiste.jpg')); let i = 2; while (!(j[i + 1] >= 0xc0 && j[i + 1] <= 0xc2)) i += 2 + j.readUInt16BE(i + 2); assert.equal(j.readUInt16BE(i + 5), Math.ceil(D.fu.length / 8) * 88, 'tools/zeitleiste/funde.py laufen lassen');
   for (const n of [1, 2]) for (const s of D.sec) { const by = {}; for (const b of C.packFinds(D.fu.filter(x => x[2] <= s[4] && x[2] > s[5]), v => (s[4] - v) * s[6], 36, n)) { assert.ok(b.top >= (by[b.c] ?? -99)); by[b.c] = b.top + 36; } }
+});
+test('Zur selben Zeit: Zeitgenossen aus den anderen Spalten, jeder nur einmal, Nachfolger nicht', () => {
+  const of = id => Object.fromEntries(Object.entries(C.sameTime(D, D.it.find(x => x[0] === id))).map(([k, l]) => [k, l.map(x => x[0])]));
+  assert.deepEqual(of('jerowam1'), { j: ['rechawam', 'awijam', 'asa'], g: ['schischak'] }); assert.deepEqual(of('chiskijahu').j, undefined); assert.deepEqual(of('achas'), of('achas2'));
+  assert.deepEqual(of('jehu-e').j, ['jehoram-j', 'achasja-j', 'atalja'].filter(x => of('jehu-e').j.includes(x))); assert.ok(of('sanherib-e').j.includes('chiskijahu')); assert.deepEqual(of('awraham'), {});
+});
+test('Verweise: Abschnitte der Gliederung gefunden, Lexikonartikel stimmen mit dem Stichwort überein, Themen vorhanden', () => {
+  const V = w.CHRONOLOGIE_VERWEISE, ids = new Set(D.it.map(x => x[0])), z = require('node:zlib'), O = {}, T = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'register-themen.js'), 'utf8'))(T);
+  const heads = Object.fromEntries(Object.entries(V.dict).map(([k, f]) => [k, JSON.parse(z.gunzipSync(fs.readFileSync(path.join(ROOT, `bundled/dict/${f}.json.gz`)))).heads]));
+  for (const [id, l] of Object.entries(V.lx)) { assert.ok(ids.has(id), id); for (const [d, k, h] of l) assert.equal(heads[d][k][0], h, id); }
+  for (const [id, s] of Object.entries(V.th)) assert.ok(ids.has(id) && T.REGISTER_THEMEN.some(x => x[0] === s), id);
+  for (const [id, l] of Object.entries(V.gl)) for (const r of l) { O[r[0]] ||= JSON.parse(fs.readFileSync(path.join(ROOT, `outlines/${r[0]}.json`), 'utf8')); const n = C.outlineItems([r], O); assert.ok(ids.has(id) && n.length, `${id}: ${r}`); for (const [, i] of n) assert.ok(i.text_de && i.text, id); }
+  assert.deepEqual(C.outlineItems(V.gl.jerowam1, O).map(x => x[1].ref), ['12:1-19', '12:20-24', '12:25-33', '13:1-10', '13:11-34', '14:1-20']);
 });
