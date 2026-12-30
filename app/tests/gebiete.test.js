@@ -15,3 +15,12 @@ test('Themenblätter: Orte, Stellen und Einträge der Zeitleiste gibt es; zwölf
     if (g.r) { const m = /^(.*) (\d+):(\d+)$/.exec(g.r); assert.ok(p[4].some(e => e[0] === books.indexOf(m[1]) && e[1] === +m[2] && (e[2] === +m[3] || b.id === 'gaue' && o[2] === 'Dor')) || ['Dor'].includes(n), `${o[0]} ${g.r}`); } } }
   const G = B.find(b => b.id === 'gaue').g; assert.equal(G.length, 12); G.forEach((g, i) => assert.equal(g.r, `I Kings 4:${i + 8}`)); assert.deepEqual(G.map(g => g.z), ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']);
 });
+test('Stämme: die Orte aus Jos 13–19 liegen im Gebiet ihres Stammes', () => {
+  const G = window.GEBIETE.find(g => g.id === 'staemme').g, P = window.BMAP, j = P.books.indexOf('Joshua');
+  // Ausnahmen: zwei Stämmen zugeschrieben, Landschaften und Gewässer, oder Lage nicht gesichert
+  const L = [['Ruwen', 13, 16, 20, 'Valley of the Arnon'], ['Gad', 13, 25, 27, 'Ammon|Debir|Heshbon|Jordan|Rabbah|Sea of Galilee'], ['Menasche (Ost)', 13, 30, 31, 'Gilead|Mahanaim'], ['Jehuda', 15, 21, 62, 'Adithaim|Ashnah|Beth-arabah|Beth-dagon|Brook of Egypt|Dimonah|Edom|Eshtaol|Great Sea|Rabbah|Zorah'],
+    ['Binjamin', 18, 21, 28, 'Kiriath-jearim'], ['Schimon', 19, 2, 8, 'Beth-lebaoth|Ether|Sharuhen'], ['Sewulun', 19, 10, 15, 'Daberath|Kattath|Neah|Valley of Iphtahel'], ['Jissachar', 19, 18, 22, 'Chesulloth|En-gannim|Jordan'], ['Ascher', 19, 25, 30, 'Great Sea|Sidon'], ['Naftali', 19, 33, 38, 'Jordan'], ['Dan', 19, 41, 46, 'Ekron|Ir-shemesh'], ['Menasche', 17, 11, 11, 'En-dor']];
+  for (const [n, c, a, b, aus] of L) { const O = P.places.filter(p => p[4].some(e => e[0] === j && e[1] === c && e[2] >= a && e[2] <= b)); assert.ok(O.length > 5, n);
+    assert.deepEqual([...new Set(O.filter(p => !G.some(x => x.n[0] === n && drin(x.p, [p[2], p[3]]))).map(p => p[0]))].sort(), aus.split('|').sort(), n); }
+  for (const p of P.places) { const T = G.filter(x => !x.e && drin(x.p, [p[2], p[3]])); assert.ok(T.length < 2, `${p[0]}: ${T.map(x => x.n[0])}`); }
+});
