@@ -1492,7 +1492,7 @@
     'Dieses Wort wählen': 'Select this word',
     'ohne Bestimmung': 'no parsing',
     'Alle in der Septuaginta belegten Formen dieses Wortes als Tabelle': 'All forms of this word attested in the Septuagint, as a table',
-    'Zuletzt geöffnet': 'Recently opened',
+    'Zuletzt geöffnet': 'Recently opened', 'Zuletzt gesucht': 'Recent searches',
     'Bezug': 'Reference',
     'Personen dieses Namens': 'People with this name',
     'Personen': 'People',

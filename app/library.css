@@ -476,6 +476,9 @@ dialog { background: var(--card); color: var(--fg); border: 1px solid var(--line
 #suggest .si small { color: var(--muted); }
 #suggest .sh { padding: 4px 10px 2px; font-size: 12px; color: var(--muted); }
 #suggest .si .muted { margin-left: auto; font-size: 12px; }
+#suggest .sq { display: flex; flex-wrap: wrap; gap: 5px; padding: 3px 10px 6px; }
+#suggest .sq .si { padding: 2px 10px; gap: 5px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; max-width: 220px; }
+#suggest .sq .si span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #suggest .si:hover, #suggest .si.on { background: color-mix(in srgb, var(--accent, #4a7bd0) 18%, transparent); }
 .newtab img.logo { margin: 0 0 18px; }
 #startGuide, .startGuide { max-width: 640px; margin: 22px 0 0; text-align: left; }
@@ -777,6 +780,7 @@ html:not(.pane2) #togglePanel { display: none !important; }
 nav button.sideopen .tabIcon { opacity: 1; }
 #moreList .credit { text-align: center; font-size: 11px; line-height: 1.4; color: var(--muted); padding: 2px 10px 6px; }
 #moreList .credit b { display: block; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; font-weight: 600; color: var(--fg); letter-spacing: .01em; }
+#moreList .credit b span { display: block; margin-top: 2px; font-weight: normal; }
 #moreList .zoomrow { gap: 8px; }
 #moreList .zoomrow input[type=range] { width: 110px; }
 #moreList .zoomrow #zoomVal { min-width: 4ch; text-align: center; }

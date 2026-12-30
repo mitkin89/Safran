@@ -31,6 +31,7 @@ window.PORTRAITS = [
   { match: 'Steinsaltz', img: 'steinsaltz.jpg', name: 'Adin Even-Israel Steinsaltz (1937–2020)' },
   { match: 'Mandelstamm', img: 'mandelstamm.jpg', name: 'Leon Mandelstamm (1819–1889)' },
   { match: 'Martin Buber gemeinsam mit Franz Rosenzweig', img: 'buber_rosenzweig.png', name: 'Buber–Rosenzweig – Die Schrift' },
+  { match: 'The Holy Scriptures, published by JPS', img: 'jps1985.jpg', name: 'JPS 1985 – Tanakh: The Holy Scriptures (Jewish Publication Society)' },
   { match: 'Wohlgemuth', img: 'wohlgemuth.png', name: 'Joseph Wohlgemuth' },
   // Handschriften
   { match: 'Peshitta', img: 'peshitta.png', name: 'Peschitta – syrische Handschrift, Jeremia 17' },
