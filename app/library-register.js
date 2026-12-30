@@ -62,7 +62,7 @@ window.LibraryRegister = (() => {
   }
   const topicName = T => I18N.lang === 'de' ? T[1] : I18N.lang === 'he' ? T[3] || T[2] : T[2], topicsOf = n => avail ? (ix?.ofTh.get(n[0]) || []).filter(T => avail.has(T[0])) : [];
   const load = async () => {
-    if (!ix) await (loading ||= Promise.all([window.loadScript('register-data.js', () => window.REGISTER), window.loadScript('register-themen.js', () => window.REGISTER_THEMEN).catch(() => null)]).then(() => { ix = index(window.REGISTER, window.REGISTER_THEMEN || []); }, e => { loading = null; throw e; }));
+    if (!ix) await (loading ||= Promise.all([window.loadScript('register-data.js', () => window.REGISTER), window.loadScript('register-themen.js', () => window.REGISTER_THEMEN).catch(() => null), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE).catch(() => null)]).then(() => { ix = index(window.REGISTER, window.REGISTER_THEMEN || []); for (const [l, ns] of Object.entries(window.CHRONOLOGIE_VERWEISE?.lm || {})) if (!ix.l.has(l)) ix.l.set(l, ns.map(n => ix.id.get(n)).filter(Boolean)); }, e => { loading = null; throw e; }));
     await loadTopics(); return ix;
   };
   // Verweise eines Eintrags als Liste { label, title, run }; skip = der gerade gezeigte Artikel („Wörterbuch:Nummer“)
@@ -79,6 +79,8 @@ window.LibraryRegister = (() => {
     if (lemma != null && ths.some(T => T[5].includes(lemma))) ths = ths.filter(T => T[5].includes(lemma)); // am Wort nur das Thema dieses Wortes (Licht: אור, nicht נגה)
     const lab = T => topicName(T) + (I18N.lang !== 'he' && T[3] && ths.some(U => U !== T && topicName(U) === topicName(T)) ? ' ' + T[3] : '');
     for (const T of ths.slice(0, 3)) out.push({ art: true, topic: T[0], label: (ths.length > 1 ? t('Thema') + ': ' + lab(T) : t('Thema')) + (avail.get(T[0]) ? ` (${avail.get(T[0])})` : ''), title: topicName(T) + (avail.get(T[0]) ? ' · ' + t('{} Quellen', avail.get(T[0])) : ''), run: () => host.openTopic(T[0]) });
+    const zl = window.__zeitleiste ? window.CHRONOLOGIE_VERWEISE?.rg[n[0]] || [] : []; // derselbe Name in der Zeitleiste (tools/zeitleiste/verweise.cjs)
+    for (const z of zl) { const name = z[I18N.lang === 'de' ? 1 : I18N.lang === 'he' ? 3 : 2]; out.push({ art: true, label: '⏳ ' + (zl.length > 1 ? name : t('Zeitleiste')), title: t('Zeitleiste') + ': ' + name, run: () => window.__zeitleiste(z[0]) }); }
     if (card && o.l != null) out.push({ label: t('Wortkarte'), title: t('Wortkarte öffnen'), run: () => host.openForms(o.l, { lemma: o.l }, 'card') });
     const pl = placeOf(n); if (map && pl != null) out.push({ label: t('Karte'), title: t('Auf der Karte zeigen'), run: () => host.showPlace(pl) });
     if (o.t) out.push({ label: t('Sachkategorie'), title: t('Alle Dinge dieser Kategorie'), run: () => host.openThings(o.t[0]) });

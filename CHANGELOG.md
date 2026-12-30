@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Timeline, both ways:** ⏳ in the word card, the word popup, the encyclopaedia articles and the topic pages opens the timeline at that person or event; in *Urim* it shows the date of the chapter and leads from a picture to the find.
+- **Timeline, dated words:** the passages that Isaiah, Jeremiah, Ezekiel, Haggai and Zechariah date themselves, in the order of time, as dots on the prophet’s bar and as a list for the prophet and the king of that time.
 - **Timeline, more in the info panel:** the sections of the book’s outline that belong to a king or event (a click opens the passage), who lived or ruled at the same time, the articles in the *Encyclopaedia Judaica*, the *Jüdisches Lexikon* and Hamburger, and the topic page.
 - **Timeline, finds:** a new column shows 52 archaeological finds as small round pictures at the height of their year, from the tomb at Beni Hasan to the tomb of Cyrus. A click opens the picture with a short explanation, verse and source; where only the century is known, a pale line marks the span. Events and kings show a matching find too. The column can be hidden.
 - **Browser version:** below the calendar on the “New tab” page a small card points to the free app for Mac, Windows and Linux, which works offline. The × hides it for good.

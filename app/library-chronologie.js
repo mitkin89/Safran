@@ -39,6 +39,13 @@ function sameTime(D, it) {
   return out;
 }
 // Punkte der Gliederung, die in den Bereichen beginnen: [[Buch, Punkt, Kapitel, Vers]]; Mizwot-Punkte bleiben weg
+// Datierte Worte: die eines Propheten (auch wenn sein Balken geteilt ist) oder die aus der Zeit eines Königs von Jehuda bzw. des Darius
+function words(D, it) {
+  const p = it[1] === 'p' && people(D).find(x => x.ids.includes(it[0])), k = it[1] === 'j' && people(D).find(x => x.ids.includes(it[0]));
+  if (p) return D.wo.filter(w => p.ids.includes(w[0]));
+  if (k) return D.wo.filter(w => k.ids.includes(w[7]) || !w[7] && w[1] <= k.from && w[1] > k.to);
+  return it[0] === 'darius' ? D.wo.filter(w => w[0] === 'chaggai') : [];
+}
 function outlineItems(ranges, outlines) {
   const out = [];
   for (const [book, c1, v1, c2, v2] of ranges) for (const s of outlines[book]?.sections || []) for (const i of s.items || []) {
@@ -50,7 +57,7 @@ function outlineItems(ranges, outlines) {
 function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
-  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.');
+  const when = s => de() ? s : s.replace(/zwischen (\S+) und (\S+)/, '$1–$2').replace(/ab ca\./, 'from c.').replace(/bis ca\./, 'until c.').replace(/ca\.|um /g, 'c.').replace(/c\.(?=\d)/g, 'c. ').replace('oder', 'or').replace('vor ', 'before ').replace('nach ', 'after ').replace('Ende ', 'late ').replace('Anfang ', 'early ').replace(/(\d+)\.(?=[– ])/g, '$1th').replace('Jh.', 'c.').replace('Herbst', 'autumn').replace('August', 'August').replace('Oktober', 'October').replace('Dezember', 'December').replace('Februar ', 'February ');
   const era = s => t('{} v.', L() === 'he' ? when(s).replace(/(late |early )?(\d+)th(?:–(\d+)th)? c\./, (_, w, a, b) => `${w ? w[0] === 'l' ? 'סוף ' : 'ראשית ' : ''}המאה ה־${a}${b ? '–' + b : ''}`) : when(s));
   let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
@@ -80,7 +87,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
         if (k === 'f') { const l = packFinds(D.fu.filter(inSec), y, fz, fn), cut = v => Math.min(H, Math.max(0, y(v)));
           return { w: `${fn * (fz + 3) + 6}px`, k, html: `<div class="zlLane zl-f">${l.map(({ it, c, top }) => { const x = it[11], i = D.fu.indexOf(it); return `${x.a ? `<i class="zlSpan" data-id="${it[0]}" style="top:${cut(x.a)}px;height:${cut(x.z) - cut(x.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${esc(pick(it, 5) + ', ' + era(it[4]))}" title="${esc(pick(it, 5) + ', ' + era(it[4]))}" style="top:${top}px;inset-inline-start:${6 + c * (fz + 3)}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join('')}</div>` }; }
         const bars = pack(own(k), y, min, 'jikr'.includes(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = k === 'p' || k === 'g';
-        return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}</button>`).join('')}</div>`, k };
+        return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(when(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
       });
       const ev = own('e').sort((a, b) => b[2] - a[2]);
       const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? 'minmax(0,var(--zlB))' : c.w).join(' ')} minmax(0,1fr)`;
@@ -113,6 +120,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     const zeit = ['j', 'i', 'k', 'r', 'w', 'p', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
     const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id];
     q.insertAdjacentHTML('afterend', `<div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
+    const W = words(D, it), dazu = it[1] !== 'p';
+    if (W.length) a.querySelector('.zlGl').insertAdjacentHTML(dazu ? 'afterend' : 'beforebegin', row(t(dazu ? 'Prophetenworte aus dieser Zeit' : 'Datierte Worte'), `<ul>${W.map(w => `<li><button type="button" class="zlLink" data-ref="${esc(w[3])}"><b>${esc(when(w[2]))}</b> ${esc(refLabel(w[3], de()))}: ${esc(w[de() ? 4 : L() === 'he' ? 6 : 5])}</button></li>`).join('')}</ul>`));
     const still = () => !a.hidden && sel === id;
     if (V.gl[id]) {
       const O = Object.fromEntries(await Promise.all([...new Set(V.gl[id].map(r => r[0]))].map(async b => [b, await window.outline.get(b).catch(() => null)]))); if (!still()) return;
@@ -147,14 +156,32 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
     else if (d.ort) { dlg.close(); showPlace(+d.ort); }
     else if (d.cos) { dlg.close(); showCos(d.cos); }
   }
-  async function open() {
-    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
-    D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x])); bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
+  // In „Urim“: über dem Vers die Zeit des Kapitels, unter einem Bild der Weg zum Fund
+  async function urim() {
+    const c = current?.(), box = [...document.querySelectorAll('#cmtBody .cmt')].find(x => (x.dataset.n || '').startsWith('Urim')); if (!c || !box) return;
+    await load(); if (!box.isConnected) return;
+    for (const g of box.querySelectorAll('figure.vfBild')) {
+      if (g.querySelector('.vfZeit')) continue; const n = decodeURIComponent(g.querySelector('img')?.getAttribute('src') || '').split('/').pop().replace(/\.\w+$/, ''), f = D.fu.find(x => x[11].b === n);
+      if (f) g.querySelector('small')?.insertAdjacentHTML('beforeend', ` · <button type="button" class="vfZeit" data-zeit="${f[0]}" title="${esc(t('In der Zeitleiste zeigen'))}">⏳ ${esc(era(f[4]))}</button>`);
+    }
+    const bar = box.querySelector('.vfCmtBar'), w = D.wo.find(x => { const p = parse(x[3]); return p.book === c.book && p.ch === c.ch; }), it = w ? byId.get(w[0]) : forChapter(D.it, c.book, c.ch);
+    if (bar && it && !bar.querySelector('.vfZeit')) bar.insertAdjacentHTML('afterbegin', `<button type="button" class="vfTag vfZeit" data-zeit="${it[0]}" title="${esc(t('In der Zeitleiste zeigen') + ': ' + pick(it, 5))}">⏳ ${esc(era(w ? w[2] : it[4]))}</button> `);
+  }
+  document.addEventListener('safran:absaetze', () => { urim().catch(() => {}); });
+  document.addEventListener('click', e => { const b = e.target.closest?.('.vfZeit'); if (!b) return; e.preventDefault(); e.stopPropagation(); open(b.dataset.zeit); }, true);
+  async function load() {
+    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
+    D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
+  }
+  async function open(id) {
+    await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
+    bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
     if (!dlg.open) dlg.showModal(); render();
-    const c = current?.(), it = c && c.book && forChapter(D.it, c.book, c.ch);
+    const c = current?.(), it = byId.get(id) || c && c.book && forChapter(D.it, c.book, c.ch);
+    if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
   return { open };
 }
-return { create, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
+return { create, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();

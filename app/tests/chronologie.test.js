@@ -53,3 +53,19 @@ test('Verweise: Abschnitte der Gliederung gefunden, Lexikonartikel stimmen mit d
   for (const [id, l] of Object.entries(V.gl)) for (const r of l) { O[r[0]] ||= JSON.parse(fs.readFileSync(path.join(ROOT, `outlines/${r[0]}.json`), 'utf8')); const n = C.outlineItems([r], O); assert.ok(ids.has(id) && n.length, `${id}: ${r}`); for (const [, i] of n) assert.ok(i.text_de && i.text, id); }
   assert.deepEqual(C.outlineItems(V.gl.jerowam1, O).map(x => x[1].ref), ['12:1-19', '12:20-24', '12:25-33', '13:1-10', '13:11-34', '14:1-20']);
 });
+test('Datierte Worte: Der Vers nennt wirklich ein Jahr, liegt auf dem Balken des Propheten und steht beim richtigen König', () => {
+  const ohne = s => String(s).replace(/<[^>]+>/g, '').normalize('NFD').replace(/[\u0591-\u05c7]/g, ''), T = {};
+  for (const x of D.wo) {
+    const { book, ch, v } = C.parse(x[3]); if (!T[book]) { const dir = path.join(ROOT, 'bundled/own', book, 'he'), j = JSON.parse(fs.readFileSync(path.join(dir, fs.readdirSync(dir).find(f => /OSHB, mit/.test(f))), 'utf8')); T[book] = j.text || j; }
+    if (x[3] !== 'Haggai 2:1') assert.match(ohne(T[book][ch - 1][v - 1]), /שנה|שנת|בראשית/, x[3]); for (const i of [2, 4, 5, 6]) assert.ok(x[i], x[3]);
+    const it = D.it.find(i => i[0] === x[0]); assert.ok(it && it[1] === 'p' && x[1] <= it[2] && x[1] >= it[3], x[3]);
+  }
+  const of = id => C.words(D, D.it.find(x => x[0] === id)).map(x => x[3]);
+  assert.deepEqual(of('jehojakim').filter(r => /^Jer/.test(r)).length, 6); assert.deepEqual(of('achas'), ['Isaiah 14:28']); assert.deepEqual(of('usija'), ['Isaiah 6:1']); assert.ok(!of('chiskijahu').includes('Isaiah 14:28')); assert.equal(of('jecheskel1').length, 13); assert.equal(of('darius').length, 6); assert.deepEqual(of('jehojachin'), []);
+});
+test('Rückweg: Registereinträge vorhanden, gleiche Namen unterscheidbar', () => {
+  const V = w.CHRONOLOGIE_VERWEISE, R = {}, T = {}, ids = new Set(D.it.map(x => x[0])); new Function('window', fs.readFileSync(path.join(ROOT, 'register-data.js'), 'utf8'))(R); new Function('window', fs.readFileSync(path.join(ROOT, 'register-themen.js'), 'utf8'))(T);
+  const reg = new Set([...R.REGISTER.map(x => x[0]), ...T.REGISTER_THEMEN.map(x => 't:' + x[0])]);
+  for (const l of Object.values(V.lm)) { assert.ok(l.length); for (const n of l) assert.ok(V.rg[n], n); }
+  for (const [n, l] of Object.entries(V.rg)) { assert.ok(reg.has(n), n); for (const i of [1, 2, 3]) assert.equal(new Set(l.map(x => x[i])).size, l.length, n); for (const x of l) assert.ok(ids.has(x[0]), n); }
+});

@@ -3253,7 +3253,7 @@
   const chronUI = window.LibraryChronologie.create({ $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { showTab('read'); window.__mapShowPlace(i); },
     openArticle: (id, k, head) => window.LibraryRegister.openArticle(id, k, head), openTopic: slug => window.LibraryRegister.openTopic(slug),
     current: () => { const ch = view?.group && linksUI.TANAKH_BOOKS.has(view.group.title) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
-  window.__zeitleiste = () => chronUI.open();
+  window.__zeitleiste = id => chronUI.open(id);
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),
