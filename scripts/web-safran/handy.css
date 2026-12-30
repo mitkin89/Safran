@@ -83,9 +83,9 @@ html.handy, .handy body { overscroll-behavior-y: none; }
 .handy #tip.uqTip { font-size: 14px; padding: 8px 11px; max-width: min(340px, calc(100vw - 24px)); } /* Ausleger in „Urim“ angetippt (urim-quellen.js) */
 /* ---------- Wort antippen ---------- */
 .handy :is(#wpop, #mishnahMorphPopup, #mishnahNotesPopup) { position: fixed !important; left: 0 !important; right: 0 !important; top: auto !important; bottom: var(--hUnten) !important; width: auto !important; max-width: none !important; max-height: 46dvh !important; overflow-y: auto; box-sizing: border-box; border-radius: 16px 16px 0 0; border-width: 1px 0 0; box-shadow: 0 -4px 18px #0003; padding: 14px 16px; z-index: 65; font-size: 16px; display: flex; flex-direction: column; }
-/* zuerst Bedeutung und Wortkarte, danach Satzbau und Bezüge */
-.handy #wpop > * { order: 5; flex: none; } .handy #wpop > .wtop { order: 0; } .handy #wpop > .wseg { order: 1; } .handy #wpop > .wcard { order: 2; } .handy #wpop > :is(.wdict, .wforms) { order: 3; }
-.handy #wpop .wtop { position: sticky; top: -14px; background: inherit; padding: 6px 0; z-index: 1; } .handy #wpop button { min-height: 44px; font-size: 15px; } .handy #wpop .wx { min-width: 44px; } .handy #wpop .wword { font-size: 1.7em; }
+.handy :is(#wpop, #mishnahMorphPopup) > * { flex: none; }
+.handy #wpop .wtop, .handy #mishnahMorphPopup .mhm-top { position: sticky; top: -14px; background: var(--card); padding: 6px 0; z-index: 1; } .handy :is(#wpop .wacts, .mhm-actions) button { min-height: 44px; font-size: 15px; } .handy :is(#wpop .wx, .mhm-close) { min-width: 44px; min-height: 44px; } .handy #wpop .wword { font-size: 1.7em; }
+.handy :is(#wpop, #mishnahMorphPopup) .wkv { margin: 5px 0; } .handy :is(#wpop, #mishnahMorphPopup) .wkv button, .handy #mishnahMorphPopup .rgRow button { min-height: 34px; } .handy .wmore > summary { padding: 8px 0; }
 .handy.quer #wpop { left: 50% !important; max-height: calc(100dvh - var(--hOben) - var(--hUnten)) !important; }
 
 /* ---------- Eigenes Blatt: Stelle, Aa, Mehr ---------- */

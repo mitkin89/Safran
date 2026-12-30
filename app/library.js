@@ -1224,6 +1224,7 @@
     loadForms: (...args) => wordCardsUI.loadForms(...args), openSForms: (...args) => wordCardsUI.openSForms(...args), openForms: (...args) => wordCardsUI.openForms(...args), openGForms: (...args) => wordCardsUI.openGForms(...args), openTForms: (...args) => wordCardsUI.openTForms(...args),
     gSearchAll: (...args) => wordCardsUI.gSearchAll(...args), jumpTo,
     getHover: () => linksUI.hovApi, jumpSyntax,
+    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(ilName).filter(Boolean),
     openThings: code => apThingsOpen(code),
     showPlace: i => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); },
   });
@@ -3082,6 +3083,7 @@
   });
   dictionaryCardsUI=window.LibraryDictionaryCards.create({$,esc,cards:wordCardsUI,submit:dictionaryUI.search,loadRoots:()=>loadPassageStats(),loadGreek:loadGM});
   window.LibraryRegister?.init({ root: $('#dictOut'), esc, jumpTo, openDict, openForms: (...x) => wordCardsUI.openForms(...x), openThings: code => apThingsOpen(code),
+    openTopic: slug => { if (document.documentElement.dataset.tab === 'dict') showTab('read'); outlineUI.openTopic(slug, false); },
     showPlace: i => { // die Karte gehört zum Leser: aus dem Wörterbuch-Reiter erst dorthin wechseln, sonst verdeckt das angedockte Wörterbuch sie wieder
       if (!mapUI.BM) return; if (document.documentElement.dataset.tab === 'dict') showTab('read');
       setTimeout(() => { if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); }, 60); } });

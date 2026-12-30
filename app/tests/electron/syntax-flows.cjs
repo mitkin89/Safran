@@ -38,12 +38,12 @@ module.exports = async function syntaxFlows({ js, waitFor }) {
   await js("document.querySelector('#jump').value='Isaiah 53:6';document.querySelector('#jump').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))");
   await waitFor("document.querySelector('#rTitle').textContent.includes('Isaiah') && document.querySelector('#rOut .row.hit')?.dataset.l==='6'", 'Jesaja 53,6 im Leser');
   await js(`document.querySelectorAll('#rOut .row[data-l="6"] .cell[data-mt] .w')[2].click()`);
-  await waitFor("Array.from(document.querySelectorAll('#wpop .macula-target')).some(el=>el.textContent.includes('39:8'))", 'Verweis auf Jesaja 39,8');
-  await js("Array.from(document.querySelectorAll('#wpop .macula-target')).find(el=>el.textContent.includes('39:8')).dispatchEvent(new MouseEvent('mouseenter'))");
+  await waitFor("Array.from(document.querySelectorAll('#wpop .macula-target')).some(el=>/39[:,]8/.test(el.textContent))", 'Verweis auf Jesaja 39,8');
+  await js("Array.from(document.querySelectorAll('#wpop .macula-target')).find(el=>/39[:,]8/.test(el.textContent)).dispatchEvent(new MouseEvent('mouseenter'))");
   await waitFor("document.querySelector('#lkHover:not([hidden]) .pvhl')", 'Versvorschau mit exakter Hervorhebung');
   assert.deepEqual(await js("Array.from(document.querySelectorAll('#lkHover .pvhl'), w=>w.textContent.replace(/[^א-ת]/g,''))"), ['ישעיהו']);
   assert.equal(await js("document.querySelector('#rOut .row.hit').dataset.l"), '6', 'Hover navigiert nicht');
-  await js("Array.from(document.querySelectorAll('#wpop .macula-target')).find(el=>el.textContent.includes('39:8')).click()");
+  await js("Array.from(document.querySelectorAll('#wpop .macula-target')).find(el=>/39[:,]8/.test(el.textContent)).click()");
   await waitFor("document.querySelector('#rOut .row.hit[data-l=\"8\"] .macula-mark')", 'Zielvers Jesaja 39,8 mit markiertem Wort');
   assert.equal(await js("document.querySelector('#rOut .macula-mark').textContent.replace(/[^א-ת]/g,'')"), 'ישעיהו');
   assert(await js(`(() => {

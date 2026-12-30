@@ -1128,6 +1128,8 @@ window.I18N_HE = {
 "Neuer Wörterbuch-Tab": "לשונית מילון חדשה",
 "Noch keine Wörterbücher.": "עדיין אין מילונים.",
 "gest.": "נפ׳",
+"Wer?": "מי?", "Gemeint": "הכוונה", "Im Kapitel": "בפרק", "Mehr dazu": "עוד", "Mehr zur Grammatik": "עוד על הדקדוק", "Mehr zu Grammatik und Quellen": "עוד על הדקדוק והמקורות", "Aufbau": "מבנה", "Textart": "סוג הטקסט", "Gleiche Form": "אותה צורה", "{}× markieren": "סימון {}×", "Daten: {}": "נתונים: {}", "Übersetzung an dieser Stelle: {}": "התרגום במקום זה: {}",
+"{} Quellen": "{} מקורות", "In Safran:": "בספרן:", "Thema öffnen: Beschreibung und Quellen": "פתיחת הנושא: תיאור ומקורות",
 "{} in der Encyclopaedia Judaica: alle Artikel": "{} ב־Encyclopaedia Judaica: כל הערכים", "Alle Artikel der Encyclopaedia Judaica, die mit diesem Namen beginnen": "כל ערכי Encyclopaedia Judaica הפותחים בשם זה", "meist gemeint": "הכוונה בדרך כלל", "Im Lexikon": "באנציקלופדיות", "auch in": "גם ב־", "Register": "מפתח", "Sachkategorie": "קטגוריה", "Alle Dinge dieser Kategorie": "כל הדברים בקטגוריה זו", "Auf der Karte zeigen": "להציג במפה", "Person": "אישיות", "Ort": "מקום", 
 "Text noch geschützt": "הטקסט עדיין מוגן בזכויות יוצרים",
 "frei ab": "חופשי החל מ־",

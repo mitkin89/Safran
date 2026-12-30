@@ -1,8 +1,24 @@
 // Morphologie-Popups und Wortauswahl, je Lesefenster eine Instanz.
 window.LibraryWordPopup = (() => {
   'use strict';
+  // Gemeinsamer Aufbau aller Wortfenster: Wort, Bedeutung, Zeilen „Grundform – Form – …“, Knöpfe, zugeklappt „Mehr zur Grammatik“
+  const row = (key, html, cls = '') => `<div class="wkv${cls ? ' ' + cls : ''}"><span class="wk">${key}</span><div class="wv">${html}</div></div>`;
+  const more = (html, title = I18N.t('Mehr zur Grammatik')) => { let open = false; try { open = localStorage.getItem('wpopMehr') === '1'; } catch { /* egal */ } return `<details class="wmore"${open ? ' open' : ''}><summary>${title}</summary>${html}</details>`; };
+  document.addEventListener?.('click', e => { const d = e.target.closest?.('.wmore > summary')?.parentElement; if (d) setTimeout(() => { try { localStorage.setItem('wpopMehr', d.open ? '1' : '0'); } catch { /* egal */ } }, 0); });
+  // Knöpfe in einer Gruppe: die Wortkarte hervorgehoben, die übrigen klein daneben mit kurzer Beschriftung (die lange steht als Hinweis dabei)
+  const SHORT = { 'Im Wörterbuch nachschlagen': 'Wörterbuch', 'Alle Formen (Tabelle)': 'Alle Formen', 'Gleiche Form suchen': 'Gleiche Form' };
+  function dress(pop) {
+    const bs = [...pop.children].filter(b => b.matches('button.wdict, button.wforms, button.wsame')); if (!bs.length) return;
+    const box = document.createElement('div'); box.className = 'wacts'; bs[0].before(box);
+    const card = b => b.matches('.wcard, .wtcard, .sy-card, .smr-card, .grcard') || b.textContent.trim() === I18N.t('Wortkarte') || b.textContent.trim() === 'Wortkarte';
+    for (const b of bs.sort((x, y) => card(y) - card(x))) {
+      if (card(b)) b.classList.add('wprim');
+      for (const [long, short] of Object.entries(SHORT)) if ([long, I18N.t(long)].includes(b.textContent.trim())) { b.textContent = I18N.t(short); if (!b.title) b.title = I18N.t(long); }
+      box.append(b);
+    }
+  }
   function create({ $, $$, esc, O, reader, lazyScript, apChap, verseOf, loadIL,
-    openDict, lemIdsFor, matchSyriacAnalysis, canOpenCard, loadForms, openSForms, openForms, openGForms, openTForms, gSearchAll, jumpTo, getHover, jumpSyntax, openThings, showPlace }) {
+    openDict, lemIdsFor, matchSyriacAnalysis, canOpenCard, loadForms, openSForms, openForms, openGForms, openTForms, gSearchAll, jumpTo, getHover, jumpSyntax, openThings, showPlace, renderings = () => [] }) {
   // OSHB-Texte: Klick auf ein Wort zeigt Lemma, Stamm, Zeit und Form; „Im Wörterbuch“ schlägt das Lemma nach
   let wpop = null;
   const closeWpop = () => { gTok++; if (wpop) { getHover?.()?.hideWithin(wpop); wpop.remove(); wpop = null; } $$('.tc-ps-word.sel, #rOut .syw.sel, #rOut .w.sel, #rOut .rabbah-word.sel, #rOut .wt.sel, #rOut .wq.sel, #rOut .wa.sel, #rOut .wg.sel, #bavliInterlinear .bil-heword.sel').forEach(x => x.classList.remove('sel')); gSel = null; clearSyntaxMarks(); try { CSS.highlights.delete('gsel'); } catch { /* ältere Engine */ } };
@@ -22,7 +38,7 @@ window.LibraryWordPopup = (() => {
     if (notes.length) body += `<div class="wseg">Besonderheiten</div><ul class="gfl">${notes.map(c => `<li>${GFLAG[c]}</li>`).join('')}</ul>`;
     const word = x ? x.word : fl.includes('m') ? hs.join(' ') : w.textContent;
     wpop.innerHTML = `<div class="wtop"><span dir="${x?.dir||(!x && fl.includes('m') ? 'rtl' : 'ltr')}" lang="${x?.lang||(!x && fl.includes('m') ? 'he' : 'grc')}" class="wword${x || !fl.includes('m') ? ' wgr' : ''}">${esc(word)}</span><button class="wx" title="Schließen">✕</button></div>${x ? x.rows : ''}${body}${x ? x.buttons : ''}`;
-    document.body.appendChild(wpop);
+    dress(wpop); document.body.appendChild(wpop);
     const place = () => {
       if (!wpop) return;
       const r = (x && x.at ? x.at : w).getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
@@ -201,20 +217,19 @@ window.LibraryWordPopup = (() => {
     const lx = (window.TARGUM_LEX || {})[w.dataset.l] || ['', '', ''];
     w.classList.add('sel');
     const parts = [];
-    if (sp !== '-') parts.push(`<b>${esc(T_SP[sp] || sp)}</b>`);
-    if (vs !== '-') parts.push(`Stamm: <b>${esc(T_VS[vs] || vs)}</b>`);
+    if (sp !== '-' && !(sp === 'verb' && vs !== '-')) parts.push(esc(T_SP[sp] || sp));
+    if (vs !== '-') parts.push(esc(T_VS[vs] || vs));
     if (gn !== '-') parts.push(esc(T_GN[gn] || gn));
     if (nu !== '-') parts.push(esc(T_NU[nu] || nu));
     if (st !== '-') parts.push(esc(T_ST[st] || st));
-    let h = '<div class="wseg main">';
-    if (lx[0]) h += `<span class="wlem" dir="rtl" lang="he">${esc(lx[0])}</span> `;
-    if (lx[2]) h += `<span class="muted">${esc(lx[2])}</span><br>`;
-    if (lx[1] && lx[1] !== lx[0]) h += `Wurzel: <span dir="rtl" lang="he" class="wlem">${esc(lx[1])}</span><br>`;
-    h += parts.join(' · ') + '</div>';
+    let h = (lx[2] ? `<div class="whier">${esc(lx[2])}</div>` : '') + '<div class="wseg main">';
+    if (lx[0]) h += row(esc(I18N.t('Grundform')), `<span class="wlem" dir="rtl" lang="he">${esc(lx[0])}</span>`);
+    if (lx[1] && lx[1] !== lx[0]) h += row(esc(I18N.t('Wurzel')), `<span dir="rtl" lang="he" class="wlem">${esc(lx[1])}</span>`);
+    h += (parts.length ? row(esc(I18N.t('Form')), parts.map(x => `<span>${x}</span>`).join(' · ')) : '') + '</div>';
     wpop = document.createElement('div');
     wpop.id = 'wpop';
     wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span><button class="wx" title="Schließen">✕</button></div>${h}${lx[0] ? `<button class="wdict" data-q="${esc(lx[0])}">Im Wörterbuch nachschlagen</button>` : ''}${lx[0] ? `<button class="wforms wtcard" data-tl="${esc(w.dataset.l)}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(w.dataset.l)}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>` : ''}`;
-    document.body.appendChild(wpop);
+    dress(wpop); document.body.appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     const x = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2));
     let y = r.bottom + 6; if (y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 6);
@@ -273,8 +288,8 @@ window.LibraryWordPopup = (() => {
     const parts = [...box.querySelectorAll('.wt')].map(p => ({ text: p.textContent, l: D.L[+p.dataset.tj], d: TJ.describe(p.dataset.m, x => I18N.t(x)), m: p.dataset.m, on: p === w }));
     const best = parts.find(p => p.on && p.l[0].length > 1) || parts.reduce((a, p) => p.l[0].length > a.l[0].length ? p : a), gloss = l => I18N.lang !== 'de' && (l[4] || window.TARGUM_LEX?.[l[3]]?.[2]) || l[2];
     wpop = document.createElement('div'); wpop.id = 'wpop';
-    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${parts.map(p => `<div class="wseg${p === best ? ' main' : ''}">${parts.length > 1 ? `<span class="wlem" dir="rtl" lang="arc">${esc(p.text)}</span> · ` : ''}<span class="wlem" dir="rtl" lang="arc">${esc(p.l[0])}</span> <span class="muted">${esc(gloss(p.l))}</span><br>${p.l[1] && p.l[1] !== p.l[0] ? `${esc(I18N.t('Wurzel'))}: <span dir="rtl" lang="arc" class="wlem">${esc(p.l[1])}</span> · ` : ''}<b>${esc(p.d.main[0])}</b>${p.d.main.slice(1).map(s => ' · ' + esc(s)).join('')}${p.d.suffix ? `<br>${esc(I18N.t('Suffix'))}: ${esc(p.d.suffix.join(' · '))}` : ''}</div>`).join('')}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${window.__safranSearchForm ? `<button class="wtsearch">${esc(I18N.t('Alle Stellen im Targum Jonathan'))}</button>` : ''}<button class="wforms wtcard" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>`;
-    (w.closest('dialog[open]') || document.body).appendChild(wpop);
+    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="arc" class="wword">${esc(box.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${gloss(best.l) ? `<div class="whier">${esc(gloss(best.l))}</div>` : ''}<div class="wseg main">${row(esc(I18N.t('Grundform')), `<span class="wlem" dir="rtl" lang="arc">${esc(best.l[0])}</span>`)}${best.l[1] && best.l[1] !== best.l[0] ? row(esc(I18N.t('Wurzel')), `<span dir="rtl" lang="arc" class="wlem">${esc(best.l[1])}</span>`) : ''}${row(esc(I18N.t('Form')), best.d.main.map(esc).join(' · '))}${best.d.suffix ? row(esc(I18N.t('Suffix')), esc(best.d.suffix.join(' · '))) : ''}</div>${parts.length > 1 ? row(esc(I18N.t('Aufbau')), parts.map(p => `<span class="wpart"><bdi class="wlem" lang="arc">${esc(p.text)}</bdi>${p === best ? '' : ` ${esc(gloss(p.l))} <span class="muted">${esc([p.d.main[0], ...(p.d.suffix || [])].join(' · '))}</span>`}</span>`).join(' + '), 'waufbau') : ''}${note ? `<p class="muted tjN">${note[0] === '?' ? esc(I18N.t('Zweifelhaft')) + ': ' : ''}${esc(note.replace(/^[?!]\s*/, ''))}</p>` : ''}<button class="wdict" data-q="${esc(best.l[0])}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}</button>${window.__safranSearchForm ? `<button class="wtsearch">${esc(I18N.t('Alle Stellen im Targum Jonathan'))}</button>` : ''}<button class="wforms wtcard" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Wortkarte'))}</button><button class="wforms wttable" data-tl="${esc(TJ.lexId(best.l))}">${esc(I18N.t('Alle Formen (Tabelle)'))}</button>`;
+    dress(wpop); (w.closest('dialog[open]') || document.body).appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
     let y = r.bottom + 6; if (y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 6); wpop.style.top = y + 'px';
@@ -355,7 +370,7 @@ window.LibraryWordPopup = (() => {
     wpop = document.createElement('div'); wpop.id = 'wpop';
     wpop.innerHTML = `<div class="wtop"><span class="wword" dir="rtl">${esc(w.textContent)}</span><button class="wx" title="${esc(I18N.t('Schließen'))}">✕</button></div>${status ? `<p class="bavliStatus">${esc(I18N.t(status))}</p>` : ''}${body}${allNotes.map(n => `<p>${esc(n)}</p>`).join('')}${choices.map((a, i) => `<button class="wdict" data-q="${esc(a.lemma)}">${esc(I18N.t('Im Wörterbuch nachschlagen'))}${choices.length > 1 ? ': ' + esc(a.lemma) + ' (' + esc(I18N.t(a.lang === 'A' ? 'Aramäisch' : 'Hebräisch')) + ')' : ''}</button> <button class="wforms bvforms" data-i="${i}">${esc(I18N.t('Belegte Formen'))}${choices.length > 1 ? ': ' + esc(a.lemma) + ' (' + esc(I18N.t(a.lang === 'A' ? 'Aramäisch' : 'Hebräisch')) + ')' : ''}</button>`).join('')}${refs.length ? `<details><summary>${esc(I18N.t('Grammatische Belege'))}</summary><ul>${refs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}<p class="muted">${esc(I18N.t('Eigene Morphologie · Berakhot 2a–10b'))}</p>`;
     const host = w.closest('dialog[open]') || document.body;
-    host.appendChild(wpop);
+    dress(wpop); host.appendChild(wpop);
     { const pop = wpop, c = choices[0], code = a => (String(a.morph || '').slice(1).split('/')[B.mainIndex(a.morph || '')] || ''), verb = aa.every(a => /^V/.test(code(a))); // Talmud: Name oder Sache im gemeinsamen Register
       if (c && !verb) window.LibraryRegister?.wordRow({ he: c.lemma, names: aa.some(a => /^Np/.test(code(a))) }, { before: () => { if (host !== document.body) host.close(); closeWpop(); }, max: 3 }).then(row => { if (row && wpop === pop) (pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop')).after(row); }); }
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
@@ -397,21 +412,21 @@ window.LibraryWordPopup = (() => {
     w.classList.add('sel');
     const parts = [];
     if (sp !== '-') parts.push(`<b>${esc(Q_SP[sp] || sp)}</b>`);
-    if (vs !== '-') parts.push(`Stamm: <b>${esc(Q_VS[vs] || vs)}</b>`);
-    if (vt !== '-') parts.push(`Form: <b>${esc(Q_VT[vt] || vt)}</b>`);
+    if (vs !== '-') parts.push(esc(Q_VS[vs] || vs));
+    if (vt !== '-') parts.push(esc(Q_VT[vt] || vt));
     if (ps !== '-') parts.push(`${esc(ps)}. Person`);
     if (gn !== '-') parts.push(esc(Q_GN[gn] || gn));
     if (nu !== '-') parts.push(esc(Q_NU[nu] || nu));
     if (st !== '-') parts.push(esc(Q_ST[st] || st));
     // Pronominalsuffix (פשרו, לו, ידו …): Person, Genus, Numerus, z. B. „3ms“
-    if (sx && /^[123]?[mfcb]?[sdp]?$/.test(sx)) parts.push(`Suffix: <b>${esc([sx[0] && /\d/.test(sx[0]) ? sx[0] + '.' : '', Q_GN[sx.replace(/\d/, '')[0]] || '', Q_NU[sx.slice(-1)] || ''].filter(Boolean).join(' '))}</b>`);
+    if (sx && /^[123]?[mfcb]?[sdp]?$/.test(sx)) parts.push(`Suffix: ${esc([sx[0] && /\d/.test(sx[0]) ? sx[0] + '.' : '', Q_GN[sx.replace(/\d/, '')[0]] || '', Q_NU[sx.slice(-1)] || ''].filter(Boolean).join(' '))}`);
     wpop = document.createElement('div');
     wpop.id = 'wpop';
-    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span><button class="wx" title="Schließen">✕</button></div><div class="wseg main"><span class="wlem" dir="rtl" lang="he">${esc(lem)}</span>${qGloss(lem, sp)}<br>${parts.join(' · ')}</div><button class="wdict" data-q="${esc(lem)}">Im Wörterbuch nachschlagen</button>`;
+    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span><button class="wx" title="Schließen">✕</button></div><div class="wseg main">${row(esc(I18N.t('Grundform')), `<span class="wlem" dir="rtl" lang="he">${esc(lem)}</span>${qGloss(lem, sp)}`)}${row(esc(I18N.t('Form')), parts.map(x => `<span>${x}</span>`).join(' · '))}</div><button class="wdict" data-q="${esc(lem)}">Im Wörterbuch nachschlagen</button>`;
     if(w.dataset.dssSource){
       const source=document.createElement('p');source.className='muted';source.textContent=[w.dataset.dssStatus,w.dataset.dssSource].filter(Boolean).join(' · ');wpop.appendChild(source);
     }
-    document.body.appendChild(wpop);
+    dress(wpop); document.body.appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     const x = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2));
     let y = r.bottom + 6; if (y + ph > window.innerHeight - 8) y = Math.max(8, r.top - ph - 6);
@@ -444,7 +459,7 @@ window.LibraryWordPopup = (() => {
     w.classList.add('sel');
     wpop = document.createElement('div'); wpop.id = 'wpop'; wpop.classList.add('samaritan-word');
     wpop.innerHTML = `<div class="wtop"><span class="wword" dir="${info.context||info.language==='English'?'ltr':'rtl'}" lang="he">${esc(info.context?info.ref:w.textContent)}</span><button class="wx" title="${esc(t('Schließen'))}">✕</button></div><p class="muted">${esc(t(info.context?'Anmerkungen zum Vers':'Samaritanisches Hebräisch'))}</p>${phono ? `<div class="wphon" lang="he-Latn" title="${esc(t('Umschrift der Datenquelle'))}">${esc(phono)}</div>${phono.includes('�') ? `<p class="muted">${esc(t('Umschrift teilweise unlesbar'))}</p>` : ''}` : ''}${morphology}${apparatus?`<div class="tal-apparatus">${apparatus}</div>`:''}${variants}${info.notes.map(n=>`<p class="muted">${esc(n)}</p>`).join('')}${lemmas.map(l=>`<button class="wdict" data-q="${esc(l)}">${esc(t('Im Wörterbuch nachschlagen'))}: <bdi>${esc(l)}</bdi></button>`).join('')}${info.parts.length?`<p class="muted">CACCHT / DT-UCPH · ${esc(D.version)} · CC BY-NC 4.0</p>`:''}`;
-    document.body.appendChild(wpop);
+    dress(wpop); document.body.appendChild(wpop);
     const r = w.getBoundingClientRect(), pw = wpop.offsetWidth, ph = wpop.offsetHeight;
     wpop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px';
     wpop.style.top = (r.bottom + ph + 6 < window.innerHeight - 8 ? r.bottom + 6 : Math.max(8, r.top - ph - 6)) + 'px';
@@ -464,10 +479,23 @@ window.LibraryWordPopup = (() => {
     loadIL([book]).then(IL => {
       const segs = IL && IL.Umschrift && IL.Umschrift[book] && IL.Umschrift[book][chap + ':' + v]; if (!segs || !pop.isConnected) return;
       const t = segs.filter(x => x[0].includes(i)).map(x => x[1].replace(/^\*/, '').replace(/-$/, '')).join(' '); if (!t) return;
-      const e = document.createElement('div'); e.className = 'wphon'; e.lang = 'he-Latn'; e.textContent = t;
+      const e = document.createElement('span'); e.className = 'wphon'; e.lang = 'he-Latn'; e.textContent = t;
       e.title = I18N.t('Aussprache (phonetische Umschrift, ETCBC phono) – ˈ Hauptton, ˌ Nebenton');
-      const top = pop.querySelector('.wtop'); if (top) top.after(e);
+      pop.querySelector('.wword')?.after(e);
     }, () => {});
+  }
+  // Wiedergabe dieses Wortes an dieser Stelle: aus der Übersetzung, die gerade im Leser steht, sonst Zunz bzw. JPS (Wortzuordnung interlin)
+  async function hereText(w) {
+    const cell = w.closest('.cell'), line = w.closest('.row[data-l]'), view = reader.view, chap = apChap(view?.sections?.[view.idx]), book = view?.group?.title, v = line && verseOf(line.dataset.l);
+    if (!cell || !book || !chap || v == null || w.classList.contains('wa')) return null;
+    const box = w.closest('[data-vt]') || cell; if (box.dataset.vt && !/^Westminster/.test(box.dataset.vt)) return null;
+    const i = [...box.querySelectorAll('.w[data-m]')].indexOf(w) + 1, IL = i > 0 && await loadIL([book]); if (!IL) return null;
+    for (const name of new Set([...renderings(), I18N.lang === 'de' ? 'Zunz' : 'JPS1985', 'Zunz'])) {
+      const segs = IL[name]?.[book]?.[chap + ':' + v]; if (!segs) continue;
+      const text = segs.filter(x => x[0].includes(i)).map(x => x[1]).join(' ').replace(/^[\s,.;:!?–—„“”"»«()\[\]]+|[\s,.;:!?–—„“”"»«()\[\]]+$/g, '');
+      if (text) return { name, text, lang: name === 'JPS1985' ? 'en' : 'de' };
+    }
+    return null;
   }
   const SYNTAX_ROLE = { s: 'Subjekt', v: 'Verb', o: 'Direktes Objekt', io: 'Indirektes Objekt', p: 'Prädikativ' };
   const mtWords = cell => [...cell.querySelectorAll('.w[data-m]')];
@@ -540,7 +568,7 @@ window.LibraryWordPopup = (() => {
     context: () => { const v = reader.view, c = apChap(v?.sections?.[v.idx]); return v?.group && /^\d+$/.test(c || '') ? { book: v.group.title, chap: c } : null; },
     westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(mtWords),
   }));
-  async function referentSection(w) {
+  async function referentsOf(w) {
     if (!window.LibraryReferents) return null;
     const cell = w.closest('.cell[data-mt="1"]'), row = w.closest('.row[data-l]');
     const view = reader.view, chap = apChap(view?.sections?.[view.idx]), verse = row && verseOf(row.dataset.l), book = view?.group?.title;
@@ -549,28 +577,49 @@ window.LibraryWordPopup = (() => {
     const R = window.LibraryReferents, D = await R.load(book); if (!D) return null;
     const list = R.at(D, chap, verse, index); if (!list.length) return null;
     if (!window.OSHB_LEMMAS) await window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null);
-    const section = document.createElement('section'); section.className = 'wcSec refSec';
-    section.innerHTML = `<h4>${esc(I18N.t('Bezug'))} <small>MACULA Hebrew</small></h4>`;
-    const word = { p: 'verweist auf', s: 'Subjekt:', n: 'genannt:' };
-    for (const [g, kind] of list) {
-      const l = R.label(D, g), n = R.members(D, chap, g).length;
-      const line = document.createElement('div'); line.className = 'refLine';
-      line.innerHTML = `<span class="muted">${esc(I18N.t(word[kind]))}</span> <bdi lang="he" dir="rtl">${esc(l.he)}</bdi>${l.gloss ? ' ' + esc(l.gloss) : ''} `;
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'refMarkBtn'; b.dataset.refGroup = g;
-      b.textContent = I18N.t(n === 1 ? '1 Stelle im Kapitel markieren' : '{} Stellen im Kapitel markieren', n);
+    return list.map(([g, kind]) => ({ g, kind, ...R.label(D, g), n: R.members(D, chap, g).length, book, chap }));
+  }
+  // Wer oder was ist gemeint? Subjekt des Verbs, Bezug eines Pronomens (MACULA) – je Bezug eine Zeile, dazu die Stelle des genannten Namens
+  function whoSection(w, refs, context, head) {
+    const KEY = { s: 'Wer?', p: 'Gemeint', n: 'Im Kapitel' }, bare = x => String(x || '').replace(/[^א-ת]/g, '');
+    const targets = (context?.roles || []).flatMap(x => x.referents.map(t => t)), section = document.createElement('div'); section.className = 'refSec';
+    const line = (key, l) => { const d = document.createElement('div'); d.className = 'wkv refLine'; d.innerHTML = `<span class="wk">${esc(I18N.t(key))}</span><div class="wv">${l ? `${l.gloss ? esc(l.gloss) + ' ' : ''}<bdi lang="he" dir="rtl">${esc(l.he)}</bdi> ` : ''}</div>`; section.append(d); return d.lastChild; };
+    let linked = false;
+    for (const l of refs || []) {
+      const v = line(KEY[l.kind], l.kind === 'n' && bare(l.he) === bare(head) ? null : l);
+      if (!linked && l.kind === 's') { targets.forEach(t => addSyntaxLink(v, context, t, true, true)); linked = targets.length > 0; }
+      if (l.n < 2 && l.kind === 'n') { v.parentElement.remove(); continue; }
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'refMarkBtn'; b.dataset.refGroup = l.g;
+      b.textContent = I18N.t('{}× markieren', l.n);
       b.title = I18N.t('Alle Wörter dieses Kapitels markieren, die dasselbe meinen: Name, Pronomen, Suffixe und Verbformen');
-      b.onclick = () => { refMarker().mark(book, chap, g); closeWpop(); };
-      line.appendChild(b); section.appendChild(line);
+      b.onclick = () => { refMarker().mark(l.book, l.chap, l.g); closeWpop(); };
+      v.append(' ', b);
     }
-    return section;
+    if (!linked && targets.length) { const v = line('Wer?', { he: targets[0].label }); targets.forEach(t => addSyntaxLink(v, context, t, true, true)); }
+    return section.childElementCount ? section : null;
+  }
+  // Satzrolle und Textart für „Mehr zur Grammatik“
+  function syntaxRows(context, verb) {
+    const out = [], make = (key, cls) => { const t = document.createElement('template'); t.innerHTML = row(esc(I18N.t(key)), '', cls); const n = t.content.firstChild; out.push(n); return n.lastChild; };
+    for (const { role, group } of context.roles) {
+      const others = group.filter(item => item.ref !== context.ref); if (role === 'v' && verb && !others.length) continue;
+      const v = make('Satzrolle', 'macula-roles'); v.textContent = I18N.t(SYNTAX_ROLE[role]); for (const target of others) addSyntaxLink(v, context, target, false);
+    }
+    if (context.bhsa) {
+      const { domain, depth, resumes, parent } = context.bhsa, labels = [{ N: 'Erzählung', D: 'Erläuterung des Erzählers', Q: 'Direkte Rede' }[domain], depth > 1 && 'Verschachtelte Rede', resumes && 'Wiederaufnahme'].filter(Boolean);
+      if (labels.length) { const v = make('Textart', 'bhsa-context'); v.textContent = labels.map(x => I18N.t(x)).join(' · ');
+        if (parent) { const b = document.createElement('button'); b.type = 'button'; b.textContent = parent.join(' '); b.addEventListener('click', () => jumpTo(parent.join(' '))); v.append(' ', b); } }
+    }
+    return out;
   }
 
-  function addSyntaxLink(line, context, target, referent) {
+  function addSyntaxLink(line, context, target, referent, short = false) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'macula-target';
     const label = referent ? I18N.t('Gemeintes Subjekt') + ' ' : '';
-    button.innerHTML = `${esc(label)}<bdi lang="he">${esc(target.label)}</bdi> <bdi>${esc(target.ref)}</bdi>`;
+    button.innerHTML = short ? `<bdi>${esc(I18N.lang === 'de' ? target.ref.replace(':', ',') : target.ref)}</bdi>` : `${esc(label)}<bdi lang="he">${esc(target.label)}</bdi> <bdi>${esc(target.ref)}</bdi>`;
+    if (short) button.title = label + target.label + ' ' + target.ref;
     if (referent) {
       const show = () => getHover?.()?.start(button, context.book + ' ' + target.ref, true, false,
         { exact: { ...target, rel: context.rel, document: reader.cache.get(context.rel) } });
@@ -617,26 +666,22 @@ window.LibraryWordPopup = (() => {
     if (!d) return;
     const LEM = window.OSHB_LEMMAS || {};
     w.classList.add('sel');
-    const rows = d.segs.map((s, i) => {
-      const lem = s.lemma && LEM[s.lemma] ? LEM[s.lemma] : null;
-      const parts = [`<b>${esc(s.pos)}</b>`];
-      if (s.stem) parts.push(`Stamm: <b>${esc(s.stem)}</b>`);
-      if (s.tense) parts.push(`Zeit/Form: <b>${esc(s.tense)}</b>`);
-      if (s.info) parts.push(esc(s.info));
-      let h = `<div class="wseg${i === d.main ? ' main' : ''}">`;
-      if (s.prefix) h += `<span class="wpre">${esc(s.prefix)}</span> `;
-      if (lem) h += `<span class="wlem" dir="rtl" lang="he">${esc(lem[0])}</span> <span class="muted">${esc(I18N.lang === 'de' && lem[2] ? lem[2] : lem[1])}</span><br>`;
-      return h + parts.join(' · ') + '</div>';
-    }).join('');
-    const mainSeg = d.segs[d.main], lem = mainSeg && mainSeg.lemma && LEM[mainSeg.lemma];
+    const mainSeg = d.segs[d.main], lem = mainSeg && mainSeg.lemma && LEM[mainSeg.lemma], span = x => `<span>${esc(x)}</span>`, gloss = lem ? (I18N.lang === 'de' && lem[2] ? lem[2] : lem[1]) : '';
+    const verb = !!mainSeg.stem, form = [verb ? '' : mainSeg.pos, mainSeg.stem, mainSeg.tense, mainSeg.info].filter(Boolean).map(span).join(' · ');
+    // Aufbau: Vorsilben und Suffixe; nur „und“ und Artikel stehen zugeklappt unter „Mehr zur Grammatik“
+    const affixes = d.segs.length > 1 || !lem, plain = lem && d.segs.every((x, i) => i === d.main || (x.prefix && /^(Konjunktion|Artikel)$/.test(x.pos)));
+    const build = affixes ? row(esc(I18N.t('Aufbau')), d.segs.map((x, i) => `<span class="wpart">${x.prefix ? `<span class="wpre2">${esc(x.prefix)}</span>${x.info ? ' ' + span(x.info) : ''}` : i === d.main && lem ? `<bdi class="wlem" lang="he">${esc(lem[0])}</bdi>` : [x.pos, x.info].filter(Boolean).map(span).join(' ')}</span>`).join(' + '), 'waufbau') : '';
     wpop = document.createElement('div');
     wpop.id = 'wpop';
-    wpop.innerHTML = `<div class="wtop"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span><button class="wx" title="Schließen">✕</button></div>${rows}${lem ? `<button class="wdict" data-q="${esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}${mainSeg && mainSeg.lemma ? `<button class="wforms wcard" data-he-lemma="${esc(mainSeg.lemma)}" title="Wortkarte: Wörterbücher, Verteilung und Formen dieses Wortes">Wortkarte</button><button class="wforms wtable" title="Alle im Tanach belegten Formen dieses Wortes als Tabelle">Alle Formen (Tabelle)</button>` : ''}`;
+    wpop.innerHTML = `<div class="wtop"><span class="wwh"><span dir="rtl" lang="he" class="wword">${esc(w.textContent)}</span></span><button class="wx" title="Schließen">✕</button></div><div class="whier">\u00a0</div><div class="wseg main">${lem ? row(esc(I18N.t('Grundform')), `<span class="wlem" dir="rtl" lang="he">${esc(lem[0])}</span> <span class="wgloss">${esc(gloss)}</span>`) : ''}${form && lem ? row(esc(I18N.t('Form')), form) : ''}${plain ? '' : build}</div>${lem ? `<button class="wdict" data-q="${esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}${mainSeg && mainSeg.lemma ? `<button class="wforms wcard" data-he-lemma="${esc(mainSeg.lemma)}" title="Wortkarte: Wörterbücher, Verteilung und Formen dieses Wortes">Wortkarte</button><button class="wforms wtable" title="Alle im Tanach belegten Formen dieses Wortes als Tabelle">Alle Formen (Tabelle)</button>` : ''}`;
     if (lem && window.__safranSearchForm) { // gleiche Form im Tanach suchen (Wortmerkmale)
       const b = document.createElement('button'); b.className = 'wsame'; b.textContent = I18N.t('Gleiche Form suchen'); b.title = I18N.t('Alle Stellen mit dieser Grundform und Bestimmung (Wortmerkmale)');
       b.onclick = () => { closeWpop(); window.__safranSearchForm({ lemma: lem[0], code: w.dataset.m }); };
-      (wpop.querySelector('.wcard') || wpop.querySelector('.wdict'))?.after(b);
+      wpop.append(b);
     }
+    dress(wpop);
+    wpop.insertAdjacentHTML('beforeend', more(plain ? build : ''));
+    const extra = wpop.querySelector('.wmore'), showMore = () => { extra.hidden = !extra.querySelector('.wkv'); }; showMore();
     if (mainSeg && mainSeg.lemma) loadForms().catch(() => {}); // Formen-Index schon laden, damit die Tabelle sofort da ist
     const wInfo = { lemma: mainSeg && mainSeg.lemma, word: w.textContent, m: w.dataset.m, l: w.dataset.l };
     { const row = w.closest('.row[data-l]'), view = reader.view, chap = apChap(view?.sections?.[view.idx]), verse = row && verseOf(row.dataset.l); // Stelle des Wortes, z. B. für die Person an dieser Stelle
@@ -652,33 +697,47 @@ window.LibraryWordPopup = (() => {
     document.body.appendChild(pop);
     wPhono(w, pop);
     place();
-    wInfo.syntax = syntaxContext(w);
-    wInfo.syntax?.then(context => {
-      if (!context || wpop !== pop || !w.isConnected) return;
-      pop.querySelector('.wtop').after(syntaxSection(context));
-      markSyntax(context, context.roles.flatMap(role => role.group.filter(item => item.ref === context.ref)));
+    const alive = () => wpop === pop && w.isConnected;
+    hereText(w).catch(() => null).then(x => {
+      if (!alive()) return; const here = pop.querySelector('.whier'), text = x?.text || gloss;
+      if (!text) { here.remove(); place(); return; }
+      here.textContent = text; if (x) { here.lang = x.lang; here.dir = 'ltr'; const vt = I18N.t({ JPS1985: 'JPS (1985)', BuberRosenzweig: 'Buber/Rosenzweig', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch' }[x.name] || x.name); here.title = I18N.t('Übersetzung an dieser Stelle: {}', vt); }
       place();
     });
-    // Artikel zu dieser Person, diesem Ort, dieser Sache nach dem gemeinsamen Register (Encyclopaedia Judaica, Hamburger, Krauss, Löw)
-    if (wInfo.lemma) window.LibraryRegister?.wordRow({ lemma: wInfo.lemma }, { before: closeWpop, max: 3 }).then(row => { if (!row || wpop !== pop || !w.isConnected) return; (pop.querySelector('.wsach') || pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop')).after(row); place(); });
-    // Sache: Kategorie (SDBH), bei Pflanzen Löw, Krauss' Fundstellen, Ort auf der Karte – Klick öffnet Liste, Steckbrief bzw. Karte
-    if (wInfo.lemma && window.LibraryThings?.sachInfo) window.LibraryThings.sachInfo(wInfo.lemma).then(info => {
-      if (!info || wpop !== pop || !w.isConnected) return;
-      const lemN = (window.OSHB_LEMMAS || {})[wInfo.lemma] || [], places = /^[A-ZÄÖÜ]/.test(lemN[1] || '') && window.__mapPlacesForHe ? window.__mapPlacesForHe(info.he).slice(0, 1) : [];
-      const parts = [];
-      if (info.cats.length) parts.push(info.cats.slice(0, 2).map(c => `<button type="button" class="wthing" data-code="${esc(c.code)}" title="${esc(I18N.t('Alle Wörter dieser Kategorie im Tanach'))}">${esc(c.top)}${c.fine ? ' › ' + esc(c.fine) : ''}</button>`).join(' '));
-      if (info.loew) parts.push(`<button type="button" class="wthref" data-sref="${esc(info.loew[0][1])}" title="${esc(info.loew[0][0])}">Löw</button>`);
-      if (info.krauss) parts.push(`<button type="button" class="wthref" data-sref="${esc(info.krauss[0][1])}" title="${esc(I18N.t('besprochen bei Krauss') + ': ' + info.krauss[0][0])}">Krauss</button>`);
-      if (places.length) parts.push(`<button type="button" class="wthpl" data-pl="${places[0]}">🗺 ${esc(I18N.t('Auf Karte zeigen'))}</button>`);
-      if (!parts.length) return;
-      const div = document.createElement('div'); div.className = 'wsach'; div.innerHTML = `<span class="muted">${esc(I18N.t('Sache'))}:</span> ` + parts.join(' · ');
-      div.addEventListener('click', ev => { const c = ev.target.closest('.wthing'), r = ev.target.closest('.wthref'), m = ev.target.closest('.wthpl');
-        if (c) { closeWpop(); openThings?.(c.dataset.code); } else if (r) { closeWpop(); jumpTo(r.dataset.sref); } else if (m) { closeWpop(); showPlace?.(+m.dataset.pl); } });
-      const after = pop.querySelector('.wseg:last-of-type') || pop.querySelector('.wtop'); after.after(div); place();
-    }).catch(() => {});
-    referentSection(w).then(section => {
-      if (!section || wpop !== pop || !w.isConnected) return;
-      (pop.querySelector('.macula-roles') || pop.querySelector('.wtop')).after(section); place();
+    wInfo.syntax = syntaxContext(w);
+    Promise.all([Promise.resolve(wInfo.syntax).catch(() => null), referentsOf(w).catch(() => null)]).then(([context, refs]) => {
+      if (!alive()) return;
+      const who = whoSection(w, refs, context, lem?.[0]); if (who) pop.querySelector('.wseg.main').append(who);
+      if (context) {
+        extra.append(...syntaxRows(context, verb));
+        markSyntax(context, context.roles.flatMap(role => role.group.filter(item => item.ref === context.ref)));
+      }
+      const src = [(context?.roles.length || refs?.length) && 'MACULA Hebrew', context?.bhsa && 'ETCBC BHSA'].filter(Boolean);
+      showMore(); if (src.length && !extra.hidden) { const p = document.createElement('p'); p.className = 'wsrc muted'; p.textContent = I18N.t('Daten: {}', src.join(', ')); extra.append(p); }
+      place();
+    });
+    // „Mehr dazu“: Artikel und Themen zu dieser Person, diesem Ort, dieser Sache (gemeinsames Register), Löw, Krauss und Karte; die Sachkategorie steht bei der Grammatik
+    if (wInfo.lemma) Promise.all([
+      Promise.resolve(window.LibraryRegister?.wordRow({ lemma: wInfo.lemma }, { before: closeWpop, max: 3 })).catch(() => null),
+      Promise.resolve(window.LibraryThings?.sachInfo?.(wInfo.lemma)).catch(() => null),
+    ]).then(([reg, info]) => {
+      if (!alive()) return;
+      const have = reg ? [...reg.querySelectorAll('.rgGo')].map(b => b.textContent) : [], out = [], put = (label, title, fn) => out.push([label, title, fn]);
+      if (info?.loew && !have.some(x => x.startsWith('Löw'))) put('Löw', info.loew[0][0], () => jumpTo(info.loew[0][1]));
+      if (info?.krauss && !have.some(x => x.startsWith('Krauss'))) put('Krauss', I18N.t('besprochen bei Krauss') + ': ' + info.krauss[0][0], () => jumpTo(info.krauss[0][1]));
+      const places = info && /^[A-ZÄÖÜ]/.test(lem?.[1] || '') && window.__mapPlacesForHe ? window.__mapPlacesForHe(info.he).slice(0, 1) : [];
+      if (places.length) put(I18N.t('Karte'), I18N.t('Auf Karte zeigen'), () => showPlace?.(places[0]));
+      if (reg || out.length) {
+        const t = document.createElement('template'); t.innerHTML = row(esc(I18N.t('Mehr dazu')), '', 'wmehr'); const v = t.content.firstChild.lastChild; if (reg) v.append(reg);
+        if (out.length) { const d = document.createElement('div'); d.className = 'rgRow wsach'; for (const [label, title, fn] of out) { const b = document.createElement('button'); b.type = 'button'; b.className = 'wthref'; b.textContent = label; b.title = title; b.onclick = () => { closeWpop(); fn(); }; d.append(b); } v.append(d); }
+        pop.querySelector('.wseg.main').append(t.content);
+      }
+      if (info?.cats.length) {
+        const t = document.createElement('template'); t.innerHTML = row(esc(I18N.t('Sache')), info.cats.slice(0, 2).map(c => `<button type="button" class="wthing" data-code="${esc(c.code)}" title="${esc(I18N.t('Alle Wörter dieser Kategorie im Tanach'))}">${esc(c.top)}${c.fine ? ' › ' + esc(c.fine) : ''}</button>`).join(' '));
+        t.content.firstChild.addEventListener('click', ev => { const c = ev.target.closest('.wthing'); if (c) { closeWpop(); openThings?.(c.dataset.code); } });
+        extra.querySelector('summary').after(t.content); showMore();
+      }
+      place();
     });
     wpop.ondblclick = ev => { // Doppelklick auf ein Wort im Popup schlägt es im Wörterbuch nach (das Lemma als Ganzes mit seinen Zeichen)
       if (ev.target.closest('button')) return;
@@ -725,5 +784,5 @@ window.LibraryWordPopup = (() => {
 
     return { decorateTargumJonathan, targumInterlinearWords, tjVerse: async (title, ch, v) => { const D = TJ_BOOKS.has(title) ? await loadTj(title) : null, x = D?.V[ch - 1]?.[v - 1]; return x ? x.split(' ').map(w => w.split('+').map(p => { const [len, lex] = p.split('/').map(Number); return [len, TJ.lexId(D.L[lex])]; })) : null; }, syntaxSection, openPreferred, openQumranWord(w) { gTok++; closeWpop(); return showQumranWord(w); }, openGreekApparatus(w,source) { return showGreekWord(w,w,null,source); }, openSyriacApparatus(w,source) { return showSyriacWord(w,source); }, openSamaritanWord(w) { gTok++; closeWpop(); return showSamaritanWord(w); }, close: closeWpop, loadGM, greekWordAt, decorateBavliReader, openBavliAnchor };
   }
-  return { create };
+  return { create, dress, row, more };
 })();
