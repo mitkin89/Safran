@@ -456,6 +456,12 @@ window.LibraryLinks = (() => {
     // Wortkarte: in der Vorschau das Wort markieren – im Hebräischen (Westminster, über das Lemma) und, wo die Fassung wortgenau
     // zugeordnet ist (interlin.js), die zugehörigen deutschen Wörter
     const pvLemOk = (dl, lem) => String(dl || '').split('/').some(x => { x = x.trim(); return x === lem || (/^\d+$/.test(lem) && x.replace(/\D.*$/, '') === lem); });
+    // JPS (1985) hat eine eigene Zuordnung (jps-il/<Buch>.js), die Nummern sind dieselben
+    const pvJps = async (box, ref, m, set) => {
+      const X = window.LibraryInterlinear, l = [...box.querySelectorAll('.pvp[data-vt]')].filter(p => X.JPS_VT.test(p.dataset.vt)); if (!l.length) return;
+      const segs = (await X.loadJps(m[1]))?.[m[2] + ':' + m[3]]; if (!segs || !box.isConnected || hovRef !== ref) return;
+      for (const p of l) { const d = p.firstElementChild; if (!d || p.children.length !== 1) continue; d.classList.add('txt'); host.ilTagCell(p, segs, true); p.querySelectorAll('.ilx').forEach(x => { if (x.dataset.ix.split(',').some(i => set.has(+i))) x.classList.add('pvhl'); }); }
+    };
     const pvMark = (box, ref, lem, pick) => {
       const m = /^(.*) (\d+):(\d+)$/.exec(ref), parts = [...box.querySelectorAll('.pvp')];
       const he = parts.find(p => p.dataset.he && p.querySelector('.w')) || parts.find(p => p.dataset.he); if (!he) return;
@@ -478,6 +484,7 @@ window.LibraryLinks = (() => {
           d.textContent = ''; segs.forEach(([idx, w], k) => { if (k) d.append(' '); const sp = document.createElement('span'); sp.textContent = w; if (idx.some(i => set.has(i))) sp.className = 'pvhl'; d.append(sp); });
         });
       }, () => {});
+      pvJps(box, ref, m, set);
       host.loadIL(host.ilBooksOf([ref])).then(IL => {
         if (!IL || !box.isConnected || hovRef !== ref) return;
         parts.filter(p => !p.dataset.he).forEach(p => {
@@ -520,6 +527,7 @@ window.LibraryLinks = (() => {
         }
       }
       if (!set.size) return;
+      pvJps(box, ref, m, set);
       for (const p of box.querySelectorAll('.pvp[data-vt]')) {
         const nm = host.ilName(p.dataset.vt), segs = nm && IL[nm] && IL[nm][m[1]] && IL[nm][m[1]][m[2] + ':' + m[3]];
         if (!segs) continue;

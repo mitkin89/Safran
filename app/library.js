@@ -807,7 +807,7 @@
     const linked = d.entry.kind === 'he' && /Tanakh/.test((d.entry.categories || []).join()) ? inline : window.AutoRef.link(inline, { last: '', trad: versOf(d, 'cites'), note: versNoteText, work: d.entry.title, home: /^Urim /.test(d.entry.title) && view && view.sections && view.sections[view.idx] && Number.isInteger(view.sections[view.idx].path?.[0]) ? `${d.entry.title} ${view.sections[view.idx].path[0] + 1}` : '' }); // Stellenangaben im Text anklickbar (nicht im Bibeltext selbst); andere Zählung wird umgerechnet
     const processed=isMt?stripHe(displayUI.mtHtml(linked,d.entry.title,verse)):/^Urim /.test(d.entry.title)&&window.UrimQuellen?window.UrimQuellen.mark(linked,window.UrimQuellen.bookOf(d.entry.title)):linked; // Urim: Namen der Ausleger mit Werk beim Überfahren (urim-quellen.js)
     const gm = d.entry.language === 'Greek' ? ` data-gt="${esc(d.entry.title)}" data-gv="${esc(d.entry.versionTitle || d.versionTitle || '')}"` : ''; // Septuaginta: Titel und Fassung für die Wort-Bestimmung (lxx-morph.js)
-    const vt = (d.entry.kind === 'de' || /^Targum .*\(ETCBC/.test(d.entry.versionTitle || '')) && /^own\//.test(d.entry.rel || '') ? ` data-vt="${esc(d.entry.versionTitle || '')}"` : ''; // eigene Übersetzung: für die Wort-Zuordnung (interlin.js)
+    const vt = window.LibraryInterlinear.JPS_VT.test(d.entry.versionTitle || '') || (d.entry.kind === 'de' || /^Targum .*\(ETCBC/.test(d.entry.versionTitle || '')) && /^own\//.test(d.entry.rel || '') ? ` data-vt="${esc(d.entry.versionTitle || '')}"` : ''; // eigene Übersetzung: für die Wort-Zuordnung (interlin.js)
     const bv = d.entry.title === 'Berakhot' && d.entry.kind === 'he' ? ' data-bavli="1"' : '';
     const mh = window.LibraryMishnahMorph?.supports(d.entry.title,d.entry.versionTitle || d.versionTitle) ? ' data-mishnah-morph="1"' : '';
     return `<div class="cell" data-k="${d.entry.kind}"${isMt?' data-mt="1"':''}${d.entry.language==='Syriac'?' data-syriac="1" lang="syr"':''} data-rel="${esc(d.entry.rel || '')}"${gm}${vt}${bv}${mh} dir="${rtl ? 'rtl' : 'ltr'}"><div class="txt">${hit ? markHits(processed, hit) : processed}</div></div>`;
@@ -1166,7 +1166,7 @@
     stripHe: t => { try { return displayUI.stripHe(t); } catch { return t; } },
   });
   function ilRefresh() { return interlinearUI.refresh(); }
-  function ilTagCell(cell, segments) { return interlinearUI.tagCell(cell, segments); }
+  function ilTagCell(cell, segments, jps) { return interlinearUI.tagCell(cell, segments, jps); }
   // Die Kapitel-Auswahl ist nur so breit wie der gewählte Eintrag
   let fitSpan = null;
   function fitSection() {
@@ -1208,7 +1208,7 @@
   });
 
   // Wörterbuch-Fußnoten: Klick auf das Zeichen öffnet/schließt die Fußnote
-  $('#dictOut').addEventListener('click', e => {
+  for (const box of [$('#dictOut'), $('#wcDict'), $('#wcBody')]) box.addEventListener('click', e => { // auch in den Wörterbuchartikeln der Wortkarte
     const sup = e.target.closest('sup.dfn');
     if (!sup) return;
     const note = sup.nextElementSibling && sup.nextElementSibling.classList.contains('dnote') ? sup.nextElementSibling : null;
@@ -1224,7 +1224,7 @@
     loadForms: (...args) => wordCardsUI.loadForms(...args), openSForms: (...args) => wordCardsUI.openSForms(...args), openForms: (...args) => wordCardsUI.openForms(...args), openGForms: (...args) => wordCardsUI.openGForms(...args), openTForms: (...args) => wordCardsUI.openTForms(...args),
     gSearchAll: (...args) => wordCardsUI.gSearchAll(...args), jumpTo,
     getHover: () => linksUI.hovApi, jumpSyntax,
-    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(ilName).filter(Boolean),
+    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(v => window.LibraryInterlinear.JPS_VT.test(v) ? 'JPS1985' : ilName(v)).filter(Boolean),
     openThings: code => apThingsOpen(code),
     showPlace: i => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); },
   });
@@ -1366,7 +1366,7 @@
   let noteMode = 'click';
   try { noteMode = localStorage.getItem('noteMode') || 'click'; } catch { /* egal */ }
   if (!['click', 'all', 'off'].includes(noteMode)) noteMode = 'click';
-  const applyNoteMode = () => { $('#rOut').dataset.notes = noteMode; $('#dictOut').dataset.notes = noteMode; $('#cmtBody').dataset.notes = noteMode; if ($('#dictNoteMode')) $('#dictNoteMode').value = noteMode; $('#noteMode').value = noteMode; try { localStorage.setItem('noteMode', noteMode); } catch { /* egal */ } };
+  const applyNoteMode = () => { $('#rOut').dataset.notes = noteMode; $('#dictOut').dataset.notes = noteMode; $('#cmtBody').dataset.notes = noteMode; $('#wcDict').dataset.notes = noteMode; $('#wcBody').dataset.notes = noteMode; if ($('#dictNoteMode')) $('#dictNoteMode').value = noteMode; $('#noteMode').value = noteMode; try { localStorage.setItem('noteMode', noteMode); } catch { /* egal */ } };
   $('#noteMode').onchange = () => { noteMode = $('#noteMode').value; applyNoteMode(); };
   if ($('#dictNoteMode')) $('#dictNoteMode').onchange = () => { noteMode = $('#dictNoteMode').value; applyNoteMode(); };
   applyNoteMode();
@@ -4128,6 +4128,37 @@
     const top = $('#stick') ? $('#stick').getBoundingClientRect().bottom : 0; // sonst die erste Zeile, die ganz zu sehen ist
     return rows.find(r => rowVerse(r.dataset.l) != null && r.getBoundingClientRect().top >= top - 4 && onScreen(r)) || readingRow(rows.filter(x => rowVerse(x.dataset.l) != null)) || rows[0];
   }
+  // Beim Wechsel zum nächsten Vers oder Kapitel bleibt das Fach stehen, das gerade gelesen wird (z. B. „Halacha“). Weil sich die Fächer nach und
+  // nach füllen, wird es so lange nachgeführt, bis der Nutzer selbst im Überblick scrollt oder klickt.
+  let apPin=null;
+  const apPinTop=box=>box.getBoundingClientRect().top-$('#allPanel').getBoundingClientRect().top;
+  const apPinHead=()=>$('#allPanel .lhead').offsetHeight;
+  const apPinRoom=to=>{const p=$('#allPanel'),b=$('#apBody');b.style.minHeight=Math.max(0,Math.ceil(to+p.clientHeight-(apPinTop(b)+p.scrollTop)))+'px';}; // genug Platz darunter, auch wenn die Stelle weniger bietet
+  function apPinTake(){ // vor dem Neuaufbau: welches Fach steht oben? (noch gehaltenes Fach behalten, auch wenn es beim letzten Vers fehlte)
+    const panel=$('#allPanel');
+    if(!panel.getClientRects().length){apPinDrop();return false;}
+    if(apPin&&Math.abs(panel.scrollTop-apPin.last)>2)apPinDrop();
+    if(!apPin&&panel.scrollTop>4){
+      // das Fach, dessen Überschrift in der oberen Hälfte steht; sonst das, das man gerade mitten im Text liest
+      const line=apPinHead(),shown=$$('#apBody .apBox').filter(x=>!x.hidden&&apPinTop(x)+x.offsetHeight>line+4);
+      const box=shown.find(x=>{const t=apPinTop(x);return t>=line-8&&t<line+(panel.clientHeight-line)/2;})||shown[0];
+      if(box)apPin={b:box.dataset.b,off:apPinTop(box),last:panel.scrollTop};
+    }
+    if(apPin){panel.style.overflowAnchor='none';apPinRoom(apPin.last);}else $('#apBody').style.minHeight='';
+    return true;
+  }
+  function apPinHold(){
+    if(!apPin)return;const panel=$('#allPanel');if(!panel.getClientRects().length)return;
+    const all=$$('#apBody .apBox'),at=all.findIndex(x=>x.dataset.b===apPin.b);if(at<0)return;
+    const box=all.slice(at).find(x=>!x.hidden)||all.slice(0,at).reverse().find(x=>!x.hidden);if(!box)return;
+    const head=apPinHead(),h=box.offsetHeight;
+    // fehlt das Fach hier oder ist es kürzer als zuvor: das nächste bzw. sein Anfang unter der Kopfzeile
+    const off=box.dataset.b!==apPin.b?Math.max(apPin.off,head):apPin.off+h>head+40?apPin.off:head;
+    const to=Math.max(0,panel.scrollTop+apPinTop(box)-off);apPinRoom(to);panel.scrollTop=to;apPin.last=panel.scrollTop;
+  }
+  function apPinDrop(){apPin=null;$('#allPanel').style.overflowAnchor='';}
+  for(const ev of ['wheel','touchmove','pointerdown','keydown'])$('#allPanel').addEventListener(ev,apPinDrop,{passive:true});
+  new ResizeObserver(()=>{if(!apPin)return;if(Math.abs($('#allPanel').scrollTop-apPin.last)>2){apPinDrop();return;}apPinHold();}).observe($('#apBody'));
   const apStates=new Map();
   function apRemember(){
     if(!AP.key||!$('#apBody .apScope')||!$('#allPanel').getClientRects().length)return;
@@ -4144,7 +4175,7 @@
       const profile=pane.querySelector('.apProfile');if(profile)profile.scrollLeft=s.profile;
     }
     if(state.scope)$('#apBody .apScopeSw button[data-scope="'+state.scope+'"]')?.click();
-    const key=AP.key,token=AP.token;requestAnimationFrame(()=>{if(key===AP.key&&token===AP.token)$('#allPanel').scrollTop=state.scroll;});
+    const key=AP.key,token=AP.token;requestAnimationFrame(()=>{if(key===AP.key&&token===AP.token){if(AP.stay)apPinHold();else $('#allPanel').scrollTop=state.scroll;}});
   }
   function apToggle(force, label, restore) {
     apRemember();const wasOpen=AP.open;
@@ -4572,7 +4603,7 @@
   }
   function apRender() {
     if (!AP.open) return;
-    apRemember();
+    apRemember(); AP.stay = apPinTake() && !!$('#apBody .apBox'); // war schon offen: Ansicht beibehalten
     const P = window.Passage, token = ++AP.token, body = $('#apBody'), nav = $('#apNav');
     const blank = msg => { $('#apTitle').textContent = I18N.t('Alles zu dieser Stelle'); nav.innerHTML = ''; body.innerHTML = `<p class="muted">${esc(I18N.t(msg))}</p>`; AP.key = ''; };
     if (!view || !view.group || view.sres || !view.sections) return blank('Öffne ein Buch und klicke links auf eine Versnummer.');
@@ -4687,7 +4718,7 @@
     }).join('') + (whole ? `<p class="muted apMode">${esc(I18N.t(page ? 'Ganze Seite – ein Klick auf eine Segmentnummer zeigt nur dieses Segment.' : 'Ganzes Kapitel – ein Klick auf eine Versnummer zeigt nur diesen Vers.'))}</p>` : '') + `<p id="apNone" class="muted" hidden>${esc(I18N.t('Zu dieser Stelle ist nichts verzeichnet.'))}</p>`
       + (linksUI.linksReady ? '' : `<p class="muted apHint">${esc(I18N.t('Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.'))}</p>`);
     $('#apNone').hidden = $$('#apBody .apBox').some(x => !x.hidden);
-    $('#allPanel').scrollTop = keep;
+    if (apPin) apPinHold(); else $('#allPanel').scrollTop = keep;
     if (wait.sages) apSages(token, whole ? $$('#rOut .row[data-l]') : [row]);
     apSnips(token, title, chap, whole ? null : v); // bei Werken, die die Stelle nur anführen: der Satz, in dem sie angeführt wird
     // ----- Statistik des Kapitels (und, bei angeklicktem Vers, des Verses): Leitwörter, Vokabeln, Verben, Namen -----

@@ -11,6 +11,19 @@ window.LibraryInterlinear = (() => {
     const ls = l.split('/'), i = ls.findIndex(x => /^\d/.test(x)); if (i < 0) return null;
     return /^[NVA]/.test((m.replace(/^[HA]/, '').split('/')[i] || '')) ? 'w:' + ls[i] : null;
   }
+  // JPS (1985): die Zuordnung nennt nur die Wörter, ohne Satzzeichen. Der Reihe nach im Verstext suchen; Ergebnis [[Anfang, Ende, Nummern]]
+  // oder null, wenn weniger als neun von zehn Wörtern zu finden sind (dann steht dort eine andere Fassung). Nachbarn mit demselben Wort zusammen.
+  function jpsHits(full, segs) {
+    const text = full.replace(/[’‘]/g, "'").replace(/[“”]/g, '"'), out = []; let pos = 0, da = 0, alle = 0;
+    for (const [idx, t] of segs) {
+      const w = String(t).replace(/[’‘]/g, "'").replace(/[“”]/g, '"').trim(); if (!w) continue; alle++;
+      const re = new RegExp((/^\p{L}/u.test(w) ? '(?<!\\p{L})' : '') + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+') + (/\p{L}$/u.test(w) ? '(?!\\p{L})' : ''), 'giu'); re.lastIndex = pos;
+      const m = re.exec(text); if (!m || m.index - pos > 40) continue;
+      da++; pos = m.index + m[0].length; if (!idx.length) continue;
+      const o = out[out.length - 1]; if (o && o[2].join() === idx.join() && /^\s*$/.test(text.slice(o[1], m.index))) o[1] = pos; else out.push([m.index, pos, idx]);
+    }
+    return alle && da >= alle * 0.9 ? out : null;
+  }
   function create({ $, $$, esc, cache, getView, portraitOf, consOf, apChap, verseOf, openSamaritan, tgWords = () => {}, openGreek, sources, afterRefresh, mishnah, bavli, stripHe, rabbinicLemma = () => [], lemmaTotal = async () => null }) {
     const O = window.offline;
     const { loadIL, resetPrivateIL, IL_TG, IL_QK, ilName,
@@ -111,16 +124,17 @@ window.LibraryInterlinear = (() => {
     // ---------- Wörter über alle geöffneten Versionen verbinden ----------
     // In den deutschen Spalten (Zunz, Breuer …) sind die Wortgruppen nach der Zuordnung in interlin.js anklickbar (.ilx, data-ix = Nummern der Westminster-Wörter).
     // Ein Klick auf eine solche Gruppe, auf ein Westminster-Wort oder auf ein Septuaginta-Wort lässt in allen geöffneten Versionen die zugehörigen Wörter leuchten.
-    function ilTagCell(cell, segs) {
+    function ilTagCell(cell, segs, jps = false) {
       const txt = cell.querySelector('.txt'); if (!txt || txt.dataset.ilx) return;
       const nodes = [], tw = document.createTreeWalker(txt, NodeFilter.SHOW_TEXT);
       for (let nd; (nd = tw.nextNode()); ) if (!nd.parentElement.closest('.note, sup')) nodes.push(nd);
-      let full = '', starts = nodes.map(nd => { const p = full.length; full += nd.data; return p; });
+      const br = nd => { let x = nd; while (x !== txt && !x.previousSibling) x = x.parentNode; return x !== txt && x.previousSibling?.nodeName === 'BR'; }; // JPS: „paths<br>as“ sind zwei Wörter
+      let full = '', starts = nodes.map(nd => { if (jps && br(nd)) full += '\n'; const p = full.length; full += nd.data; return p; });
       const space = s => String(s).replace(/\s+/g, ' ').trim();
-      if (space(full) !== space(segs.map(([, text]) => text).join(' '))) return;
+      const lose = jps ? jpsHits(full, segs) : null; if (jps ? !lose : space(full) !== space(segs.map(([, text]) => text).join(' '))) return;
       txt.dataset.ilx = '1';
-      const hits = []; let pos = 0;
-      for (const [idx, t] of segs) {
+      const hits = lose || []; let pos = 0;
+      if (!lose) for (const [idx, t] of segs) {
         const w = t.trim(); if (!w) continue;
         const re = new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+'), 'g'); re.lastIndex = pos;
         const m = re.exec(full); if (!m || m.index - pos > 80) continue;
@@ -362,6 +376,7 @@ window.LibraryInterlinear = (() => {
       const qHas = !!(QIL && QIL[title] && c0 && Object.keys(QIL[title]).some(k => k.startsWith(c0 + ':')));
       const sourceChecks = await ilSourceChecks(names, title);
       const jps = await selectedJps(ilPick, sourceChecks, title);
+      const jpsText = sourceChecks.checked.has('JPS1985') && $('#rOut .cell[data-vt^="Tanakh"]') ? await window.LibraryInterlinear.loadJps(title) : null; // JPS als Spalte: Wörter anklickbar, auch ohne Interlinear
       const smr = await smrPrepare(getView());
       const ps = await psPrepare(getView());
       const al = await alPrepare(getView());
@@ -397,6 +412,7 @@ window.LibraryInterlinear = (() => {
           }
         }
         row.querySelectorAll('.cell[data-vt]').forEach(cell => {
+          if (jpsText && window.LibraryInterlinear.JPS_VT.test(cell.dataset.vt)) { const segs = jpsText[chap + ':' + v]; if (segs) ilTagCell(cell, segs, true); return; }
           const nm = ilName(cell.dataset.vt); if (!nm || (!IL_TG[nm] && !sourceChecks.checked.has(nm))) return;
           const segs = IL_TG[nm] ? tgSegs(TG, nm, title, chap, v, (cell.querySelector('.txt') || cell).textContent) : ALL && ALL[nm] && ALL[nm][title] && ALL[nm][title][chap + ':' + v];
           if (segs) ilTagCell(cell, segs);
@@ -472,5 +488,7 @@ window.LibraryInterlinear = (() => {
     }
     return { refresh: ilRefresh, tagCell: ilTagCell, exportRenderer, get selectedSources(){return ilPick.filter(n=>ilAvail.includes(n));}, get availableSources(){return ilAvail;} };
   }
-  return { create, lemmaKey };
+  const JPS_VT = /^Tanakh:? The Holy Scriptures,? published by JPS/;
+  const loadJps = book => window.loadScript('jps-il/' + book.replace(/ /g, '_') + '.js', () => window.JPS_INTERLINEAR?.[book]).then(() => window.JPS_INTERLINEAR?.[book] || null, () => null);
+  return { create, lemmaKey, jpsHits, JPS_VT, loadJps };
 })();

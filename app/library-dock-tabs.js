@@ -66,7 +66,7 @@ function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=
  }
  function activate(key,goingBack=false){
   if(!panels[key]||!usable(key))return false;
-  const before=preferred,shown=visible();shown.forEach(remember);
+  const before=preferred,shown=visible(),keepsOwn=key==='all'&&shown.includes(key);shown.forEach(remember); // offener Überblick: hält beim Verswechsel selbst das gelesene Fach fest
   switching=true;
   try{
    if(before&&before!==key&&!goingBack&&history.at(-1)!==before)history.push(before);
@@ -77,7 +77,7 @@ function create({$,panels,pins,open,automatic,activePair,afterOpen,available=()=
    for(const k of shown)if(k!==key&&!paired(key,k))$(panels[k][1]).click();
    afterOpen(key);sync(key);
   }finally{switching=false;}
-  requestAnimationFrame(()=>{for(const [el,t,l]of scrolls.get(key)||[])if(el.isConnected){el.scrollTop=t;el.scrollLeft=l;}schedule();});return true;
+  requestAnimationFrame(()=>{if(!keepsOwn)for(const [el,t,l]of scrolls.get(key)||[])if(el.isConnected){el.scrollTop=t;el.scrollLeft=l;}schedule();});return true;
  }
  function goBack(){while(history.length){const k=history.pop();if(k!==preferred&&usable(k)){activate(k,true);return;}}sync();}
  back.onclick=goBack;

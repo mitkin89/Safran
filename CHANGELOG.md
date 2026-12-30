@@ -3,8 +3,12 @@
 ### Unreleased
 
 - **Map, the march on Jerusalem:** a new theme sheet follows Isa 10:28–32 village by village. Theme sheets can now also be opened from the map while reading their chapter (1 Kgs 4, Judg 1, 1 Kgs 14, Isa 10). Migron of Isa 10:28 now lies north of Michmash (Tell el-Askar), as the text requires.
+- **Word card, dictionary articles:** the footnotes in Hamburger and other works now fold in and out as in the dictionary window and follow the same setting (click, all, off); before, they stood open in the running text.
 - **Map, tribal areas:** from the entry into the land to the last judges, ⏳ Time on the map now shows the areas of the tribes after Josh 13–19, with Simeon inside Judah, Manasseh on both sides of the Jordan and the later Dan in the north. Each name in the legend opens its passage.
+- **Word card, distribution:** the label above the highest bar no longer collides with its number or gets cut off at the edge; with “per 1000 words” it moves to the right book.
+- **JPS 1985, matching words:** the word you looked up is now highlighted in the JPS translation too, in the verse preview and in the reading window, as it already was in Zunz and other German versions.
 - **Timeline, horizontal:** on wide screens a button (↔) lays the timeline on its side: the years run from left to right, with kings, prophets, powers and finds as rows above the events. The mouse wheel moves through time; the choice is remembered.
+- **“At this passage”:** when you go to the next verse or chapter, the panel stays at the section you are reading (such as Halakhah) instead of jumping to the top.
 - **Map, theme sheets:** in the timeline on the map, Solomon now offers his twelve districts (1 Kgs 4), the entry into the land the cities Israel did not conquer (Judg 1), and Shishak the places of his list at Karnak. Each group has its own colour and leads to its verse.
 - **Map, realms of the time (first stage):** with ⏳ Time the map now shows the realm of David and Solomon: the core land, the lands under governors, tributary and friendly states, and the Philistines, each in its own colour, with a short explanation, the scholarly dispute and the sources. The territories can be hidden and shown as a whole.
 - **Timeline on the map:** the button for the vertical list (◨) is now also there while the map is in the side panel; it enlarges the map at the same time.
