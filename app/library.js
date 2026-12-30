@@ -807,7 +807,7 @@
     const linked = d.entry.kind === 'he' && /Tanakh/.test((d.entry.categories || []).join()) ? inline : window.AutoRef.link(inline, { last: '', trad: versOf(d, 'cites'), note: versNoteText, work: d.entry.title, home: /^Urim /.test(d.entry.title) && view && view.sections && view.sections[view.idx] && Number.isInteger(view.sections[view.idx].path?.[0]) ? `${d.entry.title} ${view.sections[view.idx].path[0] + 1}` : '' }); // Stellenangaben im Text anklickbar (nicht im Bibeltext selbst); andere Zählung wird umgerechnet
     const processed=isMt?stripHe(displayUI.mtHtml(linked,d.entry.title,verse)):/^Urim /.test(d.entry.title)&&window.UrimQuellen?window.UrimQuellen.mark(linked,window.UrimQuellen.bookOf(d.entry.title)):linked; // Urim: Namen der Ausleger mit Werk beim Überfahren (urim-quellen.js)
     const gm = d.entry.language === 'Greek' ? ` data-gt="${esc(d.entry.title)}" data-gv="${esc(d.entry.versionTitle || d.versionTitle || '')}"` : ''; // Septuaginta: Titel und Fassung für die Wort-Bestimmung (lxx-morph.js)
-    const vt = (d.entry.kind === 'de' || /^Targum .*\(ETCBC/.test(d.entry.versionTitle || '')) && /^own\//.test(d.entry.rel || '') ? ` data-vt="${esc(d.entry.versionTitle || '')}"` : ''; // eigene Übersetzung: für die Wort-Zuordnung (interlin.js)
+    const vt = window.LibraryInterlinear.JPS_VT.test(d.entry.versionTitle || '') || (d.entry.kind === 'de' || /^Targum .*\(ETCBC/.test(d.entry.versionTitle || '')) && /^own\//.test(d.entry.rel || '') ? ` data-vt="${esc(d.entry.versionTitle || '')}"` : ''; // eigene Übersetzung: für die Wort-Zuordnung (interlin.js)
     const bv = d.entry.title === 'Berakhot' && d.entry.kind === 'he' ? ' data-bavli="1"' : '';
     const mh = window.LibraryMishnahMorph?.supports(d.entry.title,d.entry.versionTitle || d.versionTitle) ? ' data-mishnah-morph="1"' : '';
     return `<div class="cell" data-k="${d.entry.kind}"${isMt?' data-mt="1"':''}${d.entry.language==='Syriac'?' data-syriac="1" lang="syr"':''} data-rel="${esc(d.entry.rel || '')}"${gm}${vt}${bv}${mh} dir="${rtl ? 'rtl' : 'ltr'}"><div class="txt">${hit ? markHits(processed, hit) : processed}</div></div>`;
@@ -1166,7 +1166,7 @@
     stripHe: t => { try { return displayUI.stripHe(t); } catch { return t; } },
   });
   function ilRefresh() { return interlinearUI.refresh(); }
-  function ilTagCell(cell, segments) { return interlinearUI.tagCell(cell, segments); }
+  function ilTagCell(cell, segments, jps) { return interlinearUI.tagCell(cell, segments, jps); }
   // Die Kapitel-Auswahl ist nur so breit wie der gewählte Eintrag
   let fitSpan = null;
   function fitSection() {
@@ -1224,7 +1224,7 @@
     loadForms: (...args) => wordCardsUI.loadForms(...args), openSForms: (...args) => wordCardsUI.openSForms(...args), openForms: (...args) => wordCardsUI.openForms(...args), openGForms: (...args) => wordCardsUI.openGForms(...args), openTForms: (...args) => wordCardsUI.openTForms(...args),
     gSearchAll: (...args) => wordCardsUI.gSearchAll(...args), jumpTo,
     getHover: () => linksUI.hovApi, jumpSyntax,
-    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(ilName).filter(Boolean),
+    renderings: () => window.WordTranslation.order(shownTranslations(), window.WordTranslation.read(localStorage), I18N.lang, disp.pvDe === '*' ? '' : disp.pvDe || 'Zunz').map(v => window.LibraryInterlinear.JPS_VT.test(v) ? 'JPS1985' : ilName(v)).filter(Boolean),
     openThings: code => apThingsOpen(code),
     showPlace: i => { if (!mapUI.BM) return; if ($('#mapPanel').hidden) mapUI.mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapUI.mapSelect(i, true))); },
   });

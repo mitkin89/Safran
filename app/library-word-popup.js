@@ -491,7 +491,7 @@ window.LibraryWordPopup = (() => {
     const box = w.closest('[data-vt]') || cell; if (box.dataset.vt && !/^Westminster/.test(box.dataset.vt)) return null;
     const i = [...box.querySelectorAll('.w[data-m]')].indexOf(w) + 1, IL = i > 0 && await loadIL([book]); if (!IL) return null;
     for (const name of new Set([...renderings(), I18N.lang === 'de' ? 'Zunz' : 'JPS1985', 'Zunz'])) {
-      const segs = IL[name]?.[book]?.[chap + ':' + v]; if (!segs) continue;
+      const segs = (name === 'JPS1985' ? await window.LibraryInterlinear.loadJps(book) : IL[name]?.[book])?.[chap + ':' + v]; if (!segs) continue;
       const text = segs.filter(x => x[0].includes(i)).map(x => x[1]).join(' ').replace(/^[\s,.;:!?–—„“”"»«()\[\]]+|[\s,.;:!?–—„“”"»«()\[\]]+$/g, '');
       if (text) return { name, text, lang: name === 'JPS1985' ? 'en' : 'de' };
     }

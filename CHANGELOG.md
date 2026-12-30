@@ -4,6 +4,7 @@
 
 - **Word card, dictionary articles:** the footnotes in Hamburger and other works now fold in and out as in the dictionary window and follow the same setting (click, all, off); before, they stood open in the running text.
 - **Map, tribal areas:** from the entry into the land to the last judges, ⏳ Time on the map now shows the areas of the tribes after Josh 13–19, with Simeon inside Judah, Manasseh on both sides of the Jordan and the later Dan in the north. Each name in the legend opens its passage.
+- **JPS 1985, matching words:** the word you looked up is now highlighted in the JPS translation too, in the verse preview and in the reading window, as it already was in Zunz and other German versions.
 - **Timeline, horizontal:** on wide screens a button (↔) lays the timeline on its side: the years run from left to right, with kings, prophets, powers and finds as rows above the events. The mouse wheel moves through time; the choice is remembered.
 - **“At this passage”:** when you go to the next verse or chapter, the panel stays at the section you are reading (such as Halakhah) instead of jumping to the top.
 - **Map, theme sheets:** in the timeline on the map, Solomon now offers his twelve districts (1 Kgs 4), the entry into the land the cities Israel did not conquer (Judg 1), and Shishak the places of his list at Karnak. Each group has its own colour and leads to its verse.
