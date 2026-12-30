@@ -23,6 +23,10 @@ function packFinds(list, y, size, cols) {
   const end = Array(cols).fill(-size / 2);
   return list.slice().sort((a, b) => b[2] - a[2]).map(it => { const at = y(it[2]) - size / 2, c = end.reduce((m, e, i) => Math.max(at, e) < Math.max(at, end[m]) ? i : m, 0), top = Math.max(at, end[c]); end[c] = top + size + 3; return { it, c, top }; });
 }
+// Waagerechte Ansicht: jeder Eintrag [x, belegt bis] bekommt die erste freie Zeile; belegt reicht so weit wie der Text, der über einen kurzen Balken hinausläuft
+function packRows(list, gap = 4) {
+  const end = []; return list.map(o => { let z = end.findIndex(e => e + gap <= o.a); if (z < 0) z = end.push(0) - 1; end[z] = o.z; return { ...o, row: z }; }).map((o, _, l) => ({ ...o, rows: Math.max(1, end.length) }));
+}
 // Eintrag, der am besten zum offenen Kapitel passt: derselbe Abschnitt, sonst der letzte davor im selben Buch
 function forChapter(items, book, ch) {
   let best = null; const rank = (it, r) => (it[1] === 'e' ? 2 : 0) + (it[8][0] === r ? 1 : 0); // Ereignisse vor Personen, Hauptstelle vor Nebenstelle
@@ -73,6 +77,9 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   const kurz = s => (s.match(/ v\./g) || []).length && / n\./.test(s) ? era(s) : / [vn]\./.test(s) ? wann(s.replace(/ [vn]\.$/, '')) : when(s);
   let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0, lupeT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
+  // Waagerecht (Zeit von links nach rechts) nur auf breiten Bildschirmen; die Wahl wird gemerkt
+  let querAn = false; try { querAn = localStorage.getItem('chronoQuer') === '1'; } catch { /* ohne Speicher */ }
+  const querGeht = () => innerWidth >= 900, quer = () => querAn && querGeht();
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.lang = L(); dlg.setAttribute('aria-labelledby', 'zlTitle');
     dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlLupeB" data-find="auf"></button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlFind" role="search" hidden><input type="search" autocomplete="off" spellcheck="false"><output class="muted"></output><button type="button" data-find="-1">▲</button><button type="button" data-find="1">▼</button><button type="button" data-find="zu">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
@@ -85,6 +92,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
       dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
     }
+    box().addEventListener('wheel', e => { const b = box(); if (!quer() || e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return; if (e.deltaY > 0 ? b.scrollTop + b.clientHeight < b.scrollHeight - 2 : b.scrollTop > 2) return; // passt nicht alles in die Höhe, rollt das Rad erst dorthin
+      e.preventDefault(); b.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 30 : 1); }, { passive: false }); // Mausrad rollt durch die Zeit
     dlg.addEventListener('cancel', () => merken(false)); // Esc
     dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
     addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
@@ -94,15 +103,21 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     const it = byId.get(f.dataset.id), p = bild.get(it[11].b); if (!p) return;
     const g = document.createElement('figure'); g.className = 'zlLupe'; g.innerHTML = `<img src="vfv-bilder/${encodeURIComponent(p.f)}" alt=""><figcaption><b>${esc(pick(it, 5))}</b> ${esc(era(it[4]))}</figcaption>`;
     const at = () => { // rechts neben der Spalte (die anderen Funde bleiben frei), sonst links; immer ganz im Fenster
-      const r = f.getBoundingClientRect(), d = dlg.getBoundingClientRect(), w = g.offsetWidth, h = g.offsetHeight, x = f.parentElement.getBoundingClientRect().right + 6, right = x + w <= d.right - 8;
+      const r = f.getBoundingClientRect(), d = dlg.getBoundingClientRect(), w = g.offsetWidth, h = g.offsetHeight, x = (quer() ? f : f.parentElement).getBoundingClientRect().right + 6, right = x + w <= d.right - 8;
       g.style.left = (right ? x : Math.max(d.left + 8, r.left - 12 - w)) - d.left - dlg.clientLeft + 'px'; g.style.top = Math.min(Math.max(r.top + r.height / 2 - h / 2, d.top + 8), d.bottom - h - 8) - d.top - dlg.clientTop + 'px';
     };
     dlg.append(g); at(); const img = g.firstChild; img.onload = () => { at(); g.classList.add('da'); }; img.onerror = () => g.remove(); if (img.complete && img.naturalWidth) img.onload();
   }
   const box = () => dlg.querySelector('.zlScroll');
   // nur die Liste rollen; scrollIntoView würde auch den Rahmen des Fensters verschieben
-  function scrollTo(el, off, smooth) { if (!el) return; const b = box(); b.scrollTo({ top: b.scrollTop + el.getBoundingClientRect().top - b.getBoundingClientRect().top - off, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); }
-  function keep(fn) { const b = box(), k = b.scrollHeight ? b.scrollTop / b.scrollHeight : 0; fn(); b.scrollTop = k * b.scrollHeight; }
+  function scrollTo(el, off, smooth) { if (!el) return; const b = box();
+    if (quer()) { const e = el.getBoundingClientRect(), r = b.getBoundingClientRect(), oben = e.top < r.top + 30 || e.bottom > r.bottom - 10; b.scrollTo({ left: b.scrollLeft + e.left - r.left - (off ? b.clientWidth * 0.3 : 0), top: oben && !el.matches('.zlSec') ? b.scrollTop + e.top - r.top - b.clientHeight / 2 : b.scrollTop, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); return; }
+    b.scrollTo({ top: b.scrollTop + el.getBoundingClientRect().top - b.getBoundingClientRect().top - off, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' }); }
+  // Stelle, die gerade zu sehen ist, als [Abschnitt, Anteil] – für den Wechsel zwischen senkrecht und waagerecht
+  function wo() { const b = box().getBoundingClientRect(), q = dlg.classList.contains('quer'), l = [...box().querySelectorAll('.zlSec')], at = q ? b.left + b.width * 0.3 : b.top + b.height * 0.3; const s = l.filter(x => { const r = x.getBoundingClientRect(); return (q ? r.left : r.top) <= at; }).pop() || l[0]; if (!s) return null; const r = s.getBoundingClientRect(); return [s.id, q ? (at - r.left) / r.width : (at - r.top) / r.height]; }
+  function dahin(m) { const s = m && dlg.querySelector('#' + m[0]); if (!s) return; const b = box(), r = s.getBoundingClientRect(), o = b.getBoundingClientRect(); if (quer()) b.scrollLeft += r.left - o.left + m[1] * r.width - o.width * 0.3; else b.scrollTop += r.top - o.top + m[1] * r.height - o.height * 0.3; }
+  function drehen() { const a = dlg.querySelector('.zlInfo'), m = wo(); querAn = !querAn; try { localStorage.setItem('chronoQuer', querAn ? '1' : '0'); } catch { /* ohne Speicher */ } render(); box().scrollTop = 0; box().scrollLeft = 0; const e = !a.hidden && sel && dlg.querySelector(`.zlScroll [data-id="${sel}"]`); if (e) scrollTo(e, box().clientHeight * 0.3); else dahin(m); }
+  function keep(fn) { if (quer() || dlg.classList.contains('quer')) { const m = wo(); fn(); dahin(m); return; } const b = box(), k = b.scrollHeight ? b.scrollTop / b.scrollHeight : 0; fn(); b.scrollTop = k * b.scrollHeight; }
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').dir = 'auto'; dlg.querySelector('.zlSrc').textContent = t('Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr');
@@ -110,7 +125,10 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     { const b = dlg.querySelector('.zlHead .zlTeil'); b.innerHTML = teilIcon(); b.title = t('Link zur Zeitleiste teilen'); b.setAttribute('aria-label', b.title); }
     dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
     // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
-    dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f', 'ar'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
+    dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f', 'ar'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('') + (querGeht() ? `<button type="button" class="zlDreh" data-dreh="1" title="${esc(t(quer() ? 'Zeit von oben nach unten zeigen' : 'Zeit von links nach rechts zeigen'))}">${quer() ? '↕ ' + esc(t('Senkrecht')) : '↔ ' + esc(t('Waagerecht'))}</button>` : '');
+    dlg.classList.toggle('quer', quer());
+    const ende = `<p class="zlEnd muted zlSrcH">${esc(dlg.querySelector('.zlSrc').textContent)}</p><p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))} ${esc(t('Archäologische Perioden'))}: O. Sergi, A Historical Archaeology of the Kingdom of Israel (2026), ${de() ? 'S.' : 'p.'} 11.</p>`;
+    if (quer()) { box().innerHTML = `<div class="zqBand">${D.sec.map(querSec).join('')}<div class="zqEnd">${ende}</div></div>`; if (sel) mark(sel); if (treffer.length) malTreffer(); return; }
     const min = 19, handy = innerWidth < 720, st = handy ? 24 : 30; // st: Breite einer schmalen Teilspalte
     const kurzName = (k, n) => handy && (EINE.has(k) || SCHMAL.has(k)) ? n.replace(/ (ben|bar) /g, ' b. ') : n; // am Handy „Zemach b. Paltoi“
     box().innerHTML = D.sec.map(s => {
@@ -133,8 +151,34 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
       const eng = innerWidth < 720, wMin = eng ? 62 : 0, evMin = eng ? 104 : 0, breit = eng ? 32 + evMin + 5 * (cols.length + 1) + cols.reduce((n, c) => n + (c.w === '1fr' ? wMin : parseFloat(c.w)), 0) : 0;
       const grid = `grid-template-columns:var(--zlA) ${cols.map(c => c.w === '1fr' ? `minmax(${wMin}px,var(--zlB))` : c.w).join(' ')} minmax(${evMin}px,1fr)`;
       return `<section id="zl-${id}" class="zlSec"${breit ? ` style="min-width:${breit}px"` : ''}><h3>${esc(pick(s, 1))} <small>${esc(era((id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : to < 0 ? `${Math.max(1, -from)}–${-to} n.` : `${from}–${Math.max(1, to)}`)))}</small></h3><div class="zlCols" style="${grid}"><span></span>${cols.map(c => `<span class="zl-${c.k}">${esc(pick(D.lanes[c.k]))}</span>`).join('')}<span>${esc(t('Ereignisse'))}</span></div><div class="zlGrid" style="${grid};height:${H}px"><div class="zlAxis">${ticks.join('')}</div>${cols.map(c => c.html).join('')}<div class="zlEv">${ev.map(it => `<button type="button" class="zlE" data-id="${it[0]}" data-y="${y(it[2])}"><b>${esc(kurz(it[4]))}</b> ${esc(pick(it, 5))}</button>`).join('')}</div></div></section>`;
-    }).join('') + `<p class="zlEnd muted zlSrcH">${esc(dlg.querySelector('.zlSrc').textContent)}</p><p class="zlEnd muted">${esc(t('Regierungszeiten bis 586 v.: Kitchen, S. 30–32. Nicht jedes Jahr ist sicher: Die Könige zählten ihre Jahre verschieden, und manche regierten zeitweise neben ihrem Vater.'))} ${esc(t('Archäologische Perioden'))}: O. Sergi, A Historical Archaeology of the Kingdom of Israel (2026), ${de() ? 'S.' : 'p.'} 11.</p>`;
+    }).join('') + ende;
     fit(); place(); if (sel) mark(sel); if (treffer.length) malTreffer();
+  }
+  // ---------- waagerecht ----------
+  let mass = null; const breite = (x, px = 12.5, fett = false) => { mass ||= document.createElement('canvas').getContext('2d'); mass.font = `${fett ? 600 : 400} ${px}px ${getComputedStyle(dlg).fontFamily}`; return mass.measureText(x).width; };
+  const titel = it => esc(pick(it, 5) + ', ' + era(it[4]));
+  function spanne(s) { const [id, , , , from, to] = s; return era(id === 'vaeter' ? 'ca. 1900–1600' : id === 'auszug' ? 'ca. 1320–1200' : to < 0 ? `${Math.max(1, -from)}–${-to} n.` : `${from}–${Math.max(1, to)}`); }
+  // Ein Abschnitt: Jahre, darunter je Spalte eine Zeile mit Balken in wahrer Länge, die Funde und zuletzt die Ereignisse
+  function querSec(s) {
+    const [id, , , , from, to, px0, step, ln] = s, px = Math.max(px0 * 1.2, 2.2), x = v => (from - v) * px, W = (from - to) * px, hier = it => inSec(s, it), flach = box().clientHeight < 800, rh = flach ? 22 : 25, cut = v => Math.min(W, Math.max(0, x(v)));
+    let voll = W; const zeile = (k, hoch, html) => `<div class="zqZ zl-${k}"><span class="zqN">${esc(k === 'e' ? t('Ereignisse') : pick(D.lanes[k]))}</span><div class="zlLane zl-${k}" style="height:${hoch}px">${html}</div></div>`;
+    const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="left:${x(v)}px"><b>${Math.abs(v)}</b></i>`);
+    const Z = []; if (to >= 430 && !hidden.has('ar')) Z.push(zeile('ar', 21, D.ar.filter(it => it[2] > to && it[3] < from).map(it => { const g = it[11], a = cut(g.v[0]), z = cut(g.z[1]), va = Math.max(0, cut(g.v[1]) - a), vz = Math.max(0, z - cut(g.z[0]));
+      return `<button type="button" class="zlPer zlPer-${g.t}" data-id="${it[0]}" style="--pi:${D.ar.indexOf(it) % 2};left:${a}px;width:${z - a}px;--va:${va}px;--vz:${vz}px" title="${titel(it)}"><span>${z - a > breite(pick(it, 5), 11.5) + 12 ? esc(pick(it, 5)) : ''}</span></button>`; }).join('')));
+    for (const k of ln) {
+      if (hidden.has(k)) continue;
+      if (k === 'f') { const l = packFinds(D.fu.filter(hier), v => x(v) + 18, 36, 2); if (!l.length) continue; voll = Math.max(voll, ...l.map(o => o.top + 40));
+        Z.push(zeile('f', l.some(o => o.c) ? 82 : 44, l.map(({ it, c, top }) => { const g = it[11], i = D.fu.indexOf(it); return `${g.a ? `<i class="zlSpan" data-id="${it[0]}" style="left:${cut(g.a)}px;width:${cut(g.z) - cut(g.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${titel(it)}" style="left:${top}px;top:${6 + c * 38}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join(''))); continue; }
+      const own = D.it.filter(it => it[1] === k && hier(it)).sort((a, b) => b[2] - a[2] || b[3] - a[3]); if (!own.length) continue;
+      const l = packRows(own.map(it => { const a = x(it[2]), w = Math.max(4, x(it[3]) - a), n = pick(it, 5), nw = breite(n) + 12, j = kurz(it[4]), jw = breite(j, 10.5) + 6; return { it, a, w, n, j: nw + jw <= w ? j : '', z: Math.max(a + w, a + nw) }; }), 3);
+      voll = Math.max(voll, ...l.map(o => o.z));
+      Z.push(zeile(k, l[0].rows * rh, l.map(o => `<button type="button" class="zlBar${o.it[11].f ? ' offen' : ''}" data-id="${o.it[0]}" style="left:${o.a}px;width:${o.w - 1}px;top:${o.row * rh}px;height:${rh - 3}px" title="${titel(o.it)}"><span>${esc(o.n)}${o.j ? ` <small>${esc(o.j)}</small>` : ''}</span>${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === o.it[0]).map(w => Math.round(x(w[1]) - o.a)))].map(v => `<i class="zlWort" style="left:${Math.min(o.w - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')));
+    }
+    // Ereignisse: höchstens zwei Zeilen Text; am Ende des Abschnitts steht der Text links vom Punkt
+    const ev = packRows(D.it.filter(it => it[1] === 'e' && hier(it)).sort((a, b) => b[2] - a[2]).map(it => { const at = x(it[2]), ganz = breite(kurz(it[4]) + ' ', 13, true) + breite(pick(it, 5), 13), w = Math.ceil(ganz <= 170 ? ganz + 24 : Math.min(260, Math.max(170, ganz / 2 + 64))), um = at + w > W && at - w >= 0; return { it, at, w, um, a: um ? at - w : at, z: um ? at + 6 : at + w }; }).sort((a, b) => a.a - b.a), 8), eh = flach ? 37 : 39;
+    voll = Math.max(voll, ...ev.map(o => o.z));
+    if (ev.length) Z.push(zeile('e', ev[0].rows * eh, ev.map(o => `<i class="zqL" style="left:${o.at}px;height:${o.row * eh + 10}px"></i>`).join('') + ev.map(o => `<button type="button" class="zlE${o.um ? ' um' : ''}" data-id="${o.it[0]}" style="left:${o.a}px;width:${o.w}px;top:${o.row * eh}px"><b>${esc(kurz(o.it[4]))}</b> ${esc(pick(o.it, 5))}</button>`).join('')));
+    return `<section id="zl-${id}" class="zlSec" style="width:${Math.ceil(voll)}px"><h3>${esc(pick(s, 1))} <small>${esc(spanne(s))}</small></h3><div class="zlGrid"><div class="zlAxis">${ticks.join('')}</div>${Z.join('')}</div></section>`;
   }
   // Ereignisse stehen auf der Höhe ihres Jahres; wo es eng wird, rücken sie nach unten, und ein Strich zeigt auf das Jahr
   // Namen brechen um, statt abgeschnitten zu werden: so viele ganze Zeilen, wie der Balken fasst; reicht es nicht auch für die Jahre, bleiben die weg (sie stehen im Detailblatt)
@@ -148,6 +192,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     for (const x of l) { if (x.j && x.n + x.jh > x.h + 1) x.j.hidden = true; if (x.n > x.h + 1) x.s.style.webkitLineClamp = Math.max(1, Math.floor((x.h + 1) / z)); }
   }
   function place() {
+    if (quer()) return;
     for (const g of box().querySelectorAll('.zlGrid')) {
       let end = -11; for (const e of g.querySelectorAll('.zlE')) { const y = +e.dataset.y, top = Math.max(y - 11, end); e.style.top = top + 'px'; e.style.setProperty('--zug', `${y - top}px`); end = top + e.offsetHeight + 3; }
       for (const e of g.querySelectorAll('.zlFund, .zlBar')) end = Math.max(end, parseFloat(e.style.top) + e.offsetHeight);
@@ -250,7 +295,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   // Handy: Teilen-Menü des Geräts; sonst Link kopieren, die Rückmeldung steht am Knopf (Hinweise der Seite lägen unter dem Fenster)
   async function teile(b) {
     let id = b.dataset.teil, name = t('Zeitleiste');
-    if (id === '1') { const top = box().getBoundingClientRect().top + 90, s = D.sec.filter(x => dlg.querySelector('#zl-' + x[0]).getBoundingClientRect().top <= top).pop(); id = s && s !== D.sec[0] ? s[0] : ''; if (id) name += ': ' + pick(s, 1); }
+    if (id === '1') { const o = box().getBoundingClientRect(), s = D.sec.filter(x => { const r = dlg.querySelector('#zl-' + x[0]).getBoundingClientRect(); return quer() ? r.left <= o.left + 90 : r.top <= o.top + 90; }).pop(); id = s && s !== D.sec[0] ? s[0] : ''; if (id) name += ': ' + pick(s, 1); }
     else { const it = byId.get(id); name = `${pick(it, 5)}, ${era(it[4])}`; }
     const url = (window.__teilen ? location.origin + location.pathname.replace(/[^/]*$/, '') : WEB) + hash(id);
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: `${name} – Safran`, text: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
@@ -279,6 +324,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     else if (d.info) shut();
     else if (d.find) { if (d.find === 'auf') find(); else if (d.find === 'zu') findZu(); else if (treffer.length) zuTreffer(ti + +d.find, true); }
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
+    else if (d.dreh) drehen();
     else if (d.lane) toggle(d.lane);
     else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
     else if (d.lex) { const [k, n, head] = V.lx[sel][+d.lex]; dlg.close(); openArticle(V.dict[k], n, head); }
@@ -289,7 +335,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     else if (d.thema) { dlg.close(); openTopic(d.thema); }
     else if (d.hin) { const x = byId.get(d.hin); if (hidden.has(x[1])) toggle(x[1]); info(d.hin); scrollTo(dlg.querySelector(`.zlScroll [data-id="${d.hin}"]`), box().clientHeight * 0.2, true); }
     else if (d.fund) { if (hidden.has('f')) toggle('f'); info(d.fund); scrollTo(dlg.querySelector(`.zlFund[data-id="${d.fund}"]`), box().clientHeight * 0.3, true); }
-    else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else info(d.id); }
+    else if (d.id) { if (sel === d.id && !dlg.querySelector('.zlInfo').hidden) shut(); else { info(d.id); if (quer()) { const e = b.getBoundingClientRect(), o = box().getBoundingClientRect(); if (Math.min(e.right, e.left + 200) > o.right) scrollTo(b, 1, true); } } }
     else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
     else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
     else if (d.ort) { dlg.close(); showPlace(+d.ort); }
@@ -336,7 +382,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     const c = current?.(), ba = !id && c && V.bk[c.book]?.[c.ch], gen = /^gen-(\w+)$/.exec(id || ba || '')?.[1];
     if (gen && V.gen[gen] != null) { // Generation: zur ungefähren Zeit rollen und sie kurz bezeichnen
       const y = V.gen[gen], s = D.sec.find(x => y <= x[4] && y > x[5]), g = dlg.querySelector(`#zl-${s[0]} .zlGrid`); if (!dlg.querySelector('.zlInfo').hidden) shut();
-      const m = document.createElement('div'); m.className = 'zlGen'; m.style.top = (s[4] - y) * s[6] + 'px'; m.textContent = window.__rbGenLabel?.(gen) || gen; g.append(m); scrollTo(m, box().clientHeight * 0.35); return;
+      const m = document.createElement('div'); m.className = 'zlGen'; m.style[quer() ? 'left' : 'top'] = (s[4] - y) * (quer() ? Math.max(s[6] * 1.2, 2.2) : s[6]) + 'px'; m.textContent = window.__rbGenLabel?.(gen) || gen; g.append(m); scrollTo(m, box().clientHeight * 0.35); return;
     }
     const it = byId.get(id) || byId.get(ba) || c && c.book && forChapter(D.it, c.book, c.ch);
     if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
@@ -369,5 +415,5 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
   return { open, find: () => { if (!dlg?.open) return false; find(); return true; }, person, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
-return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
+return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse };
 })();

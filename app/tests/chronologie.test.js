@@ -131,3 +131,7 @@ test('Archäologische Perioden: lückenlos nach Sergi, Tabelle 1', () => {
   assert.deepEqual(D.ar.map(x => x[4]), ['ca. 1950–1600', 'ca. 1600–1400', 'ca. 1400–1300', 'ca. 1300–1200', 'ca. 1200–1100', 'ca. 1100–1000/980', 'ca. 1000/980–900', 'ca. 900–800/780', 'ca. 800/780–700/680', 'ca. 700/680–550']);
   D.ar.forEach((x, i) => { assert.ok(!ids.has(x[0]), x[0]); assert.ok(x[2] > x[3] && x[5] && x[6] && x[7] && x[9] && x[10]); if (i) { assert.equal(x[2], D.ar[i - 1][3]); assert.deepEqual(x[11].v, D.ar[i - 1][11].z); } });
 });
+
+test('Waagerecht: Texte in einer Zeile überlappen sich nicht', () => {
+  const l = C.packRows([{ a: 0, z: 80 }, { a: 10, z: 60 }, { a: 90, z: 120 }, { a: 100, z: 130 }]); assert.deepEqual(l.map(x => x.row), [0, 1, 0, 1]); assert.ok(l.every(x => x.rows === 2));
+});
