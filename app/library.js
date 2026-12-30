@@ -4714,7 +4714,7 @@
         const PS = window.LibraryPersons, L = window.OSHB_LEMMAS || {};
         const items = [...by.values()].sort((a, b) => b.vs.size - a.vs.size || Math.min(...a.vs) - Math.min(...b.vs)).map(e => {
           const f = T.p[e.i][0].find(x => x[2] === e.strong) || T.p[e.i][0][0], who = PS.labels(e.i, f[0]).map(x => x[0]).join(' · ');
-          const key = PS.lemmaKey(f[2], f[0], f[3]), lg = key && L[key] && I18N.lang === 'de' ? PS.cleanGloss(L[key][2]) : '', de = PS.deOk(lg, f[1]) ? lg : f[1];
+          const key = PS.lemmaKey(f[2], f[0], f[3]), lg = key && L[key] && I18N.lang === 'de' ? PS.cleanGloss(L[key][2]) : '', de = I18N.lang === 'de' && PS.eigen(f) || (PS.deOk(lg, f[1]) ? lg : f[1]);
           const chip = `<button type="button" class="apChip" data-ps-strong="${e.strong}"${key ? ` data-ps-lemma="${esc(key)}"` : ''} title="${esc([who, f[1] !== de ? f[1] : '', I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen')].filter(Boolean).join(' · '))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(de)}${whole && e.vs.size > 1 ? ` <small class="muted">×${e.vs.size}</small>` : ''}</button>`;
           const card = key ? `<button type="button" class="apPsCard" data-ps-key="${esc(key)}" title="${esc(I18N.t('Wortkarte mit Verwandten und Stellen öffnen'))}">📇</button>` : '';
           return whole ? chip : `<div class="apPsRow">${chip}<small class="muted">${esc(who)}</small>${card}</div>`;

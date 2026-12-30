@@ -7,9 +7,10 @@ window.LibraryPersons = (() => {
   // Nahasch als Mutter Davids und seiner Geschwister ist nur eine Deutung von 2 Sam 17,25: als unsicher kennzeichnen
   const unsicher = T => { const n = T ? T.p.findIndex(p => p[1] === 'F' && p[0][0][1] === 'Nahash') : -1; if (n >= 0) for (const c of T.p[n][5]) { const e = T.p[Array.isArray(c) ? c[0] : c][2], k = e.indexOf(n); if (k >= 0) e[k] = [n, '?']; } return T; };
   // TIPNR und dazu die deutschen Kennzeichnungen der Namensträger aus DAHPN (persons-dahpn.js, tools/tipnr/merge-dahpn.cjs)
-  const load = () => window.TIPNR && window.PERSONS_DAHPN ? Promise.resolve(window.TIPNR) : (loading ||= Promise.all([
+  const load = () => window.TIPNR && window.PERSONS_DAHPN && window.PERSONS_NAMEN ? Promise.resolve(window.TIPNR) : (loading ||= Promise.all([
     window.TIPNR ? 1 : window.loadScript('tipnr-data.js', () => window.TIPNR),
     window.PERSONS_DAHPN ? 1 : window.loadScript('persons-dahpn.js', () => window.PERSONS_DAHPN).catch(() => null),
+    window.PERSONS_NAMEN ? 1 : window.loadScript('persons-namen.js', () => window.PERSONS_NAMEN).catch(() => null),
   ]).then(() => unsicher(window.TIPNR) || null, () => null));
   const DURL = id => `https://www.dahpn.gwi.uni-muenchen.de/name/?id=${id}&type=bib&db=261`;
   const num = id => parseInt(String(id || ''), 10);
@@ -49,13 +50,23 @@ window.LibraryPersons = (() => {
   const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
   const cons = s => String(s || '').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => FIN[c]);
   function labels(i, he) {
-    const all = (window.PERSONS_DAHPN || {})[i] || [], k = he ? cons(he) : '', pick = all.filter(x => x[3] === k);
+    const all = ((window.PERSONS_DAHPN || {})[i] || []).map(x => [namenText(x[0]), ...x.slice(1)]), k = he ? cons(he) : '', pick = all.filter(x => x[3] === k);
     const seen = new Set(); return (pick.length ? pick : all).filter(x => !seen.has(x[0]) && seen.add(x[0]));
   }
   // deutsche Glosse als Name nur, wenn sie zum TIPNR-Namen passt (gleicher Anlaut-Typ, nicht nur verlängert: „Dan“ ≠ „Daniel“, „Ohel“ ≠ „Zelt“)
   const ANL = c => /[AEIOUÄÖÜJYH]/.test(c) ? 'V' : /[KCQ]/.test(c) ? 'K' : /[SZTX]/.test(c) ? 'S' : /[VWFP]/.test(c) ? 'F' : c;
   const deOk = (de, en) => !!de && ANL(de[0].toUpperCase()) === ANL(en[0].toUpperCase()) && !(de.toLowerCase().startsWith(en.toLowerCase()) && de.length > en.length + 2);
   const cleanGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
+  // Deutscher Name in der Schreibweise von „Urim“ (persons-namen.js): Jischai, Riwka; f = Namensform aus TIPNR
+  const eigen = f => (window.PERSONS_NAMEN || {})[f[0]] || '';
+  // dieselben Namen in den Kurzbeschreibungen („Sohn des Jizchak und der Riwka“): geläufige Form → eigene; bei Gleichnamigen gilt die häufigere Person
+  const MEHR = { Josia: 'Joschijahu', Elisa: 'Elischa', Josua: 'Jehoschua', Mordochai: 'Mordechai', Simeon: 'Schimon', Juda: 'Jehuda', Hiskia: 'Chiskijahu', Hiskija: 'Chiskijahu', Joas: 'Joasch', Ahimelek: 'Achimelech', Artahsasta: 'Artachschasta', 'Ägypten': 'Ägypten', Elia: 'Elijahu', Serubbabel: 'Serubbawel', Jojachin: 'Jehojachin', Jojakim: 'Jehojakim', Kyros: 'Koresch', Xerxes: 'Achaschwerosch', Thora: 'Tora' };
+  let ersatz = null;
+  function namenText(s) {
+    if (!window.PERSONS_NAMEN || !window.TIPNR || !window.OSHB_LEMMAS) return s;
+    if (!ersatz) { const m = new Map(); for (const p of window.TIPNR.p) for (const f of p[0]) { const g = glosse(f), e = eigen(f); if (e && g && /^[\p{L}-]+$/u.test(g) && deOk(g, f[1]) && (m.get(g)?.[1] ?? -1) < p[6]) m.set(g, [e, p[6]]); } ersatz = new Map([...m].map(([g, x]) => [g, x[0]])); for (const k in MEHR) ersatz.set(k, MEHR[k]); }
+    return s.replace(/\p{Lu}[\p{L}-]*/gu, w => ersatz.get(w) || (/s$/.test(w) && ersatz.has(w.slice(0, -1)) ? ersatz.get(w.slice(0, -1)) + 's' : w));
+  }
   const FLAG = { a: 'Vorfahr', d: 'Stammvater', f: 'Gründer', '?': 'unsicher' };
   function section(lemma, place, { esc, jumpTo, books, filter }) {
     return load().then(T => {
@@ -65,9 +76,9 @@ window.LibraryPersons = (() => {
       // Namen deutsch (OSHB-Glosse ohne „Vergleiche …“), sonst englisch (TIPNR); das Hebräische steht im Tooltip
       const name = i => { const f = T.p[i][0][0], key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key];
         const de = I18N.lang === 'de' && l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : '';
-        return { he: f[0], en: f[1], show: deOk(de, f[1]) ? de : f[1], key }; };
+        return { he: f[0], en: f[1], alt: deOk(de, f[1]) ? de : '', show: I18N.lang === 'de' && eigen(f) || (deOk(de, f[1]) ? de : f[1]), key }; };
       const rel = x => { const i = Array.isArray(x) ? x[0] : x, flag = Array.isArray(x) ? x[1] : '', n = name(i);
-        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc(n.he + ' · ' + n.en)}">${esc(n.show)}${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
+        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc([n.he, n.alt !== n.show && n.alt, n.en].filter(Boolean).join(' · '))}">${esc(n.show)}${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
       const row = (label, xs) => xs.length ? `<div class="psRow"><span class="muted">${esc(t(label))}</span> ${xs.map(rel).join(' ')}</div>` : '';
       const bookName = b => I18N.lang === 'de' ? String(window.Refs?.deNames?.(b) || b).split(' / ')[0] : b;
       // Stellen je Namensform (Jakob / Israel …), nach Buch und Kapitel; Verse, die nur DAHPN diesem Träger zuschreibt, markiert
@@ -86,7 +97,7 @@ window.LibraryPersons = (() => {
       // die anderen öffnen ihre eigene Wortkarte; Stellen außerhalb des Tanach (Ben Sira) stehen als Zeile darunter
       const refsHtml = (i, sel) => {
         const F = formsOf(i); if (!F.length) return '';
-        const k = Math.max(0, F.findIndex(g => g.f[2] === sel)), dl = labels(i)[0]?.[0], who = F[k].f[1] + (dl ? ' (' + dl + ')' : '');
+        const k = Math.max(0, F.findIndex(g => g.f[2] === sel)), dl = labels(i)[0]?.[0], who = (I18N.lang === 'de' && eigen(F[k].f) || F[k].f[1]) + (dl ? ' (' + dl + ')' : '');
         // eigener Knopf: Verteilung nur für diese Person; andere Namensformen als Zeile „auch: …“ (Klick öffnet ihre Wortkarte)
         const own = `<button type="button" class="psForm psFilter psOn" data-ps-i="${i}" data-ps-label="${esc(who)}" aria-pressed="false" title="${esc(t('Zeigt in der Verteilung nur die Stellen dieser Person'))}">${esc(t('Nur Stellen dieser Person'))} <small>${F[k].refs.length}</small></button>`;
         const others = F.filter((_, j) => j !== k).map(g => { const key = lemmaKey(g.f[2], g.f[0], g.f[3]), n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> <small class="muted">(${g.refs.length})</small>`;
@@ -139,12 +150,12 @@ window.LibraryPersons = (() => {
       const person = ({ i, here }, k) => {
         const p = T.p[i], refs = R.get(i) || [], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kennz(i, f[0]);
         const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
-        const nm = { ...name(i), show: deOk(fde, f[1]) ? fde : f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
+        const alt = deOk(fde, f[1]) ? fde : '', nm = { ...name(i), show: I18N.lang === 'de' && eigen(f) || alt || f[1], alt: alt || f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
           return `<details class="psPerson psOther"><summary><span class="psTitle">${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
             + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
-        return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
+        return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(nm.alt !== nm.show ? nm.alt : f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
           + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></summary>`
           + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
       };
@@ -171,7 +182,7 @@ window.LibraryPersons = (() => {
   async function facts(i) {
     const [T] = await Promise.all([load(), window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null)]); if (!T || !T.p[i]) return null;
     const R = personRefs(T), p = T.p[i], idx = x => Array.isArray(x) ? x[0] : x, lang = I18N.lang;
-    const who = x => { const j = idx(x), f = T.p[j][0][0], de = lang === 'de' ? glosse(f) : ''; return { i: j, he: f[0], name: lang === 'he' ? f[0] : deOk(de, f[1]) ? de : f[1].split(';')[0], key: lemmaKey(f[2], f[0], f[3]), ref: (formRefsOf.get(j + '|' + f[2]) || R.get(j) || [])[0], flag: Array.isArray(x) ? FLAG[x[1]] || x[1] : '' }; };
+    const who = x => { const j = idx(x), f = T.p[j][0][0], de = lang === 'de' ? glosse(f) : ''; return { i: j, he: f[0], name: lang === 'he' ? f[0] : lang === 'de' && eigen(f) ? eigen(f) : deOk(de, f[1]) ? de : f[1].split(';')[0], key: lemmaKey(f[2], f[0], f[3]), ref: (formRefsOf.get(j + '|' + f[2]) || R.get(j) || [])[0], flag: Array.isArray(x) ? FLAG[x[1]] || x[1] : '' }; };
     const kinder = new Map(); for (const c of p[5]) { const o = T.p[idx(c)][2].map(idx).find(j => j !== i) ?? -1; if (!kinder.has(o)) kinder.set(o, []); kinder.get(o).push(who(c)); }
     const partner = [...new Set([...kinder.keys(), ...p[4].map(idx)])].filter(j => j !== -1).map(j => ({ ...who(p[4].find(x => idx(x) === j) ?? j), kinder: kinder.get(j) || [] }));
     const volk = p[0].length > 1 && p[0].some(f => f[2] === 3478), alle = volk ? [...new Set(p[0].filter(f => f[2] !== 3478).flatMap(f => formRefsOf.get(i + '|' + f[2]) || []))].sort(cmpRef) : R.get(i) || []; // „Israel“ meint meist das Volk: für Jaakow zählen nur die Stellen mit seinem ersten Namen
@@ -182,6 +193,6 @@ window.LibraryPersons = (() => {
       verse: alle.length, buecher: [...buch].map(([b, x]) => ({ b, ...x })), wege: re ? (window.BROUTES || []).filter(r => re.test(r.de) || re.test(r.en)).map(r => ({ id: r.id, name: lang === 'de' ? r.de : r.en, ref: r.ref })) : [] };
   }
   const refs = i => (window.TIPNR ? personRefs(window.TIPNR).get(i) : null) || [];
-  return { load, personsFor, lemmaKey, labels, refs, facts, section, cleanGloss, deOk };
+  return { load, personsFor, lemmaKey, labels, refs, facts, section, cleanGloss, deOk, eigen };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;

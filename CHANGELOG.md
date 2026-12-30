@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Names of persons (German):** person card, timeline and “At this passage” now write biblical names as *Urim* does, close to the Hebrew: Jischai, Riwka, Awschalom. The familiar form (Isai, Rebekka) stands beside the name in the person card and in the tooltip.
 - **Timeline, persons:** the details of a biblical person now also give a short description, the family (parents, siblings, spouses and children), the passages by book, and the routes on the map. Relatives who are in the timeline themselves (in bold) lead there, the others to their person card.
 - **Timeline on the map:** ⏳ on the map opens a slider that leads through some 160 events, persons and finds in order of time, from Abraham to Rav Hai Gaon. At every step the map moves there, shows the places, draws the route if there is one, and explains the event with its passages, a find and who ruled then. On a wide map the slider can also stand upright beside it as a list of all events. It starts at the time of the open chapter, can play by itself, and “Map” in the timeline leads to the same view.
 - **Timeline, kings:** under Kitchen’s years each king of Israel and Judah now also shows the years given by the *Encyclopaedia Judaica* (2nd ed.), which often counts differently.
