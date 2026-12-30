@@ -4107,7 +4107,7 @@
     if (!m && linksUI.secNode(s)) m = [null, String(s.path[1] + 1)];
     return m ? m[1] : null;
   };
-  const apRefLabel = ref => { const bk = linksUI.splitOther(ref), de = I18N.lang === 'de' ? deNames(bk).split(' / ')[0] : ''; return (de || bk) + String(ref).slice(bk.length).replace(/-/g, '–'); };
+  const apRefLabel = ref => { const bk = linksUI.splitOther(ref), de = I18N.lang === 'de' ? window.Refs.deWork(bk) : ''; return (de || bk) + String(ref).slice(bk.length).replace(/-/g, '–'); };
   function apSoon() { if (!AP || !AP.open) return; clearTimeout(AP.t); AP.t = setTimeout(apRender, 40); }
   function apPickRow() { // gewählter Vers, sonst der markierte, sonst der gerade gelesene
     const rows = $$('#rOut .row[data-l]'); if (!rows.length) return null;

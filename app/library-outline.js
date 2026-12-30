@@ -398,7 +398,7 @@ window.LibraryOutline = (() => {
   const tpBookOf = ref => ref.replace(/\s+[\dIVXLC][\dabIVXLC:.,\- ]*$/, '').split(', ')[0];
   const tpLang = () => (['he', 'de'].includes(I18N.lang) ? I18N.lang : 'en');
   const tpName = t => t[tpLang()] || t.en || t.slug || t.s;
-  const tpRef = r => { if (I18N.lang !== 'de' || !window.Refs?.deNames) return r; const b = window.Refs.bookOf(r), de = window.Refs.deNames(b).split(' / ')[0]; return de && de !== b && r.startsWith(b) ? de + r.slice(b.length).replace(':', ',') : r; };
+  const tpRef = r => I18N.lang === 'de' && window.Refs?.deRef ? window.Refs.deRef(r) : r;
   async function refreshTopicStatus() {
     const st = await TPS.status();
     topicsReady = st.complete;
