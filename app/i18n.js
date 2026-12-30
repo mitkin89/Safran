@@ -1869,6 +1869,7 @@
 "Themenseite auf encyclopedia.com": "Topic page on encyclopedia.com",
 "Neue Encyclopaedia Judaica (2007, englisch)": "New Encyclopaedia Judaica (2007)",
 "Öffnet encyclopedia.com im Browser. Zugeordnet über den Namen.": "Opens encyclopedia.com in the browser. Matched by name.",
+"Familie": "Family",
 "Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",

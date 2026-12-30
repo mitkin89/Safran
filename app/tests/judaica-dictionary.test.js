@@ -36,3 +36,13 @@ test('Judaica: Links zur neuen Ausgabe zeigen auf vorhandene, passende Artikel u
   const s = h => o[d.heads.findIndex(x => x[0] === h)];
   assert.equal(s('Klatzkin, Jakob'), 'klatzkin-jacob'); assert.equal(s('Freimann, Aron'), 'freimann-aron'); assert.equal(s('Kaplan, Josef'), undefined); // dort ein jüngerer Namensvetter
 });
+test('Jüdisches Lexikon: Links zur neuen Judaica passen zu Artikel und Person', () => {
+  const w = {}; new Function('window', fs.readFileSync(path.join(app, 'lexikon-online.js'), 'utf8'))(w); const o = w.LEXIKON_ONLINE;
+  const x = man.items.find(i => i.name.startsWith('Jüdisches Lexikon')), l = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(app, 'bundled/dict', x.id + '.json.gz'))));
+  assert.ok(Object.keys(o).length > 2000); const ziel = /^(\/[a-z-]+\/[a-z\/-]+|[a-z0-9-]+)$/;
+  for (const [i, v] of Object.entries(o)) {
+    assert.ok(l.heads[i], i); if (typeof v === 'string') { assert.match(v, ziel); continue; }
+    for (const [n, s] of v) { assert.match(s, ziel); assert.ok(!n || (l.html[i] + l.keys[i].join()).includes(n.split(' ')[0]), l.heads[i][0] + ' ' + n); }
+  }
+  assert.deepEqual(o[l.heads.findIndex(h => h[0] === 'Rosenthal')].find(p => p[0] === 'Ferdinand'), ['Ferdinand', 'rosenthal-ferdinand']);
+});
