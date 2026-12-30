@@ -40,13 +40,14 @@ window.LibraryCommentary = (() => {
       const h = e.target.closest('h4[data-ref]');
       const items = [];
       const selTxt = (window.getSelection() + '').trim();
-      if (!selTxt) items.push(...(share?.items(e.target) || []), ...(h ? [{ sep: true }] : []));
+      // Am Mac markiert schon der Rechtsklick das Wort unter dem Zeiger: Teilen steht deshalb auch bei markiertem Text im Menü
+      if (selTxt) items.push({ title: selTxt.length > 40 ? selTxt.slice(0, 38) + ' …' : selTxt }, { icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
+      items.push(...(share?.items(e.target, e) || []), ...(h ? [{ sep: true }] : []));
       if (h) {
         const ref = h.dataset.ref.replace(/(\d[ab]?)-.*$/, '$1');
         items.push({ icon: 'open', label: 'Öffnen', fn: () => jumpTo(ref, false) }, { icon: 'tab', label: 'Im neuen Tab öffnen', fn: () => jumpTo(ref, true) });
         if (!IS_PANE2) items.push({ icon: 'pane', label: 'Im zweiten Fenster öffnen', fn: () => openInPane2(null, { jump: ref }) });
       }
-      if (selTxt) items.push({ icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
       // eine Zeile pro angezeigtem Kommentar: springt dorthin (klappt ihn bei Bedarf auf)
       const cs = [...$$('#cmtBody .cmt')];
       if (cs.length) {
