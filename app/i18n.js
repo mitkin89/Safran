@@ -1787,6 +1787,7 @@
     'Link zu diesem Absatz teilen': 'Share a link to this paragraph',
     'Kommentar mit Quelle kopieren': 'Copy commentary with its source',
     'Link zu Vers und Kommentar teilen': 'Share a link to verse and commentary',
+    'Kontakt': 'Contact', 'E-Mail an Igor Mendel Itkin': 'E-mail Igor Mendel Itkin',
     'Absatz teilen oder kopieren': 'Share or copy this paragraph',
     'Keine Orte in diesem Kapitel, die Karte lässt sich trotzdem öffnen': 'No places in this chapter; the map can still be opened',
     'Interlinear steht unter dem Westminster-Text: dafür dort das Häkchen setzen.': 'The interlinear stands under the Westminster text: tick that version to use it.',

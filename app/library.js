@@ -4980,6 +4980,7 @@
 
   // ---------- Kopfzeile ----------
   document.addEventListener('click', e => { const m = $('#moreMenu'); if (m && m.open && !e.target.closest('#moreMenu')) m.open = false; });
+  $('#kontakt').addEventListener('click', e => { if (/Electron/.test(navigator.userAgent)) { e.preventDefault(); window.api.openExternal(e.currentTarget.getAttribute('href')); } }); // im Browser öffnet der Link selbst das Mailprogramm
   $('#moreMenu').addEventListener('click', e => { if (e.target.closest('#moreList button')) $('#moreMenu').open = false; });
   $('#chooseDir').onclick = async () => { await O.chooseDir(); await refreshState(); await loadLibrary(); };
   $('#reveal').onclick = () => O.reveal();

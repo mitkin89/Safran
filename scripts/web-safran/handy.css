@@ -151,7 +151,7 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 .handy .hFuss { margin-top: 32px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .handy .hFuss .logo { display: block; width: 64px; height: auto; margin: 0 auto 6px; }
 .handy .hFuss .credit b { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; color: var(--fg); }
-.handy .hFuss .credit b span { display: block; font-weight: normal; }
+.handy .hFuss .credit b a { display: block; padding: 6px 0; font-weight: normal; color: inherit; text-decoration: none; } .handy .hFuss .credit b a span:last-child { color: var(--accent); }
 /* Leiste „4× auf dieser Seite“: gehört zum Text; liegt ein Blatt der Seitenleiste darüber, verschwindet sie und kommt danach wieder */
 .handy:not(.quer) body:has(aside.docked:not([hidden])) :is(#lemMarkStatus, #passageMarkStatus, #refMarkStatus) { display: none !important; }
 .handy #vfFilter { -webkit-user-select: text; user-select: text; } /* steht in der Kopfzeile, soll aber beschreibbar und markierbar bleiben */
