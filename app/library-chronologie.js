@@ -4,10 +4,11 @@
 window.LibraryChronologie = (() => {
 'use strict';
 const BOOK = { Genesis: 'Gen', Exodus: 'Ex', Numbers: 'Num', Deuteronomy: ['Dtn', 'Deut'], Joshua: ['Jos', 'Josh'], Judges: ['Ri', 'Judg'], 'I Samuel': ['1 Sam', '1 Sam'], 'II Samuel': ['2 Sam', '2 Sam'], 'I Kings': ['1 Kön', '1 Kgs'], 'II Kings': ['2 Kön', '2 Kgs'], Isaiah: ['Jes', 'Isa'], Jeremiah: ['Jer', 'Jer'], Ezekiel: ['Ez', 'Ezek'], Hosea: ['Hos', 'Hos'], Amos: 'Am', Micah: ['Mi', 'Mic'], Nahum: 'Nah', Zephaniah: ['Zef', 'Zeph'], Haggai: ['Hag', 'Hag'], Zechariah: ['Sach', 'Zech'], Esther: ['Est', 'Esth'], Daniel: 'Dan', Ezra: ['Esra', 'Ezra'], Nehemiah: ['Neh', 'Neh'], 'II Chronicles': ['2 Chr', '2 Chr'] };
+const KURZ = { Leviticus: ['Lev', 'Lev'], Ruth: ['Rut', 'Ruth'], 'I Chronicles': ['1 Chr', '1 Chr'], Joel: ['Joel', 'Joel'], Obadiah: ['Obd', 'Obad'], Jonah: ['Jona', 'Jonah'], Habakkuk: ['Hab', 'Hab'], Malachi: ['Mal', 'Mal'], Psalms: ['Ps', 'Ps'], Proverbs: ['Spr', 'Prov'], Job: ['Ijob', 'Job'], 'Song of Songs': ['Hld', 'Song'], Lamentations: ['Klgl', 'Lam'], Ecclesiastes: ['Koh', 'Eccl'] };
 const URIM = new Set(['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah']);
 const EINE = new Set(['j', 'i', 'k', 'r', 'ho', 'ha', 'gs', 'gp']), SCHMAL = new Set(['p', 'g', 'ge', 'ei', 'bb', 'pe']); // Spalten mit Nachfolgern; schmale Spalten mit senkrechten Namen
 const parse = ref => { const m = /^(.*) (\d+):(\d+)$/.exec(ref); return m ? { book: m[1], ch: +m[2], v: +m[3] } : { book: ref, ch: 0, v: 0 }; };
-const refLabel = (ref, de) => { const { book, ch, v } = parse(ref), b = BOOK[book]; if (!b) return de && window.Refs?.deRef?.(ref) || ref; return `${Array.isArray(b) ? b[de ? 0 : 1] : b || book} ${ch}${de ? ',' : ':'}${v}`; };
+const refLabel = (ref, de) => { const { book, ch, v } = parse(ref), b = BOOK[book] || KURZ[book]; if (!b) return de && window.Refs?.deRef?.(ref) || ref; return `${Array.isArray(b) ? b[de ? 0 : 1] : b || book} ${ch}${de ? ',' : ':'}${v}`; };
 // Balken einer Spalte: gleichzeitige nebeneinander (Teilspalten), sehr kurze Zeiten mindestens min hoch, der nächste rückt nach
 function pack(list, y, min, single) { // single: Könige folgen aufeinander, also immer eine Spalte
   const cols = [];
@@ -60,7 +61,7 @@ function outlineItems(ranges, outlines) {
 const WEB = 'https://safran.talmud.de/safran/';
 const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
 const fromHash = h => { const m = /^#Zeitleiste(?:=([\w-]*))?$/i.exec(h || ''); return m && (m[1] || ''); }; // null: kein Link zur Zeitleiste
-function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, openTopic, openPerson, openSage, current }) {
+function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, openArticle, openTopic, openPerson, openSage, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -158,6 +159,20 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, 
     });
     el.innerHTML = (li.length ? row(t('Aussprüche bei Bacher'), `<ul>${li.map(([ref, s], i) => `<li><button type="button" class="zlLink" data-ref="${esc(ref)}">${i ? esc(s) : `<b>${esc(s)}</b>`}</button></li>`).join('')}</ul>`) : '') + (rel ? row(t('Lehrer und Schüler'), rel) : '');
   }
+  // Personen: Beschreibung, Familie, Stellen je Buch und Wege, wie in der Personenkarte. Verwandte, die selbst in der Leiste stehen, führen dorthin, die anderen zu ihrer Karte
+  async function mensch(id, el, row, still) {
+    const P = await window.LibraryPersons?.facts(V.ps[id][0]); if (!P || !still()) return;
+    const inLeiste = i => Object.keys(V.ps).find(k => V.ps[k][0] === i && byId.has(k));
+    const wer = p => { const z = inLeiste(p.i), f = p.flag ? ` <small class="muted">(${esc(t(p.flag))})</small>` : ''; if (z) return `<button type="button" class="zlLink zlDa" data-hin="${esc(z)}" title="${esc(t('In der Zeitleiste zeigen'))}">${esc(byId.get(z)[1] !== 'e' || z === 'awraham' ? bare(pick(byId.get(z), 5)) : de() && /^(\S+) (?:wird|kommt|regiert) /.exec(byId.get(z)[5])?.[1] || p.name)}</button>${f}`;
+      return p.key && p.ref ? `<button type="button" class="zlLink" data-wer="${esc(p.key)}" data-wo="${esc(p.ref)}" title="${esc(p.he + ' · ' + t('Personenkarte'))}">${esc(p.name)}</button>${f}` : esc(p.name) + f; };
+    const kurz = (l, n = 6) => l.slice(0, n).map(wer).join(', ') + (l.length > n ? `<span class="zlRest" hidden>, ${l.slice(n).map(wer).join(', ')}</span> <button type="button" class="zlLink" data-rest="1">${esc(t('+{} weitere', l.length - n))}</button>` : '');
+    const z = (label, h) => h ? `<p><span class="muted">${esc(t(label))}:</span> ${h}</p>` : '', allein = P.partner.filter(x => !x.kinder.length), mit = P.partner.filter(x => x.kinder.length);
+    const fam = z('Eltern', kurz(P.eltern)) + z('Geschwister', kurz(P.geschwister)) + (P.partner.length ? `<p><span class="muted">${esc(t(P.sex === 'F' ? 'Partner und Kinder' : 'Frauen und Kinder'))}:</span></p><ul class="zlPaar">${mit.map(x => `<li>${wer(x)} → ${kurz(x.kinder)}</li>`).join('')}${allein.length ? `<li>${kurz(allein)}</li>` : ''}</ul>` : '') + z(P.partner.length ? 'weitere Kinder' : 'Kinder', kurz(P.kinder, 8));
+    const buch = P.buecher.map(x => `<button type="button" class="zlLink" data-ref="${esc(x.ref)}" title="${esc(t('Erste Stelle:') + ' ' + refLabel(x.ref, de()))}">${esc(refLabel(x.b + ' 1:1', de()).replace(/ 1[,:]1$/, ''))}</button> <small class="muted">${x.n}</small>`).join(' · ');
+    const wege = window.__safranShowRoute ? P.wege.map(r => `<button type="button" data-weg="${esc(r.id)}" title="${esc(refLabel(r.ref, de()))}">🧭 ${esc(r.name)}</button>`) : [];
+    if (P.kennz.length) dlg.querySelector('.zlInfo .zlWhen').insertAdjacentHTML('afterend', `<p class="zlKz">${P.sex === 'F' ? '♀ ' : ''}${P.kennz.slice(0, 2).map(([l, u]) => `${esc(l)}${u ? ` <a class="anExt" data-url="${esc(u)}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</p>`);
+    el.innerHTML = (fam ? row(t('Familie'), fam) : '') + (P.verse ? row(`${t('Im Tanach')} (${t(P.verse === 1 ? '1 Vers' : '{} Verse', P.verse)})`, `<p>${buch}</p>`) : '') + (wege.length ? row(t('Wege auf der Karte'), `<p class="zlDo">${wege.slice(0, 4).join('')}${wege.length > 4 ? `<span class="zlRest" hidden>${wege.slice(4).join('')}</span><button type="button" class="zlLink" data-rest="1">${esc(t('+{} weitere', wege.length - 4))}</button>` : ''}</p>`) : '') + `<p class="muted zlQ">${esc(t('Familie und Stellen'))}: STEPBible TIPNR${P.kennz.length ? ' · DAHPN' : ''}</p>`;
+  }
   // Unter der Erklärung: Zeitgenossen, Abschnitte der Gliederung, Lexikon und Thema
   async function more(it) {
     const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
@@ -167,11 +182,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, 
     const R = V.rb[id];
     if (R?.w && openSage) q.insertAdjacentHTML('afterbegin', `<button type="button" data-sage="${esc(id)}" title="${esc(t('Lehrer, Schüler und Stellen dieses Gelehrten'))}">👤 ${esc(t('Gelehrtenkarte'))}</button>`);
     if (R?.g && window.__rbGenLabel) a.querySelector('.zlWhen').insertAdjacentHTML('beforeend', ` <small class="muted">· ${esc(window.__rbGenLabel(R.g))}</small>`);
-    q.insertAdjacentHTML('afterend', `<div class="zlRb"></div><div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
+    q.insertAdjacentHTML('afterend', `<div class="zlRb"></div><div class="zlPs"></div><div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
     const W = words(D, it), dazu = it[1] !== 'p';
     if (W.length) a.querySelector('.zlGl').insertAdjacentHTML(dazu ? 'afterend' : 'beforebegin', row(t(dazu ? 'Prophetenworte aus dieser Zeit' : 'Datierte Worte'), `<ul>${W.map(w => `<li><button type="button" class="zlLink" data-ref="${esc(w[3])}"><b>${esc(when(w[2]))}</b> ${esc(refLabel(w[3], de()))}: ${esc(w[de() ? 4 : L() === 'he' ? 6 : 5])}</button></li>`).join('')}</ul>`));
     const still = () => !a.hidden && sel === id;
     if (R) await sage(R, a.querySelector('.zlRb'), row, still);
+    if (V.ps[id]) await mensch(id, a.querySelector('.zlPs'), row, still).catch(() => {});
     if (!still()) return;
     if (V.gl[id]) {
       const O = Object.fromEntries(await Promise.all([...new Set(V.gl[id].map(r => r[0]))].map(async b => [b, await window.outline.get(b).catch(() => null)]))); if (!still()) return;
@@ -213,7 +229,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, 
   function toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-    if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.station || d.cos) merken(!d.zu);
+    if (d.zu || d.lex || d.sage || d.person || d.thema || d.ref || d.urim || d.ort || d.station || d.cos || d.wer || d.weg) merken(!d.zu);
     if (d.zu) dlg.close();
     else if (d.teil) teile(b);
     else if (d.info) shut();
@@ -231,6 +247,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, openArticle, 
     else if (d.ref) { dlg.close(); jumpTo(d.ref, e.metaKey || e.ctrlKey); }
     else if (d.urim) { dlg.close(); Promise.resolve(jumpTo(d.urim)).then(() => window.__teilenOeffnen?.({ ref: d.urim, k: 'Urim' })); }
     else if (d.ort) { dlg.close(); showPlace(+d.ort); }
+    else if (d.wer) { const p = parse(d.wo); dlg.close(); openPerson(d.wer, { book: p.book, chap: String(p.ch), verse: p.v }); }
+    else if (d.weg) { dlg.close(); showRoute(d.weg); }
     else if (d.station) { dlg.close(); showStation(d.station); }
     else if (d.cos) { dlg.close(); showCos(d.cos); }
   }

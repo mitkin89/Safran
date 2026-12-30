@@ -48,3 +48,11 @@ test('DAHPN-Kennzeichnung passend zur Namensform, ohne Doppelte; Träger ohne Be
   assert.deepEqual(P.labels(abraham, 'אַבְרָהָם').map(x => x[0]), ['Vater des Isaak, alias Abram']);
   assert.deepEqual(P.labels(lea, 'לֵאָה'), []);
 });
+
+test('Angaben für die Zeitleiste: Familie, Stellen je Buch, Unsicheres gekennzeichnet', async () => {
+  window.loadScript ||= async () => null; require('../map/routes.js'); require('../chronologie-verweise.js'); const V = window.CHRONOLOGIE_VERWEISE.ps, f = id => P.facts(V[id][0]);
+  const j = await f('jiftach'); assert.deepEqual(j.eltern.map(x => x.name), ['Gilead']); assert.equal(j.buecher[0].b, 'Judges'); assert.equal(j.buecher.reduce((s, b) => s + b.n, 0), j.verse); assert(j.wege.length);
+  const d = await f('david'); assert(d.partner.find(x => x.kinder.some(k => k.i === V.schlomo[0]))); assert.equal(d.eltern.find(x => x.name === 'Isai').flag, '');
+  const y = await f('jaakow'); assert(y.verse < 400, 'Volk Israel nicht mitgezählt'); assert(!y.kennz.some(([l]) => /name von/.test(l)));
+  for (const id in V) { const x = await f(id); assert(x, id); for (const r of [...x.eltern, ...x.geschwister, ...x.kinder, ...x.partner]) assert(r.name, id); }
+});
