@@ -269,6 +269,8 @@ Lesen, Suche, Wörterbücher, Notizbücher und Quellenblätter funktionieren ohn
 
 Ein Fehler oder eine Idee? [Eröffne ein Issue](https://github.com/mitkin89/Safran/issues) und nenne Betriebssystem, Safran-Version, Buch, Ausgabe und Stelle. Textbeiträge sollten ihre Quelle und Lizenz angeben.
 
+Für Fragen, Hinweise zu Texten oder ohne GitHub-Konto: [safran@talmud.de](mailto:safran@talmud.de?subject=Safran)
+
 ## Quellen und Lizenz
 
 Safrans Quellcode steht unter der [MIT-Lizenz](LICENSE). **Diese Lizenz gilt nicht für die mitgelieferten Texte und Datensätze.** Einige sind gemeinfrei oder stehen unter CC BY/CC BY-SA; andere erlauben nur nicht kommerzielle Nutzung, darunter CATSS, Kennicott und mehrere ETCBC-/Tal–Florentin-Datensätze. Vor Weitergabe oder Wiederverwendung die vollständige [Quellen- und Lizenzliste](app/SOURCES.de.md) beachten. Die Transkriptionen von Corpus Masoreticum / BIMA stehen unter [CC BY-SA 4.0](app/LICENSE-MASORA.md).

@@ -269,6 +269,8 @@ Reading, search, dictionaries, notebooks and source sheets work without an accou
 
 Found a problem or have an idea? [Open an issue](https://github.com/mitkin89/Safran/issues) and mention your system, Safran version, book, edition and passage. Contributions of texts should name their source and license.
 
+For questions, remarks on texts, or without a GitHub account: [safran@talmud.de](mailto:safran@talmud.de?subject=Safran)
+
 ## Sources and license
 
 Safran’s source code is [MIT-licensed](LICENSE). **That license does not cover the bundled texts and datasets.** Some are public domain or CC BY/CC BY-SA; others allow only non-commercial use, including CATSS, Kennicott and several ETCBC/Tal–Florentin datasets. See the complete [list of sources and licenses](app/SOURCES.md) before redistributing or reusing data. Corpus Masoreticum / BIMA transcriptions are [CC BY-SA 4.0](app/LICENSE-MASORA.md).
