@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline on the phone:** names are no longer cut off; they wrap, are shortened (*Zemach b. Paltoi*) or show just the first name where a reign was brief. The header takes far less room, the columns are narrower, and the note on sources is now at the end.
 - **Timeline, kings:** under Kitchen’s years each king of Israel and Judah now also shows the years given by the *Encyclopaedia Judaica* (2nd ed.), which often counts differently.
 - **“At this passage”, sages:** the list of sages named in a page of Talmud or Midrash was often missing; it now appears, also in the word-by-word view.
 - **Timeline, sages and Bacher:** for the sages the timeline now shows Bacher’s chapters with their themes, teachers and students, the encyclopaedia articles, the topic and the sage card. The other way round, ⏳ in the sage card, in the list of sages of a passage and while reading Bacher opens the timeline at the sage or, if he is not in it, at the time of his generation.
