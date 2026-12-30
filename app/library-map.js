@@ -75,7 +75,7 @@ window.LibraryMap = (() => {
   const MPCOL = { B: '#d6382f', S: '#8e44ad', T: '#1f6fd8', A: '#2e8b57' }, MPORD = ['B', 'S', 'T', 'A'], MPNAME = { B: 'Tanach', S: '2. Tempel', T: 'Tannaiten', A: 'Amoräer' };
   const mapPm = i => (MP.pm || (MP.pm = BM.places.map(p => { let m = 0; p[4].forEach(e => { const q = mapPerOf(e); m |= 1 << Math.max(0, MPORD.indexOf(q === 'O' ? 'S' : q)); }); return m; })))[i]; // Epochen eines Ortes als Bitmaske
   const mapPerMask = () => MPORD.reduce((m, k, n) => m | (MPER.has(k) ? 1 << n : 0), 0);
-  const mapCols = i => { const m = mapPm(i), e = (m & mapPerMask()) || m; return MPORD.filter((k, n) => e >> n & 1).map(k => MPCOL[k]); }; // früheste Epoche zuerst
+  const mapCols = i => { if (MP.over?.farbe?.[i]) return [MP.over.farbe[i]]; const m = mapPm(i), e = (m & mapPerMask()) || m; return MPORD.filter((k, n) => e >> n & 1).map(k => MPCOL[k]); }; // früheste Epoche zuerst
   // Ortstypen der Quellen (OpenBible, ToposText, ALMA) auf Deutsch; werden über I18N weiter übersetzt
   const MTYPE = { settlement: 'Ortschaft', city: 'Stadt', village: 'Dorf', polity: 'Stadt oder Staat', country: 'Land', region: 'Gebiet', 'region/people': 'Gebiet oder Volk', 'people group': 'Volk', river: 'Fluss', 'body of water': 'Gewässer', sea_lake: 'Meer oder See', 'sea/strait': 'Meer', lake: 'See', mountain: 'Berg', 'mountain range': 'Gebirge', hill: 'Hügel', valley: 'Tal', wadi: 'Wadi', campsite: 'Lagerplatz', road: 'Straße', 'pass/road': 'Pass oder Straße', 'mountain pass': 'Pass', canal: 'Kanal', tree: 'Baum', structure: 'Bauwerk', building: 'Gebäude', gate: 'Tor', well: 'Brunnen', spring: 'Wasserquelle', pool: 'Teich', ford: 'Furt', cliff: 'Klippe', island: 'Insel', 'district in settlement': 'Stadtteil', rock: 'Fels', garden: 'Garten', altar: 'Altar', special: 'besonderer Ort', 'natural area': 'Landschaft', hall: 'Halle', field: 'Feld', forest: 'Wald', room: 'Raum', fortification: 'Festung', 'stone heap': 'Steinhaufen', 'sanctuary/temple': 'Heiligtum', deme: 'Demos', battlefield: 'Schlachtfeld', cape: 'Kap', monument: 'Denkmal', harbor: 'Hafen', location: 'Örtlichkeit' };
   const mapTypeT = ty => { const de = MTYPE[ty]; if (!de) return ty || ''; const k = 'Ortstyp: ' + de, v = I18N.t(k); return v === k ? de : v; }; // Schlüssel mit Vorsatz, damit einzelne Wörter (See, Tor, Land) nicht anderswo in der Oberfläche übersetzt werden
@@ -243,7 +243,7 @@ window.LibraryMap = (() => {
     const areaFont = `italic 600 ${13.5 * r}px ${FONT}`; g.font = areaFont;
     chap.filter(isArea).sort((a, b) => b.n - a.n).forEach(o => { const name = mapLabel(o.i), tw = mapTextWidth(g, name), bb = { x: o.x - tw / 2 - 3 * r, y: o.y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (inside(bb) && !hit(bb)) { o.area = true; o.lb = bb; o.name = name; boxes.push(bb); } else boxes.push({ x: o.x - R0 - 2 * r, y: o.y - R0 - 2 * r, w: 2 * R0 + 4 * r, h: 2 * R0 + 4 * r }); });
-    gebNamen(g, r, { boxes, hit, inside, txt }); g.lineJoin = 'round';
+    blattZahlen(g, r, { boxes, inside }); gebNamen(g, r, { boxes, hit, inside, txt }); g.lineJoin = 'round';
     // Grundbeschriftung (Gewässer, Landschaften), dezent und nur wo nichts anderes liegt
     g.font = `italic ${12 * r}px ${FONT}`;
     const shown = new Set(MP.lay.map(o => BM.places[o.i][0]));
@@ -268,7 +268,7 @@ window.LibraryMap = (() => {
       shape(); g.fillStyle = unc ? 'rgba(255,255,255,.82)' : col; g.fill(); g.lineWidth = (unc ? 2.4 : MP.dense && !on ? 1.3 : 2) * r; g.strokeStyle = unc ? col : '#fff'; g.stroke();
       if (on) { g.beginPath(); g.arc(o.x, o.y, R + 1.8 * r, 0, 7); g.lineWidth = 1.2 * r; g.strokeStyle = '#222'; g.stroke(); }
     };
-    chap.forEach(o => { if (o.bub || o.area || o.i === MP.sel) return; g.globalAlpha = fade(o) ? 0.3 : 1; marker(o, false); }); g.globalAlpha = 1;
+    chap.forEach(o => { if (o.bub || o.area || o.i === MP.sel) return; g.globalAlpha = fade(o) ? 0.3 : 1; marker(o, false); }); g.globalAlpha = 1; blattZahlen(g, r, { boxes, inside }, true);
     chap.forEach(o => { if (!o.bub) return; const R = (10 + Math.min(5, o.bub.length / 8)) * r, t = String(o.bub.length); o.R = R; g.beginPath(); g.arc(o.x, o.y, R, 0, 7); g.fillStyle = 'rgba(255,255,255,.94)'; g.fill(); g.lineWidth = 2.4 * r; g.strokeStyle = col1(o.i); g.stroke();
       g.font = `700 ${11 * r}px ${FONT}`; g.fillStyle = '#222'; g.fillText(t, o.x - mapTextWidth(g, t) / 2, o.y + 0.5 * r); });
     if (MP.sel >= 0) { // andere mögliche Lagen des gewählten Ortes (unter 5 % nur in der Liste)
@@ -896,9 +896,28 @@ window.LibraryMap = (() => {
     return `<div class="geb"><h5>${host.esc(t('Reiche der Zeit'))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => `<div class="gebZ"><i style="--gc:${GEB[a][0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${host.esc(gebSpr(G.t))}</p><p class="muted">${host.esc(gebSpr(G.u))}</p><p class="rcred">${host.esc(gebSpr(G.q))}</p>` : ''}</div>`;
   }
   function gebGanz() { const G = gebStand(); if (!G) return; mapFitPts(G.g.flatMap(x => x.p).map(p => mapXY(...p)), MAPZ); mapClamp(); MP.fit = null; mapDraw(); }
+  // Themenblätter (map/blaetter.js): Listen aus dem Text wie die Gaue Schlomos, je Gruppe eine Farbe
+  const BLF = ['#c2410c', '#1d4ed8', '#15803d', '#a21caf', '#b91c1c', '#0e7490', '#a16207', '#4338ca', '#0f766e', '#be185d', '#4d7c0f', '#6b21a8'];
+  const blaetter = s => (window.KARTEN_BLAETTER || []).filter(b => b.st.includes(s.id)), blattAn = () => MP.over?.blatt || null;
+  function blattZeigen(id) {
+    const s = ZT.list[ZT.k], B = blaetter(s).find(b => b.id === id); if (!B || blattAn() === B) { zeitGo(ZT.k, true); return; }
+    zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = zeitIdx(o[0]); if (i >= 0 && !names[i]) { names[i] = gebSpr(o.slice(1)); farbe[i] = BLF[k % 12]; if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
+    const list = Object.keys(names).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, farbe, zeit: true, blatt: B }; MP.cur = list; MP.vsel = null; MP.vnum = 0; MP.sel = -1; MP.grp = null; MP.route = null; host.$('#mapRoute').value = '';
+    cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
+  }
+  function blattZahlen(g, r, { boxes, inside }, malen) { // Nummer der Gruppe an ihrer Lage
+    const B = blattAn(); if (!B) return; g.save(); g.font = `700 ${12.5 * r}px Georgia, serif`;
+    B.g.forEach((x, k) => { if (!x.z) return; const [X, Y] = mapXY(...x.m), cx = X * MP.s + MP.tx, cy = Y * MP.s + MP.ty, tw = mapTextWidth(g, x.z), b = { x: cx - tw / 2 - 6 * r, y: cy - 10 * r, w: tw + 12 * r, h: 20 * r }; if (!inside(b)) return; if (!malen) { boxes.push(b); return; }
+      g.beginPath(); g.roundRect(b.x, b.y, b.w, b.h, 10 * r); g.fillStyle = BLF[k % 12]; g.fill(); g.lineWidth = 2 * r; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#fff'; g.fillText(x.z, cx - tw / 2, cy + 0.5 * r); });
+    g.restore();
+  }
+  function blattInfo(s) {
+    const l = blaetter(s), B = blattAn(), e = host.esc; if (!l.length) return '';
+    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${e(gebSpr(B.t))}</p><ol>${B.g.map((x, k) => `<li style="--gc:${BLF[k % 12]}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length ? ' ' : ''}${x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${e(gebSpr(B.u))}</p><p class="rcred">${e(gebSpr(B.q))}</p>` : ''}</div>`;
+  }
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
-    const s = ZT.list[ZT.k], px = [...s.i.filter(i => i >= 0).map(i => BM.places[i]).filter(mapInMap).map(mapPx), ...(MP.route ? MP.route.lines.flat().map(c => mapXY(c[0], c[1])) : [])];
+    const s = ZT.list[ZT.k], B = blattAn(), px = [...(B ? MP.cur.map(c => c.i) : s.i).filter(i => i >= 0).map(i => BM.places[i]).filter(mapInMap).map(mapPx), ...(MP.route ? MP.route.lines.flat().map(c => mapXY(c[0], c[1])) : []), ...(B ? B.g.filter(x => x.m).map(x => mapXY(...x.m)) : [])];
     const { d } = mapSize(); mapFitPts(px, (px.length > 1 ? 3 : 1.5) * d); mapClamp();
   }
   function zeitGo(k, sanft) {
@@ -917,7 +936,7 @@ window.LibraryMap = (() => {
   function zeitVon(i) { if (!MP.over?.zeit || MP.sel >= 0 || !MP.vsel || MP.vsel.has(i)) return null; const sec = ZT.list[ZT.k].sec; let best = null; ZT.list.forEach((s, k) => { if (s.sec === sec && s.i.includes(i) && (best == null || Math.abs(k - ZT.k) < Math.abs(best - ZT.k))) best = k; }); return best; }
   function zeitInfo() {
     const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fo = s.orte.filter(o => o.f).map(o => o.n), W = s.wege.map(zeitWeg).filter(Boolean);
-    return window.__zeitStationen.text(s.id) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
+    return window.__zeitStationen.text(s.id) + blattInfo(s) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
       (W.length ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>${MP.route ? `<div class="sub rcred">${host.esc(t('Routen: UBS MARBLE / Leen Ritmeyer (CC BY-SA 4.0). Bibelstelle und Richtung von Safran zugeordnet, ungefähr.'))}</div>` : ''}` : '') + gebInfo();
   }
   function zeitStand() { // Leiste passend zum Zustand der Karte
@@ -1029,6 +1048,7 @@ window.LibraryMap = (() => {
     host.$('#rOut').addEventListener('click', e => { if (host.$('#mapPanel').hidden || MP.over) return; const rw = e.target.closest('.row[data-l]'); if (!rw || (window.getSelection() + '').trim()) return; const v = +String(rw.dataset.l).split(':').pop(); if (v) mapVerseSet(v); });
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
+      const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
       const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else { host.$('#mapGeb').click(); mapInfo(); } return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }

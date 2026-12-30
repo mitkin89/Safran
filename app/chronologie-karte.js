@@ -15,7 +15,7 @@ return {
   einzug: { o: [['Jericho|35.445', 'Jericho', 'Jericho', 'יריחו']], r: ['054', '055', '056', '061', '064'] }, merenptah: { o: [TH] },
   // Richter
   philister: { o: [['Ashkelon|34.546', 'Aschkelon', 'Ashkelon', 'אשקלון'], ['Gaza|34.464', 'Asa', 'Gaza', 'עזה'], ['Ekron|34.852', 'Ekron', 'Ekron', 'עקרון']] },
-  ehud: { o: [['Jericho|35.445', 'Jericho', 'Jericho', 'יריחו']], r: ['067'] }, gideon: { o: [['Succoth|35.621', 'Sukkot', 'Succoth', 'סוכות']], r: ['069'] }, debora: { o: [['Mount Tabor|35.393', 'Tawor', 'Mount Tabor', 'הר תבור']], r: ['068'] }, awimelech: { o: [SI], r: ['070'] },
+  otniel: { o: [['Debir|35.015', 'Dewir', 'Debir', 'דביר']], r: ['066'] }, ehud: { o: [['Jericho|35.445', 'Jericho', 'Jericho', 'יריחו']], r: ['067'] }, gideon: { o: [['Succoth|35.621', 'Sukkot', 'Succoth', 'סוכות']], r: ['069'] }, debora: { o: [['Mount Tabor|35.393', 'Tawor', 'Mount Tabor', 'הר תבור']], r: ['068'] }, awimelech: { o: [SI], r: ['070'] },
   schimschon: { o: [['Gaza|34.464', 'Asa', 'Gaza', 'עזה']], r: ['072'] }, jiftach: { o: [['Mizpah|35.777', 'Mizpa in Gilad', 'Mizpah in Gilead', 'מצפה גלעד']], r: ['071'] },
   afek: { o: [['Aphek|34.93', 'Afek', 'Aphek', 'אפק'], ['Shiloh|35.29', 'Schilo', 'Shiloh', 'שילה']], r: ['077', '078'] }, schmuel: { o: [['Ramah|35.232', 'Rama', 'Ramah', 'רמה']], r: ['080', '079'] },
   // Königszeit

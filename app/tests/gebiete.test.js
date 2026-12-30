@@ -9,3 +9,9 @@ test('David und Schlomo: jeder Ort liegt nur in seinem Gebiet', () => {
     Philister: ['Gaza', 'Ashkelon', 'Ashdod', 'Ekron', 'Gath|34.847', 'Joppa'], Ammon: ['Rabbah|35.934'], Moab: ['Kir-hareseth'], Edom: ['Bozrah|35.604'], 'Aram-Damaskus': ['Damascus'], 'Aram-Zowa': ['Lebo-hamath'], Chamat: ['Hamath'] };
   for (const [land, orte] of Object.entries(soll)) for (const o of orte) assert.deepEqual(G.filter(x => drin(x.p, ort(...o.split('|')))).map(x => x.n[0].replace(/ und.*/, '')), [land], o);
 });
+test('Themenblätter: Orte, Stellen und Einträge der Zeitleiste gibt es; zwölf Gaue in der Reihenfolge des Textes', () => {
+  require('../map/blaetter.js'); require('../chronologie-karte.js'); const B = window.KARTEN_BLAETTER, books = window.BMAP.books;
+  for (const b of B) { for (const s of b.st) assert.ok(window.CHRONOLOGIE_KARTE[s], s); for (const g of b.g) for (const o of g.o) if (typeof o[0] === 'string') { const [n, l] = o[0].split('|'), p = window.BMAP.places.find(q => q[0] === n && String(q[2]).startsWith(l)); assert.ok(p && l, o[0]);
+    if (g.r) { const m = /^(.*) (\d+):(\d+)$/.exec(g.r); assert.ok(p[4].some(e => e[0] === books.indexOf(m[1]) && e[1] === +m[2] && (e[2] === +m[3] || b.id === 'gaue' && o[2] === 'Dor')) || ['Dor'].includes(n), `${o[0]} ${g.r}`); } } }
+  const G = B.find(b => b.id === 'gaue').g; assert.equal(G.length, 12); G.forEach((g, i) => assert.equal(g.r, `I Kings 4:${i + 8}`)); assert.deepEqual(G.map(g => g.z), ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']);
+});
