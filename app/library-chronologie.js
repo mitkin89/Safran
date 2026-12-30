@@ -66,15 +66,29 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
   // „63 v.“, „70 n.“, „4 v.–6 n.“; ohne Zusatz ist v. gemeint. Nur die Jahre, wo der Abschnitt den Zusatz schon trägt
   const era = s => / [vn]\./.test(s) ? s.split(/(?<= [vn]\.)–|(?<=Jh\.)–(?=\D)/).map((p, i, l) => { const z = / n\.$/.test(p) ? '{} n.' : / v\.$/.test(p) ? '{} v.' : ''; p = wann(p.replace(/ [vn]\.$/, '')); return z ? t(z, p) : p; }).join('–') : t('{} v.', wann(s));
   const kurz = s => (s.match(/ v\./g) || []).length && / n\./.test(s) ? era(s) : / [vn]\./.test(s) ? wann(s.replace(/ [vn]\.$/, '')) : when(s);
-  let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0;
+  let dlg = null, D = null, V = null, topics = null, alle = false, byId = null, sel = null, bild = null, hidden = new Set(), widthT = 0, lupeT = 0;
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
     dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
+    if (matchMedia('(hover: hover)').matches) { // Maus über einem Fund: das ganze Bild größer daneben
+      dlg.addEventListener('mouseover', e => { const f = e.target.closest('.zlFund'); if (f) { clearTimeout(lupeT); lupeT = setTimeout(() => lupe(f), 90); } else lupe(null); });
+      dlg.addEventListener('mouseleave', () => lupe(null)); dlg.addEventListener('scroll', () => lupe(null), true);
+    }
     dlg.addEventListener('close', () => { const q = $('#ctxMenu'); if (q) q.hidden = true; });
     addEventListener('resize', () => { clearTimeout(widthT); widthT = setTimeout(() => { if (dlg.open) keep(render); }, 200); });
+  }
+  function lupe(f) {
+    clearTimeout(lupeT); dlg.querySelector('.zlLupe')?.remove(); if (!f || !f.isConnected || !dlg.open) return;
+    const it = byId.get(f.dataset.id), p = bild.get(it[11].b); if (!p) return;
+    const g = document.createElement('figure'); g.className = 'zlLupe'; g.innerHTML = `<img src="vfv-bilder/${encodeURIComponent(p.f)}" alt=""><figcaption><b>${esc(pick(it, 5))}</b> ${esc(era(it[4]))}</figcaption>`;
+    const at = () => { // rechts neben der Spalte (die anderen Funde bleiben frei), sonst links; immer ganz im Fenster
+      const r = f.getBoundingClientRect(), d = dlg.getBoundingClientRect(), w = g.offsetWidth, h = g.offsetHeight, x = f.parentElement.getBoundingClientRect().right + 6, right = x + w <= d.right - 8;
+      g.style.left = (right ? x : Math.max(d.left + 8, r.left - 12 - w)) - d.left - dlg.clientLeft + 'px'; g.style.top = Math.min(Math.max(r.top + r.height / 2 - h / 2, d.top + 8), d.bottom - h - 8) - d.top - dlg.clientTop + 'px';
+    };
+    dlg.append(g); at(); const img = g.firstChild; img.onload = () => { at(); g.classList.add('da'); }; img.onerror = () => g.remove(); if (img.complete && img.naturalWidth) img.onload();
   }
   const box = () => dlg.querySelector('.zlScroll');
   // nur die Liste rollen; scrollIntoView würde auch den Rahmen des Fensters verschieben
@@ -94,7 +108,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, cu
       const ticks = []; for (let v = Math.floor((from - 1) / step) * step; v > to; v -= step) ticks.push(`<i style="top:${y(v)}px"><b>${Math.abs(v)}</b></i>`);
       const cols = lanes.map(k => {
         if (k === 'f') { const l = packFinds(D.fu.filter(hier), y, fz, fn), cut = v => Math.min(H, Math.max(0, y(v)));
-          return { w: `${fn * (fz + 3) + 6}px`, k, html: `<div class="zlLane zl-f">${l.map(({ it, c, top }) => { const x = it[11], i = D.fu.indexOf(it); return `${x.a ? `<i class="zlSpan" data-id="${it[0]}" style="top:${cut(x.a)}px;height:${cut(x.z) - cut(x.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${esc(pick(it, 5) + ', ' + era(it[4]))}" title="${esc(pick(it, 5) + ', ' + era(it[4]))}" style="top:${top}px;inset-inline-start:${6 + c * (fz + 3)}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join('')}</div>` }; }
+          return { w: `${fn * (fz + 3) + 6}px`, k, html: `<div class="zlLane zl-f">${l.map(({ it, c, top }) => { const x = it[11], i = D.fu.indexOf(it); return `${x.a ? `<i class="zlSpan" data-id="${it[0]}" style="top:${cut(x.a)}px;height:${cut(x.z) - cut(x.a)}px"></i>` : ''}<button type="button" class="zlFund" data-id="${it[0]}" aria-label="${esc(pick(it, 5) + ', ' + era(it[4]))}" style="top:${top}px;inset-inline-start:${6 + c * (fz + 3)}px;background-position:${i % 8 / 7 * 100}% ${Math.floor(i / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>`; }).join('')}</div>` }; }
         const bars = pack(own(k), y, min, EINE.has(k)), n = Math.max(1, ...bars.map(b => b.n)), slim = SCHMAL.has(k);
         return { w: slim ? `${Math.max(66, n * 30)}px` : k === 'v' ? '74px' : '1fr', html: `<div class="zlLane zl-${k}">${bars.map(b => `<button type="button" class="zlBar${slim ? ' slim' : ''}${b.it[11].f ? ' offen' : ''}${b.h < 34 ? ' kurz' : ''}" data-id="${b.it[0]}" style="top:${b.top}px;height:${b.h - 1}px;${slim ? `left:${b.c * 30}px;width:29px` : `left:${b.c / n * 100}%;width:calc(${100 / n}% - 2px)`}" title="${esc(pick(b.it, 5) + ', ' + era(b.it[4]))}"><span>${esc(pick(b.it, 5))}</span>${!slim && b.h >= 34 ? `<small>${esc(kurz(b.it[4]))}</small>` : ''}${k === 'p' ? [...new Set(D.wo.filter(w => w[0] === b.it[0]).map(w => Math.round(y(w[1]) - b.top)))].map(v => `<i class="zlWort" style="top:${Math.min(b.h - 7, Math.max(2, v - 3))}px"></i>`).join('') : ''}</button>`).join('')}</div>`, k };
       });
