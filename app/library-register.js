@@ -1,9 +1,9 @@
 // Gemeinsames Register (register-data.js, tools/register/build.py): Personen, Orte und Dinge mit fester Kennung („p:akiba“),
-// daran Encyclopaedia Judaica, Hamburger, Bacher, Krauss, Löw, Wortkarte, Karte und Sachkategorie.
+// daran Encyclopaedia Judaica, Jüdisches Lexikon, Hamburger, Bacher, Krauss, Löw, Wortkarte, Karte und Sachkategorie.
 // Im Wörterbuch steht unter jedem Artikel, wo dieselbe Person, derselbe Ort oder dieselbe Sache sonst noch vorkommt.
 window.LibraryRegister = (() => {
   'use strict';
-  const EJ = '0a08d56b8c91', HB = { 1: '400f4b85d271', 2: '81da38b78f57', 3: 'f8c81259efeb' }, KR = 'a165571fb5cb', LO = '1642ad43f5b7';
+  const EJ = '0a08d56b8c91', HB = { 1: '400f4b85d271', 2: '81da38b78f57', 3: 'f8c81259efeb' }, JL = '4c0e72b934f4', KR = 'a165571fb5cb', LO = '1642ad43f5b7';
   const KIND = { p: 'Person', o: 'Ort', d: 'Sache' };
   let host = null, loading = null, ix = null, want = null;
   const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
@@ -26,6 +26,7 @@ window.LibraryRegister = (() => {
     for (const n of R) {
       const o = n[3]; x.id.set(n[0], n);
       for (const k of o.e || []) x.art.set(EJ + ':' + k, n);
+      for (const [k] of o.j || []) x.art.set(JL + ':' + k, n);
       for (const [v, k] of o.h || []) x.art.set(HB[v] + ':' + k, n);
       for (const [k] of o.k || []) x.art.set(KR + ':' + k, n);
       for (const [k] of o.w || []) x.art.set(LO + ':' + k, n);
@@ -50,6 +51,7 @@ window.LibraryRegister = (() => {
   function links(n, { skip = '', have = null, bacher = null, card = true, map = true } = {}) {
     const o = n[3], t = I18N.t, out = [], art = (id, k, head, label, title) => { if (id + ':' + k !== skip && (!have || have.has(id))) out.push({ art: true, label, title: title || head, run: () => openArticle(id, k, head, have && have.get(id)) }); };
     if (o.e) art(EJ, o.e[0], n[1], 'Encyclopaedia Judaica');
+    for (const [k, h] of o.j || []) art(JL, k, h, 'Jüdisches Lexikon');
     // mehrere Hamburger-Artikel: Band dazu, im selben Band auch das Stichwort („Hamburger II: Parabel“)
     for (const [v, k, h] of o.h || []) art(HB[v], k, h, 'Hamburger' + (o.h.length > 1 ? ' ' + ['', 'I', 'II', 'Suppl.'][v] + (o.h.filter(x => x[0] === v).length > 1 ? ': ' + h : '') : ''));
     for (const [k, h] of (o.w || []).slice(0, 3)) art(LO, k, h, 'Löw', h);
@@ -109,7 +111,7 @@ window.LibraryRegister = (() => {
   async function decorate(results, root, current) {
     const w = want; want = null;
     if (w) { const i = results.findIndex(x => x.dictId === w.id && x.k === w.k); if (i > 0) root.querySelector('#dentry' + i)?.scrollIntoView({ block: 'start' }); }
-    if (!results.some(x => x.dictId === EJ || x.dictId === LO || x.dictId === KR || Object.values(HB).includes(x.dictId))) return;
+    if (!results.some(x => x.dictId === EJ || x.dictId === JL || x.dictId === LO || x.dictId === KR || Object.values(HB).includes(x.dictId))) return;
     let have, B; try { await load(); have = new Map((await window.offline.dictList()).list.map(d => [d.id, d.name])); } catch { return; }
     if (results.some(x => ix.art.get(x.dictId + ':' + x.k)?.[3].b != null)) B = await window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS).then(() => window.BACHER_RABBIS, () => null);
     if (!current()) return;

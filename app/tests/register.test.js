@@ -15,6 +15,7 @@ test('Register: jeder Verweis trifft das genannte Stichwort', () => {
   for (const n of R) {
     const o = n[3];
     if (o.e) assert.equal(d('0a08d56b8c91').heads[o.e[0]][0], n[1]);
+    for (const [k, h] of o.j || []) { assert.equal(d('4c0e72b934f4').heads[k][0], h); assert.ok(!/noch geschützt/.test(d('4c0e72b934f4').html[k].slice(0, 700)), 'geschützt: ' + h); }
     for (const [v, k, h] of o.h || []) assert.equal(d(HB[v]).heads[k][0], h);
     for (const [k, h] of o.k || []) assert.equal(d('a165571fb5cb').heads[k][0], h);
     for (const [k, h] of o.w || []) assert.equal(d('1642ad43f5b7').heads[k][0], h);
@@ -24,7 +25,7 @@ test('Register: jeder Verweis trifft das genannte Stichwort', () => {
 });
 test('Register: ein Artikel, ein Bacher-Kapitel, ein Gelehrter gehört nur zu einem Eintrag', () => {
   const seen = new Set();
-  for (const n of R) for (const k of [...(n[3].e || []).map(x => 'e' + x), ...(n[3].h || []).map(x => 'h' + x[0] + ':' + x[1]), n[3].b != null && 'b' + n[3].b, n[3].r != null && 'r' + n[3].r].filter(Boolean)) { assert.ok(!seen.has(k), n[0] + ' ' + k); seen.add(k); }
+  for (const n of R) for (const k of [...(n[3].e || []).map(x => 'e' + x), ...(n[3].j || []).map(x => 'j' + x[0]), ...(n[3].h || []).map(x => 'h' + x[0] + ':' + x[1]), n[3].b != null && 'b' + n[3].b, n[3].r != null && 'r' + n[3].r].filter(Boolean)) { assert.ok(!seen.has(k), n[0] + ' ' + k); seen.add(k); }
 });
 test('Register: bekannte Zuordnungen', () => {
   const rab = k => w.RABBIS[id(k)[3].r][0];
@@ -57,4 +58,11 @@ test('Register: Dinge hängen am richtigen Bibelwort und an mehreren Wörtern', 
 });
 test('Register: Bachers Kapitel und Sefarias Zeitangabe widersprechen sich nie (Tannait/Amoräer)', () => {
   for (const n of R) if (n[3].b != null && n[3].r != null) { const g = w.RABBIS[n[3].r][3], b = w.BACHER_RABBIS.p[n[3].b][1]; if (g && g !== 'TA') assert.equal(b === 'T', /^[TZ]/.test(g), n[0]); }
+});
+test('Register: Jüdisches Lexikon am richtigen Eintrag', () => {
+  const j = l => (ix.l.get(l) || []).flatMap(n => (n[3].j || []).map(x => x[1]));
+  assert.ok(j('530').includes('Glaube')); assert.ok(j('7676').includes('Sabbat'));
+  assert.ok(id('p:raschi')[3].j); assert.ok(id('p:akiba')[3].j.some(x => x[1] === 'Akiba ben Josef'));
+  const alle = R.flatMap(n => (n[3].j || []).map(x => x[1])); assert.ok(alle.length > 1800);
+  assert.ok(!alle.some(h => /^(Jesus|Golgata|Menschensohn|Gottessohn|Heiliger Geist|Nazarener|Tolĕdot Jeschu|Paulus|Christ)/.test(h)));
 });
