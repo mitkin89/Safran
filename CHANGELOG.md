@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **Timeline, more in the info panel:** the sections of the book’s outline that belong to a king or event (a click opens the passage), who lived or ruled at the same time, the articles in the *Encyclopaedia Judaica*, the *Jüdisches Lexikon* and Hamburger, and the topic page.
+- **Browser version, loading screen:** switching to another app while Safran loads no longer brings up “Loading is taking unusually long or has failed”, and the message goes away by itself if the rest still arrives.
 - **Timeline, finds:** a new column shows 52 archaeological finds as small round pictures at the height of their year, from the tomb at Beni Hasan to the tomb of Cyrus. A click opens the picture with a short explanation, verse and source; where only the century is known, a pale line marks the span. Events and kings show a matching find too. The column can be hidden.
 - **Browser version:** below the calendar on the “New tab” page a small card points to the free app for Mac, Windows and Linux, which works offline. The × hides it for good.
 - **Timeline** (in the study tools beside the map, on phones also under “More”): from Abraham to Nehemiah, with kings, judges, prophets, powers and events. Dates follow K. A. Kitchen; the patriarchs are given with approximate years. A click shows verses, a short explanation, the source, the map and related ancient texts. It opens at the time of the current chapter.
