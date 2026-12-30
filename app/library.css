@@ -1907,8 +1907,11 @@ body.head-stick .illeg { position: sticky; top: calc(var(--stick-top, 40px) + va
 #wcBody .wcTrSrc.cmp { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 :is(#fmBody,#fmCorpusBody) .fmTrBar .fmTrN { flex-basis: 100%; font-size: 11.5px; margin: 2px 0 0; }
 /* die Wiedergabe richtet sich nach der hebräischen Form (20px): .62em, zwei Zeilen statt abgeschnitten */
-#fmBody.fmTrOn .fmF { flex-wrap: wrap; justify-content: center; vertical-align: top; font-size: 20px; max-width: 100%; }
-#fmBody.fmTrOn .fmF > span[lang=he] { font-size: 1em; }
+:is(#fmBody,#fmCorpusBody).fmTrOn .fmT .fmF { flex-wrap: wrap; justify-content: center; vertical-align: top; font-size: 20px; max-width: 100%; }
+/* Wiedergabe immer unter der Form, auch wenn sie daneben Platz hätte */
+:is(#fmBody,#fmCorpusBody).fmTrOn .fmT .fmF > .fmTrL { flex: 0 0 100%; max-width: 100%; }
+:is(#fmBody,#fmCorpusBody).fmTrOn .fmT .fmF > .fmTrL > span { max-width: 15em; margin-inline: auto; }
+:is(#fmBody,#fmCorpusBody).fmTrOn .fmT .fmF > span[lang=he] { font-size: 1em; }
 :is(#fmBody,#fmCorpusBody) .fmF > .fmTrL { flex-basis: 100%; direction: ltr; text-align: center; font: 400 .62em/1.3 var(--ui-font, system-ui, sans-serif); color: color-mix(in srgb, var(--fg) 78%, var(--muted)); max-width: min(15em, 100%); margin: 0 auto 2px; white-space: normal; overflow-wrap: anywhere; }
 :is(#fmBody,#fmCorpusBody) .fmF > .fmTrL[dir=rtl] { direction: rtl; }
 :is(#fmBody,#fmCorpusBody) .fmF > .fmTrL .l1, :is(#fmBody,#fmCorpusBody) .fmF > .fmTrL .l2 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }

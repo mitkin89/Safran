@@ -1,4 +1,4 @@
-window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed,readAcademySource,academyVersion}){
+window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,trLines,trValue,trPct,portraitOf,openMishnah,changed,readAcademySource,academyVersion}){
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
@@ -106,6 +106,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const overlap=k=>k==='all'&&scopes.includes('Samaritan'),gOpen=S.grammar||Object.keys(filters).length>0;
   panel.innerHTML=rootControl+lemmaControl+`<div class="wcCorpusScopes" role="group" aria-label="${esc(t('Korpus'))}">${scopes.map(k=>`<button type="button" data-corpus="${k}" aria-pressed="${scope===k}"${overlap(k)?` title="${esc(t('Ohne Gesamtzahl: Tanach und Samaritanus enthalten weitgehend dieselben Tora-Verse.'))}"`:''}>${esc(t(names[k]||k))}${overlap(k)?'':` <small>${api.count(api.filter(rows,k,{})).toLocaleString(I18N.loc)}</small>`}</button>`).join('')}</div>${coverageNote}<button type="button" class="wcGramToggle" data-grammar aria-expanded="${gOpen}">${esc(t('Nach Grammatik filtern'))} ${gOpen?'▴':'▾'}</button><div class="wcCorpusGrammar"${gOpen?'':' hidden'}><div class="wcCorpusFilterTools">${Object.keys(filters).length?`<button type="button" data-reset>${esc(t('Filter zurücksetzen'))}</button>`:''}${extra.length?`<button type="button" data-features aria-expanded="${S.more}">${esc(t('Weitere Merkmale'))} ${S.more?'▴':'▾'}</button>`:''}</div>${entries.filter(([k])=>main.has(k)||S.more||filters[k]).map(row).join('')}</div>`;
 
+  body.classList.remove('fmTrOn');
   const on=!!enabled();$('#formsPanel').classList.toggle('corpus-filtered',on);body.hidden=!on;
   if(!on)return;
   const hits=api.unique(selected),dist=new Map(),fm=new Map();for(const h of hits){const k=h.corpus+'|'+h.title;if(!dist.has(k))dist.set(k,{name:h.title,corpus:h.corpus,n:0});dist.get(k).n+=h.n;}for(const r of selected){if(!fm.has(r.form))fm.set(r.form,[]);fm.get(r.form).push(r);}
@@ -142,7 +143,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const talmudTab=academy&&index.renderings&&(scope==='bavli'||scope==='yerushalmi');
   if(!talmudTab)S.wording=null;
   else if(S.wordingLoaded)S.wording='da';
-  else if(tab==='card'&&S.wording!=='laedt'){
+  else if((tab==='card'||tab==='forms')&&S.wording!=='laedt'){
    const first=S.wording!=='fehler';
    if(first){S.wording='laedt';Promise.all([index.renderings(),load('mishnah-german-case.js',()=>window.MISHNAH_GERMAN_CAPITALISED).catch(()=>null)]).then(()=>{S.wordingLoaded=true;S.wording='da';},()=>{S.wording='fehler';}).then(()=>{if(state===S&&!body.hidden)render();});}
   }
@@ -152,9 +153,12 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   if(mishnah||academy||tosefta){
    if(tab==='concordance')body.innerHTML=`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b></p>`+refs();
    else if(tab==='forms'){
-    S.table=semiticModel(selected,api);
-    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy&&index?.talmud&&(scope==='bavli'||scope==='yerushalmi')?t('Belegte Formen nach Safrans Wortbestimmung des Talmud. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.'):academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):tosefta?t('Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen unter der Tabelle.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.')})+'<div class="wcRefBox" data-form-refs></div>';
-    if(S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
+    // Talmud und Tosefta nach Safrans Wortbestimmung: Tabelle wie im Tanach (talmud-forms.js)
+    S.own=!!selected.length&&selected.every(r=>r.morph&&String(r.hits[0]?.id||'').startsWith('tal-'));
+    S.table=S.own?window.TalmudForms.model(selected,forms(),t):semiticModel(selected,api);
+    body.innerHTML=forms().render(S.table,{esc,t,lemmaLabel:x=>label('lemma',x),note:academy&&index?.talmud&&(scope==='bavli'||scope==='yerushalmi')?t('Belegte Formen nach Safrans Wortbestimmung des Talmud. Vorsilben wie ו, ד, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt. Klick auf eine Form zeigt ihre Stellen.'):academy?t('Belegte Schreibweisen · Formenbestimmungen nach Maʾagarim, soweit vorhanden.'):tosefta?t('Belegte Formen der Wiener Handschrift nach Safrans Wortbestimmung. Klick auf eine Form zeigt ihre Stellen.'):t('Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.')})+'<div class="wcRefBox" data-form-refs></div>';
+    if(S.own){formTranslations(S,talmudTab);showFormRow(S);}
+    else if(S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
    }else {body.innerHTML=window.MishnahWordCard.overview(S,formsList,esc,t);showSelectedForm();}
    return;
   }
@@ -162,6 +166,35 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   body.innerHTML=summary+(tab==='forms'?(greekTable??`<table class="fmT"><tbody>${formsList.map(([f,rs])=>`<tr><td><bdi>${esc(f)}</bdi></td><td>${api.count(rs)}</td><td>${esc([...new Set(rs.flatMap(r=>Object.entries(r.features).flatMap(([k,vs])=>vs.map(v=>label(k,v)))))].join(' · '))}</td></tr>`).join('')}</tbody></table>`):tab==='concordance'?refs():`<section class="wcSec"><h4>${esc(t('Verteilung'))}</h4>${S.ctx.greek?`<div class="wcCorpusLegend">${scopes.filter(k=>k!=='all').map(k=>`<span data-corpus="${k}"><i aria-hidden="true"></i>${esc(t(names[k]||k))}</span>`).join('')}</div>`:''}${window.WordCardChart.render([...dist].map(([key,d])=>({...d,key})),esc,Object.fromEntries(Object.entries(names).map(([k,v])=>[k,t(v)])))}${S.book?`<div class="wcRefBox">${refs(hits.filter(h=>h.corpus+'|'+h.title===S.book))}</div>`:''}</section><section class="wcSec"><h4>${esc(t('Häufigste Formen'))}</h4><div class="wcFiltForms" dir="ltr">${formsList.slice(0,12).map(([f,rs])=>`<span class="fmF" role="button" tabindex="0" data-f="${esc(f)}"><span lang="${S.ctx.greek?'grc':S.ctx.aramaic?'arc':'he'}" dir="auto">${esc(f)}</span><small>${api.count(rs).toLocaleString(I18N.loc)}×</small></span>`).join('')}</div><div class="wcRefBox" data-filt-refs></div></section>`)+note+(selected.some(r=>r.corpus==='Samaritan')?'<p class="muted">'+esc(api.coverage.samaritan)+'</p>':'')+(selected.some(r=>['Aquila','Symmachus','Theodotion'].includes(r.corpus))?'<p class="muted">'+esc(api.coverage.field)+'</p>':'');
   if(greekTable&&S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
   showSelectedForm();
+ }
+ // Wiedergabe unter jeder Form wie im Tanach: Bavli nach Goldschmidt, Jeruschalmi nach Guggenheimer
+ let trOff=false;try{trOff=localStorage.getItem('fmTrTalmud')==='off';}catch{/* ohne Speicher */}
+ function formTranslations(S,talmudTab){
+  S.tr=null;if(!talmudTab||S.wording!=='da')return;
+  const bavli=S.scope==='bavli',lang=bavli?'de':'en',name=bavli?'Goldschmidt':'Guggenheimer',ed=bavli?1:0;
+  const R=window.TalmudForms.renderings(S.selected,{lang,clean:x=>S.api.renderingLabel(x,ed),groups:S.api.mishnahRenderings(S.hits,ed,true,{text:h=>h.tr,english:!bavli,join:true})});
+  if(!R.total)return;
+  const pic=portraitOf?.(name);
+  body.insertAdjacentHTML('afterbegin',`<div class="fmTrBar"><span class="muted">${esc(t('Übersetzung unter den Formen:'))}</span><button type="button" class="wcTrSrc${trOff?'':' on'}" data-tal-tr="on">${pic?`<img class="wcTrPic" src="portraits/${encodeURIComponent(pic.img)}" alt="" loading="lazy">`:''}${name} <small>${R.total.toLocaleString(I18N.loc)}</small></button><button type="button" class="wcTrSrc${trOff?' on':''}" data-tal-tr="off">${esc(t('aus'))}</button>${trOff?'':`<span class="fmTrN muted" dir="auto">${esc(t('Wort für Wort zugeordnet: Subjekt und Hilfsverb stehen oft bei einem anderen Wort. Grau: Bindewort für die Vorsilbe. Klick auf eine Form zeigt alle Wiedergaben und die Stellen.'))}</span>`}</div>`);
+  if(trOff)return;
+  S.tr={R,lang,name};body.classList.add('fmTrOn');
+  for(const chip of body.querySelectorAll('.fmT .fmF[data-i]')){
+   const E=R.entry(chip.dataset.i.split(',').map(Number));if(!E)continue;
+   const [l1,l2,tip]=trLines(E,{labels:R.labels},name),sp=document.createElement('span');
+   sp.className='fmTrL can';sp.lang=lang;sp.dir='ltr';sp.title=tip;sp.innerHTML=`<span class="l1">${l1}</span>${l2?`<span class="l2">${l2}</span>`:''}`;chip.appendChild(sp);
+  }
+ }
+ // Stellen der angeklickten Form als Zeile unter ihrer Tabellenzeile, mit allen Wiedergaben
+ function showFormRow(S){
+  body.querySelectorAll('.fmRefRow').forEach(x=>x.remove());body.querySelectorAll('.fmF.sel').forEach(x=>x.classList.remove('sel'));
+  if(!S.formIndices)return;const key=S.formIndices.join(','),chip=[...body.querySelectorAll('.fmT .fmF[data-i]')].find(x=>x.dataset.i===key);if(!chip)return;
+  chip.classList.add('sel');const fold=chip.closest('details');if(fold)fold.open=true;const hid=chip.closest('.fmMore[hidden]');if(hid){hid.hidden=false;hid.nextElementSibling.hidden=true;}
+  const rows=S.formIndices.map(i=>S.table.forms[i]).filter(Boolean),E=S.tr?.R.entry(S.formIndices),n=x=>x.toLocaleString(I18N.loc),lab=g=>S.tr.R.labels[g]?.forms[0]||t('Andere');
+  const wide=E?E.cores.slice(0,S.allCores?undefined:12):[],rest=E?E.cores.length-wide.length:0;
+  const dist=E?`<div class="fmTrD">${wide.map(x=>`<span class="t" lang="${S.tr.lang}">${trValue(x)}</span><span class="b"><i style="width:${(x.c/E.n*100).toFixed(1)}%"></i></span><small class="n">${n(x.c)}</small><small class="p">${trPct(x.c,E.n)}</small>`).join('')}</div>${rest?`<div class="mr"><button type="button" class="fmTrMore" data-all-cores>${esc(I18N.t('alle {} Wiedergaben zeigen',n(E.cores.length)))}</button></div>`:''}${E.k>1?`<div class="fmTrG"><span class="muted">${esc(t('Nach Grundform:'))}</span> ${E.groups.slice(0,8).map(([g,m])=>`<span class="fm" lang="${S.tr.lang}">${esc(lab(g))} <small>${trPct(m,E.n)}</small></span>`).join(' · ')}${E.groups.length>8?' …':''}</div>`:''}`:'';
+  const tr=document.createElement('tr');tr.className='fmRefRow';
+  tr.innerHTML=`<td colspan="99"><div class="fmRH"><span dir="rtl" lang="he">${esc(chip.querySelector('span').textContent)}</span><span class="muted">${E?esc(S.tr.name)+' · '+esc(I18N.t('{} Stellen mit eigener Wiedergabe · {} verschiedene',n(E.n),n(E.k))):''}</span><button type="button" class="fmRX" title="${esc(t('Schließen'))}">✕</button></div>${dist}${S.refs(S.api.unique(rows))}</td>`;
+  chip.closest('tr').after(tr);return tr;
  }
  function showSelectedForm(){
   const S=state,box=body.querySelector('[data-filt-refs]');
@@ -229,7 +262,14 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   const corpus={all:'',Tanach:'',Mishnah:'mishnah',Tosefta:'tosefta',bavli:'bavli',yerushalmi:'yerushalmi'}[state.scope]??'';
   window.__safranSearchForm({lemma:state.ctx.head||state.ctx.heads?.[0]||'',fields,corpus});return;}
  if(e.target.closest('[data-clear]')&&state){state.filters={};state.scope=state.ctx.only||state.ctx.greek?'all':'Tanach';state.book=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
- const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table){
+ const trB=e.target.closest('[data-tal-tr]');if(trB&&state){trOff=trB.dataset.talTr==='off';try{localStorage.setItem('fmTrTalmud',trOff?'off':'on');}catch{/* ohne Speicher */}render();return;}
+ if(state&&e.target.closest('[data-all-cores]')){state.allCores=true;showContexts(showFormRow(state)||body);return;}
+ if(state?.own&&e.target.closest('.fmRX')){state.formIndices=null;showFormRow(state);return;}
+ const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table&&state.own){
+  const same=state.formIndices?.join(',')===chip.dataset.i;state.allCores=false;state.limit=30;state.formIndices=same?null:chip.dataset.i.split(',').map(Number);
+  const tr=showFormRow(state);if(tr){showContexts(tr);tr.scrollIntoView({block:'nearest'});}return;
+ }
+ if(chip&&state?.table){
   const indices=state.formIndices=chip.dataset.i.split(',').map(Number),rows=indices.map(i=>state.table.forms[i]).filter(Boolean);
   body.querySelectorAll('.fmF.sel').forEach(b=>b.classList.remove('sel'));chip.classList.add('sel');
   const box=body.querySelector('[data-form-refs]');

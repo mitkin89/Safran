@@ -14,6 +14,7 @@ window.LibraryWordCards = (() => {
     document.body.appendChild(el);
   });
   const corpora=window.LibraryWordCardCorpora.create({$:host.$,esc:host.esc,load:lazyScript,gm:()=>window.GMorph,forms:()=>window.Forms,morph:()=>window.Morph,
+    trLines:(E,D,name)=>fmTrLines(E,D,name),trValue:x=>fmTrV(x),trPct:(c,n)=>fmTrPct(c,n),
     portraitOf:host.portraitOf,readAcademySource:(hit,n)=>host.readAcademySource(hit,n),academyVersion:hit=>host.academyEntries(hit)[0]?.versionTitle,
     openMishnah:(head,morph,gloss,edition)=>openCorpusForms(head,false,'card',null,{morph,gloss,edition,dictionaries:window.LibraryMishnahMorph.dictionaries()}),
     jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(fmCur?.greek&&hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});

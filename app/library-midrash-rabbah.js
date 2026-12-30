@@ -693,7 +693,7 @@ window.MidrashRabbah = (() => {
             : {id:'tal-' + p, li, nth, unit:seg, token, corpus:b.corpus, title:b.title, version:'merged', n:1, shown:form, targetForms:[tokenKey(form)], path:address.slice(0, split), label:address.slice(split).map(x => x + 1).join(':')}); nth++; }
         for (const [tier, hits] of byTier) {
           const byCorpus = new Map(); for (const h of hits) { if (!byCorpus.has(h.corpus)) byCorpus.set(h.corpus, []); byCorpus.get(h.corpus).push(h); }
-          for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code});
+          for (const [corpus, hs] of byCorpus) rows.push({head:lemma, corpus, features:{...f, source:[TIERS[tier]]}, form, hits:hs, morph:code, subj});
         }
       }
     }
