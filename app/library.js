@@ -3257,7 +3257,8 @@
     openSage: (word, sage) => wordCardsUI.openSage(word, sage),
     openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
     current: () => { const ch = view?.group && (linksUI.TANAKH_BOOKS.has(view.group.title) || BACHER_SCANS[view.group.title]) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
-  window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
+  window.__zeitleiste = id => chronUI.open(id);
+  if (!IS_PANE2) window.__wortkarte = hash => wordCardsUI.openShared(hash); // geteilter Link zu einer Wortkarte window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x); window.__zeitBrief = ids => chronUI.brief(ids); window.__zeitKarte = id => chronUI.karte(id);
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),

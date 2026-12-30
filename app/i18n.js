@@ -1508,6 +1508,7 @@
     "Link zur Zeitleiste teilen": "Share a link to the timeline",
 "Link zu diesem Eintrag teilen": "Share a link to this entry",
 "Link kopiert": "Link copied",
+"Link zu dieser Wortkarte oder Tabelle teilen": "Share a link to this word card or table",
 "Link": "Link",
 "Gelehrtenkarte": "Sage card",
 "Lehrer, Schüler und Stellen dieses Gelehrten": "Teachers, students and passages of this sage",

@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Word card, sharing:** a share button for the word card, the table of all forms and the concordance. The link opens the same word with the same tab, the same texts (Tanakh, Mishnah, Talmud …) and the chosen translation.
 - **Timeline on the phone:** names are no longer cut off; they wrap, are shortened (*Zemach b. Paltoi*) or show just the first name where a reign was brief. The header takes far less room, the columns are narrower, and the note on sources is now at the end.
 - **Timeline, kings:** under Kitchen’s years each king of Israel and Judah now also shows the years given by the *Encyclopaedia Judaica* (2nd ed.), which often counts differently.
 - **“At this passage”, sages:** the list of sages named in a page of Talmud or Midrash was often missing; it now appears, also in the word-by-word view.

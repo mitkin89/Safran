@@ -731,6 +731,7 @@ window.I18N_HE = {
 "Link zur Zeitleiste teilen": "שיתוף קישור לציר הזמן",
 "Link zu diesem Eintrag teilen": "שיתוף קישור לערך זה",
 "Link kopiert": "הקישור הועתק",
+"Link zu dieser Wortkarte oder Tabelle teilen": "שיתוף קישור לכרטיס המילה או לטבלה",
 "Link": "קישור",
 "Gelehrtenkarte": "כרטיס החכם",
 "Lehrer, Schüler und Stellen dieses Gelehrten": "רבותיו, תלמידיו ומקומותיו של חכם זה",

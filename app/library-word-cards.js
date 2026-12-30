@@ -1816,12 +1816,37 @@ window.LibraryWordCards = (() => {
     if (fmCur && fmCur.lemma === h.lemma && !!fmCur.greek === h.greek && !!fmCur.family === !!h.family && host.$('#wcBody .wcSec') && (!h.tr || wcTrLive())) { // dasselbe Wort: nur den Zustand umstellen
       if (h.tr) { fmRestTr(h); wcTrRender(); }
       fmRestBase(h);
-    } else if(h.info?.aramaicRoot)openAramaicRoot(h.info.aramaicRoot,h.tab,h);
-    else if(h.info?.corpus)openCorpusForms(h.info.head,h.info.greek,h.tab,h);
-    else if(h.info?.peshitta)openPForms(h.info.id,h.info,h.tab,h);
-    else if(h.info?.syriac)openSForms(h.info.query,h.info,h.tab,h);
-    else if (h.info && h.info.targum) openTForms(h.lemma.slice(3), h.info, h.tab, h);
-    else (h.greek ? openGForms : openForms)(h.lemma, h.info, h.tab, h);
+    } else fmLoad(h);
+  }
+  function fmLoad(h) { // die Karte eines Verlaufseintrags laden
+    if(h.info?.aramaicRoot)return openAramaicRoot(h.info.aramaicRoot,h.tab,h);
+    else if(h.info?.corpus)return openCorpusForms(h.info.head,h.info.greek,h.tab,h);
+    else if(h.info?.peshitta)return openPForms(h.info.id,h.info,h.tab,h);
+    else if(h.info?.syriac)return openSForms(h.info.query,h.info,h.tab,h);
+    else if (h.info && h.info.targum) return openTForms(h.lemma.slice(3), h.info, h.tab, h);
+    else return (h.greek ? openGForms : openForms)(h.lemma, h.info, h.tab, h);
+  }
+  // Teilen: Link zu dieser Karte mit Reiter, Textbereich und Übersetzung (library-share.js); am Handy das Teilen-Menü des Geräts, sonst in die Zwischenablage
+  const fmShare = host.$('#fmShare'), fmShareIcon = () => { fmShare.innerHTML = window.LibraryVerseMenu?.icon('share') || '↗'; };
+  fmShareIcon();
+  fmShare.onclick = async () => {
+    fmHistSave(); const h = fmHist[fmHi], link = h && window.LibraryShare.wordHash(h); if (!link) return;
+    const name = (host.$('#fmHead .fmLem')?.textContent || fmHistLabel(h)) + (h.tab === 'forms' ? ' – ' + I18N.t('Alle Formen (Tabelle)') : h.tab === 'concordance' ? ' – ' + I18N.t('Konkordanz') : ''), url = (window.__teilen ? location.origin + location.pathname.replace(/[^/]*$/, '') : window.LibraryShare.WEB) + link;
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: name + ' – Safran', text: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); } catch { prompt(I18N.t('Link'), url); return; }
+    fmShare.textContent = '✓'; fmShare.title = I18N.t('Link kopiert'); setTimeout(() => { fmShareIcon(); fmShare.title = I18N.t('Link zu dieser Wortkarte oder Tabelle teilen'); }, 1600);
+  };
+  // Ist der Kopf der Karte aus dem Bild gescrollt, steht das Wort statt „Wortkarte“ in der Leiste
+  { const p = host.$('#formsPanel'), b = p.querySelector('.lhead > b'); let alt = null;
+    const zeig = () => { const l = host.$('#fmHead .fmLem'), weg = l?.textContent && l.getBoundingClientRect().bottom < b.getBoundingClientRect().bottom; if (weg) { alt ??= b.textContent; if (b.textContent !== l.textContent) b.textContent = l.textContent; } else if (alt != null) { b.textContent = alt; alt = null; } };
+    p.addEventListener('scroll', zeig, { passive: true }); }
+  async function openShared(hash) { // geteilter Link: Karte wie beim Absender, als neuer Schritt im Verlauf
+    const h = window.LibraryShare.wordParse(hash); if (!h) return false;
+    if (h.info?.corpus && h.info.mishnah) h.info.mishnah.dictionaries = window.LibraryMishnahMorph?.dictionaries?.();
+    if (!h.greek && !h.info) await lazyScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null); // beim ersten Aufruf noch nicht geladen: sonst fehlt das Wort im Kopf
+    fmHistSave(); fmHistPush(h); fmActive = true; await fmLoad(h);
+    if (h.tab !== 'card') setTimeout(() => { if (fmHist[fmHi] === h && !host.$('#formsPanel').hidden) { fmHold = null; host.$('#fmTabs').scrollIntoView({ block: 'start' }); } }, 900); // gleich zur Tabelle
+    return true;
   }
   host.$('#fmBack').onclick = () => fmHistGo(-1);
   host.$('#fmFwd').onclick = () => fmHistGo(1);
@@ -2165,6 +2190,7 @@ window.LibraryWordCards = (() => {
       get followText() { return followText; },
       get canOpenCard(){return canOpenCard;},
       get openTextCard(){return openTextCard;},
+      get openShared(){return openShared;},
       get corpusModel(){return corpora.model;},
       get openCorpusForms(){return openCorpusForms;},
       get openAramaicRoot(){return openAramaicRoot;},

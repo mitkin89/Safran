@@ -14,6 +14,27 @@ window.LibraryShare = (() => {
     for (const x of rest) { const m = /^([ka])=(.*)$/.exec(x); if (m) out[m[1]] = m[1] === 'k' ? dec(m[2]).replace(/_/g, ' ').trim() : dec(m[2]); }
     return out;
   }
+  // Wortkarte und Formentabelle: …/safran/#Wort=h:1285&t=forms&c=Mishnah. Art: h Tanach, g Septuaginta, t Targum, p Peschitta, s Syrisch, c andere Texte (m: Angaben zur Lesung);
+  // t: Reiter, c: Textbereich, w: ganze Wortfamilie, v/x: Übersetzung und Vergleich im Überblick
+  const VON = { h: x => ({ greek: false, lemma: x, info: null }), g: x => ({ greek: true, lemma: x, info: null }), t: x => ({ greek: false, lemma: 'tg:' + x, info: { targum: true } }), p: x => ({ greek: false, lemma: 'ps:' + x, info: { peshitta: true, id: x } }), s: x => ({ greek: false, lemma: 'sy:' + x, info: { syriac: true, query: x } }) };
+  // Angaben aus einem Link sind fremder Text: nur einfache Werte, ohne Zeichen, die in HTML etwas bedeuten
+  const rein = (v, tief = 0) => typeof v === 'string' ? v.replace(/[<>"&]/g, '').slice(0, 300) : typeof v === 'number' || typeof v === 'boolean' ? v : !v || typeof v !== 'object' || tief > 2 ? undefined : Array.isArray(v) ? v.slice(0, 12).map(x => rein(x, tief + 1)).filter(x => x !== undefined) : Object.fromEntries(Object.entries(v).slice(0, 20).filter(([k]) => /^\w{1,30}$/.test(k) && k !== '__proto__').map(([k, x]) => [k, rein(x, tief + 1)]).filter(([, x]) => x !== undefined && x !== ''));
+  function wordHash(h) { // h: Eintrag im Verlauf der Wortkarte; '' = lässt sich nicht verlinken
+    const i = h.info || {}, enc = s => encodeURIComponent(String(s).replace(/ /g, '_')); if (i.aramaicRoot) return '';
+    let id = i.corpus ? (i.greek ? 'c:gr:' : 'c:') + enc(i.head) : i.syriac ? 's:' + enc(i.query) : i.peshitta ? 'p:' + enc(i.id) : i.targum ? 't:' + enc(h.lemma.slice(3)) : (h.greek ? 'g:' : 'h:') + enc(h.lemma);
+    const q = { t: h.tab && h.tab !== 'card' ? h.tab : '', c: h.corpus?.scope || '', w: h.family ? 1 : '', v: h.tab === 'card' && h.tr?.cur || '', x: h.tab === 'card' && h.tr?.cmp || '' };
+    for (const [k, v] of Object.entries(q)) if (v) id += `&${k}=${enc(v)}`;
+    if (i.mishnah) { const { dictionaries, sage, ...m } = i.mishnah, r = rein(m); if (Object.keys(r).length) id += '&m=' + encodeURIComponent(JSON.stringify(r)); }
+    return '#Wort=' + id;
+  }
+  function wordParse(hash) {
+    const m = /^#Wort=([a-z]):([^&]+)((?:&[a-z]=[^&]*)*)$/.exec(String(hash || '')); if (!m) return null;
+    let q, x; try { x = decodeURIComponent(m[2]).replace(/_/g, ' '); q = Object.fromEntries(m[3].split('&').filter(Boolean).map(z => [z[0], decodeURIComponent(z.slice(2))])); } catch { return null; }
+    if (/[<>"&]/.test(x) || x.length > 80) return null; let h;
+    if (m[1] === 'c') { let k = null; try { k = q.m ? rein(JSON.parse(q.m)) : null; } catch { /* ohne Angaben */ } const greek = x.startsWith('gr:'); h = { greek, info: { corpus: true, head: greek ? x.slice(3) : x, greek, mishnah: k || undefined } }; } else h = VON[m[1]]?.(x);
+    if (!h) return null; const wort = s => /^[\w ()+.-]{1,60}$/.test(s || '') ? s.replace(/_/g, ' ') : '';
+    return { ...h, family: q.w === '1', tab: ['forms', 'concordance'].includes(q.t) ? q.t : 'card', corpus: wort(q.c) ? { scope: wort(q.c), filters: {} } : null, tr: wort(q.v) ? { lemma: h.lemma, cur: wort(q.v), cmp: wort(q.x) || null, f: {}, open: null, sameLimits: {} } : null, book: '', chip: null, fchip: null, scroll: 0 };
+  }
   // Kürzel der Absätze eines Kommentars: [[Anfang, voller Text], …]; gleiche Anfänge bekommen eine Nummer
   function ids(list) {
     const seen = new Map();
@@ -105,5 +126,5 @@ window.LibraryShare = (() => {
     }
     return { items, bar, open, paras };
   }
-  return { create, hash, parse, slug, ids, find, same, short };
+  return { create, hash, parse, wordHash, wordParse, WEB, slug, ids, find, same, short };
 })();
