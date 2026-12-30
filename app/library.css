@@ -1007,6 +1007,8 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .alt .bar i { display: block; height: 100%; background: var(--accent); }
 #mapInfo .alt .pc { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #olBody .olp .olmap { margin-inline-start: auto; font-size: 11px; padding: 0 6px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); white-space: nowrap; }
+/* große Schrift (A+): Text über die ganze Breite, Karten- und Fundzeichen darunter */
+#olBody.gross .olp { flex-wrap: wrap; row-gap: 2px; } #olBody.gross .olp > .ref { flex: none; white-space: nowrap; } #olBody.gross .olp > :not(.ref, .oltg, .olmap, .olm) { flex: 1 1 50%; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 #olBody .olp .olmap:hover { background: var(--accent); color: var(--bg); }
 #olBody .olp .olmap + .olmap { margin-inline-start: 4px; }
 #mapInfo .olrs { margin: 2px 0 8px; }
@@ -3744,6 +3746,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .mgi-section-notes details{margin:.15em 0}
 .mgi-open p{white-space:normal}.mgi-open summary{cursor:pointer}
 #inscrPanel .lhead #inTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#outlinePanel .lhead #olTitle { margin-inline-end: auto; } #outlinePanel .lhead .anFs { padding: 2px 7px; margin-inline-end: 4px; font-size: .85em; }
 #inscrPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }
 #inAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
 #inscrPanel .anW a[data-ref] { cursor: pointer; color: var(--accent, #6aa0ff); }

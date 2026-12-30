@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור).",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Lange Abschnitte in Unterpunkte geteilt, die Grenzen am Text und, wo dort Zwischenüberschriften stehen, an „Da'at Mikra“ geprüft.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Long sections divided into sub-points, checked against the text and, where it has subheadings, Da'at Mikra.",
  "sections": [
   {
    "head": "פרשת שמות",
@@ -64,7 +64,33 @@
      "ref": "3",
      "text": "פגישת משה עם ה' בסנה ושליחתו להוציא את ישראל ממצרים",
      "text_de": "Moses Begegnung mit dem Ewigen im Dornbusch und seine Sendung, Israel aus Ägypten zu führen",
-     "text_en": "Moses' encounter with the Lord at the burning bush and his mission to bring Israel out of Egypt"
+     "text_en": "Moses' encounter with the Lord at the burning bush and his mission to bring Israel out of Egypt",
+     "sub": [
+      {
+       "ref": "3:1-6",
+       "text": "הסנה הבוער",
+       "text_de": "Der brennende Dornbusch",
+       "text_en": "The burning bush"
+      },
+      {
+       "ref": "3:7-12",
+       "text": "שליחות משה",
+       "text_de": "Moses Sendung",
+       "text_en": "Moses' mission"
+      },
+      {
+       "ref": "3:13-15",
+       "text": "שם ה'",
+       "text_de": "Der Name des Ewigen",
+       "text_en": "The name of the Lord"
+      },
+      {
+       "ref": "3:16-22",
+       "text": "הבשורה לזקנים",
+       "text_de": "Die Botschaft an die Ältesten",
+       "text_en": "The message to the elders"
+      }
+     ]
     },
     {
      "ref": "4:1-9",
@@ -513,7 +539,21 @@
      "ref": "14:15-31",
      "text": "ציווי ה' שיכנסו לים וטביעת המצרים בו",
      "text_de": "Gebot des Ewigen, ins Meer zu ziehen, und das Ertrinken der Ägypter darin",
-     "text_en": "The Lord's command to enter the sea and the drowning of the Egyptians in it"
+     "text_en": "The Lord's command to enter the sea and the drowning of the Egyptians in it",
+     "sub": [
+      {
+       "ref": "14:15-25",
+       "text": "המעבר בים",
+       "text_de": "Der Zug durch das Meer",
+       "text_en": "The passage through the sea"
+      },
+      {
+       "ref": "14:26-31",
+       "text": "טביעת המצרים",
+       "text_de": "Der Untergang der Ägypter",
+       "text_en": "The drowning of the Egyptians"
+      }
+     ]
     },
     {
      "ref": "15:1-19",
@@ -543,7 +583,21 @@
      "ref": "16:1-18",
      "text": "תלונתם על רעבונם והורדת המן",
      "text_de": "Ihre Klage über den Hunger und das Herabkommen des Manna",
-     "text_en": "Their complaint about hunger and the descent of the manna"
+     "text_en": "Their complaint about hunger and the descent of the manna",
+     "sub": [
+      {
+       "ref": "16:1-12",
+       "text": "התלונה והבשורה",
+       "text_de": "Die Klage und die Ankündigung",
+       "text_en": "The complaint and the promise"
+      },
+      {
+       "ref": "16:13-18",
+       "text": "השלו והמן",
+       "text_de": "Wachteln und Manna",
+       "text_en": "Quail and manna"
+      }
+     ]
     },
     {
      "ref": "16:19-21",
@@ -1639,7 +1693,27 @@
      "ref": "29:1-37",
      "text": "סדר הקרבנות לז' ימי המילואים",
      "text_de": "Ordnung der Opfer für die sieben Einsetzungstage",
-     "text_en": "Order of the offerings for the seven days of consecration"
+     "text_en": "Order of the offerings for the seven days of consecration",
+     "sub": [
+      {
+       "ref": "29:1-9",
+       "text": "הרחיצה, ההלבשה והמשיחה",
+       "text_de": "Waschung, Einkleidung und Salbung",
+       "text_en": "Washing, robing and anointing"
+      },
+      {
+       "ref": "29:10-28",
+       "text": "הפר ושני האילים",
+       "text_de": "Der Stier und die beiden Widder",
+       "text_en": "The bull and the two rams"
+      },
+      {
+       "ref": "29:29-37",
+       "text": "סעודת המילואים ושבעת הימים",
+       "text_de": "Das Einsetzungsmahl und die sieben Tage",
+       "text_en": "The ordination meal and the seven days"
+      }
+     ]
     },
     {
      "ref": "29:33",
@@ -1717,7 +1791,21 @@
      "ref": "30:22-38",
      "text": "מעשה שמן המשחה והקטורת ואיסור עשייה כמותם",
      "text_de": "Herstellung des Salböls und des Räucherwerks und Verbot, sie nachzumachen",
-     "text_en": "Preparation of the anointing oil and incense and prohibition of making their like"
+     "text_en": "Preparation of the anointing oil and incense and prohibition of making their like",
+     "sub": [
+      {
+       "ref": "30:22-33",
+       "text": "שמן המשחה",
+       "text_de": "Das Salböl",
+       "text_en": "The anointing oil"
+      },
+      {
+       "ref": "30:34-38",
+       "text": "הקטורת",
+       "text_de": "Das Räucherwerk",
+       "text_en": "The incense"
+      }
+     ]
     },
     {
      "ref": "30:25, 30:30-31",
@@ -1918,7 +2006,27 @@
      "ref": "36:8-38",
      "text": "עשיית היריעות והקרשים והפרוכת והמסך",
      "text_de": "Anfertigung der Teppiche, Bretter, des Vorhangs und des Eingangsvorhangs",
-     "text_en": "Making of the curtains, boards, veil, and screen"
+     "text_en": "Making of the curtains, boards, veil, and screen",
+     "sub": [
+      {
+       "ref": "36:8-19",
+       "text": "היריעות והמכסים",
+       "text_de": "Teppiche und Decken",
+       "text_en": "Curtains and coverings"
+      },
+      {
+       "ref": "36:20-34",
+       "text": "הקרשים",
+       "text_de": "Die Bretter",
+       "text_en": "The boards"
+      },
+      {
+       "ref": "36:35-38",
+       "text": "הפרוכת והמסך",
+       "text_de": "Die Vorhänge",
+       "text_en": "The curtain and the screen"
+      }
+     ]
     },
     {
      "ref": "37:1-9",

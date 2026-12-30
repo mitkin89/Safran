@@ -4,8 +4,8 @@
  "title_de": "Themen der Wochenabschnitte und Zählung der Mizwot",
  "title_en": "Topics of the weekly portions and count of the commandments",
  "note": "נכתב מצילומי ספר: «נושאי הפרשיות» ו«מנין המצוות» (מספר המצוות כבמקור).",
- "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten.",
- "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above.",
+ "note_de": "Aus Fotos eines Buches abgeschrieben („Themen der Paraschot“ und „Zählung der Mizwot“); Kapitel-/Verszählung und Mizwa-Nummern wie in der Vorlage. Mizwot lassen sich oben zuschalten. Lange Abschnitte in Unterpunkte geteilt, die Grenzen am Text und, wo dort Zwischenüberschriften stehen, an „Da'at Mikra“ geprüft.",
+ "note_en": "Transcribed from photos of a book (“Topics of the Portions” and “Count of the Commandments”); chapter/verse references and mitzvah numbers as printed. Commandments can be switched on above. Long sections divided into sub-points, checked against the text and, where it has subheadings, Da'at Mikra.",
  "sections": [
   {
    "head": "פרשת דברים",
@@ -944,7 +944,27 @@
      "ref": "14:3-21",
      "text": "איסורי מאכלות",
      "text_de": "Speiseverbote",
-     "text_en": "Forbidden foods"
+     "text_en": "Forbidden foods",
+     "sub": [
+      {
+       "ref": "14:3-8",
+       "text": "בהמות וחיות",
+       "text_de": "Landtiere",
+       "text_en": "Land animals"
+      },
+      {
+       "ref": "14:9-10",
+       "text": "דגים",
+       "text_de": "Wassertiere",
+       "text_en": "Water creatures"
+      },
+      {
+       "ref": "14:11-20",
+       "text": "עופות",
+       "text_de": "Vögel",
+       "text_en": "Birds"
+      }
+     ]
     },
     {
      "ref": "14:3",
@@ -2464,7 +2484,33 @@
      "ref": "28:15-69",
      "text": "קללות שיחולו עליהם אם לא יקיימו המצוות",
      "text_de": "Flüche, die sie treffen werden, wenn sie die Gebote nicht halten",
-     "text_en": "Curses that will befall them if they do not keep the commandments"
+     "text_en": "Curses that will befall them if they do not keep the commandments",
+     "sub": [
+      {
+       "ref": "28:15-35",
+       "text": "מחלות, בצורת ומפלה",
+       "text_de": "Krankheit, Dürre und Niederlage",
+       "text_en": "Disease, drought and defeat"
+      },
+      {
+       "ref": "28:36-46",
+       "text": "גלות וירידה",
+       "text_de": "Verbannung und Verfall",
+       "text_en": "Banishment and decline"
+      },
+      {
+       "ref": "28:47-57",
+       "text": "המצור",
+       "text_de": "Die Belagerung",
+       "text_en": "The siege"
+      },
+      {
+       "ref": "28:58-69",
+       "text": "פיזור בין העמים",
+       "text_de": "Zerstreuung unter die Völker",
+       "text_en": "Scattering among the nations"
+      }
+     ]
     },
     {
      "ref": "29:1-8",
@@ -2571,7 +2617,45 @@
      "ref": "32:1-43",
      "text": "שירה ובה ציווים אזהרות והבטחות",
      "text_de": "Das Lied, das Gebote, Mahnungen und Verheißungen enthält",
-     "text_en": "The song, containing commandments, warnings, and promises"
+     "text_en": "The song, containing commandments, warnings, and promises",
+     "sub": [
+      {
+       "ref": "32:1-6",
+       "text": "פתיחה",
+       "text_de": "Eröffnung",
+       "text_en": "Opening"
+      },
+      {
+       "ref": "32:7-12",
+       "text": "חסדי ה' בראשית העם",
+       "text_de": "Die Fürsorge des Ewigen",
+       "text_en": "The Lord's care"
+      },
+      {
+       "ref": "32:13-18",
+       "text": "השפע והשכחה",
+       "text_de": "Überfluss und Vergessen",
+       "text_en": "Plenty and forgetting"
+      },
+      {
+       "ref": "32:19-26",
+       "text": "העונש",
+       "text_de": "Die Strafe",
+       "text_en": "The punishment"
+      },
+      {
+       "ref": "32:27-35",
+       "text": "האויבים וסופם",
+       "text_de": "Die Feinde und ihr Ende",
+       "text_en": "The enemies and their end"
+      },
+      {
+       "ref": "32:36-43",
+       "text": "הגאולה והנקם",
+       "text_de": "Trost und Vergeltung",
+       "text_en": "Comfort and vengeance"
+      }
+     ]
     },
     {
      "ref": "32:44-47",
@@ -2596,7 +2680,45 @@
      "ref": "33",
      "text": "ברכות שברך משה את ישראל יחד וברכות שברך לשבטיהם",
      "text_de": "Die Segnungen, mit denen Mose Israel gemeinsam segnete, und die Segnungen für die einzelnen Stämme",
-     "text_en": "The blessings with which Moses blessed Israel together, and the blessings for the individual tribes"
+     "text_en": "The blessings with which Moses blessed Israel together, and the blessings for the individual tribes",
+     "sub": [
+      {
+       "ref": "33:1-5",
+       "text": "פתיחה",
+       "text_de": "Eröffnung",
+       "text_en": "Opening"
+      },
+      {
+       "ref": "33:6-7",
+       "text": "ראובן ויהודה",
+       "text_de": "Ruben und Juda",
+       "text_en": "Reuben and Judah"
+      },
+      {
+       "ref": "33:8-11",
+       "text": "לוי",
+       "text_de": "Levi",
+       "text_en": "Levi"
+      },
+      {
+       "ref": "33:12-17",
+       "text": "בנימין ויוסף",
+       "text_de": "Benjamin und Josef",
+       "text_en": "Benjamin and Joseph"
+      },
+      {
+       "ref": "33:18-25",
+       "text": "זבולון עד אשר",
+       "text_de": "Sebulun bis Ascher",
+       "text_en": "Zebulun to Asher"
+      },
+      {
+       "ref": "33:26-29",
+       "text": "חתימה",
+       "text_de": "Abschluss",
+       "text_en": "Conclusion"
+      }
+     ]
     },
     {
      "ref": "34:1-4",
