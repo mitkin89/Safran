@@ -149,5 +149,5 @@ function create(host) {
   }
   return { open, refresh, select, render, available, load };
 }
-return { query, create, pick, hit, BOOKS };
+return { query, create, pick, hit, BOOKS, loadBook, has };
 })();

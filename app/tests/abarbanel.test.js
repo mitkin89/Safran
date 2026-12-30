@@ -62,3 +62,16 @@ test('Stellenangaben in der Vollfassung werden verlinkt', () => {
   assert.ok(q, 'Beispiel mit Stellenangabe');
   assert.match(AR.link(q[3], { last: '' }), /class="aref" data-sref="/);
 });
+
+test('Fragen aus Urim: Fragesatz, Antwort mit Unterpunkten, Diskussionsfragen', () => {
+  const v = [['4', 4, 4, 'Überschrift', [[0, 'Einleitender Satz.', []], [1, '<i>Wer nennt Dina?</i> Nur der Erzähler.', [17]], [1, '<i>Warum „uns“?</i>', []], [2, 'Hofstaat: So Sarna.', []], [2, '<i>Oder doch?</i> Nein.', [17]], [1, 'Ein Punkt ohne Frage.', []], [2, 'Unterpunkt ohne Frage.', []]]], ['5', 5, 5, '', [[0, 'Nichts.', []]]]];
+  const r = JSON.parse(JSON.stringify(A.urimQuestions(v, 17)));
+  assert.equal(r.length, 1);
+  assert.deepEqual(r[0].qs, [{ n: 1, q: 'Wer nennt Dina?', a: ['Nur der Erzähler.'], talk: true }, { n: 2, q: 'Warum „uns“?', a: ['Hofstaat: So Sarna.', '<i>Oder doch?</i> Nein.'], talk: true }]);
+});
+test('Urim-Fragen der Genesis: viele, jede mit Antwort', () => {
+  const c = { window: {} }; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(root, 'schlagworte-Genesis.js'), 'utf8'), c);
+  const T = c.window.VFV_TAGS, tag = T.tags.findIndex(g => g[0] === 'frage'), qs = Object.values(T.books.Genesis).flatMap(x => A.urimQuestions(x, tag)).flatMap(x => x.qs);
+  assert.ok(qs.length > 3000, qs.length + ' Fragen'); assert.ok(qs.filter(x => x.talk).length > 30);
+  assert.deepEqual(qs.filter(x => !x.a.length).map(x => x.q), []);
+});

@@ -1,3 +1,5 @@
+// Reiter „Fragen“: oben die Fragen aus „Urim“ zum gewählten Vers (Antwort zum Aufklappen), darunter Abarbanels Fragen zum Abschnitt.
+// Die Urim-Fragen kommen aus schlagworte-<Buch>.js (library-schlagworte.js), dort steht auch das Schlagwort „Gute Diskussionsfrage“.
 // Abarbanels Fragen (שאלות) und Zweifel (ספקות) zu Tora und Propheten, deutsch in Kurz- und Vollfassung.
 // Jeder Abschnitt beginnt bei dem Vers, an dem Abarbanel seine Fragen stellt, und reicht bis vor den nächsten Abschnitt.
 // Daten: abarbanel-de-data.js (lazy, erzeugt von tools/abarbanel/build_de.cjs). Den hebräischen Wortlaut öffnet die Bibliothek bzw. Sefaria.
@@ -33,9 +35,28 @@ function point(chap, label) {
   return /^\d+$/.test(l) && /^\d+$/.test(String(chap ?? '')) ? [+chap, +l] : null;
 }
 
+// Fragen eines Urim-Kapitels: kursiver Fragesatz am Anfang eines Absatzes oder Stichpunkts, der Rest und die Unterpunkte sind die Antwort.
+// verses = [[Verse, erster, letzter, Überschrift, [[Ebene, HTML, Schlagworte], …]], …] -> [{ v, first, last, head, qs: [{ n, q, a: [HTML, …], talk }] }]
+const QUESTION = /^<i>([^<]*\?)<\/i>\s*/;
+function urimQuestions(verses, talkTag) {
+  return (verses || []).map(([v, first, last, head, units]) => {
+    const qs = []; let cur = null;
+    units.forEach((u, n) => {
+      const m = QUESTION.exec(u[1]), sub = u[0] === 2, talk = talkTag >= 0 && u[2].includes(talkTag);
+      if (cur && (sub && cur.level < 2 || cur.wide && !m)) { cur.a.push(u[1]); cur.talk ||= talk; return; } // Unterpunkte gehören zur Frage darüber; steht die Frage allein als Überschrift (Gen 49,10), alles bis zur nächsten
+      cur = m ? { n, level: u[0], q: m[1], a: [u[1].slice(m[0].length)].filter(x => x.trim()), talk } : null;
+      if (cur && !u[0] && !cur.a.length) cur.wide = true;
+      if (cur) qs.push(cur);
+    });
+    return { v, first, last, head, qs: qs.map(({ level, wide, ...x }) => x) };
+  }).filter(x => x.qs.length);
+}
+
 function create(host) {
   const { esc, t } = host, $ = s => host.$(s);
-  let all = false, qSec = '', qAll = '', open = new Set(), focus = null;
+  let all = false, qSec = '', qAll = '', open = new Set(), focus = null, whole = false, talkOnly = false, shown = '';
+  try { talkOnly = localStorage.getItem('fragenDiskussion') === '1'; } catch { /* ohne Speicher */ }
+  const NOTE = () => t('Deutsche Übersetzung der Fragen, mit denen Abarbanel jeden Abschnitt eröffnet; Tora nach der Ausgabe Warschau 1862, Propheten nach Tel Aviv 1960. Kurzfassung aufklappen für den vollen Wortlaut und, wo schon vorhanden, Abarbanels Antwort in Kürze.');
   const kindName = k => t(k ? 'Zweifel' : 'Frage');
   const bookAb = b => { const i = BOOKS.indexOf(b); return i < 0 ? b : (host.lang() === 'de' ? DE : EN)[i]; };
   // „Gen 1,1–2,3“, „Gen 6,9 – Kap. 7“ (bis Kapitelende), „Gen 49,1 – Buchende“
@@ -62,19 +83,41 @@ function create(host) {
         return `<li class="abQ${x[1] ? ' safek' : ''}" data-k="${k}"><details${o ? ' open' : ''}><summary><span class="abN">${esc(kindName(x[1]))} ${x[0]}</span> ${mark(x[2], q)}</summary><div class="abV">${link(mark(x[3], q))}</div>${x[4] ? `<div class="abA"><b>${esc(t('Abarbanels Antwort'))}:</b> ${link(mark(x[4], q))}</div>` : ''}</details></li>`; }).join('')
       + '</ol></section>';
   }
+  // ---------- Fragen aus Urim ----------
+  const plain = h => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  function urimHtml(book, c, v, q) { // v = null: ganzes Kapitel
+    const S = window.LibrarySchlagworte; if (!S?.BOOKS.includes(book)) return '';
+    const head = n => `<h4 class="abSrc">${esc(t(v == null ? 'Zu diesem Kapitel' : 'Zu diesem Vers'))} · Urim (KI-Entwurf) <small class="muted">${n ? esc(t(n === 1 ? '1 Frage' : '{} Fragen', n)) : ''}</small></h4>`;
+    const bar = `<div class="abChips"><button type="button" class="apChip" data-ab="whole" aria-pressed="${v == null}">${esc(t('Ganzes Kapitel'))}</button><button type="button" class="apChip" data-ab="talk" aria-pressed="${talkOnly}" title="${esc(t('Nur Fragen aus Urim, die sich gut für ein Gespräch eignen'))}">${esc(t('Nur gute Diskussionsfragen'))}</button></div>`;
+    if (!S.has(book)) { S.loadBook(book).then(render).catch(() => { const e = $('#abBody .abUrimWait'); if (e) e.textContent = t('Konnte nicht geladen werden.'); }); return head(0) + bar + `<p class="muted abUrimWait">${esc(t('Lädt …'))}</p>`; }
+    const D = window.VFV_TAGS, home = book + ' ' + c, tag = D.tags.findIndex(g => g[0] === 'frage');
+    const fmt = h => { try { h = window.AutoRef ? window.AutoRef.link(h, { last: '', home }) : h; return window.UrimQuellen ? window.UrimQuellen.mark(h, book) : h; } catch { return h; } };
+    const inV = x => v == null || v >= x.first && v <= x.last || v === 1 && !x.first; // Einleitung des Kapitels bei Vers 1
+    const xs = urimQuestions(D.books[book]?.[c], tag).filter(inV).map(x => ({ ...x, qs: x.qs.filter(y => (!talkOnly || y.talk) && (!q || (y.q + ' ' + plain(y.a.join(' '))).toLowerCase().includes(q))) })).filter(x => x.qs.length);
+    const n = xs.reduce((s, x) => s + x.qs.length, 0);
+    const list = xs.map(x => (v == null || xs.length > 1 ? `<h5 class="abVs">${x.v ? `<a class="aref" data-sref="${esc(home + ':' + x.first)}" title="${esc(t('Zum Vers'))}">${esc(c + (host.lang() === 'de' ? ',' : ':') + x.v)}</a> ` : ''}${x.head || esc(t('Einleitung'))}</h5>` : '')
+      + '<ol class="abQs">' + x.qs.map(y => { const k = 'u.' + home + '.' + x.v + '.' + y.n, o = open.has(k) || q && !y.q.toLowerCase().includes(q);
+        return `<li class="abQ urim" data-k="${esc(k)}"><details${o ? ' open' : ''}><summary>${mark(plain(y.q), q)}</summary><div class="abV">${y.a.map((h, i) => `<p${i ? ' class="sub"' : ''}>${fmt(h)}</p>`).join('')}</div></details></li>`; }).join('') + '</ol>').join('');
+    const none = q ? 'Keine Treffer.' : talkOnly ? (v == null ? 'In diesem Kapitel ist keine Diskussionsfrage markiert.' : 'Zu diesem Vers ist keine Diskussionsfrage markiert.') : v == null ? 'Zu diesem Kapitel stellt Urim keine Fragen.' : 'Zu diesem Vers stellt Urim keine Frage.';
+    return head(n) + bar + (list || `<p class="muted">${esc(t(none))}</p>`);
+  }
   function render() {
     const body = $('#abBody'); if (!body) return;
     if (!data()) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Konnte nicht geladen werden.'))}</p>`; }); return; }
     const v = host.view, title = v && v.group ? normBook(v.group.title) : '', s0 = v && v.sections ? v.sections[v.idx] : null, chap = s0 ? host.apChap(s0) : null;
     if (!has(title) || !/^\d+$/.test(String(chap ?? ''))) all = true;
-    $('#abAll').textContent = t(all ? 'Dieses Kapitel' : 'Alle Fragen');
+    $('#abAll').textContent = t(all ? 'Dieses Kapitel' : 'Abarbanel: alle');
     $('#abAll').hidden = !has(title);
     const q = (all ? qAll : qSec).trim().toLowerCase();
     let html = '';
     if (!all) {
-      const xs = secsOf(title).filter(([, s]) => touches(s, +chap));
-      $('#abTitle').textContent = t('Abarbanel zu {}', bookAb(title) + ' ' + chap);
-      html = xs.map(([i, s]) => secHtml(i, s, q)).join('') || `<p class="muted">${esc(t(q ? 'Keine Treffer.' : 'Zu diesem Kapitel stellt Abarbanel keine eigenen Fragen.'))}</p>`;
+      const pt = whole ? null : point(chap, host.cmtRow), vs = pt && pt[0] === +chap ? pt[1] : null;
+      const xs = secsOf(title).filter(([i, s]) => i === focus || (vs == null ? touches(s, +chap) : inSec(s, +chap, vs)));
+      const where = bookAb(title) + ' ' + chap + (vs == null ? '' : (host.lang() === 'de' ? ',' : ':') + vs);
+      $('#abTitle').textContent = where;
+      if (shown && shown !== where) $('#abarbPanel').scrollTop = 0; shown = where;
+      const urim = urimHtml(title, +chap, vs, q);
+      html = urim + `<h4 class="abSrc">${esc(t(vs == null ? 'Zu den Abschnitten' : 'Zu diesem Abschnitt'))} · Abarbanel</h4>` + `<p class="abNote muted">${esc(NOTE())}</p>` + xs.map(([i, s]) => secHtml(i, s, q)).join('') || `<p class="muted">${esc(t(q ? 'Keine Treffer.' : 'Zu diesem Kapitel stellt Abarbanel keine eigenen Fragen.'))}</p>`;
     } else {
       $('#abTitle').textContent = t('Abarbanel · alle Fragen');
       if (q.length < 2) { // Übersicht: alle Abschnitte je Buch
@@ -86,14 +129,18 @@ function create(host) {
         html = out.length ? `<p class="muted">${esc(t('{} Treffer', n))}</p>` + out.join('') : `<p class="muted">${esc(t('Keine Treffer.'))}</p>`;
       }
     }
-    $('#abBody').innerHTML = `<p class="abNote muted">${esc(t('Deutsche Übersetzung der Fragen, mit denen Abarbanel jeden Abschnitt eröffnet; Tora nach der Ausgabe Warschau 1862, Propheten nach Tel Aviv 1960. Kurzfassung aufklappen für den vollen Wortlaut und, wo schon vorhanden, Abarbanels Antwort in Kürze.'))}</p>` + html;
-    select(host.cmtRow);
+    $('#abBody').innerHTML = (all ? `<p class="abNote muted">${esc(NOTE())}</p>` : '') + html;
+    markCurrent(host.cmtRow);
     if (focus != null) { const el = $('#abBody .abSec[data-i="' + focus + '"]'); focus = null; if (el) el.scrollIntoView({ block: 'start' }); }
   }
   function syncButton() { const b = $('#abBtn'); if (b) b.hidden = !available(); }
   function available() { const v = host.view; return !!(v && v.group && !v.sres && has(v.group.title)); }
-  function select(label) {
+  function select(label) { // anderer Vers gewählt: seine Fragen zeigen
     const p = $('#abarbPanel'); if (!p || p.hidden || all || !data()) return;
+    if (whole) markCurrent(label); else render();
+  }
+  function markCurrent(label) {
+    if (all || !data()) return;
     const v = host.view, s0 = v && v.sections ? v.sections[v.idx] : null, pt = point(s0 ? host.apChap(s0) : null, label);
     host.$$('#abBody .abSec').forEach(el => el.classList.toggle('cur', !!pt && inSec(data().s[+el.dataset.i], pt[0], pt[1])));
   }
@@ -139,6 +186,7 @@ function create(host) {
     $('#abBody').addEventListener('click', e => {
       const bg = e.metaKey || e.ctrlKey;
       const a = e.target.closest('a.aref[data-sref]'); if (a) { e.preventDefault(); Promise.resolve(host.jumpTo(a.dataset.sref, bg)).then(ok => { a.classList.toggle('dmiss', !ok); if (!ok) a.title = t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); }); return; }
+      const chip = e.target.closest('button[data-ab]'); if (chip) { if (chip.dataset.ab === 'whole') whole = !whole; else { talkOnly = !talkOnly; try { localStorage.setItem('fragenDiskussion', talkOnly ? '1' : '0'); } catch { /* ohne Speicher */ } } render(); return; }
       const he = e.target.closest('.abHe[data-ref]'); if (he) { e.preventDefault(); const r = he.dataset.ref; Promise.resolve(host.jumpTo(r, bg)).then(ok => { if (!ok) window.api?.openExternal?.(window.Refs.sefariaUrl(r)); }); return; }
       const go = e.target.closest('.abGo[data-i]'); if (go) { e.preventDefault(); goto(+go.dataset.i, bg); }
     });
@@ -146,5 +194,5 @@ function create(host) {
   }
   return { overview, load, markRows, open: openPanel, refresh, select, render, available, goto };
 }
-return { create, BOOKS, inSec, point };
+return { create, BOOKS, inSec, point, urimQuestions };
 })();

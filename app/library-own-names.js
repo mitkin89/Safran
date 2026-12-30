@@ -5,7 +5,7 @@ window.OwnNames = (() => {
   const KEY = 'KI-Entwurf', l = window.I18N?.lang, NAMES = { de: 'KI aus Büchern', en: 'AI, from books', he: 'בינה מלאכותית, מתוך ספרים' }, NEW = NAMES[l] || NAMES.de, ATTRS = ['title', 'aria-label', 'placeholder', 'alt'];
   const SEL = ATTRS.map(a => `[${a}*="${KEY}"]`).join(',');
   const show = s => String(s).split(`(${KEY})`).join(`(${NEW})`), real = s => Object.values(NAMES).reduce((x, n) => x.split(`(${n})`).join(`(${KEY})`), String(s)); // auch aus einer anderen Sprache eingefügt;
-  const text = n => { if (n.data.includes(KEY) && !n.parentElement?.closest('script,style,textarea')) n.data = show(n.data); };
+  const text = n => { if (n.data.includes(KEY) && !n.parentElement?.closest('script,style,textarea')) { const s = show(n.data); if (s !== n.data) n.data = s; } }; // nur bei echter Änderung schreiben, sonst meldet der Beobachter unten endlos
   const attrs = el => { for (const a of ATTRS) { const v = el.getAttribute(a); if (v && v.includes(KEY)) { const s = show(v); if (s !== v) el.setAttribute(a, s); } } };
   function walk(n) {
     if (n.nodeType === 3) return text(n);

@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Questions tab** (formerly “Abarbanel”): it now also shows the questions from Urim on the verse you select, with the answer folded away so you can think first; “Whole chapter” lists them all, and a switch keeps only good discussion questions. Abarbanel’s questions on the section follow below.
 - **Urim and Tummim** are now labelled “KI aus Büchern” (AI, from books) instead of “KI-Entwurf”, since their explanations come from published commentaries and grammars. The tooltip still says that they have not been edited by a person. File names, shared links and saved selections are unchanged.
 - **Click a word:** all other places of the same lemma in the open chapter are marked too, more lightly, together with their counterparts in the aligned translations. It works from the Hebrew and from the translation; particles such as אֵת are left out. The marks stay when the word window or word card is closed; a further click beside the words clears them. In the Mishnah, Tosefta, both Talmuds and the midrashim the base form of the word card decides.
 - **Outlines, Ruth, Nahum, Esther, Proverbs, Job, Lamentations:** short sub-headings for long sections; whole paragraphs standing in place of headings are shortened, and seven headings of Proverbs 30 no longer appear in chapter 15.
