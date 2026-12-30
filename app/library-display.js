@@ -126,7 +126,7 @@ window.LibraryDisplay = (() => {
     function rememberBibleTranslation(title){
       if(!title||disp.pvDe===title)return;
       disp.pvDe=title;
-      try{localStorage.removeItem('wcTrSrc');localStorage.removeItem('fmTrSrc');}catch{}
+      window.WordTranslation.forget(localStorage);
       if(typeof window.pvClear==='function')window.pvClear();
       applyDisp(false);
       if(!$('#dispPanel').hidden)pvDeFill();
