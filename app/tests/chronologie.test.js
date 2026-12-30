@@ -111,3 +111,15 @@ test('Gelehrte: Bachers Kapitel, Lehrer und Schüler, Generationen und Rückweg 
   const g = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'TA', 'A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8'].map(x => V.gen[x]); for (let i = 1; i < g.length; i++) assert.ok(g[i] < g[i - 1], 'Reihenfolge ' + i);
   for (const b of Object.values(V.bk)) for (const x of Object.values(b)) assert.ok(ids.has(x) || V.gen[x.replace('gen-', '')] != null, x);
 });
+test('Karte: Orte und Wege der Zeitleiste gibt es wirklich, Fundorte nur bei Funden', () => {
+  const m = {}; for (const f of ['chronologie-karte.js', 'map/routes.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(m);
+  const all = new Map([...D.it, ...D.fu].map(x => [x[0], x])), wege = new Set(m.BROUTES.map(r => r.id));
+  for (const [id, k] of Object.entries(m.CHRONOLOGIE_KARTE)) {
+    assert.ok(all.has(id), id); assert.ok(k.o.length, id);
+    for (const [key, de, en, , f] of k.o) {
+      assert.ok(de && en, id); if (f) assert.equal(all.get(id)[1], 'f', id);
+      if (typeof key === 'string') { const [n, lon] = key.split('|'); assert.ok(lon && w.BMAP.places.some(p => p[0] === n && String(p[2]).startsWith(lon)), `${id}: ${key}`); } else assert.ok(key[0] > 5 && key[0] < 60 && key[1] > 10 && key[1] < 55, id);
+    }
+    for (const r of k.r || []) assert.ok(wege.has(r), `${id}: Weg ${r}`);
+  }
+});

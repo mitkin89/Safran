@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline on the map:** ⏳ on the map opens a slider that leads through some 160 events, persons and finds in order of time, from Abraham to Rav Hai Gaon. At every step the map moves there, shows the places, draws the route if there is one, and explains the event with its passages, a find and who ruled then. On a wide map the slider can also stand upright beside it as a list of all events. It starts at the time of the open chapter, can play by itself, and “Map” in the timeline leads to the same view.
 - **Timeline, kings:** under Kitchen’s years each king of Israel and Judah now also shows the years given by the *Encyclopaedia Judaica* (2nd ed.), which often counts differently.
 - **“At this passage”, sages:** the list of sages named in a page of Talmud or Midrash was often missing; it now appears, also in the word-by-word view.
 - **Timeline, sages and Bacher:** for the sages the timeline now shows Bacher’s chapters with their themes, teachers and students, the encyclopaedia articles, the topic and the sage card. The other way round, ⏳ in the sage card, in the list of sages of a passage and while reading Bacher opens the timeline at the sage or, if he is not in it, at the time of his generation.
