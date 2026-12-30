@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Map, direction of routes:** the arrows now follow the biblical story. The source stores its lines without a direction, so 52 of 437 ran backwards (Abram from Damascus to Shechem, Jacob to Bethel, Elijah to Sinai). Where the text gives no direction, a line has no arrows.
+- **Timeline, archaeological periods:** a narrow band beside the years shows the periods from the Middle Bronze Age to Iron Age III after Omer Sergi (Cambridge 2026); a tap explains the period and lists all of them. The band can be switched off like prophets and finds.
 - **Timeline, search:** Cmd/Ctrl+F or the magnifier finds names, events and years in German, English and Hebrew, then words in the explanations; Enter goes to the next hit.
 - **Timeline, more events:** 29 events fill long stretches without an entry, from the fall of Judah Maccabee to the Leningrad Codex. Another 32 do the same for the biblical and Greek periods, among them Gilboa, Solomon’s Temple, Elijah on Carmel, Uzziah’s earthquake, Thebes, the call of Jeremiah and Purim.
 - **Names of persons (German):** person card, timeline and “At this passage” now write biblical names as *Urim* does, close to the Hebrew: Jischai, Riwka, Awschalom. The familiar form (Isai, Rebekka) stands beside the name in the person card and in the tooltip.
