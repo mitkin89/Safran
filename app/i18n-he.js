@@ -319,7 +319,7 @@ window.I18N_HE = {
 "Familie": "משפחה",
 "Frei lesbar": "פתוח לקריאה",
 "Ganzen Artikel lesen": "לקריאת הערך המלא",
-"Einblenden:": "הצגה:",
+"Meinten Sie:": "האם התכוונתם ל:", "In anderen Wörterbüchern – meinten Sie:": "במילונים אחרים – האם התכוונתם ל:", "Einblenden:": "הצגה:",
 "Form unbestimmt": "צורה לא נקבעה",
 "Stamm unbestimmt": "בניין לא נקבע",
 "mit angehängtem Subjektpronomen": "עם כינוי נושא חבור",

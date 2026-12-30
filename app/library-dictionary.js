@@ -56,6 +56,7 @@ window.LibraryDictionary = (() => {
         const n = (await O.dictList()).list.length;
         if (token !== dictLookupToken) return;
         $('#dictOut').innerHTML = n ? `<p class="muted">Kein Eintrag für „${esc(q)}“ gefunden.</p>` : '<p class="muted">Es ist noch kein Wörterbuch eingebunden. Öffne unten „Wörterbücher verwalten“ und füge eine DSL-Datei hinzu.</p>';
+        if (n) meinten(q, only, dictSel, token);
         return;
       }
       let greekIndex = null;
@@ -86,6 +87,21 @@ window.LibraryDictionary = (() => {
       window.LibraryRegister?.decorate(r.results, $('#dictOut'), () => token === dictLookupToken);
       judaicaOnline(token);
     }
+    // Ohne Treffer: „Meinten Sie …?“ – andere Schreibungen (Rashi, Herod) und kleine Tippfehler; nur Stichwörter, die wirklich einen Artikel haben
+    async function meinten(q, only, sel, token) {
+      if (/[*?"“„”]/.test(q)) return;
+      try { await Promise.all([window.loadScript('dict-schreibung.js', () => window.DictSchreibung), window.loadScript('dict-namen.js', () => window.DICT_NAMEN)]); } catch { return; }
+      if (token !== dictLookupToken) return;
+      const heads = window.DictSchreibung.suggest(q, window.DICT_NAMEN), filter = only ? only.id : (sel && sel.length ? sel : null);
+      const find = async f => { const seen = new Set(), l = await Promise.all(heads.map(async h => [h, (await O.dictLookup(h, f, false)).results || []])); return l.filter(([, r]) => { const k = r.map(x => x.dictId + ':' + x.k).join(' '); return k && !seen.has(k) && seen.add(k); }); };
+      let l = heads.length ? await find(filter) : [], other = false;
+      if (!l.length && filter && heads.length) { l = await find(null); other = true; }
+      if (token !== dictLookupToken || !l.length) return;
+      const d = document.createElement('div'); d.className = 'dMeint ut';
+      d.innerHTML = `<div class="muted">${esc(I18N.t(other ? 'In anderen Wörterbüchern – meinten Sie:' : 'Meinten Sie:'))}</div>` + l.map(([h, r]) => { const ds = [...new Map(r.map(x => [x.dictId, x.dict]))], names = [...new Set(ds.map(x => x[1].replace(/\s*\([^)]*\)/g, '').trim() || x[1]))]; return `<button type="button" data-q="${esc(h)}"${other ? ` data-id="${esc(ds[0][0])}" data-name="${esc(ds[0][1])}"` : ''}><b dir="auto">${esc(h)}</b><span class="muted" dir="auto">${esc(names.slice(0, 3).join(' · ') + (names.length > 3 ? ' +' + (names.length - 3) : ''))}</span></button>`; }).join('');
+      $('#dictOut').append(d);
+    }
+    $('#dictOut').addEventListener('click', e => { const b = e.target.closest('.dMeint button'); if (b) dictLookup(b.dataset.q, b.dataset.id ? { id: b.dataset.id, name: b.dataset.name } : dictOnly); });
     // Encyclopaedia Judaica (1928–34) und Jüdisches Lexikon: unter dem Artikel Links zur neuen Judaica auf encyclopedia.com (nur die Adressen)
     const ONLINE = { '0a08d56b8c91': ['judaica-online.js', 'JUDAICA_ONLINE'], '4c0e72b934f4': ['lexikon-online.js', 'LEXIKON_ONLINE'] };
     async function judaicaOnline(token) {

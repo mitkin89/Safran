@@ -59,6 +59,7 @@ abbr.uq { text-decoration: underline dotted color-mix(in srgb, currentColor 35%,
 .rgBrief .rgFund { display: inline-flex; align-items: center; gap: 7px; padding-inline-start: 3px; border-radius: 20px; } .rgBrief .rgFund i { width: 34px; height: 34px; border-radius: 50%; background: url(vfv-bilder/funde-zeitleiste.jpg) 0 0 / 800% auto; }
 .rgErsatz { margin: 8px 0 4px; padding-inline-start: 10px; border-inline-start: 2px solid var(--line); font-size: .95em; } .rgErsatz p { margin: 3px 0 6px; }
 .handy .rgBrief :is(.rgRef, .rgKarte), .handy .rgErsatz button { padding: 7px 12px; border-radius: 18px; }
+.dMeint { margin: 10px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; } .dMeint button { text-align: start; padding: 8px 12px; max-width: 100%; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; } .dMeint button span { font-size: .85em; }
 .ejOnline { margin: 6px 0 2px; font-size: .88em; } .ejOnline .anExt { color: var(--accent); cursor: pointer; } .ejOnline .anExt:hover { text-decoration: underline; }
 .rgRow .rgGo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .rgWord { margin: 6px 0 2px; }

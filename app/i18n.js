@@ -1901,7 +1901,7 @@
 "Familie": "Family",
 "Frei lesbar": "Free to read",
 "Ganzen Artikel lesen": "Read the whole article",
-"Einblenden:": "Show:",
+"Meinten Sie:": "Did you mean:", "In anderen Wörterbüchern – meinten Sie:": "In other dictionaries – did you mean:", "Einblenden:": "Show:",
 "Form unbestimmt": "form undetermined",
 "Stamm unbestimmt": "stem undetermined",
 "mit angehängtem Subjektpronomen": "with attached subject pronoun",
