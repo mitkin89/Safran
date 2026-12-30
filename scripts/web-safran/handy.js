@@ -254,6 +254,8 @@ async function share(ref, x, label) { // x: { k: Kommentar, a: Absatz }, library
 }
 window.__teilen = Object.assign(share, { text: () => t('share'), url: linkTo });
 async function fromLink() {
+  const z = window.LibraryChronologie?.fromHash(location.hash); // …/#Zeitleiste=chiskijahu: Zeitleiste beim Eintrag, dahinter sein Vers, falls noch nichts offen ist
+  if (z != null && window.__zeitleiste) { history.replaceState(history.state, '', location.pathname + location.search); const r = $('.newtab input') && window.__springe && await window.__zeitVers(z).catch(() => null); if (r) await window.__springe(r); await window.__zeitleiste(z); return; }
   const x = window.LibraryShare.parse(location.hash), ref = x.ref; if (!/ \d/.test(ref) || ref.length > 200) return;
   history.replaceState(history.state, '', location.pathname + location.search);
   const known = (await window.offline.library()).some(e => ref.startsWith(e.title + ' ')); if (!known) return say(t('notIn').replace('{}', nice(ref)));

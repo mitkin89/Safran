@@ -56,7 +56,11 @@ function outlineItems(ranges, outlines) {
   }
   return out;
 }
-function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, openPerson, current }) {
+// Link zum Teilen: …/safran/#Zeitleiste, #Zeitleiste=chiskijahu (Eintrag oder Fund) oder #Zeitleiste=exil (Abschnitt)
+const WEB = 'https://safran.talmud.de/safran/';
+const hash = id => '#Zeitleiste' + (id ? '=' + id : '');
+const fromHash = h => { const m = /^#Zeitleiste(?:=([\w-]*))?$/i.exec(h || ''); return m && (m[1] || ''); }; // null: kein Link zur Zeitleiste
+function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, openPerson, openSage, current }) {
   const t = (s, ...a) => window.I18N.t(s, ...a), L = () => window.I18N.lang, de = () => L() === 'de';
   const abJahr = s => s[4], bisJahr = s => s[5], inSec = (s, it) => it[2] <= abJahr(s) && it[2] > bisJahr(s); // jeder Eintrag beginnt in genau einem Abschnitt
   const pick = (a, d = 0) => a[d + (L() === 'he' && a[d + 2] ? 2 : de() ? 0 : 1)];
@@ -70,7 +74,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
   try { hidden = new Set(JSON.parse(localStorage.getItem('chronoAus') || 'null') || (innerWidth < 720 ? ['p', 'g'] : [])); } catch { /* ohne Speicher */ }
   function build() {
     dlg = document.createElement('dialog'); dlg.id = 'zlDlg'; dlg.setAttribute('aria-labelledby', 'zlTitle');
-    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
+    dlg.innerHTML = `<div class="zlHead"><b id="zlTitle"></b><span class="zlSrc muted"></span><button type="button" class="dclose" data-zu="1">✕</button><button type="button" class="zlTeil" data-teil="1"></button></div><div class="zlLeiste"><div class="zlNav" role="group"></div><div class="zlZeig" role="group"></div></div><div class="zlMain"><div class="zlScroll" tabindex="-1"></div><aside class="zlInfo" hidden></aside></div>`;
     document.body.append(dlg);
     dlg.addEventListener('click', onClick);
     if (matchMedia('(hover: hover)').matches) { // Maus über einem Fund: das ganze Bild größer daneben
@@ -97,6 +101,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
   function render() {
     dlg.querySelector('#zlTitle').textContent = t('Zeitleiste'); dlg.querySelector('.dclose').title = t('Schließen');
     dlg.querySelector('.zlSrc').dir = 'auto'; dlg.querySelector('.zlSrc').textContent = t('Daten bis 430 v. nach K. A. Kitchen (2003), danach nach der Encyclopaedia Judaica (2. Aufl. 2007) · „ca.“ = ungefähr');
+    { const b = dlg.querySelector('.zlHead .zlTeil'); b.innerHTML = teilIcon(); b.title = t('Link zur Zeitleiste teilen'); b.setAttribute('aria-label', b.title); }
     dlg.querySelector('.zlNav').innerHTML = D.sec.map(s => `<button type="button" data-sec="${s[0]}">${esc(pick(s, 1))}</button>`).join('');
     // Schalter für zusätzliche Spalten: eigene Reihe und eigene Form, damit sie sich von den Zeiten (Sprungmarken) unterscheiden
     dlg.querySelector('.zlZeig').innerHTML = `<span class="muted">${esc(t('Einblenden:'))}</span>` + ['p', 'g', 'f'].map(k => `<button type="button" class="zlTog" role="switch" data-lane="${k}" aria-checked="${!hidden.has(k)}"><i></i>${esc(pick(D.lanes[k]))}</button>`).join('');
@@ -136,19 +141,37 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     const credit = pic && `<small>${pic.l ? esc(pic.q).replace(/CC [A-Z0-9 .-]+\d/, m => `<a class="anExt" data-url="${esc(pic.l)}">${m}</a>`) : esc(pic.q)} · <a class="anExt" data-url="${esc(pic.u)}">${esc(t('Quelle'))}</a></small>`;
     const img = pic && `<img src="vfv-bilder/${encodeURIComponent(pic.f)}" alt="${esc(pick(fund, 5))}">`, fig = pic ? `<figure class="zlPic">${fund === it ? img : `<button type="button" data-fund="${fund[0]}" title="${esc(t('Zum Fund'))}">${img}</button>`}<figcaption>${fund === it ? '' : `${esc(pick(fund, 5))}, ${esc(era(fund[4]))}`}${credit}</figcaption></figure>` : '';
     const src = x.ej ? t('Jahre: {}', `Encyclopaedia Judaica (${de() ? '2. Aufl.' : '2nd ed.'}), ${de() ? `„${x.ej}“` : `“${x.ej}”`}`) : x.b ? (x.o ? t('Deutung umstritten') : '') : [x.s && t('Kitchen, S. {}', x.s), x.q && t('Jahre: {}', de() ? x.q : x.q.replace('S.', 'p.'))].filter(Boolean).join(' · ') || t('nach den Angaben des Buches, mit Kitchens Königsdaten');
-    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
+    a.hidden = false; a.innerHTML = `<button type="button" class="dclose" data-info="0" title="${esc(t('Schließen'))}">✕</button><button type="button" class="zlTeil" data-teil="${esc(id)}" title="${esc(t('Link zu diesem Eintrag teilen'))}" aria-label="${esc(t('Link zu diesem Eintrag teilen'))}">${teilIcon()}</button><h4>${esc(pick(it, 5))}${he && L() !== 'he' ? ` <bdi lang="he" dir="rtl">${esc(he)}</bdi>` : ''}</h4><p class="zlWhen">${esc(era(it[4]))}</p>${D.ej[id] ? `<p class="muted zlAnders">${esc(t('nach der Encyclopaedia Judaica: {}', era(D.ej[id])))}</p>` : ''}${fund === it ? fig : ''}<p>${esc(it[de() ? 9 : 10])}</p>${fund === it ? '' : fig}${first ? `<p class="zlRefs">${refs}</p>` : ''}<p class="zlDo">${u && de() ? `<button type="button" data-urim="${esc(u)}">${esc(t('Mit Urim lesen'))}</button>` : ''}${ort != null ? `<button type="button" data-ort="${ort}">🗺 ${esc(t('Karte'))}</button>` : ''}${x.c ? `<button type="button" data-cos="${x.c}">🏛 ${esc(t('Text aus der Umwelt'))}</button>` : ''}</p>${src ? `<p class="muted zlQ">${esc(src)}</p>` : ''}`;
     a.scrollTop = 0; mark(id); place(); alle = false; more(it);
+  }
+  // Gelehrte: Bachers Kapitel mit seinen Themen, Lehrer und Schüler (wer selbst in der Leiste steht, führt dorthin, sonst zu Bacher oder zum Thema)
+  async function sage(R, el, row, still) {
+    const nm = p => p[de() ? 0 : L() === 'he' ? 2 : 1], mensch = p => p[3] ? `<button type="button" class="zlLink" data-hin="${esc(p[3])}">${esc(nm(p))}</button>` : p[4] ? `<button type="button" class="zlLink" data-ref="${esc(p[4])}" title="Bacher">${esc(nm(p))}</button>` : `<button type="button" class="zlLink" data-thema="${esc(p[5])}">${esc(nm(p))}</button>`;
+    const leute = (label, l) => l.length ? `<p><span class="muted">${esc(t(label))}:</span> ${l.slice(0, 8).map(mensch).join(', ')}${l.length > 8 ? `<span class="zlRest" hidden>, ${l.slice(8).map(mensch).join(', ')}</span> <button type="button" class="zlLink" data-rest="1">${esc(t('+{} weitere', l.length - 8))}</button>` : ''}</p>` : '';
+    const rel = leute('Lehrer', R.L) + leute('Schüler', R.S), O = {};
+    for (const [ref] of R.B) { const b = ref.replace(/ \d+:\d+$/, ''); O[b] ??= await window.outline.get(b).catch(() => null); } if (!still()) return;
+    const li = R.B.flatMap(([ref, lab, who]) => {
+      const m = /^(.*) (\d+):(\d+)$/.exec(ref), head = (who ? who + ': ' : m[3] === '1' ? t('Ganzes Kapitel') + ': ' : '') + lab, all = (O[m[1]]?.sections || []).flatMap(s => s.items || []).map(i => [/^(\d+):(\d+)/.exec(i.ref), i]).filter(([x]) => x && x[1] === m[2]);
+      const sub = m[3] === '1' && !who ? all.filter(([x, i]) => +x[2] > 1 && /\p{L}{3}/u.test(i.text)) : []; // eigenes Kapitel: seine Themen; sonst nur die Stelle
+      return [[ref, head], ...sub.map(([x, i]) => [`${m[1]} ${x[1]}:${x[2]}`, String(i.text).replace(/[\ue000-\uf8ff]/g, '').replace(/^\d+\.\s*/, '').replace(/\s*\((?:[IV]+, )?S\. [\dIVXLC]+\)$/, '')])];
+    });
+    el.innerHTML = (li.length ? row(t('Aussprüche bei Bacher'), `<ul>${li.map(([ref, s], i) => `<li><button type="button" class="zlLink" data-ref="${esc(ref)}">${i ? esc(s) : `<b>${esc(s)}</b>`}</button></li>`).join('')}</ul>`) : '') + (rel ? row(t('Lehrer und Schüler'), rel) : '');
   }
   // Unter der Erklärung: Zeitgenossen, Abschnitte der Gliederung, Lexikon und Thema
   async function more(it) {
     const a = dlg.querySelector('.zlInfo'), q = a.querySelector('.zlDo'), id = it[0], S = sameTime(D, it), row = (h, x) => `<div class="zlMehr"><h5>${esc(h)}</h5>${x}</div>`;
     const zeit = ['j', 'i', 'k', 'r', 'w', 'ho', 'ha', 'p', 'ge', 'ei', 'bb', 'gs', 'gp', 'pe', 'g', 'a'].filter(k => S[k]).map(k => `<p><span class="muted">${esc(k === 'r' ? t('Richter') : pick(D.lanes[k]))}:</span> ${S[k].map(x => `<button type="button" class="zlLink" data-hin="${x[0]}">${esc(pick(x, 5))}</button>`).join(', ')}</p>`).join('');
-    const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id];
+    const lex = (V.lx[id] || []).map(([d, k], i) => `<button type="button" data-lex="${i}">📖 ${esc({ e: 'Encyclopaedia Judaica', j: 'Jüdisches Lexikon', h: 'Hamburger', i: 'Hamburger' }[d])}</button>`).join(''), th = V.th[id] || V.rb[id]?.r;
     if (V.ps[id] && openPerson) q.insertAdjacentHTML('afterbegin', `<button type="button" data-person="${esc(id)}" title="${esc(t('Verwandte und Stellen dieser Person'))}">👤 ${esc(t('Personenkarte'))}</button>`);
-    q.insertAdjacentHTML('afterend', `<div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
+    const R = V.rb[id];
+    if (R?.w && openSage) q.insertAdjacentHTML('afterbegin', `<button type="button" data-sage="${esc(id)}" title="${esc(t('Lehrer, Schüler und Stellen dieses Gelehrten'))}">👤 ${esc(t('Gelehrtenkarte'))}</button>`);
+    if (R?.g && window.__rbGenLabel) a.querySelector('.zlWhen').insertAdjacentHTML('beforeend', ` <small class="muted">· ${esc(window.__rbGenLabel(R.g))}</small>`);
+    q.insertAdjacentHTML('afterend', `<div class="zlRb"></div><div class="zlGl"></div>${zeit ? row(t('Zur selben Zeit'), zeit) : ''}<div class="zlLex">${lex ? row(t('Nachschlagen'), `<p class="zlDo">${lex}</p>`) : ''}</div>`);
     const W = words(D, it), dazu = it[1] !== 'p';
     if (W.length) a.querySelector('.zlGl').insertAdjacentHTML(dazu ? 'afterend' : 'beforebegin', row(t(dazu ? 'Prophetenworte aus dieser Zeit' : 'Datierte Worte'), `<ul>${W.map(w => `<li><button type="button" class="zlLink" data-ref="${esc(w[3])}"><b>${esc(when(w[2]))}</b> ${esc(refLabel(w[3], de()))}: ${esc(w[de() ? 4 : L() === 'he' ? 6 : 5])}</button></li>`).join('')}</ul>`));
     const still = () => !a.hidden && sel === id;
+    if (R) await sage(R, a.querySelector('.zlRb'), row, still);
+    if (!still()) return;
     if (V.gl[id]) {
       const O = Object.fromEntries(await Promise.all([...new Set(V.gl[id].map(r => r[0]))].map(async b => [b, await window.outline.get(b).catch(() => null)]))); if (!still()) return;
       const l = outlineItems(V.gl[id], O), text = i => (de() ? i.text_de : L() === 'he' ? i.text : i.text_en) || i.text;
@@ -162,17 +185,33 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
       if (z.querySelector('.zlDo')) z.querySelector('.zlDo').insertAdjacentHTML('beforeend', b); else z.innerHTML = row(t('Nachschlagen'), `<p class="zlDo">${b}</p>`);
     }
   }
+  const teilIcon = () => window.LibraryVerseMenu?.icon('share') || '↗';
+  // Handy: Teilen-Menü des Geräts; sonst Link kopieren, die Rückmeldung steht am Knopf (Hinweise der Seite lägen unter dem Fenster)
+  async function teile(b) {
+    let id = b.dataset.teil, name = t('Zeitleiste');
+    if (id === '1') { const top = box().getBoundingClientRect().top + 90, s = D.sec.filter(x => dlg.querySelector('#zl-' + x[0]).getBoundingClientRect().top <= top).pop(); id = s && s !== D.sec[0] ? s[0] : ''; if (id) name += ': ' + pick(s, 1); }
+    else { const it = byId.get(id); name = `${pick(it, 5)}, ${era(it[4])}`; }
+    const url = (window.__teilen ? location.origin + location.pathname.replace(/[^/]*$/, '') : WEB) + hash(id);
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: `${name} – Safran`, text: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); } catch { prompt(t('Link'), url); return; }
+    b.classList.add('ok'); b.textContent = '✓ ' + t('Link kopiert'); setTimeout(() => { if (b.isConnected) { b.classList.remove('ok'); b.innerHTML = teilIcon(); } }, 1600);
+  }
+  // Vers zu einem geteilten Eintrag, der hinter der Zeitleiste aufgeschlagen wird
+  async function vers(id) { await load(); return byId.get(id)?.[8].find(r => BOOK[parse(r).book]) || null; }
   function shut() { dlg.querySelector('.zlInfo').hidden = true; mark(null); place(); }
   function placeIndex(p) { const [n, lon] = p.split('|'), i = (window.BMAP?.places || []).findIndex(x => x[0] === n && String(x[2]).startsWith(lon)); return i < 0 ? null : i; }
   function toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); try { localStorage.setItem('chronoAus', JSON.stringify([...hidden])); } catch { /* ohne Speicher */ } keep(render); }
   function onClick(e) {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.zu) dlg.close();
+    else if (d.teil) teile(b);
     else if (d.info) shut();
     else if (d.sec) scrollTo(dlg.querySelector('#zl-' + d.sec), 0, true);
     else if (d.lane) toggle(d.lane);
     else if (d.alle) { alle = true; dlg.querySelector('.zlInfo')._zeig?.(); }
     else if (d.lex) { const [k, n, head] = V.lx[sel][+d.lex]; dlg.close(); openArticle(V.dict[k], n, head); }
+    else if (d.rest) { b.previousElementSibling.hidden = false; b.remove(); }
+    else if (d.sage) { const R = V.rb[d.sage]; dlg.close(); openSage(R.w, { r: R.r, b: R.b }); }
     else if (d.person) { const [, key, ref] = V.ps[d.person], p = parse(ref); dlg.close(); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
     else if (d.thema) { dlg.close(); openTopic(d.thema); }
     else if (d.hin) { const x = byId.get(d.hin); if (hidden.has(x[1])) toggle(x[1]); info(d.hin); scrollTo(dlg.querySelector(`.zlScroll [data-id="${d.hin}"]`), box().clientHeight * 0.2, true); }
@@ -202,6 +241,12 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     const f = D.fu.find(x => x[11].zu?.some(z => ids.includes(z))), n = D.fu.indexOf(f), title = esc(t('In der Zeitleiste zeigen'));
     return `<div class="psZeit">${f ? `<button type="button" class="vfZeit psFund" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><button type="button" class="vfZeit psJahr" data-zeit="${it[0]}" title="${title}">⏳ ${esc(era(it[4]))}</button> ${esc(it[de() ? 9 : 10])}</div></div>`;
   }
+  // Für die Gelehrtenkarte und die Liste der Gelehrten eines Abschnitts: Jahre, wenn er in der Leiste steht, sonst die Zeit seiner Generation
+  async function rabbi({ r = '', b = null, g = '' }) {
+    await load(); const id = Object.keys(V.rb).find(k => r ? V.rb[k].r === r : b != null && V.rb[k].b.includes(b)) || (r && b != null ? Object.keys(V.rb).find(k => V.rb[k].b.includes(b)) : ''), it = id && byId.get(id);
+    if (it) return `<button type="button" class="fmCat vfZeit" data-zeit="${id}" title="${esc(t('In der Zeitleiste zeigen'))}">⏳ ${esc(era(it[4]))}</button>`;
+    const m = /^(TA|[ZTA]\d)/.exec(g || ''); return m && V.gen[m[0]] != null ? `<button type="button" class="fmCat vfZeit" data-zeit="gen-${m[0]}" title="${esc(t('Die Zeit dieser Generation in der Zeitleiste zeigen'))}">⏳</button>` : '';
+  }
   async function load() {
     await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
     D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu].map(x => [x[0], x]));
@@ -210,11 +255,17 @@ function create({ $, esc, jumpTo, showCos, showPlace, openArticle, openTopic, op
     await Promise.all([load(), window.loadScript('map/places.js', () => window.BMAP).catch(() => {})]);
     bild ||= new Map(Object.values(window.VFV_BILDER || {}).flatMap(b => Object.values(b).flat()).map(p => [p.f.replace(/\.\w+$/, ''), p])); const neu = !dlg; if (neu) build();
     if (!dlg.open) dlg.showModal(); render();
-    const c = current?.(), it = byId.get(id) || c && c.book && forChapter(D.it, c.book, c.ch);
+    const sec = D.sec.find(s => s[0] === id); if (sec) { if (!dlg.querySelector('.zlInfo').hidden) shut(); scrollTo(dlg.querySelector('#zl-' + id), 0); return; }
+    const c = current?.(), ba = !id && c && V.bk[c.book]?.[c.ch], gen = /^gen-(\w+)$/.exec(id || ba || '')?.[1];
+    if (gen && V.gen[gen] != null) { // Generation: zur ungefähren Zeit rollen und sie kurz bezeichnen
+      const y = V.gen[gen], s = D.sec.find(x => y <= x[4] && y > x[5]), g = dlg.querySelector(`#zl-${s[0]} .zlGrid`); if (!dlg.querySelector('.zlInfo').hidden) shut();
+      const m = document.createElement('div'); m.className = 'zlGen'; m.style.top = (s[4] - y) * s[6] + 'px'; m.textContent = window.__rbGenLabel?.(gen) || gen; g.append(m); scrollTo(m, box().clientHeight * 0.35); return;
+    }
+    const it = byId.get(id) || byId.get(ba) || c && c.book && forChapter(D.it, c.book, c.ch);
     if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
-  return { open, person };
+  return { open, person, rabbi, vers };
 }
-return { create, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
+return { create, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, forChapter, refLabel, parse };
 })();

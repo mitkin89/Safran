@@ -94,3 +94,20 @@ test('Personenkarte: jede Verbindung führt zur richtigen Person, Gleichnamige b
   const vater = id => P.TIPNR.p[V.ps[id][0]][2].map(x => P.TIPNR.p[[].concat(x)[0]][0][0][1]); assert.ok(vater('jehoram-i').includes('Ahab')); assert.ok(vater('jehoram-j').includes('Jehoshaphat')); assert.ok(vater('joasch-i').includes('Jehoahaz')); assert.ok(vater('joasch-j').includes('Ahaziah')); assert.ok(vater('nadaw').includes('Jeroboam'));
   assert.notEqual(V.ps.jerowam1[0], V.ps.jerowam2[0]); assert.equal(V.ps.achas[0], V.ps.achas2[0]);
 });
+test('Teilen: Link und Lesen passen zusammen, Kennungen sind eindeutig und linktauglich', () => {
+  const ids = [...D.sec, ...D.it, ...D.fu].map(x => x[0]); assert.equal(new Set(ids).size, ids.length);
+  for (const id of ids) { assert.match(id, /^[\w-]+$/); assert.equal(C.fromHash(C.hash(id)), id); }
+  assert.equal(C.fromHash(C.hash('')), ''); assert.equal(C.fromHash('#Genesis_12:6'), null); assert.equal(C.fromHash(''), null);
+});
+test('Gelehrte: Bachers Kapitel, Lehrer und Schüler, Generationen und Rückweg stimmen', () => {
+  const V = w.CHRONOLOGIE_VERWEISE, P = {}, ids = new Set(D.it.map(x => x[0])), O = {}; for (const f of ['rabbis-data.js', 'bacher-rabbis-data.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(P);
+  const slugs = new Map(P.RABBIS.map(r => [r[0], r]));
+  for (const [id, R] of Object.entries(V.rb)) {
+    assert.ok(ids.has(id), id); if (R.r) assert.equal(slugs.get(R.r)[3], R.g, id); for (const b of R.b) assert.ok(P.BACHER_RABBIS.p[b], id);
+    for (const [ref] of R.B) { const m = /^(.*) (\d+):(\d+)$/.exec(ref); O[m[1]] ||= JSON.parse(fs.readFileSync(path.join(ROOT, `outlines/${m[1]}.json`), 'utf8')); assert.ok(O[m[1]].sections.some(s => s.items.some(i => i.ref.startsWith(m[2] + ':'))), ref); }
+    for (const p of [...R.L, ...R.S]) { assert.ok(p[0] && p[1] && p[2] && slugs.has(p[5]), id); if (p[3]) assert.ok(ids.has(p[3]), p[3]); }
+  }
+  assert.ok(V.rb.meir.L.some(p => p[3] === 'akiwa')); assert.ok(V.rb.akiwa.L.some(p => p[3] === 'elieser')); assert.equal(V.bk['Agada der Tannaiten'][23], 'akiwa'); assert.equal(V.bk['Agada der babylonischen Amoräer'][4], 'raw');
+  const g = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'TA', 'A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8'].map(x => V.gen[x]); for (let i = 1; i < g.length; i++) assert.ok(g[i] < g[i - 1], 'Reihenfolge ' + i);
+  for (const b of Object.values(V.bk)) for (const x of Object.values(b)) assert.ok(ids.has(x) || V.gen[x.replace('gen-', '')] != null, x);
+});

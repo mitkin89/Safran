@@ -3254,9 +3254,10 @@
   // Zeitleiste (Werkzeugleiste neben der Karte, am Handy auch unter „Mehr“): springt beim Öffnen zu der Zeit, von der das offene Kapitel erzählt
   const chronUI = window.LibraryChronologie.create({ $, esc, jumpTo, showCos: id => window.Xref.show('cos:' + id), showPlace: i => { showTab('read'); window.__mapShowPlace(i); },
     openArticle: (id, k, head) => window.LibraryRegister.openArticle(id, k, head), openTopic: slug => window.LibraryRegister.openTopic(slug),
+    openSage: (word, sage) => wordCardsUI.openSage(word, sage),
     openPerson: (key, place) => wordCardsUI.openForms(key, { lemma: key, place, person: true }, 'card'),
-    current: () => { const ch = view?.group && linksUI.TANAKH_BOOKS.has(view.group.title) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
-  window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i);
+    current: () => { const ch = view?.group && (linksUI.TANAKH_BOOKS.has(view.group.title) || BACHER_SCANS[view.group.title]) ? parseInt((view.sections?.[view.idx]?.label || $('#rSection').selectedOptions[0]?.textContent || '').replace(/^\D+/, ''), 10) : NaN; return ch ? { book: view.group.title, ch } : null; } });
+  window.__zeitleiste = id => chronUI.open(id); window.__zeitPerson = i => chronUI.person(i); window.__zeitVers = id => chronUI.vers(id); window.__zeitRabbi = x => chronUI.rabbi(x);
   // Befehlspalette (Strg/Cmd+P) und Tastenkürzel („?“)
   if (window.LibraryPalette && !IS_PANE2) window.LibraryPalette.create({ $, esc, jumpTo, inputRef, jumpSearch, openBook: g => openGroup(g), books: () => groups,
     openWord: w => wordCardsUI.openTextCard(w.replace(/[^\u0591-\u05f4]/g, '')).then(ok => { if (!ok) openDict(w); }), openDict: w => openDict(w),
@@ -4065,10 +4066,10 @@
     return hit ? { t: hit[1], head: hit[2], par: m[2] || '1', work: w } : null;
   }
   let baRx = null; // Namen aus Guttmanns Register (bacher-rabbis-data.js) als ein Suchmuster, längste Form zuerst
-  function baRabbis(text) { // -> [[Person, hebräische Form]] in der Reihenfolge des ersten Vorkommens, jede Person einmal
+  function baRabbis(text) { // Übersetzung (auch zwischen den Zeilen, Wort für Wort) bleibt weg -> [[Person, hebräische Form]] in der Reihenfolge des ersten Vorkommens, jede Person einmal
     const R = window.BACHER_RABBIS; if (!R) return [];
     if (!baRx) { const forms = R.he.map(x => x[0]).sort((a, b) => b.length - a.length); baRx = { re: new RegExp(`(?<![\u05d0-\u05ea])[ודלהבכמש]?(${forms.map(f => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\u05d0-\u05ea]| (?:בן|בר|ב"ר|בריה|ברבי) )`, 'g'), of: new Map(R.he) }; }
-    const t = String(text).replace(/[\u0591-\u05c7]/g, '').replace(/[׳’ʼ]/g, "'").replace(/״/g, '"').replace(/(^|[^\u05d0-\u05ea])([ודלהבכמש]?)ר' /g, '$1$2רבי ').replace(/\s+/g, ' ');
+    const t = String(text).replace(/[^\s\u0590-\u05ff]*\p{Script=Latin}[^\s\u0590-\u05ff]*|…/gu, ' ').replace(/[\u0591-\u05c7]/g, '').replace(/[׳’ʼ]/g, "'").replace(/״/g, '"').replace(/(^|[^\u05d0-\u05ea])([ודלהבכמש]?)ר' /g, '$1$2רבי ').replace(/\s+/g, ' ');
     const seen = new Map(); let m; baRx.re.lastIndex = 0;
     while ((m = baRx.re.exec(t))) { const i = baRx.of.get(m[1]); if (i != null && !seen.has(i)) seen.set(i, m[1]); }
     return [...seen];
@@ -4077,7 +4078,7 @@
   // (Sefarias Personendaten, rabbis-data.js), Bachers Kapitel über sie und dem Thema bei Sefaria
   async function apSages(token, rows) {
     try {
-      const [R, S] = await Promise.all([window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS), window.loadScript('rabbis-data.js', () => window.RABBIS).catch(() => null)]);
+      await Promise.all([window.loadScript('bacher-rabbis-data.js', () => window.BACHER_RABBIS), window.loadScript('rabbis-data.js', () => window.RABBIS).catch(() => null)]); const R = window.BACHER_RABBIS, S = window.RABBIS; // loadScript liefert die Daten nicht selbst zurück
       if (token !== AP.token) return;
       const hits = baRabbis(rows.map(r => r.textContent).join(' ')); if (!hits.length) { apSet('sages', 0, ''); return; }
       const key = he => String(he || '').normalize('NFD').replace(/[^\u05d0-\u05ea ]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/ בר /g, ' בן ').replace(/\s+/g, ' ').trim();
@@ -4087,11 +4088,12 @@
       const html = hits.map(([i, he]) => {
         const bp = R.p[i], si = S ? (AP.sefIdx.get(key(he)) ?? AP.sefIdx.get(key(bp[1] || ''))) : null, r = si != null ? S[si] : null, gen = r ? gl(r[3]) : '';
         const ba = (bp[2] || []).slice(0, 3).map(([ref, lab]) => `<a href="#" data-ref="${esc(ref)}" title="${esc(lab)}">Bacher</a>`).join(' ');
-        return `<div class="apSage"><b>${esc(bp[0])}</b> <bdi lang="he" dir="rtl">${esc(he)}</bdi>${gen ? ` <small class="muted">· ${esc(gen)}</small>` : ''} ${ba}${r ? ` <button type="button" class="apChip" data-slug="${esc(r[0])}" title="${esc(I18N.t('Thema öffnen'))}">${esc(I18N.t('Thema'))}</button>` : ''}`
+        return `<div class="apSage"${r || i != null ? ` data-rb="${esc(JSON.stringify({ r: r ? r[0] : '', b: i, g: r ? r[3] : '' }))}"` : ''}><b>${esc(bp[0])}</b> <bdi lang="he" dir="rtl">${esc(he)}</bdi>${gen ? ` <small class="muted">· ${esc(gen)}</small>` : ''} ${ba}${r ? ` <button type="button" class="apChip" data-slug="${esc(r[0])}" title="${esc(I18N.t('Thema öffnen'))}">${esc(I18N.t('Thema'))}</button>` : ''}`
           + (r && r[5].length ? `<div class="apSageRel"><small class="muted">${esc(I18N.t('Lehrer'))}:</small> ${people(r[5])}</div>` : '')
           + (r && r[6].length ? `<div class="apSageRel"><small class="muted">${esc(I18N.t('Schüler'))}:</small> ${people(r[6])}</div>` : '') + '</div>';
       }).join('');
       apSet('sages', hits.length, html + `<p class="apSrcLine muted">${esc(I18N.t('Namen nach Guttmanns Register zu Bacher; Generation, Lehrer und Schüler nach Sefarias Personendaten'))}</p>`);
+      if (window.__zeitRabbi) for (const el of document.querySelectorAll('.apSage[data-rb]')) window.__zeitRabbi(JSON.parse(el.dataset.rb)).then(h => { if (h && el.isConnected && !el.querySelector('.vfZeit')) (el.querySelector('.apSageRel') ? el.querySelector('.apSageRel').insertAdjacentHTML('beforebegin', h) : el.insertAdjacentHTML('beforeend', h)); }).catch(() => {});
     } catch { if (token === AP.token) apSet('sages', 0, ''); }
   }
   let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
