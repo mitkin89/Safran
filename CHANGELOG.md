@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Dictionary, namesakes:** when an encyclopaedia has several articles under the same name (Hillel, Eleasar, Josua …), a row of buttons above the results tells them apart – by the addition in the headword or the opening words of the article – and jumps to the right one.
 - **Word card, sharing:** a share button for the word card, the table of all forms and the concordance. The link opens the same word with the same tab, the same texts (Tanakh, Mishnah, Talmud …) and the chosen translation.
 - **Timeline on the phone:** names are no longer cut off; they wrap, are shortened (*Zemach b. Paltoi*) or show just the first name where a reign was brief. The header takes far less room, the columns are narrower, and the note on sources is now at the end.
 - **Timeline, persons:** the details of a biblical person now also give a short description, the family (parents, siblings, spouses and children), the passages by book, and the routes on the map. Relatives who are in the timeline themselves (in bold) lead there, the others to their person card.
