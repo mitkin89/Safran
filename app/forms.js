@@ -170,7 +170,6 @@
   function model(data, lemma, t = s => s) {
     const raw = data && data.lem && data.lem[lemma];
     if (!raw) return null;
-    const L = mkLabels(t);
     const forms = [], items = [];
     for (const grp of raw.split(';')) {
       const eq = grp.indexOf('='), key = grp.slice(0, eq);
@@ -182,6 +181,11 @@
         items.push({ i: forms.length - 1, f, n: r.length / 3, key, pre, waw, lang: lc[0], code: lc.slice(1), art, suf });
       }
     }
+    return { lemma, forms, total: items.reduce((s, x) => s + x.n, 0), sections: tabulate(items, t) };
+  }
+  // Abschnitte und Tabellen aus Einträgen { i, f, n, key, pre, waw, lang, code, art, suf } – für den Tanach (model) und den Talmud (talmud-forms.js)
+  function tabulate(items, t = s => s) {
+    const L = mkLabels(t);
     const sum = a => a.reduce((s, x) => s + x.n, 0);
     // Formen einer Zelle: gleiche Schreibung zusammenfassen (z. B. st. abs. und st. cs. mit He locale), häufigste zuerst, nicht abtrennbare Vorsilben danach,
     // Perfekt mit ו zuletzt (eigene Unterzeile „mit ו“)
@@ -200,7 +204,7 @@
     // gns(x) = [Genus, Numerus, Status]
     const nominal = (a, gns) => {
       const tables = [];
-      const plain = a.filter(x => !x.suf || x.suf === 'Sh' || x.suf === 'Sn'), loc = a.filter(x => x.suf === 'Sd'), sx = a.filter(x => x.suf.startsWith('Sp'));
+      const plain = a.filter(x => !x.suf || x.suf === 'Sh' || x.suf === 'Sn'), loc = a.filter(x => x.suf === 'Sd'), sx = a.filter(x => x.suf.startsWith('Sp')), sb = a.filter(x => x.suf.startsWith('Sb'));
       const col = x => (x.art ? 'art' : gns(x)[2] === 'c' ? 'c' : gns(x)[2] === 'd' ? 'd' : 'a');
       const COLS = [['a', t('st. abs.')], ['art', t('mit Artikel')], ['d', t('st. det.')], ['c', t('st. cs.')]];
       if (plain.length) {
@@ -214,6 +218,7 @@
         const g = groupBy(sx, x => x.suf.slice(2));
         tables.push({ title: t('mit Suffix'), n: sum(sx), cols: cks.map(L.gn), corner: t('Suffix'), rows: [...g.keys()].sort((x, y) => pgnRank(x) - pgnRank(y)).map(k => ({ label: L.pgn(k), cells: cks.map(ck => byN(g.get(k).filter(x => gns(x)[0] + gns(x)[1] === ck))) })) });
       }
+      if (sb.length) tables.push(rowsTable(sb, x => x.suf.slice(2), pgnRank, L.pgnP, t('mit angehängtem Subjektpronomen'))); // aram. בָּעֵינָא „ich will“
       return tables;
     };
     const sections = [];
@@ -241,10 +246,10 @@
             tb.fold = true; tables.push(tb);
           }
         }
-        blocks.push({ title: t(TENSE[tk] || tk), n: sum(a), tables });
+        blocks.push({ title: t(TENSE[tk] || 'Form unbestimmt'), n: sum(a), tables });
       }
       const seg = Morph.segment('V' + sk[1] + 'p3ms', sk[0]);
-      sections.push({ sk, title: t(seg.stem) + (sk[0] === 'A' ? ' (' + t('aramäisch') + ')' : ''), kind: 'verb', n: sum(sv), blocks });
+      sections.push({ sk, title: t(seg.stem === 'x' || !seg.stem ? 'Stamm unbestimmt' : seg.stem) + (sk[0] === 'A' ? ' (' + t('aramäisch') + ')' : ''), kind: 'verb', n: sum(sv), blocks });
     }
     // ----- Nomen, Adjektive, Zahlwörter -----
     const noms = items.filter(x => (x.code[0] === 'N' && x.code[1] !== 'p') || x.code[0] === 'A');
@@ -267,7 +272,7 @@
       const tb = rowsTable(a, x => x.code + '|' + (x.art ? '*' : '') + '|' + x.suf, rank, lab);
       sections.push({ title: t(Morph.segment(a[0].code, rk[0]).pos) + (rk[0] === 'A' ? ' (' + t('aramäisch') + ')' : ''), kind: 'other', n: sum(a), blocks: [{ title: '', n: sum(a), tables: [tb] }] });
     }
-    return { lemma, forms, total: sum(items), sections };
+    return sections;
   }
 
   // Root-index IDs omit the space before homonym suffixes; form IDs retain it.
@@ -347,6 +352,6 @@
     return { list: all.slice(0, k), kinds: all.length };
   }
 
-  const api = { build, analyze, model, familyModel, rootInfo, rootEntries, render, refs, clean, parts, strip, keyOf, dist, refsIn, topForms };
+  const api = { build, analyze, model, tabulate, familyModel, rootInfo, rootEntries, render, refs, clean, parts, strip, keyOf, dist, refsIn, topForms };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Forms = api;
 })();

@@ -5,6 +5,8 @@
 const fs = require('fs/promises');
 const path = require('path');
 
+const { variantenWeit } = require('./namen-varianten');
+
 const API = 'https://www.sefaria.org/api/';
 const MAX_PER_VERSE = 12;
 const safe = s => String(s || '_').replace(/[\\:*?"<>|\u0000-\u001f\/]/g, '_').replace(/^\.+$/, '_').slice(0, 150) || '_';
@@ -24,6 +26,29 @@ function refSort(mode, lang, a, b) {
   if (lang === 'en' && A.al.length !== B.al.length) return A.al.includes('en') ? -1 : B.al.includes('en') ? 1 : 0;
   if (A.pr !== B.pr) return B.pr - A.pr;
   return B.s - A.s;
+}
+// Themen zu einem eingetippten Namen, in allen drei Sprachen und mit den üblichen Schreibweisen (Isaak = Jizchak).
+// Rang: 0 ganzer Name, 1 ganzes Wort im Namen, 2 Anfang des Namens, 3 Anfang eines späteren Wortes; whole = nur ganze Wörter
+const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
+const words = s => String(s || '').normalize('NFD').replace(/־/g, ' ').replace(/[\u0300-\u036f\u0591-\u05c7'’׳״"]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/[ךםןףץ]/g, c => FIN[c]).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const LEER = new Set('der die das den dem des und oder von vom zum zur mit für fur über uber auf aus bei nach vor ein eine einer eines nicht sein seine the and of for with from his her not laws gesetze hilchot'.split(' ')); // allein kein Suchwort für Themen
+function findTopics(list, q, { max = 6, whole = false } = {}) {
+  const ws = words(q); if (ws.every(w => LEER.has(w)) || (ws.join('').length < (/[א-ת]/.test(q) ? 2 : 3))) return [];
+  const alts = ws.map(w => [w, ...variantenWeit(w)]), out = [];
+  for (const x of list) {
+    if (!(x.n > 0)) continue;
+    let best = 9;
+    for (const name of [x.de, x.en, x.he]) {
+      const n = words(name); if (!n.length) continue;
+      const eq = alts.every(a => n.some(y => a.includes(y)));
+      // beim Tippen ist nur das letzte Wort noch unfertig
+      const i = alts.length - 1, pre = !whole && !eq && alts.slice(0, i).every(a => n.some(y => a.includes(y))) && n.findIndex(y => y.startsWith(ws[i]));
+      const r = eq ? (n.length === ws.length ? 0 : 1) : pre === false || pre < 0 ? 9 : pre === i ? 2 : 3;
+      if (r < best) best = r;
+    }
+    if (best < 9) out.push([best, x]);
+  }
+  return out.sort((a, b) => a[0] - b[0] || b[1].n - a[1].n).slice(0, max).map(([r, x]) => ({ s: x.s, de: x.de || '', en: x.en, he: x.he, n: x.n, r }));
 }
 function trimOrder(o) {
   if (!o) return null;
@@ -138,6 +163,7 @@ class TopicStore {
   }
   async _read(rel) { if (this.cache.has(rel)) return this.cache.get(rel); const v = JSON.parse(await fs.readFile(path.join(this.dir, rel), 'utf8')); this.cache.set(rel, v); if (this.cache.size > 60) this.cache.delete(this.cache.keys().next().value); return v; }
   async list() { try { const [l, de] = await Promise.all([this._read('index.json'), this.german('n')]); return l.map(x => (de[x.s] ? { ...x, de: de[x.s] } : x)); } catch { return []; } }
+  async find(q, opts) { return findTopics(await this.list(), q, opts); }
   async topic(slug) {
     const t = await this._read('t/' + safe(slug) + '.json');
     const [idx, texts] = await Promise.all([this.list(), this.german('t')]), by = new Map(idx.map(x => [x.s, x]));
@@ -158,4 +184,4 @@ class TopicStore {
     return [...out.values()].sort((a, b) => b.verses.length - a.verses.length);
   }
 }
-module.exports = { TopicStore, refSort, trimTopic, parseVerse };
+module.exports = { TopicStore, findTopics, refSort, trimTopic, parseVerse };

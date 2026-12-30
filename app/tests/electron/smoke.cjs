@@ -98,7 +98,7 @@ const handlers={
    return bhsa?{...macula,signature:bhsa.signature,bhsa}:macula;
  },
  'off:summary':()=>[], 'notes:list':()=>[], 'dict:list':()=>({list:[]}), 'dict:suggest':()=>({list:[]}), 'dict:syriacMentions':()=>({results:[]}),
- 'interlinear:read':()=>({data:{},renderings:null}), 'links:status':()=>({ready:false,complete:false,done:[],total:0}), 'topics:status':()=>({ready:false}),
+ 'interlinear:read':()=>({data:{},renderings:null}), 'links:status':()=>({ready:false,complete:false,done:[],total:0}), 'topics:status':()=>({ready:false}), 'topics:find':(_e,q,o)=>require(path.join(root,'topics')).findTopics([{s:'shabbat',en:'Shabbat',de:'Schabbat',he:'שבת',n:710}],typeof _e==='string'?_e:q,typeof _e==='string'?q:o),
  'links:section':()=>[], 'links:texts':(_e,refs)=>{
    if(process.env.SAFRAN_SMOKE_WITNESS_REN!=='1'&&process.env.SAFRAN_SMOKE_CORPUS_CARDS!=='1')return {};
    const links=require(path.join(root,'links')),result={};

@@ -32,6 +32,9 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor(`${rows}.some(t=>t.startsWith('🏛'))`,'ANET-Stichwort Passa');
  await js(`{const i=${rows}.findIndex(t=>t.startsWith('🏛'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
  await waitFor("!document.querySelector('#anetPanel').hidden&&document.querySelector('#anFilter').value==='Passa'&&document.querySelector('#anBody [data-cos-id],#anBody [data-tuat-id]')",'ANET-Katalog mit Passa');
+ // Themen als eigene Gruppe, vor den Suchen
+ await js("document.querySelector('#rTitle').click()");await type('Schabbat');
+ await waitFor("[...document.querySelectorAll('#suggest:not([hidden]) .sh')].some(x=>/^(Themen|Topics)$/.test(x.textContent))&&[...document.querySelectorAll('#suggest .si')].some(x=>/710/.test(x.textContent))",'Themen in den Vorschlägen');
  // hebräisches Wort: Wortkarte
  await js("document.querySelector('#rTitle').click()");await type('לבן');
  await waitFor(`${rows}.some(t=>t.includes('📇'))`,'Wortkarte für לבן');

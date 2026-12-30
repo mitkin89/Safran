@@ -106,6 +106,7 @@ contextBridge.exposeInMainWorld('topics', {
   build: () => ipcRenderer.invoke('topics:build'),
   cancel: () => ipcRenderer.send('topics:cancel'),
   list: () => ipcRenderer.invoke('topics:list'),
+  find: (q, opts) => ipcRenderer.invoke('topics:find', q, opts),
   get: slug => ipcRenderer.invoke('topics:get', slug),
   section: (book, chap, verse) => ipcRenderer.invoke('topics:section', book, chap, verse),
   onProgress: cb => ipcRenderer.on('topics:progress', (_e, d) => cb(d)),

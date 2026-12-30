@@ -1112,6 +1112,7 @@ ipcMain.handle('topics:build', async e => {
 });
 ipcMain.on('topics:cancel', () => { topicCancel = true; });
 ipcMain.handle('topics:list', async () => { try { return await (await getTopics()).list(); } catch { return []; } });
+ipcMain.handle('topics:find', async (_e, q, opts) => { try { return await (await getTopics()).find(String(q || '').slice(0, 120), { max: Math.min(20, +opts?.max || 6), whole: !!opts?.whole }); } catch { return []; } });
 ipcMain.handle('topics:get', async (_e, slug) => { try { return await (await getTopics()).topic(String(slug || '').slice(0, 200)); } catch { return null; } });
 ipcMain.handle('topics:section', async (_e, book, chap, verse) => { try { return await (await getTopics()).forSection(String(book || ''), String(chap || ''), verse ? +verse : 0); } catch { return []; } });
 // Eigene Kommentare: ein eigener Text mit dem Titel „<Name> on <Buch>“ (Sefaria-Schreibweise) erscheint in der Kommentarleiste von <Buch>,
