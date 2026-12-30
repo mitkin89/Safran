@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Copying from the reader:** the symbols in the left margin are no longer selected or copied. Several verses are copied one below the other with their verse numbers. If more than one column is marked, the right-click menu offers each column on its own or all together.
 - **Questions tab** (formerly “Abarbanel”): it now also shows the questions from Urim on the verse you select, with the answer folded away so you can think first; “Whole chapter” lists them all, and a switch keeps only good discussion questions. Abarbanel’s questions on the section follow below.
 - **Urim and Tummim:** the share icon after every paragraph is gone when you work with a mouse; right-click a paragraph to copy or share it, also when a word is selected. Phones and tablets keep the icon.
 - **Urim and Tummim** are now labelled “KI aus Büchern” (AI, from books) instead of “KI-Entwurf”, since their explanations come from published commentaries and grammars. The tooltip still says that they have not been edited by a person. File names, shared links and saved selections are unchanged.
