@@ -31,7 +31,7 @@ window.LibraryWordCards = (() => {
       host.$('#fmHead').append(line);
     }
     if(!greek&&!verbal(mishnah))corpusCategories(head,token,/tosefta/i.test(String(mishnah?.corpus||''))?'Tosefta':'Mishnah'); // Sachkategorie, Löw, Krauss nur für Nomina (הִידְּסוּ „zertraten“ ist nicht הֲדַס „Myrte“)
-    if(!greek&&properNoun(mishnah?.morph))corpusBacher(head,token);
+    if(!greek&&properNoun(mishnah?.morph))corpusBacher(head,token,mishnah?.sage);
     if(!greek&&!mishnah?.gloss&&!mishnah?.reading)corpusGloss(head,mishnah?.morph,token);
     if(!greek&&!verbal(mishnah))registerRow({he:head,names:properNoun(mishnah?.morph)},token); // Orte, Dinge und Namen im gemeinsamen Register
     await corpora.attach({head,greek,only:true,academy:mishnah?.academy,jerusalem:mishnah?.jerusalem,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:mishnah.talmud||(mishnah.lexical?'all':mishnah.corpus||mishnah.academy?.corpus||(mishnah.jerusalem?'yerushalmi':'')||'Mishnah'),edition:mishnah.edition}:null)},()=>token===wcToken);
@@ -98,7 +98,9 @@ window.LibraryWordCards = (() => {
   const rbGenLabel = g => { if (!g) return ''; const t = I18N.t; if (g === 'TA') return t('Übergang Tannaiten/Amoräer');
     return g.split('/').map(x => { const m = /^([ZTA])(\d)/.exec(x); return m ? t(m[1] === 'Z' ? '{}. Paar (Zugot)' : m[1] === 'T' ? '{}. Gen. Tannaiten' : '{}. Gen. Amoräer', m[2]) : x; }).join(' / '); };
   window.__rbGenLabel = rbGenLabel;
-  async function corpusBacher(head,token){
+  // Karte eines Gelehrten aus der Zeitleiste: sein Name, er selbst zuerst; sage = { r: Kennung in rabbis-data.js, b: Nummern bei Bacher }
+  const openSage=(word,sage)=>openCorpusForms(word,false,'card',null,{morph:'HNp',sage,dictionaries:window.LibraryMishnahMorph.dictionaries()});
+  async function corpusBacher(head,token,sage){
     const fold=s=>String(s||'').normalize('NFD').replace(/[^א-ת ]/g,'').replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]).replace(/[אה](?= |$)/g,'א').replace(/ בר /g,' בן ').trim(); // עקיבה = עקיבא
     const RG=window.LibraryRegister;const [B,S]=await Promise.all([lazyScript('bacher-rabbis-data.js',()=>window.BACHER_RABBIS).catch(()=>null),lazyScript('rabbis-data.js',()=>window.RABBIS).catch(()=>null),RG?.load().catch(()=>null)]);
     const h=fold(head),head_=host.$('#fmHead');if((!B&&!S)||!h||h.includes(' ')||token!==wcToken||!head_||head_.querySelector('.fmBacher'))return;
@@ -107,13 +109,14 @@ window.LibraryWordCards = (() => {
     const people=[],bySef=new Map(),byKey=new Map();
     if(S)S.forEach((r,i)=>{const names=[r[1],...r[4]].filter(Boolean);if(!names.some(n=>words(n).includes(h)))return;const p={sef:i,names,bacher:null};people.push(p);bySef.set(i,p);for(const n of names)byKey.set(key(n),p);});
     if(B){const seen=new Set();for(const [he,i] of B.he){if(seen.has(i)||!words(he).includes(h))continue;seen.add(i);const p=byKey.get(key(he));if(p&&!p.bacher){p.bacher=i;continue;}if(!p)people.push({sef:null,names:[he],bacher:i});}}
+    if(sage){let w=people.find(p=>p.sef!=null&&S[p.sef][0]===sage.r)||people.find(p=>p.bacher!=null&&sage.b?.includes(p.bacher));const i=sage.r&&S?S.findIndex(r=>r[0]===sage.r):-1;if(!w&&i>=0)people.push(w={sef:i,names:[S[i][1],...S[i][4]].filter(Boolean),bacher:null});if(w){w.wahl=true;if(w.bacher==null&&sage.b?.length&&B)w.bacher=sage.b[0];if(w.sef==null&&i>=0)w.sef=i;for(let j=people.length;j--;)if(people[j]!==w&&w.bacher!=null&&people[j].bacher===w.bacher){if(people[j].sef==null)people.splice(j,1);else people[j].bacher=null;}}}
     if(!people.length)return;
     const e=host.esc,t=I18N.t;
     for(const p of people){const r=p.sef!=null?S[p.sef]:null,bp=p.bacher!=null?B.p[p.bacher]:null;
       p.name=bp?bp[0]:(r&&r[2]||r&&r[1]||p.names[0]);p.gen=r?r[3]:'';
       const ch=bp?+(/(\d+)(?::\d+)?$/.exec(bp[2][0][0])||[0,0])[1]:0;
-      p.sort=RB_GEN(p.gen)??(bp?(RB_VOL[bp[2][0][1]]??9)+ch/1000:99);p.only=words(p.names[0]).length===1;p.first=p.names.some(n=>words(n)[0]===h);p.rel=r&&(r[5].length||r[6].length||r[7].length);}
-    people.sort((a,b)=>(b.first-a.first)||a.sort-b.sort||(b.only-a.only));
+      p.sort=RB_GEN(p.gen)??(bp?(RB_VOL[bp[2][0][1]]??9)+ch/1000:99);p.only=words(p.names[0]).length===1;p.first=p.wahl||p.names.some(n=>words(n)[0]===h);p.rel=r&&(r[5].length||r[6].length||r[7].length);}
+    people.sort((a,b)=>(!!b.wahl-!!a.wahl)||(b.first-a.first)||a.sort-b.sort||(b.only-a.only));
     const own=people.filter(p=>p.first),sons=people.filter(p=>!p.first); // „Josua“ selbst – „… b. Josua“ (Vatersname)
     const bacherBtns=p=>p.bacher==null?'':B.p[p.bacher][2].slice(0,1).map(([ref,lab])=>` <button type="button" class="fmCat fmCatBook" data-sref="${e(ref)}" title="${e(t('Bachers Kapitel über den Gelehrten'))}">${e(lab)}</button>`).join('');
     // Artikel über denselben Gelehrten nach dem gemeinsamen Register (Encyclopaedia Judaica, Hamburger)
@@ -129,11 +132,13 @@ window.LibraryWordCards = (() => {
     const tree=p=>{const r=S[p.sef],row=(k,v)=>`<div class="psFRow"><span class="psFKey muted">${e(t(k))}</span><div class="psFVal">${v}</div></div>`,list=xs=>xs.map(nm).join('<span class="psSep">·</span>');
       const fam={};for(const [rel,j] of r[7])(fam[rel]||=[]).push(j);
       return `<div class="psFam rbFam">`+(r[5].length?row('Lehrer',list(r[5])):'')+Object.entries(fam).map(([k,v])=>row(REL[k]||k,list(v))).join('')+(r[6].length?row('Schüler',list(r[6].slice(0,12))+(r[6].length>12?` <small class="muted">${e(t('+{} weitere',r[6].length-12))}</small>`:'')):'')+`</div>`;};
+    const rbData=p=>` data-rb="${e(JSON.stringify({r:p.sef!=null?S[p.sef][0]:'',b:p.bacher,g:p.gen}))}"`; // Zeitleiste, wird nachgetragen
     const item=p=>{const g=rbGenLabel(p.gen);const top=`<span class="rbName">${e(p.name)}</span>${g?` <small class="muted">· ${e(g)}</small>`:''}${bacherBtns(p)}${regBtns(p)}`;
-      return p.rel?`<details class="rbItem" open><summary>${top} <small class="muted">· ${e(t('Lehrer und Schüler'))}</small></summary>${tree(p)}</details>`:`<div class="rbItem">${top}</div>`;};
+      return p.rel?`<details class="rbItem${p.wahl?' rbWahl':''}"${rbData(p)} open><summary>${top} <small class="muted">· ${e(t('Lehrer und Schüler'))}</small></summary>${tree(p)}</details>`:`<div class="rbItem${p.wahl?' rbWahl':''}"${rbData(p)}>${top}</div>`;};
     const shown=own.slice(0,8),rest=own.length-shown.length;
     const sonsHtml=sons.length?`<div class="rbItem muted">${e(t('als Vatersname'))}: ${sons.slice(0,6).map(p=>e(p.name)+bacherBtns(p)).join('<span class="psSep">·</span>')}${sons.length>6?' '+e(t('+{} weitere',sons.length-6)):''}</div>`:'';
     head_.insertAdjacentHTML('beforeend',`<div class="fmBacher rbList"><div class="fmCatSrc" title="${e(t('Generation nach Sefarias Personendaten, sonst nach Bachers Band und Kapitel; Lehrer, Schüler und Familie nach Sefaria'))}">${e(t(own.length>1?'Gelehrte dieses Namens, nach der Zeit':'Der Gelehrte'))}:</div>${shown.map(item).join('')}${rest?`<div class="muted">${e(t('+{} weitere',rest))}</div>`:''}${sonsHtml}</div>`);
+    if(window.__zeitRabbi)for(const el of head_.querySelectorAll('.fmBacher [data-rb]'))window.__zeitRabbi(JSON.parse(el.dataset.rb)).then(h=>{const n=el.querySelector('.rbName');if(h&&n)(n.nextElementSibling?.matches('small')?n.nextElementSibling:n).insertAdjacentHTML('afterend',' '+h);}).catch(()=>{});
     for(const b of head_.querySelectorAll('.fmBacher .fmCatTopic'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();RG.openTopic(b.dataset.slug);});
     for(const b of head_.querySelectorAll('.fmBacher .fmCatReg'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();regLinks(RG.byId(b.dataset.rg))[+b.dataset.j]?.run();});
     for(const b of head_.querySelectorAll('.fmBacher .fmCat:not(.fmCatReg), .fmBacher .rbLink'))b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();host.jumpTo(b.dataset.sref);});
@@ -2169,6 +2174,7 @@ window.LibraryWordCards = (() => {
       get openForms() { return openForms; },
       get openGForms() { return openGForms; },
       get openTForms() { return openTForms; },
+      get openSage() { return openSage; },
       get wcFindOpen() { return wcFindOpen; },
       get wcFindWanted() { return wcFindWanted; },
       get wcTrCtxLoad() { return wcTrCtxLoad; },

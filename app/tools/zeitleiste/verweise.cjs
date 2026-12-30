@@ -2,7 +2,7 @@
 // Verweise der Zeitleiste: Abschnitte der Gliederungen, Lexikonartikel, Themen → chronologie-verweise.js
 // Aufruf im Ordner app: node tools/zeitleiste/verweise.cjs
 const fs = require('node:fs'), zlib = require('node:zlib');
-const DICT = { e: '0a08d56b8c91', j: '4c0e72b934f4', h: '400f4b85d271' }; // Encyclopaedia Judaica, Jüdisches Lexikon, Hamburger I
+const DICT = { e: '0a08d56b8c91', j: '4c0e72b934f4', h: '400f4b85d271', i: '81da38b78f57' }; // Encyclopaedia Judaica, Jüdisches Lexikon, Hamburger I
 // Lexikon: Artikelnummern, von Hand geprüft (gleichnamige Personen getrennt)
 const LX = {
   'zeit-vaeter': 'e8059 j3063', awraham: 'e585 j77 h39', jizchak: 'e10831 j4750 h1031', jaakow: 'e11375 j4933 h965', 'jaakow-aegypten': 'e11375 j4933 h965', josef: 'e12301 j5280 h1026',
@@ -27,6 +27,21 @@ const LX = {
   elephantine: 'j2848', septuaginta: 'j9764', 'ben-sira': 'j9906', entweihung: 'j6796', chanukka: 'e5966 j2044', nikanor: 'j7835', garizim: 'j9151', qumran: 'e8096 j3087', pompejus: 'j8475', zensus: 'j11307', aufstand1: 'j11307', jesus: 'j2170 e12204', kreuzigung: 'j2170', paulus: 'j2170', mailand: 'j2170', helena: 'j4392 j208', churban2: 'j10480',
   jawne: 'e11276 j4993', kalender: 'e12836 j5646', patriarchat: 'j8238', bavli: 'j10264', 'dhu-nuwas': 'j4500', pijut: 'j8388 j5649', mohammed: 'j7388', chasaren: 'e6028', maamun: 'j3156', kalenderstreit: 'e3924', josippon: 'e12463 j5320', 'hai-e': 'e9697',
   'gs-757': 'e11924', 'gs-885b': 'e9696', 'gp-719': 'j7702', 'gp-890': 'e9695', 'gp-943': 'e62', 'gp-998': 'e9697', 'gs-591': 'j3545', 'gp-589': 'j3545',
+};
+// Gelehrte, Hasmonäer und Geonim: Lexikonartikel (i = Hamburger II), r = Kennung in rabbis-data.js, b = Name in bacher-rabbis-data.js, w = Wort für die Gelehrtenkarte
+const RB = {
+  jaddua: { x: 'e11330' }, 'schimon-hazaddik': { x: 'i793', r: 'shimon-hatzaddik', w: 'שמעון' }, onias3: { x: 'j7992 i711' }, jason: { x: 'e11609 j4982 i462' }, menelaos: { x: 'j7119' },
+  'jehuda-makkabi': { x: 'j5385 i429' }, 'jonatan-makk': { x: 'i429' }, 'schimon-makk': { x: 'j9875' }, hyrkanos1: { x: 'e10597 j4659 i453' }, aristobul1: { x: 'j706' }, jannai: { x: 'e1820' }, schlomzion: { x: 'e1843 j9113' }, aristobul2: { x: 'j707' }, hyrkanos2: { x: 'e10598 j4660' }, antigonos: { x: 'j576' },
+  'herodes-k': { x: 'e10082 j4423 i444' }, archelaos: { x: 'j684 i88' }, 'archelaos-2': { x: 'j684 i88' }, statthalter1: { x: 'j6302' }, statthalter2: { x: 'j6302' }, statthalter3: { x: 'j6302' }, pilatus: { x: 'j8391' }, agrippa1: { x: 'e1569 j254 i44' },
+  'jose-ben-joeser': { x: 'e12499 j5276 i494', r: 'yose-b-yoezer', w: 'יוסי' }, 'schimon-schetach': { x: 'j9873', r: 'shimon-b-shetach', w: 'שמעון' }, 'schemaja-awtaljon': { x: 'e1041 j954 j9390', r: 'shemaiah', w: 'שמעיה' },
+  hillel: { x: 'e10164 i448', r: 'hillel', b: 'Hillel', w: 'הלל' }, schammai: { x: 'i768', r: 'shammai', w: 'שמאי' }, philon: { x: 'i732' }, josephus: { x: 'i499' },
+  gamliel1: { x: 'e8806 i367', r: 'rabban-gamliel-hazaken-(i)', w: 'גמליאל' }, 'schimon-gamliel1': { x: 'i795', r: 'rabban-shimon-b-gamliel', w: 'שמעון' }, 'jochanan-sakkai': { x: 'e12168 i482', r: 'rabban-yochanan-b-zakkai', b: 'Jochanan b. Zakkai', w: 'יוחנן' }, gamliel2: { x: 'e8807 i368', r: 'rabban-gamliel', b: 'Gamliel II', w: 'גמליאל' },
+  elieser: { x: 'e7707 i305', r: 'rabbi-eliezer-b-hyrcanus', b: 'Eliezer b. Hyrkanos', w: 'אליעזר' }, akiwa: { x: 'e1641 j317 i47', r: 'rabbi-akiva', b: 'Akiba b. Joseph', w: 'עקיבא' }, jischmael: { x: 'e11081 i503', r: 'rabbi-yishmael-b-elisha', b: 'Ismael b. Elischa', w: 'ישמעאל' }, 'schimon-gamliel2': { x: 'j9863', r: 'rabban-shimon-b-gamliel-(ii)', b: 'Simon b. Gamliel II', w: 'שמעון' },
+  meir: { x: 'i614', r: 'rabbi-meir', b: 'Meir', w: 'מאיר' }, 'jehuda-ilai': { x: 'e11776 i470', r: 'rabbi-yehudah-b-ilai', b: 'Jehuda b. Ilai', w: 'יהודה' }, 'jose-chalafta': { x: 'e12469 i493', r: 'rabbi-yose-b-chalafta', b: 'Jose b. Chalaftha', w: 'יוסי' }, 'schimon-jochai': { x: 'i797', r: 'shimon-bar-yochai', b: 'Simon b. Jochai', w: 'שמעון' }, rabbi: { x: 'e11853 j5374 i466', r: 'rabi', b: 'Jehuda I., der Patriarch', w: 'יהודה' }, chija: { x: 'e6150', r: 'rabbi-chiyya', b: 'Chija', w: 'חייא' },
+  'jehoschua-levi': { x: 'e12562 j5334 i502', r: 'rabbi-yehoshua-b-levi', b: 'Josua b. Levi', w: 'יהושע' }, jochanan: { x: 'e12138 j5212 i483', r: 'rabbi-yochanan-b-napacha', b: 'Jochanan', w: 'יוחנן' }, 'resch-lakisch': { r: 'rabbi-shimon-b-lakish', b: 'Simon b. Lakisch', w: 'שמעון' }, 'ammi-assi': { x: 'e2250 e2971', r: 'rabbi-ammi', b: 'Ammi', w: 'אמי' }, abbahu: { x: 'e146 i6', r: 'rabbi-abahu', b: 'Abahu', w: 'אבהו' }, seira: { r: 'rav-zera', b: 'Zeïra', w: 'זירא' }, 'jona-jose': { x: 'e12241', r: 'rabbi-yonah', b: 'Jona', w: 'יונה' },
+  raw: { x: 'i749', r: 'rav', b: 'Rab', w: 'רב' }, 'schmuel-a': { x: 'i773', r: 'shmuel-(amora)', b: 'Abba b. Abba, Karna, Schela, Mar Ukba, Samuel', w: 'שמואל' }, huna: { x: 'e10483 j4638', r: 'rav-huna', b: 'Huna|bab', w: 'הונא' }, 'jehuda-jecheskel': { x: 'e11753 j5370', r: 'rav-yehudah-b-yechezkel', b: 'Jehuda|bab', w: 'יהודה' }, chisda: { x: 'e6275', r: 'rav-chisda', b: 'Chisda', w: 'חסדא' }, nachman: { x: 'j7610 i674', r: 'rav-nachman-b-yaakov', b: 'Nachman b. Jakob', w: 'נחמן' }, rabba: { x: 'j8634', r: 'rabbah-b-nachmani', b: 'Rabba b. Nachmani', w: 'רבה' }, 'josef-a': { x: 'e12302 j5286 i498', r: 'rav-yosef-b-chiyya', b: 'Josef', w: 'יוסף' }, abaje: { x: 'e340 i2', r: 'abaye', b: 'Abaji', w: 'אביי' }, rawa: { r: 'rava', b: 'Raba', w: 'רבא' }, aschi: { x: 'e2838 j770', r: 'rav-ashi', b: 'Aschi', w: 'אשי' }, rawina2: { r: 'ravina-b-huna-(ii)', w: 'רבינא' },
+  'saboraeer-g': { x: 'j9063' }, bustanai: { x: 'e4965' }, anan: { x: 'e2299 j523' }, nahawandi: { x: 'j1343' }, 'ben-ascher': { x: 'e85 j290' }, schaprut: { x: 'j9319' }, dunasch: { x: 'e7264 j2656' },
+  'gs-757': { x: 'e11924' }, 'gs-858': { x: 'j510' }, 'gs-885b': { x: 'e9696' }, 'gs-838': { x: 'j6017' }, 'gs-997': { x: 'j9179' }, 'gp-890': { x: 'e9695' }, 'gp-926': { x: 'j6017' }, 'gp-943': { x: 'e62' }, 'gp-968': { x: 'j9411' }, 'gp-998': { x: 'e9697' },
 };
 const TH = {
   awraham: 'abraham', jizchak: 'isaac', jaakow: 'jacob', 'jaakow-aegypten': 'jacob', josef: 'joseph', jehoschua: 'joshua', einzug: 'joshua', 'auszug-e': 'the-exodus-from-egypt', ramses: 'pharaoh', unterdrueckung: 'egypt', otniel: 'othniel', schimschon: 'samson', ehud: 'ehud', debora: 'deborah', eli: 'eli', schmuel: 'samuel-(prophet)', gideon: 'gideon', awimelech: 'abimelech-the-son-of-jerubaal', jiftach: 'yiftach', iwzan: 'ibzan', philister: 'philistines',
@@ -54,6 +69,8 @@ const D = Object.fromEntries(Object.entries(DICT).map(([k, f]) => [k, JSON.parse
 // freier Text eines Artikels ohne Kopfzeile und ohne die Hinweise auf noch geschützte Teile
 const free = h => String(h).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/^ ?(Encyclopaedia Judaica|Jüdisches Lexikon), Bd\. [^ ]+( Sp\. [\d–]+)?/, '').replace(/[^·]{0,60}– Text noch geschützt ·.*?frei ab [\d.]+\d/g, '').trim();
 const lx = {}, gl = {}, th = {};
+for (const [id, x] of Object.entries(RB)) { if (x.x) LX[id] = x.x; }
+for (const id of ['hillel', 'schammai', 'philon', 'josephus', 'jochanan-sakkai']) if (ids.has(id + '-2')) { RB[id + '-2'] = RB[id]; if (LX[id]) LX[id + '-2'] = LX[id]; } // Lebenszeit über zwei Abschnitte
 for (const [id, l] of Object.entries(LX)) {
   if (!ids.has(id)) throw Error('Eintrag fehlt: ' + id);
   const a = l.split(' ').filter(x => { const n = free(D[x[0]].html[+x.slice(1)]).length; if (n < 120) console.log('ausgelassen (geschützt oder leer):', id, x, D[x[0]].heads[+x.slice(1)][0], n); return n >= 120; }).map(x => [x[0], +x.slice(1), D[x[0]].heads[+x.slice(1)][0]]);
@@ -62,9 +79,9 @@ for (const [id, l] of Object.entries(LX)) {
 for (const [id, s] of Object.entries(TH)) if (s) { if (!ids.has(id)) throw Error('Eintrag fehlt: ' + id); if (!slugs.has(s)) console.log('Thema fehlt:', s); else th[id] = s; }
 for (const [id, s] of Object.entries(GL)) if (s) { if (!ids.has(id)) throw Error('Eintrag fehlt: ' + id); gl[id] = s.split('; ').map(r => { const m = /^(.+) (\d+):(\d+)-(?:(\d+):)?(\d+)$/.exec(r); return [m[1], +m[2], +m[3], +(m[4] || m[2]), +m[5]]; }); }
 // Rückweg: Registereintrag → [Eintrag der Zeitleiste, deutsch, englisch, hebräisch]; gibt es die Person selbst, bleiben Ereignisse weg
-const rg = {}, it = new Map(w.CHRONOLOGIE.it.map(x => [x[0], x])), HB = { 1: 'h' }, art = new Map(), bare = s => s.replace(/ \(.*\)$/, '');
-for (const [n, , , o] of w.REGISTER) { for (const k of o.e || []) art.set('e' + k, n); for (const [k] of o.j || []) art.set('j' + k, n); for (const [v, k] of o.h || []) if (HB[v]) art.set('h' + k, n); }
-const put = (n, id) => { if (n) (rg[n] ||= new Set()).add(id); };
+const rg = {}, it = new Map(w.CHRONOLOGIE.it.map(x => [x[0], x])), HB = { 1: 'h', 2: 'i' }, art = new Map(), bare = s => s.replace(/ \(.*\)$/, '');
+for (const [n, , , o] of w.REGISTER) { for (const k of o.e || []) art.set('e' + k, n); for (const [k] of o.j || []) art.set('j' + k, n); for (const [v, k] of o.h || []) if (HB[v]) art.set(HB[v] + k, n); }
+const put = (n, id) => { if (!n) return; if (Array.isArray(rg[n])) { if (!rg[n].some(x => x[0] === id)) { const x = it.get(id); if (!rg[n].some(y => y[1] === bare(x[5]))) rg[n].push([id, bare(x[5]), bare(x[6]), x[7] || bare(x[6])]); } } else (rg[n] ||= new Set()).add(id); };
 for (const [id, l] of Object.entries(LX)) for (const x of l.split(' ')) put(art.get(x), id);
 for (const [id, s] of Object.entries(th)) { const T = w.REGISTER_THEMEN.find(x => x[0] === s); put(T[4] || 't:' + s, id); }
 for (const n of ['p:jona-2', 'o:abdon']) delete rg[n]; // Amoräer Jona, Ort Abdon
@@ -93,9 +110,35 @@ for (const x of w.CHRONOLOGIE.it) {
   if (treffer) ps[x[0]] = treffer; else console.log('ohne Wortkarte:', x[0]);
 }
 console.log(Object.entries(ps).map(([k, v]) => k + '→' + v[3] + ' ' + v[2] + ' #' + v[0]).join('; '));
+// Gelehrte: Bachers Kapitel, Lehrer und Schüler, Generation; Rückweg von Bachers Kapiteln und ungefähre Zeit je Generation
+for (const f of ['rabbis-data.js', 'bacher-rabbis-data.js']) new Function('window', fs.readFileSync(f, 'utf8'))(w);
+const SEF = w.RABBIS, BP = w.BACHER_RABBIS.p, thOf = new Map(w.REGISTER_THEMEN.map(x => [x[0], x])), regB = new Map(), regR = new Map(); for (const n of w.REGISTER) { if (n[3].b != null) regB.set(n[3].b, n); if (n[3].r != null) regR.set(n[3].r, n); }
+const heKey = s => String(s || '').normalize('NFD').replace(/["״]/g, '').replace(/ר['׳] ?/g, 'רבי ').replace(/[^א-ת ]/g, '').replace(/ בר /g, ' בן ').replace(/\s+/g, ' ').trim(), sefHe = new Map(); SEF.forEach((r, i) => { for (const n of [r[1], ...r[4]]) if (!sefHe.has(heKey(n))) sefHe.set(heKey(n), i); });
+const rb = {}, bk = {}, slugId = new Map(), bId = new Map(), genJ = {};
+const bacher = name => { const [n, bab] = name.split('|'), l = BP.map((p, i) => [p, i]).filter(([p]) => p[0] === n && (!bab || /bab\. Am/.test(p[2][0][1]))); if (l.length !== 1) throw Error('Bacher: ' + name + ' ' + l.length); return l[0][1]; };
+for (const [id, x] of Object.entries(RB)) { if (!it.has(id)) throw Error('Eintrag fehlt: ' + id); if (x.r) { const i = SEF.findIndex(r => r[0] === x.r); if (i < 0) throw Error('Gelehrter fehlt: ' + x.r); if (!slugId.has(x.r)) slugId.set(x.r, id); if (regR.has(i)) put(regR.get(i)[0], id); const e = it.get(id), g = SEF[i][3]; if (/^[ZTA]\d$/.test(g) && !/-2$/.test(id)) (genJ[g] ||= []).push((e[2] + e[3]) / 2); } if (x.b) { const b = bacher(x.b); if (!bId.has(b)) bId.set(b, id); if (regB.has(b)) put(regB.get(b)[0], id); } }
+bId.set(BP.findIndex(p => p[0] === 'Assi' && /pal\. Am/.test(p[2][0][1])), 'ammi-assi'); bId.set(BP.findIndex(p => p[0] === 'Jose' && p[2][0][0].endsWith(' 46:1')), 'jona-jose');
+const mensch = i => { const r = SEF[i], T = thOf.get(r[0]), j = [...bSef].find(([, s]) => s === i)?.[0]; return [T ? T[1] : j != null ? BP[j][0] : r[2] || r[1], r[2] || r[1], T?.[3] || r[1], slugId.get(r[0]) || '', j != null ? BP[j][2][0][0] : '', r[0]]; };
+const bSef = new Map(); BP.forEach((p, i) => { const n = regB.get(i); let s = n?.[3].r; if (s == null) { const h = w.BACHER_RABBIS.he.find(x => x[1] === i && sefHe.has(heKey(x[0]))); if (h) s = sefHe.get(heKey(h[0])); } if (bId.has(i) && RB[bId.get(i)].r) s = SEF.findIndex(r => r[0] === RB[bId.get(i)].r); if (s != null) bSef.set(i, s); });
+for (const [id, x] of Object.entries(RB)) {
+  const r = x.r && SEF.find(y => y[0] === x.r), bs = [...bId].filter(([b, i]) => i === id || i + '-2' === id).map(([b]) => b); if (!r && !bs.length) continue;
+  rb[id] = { w: x.w, r: x.r || '', b: bs, g: r ? r[3] : '', B: bs.flatMap(b => BP[b][2].map(y => [...y, bs.length > 1 ? BP[b][0] : ''])).filter((y, i, l) => l.findIndex(z => z[0] === y[0]) === i), L: r ? r[5].map(mensch) : [], S: r ? r[6].map(mensch) : [] };
+}
+const gens = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8'], gen = {}; // Mitte der Lebens- und Wirkungszeiten in der Leiste; fehlende Generationen dazwischen gemittelt
+for (const g of gens) if (genJ[g]) gen[g] = Math.round(genJ[g].reduce((a, b) => a + b) / genJ[g].length);
+gens.forEach((g, i) => { if (gen[g] == null) { const a = gens.slice(0, i).reverse().find(x => gen[x] != null), b = gens.slice(i).find(x => gen[x] != null); gen[g] = b ? Math.round(gen[a] + (gen[b] - gen[a]) / (gens.indexOf(b) - gens.indexOf(a)) * (i - gens.indexOf(a))) : gen[a]; } });
+gen.TA = Math.round((gen.T6 + gen.A1) / 2);
+const kap = {}; BP.forEach((p, i) => { for (const [ref] of p[2]) { const m = /^(.*) (\d+):(\d+)$/.exec(ref); ((kap[m[1]] ||= {})[m[2]] ||= []).push([+m[3], i]); } });
+for (const [b, cs] of Object.entries(kap)) for (const [c, l] of Object.entries(cs)) { // Sammelkapitel (viele Namen) bleiben weg; sonst der erste Gelehrte des Kapitels, der in der Leiste steht, oder seine Generation
+  if (l.length > 9) continue; l.sort((x, y) => x[0] - y[0]); const z = l.find(x => bId.has(x[1]) && (x[0] === 1 || l.length > 1)), s = bSef.get(l[0][1]), g = s != null && /^(TA|[ZTA]\d)/.exec(SEF[s][3])?.[0], ok = g && (b === 'Agada der Tannaiten' ? /^[ZT]/ : /^(A|TA|T6)/).test(g);
+  const v = c === '18' && b === 'Agada der Tannaiten' ? 'elieser' : z ? bId.get(z[1]) : ok ? 'gen-' + g : ''; if (v) (bk[b] ||= {})[c] = v;
+}
+console.log('Generationen', gen);
+for (const [n, set] of Object.entries(rg)) if (set instanceof Set) { const l = [...set].map(id => it.get(id)); rg[n] = l.filter((x, i) => l.findIndex(y => y[1] === x[1] && bare(y[5]) === bare(x[5])) === i).slice(0, 3).map(x => [x[0], bare(x[5]), bare(x[6]), x[7] || bare(x[6])]); }
+for (const l of Object.values(rg)) { l.sort((a, b) => it.get(b[0])[2] - it.get(a[0])[2]); if (l.length === 2 && l[0][3] === l[1][3]) { l[0][3] += ' א׳'; l[1][3] += ' ב׳'; } }
 const obj = o => '{\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)},`).join('\n') + '\n}';
 fs.writeFileSync('chronologie-verweise.js', `// Erzeugt von tools/zeitleiste/verweise.cjs – nicht von Hand ändern.
-// lx: Lexikonartikel [Buchstabe, Nummer, Stichwort]; th: Thema; gl: Abschnitte der Gliederungen [Buch, von Kapitel, Vers, bis Kapitel, Vers]; rg: Register → Zeitleiste; lm: Grundform → Register, wo dort keine steht; ps: Personenkarte [Nummer in tipnr-data.js, Grundform, Stelle, Name]
-window.CHRONOLOGIE_VERWEISE = { dict: ${JSON.stringify(DICT)},\nlx: ${obj(lx)},\nth: ${obj(th)},\ngl: ${obj(gl)},\nrg: ${obj(rg)},\nlm: ${obj(lm)},\nps: ${obj(ps)} };\n`);
+// lx: Lexikonartikel [Buchstabe, Nummer, Stichwort]; th: Thema; gl: Abschnitte der Gliederungen [Buch, von Kapitel, Vers, bis Kapitel, Vers]; rg: Register → Zeitleiste; lm: Grundform → Register, wo dort keine steht; rb: Gelehrte { w: Kartenwort, r/b: Kennungen, g: Generation, B: Bachers Kapitel, L/S: Lehrer/Schüler [deutsch, englisch, hebräisch, Eintrag, Bacher, Thema] }; gen: Generation → ungefähres Jahr; bk: Bachers Kapitel → Eintrag; ps: Personenkarte [Nummer in tipnr-data.js, Grundform, Stelle, Name]
+window.CHRONOLOGIE_VERWEISE = { dict: ${JSON.stringify(DICT)},\nlx: ${obj(lx)},\nth: ${obj(th)},\ngl: ${obj(gl)},\nrg: ${obj(rg)},\nlm: ${obj(lm)},\nps: ${obj(ps)},\nrb: ${obj(rb)},\ngen: ${JSON.stringify(gen)},\nbk: ${obj(bk)} };\n`);
 for (const [n, l] of Object.entries(rg)) if (l.length > 1) console.log(n, l.map(x => x[1]).join(', '));
 console.log(Object.keys(rg).length, 'Registereinträge;', Object.keys(lx).length, 'mit Lexikon,', Object.keys(th).length, 'mit Thema,', Object.keys(gl).length, 'mit Gliederung, von', ids.size);
