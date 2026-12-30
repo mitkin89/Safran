@@ -51,6 +51,11 @@ test('Handyansicht: Blatt „Ansicht“ endet mit Zeichen und Urheberzeile aus d
   const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), html = fs.readFileSync(path.join(ROOT, 'app/library.html'), 'utf8');
   assert.match(html, /id="moreList"[\s\S]*class="logo small"[\s\S]*class="credit"/); assert.match(js, /#moreList \.credit/); assert.match(js, /\$\{fuss\(\)\}/);
 });
+test('Handyansicht: „Stelle öffnen“ mit Werk als Umschalter, Gruppe als Reiter und aufklappbarer Buchwahl', () => {
+  const js = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.js'), 'utf8'), css = fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.css'), 'utf8');
+  for (const id of ['hWerk', 'hGruppe', 'hKopf', 'hKapT', 'hArt', 'hBuecher']) assert.ok(js.includes(`id="${id}"`), id);
+  assert.match(js, /data-a="klapp"/); assert.match(js, /aria-expanded/); assert.match(css, /input:placeholder-shown \+ button \{ display: none; \}/);
+});
 test('Handyansicht: Trefferleiste („4× auf dieser Seite“) verschwindet, solange ein Blatt der Seitenleiste offen ist', () => {
   assert.match(fs.readFileSync(path.join(ROOT, 'scripts/web-safran/handy.css'), 'utf8'), /:has\(aside\.docked:not\(\[hidden\]\)\) :is\(#lemMarkStatus[^{]*\{ display: none !important; \}/);
 });

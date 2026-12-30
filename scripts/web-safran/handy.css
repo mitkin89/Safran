@@ -136,12 +136,16 @@ html.handy #hMeldung { left: 16px; right: 16px; bottom: calc(var(--hUnten) + 14p
 .handy #ctxMenu button.cm-i { padding-block: 10px; }
 
 .handy #cmtBody .shPar { padding: 7px 9px; margin: -7px 0; opacity: .7; } .handy #cmtBody .shPar .cm-ic { width: 17px; height: 17px; }
-/* Stellenblatt: zuletzt gelesen, Bücher des Tanach */
-.handy .hZul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; } .handy .hZul button { flex: none; min-height: 40px; padding: 0 12px; font-size: 14.5px; white-space: nowrap; } .handy .hZul button[aria-pressed=true] { background: var(--accent, #1f4e8c); color: #fff; border-color: transparent; } .handy #hGruppe[hidden], .handy #hBuecher[hidden] { display: none; }
-.handy #hBlatt #hWerk { margin: 0 0 8px; } .handy #hWerk button { flex: 1 1 auto; }
-.handy #hBlatt .hKurz { margin: 12px 0 14px; } .handy #hBlatt .hKurz button { min-height: 40px; padding: 0 8px; font-size: 14.5px; }
-.handy .hBuch { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; scrollbar-width: none; } .handy .hBuch:not(.alle) button { flex: none; padding: 0 11px; } .handy .hBuch.alle { display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr)); } .handy .hBuch button { min-width: 0; min-height: 42px; padding: 0 2px; font-size: 13.5px; line-height: 1.15; overflow-wrap: anywhere; }
-.handy .hBuch button[aria-current=true] { background: var(--accent, #1f4e8c); color: #fff; border-color: transparent; }
+/* Stellenblatt: Werk als Umschalter, Gruppe als Reiter, Buch zum Aufklappen; kräftig gefärbt ist nur das Kapitel, das man gerade liest */
+.handy .hForm input:placeholder-shown + button { display: none; }
+.handy .hZul { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-inline-end: -16px; padding-inline-end: 16px; } .handy .hZul button { flex: none; min-height: 40px; padding: 0 12px; font-size: 14.5px; white-space: nowrap; }
+.handy #hWerk { display: flex; margin: 18px 0 0; padding: 3px; border-radius: 12px; background: color-mix(in srgb, currentColor 9%, transparent); } .handy #hWerk button { flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 0 4px; border: 0; border-radius: 9px; background: none; color: inherit; font-size: 14.5px; } .handy #hWerk button[aria-pressed=true] { background: var(--bg, Canvas); box-shadow: 0 1px 4px #0004; font-weight: 600; }
+.handy #hGruppe { display: flex; gap: 4px; margin: 8px -16px 0; padding: 0 12px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line, #8883); } .handy #hGruppe button { flex: none; min-height: 44px; padding: 0 10px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: inherit; opacity: .65; font-size: 14.5px; white-space: nowrap; } .handy #hGruppe button[aria-pressed=true] { opacity: 1; font-weight: 600; border-bottom-color: var(--accent, #1f4e8c); }
+.handy #hKopf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; margin: 10px 0 8px; } .handy #hKapT { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font-size: 18px; font-weight: 600; text-align: start; opacity: 1; }
+.handy #hKapT i { width: 8px; height: 8px; margin-top: -4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); opacity: .6; } .handy #hKapT[aria-expanded=true] i { margin-top: 5px; transform: rotate(-135deg); }
+.handy #hArt { display: flex; padding: 2px; border-radius: 10px; background: color-mix(in srgb, currentColor 9%, transparent); } .handy #hArt button { min-height: 36px; padding: 0 10px; border: 0; border-radius: 8px; background: none; color: inherit; font-size: 13.5px; } .handy #hArt button[aria-pressed=true] { background: var(--bg, Canvas); box-shadow: 0 1px 4px #0004; font-weight: 600; }
+.handy .hBuch { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; margin-bottom: 14px; } .handy .hBuch button { min-width: 0; min-height: 44px; padding: 0 4px; font-size: 14px; line-height: 1.15; overflow-wrap: anywhere; } .handy .hBuch button[aria-current=true] { border-color: var(--accent, #1f4e8c); color: var(--accent, #1f4e8c); font-weight: 600; }
+.handy :is(#hGruppe, #hBuecher, #hArt)[hidden] { display: none; }
 
 /* Fuß im Blatt „Ansicht“: Zeichen, talmud.de und Urheberzeile wie im Menü der großen Ansicht */
 .handy .hFuss { margin-top: 32px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.5; }
