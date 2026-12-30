@@ -90,3 +90,8 @@ test('Personenkarte: jede Verbindung führt zur richtigen Person, Gleichnamige b
   const vater = id => P.TIPNR.p[V.ps[id][0]][2].map(x => P.TIPNR.p[[].concat(x)[0]][0][0][1]); assert.ok(vater('jehoram-i').includes('Ahab')); assert.ok(vater('jehoram-j').includes('Jehoshaphat')); assert.ok(vater('joasch-i').includes('Jehoahaz')); assert.ok(vater('joasch-j').includes('Ahaziah')); assert.ok(vater('nadaw').includes('Jeroboam'));
   assert.notEqual(V.ps.jerowam1[0], V.ps.jerowam2[0]); assert.equal(V.ps.achas[0], V.ps.achas2[0]);
 });
+test('Teilen: Link und Lesen passen zusammen, Kennungen sind eindeutig und linktauglich', () => {
+  const ids = [...D.sec, ...D.it, ...D.fu].map(x => x[0]); assert.equal(new Set(ids).size, ids.length);
+  for (const id of ids) { assert.match(id, /^[\w-]+$/); assert.equal(C.fromHash(C.hash(id)), id); }
+  assert.equal(C.fromHash(C.hash('')), ''); assert.equal(C.fromHash('#Genesis_12:6'), null); assert.equal(C.fromHash(''), null);
+});

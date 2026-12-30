@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Timeline, sharing:** a share button for the timeline (at the period in view) and for every king, event and find; the link opens the timeline at exactly this place.
 - **Timeline and person card:** “Person card” in the timeline opens the relatives and passages of exactly this person; the person card shows the years, a short explanation and a matching find, and leads back to the timeline.
 - **Timeline to the Geonim:** eight new periods lead from the last Persian kings to Rav Hai Gaon (430 BCE – 1040 CE): high priests, Hasmoneans, Herod, sages of the Mishnah, Amoraim in the Land of Israel and Babylonia, every gaon of Sura and Pumbedita, emperors and caliphs, and about 60 events, among them Hanukkah, the destruction of the Temple, Bar Kokhba, both Talmuds, and the beginnings of Christianity and Islam. Years follow the *Encyclopaedia Judaica* (2nd ed.), whose article is named with every entry; the texts are our own. A click opens the passages in the Talmud, Josephus and Maccabees, the older encyclopaedias and the topic page.
 - **Timeline, finds:** with the mouse over a find, the whole picture appears enlarged beside it.
