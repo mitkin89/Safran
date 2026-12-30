@@ -2896,15 +2896,16 @@
     showComment: (k, label) => { commentaryUI.addExtra(k); cmtWhole = false; setCmtRow(label); toggleCmt(true); } });
   if (!IS_PANE2) window.__teilenOeffnen = x => shareUI.open(x);
   // Rechtsklick auf einen Vers oder ein Wort (library-verse-menu.js); bei markiertem Text: Nachschlagen, Kopieren, Suchen
+  const copyUI = window.LibraryCopy.create({ root: $('#rOut'), t: s => I18N.t(s), nameOf: rel => { const d = view?.loaded?.find(d => d.entry.rel === rel); if (!d) return rel; const n = shortVer(d.versionTitle); return `${I18N.t({ he: 'Hebräisch', en: 'Englisch', de: 'Deutsch' }[d.entry.kind] || 'Andere')}: ${n.length > 44 ? n.slice(0, 42).trimEnd() + ' …' : n}`; } });
   $('#rOut').addEventListener('contextmenu', e => {
     const row = e.target.closest('.row[data-l]');
     dictCtxRow = row;
-    const selTxt = (window.getSelection() + '').trim();
+    const marked = copyUI.read(), selTxt = marked ? copyUI.plain(marked) : (window.getSelection() + '').trim();
     const word = selTxt && selTxt.length <= 60 && !/\n/.test(selTxt) ? selTxt : (selTxt ? '' : wordAt(e));
     if (selTxt) { // markierter Text: Nachschlagen und Kopieren anbieten
       const items = [];
       if (word) items.push({ icon: 'dict', label: `Im Wörterbuch nachschlagen: „${word}“`, fn: () => openDict(word) });
-      items.push({ icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) });
+      items.push(...(marked ? copyUI.items(marked) : [{ icon: 'copy', label: I18N.t('Kopieren'), fn: () => navigator.clipboard.writeText(selTxt).catch(() => {}) }]));
       if (selTxt.length <= 200) items.push({ icon: 'search', label: I18N.t('In der Bibliothek suchen: „{}“', selTxt.length > 40 ? selTxt.slice(0, 40) + '…' : selTxt), fn: () => jumpSearch(selTxt) });
       if (row?.querySelector('.lab .bm')) items.push({ icon: 'note', label: I18N.t('Notiz zu dieser Stelle'), fn: () => row.querySelector('.lab .bm').click() });
       const selection=researchUI?.getReaderSelection();

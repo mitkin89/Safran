@@ -304,7 +304,7 @@ body.dock-open #tab-search { margin-right: calc(var(--dock-w, var(--cmt-w, 400px
 .cmt .ct[dir=rtl] { font-family: var(--he-font); font-size: calc(var(--cmt-fs, 14px) + 3px); line-height: 1.8; }
 .cmt .none { color: var(--muted); font-size: 12px; }
 .row.cmtrow { box-shadow: inset 3px 0 0 var(--accent); }
-.row .lab { cursor: default; }
+.row .lab { cursor: default; -webkit-user-select: none; user-select: none; } /* Zeichen am Rand nicht mitmarkieren */
 #rOut .row[data-l]>.lab,#rOut .sread .row[data-sp]>.lab{cursor:pointer}
 .verse-tool{display:inline-block;min-width:1.6em;padding:2px 0;border:0;border-radius:0;background:transparent;color:var(--muted);font:inherit;line-height:1.3;cursor:pointer}
 .verse-tool:hover,.verse-tool:focus-visible,.row.cmtrow .verse-tool{color:var(--accent);background:transparent}
