@@ -1521,6 +1521,7 @@
     "aus": "off",
     "Gebiete": "Areas",
     "Gebiete der Stämme und Reiche auf der Karte zeigen, auch ohne Zeitleiste": "Show the areas of the tribes and realms on the map, also without the timeline",
+    "selbständig": "independent",
     "Zur selben Zeit": "At the same time",
     "Was das Buch erzählt": "What the book tells",
     "Nachschlagen": "Look up",

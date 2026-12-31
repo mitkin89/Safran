@@ -29,3 +29,9 @@ test('Der Marsch auf Jerusalem: zwölf Stationen in der Reihenfolge des Textes, 
   assert.deepEqual(B.g.filter(g => g.z).map(g => +g.z), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]); const V = B.g.map(g => +g.r.split(':')[1]); assert.deepEqual(V, [...V].sort((a, b) => a - b));
   assert.ok(lat('Ajat') > lat('Migron') && lat('Migron') > lat('Michmas') && lat('Michmas') > lat('Gewa') && lat('Gewa') > lat('Now') && lat('Now') > lat('Jerusalem'));
 });
+test('Achaw und Mescha: jeder Ort liegt nur in seinem Reich; Mescha nimmt Israel den Süden des Ostjordanlands', () => {
+  const beide = { Israel: 'Samaria|35.19 Megiddo Dor Hazor|35.569 Dan Bethel|35.241 Jericho|35.445 Gezer Ramoth-gilead Jazer Heshbon|35.809 Jezreel|35.328', Jehuda: 'Jerusalem|35.234 Mizpeh|35.21 Michmash Geba|35.26 Aijalon|35.024 Lachish Azekah Beersheba|34.841 Ziklag Kadesh-barnea Elath|35 Hebron Engedi',
+    Philister: 'Gath|34.847 Ekron Timnah|34.91 Gibbethon Ashdod Gaza Joppa', Ammon: 'Rabbah|35.934', Moab: 'Dibon|35.777 Kir-hareseth', Edom: 'Bozrah|35.604', 'Aram-Damaskus': 'Damascus Karnaim Edrei|36.1 Aphek|35.637', 'Zor und Zidon': 'Acco Zarephath' };
+  for (const [id, wem] of [['omri', 'Israel'], ['mescha', 'Moab']]) { const G = window.GEBIETE.find(g => g.id === id).g, pruef = (land, l) => { for (const o of l.split(' ')) assert.deepEqual(G.filter(x => drin(x.p, ort(...o.split('|')))).map(x => x.n[0]), [land], `${id} ${o}`); };
+    for (const [land, l] of Object.entries(beide)) pruef(land, l); pruef(wem, 'Medeba Ataroth|35.666 Nebo|35.744 Jahaz'); }
+});

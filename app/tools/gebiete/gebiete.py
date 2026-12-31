@@ -95,5 +95,40 @@ G.insert(0, dict(id='staemme', name=['Stammesgebiete', 'Tribal areas', 'נחלו
      stamm(9, ['Sewulun', 'Zebulun', 'זבולן'], [35.27, 32.74], 'Joshua 19:10', 'sA sN sI mS'), stamm(10, ['Ascher', 'Asher', 'אשר'], [35.18, 33.0], 'Joshua 19:24', '-mA sA aN aO kA'),
      stamm(7, ['Naftali', 'Naphtali', 'נפתלי'], [35.46, 32.98], 'Joshua 19:32', 'iN -nO -nN -aN sN'), stamm(8, ['Ruwen', 'Reuben', 'ראובן'], [35.76, 31.62], 'Joshua 13:15', 'ruS -ruN -su'),
      stamm(4, ['Gad', 'Gad', 'גד'], [35.74, 32.02], 'Joshua 13:24', 'ruN gaO gaN -jor3 -jor2 -jor1'), stamm(3, ['Menasche (Ost)', 'Manasseh (east)', 'מנשה'], [35.9, 32.62], 'Joshua 13:29', '-gaN moO nO')]))
+# Stände „Omri und Achaw“ und „nach Mescha“: Tübinger Bibelatlas, Blatt B IV 6 (Nord- und Südteil, 1992), verglichen mit O. Sergi, A Historical Archaeology of the Kingdom of Israel (2026), und der Mescha-Stele. Abweichung vom Atlas: Gat bleibt philistäisch (Grabung Tell es-Safi; 2 Kön 12,18).
+TP, IJ, DA, YM, AW, HE = [34.9, 31.835], [35.565, 33.38], [35.69, 33.18], [35.6, 32.7], [35.93, 32.16], [35.855, 31.8]
+HM, SE, GO, EL, EW = [35.75, 33.42], [36.07, 32.45], [34.45, 31.2], [35.005, 29.515], [34.83, 29.47]
+kI, kPh, kPl = kueste(32.665, 32.1, 11) , kueste(33.6, 32.83, 16), kueste(32.1, GAZ, 13)
+kK = [kPh[-1]] + kueste(32.815, 32.665, 3)
+Y = dict(
+ phI=[kPh[-1], [35.0, 32.79], [35.07, 32.79], [35.13, 32.83], [35.215, 32.855], [35.26, 32.92], [35.28, 33.02], [35.35, 33.13], [35.45, 33.19], [35.51, 33.26], [35.53, 33.34], IJ], phO=[IJ, [35.55, 33.5], [35.5, 33.62], kPh[0]],
+ arN=[IJ, [35.61, 33.385], [35.635, 33.31], [35.7, 33.28], [35.72, 33.23], DA], arJ=[DA, [35.65, 33.09], [35.635, 32.95], [35.62, 32.87], [35.61, 32.76], YM], arS=[YM, [35.68, 32.695], [35.82, 32.725], [35.96, 32.71], [36.04, 32.62], [36.075, 32.53], SE],
+ arO=[SE, [36.3, 32.45], [36.65, 32.8], [36.9, 33.2], [37.0, 33.6], [36.93, 33.9], [36.6, 34.0], [36.25, 33.92], [35.95, 33.68], HM], arH=[HM, [35.65, 33.42], IJ],
+ osN=[SE, [36.02, 32.3], AW], osA=[AW, [35.9, 32.08], [35.866, 32.0], [35.852, 31.93], [35.85, 31.86], HE],
+ am=[AW, [36.1, 32.17], [36.24, 32.02], [36.18, 31.8], [36.03, 31.7], [35.93, 31.72], HE],
+ osM=[HE, [35.93, 31.71], [35.97, 31.62], [35.965, 31.56]], moA=[[35.965, 31.56], [35.88, 31.557], [35.8, 31.545], [35.76, 31.53], [35.7, 31.52], [35.67, 31.49], AM], moB=[HE, [35.81, 31.778], [35.765, 31.768], [35.72, 31.765], [35.68, 31.735], [35.63, 31.7], [35.52, 31.67]],
+ mOA=[[35.965, 31.56], [36.02, 31.42], [36.0, 31.15], [35.85, 30.97], [35.62, 30.97], DS], mOB=[HE, [35.87, 31.735], [35.96, 31.66], [36.02, 31.52], [36.02, 31.3], [35.98, 31.1], [35.83, 30.96], [35.62, 30.97], DS],
+ seN=[[35.52, 31.67], [35.535, 31.72], MU], seM=[AM, [35.49, 31.55], [35.52, 31.67]], seS=[DS, [35.45, 31.2], AM],
+ ij=[TP, [34.945, 31.835], [34.99, 31.855], [35.03, 31.86], [35.08, 31.872], [35.14, 31.89], [35.2, 31.9], [35.235, 31.898], [35.275, 31.877], [35.31, 31.862], [35.37, 31.835], [35.45, 31.81], [35.52, 31.785], MU],
+ phil=[kPl[0], [34.83, 32.095], [34.9, 32.09], [34.915, 32.04], [34.905, 31.97], [34.89, 31.91], [34.882, 31.87], TP],
+ ju=[TP, [34.935, 31.815], [34.94, 31.78], [34.925, 31.75], [34.915, 31.72], [34.895, 31.68], [34.855, 31.645], [34.81, 31.61], [34.77, 31.54], [34.7, 31.46], [34.6, 31.4], [34.52, 31.31], GO], gaz=[kPl[-1], [34.36, 31.3], GO],
+ neg=[GO, [34.4, 31.05], [34.28, 30.85], [34.25, 30.65], [34.32, 30.45], [34.5, 30.15], [34.68, 29.8], EW], golf=[EW, [34.92, 29.51], [34.97, 29.535], EL],
+ ara=[EL, [35.045, 29.62], [35.09, 29.95], [35.16, 30.3], [35.24, 30.58], [35.3, 30.78], [35.36, 30.9], DS], edO=[DS, [35.62, 30.97], [35.85, 30.9], [35.93, 30.6], [35.8, 30.2], [35.5, 29.85], [35.2, 29.6], EL])
+for k, v in Y.items(): L['y' + k] = glatt(v)
+L['ygolf'] = Y['golf']; L.update(ykI=kI, ykK=kK, ykPh=kPh, ykPl=kPl)
+def fy(t): return flaeche(*[('-y' + x[1:]) if x[0] == '-' else 'y' + x for x in t.split()])
+def zwei(m):  # m: nach Meschas Abfall
+    return [dict(a='k', c=1, n=['Israel', 'Israel', 'ישראל'], m=[35.22, 32.33], p=fy('kK kI phil ij -seN ' + ('-moB' if m else '-seM -moA -osM') + ' -osA -osN -arS -arJ -arN -phI')),
+     dict(a='k', c=2, n=['Jehuda', 'Judah', 'יהודה'], m=[34.98, 31.45], p=fy('ju neg golf ara seS seM seN -ij')),
+     dict(a='s', c=2, n=['Edom', 'Edom', 'אדום'], m=[35.58, 30.45], p=fy('ara edO')),
+     dict(a='n' if m else 't', n=['Moab', 'Moab', 'מואב'], m=[35.78, 31.62] if m else [35.78, 31.25], p=fy('moB -seM -seS -mOB') if m else fy('moA -seS -mOA')),
+     dict(a='n', n=['Ammon', 'Ammon', 'עמון'], m=[36.06, 31.9], p=fy('osA -am')), dict(a='n', n=['Aram-Damaskus', 'Aram-Damascus', 'ארם דמשק'], m=[36.3, 33.35], p=fy('arN arJ arS arO arH')),
+     dict(a='n', n=['Philister', 'Philistines', 'פלשתים'], m=[34.68, 31.68], p=fy('kPl gaz -ju -phil')), dict(a='f', n=['Zor und Zidon', 'Tyre and Sidon', 'צור וצידון'], m=[35.27, 33.27], p=fy('kPh phI phO'))]
+QL = ['Tübinger Bibelatlas, Blatt B IV 6; Sergi 2026; Mescha-Stele. Linien von Safran, ungefähr.', 'Tübingen Bible Atlas, sheet B IV 6; Sergi 2026; Mesha stele. Lines by Safran, approximate.']
+UL = ['Unsicher ist vor allem der Norden: Dan und Ijon zählt der Atlas zu Israel, Sergi hält Dan erst später sicher für israelitisch. Gat steht hier bei den Philistern, weil die Grabungen dort bis zur Zerstörung durch Hasael eine große Philisterstadt zeigen (2 Kön 12,18).', 'The north is the most uncertain part: the atlas counts Dan and Ijon as Israelite, Sergi considers Dan securely Israelite only later. Gath is placed with the Philistines because the excavations show a large Philistine city there until Hazael destroyed it (2 Kgs 12:18).']
+G += [dict(id='omri', name=['Israel und Jehuda unter Achaw', 'Israel and Judah under Ahab', 'ישראל ויהודה בימי אחאב'], lesen={'I Kings': [16, 17, 18, 19, 20, 21, 22]}, von=885.5, bis=852, auch=[], wann=['um 885–852 v.', 'c. 885–852 BCE', 'בערך 885–852 לפנה״ס'],
+  t=['Omri und Achaw machen Israel zur stärksten Macht im Land. Moab zahlt Tribut (2 Kön 3,4), mit Zor und Zidon ist Israel verschwägert (1 Kön 16,31). Jehuda ist mit Israel verbündet. In Edom sitzt ein Statthalter, so erreicht Jehoschafat das Schilfmeer bei Ezjon-Gewer (1 Kön 22,48–49). Um Ramot-Gilead kämpfen Israel und Aram (1 Kön 22).', 'Omri and Ahab make Israel the strongest power in the land. Moab pays tribute (2 Kgs 3:4), and Israel is tied by marriage to Tyre and Sidon (1 Kgs 16:31). Judah is allied with Israel. Edom has a governor, so Jehoshaphat reaches the Sea of Reeds at Ezion-geber (1 Kgs 22:48–49). Israel and Aram fight over Ramoth-gilead (1 Kgs 22).'], u=UL, q=QL, g=zwei(False)),
+ dict(id='mescha', name=['Israel und Jehuda nach Meschas Abfall', 'Israel and Judah after Mesha’s revolt', 'ישראל ויהודה אחרי מרד מישע'], lesen={'II Kings': [1, 3, 8]}, von=852, bis=841, auch=[], wann=['um 850–841 v.', 'c. 850–841 BCE', 'בערך 850–841 לפנה״ס'],
+  t=['Nach Achaws Tod fällt Moab ab (2 Kön 3,5). Auf seiner Stele rühmt sich Mescha, Atarot, Nebo und Jahaz erobert zu haben. Israel behält nur den Norden bis in die Gegend von Cheschbon. Bald danach löst sich auch Edom von Jehuda (2 Kön 8,20–22). Ab 841 verliert Israel das Land östlich des Jordans an Hasael (2 Kön 10,32–33).', 'After Ahab’s death Moab breaks away (2 Kgs 3:5). On his stele Mesha boasts of taking Ataroth, Nebo and Jahaz. Israel keeps only the north, as far as the area of Heshbon. Soon Edom also breaks away from Judah (2 Kgs 8:20–22). From 841 on, Israel loses the land east of the Jordan to Hazael (2 Kgs 10:32–33).'], u=UL, q=QL, g=zwei(True))]
 open('map/gebiete.js', 'w', encoding='utf8').write('// Reiche und Grenzen je Zeit, erzeugt von tools/gebiete/gebiete.py\nwindow.GEBIETE=' + json.dumps(G, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(L['kA']), len(L['kP']), len(L['kT']), 'Küstenpunkte', L['kA'][0], L['kA'][-1], L['kP'][-1], L['kT'])
