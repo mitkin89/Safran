@@ -1822,6 +1822,7 @@
       for (const [, id, l] of hits.slice(0, 3)) if (!shown.has(gl(l) + l[0]) && shown.add(gl(l) + l[0])) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: ${esc(gl(l))} <span lang="he" dir="rtl">${esc(l[0])}</span>`, run: () => openCardFor([id]) });
       jumpPersons(hits.slice(0, 2).map(h => h[1]), out, again, input);
     }
+    if (window.__karteFind) for (const x of window.__karteFind(q).slice(0, 3)) out.push({ act: 'map', html: `${x.bild} ${esc(x.name)}`, sub: `${I18N.t('Karte')} · ${x.wann}`, run: () => window.__karteZeigen(x.k) }); // Reiche und Themenblätter
     if (window.__mapQFindStrict) for (const i of window.__mapQFindStrict(q).slice(0, 3)) { // Orte
       const p = window.__mapPlace(i); if (!p) continue;
       out.push({ act: 'map', html: `🗺 ${esc(p.name)}${p.he ? ` <span lang="he" dir="rtl">${esc(p.he)}</span>` : ''}`, sub: [p.type, p.n ? p.n + ' ' + I18N.t(p.n === 1 ? 'Stelle' : 'Stellen') : ''].filter(Boolean).join(' · '), run: () => window.__mapShowPlace(i) });
@@ -3906,6 +3907,7 @@
   const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   // Karte nach vorn holen (auch wenn sie offen, aber hinter einem anderen Reiter liegt), dann den Ort wählen
+  window.__karteZeigen=k=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__karteGo(k);};
   window.__mapShowPlace=i=>{(panelSide('map')==='left'?leftDockTabs:dockTabs).activate('map');window.__mapQGo(i);};
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};

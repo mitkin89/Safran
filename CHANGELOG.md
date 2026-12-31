@@ -5,6 +5,7 @@
 - **Phone:** the text under the map can be made taller or shorter by dragging the grip between them; all the way down folds it away.
 - **Phone, more room:** the map fills the screen, its text is folded away until you choose a place, a route, a theme sheet or ⏳, and ⛶ shows nothing but the map. Any tool pulled up to the top now also hides the bar at the bottom.
 - **Map, arrows explained:** pointing at an arrow or route shows what it belongs to (*c. 1290: Seti I, revolt near Beth-shean*), highlights the whole line and its entry in the text; pointing at the entry highlights the line. On touch screens, tap the line.
+- **All maps at a glance:** the new 🗂 button on the map lists every realm and theme sheet in order of time. The map search and the jump field now also find maps and people of the timeline, e.g. “Hyrcanus” or “Pharaohs”.
 - **Map, three theme sheets:** the kings of Canaan (Joshua 12 and the Amarna letters), where Jews lived outside Judea at the time of the Maccabees, and what Herod built. The place card now gives the name in the Amarna letters.
 - **Word card, German renderings:** the base forms in the statistics were partly wrong: “gehört” (heard) under שמע was counted as “gehören” (to belong), and strong verbs appeared as “vernahmen”, “triffen” or “läßen”. They are now grouped as “hören”, “vernehmen”, “treffen”, “lassen”.
 - **Talmud word card:** תְּנָה “give!” belongs to נתן, no longer to Aramaic תני “to teach”; הִתְנָה “he stipulated” is now everywhere Hif‘il of תנה.
