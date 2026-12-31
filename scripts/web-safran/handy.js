@@ -289,6 +289,16 @@ if (location.hash.length > 1) { const u = Date.now(), i = setInterval(() => { if
   cv.addEventListener('touchend', end, { passive: false }); cv.addEventListener('touchcancel', end, { passive: false });
 } }
 
+// Griff zwischen Karte und Text: Höhe des Textes in Prozent, wird gemerkt
+{ const sp = $('#mapSplit'), P = $('#mapPanel'); if (sp && P) {
+  let y0 = 0, h0 = 0, zieht = false, jetzt = 0; const S = $('#mapScroll'), setT = v => v ? P.style.setProperty('--karteText', v + '%') : P.style.removeProperty('--karteText'), alt = () => { try { return Math.min(85, Math.max(0, +localStorage.getItem('hKarteText') || 0)); } catch { return 0; } };
+  setT(alt()); sp.addEventListener('mousedown', e => { if (on()) e.stopImmediatePropagation(); }, true);
+  sp.addEventListener('pointerdown', e => { if (!on()) return; y0 = e.clientY; h0 = S.offsetHeight; jetzt = 0; zieht = true; sp.classList.add('zieht'); sp.setPointerCapture(e.pointerId); });
+  sp.addEventListener('pointermove', e => { if (!zieht || (!jetzt && Math.abs(e.clientY - y0) < 4)) return; const raum = S.offsetHeight + $('#mapWrap').offsetHeight - parseFloat(getComputedStyle($('#mapWrap')).minHeight || 0); jetzt = Math.max(1, Math.min(raum, h0 + y0 - e.clientY) / P.clientHeight * 100); setT(jetzt); });
+  const end = () => { if (!zieht) return; zieht = false; sp.classList.remove('zieht'); if (!jetzt) return; if (jetzt < 10) { setT(alt()); click('#mapFold'); } else try { localStorage.setItem('hKarteText', String(Math.round(jetzt))); } catch { /* egal */ } };
+  sp.addEventListener('pointerup', end); sp.addEventListener('pointercancel', end);
+} }
+
 function follow() { if (dock()?.id !== 'cmtPanel') return; const v = /[:,](\d+)$/.exec($('#cmtTitle').textContent)?.[1]; if (!v || v === vers) return; const r = $(`#rOut .row[data-l="${v}"]`); if (!r) return; for (const x of document.querySelectorAll('#rOut .row.hVers')) x.classList.remove('hVers'); vers = v; r.classList.add('hVers'); bars(); reveal(); }
 
 // ---------- Kommentare, die es in der gewählten Sprache nicht gibt ----------

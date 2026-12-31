@@ -11,3 +11,6 @@ test('Text zugeklappt, solange nichts gewählt ist', () => {
   assert.equal(off({ hzu: true, hat: 'o5' }, () => 'o5'), true); assert.equal(off({ hzu: true, hat: 'o5' }, () => 'o6'), false); assert.equal(off({ hzu: false, hat: '' }, () => ''), false);
 });
 test('Zurück-Taste: große Karte vor dem Werkzeugblatt', () => { const a = js.indexOf("['kartevoll'"); assert.ok(a > 0 && a < js.indexOf("['werkzeug'")); });
+test('Griff zwischen Karte und Text ist hochkant da', () => {
+  assert.match(css, /\.handy #mapSplit \{[^}]*touch-action: none/); assert.doesNotMatch(css, /\.handy (:is\()?#mapSplit[^{]*\{ display: none/); assert.match(css, /max-height: var\(--karteText, 34%\)/);
+});
