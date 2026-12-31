@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, four new theme sheets:** the clans of Manasseh and the Samaria ostraca (Num 26, Josh 17), what Mesha tells on his stele (2 Kgs 3), the towns of Judah by landscape (Josh 15), copper and forts in the south (Num 33). ☰ Layers can now show the rain per year, and the place card marks where the Tübingen Bible Atlas prefers another site.
 - **Map, Israel and Judah in the time of Ahab:** two new stages, about 885–852 and after Mesha’s revolt until 841, with Moab, Edom, Ammon, Aram, the Philistines and the Phoenician cities. They follow the timeline, can be chosen under ☰ Layers and are offered while reading 1 Kgs 16–22 and 2 Kgs 1, 3 and 8.
 - **Map, areas without the timeline:** the tribal areas and the realm of David and Solomon can now be switched on under ☰ Layers, and the map offers them while reading Josh 13–19, 2 Sam 8 and 10, 1 Kgs 4–5. The borders on the coast now follow the shore.
 - **Map, the march on Jerusalem:** a new theme sheet follows Isa 10:28–32 village by village. Theme sheets can now also be opened from the map while reading their chapter (1 Kgs 4, Judg 1, 1 Kgs 14, Isa 10). Migron of Isa 10:28 now lies north of Michmash (Tell el-Askar), as the text requires.
