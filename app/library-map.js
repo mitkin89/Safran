@@ -164,8 +164,8 @@ window.LibraryMap = (() => {
   // Aufteilung: im breiten Fenster steht der Text links neben der Karte, sonst darunter. Eingeklappt (wird gemerkt) kommt er für jeden neu gewählten Ort wieder.
   const LAY = { fold: false, at: -1, hzu: true, hat: '' }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; LAY.hzu = localStorage.getItem('mapFoldH') !== '0'; } catch { /* egal */ }
   // Am Handy ist der Text anfangs eingeklappt: Die Karte hat den Platz, bis man einen Ort, Weg, ein Themenblatt oder ⏳ wählt. layWas: das gerade Gewählte ('' = nichts)
-  const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : '';
-  const layName = () => MP.sel >= 0 ? MP.over?.names?.[MP.sel] || mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
+  const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.over?.reich ? 'r' + MP.over.reich.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : '';
+  const layName = () => MP.sel >= 0 ? MP.over?.names?.[MP.sel] || mapLoc(BM.places[MP.sel][0]) : MP.over?.reich ? '▦ ' + gebSpr(MP.over.reich.name) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
     const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
@@ -826,8 +826,7 @@ window.LibraryMap = (() => {
     return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 15).map(x => x[2]);
   }
   function mapWegFind(q) { const f = mqFold(q), S = window.DictSchreibung?.fold, g = S ? S(q) : ''; return f.length < 3 ? [] : BR.filter(r => [r.de, r.en].some(x => (' ' + mqFold(x)).includes(' ' + f)) || [r.de, r.en].some(x => String(x).split(/[^\p{L}]+/u).some(w => mqFold(w).startsWith(f) || g.length > 2 && S(w) === g))).slice(0, 6).map(r => 'w' + r.id); }
-  // ===== Verzeichnis aller Karten: Reiche (map/gebiete.js) und Themenblätter (map/blaetter.js), nach Zeit geordnet =====
-  const VZE = [[1150, 'Kanaan und Auszug'], [931, 'Richter und erste Könige'], [586, 'Israel und Jehuda'], [332, 'Babylonier und Perser'], [63, 'Griechen und Makkabäer'], [-1e4, 'Römische Zeit']];
+  // ===== Alle Karten: Reiche (map/gebiete.js) und Themenblätter (map/blaetter.js), nach Zeit geordnet; sie stehen in der Liste der Zeitleiste und in den Suchfeldern =====
   let vzL = null;
   function vzListe() { // {k: 'g'|'b' + id, jahr, wann, name, such}
     if (vzL?.lang === I18N.lang) return vzL; const J = new Map((ZT.list || []).map(s => [s.id, s.jahr])), z = (a, b) => { const V = { de: ['v.', 'n.'], he: ['לפנה״ס', 'לספירה'] }[I18N.lang] || ['BCE', 'CE'], v = V[b > 0 ? 0 : 1], x = Math.round(Math.abs(a)), y = Math.round(Math.abs(b)); return x === y ? `${x} ${v}` : a > 0 && b < 0 ? `${x} ${V[0]} – ${y} ${v}` : `${x}–${y} ${v}`; };
@@ -839,16 +838,10 @@ window.LibraryMap = (() => {
   function karteFind(q) { const f = mqFold(q).trim(), g = window.DictSchreibung?.fold?.(q) || ''; if (f.length < 3) return []; return [...vzListe().filter(x => vzPasst(x.such, f, g)).slice(0, 6), ...(ZT.list || []).filter(s => vzPasst([s.name], f, g)).slice(0, 5).map(s => ({ k: 't' + s.id, wann: s.wann, name: s.name }))]; }
   const vzBild = k => k[0] === 'g' ? '▦' : k[0] === 'b' ? '🗂' : '⏳';
   function karteGo(k) {
-    const id = k.slice(1), D = host.$('#mapVz'); if (D.open) D.close();
-    if (k[0] === 't') { zeitAn(id); return; } if (k[0] === 'b') { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === id).st[0], id); return; }
-    if (host.$('#mapPanel').hidden) { mapHistClear(); mapOpen(); } else { mapPush(); zeitAus(); MP.over = null; MP.sel = -1; MP.route = null; mapRefresh(); }
-    requestAnimationFrame(() => requestAnimationFrame(() => gebSetz(id)));
+    const id = k.slice(1); if (k[0] === 't') { zeitAn(id); return; } if (k[0] === 'b') { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === id).st[0], id); return; }
+    zeitLaden().then(() => zeitAn(ZT.list[reichK(window.GEBIETE.find(g => g.id === id))].id, null, null, id), () => {});
   }
-  function vzMalen() { const q = host.$('#mapVzQ').value.trim(), f = mqFold(q), g = window.DictSchreibung?.fold?.(q) || '', l = vzListe().filter(x => !f || vzPasst(x.such, f, g)); let e = -1;
-    host.$('#mapVzL').innerHTML = l.map(x => { const n = VZE.findIndex(y => x.jahr > y[0]), h = n !== e ? `<h4>${host.esc(I18N.t(VZE[e = n][1]))}</h4>` : ''; return `${h}<button type="button" data-vz="${x.k}"><i>${vzBild(x.k)}</i><span>${host.esc(x.name)}</span><small>${host.esc(x.wann)}</small></button>`; }).join('') || `<p class="muted">${host.esc(I18N.t('Keine Karte gefunden.'))}</p>`; }
-  async function vzAuf() { try { await zeitLaden(); } catch { /* dann ohne Zeitangaben */ } const D = host.$('#mapVz'); host.$('#mapVzQ').value = ''; vzMalen(); const an = !!MP.over?.zeit, z = host.$('#mapVzZ'); z.dataset.vz = an ? 'aus' : 't'; z.textContent = '⏳ ' + I18N.t(an ? 'Zeitleiste schließen' : 'Zeitleiste öffnen'); if (!D.open) D.showModal(); host.$('#mapVzL').scrollTop = 0; if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else host.$('#mapVzQ').focus(); }
-  if (BM) { host.$('#mapVzQ').oninput = vzMalen; host.$('#mapVzQ').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); host.$('#mapVzL [data-vz]')?.click(); } };
-    host.$('#mapVz').onclick = e => { const b = e.target.closest('[data-vz]'); if (e.target.id === 'mapVz' || b?.dataset.vz === 'x') host.$('#mapVz').close(); else if (b?.dataset.vz === 'aus') { host.$('#mapVz').close(); zeitAus(); mapRefresh(); } else if (b) karteGo(b.dataset.vz); }; window.__karteFind = q => { if (!ZT.list) zeitLaden().catch(() => {}); return karteFind(q).filter(x => x.k[0] !== 't').map(x => ({ ...x, bild: vzBild(x.k) })); }; window.__karteGo = karteGo; }
+  if (BM) { window.__karteFind = q => { if (!ZT.list) zeitLaden().catch(() => {}); return karteFind(q).filter(x => x.k[0] !== 't').map(x => ({ ...x, bild: vzBild(x.k) })); }; window.__karteGo = karteGo; }
   function mapQShow() {
     if (!ZT.list && !mapQShow.zt) { mapQShow.zt = 1; zeitLaden().then(() => { if (host.$('#mapQ').value.trim() && document.activeElement === host.$('#mapQ')) mapQShow(); }, () => {}); }
     if (!window.OSHB_LEMMAS && !mapQShow.ld) { mapQShow.ld = 1; window.loadScript('dict-schreibung.js', () => window.DictSchreibung).then(() => { if (host.$('#mapQ').value.trim()) mapQShow(); }, () => {}); const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => { if (host.$('#mapQ').value.trim()) mapQShow(); }; document.head.appendChild(sc); }
@@ -911,17 +904,36 @@ window.LibraryMap = (() => {
     l.forEach(s => { s.alle = BR.filter(r => s.wege.includes(r.id) || s.mehr.includes(r.id)); }); // in der Reihenfolge der Bibel
     ZT.de = null; ZT.list = l.filter(s => s.i.some(i => i >= 0)); ZT.lang = I18N.lang; zeitBau();
   }
+  // Eine Liste für alles: Ereignisse mit ihren Wegen, dazwischen die Karten. Neben der großen Karte steht sie fest, sonst öffnet sie ☰ als Fenster (dasselbe Element wandert)
+  const zeitL = () => ZT.L?.querySelector('.mzListe');
+  function zeitFilter() {
+    const q = ZT.L.querySelector('input').value.trim(), f = mqFold(q), g = window.DictSchreibung?.fold?.(q) || '', M = new Map(vzListe().map(x => [x.k, x])); let h = null, n = 0; const nk = ZT.L.querySelector('.mzNur'); nk.setAttribute('aria-pressed', String(!!ZT.nur)); nk.classList.toggle('on', !!ZT.nur);
+    for (const x of zeitL().children) {
+      if (x.tagName === 'H5') { h = x; x.hidden = true; continue; } if (x.classList.contains('mzWege')) { x.classList.toggle('weg', !!f || !!ZT.nur); continue; }
+      const m = x.dataset.karte && M.get(x.dataset.karte), an = !(ZT.nur && !m) && (!f || vzPasst(m ? m.such : [ZT.list[+x.dataset.k].name], f, g)); x.hidden = !an; if (an) { n++; if (h) h.hidden = false; }
+    }
+    ZT.L.querySelector('.mzLeer').hidden = !!n;
+  }
+  function zeitListeAuf() { const D = host.$('#mapVz'); D.append(ZT.L); D.showModal(); if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else ZT.L.querySelector('input').focus(); zeitFilter(); zeitRoll(); }
+  function zeitListeZu() { const D = host.$('#mapVz'); if (D.open) D.close(); if (ZT.L && ZT.L.parentElement !== host.$('#mapZeit')) host.$('#mapZeit').append(ZT.L); }
   function zeitBau() {
+    if (ZT.L) { zeitListeZu(); ZT.L.remove(); }
+    const vor = {}, nach = {}; vzListe().forEach(x => { const id = x.k.slice(1), g = x.k[0] === 'g', k = g ? reichK(window.GEBIETE.find(y => y.id === id)) : ZT.list.findIndex(s => s.id === window.KARTEN_BLAETTER.find(y => y.id === id).st[0]); ((g ? vor : nach)[Math.max(0, k)] ||= []).push(x); });
+    const karten = l => (l || []).map(x => `<button type="button" class="mzK" data-karte="${x.k}"><small>${host.esc(x.wann)}</small><span>${vzBild(x.k)} ${host.esc(x.name)}</span></button>`).join('');
     const t = I18N.t.bind(I18N), b = host.$('#mapZeit'), L = ZT.list, secs = [...new Map(L.map((s, k) => [s.sec, { s, k }]).reverse()).values()].sort((a, c) => a.k - c.k);
-    b.innerHTML = `<div class="mzOben"><b aria-live="polite"></b><select aria-label="${host.esc(t('Zeit'))}">${secs.map(x => `<option value="${x.k}" data-s="${x.s.sec}">${host.esc(x.s.secName)}</option>`).join('')}</select><button type="button" data-z="hoch"></button><button type="button" data-z="x" title="${host.esc(t('Schließen'))}" aria-label="${host.esc(t('Schließen'))}">✕</button></div>
-      <div class="mzUnten"><button type="button" data-z="-1" title="${host.esc(t('Vorheriges Ereignis'))}" aria-label="${host.esc(t('Vorheriges Ereignis'))}">‹</button><span class="mzSpur"><input type="range" min="0" max="${L.length - 1}" step="1" dir="ltr" aria-label="${host.esc(t('Zeitleiste'))}">${secs.slice(1).map(x => `<i style="--p:${x.k / (L.length - 1)}"></i>`).join('')}</span><button type="button" data-z="1" title="${host.esc(t('Nächstes Ereignis'))}" aria-label="${host.esc(t('Nächstes Ereignis'))}">›</button><button type="button" data-z="lauf"></button></div><div class="mzListe">${L.map((s, k) => `${secs.some(x => x.k === k) ? `<h5>${host.esc(s.secName)}</h5>` : ''}<button type="button" data-k="${k}"><small>${host.esc(s.wann)}</small><span>${host.esc(s.name)}</span>${s.alle.length ? `<em title="${host.esc(t('Wege'))}">🧭 ${s.alle.length}</em>` : ''}</button>${s.alle.length ? `<div class="mzWege" data-von="${k}" hidden>${s.alle.map(r => `<button type="button" data-weg="${host.esc(r.id)}" title="${host.esc(window.Refs?.deRef && I18N.lang === 'de' ? window.Refs.deRef(r.ref) || r.ref : r.ref)}">${host.esc(mapRouteTitle(r))}</button>`).join('')}</div>` : ''}`).join('')}</div>`;
-    b.querySelector('input').oninput = e => { zeitLauf(false); zeitGo(+e.target.value, false); };
+    b.innerHTML = `<div class="mzOben"><b aria-live="polite"></b><select aria-label="${host.esc(t('Zeit'))}">${secs.map(x => `<option value="${x.k}" data-s="${x.s.sec}">${host.esc(x.s.secName)}</option>`).join('')}</select><button type="button" data-z="liste" title="${host.esc(t('Alle Ereignisse und Karten'))}">☰ ${host.esc(t('Liste'))}</button><button type="button" data-z="hoch"></button><button type="button" data-z="x" title="${host.esc(t('Schließen'))}" aria-label="${host.esc(t('Schließen'))}">✕</button></div>
+      <div class="mzUnten"><button type="button" data-z="-1" title="${host.esc(t('Vorheriges Ereignis'))}" aria-label="${host.esc(t('Vorheriges Ereignis'))}">‹</button><span class="mzSpur"><input type="range" min="0" max="${L.length - 1}" step="1" dir="ltr" aria-label="${host.esc(t('Zeitleiste'))}">${secs.slice(1).map(x => `<i style="--p:${x.k / (L.length - 1)}"></i>`).join('')}</span><button type="button" data-z="1" title="${host.esc(t('Nächstes Ereignis'))}" aria-label="${host.esc(t('Nächstes Ereignis'))}">›</button><button type="button" data-z="lauf"></button></div><div class="mzL"><div class="mzSuch"><input type="search" placeholder="${host.esc(t('Filtern (z. B. Hyrkanos, Pharao, Herodes) …'))}" autocomplete="off" spellcheck="false"><button type="button" class="mzNur" title="${host.esc(t('Nur Karten zeigen'))}">🗂 ${host.esc(t('Karten'))}</button></div><div class="mzListe">${L.map((s, k) => `${secs.some(x => x.k === k) ? `<h5>${host.esc(s.secName)}</h5>` : ''}${karten(vor[k])}<button type="button" data-k="${k}"><small>${host.esc(s.wann)}</small><span>${host.esc(s.name)}</span>${s.alle.length ? `<em title="${host.esc(t('Wege'))}">🧭 ${s.alle.length}</em>` : ''}</button>${s.alle.length ? `<div class="mzWege" data-von="${k}" hidden>${s.alle.map(r => `<button type="button" data-weg="${host.esc(r.id)}" title="${host.esc(window.Refs?.deRef && I18N.lang === 'de' ? window.Refs.deRef(r.ref) || r.ref : r.ref)}">${host.esc(mapRouteTitle(r))}</button>`).join('')}</div>` : ''}${karten(nach[k])}`).join('')}</div><p class="muted mzLeer" hidden>${host.esc(t('Nichts gefunden'))}</p></div>`;
+    ZT.L = b.querySelector('.mzL'); b.querySelector('.mzUnten input').oninput = e => { zeitLauf(false); zeitGo(+e.target.value, false); };
     b.querySelector('select').onchange = e => { zeitLauf(false); zeitGo(+e.target.value, true); };
-    b.onclick = e => { const w = e.target.closest('[data-weg]'); if (w) { zeitLauf(false); const k = +w.parentElement.dataset.von, id = w.dataset.weg; if (k !== ZT.k || MP.over?.blatt) zeitGo(k, true, id); else { mapRouteSet(MP.route?.id === id ? '' : id); } return; }
-      const l = e.target.closest('[data-k]'); if (l) { zeitLauf(false); const D = b.querySelector(`.mzWege[data-von="${l.dataset.k}"]`); if (D && +l.dataset.k === ZT.k && !D.hidden && e.target.closest('em')) { D.hidden = true; l.setAttribute('aria-expanded', 'false'); return; } zeitGo(+l.dataset.k, true); return; } const z = e.target.closest('[data-z]')?.dataset.z; if (!z) return; if (z === 'hoch') { ZT.hoch = !host.$('#mapWrap').classList.contains('hoch'); if (ZT.hoch && !zeitPlatz()) mapFull(true); // in der schmalen Seitenleiste die Karte gleich mit vergrößern
+    ZT.L.onclick = e => { e.stopPropagation(); if (e.target.closest('.mzNur')) { ZT.nur = !ZT.nur; zeitFilter(); zeitRoll(); return; } const m = e.target.closest('[data-karte]')?.dataset.karte; if (m) { zeitListeZu(); mapPush(); if (m[0] === 'g') reichZeigen(m.slice(1)); else { const k = L.findIndex(s => s.id === window.KARTEN_BLAETTER.find(x => x.id === m.slice(1)).st[0]); zeitGo(k, false); blattZeigen(m.slice(1)); } return; }
+      const w = e.target.closest('[data-weg]'); if (w) { zeitListeZu(); zeitLauf(false); const k = +w.parentElement.dataset.von, id = w.dataset.weg; if (k !== ZT.k || MP.over?.blatt || MP.over?.reich) zeitGo(k, true, id); else { mapRouteSet(MP.route?.id === id ? '' : id); } return; }
+      const l = e.target.closest('[data-k]'); if (l) { zeitLauf(false); const D = ZT.L.querySelector(`.mzWege[data-von="${l.dataset.k}"]`); if (D && +l.dataset.k === ZT.k && !D.hidden && e.target.closest('em')) { D.hidden = true; l.setAttribute('aria-expanded', 'false'); return; } zeitListeZu(); zeitGo(+l.dataset.k, true); } };
+    ZT.L.querySelector('input').oninput = () => { zeitFilter(); zeitL().scrollTop = 0; }; ZT.L.querySelector('input').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); [...zeitL().querySelectorAll('[data-k], [data-karte]')].find(x => !x.hidden)?.click(); } };
+    b.onclick = e => { const z = e.target.closest('[data-z]')?.dataset.z; if (!z) return; if (z === 'liste') { zeitListeAuf(); return; } if (z === 'hoch') { ZT.hoch = !host.$('#mapWrap').classList.contains('hoch'); if (ZT.hoch && !zeitPlatz()) mapFull(true); // in der schmalen Seitenleiste die Karte gleich mit vergrößern
       try { localStorage.setItem('mapZeitHoch', ZT.hoch ? '1' : '0'); } catch { /* egal */ } zeitForm(); zeitGo(ZT.k, false); } else if (z === 'x') { zeitAus(); mapRefresh(); } else if (z === 'lauf') zeitLauf(!ZT.run); else { zeitLauf(false); zeitGo(ZT.k + +z, true); } };
-    b.querySelector('.mzListe').onkeydown = e => { const n = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (!n) return; e.preventDefault(); zeitLauf(false); zeitGo(ZT.k + n, true); b.querySelector(`[data-k="${ZT.k}"]`).focus({ preventScroll: true }); };
-    zeitLauf(false); zeitForm();
+    zeitL().onkeydown = e => { if (host.$('#mapVz').open) return; const n = { ArrowDown: 1, ArrowUp: -1 }[e.key]; if (!n) return; e.preventDefault(); zeitLauf(false); zeitGo(ZT.k + n, true); ZT.L.querySelector(`[data-k="${ZT.k}"]`).focus({ preventScroll: true }); };
+    host.$('#mapVz').onclick = e => { if (e.target.id === 'mapVz' || e.target.closest('.dclose')) zeitListeZu(); }; host.$('#mapVz').onclose = zeitListeZu;
+    zeitFilter(); zeitLauf(false); zeitForm();
   }
   // Leiste unter der Karte oder (nur bei genug Platz, wird gemerkt) senkrecht als Liste neben ihr
   const zeitPlatz = () => { const W = host.$('#mapWrap'); return W.clientWidth >= 620 && W.clientHeight >= 300; };
@@ -930,12 +942,13 @@ window.LibraryMap = (() => {
     b.hidden = !geht; b.textContent = an ? '⬓' : '◨'; b.title = I18N.t(an ? 'Zeitleiste unter der Karte' : platz ? 'Zeitleiste senkrecht neben der Karte' : 'Karte vergrößern, Zeitleiste senkrecht daneben'); b.setAttribute('aria-label', b.title);
     if (W.classList.contains('hoch') === an) return; W.classList.toggle('hoch', an); if (an) zeitRoll();
   }
-  function zeitRoll() { const l = host.$('#mapZeit .mzListe'), x = l?.querySelector('.on'); if (x && l.clientHeight) l.scrollTop += x.getBoundingClientRect().top - l.getBoundingClientRect().top - l.clientHeight * 0.4; }
+  function zeitRoll() { const l = zeitL(), x = l && [...l.querySelectorAll('.on[data-karte], .on[data-k]')].filter(y => !y.hidden).pop(); if (x && l.clientHeight) l.scrollTop += x.getBoundingClientRect().top - l.getBoundingClientRect().top - l.clientHeight * 0.4; }
   // Reiche und Gebiete zur Zeit des gewählten Ereignisses (map/gebiete.js): Kernland mit fester Linie, alles andere gestrichelt, weil die Ränder ungefähr sind
   const GEB = { k: ['#1d4ed8', 0.34, 'Kernland'], s: ['#1d4ed8', 0.25, 'unter Statthaltern'], t: ['#6d3fd0', 0.24, 'tributpflichtig'], f: ['#0b7a5c', 0.28, 'befreundet'], u: ['#b3263e', 0.26, 'besiegt, aber selbständig'], n: ['#57534e', 0.24, 'selbständig'], p: ['#b3263e', 0.24, 'assyrische Provinz'], q: ['#a16207', 0.24, 'Nachbarn im Perserreich'], w: ['#0b7a5c', 0.28, 'neu dazugekommen'], o: ['#a16207', 0.22, 'Seleukidenreich'], r: ['#b3263e', 0.22, 'unter römischer Verwaltung'], c: ['#57534e', 0.22, 'freie griechische Städte'] };
   const gebFarbe = x => x.a === 'z' ? [BLF[x.c], x.e ? 0.42 : 0.26, !x.e, 1.6] : [x.c == null ? GEB[x.a][0] : BLF[x.c], GEB[x.a][1], x.a === 'k', x.a === 'k' ? 2.2 : 1.3]; // 'z' = Zuteilung an einen Stamm, eigene Farbe je Stamm; e = Stück im Gebiet eines anderen
-  const gebStand = () => { const s = MP.over?.zeit && ZT.list?.[ZT.k]; return s ? (window.GEBIETE || []).find(x => x.auch.includes(s.id) || s.jahr <= x.von && s.jahr > x.bis) : !MP.over?.zeit && MP.geb && (window.GEBIETE || []).find(x => x.id === MP.geb) || null; }; // mit Zeitleiste nach dem Jahr, sonst nach der Auswahl unter „Ebenen“ (MP.geb)
-  const gebOffen = () => !MP.over?.zeit || host.$('#mapGeb').checked, gebAn = () => gebOffen() ? gebStand() : null, gebSpr = a => a[I18N.lang === 'de' ? 0 : I18N.lang === 'he' && a[2] ? 2 : 1];
+  const gebZu = s => (window.GEBIETE || []).find(x => x.auch.includes(s.id) || s.jahr <= x.von && s.jahr > x.bis), reichK = G => { const k = ZT.list.findIndex(s => gebZu(s) === G); return k >= 0 ? k : Math.max(0, ZT.list.findIndex(s => s.jahr <= G.von)); };
+  const gebStand = () => { const s = MP.over?.zeit && ZT.list?.[ZT.k]; return MP.over?.reich || s ? MP.over.reich || gebZu(s) : !MP.over?.zeit && MP.geb && (window.GEBIETE || []).find(x => x.id === MP.geb) || null; }; // mit Zeitleiste nach dem Jahr, sonst nach der Auswahl unter „Ebenen“ (MP.geb)
+  const gebOffen = () => !MP.over?.zeit || !!MP.over.reich || host.$('#mapGeb').checked, gebAn = () => gebOffen() ? gebStand() : null, gebSpr = a => a[I18N.lang === 'de' ? 0 : I18N.lang === 'he' && a[2] ? 2 : 1];
   function gebDraw(g, r) {
     const G = gebAn(); if (!G) return; g.save(); g.lineJoin = 'round';
     for (const x of [...G.g].reverse()) { const [f, a, fest, lw] = gebFarbe(x); g.beginPath(); x.p.forEach(([lo, la], k) => { const [X, Y] = mapXY(lo, la), px = X * MP.s + MP.tx, py = Y * MP.s + MP.ty; if (k) g.lineTo(px, py); else g.moveTo(px, py); }); g.closePath();
@@ -950,10 +963,10 @@ window.LibraryMap = (() => {
       const b = [0, -22, 22, -44, 44].map(d => ({ x: cx - tw / 2 - 3 * r, y: cy + d * r - px / 2 - 2 * r, w: tw + 6 * r, h: px + 4 * r })).find(q => inside(q) && !hit(q) && gebDrin(x, cx, q.y + q.h / 2)); if (!b) continue; boxes.push(b); txt(t, b.x + 3 * r, b.y + b.h / 2, gebFarbe(x)[0], 4, 'rgba(255,255,255,.88)'); }
     g.restore();
   }
-  const gebJahr = G => MP.over?.zeit && ZT.list?.[ZT.k] ? ZT.list[ZT.k].jahr : (G.von + G.bis) / 2;
+  const gebJahr = G => MP.over?.zeit && !MP.over.reich && ZT.list?.[ZT.k] ? ZT.list[ZT.k].jahr : (G.von + G.bis) / 2;
   function gebInfo() {
     const G = gebStand(); if (!G) return ''; const t = I18N.t.bind(I18N), an = gebOffen(), arten = [...new Set(G.g.map(x => x.a))];
-    return `<div class="geb"><h5>${host.esc(G.titel ? gebSpr(G.titel) : MP.over?.zeit ? t('Reiche der Zeit') : gebSpr(G.name))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => a === 'z' ? `<div class="gebS">${[...G.g].sort((x, y) => (x.e || 0) - (y.e || 0)).map(x => `<a data-ref="${host.esc(x.r)}" style="--gc:${BLF[x.c]}"><i></i>${host.esc(gebSpr(x.n))}</a>`).join('')}</div>` : a === 'k' && G.g.some(x => x.a === 'k' && x.c != null) ? G.g.filter(x => x.a === a).map(x => `<div class="gebZ"><i style="--gc:${gebFarbe(x)[0]}" class="ga-k"></i><b>${host.esc(gebSpr(x.n))}</b></div>`).join('') : `<div class="gebZ"><i style="--gc:${gebFarbe(G.g.find(x => x.a === a))[0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${mapText(gebSpr(G.t), gebJahr(G))}</p><p class="muted">${mapText(gebSpr(G.u), gebJahr(G))}</p><p class="rcred">${mapText(gebSpr(G.q))}</p>` : ''}</div>`;
+    return `<div class="geb"><h5>${host.esc(G.titel ? gebSpr(G.titel) : MP.over?.zeit && !MP.over.reich ? t('Reiche der Zeit') : gebSpr(G.name))} <small>${host.esc(gebSpr(G.wann))}</small> <span class="chip${an ? ' on' : ''}" data-geb="an">${host.esc(t(an ? 'ausblenden' : 'einblenden'))}</span>${an ? ` <span class="chip" data-geb="ganz">${host.esc(t('ganz zeigen'))}</span>` : ''}</h5>${an ? arten.map(a => a === 'z' ? `<div class="gebS">${[...G.g].sort((x, y) => (x.e || 0) - (y.e || 0)).map(x => `<a data-ref="${host.esc(x.r)}" style="--gc:${BLF[x.c]}"><i></i>${host.esc(gebSpr(x.n))}</a>`).join('')}</div>` : a === 'k' && G.g.some(x => x.a === 'k' && x.c != null) ? G.g.filter(x => x.a === a).map(x => `<div class="gebZ"><i style="--gc:${gebFarbe(x)[0]}" class="ga-k"></i><b>${host.esc(gebSpr(x.n))}</b></div>`).join('') : `<div class="gebZ"><i style="--gc:${gebFarbe(G.g.find(x => x.a === a))[0]}" class="ga-${a}"></i><span><span class="muted">${host.esc(t(GEB[a][2]))}:</span> ${host.esc(G.g.filter(x => x.a === a).map(x => gebSpr(x.n)).join(', '))}</span></div>`).join('') + `<p>${mapText(gebSpr(G.t), gebJahr(G))}</p><p class="muted">${mapText(gebSpr(G.u), gebJahr(G))}</p><p class="rcred">${mapText(gebSpr(G.q))}</p>` : ''}</div>`;
   }
   function gebWahl() { // Auswahl unter „Ebenen“; mit Zeitleiste gilt das Häkchen „Reiche der Zeit“
     const s = host.$('#mapGebW'), z = !!MP.over?.zeit; host.$('#mapGebL').hidden = !z; host.$('#mapGebWL').hidden = z; if (s.dataset.l !== I18N.lang) { s.dataset.l = I18N.lang; s.innerHTML = `<option value="">${host.esc(I18N.t('aus'))}</option>` + (window.GEBIETE || []).map(x => `<option value="${x.id}">${host.esc(gebSpr(x.name))}</option>`).join(''); } s.value = MP.geb || '';
@@ -966,11 +979,15 @@ window.LibraryMap = (() => {
   const BLF = ['#c2410c', '#1d4ed8', '#15803d', '#a21caf', '#b91c1c', '#0e7490', '#a16207', '#4338ca', '#0f766e', '#be185d', '#4d7c0f', '#6b21a8'];
   const blFarbe = (x, k) => BLF[(x.c ?? k) % 12]; // c: feste Farbe, etwa die des Stammes wie in map/gebiete.js
   const blaetter = s => (window.KARTEN_BLAETTER || []).filter(b => b.st.includes(s.id)), blattAn = () => MP.over?.blatt || null;
+  function reichZeigen(id) { // ein Reich allein, ohne die Orte des Ereignisses
+    const G = window.GEBIETE.find(x => x.id === id), k = reichK(G), s = ZT.list[k]; zeitLauf(false); cancelAnimationFrame(ZT.raf); ZT.k = k; MP.jer = false; mapJerBtn();
+    MP.over = { label: `${s.wann} · ${s.name}`, list: [], names: {}, zeit: true, reich: G }; MP.cur = []; MP.vsel = null; MP.vnum = 0; MP.sel = -1; MP.grp = null; MP.route = null; zeitStand(); zeitWegStand(); mapInfo(); host.$('#mapScroll').scrollTop = 0; gebGanz();
+  }
   function blattZeigen(id) {
     const s = ZT.list[ZT.k], B = blaetter(s).find(b => b.id === id); if (!B || blattAn() === B) { zeitGo(ZT.k, true); return; }
     zeitLauf(false); const names = {}, farbe = {}; B.i = B.g.map((x, k) => x.o.map(o => { const i = o[0] ? zeitIdx(o[0]) : -1; if (i >= 0 && !names[i]) { names[i] = (x.z && !x.m ? x.z + ' ' : '') + gebSpr(o.slice(1)); farbe[i] = blFarbe(x, k); if (!BM.places[i][0]) BM.places[i][0] = o[2]; } return i; }));
     const list = Object.keys(names).map(i => ({ i: +i, vs: [] })); MP.over = { label: `${s.wann} · ${s.name}`, list, names, farbe, zeit: true, blatt: B }; MP.cur = list; MP.vsel = null; MP.vnum = 0; MP.sel = -1; MP.grp = null; MP.route = null;
-    cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; mapInfo(); mapDraw();
+    cancelAnimationFrame(ZT.raf); zeitFit(); MP.fit = [MP.s, MP.tx, MP.ty]; zeitStand(); zeitWegStand(); mapInfo(); mapDraw();
   }
   function blattWeg(g, r) { // Weg eines Blattes (w: [{ p: Punkte, s: 1 = nur vermutet }]): Pfeil am Ende jedes Stücks
     const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
@@ -1058,29 +1075,31 @@ window.LibraryMap = (() => {
   function zeitVon(i) { if (!MP.over?.zeit || MP.sel >= 0 || !MP.vsel || MP.vsel.has(i)) return null; const sec = ZT.list[ZT.k].sec; let best = null; ZT.list.forEach((s, k) => { if (s.sec === sec && s.i.includes(i) && (best == null || Math.abs(k - ZT.k) < Math.abs(best - ZT.k))) best = k; }); return best; }
   function zeitInfo() {
     const s = ZT.list[ZT.k], t = I18N.t.bind(I18N), fo = s.orte.filter(o => o.f).map(o => o.n), W = s.alle, unten = !host.$('#mapWrap').classList.contains('hoch'); // steht die Liste daneben, sind die Wege dort
+    if (MP.over.reich) return gebInfo();
     return window.__zeitStationen.text(s.id) + blattInfo(s) + `<div class="sub">${fo.length ? `${host.esc(t('Gefunden in'))} ${host.esc(fo.join(', '))} · ` : ''}${s.i.map((i, n) => i < 0 ? '' : `<span class="chip" data-i="${i}">${host.esc(s.orte[n].n)}</span>`).join(' ')}</div>` +
       (W.length ? `${unten ? `<div class="sub">${host.esc(t('Wege'))}: ${W.map(r => `<span class="chip${MP.route === r ? ' on' : ''}" data-rt="${MP.route === r ? '' : host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>` : ''}${MP.route ? `<div class="rt"><div class="sub"><b>${host.esc(mapRouteTitle(MP.route))}</b> · ${mapRefLinkTxt(MP.route.ref)}</div>${wegListe(MP.route)}${wegQuelle(MP.route)}</div>` : ''}` : '') + gebInfo();
   }
   function zeitWegStand() { // Wege unter dem gewählten Ereignis aufklappen, den gezeichneten hervorheben
-    host.$('#mapZeit')?.querySelectorAll('.mzWege').forEach(d => { const an = +d.dataset.von === ZT.k; d.hidden = !an; d.previousElementSibling.setAttribute('aria-expanded', String(an)); if (an) d.querySelectorAll('[data-weg]').forEach(x => { const on = x.dataset.weg === MP.route?.id; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); }); });
+    ZT.L?.querySelectorAll('[data-karte]').forEach(x => { const on = x.dataset.karte === (MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.over?.reich ? 'g' + MP.over.reich.id : ''); x.classList.toggle('on', on); if (on) x.setAttribute('aria-current', 'true'); else x.removeAttribute('aria-current'); });
+    ZT.L?.querySelectorAll('.mzWege').forEach(d => { const an = +d.dataset.von === ZT.k; d.hidden = !an; d.previousElementSibling.setAttribute('aria-expanded', String(an)); if (an) d.querySelectorAll('[data-weg]').forEach(x => { const on = x.dataset.weg === MP.route?.id; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); }); });
   }
   function zeitStand() { // Leiste passend zum Zustand der Karte
-    const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); zeitForm(); if (!on) { zeitLauf(false); return; }
+    const on = !!MP.over?.zeit, b = host.$('#mapZeit'); if (!b) return; b.hidden = !on; host.$('#mapWrap').classList.toggle('zeit', on); host.$('#mapZeitB').classList.toggle('on', on); host.$('#mapZeitB').setAttribute('aria-pressed', String(on)); zeitForm(); if (!on) { zeitLauf(false); return; }
     const k = ZT.list.findIndex(s => `${s.wann} · ${s.name}` === MP.over.label); if (k >= 0) ZT.k = k; const s = ZT.list[ZT.k];
-    b.querySelector('.mzOben b').innerHTML = `<span>${host.esc(s.wann)}</span> ${host.esc(s.name)}`; const r = b.querySelector('input'); r.value = ZT.k; r.setAttribute('aria-valuetext', MP.over.label); b.querySelector(`option[data-s="${s.sec}"]`).selected = true;
+    const R = MP.over.reich; b.querySelector('.mzOben b').innerHTML = `<span>${host.esc(R ? gebSpr(R.wann) : s.wann)}</span> ${host.esc(R ? gebSpr(R.name) : s.name)}`; const r = b.querySelector('.mzUnten input'); r.value = ZT.k; r.setAttribute('aria-valuetext', MP.over.label); b.querySelector(`option[data-s="${s.sec}"]`).selected = true;
     b.querySelector('[data-z="-1"]').disabled = !ZT.k; b.querySelector('[data-z="1"]').disabled = ZT.k === ZT.list.length - 1;
-    b.querySelectorAll('.mzListe .on').forEach(x => { x.classList.remove('on'); x.removeAttribute('aria-current'); }); const l = b.querySelector(`[data-k="${ZT.k}"]`); l.classList.add('on'); l.setAttribute('aria-current', 'true');
+    ZT.L.querySelectorAll('.mzListe .on').forEach(x => { x.classList.remove('on'); x.removeAttribute('aria-current'); }); const l = ZT.L.querySelector(`[data-k="${ZT.k}"]`); l.classList.add('on'); l.setAttribute('aria-current', 'true');
     const q = l.parentElement.getBoundingClientRect(), y = l.getBoundingClientRect(); if (y.top < q.top + 30 || y.bottom > q.bottom - 30) zeitRoll();
   }
   function zeitLauf(on) { clearInterval(ZT.run); ZT.run = 0; if (on) ZT.run = setInterval(() => { if (ZT.k >= ZT.list.length - 1 || !MP.over?.zeit) zeitLauf(false); else if (MP.sel < 0) zeitGo(ZT.k + 1, true); }, 4000); const b = host.$('#mapZeit [data-z="lauf"]'); if (b) { b.textContent = on ? '⏸' : '▶'; b.title = I18N.t(on ? 'Anhalten' : 'Abspielen'); b.setAttribute('aria-label', b.title); } }
   function zeitAus() { cancelAnimationFrame(ZT.raf); if (!MP.over?.zeit) { zeitLauf(false); return; } MP.over = null; MP.vsel = null; MP.route = null; zeitStand(); }
   // Weg aus der Suche: bei seinem Ereignis in der Zeitliste zeigen
   async function mapWegGo(id) { try { await zeitLaden(); } catch { /* ohne Zeitleiste */ } const s = ZT.list?.find(x => x.alle.some(r => r.id === id)); if (s) zeitAn(s.id, null, id); else mapRouteSet(id); }
-  async function zeitAn(id, blatt, weg) {
+  async function zeitAn(id, blatt, weg, reich) {
     if (!BM) return; try { await zeitLaden(); } catch { return; } const c = window.__zeitStationen.hier();
     id ||= c && window.__zeitStationen.zu(c.book, c.ch); const k = ZT.list.findIndex(s => s.id === id), offen = !host.$('#mapPanel').hidden;
     if (offen) mapPush(); else { mapHistClear(); mapOpen(); } host.$('#mapOl').hidden = true;
-    requestAnimationFrame(() => requestAnimationFrame(() => { zeitGo(k >= 0 ? k : Math.max(0, ZT.k), offen, weg); if (blatt) blattZeigen(blatt); }));
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (reich) { reichZeigen(reich); return; } zeitGo(k >= 0 ? k : Math.max(0, ZT.k), offen, weg); if (blatt) blattZeigen(blatt); }));
   }
   window.__mapZeit = BM ? zeitAn : null;
   function mapOpen() {
@@ -1093,7 +1112,7 @@ window.LibraryMap = (() => {
     try { host.$('#mapBord').checked = localStorage.getItem('mapBord') === '1'; } catch { /* egal */ }
     host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapHistClear(); MP.jer = false; mapJerBtn(); mapOpen(); };
     host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
-    host.$('#mapZeitB').onclick = vzAuf;
+    host.$('#mapZeitB').onclick = () => { if (MP.over?.zeit) { zeitAus(); mapRefresh(); } else zeitAn(); };
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
@@ -1182,7 +1201,7 @@ window.LibraryMap = (() => {
       const me = e.target.closest('[data-mehr]'); if (me) { blattMehrAuf(me.dataset.mehr); return; }
       const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
-      const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else if (!MP.over?.zeit) gebSetz(null); else { host.$('#mapGeb').click(); mapInfo(); } return; }
+      const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else if (!MP.over?.zeit) gebSetz(null); else if (MP.over.reich) zeitGo(ZT.k, true); else { host.$('#mapGeb').click(); mapInfo(); } return; }
       const wr = e.target.closest('[data-wer]'); if (wr) { mapFull(false); window.__zeitStationen.wer(wr.dataset.wer, wr.dataset.wo); return; }
       const zt = e.target.closest('[data-zeit]'); if (zt) { window.__zeitleiste(zt.dataset.zeit); return; }
       const pa = e.target.closest('[data-pa]'); if (pa) { MP.pacts?.[+pa.dataset.pa]?.run(); return; }
