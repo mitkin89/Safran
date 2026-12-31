@@ -960,7 +960,8 @@ window.LibraryMap = (() => {
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
     const s = ZT.list[ZT.k], B = blattAn(), px = [...(B ? MP.cur.map(c => c.i) : s.i).filter(i => i >= 0).map(i => BM.places[i]).filter(mapInMap).map(mapPx), ...(MP.route ? MP.route.lines.flat().map(c => mapXY(c[0], c[1])) : []), ...(B ? B.g.filter(x => x.m).map(x => mapXY(...x.m)) : [])];
-    const { d } = mapSize(); mapFitPts(px, B?.nah || (px.length > 1 ? 3 : 1.5) * d); mapClamp();
+    const { w, d } = mapSize(), grad = n => w / (BM.ppd * BM.k * n); // mindestens n Längengrade im Bild, auch auf schmalen Schirmen
+    mapFitPts(px, B?.nah || (px.length > 1 ? Math.min(3 * d, grad(1.2)) : Math.min(1.5 * d, grad(3)))); mapClamp();
   }
   // Orte und Namen zum Ereignis; ist ein Weg gewählt, auch die Orte seines Kapitels, die an ihm liegen
   function zeitName(i) {
