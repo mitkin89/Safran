@@ -765,6 +765,7 @@ window.I18N_HE = {
 "Nur Karten zeigen": "להציג מפות בלבד",
 "Liste": "רשימה",
 "Nichts gefunden": "לא נמצא דבר",
+"regiert": "שולט",
 "Zeit & Karten": "זמן ומפות",
 "Zeitleiste und alle Karten, nach Zeit geordnet": "ציר הזמן וכל המפות לפי סדר הזמן",
 "Ort oder Karte …": "מקום או מפה …",

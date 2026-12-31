@@ -77,3 +77,8 @@ test('Themenblätter: „Mehr dazu“ führt zu Artikeln, Texten und Versen, die
   const L = window.KARTEN_BLAETTER.flatMap(b => b.g.flatMap(g => g.l || [])); assert.ok(L.length > 9);
   for (const [w, a, h] of L) if (w === 'j' || w === 'e') assert.equal(kopf(w === 'j' ? '4c0e72b934f4' : '0a08d56b8c91', a), h); else if (w === 'cos') assert.ok(cos.includes(`"${a}":[`), a); else assert.match(a, /^Exodus \d+:\d+$/);
 });
+test('Zusammengelegte Einträge der Zeitliste: Ereignis, Reich und Themenblatt gibt es und keines steht doppelt', () => {
+  require('../map/blaetter.js'); require('../chronologie-karte.js'); const E = window.KARTEN_EINS; assert.ok(E.length > 15);
+  for (const [s, g, b] of E) { const B = b && window.KARTEN_BLAETTER.find(x => x.id === b); assert.ok(g || b); if (s) assert.ok(window.CHRONOLOGIE_KARTE[s], s); if (g) assert.ok(window.GEBIETE.some(x => x.id === g), g); if (b) { assert.ok(B, b); if (s) assert.ok(B.st.includes(s), `${b} ${s}`); } }
+  for (const n of [0, 1, 2]) { const l = E.map(x => x[n]).filter(Boolean); assert.equal(new Set(l).size, l.length); }
+});

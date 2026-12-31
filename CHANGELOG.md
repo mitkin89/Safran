@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Map, four theme sheets:** unrest before the great revolt (4 BCE to about 60 CE), the cities of Herod’s sons and the Agrippas, Jews and Greeks in the year 66, and the land under Rome with its legions and renamed cities.
+- **Map, one entry instead of three:** an event, its realm and its theme sheet now share one line in the list and open together, e.g. the revolt against Rome. Reigns are marked, so that “Herod reigns” is not mistaken for a single event.
 - **Map, period switches:** they only show or hide places. A place that is shown always lists everything there is about it, from all periods.
 - **Map, Amarna letters:** a place known from the letters now names them right under its title, with links to the Context of Scripture and TUAT, or says that neither translates one.
 - **Map, one place, one card:** places that Josephus, the Books of Maccabees or the rabbis call by another name are now joined to the biblical place: Scythopolis with Beth-shean, Hierichous with Jericho, Ioppe with Jaffa and some sixty more.

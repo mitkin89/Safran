@@ -1531,6 +1531,7 @@
     "Nur Karten zeigen": "Show maps only",
     "Liste": "List",
     "Nichts gefunden": "Nothing found",
+    "regiert": "reigns",
     "Zeit & Karten": "Time & maps",
     "Zeitleiste und alle Karten, nach Zeit geordnet": "Timeline and all maps, in order of time",
     "Ort oder Karte …": "Place or map …",
