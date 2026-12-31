@@ -19,7 +19,7 @@ window.WEGE_WER = {
   '091': { 1: ['David verfolgt die Philister bis Geser', 'David pursues the Philistines to Gezer'], 2: ['David nach Jerusalem', 'David to Jerusalem'], 3: ['David gegen die Philister', 'David against the Philistines'], 4: ['Die Philister in die Ebene Refaim', 'The Philistines to the valley of Rephaim'] },
   '092': { 1: ['Die Lade nach Jerusalem', 'The Ark to Jerusalem'], 2: ['David gegen Moab', 'David against Moab'] },
   '096': { 3: ['David flieht vor Awschalom über den Jordan', 'David flees from Absalom across the Jordan'] },
-  100: { 0: ['Chirams Leute mit dem Holz vom Libanon', 'Hiram’s men with the timber from Lebanon'] }, '100x': { 0: ['Chirams Leute mit dem Holz vom Libanon', 'Hiram’s men with the timber from Lebanon'] },
+  100: { 0: ['Chirams Leute mit dem Holz vom Libanon', 'Hiram’s men with the timber from Lebanon'] },
   101: { 1: ['Der Kupferschmied Chiram aus Zor', 'The bronze worker Hiram of Tyre'] }, 103: { 2: ['Die Schiffe Schlomos und Chirams nach Ofir', 'The ships of Solomon and Hiram to Ophir'] },
   105: { 2: ['Hadad kehrt aus Ägypten nach Edom zurück', 'Hadad returns from Egypt to Edom'], 3: ['Jerowam flieht nach Ägypten', 'Jeroboam flees to Egypt'] },
   '107a': { 1: ['Rechawam aus Jerusalem', 'Rehoboam from Jerusalem'], 2: ['Jerowam kommt aus Ägypten zurück', 'Jeroboam returns from Egypt'] },
