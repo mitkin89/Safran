@@ -83,3 +83,6 @@ test('1 Chronik 12: jeder Name nur in seinem Vers; Rachaw ohne Salmon (nur Neues
   assert(!T.r['I Chronicles']['12:25'].some(([, i]) => T.p[i][0][0][1] === 'David'));
   const ra = T.p.find(p => p[0][0][1] === 'Rahab'); assert.deepEqual([ra[4], ra[5]], [[], []]);
 });
+test('Pfeil ↗: die gewählte Person steht zuerst, auch wenn eine andere häufiger ist', () => {
+  assert.equal(P.personsFor(T, '40')[0].i, 39); assert.equal(P.personsFor(T, '40', null, 60)[0].i, 60);
+});

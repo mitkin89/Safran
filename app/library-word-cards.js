@@ -443,10 +443,10 @@ window.LibraryWordCards = (() => {
       }
     }
     // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
-    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label) }).then(sec => {
+    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false), books: new Set((fmCur.D.books || []).map(b => b[0])), filter: (set, label) => wcPersonFilter(set, label), who: info?.who }).then(sec => {
       if (!sec || token !== wcToken) return;
       wcSlot(card, 'person', sec);
-      if (info?.person) setTimeout(() => { if (token === wcToken) sec.scrollIntoView({ block: 'start' }); }, 250); // aus der Zeitleiste geöffnet: gleich zur Person
+      if (info?.person && !rest) setTimeout(() => { if (token === wcToken) sec.scrollIntoView({ block: 'start' }); }, 250); // aus der Zeitleiste geöffnet: gleich zur Person
     });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {
@@ -1779,7 +1779,7 @@ window.LibraryWordCards = (() => {
     fmActive = !(typeof host.pins !== 'undefined' && host.pins.forms) || fmActive; // schwebend liegt die Karte über dem Text und ist damit das aktive Fenster; angepinnt erst nach einem Klick hinein
     fmHistSave();
     const fresh = { greek, lemma, family: false, info: info || null, tab: fmTabName(tab), tr: null, book: '', chip: null, fchip: null, scroll: 0 }, h = fmHist[fmHi];
-    if (h && h.lemma === lemma && h.greek === greek) { Object.assign(h, fresh); fmHistUI(); } else fmHistPush(fresh); // dasselbe Wort noch einmal: kein doppelter Eintrag
+    if (h && h.lemma === lemma && h.greek === greek && h.info?.who === info?.who) { Object.assign(h, fresh); fmHistUI(); } else fmHistPush(fresh); // dasselbe Wort (und dieselbe Person) noch einmal: kein doppelter Eintrag
   }
   // Schritt innerhalb der Karte (Reiter, Fassung, Filter, Homonym): vorher den Stand merken, danach – wenn sich etwas geändert hat – ein neuer Eintrag
   function fmStep(fn) {
@@ -1813,9 +1813,9 @@ window.LibraryWordCards = (() => {
   }
   function fmHistGo(d) {
     const k = fmHi + d, p = host.$('#formsPanel'); if (k < 0 || k >= fmHist.length || p.hidden) return;
-    fmHistSave(); fmHi = k; const h = fmHist[k]; fmHistUI();
+    fmHistSave(); const who = fmHist[fmHi]?.info?.who; fmHi = k; const h = fmHist[k]; fmHistUI();
     host.hovApi && host.hovApi.hide();
-    if (fmCur && fmCur.lemma === h.lemma && !!fmCur.greek === h.greek && !!fmCur.family === !!h.family && host.$('#wcBody .wcSec') && (!h.tr || wcTrLive())) { // dasselbe Wort: nur den Zustand umstellen
+    if (fmCur && fmCur.lemma === h.lemma && !!fmCur.greek === h.greek && !!fmCur.family === !!h.family && who === h.info?.who && host.$('#wcBody .wcSec') && (!h.tr || wcTrLive())) { // dasselbe Wort, dieselbe Person: nur den Zustand umstellen
       if (h.tr) { fmRestTr(h); wcTrRender(); }
       fmRestBase(h);
     } else fmLoad(h);
@@ -2025,7 +2025,7 @@ window.LibraryWordCards = (() => {
     const tc = e.target.closest('.wcTrCtxT'); if (tc) { wcTrCtx = !wcTrCtx; try { localStorage.setItem('wcTrCtx', wcTrCtx ? '1' : '0'); } catch { /* egal */ } if (wcTrState) { wcTrState.ctx = wcTrCtx; wcTrRender(); } return; }
     const tr = e.target.closest('.wcTrR.can[data-g]'); if (tr && !e.target.closest('a')) { wcTrRefs(tr.dataset.g); return; }
     if (e.target.closest('.wcPsF')) { wcPersonFilter(null); return; }
-    const hl = e.target.closest('.wcHL[data-hl]'); if (hl) { openForms(hl.dataset.hl, null, 'card'); return; }
+    const hl = e.target.closest('.wcHL[data-hl]'); if (hl) { openForms(hl.dataset.hl, hl.dataset.who ? { who: +hl.dataset.who, person: true } : null, 'card'); return; }
     const go = e.target.closest('.wcLink[data-go]'); if (go) { fmStep(() => { fmShowTab(go.dataset.go); host.$('#formsPanel').scrollTop = 0; }); return; }
     const dg = e.target.closest('.wcDGo'); if (dg) { const q = dg.dataset.q||fmCur.lem[0], only = { id: dg.dataset.id, name: dg.dataset.name }; closeForms(); host.showTab('dict'); host.dictLookup(q, only, false, fmCur.syriac ? fmCur.id : undefined); return; }
     const bar = e.target.closest('.wcBar[data-b], .wcTop a[data-b]'); if (bar) { wcBookRefs(host.$('#wcBookRefs').dataset.b === bar.dataset.b ? null : bar.dataset.b); return; }

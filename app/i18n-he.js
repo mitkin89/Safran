@@ -741,6 +741,7 @@ window.I18N_HE = {
 "Kinder": "ילדים",
 "1 Vers": "פסוק אחד",
 "{} Verse": "{} פסוקים",
+"Karte dieser Person öffnen": "פתיחת הכרטיס של אדם זה",
 "Artikel bei DAHPN": "ערך ב־DAHPN",
 "Stammvater": "אבי השושלת",
 "Reiche der Zeit": "ממלכות התקופה",

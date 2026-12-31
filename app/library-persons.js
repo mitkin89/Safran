@@ -34,12 +34,12 @@ window.LibraryPersons = (() => {
   }
   const bookIx = r => BOOKS.indexOf(r.slice(0, r.lastIndexOf(' ')));
   const cmpRef = (x, y) => { const [b1, c1, v1] = [bookIx(x), ...x.slice(x.lastIndexOf(' ') + 1).split(':').map(Number)], [b2, c2, v2] = [bookIx(y), ...y.slice(y.lastIndexOf(' ') + 1).split(':').map(Number)]; return b1 - b2 || c1 - c2 || v1 - v2; };
-  function personsFor(T, strong, place) {
+  function personsFor(T, strong, place, who = -1) { // who: diese Person zuerst (Pfeil ↗ und Namen der Verwandten)
     const n = num(strong), here = new Set();
     if (place) for (const [s, i] of (T.r[place.book] || {})[place.chap + ':' + place.verse] || []) if (s === n) here.add(i);
     const all = [];
     T.p.forEach((p, i) => { if (p[0].some(f => f[2] === n)) all.push(i); });
-    return all.sort((a, b) => (here.has(b) - here.has(a)) || (T.p[b][6] - T.p[a][6])).map(i => ({ i, here: here.has(i) }));
+    return all.sort((a, b) => ((b === who) - (a === who)) || (here.has(b) - here.has(a)) || (T.p[b][6] - T.p[a][6])).map(i => ({ i, here: here.has(i) }));
   }
   // OSHB-Schlüssel zu einer Namensform (Strong-Nummer, ggf. mit Buchstaben wie „3837 a“), damit ein Klick die Wortkarte öffnet
   function lemmaKey(strong, he, letter) {
@@ -116,17 +116,17 @@ window.LibraryPersons = (() => {
     return rs.filter(r => { if (WEG_IST[r.id] && p[0].some(f => f[1] === WEG_WER[r.id])) return WEG_IST[r.id] === i; const d = weit(i, r); return d < 400 && !gleich.some(j => weit(j, r) < d); });
   }
   const FLAG = { a: 'Vorfahr', d: 'Stammvater', f: 'Gründer', '?': 'unsicher' };
-  function section(lemma, place, { esc, jumpTo, books, filter }) {
+  function section(lemma, place, { esc, jumpTo, books, filter, who }) {
     return load().then(T => {
       if (!T) return null;
-      const list = personsFor(T, lemma, place); if (!list.length) return null;
+      const list = personsFor(T, lemma, place, who); if (!list.length) return null;
       const R = personRefs(T), t = s => I18N.t(s);
       // Namen deutsch (OSHB-Glosse ohne „Vergleiche …“), sonst englisch (TIPNR); das Hebräische steht im Tooltip
       const name = i => { const f = haupt(T.p[i]), key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key];
         const de = I18N.lang === 'de' && l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : '';
         return { he: f[0], en: f[1], alt: deOk(de, f[1]) ? de : '', show: I18N.lang === 'de' && eigen(f) || (deOk(de, f[1]) ? de : f[1]), key }; };
       const rel = x => { const i = Array.isArray(x) ? x[0] : x, flag = Array.isArray(x) ? x[1] : '', n = name(i);
-        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc([n.he, n.alt !== n.show && n.alt, n.en].filter(Boolean).join(' · '))}">${esc(n.show)}${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
+        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}" data-who="${i}"` : ''} title="${esc([n.he, n.alt !== n.show && n.alt, n.en].filter(Boolean).join(' · '))}">${esc(n.show)}${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
       const row = (label, xs) => xs.length ? `<div class="psRow"><span class="muted">${esc(t(label))}</span> ${xs.map(rel).join(' ')}</div>` : '';
       const bookName = b => I18N.lang === 'de' ? String(window.Refs?.deNames?.(b) || b).split(' / ')[0] : b;
       // Stellen je Namensform (Jakob / Israel …), nach Buch und Kapitel; Verse, die nur DAHPN diesem Träger zuschreibt, markiert
@@ -191,19 +191,22 @@ window.LibraryPersons = (() => {
       const GEN = /\b(Sohn|Tochter|Frau|Mann|Vater|Mutter|Bruder|Schwester|Enkel|Nachfahre|Nachkomme|Vorfahre|Großvater|Ahn)/;
       const kennz = (i, he) => labels(i, he).slice().sort((a, b) => (GEN.test(b[0]) - GEN.test(a[0])) || (/^[a-zäöü]/.test(a[0]) - /^[a-zäöü]/.test(b[0])));
       const kzAll = (i, he) => { const ks = kennz(i, he), k = ks.length ? '' : kurz(i); return k ? [[k]] : ks; };
-      const kz = ([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`;
+      const kz = ([label]) => esc(label);
+      // ↗ öffnet die Karte dieser Person unter ihrem eigenen Namen; der Artikel in DAHPN steht als Link unten in der Karte
+      const auf = i => { const n = name(i); return n.key ? ` <button type="button" class="psAuf wcHL" data-hl="${esc(n.key)}" data-who="${i}" title="${esc(I18N.t('Karte dieser Person öffnen'))}" aria-label="${esc(I18N.t('Karte dieser Person öffnen'))}">↗</button>` : ''; };
+      const quelle = ks => { const l = ks.filter(([, id], j) => id && ks.findIndex(x => x[1] === id) === j); return l.length ? `<div class="psQu muted">${l.map(([label, id]) => `<a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(label)}">${esc(t('Artikel bei DAHPN'))}</a>`).join(' · ')}</div>` : ''; };
       const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
       const person = ({ i, here }, k) => {
         const p = T.p[i], refs = [...filterRefs(i)], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kzAll(i, f[0]);
         const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
         const alt = deOk(fde, f[1]) ? fde : '', nm = { ...name(i), show: I18N.lang === 'de' && eigen(f) || alt || f[1], alt: alt || f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
-          return `<details class="psPerson psOther"><summary><span class="psTitle">${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
-            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
+          return `<details class="psPerson psOther"><summary><span class="psTitle"><span>${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}${auf(i)}</span></span><span class="psN muted">${verses(refs.length)}</span></summary>`
+            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
         // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
         return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(nm.alt !== nm.show ? nm.alt : f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
           + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></summary>`
-          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}</div></details>`;
+          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${routesHtml(i)}${refsHtml(i, num(lemma))}${quelle(ks)}</div></details>`;
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
       const ps = list.slice(0, 40).map(person);
