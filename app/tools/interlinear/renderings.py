@@ -37,7 +37,7 @@ ART = {'der', 'die', 'das', 'den', 'dem', 'des'}
 # für die Gruppierung ohne Bedeutung: Pronomen, Artikel, Partikeln und Präpositionen (die stehen im Hebräischen meist als Vorsilbe oder Suffix)
 STOPW = set('und da so dann nun auch o ja er sie es ich du wir ihr ihn ihm ihnen mich mir dich dir uns euch sich der die das den dem des ein eine einen einem einer eines zu in im an am auf aus von vom mit nach bei beim für um über unter vor wie als zum zur gen denn aber doch daß dass ist sind war waren bin bist sei seid seyn sein man wenn ob was wer nicht kein keine keinen nur noch schon gegen durch indem weiter wider ohne bis seit samt sammt nebst wegen halber willen also'.split()) - {'also'}
 # Hilfs- und Modalverben: für die Bedeutung ohne Belang („hat geantwortet“, „willst du antworten“ -> antworten)
-AUX = set('hat habe hast habt haben hatte hatten hattest hätte hätten will willst wollen wollt wollte wollten soll sollst sollen sollt sollte sollten werde wirst wird werden werdet würde würden wurde wurden ward möge mögen mag magst kann kannst können könnt konnte konnten müsse muß mußt müssen darf darfst dürfen laß läßt lasset lassen ließ ließen'.split())
+AUX = set('hab hatt hätt wär hat habe hast habt haben hatte hatten hattest hätte hätten will willst wollen wollt wollte wollten soll sollst sollen sollt sollte sollten werde wirst wird werden werdet würde würden wurde wurden ward möge mögen mag magst kann kannst können könnt konnte konnten müsse muß mußt müssen darf darfst dürfen laß läßt lasset lassen ließ ließen'.split())
 # trennbare Vorsilben, die bei Zunz nachgestellt stehen („hub an“ -> anheben)
 PART = set('an auf aus ab ein zu vor nach mit zurück heraus hinaus herab hinab herauf hinauf herbei hinweg weg fort dar bei entgegen hervor nieder um los hin her heim wieder kund'.split())
 # starke Verben: Präteritum/Partizip/3. Person -> Infinitiv (Zunz-Schreibung)
@@ -63,6 +63,17 @@ for inf, forms in {
     for f in forms.split():
         STRONG.setdefault(f, inf)
         if f.startswith('ge') and len(f) > 6 and f[2:] not in ('legen', 'wogen'): STRONG.setdefault(f[2:], inf)  # (aus)ge|sprochen
+for inf, forms in {  # erst nach den Verben oben, damit deren Formen Vorrang behalten
+    'bieten': 'bot boten bietet geboten', 'lassen': 'ließ ließen läßt lässt', 'laufen': 'lief liefen läuft', 'schlafen': 'schlief schliefen schläft', 'treffen': 'traf trafen trifft getroffen',
+    'nennen': 'nannte nannten nennt genannt', 'kennen': 'kannte kannten kennt gekannt', 'wenden': 'wandte wandten gewandt', 'fahren': 'fuhr',
+    'zwingen': 'zwang zwangen gezwungen', 'dringen': 'drang drangen gedrungen', 'gelingen': 'gelang gelungen', 'beginnen': 'begann begannen beginnt', 'weisen': 'wies wiesen gewiesen',
+}.items():
+    for f in forms.split():
+        STRONG.setdefault(f, inf)
+        if f.startswith('ge') and len(f) > 7 and inf not in ('gelingen',): STRONG.setdefault(f[2:], inf)
+STRONG.update({'bot': 'bieten', 'boten': 'bieten', 'biet': 'bieten', 'bietet': 'bieten'})  # nicht „gebieten“
+HEAR = {'8085', '8086', '238'}  # nur bei diesen Lemmata ist „gehört“ von „hören“; sonst „gehören“ (לוֹ, הָיָה)
+KEEPW = re.compile(r'^(vergess|bekannt|unbekannt|beiß|beschieden)')
 STRONG.update({'geb': 'geben', 'gebe': 'geben', 'gebet': 'geben', 'sprech': 'sprechen'})
 GEKEEP = {'gerecht', 'gesamt', 'gelinde', 'gemach', 'getreu', 'gewiß', 'genug'}
 SUF = ['test', 'ten', 'tet', 'est', 'te', 'et', 'en', 'em', 'er', 'es', 'st', 'e', 'n', 's', 't']
@@ -81,13 +92,23 @@ def stem(w):  # Endungen abschneiden, bis nichts mehr passt (segnete -> segne ->
         x = next((x for x in SUF if w.endswith(x) and len(w) - len(x) >= 3), None)
         if not x: return w
         w = w[:-len(x)]
-def base(w):
-    r = base0(w)
+def base(w, pos='', lem=''):
+    if w.lower() in ('gehört', 'gehöret', 'gehörte', 'gehörten'): return 'hören' if lem in HEAR and w.lower() in ('gehört', 'gehöret') else 'gehören'
+    r = base0(w.lower() if pos == 'V' and prefixed(w.lower()) else w)  # Verb am Satzanfang („Vernimm“)
     return w if r == w.lower() else r
+PREF = re.compile(r'^(ver|zer|ent|er|be)(\w{3,})$')
+def prefixed(w):  # untrennbare Vorsilbe vor einer starken Form: vernahm, vernommen -> vernehmen; erhob -> erheben
+    m = PREF.match(w)
+    if not m or w in STRONG or KEEPW.match(w): return None
+    inf = STRONG.get(m.group(2))
+    return m.group(1) + inf if inf and inf not in ('sein', 'werden', 'hören', 'haben') and m.group(2) != inf else None
 def base0(w):  # Wortform -> Grundform (Infinitiv starker Verben, Partizip ohne ge-, Zunz-Schreibung)
     lower = w == w.lower()
     w = w.lower().replace('erwied', 'erwid')
     if w in STRONG: return STRONG[w]
+    if lower:
+        x = prefixed(w) or next((y for e in ('est', 'st', 'et', 't', 'e') if w.endswith(e) for y in [prefixed(w[:-len(e)])] if y), None)
+        if x: return x
     for x in ('est', 'st', 'et', 't', 'e'):  # sprichst, sprachet, gabst
         if w.endswith(x) and w[:-len(x)] in STRONG and len(w) - len(x) >= 3: return STRONG[w[:-len(x)]]
     m = re.match(r'^(%s)ge(\w{4,})$' % '|'.join(sorted(PART, key=len, reverse=True)), w)  # angehoben, aufgerichtet
@@ -96,7 +117,7 @@ def base0(w):  # Wortform -> Grundform (Infinitiv starker Verben, Partizip ohne 
     if lower and w.startswith('ge') and len(w) >= 6 and w.endswith('t') and w not in GEKEEP and not w.startswith(('gegen', 'geh')):
         return w[2:]  # geantwortet -> antwortet, gezeugt -> zeugt, geredet -> redet
     return w
-def content(form, pos='V'):  # Inhaltswörter einer Wiedergabe in Grundform, trennbare Vorsilbe wieder vorn („hub an“ -> anheben)
+def content(form, pos='V', lem=''):  # Inhaltswörter einer Wiedergabe in Grundform, trennbare Vorsilbe wieder vorn („hub an“ -> anheben)
     if pos not in 'VNA':  # Pronomen, Präpositionen, Partikeln: die Wörter selbst („zu ihm“ -> zu, „ich bin“ -> ich)
         lw = [w.lower() for w in form.split()]
         return ([l for l in lw if l in PRON] if pos == 'P' else []) or [l for l in lw if l not in STOPW] or [l for l in lw if l not in PRON and l not in AUX] or lw
@@ -104,9 +125,9 @@ def content(form, pos='V'):  # Inhaltswörter einer Wiedergabe in Grundform, tre
     lw = [w.lower() for w in ws]
     part = None
     if len(lw) > 1 and lw[-1] in PART: part = lw[-1]; ws, lw = ws[:-1], lw[:-1]
-    out = [base(w) for w, l in zip(ws, lw) if l not in STOPW and l not in AUX]
-    if not out: out = [base(w) for w, l in zip(ws, lw) if l not in STOPW]
-    if not out: out = [base(w) for w, l in zip(ws, lw) if l not in JUNK and l not in PRON]
+    out = [base(w, pos, lem) for w, l in zip(ws, lw) if l not in STOPW and l not in AUX]
+    if not out: out = [base(w, pos, lem) for w, l in zip(ws, lw) if l not in STOPW]
+    if not out: out = [base(w, pos, lem) for w, l in zip(ws, lw) if l not in JUNK and l not in PRON]
     if not out: out = [w.lower() for w in ws]  # Pronomen, Partikeln: die Form selbst
     if part and out: out[0] = part + out[0]
     return out
@@ -205,7 +226,7 @@ def build(IL_SEL):  # zwei Durchläufe (Eigennamen sammeln, dann zählen) über 
                     if form in NAMESET and 'Np' not in ws[i - 1][1]:
                         continue  # Eigenname bei einem Nicht-Namen: Zuordnungsfehler
                     pos = mcode(*ws[i - 1])[1]
-                    cw = content(form, pos)
+                    cw = content(form, pos, lems[i - 1])
                     if not cw or (pos in 'VN' and all(w in JUNK for w in form.lower().split())):
                         continue  # nur Partikeln („Und“)
                     key = ' '.join(stem(w) for w in cw)

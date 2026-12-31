@@ -488,6 +488,7 @@ S	נִתְגָּרְשָׁה	גרש	HVtp3fs	גרש	HVDp3fs	7
 S	רָצָה	רוץ	HVqrfsa	רצה	HVqp3ms	7
 E	קְנָסָא	קנס	ANcmsd	קנסא	ANcmsd	7
 E	לִגְמָרֵי	ל/גמר	AR/Ncmsa	לגמרי	AD	7
+E	הִתְנָה	תני	HVhp3fs	תנה	HVhp3ms	7
 S	שֶׁנִּטְמָא	טמא	HNcmsa	ש/טמא	HTr/VNp3ms	7
 S	נִתְקַיֵּים	קום	HVtp3ms	קיים	HVDp3ms	7
 G	מַטְבִּילִין	טבל	HNcmpa	טבל	HVhrmpa	7
@@ -820,6 +821,7 @@ S	אַקְרָא	על/קרא	AR/Ncmsd	אקרא	ANcmsd	2
 E	לְמֵילַף	ל/מלף	HR/Vpp3ms	ל/ילף	AR/Vqc	2
 S	עוֹלֵי	עלי	HVqrmsa	עלה	HVqrmpc	2
 S	אֹהָלִים	אהל	HNcmpa	אוהל	HNcmpa	2
+E	תְּנָה	תני	AVqp3ms	נתן	HVqv2ms/Sh	2
 G	דִּיבּוּר	דיבור	HNcmsa	דבור	HNcmsa	2
 S	וְ״לֹא	ו/לוא	HC/Ncmsc	ו/לא	HC/Tn	2
 G	חַג	חג	HNcmsc	חג	HNcmsa	2
@@ -1024,6 +1026,7 @@ G	נִתְכַּוֵּון	כון	HNcmsa	כון	HVtp3ms	1
 S	אֲרָיוֹת	ארי	HNcmpa	אריה	HNcmpa	1
 S	כְּשֵׁירָה	כשר	HNcmsa	כשר	HAafsa	1
 G	דּוֹרֵשׁ	דרש	HNcmsa	דרש	HVqrmsa	1
+E	הִתְנָה	תני	HNcmsa	תנה	HVhp3ms	1
 S	עֲרָבָה	ערב	HAafsa	ערבה	HNcfsa	1
 G	נִכְתַּב	כתב	HVNrmsa	כתב	HVNp3ms	1
 S	יֹאכְלוּ	אכל	HVNi3mp	אכל	HVqi3mp	1

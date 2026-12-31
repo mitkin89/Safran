@@ -3,6 +3,8 @@
 ### Unreleased
 
 - **Map, three theme sheets:** the kings of Canaan (Joshua 12 and the Amarna letters), where Jews lived outside Judea at the time of the Maccabees, and what Herod built. The place card now gives the name in the Amarna letters.
+- **Word card, German renderings:** the base forms in the statistics were partly wrong: “gehört” (heard) under שמע was counted as “gehören” (to belong), and strong verbs appeared as “vernahmen”, “triffen” or “läßen”. They are now grouped as “hören”, “vernehmen”, “treffen”, “lassen”.
+- **Talmud word card:** תְּנָה “give!” belongs to נתן, no longer to Aramaic תני “to teach”; הִתְנָה “he stipulated” is now everywhere Hif‘il of תנה.
 - **Map, two more theme sheets:** Pharaohs in Canaan (Seti I, Ramesses II, Merneptah; Exodus 13:17) and the wars between Egypt and Syria (Daniel 11).
 - **Map, from the Maccabees to Bar Kokhba:** fourteen new stages show who ruled where, from 200 BCE to 220 CE, with the timeline and when reading Maccabees and Josephus. Two new theme sheets: the battles of the Maccabees and the war against Rome.
 - **Map, Maccabees:** the map now shows the places of the chapter when reading 1 and 2 Maccabees.
