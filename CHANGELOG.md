@@ -2,8 +2,9 @@
 
 ### Unreleased
 
+- **Map, period switches:** they only show or hide places. A place that is shown always lists everything there is about it, from all periods.
 - **Map, Amarna letters:** a place known from the letters now names them right under its title, with links to the Context of Scripture and TUAT, or says that neither translates one.
-- **Map, one place, one card:** places that Josephus, the Books of Maccabees or the rabbis call by another name are now joined to the biblical place: Scythopolis with Beth-shean, Hierichous with Jericho, Ioppe with Jaffa and some sixty more. If the period filter hides references, the card says how many and shows them on a tap.
+- **Map, one place, one card:** places that Josephus, the Books of Maccabees or the rabbis call by another name are now joined to the biblical place: Scythopolis with Beth-shean, Hierichous with Jericho, Ioppe with Jaffa and some sixty more.
 - **Map, place card:** a place now names the events of the theme sheets that happened there, such as the battle of Kadesh. For “Pharaohs in Canaan” each event links to the encyclopedias, the ancient texts and Urim.
 - **Phone:** the entries under “More” and “View” now have small, quiet icons.
 - **Phone:** the text under the map can be made taller or shorter by dragging the grip between them; all the way down folds it away.

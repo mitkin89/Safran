@@ -471,11 +471,11 @@ window.LibraryMap = (() => {
         `<div class="chips">${list.map(chip).join('')}</div>` + mapListFinds(list);
       return;
     }
-    const p = BM.places[MP.sel], n = MPER.size === 4 ? p[4].length : p[4].filter(mapPerOk).length;
+    const p = BM.places[MP.sel], n = p[4].length; // immer alle Stellen: die Epochenschalter blenden nur Orte ein und aus
     const me = MP.lay.find(o => o.i === MP.sel), nb = me ? MP.lay.filter(o => !o.bub && o.i !== MP.sel && Math.hypot(o.x - me.x, o.y - me.y) < 26 * (window.devicePixelRatio || 1)).slice(0, 8) : [];
     const picked = !!MP.over?.siteTexts?.[MP.sel]?.length; // aus dem ANET-/Inschriften-Reiter geöffnet: dort sind die Funde der Grund des Besuchs und bleiben oben
     MP.pacts = window.__placeActs ? window.__placeActs(MP.sel) : [];
-    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')) + (n < p[4].length ? ` · <span class="chip" data-peralle="1" title="${host.esc(t('Der Epochenfilter der Karte blendet sie aus'))}">${host.esc(t('+ {} aus anderen Epochen', p[4].length - n))}</span>` : ''), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
+    el.innerHTML = `<h4>${mapName(MP.sel)}</h4>${MP.pacts.length ? `<div class="sub pacts">${MP.pacts.map((a, n) => `<span class="chip" data-pa="${n}" title="${host.esc(a.title)}">${host.esc(a.label)}</span>`).join(' ')}</div>` : ''}${mapForeign(MP.sel) && p[4].length ? `<div class="sub">${host.esc(t('Stellen zum Ort in der Nähe'))}: ${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''}</div>` : ''}<div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       ((window.KARTEN_AMARNA || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In den Briefen von Amarna'))}: ${host.esc(window.KARTEN_AMARNA[`${p[0]}|${p[2]}`])}${amarnaBriefe(MP.sel)}</div>` : '') +
       ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
@@ -488,7 +488,7 @@ window.LibraryMap = (() => {
   const mapRowLinks = (b, l, max) => l.slice(0, max).map(e => mapRefLink(b, e[1], e[2], e[3])).join(' ') + (l.length > max ? ` <a class="more">${host.esc(I18N.t('alle zeigen'))} (+${l.length - max})</a>` : '');
   function mapRefs(p, here) {
     const t = I18N.t.bind(I18N), tree = new Map(), wk = new Set();
-    p[4].forEach(e => { if (!mapPerOk(e)) return; let q = mapPerOf(e); if (q === 'O') q = 'S'; const c = mapCorp(e[0]); let P = tree.get(q); if (!P) tree.set(q, P = new Map()); let C = P.get(c); if (!C) P.set(c, C = new Map()); let W = C.get(e[0]); if (!W) C.set(e[0], W = []); W.push(e); wk.add(e[0]); });
+    p[4].forEach(e => { let q = mapPerOf(e); if (q === 'O') q = 'S'; const c = mapCorp(e[0]); let P = tree.get(q); if (!P) tree.set(q, P = new Map()); let C = P.get(c); if (!C) P.set(c, C = new Map()); let W = C.get(e[0]); if (!W) C.set(e[0], W = []); W.push(e); wk.add(e[0]); });
     MP.refs = tree;
     const isH = b => BM.books[b] === here, cnt = C => [...C.values()].reduce((s, l) => s + l.length, 0);
     const rows = (q, C) => [...C].sort((a, b) => isH(b[0]) - isH(a[0]) || (BM.alma && BM.alma.has(a[0]) && BM.alma.has(b[0]) ? BM.books[a[0]].localeCompare(BM.books[b[0]]) : a[0] - b[0]))
@@ -510,7 +510,7 @@ window.LibraryMap = (() => {
   const mapPlain = s => String(s || '').normalize('NFD').replace(/[֑-ׇ]/g, '');
   function mapEvents(i, onReady) {
     const p = BM.places[i]; if (typeof host.olOwnCache === 'undefined') return '';
-    const byBook = new Map(); p[4].forEach(e => { if (!mapPerOk(e) || mapCorp(e[0]) !== 'Tanach') return; (byBook.get(e[0]) || byBook.set(e[0], []).get(e[0])).push(e[1] * 10000 + e[2]); });
+    const byBook = new Map(); p[4].forEach(e => { if (mapCorp(e[0]) !== 'Tanach') return; (byBook.get(e[0]) || byBook.set(e[0], []).get(e[0])).push(e[1] * 10000 + e[2]); });
     if (!byBook.size) return '';
     let waiting = false; const L = I18N.lang, T = (o, k) => (L !== 'he' && (o[k + '_' + L] || o[k + '_en'])) || o[k] || '';
     const en = String(p[0]).split(/[ (]/)[0].toLowerCase(), he = mapPlain(p[5]).split(/[ ,(]/)[0];
@@ -1129,7 +1129,7 @@ window.LibraryMap = (() => {
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button, #mapEb button[data-p]').forEach(b => { b.setAttribute('aria-pressed', String(MPER.has(b.dataset.p))); b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });
     perPaint();
-    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (MPER.has(k)) { if (MPER.size > 1) MPER.delete(k); } else MPER.add(k); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } if (MP.sel >= 0 && !mapPlaceOk(BM.places[MP.sel])) MP.sel = -1; mapDraw(); mapInfo(); }); // die Epochen filtern auch die Orte des Kapitels; „alle Orte“ bleibt ein eigener Schalter
+    for (const box of ['#mapPer', '#mapEb']) host.$(box).addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b) return; const k = b.dataset.p; if (MPER.has(k)) { if (MPER.size > 1) MPER.delete(k); } else MPER.add(k); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } mapDraw(); mapInfo(); }); // die Epochen filtern auch die Orte des Kapitels; „alle Orte“ bleibt ein eigener Schalter
     try { host.$('#mapRegen').checked = localStorage.getItem('mapRegen') === '1'; } catch { /* egal */ } host.$('#mapRegen').onchange = e => { try { localStorage.setItem('mapRegen', e.target.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); };
     host.$('#mapGebW').onchange = e => gebSetz(e.target.value);
     ['mapTowns', 'mapRoads', 'mapGeb'].forEach(id => { const el = host.$('#' + id); try { el.checked = localStorage.getItem(id) !== '0'; } catch { el.checked = true; } el.onchange = () => { try { localStorage.setItem(id, el.checked ? '1' : '0'); } catch { /* egal */ } mapDraw(); }; });
@@ -1210,7 +1210,6 @@ window.LibraryMap = (() => {
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
       const gw = e.target.closest('[data-gebw]'); if (gw) { gebSetz(gw.dataset.gebw); return; }
-      if (e.target.closest('[data-peralle]')) { MPORD.forEach(k => MPER.add(k)); perPaint(); try { localStorage.setItem('mapPer', JSON.stringify([...MPER])); } catch { /* egal */ } mapDraw(); mapInfo(); return; }
       const me = e.target.closest('[data-mehr]'); if (me) { blattMehrAuf(me.dataset.mehr); return; }
       const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
