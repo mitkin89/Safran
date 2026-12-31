@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, the exodus after Kitchen:** three new routes, from Rameses to Sinai, on to Kadesh and to the plains of Moab. The timeline shows them first; Ritmeyer's two routes stay as alternatives.
 - **Map, three more theme sheets:** who fought with Ahab against Assyria at Qarqar, how Assyria drew closer (campaigns of 853, 841, 796, 734 and 733–732), and where the returnees came from (Ezra 2). The place card now gives the name in Assyrian inscriptions.
 - **Map and timeline in the whole tab:** the large map now leaves the tab bar free, and the timeline has a ⛶ button that spreads it over the reading tab. Both belong to their tab: switch away and back, and they stand where you left them. 🗺 or ⏳ on the tab shows where they are.
 - **Map, from Jeroboam II to the Persians:** five new stages: Israel and Judah under Jeroboam II, Israel after 732, the land after the fall of Samaria, Judah after Sennacherib, and Yehud under the Persians. They follow the timeline, can be chosen under ☰ Layers and are offered while reading. Two new theme sheets: what Tiglath-pileser took from Israel (2 Kgs 15:29) and who built the wall of Jerusalem (Neh 3).

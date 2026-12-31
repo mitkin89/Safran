@@ -112,7 +112,7 @@ test('Gelehrte: Bachers Kapitel, Lehrer und Schüler, Generationen und Rückweg 
   for (const b of Object.values(V.bk)) for (const x of Object.values(b)) assert.ok(ids.has(x) || V.gen[x.replace('gen-', '')] != null, x);
 });
 test('Karte: Orte und Wege der Zeitleiste gibt es wirklich, Fundorte nur bei Funden', () => {
-  const m = {}; for (const f of ['chronologie-karte.js', 'map/routes.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(m);
+  const m = {}; for (const f of ['chronologie-karte.js', 'map/routes.js', 'map/wege-kitchen.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(m);
   const all = new Map([...D.it, ...D.fu].map(x => [x[0], x])), wege = new Set(m.BROUTES.map(r => r.id));
   for (const [id, k] of Object.entries(m.CHRONOLOGIE_KARTE)) {
     assert.ok(all.has(id), id); assert.ok(k.o.length, id);

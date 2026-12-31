@@ -1,5 +1,5 @@
 // Zeitleiste auf der Karte: Orte und Wege zu Einträgen aus chronologie-data.js und chronologie-spaet.js (von Hand zugeordnet).
-// o: [[Lage, deutsch, englisch, hebräisch?, 'f' = Fundort]]; Lage = „Name|Länge“ aus map/places.js oder [Länge, Breite]; r: Nummern aus map/routes.js.
+// o: [[Lage, deutsch, englisch, hebräisch?, 'f' = Fundort]]; Lage = „Name|Länge“ aus map/places.js oder [Länge, Breite]; r: Nummern aus map/routes.js und map/wege-kitchen.js.
 // Ereignisse, die hier fehlen, nehmen den Ort aus der Zeitleiste selbst (it[11].p).
 window.CHRONOLOGIE_KARTE = (() => {
 const J = ['Jerusalem|35.234', 'Jerusalem', 'Jerusalem', 'ירושלים'], BA = ['Babylon|44.422', 'Babylon', 'Babylon', 'בבל'], NI = ['Nineveh|43.153', 'Ninive', 'Nineveh', 'נינוה'], KA = ['Calah|43.329', 'Kalach (Nimrud)', 'Calah (Nimrud)', 'כלח'],
@@ -15,7 +15,7 @@ return {
   'hasael-norden': { o: [RE, ME, [[35.328, 32.558], 'Jesreel', 'Jezreel', 'יזרעאל'], ['Hazor|35.569', 'Hazor', 'Hazor', 'חצור'], DA] }, adschrud: { o: [[[34.428, 30.186], 'Kuntillet Adschrud', 'Kuntillet Ajrud', 'כונתילת עג׳רוד']] },
   // Väter und Auszug
   awraham: { o: [['Haran|39.033', 'Charan', 'Haran', 'חרן'], SI, HE], r: ['003', '001', '005', '019'] }, jizchak: { o: [BS, ['Gerar|34.606', 'Gerar', 'Gerar', 'גרר']], r: ['025', '026'] }, jaakow: { o: [['Beer-lahai-roi|34.333', 'Beer Lachai Roi', 'Beer-lahai-roi', 'באר לחי ראי'], ['Haran|39.033', 'Charan', 'Haran', 'חרן']], r: ['027', '028', '029'] },
-  josef: { o: [HE, ['Dothan|35.24', 'Dotan', 'Dothan', 'דותן'], GO], r: ['031', '034'] }, 'jaakow-aegypten': { o: [BS, GO], r: ['035'] }, unterdrueckung: { o: [RA], r: ['039', '040'] }, 'auszug-e': { o: [RA], r: ['042', '043'] },
+  josef: { o: [HE, ['Dothan|35.24', 'Dotan', 'Dothan', 'דותן'], GO], r: ['031', '034'] }, 'jaakow-aegypten': { o: [BS, GO], r: ['035'] }, unterdrueckung: { o: [RA], r: ['039', '040'] }, 'auszug-e': { o: [RA, ['Succoth|32.099', 'Sukkot', 'Succoth', 'סוכות'], [[32.24, 30.585], 'Etam', 'Etham', 'אתם'], [[32.31, 30.69], 'Schilfmeer', 'Sea of Reeds', 'ים סוף'], ['Elim|32.916', 'Elim', 'Elim', 'אילם'], [[33.47, 28.81], 'Refidim', 'Rephidim', 'רפידים'], ['Mount Sinai|33.973', 'Sinai', 'Mount Sinai', 'הר סיני']], r: ['K1', 'K2', 'K3', '042', '043'] },
   nechemja: { o: [J] },
   jerowam2: { o: [SO, ['Dan|35.652', 'Dan', 'Dan', 'דן']] },
   einzug: { o: [['Jericho|35.445', 'Jericho', 'Jericho', 'יריחו']], r: ['054', '055', '056', '061', '064'] }, merenptah: { o: [TH] },
