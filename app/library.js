@@ -246,7 +246,7 @@
   // ---------- Tabs ----------
   const tabs = [];
   let tabIdx = -1;
-  const tabsUI = window.LibraryTabs.create({ leave: v => cmtLeave(v),
+  const tabsUI = window.LibraryTabs.create({ leave: v => { cmtLeave(v); dockLeave(v); }, enter: v => dockEnter(v),
     $, esc, isPane2: () => IS_PANE2,
     state: {
       tabs,
@@ -3662,6 +3662,7 @@
     getLinks: (v, section) => { const chap = linksUI.secChapOf(section); return chap == null ? [] : linksUI.LK.section(linksUI.secBook(v.group, section), chap); },
   });
 
+  var dockLeave = () => {}, dockEnter = () => {}; // Werkzeuge je Lesetab (siehe dockTabs)
   let cmtTimer = null, lastCmtKey = '', lastCmtView = null;
   function cmtLeave(v) {
     v.posAt = null;
@@ -3840,6 +3841,36 @@
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
+  // Jeder Lesetab merkt sich, welche Werkzeuge links und rechts offen waren; beim Zurückkommen steht genau das wieder da.
+  // Ein Tab, in dem noch nichts gewählt wurde, übernimmt das Offene (z. B. die Kommentare), aber nicht die Karte.
+  const dockShown=side=>Object.keys(PINS).filter(k=>panelSide(k)===side&&!$(PINS[k][0]).hidden&&!$(PINS[k][0]).dataset.embedded);
+  let dockRun=0;
+  dockLeave=v=>{
+    if(!v.group||v!==view||document.documentElement.dataset.tab!=='read')return;
+    if(v.dockWait){v.dock=v.dockWait;return;} // schon wieder weg, bevor alles zurück war
+    v.dock={};for(const [side,d]of [['right',dockTabs],['left',leftDockTabs]])v.dock[side]=dockShown(side).sort((a,b)=>(a===d.preferred)-(b===d.preferred)); // das vordere zuletzt
+  };
+  dockEnter=v=>{
+    const run=++dockRun,docks={right:dockTabs,left:leftDockTabs};
+    if(!v.dock){for(const side in docks)if(dockShown(side).includes('map'))docks[side].close();return;}
+    const want=v.dock,same=side=>dockShown(side).sort().join()===[...want[side]].sort().join(),t0=Date.now();
+    for(const side in docks)if(!want[side].length&&dockShown(side).length)docks[side].close();
+    if(same('right')&&same('left'))return;
+    v.dockWait=want;
+    const top=v.cmtAt?.top||0,end=e=>{if(e&&(e.metaKey||e.ctrlKey||e.target.closest?.('#tabbar')))return;clearInterval(iv);v.dockWait=null;for(const e of ['pointerdown','keydown'])document.removeEventListener(e,end,true);};
+    for(const e of ['pointerdown','keydown'])document.addEventListener(e,end,true); // wer selbst etwas wählt, behält es
+    const iv=setInterval(()=>{ // Karte, Verknüpfungen usw. gibt es erst, wenn der Abschnitt geladen ist
+      if(run!==dockRun||view!==v)return clearInterval(iv),end();
+      const late=Date.now()-t0>5000;if(!late&&!(v.loaded?.length&&v.sections?.length))return;
+      let open=false;
+      for(const side in docks){if(same(side))continue;const todo=want[side].filter(k=>!dockShown(side).includes(k));
+        for(const k of todo)if(!docks[side].activate(k,true))open=true;
+        if(!open&&todo.length&&want[side].includes('cmt'))cmtReturn(top);
+        if(!open&&!same(side)&&!todo.length)docks[side].activate(want[side].at(-1),true);
+        if(late&&open&&!dockShown(side).some(k=>want[side].includes(k)))docks[side].close();} // gibt es hier nicht mehr
+      if(!open||late)end();
+    },80);
+  };
   const verseTools=['cmt','all','textcrit','masora','link','anet','inscr','abarb'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   // Karte nach vorn holen (auch wenn sie offen, aber hinter einem anderen Reiter liegt), dann den Ort wählen

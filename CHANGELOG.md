@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **Map, Israel and Judah in the time of Ahab:** two new stages, about 885–852 and after Mesha’s revolt until 841, with Moab, Edom, Ammon, Aram, the Philistines and the Phoenician cities. They follow the timeline, can be chosen under ☰ Layers and are offered while reading 1 Kgs 16–22 and 2 Kgs 1, 3 and 8.
+- **Reading tabs:** every tab remembers which tools (map, commentaries, outline …) were open in it. A map opened in one tab no longer appears in the others.
 - **Map, areas without the timeline:** the tribal areas and the realm of David and Solomon can now be switched on under ☰ Layers, and the map offers them while reading Josh 13–19, 2 Sam 8 and 10, 1 Kgs 4–5. The borders on the coast now follow the shore.
 - **Map, the march on Jerusalem:** a new theme sheet follows Isa 10:28–32 village by village. Theme sheets can now also be opened from the map while reading their chapter (1 Kgs 4, Judg 1, 1 Kgs 14, Isa 10). Migron of Isa 10:28 now lies north of Michmash (Tell el-Askar), as the text requires.
 - **Timeline in the outline and on the map:** ⏳ with the date now stands beside the sections of the outline (dated words of the prophets, events, the beginning of each king and prophet; also in Josephus and 1 Maccabees) and beside every event listed for a place on the map. A click opens the timeline at that entry.
