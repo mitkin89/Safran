@@ -90,6 +90,7 @@ window.LibraryMap = (() => {
     'Tower of the Ovens': [35.2303, 31.7766], 'Tower of Hananel': [35.2360, 31.7803], 'Tower of the Hundred': [35.2364, 31.7804], 'Millo': [35.2362, 31.7752], 'Jebus': [35.2362, 31.7738], 'Lower Pool': [35.2348, 31.7692],
     'House of the Forest of Lebanon': [35.2363, 31.7764], 'Hall of the Throne': [35.2363, 31.7764], 'Hall of Pillars': [35.2363, 31.7764], 'Hall of Judgment': [35.2363, 31.7764] };
   BM.places.forEach(p => { const q = JERPOS[p[0]]; if (q && !p[7] && Math.abs(p[2] - 35.234) < 0.003 && p[3] > 31.776 && p[3] < 31.781) { p[2] = q[0]; p[3] = q[1]; p[8] = 1; } });
+  const kartenBuch = () => { const t = host.view?.group?.title || ''; return BM.books.includes(t) ? t : (window.LibraryWorks?.titlesFor(t) || []).find(x => BM.books.includes(x)) || t; }; // „Makkabäer I“ heißt in den Kartendaten „The Book of Maccabees I“
   const mapJosKey = () => { const s = host.view && host.view.sections && host.view.sections[host.view.idx], p = s && s.path; if (!p) return null; if (p[0] === 'Preface') return 0; const nums = p.filter(x => typeof x === 'number'); return nums.length >= 1 ? nums[0] + 1 : null; }; // Seitenabschnitt = Buch (Kapitel stehen darin)
   const MP = { img: null, ok: false, s: 1, tx: 0, ty: 0, cur: [], sel: -1, alt: -1, byChap: null, byBook: null, over: null, drag: null, lay: [], rul: null, grp: null, vsel: null, vnum: 0, hov: -1, rhov: null, sort: 'az', dense: false };
   try { if (localStorage.getItem('mapSort') === 'occ') MP.sort = 'occ'; } catch { /* egal */ }
@@ -125,7 +126,7 @@ window.LibraryMap = (() => {
   function mapChapPlaces() {
     if (MP.over) return MP.over.list;
     if (!BM || !host.view || !host.view.group) return [];
-    const bi = BM.books.indexOf(host.view.group.title); const jos = bi >= 0 && !!BM.j3 && BM.j3.has(bi), alm = bi >= 0 && !!BM.alma && BM.alma.has(bi), ch = alm ? mapSecKey() : jos ? mapJosKey() : host.auChapter(); if (bi < 0 || ch == null) return [];
+    const bi = BM.books.indexOf(kartenBuch()); const jos = bi >= 0 && !!BM.j3 && BM.j3.has(bi), alm = bi >= 0 && !!BM.alma && BM.alma.has(bi), ch = alm ? mapSecKey() : jos ? mapJosKey() : host.auChapter(); if (bi < 0 || ch == null) return [];
     if (!MP.byChap) { MP.byChap = new Map(); BM.places.forEach((p, i) => p[4].forEach(([b, c, v]) => { const k = b + '|' + c; let m = MP.byChap.get(k); if (!m) MP.byChap.set(k, m = new Map()); if (!m.has(i)) m.set(i, []); m.get(i).push(v); })); }
     if (jos) { // Josephus: alle Kapitel des Buches (bzw. Vorwort)
       const u = new Map(); MP.byChap.forEach((mm, k) => { const [b, c] = k.split('|').map(Number); if (b !== bi || (ch === 0 ? c !== 0 : Math.floor(c / 1000) !== ch)) return; mm.forEach((vs, i) => { if (!u.has(i)) u.set(i, []); u.get(i).push(...vs); }); });
@@ -429,7 +430,7 @@ window.LibraryMap = (() => {
   function mapRouteBox() {
     const R = MP.route, t = I18N.t.bind(I18N); let h = '';
     if (R) { const tot = R.lines.map(mapLen); h += `<div class="rt"><h4>${host.esc(mapRouteTitle(R))}${I18N.lang === 'de' ? '' : ''} <span class="chip" data-rt="">✕ ${host.esc(t('Route ausblenden'))}</span></h4><div class="sub">${mapRefLinkTxt(R.ref)} · ${R.lines.length} ${host.esc(t(R.lines.length > 1 ? 'Linien' : 'Linie'))} · ≈ ${Math.round(tot.reduce((a, b) => a + b, 0))} km (${host.esc(t('Luftlinie'))})</div>${wegListe(R)}${wegQuelle(R)}</div>`; }
-    const bh = host.view?.group ? (window.KARTEN_BLAETTER || []).filter(b => [b.ref, ...(b.auch || [])].some(r => r.startsWith(`${host.view.group.title} ${host.auChapter()}:`))) : []; const gh = gebHier(); if (bh.length || gh.length) h += `<div class="sub blatt">${gh.map(x => `<button type="button" class="blB" data-gebw="${x.id}">▦ ${host.esc(gebSpr(x.name))}</button>`).join('')}${bh.map(b => `<button type="button" class="blB" data-blauf="${b.id}">🗂 ${host.esc(gebSpr(b.n))}</button>`).join('')}</div>`;
+    const bh = host.view?.group ? (window.KARTEN_BLAETTER || []).filter(b => [b.ref, ...(b.auch || [])].some(r => r.startsWith(`${kartenBuch()} ${kapHier()}:`))) : []; const gh = gebHier(); if (bh.length || gh.length) h += `<div class="sub blatt">${gh.map(x => `<button type="button" class="blB" data-gebw="${x.id}">▦ ${host.esc(gebSpr(x.name))}</button>`).join('')}${bh.map(b => `<button type="button" class="blB" data-blauf="${b.id}">🗂 ${host.esc(gebSpr(b.n))}</button>`).join('')}</div>`;
     const here = mapRoutesHere().filter(r => !R || r.id !== R.id);
     if (here.length) h += `<div class="sub">${host.esc(t('Routen in diesem Kapitel'))}: ${here.map(r => `<span class="chip" data-rt="${host.esc(r.id)}">🧭 ${host.esc(mapRouteTitle(r))}</span>`).join(' ')}</div>`;
     return h;
@@ -903,7 +904,7 @@ window.LibraryMap = (() => {
   }
   function zeitRoll() { const l = host.$('#mapZeit .mzListe'), x = l?.querySelector('.on'); if (x && l.clientHeight) l.scrollTop += x.getBoundingClientRect().top - l.getBoundingClientRect().top - l.clientHeight * 0.4; }
   // Reiche und Gebiete zur Zeit des gewählten Ereignisses (map/gebiete.js): Kernland mit fester Linie, alles andere gestrichelt, weil die Ränder ungefähr sind
-  const GEB = { k: ['#1d4ed8', 0.34, 'Kernland'], s: ['#1d4ed8', 0.25, 'unter Statthaltern'], t: ['#6d3fd0', 0.24, 'tributpflichtig'], f: ['#0b7a5c', 0.28, 'befreundet'], u: ['#b3263e', 0.26, 'besiegt, aber selbständig'], n: ['#57534e', 0.24, 'selbständig'], p: ['#b3263e', 0.24, 'assyrische Provinz'], q: ['#a16207', 0.24, 'Nachbarn im Perserreich'] };
+  const GEB = { k: ['#1d4ed8', 0.34, 'Kernland'], s: ['#1d4ed8', 0.25, 'unter Statthaltern'], t: ['#6d3fd0', 0.24, 'tributpflichtig'], f: ['#0b7a5c', 0.28, 'befreundet'], u: ['#b3263e', 0.26, 'besiegt, aber selbständig'], n: ['#57534e', 0.24, 'selbständig'], p: ['#b3263e', 0.24, 'assyrische Provinz'], q: ['#a16207', 0.24, 'Nachbarn im Perserreich'], w: ['#0b7a5c', 0.28, 'neu dazugekommen'], o: ['#a16207', 0.22, 'Seleukidenreich'], r: ['#b3263e', 0.22, 'unter römischer Verwaltung'], c: ['#57534e', 0.22, 'freie griechische Städte'] };
   const gebFarbe = x => x.a === 'z' ? [BLF[x.c], x.e ? 0.42 : 0.26, !x.e, 1.6] : [x.c == null ? GEB[x.a][0] : BLF[x.c], GEB[x.a][1], x.a === 'k', x.a === 'k' ? 2.2 : 1.3]; // 'z' = Zuteilung an einen Stamm, eigene Farbe je Stamm; e = Stück im Gebiet eines anderen
   const gebStand = () => { const s = MP.over?.zeit && ZT.list?.[ZT.k]; return s ? (window.GEBIETE || []).find(x => x.auch.includes(s.id) || s.jahr <= x.von && s.jahr > x.bis) : !MP.over?.zeit && MP.geb && (window.GEBIETE || []).find(x => x.id === MP.geb) || null; }; // mit Zeitleiste nach dem Jahr, sonst nach der Auswahl unter „Ebenen“ (MP.geb)
   const gebOffen = () => !MP.over?.zeit || host.$('#mapGeb').checked, gebAn = () => gebOffen() ? gebStand() : null, gebSpr = a => a[I18N.lang === 'de' ? 0 : I18N.lang === 'he' && a[2] ? 2 : 1];
@@ -930,7 +931,8 @@ window.LibraryMap = (() => {
     const s = host.$('#mapGebW'), z = !!MP.over?.zeit; host.$('#mapGebL').hidden = !z; host.$('#mapGebWL').hidden = z; if (s.dataset.l !== I18N.lang) { s.dataset.l = I18N.lang; s.innerHTML = `<option value="">${host.esc(I18N.t('aus'))}</option>` + (window.GEBIETE || []).map(x => `<option value="${x.id}">${host.esc(gebSpr(x.name))}</option>`).join(''); } s.value = MP.geb || '';
   }
   function gebSetz(id) { MP.geb = id || null; mapInfo(); if (MP.geb) gebGanz(); else mapDraw(); }
-  const gebHier = () => { const b = host.view?.group?.title, c = host.auChapter(); return (window.GEBIETE || []).filter(x => x.lesen[b]?.includes(c) && x.id !== MP.geb); }; // beim Lesen angeboten
+  const kapHier = () => /^The (Antiquities|War) of the Jews$/.test(host.view?.group?.title || '') ? mapJosKey() : host.auChapter(); // bei Josephus zählt das Buch
+  const gebHier = () => { const b = kartenBuch(), c = kapHier(); return (window.GEBIETE || []).filter(x => x.lesen[b]?.includes(c) && x.id !== MP.geb); }; // beim Lesen angeboten
   function gebGanz() { const G = gebStand(); if (!G) return; mapFitPts(G.g.flatMap(x => x.p).map(p => mapXY(...p)), MAPZ); mapClamp(); MP.fit = null; mapDraw(); }
   // Themenblätter (map/blaetter.js): Listen aus dem Text wie die Gaue Schlomos, je Gruppe eine Farbe
   const BLF = ['#c2410c', '#1d4ed8', '#15803d', '#a21caf', '#b91c1c', '#0e7490', '#a16207', '#4338ca', '#0f766e', '#be185d', '#4d7c0f', '#6b21a8'];

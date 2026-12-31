@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- **Map, from the Maccabees to Bar Kokhba:** fourteen new stages show who ruled where, from 200 BCE to 220 CE, with the timeline and when reading Maccabees and Josephus. Two new theme sheets: the battles of the Maccabees and the war against Rome.
+- **Map, Maccabees:** the map now shows the places of the chapter when reading 1 and 2 Maccabees.
 - **Map, 2 Kings 15:29:** the sheet now shows the campaigns of 733 and 732 separately, to Galilee, Gilead and Damascus.
 - **Map, the exodus after Kitchen:** three new routes, from Rameses to Sinai, on to Kadesh and to the plains of Moab. The timeline shows them first; Ritmeyer's two routes stay as alternatives.
 - **Map and timeline in the whole tab:** the large map now leaves the tab bar free, and the timeline has a ⛶ button that spreads it over the reading tab. Both belong to their tab: switch away and back, and they stand where you left them. 🗺 or ⏳ on the tab shows where they are. This also holds for tabs without a book, where a place was looked up straight away.
