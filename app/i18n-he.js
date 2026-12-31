@@ -804,6 +804,8 @@ window.I18N_HE = {
 "Link kopiert": "הקישור הועתק",
 "Zurück ins Fenster (Esc)": "חזרה לחלון (Esc)",
 "Im ganzen Tab zeigen – beim Tabwechsel bleibt sie stehen": "הצגה בכל הלשונית – נשארת גם במעבר בין לשוניות",
+"Ereignisse auf der Karte": "אירועים על המפה",
+"Stelle mit Urim öffnen": "פתיחת המקום עם אורים",
 "Quellen der Karte": "מקורות המפה",
 "In der Zeitleiste suchen": "חיפוש בציר הזמן",
 "Name, Ereignis oder Jahr …": "שם, אירוע או שנה …",

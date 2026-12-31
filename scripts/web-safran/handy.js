@@ -22,7 +22,11 @@ const TXT = {
   en: ['Englisch', 'English', 'אנגלית'], he: ['Hebräisch', 'Hebrew', 'עברית'], de: ['Deutsch', 'German', 'גרמנית'],
 };
 const lang = () => (window.I18N && window.I18N.lang) || 'de', t = k => TXT[k][{ de: 0, en: 1, he: 2 }[lang()] ?? 1];
-const I = { read: '<path d="M12 6.5C10 5 7 4.5 3.5 4.5v14c3.5 0 6.5.5 8.5 2 2-1.5 5-2 8.5-2v-14c-3.5 0-6.5.5-8.5 2z"/><path d="M12 6.500v14"/>', books: '<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.5 5l3.4-.8 3 15.2-3.4.8z" transform="translate(-1.5 0)"/>', search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.500L21 21"/>', dict: '<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h12M9 12l3-6 3 6M10 10h4"/>', more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>', left: '<path d="M15 5l-7 7 7 7"/>', right: '<path d="M9 5l7 7-7 7"/>' };
+const I = { read: '<path d="M12 6.5C10 5 7 4.5 3.5 4.5v14c3.5 0 6.5.5 8.5 2 2-1.5 5-2 8.5-2v-14c-3.5 0-6.5.5-8.5 2z"/><path d="M12 6.500v14"/>', books: '<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.5 5l3.4-.8 3 15.2-3.4.8z" transform="translate(-1.5 0)"/>', search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.500L21 21"/>', dict: '<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h12M9 12l3-6 3 6M10 10h4"/>', more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>', left: '<path d="M15 5l-7 7 7 7"/>', right: '<path d="M9 5l7 7-7 7"/>',
+  // Zeilen in „Mehr“ und „Ansicht“: Schlüssel = data-a der Zeile
+  notes: '<path d="M4 20l1-4L16.500 4.500l3 3L8 19z"/><path d="M14 7l3 3"/>', zeit: '<path d="M7 3.500h10M7 20.500h10M8 3.500c0 5 8 5.500 8 8.500s-8 3.500-8 8.500M16 3.500c0 5-8 5.500-8 8.500s8 3.500 8 8.500"/>', map: '<path d="M3.500 6.500l5.500-2 6 2 5.500-2v13l-5.500 2-6-2-5.500 2zM9 4.500v13M15 6.500v13"/>',
+  sheet: '<path d="M13.500 3.500H6v17h12V8zM13.500 3.500V8H18M12 11v6M9 14h6"/>', exp: '<path d="M12 14.500V3.500M8 7l4-3.500L16 7M4.500 14v6.500h15V14"/>', own: '<path d="M13.500 3.500H6v17h12V8zM13.500 3.500V8H18M9 12h6M9 15.500h6"/>', get: '<path d="M12 3.500v11M8 11l4 3.500 4-3.500M4.500 14v6.500h15V14"/>',
+  tour: '<circle cx="12" cy="12" r="8.500"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>', about: '<circle cx="12" cy="12" r="8.500"/><path d="M12 11v5.500M12 7.500v.1"/>', ver: '<path d="M4 5h7v14H4zM13 5h7v14h-7z"/>', disp: '<path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/>' };
 const svg = k => `<svg class="hI" viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`, el = (tag, id, html) => { const e = document.createElement(tag); e.id = id; e.innerHTML = html; document.body.append(e); return e; };
 const click = s => { const e = $(s); if (e) e.click(); return !!e; }, tab = () => root.dataset.tab || 'read', listOpen = () => { const l = $('.layout'); return !!l && !l.classList.contains('collapsed'); }, list = v => { if (listOpen() !== v) click('#togglePanel'); };
 // Lesetext offen? (nicht: neuer Tab, Suchergebnis im Springen-Feld)
@@ -102,7 +106,7 @@ function go(ref) { const j = $('#jump'); if ($('#rMain').hidden) { const n = $('
   let n = 0; const w = setInterval(() => { if (j.classList.contains('bad')) { clearInterval(w); say(t('noRef').replace('{}', ref)); } else if (++n > 24) clearInterval(w); }, 250); } // das rote Feld sieht man am Handy nicht
 
 // ---------- Blatt: Stelle, Aa, Mehr ----------
-const row = (act, label, note = '') => `<button type="button" class="hZeile" data-a="${act}"><span>${esc(label)}</span>${note ? `<small>${esc(note)}</small>` : ''}</button>`;
+const row = (act, label, note = '') => `<button type="button" class="hZeile" data-a="${act}">${I[act] ? svg(act) : ''}<span>${esc(label)}</span>${note ? `<small>${esc(note)}</small>` : ''}</button>`;
 let acts = {};
 function openSheet(title, html, a) { acts = a; sheet.innerHTML = `<h3><span>${esc(title)}</span><button type="button" data-a="zu" aria-label="${t('close')}">✕</button></h3>${html}`; sheet.setAttribute('aria-label', title); sheet.classList.add('auf'); sheet.scrollTop = 0; sync(); }
 const shut = () => { sheet.classList.remove('auf'); sync(); };

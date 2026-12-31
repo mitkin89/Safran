@@ -1567,6 +1567,8 @@
 "Zurück ins Fenster (Esc)": "Back to window (Esc)",
 "Im ganzen Tab zeigen – beim Tabwechsel bleibt sie stehen": "Show in the whole tab – it stays when you switch tabs",
 "Orte": "Places",
+"Ereignisse auf der Karte": "Events on the map",
+"Stelle mit Urim öffnen": "Open the passage with Urim",
 "Quellen der Karte": "Map sources",
 "In der Zeitleiste suchen": "Search the timeline",
 "Name, Ereignis oder Jahr …": "Name, event or year …",

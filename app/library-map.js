@@ -165,7 +165,7 @@ window.LibraryMap = (() => {
   const LAY = { fold: false, at: -1, hzu: true, hat: '' }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; LAY.hzu = localStorage.getItem('mapFoldH') !== '0'; } catch { /* egal */ }
   // Am Handy ist der Text anfangs eingeklappt: Die Karte hat den Platz, bis man einen Ort, Weg, ein Themenblatt oder ⏳ wählt. layWas: das gerade Gewählte ('' = nichts)
   const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : '';
-  const layName = () => MP.sel >= 0 ? mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
+  const layName = () => MP.sel >= 0 ? MP.over?.names?.[MP.sel] || mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
     const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
@@ -476,7 +476,7 @@ window.LibraryMap = (() => {
       ((window.KARTEN_ASSYR || {})[`${p[0]}|${p[2]}`] ? `<div class="sub">${host.esc(t('In assyrischen Inschriften'))}: ${host.esc(window.KARTEN_ASSYR[`${p[0]}|${p[2]}`])}</div>` : '') +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
-      (picked ? mapOverTexts(MP.sel) : '') + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here) + (picked ? '' : mapPlaceTexts(MP.sel)) + mapMentions(MP.sel); // „Hier gefunden“ und „Hier erwähnt“ stehen zusammen ganz unten
+      (picked ? mapOverTexts(MP.sel) : '') + blattOrtInfo(MP.sel) + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here) + (picked ? '' : mapPlaceTexts(MP.sel)) + mapMentions(MP.sel); // „Hier gefunden“ und „Hier erwähnt“ stehen zusammen ganz unten
   }
   // Stellen eines Ortes: nach Epoche und Korpus gegliedert, einklappbar und mit Zählern; das gerade gelesene Werk steht vorn und ist offen
   const MCORP = [['Mischna', /^Mishnah |^Pirkei Avot$/], ['Tosefta', /^Tosefta /], ['Jerusalemer Talmud', /^Jerusalem Talmud /], ['Targumim', /Targum|^Onkelos /], ['Kleine Traktate', /^Tractate |^Avot DeRabbi Natan/], ['Apokryphen', /^Book of /], ['Midraschim', /Rabbah|Midrash|Mekhilta|Sifr|Pesikta|Tanchuma|Seder Olam|Pirkei DeRabbi/]];
@@ -568,7 +568,7 @@ window.LibraryMap = (() => {
     MP.sel = i; MP.alt = -1; mapLay();
     if (i >= 0 && !center) { const x = mapPx(BM.places[i])[0] * MP.s + MP.tx, m = 40 * (window.devicePixelRatio || 1); if (x < m) MP.tx += m - x; } // der eben erschienene Text soll den Ort nicht verdecken
     if (i >= 0 && center && mapInMap(BM.places[i])) { // auf den Ort und seine möglichen Lagen einpassen
-      const pl = BM.places[i], { w, h } = mapSize(), pts = [mapPx(pl), ...(pl[6] || []).slice(1).map(a => mapXY(a[1], a[2]))];
+      const pl = BM.places[i], { w, h } = mapSize(), pts = [mapPx(pl), ...(MP.over?.blatt ? [] : pl[6] || []).slice(1).map(a => mapXY(a[1], a[2]))];
       const x0 = Math.min(...pts.map(q => q[0])), x1 = Math.max(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), y1 = Math.max(...pts.map(q => q[1]));
       const pad = 110, sx = w / (x1 - x0 + 2 * pad / Math.max(MP.s, 0.5)), sy = h / (y1 - y0 + 2 * pad / Math.max(MP.s, 0.5));
       MP.s = pts.length > 1 ? Math.min(MP.jer && mapNearJer(pl[2], pl[3]) ? 300 : MAPZ, Math.max(Math.min(sx, sy), 1.5)) : Math.max(MP.s, 1.5); if (MP.jer && Math.abs(pl[2] - 35.234) < 0.03 && Math.abs(pl[3] - 31.774) < 0.03 && MP.s < 60) MP.s = 60; /* Jerusalem: so weit hinein, dass Gelände und Wilson-Karte erscheinen */ MP.tx = w / 2 - (x0 + x1) / 2 * MP.s; MP.ty = h / 2 - (y0 + y1) / 2 * MP.s;
@@ -1002,7 +1002,23 @@ window.LibraryMap = (() => {
   }
   function blattInfo(s) {
     const l = blaetter(s), B = blattAn(), e = host.esc; if (!l.length) return '';
-    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${mapText(gebSpr(B.t), s.jahr)}</p><ol>${B.g.map((x, k) => `<li style="--gc:${blFarbe(x, k)}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length && !B.kurz ? ' ' : ''}${B.kurz ? '' : x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}</span></li>`).join('')}</ol><p class="muted">${mapText(gebSpr(B.u), s.jahr)}</p><p class="rcred">${mapText(gebSpr(B.q))}</p>` : ''}</div>`;
+    return `<div class="blatt">${l.map(b => `<button type="button" class="blB${b === B ? ' on' : ''}" data-blatt="${b.id}" aria-pressed="${b === B}">🗂 ${e(gebSpr(b.n))}${b === B ? ' ✕' : ''}</button>`).join('')}${B ? `<p>${mapText(gebSpr(B.t), s.jahr)}</p><ol>${B.g.map((x, k) => `<li style="--gc:${blFarbe(x, k)}"><i>${x.z || ''}</i><span>${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${x.o.length && !B.kurz ? ' ' : ''}${B.kurz ? '' : x.o.map((o, n) => B.i[k][n] < 0 ? e(gebSpr(o.slice(1))) : `<span class="chip" data-i="${B.i[k][n]}">${e(gebSpr(o.slice(1)))}</span>`).join(' ')}${blattMehr(x)}</span></li>`).join('')}</ol><p class="muted">${mapText(gebSpr(B.u), s.jahr)}</p><p class="rcred">${mapText(gebSpr(B.q))}</p>` : ''}</div>`;
+  }
+  // Mehr zu einem Ereignis eines Themenblatts: Lexikonartikel, altorientalische Texte, Urim
+  function blattMehr(x) {
+    const e = host.esc, t = I18N.t.bind(I18N); if (!x.l) return '';
+    return `<span class="blM">${x.l.map(([w, a, h]) => w === 'cos' ? `<a data-mehr="cos|${e(a)}" title="${e(window.Xref?.label('cos:' + a) || '')}">🏛 COS ${e(a)}</a>` : w === 'urim' ? `<a data-mehr="urim|${e(a)}" title="${e(t('Stelle mit Urim öffnen'))}">Urim ${e(I18N.lang === 'de' && window.Refs?.deRef?.(a) || a)}</a>` : `<a data-mehr="${w}|${a}|${e(h)}" title="${w === 'j' ? 'Jüdisches Lexikon' : 'Encyclopaedia Judaica'}">📖 ${e(h)}</a>`).join(' ')}</span>`;
+  }
+  function blattMehrAuf(m) {
+    const [w, a, h] = m.split('|'); mapFull(false);
+    if (w === 'cos') window.Xref?.show('cos:' + a); else if (w === 'urim') Promise.resolve(host.jumpTo(a)).then(() => window.__teilenOeffnen?.({ ref: a, k: 'Urim' })); else window.LibraryRegister.openArticle(w === 'j' ? '4c0e72b934f4' : '0a08d56b8c91', +a, h);
+  }
+  // Ortskarte: Ereignisse der Themenblätter, die an diesem Ort spielen; das offene Blatt steht vorn
+  const blattOrt = i => { const p = BM.places[i], B = blattAn(), da = o => typeof o[0] === 'string' ? `${p[0]}|${p[2]}`.startsWith(o[0]) : !!o[0] && Math.hypot((p[2] - o[0][0]) * 95, (p[3] - o[0][1]) * 111) < 1.5;
+    return (window.KARTEN_BLAETTER || []).map(b => ({ b, g: b.g.filter(x => x.o.some(da)) })).filter(x => x.g.length).sort((x, y) => (y.b === B) - (x.b === B)); };
+  function blattOrtInfo(i) {
+    const e = host.esc, l = blattOrt(i); if (!l.length) return '';
+    return `<div class="blatt blOrt"><b class="muted">${e(I18N.t('Ereignisse auf der Karte'))}</b>${l.map(({ b, g }) => `<div>${g.map(x => `<p>${x.z ? e(x.z) + ' ' : ''}${x.r ? `<a data-ref="${e(x.r)}">${e(gebSpr(x.n))}</a>` : `<b>${e(gebSpr(x.n))}</b>`}${blattMehr(x)}</p>`).join('')}<button type="button" class="blB" data-blauf="${b.id}">🗂 ${e(gebSpr(b.n))}</button></div>`).join('')}</div>`;
   }
   const zeitWeg = id => BR.find(r => r.id === id) || null;
   function zeitFit() { // auf Orte und Weg des Ereignisses; nicht so nah, dass man das Land nicht mehr erkennt
@@ -1163,6 +1179,7 @@ window.LibraryMap = (() => {
     cv.addEventListener('dblclick', e => { const [mx, my] = mc(e); mapZoom(2, mx, my); });
     host.$('#mapInfo').addEventListener('click', e => {
       const gw = e.target.closest('[data-gebw]'); if (gw) { gebSetz(gw.dataset.gebw); return; }
+      const me = e.target.closest('[data-mehr]'); if (me) { blattMehrAuf(me.dataset.mehr); return; }
       const ba = e.target.closest('[data-blauf]'); if (ba) { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === ba.dataset.blauf).st[0], ba.dataset.blauf); return; }
       const bl = e.target.closest('[data-blatt]'); if (bl) { blattZeigen(bl.dataset.blatt); return; }
       const gb = e.target.closest('[data-geb]'); if (gb) { if (gb.dataset.geb === 'ganz') gebGanz(); else if (!MP.over?.zeit) gebSetz(null); else { host.$('#mapGeb').click(); mapInfo(); } return; }
