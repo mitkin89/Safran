@@ -1987,7 +1987,7 @@ window.LibraryWordCards = (() => {
   host.$('#fmClose').onclick = closeForms;
   host.$('#fmTabs').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (!b) return; fmStep(() => { fmShowTab(b.dataset.t); if (fmTab === 'forms') { const c = host.$('#fmBody .fmF.cur'); if (c) c.scrollIntoView({ block: 'center' }); } else host.$('#formsPanel').scrollTop = 0; }); });
   host.$('#formsPanel').addEventListener('click', e => {
-    if(!e.target.closest('#wcBody,#wcDict,#wcHebrew'))return;
+    if(!e.target.closest('#wcBody,#wcDict,#wcHebrew,.psKopf'))return;
     if (!fmCur) return;
     if(fmCur.syriac){const b=e.target.closest('[data-sid],[data-family-id]');if(b){const id=b.dataset.sid||b.dataset.familyId,query=b.dataset.familyId?window.SEDRA_DATA.lexemes[id].form:fmCur.query;openSForms(query,{id},'card');return;}if(!e.target.closest('#wcDict,#wcSyriacMentions'))return;}
 
