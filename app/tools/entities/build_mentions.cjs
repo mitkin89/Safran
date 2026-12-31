@@ -30,6 +30,10 @@ const TITEL_TUAT = {
   Kedar: 'T0020 T1438', Cyprus: 'T0175 T1260 T1591', Lebanon: 'T0126', Megiddo: 'T1214 T1539 T1540', Memphis: 'T0621 T1641', 'Moab|35.701': 'T0223 T1438', Ammon: 'T1230', Erech: 'T2235 T2243 T2254 T2617', Ur: 'T0002 T0110 T2235', Thebes: 'T2712 T2716', Tyre: 'T0018 T0182 T1555',
   Sidon: 'T1587', Samaria: 'T0083 T1456', Shechem: 'T1537 T1538 T1539 T1540 T1542', Dedan: 'T0229', Heliopolis: 'T2384 T3044', Tigris: 'T1433',
 };
+// Orte, die ein Brief aus Amarna im Text nennt oder deren Fürst ihn schreibt, ohne dass es im Titel oder in den Anmerkungen von COS steht: EA-Nummer -> Orte.
+// Belege: Moran, The Amarna Letters (1992) zu EA 88; Übersetzungen der Briefe EA 287–289 und Artikel „Hannathon“ (EA 8, 245), „Amarna letters – localities and their rulers“ (EA 333, Rib-Hadda von Byblos) in Wikipedia; EA 280 Keïla.
+const G = 'Gebal|35.646', AMARNA = { 8: ['Acco', 'Hannathon'], 88: ['Acco'], 245: ['Acco', 'Hannathon'], 280: ['Keilah'], 287: ['Keilah', 'Ashkelon', 'Lachish', 'Aijalon'], 288: ['Lachish'], 289: ['Gaza'], 333: ['Lachish'], 74: [G], 76: [G], 82: [G], 83: [G], 84: [G], 89: [G], 101: [G], 104: [G], 105: [G], 137: [G] };
+const EA = s => +(/\(EA (\d+)/.exec(s) || [])[1] || 0;
 function build() {
   const w = {}; for (const f of ['anet-data.js', 'tuat-data.js', 'map/places.js', 'place-texts.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(w);
   const P = w.BMAP.places, B = w.BMAP.books, docs = w.ANET_DATA.docs, out = {}, fehlt = new Set();
@@ -48,9 +52,13 @@ function build() {
   for (const [k, l] of Object.entries(TITEL_TUAT)) { const [n, lon] = k.split('|'), is = P.flatMap((p, i) => p[0] === n && (!lon || p[2] === +lon) ? [i] : []); // „Name|Länge“ bei gleichnamigen Orten
     if (!is.length || is.some(i => Math.hypot(P[i][2] - P[is[0]][2], P[i][3] - P[is[0]][3]) > 0.01)) { fehlt.add('TUAT ' + n); continue; }
     for (const id of l.split(' ')) { if (!T[id] || T[id][5]) fehlt.add(n + ' ' + id); else is.forEach(i => putT(i, id)); } }
+  // Briefe aus Amarna: weitere Orte (AMARNA) und je Ort die Liste [EA-Nummer, COS, TUAT]
+  const brief = {}; for (const [id, d] of Object.entries(docs)) { const n = EA(d[0]); if (n) (brief[n] ||= ['', ''])[0] = id; } for (const [id, t] of Object.entries(T)) { const n = !t[5] && EA(t[2]); if (n) (brief[n] ||= ['', ''])[1] = id; }
+  for (const [nr, l] of Object.entries(AMARNA)) for (const k of l) { const [n, lon] = k.split('|'), is = P.flatMap((p, i) => p[0] === n && (!lon || p[2] === +lon) ? [i] : []); if (!is.length || !brief[nr]) { fehlt.add(`EA ${nr} ${k}`); continue; } if (brief[nr][0]) put(is, brief[nr][0]); if (brief[nr][1]) is.forEach(i => putT(i, brief[nr][1])); }
+  const briefe = {}; for (const [n, [c, t]] of Object.entries(brief)) for (const i of new Set([...Object.keys(out).filter(i => out[i].has(c)), ...Object.keys(tu).filter(i => tu[i].has(t))])) (briefe[i] ||= []).push([+n, c, t]);
   const sort = (a, b) => a.localeCompare(b, 'en', { numeric: true });
-  return { fehlt: [...fehlt], data: Object.fromEntries([...new Set([...Object.keys(out), ...Object.keys(tu)])].sort((a, b) => a - b).map(i => [i, [[...(out[i] || [])].sort(sort), [...(tu[i] || [])].sort(sort)]])), places: P };
+  return { fehlt: [...fehlt], briefe, data: Object.fromEntries([...new Set([...Object.keys(out), ...Object.keys(tu)])].sort((a, b) => a - b).map(i => [i, [[...(out[i] || [])].sort(sort), [...(tu[i] || [])].sort(sort)]])), places: P };
 }
-const text = d => `// Erzeugt von tools/entities/build_mentions.cjs: biblischer Ort (Index in map/places.js) -> [COS, TUAT], Texte, die ihn nennen, ohne dort gefunden zu sein.\nwindow.PLACE_MENTIONS=${JSON.stringify(d)};\n`;
-if (require.main === module) { const r = build(); fs.writeFileSync(path.join(ROOT, 'place-mentions.js'), text(r.data)); if (r.fehlt.length) console.log('NICHT ZUGEORDNET', r.fehlt); console.log(Object.keys(r.data).length, 'Orte,', Object.values(r.data).flatMap(x => x[0]).length, 'COS,', Object.values(r.data).flatMap(x => x[1]).length, 'TUAT'); if (process.argv[2]) for (const [i, l] of Object.entries(r.data)) console.log(r.places[i][0], r.places[i].slice(2, 4).join(','), l.map(x => x.join(' ')).join(' | ')); }
+const text = (d, b) => `// Erzeugt von tools/entities/build_mentions.cjs: biblischer Ort (Index in map/places.js) -> [COS, TUAT], Texte, die ihn nennen, ohne dort gefunden zu sein.\nwindow.PLACE_MENTIONS=${JSON.stringify(d)};\n// Briefe aus Amarna je Ort: [EA-Nummer, COS, TUAT]\nwindow.PLACE_LETTERS=${JSON.stringify(b)};\n`;
+if (require.main === module) { const r = build(); fs.writeFileSync(path.join(ROOT, 'place-mentions.js'), text(r.data, r.briefe)); if (r.fehlt.length) console.log('NICHT ZUGEORDNET', r.fehlt); console.log(Object.keys(r.data).length, 'Orte,', Object.values(r.data).flatMap(x => x[0]).length, 'COS,', Object.values(r.data).flatMap(x => x[1]).length, 'TUAT'); if (process.argv[2]) for (const [i, l] of Object.entries(r.data)) console.log(r.places[i][0], r.places[i].slice(2, 4).join(','), l.map(x => x.join(' ')).join(' | ')); }
 module.exports = { build, text };

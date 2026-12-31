@@ -75,3 +75,5 @@ window.KARTEN_AMARNA = {
  "Gebal|35.646": "Gubla",
  "Arvad|35.858": "Arwada"
 };
+// Briefe zu Orten, von denen weder COS noch TUAT einen übersetzt (EA-Nummern; „Amarna letters – localities and their rulers“, Wikipedia; Gat: Naʾaman, The Shephelah according to the Amarna Letters)
+window.KARTEN_AMARNA_EA = { "Achshaph|35.09": "366, 367", "Hazor|35.569": "227, 228", "Ashtaroth|36.016": "256, 364", "Kenath|36.619": "204", "Gath|34.847": "278–284" };

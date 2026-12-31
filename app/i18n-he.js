@@ -809,6 +809,7 @@ window.I18N_HE = {
 "+ {} aus anderen Epochen": "+ {} מתקופות אחרות",
 "Der Epochenfilter der Karte blendet sie aus": "מוסתרים על ידי מסנן התקופות של המפה",
 "Themenblatt auf der Karte zeigen": "הצגת גיליון הנושא על המפה",
+"nicht in COS oder TUAT übersetzt": "לא תורגמו ב־COS או ב־TUAT",
 "Quellen der Karte": "מקורות המפה",
 "In der Zeitleiste suchen": "חיפוש בציר הזמן",
 "Name, Ereignis oder Jahr …": "שם, אירוע או שנה …",

@@ -21,8 +21,15 @@ test('place-texts.js for the map: biblical place index -> finds, e.g. Lachish le
 });
 test('place-mentions.js: up to date, every register keyword assigned, never repeats a find',()=>{
  const M=require('../tools/entities/build_mentions.cjs'),r=M.build();assert.deepEqual(r.fehlt,[]);
- assert.equal(fs.readFileSync(path.join(root,'place-mentions.js'),'utf8'),M.text(r.data),'node tools/entities/build_mentions.cjs');
+ assert.equal(fs.readFileSync(path.join(root,'place-mentions.js'),'utf8'),M.text(r.data,r.briefe),'node tools/entities/build_mentions.cjs');
  const at=n=>r.data[r.places.findIndex(p=>p[0]===n)]||[[],[]];
  assert.deepEqual(at('Shechem'),[['3.92B','3.92F','3.92G'],['T0190','T1537','T1538','T1539','T1540','T1542']]);assert.ok(at('Ashkelon')[0].includes('1.32')&&at('Jerusalem')[0].includes('1.32')&&!at('Lachish')[0].includes('3.42C'));
  assert.equal(Object.entries(r.data).filter(([i])=>r.places[i][0]==='Aphek').length,1);
+});
+test('Briefe aus Amarna: Orte des Themenblatts nennen ihre Briefe in COS und TUAT',()=>{
+ const w={};for(const f of ['map/places.js','map/lagen.js','place-mentions.js','anet-data.js','tuat-data.js'])new Function('window',fs.readFileSync(path.join(root,f),'utf8'))(w);
+ const L=n=>(w.PLACE_LETTERS[w.BMAP.places.findIndex(p=>p[0]===n)]||[]).map(x=>x[0]);
+ assert.deepEqual(L('Acco'),[8,88,245]);assert.deepEqual(L('Jerusalem'),[280,286,287,288,289]);assert.ok(L('Lachish').includes(333));
+ for(const l of Object.values(w.PLACE_LETTERS))for(const [n,c,t] of l){assert.ok(c||t);if(c)assert.match(w.ANET_DATA.docs[c][0],new RegExp('EA '+n+'\\b'));if(t)assert.match(w.TUAT_DATA.t[t][2],new RegExp('EA '+n+'\\b'));}
+ for(const k of Object.keys(w.KARTEN_AMARNA_EA)){const i=w.BMAP.places.findIndex(p=>p[0]+'|'+p[2]===k);assert.ok(i>=0&&w.KARTEN_AMARNA[k]&&!w.PLACE_LETTERS[i],k);}
 });
