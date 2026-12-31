@@ -1032,7 +1032,7 @@ window.LibraryMap = (() => {
   // Mehr zu einem Ereignis eines Themenblatts: Lexikonartikel, altorientalische Texte, Urim
   function amarnaBriefe(i) { // nach dem Namen des Ortes in den Briefen: die Briefe selbst, soweit COS oder TUAT sie übersetzen
     const p = BM.places[i], e = host.esc, t = I18N.t.bind(I18N), l = (window.PLACE_LETTERS || {})[i], s = (window.KARTEN_AMARNA_EA || {})[`${p[0]}|${p[2]}`], a = (w, id) => id ? ` <a data-mehr="${w}|${id}" title="${e(window.Xref?.label(w + ':' + id) || '')}">${w.toUpperCase()}</a>` : '';
-    return l ? `<span class="blM">${l.map(([n, c, u]) => `<span>✉ EA ${n}${a('cos', c)}${a('tuat', u)}</span>`).join('')}</span>` : s ? `<br>✉ EA ${e(s)} (${e(t('nicht in COS oder TUAT übersetzt'))})` : '';
+    return ((window.KARTEN_AMARNA_UNSICHER || []).includes(`${p[0]}|${p[2]}`) ? ` (${e(t('Gleichsetzung umstritten'))})` : '') + (l ? `<span class="blM">${l.map(([n, c, u]) => `<span>✉ EA ${n}${a('cos', c)}${a('tuat', u)}</span>`).join('')}</span>` : '') + (s ? `${l ? '' : '<br>'}✉ EA ${e(s)} (${e(t('nicht in COS oder TUAT übersetzt'))})` : '');
   }
   function blattMehr(x) {
     const e = host.esc, t = I18N.t.bind(I18N); if (!x.l) return '';

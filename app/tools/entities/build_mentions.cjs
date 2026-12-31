@@ -31,8 +31,21 @@ const TITEL_TUAT = {
   Sidon: 'T1587', Samaria: 'T0083 T1456', Shechem: 'T1537 T1538 T1539 T1540 T1542', Dedan: 'T0229', Heliopolis: 'T2384 T3044', Tigris: 'T1433',
 };
 // Orte, die ein Brief aus Amarna im Text nennt oder deren Fürst ihn schreibt, ohne dass es im Titel oder in den Anmerkungen von COS steht: EA-Nummer -> Orte.
-// Belege: Moran, The Amarna Letters (1992) zu EA 88; Übersetzungen der Briefe EA 287–289 und Artikel „Hannathon“ (EA 8, 245), „Amarna letters – localities and their rulers“ (EA 333, Rib-Hadda von Byblos) in Wikipedia; EA 280 Keïla.
-const G = 'Gebal|35.646', AMARNA = { 8: ['Acco', 'Hannathon'], 88: ['Acco'], 245: ['Acco', 'Hannathon'], 280: ['Keilah'], 287: ['Keilah', 'Ashkelon', 'Lachish', 'Aijalon'], 288: ['Lachish'], 289: ['Gaza'], 333: ['Lachish'], 74: [G], 76: [G], 82: [G], 83: [G], 84: [G], 89: [G], 101: [G], 104: [G], 105: [G], 137: [G] };
+// Belege: Moran, The Amarna Letters (1992) zu EA 88; Übersetzungen der Briefe EA 287–289 und Artikel „Hannathon“ (EA 8, 245), „Amarna letters – localities and their rulers“ (EA 333, Rib-Hadda von Byblos) in Wikipedia; EA 280 Keïla; TUAT.NF 3, S. 198 (EA 250 Schunem) und 218–221 (EA 101, 104, 105 Arwad).
+const G = 'Gebal|35.646', AMARNA = { 8: ['Acco', 'Hannathon'], 88: ['Acco'], 245: ['Acco', 'Hannathon'], 280: ['Keilah'], 287: ['Keilah', 'Ashkelon', 'Lachish', 'Aijalon'], 288: ['Lachish'], 289: ['Gaza'], 333: ['Lachish'], 74: [G], 76: [G], 82: [G], 83: [G], 84: [G], 89: [G], 101: [G, 'Arvad'], 104: [G, 'Arvad'], 105: [G, 'Arvad'], 137: [G], 250: ['Shunem'] };
+// Orte, die ein Text selbst nennt (nicht nur Einleitung oder Anmerkung), am Wortlaut von COS I–III und TUAT geprüft: Kartenort -> COS | TUAT.
+// TUAT-Entsprechungen der COS-Texte kommen von selbst dazu. Nicht aufgenommen: Orte, deren Gleichsetzung die Bearbeiter bezweifeln (in Scheschonqs Liste T1218
+// Geser, Gaza, Hafarajim, Adorajim, Zafon), gleichnamige andere Orte (Rehob bei Bet-Schean, Timna in Qataban) und bloße Ländernamen wie Ägypten und Persien.
+const MESA = '2.23|', SANH = '2.119B|', SCHESCH = '|T1218';
+const GENANNT = {
+  'Dibon|35.777': '|T1438', 'Ataroth|35.666': MESA, 'Aroer|35.819': MESA, Arnon: MESA, Bezer: MESA, 'Baal-meon': MESA, 'Kiriathaim|35.744': MESA, Bamoth: MESA, 'Nebo|35.744': MESA, 'Beth-diblathaim': MESA,
+  Ashdod: '2.118A 2.118D 2.118J 2.119B|T1442 T0144 T0145 T0148 T0149 T0151 T0157 T0165', Eltekeh: '2.119B|', 'Timnah|34.91': '2.119B|', 'Beth-dagon|34.809': SANH, 'Bene-berak': SANH, 'Achzib|35.103': SANH,
+  Zarephath: '2.119B 3.2|', Mahalab: '2.117F 2.119B|', Joppa: '2.119B 2.57 3.2|T0506', Dor: '2.57|T0506 T0018 T0475 T0750', Acco: '2.119B 3.2|T0018', Arvad: '2.119B|T0165 T1473', Sidon: '2.119B 3.2|', Tyre: '3.2|', 'Gebal|35.646': '2.119B 3.2|',
+  Achshaph: '3.2|', Shechem: '3.2|', 'Hazor|35.569': '3.2|', 'Beth-shan': '3.2|T1218', Megiddo: '3.2|T1218', 'Mount Hermon': '3.2|', Jordan: '3.2|',
+  Taanach: SCHESCH, Shunem: SCHESCH, Gibeon: SCHESCH, 'Beth-horon': SCHESCH, 'Upper Beth-horon': SCHESCH, 'Lower Beth-horon': SCHESCH, 'Aijalon|35.024': SCHESCH, 'Socoh|35.032': '2.3|T1218', Mahanaim: SCHESCH, Penuel: SCHESCH, 'Succoth|35.621': SCHESCH,
+  Adam: SCHESCH, Zemaraim: SCHESCH, Tirzah: SCHESCH, 'Arad|35.125': SCHESCH, Sharuhen: SCHESCH, Ezem: SCHESCH,
+  'Beersheba|34.841': '3.43C|', 'Ziph|35.135': '3.43F|', Kinah: '3.43K|', Philistia: '1.136 2.114F|T0134 T0145', Hauran: '2.113C 2.113D 2.113E|', Ulai: '|T1493 T2067', Ararat: '1.136 2.115A 2.118J|T1467', Tubal: '2.117D 2.118D|', Tadmor: '|T1237 T2489', Zoan: '|T0750',
+};
 const EA = s => +(/\(EA (\d+)/.exec(s) || [])[1] || 0;
 function build() {
   const w = {}; for (const f of ['anet-data.js', 'tuat-data.js', 'map/places.js', 'place-texts.js']) new Function('window', fs.readFileSync(path.join(ROOT, f), 'utf8'))(w);
@@ -52,6 +65,10 @@ function build() {
   for (const [k, l] of Object.entries(TITEL_TUAT)) { const [n, lon] = k.split('|'), is = P.flatMap((p, i) => p[0] === n && (!lon || p[2] === +lon) ? [i] : []); // „Name|Länge“ bei gleichnamigen Orten
     if (!is.length || is.some(i => Math.hypot(P[i][2] - P[is[0]][2], P[i][3] - P[is[0]][3]) > 0.01)) { fehlt.add('TUAT ' + n); continue; }
     for (const id of l.split(' ')) { if (!T[id] || T[id][5]) fehlt.add(n + ' ' + id); else is.forEach(i => putT(i, id)); } }
+  for (const [k, v] of Object.entries(GENANNT)) { const [n, lon] = k.split('|'), is = P.flatMap((p, i) => p[0] === n && (!lon || p[2] === +lon) ? [i] : []), [c, t] = v.split('|').map(x => x.split(' ').filter(Boolean));
+    if (!is.length || is.some(i => Math.hypot(P[i][2] - P[is[0]][2], P[i][3] - P[is[0]][3]) > 0.01)) { fehlt.add('genannt ' + k); continue; }
+    for (const id of c) { if (!docs[id]) { fehlt.add(k + ' ' + id); continue; } put(is, id); for (const [q, part] of w.TUAT_DATA.c[id] || []) if (!part && !T[q][5]) is.forEach(i => putT(i, q)); }
+    for (const id of t) if (!T[id] || T[id][5]) fehlt.add(k + ' ' + id); else is.forEach(i => putT(i, id)); }
   // Briefe aus Amarna: weitere Orte (AMARNA) und je Ort die Liste [EA-Nummer, COS, TUAT]
   const brief = {}; for (const [id, d] of Object.entries(docs)) { const n = EA(d[0]); if (n) (brief[n] ||= ['', ''])[0] = id; } for (const [id, t] of Object.entries(T)) { const n = !t[5] && EA(t[2]); if (n) (brief[n] ||= ['', ''])[1] = id; }
   for (const [nr, l] of Object.entries(AMARNA)) for (const k of l) { const [n, lon] = k.split('|'), is = P.flatMap((p, i) => p[0] === n && (!lon || p[2] === +lon) ? [i] : []); if (!is.length || !brief[nr]) { fehlt.add(`EA ${nr} ${k}`); continue; } if (brief[nr][0]) put(is, brief[nr][0]); if (brief[nr][1]) is.forEach(i => putT(i, brief[nr][1])); }

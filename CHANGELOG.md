@@ -3,6 +3,7 @@
 ### Unreleased
 
 - **Map, period switches:** they only show or hide places. A place that is shown always lists everything there is about it, from all periods.
+- **Map, ancient texts for more places:** every place of the Amarna letters now names its letters (Shunem EA 250 and 365, Arvad, Taanach, Joppa, Zaphon). Some fifty places are newly linked to the COS and TUAT texts that mention them: Shishak’s list, the Mesha stele, Sennacherib’s campaign, the Assyrian annals. Uruk, Ashur and Calah show the texts found there.
 - **Map, Amarna letters:** a place known from the letters now names them right under its title, with links to the Context of Scripture and TUAT, or says that neither translates one.
 - **Map, one place, one card:** places that Josephus, the Books of Maccabees or the rabbis call by another name are now joined to the biblical place: Scythopolis with Beth-shean, Hierichous with Jericho, Ioppe with Jaffa and some sixty more.
 - **Map, place card:** a place now names the events of the theme sheets that happened there, such as the battle of Kadesh. For “Pharaohs in Canaan” each event links to the encyclopedias, the ancient texts and Urim.

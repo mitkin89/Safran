@@ -799,7 +799,7 @@ window.I18N_HE = {
 "Ereignisse auf der Karte": "אירועים על המפה",
 "Stelle mit Urim öffnen": "פתיחת המקום עם אורים",
 "Themenblatt auf der Karte zeigen": "הצגת גיליון הנושא על המפה",
-"nicht in COS oder TUAT übersetzt": "לא תורגמו ב־COS או ב־TUAT",
+"Gleichsetzung umstritten": "הזיהוי שנוי במחלוקת", "nicht in COS oder TUAT übersetzt": "לא תורגמו ב־COS או ב־TUAT",
 "Quellen der Karte": "מקורות המפה",
 "In der Zeitleiste suchen": "חיפוש בציר הזמן",
 "Name, Ereignis oder Jahr …": "שם, אירוע או שנה …",
