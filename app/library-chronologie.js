@@ -33,6 +33,24 @@ function forChapter(items, book, ch) {
   for (const it of items) for (const r of it[8]) { const p = parse(r); if (p.book !== book || p.ch > ch) continue; if (!best || p.ch > best.ch || p.ch === best.ch && rank(it, r) > best.r) best = { ch: p.ch, it, r: rank(it, r) }; }
   return best && best.it;
 }
+// Sprungfeld und Suche der Leiste: Einträge zu einem Namen in beliebiger Schreibung („Joschua“ = Jehoschua, Joshua, יהושע; fold aus dict-schreibung.js).
+// Reihenfolge: gleicher Name, Wort im Namen, Wortanfang im Namen, danach Ereignisse und Funde, die ihn in der Erklärung nennen. Heißt ein Buch wie eine Person der Leiste,
+// zählen auch die Ereignisse dieses Buches („Einzug ins Land“ bei Joschua). Ergebnis: [Eintrag, Rang]
+const nameIndex = new WeakMap();
+function nameHits(D, q, fold) {
+  const k = fold(q); if (k.length < (/[א-ת]/.test(k) ? 2 : 3)) return [];
+  let X = nameIndex.get(D); if (!X) nameIndex.set(D, X = [...D.it, ...D.fu, ...(D.ar || [])].map(it => ({ it, n: [5, 6, 7].map(i => fold(it[i])).filter(Boolean), t: [9, 10].map(i => ` ${fold(it[i])} `), b: it[1] === 'e' && it[8][0] ? fold(parse(it[8][0]).book) : '' })));
+  const rang = x => x.n.includes(k) ? 0 : x.n.some(n => ` ${n} `.includes(` ${k} `)) ? 1 : x.n.some(n => ` ${n}`.includes(` ${k}`)) ? 2 : 'ef'.includes(x.it[1]) && k.length > 3 && x.t.some(t => t.includes(` ${k} `)) ? 3 : 9;
+  const l = X.map(x => [x, rang(x)]), namen = new Set(l.filter(([x, r]) => !r && x.it[1] !== 'e' && x.it[1] !== 'f').flatMap(([x]) => x.n)), seen = new Set();
+  return l.map(([x, r]) => [x.it, r === 9 && x.b && namen.has(x.b) ? 3 : r]).filter(x => x[1] < 9)
+    .sort((a, b) => a[1] - b[1] || (a[0][1] === 'f') - (b[0][1] === 'f') || b[0][2] - a[0][2])
+    .filter(([it]) => { const s = it[1] + bare(it[5]); return !seen.has(s) && seen.add(s); });
+}
+// Auswahl fürs Sprungfeld: höchstens max Einträge und davon höchstens die Hälfte Personen, solange es genug Ereignisse und Funde gibt
+function nameTop(hits, max) {
+  const ev = x => 'ef'.includes(x[0][1]), per = hits.filter(x => !ev(x)), e = hits.filter(ev), n = Math.max(max - e.length, Math.ceil(max / 2)), take = new Set([...per.slice(0, n), ...e.slice(0, max - Math.min(n, per.length))]);
+  return hits.filter(x => take.has(x));
+}
 // Wer lebte oder regierte zur selben Zeit? Einträge, die über zwei Abschnitte laufen (Achas, Jeschajahu), zählen als einer
 const bare = s => s.replace(/ \(.*\)$/, '');
 function people(D) {
@@ -240,7 +258,8 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
   function suchListe(q, liste = [...D.it, ...D.fu, ...(D.ar || [])]) {
     const w = norm(q).split(/\s+/).filter(Boolean); if (!w.length) return []; const all = s => w.every(x => s.includes(x)), seen = new Set(), A = [], B = [];
     for (const it of liste.slice().sort((a, b) => b[2] - a[2])) { const n = norm([it[4], it[5], it[6], it[7]].join(' ')), k = it[1] + bare(it[5]) + it[4]; if (seen.has(k)) continue; if (all(n)) { A.push(it[0]); seen.add(k); } else if (all(n + ' ' + norm(it[9] + ' ' + it[10]))) { B.push(it[0]); seen.add(k); } }
-    return [...A, ...B];
+    const C = window.DictSchreibung ? nameHits(D, q, window.DictSchreibung.fold).map(x => x[0]).filter(it => liste.includes(it) && !seen.has(it[1] + bare(it[5]) + it[4])).map(it => it[0]) : []; // andere Schreibungen
+    return [...A, ...B, ...C];
   }
   function malTreffer() { const S = new Set(treffer); for (const x of dlg.querySelectorAll('.zlScroll [data-id]')) x.classList.toggle('treffer', S.has(x.dataset.id)); }
   function suche(q) { treffer = suchListe(q); ti = -1; malTreffer(); dlg.querySelector('.zlFind output').textContent = q.trim() ? (treffer.length ? `1/${treffer.length}` : t('keine Treffer')) : ''; }
@@ -418,7 +437,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     const m = /^(TA|[ZTA]\d)/.exec(g || ''); return m && V.gen[m[0]] != null ? `<button type="button" class="fmCat vfZeit" data-zeit="gen-${m[0]}" title="${esc(t('Die Zeit dieser Generation in der Zeitleiste zeigen'))}">⏳</button>` : '';
   }
   async function load() {
-    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE)]);
+    await Promise.all([window.loadScript('chronologie-data.js', () => window.CHRONOLOGIE).then(() => window.loadScript('chronologie-spaet.js', () => window.CHRONOLOGIE.neu)), window.loadScript('chronologie-verweise.js', () => window.CHRONOLOGIE_VERWEISE), window.loadScript('dict-schreibung.js', () => window.DictSchreibung).catch(() => {})]);
     D = window.CHRONOLOGIE; V = window.CHRONOLOGIE_VERWEISE; byId ||= new Map([...D.it, ...D.fu, ...D.ar].map(x => [x[0], x]));
   }
   async function open(id) {
@@ -436,6 +455,14 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     if (it && hidden.has(it[1])) { hidden.delete(it[1]); render(); } // ausgeblendete Spalte für diesen Aufruf zeigen
     if (it) { info(it[0]); requestAnimationFrame(() => scrollTo(dlg.querySelector(`.zlScroll [data-id="${it[0]}"]`), box().clientHeight * (innerWidth < 720 ? 0.2 : 0.4))); } else if (neu) box().scrollTop = 0;
   }
+  // Vorschläge im Sprungfeld: null, solange die Daten fehlen (dann load() abwarten)
+  function vorschlaege(q, max = 4) {
+    if (!D || !window.DictSchreibung) return null;
+    const all = nameHits(D, q, window.DictSchreibung.fold);
+    return { n: all.length, l: nameTop(all, max).map(([it]) => ({ id: it[0], name: pick(it, 5), wann: era(it[4]) })) };
+  }
+  // Leiste mit eingetragener Suche öffnen, beim ersten Treffer
+  async function zeige(q) { await open(vorschlaege(q, 1)?.l[0]?.id); shut(); const f = dlg.querySelector('.zlFind input'); f.value = q; find(); if (treffer.length) zuTreffer(0); }
   // Steckbrief über einem Lexikonartikel: Jahre, Kurztext, Stellen, Fund. Texte mit christlichem Bezug bleiben der Zeitleiste vorbehalten, hier stehen dann nur die Jahre
   async function brief(ids) {
     await load(); const l = ids.map(id => byId.get(id)).filter(Boolean), doppelt = new Set(l.map(it => pick(it, 5))).size < l.length;
@@ -461,7 +488,7 @@ function create({ $, esc, jumpTo, showCos, showPlace, showStation, showRoute, op
     return `<div class="mzText">${f ? `<button type="button" class="mzBild" data-zeit="${f[0]}" title="${esc(pick(f, 5) + ', ' + era(f[4]))}" aria-label="${esc(pick(f, 5))}" style="background-position:${n % 8 / 7 * 100}% ${Math.floor(n / 8) / (Math.ceil(D.fu.length / 8) - 1) * 100}%"></button>` : ''}<div><h4>${esc(pick(it, 5))} <small>${esc(era(it[4]))}</small></h4><p>${esc(it[de() ? 9 : 10])}</p><p class="vs">${it[8].map(r => `<a data-ref="${esc(r)}">${esc(refLabel(r, de()))}</a>`).join(' ')} <button type="button" class="mzLink" data-zeit="${esc(id)}">⏳ ${esc(t('In der Zeitleiste zeigen'))}</button></p></div></div>${wer ? `<p class="sub">${esc(t('Zur selben Zeit'))}: ${wer}</p>` : ''}`;
   }
   async function karte(id) { await load(); const [, key, ref] = V.ps[id], p = parse(ref); openPerson(key, { book: p.book, chap: String(p.ch), verse: p.v }); }
-  return { open, verlassen, wieder, get voll() { return voll && !!dlg?.open; }, find: () => { if (!dlg?.open || !dlg.checkVisibility()) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
+  return { open, load, vorschlaege, zeige, verlassen, wieder, get voll() { return voll && !!dlg?.open; }, find: () => { if (!dlg?.open || !dlg.checkVisibility()) return false; find(); return true; }, person, stellen, rabbi, vers, brief, karte, stationen, stationZu, stationText };
 }
-return { create, forSection, ZEITBUCH, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse };
+return { create, forSection, ZEITBUCH, hash, fromHash, words, sameTime, outlineItems, pack, packFinds, packRows, forChapter, refLabel, parse, nameHits, nameTop };
 })();
