@@ -76,4 +76,8 @@ window.KARTEN_AMARNA = {
  "Arvad|35.858": "Arwada"
 };
 // Briefe zu Orten, von denen weder COS noch TUAT einen übersetzt (EA-Nummern; „Amarna letters – localities and their rulers“, Wikipedia; Gat: Naʾaman, The Shephelah according to the Amarna Letters)
-window.KARTEN_AMARNA_EA = { "Achshaph|35.09": "366, 367", "Hazor|35.569": "227, 228", "Ashtaroth|36.016": "256, 364", "Kenath|36.619": "204", "Gath|34.847": "278–284" };
+window.KARTEN_AMARNA_EA = { "Achshaph|35.09": "366, 367", "Hazor|35.569": "227, 228", "Ashtaroth|36.016": "256, 364", "Kenath|36.619": "204", "Gath|34.847": "278–284",
+ // EA 248 nennt die Leute von Taḫnaka; EA 296 das Stadttor von Yapu (das Yapu in EA 365 gilt meist als Jafia bei Nazaret); EA 365 Feldarbeit in Šunama; EA 274 die Einnahme von Ṣapuma
+ "Taanach|35.219": "248", "Joppa|34.753": "296", "Shunem|35.334": "365", "Zaphon|35.577": "274" };
+// Orte, deren Gleichsetzung mit dem Namen in den Briefen umstritten ist
+window.KARTEN_AMARNA_UNSICHER = ["Zaphon|35.577"];

@@ -13,6 +13,8 @@ import json, math, re
 from pathlib import Path
 HERE = Path(__file__).parent; ROOT = HERE.parent.parent
 MAXKM = 1.5
+# Fundorte, die in der Bibel anders heißen (Schlüssel nach norm())
+AUCH = {'uruk': 'erech', 'assur': 'asshur', 'kalḫu': 'calah', 'kalhu': 'calah', 'nimrud': 'calah'}
 
 def js_obj(path, var):
     s = (ROOT / path).read_text(encoding='utf8'); i = s.index(var + ' =') if var + ' =' in s else s.index(var + '=')
@@ -41,7 +43,7 @@ def build():
         return pid
     def near(lon, lat, names):
         for n in names:   # gleicher Name und passende Lage: der biblische Ort
-            for blon, blat, pid in bible.get(norm(n), []):
+            for blon, blat, pid in bible.get(norm(n), []) + bible.get(AUCH.get(norm(n), ''), []):
                 if km((lon, lat), (blon, blat)) < 5: return pid
         best = None
         for slon, slat, pid in seeds:

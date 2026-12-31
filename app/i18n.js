@@ -1563,7 +1563,7 @@
 "Ereignisse auf der Karte": "Events on the map",
 "Stelle mit Urim öffnen": "Open the passage with Urim",
 "Themenblatt auf der Karte zeigen": "Show the theme sheet on the map",
-"nicht in COS oder TUAT übersetzt": "not translated in COS or TUAT",
+"Gleichsetzung umstritten": "identification disputed", "nicht in COS oder TUAT übersetzt": "not translated in COS or TUAT",
 "Quellen der Karte": "Map sources",
 "In der Zeitleiste suchen": "Search the timeline",
 "Name, Ereignis oder Jahr …": "Name, event or year …",
