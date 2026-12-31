@@ -111,9 +111,9 @@ T = """001|Abrams Reise nach Haran|Genesis 11:31
 120|Kriege mit Aram|I Kings 22:1
 121|Elias Wirken (Forts.)|II Kings 1:1
 122|Elisas Wirken|II Kings 2:1
-123|Einfall Moabs|II Kings 3:4
-124|Aufstand Moabs|II Kings 3:5
-125|Moabs Abfall|II Kings 3:21
+123|Moab, Ammon und Seïr gegen Jehoschafat|II Chronicles 20:1
+124|Meschas Eroberungen|II Kings 3:5
+125|Feldzug gegen Moab|II Kings 3:21
 126|Elisas Wirken (Forts.)|II Kings 4:8
 127|Naaman|II Kings 5:1
 128|Elisas Wirken (Forts.)|II Kings 6:8
@@ -174,6 +174,7 @@ for f in sorted(glob.glob(os.path.join(src, '*.geojson'))):
         if len(pts) > 1: lines.append([[round(a, 3), round(b, 3)] for a, b in pts])
     if not lines: continue
     en = re.sub(r'^\d+[ab]?\.?\s*', '', stem).strip(); en = re.sub(r'^(GEN|EXO)\s*\d+\s+', '', en)
+    en = {'123': 'Moab, Ammon and Seir against Jehoshaphat', '124': 'Mesha’s conquests', '125': 'Campaign against Moab'}.get(k, en)  # Titel der Quelle verwechseln 2 Chr 20 mit 2 Kön 3
     de, ref = tab[k]; res.append({'id': k, 'en': en, 'de': de, 'ref': ref, 'lines': lines})
 res.sort(key=lambda r: (int(re.match(r'\d+', r['id']).group()), r['id']))
 open(out, 'w').write('// UBS Bible Routes (CC BY-SA 4.0, © United Bible Societies 2023, nach Leen Ritmeyer); Bibelstellen/deutsche Titel: Safran. Erzeugt mit tools/map/build_routes.py\nwindow.BROUTES=' + json.dumps(res, ensure_ascii=False, separators=(',', ':')) + ';\n')

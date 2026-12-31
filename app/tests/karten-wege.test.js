@@ -12,3 +12,7 @@ test('Tabellen passen zu den Linien; ohne Richtung heißt ohne Pfeile', () => {
   for (const id in UM) for (const n of UM[id]) { assert.ok(R.get(id).lines[n - 1], id); assert.ok(!OHNE[id]?.includes(n), id); }
   for (const id in OHNE) assert.deepEqual(R.get(id).o, OHNE[id].map(n => n - 1), id); assert.ok(window.BROUTES.every(r => r.g === 1));
 });
+test('Wer dort zieht: jede Angabe gehört zu einer vorhandenen Linie', () => {
+  require('../map/wer.js'); for (const [id, w] of Object.entries(window.WEGE_WER)) { assert.ok(R.get(id), id); for (const [n, x] of Object.entries(w)) { assert.ok(+n === 0 || R.get(id).lines[n - 1], id + '/' + n); assert.equal(x.length, 2); } assert.ok(!w[0] || Object.keys(w).length === 1, id); }
+  assert.equal(R.get('123').ref, 'II Chronicles 20:1'); assert.equal(R.get('123').o, undefined); // über En-Gedi gegen Jehoschafat, nicht 2 Kön 3
+});
