@@ -2,6 +2,7 @@
 
 ### Unreleased
 
+- **Map, two more theme sheets:** Pharaohs in Canaan (Seti I, Ramesses II, Merneptah; Exodus 13:17) and the wars between Egypt and Syria (Daniel 11).
 - **Map, from the Maccabees to Bar Kokhba:** fourteen new stages show who ruled where, from 200 BCE to 220 CE, with the timeline and when reading Maccabees and Josephus. Two new theme sheets: the battles of the Maccabees and the war against Rome.
 - **Map, Maccabees:** the map now shows the places of the chapter when reading 1 and 2 Maccabees.
 - **Map, 2 Kings 15:29:** the sheet now shows the campaigns of 733 and 732 separately, to Galilee, Gilead and Damascus.

@@ -19,6 +19,7 @@ return {
   josef: { o: [HE, ['Dothan|35.24', 'Dotan', 'Dothan', 'דותן'], GO], r: ['031', '034'] }, 'jaakow-aegypten': { o: [BS, GO], r: ['035'] }, unterdrueckung: { o: [RA], r: ['039', '040'] }, 'auszug-e': { o: [RA, ['Succoth|32.099', 'Sukkot', 'Succoth', 'סוכות'], [[32.24, 30.585], 'Etam', 'Etham', 'אתם'], [[32.31, 30.69], 'Schilfmeer', 'Sea of Reeds', 'ים סוף'], ['Elim|32.916', 'Elim', 'Elim', 'אילם'], [[33.47, 28.81], 'Refidim', 'Rephidim', 'רפידים'], ['Mount Sinai|33.973', 'Sinai', 'Mount Sinai', 'הר סיני']], r: ['K1', 'K2', 'K3', '042', '043'] },
   nechemja: { o: [J] },
   // Makkabäer bis Jawne
+  'seleukiden-e': { o: [[[35.694, 33.248], 'Paneas (Banjas)', 'Paneas (Banias)', 'פמיאס'], J] },
   'rafia': { o: [[[34.24, 31.288], 'Rafiach', 'Raphia', 'רפיח']] },
   'tempel-geraubt': { o: [J] },
   'entweihung': { o: [J, [[35.0, 31.93], 'Modiin', 'Modiin', 'מודיעין']] },
