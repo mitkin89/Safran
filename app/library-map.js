@@ -165,7 +165,7 @@ window.LibraryMap = (() => {
   const LAY = { fold: false, at: -1, hzu: true, hat: '' }; try { LAY.fold = localStorage.getItem('mapFold') === '1'; LAY.hzu = localStorage.getItem('mapFoldH') !== '0'; } catch { /* egal */ }
   // Am Handy ist der Text anfangs eingeklappt: Die Karte hat den Platz, bis man einen Ort, Weg, ein Themenblatt oder ⏳ wählt. layWas: das gerade Gewählte ('' = nichts)
   const layWas = () => MP.sel >= 0 ? 'o' + MP.sel : MP.grp ? 'g' + MP.grp : MP.over?.blatt ? 'b' + MP.over.blatt.id : MP.route && !MP.over?.zeit ? 'w' + MP.route.id : MP.over?.zeit ? 'z' : '';
-  const layName = () => MP.sel >= 0 ? mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
+  const layName = () => MP.sel >= 0 ? MP.over?.names?.[MP.sel] || mapLoc(BM.places[MP.sel][0]) : MP.over?.zeit ? '⏳ ' + (MP.over.label || '') : MP.cur?.length ? `${I18N.t('Orte')} (${mapCur().length})` : I18N.t('Quellen der Karte');
   function mapLay() {
     const P = host.$('#mapPanel'); if (!P || P.hidden) return;
     const phone = document.documentElement.classList.contains('handy'), wide = !phone && P.clientWidth >= 720, off = phone ? LAY.hzu && (!layWas() || layWas() === LAY.hat) : LAY.fold && (MP.sel < 0 || MP.sel === LAY.at), b = host.$('#mapFold');
@@ -826,17 +826,41 @@ window.LibraryMap = (() => {
     return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 15).map(x => x[2]);
   }
   function mapWegFind(q) { const f = mqFold(q), S = window.DictSchreibung?.fold, g = S ? S(q) : ''; return f.length < 3 ? [] : BR.filter(r => [r.de, r.en].some(x => (' ' + mqFold(x)).includes(' ' + f)) || [r.de, r.en].some(x => String(x).split(/[^\p{L}]+/u).some(w => mqFold(w).startsWith(f) || g.length > 2 && S(w) === g))).slice(0, 6).map(r => 'w' + r.id); }
+  // ===== Verzeichnis aller Karten: Reiche (map/gebiete.js) und Themenblätter (map/blaetter.js), nach Zeit geordnet =====
+  const VZE = [[1150, 'Kanaan und Auszug'], [931, 'Richter und erste Könige'], [586, 'Israel und Jehuda'], [332, 'Babylonier und Perser'], [63, 'Griechen und Makkabäer'], [-1e4, 'Römische Zeit']];
+  let vzL = null;
+  function vzListe() { // {k: 'g'|'b' + id, jahr, wann, name, such}
+    if (vzL?.lang === I18N.lang) return vzL; const J = new Map((ZT.list || []).map(s => [s.id, s.jahr])), z = (a, b) => { const V = { de: ['v.', 'n.'], he: ['לפנה״ס', 'לספירה'] }[I18N.lang] || ['BCE', 'CE'], v = V[b > 0 ? 0 : 1], x = Math.round(Math.abs(a)), y = Math.round(Math.abs(b)); return x === y ? `${x} ${v}` : a > 0 && b < 0 ? `${x} ${V[0]} – ${y} ${v}` : `${x}–${y} ${v}`; };
+    const l = [...(window.GEBIETE || []).map(g => ({ k: 'g' + g.id, jahr: g.von, wann: gebSpr(g.wann), name: gebSpr(g.name), such: g.name })), ...(window.KARTEN_BLAETTER || []).map(b => { const j = b.st.map(s => J.get(s)).filter(x => x != null), a = Math.max(...j), e = Math.min(...j); return { k: 'b' + b.id, jahr: j.length ? a : 0, wann: j.length ? z(a, e) : '', name: gebSpr(b.n), such: [...b.n, ...b.g.flatMap(x => x.n)] }; })].sort((x, y) => y.jahr - x.jahr);
+    if (ZT.list) { vzL = l; vzL.lang = I18N.lang; } return l;
+  }
+  const vzPasst = (such, f, g) => such.some(x => (' ' + mqFold(x)).includes(' ' + f) || String(x).split(/[^\p{L}]+/u).some(w => mqFold(w).startsWith(f) || g.length > 2 && window.DictSchreibung?.fold(w) === g));
+  // Suche: Karten zuerst, dann Personen und Ereignisse der Zeitleiste ('t' + id)
+  function karteFind(q) { const f = mqFold(q).trim(), g = window.DictSchreibung?.fold?.(q) || ''; if (f.length < 3) return []; return [...vzListe().filter(x => vzPasst(x.such, f, g)).slice(0, 6), ...(ZT.list || []).filter(s => vzPasst([s.name], f, g)).slice(0, 5).map(s => ({ k: 't' + s.id, wann: s.wann, name: s.name }))]; }
+  const vzBild = k => k[0] === 'g' ? '▦' : k[0] === 'b' ? '🗂' : '⏳';
+  function karteGo(k) {
+    const id = k.slice(1), D = host.$('#mapVz'); if (D.open) D.close();
+    if (k[0] === 't') { zeitAn(id); return; } if (k[0] === 'b') { zeitAn(window.KARTEN_BLAETTER.find(b => b.id === id).st[0], id); return; }
+    if (host.$('#mapPanel').hidden) { mapHistClear(); mapOpen(); } else { mapPush(); zeitAus(); MP.over = null; MP.sel = -1; MP.route = null; mapRefresh(); }
+    requestAnimationFrame(() => requestAnimationFrame(() => gebSetz(id)));
+  }
+  function vzMalen() { const q = host.$('#mapVzQ').value.trim(), f = mqFold(q), g = window.DictSchreibung?.fold?.(q) || '', l = vzListe().filter(x => !f || vzPasst(x.such, f, g)); let e = -1;
+    host.$('#mapVzL').innerHTML = l.map(x => { const n = VZE.findIndex(y => x.jahr > y[0]), h = n !== e ? `<h4>${host.esc(I18N.t(VZE[e = n][1]))}</h4>` : ''; return `${h}<button type="button" data-vz="${x.k}"><i>${vzBild(x.k)}</i><span>${host.esc(x.name)}</span><small>${host.esc(x.wann)}</small></button>`; }).join('') || `<p class="muted">${host.esc(I18N.t('Keine Karte gefunden.'))}</p>`; }
+  async function vzAuf() { try { await zeitLaden(); } catch { /* dann ohne Zeitangaben */ } const D = host.$('#mapVz'); host.$('#mapVzQ').value = ''; vzMalen(); if (!D.open) D.showModal(); host.$('#mapVzL').scrollTop = 0; if (matchMedia('(pointer: coarse)').matches) D.querySelector('.dclose').focus(); else host.$('#mapVzQ').focus(); }
+  if (BM) { host.$('#mapVzB').onclick = vzAuf; host.$('#mapVzQ').oninput = vzMalen; host.$('#mapVzQ').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); host.$('#mapVzL [data-vz]')?.click(); } };
+    host.$('#mapVz').onclick = e => { const b = e.target.closest('[data-vz]'); if (e.target.id === 'mapVz' || b?.dataset.vz === 'x') host.$('#mapVz').close(); else if (b) karteGo(b.dataset.vz); }; window.__karteFind = q => { if (!ZT.list) zeitLaden().catch(() => {}); return karteFind(q).filter(x => x.k[0] !== 't').map(x => ({ ...x, bild: vzBild(x.k) })); }; window.__karteGo = karteGo; }
   function mapQShow() {
+    if (!ZT.list && !mapQShow.zt) { mapQShow.zt = 1; zeitLaden().then(() => { if (host.$('#mapQ').value.trim() && document.activeElement === host.$('#mapQ')) mapQShow(); }, () => {}); }
     if (!window.OSHB_LEMMAS && !mapQShow.ld) { mapQShow.ld = 1; window.loadScript('dict-schreibung.js', () => window.DictSchreibung).then(() => { if (host.$('#mapQ').value.trim()) mapQShow(); }, () => {}); const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => { if (host.$('#mapQ').value.trim()) mapQShow(); }; document.head.appendChild(sc); }
-    const box = host.$('#mapQList'), q = host.$('#mapQ').value; mqHits = [...mapQFind(q), ...mapWegFind(q)]; mqAct = 0;
+    const box = host.$('#mapQList'), q = host.$('#mapQ').value; const K = karteFind(q), O = mapQFind(q), genau = window.__mapQFindStrict(q).length, KM = new Map(K.map(x => [x.k, x])); mqHits = [...(genau ? O.slice(0, K.length ? 8 : 15) : []), ...KM.keys(), ...(genau ? [] : O.slice(0, K.length ? 8 : 15)), ...mapWegFind(q)]; mqAct = 0;
     if (!q.trim()) { box.hidden = true; return; }
-    box.innerHTML = mqHits.length ? mqHits.map((i, k) => { if (typeof i === 'string') { const R = BR.find(r => 'w' + r.id === i); return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${host.esc(i)}">🧭 ${host.esc(mapRouteTitle(R))} <small class="muted">${host.esc(I18N.t('Weg'))} · ${host.esc(I18N.lang === 'de' && window.Refs?.deRef?.(R.ref) || R.ref)}</small></div>`; } const p = BM.places[i], n = (p[4] || []).length; return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${i}">${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''} <small class="muted">${host.esc(mapTypeT(p[1]))}${n ? ' · ' + n + ' ' + host.esc(I18N.t(n === 1 ? 'Stelle' : 'Stellen')) : ''}${p[9] ? ' · ' + host.esc(String(p[9]).slice(0, 60)) : ''}</small></div>`; }).join('') : `<div class="mq muted">${host.esc(I18N.t('Kein Ort gefunden.'))}</div>`;
+    box.innerHTML = mqHits.length ? mqHits.map((i, k) => { const vz = KM.get(i); if (vz) return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${host.esc(i)}">${vzBild(i)} ${host.esc(vz.name)} <small class="muted">${host.esc(I18N.t(i[0] === 't' ? 'Zeitleiste' : 'Karte'))} · ${host.esc(vz.wann)}</small></div>`; if (typeof i === 'string') { const R = BR.find(r => 'w' + r.id === i); return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${host.esc(i)}">🧭 ${host.esc(mapRouteTitle(R))} <small class="muted">${host.esc(I18N.t('Weg'))} · ${host.esc(I18N.lang === 'de' && window.Refs?.deRef?.(R.ref) || R.ref)}</small></div>`; } const p = BM.places[i], n = (p[4] || []).length; return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${i}">${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''} <small class="muted">${host.esc(mapTypeT(p[1]))}${n ? ' · ' + n + ' ' + host.esc(I18N.t(n === 1 ? 'Stelle' : 'Stellen')) : ''}${p[9] ? ' · ' + host.esc(String(p[9]).slice(0, 60)) : ''}</small></div>`; }).join('') : `<div class="mq muted">${host.esc(I18N.t('Kein Ort gefunden.'))}</div>`;
     box.hidden = false;
   }
   // Ort zeigen: liegt er unter den gezeigten Orten, nur auswählen; sonst allein zeigen (← führt zurück)
   function mapQGo(i) {
     if (i == null || i < 0) return; host.$('#mapQList').hidden = true; host.$('#mapQ').blur();
-    if (typeof i === 'string') { mapWegGo(i.slice(1)); return; }
+    if (typeof i === 'string') { if (i[0] === 'w') mapWegGo(i.slice(1)); else karteGo(i); return; }
     if (host.$('#mapPanel').hidden) mapOpen();
     mapPush();
     if (!MP.cur.some(c => c.i === i)) { MP.over = { label: BM.places[i][0], list: [{ i, vs: [] }] }; MP.cur = MP.over.list; MP.vsel = null; MP.grp = null; }
@@ -850,7 +874,7 @@ window.LibraryMap = (() => {
     else if (e.key === 'Enter') { e.preventDefault(); mapQGo(mqHits[mqAct]); }
     else if (e.key === 'Escape') { box.hidden = true; }
   });
-  host.$('#mapQList')?.addEventListener('mousedown', e => { const r = e.target.closest('.mq[data-i]'); if (r) { e.preventDefault(); mapQGo(r.dataset.i[0] === 'w' ? r.dataset.i : +r.dataset.i); } });
+  host.$('#mapQList')?.addEventListener('mousedown', e => { const r = e.target.closest('.mq[data-i]'); if (r) { e.preventDefault(); mapQGo(isNaN(r.dataset.i) ? r.dataset.i : +r.dataset.i); } });
   host.$('#mapQ')?.addEventListener('blur', () => setTimeout(() => { host.$('#mapQList').hidden = true; }, 150));
   window.__mapQFind = mapQFind;
   // Für das Sprungfeld oben: nur Orte, deren Name (deutsch, englisch, hebräisch) mit der Eingabe beginnt; Ort auf der Karte zeigen
