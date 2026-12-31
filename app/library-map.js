@@ -950,10 +950,25 @@ window.LibraryMap = (() => {
   }
   function blattWeg(g, r) { // Weg eines Blattes (w: [{ p: Punkte, s: 1 = nur vermutet }]): Pfeil am Ende jedes Stücks
     const B = blattAn(); if (!B?.w) return; g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
-    for (const l of B.w) { const f = l.c == null ? '#a4161a' : BLF[l.c], P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); };
-      g.setLineDash([]); g.lineWidth = 6 * r; g.strokeStyle = 'rgba(255,255,255,.8)'; zug(); g.lineWidth = 3 * r; g.strokeStyle = f; if (l.s) g.setLineDash([7 * r, 7 * r]); zug(); g.setLineDash([]);
+    for (const l of B.w) { const f = l.c == null ? '#a4161a' : BLF[l.c], P = l.p.map(c => { const [X, Y] = mapXY(...c); return [X * MP.s + MP.tx, Y * MP.s + MP.ty]; }), zug = () => { g.beginPath(); P.forEach((q, k) => k ? g.lineTo(...q) : g.moveTo(...q)); g.stroke(); }, hv = MP.whov != null && (l.c ?? -1) === MP.whov; g.globalAlpha = MP.whov != null && !hv ? 0.3 : 1;
+      g.setLineDash([]); g.lineWidth = (hv ? 8 : 6) * r; g.strokeStyle = 'rgba(255,255,255,.8)'; zug(); g.lineWidth = (hv ? 4.5 : 3) * r; g.strokeStyle = f; if (l.s) g.setLineDash([7 * r, 7 * r]); zug(); g.setLineDash([]);
       for (let k = 1; k < P.length; k++) { const [a, b] = [P[k - 1], P[k]]; if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 34 * r) continue; const w = Math.atan2(b[1] - a[1], b[0] - a[0]), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, q = (d, n) => [x + Math.cos(w + d) * n * r, y + Math.sin(w + d) * n * r]; g.beginPath(); g.moveTo(...q(0, 8)); g.lineTo(...q(2.5, 7)); g.lineTo(...q(-2.5, 7)); g.closePath(); g.fillStyle = f; g.fill(); g.lineWidth = r; g.strokeStyle = '#fff'; g.stroke(); } }
     g.restore();
+  }
+  // Linie unter dem Mauszeiger: Wege (nach Abstand, nächster zuerst); l = Nummer der Linie, g = Gruppe des Themenblatts mit derselben Farbe
+  const blattGruppe = (B, l) => l.c == null ? -1 : B.g.findIndex((x, k) => (x.c ?? k) % 12 === l.c);
+  function linPick(mx, my) {
+    const B = blattAn(), L = MP.route ? MP.route.lines : B?.w ? B.w.map(l => l.p) : []; if (!L.length) return []; const tol = 7 * (window.devicePixelRatio || 1);
+    return L.map((ln, l) => { let d = 1e9, a = null; for (const c of ln) { const [X, Y] = mapXY(c[0], c[1]), b = [X * MP.s + MP.tx, Y * MP.s + MP.ty]; if (a) { const x = b[0] - a[0], y = b[1] - a[1], u = Math.max(0, Math.min(1, ((mx - a[0]) * x + (my - a[1]) * y) / (x * x + y * y || 1))); d = Math.min(d, Math.hypot(mx - a[0] - u * x, my - a[1] - u * y)); } a = b; } return { l, d, g: MP.route ? -1 : blattGruppe(B, B.w[l]) }; }).filter(x => x.d <= tol).sort((x, y) => x.d - y.d);
+  }
+  function linText(H) { // Beschriftung: wozu die Strecke gehört
+    const t = I18N.t.bind(I18N), R = MP.route, B = blattAn(), ref = x => x ? ' · ' + (I18N.lang === 'de' && window.Refs?.deRef?.(x) || x) : '';
+    if (R) { const W = (window.WEGE_WER || {})[R.id] || {}, sp = a => a ? a[I18N.lang === 'de' ? 0 : 1] : '', n = R.lines.length; return `${mapRouteTitle(R)}${ref(R.ref)}\n` + H.slice(0, 3).map(({ l }) => [n > 1 ? `${t('Linie')} ${l + 1}` : '', sp(W[l + 1] || W[0]), Math.round(mapLen(R.lines[l])) + ' km'].filter(Boolean).join(' · ')).join('\n'); }
+    return [...new Set(H.map(({ l, g }) => (g < 0 ? gebSpr(B.n) : gebSpr(B.g[g].n) + ref(B.g[g].r)) + (B.w[l].s ? ` (${t('Verlauf vermutet')})` : '')))].slice(0, 3).join('\n');
+  }
+  function linHov(H) { // Strecke hervorheben, dazu ihre Zeile im Text
+    const R = MP.route, l = R && H.length ? H[0].l : null, w = !R && H.length ? blattAn().w[H[0].l].c ?? -1 : null; if (l === MP.rhov && w === MP.whov) return; MP.rhov = l; MP.whov = w;
+    host.$$('#mapInfo .linH').forEach(x => x.classList.remove('linH')); if (H.length) (R ? host.$(`#mapInfo [data-rl="${l}"]`) : H[0].g < 0 ? null : host.$$('#mapInfo .blatt ol > li')[H[0].g])?.classList.add('linH'); mapDrawSoon();
   }
   function blattZahlen(g, r, { boxes, inside }, malen) { // Nummer der Gruppe an ihrer Lage
     const B = blattAn(); if (!B) return; g.save(); g.font = `700 ${12.5 * r}px Georgia, serif`;
@@ -1103,19 +1118,21 @@ window.LibraryMap = (() => {
     host.$('#mapRuler').addEventListener('click', e => { const x = e.target.dataset && e.target.dataset.x; if (x === 'undo' && MP.rul) MP.rul.pts.pop(); else if (x === 'clr' && MP.rul) MP.rul.pts = []; else return; MP.rul.cur = null; mapRulInfo(); mapDraw(); });
     cv.addEventListener('mousedown', e => { if (!(MP.rul && MP.rul.on)) cv.style.cursor = ''; host.$('#mapHint').style.display = 'none'; MP.drag = { x: e.clientX, y: e.clientY, tx: MP.tx, ty: MP.ty, moved: false }; cv.classList.add('drag'); });
     window.addEventListener('mousemove', e => { if (!MP.drag) return; const d = window.devicePixelRatio || 1; if (Math.abs(e.clientX - MP.drag.x) + Math.abs(e.clientY - MP.drag.y) > 3) MP.drag.moved = true; MP.tx = MP.drag.tx + (e.clientX - MP.drag.x) * d; MP.ty = MP.drag.ty + (e.clientY - MP.drag.y) * d; mapClamp(); mapDrawSoon(); });
-    window.addEventListener('mouseup', e => { if (!MP.drag) return; const mv = MP.drag.moved; MP.drag = null; cv.classList.remove('drag'); if (!mv && e.target === cv) { if (MP.rul && MP.rul.on) { const i = mapPick(e), [mx, my] = mc(e); let pt; if (i >= 0) { const [x, y] = mapPx(BM.places[i]); pt = [...mapLL(x, y), BM.places[i][0]]; } else pt = [...mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), null]; MP.rul.pts.push(pt); mapRulInfo(); mapDraw(); } else { const o = mapPickO(e, true)[0]; if (o && o.bub) mapBubble(o); else { if (!o) MP.grp = null; const z = o && zeitVon(o.i); if (z != null) zeitGo(z, true); else mapSelect(o ? o.i : -1, false); } } } });
+    window.addEventListener('mouseup', e => { if (!MP.drag) return; const mv = MP.drag.moved; MP.drag = null; cv.classList.remove('drag'); if (!mv && e.target === cv) { if (MP.rul && MP.rul.on) { const i = mapPick(e), [mx, my] = mc(e); let pt; if (i >= 0) { const [x, y] = mapPx(BM.places[i]); pt = [...mapLL(x, y), BM.places[i][0]]; } else pt = [...mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), null]; MP.rul.pts.push(pt); mapRulInfo(); mapDraw(); } else { const o = mapPickO(e, true)[0]; if (o && o.bub) mapBubble(o); else { if (!o) MP.grp = null; const z = o && zeitVon(o.i); if (z != null) zeitGo(z, true); else mapSelect(o ? o.i : -1, false); if (!o) hinweis(e); } } } });
     // Hinweis am Mauszeiger (Name, hebräisch, Typ, Zahl der Stellen); der Ort bekommt einen Ring, sein Chip in der Liste wird hervorgehoben
     const hovSet = i => { if (i === MP.hov) return; MP.hov = i; host.$$('#mapInfo .chip.hov').forEach(c => c.classList.remove('hov')); if (i >= 0) { const c = host.$(`#mapInfo .chip[data-i="${i}"]`); if (c) c.classList.add('hov'); } mapDrawSoon(); };
-    cv.addEventListener('mousemove', e => { if (MP.drag) return;
-      if (MP.rul && MP.rul.on && MP.rul.pts.length) { MP.rul.cur = mc(e); mapDrawSoon(); } const l = mapPickO(e), h = host.$('#mapHint'), t = I18N.t.bind(I18N);
-      if (!(MP.rul && MP.rul.on)) cv.style.cursor = l.length ? 'pointer' : '';
+    const hinweis = e => { if (MP.drag) return;
+      if (MP.rul && MP.rul.on && MP.rul.pts.length) { MP.rul.cur = mc(e); mapDrawSoon(); } const l = mapPickO(e), h = host.$('#mapHint'), t = I18N.t.bind(I18N), H = l.length || MP.rul?.on ? [] : linPick(...mc(e)); linHov(H);
+      if (!(MP.rul && MP.rul.on)) cv.style.cursor = l.length ? 'pointer' : H.length ? 'help' : '';
       hovSet(l.length && !l[0].bub ? l[0].i : -1);
-      if (!l.length) { h.style.display = 'none'; return; }
-      h.textContent = l.slice(0, 4).map(o => { if (o.bub) return o.bub.length + ' ' + t('Orte') + ': ' + o.bub.slice(0, 6).map(i => BM.places[i][0]).join(', ') + (o.bub.length > 6 ? ' …' : ''); const p = BM.places[o.i]; return [p[0] + (mapHe(p) ? ' ' + mapHe(p) : ''), mapTypeT(p[1]), p[4].length + ' ' + t(p[4].length === 1 ? 'Stelle' : 'Stellen')].filter(Boolean).join(' · '); }).join('\n');
-      h.style.display = 'block'; const wb = host.$('#mapWrap').getBoundingClientRect(); let x = e.clientX - wb.left + 14, y = e.clientY - wb.top + 16; if (x + h.offsetWidth > wb.width - 4) x = Math.max(4, e.clientX - wb.left - h.offsetWidth - 10); if (y + h.offsetHeight > wb.height - 4) y = Math.max(4, e.clientY - wb.top - h.offsetHeight - 10); h.style.left = x + 'px'; h.style.top = y + 'px'; });
-    cv.addEventListener('mouseleave', () => { host.$('#mapHint').style.display = 'none'; hovSet(-1); });
-    host.$('#mapInfo').addEventListener('mouseover', e => { const c = e.target.closest('.chip[data-i]'), rl = e.target.closest('[data-rl]'); if (c && +c.dataset.i >= 0 && +c.dataset.i !== MP.hov) { MP.hov = +c.dataset.i; mapDrawSoon(); } if (rl && MP.rhov !== +rl.dataset.rl) { MP.rhov = +rl.dataset.rl; mapDrawSoon(); } });
-    host.$('#mapInfo').addEventListener('mouseout', e => { if (e.target.closest('.chip[data-i]') && MP.hov >= 0) { MP.hov = -1; mapDrawSoon(); } if (e.target.closest('[data-rl]') && MP.rhov != null) { MP.rhov = null; mapDrawSoon(); } });
+      if (!l.length && !H.length) { h.style.display = 'none'; return; }
+      h.textContent = H.length ? linText(H) : l.slice(0, 4).map(o => { if (o.bub) return o.bub.length + ' ' + t('Orte') + ': ' + o.bub.slice(0, 6).map(i => BM.places[i][0]).join(', ') + (o.bub.length > 6 ? ' …' : ''); const p = BM.places[o.i]; return [p[0] + (mapHe(p) ? ' ' + mapHe(p) : ''), mapTypeT(p[1]), p[4].length + ' ' + t(p[4].length === 1 ? 'Stelle' : 'Stellen')].filter(Boolean).join(' · '); }).join('\n');
+      h.style.display = 'block'; const wb = host.$('#mapWrap').getBoundingClientRect(); let x = e.clientX - wb.left + 14, y = e.clientY - wb.top + 16; if (x + h.offsetWidth > wb.width - 4) x = Math.max(4, e.clientX - wb.left - h.offsetWidth - 10); if (y + h.offsetHeight > wb.height - 4) y = Math.max(4, e.clientY - wb.top - h.offsetHeight - 10); h.style.left = x + 'px'; h.style.top = y + 'px'; };
+    cv.addEventListener('mousemove', hinweis);
+    cv.addEventListener('mousedown', () => { host.$('#mapHint').style.display = 'none'; linHov([]); }); // am Handy gibt es kein mousemove: Antippen einer Strecke zeigt den Hinweis
+    cv.addEventListener('mouseleave', () => { host.$('#mapHint').style.display = 'none'; hovSet(-1); linHov([]); });
+    host.$('#mapInfo').addEventListener('mouseover', e => { const c = e.target.closest('.chip[data-i]'), rl = e.target.closest('[data-rl]'); if (c && +c.dataset.i >= 0 && +c.dataset.i !== MP.hov) { MP.hov = +c.dataset.i; mapDrawSoon(); } if (rl && MP.rhov !== +rl.dataset.rl) { MP.rhov = +rl.dataset.rl; mapDrawSoon(); } const li = e.target.closest('.blatt ol > li'), B = li && blattAn(); if (B?.w) { const n = [...li.parentElement.children].indexOf(li), x = B.w.find(l => blattGruppe(B, l) === n); if (x && MP.whov !== x.c) { MP.whov = x.c; mapDrawSoon(); } } });
+    host.$('#mapInfo').addEventListener('mouseout', e => { if (e.target.closest('.chip[data-i]') && MP.hov >= 0) { MP.hov = -1; mapDrawSoon(); } if (e.target.closest('[data-rl]') && MP.rhov != null) { MP.rhov = null; mapDrawSoon(); } if (MP.whov != null) { MP.whov = null; mapDrawSoon(); } });
     host.$('#mapInfo').addEventListener('input', e => { if (e.target.id !== 'mapFlt') return; const q = e.target.value.trim().toLowerCase(); host.$$('#mapInfo .chips .chip').forEach(c => { c.hidden = !!q && !(c.dataset.k || '').includes(q); }); });
     // Karte und Text: Klick auf einen Vers (bei angehefteter Karte) hebt dessen Orte hervor; Rechtsklick → „Orte dieses Verses auf der Karte“
     host.$('#rOut').addEventListener('click', e => { if (host.$('#mapPanel').hidden || MP.over) return; const rw = e.target.closest('.row[data-l]'); if (!rw || (window.getSelection() + '').trim()) return; const v = +String(rw.dataset.l).split(':').pop(); if (v) mapVerseSet(v); });

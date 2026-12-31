@@ -1021,6 +1021,7 @@ html.split #mapPanel { right: var(--p2w); }
 #mapWrap { position: relative; flex: 1 1 auto; min-height: 220px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #7aa0be; }
 #mapCv { width: 100%; height: 100%; display: block; cursor: grab; }
 #mapCv.drag { cursor: grabbing; }
+#mapInfo .linH { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 6px; }
 #mapHint { position: absolute; left: 8px; top: 8px; z-index: 4; max-width: 280px; white-space: pre-line; font-size: 11.5px; line-height: 1.35; background: rgba(0,0,0,.72); color: #fff; padding: 2px 7px; border-radius: 4px; pointer-events: none; display: none; } /* folgt dem Mauszeiger */
 /* Ortsliste und Quellenangaben scrollen zusammen: die Angaben stehen am Ende der Liste statt fest unten.
    Hat die Karte eine gezogene Höhe, bekommt die Liste den ganzen Rest; sonst nimmt die Karte den übrigen Platz. */
