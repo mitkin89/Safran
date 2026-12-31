@@ -71,3 +71,9 @@ test('Makkabäer bis Bar Kochba: jeder Ort liegt nur in dem Gebiet, dem die Quel
   const K = window.GEBIETE.find(g => g.id === 'bar-kochba-gebiet').g[0].p; for (const o of ['Betlehem', 'EnGedi', 'Hebron', 'Jerusalem', 'BetZur']) assert.ok(drin(K, O[o]), o); assert.ok(!drin(K, O.Samaria));
   const Z = window.GEBIETE.filter(g => g.von <= 200).sort((a, b) => b.von - a.von); Z.slice(1).forEach((g, i) => assert.equal(g.von, Z[i].bis, g.id)); assert.equal(Z.length, 14);
 });
+test('Themenblätter: „Mehr dazu“ führt zu Artikeln, Texten und Versen, die es gibt', () => {
+  const fs = require('node:fs'), path = require('node:path'), zlib = require('node:zlib'), D = {}; require('../anet-data.js');
+  const kopf = (id, n) => (D[id] ||= JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname, '../bundled/dict', id + '.json.gz')))).heads)[n][0], cos = fs.readFileSync(path.join(__dirname, '../anet-data.js'), 'utf8');
+  const L = window.KARTEN_BLAETTER.flatMap(b => b.g.flatMap(g => g.l || [])); assert.ok(L.length > 9);
+  for (const [w, a, h] of L) if (w === 'j' || w === 'e') assert.equal(kopf(w === 'j' ? '4c0e72b934f4' : '0a08d56b8c91', a), h); else if (w === 'cos') assert.ok(cos.includes(`"${a}":[`), a); else assert.match(a, /^Exodus \d+:\d+$/);
+});
