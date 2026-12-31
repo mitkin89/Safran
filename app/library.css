@@ -645,6 +645,8 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psMe small { font-weight: normal; color: var(--muted); }
 #wcBody .psSec .psKz { font-size: 13px; }
 #wcBody .psSec .psHere { font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: .03em; }
+#wcBody .psSec .dahpnSrc { color: var(--accent); text-decoration: none; } #wcBody .psSec .dahpnSrc:hover { text-decoration: underline; }
+#wcBody .psSec .psOther > summary { padding: 3px 4px; margin: 0 -4px; border-radius: 4px; } #wcBody .psSec .psOther > summary:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); } #wcBody .psSec .psOther > summary::before { color: var(--accent); font-size: 14px; width: 12px; }
 #wcBody .psSec .psBody { margin: 4px 0 0 18px; }
 #wcBody .psSec .psAlso { font-size: 12px; margin: 0 0 4px; }
 #wcBody .psSec .psOthersH { font-size: 12px; margin: 10px 0 2px; text-transform: uppercase; letter-spacing: .03em; }

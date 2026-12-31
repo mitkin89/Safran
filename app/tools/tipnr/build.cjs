@@ -44,6 +44,7 @@ for (const p of persons) {
   out.p.push([forms, p.sex, L(p.parents), L(p.siblings), L(p.partners), L(p.offspring), new Set(p.named.flatMap(x => x.refs)).size]);
 }
 persons.forEach((p, i) => { for (const n of p.named) for (const ref of n.refs) { const [b, cv] = ref.split('|'); const a = ((out.r[b] ||= {})[cv] ||= []); if (!a.some(x => x[0] === +n.strong && x[1] === i)) a.push([+n.strong, i]); } });
+require('./korrektur.cjs').korrigiere(out);
 const text = 'window.TIPNR=' + JSON.stringify(out) + ';\n';
 fs.writeFileSync(path.join(__dirname, '../../tipnr-data.js'), text);
 console.log(persons.length + ' Personen mit Stellen im Tanach, ' + Object.values(out.r).reduce((n, b) => n + Object.keys(b).length, 0) + ' Verse, ' + Math.round(text.length / 1024) + ' KB');

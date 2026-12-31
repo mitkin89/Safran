@@ -67,6 +67,9 @@ for (const [key, entries] of Object.entries(B)) for (const e of entries) {
     else for (const r of extra) if (!old[4].includes(r)) old[4].push(r);
   }
 }
-const text = '// DAHPN (LMU München, https://www.dahpn.gwi.uni-muenchen.de/, CC BY-SA 4.0): Kennzeichnung der Namensträger, über gemeinsame Stellen den Personen aus TIPNR zugeordnet. Diese Datei steht unter CC BY-SA 4.0.\nwindow.PERSONS_DAHPN=' + JSON.stringify(out) + ';\n';
+// KORREKTUR: Awimelech (39) war selbst König, nicht Gideon; Josawad aus Menasche (1 Chronik 12,21) ist nicht der aus Gedera (12,5)
+for (const x of out[39] || []) x[0] = x[0].replace('Gideon, des Königs in', 'Gideon, König in');
+{ const m = (out[1552] || []).filter(x => /^Manassit/.test(x[0])); if (m.length) { out[1552] = out[1552].filter(x => !m.includes(x)); out[1553] = m; } }
+const text = '// DAHPN (LMU München, https://www.dahpn.gwi.uni-muenchen.de/, CC BY-SA 4.0): Kennzeichnung der Namensträger, über gemeinsame Stellen den Personen aus TIPNR zugeordnet. Zwei Einträge berichtigt (merge-dahpn.cjs, KORREKTUR). Diese Datei steht unter CC BY-SA 4.0.\nwindow.PERSONS_DAHPN=' + JSON.stringify(out) + ';\n';
 fs.writeFileSync(path.join(APP, 'persons-dahpn.js'), text);
 console.log(`${matched} von ${total} DAHPN-Namensträgern einer Person zugeordnet; ${Object.keys(out).length} Personen mit Kennzeichnung; ${Math.round(text.length / 1024)} KB`);
