@@ -1529,6 +1529,7 @@
     "Tübinger Bibelatlas": "Tübingen Bible Atlas",
     "assyrische Provinz": "Assyrian province",
     "Nachbarn im Perserreich": "neighbours in the Persian empire",
+    "In den Briefen von Amarna": "In the Amarna letters",
     "In assyrischen Inschriften": "In Assyrian inscriptions",
     "neu dazugekommen": "newly added",
     "Seleukidenreich": "Seleucid empire",

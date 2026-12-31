@@ -49,3 +49,29 @@ window.KARTEN_ASSYR = {
  "Moab|35.701": "Maʾab",
  "Rabbah|35.934": "Bit-Ammana"
 };
+// Name des Ortes in den Briefen von Amarna (14. Jh. v.), nach Tübinger Bibelatlas, Blatt B III 3
+window.KARTEN_AMARNA = {
+ "Jerusalem|35.234": "Urusalim",
+ "Gezer|34.919": "Gazru",
+ "Lachish|34.849": "Lakiša",
+ "Hazor|35.569": "Ḫaṣura",
+ "Megiddo|35.184": "Magidda",
+ "Taanach|35.219": "Taḫnaka",
+ "Achshaph|35.09": "Akšapa",
+ "Ashtaroth|36.016": "Aštartu",
+ "Acco|35.088": "Akka",
+ "Beth-shan|35.503": "Bitsani",
+ "Aijalon|35.024": "Ayaluna",
+ "Ashkelon|34.546": "Ašqaluna",
+ "Shechem|35.282": "Šakmu",
+ "Gaza|34.464": "Ḫazatu",
+ "Joppa|34.753": "Yapu",
+ "Gath|34.847": "Ginti",
+ "Keilah|35.004": "Qiltu",
+ "Shunem|35.334": "Šunama",
+ "Hannathon|35.257": "Ḫinnatuna",
+ "Kenath|36.619": "Qanu",
+ "Zaphon|35.577": "Ṣapuma",
+ "Gebal|35.646": "Gubla",
+ "Arvad|35.858": "Arwada"
+};

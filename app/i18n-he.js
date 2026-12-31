@@ -763,6 +763,7 @@ window.I18N_HE = {
 "Tübinger Bibelatlas": "אטלס המקרא של טיבינגן",
 "assyrische Provinz": "פחווה אשורית",
 "Nachbarn im Perserreich": "שכנים בממלכת פרס",
+"In den Briefen von Amarna": "במכתבי אל־עמארנה",
 "In assyrischen Inschriften": "בכתובות אשוריות",
 "neu dazugekommen": "נוספו עתה",
 "Seleukidenreich": "הממלכה הסלאוקית",
